@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "701.2"
 title: "Gesetz über die Landumlegung und die Grenzregulierung"
 lang: "fr"
-version: "1991-06-19"
-source: "https://www.lexfind.ch/tolv/94377/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/94378/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18726"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Loi
 concernant le remembrement
 et la rectification de limites
 du 16 novembre 1989
-
+_______________________________________________________________
 Le Grand Conseil du canton du Valais
 vu les articles 30 et 44 de la Constitution cantonale;
 vu les articles 17, alinéa 3, et 18, alinéa 3, de la loi du 23 janvier 1987 concernant l'application de la loi fédérale sur l'aménagement du territoire du 22 juin
@@ -27,33 +27,43 @@ sur la proposition du Conseil d'Etat;
 ordonne:
 
 Chapitre 1: Dispositions générales
-Article premier 1. Champ d'application
+Article premier2 1. Champ d'application
 1
-La présente loi règle la procédure relative au remembrement et à la rectification de limites; elle ne s'applique pas aux biens-fonds situés dans des zones
+La présente loi règle la procédure relative au remembrement et à la rectification de limites; elle ne s’applique pas aux biens-fonds situés dans des zones
 agricoles, forestières ou sans affectation spéciale qui relèvent des dispositions
-de la loi sur les améliorations foncières (LAF), sous réserve de l'article 7, alinéa 3.
+de la loi sur l’agriculture et le développement rural (LcADR), sous réserve de
+l’article 7 alinéa 3.
 2
 Le remembrement consiste en la mise en commun de biens-fonds d'un territoire déterminé et en la redistribution équitable de la propriété et des autres
 droits réels qui y sont liés.
 3
 La rectification de limites a pour effet de modifier, dans l'intérêt d'une
 utilisation rationnelle du sol, le tracé de la limite entre fonds voisins.
-Art. 2
+Art. 22
 2. Haute surveillance
-Le Conseil d'Etat exerce la haute surveillance sur les remembrements et les
-rectifications de limites, par l'intermédiaire du département chargé des améliorations foncières.
+1
+Le Conseil d’Etat exerce la haute surveillance sur les remembrements et les
+rectifications de limites, par l’intermédiaire du département chargé des améliorations de structures.
+2
+Le canton facture les prestations fournies sur la base d’un tarif horaire situé
+entre 50 et 150 francs.
+3
+Le Conseil d’Etat édicte un tarif détaillé.
 Art. 3
 3. Titre exécutoire
 Les décisions en force concernant les prestations en argent prises sur la base
 de la présente loi sont assimilées à un jugement exécutoire au sens de l'article
-80 de la loi sur la poursuite pour dettes et la faillite.
 
 701.2
--2Art. 4
+-280 de la loi sur la poursuite pour dettes et la faillite.
+Art. 4
 4. Exonération des droits de timbre
 Il ne peut être perçu de droits de timbre ou des contributions semblables pour
 les remembrements ou les rectifications de limites réalisés selon la présente
 loi.
+Art. 4bis2
+Le canton peut, sur la base d’un tarif élaboré par le Conseil d’Etat, prélever
+des émoluments pour les prestations effectuées par ses services.
 
 Chapitre 2: Introduction du remembrement
 A. Dispositions générales
@@ -89,14 +99,14 @@ droits distincts et permanents sont entendus en tout état de cause lors des mes
 Art. 9
 5. Surveillance
 Le conseil municipal assume la surveillance du remembrement sur son territoire. Lorsque le périmètre s'étend sur plusieurs communes, la surveillance
-incombe à une autorité désignée selon la loi sur le régime communal.
+
+701.2
+-3incombe à une autorité désignée selon la loi sur le régime communal.
 Art. 10
 6. Encouragement
 Lorsque le remembrement est d'intérêt général, la commune prend à sa charge
 tout ou partie des frais relatifs aux travaux préparatoires.
-
-701.2
--3Art. 11
+Art. 11
 7. Adaptation des plans d'affectation
 Lorsque le remembrement impose une adaptation du plan d'affectation des
 zones et du règlement des constructions, celle-ci doit être approuvée par l'assemblée primaire ou le conseil général avant l'exécution de la procédure d'enquête publique prévue dans la présente loi.
@@ -123,7 +133,7 @@ Art. 13
 1
 Les documents de base sont déposés publiquement au bureau communal
 pendant trente jours. Le dépôt est de plus rendu public par avis dans le Bulletin officiel et par affichage public ou criées dans les communes concernées,
-avec la mention de la possibilité d'émettre durant le délai de dépôt des propositions ou des observations auprès de l'administration communale.
+avec la mention de la possibilité d'émettre durant le délai de dépôt des prop ositions ou des observations auprès de l'administration communale.
 2
 Dans les quinze premiers jours dès la mise à l'enquête prévue à l'alinéa 1, le
 conseil municipal convoque les propriétaires touchés par le remembrement à
@@ -133,14 +143,15 @@ C. Décisions
 Art. 14
 1. Décisions
 1
-Au terme de la procédure d'enquête publique et après examen des propositions et observations, la procédure de remembrement est introduite:
+Au terme de la procédure d'enquête publique et après examen des proposi-
+
+701.2
+-4tions et observations, la procédure de remembrement est introduite:
 a) par décision de la majorité des propriétaires possédant la majorité des surfaces à l'exclusion des bénéficiaires de droits distincts et permanents;
 b) par décision du conseil municipal.
 2
 La décision est publiée dans le Bulletin officiel.
-
-701.2
--4Art. 15
+Art. 152
 2. Convocation
 1
 Lorsque la décision est soumise au vote des propriétaires, le conseil municipal convoque les propriétaires concernés trente jours à l'avance par lettre recommandée et avis dans le Bulletin officiel. Pour les personnes domiciliées à
@@ -158,8 +169,7 @@ Chaque propriétaire et chaque collectivité ne disposent que d'une voix. En
 cas de copropriété, la décision est prise à la majorité des copropriétaires représentant en outre plus de la moitié de la surface de leurs biens-fonds compris
 dans le périmètre.
 6
-En cas de propriété commune (hoiries, etc.), la majorité des ayants droit décide, pour autant qu'ils ne soient pas représentés. Pour le surplus, l'article 24
-LAF est applicable.
+En cas de propriété commune (hoirie, etc.), la majorité des ayants droit décide, pour autant qu’ils ne soient pas représentés.
 Art. 161
 3. Recours
 Les éventuels recours contre la validité du vote ou contre l'obligation de faire
@@ -183,12 +193,11 @@ Pendant la procédure de remembrement, aucune modification juridique ou de
 fait ne devra être apportée aux immeubles compris dans le périmètre sans l'approbation de la commission d'exécution (territoire à ban).
 2
 La décision de la commission d'exécution peut faire l'objet d'un recours auprès de la commission de recours qui décide de manière définitive.
-Art. 19
-2. Succession juridique
-L'acquéreur d'un bien-fonds compris dans le périmètre du remembrement reprend envers le maître de l'œuvre les droits et les obligations de l'ancien propriétaire pour ce qui concerne la procédure et le fond.
 
 701.2
--5-
+-5Art. 19
+2. Succession juridique
+L'acquéreur d'un bien-fonds compris dans le périmètre du remembrement reprend envers le maître de l'œuvre les droits et les obligations de l'ancien propriétaire pour ce qui concerne la procédure et le fond.
 
 Chapitre 3: Les genres de remembrements
 Art. 20
@@ -220,17 +229,19 @@ Les projets d'équipement et de répartition de terrains sont soumis à l'approb
 civile.
 
 B. Remembrement par création d'un syndicat
-Art. 23
+Art. 232
 1. Droit applicable
 Lorsque le remembrement est réalisé par un syndicat, les dispositions de la loi
-sur les améliorations foncières concernant la création, l'organisation et la dissolution du syndicat sont applicables sous réserve des dispositions ci-après.
+sur l’agriculture et le développement rural concernant les syndicats sont applicables sous réserve des dispositions ci-après.
 Art. 24
 2. Géomètre
 1
 Le syndicat doit faire appel à un géomètre officiel pour la réalisation du remembrement.
 2
 Le géomètre officiel seconde le comité dans son activité.
-Art. 25
+
+701.2
+-6Art. 25
 3. Approbation
 1
 Le Conseil d'Etat approuve le périmètre définitif et homologue les statuts du
@@ -238,9 +249,7 @@ syndicat.
 2
 Le syndicat acquiert la personnalité juridique par l'homologation des statuts,
 sans inscription au registre du commerce.
-
-701.2
--6Art. 26
+Art. 26
 4. Exécution par substitution
 Si le syndicat ne dispose pas des organes nécessaires ou si ceux-ci négligent
 leurs devoirs, le département chargé des améliorations foncières peut, après
@@ -285,16 +294,16 @@ Art. 32
 3. Procédure
 La commission d'exécution conduit la réalisation du remembrement.
 
+701.2
+-7-
+
 Chapitre 4: La réalisation du remembrement
 A. Principes de remembrement
 Art. 33
 1. Masse de remembrement; soustraction de terrain
 1
 Les biens-fonds compris dans le périmètre constituent la masse de remembrement.
-
-701.2
--72
-
+2
 La surface affectée aux routes et aux autres bâtiments et installations publics
 ou aux ouvrages réalisés dans l'intérêt de l'ensemble des propriétaires est obtenu par des réductions équitables de la surface des biens-fonds compris dans
 le remembrement.
@@ -337,7 +346,10 @@ Art. 37
 1
 Sous réserve d'autres accords, les terrains destinés à des buts d'utilité publique sont indemnisés conformément à la loi sur les expropriations. L'indemnité
 doit être fixée avant l'établissement du nouvel état.
-2
+
+701.2
+-82
+
 Les surfaces qui servent exclusivement aux besoins des propriétaires de la
 zone remaniée ne doivent pas être indemnisées.
 Art. 38
@@ -346,9 +358,7 @@ b) Cas
 Une pleine indemnité doit être versée:
 a) lorsque la répartition ne correspond pas au moins à la valeur déterminante
 des biens-fonds compris dans la masse.
-
-701.2
--8Les changements de valeur ne résultant pas du remembrement n'entrent pas
+Les changements de valeur ne résultant pas du remembrement n'entrent pas
 en ligne de compte;
 b) pour la perte de constructions, de plantations, d'autres installations et les
 possibilités d'utilisation, ainsi que pour les autres inconvénients en résultant.
@@ -391,7 +401,9 @@ Art. 41
 3. Nouvel état a) Voeux
 La commission d'exécution demande aux propriétaires de formuler leurs
 voeux pour la préparation du projet de nouvelle répartition.
-Art. 42
+
+701.2
+-9Art. 42
 b) Plan
 1
 La commission d'exécution établit avec le concours du géomètre officiel le
@@ -402,9 +414,7 @@ créées, maintenues ou supprimées;
 c) l'état du remembrement comprenant:
 – les tableaux des propriétés à l'ancien et au nouvel état selon les valeurs et
 les surfaces;
-
-701.2
--9– les servitudes, charges foncières et mentions de restrictions de droit public à l'ancien et au nouvel état;
+– les servitudes, charges foncières et mentions de restrictions de droit public à l'ancien et au nouvel état;
 d) le cas échéant, le plan comprenant l'estimation de la valeur des biens-fonds
 et des droits selon les prescriptions en matière de construction applicables
 au périmètre du remembrement.
@@ -424,7 +434,8 @@ b) Contributions intercalaires
 En cours d'exécution de l'oeuvre, des contributions intercalaires peuvent être
 réclamées sur la base des dépenses déjà effectuées. Ces contributions sont
 mises à l'enquête publique dans la forme prévue pour la répartition définitive
-et ont force exécutoire. En cas de non-paiement, les sommes dues sont productives d'intérêts moratoires au taux légal.
+et ont force exécutoire. En cas de non-paiement, les sommes dues sont
+productives d'intérêts moratoires au taux légal.
 Art. 45
 c) Participation des propriétaires
 La répartition des frais restant à la charge des propriétaires s'effectue en proportion des avantages retirés par les intéressés.
@@ -439,7 +450,9 @@ Au fur et à mesure de l'avancement des travaux, les documents mentionnés
 aux articles 39, 40, alinéa 3, et 42 seront déposés pour examen à l'intention
 des propriétaires, pendant trente jours, auprès de l'administration communale,
 après leur examen par le département chargé des améliorations foncières. Le
-règlement prévu à l'article 11 sera le cas échéant joint aux documents déposés,
+
+701.2
+- 10 règlement prévu à l'article 11 sera le cas échéant joint aux documents déposés,
 à titre d'information.
 2
 Le dépôt de ces documents doit être publié dans le Bulletin officiel et affiché
@@ -451,9 +464,7 @@ b) un extrait du tableau des prétentions;
 c) un extrait de son chapitre, selon le projet du nouvel état;
 d) un extrait du tableau des compensations en argent;
 e) un bordereau des frais résultant du décompte final.
-
-701.2
-- 10 Art. 48
+Art. 48
 
 6. Oppositions
 
@@ -471,50 +482,22 @@ La commission d'exécution tente de trouver un arrangement avec les opposants. E
 Les plans de la nouvelle répartition, telle qu'issue de la décision de la commission, sont mis à jour par le géomètre officiel et communiqués à tous les
 propriétaires touchés par les modifications éventuelles.
 Art. 49
-
 7. Effet suspensif
-
 Aucun droit ne peut être déduit de la nouvelle répartition décidée par la commission d'exécution tant que des oppositions ou des recours sont pendants.
 L'article 53, alinéa 2, demeure réservé.
 
 C. Procédure de recours
-Art. 501
-
-1. Recours
-
+Art. 501,2 1. Recours
 1
+Les décisions de la commission d’exécution peuvent faire l’objet d’un recours auprès de la Commission cantonale de recours en matière agricole et de
+remaniements parcellaires (art. 9 de la loi sur l’agriculture et le développement rural).
+Alinéas 2 à 4: abrogés
+Art. 51 et 522
 
-Les décisions de la commission d'exécution peuvent faire l'objet d'un recours
-auprès de la commission de recours.
-2
-La commission de recours est nommée par le Grand Conseil pour la durée
-d'une législature. Elle est composée de sept membres et deux suppléants. Elle
-comprend au moins un juriste. Le secrétariat est assumé par le département
-chargé des améliorations foncières.
-3
-La commission fonctionne valablement lorsque cinq membres au moins sont
-présents.
-4
-Les dispositions de la LPJA sont applicables.
-Art. 51
-1
-
-2. Tâches de la commission; liquidation des recours
-
-La commission tranche sans appel, les parties entendues ou dûment convoquées, les cas qui lui sont soumis. Elle a plein pouvoir d'examen.
-2
-Les recours contre le nouvel état sont, dans la mesure du possible, résolus par
-une indemnité en argent, en lieu et place d'une compensation en terrains.
-3
-Si le recours fait naître un litige de droit civil, la commission renverra les
-intéressés devant les tribunaux ordinaires.
+Abrogés
 
 701.2
-- 11 Art. 52
-3. Litiges de droit civil
-Les litiges de droit civil portés devant les tribunaux ordinaires ne suspendent
-pas les opérations de remembrement, à moins que les solutions n'influencent
-d'une manière essentielle l'exécution de l'oeuvre.
+- 11 -
 
 D. Approbation et exécution de la nouvelle répartition des terrains
 Art. 53
@@ -563,13 +546,14 @@ La rectification de limites ne doit pas entraver de manière considérable l'uti
 3
 Dans la mesure où les dispositions ci-après ne prévoient rien, celles relatives
 au remembrement sont applicables par analogie.
-
-701.2
-- 12 Art. 58
+Art. 58
 2. Introduction de la procédure a) Requête
 1
 Chaque propriétaire foncier peut requérir auprès du conseil municipal compétent la réalisation d'une rectification de limites. Un plan comportant l'indication de la nouvelle limite proposée sera joint à la demande.
-2
+
+701.2
+- 12 2
+
 Le conseil municipal peut décider d'office la réalisation d'une rectification de
 limites.
 Art. 59
@@ -620,13 +604,13 @@ Art. 64
 e) Dépôt; oppositions; recours
 1
 Le plan de rectification des limites, le plan de répartition des frais et, le cas
-échéant, le tableau des indemnités doivent être déposés pour examen à l'inten-
-
-701.2
-- 13 tion des intéressés pendant trente jours auprès de l'administration communale.
+échéant, le tableau des indemnités doivent être déposés pour examen à l'intention des intéressés pendant trente jours auprès de l'administration communale.
 Cette requête peut être supprimée lorsque les intéressés ont donné leur accord
 par écrit.
-2
+
+701.2
+- 13 2
+
 Les intéressés doivent être informés du dépôt par lettre recommandée, avec
 l'indication qu'ils peuvent former opposition motivée auprès de l'autorité
 communale compétente pendant le délai de dépôt.
@@ -656,19 +640,26 @@ Ainsi adopté en deuxièmes débats en séance du Grand Conseil, à Sion, le 16
 novembre 1989.
 Le président du Grand Conseil: Gérald Jordan
 Les secrétaires: Jean-Dominique Cipolla, Hermann Fux
-
 Intitulé et modifications
+L concernant le remembrement et la rectification de limites du 16 novembre 1989
+1
+modification du 19 juin 1991: n.t.: art. 16, 30, 50
+2
+modification du 8 février 2007: a.: art. 51, 52; n.:
+art. 4bis; n.T. : art. 1, 2, 15, 23, 50
+a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Publication
 
 Entrée en
 vigueur
 
-L concernant le remembrement et la rectification de limites du 16 novembre 1989
 RO/VS 1990, 38
-1
-modification du 19 juin 1991: n.t.: art. 16, 30, 50 RO/VS 1991, 68
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+RO/VS 1991, 68
 
 2.4.1990
 19.6.1991
+
+BO No 10/2007
+
+1.7.2007

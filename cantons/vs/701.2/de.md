@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "701.2"
 title: "Gesetz über die Landumlegung und die Grenzregulierung"
 lang: "de"
-version: "1991-06-19"
-source: "https://www.lexfind.ch/tolv/94377/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/94378/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18726"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetz
 über die Landumlegung und die
 Grenzregulierung
 vom 16. November 1989
-
+_______________________________________________________________
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 30 und 44 der Kantonsverfassung;
 eingesehen die Artikel 17, Absatz 3, und Artikel 18, Absatz 3 des Gesetzes
@@ -26,12 +26,13 @@ auf Antrag des Staatsrates,
 verordnet:
 
 1. Kapitel: Allgemeine Vorschriften
-Art. 1
+Art. 12
 1. Anwendungsbereich
 1
-Dieses Dekret regelt das Verfahren über die Landumlegung sowie die Grenzregulierung. Es findet keine Anwendung auf Güterzusammenlegungen in der
-Landwirtschaftszone, auf Waldzusammenlegungen oder auf die Umlegung
-von Grundstücken im übrigen Gemeindegebiet, die, unter Vorbehalt von Artikel 7, Absatz 3, den Bestimmungen des Bodenverbesserungsgesetzes unterliegen (BoVG).
+Das vorliegende Gesetz regelt das Verfahren über die Landumlegung sowie
+die Grenzregulierung; es findet keine Anwendung auf Grundstücke in Landwirtschaftszonen, in Waldzonen oder im übrigen Gemeindegebiet, die unter
+Vorbehalt von Artikel 7 Absatz 3 den Bestimmungen des Gesetzes über die
+Landwirtschaft und die Entwicklung des ländlichen Raumes (GLER) unterliegen.
 2
 Die Landumlegung besteht in der Zusammenlegung von Grundstücken eines
 bestimmten Gebietes und in der gerechten Neuverteilung des Grundeigentums
@@ -39,21 +40,29 @@ sowie der damit verbundenen dinglichen Rechte.
 3
 Die Grenzregulierung legt den neuen Grenzverlauf zwischen benachbarten
 Grundstücken im Interesse ihrer rationellen Überbauung fest.
-Art. 2
+Art. 22
 2. Oberaufsicht
-Der Staatsrat übt durch das mit den Bodenverbesserungen betraute Departement die Oberaufsicht über die Landumlegungen und die Grenzregulierungen
-aus.
+1
+Der Staatsrat übt durch das mit den Strukturverbesserungen betraute Departement die Oberaufsicht über die Landumlegungen und die Grenzregulierungen aus.
+2
+Der Kanton berechnet seine Dienstleistungen anhand eines Stundenlohnes
+zwischen 50 und 150 Franken.
+3
+Der Staatsrat legt den genauen Tarif fest.
 Art. 3
 3. Vollstreckungstitel
 Rechtskräftige Verfügungen über Geldleistungen nach diesem Dekret sind
-einem vollstreckbaren gerichtlichen Urteil im Sinne von Artikel 80 des
-Schuldbetreibungs- und Konkursgesetzes gleichgestellt.
 
 701.2
--2Art. 4
+-2einem vollstreckbaren gerichtlichen Urteil im Sinne von Artikel 80 des
+Schuldbetreibungs- und Konkursgesetzes gleichgestellt.
+Art. 4
 4. Befreiung von Stempelgebühren
 Für Landumlegungen und Grenzregulierungen nach diesem Gesetz dürfen
 keine Handänderungsgebühren oder ähnliche Abgaben erhoben werden.
+Art. 4bis2
+Der Kanton kann für die von seinen Dienststellen ausgeführten Leistungen
+Gebühren erheben, deren Höhe vom Staatsrat bestimmt wird.
 
 2. Kapitel: Einleitung der Landumlegung
 A. Allgemeine Bestimmungen
@@ -89,17 +98,16 @@ Art. 9
 5. Aufsicht
 Der Gemeinderat führt die Aufsicht über die Landumlegung auf seinem Gebiet. Erstreckt sich die Umlegung auf mehrere Gemeinden, so steht diese einer
 Behörde im Sinne des Gemeindegesetzes zu.
-Art. 10
+
+701.2
+-3Art. 10
 6. Förderung
 Liegt eine Landumlegung im allgemeinen Interesse, trägt die Gemeinde die
 ganzen oder einen Teil der Kosten der Vorarbeiten.
 Art. 11
 7. Anpassung von Nutzungsplänen
 Wenn die Landumlegung eine Anpassung des Zonennutzungsplanes und des
-Baureglementes verlangt, muss diese durch die Urversammlung oder den Ge-
-
-701.2
--3neralrat vor dem in diesem Dekret vorgeschriebenen öffentlichen Vernehmlassungsverfahren genehmigt werden.
+Baureglementes verlangt, muss diese durch die Urversammlung oder den Generalrat vor dem in diesem Dekret vorgeschriebenen öffentlichen Vernehmlassungsverfahren genehmigt werden.
 
 B. Vorbereitung des Einleitungsbeschlusses
 Art. 12
@@ -135,17 +143,17 @@ und Bemerkungen wird das Landumlegungsverfahren eingeleitet:
 a) durch Beschluss der Mehrheit der Eigentümer, denen die Mehrheit des
 beteiligten Bodens gehört, ausgenommen die Inhaber von selbständigen
 und dauernden Rechten, oder
-b) durch Beschluss des Gemeinderates.
+
+701.2
+-4b) durch Beschluss des Gemeinderates.
 2
 Der Beschluss wird im Amtsblatt veröffentlicht.
-Art. 15
+Art. 152
 2. Einberufung und Form der Abstimmung
 1
 Wenn der Beschluss der Abstimmung der Eigentümer untersteht, beruft der
 Gemeinderat die betroffenen Eigentümer 30 Tage vorher durch eingeschriebenen Brief und Anzeige im Amtsblatt ein. Für Personen im Ausland oder
-
-701.2
--4deren Wohnsitz nicht bekannt ist, gilt die Veröffentlichung im Amtsblatt als
+deren Wohnsitz nicht bekannt ist, gilt die Veröffentlichung im Amtsblatt als
 Vorladung.
 2
 Die Versammlung der Grundeigentümer wird vom Präfekten geleitet.
@@ -160,7 +168,7 @@ Miteigentum entscheidet die Mehrheit der Miteigentümer, welcher mehr als
 die Hälfte des im Landumlegungsgebiet liegenden Grundeigentums gehört.
 6
 Bei Gesamteigentum (Erbgemeinschaften usw.) entscheidet die Mehrheit der
-Berechtigten, sofern keine Vertretung bestellt wurde. Im übrigen ist der Artikel 24 BoVG anwendbar.
+Berechtigten, sofern keine Vertretung bestellt wurde.
 Art. 161
 3. Beschwerde
 Allfällige Beschwerden gegen die Gültigkeit der Abstimmung oder gegen die
@@ -185,16 +193,17 @@ Der Entscheid der Ausführungskommission unterliegt der Beschwerde an die
 Rekurskommission, die endgültig entscheidet.
 Art. 19
 2. Rechtsnachfolge
-Der Erwerber eines im Umlegungsgebiet gelegenen Grundstückes tritt gegenüber dem Unternehmen verfahrens- und materiellrechtlich in die Rechte und
+Der Erwerber eines im Umlegungsgebiet gelegenen Grundstückes tritt gegen-
+
+701.2
+-5über dem Unternehmen verfahrens- und materiellrechtlich in die Rechte und
 Pflichten des früheren Eigentümers.
 
 3. Kapitel: Arten der Landumlegung
 Art. 20
 1. Landumlegungsarten
 Die Landumlegung kann durchgeführt werden:
-
-701.2
--5a) als Umlegung nach Vereinbarung;
+a) als Umlegung nach Vereinbarung;
 b) durch Gründung einer Umlegungsgenossenschaft;
 c) von Amtes wegen auf Anordnung des Gemeinderates.
 
@@ -219,12 +228,11 @@ Die Planentwürfe für die Erschliessungsanlagen und die Neuzuteilung unterliege
 fallen in die Zuständigkeit der Zivilgerichte.
 
 B. Umlegung durch Gründung einer Genossenschaft
-Art. 23
+Art. 232
 1. Anwendbares Recht
-Wird die Landumlegung durch Gründung einer Genossenschaft durchgeführt,
-sind, unter Vorbehalt der nachstehenden Bestimmungen, die Vorschriften des
-Bodenverbesserungsgesetzes über die Gründung, die Organisation und die
-Auflösung der Genossenschaft anwendbar.
+Wird die Landumlegung durch eine Genossenschaft durchgeführt, sind unter
+Vorbehalt der nachstehenden Bestimmungen die Bestimmungen des Gesetzes
+über die Landwirtschaft und die Entwicklung des ländlichen Raumes betreffend die Genossenschaften anwendbar.
 Art. 24
 2. Geometer
 1
@@ -236,12 +244,12 @@ Art. 25
 3. Genehmigung
 1
 Der Staatsrat genehmigt den endgültigen Perimeterplan und homologiert die
-Statuten der Genossenschaft.
-2
-Mit der Genehmigung erhält die Genossenschaft ohne Eintragung ins Handelsregister das Recht der Persönlichkeit.
 
 701.2
--6Art. 26
+-6Statuten der Genossenschaft.
+2
+Mit der Genehmigung erhält die Genossenschaft ohne Eintragung ins Handelsregister das Recht der Persönlichkeit.
+Art. 26
 4. Ersatzvornahme
 Fehlen einer Umlegungsgenossenschaft die notwendigen Organe oder missachten diese ihre Pflichten, so kann das mit den Bodenverbesserungen betraute Departement die erforderlichen Massnahmen zur Erreichung des Umlegungszweckes nach Anhören des Gemeinderates auf Kosten der Genossenschaft anordnen oder von Amtes wegen die Auflösung der Genossenschaft
 und die Kostenverteilung verfügen.
@@ -464,40 +472,16 @@ Aus der von der Ausführungskommission beschlossenen Neuzuteilung können
 keine Rechte abgeleitet werden, solange Einsprachen oder Beschwerden hängig sind. Vorbehalten bleibt Artikel 53, Absatz 2.
 
 C. Beschwerdeverfahren
-Art. 501
-1. Beschwerden
+Art. 501,2 1. Beschwerden
 1
 Die Beschlüsse der Ausführungskommission können mit Beschwerde an die
-Rekurskommission weitergezogen werden.
-2
-Die Rekurskommission wird vom Grossen Rat für die Dauer einer Legislaturperiode ernannt. Sie besteht aus sieben Mitgliedern und zwei Ersatzmän-
+kantonale Rekurskommission für den Bereich Landwirtschaft und Landumlegungen weitergezogen werden (Art. 9 des Gesetzes über die Landwirtschaft
+und die Entwicklung des ländlichen Raumes).
 
 701.2
-- 11 nern. Ihr gehört mindestens ein Jurist an. Das Sekretariat wird von dem mit
-den Bodenverbesserungen betrauten Departement geführt.
-3
-Die Rekurskommission verhandelt gültig, wenn wenigstens fünf Mitglieder
-anwesend sind.
-4
-Die Bestimmungen des VVRG sind anwendbar.
-Art. 51
-2. Aufgaben der Kommission; Erledigung der Beschwerden
-1
-Die Rekurskommission entscheidet, nach Anhören oder Vorladung der Beteiligten endgültig über alle Streitfälle, die ihr unterbreitet werden. Sie hat
-volle Entscheidungsbefugnis.
-2
-Die gegen die Neuzuteilung gerichteten Beschwerden werden, soweit dies
-möglich ist, nicht durch Landausgleich, sondern durch Geldentschädigung
-geregelt.
-3
-Hat die Einsprache eine zivilrechtliche Streitigkeit zur Folge, verweist die
-Kommission die Beteiligten an die ordentlichen Gerichte.
-Art. 52
-3. Zivilrechtliche Streitigkeiten
-Die zivilrechtlichen Streitigkeiten, die vor die ordentlichen Gerichte gebracht
-werden, bewirken keine Aufschiebung der Landumlegungsarbeiten, es sei
-denn, ihre Lösung übe auf die Ausführung des Werkes einen wesentlichen
-Einfluss aus.
+- 11 Absätze 2 bis 4: aufgehoben
+Art. 51 und 522
+Aufgehoben
 
 D. Genehmigung und Vollzug der Neuzuteilung
 Art. 53
@@ -524,9 +508,7 @@ Für Streitigkeiten gilt Artikel 49 sinngemäss.
 Öffentliche Lasten, die auf den alten Grundstücken ruhen, gehen auf die in
 gleicher Lage zugewiesenen neuen Grundstücke über, auch wenn sie im Plan
 über die Neuordnung nicht aufgeführt sind.
-
-701.2
-- 12 Art. 56
+Art. 56
 4. Änderungen im Grundbuch; Vermessungen
 1
 Das mit den Bodenverbesserungen betraute Departement besorgt die Anmeldung der Rechtsänderungen im Grundbuch.
@@ -548,7 +530,9 @@ wesentlich verschlechtern.
 3
 Soweit die nachstehenden Vorschriften nichts anderes festlegen, sind die
 Bestimmungen über die Baulandumlegung sinngemäss anwendbar.
-Art. 58
+
+701.2
+- 12 Art. 58
 2. Einleitung des Verfahrens: a) Beschluss
 1
 Jeder Grundeigentümer kann bei der zuständigen Gemeindebehörde die
@@ -563,7 +547,7 @@ b) Beschwerde
 Der Entscheid des Gemeinderates kann mit Beschwerde an die Rekurskommission angefochten werden; diese entscheidet endgültig.
 2
 Für die Mitteilung des Einleitungsbeschlusses und die Anmerkung im
-Grundbuch oder im Kataster gilt Artikel 17.
+Grundbuch oder im Kataster gi lt Artikel 17.
 Art. 60
 3. Durchführung der Grenzregulierung: a) Abtauschgrundsätze
 1
@@ -582,10 +566,7 @@ Art. 61
 b) Entschädigungen
 1
 Erleidet eines der beteiligten Grundstücke einen Minderwert oder nimmt es
-an den durch die Grenzregulierung geschaffenen Mehrwerten in unverhält-
-
-701.2
-- 13 nismässig geringem Umfange teil, so sind diese Unterschiede unter den beteiligten Grundeigentümern in Geld auszugleichen.
+an den durch die Grenzregulierung geschaffenen Mehrwerten in unverhältnismässig geringem Umfange teil, so sind diese Unterschiede unter den beteiligten Grundeigentümern in Geld auszugleichen.
 2
 Für Grundstücke oder Grundstückteile, die einem anderen Grundeigentümer
 zugeschlagen werden, ist volle Entschädigung zu leisten. Sie bemisst sich in
@@ -602,7 +583,9 @@ unter Mitwirkung des zuständigen amtlichen Geometers den Grenzregulierungsplan,
 2
 Der Grenzregulierungsplan muss den Anforderungen für die Eintragung des
 neuen Rechtszustandes im Grundbuch entsprechen.
-Art. 64
+
+701.2
+- 13 Art. 64
 e) Auflage; Einsprachen und Rechtspflege
 1
 Grenzregulierungsplan, Kostenverteilungsplan und gegebenenfalls das Entschädigungsverzeichnis sind während 30 Tagen und auf der Gemeindeverwaltung den Beteiligten zur Einsichtnahme aufzulegen. Im Falle der schriftlichen
@@ -632,9 +615,7 @@ Die vom Staatsrat vor dem Inkrafttreten dieses Gesetzes beschlossenen Verfahren 
 Art. 67
 2. Inkrafttreten
 Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
-
-701.2
-- 14 So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 16. November 1989.
+So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 16. November 1989.
 Der Präsident des Grossen Rates: Gérald Jordan
 Die Schriftführer: Hermann Fux, Jean-Dominique Cipolla
 Titel und Änderungen
@@ -642,9 +623,14 @@ Publikation
 G über die Landumlegung und die Grenzregulierung vom 16. November 1989
 GS/VS 1990, 39
 1
-Änderung vom 19. Juni 1991: n.W.: Art. 16, 30, 50 GS/VS 1991, 75
+Änderung vom 19. Juni 1991:n.W.: Art. 16, 30, 50 GS/VS 1991, 75
+2
+Änderung vom 7. Februar 2007: a.: Art. 51, 52; n.:
+Art. 4bis; n.W.: Art. 1, 2, 15, 23, 50
+Abl. Nr. 10/2007
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 In Kraft
 2.4.1990
 19.6.1991
+1.1.2007
