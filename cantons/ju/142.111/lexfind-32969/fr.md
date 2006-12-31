@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "142.111"
 title: "Décret concernant l’établissement et le séjour des citoyens suisses"
 lang: "fr"
-version: "1979-01-01"
-source: "https://www.lexfind.ch/tolv/191302/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/191303/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32969"
 format: "pdf"
 ---
@@ -45,7 +45,6 @@ permis.
 
 Elles peuvent se procurer les formules officielles au prix de revient
 auprès de la Chancellerie d'Etat.
-
 Conservation
 
 Art. 4 Le registre des habitants sera conservé sans limitation de durée;
@@ -68,9 +67,10 @@ précédent, le genre des papiers déposés et du permis délivré.
 
 On inscrira en outre :
 
-a) s'il s'agit de familles, l'état civil de l'épouse et des enfants mineurs,
-sur la base du livret de famille, pour autant qu'ils vivent en ménage
-commun avec le chef de famille;
+a)6) s'il s'agit de familles, l'état civil du conjoint, respectivement du
+partenaire enregistré, et des enfants mineurs, sur la base du livret
+de famille ou du certificat de famille, pour autant qu'ils vivent en
+ménage commun;
 b) s'il s'agit de personnes à droit de cité multiple, également les autres
 communes d'origine;
 c) s'il s'agit d'interdits, la date et le motif de l'interdiction, l'autorité
@@ -100,13 +100,11 @@ Les greffiers communiquent au contrôle des habitants les divorces
 prononcés dès que le jugement a acquis force exécutoire. Ils indiqueront
 à cette occasion auquel des deux époux les enfants ont été attribués
 pour leur entretien et éducation.
-
 4
 
 Les préposés à la tenue du registre des ressortissants et du rôle des
 bourgeois sont tenus de répondre aux demandes de renseignements
 que leur adresse le contrôle des habitants.
-
 Papiers de
 légitimation pour
 membres de la
@@ -125,12 +123,12 @@ auxquels ne s'appliquent pas les dispositions d'exception des articles
 b) les enfants mineurs de veuves et de femmes divorcées, une fois leur
 mère remariée;
 c) les enfants placés;
-d) les enfants illégitimes et les enfants adoptifs soumis à l'ancien droit
-fédéral.
+
 2
 
 142.111
-
+d) les enfants illégitimes et les enfants adoptifs soumis à l'ancien droit
+fédéral.
 Personnes
 assurant leur
 formation
@@ -179,7 +177,6 @@ déposer son acte d'origine.
 Les malades et convalescents qui séjournent de leur propre gré
 pendant plus de trois mois dans des sanatoriums, cliniques ou foyers de
 convalescence peuvent se borner à déposer un certificat d'origine.
-
 Etablissement
 multiple
 
@@ -194,6 +191,10 @@ Art. 14 La restitution des papiers sera refusée lorsque le tuteur ou une
 autorité qui a, de par la loi, qualité pour déterminer le séjour de
 l'intéressé s'y oppose.
 
+3
+
+142.111
+
 Renseignements
 
 Art. 15
@@ -201,9 +202,6 @@ Le contrôle des habitants refusera de fournir des
 renseignements à des particuliers si l'intérêt public ou d'autres intérêts
 importants le commandent, notamment s'il y a des raisons justifiées de
 craindre qu'il en sera fait un abus.
-3
-
-142.111
 
 Emoluments
 
@@ -240,10 +238,13 @@ Le président : François Lachat
 Le secrétaire général : Joseph Boinay
 
 1)
+
 2)
 3)
 4)
+
 5)
+6)
 
 Décret du 20 février 1962 concernant l'établissement et le séjour des citoyens
 suisses (RSB 122.111)
@@ -252,5 +253,8 @@ RSJU 212.121
 Voir décret fixant les émoluments en matière d'établissement et de séjour des
 citoyens suisses (RSJU 176.412)
 1er janvier 1979
+Nouvelle teneur selon le ch. ll de l'annexe à la loi du 22 novembre 2006 portant
+application de la loi fédérale sur le partenariat enregistré entre personnes du même
+sexe (RSJU 211.2), en vigueur depuis le 1er janvier 2007
 
 4
