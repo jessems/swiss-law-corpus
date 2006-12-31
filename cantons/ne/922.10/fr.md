@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "922.10"
 title: "Loi sur la faune sauvage"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/61759/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/61761/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11668"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 sur la faune sauvage
 
 Etat au
-24 mai 2006
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la chasse et la protection des mammifères et oiseaux
@@ -60,6 +61,8 @@ protégés
 
 Art. 5
 
+Droit applicable
+
 1
 
 Les animaux protégés sont ceux dont la chasse n'est pas autorisée.
@@ -68,8 +71,6 @@ Les animaux protégés sont ceux dont la chasse n'est pas autorisée.
 
 En dehors des périodes de chasse, la protection s'étend à l'ensemble de la
 faune.
-Droit applicable
-
 Art. 6 La conservation de la faune et la chasse dans le canton sont régies
 par:
 a) la convention relative aux zones humides d'importance internationale
@@ -268,10 +269,6 @@ Mesures
 d'encouragement
 
 Art. 16 Le Conseil d'Etat peut prendre des mesures en vue d'encourager:
-a) la recherche dans le domaine de la connaissance de la faune;
-b) l'étude de la gestion de la faune et de l'aménagement des milieux qui lui
-sont favorables;
-c) la lutte contre les maladies de la faune sauvage.
 
 Régulation de
 populations
@@ -285,6 +282,12 @@ Marquage
 
 Art. 18 1L'autorité compétente délivre les autorisations nécessaires pour les
 campagnes de marquage des mammifères et des oiseaux.
+
+a) la recherche dans le domaine de la connaissance de la faune;
+b) l'étude de la gestion de la faune et de l'aménagement des milieux qui lui
+sont favorables;
+c) la lutte contre les maladies de la faune sauvage.
+
 2
 
 Elle en fixe les conditions et détermine les renseignements qui doivent lui être
@@ -1059,10 +1062,10 @@ Dispositions pénales
 Contraventions
 cantonales
 
-Art. 72 1A moins qu'elles ne soient visées par les dispositions pénales de la
+Art. 7220) 1A moins qu'elles ne soient visées par les dispositions pénales de la
 loi fédérale sur la chasse et la protection des mammifères et oiseaux
 sauvages, les infractions à la présente loi et à ses dispositions d'exécution
-sont passibles des arrêts ou de l'amende.
+sont passibles de l'amende.
 2
 
 La tentative et la complicité sont punissables.
@@ -1129,17 +1132,19 @@ de droit
 
 Sous réserve des prescriptions particulières de la présente loi et de
 ses dispositions d'exécution, la procédure et les voies de droit sont régies par
-la loi sur la procédure et la juridiction administratives, du 27 juin 197920), et par
+la loi sur la procédure et la juridiction administratives, du 27 juin 197921), et par
 
 20)
+21)
 
 14
 
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 RSN 152.130
 
 922.10
 la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du 22
-mars 198321).
+mars 198322).
 
 CHAPITRE 9
 Dispositions transitoires et finales
@@ -1172,9 +1177,9 @@ transférés au fonds cantonal pour la conservation de la faune.
 Modification du
 droit antérieur
 
-Art. 81 L'article 40 de la loi cantonale sur la pêche, du 14 mars 197822), est
+Art. 81 L'article 40 de la loi cantonale sur la pêche, du 14 mars 197823), est
 abrogé et remplacé par la disposition suivante:
-Art. 4023)
+Art. 4024)
 
 1. Agents
 
@@ -1183,8 +1188,8 @@ antérieur
 
 Sont abrogés dès l'entrée en vigueur de la présente loi:
 
-a) la loi cantonale sur la chasse, du 9 mars 195424);
-b) les articles 43 et 44 de la loi cantonale sur la pêche, du 14 mars 197825).
+a) la loi cantonale sur la chasse, du 9 mars 195425);
+b) les articles 43 et 44 de la loi cantonale sur la pêche, du 14 mars 197826).
 
 Référendum
 
@@ -1201,17 +1206,17 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 6 novembre 1996.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1997.
 
-21)
+22)
 
 RSN 152.100
 RSN 923.10
-23)
-Texte inséré dans ladite loi
 24)
-RLN II 520
+Texte inséré dans ladite loi
 25)
+RLN II 520
+26)
 RSN 923.10
-22)
+23)
 
 15
 
@@ -1411,7 +1416,6 @@ c) accès aux biens-fonds privés ..............................................
 66
 67
 68
-
 17
 
 922.10
