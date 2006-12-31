@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "817.31"
 title: "Verordnung des Regierungsrates über die öffentlichen Bäder"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/90272/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/90273/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18188"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ aktuell möglichen oder nicht auszuschliessenden gesundheitlichen Beeinträchtig
 Finanzen und Soziales kann die Bestimmungen der Anhänge ändern.
 1
 
-1/2005
+1/2007
 
 Geltungsbereich
 
@@ -63,13 +63,12 @@ Anforderungen
 
 Öffentliche Bäder - RRV
 
-2
-Bei der Wasseraufbereitung dürfen zur Desinfektion nur Mittel und Verfahren eingesetzt werden, die vom Bundesamt für Gesundheit zugelassen
-sind.
-3
+1)2 ...
+
 Die bauliche Beurteilung der Wasseraufbereitung und der für die
 Hygiene relevanten Teile von Badeanlagen richtet sich nach der diesbezüglichen Norm des Schweizerischen Ingenieur- und Architekten-Vereins
 (SIA-Norm).
+3
 
 Wasseraufbereitungsanlagen
 
@@ -78,8 +77,6 @@ Kontrolle
 Auskunftspflicht
 
 Selbstkontrolle
-
-2
 
 § 5
 Neu- und Umbauten sowie der Betrieb von Wasseraufbereitungsanlagen
@@ -109,7 +106,13 @@ verpflichtet. Die Selbstkontrolle muss mikrobiologische, physikalische
 und chemische Untersuchungen des Badewassers und die Bestimmung
 des Desinfektionsmittelgehaltes umfassen.
 
-1/2005
+1) Fassung gemäss RRV zur Chemikaliengesetzgebung des Bundes vom 21. No-
+
+vember 2006, in Kraft gesetzt auf den 1. Januar 2007.
+
+2
+
+1/2007
 
 Öffentliche Bäder - RRV
 
@@ -159,7 +162,7 @@ Massnahmen
 
 2005.
 
-1/2005
+1/2007
 
 3
 
@@ -194,7 +197,7 @@ Diese Verordnung tritt am 1. Juni 2000 in Kraft.
 
 4
 
-1/2005
+1/2007
 
 817.31
 
@@ -268,7 +271,7 @@ Beckenboden
 3) Warmsprudelbecken und Becken mit aerosolbildenden Kreisläufen über 30°C.
 4) Nur in Ausnahmefällen zulässig, z. B. Sole- oder Mineralbäder.
 
-1/2005
+1/2007
 
 5
 
@@ -367,4 +370,4 @@ möglich.
 
 6
 
-1/2005
+1/2007
