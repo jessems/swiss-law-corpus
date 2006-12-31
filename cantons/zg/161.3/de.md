@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "161.3"
 title: "Verordnung über das Einzelrichteramt in Strafsachen, die Staatsanwaltschaft, das Untersuchungsrichteramt und die Jugendanwaltschaft"
 lang: "de"
-version: "1999-07-01"
-source: "https://www.lexfind.ch/tolv/105564/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/105566/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20153"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ BGS 332.2
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 161.3
 4
@@ -50,8 +50,7 @@ Ausstand und Unvereinbarkeit
 1
 Die Ausstandsgründe ergeben sich aus § 41 und § 42 GOG.
 2
-Die Einzelrichter und Untersuchungsrichter vertreten sich gegenseitig
-(§ 25 GOG).
+Die Untersuchungsrichter und Einzelrichter bzw. die Untersuchungsrichter und Jugendanwälte vertreten sich gegenseitig (§ 25 GOG).1)
 3
 Sind die Staatsanwältinnen und Staatsanwälte an der Ausübung ihres
 Amtes verhindert, hat die Geschäftsleiterin bzw. der Geschäftsleiter der
@@ -79,7 +78,11 @@ Die Kanzleien besorgen nach Weisung und unter Aufsicht der Geschäftsleitung ins
 a) Erledigung der administrativen Arbeiten;
 b) Führung der Geschäftskontrolle;
 c) Verwaltung der Bibliothek und des Archivs.
+1)
+
 2
+
+Fassung gemäss Änderung vom 11. Jan. 2005 (GS 29, 291); in Kraft am 1. Jan. 2007.
 
 161.3
 §5
@@ -108,4 +111,4 @@ GS 23, 679
 GS 22, 545
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
