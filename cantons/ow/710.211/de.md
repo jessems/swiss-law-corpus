@@ -3,382 +3,212 @@ jurisdiction: "OW"
 number: "710.211"
 title: "Ausführungsbestimmungen zum Bundesgesetz über die Raumplanung (Übergangsrechtliche Schutzmassnahmen)"
 lang: "de"
-version: "1994-09-01"
-source: "https://www.lexfind.ch/tolv/65842/de"
+version: "2007-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/710.211/versions/713/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12766"
-format: "pdf"
+format: "lexwork"
 ---
 
 710.211
-Ausführungsbestimmungen
-zum Bundesgesetz über die Raumplanung
-(Übergangsrechtliche Schutzmassnahmen)
-vom 22. Dezember 19871
 
-Der Regierungsrat des Kantons Obwalden
-erlässt,
-gestützt auf Artikel 27 und 36 Absatz 2 des Bundesgesetzes über die
-Raumplanung vom 22. Juni 1979 (RPG)2,
+Ausführungsbestimmungen<br>zum Bundesgesetz über die Raumplanung (Übergangsrechtliche Schutzmassnahmen)
+
+vom 22.12.1987 (Stand 01.01.2007)
+
+Der Regierungsrat des Kantons Obwalden erlässt,
+
+gestützt auf Artikel 27 und 36 Absatz 2 des Bundesgesetzes über die Raumplanung vom 22. Juni 1979 (RPG)[^1],
+
 folgende Ausführungsbestimmungen:
 
-I. Allgemeines und Planungsgrundlagen
-Art. 1
-
-Zweck
-
-Die Ausführungsbestimmungen stellen bis zum Erlass abschliessender
-Bestimmungen die für die Anwendung des Bundesgesetzes über die
-Raumplanung3 nötigen Vorschriften dar.
-Art. 2
-
-Geltungsbereich
-
-1
-
-Für den vorläufigen Schutz von Landschaften, Naturschutzzonen,
-Naturschutzobjekten, Ortsbilder, Kultur- und Baudenkmälern sowie vor
-Naturgefahren ist der kantonale Richtplan4 massgebend. Für dessen
-Anpassung und Überarbeitung gelten die Ausführungsbestimmungen über
-das Verfahren für die kantonale Richtplanung gemäss Raumplanungsgesetz
-(Übergangsrecht)5.
-2
-
-Das Bewilligungsverfahren für bauliche Anlagen ausserhalb der Bauzonen
-richtet sich nach den bundesrechtlichen Vorschriften sowie diesen
-Ausführungsbestimmungen.
-
-3
-
-Diese Ausführungsbestimmungen regeln zudem die Besonderheiten im
-Bewilligungsverfahren für bauliche Anlagen in Schutzgebieten innerhalb der
-Bauzonen.
-Art. 3
+# 1. Allgemeines und Planungsgrundlagen
 
-Pläne und Inventare
+###### Art. 1 Zweck
 
-Für die Bezeichnung von vorläufigen Schutzgebieten und -objekten sind
-folgende Pläne und Inventare massgebend:
-a. Landschaften von nationaler und kantonaler Bedeutung:
-Inventare und Planeintragungen gemäss Richtplan, Sachbereiche 121
-und 122;
-b. Naturschutzzonen:
-Inventar und Planeintragungen gemäss Richtplan, Sachbereich 123;
-c. Naturschutzobjekte:
-Inventar und Planeintragungen gemäss Richtplan, Sachbereich 124;
-d. Schützenswerte Ortsbilder:
-Inventar und Planeintrag (Nr. 221/1–15) gemäss Richtplan, Sachbereich
-221, Perimeter des Schutzbereiches analog Planeintrag im
-provisorischen Schutzgebietsplan vom 9. November 1972 (Ortsbild- und
-Umgebungsschutzgebiet);
+<sup>1</sup> Die Ausführungsbestimmungen stellen bis zum Erlass abschliessender Bestimmungen die für die Anwendung des Bundesgesetzes über die Raumplanung[^2] nötigen Vorschriften dar.
 
-AB zum BG über die Raumplanung
+###### Art. 2 Geltungsbereich
 
-710.211
+<sup>1</sup> Für den vorläufigen Schutz von Landschaften, Naturschutzzonen, Naturschutzobjekten, Ortsbilder, Kultur- und Baudenkmälern sowie vor Naturgefahren ist der kantonale Richtplan[^3] massgebend. Für dessen Anpassung und Überarbeitung gelten die Ausführungsbestimmungen über das Verfahren für die kantonale Richtplanung gemäss Raumplanungsgesetz (Übergangsrecht)[^4].
 
-e. Bau- und Kulturdenkmäler:
-vorläufiges Inventar und Planeintragungen gemäss Richtplan,
-Sachbereich 222;
-f. Gefahrengebiete:
-Planeintragungen gemäss Richtplan, Sachbereich 132; für die
-Gefahrengebiete 132/1–5 legt das Baudepartement nach Anhörung der
-Gemeinde den Perimeter fallweise fest; die Gefahrengebiete in der
-Gemeinde Engelberg sind bereits durch kommunale Planungsmassnahmen festgelegt.
-Art. 4
+<sup>2</sup> Das Bewilligungsverfahren für bauliche Anlagen ausserhalb der Bauzonen richtet sich nach den bundesrechtlichen Vorschriften sowie diesen Ausführungsbestimmungen.
 
-Öffentlichkeit und Auflage der Pläne und Inventare
+<sup>3</sup> Diese Ausführungsbestimmungen regeln zudem die Besonderheiten im Bewilligungsverfahren für bauliche Anlagen in Schutzgebieten innerhalb der Bauzonen.
 
-1
+###### Art. 3 Pläne und Inventare
 
-Die Pläne und Inventare sind integrierende Bestandteile des kantonalen
-Richtplanes. Dieser ist öffentlich und kann bei den Gemeindekanzleien
-sowie dem Baudepartement eingesehen werden.
+<sup>1</sup> Für die Bezeichnung von vorläufigen Schutzgebieten und -objekten sind folgende Pläne und Inventare massgebend:
 
-2
+- a. Landschaften von nationaler und kantonaler Bedeutung: Inventare und Planeintragungen gemäss Richtplan, Sachbereiche 121 und 122;
+- b. Naturschutzzonen: Inventar und Planeintragungen gemäss Richtplan, Sachbereich 123;
+- c. Naturschutzobjekte: Inventar und Planeintragungen gemäss Richtplan, Sachbereich 124;
+- d. Schützenswerte Ortsbilder: Inventar und Planeintrag (Nr. 221/1–15) gemäss Richtplan, Sachbereich 221, Perimeter des Schutzbereiches analog Planeintrag im provisorischen Schutzgebietsplan vom 9. November 1972 (Ortsbild- und Umgebungsschutzgebiet);
+- e. Bau- und Kulturdenkmäler: vorläufiges Inventar und Planeintragungen gemäss Richtplan, Sachbereich 222;
+- f. Gefahrengebiete: Planeintragungen gemäss Richtplan, Sachbereich 132; für die Gefahrengebiete 132/1–5 legt das Baudepartement nach Anhörung der Gemeinde den Perimeter fallweise fest; die Gefahrengebiete in der Gemeinde Engelberg sind bereits durch kommunale Planungsmassnahmen festgelegt.
 
-Die Pläne und Inventare gemäss Art. 3 Bst. b, c, e und f dieser
-Ausführungsbestimmungen haben eigentümerverbindliche Wirkung und
-entsprechen
-sinngemäss
-Planungszonen
-gemäss
-Art. 27
-RPG
-beziehungsweise Art. 21 dieser Ausführungsbestimmungen. Diese Pläne
-und Inventare gelangen nach der Inkraftsetzung dieser Ausführungsbestimmungen während 30 Tagen zur öffentlichen Auflage. Der Rechtsschutz
-ist nach Art. 23 dieser Ausführungsbestimmungen gewährleistet.
-Art. 56
+###### Art. 4 Öffentlichkeit und Auflage der Pläne und Inventare
 
-II. Schutzbestimmungen
-Art. 67
+<sup>1</sup> Die Pläne und Inventare sind integrierende Bestandteile des kantonalen Richtplanes. Dieser ist öffentlich und kann bei den Gemeindekanzleien sowie dem Baudepartement eingesehen werden.
 
-Art. 7
+<sup>2</sup> Die Pläne und Inventare gemäss Art. 3 Bst. b, c, e und f dieser Ausführungsbestimmungen haben eigentümerverbindliche Wirkung und entsprechen sinngemäss Planungszonen gemäss Art. 27 RPG beziehungsweise Art. 21 dieser Ausführungsbestimmungen. Diese Pläne und Inventare gelangen nach der Inkraftsetzung dieser Ausführungsbestimmungen während 30 Tagen zur öffentlichen Auflage. Der Rechtsschutz ist nach Art. 23 dieser Ausführungsbestimmungen gewährleistet.
 
-Landschaften von nationaler und kantonaler Bedeutung
+###### Art. 5 \* …
 
-Bauliche Anlagen in Landschaften von nationaler und kantonaler Bedeutung
-haben den erhöhten Schutzanforderungen gemäss den im Richtplan
-genannten Kriterien zu genügen.
-Art. 8
+# 2. Schutzbestimmungen
 
-Naturschutzzonen
+###### Art. 6 \* …
 
-1
+###### Art. 7 Landschaften von nationaler und kantonaler Bedeutung
 
-In den Naturschutzzonen dürfen grundsätzlich keine baulichen Anlagen
-errichtet werden. Veränderungen (Bodenverbesserungen, Veränderungen
-des Wasserhaushaltes oder der Bewirtschaftung), welche den Schutzzielen
-widersprechen, sind untersagt.
+<sup>1</sup> Bauliche Anlagen in Landschaften von nationaler und kantonaler Bedeutung haben den erhöhten Schutzanforderungen gemäss den im Richtplan genannten Kriterien zu genügen.
 
-2
+###### Art. 8 Naturschutzzonen
 
-Ausnahmebewilligungen dürfen nur erteilt werden, wenn es das öffentliche
-Interesse gebietet.
-Art. 9
+<sup>1</sup> In den Naturschutzzonen dürfen grundsätzlich keine baulichen Anlagen errichtet werden. Veränderungen (Bodenverbesserungen, Veränderungen des Wasserhaushaltes oder der Bewirtschaftung), welche den Schutzzielen widersprechen, sind untersagt.
 
-Naturschutzobjekte
+<sup>2</sup> Ausnahmebewilligungen dürfen nur erteilt werden, wenn es das öffentliche Interesse gebietet.
 
-Die Naturschutzobjekte sind nach Möglichkeit in ihrem Bestand zu erhalten
-und vor störenden Einflüssen zu schützen. Der dem Objekt gemässe
-Charakter der Umgebung ist zu wahren. Vorgesehene Veränderungen am
-Objekt und an der Umgebung sind bewilligungspflichtig.
-Art. 10
+###### Art. 9 Naturschutzobjekte
 
-Schützenswerte Ortsbilder
+<sup>1</sup> Die Naturschutzobjekte sind nach Möglichkeit in ihrem Bestand zu erhalten und vor störenden Einflüssen zu schützen. Der dem Objekt gemässe Charakter der Umgebung ist zu wahren. Vorgesehene Veränderungen am Objekt und an der Umgebung sind bewilligungspflichtig.
 
-Bauliche Anlagen in den schützenswerten Ortsbildern haben den erhöhten
-Schutzanforderungen gemäss den im Richtplan genannten Kriterien zu
-genügen.
+###### Art. 10 Schützenswerte Ortsbilder
 
-AB zum BG über die Raumplanung
+<sup>1</sup> Bauliche Anlagen in den schützenswerten Ortsbildern haben den erhöhten Schutzanforderungen gemäss den im Richtplan genannten Kriterien zu genügen.
 
-Art. 11
+###### Art. 11 Bau- und Kulturdenkmäler
 
-710.211
+<sup>1</sup> Bauliche Veränderungen sowie der Abbruch von im Inventar enthaltenen Bau- und Kulturdenkmälern sind bewilligungspflichtig. Besondere Schutzmassnahmen sind im Bewilligungsverfahren festzulegen.
 
-Bau- und Kulturdenkmäler
+###### Art. 12 Gefahrengebiete
 
-Bauliche Veränderungen sowie der Abbruch von im Inventar enthaltenen
-Bau- und Kulturdenkmälern sind bewilligungspflichtig. Besondere
-Schutzmassnahmen sind im Bewilligungsverfahren festzulegen.
-Art. 12
+<sup>1</sup> In den Gefahrengebieten sind grundsätzlich keine baulichen Anlagen zulässig.
 
-Gefahrengebiete
+<sup>2</sup> Die Gemeinde kann innerhalb der Gefahrengebiete Zonen geringerer Gefährdung festlegen, in denen bauliche Anlagen bewilligt werden können, wenn die Sicherheit für Mensch und Tier gewährleistet ist. Nötigenfalls sind die Bewilligungen von baulichen Schutzmassnahmen abhängig zu machen.
 
-1
+<sup>3</sup> Die Ausscheidung in Zonen höherer und geringerer Gefährdung bedarf der Genehmigung des Regierungsrates.
 
-In den Gefahrengebieten sind grundsätzlich keine baulichen Anlagen
-zulässig.
+# 3. Zuständigkeiten und Verfahren
 
-2
+###### Art. 13 Bauliche Anlagen ausserhalb der Bauzonen
 
-Die Gemeinde kann innerhalb der Gefahrengebiete Zonen geringerer
-Gefährdung festlegen, in denen bauliche Anlagen bewilligt werden können,
-wenn die Sicherheit für Mensch und Tier gewährleistet ist. Nötigenfalls sind
-die Bewilligungen von baulichen Schutzmassnahmen abhängig zu machen.
+<sup>1</sup> … \*
 
-3
+<sup>2</sup> Das Baudepartement hat bei wesentlichen baulichen Anlagen in den Schutzgebieten (Landschaftsschutz, Naturschutz) und bei Gesuchen um Veränderungen an Bau- und Kulturdenkmälern über das Erziehungsdepartement die Stellungnahme der kantonalen Natur- und Heimatschutzkommission (Landschaftsschutzgebiete, Naturschutzzonen und Naturschutzobjekte) beziehungsweise der kantonalen Kulturpflegekommission (Bau- und Kulturdenkmäler und deren Umgebungsbereich) einzuholen.
 
-Die Ausscheidung in Zonen höherer und geringerer Gefährdung bedarf der
-Genehmigung des Regierungsrates.
+<sup>3</sup> Bei wesentlichen baulichen Anlagen im Gebiet ohne weitere Schutzbezeichnung kann das Baudepartement die Stellungnahme der kantonalen Natur- und Heimatschutzkommission einholen. Bei landwirtschaftlichen Bauten kann das Baudepartement beim Landwirtschaftsdepartement eine Stellungnahme einverlangen.
 
-III. Zuständigkeiten und Verfahren
-Art. 13
-1
+<sup>4</sup> Bei baulichen Anlagen in den Gefahrengebieten hat das Baudepartement beim Oberforstamt (Lawinengefährdung) beziehungsweise beim Tiefbauamt, Abteilung Wasserbau (Wassergefährdung), die Zulässigkeit des Vorhabens überprüfen zu lassen.
 
-Bauliche Anlagen ausserhalb der Bauzonen
+<sup>5</sup> Das Baudepartement hat den Raumplanungsentscheid gemäss Abs. 2 der kantonalen Natur- und Heimatschutzkommission beziehungsweise der kantonalen Kulturpflegekommission schriftlich mitzuteilen.
 
-...8
+###### Art. 14 Bauliche Anlagen in Schutzgebieten innerhalb der Bauzonen
 
-2
+<sup>1</sup> Für Bewilligungen von baulichen Anlagen in den Schutzgebieten innerhalb von Bauzonen ist die Baubewilligungsbehörde der Gemeinde zuständig.
 
-Das Baudepartement hat bei wesentlichen baulichen Anlagen in den
-Schutzgebieten (Landschaftsschutz, Naturschutz) und bei Gesuchen um
-Veränderungen an Bau- und Kulturdenkmälern über das Erziehungsdepartement die Stellungnahme der kantonalen Natur- und Heimatschutzkommission (Landschaftsschutzgebiete, Naturschutzzonen und Naturschutzobjekte) beziehungsweise der kantonalen Kulturpflegekommission (Bau- und
-Kulturdenkmäler und deren Umgebungsbereich) einzuholen.
+<sup>2</sup> In den Ortsbild- und Umgebungsschutzgebieten und bei Bau- und Kulturdenkmälern und deren Umgebung innerhalb der Bauzonen hat die Baubewilligungsbehörde für neue bauliche Anlagen und bei Veränderung bestehender baulicher Anlagen über das Erziehungsdepartement die Stellungnahme der kantonalen Kulturpflegekommission einzuholen.
 
-3
+<sup>3</sup> Die Baubewilligungsbehörde der Gemeinde hat den Entscheid über das Baugesuch der kantonalen Kulturpflegekommission schriftlich mitzuteilen.
 
-Bei wesentlichen baulichen Anlagen im Gebiet ohne weitere
-Schutzbezeichnung kann das Baudepartement die Stellungnahme der
-kantonalen Natur- und Heimatschutzkommission einholen. Bei landwirtschaftlichen Bauten kann das Baudepartement beim Landwirtschaftsdepartement eine Stellungnahme einverlangen.
+<sup>4</sup> Für Veränderungen an Naturschutzobjekten innerhalb von Bauzonen ist die Stellungnahme der kantonalen Natur- und Heimatschutzkommission einzuholen.
 
-4
+###### Art. 15–21 \* …
 
-Bei baulichen Anlagen in den Gefahrengebieten hat das Baudepartement
-beim Oberforstamt (Lawinengefährdung) beziehungsweise beim Tiefbauamt,
-Abteilung Wasserbau (Wassergefährdung), die Zulässigkeit des Vorhabens
-überprüfen zu lassen.
+# 4. Entschädigungen
 
-5
+###### Art. 22 Entschädigungen
 
-Das Baudepartement hat den Raumplanungsentscheid gemäss Abs. 2 der
-kantonalen Natur- und Heimatschutzkommission beziehungsweise der
-kantonalen Kulturpflegekommission schriftlich mitzuteilen.
-Art. 14
+<sup>1</sup> Führen die vorläufigen Schutzmassnahmen zu Eigentumsbeschränkungen, die einer Enteignung gleichkommen, so können Entschädigungsansprüche bei der Baubewilligungsbehörde geltend gemacht werden.
 
-Bauliche Anlagen in Schutzgebieten innerhalb der Bauzonen
+<sup>2</sup> Die Auszahlung von Entschädigungen bei Eigentumsbeschränkungen ist im Grundbuch anzumerken.
 
-1
+# 5. Rechtsschutz und Strafbestimmungen
 
-Für Bewilligungen von baulichen Anlagen in den Schutzgebieten innerhalb
-von Bauzonen ist die Baubewilligungsbehörde der Gemeinde zuständig.
+###### Art. 23 Rechtsschutz
 
-2
+<sup>1</sup> Betroffene, die ein schutzwürdiges Interesse nachweisen, können während der Auflagefrist der Pläne und Inventare gemäss Art. 4 Abs. 2 dieser Ausführungsbestimmungen gegen diese beim Regierungsrat Einsprache erheben. Den Einsprachen kommt keine aufschiebende Wirkung zu.
 
-In den Ortsbild- und Umgebungsschutzgebieten und bei Bau- und
-Kulturdenkmälern und deren Umgebung innerhalb der Bauzonen hat die
-Baubewilligungsbehörde für neue bauliche Anlagen und bei Veränderung
-bestehender baulicher Anlagen über das Erziehungsdepartement die
-Stellungnahme der kantonalen Kulturpflegekommission einzuholen.
+<sup>2</sup> Gegen Verfügungen der ordentlichen Baubewilligungsbehörden und des Baudepartementes kann innert 20 Tagen beim Regierungsrat Beschwerde eingereicht werden.
 
-3
+<sup>3</sup> Sofern kein anderes kantonales Rechtsmittel gegeben ist, kann innert 20 Tagen beim Regierungsrat gegen Verfügungen und Nutzungspläne gemäss Art. 33 Abs. 2 RPG Einsprache erhoben werden.
 
-Die Baubewilligungsbehörde der Gemeinde hat den Entscheid über das
-Baugesuch der kantonalen Kulturpflegekommission schriftlich mitzuteilen.
+<sup>4</sup> Zur Wahrung öffentlicher Interessen sind im Bewilligungsverfahren nach Art. 24 RPG beziehungsweise Art. 13 dieser Ausführungsbestimmungen auch die Baubewilligungsbehörden sowie die Vereinigungen des Natur- und Landschaftsschutzes nach Art. 37 Abs. 2 der kantonalen Naturschutzverordnung beschwerdeberechtigt. \*
 
-4
+<sup>5</sup> Zur Wahrung öffentlicher Interessen sind im Bewilligungsverfahren nach Art. 14 dieser Ausführungsbestimmungen auch die Vereinigungen des Heimatschutzes nach Art. 29 der kantonalen Denkmalschutzverordnung beschwerdeberechtigt. \*
 
-Für Veränderungen an Naturschutzobjekten innerhalb von Bauzonen ist die
-Stellungnahme der kantonalen Natur- und Heimatschutzkommission
-einzuholen.
+###### Art. 24 Strafbestimmungen, Ersatzvornahme
 
-AB zum BG über die Raumplanung
+<sup>1</sup> Zuwiderhandlungen gegen diese Ausführungsbestimmungen und die sich darauf stützenden Verfügungen werden nach den allgemeinen Bestimmungen des kantonalen Strafrechts mit Busse bestraft. \*
 
-710.211
+<sup>2</sup> Der Gemeinderat hat vorschriftswidrige bauliche Ausführungen sofort einstellen zu lassen. Der Baubewilligungspflichtige hat auf seine Kosten den vorschriftswidrigen Zustand zu beseitigen. In raumplanerischen Belangen übt auch das Baudepartement die Aufsichtsfunktion aus.
 
-Art. 15 bis Art. 219
+<sup>3</sup> Kommt der Fehlbare innert der ihm von der Behörde gesetzten Frist der Pflicht zur Beseitigung des rechtswidrigen Zustandes nicht nach, so lässt der Gemeinderat oder allenfalls das Baudepartement die notwendigen Arbeiten durch einen Dritten vornehmen; die Kosten der Ersatzvornahme hat der Pflichtige zu tragen.
 
-IV. Entschädigungen
-Art. 22
+# 6. Übergangs- und Schlussbestimmungen
 
-Entschädigungen
+###### Art. 25 Aufhebung bisherigen Rechts
 
-1
+<sup>1</sup> Die Ausführungsbestimmungen zum Bundesgesetz über die Raumplanung (Übergangsrecht) vom 11. Dezember 1979[^5] werden aufgehoben.
 
-Führen die vorläufigen Schutzmassnahmen zu Eigentumsbeschränkungen,
-die einer Enteignung gleichkommen, so können Entschädigungsansprüche
-bei der Baubewilligungsbehörde geltend gemacht werden.
+###### Art. 26 Inkrafttreten
 
-2
+<sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Januar 1988 in Kraft.
 
-Die Auszahlung von Entschädigungen bei Eigentumsbeschränkungen ist
-im Grundbuch anzumerken.
+<sup>2</sup> Im Zeitpunkt des Inkrafttretens dieser Ausführungsbestimmungen hängige Gesuche sind entsprechend dem Verfahren dieser Bestimmungen zu behandeln.
 
-V. Rechtsschutz und Strafbestimmungen
-Art. 23
+**Informationen zum Erlass**
 
-Rechtsschutz
+Ursprüngliche Fundstelle: OGS 1989, 53
 
-1
+geändert durch
 
-Betroffene, die ein schutzwürdiges Interesse nachweisen, können während
-der Auflagefrist der Pläne und Inventare gemäss Art. 4 Abs. 2 dieser
-Ausführungsbestimmungen gegen diese beim Regierungsrat Einsprache
-erheben. Den Einsprachen kommt keine aufschiebende Wirkung zu.
+- die Naturschutzverordnung vom 30. März 1990, in Kraft seit 1. Januar 1991 (OGS 1991, 4),
+- die Denkmalschutzverordnung vom 30. März 1990, in Kraft seit 1. November 1990 (OGS 1991, 5),
+- die Verordnung zum Baugesetz vom 7. Juli 1994, in Kraft seit 1. September 1994 (OGS 1995, 23),
+- den Nachtrag vom 19. Dezember 2006, in Kraft seit 1. Januar 2007 (OGS 2006, 94)
 
-2
+OGS 1989, 53
 
-Gegen Verfügungen der ordentlichen Baubewilligungsbehörden und des
-Baudepartementes kann innert 20 Tagen beim Regierungsrat Beschwerde
-eingereicht werden.
+# Änderungstabelle - Nach Beschluss
 
-3
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 22.12.1987 | 01.01.1988 | Erlass | Erstfassung | OGS 1989, 53 |
+| 30.03.1990 | 01.01.1991 | Art. 23 Abs. 4 | geändert | OGS 1991, 4 |
+| 30.03.1990 | 01.11.1990 | Art. 23 Abs. 5 | eingefügt | OGS 1991, 5 |
+| 07.07.1994 | 01.09.1994 | Art. 5 | aufgehoben | OGS 1995, 23 |
+| 07.07.1994 | 01.09.1994 | Art. 6 | aufgehoben | OGS 1995, 23 |
+| 07.07.1994 | 01.09.1994 | Art. 13 Abs. 1 | aufgehoben | OGS 1995, 23 |
+| 07.07.1994 | 01.09.1994 | Art. 15 | aufgehoben | OGS 1995, 23 |
+| 07.07.1994 | 01.09.1994 | Art. 16 | aufgehoben | OGS 1995, 23 |
+| 07.07.1994 | 01.09.1994 | Art. 17 | aufgehoben | OGS 1995, 23 |
+| 07.07.1994 | 01.09.1994 | Art. 18 | aufgehoben | OGS 1995, 23 |
+| 07.07.1994 | 01.09.1994 | Art. 19 | aufgehoben | OGS 1995, 23 |
+| 07.07.1994 | 01.09.1994 | Art. 20 | aufgehoben | OGS 1995, 23 |
+| 07.07.1994 | 01.09.1994 | Art. 21 | aufgehoben | OGS 1995, 23 |
+| 19.12.2006 | 01.01.2007 | Art. 24 Abs. 1 | geändert | OGS 2006, 94 |
 
-Sofern kein anderes kantonales Rechtsmittel gegeben ist, kann innert 20
-Tagen beim Regierungsrat gegen Verfügungen und Nutzungspläne gemäss
-Art. 33 Abs. 2 RPG Einsprache erhoben werden.
+# Änderungstabelle - Nach Artikel
 
-4
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.12.1987 | 01.01.1988 | Erstfassung | OGS 1989, 53 |
+| Art. 5 | 07.07.1994 | 01.09.1994 | aufgehoben | OGS 1995, 23 |
+| Art. 6 | 07.07.1994 | 01.09.1994 | aufgehoben | OGS 1995, 23 |
+| Art. 13 Abs. 1 | 07.07.1994 | 01.09.1994 | aufgehoben | OGS 1995, 23 |
+| Art. 15 | 07.07.1994 | 01.09.1994 | aufgehoben | OGS 1995, 23 |
+| Art. 16 | 07.07.1994 | 01.09.1994 | aufgehoben | OGS 1995, 23 |
+| Art. 17 | 07.07.1994 | 01.09.1994 | aufgehoben | OGS 1995, 23 |
+| Art. 18 | 07.07.1994 | 01.09.1994 | aufgehoben | OGS 1995, 23 |
+| Art. 19 | 07.07.1994 | 01.09.1994 | aufgehoben | OGS 1995, 23 |
+| Art. 20 | 07.07.1994 | 01.09.1994 | aufgehoben | OGS 1995, 23 |
+| Art. 21 | 07.07.1994 | 01.09.1994 | aufgehoben | OGS 1995, 23 |
+| Art. 23 Abs. 4 | 30.03.1990 | 01.01.1991 | geändert | OGS 1991, 4 |
+| Art. 23 Abs. 5 | 30.03.1990 | 01.11.1990 | eingefügt | OGS 1991, 5 |
+| Art. 24 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | OGS 2006, 94 |
 
-Zur Wahrung öffentlicher Interessen sind im Bewilligungsverfahren nach
-Art. 24 RPG beziehungsweise Art. 13 dieser Ausführungsbestimmungen
-auch die Baubewilligungsbehörden sowie die Vereinigungen des Natur- und
-Landschaftsschutzes nach Art. 37 Abs. 2 der kantonalen Naturschutzverordnung beschwerdeberechtigt.10
-
-5
-
-Zur Wahrung öffentlicher Interessen sind im Bewilligungsverfahren nach
-Art. 14 dieser Ausführungsbestimmungen auch die Vereinigungen des
-Heimatschutzes nach Art. 29 der kantonalen Denkmalschutzverordnung
-beschwerdeberechtigt.11
-
-Art. 24
-
-Strafbestimmungen, Ersatzvornahme
-
-1
-
-Zuwiderhandlungen gegen diese Ausführungsbestimmungen und die sich
-darauf stützenden Verfügungen werden nach den allgemeinen
-Bestimmungen des kantonalen Strafrechts mit Haft oder Busse bestraft.
-
-2
-
-Der Gemeinderat hat vorschriftswidrige bauliche Ausführungen sofort
-einstellen zu lassen. Der Baubewilligungspflichtige hat auf seine Kosten den
-vorschriftswidrigen Zustand zu beseitigen. In raumplanerischen Belangen
-übt auch das Baudepartement die Aufsichtsfunktion aus.
-
-3
-
-Kommt der Fehlbare innert der ihm von der Behörde gesetzten Frist der
-Pflicht zur Beseitigung des rechtswidrigen Zustandes nicht nach, so lässt der
-Gemeinderat oder allenfalls das Baudepartement die notwendigen Arbeiten
-durch einen Dritten vornehmen; die Kosten der Ersatzvornahme hat der
-Pflichtige zu tragen.
-
-AB zum BG über die Raumplanung
-
-710.211
-
-VI. Übergangs- und Schlussbestimmungen
-Art. 25
-
-Aufhebung bisherigen Rechts
-
-Die Ausführungsbestimmungen zum Bundesgesetz über die Raumplanung
-(Übergangsrecht) vom 11. Dezember 197912 werden aufgehoben.
-Art. 26
-1
-
-Inkrafttreten
-
-Diese Ausführungsbestimmungen treten am 1. Januar 1988 in Kraft.
-
-2
-
-Im Zeitpunkt des Inkrafttretens dieser Ausführungsbestimmungen hängige
-Gesuche sind entsprechend dem Verfahren dieser Bestimmungen zu
-behandeln.
-
-1
-
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-
-LB XX, 125; geändert durch die Naturschutzverordnung vom 30. März 1990, in Kraft
-seit 1. Januar 1991 (LB XXI, 13), die Denkmalschutzverordnung vom 30. März 1990, in
-Kraft seit 1. November 1990 (LB XXI, 27), und die Verordnung zum Baugesetz vom
-7. Juli 1994, in Kraft seit 1. September 1994 (LB XXIII, 88)
-SR 700
-SR 700
-Vom Regierungsrat erlassen am 14. April 1987; vom Kantonsrat genehmigt am 21. Mai
-1987; vom Bundesrat genehmigt am 25. November 1987
-LB XIX, 16; aufgehoben durch Art. 40 Bst. c der Verordnung zum Baugesetz vom
-7. Juli 1994
-Aufgehoben durch Art. 40 Bst. b der Verordnung zum Baugesetz vom 7. Juli 1994
-Aufgehoben durch Art. 40 Bst. b der Verordnung zum Baugesetz vom 7. Juli 1994
-Aufgehoben durch Art. 40 Bst. b der Verordnung zum Baugesetz vom 7. Juli 1994
-Aufgehoben durch Art. 40 Bst. b der Verordnung zum Baugesetz vom 7. Juli 1994
-Geändert durch Art. 41 Abs. 2 der Naturschutzverordnung vom 30. März 1990
-Eingefügt durch Art. 33 Abs. 2 der Denkmalschutzverordnung vom 30. März 1990
-LB XVII, 215
+[^1]: SR 700
+[^2]: SR 700
+[^3]: Vom Regierungsrat erlassen am 14. April 1987, vom Kantonsrat genehmigt am 21. Mai 1987, vom Bundesrat genehmigt am 25. November 1987
+[^4]: OGS 1986, 8; aufgehoben durch Art. 40 Bst. c der Verordnung zum Baugesetz vom 7. Juli 1994
+[^5]: OGS 1980, 35
