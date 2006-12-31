@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/701"
 title: "Ordonnance du 27 octobre 2004 sur l'établissement de documents de voyage pour étrangers (ODV)"
 short: "ODV"
 lang: "fr"
-version: "2004-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/701/20041201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-701-20041201-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/701/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-701-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ pour étrangers
 143.5
 
 (ODV)
-du 27 octobre 2004 (Etat le 23 novembre 2004)
+du 27 octobre 2004 (Etat le 12 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 25, al. 1, let. a, de la loi fédérale du 26 mars 1931 sur le séjour et
@@ -31,14 +31,14 @@ Art. 1
 
 Compétence
 
-1 L’Office fédéral des réfugiés (ODR) est compétent pour établir des documents de
+1 L’Office fédéral des migrations (ODM)5 est compétent pour établir des documents
 
-voyage et des visas de retour pour étrangers.
+de voyage et des visas de retour pour étrangers.
 Art. 2
 
 Documents de voyage
 
-L’ODR établit les documents de voyage suivants:
+L’ODM établit les documents de voyage suivants:
 a.
 
 titres de voyage pour réfugiés;
@@ -59,10 +59,8 @@ Art. 3
 
 Titre de voyage pour réfugiés
 
-A droit à un titre de voyage pour réfugiés selon la Convention du 28 juillet 1951 relative au statut des réfugiés:
-a.
-
-tout étranger reconnu comme réfugié par la Suisse;
+A droit à un titre de voyage pour réfugiés selon la Convention du 28 juillet 1951
+relative au statut des réfugiés:
 
 RO 2004 4577
 1
@@ -73,6 +71,10 @@ RS 142.31
 RS 0.142.30
 4
 RS 0.142.40
+5
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette modification dans tout le présent texte.
 
 1
 
@@ -80,12 +82,16 @@ RS 0.142.40
 
 Droit de cité. Etablissement. Séjour
 
+a.
+
+tout étranger reconnu comme réfugié par la Suisse;
+
 b.
 
 tout étranger reconnu comme réfugié par un autre Etat selon la Convention
 du 28 juillet 1951 relative au statut des réfugiés, pour autant que le transfert
 de responsabilité au sens de l’art. 2 de l’Accord européen du 16 octobre
-1980 sur le transfert de la responsabilité à l’égard des réfugiés5 ait eu lieu.
+1980 sur le transfert de la responsabilité à l’égard des réfugiés6 ait eu lieu.
 
 Art. 4
 
@@ -130,21 +136,27 @@ c.
 
 pour les excursions scolaires transfrontalières.
 
-3 Sont considérés comme membres de la famille au sens de l’al. 2 let. a, les parents,
+3 Sont considérés comme membres de la famille au sens de l’al. 2, let. a, les parents,
 
-les frères et sœurs, les époux et leurs enfants. Les personnes qui font durablement
-ménage commun sont assimilées aux époux.
+les frères et sœurs, les époux et leurs enfants. Les partenaires enregistrés et les
+personnes vivant en concubinage de manière durable jouissent du même statut que
+les époux.7
 4 Un visa de retour est établi pour une personne admise à titre provisoire pour les
 
 raisons évoquées à l’al. 2 si elle possède un document de voyage émis par son Etat
-d’origine ou de provenance. L’art. 13 de l’ordonnance du 14 janvier 1998 concernant l’entrée et la déclaration d’arrivée des étrangers6 n’est pas applicable.
+d’origine ou de provenance. L’art. 13 de l’ordonnance du 14 janvier 1998 concernant l’entrée et la déclaration d’arrivée des étrangers8 n’est pas applicable.
 
-5
 6
+7
+
+8
 
 2
 
 RS 0.142.305
+Nouvelle teneur selon le ch. I 5 de l'O du 15 nov. 2006 sur les modifications dans le
+domaine des migrations en relation avec la loi sur le partenariat, en vigueur depuis le
+1er janv. 2007 (RO 2006 4869).
 RS 142.211
 
 Etablissement de documents de voyage pour étrangers
@@ -180,7 +192,7 @@ qu’il est impossible d’obtenir pour lui des documents de voyage.
 
 qu’ils prennent contact avec les autorités compétentes de leur Etat d’origine ou de
 provenance.
-3 La condition de sans papiers est constatée par l’ODR dans le cadre de l’examen de
+3 La condition de sans papiers est constatée par l’ODM dans le cadre de l’examen de
 
 la demande.
 Art. 8
@@ -189,9 +201,9 @@ Dépôt des documents de voyage étrangers
 
 1 L’étranger qui demande l’établissement d’un document de voyage doit déposer
 
-auprès de l’ODR tous les documents de voyage établis par des autorités étrangères et
-les documents tenant lieu de passeport qu’il possède.
-2 L’ODR remet à l’étranger les documents de voyage déposés en échange du docu-
+auprès de l’ODM tous les documents de voyage établis par des autorités étrangères
+et les documents tenant lieu de passeport qu’il possède.
+2 L’ODM remet à l’étranger les documents de voyage déposés en échange du docu-
 
 ment de voyage suisse.
 Art. 9
@@ -245,9 +257,9 @@ ou à un seul retour.
 établis pour les enfants étrangers n’ayant pas encore trois ans au moment de
 l’établissement du document est limitée à trois ans.
 3 La durée de validité du visa de retour est d’un an au maximum.
-4 Dans des cas particuliers, l’ODR peut fixer une durée de validité plus courte, no-
+4 Dans des cas particuliers, l’ODM peut fixer une durée de validité plus courte,
 
-tamment lorsque l’étranger possède une autorisation de séjour annuelle ou compte
+notamment lorsque l’étranger possède une autorisation de séjour annuelle ou compte
 élire domicile dans un autre Etat.
 5 La
 
@@ -261,18 +273,17 @@ Procédure
 
 pour y déposer sa demande d’établissement d’un document de voyage. S’il demande
 un nouveau document de voyage en remplacement d’un document périmé, il doit
-remettre ce dernier au service cantonal des étrangers, qui le transmet à l’ODR.
+remettre ce dernier au service cantonal des étrangers, qui le transmet à l’ODM.
 2 Dans la mesure du possible, la demande doit être déposée au service cantonal des
 
 étrangers six semaines avant l’échéance de la durée de validité du document ou le
 voyage prévu.
-3 Le service cantonal des étrangers transmet la demande à l’ODR, accompagnée de
+3 Le service cantonal des étrangers transmet la demande à l’ODM, accompagnée de
 
 son avis.
-4 L’ODR établit les documents de voyage. Il peut, dans des cas particuliers, autoriser
+4 L’ODM établit les documents de voyage. Il peut, dans des cas particuliers, autori-
 
-les représentations suisses à l’étranger à délivrer un document de voyage supplétif
-permettant à son titulaire d’entrer ou de revenir en Suisse.
+ser les représentations suisses à l’étranger à délivrer un document de voyage supplétif permettant à son titulaire d’entrer ou de revenir en Suisse.
 Art. 12
 
 Archivage et destruction des documents
@@ -281,8 +292,8 @@ Archivage et destruction des documents
 
 peuvent pas être remis à l’étranger concerné ou qui n’ont pas été retirés, ainsi que
 ceux qui ont été restitués, sont proposés aux Archives fédérales pour archivage. Sous
-réserve de l’al. 2, l’ODR détruit les documents déclarés sans valeur archivistique par
-les Archives fédérales.
+réserve de l’al. 2, l’ODM détruit les documents déclarés sans valeur archivistique
+par les Archives fédérales.
 2 Le titulaire du document ou les parents d’une personne décédée peuvent, sur
 
 demande, conserver les documents de voyage restitués, après qu’ils ont été mis hors
@@ -297,7 +308,7 @@ Art. 13
 
 Refus
 
-1 L’ODR refuse d’établir un document de voyage ou un visa de retour lorsque:
+1 L’ODM refuse d’établir un document de voyage ou un visa de retour lorsque:
 
 a.
 
@@ -330,7 +341,7 @@ signalés dans le système de recherches informatisées de police (RIPOL).
 
 2 Si une expertise ou un jugement établit que l’étranger a contrefait ou falsifié un
 
-document de voyage ou qu’il a laissé un tiers non autorisé s’en servir, l’ODR refuse
+document de voyage ou qu’il a laissé un tiers non autorisé s’en servir, l’ODM refuse
 d’établir pour lui un nouveau document de voyage ou un visa de retour pendant une
 période de deux ans au maximum.
 Art. 14
@@ -344,7 +355,7 @@ par vol ou destruction complète.
 
 local dès qu’il la constate. Si la perte survient à l’étranger, il doit en outre la signaler
 à la représentation diplomatique ou consulaire suisse compétente. Celle-ci transmet
-la déclaration de perte à l’ODR.
+la déclaration de perte à l’ODM.
 3 L’étranger doit spontanément restituer le document de voyage déclaré perdu dès
 
 qu’il entre à nouveau en sa possession.
@@ -359,7 +370,7 @@ le poste de police local compétent, si la perte survient en Suisse;
 b.
 
 l’Office fédéral de la police (fedpol) à la suite de la déclaration de perte
-transmise par l’ODR, si la perte survient à l’étranger.
+transmise par l’ODM, si la perte survient à l’étranger.
 
 5
 
@@ -381,7 +392,7 @@ Art. 16
 
 Retrait
 
-1 L’ODR retire un document de voyage suisse:
+1 L’ODM retire un document de voyage suisse:
 
 a.
 
@@ -411,9 +422,9 @@ lorsqu’une expertise ou un jugement établit que le titulaire a contrefait ou
 falsifié le document de voyage, ou qu’il a laissé des tiers non autorisés s’en
 servir.
 
-2 Les documents de voyage retirés doivent être restitués à l’ODR dans les 30 jours.
+2 Les documents de voyage retirés doivent être restitués à l’ODM dans les 30 jours.
 
-Passé ce délai, les documents retirés mais non restitués sont considérés comme perdus. L’ODR annonce leur perte à fedpol pour qu’il procède à leur saisie dans le système RIPOL.
+Passé ce délai, les documents retirés mais non restitués sont considérés comme perdus. L’ODM annonce leur perte à fedpol pour qu’il procède à leur saisie dans le système RIPOL.
 Art. 17
 
 Emoluments
@@ -442,7 +453,7 @@ francs
 45
 22
 
-3 L’ODR perçoit un émolument forfaitaire de 100 francs par document en cas de
+3 L’ODM perçoit un émolument forfaitaire de 100 francs par document en cas de
 
 perte ou si le document de voyage est devenu inutilisable.
 
@@ -452,45 +463,49 @@ Etablissement de documents de voyage pour étrangers
 
 143.5
 
-4 S’il doit mener des investigations approfondies à l’étranger, l’ODR facture les frais
+4 S’il doit mener des investigations approfondies à l’étranger, l’ODM facture les
 
-effectifs correspondants. Le tarif de ces émoluments est régi par l’ordonnance du
-28 janvier 2004 sur les émoluments à percevoir par les représentations diplomatiques et consulaires suisses7.
+frais effectifs correspondants. Le tarif de ces émoluments est régi par l’ordonnance
+du 28 janvier 2004 sur les émoluments à percevoir par les représentations diplomatiques et consulaires suisses9.
 5 Les autorités cantonales de police des étrangers peuvent percevoir un émolument
 
 de 20 francs au maximum pour couvrir leurs dépenses.
-6 Les personnes qui ne disposent pas de moyens suffisants pour subvenir à leurs be-
+6 ...10
 
-soins peuvent être exemptées, sur demande, du paiement des émoluments. La requête doit être motivée et accompagnée des moyens de preuve requis.
-Art. 18
-
-Débours
-
-Les débours liés à l’envoi et à l’emballage d’un document de voyage font l’objet
-d’une facture séparée.
+Art. 1811
 Art. 19
 
 Encaissement des émoluments et des débours
 
 Les émoluments sont perçus en même temps que les débours, dès que la demande
 est approuvée.
+Art. 19a12
+
+Applicabilité de l’ordonnance générale sur les émoluments
+
+Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments13 s’appliquent dans la mesure où la présente ordonnance ne prévoit pas de
+réglementation particulière.
 Art. 20
 
 Production des documents de voyage
 
-L’ODR peut déléguer, partiellement ou intégralement, la production des documents
+L’ODM peut déléguer, partiellement ou intégralement, la production des documents
 de voyage à l’Office fédéral des constructions et de la logistique (OFCL).
 Art. 21
 
 Documents de voyage: système d’information
 
-1 L’ODR exploite un système d’information en vue de l’établissement des docu-
+1 L’ODM exploite un système d’information en vue de l’établissement des docu-
 
 ments de voyage suisses et des visas de retour pour étrangers (ISR) visés aux
 art. 2 à 6.
 2 L’ISR contient les données suivantes:
 
-7
+9
+10
+11
+12
+13
 
 a.
 
@@ -504,6 +519,20 @@ b.
 les données relatives à la demande, telles que la date de dépôt et la décision
 correspondante;
 
+[RO 2004 815. RO 2006 5321 art. 13]. Voir actuellement l'O du 29 nov. 2006
+(RS 191.11).
+Abrogé par le ch. I de l’O du 5 juillet 2006, avec effet au 1er janv. 2007 (RO 2006 3369).
+Abrogé par le ch. I de l’O du 5 juillet 2006, avec effet au 1er janv. 2007 (RO 2006 3369).
+Introduit par le ch. I de l’O du 5 juillet 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 3369).
+RS 172.041.1
+
+7
+
+143.5
+
+Droit de cité. Etablissement. Séjour
+
 c.
 
 les données relatives au document de voyage, telles que la date d’établissement et la durée de validité;
@@ -512,14 +541,6 @@ d.
 
 la signature et le nom du représentant légal, lorsque la demande concerne un
 étranger mineur ou interdit;
-
-RS 191.11
-
-7
-
-143.5
-
-Droit de cité. Etablissement. Séjour
 
 e.
 
@@ -534,14 +555,15 @@ les données relatives aux documents perdus au sens de l’art. 14.
 3 Pour vérifier si l’étranger fait l’objet d’un mandat de détention selon l’art. 13, al. 1,
 
 let. e, une recherche est automatiquement lancée dans le système RIPOL.
-4 Les collaborateurs de l’ODR chargés de l’établissement des documents de voyage
+4 Les collaborateurs de l’ODM chargés de l’établissement des documents de voyage
 
-suisses et des visas de retour traitent les données saisies par l’ODR conformément à
+suisses et des visas de retour traitent les données saisies par l’ODM conformément à
 l’al. 2. L’autorisation de consulter ou de traiter les données est réglée dans l’annexe.
-5 L’ODR peut permettre aux autorités ci-après d’accéder, par une procédure d’appel,
+5 L’ODM
 
-aux données selon l’annexe qu’il a saisies conformément à l’al. 2, pour autant
-qu’elles en aient besoin pour l’accomplissement de leurs tâches légales:
+peut permettre aux autorités ci-après d’accéder, par une procédure
+d’appel, aux données selon l’annexe qu’il a saisies conformément à l’al. 2, pour
+autant qu’elles en aient besoin pour l’accomplissement de leurs tâches légales:
 a.
 
 l’OFCL pour la production des documents de voyage;
@@ -560,13 +582,13 @@ de perte de documents de voyage.
 6 Les
 
 données qui ne sont plus nécessaires en permanence sont proposées aux
-Archives fédérales pour archivage. L’ODR détruit les données déclarées sans valeur
+Archives fédérales pour archivage. L’ODM détruit les données déclarées sans valeur
 archivistique par les Archives fédérales.
 Art. 22
 
 Protection des données
 
-1 Tout étranger peut demander par écrit à l’ODR si des données le concernant sont
+1 Tout étranger peut demander par écrit à l’ODM si des données le concernant sont
 
 traitées dans le système d’information ISR.
 2 Les renseignements sont fournis par écrit et gratuitement. Ils comprennent toutes
@@ -574,20 +596,11 @@ traitées dans le système d’information ISR.
 les données sur l’étranger qui sont enregistrées dans le système d’information.
 3 Le refus, la restriction et le report de la communication des renseignements sont
 
-régis par l’art. 9 de la loi du 19 juin 1992 sur la protection des données (LPD)8.
+régis par l’art. 9 de la loi du 19 juin 1992 sur la protection des données (LPD)14.
 4 Toute personne peut demander la rectification des données inexactes la concernant.
 5 Les autres droits des intéressés sont régis par l’art. 25 LPD.
 
-Art. 23
-
-Documents de secours
-
-1 Lorsque, en raison d’une interruption de la production à l’OFCL, la production de
-
-documents de voyage est impossible pour une durée prolongée, l’ODR peut, à titre
-exceptionnel, établir gratuitement un autre document de voyage approprié (document de secours).
-
-8
+14
 
 8
 
@@ -595,38 +608,47 @@ RS 235.1
 
 Etablissement de documents de voyage pour étrangers
 
+Art. 23
+
 143.5
 
+Documents de secours
+
+1 Lorsque, en raison d’une interruption de la production à l’OFCL, la production de
+
+documents de voyage est impossible pour une durée prolongée, l’ODM peut, à titre
+exceptionnel, établir gratuitement un autre document de voyage approprié (document de secours).
 2 Il y a lieu de mentionner dans le document de secours quel document de voyage il
 
 remplace.
 3 Un document de secours établi en lieu et place d’un titre de voyage pour réfugiés
 
 ne permet pas à son titulaire de voyager dans son Etat d’origine ou de provenance.
-4 L’ODR informe les titulaires d’un document de secours de la reprise de la produc-
+4 L’ODM informe les titulaires d’un document de secours de la reprise de la produc-
 
 tion de documents de voyage. Contre remise du document de secours, il leur remet
 un document de voyage.
-5 Les dispositions concernant le refus, la perte, le remplacement et le retrait de do-
+5 Les dispositions concernant le refus, la perte, le remplacement et le retrait de
 
-cuments de voyage s’appliquent par analogie au document de secours.
+documents de voyage s’appliquent par analogie au document de secours.
 Art. 24
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 11 août 1999 sur la remise de documents de voyage à des étrangers9 est abrogée.
+L’ordonnance du 11 août 1999 sur la remise de documents de voyage à des étrangers15 est abrogée.
 Art. 25
 
 Dispositions transitoires
 
-Les procédures d’établissement de documents de voyage pendantes à l’entrée en vigueur de la présente ordonnance sont régies par le nouveau droit.
+Les procédures d’établissement de documents de voyage pendantes à l’entrée en
+vigueur de la présente ordonnance sont régies par le nouveau droit.
 Art. 26
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er décembre 2004.
 
-9
+15
 
 [RO 1999 2368]
 
@@ -642,11 +664,12 @@ Annexe
 Autorisation de consulter ou de traiter des données enregistrées
 dans le système d’information ISR
 Les données reportées dans le tableau ci-après sont réparties en deux catégories: d’une
-part, les données visibles sur les documents de voyage (I. Données figurant sur les documents de voyage), d’autre part, les données enregistrées uniquement dans la banque
-de données (II. Données supplémentaires dans la banque de données).
+part, les données visibles sur les documents de voyage (I. Données figurant sur les
+documents de voyage), d’autre part, les données enregistrées uniquement dans la
+banque de données (II. Données supplémentaires dans la banque de données).
 C = consultation; T = traitement et consultation
 
-ODR Lecteur
+ODM Lecteur
 
 OFCL
 
@@ -656,11 +679,11 @@ Postes de police cant.
 
 Canton
 
-ODR Utilisateur
+ODM Utilisateur
 
 Confédération
 
-ODR Admin
+ODM Admin
 
 Nom du champ de données
 
@@ -842,7 +865,7 @@ I. Données figurant sur les documents de voyage
 
 Etablissement de documents de voyage pour étrangers
 
-ODR Lecteur
+ODM Lecteur
 
 OFCL
 
@@ -852,11 +875,11 @@ Postes de police cant.
 
 Canton
 
-ODR Utilisateur
+ODM Utilisateur
 
 Confédération
 
-ODR Admin
+ODM Admin
 
 Nom du champ de données
 
@@ -1129,20 +1152,20 @@ II. Données supplémentaires dans la banque de données
 Droit de cité. Etablissement. Séjour
 
 Abréviations
-ODR Admin
+ODM Admin
 
-Office fédéral des réfugiés, direction de la Section Suisse
+Office fédéral des migrations, direction de la Section Suisse
 alémanique 2 de la Division Séjour et retour
-(section compétente de l’Office fédéral des réfugiés en vertu de
+(section compétente de l’Office fédéral des migrations en vertu de
 l’art. 1 ODV)
-ODR Utilisateur Office fédéral des réfugiés, collaborateurs de la Section Suisse
+ODM Utilisateur Office fédéral des migrations, collaborateurs de la Section Suisse
 alémanique 2 de la Division Séjour et retour
-(section compétente de l’Office fédéral des réfugiés en vertu des
-art. 1 et 21, al. 4, ODV)
-ODR Lecteur
-Office fédéral des réfugiés, collaborateurs de la Division Séjour
-et retour (section compétente de l’Office fédéral des réfugiés en
-vertu de l’art. 1 ODV)
+(section compétente de l’Office fédéral des migrations en vertu
+des art. 1 et 21, al. 4, ODV)
+ODM Lecteur
+Office fédéral des migrations, collaborateurs de la Division
+Séjour et retour (section compétente de l’Office fédéral des
+migrations en vertu de l’art. 1 ODV)
 OFCL
 Office fédéral des constructions et de la logistique, chargé de
 produire les documents (cf. art. 21, al. 5, let. a, ODV)
