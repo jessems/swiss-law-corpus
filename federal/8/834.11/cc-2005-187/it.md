@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Ordinanza del 24 novembre 2004 sulle indennità di perdita di guadagno (OIPG)"
 short: "OIPG"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20050701-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ indennità di perdita di guadagno
 834.11
 
 (OIPG)
-del 24 novembre 2004 (Stato 15 marzo 2005)
+del 24 novembre 2004 (Stato 17 ottobre 2006)
 
 Il Consiglio federale svizzero,
-visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale del
-diritto delle assicurazioni sociali (LPGA);
+visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale
+del diritto delle assicurazioni sociali (LPGA);
 visto l’articolo 34 capoverso 3 della legge federale del 25 settembre 19522
 sulle indennità di perdita di guadagno (LIPG);
 ordina:
@@ -631,9 +631,9 @@ quali la madre avente diritto ha esercitato un’attività lucrativa in uno Stat
 RS 0.142.112.681
 Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità
 di applicazione del regolamento (CEE) n. 1408/71, GU L 74 del 27 mar. 1972, pag. 1
-(parimenti codificato dal Regolamento (CE) n. 118/97del Consiglio, del 2 dic. 1996,
-GU L 28 del 30 gen. 1997, pag. 1); modificato da ultimo dal Regolamento (CE) n.
-307/1999 del Consiglio, dell’8 feb. 1999 (GU L 38 del 12 feb. 1999, pag. 1).
+(parimenti codificato dal Regolamento (CE) n. 118/97 del Consiglio, del 2 dic. 1996,
+GU L 28 del 30 gen. 1997, pag. 1); modificato da ultimo dal Regolamento (CE)
+n. 307/1999 del Consiglio, dell’8 feb. 1999 (GU L 38 del 12 feb. 1999, pag. 1).
 RS 0.831.109.268.1/.11 Una versione consolidata provvisoria del testo dei regolamenti
 (CEE) n. 1408/71 e n. 574/72, ivi comprese le modifiche introdotte mediante il
 regolamento (CE) del Consiglio n. 307/1999, può essere richiesta all’Ufficio federale
@@ -711,9 +711,9 @@ valido.
 RS 0.142.112.681
 Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità
 di applicazione del regolamento (CEE) n. 1408/71, GU L 74 del 27 mar. 1972, pag. 1
-(parimenti codificato dal Regolamento (CE) n. 118/97del Consiglio, del 2 dic. 1996, GU
-L 28 del 30 gen. 1997, pag. 1); modificato da ultimo dal Regolamento (CE) n. 307/1999
-del Consiglio, dell’8 feb. 1999 (GU L 38 del 12 feb. 1999, pag. 1).
+(parimenti codificato dal Regolamento (CE) n. 118/97 del Consiglio, del 2 dic. 1996,
+GU L 28 del 30 gen. 1997, pag. 1); modificato da ultimo dal Regolamento (CE)
+n. 307/1999 del Consiglio, dell’8 feb. 1999 (GU L 38 del 12 feb. 1999, pag. 1).
 RS 0.831.109.268.1/.11 Una versione consolidata provvisoria del testo dei regolamenti
 (CEE) n. 1408/71 e n. 574/72, ivi comprese le modifiche introdotte mediante il
 regolamento (CE) del Consiglio n. 307/1999, può essere richiesta all’Ufficio federale
@@ -827,45 +827,41 @@ Contributi
 limiti della tavola scalare di cui agli articoli 16 e 21 OAVS16, i contributi sono
 calcolati come segue:
 Reddito annuo dell’attività lucrativa
-di almeno Fr.
+di almeno fr.
 
-ma inferiore a Fr.
+ma inferiore a fr.
 
-8 500
+8 900
 15 900
 20 100
-22 200
-24 300
-26 400
-28 500
-30 600
-32 700
-34 800
-36 900
-39 000
-41 100
-43 200
-45 300
-47 400
-49 500
+22 300
+24 500
+26 700
+28 900
+31 100
+33 300
+35 500
+37 700
+39 900
+42 100
+44 300
+46 500
 
 15 900
 20 100
-22 200
-24 300
-26 400
-28 500
-30 600
-32 700
-34 800
-36 900
-39 000
-41 100
-43 200
-45 300
-47 400
-49 500
-51 600
+22 300
+24 500
+26 700
+28 900
+31 100
+33 300
+35 500
+37 700
+39 900
+42 100
+44 300
+46 500
+48 700
 
 15
 16
@@ -875,7 +871,7 @@ ma inferiore a Fr.
 RS 831.10
 RS 831.101
 
-Tasso del contributo in percentuale
+Tasso di contributo in percentuale
 del reddito
 
 0,162
@@ -893,12 +889,27 @@ del reddito
 0,238
 0,250
 0,262
-0,273
-0,285
 
 834.11
 
 Ordinanza
+
+Reddito annuo dell’attività lucrativa
+di almeno fr.
+
+ma inferiore a fr.
+
+48 700
+50 900
+
+50 900
+53 100
+
+Tasso di contributo in percentuale
+del reddito
+
+0,273
+0,285 .17
 
 2 Le persone che non esercitano un’attività lucrativa beneficiano di un’indennità
 
@@ -921,7 +932,7 @@ sull’indennità possono essere rimborsati al datore di lavoro dalla cassa di c
 hoc.
 3 I contributi per gli assegni familiari nell’agricoltura versati dal datore di lavoro
 
-sulla base dell’indennità gli vengono rimborsati o assieme a quest’ultima o attraverso un accredito ad hoc, conformemente all’articolo 18 capoverso 1 LAF17. La cassa
+sulla base dell’indennità gli vengono rimborsati o assieme a quest’ultima o attraverso un accredito ad hoc, conformemente all’articolo 18 capoverso 1 LAF18. La cassa
 di compensazione addebita il montante corrispondente al conto dei contributi prelevati in virtù della LAF.
 4 La cassa di compensazione deduce dalle indennità che versa o direttamente a
 lavoratori salariati oppure a datori di lavoro non soggetti all’obbligo di versare
@@ -932,10 +943,25 @@ persona assicurata come reddito da attività lucrativa.
 5 Sull’assegno per spese di custodia non sono prelevati contributi a carico dei lavora-
 
 tori salariati.
-6 L’articolo 8bis OAVS18 concernente le rimunerazioni di poco momento provenienti
+6 L’articolo 8bis OAVS19 concernente le rimunerazioni di poco momento provenienti
 
 da attività accessorie non è applicabile.
+
+17
+18
+19
+
+Nuovo testo giusta il n. I dell’O del 22 set. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4161).
+RS 836.1
+RS 831.101
+
+13
+
+834.11
 Art. 38
+
+Indennità per perdita di guadagno
 
 Conteggio dei contributi per i lavoratori indipendenti
 e per le persone che non esercitano un’attività lucrativa
@@ -946,20 +972,7 @@ e per le persone che non esercitano un’attività lucrativa
 l’assicurazione per l’invalidità e per l’indennità di perdita di guadagno applicando la
 stessa aliquota valida per i lavoratori salariati. Inscrive l’indennità soggetta a contributi sul conto individuale della persona assicurata come reddito da attività lucrativa.
 2 Sull’assegno per spese di custodia non sono prelevati contributi.
-
-17
-18
-
-RS 836.1
-RS 831.101
-
-13
-
-834.11
-
-Indennità per perdita di guadagno
-
-3 L’articolo 19 OAVS19 concernente le rimunerazioni di poco momento provenienti
+3 L’articolo 19 OAVS20 concernente le rimunerazioni di poco momento provenienti
 da attività accessorie non è applicabile.
 
 Art. 39
@@ -975,7 +988,7 @@ Crediti per restituzione di rendite irrecuperabili
 (art. 20 LIPG)
 
 Ai crediti per restituzione di rendite irrecuperabili è applicato l’articolo 79bis
-OAVS20.
+OAVS21.
 Art. 41
 
 Copertura delle spese di amministrazione
@@ -995,7 +1008,21 @@ Disposizioni applicabili
 
 Se la LIPG e la presente ordinanza non stabiliscono altrimenti, sono applicabili per
 analogia le disposizioni del capo quarto come pure degli articoli 34–43, 200–203,
-205–211, 212bis e 213 OAVS21.
+205–211, 212bis e 213 OAVS22.
+
+20
+21
+22
+
+14
+
+RS 831.101
+RS 831.101
+RS 831.101
+
+834.11
+
+Ordinanza
 
 Capitolo 4: Disposizioni finali
 Art. 43
@@ -1010,21 +1037,6 @@ popolazione e dello sport e il Dipartimento federale dell’economia, raccomanda
 rivolte ai contabili dell’esercito e della protezione civile, ai responsabili per
 l’organizzazione della formazione di monitori per Gioventù e Sport (G+S) e agli
 organi responsabili dell’esecuzione del servizio civile.
-
-19
-20
-21
-
-14
-
-RS 831.101
-RS 831.101
-RS 831.101
-
-834.11
-
-Ordinanza
-
 Art. 44
 
 Diritto previgente: abrogazione
@@ -1032,12 +1044,12 @@ Diritto previgente: abrogazione
 Le seguenti ordinanze sono abrogate:
 1.
 
-ordinanza del 24 dicembre 195922 sulle indennità per perdita di guadagno
+ordinanza del 24 dicembre 195923 sulle indennità per perdita di guadagno
 (OIPG)
 
 2.
 
-ordinanza del 31 luglio 197223 sulle indennità per perdita di guadagno ai
+ordinanza del 31 luglio 197224 sulle indennità per perdita di guadagno ai
 partecipanti ai corsi per monitori di «Gioventù e Sport»
 
 Art. 45
@@ -1045,16 +1057,35 @@ Art. 45
 Modifica del diritto vigente
 
 Le seguenti ordinanze sono modificate come segue:
-1. Ordinanza del 27 giugno 199524 sull’assicurazione malattie (OAMal)
+1. Ordinanza del 27 giugno 199525 sull’assicurazione malattie (OAMal)
 Art. 110
 ...
-2. Ordinanza del 20 dicembre 198225 sull’assicurazione contro gli infortuni
+2. Ordinanza del 20 dicembre 198226 sull’assicurazione contro gli infortuni
 (OAINF)
 Art. 7 cpv. 1 lett. b
 ...
 Art. 115 cpv. 1 lett. d
 ...
+
+23
+
+24
+25
+26
+
+[RU 1959 2240, 1964 332, 1969 324, 1973 2056 2153, 1976 63, 1981 1020 art. 5,
+1983 919 art. 5, 1987 1397, 1992 1842, 1994 2177, 1996 2685 app. 3 n. 9, 1999 1854,
+2002 723 all. 2 n. 8 3350 3942, 2003 5215 n. II, 2004 4377]
+[RU 1972 1954]
+RS 832.102. La modifica qui appresso è inserita nell’O menzionata.
+RS 832.202. Le modifiche qui appresso sono inserite nell’O menzionata.
+
+15
+
+834.11
 Art. 46
+
+Indennità per perdita di guadagno
 
 Disposizione transitoria
 
@@ -1067,23 +1098,4 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2005.
 
-22
-
-23
-24
-25
-
-[RU 1959 2240, 1964 332, 1969 324, 1973 2056 2153, 1976 63, 1981 1020 art. 5,
-1983 919 art. 5, 1987 1397, 1992 1842, 1994 2177, 1996 2685 app. 3 n. 9, 1999 1854,
-2002 723 all. 2 n. 8 3350 3942, 2003 5215 n. II, 2004 4377]
-[RU 1972 1954]
-RS 832.102. La modificazione qui appresso è stata inserita nell’O menzionata.
-RS 832.202. Le modificazioni qui appresso sono state inserite nell’O menzionata.
-
-15
-
-834.11
-
 16
-
-Indennità per perdita di guadagno

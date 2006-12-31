@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Ordonnance du 24 novembre 2004 sur les allocations pour perte de gain (OAPG)"
 short: "OAPG"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20050701-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les allocations pour perte de gain
 834.11
 
 (RAPG)
-du 24 novembre 2004 (Etat le 15 mars 2005)
+du 24 novembre 2004 (Etat le 17 octobre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -756,7 +756,7 @@ d’une période de chômage;
 
 d.
 
-d’une période de service au sens de l’art.1a LAPG;
+d’une période de service au sens de l’art. 1a LAPG;
 
 e.
 
@@ -788,8 +788,7 @@ et indépendante
 (art. 16e LAPG)
 
 L’allocation revenant à la mère qui exerce simultanément une activité salariée et
-indépendante est calculée sur les gains journaliers moyens des deux activités,
-déterminés selon les art. 7, al. 1, et 30.
+indépendante est calculée sur les gains journaliers moyens des deux activités, déterminés selon les art. 7, al. 1, et 30.
 
 Section 5
 
@@ -849,47 +848,45 @@ Cotisations
 
 du barème dégressif mentionné aux art. 16 et 21 RAVS16, les cotisations sont calculées comme suit:
 Revenu annuel provenant d’une activité lucrative
-d’au moins
-en CHF
+D’au moins fr.
 
-mais inférieur à
-en CHF
+mais inférieur à fr.
 
-8 500
+8 900
 15 900
 20 100
-22 200
-24 300
-26 400
-28 500
-30 600
-32 700
-34 800
-36 900
-39 000
-41 100
-43 200
-45 300
-47 400
-49 500
+22 300
+24 500
+26 700
+28 900
+31 100
+33 300
+35 500
+37 700
+39 900
+42 100
+44 300
+46 500
+48 700
+50 900
 
 15 900
 20 100
-22 200
-24 300
-26 400
-28 500
-30 600
-32 700
-34 800
-36 900
-39 000
-41 100
-43 200
-45 300
-47 400
-49 500
-51 600
+22 300
+24 500
+26 700
+28 900
+31 100
+33 300
+35 500
+37 700
+39 900
+42 100
+44 300
+46 500
+48 700
+50 900
+53 100
 
 Taux de la cotisation en pour-cent
 du revenu
@@ -910,7 +907,7 @@ du revenu
 0,250
 0,262
 0,273
-0,285
+0,285. 17
 
 2 Les personnes sans activité lucrative acquittent une cotisation de 13 à 300 francs
 
@@ -932,10 +929,12 @@ l’AVS.
 tions patronales afférentes à celle-ci dues à l’AVS, à l’assurance-invalidité, au
 régime des allocations pour perte de gain (APG) et à l’assurance-chômage ou porte
 ces cotisations à son crédit.
-
 16
+17
 
 RS 831.101
+Nouvelle teneur selon le ch. I de l’O du 22 sept. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4161).
 
 13
 
@@ -943,7 +942,7 @@ RS 831.101
 
 Allocations pour perte de gain
 
-3 Elle bonifie en outre à l’employeur, en même temps que l’allocation, la contribution patronale afférente à celle-ci, due selon l’art. 18, al. 1, LFA17, pour les salariés
+3 Elle bonifie en outre à l’employeur, en même temps que l’allocation, la contribution patronale afférente à celle-ci, due selon l’art. 18, al. 1, LFA18, pour les salariés
 agricoles ou porte cette contribution au crédit de celui-ci. Elle inscrit le montant
 correspondant au débit du compte des contributions perçues au titre de la LFA.
 4 Elle déduit des allocations directement versées par elle à une personne salariée ou à
@@ -954,7 +953,7 @@ compte individuel de la personne assurée le montant de l’allocation soumis à
 5 L’allocation pour frais de garde est exempte des déductions dues par les personnes
 
 salariées.
-6 L’art. 8bis RAVS18 relatif aux rémunérations de minime importance provenant
+6 L’art. 8bis RAVS19 relatif aux rémunérations de minime importance provenant
 
 d’une activité accessoire n’est pas applicable.
 Art. 38
@@ -970,7 +969,7 @@ l’assurance-invalidité et au régime des APG au même taux que pour une perso
 salariée. Elle inscrit au compte individuel de la personne assurée le montant de
 l’allocation soumis à cotisation comme revenu de l’activité lucrative.
 2 Aucune cotisation n’est déduite de l’allocation pour frais de garde.
-3 L’art. 19 RAVS19 relatif aux revenus de minime importance provenant d’une acti-
+3 L’art. 19 RAVS20 relatif aux revenus de minime importance provenant d’une acti-
 
 vité exercée à titre accessoire n’est pas applicable.
 Art. 39
@@ -985,12 +984,12 @@ Art. 40
 Créances en restitution irrécouvrables
 (art. 20 LAPG)
 
-L’art. 79bis RAVS20 s’applique aux créances en restitution irrécouvrables.
+L’art. 79bis RAVS21 s’applique aux créances en restitution irrécouvrables.
 
-17
 18
 19
 20
+21
 
 14
 
@@ -1020,7 +1019,7 @@ Art. 42
 
 Dispositions applicables
 
-Le chap. IV et les art. 34 à 43, 200 à 203, 205 à 211, 212bis et 213 RAVS21
+Le chap. IV et les art. 34 à 43, 200 à 203, 205 à 211, 212bis et 213 RAVS22
 s’appliquent par analogie, sous réserve des dispositions contraires de la LAPG et du
 présent règlement.
 
@@ -1045,21 +1044,21 @@ Abrogation du droit en vigueur
 
 Sont abrogés:
 
-21
 22
-
 23
+
+24
 
 a.
 
 le règlement du 24 décembre 1959 sur les allocations pour perte de gain
-(RAPG)22;
+(RAPG)23;
 
 b.
 
 l’ordonnance du 31 juillet 1972 concernant les allocations pour perte de gain
 en faveur des personnes participant aux cours de chefs de «Jeunesse et
-Sport»23.
+Sport»24.
 
 RS 831.101
 [RO 1959 2209, 1964 329, 1969 323 , 1973 2056 2153, 1976 63, 1981 1020
@@ -1077,10 +1076,10 @@ Allocations pour perte de gain
 Modification du droit en vigueur
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-1. Ordonnance du 27 juin 1995 sur l’assurance-maladie (OAMal)24
+1. Ordonnance du 27 juin 1995 sur l’assurance-maladie (OAMal)25
 Art. 110
 ...
-2. Ordonnance du 20 décembre 1982 sur l’assurance-accidents (OLAA)25
+2. Ordonnance du 20 décembre 1982 sur l’assurance-accidents (OLAA)26
 Art. 7, al. 1, let. b
 ...
 Art. 115, al. 1, let. d
@@ -1099,8 +1098,8 @@ Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er juillet 2005.
 
-24
 25
+26
 
 16
 
