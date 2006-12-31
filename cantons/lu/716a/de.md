@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "716a"
 title: "Verordnung über den Pflanzenschutz im Rigigebiet"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/60564/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/60566/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11462"
 format: "pdf"
 ---
@@ -52,8 +52,7 @@ Regierungsratsbeschluss geordnet.
 2
 
 §59
-Widerhandlungen gegen § 2 Absatz 1 werden mit Haft bis zu 50 Tagen oder mit Busse bis 2000 Franken
-bestraft.
+Widerhandlungen gegen § 2 Absatz 1 werden mit Busse bis 2000 Franken bestraft.
 
 §6
 Diese Verordnung tritt am 15. April 1970 in Kraft. Sie ist zu veröffentlichen.
@@ -63,3 +62,82 @@ Luzern, 6. April 1970
 Im Namen des Regierungsrates
 Der Schultheiss: Kurzmeyer
 Der Staatsschreiber: Krieger
+
+* V XVII 844
+1 SRL Nr. 709a
+2 Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+3 Das Naturschutzgebiet im Sinne der Verordnung vom 1. Februar 1974 zum Schutze der Chestenenweid in der Gemeinde Weggis (SRL
+Nr. 714c) wurde aus dem Schutz entlassen.
+4 Fassung gemäss Änderung vom 23. Oktober 1987, in Kraft seit dem 1. November 1987 (G 1987 282).
+5 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde in den §§ 1 und 3 die Bezeichnung
+«Amtsstelle für Natur- und Heimatschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+6 Fassung gemäss Änderung vom 23. Oktober 1987, in Kraft seit dem 1. November 1987 (G 1987 282).
+7 Fassung gemäss Änderung vom 23. Oktober 1987, in Kraft seit dem 1. November 1987 (G 1987 282).
+8 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+9 Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
+
+Tabelle der Änderungen der Verordnung über den Pflanzenschutz im Rigigebiet vom 6. April 1970
+(V XVII 844)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+1.
+
+V zum Schutze
+1. 2. 74
+der Chestenenweid
+in der Gemeinde
+Weggis
+Änderung
+23. 10. 87
+Änderung
+23. 3. 04
+Änderung
+12. 12. 06
+
+2.
+3.
+4.
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Band/Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+K 1974 205
+
+V XVIII 835
+
+§1
+
+geändert
+
+—
+—
+—
+
+G 1987 282
+G 2004 176
+G 2006 451
+
+§§ 1–3
+Ingress, §§ 4, 5
+§5
+
+geändert
+geändert
+geändert
+
+1
