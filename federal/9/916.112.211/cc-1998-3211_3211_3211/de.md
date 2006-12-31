@@ -4,8 +4,8 @@ sr: "916.112.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211"
 title: "Verordnung vom 7. Dezember 1998 über die Festlegung von Zollansätzen und die Einfuhr von Getreide, Futtermitteln, Stroh und Waren, bei deren Verarbeitung Futtermittel anfallen (Einfuhrverordnung Getreide und Futtermittel)"
 lang: "de"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20060701-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verordnung
 die Einfuhr von Getreide, Futtermitteln, Stroh und
 Waren, bei deren Verarbeitung Futtermittel anfallen
 (Einfuhrverordnung Getreide und Futtermittel)1
-vom 7. Dezember 1998 (Stand am 27. Juni 2006)
+vom 7. Dezember 1998 (Stand am 2. August 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 177 Absatz 1 des Landwirtschaftsgesetzes vom 29. April 19982
@@ -50,7 +50,8 @@ wirtschaftliche Erzeugnisse und Verarbeitungsprodukte aufgrund deren Zusammenset
 
 EVD kann für Mischfutter der Tarifnummern5 2309.9011, 2309.9081,
 2309.9082 und 2309.9089 vorsehen, dass die Zollansätze aufgrund von Standardrezepturen bestimmt werden. Es kann vorsehen, dass die so berechneten Zollansätze
-um einen Zuschlag von maximal 4 Franken je 100 kg für Mischfutter und von maximal 8 Franken je 100 kg für Kälbermilch der Tarifnummer 2309.9081 erhöht
+um einen Zuschlag von maximal 4 Franken je 100 kg für Mischfutter und von
+maximal 8 Franken je 100 kg für Kälbermilch der Tarifnummer 2309.9081 erhöht
 werden.6
 
 AS 1998 3211
@@ -364,7 +365,6 @@ Trockene Hülsenfrüchte, ausgelöste, auch geschält oder zerkleinert:
 2013
 2091
 2092
-
 21
 
 6
@@ -394,10 +394,11 @@ Bereinigt gemäss Ziff. I der V vom 26. Mai 1999 (AS 1999 1724), Anhang Ziff. 15
 der V vom 3. Juli 2001 (AS 2001 2091), Anhang Ziff. 6 der V vom 22. Dez. 2004
 über die Änderung des Zolltarifs im Anhang zum Zolltarifgesetz und weitere Erlasse im
 Zusammenhang mit Abkommen vom 26. Oktober 2004 zwischen der Schweiz und der
-EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503) sowie Anhang
-Ziff. 6 der V vom 1. März 2006 über die Änderung der Anhänge zum Zolltarifgesetz und
-weiterer Erlasse im Zusammenhang mit dem Wegfall der Denaturierung von Brotgetreide,
-in Kraft seit 1. April 2006 (AS 2006 867).
+EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503), Anhang Ziff. 6 der
+V vom 1. März 2006 über die Änderung der Anhänge zum Zolltarifgesetz und weiterer
+Erlasse im Zusammenhang mit dem Wegfall der Denaturierung von Brotgetreide
+(AS 2006 867) sowie Anhang 4 Ziff. II 12 der V vom 28. Juni 2006, in Kraft seit
+1. Jan. 2007 (AS 2006 2995).
 
 Einfuhrverordnung Saatgetreide und Futtermittel
 
@@ -556,7 +557,8 @@ oder agglomeriert in Form von Pellets; Mark des Sagobaumes:
 – – zu Futterzwecken
 – andere:
 – – zu Futterzwecken
-Andere Schalenfrüchte, frisch oder getrocknet, auch ohne Schalen oder enthäutet:
+Andere Schalenfrüchte, frisch oder getrocknet, auch ohne Schalen oder
+enthäutet:
 – Haselnüsse (Corylus spp.):
 – – in der Schale:
 – – – zu Futterzwecken
@@ -750,7 +752,6 @@ Zolltarif-Nummer
 1051
 1059
 2020
-3020
 
 10
 
@@ -811,15 +812,16 @@ Mehl von Getreide, anderes als von Weizen oder Mengkorn:
 – – – anderes
 – Mehl von Mais:
 – – zu Futterzwecken
-– Mehl von Reis:
-– – zu Futterzwecken
+– anderes:
+– – von Triticale:
 
 Einfuhrverordnung Saatgetreide und Futtermittel
 
 Zolltarif-Nummer
 
 9013
-9042
+9052
+9062
 1103.
 
 1111
@@ -856,8 +858,8 @@ Zolltarif-Nummer
 
 Warenbezeichnung
 
-– anderes:
-– – von Triticale:
+– – – zu Futterzwecken
+– – von Reis:
 – – – zu Futterzwecken
 – – anderes:
 – – – zu Futterzwecken
@@ -1246,24 +1248,24 @@ Zolltarif-Nummer
 9056
 9057
 1207.
-1010
-1021
-1023
-1024
-1026
-1027
 2010
 2021
 2023
 2024
 2026
 2027
-3010
-3021
-3023
-3024
-3026
-3027
+4010
+4021
+4023
+4024
+4026
+4027
+5010
+5021
+5023
+5024
+5026
+5027
 
 916.112.211
 
@@ -1295,16 +1297,6 @@ Warenbezeichnung
 – – – – – durch Extraktion
 – – – – – durch Pressen
 Andere Ölsaaten und ölhaltige Früchte, auch geschrotet:
-– Palmnüsse und Palmkerne:
-– – zu Futterzwecken, andere als solche zur Ölgewinnung
-– – zur Ölgewinnung:
-– – – zu Futterzwecken
-– – – zur Herstellung von Speiseöl:
-– – – – durch Extraktion
-– – – – durch Pressen
-– – – andere:
-– – – – durch Extraktion
-– – – – durch Pressen
 – Baumwollsamen:
 – – zu Futterzwecken, andere als solche zur Ölgewinnung
 – – zur Ölgewinnung:
@@ -1315,71 +1307,6 @@ Andere Ölsaaten und ölhaltige Früchte, auch geschrotet:
 – – – andere:
 – – – – durch Extraktion
 – – – – durch Pressen
-– Rizinussamen:
-– – zu Futterzwecken, andere als solche zur Ölgewinnung
-– – zur Ölgewinnung:
-– – – zu Futterzwecken
-– – – zur Herstellung von Speiseöl:
-– – – – durch Extraktion
-– – – – durch Pressen
-– – – andere:
-– – – – durch Extraktion
-– – – – durch Pressen
-
-15
-
-916.112.211
-
-Zolltarif-Nummer
-
-4010
-4021
-4023
-4024
-4026
-4027
-5010
-5021
-5023
-5024
-5026
-5027
-6010
-6021
-6023
-6024
-6026
-6027
-9111
-9113
-9114
-9115
-9116
-9117
-9921
-9922
-9923
-9924
-9925
-9926
-ex
-
-9991
-
-ex
-
-9993
-
-ex
-
-9994
-
-16
-
-Landwirtschaft
-
-Warenbezeichnung
-
 – Sesamsamen:
 – – zu Futterzwecken, andere als solche zur Ölgewinnung
 – – zur Ölgewinnung:
@@ -1400,16 +1327,61 @@ Warenbezeichnung
 – – – andere:
 – – – – durch Extraktion
 – – – – durch Pressen
-– Saflorsamen:
-– – zu Futterzwecken, andere als solche zur Ölgewinnung
-– – zur Ölgewinnung:
-– – – zu Futterzwecken
-– – – zur Herstellung von Speiseöl:
-– – – – durch Extraktion
-– – – – durch Pressen
-– – – andere:
-– – – – durch Extraktion
-– – – – durch Pressen
+
+15
+
+916.112.211
+
+Zolltarif-Nummer
+
+9111
+9113
+9114
+9115
+9116
+9117
+9921
+9922
+9923
+9924
+9925
+9926
+9931
+9932
+9933
+9934
+9935
+9936
+9941
+9942
+9943
+9944
+9945
+9946
+9951
+9952
+9953
+9954
+9955
+9956
+ex
+
+9991
+
+ex
+
+9993
+
+ex
+
+9994
+
+16
+
+Landwirtschaft
+
+Warenbezeichnung
+
 – andere:
 – – Mohnsamen:
 – – – zu Futterzwecken, andere als solche zur Ölgewinnung
@@ -1422,6 +1394,36 @@ Warenbezeichnung
 – – – – – durch Extraktion
 – – – – – durch Pressen
 – – Sheanüsse:
+– – – zu Futterzwecken, andere als solche zur Ölgewinnung
+– – – zur Ölgewinnung:
+– – – – zu Futterzwecken
+– – – – zur Herstellung von Speiseöl:
+– – – – – durch Extraktion
+– – – – – durch Pressen
+– – – – andere:
+– – – – – durch Extraktion
+– – – – – durch Pressen
+– – Palmnüsse und Palmkerne:
+– – – zu Futterzwecken, andere als solche zur Ölgewinnung
+– – – zur Ölgewinnung:
+– – – – zu Futterzwecken
+– – – – zur Herstellung von Speiseöl:
+– – – – – durch Extraktion
+– – – – – durch Pressen
+– – – – andere:
+– – – – – durch Extraktion
+– – – – – durch Pressen
+– – Rizinussamen:
+– – – zu Futterzwecken, andere als solche zur Ölgewinnung
+– – – zur Ölgewinnung:
+– – – – zu Futterzwecken
+– – – – zur Herstellung von Speiseöl:
+– – – – – durch Extraktion
+– – – – – durch Pressen
+– – – – andere:
+– – – – – durch Extraktion
+– – – – – durch Pressen
+– – Saflorsamen:
 – – – zu Futterzwecken, andere als solche zur Ölgewinnung
 – – – zur Ölgewinnung:
 – – – – zu Futterzwecken
@@ -1485,9 +1487,6 @@ gefroren oder getrocknet, auch in Pulverform; Fruchtkerne und Fruchtsteine und a
 Varietät Cichorium intybus sativum, nicht geröstet), der hauptsächlich zur
 menschlichen Ernährung dienenden Art, anderweit weder genannt noch
 inbegriffen:
-– Johannisbrot, einschliesslich Johannisbrotkerne:
-– – andere:
-– – – zu Futterzwecken
 – Algen:
 – – Mehl, zu Futterzwecken
 – andere:
@@ -1496,6 +1495,9 @@ inbegriffen:
 – – andere:
 – – – Zichorienwurzeln, getrocknet:
 – – – – zu Futterzwecken
+– – – Johannisbrot, einschliesslich Johannisbrotkerne:
+– – – – andere:
+– – – – – zu Futterzwecken
 – – – andere:
 – – – – zu Futterzwecken
 Stroh und Spreu von Getreide, roh, auch gehäckselt, gemahlen, gepresst
@@ -1523,10 +1525,10 @@ auch agglomeriert in Form von Pellets:
 9991
 1212.
 
-1091
 2010
 9110
 9911
+9922
 9991
 1213.
 0091
@@ -1749,9 +1751,9 @@ Zolltarif-Nummer
 2110
 2910
 3010
-4010
 5011
 5020
+9011
 
 20
 
@@ -1806,20 +1808,22 @@ modifiziert:
 – – – zu Futterzwecken
 – Rizinusöl und seine Fraktionen:
 – – zu Futterzwecken
-– Tungöl und seine Fraktionen:
-– – zu Futterzwecken
 – Sesamöl und seine Fraktionen:
 – – rohes Öl:
 – – – zu Futterzwecken
 – – andere:
 – – – zu Futterzwecken
+– andere:
+– – Getreidekeimöl:
+– – – zu Futterzwecken
+– – Jojoba-Öl und seine Fraktionen:
 
 Einfuhrverordnung Saatgetreide und Futtermittel
 
 Zolltarif-Nummer
 
-9011
 9021
+9031
 9091
 1516.
 
@@ -1846,10 +1850,8 @@ Zolltarif-Nummer
 
 Warenbezeichnung
 
-– andere:
-– – Getreidekeimöl:
 – – – zu Futterzwecken
-– – Jojoba-Öl und seine Fraktionen:
+– – Tungöl (Holzöl) und seine Fraktionen:
 – – – zu Futterzwecken
 – – andere:
 – – – zu Futterzwecken
@@ -2005,10 +2007,9 @@ Einfuhrverordnung Saatgetreide und Futtermittel
 Zolltarif-Nummer
 
 1010
-2011
-2019
 3020
-4020
+4030
+4091
 5010
 2303.
 
@@ -2030,7 +2031,8 @@ Zolltarif-Nummer
 4910
 5010
 6010
-7010
+9011
+9021
 
 916.112.211
 
@@ -2038,14 +2040,13 @@ Warenbezeichnung
 
 – von Mais:
 – – zu Futterzwecken
-– von Reis:
-– – zu Futterzwecken:
-– – – Rückstände vom Schleifen oder Polieren
-– – – andere
 – von Weizen:
 – – zu Futterzwecken
 – von anderem Getreide:
-– – zu Futterzwecken
+– – von Reis:
+– – – zu Futterzwecken
+– – andere:
+– – – zu Futterzwecken:
 – von Hülsenfrüchten:
 – – zu Futterzwecken
 Rückstände von der Stärkegewinnung und ähnliche Rückstände,
@@ -2087,8 +2088,10 @@ ausgenommen solche der Nrn. 2304 oder 2305:
 – – zu Futterzwecken
 – aus Palmnüssen oder Palmkernen:
 – – zu Futterzwecken
-– aus Maiskeimen:
-– – zu Futterzwecken
+– – aus Maiskeimen:
+– – – zu Futterzwecken
+– – andere:
+– – – zu Futterzwecken
 
 23
 
@@ -2096,7 +2099,6 @@ ausgenommen solche der Nrn. 2304 oder 2305:
 
 Zolltarif-Nummer
 
-9010
 2308.
 
 0020
@@ -2132,8 +2134,6 @@ Landwirtschaft
 
 Warenbezeichnung
 
-– andere:
-– – zu Futterzwecken
 Pflanzliche Stoffe und pflanzliche Abfälle, pflanzliche Rückstände und
 pflanzliche Nebenprodukte der für die Tierfütterung verwendeten Art, auch
 agglomeriert in Form von Pellets, anderweit weder genannt noch
