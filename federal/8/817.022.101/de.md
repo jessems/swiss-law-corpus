@@ -4,8 +4,8 @@ sr: "817.022.101"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/794"
 title: "Verordnung des EDI vom 23. November 2005 über Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/794/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-794-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/794/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-794-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ und Kakaoerzeugnisse
 
 817.022.101
 
-vom 23. November 2005 (Stand am 27. Dezember 2005)
+vom 23. November 2005 (Stand am 12. Dezember 2006)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 4 Absatz 2, 26 Absätze 2 und 5 und 27 Absatz 3
@@ -60,14 +60,15 @@ Zuckerarten
 
 und Disaccharide. Darunter fallen insbesondere die in den Artikeln 3–9 definierten
 Produkte.
-2 Für
-
-die Zuckerarten nach den Artikeln 3–7 gelten die Anforderungen nach
-Anhang 1.
+2 Für die Zuckerarten nach den Artikeln 3–7a gelten die Anforderungen nach
+Anhang 1.2
 
 AS 2005 5909
 1
 SR 817.02
+2
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4913).
 
 1
 
@@ -143,9 +144,21 @@ Invertzucker oder isomerisiertem Glucosesirup mittels physikalisch-chemischen Me
 
 Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
 
-Art. 8
+Art. 7a3
 
 817.022.101
+
+Trehalose
+
+1 Trehalose ist ein nichtreduzierendes Disaccharid, bestehend aus zwei durch eine
+
+α,1,1-Glukosidbindung verknüpften Glukoseteilen. Es wird in einem aus mehreren
+Schritten bestehenden enzymatischen Prozess aus verflüssigter Stärke hergestellt.
+2 Die Sachbezeichnung «Trehalose» ist mit einer deutlich erkennbar angebrachten
+
+und gut leserlichen Fussnote mit der Angabe, «Trehalose ist eine Glukosequelle» zu
+ergänzen.
+Art. 8
 
 Milchzucker (Lactose)
 
@@ -156,11 +169,12 @@ Art. 9
 Malzzucker (Maltose)
 
 Malzzucker (Maltose) ist die Zuckerart, die durch enzymatische Spaltung stärkehaltiger Rohstoffe gewonnen wird.
-Art. 10
+Art. 104
 
 Gelierzucker
 
-Gelierzucker ist eine Mischung aus Zucker mit Pektin und Zitronensäure.
+Gelierzucker ist eine Mischung aus Zucker und Zusatzstoffen. Er kann in geringen
+Mengen pflanzliches Speiseöl enthalten.
 Art. 11
 
 Vanillezucker, Vanillinzucker
@@ -188,7 +202,20 @@ Zuckerarten in tablettierter Form
 
 Zuckerarten in tablettierter Form dürfen Kakaobutter und Stärke enthalten. Sie
 müssen die Anforderungen nach Anhang 1 erfüllen.
+3
+4
+
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4913).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4913).
+
+3
+
+817.022.101
 Art. 14
+
+Lebensmittel und Gebrauchsgegenstände
 
 Angabe des Nettogewichtes
 
@@ -202,13 +229,7 @@ Definition
 
 Melasse ist das dickflüssige Nebenprodukt, das bei der Zuckergewinnung oder bei
 der Fructosegewinnung aus Mais anfällt.
-
-3
-
-817.022.101
 Art. 16
-
-Lebensmittel und Gebrauchsgegenstände
 
 Sachbezeichnung
 
@@ -243,7 +264,7 @@ im gleichen Sichtfeld wie die Abbildung der Hinweis «mit X-Aroma» oder
 4 Coffeinhaltige Produkte, deren Coffeingehalt 30 mg pro Tagesration überschreitet,
 
 sind zusätzlich zu den Angaben nach Artikel 2 der Verordnung des EDI vom
-23. November 20052 über die Kennzeichnung und Anpreisung von Lebensmitteln
+23. November 20055 über die Kennzeichnung und Anpreisung von Lebensmitteln
 (LKV) mit einem Hinweis wie «coffeinhaltig» zu kennzeichnen.
 Art. 18
 
@@ -252,7 +273,17 @@ Marzipan
 1 Marzipan ist ein Gemisch von geschälten, geriebenen Mandeln mit Zuckerarten.
 2 Es muss die Anforderungen nach Anhang 2 erfüllen.
 
+5
+
+4
+
+SR 817.022.21
+
+Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
+
 Art. 19
+
+817.022.101
 
 Persipan
 
@@ -274,18 +305,7 @@ Zuckerarten.
 
 usw.) und Spirituosen zugegeben werden; diese müssen in der Sachbezeichnung
 aufgeführt werden.
-
-2
-
-4
-
-SR 817.022.21
-
-Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
-
 Art. 21
-
-817.022.101
 
 Milchbonbon und Rahmbonbon
 
@@ -310,6 +330,9 @@ dem Einfrieren pasteurisiert werden. Ausgenommen sind Erzeugnisse nach Artikel 3
 5 Anstelle der Sachbezeichnung «Speiseeis» können auch die entsprechenden Sach-
 
 bezeichnungen nach den Artikeln 23–29 verwendet werden.
+6 Bei überwiegender Verwendung von fermentierten Milchprodukten anstelle von
+
+Milch kann in der Sachbezeichnung darauf hingewiesen werden.6
 Art. 23
 
 Rahmeis
@@ -317,6 +340,18 @@ Rahmeis
 1 Rahmeis (Ice Cream, Rahmglace) ist Speiseeis aus einer gefrorenen Mischung von
 
 Rahm, Milch und Zuckerarten. An Stelle von flüssigem Rahm oder Milch können
+
+6
+
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4913).
+
+5
+
+817.022.101
+
+Lebensmittel und Gebrauchsgegenstände
+
 auch Butter, Rahmpulver oder Milchpulver verwendet werden. Ergänzend können
 andere Milchprodukte zugegeben werden.
 2 Rahmeis muss die Anforderungen nach Anhang 3 erfüllen.
@@ -339,13 +374,7 @@ Art. 26
 Sorbet
 
 Sorbet ist Speiseeis, das die Anforderungen nach Anhang 3 erfüllt.
-
-5
-
-817.022.101
 Art. 27
-
-Lebensmittel und Gebrauchsgegenstände
 
 Wassereis
 
@@ -381,6 +410,11 @@ Aromen, Früchte, Fruchtsäfte, Nüsse oder Schokolade in gefrorenem oder halbge
 3 Für Speiseeis, das nach den Absätzen 1 und 2 hergestellt wird, gelten die Vor-
 
 schriften für Speiseeis.
+6
+
+Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
+
+817.022.101
 
 6. Kapitel: Kakao, Schokoladen und andere Kakaoerzeugnisse
 1. Abschnitt: Kakao
@@ -401,13 +435,7 @@ bohnen.
 Kakaokernen gewonnen wird, denen keine natürlichen Fette entzogen worden sind.
 4 Kakaobutter ist das Fett, das aus Kakaobohnen oder deren Teilen gewonnen wird.
 
-6
-
-Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
-
 Art. 32
-
-817.022.101
 
 Kakaopulver
 
@@ -443,6 +471,12 @@ Anforderungen nach Anhang 4 erfüllen.
 rer gezuckerter Haushaltskakao, stark entöltes gezuckertes Haushaltskakaopulver,
 stark entölter gezuckerter Haushaltskakao) ist eine Mischung von fettarmem Kakaopulver und Zuckerarten. Es muss die Anforderungen nach Anhang 4 erfüllen.
 
+7
+
+817.022.101
+
+Lebensmittel und Gebrauchsgegenstände
+
 2. Abschnitt: Schokoladen und andere Kakaoerzeugnisse
 Art. 34
 
@@ -462,13 +496,7 @@ Art. 36
 Milchschokolade und Haushaltsmilchschokolade
 
 Milchschokolade und Haushaltsmilchschokolade sind Lebensmittel aus Kakaoerzeugnissen, Zuckerarten und Milch oder Milcherzeugnissen. Sie müssen die Anforderungen nach Anhang 5 erfüllen.
-
-7
-
-817.022.101
 Art. 37
-
-Lebensmittel und Gebrauchsgegenstände
 
 Magermilchschokolade
 
@@ -506,9 +534,15 @@ gemahlenen Haselnüssen. Sie muss die Anforderungen nach Anhang 5 erfüllen.
 
 a.
 
+8
+
 Milch, teilentrahmter oder ganz entrahmter Milch oder von deren Bestandteilen; das Enderzeugnis darf nicht mehr als 5 Massenprozent Gesamtmilchtrockenmasse enthalten;
 
+Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
+
 b.
+
+817.022.101
 
 Mandeln, Haselnüssen und anderen Nüssen, ganz oder in Stücken; das
 Gewicht dieser Zutaten, einschliesslich der fein gemahlenen Haselnüsse,
@@ -534,14 +568,7 @@ Weisse Schokolade
 Weisse Schokolade ist ein Lebensmittel aus Kakaobutter, Zuckerarten, Milch und
 allenfalls teilentrahmter oder ganz entrahmter Milch oder deren Bestandteilen. Sie
 muss die Anforderungen nach Anhang 5 erfüllen.
-
-8
-
-Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
-
 Art. 44
-
-817.022.101
 
 Schokoladeüberzugsmasse
 
@@ -574,21 +601,36 @@ festgelegten Mindestgehalt an verwendeter Schokolade enthalten.
 2 Back- und Dauerbackwaren, welche eine Aussenschicht im Sinne von Absatz 1
 
 aufweisen, fallen nicht unter diese Bestimmung.
-Art. 46
+Art. 467
 
 Pralinés, Pralinen
 
-Pralinés oder Pralinen sind Lebensmittel in mundgerechter Grösse, die sich zusammensetzen aus:
+Pralinés oder Pralinen sind Lebensmittel in mundgerechter Grösse aus:
 a.
+7
 
 gefüllter Schokolade;
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4913).
+
+9
+
+817.022.101
+
+Lebensmittel und Gebrauchsgegenstände
 
 b.
 
-Schichten von Schokoladen nach den Artikeln 34–38 und 41–44 und Schichten aus anderen geniessbaren Stoffen; die Schichten der Schokoladen müssen zumindest teilweise klar sichtbar sein und den in Anhang 5 festgelegten
-Mindestgehalt aufweisen; oder
+einer einzigen Schokoladenart nach den Artikeln 34–38 und 41–44;
 
 c.
+
+zusammengesetzten Schichten von Schokoladen nach den Artikeln 34–38
+und 41–44 und Schichten aus anderen geniessbaren Stoffen; der Anteil der
+verwendeten Schokoladen muss den in Anhang 5 festgelegten Mindestgehalt
+aufweisen; oder
+
+d.
 
 einem Gemisch aus Schokoladen nach den Artikeln 34–38 und 43–44 und
 anderen geniessbaren Stoffen; der Anteil der verwendeten Schokoladen
@@ -610,16 +652,7 @@ Berechnung der Anteile
 
 der in Anhang 5 aufgeführten Anteile von der Masse des Enderzeugnisses folgende
 Bestandteile abzuziehen:
-9
-
-817.022.101
-
-Lebensmittel und Gebrauchsgegenstände
-
-a.
-
-die Zutaten nach Artikel 51 Absätze 2 und 3;
-
+a.8 die Zutaten nach Artikel 51 Absatz 2;
 b.
 
 die zugesetzten Aromen;
@@ -646,7 +679,19 @@ Wasser- und Fettglasuren
 2 Fettglasuren sind Mischungen aus Kakao oder Schokolade, Zucker und Pflanzen-
 
 oder Milchfett.
+
+8
+
+10
+
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4913).
+
+Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
+
 Art. 51
+
+817.022.101
 
 Zulässige Zutaten
 
@@ -680,8 +725,6 @@ der Zutaten nach Artikel 51 Absatz 2.
 
 2 Ein Hinweis nach Absatz 1 Buchstabe b ist untersagt bei der Zugabe von:
 
-10
-
 a.
 
 Milch und Milcherzeugnissen zu Schokoladen nach den Artikeln 34, 35
@@ -691,11 +734,7 @@ b.
 
 Kaffee und Spirituosen, wenn die Menge der Zutat weniger als 1 Massenprozent des fertigen Erzeugnisses ausmacht;
 
-Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
-
 c.
-
-817.022.101
 
 anderen Zutaten, die in praktisch nicht erkennbarer Weise mitverarbeitet
 wurden, wenn die Menge der Zutat weniger als 5 Massenprozent des Fertigerzeugnisses ausmacht.
@@ -704,9 +743,12 @@ Art. 53
 
 Übrige Kennzeichnung
 
-1 Zusätzlich zu den Angaben nach Artikel 2 LKV3 ist der Mindestgehalt an Kakao-
+1 Zusätzlich zu den Angaben nach Artikel 2 LKV9 ist der Mindestgehalt an Kakao-
 
 trockenmasse in Massenprozent anzugeben bei:
+
+9
+
 a.
 
 gezuckertem Kakaopulver;
@@ -735,13 +777,20 @@ g.
 
 Milchschokolade;
 
+SR 817.022.21
+
+11
+
+817.022.101
 h.
 
 Haushaltsmilchschokolade;
 
 i.
 
-Produkten zur Herstellung von Kakaogetränken.
+...10
+
+Lebensmittel und Gebrauchsgegenstände
 
 2 Bei stückweise verkauften Schokoladeerzeugnissen in Form von Eiern, Hasen,
 
@@ -773,16 +822,6 @@ die neben Kakaobutter auch andere pflanzliche Fette
 enthalten, müssen im selben Blickfeld wie das Verzeichnis der Zutaten den Hinweis
 «enthält neben Kakaobutter auch andere pflanzliche Fette» tragen.
 
-3
-
-SR 817.022.21
-
-11
-
-817.022.101
-
-Lebensmittel und Gebrauchsgegenstände
-
 7. Kapitel: Anpassung der Anhänge
 Art. 54
 Das Bundesamt für Gesundheit passt die Anhänge dieser Verordnung regelmässig
@@ -792,13 +831,33 @@ dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspa
 Art. 55
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
+10
+
 12
 
-817.022.101
+Aufgehoben durch Ziff. I der V des EDI vom 15. Nov. 2006, mit Wirkung seit 1. Jan.
+2007 (AS 2006 4913).
 
 Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
 
-Anhang 1
+817.022.101
+
+Schlussbestimmung der Änderungen vom 15. Nov. 200611
+Die von den Änderungen nach den Ziffern I und II betroffenen Lebensmittel dürfen
+noch bis zum 31. Dezember 2007 nach bisherigem Recht eingeführt, hergestellt und
+gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+
+11
+
+AS 2006 4913
+
+13
+
+817.022.101
+
+Lebensmittel und Gebrauchsgegenstände
+
+Anhang 112
 (Art. 2 Abs. 2, 11 Abs. 2 und 13)
 
 Anforderungen an Zuckerarten und Erzeugnissen
@@ -830,9 +889,9 @@ max. 50
 max. 0,4
 
 Massenprozent
-Massenprozent1
-Massenprozent1
-Massenprozent1
+Massenprozenta
+Massenprozenta
+Massenprozenta
 
 4. Invertzuckersirup
 a. Trockenmasse
@@ -842,8 +901,8 @@ c. Leitfähigkeitsasche
 min. 62
 Massenprozent
 über 50
-Massenprozent1
-max. 0,4 Massenprozent1
+Massenprozenta
+max. 0,4 Massenprozenta
 
 5. Glucosesirup
 a. Trockenmasse
@@ -859,10 +918,10 @@ max. 1
 max. 5
 
 Massenprozent
-Massenprozent1,
+Massenprozenta,
 in D-Glucose ausgedrückt
-Massenprozent1
-Massenprozent1
+Massenprozenta
+Massenprozenta
 
 6. getrockneter Glucosesirup
 a. Trockenmasse
@@ -878,36 +937,42 @@ max. 1
 max. 5
 
 Massenprozent
-Massenprozent1,
+Massenprozenta,
 in D-Glucose ausgedrückt
-Massenprozent1
-Massenprozent1
+Massenprozenta
+Massenprozenta
 
 7. Traubenzucker (Glucose oder Dextrose), kristallwasserhaltig
 a. Gehalt an Glucose
-b. Trockenmasse
-c. Sulfatasche
+12
 
-min. 99,5 Massenprozent1
-min. 90
-Massenprozent
-max. 0,25 Massenprozent1
+14
 
-13
+min. 99,5 Massenprozenta
+
+Bereinigt gemäss Ziff. II der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4913).
 
 817.022.101
 
-Lebensmittel und Gebrauchsgegenstände
+Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
+
+b. Trockenmasse
+c. Sulfatasche
+
+min. 90
+Massenprozent
+max. 0,25 Massenprozenta
 
 8. Traubenzucker (Glucose oder Dextrose), kristallwasserfrei
 a. Gehalt an Glucose
 b. Trockenmasse
 c. Sulfatasche
 
-min. 99,5 Massenprozent1
+min. 99,5 Massenprozenta
 min. 98
 Massenprozent
-max. 0,25 Massenprozent1
+max. 0,25 Massenprozenta
 
 9. Fruchtzucker (Fructose)
 a. Gehalt an Fructose
@@ -920,9 +985,9 @@ min. 99,5
 max. 0,1
 max. 0,5
 
-Massenprozent1
+Massenprozenta
 Massenprozent
-Massenprozent1
+Massenprozenta
 Massenprozent
 
 min. 10
@@ -941,23 +1006,29 @@ Gehalt an Vanillin
 12. Zuckerarten in tablettierter Form
 Gehalt an Kakaobutter, Stärke und
 zulässigen Zusatzstoffen
-1
 
-14
-
-bezogen auf Trockenmasse
-
-max
-
-5
+max. 5
 
 Massenprozent
 
+13. Trehalose
+a. Gehalt an Trehalose
+min. 98
+Massenprozenta
+b. Verlust beim Trocknen (60 ºC, 5h) max. 1,5 Massenprozent
+c. Aschegehalt
+max. 0,05 Massenprozent
+a
+
+bezogen auf Trockenmasse
+
+15
+
 817.022.101
 
-Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
+Lebensmittel und Gebrauchsgegenstände
 
-Anhang 2
+Anhang 213
 (Art. 17 Abs. 2, 18 Abs. 2, 19 Abs. 2 und 21)
 
 Anforderungen an Konditorei- und Zuckerwaren
@@ -965,9 +1036,11 @@ Anforderungen an Konditorei- und Zuckerwaren
 Coffeingehalt (einschliesslich
 des natürlichen Coffeins)
 
-max.250
+max.
 
-mg pro Kilogramm
+6
+
+g pro Kilogramm
 
 2. Marzipan
 a. Gehalt an Zuckerarten
@@ -999,14 +1072,18 @@ min.
 5. Rahmbonbon
 Gehalt an Milchfett
 
+13
+
+16
+
 Massenprozent
 
-15
+Bereinigt gemäss Ziff. II der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4913).
+
+Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
 
 817.022.101
-
-Lebensmittel und Gebrauchsgegenstände
-
 Anhang 3
 (Art. 23–28)
 
@@ -1065,16 +1142,17 @@ a. Gesamtfett
 b. fettfreie Milchtrockenmasse
 c. Gesamttrockenmasse
 
-16
-
 min. 3 Massenprozent
 min. 8 Massenprozent
 min. 30 Massenprozent
 
-Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
+17
 
 817.022.101
-Anhang 4
+
+Lebensmittel und Gebrauchsgegenstände
+
+Anhang 414
 (Art. 32 und 33)
 
 Anforderungen an Kakaopulver
@@ -1082,13 +1160,13 @@ Anforderungen an Kakaopulver
 a. Gehalt an Kakaobutter
 b. Wassergehalt
 
-min. 20 Massenprozent1
-max. 9 Massenprozent1
+min. 20 Massenprozenta
+max. 9 Massenprozenta
 
 2. fettarmes Kakaopulver
 Gehalt an Kakaobutter
 
-min. 8 Massenprozent1
+max. 20 Massenprozenta
 
 3. gezuckertes Kakaopulver
 Gehalt an Kakaopulver
@@ -1107,18 +1185,23 @@ min. 25 Massenprozent
 
 6. fettarmes gezuckertes Haushaltskakaopulver
 Gehalt an fettarmem Kakaopulver
-1
 
 min. 25 Massenprozent
 
-bezogen auf die Trockenmasse
+a
 
-17
+bezogen auf Trockenmasse
+
+14
+
+Bereinigt gemäss Ziff. II der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4913).
+
+18
+
+Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
 
 817.022.101
-
-Lebensmittel und Gebrauchsgegenstände
-
 Anhang 5
 (Art. 34–47)
 
@@ -1180,17 +1263,17 @@ a. Gesamtkakaotrockenmasse
 
 b. fettfreie Milchtrockenmasse
 
-18
-
 mindestens 25 Massenprozent; bei
 Mitverwendung von Kakaobutter muss
 der Anteil an Kakaomasse mindestens
 10 Massenprozent betragen
 mindestens 12,5 Massenprozent
 
-Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
+19
 
 817.022.101
+
+Lebensmittel und Gebrauchsgegenstände
 
 6. Rahmschokolade (Berechnung nach Art. 48)
 Milchfett
@@ -1254,15 +1337,15 @@ Bestandteilen gewonnene
 Gesamtmilchtrockenmasse
 c. Milchfett
 
+20
+
 mindestens 20 Massenprozent
 mindestens 14 Massenprozent
 mindestens 3,5 Massenprozent
 
-19
+Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
 
 817.022.101
-
-Lebensmittel und Gebrauchsgegenstände
 
 13. Schokoladeüberzugsmasse
 a. Kakaobutter
@@ -1308,8 +1391,14 @@ Schokolade (Art. 34–38 sowie 43) oder
 Kakaobutter oder
 Schokoladeüberzugsmasse (Art. 44)
 
-20
-
 mindestens 10 Massenprozent
 mindestens 10 Massenprozent
 mindestens 20 Massenprozent
+
+21
+
+817.022.101
+
+22
+
+Lebensmittel und Gebrauchsgegenstände
