@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "131.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/78558/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/78561/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15770"
 format: "pdf"
 ---
 
 131.1
 Gemeindegesetz
-Vom 16. Februar 1992 (Stand 1. Juni 2005)
+Vom 16. Februar 1992 (Stand 1. Januar 2007)
 
 Der Kantonsrat von Solothurn
 gestützt auf die Artikel 3, 24, 25, 27 Ziffer 4, 45-57 und 145 der Verfassung
@@ -267,7 +267,8 @@ Wahlen und Abstimmungen
 § 32. I. Stimmberechtigung und Wählbarkeit
 1
 1
-Das Gesetz über Wahlen und Abstimmungen ) bestimmt, wer in der Gemeinde stimmberechtigt und wählbar ist.
+Das Gesetz über die politischen Rechte ) bestimmt, wer in der Gemeinde
+stimmberechtigt und wählbar ist.
 2
 Wählbar ist auch, wer sich verpflichtet, vor Amtsantritt die Stimmberechtigung in der Gemeinde und die Wählbarkeitsvoraussetzungen zu erwerben.
 3
@@ -277,7 +278,7 @@ von Gemeindebehörden zu wählen. )
 § 33. II. Urne
 Das Verfahren der Urnenwahlen und -abstimmungen richtet sich nach
 3
-dem Gesetz über Wahlen und Abstimmungen ).
+dem Gesetz über die politischen Rechte ).
 2
 Urnenwahlen von Gemeindebehörden sind, unter Vorbehalt von § 69
 Absatz 3 und § 96 Absatz 2, nach dem Proporzwahlsystem vorzunehmen.
@@ -362,8 +363,8 @@ Bei offenen und geheimen Abstimmungen steht den Vorsitzenden der
 Stichentscheid zu.
 § 40. IV. Ergänzendes Recht
 1
-Das Gesetz über Wahlen und Abstimmungen ) findet auf Wahlen und
-Abstimmungen in der Gemeindeversammlung und in den Gemeindebehörden sinngemäss ergänzende Anwendung.
+Das Gesetz über die politischen Rechte ) findet auf Wahlen und Abstimmungen in der Gemeindeversammlung und in den Gemeindebehörden
+sinngemäss ergänzende Anwendung.
 Dritter Abschnitt
 
 Archiv
@@ -536,7 +537,7 @@ ________________
 10
 
 §§ 52-53 aufgehoben am 26. Januar 2005.
-§ 54 Buchstabe c Fassung vom 26. Januar 2005 (noch nicht in Kraft).
+§ 54 Buchstabe c Fassung vom 26. Januar 2005.
 § 54 Buchstabe d Fassung vom 26. Januar 2005.
 § 54 Buchstabe e aufgehoben am 26. Januar 2005.
 
@@ -637,6 +638,7 @@ Zu jedem Traktandum wird vorerst der Antrag des Gemeinderates erläutert.
 Danach wird die Diskussion zur Eintretensfrage eröffnet.
 3
 Vorbehalten bleibt die Behandlung der Geschäfte nach § 45.
+
 § 64. 2. Detailberatung, -abstimmungen
 1
 Beschliesst die Versammlung, auf ein Geschäft einzutreten, werden die
@@ -692,7 +694,7 @@ wählen.
 In Wahlkreisen, in denen weniger als 3 Mitglieder zu wählen sind, wird
 nach dem Majorzverfahren gewählt. Stille Wahlen nach dem Gesetz über
 1
-Wahlen und Abstimmungen ) sind zulässig.
+die politischen Rechte ) sind zulässig.
 § 70. II. Befugnisse
 Der Gemeinderat ist das vollziehende und verwaltende Organ der Gemeinde.
 2
@@ -1004,7 +1006,7 @@ ________________
 
 18
 
-§ 89 Buchstabe d Fassung vom 26. Januar 2005 (noch nicht in Kraft).
+§ 89 Buchstabe d Fassung vom 26. Januar 2005.
 § 89 Buchstabe e Fassung vom 26. Januar 2005.
 § 89 Buchstabe f aufgehoben am 26. Januar 2005.
 
@@ -1091,10 +1093,9 @@ Die Kommissionen konstituieren sich selbst.
 Der Gemeindepräsident oder die Gemeindepräsidentin lädt zur ersten
 Sitzung ein.
 § 101. III. Befugnisse
+1
 Die Kommissionen erfüllen ihre Aufgaben nach der eidgenössischen,
 kantonalen und kommunalen Gesetzgebung.
-
-1
 
 20
 
@@ -1189,25 +1190,38 @@ ausüben.
 Gemeindeschreiber oder Gemeindeschreiberin sowie Finanzverwalter
 oder Finanzverwalterin dürfen nicht sein:
 a) Mitglieder des Gemeinderates und des Gemeindeparlamentes;
-b) Ehegatten, Eltern, Kinder und Geschwister des Gemeindepräsidenten
-oder der Gemeindepräsidentin und der Ressortleiter oder Ressortleiterinnen.
+b) Ehegatten, eingetragene Partner oder Partnerinnen, Eltern, Kinder und
+Geschwister des Gemeindepräsidenten oder der Gemeindepräsidentin
+1
+und der Ressortleiter oder Ressortleiterinnen. )
+________________
+1
+
+)
+
+22
+
+§ 112 Absatz 1 Buchstabe b Fassung vom 28. Juni 2006 Eingetragene Partnerschaft.
+
+131.1
 2
+
 Der Rechnungsprüfungskommission dürfen nicht angehören:
 a) Mitglieder des Gemeinderates und des Gemeindeparlamentes;
 b) Beamte und Beamtinnen, Angestellte, Lehrer und Lehrerinnen der
 Gemeinde.
-22
-
-131.1
 § 113. 3. Verwandtschaft
 Mitglieder und Ersatzmitglieder derselben Behörde dürfen nicht sein:
-a) Ehegatten;
+a) Ehegatten sowie durch eingetragene Partnerschaft verbundene Perso1
+nen; )
 b) Eltern und Kinder;
 c) Geschwister.
-§ 114. 4. Gemeindeparlament
-Mitglieder des Gemeinderates, ihre Ehegatten, Eltern, Kinder und Geschwister dürfen dem Gemeindeparlament nicht angehören.
+2
+
+§ 114. ) 4. Gemeindeparlament
+Mitglieder des Gemeinderates, ihre Ehegatten, eingetragenen Partner
+oder Partnerinnen, Eltern, Kinder und Geschwister dürfen dem Gemeindeparlament nicht angehören.
 § 115. II. Amtszwang, Berufung
-1
 Wer stimmberechtigt und wählbar ist, muss die Wahl als nebenamtliches
 Mitglied oder Ersatzmitglied einer Behörde sowie als Beamter oder Beamtin im Nebenamt für die Dauer einer Amtsperiode annehmen.
 2
@@ -1215,6 +1229,8 @@ Falls sich trotz angesetzten Wahlgangs keine Kandidaten oder Kandidatinnen zur W
 Berufung hin zu besetzen.
 3
 Der Gemeinderat kann aus wichtigen Gründen vom Amtszwang befreien.
+1
+
 § 116. III. Amtsgelöbnis
 1
 Der Vorsteher oder die Vorsteherin des Oberamtes nimmt den Gemeindepräsidenten und Gemeindepräsidentinnen, diese danach den Mitgliedern und Ersatzmitgliedern der Behörden sowie den Beamten und Beamtinnen das Amtsgelöbnis ab.
@@ -1223,24 +1239,12 @@ Die Amtstätigkeit darf erst aufgenommen werden, wenn das Amtsgelöbnis abgelegt
 § 117. IV. Abtretungspflicht
 1
 Behördemitglieder und Ersatzmitglieder, Beamte, Beamtinnen und Angestellte haben in Ausstand zu treten:
-a) wenn sie selbst, ihre Ehegatten, Eltern, Kinder und Geschwister, ihre
-Konkubinatspartner oder Konkubinatspartnerinnen oder ihre unmittelbaren Vorgesetzten an der zu behandelnden Angelegenheit ein per1
-sönliches oder materielles Interesse besitzen; )
+a) wenn sie selbst, ihre Ehegatten, eingetragenen Partner oder Partnerinnen, durch faktische Lebensgemeinschaft verbundenen Personen, Eltern, Kinder und Geschwister oder ihre unmittelbaren Vorgesetzten an
+der zu behandelnden Angelegenheit ein persönliches oder materielles
+3
+Interesse besitzen; )
 b) wenn sie sich schon in anderer amtlicher Stellung oder aufgrund eines
 privatrechtlichen Mandats mit der Sache befasst haben.
-2
-Bei Wahlen auf Ausschreibung hin haben der Bewerber oder die Bewerberin und die in Absatz 1 genannten Verwandten in den Ausstand zu
-treten.
-3
-Bei Geschäften, welche die ganze Gemeinde oder Teile davon, andere
-öffentlich-rechtliche Organisationen oder eine allgemein umschriebene
-Mehrheit von Personen betreffen, namentlich bei rechtsetzenden Erlassen,
-2
-besteht keine Abtretungspflicht. )
-4
-3
-An der Gemeindeversammlung besteht keine Abtretungspflicht. )
-
 ________________
 1
 
@@ -1251,20 +1255,33 @@ ________________
 2
 3
 
-§ 117 Absatz 1 Buchstabe a Fassung vom 26. Januar 2005.
-§ 117 Absatz 3 angefügt am 26. Januar 2005.
-§ 117 Absatz 4 angefügt am 26. Januar 2005.
+§ 113 Buchstabe a Fassung vom 28. Juni 2006 Eingetragene Partnerschaft.
+§ 114 Fassung vom 28. Juni 2006 Eingetragene Partnerschaft.
+§ 117 Absatz 1 Buchstabe a Fassung vom 28. Juni 2006 Eingetragene Partnerschaft.
 
 23
 
 131.1
-§ 118. V. Disziplinarrecht
+2
+
+Bei Wahlen auf Ausschreibung hin haben der Bewerber oder die Bewerberin und die in Absatz 1 genannten Verwandten in den Ausstand zu
+treten.
+3
+Bei Geschäften, welche die ganze Gemeinde oder Teile davon, andere
+öffentlich-rechtliche Organisationen oder eine allgemein umschriebene
+Mehrheit von Personen betreffen, namentlich bei rechtsetzenden Erlassen,
 1
+besteht keine Abtretungspflicht. )
+4
+2
+An der Gemeindeversammlung besteht keine Abtretungspflicht. )
+§ 118. V. Disziplinarrecht
+3
 Das Disziplinarrecht richtet sich nach dem Verantwortlichkeitsgesetz ).
 Zweiter Abschnitt
 
 Behördemitglieder, Mandatsentzug
-2
+4
 
 119. ) Der Gemeinderat, bei der ausserordentlichen Gemeindeorganisation das Gemeindeparlament, kann Behördemitgliedern, die während eines
 Kalenderjahres 1/3 der Sitzungen unentschuldigt ferngeblieben sind, ihr
@@ -1272,7 +1289,7 @@ Mandat entziehen.
 Dritter Abschnitt
 
 Beamte, Beamtinnen und Angestellte
-3
+5
 
 § 120. ) I. Allgemeines
 1. Umschreibung des Dienstverhältnisses
@@ -1289,6 +1306,29 @@ angestellt werden und deren Dienstverhältnis gegenseitig gekündigt werden kann
 4
 Aushilfsweise und befristete Arbeitsverhältnisse sowie Lehrverhältnisse
 können privatrechtlich ausgestaltet werden.
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+2
+3
+
+24
+
+§ 117 Absatz 3 angefügt am 26. Januar 2005.
+§ 117 Absatz 4 angefügt am 26. Januar 2005.
+BGS 124.21.
+§ 119 Fassung vom 26. Januar 2005.
+§ 120 Fassung vom 26. Januar 2005.
+
+131.1
 § 121. 2. Dienst- und Gehaltsordnung
 Jede Gemeinde hat in einer Dienst- und Gehaltsordnung die Rechte und
 Pflichten des haupt- und nebenamtlichen Gemeindepersonals festzuhalten.
@@ -1297,23 +1337,6 @@ In der Gemeindeordnung können:
 a) verschiedene Beamtungen in einem Amt zusammengefasst werden;
 b) Inhabern und Inhaberinnen von Gemeindeämtern auch vom Bund oder
 Kanton delegierte Funktionen übertragen werden.
-________________
-1
-
-)
-)
-)
-
-2
-3
-
-24
-
-BGS 124.21.
-§ 119 Fassung vom 26. Januar 2005.
-§ 120 Fassung vom 26. Januar 2005.
-
-131.1
 § 123. 4. Besondere Wählbarkeitsvoraussetzungen
 1
 Die Gemeinden können in der Dienst- und Gehaltsordnung für bestimmte
@@ -1334,7 +1357,6 @@ Die Gemeinde kann eine Vertrauensschadenversicherung abschliessen.
 Jede Gemeinde wählt einen Gemeindepräsidenten oder eine Gemeindepräsidentin nach dem Majorzwahlverfahren.
 § 127. A. Besonderheiten der Gemeindepräsidentenwahl
 a) Ordentliche Gemeindeorganisation
-1
 Ist der Gemeindepräsident oder die Gemeindepräsidentin nicht bereits als
 Mitglied des Gemeinderates gewählt, wird das Mandat derjenigen Gemeinderatsliste angerechnet, zu der sich die gewählte Person bekennt und
 die sie anerkennt.
@@ -1343,13 +1365,8 @@ Wenn sich die gewählte Person nicht zu einer im Gemeinderat vertretenen Liste b
 aber nicht anerkannt wird, so verliert diejenige Liste ein Gemeinderatsmandat:
 a) mit dem letztvergebenen Restmandat;
 b) mit der kleinsten Bruchzahl, wenn keine Restmandate vergeben wurden;
-c) mit der grössten Mandatszahl, wenn der Gemeinderat in stiller Wahl
-gewählt wurde.
-3
-Wenn in einer Kirchgemeinde ein Gemeindepräsident oder eine Gemeindepräsidentin aus einem Majorzwahlkreis gewählt wird, tritt die gewählte
-Person, wenn sie dem Gemeinderat nicht angehört, anstelle des letztgewählten Gemeinderatsmitgliedes dieses Majorzwahlkreises in den Gemeinderat ein.
-§ 128. b) Ausserordentliche Gemeindeorganisation mit Majorzsystem
-In Gemeinden mit ausserordentlicher Gemeindeorganisation ist der Gemeindepräsident oder die Gemeindepräsidentin aus der Mitte des Gemeinderates zu wählen.
+1
+
 ________________
 1
 
@@ -1360,6 +1377,13 @@ BGS 113.111.
 25
 
 131.1
+c) mit der grössten Mandatszahl, wenn der Gemeinderat in stiller Wahl
+gewählt wurde.
+3
+Wenn in einer Kirchgemeinde ein Gemeindepräsident oder eine Gemeindepräsidentin aus einem Majorzwahlkreis gewählt wird, tritt die gewählte
+Person, wenn sie dem Gemeinderat nicht angehört, anstelle des letztgewählten Gemeinderatsmitgliedes dieses Majorzwahlkreises in den Gemeinderat ein.
+§ 128. b) Ausserordentliche Gemeindeorganisation mit Majorzsystem
+In Gemeinden mit ausserordentlicher Gemeindeorganisation ist der Gemeindepräsident oder die Gemeindepräsidentin aus der Mitte des Gemeinderates zu wählen.
 § 129. B. Aufgaben
 Der Gemeindepräsident oder die Gemeindepräsidentin leitet die Gemeindegeschäfte und koordiniert im Ressortsystem die Tätigkeit der einzelnen
 Ressorts.
@@ -1393,12 +1417,17 @@ b) ist insbesondere verantwortlich, dass
 1. das Vermögen der Gemeinde und das ihr anvertraute Vermögen
 zweckmässig verwaltet werden;
 2. der Voranschlag entworfen und die Rechnung geführt werden.
+26
+
+131.1
 3
+
 Der Gemeinderat regelt die Unterschriftsberechtigung.
-4
 In der Gemeindeordnung kann festgelegt werden, dass aussenstehende
 Fachleute anstelle des Finanzverwalters oder der Finanzverwalterin den
 Finanzhaushalt führen.
+4
+
 1
 
 § 133. ) 5. Weitere Beamte, Beamtinnen und Angestellte
@@ -1406,26 +1435,14 @@ Finanzhaushalt führen.
 Jede Einwohnergemeinde wählt den Friedensrichter oder die Friedensrichterin.
 2
 Jede Kirchgemeinde wählt die Pfarrer oder Pfarrerinnen.
-________________
-1
-
-)
-
-26
-
-§ 133 Fassung vom 8. November 2000.
-
-131.1
 3
-
 Jede Bürgergemeinde, die Wald bewirtschaftet, wählt einen Förster oder
 eine Försterin.
+4
 Für die Anstellung der Lehrer und Lehrerinnen gilt die Schulgesetzgebung.
 5
 In der kantonalen und kommunalen Gesetzgebung können weitere
 haupt- oder nebenamtliche Stellen vorgeschrieben oder geschaffen werden
-4
-
 Sechster Titel
 
 Finanzhaushalt
@@ -1438,7 +1455,7 @@ Das Gemeindevermögen ist für öffentliche Aufgaben zu verwenden.
 2
 Es ist so zu verwalten, dass sein Bestand nicht gefährdet ist.
 3
-In Bürgergemeinden sind das Eigenkapital, das Vermögen und die Erträge für die verfassungsmässigen Aufgaben, hauptsächlich aber für forstli1
+In Bürgergemeinden sind das Eigenkapital, das Vermögen und die Erträge für die verfassungsmässigen Aufgaben, hauptsächlich aber für forstli2
 che Zwecke zu verwenden. )
 § 135. 2. Vermögensanlage
 1
@@ -1449,6 +1466,20 @@ verwendet wird, ertragbringend anzulegen.
 Das Anlagerisiko ist angemessen und zweckmässig zu verteilen.
 § 136. II. Führung des Finanzhaushaltes
 Der Finanzhaushalt der Gemeinde ist gesetzmässig, sparsam und wirtschaftlich zu führen.
+________________
+1
+
+)
+)
+
+2
+
+§ 133 Fassung vom 8. November 2000.
+§ 134 Absatz 3 Fassung vom 29. Januar 1995; GS 93, 462.
+
+27
+
+131.1
 § 137. III. Rechnungswesen, Rechnungsprüfung und Finanzkontrolle
 1
 Das Rechnungswesen vermittelt eine klare, vollständige und wahrheitsgetreue Übersicht über den Finanzhaushalt.
@@ -1459,16 +1490,6 @@ b) den Voranschlag und die Jahresrechnung nach dem vom Departement
 festgelegten Rechnungsmodell.
 3
 Sie gewährleisten die Rechnungsprüfung und Finanzkontrolle.
-________________
-1
-
-)
-
-§ 134 Absatz 3 Fassung vom 29. Januar 1995; GS 93, 462.
-
-27
-
-131.1
 Zweiter Abschnitt
 
 Finanzplan
@@ -1503,17 +1524,16 @@ einem besonderen Traktandum aufzuheben oder zu ändern.
 § 142. 3. Neue Ausgaben
 1
 Bevor über den Voranschlag beschlossen wird, sind nicht gebundene
-einmalige und jährlich wiederkehrende Ausgaben, die einen in der Gemeindeordnung zu bestimmenden Betrag übersteigen, vom zuständigen
+einmalige und jährlich wiederkehrende Ausgaben, die einen in der Ge28
+
+131.1
+meindeordnung zu bestimmenden Betrag übersteigen, vom zuständigen
 Organ unter einem besonderen Traktandum zu beschliessen.
 2
 Die übrigen nicht gebundenen Ausgaben können in den Voranschlag
 aufgenommen und gleichzeitig mit der Schlussabstimmung über den Voranschlag beschlossen werden.
 § 143. 4. Ausgabenfinanzierung
 Mit dem Voranschlag ist festzulegen, wie die Ausgaben finanziert werden.
-
-28
-
-131.1
 § 144. 5. Steuerfuss
 1
 Im Voranschlag ist der Steuerfuss für das nächste Jahr festzusetzen.
@@ -1554,15 +1574,6 @@ Kreditperiode übertragen.
 5
 Die Globalbudgets müssen folgende Anforderungen erfüllen:
 a) Budgetierung nach Produktegruppen und nach Saldovorgaben;
-b) Leistungsaufträge;
-c) Wirkungs- oder Leistungsmessung durch Indikatoren und Standards;
-d) Controlling.
-6
-Mehrjährige Globalbudgets können als befristete, mit Leistungsaufträgen
-verknüpfte Verpflichtungskredite oder Ertragsüberschussvorgaben beschlossen werden.
-7
-Die übrigen kantonalen Vorschriften, insbesondere jene des Finanzhaushaltsrechts über die Gemeinden, bleiben vorbehalten.
-
 ________________
 1
 
@@ -1575,6 +1586,14 @@ bis
 29
 
 131.1
+b) Leistungsaufträge;
+c) Wirkungs- oder Leistungsmessung durch Indikatoren und Standards;
+d) Controlling.
+6
+Mehrjährige Globalbudgets können als befristete, mit Leistungsaufträgen
+verknüpfte Verpflichtungskredite oder Ertragsüberschussvorgaben beschlossen werden.
+7
+Die übrigen kantonalen Vorschriften, insbesondere jene des Finanzhaushaltsrechts über die Gemeinden, bleiben vorbehalten.
 Vierter Abschnitt
 
 Jahresrechnung
@@ -1590,13 +1609,13 @@ Die Jahresrechnung gliedert sich in Verwaltungsrechnung und Bestandesrechnung.
 2
 Für Gemeindeunternehmen werden getrennte Jahresrechnungen geführt.
 § 149. 2. Verwaltungs- und Bestandesrechnung
+1
 Die Verwaltungsrechnung setzt sich zusammen aus der Laufenden Rechnung und der Investitionsrechnung.
 2
 Die Bestandesrechnung enthält die Vermögenswerte und allenfalls den
 Bilanzfehlbetrag sowie die Verpflichtungen und das Eigenkapital.
-1
-
 § 150. 3. Ergänzung
+1
 Die Jahresrechnung ist zu ergänzen mit:
 a) der Verpflichtungskreditkontrolle;
 b) der Artengliederung;
@@ -1609,23 +1628,15 @@ Pfandbestellungen zugunsten Dritter;
 b) Verpflichtungen für Rückzahlungen von Bevorschussungen bei Erschliessungen;
 c) der Gesamtbetrag der nichtbilanzierten Leasingverpflichtungen;
 d) die Brandversicherungswerte der Sachanlagen des Finanz- und Verwaltungsvermögens;
+
+30
+
+131.1
 e) die Beträge, Zinssätze und Fälligkeiten der von der Gemeinde ausgegebenen Anleihensobligationen;
 f) Angaben über Gegenstand und Betrag von Aufwertungen im Finanzvermögen;
 g) Angaben bei wesentlichen Änderungen in der Rechnungslegung;
 1
 h) Angaben über wesentliche Beteiligungen an Unternehmen. )
-1
-
-________________
-1
-
-)
-
-30
-
-§ 150 Absatz 2 Fassung vom 26. Januar 2005.
-
-131.1
 § 151. III. Zweckgebundene Mittel
 1. Spezialfinanzierungen und Zuwendungen Dritter
 1
@@ -1657,6 +1668,17 @@ Der Abschreibungssatz beträgt mindestens 8%.
 Darlehen und Beteiligungen des Verwaltungsvermögens sind nach kaufmännischen Grundsätzen zu bewerten.
 4
 Das Departement kann in besonderen Fällen Ausnahmen bewilligen.
+
+________________
+1
+
+)
+
+§ 150 Absatz 2 Fassung vom 26. Januar 2005.
+
+31
+
+131.1
 Fünfter Abschnitt
 
 Rechnungsprüfung und Finanzkontrolle
@@ -1666,10 +1688,6 @@ Während des Rechnungsjahres überwacht die Rechnungsprüfungskommission den Fin
 2
 Sie erstattet dem Gemeinderat Bericht und unterbreitet ihm Anträge, wie
 allfällige Mängel zu beheben sind.
-
-31
-
-131.1
 1
 
 § 156. ) II. Jahresabschluss
@@ -1719,10 +1737,10 @@ Unternehmen
 Die Gemeinden erfüllen ihre öffentlichen Aufgaben in der Regel selbst.
 2
 Sie können unter Vorbehalt besonderer Bestimmungen der Spezialgesetzgebung öffentliche Aufgaben
-a) innerhalb der Gemeindeorganisation ausgliedern, indem sie
+c) innerhalb der Gemeindeorganisation ausgliedern, indem sie
 1. Verwaltungszweige organisatorisch verselbständigen oder Spezialfinanzierungen bilden;
 2. Gemeindeunternehmen mit eigener öffentlich-rechtlicher Rechtspersönlichkeit gründen;
-b) an Dritte auslagern, indem sie
+d) an Dritte auslagern, indem sie
 1. sich an Unternehmen mit privatrechtlicher Rechtspersönlichkeit beteiligen oder solche gründen;
 2. Leistungsvereinbarungen abschliessen.
 3
@@ -1891,8 +1909,8 @@ e) die finanziellen Mittel auszuweisen und festzuhalten, wie die finanziellen La
 f) die Rechte und Pflichten der Verbandsgemeinden sowie die Ein- und
 Austrittsbedingungen zu bestimmen;
 g) die Liquidation zu regeln.
-
 § 169. IV. Politische Rechte der Stimmberechtigten
+1
 Den Stimmberechtigten stehen mit Ausnahme der obligatorischen Urnenwahlen und -abstimmungen die gleichen politischen Rechte zu wie in
 den Gemeinden:
 a) im Zweckverband mit Zweckverbandsversammlung wie in der ordentlichen Gemeindeorganisation;
@@ -1903,8 +1921,6 @@ Beschlüsse und Wahlen an der Urne zu befinden ist.
 3
 Die Stimmberechtigten sind jährlich über die Geschäftsführung und den
 Finanzhaushalt des Zweckverbandes zu orientieren.
-1
-
 § 170. V. Mitwirkungsrechte der Verbandsgemeinden
 1
 1
@@ -2250,6 +2266,7 @@ Stimmberechtigte die Gemeinde.
 1
 
 § 200. II. Beschwerden in besonderen Fällen )
+1
 Beim Departement kann Beschwerde geführt werden gegen
 a) Beschlüsse über Nichtwiederwahlen, die nicht von der Gemeindeversammlung, vom Gemeindeparlament oder an der Urne gefasst werden;
 b) gegen die Kündigung definitiver Anstellungsverhältnisse und die Entlassung aus wichtigen Gründen;
@@ -2264,8 +2281,6 @@ Gegen die Verfügung des Departementes ist die Verwaltungsgerichtsbeschwerde zul
 Der Rechtsschutz der Lehrkräfte an den Volksschulen richtet sich nach der
 3
 Gesetzgebung über das Staatspersonal. )
-1
-
 § 201. III. Beschwerden gegen interkommunale Organisationen
 Die Beschlüsse der Zweckverbände und der übrigen der Zusammenarbeit
 der Gemeinden dienenden öffentlich-rechtlichen Organisationen sind nach
@@ -2474,8 +2489,8 @@ c) Das Volksschulgesetz vom 14. September 1969 ) wird wie folgt geändert:
 § 57. Die ordentliche Wahlperiode der Lehrer entspricht der verfassungsmässigen vierjährigen Amtsdauer. Wahlen innerhalb der Amtsdauer haben jeweilen nur für deren Rest Gültigkeit.
 4
 
-d) Das Gesetz über Wahlen und Abstimmungen vom 2. März 1980 ) wird
-wie folgt geändert:
+d) Das Gesetz über die politischen Rechte vom 2. März 1980 ) wird wie
+folgt geändert:
 1. § 2 lautet neu:
 § 2. Die Stimmfähigkeit richtet sich nach der Kantonsverfassung.
 
@@ -2572,16 +2587,23 @@ GS 89, 584 (BGS 131.71).
 Mit dem Inkrafttreten dieses Gesetzes ist das Gemeindegesetz vom
 1
 27. März 1949 ) aufgehoben.
+bis 2
+
+bis
+
+§ 217 . )II .Übergangsbestimmung zur Teilrevision vom 28. Juni 2006
+Die Gemeinden passen ihre Vorschriften innert zwei Jahren seit Inkrafttreten der Teilrevision vom 28. Juni 2006 an.
 § 218. III. Vollzugsverordnungen
 Der Regierungsrat kann eine Vollzugsverordnung und eine Verordnung
 über den Finanzhaushalt der Gemeinden erlassen.
 § 219. IV. Inkrafttreten
-1
 Dieses Gesetz unterliegt dem obligatorischen Referendum. Der Regierungsrat bestimmt das Inkrafttreten.
 2
 Die Behördemitglieder, Beamten, Beamtinnen und Angestellten bleiben
 in ihrem Amt, bis die verfassungsmässige Amtsdauer abgelaufen ist. Neuwahlen und Ersatzwahlen erfolgen nach diesem Gesetz.
-2
+1
+
+3
 
 Inkrafttreten am 1. Juli 1992. )
 Publiziert als Beilage zum Amtsblatt vom 10. April 1992.
@@ -2591,10 +2613,14 @@ ________________
 
 )
 )
+)
 
 2
+3
 
 GS 78 Beilage nach 67; GS 85, 1090.
+bis
+§ 217 eingefügt am 28. Juni 2006 Eingetragene Partnerschaft.
 Inkrafttreten der Änderungen vom:
 - 29. Januar 1995 am 1. Januar 1996;
 - 4. Mai 1997 am 1. Juli 1997;
@@ -2603,6 +2629,8 @@ Inkrafttreten der Änderungen vom:
 - 8. November 2000 am 1. August 2001;
 - 21. Februar 2001 am 1. Januar 2003;
 - 3. September 2003 (WoVG) am 1. Januar 2005;
-- 26. Januar 2005 am 1. Juni 2005 (§ 54 Buchstabe c und § 89 Buchstabe d treten später in Kraft).
+- 26. Januar 2005 am 1. Juni 2005 (§ 54 Buchstabe c und § 89 Buchstabe d am
+1. November 2005);
+- 28. Juni 2006 am 1. Januar 2007.
 
 49
