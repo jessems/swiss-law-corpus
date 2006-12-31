@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
 title: "Bundesgesetz vom 7. Oktober 1994 über die kriminalpolizeilichen Zentralstellen des Bundes und gemeinsame Zentren für Polizei- und Zollzusammenarbeit mit anderen Staaten (ZentG)"
 short: "ZentG"
 lang: "de"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20060701-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Bundes
 360
 
 (ZentG)1
-vom 7. Oktober 1994 (Stand am 20. Juni 2006)
+vom 7. Oktober 1994 (Stand am 27. Dezember 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 64bis und 85 Ziffer 7 der Bundesverfassung2,3
@@ -81,8 +81,7 @@ setzen die Polizeiverbindungsleute im Ausland ein;
 
 f.
 
-führen gerichtspolizeiliche Ermittlungen durch, wenn der Bund dafür
-zuständig ist.
+führen gerichtspolizeiliche Ermittlungen durch, wenn der Bund dafür zuständig ist.
 
 Art. 3
 
@@ -147,9 +146,7 @@ andere Behörden, die für Bewilligungen im Zusammenhang mit dem Verkehr mit bes
 2 Über
 
 Anstände innerhalb der Bundesverwaltung entscheidet die übergeordnete
-Behörde, über Anstände zwischen Organen des Bundes und der Kantone die
-Beschwerdekammer des Bundesstrafgerichts.5
-
+Behörde, über Anstände zwischen Organen des Bundes und der Kantone die Beschwerdekammer des Bundesstrafgerichts.5
 Art. 5
 
 Polizeiverbindungsleute
@@ -360,13 +357,11 @@ Art. 14
 
 Information der Betroffenen und Auskünfte
 
-1 Die
+1 Die Beschaffung von Personendaten braucht für die betroffene Person nicht er-
 
-Beschaffung von Personendaten braucht für die betroffene Person nicht
-erkennbar zu sein, sofern der Zweck der Strafverfolgung es erfordert. Ist die
-Beschaffung der Daten für die betroffene Person nicht erkennbar, so muss diese
-nachträglich darüber informiert werden, sofern nicht wichtige Interessen der Strafverfolgung entgegenstehen oder die nachträgliche Mitteilung mit einem unverhältnismässigen Aufwand verbunden wäre.
-
+kennbar zu sein, sofern der Zweck der Strafverfolgung es erfordert. Ist die Beschaffung der Daten für die betroffene Person nicht erkennbar, so muss diese nachträglich
+darüber informiert werden, sofern nicht wichtige Interessen der Strafverfolgung entgegenstehen oder die nachträgliche Mitteilung mit einem unverhältnismässigen
+Aufwand verbunden wäre.
 2 Jede Person kann vom Eidgenössischen Datenschutz- und Öffentlichkeitsbeauf-
 
 tragten17 verlangen, dass er prüfe, ob bei einer Zentralstelle rechtmässig Daten über
@@ -377,11 +372,11 @@ Vorhandensein allfälliger Fehler in der Datenbearbeitung eine Empfehlung zu der
 Behebung an die Zentralstelle gerichtet habe.18
 3 Ein Rechtsmittel gegen diese Mitteilung ist ausgeschlossen. Die betroffene Person
 
-kann jedoch von der Eidgenössischen Datenschutz- und Öffentlichkeitskommission
-verlangen, dass diese die Mitteilung des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten oder den Vollzug der von ihm abgegebenen Empfehlung
-überprüfe. Die Eidgenössische Datenschutz- und Öffentlichkeitskommission teilt ihr
-in einer stets gleichlautenden Antwort mit, dass die Prüfung im begehrten Sinne
-durchgeführt wurde.19
+kann jedoch verlangen, dass der Präsident oder die Präsidentin der auf dem Gebiet
+des Datenschutzes zuständigen Abteilung des Bundesverwaltungsgerichts die Mitteilung des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten oder den
+Vollzug der von ihm abgegebenen Empfehlung überprüft. Der Präsident oder die
+Präsidentin teilt der Person in einer stets gleich lautenden Antwort mit, dass die
+Prüfung im begehrten Sinne durchgeführt wurde.19
 4 Registrierten Personen, die ein Auskunftsgesuch gestellt haben, wird beim Dahin-
 
 fallen der Interessen der Strafverfolgung an der Geheimhaltung, spätestens bei
@@ -403,16 +398,14 @@ a.
 
 6
 
-die Einzelheiten der Datenverarbeitung durch die Zentralstellen und die
-Koordination der Systeme;
-
+die Einzelheiten der Datenverarbeitung durch die Zentralstellen und die Koordination der Systeme;
 «Der Datenschutzbeauftragte» bezeichnet die Amtsstelle nach Artikel 26 ff. des
 BG vom 19. Juni 1992 über den Datenschutz (SR 235.1), weshalb auf die sprachliche
 Gleichbehandlung der Geschlechter verzichtet wird.
 Fassung gemäss Anhang Ziff. 5 des Öffentlichkeitsgesetzes vom 17. Dez. 2004,
 in Kraft seit 1. Juli 2006 (SR 152.3).
-Fassung gemäss Anhang Ziff. 5 des Öffentlichkeitsgesetzes vom 17. Dez. 2004,
-in Kraft seit 1. Juli 2006 (SR 152.3).
+Fassung gemäss Ziff. I 7 der V der BVers vom 20. Dez. 2006 über die Anpassung von
+Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759).
 
 Kriminalpolizeiliche Zentralstellen des Bundes
 

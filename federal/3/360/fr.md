@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
 title: "Loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération et les centres communs de coopération policière et douanière avec d'autres États (LOC)"
 short: "LOC"
 lang: "fr"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20060701-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,13 @@ Loi fédérale
 sur les Offices centraux de police
 criminelle de la Confédération
 
-360.
+360
 
 (LOC1)
-du 7 octobre 1994 (Etat le 20 juin 2006)
+du 7 octobre 1994 (Etat le 27 décembre 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 64bis et 85, ch. 7, de la constitution2;3
+vu les art. 64bis et 85, ch. 7, de la constitution2,3
 vu le message du Conseil fédéral du 12 janvier 19944,
 arrête:
 
@@ -75,7 +75,7 @@ FF 1994 I 1125
 
 1
 
-360.
+360
 
 Coordination et prestation de service de la police
 
@@ -171,7 +171,7 @@ Offices centraux de police criminelle
 
 Art. 5
 
-360.
+360
 
 Agents de liaison
 
@@ -240,7 +240,7 @@ faveur de la Confédération dans les domaines du crime organisé et de la crimi
 
 3
 
-360.
+360
 
 Coordination et prestation de service de la police
 
@@ -313,7 +313,7 @@ Art. 11
 
 Systèmes de traitement des données
 
-360.
+360
 
 1 Les Offices centraux de police criminelle de la Confédération gèrent un système
 
@@ -375,7 +375,7 @@ RS 235.1
 
 5
 
-360.
+360
 
 Coordination et prestation de service de la police
 
@@ -406,12 +406,10 @@ adressé à l’office central la recommandation de remédier à une erreur comm
 le traitement des données.
 3 Il ne peut être fait usage d’aucune voie de droit envers cette communication. La
 
-personne concernée peut cependant exiger que la Commission fédérale de la protection des données et de la transparence18 examine la communication du Préposé
-fédéral à la protection des données et à la transparence ou les modalités d’exécution
-de la recommandation qu’il a émises. La Commission fédérale de la protection des
-données et de la transparence communique à la personne concernée une réponse au
-libellé toujours identique selon laquelle l’examen a eu lieu conformément au sens de
-la requête.
+personne concernée peut cependant exiger que le président de la cour du Tribunal
+administratif fédéral qui est compétente en matière de protection des données examine la communication du Préposé fédéral à la protection des données et à la transparence ou les modalités d’exécution de la recommandation qu’il a émises. Le
+président communique à la personne concernée une réponse au libellé toujours
+identique selon laquelle l’examen a eu lieu conformément au sens de la requête.18
 4 Les personnes recensées ayant déposé une demande de renseignements sont ren-
 
 seignées dès lors que les intérêts liés à la procédure pénale n’exigent plus le secret,
@@ -427,9 +425,8 @@ volume de travail excessif.
 Nouvelle dénomination selon le ch. 5 de l’annexe à la loi du 17 déc. 2004 sur la
 transparence, en vigueur depuis le 1er juillet 2006 (RS 152.3). Il a été tenu compte de
 cette modification dans tout le présent texte.
-Nouvelle dénomination selon le ch. 5 de l’annexe à la loi du 17 déc. 2004 sur la
-transparence, en vigueur depuis le 1er juillet 2006 (RS 152.3). Il a été tenu compte de
-cette modification dans tout le présent texte.
+Nouvelle teneur selon le ch. I 7 de l'O de l'Ass. féd. du 20 déc. 2006 concernant l'adaptation d'actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi sur le
+Tribunal administratif fédéral (RO 2006 5599; FF 2006 7351).
 
 Offices centraux de police criminelle
 
@@ -441,7 +438,7 @@ Art. 15
 
 Dispositions d’exécution
 
-360.
+360
 
 Le Conseil fédéral règle par voie d’ordonnance:
 a.
@@ -473,7 +470,7 @@ ACF du 22 fév. 1995 (RO 1995 880)
 
 7
 
-360.
+360
 
 8
 
