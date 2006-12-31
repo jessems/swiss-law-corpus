@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/737_757_755"
 title: "Legge federale del 20 dicembre 1968 sulla procedura amministrativa (PA)"
 short: "PA"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20040101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla procedura amministrativa
 
 172.021
 
-del 20 dicembre 1968 (Stato 9 dicembre 2003)
+del 20 dicembre 1968 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 103 della Costituzione federale1;2
@@ -29,7 +29,6 @@ d’applicazione
 I. Principio
 
 1 La presente legge si applica alla procedura negli affari amministrativi
-
 trattati e decisi in prima istanza o su ricorso da un’autorità amministrativa federale.
 2 Sono autorità nel senso del capoverso 1:
 
@@ -43,19 +42,11 @@ c.
 
 gli istituti o le aziende federali autonomi;
 
+cbis.7 il Tribunale amministrativo federale;
 d.
 
 le commissioni federali;
 
-e.
-
-altre istanze od organismi indipendenti dall’amministrazione
-federale, in quanto decidano nell’adempimento d’un compito
-di diritto pubblico a essi affidato dalla Confederazione.
-
-3 Nella procedura delle autorità cantonali di ultima istanza che non
-
-decidono definitivamente in virtù del diritto pubblico federale sono
 RU 1969 755
 1
 [CS 1 3]. A questa disposizione corrispondono ora gli art. 177 cpv. 3 e 187 cpv. 1 lett. d
@@ -73,6 +64,9 @@ Nuovo testo giusta il n. 4 dell’all. della LF dell’8 ott. 1999, in vigore da
 (RU 2000 273 277; FF 1999 4178 4961).
 6
 RS 172.221.10. Vedi ora la L del 24 mar. 2000 sul personale federale (RS 172.220.1).
+7
+Introdotta dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+in vigore dal 1° gen. 2007 (RS 173.32).
 
 1
 
@@ -80,11 +74,20 @@ RS 172.221.10. Vedi ora la L del 24 mar. 2000 sul personale federale (RS 172.220
 
 Procedura amministrativa
 
+e.
+
+altre istanze od organismi indipendenti dall’amministrazione
+federale, in quanto decidano nell’adempimento d’un compito
+di diritto pubblico a essi affidato dalla Confederazione.
+
+3 Nella procedura delle autorità cantonali di ultima istanza che non
+
+decidono definitivamente in virtù del diritto pubblico federale sono
 applicabili soltanto gli articoli 34 a 38 e 61 capoversi 2 e 3 concernenti
 la notificazione delle decisioni e l’articolo 55 capoversi 2 e 4 concernente la revoca dell’effetto sospensivo. È fatto salvo l’articolo 97
-capoverso 2 della legge federale del 20 dicembre 19467 sull’assicurazione per la vecchiaia e per i superstiti concernente la revoca
+capoverso 2 della legge federale del 20 dicembre 19468 sull’assicurazione per la vecchiaia e per i superstiti concernente la revoca
 dell’effetto sospensivo a ricorsi contro le decisioni delle casse di
-compensazione.8 9
+compensazione.9 10
 Art. 2
 II. Eccezioni
 1. Applicabilità
@@ -100,8 +103,19 @@ esami di capacità.
 3 Gli articoli 20 a 24 si applicano alla procedura delle commissioni di
 
 stima in materia d’espropriazione.
+4 La procedura davanti al Tribunale amministrativo federale è retta
+
+dalla presente legge, in quanto la legge del 17 giugno 200511 sul Tribunale amministrativo federale non vi deroghi.12
 Art. 3
 2. Inapplicabilità
+
+8
+9
+10
+11
+12
+
+2
 
 Non sono regolate dalla presente legge:
 a.
@@ -116,43 +130,36 @@ la procedura di prima istanza in materia di personale federale
 concernente l’istituzione iniziale del rapporto di servizio, la
 promozione, gli ordini di servizio e l’autorizzazione al procedimento penale contro l’agente;
 
-c.
-
-la procedura di prima istanza nelle cause amministrative penali
-e la procedura d’accertamento della polizia giudiziaria;
-
-d.10 la procedura della giustizia militare, compresa la giustizia militare disciplinare,
-
-7
-8
-9
-10
-
-2
-
 RS 831.10
 Nuovo testo del per. giusta il n. 2 dell’all. alla LF del 6 ott. 2000 sulla parte generale del
 diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 Nuovo testo giusta il n. II 7 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore
 dal 1° gen. 1979 (RU 1978 391 419; FF 1976 III 1).
-Nuovo testo giusta il n. 1 dell’all. della LF del 22 giu. 1990, in vigore dal 1° gen. 1991
-(RU 1990 1882 1892; FF 1989 II 942).
+RS 173.32
+Introdotto dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+in vigore dal 1° gen. 2007 (RS 173.32).
 
 172.021
 
 Legge federale
 
+c.
+
+la procedura di prima istanza nelle cause amministrative penali
+e la procedura d’accertamento della polizia giudiziaria;
+
+d.13 la procedura della giustizia militare, compresa la giustizia militare disciplinare,
 la procedura in affari in materia di comando giusta l’articolo 37 come pure la procedura speciale giusta gli articoli 38 e
-39 della legge militare del 3 febbraio 199511,12
-...13
-dbis.14 la procedura in materia di assicurazioni sociali, sempre che la
-legge federale del 6 ottobre 200015 sulla parte generale del
+39 della legge militare del 3 febbraio 199514,15
+...16
+dbis.17 la procedura in materia di assicurazioni sociali, sempre che la
+legge federale del 6 ottobre 200018 sulla parte generale del
 diritto delle assicurazioni sociali sia applicabile;
 e.
 
 la procedura dello sdoganamento;
 
-ebis.16 la procedura di reclamo contro le emissioni radiotelevisive
+ebis.19 la procedura di reclamo contro le emissioni radiotelevisive
 dinanzi all’autorità indipendente di ricorso in materia radiotelevisiva;
 f.
 
@@ -165,11 +172,20 @@ III. Disposizioni
 completive
 
 Le disposizioni del diritto federale che regolano più compiutamente un
-procedimento sono applicabili in quanto non siano contrarie alle presente legge.
+procedimento sono applicabili in quanto non siano contrarie alle
+presente legge.
 Art. 5
 
 B. Definizioni
 I. Decisioni
+
+13
+14
+15
+16
+17
+18
+19
 
 1 Sono decisioni i provvedimenti delle autorità nel singolo caso, fon-
 
@@ -184,21 +200,8 @@ b.
 l’accertamento dell’esistenza, dell’inesistenza o dell’estensione
 di diritti o di obblighi;
 
-c.
-
-il rigetto o la dichiarazione d’inammissibilità d’istanze dirette
-alla costituzione, alla modificazione, all’annullamento o all’accertamento di diritti o di obblighi.
-
-2 Sono decisioni anche quelle in materia d’esecuzione (art. 41 cpv. 1
-
-lett. a e b), le decisioni incidentali (art. 45), le decisioni su opposizione
-11
-12
-13
-14
-15
-16
-
+Nuovo testo giusta il n. 1 dell’all. della LF del 22 giu. 1990, in vigore dal 1° gen. 1991
+(RU 1990 1882 1892; FF 1989 II 942).
 RS 510.10
 Nuovo testo del per. giusta il n. 1 dell’appendice alla LF del 3 feb. 1995 sull’esercito e
 sull’amministrazione militare, in vigore dal 1° gen. 1996 (RS 510.10).
@@ -207,9 +210,9 @@ Lemma abrogato dal n. 1 dell’all. alla LF del 4 ott. 2002, con effetto dal 1°
 Introdotta dal n. 2 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 RS 830.1
-Introdotta dall’art. 26 del DF del 7 ott. 1983 sull’autorità indipendente di ricorso in
-materia radiotelevisiva [RU 1984 153]. Nuovo testo giusta l’art. 75 n. 3 della LF del
-21 giu. 1991 sulla radiotelevisione, in vigore dal 1° apr. 1992 (RS 784.40).
+Introdotta dall’art. 26 del DF del 7 ott. 1983 sull’autorità indipendente di ricorso in materia
+radiotelevisiva [RU 1984 153]. Nuovo testo giusta l’art. 75 n. 3 della LF del 21 giu. 1991
+sulla radiotelevisione, in vigore dal 1° apr. 1992 (RS 784.40).
 
 3
 
@@ -217,8 +220,15 @@ materia radiotelevisiva [RU 1984 153]. Nuovo testo giusta l’art. 75 n. 3 della
 
 Procedura amministrativa
 
-(art. 30 cpv. 2 lett. b, 46 lett. b, e 74 lett. b), le decisioni su ricorso
-???(art. 61 e 70), le decisioni in sede di revisione (art. 68) e l’interpretazione (art. 69).
+c.
+
+il rigetto o la dichiarazione d’inammissibilità d’istanze dirette
+alla costituzione, alla modificazione, all’annullamento o all’accertamento di diritti o di obblighi.
+
+2 Sono decisioni anche quelle in materia d’esecuzione (art. 41 cpv. 1
+
+lett. a e b), le decisioni incidentali (art. 45 e 46), le decisioni su opposizione (art. 30 cpv. 2 lett. b e 74), le decisioni su ricorso (art. 61), le
+decisioni in sede di revisione (art. 68) e l’interpretazione (art. 69).20
 3 Le dichiarazioni di un’autorità che rifiuta o solleva pretese da far
 
 valere mediante azione non sono considerate decisioni.
@@ -260,10 +270,18 @@ una decisione, qualora una parte la contesti.
 missibilità, qualora una parte ne affermi la competenza.
 3 I conflitti di competenza tra autorità, eccetto quelli con il Tribunale
 
-federale, il Tribunale federale delle assicurazioni o le autorità cantonali, sono decisi dall’autorità comune di vigilanza e, in caso di dubbio,
-dal Consiglio federale.
+federale, il Tribunale amministrativo federale o le autorità cantonali,
+sono decisi dall’autorità comune di vigilanza o, se non ve n’è una, dal
+Consiglio federale.21
+20
+21
 
 4
+
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 172.021
 
@@ -279,11 +297,12 @@ a.
 
 se hanno un interesse personale nella causa;
 
-b.
+b.22
 
-se sono parenti o affini in linea retta, o in linea collaterale fino
-al terzo grado con una parte, oppure uniti a essa per matrimonio, promessa nuziale o adozione;
+se sono il coniuge o il partner registrato di una parte o convivono di fatto con essa;
 
+bbis.23 se sono parenti o affini in linea retta, o in linea collaterale
+fino al terzo grado, di una parte;
 c.
 
 se sono rappresentanti d’una parte o hanno agito per essa nella
@@ -298,22 +317,21 @@ se possono avere per altri motivi una prevenzione nella causa.
 concerne un membro d’un collegio, decide quest’ultimo senza il suo
 concorso.
 Art. 11
-C.17 Rappresentanza e
+C.24 Rappresentanza e
 patrocinio
 I. In generale
 
 1 In ogni stadio del procedimento, la parte può farsi rappresentare,
 
 sempreché non sia tenuta ad agire personalmente, o farsi patrocinare,
-in quanto non sia escluso dall’urgenza di una inchiesta ufficiale; colui
-che rappresenta o patrocina deve godere dei diritti civici.
+in quanto non sia escluso dall’urgenza di un’inchiesta ufficiale.25
 2 L’autorità può esigere che il rappresentante giustifichi i suoi poteri
 
 con una procura scritta.
 3 Fintanto che la parte non revochi la procura l’autorità comunica con
 
 il rappresentante.
-Art. 11a18
+Art. 11a26
 II. Rappresentanza
 obbligatoria
 
@@ -324,19 +342,23 @@ il procedimento, uno o più rappresentanti.
 2 Se non vi provvedono entro un congruo termine, l’autorità designa
 
 loro uno o più rappresentanti.
-3 Le disposizioni sulle spese ripetibili nella procedura di ricorso si
 
-applicano per analogia alle spese di rappresentanza. La parte, contro la
-quale sono dirette le petizioni deve, su ordine dell’autorità, anticipare
-le spese per la rappresentanza ufficiale.
+22
+23
+24
+25
+26
 
-17
-18
-
+Nuovo testo giusta il n. 5 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
+in vigore dal 1° gen. 2007 (RS 211.231).
+Introdotta dal n. 5 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
+in vigore dal 1° gen. 2007 (RS 211.231).
 Nuovo testo giusta il n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
-(RU 1992 288; RS 173.110.0 art. 2 cpv. 1 lett. b; FF 1991 II 413).
+(RU 1992 288 337 art. 2 cpv. 1 lett. b; FF 1991 II 413).
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Introdotto dal n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
-(RU 1992 288; RS 173.110.0 art. 2 cpv. 1 lett. b; FF 1991 II 413).
+(RU 1992 288 337 art. 2 cpv. 1 lett. b; FF 1991 II 413).
 
 5
 
@@ -344,6 +366,22 @@ Introdotto dal n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1
 
 Procedura amministrativa
 
+3 Le disposizioni sulle spese ripetibili nella procedura di ricorso si
+applicano per analogia alle spese di rappresentanza. La parte, contro la
+quale sono dirette le petizioni deve, su ordine dell’autorità, anticipare
+le spese per la rappresentanza ufficiale.
+
+Art. 11b27
+III. Recapito
+
+1 Le parti che presentano conclusioni in un procedimento sono tenute a
+
+comunicare all’autorità il loro domicilio o la loro sede. Le parti domiciliate in uno Stato in cui, secondo il diritto internazionale, le notificazioni non possono essere fatte per posta, devono designare un recapito
+in Svizzera.
+2 Le parti possono inoltre indicare un recapito elettronico e consentire
+
+che le notificazioni siano fatte loro per via elettronica. Per le notificazioni per via elettronica il Consiglio federale può prevedere che le parti
+forniscano altre indicazioni.
 Art. 12
 D. Accertamento
 dei fatti
@@ -394,48 +432,44 @@ estesi d’informazione o di rivelazione.
 
 procedimenti menzionati alle lettere a e b, qualora le parti neghino la
 cooperazione necessaria e ragionevolmente esigibile.
+
+27
+
+6
+
+Introdotto dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+in vigore dal 1° gen. 2007 (RS 173.32).
+
+172.021
+
+Legge federale
+
 Art. 14
 III. Audizione
 di testimoni
 1. Competenza
 
-1 Ove i fatti non possono essere sufficientemente chiariti in altro modo,
+1 Ove
 
-le autorità seguenti possono ordinare l’audizione di testimoni:
+i fatti non possono essere sufficientemente chiariti in altro
+modo, le autorità seguenti possono ordinare l’audizione di testimoni:
 a.
 
 il Consiglio federale e i suoi dipartimenti;
 
 b.
 
-la Divisione di giustizia del Dipartimento federale di giustizia
-e polizia;
+l’Ufficio federale28 del Dipartimento federale di giustizia e
+polizia;
 
-c.
-
-le commissioni federali di ricorso e d’arbitrato;
-
-d.19 Le autorità in materia di concorrenza ai sensi della legge sui
+c.29 il Tribunale amministrativo federale;
+d.30 Le autorità in materia di concorrenza ai sensi della legge sui
 cartelli.
 2 Le autorità indicate al capoverso 1 lettere a, b e d affidano l’audi-
 
-zione dei testimoni a un funzionario idoneo.20
+zione dei testimoni a un funzionario idoneo.31
 3 Le autorità indicate al capoverso 1 lettera a possono autorizzare
 all’audizione di testimoni anche persone estranee a un’autorità, incaricate d’un’inchiesta ufficiale.
-
-19
-20
-
-6
-
-Introdotta dal n. 2 dell’all. della LF del 6 ott. 1995 sui cartelli, in vigore dal 1° lug. 1996
-(RS 251).
-Nuovo testo giusta il n. 2 dell’all. della LF del 6 ott. 1995 sui cartelli, in vigore dal
-1° lug. 1996 (RS 251).
-
-172.021
-
-Legge federale
 
 Art. 15
 2. Obbligo di
@@ -449,15 +483,44 @@ testimoniare
 
 1 Il diritto di rifiutare la testimonianza è disciplinato nell’articolo 42
 
-capoversi 1 e 3 della legge del 4 dicembre 194721 di procedura civile
-federale.
+capoversi 1 e 3 della legge federale del 4 dicembre 194732 di procedura civile federale.
+1bis Il mediatore può rifiutare di testimoniare su fatti di cui è venuto a
+conoscenza nell’ambito della sua attività secondo l’articolo 33b.33
 2 Il
 
 depositario d’un segreto professionale o d’affari, nel senso
 dell’articolo 42 capoverso 2 della legge di procedura civile federale,
-del 4 dicembre 194722, può rifiutare di testimoniare in quanto un’altra
+del 4 dicembre 1947, può rifiutare di testimoniare in quanto un’altra
 legge federale non lo obblighi.
-3 ...23
+
+3 ...34
+
+28
+29
+30
+31
+32
+33
+34
+
+Nuova denominazione secondo il DCF non pubblicato del 19 dic. 1997.
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Introdotta dal n. 2 dell’all. della LF del 6 ott. 1995 sui cartelli, in vigore dal 1° lug. 1996
+(RS 251).
+Nuovo testo giusta il n. 2 dell’all. della LF del 6 ott. 1995 sui cartelli, in vigore dal
+1° lug. 1996 (RS 251).
+RS 273
+Introdotto dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+in vigore dal 1° gen. 2007 (RS 173.32).
+Abrogato dal n. I 1 della LF del 23 giu. 2000 concernente l’adeguamento della legislazione
+federale alla garanzia del segreto redazionale (RU 2001 118; FF 1999 6784).
+
+7
+
+172.021
+
+Procedura amministrativa
 
 Art. 17
 4. Altri obblighi
@@ -484,30 +547,13 @@ Art. 19
 IV. Disposizioni
 completive
 
-21
-22
-23
-24
-
 Alla procedura probatoria sono, inoltre, applicabili per analogia gli
 articoli 37, 39 a 41 e 43 a 61 della legge di procedura civile federale,
-del 4 dicembre 194724 ; le sanzioni penali previste in detta legge
+del 4 dicembre 194735 ; le sanzioni penali previste in detta legge
 contro le parti e i terzi renitenti sono sostituite con quelle previste
 nell’articolo 60 della presente legge.
-
-RS 273
-RS 273
-Abrogato dal n. I 1 della LF del 23 giu. 2000 concernente l’adeguamento della
-legislazione federale alla garanzia del segreto redazionale (RU 2001 118; FF 1999 6784).
-RS 273
-
-7
-
-172.021
-
-Procedura amministrativa
-
 Art. 20
+
 E. Termini
 I. Computo
 
@@ -517,43 +563,106 @@ comincia a decorrere il giorno dopo la notificazione.
 2 Se non deve essere notificato alle parti, esso comincia a decorrere il
 
 giorno dopo l’evento che lo fa scattare.
+2bis Una notificazione recapitabile soltanto dietro firma del destinatario
+
+o di un terzo autorizzato a riceverla è reputata avvenuta al più tardi il
+settimo giorno dopo il primo tentativo di consegna infruttuoso.36
 3 Se l’ultimo giorno del termine è un sabato, una domenica o un giorno
 
-riconosciuto come festivo dal diritto del Cantone ove ha domicilio o
-sede la parte o il suo rappresentante, il termine scade il primo giorno
-feriale seguente.
+riconosciuto festivo dal diritto federale o cantonale, il termine scade il
+primo giorno feriale seguente. È determinante il diritto del Cantone ove
+ha domicilio o sede la parte o il suo rappresentante.37
+
+35
+36
+37
+
+8
+
+RS 273
+Introdotto dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+
+172.021
+
+Legge federale
+
 Art. 21
 II. Osservanza
+1. In generale38
 
 1 Gli atti scritti devono essere consegnati all’autorità oppure, all’indi-
 
-rizzo di questa, a un ufficio postale svizzero25 o una rappresentanza
+rizzo di questa, a un ufficio postale svizzero39 o una rappresentanza
 diplomatica o consolare svizzera al più tardi l’ultimo giorno del
 termine.
-1bis Gli scritti indirizzati all’Istituto federale della proprietà intellettuale26 non possono essergli validamente trasmessi per il tramite di una
-rappresentanza diplomatica o consolare svizzera.27
+1bis Gli scritti indirizzati all’Istituto federale della proprietà intellet-
+
+tuale40 non possono essergli validamente trasmessi per il tramite di una
+rappresentanza diplomatica o consolare svizzera.41
 2 Se la parte si rivolge in tempo utile a un’autorità incompetente, il ter-
 
 mine è reputato osservato.
+3 Il termine per il pagamento di un anticipo è osservato se l’importo
+
+dovuto è versato tempestivamente alla posta svizzera, o addebitato a un
+conto postale o bancario in Svizzera, in favore dell’autorità.42
+Art. 21a43
+2. In caso di
+trasmissione per
+via elettronica
+
+1 Gli atti scritti possono essere trasmessi all’autorità per via elettronica,
+
+utilizzando il formato prescritto dal Consiglio federale.
+2 La parte o il suo rappresentante deve munire di una firma elettronica
+
+riconosciuta il documento contenente l’insieme degli atti scritti; se il
+diritto federale lo esige, deve inoltre firmare nel medesimo modo
+singoli atti scritti.
+3 Il termine è reputato osservato se, prima della scadenza, il sistema
+
+informatico corrispondente al recapito elettronico dell’autorità conferma la ricezione degli atti scritti.
 Art. 22
 III. Proroga
 
 1 Il termine stabilito dalla legge non può essere prorogato.
-2 Il termine stabilito dall’autorità può essere prorogato per motivi suffi-
+2 Il
 
-cienti, se la parte ne fa domanda prima della scadenza.
-Art. 22a28
-IIIa. Sospensione
+termine stabilito dall’autorità può essere prorogato per motivi
+sufficienti, se la parte ne fa domanda prima della scadenza.
+
+38
+39
+40
+41
+42
+43
+
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Oggi: La Posta Svizzera (Posta).
+Nuova denominazione secondo il DCF non pubblicato del 19 dic. 1997. Di detta
+modificazione é stato tenuto conto in tutto il presente testo.
+Introdotto dal n. II della LF del 17 dic. 1976 che modifica la LF sui brevetti d’invenzione,
+in vigore dal 1° gen. 1978 (RU 1977 1997 2026; FF 1976 II 1).
+Introdotto dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+in vigore dal 1° gen. 2007(RS 173.32).
+Introdotto dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+in vigore dal 1° gen. 2007 (RS 173.32).
+
+9
+
+172.021
+
+Procedura amministrativa
+
+Art. 22a44
+IIIa. Sospensione 1 I termini stabiliti dalla legge o dall’autorità in giorni non decorrono:
 dei termini
 
-25
-26
-27
-28
-
-8
-
-I termini stabiliti dalla legge o dall’autorità in giorni non decorrono:
 a.
 
 dal settimo giorno precedente la Pasqua al settimo giorno
@@ -563,22 +672,10 @@ b.
 
 dal 15 luglio al 15 agosto incluso;
 
-c.
+c.45 dal 18 dicembre al 2 gennaio incluso.
+2 Il capoverso 1 non si applica nei procedimenti concernenti l’effetto
 
-dal 18 dicembre al 1° gennaio incluso.
-
-Oggi: La Posta Svizzera (Posta).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta
-modificazione è stato tenuto conto in tutto il presente testo.
-Introdotto dal n. II della LF del 17 dic. 1976 che modifica la LF sui brevetti d’invenzione,
-in vigore dal 1° gen. 1978 (RU 1977 1997 2026; FF 1976 II 1).
-Introdotto dal n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
-(RU 1992 288; RS 173.110.0 art. 2 cpv. 1 lett. b; FF 1991 II 413).
-
-172.021
-
-Legge federale
-
+sospensivo e altre misure provvisionali.46
 Art. 23
 IV. Conseguenze
 dell’inosservanza
@@ -591,15 +688,14 @@ Art. 24
 V. Restituzione
 per inosservanza
 
-1 La restituzione per l’inosservanza di un termine può essere accordata
+1 Se il richiedente o il suo rappresentante è stato impedito senza sua
 
-se il richiedente o il suo rappresentante è stato impedito, senza sua
-colpa, d’agire entro il termine stabilito. La domanda motivata di restituzione dev’essere presentata entro dieci giorni dalla cessazione
-dell’impedimento: entro lo stesso termine deve essere compiuto l’atto
-omesso. Resta riservato l’articolo 32 capoverso 2.
+colpa di agire nel termine stabilito, quest’ultimo è restituito in quanto,
+entro 30 giorni dalla cessazione dell’impedimento, ne sia fatta domanda motivata e sia compiuto l’atto omesso; rimane salvo l’articolo 32
+capoverso 2.47
 2 Il capoverso I non è applicabile ai termini da osservare in materia di
 
-brevetti nei confronti dell’Istituto federale della proprietà intellettuale.29
+brevetti nei confronti dell’Istituto federale della proprietà intellettuale.48
 Art. 25
 F. Procedura
 d’accertamento
@@ -616,6 +712,52 @@ qualora il richiedente provi un interesse degno di protezione.
 3 Nessun pregiudizio può derivare alla parte che abbia agito fidando
 
 legittimamente in una decisione d’accertamento.
+44
+45
+46
+47
+48
+
+10
+
+Introdotto dal n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
+(RU 1992 288 337 art. 2 cpv. 1 lett. b; FF 1991 II 413).
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Introdotto dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Introdotto dal n. II della LF del 17 dic. 1976 che modifica la LF sui brevetti d’invenzione,
+in vigore dal 1° gen. 1978 (RU 1977 1997 2026; FF 1976 II 1).
+
+172.021
+
+Legge federale
+
+Art. 25a49
+Fbis. Decisione
+circa atti
+materiali
+
+1 Chiunque ha un interesse degno di protezione può esigere che l’auto-
+
+rità competente per atti materiali che si fondano sul diritto pubblico
+federale e che tangono diritti od obblighi:
+a.
+
+ometta, cessi o revochi atti materiali illeciti;
+
+b.
+
+elimini le conseguenze di atti materiali illeciti;
+
+c.
+
+accerti l’illiceità di atti materiali.
+
+2 L’autorità pronuncia mediante decisione formale.
+
 Art. 26
 G. Esame degli
 atti
@@ -636,22 +778,13 @@ c.
 
 le copie delle decisioni notificate.
 
+1bis Se la parte o il suo rappresentante vi acconsente, l’autorità può
+
+notificare per via elettronica gli atti da esaminare.50
 2 L’autorità che decide può riscuotere una tassa per l’esame degli atti
 
 d’una causa definita; il Consiglio federale stabilisce la tariffa delle
 tasse.
-
-29
-
-Introdotto dal n. II della LF del 17 dic. 1976 che modifica la LF sui brevetti d’invenzione,
-in vigore dal 1° gen. 1978 (RU 1977 1997 2026; FF 1976 II 1).
-
-9
-
-172.021
-
-Procedura amministrativa
-
 Art. 27
 II. Eccezioni
 
@@ -660,7 +793,8 @@ II. Eccezioni
 a.
 
 un interesse pubblico importante della Confederazione o del
-Cantone, in particolare la sicurezza interna o esterna della Confederazione, esiga l’osservanza del segreto;
+Cantone, in particolare la sicurezza interna o esterna della
+Confederazione, esiga l’osservanza del segreto;
 
 b.
 
@@ -676,6 +810,20 @@ l’interesse di un’inchiesta ufficiale in corso lo esiga.
 documenti da essa prodotti come mezzi di prova e delle decisioni
 notificatele; l’esame dei processi verbali delle sue dichiarazioni le può
 essere negato soltanto fino alla chiusura dell’inchiesta.
+49
+50
+
+Introdotto dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+in vigore dal 1° gen. 2007 (RS 173.32).
+Introdotto dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+in vigore dal 1° gen. 2007 (RS 173.32).
+
+11
+
+172.021
+
+Procedura amministrativa
+
 Art. 28
 III. Opponibilità
 degli atti soggetti
@@ -693,18 +841,12 @@ I. Principio
 
 La parte ha il diritto d’essere sentita.
 
-II.30 Audizione
+Art. 30
+II.51 Audizione
 preliminare
 1. In generale
 
 1 L’autorità, prima di prendere una decisione, sente le parti.
-
-Art. 30
-
-30
-
-10
-
 2 Essa non è tenuta a sentirle, prima di prendere:
 
 a.
@@ -731,14 +873,7 @@ sia pericolo nell’indugio, il ricorso sia dato alle parti, e
 nessun’altra disposizione di diritto federale conferisca loro il
 diritto di essere preliminarmente sentite.
 
-Nuovo testo giusta il n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
-(RU 1992 288; RS 173.110.0 art. 2 cpv. 1 lett. b; FF 1991 II 413).
-
-172.021
-
-Legge federale
-
-Art. 30a31
+Art. 30a52
 2. Procedura
 speciale
 
@@ -757,6 +892,20 @@ zioni.
 
 designare, se del caso, uno o più rappresentanti, come anche di pagare
 le spese processuali e le spese ripetibili.
+51
+52
+
+12
+
+Nuovo testo giusta il n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
+(RU 1992 288 337 art. 2 cpv. 1 lett. b; FF 1991 II 413).
+Introdotto dal n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
+(RU 1992 288 337 art. 2 cpv. 1 lett. b; FF 1991 II 413).
+
+172.021
+
+Legge federale
+
 Art. 31
 III. Audizione
 della controparte
@@ -786,29 +935,82 @@ andrebbe a carico della parte ove fosse soccombente, l’autorità può
 subordinarla alla condizione che la parte anticipi, entro un termine, le
 spese che possono essere ragionevolmente pretese da essa; la parte
 indigente ne è dispensata.
-Art. 34
-I. Per scritto
-1. Principio
-J. Notificazione
+Art. 33a53
+1 Il procedimento si svolge in una delle quattro lingue ufficiali, di
+Hbis. Lingua
+del procedimento
 
-31
+regola nella lingua in cui le parti hanno presentato o presenterebbero le
+conclusioni.
 
-1 L’autorità notifica le decisioni alle parti per scritto.
-2 Essa può notificare oralmente alle parti presenti le decisioni inciden-
+2 Nei procedimenti su ricorso è determinante la lingua della decisione
 
-tali, ma deve confermarle per scritto se una parte ne fa domanda seduta
+impugnata. Se le parti utilizzano un’altra lingua ufficiale, il procedimento può svolgersi in tale lingua.
+3 Se una parte presenta documenti non redatti in una lingua ufficiale,
 
-Introdotto dal n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
-(RU 1992 288; RS 173.110.0 art. 2 cpv. 1 lett. b; FF 1991 II 413).
+l’autorità può, previo assenso delle altre parti, rinunciare a esigerne la
+traduzione.
+4 Per il resto, l’autorità ordina una traduzione se necessario.
 
-11
+Art. 33b54
+Hter. Accordo
+amichevole e
+mediazione
+
+53
+54
+
+1 D’intesa con le parti, l’autorità può sospendere il procedimento per
+
+permettere loro di mettersi d’accordo sul contenuto della decisione.
+L’accordo dovrebbe includere una clausola secondo cui le parti rinun-
+
+Introdotto dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+in vigore dal 1° gen. 2007 (RS 173.32).
+Introdotto dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+in vigore dal 1° gen. 2007 (RS 173.32).
+
+13
 
 172.021
 
 Procedura amministrativa
 
-stante; in questo caso, il termine di ricorso decorre dalla conferma
-scritta.
+ciano ad avvalersi di rimedi giuridici e indicare il modo di ripartizione
+delle spese.
+2 Al fine di promuovere la riuscita dell’accordo, l’autorità può designa-
+
+re come mediatore una persona fisica neutrale e sperimentata.
+3 Il mediatore è vincolato soltanto alla legge e al mandato conferitogli
+
+dall’autorità. Può assumere prove; per procedere a ispezioni oculari,
+perizie ed esami testimoniali abbisogna tuttavia dell’autorizzazione
+dell’autorità.
+4 L’autorità recepisce l’accordo nella sua decisione, se non è viziato ai
+
+sensi dell’articolo 49.
+5 Se
+
+l’accordo riesce, l’autorità non riscuote spese procedurali. Se
+l’accordo fallisce, l’autorità può rinunciare ad addossare alle parti le
+spese della mediazione, sempre che gli interessi in causa lo giustifichino.
+
+6 Una parte può esigere in ogni tempo la revoca della sospensione del
+
+procedimento.
+Art. 34
+I. Per scritto
+1. Principio
+J. Notificazione
+
+1 L’autorità notifica le decisioni alle parti per scritto.
+1bis La notificazione può essere fatta per via elettronica alle parti che vi
+acconsentono. Le decisioni sono munite di una firma elettronica riconosciuta. Il Consiglio federale disciplina le esigenze cui è subordinata
+la notificazione per via elettronica.55
+2 L’autorità può notificare oralmente alle parti presenti le decisioni
+
+incidentali, ma deve confermarle per scritto se una parte ne fa domanda seduta stante; in questo caso, il termine di impugnazione decorre
+dalla conferma scritta.56
 Art. 35
 2. Motivazione e 1 Le decisioni scritte, anche se notificate in forma di lettera, devono
 indicazione del
@@ -823,6 +1025,21 @@ interporlo.
 
 allorché la decisione sia interamente conforme alle domande delle parti
 e nessuna parte chieda la motivazione.
+
+55
+56
+
+14
+
+Introdotto dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+
+172.021
+
+Legge federale
+
 Art. 36
 II. Pubblicazione
 ufficiale
@@ -833,42 +1050,21 @@ a.
 
 alla parte d’ignota dimora e non avente un rappresentante raggiungibile;
 
-b.
-
-alla parte dimorante all’estero e non avente un rappresentante
+b.57 alla parte dimorante all’estero e non avente un rappresentante
 raggiungibile, qualora la notificazione non possa essere fatta
-nel luogo di dimora della stessa;
+nel luogo di dimora della stessa o qualora la parte, in violazione dell’articolo 11b capoverso 1, non abbia designato un
+recapito in Svizzera;
+c.58 in una causa con numerose parti;
+d.59 in una causa nella quale le parti non possano essere determinate tutte senza oneri eccessivi.
+Art. 3760
+III. ...
 
-c.32 in una causa con numerose parti;
-d.33 in una causa nella quale le parti non possano essere determinate tutte senza oneri eccessivi.
-Art. 37
-III. Lingua
-
-Le autorità federali notificano le decisioni nella lingua ufficiale in cui
-le parti hanno presentato o presenterebbero le domande; le autorità
-cantonali d’ultima istanza, nella lingua ufficiale prescritta dal diritto
-cantonale.
 Art. 38
-
 IV. Notificazione difettosa
 
-32
-33
-
-12
-
 Una notificazione difettosa non può cagionare alle parti alcun pregiudizio.
-
-Nuovo testo giusta il n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
-(RU 1992 288; RS 173.110.0 art. 2 cpv. 1 lett. b; FF 1991 II 413).
-Introdotta dal n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
-(RU 1992 288; RS 173.110.0 art. 2 cpv. 1 lett. b; FF 1991 II 413).
-
-172.021
-
-Legge federale
-
 Art. 39
+
 K. Esecuzione
 I. Condizioni
 
@@ -887,16 +1083,22 @@ c.
 
 l’effetto sospensivo del rimedio è stato tolto.
 
-Art. 4034
+Art. 4061
 II. Mezzi coattivi
 1. Esecuzione
 per debiti
 
 Le decisioni che intimano il pagamento di denaro o la prestazione di
 garanzie sono eseguite in via di esecuzione conformemente alla legge
-federale sulla esecuzione e sul fallimento35.
-Art. 41
+federale dell’11 aprile 188962 sulla esecuzione e sul fallimento.
 
+15
+
+172.021
+
+Procedura amministrativa
+
+Art. 41
 2. Altri mezzi
 coattivi
 
@@ -920,7 +1122,7 @@ un’altra legge federale;
 
 d.
 
-il perseguimento penale per disobbedienza a decisione dell’autorità, secondo l’articolo 292 del Codice penale36, in mancanza
+il perseguimento penale per disobbedienza a decisione dell’autorità, secondo l’articolo 292 del Codice penale63, in mancanza
 d’altra disposizione penale.
 
 2 Prima di valersi d’un mezzo coattivo, l’autorità avverte l’obbligato e
@@ -933,120 +1135,97 @@ mento e all’assegnazione del termine se vi sia pericolo nell’indugio.
 Art. 42
 3. Conseguenza
 
-34
-35
-36
-
 L’autorità non può adoperare un mezzo coattivo più rigoroso di quanto
 richiesto dalle circostanze.
-
-Nuovo testo giusta il n. 1 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227 1307; FF 1991 III 1).
-RS 281.1
-RS 311.0
-
-13
-
-172.021
-
-Procedura amministrativa
-
 Art. 43
+
 III. Assistenza
 
 I Cantoni assistono nell’esecuzione le autorità federali.
 
 Capo terzo: Della procedura di ricorso in generale
 Art. 44
-A. Ammissibilità
-del ricorso
-I. Principio
+A. Principio64
+57
+58
+59
+60
+61
+62
+63
+64
+
+16
 
 La decisione soggiace a ricorso.
 
-Art. 45
-II. Ricorso
-contro le
-decisioni
-incidentali
-
-1 Le
-
-decisioni pregiudiziali e altre decisioni incidentali rese in un
-procedimento prima della decisione finale, e che possono cagionare un
-pregiudizio irreparabile, sono impugnabili con ricorso a titolo indipendente.
-
-2 Sono decisioni incidentali impugnabili a titolo indipendente, in parti-
-
-colare, le decisioni concernenti:
-a.
-
-la competenza (art. 9);
-
-b.
-
-la ricusazione (art. 10);
-
-c.
-
-la sospensione del procedimento;
-
-d.
-
-l’obbligo d’informazione, di testimonianza o d’edizione e
-l’esclusione di una parte dall’audizione dei testimoni (art. 13
-a 19);
-
-e.
-
-il diniego d’esame degli atti (art. 27);
-
-f.
-
-il rifiuto di assumere prove (art. 33);
-
-g.
-
-i provvedimenti d’urgenza (art. 55 e 56);
-
-h.
-
-il rifiuto del patrocinio gratuito (art. 65).
-
-3 Per il resto, le decisioni incidentali possono essere impugnate solo
-
-mediante ricorso contro la decisione finale.
-Art. 46
-B. Inammissibilità del ricorso
-
-14
-
-Non è ammissibile il ricorso contro:
-a.
-
-le decisioni impugnabili mediante ricorso di diritto amministrativo al Tribunale federale o al Tribunale federale delle assicurazioni;
-
-b.
-
-le decisioni impugnabili mediante opposizione;
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
+(RU 1992 288 337 art. 2 cpv. 1 lett. b; FF 1991 II 413).
+Introdotta dal n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
+(RU 1992 288 337 art. 2 cpv. 1 lett. b; FF 1991 II 413).
+Abrogato dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 1 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227 1307; FF 1991 III 1).
+RS 281.1
+RS 311.0
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 172.021
 
 Legge federale
 
-c.37 le decisioni degli organi militari di stima relative alla stima
-d’entrata di cose locate o requisite;
-d.
+Art. 4565
+B. Ricorso
+contro le
+decisioni
+incidentali
+I. Decisioni
+incidentali
+concernenti
+la competenza e
+la ricusazione
 
-le decisioni definitive in virtù di altre leggi federali;
+1È
 
-e.
+ammissibile il ricorso contro le decisioni incidentali notificate
+separatamente e concernenti la competenza o domande di ricusazione.
 
-le decisioni incidentali, se la decisione finale non è impugnabile mediante ricorso.
+2 Tali decisioni non possono più essere impugnate ulteriormente.
 
-f.38 le decisioni incidentali relative alla determinazione di un termine per scegliere uno o più rappresentanti e alla designazione
-di uno o più rappresentanti.
+Art. 4666
+II. Altre
+decisioni
+incidentali
+
+1 Il ricorso contro altre decisioni incidentali notificate separatamente è
+
+ammissibile se:
+a.
+
+tali decisioni possono causare un pregiudizio irreparabile; o
+
+b.
+
+l’accoglimento del ricorso comporterebbe immediatamente una
+decisione finale consentendo di evitare una procedura probatoria
+defatigante e dispendiosa.
+
+2 Se il ricorso non è ammissibile in virtù del capoverso 1 o non è
+
+stato interposto, le decisioni incidentali possono essere impugnate mediante ricorso contro la decisione finale in quanto
+influiscano sul contenuto della stessa.
+Art. 46a67
+Bbis. D. Denegata
+e ritardata
+giustizia
+
+Può essere interposto ricorso se l’autorità adita nega o ritarda ingiustamente l’emanazione di una decisione impugnabile.
 Art. 47
+
 C. Autorità di
 ricorso
 
@@ -1056,91 +1235,86 @@ a.
 
 il Consiglio federale, giusta gli articoli 72 e seguenti;
 
-b.
+b.68 il Tribunale amministrativo federale secondo gli articoli 31–34
+della legge del 17 giugno 200569 sul Tribunale amministrativo
+federale;
+c.70 altre autorità che una legge federale designa come autorità di
+ricorso;
+65
+66
+67
+68
+69
+70
 
-altre autorità che il diritto federale designa come autorità di ricorso;
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Introdotto dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+RS 173.32
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
-c.
-
-l’autorità di vigilanza, quando il diritto federale non designa alcuna autorità di ricorso.
-
-2 Se un’autorità di ricorso che non giudica in via definitiva ha nel caso
-
-singolo prescritto a un’autorità inferiore di prendere una decisione o le
-ha dato istruzioni circa il contenuto della medesima, la decisione è
-deferita direttamente all’autorità di ricorso immediatamente superiore;
-il ricorrente ne è reso attento nell’indicazione dei rimedi giuridici.39
-3 Anche il Tribunale federale e il Tribunale federale delle assicurazioni
-
-sono autorità di ricorso immediatamente superiori ai sensi del capoverso 2; essi esaminano la censura dell’inadeguatezza se l’autorità
-inferiore non adita dal ricorrente avrebbe potuto esaminarla.
-4 Le istruzioni date da un’autorità di ricorso quando decide la causa e la
-
-rimanda all’autorità inferiore non sono istruzioni nel senso del capoverso 2.
-
-37
-38
-39
-
-Nuovo testo giusta il n. 1 dell’all. alla LF del 4 ott. 2002, in vigore dal 1° gen. 2004
-(RS 2003 3957 3969; FF 2002 768).
-Introdotta dal n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
-(RU 1992 288; RS 173.110.0 art. 2 cpv. 1 lett. b; FF 1991 II 413).
-Nuovo testo giusta l’art. 67 della L del 19 set. 1978 sull’organizzazione
-dell’amministrazione, in vigore dal 1° giu. 1979 [RU 1979 114].
-
-15
+17
 
 172.021
 
 Procedura amministrativa
 
-Art. 47a40
-Cbis. Ricorsi
-contro le
-decisioni degli
-uffici
+d.71 l’autorità di vigilanza, quando non è ammesso il ricorso al Tribunale amministrativo federale e il diritto federale non designa
+alcun’altra autorità di ricorso.
+2 Se un’autorità di ricorso che non giudica in via definitiva ha nel caso
 
-Il dipartimento è la prima autorità di ricorso contro le decisioni degli
-uffici federali, ad eccezione dei casi seguenti:
-a.
+singolo prescritto a un’autorità inferiore di prendere una decisione o le
+ha dato istruzioni circa il contenuto della medesima, la decisione è
+deferita direttamente all’autorità di ricorso immediatamente superiore;
+il ricorrente ne è reso attento nell’indicazione dei rimedi giuridici.72
+3 ...73
+4 Le istruzioni date da un’autorità di ricorso quando decide la causa e la
 
-ricorso di diritto amministrativo inoltrato direttamente al
-Tribunale federale (art. 98 lett. c in fine della LF del 16 dic.
-194341 sull’organizzazione giudiziaria, OG);
+rimanda all’autorità inferiore non sono istruzioni nel senso del capoverso 2.
+Art. 47a74
+Cbis. ...
 
-b.
-
-ricorso a un’istanza particolare (art. 47 cpv. 1 lett. b);
-
-c.
-
-ricorso per il quale la decisione non è deferita al dipartimento,
-bensì all’autorità immediatamente superiore (art. 47 cpv. 2–4);
-
-d.
-
-decisioni definitive (art. 46 lett. c e d e art. 74 lett. d ed e).
-
-Art. 48
+Art. 4875
 D. Diritto di
 ricorrere
 
-Ha diritto di ricorrere:
+1 Ha diritto di ricorrere chi:
+
 a.
 
-chiunque è toccato dalla decisione impugnata e ha un interesse
-degno di protezione all’annullamento o alla modificazione
-della stessa;
+ha partecipato al procedimento dinanzi all’autorità inferiore o è
+stato privato della possibilità di farlo;
 
 b.
 
-ogni altra persona, organismo o autorità, cui la legislazione
-federale riconosce il diritto di ricorrere.
+è particolarmente toccato dalla decisione impugnata; e
 
+c.
+
+ha un interesse degno di protezione all’annullamento o alla
+modificazione della stessa.
+
+2 Ha inoltre diritto di ricorrere ogni persona, organizzazione o autorità
+
+cui un’altra legge federale riconosce tale diritto.
 Art. 49
 E. Motivi di
 ricorso
+
+71
+72
+73
+74
+
+75
+
+18
 
 Il ricorrente può far valere:
 a.
@@ -1153,61 +1327,47 @@ b.
 l’accertamento inesatto o incompleto di fatti giuridicamente
 rilevanti;
 
-c.
-
-l’inadeguatezza; questa censura non è ammissibile quando
-un’autorità cantonale ha giudicato come autorità di ricorso.
-
-Art. 5042
-F. Termine di
-ricorso
-
-40
-41
-42
-43
-
-16
-
-Il ricorso dev’essere depositato entro 30 giorni o, se si tratta di decisione incidentale, entro 10 giorni dalla notificazione della decisione;
-rimane riservato il termine di 60 giorni giusta l’articolo 109 capoverso
-2 della legge federale del 1° ottobre 192543 sulle dogane per il primo
-ricorso contro lo sdoganamento.
-
+Introdotta dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta l’art. 67 della L del 19 set. 1978 sull’organizzazione
+dell’amministrazione, in vigore dal 1° giu. 1979 [RU 1979 114].
+Abrogato dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
 Introdotto dal n. 1 dell’all. alla LF del 21 mar. 1997 sull’organizzazione del Governo e
-dell’Amministrazione, in vigore dal 1° ott. 1997 (RS 172.010).
-RS 173.110
-Nuovo testo giusta il n. II 1 della LF del 6 ott. 1972 che modifica la L sulle dogane,
-in vigore dal 1° giu. 1973 (RU 1973 644 650; FF 1972 II 189).
-RS 631.0
+dell’Amministrazione (RS 172.010). Abrogato dal n. 10 dell’all. alla L del 17 giu. 2005
+sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 172.021
 
 Legge federale
 
-Art. 51
+c.
+
+l’inadeguatezza; questa censura non è ammissibile quando
+un’autorità cantonale ha giudicato come autorità di ricorso.
+
+Art. 5076
+F. Termine di
+ricorso
+
+1 Il ricorso dev’essere depositato entro 30 giorni dalla notificazione
+
+della decisione.
+2 Il ricorso per denegata o ritardata giustizia può essere interposto in
+
+ogni tempo.
+Art. 5177
 G. Atto di
 ricorso
-I. Deposito
+I. ...
 
-1 L’atto di ricorso dev’essere depositato all’autorità di ricorso in due
-
-esemplari.
-2 Mancando il secondo esemplare od occorrendole più di due esem-
-
-plari conformemente all’articolo 57 capoverso 1, la autorità di ricorso
-può esigere dal ricorrente la consegna immediata degli esemplari
-mancanti.
-3 Essa li richiede con la comminatoria che, altrimenti, li farà copiare a
-
-spese del ricorrente.
 Art. 52
 II. Contenuto e
 forma
 
-1 L’atto di ricorso deve contenere le conclusioni, i motivi, l’indica-
-
-zione dei mezzi di prova e la firma del ricorrente o del suo rappresentante; devono essere allegati la decisione impugnata e i documenti
+1 L’atto di ricorso deve contenere le conclusioni, i motivi, l’indicazione dei mezzi di prova e la firma del ricorrente o del suo rappresentante; devono essere allegati la decisione impugnata e i documenti
 indicati come mezzi di prova, se sono in possesso del ricorrente.
 2 Se il ricorso non soddisfa a questi requisiti o se le conclusioni o i
 
@@ -1232,57 +1392,90 @@ fino a decisione
 del ricorso
 I. Principio
 
+76
+77
+
 Con il deposito del ricorso, la trattazione della causa, oggetto della
 decisione impugnata, passa all’autorità di ricorso.
 
-II. Provvedimenti d’urgenza
-1. Effetto
-sospensivo
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Abrogato dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
 
-1 Il ricorso ha effetto sospensivo.
-
-Art. 55
-2 Nella decisione, se non ha per oggetto una prestazione pecuniaria,
-
-l’autorità inferiore può togliere l’effetto sospensivo a un eventuale
-ricorso; l’autorità di ricorso oppure, se essa è un collegio, il suo presidente, ha lo stesso diritto dopo il deposito del ricorso.
-
-17
+19
 
 172.021
 
 Procedura amministrativa
 
-3 L’autorità di ricorso o il suo presidente può restituire a un ricorso
+Art. 55
+II. Provvedimenti d’urgenza
+1. Effetto
+sospensivo
 
-l’effetto sospensivo toltogli dall’autorità inferiore; la domanda di restituzione dell’effetto sospensivo dev’essere trattata immediatamente.
+1 Il ricorso ha effetto sospensivo.
+2 Nella decisione, se non ha per oggetto una prestazione pecuniaria,
+
+l’autorità inferiore può togliere l’effetto sospensivo a un eventuale
+ricorso; l’autorità di ricorso, il suo presidente o il giudice dell’istruzione ha lo stesso diritto dopo il deposito del ricorso.78
+3 L’autorità di ricorso, il suo presidente o il giudice dell’istruzione può
+
+restituire a un ricorso l’effetto sospensivo toltogli dall’autorità inferiore; la domanda di restituzione dell’effetto sospensivo è trattata senza
+indugio.79
 4 Se l’effetto sospensivo è tolto arbitrariamente o se la domanda di
 
 restituzione dell’effetto sospensivo è stata arbitrariamente respinta o
 ritardata, l’ente o l’istituto autonomo nel cui nome l’autorità ha stabilito risponde del danno che ne deriva.
 5 Sono riservate le disposizioni di altre leggi federali secondo le quali
 
-il ricorso non ha effetto sospensivo.44
-Art. 56
+il ricorso non ha effetto sospensivo.80
+Art. 5681
 2. Altri provve
 dimenti
 
-Dopo il deposito del ricorso, l’autorità adita può prendere, d’ufficio o a
-domanda di una parte, altri provvedimenti d’urgenza, per conservare
-provvisoriamente uno stato di fatto o di diritto.
+Dopo il deposito del ricorso, l’autorità adita, il suo presidente o il
+giudice dell’istruzione può prendere, d’ufficio o a domanda di una
+parte, altri provvedimenti d’urgenza per conservare uno stato di fatto o
+salvaguardare provvisoriamente interessi minacciati.
 Art. 57
 
 III. Scambio di
 scritti
 
-1 Ove il ricorso non sembri a tutta prima inammissibile, l’autorità di
+1 Se il ricorso non sembra a priori inammissibile o infondato, l’autorità
 
-ricorso ne dà subito comunicazione all’autorità inferiore e, se del caso,
-alle controparti del ricorrente o ad altri interessati, assegna loro un
-termine per la risposta e, nel contempo, invita l’autorità inferiore a produrre gli atti.
+di ricorso ne dà subito comunicazione all’autorità inferiore e, se del
+caso, alle controparti del ricorrente o ad altri interessati, assegna loro
+un termine per la risposta e, nel contempo, invita l’autorità inferiore a
+produrre gli atti.82
 2 Essa può, in ogni stadio del procedimento, invitare le parti a un ulte-
 
 riore scambio di scritti o ordinare un dibattimento.
+
+78
+79
+80
+81
+82
+
+20
+
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Introdotto dal n. 5 dell’all. alla L del 23 giu. 1978 sulla sorveglianza degli assicuratori,
+in vigore dal 1° gen. 1979 [RU 1978 1836].
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+
+172.021
+
+Legge federale
+
 Art. 58
 IV. Nuova
 decisione
@@ -1302,32 +1495,29 @@ Art. 59
 V. Astensione
 obbligatoria
 
-44
-
-18
-
 L’autorità di ricorso non può affidare l’istruzione del ricorso a persone
 dell’autorità inferiore ne ad altre persone che abbiano avuto una parte
 nell’elaborazione della decisione impugnata; l’articolo 47 capoversi 2
-
-Introdotto dal n. 5 dell’all. alla L del 23 giu. 1978 sulla sorveglianza degli assicuratori,
-in vigore dal 1° gen. 1979 (RS 961.01).
-
-172.021
-
-Legge federale
-
 a 4 è inoltre applicabile se la decisione impugnata poggia su istruzioni
 dell’autorità di ricorso.
-Art. 60
+
 VI. Provvedimenti
 disciplinari
 
-L’autorità di ricorso può punire le parti o i loro rappresentanti che
-offendono le convenienze o turbano l’andamento della causa, con una
-riprensione o con una multa disciplinare fino a 500 franchi.
-Art. 61
+1 L’autorità di ricorso può punire con l’ammonimento o con la multa
 
+Art. 6083
+disciplinare fino a 500 franchi le parti o i loro rappresentanti che
+offendono le convenienze o turbano l’andamento della causa.
+2 In caso di malafede o temerarietà processuale, la parte e il suo rap-
+
+presentante possono essere puniti con la multa disciplinare fino a 1000
+franchi e, in caso di recidiva, fino a 3000 franchi.
+3 Il presidente d’udienza può far espellere dalla sala le persone che non
+
+ottemperano ai suoi ordini e punirle con la multa disciplinare fino a
+500 franchi.
+Art. 61
 J. Decisione
 del ricorso
 I. Contenuto
@@ -1344,10 +1534,21 @@ rilevanti, i motivi e il dispositivo.
 Art. 62
 II. Modificazione della decisione impugnata
 
+83
+
 1 L’autorità
 
 di ricorso può modificare la decisione impugnata a
 vantaggio di una parte.
+
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+
+21
+
+172.021
+
+Procedura amministrativa
 
 2 Essa può modificare a pregiudizio di una parte la decisione impu-
 
@@ -1355,12 +1556,11 @@ gnata quando questa violi il diritto federale o poggi su un accertamento
 inesatto o incompleto dei fatti; per inadeguatezza, la decisione impugnata non può essere modificata a pregiudizio di una parte, a meno che
 la modificazione giovi ad una controparte.
 3 L’autorità di ricorso che intenda modificare la decisione impugnata a
-
 pregiudizio di una parte deve informarla della sua intenzione e darle la
 possibilità di esprimersi.
 4 L’autorità di ricorso non è vincolata in nessun caso dai motivi del
-
 ricorso.
+
 Art. 63
 III. Spese
 processuali
@@ -1376,22 +1576,33 @@ delle autorità federali, che promuovano il ricorso e soccombano; se
 l’autorità ricorrente, che soccombe, non è un’autorità federale, le spese
 processuali le sono addossate in quanto la causa concerna interessi
 pecuniari di enti o d’istituti autonomi.
-
-19
-
-172.021
-
-Procedura amministrativa
-
 3 Alla parte vincente possono essere addossate solo le spese proces-
 
 suali che abbia cagionato violando le regole di procedura.
-4 L’autorità di ricorso esige dal ricorrente un anticipo equivalente alle
+4 L’autorità di ricorso, il suo presidente o il giudice dell’istruzione
 
-presunte spese processuali. Stabilisce un congruo termine per il pagamento con la comminatoria che altrimenti non entrerà nel merito. Se
-sussistono motivi particolari, può rinunciare interamente o in parte a
-esigere l’anticipo di spese.45
-5 Il Consiglio federale stabilisce la tariffa delle tasse.
+esige dal ricorrente un anticipo equivalente alle presunte spese processuali. Stabilisce un congruo termine per il pagamento con la comminatoria che altrimenti non entrerà nel merito. Se sussistono motivi particolari, può rinunciare interamente o in parte a esigere l’anticipo.84
+4bis La tassa di decisione è stabilita in funzione dell’ampiezza e della
+difficoltà della causa, del modo di condotta processuale e della situazione finanziaria delle parti. Il suo importo oscilla:
+
+a.
+
+da 100 a 5000 franchi nelle controversie senza interesse pecuniario;
+
+b.
+
+da 100 a 50 000 franchi nelle altre controversie.85
+
+5 Il Consiglio federale disciplina i dettagli relativi alla determinazione
+
+delle tasse. Rimane salvo l’articolo 16 capoverso 1 lettera a della legge
+del 17 giugno 200586 sul Tribunale amministrativo federale.87
+
+22
+
+172.021
+
+Legge federale
 
 Art. 64
 IV. Spese
@@ -1411,108 +1622,144 @@ l’indennità può essere messa a suo carico, secondo la propria solvenza.
 4 L’ente o l’istituto autonomo, nel cui nome l’autorità inferiore ha
 
 deciso, risponde dell’indennità addossata a una controparte soccombente, in quanto non possa essere riscossa.
-5 Il Consiglio federale stabilisce la tariffa delle spese ripetibili.
+5 Il Consiglio federale disciplina la determinazione delle spese ripeti-
 
+bili. Rimane salvo l’articolo 16 capoverso 1 lettera a della legge del
+17 giugno 200588 sul Tribunale amministrativo federale.89
 Art. 65
 V. Patrocinio
 gratuito
 
-1 L’autorità di ricorso oppure, se essa è un collegio, il suo presidente
+1 Se una parte non dispone dei mezzi necessari e le sue conclusioni
 
-può, a domanda, dopo il deposito del ricorso, dispensare dal pagare le
-spese processuali la parte che si trova nel bisogno e le cui conclusioni
-non sembrano a tutta prima dover avere esito sfavorevole.
-2 Se la parte che si trova nel bisogno non è in grado di provvedere alla
+non sembrano prive di probabilità di successo, l’autorità di ricorso, il
+suo presidente o il giudice dell’istruzione la dispensa, a domanda,
+dopo il deposito del ricorso, dal pagamento delle spese processuali.90
+2 Se è necessario per tutelare i diritti di tale parte, l’autorità di ricorso,
 
-sua difesa, l’autorità di ricorso le può, inoltre, designare un avvocato.
+il suo presidente o il giudice dell’istruzione le designa inoltre un
+avvocato.91
 3 L’onorario e le spese d’avvocato sono messi a carico conformemente
 
 all’articolo 64 capoversi 2 a 4.
 4 La parte, ove cessi d’essere nel bisogno, deve rimborsare l’onorario e
 
 le spese d’avvocato all’ente o all’istituto autonomo che li ha pagati.
-5 Il Consiglio federale stabilisce la tariffa degli onorari e delle spese.
 
-45
+84
+85
+86
+87
+88
+89
+90
+91
 
-20
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Introdotto dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+in vigore dal 1° gen. 2007 (RS 173.32).
+RS 173.32
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+RS 173.32
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
-Nuovo testo giusta il n. I 8.2 della LF del 18 mar. 1994 sulle misure di risanamento 1993,
-in vigore dal 1° ago. 1994 (RU 1994 1634; FF 1993 IV 225).
+23
 
 172.021
 
-Legge federale
+Procedura amministrativa
 
-Art. 66
+5 Il
+
+Consiglio federale disciplina la determinazione degli onorari e
+delle spese. Rimane salvo l’articolo 16 capoverso 1 lettera a della
+legge del 17 giugno 200592 sul Tribunale amministrativo federale.93
+Art. 6694
+
 K. Revisione
 I. Motivi
 
 1 L’autorità di ricorso, a domanda di una parte o d’ufficio, procede alla
 
-revisione della sua decisione:
+revisione della sua decisione quando sulla stessa ha influito un crimine
+o un delitto.
+2 Essa procede, inoltre, alla revisione della sua decisione, a domanda
+
+di una parte, se:
 a.
 
-quando sulla stessa ha influito un crimine o un delitto;
+la parte allega fatti o produce mezzi di prova nuovi e rilevanti;
 
 b.
 
-quando la Corte europea dei diritti dell’uomo o il Comitato dei
-Ministri del Consiglio d’Europa ha accolto un ricorso individuale per violazione della Convenzione del 4 novembre 195046
-per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) o dei suoi protocolli e la riparazione è possibile soltanto mediante una revisione.47
-
-2 Essa procede, inoltre, alla revisione della sua decisione, a domanda di
-
-una parte, se questa:
-a.
-
-allega fatti o produce mezzi di prova nuovi e rilevanti, oppure;
-
-b.
-
-prova che l’autorità di ricorso non ha tenuto conto di fatti rilevanti che risultano dagli atti o di determinate conclusioni,
-oppure;
+la parte prova che l’autorità di ricorso non ha tenuto conto di
+fatti rilevanti che risultano dagli atti o di determinate conclusioni;
 
 c.
 
-prova che l’autorità di ricorso ha violato gli articoli 10, 59 o 76
-sulla ricusazione o l’astensione, gli articoli 26 a 28 sull’esame
-degli atti o gli articoli 29 a 33 sul diritto di essere sentito.
+la parte prova che l’autorità di ricorso ha violato gli articoli 10, 59 o 76 sulla ricusazione o l’astensione, gli artico-li 26–
+28 sull’esame degli atti o gli articoli 29–33 sul diritto di essere
+sentiti; oppure
 
-3 I motivi indicati nel capoverso 2 non danno adito a revisione, se la
+d.
 
-parte poteva invocarli nella procedura precedente la decisione del
-ricorso o mediante un ricorso contro quest’ultima.
+la Corte europea dei diritti dell’uomo ha accertato in una sentenza definitiva che la Convenzione del 4 novembre 195095 per
+la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) o i suoi protocolli96 sono stati violati, per
+quanto un indennizzo non sia atto a compensare le conseguenze della violazione e la revisione sia necessaria per ovviarvi.
+
+3 I motivi indicati nel capoverso 2 lettere a–c non danno adito a revi-
+
+sione se la parte poteva invocarli nella procedura precedente la
+decisione del ricorso o mediante un ricorso contro quest’ultima.
 Art. 67
 II. Domanda
 
 1 La domanda di revisione dev’essere indirizzata per scritto all’autorità
 
 di ricorso entro 90 giorni dalla scoperta del motivo di revisione, ma, al
-più tardi, entro 10 anni dalla notificazione della decisione del ricorso;
-l’articolo 51 è applicabile.
+più tardi, entro 10 anni dalla notificazione della decisione del ricorso.97
+
+92
+93
+94
+95
+96
+97
+
+24
+
+RS 173.32
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+RS 0.101
+RS 0.101.06/.093
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+
+172.021
+
+Legge federale
+
+1bis Nel caso dell’articolo 66 capoverso 2 lettera b, la domanda di
+revisione dev’essere presentata entro 90 giorni da quello in cui la sentenza della Corte europea dei diritti dell’uomo secondo l’articolo 44
+CEDU98 è divenuta definitiva.99
 2 Dopo 10 anni dalla notificazione della decisione del ricorso, la revi-
 
 sione può essere domandata soltanto in virtù dell’articolo 66 capoverso 1.
 3 Per il contenuto, la forma, il miglioramento e il complemento della
 
 domanda di revisione sono applicabili gli articoli 52 e 53: la domanda
-deve segnatamente indicare il motivo di revisione, la sua tempestività e
-le conclusioni nel caso d’una nuova decisione del ricorso.
-
-46
-47
-
-RS 0.101
-Nuovo testo giusta il n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
-(RU 1992 288; RS 173.110.0 art. 2 cpv. 1 lett. b; FF 1991 II 413).
-
-21
-
-172.021
-
-Procedura amministrativa
-
+deve segnatamente indicare il motivo di revisione, la sua tempestività
+e le conclusioni nel caso d’una nuova decisione del ricorso.
 Art. 68
 III. Decisione
 
@@ -1534,20 +1781,11 @@ questo e i motivi.
 
 tura o di calcolo o altri errori di svista, che non hanno alcun influsso
 sul dispositivo ne sul contenuto essenziale dei motivi.
-Art. 70
-1 La parte può, in ogni tempo, ricorrere per denegata o ritardata giustiM. Ricorsi
+Art. 70100
+M.Ricorsi
 speciali
-zia all’autorità di vigilanza contro l’autorità che ingiustamente abbia
-I. Ricorso per
-denegata o
-negato o ritardato una decisione.
-ritardata giustizia
-2 Se il ricorso è ammesso, la causa è rinviata, con istruzioni vincolanti,
+I. ...
 
-all’istanza precedente.
-3 In questa procedura sono applicabili per analogia gli articoli 51, 57,
-
-59, 60, 61 capoversi 2 e 3, e 63.
 Art. 71
 II. Denunzia
 
@@ -1557,248 +1795,14 @@ fatti che richiedono, nell’interesse pubblico, un intervento d’ufficio
 contro un’autorità.
 2 Il denunziante non ha i diritti di parte.
 
-22
-
-172.021
-
-Legge federale
-
-Capo quarto: Autorità speciali48
-Art. 71a49
-A. Commissioni
-federali di
-ricorso e di
-arbitrato
-I. Competenza e
-procedura
-
-1 Se
-
-altre leggi federali lo prevedono, le commissioni di arbitrato
-giudicano come autorità di prima istanza e le commissioni federali di
-ricorso, come autorità di ricorso.
-
-2 La procedura delle commissioni è determinata dalla presente legge.
-
-Sono salvi gli articoli 2 e 3.
-3 Nella misura in cui le commissioni giudichino come commissioni
-
-arbitrali, il Consiglio federale può, se necessario, emanare disposizioni
-derogatorie.
-Art. 71b
-II. Organizzazione
-1. Composizione
-e nomina
-
-1 Le commissioni si compongono di sette giudici a meno che il diritto
-
-federale non preveda un numero superiore.50
-2 Esse giudicano nella composizione di cinque giudici le questioni
-
-giuridiche di importanza fondamentale e nella composizione di tre
-giudici, negli altri casi; il diritto federale può prevedere un giudice
-unico, in particolare nel caso di ricorsi che, manifestamente, sono
-inammissibili, infondati o fondati o di ricorsi contro decisioni su
-pretese pecuniarie di esiguo valore litigioso.51
-3 Il Consiglio federale nomina i presidenti, i vicepresidenti e gli altri
-
-giudici. Bada affinché vi siano equamente rappresentate le minoranze
-linguistiche e le diverse regioni del Paese. Provvede affinché nelle
-commissioni, competenti in un settore particolare, siano equamente
-rappresentati gli ambienti interessati.52
-
-48
-49
-
-50
-
-51
-
-52
-
-Nuovo testo giusta il n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
-Introdotto dal n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413) e in vigore per la
-Commissione federale della protezione dei dati dal 1° lug. 1993
-(RS 173.110.01 art. 2 cpv. 3).
-Introdotto dal n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413) e in vigore per la
-Commissione federale della protezione dei dati dal 1° lug. 1993
-(RS 173.110.01 art. 2 cpv. 3).
-Introdotto dal n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413) e in vigore per la
-Commissione federale della protezione dei dati dal 1° lug. 1993
-(RS 173.110.01 art. 2 cpv. 3).
-Introdotto dal n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° mar. 1993
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 2; FF 1991 II 413). Il Consiglio federale e i
-Dipartimenti eseguono dette disposizioni con effetto dal 1° gen. 1994, la Commissione
-federale della protezione dei dati con effetto dal 1° lug. 1993.
-
-23
-
-172.021
-
-Procedura amministrativa
-
-4 Può designare un presidente comune per più commissioni e, se la
-
-quantità di lavoro lo esige, nominale giudici a tempo pieno.53
-5 D’intesa con il presidente è istituita una segreteria per ogni commis-
-
-sione o in comune per più commissioni.54
-Art. 71c55
-2. Indipendenza
-
-1 I giudici, nella loro attività, sono indipendenti e sottostanno unica-
-
-mente alla legge.
-2 I giudici non possono appartenere all’amministrazione federale.
-3 Del rimanente, lo statuto dei giudici a tempo parziale è disciplinato
-
-dal diritto federale applicabile ai membri delle commissioni extraparlamentari.
-4 I giudici sono nominati per un periodo di quattro anni. Il Consiglio
-
-federale disciplina il rapporto di lavoro dei giudici a tempo pieno entro
-i limiti della legge sul personale federale del 24 marzo 200056; tutela in
-particolare l’indipendenza dei giudici.57
-5 Il personale delle segreterie delle commissioni è subordinato, per
-
-questa sua attività, ai presidenti delle commissioni.
-6 Il Consiglio federale esercita la sorveglianza amministrativa sulla
-
-gestione delle commissioni; queste gli presentano annualmente un
-rapporto sulla loro gestione a destinazione dell’Assemblea federale.
-Art. 71d58
-3. Eccezioni
-
-53
-
-54
-
-55
-
-56
-57
-
-58
-
-24
-
-Gli articoli 71b e 71c non si applicano alle commissioni seguenti, la
-cui organizzazione è determinata esclusivamente dal diritto federale
-applicabile in materia:
-
-Introdotto dal n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° mar. 1993
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 2; FF 1991 II 413). Il Consiglio federale e i
-Dipartimenti eseguono dette disposizioni con effetto dal 1° gen. 1994, la Commissione
-federale della protezione dei dati con effetto dal 1° lug. 1993.
-Introdotto dal n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° mar. 1993
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 2; FF 1991 II 413). Il Consiglio federale e i
-Dipartimenti eseguono dette disposizioni con effetto dal 1° gen. 1994, la Commissione
-federale della protezione dei dati con effetto dal 1° lug. 1993.
-Introdotto dal n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413) e in vigore per la
-Commissione federale della protezione dei dati dal 1° lug. 1993
-(RS 173.110.01 art. 2 cpv. 3).
-RS 172.220.1
-Nuovo testo giusta l’art. 40 n. 1 della LF del 24 mar. 2000 sul personale federale, in
-vigore dal 1° gen. 2001 per le FFS e dal 1° gen. 2002 per l’Amministrazione federale e
-per la Posta (RS 172.220.1).
-Introdotto dal n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° mar. 1993
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 2; FF 1991 II 413). Il Consiglio federale e i
-Dipartimenti eseguono dette disposizioni con effetto dal 1° gen. 1994, la Commissione
-federale della protezione dei dati con effetto dal 1° lug. 1993.
-
-172.021
-
-Legge federale
-
-a.
-
-la commissione di arbitrato in materia di riscossione dei diritti
-d’autore;
-
-b.
-
-le commissioni di ricorso in materia di visite sanitarie militari e
-le commissioni di stima dell’amministrazione militare;
-
-c.
-
-le commissioni di stima in materia d’espropriazione;
-
-d.
-
-la commissione di stima e la commissione di ricorso per la
-bonifica della pianura della Linth;
-
-e.
-
-l’autorità indipendente di ricorso in materia radiotelevisiva;
-
-f.
-
-il tribunale arbitrale della commissione AVS/AI;
-
-g.
-
-l’autorità di ricorso in materia di rimborso delle spese amministrative dell’assicurazione-disoccupazione;
-
-h.59 le commissioni regionali di ricorso in materia di contingentamento lattiero;
-i.60 la Commissione di ricorso dei PF (art. 37a della L del 4 ott.
-199161 sui PF).
-Art. 72
-B.62 Consiglio
-federale
-I. Come autorità
-di ricorso
-1. Ammissibilità
-del ricorso
-a. In generale
-
-Il ricorso al Consiglio federale è ammissibile contro le decisioni:
-a.
-
-dei suoi Dipartimenti e della Cancelleria federale;
-
-b.
-
-d’altre autorità federali di cui il Consiglio federale è diretta
-autorità di vigilanza;
-
-c.
-
-degli organi d’ultima istanza di istituti o aziende federali
-autonomi, se il diritto federale prevede il ricorso al Consiglio
-federale:
-
-d.63 delle ultime istanze cantonali.
-Art. 7364
-b...
-
-59
-60
-
-61
-62
-63
-
-64
-
-Nuovo testo giusta il n. 1 dell’all. della LF del 29 apr. 1998 sull’agricoltura, in vigore dal
-1° gen. 1999 (RS 910.1).
-Introdotta dall’art. 40 cpv. 2 n. 3 della LF del 4 ott. 1991 sui PF (RS 414.110), nel testo
-della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265 4276;
-FF 2002 3125).
-RS 414.110
-Nuovo testo giusta il n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
-Nuovo testo giusta il n. I 1 della LF dell’8 ott. 1999 concernente adeguamenti procedurali
-alla nuova Cost. federale, in vigore dal 1° mar. 2000 (RU 2000 416 418;
-FF 1999 6784).
-Abrogato dal n. I 1 della LF dell’8 ott. 1999 concernente adeguamenti procedurali alla
-nuova Cost. federale (RU 2000 416; FF 1999 6784).
+98
+99
+
+RS 0.101
+Introdotto dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+in vigore dal 1° gen. 2007 (RS 173.32).
+100 Abrogato dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
 
 25
 
@@ -1806,35 +1810,88 @@ nuova Cost. federale (RU 2000 416; FF 1999 6784).
 
 Procedura amministrativa
 
-Art. 74
-2.65. Inammissibilità del
-ricorso
+Capo quarto: Autorità speciali101
+Art. 71a a 71d102
+A. ...
 
-Il ricorso al Consiglio federale non è ammissibile contro:
+Art. 72103
+B. Consiglio
+federale
+I. Come autorità
+di ricorso
+1. Ammissibilità
+del ricorso
+a. Materia
+
+Il ricorso al Consiglio federale è ammissibile contro:
 a.
 
-le decisioni impugnabili mediante ricorso di diritto amministrativo al Tribunale federale o al Tribunale federale delle assicurazioni;
+le decisioni nel campo della sicurezza interna ed esterna del
+Paese, della neutralità, della protezione diplomatica e degli
+altri affari esteri in genere, sempre che il diritto internazionale
+pubblico non conferisca un diritto al giudizio da parte di un
+tribunale;
 
 b.
 
-le decisioni impugnabili mediante ricorso a un’altra autorità
-federale o mediante opposizione:
+le decisioni di prima istanza su elementi salariali al merito del
+personale federale.
+
+Art. 73104
+b. Autorità
+inferiori
+
+Il ricorso al Consiglio federale è inoltre ammissibile contro le decisioni:
+a.
+
+dei Dipartimenti e della Cancelleria federale;
+
+b.
+
+degli organi d’ultima istanza di istituti o aziende federali autonomi;
 
 c.
 
-le decisioni delle commissioni federali di ricorso e d’arbitrato:
+delle autorità cantonali di ultima istanza.
 
-d.
+Art. 74105
+c. Sussidiarietà
 
-...66
+101
+102
 
-e.
+103
+104
 
-le decisioni definitive in virtù di altre leggi federali.
+105
+
+26
+
+Il ricorso al Consiglio federale non è ammissibile contro le decisioni
+impugnabili mediante ricorso a un’altra autorità federale o mediante
+opposizione.
+
+Nuovo testo giusta il n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
+(RU 1992 288, 1993 877 art. 2 cpv. 1; FF 1991 II 413).
+Introdotti dal n. 3 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413). Abrogati
+dal n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto
+dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Abrogato dal n. I 1 della LF dell’8 ott. 1999 concernente adeguamenti procedurali alla
+nuova Cost. federale (RU 2000 416; FF 1999 6784). Nuovo testo giusta il n. 10 dell’all.
+alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007
+(RS 173.32).
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+
+172.021
+
+Legge federale
 
 Art. 75
-3.67 Istruzione
-del ricorso
+2. Istruzione del
+ricorso106
 
 1 Il Dipartimento federale di giustizia e polizia istruisce la causa.
 2 Se il ricorso concerne quel Dipartimento, il Consiglio federale inca-
@@ -1843,8 +1900,8 @@ rica dell’istruzione un altro Dipartimento.
 3 Il Dipartimento incaricato dell’istruzione presenta al Consiglio fede-
 
 rale una proposta di decisione ed esercita fino alla decisione le competenze spettanti al Consiglio federale come autorità di ricorso.
-Art. 7668
-4.69 Astensione
+Art. 76107
+3. Astensione108
 
 1 Il consigliere federale, contro il cui dipartimento è diretto il ricorso,
 
@@ -1852,54 +1909,60 @@ si astiene nella decisione del Consiglio federale.
 2 Il suo dipartimento può partecipare, nel procedimento del Consiglio
 
 federale, come un ricorrente e può inoltre prendere parte alla procedura
-di corapporto secondo l’articolo 54 della legge federale sull’organizzazione dell’amministrazione70.
+di corapporto secondo l’articolo 54 della legge federale del 19 settembre 1978109 sull’organizzazione dell’amministrazione.
 3 Se durante la procedura di corapporto sono addotti nuovi elementi di
 
 fatto o di diritto, il ricorrente, eventuali controparti o altri interessati
 devono essere sentiti al riguardo.
-65
-66
-67
-68
-69
-70
+Art. 77
+4. Disposizioni
+completive di
+procedura110
 
-26
+Nel rimanente, sono applicabili gli articoli 45 a 70.
 
-Nuovo testo giusta il n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
-Abrogata dal n. 1 dell’all. della LF del 22 giu. 1990 (RU 1990 1882; FF 1989 II 942).
-Nuovo testo giusta il n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
+II.111 Come
+giurisdizione
+unica o di prima
+istanza
+
+1 Se il Consiglio federale decide come giurisdizione unica o di prima
+
+Art. 78
+
+106
+107
+108
+109
+
+110
+111
+
+istanza, il Dipartimento competente per materia gli presenta una
+proposta di decisione.
+
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Nuovo testo giusta il n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
-(RU 1992 288; RS 173.110.0 art. 2 cpv. 1 lett. b; FF 1991 II 413).
-Nuovo testo giusta il n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
+(RU 1992 288 337 art. 2 cpv. 1 lett. b; FF 1991 II 413).
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 [RU 1979 114, 1983 170 931 art. 59 n. 2, 1985 699, 1987 226 n. II 2 808, 1989 2116,
 1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510,
 1993 1770, 1995 978 4093 all. n. 2 5050 all. n. 1 4362 art. 1 ,1996 546 all. n. 1 1486 1498
 all. n. 1. RU 1997 2022 art. 63]. Vedi ora la L del 21 mar. 1997 sull’organizzazione del
 Governo e dell’Amministrazione (RS 172.010).
+Nuovo testo giusta il n. 10 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
+(RU 1992 288, 1993 877 art. 2 cpv. 1; FF 1991 II 413).
+
+27
 
 172.021
 
-Legge federale
+Procedura amministrativa
 
-Art. 77
-5.71 Disposizioni
-completive di
-procedura
-
-Nel rimanente, sono applicabili gli articoli 45 a 70.
-Art. 78
-
-II.72 Come giurisdizione unica o
-di prima istanza
-
-1 Se il Consiglio federale decide come giurisdizione unica o di prima
-
-istanza, il Dipartimento competente per materia gli presenta una
-proposta di decisione.
 2 Questo
 
 Dipartimento esercita fino alla decisione le competenze
@@ -1908,13 +1971,13 @@ spettanti al Consiglio federale.
 3 Nel rimanente, sono applicabili gli articoli 7 a 43.
 
 Art. 79
-C.73 Assemblea
+C.112 Assemblea
 federale
 
 1 Le decisioni, comprese quelle su ricorso, possono essere impugnate
 
 mediante ricorso all’Assemblea federale se una legge federale lo
-prevede.74
+prevede.113
 2 Il ricorso dev’essere inviato all’Assemblea federale entro 30 giorni
 
 dalla notificazione della decisione.
@@ -1928,23 +1991,17 @@ A. Abrogazione
 e adattamento di
 disposizioni
 
-71
-72
-73
-74
-
-75
-76
+112
 
 All’entrata in vigore della presente legge sono abrogati:
 a.
 
-l’articolo 23bis della legge federale del 26 marzo 191475
+l’articolo 23bis della legge federale del 26 marzo 1914114
 sull’organizzazione dell’Amministrazione federale;
 
 b.
 
-gli articoli 124 a 134, 158 e 164 OG76 ;
+gli articoli 124 a 134, 158 e 164 della legge federale del 16 dicembre 1943115 sull’organizzazione giudiziaria (OG);
 
 c.
 
@@ -1952,22 +2009,29 @@ le disposizioni contrarie del diritto federale, con riserva delle
 disposizioni completive di cui all’articolo 4.
 
 Nuovo testo giusta il n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
-Nuovo testo giusta il n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
-Nuovo testo giusta il n. 3 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
-Nuovo testo giusta il n. I 1 della LF dell’8 ott. 1999 concernente adeguamenti procedurali
+(RU 1992 288, 1993 877 art. 2 cpv. 1; FF 1991 II 413).
+113 Nuovo testo giusta il n. I 1 della LF dell’8 ott. 1999 concernente adeguamenti procedurali
 alla nuova Cost. federale, in vigore dal 1° mar. 2000 (RU 2000 416 418;
 FF 1999 6784).
-[CS 1 247. RU 1979 114 art. 72 lett. a]
-RS 173.110
+114 [CS 1 247. RU 1979 114 art. 72 lett. a]
+115 [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
+1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42,
+1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36
+n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33
+let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227
+all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155
+all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2,
+2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3
+1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1,
+2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719
+all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del
+17 giu. 2005 sul Tribunale federale (RS 173.110).
 
-27
+28
 
 172.021
 
-Procedura amministrativa
+Legge federale
 
 Art. 81
 B. Disposizione
@@ -1985,17 +2049,31 @@ vigore
 
 Il Consiglio federale stabilisce il giorno in cui la presente legge entra
 in vigore.
-Data dell’entrata in vigore: 1° ottobre 196977
+Data dell’entrata in vigore: 1° ottobre 1969116
 
-Disposizione finale della modificazione del 18 marzo 199478
+Disposizione finale della modifica del 18 marzo 1994117
 Il nuovo diritto è applicabile a tutti i ricorsi interposti all’autorità di
 ricorso dopo l’entrata in vigore della modificazione della presente
 legge del 18 marzo 1994.
 
-77
-78
+Disposizione finale della modifica del 17 giugno 2005118
+Nei dieci anni successivi all’entrata in vigore della modifica del
+17 giugno 2005, il Consiglio federale può limitare ai procedimenti
+davanti a determinate autorità la possibilità di trasmettere atti scritti
+per via elettronica.
 
-28
+116
+117
+118
 
 DCF del 10 set. 1969 (RU 1969 776).
 RU 1994 1634 n. I 8.2
+RU 2006 2197 all. n. 10
+
+29
+
+172.021
+
+30
+
+Procedura amministrativa

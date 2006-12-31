@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/737_757_755"
 title: "Bundesgesetz vom 20. Dezember 1968 über das Verwaltungsverfahren (Verwaltungsverfahrensgesetz, VwVG)"
 short: "VwVG"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20040101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 
 172.021
 
-vom 20. Dezember 1968 (Stand am 9. Dezember 2003)
+vom 20. Dezember 1968 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 103 der Bundesverfassung1,2
@@ -42,13 +42,10 @@ c.
 
 die autonomen eidgenössischen Anstalten oder Betriebe;
 
+cbis.7 das Bundesverwaltungsgericht;
 d.
 
 die eidgenössischen Kommissionen;
-
-e.
-
-andere Instanzen oder Organisationen ausserhalb der Bundesverwaltung, soweit sie im Erfüllung ihnen übertragener öffentlich-rechtlicher Aufgaben des Bundes verfügen.
 
 AS 1969 737
 1
@@ -68,6 +65,9 @@ Fassung gemäss Anhang Ziff. 4 des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 20
 (AS 2000 273 277; BBl 1999 4809 5979).
 6
 SR 172.221.10. Heute: das Bundespersonalgesetz vom 24. März 2000 (SR 172.220.1).
+7
+Eingefügt durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 1
 
@@ -75,18 +75,24 @@ SR 172.221.10. Heute: das Bundespersonalgesetz vom 24. März 2000 (SR 172.220.1)
 
 Verwaltungsverfahren
 
+e.
+
+andere Instanzen oder Organisationen ausserhalb der Bundesverwaltung, soweit sie in Erfüllung ihnen übertragener öffentlich-rechtlicher Aufgaben des Bundes verfügen.
+
 3 Auf
 
-das Verfahren letzter kantonaler Instanzen, die gestützt auf
-öffentliches Recht des Bundes nicht endgültig verfügen, finden lediglich Anwendung die Artikel 34−38 und 61 Absätze 2 und 3 über die
-Eröffnung von Verfügungen und Artikel 55 Absätze 2 und 4 über den
-Entzug der aufschiebenden Wirkung. Vorbehalten bleibt Artikel 97 des
-Bundesgesetzes vom 20. Dezember 19467 über die Alters- und Hinterlassenenversicherung betreffend den Entzug der aufschiebenden Wirkung von Beschwerden gegen Verfügungen der Ausgleichskassen.8 9
-Art. 2
 II. Ausnahmen
 1. Teilweise
 Anwendbarkeit
 
+das Verfahren letzter kantonaler Instanzen, die gestützt auf
+öffentliches Recht des Bundes nicht endgültig verfügen, finden lediglich Anwendung die Artikel 34−38 und 61 Absätze 2 und 3 über die
+Eröffnung von Verfügungen und Artikel 55 Absätze 2 und 4 über den
+Entzug der aufschiebenden Wirkung. Vorbehalten bleibt Artikel 97
+des Bundesgesetzes vom 20. Dezember 19468 über die Alters- und
+Hinterlassenenversicherung betreffend den Entzug der aufschiebenden
+Wirkung von Beschwerden gegen Verfügungen der Ausgleichskassen.9 10
+Art. 2
 1 Auf das Steuerverfahren finden die Artikel 12–19 und 30–33 keine
 
 Anwendung.
@@ -97,17 +103,22 @@ Anwendung.
 3 Auf das Verfahren der Schätzungskommissionen für die Enteignung
 
 finden die Artikel 20–24 Anwendung.
-Art. 3
-2. Unanwendbar- Dieses Gesetz findet keine Anwendung auf:
-keit
+4 Das Verfahren vor dem Bundesverwaltungsgericht richtet sich nach
 
-7
+diesem Gesetz, soweit das Verwaltungsgerichtsgesetz vom 17. Juni
+200511 nicht davon abweicht.12
+Art. 3
+2. Unanwendbarkeit
+
 8
 9
 10
+11
+12
 
 2
 
+Dieses Gesetz findet keine Anwendung auf:
 a.
 
 das Verfahren von Behörden im Sinne von Artikel 1 Absatz 2
@@ -118,8 +129,22 @@ b.
 
 das erstinstanzliche Verfahren der erstmaligen Begründung des
 Dienstverhältnisses von Bundespersonal, der Beförderung von
-Bundespersonal, der dienstlichen Anordnungen an das Bundespersonal10 und das Verfahren der Ermächtigung zur Strafverfolgung gegen Bundespersonal;
+Bundespersonal, der dienstlichen Anordnungen an das Bundes-
 
+SR 831.10
+Fassung des Satzes gemäss Anhang Ziff. 2 des BG vom 6. Okt. 2000 über den
+Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Fassung gemäss Ziff. II 7 des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit
+1. Jan. 1979 (AS 1978 391 419; BBl 1976 III 1).
+SR 173.32
+Eingefügt durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+
+172.021
+
+Bundesgesetz
+
+personal13 und das Verfahren der Ermächtigung zur Strafverfolgung gegen Bundespersonal;
 c.
 
 das erstinstanzliche Verwaltungsstrafverfahren
@@ -129,31 +154,19 @@ und
 
 das
 
-SR 831.10
-Fassung des Satzes gemäss Anhang Ziff. 2 des BG vom 6. Okt. 2000 über den
-Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-Fassung gemäss Ziff. II 7 des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit
-1. Jan. 1979 (AS 1978 391 419; BBl 1976 III 1).
-Satzteil gemäss Ziff. 2 des Anhangs zum BG vom 19. Dez. 1986, in Kraft seit 1. Juli 1987
-(AS 1987 932 939; BBl 1986 II 313).
-
-172.021
-
-Bundesgesetz
-
-d.11 das Verfahren der Militärstrafrechtspflege einschliesslich der
+d.14 das Verfahren der Militärstrafrechtspflege einschliesslich der
 Militärdisziplinarrechtspflege, das Verfahren in militärischen
 Kommandosachen nach Artikel 37 sowie Verfahren nach den
 Artikeln 38 und 39 des Militärgesetzes vom 3. Februar
-199512,13 ...14;
-dbis.15 das Verfahren in Sozialversicherungssachen, soweit das
-Bundesgesetz vom 6. Oktober 200016 über den Allgemeinen
+199515,16 ...17;
+dbis.18 das Verfahren in Sozialversicherungssachen, soweit das
+Bundesgesetz vom 6. Oktober 200019 über den Allgemeinen
 Teil des Sozialversicherungsrechts anwendbar ist;
 e.
 
 das Verfahren der Zollabfertigung;
 
-ebis.17 Verfahren über die Beanstandung von Radio- und Fernsehsendungen vor der unabhängigen Beschwerdeinstanz für Radio
+ebis.20 Verfahren über die Beanstandung von Radio- und Fernsehsendungen vor der unabhängigen Beschwerdeinstanz für Radio
 und Fernsehen;
 f.
 
@@ -173,27 +186,21 @@ Art. 5
 B. Begriffe
 I. Verfügungen
 
-11
-12
 13
 14
 15
 16
 17
+18
+19
+20
 
 1 Als Verfügungen gelten Anordnungen der Behörden im Einzelfall,
 
 die sich auf öffentliches Recht des Bundes stützen und zum Gegenstand haben:
-a.
 
-Begründung, Änderung oder Aufhebung von Rechten oder
-Pflichten;
-
-b.
-
-Feststellung des Bestehens, Nichtbestehens oder Umfanges
-von Rechten oder Pflichten;
-
+Satzteil gemäss Ziff. 2 des Anhangs zum BG vom 19. Dez. 1986, in Kraft seit 1. Juli 1987
+(AS 1987 932 939; BBl 1986 II 313).
 Fassung gemäss Ziff. 1 des Anhangs zum BG vom 22. Juni 1990, in Kraft seit
 1. Jan. 1991 (AS 1990 1882 1892; BBl 1989 II 1194).
 SR 510.10
@@ -215,16 +222,28 @@ Ziff. 3 des BG vom 21. Juni 1991 über Radio und Fernsehen, in Kraft seit 1. Apr
 
 Verwaltungsverfahren
 
+a.
+
+Begründung, Änderung oder Aufhebung von Rechten oder
+Pflichten;
+
+b.
+
+Feststellung des Bestehens, Nichtbestehens oder Umfanges
+von Rechten oder Pflichten;
+
 c.
 
 Abweisung von Begehren auf Begründung, Änderung, Aufhebung oder Feststellung von Rechten oder Pflichten, oder
 Nichteintreten auf solche Begehren.
 
-2 Als Verfügungen gelten auch Vollstreckungsverfügungen (Art. 41
+2 Als
 
-Abs. 1 Buchst. a und b), Zwischenverfügungen (Art. 45), Einspracheentscheide (Art. 30 Abs. 2 Buchst. b, 46 Buchst. b, und 74 Buchst. b),
-Beschwerdeentscheide (Art. 61 und 70), Entscheide im Rahmen einer
-Revision (Art. 68) und die Erläuterung (Art. 69).
+Verfügungen gelten auch Vollstreckungsverfügungen (Art. 41
+Abs. 1 Bst. a und b), Zwischenverfügungen (Art. 45 und 46), Einspracheentscheide (Art. 30 Abs. 2 Bst. b und 74), Beschwerdeentscheide
+(Art. 61), Entscheide im Rahmen einer Revision (Art. 68) und die
+Erläuterung (Art. 69).21
+
 3 Erklärungen
 
 von Behörden über Ablehnung oder Erhebung von
@@ -260,21 +279,26 @@ Art. 9
 III. Streitigkeiten 1 Die Behörde, die sich als zuständig erachtet, stellt dies durch Ver-
 
 fügung fest, wenn eine Partei die Zuständigkeit bestreitet.
-2 Die Behörde, die sich als unzuständig erachtet, tritt durch Verfügung
-
-auf die Sache nicht ein, wenn eine Partei die Zuständigkeit behauptet.
-3 Kompetenzkonflikte zwischen Behörden, ausgenommen Kompetenz-
-
-konflikte mit dem Bundesgericht, dem Eidgenössischen Versicherungsgericht oder mit kantonalen Behörden, beurteilt die gemeinsame
-Aufsichtsbehörde, im Zweifel der Bundesrat.
+21
 
 4
+
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 172.021
 
 Bundesgesetz
 
+2 Die Behörde, die sich als unzuständig erachtet, tritt durch Verfügung
+
+auf die Sache nicht ein, wenn eine Partei die Zuständigkeit behauptet.
+3 Kompetenzkonflikte
+
+zwischen Behörden, ausgenommen Kompetenzkonflikte mit dem Bundesgericht, dem Bundesverwaltungsgericht
+oder mit kantonalen Behörden, beurteilt die gemeinsame Aufsichtsbehörde oder, wenn eine solche fehlt, der Bundesrat.22
 Art. 10
+
 B. Ausstand
 
 1 Personen, die eine Verfügung zu treffen oder diese vorzubereiten
@@ -284,12 +308,11 @@ a.
 
 in der Sache ein persönliches Interesse haben;
 
-b.
-
-mit einer Partei in gerader Linie oder in der Seitenlinie bis zum
-dritten Grade verwandt oder verschwägert oder durch Ehe,
-Verlobung oder Kindesannahme verbunden sind;
-
+b.23 mit einer Partei durch Ehe oder eingetragene Partnerschaft
+verbunden sind oder mit ihr eine faktische Lebensgemeinschaft
+führen;
+bbis.24 mit einer Partei in gerader Linie oder bis zum dritten Grade
+in der Seitenlinie verwandt oder verschwägert sind;
 c.
 
 Vertreter einer Partei sind oder für eine Partei in der gleichen
@@ -307,20 +330,43 @@ Art. 11
 C. Vertretung
 und Verbeiständung
 I. Im
-allgemeinen18
+Allgemeinen25
 
 1 Auf jeder Stufe des Verfahrens kann die Partei sich, wenn sie nicht
 
 persönlich zu handeln hat, vertreten oder, soweit die Dringlichkeit
-einer amtlichen Untersuchung es nicht ausschliesst, verbeiständen lassen; der Vertreter oder Beistand muss in bürgerlichen Ehren und
-Rechten stehen.
+einer amtlichen Untersuchung es nicht ausschliesst, verbeiständen
+lassen.26
 2 Die Behörde kann den Vertreter auffordern, sich durch schriftliche
 
 Vollmacht auszuweisen.
 3 Solange die Partei die Vollmacht nicht widerruft, macht die Behörde
 
 ihre Mitteilungen an den Vertreter.
-Art. 11a19
+22
+23
+24
+25
+26
+
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Anhang Ziff. 5 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
+Eingefügt durch Anhang Ziff. 5 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
+Fassung gemäss Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
+(AS 1992 288 337 Art. 2 Abs. 1 Bst. b; BBl 1991 II 465).
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+
+5
+
+172.021
+
+Verwaltungsverfahren
+
+Art. 11a27
 II. Obligatorische Vertretung
 
 1 Treten in einer Sache mehr als 20 Parteien mit kollektiven oder indi-
@@ -335,23 +381,26 @@ nach, so bezeichnet die Behörde einen oder mehrere Vertreter.
 
 fahren sind auf die Kosten der Vertretung sinngemäss anwendbar. Die
 Partei, gegen deren Vorhaben sich die Eingaben richten, hat auf
-
-18
-19
-
-Fassung gemäss Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
-(AS 1992 288; SR 173.110.0 Art. 2 Abs. 1 Bst. b; BBl 1991 II 465).
-Eingefügt durch Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
-(AS 1992 288; SR 173.110.0 Art. 2 Abs. 1 Bst. b; BBl 1991 II 465).
-
-5
-
-172.021
-
-Verwaltungsverfahren
-
 Anordnung der Behörde die Kosten der amtlichen Vertretung vorzuschiessen.
+Art. 11b28
+III. Zustellungsdomizil
+
+1 Parteien,
+
+die in einem Verfahren Begehren stellen, haben der
+Behörde ihren Wohnsitz oder Sitz anzugeben. Wenn sie im Ausland
+wohnen, haben sie in der Schweiz ein Zustellungsdomizil zu bezeichnen, es sei denn, das Völkerrecht gestatte der Behörde, Mitteilungen
+im betreffenden Staat durch die Post zuzustellen.
+
+2 Die
+
+Parteien können überdies eine elektronische Zustelladresse
+angeben und ihr Einverständnis erklären, dass Zustellungen auf dem
+elektronischen Weg erfolgen. Der Bundesrat kann vorsehen, dass für
+elektronische Zustellungen weitere Angaben der Parteien notwendig
+sind.
 Art. 12
+
 D. Feststellung
 des Sachverhaltes
 I. Grundsatz
@@ -382,9 +431,24 @@ Art. 13
 II. Mitwirkung
 der Parteien
 
+27
+28
+
+6
+
 1 Die Parteien sind verpflichtet, an der Feststellung des Sachverhaltes
 
 mitzuwirken:
+
+Eingefügt durch Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
+(AS 1992 288 337 Art. 2 Abs. 1 Bst. b; BBl 1991 II 465).
+Eingefügt durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+
+172.021
+
+Bundesgesetz
+
 a.
 
 in einem Verfahren, das sie durch ihr Begehren einleiten;
@@ -406,11 +470,6 @@ Art. 14
 III. Zeugeneinvernahme
 1. Zuständigkeit
 
-20
-21
-
-6
-
 1 Lässt sich ein Sachverhalt auf andere Weise nicht hinreichend abklä-
 
 ren, so können folgende Behörden die Einvernahme von Zeugen
@@ -421,47 +480,62 @@ der Bundesrat und seine Departemente;
 
 b.
 
-die Justizabteilung des Eidgenössischen Justiz- und Polizeidepartements;
+das Bundesamt für Justiz29 des Eidgenössischen Justiz- und
+Polizeidepartements;
 
-c.
-
-die eidgenössischen Rekurs- und Schiedskommissionen;
-
-d.20
-
-die Wettbewerbsbehörden im Sinne des Kartellgesetzes vom
-6. Oktober 1995 21.
-
-Eingefügt durch Anhang Ziff. 2 des Kartellgesetzes vom 6. Okt. 1995, in Kraft seit
-1. Juli 1996 (SR 251).
-SR 251
-
-172.021
-
-Bundesgesetz
-
+c.30 das Bundesverwaltungsgericht;
+d.31 die Wettbewerbsbehörden im Sinne des Kartellgesetzes vom
+6. Oktober 1995 32.
 2 Die Behörden im Sinne von Absatz 1 Buchstaben a, b und d beauf-
 
-tragen mit der Zeugeneinvernahme einen dafür geeigneten Beamten.22
+tragen mit der Zeugeneinvernahme einen dafür geeigneten Beamten.33
 3 Die Behörden im Sinne von Absatz 1 Buchstabe a können Personen
+ausserhalb einer Behörde, die mit einer amtlichen Untersuchung
+beauftragt sind, zur Zeugeneinvernahme ermächtigen.
 
-ausserhalb einer Behörde, die mit einer amtlichen Untersuchung beauftragt sind, zur Zeugeneinvernahme ermächtigen.
 Art. 15
 2. Zeugnispflicht
 
 Jedermann ist zur Ablegung des Zeugnisses verpflichtet.
+Art. 16
 
 3. Zeugnisverweigerungsrecht
 
+29
+30
+31
+32
+33
+34
+
 1 Das Recht der Zeugnisverweigerung bestimmt sich nach Artikel 42
 
-Art. 16
-Absätze 1 und 3 des Bundeszivilprozesses (BZP)23.
+Absätze 1 und 3 des Bundesgesetzes vom 4. Dezember 197434 über
+den Bundeszivilprozesses (BZP).
+
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Eingefügt durch Anhang Ziff. 2 des Kartellgesetzes vom 6. Okt. 1995, in Kraft seit
+1. Juli 1996 (SR 251).
+SR 251
+Fassung gemäss Anhang Ziff. 2 des Kartellgesetzes vom 6. Okt. 1995, in Kraft seit
+1. Juli 1996 (SR 251).
+SR 273
+
+7
+
+172.021
+
+Verwaltungsverfahren
+
+1bis Der Mediator ist berechtigt, über Tatsachen, die er bei seiner
+Tätigkeit nach Artikel 33b wahrgenommen hat, das Zeugnis zu verweigern.35
 2 Der Träger eines Berufs- oder Geschäftsgeheimnisses im Sinne von
 
 Artikel 42 Absatz 2 BZP kann das Zeugnis verweigern, soweit ihn
 nicht ein anderes Bundesgesetz zum Zeugnis verpflichtet.
-3 ...24
+3 ...36
 
 Art. 17
 4. Andere
@@ -488,58 +562,119 @@ Art. 19
 IV. Ergänzende
 Bestimmungen
 
-22
-23
-24
-
-25
-
 Auf das Beweisverfahren finden ergänzend die Artikel 37, 39–41 und
-43–61 BZP25 sinngemäss Anwendung; an die Stelle der Straffolgen,
+43–61 BZP37 sinngemäss Anwendung; an die Stelle der Straffolgen,
+die die BZP gegen säumige Parteien oder Dritte vorsieht, tritt die
+Straffolge nach Artikel 60 dieses Gesetzes.
 
-Fassung gemäss Anhang Ziff. 2 des Kartellgesetzes vom 6. Okt. 1995, in Kraft seit
-1. Juli 1996 (SR 251).
-SR 273
+E. Fristen
+I. Berechnung
+
+1 Berechnet sich eine Frist nach Tagen und bedarf sie der Mitteilung
+
+Art. 20
+an die Parteien, so beginnt sie an dem auf ihre Mitteilung folgenden
+Tage zu laufen.
+2 Bedarf sie nicht der Mitteilung an die Parteien, so beginnt sie an dem
+
+auf ihre Auslösung folgenden Tage zu laufen.
+
+35
+36
+
+37
+
+8
+
+Eingefügt durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 Aufgehoben durch Ziff. I 1 des BG vom 23. Juni 2000 über die Anpassung der Bundesgesetzgebung an die Gewährleistung des Redaktionsgeheimnisses
 (AS 2001 118; BBl 1999 7966).
 SR 273
 
-7
+172.021
+
+Bundesgesetz
+
+2bis Eine Mitteilung, die nur gegen Unterschrift des Adressaten oder
+einer anderen berechtigten Person überbracht wird, gilt spätestens am
+siebenten Tag nach dem ersten erfolglosen Zustellungsversuch als
+erfolgt.38
+3 Ist der letzte Tag der Frist ein Samstag, ein Sonntag oder ein vom
+
+Bundesrecht oder vom kantonalen Recht anerkannter Feiertag, so
+endet sie am nächstfolgenden Werktag. Massgebend ist das Recht des
+Kantons, in dem die Partei oder ihr Vertreter Wohnsitz oder Sitz hat.39
+Art. 21
+II. Einhaltung
+1. Im
+Allgemeinen40
+
+1 Schriftliche Eingaben müssen spätestens am letzten Tage der Frist
+
+der Behörde eingereicht oder zu deren Handen der schweizerischen
+Post41 oder einer schweizerischen diplomatischen oder konsularischen
+Vertretung übergeben werden.
+1bis Schriftliche Eingaben an das Eidgenössische Institut für geistiges
+Eigentum42 können nicht gültig bei einer schweizerischen diplomatischen oder konsularischen Vertretung vorgenommen werden.43
+2 Gelangt die Partei rechtzeitig an eine unzuständige Behörde, so gilt
+
+die Frist als gewahrt.
+3 Die Frist für die Zahlung eines Vorschusses ist gewahrt, wenn der
+
+Betrag rechtzeitig zu Gunsten der Behörde der Schweizerischen Post
+übergeben oder einem Post- oder Bankkonto in der Schweiz belastet
+worden ist.44
+Art. 21a45
+2. Bei
+elektronischer
+Zustellung
+
+1 Eingaben
+
+können der Behörde elektronisch, unter Benützung des
+vom Bundesrat vorgeschriebenen Formats, übermittelt werden.
+
+2 Die ganze Sendung ist von der Partei oder ihrem Vertreter mit einer
+
+anerkannten elektronischen Signatur zu versehen; wo das Bundesrecht
+es verlangt, sind zudem einzelne Dokumente auf die gleiche Art zu
+unterzeichnen.
+38
+39
+40
+41
+42
+43
+44
+45
+
+Eingefügt durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Heute: der Schweizerischen Post (Post)
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
+ganzen Erlass berücksichtigt.
+Eingefügt durch Ziff. II des BG vom 17. Dez. 1976 über die Änderung des BG betreffend
+die Erfindungspatente, in Kraft seit 1. Jan. 1978 (AS 1977 1997 2026; BBl 1976 II 1).
+Eingefügt durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Eingefügt durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+
+9
 
 172.021
 
 Verwaltungsverfahren
 
-die die BZP gegen säumige Parteien oder Dritte vorsieht, tritt die
-Straffolge nach Artikel 60 dieses Gesetzes.
-Art. 20
-E. Fristen
-I. Berechnung
+3 Die Frist gilt als gewahrt, wenn das Informatiksystem, welchem die
 
-1 Berechnet sich eine Frist nach Tagen und bedarf sie der Mitteilung an
-
-die Parteien, so beginnt sie an dem auf ihre Mitteilung folgenden Tage
-zu laufen.
-2 Bedarf sie nicht der Mitteilung an die Parteien, so beginnt sie an dem
-
-auf ihre Auslösung folgenden Tage zu laufen.
-3 Fällt der letzte Tag auf einen Samstag, einen Sonntag oder einen am
-
-Wohnsitz oder Sitz der Partei oder ihres Vertreters vom kantonalen
-Recht anerkannten Feiertag, so endigt die Frist am nächsten Werktag.
-Art. 21
-II. Einhaltung
-
-1 Schriftliche Eingaben müssen spätestens am letzten Tage der Frist
-
-der Behörde eingereicht oder zu deren Handen der schweizerischen
-Post26 oder einer schweizerischen diplomatischen oder konsularischen
-Vertretung übergeben werden.
-1bis Schriftliche Eingaben an das Eidgenössische Institut für geistiges
-Eigentum27 können nicht gültig bei einer schweizerischen diplomatischen oder konsularischen Vertretung vorgenommen werden.28
-2 Gelangt die Partei rechtzeitig an eine unzuständige Behörde, so gilt
-
-die Frist als gewahrt.
+elektronische Zustelladresse der Behörde angehört, vor ihrem Ablauf
+den Empfang bestätigt hat.
 Art. 22
 III. Erstreckung
 
@@ -548,45 +683,30 @@ III. Erstreckung
 
 behördlich angesetzte Frist kann aus zureichenden Gründen
 erstreckt werden, wenn die Partei vor Ablauf der Frist darum nachsucht.
-Art. 22a29
+Art. 22a46
 
 IIIa. Stillstand
 der Fristen
 
-Gesetzliche oder behördliche Fristen, die nach Tagen bestimmt sind,
+1 Gesetzliche oder behördliche Fristen, die nach Tagen bestimmt sind,
+
 stehen still:
 a.
 
-26
-27
-28
-29
-
-8
-
 vom siebten Tag vor Ostern bis und mit dem siebten Tag nach
 Ostern;
-
-Heute: der Schweizerischen Post (Post)
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
-ganzen Erlass berücksichtigt.
-Eingefügt durch Ziff. II des BG vom 17. Dez. 1976 über die Änderung des BG betreffend
-die Erfindungspatente, in Kraft seit 1. Jan. 1978 (AS 1977 1997 2026; BBl 1976 II 1).
-Eingefügt durch Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
-(AS 1992 288; SR 173.110.0 Art. 2 Abs. 1 Bst. b; BBl 1991 II 465).
-
-172.021
-
-Bundesgesetz
 
 b.
 
 vom 15. Juli bis und mit 15. August;
 
-c.
+c.47
 
-vom 18. Dezember bis und mit dem 1. Januar.
+vom 18. Dezember bis und mit dem 2. Januar.
 
+2 Absatz 1 gilt nicht in Verfahren betreffend aufschiebende Wirkung
+
+und andere vorsorgliche Massnahmen.48
 Art. 23
 IV. Säumnisfolgen
 
@@ -597,16 +717,37 @@ Art. 24
 
 V. Wiederherstellung
 
-1 Wiederherstellung einer Frist kann erteilt werden, wenn der Gesuch-
+46
+47
+48
+49
 
-steller oder sein Vertreter unverschuldet abgehalten worden ist, innert
-der Frist zu handeln, binnen zehn Tagen nach Wegfall des Hindernisses ein begründetes Begehren um Wiederherstellung einreicht und die
-versäumte Rechtshandlung nachholt; vorbehalten bleibt Artikel 32
-Absatz 2.
+10
+
+1 Ist
+
+der Gesuchsteller oder sein Vertreter unverschuldeterweise
+abgehalten worden, binnen Frist zu handeln, so wird diese wieder
+hergestellt, sofern er unter Angabe des Grundes innert 30 Tagen nach
+Wegfall des Hindernisses darum ersucht und die versäumte Rechtshandlung nachholt; vorbehalten bleibt Artikel 32 Absatz 2.49
+
+Eingefügt durch Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
+(AS 1992 288 337 Art. 2 Abs. 1 Bst. b; BBl 1991 II 465).
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Eingefügt durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+
+172.021
+
+Bundesgesetz
+
 2 Absatz 1 ist nicht anwendbar auf Fristen, die in Patentsachen gegen-
 
 über dem Eidgenössischen Institut für geistiges Eigentum zu wahren
-sind.30
+sind.50
 Art. 25
 F. Feststellungsverfahren
 
@@ -620,11 +761,35 @@ wenn der Gesuchsteller ein schutzwürdiges Interesse nachweist.
 3 Keiner Partei dürfen daraus Nachteile erwachsen, dass sie im berech-
 
 tigten Vertrauen auf eine Feststellungsverfügung gehandelt hat.
+Art. 25a51
+Fbis. Verfügung
+über Realakte
+
+1 Wer ein schutzwürdiges Interesse hat, kann von der Behörde, die für
+
+Handlungen zuständig ist, welche sich auf öffentliches Recht des
+Bundes stützen und Rechte oder Pflichten berühren, verlangen, dass
+sie:
+a.
+
+widerrechtliche Handlungen unterlässt, einstellt oder widerruft;
+
+b.
+
+die Folgen widerrechtlicher Handlungen beseitigt;
+
+c.
+
+die Widerrechtlichkeit von Handlungen feststellt.
+
+2 Die Behörde entscheidet durch Verfügung.
+
 Art. 26
 G. Akteneinsicht
 I. Grundsatz
 
-30
+50
+51
 
 1 Die Partei oder ihr Vertreter hat Anspruch darauf, in ihrer Sache fol-
 
@@ -644,13 +809,18 @@ Niederschriften eröffneter Verfügungen.
 
 Eingefügt durch Ziff. II des BG vom 17. Dez. 1976 über die Änderung des BG betreffend
 die Erfindungspatente, in Kraft seit 1. Jan. 1978 (AS 1977 1997 2026; BBl 1976 II 1).
+Eingefügt durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 
-9
+11
 
 172.021
 
 Verwaltungsverfahren
 
+1bis Die Behörde kann die Aktenstücke auf elektronischem Weg zur
+Einsichtnahme zustellen, wenn die Partei oder ihr Vertreter damit
+einverstanden ist.52
 2 Die verfügende Behörde kann eine Gebühr für die Einsichtnahme in
 
 die Akten einer erledigten Sache beziehen; der Bundesrat regelt die
@@ -697,20 +867,26 @@ H. Rechtliches
 Gehör
 I. Grundsatz
 
+52
+
+12
+
 Die Parteien haben Anspruch auf rechtliches Gehör.
 
-II. Vorgängige
-Anhörung
-1. Im allgemeinen31
+Eingefügt durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 
-1 Die Behörde hört die Parteien an, bevor sie verfügt.
+172.021
+
+Bundesgesetz
 
 Art. 30
+II. Vorgängige
+Anhörung
+1. Im
+Allgemeinen53
 
-31
-
-10
-
+1 Die Behörde hört die Parteien an, bevor sie verfügt.
 2 Sie braucht die Parteien nicht anzuhören vor:
 
 a.
@@ -721,13 +897,6 @@ anfechtbar sind;
 b.
 
 Verfügungen, die durch Einsprache anfechtbar sind;
-
-Fassung gemäss Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
-(AS 1992 288; SR 173.110.0 Art. 2 Abs. 1 Bst. b; BBl 1991 II 465).
-
-172.021
-
-Bundesgesetz
 
 c.
 
@@ -744,7 +913,7 @@ anderen Verfügungen in einem erstinstanzlichen Verfahren,
 wenn Gefahr im Verzuge ist, den Parteien die Beschwerde
 gegen die Verfügung zusteht und ihnen keine andere Bestimmung des Bundesrechts einen Anspruch auf vorgängige Anhörung gewährleistet.
 
-Art. 30a32
+Art. 30a54
 2. Besondere
 Einwendungsverfahren
 
@@ -766,15 +935,31 @@ Art. 31
 III. Anhören der
 Gegenpartei
 
-In einer Sache mit widerstreitenden Interessen mehrerer Parteien hört
-die Behörde jede Partei zu Vorbringen einer Gegenpartei an, die erheblich erscheinen und nicht ausschliesslich zugunsten der anderen lauten.
+53
+54
 
+In einer Sache mit widerstreitenden Interessen mehrerer Parteien hört
+die Behörde jede Partei zu Vorbringen einer Gegenpartei an, die
+erheblich erscheinen und nicht ausschliesslich zugunsten der anderen
+lauten.
+
+Fassung gemäss Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
+(AS 1992 288 337 Art. 2 Abs. 1 Bst. b; BBl 1991 II 465).
+Eingefügt durch Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
+(AS 1992 288 337 Art. 2 Abs. 1 Bst. b; BBl 1991 II 465).
+
+13
+
+172.021
+
+Verwaltungsverfahren
+
+Art. 32
 IV. Prüfung der
 Parteivorbringen
 
 1 Die Behörde würdigt, bevor sie verfügt, alle erheblichen und recht-
 
-Art. 32
 zeitigen Vorbringen der Parteien.
 2 Verspätete Parteivorbringen, die ausschlaggebend erscheinen, kann
 
@@ -787,38 +972,94 @@ V. Beweisanerbieten
 Abklärung des Sachverhaltes tauglich erscheinen.
 2 Ist ihre Abnahme mit verhältnismässig hohen Kosten verbunden, und
 
-ist die Partei für den Fall einer ihr ungünstigen Verfügung kosten32
+ist die Partei für den Fall einer ihr ungünstigen Verfügung kostenpflichtig, so kann die Behörde die Abnahme der Beweise davon
+abhängig machen, dass die Partei innert Frist die ihr zumutbaren Kosten vorschiesst; eine bedürftige Partei ist von der Vorschusspflicht
+befreit.
+Art. 33a55
+Hbis. Verfahrens- 1 Das Verfahren wird in einer der vier Amtssprachen geführt, in der
+sprache
 
-Eingefügt durch Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
-(AS 1992 288; SR 173.110.0 Art. 2 Abs. 1 Bst. b; BBl 1991 II 465).
+Regel in der Sprache, in der die Parteien ihre Begehren gestellt haben
+oder stellen würden.
 
-11
+2 Im
+
+Beschwerdeverfahren ist die Sprache des angefochtenen Entscheids massgebend. Verwenden die Parteien eine andere Amtssprache, so kann das Verfahren in dieser Sprache geführt werden.
+
+3 Reicht
+
+eine Partei Urkunden ein, die nicht in einer Amtssprache
+verfasst sind, so kann die Behörde mit dem Einverständnis der anderen
+Parteien darauf verzichten, eine Übersetzung zu verlangen.
+
+4 Im Übrigen ordnet die Behörde eine Übersetzung an, wo dies nötig
+
+ist.
+Art. 33b56
+Hter. Gütliche
+Einigung und
+Mediation
+
+1 Die Behörde kann das Verfahren im Einverständnis mit den Parteien
+
+sistieren, damit sich diese über den Inhalt der Verfügung einigen
+können. Die Einigung soll einschliessen, dass die Parteien auf
+Rechtsmittel verzichten und wie sie die Kosten verteilen.
+2 Zur Förderung der Einigung kann die Behörde eine neutrale und
+
+fachkundige natürliche Person als Mediator einsetzen.
+
+55
+56
+
+14
+
+Eingefügt durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Eingefügt durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 172.021
 
-Verwaltungsverfahren
+Bundesgesetz
 
-pflichtig, so kann die Behörde die Abnahme der Beweise davon
-abhängig machen, dass die Partei innert Frist die ihr zumutbaren Kosten vorschiesst; eine bedürftige Partei ist von der Vorschusspflicht
-befreit.
+3 Der Mediator ist nur an das Gesetz und den Auftrag der Behörde
+
+gebunden. Er kann Beweise abnehmen; für Augenscheine, Gutachten
+von Sachverständigen und Zeugeneinvernahmen braucht er eine vorgängige Ermächtigung der Behörde.
+4 Die Behörde macht die Einigung zum Inhalt ihrer Verfügung, es sei
+
+denn, die Einigung leide an einem Mangel im Sinne von Artikel 49.
+5 Soweit
+
+die Einigung zustande kommt, erhebt die Behörde keine
+Verfahrenskosten. Misslingt die Einigung, so kann die Behörde davon
+absehen, die Auslagen für die Mediation den Parteien aufzuerlegen,
+sofern die Interessenlage dies rechtfertigt.
+
+6 Eine Partei kann jederzeit verlangen, dass die Sistierung des Verfah-
+
+rens aufgehoben wird.
 Art. 34
 J. Eröffnung
 I. Schriftlichkeit
 1. Grundsatz
 
 1 Die Behörde eröffnet Verfügungen den Parteien schriftlich.
+1bis Mit dem Einverständnis der Partei kann die Eröffnung auf dem
+elektronischen Weg erfolgen. Die Verfügungen sind mit einer anerkannten elektronischen Signatur zu versehen. Der Bundesrat regelt die
+Anforderungen an die elektronische Eröffnung.57
+2 Zwischenverfügungen kann die Behörde anwesenden Parteien münd-
 
+lich eröffnen, muss sie aber schriftlich bestätigen, wenn eine Partei
+dies auf der Stelle verlangt; eine Rechtsmittelfrist beginnt in diesem
+Fall erst von der schriftlichen Bestätigung an zu laufen.58
+Art. 35
 2. Begründung
 und Rechtsmittelbelehrung
 
 1 Schriftliche Verfügungen sind, auch wenn die Behörde sie in Brief-
 
-2 Zwischenverfügungen kann sie anwesenden Parteien mündlich eröff-
-
-nen, muss sie aber schriftlich bestätigen, wenn eine Partei dies auf der
-Stelle verlangt; eine Rechtsmittelfrist beginnt in diesem Falle erst von
-der schriftlichen Bestätigung an zu laufen.
-Art. 35
 form eröffnet, als solche zu bezeichnen, zu begründen und mit einer
 Rechtsmittelbelehrung zu versehen.
 2 Die Rechtsmittelbelehrung muss das zulässige ordentliche Rechts-
@@ -828,48 +1069,40 @@ mittel, die Rechtsmittelinstanz und die Rechtsmittelfrist nennen.
 
 zichten, wenn sie den Begehren der Parteien voll entspricht und keine
 Partei eine Begründung verlangt.
+
+57
+58
+
+Eingefügt durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+
+15
+
+172.021
+
+Verwaltungsverfahren
+
 Art. 36
 II. Amtliche
 Publikation
 
 Die Behörde kann ihre Verfügungen durch Veröffentlichung in einem
-amtlichen Blatt eröffnen:33
+amtlichen Blatt eröffnen:59
 a.
 
 gegenüber einer Partei, die unbekannten Aufenthaltes ist und
 keinen erreichbaren Vertreter hat;
 
-b.
+b.60 gegenüber einer Partei, die sich im Ausland aufhält und keinen
+erreichbaren Vertreter hat, wenn die Zustellung an ihren Aufenthaltsort unmöglich ist oder wenn die Partei entgegen Artikel 11b Absatz 1 kein Zustellungsdomizil in der Schweiz
+bezeichnet hat;
+c.61 in einer Sache mit zahlreichen Parteien;
+d.62 in einer Sache, in der sich die Parteien ohne unverhältnismässigen Aufwand nicht vollzählig bestimmen lassen.
+III. ...
 
-gegenüber einer Partei, die sich im Ausland aufhält und keinen
-erreichbaren Vertreter hat, wenn die Zustellung an ihren Aufenthaltsort unmöglich ist;
-
-c.34 in einer Sache mit zahlreichen Parteien;
-d.35 in einer Sache, in der sich die Parteien ohne unverhältnismässigen Aufwand nicht vollzählig bestimmen lassen.
-
-33
-34
-35
-
-12
-
-Fassung gemäss Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
-(AS 1992 288; SR 173.110.0 Art. 2 Abs. 1 Bst. b; BBl 1991 II 465).
-Fassung gemäss Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
-(AS 1992 288; SR 173.110.0 Art. 2 Abs. 1 Bst. b; BBl 1991 II 465).
-Eingefügt durch Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
-(AS 1992 288; SR 173.110.0 Art. 2 Abs. 1 Bst. b; BBl 1991 II 465).
-
-172.021
-
-Bundesgesetz
-
-Art. 37
-III. Sprache
-
-Bundesbehörden eröffnen Verfügungen in der Amtssprache, in der die
-Parteien ihre Begehren gestellt haben oder stellen würden, letzte kantonale Instanzen in der nach kantonalem Recht vorgeschriebenen
-Amtssprache.
+Art. 3763
 Art. 38
 
 IV. Mangelhafte
@@ -880,6 +1113,14 @@ Art. 39
 
 K. Vollstreckung
 I. Voraussetzungen
+
+59
+60
+61
+62
+63
+
+16
 
 Die Behörde kann ihre Verfügungen vollstrecken, wenn:
 a.
@@ -896,23 +1137,34 @@ c.
 die einem Rechtsmittel zukommende aufschiebende Wirkung
 entzogen wird.
 
-Art. 4036
+Fassung gemäss Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
+(AS 1992 288 337 Art. 2 Abs. 1 Bst. b; BBl 1991 II 465).
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
+(AS 1992 288 337 Art. 2 Abs. 1 Bst. b; BBl 1991 II 465).
+Eingefügt durch Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
+(AS 1992 288 337 Art. 2 Abs. 1 Bst. b; BBl 1991 II 465).
+Aufgehoben durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+
+172.021
+
+Bundesgesetz
+
+Art. 4064
 II. Zwangsmittel
 1. Schuldbetreibung
 
 Verfügungen auf Geldzahlung oder Sicherheitsleistung sind auf dem
-Wege der Schuldbetreibung nach dem Bundesgesetz über Schuldbetreibung- und Konkurs37 zu vollstrecken.
+Wege der Schuldbetreibung nach dem Bundesgesetz vom 11. April
+188965 über Schuldbetreibung- und Konkurs zu vollstrecken.
+Art. 41
 
 2. Andere
 Zwangsmittel
 
 1 Um andere Verfügungen zu vollstrecken, ergreift die Behörde fol-
-
-Art. 41
-
-36
-37
-38
 
 gende Massnahmen:
 a.
@@ -933,19 +1185,8 @@ vorsieht;
 d.
 
 Strafverfolgung wegen Ungehorsams nach Artikel 292 des
-Strafgesetzbuches38, soweit keine andere Strafbestimmung
+Strafgesetzbuches66, soweit keine andere Strafbestimmung
 zutrifft.
-
-Fassung gemäss Anhang Ziff. 1 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-SR 281.1
-SR 311.0
-
-13
-
-172.021
-
-Verwaltungsverfahren
 
 2 Bevor die Behörde zu einem Zwangsmittel greift, droht sie es dem
 
@@ -964,98 +1205,89 @@ Art. 43
 
 III. Rechtshilfe
 
+64
+65
+66
+
 Die Kantone leisten den Bundesbehörden in der Vollstreckung Rechtshilfe.
 
+Fassung gemäss Anhang Ziff. 1 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+SR 281.1
+SR 311.0
+
+17
+
+172.021
+
+Verwaltungsverfahren
+
 Dritter Abschnitt:
-Das Beschwerdeverfahren im allgemeinen
+Das Beschwerdeverfahren im Allgemeinen
 Art. 44
-A. Zulässigkeit
-der Beschwerde
-I. Grundsatz
+A. Grundsatz67
 
 Die Verfügung unterliegt der Beschwerde.
-Art. 45
+Art. 4568
 
-1 Verfahrensleitende und andere Zwischenverfügungen in einem der
-II. Beschwerde
-gegen ZwischenEndverfügung vorangehenden Verfahren, die einen nicht wieder gutverfügungen
+1 Gegen selbständig eröffnete Zwischenverfügungen über die ZuständigB. Beschwerde
+gegen Zwischenkeit und über Ausstandsbegehren ist die Beschwerde zulässig.
+verfügungen
+I. Zwischenver2 Diese Verfügungen können später nicht mehr angefochten werden.
+fügungen über
+die Zuständigkeit
+und den Ausstand
 
-zumachenden Nachteil bewirken können, sind selbständig durch
-Beschwerde anfechtbar.
+Art. 4669
+II. Andere
+Zwischenverfügungen
 
-2 Als selbständig anfechtbare Zwischenverfügungen gelten insbeson-
+1 Gegen
 
-dere Verfügungen über:
-
-14
-
+andere selbständig eröffnete Zwischenverfügungen ist die
+Beschwerde zulässig:
 a.
 
-die Zuständigkeit (Art. 9);
+wenn sie einen nicht wieder gutzumachenden Nachteil
+bewirken können; oder
 
 b.
 
-den Ausstand (Art. 10);
+wenn die Gutheissung der Beschwerde sofort einen Endentscheid herbeiführen und damit einen bedeutenden Aufwand an
+Zeit oder Kosten für ein weitläufiges Beweisverfahren
+ersparen würde.
 
-c.
+2 Ist die Beschwerde nach Absatz 1 nicht zulässig oder wurde von ihr
 
-die Sistierung des Verfahrens;
+kein Gebrauch gemacht, so sind die betreffenden Zwischenverfügungen durch Beschwerde gegen die Endverfügung anfechtbar, soweit sie
+sich auf den Inhalt der Endverfügung auswirken.
+Art. 46a70
+Bbis. Rechtsverweigerung
+und Rechtsverzögerung
 
-d.
+67
+68
+69
+70
 
-die Auskunfts-, Zeugnis- oder Editionspflicht und den Ausschluss einer Partei von der Zeugeneinvernahme (Art. 13–18);
+18
 
-e.
+Gegen das unrechtmässige Verweigern oder Verzögern einer
+anfechtbaren Verfügung kann Beschwerde geführt werden.
 
-die Verweigerung der Akteneinsicht (Art. 27);
-
-f.
-
-die Ablehnung von Beweisanerbieten (Art. 33);
-
-g.
-
-vorsorgliche Massnahmen (Art. 55 und 56);
-
-h.
-
-die Verweigerung der unentgeltlichen Rechtspflege (Art. 65).
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Eingefügt durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 172.021
 
 Bundesgesetz
 
-3 Im übrigen sind Zwischenverfügungen nur durch Beschwerde gegen
-
-die Endverfügung anfechtbar.
-Art. 46
-B. Unzulässigkeit der
-Beschwerde
-
-Die Beschwerde ist unzulässig gegen:
-a.
-
-Verfügungen, die durch Verwaltungsgerichtsbeschwerde an
-das Bundesgericht oder das Eidgenössische Versicherungsgericht anfechtbar sind;
-
-b.
-
-Verfügungen, die durch Einsprache anfechtbar sind;
-
-c.39 Verfügungen der militärischen Schatzungsorgane über die Einschatzung gemieteter oder requirierter Objekte;
-d.
-
-Verfügungen, die nach anderen Bundesgesetzen endgültig
-sind;
-
-e.
-
-Zwischenverfügungen, wenn die Endverfügungen nicht mit
-Beschwerde anfechtbar sind;
-
-f.40 Zwischenverfügungen über die Ansetzung einer Frist zur
-Bestellung einer Vertretung und über die Bezeichnung einer
-Vertretung.
 Art. 47
 C. Beschwerdeinstanz
 
@@ -1065,89 +1297,80 @@ a.
 
 der Bundesrat nach den Artikeln 72 ff.;
 
-b.
-
-andere Instanzen, die das Bundesrecht als Beschwerdeinstanzen bezeichnet;
-
-c.
-
-die Aufsichtsbehörde, wenn das Bundesrecht keine Beschwerdeinstanz bezeichnet.
-
+b.71 das Bundesverwaltungsgericht nach den Artikeln 31–34 des
+Verwaltungsgerichtsgesetzes vom 17. Juni 200572;
+c.73 andere Instanzen, die ein Bundesgesetz als Beschwerdeinstanzen bezeichnet;
+d.74 die Aufsichtsbehörde, wenn die Beschwerde an das Bundesverwaltungsgericht unzulässig ist und das Bundesrecht keine
+andere Beschwerdeinstanz bezeichnet.
 2 Hat eine nicht endgültig entscheidende Beschwerdeinstanz im Ein-
 
 zelfalle eine Weisung erteilt, dass oder wie eine Vorinstanz verfügen
-soll, so ist die Verfügung unmittelbar an die nächsthöhere Beschwerdeinstanz weiterzuziehen; in der Rechtsmittelbelehrung ist darauf aufmerksam zu machen.41
-3 Als nächsthöhere Beschwerdeinstanzen im Sinne von Absatz 2 gelten
+soll, so ist die Verfügung unmittelbar an die nächsthöhere Beschwerdeinstanz weiterzuziehen; in der Rechtsmittelbelehrung ist darauf aufmerksam zu machen.75
+3 ...76
+4 Weisungen,
 
-auch das Bundesgericht und das Eidgenössische Versicherungsgericht;
-sie überprüfen die Rüge der Unangemessenheit, wenn die übersprungene Vorinstanz sie hätte überprüfen können.
-39
-40
-41
+die eine Beschwerdeinstanz erteilt, wenn sie in der
+Sache entscheidet und diese an die Vorinstanz zurückweist, gelten
+nicht als Weisungen im Sinne von Absatz 2.
+Art. 47a77
 
-Fassung gemäss Anhang Ziff. 1 des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
-(AS 2003 3957 3969; BBl 2002 858).
-Eingefügt durch Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
-(AS 1992 288; SR 173.110.0 Art. 2 Abs. 1 Bst. b; BBl 1991 II 465).
-Fassung gemäss Art. 67 des Verwaltungsorganisationsgesetzes, in Kraft seit 1. Juni 1979
-[AS 1979 114].
+Art. 4878
+D. Beschwerdelegitimation
 
-15
+71
+72
+73
+74
+75
+76
+77
+
+78
+
+1 Zur Beschwerde ist berechtigt, wer:
+
+a.
+
+vor der Vorinstanz am Verfahren teilgenommen hat oder keine
+Möglichkeit zur Teilnahme erhalten hat;
+
+b.
+
+durch die angefochtene Verfügung besonders berührt ist; und
+
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+SR 173.32
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Eingefügt durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Art. 67 des Verwaltungsorganisationsgesetzes vom 19. Sept. 1978, in
+Kraft seit 1. Juni 1979 [AS 1979 114].
+Aufgehoben durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+Eingefügt durch Anhang Ziff. 1 des Regierungs- und Verwaltungsorganisationsgesetzes
+(SR 172.010). Aufgehoben durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom
+17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+
+19
 
 172.021
 
 Verwaltungsverfahren
 
-4 Weisungen, die eine Beschwerdeinstanz erteilt, wenn sie in der Sache
-
-entscheidet und diese an die Vorinstanz zurückweist, gelten nicht als
-Weisungen im Sinne von Absatz 2.
-Art. 47a42
-Cbis. Beschwerden gegen Verfügungen von
-Bundesämtern
-
-Erste Instanz für Beschwerden gegen Verfügungen der Bundesämter
-ist das Departement. Ausgenommen sind die Fälle:
-a.
-
-der direkten Verwaltungsgerichtsbeschwerde an das Bundesgericht (Art. 98 Bst. c am Ende des Bundesrechtspflegegesetzes vom 16. Dez. 1943, OG43);
-
-b.
-
-der Beschwerde an eine besondere Instanz (Art. 47 Abs. 1
-Bst. b);
-
 c.
 
-der Beschwerde unter Überspringung des Departements
-(Art. 47 Abs. 2–4);
+ein schutzwürdiges Interesse an deren Aufhebung oder
+Änderung hat.
 
-d.
+2 Zur Beschwerde berechtigt sind ferner Personen, Organisationen und
 
-der endgültigen Verfügung (Art. 46 Bst. c und d sowie Art. 74
-Bst. d und e).
-
-Art. 48
-D. Beschwerdelegitimation
-
-Zur Beschwerde ist berechtigt:
-a.
-
-wer durch die angefochtene Verfügung berührt ist und ein
-schutzwürdiges Interesse an deren Aufhebung oder Änderung
-hat;
-
-b.
-
-jede andere Person, Organisation oder Behörde, die das Bundesrecht zur Beschwerde ermächtigt.
-
+Behörden, denen ein anderes Bundesgesetz dieses Recht einräumt.
 Art. 49
 E. Beschwerdegründe
-
-42
-43
-
-16
 
 Der Beschwerdeführer kann mit der Beschwerde rügen:
 a.
@@ -1164,37 +1387,23 @@ c.
 Unangemessenheit; die Rüge der Unangemessenheit ist unzulässig, wenn eine kantonale Behörde als Beschwerdeinstanz
 verfügt hat.
 
-Eingefügt durch Anhang Ziff. 1 des Regierungs- und Verwaltungsorganisationsgesetzes,
-in Kraft seit 1. Okt. 1997 (SR 172.010).
-SR 173.110
-
-172.021
-
-Bundesgesetz
-
-Art. 5044
+Art. 5079
 F. Beschwerdefrist
 
-Die Beschwerde ist innerhalb von 30 Tagen, gegen eine Zwischenverfügung innerhalb von 10 Tagen seit Eröffnung der Verfügung einzureichen; vorbehalten bleibt die Beschwerdefrist von 60 Tagen nach
-Artikel 109 Absatz 2 des Zollgesetzes45 für die erste Beschwerde
-gegen die Zollabfertigung.
-Art. 51
+1 Die
 
+Beschwerde ist innerhalb von 30 Tagen nach Eröffnung der
+Verfügung einzureichen.
+
+2 Gegen das unrechtmässige Verweigern oder Verzögern einer Verfü-
+
+gung kann jederzeit Beschwerde geführt werden.
 G. Beschwerdeschrift
-I. Einreichung
+I. ...
 
-1 Die Beschwerdeschrift ist der Beschwerdeinstanz im Doppel einzu-
-
-reichen.
-2 Fehlt die zweite Ausfertigung oder benötigt die Beschwerdeinstanz
-
-nach Artikel 57 Absatz 1 mehr als zwei Ausfertigungen, so kann sie
-den Beschwerdeführer auffordern, ihr diese Ausfertigungen sofort
-nachzuliefern.
-3 Sie verbindet diese Aufforderung mit der Androhung, sonst auf Kos-
-
-ten des Beschwerdeführers Abschriften anfertigen zu lassen.
+Art. 5180
 Art. 52
+
 II. Inhalt
 und Form
 
@@ -1210,6 +1419,21 @@ beizulegen, soweit der Beschwerdeführer sie in Händen hat.
 Begehren des Beschwerdeführers oder deren Begründung die nötige
 Klarheit vermissen und stellt sich die Beschwerde nicht als offensichtlich unzulässig heraus, so räumt die Beschwerdeinstanz dem
 Beschwerdeführer eine kurze Nachfrist zur Verbesserung ein.
+
+79
+80
+
+20
+
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Aufgehoben durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+
+172.021
+
+Bundesgesetz
+
 3 Sie verbindet diese Nachfrist mit der Androhung, nach unbenutztem
 
 Fristablauf auf Grund der Akten zu entscheiden oder, wenn Begehren,
@@ -1218,84 +1442,78 @@ Art. 53
 III. Ergänzende
 Beschwerdeschrift
 
-44
-45
-
 Erfordert es der aussergewöhnliche Umfang oder die besondere
 Schwierigkeit einer Beschwerdesache, so gestattet die Beschwerdeinstanz dem Beschwerdeführer, der darum in seiner sonst ordnungsgemäss eingereichten Beschwerde nachsucht, deren Begründung innert
-
-Fassung gemäss Ziff. II 1 des BG vom 6. Okt. 1972 über die Änderung des Zollgesetzes,
-in Kraft seit 1. Juni 1973 (AS 1973 664 650; BBl 1972 II 228).
-SR 631.0
-
-17
-
-172.021
-
-Verwaltungsverfahren
-
 einer angemessenen Nachfrist zu ergänzen; in diesem Falle findet
 Artikel 32 Absatz 2 keine Anwendung.
 Art. 54
+
 H. Übriges Verfahren bis zum
 Beschwerdeentscheid
 I. Grundsatz
 
 Die Behandlung der Sache, die Gegenstand der mit Beschwerde angefochtenen Verfügung bildet, geht mit Einreichung der Beschwerde auf
 die Beschwerdeinstanz über.
-Art. 55
 
 II. Vorsorgliche
 Massnahmen
-1. Aufschiebende Wirkung
+1. Aufschiebende
+Wirkung
 
 1 Die Beschwerde hat aufschiebende Wirkung.
+
+Art. 55
 2 Hat die Verfügung nicht eine Geldleistung zum Gegenstand, so kann
 
 die Vorinstanz darin einer allfälligen Beschwerde die aufschiebende
-Wirkung entziehen; dieselbe Befugnis steht der Beschwerdeinstanz
-oder, wenn es sich um eine Kollegialbehörde handelt, ihrem Vorsitzenden nach Einreichung der Beschwerde zu.
-3 Die Beschwerdeinstanz oder ihr Vorsitzender kann die von der Vor-
+Wirkung entziehen; dieselbe Befugnis steht der Beschwerdeinstanz,
+ihrem Vorsitzenden oder dem Instruktionsrichter nach Einreichung der
+Beschwerde zu.81
+3 Die Beschwerdeinstanz, ihr Vorsitzender oder der Instruktionsrichter
 
-instanz entzogene aufschiebende Wirkung wiederherstellen; über ein
-Begehren um Wiederherstellung der aufschiebenden Wirkung ist ohne
-Verzug zu entscheiden.
+kann die von der Vorinstanz entzogene aufschiebende Wirkung wiederherstellen; über ein Begehren um Wiederherstellung der aufschiebenden Wirkung ist ohne Verzug zu entscheiden.82
 4 Wird die aufschiebende Wirkung willkürlich entzogen oder einem
 
 Begehren um Wiederherstellung der aufschiebenden Wirkung willkürlich nicht oder verspätet entsprochen, so haftet für den daraus erwachsenden Schaden die Körperschaft oder autonome Anstalt, in deren
 Namen die Behörde verfügt hat.
 5 Vorbehalten bleiben die Bestimmungen anderer Bundesgesetze, nach
 
-denen eine Beschwerde keine aufschiebende Wirkung hat.46
-Art. 56
+denen eine Beschwerde keine aufschiebende Wirkung hat.83
+
+81
+82
+83
+
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Eingefügt durch Ziff. 5 des Anhangs zum Versicherungsaufsichtsgesetz vom
+23. Juni 1978, in Kraft seit 1. Jan. 1979 [AS 1978 1836].
+
+21
+
+172.021
+
+Verwaltungsverfahren
+
+Art. 5684
 2. Andere
 Massnahmen
 
-Nach Einreichung der Beschwerde kann die Beschwerdeinstanz von
-Amtes wegen oder auf Begehren einer Partei andere vorsorgliche
-Massnahmen ergreifen, um einen tatsächlichen oder rechtlichen
-Zustand einstweilen unverändert zu erhalten.
+Nach Einreichung der Beschwerde kann die Beschwerdeinstanz, ihr
+Vorsitzender oder der Instruktionsrichter von Amtes wegen oder auf
+Begehren einer Partei andere vorsorgliche Massnahmen treffen, um
+den bestehenden Zustand zu erhalten oder bedrohte Interessen einstweilen sicherzustellen.
 Art. 57
 
 III. Schriftenwechsel
 
-46
-
-18
-
 1 Die Beschwerdeinstanz bringt eine nicht zum vornherein unzulässige
 
-Beschwerde ohne Verzug der Vorinstanz und allfälligen Gegenparteien des Beschwerdeführers oder anderen Beteiligten zur Kenntnis,
-setzt ihnen Frist zur Vernehmlassung an und fordert gleichzeitig die
-Vorinstanz zur Vorlage ihrer Akten auf.
-
-Eingefügt durch Ziff. 5 des Anhangs zum Versicherungsaufsichtsgesetz vom
-23. Juni 1978, in Kraft seit 1. Jan. 1979 (SR 961.01).
-
-172.021
-
-Bundesgesetz
-
+oder unbegründete Beschwerde ohne Verzug der Vorinstanz und
+allfälligen Gegenparteien des Beschwerdeführers oder anderen Beteiligten zur Kenntnis, setzt ihnen Frist zur Vernehmlassung an und
+fordert gleichzeitig die Vorinstanz zur Vorlage ihrer Akten auf.85
 2 Sie kann die Parteien auf jeder Stufe des Verfahrens zu einem weite-
 
 ren Schriftenwechsel einladen oder eine mündliche Verhandlung mit
@@ -1318,32 +1536,54 @@ eine erheblich veränderte Rechtslage schafft.
 Art. 59
 V. Ausstand
 
+84
+85
+
+22
+
 Die Beschwerdeinstanz darf mit der Behandlung der Beschwerdesache
 weder Personen im Dienste der Vorinstanz noch andere Personen
 betrauen, die sich an der Vorbereitung der angefochtenen Verfügung
 beteiligt haben; beruht die angefochtene Verfügung auf einer Weisung
 der Beschwerdeinstanz, so findet ausserdem Artikel 47 Absätze 2–4
 Anwendung.
-Art. 60
 
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+
+172.021
+
+Bundesgesetz
+
+Art. 6086
 VI. Verfahrensdisziplin
 
-Die Beschwerdeinstanz kann Parteien oder deren Vertreter, die den
+1 Die Beschwerdeinstanz kann Parteien oder deren Vertreter, die den
+
 Anstand verletzen oder den Geschäftsgang stören, mit Verweis oder
 mit Ordnungsbusse bis zu 500 Franken bestrafen.
+2 Im Falle böswilliger oder mutwilliger Prozessführung können die
 
+Partei und ihr Vertreter mit einer Ordnungsbusse bis zu 1000 Franken
+und bei Rückfall bis zu 3000 Franken bestraft werden.
+3 Der Vorsitzende einer Verhandlung kann Personen, die sich seinen
+
+Anweisungen nicht unterziehen, aus dem Sitzungssaal wegweisen und
+mit einer Ordnungsbusse bis zu 500 Franken bestrafen.
+Art. 61
 J. Beschwerdeentscheid
 I. Inhalt
 und Form
 
 1 Die Beschwerdeinstanz entscheidet in der Sache selbst oder weist
 
-Art. 61
 diese ausnahmsweise mit verbindlichen Weisungen an die Vorinstanz
 zurück.
-2 Der Beschwerdeentscheid enthält die Zusammenfassung des erhebli-
+2 Der Beschwerdeentscheid enthält die Zusammenfassung des erheb-
 
-chen Sachverhalts, die Begründung (Erwägungen) und die Entscheidungsformel (Dispositiv).
+lichen Sachverhalts, die Begründung (Erwägungen) und die Entscheidungsformel (Dispositiv).
 3 Er ist den Parteien und der Vorinstanz zu eröffnen.
 
 Art. 62
@@ -1354,13 +1594,6 @@ Verfügung
 1 Die Beschwerdeinstanz kann die angefochtene Verfügung zugunsten
 
 einer Partei ändern.
-
-19
-
-172.021
-
-Verwaltungsverfahren
-
 2 Zuungunsten
 
 einer Partei kann sie die angefochtene Verfügung
@@ -1382,13 +1615,24 @@ nem Falle.
 Art. 63
 III. Verfahrenskosten
 
+86
+
 1 Die
 
 Beschwerdeinstanz auferlegt in der Entscheidungsformel die
 Verfahrenskosten, bestehend aus Spruchgebühr, Schreibgebühren und
+
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+
+23
+
+172.021
+
+Verwaltungsverfahren
+
 Barauslagen, in der Regel der unterliegenden Partei. Unterliegt diese
 nur teilweise, so werden die Verfahrenskosten ermässigt. Ausnahmsweise können sie ihr erlassen werden.
-
 2 Keine Verfahrenskosten werden Vorinstanzen oder beschwerdefüh-
 
 renden und unterliegenden Bundesbehörden auferlegt; anderen als
@@ -1397,38 +1641,60 @@ Verfahrenskosten auferlegt, soweit sich der Streit um vermögensrechtliche Inter
 3 Einer obsiegenden Partei dürfen nur Verfahrenskosten auferlegt wer-
 
 den, die sie durch Verletzung von Verfahrenspflichten verursacht hat.
-4 Die Beschwerdeinstanz erhebt vom Beschwerdeführer einen Kosten-
+4 Die Beschwerdeinstanz, ihr Vorsitzender oder der Instruktionsrichter
 
-vorschuss in der Höhe der mutmasslichen Verfahrenskosten. Sie setzt
-zu dessen Leistung unter der Androhung des Nichteintretens eine
-angemessene Frist. Wenn besondere Gründe vorliegen, kann sie auf
-die Erhebung des Kostenvorschusses ganz oder teilweise verzichten.47
-5 Der Bundesrat regelt die Bemessung der Gebühren.
+erhebt vom Beschwerdeführer einen Kostenvorschuss in der Höhe der
+mutmasslichen Verfahrenskosten. Zu dessen Leistung ist dem
+Beschwerdeführer eine angemessene Frist anzusetzen unter Androhung des Nichteintretens. Wenn besondere Gründe vorliegen, kann auf
+die Erhebung des Kostenvorschusses ganz oder teilweise verzichtet
+werden.87
+4bis Die Spruchgebühr richtet sich nach Umfang und Schwierigkeit der
+Streitsache, Art der Prozessführung und finanzieller Lage der Parteien.
+Sie beträgt:
 
+a.
+
+in Streitigkeiten ohne Vermögensinteresse 100–5000 Franken;
+
+b.
+
+in den übrigen Streitigkeiten 100–50 000 Franken.88
+
+5 Der Bundesrat regelt die Bemessung der Gebühren im Einzelnen.
+
+Vorbehalten bleibt Artikel 16 Absatz 1 Buchstabe a des Verwaltungsgerichtsgesetzes vom 17. Juni 200589.90
 Art. 64
 IV. Parteientschädigung
-
-47
-
-20
 
 1 Die Beschwerdeinstanz kann der ganz oder teilweise obsiegenden
 
 Partei von Amtes wegen oder auf Begehren eine Entschädigung für ihr
 erwachsene notwendige und verhältnismässig hohe Kosten zusprechen.
-
-Fassung gemäss Ziff. I 8.2 des BG vom 18. März 1994 über die Sanierungsmassnahmen
-1993, in Kraft seit 1. Aug. 1994 (AS 1994 1634 1638; BBl 1993 IV 293).
-
-172.021
-
-Bundesgesetz
-
 2 Die Entschädigung wird in der Entscheidungsformel beziffert und
 
 der Körperschaft oder autonomen Anstalt auferlegt, in deren Namen
 die Vorinstanz verfügt hat, soweit sie nicht einer unterliegenden
 Gegenpartei auferlegt werden kann.
+
+87
+88
+89
+90
+
+24
+
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Eingefügt durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+SR 173.32
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+
+172.021
+
+Bundesgesetz
+
 3 Einer unterliegenden Gegenpartei kann sie je nach deren Leistungs-
 
 fähigkeit auferlegt werden, wenn sich die Partei mit selbständigen
@@ -1437,18 +1703,22 @@ Begehren am Verfahren beteiligt hat.
 
 instanz verfügt hat, haftet für die einer unterliegenden Gegenpartei
 auferlegte Entschädigung, soweit sich diese als uneinbringlich herausstellt.
-5 Der Bundesrat regelt die Bemessung der Entschädigung.
+5 Der Bundesrat regelt die Bemessung der Entschädigung. Vorbehalten
 
+bleibt Artikel 16 Absatz 1 Buchstabe a des Verwaltungsgerichtsgesetzes vom 17. Juni 200591.92
 Art. 65
-1 Die Beschwerdeinstanz oder, wenn als Beschwerdeinstanz eine KolV. Unentgeltliche Rechtspflege
+V. Unentgeltliche Rechtspflege
 
-legialbehörde entscheidet, ihr Vorsitzender kann nach Einreichung der
-Beschwerde eine bedürftige Partei, deren Begehren nicht zum vornherein aussichtslos erscheinen, auf Gesuch davon befreien, Verfahrenskosten zu bezahlen.
+1 Die Beschwerdeinstanz, ihr Vorsitzender oder der Instruktionsrichter
 
-2 Ist die bedürftige Partei nicht imstande, ihre Sache selbst zu vertre-
+befreit nach Einreichung der Beschwerde eine Partei, die nicht über die
+erforderlichen Mittel verfügt, auf Antrag von der Bezahlung der Verfahrenskosten, sofern ihr Begehren nicht aussichtslos erscheint.93
+2 Wenn
 
-ten, so kann die Beschwerdeinstanz ausserdem der Partei einen Anwalt
-beigeben.
+es zur Wahrung ihrer Rechte notwendig ist, bestellt die
+Beschwerdeinstanz, ihr Vorsitzender oder der Instruktionsrichter der
+Partei einen Anwalt.94
+
 3 Die Haftung für Kosten und Honorar des Anwalts bestimmt sich
 
 nach Artikel 64 Absätze 2–4.
@@ -1456,65 +1726,88 @@ nach Artikel 64 Absätze 2–4.
 
 sie verpflichtet, Honorar und Kosten des Anwalts an die Körperschaft
 oder autonome Anstalt zu vergüten, die sie bezahlt hat.
-5 Der Bundesrat regelt die Bemessung von Honorar und Kosten.
+5 Der Bundesrat regelt die Bemessung von Honorar und Kosten. Vor-
 
-Art. 66
+behalten bleibt Artikel 16 Absatz 1 Buchstabe a des Verwaltungsgerichtsgesetzes vom 17. Juni 200595.96
+Art. 6697
 K. Revision
 I. Gründe
 
-48
-49
+91
+92
+93
+94
+95
+96
+97
 
-1 Die Beschwerdeinstanz zieht ihren Beschwerdeentscheid von Amtes
+1 Die Beschwerdeinstanz zieht ihren Entscheid von Amtes wegen oder
 
-wegen oder auf Begehren einer Partei in Revision:
-a.
+auf Begehren einer Partei in Revision, wenn ihn ein Verbrechen oder
+Vergehen beeinflusst hat.
 
-wenn ihn ein Verbrechen oder ein Vergehen beeinflusst hat;
+SR 173.32
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+SR 173.32
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 
-b.
-
-wenn der Europäische Gerichtshof für Menschenrechte oder
-das Ministerkomitee des Europarates eine Individualbeschwerde wegen Verletzung der Konvention vom 4. November 195048 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK) und deren Protokolle gutheisst und eine
-Wiedergutmachung nur durch eine Revision möglich ist.49
-
-SR 0.101
-Fassung gemäss Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
-(AS 1992 288; SR 173.110.0 Art. 2 Abs. 1 Bst. b; BBl 1991 II 465).
-
-21
+25
 
 172.021
 
 Verwaltungsverfahren
 
-2 Ausserdem zieht sie ihn auf Begehren einer Partei in Revision, wenn
+2 Ausserdem zieht sie ihn auf Begehren einer Partei in Revision, wenn:
 
-die Partei:
 a.
 
-neue erhebliche Tatsachen oder Beweismittel vorbringt oder
+die Partei neue erhebliche Tatsachen oder Beweismittel vorbringt;
 
 b.
 
-nachweist, dass die Beschwerdeinstanz aktenkundige erhebliche Tatsachen oder bestimmte Begehren übersehen hat, oder
+die Partei nachweist, dass die Beschwerdeinstanz aktenkundige
+erhebliche Tatsachen oder bestimmte Begehren übersehen hat;
 
 c.
 
-nachweist, dass die Beschwerdeinstanz die Bestimmungen von
-Artikel 10, 59 oder 76 über den Ausstand, der Artikel 26–28
-über die Akteneinsicht oder der Artikel 29–33 über das rechtliche Gehör verletzt hat.
+die Partei nachweist, dass die Beschwerdeinstanz die
+Bestimmungen der Artikel 10, 59 oder 76 über den Ausstand,
+der Artikel 26–28 über die Akteneinsicht oder der Artikel 29–
+33 über das rechtliche Gehör verletzt hat; oder
 
-3 Gründe im Sinne von Absatz 2 gelten nicht als Revisionsgründe,
+d.
 
-wenn die Partei sie im Rahmen des Verfahrens, das dem Beschwerdeentscheid voranging, oder auf dem Wege einer Beschwerde, die ihr
-gegen den Beschwerdeentscheid zustand, geltend machen konnte.
+der Europäische Gerichtshof für Menschenrechte in einem
+endgültigen Urteil festgestellt hat, dass die Europäische Menschenrechtskonvention vom 4. November 195098 oder die Protokolle dazu99 verletzt worden sind, sofern eine Entschädigung
+nicht geeignet ist, die Folgen der Verletzung auszugleichen,
+und die Revision notwendig ist, um die Verletzung zu beseitigen.
+
+3 Gründe
+
+im Sinne von Absatz 2 Buchstaben a–c gelten nicht als
+Revisionsgründe, wenn die Partei sie im Rahmen des Verfahrens, das
+dem Beschwerdeentscheid voranging, oder auf dem Wege einer
+Beschwerde, die ihr gegen den Beschwerdeentscheid zustand, geltend
+machen konnte.
 Art. 67
+
 II. Begehren
 
 1 Das Revisionsbegehren ist der Beschwerdeinstanz innert 90 Tagen
 
-seit Entdeckung des Revisionsgrundes, spätestens aber innert 10 Jahren seit Eröffnung des Beschwerdeentscheides schriftlich einzureichen; Artikel 51 findet Anwendung.
+nach Entdeckung des Revisionsgrundes, spätestens aber innert
+10 Jahren nach Eröffnung des Beschwerdeentscheides schriftlich
+einzureichen.100
+1bis Im Fall von Artikel 66 Absatz 2 Buchstabe d ist das Revisionsbegehren innert 90 Tagen einzureichen, nachdem das Urteil des Europäischen Gerichtshofs für Menschenrechte nach Artikel 44 der Europäischen Menschenrechtskonvention vom 4. November 1950101
+endgültig geworden ist.102
 2 Nach Ablauf von 10 Jahren seit Eröffnung des Beschwerdeentschei-
 
 des ist ein Revisionsbegehren nur aus dem Grunde von Artikel 66
@@ -1522,6 +1815,24 @@ Absatz 1 zulässig.
 3 Auf Inhalt, Form, Verbesserung und Ergänzung des Revisionsbegeh-
 
 rens finden die Artikel 52 und 53 Anwendung; die Begründung hat
+98
+99
+100
+
+SR 0.101
+SR 0.101.06/.093
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+101 SR 0.101
+102 Eingefügt durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+
+26
+
+172.021
+
+Bundesgesetz
+
 insbesondere den Revisionsgrund und die Rechtzeitigkeit des Revisionsbegehrens darzutun. Dieses hat auch die Begehren für den Fall
 eines neuen Beschwerdeentscheides zu enthalten.
 Art. 68
@@ -1547,30 +1858,17 @@ seiner Entscheidungsformel oder zwischen dieser und der Begründung
 leidet.
 
 2 Eine Rechtsmittelfrist beginnt mit der Erläuterung neu zu laufen.
-
-22
-
-172.021
-
-Bundesgesetz
-
 3 Redaktions- oder Rechnungsfehler oder Kanzleiversehen, die keinen
 
 Einfluss auf die Entscheidungsformel oder auf den erheblichen Inhalt
 der Begründung ausüben, kann die Beschwerdeinstanz jederzeit
 berichtigen.
-Art. 70
-1 Eine Partei kann jederzeit gegen die Behörde, die eine Verfügung
 M. Besondere
 Beschwerdearten
-unrechtmässig verweigert oder verzögert, Beschwerde wegen RechtsI. Rechtsverweigerungs- und
-verweigerung oder Rechtsverzögerung an die Aufsichtsbehörde fühRechtsverzögerungsbeschwerde ren.
-2 Heisst diese die Beschwerde gut, so weist sie die Sache mit verbind-
+I. ...
 
-lichen Weisungen an die Vorinstanz zurück.
-3 Die Artikel 51, 57, 59, 60, 61 Absätze 2 und 3, und 63 finden auf
+Art. 70103
 
-dieses Beschwerdeverfahren sinngemäss Anwendung.
 Art. 71
 II. Aufsichtsbeschwerde
 
@@ -1580,273 +1878,100 @@ Einschreiten gegen eine Behörde von Amtes wegen erfordern, der
 Aufsichtsbehörde anzeigen.
 2 Der Anzeiger hat nicht die Rechte einer Partei.
 
-Vierter Abschnitt: Besondere Behörden50
-Art. 71a51 52
-1 Soweit andere Bundesgesetze es vorsehen, entscheiden SchiedskomA. Eidgenössische Rekurs- und
-Schiedskommis- missionen als erste Instanzen und eidgenössische Rekurskommissiosionen
-nen als Beschwerdeinstanzen.
-I. Zuständigkeit
-2 Das Verfahren der Kommissionen bestimmt sich nach diesem
-und Verfahren
+103
 
-Gesetz. Artikel 2 und 3 bleiben vorbehalten.
-3 Entscheiden die Kommissionen als Schiedskommissionen, so kann
+Aufgehoben durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
-der Bundesrat nötigenfalls abweichende Bestimmungen erlassen.
-
-50
-51
-52
-
-Fassung gemäss Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
-(AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
-Eingefügt durch Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
-(AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
-Inkrafttreten für die Eidgenössische Datenschutzkommission: 1. Juli 1993
-(siehe SR 173.110.01 Art. 2 Abs. 3)
-
-23
+27
 
 172.021
 
 Verwaltungsverfahren
 
-Art. 71b53
-1 Die Kommissionen bestehen aus sieben Richtern, wenn das BundesII. Organisation
-1. Zusammenset- recht nicht einen höheren Bestand vorsieht.54
-zung und Wahl
-2 Sie entscheiden in der Besetzung mit fünf Richtern über Rechtsfra-
+Vierter Abschnitt: Besondere Behörden104
+Art. 71a–71d 105
 
-gen von grundsätzlicher Bedeutung und im übrigen in der Besetzung
-mit drei Richtern; das Bundesrecht kann den Einzelrichter vorsehen,
-insbesondere für offensichtlich unzulässige, unbegründete oder
-begründete Beschwerden oder für Beschwerden gegen Verfügungen
-über vermögensrechtliche Ansprüche mit geringfügigem Streitwert.55
-3 Der Bundesrat wählt die Präsidenten, Vizepräsidenten und übrigen
+A. ...
 
-Richter der Kommissionen. Dabei achtet er darauf, dass die sprachlichen Minderheiten und die verschiedenen Regionen des Landes angemessen vertreten sind. Sind Kommissionen für einen bestimmten
-Fachbereich zuständig, so sorgt er für eine angemessene Vertretung.56
-4 Er kann für mehrere Kommissionen einen gemeinsamen Präsidenten
+Art. 72106
+B. Bundesrat
+I. Als
+Beschwerdeinstanz
+1. Zulässigkeit
+der Beschwerde
+a. Sachgebiete
 
-bezeichnen und, wenn es die Geschäftslast erfordert, vollamtliche
-Richter wählen.57
-5 Für jede Kommission oder gemeinsam für mehrere Kommissionen
-
-wird im Einvernehmen mit deren Präsidenten ein Sekretariat bestellt.58
-Art. 71c59 60
-2. Unabhängigkeit
-
-1 Die Richter sind in ihrer Tätigkeit unabhängig und nur dem Gesetz
-
-unterworfen.
-2 Die Richter dürfen nicht der Bundesverwaltung angehören.
-
-53
-54
-55
-56
-
-57
-
-58
-
-59
-60
-
-24
-
-Eingefügt durch Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
-(AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
-Inkrafttreten für die Eidgenössische Datenschutzkommission: 1. Juli 1993
-(siehe SR 173.110.01 Art. 2 Abs. 3)
-Inkrafttreten für die Eidgenössische Datenschutzkommission: 1. Juli 1993
-(siehe SR 173.110.01 Art. 2 Abs. 3)
-Eingefügt durch Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 1. März 1993
-(AS 1992 288; SR 173.110.01 Art. 2 Abs. 2; BBl 1991 II 465). Der BR und die
-Departemente vollziehen diese Bestimmungen mit Wirkung auf den 1. Jan. 1994, für die
-Eidgenössische Datenschutzkommission auf den 1. Juli 1993.
-Eingefügt durch Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 1. März 1993
-(AS 1992 288; SR 173.110.01 Art. 2 Abs. 2; BBl 1991 II 465). Der BR und die
-Departemente vollziehen diese Bestimmungen mit Wirkung auf den 1. Jan. 1994, für die
-Eidgenössische Datenschutzkommission auf den 1. Juli 1993.
-Eingefügt durch Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 1. März 1993
-(AS 1992 288; SR 173.110.01 Art. 2 Abs. 2; BBl 1991 II 465). Der BR und die
-Departemente vollziehen diese Bestimmungen mit Wirkung auf den 1. Jan. 1994, für die
-Eidgenössische Datenschutzkommission auf den 1. Juli 1993.
-Eingefügt durch Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
-(AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
-Inkrafttreten für die Eidgenössische Datenschutzkommission: 1. Juli 1993
-(siehe SR 173.110.01 Art. 2 Abs. 3).
-
-172.021
-
-Bundesgesetz
-
-3 Im
-
-übrigen bestimmt sich die Rechtsstellung der nebenamtlichen
-Richter nach dem Bundesrecht über die Mitglieder ausserparlamentarischer Kommissionen.
-
-4 Die
-
-Richter werden für eine Amtsdauer von jeweils vier Jahren
-gewählt. Der Bundesrat regelt die Rechtsstellung der vollamtlichen
-Richter im Rahmen des Bundespersonalgesetzes vom 24. März 2000;
-er schützt dabei insbesondere die richterliche Unabhängigkeit.61
-
-5 Das Personal der Kommissionssekretariate ist für diese Tätigkeit den
-
-Kommissionspräsidenten unterstellt.
-6 Der Bundesrat übt die administrative Aufsicht über die Geschäftsfüh-
-
-rung der Kommissionen aus; diese erstatten ihm über ihre Geschäftsführung alljährlich Bericht zuhanden der Bundesversammlung.
-Art. 71d62
-3. Ausnahmen
-
-Die Artikel 71b und 71c finden keine Anwendung auf folgende Kommissionen, deren Organisation sich ausschliesslich nach dem in der
-Sache anwendbaren Bundesrecht bestimmt:
+Die Beschwerde an den Bundesrat ist zulässig gegen:
 a.
 
-die Schiedskommission für die Verwertung von Urheberrechten;
+Verfügungen auf dem Gebiet der inneren und äusseren
+Sicherheit des Landes, der Neutralität, des diplomatischen
+Schutzes und der übrigen auswärtigen Angelegenheiten, soweit
+das Völkerrecht nicht einen Anspruch auf gerichtliche Beurteilung einräumt;
 
 b.
 
-die Rekurskommissionen im militärischen sanitarischen Untersuchungsverfahren und die Schatzungskommissionen der Militärverwaltung;
+erstinstanzliche Verfügungen über leistungsabhängige Lohnanteile des Bundespersonals.
 
-c.
-
-die Schätzungskommissionen für die Enteignung;
-
-d.
-
-die Schätzungskommission und die Rekurskommission für die
-Melioration der Linthebene;
-
-e.
-
-die unabhängige Beschwerdeinstanz für Radio und Fernsehen;
-
-f.
-
-das Schiedsgericht der AHV/IV-Kommission;
-
-g.
-
-die Beschwerdeinstanz für die Verwaltungskostenentschädigung in der Arbeitslosenversicherung;
-
-h.63 die regionalen Rekurskommissionen für die Milchkontingentierung;
-
-61
-
-62
-
-63
-
-Fassung gemäss Art. 40 Ziff. 1 des Bundespersonalgesetzes vom 24. März 2000, in Kraft
-seit 1. Jan. 2001 für die SBB und 1. Jan. 2002 für die Bundesverwaltung sowie die Post
-(SR 172.220.1).
-Eingefügt durch Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 1. März 1993
-(AS 1992 288; SR 173.110.01 Art. 2 Abs. 2; BBl 1991 II 465). Der BR und die
-Departemente vollziehen diese Bestimmungen mit Wirkung auf den 1. Jan. 1994, für die
-Eidgenössische Datenschutzkommission auf den 1. Juli 1993.
-Fassung gemäss Anhang Ziff. 1 des Landwirtschaftsgesetzes vom 29. April 1998, in Kraft
-seit 1. Jan. 1999 (SR 910.1).
-
-25
-
-172.021
-
-Verwaltungsverfahren
-
-i.64 die ETH-Beschwerdekommission (Art. 37a des ETH-Gesetzes
-vom 4. Oktober 199165).
-Art. 72
-B. Bundesrat
-I. Als Beschwerdeinstanz
-1. Zulässigkeit
-der Beschwerde
-a. Im allgemeinen66
+Art. 73107
+b. Vorinstanzen
 
 Die Beschwerde an den Bundesrat ist zulässig gegen Verfügungen:
 a.
 
-seiner Departemente und der Bundeskanzlei;
+der Departemente und der Bundeskanzlei;
 
 b.
 
-anderer Bundesbehörden, deren unmittelbare Aufsichtsbehörde
-der Bundesrat ist;
+letzter Instanzen autonomer Anstalten und Betriebe des Bundes;
 
 c.
 
-letzter Instanzen autonomer eidgenössischer Anstalten oder
-Betriebe, soweit das Bundesrecht die Beschwerde an den Bundesrat vorsieht;
+letzter kantonaler Instanzen.
 
-d.67 letzter kantonaler Instanzen.
-Art. 7368
-Art. 74
-2. Unzulässigkeit
-der Beschwerde69
+Art. 74108
+c. Subsidiarität
 
-64
+Die Beschwerde an den Bundesrat ist unzulässig gegen Verfügungen,
+die durch Beschwerde an eine andere Bundesbehörde oder durch
+Einsprache anfechtbar sind.
+Art. 75
 
-65
-66
-67
-68
-69
-70
+2. Instruktion der 1 Das
+Beschwerde109
 
-26
+Eidgenössische Justiz- und Polizeidepartement besorgt die
+Instruktion der Beschwerde.
 
-Die Beschwerde an den Bundesrat ist unzulässig gegen:
-a.
+104
+105
 
-Verfügungen, die durch Verwaltungsgerichtsbeschwerde an
-das Bundesgericht oder das Eidgenössische Versicherungsgericht anfechtbar sind;
+106
+107
 
-b.
+108
+109
 
-Verfügungen, die durch Beschwerde an eine andere Bundesbehörde oder durch Einsprache anfechtbar sind;
+28
 
-c.
-
-Verfügungen der eidgenössischen Rekurs- und Schiedskommissionen;
-
-d.
-
-...70
-
-e.
-
-Verfügungen, die nach anderen Bundesgesetzen endgültig
-sind.
-
-Eingefügt durch Art. 40 Abs. 2 Ziff. 3 des ETH-Gesetzes vom 4. Okt. 1991 (SR 414.110),
-in der Fassung des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-SR 414.110
 Fassung gemäss Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
-(AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
-Fassung gemäss Ziff. I 1 des BG vom 8. Okt. 1999 über prozessuale Anpassungen an die
-neue BV, in Kraft seit 1. März 2000 (AS 2000 416 418; BBl 1999 7922).
+(AS 1992 288, 1993 877 Art. 2 Abs. 1; BBl 1991 II 465).
+Eingefügt durch Anhang Ziff. 3 des BG vom 4. Okt. 1991 (AS 1992 288, 1993 877 Art. 2
+Abs. 1; BBl 1991 II 465). Aufgehoben durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 Aufgehoben durch Ziff. I 1 des BG vom 8. Okt. 1999 über prozessuale Anpassungen an
-die neue BV (AS 2000 416; BBl 1999 7922).
-Fassung gemäss Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
-(AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
-Aufgehoben durch Ziff. I des Anhangs zum BG vom 22. Juni 1990 (AS 1990 1882;
-BBl 1989 II 1194).
+die neue BV (AS 2000 416; BBl 1999 7922). Fassung gemäss Anhang Ziff. 10 des
+Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 172.021
 
 Bundesgesetz
-
-Art. 75
-3. Instruktion der 1 Das
-Beschwerde71
-
-Eidgenössische Justiz- und Polizeidepartement besorgt die
-Instruktion der Beschwerde.
 
 2 Der Bundesrat betraut mit der Instruktion von Beschwerden, die sich
 
@@ -1855,8 +1980,8 @@ anderes Departement.
 3 Das instruierende Departement stellt dem Bundesrat Antrag und übt
 
 bis zum Entscheid die dem Bundesrat als Beschwerdeinstanz zustehenden Befugnisse aus.
-Art. 7672
-4. Ausstand73
+Art. 76110
+3. Ausstand111
 
 1 Das Mitglied des Bundesrates, gegen dessen Departement sich die
 
@@ -1864,70 +1989,65 @@ Beschwerde richtet, tritt für den Entscheid des Bundesrates in den
 Ausstand.
 2 Sein Departement kann sich am Verfahren des Bundesrates wie ein
 
-Beschwerdeführer und ausserdem im Rahmen des Mitberichtsverfahrens nach Artikel 54 des Verwaltungsorganisationsgesetzes74 beteiligen.
+Beschwerdeführer und ausserdem im Rahmen des Mitberichtsverfahrens nach Artikel 54 des Verwaltungsorganisationsgesetzes vom
+19. September 1978112 beteiligen.
 3 Führt es im Mitberichtsverfahren neue tatsächliche oder rechtliche
 
 Vorbringen an, so sind der Beschwerdeführer, allfällige Gegenparteien
 oder andere Beteiligte zu diesen Vorbringen anzuhören.
 Art. 77
-5. Ergänzende
-Verfahrens-
+4. Ergänzende
+Verfahrensbestimmungen113
 
-Im übrigen finden die Artikel 45–70 Anwendung.
+Im Übrigen finden die Artikel 45–70 Anwendung.
 
 II. Als einzige
-oder erste Instanz76
+oder erste
+Instanz114
 
 1 Verfügt der Bundesrat als einzige oder als erste Instanz, so stellt ihm
 
-bestimmungen75
-
 Art. 78
-
-71
-72
-73
-74
-
-75
-76
-
 das in der Sache zuständige Departement Antrag.
+2 Es übt die Befugnisse aus, die dem Bundesrat bis zur Verfügung
 
-Fassung gemäss Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
-(AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
+zustehen.
+3 Im Übrigen finden die Artikel 7–43 Anwendung.
+
+110
+111
+112
+
+113
+114
+
 Fassung gemäss Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
-(AS 1992 288; SR 173.110.0 Art. 2 Abs. 1 Bst. b; BBl 1991 II 465).
-Fassung gemäss Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
-(AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
+(AS 1992 288 337 Art. 2 Abs. 1 Bst. b; BBl 1991 II 465).
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 [AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808,
 1989 2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288
 Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4093 Anhang Ziff. 2 4362
 Art. 1 5050 Anhang Ziff. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1.
 AS 1997 2022 Art. 63]. Siehe heute das Regierungs- und Verwaltungsorganisationsgesetz
 vom 21. März 1997 (SR 172.010).
+Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 Fassung gemäss Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
-(AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
-Fassung gemäss Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
-(AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
+(AS 1992 288, 1993 877 Art. 2 Abs. 1; BBl 1991 II 465).
 
-27
+29
 
 172.021
 
 Verwaltungsverfahren
 
-2 Es übt die Befugnisse aus, die dem Bundesrat bis zur Verfügung
-
-zustehen.
-3 Im übrigen finden die Artikel 7–43 Anwendung.
-
 Art. 79
-C. Bundesversammlung77
+C. Bundesversammlung115
 
 1 Gegen Beschwerdeentscheide und Verfügungen ist die Beschwerde
 
-an die Bundesversammlung zulässig, wenn ein Bundesgesetz dies vorsieht.78
+an die Bundesversammlung zulässig, wenn ein Bundesgesetz dies vorsieht.116
 2 Die Beschwerde ist der Bundesversammlung innert 30 Tagen seit
 
 Eröffnung des Beschwerdeentscheides oder der Verfügung einzureichen.
@@ -1944,12 +2064,12 @@ von Bestimmungen
 Mit dem Inkrafttreten dieses Gesetzes sind aufgehoben:
 a.
 
-Artikel 23bis des Bundesgesetzes vom 26. März 191479 über
+Artikel 23bis des Bundesgesetzes vom 26. März 1914117 über
 die Organisation der Bundesverwaltung;
 
 b.
 
-die Artikel 124–134, 158 und 164 des OG80;
+die Artikel 124–134, 158 und 164 des OG118;
 
 c.
 
@@ -1958,50 +2078,68 @@ widersprechende Bestimmungen des Bundesrechts; vorbehalten bleiben ergänzende B
 Art. 81
 B. Übergangsbestimmung
 
+115
+
 Dieses Gesetz findet keine Anwendung auf die im Zeitpunkt seines
 Inkrafttretens vor Behörden der Verwaltungsrechtspflege hängigen
 Streitigkeiten und auf Beschwerden oder Einsprachen gegen vor diesem Zeitpunkt getroffene Verfügungen; in diesem Falle bleiben die
 früheren Verfahrens- und Zuständigkeitsbestimmungen anwendbar.
-Art. 82
-
-C. Inkrafttreten
-
-77
-78
-79
-80
-
-28
-
-Der Bundesrat bestimmt den Zeitpunkt, in dem dieses Gesetz in Kraft
-tritt.
 
 Fassung gemäss Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
-(AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
-Fassung gemäss Ziff. I 1 des BG vom 8. Okt. 1999 über prozessuale Anpassungen an die
+(AS 1992 288, 1993 877 Art. 2 Abs. 1; BBl 1991 II 465).
+116 Fassung gemäss Ziff. I 1 des BG vom 8. Okt. 1999 über prozessuale Anpassungen an die
 neue BV, in Kraft seit 1. März 2000 (AS 2000 416 418; BBl 1999 7922).
-[BS 1 261. AS 1979 114 Art. 72 Bst. a]
-SR 173.110
+117 [BS 1 261. AS 1979 114 Art. 72 Bst. a]
+118 [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 767, 1977 237
+Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450, 1979 42,
+1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang Ziff. 13,
+1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff. II,
+1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992 288,
+1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093 Anhang
+Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2, 1997 1155
+Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang Ziff. 2,
+1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2 505
+Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11
+Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1,
+2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1,
+2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7.
+AS 2006 1205 Art. 131 Abs. 1]
+
+30
 
 172.021
 
 Bundesgesetz
 
-Schlussbestimmung der Änderung vom 18. März 199481
+Art. 82
+C. Inkrafttreten
+
+Der Bundesrat bestimmt den Zeitpunkt, in dem dieses Gesetz in Kraft
+tritt.
+
+Schlussbestimmung der Änderung vom 18. März 1994119
 Das neue Recht findet auf alle Beschwerden Anwendung, die nach
 dem Inkrafttreten der Änderung vom 18. März 1994 der Beschwerdeinstanz eingereicht werden.
-Datum des Inkrafttretens: 1. Oktober 196982
 
-81
-82
+Schlussbestimmung zur Änderung vom 17. Juni 2005120
+Der Bundesrat kann während zehn Jahren nach dem Inkrafttreten der
+Änderung vom 17. Juni 2005 die Möglichkeit, Eingaben den Behörden
+elektronisch zuzustellen, auf Verfahren vor bestimmten Behörden
+beschränken.
+Datum des Inkrafttretens: 1. Oktober 1969121
+
+119
+120
+121
 
 AS 1994 1634 Ziff. I 8.2; BBl 1993 IV 293
+AS 2006 2197 Anhang Ziff. 10; BBl 2001 4202
 BRB vom 10. Sept. 1969 (AS 1969 759)
 
-29
+31
 
 172.021
 
-30
+32
 
 Verwaltungsverfahren
