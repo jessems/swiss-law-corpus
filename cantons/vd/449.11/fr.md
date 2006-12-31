@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "449.11"
 title: "LOI sur la presse"
 lang: "fr"
-version: "1989-05-02"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/117dcf7d-29db-4d3b-a4d0-71c0ce4cde88/html"
+version: "2007-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/71239ec2-97e9-44a8-8137-8c788552f316/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23499"
 format: "portal-html"
 ---
@@ -184,7 +184,7 @@ décrète
 
 ###### Art. 24[^29]
 
-<sup>1</sup> En cas d'inexécution du jugement, la partie défenderesse est passible des arrêts ou de l'amende, indépendamment du paiement de l'astreinte et sans préjudice du droit de l'auteur de la réponse de procéder à l'exécution forcée conformément aux règles du Code de procédure civile.
+<sup>1</sup> En cas d'inexécution du jugement, la partie défenderesse est passible de l'amende, indépendamment du paiement de l'astreinte et sans préjudice du droit de l'auteur de la réponse de procéder à l'exécution forcée conformément aux règles du Code de procédure civile[^30] .
 
 <sup>2</sup> L'infraction est poursuivie sur plainte, conformément aux dispositions du Code pénal et du Code de procédure pénale.
 
@@ -192,17 +192,17 @@ décrète
 
 <sup>4</sup> En cas de condamnation, le juge peut ordonner la publication de la réponse dans un ou plusieurs journaux de son choix aux frais du condamné.
 
-###### Art. 25[^30]
+###### Art. 25[^31]
 
 <sup>1</sup> Toute contestation en matière d'exercice du droit de rectification peut faire l'objet d'un recours au juge.
 
 <sup>2</sup> Celui-ci s'exerce selon les articles 18 à 24 applicables par analogie.
 
-###### Art. 26 …[^31]
+###### Art. 26 …[^32]
 
-###### Art. 27 …[^32]
+###### Art. 27 …[^33]
 
-###### Art. 28 …[^33]
+###### Art. 28 …[^34]
 
 ###### Art. 29
 
@@ -210,109 +210,109 @@ décrète
 
 # Titre IV
 
-###### Art. 30 …[^34]
+###### Art. 30 …[^35]
 
-###### Art. 31 …[^35]
+###### Art. 31 …[^36]
 
-###### Art. 32 …[^36]
+###### Art. 32 …[^37]
 
-###### Art. 33 …[^37]
+###### Art. 33 …[^38]
 
-###### Art. 34 …[^38]
+###### Art. 34 …[^39]
 
-###### Art. 35 …[^39]
+###### Art. 35 …[^40]
 
-###### Art. 36 …[^40]
+###### Art. 36 …[^41]
 
-###### Art. 37 …[^41]
+###### Art. 37 …[^42]
 
-###### Art. 38 …[^42]
+###### Art. 38 …[^43]
 
-###### Art. 39 …[^43]
+###### Art. 39 …[^44]
 
-###### Art. 40 …[^44]
+###### Art. 40 …[^45]
 
-###### Art. 41 …[^45]
+###### Art. 41 …[^46]
 
-###### Art. 42 …[^46]
+###### Art. 42 …[^47]
 
-###### Art. 43 …[^47]
+###### Art. 43 …[^48]
 
-###### Art. 44 …[^48]
+###### Art. 44 …[^49]
 
-###### Art. 45 …[^49]
+###### Art. 45 …[^50]
 
-###### Art. 46 …[^50]
+###### Art. 46 …[^51]
 
-###### Art. 47 …[^51]
+###### Art. 47 …[^52]
 
-###### Art. 48 …[^52]
+###### Art. 48 …[^53]
 
 # Titre V
 
-###### Art. 49 …[^53]
+###### Art. 49 …[^54]
 
-###### Art. 50 …[^54]
+###### Art. 50 …[^55]
 
-###### Art. 51 …[^55]
+###### Art. 51 …[^56]
 
 # Titre VI De la procédure
 
-###### Art. 52[^56]
+###### Art. 52[^57]
 
 <sup>1</sup> Les délits commis par la voie de la presse sont réprimés conformément au Code pénal.
 
 <sup>2</sup> Sous réserve des exceptions prévues par la présente loi, le Code de procédure pénale est applicable aux délits de presse.
 
-###### Art. 53 …[^57]
+###### Art. 53 …[^58]
 
-###### Art. 54 …[^58]
+###### Art. 54 …[^59]
 
-###### Art. 55 …[^59]
+###### Art. 55 …[^60]
 
-###### Art. 56[^60]
+###### Art. 56[^61]
 
 <sup>1</sup> Le plaignant doit préciser dans sa plainte les passages de l'écrit, les figures, images ou emblèmes qu'il estime délictueux. Le juge peut refuser de donner suite à une plainte qui ne contiendrait pas ces précisions.
 
-###### Art. 57[^61]
+###### Art. 57[^62]
 
 <sup>1</sup> Le juge instructeur peut ordonner le séquestre des publications prévues à l'article premier de la présente loi, lorsque leur caractère délictueux paraît évident.
 
 <sup>2</sup> Il communique sa décision au Ministère public, au plaignant, à la partie civile et à l'inculpé, qui peuvent recourir, dans les cinq jours, au Tribunal d'accusation.
 
-###### Art. 58 …[^62]
+###### Art. 58 …[^63]
 
-###### Art. 59[^63]
+###### Art. 59[^64]
 
 <sup>1</sup> Le jugement des délits de presse appartient à l'autorité judiciaire qui, suivant la gravité du délit, est compétente aux termes des dispositions du Code de procédure pénale et de la loi sur l'organisation judiciaire.
 
-###### Art. 60 …[^64]
+###### Art. 60 …[^65]
 
-###### Art. 61 …[^65]
+###### Art. 61 …[^66]
 
-###### Art. 62[^66]
+###### Art. 62[^67]
 
 <sup>1</sup> Le tribunal statue sur les frais conformément aux dispositions du Code de procédure pénale.
 
 <sup>2</sup> Le propriétaire du journal répond du paiement des frais à titre de caution simple.
 
-###### Art. 63[^67]
+###### Art. 63[^68]
 
 <sup>1</sup> Le recours à la Cour de cassation pénale, appartient au Ministère public, au condamné, au plaignant et à la partie civile, dans les conditions, les formes et les délais prévus par le Code de procédure pénale.
 
 # Titre VII Dispositions applicables aux autres procédés techniques de diffusion de la parole et de l'image
 
-###### Art. 64[^68]
+###### Art. 64[^69]
 
 <sup>1</sup> Sous réserve des prescriptions qui suivent, les articles 9, 52, 59, 62, 63 et 68 de la présente loi s'appliquent aussi aux textes de gramophone et aux textes et images cinématographiques, rendus publics, ainsi qu'aux textes et images émis ou transmis par la radiodiffusion, par la télédiffusion ou par la télévision ou rendus publics par tout procédé analogue.
 
-###### Art. 65[^69]
+###### Art. 65[^70]
 
 <sup>1</sup> Les articles 18 à 24 de la présente loi sont applicables à tous les médias à caractère périodique visés à l'article 28 g CC.
 
-###### Art. 66 …[^70]
+###### Art. 66 …[^71]
 
-###### Art. 67 …[^71]
+###### Art. 67 …[^72]
 
 # Titre VIII Dispositions transitoires et finales
 
@@ -364,50 +364,50 @@ décrète
 [^27]: Historique: Modif. 4 du 04.03.1985 (Modification Art. 22; entrée en vigueur au 01.07.1985) / Modif. 8 du 16.12.2009 (Abrogation Art. 22; entrée en vigueur au 01.01.2011; Introduction Art. 25a; entrée en vigueur au 01.01.2011)
 [^28]: Historique: Modif. 4 du 04.03.1985 (Modification Art. 23; entrée en vigueur au 01.07.1985) / Modif. 8 du 16.12.2009 (Abrogation Art. 23; entrée en vigueur au 01.01.2011; Introduction Art. 25a; entrée en vigueur au 01.01.2011)
 [^29]: Historique: Modif. 4 du 04.03.1985 (Modification Art. 24; entrée en vigueur au 01.07.1985) / Modif. 6 du 04.07.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 8 du 16.12.2009 (Abrogation Art. 24; entrée en vigueur au 01.01.2011; Introduction Art. 25a; entrée en vigueur au 01.01.2011)
-[^30]: Historique: Modif. 4 du 04.03.1985 (Modification Art. 25; entrée en vigueur au 01.07.1985) / Modif. 8 du 16.12.2009 (Modification Art. 25; entrée en vigueur au 01.01.2011; Introduction Art. 25a; entrée en vigueur au 01.01.2011)
-[^31]: Historique: Modif. 4 du 04.03.1985 (Abrogation Art. 26; entrée en vigueur au 01.07.1985)
-[^32]: Historique: Modif. 4 du 04.03.1985 (Abrogation Art. 27; entrée en vigueur au 01.07.1985)
-[^33]: Historique: Modif. 1 du 19.11.1940 (Modification Art. 28; entrée en vigueur au 01.01.1942) / Modif. 4 du 04.03.1985 (Abrogation Art. 28; entrée en vigueur au 01.07.1985)
-[^34]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 30; entrée en vigueur au 01.01.1942)
-[^35]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 31; entrée en vigueur au 01.01.1942)
-[^36]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 32; entrée en vigueur au 01.01.1942)
-[^37]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 33; entrée en vigueur au 01.01.1942)
-[^38]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 34; entrée en vigueur au 01.01.1942)
-[^39]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 35; entrée en vigueur au 01.01.1942)
-[^40]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 36; entrée en vigueur au 01.01.1942)
-[^41]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 37; entrée en vigueur au 01.01.1942)
-[^42]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 38; entrée en vigueur au 01.01.1942)
-[^43]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 39; entrée en vigueur au 01.01.1942)
-[^44]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 40; entrée en vigueur au 01.01.1942)
-[^45]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 41; entrée en vigueur au 01.01.1942)
-[^46]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 42; entrée en vigueur au 01.01.1942)
-[^47]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 43; entrée en vigueur au 01.01.1942)
-[^48]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 44; entrée en vigueur au 01.01.1942)
-[^49]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 45; entrée en vigueur au 01.01.1942)
-[^50]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 46; entrée en vigueur au 01.01.1942)
-[^51]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 47; entrée en vigueur au 01.01.1942)
-[^52]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 48; entrée en vigueur au 01.01.1942)
-[^53]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 49; entrée en vigueur au 01.01.1942)
-[^54]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 50; entrée en vigueur au 01.01.1942)
-[^55]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 51; entrée en vigueur au 01.01.1942)
-[^56]: Historique: Modif. 1 du 19.11.1940 (Modification Art. 52; entrée en vigueur au 01.01.1942) / Modif. 7 du 19.05.2009 (Abrogation Art. 52; entrée en vigueur au 01.01.2011)
-[^57]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 53; entrée en vigueur au 01.01.1942)
-[^58]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 54; entrée en vigueur au 01.01.1942)
-[^59]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 55; entrée en vigueur au 01.01.1942)
-[^60]: Historique: Modif. 7 du 19.05.2009 (Abrogation Art. 56; entrée en vigueur au 01.01.2011)
-[^61]: Historique: Modif. 7 du 19.05.2009 (Abrogation Art. 57; entrée en vigueur au 01.01.2011)
-[^62]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 58; entrée en vigueur au 01.01.1942)
-[^63]: Historique: Modif. 7 du 19.05.2009 (Abrogation Art. 59; entrée en vigueur au 01.01.2011)
-[^64]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 60; entrée en vigueur au 01.01.1942)
-[^65]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 61; entrée en vigueur au 01.01.1942)
-[^66]: Historique: Modif. 7 du 19.05.2009 (Abrogation Art. 62; entrée en vigueur au 01.01.2011)
-[^67]: Historique: Modif. 7 du 19.05.2009 (Abrogation Art. 63; entrée en vigueur au 01.01.2011)
-[^68]: Historique: Modif. 1 du 19.11.1940 (Modification Art. 64; entrée en vigueur au 01.01.1942)
-[^69]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 65; entrée en vigueur au 01.01.1942) / Modif. 4 du 04.03.1985 (Modification Art. 65; entrée en vigueur au 01.07.1985) / Modif. 5 du 01.03.1989 (Modification Art. 65; entrée en vigueur au 02.05.1989) / Modif. 8 du 16.12.2009 (Introduction Art. 25a; entrée en vigueur au 01.01.2011; Abrogation Art. 65; entrée en vigueur au 01.01.2011)
-[^70]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 66; entrée en vigueur au 01.01.1942)
-[^71]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 67; entrée en vigueur au 01.01.1942)
-[^72]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
-[^73]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-[^74]: Code pénal suisse du 21.12.1937, RS 311.0
-[^75]: Voir l'organigramme de l'Etat de Vaud
-[^76]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^30]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^31]: Historique: Modif. 4 du 04.03.1985 (Modification Art. 25; entrée en vigueur au 01.07.1985) / Modif. 8 du 16.12.2009 (Modification Art. 25; entrée en vigueur au 01.01.2011; Introduction Art. 25a; entrée en vigueur au 01.01.2011)
+[^32]: Historique: Modif. 4 du 04.03.1985 (Abrogation Art. 26; entrée en vigueur au 01.07.1985)
+[^33]: Historique: Modif. 4 du 04.03.1985 (Abrogation Art. 27; entrée en vigueur au 01.07.1985)
+[^34]: Historique: Modif. 1 du 19.11.1940 (Modification Art. 28; entrée en vigueur au 01.01.1942) / Modif. 4 du 04.03.1985 (Abrogation Art. 28; entrée en vigueur au 01.07.1985)
+[^35]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 30; entrée en vigueur au 01.01.1942)
+[^36]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 31; entrée en vigueur au 01.01.1942)
+[^37]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 32; entrée en vigueur au 01.01.1942)
+[^38]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 33; entrée en vigueur au 01.01.1942)
+[^39]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 34; entrée en vigueur au 01.01.1942)
+[^40]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 35; entrée en vigueur au 01.01.1942)
+[^41]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 36; entrée en vigueur au 01.01.1942)
+[^42]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 37; entrée en vigueur au 01.01.1942)
+[^43]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 38; entrée en vigueur au 01.01.1942)
+[^44]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 39; entrée en vigueur au 01.01.1942)
+[^45]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 40; entrée en vigueur au 01.01.1942)
+[^46]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 41; entrée en vigueur au 01.01.1942)
+[^47]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 42; entrée en vigueur au 01.01.1942)
+[^48]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 43; entrée en vigueur au 01.01.1942)
+[^49]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 44; entrée en vigueur au 01.01.1942)
+[^50]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 45; entrée en vigueur au 01.01.1942)
+[^51]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 46; entrée en vigueur au 01.01.1942)
+[^52]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 47; entrée en vigueur au 01.01.1942)
+[^53]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 48; entrée en vigueur au 01.01.1942)
+[^54]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 49; entrée en vigueur au 01.01.1942)
+[^55]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 50; entrée en vigueur au 01.01.1942)
+[^56]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 51; entrée en vigueur au 01.01.1942)
+[^57]: Historique: Modif. 1 du 19.11.1940 (Modification Art. 52; entrée en vigueur au 01.01.1942) / Modif. 7 du 19.05.2009 (Abrogation Art. 52; entrée en vigueur au 01.01.2011)
+[^58]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 53; entrée en vigueur au 01.01.1942)
+[^59]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 54; entrée en vigueur au 01.01.1942)
+[^60]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 55; entrée en vigueur au 01.01.1942)
+[^61]: Historique: Modif. 7 du 19.05.2009 (Abrogation Art. 56; entrée en vigueur au 01.01.2011)
+[^62]: Historique: Modif. 7 du 19.05.2009 (Abrogation Art. 57; entrée en vigueur au 01.01.2011)
+[^63]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 58; entrée en vigueur au 01.01.1942)
+[^64]: Historique: Modif. 7 du 19.05.2009 (Abrogation Art. 59; entrée en vigueur au 01.01.2011)
+[^65]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 60; entrée en vigueur au 01.01.1942)
+[^66]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 61; entrée en vigueur au 01.01.1942)
+[^67]: Historique: Modif. 7 du 19.05.2009 (Abrogation Art. 62; entrée en vigueur au 01.01.2011)
+[^68]: Historique: Modif. 7 du 19.05.2009 (Abrogation Art. 63; entrée en vigueur au 01.01.2011)
+[^69]: Historique: Modif. 1 du 19.11.1940 (Modification Art. 64; entrée en vigueur au 01.01.1942)
+[^70]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 65; entrée en vigueur au 01.01.1942) / Modif. 4 du 04.03.1985 (Modification Art. 65; entrée en vigueur au 01.07.1985) / Modif. 5 du 01.03.1989 (Modification Art. 65; entrée en vigueur au 02.05.1989) / Modif. 8 du 16.12.2009 (Introduction Art. 25a; entrée en vigueur au 01.01.2011; Abrogation Art. 65; entrée en vigueur au 01.01.2011)
+[^71]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 66; entrée en vigueur au 01.01.1942)
+[^72]: Historique: Modif. 1 du 19.11.1940 (Abrogation Art. 67; entrée en vigueur au 01.01.1942)
+[^73]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
+[^74]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^75]: Code pénal suisse du 21.12.1937, RS 311.0
+[^76]: Voir l'organigramme de l'Etat de Vaud
