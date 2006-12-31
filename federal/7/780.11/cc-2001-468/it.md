@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/468"
 title: "Ordinanza del 31 ottobre 2001 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (OSCPT)"
 short: "OSCPT"
 lang: "it"
-version: "2004-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/468/20040801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-468-20040801-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/468/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-468-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e del traffico delle telecomunicazioni
 780.11
 
 (OSCPT)
-del 31 ottobre 2001 (Stato 13 luglio 2004)
+del 31 ottobre 2001 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 17 della legge federale del 6 ottobre 20001 sulla sorveglianza della
@@ -914,7 +914,8 @@ caso di accesso per il tramite di una rete pubblica di telecomunicazione (sorveg
 1. la data e l’ora d’inizio e fine della connessione,
 2. i dati utilizzati per la procedura d’identificazione (login),
 3. il tipo di connessione,
-4. se noti all’offerente Internet: gli elementi d’indirizzo dell’origine dell’accesso alla rete pubblica di telecomunicazione;
+4. se noti all’offerente Internet: gli elementi d’indirizzo dell’origine
+dell’accesso alla rete pubblica di telecomunicazione;
 
 h.
 
@@ -1067,12 +1068,11 @@ stazioni fornite all’autorità che ha ordinato la sorveglianza.
 2 Gli offerenti di servizi postali o di prestazioni di telecomunicazione trasmettono al
 
 Servizio i loro conteggi al più tardi due mesi dopo la fine della sorveglianza.
-Art. 32
+Art. 329
 
 Rimedi giuridici
 
-Le decisioni del Servizio relative all’esecuzione della presente ordinanza sono
-impugnabili con ricorso dinanzi alla Commissione di ricorso DATEC.
+I ricorsi contro le decisioni del Servizio relative all’esecuzione della presente ordinanza sono retti dalle disposizioni generali concernenti l’organizzazione giudiziaria.
 
 Sezione 9: Disposizioni finali
 Art. 33
@@ -1102,29 +1102,34 @@ capoverso 2;
 
 e.
 
-...9
+...10
 
 1bis Il Servizio disciplina per il tramite di direttive i dettagli tecnici e amministrativi
 
-dei singoli tipi di sorveglianza.10
-2 Esso determina forma e contenuto dei moduli seguenti:
-
+dei singoli tipi di sorveglianza.11
 8
 
 9
+
 10
+11
 
 16
 
 Abrogati dall’art. 7 dell’O del 7 apr. 2004 sulle tasse e indennità nell’ambito della
 sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
 (RS 780.115.1).
+Nuovo testo giusta il n. II 77 dell'O dell'8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 Abrogata dal n. I dell’O del 12 mar. 2004 (RU 2004 1431).
 Introdotto dal n. I dell’O del 12 mar. 2004 (RU 2004 1431).
 
 Corrispondenza postale e traffico delle telecomunicazioni - O
 
 780.11
+
+2 Esso determina forma e contenuto dei moduli seguenti:
 
 a.
 
@@ -1149,12 +1154,12 @@ Art. 34
 
 Abrogazione del diritto previgente
 
-L’ordinanza del 1° dicembre 199711 sul servizio di sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni è abrogata.
+L’ordinanza del 1° dicembre 199712 sul servizio di sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni è abrogata.
 Art. 35
 
 Modifica del diritto vigente
 
-L’ordinanza del 6 ottobre 199712 sui servizi di telecomunicazione è modificata come
+L’ordinanza del 6 ottobre 199713 sui servizi di telecomunicazione è modificata come
 segue:
 Art. 50 cpv. 1
 ...
@@ -1176,10 +1181,9 @@ della sorveglianza.
 tre mesi successivi all’entrata in vigore della presente ordinanza, quali forme di sorveglianza sono in grado di eseguire tra quelle concernenti i servizi da essi offerti.
 Essi prendono i provvedimenti necessari al fine di potere eseguire tali forme di sorveglianza entro i termini impartiti di volta in volta dal Servizio e lo avvertono non
 appena sono in grado di farlo.
-4 Entro il 1° aprile 2004, gli offerenti di prestazioni di telecomunicazione trasmetto-
 
-no i dati raccolti nel corso di ciascuna sorveglianza del traffico delle telecomunica11
 12
+13
 
 [RU 1997 3022]
 [RU 1997 2833, 2000 1044. RU 2001 2759 art. 83]
@@ -1190,17 +1194,20 @@ no i dati raccolti nel corso di ciascuna sorveglianza del traffico delle telecom
 
 Misure di sorveglianza
 
-zioni conformemente alle direttive di cui all’articolo 33 capoverso 1bis. Il Dipartimento può aumentare in modo adeguato la quota di emolumenti spettanti agli offerenti che già tra il 1° aprile 2003 e il 1° aprile 2004 trasmettono questi dati secondo
-le nuove esigenze; le spese supplementari non sono addossate alle autorità che
-hanno ordinato la sorveglianza. Il Dipartimento può convenire con gli offerenti un
-riporto dell’inizio della trasmissione dei dati. Tale riporto dipende dalle capacità
-tecniche degli offerenti e può essere fissato al più tardi al momento della soppressione dei centri regionali.13
+4 Entro il 1° aprile 2004, gli offerenti di prestazioni di telecomunicazione trasmetto-
+
+no i dati raccolti nel corso di ciascuna sorveglianza del traffico delle telecomunicazioni conformemente alle direttive di cui all’articolo 33 capoverso 1bis. Il Dipartimento può aumentare in modo adeguato la quota di emolumenti spettanti agli
+offerenti che già tra il 1° aprile 2003 e il 1° aprile 2004 trasmettono questi dati
+secondo le nuove esigenze; le spese supplementari non sono addossate alle autorità
+che hanno ordinato la sorveglianza. Il Dipartimento può convenire con gli offerenti
+un riporto dell’inizio della trasmissione dei dati. Tale riporto dipende dalle capacità
+tecniche degli offerenti e può essere fissato al più tardi al momento della soppressione dei centri regionali.14
 5 Dal 1° aprile 2003, gli offerenti Internet trasmettono al Servizio i dati raccolti nel
 corso di ogni sorveglianza. Anteriormente a tale data, forniscono le informazioni di
 cui all’articolo 14 LSCPT e trasmettono i dati sul traffico di cui sono in possesso.
-6 ...14
+6 ...15
 
-Art. 36a15
+Art. 36a16
 
 Disposizione transitoria relativa alla modifica del 23 giugno 2004
 
@@ -1214,10 +1221,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-13
 14
-
 15
+
+16
 
 18
 
@@ -1231,9 +1238,9 @@ Introdotto dal n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004 (RU 2
 
 Corrispondenza postale e traffico delle telecomunicazioni - O
 
-Allegato16
+Allegato17
 
-16
+17
 
 Abrogato dall’art. 7 dell’O del 7 apr. 2004 sulle tasse e indennità nell’ambito della
 sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
