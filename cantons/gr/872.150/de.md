@@ -1,17 +1,16 @@
 ---
 jurisdiction: "GR"
 number: "872.150"
-title: "Ausführungsbestimmungen zum Gesetz über den Öffentlichen Verkehr im Kanton Graubünden"
+title: "Verordnung über den Öffentlichen Verkehr"
 lang: "de"
-version: "2000-11-14"
-source: "https://www.lexfind.ch/tolv/40727/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40734/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7844"
 format: "pdf"
 ---
 
-872.150 Ausführungsbestimmungen zum Gesetz über den Öffentlichen Verkehr im Kanton Graubünden (RAB z
-GöV)
-Gestützt auf Art. 36 des Gesetzes über den öffentlichen Verkehr im Kanton Graubünden vom 7. März 1993 1
+872.150 Verordnung über den Öffentlichen Verkehr (VöV) 1
+Gestützt auf Art. 36 des Gesetzes über den öffentlichen Verkehr im Kanton Graubünden vom 7. März 1993 2
 von der Regierung erlassen am 23. August 1994
 I.
 
@@ -19,24 +18,22 @@ Allgemeine Bestimmungen
 
 Art.
 
-1 2
+1 3
 
 Beitragsgesuche
 
-Beitragsgesuche für Massnahmen zur Förderung des öffentlichen Personen- und Güterverkehrs sind dem Bau-,
-Verkehrs- und Forstdepartement einzureichen.
+Beitragsgesuche für Massnahmen zur Förderung des öffentlichen Personen- und Güterverkehrs sind dem zuständigen
+Departement einzureichen.
 Art.
 
-2
+2 4
 
 Beitragszusicherung
 
-1 Die Beitragszusicherung erfolgt im Rahmen der kantonalen Finanzordnung durch die Regierung oder das Bau-,
+1 Die Beitragszusicherung erfolgt im Rahmen der kantonalen Finanzordnung durch die Regierung oder das
 
-Verkehrs- und Forstdepartement.
-2
-
-3 Das Departement ist für die Zusicherung von Beiträgen bis Fr. 100 000.– zuständig.
+Departement.
+2 Das Departement ist für die Zusicherung von Beiträgen bis 100 000.– Franken zuständig.
 
 Art.
 
@@ -45,11 +42,9 @@ Art.
 Auszahlung und Abrechnung
 
 1 Beiträge werden nur ausbezahlt, wenn diese zugesichert worden sind.
-2
+2 5 Die Abrechnungen sind der Fachstelle für den öffentlichen Verkehr einzureichen. Diese prüft die Belege und entrichtet
 
-4 Die Abrechnungen sind der Fachstelle für den öffentlichen Verkehr einzureichen. Diese prüft die Belege und
-
-entrichtet die Beiträge.
+die Beiträge.
 II.
 
 Angebot der öffentlichen Strassentransportdienste
@@ -90,9 +85,9 @@ III.
 Art.
 
 Kantonsbeiträge an den Bau von Park-and-ride-Anlagen und Anschlussgleisen
-7 5
+7 6
 
-Park - and - ride - Anlagen
+Park-and-ride-Anlagen
 1. Begriff
 
 Park-and-ride-Anlagen sind Parkierungsanlagen in Bahnhöfen oder deren Bereich, die geeignet sind, das Umsteigen
@@ -100,11 +95,11 @@ vom privaten auf den öffentlichen Verkehr zu erleichtern.
 Art.
 1
 
-8 6
+8 7
 
 2. Anrechenbare Kosten
 
-7 Anrechenbar sind die Kosten der für die Benützerinnen und Benützer der öffentlichen Verkehrsmittel bestimmten
+8 Anrechenbar sind die Kosten der für die Benützerinnen und Benützer der öffentlichen Verkehrsmittel bestimmten
 
 Parkplätze. Sie umfassen in der Regel die Kosten für den Landerwerb, die Projektierung, die Erschliessung und die
 Erstellung der Parkplätze sowie die Kosten der Einrichtungen für die Parkzeitkontrolle und Gebührenerhebung.
@@ -112,13 +107,13 @@ Erstellung der Parkplätze sowie die Kosten der Einrichtungen für die Parkzeitk
 
 Art.
 
-8a 8
+8a 9
 
 3. Betriebsreglement und Rückerstattung der Beiträge
 
 1
 
-9 Die Betriebsinhaberinnen und Betriebsinhaber erlassen für die Benützung der Park-and-ride-Anlagen
+10 Die Betriebsinhaberinnen und Betriebsinhaber erlassen für die Benützung der Park-and-ride-Anlagen
 
 Betriebsreglemente, die dem zuständigen Departement zur Kenntnis zu bringen sind. Sie sorgen namentlich dafür, dass
 die für die Benützung der öffentlichen Verkehrsmittel bestimmten Parkplätze nicht von Unbefugten belegt werden.
@@ -156,38 +151,32 @@ Art.
 
 3. Bemessung der Beiträge
 
-10 An die anrechenbaren Kosten für den Bau oder die Erneuerung von Anschlussgleisen werden folgende Beiträge
+11 An die anrechenbaren Kosten für den Bau oder die Erneuerung von Anschlussgleisen werden folgende Beiträge
 
 entrichtet:
 a)
 
 Stammgleise
 
-30
-
-Prozent
+30 Prozent
 
 b)
 
 Verbindungsgleise
 
-15 - 30
+15 – 30 Prozent
 
 c)
 
 Ladegleise
 
-15 - 30
-
-Prozent
-
-Prozent
+15 – 30 Prozent
 
 2 Die Bemessung der Beitragssätze für Verbindungs- und Ladegleise richtet sich nach der durchschnittlichen
 
 Transportdistanz der Güter mit der Bahn auf Kantonsgebiet sowie nach den über das Anschlussgleise jährlich
 umgeschlagenen Tonnagen oder den umgeschlagenen Wagenladungen.
-3 ... 11
+3 ... 12
 
 Art.
 
@@ -210,17 +199,17 @@ Fahrplanverfahren
 
 Fahrplanbehörden
 
-12 Kantonale Behörde im Rahmen des Fahrplanverfahrens ist das Bau-, Verkehrs- und Forstdepartement. Es regelt
+13 Kantonale Behörde im Rahmen des Fahrplanverfahrens ist das zuständige Departement. Es regelt namentlich die
 
-namentlich die Einzelheiten für die Anhörung der interessierten Kreise und bestimmt die entsprechenden Fristen.
+Einzelheiten für die Anhörung der interessierten Kreise und bestimmt die entsprechenden Fristen.
 2
 
-13 Regionale Behörden im Rahmen des Fahrplanverfahrens sind die Präsidentinnen und Präsidenten der
+14 Regionale Behörden im Rahmen des Fahrplanverfahrens sind die Präsidentinnen und Präsidenten der
 
 Fahrplanregionen. Diese werden von der Regierung für eine Amtsdauer von vier Jahren gewählt.
 Art.
 
-14 14
+14 15
 
 Fahrplanregionen
 
@@ -248,8 +237,8 @@ d)
 
 Fahrplanregion 4:
 
-Stadt Chur, Kreis Rhäzüns, Gemeinden Felsberg und
-Tamins;
+Stadt Chur, Kreis Rhäzüns, Gemeinden Felsberg
+und Tamins;
 
 e)
 
@@ -293,17 +282,17 @@ Art.
 V.
 Art.
 
-15 15
-Personenbeförderungsregal 16
-16 17
+15 16
+Personenbeförderungsregal 17
+16 18
 
 Kantonale Aufsichts- und Bewilligungsbehörde
 
 Kantonale Aufsichts- und Bewilligungsbehörde gemäss Artikel 36 der Bundesverordnung über die
-Personenbeförderungskonzession ist das Bau-, Verkehrs- und Forstdepartement.
+Personenbeförderungskonzession ist das zuständige Departement.
 Art.
 
-17 18
+17 19
 
 Bewilligungspflicht und kantonale Bewilligungen
 
@@ -311,26 +300,19 @@ Für die Bewilligungspflicht sowie für die Erteilung, die Erneuerung, die Über
 Widerruf und die Dauer von kantonalen Bewilligungen gelten die Bestimmungen des Bundesrechtes.
 Art.
 
-18 19
+18 20
 
 Gebühren
 
-Das Bau-, Verkehrs- und Forstdepartement kann für Amtshandlungen gemäss Artikel 16 und Artikel 17 dieser
-Verordnung Gebühren erheben. Die Kostenpflicht und die Bemessung der Gebühren richten sich nach Artikel 36 und
-Artikel 40 des Gesetzes über das Verfahren in Verwaltungs- und Verfassungssachen.
+Das Departement kann für Amtshandlungen gemäss Artikel 16 und Artikel 17 dieser Verordnung Gebühren erheben. Die
+Kostenpflicht und die Bemessung der Gebühren richten sich nach dem Verwaltungsrechtspflegegesetz 21 .
 Art.
-
-19 20
-
-Rechtsmittel
-
-Entscheide des Bau-, Verkehrs- und Forstdepartementes betreffend das Personenbeförderungsregal können mit Rekurs
-an das Verwaltungsgericht weitergezogen werden.
 VI.
 Art.
 
-Schlussbestimmungen 21
-20 22
+19 22
+Schlussbestimmungen 23
+20 24
 
 Inkrafttreten
 
@@ -338,16 +320,20 @@ Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 Anhang 1
 Richtwerte für die Bemessung des abgeltungsberechtigten Angebotes der öffentlichen Strassentransportdienste im
 überregionalen und regionalen Verkehr
-Erschliessungsformen Basiserschliessung
+Erschliessungsformen
+
+Basiserschliessung
 
 Zusatzerschliessung
 
 Feinerschliessung
 
-Dünnbesiedeltes Gebiet 4-5 Kurspaare
+Dünnbesiedeltes Gebiet
 =
 £ 500 Einwohner oder
 Arbeitsplätze
+
+4-5 Kurspaare
 
 bis 10 Kurspaare
 
@@ -357,9 +343,22 @@ Ländliches Gebiet =
 501-2000 Einwohner
 oder Arbeitsplätze
 
+6-10 Kurspaare
+
 bis 18 Kurspaare
 
 ab 19 Kurspaare
+
+Dichtbesiedeltes Gebiet
+=
+> 2000 Einwohner oder
+Arbeitsplätze
+
+11-18 Kurspaare
+
+bis 36 Kurspaare
+
+ab 37 Kurspaare
 
 Abgrenzung der
 Nachfrage nach
@@ -367,43 +366,37 @@ Einwohnern und
 Arbeitsplätzen in den
 Zonen
 
-6-10 Kurspaare
-
-Dichtbesiedeltes Gebiet 11-18 Kurspaare
-=
-> 2000 Einwohner oder
-Arbeitsplätze
-
-bis 36 Kurspaare
-
-ab 37 Kurspaare
-
 Zusätzliche Kriterien
 
-a) Struktur der
+–
+
+Abgeltungsberechtigung Ja
+
+a)
+
+Struktur der
 Bevölkerung
 
-–
+b)
 
-–
+Anzahl Logiernächte
 
-b) Anzahl
-Logiernächte
 c)
+
 Mobilitätsbedürfnisse
+
 d)
+
 Verkehrsbeziehungen
 zu zentralen Orten
+
 e)
-Abgeltungsberechtigung Ja
 
 Bahnanschluss
 
 Ja
 
-Nein
-
-Anhang 2 23 (Art. 6 und Art. 14)
+Anhang 2 25 (Art. 6 und Art. 14)
 Zone
 1
 
@@ -446,19 +439,18 @@ Maienfeld
 Fanas
 Grüsch
 Schiers
-Seewis
+Seewis i.P.
 Valzeina
 
-6
+6 26
 
 2
 
-Conters i.Pr.
+Conters i.P.
 Küblis
 Luzein
-Saas
+Saas i.P.
 St. Antönien
-St. Antönien-Ascharina
 
 7
 
@@ -498,6 +490,10 @@ St. Peter
 
 Langwies
 Peist
+
+–
+
+Nein
 
 12
 
@@ -587,15 +583,14 @@ Urmein
 Mutten
 Sils i.D.
 
-22
+22 27
 
 5
 
 Casti-Wergenstein
-Donath
+Donat
 Lohn
 Mathon
-Patzen-Fardün
 Zillis-Reischen
 
 23
@@ -614,12 +609,11 @@ Ausserferrera
 Avers
 Innerferrera
 
-25
+25 28
 
 5
 
 Hinterrhein
-Medels i. Rh.
 Nufenen
 Splügen
 Sufers
@@ -686,7 +680,7 @@ Tiefencastel
 7
 
 Alvaneu
-Brienz
+Brienz/Brinzauls
 Schmitten
 Wiesen
 
@@ -767,16 +761,13 @@ Schnaus
 Sevgein
 Siat
 
-42
+42 29
 
 8
 
-Camuns
 Duvin
 St. Martin
-Surcasti
-Tersnaus
-Uors-Peiden
+Suraua
 
 43
 
@@ -831,7 +822,7 @@ Trun
 8
 
 Disentis/Mustér
-Medel/Lucmagn
+Medel (Lucmagn)
 
 50
 
@@ -948,19 +939,22 @@ Brusio
 Endnoten
 1
 
-BR 872.100
+Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen an das
+Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5033; am 1. Januar 2007 in Kraft getreten.
 
 2
 
-Fassung gemäss RB vom 5. Mai 1998
+BR 872.100
 
 3
 
-Fassung gemäss RB vom 30. April 1996; am 15. Mai 1996 in Kraft getreten
+Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen an das
+Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5033; am 1. Januar 2007 in Kraft getreten.
 
 4
 
-Fassung gemäss RB vom 5. Mai 1998
+Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen an das
+Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5033; am 1. Januar 2007 in Kraft getreten.
 
 5
 
@@ -972,15 +966,15 @@ Fassung gemäss RB vom 5. Mai 1998
 
 7
 
-Fassung gemäss RB vom 14. November 2000
+Fassung gemäss RB vom 5. Mai 1998
 
 8
 
-Bisher Artikel 8bis
+Fassung gemäss RB vom 14. November 2000
 
 9
 
-Fassung gemäss RB vom 14. November 2000
+Bisher Artikel 8bis
 
 10
 
@@ -988,15 +982,16 @@ Fassung gemäss RB vom 14. November 2000
 
 11
 
-Aufgehoben gemäss RB vom 5. Mai 1998
+Fassung gemäss RB vom 14. November 2000
 
 12
 
-Fassung gemäss RB vom 16. Februar 1999
+Aufgehoben gemäss RB vom 5. Mai 1998
 
 13
 
-Fassung gemäss RB vom 14. November 2000
+Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen an das
+Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5033; am 1. Januar 2007 in Kraft getreten.
 
 14
 
@@ -1004,19 +999,20 @@ Fassung gemäss RB vom 14. November 2000
 
 15
 
-Aufhebung gemäss RB vom 16. Februar 1999
+Fassung gemäss RB vom 14. November 2000
 
 16
 
-Einfügung gemäss RB vom 2. Juli 1996; am 15. Juli 1996 in Kraft getreten
+Aufhebung gemäss RB vom 16. Februar 1999
 
 17
 
-Fassung gemäss RB vom 16. Februar 1999
+Einfügung gemäss RB vom 2. Juli 1996; am 15. Juli 1996 in Kraft getreten
 
 18
 
-Einfügung gemäss RB vom 2. Juli 1996; am 15. Juli 1996 in Kraft getreten
+Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen an das
+Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5033; am 1. Januar 2007 in Kraft getreten.
 
 19
 
@@ -1024,16 +1020,46 @@ Einfügung gemäss RB vom 2. Juli 1996; am 15. Juli 1996 in Kraft getreten
 
 20
 
-Einfügung gemäss RB vom 2. Juli 1996; am 15. Juli 1996 in Kraft getreten
+Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen an das
+Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5034; am 1. Januar 2007 in Kraft getreten.
 
 21
 
-Einfügung gemäss RB vom 2. Juli 1996; am 15. Juli 1996 in Kraft getreten
+BR 370.100
 
 22
 
-Neue Artikelnummer gemäss RB vom 2. Juli 1996; am 15. Juli 1996 in Kraft getreten; vormals Art. 16
+Aufgehoben gemäss Verordnung über die Anpassung von Regierungsverordnungen an das
+Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5034; am 1. Januar 2007 in Kraft getreten.
 
 23
 
+Einfügung gemäss RB vom 2. Juli 1996; am 15. Juli 1996 in Kraft getreten
+
+24
+
+Neue Artikelnummer gemäss RB vom 2. Juli 1996; am 15. Juli 1996 in Kraft getreten; vormals Art. 16
+
+25
+
 Fassung gemäss RB vom 14. November 2000
+
+26
+
+Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen an das
+Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5034; am 1. Januar 2007 in Kraft getreten.
+
+27
+
+Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen an das
+Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5034; am 1. Januar 2007 in Kraft getreten.
+
+28
+
+Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen an das
+Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5034; am 1. Januar 2007 in Kraft getreten.
+
+29
+
+Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen an das
+Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5034; am 1. Januar 2007 in Kraft getreten.
