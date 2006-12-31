@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "262.1"
 title: "Gesetz über den Zivilprozess"
 lang: "de"
-version: "2004-12-01"
-source: "https://www.lexfind.ch/tolv/67062/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/67065/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13054"
 format: "pdf"
 ---
@@ -1030,10 +1030,10 @@ Nachlassstundung verlangt hat;
 wenn auf sie provisorische oder definitive inländische oder ausländische Verlustscheine oder Pfandausfallscheine
 bestehen oder wenn sie sonst als zahlungsunfähig erscheint;
 
-4.
+4. 17
 
-wenn sie aus einem erledigten und nicht mehr weiterziehbaren Verfahren vor einer nidwaldnerischen Gerichts- oder
-Verwaltungsbehörde Kosten oder Bussen schuldet;
+wenn sie aus einem rechtskräftig erledigten Verfahren vor einer Nidwaldner Gerichts- oder Verwaltungsbehörde
+amtliche Kosten, Geldstrafen oder Bussen schuldet;
 
 5.
 
@@ -1189,6 +1189,7 @@ Auszüge und Abschriften
 Auszüge und Abschriften aus den Gerichtsakten sind von der Gerichtsschreiberin oder vom Gerichtsschreiber zu
 unterzeichnen und mit dem Amtsstempel der Gerichtskanzlei zu versehen; die Ausstellung erfolgt gegen eine Gebühr
 sowie Vergütung der Kosten.
+
 K.
 
 Eingaben an die Gerichte
@@ -1274,8 +1275,8 @@ das Datum des Eingangs des Rechtsbegehrens, der Vorladung und der Vermittlungsve
 3.
 
 das klägerische Rechtsbegehren und die Erklärung der beklagten Partei über Bestreitung, gänzliche oder teilweise
-Anerkennung der Klage;
 
+Anerkennung der Klage;
 4.
 
 ein allfälliges Widerklagebegehren;
@@ -1313,7 +1314,7 @@ Art. 115
 4. Weisungsschein
 
 1 Können sich die Parteien nicht einigen oder erscheint die beklagte Partei nicht und übersteigt der Streitgegenstand
-den Wert von Fr. 300.-, stellt das Friedensrichteramt der Klägerschaft auf deren Verlangen einen Weisungsschein in
+den Wert von Fr. 300.–, stellt das Friedensrichteramt der Klägerschaft auf deren Verlangen einen Weisungsschein in
 Form einer Protokollabschrift aus.
 2 Wird binnen 60 Tagen von der Vermittlungsverhandlung beziehungsweise vom Ablauf der für den endgültigen
 Schluss des Protokolls angesetzten Frist die Klage nicht eingereicht, erlischt der Weisungsschein, sofern nicht die
@@ -1323,7 +1324,7 @@ Art. 116
 
 Urteil
 
-1 Übersteigt der Streitwert Fr. 300.- nicht und können sich die Parteien nicht einigen oder erscheint die beklagte Partei
+1 Übersteigt der Streitwert Fr. 300.– nicht und können sich die Parteien nicht einigen oder erscheint die beklagte Partei
 nicht, hat das Friedensrichteramt den Streit endgültig zu entscheiden.
 2 Das Friedensrichteramt hat für die Beweisführung eine zweite Verhandlung nur dann anzusetzen, wenn dies für die
 Beurteilung nötig erscheint.
@@ -1370,8 +1371,8 @@ Hauptverfahren
 1 Das Verfahren ist im Übrigen in der Regel mündlich.
 2 Zur mündlichen Verhandlung haben die Parteien ihre Urkunden mitzubringen, sofern sie diese nicht bereits im
 Vorverfahren eingereicht haben.
-3 Liegt eine Streitsache nicht spruchreif vor, kann das Kantonsgerichtspräsidium von sich aus oder auf Antrag einer
 
+3 Liegt eine Streitsache nicht spruchreif vor, kann das Kantonsgerichtspräsidium von sich aus oder auf Antrag einer
 Partei Beweisergänzungen anordnen und weitere Verhandlungen ansetzen.
 4 Für die Verhandlung und das Beweisverfahren sind Art. 123 f., Art. 131 ff. und Art. 138 ff. sinngemäss anzuwenden.
 
@@ -1561,7 +1562,7 @@ Beweisentscheid
 
 Vorverfahren anordnen.
 2 Sie kann die erheblich scheinenden Beweise abnehmen.
-3 Sie kann eine Beweisführung erlassen, in welcher anzugeben ist, über welche Tatsachen, durch welche Partei und
+3 Sie kann eine Beweisverfügung erlassen, in welcher anzugeben ist, über welche Tatsachen, durch welche Partei und
 mit welchen Beweismitteln der Beweis zu führen ist; dieser unterliegt der Überprüfung des Gerichtes im Hauptverfahren.
 4 Die Beweisführung wird auf die Verhandlung vor Gericht verschoben, wenn die unmittelbare Wahrnehmung durch
 das Gericht aus besonderen Gründen geboten ist.
@@ -1836,7 +1837,7 @@ die Zeugnispflicht im Rahmen der Gesetzgebung verfügt.
 
 Art. 153
 
-3. nicht als Zeuginnen oder Zeugen einzuvernehmen-de Personen
+3. nicht als Zeuginnen oder Zeugen einzuvernehmende Personen
 
 1 In Sachen einer juristischen Person dürfen deren Organe, in Sachen einer Kollektiv- oder Kommanditgesellschaft
 deren Gesellschafterinnen oder Gesellschafter und im Prozess der Konkursmasse die Gemeinschuldnerin oder der
@@ -1852,9 +1853,9 @@ Art. 154
 1 Erscheint eine Zeugin oder ein Zeuge auf die erlassene Vorladung ohne zureichende Gründe nicht oder zu spät, ist
 sie beziehungsweise er zum Ersatz der verursachten Gerichtskosten und des Schadens der Parteien zu verurteilen und
 kann nach ergangener Androhung polizeilich vorgeführt werden.
-2 Verweigert eine Zeugin oder ein Zeuge zu Unrecht das Zeugnis, wird sie beziehungsweise er, nach ergangener
+2 Verweigert eine Zeugin oder ein Zeuge zu Unrecht das Zeugnis, wird sie beziehungsweise er nach ergangener
 Androhung, mit einer Ordnungsstrafe gemäss Art. 62 Gerichtsgesetz 2 belegt; wird die Weigerung fortgesetzt, wird die
-Zeugin oder der Zeuge dem Strafgericht zur Bestrafung wegen Ungehorsams gemäss Art. 292 StGB 8 überwiesen.
+Zeugin oder der Zeuge wegen Ungehorsams gemäss Art. 292 StGB 8 angezeigt. 17
 3 Die zivilrechtliche Schadenersatzpflicht der Zeugin oder des Zeugen gegenüber der beweisführenden Partei bleibt
 vorbehalten.
 
@@ -2495,10 +2496,10 @@ Art. 214
 Entscheide im Befehlsverfahren bleiben in Kraft, bis sie durch die zuständige Behörde aufgehoben oder sistiert sind.
 Art. 215
 
-4. Folgen des Ungehorsams
+4. Folgen des Ungehorsams 17
 
 Das Kantonsgerichtspräsidium kann die im Befehlsverfahren gefällten Entscheide mit der Androhung verbinden, dass
-deren Übertretung auf Antrag mit Haft bis 10 Tage oder Busse bis Fr. 500.- bestraft wird.
+deren Übertretung auf Antrag mit Busse bis Fr. 1‘000.– bestraft wird.
 Art. 216
 
 5. Rechtsmittel
@@ -2530,8 +2531,8 @@ polizeiliche Hilfe.
 2 Bevor es zu einem Zwangsmittel greift, ist dieses der betroffenen Person anzudrohen unter Einräumung einer
 angemessenen Frist für die Erfüllung.
 3 Die Ersatzvornahme und die Anforderung polizeilicher Hilfe richten sich sinngemäss nach den Paragraphen 130 und
-
 131 der Verwaltungsrechtspflegeverordnung 10 .
+
 D.
 
 Beweissicherung
@@ -2717,8 +2718,7 @@ Art. 234
 
 Anwendung des Konkordates
 
-Für die Schiedsgerichtsbarkeit findet das Konkordat über die Schieds-gerichtsbarkeit 11 vom 27. März 1969
-Anwendung.
+Für die Schiedsgerichtsbarkeit findet das Konkordat über die Schiedsgerichtsbarkeit 11 vom 27. März 1969 Anwendung.
 Art. 235
 
 Zuständige Behörde
@@ -2732,6 +2732,7 @@ für die in Art. 3 Abs. 2 Buchstaben a-e und g des Konkordates 11 umschriebenen 
 2.
 
 zum Erlass von Verfügungen und Entscheiden gemäss Art. 179, 180, 183, 184, 185 und 193 des Bundesgesetzes
+
 über das Internationale Privatrecht 12 .
 2 Die Kassationsabteilung des Obergerichtes ist zuständig:
 
@@ -3226,3 +3227,7 @@ Fassung gemäss Landratsbeschluss vom 24. Oktober 2001, A 2001, 1473, A 2002, 6;
 16
 
 Fassung gemäss Landratsbeschluss vom 4. Februar 2004, A 2004, 245, 2035; in Kraft seit 1. Dezember 2004
+
+17
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
