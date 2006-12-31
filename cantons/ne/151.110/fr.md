@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "151.110"
 title: "Loi sur la haute surveillance de la gestion du Tribunal cantonal et l'exercice des autres compétences du Grand Conseil en matière judiciaire"
 lang: "fr"
-version: "2004-03-24"
-source: "https://www.lexfind.ch/tolv/55024/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/55026/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10355"
 format: "pdf"
 ---
@@ -15,10 +15,14 @@ janvier
 2004
 
 Loi
-sur la haute surveillance de la gestion du Tribunal
-cantonal
+sur la haute surveillance
+de la gestion du Tribunal cantonal
 et l'exercice des autres compétences du Grand Conseil
 en matière judiciaire (loi sur la haute surveillance, LHS)
+
+Etat au
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 55, 59, 60, 61, alinéa 1, lettres g et h, et 84 de la Constitution
@@ -116,7 +120,7 @@ sur la base du rapport que celui-ci adresse chaque année au Grand Conseil.
 2. Autres moyens
 de contrôle
 
-Art. 7
+Art. 72)
 
 2
 
@@ -127,10 +131,11 @@ une fois par année en ses locaux.
 La commission peut en outre:
 
 a) entendre les magistrat-e-s du Tribunal cantonal et son personnel;
-b) faire procéder par le service de l'inspection des finances de l'Etat à un audit,
-partiel ou total, du Tribunal cantonal;
+b) faire procéder par le contrôle cantonal des finances à un audit, partiel ou
+total, du Tribunal cantonal;
 c) prendre d'autres mesures qu'elle juge indispensables pour remplir sa
 mission.
+
 Information
 
 Art. 8 1La commission peut exiger des services de l'administration, par
@@ -152,10 +157,14 @@ particuliers de la gestion du Tribunal cantonal.
 
 Echanges de vue
 
-2
-
 Art. 10 La commission organise avec le Tribunal cantonal des échanges de
 vue sur des questions d'actualité concernant l'autorité judiciaire.
+
+2)
+
+2
+
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 79)
 
 151.110
 Plaintes
@@ -421,7 +430,7 @@ d'organisation
 du Grand
 Conseil (OGC)
 
-Art. 33 La loi d'organisation du Grand Conseil (OGC), du 22 mars 19932), est
+Art. 33 La loi d'organisation du Grand Conseil (OGC), du 22 mars 19933), est
 modifiée comme suit:
 
 2. Loi
@@ -430,7 +439,7 @@ judiciaire
 neuchâteloise
 (OJN)
 
-Art. 34 La loi d'organisation judiciaire neuchâteloise (OJN), du 27 juin 19797),
+Art. 34 La loi d'organisation judiciaire neuchâteloise (OJN), du 27 juin 19798),
 est modifiée comme suit:
 
 Référendum
@@ -443,14 +452,14 @@ et promulgation
 
 Art. 36
 
-Art. 5a, al. 1, 2 et 3 3)
-Art. 19, ch. 5 4)
-Art. 21b 5)
-Art. 121, al. 2 6)
+Art. 5a, al. 1, 2 et 3 4)
+Art. 19, ch. 5 5)
+Art. 21b 6)
+Art. 121, al. 2 7)
 Art. 126 – Abrogé
 
-TITRE II 8)
-Art. 25, al. 1 9)
+TITRE II 9)
+Art. 25, al. 1 10)
 Art. 44f – Abrogé
 
 1
@@ -464,22 +473,22 @@ Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 Loi promulguée par le Conseil d'Etat le 24 mars 2004.
 L'entrée en vigueur est immédiate.
 
-2)
 3)
-4)
-5)
-6)
-7)
-8)
-9)
-
-6
 
 RSN 151.10
 Texte inséré dans ladite loi
+5)
 Texte inséré dans ladite loi
+6)
 Texte inséré dans ladite loi
+7)
 Texte inséré dans ladite loi
+8)
 RSN 161.1
+9)
 Titre inséré dans ladite loi
+10)
 Texte inséré dans ladite loi
+4)
+
+6
