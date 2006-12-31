@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "806"
 title: "Verordnung über die Berufe der Gesundheitspflege"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/59016/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/59019/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11176"
 format: "pdf"
 ---
@@ -158,6 +158,7 @@ Verordnung genannten Berufs erfassen.
 Vorbehalten bleiben Berufsbezeichnungen, die nach dem Berufsbildungsrecht zugelassen sind.
 
 II. Besondere Bestimmungen für einzelne Berufe
+
 1. Augenoptiker
 
 § 12
@@ -488,7 +489,10 @@ Paragraphen erfüllen, nachweist.
 
 8. Logopäden 10
 
-§ 30a 11 Bewilligung
+§ 30a 11
+
+Bewilligung
+
 Eine Bewilligung erhält, wer die in Artikel 50 der Verordnung über die Krankenversicherung vom 27. Juni
 1995 12 genannten Voraussetzungen erfüllt.
 
@@ -599,15 +603,17 @@ e.
 darf keine Werbung unter Hinweis auf Tätigkeiten im Sinn von Unterabsatz a machen.
 
 IV. Schlussbestimmungen
-§ 38
+§ 38 15a
 
 Strafbestimmungen
 
 Wer vorsätzlich oder fahrlässig die §§ 3, 5 Absatz 2, 6, 7, 8, 9, 10, 11, 13, 21, 22 Absätze 1 bis 3, 23, 24
 Absatz 1 Satz 2 und 37 dieser Verordnung übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit
-nicht besondere Strafbestimmungen anwendbar sind, mit Haft oder Busse bestraft. Beide Strafen können
-miteinander verbunden werden.
-§ 38a 16 Übergangsbestimmungen zu der Änderung vom 12. Dezember 1995
+nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft.
+§ 38a 16
+
+Übergangsbestimmungen zu der Änderung vom 12. Dezember 1995
+
 Die vor dem Inkrafttreten der Änderung erteilten Praxisbewilligungen an Krankenschwestern,
 Krankenpfleger, Physiotherapeuten, Heilgymnasten und Masseure bleiben gültig.
 1
@@ -621,9 +627,9 @@ tätig sein konnten.
 Logopäden, welche die Voraussetzungen von § 30a nur teilweise erfüllen, aber vor dem Inkrafttreten der
 Änderung ihre Ausbildung abgeschlossen und ihren Beruf fachlich selbständig und gewerbsmässig ausgeübt
 haben, erhalten eine Praxisbewilligung, wenn sie innert vier Jahren seit Inkrafttreten der Änderung das
+Gesuch um Erteilung einer Praxisbewilligung gestellt haben.
 3
 
-Gesuch um Erteilung einer Praxisbewilligung gestellt haben.
 § 39
 
 Aufhebung bisherigen Rechts
@@ -661,3 +667,113 @@ Luzern, 17. Dezember 1985
 Im Namen des Regierungsrates
 Der Schultheiss: Kennel
 Der Staatsschreiber: Schwegler
+
+* G 1985 203
+1 SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+2 Fassung des Ingresses gemäss Änderung vom 23. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 539).
+3 Aufgehoben durch Änderung vom 23. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 539).
+4 Aufgehoben durch Änderung vom 12. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 495).
+5 Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde in den §§
+4, 5, 20, 21, 24–29, 36 die Bezeichnung «Sanitätsdeparte-ment» durch «Gesundheits- und Sozialdepartement» ersetzt.
+6 Eingefügt durch Änderung vom 12. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 495).
+7 Eingefügt durch Änderung vom 12. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 495).
+8 Aufgehoben durch Änderung vom 23. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 539).
+9 Fassung gemäss Änderung vom 12. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 495).
+10 Eingefügt durch Änderung vom 12. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 495).
+11 Eingefügt durch Änderung vom 12. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 495).
+12 SR 832.102
+13 SR 832.102
+14 Fassung gemäss Änderung vom 12. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 495).
+15 Fassung gemäss Änderung vom 12. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 495).
+15a Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
+16 Eingefügt durch Änderung vom 12. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 495).
+17 V X 48
+18 V XIV 892
+19 V XIII 783
+20 V X 566
+21 G 1975 22
+22 V XIII 822
+23 V XII 467
+24 V XIV 666
+
+Tabelle der Änderungen der Verordnung über die Berufe der Gesundheitspflege vom 17. Dezember 1985 (G 1985 203)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+12. 12. 95
+
+—
+
+G 1995 495
+
+geändert
+eingefügt
+
+2.
+
+Änderung
+
+15. 4. 03
+
+—
+
+G 2003 84
+
+3.
+
+Änderung
+
+23. 11. 04
+
+—
+
+G 2004 539
+
+4.
+
+Änderung
+
+12. 12. 06
+
+—
+
+G 2006 451
+
+Ingress; §§ 2, 30–32
+Titel vor § 24a; § 24a;
+Titel vor § 30a;
+§§ 30a, 38a
+Ingress; § 1
+§ 28a
+§ 28a
+Ingress; § 1
+§ 38
+
+1
+
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
