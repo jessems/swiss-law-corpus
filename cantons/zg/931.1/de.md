@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "931.1"
 title: "Einführungsgesetz zum Bundesgesetz über den Wald"
 lang: "de"
-version: "2000-10-14"
-source: "https://www.lexfind.ch/tolv/105795/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/105799/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20178"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ BGS 111.1
 2)
 
 1
-1. 1. 2001 - 15
+2. A. – 1. 1. 2007 – 0
 
 931.1
 3
@@ -105,21 +105,22 @@ die Einwohnergemeinde die festgestellten Waldgrenzen in ihre Bauzonenpläne ein.
 §6
 Bauten und Anlagen im Wald
 1
-Forstliche Bauten und Anlagen werden von der Direktion des Innern bewilligt, wenn sie für die Waldbewirtschaftung oder zum Schutz vor Naturereignissen notwendig und zweckmässig sind und ihrer Errichtung keine
+Forstliche Bauten und Anlagen werden von der Direktion des Innern
+bewilligt, wenn sie für die Waldbewirtschaftung oder zum Schutz vor Naturereignissen notwendig und zweckmässig sind und ihrer Errichtung keine
 überwiegenden öffentlichen Interessen entgegenstehen.
 2
 Nichtforstlichen Kleinbauten und -anlagen wird nur zugestimmt, wenn
 ein öffentliches Interesse daran besteht und sie sowohl bei der Errichtung als
 auch bei der Benützung mit dem Wald als naturnahe Lebensgemeinschaft vereinbar sind.
 3
-Im übrigen gelten die Vorschriften des Planungs- und Baugesetzes1).
+Im Übrigen gelten die Vorschriften des Planungs- und Baugesetzes1).
 
 1)
 
 BGS 721.11
 
 3
-1. 1. 2001 - 15
+2. A. – 1. 1. 2007 – 0
 
 931.1
 3. Abschnitt
@@ -163,7 +164,8 @@ Befahren von Waldstrassen mit Motorfahrzeugen
 Über die bundesrechtlich geordneten Ausnahmen hinaus dürfen nichtöffentliche Strassen im Wald mit Motorfahrzeugen nur befahren werden:
 a) wenn es zur Land- und Alpbewirtschaftung notwendig ist;
 b) nach Massgabe der Fischerei- und der Jagdgesetzgebung;
-c) zum Unterhalt von Energiegewinnungsanlagen, von Ver- und Entsorgungseinrichtungen sowie von Gewässern;
+c) zum Unterhalt von Energiegewinnungsanlagen, von Versorgungs- und
+Entsorgungseinrichtungen sowie von Gewässern;
 d) zwecks Zufahrt zu einem bebauten Grundstück nach Massgabe einer entsprechenden privaten Berechtigung, wenn keine andere Strassenerschliessung besteht.
 2
 Im Einzelfall können weitere Ausnahmen bewilligt werden, wenn überwiegende Interessen dies rechtfertigen.
@@ -187,7 +189,7 @@ das Amt für Fischerei und Jagd sowie allfällige weitere betroffene Amtsstellen
 Die Zustimmung der Waldeigentumsberechtigten bleibt für alle Veranstaltungen vorbehalten.
 
 5
-1. 1. 2001 - 15
+2. A. – 1. 1. 2007 – 0
 
 931.1
 5. Abschnitt
@@ -266,7 +268,7 @@ sie in ihren Waldungen feststellen, unverzüglich den Forstbehörden.
 Die Forstbehörden ordnen die notwendigen forstlichen Schadenverhütungs- oder -behebungsmassnahmen an und überwachen die Durchführung.
 Sie können die Massnahmen auch selber durchführen.
 7
-1. 1. 2001 - 15
+2. A. – 1. 1. 2007 – 0
 
 931.1
 3
@@ -351,7 +353,7 @@ der Kanton eine angemessene Walderschliessung und unterstützt Strukturverbesser
 BGS 432.1
 
 9
-1. 1. 2001 - 15
+2. A. – 1. 1. 2007 – 0
 
 931.1
 2
@@ -422,10 +424,10 @@ f) wirtschaftliche Leistungsfähigkeit des Beitragsempfängers oder der Beitrags
 Die Direktion des Innern erlässt Bewertungsrichtlinien und kann Pauschalansätze festlegen.
 3
 Die Vorschriften der Bundesgesetzgebung über die Beitragsbemessung,
-die Ausrichtung der Beiträge sowie die Folgen von Nichterfüllung, mangelhafter Erfüllung und Zweckentfremdung sind im übrigen sinngemäss anwendbar.
+die Ausrichtung der Beiträge sowie die Folgen von Nichterfüllung, mangelhafter Erfüllung und Zweckentfremdung sind im Übrigen sinngemäss anwendbar.
 
 11
-1. 1. 2001 - 15
+2. A. – 1. 1. 2007 – 0
 
 931.1
 7. Abschnitt
@@ -459,7 +461,7 @@ Fr. 200 000.– nicht übersteigt, sichert die Direktion des Innern diesen zu;1)
 
 1)
 
-Fassung gemäss § 4 Bst. f) Änderung der DelV vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 2000.
+Fassung gemäss § 4 Bst. f Änderung der DelV vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 2000.
 
 12
 
@@ -491,7 +493,8 @@ Vermehrungsgut», «forstlicher Pflanzenschutz» und «Verwendung umweltgefährd
 3
 Das Kantonsforstamt erstellt ein Pflichtenheft für den Forstdienst. Es
 kann forsttechnische Weisungen erlassen.
-4Das Kantonsforstamt betreut die kantonseigenen Waldungen. Es kann
+4
+Das Kantonsforstamt betreut die kantonseigenen Waldungen. Es kann
 die betriebliche Infrastruktur auf privatrechtlicher Grundlage Dritten zur Verfügung stellen.
 § 31
 Aufgaben der Revierforstleute
@@ -499,7 +502,7 @@ Aufgaben der Revierforstleute
 Die Revierforstleute vollziehen die Waldgesetzgebung unmittelbar vor
 Ort. Insbesondere
 13
-1. 1. 2001 - 15
+2. A. – 1. 1. 2007 – 0
 
 931.1
 a) beraten sie die Waldeigentumsberechtigten bei der Waldpflege, der Waldnutzung, der Organisation und der Durchführung von Waldarbeiten, beim
@@ -531,14 +534,14 @@ Strafbestimmung
 Wer gestützt auf § 9 Abs. 3 dieses Gesetzes erlassene Einschränkungen
 oder Verbote übertritt oder gegen die Melde- oder Bewilligungspflicht nach
 § 11 dieses Gesetzes verstösst, wird gemäss § 8 des Polizeistrafgesetzes mit
-Haft oder Busse bestraft2). Vorbehalten bleibt die ausschliessliche Anwendbarkeit bundesrechtlicher Strafbestimmungen.
+Busse bestraft2). Vorbehalten bleibt die ausschliessliche Anwendbarkeit bundesrechtlicher Strafbestimmungen.
 2
 Die fahrlässige Tatbegehung ist strafbar.
 1)
 2)
 
 BGS 721.11
-BGS 311.1
+BGS 311.1; Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
 
 14
 
@@ -548,17 +551,13 @@ Schlussbestimmungen
 § 34
 Aufhebung bisherigen Rechts
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
-a) Paragraph 137 Bst. b des Gesetzes betreffend die Einführung des schweizerischen Zivilgesetzbuches für den Kanton Zug vom 17. August 19111);
+a) § 137 Bst. b des Gesetzes betreffend die Einführung des schweizerischen
+Zivilgesetzbuches für den Kanton Zug vom 17.August 19111);
 b) das Forstgesetz für den Kanton Zug vom 16. Januar 19082).
 § 35
 Änderung bisherigen Rechts
 Das Gesetz über die Jagd und den Schutz wildlebender Säugetiere und
 Vögel vom 25. Oktober 19903) wird wie folgt geändert:
-§ 28 Abs. 2
-Das Amt für Fischerei und Jagd reguliert den Wildbestand so, dass er für die Landwirtschaft tragbar ist und die Erhaltung des Waldes, insbesondere seine natürliche Verjüngung mit
-standortgerechten Baumarten, ohne Schutzmassnahmen gewährleistet werden kann. Das Kantonsforstamt ist vorgängig anzuhören.
-2
-
 § 36
 Inkrafttreten
 Dieses Gesetz tritt unter Vorbehalt des Referendums gemäss § 34 der Kantonsverfassung und der Genehmigung durch den Bund am 1. April 1999 in
@@ -567,11 +566,11 @@ Kraft.
 Vom Bund genehmigt am 8. März 1999
 
 BGS 211.1
-GS 9, 294 (aBGS III, 611)
+GS 9, 294 (a.BGS III, 611)
 3)
-BGS 932.1
+Die Änderung ist im entsprechenden Erlass publiziert und wird hier nicht abgedruckt.
 1)
 2)
 
 15
-1. 1. 2001 - 15
+2. A. – 1. 1. 2007 – 0
