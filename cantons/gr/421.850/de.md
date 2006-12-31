@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.850"
 title: "Verordnung über die Schulzahnpflege"
 lang: "de"
-version: "2002-05-21"
-source: "https://www.lexfind.ch/tolv/47493/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/47494/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8920"
 format: "pdf"
 ---
@@ -14,9 +14,11 @@ Gestützt auf Art. 6 des Kindergartengesetzes vom 17. Mai 1992, 1 Art. 9 des Sch
 und Art. 5 des Behindertengesetzes vom 18. Februar 1979 3
 von der Regierung erlassen am 5. September 1995
 I.
-Art.
 
 Allgemeines
+
+Art.
+
 1
 
 Geltungsbereich
@@ -69,8 +71,8 @@ Art.
 
 Kantonale Schulzahnpflegekommission
 
-Das Justiz-, Polizei- und Sanitätsdepartement setzt zur Einführung und Überwachung der Schulzahnpflege und zur
-Begutachtung von Fachfragen eine beratende Kommission ein.
+Das Departement für Justiz, Sicherheit und Gesundheit setzt zur Einführung und Überwachung der Schulzahnpflege und
+zur Begutachtung von Fachfragen eine beratende Kommission ein.
 Art.
 
 5
@@ -94,11 +96,13 @@ Schulzahnpflege-Helfer
 1 In der Regel ist für jeden Kindergarten bzw. für jedes Schulhaus mindestens eine Kindergärtnerin bzw. eine Lehrkraft
 
 als Helfer für die Schulzahnpflege zu bestimmen.
-2 Der Helfer sorgt dafür, dass die Kinder des ihm zugeteilten Kindergartens bzw. Schulhauses nach den Weisungen des
+2
 
-Schulzahnarztes oder des Justiz-, Polizei- und Sanitätsdepartementes über richtige Ernährung und Zahnpflege
-aufgeklärt werden, organisiert die Kontrolluntersuchungen im Benehmen mit dem Schulzahnarzt und erstattet den
-zuständigen Organen der Kindergärten und Schulen Bericht über die Durchführung der Schulzahnpflege.
+5 Der Helfer sorgt dafür, dass die Kinder des ihm zugeteilten Kindergartens bzw. Schulhauses nach den Weisungen
+
+des Schulzahnarztes oder des Departementes für Justiz, Sicherheit und Gesundheit über richtige Ernährung und
+Zahnpflege aufgeklärt werden, organisiert die Kontrolluntersuchungen im Benehmen mit dem Schulzahnarzt und
+erstattet den zuständigen Organen der Kindergärten und Schulen Bericht über die Durchführung der Schulzahnpflege.
 Art.
 
 7
@@ -123,13 +127,13 @@ Untersuchung
 1 Der Schulzahnarzt untersucht das Gebiss der Schüler einmal jährlich. Die Untersuchung ist obligatorisch.
 2
 
-5 Die zuständigen Organe der Schulen können den Eltern gestatten, die obligatorische Untersuchung auf eigene
+6 Die zuständigen Organe der Schulen können den Eltern gestatten, die obligatorische Untersuchung auf eigene
 
 Kosten durch den Privatzahnarzt vornehmen zu lassen. Die Trägerschaft hat diesfalls sicherzustellen, dass die jährliche
 Untersuchung bis zum Ende des Schuljahres vorgenommen wird.
 3
 
-6 Im Kindergarten findet eine Untersuchung in dem der Einschulung vorausgehenden Kindergartenjahr statt. Die
+7 Im Kindergarten findet eine Untersuchung in dem der Einschulung vorausgehenden Kindergartenjahr statt. Die
 
 Untersuchung ist für Kinder obligatorisch, welche während des Kindergartenbesuches nicht bereits privatzahnärztlich
 untersucht worden sind.
@@ -194,12 +198,12 @@ Der Kanton kann die Kosten der von ihm veranlassten besonderen Prophylaxe-Aktion
 übernehmen.
 Art.
 
-15
+15 8
 
 Reglemente, Verträge
 
 Reglemente über die Schulzahnpflege und Verträge mit Schulzahnärzten sind von den Trägerschaften in je einer
-Ausfertigung dem Justiz-, Polizei- und Sanitätsdepartement zuzustellen.
+Ausfertigung dem Gesundheitsamt zuzustellen.
 V.
 
 Schlussbestimmungen
@@ -213,7 +217,7 @@ Inkrafttreten
 1 Diese Verordnung tritt auf den 1. September 1995 in Kraft und findet erstmals für das Kindergartenjahr bzw. das
 
 Schuljahr 1995/96 Anwendung.
-2 Die Verordnung über die Schulzahnpflege vom 18. Dezember 1990 7 wird damit aufgehoben.
+2 Die Verordnung über die Schulzahnpflege vom 18. Dezember 1990 9 wird damit aufgehoben.
 
 Endnoten
 1
@@ -230,17 +234,24 @@ BR 440.000
 
 4
 
-Fassung gemäss Revision durch Art. 1 Ziff. 5 der Verordnung über die Entlastung der Regierung vom 12. März 1996;
-AGS 1996, 3568; auf den 1. April 1996 in Kraft getreten
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4286; am 1. Januar 2007 in Kraft getreten
 
 5
 
-Fassung gemäss RB vom 21. Mai 2002
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4286; am 1. Januar 2007 in Kraft getreten
 
 6
 
-Einfügung gemäss RB vom 21. Mai 2002
+Fassung gemäss RB vom 21. Mai 2002
 
 7
+
+Einfügung gemäss RB vom 21. Mai 2002
+
+8
+
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4286; am 1. Januar 2007 in Kraft getreten
+
+9
 
 AGS 1990, 2429 und AGS 1991, 2485
