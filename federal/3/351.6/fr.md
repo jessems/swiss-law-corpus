@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/237"
 title: "Loi fédérale du 22 juin 2001 sur la coopération avec la Cour pénale internationale (LCPI)"
 short: "LCPI"
 lang: "fr"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/237/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-237-20040401-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/237/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-237-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la coopération avec la Cour pénale internationale
 351.6
 
 (LCPI)
-du 22 juin 2001 (Etat le 22 juillet 2003)
+du 22 juin 2001 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 123, al. 1, de la Constitution1,
@@ -193,8 +193,7 @@ Détermination de la compétence
 1 Lorsque la Cour revendique la compétence de mener une procédure, le service
 
 central peut, en accord avec l’autorité compétente pour mener la procédure en
-Suisse, faire valoir la compétence de la juridiction suisse au sens de l’art. 18 du
-Statut8 ou, au besoin, contester la compétence de la Cour selon l’art. 19 du Statut.
+Suisse, faire valoir la compétence de la juridiction suisse au sens de l’art. 18 du Statut8 ou, au besoin, contester la compétence de la Cour selon l’art. 19 du Statut.
 2 Si le service central ne conteste pas la compétence de la Cour ou si celle-ci, à
 
 l’issue de son propre examen de l’affaire, parvient à la conclusion qu’elle est compétente, tous les documents relatifs à la procédure en Suisse sont transmis à la Cour.
@@ -459,9 +458,9 @@ c.
 
 les motifs de la détention.
 
-2 La demande d’arrestation et de remise d’une personne qui a déjà été reconnue
+2 La demande d’arrestation et de remise d’une personne qui a déjà été reconnue cou-
 
-coupable contient:
+pable contient:
 a.
 
 une copie du mandat d’arrêt;
@@ -570,9 +569,9 @@ dans l’affirmative, de quels motifs elle se prévaut; son défenseur peut part
 cette audition.
 4 Le mandat d’arrêt aux fins de remise peut faire l’objet d’un recours au Tribunal
 
-pénal fédéral dans un délai de dix jours à compter de la notification écrite.15 Les
-art. 214 et suivants de la loi fédérale du 15 juin 1934 sur la procédure pénale16 sont
-applicables par analogie.
+pénal fédéral dans un délai de dix jours à compter de la notification écrite.15 Le
+recours n’a pas d’effet suspensif à moins que la cour des plaintes ou son président
+l’ordonne.16
 Art. 20
 
 Détention aux fins de remise
@@ -585,7 +584,6 @@ procédure.
 la procédure lorsque les circonstances le justifient. La personne poursuivie peut en
 tout temps présenter une demande de mise en liberté. Avant de statuer, le service
 central avise la Cour et prend pleinement en considération les recommandations de
-celle-ci. La décision du service central peut faire l’objet d’un recours au Tribunal
 15
 16
 
@@ -593,15 +591,17 @@ celle-ci. La décision du service central peut faire l’objet d’un recours au
 
 Nouvelle teneur selon le ch. 14 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
 fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-RS 312.0
+Nouvelle teneur de la phrase selon le ch. 32 de l’annexe à la loi du 17 juin 2005 sur le
+Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 Coopération avec la Cour pénale internationale
 
 351.6
 
-pénal fédéral dans un délai de dix jours à compter de la notification écrite.17 Les
-art. 214 et suivants de la loi fédérale du 15 juin 1934 sur la procédure pénale18 sont
-applicables par analogie.
+celle-ci. La décision du service central peut faire l’objet d’un recours au Tribunal
+pénal fédéral dans un délai de dix jours à compter de la notification écrite.17 Le
+recours n’a pas d’effet suspensif à moins que la cour des plaintes ou son président
+l’ordonne.18
 3 Si la personne poursuivie se trouve déjà en détention provisoire ou purge une
 
 peine, le mandat d’arrêt aux fins de remise produit notamment, sous réserve
@@ -624,9 +624,9 @@ Art. 21
 
 Elargissement
 
-1 Faute de recevoir la demande de remise et les pièces justificatives, le service
+1 Faute de recevoir la demande de remise et les pièces justificatives, le service cen-
 
-central ordonne l’élargissement au plus tard 60 jours après l’arrestation.
+tral ordonne l’élargissement au plus tard 60 jours après l’arrestation.
 2 Si la personne poursuivie se trouve déjà en détention provisoire ou purge une
 
 peine, le délai prévu à l’al. 1 commence à courir au moment où l’incarcération a lieu
@@ -657,6 +657,18 @@ la remise et de la remise simplifiée; elle l’informe également de son droit:
 18
 19
 
+Nouvelle teneur de la phrase selon le ch. 14 de l’annexe à la LF du 4 oct. 2002 sur le
+Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+Nouvelle teneur de la phrase selon le ch. 32 de l’annexe à la loi du 17 juin 2005 sur le
+Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+RS 312.0
+
+9
+
+351.6
+
+Entraide judiciaire
+
 a.
 
 de contester la compétence de la Cour;
@@ -666,17 +678,6 @@ b.
 de se faire assister par un défenseur de son choix ou, si elle n’en a pas, de se
 faire désigner un défenseur d’office par le service central et, le cas échéant,
 de bénéficier de l’assistance judiciaire.
-
-Nouvelle teneur de la phrase selon le ch. 14 de l’annexe à la LF du 4 oct. 2002 sur le
-Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-RS 312.0
-RS 312.0
-
-9
-
-351.6
-
-Entraide judiciaire
 
 3 L’autorité chargée de l’exécution entend brièvement la personne poursuivie sur sa
 
@@ -709,9 +710,8 @@ saisis sont soumis à l’autorisation du service central.
 l’octroi de l’autorisation est ajourné jusqu’à ce que la Cour ait rendu sa décision.
 3 Si un tiers acquéreur de bonne foi, une autorité ou un lésé ayant sa résidence habi-
 
-tuelle en Suisse fait valoir des droits sur des objets ou valeurs saisis qui peuvent
-servir d’éléments de preuve, ces objets et valeurs ne sont transmis à la Cour que si
-cette dernière donne la garantie de les restituer gratuitement à l’issue de la procédure
+tuelle en Suisse fait valoir des droits sur des objets ou valeurs saisis qui peuvent servir d’éléments de preuve, ces objets et valeurs ne sont transmis à la Cour que si cette
+dernière donne la garantie de les restituer gratuitement à l’issue de la procédure
 devant elle.
 Art. 25
 
@@ -733,8 +733,9 @@ Transfèrement temporaire
 
 transfèrement temporaire de la personne poursuivie s’il a pu s’assurer en consultant
 la Cour:
-
 10
+
+Coopération avec la Cour pénale internationale
 
 a.
 
@@ -744,15 +745,13 @@ b.
 
 qu’elle restera en détention durant cette période;
 
+351.6
+
 c.
 
 de la procédure à laquelle la durée de la détention sera imputée;
 
-Coopération avec la Cour pénale internationale
-
 d.
-
-351.6
 
 que la personne concernée sera renvoyée à l’issue de la procédure à la
 demande du service central.
@@ -810,6 +809,14 @@ b.
 le rassemblement d’éléments de preuve, y compris les dépositions, et la production d’éléments de preuve, y compris les expertises et les rapports dont la
 Cour a besoin;
 
+RS 0.312.1
+
+11
+
+351.6
+
+Entraide judiciaire
+
 c.
 
 l’interrogatoire de personnes faisant l’objet d’une enquête ou d’une poursuite pénale;
@@ -821,13 +828,6 @@ la notification de documents, y compris les pièces de procédure;
 e.
 
 le transfèrement temporaire de détenus au sens de l’art. 39;
-RS 0.312.1
-
-11
-
-351.6
-
-Entraide judiciaire
 
 f.
 
@@ -872,6 +872,11 @@ Art. 32
 Respect des règles de procédure indiquées par la Cour
 
 A la demande expresse de la Cour, les demandes sont exécutées en les formes requises par celle-ci, notamment:
+
+21
+
+12
+
 a.
 
 les déclarations des témoins et experts sont confirmées dans la forme prévue
@@ -891,7 +896,13 @@ d.
 les personnes qui participent à la procédure devant la Cour peuvent être
 autorisées à assister à l’exécution de la demande et à consulter le dossier.
 
+RS 0.312.1
+
+Coopération avec la Cour pénale internationale
+
 Art. 33
+
+351.6
 
 Transmission d’éléments de preuve à un autre Etat
 
@@ -900,18 +911,9 @@ de preuve que la Suisse lui a communiqués et requiert l’accord de cette derni
 service central:
 a.
 
-21
-
-12
-
 donne suite à la demande selon les dispositions du présent chapitre, si celleci a trait à une infraction qui relève de la compétence de la Cour;
-RS 0.312.1
-
-Coopération avec la Cour pénale internationale
 
 b.
-
-351.6
 
 mène une procédure conformément à la loi fédérale du 20 mars 1981 sur
 l’entraide internationale en matière pénale22, lorsqu’il s’agit d’un crime
@@ -952,6 +954,10 @@ Interrogatoire d’une personne soupçonnée de crime
 1 Lorsqu’il y a des motifs de croire qu’une personne a commis un crime relevant de
 
 la compétence de la Cour, cette personne a, en plus des droits prévus à l’art. 34:
+
+22
+23
+
 a.
 
 le droit d’être informée avant d’être interrogée qu’elle est soupçonnée
@@ -961,6 +967,15 @@ b.
 
 le droit de garder le silence, sans que cela soit pris en considération pour la
 détermination de sa culpabilité ou de son innocence;
+
+RS 351.1
+RS 0.312.1
+
+13
+
+351.6
+
+Entraide judiciaire
 
 c.
 
@@ -976,19 +991,7 @@ délibérément renoncé à son droit de se faire assister.
 2 Avant d’être interrogée, la personne soupçonnée doit être informée des droits
 
 qu’elle a en vertu de l’al. 1.
-
-22
-23
-
-RS 351.1
-RS 0.312.1
-
-13
-
-351.6
 Art. 36
-
-Entraide judiciaire
 
 Notification des actes de procédure
 
@@ -1030,7 +1033,18 @@ cause.
 
 détention et donner à la Suisse la garantie que cette personne sera renvoyée dès que
 le but du transfèrement aura été atteint.
+
+24
+
+14
+
+RS 0.312.1
+
+Coopération avec la Cour pénale internationale
+
 Art. 40
+
+351.6
 
 Transmission d’éléments de preuve
 
@@ -1046,26 +1060,14 @@ restituer gratuitement à l’issue de la procédure devant elle.
 
 temps qu’ils sont nécessaires à une procédure pénale pendante en Suisse si, après
 consultation, la Cour y consent.
-
-24
-
-14
-
-RS 0.312.1
-
-Coopération avec la Cour pénale internationale
-
 Art. 41
-
-351.6
 
 Transmission à des fins de confiscation, d’affectation au Fonds
 au profit des victimes ou de restitution
 
 1 A la demande de la Cour, les objets ou valeurs saisis à titre conservatoire peuvent
 
-lui être transmis en tout temps en vue de confiscation, d’affectation au Fonds au
-profit des victimes (art. 79 du Statut25) ou de restitution aux ayants droit.
+lui être transmis en tout temps en vue de confiscation, d’affectation au Fonds au profit des victimes (art. 79 du Statut25) ou de restitution aux ayants droit.
 2 Les objets ou valeurs visés à l’al. 1 comprennent:
 
 a.
@@ -1111,9 +1113,6 @@ sont susceptibles d’être confisqués en Suisse.
 
 sion de la transmission des objets ou valeurs à la Cour jusqu’à droit connu. Les
 objets ou valeurs litigieux ne peuvent être remis à l’ayant droit que:
-a. si la Cour y consent;
-b. si, dans le cas visé à l’al. 4, let. b, l’autorité y consent, ou
-c. si le bien-fondé de la prétention est reconnu par une autorité suisse.
 
 25
 
@@ -1122,8 +1121,15 @@ RS 0.312.1
 15
 
 351.6
+a.
+b.
+c.
 
 Entraide judiciaire
+
+si la Cour y consent;
+si, dans le cas visé à l’al. 4, let. b, l’autorité y consent, ou
+si le bien-fondé de la prétention est reconnu par une autorité suisse.
 
 Section 3
 
@@ -1187,18 +1193,18 @@ pourrait porter atteinte à la sécurité nationale, il en informe immédiatemen
 2 Dans les cas visés à l’al. 1, le département peut suspendre tout acte nécessaire à
 
 l’exécution de la demande.
-3 Sur proposition du département, le Conseil fédéral refuse la demande de coopéra-
-
-tion de la Cour, s’il estime que l’octroi de la coopération peut porter atteinte à la
-sécurité nationale.
 
 16
 
 Coopération avec la Cour pénale internationale
 
-Art. 45
-
 351.6
+
+3 Sur proposition du département, le Conseil fédéral refuse la demande de coopéra-
+
+tion de la Cour, s’il estime que l’octroi de la coopération peut porter atteinte à la
+sécurité nationale.
+Art. 45
 
 Notification des décisions
 
@@ -1258,12 +1264,6 @@ clôt la procédure sans rendre de décision de clôture.
 3 Si la transmission ne concerne qu’une partie des objets, documents, renseigne-
 
 ments ou valeurs requis, la procédure ordinaire se poursuit pour le surplus.
-Art. 48
-
-Décision de clôture
-
-Lorsque le service central estime avoir traité la demande en totalité ou en partie, il
-rend une décision motivée sur l’octroi et la portée de la coopération.
 
 26
 
@@ -1275,16 +1275,23 @@ RS 311.0
 
 Entraide judiciaire
 
+Art. 48
+
+Décision de clôture
+
+Lorsque le service central estime avoir traité la demande en totalité ou en partie, il
+rend une décision motivée sur l’octroi et la portée de la coopération.
+
 Section 4
 
 Voies de recours
 
-Art. 49
+Art. 4927
 
-Recours de droit administratif
+Recours au Tribunal pénal fédéral
 
-La décision de clôture du service central peut faire l’objet d’un recours de droit
-administratif au Tribunal fédéral.
+La décision de clôture du service central peut faire l’objet d’un recours devant la
+cour des plaintes du Tribunal pénal fédéral.
 Art. 50
 
 Qualité pour recourir
@@ -1316,7 +1323,7 @@ Motifs et délai de recours
 l’abus du pouvoir d’appréciation.
 2 Si le recourant fait valoir des motifs que la Cour est seule habilitée à apprécier en
 
-vertu des dispositions du Statut27, le service central transmet à la Cour le mémoire
+vertu des dispositions du Statut28, le service central transmet à la Cour le mémoire
 de recours, dans la mesure où celle-ci n’a pas encore statué.
 3 Le délai de recours contre la décision de clôture est de dix jours à compter de la
 
@@ -1329,19 +1336,27 @@ Art. 52
 Effet suspensif
 
 1 Le recours a un effet suspensif.
-2 En cas d’urgence au sens de l’art. 99, par. 2, du Statut28, le service central peut
-demander au Tribunal fédéral d’annuler l’effet suspensif.
-3 Le Tribunal fédéral peut assortir sa décision d’annuler l’effet suspensif de la condition prévue à l’art. 93, par. 8, let. b, du Statut.
+2 En cas d’urgence au sens de l’art. 99, par. 2, du Statut29, le service central peut demander au Tribunal pénal fédéral et au Tribunal fédéral de retirer l’effet suspensif.30
 
 27
 28
+29
 
 18
 
+Nouvelle teneur selon le ch. 32 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 RS 0.312.1
 RS 0.312.1
 
 Coopération avec la Cour pénale internationale
+
+351.6
+
+3 Si le Tribunal pénal fédéral et le Tribunal fédéral prononcent le retrait de l’effet
+
+suspensif, ils peuvent assortir leur décision de la condition prévue à l’art. 93, par. 8,
+let. b, du Statut.31
 
 Chapitre 5
 Section 1
@@ -1352,8 +1367,6 @@ Décisions pénales
 Art. 53
 
 Conditions
-
-351.6
 
 1 A la demande de la Cour, la Suisse peut prendre en charge l’exécution d’une déci-
 
@@ -1400,7 +1413,20 @@ l’un de ses membres de contrôler sur place les conditions de détention et de
 s’entretenir sans témoin avec le condamné.
 4 Les communications entre le condamné et la Cour sont confidentielles.
 
+30
+31
+
+Nouvelle teneur selon le ch. 32 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 32 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+
+19
+
+351.6
 Art. 56
+
+Entraide judiciaire
 
 Requêtes du condamné
 
@@ -1408,19 +1434,13 @@ Si le condamné dépose une demande de mise en liberté conditionnelle, un recou
 grâce ou un pourvoi en appel ou en révision, sa requête est transmise au service
 central. Celui-ci la communique immédiatement à la Cour, avec tous les documents
 pertinents.
-
-19
-
-351.6
 Art. 57
-
-Entraide judiciaire
 
 Frais
 
 1 Les frais liés au transport du condamné ainsi que les frais visés à l’art. 100, par. 1,
 
-let. c à e, du Statut29 sont à la charge de la Cour.
+let. c à e, du Statut32 sont à la charge de la Cour.
 2 La Confédération supporte les autres frais afférents à l’exécution de la peine. Les
 
 coûts de la détention sont calculés selon le barème convenu pour l’exécution des
@@ -1432,7 +1452,7 @@ Ordonnances de confiscation
 
 Art. 58
 L’art. 41 s’applique par analogie à l’exécution des ordonnances de confiscation,
-lorsque la Cour, en application des art. 75 ou 79 du Statut30, a déjà décidé d’affecter
+lorsque la Cour, en application des art. 75 ou 79 du Statut33, a déjà décidé d’affecter
 les objets ou valeurs et demande à la Suisse de procéder aux mesures d’exécution
 nécessaires.
 
@@ -1446,15 +1466,15 @@ Modification du droit en vigueur
 
 Le droit en vigueur est modifié comme suit:
 1. Loi fédérale du 20 mars 1981 sur l’entraide internationale
-en matière pénale31
+en matière pénale34
 Préambule
 ...
 Art. 1, al. 1, phrase introductive
 ...
 
-29
-30
-31
+32
+33
+34
 
 20
 
@@ -1468,7 +1488,7 @@ Coopération avec la Cour pénale internationale
 
 2. Arrêté fédéral du 21 décembre 1995 relatif à la coopération avec
 les tribunaux internationaux chargés de poursuivre les violations graves
-du droit international humanitaire32
+du droit international humanitaire35
 Préambule
 ...
 Art. 34, al. 4
@@ -1480,10 +1500,10 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er juillet 200233
+Date de l’entrée en vigueur: 1er juillet 200236
 
-32
-33
+35
+36
 
 RS 351.20. Les dispositions mentionnées ci-dessous sont insérées dans ledit arrêté.
 ACF du 4 fév. 2002 (RO 2002 1512).
