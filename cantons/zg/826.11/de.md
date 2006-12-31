@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "826.11"
 title: "Spitalgesetz"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/105966/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/105969/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20193"
 format: "pdf"
 ---
@@ -46,16 +46,16 @@ BGS 111.1
 SR 832.10
 
 1
-1. 1. 1999 - 9
+2. A. – 1. 1. 2007 – 0
 
 826.11
 Die stationäre Langzeitpflege schliesst ein:
-a) Altersheime mit Pflegeabteilungen
-b) Altersheime mit dezentraler Pflege
-c) Pflegeheime mit regionalem Leistungsprogramm
-d) Pflegewohnungen
+a) Altersheime mit Pflegeabteilungen,
+b) Altersheime mit dezentraler Pflege,
+c) Pflegeheime mit regionalem Leistungsprogramm,
+d) Pflegewohnungen.
 3
-Im übrigen gilt die Terminologie gemäss KVG.
+Im Übrigen gilt die Terminologie gemäss KVG.
 2
 
 II. Aufgabenteilung
@@ -130,7 +130,7 @@ Die Gemeinden haben die ungedeckten Pflegekosten und die Kosten der
 Finanzierung und Abschreibung der Investitionen der Pflegeheime mit regionalem Leistungsprogramm nach Massgabe der von ihren Einwohnern und
 Einwohnerinnen beanspruchten Pflegetage zu übernehmen.
 3
-1. 1. 1999 - 9
+2. A. – 1. 1. 2007 – 0
 
 826.11
 § 10
@@ -145,53 +145,63 @@ a) Gemeindekrankenpflege
 b) Familienhilfe/Hauspflege
 c) Haushilfe
 d) Mahlzeitendienst
+§ 10a1)
+Abschreibung von Verwaltungsvermögen
+Der Regierungsrat legt den Abschreibungsmodus und die Abschreibungssätze des Verwaltungsvermögens für die öffentlich subventionierten Spitäler
+und die stationären Institutionen der Langzeitpflege nach Massgabe der
+Nutzungsdauer der abzuschreibenden Objekte fest. Er berücksichtigt dabei
+die Empfehlungen der Verbände.
 
 V. Übergangs- und Schlussbestimmungen
 § 11
 Übergangsbestimmung
 1
 Die Finanzierung allfälliger Projektierungs- und Baukosten für den Neubau oder die Sanierung des Pflegezentrums Baar und den Neubau des Pflegezentrums Ennetsee, Cham, erfolgt nach §§ 5 und 11 des Gesetzes über das
-Spitalwesen vom 20. Februar 19751).
+Spitalwesen vom 20. Februar 19752).
 2
 Der Kantonsratsbeschluss betreffend befristete Beitragsleistung an den
 Betrieb von Pflegewohnungen vom 24. März 1994 gilt unverändert bis zum
 31. Dezember 1999 weiter.
-§ 12
-Aufgehobene Erlasse
-Mit Inkrafttreten dieses Gesetzes werden – mit Ausnahme der Übergangsbestimmung in § 11 dieses Gesetzes – alle widersprechenden Erlasse
-aufgehoben, so das Gesetz über das Spitalwesen vom 20. Februar 19752), der
-Kantonsratsbeschluss betreffend Spitalplanung vom 29. September 19943),
-der Kantonsratsbeschluss betreffend Aufgabenbereich der subventionierten
-Krankenhäuser vom 29. September 19944) und der Kantonsratsbeschluss über
-die Ausrichtung von Beiträgen zugunsten psychischkranker Patienten vom
-27. November 19805).
-GS 20, 545
-GS 20, 545
-3)
-GS 24, 583
-4)
-GS 24, 587
-5)
-GS 22, 3
+
 1)
 2)
 
 4
 
+Fassung gemäss § 54 FHG vom 31. Aug. 2006 (GS 28, 819); in Kraft am 1. Jan. 2007.
+GS 20, 545
+
 826.11
+§ 12
+Aufgehobene Erlasse
+Mit Inkrafttreten dieses Gesetzes werden – mit Ausnahme der Übergangsbestimmung in § 11 dieses Gesetzes – alle widersprechenden Erlasse
+aufgehoben, so das Gesetz über das Spitalwesen vom 20. Februar 19751), der
+Kantonsratsbeschluss betreffend Spitalplanung vom 29. September 19942),
+der Kantonsratsbeschluss betreffend Aufgabenbereich der subventionierten
+Krankenhäuser vom 29. September 19943) und der Kantonsratsbeschluss über
+die Ausrichtung von Beiträgen zugunsten psychischkranker Patienten vom
+27. November 19804).
 § 13
 Änderungen bisherigen Rechts
 Das Gesetz über das Gesundheitswesen im Kanton Zug vom 21. Mai
-19701) wird wie folgt geändert:
+19705) wird wie folgt geändert:
 § 14
 Inkrafttreten
-Dieses Gesetz tritt unter Vorbehalt des Referendums nach § 34 der Kantonsverfassung2) am 1. Januar 1999 in Kraft.
+Dieses Gesetz tritt unter Vorbehalt des Referendums nach § 34 der Kantonsverfassung6) am 1. Januar 1999 in Kraft.
 
+GS 20, 545
+GS 24, 583
+3)
+GS 24, 587
+4)
+GS 22, 3
+5)
 GS 19, 749. Die Änderungen sind im Gesetz über das Gesundheitswesen aufgenommen; sie werden hier
 nicht abgedruckt.
-2)
+6)
 BGS 111.1
 1)
+2)
 
 5
-1. 1. 1999 - 9
+2. A. – 1. 1. 2007 – 0
