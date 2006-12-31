@@ -4,8 +4,8 @@ sr: "941.293"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/254"
 title: "Ordinanza del 15 febbraio 2006 sui laboratori di verificazione"
 lang: "it"
-version: "2006-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/254/20061030/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-254-20061030-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/254/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-254-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sui laboratori di verificazione
 
 941.293
 
-del 15 febbraio 2006 (Stato 2 maggio 2006)
+del 15 febbraio 2006 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 16 capoverso 2 della legge federale del 9 giugno 19771
@@ -276,14 +276,14 @@ Rimedi giuridici
 1 Contro le decisioni del laboratorio di verificazione, gli interessati possono, entro
 
 30 giorni dalla notificazione, fare opposizione presso il laboratorio medesimo.
-2 Le decisioni su opposizione sono impugnabili con ricorso davanti al Dipartimento
+2 La procedura di ricorso contro le decisioni su opposizione è retta dalle disposizio-
 
-federale di giustizia e polizia. Sono applicabili le disposizioni della procedura federale.
+ni generali concernenti l’organizzazione giudiziaria.4
 Art. 13
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 25 giugno 19804 sui laboratori di verificazione è abrogata.
+L’ordinanza del 25 giugno 19805 sui laboratori di verificazione è abrogata.
 Art. 14
 
 Disposizioni transitorie
@@ -298,8 +298,13 @@ essere adeguata alle presenti disposizioni.
 
 4
 
+5
+
 4
 
+Nuovo testo giusta il n. II 107 dell'O dell'8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 [RU 1980 932, 1983 1055 art. 4 lett. f, 1997 2761]
 
 Laboratori di verificazione
