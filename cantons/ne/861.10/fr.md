@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "861.10"
 title: "Loi sur la police du feu"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/57235/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/57236/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10830"
 format: "pdf"
 ---
@@ -17,8 +17,9 @@ février
 Loi
 sur la police du feu (LPF)
 
-Etat en
-janvier 2001
+Etat au
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 6 décembre 1995,
@@ -622,7 +623,6 @@ Organisation
 Art. 43 1Chaque commune ou groupe de communes élabore un règlement
 sur l'organisation du corps de sapeurs-pompiers fixant:
 a) l'effectif du corps;
-
 5)
 
 8
@@ -739,8 +739,8 @@ CHAPITRE PREMIER
 Pénalités
 Contraventions
 
-Art. 48 1Les infractions à la présente loi et à ses dispositions d'exécution sont
-punies des arrêts ou d'une amende d'un montant maximum de 20.000 francs.
+Art. 487) 1Les infractions à la présente loi et à ses dispositions d'exécution
+sont punies de l'amende jusqu'à 40.000 francs.
 2
 
 La tentative et la complicité sont punissables.
@@ -769,13 +769,17 @@ d'une société commerciale ou d'une entreprise individuelle, les
 dispositions pénales s'appliquent à la personne physique qui a ou aurait dû
 agir pour elle.
 
+7)
+
+10
+
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+
+861.10
 2
 
 La personne morale, la société ou le propriétaire de l'entreprise sont
 solidairement responsables de l'amende et des frais, à moins qu'ils ne
-10
-
-861.10
 prouvent avoir pris toute mesure utile pour assurer une gestion conforme aux
 prescriptions légales et réglementaires en vigueur.
 3
@@ -799,7 +803,7 @@ Dispositions
 modifiées
 
 Art. 52 L'article 99, alinéa 1, de la loi concernant l'introduction du code civil
-suisse, du 22 mars 19107), est complété par le chiffre 9 suivant:
+suisse, du 22 mars 19108), est complété par le chiffre 9 suivant:
 Art. 99
 9.
 
@@ -807,19 +811,21 @@ Art. 99
 
 ...
 
-8)
+9)
 
 Art. 53 L'article 23, alinéa 1, de la loi pour l'exécution de la loi fédérale sur la
-poursuite pour dettes et la faillite, du 22 mars 19109), est complété par la lettre
+poursuite pour dettes et la faillite, du 22 mars 191010), est complété par la lettre
 h suivante:
 Art. 23
+h)
 
 1
 
 ...
 
-h)10)
-La loi sur la police du feu, du 28 mai 196211), est abrogée dès l'entrée
+11)
+
+La loi sur la police du feu, du 28 mai 196212), est abrogée dès l'entrée
 en vigueur de la présente loi.
 
 Abrogation du droit Art. 54
@@ -844,17 +850,17 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 24 juin 1996.
 L'entrée en vigueur est fixée avec effet au 1er juillet 1996.
 
-7)
+8)
 
 RSN 211.1
 Texte inséré dans ladite loi
-9)
-RLN I 196; actuellement L du 12 novembre 1996 (RSN 261.1)
 10)
-Texte inséré dans ladite loi
+RLN I 196; actuellement L du 12 novembre 1996 (RSN 261.1)
 11)
+Texte inséré dans ladite loi
+12)
 RLN III 128
-8)
+9)
 
 11
 
