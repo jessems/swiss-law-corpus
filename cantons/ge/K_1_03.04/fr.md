@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03.04"
 title: "Règlement fixant les émoluments perçus par le département de l'économie et de la santé et ses services"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/178772/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/178773/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31737"
 format: "pdf"
 ---
@@ -37,21 +37,23 @@ profession médicale, à l'exception des pharmaciens
 autre profession, à l'exception des assistants pharmaciens, des droguistes, des opticiens et des préparateurs en pharmacie
 Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu.
 3°
-100 F
-modification d'un arrêté (à l'exception des modifications relatives à l'état-civil, qui sont gratuites)
+160
+F(1)
+modification d'un arrêté (à l'exception des modifications relatives à l'état civil, qui sont gratuites)
 b)
 autorisation d'exploiter une institution de santé :
 1°
-1 500 F
+1 650 F
 toute institution de santé, à l'exception des pharmacies, drogueries, commerces d'opticien et laboratoires d'analyses médicales
 2°
 
-500 F
+550 F
 organisation d'aide et de soins à domicile
 
 3°
-150 à
-400 F
+200 à
+500
+F(1)
 modification d'autorisation d'exploiter toute institution de santé (selon nature de la modification)
 c)
 procréation médicalement assistée :
@@ -77,13 +79,15 @@ autorisations diverses en fonction du temps consacré
 e)
 dépôt de dossiers de patients auprès du médecin cantonal :
 1° dossiers en ordre
+
+1 500 F
+
 2° dossiers en désordre ou en vrac
 
-500 F
-2 000 F
+5 000 F
 
 Les dossiers sont envoyés, à la demande des patients, aux nouveaux professionnels de la santé désignés par eux, en courrier recommandé et contre remboursement
-selon le tarif postal effectif.
+selon le tarif postal effectif.(1)
 f) inspections de tout lieu de pratique :
 par heure d'inspection et par inspecteur
 
@@ -106,14 +110,14 @@ j)
 autorisation pour accomplir dans le canton de Genève un stage de chiropraticien (article 6, alinéa 1, lettre d, et alinéa 4 du règlement concernant les examens pour la
 profession de chiropraticien)
 
-300 F
+400
+F(1)
 
 k)
 400 F
 attestation pour l'exercice d'une pratique complémentaire
-
 l)
-10 F
+40 F(1)
 carnet à souches d'ordonnances pour stupéfiants (par série de 5 pièces à la fois), le carnet
 m)
 émoluments divers :
@@ -155,7 +159,7 @@ pharmacien
 assistant-pharmacien, droguiste, opticien, préparateur en pharmacie
 Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu.
 3°
-100 F
+160 F (1)
 modification d'un arrêté (à l'exception des modifications relatives à l'état-civil, qui sont gratuites)
 b)
 autorisation d'exploiter une institution de santé :
@@ -163,8 +167,8 @@ autorisation d'exploiter une institution de santé :
 1 500 F
 pharmacie, droguerie, commerce d'opticien, laboratoire d'analyses médicales
 2°
-150 à
-400 F
+200 à 500
+F(1)
 modification de l'autorisation d'exploiter précitée (selon nature de la modification)
 c)
 médicaments, sang et produits sanguins :
@@ -181,7 +185,7 @@ pour le renouvellement ou la modification de l'autorisation précitée
 d)
 assistance pharmaceutique dans un établissement médical ou médico-social :
 1°
-300 F
+350 F (1)
 pour la délivrance de l'autorisation d'assistance pharmaceutique
 2°
 
@@ -190,11 +194,10 @@ pour la modification de l'autorisation précitée
 
 e)
 autorisation pour une pharmacie, un établissement médical ou médico-social, de pratiquer des analyses médicales :
+350 F (1)
+
 1°
-
-300 F
 délivrance de l'autorisation
-
 2°
 
 100 F
@@ -224,16 +227,16 @@ par heure d'inspection et par inspecteur
 par heure de préparation et de rédaction du rapport
 
 h)
-inspection d'ouverture, de reprise ou de transformation (pharmacie, droguerie, commerce d'opticien, laboratoire d'analyses médicales) :
-250 F
+inspections diverses :
+
+250 F (1)
 par heure d'inspection et par inspecteur
 i)
 inspection effectuée en raison d'une infraction à la législation :
-
 250 F
 par heure d'inspection et par inspecteur
 j)
-100 F
+200 F (1)
 tâches administratives résultant du changement de responsable d'une pharmacie ou d'une droguerie
 k)
 émoluments divers :
@@ -311,27 +314,26 @@ expertises
 f) prestations et contrôles spéciaux, non effectués d'office et ayant occasionné plus de travail que les contrôles habituels ou non prévus par le tarif établi par l'ACCS (lettre a), ou
 effectués à la demande de tiers (lettre e) : le temps consacré à la prestation, y compris le temps nécessaire au déplacement, est facturé selon le barème horaire suivant :
 1° intervention du chimiste cantonal, de son adjoint ou du vétérinaire désigné
-180
-F
+200
+F(1)
 2° intervention d'un chef de section ou d'un vétérinaire
-
-140
-F
+160
+F(1)
 
 3° intervention d'un chimiste
 
-120
-F
+135
+F(1)
 
 4° intervention d'un inspecteur ou d'un contrôleur
 
-95
-F
+110
+F(1)
 
 5° intervention d'un technicien ou d'un laborant
 
-80
-F
+90
+F(1)
 
 6° travaux de secrétariat
 
@@ -343,7 +345,7 @@ g) inspections qui ont donné lieu à contestation :
 250
 F
 
-(une remise allant jusqu'à 50 % peut être consentie pour des établissements de très petite importance ou en cas d'inspections partielles)
+(une remise allant jusqu'à 50% peut être consentie pour des établissements de très petite importance ou en cas d'inspections partielles)
 h) émoluments divers :
 1° attestations diverses (autres que certificats), par document
 30
@@ -391,10 +393,19 @@ K 1 03.04
 
 R fixant les émoluments perçus par le département de l'économie et de la santé et ses services
 
-Modification : néant
-
 Date d'adoption
-22.08.2006
 
 Entrée en vigueur
+
+22.08.2006
+
 01.09.2006
+
+13.12.2006
+
+01.01.2007
+
+Modifications :
+1. n.t. : 1/a 3°, 1/b, 1/e, 1/j, 1/l, 2/1a 3°, 2/1b 2°, 2/1d 1°, 2/1e 1°, 2/1h, 2/1j, 3/1c 1°, 3/1f 1°, 2°, 3°, 4°, 5°
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
