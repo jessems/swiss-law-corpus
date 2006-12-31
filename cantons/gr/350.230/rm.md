@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.230"
 title: "Verordnung über Gebühren und Entschädigung der im Strafverfahren mitwirkenden Personen sowie das Rechnungswesen"
 lang: "rm"
-version: "2002-08-13"
-source: "https://www.lexfind.ch/tolv/48169/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48173/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9071"
 format: "pdf"
 ---
@@ -20,41 +20,36 @@ Art.
 Tariffas da taxas
 1
 
+a)
+
 Procedura da mandat penal
-3)Decisiun davart las cumpetenzas da la procura
+3 Decisiun davart las cumpetenzas da la procura
+
 publica tar surpassaments
 
-fr. 50.– fin
-
-100.–
+fr. 50.– fin 100.–
 
 b)
 
 4 inquisiziun e decisiun tar surpassaments
 
-fr. 50.– fin
-
-750.–
+fr. 50.– fin 750.–
 
 c)
 
-5 inquisiziun tar crims e delicts
+5 inquisiziun tar crims e tar delicts
 
-fr. 50.– fin 1500.–
+fr. 50.– fin 1 500.–
 
 d)
 
-6 decisiun tar crims e delicts
+6 decisiun tar crims e tar delicts
 
-fr. 50.– fin
-
-a)
+fr. 50.– fin 500.–
 
 Art.
 
-2 7)
-
-500.–
+2 7
 
 Procedura d'inquisiziun
 
@@ -62,14 +57,14 @@ a)
 
 Inquisiziun tras la procura publica
 
-fr. 80.– fin 15000.–
+fr. 80.– fin 15 000.–
 
 b)
 
-procedura da recurs davant la procuratura publica u il
-procuratur public
+procedura da recurs davant la procuratura publica u
+davant il procuratur public
 
-fr. 120.– fin 1000.–
+fr. 120.– fin 1 000.–
 
 Art.
 
@@ -81,110 +76,105 @@ a)
 
 Procedura davant la dretgira chantunala
 
-fr. 150.– fin 10000.–
+fr. 150.– fin 10 000.–
 
 b)
 
 procedura davant la giunta da la dretgira chantunala
 
-fr. 80.– fin 4000.–
+fr. 80.– fin 4 000.–
 
 c)
 
 procedura davant la chombra da recurs
 
-fr. 80.– fin 5000.–
+fr. 80.– fin 5 000.–
 
 d)
 
 procedura davant la dretgira districtuala
 
-fr. 80.– fin 8000.–
+fr. 80.– fin 8 000.–
 
 e)
 
 procedura davant la giunta da la dretgira districtuala
 
-fr. 80.– fin 5000.–
+fr. 80.– fin 5 000.–
 
 f)
 
-9 procedura davant la derschadra u il derschader
+9 procedura davant la derschadra u davant il
 
-d'arrest
+derschader d'arrest
 Art.
-
-fr. 80.– fin
-
-500.–
-
-fr. 20.– fin
-
-200.–
-
-decisiun da la procuratura u dal procuratur per giuvenils
-sco derschadra u derschader singul
-fr. 30.– fin
-
-300.–
 
 4 10
 
 a)
 
+fr. 80.– fin 500.–
+
 Procedura penala per giuvenils
 
-Procedura davant autoritads da scola a norma da l'art.
-209 PP 11)
+Procedura davant autoritads da scola a norma da
+l'artitgel 209 PP 11
+
+fr. 20.– fin 200.–
 
 b)
+
+decisiun da la procuratura u dal procuratur per giuvenils
+sco derschadra u sco derschader singul
+fr. 30.– fin 300.–
+
 c)
 
 procedura davant la dretgira per giuvenils
 
-fr. 80.– fin 1300.–
+fr. 80.– fin 1 300.–
 
 d)
 
 procedura davant la chombra penala per giuvenils
 
-fr. 80.– fin 2000.–
+fr. 80.– fin 2 000.–
 
 Art.
 
 5 12
 
-Procedura pervi da violaziun da l'onur e pervi da concurrenza illoiala
+Procedura pervia da violaziun da l'onur e pervia da concurrenza illoiala
 
 a)
 
 Emprova da reconciliaziun
 
-fr. 50.– fin 1000.–
+fr. 50.– fin 1 000.–
 
 b)
 
 procedura d'inquisiziun
 
-fr. 50.– fin 2000.–
+fr. 50.– fin 2 000.–
 
 c)
 
 admissiun a la cumprova da distgargia
 
-fr. 50.– fin 2000.–
+fr. 50.– fin 2 000.–
 
 d)
 
 procedura giudiziala
 
-fr. 80.– fin 5000.–
+fr. 80.– fin 5 000.–
 
 e)
 
 procedura d'appellaziun
 
-fr. 80.– fin 6000.–
+fr. 80.– fin 6 000.–
 
 Art.
 
@@ -192,15 +182,21 @@ Art.
 
 Cas spezials
 
-En proceduras penalas da dimensiun extraordinaria, da difficultad speziala u cun pliras atgisadas u plirs atgisads pon las
-taxas maximalas vegnir augmentadas correspundentamain.
+Art.
+
+6
+
+Cas spezials
+
+En proceduras penalas da dimensiun extraordinaria, da difficultad speziala u cun pliras atgisadas e cun plirs atgisads
+pon las taxas maximalas vegnir augmentadas correspundentamain.
 Art.
 
 7 13
 
 Taxas spezialas ordaifer la procedura penala
 
-Extradicziun da las actas
+Ediziun d'actas
 
 fr. 10.– fin 150.–
 
@@ -214,15 +210,11 @@ fotocopias, per fegl
 
 extracts ed attestaziuns
 
-fr.
+fr. 5.– fin 20.–
 
 Art.
 
 8
-
-5.– fin
-
-20.–
 
 Procedura penala davant autoritads administrativas
 
@@ -241,8 +233,8 @@ Princip
 
 1 Per l'indemnisaziun da las defensuras uffizialas e dals defensurs uffizials valan en general sco directiva l'urden
 
-d'onurari da la federaziun grischuna d'advocats ed en spezial las tariffas decisivas reducidas per proceduras cun
-giurisdicziun gratuita. L'indemnisaziun vegn fixada da l'instanza che sa fatschenta cun la chaussa.
+d'onurari da la federaziun grischuna d'advocatas e d'advocats ed en spezial las tariffas decisivas reducidas per
+proceduras cun giurisdicziun gratuita. L'indemnisaziun vegn fixada da l'instanza che sa fatschenta cun la chaussa.
 2 Las expensas en daner blut e las indemnisaziuns da viadi ston vegnir bunifitgadas cumplainamain a las defensuras
 
 uffizialas ed als defensurs uffizials.
@@ -260,7 +252,7 @@ Art.
 
 Indemnisaziun tenor appreziar
 
-Sche la defensura uffiziala u il defensur uffizial n'inoltrescha betg in quint d'onurari che permetta in'examinaziun
+Sche la defensura uffiziala u sch'il defensur uffizial n'inoltrescha betg in quint d'onurari che permetta in'examinaziun
 cumplessiva da las expensas, vegn l'indemnisaziun fixada tenor appreziar.
 Art.
 
@@ -268,8 +260,7 @@ Art.
 
 Onurari supplementar, scumond
 
-A la defensura uffiziala ed al defensur uffizial èsi scumandà da pretender in onurari supplementar da la clienta u dal
-client.
+A la defensura uffiziala u al defensur uffizial èsi scumandà da pretender in onurari supplementar da la clienta u dal client.
 III.
 Art.
 1
@@ -277,7 +268,7 @@ Art.
 Indemnisaziun a perditgas, ad expertas ed ad experts
 13
 
-Perditgas, persunas che dattan infurmaziuns
+Perditgas, infurmaturas ed infurmaturs
 
 18 A las perditgas che vegnan citadas davant dretgira per l'interrogaziun en ina procedura penala, sto vegnir pajada ina
 
@@ -287,14 +278,15 @@ indemnisaziun da perditgas da 20 francs per ura, però en total betg dapli che 1
 19 En cas da d'ina perdita da gudogn considerabla po l'indemnisaziun da perditgas vegnir augmentada fin a
 
 maximalmain 200 francs. Per mintga past principal che sto vegnir mangià ordaifer, per la pernottaziun e per las spesas
-da viadi valan mintgamai las tariffas d'indemnisaziun fixadas per las funcziunarias e per ils funcziunaris dal chantun 20 .
-3 Las medemas tariffas valan per persunas che dattan infurmaziuns, premess che l'inquisiziun na stoppia betg vegnir
+da viadi valan mintgamai las tariffas d'indemnisaziun ch'èn fixadas per las funcziunarias e per ils funcziunaris dal
+chantun 20 .
+3 Las medemas tariffas valan per infurmaturas e per infurmaturs, premess che l'inquisiziun na stoppia betg vegnir
 
-extendida sin quellas.
-4 Nagin dretg d'ina indemnisaziun da perditgas n'ha l'atgisadra u l'atgisader en la procedura penala pervi da violaziun da
+extendida sin ellas e sin els.
+4 Nagin dretg d'ina indemnisaziun da perditgas n'ha l'accusadra u l'accusader en la procedura penala pervia da violaziun
 
-l'onur, pervi da donn da credit u pervi da concurrenza illoiala, sco er la persuna donnegiada, sch'ella ha fatg valair ina
-pretensiun da dretg civil sin via d'adesiun.
+da l'onur, pervia da donn da credit u pervia da concurrenza illoiala, sco er la persuna donnegiada, sch'ella ha fatg valair
+ina pretensiun da dretg civil sin via d'adesiun.
 Art.
 
 14
@@ -304,18 +296,18 @@ Expertas ed experts
 1 L'onurari da las expertas e dals experts sto per regla vegnir fixà da l'inquisitura u da l'inquisitur, da la procuratura u dal
 
 procuratur per giuvenils respectivamain da la presidenta u dal president da la dretgira, e quai avant che conceder
-l'incumbensa. Uschenavant che l'onurari na po betg vegnir fixà ordavant tar retschertgas ed expertisas voluminusas, sto
-per regla vegnir procurà per in preventiv dals custs davart l'autezza probabla da las pretensiuns d'onurari.
+l'incumbensa. Uschenavant che l'onurari na po betg vegnir fixà ordavant tar retschertgas e tar expertisas voluminusas,
 
+sto per regla vegnir procurà per in preventiv dals custs davart l'autezza probabla da las pretensiuns d'onurari.
 2
 
-21 Avant che l'inquisitura u l'inquisitur conceda l'incumbensa per in'expertisa che vegn probablamain ad importar passa
+21 Avant che l'inquisitura u che l'inquisitur conceda l'incumbensa per ina expertisa che vegn probablamain ad importar
 
-5 000 francs, sto ella u el, uschenavant che las circumstanzas permettan, procurar per l'approvaziun tras la procuratura
-publica u il procuratur public.
+passa 5 000 francs, sto ella u el – uschenavant che las circumstanzas permettan – procurar per l'approvaziun tras la
+procuratura publica u tras il procuratur public.
 IV.
 
-Indemnisaziun da las persunas giudizialas senza salari fix e dals organs d'inquisiziun penala
+Indemnisaziun da las persunas giudizialas e dals organs d'inquisiziun penala senza salari fix
 
 Art.
 
@@ -355,17 +347,17 @@ Art.
 
 Procura publica
 
-1 Las expensas ch'èn resultadas en la procedura d'inquisiziun vegnan surpigliadas a quint da la procura publica sin donn
+1 Las expensas ch'èn resultadas en la procedura d'inquisiziun vegnan surpigliadas anticipamain da la procura publica sin
 
-e cust dal chantun. Ensemen cun las actas vegn tramessa vinavant a la dretgira ina communicaziun dals custs davart ils
-custs d'inquisiziun resultads.
+donn e cust dal chantun. Ensemen cun las actas vegn tramessa vinavant a la dretgira ina communicaziun dals custs
+davart ils custs d'inquisiziun resultads.
 2
 
 26 In exemplar da la communicaziun dals custs sto vegnir tramess a l'administraziun da finanzas.
 
 27 Garanzias tenor l'artitgel 73 PP 28 e prestaziuns da garanzia tenor l'artitgel 86 PP ston vegnir assegnadas
-immediatamain a l'administraziun da finanzas. Suenter che las inquisiziuns èn terminadas, la communitgescha la
-procura publica l'ulteriur diever dals bains garantids.
+immediatamain a l'administraziun da finanzas. Suenter che las inquisiziuns èn terminadas, communitgescha la procura
+publica a l'administraziun da finanzas l'ulteriur diever dals bains garantids.
 3
 
 4 Ils pajaments anticipads dals custs che vegnan prestads da persunas donnegiadas tenor l'artitgel 129 alinea 1 PP
@@ -378,68 +370,72 @@ Art.
 
 Uffizi districtual e cirquital
 
-30 L'uffizi districtual e l'uffizi cirquital procuran per l'incassament dals custs adossads a las persunas cumpigliadas en la
+30 L'uffizi districtual e l'uffizi cirquital procuran ch'ils custs – ch'èn vegnids adossads a las persunas ch'èn cumpigliadas
 
-procedura. Els fan giu quint cun l'administraziun da finanzas davart ils custs d'inquisiziun ch'èn vegnids pajads
-anticipadamain dal chantun.
+en la procedura – vegnian incassads. Els fan giu quint cun l'administraziun da finanzas davart ils custs d'inquisiziun
+ch'èn vegnids pajads anticipadamain dal chantun.
 2 Sch'ils custs vegnan adossads en la sentenzia mo parzialmain a las persunas cumpigliadas u sch'ils custs na pon betg
 
-vegnir incassads cumplainamain, sto la summa entrada vegnir duvrada l'emprim per pajar la multa. Ina summa che resta
-eventualmain sto vegnir repartida sin la cassa chantunala e sin la cassa da la dretgira districtuala respectivamain
-cirquitala, e quai en la relaziun dals custs d'inquisiziun e da defensiun tar ils custs da dretgira.
+vegnir incassads cumplainamain, sto la summa ch'è entrada vegnir duvrada l'emprim per pajar la multa. Sch'ina summa
+resta eventualmain, sto quella vegnir repartida sin la cassa chantunala e sin la cassa da la dretgira districtuala
+respectivamain da la dretgira cirquitala, e quai en la relaziun dals custs d'inquisiziun e da defensiun cun ils custs da
+dretgira.
 3
 
 31 L'uffizi districtual e l'uffizi cirquital ston inoltrar a l'administraziun da finanzas in avis da perdita davart la part dals
 
 custs da procedura che n'è betg cuntanschibla, e quai cun agiuntar ils documents d'incassament u ina decisiun da
-stritgada. La stritgada dastga succeder pir cur che la debitura è vegnida stumada respectivamain il debitur è vegnì stumà
-senza success u sch'igl è invan d'iniziar la procedura da scussiun.
-4 L'indemnisaziun per la defensura uffiziala u il defensur uffizial sto vegnir pajada or da la cassa da la dretgira districtuala
+stritgada La stritgada dastga succeder pir, cur che la debitura respectivamain il debitur è vegnì stumà senza success u
+sch'igl è invan d'iniziar la procedura da scussiun.
+4
 
-respectivamain cirquitala. Sch'ils custs da procedura ston vegnir surpigliads dal stadi u sch'els n'èn betg cuntanschibels
-aifer 30 dis, po l'uffizi districtual respectivamain cirquital metter quint al departament da giustia, polizia e sanitad per
+32 L'indemnisaziun per la defensura uffiziala u per il defensur uffizial sto vegnir pajada or da la cassa da la dretgira
+
+districtuala respectivamain cirquitala. Sch'ils custs da procedura ston vegnir surpigliads dal stadi u sch'els n'èn betg
+cuntanschibels entaifer 30 dis, po l'uffizi districtual respectivamain l'uffizi cirquital metter quint al departament per
 l'indemnisaziun da la defensura uffiziala u dal defensur uffizial. Sch'ils custs da procedura vegnan pajads pli tard
-cumplainamain u parzialmain, sto l'indemnisaziun bunifitgada per la defensura uffiziala u per il defensur uffizial vegnir
-restituida proporziunalmain al chantun.
+cumplainamain u parzialmain, sto l'indemnisaziun ch'è vegnida bunifitgada per la defensura uffiziala u per il defensur
+uffizial vegnir restituida proporziunalmain al chantun.
 5 Sch'il chantun furnescha prestaziuns, da las qualas ils custs ston – confurm a l'obligaziun da pajament anticipà – vegnir
 
-purtadas da la cassa da la dretgira districtuala u da la cassa cirquitala, vegn mess quint al district respectivamain al circul
-per questas expensas. Quests quints ston vegnir pajads er alura, sch'ils custs na pon betg vegnir adossads ad ina
-persuna cumpigliada en la procedura u sch'els n'èn betg cuntanschibels.
+surpigliadas da la cassa da la dretgira districtuala u da la cassa cirquitala, vegn mess quint al district respectivamain al
+circul per questas expensas. Quests quints ston vegnir pajads er alura, sch'ils custs na pon betg vegnir adossads ad ina
+
+persuna ch'è cumpigliada en la procedura u sch'els n'èn betg cuntanschibels.
 Art.
 
-22 32
+22 33
 
 Art.
 
-23 33
+23 34
 
 Dretgira chantunala
 
 Il pajament da las indemnisaziuns vegn procurà da la chanzlia da la dretgira chantunala, entant che l'incassament da las
-multas, dals custs e d'autras prestaziuns finanzialas en favur da la cassa chantunala succeda tras l'administraziun da
+multas, dals custs e d'autras prestaziuns finanzialas a favur da la cassa chantunala vegn fatg da l'administraziun da
 finanzas.
 Art.
 
-24 34
+24 35
 
-Rendaquint davart garanzias e prestaziuns da garanzia
+Rendaquint davart garanzias e davart prestaziuns da garanzia
 
-1 Suenter che la surannaziun da la persecuziun penala ha cumenzà, crodan las garanzias (art. 73 PP 35 ) e las
+1 Suenter che la surannaziun da la persecuziun penala ha cumenzà, crodan las garanzias (art. 73 PP 36 ) e las
 
-prestaziuns da garanzia (art. 83b PP), ch'èn vegnidas fatgas en cas da crims e delicts al chantun, talas ch'èn vegnidas
-fatgas en cas da surpassaments a l'uffizi cirquital responsabel per il tractament dal cas.
+prestaziuns da garanzia (art. 83b PP), ch'èn vegnidas fatgas en cas da crims e delicts, al chantun; talas ch'èn vegnidas
+fatgas en cas da surpassaments crodan a l'uffizi cirquital ch'è responsabel per tractar il cas.
 2 Il rendaquint da prestaziuns da garanzia sa drizza en tut ils cas tenor l'artitgel 83b PP. Garanzias tenor l'artitgel 73 PP
 
 ston vegnir duvradas per pajar in'eventuala multa ed alura per pajar ils custs da procedura.
 Art.
 
-25 36
+25 37
 
 Consegna da las decisiuns
 
-Tut las decisiuns, tras las qualas vegnan attribuids al chantun multas, custs ed autras prestaziuns finanzialas u en las
-qualas vegn imponida al chantun in'obligaziun d'indemnisaziun, ston vegnir consegnadas en il dispositiv da
+Tut las decisiuns, tras las qualas vegnan il chantun survegn multas, custs ed autras prestaziuns finanzialas u en las
+qualas vegn imponida al chantun in'obligaziun d'indemnisaziun, ston vegnir consegnadas en il dispositiv a
 l'administraziun da finanzas per l'incasso respectivamain per il pajament.
 Art.
 
@@ -447,8 +443,8 @@ Art.
 
 Controlla dals quints
 
-La controlla da finanzas è autorisada – en il rom da las disposiziuns che valan per ella – da prender invista tar las
-autoritads giudizialas dals documents che stattan en connex cun il rendaquint.
+En il rom da las disposiziuns che valan per ella è la controlla da finanzas autorisada da prender invista tar las autoritads
+giudizialas dals documents che stattan en connex cun il rendaquint.
 VI.
 
 Disposiziuns finalas
@@ -460,7 +456,7 @@ Art.
 Recurs
 
 La procedura da recurs sa drizza tenor las disposiziuns respectivas da l'artitgel 7 da l'ordinaziun dal cussegl grond
-davart ils custs da la procedura penala 37 .
+davart ils custs da la procedura penala 38 .
 Art.
 
 28
@@ -469,7 +465,7 @@ Entrada en vigur
 
 Questa ordinaziun entra en vigur il 1. da schaner 1975. Ella remplazza l'ordinaziun davart l'indemnisaziun da las
 persunas che coopereschan en la procedura penala e davart la contabilitad en la procedura penala dals 13 da december
-1958 38 , revedida ils 14 da settember 1964 39 ed ils 6 da december 1971 40 .
+1958 39 , revedida ils 14 da settember 1964 40 ed ils 6 da december 1971 41 .
 annotaziun finala
 1
 
@@ -577,11 +573,11 @@ versiun tenor CR dals 13 d'avust 2002
 
 27
 
-versiun tenor CR dals 13 d'avust 2002
+DG 350.000
 
 28
 
-DG 350.000
+versiun tenor CR dals 13 d'avust 2002
 
 29
 
@@ -597,11 +593,11 @@ versiun tenor CR dals 13 d'avust 2002
 
 32
 
-abolì tenor CR dals 27 da mars 2000
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4283; entrà en vigur il 1. da schaner 2007
 
 33
 
-versiun tenor CR dals 13 d'avust 2002
+abolì tenor CR dals 27 da mars 2000
 
 34
 
@@ -609,24 +605,28 @@ versiun tenor CR dals 13 d'avust 2002
 
 35
 
-DG 350.000
+versiun tenor CR dals 13 d'avust 2002
 
 36
 
-versiun tenor CR dals 13 d'avust 2002
+DG 350.000
 
 37
 
-DG 350.200
+versiun tenor CR dals 13 d'avust 2002
 
 38
 
-CUL 1958, 208
+DG 350.200
 
 39
 
-CUL 1964, 523 (art. 1 e 5)
+CUL 1958, 208
 
 40
+
+CUL 1964, 523 (art. 1 e 5)
+
+41
 
 CUL 1971, 141 (art. 1, 4, 5, 7 ed 8)

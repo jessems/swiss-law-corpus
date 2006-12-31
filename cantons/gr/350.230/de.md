@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.230"
 title: "Verordnung über Gebühren und Entschädigung der im Strafverfahren mitwirkenden Personen sowie das Rechnungswesen"
 lang: "de"
-version: "2002-08-13"
-source: "https://www.lexfind.ch/tolv/48169/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48173/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9071"
 format: "pdf"
 ---
@@ -20,19 +20,18 @@ Art.
 Gebührenansätze
 1
 
-Strafmandatsverfahren
-3)Kompetenzentscheid der Staatsanwaltschaft in
-
 a)
 
+Strafmandatsverfahren
+3 Kompetenzentscheid der Staatsanwaltschaft in
+
 Übertretungssachen
-b)
 
 Fr. 50.– bis 100.–
 
-4 Untersuchung und Entscheid in
+b)
 
-Übertretungssachen
+4 Untersuchung und Entscheid in Übertretungssachen
 
 Fr. 50.– bis 750.–
 
@@ -50,7 +49,7 @@ Fr. 50.– bis 500.–
 
 Art.
 
-2 7)
+2 7
 
 Untersuchungsverfahren
 
@@ -116,8 +115,8 @@ a)
 
 Jugendstrafverfahren
 
-Verfahren vor Schulbehörden nach Massgabe
-von Art. 209 StPO 11)
+Verfahren vor Schulbehörden nach Massgabe von Art.
+209 StPO 11
 
 Fr. 20.– bis 200.–
 
@@ -182,8 +181,8 @@ Art.
 Besondere Fälle
 
 In Straverfahren von ausserordentlichem Umfang, von besonderer Schwierigkeit oder mit mehreren Angeklagten können
-die Maximalgebühren entsprechend erhöht werden.
 
+die Maximalgebühren entsprechend erhöht werden.
 Art.
 
 7 13
@@ -267,11 +266,12 @@ Zeugen, Auskunftspersonen
 18 Den Zeugen, welche in einem Strafverfahren zur Einvernahme vorgeladen werden, sind als Zeugengeld 20 Franken
 
 je Stunde, jedoch im ganzen nicht mehr als 100 Franken für den Tag zu bezahlen.
-19 Bei erheblichem Verdienstausfall kann das Zeugengeld bis auf höchstens 200 Franken erhöht werden. Für jede
-auswärts einzunehmende Hauptmahlzeit, für das Übernachten und die Reiseauslagen gelten die jeweils für die Beamten
-des Kantons festgelegten Entschädigungsansätze. 20
 2
 
+19 Bei erheblichem Verdienstausfall kann das Zeugengeld bis auf höchstens 200 Franken erhöht werden. Für jede
+
+auswärts einzunehmende Hauptmahlzeit, für das Übernachten und die Reiseauslagen gelten die jeweils für die Beamten
+des Kantons festgelegten Entschädigungsansätze. 20
 3 Die gleichen Ansätze gelten für Auskunftspersonen, sofern die Untersuchung nicht auf sie ausgedehnt werden muss.
 4 Keinen Anspruch auf Zeugengeld haben der Kläger im Strafverfahren wegen Vergehen gegen die Ehre,
 
@@ -288,9 +288,11 @@ Sachverständige
 Jugendanwalt beziehungsweise Gerichtspräsidenten festzusetzen. Soweit bei umfangreichen Erhebungen und
 Expertisen das Honorar nicht im voraus festgesetzt werden kann, ist in der Regel ein Kostenvoranschlag über die
 mutmassliche Höhe der Honoraransprüche einzuholen.
-21 Bevor der Untersuchungsrichter den Auftrag zu einem Gutachten erteilt, das voraussichtlich auf mehr als 5 000
-Franken zu stehen kommt, hat er, soweit die Umstände es erlauben, die Genehmigung des Staatsanwaltes einzuholen.
 2
+
+21 Bevor der Untersuchungsrichter den Auftrag zu einem Gutachten erteilt, das voraussichtlich auf mehr als 5 000
+
+Franken zu stehen kommt, hat er, soweit die Umstände es erlauben, die Genehmigung des Staatsanwaltes einzuholen.
 
 IV.
 
@@ -371,12 +373,14 @@ Staats- und Bezirksgerichts- beziehungsweise Kreiskasse zu verteilen.
 Verlustanzeige unter Beilage der Eintreibungsdokumente oder einer begründeten Abschreibungsverfügung einzureichen.
 Die Abschreibung darf erst erfolgen, wenn der Schuldner erfolglos betrieben worden oder die Einleitung des
 Betreibungsverfahrens aussichtslos ist.
-4 Die Entschädigung für den amtlichen Verteidiger ist durch die Bezirksgerichts- beziehungsweise Kreiskasse
+4
+
+32 Die Entschädigung für den amtlichen Verteidiger ist durch die Bezirksgerichts- beziehungsweise Kreiskasse
 
 auszuzahlen. Sind die Verfahrenskosten vom Staat zu übernehmen oder sind sie nicht innert 30 Tagen erhältlich, so
-kann das Bezirks- beziehungsweise Kreisamt dem Justiz-, Polizei- und Sanitätsdepartement für die Entschädigung des
-amtlichen Verteidigers Rechnung stellen. Werden die auferlegten Verfahrenskosten nachträglich ganz oder teilweise
-bezahlt, so ist die vergütete Entschädigung für den amtlichen Verteidiger dem Kanton anteilsmässig zu erstatten.
+kann das Bezirks- beziehungsweise Kreisamt dem Departement für die Entschädigung des amtlichen Verteidigers
+Rechnung stellen. Werden die auferlegten Verfahrenskosten nachträglich ganz oder teilweise bezahlt, so ist die
+vergütete Entschädigung für den amtlichen Verteidiger dem Kanton anteilsmässig zu erstatten.
 5 Erbringt der Kanton Leistungen, deren Kosten entsprechend der Vorschusspflicht von der Bezirksgerichtskasse oder
 
 der Kreiskasse zu tragen sind, wird dem Bezirk beziehungsweise Kreis für diese Aufwendungen Rechnung gestellt.
@@ -384,33 +388,34 @@ Diese Rechnungen sind auch dann zu begleichen, wenn die Kosten nicht einem am Ve
 werden können oder nicht erhältlich sind.
 Art.
 
-22 32
+22 33
 
 Art.
 
-23 33
+23 34
 
 Kantonsgericht
 
 Die Auszahlung der Entschädigungen veranlasst die Kantonsgerichtskanzlei, während der Einzug der Bussen, Kosten
 und andern Geldleistungen zugunsten der Staatskasse durch die Finanzverwaltung erfolgt.
+
 Art.
 
-24 34
+24 35
 
 Abrechnung über Sicherstellungen und Sicherheitsleistungen
 
-1 Bei Verbrechen und Vergehen verfallen die geleisteten Sicherstellungen (Art. 73 StPO 35 ) und die
+1 Bei Verbrechen und Vergehen verfallen die geleisteten Sicherstellungen (Art. 73 StPO 36 ) und die
 
 Sicherheitsleistungen (Art. 83b StPO) nach Eintritt der Verfolgungsverjährung dem Staate, bei Übertretungen dem für die
 Behandlung des Falles zuständigen Kreisamt.
 2 Die Abrechnung über Sicherheitsleistungen richtet sich in allen Fällen nach Artikel 83b StPO. Sicherstellungen gemäss
 
-Artikel 73 StPO 36 sind zur Bezahlung einer allfälligen Busse und sodann zur Bezahlung der Verfahrenskosten zu
+Artikel 73 StPO 37 sind zur Bezahlung einer allfälligen Busse und sodann zur Bezahlung der Verfahrenskosten zu
 verwenden.
 Art.
 
-25 37
+25 38
 
 Zustellung der Entscheide
 
@@ -436,7 +441,7 @@ Art.
 Beschwerde
 
 Da Beschwerdeverfahren richtet sich nach den bezüglichen Bestimmungen von Artikel 7 der grossrätlichen Verordnung
-über die Kosten im Strafverfahren. 38
+über die Kosten im Strafverfahren. 39
 Art.
 
 28
@@ -444,8 +449,8 @@ Art.
 Inkrafttreten
 
 Diese Verordnung tritt auf den 1. Januar 1975 in Kraft. Sie ersetzt die Verordnung über die Entschädigung der im
-Strafverfahren mitwirkenden Personen und das Rechnungswesen im Strafverfahren vom 13. Dezember 1958 39 ,
-revidiert am 14. September 1964 40 und am 6. Dezember 1971. 41
+Strafverfahren mitwirkenden Personen und das Rechnungswesen im Strafverfahren vom 13. Dezember 1958 40 ,
+revidiert am 14. September 1964 41 und am 6. Dezember 1971. 42
 Endnoten
 1
 
@@ -553,7 +558,7 @@ Fassung gemäss RB vom 13. August 2002
 
 27
 
-BR 350.000Fassung gemäss RB vom 13. August 2002
+Fassung gemäss RB vom 13. August 2002
 
 28
 
@@ -573,11 +578,11 @@ Fassung gemäss RB vom 13. August 2002
 
 32
 
-Aufhebung gemäss RB vom 27. März 2000
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4283; am 1. Januar 2007 in Kraft getreten
 
 33
 
-Fassung gemäss RB vom 13. August 2002
+Aufhebung gemäss RB vom 27. März 2000
 
 34
 
@@ -585,28 +590,32 @@ Fassung gemäss RB vom 13. August 2002
 
 35
 
-BR 350.000
+Fassung gemäss RB vom 13. August 2002
 
 36
 
-BR 320.000
+BR 350.000
 
 37
 
-Fassung gemäss RB vom 13. August 2002
+BR 320.000
 
 38
 
-BR 350.200
+Fassung gemäss RB vom 13. August 2002
 
 39
 
-AGS 1958, 208
+BR 350.200
 
 40
 
-AGS 1964, 523 (Art. 1 und 5)
+AGS 1958, 208
 
 41
+
+AGS 1964, 523 (Art. 1 und 5)
+
+42
 
 AGS 1971, 141 (Art. l, 4, 5, 7 und 8)
