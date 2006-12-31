@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.4"
 title: "Jugendgesetz"
 lang: "de"
-version: "2001-06-01"
-source: "https://www.lexfind.ch/tolv/95440/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/95442/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18878"
 format: "pdf"
 ---
@@ -14,16 +14,17 @@ format: "pdf"
 
 Jugendgesetz
 vom 11. Mai 2000
-
+______________________________________________________________
 Der Grosse Rat des Kantons Wallis,
 eingesehen die Artikel 11 und 67 der Bundesverfassung;
 eingesehen den Artikel 18 der Kantonsverfassung;
-eingesehen das UNO-Übereinkommen vom 20. November 1989 über die
-Rechte des Kindes;
-eingesehen die Bestimmungen des Schweizerischen Zivilgesetzbuches und
-des Strafgesetzbuches;
+eingesehen das UNO-Übereinkommen über die Rechte des Kindes vom
+20. November 1989;
+eingesehen die einschlägigen Bestimmungen des Schweizerischen Zivilgesetzbuches und des Bundesgesetzes über das Jugendstrafrecht vom 20. Juni
+2003;1
 eingesehen das Bundesgesetz über die Förderung der ausserschulischen Jugendarbeit vom 6. Oktober 1989;
-eingesehen die bundesrechtliche Verordnung über die Aufnahme von Pflegekindern vom 19. Oktober 1977;
+eingesehen die Bundesverordnung über die Aufnahme von Kindern zur Pflege
+und zur Adoption vom 19. Oktober 1977;
 eingesehen die Artikel 35 und 39 des Gesetzes über die Organisation der Räte
 und die Beziehungen zwischen den Gewalten vom 28. März 1996;
 auf Antrag des Staatsrates,
@@ -257,12 +258,10 @@ erfordern;
 c) die Befragung des Kindes vorzunehmen.
 2
 Vorbehalten bleiben die bundesrechtlichen und kantonalen Sonderbestimmungen.
-Art. 20
-Zusammenarbeit mit den Gerichtsbehörden
-Bei der Anwendung von Bestimmungen, die Kinder betreffen, arbeitet das
-zuständige Amt mit den Gerichten zusammen und kann beauftragt werden:
-a) bei der Anwendung der strafrechtlichen Bestimmungen (Art. 82 bis 99
-StGB) mit dem Jugendgericht zusammenzuarbeiten;
+Art. 201
+Zusammenarbeit mit den gerichtlichen Behörden
+Bei der Anwendung der besonderen Bestimmungen betreffend Kinder, arbeitet die zuständige Amtsstelle mit den Gerichten zusammen. Sie kann angehalten werden:
+a) bei Anwendung der Strafbestimmungen des Bundesgesetzes über das Jugendstrafrecht mit dem Jugendgericht zusammenzuarbeiten;
 b) im Rahmen von Eheschutzmassnahmen bei Trennung oder Scheidung die
 erzieherische Fähigkeit der Eltern abzuklären und Vorschläge über die Zuteilung der elterlichen Sorge, die Obhut und die Beibehaltung des persönlichen Verkehrs zu unterbreiten;
 c) im Rahmen eines gerichtlichen Verfahrens Befragungen von Kindern vorzunehmen.
@@ -566,7 +565,7 @@ Der zuständige Dienst umfasst Regionalstellen sowie eine Abteilung für
 Kinder- und Jugendpsychiatrie.
 2
 Die stationäre Kinder- und Jugendpsychiatrie untersteht dem für das Gesundheitswesen zuständigen Departement in Zusammenarbeit mit dem für die
-Anwendung des vorliegenden Gesetzes betrauten Departementes.
+Anwendung des vorliegenden Gesetzes betrauten Depart ementes.
 3
 Die Organisation wird durch den Staatsrat festgelegt.
 
@@ -697,4 +696,23 @@ So angenommen in zweiter Lesung im Grossen Rate, zu Sitten, den 11. Mai
 2000.
 Der Präsident des Grossen Rates: Yves-Gérard Rebord
 Die Schriftführer: Hans-Peter Constantin, Madeleine Mayor
-Inkrafttreten am 1. Juni 2001.
+
+850.4
+- 15 Titel und Än derungen
+
+Publikation
+
+In Kraft
+
+Jugendgesetz vom 11. Mai 2000
+1
+Änderung vom 14. September 2006: n.W.: Präambel; Art. 20
+a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+
+GS/VS 2000, 1
+
+1.1.2001
+
+Abl. Nr. 38/2006
+
+1.1.2007
