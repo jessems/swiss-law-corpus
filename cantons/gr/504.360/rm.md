@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "504.360"
 title: "Verordnung über die Meldepflicht für den Anbau von Hanf (cannabis sativa) und dessen Verwendung im Kanton Graubünden"
 lang: "rm"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/45489/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45490/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8480"
 format: "pdf"
 ---
@@ -22,9 +22,11 @@ Obligaziun d'annunzia
 1 Persunas che cultiveschan u racoglian chonv en il chantun Grischun èn suttamessas ad in'obligaziun generala
 
 d'annunzia.
-2 Plantaziuns da chonv per l'utilisaziun commerziala sco er per il diever privat ston vegnir annunziadas a l'uffizi chantunal
+2
 
-d'agricultura avant la semnada, il pli tard però fin ils 15 da matg da l'onn current.
+3 Plantaziuns da chonv per l'utilisaziun commerziala sco er per il diever privat ston vegnir annunziadas a l'uffizi
+
+d'agricultura e da geoinfurmaziun avant la semnada, il pli tard però fin ils 15 da matg da l'onn current.
 3 Exceptadas da quai èn plantaziuns cun main che 10 plantas.
 
 Art.
@@ -66,39 +68,42 @@ g)
 
 ils clients enconuschents (contract).
 
-3 In formular d'annunzia po vegnir retratg tar l'uffizi d'agricultura.
+3
+
+4 In formular d'annunzia po vegnir retratg tar l'uffizi d'agricultura e da geoinfurmaziun.
 
 Art.
+1
 
 3
 
 Indicaziuns davart il termin da la racolta e davart l'utilisaziun
 
-1 Il termin presumptiv da la racolta sto vegnir annunzià en scrit a l'uffizi d'agricultur almain 15 dis ordavant, il pli tard
+5 Il termin presumptiv da la racolta sto vegnir annunzià en scrit a l'uffizi d'agricultura e da geoinfurmaziun almain 15 dis
 
-dentant fin ils 15 d'avust da l'onn current, e quai cun inditgar il tip d'utilisaziun concret (products) sco er il lieu dal deposit
-e da l'elavuraziun.
+ordavant, il pli tard dentant fin ils 15 d'avust da l'onn current, e quai cun inditgar il tip d'utilisaziun concret (products) sco
+er il lieu dal deposit e da l'elavuraziun.
 2 Sche la racolta na vegn betg elavurada sezza, sto vegnir inditgà il client.
 
 Art.
 
-4
+4 6
 
 Controlla dal cuntegn da THC
 
-1 L'uffizi d'agricultura controllescha las indicaziuns areguard la semenza, la valur da THC che po vegnir spetgada e
+1 L'uffizi d'agricultura e da geoinfurmaziun controllescha las indicaziuns areguard la semenza, la valur da THC che po
 
-l'intent d'utilisaziun inditgà.
-2 En cunvegnientscha cun l'uffizi d'agricultura piglia il laboratori chemic emprovas dal chonv ed examinescha quellas sin
+vegnir spetgada e l'intent d'utilisaziun inditgà.
+2 En cunvegnientscha cun l'uffizi d'agricultura e da geoinfurmaziun piglia l'uffizi per la segirezza da victualias e per la
 
-lur cuntegn actual da THC.
+sanadad d'animals emprovas dal chonv ed examinescha quellas sin lur cuntegn actual da THC.
 Art.
 
 5
 
 Controlla da victualias
 
-1 L'inspecturat da victualias controllescha ils products da chonv che vegnan offerids per la cumpra tenor las disposiziuns
+1 L'inspecturat da victualias controllescha ils products da chonv che vegnan offrids per la cumpra tenor las disposiziuns
 
 da la lescha federala da victualias.
 2 El controllescha spezialmain, sche l'obligaziun da declerar ils products da chonv e sche las limitas permessas da THC
@@ -113,10 +118,9 @@ Art.
 
 Sequestraziun da la racolta
 
-1 Sch'i dat indizis che la racolta vegn duvrada per producir narcotics u sch'i vegnan offerids products che surpassan las
+1 Sch'i dat indizis che la racolta vegn duvrada per producir narcotics u sch'i vegnan offrids products che surpassan las
 
 limitas permessas u ch'èn adattads per il consum en il senn da la legislaziun da narcotics, pon quels vegnir sequestrads
-
 tenor las disposiziuns da la legislaziun federala da victualias e tenor l'artitgel 50 da la lescha da sanadad.
 2 La sequestraziun vegn annullada, sche la cumprova vegn dada che la racolta u ch'ils products vegnan duvrads per
 
@@ -127,8 +131,8 @@ Art.
 
 Annunzia a la procura publica
 
-Sch'i dat indizis che la racolta spetgada pudess vegnir duvrada per producir narcotics u sch'i vegnan offerids products
-per il consum da narcotics sto vegnir fatga ina denunzia tar la procura publica.
+Sch'i dat indizis che la racolta spetgada pudess vegnir duvrada per producir narcotics u sch'i vegnan offrids products per
+il consum da narcotics sto vegnir fatga ina denunzia tar la procura publica.
 Art.
 
 8
@@ -136,7 +140,7 @@ Art.
 Cuntravenziuns
 
 Cuntravenziuns cunter disposiziuns da questa ordinaziun vegnan chastiadas tenor l'artitgel 22 da la lescha da
-narcotics 3 , uschenavant ch'i na vegnan betg applitgadas autras disposiziuns en il rom d'ina inquisiziun penala.
+narcotics 7 , uschenavant ch'i na vegnan betg applitgadas autras disposiziuns en il rom d'ina inquisiziun penala.
 Art.
 
 9
@@ -154,5 +158,21 @@ CS 812.121
 CS 832.112.1
 
 3
+
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4294; entrà en vigur il 1. da schaner 2007
+
+4
+
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4294; entrà en vigur il 1. da schaner 2007
+
+5
+
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4294; entrà en vigur il 1. da schaner 2007
+
+6
+
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4294; entrà en vigur il 1. da schaner 2007
+
+7
 
 CS 812.121
