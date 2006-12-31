@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BL"
 number: "266.11"
-title: "Verordnung für die Arbeitserziehungsanstalt Arxhof"
+title: "Verordnung über das Massnahmenzentrum für junge Erwachsene Arxhof"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/10261/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/10263/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2793"
 format: "pdf"
 ---
@@ -14,39 +14,78 @@ format: "pdf"
 1
 
 Verordnung
-für die Arbeitserziehungsanstalt Arxhof
+über das Massnahmezentrum für junge Erwachsene
+Arxhof 1
+Vom 1. Juni 1993
 
 266.11
 
 2
-d.
+1
 
-die weiteren für den Aufnahmeentscheid notwendigen Akten.
-
+Dem Aufnahmegesuch sind beizulegen:
+a. der die Einweisung anordnende Entscheid;
+b. ein ärztliches Zeugnis über die Gesundheit und die Arbeitsfähigkeit des
+Eingewiesenen;
+c. die Kostengutsprache der zuständigen Behörde;
+d. die weiteren für den Aufnahmeentscheid notwendigen Akten.
 2
 
-Die Direktion der Arbeitserziehungsanstalt Arxhof legt die Einzelheiten des
-Aufnahmeverfahrens fest.
-
-Vom 1. Juni 1993
-II.
+Die Direktion des Massnahmezentrums für junge Erwachsene Arxhof legt die
+Einzelheiten des Aufnahmeverfahrens fest.1
 
 GS 31.246
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
-Kantonsverfassung 1 , beschliesst:
+Kantonsverfassung 2 , beschliesst:
 I.
 
 Allgem eine Bestimmungen
 
-§1
-Auftrag der Anstalt
-Die Arbeitserziehungsanstalt Arxhof ist eine offene Anstalt des Massnahmenvollzugs, die in ihrer Entwicklung gefährdete Jugendliche und junge Erwachsene
-aufnimmt. Sie soll durch erzieherische und therapeutische Massnahmen sowie
-berufliche Ausbildung dem jungen Menschen die Fähigkeit zur Selbst- und
-Mitverantwortung vermitteln.
+§ 13
+Auftrag des Massnahmezentrums
+Das Massnahmezentrum für junge Erwachsene Arxhof ist eine offene Anstalt
+des Massnahmenvollzugs, die in ihrer Entwicklung gefährdete Jugendliche und
+junge Erwachsene aufnimmt. Sie soll durch erzieherische und therapeutische
+Massnahmen sowie berufliche Ausbildung dem jungen Menschen die Fähigkeit
+zur Selbst- und Mitverantwortung vermitteln.
 2
-Die Arbeitserziehungsanstalt Arxhof ist eine Therapeutische Gemeinschaft.
+Das Massnahmezentrum für junge Erwachsene Arxhof ist eine Therapeutische
+Gemeinschaft.
+
+1
+
+4
+
+§2
+Voraussetzungen zur Aufnahme
+In das Massnahmezentrum für junge Erwachsene Arxhof können aufgenommen
+werden:
+a. Junge Erwachsene, die in eine Einrichtung für junge Erwachsene eingewiesen worden sind (Artikel 61 StGB 5 );
+b. Jugendliche über 17 Jahren, wenn die Massnahme in einer Einrichtung für
+junge Erwachsene durchgeführt wird (Artikel 16 Absatz 3 JStG 6 );
+c. weitere Personen, für welche im Sinne von Art. 387 Abs. 4 Buchstabe a StGB
+abweichende Vollzugsformen gewährt werden.
+§3
+1
+2
+3
+4
+5
+6
+
+Das Aufnahmeverfahren
+
+Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
+GS 29.276, SGS 100
+Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
+Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
+SR 311.0
+SR 311.1
+
+78 - 1.1.2007
+
+II.
 
 Grundsätze der Therapeutischen Gem einschaft
 
@@ -65,24 +104,6 @@ Die Freiheit eines Bewohners darf nur insoweit beschränkt werden, als es das
 therapeutische oder überwiegende öffentliche Interesse erfordert.
 
 1
-
-1
-
-§2
-Voraussetzungen zur Aufnahme
-In die Arbeitserziehungsanstalt Arxhof können aufgenommen werden:
-a. Junge Erwachsene, die in eine Arbeitserziehungsanstalt eingewiesen worden
-sind (Art. 100 bis StGB);
-b. Jugendliche über 17 Jahren, wenn die Massnahme der Einweisung in einer
-Arbeitserziehungsanstalt durchgeführt wird (Art. 93 bis Abs. 2 StGB);
-c. weitere Personen, für welche im Sinne von Art. 397 bis Abs. 4 StGB abweichende Vollzugsformen gewährt werden.
-§3
-Das Aufnahmeverfahren
-Dem Aufnahmegesuch sind beizulegen:
-a. der die Einweisung anordnende Entscheid;
-b. ein ärztliches Zeugnis über die Gesundheit und die Arbeitsfähigkeit des
-Eingewiesenen;
-c. die Kostengutsprache der zuständigen Behörde;
 
 §5
 Berufliche Ausbildung
@@ -104,27 +125,21 @@ Das sozialpädagogische Personal steht den Bewohnern bei der Bewältigung der
 im alltäglichen Leben anfallenden Probleme bei. Es vermittelt ihnen Hilfe zur
 Selbsthilfe und fördert deren Selbstorganisation und Eigenverantwortlichkeit in
 allen Bereichen des Zusammenlebens.
-
 1
 
-1
-
-GS 29.276, SGS 100
-
-68 - 1.1.2002
-
-§7
-Therapie
-Dem Bewohner werden entsprechend seiner individuellen Entwicklung Einzel-,
-Gruppen- und Familientherapien angeboten.
-2
-Bei disziplinarischen Schwierigkeiten hat der Versuch, ihre Ursachen aufzuklären und in Zusammenarbeit mit dem Bewohner zu beseitigen, grundsätzlich
-
-1
+Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
 
 266.11
 
 3
+
+§7
+Therapie
+1
+Dem Bewohner werden entsprechend seiner individuellen Entwicklung Einzel-,
+Gruppen- und Familientherapien angeboten.
+2
+Bei disziplinarischen Schwierigkeiten hat der Versuch, ihre Ursachen aufzuklären und in Zusammenarbeit mit dem Bewohner zu beseitigen, grundsätzlich
 den Vorrang vor einer disziplinarischen Bestrafung.
 
 III.
@@ -138,30 +153,11 @@ Entwicklung entsprechend die Eintrittsstufe, die Entwicklungsstufe und die
 Austrittsstufe.
 §9
 Eintrittsstufe
+1
 In den ersten Wochen seit seinem Eintritt wird dem Neubewohner Gelegenheit
 geboten, sich mit der Institution und den Mitgliedern der Therapeutischen Gemeinschaft vertraut zu machen.
 2
 Die Dauer der Eintrittsstufe beträgt 6–10 Wochen.
-
-4
-
-266.11
-
-besteht aus Direktor oder Direktorin, Ausbildungsleiter oder Ausbildungsleiterin,
-Sozialpädagogischem Leiter oder Sozialpädagogischer Leiterin sowie Therapeutischem Leiter oder Therapeutischer Leiterin.
-2
-Die Direktion ist verantwortlich für die Verwirklichung der Gesamtaufgabe der
-Anstalt und trifft alle Entscheidungen, für die nicht ausdrücklich eine andere
-Zuständigkeit vorgesehen ist.
-3
-Bei Stimmengleichheit gibt der Direktor oder die Direktorin den Stichentscheid.
-§ 14
-Direktor oder Direktorin
-Der Direktor oder die Direktorin leitet die Direktion und vertritt die Anstalt nach
-aussen.
-
-1
-
 § 10
 Entwicklungsstufe
 1
@@ -179,7 +175,33 @@ Der Wechsel in die externe Wohngruppe kann frühestens nach 3 Monaten
 erfolgen.
 3
 Sofern der Austritt über die externe Wohngruppe erfolgt, ist eine Mindestaufenthaltsdauer von 3 Monaten zu beachten.
+§ 12
+Rückfälle
+1
+Wird ein Bewohner rückfällig, so kann er aus seiner Entwicklungsphase rückversetzt werden.
+2
+Ein verkürzter Wiederaufstieg ist zulässig.
 
+IV.
+
+Organisation der Anstalt
+
+§ 13
+Direktion
+1
+Die Leitung des Massnahmezentrums für junge Erwachsene Arxhof obliegt der
+Direktion. Diese besteht aus Direktor oder Direktorin, Ausbildungsleiter oder
+Ausbildungsleiterin, Sozialpädagogischem Leiter oder Sozialpädagogischer
+Leiterin sowie Therapeutischem Leiter oder Therapeutischer Leiterin.1
+2
+Die Direktion ist verantwortlich für die Verwirklichung der Gesamtaufgabe des
+Massnahmezentrums und trifft alle Entscheidungen, für die nicht ausdrücklich
+eine andere Zuständigkeit vorgesehen ist.2
+3
+Bei Stimmengleichheit gibt der Direktor oder die Direktorin den Stichentscheid.
+§ 14 3
+Direktor oder Direktorin
+Der Direktor oder die Direktorin leitet die Direktion und vertritt das Massnahmezentrum nach aussen.
 § 15
 Übrige Direktionsmitglieder
 Die übrigen Direktionsmitglieder sind für ihre Bereiche zuständig. Das Nähere
@@ -199,47 +221,51 @@ geleitet.
 Der Pavillonleiter oder die Pavillonleiterin plant, koordiniert und überwacht die
 Arbeit des sozialpädagogischen Personals des Pavillons. Der Pavillonleiter oder
 die Pavillonleiterin ist verantwortlich für die praktische Umsetzung der therapeutischen und sozialpädagogischen Intentionen.
-
-§ 12
-Rückfälle
-Wird ein Bewohner rückfällig, so kann er aus seiner Entwicklungsphase rückversetzt werden.
-2
-Ein verkürzter Wiederaufstieg ist zulässig.
-
 § 17
 Psychotherapeutisches Personal
 Das im psychotherapeutischen Bereich tätige Personal ist zur Schaffung und
 Erhaltung des therapeutischen Milieus verpflichtet. Ihm obliegt die Abklärung der
 persönlichen Verhältnisse der Bewohner und die Vermittlung therapeutischer
+1
+2
+3
+
+78 - 1.1.2007
+
+266.11
+
+4
+
+Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
+Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
+Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
+
+266.11
+
+5
+
+266.11
+
+6
+
 Hilfen.
 
-IV.
+V.
 
 § 18
 Sozialdienst
 Der Sozialdienst gibt dem Bewohner Anleitung und Hilfe, seine finanziellen und
 rechtlichen Probleme selbstverantwortlich zu lösen.
 
-1
-
-Organisation der Anstalt
-
-§ 13
-Direktion
-1
-Die Leitung der Arbeitserziehungsanstalt Arxhof obliegt der Direktion. Diese
-68 - 1.1.2002
-
-266.11
-
-6
+§ 23
+Persönliche Rechte
+Soweit nicht zwingende erzieherische oder hygienische Gründe dagegen sprechen, ist der Bewohner berechtigt, ausserhalb der Arbeitszeit eigene Kleidung zu
+tragen, persönliche Gebrauchsgegenstände zu besitzen oder zu erwerben und
+über seine äussere Erscheinung zu entscheiden.
 
 § 19
 Personal des Werkbereichs
 Das im Werkbereich tätige Personal führt die Werkstätten. Ihm obliegt die berufliche Ausbildung und Betreuung der Bewohner.
-
-1
-
 § 20
 Lehrerschaft
 1
@@ -247,13 +273,6 @@ Die Gewerbeschule wird als Internat geführt.
 2
 Die Lehrerschaft untersteht dem Ausbildungsleiter oder der Ausbildungsleiterin.
 Sie nimmt Einsitz im Konvent der gewerblich-industriellen Berufsschule in Liestal.
-
-§ 25
-Seelsorge
-Die seelsorgerische Betreuung der Bewohner ist gewährleistet.
-
-5
-
 § 21
 Stellenbeschreibung
 Für die einzelnen Funktionen besteht eine Stellenbeschreibung.
@@ -274,33 +293,32 @@ e. Disziplinarmassnahmen gemäss § 32.
 3
 Der Delegiertenrat wird von der Direktion zur Beratung aller die Organisation
 und die Leitung der Anstalt betreffenden Grundsatzfragen beigezogen. Er kann
-Anträge an die Aufsichtskommission stellen.
+Anträge an die Aufsichtskommission stellen.1
 4
 Der Delegiertenrat beschliesst mit Stimmenmehrheit. Bei Stimmengleichheit
 entscheidet die Stimme des sitzungsleitenden Direktionsmitgliedes.
 5
 Über die Beschlüsse des Delegiertenrates wird ein Protokoll geführt.
 
-V.
+1
+
+Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
+
+78 - 1.1.2007
 
 Rechte und Pflichten der Bewohner
-
-§ 23
-Persönliche Rechte
-Soweit nicht zwingende erzieherische oder hygienische Gründe dagegen sprechen, ist der Bewohner berechtigt, ausserhalb der Arbeitszeit eigene Kleidung zu
-tragen, persönliche Gebrauchsgegenstände zu besitzen oder zu erwerben und
-über seine äussere Erscheinung zu entscheiden.
-68 - 1.1.2002
-
-266.11
 
 § 24
 Ärztliche und zahnärztliche Behandlung
 Die ärztliche und zahnärztliche Behandlung ist gewährleistet.
 2
-Der Bewohner ist während seines Anstaltsaufenthaltes gegen Unfallrisiken
-(Todesfall, Invalidität und Heilungskosten) versichert.
+Der Bewohner ist während seines Aufenthaltes im Massnahmezentrum gegen
+Unfallrisiken (Todesfall, Invalidität und Heilungskosten) versichert.1
+1
 
+§ 25
+Seelsorge
+Die seelsorgerische Betreuung der Bewohner ist gewährleistet.
 § 26
 Arbeitsentgelt
 Der Bewohner hat Anspruch auf ein Arbeitsentgelt im Rahmen der von der
@@ -313,9 +331,8 @@ nicht unterschreiten.
 
 § 27
 Schäden
-Der Bewohner haftet der Anstalt für absichtlich oder grobfahrlässig durch ihn
-verursachten Schaden an ihm zur Verfügung gestellten Sachen, Mobilien und
-Immobilien.
+Der Bewohner haftet dem Massnahmezentrum für absichtlich oder grobfahrlässig durch ihn verursachten Schaden an ihm zur Verfügung gestellten Sachen,
+Mobilien und Immobilien.2
 2
 Zur Schadensbehebung kann angemessen auf seine finanziellen Mittel zurückgegriffen werden.
 
@@ -329,10 +346,23 @@ Der Briefverkehr unterliegt keiner Zensur. Ausgenommen sind Stichproben,
 solange sich der Bewohner in der Eintrittsstufe befindet.
 3
 Wird ein Brief aus erzieherischen Gründen beschlagnahmt, so sind der Bewohner und der Direktor oder die Direktorin zu unterrichten.
+
 1
 
 § 29
+
+1
+2
+
 Besuch und Urlaub
+
+Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
+Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
+
+266.11
+
+8
+
 Der Bewohner ist berechtigt, regelmässig Besuche zu empfangen. Während der
 Eintrittsstufe beschränkt sich dieses Recht auf nahestehende Personen. Der
 Besuch muss angemeldet und bewilligt werden.
@@ -342,24 +372,46 @@ Entwicklungsstufe.
 3
 Die Einzelheiten regelt die Hausordnung.
 
+3
+
+7
 1
 
 § 30
 Recht auf Information
 Dem Bewohner wird Gelegenheit geboten, sich durch Zeitungslektüre, Radiound Fernsehsendungen zu informieren.
-
-266.11
-
-8
-
 § 31
 Recht auf Aussprache
 Der Bewohner kann mit allen Mitgliedern der Therapeutischen Gemeinschaft eine
 Aussprache verlangen.
 
-2
+266.11
 
-7
+Der Eingeschlossene muss mindestens einmal täglich durch einen Mitarbeiter
+oder eine Mitarbeiterin der Anstalt besucht werden.
+§ 36
+Zuständigkeit zur Anordnung von Diszilplinarstrafen
+Über Disziplinarmassnahmen gemäss Art. 32 entscheidet der Delegiertenrat mit
+Ausnahme von Arreststrafen bis zu drei Tagen, über welche der Direktor oder die
+Direktorin entscheidet.
+§ 37
+Recht auf Gehör
+Vor Anordnung einer Disziplinarstrafe ist der Betroffene anzuhören.
+2
+In dringenden Fällen kann der Direktor oder die Direktorin bzw. ein Mitarbeiter
+oder eine Mitarbeiterin vorläufige Massnahmen treffen.
+3
+Die Anordnung ist dem Betroffenen schriftlich zu eröffnen.
+1
+
+§ 38
+Beschwerde
+Dem Betroffenen steht gegen Disziplinarstrafen die Beschwerde gemäss § 41
+zu.
+2
+Die Beschwerde gegen eine Arreststrafe hat aufschiebende Wirkung, sofern
+nicht die Justiz-, Polizei- und Militärdirektion den sofortigen Vollzug verfügt.
+1
 
 VI.
 
@@ -377,20 +429,23 @@ c. der Arrest.
 
 1
 
-266.11
-
-In dringenden Fällen kann der Direktor oder die Direktorin bzw. ein Mitarbeiter
-oder eine Mitarbeiterin vorläufige Massnahmen treffen.
-3
-Die Anordnung ist dem Betroffenen schriftlich zu eröffnen.
-§ 38
-Beschwerde
-Dem Betroffenen steht gegen Disziplinarstrafen die Beschwerde gemäss § 41
-zu.
-2
-Die Beschwerde gegen eine Arreststrafe hat aufschiebende Wirkung, sofern
-nicht die Justiz-, Polizei- und Militärdirektion den sofortigen Vollzug verfügt.
+§ 33
+Zeitweiser Entzug von Vergünstigungen
+Als Vergünstigungen gelten:
+a. Die Teilnahme an externen Veranstaltungen;
+b. der begleitete oder unbegleitete Ausgang.
+§ 34
+Urlaubssperre
+Die Urlaubssperre besteht in der Verschiebung des nächsten Urlaubstermins um
+maximal vier Wochen.
+§ 35
+Arrest
 1
+Der Arrest wird durch Einschliessung in einer besonders gesicherten Zelle
+ausserhalb der Anstalt vollzogen.
+2
+Er darf die Dauer von 10 Tagen nicht überschreiten.
+78 - 1.1.2007
 
 VII.
 
@@ -406,96 +461,37 @@ an.
 Der Regierungsrat bestimmt den Präsidenten oder die Präsidentin.
 3
 Die Amtsperiode beträgt 4 Jahre.
-4
+4 1
 Mit beratender Stimme nehmen an den Aufsichtskommissionssitzungen teil:
-a. die Generalsekretärin oder der Generalsekretär1 der Justiz-, Polizei- und
+a. die Generalsekretärin oder der Generalsekretär der Justiz-, Polizei- und
 Militärdirektion;
-b. der Direktor oder die Direktorin der Anstalt;
-c. weitere im Bedarfsfall zugezogene Mitglieder der Anstaltsdirektion.
+b. der Direktor oder die Direktorin des Massnahmezentrums;
+c. weitere im Bedarfsfall zugezogene Mitglieder der Direktion des Massnahmezentrums.
 1
-
-§ 33
-Zeitweiser Entzug von Vergünstigungen
-Als Vergünstigungen gelten:
-a. Die Teilnahme an externen Veranstaltungen;
-b. der begleitete oder unbegleitete Ausgang.
-§ 34
-Urlaubssperre
-Die Urlaubssperre besteht in der Verschiebung des nächsten Urlaubstermins um
-maximal vier Wochen.
-§ 35
-Arrest
-Der Arrest wird durch Einschliessung in einer besonders gesicherten Zelle
-ausserhalb der Anstalt vollzogen.
-2
-Er darf die Dauer von 10 Tagen nicht überschreiten.
-3
-Der Eingeschlossene muss mindestens einmal täglich durch einen Mitarbeiter
-oder eine Mitarbeiterin der Anstalt besucht werden.
-
-1
-
-§ 36
-Zuständigkeit zur Anordnung von Diszilplinarstrafen
-Über Disziplinarmassnahmen gemäss Art. 32 entscheidet der Delegiertenrat mit
-Ausnahme von Arreststrafen bis zu drei Tagen, über welche der Direktor oder die
-Direktorin entscheidet.
-§ 37
-Recht auf Gehör
-Vor Anordnung einer Disziplinarstrafe ist der Betroffene anzuhören.
 
 § 40
+1
+
 Aufgaben
+
+Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
+
+266.11
+
+9
+1
+
 Die Aufsichtskommission tritt mindestens einmal pro Quartal zusammen. Ihr
 obliegen:
-a. die Aufsicht über den Anstaltsbetrieb;
+a.1 die Aufsicht über den Betrieb des Massnahmezentrums;
 b. die Stellungnahme zu wichtigen organisatorischen, personellen und baulichen Fragen sowie zu Bewerbungen für Anstellungen von Direktionsmitgliedern;
 c. die Stellungnahme bei wichtigen Punkten der Hausordnung und die Antragstellung an die Justiz-, Polizei- und Militärdirektion über organisatorische,
 personelle und bauliche Massnahmen;
 d. Prüfung und Genehmigung der Jahresrechnung und des Jahresbudgets
 zuhanden der Justiz-, Polizei- und Militärdirektion.
 
-1
+10
 
-1
-
-1
-
-68 - 1.1.2002
-
-Fassung vom 30. Oktober 2001 (GS 34.313), in Kraft seit 1. Januar 2002.
-
-266.11
-
-9
-2
-
-Die Mitglieder der Aufsichtskommission sind verpflichtet, den Kontakt mit der
-Anstalt zu pflegen.
-
-VIII. Beschwerden
-§ 41
-Entscheidung über Beschwerden
-Gegen Entscheide der Direktion und des Delegiertenrates entscheidet die Justiz-,
-Polizei- und Militärdirektion.
-
-IX.
-
-Zutritt
-
-§ 42
-Zutrittsrecht
-Unbefugten Dritten ist das Betreten des Anstaltareals verboten.
-
-X.
-
-Schluss- und Übergangsbestimmungen
-
-§ 43
-Ausführungsbestimmungen
-Die Justiz-, Polizei- und Militärdirektion erlässt eine Hausordnung sowie erforderlichenfalls weitere Ausführungsbestimmungen.
-§ 44
-Aufhebung bisherigen Rechts
 Die landrätliche Verordnung über den Arxhof vom 3. Dezember 1973 1 wird,
 gestützt auf § 148 Absatz 2 der Kantonsverfassung des Kantons Basel-Landschaft2 , aufgehoben.
 § 45
@@ -507,10 +503,50 @@ zur neuen Mitgliederzahl gemäss § 39 Absatz 1 ersetzt.
 Inkrafttreten
 Diese Verordnung tritt am 1. Juni 1993 in Kraft.
 
+2
+
+Die Mitglieder der Aufsichtskommission sind verpflichtet, den Kontakt mit dem
+Massnahmezentrum zu pflegen.2
+
+VIII. Beschwerden
+§ 41
+Entscheidung über Beschwerden
+Gegen Entscheide der Direktion und des Delegiertenrates entscheidet die Justiz-,
+Polizei- und Militärdirektion.
+
+IX.
+
+Zutritt
+
+§ 423
+Zutrittsrecht
+Unbefugten Dritten ist das Betreten des Areals des Massnahmezentrums verboten.
+
+X.
+
+Schluss- und Übergangsbestimmungen
+
+§ 43
+Ausführungsbestimmungen
+Die Justiz-, Polizei- und Militärdirektion erlässt eine Hausordnung sowie erforderlichenfalls weitere Ausführungsbestimmungen.
+§ 44
+
+1
+2
+3
+
+Aufhebung bisherigen Rechts
+
+Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
+Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
+Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
+
+78 - 1.1.2007
+
+266.11
+
 1
 2
 
 GS 25.314, SGS 266.1
 GS 29.276, SGS 100
-
-68 - 1.1.2002
