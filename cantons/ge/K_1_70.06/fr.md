@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.06"
 title: "Règlement d'application des dispositions fédérales relatives à la protection contre les accidents majeurs et les organismes dangereux pour l'environnement"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/175016/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/175017/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31378"
 format: "pdf"
 ---
@@ -56,17 +56,15 @@ b) de donner son préavis, de sa propre initiative ou à la demande des autorit�
 c) d'édicter des directives relatives à l'information de la population sur les risques majeurs;
 d) de rendre régulièrement compte au Conseil d'Etat du suivi de ses activités.
 Art. 4 (3) Composition
-1 La commission est composée de représentants des services suivants, nommés par le Conseil d'Etat :
-a) le service de sécurité du département (ci-après : le service);
-b) la sécurité civile;
-c) le domaine de l'eau;
-d) l'office cantonal de l'inspection et des relations du travail (ci-après : l'office);
-e) la police;
-f) le service sécurité-salubrité de la direction de la police des constructions;
-g) le service du pharmacien cantonal;
-h) la direction de l'aménagement du territoire;
-i) le service cantonal d'intervention environnementale;
-j) le service d'incendie et de secours de la Ville de Genève.
+1 La commission est composée de l'ingénieur de sécurité du département et des représentants des services suivants, nommés par le Conseil d'Etat :
+a) la sécurité civile;
+b) le domaine de l'eau;
+c) l'office cantonal de l'inspection et des relations du travail (ci-après : l'office);
+d) la police;
+e) le service du pharmacien cantonal;
+f) la direction de l'aménagement du territoire;
+g) le service cantonal d'intervention environnementale;
+h) le service d'incendie et de secours de la Ville de Genève. (5)
 2 La commission choisit son président ou sa présidente parmi ses membres.
 
 Chapitre III Protection contre les accidents majeurs
@@ -101,8 +99,8 @@ i) de coordonner le prononcé de décisions, dans les cas où plusieurs autorit�
 j) de se prononcer, dans le cadre des études d'impact sur l'environnement (EIE), sur les aspects liés à la protection contre les accidents majeurs;
 k) de recevoir ou requérir les rapports sur les accidents majeurs survenus dans des entreprises et d'informer les autorités concernées (art. 11, al. 3 et 4, OPAM);
 l) de fournir périodiquement à l'office fédéral de l'environnement, des forêts et du paysage les informations exigées par les articles 16 et 17, OPAM;
-
 m) de renseigner, sur demande, la direction de l'aménagement du territoire dans le cadre de la coordination prévue par l'article 8 de la loi fédérale sur l'aménagement du
+
 territoire, en ce qui concerne l'implantation de nouvelles installations soumises à l'OPAM dans des zones à forte densité de population (zones d'habitation, centres commerciaux,
 stades de sport, etc.), ainsi que l'utilisation des zones à bâtir dans le voisinage d'installations existantes soumises à l'OPAM.(3)
 Art. 9 Autres attributions en matière de risque
@@ -131,11 +129,11 @@ d) la procédure d'autorisation concernant les laboratoires d'analyses médicale
 
 Section 3 Voies de communication
 Art. 12 Autorités compétentes
-1 Le service est compétent pour l'application de l'OPAM aux voies de communication.
+1 L'ingénieur de sécurité du département est compétent pour l'application de l'OPAM aux voies de communication. (5)
 2 Sont réservées les compétences du département des institutions, (2) s'agissant des mesures ordonnées dans le cadre de ses attributions, soit notamment les mesures de limitation de
 la circulation, les autorisations spéciales pour certains véhicules et les expertises des véhicules et des bateaux.
 Art. 13 Attributions
-Le service est chargé :
+L'ingénieur de sécurité du département est chargé : (5)
 a) de déterminer quelles voies de communication doivent être considérées comme des installations ferroviaires et des routes de grand transit au sens de l'article 1, alinéa 2,
 lettres c et d, OPAM;
 b) d'appliquer l'ordonnance sur les accidents majeurs aux voies de communication situées hors des entreprises et servant au transbordement de matières dangereuses, si elles
@@ -253,14 +251,19 @@ vigueur
 28.02.2006
 05.04.2006
 22.08.2006
+13.12.2006
 
 03.03.2005
 28.02.2006
 13.04.2006
 01.09.2006
+01.01.2007
 
 Modifications :
 1. n.t. : 11/1a
-2. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (2, 12)
+2. n.t. : rectification selon 7C/1, B 2 05 (2, 12)
 3. n.t. : 2/1, 4, 8/m, 18/1e
 4. n.t. : 11/1d
+5. n.t. : 4/1, 12/1, 13 phr. 1
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
