@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "32.1"
 title: "Strafprozessordnung"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/23550/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/23553/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5344"
 format: "pdf"
 ---
@@ -32,8 +32,8 @@ jugement des infractions pénales soumises à la juridiction fribourgeoise. Il
 fixe également les attributions des autorités pénales.
 2 Sont réservées les dispositions du droit international, fédéral et
 intercantonal, ainsi que les dispositions spéciales du droit cantonal.
-3 Le présent code est applicable aux enfants et aux adolescents dans la
-mesure fixée par la législation sur la juridiction pénale des mineurs.
+3 Le présent code est applicable aux mineurs dans la mesure fixée par la
+législation sur la juridiction pénale des mineurs.
 
 1
 
@@ -151,8 +151,7 @@ Art. 12
 b) Ordonnance pénale
 Le juge d’instruction peut prononcer par voie d’ordonnance pénale toutes
 les peines et mesures, ou les décisions postérieures à un jugement (art.
-195), qui entreraient dans la compétence d’un juge de police, sauf la peine
-accessoire de l’expulsion (art. 55 du code pénal suisse).
+195), qui entreraient dans la compétence d’un juge de police.
 
 4
 
@@ -167,7 +166,7 @@ peut leur donner des directives. Elle est habilitée à annuler d’office les
 actes de poursuite illégaux.
 2 Elle statue en outre sur les cas que la loi met dans sa compétence,
 notamment sur :
-a) les recours contre la mise en détention préventive ou la mise en
+a) les recours contre la mise en détention avant jugement ou la mise en
 liberté ;
 b) les recours de l’article 202 ;
 c) les demandes d’indemnité ;
@@ -181,23 +180,24 @@ compétence, notamment en matière de circulation routière.
 Art. 15
 Juge de police
 1 Le juge de police connaît des affaires qui paraissent devoir entraîner une
-amende, une peine privative de liberté inférieure ou égale à trois mois ou
-une mesure, à l’exception de celles des articles 42 à 44 et 100bis du code
-pénal suisse.
+amende, une peine pécuniaire inférieure ou égale à 180 jours-amende, une
+peine privative de liberté inférieure ou égale à six mois ou une mesure, à
+l’exception de celles qui sont visées par les articles 59 à 61, 63 et 64 du
+code pénal suisse.
 2 Le juge de police ne peut pas prononcer une peine ou une mesure
 supérieure à celles qui sont mentionnées à l’alinéa 1.
 Art. 16
 Tribunal pénal d’arrondissement
 Le tribunal pénal d’arrondissement connaît des affaires qui paraissent
-devoir entraîner une peine privative de liberté supérieure à trois mois ou
-une mesure des articles 42 à 44 et 100bis du code pénal suisse.
+devoir entraîner une peine pécuniaire de plus de 180 jours-amende, une
+peine privative de liberté supérieure à six mois ou une mesure qui ne
+relève pas de la compétence du juge de police.
 Art. 17
 Tribunal pénal économique
 Le Tribunal pénal économique connaît des affaires portant, pour
 l’essentiel, sur des infractions contre le patrimoine ou des faux dans les
 titres, si leur examen requiert des connaissances économiques spéciales ou
 l’appréciation d’un grand nombre de moyens de preuve écrits.
-
 5
 
 Code de procédure pénale
@@ -306,10 +306,7 @@ l’autorité provisoirement saisie de la cause.
 peut plus être remise en cause devant les autorités fribourgeoises.
 Art. 27
 d) En cas de renvoi en jugement
-1 Les parties ne peuvent contester la compétence des autorités de jugement
-que dans le cadre fixé pour le recours contre la décision de renvoi en
-jugement (art. 166), sauf si la cause d’incompétence se révèle
-ultérieurement.
+1…
 2 L’autorité de jugement qui estime que sa compétence n’est pas donnée
 saisit immédiatement la Chambre pénale. Elle est toutefois liée si la
 question a déjà été tranchée par la Chambre pénale ou son président. Le
@@ -360,8 +357,8 @@ directe à ses intérêts juridiquement protégés.
 ainsi que la victime au sens de l’article 2 de la loi fédérale sur l’aide aux
 victimes d’infractions.
 3 Si le lésé meurt sans avoir expressément renoncé à ses droits, ceux-ci
-passent à chacun de ses proches au sens de l’article 110 ch. 2 du code
-pénal suisse.
+passent à chacun de ses proches au sens de l’article 110 al. 2 du code pénal
+suisse.
 4 Le lésé qui entend participer à la procédure doit se constituer partie
 pénale ou partie civile.
 Art. 32
@@ -405,15 +402,11 @@ b) dans les autres cas où le magistrat qui dirige la procédure l’estime
 nécessaire à la sauvegarde des intérêts du prévenu ou au bon
 déroulement de la procédure.
 Art. 36
-
 c) Prévenu indigent
-
 1 Le prévenu indigent peut requérir la désignation d’un défenseur :
-
-a) lorsque la détention préventive dure depuis plus de quatorze jours ;
+a) lorsque la détention avant jugement dure depuis plus de quatorze
+jours ;
 b) lorsque la difficulté de la cause le justifie ;
-c) lorsqu’il risque une peine d’au moins six mois (avec ou sans sursis) ou
-une mesure privative de liberté ;
 
 10
 
@@ -421,9 +414,12 @@ Code de procédure pénale
 
 32.1
 
+c) lorsqu’il risque une peine pécuniaire d’au moins 180 jours-amende ou
+une peine privative de liberté d’au moins six mois (avec ou sans sursis)
+ou une mesure privative de liberté ;
 d) dans les autres cas où le Ministère public participe aux opérations de la
 procédure ;
-e) ...
+e) …
 2 Le juge rappelle ce droit au prévenu lorsqu’une de ces conditions lui
 paraît remplie.
 Art. 37
@@ -451,20 +447,23 @@ dans la mesure compatible avec leur défense et le bon déroulement de la
 procédure.
 Art. 40
 Défenseur du lésé
-1 Les règles relatives au défenseur choisi du prévenu s’appliquent par
+règles relatives au défenseur choisi du prévenu s’appliquent par
 analogie au défenseur du lésé.
 2 Le lésé peut requérir l’assistance judiciaire. Le président de la Chambre
 pénale ou, après le renvoi en jugement, le président de l’autorité de
 jugement statue. La loi sur l’assistance judiciaire est applicable par
 analogie.
-3 Les règles sur l’assistance et la représentation figurant dans la législation
-sur l’aide aux victimes d’infractions sont réservées.
+1 Les
 
 11
 
 Code de procédure pénale
 
 32.1
+
+3 Les règles sur l’assistance et la représentation figurant dans la législation
+
+sur l’aide aux victimes d’infractions sont réservées.
 
 Art. 41
 Représentation
@@ -500,15 +499,14 @@ défenseurs ni au Ministère public.
 3 Les règles sur le recours à la Chambre pénale (art. 202ss) sont
 applicables. Toutefois, le recours est ouvert sans restriction contre les
 décisions du juge d’instruction relatives à la consultation du dossier ou à la
-participation des défenseurs ou du Ministère public à l’administration des
-preuves.
-
 12
 
 Code de procédure pénale
 
 32.1
 
+participation des défenseurs ou du Ministère public à l’administration des
+preuves.
 Art. 44
 Consultation du dossier
 1 La consultation du dossier a lieu, sous surveillance, au greffe de l’autorité
@@ -522,8 +520,11 @@ CHAPITRE 6
 Opérations de procédure
 1. Langue
 Art. 45
+
 Principes
+
 1 La procédure a lieu :
+
 a) en français dans les arrondissements de la Sarine, de la Gruyère, de la
 Glâne, de la Broye et de la Veveyse ;
 b) en allemand dans l’arrondissement de la Singine ;
@@ -541,8 +542,6 @@ Cas particuliers
 1 Dans l’arrondissement de la Sarine, le prévenu germanophone peut exiger
 l’utilisation de l’allemand comme langue de la procédure s’il est seul
 impliqué, ou si les autres parties sont aussi de langue allemande ou si elles
-y consentent. Pour le jugement de ces causes, le Tribunal d’arrondissement
-de la Sarine forme une section de langue allemande.
 
 13
 
@@ -550,10 +549,11 @@ Code de procédure pénale
 
 32.1
 
-2 Dans l’arrondissement de la Gruyère, le prévenu germanophone domicilié
-
-à Jaun a le choix entre l’allemand et le français comme langue de la
-procédure.
+y consentent. Pour le jugement de ces causes, le Tribunal d’arrondissement
+de la Sarine forme une section de langue allemande.
+2 Dans l’arrondissement de la Gruyère, le prévenu germanophone
+domicilié à Jaun a le choix entre l’allemand et le français comme langue de
+la procédure.
 Art. 47
 Pluralité de prévenus
 Dans l’arrondissement du Lac ainsi que dans les cas de l’article 46 al. 2,
@@ -569,13 +569,11 @@ précédents, avec l’accord du prévenu ou s’il n’en résulte aucun
 inconvénient grave pour lui.
 Art. 49
 Acte d’une partie
-Lorsqu’une partie n’a pas procédé dans la langue de la procédure,
+1 Lorsqu’une partie n’a pas procédé dans la langue de la procédure,
 l’autorité lui impartit, en règle générale, un délai pour fournir la traduction
 de son acte.
 2 La conséquence de l’inobservation du délai de traduction doit être
 indiquée à l’occasion de la fixation de ce délai.
-1
-
 Art. 50
 
 Traduction
@@ -588,11 +586,6 @@ l’autorité ou le greffier peut assurer la traduction s’il parle une langue 
 la personne impliquée comprend.
 3 Le traducteur ou interprète est soumis aux règles relatives à l’expert,
 appliquées par analogie.
-Art. 51
-b) Droit du prévenu
-Le prévenu peut exiger de connaître, dans une langue qu’il comprend, le
-contenu essentiel de l’accusation portée contre lui, du résultat de
-l’administration des preuves, du réquisitoire du Ministère public et des
 
 14
 
@@ -600,6 +593,11 @@ Code de procédure pénale
 
 32.1
 
+Art. 51
+b) Droit du prévenu
+Le prévenu peut exiger de connaître, dans une langue qu’il comprend, le
+contenu essentiel de l’accusation portée contre lui, du résultat de
+l’administration des preuves, du réquisitoire du Ministère public et des
 conclusions de la partie civile et du défenseur, ainsi que le dispositif du
 jugement et des autres décisions.
 2. Dossier judiciaire
@@ -632,16 +630,16 @@ Cas particuliers
 sténogramme doit être conservé au dossier après sa transcription.
 2 L’autorité peut ordonner, en plus de la tenue du procès-verbal,
 l’enregistrement d’importantes opérations de procédure sur un appareil de
-prise de son ou d’image. Les intéressés doivent en être informés au
-préalable.
-3 L’autorité peut ordonner que certaines déclarations importantes,
-notamment celles d’une personne soupçonnée de faux témoignage, soient
 15
 
 Code de procédure pénale
 
 32.1
 
+prise de son ou d’image. Les intéressés doivent en être informés au
+préalable.
+3 L’autorité peut ordonner que certaines déclarations importantes,
+notamment celles d’une personne soupçonnée de faux témoignage, soient
 intégralement consignées au procès-verbal et qu’elles soient lues et signées
 par la personne entendue.
 4 Les photographies, plans, dessins, modèles et autres documents établis,
@@ -675,16 +673,16 @@ poursuite et le jugement font, en règle générale, l’objet de la même
 procédure.
 2 En cas de compétence concurrente entre une autorité de la juridiction
 ordinaire et une autorité spéciale (notamment le préfet ou le conseil
-communal), la jonction des causes a toujours lieu devant l’autorité de la
-juridiction ordinaire.
-3 Pour des raisons d’opportunité, notamment lorsqu’il y a risque de
-prescription, une disjonction des causes peut être ordonnée.
 16
 
 Code de procédure pénale
 
 32.1
 
+communal), la jonction des causes a toujours lieu devant l’autorité de la
+juridiction ordinaire.
+3 Pour des raisons d’opportunité, notamment lorsqu’il y a risque de
+prescription, une disjonction des causes peut être ordonnée.
 5. Décisions
 Art. 59
 Forme et contenu
@@ -708,11 +706,8 @@ a) par la poste
 Les communications écrites sont faites par voie postale sous pli simple ou,
 si nécessaire, par envoi recommandé avec ou sans accusé de réception.
 Art. 61
-
 b) par un agent public
-
 1 Si le destinataire ne peut pas être atteint par la poste, la notification peut
-
 être confiée à un huissier ou, exceptionnellement, à la police.
 2 Les règles du code de procédure civile sont applicables par analogie.
 Art. 62
@@ -720,17 +715,19 @@ c) par un autre mode
 1 Lorsque le destinataire n’a pas d’adresse connue ou ne peut être atteint
 pour un autre motif, la notification a lieu, en principe, dans la Feuille
 officielle et, si cela paraît adéquat et proportionné, dans d’autres journaux.
-2 Les dispositions du droit international, fédéral et intercantonal, ainsi que
-les règles spéciales du droit cantonal, concernant la notification dans le
-canton d’actes émis par des autorités non fribourgeoises ou la notification
-de décisions des autorités fribourgeoises à des personnes domiciliées hors
-du canton, sont réservées.
 
 17
 
 Code de procédure pénale
 
 32.1
+
+2 Les dispositions du droit international, fédéral et intercantonal, ainsi que
+
+les règles spéciales du droit cantonal, concernant la notification dans le
+canton d’actes émis par des autorités non fribourgeoises ou la notification
+de décisions des autorités fribourgeoises à des personnes domiciliées hors
+du canton, sont réservées.
 
 Art. 63
 d) des mandats
@@ -764,20 +761,23 @@ compétente.
 Art. 66
 Prolongation
 1 Un délai fixé par la loi ne peut pas être prolongé.
-2 Un délai fixé par l’autorité peut, sur requête faite en temps utile, être
-prolongé pour des motifs pertinents.
-3 Lorsque l’autorité refuse la prolongation d’un délai, la personne qui
-l’avait requise en temps utile dispose d’un délai de grâce de trois jours dès
-la communication du refus pour procéder à l’acte requis. Cette règle ne
 18
 
 Code de procédure pénale
 
 32.1
 
+2 Un délai fixé par l’autorité peut, sur requête faite en temps utile, être
+
+prolongé pour des motifs pertinents.
+Lorsque l’autorité refuse la prolongation d’un délai, la personne qui
+l’avait requise en temps utile dispose d’un délai de grâce de trois jours dès
+la communication du refus pour procéder à l’acte requis. Cette règle ne
 s’applique toutefois pas lorsque l’autorité avait mentionné au préalable que
 le délai ne serait pas prolongé.
 4 La communication orale du refus suffit à déclencher le délai de grâce.
+3
+
 Art. 67
 Restitution
 1 Celui qui perd définitivement un droit important parce qu’il n’a pas
@@ -806,14 +806,16 @@ eu connaissance dans le cadre de leur activité.
 dans les cas où la loi en dispose autrement.
 3 Les règles sur le secret de fonction et le secret professionnel sont en outre
 applicables, notamment après l’instruction.
-4 Sont réservées les exceptions qui découlent des articles suivants et des
-règles sur l’information du public.
 
 19
 
 Code de procédure pénale
 
 32.1
+
+4 Sont réservées les exceptions qui découlent des articles suivants et des
+
+règles sur l’information du public.
 
 Art. 69
 
@@ -849,10 +851,7 @@ procédure ni à des intérêts privés dignes de protection. L’article 69 al.
 2 Les conditions et les modalités de l’alinéa 1 s’appliquent également à la
 consultation par les parties ou par des tiers du dossier d’une procédure
 close.
-8. Information du public
-Art. 72
-1 Dans la mesure où l’intérêt public le commande, le magistrat qui dirige la
-procédure pourvoit à l’information du public.
+3 L’article 247 est réservé.
 
 20
 
@@ -860,9 +859,11 @@ Code de procédure pénale
 
 32.1
 
-2
-
-L’information doit respecter la présomption d’innocence et porter le
+8. Information du public
+Art. 72
+1 Dans la mesure où l’intérêt public le commande, le magistrat qui dirige la
+procédure pourvoit à l’information du public.
+2 L’information doit respecter la présomption d’innocence et porter le
 moins possible atteinte aux droits de la personnalité des personnes
 concernées. Elle est donnée en règle générale sous forme de communiqués
 écrits.
@@ -875,7 +876,8 @@ Moyens de preuve
 Art. 73
 Liberté de la preuve
 1 Est admis comme preuve tout moyen qui respecte la dignité humaine et
-les principes fondamentaux du droit et qui a une valeur probante suffisante.
+les principes fondamentaux du droit et qui a une valeur probante
+suffisante.
 2 Lorsque les conditions posées à l’alinéa 1 ne sont pas remplies, l’acte est
 considéré comme nul, et toute trace le concernant doit être écartée du
 dossier.
@@ -890,13 +892,6 @@ Inspection des lieux
 Lorsque l’inspection doit avoir lieu dans un bâtiment ou un autre endroit
 clos, les règles sur l’exécution de la visite domiciliaire (art. 128) sont
 applicables par analogie.
-2 L’autorité peut procéder sur les lieux à toute opération de procédure,
-notamment à l’administration de preuves (auditions, reconstitutions, essais,
-etc.).
-Art. 76
-Pièces à conviction
-1 Dans toute la mesure du possible, les écrits et les autres objets pouvant
-servir de pièces à conviction sont conservés en entier et en original. Les
 
 21
 
@@ -904,6 +899,15 @@ Code de procédure pénale
 
 32.1
 
+2 L’autorité peut procéder sur les lieux à toute opération de procédure,
+
+notamment à l’administration de preuves (auditions, reconstitutions, essais,
+etc.).
+
+Art. 76
+Pièces à conviction
+1 Dans toute la mesure du possible, les écrits et les autres objets pouvant
+servir de pièces à conviction sont conservés en entier et en original. Les
 intérêts privés ou publics légitimes sont équitablement pris en
 considération.
 2 Si un objet ne peut pas être versé au dossier, il doit y être documenté de
@@ -925,13 +929,22 @@ Dispense
 a) Liens personnels
 Une personne peut refuser de témoigner lorsqu’elle revêt l’une des qualités
 suivantes :
-a) conjoint, même divorcé, ou fiancé du prévenu ;
+a) conjoint, même divorcé, partenaire enregistré, même après dissolution
+du partenariat, ou fiancé du prévenu ;
 b) personne ayant des enfants en commun avec le prévenu ou vivant
 maritalement avec lui depuis plus d’une année ;
 c) parent ou allié en ligne directe du prévenu ;
-d) sœur ou frère du prévenu, ou leur conjoint ;
-e) sœur ou frère du conjoint du prévenu, ou leur conjoint ;
+d) sœur ou frère du prévenu, ou leur conjoint ou partenaire enregistré ;
+e) sœur ou frère du conjoint ou du partenaire enregistré du prévenu, ou
+leur conjoint ou partenaire enregistré ;
 f) tuteur, curateur ou conseil légal du prévenu.
+
+22
+
+Code de procédure pénale
+
+32.1
+
 Art. 79
 b) Secret de fonction et secret professionnel
 1 Les personnes liées par le secret de fonction ou par le secret
@@ -941,12 +954,6 @@ cantonale.
 2 Même si l’intéressé a consenti à la révélation du secret, les personnes
 tenues au secret professionnel et visées par l’article 321 ch. 1 du code
 pénal suisse restent dispensées de témoigner.
-22
-
-Code de procédure pénale
-
-32.1
-
 Art. 80
 c) Autres secrets
 Une personne qui n’est pas soumise à l’article 321 du code pénal suisse
@@ -976,6 +983,13 @@ a) l’identification du témoin se fasse hors la présence des parties ;
 b) tout ou partie des éléments d’identification soient conservés
 séparément du dossier ;
 c) le témoin ne soit pas visible durant son audition.
+
+23
+
+Code de procédure pénale
+
+32.1
+
 Art. 83
 Expertise
 Le témoin dont la capacité de témoigner ou la crédibilité est douteuse peut
@@ -985,13 +999,6 @@ Art. 84
 Secret de la déposition
 1 Le magistrat qui dirige la procédure peut ordonner à un témoin, sous
 menace des sanctions prévues à l’article 292 du code pénal suisse, de
-
-23
-
-Code de procédure pénale
-
-32.1
-
 garder le secret sur sa déposition, ainsi que sur ce qu’il a appris à cette
 occasion.
 2 La décision détermine la durée de cette obligation.
@@ -1020,13 +1027,6 @@ des enfants et la confrontation entre les prévenus et ceux-ci.
 Art. 88
 Cas
 Sont des personnes appelées à fournir des renseignements :
-a) les personnes qui peuvent entrer en considération comme auteur de
-l’infraction ou comme participant à celle-ci, dans la mesure où il n’y a
-pas lieu de leur reconnaître la qualité de prévenu ;
-b) les personnes qui sont incapables de saisir pleinement la portée d’un
-témoignage ;
-c) les enfants de moins de 15 ans révolus, dans la mesure où il n’y a pas
-lieu de renoncer à leur audition en application de l’article 90.
 
 24
 
@@ -1034,6 +1034,13 @@ Code de procédure pénale
 
 32.1
 
+a) les personnes qui peuvent entrer en considération comme auteur de
+l’infraction ou comme participant à celle-ci, dans la mesure où il n’y a
+pas lieu de leur reconnaître la qualité de prévenu ;
+b) les personnes qui sont incapables de saisir pleinement la portée d’un
+témoignage ;
+c) les enfants de moins de 15 ans révolus, dans la mesure où il n’y a pas
+lieu de renoncer à leur audition en application de l’article 90.
 Art. 89
 Statut
 1 La personne appelée à fournir des renseignements peut refuser de
@@ -1062,6 +1069,13 @@ L’expert peut être appelé à s’exprimer oralement, notamment pour
 présenter le contenu de son rapport ou pour répondre à des questions
 complémentaires.
 3 L’expert a droit à une équitable indemnité.
+
+25
+
+Code de procédure pénale
+
+32.1
+
 Art. 92
 Obligation et récusation
 1 Toute personne domiciliée dans le canton, soumise à l’obligation de
@@ -1071,13 +1085,6 @@ motifs importants de dispense que l’autorité apprécie librement.
 2 L’expert peut être récusé dans les cas et selon la procédure que la loi
 d’organisation judiciaire prévoit pour les juges et les fonctionnaires
 judiciaires.
-
-25
-
-Code de procédure pénale
-
-32.1
-
 Art. 93
 Mission
 1 La mission de l’expert lui est assignée en principe par écrit, et un délai lui
@@ -1103,18 +1110,24 @@ oppose.
 2 Les parties sont avisées du dépôt du rapport, et un délai convenable leur
 est imparti pour présenter leurs observations et pour solliciter, le cas
 échéant, un complément d’expertise ou une contre-expertise.
-5. Actes officiels
-Art. 96
-Les dossiers d’autres procédures officielles et les extraits de registres
-publics sont requis pour être joints à la procédure dans la mesure où ils
-sont nécessaires et propres à apporter la preuve d’un fait ou à établir une
-situation personnelle.
 
 26
 
 Code de procédure pénale
 
 32.1
+
+5. Actes officiels et données personnelles
+Art. 96
+1 Les dossiers d’autres procédures officielles et les extraits de registres
+publics sont requis pour être joints à la procédure dans la mesure où ils
+sont nécessaires et propres à apporter la preuve d’un fait ou à établir une
+situation personnelle.
+2 Les autorités judiciaires peuvent accéder, par voie d’appel, aux données
+du service cantonal chargé des impôts directs 1) et aux données des offices
+de poursuite, nécessaires pour fixer le montant de l’amende ou du jouramende selon la situation économique de l’auteur. Le Conseil d’Etat fixe
+les modalités par voie de règlement.
+1) Actuellement : Service cantonal des contributions.
 
 CHAPITRE 8
 Mesures de contrainte
@@ -1133,6 +1146,13 @@ c) la Cour d’appel, après l’expiration des délais d’appel, dans les caus
 dont elle est saisie ;
 d) la Chambre pénale, d’office ou sur recours, sauf dans les causes dont
 est saisie la Cour d’appel.
+
+27
+
+Code de procédure pénale
+
+32.1
+
 2. Citation
 Art. 99
 Principes
@@ -1148,15 +1168,7 @@ Art. 100 Cas particuliers
 1 Toute personne présente sur les lieux d’une opération peut être citée
 oralement à une autre opération. Dans la mesure du possible, elle reçoit
 séance tenante confirmation écrite de la date et du lieu fixés.
-
-27
-
-Code de procédure pénale
-
-32.1
-
 2 Il est loisible à l’autorité d’interroger, sans autre citation, les personnes
-
 qui se trouvent fortuitement sur les lieux de l’opération ou qui sont en
 détention.
 3 Lorsque la personne convoquée n’est pas tenue de comparaître en
@@ -1175,6 +1187,12 @@ prévues en cas d’insoumission (art. 143).
 Art. 102 Conditions
 1 Le juge, ou dans les affaires de sa compétence le préfet, peut ordonner à
 la police de lui amener une personne, au besoin par la force :
+28
+
+Code de procédure pénale
+
+32.1
+
 a) si, sans raison suffisante, elle n’a pas donné suite à une citation ou si,
 pour des motifs concrets, il est à prévoir qu’elle n’y donnera pas suite ;
 b) si sa comparution immédiate est indispensable ;
@@ -1189,18 +1207,11 @@ mandat d’amener dans les cas visés à l’alinéa 1 let. b.
 2 L’autorité sera particulièrement attentive à respecter les principes de
 proportionnalité et de subsidiarité, notamment à l’égard de personnes
 contre qui l’action pénale n’est pas dirigée.
-
-28
-
-Code de procédure pénale
-
-32.1
-
 Art. 103 Audition immédiate
 1 La personne appréhendée en vertu d’un mandat d’amener doit être
 interrogée immédiatement par l’autorité qui a décerné le mandat.
-2 Après son audition, elle ne peut être retenue que si la détention
-préventive est ordonnée.
+2 Après son audition, elle ne peut être retenue que si la détention avant
+jugement est ordonnée.
 4. Appréhension sans mandat
 Art. 104 Par des particuliers
 1 Chacun est en droit d’appréhender la personne surprise en crime ou délit
@@ -1215,6 +1226,13 @@ infraction ou immédiatement après ;
 b) lorsque la personne tente de se dérober à la poursuite pénale
 immédiatement après la commission d’une telle infraction ou qu’elle
 porte sur elle des traces ou des objets provenant de l’infraction.
+
+29
+
+Code de procédure pénale
+
+32.1
+
 Art. 105 Par la police
 1 La police peut appréhender une personne :
 a) dans les cas visés à l’article 104 ;
@@ -1227,16 +1245,7 @@ Art. 106 Conditions
 celle-ci est fortement soupçonnée d’un crime ou d’un délit et qu’il est
 sérieusement à craindre qu’elle ne se dérobe à la poursuite pénale, qu’elle
 ne la compromette ou qu’elle ne commette une nouvelle infraction grave.
-
-29
-
-Code de procédure pénale
-
-32.1
-
-2
-
-Le placement en garde à vue est ordonné par un officier de police
+2 Le placement en garde à vue est ordonné par un officier de police
 judiciaire.
 2bis La personne qui est retenue en garde à vue peut solliciter son audition
 par le juge d’instruction. Elle est informée de ce droit.
@@ -1248,7 +1257,7 @@ a) si le délai de vingt-quatre heures s’est écoulé depuis le début de la
 garde à vue ;
 b) si les autres conditions qui ont présidé à sa mise en œuvre ne sont plus
 remplies ;
-c) ou si la détention préventive est ordonnée.
+c) ou si la détention avant jugement est ordonnée.
 2 Pour le calcul du délai, la garde à vue est réputée commencer :
 a) au moment où la police refuse de laisser partir une personne qui s’est
 présentée spontanément au poste de police ;
@@ -1256,6 +1265,13 @@ b) à l’heure à laquelle une personne a été convoquée, mais au plus tôt a
 moment où elle s’est effectivement présentée ;
 c) au moment de l’appréhension provisoire par la police ou de la remise à
 la police de la personne appréhendée par des particuliers.
+
+30
+
+Code de procédure pénale
+
+32.1
+
 Art. 108 Formalités
 La police tient, dans ses locaux, un registre consignant, pour chaque
 personne, les aspects essentiels de la garde à vue, notamment le début et la
@@ -1269,16 +1285,9 @@ Si le prévenu le demande, la police informe une tierce personne,
 notamment un proche ou un familier, du fait qu’il est momentanément
 retenu au poste. Cette information peut être différée s’il existe un risque de
 collusion.
-
-30
-
-Code de procédure pénale
-
-32.1
-
-6. Détention préventive
+6. Détention avant jugement
 Art. 110 Conditions
-1 La détention préventive peut être ordonnée lorsque le prévenu est
+1 La détention avant jugement peut être ordonnée lorsque le prévenu est
 fortement soupçonné d’un crime ou d’un délit et que, compte tenu des
 circonstances, il est sérieusement à craindre :
 a) qu’il ne se dérobe à la procédure ou à la sanction attendue en prenant la
@@ -1286,22 +1295,32 @@ fuite ;
 b) qu’il ne compromette la procédure en influençant des personnes, en
 brouillant des pistes ou en perturbant des preuves ;
 c) ou qu’il ne commette de nouvelles infractions graves.
-2 La détention préventive ne doit pas être ordonnée si le but recherché peut
-être atteint par une mesure moins sévère, notamment par la confiscation
-provisoire de documents, l’obligation de se présenter périodiquement à une
-autorité ou la prestation de sûretés.
+2 La détention avant jugement ne doit pas être ordonnée si le but recherché
+peut être atteint par une mesure moins sévère, notamment par la
+confiscation provisoire de documents, l’obligation de se présenter
+périodiquement à une autorité ou la prestation de sûretés.
 Art. 111 Arrestation
-1 La décision de mise en détention préventive est communiquée au
+1 La décision de mise en détention avant jugement est communiquée au
 prévenu, au Ministère public, à la police et à l’établissement de détention
 sous la forme d’un extrait du procès-verbal ou celle d’un mandat d’arrêt.
 2 La personne arrêtée sur mandat doit être entendue par le juge au plus tard
 dans les vingt-quatre heures à compter de son arrestation ou, le cas
 échéant, de sa remise aux autorités fribourgeoises.
-3 Le juge informe la personne arrêtée des faits ou des soupçons qui
+
+31
+
+Code de procédure pénale
+
+32.1
+
+3
+
+Le juge informe la personne arrêtée des faits ou des soupçons qui
 justifient son arrestation ; il lui donne l’occasion de s’exprimer à ce sujet.
 Le juge administre sans délai les preuves qui permettraient d’ordonner une
 mise en liberté. S’il s’agit de la première comparution devant le juge
 d’instruction, les règles de l’article 156 sont en outre applicables.
+
 Art. 112
 
 Information
@@ -1314,20 +1333,13 @@ consulat compétent.
 2 Si, du fait de la détention, des personnes à la charge du détenu paraissent
 avoir besoin d’une aide sociale, le juge d’instruction veille à ce que les
 services sociaux en soient avisés.
-
-31
-
-Code de procédure pénale
-
-32.1
-
 Art. 113
 
 Mise en liberté
 a) Principes
-1 Dès qu’il estime que la détention préventive n’est plus justifiée, le juge
-rend une ordonnance de mise en liberté et prononce, le cas échéant, une
-mesure de remplacement.
+1 Dès qu’il estime que la détention avant jugement n’est plus justifiée, le
+juge rend une ordonnance de mise en liberté et prononce, le cas échéant,
+une mesure de remplacement.
 2 Le prévenu peut, en tout temps, demander sa mise en liberté ; le juge
 statue, sauf circonstances exceptionnelles, dans les cinq jours.
 3 Les compétences de la Chambre pénale sont réservées.
@@ -1344,7 +1356,15 @@ duré moins de dix jours.
 Art. 115 c) Recours
 1 Le recours à la Chambre pénale est ouvert conformément aux articles 202
 et suivants, sous réserve des règles qui suivent.
+
+32
+
+Code de procédure pénale
+
+32.1
+
 2 Le Ministère public dispose d’un délai de trois jours dès la notification de
+
 l’ordonnance de mise en liberté pour motiver le recours annoncé
 conformément à l’article 114 al. 1.
 3 La Chambre pénale statue à bref délai. Si le maintien en détention est
@@ -1357,13 +1377,6 @@ Art. 116 Surveillance
 surveillance, le juge lui adresse :
 a) une copie de l’ordonnance de mise en détention et de celle de mise en
 liberté ;
-
-32
-
-Code de procédure pénale
-
-32.1
-
 b) un rapport périodique, la première fois dans les quatorze jours suivant
 la mise en détention, puis de mois en mois, sauf si la Chambre fixe un
 autre délai.
@@ -1381,6 +1394,7 @@ but de la détention ou l’ordre dans la prison.
 hôpital ou dans un autre établissement approprié. La direction de
 l’établissement reçoit les instructions nécessaires au respect du but de la
 détention.
+
 Art. 118 b) Communications avec l’extérieur
 1 Le prévenu incarcéré ne peut recevoir de visite qu’avec l’autorisation du
 juge. Les entretiens avec les visiteurs se déroulent sous surveillance, sauf
@@ -1389,37 +1403,38 @@ décision contraire du juge.
 juge, sauf décision contraire de celui-ci.
 3 Toutefois, le prévenu a le droit de conférer et de correspondre librement
 avec son défenseur.
-4 Ces droits peuvent être suspendus ou limités par des mesures de contrôle,
-lorsqu’il y a des soupçons concrets d’abus. Ces restrictions doivent être
-préalablement communiquées au prévenu et à son défenseur.
-Art. 119
-
-c) Exécution anticipée
-
-1 Avec l’accord de l’autorité d’exécution des peines, le juge peut faire
-
-transférer le prévenu, qui en fait la demande, dans un établissement
-pénitentiaire en vue de l’exécution anticipée d’une peine ou,
-exceptionnellement, d’une mesure.
-2 L’exécution anticipée est soumise aux dispositions régissant l’exécution,
-pour autant que le but de la détention préventive le permette.
-
 33
 
 Code de procédure pénale
 
 32.1
 
+4 Ces droits peuvent être suspendus ou limités par des mesures de contrôle,
+
+lorsqu’il y a des soupçons concrets d’abus. Ces restrictions doivent être
+préalablement communiquées au prévenu et à son défenseur.
+
+Art. 119
+
+c) Exécution anticipée
+
+1 Avec l’accord de l’autorité d’application des sanctions pénales, le juge
+
+peut faire transférer le prévenu, qui en fait la demande, dans un
+établissement pénitentiaire en vue de l’exécution anticipée d’une peine ou,
+exceptionnellement, d’une mesure.
+2 L’exécution anticipée est soumise aux dispositions régissant l’exécution,
+pour autant que le but de la détention avant jugement le permette.
 Art. 120 Prestation de sûretés
-1 Le montant des sûretés à fournir en remplacement de la détention
-préventive est déterminé en fonction de la situation personnelle du prévenu
+1 Le montant des sûretés à fournir en remplacement de la détention avant
+jugement est déterminé en fonction de la situation personnelle du prévenu
 et de la gravité des faits qui lui sont reprochés.
 2 Les sûretés sont acquises à l’Etat en cas de violation grave de ses
 obligations par le prévenu.
-3 Les sûretés acquises à l’Etat servent en premier lieu au paiement de
-l’amende, puis des frais de procédure et finalement à la réparation du
-dommage subi par le lésé ; le solde éventuel est versé à la caisse de l’Etat.
-L’article 60 du code pénal suisse est réservé.
+3 Les sûretés acquises à l’Etat servent en premier lieu au paiement de la
+peine pécuniaire ou de l’amende, puis des frais de procédure et finalement
+à la réparation du dommage subi par le lésé ; le solde éventuel est versé à
+la caisse de l’Etat. L’article 73 du code pénal suisse est réservé.
 4 Les décisions au sujet des sûretés sont de la compétence du juge devant
 lequel la cause est pendante ou l’a été en dernier lieu.
 Art. 121 Sauf-conduit
@@ -1433,6 +1448,13 @@ de charges ou de conditions.
 condamné à une peine privative de liberté sans sursis ou que les charges ou
 les conditions ne sont pas respectées.
 4 Les conventions internationales sont réservées.
+
+34
+
+Code de procédure pénale
+
+32.1
+
 7. Séquestre
 Art. 122 Conditions
 1 Le juge ordonne le séquestre d’objets et de valeurs s’ils peuvent servir de
@@ -1441,13 +1463,6 @@ l’Etat.
 2 Si la mesure ne souffre aucun retard, la police est aussi autorisée à
 séquestrer provisoirement des objets ou des valeurs. Le juge doit en être
 avisé immédiatement.
-
-34
-
-Code de procédure pénale
-
-32.1
-
 Art. 123 Sommation
 1 Si le but de la mesure ne s’y oppose pas, le détenteur d’objets ou de
 valeurs susceptibles d’être séquestrés est préalablement sommé de les
@@ -1464,6 +1479,24 @@ autorisée.
 4 Si le détenteur de documents s’oppose à leur saisie, ceux-ci sont mis sous
 scellés, puis il est procédé conformément aux règles sur la perquisition des
 documents.
+Art. 124a Destruction ou réalisation en cours d’enquête
+1 Le juge peut ordonner, en cours d’enquête, la destruction ou la vente de
+gré à gré des objets ou des valeurs séquestrés dont la garde est
+dispendieuse ou qui sont exposés à une rapide détérioration ou
+dépréciation ou dont il y a lieu de craindre une utilisation abusive.
+2 La personne qui subit un préjudice en raison de la destruction ou de la
+vente injustifiée de biens séquestrés en obtient réparation sur requête, dans
+la mesure où elle n’a pas provoqué ni aggravé le préjudice par son fait. La
+demande, brièvement motivée, doit être présentée à la Chambre pénale
+
+35
+
+Code de procédure pénale
+
+32.1
+
+dans les trente jours dès l’entrée en force du jugement ou de la décision
+constatant le caractère injustifié de la destruction ou de la vente.
 Art. 125 Restitution
 1 Après la levée du séquestre, les objets et valeurs sont restitués à l’ayant
 droit. Si celui-ci n’est pas connu, les dispositions du code civil suisse
@@ -1481,13 +1514,6 @@ au dossier même après la clôture de la procédure. Les ayants droit sont
 dédommagés dans la mesure où l’équité l’exige.
 4 Les dispositions réglant la confiscation et le partage des valeurs
 patrimoniales confisquées sont réservées.
-
-35
-
-Code de procédure pénale
-
-32.1
-
 8. Visite domiciliaire
 Art. 126 Conditions
 La visite d’un logement ou d’autres locaux peut être entreprise, sans
@@ -1502,6 +1528,13 @@ fera exécuter par la police.
 2 Si la mesure ne souffre aucun retard, la visite domiciliaire peut être
 ordonnée par un officier de police judiciaire. Le juge doit en être avisé
 immédiatement.
+
+36
+
+Code de procédure pénale
+
+32.1
+
 Art. 128 Exécution
 1 Sauf nécessité, la visite domiciliaire ne peut pas commencer ou être
 poursuivie entre 22 heures et 6 heures, ni un dimanche ou un jour férié.
@@ -1522,12 +1555,6 @@ Celle-ci ne peut être pratiquée que par du personnel médical, si possible du
 même sexe que la personne fouillée lorsque celle-ci le demande, ou par un
 médecin.
 
-36
-
-Code de procédure pénale
-
-32.1
-
 Art. 130 b) Perquisition de documents
 1 Les documents (papiers ou autres supports d’information tels que film,
 disque, disquette, cassette) ne peuvent faire l’objet d’une perquisition que
@@ -1544,7 +1571,15 @@ a) en a été déliée ;
 b) a elle-même qualité de prévenu ;
 c) ou si elle détient des objets qui ne lui sont pas destinés ou qui lui ont
 été confiés pour être mis en sûreté.
+
+37
+
+Code de procédure pénale
+
+32.1
+
 4 Le tri et, au besoin, l’examen de documents protégés par le secret sont
+
 opérés par une personne de confiance de la profession, qui doit être traitée
 comme un expert.
 5 La correspondance entre le prévenu et son défenseur ne peut pas faire
@@ -1563,16 +1598,10 @@ b) déterminer la responsabilité pénale du prévenu ou son aptitude à
 prendre part aux opérations de la procédure ou à supporter
 l’incarcération ;
 c) ou respecter d’autres exigences du droit fédéral, notamment pour
-statuer sur le besoin d’une mesure au sens des articles 42 à 44 et 100
+statuer sur le besoin d’une mesure au sens des articles 59 à 61, 63 et 64
 du code pénal suisse.
 2 L’examen d’une personne autre que le prévenu ne peut être ordonné que
 si des faits importants ne peuvent pas être établis d’une autre manière.
-37
-
-Code de procédure pénale
-
-32.1
-
 Même dans ce dernier cas, celui qui est dispensé de témoigner ne peut être
 examiné contre son gré.
 3 Les examens qui nécessitent une atteinte à l’intégrité corporelle ne
@@ -1586,6 +1615,13 @@ Art. 133 c) Exécution
 personne qualifiée.
 2 Le prévenu peut être mis en observation dans un établissement approprié,
 si cela est nécessaire pour l’examen.
+
+38
+
+Code de procédure pénale
+
+32.1
+
 Art. 133a d) Circulation routière
 Les mesures visant au constat de l’incapacité de conduire sont régies par la
 législation sur la circulation routière.
@@ -1602,15 +1638,7 @@ régie par la législation fédérale.
 2 L’autorité compétente pour ordonner la surveillance est le juge
 d’instruction ; la décision doit être soumise pour approbation au président
 de la Chambre pénale.
-
-38
-
-Code de procédure pénale
-
-32.1
-
 3 La Chambre pénale est compétente pour se prononcer sur la licéité et la
-
 proportionnalité de la surveillance.
 4 Les dispositions des alinéas 1 à 3 s’appliquent par analogie à l’utilisation
 d’appareils techniques de surveillance.
@@ -1621,6 +1649,13 @@ Art. 139 Comparaison d’écritures
 Lorsque cela paraît utile à la procédure, l’autorité (juge, préfet ou police)
 peut exiger de chacun qu’il produise des échantillons de son écriture ou
 qu’il se soumette à des tests d’écriture aux fins de comparaison.
+
+39
+
+Code de procédure pénale
+
+32.1
+
 Art. 140 Mesures en cas de décès
 1 En cas de mort suspecte ou violente, ou en cas de décès sur la voie
 publique, la police prend les mesures propres à préserver les traces et à
@@ -1640,16 +1675,10 @@ Art. 142 Eloignement des perturbateurs
 Les personnes qui perturbent les opérations ou qui s’y opposent sans motif
 légitime peuvent être éloignées, au besoin par la force, pour la durée de
 celles-ci.
-
-39
-
-Code de procédure pénale
-
-32.1
-
 12. Insoumission
 Art. 143
 1 Celui qui :
+
 a) ne donne pas suite, sans motif suffisant, à une citation émise par un
 juge, un préfet ou la police,
 b) refuse, après sommation, d’exécuter une obligation de procédure que le
@@ -1657,12 +1686,22 @@ juge, le préfet ou la police lui impose en application du présent code,
 c) ou ne dénonce pas une infraction alors qu’il en avait l’obligation en
 vertu du présent code,
 sera puni d’une amende de 2000 francs au plus et, dans les cas des lettres b
-et c, des arrêts jusqu’à dix jours. Toutefois, si les faits reprochés tombent
-sous le coup des articles 285 et suivants du code pénal suisse, ces derniers
-sont seuls applicables.
+et c, d’une amende de 10 000 francs au plus. Toutefois, si les faits
+reprochés tombent sous le coup des articles 285 et suivants du code pénal
+suisse, ces derniers sont seuls applicables.
 2 La condamnation au paiement des frais frustratoires est réservée.
-3 La peine est prononcée en la forme de l’ordonnance pénale par le
+
+40
+
+Code de procédure pénale
+
+32.1
+
+3
+
+La peine est prononcée en la forme de l’ordonnance pénale par le
 magistrat qui dirige la procédure.
+
 TITRE II
 Déroulement de la procédure
 CHAPITRE 9
@@ -1681,13 +1720,6 @@ recevabilité et de fond de celle-là sont réalisées. Sont réservés les cas 
 un classement ou un non-lieu est autorisé.
 3 Si la poursuite est subordonnée à une plainte ou à une autorisation
 préalable, la procédure ne peut être ouverte qu’après l’établissement de la
-
-40
-
-Code de procédure pénale
-
-32.1
-
 déclaration requise. Les mesures provisoires nécessaires sont cependant
 prises déjà auparavant.
 Art. 145 Forme de la décision
@@ -1700,6 +1732,13 @@ copie à la Chambre pénale. La décision est notifiée aux parties, à moins
 que la communication ne doive en être différée pour garantir le bon
 déroulement de la procédure. Le juge est autorisé, dans ce dernier cas, à
 informer le Ministère public de l’ouverture de la procédure.
+
+41
+
+Code de procédure pénale
+
+32.1
+
 2. Plainte et dénonciation
 Art. 146 Plainte et dénonciation facultative
 1 Quiconque est lésé par une infraction poursuivie sur plainte est habilité à
@@ -1722,13 +1761,6 @@ refuser de témoigner.
 prévues en cas d’insoumission (art. 143).
 5 Demeure réservée l’obligation de dénoncer que la législation spéciale
 impose à d’autres agents publics.
-
-41
-
-Code de procédure pénale
-
-32.1
-
 Art. 148 Destinataire et forme
 1 La plainte ou la dénonciation est adressée au juge d’instruction, ou dans
 les affaires de sa compétence au préfet. Elle peut également l’être au
@@ -1741,7 +1773,16 @@ Art. 149 Conciliation
 préfet pour qu’il tente de concilier le plaignant et le prévenu.
 2 Toutefois, si la même affaire porte également sur des infractions
 poursuivies d’office, le juge d’instruction tente lui-même la conciliation.
-3 Le résultat de la tentative de conciliation est consigné dans un procèsverbal. L’autorité statue, le cas échéant, sur les frais et dépens.
+42
+
+Code de procédure pénale
+
+32.1
+
+3 Le résultat de la tentative de conciliation est consigné dans un procès-
+
+verbal. L’autorité statue, le cas échéant, sur les frais et dépens.
+
 3. Opérations préliminaires de la police
 Art. 150 Compétence et objet
 1 La police exécute les opérations préliminaires à l’ouverture de la
@@ -1752,24 +1793,15 @@ b) aux constatations sur les lieux, à la conservation des indices et des
 preuves, ainsi qu’à l’exploitation des traces ;
 c) à l’audition des personnes impliquées ;
 d) à l’exécution des mesures urgentes ;
-e) à l’accomplissement des tâches qui lui incombent en matière d’aide aux
-victimes.
+e) à l’accomplissement des tâches qui lui incombent en matière d’aide
+aux victimes.
 2 Lorsqu’une personne est en droit de refuser de témoigner ou ne peut être
 appelée qu’à fournir des renseignements, elle doit être avisée de son statut
 et en particulier de son droit de refuser de déposer.
 Art. 151 Rapport et avis immédiat
 1 Toutes les opérations auxquelles la police a procédé et les mesures
 qu’elle a prises font l’objet d’un rapport adressé au magistrat compétent.
-
-42
-
-Code de procédure pénale
-
-32.1
-
-2
-
-Celui-ci doit être avisé immédiatement lorsqu’il paraît nécessaire
+2 Celui-ci doit être avisé immédiatement lorsqu’il paraît nécessaire
 d’obtenir sans délai une décision ou des instructions de sa part, notamment
 lorsqu’il paraît s’agir d’un cas d’instruction qualifiée (art. 153).
 3 Tant qu’un juge d’instruction n’est pas saisi de l’affaire, la police
@@ -1780,7 +1812,15 @@ Art. 152 But et objet
 1 L’instruction a pour but de fournir les éléments nécessaires pour décider
 s’il y a lieu de renoncer à la poursuite, de prononcer une ordonnance
 pénale ou de renvoyer le prévenu en jugement.
+
+43
+
+Code de procédure pénale
+
+32.1
+
 2 Dans toute la mesure utile, l’administration des preuves doit avoir lieu
+
 déjà au cours de l’instruction, notamment pour permettre de restreindre les
 débats.
 3 Le juge d’instruction doit également procéder aux opérations requises par
@@ -1792,6 +1832,7 @@ deux ans ;
 b) des infractions ayant entraîné une mort d’homme ;
 c) ou d’autres infractions désignées par le Tribunal cantonal par voie
 réglementaire.
+
 Art. 154 Conduite des opérations
 1 Le juge conduit personnellement les opérations d’instruction. Avec
 l’accord des parties, il peut déléguer des auditions au greffier, sauf dans les
@@ -1800,13 +1841,6 @@ cas d’instruction qualifiée.
 prévenu peut exiger que, sauf impossibilité reconnue, son audition ou les
 confrontations avec les témoins à charge soient conduites par le juge
 d’instruction lui-même.
-
-43
-
-Code de procédure pénale
-
-32.1
-
 Art. 155 Participation des parties
 1 Les parties ont le droit de participer aux opérations d’instruction, dans la
 mesure de leur droit d’être entendu.
@@ -1823,10 +1857,18 @@ a) Première comparution
 lui est reprochée. Il reçoit une formule résumant ses principaux droits
 (droits de se taire, d’être assisté d’un défenseur, de recourir et de
 demander, le cas échéant, sa mise en liberté).
+44
+
+Code de procédure pénale
+
+32.1
+
 2 Lorsque la police procède à la première audition par délégation du juge
+
 d’instruction, l’alinéa 1 est applicable. La police rappelle en outre au
 prévenu son droit d’exiger une audition par le juge conformément à
 l’article 154 al. 2.
+
 Art. 157 b) Objet
 1 Au cours de l’instruction, le prévenu est invité à s’expliquer sur chacun
 des faits qui lui sont reprochés, ainsi que sur les circonstances qui s’y
@@ -1835,17 +1877,12 @@ rattachent.
 mesure où il importe de les connaître pour la procédure.
 3 Il est invité à s’exprimer sur les preuves administrées.
 Art. 158 Audition finale
-1 Le résultat essentiel d’une instruction volumineuse et complexe est
+Le résultat essentiel d’une instruction volumineuse et complexe est
 communiqué au prévenu lors d’une audition finale, et celui-ci doit avoir
 l’occasion de s’exprimer à son sujet.
 2 Dans le cas d’une instruction qualifiée, une copie du procès-verbal est
 transmise également à la Chambre pénale.
-
-44
-
-Code de procédure pénale
-
-32.1
+1
 
 Art. 159 Complément d’instruction
 1 Dès qu’il estime que l’instruction est terminée, le juge en informe les
@@ -1861,7 +1898,15 @@ Art. 160
 
 a lieu de renoncer à la poursuite, de prononcer une ordonnance pénale ou
 de renvoyer le prévenu devant une autorité de jugement.
+
+45
+
+Code de procédure pénale
+
+32.1
+
 2 La décision de renoncer à la poursuite peut faire l’objet d’un recours à la
+
 Chambre pénale ; l’ordonnance pénale ne peut faire l’objet que d’une
 opposition.
 2. Renonciation à la poursuite
@@ -1880,13 +1925,6 @@ d) dans les cas prévus par la législation sur l’aide aux victimes
 d’infractions.
 2 Le classement n’a pas force de chose jugée. La poursuite pénale peut être
 reprise si les circonstances se modifient.
-
-45
-
-Code de procédure pénale
-
-32.1
-
 Art. 162 Non-lieu
 1 Le juge d’instruction, ou dans les affaires de sa compétence le préfet,
 prononce le non-lieu :
@@ -1901,15 +1939,23 @@ regard de la faute minime de l’auteur et des conséquences
 insignifiantes de l’infraction (cas bagatelles) ;
 2. s’il estime qu’un jugement aboutirait à l’exemption de toute peine ;
 3. s’il estime que l’infraction n’aurait guère d’influence sur la peine,
-sur la mesure ou sur la peine additionnelle au sens de l’article 68
-ch. 2 du code pénal suisse.
+sur la mesure ou sur la peine complémentaire au sens de l’article 49
+al. 2 du code pénal suisse.
 2 Dans les cas d’instruction qualifiée (art. 153), la compétence de
 prononcer un non-lieu incombe à la Chambre pénale.
+
+46
+
+Code de procédure pénale
+
+32.1
+
 Art. 163 Cas particuliers
 1 La renonciation peut être partielle. Elle n’empêche notamment pas la
-poursuite de la procédure lorsque des mesures au sens des articles 58 à 60
+poursuite de la procédure lorsque des mesures au sens des articles 69 à 73
 du code pénal suisse paraissent nécessaires ou qu’il y a lieu de requérir une
-mesure de sûreté en cas d’irresponsabilité du prévenu.
+mesure au sens des articles 59 à 61, 63 ou 64 du code pénal suisse en cas
+d’irresponsabilité du prévenu.
 2 La renonciation à la poursuite dans les cas prévus par le droit fédéral est
 réservée.
 Art. 164
@@ -1919,18 +1965,13 @@ Notification
 1 La décision de renonciation à la poursuite doit être notifiée au Ministère
 
 public dans tous les cas.
+
 2 Le classement prononcé en application de l’article 161 al. 1 let. a peut ne
+
 pas être notifié aux autres parties lorsque l’ouverture de la procédure
 n’avait pas été portée à leur connaissance.
 3 La Chambre pénale est informée de tout non-lieu fondé sur l’article 162
 al. 1 let. c.
-
-46
-
-Code de procédure pénale
-
-32.1
-
 3. Renvoi en jugement
 Art. 165 Décision
 La décision de renvoi en jugement désigne l’autorité saisie, la personne à
@@ -1942,6 +1983,12 @@ Art. 166
 …
 
 Recours
+
+47
+
+Code de procédure pénale
+
+32.1
 
 CHAPITRE 12
 Procédure ordinaire de jugement
@@ -1961,22 +2008,11 @@ question de la culpabilité. La décision sur la culpabilité ne peut être
 attaquée que si elle constitue une décision finale.
 2 Le juge peut, dans un premier temps, ne statuer que sur la question
 pénale et traiter ultérieurement les prétentions civiles.
-Art. 169
-
-Administration des preuves
-
+Art. 169 Administration des preuves
 1 Le juge fonde sa décision sur les preuves qui lui sont apportées au cours
-
 des débats ou sur celles qui figurent au dossier et dont il est donné lecture
 aux débats.
-47
-
-Code de procédure pénale
-
-32.1
-
 2 Il peut toutefois renoncer à l’administration immédiate de preuves aux
-
 débats ou à la lecture de pièces, dans la mesure où les droits des parties, et
 notamment ceux de la défense, n’en sont pas compromis.
 3 Les parties ont, dans tous les cas, le droit d’exiger l’administration
@@ -1987,12 +2023,24 @@ Art. 170 Publicité
 2 Toutefois, le juge ordonne le huis clos total ou partiel dans l’intérêt de
 l’Etat, de l’ordre public ou des bonnes mœurs ou lorsque l’intérêt légitime
 d’une partie ou d’une personne en cause l’exige impérieusement.
+48
+
+Code de procédure pénale
+
+32.1
+
 3 La prise d’images ou de sons est interdite dans la salle d’audience et dans
+
 les bâtiments du tribunal, ainsi que sur les lieux où se déroulent des
 opérations de la procédure.
+
 2. Débats
-Art. 171 Préparation
+Art. 171
+
+Préparation
+
 1 Le président du tribunal ordonne toutes les mesures utiles en vue des
+
 débats, sans préjudice du droit du tribunal de prendre d’autres décisions,
 d’office ou sur requête.
 2 Il procède notamment aux opérations suivantes :
@@ -2010,13 +2058,6 @@ déchéance, les questions préliminaires qu’elles entendent soulever.
 d) Dans les cas complexes, il peut mettre tout ou partie du dossier en
 circulation auprès des juges.
 3 Il peut procéder à une séance préparatoire avec les parties.
-
-48
-
-Code de procédure pénale
-
-32.1
-
 Art. 172 Preuve à futur
 1 S’il est probable que l’administration d’une preuve ne sera pas possible
 lors des débats, le président peut administrer cette preuve préalablement.
@@ -2030,7 +2071,14 @@ a) En général
 2 Toutefois, pour des motifs importants, une partie peut requérir d’être
 dispensée de comparaître. La décision sur cette requête n’est pas sujette à
 recours.
+49
+
+Code de procédure pénale
+
+32.1
+
 3 Le juge peut, dans la citation, indiquer à une partie autre que l’accusé que
+
 sa présence aux débats n’est pas indispensable. Cette mention équivaut à
 une dispense.
 4 La partie dispensée de comparaître peut se faire représenter par son
@@ -2051,17 +2099,10 @@ adéquates.
 pas aux débats et n’y est pas représenté, ne peut plus attaquer le jugement
 en cette qualité. Cette conséquence doit être mentionnée dans la citation.
 5 Le lésé constitué partie civile qui, de manière injustifiée, ne comparaît
-pas aux débats et n’y est pas représenté, est renvoyé à faire valoir ses droits
-devant le juge civil, à moins qu’il ne soit une victime au sens de la loi
-fédérale sur l’aide aux victimes d’infractions. Cette conséquence doit être
-mentionnée dans la citation.
-
-49
-
-Code de procédure pénale
-
-32.1
-
+pas aux débats et n’y est pas représenté, est renvoyé à faire valoir ses
+droits devant le juge civil, à moins qu’il ne soit une victime au sens de la
+loi fédérale sur l’aide aux victimes d’infractions. Cette conséquence doit
+être mentionnée dans la citation.
 Art. 175 c) Ministère public
 1 Le Ministère public a l’obligation de comparaître :
 a) lorsque l’accusé est renvoyé pour des infractions ayant justifié une
@@ -2073,6 +2114,13 @@ liberté devrait être prononcée.
 2 Dans les causes mentionnées à la lettre c ci-dessus ainsi que dans celles
 où il entend comparaître bien que sa présence ne soit que facultative, le
 Ministère public doit, dans les trente jours dès la communication de la
+
+50
+
+Code de procédure pénale
+
+32.1
+
 décision de renvoi, aviser l’autorité saisie du fait qu’il comparaîtra aux
 débats ; celle-ci en fait mention dans le dossier.
 Art. 176 Ouverture
@@ -2097,14 +2145,7 @@ que l’accusé n’y renonce expressément.
 2 Il en va de même s’il se révèle que l’infraction tombe sous le coup de
 dispositions légales plus sévères que celles qui sont mentionnées dans la
 décision de renvoi.
-50
-
-Code de procédure pénale
-
-32.1
-
 3 Dans tous les cas, l’accusé doit être mis en mesure de se défendre contre
-
 la modification intervenue.
 Art. 179 Réquisitoire et plaidoiries
 1 Après la clôture de la procédure probatoire, le Ministère public prononce
@@ -2113,6 +2154,13 @@ puis à la défense. Le président peut donner la parole aux parties une
 seconde fois.
 2 Avant de prononcer la clôture des débats, le président invite l’accusé à
 dire s’il a quelque chose à ajouter pour sa défense.
+
+51
+
+Code de procédure pénale
+
+32.1
+
 3. Jugement
 Art. 180 Délibérations
 1 Le tribunal délibère et vote à huis clos.
@@ -2133,23 +2181,25 @@ l’article 59 :
 a) la constatation de la culpabilité ou de l’innocence de l’accusé ou la
 décision de ne pas donner suite à l’accusation ;
 b) la peine ou la mesure prononcée ainsi que la décision relative à
-l’imputation de la détention préventive ;
+l’imputation de la détention avant jugement ;
 c) la décision relative aux prétentions civiles, aux mesures selon les
-articles 57 à 61 du code pénal suisse et à l’attribution des frais et
+articles 66 à 73 du code pénal suisse et à l’attribution des frais et
 dépens ;
-51
-
-Code de procédure pénale
-
-32.1
-
 d) la qualification des infractions retenues et la désignation des
-dispositions légales appliquées.
+dispositions légales appliquées ;
+e) le cas échéant, la motivation circonstanciée du choix de la courte peine
+privative de liberté ferme.
 2 Le dispositif écrit du jugement est notifié sans délai aux parties et aux
 tiers directement touchés dans leurs intérêts juridiquement protégés.
 Art. 183 Motivation
 1 Le jugement comprend, outre le dispositif, les conclusions des parties et
 la motivation en fait et en droit. Il est notifié aux parties et aux tiers
+52
+
+Code de procédure pénale
+
+32.1
+
 directement touchés dans leurs intérêts juridiquement protégés, en principe
 dans les trente jours à compter du prononcé.
 2 Toutefois, lorsque la peine prononcée aurait pu entrer dans la compétence
@@ -2168,6 +2218,7 @@ Dessaisissement
 juge de police suspend la procédure et renvoie le dossier au tribunal pénal
 d’arrondissement. Il en informe le Ministère public.
 2 Cette décision n’est pas sujette à recours.
+
 Art. 186 Jugement
 1 Le juge de police dicte, à huis clos, les considérants essentiels et le
 dispositif du jugement, puis les ouvre en séance publique.
@@ -2175,21 +2226,22 @@ dispositif du jugement, puis les ouvre en séance publique.
 délai aux parties et aux tiers directement touchés dans leurs intérêts
 juridiquement protégés. Ils tiennent lieu de jugement si la rédaction
 intégrale n’est pas requise.
+2bis Lorsqu’il prononce une courte peine privative de liberté ferme, le juge
+de police motive ce choix de manière circonstanciée.
 3 Le jugement n’est entièrement motivé par écrit que si une partie le
 requiert dans les dix jours à compter de la notification du dispositif.
 4 Le jugement motivé est, en principe, rédigé dans les vingt jours suivant la
 réception de la demande de rédaction.
+5 Celui qui entend recourir en appel doit demander la rédaction complète
+du jugement. Est réservé le cas de l’appel consécutif au refus d’accorder le
+relief.
 
-52
+53
 
 Code de procédure pénale
 
 32.1
 
-5 Celui qui entend recourir en appel doit demander la rédaction complète
-
-du jugement. Est réservé le cas de l’appel consécutif au refus d’accorder le
-relief.
 CHAPITRE 13
 Procédures spéciales
 1. Ordonnance pénale
@@ -2203,10 +2255,12 @@ pour autant qu’elle soit indispensable pour la compréhension de
 l’ordonnance, une brève motivation ;
 b) la déclaration de culpabilité, la peine prononcée et la décision relative à
 l’attribution des frais et, le cas échéant, aux mesures selon les articles
-57 à 61 du code pénal suisse ;
+66 à 73 du code pénal suisse ;
 c) la qualification des infractions retenues et la désignation des
 dispositions légales appliquées ;
 d) l’indication du droit d’opposition et des règles sur la force exécutoire.
+3 En cas de condamnation à une courte peine privative de liberté ferme,
+l’ordonnance pénale contient en outre une motivation du choix de la peine.
 Art. 188 Opposition
 1 Le condamné et le Ministère public peuvent faire opposition écrite auprès
 du juge d’instruction, dans les trente jours dès la notification de
@@ -2219,15 +2273,15 @@ même occasion, s’il entend comparaître aux débats ; il envoie une copie
 pour information au condamné.
 4 Lorsque, après notification par la voie de la Feuille officielle, l’autorité
 parvient à notifier effectivement l’ordonnance pénale, un nouveau délai
+d’opposition pour le condamné commence à courir dès la notification
+personnelle.
 
-53
+54
 
 Code de procédure pénale
 
 32.1
 
-d’opposition pour le condamné commence à courir dès la notification
-personnelle.
 Art. 189
 
 Suite de la procédure
@@ -2261,17 +2315,19 @@ doute sur sa compétence, il soumet le cas au juge d’instruction.
 2 Lorsqu’un traitement sommaire de l’affaire n’est pas adéquat en raison
 des difficultés particulières de la cause ou lorsqu’une mesure de contrainte
 paraît nécessaire, le préfet se dessaisit et transmet le dossier au juge
-54
+d’instruction. Les dispositions spéciales, notamment celles qui sont
+relatives à la délivrance de citations (art. 99ss) ou de mandats d’amener
+(art. 102ss), demeurent réservées.
+55
 
 Code de procédure pénale
 
 32.1
 
-d’instruction. Les dispositions spéciales, notamment celles qui sont
-relatives à la délivrance de citations (art. 99ss) ou de mandats d’amener
-(art. 102ss), demeurent réservées.
 3 Les sanctions et les décisions postérieures (art. 195) de la compétence du
+
 préfet sont prononcées en la forme de l’ordonnance pénale.
+
 Art. 194 Ordonnance pénale
 1 Les articles 187 et suivants sont applicables par analogie à l’ordonnance
 pénale rendue par le préfet, sous réserve des règles qui suivent.
@@ -2285,23 +2341,15 @@ Art. 195
 1 Sauf disposition contraire, le magistrat ou le président du tribunal qui a
 
 statué prend les décisions postérieures au jugement que la loi place dans la
-compétence du juge (p. ex. la révocation du sursis ou la conversion des
-amendes en arrêts).
+compétence du juge.
 2 Il procède aux enquêtes nécessaires et donne l’occasion aux intéressés de
-s’exprimer. Les autorités d’exécution et le Ministère public peuvent
-prendre des conclusions.
+s’exprimer. L’autorité d’application des sanctions pénales et le Ministère
+public peuvent prendre des conclusions.
 3 La décision est rendue, en principe, sans débats et est communiquée au
 condamné ainsi qu’au Ministère public, par écrit, avec une brève
 motivation et l’indication des voies de droit.
 4 La procédure de l’ordonnance pénale demeure réservée dans les affaires
 de la compétence du préfet ou du juge d’instruction.
-
-55
-
-Code de procédure pénale
-
-32.1
-
 CHAPITRE 14
 Voies de droit
 1. Dispositions communes
@@ -2312,6 +2360,12 @@ a) En général
 A qualité pour agir :
 a) le prévenu, l’accusé ou le condamné ;
 b) le Ministère public ;
+56
+
+Code de procédure pénale
+
+32.1
+
 c) le lésé, dans les limites fixées à l’article 197 ;
 d) un tiers, dans la mesure où il est atteint directement dans ses intérêts
 juridiquement protégés ;
@@ -2331,17 +2385,11 @@ prétentions civiles.
 est déchu du droit de recourir en raison de son défaut aux débats de
 première instance (art. 174 al. 4).
 Art. 198 c) Après la mort du condamné
-1 Après la mort du condamné, un de ses proches au sens de l’article 110
-ch. 2 du code pénal suisse est en droit d’agir pour obtenir la modification
+1 Après la mort du condamné, un de ses proches au sens de l’article 110 al.
+2 du code pénal suisse est en droit d’agir pour obtenir la modification
 d’une sentence qui entache gravement la mémoire du défunt.
 2 Il est substitué dans les droits qu’avait le condamné au moment de son
 décès. Si, à ce moment-là, le délai d’appel n’était pas encore écoulé, il
-56
-
-Code de procédure pénale
-
-32.1
-
 recommence à courir à compter de la date à laquelle le proche a eu
 connaissance du décès.
 Art. 199
@@ -2354,12 +2402,15 @@ recourant.
 pièces utiles et être signé par le recourant ou son défenseur.
 3 Les exigences supplémentaires posées par l’article 214 al. 2 en matière
 d’appel sont réservées.
-Art. 200
 
-b) Conséquences des irrégularités
+57
 
+Code de procédure pénale
+
+32.1
+
+Art. 200 b) Conséquences des irrégularités
 1 Le mémoire qui ne comprend pas de conclusions ou de motifs est déclaré
-
 irrecevable.
 2 Si les conclusions ou les motifs ne sont pas exprimés avec une clarté
 suffisante ou si le mémoire ne satisfait pas aux exigences de l’article 199
@@ -2380,12 +2431,6 @@ analogie.
 Art. 202 Objet
 1 Le recours à la Chambre pénale est recevable contre toute décision,
 mesure ou omission du juge d’instruction, du préfet, du juge de police, du
-57
-
-Code de procédure pénale
-
-32.1
-
 tribunal pénal d’arrondissement, du Tribunal pénal économique, de la Cour
 d’appel pénal ou de leur président, pour autant qu’aucune autre voie de
 droit ne soit ouverte et que la loi ne déclare pas la décision définitive.
@@ -2397,6 +2442,12 @@ sauf si elles concernent des mesures de contrainte ou sont dirigées
 contre des tiers ;
 c) les jugements rendus par la Cour d’appel pénal ;
 d) les citations à comparaître ;
+58
+
+Code de procédure pénale
+
+32.1
+
 e) les décisions de renvois en jugement.
 Art. 203 Délai
 1 Le recours doit être interjeté auprès de la Chambre pénale dans les dix
@@ -2419,13 +2470,6 @@ Art. 206 Pouvoir de cognition et procédure
 1 La Chambre pénale n’est pas liée par les conclusions du recourant.
 2 Elle statue sur la base du dossier, à moins qu’elle n’ordonne ou ne
 procède à des mesures d’instruction complémentaires.
-
-58
-
-Code de procédure pénale
-
-32.1
-
 4. Relief
 Art. 207 Requête
 1 La personne condamnée par défaut a droit à être jugée à nouveau, en la
@@ -2435,9 +2479,19 @@ révision est ouverte.
 2 La requête doit être présentée au juge qui a rendu le jugement par défaut
 dans les dix jours à compter du moment où le condamné a eu connaissance
 effective de ce jugement.
-3 La requête doit exposer les causes qui ont empêché le condamné de
+
+59
+
+Code de procédure pénale
+
+32.1
+
+3
+
+La requête doit exposer les causes qui ont empêché le condamné de
 comparaître et la mesure dans laquelle le condamné demande la répétition
 des débats.
+
 Art. 208 Effets
 1 La requête ne suspend l’exécution du jugement que si le juge l’ordonne.
 2 Le condamné qui est laissé en liberté doit indiquer l’adresse à laquelle il
@@ -2459,15 +2513,7 @@ instruction.
 l’ouverture des débats, le jugement par défaut tombe. Le juge peut
 cependant se fonder sur les preuves administrées lors du jugement par
 défaut dans la mesure où l’accusé ne les conteste pas.
-
-59
-
-Code de procédure pénale
-
-32.1
-
 3 Une nouvelle absence injustifiée est considérée comme un retrait de la
-
 requête de relief. Cette conséquence est mentionnée dans la citation.
 5. Appel
 Art. 211 Objet
@@ -2476,15 +2522,28 @@ au jugement (art. 195) rendus par le juge de police, le tribunal pénal
 d’arrondissement ou le Tribunal pénal économique.
 2 L’appel peut être limité à certaines parties du jugement, pour autant
 qu’elles puissent être jugées de façon indépendante.
+60
+
+Code de procédure pénale
+
+32.1
+
 3 Le condamné par défaut ne peut recourir en appel que si sa requête de
+
 relief a été rejetée. Dans ce cas, l’appel est recevable même si le jugement
 rendu par le juge de police n’avait pas été entièrement motivé.
-Art. 212 Motifs
+
+Art. 212
+
+Motifs
+
 1 L’appel peut être interjeté pour tout vice de la procédure ou du jugement.
-2 Toutefois, l’appel dirigé contre un jugement prononçant une amende
-inférieure à 3000 francs et/ou une peine privative de liberté de moins de
-dix jours ou contre un jugement du Tribunal pénal économique ne peut être
-interjeté que :
+2
+
+Toutefois, l’appel dirigé contre un jugement prononçant une amende
+inférieure à 3000 francs, une peine pécuniaire inférieure à dix joursamende, un travail d’intérêt général de moins de quarante heures ou une
+peine privative de liberté de moins de dix jours ou dirigé contre un
+jugement du Tribunal pénal économique ne peut être interjeté que :
 a) pour violation du droit matériel ;
 b) pour violation, au cours des débats, d’une règle essentielle de
 procédure ;
@@ -2500,20 +2559,20 @@ Art. 214 Délai et forme
 1 L’appel est adressé au Tribunal cantonal dans les trente jours dès la
 notification du jugement motivé ou de la décision rejetant la demande de
 relief.
-60
-
-Code de procédure pénale
-
-32.1
-
 2 Le mémoire d’appel contient :
-
 a) la désignation du jugement attaqué ;
 b) les conclusions, en particulier l’indication exacte des points du
 jugement qui sont attaqués et des modifications qui sont demandées ;
 c) les motifs à l’appui des conclusions, y compris les nouvelles
 allégations ;
 d) le cas échéant, les moyens de preuve dont l’administration est requise.
+
+61
+
+Code de procédure pénale
+
+32.1
+
 Art. 215 Effet suspensif
 1 L’appel suspend l’entrée en force du jugement dans la mesure où il est
 attaqué.
@@ -2537,21 +2596,21 @@ Art. 217 Procédure écrite
 La Cour d’appel peut renoncer à tenir des débats :
 a) si l’appel porte exclusivement sur une question de droit ;
 b) si l’appel est interjeté contre une condamnation à une amende
-inférieure à 3000 francs et/ou une peine privative de liberté de moins
-de dix jours ;
+inférieure à 3000 francs, une peine pécuniaire inférieure à dix joursamende, un travail d’intérêt général de moins de quarante heures ou
+une peine privative de liberté de moins de dix jours ;
 c) si l’appel porte exclusivement sur l’attribution des frais et dépens ou
-sur des mesures au sens des articles 57 à 61 du code pénal suisse ;
+sur des mesures au sens des articles 66 à 73 du code pénal suisse ;
+d) si l’appel est interjeté contre une décision postérieure au jugement (art.
+195) ;
+e) si l’appel est dirigé contre un jugement par défaut dont le relief a été
+refusé.
 
-61
+62
 
 Code de procédure pénale
 
 32.1
 
-d) si l’appel est interjeté contre une décision postérieure au jugement (art.
-195) ;
-e) si l’appel est dirigé contre un jugement par défaut dont le relief a été
-refusé.
 Art. 218 Comparution
 1 Lorsque, sans raison valable, l’appelant ne comparaît pas, la procédure
 est périmée une heure après celle qui a été fixée pour les débats. Cette
@@ -2585,19 +2644,20 @@ Interdiction d’aggravation
 s’il n’a été attaqué qu’en sa faveur.
 Cette règle vaut également pour le nouveau jugement rendu après le
 renvoi de la cause à un juge de première instance.
+
 2
-
-62
-
-Code de procédure pénale
-
-32.1
 
 Art. 222 Ouverture et communication de l’arrêt
 1 L’arrêt est ouvert et son dispositif est notifié conformément aux règles
 applicables au jugement rendu par un tribunal pénal d’arrondissement.
 2 En cas de déclaration de pourvoi en nullité auprès du Tribunal fédéral, la
 rédaction de l’arrêt motivé a lieu conformément aux règles du droit fédéral.
+63
+
+Code de procédure pénale
+
+32.1
+
 A défaut d’une telle déclaration, la rédaction et l’envoi de l’arrêt motivé
 doivent avoir lieu, en principe, dans les trente jours à compter du prononcé
 de l’arrêt.
@@ -2607,8 +2667,8 @@ et de l’arrêt motivé.
 Art. 223 Objet
 1 La révision d’un jugement ou d’une autre décision judiciaire finale entrés
 en force, y compris d’une ordonnance pénale, peut être demandée :
-a) lorsque des faits ou des moyens de preuve importants ne se sont révélés
-que postérieurement au jugement ;
+a) lorsque des faits ou des moyens de preuve importants ne se sont
+révélés que postérieurement au jugement ;
 b) lorsqu’un crime ou un délit, notamment un faux témoignage ou une
 corruption, a influé sur le jugement ;
 c) lorsque deux jugements contradictoires ont été rendus sur les mêmes
@@ -2625,19 +2685,17 @@ président de la Chambre pénale le décide.
 Art. 226 Procédure
 1 La demande de révision doit être soumise aux autres parties pour
 observations.
+2 Si une administration de preuves est nécessaire pour statuer sur la
+demande, le président de la Chambre pénale y procède d’office ou en
+charge un juge d’instruction ; il peut aussi ordonner que ces preuves soient
+administrées lors des débats.
 
-63
+64
 
 Code de procédure pénale
 
 32.1
 
-2
-
-Si une administration de preuves est nécessaire pour statuer sur la
-demande, le président de la Chambre pénale y procède d’office ou en
-charge un juge d’instruction ; il peut aussi ordonner que ces preuves soient
-administrées lors des débats.
 Art. 227 Décision
 1 En principe, la Chambre pénale tient des débats et procède nonobstant
 l’absence d’une partie.
@@ -2669,16 +2727,17 @@ il a donné lieu à la procédure ou en a rendu plus difficile le déroulement.
 3 Un prévenu incapable de discernement peut être condamné au paiement
 des frais, si et dans la mesure où l’équité l’exige.
 
-64
+Art. 230 b) Héritiers du prévenu
+1 Lorsque le prévenu décède avant qu’une décision ait été rendue ou soit entrée
+en force, ses héritiers peuvent être appelés à supporter les frais de procédure si
+l’équité l’exige, notamment si la commission d’une infraction est suffisamment
+
+65
 
 Code de procédure pénale
 
 32.1
 
-Art. 230 b) Héritiers du prévenu
-1 Lorsque le prévenu décède avant qu’une décision ait été rendue ou soit entrée
-en force, ses héritiers peuvent être appelés à supporter les frais de procédure si
-l’équité l’exige, notamment si la commission d’une infraction est suffisamment
 établie. Ils ne sont tenus que proportionnellement à leurs droits de succession et
 jusqu’à concurrence de leur enrichissement.
 2 Les règles sur les décisions postérieures au jugement (art. 195) sont
@@ -2709,17 +2768,21 @@ en résultent.
 Art. 235 Avance
 La partie qui requiert l’administration de preuves devant servir uniquement
 à juger du bien-fondé des conclusions civiles peut être tenue d’en avancer
-65
+ou d’en garantir les frais, sauf en cas d’assistance judiciaire. L’autorité lui
+impartit un délai convenable à cette fin.
+
+66
 
 Code de procédure pénale
 
 32.1
 
-ou d’en garantir les frais, sauf en cas d’assistance judiciaire. L’autorité lui
-impartit un délai convenable à cette fin.
-Art. 236 Sûretés pour la perception des amendes et frais
+Art. 236
+
+Sûretés pour la perception des amendes, des peines pécuniaires
+et des frais
 1 L’autorité peut séquestrer des biens du prévenu dans la mesure nécessaire
-à couvrir les frais et amendes prévisibles :
+à couvrir les frais, amendes et peines pécuniaires prévisibles :
 a) lorsqu’il est sérieusement à craindre que le prévenu ne s’enfuie ou ne
 fasse disparaître ses biens ;
 b) lorsque le prévenu n’a pas de domicile fixe ;
@@ -2732,12 +2795,8 @@ Toutefois, en cas de décision incidente ou de renonciation partielle à la
 poursuite, elle peut réserver l’attribution des frais à la décision finale.
 2 Le montant des frais de procédure est fixé par le magistrat qui a dirigé la
 procédure, dans une liste détaillée qui est jointe au dossier.
-Art. 238
-
-Voies de droit
-
+Art. 238 Voies de droit
 1 La décision d’attribution des frais de procédure peut être attaquée par les
-
 mêmes voies de droit que la décision principale.
 2 La décision de fixation peut faire l’objet d’une réclamation auprès de
 l’autorité dont elle émane dans les trente jours dès sa notification. La
@@ -2748,17 +2807,16 @@ La liste des frais définitive et signée par le juge de police, le président d
 tribunal ou, dans les affaires de leur compétence, par le préfet ou le juge
 d’instruction vaut jugement exécutoire au sens de l’article 80 de la loi
 fédérale sur la poursuite pour dettes et la faillite.
-
-66
+2. Dépens et indemnité de partie
+Art. 240 Dépens
+Il n’est alloué de dépens que dans le cadre du jugement des conclusions
+civiles et conformément aux règles de la procédure civile appliquées par
+67
 
 Code de procédure pénale
 
 32.1
 
-2. Dépens et indemnité de partie
-Art. 240 Dépens
-Il n’est alloué de dépens que dans le cadre du jugement des conclusions
-civiles et conformément aux règles de la procédure civile appliquées par
 analogie. En cas de renvoi au juge civil ordinaire, chaque partie supporte
 ses dépens jusqu’à droit connu.
 Art. 241 Indemnité de partie
@@ -2786,13 +2844,6 @@ mesure où l’équité l’exige.
 3 L’autorité qui prononce une mise en liberté, un non-lieu ou un
 acquittement rappelle au prévenu qui n’est pas pourvu d’un défenseur les
 règles des articles 242 à 244.
-
-67
-
-Code de procédure pénale
-
-32.1
-
 Art. 243 Demande
 1 La demande brièvement motivée doit être présentée dans les trente jours
 à compter de la notification de la décision de renonciation à la poursuite,
@@ -2800,17 +2851,20 @@ de mise en liberté ou d’acquittement ou, à défaut, à compter de l’acte o
 l’omission allégués.
 2 Elle est adressée à la Chambre pénale, qui statue en règle générale après
 avoir entendu les autres parties et l’autorité ou l’agent concernés.
+
+68
+
+Code de procédure pénale
+
+32.1
+
 Art. 244 Réserve de la loi sur la responsabilité
 Le demandeur demeure libre d’agir aux conditions et selon les formes
 prévues par la loi sur la responsabilité civile des collectivités publiques et
 de leurs agents pour la partie du préjudice qui n’aurait pas été réparée en
 vertu du présent code.
-Art. 245
-
-Action récursoire
-
+Art. 245 Action récursoire
 1 L’Etat est en droit de récupérer tout ou partie de l’indemnité auprès de
-
 celui qui, par sa faute grave, a causé ou augmenté le préjudice. En cas de
 contestation, la prétention doit être réglée par l’action de droit
 administratif, conformément au code de procédure et de juridiction
@@ -2823,19 +2877,12 @@ recherchée.
 sur la responsabilité des collectivités publiques et de leurs agents est
 réservée.
 CHAPITRE 16
-Force exécutoire et exécution
+Force exécutoire, application et exécution des sanctions pénales
 1. Force exécutoire
 Art. 246
 1 Les jugements et autres décisions susceptibles d’appel acquièrent force
 exécutoire dès que :
 a) le délai d’appel a expiré sans avoir été utilisé ;
-
-68
-
-Code de procédure pénale
-
-32.1
-
 b) la procédure d’appel a été liquidée autrement que par l’admission du
 recours, notamment par suite du retrait de l’appel ou d’une décision
 d’irrecevabilité ou de rejet.
@@ -2844,33 +2891,6 @@ l’article 192.
 3 Les autres décisions acquièrent force exécutoire dès la communication de
 leur dispositif, sous réserve des règles sur l’effet suspensif posées par le
 droit fédéral ou cantonal.
-4 Dans les cas des alinéas 1 et 2, l’entrée en force rétroagit au jour de
-l’ouverture publique ou, à défaut, de la notification du dispositif.
-5 L’entrée en force des jugements est mentionnée au dossier et, le cas
-échéant, communiquée sans délai aux organes d’exécution des peines, ainsi
-qu’aux parties qui avaient été informées du moyen de droit déposé.
-2. Exécution
-Art. 247
-
-Peines privatives de liberté et mesures de sûreté
-a) Compétence et procédure
-1 Sauf disposition contraire, l’exécution des peines privatives de liberté et
-des mesures de sûreté est de la compétence de la Direction en charge de
-l’exécution des peines et des établissements de détention 1).
-2 Celle-ci dispose du Service de l’exécution des peines.
-3 Les décisions de ces autorités sont sujettes à recours conformément au
-code de procédure et de juridiction administrative.
-1) Actuellement : Direction de la sécurité et de la justice.
-
-Art. 248 b) Début
-Le Service de l’exécution des peines fixe le début de l’exécution des
-peines privatives de liberté et des mesures de sûreté entrées en force, à
-moins que le juge compétent n’ait ordonné l’exécution immédiate ou que le
-condamné n’exécute déjà la peine ou la mesure à sa demande.
-Art. 249 c) Frais
-Sous réserve de disposition contraire du droit fédéral, le condamné
-participe aux frais d’exécution, notamment en ce qui concerne sa pension
-et, le cas échéant, les frais médicaux, pharmaceutiques et dentaires.
 
 69
 
@@ -2878,27 +2898,36 @@ Code de procédure pénale
 
 32.1
 
-Art. 250 Autres points du dispositif
-1 L’exécution des points du dispositif autres que les peines et mesures
-privatives de liberté, soit notamment le recouvrement des amendes et des
-frais de procédure ainsi que les mesures y relatives, incombe à l’autorité
-qui a rendu la décision. Elle peut déléguer cette compétence à son greffier.
-2 Cette autorité engage, le cas échéant, la procédure de conversion en arrêts
-des amendes irrécupérables.
-3 Les créances de frais de l’Etat sont soumises à la prescription décennale ;
-les dispositions du code des obligations sont applicables par analogie. Ces
-créances sont productives d’intérêts.
-Art. 251 Remise des frais de procédure
-La Direction chargée des relations avec le Pouvoir judiciaire 1) peut
-remettre tout ou partie des frais de procédure si le paiement de ces frais
-constitue une charge excessive pour le débiteur. La remise peut intervenir
-sous réserve d’un recouvrement ultérieur pour le cas où le débiteur
-reviendrait à meilleure fortune.
-1) Actuellement : Direction de la sécurité et de la justice.
+4 Dans les cas des alinéas 1 et 2, l’entrée en force rétroagit au jour de
 
-Art. 252 Droit complémentaire
-Le Conseil d’Etat règle, pour le surplus, l’exécution des décisions
-judiciaires.
+l’ouverture publique ou, à défaut, de la notification du dispositif.
+en force des jugements est mentionnée au dossier et, le cas
+échéant, communiquée sans délai à l’autorité d’application des sanctions
+pénales, ainsi qu’aux parties qui avaient été informées du moyen de droit
+déposé.
+
+5 L’entrée
+
+2. Application et exécution des sanctions pénales
+Art. 247
+Les autorités judiciaires communiquent à l’autorité d’application des
+sanctions pénales :
+a) une copie du dispositif écrit des jugements, entrés en force, prononçant
+des peines privatives de liberté, des mesures et un travail d’intérêt
+général ;
+b) une copie de ces jugements rédigés ou des ordonnances pénales ;
+c) une copie des expertises médicales.
+2 L’autorité d’application des sanctions pénales peut requérir la mise à
+disposition du dossier judiciaire. Elle peut avoir accès, par voie d’appel,
+aux données servant à l’identification des personnes condamnées ainsi
+qu’à celles qui sont relatives aux sanctions pénales prononcées et au
+recouvrement des amendes et des peines pécuniaires.
+3 L’application et l’exécution des sanctions pénales sont régies pour le
+surplus par la loi d’application du code pénal.
+1
+
+Art. 248 à 252
+…
 TITRE III
 Dispositions finales et transitoires
 Art. 253 Pouvoir réglementaire
@@ -2906,18 +2935,19 @@ Art. 253 Pouvoir réglementaire
 les règles du présent code.
 2 Ces dispositions réglementaires sont publiées dans les formes prévues
 pour les actes législatifs.
-Art. 254 Abrogations
-Sont abrogés :
-a) le code du 11 mai 1927 de procédure pénale pour le canton de Fribourg
-(RSF 32.1) ;
-b) la loi du 21 mai 1987 modifiant l’organisation de la justice pénale
-(RSF 131.3.1) ;
+
 70
 
 Code de procédure pénale
 
 32.1
 
+Art. 254 Abrogations
+Sont abrogés :
+a) le code du 11 mai 1927 de procédure pénale pour le canton de Fribourg
+(RSF 32.1) ;
+b) la loi du 21 mai 1987 modifiant l’organisation de la justice pénale
+(RSF 131.3.1) ;
 c) la loi du 13 novembre 1969 simplifiant la législation sur la perception
 des frais pénaux (RSF 135.7).
 Art. 255
