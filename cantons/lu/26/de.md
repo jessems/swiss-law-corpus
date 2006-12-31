@@ -3,85 +3,18 @@ jurisdiction: "LU"
 number: "26"
 title: "Informatikgesetz"
 lang: "de"
-version: "2006-09-11"
-source: "https://www.lexfind.ch/tolv/55668/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/55672/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10489"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-26
-
-Titel
-
+Nr. 26
 Informatikgesetz
-
-Abkürzung
-Datum
-
-7. März 2005
-
-Inkrafttreten
-
-1. Juli 2005
-
-Fundstelle
-
-K 2005 563 und G 2005 87
-
-Änderungen
-
-Tabelle (14KB)
-
-Rechtstext
-
-HTML
-
-PDF (125KB)
-
-Tabelle der Änderungen des Informatikgesetzes vom 7. März 2005 (G 2005 87
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-1.
-
-Strafprozess11. 9. 06
-ordnung, Änderung
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-K 2006 2147
-
-G 2006 277
-
-§ 23
-
-geändert
-
-1
-
-SRL Nr. 26
-Informatikgesetz
-vom 7. März 2005*
+vom 7. März 2005* (Stand 1. Januar 2007)
 
 Der Grosse Rat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 27. Januar 20041,
+nach Einsicht in die Botschaft des Regierungsrates vom 27. Januar 2004 1,
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -101,8 +34,10 @@ Das Gesetz gilt für die kantonale Verwaltung (einschliesslich Spitäler und kan
 Schulen) und für die Gerichte. Ausgenommen sind die Ausgleichskasse Luzern, die IVStelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung, die Luzerner Pensionskasse, die im Rahmen eines Konkordats geführten Hochschulen und Fachhochschulen
 sowie die Universität.
 2
+
 Für die in Absatz 1 ausgenommenen Stellen und für andere vom Regierungsrat durch
 Verordnung bezeichnete Stellen gelten die Teile I, II und VI. Der Teil V ist für sie anwendbar, soweit sie Informatikmittel des Kantons Luzern benutzen.
+
 3
 
 Für die Gemeinden gelten die Teile I, II und VI.
@@ -132,6 +67,7 @@ Der Begriff Informatik umfasst die Steuerung, Planung und Einführung sowie den 
 3
 
 Informatikmittel sind Geräte, Einrichtungen und Dienste, wie insbesondere Computersysteme, Computerprogramme, Kommunikationsdienste, die der elektronischen Erfassung, Verarbeitung, Speicherung, Übermittlung, Auswertung, Archivierung oder Vernichtung von Informationen dienen.
+
 4
 
 Zentrale Datenbanken bestehen aus Datensammlungen verschiedener Organe. Sie können sich an einem beliebigen Ort befinden. Datenwarenhäuser und Datendrehscheiben
@@ -143,6 +79,7 @@ Datenwarenhäuser (data warehouses) dienen der dauerhaften Speicherung von Daten
 6
 
 In Datendrehscheiben stehen Daten für den Datenaustausch vorübergehend zur Verfügung.
+
 7
 
 Abrufverfahren sind automatisierte Verfahren, welche es Dritten ermöglichen, Personendaten ohne Intervention des bekanntgebenden Organs zu bearbeiten.
@@ -157,12 +94,13 @@ Grundsätze
 1
 
 Die Informatik unterstützt die Wirtschaftlichkeit und die Wirksamkeit von Geschäftsund von Lernprozessen.
+
 2
 
 Der Informatikeinsatz muss wirtschaftlich sein, der Erfüllung der öffentlichen Aufgaben dienen und den Bedürfnissen der Benutzerinnen und Benutzer entsprechen.
 3
 Techniken, die geeignet sind, aus Daten oder Personendaten besonders schützenswerte
-Personendaten oder Persönlichkeitsprofile herzustellen, dürfen nur dann eingesetzt werden, wenn die Voraussetzungen gemäss § 5 Absatz 2 des Datenschutzgesetzes2 erfüllt
+Personendaten oder Persönlichkeitsprofile herzustellen, dürfen nur dann eingesetzt werden, wenn die Voraussetzungen gemäss § 5 Absatz 2 des Datenschutzgesetzes 2 erfüllt
 sind.
 
 2
@@ -194,6 +132,7 @@ f. Standort der Hardware,
 g. Kontrollrechte und -pflichten,
 h. Verantwortlichkeiten,
 i. Publikation gemäss § 10.
+
 3
 
 Der Regierungsrat kann, nachdem er die Stellungnahme des oder der Beauftragten für
@@ -246,6 +185,7 @@ Zugriffsverwaltung und Löschung der Personendaten
 Der Umfang der Zugriffs- und Bearbeitungsberechtigung von Organen auf Personendaten einer zentralen Datenbank bestimmt sich nach Massgabe des Datenschutzgesetzes
 und ist technisch und organisatorisch auf geeignete Weise sicherzustellen. § 6 Absatz 3
 bleibt vorbehalten.
+
 2
 Werden die in einem Datenwarenhaus gespeicherten Personendaten von keinem beteiligten Organ mehr benötigt, sind sie dem zuständigen Archiv zur Übernahme anzubieten. Werden sie vom Archiv als nicht archivwürdig eingestuft, sind sie umgehend zu löschen.
 
@@ -289,9 +229,11 @@ beteiligten Organe und die entsprechenden Datensammlungen sowie der Betreiber au
 die Rechtsgrundlage, den Zweck, die Mittel und Verfahren des Bearbeitens, die Art und
 Herkunft der Personendaten und deren regelmässige Empfänger sowie über das Vorhandensein und den Aufbewahrungsort von Kopien.
 2
+
 In der Publikation sind ferner die Kontrollrechte jeder Person sowie die zuständigen
 Aufsichtsstellen für den Datenschutz gemäss diesem Gesetz und dem Datenschutzgesetz
 anzugeben.
+
 3
 Die zuständige Aufsichtsstelle für den Datenschutz führt ein Register über die Datenwarenhäuser. Das Register enthält die Angaben gemäss Absatz 1.
 
@@ -316,6 +258,7 @@ Die zuständige Aufsichtsstelle für den Datenschutz gibt der betroffenen Person
 Personendaten zuzugreifen oder sie zu bearbeiten. Die zuständige Aufsichtsstelle für den
 Datenschutz darf diese Auskunft aus überwiegenden öffentlichen Interessen oder überwiegenden privaten Interessen Dritter oder der betroffenen Person einschränken, mit
 Auflagen versehen oder verweigern.
+
 4
 
 Das Verfahren betreffend Auskunft über die über eine betroffene Person vorhandenen
@@ -347,7 +290,6 @@ Die Auslagerung von Informatikdienstleistungen ist zulässig, sofern die Vorschr
 über den Datenschutz sowie die Bestimmungen dieses Gesetzes eingehalten werden. Die
 finanzrechtlichen Vorschriften bleiben vorbehalten.
 2
-
 Die Auslagerung setzt eine schriftliche Vereinbarung voraus, die mindestens folgende
 Punkte regelt:
 a. Inhalt der Dienstleistung,
@@ -412,6 +354,7 @@ Organisationsstruktur
 
 Die Informatikorganisation des Kantons Luzern besteht aus der Konzerninformatik und
 der Departementsinformatik.
+
 2
 
 Der Regierungsrat bezeichnet die Organe der Informatik und bestimmt deren grundsätzliche Aufgaben, Funktionen und Zuständigkeiten.
@@ -467,6 +410,7 @@ Informatikmittel dürfen nicht in missbräuchlicher Weise benutzt werden.
 
 Der Regierungsrat regelt die Benutzung der Informatikmittel am Arbeitsplatz und bezeichnet die Fälle der missbräuchlichen Benutzung.
 3
+
 Für Kontroll- und Überwachungsmassnahmen gelten die folgenden Grundsätze:
 a. Kontroll- und Überwachungsmassnahmen dienen in erster Linie der Überprüfung
 und der Gewährleistung der technischen Sicherheit, der Funktionsfähigkeit und der
@@ -500,6 +444,7 @@ Zuständige Behörde
 1
 
 Der Regierungsrat bestimmt die zuständige Behörde gemäss § 5 Absatz 2 und § 14 Absatz 2.
+
 2
 
 In den Gemeinden bestimmt der Gemeinderat die zuständige Behörde.
@@ -508,14 +453,15 @@ In den Gemeinden bestimmt der Gemeinderat die zuständige Behörde.
 
 Änderung von Erlassen
 
-Folgende Erlasse werden gemäss Anhang3 geändert:
-a. Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 19904,
-b. Gesetz über die Kantonspolizei vom 27. Januar 19985.
+Folgende Erlasse werden gemäss Anhang 3 geändert:
+a. Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990 4,
+b. Gesetz über die Kantonspolizei vom 27. Januar 1998 5.
 
 § 23
 
 Strafen und Massnahmen
-Wer die Vorschriften der §§ 4 Absatz 3, 6 Absatz 4, 10 Absatz 1 und 15 Absatz 1 verletzt, wird mit Busse bis 5000 Franken bestraft.6
+Wer die Vorschriften der §§ 4 Absatz 3, 6 Absatz 4, 10 Absatz 1 und 15 Absatz 1 verletzt, wird mit Busse bis 5000 Franken bestraft. 6
+
 1
 
 2
@@ -531,9 +477,10 @@ Der oder die Beauftragte für den Datenschutz organisiert den Datenschutzunterri
 Dieser kann durch Dritte erteilt werden.
 5
 
-Vorbehalten bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches7.
-
 3
+
+Vorbehalten bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches 7.
+
 Die Erlassänderungen, die der Grosse Rat am 7. März 2005 zusammen mit dem Informatikgesetz beschlossen hat, bilden gemäss § 22 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 21. Mai 2005 in der Gesetzessammlung veröffentlicht wurde (G 2005 96). Bei der
 vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
 4
@@ -553,7 +500,7 @@ SR 311.0
 Nr. 26
 Inkrafttreten
 
-Das Gesetz tritt am 1. Juli 2005 in Kraft. Es unterliegt dem fakultativen Referendum8.
+Das Gesetz tritt am 1. Juli 2005 in Kraft. Es unterliegt dem fakultativen Referendum 8.
 
 Luzern, 7. März 2005
 Im Namen des Grossen Rates
