@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "963.373"
 title: "Normalarbeitsvertrag für Hauspersonal"
 lang: "de"
-version: "1991-06-12"
-source: "https://www.lexfind.ch/tolv/1723/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/1725/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/675"
 format: "pdf"
 ---
@@ -260,30 +260,27 @@ bei der Alters- und Hinterlassenenversicherung geltenden Ansätzen.
 § 11 1)
 Das Hauspersonal hat bei folgenden Ereignissen Anspruch auf bezahlte Urlaub
 Urlaubstage, die nicht auf die Ferien oder Ruhetage angerechnet werden:
-– Eigene Hochzeit
+– 2) Eigene Hochzeit oder Eintragung der eigenen
+Partnerschaft
 2 Tage
-– Hochzeit von Kindern
+– 3) Heirat oder Eintragung der Partnerschaft von Kindern
 1 Tag
 – Geburt eigener Kinder
 1 Tag
-– Tod des Ehegatten und von Kindern
+– 1) Tod des Ehegatten, des eingtragenen Partners und
+von Kindern
 3 Tage
-– Tod von Eltern, Grosseltern, Schwiegereltern,
-Schwiegersohn, Schwiegertochter oder eines
-Geschwisters, sofern sie mit dem Hauspersonal
-in Hausgemeinschaft leben
-2 Tage
-– Tod von Familienangehörigen, die nicht in
-Hausgemeinschaft leben (in allen andern Fällen
-Teilnahme an der Bestattung)
-1 Tag
-– Militärische Rekrutierung bzw. Ausmusterung
-1 Tag
-– Militärische Inspektion
-1 Tag
+
 1) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
 
 (AGS Bd. 13 S. 489).
+2) Fassung gemäss Ziffer 10 der Verordnung über die Anpassungen der kantonalen
+
+Verordnungen an das Partnerschaftsgesetz vom 13. September 2006, in Kraft
+seit 1. Januar 2007 (AGS 2006 S. 181).
+3) Fassung gemäss Ziffer 10 der Verordnung über die Anpassungen der kantonalen
+Verordnungen an das Partnerschaftsgesetz vom 13. September 2006, in Kraft
+seit 1. Januar 2007 (AGS 2006 S. 181).
 
 5
 
@@ -293,26 +290,46 @@ Normalarbeitsvertrag in der Hauswirtschaft
 
 –
 
+–
+
+–
+–
+–
+
 Ferien
 
+Tod von Eltern, Grosseltern, Schwiegereltern,
+Schwiegersohn, Schwiegertochter oder eines
+Geschwisters, sofern sie mit dem Hauspersonal
+in Hausgemeinschaft leben
+Tod von Familienangehörigen, die nicht in
+Hausgemeinschaft leben (in allen andern Fällen
+Teilnahme an der Bestattung)
+Militärische Rekrutierung bzw. Ausmusterung
+Militärische Inspektion
 Umzug des eigenen Haushaltes, sofern damit kein
 Stellenwechsel verbunden ist
 
+2 Tage
+
+1 Tag
+1 Tag
+1 Tag
 1 Tag
 
 § 12
 Der Arbeitgeber hat dem erwachsenen Hauspersonal jedes Dienstjahr
 wenigstens 4 Wochen, nach vollendetem 50. Altersjahr wenigstens 5
-Wochen bezahlte Ferien zu gewähren. 1)
+Wochen bezahlte Ferien zu gewähren. 2)
 2
 Jugendliches Hauspersonal bis zum vollendeten 20. Altersjahr hat jedes
 Dienstjahr Anspruch auf wenigstens 5 Wochen bezahlte Ferien pro
-Dienstjahr. 2)
+Dienstjahr. 3)
 3
 Bei Verhinderung des Hauspersonals infolge Krankheit, Unfall,
 Schwangerschaft, Niederkunft, Erfüllung gesetzlicher Pflichten, Ausübung eines öffentlichen Amtes oder Jugendurlaubes bis insgesamt 3
 Monate im Kalenderjahr werden die Ferien nicht gekürzt, bei längerer
-Abwesenheit für jeden weiteren vollen Monat um einen Zwölftel. Bruchteile von mehr als 15 Kalendertagen zählen als voller Monat. 3)
+Abwesenheit für jeden weiteren vollen Monat um einen Zwölftel. Bruchteile von mehr als 15 Kalendertagen zählen als voller Monat. 4)
 4
 Für das Kalenderjahr, in dem das Dienstverhältnis angetreten oder
 aufgelöst wird, bemisst sich der Ferienanspruch nach dem Verhältnis der
@@ -322,17 +339,54 @@ Die Ferien sind in der Regel im Verlaufe des betreffenden Dienstjahres
 zu gewähren; wenigstens zwei Ferienwochen müssen zusammenhängen.
 Der Zeitpunkt der Ferien wird frühzeitig im gegenseitigen Einvernehmen
 festgelegt, wobei der Arbeitgeber auf die Wünsche des Hauspersonals so
-weit Rücksicht nimmt, als dies mit den Interessen des Haushaltes vereinbar ist. Eine Verschiebung auf das folgende Jahr ist nur im gegenseitigen Einvernehmen möglich. 4)
+weit Rücksicht nimmt, als dies mit den Interessen des Haushaltes ver1
+
+1) Fassung gemäss Ziffer 10 der Verordnung über die Anpassungen der kantonalen
+
+Verordnungen an das Partnerschaftsgesetz vom 13. September 2006, in Kraft
+seit 1. Januar 2007 (AGS 2006 S. 181).
+2) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
+(AGS Bd. 13 S. 489).
+3) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
+(AGS Bd. 13 S. 489).
+4) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
+(AGS Bd. 13 S. 489).
+
+6
+
+Normalarbeitsvertrag in der Hauswirtschaft
+
+963.373
+
+einbar ist. Eine Verschiebung auf das folgende Jahr ist nur im gegenseitigen Einvernehmen möglich. 1)
 6
 Fällt der Zahltag in die Ferien, so ist ein angemessener Lohnvorschuss
 vor Ferienantritt und der Rest spätestens bei Wiederaufnahme der Arbeit
 zu bezahlen. Für ausfallenden Naturallohn hat das Hauspersonal Anspruch
 auf eine Verpflegungsentschädigung, die nach den bei der Alters- und
-Hinterlassenenversicherung geltenden Ansätzen zu berechnen ist. 5)
+Hinterlassenenversicherung geltenden Ansätzen zu berechnen ist. 2)
 7
 Leistet das Hauspersonal während der Ferien entgeltlich Arbeit für einen
 Dritten und werden dadurch die berechtigten Interessen des Arbeitgebers
-1
+verletzt, so kann dieser den Ferienlohn verweigern und bereits bezahlten
+Ferienlohn zurückverlangen. 3)
+8
+Bei Auflösung des Arbeitsvertrages vor Vollendung des Dienstjahres ist
+eine zu viel bezogene Ferienentschädigung dem Arbeitgeber zurückzuerstatten.
+9
+Die Ferien dürfen während der Dauer des Arbeitsverhältnisses nicht
+durch Geldleistungen oder andere Vergünstigungen abgegolten werden. 4)
+10
+Bei Hauspersonal, das unregelmässig als Teilzeitarbeitnehmer
+beschäftigt ist, kann zur Vereinfachung der Berechnung eine Geldleistung
+vorgenommen werden. Die Ferienentschädigung beträgt mindestens
+8,33 % des Bruttolohnes bei einem Ferienanspruch von 4 Wochen und
+mindestens 10,64 % des Bruttolohnes bei einem Ferienanspruch von 5
+Wochen. 5)
+11
+Die Zeit, während welcher sich das Hauspersonal mit dem Arbeitgeber
+auf Reisen oder in den Ferien befindet, gilt nicht als Ferien, sofern das
+Hauspersonal auch während dieser Zeit für den Arbeitgeber Haushaltsarbeiten besorgt. 6)
 
 1) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
 
@@ -349,42 +403,30 @@ Dritten und werden dadurch die berechtigten Interessen des Arbeitgebers
 5) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
 
 (AGS Bd. 13 S. 489).
+6) Eingefügt durch Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
 
-6
+(AGS Bd. 13 S. 489).
 
-Normalarbeitsvertrag in der Hauswirtschaft
+7
 
 963.373
 
-verletzt, so kann dieser den Ferienlohn verweigern und bereits bezahlten
-Ferienlohn zurückverlangen. 1)
-8
-Bei Auflösung des Arbeitsvertrages vor Vollendung des Dienstjahres ist
-eine zu viel bezogene Ferienentschädigung dem Arbeitgeber zurückzuerstatten.
-9
-Die Ferien dürfen während der Dauer des Arbeitsverhältnisses nicht
-durch Geldleistungen oder andere Vergünstigungen abgegolten werden. 2)
-10
-Bei Hauspersonal, das unregelmässig als Teilzeitarbeitnehmer
-beschäftigt ist, kann zur Vereinfachung der Berechnung eine Geldleistung
-vorgenommen werden. Die Ferienentschädigung beträgt mindestens
-8,33 % des Bruttolohnes bei einem Ferienanspruch von 4 Wochen und
-mindestens 10,64 % des Bruttolohnes bei einem Ferienanspruch von 5
-Wochen. 3)
-11
-Die Zeit, während welcher sich das Hauspersonal mit dem Arbeitgeber
-auf Reisen oder in den Ferien befindet, gilt nicht als Ferien, sofern das
-Hauspersonal auch während dieser Zeit für den Arbeitgeber Haushaltsarbeiten besorgt. 4)
+Verhinderung des
+Hauspersonals
+durch
+Krankheit 1)
+
+Normalarbeitsvertrag in der Hauswirtschaft
+
 § 13
 1
-Wird das Hauspersonal ohne sein Verschulden durch Krankheit, Verhinderung des
-Schwangerschaft oder Niederkunft an der Arbeitsleistung verhindert, so Hauspersonals
-durch
-hat es, vom ersten Tag der Arbeitsverhinderung an gerechnet, Anspruch Krankheit 5)
+Wird das Hauspersonal ohne sein Verschulden durch Krankheit,
+Schwangerschaft oder Niederkunft an der Arbeitsleistung verhindert, so
+hat es, vom ersten Tag der Arbeitsverhinderung an gerechnet, Anspruch
 auf den Barlohn und bei Hausgemeinschaft ferner auf Pflege im Haus und
 ärztliche Behandlung (Arzt, Arznei), sofern das Arbeitsverhältnis mehr als
 3 Monate gedauert hat oder für mehr als 3 Monate eingegangen ist, und
-zwar 6)
+zwar 2)
 im 1. Jahr
 3 Wochen
 im 2. Jahr
@@ -395,31 +437,6 @@ im 5. bis 9. Jahr
 3 Monate
 im 10. bis 14. Jahr
 4 Monate
-1) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
-
-(AGS Bd. 13 S. 489).
-2) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
-
-(AGS Bd. 13 S. 489).
-3) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
-
-(AGS Bd. 13 S. 489).
-4) Eingefügt durch Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
-
-(AGS Bd. 13 S. 489).
-5) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
-
-(AGS Bd. 13 S. 489).
-6) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
-
-(AGS Bd. 13 S. 489).
-
-7
-
-963.373
-
-Normalarbeitsvertrag in der Hauswirtschaft
-
 im 15. bis 19. Jahr
 5 Monate
 ab 20. Dienstjahr
@@ -428,7 +445,7 @@ ab 20. Dienstjahr
 Bei auswärtiger Pflege hat der Arbeitgeber während den gleichen Fristen
 den Barlohn und, falls es sich um in Hausgemeinschaft lebendes
 Hauspersonal handelt, eine nach den Ansätzen der Alters- und Hinterlassenenversicherung bemessene tägliche Entschädigung für ausfallenden
-Naturallohn zu zahlen. 1)
+Naturallohn zu zahlen. 3)
 3
 Für das Hauspersonal, das während der ganzen normalen Arbeitszeit
 beschäftigt wird (Vollzeitarbeitnehmer), muss eine Krankenversicherung
@@ -438,85 +455,11 @@ Krankenpflege (Arzt, Arznei und die vollen Spitalkosten) und ein tägliches Kran
 und bezahlt die Prämien. Die Versicherungsleistungen müssen während
 720 Tagen innerhalb von 900 aufeinander folgenden Tagen ausgerichtet
 werden. Das nicht versicherungsfähige Hauspersonal (z.B. wegen Vorbehalte der Krankenversicherung) hat im Krankheitsfall Anspruch auf die
-Leistungen des Arbeitgebers gemäss Absatz 1. 2)
+Leistungen des Arbeitgebers gemäss Absatz 1. 4)
 4
 Der Arbeitgeber ist berechtigt, die Hälfte der von ihm für die Krankenversicherung bezahlten Prämien monatlich vom Barlohn abzuziehen. Er
 darf die Leistungen der Krankenversicherung auf die ihm gemäss Absatz
 1 obliegenden Verpflichtungen anrechnen.
-5
-Hat der Arbeitgeber die vorgeschriebene Krankenversicherung nicht
-oder nicht rechtzeitig abgeschlossen, so haftet er dem Hauspersonal für
-alle Leistungen, welche im gegebenen Falle eine anerkannte Krankenkasse gemäss Absatz 3 zu entrichten hätte. 3)
-6
-... 4)
-
-Verhinderung des
-Hauspersonals
-durch Unfall 5)
-
-§ 14
-Der Arbeitgeber ist verpflichtet, das gesamte Hauspersonal nach den
-Vorschriften des Bundesgesetzes über die Unfallversicherung (UVG) bei
-
-1
-
-1) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
-
-(AGS Bd. 13 S. 489).
-2) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
-
-(AGS Bd. 13 S. 489).
-3) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
-
-(AGS Bd. 13 S. 489).
-4) Aufgehoben durch Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
-
-(AGS Bd. 13 S. 489).
-5) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
-
-(AGS Bd. 13 S. 489).
-
-8
-
-Normalarbeitsvertrag in der Hauswirtschaft
-
-963.373
-
-einer anerkannten Krankenkasse oder Unfallversicherungsgesellschaft für
-Berufs- und Nichtberufsunfälle zu versichern. 1)
-2
-Hauspersonal, dessen wöchentliche Arbeitszeit bei einem Arbeitgeber
-weniger als 12 Stunden beträgt, ist nur gegen Berufsunfälle zu versichern.
-Als Berufsunfälle gelten für dieses Hauspersonal auch Unfälle auf dem
-Arbeitsweg. Bei Nichtberufsunfällen dieses Hauspersonals hat der
-Arbeitgeber die Leistungen gemäss § 13 Abs. 1 zu entrichten, sofern das
-Arbeitsverhältnis mehr als 3 Monate gedauert hat oder für mehr als 3
-Monate eingegangen ist. 2)
-3
-Während der ersten 2 Tage nach dem Unfalltag (Karenztage) hat der
-Arbeitgeber dem Hauspersonal die gleichen Leistungen zu bezahlen, wie
-sie die Versicherung als Taggeld ab dem 3. Tag erbringt. 3)
-4
-Hat der Arbeitgeber die obligatorische Unfallversicherung nicht oder
-nicht rechtzeitig abgeschlossen, so haftet er dem Hauspersonal für die
-Leistungen, welche im gegebenen Falle eine anerkannte Krankenkasse
-oder Unfallversicherungsgesellschaft gemäss den Vorschriften in Absatz 1
-zu entrichten hätte. 4)
-5
-Die Prämien für die obligatorische Versicherung der Berufsunfälle trägt
-der Arbeitgeber. Die Prämien für die obligatorische Versicherung der
-Nichtberufsunfälle trägt der Arbeitnehmer.
-§ 15
-Bei der Erfüllung gesetzlicher Pflichten (zum Beispiel Militär- oder Verhinderung des
-Zivilschutzdienst) oder Ausübung eines öffentlichen Amtes hat der Hauspersonals
-bei Militärdienst
-Arbeitgeber den Lohn im gleichen Umfang wie im § 13 Abs. 1 zu ent- oder Ausübung
-öffentlichen
-richten, sofern das Arbeitsverhältnis mehr als 3 Monate gedauert hat oder eines
-Amtes 5)
-für mehr als 3 Monate eingegangen ist. Die Erwerbsersatzentschädigung
-fällt in diesem Falle dem Arbeitgeber zu.
-
 1) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
 
 (AGS Bd. 13 S. 489).
@@ -529,7 +472,69 @@ fällt in diesem Falle dem Arbeitgeber zu.
 4) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
 
 (AGS Bd. 13 S. 489).
+
+8
+
+Normalarbeitsvertrag in der Hauswirtschaft
+
+963.373
+
+Hat der Arbeitgeber die vorgeschriebene Krankenversicherung nicht
+oder nicht rechtzeitig abgeschlossen, so haftet er dem Hauspersonal für
+alle Leistungen, welche im gegebenen Falle eine anerkannte Krankenkasse gemäss Absatz 3 zu entrichten hätte. 1)
+6
+... 2)
+5
+
+§ 14
+Der Arbeitgeber ist verpflichtet, das gesamte Hauspersonal nach den Verhinderung des
+Vorschriften des Bundesgesetzes über die Unfallversicherung (UVG) bei Hauspersonals
+durch Unfall 3)
+einer anerkannten Krankenkasse oder Unfallversicherungsgesellschaft für
+Berufs- und Nichtberufsunfälle zu versichern. 4)
+2
+Hauspersonal, dessen wöchentliche Arbeitszeit bei einem Arbeitgeber
+weniger als 12 Stunden beträgt, ist nur gegen Berufsunfälle zu versichern.
+Als Berufsunfälle gelten für dieses Hauspersonal auch Unfälle auf dem
+Arbeitsweg. Bei Nichtberufsunfällen dieses Hauspersonals hat der
+Arbeitgeber die Leistungen gemäss § 13 Abs. 1 zu entrichten, sofern das
+Arbeitsverhältnis mehr als 3 Monate gedauert hat oder für mehr als 3
+Monate eingegangen ist. 5)
+3
+Während der ersten 2 Tage nach dem Unfalltag (Karenztage) hat der
+Arbeitgeber dem Hauspersonal die gleichen Leistungen zu bezahlen, wie
+sie die Versicherung als Taggeld ab dem 3. Tag erbringt. 6)
+4
+Hat der Arbeitgeber die obligatorische Unfallversicherung nicht oder
+nicht rechtzeitig abgeschlossen, so haftet er dem Hauspersonal für die
+Leistungen, welche im gegebenen Falle eine anerkannte Krankenkasse
+oder Unfallversicherungsgesellschaft gemäss den Vorschriften in Absatz 1
+zu entrichten hätte. 7)
+5
+Die Prämien für die obligatorische Versicherung der Berufsunfälle trägt
+der Arbeitgeber. Die Prämien für die obligatorische Versicherung der
+Nichtberufsunfälle trägt der Arbeitnehmer.
+1
+
+1) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
+
+(AGS Bd. 13 S. 489).
+2) Aufgehoben durch Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
+
+(AGS Bd. 13 S. 489).
+3) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
+
+(AGS Bd. 13 S. 489).
+4) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
+
+(AGS Bd. 13 S. 489).
 5) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
+
+(AGS Bd. 13 S. 489).
+6) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
+
+(AGS Bd. 13 S. 489).
+7) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
 
 (AGS Bd. 13 S. 489).
 
@@ -537,17 +542,28 @@ fällt in diesem Falle dem Arbeitgeber zu.
 
 963.373
 
+Normalarbeitsvertrag in der Hauswirtschaft
+
+§ 15
+Verhinderung des Bei der Erfüllung gesetzlicher Pflichten (zum Beispiel Militär- oder
+Hauspersonals
+bei Militärdienst Zivilschutzdienst) oder Ausübung eines öffentlichen Amtes hat der
+Arbeitgeber den Lohn im gleichen Umfang wie im § 13 Abs. 1 zu entoder Ausübung
+eines öffentlichen richten, sofern das Arbeitsverhältnis mehr als 3 Monate gedauert hat oder
+1)
+Amtes
+für mehr als 3 Monate eingegangen ist. Die Erwerbsersatzentschädigung
+fällt in diesem Falle dem Arbeitgeber zu.
+
 Haftung des
-Hauspersonals 2)
+Hauspersonals 3)
 
 Vorstellung,
 Probezeit
 
 Kündigung
 
-Normalarbeitsvertrag in der Hauswirtschaft
-
-§ 16 1)
+§ 16 2)
 1
 Das Hauspersonal ist für den Schaden verantwortlich, den es absichtlich
 oder fahrlässig dem Arbeitgeber zufügt.
@@ -557,7 +573,7 @@ bestimmt sich nach dem einzelnen Arbeitsverhältnis, unter Berücksichtigung des
 zu der Arbeit verlangt werden sowie der Fähigkeiten und Eigenschaften
 des Hauspersonals, die der Arbeitgeber gekannt hat oder hätte kennen
 sollen.
-§ 17 3)
+§ 17 4)
 1
 Veranlasst der Arbeitgeber vor Vertragsabschluss, dass das Hauspersonal sich persönlich vorstellt, so hat dieses Anrecht auf die Vergütung der
 Fahrkosten, wenn diese Leistung nicht schriftlich wegbedungen worden
@@ -573,13 +589,6 @@ gekündigt werden.
 2
 Hat das Arbeitsverhältnis mehr als ein Jahr gedauert, so kann es im
 zweiten bis und mit neuntem Dienstjahr mit einer Kündigungsfrist von
-zwei Monaten und nachher mit einer solchen von drei Monaten je auf das
-Ende eines Monats gekündigt werden.
-3
-Im Interesse klarer Verhältnisse wird empfohlen, die Kündigung
-schriftlich vorzunehmen. Der Kündigende muss die Kündigung schriftlich
-begründen, wenn die andere Partei dies verlangt. Die Kündigung muss
-dem Gekündigten spätestens am letzten Tag vor Beginn der Kündigungsfrist zugehen. Es genügt nicht, sie an diesem Tag der Post zu übergeben. 4)
 1
 
 1) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
@@ -601,19 +610,25 @@ Normalarbeitsvertrag in der Hauswirtschaft
 
 963.373
 
+zwei Monaten und nachher mit einer solchen von drei Monaten je auf das
+Ende eines Monats gekündigt werden.
+3
+Im Interesse klarer Verhältnisse wird empfohlen, die Kündigung
+schriftlich vorzunehmen. Der Kündigende muss die Kündigung schriftlich
+begründen, wenn die andere Partei dies verlangt. Die Kündigung muss
+dem Gekündigten spätestens am letzten Tag vor Beginn der Kündigungsfrist zugehen. Es genügt nicht, sie an diesem Tag der Post zu übergeben. 1)
 4
 Das Hauspersonal ist am letzten Tag des Arbeitsverhältnisses spätestens
 um 15.00 Uhr zu entlassen. Fällt dieser Tag auf einen Sonntag oder
 staatlich anerkannten Feiertag, so ist der Austritt auf den vorangehenden
-Werktag vorzuverlegen. 1)
+Werktag vorzuverlegen. 2)
 5
-Die Bestimmungen über die missbräuchliche Kündigung eines Arbeitsverhältnisses (OR 336, 336a und 336b 2)) bleiben vorbehalten. 3)
+Die Bestimmungen über die missbräuchliche Kündigung eines Arbeitsverhältnisses (OR 336, 336a und 336b 3)) bleiben vorbehalten. 4)
 6
 Die fristlose Auflösung des Arbeitsverhältnisses aus wichtigen Gründen
-(OR 337 4)) und wegen Lohngefährdung (OR 337a 5)) bleibt vorbehalten.
-Sie ist bei Entlassung von minderjährigem oder bevormundetem Hauspersonal unverzüglich dessen gesetzlichem Vertreter anzuzeigen. 6)
-
-§ 19 7)
+(OR 337 5)) und wegen Lohngefährdung (OR 337a 6)) bleibt vorbehalten.
+Sie ist bei Entlassung von minderjährigem oder bevormundetem Hauspersonal unverzüglich dessen gesetzlichem Vertreter anzuzeigen. 7)
+§ 19 8)
 1
 Nach Ablauf der Probezeit darf der Arbeitgeber das Arbeitsverhältnis Kündigung
 zur Unzeit
@@ -622,29 +637,23 @@ a) während das Hauspersonal schweizerischen obligatorischen Militärdienst, Ziv
 dauert, während vier Wochen vorher und nachher;
 b) während das Hauspersonal ohne eigenes Verschulden durch Krankheit oder durch Unfall ganz oder teilweise an der Arbeitsleistung
 verhindert ist, und zwar im ersten Dienstjahr während 30 Tagen, ab
-zweitem bis und mit fünftem Dienstjahr während 90 Tagen und ab
-sechstem Dienstjahr während 180 Tagen;
-c) während die Hausangestellte schwanger ist und in den 16 Wochen
-nach der Niederkunft;
-d) während das Hauspersonal mit Zustimmung des Arbeitgebers an
-einer von der zuständigen Bundesbehörde angeordneten Dienstleistung für eine Hilfsaktion im Ausland teilnimmt.
-2
-Die Kündigung, die während einer der in Absatz 1 festgesetzten Sperrfristen erklärt wird, ist nichtig; ist dagegen die Kündigung vor Beginn
-einer solchen Frist erfolgt, aber die Kündigungsfrist bis dahin noch nicht
 
 1) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
 
 (AGS Bd. 13 S. 489).
-2) SR 220
-3) Eingefügt durch Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
+2) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
 
 (AGS Bd. 13 S. 489).
-4) SR 220
+3) SR 220
+4) Eingefügt durch Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
+
+(AGS Bd. 13 S. 489).
 5) SR 220
-6) Eingefügt durch Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
+6) SR 220
+7) Eingefügt durch Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
 
 (AGS Bd. 13 S. 489).
-7) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
+8) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
 
 (AGS Bd. 13 S. 489).
 
@@ -654,6 +663,15 @@ einer solchen Frist erfolgt, aber die Kündigungsfrist bis dahin noch nicht
 
 Normalarbeitsvertrag in der Hauswirtschaft
 
+zweitem bis und mit fünftem Dienstjahr während 90 Tagen und ab
+sechstem Dienstjahr während 180 Tagen;
+c) während die Hausangestellte schwanger ist und in den 16 Wochen
+nach der Niederkunft;
+d) während das Hauspersonal mit Zustimmung des Arbeitgebers an
+einer von der zuständigen Bundesbehörde angeordneten Dienstleistung für eine Hilfsaktion im Ausland teilnimmt.
+2
+Die Kündigung, die während einer der in Absatz 1 festgesetzten Sperrfristen erklärt wird, ist nichtig; ist dagegen die Kündigung vor Beginn
+einer solchen Frist erfolgt, aber die Kündigungsfrist bis dahin noch nicht
 abgelaufen, so wird deren Ablauf unterbrochen und erst nach Beendigung
 der Sperrfrist fortgesetzt.
 3
@@ -671,10 +689,6 @@ das Hauspersonal dessen Tätigkeit während der Verhinderung zu
 Ungerechtfertigte
 Entlassung
 
-Lohn bei
-Annahmeverzug
-des Arbeitgebers
-
 § 20
 1
 Entlässt der Arbeitgeber das Hauspersonal fristlos ohne wichtigen
@@ -689,24 +703,12 @@ anderweitige Arbeit verdient oder zu verdienen absichtlich unterlassen
 hat. 2)
 3
 Der Richter kann den Arbeitgeber verpflichten, dem Hauspersonal eine
-Entschädigung zu bezahlen, die er nach freiem Ermessen unter Würdigung aller Umstände festlegt; diese Entschädigung darf jedoch den Lohn
-des Hauspersonals für sechs Monate nicht übersteigen. 3)
-4
-Vorbehalten bleiben zusätzliche Ansprüche bei Kündigung wegen
-Militärdienstes oder Zivilschutzdienstes.
-§ 21
-1
-Kann die Arbeit infolge Verschuldens des Arbeitgebers nicht geleistet
-werden oder kommt er aus anderen Gründen mit der Annahme der
-Arbeitsleistung in Verzug, so bleibt er zur Entrichtung des Bar- und
+Entschädigung zu bezahlen, die er nach freiem Ermessen unter Würdi-
 
 1) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
 
 (AGS Bd. 13 S. 489).
 2) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
-
-(AGS Bd. 13 S. 489).
-3) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
 
 (AGS Bd. 13 S. 489).
 
@@ -716,12 +718,23 @@ Normalarbeitsvertrag in der Hauswirtschaft
 
 963.373
 
+gung aller Umstände festlegt; diese Entschädigung darf jedoch den Lohn
+des Hauspersonals für sechs Monate nicht übersteigen. 1)
+4
+Vorbehalten bleiben zusätzliche Ansprüche bei Kündigung wegen
+Militärdienstes oder Zivilschutzdienstes.
+§ 21
+1
+Kann die Arbeit infolge Verschuldens des Arbeitgebers nicht geleistet Lohn bei
+werden oder kommt er aus anderen Gründen mit der Annahme der Annahmeverzug
+des Arbeitgebers
+Arbeitsleistung in Verzug, so bleibt er zur Entrichtung des Bar- und
 Naturallohnes verpflichtet, ohne dass das Hauspersonal zur Nachleistung
-verpflichtet ist. 1)
+verpflichtet ist. 2)
 2
 Das Hauspersonal muss sich jedoch anrechnen lassen, was es wegen
 Verhinderung an der Arbeitsleistung erspart oder durch anderweitige
-Arbeit erworben oder zu erwerben absichtlich unterlassen hat. 2)
+Arbeit erworben oder zu erwerben absichtlich unterlassen hat. 3)
 3
 Die Höhe des ausgefallenen Naturallohnes ist nach den bei der Altersund Hinterlassenenversicherung geltenden Ansätzen zu berechnen.
 § 22
@@ -731,7 +744,7 @@ oder
 oder verlässt es sie fristlos, so hat der Arbeitgeber Anspruch auf eine Nichtantritt
 Verlassen der
 Entschädigung, die einem Viertel des Lohnes für einen Monat entspricht; Arbeitsstelle
-ausserdem hat er Anspruch auf Ersatz weiteren Schadens. 3)
+ausserdem hat er Anspruch auf Ersatz weiteren Schadens. 4)
 2
 Ist dem Arbeitgeber kein Schaden oder ein geringerer Schaden erwachsen, als der Entschädigung gemäss Absatz 1 entspricht, so kann sie der
 Richter nach seinem Ermessen herabsetzen.
@@ -741,15 +754,7 @@ ist er durch Klage oder Betreibung innert 30 Tagen seit dem Nichtantritt
 oder Verlassen der Arbeitsstelle geltend zu machen; andernfalls ist der
 Anspruch verwirkt.
 4
-... 4)
-§ 23 5)
-Das Hauspersonal kann jederzeit vom Arbeitgeber ein Zeugnis verlan- Zeugnis
-gen, das sich über die Art und Dauer des Arbeitsverhältnisses sowie über
-seine Leistungen und sein Verhalten ausspricht.
-2
-Auf besonderes Verlangen des Hauspersonals hat sich das Zeugnis auf
-Angaben über die Art und Dauer des Arbeitsverhältnisses zu beschränken.
-1
+... 5)
 
 1) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
 
@@ -760,10 +765,10 @@ Angaben über die Art und Dauer des Arbeitsverhältnisses zu beschränken.
 3) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
 
 (AGS Bd. 13 S. 489).
-4) Aufgehoben durch Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
+4) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
 
 (AGS Bd. 13 S. 489).
-5) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
+5) Aufgehoben durch Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
 
 (AGS Bd. 13 S. 489).
 
@@ -771,27 +776,33 @@ Angaben über die Art und Dauer des Arbeitsverhältnisses zu beschränken.
 
 963.373
 
+Zeugnis
+
 Abgangsentschädigung
 
 Berufliche
 Vorsorge
 
-Inkrafttreten,
-aufgehobenes
-Recht
-
 Normalarbeitsvertrag in der Hauswirtschaft
 
-§ 24 1)
+§ 23 1)
+1
+Das Hauspersonal kann jederzeit vom Arbeitgeber ein Zeugnis verlangen, das sich über die Art und Dauer des Arbeitsverhältnisses sowie über
+seine Leistungen und sein Verhalten ausspricht.
+2
+Auf besonderes Verlangen des Hauspersonals hat sich das Zeugnis auf
+Angaben über die Art und Dauer des Arbeitsverhältnisses zu beschränken.
+§ 24 2)
 1
 Endigt das Arbeitsverhältnis von über fünfzigjährigem Hauspersonal
 nach zwanzig oder mehr Dienstjahren, so hat ihm der Arbeitgeber eine
 Abgangsentschädigung gemäss Tabelle im Anhang auszurichten.
 2
 Stirbt das Hauspersonal während des Arbeitsverhältnisses, so ist die
-Entschädigung dem überlebenden Ehegatten oder den minderjährigen
-Kindern oder bei Fehlen dieser Erben anderen Personen auszurichten,
-denen gegenüber es eine Unterstützungspflicht erfüllt hat.
+Entschädigung dem überlebenden Ehegatten bzw. eingetragenen Partner
+oder den minderjährigen Kindern oder bei Fehlen dieser Erben anderen
+Personen auszurichten, denen gegenüber es eine Unterstützungspflicht
+erfüllt hat. 3)
 3
 Der Arbeitgeber hat insoweit keine Entschädigung zu leisten, als eine
 Personalfürsorgeeinrichtung künftige Vorsorgeleistungen zu erbringen
@@ -801,22 +812,13 @@ Deckung eines Risikos für die Dauer des Arbeitsverhältnisses.
 Der Arbeitgeber hat auch insofern keine Entschädigung zu leisten, als er
 dem Hauspersonal künftige Vorsorgeleistungen verbindlich zusichert oder
 durch einen Dritten zusichern lässt.
-§ 25 2)
+§ 25 4)
 Der Arbeitgeber versichert das der obligatorischen beruflichen Vorsorge
 unterstellte Hauspersonal nach den Bestimmungen des Bundesgesetzes
 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)
 bei einer registrierten Vorsorgeeinrichtung. Vorbehalten bleiben über das
 BVG hinausgehende Vereinbarungen zu Gunsten des Hauspersonals
 sowie die gesetzlichen Ausnahmen von der obligatorischen Versicherung.
-§ 26
-Dieser Normalarbeitsvertrag tritt 8 Tage nach der Veröffentlichung in
-der Gesetzessammlung in Kraft.
-2
-Der Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer vom
-8. Januar 1973 3) ist aufgehoben.
-1
-
-Veröffentlichung: 21. Dezember 1985
 
 1) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
 
@@ -824,9 +826,33 @@ Veröffentlichung: 21. Dezember 1985
 2) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
 
 (AGS Bd. 13 S. 489).
-3) AGS Bd. 8 S. 453
+3) Fassung gemäss Ziffer 10 der Verordnung über die Anpassungen der kantonalen
+
+Verordnungen an das Partnerschaftsgesetz vom 13. September 2006, in Kraft
+seit 1. Januar 2007 (AGS 2006 S. 181).
+4) Fassung gemäss Änderung vom 29. April 1991, in Kraft seit 12. Juni 1991
+(AGS Bd. 13 S. 489).
 
 14
+
+Normalarbeitsvertrag in der Hauswirtschaft
+
+963.373
+
+§ 26
+1
+Dieser Normalarbeitsvertrag tritt 8 Tage nach der Veröffentlichung in Inkrafttreten,
+aufgehobenes
+der Gesetzessammlung in Kraft.
+Recht
+2
+Der Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer vom
+8. Januar 1973 1) ist aufgehoben.
+Veröffentlichung: 21. Dezember 1985
+
+1) AGS Bd. 8 S. 453
+
+15
 
 963.373
 
@@ -881,6 +907,8 @@ jahre
 38
 39
 40
+
+16
 
 Lebensjahre
 50
@@ -1323,14 +1351,12 @@ Lebensjahre
 7,8
 8,0
 
-15
+Normalarbeitsvertrag in der Hauswirtschaft
 
 963.373
-
-Normalarbeitsvertrag in der Hauswirtschaft
 
 Beispiel: Das Arbeitsverhältnis einer 65-jährigen Hausangestellten endigt nach
 25 Dienstjahren. Sie hat demnach Anspruch auf eine Abgangsentschädigung
 in der Höhe von 6 Monatslöhnen.
 
-16
+17
