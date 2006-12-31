@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/816"
 title: "Ordonnance du DFI du 23 novembre 2005 concernant l'hygiène lors de l'abattage d'animaux (OHyAb)"
 short: "OHyAb"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-816-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-816-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant l’hygiène lors de l’abattage d’animaux
 817.190.1
 
 (OHyAb)
-du 23 novembre 2005 (Etat le 27 décembre 2005)
+du 23 novembre 2005 (Etat le 5 décembre 2006)
 
 Le Département fédéral de l’économie,
 vu les art. 4, al. 4, 6, al. 5, 17, al. 5, 27, al. 4, 30, al. 2, 34, al. 1, 39, al. 3 et 41 de
@@ -107,6 +107,9 @@ nations.
 
 des parties d’un animal, tous les résultats s’écartant de l’état normal doivent être
 communiqués à la personne qui effectue l’évaluation finale.
+6 Pour des spécialités gastronomiques, le contrôleur des viandes peut autoriser au cas
+par cas des dérogations aux procédures de contrôle.2
+
 Art. 7
 
 Décision
@@ -119,6 +122,8 @@ les abats sont propres à la consommation.
 
 2
 
+2
+
 a.
 
 ordonner que les carcasses ou les parties de carcasses impropres à la
@@ -128,6 +133,9 @@ b.
 
 assortir de charges l’utilisation de la viande provenant d’animaux accidentés
 qui ont été abattus en dehors d’un abattoir.
+
+Introduit par le ch. I de l’O du DFE du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4811).
 
 Hygiène lors de l’abattage d’animaux
 
@@ -165,7 +173,7 @@ l’estampille et le libellé du texte sont fixés à l’annexe 9.
 4 Seules
 
 des couleurs indélébiles, bien visibles et admises par l’ordonnance du
-23 novembre 2005 sur les additifs2 peuvent être utilisées pour les estampillages de
+23 novembre 2005 sur les additifs3 peuvent être utilisées pour les estampillages de
 salubrité et pour tous les marquages non officiels.
 
 Section 5
@@ -214,7 +222,7 @@ d’échantillons pour l’examen de recherche des trichinelles):
 
 b.
 
-2
+3
 
 RS 817.022.31
 
@@ -342,20 +350,21 @@ et 2, la limite d’âge des animaux de l’espèce bovine est fixée à 6 mois 
 31 décembre 2006.
 2 Jusqu’au 31 décembre 2006, on pourra utiliser, à la place de l’estampille de salu-
 
-brité (annexe 9), l’estampille du contrôle des viandes selon le modèle figurant à l’annexe 5 de l’ordonnance du 3 mars 1995 sur le contrôle des viandes3.
+brité (annexe 9), l’estampille du contrôle des viandes selon le modèle figurant à
+l’annexe 5 de l’ordonnance du 3 mars 1995 sur le contrôle des viandes4.
 Art. 13
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 3 mars 1995 sur le contrôle des viandes4 est abrogée.
+L’ordonnance du 3 mars 1995 sur le contrôle des viandes5 est abrogée.
 Art. 14
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-3
 4
+5
 
 [RO 1995 1703]
 [RO 1995 1703]
@@ -412,7 +421,8 @@ odeurs, et qui seront:
 ment des carcasses et des abats non emballés. Les couloirs ne doivent pas être utilisés comme emplacement d’entreposage.
 4 Les éventuels matériaux d’isolation du bâtiment doivent être imputrescibles et ino-
 
-dores. Ils doivent être protégés de façon à ne pouvoir être endommagés lors des nettoyages.
+dores. Ils doivent être protégés de façon à ne pouvoir être endommagés lors des
+nettoyages.
 5 Les portes, les rebords et les cadres de fenêtres, les conduites et autres éléments de
 
 construction doivent être également enduits d’un revêtement lavable et clair, lisse,
@@ -588,7 +598,7 @@ d’un local spécial pour les grandes quantités ou l’entreposage.
 pouvoir être fermés à clé afin d’empêcher les personnes non autorisées d’y accéder.
 Ces sous-produits doivent être réfrigérés s’ils ne sont pas évacués chaque jour. Leur
 identification est régie par l’annexe 1, ch. 12, de l’ordonnance du 23 juin 2004
-concernant l’élimination des sous-produits animaux5.
+concernant l’élimination des sous-produits animaux6.
 5 Un emplacement clos se trouvant dans l’enceinte de l’abattoir servira à entreposer
 
 les déchets du métabolisme (fumier, contenu de la panse, de l’estomac, des intestins)
@@ -624,7 +634,7 @@ installations de nettoyage et de désinfection devront se trouver dans
 l’enceinte ou dans un lieu à proximité facilement accessible:
 a.
 
-5
+6
 
 l’une, pour les véhicules destinés au transport d’animaux;
 RS 916.441.22
@@ -1167,7 +1177,7 @@ Abattage
 
 Lors de l’abattage, il faut enlever de la carcasse les parties qui:
 
-6
+7
 
 a.
 
@@ -1179,7 +1189,7 @@ sont à présenter séparément au contrôle des viandes;
 
 c.
 
-sont à enlever, le cas échéant, en application des dispositions de l’ordonnance du 3 mars 1995 sur le pesage des animaux abattus6.
+sont à enlever, le cas échéant, en application des dispositions de l’ordonnance du 3 mars 1995 sur le pesage des animaux abattus7.
 
 RS 817.190.4
 
@@ -1539,7 +1549,7 @@ en dehors de l’abattoir.
 
 Denrées alimentaires et divers objets usuels
 
-Annexe 5
+Annexe 58
 (art. 5, al. 1)
 
 Préparation de la carcasse pour le contrôle des viandes
@@ -1555,7 +1565,8 @@ la carcasse: sans la tête, dépouillée, complètement éviscérée, les membre
 sectionnés au-dessus du canon (os metacarpale et os metatarsale), sans la
 queue; en demi-carcasses, quartiers ou en six morceaux;
 la tête: dépouillée, la langue dégagée de façon à permettre un examen
-visuel de la muqueuse de la bouche et de l’arrière-bouche;
+visuel de la muqueuse de la bouche et de l’arrière-bouche; pour les animaux d’un poids mort égal ou inférieur à 150 kg, le dépouillement de la
+tête et le dégagement de la langue ne sont pas nécessaires;
 le museau, s’il a été détaché de la tête;
 la queue: avec les muscles correspondants;
 la trachée et l’œsophage, le poumon, le péricarde non ouvert, le cœur non
@@ -1569,6 +1580,7 @@ la mamelle: non dépouillée dans la région des sinus lactifères;
 les organes génitaux femelles.
 
 1.1.2
+
 1.1.3
 1.1.4
 1.1.5
@@ -1603,13 +1615,8 @@ les organes génitaux mâles.
 Animaux de l’espèce bovine âgés de moins de six semaines
 
 2.1
-2.1.1
 
 La carcasse doit être présentée comme suit:
-la carcasse: sans la tête, dépouillée, éviscérée, avec ou sans les reins et
-leur enveloppe graisseuse, les membres sectionnés au-dessus du canon
-(os metacarpale et os metatarsale), sans la queue; en demi-carcasses;
-la tête: dépouillée ou non;
 
 1.2.1
 1.2.2
@@ -1621,12 +1628,17 @@ la tête: dépouillée ou non;
 1.2.8
 1.2.9
 
-2.1.2
+8
 
 24
 
+Mise à jour selon le ch. II de l’O du DFE du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4811).
+
 Hygiène lors de l’abattage d’animaux
 
+2.1.1
+2.1.2
 2.1.3
 2.1.4
 2.1.5
@@ -1647,6 +1659,10 @@ Hygiène lors de l’abattage d’animaux
 
 817.190.1
 
+la carcasse: sans la tête, dépouillée, éviscérée, avec ou sans les reins et
+leur enveloppe graisseuse, les membres sectionnés au-dessus du canon
+(os metacarpale et os metatarsale), sans la queue; en demi-carcasses;
+la tête: dépouillée ou non;
 la queue: avec les muscles correspondants;
 les pieds, s’ils sont destinés à être utilisés comme denrées alimentaires;
 la trachée et l’œsophage, le poumon (non soufflé), le cœur non ouvert et le
@@ -1710,6 +1726,7 @@ les organes génitaux femelles.
 25
 
 817.190.1
+
 3.2
 
 Denrées alimentaires et divers objets usuels
@@ -1781,6 +1798,7 @@ la couenne, si l’on a procédé au dépouillage.
 4.2.5
 4.2.6
 4.2.7
+4.2.8
 
 26
 
@@ -1793,6 +1811,8 @@ les onglons ou les pieds de truies et de verrats adultes;
 la moelle épinière;
 la vésicule biliaire;
 les organes génitaux mâles.
+les mamelles des truies, si elles ne sont pas destinées à être utilisées
+comme denrées alimentaires.
 
 Hygiène lors de l’abattage d’animaux
 
@@ -1918,7 +1938,7 @@ concernant l’abattage d’animaux et le contrôle des viandes.
 
 Hygiène lors de l’abattage d’animaux
 
-Annexe 6
+Annexe 69
 (art. 6, al. 1)
 
 Instructions pour le contrôle des viandes
@@ -1944,29 +1964,29 @@ examen visuel
 masséters internes
 (M. pterygoideus lat. et med.)
 langue
+anneau lymphatique pharyngien,
+amygdales
 
 1.2
 
-anneau lymphatique pharyngien,
-amygdales
+9
+
 poumons
-
-ganglions bronchiques
-(Lnn. bifurcationis, Lnn. eparteriales)
-ganglions médiastinaux
-(Lnn. mediastinales)
-trachée
-
-œsophage
 
 examen visuel, incision
 
-examen visuel, deux larges
-incisions parallèles à la mandibule
+examen visuel, deux larges incisions parallèles à la mandibule
 examen visuel, une large incision
-dégagement, examen visuel,
-palpation
+dégagement, examen visuel, palpation
 examen visuel, ablation
+Si la tête des animaux d’un poids
+mort égal ou inférieur à 150 kg
+n’est pas dépouillée, mais est
+destinée à l’échaudage et à l’épilage, elle doit faire l’objet d’un
+examen visuel attentif. Des examens plus approfondis ne sont pas
+nécessaires si l’examen de la
+carcasse et des autres parties n’a
+révélé aucune altération pathologique ni présence de cysticerques.
 examen visuel, palpation, si les
 poumons sont destinés à être
 utilisés comme denrées alimentaires: la trachée et les principales
@@ -1975,13 +1995,9 @@ ramifications bronchiques doivent
 les poumons incisés en leur tiers
 terminal perpendiculairement à
 leur grand axe
-examen visuel, incision
-examen visuel, incision
-examen visuel, si les poumons sont
-destinés à être utilisés comme
-denrées alimentaires: ouverture
-longitudinale
-examen visuel
+
+Mise à jour selon le ch. II de l’O du DFE du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4811).
 
 29
 
@@ -1993,8 +2009,17 @@ Parties anatomiques
 
 à effectuer
 
+ganglions bronchiques
+(Lnn. bifurcationis, Lnn. eparteriales)
+ganglions médiastinaux
+(Lnn. mediastinales)
+trachée
+
+examen visuel, incision
+
 1.3
 
+œsophage
 péricarde
 cœur et sang
 
@@ -2004,19 +2029,6 @@ cœur et sang
 diaphragme
 foie
 
-ouverture, examen visuel
-examen visuel, larges incisions
-longitudinales du cœur, ouverture
-des deux ventricules
-examen visuel
-examen visuel, palpation, incision
-de la surface gastrique du foie
-(Facies visceralis) et de la base
-du lobe de Spigel (Processus
-caudatus), vider les canaux
-biliaires visibles
-examen visuel, incision
-
 1.6
 
 1.7
@@ -2024,9 +2036,6 @@ examen visuel, incision
 1.9
 1.10
 1.11
-
-1.12
-1.13
 
 30
 
@@ -2047,16 +2056,27 @@ s’il a déjà été évacué)
 mamelle et sécrétions
 chez la vache:
 
-ganglions mammaires
-(Lnn. supramammarii)
-chez la vache:
-tissu musculaire, adipeux et
-conjonctif
-os, articulations, gaines
-tendineuses
-surface de fente de la colonne
-vertébrale
-
+examen visuel, incision
+examen visuel, si les poumons sont
+destinés à être utilisés comme
+denrées alimentaires: ouverture
+longitudinale
+examen visuel
+ouverture, examen visuel
+examen visuel, larges incisions
+longitudinales du cœur, ouverture
+des deux ventricules
+examen visuel
+examen visuel, palpation, incision
+de la surface gastrique du foie
+(Facies visceralis) et de la base du
+lobe de Spigel (Processus
+caudatus), vider les canaux
+biliaires visibles; pour les animaux
+d’un poids mort égal ou inférieur
+à 150 kg, les incisions du foie ne
+sont pas nécessaires.
+examen visuel, incision
 examen visuel
 examen visuel
 examen visuel, palpation et si
@@ -2072,20 +2092,34 @@ examen visuel, chaque moitié de la
 mamelle est ouverte par une
 longue et profonde incision
 jusqu’aux sinus lactifères
+
+817.190.1
+
+Hygiène lors de l’abattage d’animaux
+
+1.12
+1.13
+
+Parties anatomiques
+
+à effectuer
+
+ganglions mammaires
+(Lnn. supramammarii)
+chez la vache:
+tissu musculaire, adipeux et
+conjonctif
+os, articulations, gaines
+tendineuses
+surface de fente de la colonne
+vertébrale
+
 si la mamelle est destinée à être
 utilisée comme denrée alimentaire:
 examen visuel, incision
 examen visuel
 examen visuel
 examen visuel
-
-817.190.1
-
-Hygiène lors de l’abattage d’animaux
-
-Parties anatomiques
-
-à effectuer
 
 2
 
@@ -2100,47 +2134,33 @@ ganglions lymphatiques rétropharyngiens (Lnn. retropharyngeales)
 langue
 anneau lymphatique pharyngien,
 amygdales
-poumons
 
 2.2
+
+poumons
 
 ganglions bronchiques
 (Lnn. bifurcationis, Lnn.
 eparteriales)
 ganglions médiastinaux
 (Lnn. mediastinales)
-trachée
-
-2.3
-
-œsophage
-péricarde
-cœur et sang
-
-2.4
-2.5
-
-diaphragme
-foie
-
-2.6
-
-ganglions rétrohépatiques
-(Lnn. portales)
-estomac et intestin
-mésentère
-ganglions lymphatiques stomacaux
-et mésentériques (Lnn. gastrici,
-Lnn. mesenterici craniales et
-caudales)
 
 examen visuel
 examen visuel
 examen visuel, incision
 examen visuel, palpation
 examen visuel, ablation
+Si la tête n’est pas dépouillée, mais
+est destinée à l’échaudage et à
+l’épilage, elle doit faire l’objet
+d’un examen visuel attentif. Des
+examens plus approfondis ne sont
+pas nécessaires si l’examen de la
+carcasse et des autres parties n’a
+révélé aucune altération pathologique.
 examen visuel, palpation si les
-poumons sont destinés à être utilisés comme denrées alimentaires:
+poumons sont destinés à être
+utilisés comme denrées alimentaires:
 la trachée et les principales ramifications bronchiques doivent être
 ouvertes longitudinalement et les
 poumons incisés en leur tiers
@@ -2148,6 +2168,19 @@ terminal perpendiculairement à
 leur grand axe
 examen visuel, incision
 examen visuel, incision
+
+31
+
+817.190.1
+
+Denrées alimentaires et divers objets usuels
+
+Parties anatomiques
+
+à effectuer
+
+trachée
+
 examen visuel si les poumons sont
 destinés à être utilisés comme
 denrées alimentaires: ouverture
@@ -2161,23 +2194,29 @@ examen visuel
 examen visuel, palpation, incision
 si nécessaire
 examen visuel, incision
-examen visuel
-examen visuel
-examen visuel, palpation et si
-nécessaire incision
 
-31
+2.3
 
-817.190.1
+œsophage
+péricarde
+cœur et sang
 
-Denrées alimentaires et divers objets usuels
+2.4
+2.5
 
-Parties anatomiques
-
-à effectuer
+diaphragme
+foie
 
 2.7
 
+ganglions rétrohépatiques
+(Lnn. portales)
+estomac et intestin
+mésentère
+ganglions lymphatiques stomacaux
+et mésentériques (Lnn. gastrici,
+Lnn. mesenterici craniales et
+caudales)
 rate
 
 2.8
@@ -2190,15 +2229,7 @@ plèvre
 péritoine
 région ombilicale
 
-examen visuel, palpation si
-nécessaire
-examen visuel, si nécessaire incision des reins et de leurs ganglions
-lymphatiques (Lnn. renales)
-examen visuel
-examen visuel
-examen visuel, palpation, incision
-en cas de doute
-examen visuel
+2.6
 
 2.10
 2.11
@@ -2211,6 +2242,19 @@ os, articulations, gaines
 tendineuses
 articulations du tarse
 
+examen visuel
+examen visuel
+examen visuel, palpation et si
+nécessaire incision
+examen visuel, palpation si
+nécessaire
+examen visuel, si nécessaire incision des reins et de leurs ganglions
+lymphatiques (Lnn. renales)
+examen visuel
+examen visuel
+examen visuel, palpation, incision
+en cas de doute
+examen visuel
 examen visuel
 examen visuel, incision en cas de
 suspicion
@@ -2230,7 +2274,24 @@ autre bétail de boucherie (non cités aux ch. 1, 2, 4 et 5)
 
 tête
 
+32
+
+examen visuel (sauf si la tête –
+y compris la langue et le cerveau –
+est exclue de l’utilisation comme
+denrée alimentaire)
+
+817.190.1
+
+Hygiène lors de l’abattage d’animaux
+
 3.2
+
+3.3
+
+Parties anatomiques
+
+à effectuer
 
 poumons
 ganglions bronchiques
@@ -2240,42 +2301,12 @@ trachée
 œsophage
 péricarde
 
-3.3
+examen visuel, palpation, incision
+examen visuel
 
 cœur et sang
 3.4
 3.5
-
-diaphragme
-foie
-
-ganglions rétrohépatiques
-(Lnn. portales)
-
-32
-
-examen visuel (sauf si la tête –
-y compris la langue et le cerveau –
-est exclue de l’utilisation comme
-denrée alimentaire)
-examen visuel, palpation, incision
-examen visuel
-examen visuel
-examen visuel
-examen visuel, incision en cas de
-doute
-examen visuel, incision du cœur en
-cas de doute
-examen visuel
-examen visuel, palpation, incision
-de la surface gastrique du foie
-(Lobus principalis) pour examiner
-les canaux biliaires
-examen visuel, palpation
-
-817.190.1
-
-Hygiène lors de l’abattage d’animaux
 
 3.6
 
@@ -2288,10 +2319,11 @@ Hygiène lors de l’abattage d’animaux
 3.13
 3.14
 
-Parties anatomiques
+diaphragme
+foie
 
-à effectuer
-
+ganglions rétrohépatiques
+(Lnn. portales)
 estomac et intestin
 mésentère
 ganglions lymphatiques stomacaux
@@ -2311,10 +2343,8 @@ animaux
 tissu musculaire, adipeux et
 conjonctif
 os, articulations, gaines tendineuses
-surface de fente de la colonne vertébrale
-
-examen visuel
-examen visuel
+surface de fente de la colonne
+vertébrale
 
 4
 
@@ -2322,22 +2352,23 @@ Animaux de l’espèce porcine
 
 4.1
 
-4.2
-
 tête
 gorge
-ganglions lymphatiques sousmaxillaires (Lnn. mandibulares)
-poumons
 
-4.3
-
-ganglions bronchiques
-(Lnn. bifurcationis et eparteriales)
-ganglions médiastinaux
-(Lnn. mediastinales)
-trachée
-œsophage
-péricarde
+examen visuel
+examen visuel
+examen visuel, incision en cas de
+doute
+examen visuel, incision du cœur en
+cas de doute
+examen visuel
+examen visuel, palpation, incision
+de la surface gastrique du foie
+(Lobus principalis) pour examiner
+les canaux biliaires
+examen visuel, palpation
+examen visuel
+examen visuel
 
 examen visuel
 examen visuel
@@ -2354,21 +2385,14 @@ examen visuel
 
 examen visuel
 examen visuel
-incision, examen visuel
-examen visuel, palpation, si les
-poumons sont destinés à être utilisés comme denrées alimentaires: la
-trachée et les principales ramifications bronchiques doivent être ouvertes longitudinalement et les
-poumons incisés en leur tiers
-terminal perpendiculairement à
-leur grand axe
-examen visuel, palpation
-examen visuel, palpation
-examen visuel
-examen visuel
-ouverture, examen visuel
+
 33
 
 817.190.1
+
+4.2
+
+4.3
 
 4.4
 4.5
@@ -2379,10 +2403,11 @@ ouverture, examen visuel
 4.9
 4.10
 4.11
+
 4.12
 4.13
-4.14
-4.15
+
+34
 
 Denrées alimentaires et divers objets usuels
 
@@ -2390,15 +2415,19 @@ Parties anatomiques
 
 à effectuer
 
+ganglions lymphatiques sousmaxillaires (Lnn. mandibulares)
+poumons
+
+incision, examen visuel
+
+ganglions bronchiques
+(Lnn. bifurcationis et eparteriales)
+ganglions médiastinaux
+(Lnn. mediastinales)
+trachée
+œsophage
+péricarde
 cœur et sang
-
-examen visuel, incisions
-longitudinales du cœur, ouverture
-des deux ventricules
-examen visuel
-examen visuel, palpation
-examen visuel, palpation
-
 diaphragme
 foie
 ganglions rétrohépatiques et pancréatiques (Lnn. portales)
@@ -2414,14 +2443,61 @@ plèvre
 péritoine
 organes génitaux (excepté le pénis,
 s’il a déjà été évacué)
-mamelle et ganglions
-lymphatiques de celle-ci
+mamelle et ganglions lymphatiques de celle-ci
 (Lnn. supramammarii)
 région ombilicale chez les
 porcelets
 tissu musculaire, adipeux et
 conjonctif
+
+examen visuel, palpation, si les
+poumons sont destinés à être
+utilisés comme denrées alimentaires: la trachée et les principales
+ramifications bronchiques doivent
+être ouvertes longitudinalement et
+les poumons incisés en leur tiers
+terminal perpendiculairement à
+leur grand axe
+examen visuel, palpation
+examen visuel, palpation
+examen visuel
+examen visuel
+ouverture, examen visuel
+examen visuel, incisions
+longitudinales du cœur, ouverture
+des deux ventricules
+examen visuel
+examen visuel, palpation
+examen visuel, palpation
+examen visuel
+examen visuel
+examen visuel, palpation
+
+examen visuel
+examen visuel
+examen visuel
+examen visuel
+examen visuel
+examen visuel; chez la truie, si les
+mamelles sont destinées à être
+utilisées comme denrées alimentaires: examen visuel et incision des
+ganglions lymphatiques
+examen visuel, palpation
+examen visuel
+
+817.190.1
+
+Hygiène lors de l’abattage d’animaux
+
+Parties anatomiques
+
+à effectuer
+
+4.14
+
 musculature
+
+4.15
 
 4.16
 
@@ -2430,6 +2506,11 @@ tendineuses
 surface de fente de la colonne
 vertébrale
 couenne
+
+prélèvement d’échantillons
+pour l’examen de recherche des
+trichinelles
+examen visuel
 
 5
 
@@ -2445,66 +2526,18 @@ muqueuse des cavités nasales, des
 sinus et de leurs ramifications
 langue
 
-34
-
-examen visuel
-examen visuel
-examen visuel, palpation
-
-examen visuel
-examen visuel
-examen visuel
-examen visuel
-examen visuel
-examen visuel, chez la truie:
-incision des ganglions
-lymphatiques
-examen visuel, palpation
-examen visuel
-prélèvement d’échantillons
-pour l’examen de recherche des
-trichinelles
-examen visuel
-examen visuel
-examen visuel
-examen visuel
-examen visuel
-év. examen visuel après avoir ôté
-la cloison nasale
-dégagement, examen visuel,
-palpation
-
-817.190.1
-
-Hygiène lors de l’abattage d’animaux
-
 5.2
 
 5.3
 
 5.4
 5.5
-5.6
-
-5.7
-5.8
-5.9
-5.10
-5.11
-5.12
-5.13
-
-Parties anatomiques
-
-à effectuer
 
 ganglions lymphatiques sousmaxillaires, rétropharyngiens et
 parotidiens (Lnn. mandibulares,
 retropharyngeales et parotidei)
 amygdales
 poumons
-
-examen visuel, palpation
 
 ganglions bronchiques
 (Lnn. bifurcationis, Lnn.
@@ -2515,6 +2548,60 @@ péricarde
 cœur et sang
 diaphragme
 foie
+
+examen visuel
+examen visuel
+examen visuel
+examen visuel
+év. examen visuel après avoir ôté
+la cloison nasale
+dégagement, examen visuel,
+palpation
+examen visuel, palpation
+
+ablation
+examen visuel, palpation, si les
+poumons sont destinés à être
+utilisés comme denrées alimentaires:
+la trachée et les principales ramifications bronchiques doivent être
+ouvertes longitudinalement et les
+poumons incisés en leur tiers
+terminal perpendiculairement à
+leur grand axe
+examen visuel, palpation
+examen visuel
+examen visuel
+ouverture, examen visuel
+examen visuel, incisions
+longitudinales du cœur, ouverture
+des deux ventricules
+examen visuel
+examen visuel, palpation
+
+35
+
+817.190.1
+
+5.6
+
+5.7
+5.8
+5.9
+5.10
+5.11
+5.12
+5.13
+5.14
+5.15
+
+5.16
+
+Denrées alimentaires et divers objets usuels
+
+Parties anatomiques
+
+à effectuer
+
 ganglions rétrohépatiques et
 pancréatiques (Lnn. portales)
 estomac et intestin
@@ -2535,53 +2622,9 @@ région ombilicale chez
 les poulains
 tissu musculaire, adipeux et
 conjonctif
-
-ablation
-examen visuel, palpation, si les
-poumons sont destinés à être utilisés comme denrées alimentaires:
-la trachée et les principales ramifications bronchiques doivent être
-ouvertes longitudinalement et les
-poumons incisés en leur tiers
-terminal perpendiculairement à
-leur grand axe
-examen visuel, palpation
-examen visuel
-examen visuel
-ouverture, examen visuel
-examen visuel, incisions
-longitudinales du cœur, ouverture
-des deux ventricules
-examen visuel
-examen visuel, palpation
-examen visuel
-examen visuel
-examen visuel
-examen visuel
-
-examen visuel
-examen visuel
-examen visuel
-examen visuel
-examen visuel
-examen visuel
-examen visuel, palpation
-examen visuel
-
-35
-
-817.190.1
-
-Denrées alimentaires et divers objets usuels
-
-Parties anatomiques
-
-à effectuer
-
-5.14
-
 musculature
 
-5.15
+examen visuel
 
 os, articulations, gaines
 tendineuses
@@ -2592,17 +2635,25 @@ contrôles supplémentaires pour le
 dépistage de la mélanose et des
 mélanomata:
 reins (doivent être dégagés)
+muscles de l’épaule
+ganglions lymphatiques des épaules (Lnn. subrhomboidei)
 
+examen visuel
+examen visuel
+examen visuel
+
+examen visuel
+examen visuel
+examen visuel
+examen visuel
+examen visuel
+examen visuel
+examen visuel, palpation
+examen visuel
 prélèvement d’échantillons pour
 l’examen de recherche des
 trichinelles
 examen visuel
-
-5.16
-
-muscles de l’épaule
-ganglions lymphatiques des épaules (Lnn. subrhomboidei)
-
 examen visuel
 
 incision au travers de l’organe tout
@@ -2622,22 +2673,35 @@ Toutes les carcasses et les parties
 de celles-ci
 viscères et cavités corporelles d’un
 échantillon représentatif
+
+6.2
+
+36
+
+examen visuel
+contrôle quotidien par un contrôleur des viandes vétérinaire
+
+817.190.1
+
+Hygiène lors de l’abattage d’animaux
+
+6.3
+
+Parties anatomiques
+
+à effectuer
+
 échantillon aléatoire, dans chaque
 lot d’une même origine, de parties
 d’animaux ou d’animaux entiers
 déclarés impropres à la consommation lors du contrôle des viandes
 
-6.2
-6.3
+contrôle détaillé par un contrôleur
+des viandes vétérinaire
 
 6.4
 
 7
-
-examen visuel
-contrôle quotidien par un contrôleur des viandes vétérinaire
-contrôle détaillé par un contrôleur
-des viandes vétérinaire
 
 un contrôleur des viandes vétérinaire doit effectuer les examens
 complémentaires nécessaires s’il
@@ -2650,16 +2714,6 @@ Le contrôle doit prendre en compte le certificat visé à l’annexe 14 et les
 autres indications du chasseur, notamment en cas de comportement anormal du gibier avant la mise à mort.
 Les lièvres et le gibier à plumes font l’objet d’un contrôle par sondage,
 tant qu’il n’y a pas de suspicion particulière.
-
-36
-
-817.190.1
-
-Hygiène lors de l’abattage d’animaux
-
-Parties anatomiques
-
-à effectuer
 
 7.1
 
@@ -2703,7 +2757,8 @@ Motifs de contestation et mesures à prendre lors du contrôle
 des viandes
 1
 
-Animaux des espèces bovine, ovine, caprine, porcine ou équine, autre bétail de boucherie et gibier d’élevage à onglons
+Animaux des espèces bovine, ovine, caprine, porcine ou équine,
+autre bétail de boucherie et gibier d’élevage à onglons
 
 1.1
 
@@ -3040,20 +3095,17 @@ Estampille de salubrité
 
 Denrées alimentaires et divers objets usuels
 
-Annexe 9
+Annexe 910
 (art. 8)
 
 Estampille de salubrité
 L’estampille de salubrité doit se présenter comme suit:
-
-44
-
 1.
 
 Forme de l’estampille:
 a. Viande propre à la consommation: oval
-b. Viande d’animaux ayant fait l’objet d’un abattage d’urgence: rectangle
-c. Viande de gibier non éviscéré: rhombe
+b. Viande des animaux ayant fait l’objet d’un abattage d’urgence en dehors d’un abattoir autorisé: rectangle
+c. Viande provenant de gibier abattu dans un grand établissement: rhombe
 
 2.
 
@@ -3073,6 +3125,24 @@ des viandes
 Corps des caractères:
 a. Hauteur des lettres: au moins 0,8 cm
 b. Hauteur des chiffres: au moins 1 cm
+
+Pour la viande issue des porcs qui n’ont pas été soumis à un examen à l’égard des
+trichinelles et qui proviennent d’établissements au sens de l’art. 31, al. 4, de l’ordonnance du 23 novembre 2005 concernant l’abattage d’animaux et le contrôle des
+viandes11, l’estampille de salubrité est ovale, a une largeur de 4,5 cm et une hauteur
+de 2,7 cm et contient le numéro d’agrément de l’établissement. L’utilisation des
+estampilles du contrôle des viandes au sens de l’annexe 5 de l’ordonnance du 3 mars
+1995 sur le contrôle des viandes12 reste admise.
+
+10
+11
+12
+
+44
+
+Mise à jour selon le ch. II de l’O du DFE du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4811).
+RS 817.190
+[RO 1995 1703]
 
 817.190.1
 
@@ -3176,7 +3246,8 @@ _________________
 _________________
 
 Elimination comme
-sous-produits animaux
+sous-produits
+animaux
 Autre
 
 _________________
@@ -3270,9 +3341,11 @@ Remarques
 Personnel
 Enceinte, clôture
 Nettoyage et
-véhicules de transport des anidésinfection
-maux
-véhicules de transport des viandes
+véhicules de transport des
+désinfection
+animaux
+véhicules de transport des
+viandes
 Rampes pour animaux/locaux de stabulation
 Local d’abattage
 Cadences d’abattage
@@ -3371,7 +3444,7 @@ exigences légales et n’empêchent pas de procéder à l’abattage des animau
 
 –
 
-dans le cas de l’abattage d’un animal accidenté ou de gibier d’élevage à onglons7: que la mise à mort et l’éviscération ont été effectuées le … (jour) à
+dans le cas de l’abattage d’un animal accidenté ou de gibier d’élevage à onglons13: que la mise à mort et l’éviscération ont été effectuées le … (jour) à
 … (heure) dans le respect des règles d’hygiène.
 
 Etabli le
@@ -3382,7 +3455,7 @@ Signature
 
 Sceau officiel
 
-7
+13
 
 48
 
