@@ -3,24 +3,24 @@ jurisdiction: "BS"
 number: "339.240"
 title: "Vereinbarung über Dienstleistungen der Sanität Basel auf dem Gebiet des Kantons Basel-Landschaft"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/13408/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/13409/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3253"
 format: "pdf"
 ---
 
-Dienstleistungen des Sanitätsdienstes: Vereinbarung mit BL
+Sanitätsdienst: Vereinbarung mit BL
 
 339.240
 
-Vereinbarung
-über Dienstleistungen der Sanität Basel auf dem Gebiet
-des Kantons Basel-Landschaft (Vereinbarung Sanitätsdienst)
-Vom 16. März 2001
-Die Volkswirtschafts- und Sanitätsdirektion des Kantons BaselLandschaft und das Sanitätsdepartement1) des Kantons Basel-Stadt
+Vereinbarung über Dienstleistungen der Sanität Basel
+auf dem Gebiet des Kantons Basel-Landschaft
+(Vereinbarung Sanitätsdienst)
+Vom 13. Februar 2007
+Die Volkswirtschafts- und Sanitätsdirektion des Kantons BaselLandschaft und das Sicherheitsdepartement des Kantons Basel-Stadt
 vereinbaren gestützt auf die seit Jahren bestehenden Absprachen zwischen den beiden Kantonen über den Einsatz der Sanität Basel auf dem
 Gebiet des Kantons Basel-Landschaft und ausgehend von der bis Ende
-2000 geltenden Vereinbarung vom 2. Oktober 1973 und den gesammelten Erfahrungen der letzten Jahre, was folgt:
+2006 geltenden Vereinbarung vom 16. März 20011) und den gesammelten Erfahrungen der letzten Jahre, was folgt:
 Grundsatz
 § 1. Diese Vereinbarung regelt – gestützt auf § 5 Abs. 2 der Verordnung vom 8. Februar 20002) über die Organisation des Kranken-, Rettungs- und Leichentransports im Kanton Basel-Landschaft – die
 Durchführung der entsprechenden Transporte durch die Sanität Basel
@@ -32,33 +32,35 @@ im Rahmen dieser Vereinbarung zur Verfügung.
 Allgemeines
 § 2. Die Priorität der Transportaufträge beinhaltet die permanente
 Einsatzbereitschaft der Sanität Basel auch zugunsten der Bevölkerung
-im Einsatzgebiet des Kantons Basel-Landschaft.
+des Kantons Basel-Landschaft für das Einsatzgebiet gemäss § 3 Abs. 2
+dieser Vereinbarung sowie im Rahmen der betrieblichen Möglichkeiten für Einsätze auf Anfrage von basellandschaftlichen Rettungsdiensten infolge von Kapazitätsengpässen.
 2
-Bei Katastrophen- und Grosseinsätzen steht der Rettungsdienst der
-Sanität Basel zur Verfügung. Dies gilt auch für Übungen. Für die Kommandoverhältnisse gelten besondere Bestimmungen.
+Bei Katastrophen- und Grossereignissen steht die Sanität Basel als
+Ersteinsatzelement im gesamten Kantonsgebiet des Kantons BaselLandschaft zur Verfügung.
 3
-Der Rettungsdienst hat eine Auskunftspflicht gegenüber der Volkswirtschafts- und Sanitätsdirektion in administrativen und medizinischen Fragen.
+Die Sanität Basel hat eine Auskunftspflicht gegenüber der Volkswirtschafts- und Sanitätsdirektion in administrativen und medizinischen
+Fragen.
 4
-Die Sanität Basel hat das Recht, eine Vertreterin oder einen Vertreter als Beobachter/in in die Rettungskommission des Kantons BaselLandschaft zu delegieren.
+Die Sanität Basel hat das Recht, eine Vertreterin oder einen Vertreter als Mitglied in die Rettungskommission des Kantons Basel-Landschaft zu delegieren.
 
 1)
-
-Überführung des Sanitätsdienstes per 1. 1. 2005 vom Sanitätsdepartement zum
-Sicherheitsdepartement durch RRB vom 10. 8. 2004.
 2)
-SGS 934,11; GS 233.1122.
+
+GS 34.0065.
+GS 33.1122, SGS 934.11.
 
 1
-1. 1. 2005 69
+1. 5. 2007 76
 
 339.240
 
 Sanitätsdienst
 
 Organisatorisches
-§ 3. Die Sanität Basel führt für ihr Einsatzgebiet im Kanton BaselLandschaft eine eigene Einsatzzentrale für die Nummer 144.
+§ 3. Die Sanität Basel führt für die Bezirke Arlesheim und Laufen
+eine eigene Einsatzzentrale für die Nummer 144.
 2
-Das Einsatzgebiet für die Rettungseinsätze ist das zugewiesene Gebiet gemäss Anhang I der Verordnung vom 8. Februar 20001) über die
+Das Einsatzgebiet für die Rettungseinsätze ist das zugewiesene Gebiet gemäss Anhang I der Verordnung vom 8. Februar 2000 über die
 Organisation des Kranken-, Rettungs- und Leichentransports im Kanton Basel-Landschaft. Nicht einvernehmliche Änderungen der Gebietsaufteilung sind an die Kündigungsfristen dieser Vereinbarung gebunden.
 3
 Für die gesicherte Verbindung der kantonalen Alarmzentrale BaselLandschaft zur Sanität Basel ist der Kanton Basel-Landschaft verantwortlich.
@@ -73,64 +75,70 @@ Zielspitäler sind primär die Kantonsspitäler des Kantons BaselLandschaft, das
 Tarifierung
 § 5. Die Rechnungsstellung für alle durchgeführten Transporte, behördlich angeordnete Anlässe sowie Katastropheneinsätze erfolgt gemäss den zwischen der Sanität Basel und den Versicherern jeweils geltenden Tarifverträgen oder – bei Fehlen eines Vertrages – gemäss den
 durch den Regierungsrat des Kantons Basel-Stadt festgesetzten oder in
-der jeweils aktuellen Tarifordnung für die Sanität Basel erlassenen Tarifen.
+der jeweils aktuellen Gebührenverordnung Sanität erlassenen Tarifen.
+2
+Die Pikettstellungen werden den Auftraggebern auf dem Gebiet des
+Kantons Basel-Landschaft zu den Vollkostentarifen verrechnet.
+
+2
+
+Sanitätsdienst: Vereinbarung mit BL
+
+339.240
+
 Abgeltung für gemeinwirtschaftliche Leistungen
 § 6. Der Kanton Basel-Landschaft vergütet dem Kanton Basel-Stadt
 für die Inanspruchnahme der Dienstleistungen der Sanität Basel einen
 jährlichen Pauschalbeitrag zur Abgeltung der erbrachten gemeinwirtschaftlichen Leistungen (nicht durch die Tarife gedeckte Betriebs- und
 Bereitschaftskosten, Kosten für den laufenden Unterhalt von Katastrophenmaterial, Kosten für die Ausbildung von Rettungssanitäterinnen
-und Rettungssanitäter, usw.).
+und Rettungssanitätern, Einsatzzentrale für die Nummer 144, Kosten
+für die Planung und Einsatzbereitschaft des Katastrophenelements,
+Kosten für Mietleitungen nach Liestal, Dornach und Laufen etc.).
 2
 Der Pauschalbeitrag wird jährlich in zwei Raten, jeweils zu Semesterbeginn, vergütet.
 3
-Für die Jahre 2001 und 2002 wird der Pauschalbeitrag auf Fr.
-175 000.– p. a. festgesetzt. Für die Folgejahre erfolgt seine Festsetzung
-für zwei weitere Jahre durch die Vertragspartner.
-
-2
-
-Dienstleistungen des Sanitätsdienstes: Vereinbarung mit BL
-
-339.240
-
+Der Pauschalbeitrag für das Jahr 2007 wird im Rahmen der BL/BSStandards vom 4. Januar 2005 für den Leistungseinkauf zwischen Basel-Landschaft und Basel-Stadt rückwirkend per 1. Januar 2007 zwischen den Vertragspartnern festgelegt.
+4
+Der Kanton Basel-Landschaft leistet eine Akonto-Zahlung in der
+Höhe von 200'000 Franken pro Semester. Nach der gegenseitigen Einigung der Vertragspartner über den Pauschalbeitrag 2007 gemäss Abs. 1
+wird eine Ausgleichzahlung zu Gunsten oder zu Lasten des Kantons
+Basel-Landschaft geleistet.
 Haftung
 § 7. Der Kanton Basel-Landschaft übernimmt keine Haftung für
 Schäden, die durch die Sanität Basel bei Einsätzen gemäss dieser Vereinbarung verursacht werden. Die Sanität Basel verpflichtet sich, für
-solche Schäden einzustehen und eine entsprechende und ausreichende
-Haftpflichtversicherung abzuschliessen.
+solche im Rahmen der massgeblichen gesetzlichen Vorschriften Schäden einzustehen und eine entsprechende und ausreichende Haftpflichtversicherung abzuschliessen.
 Unstimmigkeiten
-§ 8. Soweit sich bei der Anwendung dieser Vereinbarung Unklarheiten ergeben sollten, werden sich die Volkswirtschafts- und Sanitätsdirektion des Kantons Basel-Landschaft und das Sanitätsdepartement3)
-des Kantons Basel-Stadt um eine Verständigung bemühen. Kommt
-keine Einigung zustande, entscheiden die beiden Kantonsregierungen
-über die weiteren Schritte.
+§ 8. Soweit sich bei der Anwendung dieser Vereinbarung Unklarheiten ergeben sollten, werden sich die Volkswirtschafts- und Sanitätsdirektion des Kantons Basel-Landschaft und das Sicherheitsdepartement des Kantons Basel-Stadt um eine Verständigung bemühen.
+Kommt keine Einigung zustande, entscheiden die beiden Kantonsregierungen über die weiteren Schritte.
 Dauer
-§ 9. Diese Vereinbarung wird für unbestimmte Zeit abgeschlossen.
-Sie kann jeweils unter Einhaltung einer Frist von 12 Monaten auf Ende
-eines Kalenderjahres gekündigt werden.
-Schlussbestimmungen
-§ 10. Diese Vereinbarung tritt rückwirkend auf den 1. Januar 2001 in
-Kraft.4)
-2
-Diese Vereinbarung wird in vier Originalen gefertigt und unterzeichnet. Beide Vereinbarungspartner erhalten je zwei Originale.
-Liestal, den 16. März 2001
-
-Volkswirtschafts- und Sanitätsdirektion
-des Volkswirtschafts- und
-Sanitätsdirektion des Kantons
-Basel-Landschaft
-Der Vorsteher: Erich Straumann
-
-Basel, den 16. März 2001
-
-Sanitätsdepartement des Kantons
-Basel-Stadt
-Der Vorsteher: Dr. Carlo Conti
-
-3)
-4)
-
-§ 8: Siehe Fussnote 1.
-Publiziert am 19. 5. 2001.
+§ 9. Diese Vereinbarung wird für das Jahr 2007 abgeschlossen.
 
 3
-1. 1. 2005 69
+1. 5. 2007 76
+
+339.240
+
+Sanitätsdienst
+
+Schlussbestimmungen
+§ 10. Diese Vereinbarung ist zu publizieren. Sie wird rückwirkend auf
+den 1. Januar 2007 wirksam.3)
+2
+Diese Vereinbarung wird in vier Originalen gefertigt und unterzeichnet. Beide Vereinbarungspartner erhalten je zwei Originale.
+Liestal, den 5. März 2007
+
+Volkswirtschafts- und Sanitätsdirektion
+des Kantons Basel-Landschaft
+Der Vorsteher: Erich Straumann
+
+Basel, den 19. Februar 2007
+
+Sicherheitsdepartement
+des Kantons Basel-Stadt
+Der Vorsteher: Hanspeter Gass
+
+3)
+
+4
+
+Publiziert am 21. 4. 2007.
