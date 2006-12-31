@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "111.110"
 title: "Verordnung über die Niederlassung und den Aufenthalt von Schweizern"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/84594/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/84595/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17142"
 format: "pdf"
 ---
@@ -73,14 +73,16 @@ Heimatschein
 
 Jeder Schweizer Bürger hat im Rahmen der Bundesgesetzgebung Anspruch auf
 einen Heimatschein.
-SRSZ 31.1.2000
+
+SRSZ 1.2.2007
 
 1
 
 111.110
 2
 
-Mit dem Heimatschein erklärt die Heimatgemeinde, dass der Inhaber ihr Bürger ist.
+Mit dem Heimatschein erklärt die Heimatgemeinde, dass der Inhaber ihr
+Bürger ist.
 §6
 
 Heimatausweis
@@ -111,11 +113,12 @@ Wer sich vorübergehend, aber länger als drei Monate in einer Gemeinde aufhält
 2
 Als Aufenthalter im Sinne von Abs. 1 gelten namentlich Personen, die sich
 vorübergehend zur Berufsausübung oder zu Schulzwecken in einer Gemeinde
-aufhalten oder die als Wochenaufenthalter die wöchentliche Freizeit regelmässig
-bei ihren Angehörigen in einer anderen Gemeinde zubringen.
+aufhalten oder die als Wochenaufenthalter die wöchentliche Freizeit regelmässig bei ihren Angehörigen in einer anderen Gemeinde zubringen.
 3
 Die Gemeinde bestätigt die Hinterlegung des Heimatausweises im Aufenthaltsausweis.
 §9
+
+5
 
 Kinder, Ehegatten
 
@@ -124,7 +127,7 @@ Kinder, Ehegatten
 Ausweise, die den Inhabern der elterlichen Gewalt ausgestellt werden, gelten
 auch für die mit ihnen im gemeinsamen Haushalt lebenden, unmündigen Kinder.
 2
-Ehegatten können die Ausstellung eigener Niederlassungs- oder Aufenthaltsausweise verlangen.
+Ehegatten und eingetragene Partner können die Ausstellung eigener Niederlassungs- oder Aufenthaltsausweise verlangen.
 § 10
 
 Gültigkeitsdauer
@@ -134,8 +137,7 @@ Gültigkeitsdauer
 Der Niederlassungsausweis ist unbefristet.
 Der Aufenthaltsausweis ist auf die Gültigkeitsdauer des hinterlegten Heimatausweises längstens auf zwei Jahre befristet. Er kann erneuert werden.
 3
-Bei Namens- und Zivilstandsänderungen sind die hinterlegten Ausweisschriften
-zu erneuern.
+Bei Namens- und Zivilstandsänderungen sind die hinterlegten Ausweisschriften zu erneuern.
 2
 
 § 11
@@ -164,7 +166,7 @@ Die Schriftensperre im Strafverfahren bleibt vorbehalten.
 III. Meldestellen
 § 13
 
-5
+6
 
 Einwohnerkontrolle
 
@@ -187,7 +189,8 @@ Datenschutz
 
 Die Einwohnerkontrolle kann Daten über Name, Vorname, Geburtsdatum,
 Bürgerort, Beruf, Adresse, Zuzug und Wegzug einer einzelnen Person oder einer
-Mehrzahl von Personen an Dritte weitergeben, wenn diese ein berechtigtes Interesse glaubhaft machen.
+Mehrzahl von Personen an Dritte weitergeben, wenn diese ein berechtigtes
+Interesse glaubhaft machen.
 2
 Die systematisch geordnete Weitergabe von Daten zu geschäftlichen Zwecken
 ist unzulässig.
@@ -197,7 +200,7 @@ einschränken.
 IV. Gebühren
 § 15
 
-6
+7
 
 Gebühren
 
@@ -210,7 +213,7 @@ Strafbestimmung
 
 Wer der Melde- oder Auskunftspflicht nicht nachkommt oder trotz Aufforderung
 die Schriften nicht hinterlegt, wird mit Busse bestraft.
-SRSZ 31.1.2000
+SRSZ 1.2.2007
 
 3
 
@@ -219,7 +222,7 @@ SRSZ 31.1.2000
 
 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung vom 10. September 1970 über die Niederlassung von Schweizerbürgern und die Geschäftsnie7
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung vom 10. September 1970 über die Niederlassung von Schweizerbürgern und die Geschäftsnie8
 derlassung aufgehoben.
 § 18
 
@@ -232,26 +235,31 @@ Kantonsverfassung unterstellt.
 2
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-8
+9
 Der Regierungsrat bestimmt den Zeitpunkt des lnkrafttretens.
 1
 
-GS 17-659 mit Änderungen vom 27. Januar 1993 (GS 18-338), vom 10. September 1997 (Abl
-1997 1450) und vom 21. Oktober 1998 (Abl 1998 1499).
+GS 17-659 mit Änderungen vom 27. Januar 1993 (GS 18-338), vom 10. September 1997 (GS
+19-213), vom 21. Oktober 1998 (GS 19-326) und vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 21-98a).
 2
 GS 3-161.
 3
-Abs. 2 in der Fassung vom 10. September 1997 aufgehoben; in Kraft getreten am 1. Januar
-1999 (Abl 1998 1099).
 4
-Neu eingefügt am 10. September 1997.
 5
-Abs. 2 in der Fassung vom 27. Januar 1993; in Kraft getreten am 1. August 1993 (GS 18339).
 6
-Fassung vom 21. Oktober 1998; in Kraft getreten am 1. Januar 1999 (Abl 1998 1774).
 7
-GS 15-789.
 8
-In Kraft getreten am 1. Januar 1988 (GS 17-662).
+9
+
+Abs. 2 in der Fassung vom 10. September 1997 aufgehoben.
+Neu eingefügt am 10. September 1997.
+Abs. 2 in der Fassung vom 22. November 2006.
+Abs. 2 in der Fassung vom 27. Januar 1993.
+Fassung vom 21. Oktober 1998.
+GS 15-789.
+
+In Kraft getreten am 1. Januar 1988 (GS 17-662). Inkrafttreten der Änderungen: vom 27. Januar
+1993 am 1. August 1993 (Abl 1993 506), vom 10. September 1997 am 1. Januar 1999 (Abl
+1998 1099), vom 21. Oktober 1998 am 1. Januar 1999 (Abl 1998 1774) und vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51).
 
 4
