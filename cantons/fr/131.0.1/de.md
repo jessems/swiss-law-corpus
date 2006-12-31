@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "131.0.1"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/28503/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/28504/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6055"
 format: "pdf"
 ---
@@ -137,7 +137,7 @@ Art. 12
 2. Verwandtschaft
 1 Es können nicht gleichzeitig derselben Gerichtsbehörde angehören:
 a) Verwandte in direkter Linie und Adoptiveltern und -kinder;
-b) Ehegatten;
+b) Ehegatten und die eingetragenen Partner;
 c) Verschwägerte ersten Grades (Schwiegervater oder -mutter und
 Schwiegersohn oder -tochter);
 d) voll- und halbbürtige Brüder und Schwestern;
@@ -151,8 +151,9 @@ e) Verwandte und Verschwägerte dritten Grades (Onkel, Tante, Neffe und
 Nichte);
 f) Geschwisterkinder;
 g) Verschwägerte zweiten Grades (Schwäger, Schwägerinnen);
-h) Ehemänner von Schwestern, Ehefrauen von Brüdern;
-i) die Gattin eines Bruders und der Gatte einer Schwester.
+h) Personen, deren Ehegatten oder eingetragene Partner verschwistert
+sind;
+i) …
 2 Diese Vorschrift ist auf die Ersatzrichter, die Ersatzbeisitzer und die
 Gerichtsschreiber anwendbar.
 3 Wird eine Schwägerschaft in einem der obgenannten Grade gebildet, so
@@ -186,7 +187,6 @@ Art. 17
 1 Der Präsident des Kantonsgerichtes wird vom Grossen Rat für ein Jahr
 ernannt.
 2 Er kann nicht unmittelbar wieder gewählt werden.
-
 4
 
 Gerichtsorganisation – G
@@ -228,6 +228,7 @@ Bezirksgerichts- und Friedensgerichtsschreibereien
 das Staatspersonal angestellt.
 2 Die nebenamtlichen Friedensgerichtsschreiber werden jedoch vom
 Staatsrat auf vier Jahre ernannt.
+
 Art. 20bis IIbis. Altersgrenze
 Die Richter, die ihr Amt hauptberuflich ausüben, scheiden am Ende des
 Kalenderjahres, in welchem sie das 65. Altersjahr vollendet haben, aus
@@ -380,13 +381,15 @@ II. Ausstand
 Ein Richter oder Mitarbeiter des Gerichtswesens kann an einer
 Untersuchung oder am Urteil einer Sache oder an einer Ernennung nicht
 mitwirken und muss von selbst in den Ausstand treten:
-a) wenn er selbst, sein Ehegatte, einer seiner Verwandten oder
-Verschwägerten bis zu den in Artikel 12 bezeichneten Graden, seine
-Verlobte oder sein Verlobter, der Ehemann seiner Schwägerin, die
-Ehefrau seines Schwagers, der Ehegatte einer dieser Verwandten
-dritten Grades, die Person, deren Vormund oder Beistand er ist, oder
-deren Ehegatte, daran ein unmittelbares Interesse haben, selbst wenn
-die Ehe aufgelöst worden ist;
+a) wenn er selbst, sein Ehegatte, sein eingetragener Partner, einer seiner
+Verwandten oder Verschwägerten bis zu den in Artikel 12
+bezeichneten Graden, seine Verlobte oder ihr Verlobter, der Ehemann
+oder die eingetragene Partnerin seiner Schwägerin, die Ehefrau oder
+der eingetragene Partner seines Schwagers, der Ehegatte, der
+eingetragene Partner eines dieser Verwandten dritten Grades, die
+Person, deren Vormund oder Beistand er ist, oder deren Ehegatte oder
+eingetragener Partner daran ein unmittelbares Interesse haben, selbst
+wenn die Ehe oder die Partnerschaft aufgelöst worden ist;
 b) wenn er einem Organ einer juristischen Person des öffentlichen oder
 des privaten Rechts angehört, die daran ein unmittelbares Interesse hat;
 c) wenn er sich schon in einer andern Stellung, als Mitglied einer
@@ -397,12 +400,8 @@ d) wenn er in dauernder beruflicher Verbindung steht mit einer Partei
 oder mit einer Gesellschaft oder juristischen Person, deren Direktor,
 Verwalter, Revisor oder Liquidator die Partei ist;
 e) wenn er mit dem Bevollmächtigten einer Partei in direkter Linie
-verwandt oder verschwägert ist, oder wenn er dessen Ehegatte ist oder
-war.
-Art. 54
-2. Ablehnungsgründe
-Ein Richter oder Mitarbeiter des Gerichtswesens kann von einer Partei
-abgelehnt werden oder von selbst in den Ausstand treten:
+verwandt oder verschwägert ist, oder wenn er dessen Ehegatte oder
+eingetragener Partner ist oder war.
 
 8
 
@@ -410,6 +409,10 @@ Gerichtsorganisation – G
 
 131.0.1
 
+Art. 54
+2. Ablehnungsgründe
+Ein Richter oder Mitarbeiter des Gerichtswesens kann von einer Partei
+abgelehnt werden oder von selbst in den Ausstand treten:
 a) wenn zwischen ihm und einer Partei besondere Freundschaft oder
 persönliche
 Feindschaft,
@@ -448,10 +451,6 @@ Art. 57
 a) wenn es sich um ein Mitglied eines Gerichtes handelt, das Gericht,
 nach Ersetzung des Betroffenen durch einen Ersatzrichter oder einen
 Ersatzbeisitzer;
-b) wenn es sich um einen Mitarbeiter handelt, die Behörde, welcher er
-unterstellt ist;
-c) wenn es sich um die Mehrheit eines Gerichtes, Ersatzrichter und
-Ersatzbeisitzer inbegriffen, handelt, das Kantonsgericht;
 
 9
 
@@ -459,6 +458,10 @@ Gerichtsorganisation – G
 
 131.0.1
 
+b) wenn es sich um einen Mitarbeiter handelt, die Behörde, welcher er
+unterstellt ist;
+c) wenn es sich um die Mehrheit eines Gerichtes, Ersatzrichter und
+Ersatzbeisitzer inbegriffen, handelt, das Kantonsgericht;
 d) wenn es sich um einen Einzelrichter oder um den Präsidenten des
 Untersuchungsrichteramtes handelt, dessen Stellvertreter;
 dbis) wenn es sich um einen Untersuchungsrichter handelt, der Präsident
@@ -493,19 +496,18 @@ Bst. g vorgesehene Gericht mit der Hauptsache befasst.
 4 Im Falle des Ausstandes der Mehrheit des Kantonsgerichtes, Ersatzrichter
 inbegriffen, bleibt das in Artikel 57 Bst. h vorgesehene Sondergericht mit
 der Hauptsache befasst.
-5 Im Falle des Ausstandes der Mehrheit des Sondergerichtes von fünf
-Bezirksgerichtspräsidenten bleibt das in Artikel 57 Bst. i vorgesehene
-Sondergericht mit der Hauptsache befasst.
-
 10
 
 Gerichtsorganisation – G
 
 131.0.1
 
-6
+5
 
-Sind der Staatsanwalt und sein Substitut beide im Ausstand, so
+Im Falle des Ausstandes der Mehrheit des Sondergerichtes von fünf
+Bezirksgerichtspräsidenten bleibt das in Artikel 57 Bst. i vorgesehene
+Sondergericht mit der Hauptsache befasst.
+6 Sind der Staatsanwalt und sein Substitut beide im Ausstand, so
 bezeichnet der Staatsrat einen Staatsanwalt ad hoc.
 Art. 59
 7. Verfahren
@@ -527,6 +529,7 @@ I. Kantonsgericht
 1 Der Sitz des Kantonsgerichtes befindet sich in Freiburg.
 2 Die Richter und Mitarbeiter des Kantonsgerichtes müssen in dieser Stadt
 oder in deren Umgebung wohnen.
+
 Art. 62
 2. Vizepräsident
 Das Kantonsgericht ernennt seinen Vizepräsidenten auf ein Jahr aus dem
@@ -540,14 +543,16 @@ Art. 64
 1 Das Kantonsgericht besitzt einen Gerichtsschreiber und einen Adjunkten.
 Es kann je nach Bedürfnis einen oder mehrere Redaktionssekretäre
 ernennen.
-2 Das Kantonsgericht setzt die Anzahl der andern Mitarbeiter der
-Gerichtsschreiberei fest.
-
 11
 
 Gerichtsorganisation – G
 
 131.0.1
+
+2
+
+Das Kantonsgericht setzt die Anzahl der andern Mitarbeiter der
+Gerichtsschreiberei fest.
 
 Art. 65
 5. Weibel
@@ -582,22 +587,23 @@ Art. 71
 
 1 Jedes Bezirksgericht hat einen Gerichtsschreiber.
 2
+
 Der Staatsrat kann je nach Bedürfnis einen oder mehrere
 Gerichtsschreiberadjunkten ernennen.
 3
 Der Staatsrat setzt die Anzahl der andern Mitarbeiter der
 Gerichtsschreiberei fest.
 
-Art. 72
-...
-
-5. Weibel
-
 12
 
 Gerichtsorganisation – G
 
+Art. 72
+...
+
 131.0.1
+
+5. Weibel
 
 Art. 73
 
@@ -638,15 +644,23 @@ Art. 78
 C. Ersatzrichter
 1 Die Bezirksgerichtspräsidenten, welche nicht als Mitglieder des
 Sondergerichts ausgelost wurden, sind Ersatzrichter.
-2 Im Falle der Verhinderung aller Ersatzrichter beruft der Präsident des
-Sondergerichtes einen ausserordentlichen Ersatzrichter unter den
-Vizepräsidenten der Bezirksgerichte.
 
 13
 
+131.0.1
+
 Gerichtsorganisation – G
 
-131.0.1
+2 Im Falle der Verhinderung aller Ersatzrichter beruft der Präsident des
+
+Sondergerichtes einen ausserordentlichen
+Vizepräsidenten der Bezirksgerichte.
+
+Ersatzrichter
+
+unter
+
+den
 
 Art. 79
 D. Gerichtsschreiberei
@@ -675,22 +689,25 @@ während der Verhandlungen und ruft die Personen, welche davon
 abweichen, zur Ordnung.
 5 Er kann die Personen, welche sich seinen Befehlen widersetzen, aus dem
 Saale weisen.
-6 Er kann die Personen, welche die Ordnungs- oder Anstandsregeln
-verletzen oder sich seinen Befehlen widersetzen, mit einer Busse bis zu
-100 Franken oder mit Haft bis zu sechs Tagen bestrafen.
+6 Er kann Personen, welche die Ordnungs- oder Anstandsregeln verletzen
+oder sich seinen Befehlen widersetzen, mit einer Busse bis zu 1000
+Franken bestrafen.
 7 Er erteilt den Mitgliedern des Gerichtes, welche es verlangen, sowie den
 Personen, welche zur Verhandlung erscheinen, das Wort.
 8 Er leitet die Beratungen des Gerichtes.
 9 Er beruft das Gericht nötigenfalls zu einer ausserordentlichen Sitzung
 ein.
-10 Er unterzeichnet alle Akten und Ausfertigungen, die vom Gericht
-ausgehen.
 
 14
 
 Gerichtsorganisation – G
 
 131.0.1
+
+10
+
+Er unterzeichnet alle Akten und Ausfertigungen, die vom Gericht
+ausgehen.
 
 Art 83
 B. Verhinderung des Präsidenten
@@ -728,10 +745,6 @@ welche ihm von Gesetzes wegen zustehen.
 2 Er untersteht der Aufsicht des Gerichtspräsidenten.
 3 Der Weibel kann auf der Gerichtsschreiberei der Behörde, welcher er
 unterstellt ist, zu Büroarbeiten angehalten werden.
-Art. 88
-5. Öffentlichkeit der Verhandlungen
-1 Soweit das Gesetz es nicht anders vorschreibt, sind die Verhandlungen
-vor Gericht öffentlich.
 
 15
 
@@ -739,8 +752,11 @@ Gerichtsorganisation – G
 
 131.0.1
 
+Art. 88
+5. Öffentlichkeit der Verhandlungen
+1 Soweit das Gesetz es nicht anders vorschreibt, sind die Verhandlungen
+vor Gericht öffentlich.
 2 Das Gericht ordnet im Interesse des Staates, der öffentlichen Ordnung
-
 oder guten Sitten oder wenn es das gerechtfertigte Interesse einer Partei
 oder einer beteiligten Person dringend gebietet, den vollständigen oder
 teilweisen Ausschluss der Öffentlichkeit an.
@@ -816,11 +832,8 @@ Art. 96
 2 Er übermittelt seine Beobachtungen dem Kantonsgericht und kann
 schwere Fälle vor den Grossen Rat bringen.
 Art. 97
-
 4. Aufsicht und Kontrolle der Gerichtsschreibereien
-
 1 Der Gerichtspräsident übt die Aufsicht über die Gerichtsschreiberei aus,
-
 erteilt die nötigen Weisungen und überwacht die regelmässige Erledigung
 der Geschäfte.
 2 Das Kantonsgericht inspiziert wenigstens einmal im Jahr die Kanzleien
@@ -1366,6 +1379,7 @@ Gerichtspräsidenten. Sie bedürfen einer angemessenen Ausbildung im
 Wirtschafts- und Finanzwesen. Sie können daneben das Amt eines
 Untersuchungsrichters oder eines Gerichtspräsidenten in Angelegenheiten
 ausüben, für die nicht das Wirtschaftsstrafgericht zuständig ist.
+
 Art. 162 2. Arbeitsweise
 1 Das Wirtschaftsstrafgericht tagt mit dem Präsidenten und vier Richtern
 als Beisitzer; mindestens zwei der Beisitzer verfügen über Fachkenntnisse.
