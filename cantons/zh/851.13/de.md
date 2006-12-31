@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.13"
 title: "Asylfürsorgeverordnung"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/124614/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/124620/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22372"
 format: "pdf"
 ---
@@ -19,12 +19,11 @@ Der Regierungsrat,
 gestützt auf §§ 5 a und 5 b des Gesetzes über die öffentliche Sozialhilfe
 (Sozialhilfegesetz) vom 14. Juni 19812,
 beschliesst:
-
 I. Allgemeines
 § 1. Als Asylsuchende im Sinne dieser Verordnung gelten
 Begriff
-a. Personen mit hängigem Asylverfahren, ihre Ehegatten und ihre
-minderjährigen Kinder,
+a.7 Personen mit hängigem Asylverfahren, ihre Ehegatten, ihre eingetragenen Partnerinnen oder Partner und ihre minderjährigen
+Kinder,
 b. vorläufig Aufgenommene,
 c. Schutzbedürftige ohne Aufenthaltsbewilligung.
 § 2. 1 Die Leistungen an Asylsuchende umfassen
@@ -45,8 +44,7 @@ d. das Verhalten der oder des Asylsuchenden gegenüber den zuständigen Behörde
 § 4. Das kantonale Sozialamt vollzieht die dem Kanton in der Vollzug
 Betreuung, Unterbringung und Unterstützung der Asylsuchenden übertragenen Aufgaben. Vorbehalten bleibt die Zuständigkeit des Amtes
 für Jugend und Berufsberatung gemäss § 13.
-
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 1
 
@@ -80,9 +78,9 @@ Einheit der Familie.
 
 Aufnahmequote
 
-§ 8. Für ganz oder teilweise sozialhilfeabhängige Asylsuchende
-legt der Regierungsrat eine Aufnahmequote für die Gemeinden fest.
-Diese wird in Prozenten der Bevölkerungszahl festgelegt.
+§ 8.6 Für ganz oder teilweise sozialhilfeabhängige Asylsuchende
+legt die Sicherheitsdirektion eine Aufnahmequote für die Gemeinden
+in Prozenten ihrer Bevölkerungszahl fest.
 
 Verletzung
 der Aufnahmepflicht
@@ -145,7 +143,7 @@ eine Hausordnung. Sie ergreifen Massnahmen, wenn dies zur Wahrung
 der Sicherheit des Betreuungspersonals, der Mitbewohnerinnen und
 Mitbewohner sowie zur Aufrechterhaltung der Ordnung in den Unterkünften notwendig ist.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 3
 
@@ -221,8 +219,12 @@ LS 851.1.
 4 SR 142.312.
 5 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
 seit 1. Mai 2006.
+6 Fassung gemäss RRB vom 25. Oktober 2006 (OS 61, 371; ABl 2006, 1493). In
+Kraft seit 1. Januar 2007.
+7 Fassung gemäss RRB vom 29. November 2006 (OS 61, 500; ABl 2006, 1696).
+In Kraft seit 1. Januar 2007.
 2
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 5
