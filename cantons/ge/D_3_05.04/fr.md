@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.04"
 title: "Règlement d'application de diverses dispositions de la loi générale sur les contributions publiques"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/177252/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/177253/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31586"
 format: "pdf"
 ---
@@ -290,191 +290,304 @@ verser à d'autres communes, où ils réalisent un revenu ou ont de la fortune, 
 total des impôts personnes physiques qu'elle a encaissé au cours du dernier exercice connu, et pour autant que le taux de ses centimes additionnels ait été supérieur au taux moyen
 pondéré des centimes de toutes les communes.
 2 Le taux de la part privilégiée est augmenté de 10% si cet excédent a été supérieur à 25% dudit total.
-Art. 11C(206) Taux de la part privilégiée
-La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2006 :
+Art. 11C(209) Taux de la part privilégiée
+La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2007 :
 1.
 
-71 % 24.
-Aire-la-Ville
+% 24.
 
+%
+
+74
 2.
 
-64 %
-Gy
+59
+% 25.
 
-20 % 25.
 Anières
+
+20
+
+Avully
+
+80
+
+Avusy
+
+80
+
+Bardonnex
+
+72
+
+Bellevue
+
+67
+
+Bernex
+
+78
+
+Carouge
+
+29
+
+Cartigny
+
+64
+
+Céligny
+
+22
+
+Chancy
+
+80
 
 3.
 
-44 %
+%
 Hermance
 
-80 % 26.
-Avully
+58
 
-62 %
 Jussy
+
+60
+
+Laconnex
+
+80
+
+Lancy
+
+63
+
+Meinier
+
+63
+
+Meyrin
+
+37
+
+Onex
+
+80
+
+Perly-Certoux
+
+69
+
+Plan-les-Ouates
+
+29
+
+% 26.
 
 4.
 
-80 % 27.
-Avusy
+%
 
-76 %
-Laconnex
+% 27.
 
 5.
 
-71 % 28.
-Bardonnex
+%
+
+% 28.
 
 6.
 
-61 %
-Lancy
+%
 
-70 % 29.
-Bellevue
+% 29.
 
 7.
 
-64 %
-Meinier
+%
 
-78 % 30.
-Bernex
-
-41 %
-Meyrin
+% 30.
 
 8.
 
-28 % 31.
-Carouge
+%
+
+% 31.
 
 9.
 
-80 %
-Onex
+%
 
-69 % 32.
-Cartigny
+% 32.
 
 10.
 
-74 %
-Perly-Certoux
+%
 
-27 % 33.
-Céligny
+% 33.
 
 11.
 
-30 %
-Plan-les-Ouates
+%
 
-80 % 34.
-Chancy
+% 34.
 
 12.
 
-28 %
-Pregny-Chambésy
+%
+Pregny-Chambésy 27
 
-28 % 35.
-Chêne-Bougeries
+% 35.
+Chêne-Bougeries 27
 
 13.
 
-28 %
+%
 Presinge
 
-68 % 36.
+28
+
+Puplinge
+
+75
+
+Russin
+
+80
+
+Satigny
+
+20
+
+Soral
+
+74
+
+Thônex
+
+46
+
+Troinex
+
+43
+
+Vandoeuvres
+
+20
+
+Vernier
+
+79
+
+Versoix
+
+80
+
+Veyrier
+
+50
+
+% 36.
 Chêne-Bourg
+
+66
+
+Choulex
+
+66
+
+Collex-Bossy
+
+80
 
 14.
 
-74 %
-Puplinge
+%
 
-71 % 37.
-Choulex
+% 37.
 
 15.
 
-80 %
-Russin
+%
 
-80 % 38.
-Collex-Bossy
+% 38.
 
 16.
 
-20 %
-Satigny
+%
 
-20 % 39.
-Collonge-Bellerive
+% 39.
+Collonge-Bellerive 20
 
 17.
 
-78 %
-Soral
+%
 
-20 % 40.
+% 40.
 Cologny
+
+20
+
+Confignon
+
+77
+
+Corsier
+
+29
+
+Dardagny
+
+72
+
+Genève
+
+26
+
+Genthod
+
+20
 
 18.
 
-51 %
-Thônex
+%
 
-75 % 41.
-Confignon
+% 41.
 
 19.
 
-39 %
-Troinex
+%
 
-28 % 42.
-Corsier
-
-20 %
-Vandoeuvres
+% 42.
 
 20.
 
-68 % 43.
-Dardagny
+%
+
+% 43.
 
 21.
 
-80 %
-Vernier
+%
 
-26 % 44.
-Genève
+% 44.
 
 22.
 
-80 %
-Versoix
+%
 
-20 % 45.
-Genthod
+% 45.
 
 23.
 
-47 %
-Veyrier
+%
 
-30 %
-Grand-Saconnex
+%
+Grand-Saconnex 29
 
-Art. 12(206) Péréquation centimes additionnels 2006
-Le nombre de centimes additionnels à percevoir en 2006 au profit du fonds de péréquation financière intercommunale est de 44,5. Une part, égale à 20% de l'impôt cantonal sur le
+Art. 12(209) Péréquation centimes additionnels 2007
+Le nombre de centimes additionnels à percevoir en 2007 au profit du fonds de péréquation financière intercommunale est de 44,5. Une part, égale à 20% de l'impôt cantonal sur le
 bénéfice et le capital des personnes morales, leur sert de base d'application.
 
 Chapitre II(26) Taxe professionnelle communale
@@ -618,9 +731,9 @@ c) gain sur transfert de personnes physiques
 
 5,5(197)
 
-28. Agents de change
+28. Bureaux de change
 
-4,0(183)
+4,0(210)
 
 29. Cafés, restaurants
 
@@ -882,11 +995,11 @@ b) fabriques et gros
 
 93. Location mobilière et de matériel de transport
 
-2,6(169)
+3,5(210)
 
 94. Machines de bureaux (vente et entretien)
 
-1,3(186)
+0,7(210)
 
 95. Magasins d'assortiments et grands magasins
 
@@ -894,7 +1007,7 @@ b) fabriques et gros
 
 96. Marbriers, tailleurs de pierre
 
-0,7(186)
+1,2(210)
 
 97. Matériel informatique et prestation de services en matière informatique
 a) vente, location de matériel
@@ -907,7 +1020,7 @@ b) conseil, analyse et programmation
 
 98. Matériaux de construction (fabriques et vente en gros)
 
-0,7(186)
+0,9(210)
 
 99. Techniciens-dentistes, prothèses dentaires
 
@@ -919,11 +1032,11 @@ b) conseil, analyse et programmation
 
 101. Meubles (fabrication et vente)
 
-0,6(186)
+1,1(210)
 
 102. Meubles et objets d'occasion, entreprises de récupération
 
-2,3(169)
+1,5(210)
 
 103. Minoteries
 
@@ -954,7 +1067,7 @@ b) conseil, analyse et programmation
 
 111. Opticiens, acousticiens
 
-1,8(186)
+1,7(210)
 
 112. Optique (fabriques et commerce de gros)
 
@@ -962,7 +1075,7 @@ b) conseil, analyse et programmation
 
 113. Outillage, fournitures industrielles et peintures, quincailleries
 
-0,5(186)
+1,0(210)
 
 114. Papeteries
 
@@ -970,21 +1083,21 @@ b) conseil, analyse et programmation
 
 115. Papiers et cartonnage (fabriques et commerce de gros)
 
-0,3(186)
+0,6(210)
 
 116. (114)
 117. Parfums (vente en gros et au détail)
 
-1,4(186)
+1,7(210)
 
 118. (107)
 119. Peintres en lettres et étalagistes
 
-0,7(169)
+1,2(210)
 
 120. Pensions et campings
 
-1,3(186)
+0,7(210)
 
 121. (114)
 122. Pharmacies
@@ -994,28 +1107,28 @@ b) conseil, analyse et programmation
 123. Photographie
 a) appareils et fournitures (détail et gros)
 
-0,4(186)
+0,2(210)
 
 b) laboratoires de développement
 
-1,7(186)
+3,0(210)
 
 c) (186)
 124. Photographie d'art et industrielle, reporters-photographes
 
-0,7(169)
+1,4(210)
 
 125. Pierres précieuses en gros
 
-0,6(169)
+0,5(210)
 
 126. Pierres artificielles et industrielles
 
-0,5(169)
+1,0(210)
 
 127. Pneumatiques
 
-1,2(186)
+2,4(210)
 
 128. Pompes funèbres
 
@@ -1032,7 +1145,7 @@ c) (186)
 131. Produits chimiques, médicaments, droguerie
 a) importation et grossistes
 
-0,9(186)
+1,7(210)
 
 b) fabriques
 132. Produits pétroliers
@@ -1055,7 +1168,7 @@ b) autres
 
 135. Psychologues et professions assimilées
 
-4,5(186)
+4,7(210)
 
 136. Publicité
 a) entreprises de publicité et d'affichage s/honoraires
@@ -1085,9 +1198,10 @@ c) dessinateurs, graphistes, maquettistes
 
 141. (107)
 142. (114)
-143. Renseignements et conseils commerciaux
+143. Renseignements, conseils commerciaux
+et autres services
 
-3,1(180)
+3,1(210)
 
 144. Représentants, import-export
 
@@ -1125,19 +1239,15 @@ b) société de base
 0,6(191)
 
 152. (114)
-153. Tabac
-a) détail
+153.
 
-1,6(186)
+Tabac (grossistes et manufactures)
 
-b) grossistes et manufactures
-
-1,5(186)
-
-c) (186)
-154. (114)
+154. Kiosques, tabacs-journaux
 155. Tapissiers, décorateurs d'intérieur, pose de papiers peints, de moquettes et de revêtements de sols
 
+0,8(210)
+0,8(210)
 0,8(180)
 
 156. Tapis
@@ -1338,6 +1448,9 @@ gratuit
 
 e) barèmes :
 1° impôt cantonal imprimé
+
+4F
+
 2° impôt à la source imprimé
 
 4F
@@ -1348,8 +1461,6 @@ e) barèmes :
 
 f) liste des centimes additionnels communaux
 g)
-
-4F
 
 1F
 
@@ -1394,10 +1505,10 @@ Art. 24(28)
 Art. 25(194)
 
 4e partie Autres impôts cantonaux
-
 Chapitre I Taxe personnelle
 Art. 26(10) Désignation des institutions d'assistance privée
 Les personnes régulièrement assistées par les institutions de bienfaisance privées genevoises, confédérées ou étrangères, domiciliées à Genève, qui ont pour but l'assistance des
+
 indigents, sont exemptées de la taxe personnelle conformément à l'article 377, lettre d, LCP.
 Art. 27 Chômeurs
 1 Les contribuables qui ont chômé plus de six mois dans une année et qui n'ont pas d'autres ressources que leur salaire et les allocations diverses de chômage ou de crise peuvent
@@ -1453,9 +1564,9 @@ Le supplément pour frais de rappel d'impôt s'élève à 10 F par bordereau.
 [Art. 34, 35] (193)
 Art. 36(2) Ambulances
 1 Les ambulances sont des voitures automobiles spécialement aménagées et utilisées exclusivement pour le transport de personnes malades ou blessées, étendues sur un lit portatif.
-2 Pour bénéficier du tarif prévu à l'article 421 de la LCP, les détenteurs d'ambulances doivent fournir chaque année au service des automobiles une attestation signée du médecin
-cantonal, établissant qu'après examen, le véhicule a été reconnu en bon état d'entretien intérieur et qu'il présente les qualités d'hygiène et de confort que l'on peut exiger d'une
-ambulance.
+2 Pour bénéficier du tarif prévu à l'article 421 de la LCP, les détenteurs d'ambulances doivent fournir chaque année au service des automobiles et de la navigation une attestation
+signée du médecin cantonal, établissant qu'après examen, le véhicule a été reconnu en bon état d'entretien intérieur et qu'il présente les qualités d'hygiène et de confort que l'on peut
+exiger d'une ambulance.
 Art. 37(193) Plaques professionnelles et plaques d'essai
 1 Les détenteurs de plaques professionnelles paient un impôt annuel de :
 a) 100 F pour les motocycles, y compris les motocycles légers;
@@ -1476,6 +1587,7 @@ Lorsqu'un véhicule peut être taxé selon plusieurs barèmes différents, le ba
 
 Chapitre IIIA(90) Impôt sur les bateaux
 Art. 40(90) Immatriculation
+
 Sont imposables tous les bateaux pourvus des signes distinctifs attribués par le département des institutions, (208) en application de l'article 16 de l'ordonnance sur la navigation dans
 les eaux suisses, du 8 novembre 1978 (ci-après : l'ordonnance).
 Art. 41(90) Taxation, perception et paiement de l'impôt
@@ -1560,7 +1672,7 @@ Intitulé
 
 D 3 05.04
 
-R d'application de diverses dispositions de la loi générale sur les contributions publiques
+R d’application de diverses dispositions de la loi générale sur les contributions publiques
 
 30.12.1958
 
@@ -2217,6 +2329,8 @@ a. : 34-35, 36A, 45B
 206. n.t. : 11C, 12
 207. n.t. : 12A/1 (n° 11, 12, 15, 23-25, 27, 29, 37, 40, 49, 51, 52, 58, 62, 66, 70, 71, 76)
 208. n.t. : rectification selon 7C/1, B 2 05 (30, 32, 40, 41, 44, 45, 45A)
+209. n.t. : 11C, 12
+210. n.t. : 12A/1 (n° 28, 93, 94, 96, 98, 101, 102, 111, 113, 115, 117, 119, 120, 123, 124, 125, 126, 127, 131, 135, 143, 153, 154)
 
 07.04.1993
 15.09.1993
@@ -2317,6 +2431,8 @@ a. : 34-35, 36A, 45B
 28.11.2005
 21.12.2005
 28.02.2006
+29.11.2006
+20.12.2006
 
 06.12.2001
 29.12.2001
@@ -2333,5 +2449,7 @@ a. : 34-35, 36A, 45B
 01.01.2006
 01.01.2006
 28.02.2006
+01.01.2007
+01.01.2007
 
 LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
