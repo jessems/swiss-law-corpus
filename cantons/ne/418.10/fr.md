@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "418.10"
 title: "Loi sur les bourses d'études et de formation"
 lang: "fr"
-version: "2002-08-01"
-source: "https://www.lexfind.ch/tolv/55972/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/55973/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10541"
 format: "pdf"
 ---
@@ -17,8 +17,9 @@ février
 Loi
 sur les bourses d'études et de formation
 
-Etat en
-août 2002
+Etat au
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 23 décembre 1992, et d'une
@@ -93,7 +94,12 @@ Section 2
 Des bénéficiaires
 Domicile
 
-Art. 5 Peuvent bénéficier d'une bourse d'études et d'apprentissage:
+Art. 51)
+
+1
+
+Peuvent bénéficier d'une bourse d'études et d'apprentissage:
+
 a) les élèves, étudiants et apprentis, célibataires ou mariés, de nationalité
 suisse dont les parents ou les représentants légaux sont domiciliés dans le
 canton;
@@ -111,11 +117,14 @@ l'exercice ininterrompu d'une activité lucrative complète. Pour les élèves e
 e) les élèves, étudiants et apprentis, célibataires ou mariés, qui ont obtenu le
 statut de réfugié politique en Suisse, alors qu'ils étaient domiciliés dans le
 canton.
+2
 
+L’alinéa 1 s’applique par analogie aux élèves, étudiants et apprentis liés par
+un partenariat enregistré fédéral ou cantonal.
 Situation
 financière
 
-Art. 61) 1L'attribution d'une bourse suppose que le requérant et sa famille ne
+Art. 62) 1L'attribution d'une bourse suppose que le requérant et sa famille ne
 disposent pas de ressources financières suffisantes pour subvenir seuls aux
 frais d'études et d'apprentissage.
 2
@@ -131,19 +140,21 @@ a) le requérant débute sa formation après l'âge de 25 ans révolus;
 b) le requérant peut être considéré comme indépendant financièrement de ses
 parents après l'obtention d'une première formation suivie d'une activité
 lucrative durant trois ans au moins.
-Aptitudes
-
-Art. 7 Le bénéficiaire d'une bourse doit avoir les aptitudes, au besoin les
-diplômes nécessaires pour accéder à la formation qu'il désire acquérir. Si tel
 
 1)
+2)
 
 2
 
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au début de l'année scolaire
 2001-2002
 
 418.10
+Aptitudes
+
+Art. 7 Le bénéficiaire d'une bourse doit avoir les aptitudes, au besoin les
+diplômes nécessaires pour accéder à la formation qu'il désire acquérir. Si tel
 n'est par le cas, l'attribution ou le renouvellement d'une bourse peut être
 refusé.
 
@@ -151,11 +162,11 @@ Section 3
 Des écoles reconnues
 Principe
 
-Art. 82) L'attribution des bourses d'études et d'apprentissage incombe à l'Etat.
+Art. 83) L'attribution des bourses d'études et d'apprentissage incombe à l'Etat.
 
 Ecoles reconnues
 
-Art. 93)
+Art. 94)
 
 1
 
@@ -180,13 +191,13 @@ particuliers
 
 Le Conseil d'Etat peut instituer des subsides particuliers en faveur des
 étudiants neuchâtelois de la formation initiale secondaire I et II de la HEPBEJUNE, durant la première année de leur formation pédagogique.
-Art. 104)
+Art. 105)
 
 Section 4
 De l'information
 Organisation
 
-Art. 115) Sont chargés d'informer, pendant et après la scolarité obligatoire, les
+Art. 116) Sont chargés d'informer, pendant et après la scolarité obligatoire, les
 élèves, étudiants et apprentis, ainsi que les autres intéressés, sur l'aide
 financière qui peut leur être accordée dans leur formation:
 a) le département compétent qui veille à ce que cette information soit
@@ -196,12 +207,10 @@ de l'emploi;
 c) les autorités communales, les directions des écoles, le secrétariat général
 de l'Université et, s'il y a lieu, les membres du corps enseignant, dûment
 renseignés dans ce domaine;
-
-2)
 3)
-
 4)
 5)
+6)
 
 Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au début de l'année scolaire
@@ -238,9 +247,14 @@ Le renouvellement de la bourse fait également l'objet d'une demande.
 Autorité
 compétente
 
-Art. 146)
+Art. 147)
 
 1
+
+Enquête
+
+Art. 158) 1Les demandes de bourses d'études et d'apprentissage sont
+instruites sans délai.
 
 La demande doit être adressée au département compétent.
 
@@ -248,10 +262,7 @@ La demande doit être adressée au département compétent.
 
 Les directions des écoles publiques peuvent se voir confier la tâche de
 recueillir les demandes de bourses.
-Enquête
 
-Art. 157) 1Les demandes de bourses d'études et d'apprentissage sont
-instruites sans délai.
 2
 
 Elles peuvent faire l'objet d'une enquête au cours de laquelle le requérant
@@ -284,12 +295,12 @@ Il en va de même en cas de non-renouvellement de la bourse.
 Examen
 automatique
 
-Art. 198) Si les circonstances le justifient, le Conseil d'Etat peut instaurer
+Art. 199) Si les circonstances le justifient, le Conseil d'Etat peut instaurer
 l'examen automatique.
 
-6)
 7)
 8)
+9)
 
 4
 
@@ -300,10 +311,10 @@ Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
 418.10
 Recours
 
-Art. 209) Les décisions prises par le département compétent en matière de
+Art. 2010) Les décisions prises par le département compétent en matière de
 bourses d'études et d'apprentissage peuvent faire l'objet d'un recours au
 Tribunal administratif, selon la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 197910).
+administratives (LPJA), du 27 juin 197911).
 
 Section 7
 Des obligations du boursier
@@ -367,8 +378,8 @@ gestion des dossiers de bourses sont tenus à la discrétion:
 a) sur les constatations faites dans l'exercice de leurs fonctions;
 b) sur les renseignements fournis par les requérants;
 c) sur les décisions et mesures prises.
-9)
 10)
+11)
 
 Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
 RSN 152.130
@@ -455,7 +466,7 @@ Des prêts d'études, d'apprentissage, de perfectionnement et de
 reconversion professionnels
 Bénéficiaires
 
-Art. 3311) 1Des prêts peuvent être accordés par l'Etat, à titre complémentaire
+Art. 3312) 1Des prêts peuvent être accordés par l'Etat, à titre complémentaire
 ou accessoire:
 a) à des élèves, étudiants ou apprentis, dont la bourse, à son montant
 maximum, ne suffit pas, en raison de circonstances personnelles, à couvrir
@@ -496,54 +507,54 @@ l'autorité compétente.
 
 CHAPITRE 6
 De l'organisation de l'office des bourses
-Office des bourses Art. 3612)
+Office des bourses Art. 3613)
 Département
 compétent
 
 Le Conseil d'Etat organise l'office des bourses.
 
-Art. 3713) 1Le Conseil d'Etat désigne le département compétent au sens des
+Art. 3714) 1Le Conseil d'Etat désigne le département compétent au sens des
 articles 9, 11, 14 et 20 de la présente loi.
 2
 
 Celui-ci décide de l'attribution des bourses et des prêts qui incombent à l'Etat
 selon les articles 9 et 33 de la présente loi.
-Art. 3814)
-Art. 3915)
+Art. 3815)
+Art. 3916)
 
-11)
+12)
 
 Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
-13)
 Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
 14)
-Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
+Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
 15)
 Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
-12)
+16)
+Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
+13)
 
 7
 
 418.10
 CHAPITRE 7
 Répartition des charges
-Art. 4016)
+Art. 4017)
 
 CHAPITRE 8
 Couverture des charges
 Bourses
 
-Art. 4117) Le montant total des dépenses liées à l'octroi de bourses d'études
+Art. 4118) Le montant total des dépenses liées à l'octroi de bourses d'études
 et de formation est pris en charge par le budget de l'Etat, sous réserve des
 subventions fédérales acquises.
 
 Prêts
 
-Art. 4218) Les prêts accordés par l'Etat en vertu de la présente loi sont
+Art. 4219) Les prêts accordés par l'Etat en vertu de la présente loi sont
 prélevés sur le fonds pour l'encouragement des études et de la formation
 professionnelle.
-Art. 4319)
+Art. 4320)
 
 CHAPITRE 9
 Dispositions transitoires
@@ -560,7 +571,7 @@ ou d'arts appliqués dispensant la formation pratique et l'enseignement
 professionnel;
 – qui, avant l'entrée en vigueur de la présente loi, ont été mis au bénéfice de
 subsides particuliers pour les frais de déplacements et de repas en vertu de
-l'article 36 de la loi sur la formation professionnelle, du 23 juin 198120),
+l'article 36 de la loi sur la formation professionnelle, du 23 juin 198121),
 conserveront leur droit à ces subsides jusqu'à la fin de leur formation, en
 application des barèmes en vigueur.
 2
@@ -568,7 +579,7 @@ application des barèmes en vigueur.
 Les élèves de l'Ecole normale qui, avant l'entrée en vigueur de la présente loi,
 ont été mis au bénéfice de subsides particuliers pour les frais de
 déplacements, de repas ou de logement en vertu de l'article 31 de la loi sur la
-formation du personnel enseignant, du 18 décembre 198521), conserveront leur
+formation du personnel enseignant, du 18 décembre 198522), conserveront leur
 droit à ces subsides jusqu'à la fin de leur formation, en application des
 barèmes en vigueur.
 3
@@ -579,19 +590,19 @@ subsides particuliers pour les frais de déplacements, de repas ou de logement
 en vertu de l'article 36 de la loi sur la formation professionnelle, du 23 juin
 1981, conserveront leur droit à ces subsides jusqu'à la fin de leur formation, en
 application des barèmes en vigueur.
-16)
+17)
 
 Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
 Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
-18)
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
 19)
-Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
+Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
 20)
-RLN VIII 30; actuellement L du 22 février 2005 (RSN 414.10)
+Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
 21)
+RLN VIII 30; actuellement L du 22 février 2005 (RSN 414.10)
+22)
 RLN XI 330; actuellement L du 21 juin 2000 (RSN 416.633.3)
-17)
+18)
 
 8
 
@@ -605,18 +616,18 @@ Dispositions
 modifiées
 
 Art. 45 Sont abrogés à partir de l'entrée en vigueur de la présente loi:
-– la loi sur les bourses d'études et d'apprentissage, du 24 février 196922);
-– le décret sur le fonds cantonal des apprentissages, du 29 juillet 189623),
-dont l'appellation a été modifiée par décision du 24 février 196924) en "fonds
+– la loi sur les bourses d'études et d'apprentissage, du 24 février 196923);
+– le décret sur le fonds cantonal des apprentissages, du 29 juillet 189624),
+dont l'appellation a été modifiée par décision du 24 février 196925) en "fonds
 pour l'encouragement du perfectionnement professionnel";
 – le décret sur le fonds pour l'encouragement des études, du 24 février
-196925);
-– l'article 36 de la loi sur la formation professionnelle, du 23 juin 198126).
+196926);
+– l'article 36 de la loi sur la formation professionnelle, du 23 juin 198127).
 Art. 46 Les articles 31 et 32 de la loi sur la formation du personnel
-enseignant, du 18 décembre 198527), sont abrogés et remplacés par les
+enseignant, du 18 décembre 198528), sont abrogés et remplacés par les
 dispositions suivantes:
-Art. 3128)
-Art. 3229)
+Art. 3129)
+Art. 3230)
 
 Entrée en vigueur
 
@@ -637,23 +648,23 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécuti
 Loi promulguée par le Conseil d'Etat le 30 mars 1994.
 L'entrée en vigueur est fixée avec effet au 1er août 1994.
 
-22)
+23)
 
 RLN IV 208
-Abrogé antérieurement
-24)
 Abrogé antérieurement
 25)
 Abrogé antérieurement
 26)
-RSN 414.10
+Abrogé antérieurement
 27)
-RLN XI 330; actuellement L du 21 juin 2000 (RSN 416.633.3)
+RSN 414.10
 28)
-Texte inséré dans ladite loi
+RLN XI 330; actuellement L du 21 juin 2000 (RSN 416.633.3)
 29)
 Texte inséré dans ladite loi
-23)
+30)
+Texte inséré dans ladite loi
+24)
 
 9
 
