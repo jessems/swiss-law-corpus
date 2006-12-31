@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "161.7"
 title: "Verordnung betreffend Kosten und Entschädigungen in der Zivil- und Strafrechtspflege"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/102168/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/102172/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19833"
 format: "pdf"
 ---
@@ -40,17 +40,14 @@ der nachstehenden Ansätze.
 GS 25, 171
 BGS 161.1
 
-200 / 03-1024
-
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 161.7
 §4
 Spruchgebühren für nicht ausdrücklich erwähnte Verrichtungen
-Soweit diese Verordnung für die Amtstätigkeit gerichtlicher Instanzen
-keine besonderen Spruchgebühren vorsieht und wenn gerichtliche Instanzen
-in der Justizverwaltung tätig werden, beträgt die Gebühr in der Regel Fr. 50.–
+Soweit diese Verordnung für die Amtstätigkeit gerichtlicher Instanzen keine besonderen Spruchgebühren vorsieht und wenn gerichtliche Instanzen in
+der Justizverwaltung tätig werden, beträgt die Gebühr in der Regel Fr. 50.–
 bis Fr. 2000.–.
 §5
 Erhöhung der Spruchgebühr
@@ -64,7 +61,6 @@ unterschritten werden.
 Verzichten die Parteien nach der mündlichen Eröffnung oder nach der
 Zustellung des Dispositivs auf die schriftliche Begründung eines Entscheides,
 kann die Spruchgebühr um höchstens einen Drittel ermässigt werden.
-
 §7
 Aufführung der Kosten im Entscheid
 1
@@ -74,16 +70,21 @@ werden.
 Gebühren und Auslagen, die im Zeitpunkt des Entscheides noch nicht
 bekannt sind, können vorbehalten und später in Rechnung gestellt werden.
 Der Vorbehalt ist im Entscheid aufzuführen.
-
 §8
-Einzug der Verfahrenskosten
+Einzug der Verfahrenskosten und Verzugszinsen
 1
 Die Kanzlei der Behörde, die sich mit der Sache als einzige oder letzte
 Instanz befasst hat, zieht die Verfahrenskosten ein.
 2
 Bei Einstellung des Verfahrens durch das Verhöramt zieht die Kanzlei
 des Kantonsgerichtes die Verfahrenskosten ein.
+3
+Auf die Verfahrenskosten wird nach Ablauf der Zahlungsfrist ein Verzugszins von 5 % geschuldet.1)
+1)
+
 2
+
+Fassung gemäss Änderung vom 11. Jan. 2005 (GS 29, 293); in Kraft am 1. Jan. 2007.
 
 161.7
 2. Abschnitt
@@ -220,7 +221,7 @@ bis und mit
 %
 3
 
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 161.7
 2
@@ -268,7 +269,7 @@ Erstinstanzliches Verfahren
 1
 Im Strafbefehlsverfahren gegen Erwachsene wird eine pauschale
 Gebühr von Fr. 20.– bis Fr. 2000.– erhoben, im Strafbefehlsverfahren gegen
-Kinder und Jugendliche eine solche von Fr. 10.– bis Fr. 200.–.
+Jugendliche eine solche von Fr. 10.– bis Fr. 200.–.1)
 2
 Im Übrigen betragen die Spruchgebühren:
 a) für Urteile der Einzelrichter Fr. 100.– bis Fr. 2000.–;
@@ -290,8 +291,12 @@ Nachträgliche richterliche Anordnungen
 Für nachträgliche richterliche Anordnungen beträgt die Gerichtsgebühr
 Fr. 50.– bis Fr. 600.–.
 
+1)
+
+Fassung gemäss Änderung vom 11. Jan. 2005 (GS 29, 293); in Kraft am 1. Jan. 2007.
+
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 161.7
 4. Abschnitt
@@ -371,7 +376,7 @@ Dritte, die sich aufgrund richterlicher Anordnung einer Untersuchung an
 der Person unterziehen müssen, werden wie Zeugen entschädigt.
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 161.7
 6. Abschnitt
