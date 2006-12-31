@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.100"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "it"
-version: "2002-09-01"
-source: "https://www.lexfind.ch/tolv/41459/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/41468/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7917"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ Scopo e campo di validità
 1 La presente legge disciplina l’esecuzione della legislazione sulla protezione dell’ambiente della Confederazione,
 
 segnatamente la suddivisione dei compiti tra i comuni e il Cantone.
-2 La legge vale per tutti i settori regolati nella legge federale sulla protezione dell’ambiente 4) (legge federale) e nelle
+2 La legge vale per tutti i settori regolati nella legge federale sulla protezione dell’ambiente 4 (legge federale) e nelle
 
 ordinanze basate su di essa.
 Art.
@@ -716,19 +716,20 @@ Art.
 
 53
 
+1
+
 Procedura
 
-1 Contro le decisioni del Servizio connesse con una licenza edilizia può essere inoltrato ricorso presso il Tribunale
+9 Contro le decisioni del Servizio connesse con una licenza edilizia può essere inoltrato ricorso presso il Tribunale
 
-amministrativo entro 20 giorni.
-2 Le altre decisioni del Servizio sottostanno a gravame di diritto amministrativo ai sensi della legge sulla procedura nelle
+amministrativo entro 30 giorni.
+2
 
-pratiche amministrative e costituzionali 9 .
-3 Le disposizioni del Governo nonché le decisioni in merito a gravami e le disposizioni del Dipartimento possono essere
+10 Le altre decisioni del Servizio sottostanno a ricorso amministrativo ai sensi della legge sulla giustizia
 
-impugnate entro 20 giorni con ricorso al Tribunale amministrativo, se in virtù dell'articolo 6 cifra 1 CEDU 10 o dell'art. 98
-a della legge federale sull'organizzazione giudiziaria 11 occorre un giudizio di ultima istanza da parte di un tribunale
-cantonale.
+amministrativa 11 .
+3 … 12
+
 VIII.
 
 Disposizioni penali
@@ -752,7 +753,7 @@ Art.
 
 2. Applicazione del diritto penale amministrativo federale
 
-Gli articoli 6 e 7 della legge federale sul diritto penale amministrativo 12 sono applicabili ai reati secondo la presente
+Gli articoli 6 e 7 della legge federale sul diritto penale amministrativo 13 sono applicabili ai reati secondo la presente
 legge.
 Art.
 
@@ -761,7 +762,7 @@ Art.
 Autorità competenti
 
 1 L'azione penale e il giudizio dei delitti citati nella legge federale competono alle autorità penali ordinarie.
-2 Per l'azione penale e il giudizio delle contravvenzioni citate nella legge federale 13 nonché per le violazioni ai sensi
+2 Per l'azione penale e il giudizio delle contravvenzioni citate nella legge federale 14 nonché per le violazioni ai sensi
 
 dell'articolo 54 della presente legge è competente il Dipartimento.
 IX.
@@ -774,7 +775,7 @@ Art.
 
 Disposizioni esecutive
 
-Il Governo emana le necessarie disposizioni esecutive 14 della presente legge. Esso disciplina in modo particolare la
+Il Governo emana le necessarie disposizioni esecutive 15 della presente legge. Esso disciplina in modo particolare la
 competenza e la procedura, nella misura in cui la presente legge non contenga alcuna regolamentazione.
 Art.
 
@@ -782,14 +783,14 @@ Art.
 
 Abrogazioni
 
-Con l'entrata in vigore della presente legge viene abrogata la legge sulla gestione dei rifiuti del 24 settembre 1989 15 .
+Con l'entrata in vigore della presente legge viene abrogata la legge sulla gestione dei rifiuti del 24 settembre 1989 16 .
 Art.
 
 59
 
 Modifica del diritto vigente
 
-La legge d'introduzione della legge federale sulla protezione delle acque dell'8 giugno 1997 16 viene modificata come
+La legge d'introduzione della legge federale sulla protezione delle acque dell'8 giugno 1997 17 viene modificata come
 segue:
 Art. 31 cpv. 2:
 Per gli impianti di trattamento dei rifiuti sovvenzionati dalla Confederazione e le installazioni destinate alla protezione
@@ -801,7 +802,6 @@ Art.
 Adeguamento di atti legislativi comunali
 
 Gli atti legislativi comunali devono essere adeguati alle nuove prescrizioni entro cinque anni dall'entrata in vigore della
-
 presente legge.
 Art.
 
@@ -809,8 +809,8 @@ Art.
 
 Entrata in vigore
 
-Il Governo stabilisce la data dell'entrata in vigore della presente legge 17 dopo l'approvazione delle disposizioni giusta
-l'articolo 37 della legge federale 18 da parte della Confederazione.
+Il Governo stabilisce la data dell'entrata in vigore della presente legge 18 dopo l'approvazione delle disposizioni giusta
+l'articolo 37 della legge federale 19 da parte della Confederazione.
 Note finali
 1
 
@@ -846,40 +846,47 @@ RS 814.01
 
 9
 
-CSC 370.500
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3418; entrato in vigore il 1° gen.
+2007
 
 10
 
-RS 0.101
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3418; entrato in vigore il
+1° gen. 2007
 
 11
 
-RS 173.110
+CSC 370.100
 
 12
 
-RS 313.0
+Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3418; entrata in vigore
+il 1° gen. 2007
 
 13
 
-RS 814.01
+RS 313.0
 
 14
 
-CSC 820.110
+RS 814.01
 
 15
 
-AGS 1989, 2207; AGS 1995, 3411
+CSC 820.110
 
 16
 
-CSC 815.100
+AGS 1989, 2207; AGS 1995, 3411
 
 17
 
-Posta in vigore il 1° set. 2002 con DG del 13 ago. 2002. Approvata dal DATEC il 5 mar. 2002.
+CSC 815.100
 
 18
+
+Posta in vigore il 1° set. 2002 con DG del 13 ago. 2002. Approvata dal DATEC il 5 mar. 2002.
+
+19
 
 RS 814.01
