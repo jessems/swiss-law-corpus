@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "661.710"
 title: "Dekret über Gebühren für Amtshandlungen der Gemeinden"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/2864/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/2865/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/920"
 format: "pdf"
 ---
@@ -213,9 +213,10 @@ Keine Gebühren werden erhoben für
 a) die Ausstellung von Heimatausweisen für Personen unter 16 Jahren,
 b) die Ausstellung eines Niederlassungsausweises bei Erreichen der
 Mündigkeit,
-c) die Neuausstellung eines Niederlassungs- oder Aufenthaltsausweises
-bei Verehelichung, Auflösung der Ehe oder Namensänderung von
-Gesetzes wegen.
+c) 2) die Neuausstellung eines Niederlassungs- oder Aufenthaltsausweises
+bei Verehelichung beziehungsweise Eintrag einer Partnerschaft,
+Auflösung der Ehe beziehungsweise eingetragenen Partnerschaft
+oder Namensänderung von Gesetzes wegen.
 3
 Auslagen, namentlich für Porti und Übersetzungen, werden zusätzlich
 nach dem tatsächlichen Aufwand in Rechnung gestellt.
@@ -223,6 +224,10 @@ nach dem tatsächlichen Aufwand in Rechnung gestellt.
 1) Fassung gemäss Dekret vom 16. November 1999, in Kraft seit 1. Januar 2000
 
 (AGS 1999 S. 374).
+2) Fassung gemäss Ziffer 8 des Dekrets über die Anpassungen der kantonalen
+
+Dekrete an das Partnerschaftsgesetz vom 14. November 2006, in Kraft seit 1.
+Januar 2007 (AGS 2006 S. 251).
 
 5
 
