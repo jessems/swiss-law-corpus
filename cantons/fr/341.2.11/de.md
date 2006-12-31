@@ -1,646 +1,890 @@
 ---
 jurisdiction: "FR"
 number: "341.2.11"
-title: "Reglement der Bezirksgefängnisse"
+title: "Gefängnisreglement"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/19069/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/19071/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4428"
 format: "pdf"
 ---
 
 341.2.11
-Reglement der Bezirksgefängnisse (BGR)
-vom 4. Juli 1995
+Gefängnisreglement
+vom 12. Dezember 2006
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf die Artikel 126–128 und 130 des Gesetzes vom 22. November
-1949 über die Gerichtsorganisation;
-gestützt auf die Artikel 23 und 24 des Einführungsgesetzes vom 9. Mai
-1974 zum Strafgesetzbuch;
-auf Antrag der Justiz-, Polizei- und Militärdirektion,
+gestützt auf die Artikel 74–85, 91, 92 und 373–380 des Schweizerischen
+Strafgesetzbuchs vom 21. Dezember 1937 (StGB), mit den Änderungen
+vom 13. Dezember 2002 und vom 24. März 2006;
+gestützt auf Artikel 126 des Gesetzes vom 22. November 1949 über die
+Gerichtsorganisation;
+gestützt auf die Artikel 117, 118 und 247 der Strafprozessordnung vom
+14. November 1996 (StPO);
+gestützt auf Artikel 15 des Einführungsgesetzes vom 6. Oktober 2006 zum
+Strafgesetzbuch (EGStGB);
+auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
-1. Allgemeine Bestimmungen
+1. KAPITEL
+Allgemeine Bestimmungen
 Art. 1
-Gegenstand
+Anwendungsbereich
 1 Dieses Reglement regelt:
-a) die Organisation und den Betriebsablauf der Bezirksgefängnisse;
-b) die Rechte und Pflichten der dort inhaftierten Personen.
-2 Die besonderen Bestimmungen, insbesondere des Strafgesetzbuches und
-des Konkordats vom 22. Oktober 1984 über den Straf- und
-Massnahmenvollzug an Erwachsenen und jungen Erwachsenen in den
-westschweizerischen Kantonen und im Kanton Tessin (das Konkordat),
-bleiben vorbehalten.
+a) die Zweckbestimmung der Gefängnisse;
+b) den Betriebsablauf in den Gefängnissen;
+c) die Rechte und Pflichten der in den Gefängnissen inhaftierten
+Personen.
+2 Es enthält zudem besondere Bestimmungen über das Personal des Amtes
+für Gefängnisse.
+3
+Die besonderen Bestimmungen, namentlich diejenigen des
+Strafgesetzbuchs, des Militärstrafrechts, der Strafprozessordnung, des
+Konkordates der lateinischen Schweiz vom 10. April 2006 über den
+strafrechtlichen Freiheitsentzug an Erwachsenen (das Konkordat), des
+Konkordats vom 24. März 2005 über den Vollzug der strafrechtlichen
+1
+
+Gefängnisreglement
+
+341.2.11
+
+Einschliessung Jugendlicher aus den Westschweizer Kantonen sowie deren
+Ausführungsbestimmungen und des Reglements über den Vollzug der Haft
+im Bereich des Ausländerrechts, bleiben vorbehalten.
 Art. 2
 
-Standorte der Gefängnisse
-
-1 Der Staat verfügt über sechs Bezirksgefängnisse. Diese befinden sich in
-
-Tafers, Bulle, Murten, Romont, Estavayer-le-Lac und Châtel-Saint-Denis.
-2 Im Saanebezirk dient das Zentralgefängnis als Bezirksgefängnis. Es ist
-
-einem eigenen Reglement unterstellt.
-Art. 3
-Zweckbestimmung der Gefängnisse
-1 In den Bezirksgefängnissen werden grundsätzlich nur Erwachsene
-männlichen Geschlechts aufgenommen.
-1
-
-Bezirksgefängnisse – R
-
-341.2.11
-
-2 Sie dienen dem Vollzug der:
-
-a) Untersuchungshaft (einschliesslich namentlich der Sicherheitshaft und
-der Auslieferungshaft);
-b) Haftstrafen und kurzen Gefängnisstrafen;
-c) Freiheitsstrafen in Form des tageweisen Vollzugs und der
+Zweckbestimmung
+a) Im Allgemeinen
+1 Die Gefängnisse dienen dem Vollzug:
+a) der Untersuchungshaft (einschliesslich der Sicherheitshaft und der
+Auslieferungshaft);
+b) von unbedingten, kurzen Freiheitsstrafen;
+c) von Freiheitsstrafen in Form des tageweisen Vollzugs und der
 Halbgefangenschaft;
-d) Freiheitsstrafen in Form der Halbfreiheit.
-3
-Die Sicherheits- und Justizdirektion erlässt bezüglich der
-Zweckbestimmung jedes einzelnen Bezirksgefängnisses Weisungen.
+d) von Freiheitsstrafen in Form des Arbeitsexternats oder in Form des
+Arbeits- und Wohnexternats;
+e) der Administrativhaft gemäss der Gesetzgebung über den Aufenthalt
+und die Niederlassung der Ausländer;
+f) der Einschliessung von Jugendlichen (Untersuchungshaft oder vom
+Jugendrichter / Jugendgericht ausgesprochene Freiheitsstrafen);
+g) von Militärarrest.
+2 Die Sicherheits- und Justizdirektion erlässt Weisungen über die
+Zweckbestimmung der einzelnen Gefängnisse.
+Art. 3
+b) Trennung der Gefangenen
+1
+Personen, die sich in Untersuchungshaft, im Straf- oder
+Massnahmenvollzug
+oder
+in
+Administrativhaft
+gemäss
+Bundesgesetzgebung über den Aufenthalt und die Niederlassung der
+Ausländer befinden, sind zu trennen.
+2 Jugendliche und Erwachsene, Frauen und Männer sind zu trennen.
+3 In Ausnahmefällen, nicht aber bei Jugendlichen, kann von diesen Regeln
+abgewichen werden, wenn sich dies als notwendig erweist.
 Art. 4
-Trennung der Gefangenen nach Kategorien
-1 Untersuchungs- und Strafgefangene sind zu trennen.
-2 Im Notfall kann von dieser Regel ausnahmsweise abgewichen werden.
-Art. 5
-
-Rechte und Pflichten der Gefangenen
-a) Rechte
-1 Die Gefangenen haben Anspruch auf eine korrekte und menschenwürdige
-Behandlung.
-2 Ihre Rechte dürfen nur so weit beschränkt werden, als es der
-Vollzugszweck und die Gefängnisordnung erfordern.
-3 Beschränkungen müssen in einem angemessenen Verhältnis zum
-verfolgten Zweck stehen.
-Art. 6
-b) Pflichten
-1 Die Gefangenen haben die Bestimmungen dieses Reglementes zu
-befolgen.
-2 Sie haben den allgemeinen oder besonderen Anordnungen Folge zu
-leisten und sind der in diesem Reglement vorgesehenen
-Disziplinarordnung unterstellt.
-3 Wenn sie absichtlich oder grobfahrlässig Schäden oder Massnahmen
-verursachen, die Kosten nach sich ziehen, sind sie dem Staat gegenüber zu
-Schadenersatz verpflichtet. Die geschuldete Entschädigung kann zum Teil
-vom Verdienstanteil oder vom persönlichen Guthaben des Gefangenen
-abgezogen werden.
-
+Betriebsablauf
+1 Das Amt für Gefängnisse (das Amt) sorgt für den geordneten
+Betriebsablauf in den Gefängnissen. Den Bedürfnissen entsprechend und
+gemäss der in Anhang 2 aufgeführten Liste sind die Gefängnisse
+dezentralisiert.
+2 Der Betrieb der Gefängnisse untersteht der Oberaufseherin oder dem
+Oberaufseher; diese Person ist für den geordneten Ablauf, die Wahrung
 2
 
-Bezirksgefängnisse – R
+Gefängnisreglement
 
 341.2.11
 
-2. Organe
+der Sicherheit und den guten Umgang mit den gefangenen Personen
+verantwortlich. Sie führt das Aufsichts- und Betreuungspersonal,
+organisiert dessen Arbeit und sorgt für dessen Ausbildung. Sie hat zwei
+Stellvertreterinnen und Stellvertreter.
+3 Die Amtsvorsteherin oder der Amtsvorsteher erlässt die nötigen
+Weisungen; diese werden der Sicherheits- und Justizdirektion zur
+Genehmigung unterbreitet.
+Art. 5
+
+Personal
+a) Allgemeines
+1 Neben der Oberaufseherin oder dem Oberaufseher umfasst das Personal:
+a) die mit der Aufsicht und Betreuung beauftragten Mitarbeiterinnen und
+Mitarbeiter (Fachfrau/Fachmann für Justizvollzug);
+b) die für die Verwaltung und den Betrieb zuständigen Mitarbeiterinnen
+und Mitarbeiter;
+c) die Krankenschwester oder den Krankenpfleger des Gefängnisses.
+2 Die Sicherheits- und Justizdirektion beauftragt eine oder mehrere
+Ärztinnen oder Ärzte mit der Leitung des Gesundheitsdienstes der
+Gefängnisse; diese Personen arbeiten mit der Krankenschwester oder mit
+dem Krankenpfleger des Gefängnisses zusammen.
+3 Die Einsätze der katholischen und protestantischen Seelsorgerinnen und
+Seelsorger sowie gegebenenfalls die Vertreterinnen und Vertreter anderer
+Religionen (vgl. Art. 37 – 39) werden in einer Leistungsvereinbarung
+gemäss der Spezialgesetzgebung geregelt.
+Art. 6
+b) Aus- und Weiterbildung
+Die Mitarbeiterinnen und Mitarbeiter des Amtes müssen die für die
+Ausübung ihrer Tätigkeiten nötigen Ausbildungskurse besuchen.
 Art. 7
-Verantwortlicher für die Bezirksgefängnisse
-1
-Der Chef der Bezirkspolizei (der Verantwortliche für die
-Bezirksgefängnisse) sorgt für einen guten Betrieb der Gefängnisse.
-2 Es unterstehen ihm die Bezirkschefs (Gefängnisleiter).
-3 Er fällt alle Entscheide, die nicht einem anderen Organ vorbehalten sind.
+c) Vereidigung
+Am Ende der Probezeit leisten die Mitarbeiterinnen und Mitarbeiter sowie
+die Amtsvorsteherin oder der Amtsvorsteher vor der Direktionsvorsteherin
+oder dem Direktionsvorsteher den Eid oder das feierliche Versprechen.
 Art. 8
-Gefängnisleiter
-1 Der Gefängnisleiter leitet das Gefängnis in seinem Bezirk und sorgt für
-dessen guten Betrieb, für die Aufrechterhaltung von Sicherheit und
-Ordnung sowie für eine korrekte Behandlung der Gefangenen.
-2 Um einen guten Betrieb des Gefängnisses zu gewährleisten, stehen ihm
-die ihm zugeteilten Wärter sowie die im Bezirk stationierten
-Polizeibeamten zur Verfügung.
-Art. 9
-Gefängnisinspektor
-1 Der Direktor des Zentralgefängnisses kontrolliert die Haftbedingungen in
-den Bezirksgefängnissen.
-2 Er nimmt regelmässig eine Inspektion dieser Gefängnisse vor und
-erstattet der Sicherheits- und Justizdirektion Bericht darüber.
-3. Aufnahme der Gefangenen
-Art. 10
-Mitteilungen
-Die Behörde, die eine Inhaftierung anordnet, hat dem Gefängnisleiter ihre
-Entscheide und allfällige für den Gefangenen geltende Besonderheiten im
-Vollzugssystem mitzuteilen.
-Art. 11
+d) Bekleidung
+1 Die Mitarbeiterinnen und Mitarbeiter des Amtes tragen eine Uniform
+oder eine Dienstkleidung.
+2 Sie sind während ihres Dienstes nicht bewaffnet.
 
-Eintrittsformalitäten
-
-1 Jeder Neueintritt ist im Insassenregister einzutragen mit dem Vermerk der
-
-Personalien des Gefangenen, des Einweisungsgrundes, des Datums und des
-Zeitpunktes des Eintritts sowie der Behörde, die die Inhaftierung
-angeordnet hat.
-2 Ist der Neueintretende krank oder verletzt oder bestehen Zweifel an
-seiner Hafterstehungsfähigkeit, so wird ein Arzt hinzugezogen.
-3 In der Regel findet innert 48 Stunden ein Eintrittsgespräch mit dem
-Gefängnisleiter statt, ausser wenn der Gefangene im Genuss des
 3
 
-Bezirksgefängnisse – R
+Gefängnisreglement
 
 341.2.11
 
-Strafvollzugs in Form der Halbgefangenschaft oder der Halbfreiheit oder
-des tageweisen Vollzugs steht.
+Art. 9
+e) Zwangsmassnahmen
+1 Die für die Aufsicht und Betreuung zuständigen Mitarbeiterinnen und
+Mitarbeiter
+können
+gegenüber
+den
+gefangenen
+Personen
+Zwangsmassnahmen ergreifen, sofern diese sich aufgrund der Umstände
+als notwendig erweisen und verhältnismässig sind. Die Oberaufseherin
+oder der Oberaufseher wird benachrichtigt, wenn solche Massnahmen
+angewandt werden.
+2 Die Amtsvorsteherin oder der Amtsvorsteher wird über alle Massnahmen
+informiert, die gegenüber Dritten ergriffen werden. Dasselbe gilt für
+physische Massnahmen gegenüber den gefangenen Personen.
+3 Die Amtsvorsteherin oder der Amtsvorsteher erlässt Weisungen über die
+möglichen Zwangsmassnahmen gegenüber den gefangenen Personen.
+2. KAPITEL
+Rechte und Pflichten der gefangenen Personen
+Art. 10
+Rechte
+1 Die gefangenen Personen haben Anspruch auf eine korrekte und
+menschenwürdige Behandlung. Sie können im Übrigen alle Rechte geltend
+machen, die ihnen dieses Reglement oder andere gesetzliche
+Bestimmungen zugestehen.
+2 Jede gefangene Person hat das Recht auf eine Unterredung mit der
+Oberaufseherin oder dem Oberaufseher und mit der Amtsvorsteherin oder
+dem Amtsvorsteher.
+3 Die Rechte der gefangenen Personen dürfen nur soweit beschränkt
+werden, als es der Vollzugszweck und die Anstaltsordnung erlauben.
+Art. 11
+Pflichten
+1 Die gefangenen Personen müssen die Bestimmungen dieses Reglements
+befolgen.
+2 Sie müssen den allgemeinen und besonderen Anordnungen Folge leisten
+und sind der in diesem Reglement vorgesehenen Disziplinarordnung
+unterstellt.
 Art. 12
-Information
-1 Jeder Gefangene muss die Möglichkeit haben, in dieses Reglement
-Einsicht zu nehmen. Auf Verlangen ist ihm ein Exemplar abzugeben.
-2 Ausserdem ist jedem Gefangenen ein Merkblatt abzugeben, in dem auf
-seine wichtigsten Rechte und Pflichten und auf den Betriebsablauf des
-Gefängnisses hingewiesen wird. Das Merkblatt hat soweit möglich in der
-Muttersprache des Gefangenen, ansonsten in einer ihm geläufigen Sprache
-abgefasst zu sein.
-Art. 13
-Eintrittskontrolle
-1 Beim Eintritt wird jeder Gefangene einer Kontrolle seiner Effekten
-unterzogen, die in der Regel eine Durchsuchung des Gefangenen umfasst;
-Artikel 26 Abs. 2 und 3 ist anwendbar.
-2 Der Gefängnisleiter bezeichnet die Gegenstände, die in die Zelle
-mitgenommen werden dürfen. Erlaubt sind insbesondere Utensilien zur
-Körperpflege, Ersatzwäsche, Rauchwaren, Lektüre, Schreibmaterial, der
-Ehering, eine Uhr, Andenken sowie Gegenstände, die dem Gefangenen zur
-Beschäftigung oder Freizeitbetätigung dienen. Die vom zuständigen
-Richter für Untersuchungsgefangene erteilten Weisungen bleiben
-vorbehalten.
-3 Medikamente werden dem Gefangenen abgenommen; sie werden auf
-ärztliche Anordnung verabreicht.
-4 Geld ist gegen Quittung zu hinterlegen. Der Gefangene kann darüber frei
-verfügen. Auf Verlangen wird ihm sein Kontostand mitgeteilt.
-5 Die im Genuss eines erleichterten Strafvollzugs stehenden Gefangenen
-dürfen ihr Geld behalten.
-Art. 14
-Inventar
-1 Über die abgenommenen Effekten wird ein Inventar erstellt. Dieses ist
-vom Gefangenen zu unterzeichnen; er erhält ein gegengezeichnetes
-Doppel.
-2 Die Rückgabe der abgenommenen Gegenstände erfolgt gegen Quittung
-bei der Entlassung.
-
+Umgang mit persönlichen Daten der Gefangenen
+1 Das Amt für Gefängnisse führt für jede gefangene Person ein Dossier,
+das die für den Vollzug der Strafen und für den Vollzugsplan notwendigen
+persönlichen Daten enthält. Diese Daten werden vor oder während des
 4
 
-Bezirksgefängnisse – R
+Gefängnisreglement
 
 341.2.11
 
-4. Innendienst und Arbeit
+Aufenthalts im Gefängnis eingeholt, namentlich bei den Gerichtsbehörden
+oder bei der Einweisungsbehörde.
+2 Für jede gefangene Person muss zudem gemäss Artikel 34 dieses
+Reglements ein Gesundheitsdossier erstellt werden.
+3 Für den Umgang mit persönlichen Daten gelten im Übrigen die
+Bestimmungen der Gesetzgebung über den Datenschutz.
+3. KAPITEL
+Aufnahme der gefangenen Personen
+Art. 13
+
+Mitteilungen
+
+1 Die Gerichtsbehörden teilen dem Amt für Gefängnisse ihre Entscheide
+
+sowie allfällige für die gefangene Person geltende Besonderheiten im
+Haftregime gemäss Artikel 247 StPO schriftlich mit.
+2 Sie können ihre Entscheide ausnahmsweise mündlich mitteilen; diese
+müssen anschliessend schriftlich bestätigt werden.
+Art. 14
+Eintrittsformalitäten
+1 Jeder Neueintritt muss im Gefangenenregister eingetragen werden mit
+den Personalien, dem Einweisungsgrund, dem genauen Zeitpunkt der
+Einweisung sowie der Behörde, die die Inhaftierung angeordnet hat.
+2 Ist die betreffende Person krank oder verletzt oder bestehen Zweifel an
+ihrer Hafterstehungsfähigkeit, so wird das Gesundheitspersonal
+hinzugezogen.
+3 In der Regel findet innert 48 Stunden ein Eintrittsgespräch mit der
+Oberaufseherin oder dem Oberaufseher oder mit der sie vertretenden
+Person statt, ausser wenn die gefangene Person die Strafe in Form des
+tageweisen Vollzugs, der Halbgefangenschaft, des Arbeitsexternats oder
+des Arbeits- und Wohnexternats verbüssen darf.
+4 Die Dienstchefin oder der Dienstchef erstellt gemäss den Regeln des
+Konkordats einen vereinfachten Straf- oder Massnahmenvollzugsplan.
 Art. 15
-Zelle
-1 Die Untersuchungsgefangenen werden in der Regel in einer Einzelzelle
-untergebracht;
-die
-Gefangenen
-im Strafvollzug
-können
-in
-Gemeinschaftszellen untergebracht werden.
-2 Jeder Gefangene ist für Ordnung und Sauberkeit in seiner Zelle
-verantwortlich. Für Schäden, die er am Mobiliar oder an der Einrichtung
-verursacht, haftet er gemäss Artikel 6 Abs. 3 dieses Reglementes.
-Art. 16
-
-Kleidung
-
-1 Die Gefangenen tragen ihre eigenen Kleider.
-2 Jene, die nicht genügend Leibwäsche haben, werden auf Verlangen damit
-
-ausgestattet.
-Art. 17
-Ruhe
-Den Gefangenen ist es untersagt, die anderen Gefangenen während der
-Erholungszeit und die Ruhe in der Anstalt zu stören.
-Art. 18
-
-Arbeit
-a) Gefangene im Strafvollzug
-1 Die Gefangenen im Strafvollzug können zur Arbeit angehalten werden.
-2 Es ist ihnen erlaubt, sich selber eine Arbeit zu verschaffen. Diese muss
-mit der Gefängnisordnung vereinbar sein. Machen sie von dieser
-Möglichkeit keinen Gebrauch, so kann ihnen eine Arbeit zugeteilt werden.
-3 Beschäftigungen ausserhalb des Gefängnisses werden den Gefangenen
-nur mit ihrer Zustimmung zugeteilt und soweit keine Fluchtgefahr besteht.
-Art. 19
-
-b) Gefangene in Untersuchungshaft
-
-1 Untersuchungsgefangene können nicht zur Arbeit verpflichtet werden.
-2 Auf Verlangen dürfen sie sich eine Arbeit beschaffen. Diese muss vom
-zuständigen Richter genehmigt und mit der Gefängnisordnung vereinbar
-sein.
-
-Art. 20
-c) Verdienstanteil und Lohn
-1 Gefangene erhalten für die ihnen zugeteilte Arbeit einen Verdienstanteil
-gemäss den Artikeln 376 ff. des Strafgesetzbuches. Die Entscheide der
+Information
+1 Jede gefangene Person erhält ein Informationsblatt, in dem ihre
+wesentlichen Rechte und Pflichten sowie die Regeln des internen
+Betriebsablaufs aufgeführt sind. Auf Verlangen wird der gefangenen
+Person ein Exemplar dieses Reglements ausgehändigt.
 
 5
 
-Bezirksgefängnisse – R
+Gefängnisreglement
 
 341.2.11
 
-westschweizerischen Konferenz der für das Gefängniswesen zuständigen
-kantonalen Behörden sind sinngemäss anzuwenden.
-2 Für die anderen Arbeiten haben die Gefangenen Anspruch auf den
-gesamten Lohn.
-Art. 21
+2
 
-Mahlzeiten
+Fremdsprachige Gefangene erhalten nach Möglichkeit das
+Informationsblatt in ihrer Muttersprache oder in einer Sprache, die sie
+verstehen.
 
-1 Die Gefangenen erhalten drei Mahlzeiten pro Tag.
-2 Sie dürfen keine Mahlzeiten von aussen beziehen.
-
-Art. 22
-Besondere Verpflegung
-Anspruch auf eine besondere Nahrung haben auf Verlangen insbesondere:
-a) die Gefangenen, die auf ärztliche Anordnung eine Spezialkost
-benötigen;
-b) die Gefangenen, die aus religiöser Überzeugung gewisse
-Verpflegungsvorschriften befolgen.
-Art. 23
-Privateinkäufe
-Für auswärtige Einkäufe gelten die Anordnungen des Gefängnisleiters.
-Art. 24
-Medikamente, Alkohol, Betäubungsmittel
-1 Der Genuss und der Besitz von nicht verordneten Medikamenten,
-alkoholhaltigen Getränken, Betäubungsmitteln und anderen Stoffen mit
-ähnlicher Wirkung sind verboten.
-2 Die Abgabe ärztlich verordneter Medikamente wird überwacht.
-Art. 25
-Hygiene
-1 Jeder Gefangene hat die Hygienevorschriften zu beachten und sich
-täglich, namentlich beim Aufstehen, zu waschen.
-2 Er hat mindestens einmal pro Woche die Duschen zu benützen. Diese
-stehen ihm zu den vom Gefängnisleiter festgesetzten Zeiten zur
-Verfügung.
-Art. 26
-Kontrollen, Durchsuchungen
-1 Die Durchsuchung von Gefangenen ist erlaubt. Dies gilt ebenfalls für
-deren persönliche Effekten und die Zellen.
-2 Die Leibesvisitationen sind von einer Person gleichen Geschlechts in
-einem separaten Raum vorzunehmen.
+Art. 16
+Eintrittskontrolle
+1 Bei ihrem Eintritt wird die gefangene Person durchsucht, und ihre
+Effekten werden kontrolliert. Artikel 29 Abs. 2 und 3 ist für die
+Durchsuchung anwendbar.
+2 Die Amtsvorsteherin oder der Amtsvorsteher bezeichnet in einer
+Weisung diejenigen Gegenstände, die in die Zelle mitgenommen werden
+dürfen. Die Weisungen der Richterin oder des Richters, die oder der für
+Untersuchungsgefangene zuständig ist, bleiben vorbehalten.
+3 Arzneimittel werden der gefangenen Person abgenommen und nur auf
+ärztliche Anordnung verabreicht.
+4 Geld ist gegen Quittung zu hinterlegen. Die gefangene Person kann für
+berechtigte Ausgaben über ihr Geld verfügen. Auf Verlangen wird sie über
+ihren Kontostand in Kenntnis gesetzt.
+5 Die gefangenen Personen, für die der erleichterte Strafvollzug gilt, dürfen
+ihr Geld behalten.
+Art. 17
+Inventar
+1 Über die abgenommenen Effekten wird ein Inventar erstellt. Dieses
+sowie im Nachhinein erfolgende Änderungen müssen von der gefangenen
+Person oder von einer von ihr bezeichneten Person unterzeichnet werden.
+2 Die abgenommenen Gegenstände werden bei der Entlassung gegen
+Quittung zurückgegeben. Vorbehalten bleiben Gegenstände, die
+namentlich in Anwendung der Gesetzgebung über Waffen und Munition
+beschlagnahmt werden können.
+4. KAPITEL
+Innendienst und Arbeit
+Art. 18
+Zelle
+1 Untersuchungsgefangene werden in der Regel in einer Einzelzelle
+untergebracht. Gefangene Personen im Strafvollzug können in
+Gemeinschaftszellen eingewiesen werden.
 
 6
 
-Bezirksgefängnisse – R
+Gefängnisreglement
+
+341.2.11
+
+2
+
+Jede gefangene Person ist für Ordnung und Sauberkeit in ihrer Zelle
+verantwortlich. Für Schäden, die sie am Mobiliar oder an der Einrichtung
+verursacht, ist sie haftbar.
+
+Art. 19
+
+Kleidung
+
+1 Die gefangenen Personen tragen ihre eigenen Kleider; die Hygieneregeln
+
+müssen eingehalten werden.
+Hat die gefangene Person nicht genügend Leibwäsche, muss sie die
+Möglichkeit haben, zusätzliche zu erhalten.
+
+2
+
+Art. 20
+Ruhe
+Die gefangenen Personen haben das Bedürfnis der Mitgefangenen nach
+Ruhe zu beachten und dürfen die Ruhe in der Anstalt nicht stören.
+Art. 21
+
+Arbeit
+a) Personen im Strafvollzug
+1 Die gefangenen Personen im Strafvollzug sind grundsätzlich zur
+Arbeitsleistung verpflichtet.
+2 Sie können sich selbst eine in der Anstalt zu verrichtende Arbeit
+beschaffen, wenn dies mit der Anstaltsordnung vereinbar ist. Machen sie
+von dieser Möglichkeit keinen Gebrauch, so kann ihnen eine Arbeit
+zugewiesen werden.
+3 Die Bestimmungen des Strafgesetzbuches über die Halbgefangenschaft,
+das Arbeitsexternat sowie das Arbeits- und Wohnexternat bleiben
+vorbehalten.
+Art. 22
+
+b) Untersuchungsgefangene
+
+1 Untersuchungsgefangene können nicht zur Arbeit verpflichtet werden.
+2 Auf Verlangen können sie sich eine in der Anstalt zu verrichtende Arbeit
+
+verschaffen. Diese muss mit der Anstaltsordnung vereinbar und von der
+zuständigen Richterin oder vom zuständigen Richter genehmigt werden.
+
+Art. 23
+c) Arbeitsentgelt
+1 Die gefangenen Personen erhalten für ihre Arbeit ein Entgelt im Sinne
+von Artikel 83 des Strafgesetzbuchs. Ausserdem gelten die Regeln des
+Konkordats.
+2 Die Amtsvorsteherin oder der Amtsvorsteher kann vom Konto der
+gefangenen Person die Beträge abheben, die für die Wiedergutmachung
+des absichtlich oder fahrlässig zugefügten Schadens notwendig sind.
+7
+
+Gefängnisreglement
+
+341.2.11
+
+Art. 24
+Mahlzeiten
+1 Die gefangenen Personen erhalten drei Mahlzeiten pro Tag.
+2 Die Gefängnisköchin oder der Gefängniskoch erstellt wöchentlich einen
+ausgewogenen Menüplan. Allfällige Änderungen sind auf dem Plan zu
+vermerken. Gefängnisse, die die Mahlzeiten auswärts besorgen, sind von
+dieser Vorschrift nicht betroffen.
+3 Den gefangenen Personen ist es untersagt, Mahlzeiten oder Getränke von
+aussen zu beziehen.
+Art. 25
+Besondere Verpflegung
+Anspruch auf eine besondere Nahrung haben auf Verlangen insbesondere:
+a) die gefangenen Personen, die auf ärztliche Anordnung eine Spezialkost
+benötigen;
+b) die gefangenen Personen, die aus religiöser Überzeugung gewisse
+Verpflegungsvorschriften befolgen.
+Art. 26
+Privateinkäufe
+Für Einkäufe im Kiosk der Anstalt sowie für auswärtige Einkäufe gelten
+die Anordnungen der Amtsvorsteherin oder des Amtsvorstehers.
+Art. 27
+Arzneimittel, Alkohol, Drogen
+1 Die Einnahme und der Besitz von nicht verordneten Arzneimitteln,
+alkoholischen Getränken, Drogen und anderen Stoffen mit ähnlicher
+Wirkung sind verboten.
+2 Die Abgabe ärztlich verordneter Arzneimittel wird überwacht.
+Art. 28
+Hygiene
+1 Jede gefangene Person hat die Hygienevorschriften zu beachten und sich
+täglich, namentlich beim Aufstehen, zu waschen.
+2 Sie hat mindestens einmal pro Woche die Duschen zu benützen. Diese
+stehen ihr zu den festgesetzten Zeiten zur Verfügung.
+Art. 29
+Kontrollen, Durchsuchungen
+1 Die gefangenen Personen sowie ihre Zelle und ihre Effekten können in
+den Fällen nach Artikel 85 StGB durchsucht werden.
+2 Leibesvisitationen sind von einer Person gleichen Geschlechts in einem
+separaten Raum vorzunehmen.
+
+8
+
+Gefängnisreglement
+
+341.2.11
+
+3 Besteht der Verdacht, dass unerlaubte Gegenstände oder Stoffe in die
+
+Anstalt gebracht worden sind, so können die gefangenen Personen einer
+Untersuchung unterzogen werden, die auch die intimen Körperteile
+umfasst. Diese Untersuchung muss durch eine Ärztin oder einen Arzt oder
+durch eine Krankenschwester oder einen Krankenpfleger nach den
+Vorschriften des Gesundheitsdienstes durchgeführt werden.
+4 Bei Verdacht auf Genuss von Drogen oder Alkohol kann die
+Amtsvorsteherin oder der Amtsvorsteher, die Oberaufseherin oder der
+Oberaufseher oder deren Stellvertreterin oder Stellvertreter eine Urinprobe
+oder einen Atemlufttest anordnen.
+Art. 30
+Besondere Sicherheitsmassnahmen
+1 Besteht bei einer gefangenen Person eine erhöhte Fluchtgefahr oder der
+Verdacht, dass sie beabsichtigt, Gewalt anzuwenden, sich absichtlich zu
+verletzen oder Gegenstände zu beschädigen, so können ihr gegenüber
+besondere Sicherheitsmassnahmen getroffen werden.
+2 Als besondere Sicherheitsmassnahmen gelten namentlich:
+a) der Entzug von Gebrauchs- oder Einrichtungsgegenständen;
+b) die
+Unterbringung
+in
+einer
+dafür
+eingerichteten
+Zelle
+(Sicherheitszelle);
+c) ein periodischer Zellenwechsel;
+d) die Unterbringung in einem anderen Gefängnis;
+3 Die Massnahmen werden von der Amtsvorsteherin oder dem
+Amtsvorsteher, der Oberaufseherin oder dem Oberaufseher oder deren
+Stellvertreterin oder Stellvertreter ausgesprochen. Sie bleiben in Kraft, so
+lange sie sich als notwendig erweisen.
+5. KAPITEL
+Gesundheitsdienst
+Art. 31
+Im Allgemeinen
+1 Gefangene Personen, die krank oder verletzt sind, haben Anspruch auf
+den Umständen angemessene ärztliche Hilfe.
+2 Auf Verlangen der gefangenen Person oder der Mitarbeiterinnen oder
+Mitarbeiter des Amtes wird die Gefängnisärztin oder der Gefängnisarzt
+beigezogen; wenn die Umstände es erfordern, erfolgt der Beizug der Ärztin
+oder des Arztes von Amtes wegen.
+
+9
+
+Gefängnisreglement
+
+341.2.11
+
+3 Gefangene Personen, die eine ärztliche Konsultation wünschen, haben
+
+dies dem Dienst tuenden Personal zu melden; dieses informiert die
+Krankenschwester oder den Krankenpfleger. In dringenden Fällen müssen
+die Ärztin oder der Arzt und die Amtsvorsteherin oder der Amtsvorsteher
+unverzüglich benachrichtigt werden.
+4 Artikel 14 Abs. 2 bleibt vorbehalten.
+Art. 32
+Besondere Fälle
+1 Die Gefängnisärztin oder der Gefängnisarzt kann Spezialistinnen oder
+Spezialisten beiziehen.
+2 Gefangene Personen, die wegen eines physischen oder psychischen
+Leidens hospitalisiert werden müssen, werden auf Anordnung der
+Gefängnisärztin oder des Gefängnisarztes in ein Spital eingewiesen. In
+dringenden Fällen kann die Amtsvorsteherin oder der Amtsvorsteher die
+Spitaleinweisung anordnen. Die Behörde, die die Inhaftierung verfügt hat,
+wird unverzüglich benachrichtigt.
+3 Eine zahnärztliche Versorgung erfolgt nur in dringenden Fällen.
+Art. 33
+Kosten
+1 Die Arzt- und Heilmittelkosten werden vom Staat übernommen, wenn die
+persönlichen Mittel der gefangenen Person dafür nicht ausreichen oder
+wenn die Kosten nicht anderweitig gedeckt sind.
+2 Bei Halbgefangenschaft, Arbeitsexternat oder Arbeits- und Wohnexternat
+werden die Kosten nicht übernommen, da in diesen Fällen die
+Gesetzgebung über die Sozialversicherungen Anwendung findet.
+3 Die Bestimmungen des Konkordats über die Kostentragung im
+Strafvollzug gelten sinngemäss.
+Art. 34
+Gesundheitsdossier
+1 Die Daten über die Gesundheit jeder gefangenen Person müssen in einem
+von der Krankenschwester oder vom Krankenpfleger in Zusammenarbeit
+mit allen betroffenen Medizinalpersonen geführten Dossier enthalten sein.
+2 Während der Haft kann nur die Gefängnisärztin oder der Gefängnisarzt
+Daten über die Gesundheit der gefangenen Person dieser Person selber
+oder Dritten mitteilen.
+3 Wird eine gefangene Person in eine andere Haftanstalt gebracht, so kann
+die neue Ärztin oder der neue Arzt die bisherige Ärztin oder den
+bisherigen Arzt oder die Krankenschwester oder den Krankenpfleger
+auffordern, ihr oder ihm Daten über die Gesundheit der gefangenen Person
+10
+
+Gefängnisreglement
+
+341.2.11
+
+bekannt zu geben, sofern dies für die medizinische Betreuung notwendig
+ist. Mit Zustimmung der gefangenen Person kann das gesamte
+Gesundheitsdossier der neuen Ärztin oder dem neuen Arzt überwiesen
+werden.
+6. KAPITEL
+Soziale Betreuung und Seelsorge
+Art. 35
+
+Soziale Betreuung
+a) Amt für Bewährungshilfe
+1 Das Amt für Bewährungshilfe ist für die soziale Betreuung der in den
+Gefängnissen untergebrachten Personen zuständig.
+2 Seine Aufgaben bestehen namentlich darin, die gefangenen Personen bei
+der Lösung ihrer wirtschaftlichen und familiären Probleme zu unterstützen
+und ihre Beziehungen zu den Behörden und Dritten, insbesondere zum
+Arbeitgeber, zu regeln.
+Art. 36
+b) Andere Institutionen und Personen
+1 Das Jugendamt betreut die minderjährigen Gefangenen und trägt den
+besonderen Bedürfnissen dieser Gruppe von Gefangenen Rechnung.
+2 Mit Bewilligung der Behörde, die die Inhaftierung angeordnet hat,
+können die Amtsvormundinnen und Amtsvormünder sowie die
+Mitarbeiterinnen und Mitarbeiter der Sozialämter die gefangenen Personen
+ausserhalb der Besuchszeiten besuchen.
+3 Für die freiwilligen Besucher gilt im Übrigen der Beschluss vom 18.
+November 1986 über die rechtliche Stellung der Besucher von
+Gefangenen.
+Art. 37
+
+Seelsorge
+a) Anstaltsseelsorge
+1 Die gefangenen Personen können die Betreuung durch eine
+Anstaltsseelsorgerin oder einen Anstaltsseelsorger oder, wenn sie einer
+Religionsgemeinschaft angehören, die keine Anstaltsseelsorge anbietet,
+durch eine anerkannte Vertreterin oder einen anerkannten Vertreter dieser
+Gemeinschaft verlangen.
+2
+Die Anstaltsseelsorgerinnen und Anstaltsseelsorger und die
+Vertreterinnen und Vertreter anderer Religionsgemeinschaften dürfen die
+gefangenen Personen ausserhalb der ordentlichen Besuchszeiten besuchen;
+sie dürfen sich mit den gefangenen Personen unbeaufsichtigt unterhalten.
+11
+
+Gefängnisreglement
+
+341.2.11
+
+Art. 38
+b) Anstaltsgottesdienst
+Die gefangenen Personen dürfen an den Gottesdiensten, die im Gefängnis
+gefeiert oder ausgestrahlt werden, teilnehmen.
+Art. 39
+c) Einschränkungen
+Die Besuche der Anstaltsseelsorgerin oder des Anstaltsseelsorgers und das
+Recht zur Teilnahme an den Anstaltsgottesdiensten können aus
+Sicherheits- oder Ordnungsgründen eingeschränkt oder aufgehoben
+werden. Für Personen in Untersuchungshaft bleiben im Übrigen die von
+der zuständigen Richterin oder vom zuständigen Richter verfügten
+Einschränkungen vorbehalten.
+7. KAPITEL
+Freizeitgestaltung
+Art. 40
+Spaziergang
+1 Die gefangenen Personen, die keiner beruflichen Tätigkeit ausserhalb des
+Gefängnisses nachgehen, haben Anspruch auf einen Spaziergang von
+mindestens einer Stunde pro Tag. Sofern dies aufgrund der Räumlichkeiten
+möglich ist, findet dieser Spaziergang im Freien statt.
+2 Die Trennung der verschiedenen Kategorien von gefangenen Personen
+(Art. 3) findet ebenfalls auf den Spaziergang Anwendung.
+3 Gefangene Personen mit einem Fluchtrisiko führen ihren Spaziergang
+alleine durch.
+Art. 41
+Gemeinsame Freizeitgestaltung
+1 Gefangene Personen, die sich im Straf- oder Massnahmenvollzug
+befinden, können ihre Freizeit gemeinsam verbringen, sofern dies aufgrund
+der Räumlichkeiten möglich ist.
+2 Aus Sicherheitsgründen können die gefangenen Personen jedoch in ihren
+Zellen eingeschlossen werden.
+Art. 42
+Lektüre
+1 Die gefangenen Personen können in der Gefängnisbibliothek Bücher
+ausleihen.
+2 Sie dürfen auf ihre Kosten Bücher bestellen und Zeitungen oder
+Zeitschriften abonnieren.
+
+12
+
+Gefängnisreglement
+
+341.2.11
+
+Art. 43
+Apparate und Instrumente
+1 Der Besitz und der Gebrauch von Apparaten und Instrumenten werden
+von Fall zu Fall oder in Weisungen geregelt. Diese gelten insbesondere
+für:
+a) Computer, Schreibmaschinen, Foto- und Videokameras;
+b) Radio- und Fernsehgeräte, CD-Spieler usw.;
+c) Musikinstrumente.
+2 Für die Benützung eines Aufnahmegerätes ist eine Bewilligung
+erforderlich.
+3 Artikel 53 Abs. 2 bleibt vorbehalten.
+Art. 44
+Freizeitarbeiten
+1 Die gefangenen Personen dürfen in ihrer Zelle oder in eigens dafür
+vorgesehenen Räumen auf ihre Kosten Arbeiten künstlerischer Art, Basteloder andere Freizeitarbeiten verrichten.
+2 Die zulässigen Werkzeuge und Materialien werden von Fall zu Fall
+bestimmt.
+Art. 45
+Fernkurse
+1 Die gefangenen Personen dürfen auf ihre Kosten an Fernkursen
+teilnehmen.
+2 Im Übrigen gelten die Bestimmungen des Konkordates.
+Art. 46
+Bewilligungen und Einschränkungen
+1
+Für Untersuchungsgefangene ist für die Ausübung der
+Freizeitbeschäftigungen nach den Artikeln 41–45 die Bewilligung der
+zuständigen Richterin oder des zuständigen Richters erforderlich.
+2
+Die Freizeitbeschäftigungen können aus Sicherheits- oder
+Ordnungsgründen oder im Rahmen von Disziplinarsanktionen
+eingeschränkt oder aufgehoben werden.
+
+13
+
+Gefängnisreglement
+
+341.2.11
+
+8. KAPITEL
+Beziehungen zur Aussenwelt
+Art. 47
+Grundsätze
+1 Gefangene Personen dürfen im Rahmen dieses Reglements Besuche in
+den dafür vorgesehenen Räumen empfangen, Briefe oder Pakete
+verschicken und erhalten sowie Telefongespräche führen.
+2 Untersuchungsgefangene dürfen nur mit Bewilligung der zuständigen
+Richterin oder des zuständigen Richters Beziehungen zur Aussenwelt
+pflegen.
+Art. 48
+Einschränkungen
+Besuche, Brief- und Paketverkehr sowie Telefongespräche werden
+kontrolliert. Wenn die Umstände es rechtfertigen, kann die
+Amtsvorsteherin oder der Amtsvorsteher auf solche Kontrollen verzichten.
+Die heimliche Überwachung der Besuche ist nicht gestattet.
+2 Die Besuche und übrigen Kontakte zur Aussenwelt können aus
+Sicherheits- oder Ordnungsgründen eingeschränkt oder aufgehoben
+werden. Wird ein Paket nicht weitergeleitet, so ist die Absenderin oder der
+Absender zu informieren, dass sie oder er darüber verfügen kann.
+3 Bei einer umfangreichen, in einer anderen als der französischen oder
+deutschen Sprache geführten Korrespondenz kann die Amtsvorsteherin
+oder der Amtsvorsteher von der gefangenen Person einen Kostenvorschuss
+für die Übersetzung verlangen. Wird die Zahlung verweigert, so werden
+die Briefe dem Absender zurückgesandt.
+1
+
+Art. 49
+Behörden und Verteidiger/in
+1 Der Briefverkehr und die Telefongespräche mit den Behörden und den
+Verteidigerinnen und Verteidigern werden nicht kontrolliert.
+2 Die übrigen Beziehungen zu den Behörden und den Verteidigerinnen und
+Verteidigern dürfen nur aus wichtigen Gründen eingeschränkt werden.
+Art. 50
+
+Besuche
+a) Grundsätze
+1 Die gefangenen Personen dürfen jedes Wochenende während einer
+Stunde Besuche empfangen. Die Besuchszeiten werden in Weisungen
+festgesetzt.
+2 Liegen wichtige Gründe vor, so können Besuche ausserhalb der
+Besuchszeiten bewilligt werden.
+14
+
+Gefängnisreglement
 
 341.2.11
 
 3
 
-Besteht der Verdacht, dass unerlaubte Gegenstände oder Stoffe ins
-Gefängnis gebracht worden sind, so können die Gefangenen einer
-Untersuchung unterzogen werden, die auch die intimen Körperpartien
-umfasst. Diese Untersuchung muss durch einen Arzt oder durch
-medizinisches Personal vorgenommen werden.
-4 Bei Verdacht auf Genuss von Drogen oder Alkohol kann der
-Gefängnisleiter die Analyse einer Urinprobe oder einen Atemlufttest
-anordnen.
-Art. 27
-Besondere Sicherheitsmassnahmen
-1 Besteht bei einem Gefangenen eine erhöhte Fluchtgefahr oder der
-Verdacht, dass er beabsichtigt, jemandem eine Körperverletzung
-zuzufügen, sich absichtlich zu verletzen oder Gegenstände zu beschädigen,
-so können ihm gegenüber besondere Sicherheitsmassnahmen getroffen
-werden.
-2 Als besondere Sicherheitsmassnahmen gelten namentlich:
-a) der Entzug von Gebrauchs- oder Einrichtungsgegenständen;
-b) die Verlegung in eine andere Zelle oder in ein anderes Gefängnis.
-3 Diese Massnahmen werden so lange als nötig angewendet.
-5. Gesundheitsfürsorge
-Art. 28
-Bewegung im Freien
-1 Die Gefangenen, die keiner beruflichen Tätigkeit ausserhalb des
-Gefängnisses nachgehen, erhalten die Gelegenheit, sich täglich mindestens
-eine Stunde im Freien zu bewegen, soweit die örtlichen Gegebenheiten es
-erlauben.
-2 Die Trennung der verschiedenen Kategorien von Gefangenen (Art. 4) gilt
-ebenfalls für die Bewegung im Freien.
-3 Gefangene, bei denen Fluchtgefahr besteht, gehen einzeln zum
-Spaziergang.
-Art. 29
+Personen, die im Gefängnis inhaftiert waren, dürfen grundsätzlich
+während einer Dauer von zwei Jahren nach Beendigung ihrer Haft keine
+Besuche im Gefängnis abstatten.
 
-Ärztlicher Dienst
-a) Im Allgemeinen
-1 Kranke oder verletzte Gefangene haben Anspruch auf ärztliche Hilfe.
-2 Auf Verlangen des Gefangenen wird der Gefängnisarzt (der Arzt)
-beigezogen; wenn die Umstände es erfordern, erfolgt der Beizug des
-Arztes vom Amtes wegen.
-7
-
-Bezirksgefängnisse – R
-
-341.2.11
-
-3 Der Gefangene, der eine ärztliche Konsultation wünscht, hat dies dem
-
-diensttuenden Personal zu melden, welches den Arzt informiert. In
-dringenden Fällen sind der Arzt und der Gefängnisleiter unverzüglich zu
-benachrichtigen.
-Art. 30
-b) Besondere Fälle
-1 Der Arzt kann Spezialisten hinzuziehen.
-2 Gefangene, die wegen eines physischen oder psychischen Leidens
-hospitalisiert werden müssen, werden auf Anordnung des Arztes und mit
-Zustimmung der zuständigen Behörde in ein Spital eingewiesen. In
-dringenden Fällen kann der Gefängnisleiter selber die Spitaleinweisung
-anordnen. Die Inhaftierungsbehörde ist darüber in Kenntnis zu setzen.
-3 Eine zahnärztliche Versorgung erfolgt nur in dringenden Fällen.
-Art. 31
-c) Kosten
-1 Die Arztkosten und die Kosten für Medikamente werden vom Staat
-übernommen, wenn die persönlichen Mittel des Gefangenen hierfür nicht
-ausreichen oder wenn die Kosten durch keine Versicherung gedeckt und
-von keiner Institution getragen werden.
-2 Die im Konkordat vorgesehenen Spezialvorschriften betreffend die
-Kostentragung beim Vollzug der Strafen bleiben vorbehalten.
-6. Sozialfürsorge und Seelsorgedienst
-Art. 32
-
-Sozialfürsorge
-a) Amt für Bewährungshilfe
-1 Das Amt für Bewährungshilfe ist mit der Sozialfürsorge in den
-Gefängnissen beauftragt.
-2 Seine Aufgaben bestehen insbesondere darin, die Gefangenen bei der
-Lösung ihrer persönlichen, wirtschaftlichen und familiären Probleme zu
-unterstützen sowie die Beziehungen der Gefangenen mit den Behörden und
-mit Dritten, insbesondere dem Arbeitgeber, zu regeln.
-Art. 33
-
-b) Andere Institutionen und Personen
-
-1 Mit Bewilligung der Inhaftierungsbehörde können die Vormünder und
-
-die Mitarbeiter der Sozialämter die Gefangenen ausserhalb der
-Besuchszeiten besuchen.
-2 Im übrigen bleibt des Beschluss über die rechtliche Stellung der Besucher
-von Gefangenen vorbehalten.
-8
-
-Bezirksgefängnisse – R
-
-341.2.11
-
-Art. 34
-
-Seelsorge
-a) Seelsorger
-1
-Die Sicherheits- und Justizdirektion bezeichnet für jedes
-Bezirksgefängnis einen oder mehrere Seelsorger.
-2 Jeder Gefangene kann die Betreuung durch einen so bezeichneten
-Seelsorger verlangen.
-3 Der Seelsorger darf die Gefangenen ausserhalb der Besuchszeiten
-besuchen; er darf sich mit den Gefangenen unbeaufsichtigt unterhalten.
-Art. 35
-b) Andere Personen
-Angehörige einer Religionsgemeinschaft, für die kein Seelsorger
-bezeichnet wurde, können einen Vertreter dieser Gemeinschaft im Rahmen
-der Besuchsordnung empfangen.
-Art. 36
-c) Einschränkungen
-Die Besuche der Seelsorger und der Personen gemäss Artikel 35 können
-aus Sicherheitsgründen eingeschränkt oder aufgehoben werden. Für
-Untersuchungsgefangene bleiben im übrigen die vom zuständigen Richter
-verfügten Einschränkungen vorbehalten.
-7. Freizeitgestaltung
-Art. 37
-Gemeinsame Freizeitgestaltung
-Gefangene im Strafvollzug dürfen, wenn die örtlichen Gegebenheiten es
-erlauben, ihre Freizeit gemeinsam verbringen. Sie können jedoch aus
-Sicherheitsgründen in ihre Zellen eingeschlossen werden.
-Art. 38
-
-Lektüre
-
-1 Die Gefangenen können in der Gefängnisbibliothek Bücher ausleihen.
-2
-
-Sie dürfen auf ihrer Kosten Bücher bestellen und Zeitungen oder
-Zeitschriften abonnieren.
-Art. 39
-
-Apparate und Instrumente
-
-1 Der Besitz und der Gebrauch von Apparaten und Instrumenten wird von
-
-Fall zu Fall geregelt. Dies gilt insbesondere für:
-a) Mikro-Computer, Schreibmaschinen, Fotoapparate oder Videokameras;
-b) Radios, Fernseher, Plattenspieler, Kassetten- und CD-Geräte;
-
-9
-
-Bezirksgefängnisse – R
-
-341.2.11
-
-c) Musikinstrumente.
-2 Für die Benützung eines Aufnahmegerätes ist eine Bewilligung
-erforderlich.
-Art. 40
-Freizeitarbeiten
-1 Die Gefangenen dürfen in ihrer Zelle oder in eigens dafür vorgesehenen
-Räumen auf ihre Kosten Arbeiten künstlerischer Art, Bastel- oder andere
-Freizeitarbeiten verrichten.
-2 Die zulässigen Werkzeuge und Materialien werden von Fall zu Fall
-bestimmt.
-Art. 41
-Fernkurse
-Die Gefangenen dürfen auf ihre Kosten an Fernkursen teilnehmen.
-Art. 42
-
-Bewilligungen und Einschränkungen
-
-1 Für Untersuchungsgefangene ist für die Ausübung der in den Artikeln
-
-37–41 vorgesehenen Freizeitbeschäftigungen die Bewilligung des
-zuständigen Richters erforderlich.
-2
-Die Freizeitbeschäftigungen können aus Ordnungs- oder
-Sicherheitsgründen eingeschränkt oder aufgehoben werden.
-8. Beziehungen zur Aussenwelt
-Art. 43
-Grundsätze
-1 Gefangene dürfen im Rahmen dieses Reglements Besuche in den dafür
-vorgesehenen Räumen empfangen, Briefe oder Pakete absenden und
-erhalten sowie Telefongespräche führen.
-2 Untersuchungsgefangene dürfen nur mit Bewilligung des zuständigen
-Richters Beziehungen zur Aussenwelt pflegen.
-Art. 44
-Einschränkungen
-Besuche, Brief- und Paketverkehr sowie Telefongespräche werden
-kontrolliert. Wenn die Umstände es erlauben, kann der Gefängnisleiter auf
-solche Kontrollen verzichten. Die heimliche Überwachung der Besuche ist
-nicht gestattet.
-2 Die Besuche und andere Kontakte zur Aussenwelt können aus Ordnungsoder Sicherheitsgründen eingeschränkt oder aufgehoben werden. Wird ein
-1
-
-10
-
-Bezirksgefängnisse – R
-
-341.2.11
-
-Paket nicht weitergeleitet, so ist der Absender zu informieren, dass er
-darüber verfügen kann.
-3 Bei einer umfangreichen, nicht in französisch oder deutsch geführten
-Korrespondenz kann der Gefängnisleiter vom Gefangenen einen
-Kostenvorschuss für die Übersetzung verlangen. Erfolgt keine Zahlung, so
-werden die Briefe dem Absender zurückgesandt.
-Art. 45
-
-Behörden und Verteidiger
-
-1 Der Briefverkehr und die Telefongespräche mit den Behörden und den
-
-Verteidigern werden nicht kontrolliert.
-2 Die übrigen Beziehungen zu den Behörden und den Verteidigern dürfen
-
-nur aus wichtigen Gründen eingeschränkt werden.
-Art. 46
-
-Besuche
-a) Grundsatz
-Die Gefangenen dürfen jede Woche während einer Stunde Besuche
-empfangen. Die Besuchszeiten werden vom Gefängnisleiter festgesetzt.
-Art. 47
+Art. 51
 b) Modalitäten
-Jeder Gefangene darf pro Besuch grundsätzlich nur zwei Personen
-empfangen.
-2 Besucher haben die Anordnungen des Gefängnispersonals zu befolgen;
-auf Verlangen haben sie sich auszuweisen und den Grund ihres Besuches
-anzugeben
+Jede gefangene Person darf pro Besuch grundsätzlich nur zwei
+Besucherinnen oder Besucher empfangen.
+2 Die Besucherinnen und Besucher müssen die Anordnungen des
+Gefängnispersonals befolgen; auf Verlangen müssen sie sich ausweisen
+und den Grund ihres Besuches angeben.
 3 Gegenstände dürfen anlässlich von Besuchen nur mit Erlaubnis des
 Gefängnispersonals übergeben werden.
 4 Aus Sicherheitsgründen kann die Besuchserlaubnis davon abhängig
-gemacht werden, dass der Besucher sich durchsuchen lässt.
+gemacht werden, dass die Besucherin oder der Besucher sich durchsuchen
+lässt.
 1
 
-Art. 48
+Art. 52
 Pakete
-In Paketen enthaltene Gegenstände werden dem Gefangenen nur
+In Paketen enthaltene Gegenstände werden der gefangenen Person nur
 ausgehändigt, wenn ihr Besitz gestattet ist.
-Art. 49
+Art. 53
 Telefon
-Die Benützung des Telefons wird durch den Gefängnisleiter geregelt. Den
-Gefangenen werden nur dringende Anrufe übermittelt.
+1 Die Benützung des Telefons wird von der Amtsvorsteherin oder vom
+Amtvorsteher geregelt. Den gefangenen Personen werden nur dringende
+Anrufe vermittelt.
+2 Mobiltelefone dürfen nicht benützt werden.
+Art. 54
+Geld
+1 Die Besucherinnen und Besucher dürfen den gefangenen Personen
+Bargeld übergeben. Das Geld wird dem Personal gegen Quittung
+ausgehändigt.
+2 Diese Geldbeträge werden nach Artikel 16 Abs. 4 und 5 verwaltet.
+Art. 55
+Stimm- und Wahlrecht
+1 Gefangene Personen, die ihr Stimm- und Wahlrecht auf dem
+Korrespondenzweg ausüben wollen, müssen sich die notwendigen
+Unterlagen selber beschaffen.
+2 Die briefliche Wahl oder Stimmabgabe unterliegt keiner Kontrolle.
 
-11
+15
 
-Bezirksgefängnisse – R
+Gefängnisreglement
 
 341.2.11
 
-Art. 50
-Geld
-1 Besuchern ist gestattet, dem Personal für den Gefangenen Bargeld zu
-überreichen. Die Geldübergabe erfolgt gegen Quittung.
-2 Die Verwaltung dieses Geldes erfolgt gemäss Artikel 13 Abs. 4 und 5.
-Art. 51
-Wahl- und Stimmrecht
-Gefangene können ihr Wahl- und Stimmrecht auf dem Korrespondenzweg
-gemäss der einschlägigen Gesetzgebung ausüben.
-Art. 52
-Urlaub
-Die Regelung des Urlaubs erfolgt in der Spezialgesetzgebung.
-9. Disziplinarbestimmungen
-Art. 53
+Art. 56
+Ausgangserlaubnis
+Die Bewilligungen für Ausgang, Urlaub und Freigang werden in den
+Bestimmungen des Konkordatsrechts geregelt.
+9. KAPITEL
+Disziplinarbestimmungen
+Art. 57
 Widerhandlungen
-1 Jeder Gefangene, der gegen die Bestimmungen dieses Reglementes oder
-gegen die Anweisungen des Gefängnisleiters verstösst, die Anordnungen
-des Personals nicht befolgt oder den Gefängnisbetrieb stört, macht sich
-disziplinarisch strafbar. Mittäterschaft und Anstiftung sind ebenfalls
-strafbar.
-2 Bestraft werden können insbesondere:
+1 Jede gefangene Person, die schuldhaft gegen dieses Reglement oder die
+darauf beruhenden Weisungen verstösst, die Anordnungen des Personals
+nicht befolgt oder den Anstaltsbetrieb stört, kann disziplinarisch bestraft
+werden. Gehilfenschaft und Anstiftung sind ebenfalls strafbar.
+2 Als Disziplinarvergehen gelten namentlich:
 a) Flucht und Fluchtversuch;
 b) Konsum und Besitz von Drogen, Alkohol oder anderen Stoffen mit
 ähnlicher Wirkung;
-c) Beschaffung und Besitz von Waffen oder gefährlichen Gegenständen;
-d) Störung des Arbeitsbetriebs und, wenn der Gefangene zur Arbeit
-verpflichtet ist. Arbeitsverweigerung;
+c) Beschaffung und Besitz von Waffen und gefährlichen Gegenständen;
+d) Störung des Arbeitsbetriebs und, wenn die gefangene Person zur
+Arbeitsleistung verpflichtet ist, Verweigerung der Arbeit;
 e) Nichteinhalten der Urlaubsbedingungen;
-f) unerlaubte Kontakte mit Personen ausserhalb des Gefängnisses oder
-mit Mitgefangenen;
+f) unerlaubte Kontakte mit Personen ausserhalb der Anstalt oder mit
+Mitgefangenen;
 g) jede strafbare Handlung.
-Art. 54
-Disziplinarstrafen
-1 Disziplinarstrafen sind:
-a) die Rüge;
-
-12
-
-Bezirksgefängnisse – R
-
-341.2.11
-
-b) die Auferlegung von Beschränkungen bis zu einer Dauer von 30
-Tagen;
-c) scharfer Zellenarrest bis zu 15 Tagen.
-2 Als Beschränkungen können auferlegt werden: die Einkaufssperre, das
-Verbot oder die Einschränkung der Beziehungen zur Aussenwelt,
-ausgenommen zu den Behörden und Verteidigern, sowie der Entzug der
-Arbeit, der Freizeitbeschäftigung und der Rauchwaren. Die
-Beschränkungen müssen der Schwere der Widerhandlung angemessen
-sein.
-3 Keinerlei Einschränkungen sind zulässig in bezug auf die ärztliche
-Versorgung, die Sozialfürsorge, den Seelsorgedienst sowie, ab dem dritten
-Tag, auf die Bewegung im Freien.
-4 Die Disziplinarstrafen können kumuliert werden.
-5 Die Zivil- und strafrechtliche Verantwortlichkeit bleibt vorbehalten.
-Art. 55
-Zuständigkeit und Verfahren
-1 Zuständig zur Verhängung von Disziplinarstrafen ist der Verantwortliche
-für die Bezirksgefängnisse. Für die Verhängung eines scharfen
-Zellenarrests von acht oder mehr Tagen ist jedoch die Sicherheits- und
-Justizdirektion zuständig.
-2 Die Disziplinarstrafen werden nach Anhören des Gefangenen verhängt.
-Die Rüge und die Anordnung des scharfen Zellenarrests werden schriftlich
-zugestellt; die in Artikel 54 Abs. 1 Bst. b vorgesehenen Beschränkungen
-werden mündlich mitgeteilt.
-3 Die Inhaftierungsbehörde ist über die verhängten Strafen in Kenntnis zu
-setzen.
-10. Rechtsschutz
-Art. 56
-Unterredung mit dem Gefängnisleiter
-Der Gefangene hat das Recht auf Aussprache mit dem Gefängnisleiter. Die
-mündlich oder schriftlich verlangte Unterredung hat innert kurzer Frist
-stattzufinden.
-Art. 57
-Aufsichtsbeschwerde
-1 Der Gefangene hat das Recht, sich über das Verhalten des Personals oder
-des Gefängnisleiters zu beschweren. Die Beschwerde muss innert zehn
-Tagen nach dem beanstandeten Verhalten eingereicht werden.
-13
-
-Bezirksgefängnisse – R
-
-341.2.11
-
-2 Die Beschwerden sind mündlich oder schriftlich beim Verantwortlichen
-
-für die Bezirksgefängnisse einzureichen; über die mündliche Beschwerde
-ist ein Protokoll aufzunehmen, das vom Gefangenen zu unterschreiben ist.
+3 Die zivilrechtliche Haftung und die strafrechtliche Verantwortlichkeit
+bleiben vorbehalten.
 Art. 58
-Beschwerde
-1 Die Entscheide des Verantwortlichen für die Bezirksgefängnisse können
-mit Beschwerde bei der Sicherheits- und Justizdirektion angefochten
-werden.
-2 Diese Beschwerde hat keine aufschiebende Wirkung, ausser wenn der
-Verantwortliche für die Bezirksgefängnisse oder die Sicherheits- und
-Justizdirektion es anders bestimmt.
-3 Im Übrigen ist das Gesetz über die Verwaltungsrechtspflege anwendbar.
-11. Schlussbestimmungen
-Art. 59
-Aufhebung
-Der Beschluss vom 17. Januar 1881 über die Gefängnisse (SGF 341.2.11)
-wird aufgehoben.
-Art. 60
-Inkrafttreten
-1 Dieses Reglement tritt am 1. August 1995 in Kraft.
-2 Es wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
-aufgenommen und im Sonderdruck herausgegeben.
+Disziplinarstrafen
+1 Es können folgende Disziplinarstrafen ausgesprochen werden:
+a) schriftlicher Verweis;
+b) Beschränkungen von bis zu 30 Tagen, unter Wahrung des Grundsatzes
+der Verhältnismässigkeit;
+c) Busse bis zu 1000 Franken;
+d) scharfer Zellenarrest bis zu 15 Tagen.
+2 Als Beschränkungen können namentlich auferlegt werden: die befristete
+vollständige oder teilweise Einschränkung der Verfügungsfreiheit über
+Einnahmequellen, der Freizeitbeschäftigungen und der Beziehungen zur
+16
 
-14
+Gefängnisreglement
+
+341.2.11
+
+Aussenwelt. Diese Beschränkungen können auch einer gefangenen Person
+auferlegt werden, die einen scharfen Zellenarrest verbüsst.
+3 Keinerlei Einschränkungen sind bei der ärztlichen Versorgung, der
+Sozialfürsorge, der Seelsorge, der Korrespondenz und beim Spaziergang
+im Freien zulässig. Gefangene Personen, die sich im scharfen Zellenarrest
+befinden, haben jedoch erst ab dem dritten Tag Anspruch auf den
+Spaziergang.
+4 Disziplinarsanktionen können kumuliert werden.
+Art. 59
+Zuständigkeit
+1 Die Disziplinarsanktionen werden von der Amtsvorsteherin oder vom
+Amtsvorsteher oder von der Oberaufseherin oder vom Oberaufseher
+ausgesprochen. Scharfer Zellenarrest von zehn Tagen und mehr wird von
+der Sicherheits- und Justizdirektion ausgesprochen.
+2 Die Inhaftierungsbehörde wird über die verhängten Strafen informiert.
+Art. 60
+Verfahren
+1 Disziplinarsanktionen werden nach Anhören der gefangenen Person
+ausgesprochen. Scharfer Zellenarrest wird in schriftlicher Form eröffnet.
+Die übrigen Disziplinarsanktionen werden mündlich eröffnet; auf
+Verlangen der betroffenen Person werden sie innert fünf Tagen schriftlich
+bestätigt.
+2 Die Oberaufseherin oder der Oberaufseher oder ihre Stellvertreterinnen
+und Stellvertreter sind zuständig für alle sichernden Massnahmen, die für
+die geordnete Durchführung der Untersuchung notwendig sind
+(Einschliessung der gefangenen Person in der Zelle, Zwangsmassnahmen
+usw.); die Amtsvorsteherin oder der Amtsvorsteher wird so rasch wie
+möglich informiert.
+3 Wird über eine gefangene Person scharfer Zellenarrest verhängt, so wird
+der Gesundheitsdienst des Gefängnisses informiert.
+4 Das Verfahren richtet sich im Übrigen nach dem Gesetz über die
+Verwaltungsrechtspflege.
+
+17
+
+Gefängnisreglement
+
+341.2.11
+
+10. KAPITEL
+Rechtsschutz
+Art. 61
+Aufsichtsbeschwerde
+1 Jede gefangene Person hat das Recht, sich über das Verhalten der
+Amtsvorsteherin oder des Amtsvorstehers oder des Personals zu
+beschweren. Die Beschwerde muss innert zehn Tagen nach dem
+beanstandeten Verhalten eingereicht werden.
+2 Beschwerden müssen mündlich oder schriftlich bei der Amtsvorsteherin
+oder beim Amtsvorsteher eingereicht werden; über die mündliche
+Beschwerde wird ein Protokoll aufgenommen, das von der gefangenen
+Person unterschrieben werden muss.
+3 Beschwerden gegen die Amtsvorsteherin oder den Amtsvorsteher müssen
+an diese Person in verschlossenem Umschlag zu Handen der Sicherheitsund Justizdirektion gerichtet werden.
+4 Das Beschwerdeverfahren wird mit einem Entscheid abgeschlossen.
+Art. 62
+Beschwerde
+1 Entscheide der Amtsvorsteherin oder des Amtsvorstehers können mit
+Beschwerde bei der Sicherheits- und Justizdirektion angefochten werden.
+2
+Ohne gegenteiligen Bescheid der Amtsvorsteherin oder des
+Amtsvorstehers oder der Beschwerdebehörde hat die Beschwerde keine
+aufschiebende Wirkung.
+3 Im Übrigen richtet sich das Verfahren nach dem Gesetz über die
+Verwaltungsrechtspflege.
+11. KAPITEL
+Schlussbestimmungen
+Art. 63
+Übergangsrecht
+Bis zum Inkrafttreten des Konkordates der lateinischen Schweiz vom 10.
+April 2006 über den strafrechtlichen Freiheitsentzug an Erwachsenen und
+seiner Ausführungsbestimmungen gelten die Empfehlungen der
+Westschweizer Konferenz der in Straf- und Massnahmenvollzugsfragen
+zuständigen kantonalen Behörden vom 27. Oktober 2006.
+Art. 64
+Aufhebung bisherigen Rechts
+Folgende Erlasse werden aufgehoben:
+18
+
+Gefängnisreglement
+
+341.2.11
+
+a) das Reglement der Bezirksgefängnisse vom 4. Juli 1995 (BGR) (SGF
+341.2.11);
+b) das Reglement des Zentralgefängnisses vom 6. Juli 1993 (SGF
+341.2.21).
+Art. 65
+Änderung bisherigen Rechts
+Die folgenden Texte werden gemäss den Bestimmungen des Anhangs 1,
+der integrierender Bestandteil dieses Reglements ist, geändert:
+1. das Reglement vom 8. April 1997 über den Vollzug der Haft im
+Bereich des Ausländerrechts (SGF 114.22.13);
+2. das Reglement vom 17. Dezember 2002 über das Staatspersonal (StPR)
+(SGF 122.70.11);
+3. der Beschluss vom 19. November 1990 über die Einreihung der
+Funktionen des Staatspersonals (SGF 122.72.21);
+4. der Beschluss vom 30. November 1993 über die Bestandteile des
+massgebenden AHV-Lohnes für die Berechnung des koordinierten
+Lohnes der Pensionskasse des Staatspersonals (SGF 122.73.22);
+5. das Reglement vom 10. Dezember 1973 betreffend das Amt für
+Bewährungshilfe (SGF 340.42);
+6. der Beschluss vom 18. November 1986 über die rechtliche Stellung der
+Besucher von Gefangenen (SGF 340.43);
+7. der Beschluss vom 11. Dezember 2001 zur Festsetzung des Preises pro
+Hafttag im Zentralgefängnis und in den Bezirksgefängnissen (SGF
+341.2.16);
+8. der Beschluss vom 23. Dezember 1991 über die Hilfspolizisten der
+Kantonspolizei (SGF 551.23).
+Art. 66
+Inkrafttreten
+Dieses Reglement tritt am 1. Januar 2007 in Kraft.
+
+ANHANG 1
+Änderung von Texten auf Verordnungsstufe
+Die in Artikel 65 erwähnten Texte auf Verordnungsstufe werden wie folgt
+geändert:
+19
+
+Gefängnisreglement
+
+341.2.11
+
+…
+
+ANHANG 2
+Liste der Gefängnisse
+Das Amt für Gefängnisse umfasst folgende Gefängnisse:
+1. Das Zentralgefängnis in Freiburg
+2. Das Gefängnis Bulle
+3. Das Gefängnis Romont. (Dieses Gefängnis wird nur geöffnet, wenn
+die Gefängnisse von Freiburg und Bulle die Nachfrage nach
+Haftplätzen nicht mehr zu decken vermögen.)
+
+20
