@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "427.200"
 title: "Gesetz über die Pädagogische Hochschule"
 lang: "rm"
-version: "2005-11-01"
-source: "https://www.lexfind.ch/tolv/46977/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46981/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8830"
 format: "pdf"
 ---
@@ -69,7 +69,7 @@ Art.
 
 Studi, diploms
 
-1 Ils studis per persunas d'instrucziun da la scolina e per persunas d'instrucziun da la scola primara duran per regla trais
+1 Ils studis per persunas d'instrucziun da la scolina e per persunas d'instrucziun da la scola primara duran per regla 3
 
 onns. Els intermedieschan enconuschientschas ed abilitads professiunalas, praticas, educativas e culturalas e promovan
 il svilup da la persunalitad.
@@ -89,9 +89,9 @@ Art.
 
 Cunvegnas
 
-La regenza po far cunvegnas cun auters chantuns u stadis sco er cun auters purtaders da scola dal dretg public u privat
-davart la collavuraziun concernent la scolaziun u l'acquist d'ina furmaziun preliminara adattada per il studi a la scola
-auta.
+La regenza po far cunvegnas cun auters chantuns u stadis sco er cun autras instituziuns ch'èn responsablas per la scola
+dal dretg public u privat davart la collavuraziun concernent la scolaziun u l'acquist d'ina furmaziun preliminara adattada
+per il studi a la scola auta.
 II.
 Art.
 
@@ -106,7 +106,7 @@ Art.
 
 8
 
-Incarica da prestaziuns, rapport
+Incarica da prestaziun, rapport
 
 1 La regenza regla las prestaziuns che ston vegnir furnidas da la scola auta en in contract general ed en in contract
 
@@ -138,7 +138,7 @@ Organs
 2 La regenza elegia il cussegl da la scola auta, nominescha il presidi da quel e fixescha ils princips strategics per la
 
 gestiun da la scola auta. Ella elegia il post da revisiun.
-3 La durada d'uffizi da las commembers e dals commembers dal cussegl da la scola auta importa quatter onns. Duas
+3 La durada d'uffizi da las commembras e dals commembers dal cussegl da la scola auta importa 4 onns. Duas
 
 reelecziuns èn pussaivlas.
 Art.
@@ -168,18 +168,19 @@ la scola e las docentas ed ils docents en uffizi cumplain; surdar il titel da pr
 4.
 
 deliberar il preventiv, il contract general ed il contract annual, il rapport annual ed il quint annual per mauns da la
-regenza.
+regenza;
 
 5.
 
-relaschar disposiziuns cumplementaras davart l'organisaziun e la gestiun, davart la cooperaziun dals appartegnents
-da la scola auta, davart ulteriuras taxas e davart l'indemnisaziun per il diever da localitads, d'indrizs e da material;
+relaschar disposiziuns cumplementaras davart l'organisaziun e davart la gestiun, davart la cooperaziun da las
+appartegnentas e dals appartegnents da la scola auta, davart ulteriuras taxas e davart l'indemnisaziun per il
+diever da localitads, d'indrizs e da material;
 
 6.
 
 survegliar la gestiun, il controlling e la garanzia da qualitad.
 
-3 Il cussegl da la scola auta po nominar giuntas u consultar spezialistas u spezialists per incumbensas spezialas.
+3 Il cussegl da la scola auta po nominar giuntas u consultar spezialistas e spezialists per incumbensas spezialas.
 
 Art.
 
@@ -187,14 +188,14 @@ Art.
 
 3. direcziun da la scola
 
-A la direcziun da la scola appartegnan la rectura u il rectur e las manadras u ils manaders da las partiziuns. La direcziun
-da la scola è responsabla per la direcziun operativa e pedagogica da la scola auta. La rectura u il rectur represchenta la
-scola auta vers anor.
+A la direcziun da la scola appartegnan la rectura u il rectur sco er las manadras ed ils manaders da las partiziuns. La
+direcziun da la scola è responsabla per la direcziun operativa e pedagogica da la scola auta. La rectura u il rectur
+represchenta la scola auta vers anor.
 Art.
 
 13
 
-4. Post da revisiun
+4. post da revisiun
 
 Il post da revisiun controlla la contabilitad e fa in rapport per mauns da la regenza e dal cussegl da la scola auta.
 Art.
@@ -203,13 +204,30 @@ Art.
 
 Appartegnentas ed appartegnents da la scola auta
 1. persunal
+a) engaschament 4
 
 1 Las relaziuns d'engaschament sa drizzan tenor l'ordinaziun davart la relaziun da lavur da las collavuraturas e dals
 
-collavuraturs 4 dal chantun Grischun.
+collavuraturs 5 dal chantun Grischun.
+
 2 Las disposiziuns da quella ordinaziun valan per la scola auta tuttina sco per il center da furmaziun per la sanadad ed ils
 
 fatgs socials.
+14a 6
+
+Art.
+
+b) retratga da la permissiun d'instruir
+
+1 Il departament po retrair la permissiun d'instruir e remartgar la retratga en il diplom d'instrucziun, sche la qualificaziun
+
+per instruir manca. Sche las relaziuns sa midan essenzialmain, po il departament revocar la retratga ed emetter per la
+persuna pertutgada in diplom d'instrucziun senza remartga.
+2 Il departament po communitgar la retratga e la reconcessiun da la permissiun d'instruir a las autoritads che engaschan
+
+persunas d'instrucziun entaifer il chantun ed annunziar quai al post ch'è incumbensà da manar ina glista naziunala
+davart persunas d'instrucziun senza permissiun d'instruir.
+3 … 7
 
 Art.
 
@@ -222,7 +240,7 @@ Art.
 
 1.
 
-en cas da la mancanza da qualificaziun per la professiun da magistra u da magister
+en cas da la mancanza da qualificaziun per la professiun da magistra u da magister;
 
 2.
 
@@ -290,16 +308,27 @@ IV.
 Art.
 
 Giurisdicziun
-20
+20 8
 
 Via giudiziala
 
-1 Cunter decisiuns da la direcziun da la scola po vegnir fatg recurs entaifer 14 dis tar il cussegl da la scola auta. Quel
+1 Cunter decisiuns da la direcziun da la scola po vegnir fatg recurs tar il cussegl da la scola auta; cunter sias decisiuns
 
-decida definitivamain.
-2 Cunter decisiuns pertutgant l'inadmissiun al studi sco er pertutgant l'examen final betg reussì po vegnir recurrì entaifer
+po vegnir fatg recurs tar il departament.
+2 Il termin per meds legals importa:
 
-14 dis tar il departament. Quel decida definitivamain.
+a)
+
+10 dis tar decisiuns concernent l'inadmissiun al studi sco er concernent l'examen final betg reussì;
+
+b)
+
+30 dis en ils ulteriurs cas.
+
+3
+
+9 Tar recurs tenor l'alinea 2 litera a decida il departament definitivamain.
+
 Art.
 
 21
@@ -307,17 +336,19 @@ Art.
 Titel
 
 1 In titel ch'è vegnì acquistà illegalmain vegn retratg da l'instanza che l'ha dà.
-2 Resalvada resta la persecuziun penala pervi dal purtar nunautorisadamain in titel protegì.
+2 Resalvada resta la persecuziun penala pervia dal purtar nunautorisadamain in titel protegì.
 
 V.
-Art.
 
 Disposiziuns finalas
+
+Art.
+
 22
 
 Execuziun
 
-1 La regenza relascha las disposiziuns executivas necessarias 5 .
+1 La regenza relascha las disposiziuns executivas necessarias 10 .
 2 Il departament po sustegnair mesiras che servan a la collavuraziun ed a la coordinaziun tranter las singulas instituziuns
 
 dal sectur da las scolas autas e dal sectur da la furmaziun professiunala superiura.
@@ -328,7 +359,6 @@ Art.
 Mesiras per l'independenza
 
 Per il termin da l'entrada en vigur da questa lescha prenda la regenza tut las mesiras necessarias per l'independenza da
-
 la scola auta da pedagogia. Ella è autorisada da far tut ils acts giuridics che stattan en connex cun quai.
 Art.
 
@@ -362,18 +392,18 @@ Art.
 Midada dal dretg vertent
 
 Las leschas qua sutvart vegnan midadas sco suonda:
-Lescha davart las scolinas dal chantun Grischun (lescha da scolina) dals 17 da matg 1992 6
+Lescha davart las scolinas dal chantun Grischun (lescha da scolina) dals 17 da matg 1992 11
 
 1.
 
 Art. 11 marginala sco er alineas 1 e 2
 Premissas d'engaschament
-1 Sco persuna d'instrucziun po vegnir engaschà tgi ch'è en possess d'in diplom grischun, d'in certificat da scolaziun
+1 Sco persuna d'instrucziun po vegnir engaschà tgi ch'è en possess d'in diplom grischun, d'in diplom renconuschì en
 
-renconuschì en Svizra u d'ina permissiun da dar scola concedida da l'uffizi.
+Svizra u d'ina permissiun da dar scola concedida da l'uffizi.
 2 abolì
 
-Lescha davart las scolas popularas dal chantun Grischun (lescha da scola) dals 26 da november 2000 7 (DG
+Lescha davart las scolas popularas dal chantun Grischun (lescha da scola) dals 26 da november 2000 12 (DG
 421.000)
 
 2.
@@ -393,7 +423,8 @@ Art.
 
 Aboliziun dal dretg vertent
 
-La lescha davart la scola auta professiunala da pedagogia dals 27 da settember 1998 8 vegn abolida.
+La lescha davart la scola auta professiunala da pedagogia dals 27 da settember 1998 13 vegn abolida.
+
 Art.
 
 28
@@ -401,7 +432,7 @@ Art.
 Referendum ed entrada en vigur
 
 1 Questa lescha è suttamessa al referendum facultativ.
-2 La regenza fixescha il termin da l'entrada en vigur 9 da questa lescha.
+2 La regenza fixescha il termin da l'entrada en vigur 14 da questa lescha.
 
 annotaziun finala
 1
@@ -418,25 +449,52 @@ pagina 1115
 
 4
 
-DG 170.400
+versiun tenor l'art. 1 da la lescha davart l'adattaziun da relaschs a la cunvegna interchantunala davart la
+renconuschientscha da certificats da scolaziun dals 25 d'avrigl 2006; CUL 2006, FUC 2006_1797; entrà en vigur il 1. da
+schaner 2007
 
 5
 
-DG 427.205
+ussa lescha dal persunal, DG 170.400, e legislaziun executiva
 
 6
 
-DG 420.500
+versiun tenor l'art. 1 da la lescha davart l'adattaziun da relaschs a la cunvegna interchantunala davart la
+renconuschientscha da certificats da scolaziun dals 25 d'avrigl 2006; CUL 2006, FUC 2006_1797; entrà en vigur il 1. da
+schaner 2007
 
 7
 
-DG 421.000
+abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3315; entrà en vigur il
+1. da schaner 2007
 
 8
 
-CUL 2000, 4627, CUL 2004, FUC 1567 e CUL 2005, FUC 2724
+integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3315; entrà en vigur
+il 1. da schaner 2007
 
 9
+
+integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3315; entrà en vigur
+il 1. da schaner 2007
+
+10
+
+DG 427.205
+
+11
+
+DG 420.500
+
+12
+
+DG 421.000
+
+13
+
+CUL 2000, 4627, CUL 2004, FUC 1567 e CUL 2005, FUC 2724
+
+14
 
 il termin da referendum è scadì ils 23 da mars 2005 senza ch'el saja vegnì duvrà; messa en vigur cun CR dal 1. da
 november 2005 per il 1. da schaner 2006 cun excepziun da l'artitgel 23; l'artitgel 23 entra en vigur il 1. da november

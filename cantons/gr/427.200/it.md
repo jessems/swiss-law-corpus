@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "427.200"
 title: "Gesetz über die Pädagogische Hochschule"
 lang: "it"
-version: "2005-11-01"
-source: "https://www.lexfind.ch/tolv/46977/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46981/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8830"
 format: "pdf"
 ---
@@ -199,11 +199,28 @@ Art.
 
 Collaboratori dell’Alta scuola
 1. Personale
+a) Assunzione 4
 
-1 Il rapporto d’impiego si conforma all’ordinanza sul rapporto di lavoro dei collaboratori del Cantone dei Grigioni 4 .
+1 Il rapporto d’impiego si conforma all’ordinanza sul rapporto di lavoro dei collaboratori del Cantone dei Grigioni 5 .
 2 Le sue disposizioni valgono per l’Alta scuola allo stesso modo che per il Centro di formazione in campo sanitario e
 
 sociale.
+Art.
+
+14a 6
+
+b) Revoca dell'autorizzazione all'insegnamento
+
+1 Il Dipartimento può revocare l'autorizzazione all'insegnamento e annotare la revoca nel diploma di insegnante, se
+
+manca l'idoneità all'insegnamento. In caso di sostanziali modifiche della situazione, il Dipartimento può annullare la
+revoca e rilasciare alla persona interessata un diploma di insegnante senza annotazione.
+2 Il Dipartimento può rendere note alle autorità scolastiche cantonali di assunzione la revoca e la nuova concessione
+
+dell'autorizzazione all'insegnamento e le notifica all'ufficio incaricato della gestione di una lista nazionale degli insegnanti
+ai quali è stata ritirata l'autorizzazione all'insegnamento.
+3 … 7
+
 Art.
 
 15
@@ -211,7 +228,6 @@ Art.
 2. Studenti
 
 1 Per essere ammessi ad un ciclo di formazione gli studenti devono soddisfare i requisiti di ammissione.
-
 2 La direzione scolastica può escludere studenti dalla scuola:
 
 1.
@@ -284,16 +300,28 @@ IV.
 Art.
 
 Rimedi legali
-20
+20 8
 
 Vie legali
 
-1 Decisioni della direzione scolastica possono essere impugnate entro 14 giorni presso il Consiglio di scuola
+1 Decisioni della direzione scolastica possono essere impugnate presso il Consiglio di scuola universitaria e le decisioni
 
-universitaria. Quest’ultimo decide in via definitiva.
-2 Decisioni concernenti la mancata ammissione allo studio ed il mancato superamento dell’esame finale possono essere
+di quest'ultimo presso il Dipartimento.
+2 Il termine d'impugnazione è di:
 
-impugnate entro 14 giorni presso il Dipartimento. Quest’ultimo decide in via definitiva.
+a)
+
+dieci giorni in caso di decisioni concernenti la mancata ammissione allo studio, nonché concernenti il mancato
+superamento dell'esame finale;
+
+b)
+
+30 giorni negli altri casi.
+
+3
+
+9 In caso di ricorso ai sensi del capoverso 2 lettera a il Dipartimento decide in via definitiva.
+
 Art.
 
 21
@@ -304,14 +332,16 @@ Titolo
 2 È fatta salva l'azione penale per uso non autorizzato di un titolo protetto.
 
 V.
-Art.
 
 Disposizioni finali
+
+Art.
+
 22
 
 Esecuzione
 
-1 Il Governo emana le necessarie disposizioni esecutive 5 .
+1 Il Governo emana le necessarie disposizioni esecutive 10 .
 2 Il Dipartimento può sostenere provvedimenti che servono alla collaborazione e al coordinamento tra le singole
 
 istituzioni nel settore delle scuole universitarie e nel settore della formazione professionale superiore.
@@ -355,25 +385,26 @@ Art.
 Modifica del diritto previgente
 
 Le seguenti leggi vengono modificate come segue:
-Legge sulle scuole dell’infanzia del Cantone dei Grigioni (Legge sulle scuole dell’infanzia) del 17 maggio 1992 6
+Legge sulle scuole dell’infanzia del Cantone dei Grigioni (Legge sulle scuole dell’infanzia) del 17 maggio 1992 11
 
 1.
 
 Art. 11 Titolo marginale, nonché capoversi 1 e 2
 Requisiti di assunzione
-Può essere assunto come insegnante chi è in possesso di un diploma grigionese, di un diploma riconosciuto a livello
+1 Può essere assunto come insegnante chi è in possesso di un diploma grigionese, di un diploma riconosciuto a livello
+
 nazionale o di un permesso d’insegnamento rilasciato dall’Ufficio.
 2 Abrogato
 
-Legge per le scuole popolari del Cantone dei Grigioni (Legge scolastica) del 26 novembre 2000 7 (CSC 421.000)
+Legge per le scuole popolari del Cantone dei Grigioni (Legge scolastica) del 26 novembre 2000 12 (CSC 421.000)
 
 2.
 
 Art. 32 Titolo marginale, nonché capoversi 1 e 2
 Requisiti di assunzione
-1 Può essere assunto quale insegnante di scuola elementare chi è in possesso del diploma grigionese di insegnante, di
+1 Può essere assunto quale insegnante di scuola elementare chi è in possesso del diploma grigionese di insegnante,
 
-un diploma riconosciuto a livello nazionale o di un permesso d’insegnamento rilasciato dall’Ufficio.
+di un diploma riconosciuto a livello nazionale o di un permesso d’insegnamento rilasciato dall’Ufficio.
 2 Può essere assunto quale insegnante di classe ridotta, di scuola di avviamento pratico, di scuola secondaria e quale
 
 insegnante specializzato chi è in possesso di un diploma riconosciuto a livello nazionale o dal Governo o è in
@@ -384,7 +415,7 @@ Art.
 
 Abrogazione del diritto previgente
 
-Viene abrogata la legge sulla Scuola universitaria pedagogica del 27 settembre 1998 8 .
+Viene abrogata la legge sulla Scuola universitaria pedagogica del 27 settembre 1998 13 .
 Art.
 
 28
@@ -392,7 +423,7 @@ Art.
 Referendum ed entrata in vigore
 
 1 La presente legge è soggetta a referendum facoltativo.
-2 Il Governo stabilisce l'entrata in vigore 9 della presente legge.
+2 Il Governo stabilisce l'entrata in vigore 14 della presente legge.
 
 Note finali
 1
@@ -409,25 +440,50 @@ Pagina 1115
 
 4
 
-CSC 170.400
+Testo giusta art. 1 della legge sull'adeguamento di atti normativi all'Accordo intercantonale sul riconoscimento dei
+diplomi scolastici e professionali del 25 aprile 2006, AGS 2006, FUC 2006_1797; entrato in vigore il 1° gen. 2007.
 
 5
 
-CSC 427.205
+Ora legge sul personale, CSC 170.400, e legislazione derivata
 
 6
 
-CSC 420.500
+Testo giusta art. 1 della legge sull'adeguamento di atti normativi all'Accordo intercantonale sul riconoscimento dei
+diplomi scolastici e professionali del 25 aprile 2006, AGS 2006, FUC 2006_1797; entrato in vigore il 1° gen. 2007.
 
 7
 
-CSC 421.000
+Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3409; entrata in vigore il
+1° gen. 2007.
 
 8
 
-AGS 2000, 4627, AGS 2004, FUC 1567 e AGS 2005, FUC 2724
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3409; entrato in vigore il 1° gen.
+2007.
 
 9
 
-Il termine di referendum è scaduto inutilizzato il 23 mar. 2005. Posta in vigore il 1° gen 2006 con DG del 1° nov. 2005, ad
-eccezione dell'art. 23. L'art. 23 entra in vigore il 1° nov. 2005.
+Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3409; entrata in vigore il
+1° gen. 2007.
+
+10
+
+CSC 427.205
+
+11
+
+CSC 420.500
+
+12
+
+CSC 421.000
+
+13
+
+AGS 2000, 4627, AGS 2004, FUC 1567 e AGS 2005, FUC 2724
+
+14
+
+Il termine di referendum è scaduto inutilizzato il 23 mar. 2005. Posta in vigore il 1° gen 2006 con DG del 1° nov. 2005,
+ad eccezione dell'art. 23. L'art. 23 entra in vigore il 1° nov. 2005.
