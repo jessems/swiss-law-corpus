@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "641.1"
 title: "Staatsbeitragsgesetz"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/110422/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/110467/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20642"
 format: "pdf"
 ---
@@ -460,8 +460,8 @@ durch die Gemeinden des Laufentals)
 141.1
 
 Gesetz vom 5. 5. 80 über die politischen Rechte
-Art. 77c (Beiträge an den Versand von
-Werbematerial für Wahlen)
+Art. 77c [Art. 77d (vgl. BAG 94–67)] (Beiträge an
+den Versand von Werbematerial für Wahlen)
 
 151.21
 
@@ -492,11 +492,12 @@ Art. 63 (Beiträge an die Arbeitsgerichte)
 Dekret vom 9. 11. 71 über die Arbeitsgerichte
 Art. 57 (Beiträge an die Arbeitsgerichte)
 
-168.81
+168.11 [Fassung vom 28. 3. 2006]
 
-Dekret vom 6. 11. 73 über die Anwaltsgebühren
-Art. 17–19 (Entschädigung des amtlich bestellten
-Anwalts)
+Kantonales Anwaltsgesetz vom 28. März 2006
+(KAG)
+Art. 42 (Entschädigung der amtlich bestellten
+Anwältinnen und Anwälte)
 
 172.111
 
@@ -510,9 +511,9 @@ kleiner Gemeinden)
 Gesetz vom 6. 2. 80 über Inkassohilfe und
 Bevorschussung von Unterhaltsbeiträgen für
 Kinder
+
 Art. 12 (Beiträge an die Bevorschussung von
 Unterhaltsbeiträgen)
-
 215.326.2
 
 Gesetz vom 15. 11. 70 betreffend die
@@ -1091,7 +1092,7 @@ Wohnungswesen)
 Art. 3 (Massnahmen im allgemeinen)
 Art. 4 (Massnahmen im Einzelfall)
 
-854.12
+854.12 [gültig bis 31.12.1980]
 
 Dekret vom 7. 2. 78 (Dekret I)
 Art. 2/4 (Übernahme der rückzahlbaren
@@ -1110,7 +1111,7 @@ Dekret vom 11. 11. 80 (Dekret III)
 Art. 1/3 (Zinskostenbeiträge an die Gemeinden,
 die Land für den Wohnungsbau sichern)
 
-854.15
+854.15 [gültig bis 31.12.1992]
 
 Dekret vom 16. 11. 82 (Dekret IV)
 Art. 1 (Beiträge an neue Wohnbauten und an die
@@ -1441,3 +1442,5 @@ BAG 04–71, in Kraft am 1. 1. 2005
 über die Ausbildungsbeiträge, BAG 06–41 (Art. 26), in Kraft am 1. 8. 2006
 22.11.2005 G
 Notariatsgesetz, BAG 06–40 (Art. 63), in Kraft am 1. 7. 2006
+28.3.2006 G
+Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
