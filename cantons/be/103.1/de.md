@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "103.1"
 title: "Publikationsgesetz"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/129967/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/129979/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23114"
 format: "pdf"
 ---
@@ -125,31 +125,34 @@ ausserordentlicher Verhältnisse nicht möglich ist.
 besonders auf den Zeitpunkt des Inkrafttretens hin.
 3 Der Erlass ist sobald als möglich in der Bernischen Amtlichen Gesetzessammlung zu veröffentlichen.
 
-Art. 8
+Art. 8 [Fassung vom 20. 3. 2006]
 Form der Veröffentlichung
-Die ausserordentliche Veröffentlichung erfolgt durch
+Die ausserordentliche Veröffentlichung erfolgt
 a
 
-Presse, Radio und Fernsehen,
+über das Internet,
 
 b
 
-Plakatanschlag,
+durch Presse, Radio und Fernsehen,
 
 c
 
-Zustellung von Rundschreiben an die vom Erlass betroffenen Personen, sofern sie persönlich
-bestimmbar sind, oder
+durch Plakataushang,
 
 d
 
-Eröffnung zusammen mit einer Verfügung, die in Anwendung des Erlasses ergeht.
+durch Zustellung von Rundschreiben an die vom Erlass betroffenen Personen, sofern sie
+persönlich bestimmbar sind, oder
+
+e
+
+durch Eröffnung zusammen mit einer Verfügung, die in Anwendung des Erlasses ergeht.
 
 1.4 Einsichtnahme
 Art. 9
-1 Jede Person kann bei der Staatskanzlei, den Regierungsstatthalterämtern und den
+1 Jede Person kann bei der Staatskanzlei [Fassung vom 20. 3. 2006]
 
-Gemeindeschreibereien oder den von den Gemeinden bezeichneten Stellen
 a
 
 die Bernische Amtliche Gesetzessammlung einsehen;
@@ -159,9 +162,9 @@ b
 den Text der ausserordentlich veröffentlichten Erlasse, die in der Bernischen Amtlichen
 Gesetzessammlung noch nicht veröffentlicht sind, einsehen und beziehen.
 
-2 Jede Person kann bei der Staatskanzlei die vollständigen Texte der in der Form eines Verweises
+2 Jede Person kann die vollständigen Texte der in der Form eines Verweises veröffentlichten Erlasse bei
 
-veröffentlichten Erlasse einsehen.
+der im Verweis genannten Bezugsquelle einsehen und beziehen. [Fassung vom 20. 3. 2006]
 1.5 Wirkungen der Veröffentlichung
 Art. 10
 Wirkungen für den einzelnen
@@ -189,35 +192,19 @@ Art. 12
 Die in der Bernischen Amtlichen Gesetzessammlung veröffentlichten Erlasse werden auch als
 Sonderdrucke herausgegeben und können bei der Staatskanzlei bezogen werden.
 2. Amtsblätter
-Art. 13
+Art. 13 [Fassung vom 20. 3. 2006]
 Herausgabe
-1 Allgemeine staatliche Publikationsorgane sind für den deutschsprachigen Kantonsteil das Amtsblatt des
+1 Allgemeine kantonale Publikationsorgane sind für den deutschsprachigen Kantonsteil das «Amtsblatt
 
-Kantons Bern und für den französischsprachigen Teil das Feuille officielle du Jura bernois. Die beiden
-Blätter können vom Regierungsrat zusammengelegt werden.
-2 Die Amtsblätter werden im Auftrag der Staatskanzlei von einer privaten Unternehmung verlegt und
+des Kantons Bern» und für den französischsprachigen Teil das «Feuille officielle du Jura bernois». Die
+beiden Blätter können zusammengelegt werden.
+2 Die Amtsblätter werden von der Staatskanzlei herausgegeben. Sie kann Dritte damit beauftragen.
+3 Die Amtsblätter können in gedruckter, in elektronischer oder in beiden Formen herausgegeben werden.
+4 Erfolgt die Veröffentlichung in den beiden Formen, ist die gedruckte Ausgabe massgebend.
+5 Die Staatskanzlei übt die Aufsicht über die Amtsblätter aus.
+6 Der Regierungsrat regelt das Nähere durch Verordnung. Er erlässt insbesondere Vorschriften über die
 
-herausgegeben. Findet sich kein geeigneter Verleger, so gibt die Staatskanzlei die Amtsblätter heraus.
-3 Der Vergebungsvertrag bedarf zu seiner Gültigkeit der Genehmigung durch den Regierungsrat.
-4 Die Staatskanzlei übt die Aufsicht über die Amtsblätter aus.
-5 Der Regierungsrat regelt das Nähere in einer Verordnung. Er erlässt insbesondere Vorschriften über
-
-a
-
-das Verfahren und die Kriterien für die Vergebung,
-
-b
-
-die Voraussetzungen für die Verlängerung der Vergebung ohne öffentliche Ausschreibung,
-
-c
-
-die Erscheinungsweise und
-
-d
-
-den zulässigen Inhalt des nichtamtlichen Teils der Amtsblätter.
-
+Erscheinungsweise und den zulässigen Inhalt des nicht amtlichen Teils der Amtsblätter.
 Art. 14
 Inhalt
 1 Die besondere Gesetzgebung bestimmt, was veröffentlicht werden muss.
@@ -229,17 +216,7 @@ Wirkung
 Mit dem Tag der amtlichen Veröffentlichung gilt deren Inhalt als bekannt.
 Art. 16
 Einsichtnahme
-Jede Person kann einsehen
-a
-
-bei der Staatskanzlei sämtliche Ausgaben der Amtsblätter;
-
-b
-
-bei den Regierungsstatthalterämtern und den Gemeindeschreibereien oder den von den
-Gemeinden bezeichneten Stellen die Ausgaben des Amtsblattes des betreffenden Kantonsteils
-jeweils für das laufende und das vorangegangene Jahr.
-
+Jede Person kann die Amtsblätter bei der Staatskanzlei einsehen. [Fassung vom 20. 3. 2006]
 3. Amtsanzeiger
 Art. 17
 Herausgabe
@@ -251,10 +228,10 @@ Publikationsorgane in den Amtsbezirken.
 Zweck als Gemeindeverband, in einem öffentlichrechtlichen oder privatrechtlichen Vertragsverhältnis oder
 als juristische Person des Privatrechts zusammenschliessen und mit dem Verlag, Druck und Vertrieb eine
 private Unternehmung beauftragen.
-3 Die Amtsanzeiger erhalten die staatliche Anerkennung mit der Genehmigung der Satzungen ihrer
+3 Die Amtsanzeiger erhalten die Anerkennung durch den Kanton [Fassung vom 20. 3. 2006] mit der
 
-Trägerschaft oder der Verlagsverträge durch das Amt für Gemeinden und Raumordnung [Fassung vom 23.
-6. 1993].
+Genehmigung der Satzungen ihrer Trägerschaft oder der Verlagsverträge durch das Amt für Gemeinden
+und Raumordnung [Fassung vom 23. 6. 1993] .
 4 Das Amt für Gemeinden und Raumordnung [Fassung vom 23. 6. 1993] übt die Aufsicht über die
 
 Amtsanzeiger aus.
@@ -272,7 +249,7 @@ Verordnungen
 
 a
 
-die Voraussetzungen der staatlichen Anerkennung,
+die Voraussetzungen der Anerkennung durch den Kanton, [Fassung vom 20. 3. 2006]
 
 b
 
@@ -315,25 +292,35 @@ Erlasse werden in gleicher Weise in die Bernische Systematische Gesetzessammlung
 3 Die Bernische Systematische Gesetzessammlung wird jährlich mehrmals auf bestimmte Stichtage
 
 nachgeführt. Der Regierungsrat kann für Erlasse von kurzer Geltungsdauer von der Nachführung absehen.
-
 4 Die Bernische Systematische Gesetzessammlung wird in beiden Amtssprachen herausgegeben.
 
 Art. 21
 Einsichtnahme
-Jede Person kann bei der Staatskanzlei und den Regierungsstatthalterämtern die Bernische
-Systematische Gesetzessammlung einsehen.
+Jede Person kann die Bernische Systematische Gesetzessammlung bei der Staatskanzlei einsehen.
+[Fassung vom 20. 3. 2006]
+
 5. Register zu den Gesetzessammlungen
 Art. 22
+
 Die in der Bernischen Amtlichen Gesetzessammlung und in der Bernischen Systematischen
 Gesetzessammlung enthaltenen Erlasse werden jährlich je in einem Register zusammengefasst. Die
 Register enthalten ein Stichwortverzeichnis.
-6. Elektronische Datenverarbeitung
-Art. 23
-1 Die Staatskanzlei kann die Gesetzessammlungen und Register alleine oder in Zusammenarbeit mit
+6. Veröffentlichung in gedruckter und in elektronischer Form [Titel Fassung vom 20. 3. 2006]
+Art. 23 [Fassung vom 20. 3. 2006]
+Form der Veröffentlichung der BAG und der BSG
+1 Die Bernische Amtliche Gesetzessammlung und die Bernische Systematische Gesetzessammlung
 
-Dritten auf elektronischen Datenträgern herausgeben.
-2 Massgeblich ist immer die in der Bernischen Amtlichen Gesetzessammlung gedruckte Fassung.
+sowie die Register werden in gedruckter und in elektronischer Form veröffentlicht.
+2 Bei Texten, die in Form eines Verweises veröffentlicht werden, kann sich die Veröffentlichung der
 
+vollständigen Fassung auf die gedruckte Form beschränken.
+3 Massgebend ist die gedruckte Ausgabe der Bernischen Amtlichen Gesetzessammlung.
+
+Art. 23a [Eingefügt am 20. 3. 2006]
+Kostenlose Einsichtnahme
+Die Einsichtnahme in die Bernische Amtliche Gesetzessammlung, in die Bernische Systematische
+Gesetzessammlung und in die Amtsblätter sowie die Konsultation dieser Veröffentlichungen sind
+kostenlos.
 7. Bereinigung und Berichtigung
 7.1 Materielle Bereinigung
 Art. 24
@@ -341,48 +328,34 @@ Gesetze und Dekrete, die vor dem 1. Januar 1941 erlassen worden und nicht in die
 amtlichen Sammlung der Gesetze, Dekrete und Verordnungen des Kantons Bern aufgenommen worden
 sind, werden aufgehoben.
 7.2 Redaktionelle Berichtigung
-Art. 25
+Art. 25 [Fassung vom 20. 3. 2006]
 Gesetze und Dekrete
-1. Vor der Veröffentlichung
 1 Werden in einem Gesetz oder Dekret nach der Schlussabstimmung im Grossen Rat sinnstörende
 
-Versehen festgestellt, kann die Redaktionskommission bis zur Veröffentlichung in der Bernischen
-Amtlichen Gesetzessammlung die gebotenen Berichtigungen anordnen.
-2 Die Berichtigungen sind in den Gesetzessammlungen kenntlich zu machen.
+Versehen festgestellt, kann die Redaktionskommission die gebotenen Berichtigungen anordnen.
+2 Wird die Berichtigung vor der Veröffentlichung des entsprechenden Erlasses in der Bernischen
 
+Amtlichen Gesetzessammlung beschlossen, sind die Korrekturen in den bernischen Gesetzessammlungen
+zu kennzeichnen.
+3 Wird die Berichtigung nach der Veröffentlichung des Erlasses beschlossen, wird sie in die Bernische
+
+Amtliche Gesetzessammlung aufgenommen und tritt am ersten Tag des Monats nach ihrer
+Veröffentlichung in Kraft.
 Art. 26
-2. Nach der Veröffentlichung
-1 Die nach der Veröffentlichung in der Bernischen Amtlichen Gesetzessammlung entdeckten
-
-sinnstörenden Versehen werden in einem abgekürzten Gesetzgebungsverfahren behoben.
-2 Die Redaktionskommission stellt dem Grossen Rat nach Anhörung des Regierungsrates und der
-
-Präsidentin oder des Präsidenten der vorberatenden Kommission, soweit diese oder dieser noch dem
-Grossen Rat angehört, einen schriftlichen und begründeten Antrag.
-3 Der Grosse Rat behandelt das Geschäft ohne Verzug und ohne vorgängige Beratung durch eine
-
-besondere Kommission.
-4 Die vom Grossen Rat beschlossene Bereinigung unterliegt, soweit ein Gesetz betreffend, dem
-
-fakultativen Referendum. Sie tritt fünf Tage nach der Veröffentlichung in der Bernischen Amtlichen
-Gesetzessammlung in Kraft.
+... [Aufgehoben am 20. 3. 2006]
 Art. 27
 Erlasse gemäss Artikel 2 Buchstabe d und e
 1 Sinnstörende Versehen in Erlassen gemäss Artikel 2 Buchstabe d und e werden durch Beschluss der
 
 erlassenden Behörde behoben.
-
 2 Erfolgt die Berichtigung nach Veröffentlichung des Erlasses, so ist der bereinigte Text ebenfalls in der
 
 Bernischen Amtlichen Gesetzessammlung zu veröffentlichen.
 8. Einsichtnahme nach Bundesrecht
-Art. 28
-1 Jede Person kann bei der Staatskanzlei und den Regierungsstatthalterämtern die Amtliche und die
+Art. 28 [Fassung vom 20. 3. 2006]
+Jede Person kann die Amtliche und die Systematische Sammlung des Bundesrechts sowie das
+Bundesblatt bei der Staatskanzlei kostenlos einsehen.
 
-Systematische Sammlung des Bundesrechts einsehen.
-2 Ort und Umfang der Einsichtnahme in weitere Rechtssammlungen und Dokumente nach den
-
-bundesrechtlichen Publikationsvorschriften regelt der Regierungsrat in einer Verordnung.
 9. Vollzugs-, Übergangs- und Schlussbestimmungen
 9.1 Vollzug
 Art. 29
@@ -430,7 +403,6 @@ Gesetzessammlung wird aufgehoben.
 Art. 34
 Inkrafttreten
 Dieses Gesetz tritt am 1. Januar 1994 in Kraft.
-
 Bern, 18. Januar 1993
 Im Namen des Grossen Rates
 Die Präsidentin: Zbinden
@@ -438,8 +410,11 @@ Der Vizestaatsschreiber: Krähenbühl
 Anhang
 18.1.1993 G
 GS 1993/114, in Kraft am 1. 1. 1994
+
 Änderungen
 23.6.1993 G
 GS 1993/425, in Kraft am 1. 1. 1994
 16.9.2004 G
 Personalgesetz, BAG 05–45 (Art. 117), in Kraft am 1. 7. 2005
+20.3.2006 G
+BAG 06–105, in Kraft am 1. 1. 2007
