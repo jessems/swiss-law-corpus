@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "310.100"
 title: "Anwaltsgesetz"
 lang: "rm"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/48578/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48588/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9167"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ cirquitala sco mediatura u davant il president cirquital sco mediatur ubain en p
 inscrit en il register chantunal da las advocatas e dals advocats u giudair la libra circulaziun tenor la LLCA 4 .
 2 La represchentanza en dispitas da taglia e d'assicuranzas socialas sco er davant la derschadra singula u davant il
 
-derschader singul en chaussas da scussiun e da concurs è excepida da quai.
+derschader singul en chaussas da scussiun e da concurs è exceptada da quai.
 Art.
 
 4
@@ -119,13 +119,13 @@ expressivamain in'autra instanza sco cumpetenta.
 
 Art.
 
-7
+7 7
 
 Procedura, meds legals
 
-1 Uschenavant che questa lescha na cuntegna naginas disposiziuns spezialas, vala la lescha davart la procedura en
+1 Uschenavant che questa lescha na cuntegna naginas disposiziuns spezialas, vala la lescha davart la giurisdicziun
 
-fatgs administrativs e constituziunals confurm al senn.
+administrativa 8 confurm al senn.
 2 Cunter decisiuns da la cumissiun da surveglianza po vegnir fatg recurs tar la dretgira administrativa. Exceptadas èn
 
 decisiuns davart la valitaziun da l'examen d'advocatas e d'advocats.
@@ -137,7 +137,7 @@ La patenta d'advocata u d'advocat
 
 Permissiun da praticum
 
-1 A praticantas giuridicas ed a praticants giuridics che adempleschan las premissas en il senn da l'artitgel 10 litera a e b
+1 A praticantas giuridicas ed a praticants giuridics che adempleschan las premissas en il senn da l'artitgel 10 literas a e b
 
 da questa lescha e che stattan sut la surveglianza d'ina advocata u d'in advocat inscrit en il register da las advocatas e
 dals advocats po la cumissiun da surveglianza conceder – suenter ina pratica da dus mais – ina permissiun per sa
@@ -178,7 +178,7 @@ possedan il dretg da burgais svizzer u la permissiun da domicil svizra;
 b)
 
 cumprovan las premissas professiunalas e persunalas che pon vegnir ademplidas en quest mument tenor la
-LLCA 7 ; e
+LLCA 9 ; e
 
 c)
 
@@ -208,7 +208,7 @@ Inscripziun
 
 a)
 
-cumprova che las premissas professiunalas e persunalas tenor la LLCA 8 èn avant maun;
+cumprova che las premissas professiunalas e persunalas tenor la LLCA 10 èn avant maun;
 
 b)
 
@@ -231,7 +231,7 @@ Applicaziun
 
 1 Areguard lur activitad d'advocata u d'advocat valan per advocatas e per advocats, independentamain da lur inscripziun
 
-en il register da las advocatas e dals advocats, las disposiziuns da la LLCA 9 davart las reglas da la professiun e davart
+en il register da las advocatas e dals advocats, las disposiziuns da la LLCA 11 davart las reglas da la professiun e davart
 il secret professiunal. Er independentamain da lur inscripziun èn ellas ed els suttamess a la surveglianza ed a la
 pussanza disciplinara da la cumissiun da surveglianza.
 2 In'activitad d'advocata u d'advocat vegn exequida da quella persuna che dispona d'ina patenta d'advocata u d'advocat
@@ -286,7 +286,7 @@ Art.
 
 Inscripziun en il register chantunal da las advocatas e dals advocats
 
-La cumissiun da surveglianza fixescha en il cas singul il cuntegn da l'examen da qualificaziun tenor la LLCA 10 e dal
+La cumissiun da surveglianza fixescha en il cas singul il cuntegn da l'examen da qualificaziun tenor la LLCA 12 e dal
 discurs per examinar las cumpetenzas professiunalas tenor la LLCA. Las disposiziuns dal reglament d'examen valan
 confurm al senn.
 VIII.
@@ -329,19 +329,18 @@ Art.
 Midada dal dretg vertent
 
 Ils relaschs qua sutvart vegnan midads sco suonda:
-Lescha constituziunala da las dretgiras 11
-
 1.
 
+Lescha constituziunala da las dretgiras
 Art. 36 fin 41
-abolì
-Procedura civila dal chantun Grischun 12
+abolids
+Procedura civila dal chantun Grischun 13
 
 2.
 
 Art. 23
 abolì
-Lescha davart la procedura penala 13
+Lescha davart la procedura penala 14
 
 3.
 
@@ -355,13 +354,13 @@ Art. 129 al. 1 frasa 2
 abolì
 Art. 167 al. 1 frasa 2
 abolì
-Lescha davart la giurisdicziun administrativa en il chantun Grischun 14
+Lescha davart la giurisdicziun administrativa en il chantun Grischun 15
 
 4.
 
 Art. 22
 abolì
-Lescha davart la procedura en fatgs administrativs e constituziunals 15
+Lescha davart la procedura en fatgs administrativs e constituziunals 16
 
 5.
 
@@ -383,7 +382,7 @@ Art.
 Referendum, entrada en vigur
 
 1 Questa lescha è suttamessa al referendum facultativ.
-2 La regenza fixescha il termin da l'entrada en vigur 16 da questa lescha.
+2 La regenza fixescha il termin da l'entrada en vigur 17 da questa lescha.
 
 annotaziun finala
 1
@@ -412,11 +411,12 @@ CS 935.61
 
 7
 
-CS 935.61
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3313; entrà en vigur il
+1. da schaner 2007
 
 8
 
-CS 935.61
+DG 370.100
 
 9
 
@@ -428,25 +428,29 @@ CS 935.61
 
 11
 
-BR 310.000
+CS 935.61
 
 12
 
-BR 320.000
+CS 935.61
 
 13
 
-BR 350.000
+DG 320.000
 
 14
 
-BR 370.100
+DG 350.000
 
 15
 
-BR 370.500
+DG 370.100
 
 16
+
+DG 370.500
+
+17
 
 il termin da referendum è scadì ils 24 da matg 2006; messa en vigur cun CR dals 20 da zercladur 2006 per il 1. da
 fanadur 2006

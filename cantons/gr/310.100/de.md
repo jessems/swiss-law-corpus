@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "310.100"
 title: "Anwaltsgesetz"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/48578/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48588/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9167"
 format: "pdf"
 ---
@@ -62,11 +62,12 @@ II.
 
 Aufsicht
 
-Aufsichtskommission
-1. Wahl, Zusammensetzung, Entschädigung
 Art.
 
 5
+
+Aufsichtskommission
+1. Wahl, Zusammensetzung, Entschädigung
 
 1 Kantonsgericht und Verwaltungsgericht wählen gemeinsam für eine Amtsdauer von vier Jahren eine
 
@@ -98,8 +99,8 @@ Sie führt das Anwaltsregister und die öffentliche Liste der Angehörigen von M
 c)
 
 Sie entscheidet über die Zulassung zur Anwaltsprüfung, führt die Anwaltsprüfungen durch und erteilt das
-Anwaltspatent und die Praktikumsbewilligung;
 
+Anwaltspatent und die Praktikumsbewilligung;
 d)
 
 Sie entscheidet über die Entbindung vom Berufsgeheimnis;
@@ -113,14 +114,12 @@ zuständig erklärt.
 
 Art.
 
-7
+7 7
 
 Verfahren, Rechtsmittel
 
-1 Soweit dieses Gesetz keine besonderen Bestimmungen enthält, gilt das Gesetz über das Verfahren in Verwaltungs-
-
-und Verfassungssachen sinngemäss.
-2 Entscheide der Aufsichtskommission können mit Rekurs an das Verwaltungsgericht weitergezogen werden.
+1 Soweit dieses Gesetz keine besonderen Bestimmungen enthält, gilt das Verwaltungsrechtspflegegesetz 8 sinngemäss.
+2 Entscheide der Aufsichtskommission können mit Beschwerde an das Verwaltungsgericht weitergezogen werden.
 
 Ausgenommen sind Entscheide über die Bewertung der Anwaltsprüfung.
 III.
@@ -170,7 +169,7 @@ das schweizerische Bürgerrecht oder die schweizerische Niederlassungsbewilligun
 
 b)
 
-die zu diesem Zeitpunkt erfüllbaren fachlichen und persönlichen Voraussetzungen gemäss BGFA 7 nachweisen
+die zu diesem Zeitpunkt erfüllbaren fachlichen und persönlichen Voraussetzungen gemäss BGFA 9 nachweisen
 und
 
 c)
@@ -198,7 +197,7 @@ Eintragung
 
 a)
 
-das Vorhandensein der fachlichen und persönlichen Voraussetzungen gemäss BGFA 8 nachweist;
+das Vorhandensein der fachlichen und persönlichen Voraussetzungen gemäss BGFA 10 nachweist;
 
 b)
 
@@ -221,7 +220,7 @@ Geltung
 
 1 Für Anwältinnen und Anwälte gelten hinsichtlich der anwaltlichen Tätigkeit unabhängig von ihrer Eintragung im
 
-Anwaltsregister die Bestimmungen des BGFA 9 über die Berufsregeln und das Berufsgeheimnis. Sie unterstehen
+Anwaltsregister die Bestimmungen des BGFA 11 über die Berufsregeln und das Berufsgeheimnis. Sie unterstehen
 ebenfalls unabhängig von ihrer Eintragung der Aufsicht und der Disziplinargewalt der Aufsichtskommission.
 2 Eine anwaltliche Tätigkeit übt aus, wer über ein Anwaltspatent verfügt und Personen vor Gericht, anderen Behörden
 
@@ -274,7 +273,7 @@ Art.
 
 Eintragung in das kantonale Anwaltsregister
 
-Die Aufsichtskommission bestimmt im Einzelfall den Inhalt der Eignungsprüfung gemäss BGFA 10 und des Gesprächs
+Die Aufsichtskommission bestimmt im Einzelfall den Inhalt der Eignungsprüfung gemäss BGFA 12 und des Gesprächs
 zur Prüfung der beruflichen Fähigkeiten gemäss BGFA. Die Bestimmungen des Prüfungsreglementes gelten
 sinngemäss.
 VIII.
@@ -313,40 +312,41 @@ Art.
 Änderung bisherigen Rechts
 
 Die nachfolgenden Erlasse werden wie folgt geändert:
-Gerichtsverfassungsgesetz 11
 
 1.
 
+Gerichtsverfassungsgesetz
+
 Art. 36 bis 41
 Aufgehoben
-Zivilprozessordnung des Kantons Graubünden 12
+Zivilprozessordnung des Kantons Graubünden 13
 
 2.
 
 Art. 23
 Aufgehoben
-Gesetz über die Strafrechtspflege 13
+Gesetz über die Strafrechtspflege 14
 
 3.
 
 Art. 76a Abs. 3
 Aufgehoben
 Art. 102 Abs. 2
-Als amtliche Verteidiger können nur Anwältinnen oder Anwälte, welche im kantonalen Anwaltsregister eingetragen
-sind oder Freizügigkeit nach dem BGFA geniessen sowie deren Rechtspraktikantinnen und Rechtspraktikanten
-bestellt werden. Die freigewählten Verteidiger müssen handlungsfähig sein, in bürgerlichen Ehren und Rechten
-stehen und einen guten Leumund geniessen.
+Als amtliche Verteidiger können nur Anwältinnen oder Anwälte, welche im kantonalen Anwaltsregister eingetragen sind
+oder Freizügigkeit nach dem BGFA geniessen sowie deren Rechtspraktikantinnen und Rechtspraktikanten bestellt
+werden. Die freigewählten Verteidiger müssen handlungsfähig sein, in bürgerlichen Ehren und Rechten stehen und
+einen guten Leumund geniessen.
 Art. 129 Abs. 1 Satz 2
 Aufgehoben
 Art. 167 Abs. 1 Satz 2
 Aufgehoben
-Gesetz über die Verwaltungsgerichtsbarkeit im Kanton Graubünden 14
+Gesetz über die Verwaltungsgerichtsbarkeit im Kanton Graubünden 15
 
 4.
 
 Art. 22
 Aufgehoben
-Gesetz über das Verfahren in Verwaltungs- und Verfassungssachen 15
+Gesetz über das Verfahren in Verwaltungs- und Verfassungssachen 16
 
 5.
 
@@ -367,7 +367,7 @@ Art.
 Referendum, In-Kraft-Treten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 16 dieses Gesetzes.
+2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 17 dieses Gesetzes.
 
 Endnoten
 1
@@ -396,11 +396,12 @@ SR 935.61
 
 7
 
-SR 935.61
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3313, am 1. Januar 2007
+in Kraft getreten.
 
 8
 
-SR 935.61
+BR 370.100
 
 9
 
@@ -412,24 +413,28 @@ SR 935.61
 
 11
 
-BR 310.000
+SR 935.61
 
 12
 
-BR 320.000
+SR 935.61
 
 13
 
-BR 350.000
+BR 320.000
 
 14
 
-BR 370.100
+BR 350.000
 
 15
 
-BR 370.500
+BR 370.100
 
 16
+
+BR 370.500
+
+17
 
 Die Referendumsfrist ist am 24. Mai 2006 abgelaufen. Mit RB vom 20. Juni 2006 auf den 1. Juli 2006 in Kraft gesetzt.

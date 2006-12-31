@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "310.100"
 title: "Anwaltsgesetz"
 lang: "it"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/48578/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48588/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9167"
 format: "pdf"
 ---
@@ -112,13 +112,13 @@ un'altra autorità.
 
 Art.
 
-7
+7 7
 
 Procedura, rimedi giuridici
 
-1 Se la presente legge non prevede disposizioni particolari, si applica per analogia la legge sulla procedura nelle pratiche
+1 Se la presente legge non prevede disposizioni particolari, si applica per analogia la legge sulla giustizia
 
-amministrative e costituzionali.
+amministrativa 8 .
 2 Decisioni della Commissione di vigilanza possono essere impugnate mediante ricorso al Tribunale amministrativo.
 
 Fanno eccezione le decisioni sulla valutazione dell'esame di avvocatura.
@@ -168,7 +168,7 @@ possiede la cittadinanza svizzera o un permesso di domicilio;
 
 b)
 
-comprova di disporre delle condizioni di formazione e personali secondo la LLCA 7 che può soddisfare a quel
+comprova di disporre delle condizioni di formazione e personali secondo la LLCA 9 che può soddisfare a quel
 momento e
 
 c)
@@ -196,7 +196,7 @@ Iscrizione
 
 a)
 
-comprova di disporre delle condizioni di formazione e personali secondo la LLCA 8 ;
+comprova di disporre delle condizioni di formazione e personali secondo la LLCA 10 ;
 
 b)
 
@@ -218,7 +218,7 @@ Regole professionali e vigilanza disciplinare
 
 Applicazione
 
-1 Per quanto riguarda l'attività di avvocato, per gli avvocati fanno stato le disposizioni della LLCA 9 sulle regole
+1 Per quanto riguarda l'attività di avvocato, per gli avvocati fanno stato le disposizioni della LLCA 11 sulle regole
 
 professionali e sul segreto professionale, indipendentemente dalla loro iscrizione nel registro degli avvocati. Essi
 sottostanno, sempre indipendentemente dalla loro iscrizione, alla vigilanza e al potere disciplinare della Commissione di
@@ -272,7 +272,7 @@ Art.
 
 Iscrizione nel registro cantonale degli avvocati
 
-La Commissione di vigilanza stabilisce, nel singolo caso, il contenuto dell'esame attitudinale secondo la LLCA 10 e del
+La Commissione di vigilanza stabilisce, nel singolo caso, il contenuto dell'esame attitudinale secondo la LLCA 12 e del
 colloquio di verifica delle competenze professionali secondo la LLCA. Si applicano per analogia le disposizioni del
 regolamento d'esame.
 VIII.
@@ -304,6 +304,7 @@ Atti normativi di esecuzione
 
 Il Governo emana le necessarie disposizioni esecutive e, su richiesta della Commissione di vigilanza, un regolamento
 d'esame.
+
 Art.
 
 20
@@ -311,19 +312,19 @@ Art.
 Modifica del diritto previgente
 
 I seguenti atti normativi vengono modificati come segue:
-Legge statutaria sui tribunali 11
-
 1.
 
-Art. 36 - 41
+Legge statutaria sui tribunali
+
+Art. 36–41
 Abrogati
-Codice di procedura civile del Cantone dei Grigioni 12
+Codice di procedura civile del Cantone dei Grigioni 13
 
 2.
 
 Art. 23
 Abrogato
-Legge sulla giustizia penale 13
+Legge sulla giustizia penale 14
 
 3.
 
@@ -337,13 +338,13 @@ Art. 129 cpv. 1 frase 2
 Abrogata
 Art. 167 cpv. 1 frase 2
 Abrogata
-Legge sulla giustizia amministrativa nel Cantone dei Grigioni 14
+Legge sulla giustizia amministrativa nel Cantone dei Grigioni 15
 
 4.
 
 Art. 22
 Abrogato
-Legge sulla procedura nelle pratiche amministrative e costituzionali 15
+Legge sulla procedura nelle pratiche amministrative e costituzionali 16
 
 5.
 
@@ -365,7 +366,7 @@ Art.
 Referendum, entrata in vigore
 
 1 La presente legge è soggetta a referendum facoltativo.
-2 Il Governo stabilisce l'entrata in vigore 16 della presente legge.
+2 Il Governo stabilisce l'entrata in vigore 17 della presente legge.
 
 Note finali
 1
@@ -394,11 +395,12 @@ RS 935.61
 
 7
 
-RS 935.61
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3407; entrato in vigore il 1° gen.
+2007
 
 8
 
-RS 935.61
+CSC 370.100
 
 9
 
@@ -410,24 +412,28 @@ RS 935.61
 
 11
 
-CSC 310.000
+RS 935.61
 
 12
 
-CSC 320.000
+RS 935.61
 
 13
 
-CSC 350.000
+CSC 320.000
 
 14
 
-CSC 370.100
+CSC 350.000
 
 15
 
-CSC 370.500
+CSC 370.100
 
 16
 
-Il termine di referendum è scaduto il 24 mag. 2006. Posta in vigore il 1° lug. 2006 con DG del 20 giu. 2006.
+CSC 370.500
+
+17
+
+Il termine di referendum è scaduto il 24 mag. 2006. Posta in vigore il 1° lug. 2006 con DG del 20 giu. 2006
