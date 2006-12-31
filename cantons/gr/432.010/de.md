@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "432.010"
 title: "Verordnung zum Gesetz über Ausbildungsstätten im Gesundheits- und Sozialwesen"
 lang: "de"
-version: "2004-12-01"
-source: "https://www.lexfind.ch/tolv/46523/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46527/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8723"
 format: "pdf"
 ---
@@ -33,7 +33,7 @@ ein fachlich qualifizierter Unterricht ist gewährleistet;
 
 c)
 
-das Rekurswesen ist in einem Reglement der Schule festgelegt;
+2 das Beschwerdewesen ist in einem Reglement der Schule festgelegt;
 
 d)
 
@@ -145,7 +145,7 @@ BETRIEBS- UND RECHNUNGSFÜHRUNG
 Vorbereitung personalrechtlicher Entscheide
 
 Verfügungen und Beschlüsse personalrechtlicher Natur im Sinne von Artikel 63 der Verordnung über das
-Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden 2 werden durch das Bildungszentrum vorbereitet.
+Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden 3 werden durch das Bildungszentrum vorbereitet.
 Art.
 
 8
@@ -349,24 +349,18 @@ Die nachfolgenden Erlasse werden wie folgt geändert:
 1.
 
 Beschluss betreffend Zuweisung von Sachgebieten an die Departemente vom 15. Dezember 1986 (BR 170.325)
-
-Art.
-
-1 Ziff. II 3a7
-
+Art. 1 Ziff. II 3a7
 Aufgehoben
+
 2.
 
 Reglement über die Arbeitszeit der Mitarbeitenden des Kantons Graubünden (Arbeitszeitreglement, AzR, BR
 170.415)
-
-Art.
-
-1 Abs. 2
-
+Art. 1 Abs. 2
 Die kantonalen Gerichte, die Verwaltungskommission der Sozialversicherungsanstalt des Kantons Graubünden, der
-Gebäudeversicherungsanstalt und der Elementarschadenskasse sowie der Schulrat des Bildungszentrums Gesundheit
-und Soziales können für ihre Mitarbeitenden andere gleichwertige Regelungen treffen.
+Gebäudeversicherungsanstalt und der Elementarschadenskasse sowie der Schulrat des Bildungszentrums
+Gesundheit und Soziales können für ihre Mitarbeitenden andere gleichwertige Regelungen treffen.
+
 Art.
 
 24
@@ -381,4 +375,9 @@ BR 432.000
 
 2
 
-BR 170.400
+Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen an das
+Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5027; am 1. Januar 2007 in Kraft getreten.
+
+3
+
+Nunmehr Art. 65 und 59 des Personalgesetzes, BR 170.400

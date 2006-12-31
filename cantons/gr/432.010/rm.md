@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "432.010"
 title: "Verordnung zum Gesetz über Ausbildungsstätten im Gesundheits- und Sozialwesen"
 lang: "rm"
-version: "2004-12-01"
-source: "https://www.lexfind.ch/tolv/46523/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46527/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8723"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Art.
 Disposiziuns generalas
 1
 
-Renconuschientscha da lieus da scolaziun
+Renconuschien-tscha da lieus da scolaziun
 
 1 La regenza po renconuscher in lieu da scolaziun cun ils studis che vegnan purschids da quel, sche las suandantas
 
@@ -33,11 +33,11 @@ ina instrucziun professiunalmain qualifitgada è garantida;
 
 c)
 
-ils fatgs da recurs èn statuids en in reglament da la scola;
+2 ils fatgs da recurs èn statuids en in reglament da la scola;
 
 d)
 
-las relaziuns finanzialas vegnan cumprovadas en moda cumpletta e transparenta tenor princips commercials
+las relaziuns finanzialas vegnan cumprovadas en moda cumpletta e transparenta tenor princips commerzials
 renconuschids e vegnan controlladas d'in post da revisiun independent;
 
 e)
@@ -51,7 +51,7 @@ Art.
 
 2
 
-Renconuschientscha da studis
+Renconuschien-tscha da studis
 1. princip
 
 1 La regenza po renconuscher da nov singuls studis d'in lieu da scolaziun renconuschì u proponer lur
@@ -127,7 +127,7 @@ Elecziun dal cussegl da scola e dal post da revisiun
 
 1 Per eleger il cussegl da scola vegnan applitgadas confurm al senn las disposiziuns davart l'elecziun da collavuraturas e
 
-da collavuraturs en uffizi accessori dal chantun Grischun. La regenza fixescha l'indemnisaziun da las commembras e
+da collavuraturs en uffizi accessoric dal chantun Grischun. La regenza fixescha l'indemnisaziun da las commembras e
 dals commembers dal cussegl da scola.
 2 Il post da revisiun po vegnir elegì ed incumbensà a temp limità u illimità.
 
@@ -140,7 +140,7 @@ GESTIUN E CONTABILITAD
 Preparaziun da decisiuns davart il dretg dal persunal
 
 Disposiziuns e decisiuns da natira dal dretg dal persunal en il senn da l'artitgel 63 da l'ordinaziun davart la relaziun da
-lavur da las collavuraturas e dals collavuraturs dal chantun Grischun 2 vegnan preparadas dal center da furmaziun.
+lavur da las collavuraturas e dals collavuraturs dal chantun Grischun 3 vegnan preparadas dal center da furmaziun.
 Art.
 
 8
@@ -168,7 +168,7 @@ concernent l'amortisaziun da la facultad administrativa.
 materialas.
 3 Activaziuns èn admissiblas mo per las expensas d'investiziun e mo en il rom dal preventiv approvà. Acquisiziuns sut
 
-200 000 francs no ston betg vegnir activadas.
+200 000 francs na ston betg vegnir activadas.
 Art.
 
 10
@@ -202,7 +202,7 @@ Surplis d'expensas e dal retgav
 
 1 In surpli d'expensas che vegn chaschunà da custs betg renconuschids u da perditas da las entradas sto vegnir
 
-transposrtà en la bilantscha uschenavant ch'el na po betg vegnir cuvrì da l'agen chapital.
+transportà en la bilantscha uschenavant ch'el na po betg vegnir cuvrì da l'agen chapital.
 2 In surpli dal retgav sto vegnir transportà en la bilantscha e vegnir duvrà per cuvrir ils surplis d'expensas.
 
 Art.
@@ -214,7 +214,7 @@ Emprest ed investiziun da chapital ester
 1 L'administraziun da finanzas e da liquiditad sto vegnir fatga tenor criteris economics.
 2 Il center da furmaziun è liber en la tscherna dals instituts da finanzas. Avant ch'emprestar chapital ester ed avant che
 
-investir meds sto el consultar l'administraziun chantunala da finanzas.
+investir meds finanzials sto el consultar l'administraziun chantunala da finanzas.
 3 Il chantun po conceder al center da furmaziun emprests da daners per finanziar investiziuns materialas. Ils emprests da
 
 daners ston vegnir tschainsids tenor las cundiziuns dal martgà e pajads enavos en la dimensiun d'amortisaziuns da las
@@ -253,8 +253,8 @@ CONTRIBUZIUN CHANTUNALA E QUINT ANNUAL
 
 Calculaziun da la contribuziun
 
-1 La fixaziun da la contribuziun chantunala succeda tras l'uffizi fin mez avrigl da l'onn suandant.
-2 La contribuziun chantunala cuvra il deficit da gestiun imputabel a tschient pertschient.
+1 La fixaziun da la contribuziun chantunala vegn fatga da l'uffizi fin mez avrigl da l'onn suandant.
+2 La contribuziun chantunala cuvra il deficit da gestiun imputabel a 100 pertschient.
 3 Imputablas èn unicamain las expensas che sa dattan da l'organisaziun adequata ed economica dal manaschi e che
 
 stattan en in connex direct cun l'adempliment da l'incarica da prestaziun.
@@ -267,10 +267,10 @@ Registraziun da la contribuziun
 1 En il quint annual dal chantun duai sche pussaivel vegnir cumpigliada l'entira contribuziun da gestiun per l'onn current
 
 respectiv.
-2 Sche pajaments parzials pli pitschens èn necessaris pervi d'in basegn da liquiditad pli pitschen dal center da furmaziun
+2 Sche pajaments parzials pli pitschens èn necessaris pervia d'in basegn da liquiditad pli pitschen dal center da
 
-fin la fin da l'onn en cumparegliaziun cun l'eventuala contribuziun da gestiun, sto la differenza vegnir messa a quint
-transitoriamain al quint dal chantun en il rom dal credit deliberà.
+furmaziun fin la fin da l'onn en cumparegliaziun cun l'eventuala contribuziun da gestiun, sto la differenza vegnir messa a
+quint transitoricamain al quint dal chantun en il rom dal credit deliberà.
 3 Il center da furmaziun sto communitgar la bilantscha presumptiva fin il pli tard la fin da schaner da l'onn suandant.
 
 Art.
@@ -324,7 +324,7 @@ Art.
 
 22
 
-Contribuziuns d'enfin uss
+Contribuziuns da fin ussa
 
 1 Lieus da scolaziun, als quals il chantun paja gia contribuziuns, vegnan subvenziunads dal chantun tenor las
 
@@ -373,4 +373,9 @@ DG 432.000
 
 2
 
-DG 170.400
+versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun
+administrativa; CUL 2006, FUC 2006_5027; entrà en vigur il 1. da schaner 2007; vala mo per il text tudestg
+
+3
+
+ussa art. 65 e 59 da la lescha dal persunal, DG 170.400
