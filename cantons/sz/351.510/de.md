@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "351.510"
 title: "Verordnung betreffend Aufstellung und Betrieb von Dampfkesseln und Dampfgefässen"
 lang: "de"
-version: "1974-06-06"
-source: "https://www.lexfind.ch/tolv/84376/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/84377/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17079"
 format: "pdf-layout"
 ---
@@ -75,16 +75,18 @@ Der Schweizerische Verein von Dampfkesselbesitzern legt dem Regierungsrat Rechen
 
 <sup>2</sup> Das Nähere wird zwischen dem Regierungsrat und dem Schweizerischen Verein von Dampfkesselbesitzern vereinbart.
 
-###### § 13 Strafbestimmungen
+###### § 13[^4] Strafbestimmungen
 
-Übertretungen dieser Verordnung unterliegen einer Busse von Fr. 5.- bis Fr. 500.-, welche im Sinne der Verordnung über Verhängung von Geldbussen vom Gemeindepräsidenten ausgefällt wird.
+Übertretungen dieser Verordnung können mit Busse bis zu Fr. 500.-- bestraft werden.
 
 ###### § 14 Inkrafttreten der Verordnung
 
-Diese Verordnung tritt mit der Veröffentlichung im Amtsblatt in Kraft. Die bestehenden Vollziehungsvorschriften vom 2. Dezember 1898[^4] und die bezügliche Abänderung des § 4 vom 4. Juli 1905[^5] sind aufgehoben.
+Diese Verordnung tritt mit der Veröffentlichung im Amtsblatt in Kraft.[^5] Die bestehenden Vollziehungsvorschriften vom 2. Dezember 1898[^6] und die bezügliche Abänderung des § 4 vom 4. Juli 1905[^7] sind aufgehoben.
 
-[^1]: GS 10-223 mit Abänderungen vom 22. März 1968 (GS 15-482) und vom 6. Juni 1974 (GS 16-478); Ausdehnung des Anwendungsbereiches durch Kantonsratsbeschluss vom 23. November 1938 (Abl 1938 780).
+[^1]: GS 10-223 mit Änderungen vom 22. März 1968 (GS 15-482), vom 6. Juni 1974 (GS 16-478) und vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61g); Ausdehnung des Anwendungsbereiches durch Kantonsratsbeschluss vom 23. November 1938 (Abl 1938 780).
 [^2]: Fassung vom 22. März 1968.
 [^3]: Fassung vom 6. Juni 1974.
-[^4]: GS 3-122.
-[^5]: GS 5-225.
+[^4]: Fassung vom 15. Februar 2006.
+[^5]: Änderung vom 15. Februar 2006 ist am 1. Januar 2006 (Abl 2006 2090) in Kraft getreten.
+[^6]: GS 3-122.
+[^7]: GS 5-225.
