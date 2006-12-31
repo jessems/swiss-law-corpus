@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798"
 title: "Bundesgesetz vom 9. Oktober 1992 über das Urheberrecht und verwandte Schutzrechte (Urheberrechtsgesetz, URG)"
 short: "URG"
 lang: "de"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20040401-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 231.1
 
 (Urheberrechtsgesetz, URG)
-vom 9. Oktober 1992 (Stand am 23. März 2004)
+vom 9. Oktober 1992 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis Absatz 2, 64 und 64bis der Bundesverfassung1,2
@@ -237,7 +237,7 @@ Werkexemplare wie Druckerzeugnisse, Ton-, Tonbild- oder Datenträger herzustelle
 
 b.
 
-Werkexemplare anzubieten, zu veräussern oder sonstwie zu verbreiten;
+Werkexemplare anzubieten, zu veräussern oder sonst wie zu verbreiten;
 
 c.
 
@@ -291,7 +291,7 @@ Erschöpfungsgrundsatz
 
 1 Hat ein Urheber oder eine Urheberin ein Werkexemplar veräussert oder der Ver-
 
-äusserung zugestimmt, so darf dieses weiterveräussert oder sonstwie verbreitet werden.
+äusserung zugestimmt, so darf dieses weiterveräussert oder sonst wie verbreitet werden.
 
 4
 
@@ -311,7 +311,7 @@ Art. 13
 
 Vermieten von Werkexemplaren
 
-1 Wer Werkexemplare der Literatur und Kunst vermietet oder sonstwie gegen Ent-
+1 Wer Werkexemplare der Literatur und Kunst vermietet oder sonst wie gegen Ent-
 
 gelt zur Verfügung stellt, schuldet dem Urheber oder der Urheberin hiefür eine Vergütung.
 2 Keine Vergütungspflicht besteht bei:
@@ -520,8 +520,8 @@ Zwangslizenz zur Herstellung von Tonträgern
 1 Ist ein Werk der Musik mit oder ohne Text im In- oder Ausland auf Tonträger auf-
 
 genommen und in dieser Form mit der Zustimmung des Urhebers oder Urheberin
-angeboten, veräussert oder sonstwie verbreitet worden, so können alle Hersteller und
-Herstellerinnen von Tonträgern mit einer gewerblichen Niederlassung im Inland
+angeboten, veräussert oder sonst wie verbreitet worden, so können alle Hersteller
+und Herstellerinnen von Tonträgern mit einer gewerblichen Niederlassung im Inland
 vom Inhaber oder von der Inhaberin des Urheberrechts gegen Entgelt die gleiche
 Erlaubnis für die Schweiz ebenfalls beanspruchen.
 2 Der Bundesrat kann die Bedingung der gewerblichen Niederlassung im Inland
@@ -570,7 +570,7 @@ Werke auf allgemein zugänglichem Grund
 1 Ein Werk, das sich bleibend an oder auf allgemein zugänglichem Grund befindet,
 
 darf abgebildet werden; die Abbildung darf angeboten, veräussert, gesendet oder
-sonstwie verbreitet werden.
+sonst wie verbreitet werden.
 2 Die Abbildung darf nicht dreidimensional und auch nicht zum gleichen Zweck wie
 
 das Original verwendbar sein.
@@ -580,7 +580,7 @@ Berichterstattung über aktuelle Ereignisse
 
 1 Soweit es für die Berichterstattung über aktuelle Ereignisse erforderlich ist, dürfen
 
-die dabei wahrgenommenen Werke aufgezeichnet, vervielfältigt, vorgeführt, gesendet, verbreitet oder sonstwie wahrnehmbar gemacht werden.
+die dabei wahrgenommenen Werke aufgezeichnet, vervielfältigt, vorgeführt, gesendet, verbreitet oder sonst wie wahrnehmbar gemacht werden.
 2 Zum Zweck der Information über aktuelle Fragen dürfen kurze Ausschnitte aus
 
 Presseartikeln sowie aus Radio- und Fernsehberichten vervielfältigt, verbreitet und
@@ -591,7 +591,7 @@ diese ebenfalls anzugeben.
 6. Kapitel: Schutzdauer
 Art. 29
 
-Im allgemeinen
+Im Allgemeinen
 
 1 Ein
 
@@ -724,7 +724,7 @@ Gesetz
 
 d.
 
-als Vervielfältigungsexemplare anzubieten, zu veräussern oder sonstwie zu
+als Vervielfältigungsexemplare anzubieten, zu veräussern oder sonst wie zu
 verbreiten;
 
 e.
@@ -783,7 +783,7 @@ Art. 36
 
 Rechte des Herstellers oder der Herstellerin von Tonund Tonbildträgern
 
-Der Hersteller oder die Herstellerin von Ton- oder Tonbildträgern hat das ausschliessliche Recht, die Aufnahmen zu vervielfältigen und die Vervielfältigungsexemplare anzubieten, zu veräussern oder sonstwie zu verbreiten.
+Der Hersteller oder die Herstellerin von Ton- oder Tonbildträgern hat das ausschliessliche Recht, die Aufnahmen zu vervielfältigen und die Vervielfältigungsexemplare anzubieten, zu veräussern oder sonst wie zu verbreiten.
 12
 
 Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
@@ -814,7 +814,7 @@ Aufnahmen zu vervielfältigen;
 d.
 
 die Vervielfältigungsexemplare seiner Sendung anzubieten, zu veräussern
-oder sonstwie zu verbreiten.
+oder sonst wie zu verbreiten.
 
 Art. 38
 
@@ -886,7 +886,7 @@ Hauptzweck haben;
 
 c.
 
-allen Rechtsinhabern und -inhaberinnen offenstehen;
+allen Rechtsinhabern und -inhaberinnen offen stehen;
 
 d.
 
@@ -1271,7 +1271,7 @@ Das Gericht kann auf Antrag der obsiegenden Partei anordnen, dass das Urteil auf
 Kosten der anderen Partei veröffentlicht wird. Es bestimmt Art und Umfang der
 Veröffentlichung.
 
-2. Kapitel: Strafbestimmungen
+2. Kapitel: Strafbestimmungen20
 Art. 67
 
 Urheberrechtsverletzung
@@ -1302,7 +1302,7 @@ auf irgendeine Weise Werkexemplare herstellt;
 
 f.
 
-Werkexemplare anbietet, veräussert oder sonstwie verbreitet;
+Werkexemplare anbietet, veräussert oder sonst wie verbreitet;
 
 g.
 
@@ -1336,20 +1336,25 @@ Unterlassung der Quellenangabe
 Wer es vorsätzlich unterlässt, in den gesetzlich vorgesehenen Fällen (Art. 25 und 28)
 die benützte Quelle und, falls er in ihr genannt ist, den Urheber anzugeben, wird auf
 Antrag der in ihren Rechten verletzten Person mit Busse bestraft.
+
+20
+
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+
+19
+
+231.1
 Art. 69
+
+Urheberrecht
 
 Verletzung von verwandten Schutzrechten
 
 1 Auf Antrag der in ihren Rechten verletzten Person wird mit Gefängnis bis zu
 
 einem Jahr oder mit Busse bestraft, wer vorsätzlich und unrechtmässig:
-
-19
-
-231.1
-
-Urheberrecht
-
 a.
 
 eine Werkdarbietung durch Radio, Fernsehen oder ähnliche Verfahren, auch
@@ -1362,7 +1367,7 @@ eine Werkdarbietung auf Ton-, Tonbild- oder Datenträger aufnimmt;
 c.
 
 Vervielfältigungsexemplare einer Werkdarbietung anbietet, veräussert oder
-sonstwie verbreitet;
+sonst wie verbreitet;
 
 d.
 
@@ -1376,7 +1381,7 @@ eine gesendete oder weitergesendete Werkdarbietung wahrnehmbar macht;
 f.
 
 einen Ton- oder Tonbildträger vervielfältigt, die Vervielfältigungsexemplare
-anbietet, veräussert oder sonstwie verbreitet;
+anbietet, veräussert oder sonst wie verbreitet;
 
 g.
 
@@ -1412,20 +1417,21 @@ Art. 71
 Widerhandlungen in Geschäftsbetrieben
 
 Für Widerhandlungen in Geschäftsbetrieben, durch Beauftragte und dergleichen sind
-die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 197420 anwendbar.
+die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 197421
+anwendbar.
 Art. 72
 
 Einziehung im Strafverfahren
 
-Ausgeführte Werke der Baukunst können nicht nach Artikel 58 des Strafgesetzbuches21 eingezogen werden.
+Ausgeführte Werke der Baukunst können nicht nach Artikel 58 des Strafgesetzbuches22 eingezogen werden.
 
-20
 21
+22
 
 20
 
 SR 313.0
-SR 311.0
+SR 311.0. Heute: nach Art. 69.
 
 231.1
 
@@ -1438,20 +1444,20 @@ Strafverfolgung
 1 Die Strafverfolgung ist Sache der Kantone.
 2 Widerhandlungen nach Artikel 70 werden vom Institut für geistiges Eigentum nach
 
-dem Verwaltungsstrafrechtsgesetz vom 22. März 197422 verfolgt und beurteilt.
+dem Verwaltungsstrafrechtsgesetz vom 22. März 197423 verfolgt und beurteilt.
 
-3. Kapitel: Rekurskommission und Verwaltungsgerichtsbeschwerde
+3. Kapitel:24 Beschwerde an das Bundesverwaltungsgericht
 Art. 74
-1 Verfügungen der Aufsichtsbehörde können mit Beschwerde bei der Rekurskom-
+1 Gegen Verfügungen der Aufsichtsbehörde und der Schiedskommission kann beim
 
-mission für geistiges Eigentum angefochten werden.
-2 Gegen Beschwerdeentscheide der Rekurskommission für geistiges Eigentum und
+Bundesverwaltungsgericht Beschwerde geführt werden.
+2 Beschwerden gegen Verfügungen der Schiedskommission haben nur aufschieben-
 
-Entscheide der Schiedskommission kann beim Bundesgericht Verwaltungsgerichtsbeschwerde geführt werden.
-3 Es gelten die Bestimmungen über die Bundesverwaltungsrechtspflege.
+de Wirkung, wenn der Instruktionsrichter des Bundesverwaltungsgerichts dies von
+Amtes wegen oder auf Antrag einer Partei anordnet.
 
 4. Kapitel: Hilfeleistung der Zollverwaltung
-Art. 7523
+Art. 7525
 
 Anzeige verdächtiger Sendungen
 
@@ -1467,18 +1473,21 @@ Antrag auf Hilfeleistung
 1 Haben Inhaber und Inhaberinnen von Urheber- oder von verwandten Schutzrechten
 
 konkrete Anhaltspunkte dafür, dass die Ein- oder Ausfuhr von Waren bevorsteht,
-deren Verbreitung gegen die in der Schweiz geltende Gesetzgebung über das Urheberrecht oder die verwandten Schutzrechte verstösst, so können sie bei der Zollverwaltung schriftlich beantragen, die Freigabe der Waren zu verweigern.24
+deren Verbreitung gegen die in der Schweiz geltende Gesetzgebung über das Urheberrecht oder die verwandten Schutzrechte verstösst, so können sie bei der Zollverwaltung schriftlich beantragen, die Freigabe der Waren zu verweigern.26
 2 Die
 
 Antragsteller haben alle ihnen greifbaren zweckdienlichen Angaben zu
 machen, welche die Zollverwaltung benötigt, um über den Antrag entscheiden zu
 können. Sie übergeben ihr namentlich eine genaue Beschreibung der Waren.
 
-22
 23
 24
+25
+26
 
 SR 313.0
+Fassung gemäss Anhang Ziff. 19 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
 (AS 1995 1776 1777; BBl 1994 IV 950).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
@@ -1501,17 +1510,17 @@ Zurückbehalten von Waren durch die Zollverwaltung
 
 Verdacht, dass die Ein- oder Ausfuhr einer Ware gegen die in der Schweiz geltende
 Gesetzgebung über das Urheberrecht oder die verwandten Schutzrechte verstösst, so
-teilt sie dies dem Antragsteller oder der Antragstellerin mit.25
+teilt sie dies dem Antragsteller oder der Antragstellerin mit.27
 2 Die Zollverwaltung behält die betreffenden Waren bis zu zehn Arbeitstagen vom
 
 Zeitpunkt der Mitteilung nach Absatz 1 an zurück, damit der Antragsteller oder die
-Antragstellerin vorsorgliche Massnahmen erwirken kann.26
+Antragstellerin vorsorgliche Massnahmen erwirken kann.28
 2bis In begründeten Fällen kann die Zollverwaltung die betreffenden Waren während
-höchstens zehn weiteren Arbeitstagen zurückbehalten.27
+höchstens zehn weiteren Arbeitstagen zurückbehalten.29
 2ter Ist durch das Zurückbehalten von Waren ein Schaden zu befürchten, so kann die
 
 Zollverwaltung das Zurückbehalten von einer angemessenen Sicherheitsleistung des
-Antragstellers oder der Antragstellerin abhängig machen.28
+Antragstellers oder der Antragstellerin abhängig machen.30
 3 Der Antragsteller oder die Antragstellerin hat den durch das Zurückbehalten von
 
 Waren entstandenen Schaden zu ersetzen, wenn vorsorgliche Massnahmen nicht
@@ -1530,23 +1539,23 @@ Aufhebung von Bundesgesetzen
 
 Es werden aufgehoben:
 
-25
-26
 27
 28
 29
 30
+31
+32
 
 22
 
 a.
 
-das Bundesgesetz vom 7. Dezember 192229 betreffend das Urheberrecht an
+das Bundesgesetz vom 7. Dezember 192231 betreffend das Urheberrecht an
 Werken der Literatur und Kunst;
 
 b.
 
-das Bundesgesetz vom 25. September 194030 betreffend die Verwertung von
+das Bundesgesetz vom 25. September 194032 betreffend die Verwertung von
 Urheberrechten.
 
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
@@ -1592,7 +1601,7 @@ Art. 82
 
 Bewilligungen für die Verwertung von Urheberrechten
 
-Die nach dem Bundesgesetz vom 25. September 194031 betreffend die Verwertung
+Die nach dem Bundesgesetz vom 25. September 194033 betreffend die Verwertung
 von Urheberrechten zugelassenen Verwertungsgesellschaften müssen innert sechs
 Monaten nach Inkrafttreten dieses Gesetzes um eine neue Bewilligung (Art. 41)
 nachsuchen.
@@ -1609,7 +1618,7 @@ altem Recht genehmigte Tarife der konzessionierten Verwertungsgesellschaften ble
 geschuldet; sie können ab Genehmigung des entsprechenden Tarifes geltend
 gemacht werden.
 
-31
+33
 
 [BS 2 834]
 
@@ -1622,10 +1631,10 @@ Art. 84
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrattretens:32 1. Juli 1993
+Datum des Inkrafttretens:34 1. Juli 1993
 Art. 74 Abs. 1: 1. Januar 1994.
 
-32
+34
 
 24
 
