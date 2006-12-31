@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.733"
 title: "Verordnung über den Bezug und die Verzinsung von Abgaben und anderen zum Inkasso übertragenen Forderungen, über Zahlungserleichterungen, Erlass sowie Abschreibungen infolge Uneinbringlichkeit"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/109278/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/109291/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20539"
 format: "pdf"
 ---
@@ -67,9 +67,9 @@ contribuable manque à ses obligations de coopération.
 
 Art. 6
 2. Impôt sur les gains immobiliers
-L'impôt sur les gains immobiliers est perçu provisoirement en fonction de la déclaration personnelle remise
-lors de la réquisition d'inscription au registre foncier ou sur la base du montant probable de l'impôt dû
-d'après l'avis du bureau du registre foncier.
+L'impôt sur les gains immobiliers est perçu provisoirement en fonction de la déclaration personnelle
+remise lors de la réquisition d'inscription au registre foncier ou sur la base du montant probable de l'impôt
+dû d'après l'avis du bureau du registre foncier.
 Art. 7
 Restitution
 1 Tout impôt acquitté mais qui n'est pas dû d'après la taxation entrée en force est restitué à la personne
@@ -131,6 +131,7 @@ Calcul
 1. En général
 Les intérêts moratoires et les intérêts rémunératoires se calculent selon la méthode hambourgeoise
 [Teneur du 10. 11. 2004] ; toute variation du solde donne lieu à un nouveau calcul des intérêts.
+
 Art. 16 [Teneur du 29. 10. 2003]
 2. Montants divergents
 1 Si le montant arrêté par le décompte final (décompte définitif) ne correspond pas à celui de la dernière
@@ -148,8 +149,8 @@ restitution visé à l'article 22, alinéa 3 est réservé.
 
 Art. 18
 4. Seuil
-La Direction des finances fixe les seuils au-dessous desquels les intérêts moratoires ne sont pas réclamés
-et les intérêts rémunératoires ne sont pas versés.
+La Direction des finances fixe les seuils au-dessous desquels les intérêts moratoires ne sont pas
+réclamés et les intérêts rémunératoires ne sont pas versés.
 Art. 19
 5. Paiements tardifs
 Les intérêts moratoires commencent à courir sur les montants d'impôt non acquittés dans les délais dès le
@@ -589,87 +590,90 @@ Berne, le 18 octobre 2000
 Au nom du Conseil-exécutif,
 la présidente: Andres
 le chancelier: Nuspliger
-Annexe [Introduite le 29. 10. 2003]
-Le taux de l'intérêt moratoire et de l'intérêt rémunératoire applicable au cours de l'année fiscale 2004 est
-indiqué dans le tableau ci-dessous [Ce tableau indique pour mémoire les taux d'intérêt des années fiscales
-antérieures toujours valables.]:
-Année fiscale Taux de l'intérêt moratoire Année fiscale
-et de l'intérêt
+Annexe [Teneur du 29. 11. 2006]
+Le taux de l'intérêt moratoire et de l'intérêt rémunératoire applicable au cours de l'année fiscale 2007 est
+indiqué dans le tableau ci-après [Ce tableau indique pour mémoire les taux d'intérêt toujours valables des
+années fiscales antérieures de 1996 à 2006]:
+Année fiscale
+
+Taux de l'intérêt
+Année fiscale
+moratoire et de l'intérêt
 rémunératoire
 
-Taux de l'intérêt moratoire
-et de l'intérêt
+Taux de l'intérêt
+moratoire et de l'intérêt
 rémunératoire
 
-2004
-
-4
-
-3,25
-
-1998 [ACE du 22.10.1997
-pour l'année fiscale 1998]
-
-2003
+2007
 
 3,5
 
-1997 [ACE du 13.11.1996
+4,25
 
-[Ordonnance
-du 27.11.2002
-sur les intérêts
-moratoires et
-les intérêts
-rémunératoires
-en matière
-d'impôts directs
-valable pour
-l'année fiscale
-2003]
-
-pour l'année fiscale 1997]
-
-2002 [ACE du 3,75
-
-1996 [ACE du 14.12.1994
-
-19.12.2001
-pour l'année
-fiscale 2002]
-
-inchangé pour l'année
-fiscale 1996]
-
-2001 [ACE du 4,25
-
-1995 [ACE du 14.12.1994
-
-20.12.2000
-pour l'année
+2001 [ACE du
+20.12.2000 pour l'année
 fiscale 2001]
 
-pour l'année fiscale 1995]
+2006
 
-2000 [ACE du 4
+3,25
 
-1994 [ACE du 22.12.1993
+2000 [ACE du
 
-14.12.1999
-pour l'année
+4
+
+14.12.1999 pour l'année
 fiscale 2000]
 
-pour l'année fiscale 1994]
+2005
 
-1999 [ACE du 4
+3,25
 
-1993 [ACE du 06.01.1993
+1999 [ACE du
 
-20.10.1998
-pour l'année
+4
+
+20.12.1998 pour l'année
 fiscale 1999]
 
-pour l'année fiscale 1993]
+2004 [Modification du 29 3,25
+
+1998 [ACE du
+
+octobre 2003 de
+l'ordonnance sur la
+perception ]
+
+22.10.1997 pour l'année
+fiscale 1998]
+
+2003 [Ordonnance du
+
+3,5
+
+27.11.2002 sur les intérêts
+moratoires et les intérêts
+rémunératoires en matière
+d'impôts directs (RSB
+661.738.2) valable pour
+l'année fiscale 2003]
+
+2002 [ACE du
+
+1997 [ACE du
+
+4
+
+4,5
+
+13.11.1996 pour l'année
+fiscale 1997]
+
+3,75
+
+19.12.2001 pour l'année
+fiscale 2002]
 
 Appendice
 18.10.2000 O
@@ -679,13 +683,12 @@ Modifications
 ROB 03–107; en vigueur dès le 1. 1. 2004
 10.11.2004 O
 ROB 04–99; en vigueur dès le 1. 1. 2005
+29.11.2006 O
+ROB 07–15; en vigueur dès le 1. 1. 2007
 
-4,5
+1996 [ACE du
+14.12.1994 inchangé
+pour l'année fiscale
+1996]
 
 5
-
-5
-
-5
-
-6,5
