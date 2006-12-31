@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "504.100"
 title: "Heilmittelverordnung"
 lang: "it"
-version: "2001-12-18"
-source: "https://www.lexfind.ch/tolv/45540/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45543/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8493"
 format: "pdf"
 ---
@@ -291,7 +291,7 @@ Art.
 
 14
 
-Consegna "sine confectione"
+Consegna «sine confectione»
 
 Se per motivi terapeutici al paziente deve essere taciuta la destinazione del medicamento, questo può essere
 consegnato con un'iscrizione modificata. Essa deve includere le seguenti indicazioni:
@@ -495,7 +495,7 @@ Consegna di medicamenti
 consegnare medicamenti soltanto ai pazienti che si trovano in cura stazionaria presso l'istituto.
 4 Le farmacie private che sottostanno alla direzione di un farmacista possono inoltre consegnare medicamenti agli
 ospedali, alle cliniche, ai sanatori e alle offerte stazionarie per la cura e l’assistenza di pazienti lungodegenti e persone
-anziane da lui assistiti in forma di consulenza, nonché al personale della propria istituzione .
+anziane da lui assistiti in forma di consulenza, nonché al personale della propria istituzione.
 2
 
 Art.
@@ -527,7 +527,7 @@ Art.
 
 28
 
-Forma delle consegna e iscrizione
+Forma della consegna e iscrizione
 
 I medicamenti registrati dall'UICM possono essere consegnati soltanto nella forma e con l'iscrizione prescritta dall'UICM
 per la vendita tramite il produttore.
@@ -597,15 +597,17 @@ etiche nell'ambito dell'igiene pubblica. Essa può delegare compiti a sottocommi
 
 approvati dal Dipartimento.
 V.
-Art.
 
 Esecuzione
-33
+
+Art.
+
+33 6
 
 Dipartimenti competenti
 
-1 Il Dipartimento dell'interno e dell'economia pubblica è competente dell'ambito veterinario.
-2 Per il resto, l'esecuzione della presente ordinanza incombe al Dipartimento di giustizia, polizia e sanità.
+1 Il Dipartimento dell'economia pubblica e socialità è competente dell'ambito veterinario.
+2 Per quanto riguarda gli altri ambiti è competente il Dipartimento di giustizia, sicurezza e sanità.
 
 Art.
 
@@ -618,10 +620,11 @@ Facoltà degli organi di controllo
 ordinanza, ad eseguire in ogni momento e ovunque controlli senza preavviso o dietro accordo nonché a presentare
 mezzi di prova. A tale scopo esse possono ispezionare i locali commerciali, dell'esercizio, del magazzino e dello studio
 medico nonché la rispettiva documentazione.
-2 In caso di rischio per la salute pubblica, possono essere confiscati a titolo preventivo medicamenti, imballaggi,
+7 In caso di rischio per la salute pubblica, possono essere confiscati a titolo preventivo medicamenti, imballaggi,
+contenitori, parti costitutive, attrezzature o prodotti pubblicitari. L'Ufficio decide senza indugio in merito alla confisca
+mediante decisione impugnabile.
+2
 
-contenitori, parti costitutive, attrezzature o prodotti pubblicitari. Il Dipartimento decide senza indugio in merito alla
-confisca mediante decisione impugnabile.
 3 Il Dipartimento può disporre la sospensione di un esperimento alla persona mediante medicamenti, se l'esperimento
 
 viola le regole riconosciute dell'Ufficio intercantonale di controllo dei medicamenti o se non risulta garantita la protezione
@@ -636,14 +639,15 @@ Campioni
 2 Se i campioni esaminati non risultano conformi alle disposizioni, le spese per l'esame sono accollate al proprietario, al
 
 fornitore o al produttore dei campioni.
+
 Art.
 
-36
+36 8
 
 Tasse
 
-Vengono riscosse tasse per il settore sanitario giusta l'Ordinanza sulle tasse dal Dipartimento di giustizia, polizia e sanità
-per il rilascio e il rinnovo di autorizzazioni nonché per gli esami, le ispezioni e le altre esecuzioni.
+Vengono riscosse tasse giusta l'ordinanza sulle tasse in campo sanitario per il rilascio e il rinnovo di autorizzazioni,
+nonché per gli esami, le ispezioni e le altre esecuzioni.
 VI.
 
 Disposizioni finali
@@ -655,9 +659,9 @@ Art.
 Entrata in vigore
 
 1 La presente ordinanza entra in vigore il 1o agosto 1998.
-2 A tale data sono abrogate l'Ordinanza sul commercio dei medicamenti del 12 febbraio 1979 6 e l'Ordinanza sulla
+2 A tale data sono abrogate l'Ordinanza sul commercio dei medicamenti del 12 febbraio 1979 9 e l'Ordinanza sulla
 
-costituzione e l'uso di dispensari veterinari privati del 27 giugno 1952 7 .
+costituzione e l'uso di dispensari veterinari privati del 27 giugno 1952 10 .
 Note finali
 1
 
@@ -681,8 +685,21 @@ Testo giusta DG del 18 dic. 2001
 
 6
 
-AGS 1979, 433 e AGS 1996, 3563
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4293; entrato in vigore il 1° gen. 2007
 
 7
+
+Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge sulla giustizia amministrativa; AGS 2006,
+FUC 2006_5028; entrato in vigore il 1° gen. 2007.
+
+8
+
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4293; entrato in vigore il 1° gen. 2007
+
+9
+
+AGS 1979, 433 e AGS 1996, 3563
+
+10
 
 DG 1575; CSC 914.400

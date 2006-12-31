@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "504.100"
 title: "Heilmittelverordnung"
 lang: "rm"
-version: "2001-12-18"
-source: "https://www.lexfind.ch/tolv/45540/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45543/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8493"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Definiziun
 
 a)
 
-medischinas inclusiv spezialitads farmazeuticas, sang, products da sang e medischinas per animals;
+medischinas inclusiv spezialitads farmaceuticas, sang, products da sang e medischinas per animals;
 
 b)
 
@@ -122,7 +122,7 @@ Registraziun
 
 a)
 
-spezialitads da chasa, che l'apotecher u il drogist fa sez;
+spezialitads da chasa, che l'apotecher u il droghist fa sez;
 
 b)
 
@@ -138,19 +138,19 @@ preparats da la farmacopea;
 
 e)
 
-spezialitads farmazeuticas betg registradas (orphan drugs).
+spezialitads farmaceuticas betg registradas (orphan drugs).
 
 Art.
 
 8
 
-Spezialitads farmazeuticas betg registradas
+Spezialitads farmaceuticas betg registradas
 
-1 Spezialitads farmazeuticas che na ston betg vegnir registradas dal UICM ston cuntegnair – cun excepziun dal numer
+1 Spezialitads farmaceuticas che na ston betg vegnir registradas dal UICM ston cuntegnair – cun excepziun dal numer
 
 da registraziun e dal segn caracteristic per il tip da vendita (vignetta) – las medemas indicaziuns ch'il UICM pretenda per
 las spezialitads ch'el examinescha.
-2 Per retrair, per consegnar e per utilisar spezialitads farmazeuticas betg registradas basegni ina permissiun.
+2 Per retrair, per consegnar e per utilisar spezialitads farmaceuticas betg registradas basegni ina permissiun.
 3 Il departament conceda la permissiun a medis, a dentists, a veterinaris ed ad apotechers che han la permissiun per
 
 pratitgar la professiun en moda independenta.
@@ -384,7 +384,7 @@ Art.
 
 1 Recepts per medicaments che pretendan in'obligaziun pli rigurusa u che na dastgan betg vegnir consegnads
 
-repetidamain pervi d'ina annotaziun da l'autur dal recept ston vegnir retegnids en l'apoteca u ston vegnir svalitads tras
+repetidamain pervia d'ina annotaziun da l'autur dal recept ston vegnir retegnids en l'apoteca u ston vegnir svalitads tras
 in'annotaziun correspundenta.
 2 Auters recepts dastgan vegnir restituids al purtader per in'utilisaziun repetida. Tar mintga repetiziun sto vegnir inditgà
 
@@ -409,7 +409,7 @@ Art.
 
 Inscripziun dals medicaments
 
-1 Spezialitads farmazeuticas che vegnan consegnadas en l'emballadi original ston mo cuntegnair ulteriuras indicaziuns,
+1 Spezialitads farmaceuticas che vegnan consegnadas en l'emballadi original ston mo cuntegnair ulteriuras indicaziuns,
 
 sch'il recept ordinescha quai.
 2 Recepts magistrals ston cuntegnair – ultra dals segns caracteristics prescrits da la farmacopea – las suandantas
@@ -586,32 +586,34 @@ Art.
 Experiments clinics vi da l'uman
 32
 
-Cumissiun etica e subcumissiuns
+Cumissiun etica e sutcumissiuns
 
 1 Experiments clinics cun medicaments vi da l'uman dastgan mo vegnir fatgs, sche la cumissiun etica chantunala u
 
-sch'ina cumissiun etica subordinada a quella (subcumissiun) als declera sco admissibels.
+sch'ina cumissiun etica subordinada a quella (sutcumissiun) als declera sco admissibels.
 2 Il departament elegia il president ed ils commembers da la cumissiun etica chantunala sco er – sin proposta da la
 
-cumissiun etica chantunala – il president ed ils commembers da las subcummissiuns. Dal rest sa constitueschan las
+cumissiun etica chantunala – il president ed ils commembers da las sutcumissiuns. Dal rest sa constitueschan las
 cumissiuns sezzas.
 3 Las cumissiuns consistan da set fin maximalmain indesch persunas.
 4 La cumissiun etica chantunala po vegnir consultada dal departament per giuditgar dumondas medicinalas ed eticas
 
-dals fatgs da sanadad. Ella po delegar incumbensas a subcumissiuns.
-5 Ils reglaments ed ils carnets d'obligaziuns da la cumissiun etica chantunala e da las subcumissiuns ston vegnir
+dals fatgs da sanadad. Ella po delegar incumbensas a sutcumissiuns.
+5 Ils reglaments ed ils carnets d'obligaziuns da la cumissiun etica chantunala e da las sutcumissiuns ston vegnir
 
 approvads dal departament.
 V.
-Art.
 
 Execuziun
-33
+
+Art.
+
+33 6
 
 Departaments cumpetents
 
-1 Il departament cumpetent per il sectur veterinar è il departament da l'intern e da l'economia publica.
-2 Dal rest è l'execuziun da questa ordinaziun chaussa dal departament da giustia, polizia e sanitad.
+1 Il departament cumpetent per il sectur veterinar è il departament d'economia publica e fatgs socials.
+2 Per ils ulteriurs secturs è cumpetent il departament da giustia, segirezza e sanadad.
 
 Art.
 
@@ -641,15 +643,16 @@ Emprovas da rauba
 1 Ils organs da controlla pon prender gratuitamain emprovas da medicaments.
 2 Sch'i sa mussa che las emprovas examinadas na correspundan betg a las prescripziuns, vegnan ils custs
 
-d'examinaziun adossads al possessur, al furnitur u al producent da l'empova.
+d'examinaziun adossads al possessur, al furnitur u al producent da l'emprova.
+
 Art.
 
-36
+36 7
 
 Taxas
 
 Per conceder e per renovar permissiuns sco er per controllas, per inspecziuns e per autras activitads vegnan incassadas
-taxas tenor l'ordinaziun davart las taxas dal departament da giustia, polizia e sanitad per il sectur da sanitad.
+taxas tenor l'ordinaziun davart las taxas per il sectur da sanadad.
 V.
 
 Disposiziun finala
@@ -661,9 +664,9 @@ Art.
 Entrada en vigur
 
 1 Questa ordinaziun entra en vigur il 1. d'avust 1998.
-2 Per quest termin vegnan abolidas las ordinaziuns davart il traffic cun medicaments dals 12 da favrer 1979 6 e
+2 Per quest termin vegnan abolidas las ordinaziuns davart il traffic cun medicaments dals 12 da favrer 1979 8 e
 
-l'ordinaziun davart l'instituziun ed il manaschi da las apotecas veterinaras privatas dals 27 da zercladur 1952 7 .
+l'ordinaziun davart l'instituziun ed il manaschi da las apotecas veterinaras privatas dals 27 da zercladur 1952 9 .
 annotaziun finala
 1
 
@@ -687,8 +690,16 @@ versiun tenor CR dals 18 da december 2001
 
 6
 
-CUL 1979, 433 e CUL 1996, 3563
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4293; entrà en vigur il 1. da schaner 2007
 
 7
+
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4293; entrà en vigur il 1. da schaner 2007
+
+8
+
+CUL 1979, 433 e CUL 1996, 3563
+
+9
 
 vDG 1575
