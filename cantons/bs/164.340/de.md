@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.340"
 title: "Verordnung über die Ausrichtung von Unterhaltszulagen an die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/11687/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/11691/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3005"
 format: "pdf"
 ---
@@ -24,10 +24,11 @@ haben einen Anspruch auf Kinderzulagen für ihre in der Schweiz oder
 im Ausland lebenden Kinder.
 2
 Als Kinder im Sinne dieser Verordnung gelten auch in der Schweiz
-lebende Pflegekinder und Stiefkinder, wenn der bzw. die Anspruchsberechtigte zum überwiegenden Teil für ihren Lebensunterhalt aufkommt.
+lebende Pflegekinder und Stiefkinder sowie die Kinder der eingetragenen Partnerin oder des eingetragenen Partners, wenn der bzw. die Anspruchsberechtigte zum überwiegenden Teil für ihren Lebensunterhalt
+aufkommt.1)
 § 2. Mitarbeiterinnen und Mitarbeiter, die eine Kinderzulage beanspruchen können, haben auch Anspruch auf eine Unterhaltszulage.
 2
-Werden für den gleichen Sachverhalt bereits Kinder-, Haushaltsoder andere Familienzulagen ausgerichtet, so werden diese angerechnet.1)
+Werden für den gleichen Sachverhalt bereits Kinder-, Haushaltsoder andere Familienzulagen ausgerichtet, so werden diese angerechnet.2)
 3
 Eine Unterhaltszulage erhalten, unabhängig von der Anzahl unterstützter Personen, auch Mitarbeiterinnen und Mitarbeiter, die für den
 Unterhalt von im gleichen Haushalt lebenden Verwandten, für welche
@@ -41,20 +42,24 @@ erlischt mit dem Lohnanspruch des Mitarbeiters bzw. der Mitarbeiterin. Bei Ein- 
 Bei Änderungen in den Verhältnissen des Kindes (Geburt, Erreichen
 des massgeblichen Alters usw.) oder im Haushalt des bzw. der Anspruchsberechtigten lebender zu unterstützender Verwandter wird die
 Zulage jeweils für den vollen Monat ausgerichtet.
-§ 5. Die Anspruchsberechtigung ist vom Mitarbeiter bzw. der Mitarbeiterin nachzuweisen.
-2
-Ist das Kind über 16 Jahre alt, erfolgt dieser Nachweis jährlich. Änderungen im Ausbildungsverhältnis des Kindes sind der zuständigen Personalabteilung rechtzeitig zu melden.
-1)
 
-§ 2 Abs. 2 in der Fassung des RRB vom 20. 3. 2001 (wirksam seit 1. 3. 2001, publiziert am 24. 3. 2001).
+1)
+2)
+
+§ 1 Abs. 2 in der Fassung des RRB vom 11. 7. 2006 (wirksam seit 10. 12. 2006).
+§ 2 Abs. 2 in der Fassung des RRB vom 20. 3. 2001 (wirksam seit 1. 3. 2001,
+publiziert am 24. 3. 2001).
 
 1
-1. 1. 2006 72
+1. 5. 2007 76
 
 164.340
 
 Staatspersonal: Lohn und Entschädigungen
 
+§ 5. Die Anspruchsberechtigung ist vom Mitarbeiter bzw. der Mitarbeiterin nachzuweisen.
+2
+Ist das Kind über 16 Jahre alt, erfolgt dieser Nachweis jährlich. Änderungen im Ausbildungsverhältnis des Kindes sind der zuständigen Personalabteilung rechtzeitig zu melden.
 § 6. Die Zulage wird in der Regel dem bzw. der Anspruchsberechtigten ausbezahlt.
 § 7. Sind mehrere Personen nach dieser Verordnung oder aufgrund
 einer anderweitigen Vorschrift für das gleiche Kind oder die gleiche
@@ -64,7 +69,7 @@ höchstens eine volle Zulage.
 Die Anspruchsberechtigten einigen sich untereinander, wem die Zulage ausgerichtet werden soll.
 3
 Können sich die Anspruchsberechtigten betreffend der Kinderzulage nicht einigen, steht der Anspruch in erster Linie der Person zu, die
-das Kind in ihrer Obhut hat, in zweiter Linie dem Inhaber bzw. der Inhaberin der elterlichen Sorge1a).
+das Kind in ihrer Obhut hat, in zweiter Linie dem Inhaber bzw. der Inhaberin der elterlichen Sorge3).
 III. Höhe der Zulagen und Verjährung
 § 8. Für jedes Kind bis zur Vollendung des 18. Altersjahrs wird eine
 einfache Kinderzulage ausgerichtet.
@@ -83,7 +88,7 @@ Für im gleichen Haushalt lebende, zu unterstützende verwandte Personen wird de
 § 11. Die einzelnen Ansätze der Kinder- und Unterhaltszulagen sind
 im Anhang aufgeführt. Die Kinderzulagen werden unter Berücksichtigung der Teuerungsentwicklung sowie aufgrund relevanter Quervergleiche periodisch, die Unterhaltszulagen jährlich der Teuerung angepasst.
 
-1a)
+3)
 
 2
 
@@ -116,21 +121,26 @@ wirksam.
 Verordnung betreffend die Ausrichtung von Kinderzulagen an die Mitarbeiter des Kantons Basel-Stadt vom 8. März 1971 aufgehoben.
 
 3
-1. 1. 2006 72
+1. 5. 2007 76
 
 164.340
 
 Staatspersonal: Lohn und Entschädigungen
 
-Anhang2)
+Anhang4)
 Kinderzulage
 pro Monat
-Einfache Kinderzulage . . . . . . . . . . . . . . . . Fr. 170.––
+Einfache Kinderzulage . . . . . . . . . . . . . . . . CHF 200
 (gemäss § 8 Abs. 1 VO)
-Erhöhte Kinderzulage . . . . . . . . . . . . . . . . . Fr. 190.––
+Erhöhte Kinderzulage . . . . . . . . . . . . . . . . . CHF 220
 (gemäss § 8 Abs. 2 VO)
-Unterhaltszulage
-(gemäss § 10 VO)
+
+pro Jahr
+
+CHF 2'400
+CHF 2'640
+
+Unterhaltszulage (gemäss § 10 VO)
 Unterhaltszulage
 bei einer Kinderzulage . . . . . . . . . . . . . . . . .
 Unterhaltszulage
@@ -139,39 +149,25 @@ Unterhaltszulage
 bei drei Kinderzulagen . . . . . . . . . . . . . . . . .
 Unterhaltszulage
 bei vier und mehr Kinderzulagen . . . . . . . .
+
+CHF 544.75 CHF 6'537
+
 Einkommenlimite
 (gemäss § 9 VO)
 Wegfall des Anspruchs auf Kinderzulage
 bei einem Arbeitsverdienst (bzw. Einkommensersatz) von über . . . . . . . . . . . . . . . . . .
 
-2)
+CHF 20'400
+
+4)
 
 4
 
-pro Jahr
-
-Fr. 2040.–
-Fr. 2280.–
-
-Fr. 394.00
-
-Fr. 4'728.00
-
-Fr. 481.50
-
-Fr. 5'778.00
-
-Fr. 515.50
-
-Fr. 6'186.00
-
-Fr. 542.50
-
-Fr. 6'510.00
-
-Fr. 20 400.–
+CHF 395.50 CHF 4'746
+CHF 483.50 CHF 5'802
+CHF 517.50 CHF 6'210
 
 Anhang in der Fassung des RRB vom 13. 11. 2001 (wirksam seit 1. 1. 2002) und
-geändert (betr. Unterhaltszulage) durch RRB vom 3. 1. 2006 (wirksam seit 1. 1.
-2006, publiziert am 18. 1. 2006) sowie (betr. Kinderzulage) durch RRB vom
-13. 5. 2003 (wirksam seit 1. 7. 2003).
+geändert (betr. Kinderzulage) durch RRB vom 21. 11. 2006 (wirksam seit 1. 1.
+2007) sowie (betr. Unterhaltszulage) durch RRB vom 19. 12. 2006 (wirksam
+seit 1. 1. 2007).
