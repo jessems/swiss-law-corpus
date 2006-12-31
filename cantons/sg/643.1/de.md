@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "643.1"
 title: "Veterinärgesetz"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/71824/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/71825/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14214"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 643.1
 
 Veterinärgesetz
-vom 15. Juni 1971 1
+vom 15. Juni 19711
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 7. Juli 1970 2 Kenntnis
 genommen und
@@ -301,36 +301,38 @@ und Entscheiden der Veterinärorgane und das Rekursverfahren nach den
 Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 64.
 Strafen
 a) verbotene Berufsausübung
-Art. 25.
-1 Wer ohne Bewilligung den Beruf als Tierarzt ausübt oder sich hiefür
-empfiehlt, wird mit Busse oder Haft bestraft.
+Art. 25.65
+1
+Wer ohne Bewilligung den Beruf als Tierarzt ausübt oder sich hiefür
+empfiehlt, wird mit Busse bestraft.
 2
 Einrichtungen, Geräte und Stoffe, die einer verbotenen Berufsausübung
 dienen, werden eingezogen.
 b) Tierschutz
-Art. 26. 65
+Art. 26. 66
 1
 
 VI. Schlussbestimmungen
 Aufhebung bisherigen Rechtes
 Art. 27.
-1 Es werden aufgehoben:
-a) das Gesetz über das Veterinärwesen vom 21. Januar 1951 66;
+1
+Es werden aufgehoben:
+a) das Gesetz über das Veterinärwesen vom 21. Januar 1951 67;
 b) Art. 1 Abs. 1 zweiter Satz, Art. 1 Abs. 2 und Art. 2 des Gesetzes über die
 Beteiligung des Kantons an der interkantonalen Übereinkunft betreffend
-die Ausübung des Viehhandels vom 17. Juni 1946 67;
+die Ausübung des Viehhandels vom 17. Juni 1946 68;
 c) der Grossratsbeschluss betreffend Unterstützung der
 Versicherungsgesellschaften gegen Viehschaden vom 26. November
-188568.
+188569.
 Vollzugsbeginn
-Art. 28.69
+Art. 28.70
 1
 Die Regierung bestimmt nach der Genehmigung durch den Bundesrat, wann
 dieses Gesetz in Vollzug tritt.
 
-Schlussbestimmung des II. Nachtragsgesetzes vom 10. Januar 198570
+Schlussbestimmung des II. Nachtragsgesetzes vom 10. Januar 198571
 II.
-In Abweichung von Art. 19 Abs. 1 lit. d Ziff. 2 des Veterinärgesetzes 71 wird
+In Abweichung von Art. 19 Abs. 1 lit. d Ziff. 2 des Veterinärgesetzes 72 wird
 für die Bekämpfung der IBR/IPV-Rinderseuche zulasten der ordentlichen
 Verwaltungsrechnung 1984 ein einmaliger Staatsbeitrag von Fr. 2 500 000.in die Tierseuchenkasse eingelegt.
 
@@ -341,7 +343,8 @@ ausgenommen Art. 17 lit. b, der ab 1. April 1972 angewendet wird. Geändert
 durch NG vom 7. Januar 1982, nGS 17-25; II. NG vom 10. Januar 1985, nGS
 20-13; III. NG vom 12. Januar 1995, nGS 30-25; Art. 9 des EG zur
 eidgenössischen Lebensmittelgesetzgebung vom 9. Juni 1996, nGS 31-79
-(sGS 315.1); IV. NG vom 11. Januar 2001, nGS 36-16.
+(sGS 315.1); IV. NG vom 11. Januar 2001, nGS 36-16; Abschnitt II Ziff. 11
+des III. Nachtrags zum StP vom 21. November 2006, nGS 42-30 (sGS 962.1).
 2 ABl 1970, 935.
 3 sGS 111.1.
 4 SR 916.40.
@@ -354,8 +357,8 @@ vom 9. Oktober 1992, SR 817.0 und Bekämpfung von Tierseuchen, SR
 916.4.
 10 sGS 641.31.
 11 Eingefügt durch III. NG.
-12 Aufgehoben durch NG.
 
+12 Aufgehoben durch NG.
 13 sGS 641.
 14 sGS 456.
 15 Fassung gemäss IV. NG.
@@ -417,10 +420,11 @@ Fleischhygiene vom 1. März 1995, SR 817.191.54.
 62 Aufgehoben durch NG.
 63 Geändert durch EG zur eidgenössischen Lebensmittelgesetzgebung.
 64 sGS 951.1.
-65 Aufgehoben durch NG.
-66 bGS 3, 121 und nGS 1, 47.
-67 bGS 3, 106 (sGS 641.3).
-68 bGS 3, 129.
-69 Fassung gemäss IV. NG.
-70 nGS 20-13.
-71 sGS 643.1.
+65 Geändert durch III. Nachtrag zum StP.
+66 Aufgehoben durch NG.
+67 bGS 3, 121 und nGS 1, 47.
+68 bGS 3, 106 (sGS 641.3).
+69 bGS 3, 129.
+70 Fassung gemäss IV. NG.
+71 nGS 20-13.
+72 sGS 643.1.
