@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "428.83"
 title: "Verordnung über die Bachelor-Ausbildung in Pflege an der Hochschule für Gesundheit Freiburg"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/29768/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/29770/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6228"
 format: "pdf"
 ---
@@ -115,9 +115,11 @@ e) Décisions
 1 Les admissions peuvent être prononcées sous réserve de l’obtention du titre
 
 requis.
+
 2 Les décisions de non-admission sont motivées et contiennent l’indication des
 
 voies de droit.
+
 CHAPITRE 3
 Cadre général de formation
 Art. 8
@@ -127,6 +129,7 @@ Plan d’études
 1 La formation est dispensée conformément au plan d’études cadre de la
 
 filière bachelor en soins infirmiers de la HES-SO.
+
 2 Elle est organisée selon un système modulaire, avec attribution de crédits
 
 ECTS (European Credit Transfer System), selon l’article 11 des directives
@@ -200,10 +203,13 @@ français et en allemand.
 2 Les conditions relatives à la formation bilingue sont réglées par les
 dispositions respectives de la HES-SO.
 Art. 16
+
 Fréquentation des cours
+
 1 Le degré d’obligation et les modalités de fréquentation de la formation
+
 sont définis dans les fiches descriptives des modules.
-2 En cas d’absence aux cours, l’étudiant ou l’étudiante est tenu-e d’en
+En cas d’absence aux cours, l’étudiant ou l’étudiante est tenu-e d’en
 informer la HEdS-FR. En cas d’absence de plus de trois jours, il ou elle
 doit fournir un certificat médical.
 3 En lien avec les modalités de fréquentation des cours, la personne
@@ -212,6 +218,8 @@ l’absence, sur la proposition de la personne responsable du module.
 4 La participation à des cours non obligatoires peut être soumise à une
 inscription préalable. La HEdS-FR se réserve la possibilité d’annuler un
 cours en cas de nombre insuffisant d’inscriptions.
+2
+
 Art. 17
 Fréquentation des périodes de formation pratique
 1 Dans tous les cas, la fréquentation des périodes de formation pratique est
@@ -231,6 +239,7 @@ Haute Ecole de santé, formation bachelor en soins infirmiers – O
 
 de l’exercice professionnel est signalé par la personne référente ou
 praticienne formatrice à la personne responsable locale de filière.
+
 Art. 18
 Congé de longue durée
 1 L’étudiant ou l’étudiante qui désire interrompre sa formation avec
@@ -272,7 +281,6 @@ acquis
 Excellent
 Très bien
 Bien
-
 6
 
 Haute Ecole de santé, formation bachelor en soins infirmiers – O
@@ -318,11 +326,17 @@ filière.
 1
 
 Art. 23
+
 Remédiation
+
 1 Lorsqu’un module a la qualification FX, l’étudiant ou l’étudiant peut
+
 bénéficier d’une remédiation.
+
 2 Il n’y a pas de remédiation pour les modules de formation pratique.
-3 Les modalités de la remédiation sont précisées dans le descriptif du
+3
+
+Les modalités de la remédiation sont précisées dans le descriptif du
 module et déterminées par la personne responsable locale de filière, sur la
 proposition de la personne responsable du module.
 4 Selon la qualification obtenue après la remédiation, A à E ou F (sauf
@@ -403,13 +417,10 @@ pratique est responsable de la protection de la santé des étudiants et
 étudiantes pendant la durée de leur formation.
 2 Demeurent réservées les périodes de formation pratique à l’étranger.
 Art. 31
+…
+
 Assurances
-1
-Les étudiants et étudiantes ont l’obligation d’être assurés
-personnellement contre les risques de maladie.
-2 Les étudiants et étudiantes sont assurés par la HEdS-FR contre les risques
-d’accidents professionnels, de même que contre les risques de maladies
-professionnelles en vertu de la loi fédérale sur l’assurance-accidents.
+
 Art. 32
 Mesures prophylactiques
 La HEdS-FR émet des recommandations concernant les mesures
@@ -422,6 +433,8 @@ Formation à l’étranger
 Lors de périodes de formation pratique à l’étranger, la HEdS-FR s’assure
 que les étudiants et étudiantes ont pris toutes les mesures prophylactiques
 d’usage, connaissent les mesures de prévention à respecter sur le terrain et
+disposent d’une couverture d’assurances pour les risques de maladie et
+d’accident à l’étranger.
 
 9
 
@@ -429,8 +442,6 @@ Haute Ecole de santé, formation bachelor en soins infirmiers – O
 
 428.83
 
-disposent d’une couverture d’assurances pour les risques de maladie et
-d’accident à l’étranger.
 Art. 34
 Situations à risques
 La HEdS-FR émet des directives à l’intention des étudiants et étudiantes
@@ -459,12 +470,17 @@ déposent une demande écrite auprès de la personne responsable de filière.
 Un compte rendu du congrès ou de la conférence peut être demandé à leur
 retour.
 Art. 39
+
 Echanges internationaux
+
 1 Durant leurs études, et selon le cadre défini par la HES-SO, les étudiants
+
 et étudiantes peuvent demander à participer à des échanges internationaux.
-2 Un soutien financier et logistique peut être accordé aux étudiants et
+Un soutien financier et logistique peut être accordé aux étudiants et
 étudiantes qui désirent effectuer une partie de leurs études à l’étranger,
 auprès d’une institution de formation partenaire.
+
+2
 
 10
 
@@ -509,7 +525,6 @@ prononcées par le directeur ou la directrice de la HEdS-FR :
 a) l’avertissement ;
 b) la suspension d’une période d’enseignement ou d’un module de
 formation ;
-
 11
 
 Haute Ecole de santé, formation bachelor en soins infirmiers – O
@@ -563,6 +578,7 @@ Haute Ecole de santé, formation bachelor en soins infirmiers – O
 donne entièrement satisfaction à l’auteur-e de la réclamation, l’autorité de
 réclamation peut, si aucune partie ne l’exige, renoncer à la motivation ou ne
 donner les motifs qu’oralement.
+
 Art. 48
 Recours
 1 Les décisions prises sur réclamation peuvent faire l’objet d’un recours
