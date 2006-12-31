@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778"
 title: "Ordinanza del 13 novembre 1985 sulla legittimazione alle deduzioni fiscali per i contributi a forme di previdenza riconosciute (OPP 3)"
 short: "OPP 3"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1778_1778_1778-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1778_1778_1778-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per i contributi a forme di previdenza riconosciute
 831.461.3
 
 (OPP 3)
-del 13 novembre 1985 (Stato 30 agosto 2005)
+del 13 novembre 1985 (Stato 17 ottobre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 82 capoverso 2 della legge federale del 25 giugno 19821
@@ -89,7 +89,7 @@ a.
 in caso di sopravvivenza, l’intestatario della previdenza;
 
 b.4 dopo la sua morte, le persone qui di seguito enumerate nell’ordine seguente:
-1. il coniuge superstite;
+1.5 il coniuge superstite o il partner registrato superstite,
 2. i discendenti diretti e le persone fisiche al cui sostentamento la persona
 defunta ha provveduto in modo considerevole oppure la persona che ha
 convissuto ininterrottamente con quest’ultima durante i cinque anni
@@ -100,10 +100,10 @@ figli comuni;
 5. gli altri eredi.
 2 L’intestatario può designare una o più persone tra i beneficiari menzionati al capo-
 
-verso 1 lettera b numero 2 e precisare i diritti di ciascuna di esse.5
+verso 1 lettera b numero 2 e precisare i diritti di ciascuna di esse.6
 3 L’intestatario ha il diritto di modificare l’ordine dei beneficiari di cui al capoverso 1
 
-lettera b numeri 3 a 5 e di precisare i diritti di ciascuna di queste persone.6
+lettera b numeri 3 a 5 e di precisare i diritti di ciascuna di queste persone.7
 Art. 3
 
 Pagamento delle prestazioni
@@ -111,18 +111,20 @@ Pagamento delle prestazioni
 1 Le prestazioni di vecchiaia possono essere versate al più presto cinque anni prima
 
 del raggiungimento dell’età ordinaria della rendita AVS (art. 21 cpv. 1 della LF del
-20 dic. 1946 7 sull’assicurazione per la vecchiaia e per i superstiti; LAVS). Esse
+20 dic. 1946 8 sull’assicurazione per la vecchiaia e per i superstiti; LAVS). Esse
 diventano esigibili al più tardi al raggiungimento dell’età ordinaria della rendita
-AVS.8
+AVS.9
 2 Un versamento anticipato delle prestazioni di vecchiaia è ammissibile se il rapporto
 
 di previdenza è sciolto per uno dei motivi seguenti:
 
 4
 5
+
 6
 7
 8
+9
 
 2
 
@@ -137,13 +139,11 @@ l’intestatario utilizza il capitale di previdenza per il riscatto di quote in 
 istituzione di previdenza esente da imposte o l’impiega per un’altra forma
 riconosciuta di previdenza;
 
-c.
-
-l’intestatario pone termine all’attività lucrativa indipendente esercitata finora
-e ne inizia un’altra indipendente di genere diverso;
-
 Nuovo testo giusta il n. 4 dell’all. all’O del 27 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4643).
+Nuovo testo giusta il n. I 4 dell’O del 29 set. 2006 concernente l’attuazione della L del
+18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
+la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
 Nuovo testo giusta il n. 2 dell’all. all’O del 10 giu. 2005, in vigore dal 1° gen. 2006
 (RU 2005 4279).
 Introdotto dal n. 2 dell’all. all’O del 10 giu. 2005, in vigore dal 1° gen. 2006
@@ -152,12 +152,17 @@ RS 831.10
 Nuovo testo giusta il n. I dell’O del 21 feb. 2001, in vigore dal 1° gen. 2001
 (RU 2001 1068).Vedi le disp. fin. di detta modificazione alla fine del presente testo.
 
-831.461.3
-
 OPP 3
 
-d.9 l’istituto di previdenza è tenuto, giusta l’articolo 5 della legge del 17 dicembre
-199310 sul libero passaggio, al pagamento in contanti.
+831.461.3
+
+c.
+
+l’intestatario pone termine all’attività lucrativa indipendente esercitata finora
+e ne inizia un’altra indipendente di genere diverso;
+
+d.10 l’istituto di previdenza è tenuto, giusta l’articolo 5 della legge del 17 dicembre
+199311 sul libero passaggio, al pagamento in contanti.
 3 La prestazione di vecchiaia può inoltre essere versata anticipatamente per:
 
 a.
@@ -170,46 +175,44 @@ l’acquisizione di partecipazioni ad una proprietà d’abitazione per uso prop
 
 c.
 
-la restituzione di mutui ipotecari.11
+la restituzione di mutui ipotecari.12
 
-4 Il prelievo anticipato può essere richiesto ogni cinque anni.12
+4 Il prelievo anticipato può essere richiesto ogni cinque anni.13
 5 I concetti di «proprietà d’abitazioni per uso proprio», di «partecipazioni» e di «uso
 
-proprio» sono definiti negli articoli 2–4 dell’ordinanza del 3 ottobre 199413 sulla
-promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale.14
+proprio» sono definiti negli articoli 2–4 dell’ordinanza del 3 ottobre 199414 sulla
+promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale.15
+6 Se l’assicurato è coniugato o è vincolato da un’unione domestica registrata, il
+
+versamento anticipato delle prestazioni di vecchiaia conformemente al capoverso 2
+lettere c e d e al capoverso 3 è ammesso soltanto previo consenso scritto del coniuge o
+del partner registrato. Se il consenso non può essere ottenuto o se è rifiutato,
+l’assicurato può adire il Tribunale.16
 Art. 4
 
 Cessione, costituzione in pegno, compensazione
 
 1 Per la cessione, la costituzione in pegno e la compensazione di diritti alle prestazioni
 
-si applica per analogia l’articolo 39 LPP.15
+si applica per analogia l’articolo 39 LPP.17
 2 Per la costituzione in pegno del capitale o delle prestazioni di previdenza per la
 
-proprietà d’abitazione dell’assicurato è applicabile per analogia l’articolo 30b LPP16 o
-l’articolo 331d del Codice delle obbligazioni17 e gli articoli 8–10 dell’ordinanza del
-3 ottobre 199418 sulla promozione della proprietà d’abitazioni mediante i fondi della
-previdenza professionale.19
-3 In caso di scioglimento del regime matrimoniale per cause diverse dal decesso, tutti
+proprietà d’abitazione dell’assicurato è applicabile per analogia l’articolo 30b LPP18 o
+l’articolo 331d del Codice delle obbligazioni19 e gli articoli 8–10 dell’ordinanza del
 
-o parte dei diritti alle prestazioni di vecchiaia possono essere ceduti dall’intestatario
-della previdenza al coniuge o essere assegnati a quest’ultimo dal giudice. Fatto salvo
-l’articolo 3, l’istituto dell’intestatario della previdenza deve versare l’importo da trasferire all’istituto indicato dal coniuge o ad un istituto di previdenza ai sensi
-dell’articolo 1 capoverso 1.20
-9
 10
 11
-
 12
+
 13
 14
 15
-
 16
+
 17
+
 18
 19
-20
 
 Nuovo testo giusta l’art. 22 n. 2 dell’O del 3 ott. 1994 sul libero passaggio, in vigore
 dal 1° gen. 1995 (RS 831.425).
@@ -222,28 +225,41 @@ mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RS
 RS 831.411
 Introdotto dall’art. 20 dell’O del 3 ott. 1994 sulla promozione della proprietà d’abitazioni
 mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RS 831.411).
+Introdotto dal n. I 4 dell’O del 29 set. 2006 concernente l’attuazione della L del
+18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
+la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
 Nuovo testo giusta l’art. 20 dell’O del 3 ott. 1994 sulla promozione della proprietà
 d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995
 (RS 831.411).
 RS 831.40
 RS 220
-RS 831.411
-Introdotto dall’art. 20 dell’O del 3 ott. 1994 sulla promozione della proprietà d’abitazioni
-mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RS 831.411).
-Introdotto dal n. I dell’O del 9 dic. 1996 (RU 1996 3455).
 
 3
 
 831.461.3
-Art. 5
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+
+3 ottobre 199420 sulla promozione della proprietà d’abitazioni mediante i fondi della
+previdenza professionale.21
+3 In caso di scioglimento del regime matrimoniale per cause diverse dal decesso, tutti
+
+o parte dei diritti alle prestazioni di vecchiaia possono essere ceduti dall’intestatario
+della previdenza al coniuge o essere assegnati a quest’ultimo dal giudice. Fatto salvo
+l’articolo 3, l’istituto dell’intestatario della previdenza deve versare l’importo da trasferire all’istituto indicato dal coniuge o ad un istituto di previdenza ai sensi
+dell’articolo 1 capoverso 1.22
+4 Il capoverso 3 si applica per analogia in caso di scioglimento giudiziale dell’unione
+
+domestica registrata qualora i partner abbiano concordato che i beni siano divisi
+secondo le norme del regime della partecipazione agli acquisti (art. 25 cpv. 1 secondo
+periodo della L del 18 giu. 200423 sull’unione domestica registrata).24
+Art. 5
 
 Investimenti
 
 1 I fondi della convenzione di previdenza vincolata possono essere investiti solo
 
-presso o tramite una banca assoggettata alla legge federale dell’8 novembre 193421
+presso o tramite una banca assoggettata alla legge federale dell’8 novembre 193425
 sulle banche e le casse di risparmio.
 2 Gli investimenti effettuati in nome proprio da una fondazione bancaria presso una
 
@@ -251,7 +267,7 @@ banca sono considerati depositi a risparmio di ogni singolo intestatario ai sens
 legge sulle banche e le casse di risparmio.
 3 L’articolo 71 capoverso 1 LPP e gli articoli 49 a 60 dell’ordinanza del 18 aprile
 
-1984 22 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+1984 26 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 (OPP 2) si applicano agli investimenti. I limiti previsti all’articolo 54 lettera b OPP 2
 non si applicano tuttavia alla concessione o alla ripresa di prestiti ipotecari destinati a
 finanziare la proprietà d’una abitazione che serve al fabbisogno dell’intestatario.
@@ -264,6 +280,33 @@ Fondazioni bancarie
 Le fondazioni bancarie i cui redditi e la sostanza sono destinati esclusivamente alla
 previdenza ai sensi della presente ordinanza sono assimilati, per quanto concerne
 l’assoggettamento all’imposta, agli istituti di previdenza secondo l’articolo 80 LPP.
+
+20
+21
+22
+23
+24
+
+25
+26
+
+4
+
+RS 831.411
+Introdotto dall’art. 20 dell’O del 3 ott. 1994 sulla promozione della proprietà d’abitazioni
+mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RS 831.411).
+Introdotto dal n. I dell’O del 9 dic. 1996 (RU 1996 3455).
+RS 211.231
+Introdotto dal n. I 4 dell’O del 29 set. 2006 concernente l’attuazione della L del
+18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
+la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
+RS 952.0
+RS 831.441.1
+
+831.461.3
+
+OPP 3
+
 Art. 7
 
 Deduzione dei contributi
@@ -285,32 +328,15 @@ lucrativa, ma al massimo fino al 40 per cento dell’importo limite superiore
 stabilito nell’articolo 8 capoverso 1 LPP, se non sono affiliati a un istituto di
 previdenza ai sensi dell’articolo 80 LPP.
 
-2 I coniugi possono pretendere queste deduzioni, ciascuno per conto proprio, se
-
-ambedue esercitano un’attività lucrativa e pagano i contributi a una forma riconosciuta di previdenza.
+2 I coniugi o i partner registrati possono pretendere queste deduzioni, ciascuno per
+conto proprio, se ambedue esercitano un’attività lucrativa e pagano i contributi a una
+forma riconosciuta di previdenza.27
 3 I contributi a forme riconosciute di previdenza possono essere versati al più tardi
 
-fino al raggiungimento dell’età ordinaria della rendita AVS (art. 21 cpv. 1 LAVS23).24
-
-21
-22
-23
-24
-
-4
-
-RS 952.0
-RS 831.441.1
-RS 831.10
-Introdotto dal n. I dell’O del 21 feb. 2001, in vigore dal 1° gen. 2001 (RU 2001 1068).
-
-831.461.3
-
-OPP 3
-
+fino al raggiungimento dell’età ordinaria della rendita AVS (art. 21 cpv. 1 LAVS28).29
 4 Nell’anno in cui è raggiunta l’età ordinaria della rendita, può essere versato l’intero
-contributo.25
 
+contributo.30
 Art. 8
 
 Obbligo d’attestazione
@@ -323,22 +349,33 @@ Art. 9
 1 La presente ordinanza, eccettuato l’articolo 6, entra in vigore il 1° gennaio 1987.
 2 L’articolo 6 entra retroattivamente in vigore il 1° gennaio 1985.
 
-Disposizione finale della modificazione del 21 febbraio 200126
-Alle beneficiarie delle classi d’età 1944, 1945 e 1946 possono essere versate prestazioni di vecchiaia al più presto sei anni prima del raggiungimento dell’età ordinaria
-della rendita AVS (art. 21 cpv. 1 LAVS27).
-
-25
-26
 27
 
-Introdotto dal n. I dell’O del 21 feb. 2001, in vigore dal 1° gen. 2001 (RU 2001 1068).
-RU 2001 1068
+28
+29
+30
+
+Nuovo testo giusta il n. I 4 dell’O del 29 set. 2006 concernente l’attuazione della L del
+18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
+la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
 RS 831.10
+Introdotto dal n. I dell’O del 21 feb. 2001, in vigore dal 1° gen. 2001 (RU 2001 1068).
+Introdotto dal n. I dell’O del 21 feb. 2001, in vigore dal 1° gen. 2001 (RU 2001 1068).
 
 5
 
 831.461.3
 
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+
+Disposizione finale della modificazione del 21 febbraio 200131
+Alle beneficiarie delle classi d’età 1944, 1945 e 1946 possono essere versate prestazioni di vecchiaia al più presto sei anni prima del raggiungimento dell’età ordinaria
+della rendita AVS (art. 21 cpv. 1 LAVS32).
+
+31
+32
+
 6
 
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+RU 2001 1068
+RS 831.10
