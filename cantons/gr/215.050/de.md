@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "215.050"
 title: "Verordnung über die Bevorschussung von Unterhaltsbeiträgen für unterhaltsberechtigte Kinder"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/49042/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49043/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9258"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Art.
 Begrenzung
 a) Leistungen
 
-Die Unterhaltsbeiträge werden höchstens bis zum Betrage von 708 Franken je Kind und Monat bevorschusst.
+Die Unterhaltsbeiträge werden höchstens bis zum Betrage von 718 Franken je Kind und Monat bevorschusst.
 Art.
 1
 
@@ -56,25 +56,25 @@ b) Anspruch
 bevorschussten Unterhaltsbeiträgen folgende Einkommensgrenzen nicht überschritten werden:
 a)
 
-beim nicht verpflichteten alleinstehenden Elternteil ein jährliches Einkommen von 42 482 Franken zuzüglich
-7 089 Franken für jedes weitere unterhaltsberechtigte Kind;
+beim nicht verpflichteten alleinstehenden Elternteil ein jährliches Einkommen von 43 092.– Franken zuzüglich
+7 191.– Franken für jedes weitere unterhaltsberechtigte Kind;
 
 b)
 
 beim nicht verpflichteten verheirateten oder in eheähnlichem Verhältnis lebenden Elternteil ein unter Einschluss des
-Einkommens des Partners jährliches Nettoeinkommen von 56 661 Franken zuzüglich 7 089 Franken für jedes
+Einkommens des Partners jährliches Nettoeinkommen von 57 474.– Franken zuzüglich 7 191.– Franken für jedes
 weitere unterhaltsberechtigte Kind;
 
 c)
 
-beim Halbwaisenkind ein jährliches Nettoeinkommen von 14 179 Franken.
+beim Halbwaisenkind ein jährliches Nettoeinkommen von 14 382.– Franken.
 
 2 Hat der nichtverpflichtete Elternteil oder sein Partner den Unterhalt für Kinder zu erbringen, die sich nicht unter seiner
 
 Obhut befinden, so erhöht sich die Einkommensgrenze um den Betrag der effektiven Unterhaltszahlungen.
 3
 
-10 Der den Freibetrag von 70 841 Franken übersteigende Teil des gesamten Nettovermögens wird zu einem Zehntel
+10 Der den Freibetrag von 71 858.– Franken übersteigende Teil des gesamten Nettovermögens wird zu einem Zehntel
 
 dem Einkommen zugerechnet.
 Art.
@@ -201,7 +201,7 @@ Art.
 
 Beratung
 
-Das Justiz-, Polizei- und Sanitätsdepartement erlässt Weisungen und berät die Gemeinden beim Vollzug dieser
+Das Departement für Volkswirtschaft und Soziales erlässt Weisungen und berät die Gemeinden beim Vollzug dieser
 Verordnung.
 Art.
 
@@ -245,15 +245,15 @@ SR 210
 
 8
 
-Fassung gemäss RB vom 14. Dezember 2004; tritt am 1. Januar 2005 in Kraft
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
 
 9
 
-Fassung gemäss RB vom 14. Dezember 2004; tritt am 1. Januar 2005 in Kraft
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
 
 10
 
-Fassung gemäss RB vom14. Dezember 2004; tritt am 1. Januar 2005 in Kraft
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
 
 11
 
@@ -269,7 +269,8 @@ Fassung gemäss GRB vom 29. November 1995; siehe FN zu Art. 1
 
 14
 
-Fassung gemäss GRB vom 3. März 1994; B vom 1. Juni 1993, 198; GRP 1993/94, 325 und 883
+Fassung gemäss Verordnung über die Aufhebung und Anpassung grossrätlicher Erlasse im Zusammenhang mit der
+Reorganisation der kantonalen Verwaltung; AGS 2006, KA 4266; am 1. Januar 2007 in Kraft getreten
 
 15
 

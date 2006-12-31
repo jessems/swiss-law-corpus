@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "215.050"
 title: "Verordnung über die Bevorschussung von Unterhaltsbeiträgen für unterhaltsberechtigte Kinder"
 lang: "rm"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/49042/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49043/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9258"
 format: "pdf"
 ---
@@ -32,7 +32,7 @@ Art.
 
 Object
 
-1 L'object dals pajaments anticipads èn las contribuziuns al mantegniment dal bab u da la mamma fixadas en ina
+1 L'object dals pajaments anticipads èn las contribuziuns al mantegniment dal bab u da la mamma ch'èn fixadas en ina
 
 decisiun giudiziala u en in contract da mantegniment en il senn da l'artitgel 287 CCS 7 .
 2 Anticipadas vegnan mo contribuziuns al mantegniment che n'èn betg scadidas dapli che dus mais avant l'inoltraziun da
@@ -45,7 +45,7 @@ Art.
 Limitaziun
 a) prestaziuns
 
-Las contribuziuns al mantegniment vegnan anticipadas sin il pli fin a la summa da 708 francs per uffant e mais.
+Las contribuziuns al mantegniment vegnan anticipadas sin il pli fin a la summa da 718 francs per uffant e per mais.
 Art.
 1
 
@@ -53,30 +53,30 @@ Art.
 
 b) dretg
 
-9 Il dretg sin il pajament anticipà da contribuziuns al mantegniment exista mo uschenavant, ch'ils suandants limits
+9 Il dretg sin il pajament anticipà da contribuziuns al mantegniment exista mo, uschenavant ch'ils suandants limits
 
 d'entrada na vegnan betg surpassads ensemen cun las contribuziuns al mantegniment anticipadas:
 a)
 
-tar il genitur senza obligaziun che viva sulet in'entrada annuala da 42 482 francs plus 7 089 francs per mintga uffant
+tar il genitur senza obligaziun che viva sulet in'entrada annuala da 43 092 francs plus 7 191 francs per mintga uffant
 supplementar cun dretg da mantegniment;
 
 b)
 
 tar il genitur senza obligaziun ch'è maridà u che viva en ina relaziun sumeglianta a la lètg in'entrada annuala netta
-da 56 661 francs inclusiv l'entrada dal partenari plus 7 089 francs per mintga uffant supplementar cun dretg da
+da 57 474 francs inclusiv l'entrada dal partenari plus 7 191 francs per mintga uffant supplementar cun dretg da
 mantegniment;
 
 c)
 
-tar il mez orfan in'entrada annuala netta da 14 179 francs.
+tar il mez orfan in'entrada annuala netta da 14 382 francs.
 
-2 Sch'il genitur senza obligaziun u ses partenari sto procurar il mantegniment d'uffants che n'èn betg affidads a sia tgira,
+2 Sch'il genitur senza obligaziun u sche ses partenari sto procurar il mantegniment d'uffants che n'èn betg affidads a sia
 
-s'augmenta il limit d'entrada per l'import dals pajaments da mantegniment effectivs.
+tgira, s'augmenta il limit d'entrada per l'import dals pajaments da mantegniment effectivs.
 3
 
-10 La part da tut la facultad netta che surpassa l'import liber da 70 841 francs vegn quintada per in dieschavel tar
+10 La part da tut la facultad netta che surpassa l'import liber da 71 858 francs vegn quintada per in dieschavel tar
 
 l'entrada.
 Art.
@@ -88,10 +88,10 @@ c) basa da calculaziun
 1 Sco entrada netta decisiva valan tut las entradas unicas e periodicas cun excepziun da la valur da locaziun da
 
 l'immobiglia abitada sez al domicil sminuida per las expensas che stattan en in connex direct cun l'obtenziun da l'entrada
-(custs per realisar il gudogn, custs per la tgira d'uffants, expensas professiunalas a norma dal dretg da taglia etc.) sco er
-per tut las prestaziuns ad assicuranzas socialas che pon vegnir deducidas tenor il dretg chantunal da taglia 12 .
-2 Sco facultad netta decisiva vala tut la facultad movibla ed immovibla suenter la deducziun dals daivets.
-3 L'entrada e la facultad da l'uffant vegnan quintadas tar l'entrada e la facultad dal genitur senza obligaziun.
+(custs per realisar il gudogn, custs per la tgira d'uffants, expensas professiunalas a norma dal dretg da taglia e.u.v.) sco
+er per tut las prestaziuns ad assicuranzas socialas che pon vegnir deducidas tenor il dretg chantunal da taglia 12 .
+2 Sco facultad netta decisiva vala tut la facultad movibla ed immovibla suenter la deducziun dals debits.
+3 L'entrada e la facultad da l'uffant vegnan quintadas tar l'entrada e tar la facultad dal genitur senza obligaziun.
 4 Per l'interpretaziun da dumondas dispitaivlas tenor l'alinea 1 vegn dal rest applitgà confurm al senn il dretg chantunal
 
 da taglia.
@@ -110,7 +110,7 @@ Art.
 
 Exclusiun dal dretg
 
-I n'exista nagin dretg da pajament anticipà, sche
+I n'exista nagin dretg da pajament anticipà, sche:
 a)
 
 i po vegnir spetgà da l'uffant ch'el finanzieschia ses mantegniment or d'agen gudogn u or d'agens meds;
@@ -139,7 +139,8 @@ Dumonda
 a) inoltraziun
 
 13 Dumondas per pajaments anticipads da contribuziuns al mantegniment ston vegnir inoltradas da l'uffant cun dretg
-da mantegniment u da ses represchentant legal a l'autoritad communala cumpetenta per il pajament anticipà.
+da mantegniment ubain da sia represchentanta legala u da ses represchentant legal a l'autoritad communala ch'è
+cumpetenta per il pajament anticipà.
 1
 
 2 La persuna che fa la dumonda è obligada da far indicaziuns confurmas a la vardad davart las relaziuns essenzialas per
@@ -151,10 +152,10 @@ Art.
 
 b) cuntegn
 
-1 En la dumonda ston vegnir fatgas indicaziuns davart las persunalias, las relaziuns d'entrada e da facultad da l'uffant
+1 En la dumonda ston vegnir fatgas indicaziuns davart las persunalias e davart las relaziuns d'entrada e da facultad da
 
-cun dretg da mantegniment, da ses geniturs ed eventualmain d'ina terza persuna ch'è maridada cun il genitur senza
-obligaziun u che viva cun quel en ina relaziun sumeglianta a la lètg.
+l'uffant cun dretg da mantegniment, da ses geniturs ed eventualmain d'ina terza persuna ch'è maridada cun il genitur
+senza obligaziun u che viva cun quel en ina relaziun sumeglianta a la lètg.
 2 A la dumonda ston vegnir agiuntads:
 
 a)
@@ -172,8 +173,8 @@ ina glista da las contribuziuns al mantegniment retardadas.
 
 3 Mintga midada da las relaziuns preschentadas en la dumonda (maridaglia, maiorennitad, mort, midada da la patruna u
 
-dal patrun, entrada, facultad etc.) sto vegnir communitgada immediatamain a l'autoritad communala cumpetenta per il
-pajament anticipà.
+dal patrun, entrada, facultad e.u.v.) sto vegnir communitgada immediatamain a l'autoritad communala ch'è cumpetenta
+per il pajament anticipà.
 Art.
 
 10
@@ -201,8 +202,8 @@ Art.
 
 Cussegliaziun
 
-Il departament da giustia, polizia e sanitad relascha directivas e cusseglia las vischnancas tar l'execuziun da questa
-ordinaziun.
+Il departament d'economia publica e fatgs socials relascha directivas e cusseglia las vischnancas tar l'execuziun da
+questa ordinaziun.
 Art.
 
 13
@@ -210,11 +211,11 @@ Art.
 Entrada en vigur
 
 1 Questa ordinaziun entra en vigur il 1. da schaner 1987.
-2 Cun quest termin vegn abolida l’ordinaziun davart il pajament anticipà da contribuziuns al mantegniment per uffants
+2 Cun quest termin vegn abolida l'ordinaziun davart il pajament anticipà da contribuziuns al mantegniment per uffants
 
 minorens dals 27 da settember 1977 15 .
-annotaziun finala
 
+annotaziun finala
 1
 
 versiun tenor CCG dals 29 da november 1995; M dals 22 d'avust 1993, 269; PCG 1995/96, 399, 488
@@ -225,7 +226,7 @@ CS 210
 
 3
 
-uss art. 40
+ussa art. 40
 
 4
 
@@ -245,15 +246,15 @@ CS 210
 
 8
 
-versiun tenor CR dals 14 da december 2004; entra en vigur il 1. da schaner 2005
+versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
 
 9
 
-versiun tenor CR dals 14 da december 2004; entra en vigur il 1. da schaner 2005
+versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
 
 10
 
-versiun tenor CR dals 14 da december 2004; entra en vigur il 1. da schaner 2005
+versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
 
 11
 
@@ -269,7 +270,8 @@ versiun tenor CCG dals 29 da november 1995; vesair A tar l'art. 1
 
 14
 
-formulaziun tenor CCG dals 3 da mars 1994; M dal 1. da zercladur 1993, 198; PCG 1993/94, 325 ed 883
+versiun tenor l'ordinaziun davart l'aboliziun e l'adattaziun da relaschs dal cussegl grond en connex cun la
+reorganisaziun da l'administraziun chantunala; CUL 2006, FUC 4266; entrà en vigur il 1. da schaner 2007
 
 15
 
