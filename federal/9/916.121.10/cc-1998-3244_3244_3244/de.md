@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Verordnung vom 7. Dezember 1998 über die Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen (VEAGOG)"
 short: "VEAGOG"
 lang: "de"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20061001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20061001-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Obst und Gartenbauerzeugnissen
 916.121.10
 
 (VEAGOG)
-vom 7. Dezember 1998 (Stand am 27. Juni 2006)
+vom 7. Dezember 1998 (Stand am 2. August 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10, 21 Absätze 2 und 4, 177, 180 Absatz 3, 181 Absatz 3
@@ -88,7 +88,9 @@ wird (Bewirtschaftungsperiode), ab und bis zu den vom Bundesamt
 bestimmten Daten. Diese werden auf Grund des voraussichtlichen Angebots
 an gleichartiger Schweizer Ware handelsüblicher Qualität festgelegt. Als
 gleichartig gelten ungeachtet der Art ihrer Verpackung Waren, die in der
-gleichen Tarifnummer und allenfalls statistischen Sonderausscheidung aufgeführt sind.
+gleichen Tarifnummer, innerhalb derselben Gruppe nach Anhang 3 und
+allenfalls innerhalb der gleichen statistischen Sonderausscheidung aufgeführt
+sind.7
 
 2 Ausserhalb
 
@@ -101,11 +103,13 @@ Freigabe von Zollkontingentsteilmengen
 1 Das Bundesamt gibt Zollkontingentsteilmengen für die Einfuhr nach Massgabe der
 
 Nachfrage frei, wenn das Angebot an gleichartiger Schweizer Ware handelsüblicher
-Qualität den geschätzten wöchentlichen Bedarf nicht zu decken vermag.
+Qualität den geschätzten wöchentlichen Bedarf nicht zu decken vermag. Bei der
+Freigabe ist die statistische Sonderausscheidung als Kriterium für die Gleichartigkeit
+auf Waren der Tarifnummern 0705.1911 und 0709.9041 beschränkt.8
 2 Es gibt keine Zollkontingentsteilmengen für die Einfuhr frei, wenn das Angebot an
 
 gleichartiger Schweizer Ware handelsüblicher Qualität den geschätzten wöchentlichen Bedarf zu decken vermag. In dieser Zeit kommt der reduzierte AKZA nach
-Anhang 1 der Agrareinfuhrverordnung vom 7. Dezember 19987 zur Anwendung. Er
+Anhang 1 der Agrareinfuhrverordnung vom 7. Dezember 19989 zur Anwendung. Er
 kann vom Eidgenössischen Volkswirtschaftsdepartement (Departement) geändert
 werden.
 3 In Abweichung von Absatz 2 kann das Bundesamt Zollkontingentsteilmengen für
@@ -115,8 +119,20 @@ die Einfuhr freigeben:
 6
 7
 8
+9
 
 2
+
+SR 632.10 Anhang
+Fassung des Satzes gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 2527).
+Satz eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 2527).
+SR 916.01
+
+Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
+
+916.121.10
 
 a.
 
@@ -126,18 +142,9 @@ der Verarbeitungsindustrie für die Herstellung von Produkten der Tarifnummern 0
 b.
 
 vom 1. April bis zum 14. Juni bis zu 2500 t Äpfel der Tarifnummern
-0808.1022 und 0808.1032, um die Angebotsvielfalt zu vergrössern.8
-
-SR 632.10 Anhang
-SR 916.01
-Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000
-(AS 2000 392).
-
-Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
+0808.1022 und 0808.1032, um die Angebotsvielfalt zu vergrössern.10
 
 Art. 6
-
-916.121.10
 
 Verteilung der Zollkontingentsteilmengen
 
@@ -154,15 +161,15 @@ zum AKZA und den gesamten Inlandleistungen aller Berechtigten im Vorjahr; der Be
 b.
 
 bei den übrigen Waren: nach Massgabe der Einfuhren der Berechtigten zum
-KZA und zum AKZA im Vorjahr.9
+KZA und zum AKZA im Vorjahr.11
 
 2 Die nach Artikel 5 Absatz 3 Buchstabe a für die Einfuhr freigegebenen Zollkontin-
 
-gentsteilmengen werden anteilsmässig auf Grund der beantragten Mengen zugeteilt.10 Das Bundesamt kann die Zuteilung der Zollkontingentsanteile an Auflagen
+gentsteilmengen werden anteilsmässig auf Grund der beantragten Mengen zugeteilt.12 Das Bundesamt kann die Zuteilung der Zollkontingentsanteile an Auflagen
 binden, welche sicherstellen, dass die eingeführte Ware industriell verarbeitet wird.
 Gemäss der anteilsmässigen Verteilung auf Grund der beantragten Mengen getätigte
 Einfuhren werden bei der Verteilung nach den Kriterien von Absatz 1 nicht berücksichtigt.
-Art. 711
+Art. 713
 
 Auflagen
 
@@ -178,22 +185,17 @@ b.
 am Tag nach dem in Artikel 4 Absatz 1 Buchstabe b festgelegten Datum
 oder
 
-c.12 am Tag nach Ablauf der zeitlich befristeten Freigabe ohne Zuteilung
-(Anhang 2 der VEAGOG-Freigabeverordnung vom 12. Jan. 200013).
-2 Als verfügbar gelten Warenmengen, die im entsprechenden Zeitpunkt auf Handels-
-
-stufe vorhanden sind; nicht eingerechnet werden dabei Warenmengen, die sich im
-Verkaufsraum für den Endverbrauch von Detailgeschäften befinden, sowie Vorräte,
-die den Bedarf von höchstens zwei Tagen decken. Diese Vorräte müssen jedoch
-innerhalb von zwei Tagen aufgebraucht werden. Der Bedarf wird an den Einfuhren
-gemessen, die innerhalb eines Zeitraumes von höchstens einem Monat vor dem entsprechenden Zeitpunkt getätigt worden sind.
-
-9
+c.14 am Tag nach Ablauf der zeitlich befristeten Freigabe ohne Zuteilung
+(Anhang 2 der VEAGOG-Freigabeverordnung vom 12. Jan. 200015).
 10
 11
 12
 13
+14
+15
 
+Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000
+(AS 2000 392).
 Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004
 (AS 2004 3443).
 Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
@@ -207,14 +209,22 @@ SR 916.121.100
 3
 
 916.121.10
-Art. 8
 
 Landwirtschaft
+
+2 Als verfügbar gelten Warenmengen, die im entsprechenden Zeitpunkt auf Handels-
+
+stufe vorhanden sind; nicht eingerechnet werden dabei Warenmengen, die sich im
+Verkaufsraum für den Endverbrauch von Detailgeschäften befinden, sowie Vorräte,
+die den Bedarf von höchstens zwei Tagen decken. Diese Vorräte müssen jedoch
+innerhalb von zwei Tagen aufgebraucht werden. Der Bedarf wird an den Einfuhren
+gemessen, die innerhalb eines Zeitraumes von höchstens einem Monat vor dem entsprechenden Zeitpunkt getätigt worden sind.
+Art. 8
 
 Besondere Einfuhrtoleranzen bei Sendungen
 
 Frische Früchte und frisches Gemüse dürfen ohne GEB und zum KZA in allen Verkehrsarten in Mengen von bis zu 20 kg brutto eingeführt werden, wenn sie ausschliesslich für den privaten Bedarf bestimmt sind.
-Art. 914
+Art. 916
 
 Konformitätskontrolle für die Ausfuhr
 
@@ -236,6 +246,11 @@ Art. 10
 Erhöhung des Zollkontingents
 
 Das Bundesamt kann das Zollkontingent Nummer 16 vorübergehend erhöhen:
+
+16
+
+4
+
 a.
 
 für spezielle Sorten oder Qualitäten von Erbsen, Bohnen, Karotten und Spinat nach Massgabe des Bedarfs sowie der vorhandenen Menge an frischem,
@@ -249,17 +264,18 @@ c.
 
 für die Zuteilung einer Mindestmenge an Erstgesuchsteller.
 
-Art. 1115
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 936).
+
+Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
+
+Art. 1117
+
+916.121.10
 
 Zuteilung der Zollkontingentsanteile
 
 Das Bundesamt teilt die Zollkontingentsanteile nach folgenden Kriterien zu:
-
-14
-15
-
-4
-
 a.
 
 35 Prozent entsprechend den Einfuhren zum KZA und AKZA während dreier Jahre bis zum 30. September vor Beginn der Kontingentsperiode;
@@ -271,15 +287,6 @@ Grund eines Verarbeitungsauftrags während dreier Jahre bis zum 30. September vo
 frischem, zur Verarbeitung bestimmtem Schweizer Gemüse. Das Bundesamt
 legt die Frist fest, innerhalb derer die Inlandübernahmen mitzuteilen sind.
 
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
-(AS 2002 936).
-Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Okt. 2006
-(AS 2006 2527).
-
-Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
-
-916.121.10
-
 3. Abschnitt: Schnittblumen
 Art. 12
 
@@ -288,16 +295,16 @@ Zollkontingent
 1 Die Kontingentsperiode dauert jeweils vom 1. Mai bis zum 25. Oktober.
 1bis Für die zeitliche Aufteilung (Art. 13) und die Zuteilung (Art. 14) werden das
 Zollkontingent Nummer 13 und das Zollkontingent Nummer 105 nach Anhang 2 der
-Freihandelsverordnung vom 8. März 200216 zusammengezählt (aggregierte Zollkontingentsmenge).17
+Freihandelsverordnung vom 8. März 200218 zusammengezählt (aggregierte Zollkontingentsmenge).19
 2 Frische Schnittblumen können zum KZA eingeführt werden, sofern das Bundesamt
 
 Zollkontingentsteilmengen für die Einfuhr freigibt.
 3 Je nach Marktbedarf und Schweizer Angebot kann das Bundesamt das Zollkontin-
 
 gent Nummer 13 erhöhen.
-4 ...18
+4 ...20
 
-Art. 1319
+Art. 1321
 
 Zeitliche Aufteilung des Zollkontingentes
 
@@ -310,20 +317,35 @@ Zuteilung der Zollkontingentsanteile
 1 Das Bundesamt teilt die aggregierte Zollkontingentsmenge den Zollkontingent-
 
 anteilsberechtigten nach Massgabe ihrer Einfuhren zum KZA und zum AKZA
-während der nach Artikel 13 festgelegten Perioden des Vorjahres zu.20
-2 Die Zuteilung erfolgt jeweils im April. Betragen die Zollkontingentsanteile eines
-
-Berechtigten insgesamt weniger als 3000 Kilogramm brutto, so kann er sie während
-der Periode vom 1. Mai bis zum 25. Oktober frei ausnützen.
-3 ...21
-4 Die Verteilung der zusätzlichen Mengen nach Artikel 12 Absatz 3 erfolgt:
-
-16
+während der nach Artikel 13 festgelegten Perioden des Vorjahres zu.22
 17
 18
 19
 20
 21
+
+Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Okt. 2006
+(AS 2006 2527).
+SR 632.421.0
+Eingefügt durch Ziff. I der V vom 8. März 2002 (AS 2002 936). Fassung gemäss Ziff. I
+der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004 (AS 2004 3443).
+Eingefügt durch Ziff. I der V vom 8. März 2002 (AS 2002 936). Aufgehoben durch
+Ziff. III 2 der V vom 18. Aug. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 4599).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 936).
+
+5
+
+916.121.10
+
+Landwirtschaft
+
+2 Die Zuteilung erfolgt jeweils im April. Betragen die Zollkontingentsanteile eines
+
+Berechtigten insgesamt weniger als 3000 Kilogramm brutto, so kann er sie während
+der Periode vom 1. Mai bis zum 25. Oktober frei ausnützen.
+3 ...23
+4 Die Verteilung der zusätzlichen Mengen nach Artikel 12 Absatz 3 erfolgt:
 
 a.
 
@@ -334,30 +356,12 @@ b.
 nach Massgabe der Inlandleistung; das Bundesamt legt einen Schlüssel zur
 Verteilung der Zollkontingentsanteile auf Grund der Kaufverträge für
 Schweizer Ware fest, die sich auf die entsprechende Kontingentsperiode
+beziehen; die Kaufverträge müssen innerhalb der vom Bundesamt festgelegten Frist bei diesem eintreffen.24
 
-SR 632.421.0
-Eingefügt durch Ziff. I der V vom 8. März 2002 (AS 2002 936). Fassung gemäss Ziff. I
-der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004 (AS 2004 3443).
-Eingefügt durch Ziff. I der V vom 8. März 2002 (AS 2002 936). Aufgehoben durch
-Ziff. III 2 der V vom 18. Aug. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 4599).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
-(AS 2002 936).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
-(AS 2002 936).
-Aufgehoben durch Ziff. I der V vom 23. Juni 2004, mit Wirkung seit 1. Nov. 2004
-(AS 2004 3443).
-
-5
-
-916.121.10
-
-Landwirtschaft
-
-beziehen; die Kaufverträge müssen innerhalb der vom Bundesamt festgelegten Frist bei diesem eintreffen.22
 5 Ist die Summe der nach Absatz 1 und Absatz 4 Buchstabe b zugeteilten Kontin-
 
 gentsanteile zuzüglich 200 Tonnen brutto kleiner als die durchschnittliche Importmenge zum KZA und AKZA der drei vorangehenden Kontingentsperioden, wird die
-Differenz durch Erhöhung der in Absatz 4 Buchstabe a festgesetzten Menge ausgeglichen. Diese zusätzliche Menge wird durch Versteigerung zugeteilt.23
+Differenz durch Erhöhung der in Absatz 4 Buchstabe a festgesetzten Menge ausgeglichen. Diese zusätzliche Menge wird durch Versteigerung zugeteilt.25
 
 4. Abschnitt: Mostobst und Obsterzeugnisse
 Art. 15
@@ -381,8 +385,31 @@ Nummer 20 und 21
 1 Die Zollkontingente Nummer 20 und 21 werden vom Bundesamt versteigert.
 2 Die Zollkontingentsanteile am Zollkontingent Nummer 20 werden im Laufe des
 
-zweiten Semesters zugeteilt.24
-Art. 1725
+zweiten Semesters zugeteilt.26
+22
+23
+24
+25
+26
+
+6
+
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 936).
+Aufgehoben durch Ziff. I der V vom 23. Juni 2004, mit Wirkung seit 1. Nov. 2004
+(AS 2004 3443).
+Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004
+(AS 2004 3443).
+Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004
+(AS 2004 3443).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5551).
+
+Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
+
+Art. 1727
+
+916.121.10
 
 Zuteilung der Zollkontingentsanteile am Zollkontingent Nummer 31
 
@@ -393,35 +420,14 @@ nach Massgabe der Inlandleistung im Exportbereich zugeteilt.
 
 stellern zugeteilt, die vorgängig und auf eigene Rechnung die verlangten Ausgleichsexporte getätigt haben.
 
-22
-23
-24
-25
-
-6
-
-Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004
-(AS 2004 3443).
-Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004
-(AS 2004 3443).
-Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5551).
-Fassung gemäss Anhang Ziff. 7 der V vom 22. Dez. 2004 über die Änderung des
-Zolltarifs im Anhang zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit
-Abkommen vom 26. Oktober 2004 zwischen der Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse, in Kraft seit 1. Febr. 2005 (AS 2005 503).
-
-Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
-
-916.121.10
-
 5. Abschnitt: Obstgehölze
-Art. 1826
-Art. 18a27
+Art. 1828
+Art. 18a29
 
 Freigabe des Zollkontingents Obstgehölze
 
 Das Zollkontingent Nummer 104 (Obstgehölze) nach Anhang 2 der Verordnung
-vom 8. März 200228 über die Zollansätze für Waren im Verkehr mit der EFTA und
+vom 8. März 200230 über die Zollansätze für Waren im Verkehr mit der EFTA und
 den EG wird in folgenden Teilmengen für die Einfuhr freigegeben:
 Zollkontingentsteilmenge
 
@@ -451,17 +457,16 @@ Bundesamt für Landwirtschaft
 
 Das Bundesamt legt die Daten nach Artikel 4 Absatz 1 Buchstabe b, Artikel 6
 Absatz 1 Buchstabe a, Artikel 11 Buchstaben b und Artikel 14 Absatz 4 sowie die
-Zollkontingentsteilmengen nach Artikel 5 Absätze 1 und 3 Buchstabe b und Artikel 12 Absatz 3 in einer Verordnung fest.29 Es veröffentlicht den Inhalt dieser Verordnung und deren Änderungen in den Zollämtern. Es kann sie zusätzlich auf elektronischem Weg veröffentlichen. Der Text der jeweiligen Verordnungsänderungen
-wird in der Amtlichen Sammlung des Bundesrechts nicht veröffentlicht; auf die
-erfolgten Änderungen wird in der Amtlichen Sammlung monatlich hingewiesen. Der
-vollständige Text der Verordnungsänderungen kann beim Bundesamt eingesehen
-oder bezogen werden.
+Zollkontingentsteilmengen nach Artikel 5 Absätze 1 und 3 Buchstabe b und Artikel 12 Absatz 3 in einer Verordnung fest.31 Es veröffentlicht den Inhalt dieser Ver27
 
-26
-27
 28
 29
+30
+31
 
+Fassung gemäss Anhang Ziff. 7 der V vom 22. Dez. 2004 über die Änderung des
+Zolltarifs im Anhang zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit
+Abkommen vom 26. Oktober 2004 zwischen der Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse, in Kraft seit 1. Febr. 2005 (AS 2005 503).
 Aufgehoben durch Ziff. I der V vom 26. Juni 2002 (AS 2002 2509).
 Eingefügt durch Ziff. I der V vom 8. März 2002 (AS 2002 936). Fassung gemäss Ziff. I
 der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5551).
@@ -472,15 +477,21 @@ Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Okt. 2006
 7
 
 916.121.10
-Art. 20
 
 Landwirtschaft
+
+ordnung und deren Änderungen in den Zollämtern. Es kann sie zusätzlich auf elektronischem Weg veröffentlichen. Der Text der jeweiligen Verordnungsänderungen
+wird in der Amtlichen Sammlung des Bundesrechts nicht veröffentlicht; auf die
+erfolgten Änderungen wird in der Amtlichen Sammlung monatlich hingewiesen. Der
+vollständige Text der Verordnungsänderungen kann beim Bundesamt eingesehen
+oder bezogen werden.
+Art. 20
 
 Konformitätskontrollstelle
 
 1 Das Bundesamt beauftragt eine private Organisation mit der Kontrolle der Kon-
 
-formität mit den Normen der Europäischen Gemeinschaft.30
+formität mit den Normen der Europäischen Gemeinschaft.32
 2 Der Leistungsauftrag wird mittels Vertrag für einen Zeitraum von höchstens vier
 
 Jahren erteilt. Es besteht kein Rechtsanspruch auf ein Mandat für die Durchführung
@@ -500,7 +511,7 @@ Art. 21
 
 Datenerhebung
 
-Die Kantone sind für die Erhebung der Daten nach Artikel 28 der Agrareinfuhrverordnung vom 7. Dezember 199831 verantwortlich.
+Die Kantone sind für die Erhebung der Daten nach Artikel 28 der Agrareinfuhrverordnung vom 7. Dezember 199833 verantwortlich.
 Art. 22
 
 Koordinationsstellen
@@ -510,16 +521,16 @@ Koordinationsstellen
 tone nach Artikel 21 beauftragen und ihnen weitere Aufgaben zuteilen.
 2 Es kann die Koordinationsstellen mit der Erhebung der Daten nach Artikel 28 der
 
-Agrareinfuhrverordnung vom 7. Dezember 199832 beauftragen.
+Agrareinfuhrverordnung vom 7. Dezember 199834 beauftragen.
 3 Der Leistungsauftrag wird mittels Vertrag für einen Zeitraum von höchstens vier
 
 Jahren erteilt. Es besteht kein Rechtsanspruch auf den Abschluss eines Leistungsauftrages.
 4 Das Bundesamt kann dafür Entschädigungen leisten.
 5 Es beaufsichtigt die Stellen nach Absatz 1.
 
-30
-31
 32
+33
+34
 
 8
 
@@ -550,7 +561,7 @@ auf die zuviel eingeführte Ware den AKZA zu entrichten.
 
 Namen des GEB-Inhabers, der die Waren eingeführt hat, nicht angeben will oder
 kann, muss er sie nach Absatz 1 Buchstabe a selbst vom Markt fernhalten oder nach
-Buchstaben b den entsprechenden AKZA entrichten.33
+Buchstaben b den entsprechenden AKZA entrichten.35
 
 4. Abschnitt: Schlussbestimmungen
 Art. 24
@@ -558,7 +569,7 @@ Art. 24
 Vollzug
 
 Das Bundesamt vollzieht diese Verordnung.
-Art. 2534
+Art. 2536
 
 Übergangsbestimmung zur Änderung vom 23. Juni 2004
 
@@ -569,8 +580,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-33
-34
+35
+36
 
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4907).
@@ -583,7 +594,7 @@ Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004 (AS 2004 3443).
 
 Landwirtschaft
 
-Anhang 135
+Anhang 137
 (Art. 1 und 2)
 Marktordnung
 Tarifnummer
@@ -606,13 +617,11 @@ Obstgehölze
 Schnittblumen
 0603.
 
-0603.1031/1039
-0603.1041/1049
-0603.1051
-0603.1059
-0603.1061
-0603.1069
-35
+0603.1110/1120
+0603.1210/1220
+0603.1310/1320
+0603.1410/1420
+37
 
 10
 
@@ -648,32 +657,47 @@ Blüten (Blumen) und Blütenknospen, geschnitten, zu Binde- oder
 Zierzwecken, frisch, getrocknet, gebleicht, gefärbt, imprägniert oder
 anders behandelt:
 – frisch:
-– – vom 1. Mai bis 25. Oktober:
-– – – Nelken
-– – – Rosen
-– – – andere:
-– – – – innerhalb des Zollkontingents (K-Nr. 13):
+– – Rosen:
+– – – vom 1. Mai bis 25. Oktober
+– – Nelken:
+– – – vom 1. Mai bis 25. Oktober
+– – Orchideen:
+– – – vom 1. Mai bis 25. Oktober
+– – Chrysanthemen:
+– – – vom 1. Mai bis 25. Oktober
+
+Bereinigt durch Ziff. II der V vom 10. Jan. 2001 (AS 2001 330), Anhang Ziff. 16
+der V vom 3. Juli 2001 (AS 2001 2091), Ziff. II der V vom 26. Juni 2002 (AS 2002 2509)
+und Anhang Ziff. 7 der V vom 22. Dez. 2004 über die Änderung des Zolltarifs im
+Anhang zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit Abkommen
+vom 26. Okt. 2004 zwischen der Schweiz und der EG über landwirtschaftliche
+Verarbeitungserzeugnisse (AS 2005 503), Ziff. II Abs. 1 der V vom 9. Juni 2006
+(AS 2006 2527) sowie Anhang 4 Ziff. II 14 der V vom 28. Juni 2006, in Kraft seit
+1. Jan. 2007 (AS 2006 2995).
+
+Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
+
+916.121.10
+
+Marktordnung
+Tarifnummer
+
+Warenbezeichnung
+
+0603.1911
+0603.1919
+
+– – andere:
+– – – vom 1. Mai bis 25. Oktober:
+– – – – innerhalb des Zollkontingents (K-Nr. 13) eingeführt:
 – – – – – verholzend
 – – – – – andere
 – – – – andere:
 – – – – – verholzend
 – – – – – andere
 
-Bereinigt durch Ziff. II der V vom 10. Jan. 2001 (AS 2001 330), Anhang Ziff. 16
-der V vom 3. Juli 2001 (AS 2001 2091), Ziff. II der V vom 26. Juni 2002 (AS 2002 2509)
-und Anhang Ziff. 7 der V vom 22. Dez. 2004 über die Änderung des Zolltarifs im
-Anhang zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit Abkommen
-vom 26. Oktober 2004 zwischen der Schweiz und der EG über landwirtschaftliche
-Verarbeitungserzeugnisse, in Kraft seit 1. Febr. 2005 (AS 2005 503).
-
-Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
-
-Marktordnung
-Tarifnummer
-
-916.121.10
-
-Warenbezeichnung
+0603.1921
+0603.1929
 
 Frisches Gemüse und frisches Obst
 0702.
@@ -681,7 +705,8 @@ Tomaten, frisch oder gekühlt:
 0702.0010/0019
 – Cherry-Tomaten (Kirschentomaten)
 0702.0020/0029
-– Peretti-Tomaten (längliche Form)
+– Peretti-Tomaten (längliche Form) ), ausgenommen so genannte
+Sugo-Peretti-Tomaten, eingeführt vom 20. August bis 23. September
 0702.0030/0039
 – andere Tomaten, mit einem Durchmesser von 80 mm und mehr
 (so genannte Fleischtomaten)
@@ -745,25 +770,6 @@ Kohl, Blumenkohl, Wirsingkohl, Kohlrabi und ähnliche essbare Kohlarten der Gatt
 – – Kohlrabi
 0704.9080/9089
 – – Federkohl
-0705.
-Salate (Lactuca sativa) und Zichorien (Cichorium spp.), frisch oder
-gekühlt:
-– Salate:
-– – Kopfsalate:
-0705.1111/1119
-– – – Eisbergsalate ohne Umblatt
-0705.1120/1129
-– – – Batavia und andere Eisbergsalate
-0705.1191/1199
-– – – andere
-– – andere:
-0705.1910/1919
-– – – Lattich
-– – – Lattughino:
-0705.1920/1929
-– – – – Eichenlaubsalat
-0705.1930/1939
-– – – – Lollo rot
 
 11
 
@@ -776,10 +782,20 @@ Tarifnummer
 
 Warenbezeichnung
 
-0705.1940/1949
-0705.1950/1959
-0705.1990/1999
+0705.
 
+Salate (Lactuca sativa) und Zichorien (Cichorium spp.), frisch oder
+gekühlt:
+– Salate:
+– – Kopfsalate:
+– – – Eisbergsalate ohne Umblatt
+– – – Batavia und andere Eisbergsalate
+– – – andere
+– – andere:
+– – – Lattich
+– – – Lattughino:
+– – – – Eichenlaubsalat
+– – – – Lollo rot
 – – – – anderer Lollo
 – – – – anderer
 – – – andere
@@ -823,19 +839,16 @@ Hülsenfrüchte, auch ausgelöst, frisch oder gekühlt:
 – – Schwertbohnen (so genannte Piattoni- oder Cocobohnen)
 – – Spargel- oder Schnurbohnen (long beans)
 – – extrafeine Bohnen (mind. 500 Stück je kg)
-– – andere
-– andere Hülsenfrüchte:
-– – zur menschlichen Ernährung
-Andere Gemüse, frisch oder gekühlt:
-– Artischocken
-– Spargeln:
-– – Grünspargeln
-– Auberginen
-– Sellerie, ausgenommen Knollensellerie:
-– – grüner Stangensellerie
-– – gebleichter Stangensellerie
-– – anderer
 
+0705.1111/1119
+0705.1120/1129
+0705.1191/1199
+0705.1910/1919
+0705.1920/1929
+0705.1930/1939
+0705.1940/1949
+0705.1950/1959
+0705.1990/1999
 0705.2110/2119
 0705.2910/2919
 0705.2920/2929
@@ -865,15 +878,6 @@ Andere Gemüse, frisch oder gekühlt:
 0708.2021/2029
 0708.2031/2039
 0708.2041/2049
-0708.2091/2099
-0708.9080/9089
-0709.
-0709.1010/1019
-0709.2010/2019
-0709.3010/3019
-0709.4010/4019
-0709.4020/4029
-0709.4090/4099
 
 12
 
@@ -886,8 +890,19 @@ Tarifnummer
 
 Warenbezeichnung
 
-0709.7010/7019
+0708.2091/2099
 
+– – andere
+– andere Hülsenfrüchte:
+– – zur menschlichen Ernährung
+Andere Gemüse, frisch oder gekühlt:
+– Spargeln:
+– – Grünspargeln
+– Auberginen
+– Sellerie, ausgenommen Knollensellerie:
+– – grüner Stangensellerie
+– – gebleichter Stangensellerie
+– – anderer
 – Spinat, Neuseelandspinat (Tetragonia)
 – andere:
 – – Kardy
@@ -897,6 +912,7 @@ Warenbezeichnung
 – – Zucchetti (einschliesslich Zucchettiblüten)
 – – Mangold (Krautstiele, Schnittmangold)
 – – Nüsslisalat
+– – Artischocken
 Äpfel, Birnen und Quitten, frisch:
 – – andere Äpfel:
 – – – in offener Packung
@@ -924,6 +940,14 @@ Transports zu Mus gewordene Früchte:
 – Brombeeren
 – Johannisbeeren, einschliesslich Cassis
 
+0708.9080/9089
+0709.
+0709.2010/2019
+0709.3010/3019
+0709.4010/4019
+0709.4020/4029
+0709.4090/4099
+0709.7010/7019
 0709.9011/9019
 0709.9020/9029
 0709.9030/9039
@@ -931,6 +955,7 @@ Transports zu Mus gewordene Früchte:
 0709.9050/9059
 0709.9060/9069
 0709.9070/9079
+0709.9083/9089
 0808.
 0808.1021/1029
 0808.1031/1039
@@ -947,15 +972,12 @@ Transports zu Mus gewordene Früchte:
 0810.1010/1019
 0810.2010/2019
 0810.2020/2029
-0810.3010/3019
+0810.9093/9095
 Tiefkühlgemüse
 0710.
 0710.2110/2190
 0710.2291/2299
 0710.3011/3019
-0710.8011/8019
-
-0710.9011/9019
 
 Gemüse, nicht gekocht oder in Wasser oder Dampf gekocht, gefroren:
 – Hülsenfrüchte, auch ausgelöst:
@@ -963,6 +985,20 @@ Gemüse, nicht gekocht oder in Wasser oder Dampf gekocht, gefroren:
 – Bohnen (Vigna spp., Phaseolus spp.)
 – Spinat, Neuseelandspinat (Tetragonia)
 – andere Gemüse:
+
+13
+
+916.121.10
+
+Landwirtschaft
+
+Marktordnung
+Tarifnummer
+
+Warenbezeichnung
+
+0710.8011/8019
+
 – Karotten, Blumenkohl, Rosenkohl, Broccoli, Kohlrabi,
 Schwarzwurzeln, Mangold, Lattich, Lauch, Rhabarber, Sellerie,
 Speisezwiebeln und Zucchetti
@@ -973,16 +1009,7 @@ Broccoli, Kohlrabi, Schwarzwurzeln, Mangold, Lattich, Lauch,
 Rhabarber, Sellerie, Speisezwiebeln oder Zucchetti, auch Kartoffeln
 enthaltend
 
-13
-
-916.121.10
-
-Marktordnung
-Tarifnummer
-
-Landwirtschaft
-
-Warenbezeichnung
+0710.9011/9019
 
 Mostobst und Obsterzeugnisse
 0808.
@@ -1047,25 +1074,39 @@ nicht mehr als 2 Liter
 – – – – ohne Zusatz von Zucker oder anderen Süssstoffen:
 2202.9051/9059
 – – – – – Kernobstsaft und kernobstsafthaltige Mischungen
-– – – Gemüsesäfte:
-2202.9071/9079
-– – – – kernobstsafthaltige Mischungen
-2206.
-Andere gegorene Getränke (z. B. Apfelwein, Birnenwein, Met);
-Mischungen von gegorenen Getränken sowie Mischungen von
-gegorenen Getränken und nichtalkoholischen Getränken, anderweitig
-weder genannt noch inbegriffen:
-2206.0011/0019
-– Apfel und Birnenwein
 
 14
 
 Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
-916.121.10
-Anhang 236
-(Art. 1 und 9)
+Marktordnung
+Tarifnummer
 
+2202.9071/9079
+2206.
+
+2206.0011/0019
+
+916.121.10
+
+Warenbezeichnung
+
+– – – Gemüsesäfte:
+– – – – kernobstsafthaltige Mischungen
+Andere gegorene Getränke (z. B. Apfelwein, Birnenwein, Met);
+Mischungen von gegorenen Getränken sowie Mischungen von
+gegorenen Getränken und nichtalkoholischen Getränken, anderweitig
+weder genannt noch inbegriffen:
+– Apfel und Birnenwein
+
+15
+
+916.121.10
+
+Landwirtschaft
+
+Anhang 238
+(Art. 1 und 9)
 Marktordnung
 Tarifnummer
 
@@ -1125,16 +1166,17 @@ für Kopfkohl, Rosenkohl, Bleichsellerie und Spinat
 Zuletzt geändert durch die Verordnung Nr. 386/2005
 (ABl. L 62 09.03.05 S. 3)
 
-36
+38
 
-Fassung gemäss Ziff. I der V des BLW vom 12. Okt. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5203).
+16
 
-15
+Fassung gemäss Ziff. I der V des BLW vom 12. Okt. 2005 (AS 2005 5203). Bereinigt
+gemäss Anhang 4 Ziff. II 14 der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 2995).
+
+Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
 916.121.10
-
-Landwirtschaft
 
 Marktordnung
 Tarifnummer
@@ -1191,15 +1233,6 @@ für Bohnen/Fisolen (ABl. L 129 11.05.01 S. 4).
 Zuletzt geändert durch die Verordnung Nr. 907/2004
 (ABl. L 163 30.04.04 S. 50)
 
-0709.1010/1019
-
-Verordnung (EG) Nr. 1466/2003 der Kommission
-vom 19. August 2003 zur Festlegung der Vermarktungsnorm
-für Artischocken und zur Änderung der Verordnung (EG)
-Nr. 963/98 (ABl. L 210 20.08.03 S. 6).
-Zuletzt geändert durch die Verordnung Nr. 907/2004
-(ABl. L 163 30.04.04 S. 50)
-
 0709.2010/2090
 
 Verordnung (EG) Nr. 2377/1999 der Kommission vom
@@ -1208,17 +1241,6 @@ für Spargel (ABl. L 287 10.11.99 S. 6).
 Zuletzt geändert durch die Verordnung Nr. 1050/2005
 (ABl. L 173 06.07.05 S. 3)
 
-16
-
-Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
-
-916.121.10
-
-Marktordnung
-Tarifnummer
-
-EG-Normen im Bereich frisches Gemüse und frisches Obst
-
 0709.3010/3019
 
 Verordnung (EWG) Nr. 1292/81 der Kommission
@@ -1226,6 +1248,17 @@ vom 12. Mai 1981 zur Festsetzung von Vermarktungsnorm
 für Auberginen (ABl. L 129 15.05.81 S. 38).
 Zuletzt geändert durch die Verordnung Nr. 907/2004
 (ABl. L 163 30.04.04 S. 50)
+
+17
+
+916.121.10
+
+Landwirtschaft
+
+Marktordnung
+Tarifnummer
+
+EG-Normen im Bereich frisches Gemüse und frisches Obst
 
 0709.5100
 
@@ -1247,6 +1280,15 @@ Verordnung (EG) Nr. 1757/2003 der Kommission vom
 3. Oktober 2003 zur Festlegung der Vermarktungsnorm
 für Zucchini und zur Änderung der Verordnung (EWG)
 Nr. 1292/81 (ABl. L 252 04.10.03 S. 11).
+Zuletzt geändert durch die Verordnung Nr. 907/2004
+(ABl. L 163 30.04.04 S. 50)
+
+0709.9083/9089
+
+Verordnung (EG) Nr. 1466/2003 der Kommission
+vom 19. August 2003 zur Festlegung der Vermarktungsnorm
+für Artischocken und zur Änderung der Verordnung (EG)
+Nr. 963/98 (ABl. L 210 20.08.03 S. 6).
 Zuletzt geändert durch die Verordnung Nr. 907/2004
 (ABl. L 163 30.04.04 S. 50)
 
@@ -1282,21 +1324,22 @@ für Tafeltrauben (ABl. L 336 29.12.99 S. 13).
 Zuletzt geändert durch die Verordnung Nr. 907/2004
 (ABl. L 163 30.04.04 S. 50)
 
-0807.1100
+18
 
-Verordnung (EG) Nr. 1862/2004 der Kommission vom
-26. Oktober 2004 zur Festlegung der Vermarktungsnorm
-für Wassermelonen (ABl. L 325 28.10.04 S. 17)
-17
+Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
 916.121.10
-
-Landwirtschaft
 
 Marktordnung
 Tarifnummer
 
 EG-Normen im Bereich frisches Gemüse und frisches Obst
+
+0807.1100
+
+Verordnung (EG) Nr. 1862/2004 der Kommission vom
+26. Oktober 2004 zur Festlegung der Vermarktungsnorm
+für Wassermelonen (ABl. L 325 28.10.04 S. 17)
 
 0807.1900
 
@@ -1353,6 +1396,17 @@ für Pflaumen (ABl. L 141 04.06.99 S. 5).
 Zuletzt geändert durch die Verordnung Nr. 379/2005
 (ABl. L 59 05.03.05 S. 16)
 
+19
+
+916.121.10
+
+Landwirtschaft
+
+Marktordnung
+Tarifnummer
+
+EG-Normen im Bereich frisches Gemüse und frisches Obst
+
 0810.1010/1019
 
 Verordnung (EG) Nr. 843/2002 der Kommission vom
@@ -1361,17 +1415,6 @@ für Erdbeeren und zur Änderung der Verordnung (EWG)
 Nr. 899/87 (ABl. L 134 22.05.02 S. 24).
 Zuletzt geändert durch die Verordnung Nr. 907/2004
 (ABl. L 163 30.04.04 S. 50)
-
-18
-
-Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
-
-916.121.10
-
-Marktordnung
-Tarifnummer
-
-EG-Normen im Bereich frisches Gemüse und frisches Obst
 
 0810.5000
 
@@ -1386,10 +1429,49 @@ Verordnung (EG) Nr. 48/2003 der Kommission vom
 10. Januar 2003 mit Regeln für Mischungen von frischem
 Obst und Gemüse unterschiedlicher Arten in einer Verkaufsverpackung (ABl. L 7 11.01.03 S. 65)
 
-19
+20
 
 916.121.10
 
-20
+Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
+
+Anhang 339
+(Art. 4)
+Marktordnung
+Tarifnummern-Gruppe (Bezeichnung)
+
+Tarifnummer
+
+Frisches Gemüse und frisches Obst
+1. Gruppe (Tomaten)
+
+0702.0030/0039
+0702.0090/0099
+
+2. Gruppe (Lollo)
+
+0705.1930/1939
+0705.1940/1949
+
+3. Gruppe (Bohnen)
+
+0708.2041/2049
+0708.2091/2099
+
+4. Gruppe (Stangensellerie)
+
+0709.4010/4019
+0709.4020/4029
+
+39
+
+Eingefügt durch Ziff. II Abs. 2 der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 2527).
+
+21
+
+916.121.10
+
+22
 
 Landwirtschaft
