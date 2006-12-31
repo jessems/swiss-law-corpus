@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.424"
 title: "Verordnung über das Naturschutzgebiet «Fröschenegg», Muttenz"
 lang: "de"
-version: "1999-02-01"
-source: "https://www.lexfind.ch/tolv/17406/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/222331/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4013"
 format: "pdf"
 ---
@@ -16,13 +16,14 @@ format: "pdf"
 Verordnung
 über das Naturschutzgebiet «Fröschenegg», Muttenz
 Vom 15. Dezember 1998 (Stand 1. Januar 2007)
-
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991 1) betreffend den Natur- und Landschaftsschutz,
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 12 des Gesetzes vom 20. November 19911) betreffend den Natur- und Landschaftsschutz,
 beschliesst:
 § 1
 Schutzgebiet
 1
-Das Gebiet «Fröschenegg», Muttenz, bestehend aus einem Anteil der Parzelle Nr. 1026, im Eigentum der Bürgergemeinde Muttenz, wird als Objekt von lokaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen.
+Das Gebiet «Fröschenegg», Muttenz, bestehend aus einem Anteil der Parzelle Nr. 1026, im Eigentum der Bürgergemeinde Muttenz, wird als Objekt von lokaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons
+Basel-Landschaft aufgenommen.
 2
 Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, der bei
 der kantonalen Naturschutzfachstelle eingesehen werden kann.3 Die Gesamtfläche des Naturschutzgebietes beträgt 1.28 ha.
@@ -44,13 +45,7 @@ Schutzmassnahmen
 1
 Massnahmen, Veränderungen, Eingriffe und Störungen, welche einem der
 Schutzziele widersprechen, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
-2
-Verboten sind insbesondere:
-a.
-Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen
-jeglicher Art, sofern diese nicht im Nutzungs- und Pflegekonzept vorgesehen sind;
-b.
-Campieren, Lagern in Gruppen;
+
 1) GS 31.59, SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
@@ -61,8 +56,13 @@ GS 33.473
 
 790.424
 
+Verboten sind insbesondere:
+a.
+Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen
+jeglicher Art, sofern diese nicht im Nutzungs- und Pflegekonzept vorgesehen sind;
+b.
+Campieren, Lagern in Gruppen;
 c.
-
 Durchführen von sportlichen Veranstaltungen abseits der bezeichneten
 Wege;
 d.
@@ -80,17 +80,20 @@ Entfernen von Gehölzen, soweit dies im Nutzungs- und Pflegeplan nicht
 vorgesehen ist.
 3
 Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutzungsund Pflegekonzept.
+2
+
 § 4
 Aufsicht, Pflege und Unterhalt
 1
-Aufsicht, Pflege und Unterhalt obliegen den Grundeigentümern in enger Zusammenarbeit mit der kantonalen Naturschutzfachstelle und dem Forstamt beider Basel. §§ 17, 27 und 28 des Gesetzes vom 20.November 1991 1) über den
+Aufsicht, Pflege und Unterhalt obliegen den Grundeigentümern in enger Zusammenarbeit mit der kantonalen Naturschutzfachstelle und dem Forstamt beider Basel. §§ 17, 27 und 28 des Gesetzes vom 20.November 1991 2) über den
 Natur- und Landschaftsschutz bleiben massgebend.
 2
 Die Grundeigentümer können Pflege und Aufsicht auch geeigneten Dritten
 übertragen. Im Waldareal erfolgt die Aufsicht durch den Forstdienst.
 3
-Das von der Einwohnergemeinde Muttenz, der Grundeigentümerin, der kantonalen Naturschutzfachstelle und dem Forstamt gemeinsam erarbeitete Pflegeund Nutzungskonzept bildet die Grundlage für Nutzung, Pflege und Unterhalt
-des geschützten Gebietes.
+Das von der Einwohnergemeinde Muttenz, der Grundeigentümerin, der
+kantonalen Naturschutzfachstelle und dem Forstamt gemeinsam erarbeitete
+Pflege- und Nutzungskonzept bildet die Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebietes.
 4
 Das Pflege- und Nutzungskonzept ist nach 25 Jahren von den beiden kantonalen Fachstellen gemeinsam mit den betroffenen Grundeigentümern zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen.
 5
@@ -100,10 +103,7 @@ Haftung
 1
 Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
 sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
-2
-Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn ver ursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
-
-1) GS 31.59, SGS 790
+2) GS 31.59, SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -112,6 +112,9 @@ GS 33.473
 3
 
 790.424
+
+Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
+2
 
 § 6
 Waldareal
@@ -132,13 +135,15 @@ verjüngt werden können.
 § 8
 Veränderungen im Schutzgebiet
 1
-Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
+Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
+Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 § 9
 Übertretungen
 1
-Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft.
+Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft. *
 2
-Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
+Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das
+Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
 Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
 § 10
 Inkrafttreten
@@ -153,8 +158,8 @@ GS 33.473
 
 4
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -173,6 +178,16 @@ Erlass
 Erstfassung
 
 GS 33.473
+
+19.12.2006
+
+01.01.2007
+
+§ 9 Abs. 1
+
+geändert
+
+GS 35.1119
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -185,7 +200,7 @@ GS 33.473
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -202,6 +217,16 @@ Erlass
 Erstfassung
 
 GS 33.473
+
+§ 9 Abs. 1
+
+19.12.2006
+
+01.01.2007
+
+geändert
+
+GS 35.1119
 
 * Änderungstabellen am Schluss des Erlasses
 
