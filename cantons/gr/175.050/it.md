@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "175.050"
 title: "Gemeindegesetz des Kantons Graubünden"
 lang: "it"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/49541/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49550/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9354"
 format: "pdf"
 ---
@@ -78,7 +78,7 @@ le disposizioni penali della Confederazione e del Cantone.
 
 Art.
 
-5a 10)
+5a 10
 
 Parificazione dei sessi
 
@@ -318,7 +318,7 @@ VI. Organi di revisione
 
 gestione di tutti gli uffici comunali e di eventuali casse speciali. Essa deve presentare al comune un rapporto scritto e
 formulare delle proposte.
-2 Per la revisione dei conti e della gestione il comune può inoltre incaricare l'Ispettorato cantonale dei comuni o esperti
+2 Per la revisione dei conti e della gestione il comune può inoltre incaricare l'Ispettorato cantonale dei comuni 29 o esperti
 
 privati.
 Art.
@@ -332,11 +332,11 @@ o da una delegazione, ogni membro è obbligato ad esprimere il voto. Sono riserv
 
 Art.
 
-20 29
+20 30
 
 Art.
 
-21 30
+21 31
 
 IX. Incompatibilità di pubblici uffici
 
@@ -351,7 +351,7 @@ Art.
 
 X. Motivi di esclusione
 
-31 Parenti e affini in linea diretta, fratelli e sorelle, coniugi e persone che vivono in un'unione domestica registrata o in
+32 Parenti e affini in linea diretta, fratelli e sorelle, coniugi e persone che vivono in un'unione domestica registrata o in
 una convivenza di fatto, non possono essere contemporaneamente membri della medesima autorità comunale.
 1
 
@@ -359,7 +359,7 @@ una convivenza di fatto, non possono essere contemporaneamente membri della mede
 
 Art.
 
-23 32
+23 33
 
 XI. Motivi di ricusa
 
@@ -378,7 +378,7 @@ Art.
 XII. Responsabilità degli organi comunali
 
 La responsabilità degli organi comunali per danni da essi cagionati nell'esercizio delle loro funzioni ufficiali è regolata
-dalla legge cantonale sulla responsabilità delle autorità, dei funzionari e delle corporazioni di diritto pubblico. 33
+dalla legge cantonale sulla responsabilità delle autorità, dei funzionari e delle corporazioni di diritto pubblico. 34
 Art.
 
 25
@@ -396,7 +396,7 @@ Art.
 
 2. Presa in visione
 
-34 I protocolli dell'assemblea comunale e quelli delle pubbliche sedute del parlamento comunale possono essere presi
+35 I protocolli dell'assemblea comunale e quelli delle pubbliche sedute del parlamento comunale possono essere presi
 
 in visione da ogni avente diritto di voto.
 2 La visione di protocolli del municipio (della sovrastanza) e delle rimanenti autorità comunali è consentita soltanto se
@@ -408,7 +408,7 @@ III.
 Art.
 
 Proprietà e amministrazione del patrimonio comunale
-27 35
+27 36
 
 I. Consistenza
 
@@ -438,7 +438,7 @@ II. Proprietà
 La proprietà del patrimonio comunale spetta al comune politico, fatta riserva dell'articolo 79.
 Art.
 
-29 36
+29 37
 
 III. Amministrazione
 
@@ -470,12 +470,12 @@ Art.
 con foraggio raccolto in territorio comunale.
 2
 
-37 Se vi sono pascoli per un maggior numero di capi, il comune adotta una regolamentazione del diritto di
+38 Se vi sono pascoli per un maggior numero di capi, il comune adotta una regolamentazione del diritto di
 
 congodimento adeguata alla propria situazione.
 Art.
 
-32 38
+32 39
 
 Art.
 
@@ -485,14 +485,14 @@ Art.
 
 1
 
-39 Per la concessione dei congodimenti il comune riscuote le relative tasse o fitti.
+40 Per la concessione dei congodimenti il comune riscuote le relative tasse o fitti.
 
 2
 
-40 I cittadini e i domiciliati sono parificati per quanto riguarda l'ammontare delle tasse di congodimento.
+41 I cittadini e i domiciliati sono parificati per quanto riguarda l'ammontare delle tasse di congodimento.
 
-3 ... 41
-4 ... 42
+3 ... 42
+4 ... 43
 5 Per i godimenti effettivamente tratti il comune può inoltre prelevare dagli aventi diritto un'adeguata partecipazione alle
 
 spese.
@@ -510,7 +510,7 @@ ciò vengono notevolmente limitati nel loro complesso i congodimenti pubblici de
 opere che rientrano nel pubblico interesse.
 3
 
-43 Le decisioni, per le quali è richiesto il consenso del comune patriziale ai sensi dell'articolo 81 lettera d, possono
+44 Le decisioni, per le quali è richiesto il consenso del comune patriziale ai sensi dell'articolo 81 lettera d, possono
 
 essere iscritte a registro fondiario solo 30 giorni dopo l'avvenuta approvazione.
 Art.
@@ -522,20 +522,22 @@ Art.
 All'alienazione è parificata la costituzione di diritti di superficie e di sorgente, nonché di altri diritti di congodimento reali o
 personali della durata di 30 o più anni.
 Art.
+1
 
 36
 
 7. Costituzione in pegno
 
-1 Per la costituzione di diritti di pegno sul patrimonio di congodimento del comune e del comune patriziale è richiesta
+45 Per la costituzione di diritti di pegno sul patrimonio di congodimento del comune e del comune patriziale è richiesta
 
-l'autorizzazione del Governo. Costituzioni in pegno prive di autorizzazione sono nulle.
+l'autorizzazione del Governo. La decisione del Governo è definitiva. Costituzioni in pegno prive di autorizzazione sono
+nulle.
 2 Restano riservate le disposizioni della legge federale sull'esecuzione per debiti contro i comuni e altri enti di diritto
 
-pubblico cantonale. 44
+pubblico cantonale. 46
 Art.
 
-37 45
+37 47
 
 Art.
 
@@ -548,7 +550,7 @@ Art.
 regola a procurare compensi in natura e per le migliorie degli alpi, dei pascoli e delle aziende agricole nell'abitato.
 2
 
-46 Dal conto dei ricavi dalle vendite di terreno si possono prelevare mezzi che provengono dall'alienazione di patrimoni
+48 Dal conto dei ricavi dalle vendite di terreno si possono prelevare mezzi che provengono dall'alienazione di patrimoni
 
 di congodimento del comune patriziale o per i quali è necessario il consenso del comune patriziale secondo l'articolo 81
 lettera d, solo in base ad una decisione concorde dei competenti organi dei comuni politico e patriziale.
@@ -566,26 +568,21 @@ Art.
 
 I. Principio
 
-47 Il comune copre il proprio fabbisogno in modo particolare con le imposte, il reddito patrimoniale, nonché contributi e
+49 Il comune copre il proprio fabbisogno in modo particolare con le imposte, il reddito patrimoniale, nonché contributi e
 
 tasse.
 2
 
-48 Le imposte devono essere fissate in modo che il bilancio del comune resti a lungo in equilibrio. Le prestazioni
+50 Le imposte devono essere fissate in modo che il bilancio del comune resti a lungo in equilibrio. Le prestazioni
 
 speciali devono essere finanziate, per quanto possibile ed esigibile, secondo il principio di causalità mediante tasse
 causali. Le spese possono essere effettuate soltanto nella misura in cui siano necessarie, economiche e sopportabili.
-3
-
-... 49
-
-4
-
-... 50
+3 ... 51
+4 ... 52
 
 Art.
 
-40 51
+40 53
 
 Art.
 
@@ -594,21 +591,18 @@ Art.
 2. Norme
 
 1 L'introduzione e l'ordinamento del lavoro comunitario incombono al comune.
-
-... 52
-
-2
+2 ... 54
 
 Art.
 
-42
+42 55
 
 III. Imposte
 1. Introduzione
 
 Le imposte possono essere prelevate solo in base a decreti aventi carattere di obbligatorietà generale che regolano
-l'obbligo fiscale, nonché stabiliscono l'oggetto e il tasso delle imposte. 53 Questi decreti richiedono l'approvazione del
-Governo il quale ne esamina la legalità.
+l'obbligo fiscale, e stabiliscono l'oggetto e il tasso delle imposte. Questi decreti richiedono l'approvazione del Governo il
+quale ne esamina la legalità. La decisione del Governo è definitiva.
 Art.
 
 43
@@ -622,7 +616,7 @@ plusvalore immobiliare, fondiaria e immobiliare, sul trapasso di proprietà, un'
 3 Per le imposte ordinarie esso deve attenersi ai principi generali della legislazione cantonale in quanto non sussistano
 
 speciali motivi che giustifichino una deroga.
-4 Per il comune vale sussidiariamente la legislazione cantonale sulle imposte. 54
+4 Per il comune vale sussidiariamente la legislazione cantonale sulle imposte. 56
 
 Art.
 
@@ -634,7 +628,7 @@ In quanto la legislazione comunale non disponga altrimenti, per le imposte sul r
 accertamenti delle autorità fiscali cantonali.
 Art.
 
-44a 55)
+44a 57
 
 4. Tassa di soggiorno e di promozione del turismo
 
@@ -643,19 +637,19 @@ Art.
 
 Art.
 
-45 56
+45 58
 
 Art.
 
-46 57
+46 59
 
 Art.
 
-47 58
+47 60
 
 Art.
 
-48 59
+48 61
 
 V.
 
@@ -668,34 +662,34 @@ Art.
 
 Tenuta della contabilità e dei conti d'esercizio
 
-60 I comuni sono obbligati a tenere una contabilità per tutta la loro gestione finanziaria e ad allestire annualmente il
+62 I comuni sono obbligati a tenere una contabilità per tutta la loro gestione finanziaria e ad allestire annualmente il
 
 conto d'esercizio.
 
 2
 
-61 La contabilità viene gestita secondo le norme riconosciute per le gestioni finanziarie pubbliche.
+63 La contabilità viene gestita secondo le norme riconosciute per le gestioni finanziarie pubbliche.
 
-3 62 Entro un anno dalla chiusura dell'esercizio il rendiconto comunale, approvato dall'assemblea comunale o dal
+3 64 Entro un anno dalla chiusura dell'esercizio il rendiconto comunale, approvato dall'assemblea comunale o dal
 
 parlamento comunale, deve essere trasmesso al Dipartimento unitamente al rapporto della commissione della gestione.
 VI.
 Art.
 
 Collaborazione intercomunale
-50 63
+50 65
 
-64 I. Principio, forme e diritto applicabile
+66 I. Principio, forme e diritto applicabile
 
 1 Per il disbrigo di determinati compiti i comuni possono unirsi come segue:
 
 a)
 
-65 come corporazione regionale;
+67 come corporazione regionale;
 
 b)
 
-66 come corporazione di comuni;
+68 come corporazione di comuni;
 
 c)
 
@@ -710,25 +704,27 @@ e)
 come unione di comuni di diritto privato.
 
 2 I comuni possono delegare determinati compiti al circolo.
-3 67 I compiti di importanza regionale devono essere svolti da una corporazione regionale.
-4 68 Nell'ambito del proprio settore di competenza i comuni patriziali possono inoltre unirsi tra di loro o unirsi con comuni.
+3 69 I compiti di importanza regionale devono essere svolti da una corporazione regionale.
+4 70 Nell'ambito del proprio settore di competenza i comuni patriziali possono inoltre unirsi tra di loro o unirsi con comuni.
 5 Le norme della presente legge sono applicabili per analogia alle forme delle unioni di comuni.
 
 Art.
 
-51 69
+51 71
 
 II. Unioni di comuni con personalità giuridica
 1. Disposizioni comuni
 a) Nozione e costituzione
 
 1 Le corporazioni regionali e comunali sono enti di diritto pubblico.
-2 Esse acquistano personalità giuridica dopo l'accettazione dello statuto da parte dei comuni associati con l'approvazione
 
-del Governo, alla quale è soggetta anche ogni modifica successiva.
+72 Esse acquistano personalità giuridica dopo l'accettazione dello statuto da parte dei comuni associati con
+l'approvazione del Governo, alla quale è soggetta anche ogni modifica successiva. La decisione del Governo è definitiva.
+2
+
 Art.
 
-52 70
+52 73
 
 b) Statuto
 
@@ -785,7 +781,7 @@ particolare quelle che sorpassano le sue competenze finanziarie.
 
 Art.
 
-53 71
+53 74
 
 c) Competenze non trasferibili degli aventi diritto di voto
 
@@ -811,7 +807,7 @@ prevedere il referendum facoltativo.
 
 Art.
 
-54 72
+54 75
 
 d) Posizione giuridica
 
@@ -824,7 +820,7 @@ riscuotere tasse e contributi e di richiedere eventuali sussidi.
 necessari.
 Art.
 
-55 73
+55 76
 
 e) Decisione di adesione
 
@@ -836,10 +832,13 @@ già appartengono alla corporazione.
 
 sufficienti.
 3 La corporazione e i comuni compartecipanti devono essere sentiti preventivamente.
+4
+
+77 La decisione di adesione del Governo è definitiva.
 
 Art.
 
-56 74
+56 78
 
 f) Rendiconto annuale e rapporto di gestione
 
@@ -852,7 +851,7 @@ rapporto di gestione sulla propria attività.
 Dipartimento.
 Art.
 
-57 75
+57 79
 
 2. Corporazioni regionali
 a) Appartenenza, delimitazione
@@ -869,7 +868,7 @@ tenendo conto delle condizioni locali ed economiche.
 con i diritti ed i doveri che si limitano a questa sfera dei compiti.
 Art.
 
-58 76
+58 80
 
 b) Collaborazione e integrazione di organizzazioni già esistenti
 
@@ -880,7 +879,7 @@ di comuni e di altri enti preposti a compiti pubblici.
 
 Art.
 
-59 77
+59 81
 
 c) Organizzazione
 
@@ -919,7 +918,7 @@ corporazione aventi diritto di voto.
 
 Art.
 
-60 78 )
+60 82
 
 III. Unioni di comuni senza personalità giuridica
 
@@ -927,19 +926,22 @@ Per le unioni di comuni senza personalità giuridica sono applicabili, alla stre
 disposizioni sui relativi rapporti di diritto civile.
 Art.
 
-61 79
+61 83
 
+IV. Circoli
+
+Lo statuto del circolo disciplina la composizione del consiglio di circolo.
 Art.
 
-62 80
+62 84
 
 VII.
 
-Affidamento all'esterno di compiti comunali 81
+Affidamento all'esterno di compiti comunali 85
 
 Art.
 
-63 82
+63 86
 
 I. Enti esterni
 1. Forme
@@ -954,7 +956,7 @@ compito affidato.
 
 Art.
 
-64 83
+64 87
 
 2. Statuti
 
@@ -973,30 +975,30 @@ i principi di finanziamento.
 
 Art.
 
-65 84
+65 88
 
 3. Vigilanza
 
 Gli enti esterni rispettivamente l’adempimento dei loro compiti sottostanno alla vigilanza del comune.
 Art.
 
-66 85
+66 89
 
 Art.
 
-67 86
+67 90
 
 Art.
 
-68 87
+68 91
 
 Art.
 
-69 88
+69 92
 
 Art.
 
-70 89
+70 93
 
 Art.
 
@@ -1009,18 +1011,18 @@ Art.
 personalità giuridica.
 2
 
-90 Esse possono cionondimeno costituire degli enti (corporazioni) di diritto pubblico ai sensi della presente legge.
+94 Esse possono cionondimeno costituire degli enti (corporazioni) di diritto pubblico ai sensi della presente legge.
 
 3
 
-91 In via eccezionale le frazioni possono essere costituite anche quali enti territoriali.
+95 In via eccezionale le frazioni possono essere costituite anche quali enti territoriali.
 
 4 Le proprietà comprovatamente di spettanza di una frazione e la personalità giuridica ad essa connessa vengono
 
 riconosciute.
 Art.
 
-72 92
+72 96
 
 3. Vigilanza
 
@@ -1038,23 +1040,23 @@ Art.
 4. Frazioni quali enti territoriali
 a) Obblighi del comune
 
-93 Se in un comune esistono delle frazioni quali enti territoriali, la legislazione comunale deve stabilire in particolare i
+97 Se in un comune esistono delle frazioni quali enti territoriali, la legislazione comunale deve stabilire in particolare i
 
 loro compiti, nonché il genere di finanziamento dell'adempimento degli stessi.
 2 Le norme della presente legge sui comuni vengono applicate per analogia alle frazioni.
 
 Art.
 
-74 94
+74 98
 
 Art.
 
-75 95
+75 99
 
 c) Formazione di nuove frazioni
 
 La formazione di nuove frazioni quali corporazioni territoriali è ammissibile soltanto in caso di un'aggregazione di comuni.
-Questa richiede l'approvazione del Governo.
+Questa richiede l'approvazione del Governo. La decisione del Governo è definitiva.
 Art.
 
 76
@@ -1069,11 +1071,12 @@ per risoluzione concorde del comune e della frazione;
 
 b)
 
-da parte del Governo, su richiesta del municipio (della sovrastanza) o della frazione.
+100 da parte del Governo, su richiesta del municipio (della sovrastanza) o della frazione; la decisione del Governo è
 
+definitiva.
 VIII.
 
-Comune patriziale e corporazioni patriziali 96
+Comune patriziale e corporazioni patriziali 101
 
 Art.
 
@@ -1086,10 +1089,12 @@ I. Comune patriziale
 2 Al comune patriziale sono applicabili per analogia le disposizioni contenute nella presente legge sui comuni per quanto
 
 questa sezione non stabilisca norme speciali.
-3 97 Nei comuni con parlamento comunale i comuni patriziali sono autorizzati a promulgare disposizioni in deroga
+3 102 Nei comuni con parlamento comunale i comuni patriziali sono autorizzati a promulgare disposizioni in deroga
 
 all'articolo 9 lettera e.
-4 Lo statuto del comune patriziale richiede l'approvazione del Governo.
+4
+
+103 Lo statuto del comune patriziale richiede l'approvazione del Governo. La decisione del Governo è definitiva.
 
 Art.
 
@@ -1104,7 +1109,7 @@ Art.
 3 Se per l'esercizio delle competenze incombenti al comune patriziale vengono a mancare le premesse enumerate
 
 nell'articolo 81, le competenze saranno esercitate d'ufficio da parte degli organi del comune politico. Sono riservate le
-speciali norme sulla concessione della cittadinanza. 98
+speciali norme sulla concessione della cittadinanza. 104
 Art.
 
 79
@@ -1112,10 +1117,9 @@ Art.
 3. Proprietà
 
 Rientrano nelle proprietà del comune patriziale:
-
 a)
 
-99 le proprietà fondiarie e gli istituti destinati all'assistenza sociale patriziale, se il comune patriziale svolge in modo
+105 le proprietà fondiarie e gli istituti destinati all'assistenza sociale patriziale, se il comune patriziale svolge in modo
 
 indipendente i compiti dell'assistenza sociale patriziale o se versa relativi contributi al comune politico;
 b)
@@ -1174,11 +1178,11 @@ la fissazione delle tasse di compartecipazione al patrimonio di congodimento del
 
 f)
 
-100 l'unione con il comune politico.
+106 l'unione con il comune politico.
 
 Art.
 
-81a 101
+81a 107
 
 6. Rendiconto annuale e rapporto di gestione
 
@@ -1204,18 +1208,21 @@ oppure ricavi di vendite di proprietà fondiarie o di altri valori patrimoniali,
 IX.
 Art.
 
-102 Confini comunali e aggregazione di comuni politici
+108 Confini comunali e aggregazione di comuni politici
 
 83
 
 I. Confini comunali
 1. Obbligo di tracciare i confini e di demarcazione
 
-1 I comuni devono tracciare i confini del loro territorio e provvedere alla loro demarcazione. 103
+1 I comuni devono tracciare i confini del loro territorio e provvedere alla loro demarcazione. 109
 2 Ogni comune, su richiesta del comune limitrofo, è obbligato a prestare la propria collaborazione a tale scopo.
-3 Se un comune non adempie al suddetto obbligo, la fissazione dei confini comunali, se la medesima è determinata da
 
-motivi importanti, avverrà ad opera del Governo.
+3
+
+110 Se un comune non adempie al suddetto obbligo, la fissazione dei confini comunali, se la medesima è determinata
+
+da motivi importanti, avverrà ad opera del Governo. La decisione del Governo è definitiva.
 Art.
 
 84
@@ -1224,10 +1231,9 @@ Art.
 
 Convenzioni di comuni concernenti la fissazione e la modifica dei loro confini richiedono, per la loro validità,
 l'approvazione del Governo.
-
 Art.
 
-85 104
+85 111
 
 Art.
 
@@ -1238,31 +1244,31 @@ Art.
 Se i comuni non possono accordarsi sulle linee dei loro confini territoriali, decide il Tribunale amministrativo.
 Art.
 
-87 105 II. Aggregazione
+87 112 II. Aggregazione
 1. Nozione
 
 Mediante decisioni concordi dei comuni interessati questi possono aggregarsi, sciogliersi o modificare il proprio territorio.
 Art.
 
-88 106
+88 113
 
 2. Dichiarazione d'entrata in vigore
 
-L'aggregazione entra in vigore con decreto del Gran Consiglio.
+L'aggregazione entra in vigore con decreto del Gran Consiglio. Il decreto è definitivo.
 Art.
 1
 
-89 107
+89 114
 
 3. Comune patriziale e cittadinanza
 
-108 Se due o più comuni si aggregano, l'aggregazione si estende anche ai comuni patriziali.
+115 Se due o più comuni si aggregano, l'aggregazione si estende anche ai comuni patriziali.
 
 2 Per il resto i comuni interessati disciplinano la cittadinanza.
 
 Art.
 
-90 109
+90 116
 
 4. Appartenenza a circoli ed a corporazioni regionali
 
@@ -1278,24 +1284,24 @@ comune che conta il maggior numero di abitanti.
 
 Art.
 
-91 110
+91 117
 
 5. Convenzione
 
-1 111 I comuni interessati disciplinano i nuovi rapporti giuridici in una convenzione.
-2 112 Questa necessita dell'approvazione del Governo.
+1 118 I comuni interessati disciplinano i nuovi rapporti giuridici in una convenzione.
+2 119 Questa necessita dell'approvazione del Governo. La decisione del Governo è definitiva.
 3 Se i comuni non riescono a trovare un'intesa, il Governo decide definitivamente.
 
 Art.
 
-92 113
+92 120
 
 6. Consultazioni popolari
 
 Nel quadro di progetti e trattative su un'aggregazione di comuni è possibile procedere a consultazioni popolari.
 Art.
 
-93 114
+93 121
 
 7. Promozione da parte del Cantone
 
@@ -1306,9 +1312,13 @@ conguaglio finanziario.
 3 Ove le circostanze lo giustifichino, esso può garantire il tipo e l'entità di prestazioni finora fornite a singoli comuni
 
 interessati per un periodo di transizione adeguato oppure fornire prestazioni a favore di investimenti supplementari.
+4
+
+122 La decisione sul contributo di promozione è definitiva.
+
 Art.
 
-94 115
+94 123
 
 8. Decisione del Gran Consiglio
 
@@ -1317,8 +1327,8 @@ Art.
 a)
 
 un comune, per via del suo esiguo numero di abitanti e dell'insufficienza delle risorse di personale o finanziarie
-proprie, è durevolmente incapace di soddisfare le esigenze di legge e di adempiere ai suoi compiti;
 
+proprie, è durevolmente incapace di soddisfare le esigenze di legge e di adempiere ai suoi compiti;
 b)
 
 la collaborazione di comuni che rifiutano l'aggregazione è indispensabile per la delimitazione e l'adempimento dei
@@ -1326,19 +1336,27 @@ compiti di un nuovo comune, qualora la maggioranza degli altri comuni interessat
 all'aggregazione.
 
 2 I comuni interessati devono essere sentiti preventivamente.
+3
+
+124 La decisione del Gran Consiglio è definitiva.
 
 X.
 
-116 Vigilanza
+125 Vigilanza
 
 Art.
 
-95 117
+95 126
 
 I. Principio
 
 Il Governo esercita ai sensi della Costituzione cantonale la vigilanza sui comuni e sugli organi della collaborazione
 intercomunale.
+2
+
+127 Le decisioni del Governo ai sensi di questo capoverso sono definitive, fatta salve le decisioni ai sensi dell'articolo
+
+100 capoverso 1.
 Art.
 1
 
@@ -1347,15 +1365,15 @@ Art.
 II. Poteri particolari di vigilanza
 1. Approvazione di promulgazioni comunali
 
-118 La promulgazione e la modifica di statuti comunali devono essere sottoposte per approvazione al Governo.
+128 La promulgazione e la modifica di statuti comunali devono essere sottoposte per approvazione al Governo.
 
-2 ... 119
-3 Sono riservate le speciali norme della legislazione cantonale sull'approvazione di promulgazioni comunali. 120
+2 ... 129
+3 Sono riservate le speciali norme della legislazione cantonale sull'approvazione di promulgazioni comunali. 130
 4 L'approvazione non esclude l'impugnazione di una nuova norma in via di ricorso.
 
 Art.
 
-97 121
+97 131
 
 2. Vigilanza sulle finanze
 
@@ -1376,16 +1394,16 @@ Art.
 
 1 Se non viene dato seguito alle ingiunzioni governative o se le condizioni e gli impegni fissati sulla base della legge sul
 
-conguaglio finanziario intercomunale 122 si rivelano insufficienti, il Governo può sottoporre un comune a curatela
+conguaglio finanziario intercomunale 132 si rivelano insufficienti, il Governo può sottoporre un comune a curatela
 temporanea.
-2 123 Il Governo può limitare la curatela anche a determinati settori dell'amministrazione comunale o all'esercizio delle
+2 133 Il Governo può limitare la curatela anche a determinati settori dell'amministrazione comunale o all'esercizio delle
 
 competenze di singole autorità comunali.
-3 124 Con l'ingiunzione della curatela le competenze degli organi comunali passano al curatore designato dal Governo o
+3 134 Con l'ingiunzione della curatela le competenze degli organi comunali passano al curatore designato dal Governo o
 
 alla commissione di curatela da esso istituita.
-4 125 Il curatore o la commissione di curatela sottostanno alla vigilanza del Governo.
-5 126 Il comune deve rimborsare al Cantone le spese della curatela.
+4 135 Il curatore o la commissione di curatela sottostanno alla vigilanza del Governo.
+5 136 Il comune deve rimborsare al Cantone le spese della curatela.
 
 Art.
 
@@ -1397,10 +1415,11 @@ Art.
 
 in via bonaria, ripristinare l'ordine pubblico turbato, chiarire una fattispecie contestata, nonché assistere e consigliare le
 autorità comunali nella sistemazione di questioni difficili.
-2 127 Se nel singolo caso un'autorità comunale non delibera validamente o se non è in grado di agire, il commissario
+2 137 Se nel singolo caso un'autorità comunale non delibera validamente o se non è in grado di agire, il commissario
 
 governativo può prendere una decisione in vece dell'autorità comunale.
-3 128 Le spese possono essere accollate al comune.
+
+3 138 Le spese possono essere accollate al comune.
 
 Art.
 
@@ -1410,7 +1429,7 @@ Art.
 
 1 Il Governo può emanare le sue ingiunzioni a autorità comunali sotto comminatoria dei disposti penali previsti
 
-dall'articolo 292 CP 129 .
+dall'articolo 292 CP 139 .
 2 Nei casi di grave violazione dei doveri d'ufficio o di reiterato rifiuto di dare seguito a ingiunzioni delle autorità cantonali di
 
 vigilanza spetta al Governo il diritto di decretare, nei confronti di membri di autorità comunali, la destituzione dalla carica.
@@ -1423,31 +1442,29 @@ III. Aiuto per la esecutorietà di atti
 1 Se necessario e su loro richiesta, il Cantone presta ai comuni il proprio aiuto per atti esecutori.
 2
 
-130 In particolare possono essere messi a disposizione dei comuni gli organi cantonali di polizia.
+140 In particolare possono essere messi a disposizione dei comuni gli organi cantonali di polizia.
 
 XI.
 
 Disposizioni finali
 
-Art.
-
-102
+Art. 102
 
 I. Legislazione abrogata
 
 Con l'entrata in vigore della presente legge vengono abrogate tutte le disposizioni in contrasto con essa, e in particolare:
 a)
 
-gli articoli 12, 13 e 14 della legge sul domicilio di cittadini svizzeri del 12 giugno 1874 131 e le relative disposizioni di
-applicazione del 2 ottobre 1919 132 e del 27 maggio 1958 133 ;
+gli articoli 12, 13 e 14 della legge sul domicilio di cittadini svizzeri del 12 giugno 1874 141 e le relative disposizioni di
+applicazione del 2 ottobre 1919 142 e del 27 maggio 1958 143 ;
 
 b)
 
-l'articolo 160 della legge di introduzione al codice civile svizzero del 5 marzo 1944 134 ;
+l'articolo 160 della legge di introduzione al codice civile svizzero del 5 marzo 1944 144 ;
 
 c)
 
-l'articolo 5 della legge sull'esercizio dei diritti politici nel Cantone dei Grigioni del 7 ottobre 1962 135 .
+l'articolo 5 della legge sull'esercizio dei diritti politici nel Cantone dei Grigioni del 7 ottobre 1962 145 .
 
 Art.
 
@@ -1461,17 +1478,25 @@ secondo l'articolo 79 deve essere intrapresa entro dieci anni dall'entrata in vi
 2 La proprietà non riconosciuta al comune patriziale entro questo termine appartiene al comune politico.
 3
 
-136 I rimanenti fondi pauperili patriziali, nonché le proprietà fondiarie e gli istituti destinati all'assistenza sociale dei
+146 I rimanenti fondi pauperili patriziali, nonché le proprietà fondiarie e gli istituti destinati all'assistenza sociale dei
 
 patrizi passano nella proprietà del comune politico, qualora il comune patriziale non assuma lui stesso i compiti di
 assistenza sociale ai patrizi o non versi i relativi sussidi.
 Art.
 
+103a 147
+
+III. Disposizioni transitorie relative alla revisione parziale del 31 agosto 2006
+
+I circoli devono disciplinare nello statuto la composizione del consiglio di circolo entro due anni dall'entrata in vigore della
+presente legge.
+Art.
+
 104
 
-III. Entrata in vigore 137
+IV. Entrata in vigore 148
 
-Il Governo stabilisce la data dell'entrata in vigore. 138
+Il Governo stabilisce la data dell'entrata in vigore. 149
 Note finali
 1
 
@@ -1606,12 +1631,11 @@ Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; po
 
 29
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Ora Ufficio per i comuni
 
 30
 
-Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG del
-23 mag. 2006.
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 31
 
@@ -1625,16 +1649,17 @@ Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; po
 
 33
 
-CSC 170.050
-
-34
-
 Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG del
 23 mag. 2006.
 
+34
+
+CSC 170.050
+
 35
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG del
+23 mag. 2006.
 
 36
 
@@ -1646,11 +1671,11 @@ Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 38
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 39
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 40
 
@@ -1658,7 +1683,7 @@ Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 41
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 42
 
@@ -1666,23 +1691,24 @@ Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 43
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 44
 
-RS 282.11
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 45
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3403; entrato in vigore il
+1° gen. 2007
 
 46
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+RS 282.11
 
 47
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 48
 
@@ -1690,11 +1716,11 @@ Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 49
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 50
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 51
 
@@ -1706,23 +1732,24 @@ Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 53
 
-Siehe dazu Art. 40 Abs. 5 Kantonsverfassung, BR 110.100
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 54
 
-Vedi la legge cantonale sulle imposte, CSC 720.000, e gli atti legislativi derivati da essa
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 55
 
-Introduzione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3403; entrato in vigore il
+1° gen. 2007
 
 56
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Vedi la legge cantonale sulle imposte, CSC 720.000, e gli atti legislativi derivati da essa
 
 57
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Introduzione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 58
 
@@ -1734,31 +1761,29 @@ Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 60
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 61
+
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+
+62
+
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+
+63
 
 Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG del
 23 mag. 2006.
 
-62
+64
 
 Introduzione giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posta in vigore il 1° gen. 2006 con
 DG del 23 mag. 2006.
 
-63
-
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
-
-64
-
-Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG del
-23 mag. 2006.
-
 65
 
-Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG del
-23 mag. 2006.
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 66
 
@@ -1767,43 +1792,43 @@ Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; po
 
 67
 
+Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG del
+23 mag. 2006.
+
+68
+
+Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG del
+23 mag. 2006.
+
+69
+
 Introduzione giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posta in vigore il 1° gen. 2006 con
 DG del 23 mag. 2006.
 
-68
+70
 
 Nuova numerazione dei capoversi 4 e 5 giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posta
 in vigore il 1° lug. 2006 con DG del 23 mag. 2006.
 
-69
+71
 
 Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG del
 23 mag. 2006.
 
-70
+72
+
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3403; entrato in vigore il
+1° gen. 2007
+
+73
 
 Testo e introduzione del capoverso 2 giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in
 vigore il 1° lug. 2006 con DG del 23 mag. 2006.
 
-71
+74
 
 Testo e introduzione del capoverso 3 giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in
 vigore il 1° lug. 2006 con DG del 23 mag. 2006.
-
-72
-
-Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG del
-23 mag. 2006.
-
-73
-
-Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG del
-23 mag. 2006.
-
-74
-
-Testo e introduzione dei capoversi 2 e 3 giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto
-in vigore il 1° lug. 2006 con DG del 23 mag. 2006.
 
 75
 
@@ -1817,53 +1842,58 @@ Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; po
 
 77
 
-Testo e introduzione dei capoversi 3, 4 e 5 giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749;
-posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006.
+Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3403; entrata in vigore
 
+il 1° gen. 2007
 78
+
+Testo e introduzione dei capoversi 2 e 3 giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto
+in vigore il 1° lug. 2006 con DG del 23 mag. 2006.
+
+79
 
 Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG del
 23 mag. 2006.
 
-79
-
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
-
 80
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG del
+23 mag. 2006.
 
 81
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Testo e introduzione dei capoversi 3, 4 e 5 giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749;
+posto in vigore il 1° lug. 2006 con DG del 23 mag. 2006.
 
 82
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG del
+23 mag. 2006.
 
 83
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3403; entrato in vigore il
+1° gen. 2007
 
 84
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 85
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 86
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 87
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 88
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 89
 
@@ -1871,55 +1901,53 @@ Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 90
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 91
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 92
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 93
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 94
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 95
 
-Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG del
-23 mag. 2006.
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 96
 
-Cfr. l'art. 40 cpv. 9 Cost., CSC 110.100
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 97
 
-Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG del
-23 mag. 2006.
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 98
 
-Vedi l'art. 19 della legge sulla cittadinanza, CSC 130.100
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 99
 
-Testo giusta decreto popolare del 12 giu. 1994; vedi nota all'art. 4
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3404; entrato in vigore il
+1° gen. 2007
 
 100
 
-Introduzione giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posta in vigore il 1° gen. 2006
-con DG del 23 mag. 2006.
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3404; entrato in vigore il
+1° gen. 2007
 
 101
 
-Introduzione giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posta in vigore il 1° gen. 2006
-con DG del 23 mag. 2006.
+Cfr. l'art. 40 cpv. 9 Cost., CSC 110.100
 
 102
 
@@ -1928,25 +1956,26 @@ del 23 mag. 2006.
 
 103
 
-Cfr. gli art. 26 sgg. dell'ordinanza del Gran Consiglio sulla misurazione catastale e la terminazione, CSC217.250
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3404; entrato in vigore il
+1° gen. 2007
 
 104
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Vedi l'art. 19 della legge sulla cittadinanza, CSC 130.100
 
 105
 
-Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG
-del 23 mag. 2006.
+Testo giusta decreto popolare del 12 giu. 1994; vedi nota all'art. 4
 
 106
 
-Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG
-del 23 mag. 2006.
+Introduzione giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posta in vigore il 1° gen. 2006
+con DG del 23 mag. 2006.
 
 107
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Introduzione giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posta in vigore il 1° gen. 2006
+con DG del 23 mag. 2006.
 
 108
 
@@ -1955,17 +1984,16 @@ del 23 mag. 2006.
 
 109
 
-Testo e introduzione del capoverso 3 giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in
-vigore il 1° lug. 2006 con DG del 23 mag. 2006.
+Cfr. gli art. 26 sgg. dell'ordinanza del Gran Consiglio sulla misurazione catastale e la terminazione, CSC217.250
 
 110
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3404; entrato in vigore il
+1° gen. 2007
 
 111
 
-Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG
-del 23 mag. 2006.
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 112
 
@@ -1974,13 +2002,12 @@ del 23 mag. 2006.
 
 113
 
-Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG
-del 23 mag. 2006.
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3404; entrato in vigore il
+1° gen. 2007
 
 114
 
-Testo e introduzione dei capoversi 2 e 3 giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto
-in vigore il 1° lug. 2006 con DG del 23 mag. 2006.
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 115
 
@@ -1989,13 +2016,12 @@ del 23 mag. 2006.
 
 116
 
-Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG
-del 23 mag. 2006.
+Testo e introduzione del capoverso 3 giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in
+vigore il 1° lug. 2006 con DG del 23 mag. 2006.
 
 117
 
-Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG
-del 23 mag. 2006.
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
 
 118
 
@@ -2004,20 +2030,23 @@ del 23 mag. 2006.
 
 119
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3404; entrato in vigore il
+1° gen. 2007
 
 120
 
-Cfr. specialmente gli art. 42 e 77 della presente legge
+Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG
+del 23 mag. 2006.
 
 121
 
-Testo e introduzione dei capoversi 3 e 4 giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto
+Testo e introduzione dei capoversi 2 e 3 giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto
 in vigore il 1° lug. 2006 con DG del 23 mag. 2006.
 
 122
 
-CSC 720.350
+Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3404; entrata in vigore
+il 1° gen. 2007
 
 123
 
@@ -2026,65 +2055,118 @@ del 23 mag. 2006.
 
 124
 
-Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG
-del 23 mag. 2006.
+Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3404; entrata in vigore
+il 1° gen. 2007
 
 125
 
-Introduzione giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posta in vigore il 1° gen. 2006
-con DG del 23 mag. 2006.
+Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG
+del 23 mag. 2006.
 
 126
 
-Introduzione giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posta in vigore il 1° gen. 2006
-con DG del 23 mag. 2006.
+Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG
+del 23 mag. 2006.
 
 127
 
+Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3404; entrata in vigore
+il 1° gen. 2007
+
+128
+
+Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG
+del 23 mag. 2006.
+
+129
+
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+
+130
+
+Cfr. specialmente gli art. 42 e 77 della presente legge
+
+131
+
+Testo e introduzione dei capoversi 3 e 4 giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto
+in vigore il 1° lug. 2006 con DG del 23 mag. 2006.
+
+132
+
+CSC 730.200
+
+133
+
+Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG
+del 23 mag. 2006.
+
+134
+
+Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il 1° lug. 2006 con DG
+del 23 mag. 2006.
+
+135
+
 Introduzione giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posta in vigore il 1° gen. 2006
 con DG del 23 mag. 2006.
 
-128
+136
+
+Introduzione giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posta in vigore il 1° gen. 2006
+con DG del 23 mag. 2006.
+
+137
+
+Introduzione giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posta in vigore il 1° gen. 2006
+con DG del 23 mag. 2006.
+
+138
 
 Nuovo numero di capoverso giusta DGC del 7dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; posto in vigore il
 1° lug. 2006 con DG del 23 mag. 2006.
 
-129
+139
 
 RS 311.0
 
-130
+140
 
 Testo giusta art. 37 della legge sulla polizia; CSC 613.000
 
-131
+141
 
 CSC 130.200
 
-132
+142
 
 PDG, 26
 
-133
+143
 
 RC 1958, 86 (§§ 2 e 3)
 
-134
+144
 
 PDG, 137 (per la LICC vedi CSC 210.100)
 
-135
+145
 
 RC 1962, 186; (per la LEDP vedi CSC 150.100)
 
-136
+146
 
 Introduzione giusta decreto popolare del 12 giu. 1994; vedi la nota 3 all'art. 4
 
-137
+147
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 5a
+Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3404; entrata in vigore
+il 1° gen. 2007
 
-138
+148
+
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3405; entrato in vigore il
+1° gen. 2007
+
+149
 
 Entrata in vigore il 1° lug. 1974 giusta DG 10 giu. 1974.
