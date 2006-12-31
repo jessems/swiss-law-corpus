@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.1"
 title: "Gesetz über die Gerichtsbehörden"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/97249/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/97251/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19125"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Loi
 d'organisation judiciaire
 du 27 juin 2000
-
+______________________________________________________________
 Le Grand Conseil du canton du Valais
 vu les articles 122, alinéa 2 et 123, alinéa 2 de la Constitution fédérale;
 vu les articles 31, alinéa 1, chiffre 1 et 42, alinéa 1 et 60 et suivants de la
@@ -233,7 +233,19 @@ c) de prendre position lors des procédures de consultation;
 d) de saisir un juge d'instruction pour instruire une cause;
 e) de dessaisir un juge d'instruction d'un dossier pour l'instruire lui-même ou
 en charger un autre du même office ou d'un autre office.
-Art. 12
+Art. 11bis2 Juges de l'application des peines et mesures
+1
+Il y a un office du juge de l'application des peines et mesures dans le HautValais et le Valais romand, rattaché à un tribunal de district ou à un office du
+juge d'instruction. Le Tribunal cantonal fixe l'organisation interne par voie de
+règlement; à titre provisoire, il peut le faire par une directive.
+2
+Les juges de l'application des peines et mesures, désignés parmi les juges de
+première instance et les greffiers, sont nommés pour la durée de la législature
+et assermentés par le Tribunal cantonal.
+3
+La loi d'application du code pénal suisse arrête les attributions du juge de
+l'application des peines et mesures.
+Art. 123
 Tribunal des mineurs
 1
 La juridiction des mineurs se compose de deux juges, un du Haut-Valais, un
@@ -248,27 +260,21 @@ nommés et assermentés par le Tribunal cantonal.
 Le Tribunal cantonal exerce la surveillance sur la juridiction des mineurs,
 fixe son siège administratif et en désigne le doyen.
 5
-Les causes et la procédure de récusation du juge des mineurs ou d'un assesseur sont celles des articles 33 à 36 du code de procédure pénale. Toutefois, le
-juge des mineurs qui a ordonné la mise en détention au cours de l'instruction
-doit, sur requête, se récuser lors du jugement. Les juges suppléants remplacent
-le juge des mineurs en cas d'empêchement, de récusation ou de surcharge. Le
-Tribunal cantonal décide si cette dernière condition est remplie et fixe dans un
-règlement les attributions des juges suppléants.
+Les causes et la procédure de récusation du juge des mineurs ou d'un assesseur sont celles des articles 33 à 36 et 156bis du code de procédure pénale.
 Art. 13
 Tribunal cantonal
 1
 Le Tribunal cantonal est formé de dix juges et de dix suppléants. Le Grand
 Conseil peut, par voie de décision et si cela se révèle indispensable, élever le
-nombre des juges principaux et celui des suppléants à 13. Trois juges principaux et trois suppléants au moins doivent être de langue allemande. En cas
+
+173.1
+-6nombre des juges principaux et celui des suppléants à 13. Trois juges principaux et trois suppléants au moins doivent être de langue allemande. En cas
 d'augmentation des juges à 13, quatre juges principaux au moins doivent être
 de langue allemande.
 2
 Les membres du Tribunal cantonal sont élus pour la durée de la législature et
 assermentés par le Grand Conseil.
-
-173.1
--63
-
+3
 Le Tribunal cantonal a son siège à Sion. Il a un greffe permanent formé d'un
 ou de plusieurs greffiers connais sant les deux langues cantonales.
 Les greffiers du Tribunal cantonal sont nommés pour la durée de la législature
@@ -309,6 +315,9 @@ Cour des conflits de compétence
 L'organisation et les attributions de la cour des conflits de compétence prévue
 à l'article 65 de la Constitution cantonale sont réglées par la loi spéciale.
 
+173.1
+-7-
+
 Chapitre 3: De l'autorité d'accusation
 Art. 15
 Ministère public. a) Organisation
@@ -317,9 +326,7 @@ Il est institué pour l'ensemble du canton un ministère public indépendant.
 2
 Le ministère public cantonal comprend un office central, dont le siège est à
 Sion, et trois offices régionaux sis au siège des offices régionaux du juge
-
-173.1
--7d'instruction.
+d'instruction.
 3
 Le ministère public est formé de six procureurs élus pour la durée de la législature et assermentés par le Grand Conseil qui désigne l'un d'eux comme procureur général.
 4
@@ -343,10 +350,8 @@ auquel il adresse chaque année son rapport d'activité.
 9
 Le Conseil d'Etat nomme le personnel auxiliaire du ministère public.
 Art. 16
-1
-
 b) Missions du procureur général
-
+1
 Le procureur général organise et dirige l'activité du ministère public sur le
 territoire cantonal, et assure une politique criminelle uniforme.
 2
@@ -480,9 +485,7 @@ Le procès-verbal fait mention de la nomination et de l'assermentation.
 Les nominations des huissiers sont rendues publiques par la voie du Bulletin
 officiel.
 Art. 28
-
 Police judiciaire
-
 Les autorités judiciaires disposent du personnel de police nécessaire en vue
 des recherches et pour l'exécution des mesures conservatoires en cas d'infraction.
 Art. 29
@@ -504,9 +507,7 @@ Les règlements arrêtés par le Tribunal cantonal en application de la présent
 loi sont soumis, accompagnés d'un message, à l'approbation du Grand Conseil
 avec un rapport du Conseil d'Etat et le préavis de la commission de justice.
 Art. 32
-
 Supputation des délais
-
 Pour les délais légaux de droit cantonal et pour les délais fixés par des autorités conformément au droit cantonal, le samedi est assimilé à un jour férié reconnu officiellement, de même que le 2 janvier, le lundi de Pâques, le lundi de
 Pentecôte et le 26 décembre.
 Art. 33
@@ -518,12 +519,12 @@ c) la loi du 16 novembre 1938 destinée à réduire les frais de justice;
 d) la loi du 11 novembre 1974 concernant la supputation des délais;
 e) le décret d'exécution du 28 mai 1980 de la loi d'organisation judiciaire du
 13 mai 1960;
-
-173.1
-- 11 f) le décret organisant le tribunal des assurances et déterminant les autorités
+f) le décret organisant le tribunal des assurances et déterminant les autorités
 judiciaires compétentes prévues par la loi fédérale sur les assurances en cas
 de maladie et d'accidents du 19 mai 1915;
-g) le décret concernant l'application des articles 25 et 30bis de la loi fédérale
+
+173.1
+- 11 g) le décret concernant l'application des articles 25 et 30bis de la loi fédérale
 modifiant le premier titre de la loi sur l'assurance en cas de maladie et d'accident du 18 novembre 1966.
 Art. 34
 Modification du droit en vigueur
@@ -558,18 +559,16 @@ Le règlement d'organisation interne du Tribunal cantonal, accompagné
 d'un message, est soumis à l'approbation du Grand Conseil avec un rapport
 du Conseil d'Etat et le préavis de la commission de justice.
 3. La loi d'adhésion du canton du Valais du 11 novembre 1993 au concordat
-du 5 novembre 1992 sur l'entraide judiciaire et la coopération intercantonale en matière pénale est modifiée comme il suit :
-
-173.1
-- 12 Art. 4
-Abrogé.
-
+du 5 novembre 1992 sur l'entraide judiciaire et la coopération intercantonale en matière pénale est modifiée comme il suit:
+Art. 4
 Autorité judiciaire compétente
-
+Abrogé.
 Art. 35
 Droit transitoire
 La présente loi s'applique aux procédures pendantes lors de son entrée en vigueur.
-Art. 36
+
+173.1
+- 12 Art. 36
 Entrée en vigueur
 1
 La présente loi est soumise au référendum facultatif.
@@ -584,6 +583,10 @@ Intitulé et modifications
 Loi d'organisation judiciaire du 27 juin 2000
 1
 modification du 11 octobre 2006: n.: art. 4bis
+2
+modification du 14 septembre 2006: n.: art. 11bis
+3
+modification du 14 septembre 2006: n.t.: art. 12
 a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
 
 Publication
@@ -593,4 +596,8 @@ vigueur
 RO/VS 2000, 44
 1.1.2001
 BO No 43/2006
+1.1.2007
+BO No 38/2006
+1.1.2007
+BO No 38/2006
 1.1.2007
