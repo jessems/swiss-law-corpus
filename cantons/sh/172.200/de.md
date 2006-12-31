@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "172.200"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/72519/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/72521/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14351"
 format: "pdf"
 ---
@@ -35,10 +35,9 @@ Ausstand
 1 Behördemitglieder und Arbeitnehmer der öffentlichen Verwaltung haben in den Ausstand zu treten:
 
 a) in eigener Sache;
-b) in Angelegenheiten des Ehegatten oder des Verlobten, der Blutsverwandten in aufsteigender Linie, der Blutsverwandten in absteigender
-Linie und ihrer Ehegatten, der Adoptiveltern, der Adoptivkinder und ihrer Ehegatten, der Stiefeltern, der Stiefkinder und ihrer Ehegatten, der
-Geschwister und Halbgeschwister, ihrer Ehegatten und Kinder, von Onkeln und Tanten und ihren Kindern, der Schwiegereltern und
-Schwiegerkinder;
+b) in Angelegenheiten des Ehegatten, des Verlobten, des eingetragenen Partners, der Verwandten und Verschwägerten in gerader Linie (Art. 20
+und 21 ZGB), der Stiefeltern, der Stiefkinder und ihrer Ehegatten und eingetragenen Partner, der Geschwister und Halbgeschwister, ihrer
+Ehegatten, eingetragenen Partner und Kinder, von Onkeln und Tanten und ihren Kindern, der Schwiegereltern und Schwiegerkinder; 37)
 c) in Angelegenheit einer Person, zu der sie im Pflegeverhältnis stehen oder deren Vormund, Beirat, Beistand oder Bevollmächtigter sie sind;
 d) in Angelegenheiten, in denen sie selbst oder eine Partei aus begründeten Bedenken gegen ihre Unbefangenheit und Unparteilichkeit den
 Ausstand verlangen;
@@ -577,3 +576,5 @@ Amtsblatt 1971, S. 2108; Rechtsbuch 1964, Nr. 381
 (Amtsblatt 2006, S. 395, S. 848).
 36) Fassung gemäss G vom 20. März 2006, in Kraft getreten am 1. Juli 2006
 (Amtsblatt 2006, S. 395, S. 848).
+37) Fassung gemäss G vom 3. Juli 2006, in Kraft getreten am 1. Januar 2007
+(Amtsblatt 2006, S. 929, S. 1547).
