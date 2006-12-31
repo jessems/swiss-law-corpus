@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "150.100"
 title: "Gesetz über den Amtszwang"
 lang: "de"
-version: "1930-02-23"
-source: "https://www.lexfind.ch/tolv/85317/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/85319/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17319"
 format: "pdf"
 ---
@@ -61,7 +61,7 @@ Gesetzes erwähnten Gründe zutrifft.
 Nach erfolgtem Amtsantritt soll einem Entlassungsgesuche nur entsprochen
 werden, wenn der Gesuchsteller durch dauernde körperliche oder geistige Gebrechen oder durch andere wichtige Gründe an der Ausübung seines Amtes
 verhindert ist.
-SRSZ 31.1.2000
+SRSZ 1.2.2007
 
 1
 
@@ -81,47 +81,43 @@ b) wer ein solches Amt vor Ablauf der Amtsdauer niederlegt, ohne hiezu nach §
 c) wer ohne Entschuldigung und ohne wichtige Gründe den mit dem Amte
 verbundenen Sitzungen trotz Verwarnung dauernd fernbleibt.
 §9
+
+4
+
 1
 
 Wer sich der Amtsverweigerung schuldig macht, verfällt in eine Geldbusse von
 Fr. 100.- bis Fr. 300.-.
-2
-Die Busse wird durch den Regierungsrat, bzw. durch den betreffenden Bezirksoder Gemeinderat nach Massgabe der Verordnung über die Verhängung von
-4
-Geldbussen ausgefällt.
-3
-Sie fällt bei Kantonsbeamtungen in die Kantonskasse, bei Bezirksbeamtungen
-in die Bezirkskasse und bei Gemeindebeamtungen in die Gemeindekasse.
 § 10
 Mit Inkrafttreten dieses Gesetzes wird das Gesetz über den Amtszwang vom 13.
 5
 Oktober 1848 und der Nachtrag vom 28. Oktober 1851 ausser Kraft gesetzt.
+
 § 11
 1
 
 Dieses Gesetz wird dem Volke zur Annahme oder Verwerfung vorgelegt.
 Der Regierungsrat ist mit der Anordnung der Volksabstimmung und mit der
+6
 weitern Vollziehung beauftragt.
 2
 
 1
 
-GS 10-664.
-Angenommen in der Volksabstimmung vom 23. Horner 1930 mit 4841 Ja gegen 3563 Nein
-(AbI 1930 168).
+GS 10-664 mit Änderung vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61m).
+
+2
+
+Angenommen in der Volksabstimmung vom 23. Horner 1930 mit 4841 Ja gegen 3563 Nein (AbI
+1930 168).
 3
 GS 3-161.
 4
-RGS I-520, ersetzt durch Gesetz über die Strafprozessordnung im Kanton Schwyz, vom 10.
-Dezember 1956 (GS 13-731).
 5
+6
+
+2
+
+Abs. 2 und 3 aufgehoben am 15. Februar 2006.
 RGS I-101.
-2
-
-2
-
-150.100
-
-SRSZ 31.1.2000
-
-3
+Änderung vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090) in Kraft gesetzt.
