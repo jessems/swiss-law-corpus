@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.13"
 title: "Reglement über den Vollzug der Haft im Bereich des Ausländerrechts"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/22885/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/22886/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5210"
 format: "pdf"
 ---
@@ -63,28 +63,34 @@ vom Verdienstanteil oder vom persönlichen Guthaben des Inhaftierten
 abgezogen werden.
 Art. 4
 c) Abweichungen zugunsten der Minderjährigen
-Bei der Anwendung dieses Reglements berücksichtigt der Anstaltsdirektor
-(der Direktor) das Alter eines minderjährigen Inhaftierten. Er kann zu
-diesem Zweck, nach Einholen der Stellungnahme des Amtes für
-Bevölkerung und Migration, zugunsten der minderjährigen Inhaftierten
-vom Reglement abweichen.
+Bei der Anwendung dieses Reglements berücksichtigt der Vorsteher des
+Amtes für Gefängnisse (der Amtsvorsteher) das Alter eines minderjährigen
+Inhaftierten. Er kann zu diesem Zweck, nach Einholen der Stellungnahme
+des Amtes für Bevölkerung und Migration, zugunsten der minderjährigen
+Inhaftierten vom Reglement abweichen.
 II. Ort des Vollzugs der Haft
 Art. 5
+
 Anstalt
+
 1 Die Haft wird in einer geschlossenen Abteilung des Zentralgefängnisses
+
 (die Anstalt) vollzogen.
-2 Wenn der Stand des Verfahrens es erlaubt oder die Haftdauer zwei
+der Stand des Verfahrens es erlaubt oder die Haftdauer zwei
 Monate überschritten hat, so wird die inhaftierte Person nach Möglichkeit
 in eine ausserhalb des Kantons gelegene, speziell für den Vollzug der Haft
 im Bereich des Ausländerrechts vorgesehene Anstalt überführt.
+
+2 Wenn
+
 Art. 6
 Trennung von anderen Kategorien von Inhaftierten
-Die Inhaftierten dürfen nicht in den Abteilungen für die
+1 Die
+Inhaftierten dürfen nicht in den Abteilungen für die
 Untersuchungshaft und den Strafvollzug untergebracht werden.
 2 Der Grundsatz der Trennung von anderen Kategorien von Inhaftierten gilt
 im allgemeinen ebenfalls für die Spaziergänge, die Freizeitbeschäftigung,
 die Mahlzeiten und die Arbeit.
-1
 
 2
 
@@ -97,20 +103,22 @@ III. Haftbedingungen
 Art. 7
 Mitteilungen
 Das Amt für Bevölkerung und Migration und das Verwaltungsgericht
-teilen dem Direktor ihre Entscheide über die Inhaftierung und allfällige für
-den Inhaftierten geltende Besonderheiten in den Haftbedingungen mit.
+teilen dem Amtsvorsteher ihre Entscheide über die Inhaftierung und
+allfällige für den Inhaftierten geltende Besonderheiten in den
+Haftbedingungen mit.
 Art. 8
 Eintrittsformalitäten
 1 Jeder Neueintritt in die Anstalt wird ins Insassenregister eingetragen mit
 dem Vermerk der Personalien des Inhaftierten, des Einweisungsgrundes,
 des Datums und des Zeitpunkts des Eintritts.
 2 Ist der Neueintretende krank oder verletzt oder bestehen Zweifel an
-seiner Hafterstehungsfähigkeit, so wird ein Arzt beigezogen.
+seiner Hafterstehungsfähigkeit, so wird ein Arzt oder die
+Gefängniskrankenschwester beigezogen.
 3 In der Regel findet innert 48 Stunden ein Eintrittsgespräch mit dem
-Direktor statt.
+Oberaufseher oder einer seiner Stellvertreter statt.
 Art. 9
 Information
-Jeder Inhaftierte muss die Möglichkeit haben, in dieses Reglement
+1 Jeder Inhaftierte muss die Möglichkeit haben, in dieses Reglement
 Einsicht zu nehmen. Auf Verlangen wird ihm ein Exemplar abgegeben.
 2 Ausserdem wird jedem Inhaftierten bei Eintritt ein Merkblatt abgegeben,
 in dem auf seine wichtigsten Rechte und Pflichten und auf den
@@ -123,13 +131,6 @@ Verteidiger;
 b) das Recht des Inhaftierten auf Benachrichtigung der Person seiner
 Wahl sowie seines Bevollmächtigten;
 c) das Recht des Inhaftierten auf Beizug eines Anstaltsseelsorgers.
-1
-
-Art. 10
-Eintrittskontrolle und persönliche Effekten
-1 Beim Eintritt wird jeder Inhaftierte einer Kontrolle seiner Effekten
-unterzogen, die in der Regel eine Durchsuchung des Inhaftierten umfasst;
-der Artikel 23 Abs. 2 und 3 ist anwendbar.
 
 3
 
@@ -137,29 +138,30 @@ Vollzug der Haft im Bereich des Ausländerrechts – R
 
 114.22.13
 
+Art. 10
+Eintrittskontrolle und persönliche Effekten
+1 Beim Eintritt wird jeder Inhaftierte einer Kontrolle seiner Effekten
+unterzogen, die in der Regel eine Durchsuchung des Inhaftierten umfasst;
+der Artikel 23 Abs. 2 und 3 ist anwendbar.
 2 Der Inhaftierte darf grundsätzlich über seine persönlichen Effekten frei
-
-verfügen. Der Direktor beschlagnahmt die gefährlichen Gegenstände und
-die verbotenen Stoffe, die Gegenstände, die zu einem Ausbruch aus der
-Anstalt dienen könnten, und solche, die geeignet sind, die Ordnung im
-Innern zu beeinträchtigen.
+verfügen. Der Oberaufseher oder einer seiner Stellvertreter beschlagnahmt
+die gefährlichen Gegenstände und die verbotenen Stoffe, die Gegenstände,
+die zu einem Ausbruch aus der Anstalt dienen könnten, und solche, die
+geeignet sind, die Ordnung im Innern zu beeinträchtigen.
 3 Medikamente werden dem Inhaftierten abgenommen; sie werden auf
 ärztliche Anordnung verabreicht.
 4 Geld ist gegen Quittung zu hinterlegen. Der Inhaftierte kann darüber frei
 verfügen. Auf Verlangen wird ihm sein Kontostand mitgeteilt.
 Art. 11
-
 Inventar und Rückgabe
-
 1 Über die abgenommenen Effekten wird ein Inventar erstellt. Dieses muss
-
 vom Inhaftierten unterzeichnet werden; er erhält ein gegengezeichnetes
 Doppel.
 2 Die Rückgabe der abgenommenen oder beschlagnahmten Gegenstände
 erfolgt gegen Quittung bei der Entlassung.
-3 Der Direktor kann die Einziehung der beschlagnahmten Gegenstände
-sowie deren Vernichtung anordnen. In diesem Fall werden die zuständigen
-Behörden benachrichtigt.
+3 Der Amtsvorsteher kann die Einziehung der beschlagnahmten
+Gegenstände sowie deren Vernichtung anordnen. In diesem Fall werden
+die zuständigen Behörden benachrichtigt.
 2. Innendienst und Arbeit
 Art. 12
 Zelle
@@ -169,13 +171,10 @@ verantwortlich. Für Schäden, die er am Mobiliar oder an der Einrichtung
 verursacht, haftet er gemäss Artikel 3 Abs. 3 dieses Reglements.
 Art. 13
 Kleidung
-1 Die Inhaftierten tragen ihre eigenen Kleider.
+1 Die gefangenen Personen tragen ihre eigenen Kleider; die Hygieneregeln
+müssen eingehalten werden.
 2 Diejenigen, die nicht genügend Leibwäsche haben, werden auf Verlangen
 damit ausgestattet.
-Art. 14
-Ruhe
-Den Inhaftierten ist es untersagt, die Erholung und die Ruhe in der Anstalt
-zu stören.
 
 4
 
@@ -183,29 +182,37 @@ Vollzug der Haft im Bereich des Ausländerrechts – R
 
 114.22.13
 
+Art. 14
+Ruhe
+Den Inhaftierten ist es untersagt, die Erholung und die Ruhe in der Anstalt
+zu stören.
 Art. 15
 
 Beschäftigungen
 a) Grundsatz
-1 Die Anstaltsdirektion bietet den Inhaftierten im Rahmen des Möglichen
-Arbeiten und Beschäftigungen an.
+1 Der Oberaufseher oder einer seiner Stellvertreter bietet den Inhaftierten
+im Rahmen des Möglichen Arbeiten und Beschäftigungen an.
 2 Die Inhaftierten können sich selber eine Arbeit beschaffen. Diese muss
 mit der Anstaltsordnung vereinbar sein.
 3 Ausser zum Innendienst können die Inhaftierten nicht zu Arbeit
 verpflichtet werden.
 Art. 16
+
 b) Verdienstanteil und Lohn
+
 1 Inhaftierte erhalten für die Arbeit, die ihnen von der Anstalt beschafft
-wird, einen Verdienstanteil. Die Entscheide der westschweizerischen
+
+wird, einen Verdienstanteil. Die Regeln der westschweizerischen
 Konferenz der für den Straf- und Massnahmenvollzug zuständigen
 kantonalen Behörden gelten sinngemäss.
 2 Für die anderen Arbeiten haben die Inhaftierten Anspruch auf den
 gesamten Lohn.
+
 Art. 17
 Taschengeld
 Während seines Aufenthaltes in der Anstalt erhält der Inhaftierte, der keine
 bezahlte Arbeit verrichtet, zur Deckung seiner Nebenauslagen pro Tag
-einen vom Direktor festgesetzten Betrag gutgeschrieben.
+einen vom Amtsvorsteher festgesetzten Betrag gutgeschrieben.
 Art. 18
 
 Mahlzeiten
@@ -220,10 +227,6 @@ a) die Inhaftierten, die auf ärztliche Anordnung eine Spezialkost
 benötigen;
 b) die Inhaftierten, die aus religiöser Überzeugung gewisse
 Verpflegungsvorschriften befolgen.
-Art. 20
-Privateinkäufe
-Für Einkäufe im Kiosk und für auswärtige Einkäufe gelten die
-Anordnungen des Direktors.
 
 5
 
@@ -231,17 +234,24 @@ Vollzug der Haft im Bereich des Ausländerrechts – R
 
 114.22.13
 
+Art. 20
+Privateinkäufe
+Für Einkäufe im Kiosk und für auswärtige Einkäufe gelten die
+Anordnungen des Amtsvorstehers.
 Art. 21
 Medikamente, Alkohol, Betäubungsmittel
 1 Der Genuss und der Besitz von nicht verordneten Medikamenten,
 alkoholhaltigen Getränken, Betäubungsmitteln und anderen Stoffen mit
 ähnlicher Wirkung sind verboten.
 2 Die Abgabe ärztlich verordneter Medikamente wird überwacht.
-3 Die Bestimmungen dieses Reglements über die Beschlagnahmung und die
-Einziehung bleiben vorbehalten.
+3 Die Bestimmungen dieses Reglements über die Beschlagnahmung und
+die Einziehung bleiben vorbehalten.
 Art. 22
+
 Hygiene
+
 1 Jeder Inhaftierte muss die Hygienevorschriften beachten und sich täglich,
+
 namentlich beim Aufstehen, waschen.
 2 Er muss mindestens einmal pro Woche die ihm zur Verfügung stehenden
 Duschen benützen.
@@ -253,26 +263,24 @@ Kontrollen, Durchsuchungen
 
 ihrer Zellen ist erlaubt.
 2 Die Leibesvisitationen müssen von einer Person gleichen Geschlechts in
-
 einem separaten Raum vorgenommen werden.
 3 Besteht der Verdacht, dass unerlaubte Gegenstände oder Stoffe in die
-
 Anstalt gebracht worden sind, so können die Inhaftierten einer
 Untersuchung unterzogen werden, die auch die intimen Körperpartien
-umfasst. Diese Untersuchung muss durch einen Arzt oder durch
-medizinisches Personal vorgenommen werden.
-4 Bei Verdacht auf Genuss von Drogen oder Alkohol kann der Direktor die
-Analyse einer Urinprobe oder einen Atemlufttest anordnen.
+umfasst. Diese Untersuchung muss durch einen Arzt oder durch die
+Gefängniskrankenschwester gemäss den vom Gesundheitsdienst
+festgelegten Modalitäten durchgeführt werden.
+4 Der Amtsvorsteher, der Oberaufseher oder einer seiner Stellvertreter
+können eine Urinprobe oder einen Atemlufttest anordnen.
 Art. 24
 Besondere Massnahmen
-1 Besteht bei einem Inhaftierten eine erhöhte Fluchtgefahr oder der
+Besteht bei einem Inhaftierten eine erhöhte Fluchtgefahr oder der
 Verdacht, dass er beabsichtigt, jemandem eine Körperverletzung
 zuzufügen, sich absichtlich zu verletzen oder Gegenstände zu beschädigen,
-so kann der Direktor ihm gegenüber besondere Massnahmen treffen.
-2 Als besondere Massnahmen gelten namentlich:
-a) der Entzug von Gebrauchs- oder Einrichtungsgegenständen;
-b) die Verlegung in eine andere Zelle oder in eine andere Anstalt.
-3 Diese Massnahmen werden so lange als nötig angewendet.
+so kann der Amtsvorsteher, der Oberaufseher oder einer seiner
+Stellvertreter besondere Massnahmen treffen.
+
+1
 
 6
 
@@ -280,6 +288,11 @@ Vollzug der Haft im Bereich des Ausländerrechts – R
 
 114.22.13
 
+2 Als besondere Massnahmen gelten namentlich:
+
+a) der Entzug von Gebrauchs- oder Einrichtungsgegenständen;
+b) die Verlegung in eine andere Zelle oder in eine andere Anstalt.
+3 Diese Massnahmen werden so lange als nötig angewendet.
 3. Gesundheitsfürsorge
 Art. 25
 Freie Bewegung
@@ -291,20 +304,31 @@ Art. 26
 
 Ärztlicher Dienst
 a) Im Allgemeinen
-1 Kranke oder verletzte Inhaftierte haben Anspruch auf ärztliche Hilfe.
+1 Kranke und verletzte Inhaftierte haben Anspruch auf eine den Umständen
+angemessene ärztliche Hilfe.
 2 Auf Verlangen des Inhaftierten wird der Anstaltsarzt (der Arzt)
 beigezogen; wenn die Umstände es erfordern, so erfolgt der Beizug des
 Arztes von Amtes wegen.
 3 Der Inhaftierte, der eine ärztliche Konsultation wünscht, meldet dies dem
-diensttuenden Personal, welches den Arzt informiert. In dringenden Fällen
-werden der Arzt und die Anstaltsdirektion unverzüglich benachrichtigt.
+Dienst
+tuenden
+Personal;
+dieses
+informiert
+die
+Gefängniskrankenschwester. In dringenden Fällen werden der Arzt und die
+Anstaltsdirektion unverzüglich benachrichtigt.
 Art. 27
+
 b) Besondere Fälle
+
 1 Der Arzt kann Spezialisten hinzuziehen.
-2 Inhaftierte, die wegen eines physischen oder psychischen Leidens
+2
+
+Inhaftierte, die wegen eines physischen oder psychischen Leidens
 hospitalisiert werden müssen, werden auf Anordnung des Arztes und mit
 Zustimmung des Amtes für Bevölkerung und Migration in ein Spital
-eingewiesen. In dringenden Fällen kann die Anstaltsdirektion selber die
+eingewiesen. In dringenden Fällen kann der Amtsvorsteher selber die
 Spitaleinweisung anordnen. Das Amt für Bevölkerung und Migration wird
 darüber in Kenntnis gesetzt.
 3 Eine zahnärztliche Versorgung erfolgt nur in dringenden Fällen.
@@ -312,15 +336,14 @@ Art. 28
 c) Kosten
 Die Arztkosten und die Kosten für Medikamente werden vom Staat
 übernommen, wenn die persönlichen Mittel des Inhaftierten hierfür nicht
-ausreichen oder wenn die Kosten weder durch eine Versicherung gedeckt
-noch von einer Institution getragen werden.
-
 7
 
 Vollzug der Haft im Bereich des Ausländerrechts – R
 
 114.22.13
 
+ausreichen oder wenn die Kosten weder durch eine Versicherung gedeckt
+noch von einer Institution getragen werden.
 4. Sozialfürsorge und Seelsorgedienst
 Art. 29
 Sozialfürsorge
@@ -333,51 +356,59 @@ und mit Dritten zu regeln.
 Art. 30
 
 Seelsorge
-a) Seelsorger
-1 Jeder Inhaftierte kann die Betreuung durch einen Anstaltsseelsorger
-verlangen.
-2 Der Seelsorger darf die Inhaftierten ausserhalb der Besuchszeiten
-besuchen; er darf sich mit den Inhaftierten unbeaufsichtigt unterhalten.
+a) Anstaltsseelsorge
+1 Die gefangenen Personen können die Betreuung durch einen
+Anstaltsseelsorger oder, wenn sie einer Religionsgemeinschaft angehören,
+die keinen Anstaltsseelsorger stellt, durch einen anerkannten Vertreter
+dieser Gemeinschaft verlangen.
+2
+Die
+Anstaltsseelsorger
+und
+die
+Vertreter
+anderer
+Religionsgemeinschaften dürfen die gefangenen Personen ausserhalb der
+ordentlichen Besuchszeiten besuchen; sie dürfen sich mit den gefangenen
+Personen unbeaufsichtigt unterhalten.
 Art. 31
-b) Andere Personen
-Angehörige einer Religionsgemeinschaft, für die kein Seelsorger
-bezeichnet wurde, können einen Vertreter dieser Gemeinschaft im Rahmen
-der Besuchsordnung empfangen.
+b) Gottesdienste
+Die gefangenen Personen dürfen an den Gottesdiensten, die im Gefängnis
+gefeiert oder ausgestrahlt werden, teilnehmen.
 Art. 32
 c) Einschränkungen
-Die Besuche der Seelsorger und der Personen gemäss Artikel 31 können
-aus Sicherheitsgründen eingeschränkt oder aufgehoben werden.
+Die Besuche des Anstaltsseelsorgers und das Recht zur Teilnahme an den
+Anstaltsgottesdiensten können aus Sicherheits- oder Ordnungsgründen
+eingeschränkt oder aufgehoben werden.
 5. Freizeitgestaltung
 Art. 33
 Gemeinsame Freizeitgestaltung
-Die Inhaftierten dürfen tagsüber die meiste Zeit gemeinsam verbringen. Sie
-können jedoch aus Sicherheitsgründen in ihre Zellen eingeschlossen
+Die Inhaftierten dürfen tagsüber die meiste Zeit gemeinsam verbringen.
+Sie können jedoch aus Sicherheitsgründen in ihre Zellen eingeschlossen
 werden.
-Art. 34
-Lektüre
-1 Die Inhaftierten können in der Anstaltsbibliothek Bücher ausleihen.
-2 Sie dürfen auf ihre Kosten Bücher bestellen und Zeitungen oder
-Zeitschriften abonnieren.
-
 8
 
 Vollzug der Haft im Bereich des Ausländerrechts – R
 
 114.22.13
 
+Art. 34
+Lektüre
+1 Die Inhaftierten können in der Anstaltsbibliothek Bücher ausleihen.
+2 Sie dürfen auf ihre Kosten Bücher bestellen und Zeitungen oder
+Zeitschriften abonnieren.
 Art. 35
 Apparate
-1 Die Inhaftierten dürfen vom ersten Tag an die Fernseh- und
+Die Inhaftierten dürfen vom ersten Tag an die Fernseh- und
 Radioapparate benützen, die ihnen von der Anstalt zur Verfügung gestellt
 werden. Eigene Fernseh- und Radioapparate sind nicht erlaubt.
 2 Der Besitz und der Gebrauch anderer Apparate und Instrumente wird
-vom Direktor von Fall zu Fall geregelt.
+vom Oberaufseher oder einer seiner Stellvertreter von Fall zu Fall geregelt.
+1
+
 Art. 36
-
 Freizeitarbeiten
-
 1 Die Inhaftierten dürfen in ihrer Zelle oder in eigens dafür vorgesehenen
-
 Räumen auf ihre Kosten Arbeiten künstlerischer Art, Bastel- oder andere
 Freizeitarbeiten verrichten.
 2 Die zulässigen Werkzeuge und Materialien werden von Fall zu Fall
@@ -412,11 +443,6 @@ Einschränkungen
 1 Die Besuche und andere Kontakte zur Aussenwelt können aus Ordnungs-
 
 oder Sicherheitsgründen eingeschränkt oder aufgehoben werden. Wird ein
-Paket nicht an den Inhaftierten weitergeleitet, so wird der Absender
-informiert, dass er darüber verfügen kann.
-2 Der Direktor kann die Überwachung der Telefongespräche anordnen,
-wenn ein ernsthafter Verdacht des Missbrauchs, einer Fluchtgefahr oder
-einer Gefährdung der Sicherheit der Anstalt besteht.
 
 9
 
@@ -424,9 +450,12 @@ Vollzug der Haft im Bereich des Ausländerrechts – R
 
 114.22.13
 
-3
-
-Aus Sicherheitsgründen kann der Inhalt von Umschlägen und von
+Paket nicht an den Inhaftierten weitergeleitet, so wird der Absender
+informiert, dass er darüber verfügen kann.
+2 Der Amtsvorsteher kann die Überwachung der Telefongespräche
+anordnen, wenn ein ernsthafter Verdacht des Missbrauchs, einer
+Fluchtgefahr oder einer Gefährdung der Sicherheit der Anstalt besteht.
+3 Aus Sicherheitsgründen kann der Inhalt von Umschlägen und von
 Paketen kontrolliert werden.
 Art. 41
 Behörden und Verteidiger
@@ -439,8 +468,9 @@ a) Grundsätze
 1 Die Inhaftierten dürfen mindestens dreimal pro Woche Besuche
 empfangen.
 2 Ein Besuch von einer Stunde findet am Samstag gemäss einem vom
-Direktor allgemein gesetzten Zeitplan statt. Die übrigen Besuche verlaufen
-nach einem mit dem Direktor speziell vereinbarten Zeitplan.
+Amtsvorsteher allgemein gesetzten Zeitplan statt. Die übrigen Besuche
+verlaufen nach einem mit dem Amtsvorsteher speziell vereinbarten
+Zeitplan.
 Art. 43
 b) Modalitäten
 Jeder Inhaftierte darf pro Besuch grundsätzlich nur zwei Personen
@@ -461,12 +491,6 @@ Art. 44
 Pakete
 In Paketen enthaltene Gegenstände werden dem Inhaftierten nur
 ausgehändigt, wenn ihr Besitz gestattet ist.
-Art. 45
-Telefon
-1 Der Inhaftierte hat Zugang zum Telefon. Die entsprechenden Modalitäten
-werden vom Direktor festgesetzt.
-2 Die Kosten für die Benützung des Telefons zu persönlichen Zwecken
-muss der Inhaftierte tragen.
 
 10
 
@@ -474,6 +498,12 @@ Vollzug der Haft im Bereich des Ausländerrechts – R
 
 114.22.13
 
+Art. 45
+Telefon
+1 Der Inhaftierte hat Zugang zum Telefon. Die entsprechenden Modalitäten
+werden vom Amtsvorsteher festgesetzt.
+2 Die Kosten für die Benützung des Telefons zu persönlichen Zwecken
+muss der Inhaftierte tragen.
 Art. 46
 Geld
 Besuchern ist es gestattet, dem Personal für den Inhaftierten Bargeld zu
@@ -482,7 +512,7 @@ Besuchern ist es gestattet, dem Personal für den Inhaftierten Bargeld zu
 Art. 47
 Widerhandlungen
 1 Jeder Inhaftierte, der gegen die Bestimmungen dieses Reglementes
-verstösst oder die Anweisungen der Anstaltsdirektion missachtet, die
+verstösst oder die Anweisungen des Amtsvorstehers missachtet, die
 Anordnungen des Personals nicht befolgt oder den Anstaltsbetrieb stört,
 macht sich disziplinarisch strafbar. Mittäterschaft und Anstiftung sind
 ebenfalls strafbar.
@@ -497,65 +527,58 @@ anderen Inhaftierten;
 f) jede strafbare Handlung.
 Art. 48
 Disziplinarstrafen
-1 Disziplinarstrafen sind:
-a) die Rüge;
-b) die Auferlegung von Beschränkungen bis zu einer Dauer von 30
-Tagen;
-c) scharfer Zellenarrest bis zu 15 Tagen.
-2 Als Beschränkungen können auferlegt werden: die Einkaufssperre, das
-Verbot oder die Einschränkung der Beziehungen zur Aussenwelt,
-ausgenommen zu den Behörden und Verteidigern, sowie der Entzug der
-Arbeit, der Freizeitbeschäftigung, der Rauchwaren und des Fernsehers. Die
-Beschränkungen müssen der Schwere der Widerhandlung angemessen
-sein.
-3 Keinerlei Einschränkungen sind zulässig in bezug auf die ärztliche
-Versorgung, die Sozialfürsorge, den Seelsorgedienst, den Briefverkehr
-sowie, ab dem dritten Tag, auf die Bewegung im Freien.
+1 Es können folgende Disziplinarstrafen ausgesprochen werden:
+a) Verweis;
+b) Beschränkungen von bis zu 30 Tagen;
+c) Busse bis zu 1000 Franken;
+d) scharfer Zellenarrest von bis zu 15 Tagen.
+2 Als Beschränkungen können namentlich auferlegt werden: die
+Einkaufssperre, das Verbot oder die Einschränkung der Beziehungen zur
 11
 
 Vollzug der Haft im Bereich des Ausländerrechts – R
 
 114.22.13
 
+Aussenwelt, ausgenommen zu den Behörden und Verteidigern, sowie der
+Entzug der Arbeit, der Freizeitbeschäftigung, der Rauchwaren und des
+Fernsehers. Die Beschränkungen müssen der Schwere der Widerhandlung
+angemessen sein.
+3 Keinerlei Einschränkungen sind zulässig in bezug auf die ärztliche
+Versorgung, die Sozialfürsorge, den Seelsorgedienst, den Briefverkehr
+sowie, ab dem dritten Tag, auf die Bewegung im Freien.
 4 Die Disziplinarstrafen können kumuliert werden.
 5 Die zivil- und strafrechtliche Verantwortlichkeit bleibt vorbehalten.
-
 Art. 49
 Zuständigkeit und Verfahren
-1 Zuständig zur Verhängung von Disziplinarstrafen ist der Direktor. Für die
-Verhängung eines scharfen Zellenarrests von acht oder mehr Tagen ist
-jedoch die Sicherheits- und Justizdirektion zuständig.
-2 Die Disziplinarstrafen werden nach Anhörung des Inhaftierten verhängt.
-Die Rüge und die Anordnung des scharfen Zellenarrests werden schriftlich
-zugestellt; die Beschränkungen nach Artikel 48 Abs. 1 Bst. b werden
-mündlich mitgeteilt.
+1 Zuständig zur Verhängung von Disziplinarstrafen ist der Amtsvorsteher.
+Für die Verhängung eines scharfen Zellenarrests von 10 oder mehr Tagen
+ist jedoch die Sicherheits- und Justizdirektion zuständig.
+2 Die Disziplinarstrafen werden nach Anhören des Inhaftierten verhängt.
+Scharfer Zellenarrest wird schriftlich eröffnet. Die übrigen
+Disziplinarsanktionen werden mündlich eröffnet und, wenn der Betroffene
+dies innert 10 Tagen verlangt, schriftlich bestätigt.
 3 Die Sicherheits- und Justizdirektion wird über die verhängten Strafen in
-Kenntnis gesetzt.
+Kenntnis gesetzt; wird gegen eine Person scharfer Zellenarrest verfügt, so
+ist auch der Gesundheitsdienst des Gefängnisses zu informieren.
+4 Der Oberaufseher oder seine Stellvertreter sind zuständig für alle
+sichernden Massnahmen, die vor oder während der Ermittlung notwendig
+sind, um die geordnete Durchführung der Untersuchung zu gewährleisten
+(Einschliessung der gefangenen Person in der Zelle, Zwangsmassnahmen
+…); der Amtsvorsteher wird so rasch wie möglich informiert.
 8. Rechtsschutz
 Art. 50
-Unterredung mit dem Direktor
-Der Inhaftierte hat das Recht auf Aussprache mit dem Direktor. Die
-mündlich oder schriftlich verlangte Unterredung muss innert kurzer Frist
-stattfinden.
+Unterredung
+Der Inhaftierte hat Anspruch darauf, sich mit dem Oberaufseher oder mit
+dem Amtsvorsteher auszusprechen.
 Art. 51
+
 Aufsichtsbeschwerde
+
 1 Der Inhaftierte hat das Recht, sich über das Verhalten des Personals oder
-des Direktors zu beschweren. Die Beschwerde muss innert zehn Tagen
-nach dem beanstandeten Verhalten eingereicht werden.
-2 Beschwerden gegen das Personal sind mündlich oder schriftlich beim
-Direktor einzureichen; über die mündliche Beschwerde wird ein Protokoll
-aufgenommen, das vom Inhaftierten unterschrieben werden muss.
-3 Beschwerden gegen die Sicherheits- und Justizdirektion müssen in einem
-verschlossenen Umschlag bei der Anstaltsdirektion zuhanden der
-Polizeidirektion eingereicht werden.
-Art. 52
 
-Beschwerde
-
-1 Entscheide des Direktors können mit Beschwerde bei der Sicherheits-
-
-und Justizdirektion angefochten werden.
-2 Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege.
+des Amtsvorstehers zu beschweren. Die Beschwerde muss innert zehn
+Tagen nach dem beanstandeten Verhalten eingereicht werden.
 
 12
 
@@ -563,6 +586,19 @@ Vollzug der Haft im Bereich des Ausländerrechts – R
 
 114.22.13
 
+2 Beschwerden
+
+gegen das Personal sind mündlich oder schriftlich beim
+Amtsvorsteher einzureichen; über die mündliche Beschwerde wird ein
+Protokoll aufgenommen, das vom Inhaftierten unterschrieben werden
+muss.
+3 Beschwerden gegen den Amtsvorsteher sind diesem in verschlossenem
+Umschlag zu Handen der Sicherheits- und Justizdirektion einzureichen.
+Art. 52
+Beschwerde
+1 Entscheide des Amtsvorstehers können mit Beschwerde bei der
+Sicherheits- und Justizdirektion angefochten werden.
+2 Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege.
 Art. 53
 Kontrolle bei Überführungen
 Die Überführungen in eine andere Anstalt unterstehen der Kontrolle durch
