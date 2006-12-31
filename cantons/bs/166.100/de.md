@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "166.100"
 title: "Gesetz betreffend die Pensionskasse des Basler Staatspersonals"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/15511/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/15515/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3637"
 format: "pdf"
 ---
@@ -13,8 +13,7 @@ format: "pdf"
 
 Pensionskassengesetz
 
-Gesetz betreffend die Pensionskasse des Basler
-Staatspersonals
+Gesetz betreffend die Pensionskasse Basel-Stadt
 (Pensionskassengesetz, PKG)
 Vom 20. März 1980
 Vorbemerkung
@@ -29,7 +28,7 @@ Redaktion der
 Systematischen Gesetzessammlung
 
 1
-1. 10. 2005 71
+1. 5. 2007 76
 
 leere Seite
 
@@ -74,7 +73,7 @@ lit. b etwas anderes beschliesst.
 § 2: Siehe Fussnote 1.
 
 3
-1. 10. 2005 71
+1. 5. 2007 76
 
 166.100
 
@@ -171,7 +170,7 @@ Ratschlag Nr. 9372, Kommissionsbericht Nr. 9392). Bezüglich der Übergangsbesti
 in der Fassung des vorerwähnten GRB.
 
 5
-1. 10. 2005 71
+1. 5. 2007 76
 
 166.100
 
@@ -267,7 +266,7 @@ Nr. 9372, Kommissionsbericht Nr. 9392). Bezüglich der Übergangsbestimmung
 zum letztgenannten GRB: Siehe Fussnote 1.
 
 7
-1. 10. 2005 71
+1. 5. 2007 76
 
 166.100
 
@@ -359,7 +358,7 @@ Abs. 1 lit. c und Abs. 2 gestrichen durch denselben GRB; Abs. 4 in der Fassung
 des vorerwähnten GRB.
 
 9
-1. 10. 2005 71
+1. 5. 2007 76
 
 166.100
 
@@ -405,9 +404,8 @@ Austrittsentschädigung.
 
 10
 
-§§ 19 und 20 in der Fassung des GRB vom 15. 2. 1995 (wirksam seit 1. 7. 1995);
-§ 19 Abs. 1 geändert durch § 44 lit. h des Personalgesetzes vom 17. 11. 1999
-(wirksam seit 1. 7. 2000, SG 162.100).
+§ 19 in der Fassung des GRB vom 15. 2. 1995 (wirksam seit 1. 7. 1995); § 19
+Abs. 1 geändert durch § 44 lit. h des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
 
 Pensionskassengesetz
 
@@ -427,7 +425,9 @@ a) sie die Schweiz endgültig verlassen;
 b) sie eine selbständige Erwerbstätigkeit aufnehmen und der obligatorischen beruflichen Vorsorge nicht mehr unterstehen; oder
 c) die Austrittsleistung weniger als ihr Jahresbeitrag beträgt.
 4
-An verheiratete Anspruchsberechtigte ist die Barauszahlung nur zulässig, wenn der Ehegatte schriftlich zustimmt.
+An verheiratete Anspruchsberechtigte bzw. an Anspruchsberechtigte in eingetragener Partnerschaft ist die Barauszahlung nur zulässig,
+wenn die Ehegattin oder der Ehegatte bzw. die eingetragene Partnerin
+oder der eingetragene Partner schriftlich zustimmt.
 5
 Kann die Zustimmung nicht eingeholt werden oder wird sie ohne triftigen Grund verweigert, so kann das Gericht angerufen werden.
 Vorzeitiger teilweiser Bezug der Austrittsentschädigung
@@ -441,16 +441,20 @@ Ehescheidung werden die versicherten Leistungen des Mitglieds entsprechend dem n
 die Bestimmungen von § 14 dieses Gesetzes bzw. Übergangsordnung
 zum Pensionskassengesetz, wobei das Mitglied auch die obligatorische
 Einkaufssumme des Staates zu übernehmen hat.
+3
+Diese Bestimmungen sind bei gerichtlicher Auflösung einer eingetragenen Partnerschaft sinngemäss anwendbar.
 
 18)
-19)
 
-§ 20: Siehe Fussnote 17.
-§§ 20a und 20b samt Titel beigefügt durch GRB vom 15. 2. 1995 (wirksam seit
-1. 7. 1995).
+§ 20 Abs. 1, 2, 3 und 5 in der Fassung des GRB vom 15. 2. 1995 (wirksam seit
+1. 7. 1995); Abs. 4 in der Fassung von Abschn. II., 7., des GRB vom 18. 10. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01).
+19)
+§ 20a beigefügt durch GRB vom 15. 2. 1995 (wirksam seit 1. 7. 1995); Abs. 3 beigefügt durch Abschn. II., 7., des GRB vom 18. 10. 2006 (wirksam seit 1. 1. 2007;
+Ratschlag Nr. 05.1156.01).
 
 11
-1. 10. 2005 71
+1. 5. 2007 76
 
 166.100
 
@@ -479,10 +483,8 @@ geregelt.
 
 12
 
-§ 20b samt Titel: Siehe Fussnote 19; Abs. 4 in der Fassung des GRB vom 10. 11.
-2004 (wirksam seit 1. 6. 2005, Ratschlag Nr. 9372, Kommissionsbericht Nr.
-9392). Bezüglich der Übergangsbestimmung zum letztgenannten GRB: Siehe
-Fussnote 1.
+§ 20b samt Titel beigefügt durch GRB vom 15. 2. 1995 (wirksam seit 1. 7. 1995);
+Abs. 4 in der Fassung des GRB vom 10. 11. 2004 (wirksam seit 1. 6. 2005, Ratschlag Nr. 9372, Kommissionsbericht Nr. 9392). Bezüglich der Übergangsbestimmung zum letztgenannten GRB: Siehe Fussnote 1.
 
 Pensionskassengesetz
 
@@ -526,7 +528,7 @@ durch § 44 lit. h des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 200
 SG 162.100).
 
 13
-1. 10. 2005 71
+1. 5. 2007 76
 
 166.100
 
@@ -616,7 +618,7 @@ des erstgenannten GRB vom 17. 11. 1999.
 § 31 in der Fassung von § 44 lit. h des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
 
 15
-1. 10. 2005 71
+1. 5. 2007 76
 
 166.100
 
@@ -628,13 +630,10 @@ Höhe der Alters- und Invalidenrenten für Abteilung I28)
 Beim vorzeitigen Altersrücktritt nach § 30 Abs. 3 wird die Altersrente entsprechend der Mehrbelastung im Deckungskapital gekürzt.
 3
 Zur prozentualen Rente wird Versicherten, denen kein Anspruch auf
-eine Rente der AHV/IV zusteht, eine Überbrückungsrente ausgerichtet. Sie beträgt für verheiratete Versicherte 180% und für unverheiratete Versicherte 120% des Mindestbetrages der AHV-Altersrente. Die
-Überbrückungsrente wird nicht ausgerichtet, wenn die gegenüber der
-AHV/IV anspruchsberechtigte Person die Anmeldung für den Bezug
-der ordentlichen Rentenleistungen bei der AHV/IV verweigert oder
-auf deren Leistungen verzichtet; eine Verpflichtung zum Vorbezug der
-ordentlichen AHV-Altersleistungen besteht jedoch nicht. Renten ausländischer Sozialversicherungen werden wie solche der AHV/IV behandelt. Die detaillierten Bestimmungen werden durch Reglement
-festgelegt.
+eine Rente der AHV/IV zusteht, eine Überbrückungsrente ausgerichtet. Sie beträgt für verheiratete Versicherte bzw. für Versicherte in eingetragener Partnerschaft 180% und für unverheiratete Versicherte
+120% des Mindestbetrages der AHV-Altersrente. Die Überbrückungsrente wird nicht ausgerichtet, wenn die gegenüber der AHV/IV anspruchsberechtigte Person die Anmeldung für den Bezug der ordentlichen Rentenleistungen bei der AHV/IV verweigert oder auf deren
+Leistungen verzichtet; eine Verpflichtung zum Vorbezug der ordentlichen AHV-Altersleistungen besteht jedoch nicht. Renten ausländischer Sozialversicherungen werden wie solche der AHV/IV behandelt.
+Die detaillierten Bestimmungen werden durch Reglement festgelegt.
 4
 Beim Vorbezug der Überbrückungsrente durch ein vorzeitig zurücktretendes Mitglied wird dessen Altersrente zusätzlich nach versicherungstechnischen Grundsätzen gekürzt.
 5
@@ -655,9 +654,11 @@ Ein Anspruch auf Überbrückungsrenten entsteht erst nach beendigter Weiterbesch
 28)
 
 § 32: Titel, Abs. 1 und 4 in der Fassung des GRB vom 15. 2. 1995 (wirksam seit
-1. 7. 1995); Abs. 3 in der Fassung des GRB vom 10. 11. 2004 (wirksam seit 1. 6.
-2005, Ratschlag Nr. 9372, Kommissionsbericht Nr. 9392). Bezüglich der Übergangsbestimmung zum letztgenannten GRB: Siehe Fussnote 1. Abs. 5 (beigefügt durch GRB vom 15. 2. 1995) in der Fassung des vorgenannten GRB vom
-10. 11. 2004.
+1. 7. 1995); Abs. 3 in der Fassung von Abschn. II., 7., des GRB vom 18. 10. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01); Abs. 5 (beigefügt durch
+GRB vom 15. 2. 1995) in der Fassung des GRB vom 10. 11. 2004 (wirksam seit
+1. 6. 2005; Ratschlag Nr. 9372, Kommissionsbericht Nr. 9392). Bezüglich der
+Übergangsbestimmung zum letztgenannten GRB: Siehe Fussnote 1.
 29)
 §§ 32a–c samt Titel beigefügt durch GRB vom 15. 2. 1995 (wirksam seit 1. 7.
 1995); § 32a Abs. 1 geändert durch § 44 lit. h des Personalgesetzes vom 17. 11.
@@ -755,7 +756,7 @@ im Zeitpunkt der Auflösung des Arbeitsverhältnisses fällige Altersrente wird 
 vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
 
 17
-1. 10. 2005 71
+1. 5. 2007 76
 
 166.100
 
@@ -833,6 +834,9 @@ dem Tod des Ehepartners Anspruch auf eine solche Rente bekommt.
 2
 Ist keine dieser Voraussetzungen erfüllt, so hat der überlebende Ehegatte Anspruch auf eine einmalige Abfindung in der Höhe von einer
 Ehegatten-Jahresrente.
+3
+Die überlebende eingetragene Partnerin bzw. der überlebende eingetragene Partner hat die gleiche Rechtsstellung wie die überlebende
+Ehegattin oder der überlebende Ehegatte.
 Waisenrente: Anspruch
 § 38a.38) Waisen haben einen Rentenanspruch. Das Reglement umschreibt den Kreis der Berechtigten.
 
@@ -847,15 +851,15 @@ Abschnittitel 3 in der Fassung des GRB vom 15. 2. 1995 (wirksam seit 1. 7.
 1995).
 37)
 § 38 samt Titel in der Fassung des GRB vom 15. 2. 1995 (wirksam seit 1. 7.
-1995).
+1995); Abs. 3 beigefügt durch Abschn. II., 7., des GRB vom 18. 10. 2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01).
 38)
 § 38a (beigefügt durch GRB vom 15. 12. 1995) in der Fassung des GRB vom
-10. 11. 2004 (wirksam seit 1. 6. 2005, Ratschlag Nr. 9372, Kommissionsbericht
+10. 11. 2004 (wirksam seit 1. 6. 2005; Ratschlag Nr. 9372, Kommissionsbericht
 Nr. 9392). Bezüglich der Übergangsbestimmung zum letztgenannten GRB:
 Siehe Fussnote 1.
 
 19
-1. 10. 2005 71
+1. 5. 2007 76
 
 166.100
 
@@ -945,7 +949,7 @@ Die Ansprüche des verwitweten Ehegatten werden dadurch nicht berührt.
 44)
 
 21
-1. 10. 2005 71
+1. 5. 2007 76
 
 166.100
 
@@ -1024,7 +1028,7 @@ Rente um den Mehrbetrag gekürzt.
 (wirksam seit 1. 7. 2000, SG 162.100).
 
 23
-1. 10. 2005 71
+1. 5. 2007 76
 
 166.100
 
@@ -1086,7 +1090,7 @@ Die Kasse kann die Verwaltung der Kapitalanlagen geeigneten Stellen übertragen.
 Ratschlag Nr. 9372, Kommissionsbericht Nr. 9392). Bezüglich der Übergangsbestimmung zum letztgenannten GRB: Siehe Fussnote 1.
 
 25
-1. 10. 2005 71
+1. 5. 2007 76
 
 166.100
 
@@ -1184,7 +1188,7 @@ Für das Personal der Direktion sind die Bestimmungen des kantonalen Personalrec
 § 58 samt Titel: Siehe Fussnote 1.
 
 27
-1. 10. 2005 71
+1. 5. 2007 76
 
 166.100
 
@@ -1259,7 +1263,7 @@ sofern sie über die Altersgrenze hinaus im Amte bleiben.
 § 62: Siehe Fussnote 1.
 
 29
-1. 10. 2005 71
+1. 5. 2007 76
 
 166.100
 
@@ -1403,7 +1407,7 @@ höher ist, garantiert.
 62)
 
 31
-1. 10. 2005 71
+1. 5. 2007 76
 
 166.100
 
@@ -1480,4 +1484,4 @@ sistiert.
 68)
 
 33
-1. 10. 2005 71
+1. 5. 2007 76
