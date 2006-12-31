@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "328.2"
 title: "Dekret über die Gebühren in der Jugendrechtspflege"
 lang: "fr"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/119413/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/119426/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21645"
 format: "pdf"
 ---
@@ -46,57 +46,75 @@ Emoluments forfaitaires
 nombre de points
 a
 
-instruction, y compris ordonnance de
-non-lieu ou de renvoi (art. 36 à 46 LRM
-[RSB 322.1] )
-
+instruction, y compris
 de 50 à 800
+ordonnance de non-lieu, de
+classement, de suspension de la
+procédure ou de renvoi (art.36 à
+46 LRM [RSB 322.1]) [Teneur du
+8. 9. 2005]
 
 b
 
-en procédure écrite (art. 32 LRM)
-
-de 10 à 100
+en procédure écrite (art. 32 LRM) de 10 à 100
 
 c
 
 en procédure orale:
 aa jugements sans débats, frais
-d'instruction compris (art. 47 LRM)
+d'instruction compris (art. 47ss
+[Teneur du 8. 9. 2005] LRM [])
 
 de 20 à 150
 
-bb jugements avec débats (art. 51 LRM de 30 à 150
-[RSB 322.1] )
-– devant le président ou la présidente
-du tribunal des mineurs
+bb jugements avec débats (art.
+de 30 à 150
+51ss [Teneur du 8. 9. 2005] LRM)
+– devant le président ou la
+présidente du tribunal des
+mineurs
 – devant le tribunal collégial
 
 de 70 à 300
 
+ccconsidérants écrits sur
+demande (art.60, al. 3 LRM)
+
+de 50 à 200
+
+[Introduite le 8. 9. 2005]
+
 d
 
-en procédure écrite ultérieure devant
-l'autorité de jugement ou d'exécution
-(art. 64 et 66 LRM [RSB 322.1])
+en procédure écrite ultérieure
+devant l'autorité de jugement ou
+d'exécution (art. 61a [Teneur du
+8. 9. 2005] LRM)
 
 de 20 à 70
 
 e
 
-en procédure orale ultérieure devant
-l'autorité de jugement ou d'exécution
-(art. 63 et 65 LRM)
-
+en procédure orale ultérieure
 de 20 à 100
+devant l'autorité de jugement ou
+d'exécution (art. 63 [Teneur du 8.
+9. 2005] LRM)
 
 f
 
-en procédure de recours contre le
-de 20 à 100
-transfert ou le transfert pour des raisons
-disciplinaires (art. 81, 3e al. et 82, 3e al.
-LRM [RSB 322.1])
+en procédure de recours contre de 20 à 100
+le transfert, le transfert pour des
+raisons disciplinaires et les arrêts
+(art. 81, al. 3, art. 82, al. 3 et art.
+83, al. 4 LRM) [Teneur du 8. 9.
+2005]
+
+g
+
+en procédure de médiation (art. de 100 à 500
+45b, 47a et 47b LRM) [Introduite
+le 8. 9. 2005]
 
 2 Les émoluments forfaitaires ci-dessus sont également perçus en cas de renvoi de l'affaire par la
 
@@ -107,23 +125,22 @@ Les émoluments forfaitaires de la chambre pénale compétente en procédure de 
 nombre de points
 a
 
-jugements rendus sur appel ou pourvoi de 50 à 300
-en nullité (art. 71 à 77 LRM [RSB 322.1])
+jugements rendus sur appel (art. de 50 à 300
+71 à 74 LRM [RSB 322.1])
+[Teneur du 8. 9. 2005]
 
 b
 
-décisions sur recours contre des
-décisions au sens de l'article 24, 5e
-alinéa, et de l'article 44, 2e alinéa LRM
-
-de 30 à 150
+décisions sur recours contre des de 30 à 150
+décisions au sens de l’article 24,
+alinéa 5 et de l’article 44, alinéa
+3 LRM [Teneur du 8. 9. 2005]
 
 c
 
-décisions sur des prises à partie au
-sens de l'article 25, 1er alinéa LRM
-
-de 30 à 300
+décisions sur des prises à partie de 30 à 300
+au sens de l'article 25, 1er alinéa
+LRM
 
 Article 6
 Exceptions
@@ -137,41 +154,21 @@ maximaux.
 
 particulières le justifient, notamment en procédure sans débats.
 Article 7
+
 Cas particuliers
-1 Aucun émolument n'est perçu en procédure écrite ou orale ultérieure dans les cas suivants:
+1 Dans les procédures ultérieures simples, il est possible de renoncer totalement ou partiellement à
 
-a
-
-prolongation du délai d'épreuve,
-
-b
-
-levée des mesures, des règles de conduite ou du patronage,
-
-c
-
-radiation du casier judiciaire,
-
-d
-
-libération conditionnelle,
-
-e
-
-constatation selon laquelle l'épreuve a été subie avec succès,
-
-f
-
-transfert (art. 81, 1er al. LRM [RSB 322.1]) ou transfert pour des raisons disciplinaires (art. 82, 1er
-al. LRM).
-
+percevoir les frais de procédure. [Teneur du 8. 9. 2005]
 2 Il n'est pas perçu d'émolument pour les opérations et les décisions spéciales des procureurs et des
 
 procureures des mineurs.
 Article 8
 Disposition transitoire
-
-Les dispositions du présent décret s'appliquent à tous les cas pendants à la date de son entrée en vigueur.
+Les dispositions du présent décret s'appliquent à tous les cas pendants à la date de son entrée en
+vigueur.
+Article 9
+Entrée en vigueur
+Le présent décret entre en vigueur le 1er janvier 1998.
 Berne, 4 septembre 1997
 Au nom du Grand Conseil,
 le président: Seiler
@@ -179,3 +176,6 @@ le vice-chancelier: Krähenbühl
 Appendice
 4.9.1997 D
 ROB 97–141; en vigueur dès le 1. 1. 1998
+Modification
+8.9.2005 D
+ROB 07–18; en vigueur dès le 1. 1. 2007
