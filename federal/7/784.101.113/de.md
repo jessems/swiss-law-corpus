@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Verordnung des BAKOM vom 9. Dezember 1997 über Fernmeldedienste und Adressierungselemente"
 lang: "de"
-version: "2005-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20051201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20051201-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 des Bundesamtes für Kommunikation
 über Fernmeldedienste und Adressierungselemente
-vom 9. Dezember 1997 (Stand am 22. November 2005)
+vom 9. Dezember 1997 (Stand am 12. Dezember 2006)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 28 des Fernmeldegesetzes vom 30. April 19971,
@@ -151,8 +151,8 @@ Rufnummern ohne formelle Zuteilung
 (Ausgabe 5)
 11. Technische und administrative Vorschriften betreffend die Migration der
 01-Nummern nach 044 (Ausgabe 4)
-12. Technische und administrative Vorschriften betreffend die Kurznummern für
-die Auskunftsdienste über die Verzeichnisse (Ausgabe 3)
+12. Technische und administrative Vorschriften betreffend die Kurznummern
+der Auskunftsdienste zu den Teilnehmerverzeichnissen (Ausgabe 4)
 13. Technische und administrative Vorschriften über die Zuteilung und Verwaltung der Domain-Namen der zweiten Ebene, die der Internet-Domain «.ch»
 untergeordnet sind (Ausgabe 4)
 
@@ -166,7 +166,7 @@ Der Text der nationalen Nummerierungspläne und der technischen und administrati
 Vorschriften wird in der AS und SR nicht publiziert. Er kann bezogen und eingesehen
 werden beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel
 (siehe AS 1999 600 2470 3589, 2000 1056 2066 2229 3009, 2001 1024 2145 3130,
-2002 2673, 2003 276 368 3246, 2004 1031, 2005 673 4625 5033).
+2002 2673, 2003 276 368 3246, 2004 1031, 2005 673 4625 5033, 2006 4907).
 Von der Eidgenössischen Kommunikationskommission genehmigt am 20. Aug. 2003
 Von der Eidgenössischen Kommunikationskommission genehmigt am 9. Dez. 1997
 Von der Eidgenössischen Kommunikationskommission genehmigt am 9. Dez. 1997

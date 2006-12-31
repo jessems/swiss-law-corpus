@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordonnance de l'OFCOM du 9 décembre 1997 sur les services de télécommunication et les ressources d'adressage"
 lang: "fr"
-version: "2005-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20051201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20051201-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ et les ressources d’adressage
 
 784.101.113
 
-du 9 décembre 1997 (Etat le 22 novembre 2005)
+du 9 décembre 1997 (Etat le 12 décembre 2006)
 
 L’Office fédéral de la communication,
 vu l’art. 28 de la loi du 30 avril 1997 sur les télécommunications1,
@@ -156,7 +156,7 @@ numéros (5e édition)
 11. Prescriptions techniques et administratives concernant la migration des
 numéros 01 vers 044 (4e édition)
 12. Prescriptions techniques et administratives concernant les numéros courts
-des services de renseignements sur les annuaires (3e édition)
+des services de renseignements sur les annuaires (4e édition)
 13. Prescriptions techniques et administratives concernant l’attribution et la gestion des noms de domaine de deuxième niveau qui dépendent du domaine
 «.ch» (4e édition)
 
@@ -166,10 +166,11 @@ des services de renseignements sur les annuaires (3e édition)
 8
 9
 
-Le texte de ces plans et de ces prescriptions n’est publié ni au RO ni au RS. Il peut être
-obtenu auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale,
-2501 Bienne (voir RO 1999 600 2470 3589, 2000 1056 2066 2229 3009,
-2001 1024 2145 3130, 2002 2673, 2003 276 368 3246, 2004 1031, 2005 673 4625 5033).
+Le texte de ces plans et de ces prescriptions n’est publié ni dans le RO ni dans le RS.
+Il peut être obtenu auprès de l’Office fédéral de la communication, rue de l’Avenir 44,
+case postale, 2501 Bienne ou téléchargé à l’adresse www.bakom.admin.ch (voir RO 1999
+600 2470 3589, 2000 1056 2066 2229 3009, 2001 1024 2145 3130, 2002 2673, 2003 276
+368 3246, 2004 1031, 2005 673 4625 5033, 2006 4907).
 Approuvé par la Commission fédérale de la communication le 20 août 2003.
 Approuvé par la Commission fédérale de la communication le 9 déc. 1997.
 Approuvé par la Commission fédérale de la communication le 9 déc. 1997.
