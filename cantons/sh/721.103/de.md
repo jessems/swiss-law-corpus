@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "721.103"
 title: "Verordnung zum Wasserwirtschaftsgesetz"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/73907/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/73909/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14625"
 format: "pdf"
 ---
@@ -107,13 +107,13 @@ Grundwassernutzung
 § 11
 Verleihung
 
-Die Verleihungsgebühr beträgt Fr. 2.50 pro l/min der maximalen Förderleistung der Entnahmevorrichtung.
+Die Verleihungsgebühr beträgt Fr. 2.70 4) pro l/min der maximalen Förderleistung der Entnahmevorrichtung.
 § 12
 Nutzung
 
-Die Nutzungsgebühr beträgt jährlich Fr. 1.50 pro l/min der maximalen Förderleistung (Leistungspreis) und Fr. 10.-- pro 1'000 m³ Wasserbezug
-(Arbeitspreis). Für Kühlwassernutzungen beträgt der Arbeitspreis
-Fr. 14.-- pro 1'000 m³ der ins Gewässer eingeleiteten Menge. Für Wärmeentnahmen ist kein Arbeitspreis zu entrichten.
+Die Nutzungsgebühr beträgt jährlich Fr. 1.60 4) pro l/min der maximalen Förderleistung (Leistungspreis) und Fr. 10.75 4) pro 1'000 m³
+Wasserbezug (Arbeitspreis). Für Kühlwassernutzungen beträgt der Arbeitspreis Fr. 15.-- 4) pro 1'000 m³ der ins Gewässer eingeleiteten Menge.
+Für Wärmeentnahmen ist kein Arbeitspreis zu entrichten.
 § 13 2)
 Öffentliche Versorgung
 1 Beim Bezug von Grundwasser für die öffentliche Trink- und Löschwasserversorgung werden die Verleihungs- und Nutzungsgebühren auf 1/6
@@ -128,9 +128,9 @@ Grundwasserabsenkungen
 1 Für Grundwasserabsenkungen zur Erstellung von Bauten und Anlagen sind folgende Nutzungsgebühren pro Jahr zu entrichten:
 
 a) Bei Pumpenleistungen bis 1'000 l/min:
-Fr. 3.60 pro l/min der Höchstleistungsfähigkeit der installierten Pumpen.
+Fr. 3.90 4) pro l/min der Höchstleistungsfähigkeit der installierten Pumpen.
 b) Bei Pumpenleistungen von mehr als 1'000 l/min:
-Fr. 1.80 pro l/min der Höchstleistungsfähigkeit der installierten Pumpen zuzüglich Fr. 15.-- pro 1'000 m³ geförderten Wassers. Fehlen
+Fr. 1.95 4) pro l/min der Höchstleistungsfähigkeit der installierten Pumpen zuzüglich Fr. 16.15 4) pro 1'000 m³ geförderten Wassers. Fehlen
 Messeinrichtungen, wird ein Dauerbetrieb mit der vollen Höchstleistungsfähigkeit der Pumpen verrechnet.
 2 Die Nutzungsgebühren werden bei Abschluss der Tiefbauarbeiten erhoben, wobei die effektive Absenkungsdauer pro rata temporis verrechnet
 wird. Sie betragen in jedem einzelnen Fall jedoch mindestens Fr. 300.--.
@@ -144,18 +144,18 @@ Für Sondierungen inkl. Pumpversuche werden nur die Bearbeitungsgebühren verrec
 § 16
 Verleihung
 
-Für die Nutzung von Wasser aus Oberflächengewässern wird eine Verleihungsgebühr von Fr. 2.-- pro l/min maximaler Leistung der
+Für die Nutzung von Wasser aus Oberflächengewässern wird eine Verleihungsgebühr von Fr. 2.15 4) pro l/min maximaler Leistung der
 Entnahmevorrichtung erhoben.
 § 17
 Nutzung
 
-Die jährliche Nutzungsgebühr für die Entnahme von Wasser aus Oberflächengewässern besteht aus einem Leistungspreis von Fr. 1.-- pro l/min
-und einem Arbeitspreis von Fr. 8.-- pro 1'000 m³ Wasserbezug.
+Die jährliche Nutzungsgebühr für die Entnahme von Wasser aus Oberflächengewässern besteht aus einem Leistungspreis von Fr. 1.10 4) pro
+l/min und einem Arbeitspreis von Fr. 8.60 4) pro 1'000 m³ Wasserbezug.
 § 18
 Kleinanlagen
-1 Bei mobilen Anlagen mit einer installierten Leistung von weniger als 300 l/min kann wahlweise auch ein Leistungspreis von Fr. 2.-- pro l/min
+1 Bei mobilen Anlagen mit einer installierten Leistung von weniger als 300 l/min kann wahlweise auch ein Leistungspreis von Fr. 2.15 4) pro
 
-und kein Arbeitspreis verrechnet werden.
+l/min und kein Arbeitspreis verrechnet werden.
 2 Handpumpen sind weder bewilligungs- noch gebührenpflichtig.
 
 IV.
@@ -171,11 +171,9 @@ entzogen wird. Die beanspruchte Fläche wird in der Regel in der Konzession plan
 § 20
 Permanente Anlagen
 1 Für die bewilligungspflichtige, langandauernde und intensive Inanspruchnahme für private Zwecke, insbesondere für Bauten und Steganlagen,
-
-wird eine jährliche Nutzungsgebühr von Fr. 15.-- je Quadratmeter und Jahr erhoben.
+wird eine jährliche Nutzungsgebühr von Fr. 16.15 4) je Quadratmeter und Jahr erhoben.
 2 Die minimale Nutzungsgebühr für permanente Anlagen beträgt
-
-Fr. 150.-- pro Jahr.
+Fr. 160.-- 4) pro Jahr.
 3 Mauerfüsse und deren Sicherung sind von der Gebührenpflicht ausgenommen.
 
 § 21
@@ -187,8 +185,10 @@ Bootsliegeplätze
 Nutzungsgebühren erhoben:
 Dörflingen, äussere Reihe
 Fr. 700.-Dörflingen, innere Reihe
-Fr. 600.-Neuhausen am Rheinfall, Einzelreihe/äussere Reihe Fr. 600.-Neuhausen am Rheinfall, innere Reihe
-Fr. 500.-Hemishofen und Ramsen
+Fr. 600.-Neuhausen am Rheinfall, Einzelreihe/äussere Reihe Fr. 645.-- 4)
+Neuhausen am Rheinfall, innere Reihe
+Fr. 540.-- 4)
+Hemishofen und Ramsen
 Fr. 500.--
 
 -
@@ -197,7 +197,7 @@ Fr. 500.--
 
 -
 
-2 Für alle übrigen privaten Bootsliegeplätze wird eine jährliche Nutzungsgebühr von Fr. 15.-- je beanspruchten Quadratmeter erhoben. Das
+2 Für alle übrigen privaten Bootsliegeplätze wird eine jährliche Nutzungsgebühr von Fr. 16.15 4) je beanspruchten Quadratmeter erhoben. Das
 
 Ausmass der beanspruchten Wasserfläche wird in der Konzession festgelegt.
 3 Für die Stationierung von Booten der Schweizerischen Schiffahrtsgesellschaft Untersee und Rhein sowie der Pontoniervereine kann die
@@ -205,7 +205,7 @@ Ausmass der beanspruchten Wasserfläche wird in der Konzession festgelegt.
 Gebühr reduziert werden.
 § 22
 Bootsliegeplatz-Konzessionen für Gemeinden
-1 Die jährliche Nutzungsgebühr für den Gemeinden erteilte Bootsliegeplatzkonzessionen beträgt Fr. 240.-- pro Platz.
+1 Die jährliche Nutzungsgebühr für den Gemeinden erteilte Bootsliegeplatzkonzessionen beträgt Fr. 258.-- 4) pro Platz.
 2 Die Gemeinden können im Rahmen einer entsprechenden Tarifordnung für an Private vergebene Bootsliegeplätze Gebühren erheben. Die
 
 jährliche Gebühr pro Platz darf Fr. 2'000.-- nicht übersteigen. In der Gebühr sind die Kosten für die Erstellung und den Unterhalt der baulichen
@@ -215,22 +215,14 @@ entrichten haben.
 Leitungen
 1 Für im Gewässergebiet verlegte Leitungen sind folgende einmalige Nutzungsgebühren geschuldet:
 
-a) bis zu Lichtweiten von
-b) bei Lichtweiten von 201 bis 500 mm
+a) bis zu Lichtweiten von 200 mm
+Fr. 12.90 4) je Laufmeter
+b) bei Lichtweiten von 201 bis 500 mm Fr. 17.20 4) je Laufmeter
 
-200 mm
-Fr. 12.-- je Laufmeter
-Fr. 16.-- je Laufmeter
-
-c) bei Lichtweiten von 501 bis 800 mm
-d) bei Lichtweiten von 801 bis 1'200 mm
-e) bei Lichtweiten über
-
-Fr. 20.-- je Laufmeter
-Fr. 24.-- je Laufmeter
-1'200 mm
-Fr. 36.-- je Laufmeter
-
+c) bei Lichtweiten von 501 bis 800 mm Fr. 21.50 4) je Laufmeter
+d) bei Lichtweiten von 801 bis 1'200 mm Fr. 25.80 4) je Laufmeter
+e) bei Lichtweiten über 1'200 mm
+Fr. 38.70 4) je Laufmeter
 2 Für Leitungen, die innerhalb dreier Monate wieder entfernt werden, werden keine Nutzungsgebühren erhoben.
 3 Gemeinden sowie Werke mit öffentlichem Versorgungsauftrag sind von der Nutzungsgebühr befreit.
 
@@ -238,7 +230,7 @@ Fr. 36.-- je Laufmeter
 Vorübergehende Inanspruchnahmen
 
 Bei vorübergehender Inanspruchnahme von Gewässergebiet zu Sonderzwecken gewerblicher Art wie Errichtung und Betrieb von
-Verkaufsständen, Schaustellungen, Baustelleninstallationen und dergleichen ist eine Nutzungsgebühr von Fr. 1.50 je Quadratmeter und Monat
+Verkaufsständen, Schaustellungen, Baustelleninstallationen und dergleichen ist eine Nutzungsgebühr von Fr. 1.60 4) je Quadratmeter und Monat
 zu entrichten.
 § 25
 Materialentnahmen
@@ -304,3 +296,5 @@ Amtsblatt 1998, S. 1869
 2001 (Amtsblatt 2001, S. 81).
 3) Fassung gemäss RRB vom 17. Dezember 2002, in Kraft getreten am 1. Januar
 2003 (Amtsblatt 2002, S. 2010).
+4) Fassung gemäss Beschluss des Tiefbauamtes vom 24. Oktober 2006, in Kraft
+getreten am 1. Januar 2007, (Amtsblatt 2006, S. 1455).
