@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch für den Kanton Freiburg"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/26052/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/26057/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5717"
 format: "pdf"
 ---
@@ -95,10 +95,8 @@ Das Personenrecht
 I. Die natürlichen Personen
 Art. 15
 1 Besitz und Verlust des Aktivbürgerrechts werden durch das öffentliche
-
 Recht geregelt.
 2 Der unter Vormundschaft oder Beiratschaft stehende Mündige besitzt das
-
 Aktivbürgerrecht nicht.
 Art. 16
 ...
@@ -163,7 +161,6 @@ Besitz des Vermögens des Verschollenen zu verlangen, auf, sich innerhalb
 einer Frist von sechs Wochen zu melden.
 2 Der Gerichtspräsident übermittelt das Ergebnis seiner Aufrufe dem
 Friedensgericht.
-
 4
 
 Zivilgesetzbuch – Einführungsgesetz
@@ -208,11 +205,8 @@ Recht der Persönlichkeit durch Genehmigung ihrer Statuten oder
 Reglemente durch den Staatsrat.
 Art. 29
 ZGB 59 Abs. 3
-In den Versammlungen der Allmendgenossenschaften und ähnlicher
+1 In den Versammlungen der Allmendgenossenschaften und ähnlicher
 Körperschaften, die sich aus Mitgliedern mit Teilrechten zusammensetzen,
-
-1
-
 5
 
 Zivilgesetzbuch – Einführungsgesetz
@@ -335,6 +329,7 @@ eines unbefristeten Ungültigkeitsgrundes zur Kenntnis gelangt.
 Ungültigkeitsklagen.
 Art. 39
 ZGB 111, 112, 114, 115
+1
 Der Bezirksgerichtspräsident befindet über Scheidungen auf
 gemeinsames Begehren mit umfassender Einigung (Art. 111 ZGB); die
 Berufung bleibt vorbehalten.
@@ -342,8 +337,6 @@ Berufung bleibt vorbehalten.
 Begehren mit Teileinigung (Art. 112 ZGB) sowie über Scheidungen auf
 Klage eines Ehegatten (Art. 114 und 115 ZGB); die Berufung bleibt
 vorbehalten.
-1
-
 8
 
 Zivilgesetzbuch – Einführungsgesetz
@@ -404,8 +397,8 @@ Zivilgesetzbuch – Einführungsgesetz
 
 210.1
 
-dem Beklagten eine Ausfertigung der Klageschrift zu und setzt diesem eine
-Frist zur Einreichung der Klageantwort.
+dem Beklagten eine Ausfertigung der Klageschrift zu und setzt diesem
+eine Frist zur Einreichung der Klageantwort.
 3 Der Gerichtspräsident lädt beide Parteien zur Versöhnungsverhandlung
 vor. Die Vorladung muss den Parteien mindestens zehn Tage vor dem
 Termin zugestellt werden.
@@ -432,14 +425,10 @@ angibt, sowie eine kurzgefasste rechtliche Begründung.
 3 Der Inhalt der Scheidungsklage eines Ehegatten (Art. 114 und 115 ZGB)
 bestimmt sich nach Artikel 158 der Zivilprozessordnung.
 Art. 45
-
 ZGB 129, 134
-
 1 Für die Änderung des Scheidungsurteiles ist der Bezirksgerichtspräsident
-
 zuständig; die Berufung bleibt vorbehalten.
 2 Das Friedensgericht ist jedoch zuständig:
-
 a) für die Neuregelung der elterlichen Sorge und für die Genehmigung
 eines Unterhaltsvertrages, wenn sich die Eltern einig sind oder ein
 Elternteil verstorben ist (Art. 134 Abs. 3 ZGB);
@@ -485,13 +474,11 @@ worden ist.
 
 Art. 49
 ZGB 138
-Vorbringen neuer Angriffs- und Verteidigungsmittel ist vor der
+1 Das Vorbringen neuer Angriffs- und Verteidigungsmittel ist vor der
 ersten Instanz sowie vor der Berufungsinstanz in den Schranken von
 Artikel 130 der Zivilprozessordnung zulässig.
 2 Die Abänderung von Anträgen ist in den Schranken von Artikel 131 der
 Zivilprozessordnung zulässig.
-1 Das
-
 Art. 50
 ZGB 140
 1 Die Vereinbarung über die Scheidungsfolgen muss ins Urteilsdispositiv
@@ -530,11 +517,8 @@ mündlich oder schriftlich mit.
 Zivilgesetzbuches nicht angehört worden ist, kann beim Kantonsgericht
 Berufung einlegen.
 Art. 52
-
 ZGB 146, 147
-
 1 Der Richter, der gemäss Artikel 39 dieses Gesetzes für die Aussprechung
-
 der Scheidung zuständig ist, entscheidet, ob das Kind im Prozess durch
 einen Beistand vertreten sein muss. Er teilt seinen Entscheid den Parteien,
 dem urteilsfähigen Kind sowie gegebenenfalls dem Friedensgericht mit.
@@ -548,7 +532,6 @@ ZGB 148 Abs. 2
 Das Bezirksgericht befindet über Gesuche um Revision der Vereinbarung
 über die vermögensrechtlichen Scheidungsfolgen aufgrund von
 Willensmängeln beim Vertragsschluss; die Berufung bleibt vorbehalten.
-
 12
 
 Zivilgesetzbuch – Einführungsgesetz
@@ -574,7 +557,6 @@ d) die übrigen Massnahmen zum Schutz der ehelichen Gemeinschaft (Art.
 172 bis 179 ZGB).
 Art. 54a
 1 Das summarische Verfahren (Art. 360 ff. der Zivilprozessordnung) ist
-
 anwendbar, unter Vorbehalt folgender Regeln:
 a) Die Parteien werden unverzüglich vorgeladen (zu dieser Bestimmung
 erlässt das Kantonsgericht Weisungen).
@@ -680,6 +662,7 @@ Zivilgesetzbuch – Einführungsgesetz
 3 Wird die Zustimmung endgültig, übermittelt die Vormundschaftskammer
 
 die Akten dem Amt für Zivilstandswesen und Einbürgerungen.
+
 Art. 70bis ZGB 265c, 265d
 1 Wird von der Zustimmung eines Elternteils abgesehen (Art. 265d Abs.
 3), teilt ihm die Gerichtsschreiberei der Vormundschaftsbehörde den
@@ -703,14 +686,9 @@ Vermittlungen betreiben, können diese Untersuchung dem Jugendamt
 anvertrauen.
 Art. 72bis ZGB 269c
 1 Die Aufsicht über die Vermittlung von Kindern zur späteren Adoption
-
 durch die Vormundschaftsbehörden und die Vermittlungsstellen wird vom
 Jugendamt geführt.
-2 Die Direktion, von der das Jugendamt abhängt 1), ist zuständig für die
-Erteilung und den Entzug von Bewilligungen an Vermittlungsstellen für
-die Vermittlung von Kindern.
-1) Heute: Direktion für Gesundheit und Soziales.
-
+2…
 Art. 73
 ZGB 269, 269a, 269b
 Einer der Appellationshöfe des Kantonsgerichts entscheidet über die
@@ -734,8 +712,11 @@ ist, besitzt das Bürgerrecht der Heimatgemeinden seiner Mutter.
 2 Erwirbt das Kind das Bürgerrecht eines schweizerischen Vaters, so
 verliert es dasjenige seiner freiburgischen Mutter.
 Art. 76
+
 ZGB 280, 329
+
 1 Der Bezirksgerichtspräsident ist, unter Vorbehalt der Berufung an das
+
 Kantonsgericht, dafür zuständig, über die Unterhaltsklage des Kindes oder
 eines Verwandten nach dem beschleunigten Verfahren zu entscheiden.
 2 Wird jedoch die Unterhaltsklage des Kindes oder eines Verwandten mit
@@ -774,8 +755,11 @@ Der Bezirksgerichtspräsident ist, unter Vorbehalt der Berufung an das
 Kantonsgericht, dafür zuständig, die in den Artikeln 291 und 292 des
 Zivilgesetzbuches vorgesehenen Anordnungen zu treffen.
 Art. 81
+
 ZGB 293 Abs. 2
+
 1 Der Staatsrat bezeichnet den Dienst, der mit den folgenden Aufgaben
+
 betraut wird:
 a) Ausrichtung von Vorschüssen für den Unterhalt des Kindes, wenn
 dessen Vater oder Mutter ihrer Unterhaltspflicht nicht nachkommen;
@@ -796,9 +780,9 @@ durch die Gemeinden, der nicht rückerstatteten Vorschüsse fest.
 Art. 82
 ZGB 297 Abs. 2
 1 Der Bezirksgerichtspräsident ist, unter Vorbehalt der Berufung an das
-Kantonsgericht, dafür zuständig, im Falle der Aufhebung des gemeinsamen
-Haushalts oder der Trennung der Ehe die elterliche Gewalt einem
-Ehegatten allein zuzuteilen.
+Kantonsgericht, dafür zuständig, im Falle der Aufhebung des
+gemeinsamen Haushalts oder der Trennung der Ehe die elterliche Gewalt
+einem Ehegatten allein zuzuteilen.
 2 Vorbehalten bleibt eine solche Zuteilung der elterlichen Gewalt durch das
 Gericht, das die Trennung der Ehe ausspricht.
 Art. 83
@@ -847,10 +831,14 @@ Liegt Gefahr im Verzug oder ist die Person psychisch krank, so kann die
 Einweisung durch die in der Gesetzgebung über die fürsorgerische
 Freiheitsentziehung vorgesehenen Behörden angeordnet werden.
 Art. 86
+
 ZGB 316
+
 1 Das Jugendamt ist für die Erteilung der Aufnahmebewilligungen und für
+
 die Aufsicht über die Aufnahmeplätze zuständig. Für die Einrichtungen
 nach Artikel 13 der Verordnung des Bundesrates über die Aufnahme von
+
 19
 
 Zivilgesetzbuch – Einführungsgesetz
@@ -897,7 +885,6 @@ ZGB 321, 322, 324, 325
 1 Die Eltern, die Beamten und die Urkundspersonen, die vom
 Kindesvermögen Kenntnis erhalten, das von der elterlichen Verwaltung
 ausgenommen ist, haben das Friedensgericht zu benachrichtigen.
-
 20
 
 Zivilgesetzbuch – Einführungsgesetz
@@ -909,6 +896,7 @@ Zivilgesetzbuch – Einführungsgesetz
 Hat der Erblasser die Verwaltung des Pflichtteils des Kindes einem
 Dritten übertragen, so hat dieser das Friedensgericht davon zu
 benachrichtigen.
+
 Art. 90
 ZGB 324 Abs. 2
 Das Friedensgericht ordnet, wenn nötig, eine Hinterlegung oder
@@ -928,10 +916,12 @@ Sind durch den Zustand eines geisteskranken oder geistesschwachen
 Hausgenossen Massnahmen geboten, so wendet sich das Familienhaupt an
 den Oberamtmann.
 Art. 97
+
 ZGB 337
+
 1 Der Vertrag über die Begründung einer Gemeinderschaft ist vor einem
+
 Notar abzuschliessen.
-2
 Der
 Staatsrat
 lässt
@@ -940,6 +930,8 @@ die
 Gemeinderschaftsverträge
 Normalvertragsformulare erstellen, die zur Verfügung der Notare und der
 Parteien stehen.
+2
+
 Art. 98
 ZGB 338
 Als Kündigungstermin einer Gemeinderschaft, mit der
@@ -1009,6 +1001,7 @@ Zivilgesetzbuch – Einführungsgesetz
 
 Grundes ergänzt sie den Familienrat. Die Amtsdauer der neuen Mitglieder
 erlischt am Ende der Periode, für die der Familienrat bestellt worden ist.
+
 Art. 106 ZGB 364, 382 Abs. 2
 1 Der Familienrat konstituiert sich selbst. Der Vormund, den der
 Familienrat ernennt, hat nach Annahme seiner Wahl dieselben Rechte und
@@ -1032,11 +1025,11 @@ Rechtsnachfolger sich eine Aufstellung des der Familienvormundschaft
 anvertrauten Vermögens geben lassen.
 Art. 109 ZGB 371
 Bei Verurteilung einer mündigen Person zu einer Freiheitsstrafe von einem
-Jahre oder darüber benachrichtigt das Amt für Strafvollzug das zuständige
-Friedensgericht über den Strafantritt. Das Friedensgericht merkt die
-Notwendigkeit der Bevormundung vor, die sich aus dieser Verurteilung
-ergibt, und ladet die Ortsbehörde ein, ihm Personen zu nennen, die sich als
-Vormund eignen.
+Jahre oder darüber benachrichtigt das Amt für Straf- und
+Massnahmenvollzug das zuständige Friedensgericht über den Strafantritt.
+Das Friedensgericht merkt die Notwendigkeit der Bevormundung vor, die
+sich aus dieser Verurteilung ergibt, und ladet die Ortsbehörde ein, ihm
+Personen zu nennen, die sich als Vormund eignen.
 Art. 110 ZGB 372, 394
 Verlangt eine mündige Person, dass sie unter Vormundschaft gestellt
 werde oder dass ihr ein Beirat oder ein Beistand gegeben werde, so
@@ -1114,10 +1107,14 @@ der Staatsanwaltschaft an die zuständige Behörde des Wohnsitzes.
 der Vormundschaftsbehörde des Heimatortes eines andern Kantons
 entscheidet das Bezirksgericht, unter Vorbehalt der Berufung an das
 Kantonsgericht. Die Staatsanwaltschaft nimmt am Prozess teil.
-Art. 118 ZGB 379–382
-1 Der Vormund ist aus den im Besitz der bürgerlichen Ehren stehenden, zur
-Vormundschaft tauglichen Personen auszuwählen, die über die nötige Zeit
-und das notwendige Ansehen verfügen. Handelt es sich um die
+Art. 118
+
+ZGB 379–382
+
+1 Der Vormund ist aus den im Besitz der bürgerlichen Ehren stehenden,
+
+zur Vormundschaft tauglichen Personen auszuwählen, die über die nötige
+Zeit und das notwendige Ansehen verfügen. Handelt es sich um die
 Bevormundung Unmündiger, so sollen diejenigen bevorzugt werden, die
 ein besonderes Interesse an der Jugenderziehung zeigen.
 2 Das Friedensgericht kann einen Berufsvormund wählen.
@@ -1141,8 +1138,8 @@ Vormund. Im gegenteiligen Fall überträgt es die Sache der
 Vormundschaftskammer des Bezirksgerichts.
 Art. 121 ZGB 391
 Der Vormund, der die Übernahme der ihm endgültig übertragenen
-Vormundschaft verweigert, unterliegt einer Busse von 20 bis 200 Franken,
-die vom Bezirksgerichtspräsidenten ausgesprochen wird.
+Vormundschaft verweigert, wird mit einer Busse von 50 bis 200 Franken
+bestraft, die vom Präsidenten des Bezirksgerichts ausgesprochen wird.
 Art. 122 ZGB 391
 Der Vormund ist vor Friedensgericht zu beeidigen und erhält die
 Ernennungsurkunde und die allgemeinen Vorschriften über seine
@@ -1176,7 +1173,6 @@ die
 
 Art. 124b–124r
 ...
-
 26
 
 Zivilgesetzbuch – Einführungsgesetz
@@ -1229,21 +1225,17 @@ Zivilgesetzbuch – Einführungsgesetz
 Soll ausnahmsweise ein Verkauf aus freier Hand stattfinden, so
 unterbreitet das Friedensgericht den Fall mit seiner Begutachtung der
 Genehmigung der Vormundschaftskammer des Bezirksgerichts.
+
 Art. 129 ZGB 405
 Der Vormund hat jährlich an das Friedensgericht über die Person und die
 körperliche und geistige Entwicklung des Unmündigen Bericht zu
 erstatten.
-
 Art. 129bis ZGB 405a Abs. 2
 Liegt Gefahr im Verzug, so kann die Einweisung durch die in der
 Gesetzgebung über die fürsorgerische Freiheitsentziehung vorgesehenen
 Behörden angeordnet werden.
-Art. 130
-
-ZGB 413
-
+Art. 130 ZGB 413
 1 Der Vormund oder der Beistand hat jährlich auf den 31. Dezember seine
-
 Rechnung abzuschliessen und sie dem Friedensgericht innerhalb von vier
 Monaten nach Schluss der Rechnungsperiode abzuliefern.
 1bis
@@ -1369,8 +1361,8 @@ Akten mit seinem Gutachten dem Bezirksgericht, welches unter Vorbehalt
 der Berufung an das Kantonsgericht entscheidet.
 Art. 140 ZGB 432
 Das Friedensgericht hebt ohne weiteres die Vormundschaft auf, sobald es
-vom Amt für Strafvollzug von der endgültigen Entlassung des Sträflings in
-Kenntnis gesetzt wird.
+vom Amt für Straf- und Massnahmenvollzug von der endgültigen
+Entlassung des Sträflings in Kenntnis gesetzt wird.
 Art. 141 ZGB 434
 Ist das Begehren auf Befreiung von der Vormundschaft abgewiesen
 worden, so kann es vom Bevormundeten nicht vor Ablauf eines Jahres seit
@@ -1387,7 +1379,7 @@ XIII. Die gesetzlichen Erben
 Art. 143
 …
 
-ZGB 463 al. 2, 464
+ZGB 463 Abs. 2, 464
 
 31
 
@@ -1409,13 +1401,15 @@ Art. 147 ZGB 505 Abs. 2
 Zuständig zur Aufbewahrung eigenhändiger Testamente ist der Notar. Er
 stellt dem Erblasser eine Empfangsbescheinigung aus.
 Art. 148
-1 Alle Behörden, Beamten oder öffentlichen Urkundspersonen, die in
+Alle Behörden, Beamten oder öffentlichen Urkundspersonen, die in
 irgendeiner Eigenschaft Kenntnis vom Vorhandensein einer letztwilligen
 Verfügung haben, sollen darüber bis zum Tode des Erblassers das
 Geheimnis wahren. Dieselbe Verpflichtung haben die Zeugen.
 2 Die Bestimmungen einer letztwilligen Verfügung dürfen, abgesehen von
 denjenigen, welche sofort ausgeführt werden müssen, vor der amtlichen
 Eröffnung nicht bekannt gemacht werden.
+1
+
 Art. 149 ZGB 504
 Der Notar soll die letztwilligen Verfügungen, die er abgefasst hat oder die
 bei ihm hinterlegt worden sind, mit der grössten Sorgfalt aufbewahren. Er
@@ -1437,12 +1431,8 @@ zurückgegeben werde, so hat der Notar sie ihm zu verabfolgen und über
 die Rückgabe ein Protokoll abzufassen.
 2 Der Rückzug einer eigenhändigen letztwilligen Verfügung wird durch
 einfachen Empfangsschein bestätigt und im Register vorgemerkt.
-Art. 152
-
-ZGB 507
-
+Art. 152 ZGB 507
 1 Die zwei Zeugen einer mündlichen letztwilligen Verfügung haben sich
-
 ohne Verzug persönlich und miteinander beim Bezirksgerichtspräsidenten
 einzufinden und ihm das Schriftstück, worin sie den letzten Willen des
 Erblassers aufgezeichnet haben, zu übergeben. Ist die Mitteilung mündlich
@@ -1625,6 +1615,7 @@ Zivilgesetzbuch – Einführungsgesetz
 
 Sie können verlangen, dass die Testamentszeugen zur eidlichen
 Bestätigung ihrer Erklärungen vor Gericht angehalten werden.
+
 Art. 176 ZGB 558
 Hinsichtlich der auszufertigenden Auszüge und Mitteilungen hat der
 Gerichtsschreiber bei mündlichen letztwilligen Verfügungen in gleicher
@@ -1641,18 +1632,14 @@ des Friedensrichters und mit seiner Unterschrift von einem Notar
 ausgestellt.
 Erwerb und Ausschlagung der Erbschaft
 Öffentliches Inventar
-Art. 178
-
-ZGB 570
-
+Art. 178 ZGB 570
 1 Die Ausschlagung der Erbschaft ist beim Bezirksgerichtspräsidenten zu
-
 erklären.
 2 Der Gerichtsschreiber führt ein Register über die Ausschlagungen.
 Art. 179 ZGB 574, 575
-1 Der überlebende Ehegatte ist durch den Bezirksgerichtspräsidenten von
-der Ausschlagung der Erbschaft seitens der Nachkommen des Erblassers in
-Kenntnis zu setzen.
+1 Der überlebende Ehegatte oder der überlebende eingetragene Partner ist
+durch den Bezirksgerichtspräsidenten von der Ausschlagung der Erbschaft
+seitens der Nachkommen des Erblassers in Kenntnis zu setzen.
 2 Auf Verlangen der ausschlagenden Erben fordert der Gerichtspräsident
 die unmittelbar nach ihnen zur Erbschaft berufenen Personen auf, sich zu
 erklären.
@@ -1935,15 +1922,16 @@ jede betroffene Person kann innerhalb dieser Frist eine Einsprache an die
 Direktion richten. Der Entscheid der Direktion kann beim
 Verwaltungsgericht mit Beschwerde angefochten werden.
 3 Der Staatsrat bestimmt die Gebiete mit dauernden Bodenverschiebungen,
-indem er den Perimeterplan genehmigt; dieser Entscheid wird im Amtsblatt
+indem er den Perimeterplan genehmigt; dieser Entscheid wird im
 45
 
 Zivilgesetzbuch – Einführungsgesetz
 
 210.1
 
-veröffentlicht und im Grundbuch auf den betreffenden Grundbuchblättern
-angemerkt. Der Grundbuchverwalter benachrichtigt die Eigentümer.
+Amtsblatt veröffentlicht und im Grundbuch auf den betreffenden
+Grundbuchblättern angemerkt. Der Grundbuchverwalter benachrichtigt die
+Eigentümer.
 4 Die Kosten des Verfahrens gehen gänzlich zu Lasten der betroffenen
 Eigentümer. Die Bestimmungen über die Verteilung und die Erhebung der
 Kosten einer neuen Parzellarvermessung gelten sinngemäss.
@@ -1954,9 +1942,13 @@ für diese Festlegung das von der Gesetzgebung über die
 landwirtschaftlichen Güterzusammenlegungen oder Baulandumlegungen
 vorgesehene Verfahren sinngemäss Anwendung.
 Ausserordentliche Ersitzung
-Art. 205 ZGB 662
-1 Der Besitzer eines im Grundbuch nicht aufgenommenen Grundstücks, der
-verlangen will, dass er als Eigentümer eingetragen werde, hat sich
+Art. 205
+
+ZGB 662
+
+1 Der Besitzer eines im Grundbuch nicht aufgenommenen Grundstücks,
+
+der verlangen will, dass er als Eigentümer eingetragen werde, hat sich
 schriftlich an den Gerichtspräsidenten des Bezirks zu wenden, in dem das
 Grundstück oder dessen grösster Teil liegt.
 2 Der Besitzer eines Grundstücks, dessen Eigentümer aus dem Grundbuch
@@ -1975,7 +1967,6 @@ Staates oder derjenigen, denen der Staat das Recht verliehen hat, davon
 Besitz zu ergreifen.
 2 Die als herrenlos im Grundbuch eingetragenen Sachen sind Eigentum des
 Staates.
-
 46
 
 Zivilgesetzbuch – Einführungsgesetz
@@ -2044,8 +2035,8 @@ einzulegen.
 Art. 219 ZGB 686
 Wenn infolge des Wiederaufbaus eines Hauses eine gemeinsame
 Scheidemauer durch eine neue, festere zu ersetzen ist, so hat der bauende
-Eigentümer das Recht, sie neu zu erstellen, wenn er es auf seine Kosten tun
-will, wenn er dazu von sich aus das nötige Gelände für etwaige
+Eigentümer das Recht, sie neu zu erstellen, wenn er es auf seine Kosten
+tun will, wenn er dazu von sich aus das nötige Gelände für etwaige
 Verbreiterung hergibt, und wenn er für den Schaden während der Bauzeit
 dem Nachbarn gegenüber aufkommt. War jedoch die Scheidemauer in
 schlechtem Zustand und entsprach sie nicht mehr den gesetzlichen
@@ -2160,7 +2151,7 @@ Die Bestimmungen über die Lichtöffnungen finden keine Anwendung auf
 Grundstücke, die durch öffentliches Gebiet voneinander getrennt sind.
 Beschränkungen in der Bepflanzung
 Art. 232 ZGB 688
-1 Hochstämmige Bäume, die keine Obstbäume sind, Nuss- und
+Hochstämmige Bäume, die keine Obstbäume sind, Nuss- und
 Kastanienbäume dürfen nicht näher als 6 m von der Grenze der beiden
 Grundstücke entfernt gepflanzt werden; andere Obstbäume mit Ausnahme
 der Spalierbäume sowie Niederwaldbäume mit einer Umtriebszeit bis zu
@@ -2174,6 +2165,8 @@ Alpweiden bilden.
 nicht Obstbäume sind, sowie Nuss- und Kastanienbäume mindestens 12 m,
 die übrigen Obstbäume und diejenigen Bäume, die beschnitten werden,
 mindestens 6 m von der Grenze stehen.
+1
+
 Art. 233 ZGB 688
 Der Nachbar kann die Beseitigung von Bäumen verlangen, die in
 geringerer Entfernung von seinem Grundstück stehen, wenn deren
@@ -2467,10 +2460,13 @@ Gärten und Weiden, die nach Bedürfnis erhöht werden kann.
 der Einfriedigungsvorrichtung, wenn er die Hälfte des Wertes des
 betreffenden Teiles sowie des Bodens, auf dem sie sich befindet, bezahlt.
 Art. 268 ZGB 697
-1 Ein Grenzgraben ist derart anzubringen, dass der äussere Rand die
+Ein Grenzgraben ist derart anzubringen, dass der äussere Rand die
 Grenzlinie bildet, wobei die Böschung so beschaffen sein muss, dass die
 Grundfläche gleich der Höhe sein muss, wenn nicht genügend Stützwerke
 vorhanden sind, um das Einfallen der Erde zu verhindern.
+
+1
+
 58
 
 Zivilgesetzbuch – Einführungsgesetz
@@ -2480,6 +2476,7 @@ Zivilgesetzbuch – Einführungsgesetz
 2 Die Erde ist auf das Grundstück dessen zurückzuwerfen, der den Graben
 
 angebracht hat.
+
 Art. 269 ZGB 697
 1 Jede im Miteigentum befindliche Einfriedigung ist auf gemeinsame
 Kosten zu unterhalten.
@@ -2525,6 +2522,7 @@ Zivilgesetzbuch – Einführungsgesetz
 Diese Vorschrift gilt nicht, wenn die Einfriedigungspflicht auf
 besonderer Abmachung oder einer ausdrücklichen Gesetzesbestimmung
 beruht.
+
 Art. 274
 
 ZGB 697
@@ -2668,8 +2666,12 @@ ist.
 oder in anderer Weise eine Änderung vorgenommen, so steht dem
 Eigentümer des Grundstücks, das dadurch des Wassers beraubt wird, ein
 Einspruchsrecht nicht zu.
-Art. 288 ZGB 705
+Art. 288
+
+ZGB 705
+
 1 Im Privateigentum befindliche Quellen oder anderes Wasser dürfen von
+
 dem öffentlichen Gewässer, dem sie zufliessen, nicht abgeleitet werden.
 Auch darf deren Einmündung nicht stromabwärts verlegt werden.
 2 Abweichungen von dieser Vorschrift sind gemäss einem Beschluss des
@@ -2829,8 +2831,12 @@ sich innert Monatsfrist zu erklären, ob sie die Versteigerung der
 Liegenschaft verlangen. Für diesen Fall bestimmt er die Höhe des
 Vorschusses, den die Gläubiger zur Deckung der allfälligen Kosten zu
 hinterlegen haben.
-Art. 321 ZBG 828, 829
+Art. 321
+
+ZBG 828, 829
+
 1 Verlangen die Gläubiger innert Monatsfrist die Versteigerung nicht, so
+
 wird der Verteilungsplan rechtskräftig und der Grundbuchverwalter
 verteilt die Summen unter sie, sobald sie ihm zugekommen sind.
 2 Wird aber innert der gesetzten Frist unter Hinterlegung der
@@ -2956,12 +2962,8 @@ Art. 337 ZBG 882
 Über Auslosung und Tilgung von Seriengülten führt der Oberamtmann die
 Aufsicht.
 XXIII. Das Fahrnispfand
-Art. 338
-
-ZGB 884
-
+Art. 338 ZGB 884
 1 Die in einer Erbschaft enthaltenen Titel und anderen Fahrnisgegenstände
-
 bilden das gesetzliche Pfand zur Sicherung der dem Staate und den
 Gemeinden geschuldeten Eintragungsgebühren.
 2
@@ -3019,7 +3021,6 @@ dass es eines besondern Verpfändungsvertrages und der Übergabe der Titel
 bedarf. Diese Wertpapiere und Forderungen bilden aber diese besondere
 Sicherheit nur, wenn sie in einer besondern, zu diesem Zweck eröffneten
 Rechnung aufgeführt sind.
-
 71
 
 Zivilgesetzbuch – Einführungsgesetz
@@ -3113,7 +3114,6 @@ der
 Aktiengesellschaft (Art. 740 Abs. 3 und 741 Abs. 2);
 10. Anordnung, den Mitgliedern einer Genossenschaft Auskunft zu erteilen
 (Art. 857 Abs. 3);
-
 73
 
 Zivilgesetzbuch – Einführungsgesetz
@@ -3130,7 +3130,7 @@ unterbrochen, und es gibt keine Gerichtsferien im Sinne der Artikel 40a
 und 41 der Zivilprozessordnung.
 Der Viehhandel
 Art. 350 OR 202
-1 Zuständig zur Leitung des Vorverfahrens in den Fällen der
+Zuständig zur Leitung des Vorverfahrens in den Fällen der
 Gewährleistung
 für
 Mängel
@@ -3141,6 +3141,8 @@ der
 Bezirksgerichtspräsident.
 2 Der Prozess in der Hauptsache ist im beschleunigten Verfahren
 durchzuführen.
+1
+
 Der Verkauf landwirtschaftlicher Grundstücke
 Art. 350bis OR 218bis
 ...
@@ -3150,9 +3152,13 @@ Art. 351 OR 236
 freiwillige.
 2 Unter Vorbehalt entgegenstehender gesetzlicher Bestimmungen werden
 sie durch folgende Vorschriften geregelt.
-Art. 352 OR 236
+Art. 352
+
+OR 236
+
 1 Den Zwangsversteigerungen hat eine Bekanntmachung voranzugehen.
 2 Handelt es sich um Grundstücke, so erfolgt die Bekanntmachung durch
+
 öffentlichen Anschlag in der Gemeinde, wo die Grundstücke gelegen sind,
 und durch Veröffentlichung im Amtsblatt. Handelt es sich um Fahrnis oder
 um Ernten, so erfolgt sie wenigstens durch Anschlag. Zwischen der letzten
@@ -3337,7 +3343,6 @@ Schwangerschaften;
 bezügliche Verfahren.
 Art. 373
 1 Der Staatsrat ist beauftragt mit der Bekanntmachung des vorliegenden
-
 Gesetzes, das den 1. Januar 1912 in Kraft tritt, mit Ausnahme der
 Übergangsbestimmungen, die sofort vollziehbar sind.
 2 Er ist ermächtigt, daran die Änderungen vorzunehmen, die durch die
