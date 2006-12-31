@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "129.11"
 title: "Notariatsverordnung"
 lang: "de"
-version: "1991-05-01"
-source: "https://www.lexfind.ch/tolv/77811/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/77812/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15638"
 format: "pdf"
 ---
 
 129.11
 Notariatsverordnung
-RRB vom 21. August 1959
+RRB vom 21. August 1959 (Stand 1. Januar 2007)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 11, 33 und 371 des Einführungsgesetzes zum Schweizeri1
@@ -59,7 +59,7 @@ ________________
 2
 
 BGS 211.1.
-§ 1 Abs. 1 Fassung vom 27. November 1979; GS 88, 258.
+§ 1 Absatz 1 Fassung vom 27. November 1979; GS 88, 258.
 
 1
 
@@ -117,7 +117,7 @@ eine der in § 4 dieser Verordnung vorgesehenen Voraussetzungen für
 die Ausübung des Notariatsberufes wegfällt. Überdies hat der Regierungsrat einem Notar die erteilte Bewilligung zur Berufsausübung zu
 entziehen, wenn der Notar eine mit der Ausübung des Notariates nach
 § 3 unvereinbare Beamtung oder Anstellung bekleidet.
-_______________
+________________
 1
 
 )
@@ -127,7 +127,7 @@ _______________
 
 2
 
-§ 4 Abs. 3 Fassung vom 27. November 1979; GS 88, 258.
+§ 4 Absatz 3 Fassung vom 27. November 1979; GS 88, 258.
 SR 311.0.
 
 129.11
@@ -158,8 +158,9 @@ haftet für die Aufbewahrung.
 B. Allgemeine Berufspflichten des Notars
 § 11. I. Urkundspflicht
 Der Notar darf die Vornahme einer von ihm ordnungsgemäss verlangten,
-gesetzlich vorgesehenen Berufsfunktion, die in den Kreis seiner Zuständigkeit fällt, nicht verweigern, sofern er nicht durch wichtige Gründe an
-ihrer Vornahme verhindert oder durch einen gesetzlichen Ausschliessungsgrund davon ausgeschlossen ist.
+gesetzlich vorgesehenen Berufsfunktion, die in den Kreis seiner Zuständigkeit fällt, nicht verweigern, sofern er nicht durch wichtige Gründe an ihrer
+Vornahme verhindert oder durch einen gesetzlichen Ausschliessungsgrund
+davon ausgeschlossen ist.
 § 12. II. Verbot der Mitwirkung
 1
 Der Notar hat die Mitwirkung zu verweigern bei allen Rechtshandlungen,
@@ -172,15 +173,22 @@ Er hat nach Kräften dafür zu sorgen, dass im Rechtsleben Treu und Glauben gewa
 1
 Der Notar hat sich unter Vorbehalt der bundesrechtlichen Ausstandsbestimmungen in folgenden Fällen in Ausstand zu begeben:
 a) in eigener Sache;
-b) in Sachen der Ehefrau, der Verlobten, der Verwandten und Verschwägerten in auf- und absteigender Linie ohne Beschränkung sowie der
-Verwandten und Verschwägerten in der Seitenlinie bis zum dritten
-Grad römischer Berechnung. Die Trennung der Ehe hebt den Ausstandsgrund der Schwägerschaft nicht auf;
+b) in Sachen der Ehefrau, der Verlobten, der eingetragenen Partnerin, der
+mit der Urkundsperson eine faktische Lebensgemeinschaft führenden
+Person, der Verwandten und Verschwägerten in auf- und absteigender
+Linie ohne Beschränkung sowie der Verwandten und Verschwägerten
+2
+in der Seitenlinie bis zum dritten Grad römischer Berechnung; )
 ________________
 1
 
 )
+)
+
+2
 
 § 13 Fassung vom 27. November 1979; GS 88, 258.
+§ 13 Absatz 1 Buchstabe b Fassung vom 23. Oktober 2006.
 
 3
 
@@ -234,7 +242,6 @@ von Belang sind, zu beachten.
 
 129.11
 § 20. 5. Genehmigungspflichtige Rechtsgeschäfte
-1
 Bei jedem Geschäft ist zu prüfen, ob es zur Gültigkeit der Zustimmung
 einer Behörde bedarf.
 2
@@ -243,15 +250,18 @@ Die erforderliche Zustimmung ist durch den Notar einzuholen; ausnahmsweise kann 
 Muss eine öffentliche Urkunde oder eine Ausfertigung davon vor der
 Beibringung der Zustimmungserklärung herausgegeben werden, so ist ihr
 Fehlen in der Urkunde oder Ausfertigung zu erwähnen.
+1
+
 § 21.
 
 VII. Buchführung
 1. Buchführungspflicht
 Der Notar ist über seine Tätigkeit als Urkundsperson buchführungspflichtig.
 § 22. 2. Geldverkehr
-Der Notar bewahrt ihm anvertraute oder überwiesene Gelder, Wertschriften oder andere verwertbare Sachen so auf, dass er sie jederzeit herausgeben kann. Er legt dem Auftraggeber auf erstes Verlangen Rechnung
-oder Zwischenrechnung über seine Honoraransprüche, Spesen und Inkassi
-ab und überweist für Rechnungen des Auftraggebers eingegangene Beträge ohne Verzug.
+Der Notar bewahrt ihm anvertraute oder überwiesene Gelder, Wertschriften oder andere verwertbare Sachen so auf, dass er sie jederzeit herausgeben kann. Er legt dem Auftraggeber auf erstes Verlangen Rechnung oder
+Zwischenrechnung über seine Honoraransprüche, Spesen und Inkassi ab
+und überweist für Rechnungen des Auftraggebers eingegangene Beträge
+ohne Verzug.
 
 C. Beurkundungsverfahren
 § 23. I. Sprache der Urkunde
@@ -296,12 +306,13 @@ Notars aufbewahrt werden müssen, darf nur Papier im Normalformat und
 in guter und starker Qualität (Gewicht mindestens 80 gm ) verwendet
 werden. Grundbuchbelege sollen im Format A 4 dem Grundbuchamt eingereicht werden.
 § 27. 2. Schrift
-1
 Die notariellen Urkunden können von Hand geschrieben, gedruckt oder
 mit direkter Schreibmaschinenschrift hergestellt werden. Durchstreichungen, Lücken, nicht allgemein gebräuchliche Abkürzungen, Rasuren und
 Überschreibungen sind zu unterlassen.
 2
 Nachträge sind von den Parteien und vom Notar besonders zu unterzeichnen.
+1
+
 § 28.
 
 V. Beurkundungsform
@@ -334,7 +345,7 @@ beizusetzen.
 Ist er auch dazu nicht imstande, so ist dies vom Notar festzuhalten (§ 13
 EG ZGB).
 
-_______________
+________________
 1
 
 )
@@ -349,7 +360,6 @@ _______________
 
 129.11
 § 32. 5. Mitwirkung Tauber
-1
 Ist eine der mitwirkenden Personen taub, so dass sie die Verlesung der
 Urkunde nicht vernehmen kann, so hat sie die Urkunde selbst durchzulesen und auf derselben sowohl diesen Umstand als auch die Zustimmung
 zum Inhalt der Urkunde durch ihre Unterschrift zu bezeugen.
@@ -361,6 +371,8 @@ durch ihre Unterschrift zu bezeugen hat.
 Der Sachverständige hat durch seine Unterschrift zu bezeugen, dass er
 den Inhalt der Urkunde der betreffenden Partei gewissenhaft zur Kenntnis
 gebracht habe und dass er von ihr verstanden worden sei.
+1
+
 § 33. 6. Mitwirkung Stummer
 Eine Person, die zwar die Verlesung vernehmen kann, aber infolge
 Stummheit oder aus andern Gründen nicht imstande ist, ihre Zustimmung
@@ -418,8 +430,9 @@ Der Notar darf die Beglaubigung nur vornehmen, wenn er die Originalurkunde einge
 § 39. 4. Ausstand
 Die Beglaubigung ist unzulässig:
 a) in eigener Sache;
-b) in Sachen der Ehefrau, der Verlobten, der Kinder und der Eltern (§ 27
-EG ZGB).
+b) in Sachen der Ehefrau, der Verlobten, der eingetragenen Partnerin, der
+mit dem Beglaubigenden eine faktische Lebensgemeinschaft führen2
+den Person, der Kinder und der Eltern (§ 27 EG ZGB). )
 § 40. II. Sicherung des Datums
 Die Sicherung des Datums auf einer Privaturkunde geschieht durch eine
 vom Notar auf die Urkunde zu setzende Bescheinigung, wann und durch
@@ -440,16 +453,20 @@ unterzeichnen.
 § 43. V. Beurkundung von Bürgschaften
 Für die Beurkundung von Bürgschaften gelten die besonderen Vorschriften des Einführungsgesetzes zum Zivilgesetzbuch.
 
-_______________
+________________
 1
 
 )
+)
+
+2
 
 8
 
 bis
 
 § 37 eingefügt am 31. Januar 1964; GS 83, 17.
+§ 39 Buchstabe b Fassung vom 23. Oktober 2006.
 
 129.11
 E. Aufbewahrung und Registrierung der
@@ -458,6 +475,7 @@ Urkunden
 
 I. Aufbewahrung der Urkunden
 1. Allgemeines Urkundenprotokoll
+1
 Der Notar ist unter Vorbehalt von Artikel 1040 des Bundesgesetzes über
 das Obligationenrecht und § 348 des Gesetzes über die Einführung des
 Schweizerischen Zivilgesetzbuches verpflichtet, die Originalurkunden
@@ -471,17 +489,13 @@ angemessenen Zeiträumen einbinden zu lassen (§ 18 EG ZGB).
 3
 Beglaubigungen von Unterschriften und Handzeichen sowie von Abschriften und die Beurkundungen nach §§ 37, 38 und 40 dieser Verordnung muss der Notar nicht in das Originalurkunden-Protokoll aufnehmen.
 Er muss sie auch nicht in ein Register eintragen.
-1
-
 § 45. 2. Verfügungen von Todes wegen
 1
 Die Originale der Verfügungen von Todes wegen sind gesondert aufzubewahren. Hierüber ist eine besondere Kontrolle zu führen. Dem zuständigen Amtschreiber am Wohnsitz des Erblassers ist eine Mitteilung des
 Inhalts zukommen zu lassen, dass eine Verfügung errichtet wurde. Der
 Notar hat beim Tode des Erblassers dem Amtschreiber des letzten Wohnsitzes eine beglaubigte Abschrift zu übergeben (§ 18 EG ZGB).
 2
-Der Testator hat jederzeit das Recht, die Originalurkunde über die
-letztwillige Verfügung vom Notar gegen Quittung herauszuverlangen. In
-diesem Falle ist die Empfangsbestätigung anstelle der Originalurkunde zu
+Der Testator hat jederzeit das Recht, die Originalurkunde über die letztwillige Verfügung vom Notar gegen Quittung herauszuverlangen. In diesem Falle ist die Empfangsbestätigung anstelle der Originalurkunde zu
 versorgen. Dadurch wird der Notar von der Pflicht entbunden, eine Abschrift beim Tode des Testators dem zuständigen Amtschreiber auszuhändigen.
 3
 Erbverträge dürfen den Parteien nicht herausgegeben werden.
@@ -515,11 +529,10 @@ Originalurkunde einsehen, soweit sie nicht ihrer Natur und Zweckbestimmung nach 
 Bei Verweigerung der Einsichtnahme ist die Beschwerde an das Oberge1
 richt ) zulässig (§ 21 EG ZGB).
 § 48. III. Herausgabe
+1
 Originalurkunden dürfen nur gestützt auf ein Urteil oder auf eine richterliche oder administrative Verfügung herausgegeben werden.
 2
 Vorbehalten bleibt § 45 Absatz 2 dieser Verordnung.
-1
-
 § 49. IV. Ausfertigung
 1
 Jede Vertragspartei und alle berechtigten Interessenten können vom
@@ -557,7 +570,7 @@ b) Name, Wohnort und Heimat des Testators;
 c) Datum und Urkunde;
 d) Datum der Mitteilung an den zuständigen Amtschreiber;
 e) Datum der Aushändigung der Abschrift an den Testator;
-_______________
+________________
 1
 
 )
@@ -582,7 +595,8 @@ c) Schuldner;
 d) sämtliche Bürgen, wobei anzugeben ist, wessen Bürgschaftserklärung
 beurkundet wurde;
 e) Schuld- oder Kreditsumme und Höchsthaftung;
-f) Zustimmung des Ehegatten.
+1
+f) Zustimmung des Ehegatten oder des eingetragenen Partners. )
 3
 Jede Eintragung ist für sich abzuschliessen und vom Notar zu unterzeichnen (§§ 349 und 350 EG ZGB).
 § 53. c) Register der Wechselproteste
@@ -605,7 +619,7 @@ Der Notar ist berechtigt, für seine Bemühungen eine Entschädigung und
 den vollen Ersatz der gehabten Auslagen zu verlangen. Er kann vor Ausübung des Auftrages einen angemessenen Kostenvorschuss verlangen.
 2
 Die Höhe der vom Notar zu beziehenden Gebühren wird durch einen
-1
+2
 vom Regierungsrat zu genehmigenden Gebührentarif bestimmt. )
 3
 Für Bemühungen, die im Gebührentarif nicht vorgesehen sind, berechnet
@@ -615,7 +629,11 @@ ________________
 1
 
 )
+)
 
+2
+
+§ 52 Absatz 2 Buchstabe f Fassung vom 23. Oktober 2006.
 Der Notariatsgebührentarif ist heute vom Kantonsrat zu erlassen, vgl. § 371 EG
 ZGB.
 
@@ -624,7 +642,7 @@ ZGB.
 129.11
 1
 
-§§ 56-58. ... )
+§§ 56. - 58. ... )
 
 G. Verantwortlichkeit
 § 59. I. Zivilrechtliche Verantwortlichkeit
@@ -666,7 +684,7 @@ Versicherungsschutzes dem Justiz-Departement mitzuteilen.
 3
 
 § 62. ... )
-_______________
+________________
 1
 
 )
@@ -680,8 +698,7 @@ _______________
 
 12
 
-§§ 56-58 aufgehoben durch § 337 Abs. 2 lit. a ZPO. Für die Beurteilung von
-Moderationsbegehren ist die Anwaltskammer zuständig.
+§§ 56-58 aufgehoben durch § 337 Absatz 2 Buchstabe a ZPO. Für die Beurteilung von Moderationsbegehren ist die Anwaltskammer zuständig.
 § 61 Fassung vom 12. Februar 1991; GS 92, 38.
 § 62 aufgehoben am 12. Februar 1991.
 
@@ -753,7 +770,7 @@ Diese Verordnung tritt nach der Genehmigung der Kompetenz-Delegation
 durch den Kantonsrat mit der Publikation im Amtsblatt in Kraft. )
 Kompetenzdelegationen vom Kantonsrat am 27. Oktober 1959 genehmigt.
 
-_______________
+________________
 1
 
 )
@@ -767,4 +784,5 @@ _______________
 Inkrafttreten am 6. November 1959.
 Inkrafttreten der Änderungen vom:
 - 27. November 1979 am 1. Januar 1980;
-- 12. Februar 1991 am 1. Mai 1991.
+- 12. Februar 1991 am 1. Mai 1991;
+- 23. Oktober 2006 am 1. Januar 2007.
