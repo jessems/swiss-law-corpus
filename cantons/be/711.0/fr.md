@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "711.0"
 title: "Gesetz über die Enteignung"
 lang: "fr"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/108653/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/108660/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20456"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ format: "pdf"
 Loi
 sur l'expropriation
 Le Grand Conseil du canton de Berne,
-vu l'article 89, 2 e alinéa, de la Constitution cantonale du 4 juin 1893 [Abrogée par la Constitution du canton
-de Berne du 6. 6. 1993; RSB 101.1] ,
+vu l'article 89, 2e alinéa, de la Constitution cantonale du 4 juin 1893 [Abrogée par la Constitution du canton
+de Berne du 6. 6. 1993; RSB 101.1],
 décrète:
 Chapitre premier: Champ d'application de la loi
 Article premier
@@ -58,12 +58,12 @@ l'expropriant prouve que les négociations en vue d'une acquisition à l'amiable
 
 l'expropriant procure de ses propres biens un dédommagement en nature à l'exproprié. Faute d'entente,
 les conditions de cession seront fixées par la procédure d'estimation.
-4 L'expropriation peut être subordonnée à d'autres conditions ou charges en rapport interne avec l'objet de
+4 L'expropriation peut être subordonnée à d'autres conditions ou charges en rapport interne avec l'objet
 
-l'expropriation, en particulier pour maintenir les beautés naturelles et l'aspect des sites.
+de l'expropriation, en particulier pour maintenir les beautés naturelles et l'aspect des sites.
 Art. 4
 2. Objet
-1 Peuvent être expropriés des biens-fonds selon l'article 655 Ccs [RS 210] , des droits réels grevant ces
+1 Peuvent être expropriés des biens-fonds selon l'article 655 Ccs [RS 210], des droits réels grevant ces
 
 biens-fonds, des droits de voisinage ainsi que les droits personnels de locataires et de fermiers sur des
 
@@ -77,12 +77,16 @@ Art. 5
 3. Buts de l'expropriation
 Le droit d'expropriation peut être exercé:
 a
-b
-c
 
 pour l'établissement, le développement ou le futur agrandissement d'un ouvrage;
+
+b
+
 pour la production et le dépôt de matériaux de construction, pour des installations de construction
 et de voies d'accès;
+
+c
+
 pour l'acquisition de droits en vue d'un dédommagement en nature au sens de l'article 15 de la
 présente loi.
 
@@ -97,9 +101,9 @@ peut être utilisé selon l'affectation qui lui était destinée ou qu'il ne sau
 
 Art. 7
 b à la demande de l'expropriant
-A moins que de justes motifs ne s'y opposent, l'expropriant peut demander l'expropriation totale si, par une
-expropriation partielle, l'indemnité représente les quatre cinquièmes de la valeur de l'ensemble et que le
-reste du bien-fonds ne se prête plus à une utilisation indépendante.
+A moins que de justes motifs ne s'y opposent, l'expropriant peut demander l'expropriation totale si, par
+une expropriation partielle, l'indemnité représente les quatre cinquièmes de la valeur de l'ensemble et que
+le reste du bien-fonds ne se prête plus à une utilisation indépendante.
 Art. 8
 c Extension à des biens-fonds partiels
 Si, du fait de l'expropriation, il résulte plusieurs biens-fonds partiels, les articles 6 et 7 sont applicables par
@@ -117,7 +121,7 @@ demande d'extension.
 B. Indemnité d'expropriation
 Art. 10
 1. Principe
-L'expropriation n'a lieu que moyennant indemnité complète et si possible préalable (art. 89, 2 e al., de la
+L'expropriation n'a lieu que moyennant indemnité complète et si possible préalable (art. 89, 2e al., de la
 Constitution cantonale [Abrogée par la Constitution du canton de Berne du 6. 6. 1993; RSB 101.1] ).
 Art. 11
 2. Indemnité, créancier et débiteur
@@ -143,21 +147,30 @@ l'indemnité sera fixée de telle sorte que l'exproprié soit en mesure de se pr
 2 Selon les circonstances, il conviendra notamment de tenir compte pour l'estimation:
 
 –
-–
-–
-–
-
-–
-–
 
 de la situation et des possibilités effectives de réalisation et d'utilisation;
+
+–
+
 du rendement qu'il est possible de réaliser conformément à l'expérience;
+
+–
+
 pour les biens-fonds pour lesquels la comparaison est possible, du rapport usuel à long terme
 entre le rendement et la valeur marchande;
+
+–
+
 du degré de raccordement concernant les routes, l'écoulement des eaux usées,
 l'approvisionnement en eau et en énergie, ainsi que le service par les moyens de transport
 publics;
+
+–
+
 des servitudes et charges existantes affectant la valeur de l'objet grevé;
+
+–
+
 des restrictions en vigueur ou d'usage apportées au droit de construire.
 
 3 Il n'est cependant pas tenu compte des modifications de valeur intervenant en raison de l'expropriation
@@ -192,13 +205,17 @@ Art. 15
 1 L'expropriant peut être tenu de fournir un dédommagement en nature:
 
 –
-–
-–
 
 lorsque l'expropriation ferait subir à une entreprise rurale une perte dans son existence
 économique;
+
+–
+
 lorsque l'exproprié ne saurait, dans l'exercice de sa profession, se passer d'un bien-fonds dans la
 situation donnée;
+
+–
+
 en cas d'expropriation d'eau et de force hydraulique;
 
 –
@@ -213,7 +230,7 @@ Art. 16
 1 Pour les servitudes que l'expropriation fait disparaître, l'indemnité se calcule d'après la différence de
 
 valeur du bien-fonds dominant avec et sans droit.
-2 Si la servitude n'est que restreinte, le 1 er alinéa est applicable par analogie.
+2 Si la servitude n'est que restreinte, le 1er alinéa est applicable par analogie.
 3 Pour les autres servitudes, le bénéficiaire doit être indemnisé pour la totalité du dommage résultant de la
 
 perte ou de la restriction de son droit.
@@ -231,9 +248,9 @@ construction
 
 matériaux de construction, il est tenu de réparer le dommage causé.
 2 Si le dégât ne peut s'évaluer en chiffres, l'indemnité se déterminera par appréciation.
-3 S'il ne s'agit pas de l'extraction de matériaux de construction, l'état antérieur sera rétabli à la demande du
+3 S'il ne s'agit pas de l'extraction de matériaux de construction, l'état antérieur sera rétabli à la demande
 
-propriétaire ou du possesseur.
+du propriétaire ou du possesseur.
 Art. 18
 8. Droits de gage immobilier, charges foncières et usufruits
 1 Les titulaires de droits de gage immobilier, de charges foncières et d'usufruits constitués sur la chose
@@ -260,10 +277,11 @@ de leurs contrats de location ou de fermage.
 
 analogie à l'évaluation du dommage.
 Art. 21
-11. Epoque pour le calcul de l'indemnité
-1 En règle générale, l'indemnité est calculée selon l'état de droit et de fait existant à l'époque de la décision
 
-de la commission d'estimation.
+11. Epoque pour le calcul de l'indemnité
+1 En règle générale, l'indemnité est calculée selon l'état de droit et de fait existant à l'époque de la
+
+décision de la commission d'estimation.
 2 Pour établir s'il y a expropriation matérielle et quelle indemnité est due, est déterminante en règle
 
 générale l'époque à laquelle l'intervention acquiert force de loi dans les cas analogues à des
@@ -285,7 +303,7 @@ administratif compétente statue définitivement après avoir entendu les intér
 anticipé en possession et ses conditions. [Teneur du 17. 9. 1992]
 4 A la demande de l'exproprié, l'expropriant est tenu de fournir des sûretés appropriées ou de procéder à
 
-des paiements en acompte. En cas de contestations, le 3 e alinéa du présent article est applicable par
+des paiements en acompte. En cas de contestations, le 3e alinéa du présent article est applicable par
 analogie.
 5 L'indemnité d'expropriation pour les droits dont la possession anticipée a été accordée à l'expropriant,
 
@@ -299,11 +317,11 @@ La renonciation et ses effets
 de l'indemnité, l'expropriant peut, moyennant déclaration écrite, renoncer totalement ou partiellement à
 l'exécution de l'expropriation à l'égard de certains ou de tous les expropriés. Le président de la
 commission d'estimation, ou le président de la cour du Tribunal administratif compétente [Teneur du 17. 9.
-1992] , saisi en dernier lieu de la procédure d'estimation, peut accorder une prolongation de délai
+1992], saisi en dernier lieu de la procédure d'estimation, peut accorder une prolongation de délai
 convenable à la demande de l'expropriant.
 2 Si l'indemnité d'expropriation fixée définitivement ou reconnue n'est pas payée dans les 30 jours ou à
 
-l'expiration de la prolongation de délai accordée selon le 1 er alinéa du présent article, cela équivaut à une
+l'expiration de la prolongation de délai accordée selon le 1er alinéa du présent article, cela équivaut à une
 renonciation au droit d'expropriation.
 3 Par la renonciation au droit d'expropriation, la restriction du droit de disposer en cas d'expropriation
 
@@ -323,6 +341,7 @@ Art. 24
 
 procédure d'expropriation ou convenue par les parties, et réclamer une indemnité de moins-value quand
 les circonstances le justifient,
+
 a
 
 si, dans les cinq années à dater du paiement intégral de l'indemnité, ce droit n'a pas été utilisé
@@ -355,7 +374,7 @@ Art. 26
 3. Péremption
 1 Le droit à rétrocession est périmé s'il n'est pas exercé dans les 30 jours à compter de sa communication
 
-ou de la publication officielle effectuée selon l'article 25, 2 e alinéa.
+ou de la publication officielle effectuée selon l'article 25, 2e alinéa.
 2 Si aucune communication ou publication officielle n'a lieu, le droit à rétrocession est périmé s'il n'est pas
 
 revendiqué dans un délai d'un an à dater de son échéance (art. 24) auprès du président de la commission
@@ -369,15 +388,15 @@ enlever les installations qu'il a faites.
 3 Le titulaire du droit à rétrocession est tenu de rembourser les autres impenses conférant une plus-value
 
 à la chose. L'indemnité à verser est fixée par la commission d'estimation sous réserve d'appel [Teneur du
-17. 9. 1992] au Tribunal administratif.
+17. 9. 1992]au Tribunal administratif.
 Art. 28
 5. Délai de paiement
-Le droit à rétrocession est périmé si les prestations dues ne sont pas exécutées dans les trois mois depuis
-la reconnaissance ou la fixation définitive du droit à rétrocession et de ses conditions.
+Le droit à rétrocession est périmé si les prestations dues ne sont pas exécutées dans les trois mois
+depuis la reconnaissance ou la fixation définitive du droit à rétrocession et de ses conditions.
 Art. 29
 6. Compétence pour les litiges dérivant de la rétrocession
-La commission d'estimation, sous réserve d'appel [Teneur du 17. 9. 1992] au Tribunal administratif, tranche
-les litiges relatifs à la rétrocession.
+La commission d'estimation, sous réserve d'appel [Teneur du 17. 9. 1992] au Tribunal administratif,
+tranche les litiges relatifs à la rétrocession.
 F. Mesures préparatoires et ban d'expropriation
 Art. 30
 1. Mesures préparatoires
@@ -385,10 +404,10 @@ Art. 30
 
 prendre des mesures préparatoires, telles qu'accès, levées de plans, piquetages, mesurages, sondages,
 études de terrain et autres. L'autorisation peut être accordée sous réserve de sûretés à fournir.
+
 2 Si une commune a l'intention de procéder à des expropriations sur la base d'un plan d'alignement ou de
 
 zones, le préfet est compétent pour accorder l'autorisation.
-
 3 Le bénéficiaire de l'autorisation répond du dommage causé par les mesures préparatoires.
 4 Le président de la commission d'estimation, sous réserve d'appel au président de la cour du Tribunal
 
@@ -400,17 +419,17 @@ Art. 31
 1 A dater de la publication de l'ouverture de la procédure, il est interdit de prendre sans le consentement
 
 de l'expropriant des dispositions de droit ou de fait qui gêneraient l'expropriation.
-2 Si l'expropriant refuse sans raison valable son consentement à une disposition de ce genre, l'autorisation
+2 Si l'expropriant refuse sans raison valable son consentement à une disposition de ce genre,
 
-d'exécuter celle-ci peut être accordée par le président de la commission d'estimation, ou en cas d'appel,
-par le président de la cour du Tribunal administratif compétente. [Teneur du 17. 9. 1992]
+l'autorisation d'exécuter celle-ci peut être accordée par le président de la commission d'estimation, ou en
+cas d'appel, par le président de la cour du Tribunal administratif compétente. [Teneur du 17. 9. 1992]
 3 La publication mentionnera les effets du ban d'expropriation.
 
 G. Acquisition du droit par l'expropriant
 Art. 32
 1. Echéance de l'indemnité d'expropriation
-L'indemnité d'expropriation est payable dans les 30 jours à dater de sa fixation par jugement définitif ou de
-sa reconnaissance. Les montants dus portent intérêt à 5 pour cent dès leur échéance.
+L'indemnité d'expropriation est payable dans les 30 jours à dater de sa fixation par jugement définitif ou
+de sa reconnaissance. Les montants dus portent intérêt à 5 pour cent dès leur échéance.
 Art. 33
 2. Effet du paiement de l'indemnité
 1 En payant l'indemnité fixée par jugement ou par convention entre parties, l'expropriant acquiert la
@@ -427,15 +446,20 @@ Art. 34
 
 commission d'estimation au plus tard dans le délai d'un an à dater du jour où l'intéressé a eu sûre
 connaissance du préjudice causé à ses droits.
-2 Les demandes d'indemnité peuvent encore être présentées après la clôture de la procédure d'estimation:
+2 Les demandes d'indemnité peuvent encore être présentées après la clôture de la procédure
 
+d'estimation:
 a
-b
-c
 
 lorsque le requérant, ou son représentant, prouve qu'il a été empêché d'agir en temps utile sans
 qu'il y ait faute de sa part;
+
+b
+
 lorsque l'existence d'un droit n'a été portée qu'ultérieurement à la connaissance de l'ayant droit;
+
+c
+
 lorsque l'expropriant revendique un droit qui n'a pas été expressément désigné comme objet
 d'expropriation dans les pièces de la requête.
 
@@ -448,13 +472,13 @@ Art. 35
 Le transfert de propriété ensuite d'expropriation ou de l'acquisition faite par convention sous menace
 d'expropriation est exempt de droits de mutation; néanmoins, il sera perçu un émolument fixe, dont le
 montant est arrêté par une ordonnance du Conseil-exécutif.
+
 Chapitre III: Procédure d'expropriation
 A. Droit applicable
-
 Art. 36 [Teneur du 17. 9. 1992]
 1. Principe
 Sauf dispositions contraires de la présente loi, la procédure d'expropriation est soumise aux prescriptions
-de la loi sur la procédure et la juridiction administratives [RSB 155.21] .
+de la loi sur la procédure et la juridiction administratives [RSB 155.21].
 Art. 37
 2. Exceptions
 a Débats devant la commission d'estimation et jugement
@@ -507,12 +531,14 @@ par des piquetages, des profils, des maquettes et autres moyens.
 3 Le Conseil-exécutif peut dispenser du dépôt public et de la publication
 
 a
-b
 
 quand l'expropriation ne touche que relativement peu d'expropriés,
+
+b
+
 quand, pour d'autres motifs, cette publicité paraît inutile.
 
-4 La publication de la demande mentionnera aussi le ban d'expropriation (art. 31, 3 e al.).
+4 La publication de la demande mentionnera aussi le ban d'expropriation (art. 31, 3e al.).
 
 Art. 41
 3. Décision
@@ -533,13 +559,13 @@ surfaces de terrains exigées par l'entreprise.
 
 l'expropriant, les bénéficiaires de servitudes, les locataires et les fermiers; elle indiquera quels droits sont
 affectés par l'expropriation et dans quelle mesure ils le sont.
-3 Le Conseil-exécutif remet au conseil communal de la commune sur le territoire de laquelle l'expropriation
+3 Le Conseil-exécutif remet au conseil communal de la commune sur le territoire de laquelle
 
-doit être exécutée le plan et le tableau, avec les indications selon le 2 e alinéa ci-dessus.
-4 Le conseil communal publiera de la manière usuelle que le plan et le tableau sont déposés publiquement
+l'expropriation doit être exécutée le plan et le tableau, avec les indications selon le 2e alinéa ci-dessus.
+4 Le conseil communal publiera de la manière usuelle que le plan et le tableau sont déposés
 
-pendant 30 jours et que, durant ce délai, une opposition motivée peut être formée contre l'étendue de
-l'obligation de cession.
+publiquement pendant 30 jours et que, durant ce délai, une opposition motivée peut être formée contre
+l'étendue de l'obligation de cession.
 5 Si l'expropriant est une commune, celle-ci exécutera elle-même la procédure de publication.
 6 Le Conseil-exécutif a la faculté d'exonérer de l'obligation de la publication et du dépôt public.
 
@@ -554,23 +580,25 @@ Art. 44
 arrondissement une commission d'estimation comme tribunal compétent en matière d'expropriation.
 2 La répartition en arrondissements est la suivante: [Alinéa 2 selon teneur du 20. 11. 2002]
 
-1 er arrondissement: les districts de Frutigen, Gessenay, Interlaken, Konolfingen, Oberhasli, BasSimmental, Haut-Simmental, et Thoune;
-2 e arrondissement: les districts de Berne, Schwarzenburg et Seftigen;
-3 e arrondissement: les districts d'Aarwangen, Berthoud, Fraubrunnen, Signau, Trachselwald et Wangen;
-4 e arrondissement: les districts d'Aarberg, Bienne, Büren, Cerlier, Laupen et Nidau;
-5 e arrondissement: les districts de Courtelary, Moutier et La Neuveville.
+1er arrondissement: les districts de Frutigen, Gessenay, Interlaken, Konolfingen, Oberhasli, BasSimmental, Haut-Simmental, et Thoune;
+2e arrondissement: les districts de Berne, Schwarzenburg et Seftigen;
+3e arrondissement: les districts d'Aarwangen, Berthoud, Fraubrunnen, Signau, Trachselwald et Wangen;
+4e arrondissement: les districts d'Aarberg, Bienne, Büren, Cerlier, Laupen et Nidau;
+5e arrondissement: les districts de Courtelary, Moutier et La Neuveville.
 Art. 45
 2. Commissions d'estimation
 a Election, durée des fonctions et surveillance
 1 Le Grand Conseil nomme pour chaque arrondissement d'estimation et pour une durée de fonctions de
 
 quatre années le président, le substitut et les six membres de la commission d'estimation.
-2 Le président et le substitut doivent être titulaires de la patente bernoise d'avocat ou de notaire.
+2 Le président et le substitut doivent être titulaires du brevet bernois d'avocat ou de notaire [Teneur du 28.
+
+3. 2006].
+
 3 Les parents et alliés en ligne directe, ceux en ligne collatérale jusqu'au troisième degré inclusivement ou
 
-les personnes unies par mariage ne peuvent pas être simultanément membres d'une commission
-d'estimation. [Teneur du 14. 3. 1995]
-
+les personnes unies par mariage, par partenariat enregistré ou menant de fait une vie de couple ne
+peuvent pas être simultanément membres d'une commission d'estimation. [Teneur du 8. 9. 2005]
 4 Les commissions d'estimation sont placées sous la surveillance du Grand Conseil. [Ancien alinéa 3]
 
 Art. 46
@@ -578,9 +606,11 @@ b Composition
 1 La commission d'estimation siège dans la composition suivante:
 
 a
-b
 
 le président ou son substitut;
+
+b
+
 deux adjoints experts que le président désigne parmi les membres nommés.
 
 2 Le président désigne le secrétaire.
@@ -594,23 +624,39 @@ dévolus à une autre instance ou qui sont de droit civil.
 2 Elle statue notamment sur les litiges concernant:
 
 a
-b
-c
-d
-e
-f
-g
-h
-i
 
 le genre et le montant de l'indemnité d'expropriation;
+
+b
+
 les demandes d'extension présentées par l'expropriant et l'exproprié;
+
+c
+
 les demandes ultérieures d'indemnité;
+
+d
+
 le montant de l'indemnité en cas de renonciation à l'expropriation;
+
+e
+
 le droit à rétrocession et les demandes qui en découlent;
+
+f
+
 les indemnités en raison du ban d'expropriation;
+
+g
+
 les cas et les conditions du dédommagement en nature;
+
+h
+
 les travaux d'adaptation;
+
+i
+
 les objets que les parties ont convenu de lui soumettre dans la mesure où la législation prévoit
 cette possibilité. [Teneur du 17. 9. 1992]
 
@@ -637,6 +683,7 @@ commission d'estimation la compétence de statuer sur des expropriations en deho
 arrondissement, pour obtenir une estimation uniforme ou éviter des frais.
 Art. 50
 3. Procédure devant la commission d'estimation
+
 a Introduction
 1 La procédure est introduite sans tentative préalable de conciliation par le dépôt d'une requête écrite au
 
@@ -705,15 +752,15 @@ paiements en acomptes déposés dans les bureaux du registre foncier ainsi que l
 appliqués. [Introduit le 14. 3. 1995]
 Art. 56
 2. Inscription au registre foncier et contrat d'expropriation
-
 1 Immédiatement après le versement de l'indemnité au registre foncier et après le mesurage
 
 éventuellement nécessaire, l'expropriant peut exiger que l'acquisition du droit par expropriation soit inscrite
 au registre foncier.
-2 Les intéressés peuvent conclure un accord écrit quant au montant et au paiement de l'indemnité, aussitôt
+2 Les intéressés peuvent conclure un accord écrit quant au montant et au paiement de l'indemnité,
 
-que la demande d'expropriation est soumise au Conseil-exécutif ou que la procédure de publication
-relative à un plan est ouverte, procédure dont l'approbation est liée à l'octroi du droit d'expropriation.
+aussitôt que la demande d'expropriation est soumise au Conseil-exécutif ou que la procédure de
+publication relative à un plan est ouverte, procédure dont l'approbation est liée à l'octroi du droit
+d'expropriation.
 3 Le président de la commission d'estimation, ou en cas d'appel le président de la cour du Tribunal
 
 administratif compétente, peut accorder l'autorisation d'inscription avant le mesurage définitif, si
@@ -742,9 +789,9 @@ jours pour déposer une opposition motivée.
 3 Le conservateur du registre foncier tente de liquider les oppositions reçues et procède aux paiements
 
 dans la mesure où le plan de répartition est entré en vigueur.
-4 Pour les oppositions non liquidées, le conservateur du registre foncier impartit un délai pour faire valoir la
+4 Pour les oppositions non liquidées, le conservateur du registre foncier impartit un délai pour faire valoir
 
-prétention en justice; si l'action n'est pas introduite dans le délai fixé, le paiement s'effectuera selon les
+la prétention en justice; si l'action n'est pas introduite dans le délai fixé, le paiement s'effectuera selon les
 normes du plan de répartition.
 5 Les intéressés peuvent saisir la commission d'estimation des litiges concernant la répartition de
 
@@ -761,14 +808,15 @@ Art. 60
 2. Adaptation de la loi du 26 janvier 1958 sur la réglementation des constructions
 Les articles 27, 34 et 37 de la loi du 26 janvier 1958 sur la réglementation des constructions [Abrogée,
 actuellement L du 9. 6. 1985 sur les constructions; RSB 721.0] reçoivent la teneur suivante:
+
 Art. 61
+
 3. Droit abrogé
 Par son entrée en vigueur, la présente loi abroge toutes dispositions contraires, notamment la loi du 3
 septembre 1868 sur l'expropriation et la restriction des droits de propriété immobilière.
 Art. 62
-
 4. Entrée en vigueur de la loi
-1 La présente loi entrera en vigueur [1. 1. 1966] , après son adoption par le peuple, à la date que fixera le
+1 La présente loi entrera en vigueur [1. 1. 1966], après son adoption par le peuple, à la date que fixera le
 
 Conseil-exécutif.
 2 L'ancien droit est applicable aux procédures pendantes concernant l'octroi du droit d'expropriation ou la
@@ -785,13 +833,24 @@ Au nom du Grand Conseil,
 le président: Dübi
 le chancelier: Hof
 Appendice
-3. 10. 1965 L BL 1965/267; en vigueur dès le 1. 1. 1966
+3.10.1965 L
+BL 1965/267; en vigueur dès le 1. 1. 1966
 Modifications
-7. 9. 1978 L BL 1978/145; L sur la modification de la législation du canton de Berne dans ses nouvelles
-frontières; en vigueur dès le 1. 1. 1979
-17. 9. 1992 D BL 1992/346; en vigueur dès le 15. 12. 1992
-24. 3. 1994 L ROB 94–89; L sur les finances de l'Etat de Berne (II); en vigueur dès le 1. 1. 1995
-14. 3. 1995 L ROB 95–64 (art. 111); L sur l'organisation des juridictions civile et pénale; en vigueur dès le
-1. 1. 1997
-7. 2. 2000 L ROB 00–63; en vigueur dès le 1. 10. 2000
-20. 11. 2002 L ROB 03–48; en vigueur dès le 1. 8. 2003
+7.9.1978 L
+BL 1978/145; L sur la modification de la législation du canton de Berne dans ses nouvelles frontières; en
+vigueur dès le 1. 1. 1979
+17.9.1992 D
+BL 1992/346; en vigueur dès le 15. 12. 1992
+24.3.1994 L
+ROB 94–89; L sur les finances de l'Etat de Berne (II); en vigueur dès le 1. 1. 1995
+14.3.1995 L
+ROB 95–64 (art. 111); L sur l'organisation des juridictions civile et pénale; en vigueur dès le 1. 1. 1997
+7.2.2000 L
+ROB 00–63; en vigueur dès le 1. 10. 2000
+20.11.2002 L
+ROB 03–48; en vigueur dès le 1. 8. 2003
+8.9.2005 L
+ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
+personnes du même sexe; en vigueur dès le 1. 1. 2007
+28.3.2006 L
+ROB 06–94 (art. 47); L sur les avocats et les avocates (LA); en vigueur dès le 1. 1. 2007
