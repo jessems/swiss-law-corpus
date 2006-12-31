@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933"
 title: "Legge del 22 marzo 1991 sulla radioprotezione (LRaP)"
 short: "LRaP"
 lang: "it"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1933_1933_1933-20050201-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1933_1933_1933-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla radioprotezione
 814.50
 
 (LRaP)
-del 22 marzo 1991 (Stato 28 dicembre 2004)
+del 22 marzo 1991 (Stato 1° gennaio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 24quinquies, 24septies, 27sexies, 64 e 64bis della Costituzione federale1,2
@@ -531,7 +531,8 @@ gli Stati di transito hanno acconsentito al transito;
 d.
 
 lo speditore ha convenuto in modo vincolante con il destinatario, e con il
-consenso dell’autorità designata dal Consiglio federale, che riprenderà se necessario le scorie radioattive.13
+consenso dell’autorità designata dal Consiglio federale, che riprenderà se
+necessario le scorie radioattive.13
 
 4 Per le scorie radioattive non prodotte in Svizzera, ma da smaltire in Svizzera, un
 
@@ -579,12 +580,12 @@ alla loro fornitura o esportazione.15
 
 8
 
-Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in
-vigore dal 1° feb. 2005 (RS 732.1; RU 2004 5391).
-Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in
-vigore dal 1° feb. 2005 (RS 732.1; RU 2004 5391).
-Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in
-vigore dal 1° feb. 2005 (RS 732.1; RU 2004 5391).
+Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare,
+in vigore dal 1° feb. 2005 (RS 732.1; RU 2004 5391).
+Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare,
+in vigore dal 1° feb. 2005 (RS 732.1; RU 2004 5391).
+Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare,
+in vigore dal 1° feb. 2005 (RS 732.1; RU 2004 5391).
 
 814.50
 
@@ -732,6 +733,10 @@ Revoca e caducità
 
 1 La licenza è revocata se:
 
+20
+
+10
+
 a.
 
 le condizioni di rilascio non sono o non sono più adempiute;
@@ -741,17 +746,14 @@ b.
 un onere vincolato alla licenza oppure un provvedimento ordinato non sono
 rispettati nonostante diffida.
 
-2 La licenza diventa caduca se:
-20
-
-10
-
 Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare,
 in vigore dal 1° feb. 2005 (RS 732.1; RU 2004 5391).
 
 814.50
 
 LF
+
+2 La licenza diventa caduca se:
 
 a.
 
@@ -928,15 +930,49 @@ Irradiazione ingiustificata di persone
 
 1 Chiunque intenzionalmente espone una persona a una radiazione manifestamente
 
-ingiustificata, è punito con la detenzione o con la multa fino a 100 000 franchi.
+ingiustificata, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.28
 2 Chiunque intenzionalmente espone una persona a una radiazione manifestamente
 
-ingiustificata, con l’intenzione di nuocere alla sua salute, è punito con la reclusione o
-con la detenzione.
+ingiustificata, con l’intenzione di nuocere alla sua salute, è punito con una pena
+detentiva o con una pena pecuniaria.29
+
+25
+26
+
+27
+28
+29
+
+RS 172.021
+[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
+1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31
+n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1,
+1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33 let.
+a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n.
+3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n.
+6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000
+273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029
+art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n.
+7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685
+all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale
+federale (RS 173.110).
+Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare,
+in vigore dal 1° feb. 2005 (RS 732.1; RU 2004 5391).
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+
+13
+
+814.50
+
+Radioprotezione
+
 3 Chiunque, per negligenza, espone una persona a una radiazione manifestamente
 
-ingiustificata è punito con la detenzione o con la multa.
-Art. 43a28
+ingiustificata , è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.30
+Art. 43a31
 
 Manipolazione di sostanze radioattive contraria alle prescrizioni,
 irradiazione ingiustificata di cose
@@ -952,35 +988,17 @@ b.
 
 espone a una radiazione manifestamente ingiustificata cose altrui di considerevole valore nell’intenzione di comprometterne l’utilizzabilità,
 
-è punito con la detenzione o con la multa fino a 100 000 franchi.
-25
-26
-27
-28
+è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.32
+2 Se il colpevole ha agito per negligenza, la pena è una pena pecuniaria sino a 180
 
-RS 172.021
-RS 173.110
-Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare,
-in vigore dal 1° feb. 2005 (RS 732.1; RU 2004 5391).
-Introdotto dal n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal
-1° feb. 2005 (RS 732.1; RU 2004 5391).
-
-13
-
-814.50
-
-Radioprotezione
-
-2 Se il colpevole ha agito per negligenza, la pena è della detenzione fino a sei mesi o
-
-della multa.
+aliquote giornaliere.33
 Art. 44
 
 Contravvenzioni
 
 1 Chiunque, intenzionalmente o per negligenza:
 
-a.29 esercita, senza licenza, attività sottoposte all’obbligo della licenza, ottiene
+a.34 esercita, senza licenza, attività sottoposte all’obbligo della licenza, ottiene
 indebitamente una licenza o non soddisfa le condizioni o gli oneri connessi
 alla licenza;
 b.
@@ -1006,16 +1024,42 @@ contravviene a una prescrizione esecutiva la cui violazione è stata dichiarata
 punibile, oppure a una decisione notificatagli con la comminatoria della pena
 prevista nel presente articolo,
 
-è punito con l’arresto o con la multa.
-2 Il Consiglio federale può prevedere l’arresto o la multa sino a 20 000 franchi per le
+è punito con la multa.35
 
-infrazioni alle prescrizioni che esso emana per il caso di messa in pericolo attraverso
-radioattività.
+30
+31
+32
+33
+34
+35
+
+14
+
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+Introdotto dal n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal
+1° feb. 2005 (RS 732.1; RU 2004 5391).
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare,
+in vigore dal 1° feb. 2005 (RS 732.1; RU 2004 5391).
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+
+814.50
+
+LF
+
+2 Il Consiglio federale può prevedere una multa sino a 20 000 franchi per le infrazio-
+
+ni alle prescrizioni che esso emana per il caso di messa in pericolo attraverso radioattività.36
 Art. 45
 
 Applicazione del diritto penale amministrativo
 
-1 Sono applicabili le disposizioni speciali della legge federale del 22 marzo 197430
+1 Sono applicabili le disposizioni speciali della legge federale del 22 marzo 197437
 
 sul diritto penale amministrativo (art. 14–18).
 2 Alle infrazioni secondo l’articolo 43 sono applicabili gli articoli 6 e 7 della legge
@@ -1027,29 +1071,10 @@ Procedura e competenza
 
 1 I crimini e i delitti di cui agli articoli 43 e 43a sottostanno alla giurisdizione penale
 
-federale.31
+federale.38
 2 Le infrazioni di cui agli articoli 44 e 45 capoverso 1 sono perseguite e giudicate
 
-dall’autorità che ha rilasciato la licenza o dall’autorità di sorveglianza. Alla procedura è applicabile la legge federale sul diritto penale amministrativo del 22 marzo
-197432.
-
-29
-30
-31
-32
-
-14
-
-Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare,
-in vigore dal 1° feb. 2005 (RS 732.1; RU 2004 5391).
-RS 313.0
-Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare,
-in vigore dal 1° feb. 2005 (RS 732.1; RU 2004 5391).
-RS 313.0
-
-814.50
-
-LF
+dall’autorità che ha rilasciato la licenza o dall’autorità di sorveglianza. Alla procedura è applicabile la legge federale del 22 marzo 197439 sul diritto penale amministrativo.
 
 Capitolo 7: Disposizioni finali
 Art. 47
@@ -1061,15 +1086,39 @@ Esecuzione
 cazione.
 2 Può delegare al Dipartimento oppure ai servizi a esso subordinati la competenza di
 
-emanare prescrizioni in materia di radioprotezione per attività per cui la legge federale del 21 marzo 200333 sull’energia nucleare prevede un’autorizzazione o una
-licenza. Esso tiene conto della portata di queste prescrizioni.34
-3 All’esecuzione può associare i Cantoni.35
+emanare prescrizioni in materia di radioprotezione per attività per cui la legge federale del 21 marzo 200340 sull’energia nucleare prevede un’autorizzazione o una
+licenza. Esso tiene conto della portata di queste prescrizioni.41
+3 All’esecuzione può associare i Cantoni.42
 
+36
+37
+38
+39
+40
+41
+42
+
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+RS 313.0
+Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare,
+in vigore dal 1° feb. 2005 (RS 732.1; RU 2004 5391).
+RS 313.0
+RS 732.1
+Introdotto dal n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal
+1° feb. 2005 (RS 732.1; RU 2004 5391).
+Originario cpv. 2.
+
+15
+
+814.50
 Art. 48
+
+Radioprotezione
 
 Modificazione del diritto vigente
 
-1. La legge del 23 dicembre 195936 sull’energia nucleare è modificata come
+1. La legge del 23 dicembre 195943 sull’energia nucleare è modificata come
 segue:
 Titolo
 ...
@@ -1079,31 +1128,11 @@ Capo terzo (art. 10 e 11)
 Abrogato
 Art. 38
 ...
-2. La legge del 7 ottobre 198337 sulla protezione dell’ambiente è modificata
-come segue:
+2. La legge del 7 ottobre 198344 sulla protezione dell’ambiente è modificata come
+segue:
 Art. 3 cpv. 2
-(Concerne solo il testo francese)
-
-33
-34
-35
-36
-37
-
-RS 732.1
-Introdotto dal n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal
-1° feb. 2005 (RS 732.1; RU 2004 5391).
-Originario cpv. 2.
-[RU 1960 571, 1983 1886 art. 36 n. 2, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48
-n. 1, 1995 4954, 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4].
-RS 814.01
-
-15
-
-814.50
+Concerne solo il testo francese
 Art. 49
-
-Radioprotezione
 
 Disposizione transitoria
 
@@ -1117,10 +1146,15 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 199438
+Data dell’entrata in vigore: 1° ottobre 199445
 
-38
+43
+44
+45
 
 16
 
+[RU 1960 571, 1983 1886 art. 36 n. 2, 1987 544, 1993 901 all. n. 9,
+1994 1933 art. 48 n. 1, 1995 4954, 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4].
+RS 814.01
 DCF del 22 giu. 1994 (RU 1994 1946).
