@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/68_68_68"
 title: "Legge federale del 24 marzo 1995 sulle borse e il commercio di valori mobiliari (Legge sulle borse, LBVM)"
 short: "LBVM"
 lang: "it"
-version: "2006-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20060201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20060201-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle borse e il commercio di valori mobiliari
 954.1
 
 (Legge sulle borse, LBVM)
-del 24 marzo 1995 (Stato 31 gennaio 2006)
+del 24 marzo 1995 (Stato 27 dicembre 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis, 31quater, 64 e 64bis della Costituzione federale1;
@@ -126,6 +126,11 @@ Organizzazione del commercio
 1 La borsa emana un regolamento volto a organizzare un commercio efficiente e tra-
 
 sparente.
+2 Tiene un giornale a titolo di registrazione cronologica di tutte le operazioni effet-
+
+tuate presso di essa o ad essa annunciate. Il giornale indica, in particolare, la data
+dell’operazione, i partecipanti, i valori mobiliari, il loro numero o valore nominale
+come pure il prezzo dei valori negoziati.
 
 2
 
@@ -133,11 +138,6 @@ Borse e commercio di valori mobiliari. LF
 
 954.1
 
-2 Tiene un giornale a titolo di registrazione cronologica di tutte le operazioni effet-
-
-tuate presso di essa o ad essa annunciate. Il giornale indica, in particolare, la data
-dell’operazione, i partecipanti, i valori mobiliari, il loro numero o valore nominale
-come pure il prezzo dei valori negoziati.
 3 La borsa deve garantire la pubblicazione di tutte le indicazioni necessarie alla tra-
 
 sparenza del commercio di valori mobiliari, in particolare informazioni sui loro
@@ -245,21 +245,7 @@ mento dell’attività di commerciante sottostà all’approvazione dell’autor
 sociale, nello scopo sociale e nella pubblicità della ditta soltanto da persone fisiche o
 giuridiche o da società di persone che hanno ottenuto l’autorizzazione di esercizio
 dall’autorità di vigilanza.
-
-3
-4
-
-4
-
-RS 952.0
-Nuovo testo giusta il n. II 7 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli
-assicuratori, in vigore dal 1° gen. 2006 (RS 961.01).
-
-Borse e commercio di valori mobiliari. LF
-
 Art. 10bis 5
-
-954.1
 
 Sistemi di pagamento e di gestione delle operazioni su titoli
 
@@ -267,6 +253,25 @@ Sistemi di pagamento e di gestione delle operazioni su titoli
 
 sistemi di cui all’articolo 19 della legge del 3 ottobre 20036 sulla Banca nazionale e
 rilasciare loro l’autorizzazione di operare come commercianti di valori mobiliari.
+
+3
+4
+5
+6
+
+4
+
+RS 952.0
+Nuovo testo giusta il n. II 7 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli
+assicuratori, in vigore dal 1° gen. 2006 (RS 961.01).
+Introdotto dal n. II 6 dell’all. alla L del 3 ott. 2003 sulla sulla Banca nazionale,
+in vigore dal 1° mag. 2004 (RS 951.11).
+RS 951.11
+
+Borse e commercio di valori mobiliari. LF
+
+954.1
+
 2 Essa rilascia l’autorizzazione di operare come commerciante di valori mobiliari
 
 soltanto se sono osservate in permanenza le condizioni di autorizzazione definite
@@ -320,26 +325,26 @@ Ripartizione dei rischi
 
 tari necessari alla copertura dei rischi e determina in quale misura tali limiti siano
 applicabili alle banche.
-
-5
-6
-
-Introdotto dal n. II 6 dell’all. alla L del 3 ott. 2003 sulla sulla Banca nazionale,
-in vigore dal 1° mag. 2004 (RS 951.11).
-RS 951.11
-
-5
-
-954.1
 Art. 147
-
-Credito
 
 Base consolidata
 
 Le prescrizioni in materia di gruppi finanziari e di conglomerati finanziari contenute
 nella legge dell’8 novembre 19348 sulle banche si applicano per analogia.
+
+7
+8
+
+Nuovo testo giusta il n. II 7 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli
+assicuratori, in vigore dal 1° gen. 2006 (RS 961.01).
+RS 952.0
+
+5
+
+954.1
 Art. 15
+
+Credito
 
 Obbligo di tenere un giornale e di dichiarazione
 
@@ -380,22 +385,6 @@ Revisione
 
 un ufficio di revisione (revisore) riconosciuto. Quest’ultimo effettua anche revisioni
 intermedie senza preannuncio.
-
-7
-8
-9
-
-6
-
-Nuovo testo giusta il n. II 7 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli
-assicuratori, in vigore dal 1° gen. 2006 (RS 961.01).
-RS 952.0
-RS 952.0
-
-Borse e commercio di valori mobiliari. LF
-
-954.1
-
 2 Offre al revisore l’accesso a tutti i documenti e gli fornisce tutte le indicazioni
 
 necessarie allo svolgimento del suo compito.
@@ -409,6 +398,18 @@ Revisore
 
 fiduciarie riconosciute come revisori per i commercianti dall’autorità di vigilanza.
 L’ordinanza10 stabilisce le condizioni del riconoscimento.
+9
+10
+
+6
+
+RS 952.0
+RS 954.11
+
+Borse e commercio di valori mobiliari. LF
+
+954.1
+
 2 I revisori riconosciuti non possono essere essi stessi commercianti.
 3 Il revisore deve essere indipendente dalla direzione e dall’amministrazione del
 
@@ -455,17 +456,6 @@ Obbligo di dichiarazione
 
 terzi azioni di una società con sede in Svizzera, i cui titoli di partecipazione sono
 almeno in parte quotati in una borsa in Svizzera, e la cui partecipazione in tal modo
-
-10
-
-RS 954.11
-
-7
-
-954.1
-
-Credito
-
 supera, raggiunge o scende al di sotto dei limiti del 5, 10, 20, 331/3, 50 e 662/3 per
 cento dei diritti di voto deve informarne la società e la borsa presso la quale i titoli di
 partecipazione sono quotati a prescindere dal fatto che possa esercitare o meno di
@@ -483,6 +473,12 @@ la partecipazione globale del gruppo;
 b.
 
 l’identità dei singoli membri:
+
+7
+
+954.1
+
+Credito
 
 c.
 
@@ -524,13 +520,6 @@ partecipazione sono almeno in parte quotati ad una borsa in Svizzera (società m
 
 società possono stabilire nei loro statuti che l’assuntore non è obbligato a presentare
 un’offerta pubblica d’acquisto ai sensi degli articoli 32 e 52.
-
-8
-
-Borse e commercio di valori mobiliari. LF
-
-954.1
-
 3 Una società può introdurre in qualsiasi momento una disposizione giusta il capo-
 
 verso 2 nei propri statuti, purché questo non costituisca nei confronti degli azionisti
@@ -544,6 +533,23 @@ delle offerte pubbliche di acquisto (commissione)13. Tale commissione è compost
 di rappresentanti specializzati dei commercianti di valori mobiliari, delle società
 quotate e degli investitori. L’organizzazione e la procedura della commissione14
 devono essere sottoposti all’approvazione dell’autorità di vigilanza.
+
+11
+12
+13
+14
+
+8
+
+RS 220
+RU 1997 858
+Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+RU 1997 858
+
+Borse e commercio di valori mobiliari. LF
+
+954.1
+
 2 Le
 
 disposizioni emanate giusta la presente legge dalla commissione15 devono
@@ -583,27 +589,7 @@ revisore riconosciuto dall’autorità di vigilanza o di un commerciante di valo
 2 Il controllore verifica se l’offerta è conforme alla legge e alle disposizioni di ese-
 
 cuzione.
-
-11
-12
-13
-14
-15
-16
-
-RS 220
-RU 1997 858
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
-RU 1997 858
-RU 1997 858
-RU 1997 858
-
-9
-
-954.1
 Art. 26
-
-Credito
 
 Diritto di recesso del venditore
 
@@ -617,6 +603,19 @@ Pubblicazione dell’esito dell’offerta e proroga del termine
 2 Se le condizioni dell’offerta sono adempite, l’offerente deve prorogarne il termine
 
 per i portatori di azioni e altri titoli di partecipazione che non l’hanno ancora accettata.
+
+15
+16
+
+RU 1997 858
+RU 1997 858
+
+9
+
+954.1
+
+Credito
+
 Art. 28
 
 Disposizioni supplementari
@@ -669,13 +668,6 @@ Offerte concorrenti
 1 In caso di offerte concorrenti i portatori di titoli di partecipazione della società
 
 mirata devono potere scegliere liberamente l’offerta.
-
-10
-
-Borse e commercio di valori mobiliari. LF
-
-954.1
-
 2 La commissione emana disposizioni sulle offerte concorrenti e sui loro effetti sulla
 
 prima offerta.
@@ -691,6 +683,13 @@ o meno, della società mirata, oppure di un’altra società i cui titoli di par
 sono offerti in permuta, devono dichiarare alla commissione di ripresa e alle borse
 presso le quali i titoli sono quotati ogni acquisto o vendita di titoli di partecipazione
 di detta società.
+
+10
+
+Borse e commercio di valori mobiliari. LF
+
+954.1
+
 2 I gruppi organizzati su base convenzionale o in altra maniera sottostanno all’ob-
 
 bligo di dichiarazione giusta il capoverso 1 soltanto in quanto gruppi.
@@ -712,9 +711,10 @@ Obbligo di presentare un’offerta
 
 1 Colui che acquista direttamente, indirettamente o d’intesa con terzi titoli di parteci-
 
-pazione che sommati con quelli che già detiene superano il valore limite del 331/3
-per cento dei diritti di voto, esercitabili o meno, di una società mirata deve presentare un’offerta relativa a tutti i titoli di partecipazione di questa società quotati in
-borsa. Nei loro statuti le società mirate possono aumentare questo limite sino al
+pazione che sommati con quelli che già detiene superano il valore limite del
+331/3 per cento dei diritti di voto, esercitabili o meno, di una società mirata deve
+presentare un’offerta relativa a tutti i titoli di partecipazione di questa società quotati
+in borsa. Nei loro statuti le società mirate possono aumentare questo limite sino al
 49 per cento dei diritti di voto.
 2 Ove sia giustificato, l’autorità di vigilanza può concedere deroghe all’obbligo di
 
@@ -733,12 +733,6 @@ diritti di voto della società;
 c.
 
 se il limite è superato soltanto temporaneamente;
-
-11
-
-954.1
-
-Credito
 
 d.
 
@@ -760,6 +754,13 @@ inferiore di oltre il 25 per cento al prezzo più elevato pagato nel corso degli
 dodici mesi dall’offerente per titoli di partecipazione della società.
 5 Se la società ha emesso più categorie di titoli di partecipazione, il rapporto tra i
 prezzi offerti per queste diverse categorie deve essere ragionevole.
+
+11
+
+954.1
+
+Credito
+
 6 L’autorità di vigilanza emana disposizioni sull’obbligo di presentare un’offerta. La
 
 commissione ha diritto di proposta.
@@ -788,18 +789,7 @@ Organizzazione
 L’autorità di vigilanza è la Commissione federale delle banche. Essa è organizzata
 conformemente all’articolo 23 della legge federale dell’8 novembre 193417 sulle
 banche e le casse di risparmio.
-
-17
-
-12
-
-RS 952.0
-
-Borse e commercio di valori mobiliari. LF
-
 Art. 34bis 18
-
-954.1
 
 Collaborazione con altre autorità di vigilanza e con la Banca
 nazionale svizzera
@@ -819,6 +809,20 @@ Compiti
 
 delle sue disposizioni di esecuzione e sorveglia l’osservanza delle prescrizioni legali
 e regolamentari.
+
+17
+18
+
+12
+
+RS 952.0
+Introdotto dal n. II 6 dell’all. alla L del 3 ott. 2003 sulla sulla Banca nazionale,
+in vigore dal 1° mag. 2004 (RS 951.11).
+
+Borse e commercio di valori mobiliari. LF
+
+954.1
+
 2 Le persone e società sottoposte alla vigilanza hanno l’obbligo di fornire all’autorità
 di vigilanza tutte le informazioni e tutti i documenti necessari allo svolgimento dei
 suoi compiti. Questo obbligo incombe parimenti:
@@ -865,17 +869,6 @@ della persona o della società in mora ai sensi del capoverso 2.
 5 In caso di rifiuto di ottemperare ad una decisione esecutoria, l’autorità di vigilanza
 
 può parimenti pubblicarla nel Foglio ufficiale svizzero di commercio oppure portarla
-18
-
-Introdotto dal n. II 6 dell’all. alla L del 3 ott. 2003 sulla sulla Banca nazionale,
-in vigore dal 1° mag. 2004 (RS 951.11).
-
-13
-
-954.1
-
-Credito
-
 in altra maniera alla conoscenza del pubblico. Questo provvedimento deve essere
 comminato.
 6 Se viene a conoscenza di reati, l’autorità di vigilanza ne informa senza indugio le
@@ -895,7 +888,19 @@ obblighi legali o le sue prescrizioni interne.
 società in nome collettivo e delle società in accomandita e la radiazione dal registro
 di commercio delle ditte individuali. L’autorità di vigilanza nomina un liquidatore e
 ne sorveglia l’attività. Nel caso di commercianti che sono parimenti assoggettati alla
-legge dell’8 novembre 193419 sulle banche e le casse di risparmio, l’autorità di vigilanza può rinunciare allo scioglimento, purché l’autorizzazione ad esercitare in
+legge dell’8 novembre 193419 sulle banche e le casse di risparmio, l’autorità di vigi-
+
+19
+
+RS 952.0
+
+13
+
+954.1
+
+Credito
+
+lanza può rinunciare allo scioglimento, purché l’autorizzazione ad esercitare in
 quanto banca non debba essa pure essere ritirata.
 Art. 36a20
 
@@ -922,25 +927,6 @@ Assistenza amministrativa
 
 finanziari le informazioni e i documenti necessari all’esecuzione della presente
 legge.
-
-19
-20
-21
-22
-
-14
-
-RS 952.0
-Introdotto dal n. II 2 della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
-(RU 2004 2767 2776; FF 2002 7175).
-RS 952.0
-Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore dal 1° feb. 2006
-(RU 2006 197 198; FF 2004 5987).
-
-Borse e commercio di valori mobiliari. LF
-
-954.1
-
 2 L’autorità di vigilanza può trasmettere alle autorità estere di vigilanza sui mercati
 
 finanziari informazioni e documenti pertinenti non accessibili al pubblico soltanto
@@ -960,20 +946,37 @@ l’informazione del pubblico su simili procedimenti.
 
 valori mobiliari, è applicabile la legge federale del 20 dicembre 196823 sulla procedura amministrativa, fatti salvi i capoversi 4 e 5.
 4 La procedura amministrativa è eseguita sollecitamente. L’autorità di vigilanza tiene
-conto del principio di proporzionalità. Non è ammessa la trasmissione di
-informazioni concernenti persone manifestamente non implicate.
-5 Il cliente può impugnare entro dieci giorni mediante ricorso di diritto amministrati-
+conto del principio di proporzionalità. Non è ammessa la trasmissione di informazioni concernenti persone manifestamente non implicate.
 
-vo la decisione dell’autorità di vigilanza concernente la trasmissione di informazioni
-alle autorità estere di vigilanza sui mercati finanziari. Le disposizioni di legge sulla
-sospensione dei termini non sono applicabili a detto termine.
+20
+21
+22
+23
+
+14
+
+Introdotto dal n. II 2 della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
+(RU 2004 2767 2776; FF 2002 7175).
+RS 952.0
+Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore dal 1° feb. 2006
+(RU 2006 197 198; FF 2004 5987).
+RS 172.021
+
+Borse e commercio di valori mobiliari. LF
+
+954.1
+
+5 Il cliente può impugnare entro dieci giorni mediante ricorso al Tribunale amministrativo federale la decisione dell’autorità di vigilanza concernente la trasmissione di
+informazioni alle autorità estere di vigilanza sui mercati finanziari. L’articolo 22a
+della legge federale del 20 dicembre 196824 sulla procedura amministrativa non è
+applicabile.25
 6 D’intesa con l’Ufficio federale di giustizia, l’autorità di vigilanza può permettere
 
 che le informazioni trasmesse siano comunicate alle autorità penali per uno scopo
 diverso da quello previsto nel capoverso 2 lettera a, a condizione che l’assistenza
 giudiziaria in materia penale non sia esclusa. La legge federale del 20 dicembre 1968
 sulla procedura amministrativa è applicabile.
-Art. 38a24
+Art. 38a26
 
 Verifiche transfrontiera
 
@@ -989,21 +992,8 @@ svizzere di borse estere e commercianti esteri di valori mobiliari, a condizione
 tali autorità:
 a.
 
-23
-24
-
 siano responsabili, nel quadro del controllo nel Paese d’origine, della vigilanza su base consolidata sulle borse e sui commercianti di valori mobiliari
 sottoposte a verifica;
-
-RS 172.021
-Introdotto dall’allegato alla LF del 22 apr. 1999, in vigore dal 1° ott. 1999
-(RU 1999 2405 2407; FF 1998 3007).
-
-15
-
-954.1
-
-Credito
 
 b.
 
@@ -1029,7 +1019,24 @@ valori mobiliari. Possono essere acquisite segnatamente le informazioni intese a
 chiarire se un commerciante di valori mobiliari, considerando tutto il gruppo:
 a.
 
+24
+25
+
+26
+
 sia organizzato in maniera adeguata;
+
+RS 172.021
+Nuovo testo giusta il n. I 17 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo
+federale (RU 2006 5599; FF 2006 7109).
+Introdotto dall’allegato alla LF del 22 apr. 1999, in vigore dal 1° ott. 1999
+(RU 1999 2405 2407; FF 1998 3007).
+
+15
+
+954.1
+
+Credito
 
 b.
 
@@ -1051,7 +1058,7 @@ adempia in modo corretto gli obblighi di riferire alle autorità di vigilanza.
 4 Se, nell’ambito di verifiche dirette eseguite in Svizzera, le autorità estere di vigi-
 
 lanza sulle borse e sui commercianti di valori mobiliari intendono accedere a informazioni riguardanti singoli clienti di commercianti di valori mobiliari, la Commissione delle banche rileva essa stessa le informazioni e le trasmette alle autorità
-richiedenti. La procedura è retta dalla legge federale del 20 dicembre 196825 sulla
+richiedenti. La procedura è retta dalla legge federale del 20 dicembre 196827 sulla
 procedura amministrativa. Non è ammessa la trasmissione di informazioni concernenti persone che non sono manifestamente coinvolte nell’affare da sottoporre a
 verifica.
 5 L’autorità di vigilanza può accompagnare le autorità estere di vigilanza sulle borse
@@ -1073,27 +1080,27 @@ da un’autorità di vigilanza sulle borse e sui commercianti di valori mobiliar
 7 Le succursali organizzate secondo il diritto svizzero devono fornire alle autorità
 
 estere di vigilanza sulle borse e sui commercianti di valori mobiliari nonché alla
+Commissione delle banche le informazioni necessarie all’esecuzione delle verifiche
+dirette o dell’assistenza amministrativa da parte della Commissione delle banche e
+devono consentire loro l’accesso alle proprie scritture contabili.
 
-25
+Sezione 8:28 ...
+Art. 39
+
+27
+28
 
 16
 
 RS 172.021
+Abrogata dal n. 146 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
 
 Borse e commercio di valori mobiliari. LF
 
 954.1
 
-Commissione delle banche le informazioni necessarie all’esecuzione delle verifiche
-dirette o dell’assistenza amministrativa da parte della Commissione delle banche e
-devono consentire loro l’accesso alle proprie scritture contabili.
-
-Sezione 8: Rimedi giuridici
-Art. 39
-Le decisioni dell’autorità di vigilanza possono essere impugnate direttamente con
-ricorso di diritto amministrativo al Tribunale federale.
-
-Sezione 9: Disposizioni penali
+Sezione 9: Disposizioni penali29
 Art. 40
 
 Esercizio di un’attività senza autorizzazione
@@ -1144,12 +1151,6 @@ b.
 
 fornisce in questo parere indicazioni inveritiere o incomplete (art. 29 cpv. 1).
 
-17
-
-954.1
-
-Credito
-
 Art. 43
 
 Violazione del segreto professionale
@@ -1168,6 +1169,19 @@ tenta di istigare a una simile violazione del segreto professionale.
 2 La violazione del segreto professionale è punibile anche dopo la cessazione del
 
 rapporto di servizio.
+
+29
+
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
+
+17
+
+954.1
+
+Credito
+
 3 Sono fatte salve le disposizioni della legislazione federale e cantonale sull’obbligo
 
 di testimoniare in giudizio e di dare informazioni all’autorità.
@@ -1175,7 +1189,7 @@ Art. 44
 
 Perseguimento penale
 
-1 Le disposizioni del titolo secondo della legge federale del 22 marzo 197426 sul
+1 Le disposizioni del titolo secondo della legge federale del 22 marzo 197430 sul
 
 diritto penale amministrativo si applicano alle infrazioni di cui agli articoli 40, 41 e
 42.
@@ -1192,29 +1206,16 @@ Disposizioni di esecuzione
 Il Consiglio federale emana le disposizioni di esecuzione della presente legge.
 Art. 46
 
-Modificazione del Codice penale
+Modifica del Codice penale
 
-Il Codice penale svizzero27 è completato come segue:
+Il Codice penale svizzero31 è completato come segue:
 Art. 161bis
 ...
-
-26
-27
-
-18
-
-RS 313.0
-RS 311.0. La modificazione qui appresso è inserita nel testo menzionato.
-
-Borse e commercio di valori mobiliari. LF
-
 Art. 47
 
-954.1
+Modifica della legge sulle banche
 
-Modificazione della legge sulle banche
-
-La legge federale dell’8 novembre 193428 sulle banche e le casse di risparmio è
+La legge federale dell’8 novembre 193432 sulle banche e le casse di risparmio è
 modificata come segue:
 Art. 23 cpv. 1, 2, 4 e 5
 ...
@@ -1228,6 +1229,21 @@ borse sono abrogate con l’entrata in vigore della presente legge.
 2 Le disposizioni della legislazione cantonale concernenti il commercio di valori
 
 mobiliari non si applicano più alle borse e ai commercianti che hanno ottenuto l’autorizzazione prevista dalla presente legge.
+
+30
+31
+32
+
+18
+
+RS 313.0
+RS 311.0. La modifica qui appresso è stata inserita nel codice menzionato.
+RS 952.0. Le modifiche qui appresso sono state inserite nalla LF menzionata.
+
+Borse e commercio di valori mobiliari. LF
+
+954.1
+
 3 Le disposizioni della legislazione cantonale concernenti le borse sono abrogate un
 
 anno dopo l’entrata in vigore della presente legge, quelle concernenti i commercianti
@@ -1264,17 +1280,6 @@ Pubblicità delle partecipazioni nelle società quotate
 
 Le persone che all’entrata in vigore della presente legge detengono una partecipazione di almeno il 5 per cento dei diritti di voto di una società anonima con sede in
 Svizzera e i cui titoli di partecipazione sono quotati in borsa devono annunciarla
-
-28
-
-RS 952.0. Le modificazioni qui appresso sono inserite nel testo menzionato.
-
-19
-
-954.1
-
-Credito
-
 entro il termine di tre anni alla società e alle borse presso le quali i titoli di partecipazione sono quotati.
 Art. 52
 
@@ -1290,7 +1295,13 @@ Art. 53
 Obbligo di presentare un’offerta nel caso di società già quotate
 
 Le società già quotate possono inserire nei loro statuti una disposizione giusta l’articolo 22 capoverso 2 entro due anni dall’entrata in vigore della presente legge. L’articolo 22 capoverso 3 non è applicabile.
+
+19
+
+954.1
 Art. 54
+
+Credito
 
 Annullamento dei titoli di partecipazione restanti
 
@@ -1311,15 +1322,18 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° febbraio 199729
-Gli art. 2 lett. e, 20 cpv. 1–4 e 6, 21, 22, 23 cpv. 3–5, 24–27, 29 cpv. 1 e 2, 30 cpv. 1,
-31 cpv. 1–4, 32 cpv. 1–5 e 7, 33, 35 cpv. 2 lett. d ed e, 41 cpv. 1 lett. a e b, nonché cpv. 2, 42 e
-51–54: 1° gennaio 1998.30
+Data dell’entrata in vigore:
+Gli art. 2 lett. e, 20 cpv. 1–4 e 6, 21, 22, 23 cpv. 3–5, 24–27, 29
+cpv. 1 e 2, 30 cpv. 1, 31 cpv. 1–4, 32 cpv. 1–5 e 7, 33, 35 cpv. 2 lett. d
+ed e, 41 cpv. 1 lett. a e b, nonché cpv. 2, 42 e 51–54:
 
-29
-30
+33
+34
 
 20
 
 DCF del 2 dic. 1996 (RU 1997 84).
 Art. 1 dell’O del 13 ago. 1997 (RU 1997 2044).
+
+1° febbraio 199733
+1° gennaio 1998.34
