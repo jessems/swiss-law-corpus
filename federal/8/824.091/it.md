@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2136_2136_2136"
 title: "Ordinanza del 22 maggio 1996 sulla delega a terzi di compiti esecutivi del servizio civile (Ordinanza sulla delega, ODSC)"
 short: "ODSC"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2136_2136_2136/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2136_2136_2136-20040101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2136_2136_2136/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2136_2136_2136-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ del servizio civile
 824.091
 
 (Ordinanza sulla delega, ODSC)
-del 22 maggio 1996 (Stato 22 dicembre 2003)
+del 22 maggio 1996 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 79 della legge del 6 ottobre 19951 sul servizio civile (LSC),
@@ -58,18 +58,17 @@ la decisione in merito a provvedimenti disciplinari (art. 68 LSC);
 
 g.
 
-la presentazione di una denuncia alle autorità penali per violazione di un
-obbligo di servizio ai sensi degli articoli 72 a 76 LSC (art. 78 LSC).
+la presentazione di una denuncia alle autorità penali per violazione di un obbligo di servizio ai sensi degli articoli 72 a 76 LSC (art. 78 LSC).
 
 RU 1996 2136
 1
 RS 824.0
 2
-Abrogata dal n. I dell'O del 5 dic. 2003 (RU 2003 4855).
+Abrogata dal n. I dell’O del 5 dic. 2003 (RU 2003 4855).
 3
-Abrogate dal n. I dell'O del 5 dic. 2003 (RU 2003 4855).
+Abrogate dal n. I dell’O del 5 dic. 2003 (RU 2003 4855).
 4
-Nuovo testo giusta il n. I dell'O del 5 dic. 2003 (RU 2003 4855).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 4855).
 
 1
 
@@ -141,9 +140,9 @@ Estensione delle competenze esecutive
 1 I terzi svolgono sotto la propria responsabilità i compiti loro affidati. Emanano le
 
 decisioni necessarie.
-2 Essi si attengono alle disposizioni della legge federale sulla procedura ammini-
+2 Essi si attengono alle disposizioni della legge federale del 20 dicembre 19688 sulla
 
-strativa8.
+procedura amministrativa.
 5
 6
 7
@@ -151,9 +150,9 @@ strativa8.
 
 2
 
-Abrogato dal n. I dell'O del 5 dic. 2003 (RU 2003 4855).
-Abrogato dal n. I dell'O del 5 dic. 2003 (RU 2003 4855).
-Abrogato dal n. I dell'O del 5 dic. 2003 (RU 2003 4855).
+Abrogato dal n. I dell’O del 5 dic. 2003 (RU 2003 4855).
+Abrogato dal n. I dell’O del 5 dic. 2003 (RU 2003 4855).
+Abrogato dal n. I dell’O del 5 dic. 2003 (RU 2003 4855).
 RS 172.021
 
 Delega a terzi di compiti esecutivi del servizio civile
@@ -161,10 +160,8 @@ Delega a terzi di compiti esecutivi del servizio civile
 824.091
 
 3 L’organo d’esecuzione riceve una copia di ogni decisione.
-4 Le decisioni di terzi possono essere impugnate presso la Commissione di ricorso
+4 ...9
 
-del Dipartimento federale dell’economia9 (Commissione di ricorso). L’organo
-d’esecuzione è legittimato al ricorso.
 Art. 8
 
 Diritto di impartire istruzioni
@@ -199,7 +196,8 @@ Responsabilità
 
 1 Ai danni causati dai terzi o dai loro organi e dipendenti nello svolgimento dei
 
-compiti loro affidati si applicano le disposizioni della legge sulla responsabilità10.
+compiti loro affidati si applicano le disposizioni della legge del 14 marzo 195810
+sulla responsabilità.
 2 I danneggiati notificano le loro richieste all’organo d’esecuzione a destinazione del
 
 Dipartimento federale delle finanze.
@@ -208,25 +206,32 @@ Art. 1211
 Composizione delle vertenze
 
 A richiesta di una Parte contraente, il Dipartimento federale dell’economia decide in
-merito alle vertenze fra i contraenti. La decisione è impugnabile presso la Commissione di ricorso.
+merito alle vertenze fra i contraenti. ...12
+
+9
+
+10
+11
+12
+
+Abrogato dal n. II 89 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
+RS 170.32
+Nuovo testo giusta il n. I dell’O del 5 dic. 2003 (RU 2003 4855).
+Per. abrogato dal n. II 89 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
+del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
+
+3
+
+824.091
 Art. 13
+
+Prestazione di lavoro di pubblico interesse
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° giugno 1996.
 
-9
-10
-11
-
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-RS 170.32
-Nuovo testo giusta il n. I dell'O del 5 dic. 2003 (RU 2003 4855).
-
-3
-
-824.091
-
 4
-
-Prestazione di lavoro di pubblico interesse
