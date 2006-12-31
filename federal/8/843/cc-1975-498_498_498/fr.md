@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498"
 title: "Loi fédérale du 4 octobre 1974 encourageant la construction et l'accession à la propriété de logements (LCAP)"
 short: "LCAP"
 lang: "fr"
-version: "2003-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/498_498_498/20031001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-498_498_498-20031001-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/498_498_498/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-498_498_498-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ encourageant la construction et l’accession
 843
 
 (LCAP)1
-du 4 octobre 1974 (Etat le 2 septembre 2003)
+du 4 octobre 1974 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 34sexies de la constitution fédérale2;3
@@ -51,9 +51,9 @@ la présente loi.
 
 coup de la loi.
 4 Seules s’appliquent aux foyers et maisons de retraite les dispositions de la loi qui
+
 visent à assurer les terrains nécessaires à la construction de logements et à permettre
 leur équipement, ainsi que celles qui concernent la recherche sur le marché du logement, la recherche en matière de construction et la rationalisation de la construction.
-
 RO 1975 498
 1
 Abréviation introduite par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le
@@ -73,10 +73,11 @@ FF 1973 II 663
 
 Habitat
 
-Première partie: Encouragement de la construction de logements
-en général
-Titre premier: Equipement et mise à disposition de terrains pour la
-construction de logements
+Partie 1
+Encouragement de la construction de logements en général
+Titre 1
+Equipement et mise à disposition de terrains pour la construction de
+logements
 Art. 3
 
 Relation avec l’aménagement du territoire et la protection de
@@ -86,8 +87,12 @@ La Confédération encourage l’équipement de terrains à bâtir dans le cadre
 prend, conformément aux dispositions ci-après, des mesures complémentaires en
 vue d’améliorer et d’assurer cet équipement, ainsi que d’acquérir les terrains nécessaires à la construction de logements et peut accorder à ces fins une aide spéciale.5
 
-Chapitre premier: Droit régissant l’équipement
-Section I. Généralités
+Chapitre 1
+Section 1
+
+Droit régissant l’équipement
+Généralités
+
 Art. 4
 
 Définition
@@ -97,8 +102,9 @@ Définition
 des installations d’équipement, en particulier des conduites d’eau et d’énergie et des
 canalisations d’égouts, ainsi que des routes et chemins desservant directement la
 zone à équiper.
-2 L’équipement de raccordement relie les divers biens-fonds aux éléments principaux des installations d’équipement, y compris les routes de quartier et les canalisations publiques.
+2 L’équipement de raccordement relie les divers biens-fonds aux éléments princi-
 
+paux des installations d’équipement, y compris les routes de quartier et les canalisations publiques.
 Art. 5
 
 Obligation d’équiper
@@ -107,18 +113,9 @@ Obligation d’équiper
 
 construction de logements doivent être réalisés par étapes adéquates, compte tenu
 des besoins, dans un délai maximum de dix à quinze ans.
-2 Le droit cantonal désigne les collectivités de droit public responsables de l’équi-
-
-pement. Il peut reporter sur les propriétaires l’obligation de procéder au raccordement; dans ce cas, il doit prévoir l’exécution subsidiaire par les collectivités de droit
+2 Le droit cantonal désigne les collectivités de droit public responsables de l’équipement. Il peut reporter sur les propriétaires l’obligation de procéder au raccordement; dans ce cas, il doit prévoir l’exécution subsidiaire par les collectivités de droit
 public.
-Art. 6
 
-Contributions d’équipement
-
-1 Les collectivités de droit public compétentes selon le droit cantonal perçoivent
-
-auprès des propriétaires fonciers des contributions équitables aux frais d’équipement
-général. Ces contributions sont exigibles à bref délai après l’achèvement des installations d’équipement.
 5
 
 2
@@ -126,18 +123,28 @@ général. Ces contributions sont exigibles à bref délai après l’achèvemen
 Nouvelle teneur de la 2e phrase selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les
 subventions, en vigueur depuis le 1er avril 1991 (RS 616.1).
 
-Construction et accession à la propriété de logements - LF
+Construction et accession à la propriété de logements – LF
+
+Art. 6
 
 843
 
+Contributions d’équipement
+
+1 Les collectivités de droit public compétentes selon le droit cantonal perçoivent
+
+auprès des propriétaires fonciers des contributions équitables aux frais d’équipement
+général. Ces contributions sont exigibles à bref délai après l’achèvement des installations d’équipement.
 2 Les frais de raccordement doivent être reportés entièrement ou en majeure partie
+
 sur les propriétaires fonciers.
 3 Le Conseil fédéral édicte des dispositions-cadres sur les contributions exigibles,
 
 notamment en ce qui concerne leur montant et leur échéance. Il tient compte des cas
 de rigueur et des circonstances particulières.
 
-Section 2. Regroupement de terrains à bâtir et rectification de limites
+Section 2
+Regroupement de terrains à bâtir et rectification de limites
 Art. 7
 
 Principe
@@ -156,8 +163,8 @@ Regroupement pour l’équipement et regroupement de restructuration
 des autorités cantonales compétentes ou de la majorité des propriétaires fonciers
 intéressés auxquels appartient plus de la moitié du périmètre touché.
 2 Les cantons peuvent accorder aux communes la faculté d’ordonner d’office le
-regroupement; ils peuvent également alléger les conditions auxquelles est subordonnée la décision des propriétaires fonciers sur l’introduction du regroupement.
 
+regroupement; ils peuvent également alléger les conditions auxquelles est subordonnée la décision des propriétaires fonciers sur l’introduction du regroupement.
 Art. 9
 
 Obligation de construire
@@ -177,16 +184,15 @@ Rectification de limites
 
 celles est rendue difficile ou impossible par un tracé défavorable des limites, les
 propriétaires intéressés peuvent exiger que les propriétaires des fonds adjacents concourent à l’amélioration de ces limites.
-2 Dans le cadre d’une telle rectification de limites, l’échange de terrain dans la
-mesure strictement nécessaire et la cession de 3 ares de terrain au plus peuvent être
-exigés s’il est possible ainsi d’améliorer considérablement les conditions d’implantation des bâtiments et que l’échange ou la cession apparaisse supportable pour le propriétaire.
-
 3
 
 843
 
 Habitat
 
+2 Dans le cadre d’une telle rectification de limites, l’échange de terrain dans la
+mesure strictement nécessaire et la cession de 3 ares de terrain au plus peuvent être
+exigés s’il est possible ainsi d’améliorer considérablement les conditions d’implantation des bâtiments et que l’échange ou la cession apparaisse supportable pour le propriétaire.
 3 Les cantons peuvent ordonner d’office des rectifications de limites. Ils peuvent
 déléguer cette compétence aux communes.
 
@@ -203,26 +209,27 @@ réglemente les voies de droit.
 
 regroupements de terrains à bâtir et les rectifications de limites selon les art. 8 à 10.
 
-Chapitre deuxième: Aide en matière d’équipement
-Section I. Nature de l’aide
+Chapitre 2
+Section 1
+
+Aide en matière d’équipement
+Nature de l’aide
+
 Art. 12
 La Confédération peut procurer aux collectivités de droit public ainsi qu’à des maîtres d’ouvrage et à des organisations s’occupant de la construction de logements, des
 prêts pour l’équipement de terrains destinés à ces fins; elle peut également se porter
 caution à cette fin.6 Lorsqu’un resserrement du marché des capitaux rend le financement difficile, elle peut aussi accorder elle-même des prêts.
 
-Section 2. Etendue de l’aide
+Section 2
+
+Etendue de l’aide
+
 Art. 13
 1 L’aide fédérale s’étend aux frais d’équipement général.
 2 Il n’est accordé d’aide fédérale pour les frais de raccordement que dans la mesure
+
 où le terrain à équiper a été acquis avec l’aide des pouvoirs publics en vue de la
 construction de logements à prix réduit.
-
-Section 3. Conditions et charges
-Art. 14
-
-Aménagement du territoire
-
-Les installations d’équipement pour l’établissement desquelles l’aide de la Confédération est sollicitée doivent être conformes aux plans directeurs et aux plans d’affectation.
 
 6
 
@@ -231,11 +238,20 @@ Les installations d’équipement pour l’établissement desquelles l’aide de
 Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions,
 en vigueur depuis le 1er avril 1991 (RS 616.1).
 
-Construction et accession à la propriété de logements - LF
+Construction et accession à la propriété de logements – LF
 
-Art. 15
+Section 3
+
+Conditions et charges
+
+Art. 14
+
+Aménagement du territoire
 
 843
+
+Les installations d’équipement pour l’établissement desquelles l’aide de la Confédération est sollicitée doivent être conformes aux plans directeurs et aux plans d’affectation.
+Art. 15
 
 Paiement de la contribution
 
@@ -251,13 +267,15 @@ Conditions et charges applicables aux cas particuliers
 fédérale, fixer des conditions et des charges telles qu’un aménagement adéquat des
 terrains, ainsi que des mesures garantissant que le raccordement et la construction
 auront lieu dans un délai convenable.
-2 Les installations d’équipement qui sont conformes
+2 Les installations d’équipement qui sont conformes aux aménagements local et
 
-aux aménagements local et
 régional ayant un caractère exécutoire sont considérées comme adéquates au sens de
 l’al. 1.
 
-Section 4. Prêts
+Section 4
+
+Prêts
+
 Art. 17
 
 Montant
@@ -276,15 +294,10 @@ Amortissement et intérêts
 
 de vingt-cinq ans à compter du versement.
 2 Les prêts peuvent être accordés à des taux d’intérêt plus favorables que les taux
+
 usuels pratiqués sur le marché; il est possible de renoncer à l’amortissement pendant
 les premières années.
 3 Le Conseil fédéral règle le détail.
-
-Art. 19
-
-Prêts de tiers et cautionnements
-
-Les prêts procurés et cautionnés par la Confédération sont assimilés, en ce qui concerne le service des intérêts et l’amortissement, aux prêts qu’elle accorde directement. Une différence de taux d’intérêt est, le cas échéant, prise en charge par la Confédération. Au besoin, elle fait l’avance des versements d’amortissement.
 
 5
 
@@ -292,6 +305,11 @@ Les prêts procurés et cautionnés par la Confédération sont assimilés, en c
 
 Habitat
 
+Art. 19
+
+Prêts de tiers et cautionnements
+
+Les prêts procurés et cautionnés par la Confédération sont assimilés, en ce qui concerne le service des intérêts et l’amortissement, aux prêts qu’elle accorde directement. Une différence de taux d’intérêt est, le cas échéant, prise en charge par la Confédération. Au besoin, elle fait l’avance des versements d’amortissement.
 Art. 20
 
 Règles de sûreté
@@ -300,7 +318,10 @@ En cas d’inobservation des conditions générales ou des conditions et charges
 usuel pratiqué sur le marché. La différence d’intérêt qui résulte d’un taux plus avantageux obtenu sans droit doit être remboursée. L’office fédéral compétent peut en
 outre réduire la durée des prêts ou en ordonner le remboursement total ou partiel.
 
-Chapitre troisième: Acquisition de réserves de terrain
+Chapitre 3
+
+Acquisition de réserves de terrain
+
 Art. 217
 
 Généralités
@@ -315,8 +336,11 @@ Nature et étendue de l’encouragement
 maîtres d’ouvrage et à des organisations s’occupant de la construction de logements
 d’utilité publique des prêts destinés à l’acquisition de réserves de terrain; elle peut
 également se porter caution à cette fin.8 Lorsqu’un resserrement du marché des capitaux rend le financement difficile, elle peut aussi accorder elle-même des prêts.
-2 Les prêts peuvent également comprendre les intérêts des frais d’acquisition de terrain.
+2 Les prêts peuvent également comprendre les intérêts des frais d’acquisition de ter-
+
+rain.
 3 Les prêts s’élèvent en règle générale à 50 % de tous les frais d’acquisition de
+
 terrain et doivent être garantis par gage immobilier. Les limitations légales des
 investissements ne sont pas applicables.
 4 Le Conseil fédéral arrête les conditions générales dont dépend l’octroi de l’aide et
@@ -334,6 +358,15 @@ accordée pour le paiement de la rente du droit de superficie, à condition:
 
 6
 
+Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions,
+en vigueur depuis le 1er avril 1991 (RS 616.1).
+Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions,
+en vigueur depuis le 1er avril 1991 (RS 616.1).
+
+Construction et accession à la propriété de logements – LF
+
+843
+
 –
 
 que ce droit soit concédé par une collectivité de droit public ou par une institution d’utilité publique,
@@ -348,16 +381,8 @@ que les conditions pour l’achat du terrain et
 
 qu’il soit assuré que la construction a lieu, en règle générale, dans un délai
 maximum de cinq ans.
-Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions,
-en vigueur depuis le 1er avril 1991 (RS 616.1).
-Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions,
-en vigueur depuis le 1er avril 1991 (RS 616.1).
-
-Construction et accession à la propriété de logements - LF
 
 Art. 24
-
-843
 
 Mesures de sûreté
 
@@ -372,6 +397,7 @@ besoin de logements, la Confédération peut, au lieu d’user de son droit d’
 exiger le remboursement du prêt et des intérêts. Le droit d’emption peut être exercé
 pendant quinze ans à partir de la date de l’octroi de l’aide fédérale.
 3 Les droits de préemption et d’emption s’exercent au prix de revient majoré de la
+
 plus-value du capital propre; le Conseil fédéral règle le calcul de la plus-value.
 4 Les droits de préemption et d’emption doivent être mentionnés au registre foncier
 
@@ -380,12 +406,20 @@ aux communes ainsi qu’aux organisations et maîtres d’ouvrage s’occupant d
 construction de logements d’utilité publique. L’office fédéral compétent peut renoncer au droit d’emption aux conditions fixées par les dispositions d’exécution.
 5 Les présentes dispositions s’appliquent par analogie au droit de superficie.
 6 L’accord de la Confédération est nécessaire pour que les biens-fonds acquis avec
+
 son aide puissent être grevés de gages immobiliers.
 7 Le Conseil fédéral règle au surplus le détail.
 
-Titre deuxième: Etude du marché, recherche et rationalisation dans le
-secteur de la construction de logements
-Chapitre premier: Etude du marché dans le domaine du logement
+7
+
+843
+
+Habitat
+
+Titre 2
+Etude du marché, recherche et rationalisation dans le secteur de la
+construction de logements
+Chapitre 1 Etude du marché dans le domaine du logement
 Art. 25
 
 Principe
@@ -395,17 +429,6 @@ Principe
 ment.9 Celles-ci doivent en particulier permettre d’obtenir une meilleure vue d’ensemble sur les conditions du marché, déterminer les tendances de l’offre et de la
 demande et préciser les besoins de logements.
 2 La Confédération coordonne les travaux de recherche et les enquêtes statistiques.
-
-9
-
-Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions,
-en vigueur depuis le 1er avril 1991 (RS 616.1).
-
-7
-
-843
-
-Habitat
 
 Art. 26
 
@@ -421,33 +444,23 @@ Obligation de fournir des renseignements
 Chacun est tenu de mettre à disposition les données nécessaires pour les recherches
 et enquêtes prévues à l’art. 25. Le secret d’affaires est sauvegardé.
 
-Chapitre deuxième: Recherche et rationalisation en matière
-de construction
-Section I. Principe
+Chapitre 2
+Recherche et rationalisation en matière de construction
+Section 1
+Principe
 Art. 28
-1 La Confédération peut encourager, principalement dans l’intérêt d’une rationalisation de la construction, les travaux de recherche et de développement dans le
-domaine de la construction.10 Elle coordonne les travaux de recherche et de développement et veille à la diffusion des résultats dont elle dispose.
-2 La Confédération
+1 La Confédération peut encourager, principalement dans l’intérêt d’une rationalisa-
 
-peut encourager la normalisation et la standardisation de la
+tion de la construction, les travaux de recherche et de développement dans le domaine de la construction.10 Elle coordonne les travaux de recherche et de développement et veille à la diffusion des résultats dont elle dispose.
+2 La
+
+Confédération peut encourager la normalisation et la standardisation de la
 construction et des éléments de construction.11
+
 3 La Confédération peut encourager l’application de procédés de construction et de
 
 méthodes de travail rationnels.
-
-Section 2. Exécution
-Art. 29
-
-Encouragement en général
-
-1 La Confédération établit des plans de recherche et de développement et fixe des
-
-ordres de priorité.
-2 Pour accorder son encouragement, la Confédération confie des mandats de recher-
-
-che et de développement à des institutions publiques ou privées qualifiées et à des
-experts ou participe financièrement à des travaux de tiers.
-
+9
 10
 11
 
@@ -457,12 +470,29 @@ Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les s
 en vigueur depuis le 1er avril 1991 (RS 616.1).
 Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions,
 en vigueur depuis le 1er avril 1991 (RS 616.1).
+Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions,
+en vigueur depuis le 1er avril 1991 (RS 616.1).
 
-Construction et accession à la propriété de logements - LF
+Construction et accession à la propriété de logements – LF
 
-Art. 30
+Section 2
+
+Exécution
+
+Art. 29
+
+Encouragement en général
 
 843
+
+1 La Confédération établit des plans de recherche et de développement et fixe des
+
+ordres de priorité.
+2 Pour accorder son encouragement, la Confédération confie des mandats de recher-
+
+che et de développement à des institutions publiques ou privées qualifiées et à des
+experts ou participe financièrement à des travaux de tiers.
+Art. 30
 
 Etendue de la participation
 
@@ -475,10 +505,14 @@ Directives relatives à la rationalisation de la construction
 
 1 Le Conseil fédéral établit des directives sur la rationalisation de la construction.
 2 Il tient compte de l’état le plus récent de la recherche, des particularités régionales,
+
 de la conservation des lieux et des paysages, ainsi que des divers modes de vie de la
 population.
 
-Section 3. Prescriptions sur la construction
+Section 3
+
+Prescriptions sur la construction
+
 Art. 32
 1 Le Conseil fédéral édicte, si nécessaire, des prescriptions sur la rationalisation de la
 
@@ -486,7 +520,10 @@ construction.
 2 L’art. 31, al. 2 s’applique par analogie.
 3 Les cantons et les organisations intéressées seront préalablement entendus.
 
-Titre troisième: Mise à disposition de capitaux
+Titre 3
+
+Mise à disposition de capitaux
+
 Art. 33
 
 Principe
@@ -500,9 +537,6 @@ Exécution
 1 Les prêts sont mis à la disposition d’instituts de financement ou de collectivités de
 
 droit public; ils doivent porter intérêt aux taux usuels sur le marché.
-2 Le Conseil fédéral règle la durée et les délais d’amortissement des prêts en tenant
-compte des conditions du marché.
-3 Il règle les conditions auxquelles les fonds doivent être remis aux requérants.
 
 9
 
@@ -510,11 +544,19 @@ compte des conditions du marché.
 
 Habitat
 
-Deuxième partie: Mesures spéciales destinées à abaisser les loyers
-(construction de logements d’utilité publique)
-Titre premier: Principe
+2 Le Conseil fédéral règle la durée et les délais d’amortissement des prêts en tenant
+
+compte des conditions du marché.
+3 Il règle les conditions auxquelles les fonds doivent être remis aux requérants.
+
+Partie 2
+Mesures spéciales destinées à abaisser les loyers (construction de logements d’utilité publique)
+Titre 1
+Principe
 Art. 35
-1 Conformément aux dispositions ci-après, la Confédération soutient par des mesures spécifiques la construction de logements à loyer particulièrement avantageux.
+1 Conformément aux dispositions ci-après, la Confédération soutient par des mesu-
+
+res spécifiques la construction de logements à loyer particulièrement avantageux.
 2 Ces mesures comprennent:
 
 a.
@@ -539,7 +581,10 @@ personnel soignant nécessaire, ainsi que de logements destinés à des personne
 
 l’aide fédérale sera proportionné aux besoins du marché ainsi qu’aux fonds disponibles.
 
-Titre deuxième: Abaissement de base
+Titre 2
+
+Abaissement de base
+
 Art. 36
 
 Financement
@@ -555,23 +600,23 @@ Avances
 
 de l’abaissement de base, la Confédération offre des avances remboursables, portant
 intérêt et garanties par des gages immobiliers.
-2 Les charges du propriétaire sont constituées par les intérêts des capitaux propres et
-
-étrangers investis, les frais d’entretien et d’administration et les prestations permettant l’amortissement des dettes hypothécaires en vingt-cinq ans à 60 % du coût de
-revient.
-
 10
 
-Construction et accession à la propriété de logements - LF
+Construction et accession à la propriété de logements – LF
 
 843
 
-3 L’abaissement de base doit assurer un loyer permettant, compte tenu de l’augmentation annuelle du loyer, de couvrir pendant vingt-cinq ans les charges du propriétaire au sens de l’al. 2. Les charges du propriétaire qui ne sont pas mentionnées à
+2 Les charges du propriétaire sont constituées par les intérêts des capitaux propres et
+étrangers investis, les frais d’entretien et d’administration et les prestations permettant l’amortissement des dettes hypothécaires en vingt-cinq ans à 60 % du coût de
+revient.
+3 L’abaissement de base doit assurer un loyer permettant, compte tenu de l’augmen-
+
+tation annuelle du loyer, de couvrir pendant vingt-cinq ans les charges du propriétaire au sens de l’al. 2. Les charges du propriétaire qui ne sont pas mentionnées à
 l’al, 2 sont considérées comme frais accessoires.
 4 Les avances doivent au maximum porter intérêt au taux usuel de l’hypothèque de
+
 deuxième rang. En cas de remboursement des avances ou de paiement des intérêts
 hors délai, des intérêts de retard au taux usuel du marché sont facturés en sus.12
-
 Art. 38
 
 Frais d’entretien et d’administration, frais accessoires
@@ -580,6 +625,7 @@ Frais d’entretien et d’administration, frais accessoires
 
 coûts.
 2 Les frais accessoires peuvent être comptés séparément aux locataires, selon les
+
 dépenses faites. Il s’agit en particulier du chauffage et de l’eau chaude, de la consommation de courant, des frais de concierge et d’entretien des jardins ainsi que des
 contributions publiques telles que les impôts réels, les frais d’éclairage des routes,
 les primes d’assurance des bâtiments, les taxes d’enlèvement d’ordures, les droits
@@ -603,21 +649,14 @@ des avances supplémentaires ou, lorsque les circonstances le justifient, des ve
 découlant du plan de financement et d’amortissement. Le remboursement des avances peut, au besoin, être différé.
 2 Les avances et les intérêts encore dus après 30 ans sont remis par la Confédération:
 
-12
-13
-
 a.
+
+12
 
 si, jusqu’à ce terme, ils ne sont pas devenus exigibles selon le plan de financement et d’amortissement, et
 
-b.
-
-à condition que les tranches exigibles d’avances et d’intérêts soient remboursées.13
-
 Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 15 mars 2000
 (RO 2000 618 619; FF 1999 3054).
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er oct. 2003 (RO 2003 3098 3099; FF 2002 2649).
 
 11
 
@@ -625,9 +664,11 @@ Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
 
 Habitat
 
-2bis Une remise avant l’expiration de la période de 30 ans est possible si les condi-
+b.
 
-tions du marché l’exigent et que des pertes au titre des cautionnements ou des engagements peuvent être réduites ou évitées, ou en cas de réalisation forcée de biens
+à condition que les tranches exigibles d’avances et d’intérêts soient remboursées.13
+
+2bis Une remise avant l’expiration de la période de 30 ans est possible si les conditions du marché l’exigent et que des pertes au titre des cautionnements ou des engagements peuvent être réduites ou évitées, ou en cas de réalisation forcée de biens
 immobiliers.14
 3 Le Conseil fédéral règle le détail.
 
@@ -642,11 +683,16 @@ prix de vente correspondant à celui auquel elle pourrait acquérir l’immeuble
 logement en usant de son droit légal d’emption et de préemption selon l’art. 50, al. 2.
 Le montant du capital propre imputable est augmenté du montant des intérêts différés de ce capital.
 
-Titre troisième: Abaissement supplémentaire des loyers
+Titre 3
+
+Abaissement supplémentaire des loyers
+
 Art. 42
 1 L’abaissement supplémentaire des loyers consiste en des avances annuelles à fonds
+
 perdu de la Confédération dont le montant reste le même.
 2 Il suppose un abaissement de base. L’abaissement supplémentaire peut aussi être
+
 accordé à des propriétaires qui remplissent toutes les conditions de l’abaissement de
 base mais ont renoncé à demander à être mis au bénéfice du financement complémentaire.
 3 Les logements construits ou rénovés à l’aide de l’abaissement supplémentaire ne
@@ -655,27 +701,32 @@ peuvent être loués qu’à des personnes dont les revenus ne dépassent pas le
 fixées par le Conseil fédéral.
 4 Le Conseil fédéral fixe les autres conditions de l’abaissement supplémentaire.
 
-Titre quatrième: Autres dispositions
-Art. 43
-
-Rénovation de logements
-
-Le Conseil fédéral règle les conditions auxquelles la Confédération accorde une aide
-pour la rénovation de logements. Le coût global ne doit pas être supérieur au coût de
-nouveaux logements comparables.
-
+13
 14
 
 12
 
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er oct. 2003 (RO 2003 3098 3099; FF 2002 2649).
 Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le
 1er oct. 2003 (RO 2003 3098 3099; FF 2002 2649).
 
-Construction et accession à la propriété de logements - LF
+Construction et accession à la propriété de logements – LF
 
-Art. 44
+Titre 4
+
+Autres dispositions
+
+Art. 43
+
+Rénovation de logements
 
 843
+
+Le Conseil fédéral règle les conditions auxquelles la Confédération accorde une aide
+pour la rénovation de logements. Le coût global ne doit pas être supérieur au coût de
+nouveaux logements comparables.
+Art. 44
 
 Exigences relatives aux projets de construction
 
@@ -710,13 +761,6 @@ période de 15 ans. La condition en est que, à cette date, plus aucun ménage n
 droit à l’abaissement supplémentaire II en vertu de l’ordonnance du 30 novembre
 1981 relative à la loi encourageant la construction et l’accession à la propriété de
 logements16, que les avances et les intérêts soient remboursés et que la Confédération soit libérée en tant que caution.17
-2 Pour empêcher que ces logements ne soient utilisés à d’autres fins, la Confédéra-
-
-tion jouit, jusqu’au remboursement complet de ses avances et des intérêts, mais au
-moins pendant vingt-cinq ans, ou jusqu’à la remise des avances et intérêts (art. 40),
-d’un droit légal d’emption et de préemption au prix de revient.
-3 L’interdiction de changement d’affectation ainsi que le droit d’emption et de préemption qui lui sont liés doivent être mentionnés au registre foncier comme restrictions de droit public à la propriété.
-
 15
 16
 17
@@ -733,14 +777,23 @@ RS 843.1
 
 Habitat
 
+2 Pour empêcher que ces logements ne soient utilisés à d’autres fins, la Confédéra-
+
+tion jouit, jusqu’au remboursement complet de ses avances et des intérêts, mais au
+moins pendant vingt-cinq ans, ou jusqu’à la remise des avances et intérêts (art. 40),
+d’un droit légal d’emption et de préemption au prix de revient.
+3 L’interdiction de changement d’affectation ainsi que le droit d’emption et de pré-
+
+emption qui lui sont liés doivent être mentionnés au registre foncier comme restrictions de droit public à la propriété.
 4 Les droits d’emption et de préemption peuvent être cédés aux cantons, aux com-
 
 munes ainsi qu’à des organisations et maîtres d’ouvrage s’occupant de la construction de logements d’utilité publique. L’office fédéral compétent peut renoncer au
 droit d’emption aux conditions fixées par les dispositions d’exécution.
 5 Au surplus, le Conseil fédéral règle le détail.
 
-Troisième partie: Encouragement de l’accession à la propriété
-d’appartements et de maisons familiales
+Partie 3
+Encouragement de l’accession à la propriété d’appartements et de
+maisons familiales
 Art. 47
 
 Principe
@@ -751,6 +804,7 @@ maisons familiales destinés aux besoins propres de personnes physiques qui, fau
 de fortune personnelle ou de revenus suffisants, ne sont pas en mesure d’investir les
 fonds propres nécessaires.18
 2 L’encouragement s’étend à d’autres droits réels ou personnels qui confèrent des
+
 prétentions semblables à celles qui découlent du droit de propriété, ainsi qu’à la propriété collective.
 3 Il est subordonné à la condition que le propriétaire garantisse le service des intérêts
 
@@ -765,7 +819,19 @@ prêts et avances en appliquant par analogie les art. 35 à 39, 43, 44 et 46 de 
 2 La Confédération peut en outre faire des versements supplémentaires à fonds perdu
 
 en appliquant par analogie l’art. 42.
+
+18
+
+14
+
+Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions,
+en vigueur depuis le 1er avril 1991 (RS 616.1).
+
+Construction et accession à la propriété de logements – LF
+
 Art. 49
+
+843
 
 Conversion de logements
 
@@ -780,50 +846,50 @@ que des appartements en propriété pour lesquels les avances en vue de l’abai
 de base n’ont pas encore été entièrement remboursées soient convertis en logements
 à louer dont les loyers sont réduits par l’abaissement de base au sens de l’art. 35,
 al. 2, let. a.
-
-18
-
-14
-
-Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions,
-en vigueur depuis le 1er avril 1991 (RS 616.1).
-
-Construction et accession à la propriété de logements - LF
-
 Art. 50
-
-843
 
 Garantie
 
 1 Pendant la durée de l’aide fédérale, mais au minimum pendant vingt-cinq ans, les
 
 appartements et maisons familiales en propriété, acquis avec l’aide de la Confédération, ne peuvent être soustraits à leur affectation ou vendus avec bénéfice sans l’accord de celle-ci.
-2 Pour garantir l’interdiction de changement d’affectation et d’aliénation, la Confédération jouit, pendant toute sa durée, d’un droit légal d’emption et de préemption au
+2 Pour garantir l’interdiction de changement d’affectation et d’aliénation, la Confé-
+
+dération jouit, pendant toute sa durée, d’un droit légal d’emption et de préemption au
 prix de revient majoré de la plus-value du capital propre; le Conseil fédéral règle le
 calcul de la plus-value. Les droits légaux d’emption et de préemption peuvent être
 cédés aux cantons, aux communes ainsi qu’aux organisations et maîtres d’ouvrage
 s’occupant de la construction de logements d’utilité publique.
-3 L’interdiction de changement d’affectation et d’aliénation ainsi que les droits
+3 L’interdiction
+
+de changement d’affectation et d’aliénation ainsi que les droits
 d’emption et de préemption qui lui sont liés doivent être mentionnés pendant toute
 leur durée au registre foncier comme restrictions de droit public à la propriété.
+
 4 Au surplus, le Conseil fédéral règle le détail. En particulier, il définit les conditions
 
 auxquelles est donné le consentement à l’aliénation de gré à gré.
 
-Quatrième partie: Mesures d’encouragement en faveur des maîtres
-d’ouvrage et des organisations s’occupant de la construction de
-logements d’utilité publique
+Partie 4
+Mesures d’encouragement en faveur des maîtres d’ouvrage et des
+organisations s’occupant de la construction de logements
+d’utilité publique
 Art. 51
 
 Généralités
 
-1 La Confédération
+1 La Confédération peut encourager l’activité de maîtres d’ouvrage et d’organi-
 
-peut encourager l’activité de maîtres d’ouvrage et d’organisations s’occupant de la construction de logements d’utilité publique, en particulier
+sations s’occupant de la construction de logements d’utilité publique, en particulier
 en leur accordant des cautionnements ou des prêts ou en prenant des participations à
 leur capital.
 2 Elle peut créer des organisations à cette fin.
+
+15
+
+843
+
+Habitat
 
 Art. 52
 
@@ -833,7 +899,10 @@ L’encouragement n’est accordé que si les maîtres d’ouvrage et les organi
 répondent aux exigences minimales que le Conseil fédéral fixera en ce qui concerne
 l’affectation des logements et la garantie de son maintien, la gestion et les statuts.
 
-Cinquième partie: Prescriptions diverses
+Partie 5
+
+Prescriptions diverses
+
 Art. 53
 
 Mise à disposition des fonds nécessaires
@@ -841,17 +910,6 @@ Mise à disposition des fonds nécessaires
 1 L’Assemblée fédérale vote, à la charge du compte financier, les crédits d’engage-
 
 ment pluriannuels destinés à assurer les moyens nécessaires.19
-19
-
-Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions,
-en vigueur depuis le 1er avril 1991 (RS 616.1).
-
-15
-
-843
-
-Habitat
-
 2 Le
 
 Conseil fédéral fixe les limites dans lesquelles sont mis à disposition les
@@ -888,7 +946,24 @@ seil fédéral et représentant les cantons ainsi que l’économie, la science,
 et les bailleurs.
 4 Le secrétariat de la commission est assuré par l’office fédéral.
 
+19
+20
+21
+
+16
+
+Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions,
+en vigueur depuis le 1er avril 1991 (RS 616.1).
+Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 15 mars 2000
+(RO 2000 618 619; FF 1999 3054).
+Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 15 mars 2000
+(RO 2000 618 619; FF 1999 3054).
+
+Construction et accession à la propriété de logements – LF
+
 Art. 56
+
+843
 
 Compétence et procédure pour les demandes de crédit
 
@@ -904,22 +979,7 @@ contrat de droit public en la forme écrite.
 3 Le Conseil fédéral règle les conditions auxquelles des compétences peuvent être
 
 déléguées à des tiers.
-
-20
-21
-
-16
-
-Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 15 mars 2000
-(RO 2000 618 619; FF 1999 3054).
-Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 15 mars 2000
-(RO 2000 618 619; FF 1999 3054).
-
-Construction et accession à la propriété de logements - LF
-
 Art. 57
-
-843
 
 Compétence et procédure pour les demandes de subvention fédérale
 
@@ -927,9 +987,12 @@ Compétence et procédure pour les demandes de subvention fédérale
 
 décide après avoir déterminé si les conditions sont remplies et examiné les possibilités financières.
 2 Le requérant doit faire savoir à l’office fédéral par écrit et dans les trente jours dès
+
 l’entrée en force de l’assurance de subventionnement s’il accepte les obligations
 liées à cette assurance. L’acceptation ne peut être assortie d’aucune réserve.
-3 Lorsque le requérant accepte les obligations liées à l’assurance de subventionnement, il naît un rapport contractuel de droit public conforme à la décision de l’office
+3 Lorsque le requérant accepte les obligations liées à l’assurance de subventionne-
+
+ment, il naît un rapport contractuel de droit public conforme à la décision de l’office
 fédéral.
 4 La décision de l’office fédéral tombe si le requérant n’accepte pas en temps voulu
 
@@ -943,34 +1006,18 @@ Droit à l’aide fédérale
 Un droit à l’aide fédérale ne prend naissance qu’avec l’entrée en force de la décision
 assurant cette aide.
 Art. 5922
-
-Voies de recours
-
-Les décisions de l’office fédéral peuvent être déférées à la commission de recours
-DFE23; les décisions de cette dernière sont définitives, dans la mesure où le recours
-de droit administratif devant le Tribunal fédéral n’est pas ouvert.
 Art. 60
 
 Règles supplétives
 
-Les dispositions de droit civil (CC24 et CO25 s’appliquent à titre supplétif aux questions laissées ouvertes par la présente loi ou ses dispositions d’exécution en ce qui
+Les dispositions de droit civil (CC23 et CO24 s’appliquent à titre supplétif aux questions laissées ouvertes par la présente loi ou ses dispositions d’exécution en ce qui
 concerne la réglementation des rapports de droit entre la Confédération, les requérants et des tiers, tels que prêts, cautionnements et constitutions de gage.
-
-Sixième partie: Dispositions finales
-Art. 61
-
-Mentions au registre foncier
-
-Les mentions au registre foncier que prévoit la présente loi sont exemptes de taxes.
-
 22
 23
 24
-25
 
-Nouvelle teneur selon le ch. 41 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
-1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-Nouvelle abréviation selon l’ACF du 19 déc. 1997 (non publié).
+Abrogé par le ch. 117 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 RS 210
 RS 220
 
@@ -980,6 +1027,15 @@ RS 220
 
 Habitat
 
+Partie 6
+
+Dispositions finales
+
+Art. 61
+
+Mentions au registre foncier
+
+Les mentions au registre foncier que prévoit la présente loi sont exemptes de taxes.
 Art. 62
 
 Obligation de donner des renseignements
@@ -989,12 +1045,15 @@ Obligation de donner des renseignements
 autorités fédérales et cantonales chargées de son exécution tous renseignements
 requis par les mesures d’aide fédérale et doit, sur demande, permettre l’examen de
 ses livres, comptes et autres documents.
-2 Sont soumis à la même obligation les personnes, organes ou représentants d’entreprises qui s’occupent de la planification, du financement, de l’exécution ou de l’administration de travaux d’équipement et de construction de logements.
-3 En cas de violation de l’obligation de donner des renseignements, l’administration
-compétente peut refuser de garantir ou d’acquitter l’aide fédérale ou exiger le remboursement des prestations déjà faites.
-4 L’application de l’art. 292 du code pénal suisse26 est réservée.
+2 Sont soumis à la même obligation les personnes, organes ou représentants d’entre-
 
-Art. 62a27
+prises qui s’occupent de la planification, du financement, de l’exécution ou de l’administration de travaux d’équipement et de construction de logements.
+3 En cas de violation de l’obligation de donner des renseignements, l’administration
+
+compétente peut refuser de garantir ou d’acquitter l’aide fédérale ou exiger le remboursement des prestations déjà faites.
+4 L’application de l’art. 292 du code pénal suisse25 est réservée.
+
+Art. 62a26
 
 Traitement des données
 
@@ -1014,7 +1073,22 @@ dues accessibles au moyen d’une procédure d’appel.
 responsabilité du traitement des données, les catégories de données à saisir, leur
 durée de conservation, l’accès aux données, les autorisations de traitement et la
 sécurité des données.
+
+25
+26
+
+18
+
+RS 311.0
+Introduit par le chiffre VII 2 de la LF du 24 mars 2000 sur la création et l’adaptation de
+bases légales concernant le traitement de données personnelles, en vigueur depuis le
+1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381)
+
+Construction et accession à la propriété de logements – LF
+
 Art. 63
+
+843
 
 Induction en erreur
 
@@ -1027,21 +1101,7 @@ déjà faites devront être remboursées.
 ments peuvent être exclus de l’aide fédérale prévue par la présente loi ou par d’autres dispositions ou écartés lors de l’adjudication de travaux de la Confédération.
 3 Les poursuites pénales sont réservées.
 
-26
-27
-
-18
-
-RS 311.0
-Introduit par le chiffre VII 2 de la LF du 24 mars 2000 sur la création et l’adaptation de
-bases légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381)
-
-Construction et accession à la propriété de logements - LF
-
 Art. 64
-
-843
 
 Fixation du loyer des logements dont les prix ont été précédemment
 abaissés
@@ -1062,37 +1122,26 @@ Dispositions transitoires
 
 dée pour des travaux de construction de logements déjà commencés ou exécutés et
 pour lesquels des contributions et prestations fédérales ont été assurées après le
-1er janvier 1972 en vertu de la loi fédérale du 19 mars 196528 concernant l’encouragement à la construction de logements.
+1er janvier 1972 en vertu de la loi fédérale du 19 mars 196527 concernant l’encouragement à la construction de logements.
 2 Il en va de même pour les projets de construction bénéficiant d’une assurance
 
 d’aide fédérale en vertu de la loi précitée.
 3 Jusqu’à l’entrée en vigueur de la loi fédérale du 22 juin 1979 sur l’aménagement
 
-du territoire29, la Confédération accorde en vertu de la présente loi des contributions
+du territoire28, la Confédération accorde en vertu de la présente loi des contributions
 aux frais de l’aménagement du territoire sur le plan national ainsi qu’à ceux des planifications régionales et locales dans la mesure où elles favorisent une urbanisation
 judicieuse à longue échéance.
 4 Une aide fédérale pourra être assurée en vertu de la loi fédérale du 19 mars 1965
 
 concernant l’encouragement à la construction de logements aussi longtemps que les
-cantons disposeront de fonds destinés à l’encouragement de la construction de logements dans le cadre de cette loi, mais au plus tard jusqu’au 31 décembre 1976. A cet
-effet, un montant supplémentaire de 50 millions de francs sera mis à disposition
-pour des contributions selon les art. 7, al. 1, 2 et 330, et 9, al. 3, de ladite loi.
-5 A l’entrée en vigueur de la loi du 21 mars 2003 sur le logement31, l’aide fédérale
-
-ne sera plus accordée que conformément au nouveau droit.32
+27
 
 28
-29
-30
-31
-32
 
-RS 842
+[RO 1966 449, 1970 891, 1973 448 1116, 1977 2249 ch. I 622, 1991 362 ch. 2 415,
+1992 288 annexe ch. 40. RO 2003 3083 art. 58 ch. 1]. Voir actuellement la loi du
+21 mars 2003 sur le logement (RS 842).
 RS 700
-L’al. 3 est abrogé.
-RS 842
-Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er oct. 2003 (RO 2003 3098 3099; FF 2002 2649).
 
 19
 
@@ -1100,12 +1149,18 @@ Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le
 
 Habitat
 
+cantons disposeront de fonds destinés à l’encouragement de la construction de logements dans le cadre de cette loi, mais au plus tard jusqu’au 31 décembre 1976. A cet
+effet, un montant supplémentaire de 50 millions de francs sera mis à disposition
+pour des contributions selon les art. 7, al. 1, 2 et 329, et 9, al. 3, de ladite loi.
+5 A l’entrée en vigueur de la loi du 21 mars 2003 sur le logement30, l’aide fédérale
+ne sera plus accordée que conformément au nouveau droit.31
+
 Art. 66
 
 Coopération des cantons
 
 1 Les cantons seront appelés à coopérer à l’exécution de la présente loi.
-2 ...33
+2 ...32
 
 Art. 67
 
@@ -1119,13 +1174,20 @@ Référendum et entrée en vigueur
 1 La présente loi est soumise au référendum facultatif.
 2 Le Conseil fédéral fixe la date de son entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 197534
+Date de l’entrée en vigueur: 1er janvier 197533
 
+29
+30
+31
+32
 33
-34
 
 20
 
+L’al. 3 est abrogé.
+RS 842
+Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er oct. 2003 (RO 2003 3098 3099; FF 2002 2649).
 Abrogé par le ch. II 416 de la LF du 15 déc. 1989 relative à l’approbation d’actes
 législatifs des cantons par la Confédération (RO 1991 362; FF 1988 II 1293).
 ACF du 10 mars 1975 (RO 1975 518)
