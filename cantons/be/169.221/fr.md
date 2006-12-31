@@ -3,310 +3,352 @@ jurisdiction: "BE"
 number: "169.221"
 title: "Verordnung über die Notariatsprüfung"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/123066/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/123075/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22162"
 format: "pdf"
 ---
 
 169.221
-19 octobre 1994
+25 octobre 2006
 
 Ordonnance
-sur l'examen de notaire
+sur l’examen de notaire (OExN)
 Le Conseil-exécutif du canton de Berne,
-vu l'article 47 de la loi du 28 août 1980 sur le notariat [Abrogée par L du 22. 11. 2005 sur le notariat (LN); RSB
-169.11],
+vu l’article 5, alinéa 4 de la loi du 22 novembre 2005 sur le notariat (LN) [RSB 169.11],
 sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
-I. Dispositions générales
-Article premier
-Conditions d'obtention du brevet
-1 Toute personne souhaitant obtenir le brevet de notaire doit passer avec succès un examen cantonal.
-2 Le président ou la présidente de la commission des examens statue sur l'admission à l'examen.
+1. Admission à l’examen de notaire
+Art. 1
+1 Est admise à se présenter à l’examen, toute personne qui
 
-Art. 2
-Commission des examens
-1 La Direction de la justice, des affaires communales et des affaires ecclésiastiques nomme une
-
-commission des examens pour une période de fonctions de quatre ans et en désigne le président ou la
-présidente. La commission comprend un nombre suffisant d'experts et d'expertes par matière d'examen.
-La Direction de la justice, des affaires communales et des affaires ecclésiastiques peut nommer des
-membres extraordinaires dans des cas particuliers.
-2 Des enseignants et enseignantes d'université, des fonctionnaires de l'ordre judiciaire, des notaires
-
-bernois ainsi que des avocats et des avocates bernois peuvent être nommés comme membres de la
-commission. L'Association des notaires bernois et la section juridique de la Faculté de droit et des
-sciences économiques de l'Université de Berne doivent être entendues.
-3 La Direction de la justice, des affaires communales et des affaires ecclésiastiques pourvoit au
-
-secrétariat de la commission.
-Art. 3
-Experts et expertes en comptabilité
-La Direction de la justice, des affaires communales et des affaires ecclésiastiques nomme pour une
-période de fonctions de quatre ans deux à quatre experts ou expertes en comptabilité. Elle peut également
-nommer des experts et des expertes extraordinaires dans des cas particuliers.
-II. Admission à l'examen
-Art. 4 [Teneur du 25. 4. 2001]
-Conditions d'admission
-Est admise à se présenter à l'examen, toute personne qui
 a
 
-possède une licence en droit d'une haute école suisse;
+possède une licence ou un diplôme de master en droit d’une université suisse ou un diplôme
+équivalent délivré par une université de l’un des Etats qui ont conclu avec la Suisse un accord de
+reconnaissance mutuelle des diplômes et qui assurent la réciprocité pour l’admission à l’examen
+de notaire;
 
 b
 
-a effectué le stage prévu par les dispositions ci-après;
+a suivi un stage dans le canton de Berne;
 
 c
 
-a passé l'examen préliminaire en comptabilité à l'Université de Berne;
+a passé l’examen préliminaire en comptabilité à l’Université de Berne, et
 
 d
 
-prouve par la présentation d'un extrait du casier judiciaire et d'une attestation de capacité civile
-qu'elle jouit d'une bonne réputation et de l'exercice des droits civils.
+présente une attestation de capacité civile.
 
-III. Stage
+2 Le président ou la présidente de la commission des examens de notaire statue sur l’admission à
+
+l’examen.
+2. Commission des examens de notaire
+Art. 2
+Composition et nomination
+1 La Direction de la justice, des affaires communales et des affaires ecclésiastiques nomme une
+
+commission des examens de notaire et en désigne le président ou la présidente et le vice-président ou la
+vice-présidente.
+2 La commission des examens de notaire comprend un nombre suffisant d’experts et d’expertes par
+
+matière d’examen. La Direction de la justice, des affaires communales et des affaires ecclésiastiques peut
+également nommer des membres extraordinaires dans des cas particuliers.
+3 Des enseignants et des enseignantes d’université, des fonctionnaires ou des employés de l’ordre
+
+judiciaire, des titulaires d’un brevet de notaire ou d’avocat bernois peuvent être désignés comme membres
+de la commission des examens de notaire. L’Association des notaires bernois et la Faculté de droit de
+l’Université de Berne doivent être entendues.
+4 Le mandat est de quatre ans.
+5 Le secrétariat est assuré par la Direction de la justice, des affaires communales et des affaires
+
+ecclésiastiques.
+Art. 3
+Experts et expertes en comptabilité
+1 La Direction de la justice, des affaires communales et des affaires ecclésiastiques nomme les experts et
+
+les expertes en comptabilité nécessaires pour un mandat de quatre ans.
+2 Elle peut également nommer des experts et des expertes en comptabilité extraordinaires dans des cas
+
+particuliers.
+3. Stage
+Art. 4
+
+Principe
+1 Le stage doit offrir une formation centrée sur la pratique dans le cadre d’un engagement pour une durée
+
+limitée.
+2 Les stagiaires doivent être suivis par une personne titulaire d’un diplôme de fin d’études en droit.
+
 Art. 5
-
-Admission
-Est admise à suivre un stage, toute personne titulaire d'une licence en droit d'une haute école suisse.
+Conditions
+1. Diplôme d’une université suisse
+Toute personne titulaire d’une licence ou d’un diplôme de master en droit d’une université suisse est
+autorisée à faire un stage.
 Art. 6
-Durée
-1 Le stage dure 24 mois dont 18 au moins doivent être accomplis dans une étude de notaire et trois au
+2. Diplôme d’une université étrangère
+1 Est également autorisée à faire un stage toute personne titulaire d’un diplôme équivalent délivré par une
 
-moins dans un bureau du registre foncier.
-2 Toute personne titulaire d'un brevet d'avocat bernois accomplit une formation pratique de 18 mois, dont
+université de l’un des Etats qui ont conclu avec la Suisse un accord de reconnaissance mutuelle des
+diplômes, pour autant qu’elle ait démontré lors d’un examen préliminaire qu’elle dispose des
+connaissances de droit suisse requises pour pratiquer la profession de notaire.
+2 L’examen préliminaire est oral et dure 30 minutes. Le président ou la présidente de la commission des
 
-15 seront effectués dans une étude de notaire et trois dans un bureau du registre foncier. Pendant la
-durée du stage, aucune activité d'avocat ne peut être exercée durant le temps de présence minimal
-prescrit à l'article 7, 1er alinéa.
+examens de notaire ou un membre de la commission qu’il ou elle a désigné fait passer l’examen, en
+présence d’un autre membre de la commission.
+3 Les bases du droit privé suisse constituent l’objet de l’examen, l’accent étant mis sur le droit des
+
+obligations et le droit commercial.
+4 Le président ou la présidente de la commission des examens de notaire statue sur la possibilité de
+
+suivre le stage par voie de décision, sur la base du résultat de l’examen.
+5 L’examen peut être répété une fois.
+
 Art. 7
-Interruptions
-1 Le stage est en règle générale effectué à plein temps. La fréquentation de cours universitaires dans les
+Durée et lieu
+1 Le stage dure 24 mois.
+2 Au moins 18 mois doivent être accomplis dans une étude de notaire et trois au moins dans un bureau
 
-matières faisant l'objet d'examen est autorisée. Toutefois, le temps de présence sur le lieu de travail ne
-doit pas être inférieur à 28 heures par semaine. Le président ou la présidente de la commission des
-examens peut autoriser des dérogations dans des cas particuliers.
-2 Des interruptions de stage pour cause de grossesse, de service militaire, de vacances ou de maladie ou
+du registre foncier.
+3 Les trois mois restants peuvent être accomplis dans un office du registre du commerce, auprès d’un
 
-pour d'autres motifs ne sont pas comptabilisées comme temps de stage si elles dépassent huit semaines
-au total.
+tribunal cantonal, dans le service juridique d’une Direction de l’administration cantonale ou de la
+Chancelle-rie d’Etat, ou dans une préfecture.
 Art. 8
-Lieu
-1 En règle générale, le stage ne peut être effectué que dans une étude de notaire du canton de Berne,
+Temps de présence et interruptions
+1 Le temps de présence sur le lieu de stage est de 28 heures par semaine au minimum. Dans des cas
 
-dans un bureau du registre foncier, auprès d'un tribunal ou dans une préfecture du canton de Berne, ou
-dans le service juridique d'une Direction de l'administration cantonale bernoise.
-2 Le président ou la présidente de la commission des examens peut, sur requête, autoriser
+particuliers, le président ou la présidente de la commission des examens de notaire peut autoriser une
+réduction de la durée de présence hebdomadaire et prolonger la durée du stage en conséquence.
+2 Des interruptions de stage pour cause de grossesse, de service militaire, de vacances, de maladie, ou
 
-l'accomplissement d'une partie du stage pendant six mois au plus dans un office du registre du commerce,
-dans une étude de notaire d'un autre canton, dans un bureau du registre foncier ou auprès d'un tribunal
-d'un autre canton. L'autorisation doit être délivrée avant le début de cette formation.
-IV. Examen
-1. Dispositions générales
+pour d’autres motifs ne sont pas comptabilisées comme temps de stage obligatoire si elles dépassent dix
+semaines au total.
+3 L’attestation de stage doit mentionner le temps de présence au sens de l’alinéa 1 et la durée des
+
+interruptions au sens de l’alinéa 2.
 Art. 9
-Composition et déroulement
-1 L'examen a lieu deux fois par an. Il comporte une partie écrite et une partie orale.
-2 Les épreuves écrites se déroulent sous surveillance; chaque auteur d'épreuve désigne les moyens
-
-auxiliaires dont les candidats et les candidates sont autorisés à se servir.
-3 Les épreuves orales sont publiques. Les auditeurs et auditrices qui perturbent le déroulement de
-
-l'examen seront expulsés.
-4 Une tenue vestimentaire correcte est exigée des participants et des participantes aux épreuves orales.
-
+Imputabilité de stages effectués antérieurement
+Les stages ou les parties de stage effectués plus de dix ans avant le début de l’examen ne sont pas
+imputables.
 Art. 10
-Examinateurs, examinatrices
-1 Chaque épreuve écrite est notée par deux membres de la commission des examens.
-2 Un membre de la commission des examens fait passer les épreuves orales en présence d'un assistant
+Imputabilité d’activités professionnelles juridiques
+1 Le président ou la présidente de la commission des examens de notaire peut, sur demande, imputer
 
-ou d'une assistante titulaire d'un diplôme de fin d'études en droit.
-3 Quiconque se présente à l'examen pour la seconde fois peut requérir la présence d'un deuxième
+entièrement ou partiellement une activité professionnelle juridique sur la durée du stage.
+2 L’activité professionnelle doit avoir été exercée dans l’un des lieux cités à l’article 7, alinéas 2 et 3.
+3 Les activités professionnelles effectuées plus de dix ans avant le début de l’examen ne sont pas
 
-membre de la commission des examens aux épreuves orales.
+imputables.
 Art. 11
-Notation
+Avocats et avocates
+1 Les personnes titulaires d’un brevet d’avocat bernois doivent effectuer une formation de 18 mois
 
-1 Les prestations sont notées de 6 à 1. Les qualifications sont les suivantes:
+seulement, dont 15 doivent être accomplis dans une étude de notaire et trois dans un bureau du registre
+foncier.
+2 Pendant la durée du stage, aucune activité ne peut être exercée en qualité d’avocat ou d’avocate durant
 
-6 = très bien
-5 = bien
-4 = suffisant
-3 = insuffisant
-2 = faible
-1 = tout à fait insuffisant
-2 La commission des examens attribue les notes aux candidats et candidates sur proposition des
-
-examinateurs et examinatrices.
+le temps de présence minimal prescrit à l’article 8, alinéa 1.
+4. Examen de notaire
+4.1 Généralités
 Art. 12
-Notification
-A l'issue des épreuves orales, les notes des différentes matières sont récapitulées. Le résultat des
-délibérations de la commission des examens est consigné dans un procès-verbal et notifié par écrit aux
-candidats et aux candidates.
-Art. 13
-Possibilité de repasser l'examen
-1 L'examen ne peut être repassé qu'une fois.
-2 Toute personne qui, sans motifs impérieux, se retire en cours d'examen est considérée comme ayant
-
-échoué. Le président ou la présidente de la commission des examens statue sur l'existence de motifs
-impérieux.
-Art. 14
-Utilisation de moyens non autorisés
-1 Quiconque influe ou essaie d'influer sur une note d'examen en trichant, notamment en utilisant des
-
-moyens non autorisés, est considéré comme ayant échoué à l'examen.
-2 La personne chargée de la surveillance des examens signale le cas au président ou à la présidente de
-
-la commission des examens qui statue.
-2. Objet de l'examen
-Art. 15
-Contenu
-1 L'examen écrit a pour objet la rédaction
+Objet
+1 L’examen de notaire se compose d’une partie écrite et d’une partie orale.
+2 Les épreuves écrites comprennent la rédaction
 
 a
 
-de deux actes notariés;
+de deux actes notariés et
 
 b
 
-d'un jugement en matière de droit civil, de droit pénal ou de droit administratif.
+d’un jugement dans une affaire de droit civil, de droit administratif, de droit fiscal ou de droit
+pénal.
 
-2 L'épreuve orale a pour objet les matières suivantes:
+3 Les épreuves orales ont pour objet les matières suivantes:
 
 a
 
-législation sur le notariat et autres affaires notariales;
+droit notarial et affaires notariales;
 
 b
 
-droits réels immobiliers, y compris le droit du registre foncier; [Teneur du 25. 4. 2001]
+droit des régimes matrimoniaux, droit des successions;
 
 c
+
+droits réels immobiliers, droit régissant le registre foncier compris;
+
+d
 
 droit constitutionnel et droit administratif bernois, procédure administrative comprise;
 
-d
+e
 
 procédure pénale;
 
-e
-
-procédure civile et droit de la poursuite pour dettes et de la faillite; [Teneur du 25. 4. 2001]
-
 f
 
-droit fiscal, y compris le droit fiscal intercantonal; [Teneur du 25. 4. 2001]
+procédure civile, droit de la poursuite pour dettes et de la faillite;
 
 g
 
-régime matrimonial, droit successoral. [Introduite le 25. 4. 2001]
+droit fiscal, droit fiscal intercantonal compris.
 
-Art. 16
+Art. 13
+Imputabilité de l’examen d’avocat
+1 Toute personne titulaire d’un brevet d’avocat bernois obtenu après le 1er janvier 1995 peut faire valoir
+
+individuellement les notes obtenues lors de l’examen oral d’avocat dans les matières suivantes:
+a
+
+droit constitutionnel et droit administratif bernois, procédure administrative comprise;
+
+b
+
+procédure pénale;
+
+c
+
+procédure civile, droit de la poursuite pour dettes et de la faillite.
+
+2 Lors de son inscription à l’examen de notaire, le candidat ou la candidate doit indiquer pour chaque
+
+matière s’il ou elle entend faire imputer la note de l’examen d’avocat.
+Art. 14
 Durée
-1 Chaque épreuve écrite dure six heures.
+1 Les épreuves écrites durent six heures chacune.
 2 Les épreuves orales durent 20 minutes chacune.
 
+Art. 15
+
+Examen préliminaire de comptabilité
+1 L’examen préliminaire de comptabilité est écrit. La note est fixée par l’expert ou l’experte en comptabilité
+
+et s’ajoute à celle des autres branches d’examen. La notation a lieu conformément à l’article 19, alinéas 1
+et 2.
+2 L’examen peut être repassé une fois.
+
+4.2 Déroulement et évaluation
+Art. 16
+Fréquence
+L’examen de notaire a lieu une fois par an.
 Art. 17
+Epreuves écrites
+1 Les épreuves écrites se déroulent sous surveillance; chaque auteur d’épreuve désigne les moyens
 
-Examen préliminaire en comptabilité
-1 L'examen préliminaire en comptabilité est écrit et dure deux heures. Il est noté par l'expert ou l'experte
-
-en comptabilité et la note obtenue est intégrée au résultat de l'examen. La notation est effectuée selon
-l'article 11, 1er alinéa.
-2 Cet examen peut être repassé une fois.
+auxiliaires dont les candidats et les candidates ont l’autorisation de se servir.
+2 Chaque épreuve écrite est notée par deux membres de la commission des examens de notaire.
 
 Art. 18
-Résultats
-1 Le candidat ou la candidate a réussi l'examen lorsque la moyenne des notes obtenues, comptabilité
+Epreuves orales
+1 Un membre de la commission des examens de notaire fait passer chacune des épreuves orales. Un
 
-comprise, est de 4,0 au minimum et qu'il ou elle n'a pas obtenu plus de deux notes insuffisantes. Pour le
-calcul de la moyenne, les notes des épreuves écrites comptent double, à l'exception de celle de
-comptabilité.
-2 Proposition est faite à la Direction de la justice, des affaires communales et des affaires ecclésiastiques
+assistant ou une assistante titulaire d’un diplôme de fin d’études en droit établit un procès-verbal de
+l’examen.
+2 Les épreuves orales sont publiques. Les auditeurs et auditrices qui perturbent le déroulement des
 
-d'accorder le brevet aux candidats et aux candidates qui ont réussi l'examen.
-V. Emoluments, indemnités
+examens sont expulsés.
+3 Une tenue vestimentaire correcte est exigée des participants et des participantes aux épreuves orales.
+
 Art. 19
-Emoluments
-1 L'émolument dû pour l'examen est de 600 francs.
-2 Quiconque retire son inscription avant le début de l'examen verse un émolument de 100 francs.
-3 L'émolument dû pour le brevet est de 300 francs.
+Notation
+1 Les prestations suffisantes sont notées selon l’échelle suivante:
 
+6
+
+= excellent
+
+5,5
+
+= très bien
+
+5
+
+= bien
+
+4,5
+
+= satisfaisant
+
+4
+
+= suffisant
+
+2 Les prestations insuffisantes sont notées selon l’échelle suivante: 3,5; 3; 2,5; 2; 1,5; 1.
+3 L’examen est réussi lorsque la moyenne des notes, y compris celle de l’examen de comptabilité, est de
+
+4 au minimum, et qu’il n’y a pas plus de trois notes insuffisantes. Les notes des épreuves écrites comptent
+double dans le calcul de la moyenne, à l’exception de celle de l’examen de comptabilité.
 Art. 20
-Indemnités
-Les indemnités des examinateurs et examinatrices ainsi que des assistants et assistantes sont fixées
-dans l'ordonnance sur l'indemnisation des membres des commissions des examens d'avocat et de notaire.
-VI. Voies de droit
+Fixation des notes
+A la fin des épreuves, la commission des examens de notaire récapitule les notes des différentes
+matières. Les notes sont fixées par la commission sur proposition des membres ayant fait passer les
+examens.
 Art. 21
-1 Les décisions du président ou de la présidente de la commission des examens ainsi que les décisions
-
-de la commission des examens peuvent faire l'objet d'un recours devant la Direction de la justice, des
-affaires communales et des affaires ecclésiastiques.
-2 Recours ne peut être formé contre les résultats des examens que pour violation du droit. La Direction de
-
-la justice, des affaires communales et des affaires ecclésiastiques statue en dernier ressort.
-3 Pour le reste, la loi sur la procédure et la juridiction administratives est applicable.
-
-VII. Dispositions transitoires et finales
+Notification
+La décision de la commission des examens de notaire constatant la réussite ou l’échec à l’examen de
+notaire est notifiée par écrit aux candidats et aux candidates.
 Art. 22
-Admission à suivre le stage et à passer l'examen selon l'ancien droit
-1 Les étudiants et les étudiantes qui ont été admis à suivre le stage selon l'ancien droit ou qui ont passé
 
-avec succès le premier examen de licence à l'Université de Berne avant le 1er octobre 1993, peuvent
-encore s'inscrire à l'examen de notaire régi par l'ordonnance du 16 décembre 1987 jusqu'au 1er octobre
-1998.
-2 Les étudiants et les étudiantes qui ont passé avec succès après le 1er octobre 1993 le premier examen
+Utilisation de moyens non autorisés
+1 Quiconque influe ou essaie d’influer sur une note d’examen en trichant, notamment en utilisant des
 
-de licence selon l'ancien droit en application de l'article 31 du règlement du 16 septembre 1993 sur le
-déroulement des études et des examens à la section juridique de la Faculté de droit et des sciences
-économiques de l'Université de Berne, sont admis à suivre le stage conformément à l'article 10 de
-l'ordonnance du 16 décembre 1987. Ils peuvent encore s'inscrire à l'examen de notaire régi par
-l'ordonnance du 16 décembre 1987 dans un délai de cinq ans après le passage du premier examen de
-licence.
-3 Les délais fixés aux 1er et 2e alinéas peuvent exceptionnellement être prolongés. Le président ou la
+moyens non autorisés, est considéré comme ayant échoué à l’examen de notaire.
+2 La personne chargée de la surveillance des examens écrits consigne le cas par écrit et le signale au
 
-présidente de la commission des examens statue sur ces prolongations de délais.
-
-4 L'examen doit être passé sans interruption dans tous les cas.
-
+président ou à la présidente de la commission des examens de notaire qui statue sur l’exclusion ou non du
+candidat ou de la candidate de la suite de l’examen.
 Art. 23
-Echec définitif selon l'ancien droit
-1 Toute personne admise à l'examen de notaire selon l'ancien droit peut le repasser selon celui-ci, ou, si
+Possibilité de repasser l’examen et retrait
+1 L’examen de notaire peut être repassé une fois.
+2 Quiconque se présente à l’examen de notaire pour la seconde fois peut requérir la présence d’un
 
-les conditions d'admission sont remplies, selon le nouveau droit.
-2 Une personne ayant définitivement échoué à l'examen selon l'ancien droit ne sera admise à aucun
+deuxième membre de la commission des examens de notaire aux épreuves orales.
+3 Toute personne qui, sans motifs impérieux, se retire en cours d’examen est considérée comme ayant
 
-examen régi par la présente ordonnance.
+échoué. Le président ou la présidente de la commission des examens de notaire statue sur l’existence de
+motifs impérieux.
+5. Emoluments
 Art. 24
-Admission à l'examen pour les avocats ayant obtenu leur brevet selon l'ancien droit
-Quiconque a acquis le brevet d'avocat bernois selon les dispositions de l'ordonnance du 25 novembre
-1987 [Abrogée par O du 19. 10. 1994 sur l'examen d'avocat; RSB 168.221.1] ou selon une réglementation
-antérieure, est admis à suivre le stage en vertu des articles 6, 7 et 8, ainsi qu'à passer l'examen de notaire
-régi par la présente ordonnance pour autant que les conditions de l'article 4, 1er alinéa, lettres c et d et de
-l'article 6, 2e alinéa soient remplies.
+1 L’émolument dû pour l’examen de notaire est de 1200 francs. L’émolument dû pour l’examen en vue de
+
+l’admission à suivre le stage est de 400 à 1200 francs.
+2 Quiconque retire son inscription avant le début de l’examen verse un émolument de 100 à 200 francs.
+3 L’émolument dû pour le brevet est de 300 francs.
+
+6. Voies de droit
 Art. 25
-Admission à l'examen pour les personnes titulaires d'une licence de l'Université de Berne selon l'ancien
-droit
-Quiconque a obtenu la licence en droit de l'Université de Berne selon le règlement du 2 juillet 1981 sur le
-déroulement des études et des examens à la section juridique de la Faculté de droit et des sciences
-économiques de l'Université de Berne ou selon une réglementation antérieure, est admis à suivre le stage
-en vertu des articles 6, 7 et 8 ainsi qu'à passer l'examen de notaire régi par la présente ordonnance pour
-autant que les conditions de l'article 4, 1er alinéa, lettres c et d et de l'article 6, 1er alinéa soient remplies.
+1 Les décisions de la commission des examens de notaire ainsi que celles de son président ou de sa
+
+présidente peuvent faire l’objet d’un recours devant la Direction de la justice, des affaires communales et
+des affaires ecclésiastiques.
+2 Il ne peut être formé recours contre les résultats des examens que pour violation du droit.
+3 Pour le surplus, la loi sur la procédure et la juridiction administratives (LPJA) [RSB 155.21] est
+
+applicable.
+7. Dispositions transitoires et dispositions finales
 Art. 26
-Abrogation d'un acte législatif
-L'ordonnance du 16 décembre 1987 sur l'examen de notaire est abrogée.
+Brevet d’avocat
+Quiconque a acquis le brevet d’avocat bernois selon les dispositions en vigueur jusqu’au 31 décembre
+1994 est admis à suivre le stage et à se présenter à l’examen de notaire.
 Art. 27
+Nombre d’examens
+Deux examens de notaire sont prévus au cours de l’année civile où la présente ordonnance entre en
+vigueur ainsi que lors de l’année civile suivante.
+Art. 28
+Abrogation d’un acte législatif
+L’ordonnance du 19 octobre 1994 sur l’examen de notaire (RSB 169.221) est abrogée.
+Art. 29
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er janvier 1995.
-Berne, 19 octobre 1994
+La présente ordonnance entre en vigueur le 1er janvier 2007.
+Berne, le 25 octobre 2006
+
 Au nom du Conseil-exécutif,
-le président: Annoni
+le président: Luginbühl
 le chancelier: Nuspliger
+
 Appendice
-19.10.1994 O
-ROB 94–124; en vigueur dès le 1. 1. 1995
-Modification
-25.4.2001 O
-ROB 01–31; en vigueur dès le 1. 1. 2003
+25.10.2006 O
+ROB 06–119; en vigueur dès le 1. 1. 2007
