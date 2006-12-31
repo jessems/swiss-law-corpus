@@ -1,22 +1,22 @@
 ---
 jurisdiction: "GE"
 number: "D 3 70"
-title: "Loi établissant le budget administratif de l'Etat de Genève pour l'exercice 2006"
+title: "Loi établissant le budget administratif de l'Etat de Genève pour l'exercice 2007"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/174127/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/174128/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31305"
 format: "pdf"
 ---
 
 Loi établissant le budget administratif de
-l'Etat de Genève pour l'exercice 2006
+l'Etat de Genève pour l'exercice 2007
 
 D 3 70
 
 Tableau historique
-du 23 juin 2006
-(Entrée en vigueur : 1er juillet 2006)
+du 15 décembre 2006
+(Entrée en vigueur : 1er janvier 2007)
 
 Le GRAND CONSEIL de la République et canton de Genève,
 vu les articles 54, 56, 80, 81, 82, 83, 96, 97 et 117 de la constitution de la République et canton de Genève, du 24 mai 1847;
@@ -27,13 +27,13 @@ Chapitre I Contributions publiques
 Art. 1 Perception des impôts
 Le Conseil d'Etat perçoit les impôts conformément aux lois en vigueur.
 Art. 2 Perception des centimes additionnels
-Il est perçu en 2006, au profit de l'Etat, les centimes additionnels prévus au chapitre II de la présente loi.
+Il est perçu en 2007, au profit de l'Etat, les centimes additionnels prévus au chapitre II de la présente loi.
 
 Chapitre II Centimes additionnels
 Art. 3 Personnes physiques
 1 Il est perçu 47,5 centimes, par franc et fraction de franc, sur le montant des impôts cantonaux sur le revenu et la fortune des personnes physiques.
 2 En application de la loi ouvrant un crédit quadriennal (2005-2008) de 364 512 749 F destiné à financer l'aide et les soins à domicile, du 17 décembre 2004, il
-est perçu, en 2006, 1 centime additionnel supplémentaire, par franc et fraction de franc, sur le montant des impôts cantonaux sur le revenu et la fortune des
+est perçu, en 2007, 1 centime additionnel supplémentaire, par franc et fraction de franc, sur le montant des impôts cantonaux sur le revenu et la fortune des
 personnes physiques.
 Art. 4 Personnes morales
 Il est perçu :
@@ -43,30 +43,39 @@ c) 1 centime additionnel, par franc et fraction de franc, sur le montant de l'im
 financement pour le capital de dotation de l'Etat de Genève en faveur de la Fondation pour la halle 6, conformément à la loi 8312, du 27 octobre 2000.
 Art. 5 Successions et enregistrement
 Il est perçu :
-a) pour les successions ouvertes après le 31 décembre 2005, 110 centimes, par franc et fraction de franc, sur les droits prévus aux articles 19 à 21 de la loi
-sur les droits de succession, du 26 novembre 1960; les successions ouvertes avant le 1er janvier 2006 restent soumises aux centimes additionnels prévus
+a) pour les successions ouvertes après le 31 décembre 2006, 110 centimes, par franc et fraction de franc, sur les droits prévus aux articles 19 à 21 de la loi
+sur les droits de succession, du 26 novembre 1960; les successions ouvertes avant le 1er janvier 2007 restent soumises aux centimes additionnels prévus
 par la loi budgétaire de l'année du décès;
 b) 110 centimes, par franc et fraction de franc, sur les droits prévus dans la loi sur les droits d'enregistrement, du 9 octobre 1969, à l'exception des
-amendes. Les actes enregistrés avant le 1er janvier 2006 restent soumis aux centimes additionnels prévus par la loi budgétaire de l'année de leur
+amendes. Les actes enregistrés avant le 1er janvier 2007 restent soumis aux centimes additionnels prévus par la loi budgétaire de l'année de leur
 enregistrement.
 
 Chapitre III Budget administratif
 Art. 6 Budget administratif
-Le budget administratif de l'Etat de Genève pour 2006 est annexé à la présente loi.
+Le budget administratif de l'Etat de Genève pour 2007 est annexé à la présente loi.
 Art. 7 Fonctionnement
-1 Les charges s'élèvent à 7 116 874 079 F et les revenus à 6 824 608 283 F après imputations internes et subventions redistribuées.
-2 Les imputations internes et les subventions redistribuées totalisent, aux charges comme aux revenus, le montant de 427 785 723 F.
-3 L'excédent de charges s'élève à 292 265 796 F et à 442 143 616 F avant dotation et dissolutions de provisions.
+1 Les charges s'élèvent à 7 183 994 162 F et les revenus à 6 992 906 397 F après imputations internes et subventions redistribuées.
+2 Les imputations internes et les subventions redistribuées totalisent, aux charges comme aux revenus, le montant de 430 022 708 F.
+3 L'excédent de charges s'élève à 191 087 765 F et à 422 528 265 F avant dotations et dissolutions de provisions.
+Art. 7A Sursis référendaire
+1 Dans le cas où la loi d'aliénation et d'investissement découlant d'opérations de transferts d'actifs entre l'Etat de Genève et l'Aéroport international de Genève
+est refusée par le peuple, le Conseil d'Etat, dans un délai de 30 jours dès la publication de l'arrêté validant l'opération électorale, est tenu de présenter à la
+Commission des Finances pour adoption un train de mesures de réduction des dépenses de fonctionnement pour l'exercice 2007 à hauteur d'un montant de 17,3
+millions correspondant à l'alourdissement des charges résultant du vote populaire.
+2 Dans le cas où la loi d'aliénation et d'investissement découlant d'opérations de transferts d'actifs entre l'Etat de Genève et les Transports publics genevois
+(acquisitions, transferts, capital de dotation) est refusée par le peuple, le Conseil d'Etat, dans un délai de 30 jours dès la publication de l'arrêté validant
+l'opération électorale, est tenu de présenter à la Commission des Finances pour adoption un train de mesures de réduction des dépenses de fonctionnement
+pour l'exercice 2007 à hauteur d'un montant de 1,2 million correspondant à l'alourdissement des charges résultant du vote populaire.
 Art. 8 Investissements courants
-1 Les dépenses d'investissement sont arrêtées à 470 264 273 F et les recettes à 38 931 280 F.
-2 Les investissements nets s'élèvent à 431 332 993 F.
+1 Les dépenses d'investissement sont arrêtées à 532 126 068 F et les recettes à 277 816 873 F.
+2 Les investissements nets s'élèvent à 254 309 195 F.
 Art. 9 Financement
-Les investissements nets de 431 332 993 F en regard d'un manque de financement du budget de fonctionnement de 138 136 839 F composé des
-amortissements du patrimoine administratif de 304 006 777 F, des dotations aux provisions de 99 820 500 F diminuées des dissolutions de provisions de
-249 698 320 F ainsi que de l'excédent de charges du budget de fonctionnement 292 265 796 F génèrent une insuffisance de financement des investissements
-nets de 569 469 832 F.
+Les investissements nets de 254 309 195 F en regard d'un manque de financement du budget de fonctionnement de 140 769 072 F – composé des
+amortissements du patrimoine administratif de 281 759 193 F, des dotations aux provisions de 79 290 500 F diminuées des dissolutions de provisions de
+310 731 000 F ainsi que de l'excédent de charges du budget de fonctionnement 191 087 765 F – génèrent une insuffisance de financement des investissements
+nets de 395 078 267 F.
 Art. 10 Découvert
-Le découvert à l'actif du bilan augmente du montant de l'excédent de charges pour 292 265 796 F.
+Le découvert à l'actif du bilan augmente du montant de l'excédent de charges pour 191 087 765 F.
 
 Chapitre IV Dérogations
 Art. 11 Cas d'urgence pour une dépense nouvelle
@@ -74,85 +83,62 @@ A titre exceptionnel, si des circonstances particulières empêchent absolument 
 nouvelle, le gouvernement doit immédiatement, après avoir engagé la dépense, transmettre au Grand Conseil un projet de loi la sanctionnant.
 
 Chapitre V Emprunts
+
 Art. 12 Emprunts
-1 Pour assurer l'exécution du budget administratif, le Conseil d'Etat est autorisé à émettre en 2006, au nom de l'Etat de Genève, des emprunts à concurrence du
-montant prévu à l'article 11, alinéa 4, de la présente loi.
-2 Le Conseil d'Etat peut, en outre, renouveler en 2006 les emprunts venant à échéance ou remboursés par anticipation.
-3 Le Conseil d'Etat peut, par ailleurs, effectuer les emprunts nécessaires à l'exécution de la loi N° 8194 du 19 mai 2000 relative à la Banque cantonale de Genève
-et à la Fondation de valorisation pour assurer les avances de trésorerie et les remboursements des pertes sur réalisations d'actifs.
+1 Pour assurer l'exécution du budget administratif, le Conseil d'Etat est autorisé à émettre en 2007, au nom de l'Etat de Genève, des emprunts à concurrence du
+montant prévu à l'article 9 de la présente loi.
+2 Le Conseil d'Etat peut, en outre, renouveler en 2007 les emprunts venant à échéance ou remboursés par anticipation.
+3 Le Conseil d'Etat peut, par ailleurs, effectuer les emprunts nécessaires à l'exécution de la loi 8194 du 19 mai 2000 relative à la Banque cantonale de Genève et
+à la Fondation de valorisation pour assurer les avances de trésorerie et les remboursements des pertes sur réalisations d'actifs.
 
 Chapitre VI Garantie de l'Etat
-
 Art. 13 Facturation
-La rémunération des engagements de pied de bilan de l'Etat est fixée pour l'année 2006 à 0,125% pour l'ensemble des entités concernées sous réserve du taux
-de la banque cantonale de Genève fixé à 0.081%. Seule exception à cette règle, la facturation forfaitaire concernant la Banque Cantonale (Fondation de
-Valorisation) qui s'élève à 1 000 000 F.
-Le détail de la rémunération des engagements de pied du bilan de l'Etat est le suivant :
-Banque cantonale de Genève (Fondation de valorisation)-forfait annuel (en F)
+1 La rémunération des engagements de pied de bilan de l'Etat est fixée pour l'année 2007 à 0,125 % pour l'ensemble des entités concernées sous réserve du
+taux de la Banque Cantonale de Genève fixé à 0,081% et de la facturation forfaitaire concernant la Banque cantonale (Fondation de valorisation) qui s'élève à
+1 000 000 F.
+2 Le détail de la rémunération des engagements de pied du bilan de l'Etat est le suivant :
+Transports publics genevois (TPG)
 
-1 million
+0,125%
 
-Banque cantonale de Genève
+Ecole Internationale de Genève
+
+0,125%
+
+Institut universitaire d'études du développement (IUED) 0,125%
+Banque cantonale de Genève (BCGe)
 
 0,081%
 
-CIA (Caisse de prévoyance du personnel enseignant de l'instruction publique et des fonctionnaires de l'administration du canton de Genève)
+Fondation de valorisation
+
+1 000 000
+
+Fondation Cité universitaire
 
 0,125%
 
-CEH (Caisse de prévoyance du personnel des établissements publics médicaux du canton de Genève)
+Institut d'études sociales (IES)
 
 0,125%
 
-CP (Caisse de prévoyance des fonctionnaires de police et de la prison)
+Fondation des parkings
 
 0,125%
 
-Fondation de prévoyance en faveur du personnel des TPG
+Fondation des parkings (Etoile)
 
 0,125%
 
-Caisse publique de prêts sur gages
+Fondation des parkings (Sous-Moulin)
 
 0,125%
 
-TPG (Transports publics genevois)
+Fondation des parkings (Genève-Plage)
 
 0,125%
 
-Fondation de l'Ecole internationale de Genève
-
-0,125%
-
-Fondation Cité Universitaire
-
-0,125%
-
-Institut Universitaire d'Etudes du Développement
-
-0,125%
-
-Institut d'Etudes sociales
-
-0,125%
-
-Fondation des Parkings
-
-0,125%
-
-Fondation des Parkings (Etoile)
-
-0,125%
-
-Fondation des Parkings (Sous-Moulin)
-
-0,125%
-
-Fondation des Parkings (Genève-Plage)
-
-0,125%
-
-Fondation des Parkings (Alpes)
+Fondation des parkings (Alpes)
 
 0,125%
 
@@ -160,7 +146,7 @@ Fondation pour la Halle 6
 
 0,125%
 
-Fondation pour l'Expression Associative
+Fondation pour l'expression associative
 
 0,125%
 
@@ -168,63 +154,60 @@ La liste des engagements ci-dessus peut évoluer en cours d'exercice en fonction
 
 Chapitre VII Dispositions finales
 Art. 14 Référendum
-Selon les articles 53 et 54 de la constitution genevoise, l'article 12 (emprunts) est soumis au délai référendaire de 40 jours.
+Selon les articles 53 et 54 de la constitution de la République et canton de Genève, du 24 mai 1847, l'article 12 (emprunts) est soumis au délai référendaire de
+40 jours.
 Art. 15 Entrée en vigueur
-La présente loi entre en vigueur avec effet au 1er juillet 2006.
-ANNEXE: budget administratif de l'Etat de Genève pour 2006
+La présente loi entre en vigueur avec effet au 1 er janvier 2007.
 
 RSG
 D 3 70
 
+Intitulé
+L établissant le budget administratif de l’Etat de Genève pour l’exercice 2007
+
 Modification : néant
 
-Intitulé
-L établissant le budget administratif de l'Etat de Genève pour l'exercice 2006
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
 
 Date d'adoption
-23.06.2006
+15.12.2006
 
 Entrée en vigueur
-01.07.2006
+01.01.2007
 
-BUDGET ADMINISTRATIF 2006
-BUDGET 2006
-Charges
-CHF
-
-COMPTE 2005
-Revenus
-CHF
-
-COMPTE 2004
-
-Charges
-CHF
-
-Revenus
-CHF
-
-Charges
-CHF
-
-Revenus
-CHF
-
-7,923,362,953.38
-
-7,600,719,321.46
+BUDGET ADMINISTRATIF 2007
+BUDGET 2007
 
 1. FONCTIONNEMENT
-TOTAL CHARGES ET REVENUS, AVEC IMPUTATIONS INTERNES, FONDATION DE VALORISATION , SUBVENTIONS REDISTRIBUÉES (ET
-À REDISTRIBUER), HORS RECETTE EXTRAORDINAIRE ET REGULARISATIONS COMPTABLES
+TOTAL CHARGES ET REVENUS, HORS OPERATIONS EXTRAORDINAIRES ET REGULARISATIONS
+COMPTABLES
 
-7,116,874,079
+Charges
+
+Revenus
+
+Imputations internes et subventions redistribuées (et à redistribuer)
+
+2. OPERATIONS EXCEPTIONNELLES
+
+Revenus
+
+REDISTRIBUER)
+
+Dépenses et Recettes hors transfert du PA 1 au PF 2 (hors imputations internes)
+Imputations internes
+Dépenses et recettes hors transfert du PA au PF (avec imputations internes)
+Investissements nets (col. gauche : recettes nettes / col. droite : dépenses nettes)
+
+Revenus
 
 6,824,608,283
 
 7,722,023,610.15
 
-7,288,399,133.17
+-
+
+191,087,765
 
 -
 
@@ -232,12 +215,25 @@ TOTAL CHARGES ET REVENUS, AVEC IMPUTATIONS INTERNES, FONDATION DE VALORISATION ,
 
 -
 
+7,288,399,133.17
+###
+###
 433,624,476.98
 
-Résultat de fonctionnement (col. gauche : boni / col. droite : déficit)
-CHARGES ET REVENUS, HORS IMPUTATIONS INTERNES, SUBVENTIONS REDISTRIBUÉES (ET À REDISTRIBUER)
+422,528,265
 
-322,643,631.92
+-
+
+442,143,616
+
+-
+
+###
+604,356,406.06
+
+6,753,971,454
+
+6,562,883,689
 
 6,689,088,356
 
@@ -246,30 +242,11 @@ CHARGES ET REVENUS, HORS IMPUTATIONS INTERNES, SUBVENTIONS REDISTRIBUÉES (ET À
 6,797,250,042.96
 
 6,363,625,565.98
+###
 
-Résultat hors recettes extraordinaires et régul. comptales (col. gauche : boni / col. droite : déficit)
+430,022,708
 
--
-
-292,265,796
-
--
-
-433,624,476.98
-
-322,643,631.92
-
-Résultat avant opérations extraordinaires et hors provisions et réserves (col. gauche : boni / col. droite : déficit)
-
--
-
-442,143,616
-
--
-
-604,356,406.06
-
-764,795,591.02
+430,022,708
 
 427,785,723
 
@@ -278,27 +255,68 @@ Résultat avant opérations extraordinaires et hors provisions et réserves (col
 924,773,567.19
 
 924,773,567.19
+###
 
-Imputations internes et subventions redistribuées (et à redistribuer)
+Charges
 
-6,985,152,670.62
+Revenus
 
-938,210,282.76
+6,753,971,454
 
-6,662,509,038.70
-
-938,210,282.76
-
-2. OPERATIONS EXTRAORDINAIRES
-Recette extraordinaire et régularisations comptables
-CHARGES ET REVENUS, HORS IMPUTATIONS INTERNES, SUBVENTIONS REDISTRIBUÉES (ET À REDISTRIBUER)
-Résultat consolidé
+Résultat de fonctionnement (col. gauche : boni / col. droite : déficit)
 
 3. INVESTISSEMENTS
-Dépenses et Recettes sans transfert du PA 1 au PF 2 (avant imputations internes)
-Imputations internes
-Dépenses et recettes sans transfert du PA au PF (après imputations internes)
-Investissements nets (col. gauche : recettes nettes / col. droite : dépenses nettes)
+
+Charges
+
+7,116,874,079
+
+Charges
+
+Revenus
+
+Charges
+
+CHARGES ET REVENUS liés aux opérations extraordinaires
+
+TOTAL CHARGES ET REVENUS, HORS IMPUTATIONS INTERNES ET SUBVENTIONS REDISTRIBUEES (ET A
+
+COMPTE 20
+
+6,992,906,397
+
+Résultat hors opérations extraordinaires, provisions et réserves (col. gauche : boni / col. droite : déficit)
+
+COMPTABLES; IMPUTATIONS INTERNES ET SUBVENTIONS REDISTRIBUEES (ET A REDISTRIBUER)
+
+Charges
+
+COMPTE 2005
+
+7,183,994,162
+
+Résultat de fonctionnement hors opérations extraordinaires (col. gauche : boni / col. droite : déficit)
+
+TOTAL CHARGES ET REVENUS, HORS OPERATIONS EXTRAORDINAIRES ET REGULARISATIONS
+
+BUDGET 2006
+
+Dépenses
+
+6,562,883,689
+
+191,087,765
+Recettes
+
+532,126,068
+
+6,689,088,356
+
+Dépenses
+
+277,816,873
+
+6,396,822,560
 
 864,722,452.15
 
@@ -308,11 +326,12 @@ Investissements nets (col. gauche : recettes nettes / col. droite : dépenses ne
 
 7,228,348,018.13
 
-Dépenses
-
+292,265,796
 Recettes
 
 470,264,273
+
+Revenus
 
 433,624,476.98
 Dépenses
@@ -326,12 +345,11 @@ Recettes
 Dépenses
 
 45,525,067.00
+###
 
-Recettes
+-
 
-394,186,053.55
-
-57,511,301.47
+-
 
 -
 
@@ -340,10 +358,11 @@ Recettes
 55,439,000.66
 
 55,439,000.66
+###
 
-50,202,318.90
+532,126,068
 
-50,202,318.90
+277,816,873
 
 470,264,273
 
@@ -352,10 +371,11 @@ Recettes
 434,825,151.66
 
 100,964,067.66
+###
 
-444,388,372.45
+-
 
-107,713,620.37
+254,309,195
 
 -
 
@@ -364,42 +384,54 @@ Recettes
 -
 
 333,861,084.00
+###
 
 -
 
-336,674,752.08
+431,332,993
 
 -
 
 333,861,084.00
-
--
-
-336,674,752.08
 
 4. FINANCEMENT
 Investissements nets
 
-431,332,993
+254,309,195
 
 Amortissements ordinaires (PA,PF)
 
-304,006,777
+281,759,193
 
-293,783,602.64
+304,006,777
 
 Amortissements liés aux opérations extraordinaires
 Résultat de fonctionnement
+Dotations aux provisions et réserves ordinaires
 
 787,878,324.95
-292,265,796
+191,087,765
 
-Dotations aux provisions et réserves ordinaires
+-
+
+-
+
+79,290,500
+
+Dotations aux provisions liées aux opérations extraordinaires
+Dissolutions de provisions ordinaires
+
+###
+293,783,602.64
+###
+
+292,265,796
 
 -
 
 433,624,476.98
 
+###
 -
 
 99,820,500
@@ -407,27 +439,19 @@ Dotations aux provisions et réserves ordinaires
 -
 
 167,837,970.39
+###
 
-Dotations aux provisions liées aux opérations extraordinaires
-Dissolutions de provisions ordinaires
-
-264,219,302.44
-
-322,643,631.92
-146,196,020.95
+310,731,000
 
 40,257,802.69
+
+-
+
 249,698,320
 
 338,569,899.47
 
-Dissolutions de provisions liées aux opérations extraordinaires
-
--
-
-588,347,980.05
-
-268,985,908.39
+395,078,267
 
 -
 
@@ -435,21 +459,12 @@ Dissolutions de provisions liées aux opérations extraordinaires
 
 -
 
-644,433,887
+85,283,668.17
+###
+
+27,449,998
 
 -
-
-569,469,832
-
--
-
-644,433,887.42
-
--
-
-837,251,040.66
-
-augmentation)
 
 -
 
@@ -457,9 +472,14 @@ augmentation)
 
 747,800,843.59
 
+###
 -
 
 Variation nette des provisions et des réserves (col. gauche : dotation nette / col. droite : dissolution nette)
+
+-
+
+231,440,500
 
 -
 
@@ -468,8 +488,13 @@ Variation nette des provisions et des réserves (col. gauche : dotation nette / 
 -
 
 170,731,929
+###
 
 Variation du découvert (col. gauche : augmentation de la fortune ou diminution du découvert / col. droite : diminution de la fortune ou
+
+-
+
+191,087,765
 
 -
 
@@ -478,28 +503,28 @@ Variation du découvert (col. gauche : augmentation de la fortune ou diminution 
 -
 
 433,624,476.98
+###
+
+Dissolutions de provisions liées aux opérations extraordinaires
+
+###
+-
+
+268,985,908.39
 
 Financement (col. gauche : excédent / col. droite : insuffisance)
 
-837,251,041
-
 5. DÉCOUVERT
-Financement
 Variation nette du patrimoine administratif - invest. nets moins amortis. - (col. gauche : diminution / col. droite :
+augmentation)
 
 augmentation du découvert)
 
 Légende :
 1
-2
 
 Patrimoine administratif
+
+2
+
 Patrimoine financier
-
--138,136,839
-
-72,455,449.64
--
-
-442,151,959
-322,643,631.92
