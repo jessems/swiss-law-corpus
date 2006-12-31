@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/816"
 title: "Ordinanza del DFI del 23 novembre 2005 concernente l'igiene nella macellazione (OIgM)"
 short: "OIgM"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-816-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-816-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’igiene nella macellazione
 817.190.1
 
 (OIgM)
-del 23 novembre 2005 (Stato 27 dicembre 2005)
+del 23 novembre 2005 (Stato 5 dicembre 2006)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 4 capoverso 4, 6 capoverso 5, 17 capoverso 5, 27 capoverso 4,
@@ -98,6 +98,9 @@ contaminazioni.
 
 parti di un animale, tutti i risultati che differiscono dallo stato normale devono essere
 comunicati alla persona che prende la decisione finale.
+6 Per le specialità gastronomiche il controllore delle carni può, di caso in caso,
+
+autorizzare deroghe alle procedure di controllo.2
 Art. 7
 
 Decisione
@@ -110,6 +113,8 @@ motivi di contestazione secondo l’allegato 7.
 
 2
 
+2
+
 a.
 
 ordinare che, prima della loro eliminazione, le carcasse e le parti non idonee
@@ -119,6 +124,9 @@ b.
 
 imporre condizioni per l’utilizzazione della carne di animali infortunati e
 macellati fuori dal macello.
+
+Introdotto dal n. I dell’O del DFE del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4811).
 
 Igiene nella macellazione
 
@@ -154,7 +162,7 @@ dell’animale interessato sarà commercializzata soltanto in caso di risultati 
 Forma e testo sono stabiliti nell’allegato 9.
 4 Per il bollo di idoneità al consumo e per tutte le bollature non ufficiali sono utiliz-
 
-zabili solo coloranti indelebili e ben visibili, ammessi dall’ordinanza del 23 novembre 20052 sugli additivi.
+zabili solo coloranti indelebili e ben visibili, ammessi dall’ordinanza del 23 novembre 20053 sugli additivi.
 
 Sezione 5: Disposizioni di natura organizzativa e tecnica
 Art. 9
@@ -172,7 +180,7 @@ settimane:
 
 b.
 
-2
+3
 
 4 minuti;
 
@@ -317,20 +325,20 @@ to 6 numeri 1 e 2, il limite d’età per i bovini è fissato a 6 mesi fino al 3
 2 Fino al 31 dicembre 2006, al posto del bollo di idoneità al consumo (allegato 9)
 
 può essere utilizzato il bollo per il controllo delle carni di cui all’allegato 5
-dell’ordinanza del 3 marzo 19953 sul controllo delle carni.
+dell’ordinanza del 3 marzo 19954 sul controllo delle carni.
 Art. 13
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 3 marzo 19954 sul controllo delle carni è abrogata.
+L’ordinanza del 3 marzo 19955 sul controllo delle carni è abrogata.
 Art. 14
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-3
 4
+5
 
 [RU 1995 1703]
 [RU 1995 1703]
@@ -560,7 +568,7 @@ Igiene nella macellazione
 817.190.1
 
 mente. Per la loro identificazione fa stato l’allegato 1 numero 12 dell’ordinanza del
-23 giugno 20045 concernente l’eliminazione dei sottoprodotti di origine animale.
+23 giugno 20046 concernente l’eliminazione dei sottoprodotti di origine animale.
 5 Nell’area del macello deve essere disponibile un luogo recintato per l’immagazzi-
 
 namento temporaneo dei prodotti del metabolismo (letame, contenuti del rumine,
@@ -605,7 +613,7 @@ dei mezzi per il trasporto delle carni.
 
 disponibili installazioni separate:
 
-5
+6
 
 a.
 
@@ -1142,7 +1150,7 @@ devono essere presentate separatamente per il controllo delle carni;
 c.
 
 devono essere asportate, se del caso, conformemente alle disposizioni
-dell’ordinanza del 3 marzo 19956 sulla pesatura degli animali macellati.
+dell’ordinanza del 3 marzo 19957 sulla pesatura degli animali macellati.
 
 2.3
 
@@ -1156,7 +1164,7 @@ l’esofago devono rimanere intatti.
 scuoiati, i suini devono essere liberati dalle setole. Per le specialità gastronomiche, il
 controllore delle carni può autorizzare deroghe caso per caso.
 
-6
+7
 
 RS 817.190.4
 
@@ -1513,7 +1521,7 @@ dal macello.
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 5
+Allegato 58
 (art. 5 cpv. 1)
 
 Preparazione della carcassa per il controllo delle carni
@@ -1529,7 +1537,9 @@ la carcassa: senza testa, scuoiata, completamente eviscerata, le membra
 sopra l’osso dello stinco (os metacarpale e os metatarsale) separate,
 senza coda; in mezzene, in quarti o in sesti;
 la testa: scuoiata, la lingua isolata in modo da consentire un’accurata
-esplorazione della cavità boccale e retroboccale;
+esplorazione della cavità boccale e retroboccale; negli animali con
+un peso di macellazione fino a 150 kg lo scuoiamento della testa e
+l’isolamento della lingua non sono necessari;
 il muso, se isolato dalla testa;
 la coda: con i muscoli dell’attaccatura;
 la trachea e l’esofago, i polmoni, il pericardio non aperto (Pericard), il
@@ -1543,6 +1553,7 @@ la mammella: non scuoiata nella zona dei seni galattofori;
 gli organi genitali femminili.
 
 1.1.2
+
 1.1.3
 1.1.4
 1.1.5
@@ -1554,7 +1565,8 @@ gli organi genitali femminili.
 1.1.11
 1.1.12
 1.2
-
+1.2.1
+1.2.2
 1.2.3
 1.2.4
 1.2.5
@@ -1563,6 +1575,10 @@ gli organi genitali femminili.
 1.2.8
 1.2.9
 1.2.10
+
+8
+
+24
 
 Le seguenti parti della carcassa possono essere asportate prima del
 controllo delle carni:
@@ -1578,6 +1594,13 @@ la cistifellea;
 la mammella: se non è destinata ad uso alimentare;
 gli organi genitali maschili.
 
+Aggiornato dal n. II dell’O del DFE del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4811).
+
+Igiene nella macellazione
+
+817.190.1
+
 2
 
 Animali della specie bovina di età inferiore a 6 settimane
@@ -1592,17 +1615,9 @@ la testa: scuoiata o non scuoiata;
 la coda: con i muscoli dell’attaccatura;
 le zampe: solo se sono destinate all’uso alimentare;
 
-1.2.1
-1.2.2
-
 2.1.2
 2.1.3
 2.1.4
-
-24
-
-Igiene nella macellazione
-
 2.1.5
 2.1.6
 2.1.7
@@ -1618,8 +1633,6 @@ Igiene nella macellazione
 2.2.5
 2.2.6
 2.2.7
-
-817.190.1
 
 la trachea e l’esofago, i polmoni (non insufflati), il cuore non aperto e il
 diaframma;
@@ -1662,8 +1675,6 @@ i reni: isolati dal tessuto adiposo e connettivo, se sono stati asportati dalla
 carcassa;
 il rumine e lo stomaco con il mesenterio;
 l’intestino con il mesenterio, nonché l’ano;
-la mammella di animali adulti;
-gli organi genitali femminili.
 
 3.1.2
 3.1.3
@@ -1673,13 +1684,28 @@ gli organi genitali femminili.
 3.1.7
 3.1.8
 3.1.9
+
+25
+
+817.190.1
+
+Derrate alimentari e oggetti d'uso
+
 3.1.10
 3.1.11
+
+la mammella di animali adulti;
+gli organi genitali femminili.
+
 3.2
-3.2.1
-3.2.2
+
 3.2.3
 3.2.4
+3.2.5
+3.2.6
+3.2.7
+3.2.8
+3.2.9
 
 Le seguenti parti della carcassa possono essere asportate prima del
 controllo delle carni:
@@ -1687,18 +1713,6 @@ il sangue;
 gli occhi negli animali di età inferiore a dodici mesi, le palpebre e i condotti uditivi esterni;
 la pelle;
 le corna o la corona;
-25
-
-817.190.1
-
-Derrate alimentari e oggetti d'uso
-
-3.2.5
-3.2.6
-3.2.7
-3.2.8
-3.2.9
-
 le zampe;
 il midollo spinale;
 la cistifellea;
@@ -1729,6 +1743,9 @@ le mammelle di scrofe madri;
 gli organi genitali femminili;
 la cotenna, se la carcassa viene scotennata.
 
+3.2.1
+3.2.2
+
 4.1.2
 4.1.3
 4.1.4
@@ -1747,16 +1764,25 @@ la cotenna, se la carcassa viene scotennata.
 4.2.5
 4.2.6
 4.2.7
+4.2.8
 
-Le seguenti parti della carcassa possono essere asportate prima del
-controllo delle carni:
+26
+
+Le seguenti parti della carcassa possono essere asportate prima
+del controllo delle carni:
 il sangue;
 gli occhi, le palpebre e i condotti uditivi esterni;
 le setole;
 gli unghioni o le zampe delle scrofe madri e dei verri adulti;
 il midollo spinale;
 la cistifellea;
-gli organi genitali maschili.
+gli organi genitali maschili;
+le mammelle di scrofe madri, purché non siano destinate ad uso
+alimentare.
+
+Igiene nella macellazione
+
+817.190.1
 
 5
 
@@ -1777,30 +1803,22 @@ la trachea tagliata e l’esofago, i polmoni, il cuore non aperto e il
 diaframma;
 il fegato;
 la milza;
-
-5.1.2
-5.1.3
-5.1.4
-5.1.5
-5.1.6
-26
-
-Igiene nella macellazione
-
-817.190.1
-
-5.1.7
-5.1.8
-5.1.9
-5.1.10
-5.1.11
-
 i reni: isolati dal tessuto adiposo e connettivo;
 lo stomaco con il mesenterio;
 l’intestino con il mesenterio, nonché l’ano;
 la mammella;
 gli organi genitali femminili.
 
+5.1.2
+5.1.3
+5.1.4
+5.1.5
+5.1.6
+5.1.7
+5.1.8
+5.1.9
+5.1.10
+5.1.11
 5.2
 5.2.1
 5.2.2
@@ -1856,10 +1874,22 @@ La carcassa dev’essere presentata come segue:
 la carcassa: spiumata, rispettivamente scuoiata, aperta per esaminare le
 cavità e i visceri. Se i visceri devono essere asportati dalla carcassa, deve
 essere possibile risalire alla carcassa da cui provengono. Su richiesta del
+27
+
+817.190.1
+
+Derrate alimentari e oggetti d'uso
+
 controllore delle carni, la testa e la colonna vertebrale devono essere
 divise a metà longitudinalmente.
-
 7.2
+7.2.1
+7.2.2
+7.2.3
+7.2.4
+7.2.5
+
+28
 
 Le seguenti parti della carcassa possono essere asportate prima del
 controllo delle carni:
@@ -1871,27 +1901,17 @@ i visceri della cavità toracica e addominale, sempre che sia stato effettuato
 un controllo secondo l’articolo 21 dell’ordinanza del 23 novembre 2005
 concernente la macellazione e il controllo delle carni.
 
-7.2.1
-7.2.2
-7.2.3
-7.2.4
-7.2.5
-
-27
-
 817.190.1
 
-Derrate alimentari e oggetti d'uso
+Igiene nella macellazione
 
-Allegato 6
+Allegato 69
 (art. 6 cpv. 1)
 
 Prescrizioni per il controllo delle carni
 1
 
 1.1
-
-1.2
 
 Animali della specie bovina di età superiore a sei settimane
 Parti della carcassa
@@ -1900,38 +1920,29 @@ da effettuare:
 
 testa, muso
 gola (cavità boccale e retroboccale)
-linfonodi retrofaringei, sottomascellari e
-parotidei (Lnn. retropharyngeales, mandibulares et parotidei)
-masseteri esterni
-(M. masseter)
-masseteri interni
-(M. pterygoideus lat. et med.)
-lingua
+linfonodi retrofaringei, sottomascellari
+e parotidei (Lnn. retropharyngeales,
+mandibulares et parotidei)
+masseteri esterni (M. masseter)
 
 esame visivo
 esame visivo
 esame visivo, incisione
 
-anello linfatico della faringe, amigdale
+masseteri interni
+(M. pterygoideus lat. et med.)
+lingua
+anello linfatico della laringe, amigdale
+
+1.2
+
 polmoni
 
 linfonodi bronchiali
 (Lnn. bifurcationis, Lnn. eparteriales)
 linfonodi mediastinici
 (Lnn. mediastinales)
-trachea
-
-1.3
-
-esofago
-pericardio
-cuore e sangue
-
-1.4
-
-diaframma
-
-28
+9
 
 esame visivo, due estese incisioni parallele alla mandibola
 esame visivo, incisione lungo
@@ -1939,6 +1950,15 @@ un unico piano
 separazione, esame visivo,
 palpazione
 esame visivo, asportazione
+Se la testa di animali con un
+peso di macellazione fino a
+150 kg non viene scuoiata, ma
+è destinata a scottatura e depilazione, essa deve essere oggetto di un accurato esame visivo.
+Si può prescindere da ulteriori
+controlli se nell’esame della
+carcassa e delle altre parti non
+sono state riscontrate alterazioni patologiche né la presenza di
+cisticerchi.
 esame visivo, palpazione, se
 destinati all’uso alimentare:
 incisione longitudinale dei rami
@@ -1948,21 +1968,23 @@ dei bronchi nel terzo posteriore
 dei polmoni;
 esame visivo, incisione
 esame visivo, incisione
-esame visivo; se il polmone è
-destinato all’uso alimentare:
-incisione longitudinale
-esame visivo
-apertura, esame visivo
-esame visivo, estese incisioni
-longitudinali del cuore, apertura di entrambi i ventricoli
-esame visivo
+
+Aggiornato dal n. II dell’O del DFE del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4811).
+
+29
 
 817.190.1
 
-Igiene nella macellazione
+Derrate alimentari e oggetti d'uso
 
 Parti della carcassa
 
+trachea
+
+1.3
+
+1.4
 1.5
 
 1.6
@@ -1976,24 +1998,39 @@ Parti della carcassa
 1.12
 1.13
 
+30
+
 da effettuare:
 
+esame visivo; se il polmone è
+destinato all’uso alimentare:
+incisione longitudinale
+esofago
+esame visivo
+pericardio
+apertura, esame visivo
+cuore e sangue
+esame visivo, estese incisioni
+longitudinali del cuore, apertura di entrambi i ventricoli
+diaframma
+esame visivo
 fegato
-
 esame visivo, palpazione,
 incisione sulla faccia gastrica
 (Facies visceralis) e alla base
-del lobo caudato (Processus
-caudatus) per svuotare i dotti
-biliari
+del lobo caudato
+(Processus caudatus) per
+svuotare i dotti biliari; negli
+animali con un peso di macellazione fino a 150 kg non è
+necessario incidere il fegato
 linfonodi periportali (Lnn. portales)
 esame visivo, incisione
 stomaco e intestino
 esame visivo
 mesenterio
 esame visivo
-linfonodi gastrici e mesenterici
 esame visivo, palpazione e, se
+linfonodi gastrici e mesenterici
 (Lnn. gastrici, Lnn. mesenterici craniales del caso, incisione
 et caudales)
 milza
@@ -2026,6 +2063,14 @@ superficie della sezione della colonna
 esame visivo
 vertebrale
 
+817.190.1
+
+Igiene nella macellazione
+
+Parti della carcassa
+
+da effettuare:
+
 2
 
 Animali della specie bovina di età inferiore a sei settimane
@@ -2034,38 +2079,14 @@ Animali della specie bovina di età inferiore a sei settimane
 
 testa
 gola (cavità boccale e retroboccale)
-linfonodi retrofaringei (Lnn. retropharyngeales)
+linfonodi retrofaringei
+(Lnn. retropharyngeales)
 lingua
 anello linfatico della faringe, amigdale
 
-esame visivo
-esame visivo
-esame visivo, incisione
-esame visivo, palpazione
-esame visivo, asportazione
-
-29
-
-817.190.1
-
 2.2
 
-Derrate alimentari e oggetti d'uso
-
-Parti della carcassa
-
-da effettuare:
-
 polmoni
-
-esame visivo, palpazione
-se destinati all’uso alimentare:
-incisione longitudinale dei rami
-principali dei bronchi, incisione
-trasversale dei rami principali
-dei bronchi nel terzo posteriore
-dei polmoni;
-esame visivo, incisione
 
 linfonodi bronchiali
 (Lnn. bifurcationis, Lnn. eparteriales)
@@ -2075,8 +2096,58 @@ trachea
 
 2.3
 
+esofago
+pericardio
+cuore e sangue
+
 2.4
 2.5
+
+diaframma
+fegato
+linfonodi periportali (Lnn. portales)
+
+esame visivo
+esame visivo
+esame visivo, incisione
+esame visivo, palpazione
+esame visivo, asportazione
+Se per la testa non è previsto lo
+scuoiamento bensì la scottatura
+e la depilazione, l’esame visivo
+deve essere accurato. Si può
+prescindere da ulteriori controlli se nell’esame della carcassa e
+delle altre parti non sono state
+riscontrate alterazioni patologiche.
+esame visivo, palpazione
+se destinati all’uso alimentare:
+incisione longitudinale dei rami
+principali dei bronchi, incisione
+trasversale dei rami principali
+dei bronchi nel terzo posteriore
+dei polmoni;
+esame visivo, incisione
+esame visivo, incisione
+esame visivo, se il polmone è
+destinato all’uso alimentare:
+incisione longitudinale
+esame visivo
+apertura, esame visivo
+esame visivo, incisioni longitudinali del cuore, apertura di
+entrambi i ventricoli
+esame visivo
+esame visivo, palpazione e, se
+del caso, incisione
+esame visivo, se del caso,
+incisione
+
+31
+
+817.190.1
+
+Derrate alimentari e oggetti d'uso
+
+Parti della carcassa
 
 2.6
 
@@ -2089,34 +2160,14 @@ trachea
 2.13
 2.14
 
-30
+da effettuare:
 
-esame visivo, incisione
-
-esame visivo, se il polmone è
-destinato all’uso alimentare:
-incisione longitudinale
-esofago
-esame visivo
-pericardio
-apertura, esame visivo
-cuore e sangue
-esame visivo, incisioni longitudinali del cuore, apertura di
-entrambi i ventricoli
-diaframma
-esame visivo
-fegato
-esame visivo, palpazione e, se
-del caso, incisione
-linfonodi periportali (Lnn. portales)
-esame visivo, se del caso,
-incisione
 stomaco e intestino
 esame visivo
 mesenterio
 esame visivo
-esame visivo, palpazione e, se
 linfonodi gastrici e mesenterici
+esame visivo, palpazione e, se
 (Lnn. gastrici, Lnn. mesenterici craniales del caso, incisione
 et caudales)
 milza
@@ -2141,14 +2192,6 @@ esame visivo, in caso di sospetto, incisione
 superficie della sezione della colonna
 esame visivo
 vertebrale
-
-817.190.1
-
-Igiene nella macellazione
-
-Parti della carcassa
-
-da effettuare:
 
 3
 
@@ -2176,19 +2219,11 @@ cuore e sangue
 3.4
 3.5
 
-3.6
-
-3.7
-3.8
-3.9
-3.10
-3.11
-3.12
-3.13
-3.14
-
 diaframma
 fegato
+
+linfonodi periportali (Lnn. portales)
+32
 
 esame visivo (salvo se la testa
 – compresi la lingua e il cervello – è esclusa dall’uso alimentare)
@@ -2204,14 +2239,32 @@ esame visivo, palpazione,
 incisione sulla faccia gastrica
 (Lobus principalis) per esaminare i dotti biliari
 esame visivo, palpazione
-esame visivo
-esame visivo
-esame visivo
 
-linfonodi periportali (Lnn. portales)
+817.190.1
+
+Igiene nella macellazione
+
+Parti della carcassa
+
+3.6
+
+3.7
+3.8
+3.9
+3.10
+3.11
+3.12
+3.13
+3.14
+
+da effettuare:
+
 stomaco e intestino
+esame visivo
 mesenterio
+esame visivo
 linfonodi gastrici e mesenterici
+esame visivo
 (Lnn. gastrici, Lnn. mesenterici craniales
 et caudales)
 milza
@@ -2237,16 +2290,6 @@ esame visivo
 superficie della sezione della colonna
 esame visivo
 vertebrale
-
-31
-
-817.190.1
-
-Derrate alimentari e oggetti d'uso
-
-Parti della carcassa
-
-da effettuare:
 
 4
 
@@ -2283,6 +2326,27 @@ esame visivo, incisioni longitudinali del cuore, apertura di
 entrambi i ventricoli
 diaframma
 esame visivo
+
+4.2
+
+4.3
+
+4.4
+
+33
+
+817.190.1
+
+Derrate alimentari e oggetti d'uso
+
+Parti della carcassa
+
+4.5
+
+da effettuare:
+
+4.16
+
 Fegato
 esame visivo, palpazione
 linfonodi periportali e pancreatici
@@ -2292,8 +2356,8 @@ stomaco e intestino
 esame visivo
 mesenterio (Mesenterium)
 esame visivo
-linfonodi gastrici e mesenterici
 esame visivo, palpazione
+linfonodi gastrici e mesenterici
 (Lnn. gastrici, Lnn. mesenterici craniales
 et caudales)
 Milza
@@ -2307,53 +2371,27 @@ esame visivo
 organi genitali (ad eccezione del pene, se esame visivo
 già scartato)
 mammelle e relativi linfonodi
-esame visivo, nelle scrofe
+esame visivo; nelle scrofe
 (Lnn. supramammarii)
-madri incisione dei linfonodi
+madri, se le mammelle sono
+destinate ad uso alimentare:
+esame visivo e incisione dei
+linfonodi
 regione ombelicale nel porcellino
 esame visivo, palpazione
-carne muscolare, tessuto adiposo e con- esame visivo
-nettivo
+carne muscolare, tessuto adiposo e
+esame visivo
+connettivo
 muscolatura
 prelievo di campioni per
 l’esame trichinoscopico
-
-4.2
-
-4.3
-
-4.4
-4.5
-4.6
-
-4.7
-4.8
-4.9
-4.10
-4.11
-4.12
-4.13
-4.14
-
-32
-
-817.190.1
-
-Igiene nella macellazione
-
-Parti della carcassa
-
-da effettuare:
-
-esame visivo
-esame visivo
-
-4.16
-
 ossa, articolazioni, guaine tendinee
+esame visivo
 superficie della sezione della colonna
+esame visivo
 vertebrale
 cotenna
+esame visivo
 
 5
 
@@ -2368,7 +2406,36 @@ mucose delle cavità nasali e delle loro
 ramificazioni
 lingua
 
+4.6
+
+4.7
+4.8
+4.9
+4.10
+4.11
+
+4.12
+4.13
+4.14
 4.15
+
+esame visivo
+esame visivo
+
+se del caso, esame visivo dopo
+ablazione del setto nasale
+separazione, esame visivo,
+palpazione
+linfonodi sottomascellari, retrofaringei e esame visivo, palpazione
+parotidei (Lnn. mandibulares, retropharyngeales et parotidei)
+amigdale
+asportazione
+
+34
+
+817.190.1
+
+Igiene nella macellazione
 
 5.2
 
@@ -2381,20 +2448,20 @@ lingua
 5.7
 5.8
 5.9
+5.10
+5.11
+5.12
+5.13
+5.14
+5.15
+5.16
 
-esame visivo
-esame visivo
-esame visivo
+Parti della carcassa
 
-se del caso, esame visivo dopo
-ablazione del setto nasale
-separazione, esame visivo,
-palpazione
-linfonodi sottomascellari, retrofaringei e esame visivo, palpazione
-parotidei (Lnn. mandibulares, retropharyngeales et parotidei)
-amigdale
-asportazione
+da effettuare:
+
 polmoni
+
 esame visivo, palpazione, se
 destinati all’uso alimentare:
 incisione longitudinale dei rami
@@ -2402,31 +2469,34 @@ principali dei bronchi, incisione
 trasversale dei rami principali
 dei bronchi nel terzo posteriore
 dei polmoni
-linfonodi bronchiali
 esame visivo, palpazione
+
+linfonodi bronchiali
 (Lnn. bifurcationis, Lnn. bronchiales)
 trachea
-esame visivo
 esofago
-esame visivo
 pericardio
-apertura, esame visivo
 cuore e sangue
+
+esame visivo
+esame visivo
+apertura, esame visivo
 esame visivo, incisioni longitudinali del cuore, apertura di
 entrambi i ventricoli
-diaframma
 esame visivo
-fegato
 esame visivo, palpazione
-linfonodi periportali e pancreatici
 esame visivo
+
+diaframma
+fegato
+linfonodi periportali e pancreatici
 (Lnn. portales)
 stomaco e intestino
 esame visivo
 mesenterio
 esame visivo
-linfonodi gastrici e mesenterici
 esame visivo
+linfonodi gastrici e mesenterici
 (Lnn. gastrici, Lnn. mesenterici craniales
 et caudales)
 milza
@@ -2437,24 +2507,6 @@ pleura
 esame visivo
 peritoneo
 esame visivo
-33
-
-817.190.1
-
-Derrate alimentari e oggetti d'uso
-
-Parti della carcassa
-
-5.10
-5.11
-5.12
-5.13
-5.14
-5.15
-5.16
-
-da effettuare:
-
 organi genitali (ad eccezione del pene, se esame visivo
 già scartato)
 mammelle e relativi linfonodi
@@ -2477,13 +2529,25 @@ melanomi nei cavalli grigi e bianchi:
 reni (devono essere isolati)
 incisione attraverso l’intero
 organo
+
+35
+
+817.190.1
+
+Derrate alimentari e oggetti d'uso
+
+Parti della carcassa
+
+da effettuare:
+
 muscolatura della spalla
+
 esame visivo, sotto la cartilagine scapolare previo distacco
 del legamento di una spalla
-linfonodi della spalla
 esame visivo
-(Lnn. subrhomboidei)
 
+linfonodi della spalla
+(Lnn. subrhomboidei)
 6
 
 Volatili da cortile, conigli selvatici
@@ -2515,17 +2579,7 @@ consumo
 
 6.4
 
-34
-
-817.190.1
-
-Igiene nella macellazione
-
-Parti della carcassa
-
 7
-
-da effettuare:
 
 Selvaggina, eccetto la selvaggina d’allevamento biungulata
 Il controllo si basa sul certificato di cui all’allegato 14 e sui dati forniti
@@ -2535,7 +2589,8 @@ dell’animale prima dell’abbattimento.
 7.1
 
 7.2
-7.3
+
+36
 
 Lepri e selvaggina da penna sono controllati a campione se non sussistono
 sospetti particolari.
@@ -2551,12 +2606,24 @@ risultati di laboratorio
 organi
 esame visivo e, se necessario,
 palpazione
+
+817.190.1
+
+Igiene nella macellazione
+
+7.3
+
+Parti della carcassa
+
+da effettuare:
+
 muscolatura
+
 prelievo di campioni per l’esame trichinoscopico su animali
 delle specie equina e suina, orsi
 e nutrie
 
-35
+37
 
 817.190.1
 
@@ -2579,7 +2646,7 @@ Carcassa intera non idonea al consumo
 
 1.1.2
 
-36
+38
 
 La carcassa e le sue parti, compreso il sangue, devono essere eliminate
 come sottoprodotti di origine animale se si costata quanto segue:
@@ -2676,7 +2743,7 @@ c. individuazione di una sostanza vietata;
 d. carcasse o loro parti, che hanno subito un trattamento fisico o a
 base di agenti decontaminanti inammissibile.
 
-37
+39
 
 817.190.1
 
@@ -2737,7 +2804,7 @@ Carcasse colpite da cisticerchi (Cysticercus bovis e Cysticercus cellulosae; viv
 devono essere immagazzinate durante un giorno ad una temperatura da
 0 a 2 °C e in seguito durante 5 giorni ad una temperatura di –20 °C.
 
-38
+40
 
 Igiene nella macellazione
 
@@ -2801,7 +2868,7 @@ Se non vi sono contestazioni secondo il numero 2.1 e se vengono constatate lesio
 l’utilizzabilità della carne rimanente, solo le parti in causa devono
 essere eliminate come sottoprodotti di origine animale.
 
-39
+41
 
 817.190.1
 
@@ -2856,7 +2923,7 @@ Se non vi sono contestazioni secondo il numero 3.1 e se vengono constatate lesio
 l’utilizzabilità della carne rimanente, solo le parti in causa devono
 essere eliminate come sottoprodotti di origine animale.
 
-40
+42
 
 817.190.1
 
@@ -2882,27 +2949,25 @@ Firma
 
 Riproduzione del bollo di idoneità al consumo
 
-41
+43
 
 817.190.1
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 9
+Allegato 910
 (art. 8)
 
 Bollo di idoneità al consumo
 Il bollo di idoneità al consumo deve presentarsi come segue:
-
-42
-
 1.
 
 Forma del bollo:
 a. carne idonea al consumo: ovale
-b. carne di animali che sono stati sottoposti alla macellazione sanitaria:
-rettangolare
-c. carne di selvaggina non eviscerata: romboidale
+b. b.
+carne di animali sottoposti alla macellazione sanitaria in luoghi
+diversi da un macello autorizzato: rettangolare
+c. carne di selvaggina macellata in una grande azienda: romboidale
 
 2.
 
@@ -2921,6 +2986,23 @@ macello e, se del caso, il numero del controllore delle carni.
 Dimensioni dei caratteri:
 a. altezza delle lettere: almeno 0,8 cm
 b. altezza delle cifre: almeno 1 cm
+
+Il bollo di idoneità al consumo per la carne di suini non sottoposti ad esame trichinoscopico e provenienti da aziende di cui all’articolo 31 capoverso 4 dell’ordinanza del
+23 novembre 200511 concernente la macellazione e il controllo delle carni è ovale,
+ha una larghezza di 4,5 cm, un’altezza di 2,7 cm e riporta il numero di controllo del
+macello. Il bollo per il controllo delle carni di cui all’allegato 5 dell’ordinanza del
+3 marzo 199512 sul controllo delle carni resta valido.
+
+10
+11
+12
+
+44
+
+Aggiornato dal n. II dell’O del DFE del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4811).
+RS 817.190
+[RU 1995 1703]
 
 817.190.1
 
@@ -2978,7 +3060,7 @@ no
 
 *Analisi microbiologica delle carni
 
-43
+45
 
 817.190.1
 
@@ -3055,7 +3137,7 @@ no
 Indicazione dei rimedi giuridici, vedi retro
 (ricorso entro 5 giorni presso l’autorità designata dal Cantone)
 
-44
+46
 
 817.190.1
 
@@ -3199,7 +3281,7 @@ Altre osservazioni: vedi retro
 L’ispettore delle carni:
 Lettera segue
 
-45
+47
 
 817.190.1
 
@@ -3239,8 +3321,7 @@ macellarli;
 
 –
 
-in caso di macellazione di un animale infortunato o di selvaggina d’allevamento biungulata7: l’uccisione e l’eviscerazione sono avvenute il … (data)
-alle ore … nel rispetto delle condizioni igieniche.
+in caso di macellazione di un animale infortunato o di selvaggina d’allevamento biungulata13: l’uccisione e l’eviscerazione sono avvenute il … (data) alle ore … nel rispetto delle condizioni igieniche.
 
 Rilasciato a
 
@@ -3250,9 +3331,9 @@ Firma
 
 Timbro ufficiale
 
-7
+13
 
-46
+48
 
 Questa dichiarazione può essere resa anche sul certificato d’accompagnamento.
 
@@ -3294,10 +3375,10 @@ Firma
 
 Timbro
 
-47
+49
 
 817.190.1
 
-48
+50
 
 Derrate alimentari e oggetti d'uso
