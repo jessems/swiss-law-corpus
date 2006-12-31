@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "332.13"
 title: "Verordnung über den Schutz der Moore von nationaler Bedeutung"
 lang: "de"
-version: "1999-12-15"
-source: "https://www.lexfind.ch/tolv/65798/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/65800/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12754"
 format: "pdf"
 ---
@@ -32,16 +32,14 @@ Art. 2
 
 Schutzgebiete
 
-1 Geschützt sind alle Hoch- und Flachmoore von nationaler Bedeutung. Vorbehalten bleiben die Verordnung über
-den Schutz des Gnappiriedes in der Gemeinde Stans 4 und die Verordnung über den Schutz des Stansstaderriedes in
-der Gemeinde Stansstad 5 .
+1 Geschützt sind alle Hoch- und Flachmoore von nationaler Bedeutung. Vorbehalten bleiben die Verordnung über den
+Schutz des Gnappiriedes in der Gemeinde Stans 4 und die Verordnung über den Schutz des Stansstaderriedes in der
+Gemeinde Stansstad 5 .
 2 Für die Grenzen der Schutzgebiete und der Pufferzonen sind die Originalpläne verbindlich, welche bei der
 zuständigen Direktion zur Einsicht aufliegen. Die im Anhang enthaltenen Übersichtspläne dienen nur der Information.
+3 Die Schutzgebiete und die Pufferzonen sind gemäss Art. 49 Abs. 3 des Baugesetzes 6 in den kommunalen
 
-Die Schutzgebiete und die Pufferzonen sind gemäss Art. 49 Abs. 3 des Baugesetzes 6 in den kommunalen
 Zonenplänen als Information zu bezeichnen.
-3
-
 II.
 
 SCHUTZBESTIMMUNGEN
@@ -104,21 +102,20 @@ Art. 5
 
 Pflege und Bewirtschaftung
 
-1 Die zuständige Direktion schliesst mit den Bewirtschafterinnen und Bewirtschaftern oder Grundeigentümerinnen
-und Grundeigentümer Vereinbarungen über die Pflege und Bewirtschaftung ab. Darin kann von den
-Schutzbestimmungen dieses Beschlusses abgewichen werden, wenn die Abweichung der bisherigen land- und
-forstwirtschaftlichen Nutzung dient und dem Schutzzweck nicht widerspricht.
+1 Die zuständige Direktion schliesst mit den Bebwirtschafterinnen und Bewirtschaftern oder Grundeigentümerinnen und
+Grundeigentümer Vereinbarungen über die Pflege und Bewirtschaftung ab. Darin kann von den Schutzbestimmungen
+dieses Beschlusses abgewichen werden, wenn die Abweichung der bisherigen land- und forstwirtschaftlichen Nutzung
+dient und dem Schutzzweck nicht widerspricht.
 2 Ist der Schutz aufgrund besonderer Verhältnisse oder neuer Erkenntnisse nicht mehr gewährleistet, sind die
 Vereinbarungen anzupassen.
 3 Kommt keine Vereinbarung zustande oder werden die Vereinbarungen nicht eingehalten, trifft die zuständige
 Direktion die erforderlichen Massnahmen.
 
 Art. 6
-1
 
 Ausnahmebewilligungen
 
-Die zuständige Direktion kann von den Schutzbestimmungen dieses Beschlusses Ausnahmen bewilligen, wenn:
+1 Die zuständige Direktion kann von den Schutzbestimmungen dieses Beschlusses Ausnahmen bewilligen, wenn:
 
 1.
 
@@ -131,13 +128,8 @@ wenn sie dem Schutz der Moore dienen;
 3.
 
 wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist.
-2
-
-Wird durch ein Vorhaben Waldareal berührt, ist das Oberforstamt anzuhören.
-
-3
-
-Die Ausnahmebewilligung befreit nicht von der Einholung der im Bundesrecht vorgesehenen Bewilligungen.
+2 Wird durch ein Vorhaben Waldareal berührt, ist das Oberforstamt anzuhören.
+3 Die Ausnahmebewilligung befreit nicht von der Einholung der im Bundesrecht vorgesehenen Bewilligungen.
 
 III.
 
@@ -151,10 +143,7 @@ Rechtsmittel
 Beschwerde erhoben werden.
 2 Gegen Entscheide des Regierungsrates kann binnen 20 Tagen nach erfolgter Zustellung beim Verwaltungsgericht
 Beschwerde erhoben werden.
-3
-
-Die Rechtsmittel aufgrund der Bundesgesetzgebung bleiben vorbehalten.
-
+3 Die Rechtsmittel aufgrund der Bundesgesetzgebung bleiben vorbehalten.
 4 Die Legitimation zur Einreichung eines Rechtsmittels richtet sich nach der kantonalen und eidgenössischen Naturund Heimatschutzgesetzgebung.
 
 IV.
@@ -165,7 +154,7 @@ Art. 8
 
 Widerhandlungen
 
-Widerhandlungen gegen diesen Beschluss werden mit Haft oder Busse bestraft (Art. 69 Heimatschutzgesetz).
+Widerhandlungen gegen diesen Beschluss werden mit Busse 9 bestraft (Art. 69 Heimatschutzgesetz 10 ).
 Art. 9
 
 Vollzug
@@ -175,10 +164,46 @@ Art. 10
 
 Inkrafttreten
 
+1 Dieser Beschluss ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
+2 Er tritt sofort in Kraft.
+
+Endnoten
 1
 
-Dieser Beschluss ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
+A 1999, 1867
 
 2
 
-Er tritt sofort in Kraft.
+SR 451; 451.32; 451.33
+
+3
+
+NG 331.1
+
+4
+
+NG 332.12
+
+5
+
+NG 332.14
+
+6
+
+NG 611.1
+
+7
+
+SR 814.013
+
+8
+
+841.1
+
+9
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+10
+
+heute Art. 46 Naturschutzgesetz, NG 331.1
