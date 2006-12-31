@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.3.1"
 title: "Gesetz über die Oberamtmänner"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/21559/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/21562/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4918"
 format: "pdf"
 ---
@@ -63,6 +63,7 @@ Résidence, domicile, absence
 
 que peut lui assigner le Conseil d’Etat.
 2 Il ne peut s’absenter de son district plus de trois jours consécutifs sans en
+
 aviser la Direction à laquelle sont rattachées les préfectures 1) qui, au
 besoin, limite l’éloignement ou sa durée.
 1) Actuellement : Direction des institutions, de l'agriculture et des forêts.
@@ -75,7 +76,9 @@ rattachées les préfectures.
 Art. 8
 Incompatibilités, fonctions accessoires
 1 La fonction de préfet est incompatible avec l’exercice d’un mandat public
-dans une commune ou une paroisse.
+dans une commune ou une paroisse ; elle est également incompatible avec
+un mandat au sein de l’Assemblée fédérale, à moins que ce ne soit pour la
+fin de la législature cantonale en cours.
 2 Au surplus, la loi sur l’exercice des droits politiques et la loi sur le statut
 du personnel de l’Etat sont applicables.
 Art. 9
