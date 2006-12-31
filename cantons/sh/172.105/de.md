@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "172.105"
 title: "Verordnung über die «Wirkungsorientierte Verwaltungsführung»"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/72897/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/72898/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14424"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ Zweck und Anwendungsbereich
 1 Bei den vom Kantonsrat 10) bezeichneten Amtsstellen, Anstalten und Betrieben (WoV-Dienststellen), für die ein Globalbudget bewilligt
 
 worden ist, wird versuchsweise ein neues Modell der Verwaltungsführung (wirkungsorientierte Verwaltungsführung) eingeführt.
-2 Der Versuchsbetrieb dauert bis zum 31. Dezember 2006. 9)
+2 Der Versuchsbetrieb dauert bis zum 31. Dezember 2008. 11)
 3 Die Verordnung legt die für die WoV-Dienststellen massgebenden Rahmenbestimmungen fest.
 
 § 2
@@ -188,7 +188,7 @@ Januar 2003 (Amtsblatt 2002, S. 2005).
 2004 (Amtsblatt 2004, S. 121).
 8) Eingefügt durch RRB vom 20. Januar 2004, in Kraft getreten am 1. Januar
 2004 (Amtsblatt 2004, S. 121).
-9) Fassung gemäss RRB vom 21. Dezember 2004, in Kraft getreten am 1. Januar
-2005 (Amtsblatt 2004, S. 1951).
 10) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004
 (Amtsblatt 2004, S. 707, S. 1263).
+11) Fassung gemäss RRB vom 12. Dezember 2006, in Kraft getreten am 1. Januar
+2007 (Amtsblatt 2006, S. 1742).
