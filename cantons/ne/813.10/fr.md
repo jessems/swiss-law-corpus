@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "813.10"
 title: "Loi sur l'emploi et l'assurance-chômage"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/62120/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/62121/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11742"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'emploi et l'assurance-chômage (LEmpl)
 
 Etat au
 er
-1 janvier 2006
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, 8, 13, 26, 27 et 34 de la Constitution de la République et
@@ -286,6 +286,7 @@ de l'observation du
 marché du travail les mesures appropriées pour lutter contre les situations de sous-enchère dans
 
 les conditions de travail.
+
 2
 
 La commission peut également être saisie de questions relevant de la lutte
@@ -713,7 +714,6 @@ demandeurs d'emploi;
 b) le subventionnement de programmes de premier emploi, de stages en
 entreprises et de semestres de motivation à l'attention des jeunes
 demandeurs d'emploi;
-
 9
 
 813.10
@@ -1210,7 +1210,7 @@ Dispositions pénales
 Dispositions
 pénales
 
-Art. 75 1Sous réserve de dispositions de la législation fédérale, celui qui, en
+Art. 7518) 1Sous réserve de dispositions de la législation fédérale, celui qui, en
 violation des dispositions de la présente loi,
 a) étant astreint à donner des renseignements ou à produire des documents,
 en fournit sciemment de faux ou d'incomplets, ou refuse d'en fournir;
@@ -1220,8 +1220,7 @@ interdisant l'accès aux emplacements et locaux;
 c) obtient ou tente d'obtenir pour lui-même ou pour autrui une allocation ou un
 subside auquel il n'avait pas droit en donnant sciemment des indications
 inexactes ou incomplètes,
-est punissable de l'amende jusqu'à 10.000 francs ou des arrêts jusqu'à
-15 jours, les deux peines pouvant être cumulées. Demeure réservée
+est punissable de l'amende jusqu'à 40.000 francs. Demeure réservée
 l'application de l'article 292 du code pénal suisse.
 2
 
@@ -1232,8 +1231,7 @@ minimum.
 Sous réserve de dispositions de la législation fédérale, les autres infractions
 aux dispositions ou aux mesures d'exécution de la présente loi, ainsi que
 l'inexécution d'une décision de l'office cantonal de conciliation en matière de
-conflits du travail sont punissables de l'amende jusqu'à 2000 francs ou des
-arrêts jusqu'à 15 jours.
+conflits du travail sont punissables de l'amende.
 4
 
 Le chef d'entreprise ou l'employeur, le mandant ou le représenté ainsi que
@@ -1244,10 +1242,12 @@ marché de l'emploi ou pour faire cesser l'empêchement répond
 personnellement de cette infraction.
 
 17)
+18)
 
 16
 
 RSN 152.130
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 
 813.10
 CHAPITRE 8
@@ -1260,13 +1260,13 @@ juridiction
 administratives
 
 Art. 76 La loi sur la procédure et la juridiction administratives (LPJA), du 27
-juin 197918), est modifiée comme suit:
+juin 197919), est modifiée comme suit:
 Art. 31, let. c
 Abrogé
 
 b) loi d'introduction Art. 77 La loi d'introduction de la loi fédérale sur le travail dans l'industrie,
 de la loi
-l'artisanat et le commerce, du 22 février 196619), est modifiée comme suit:
+l'artisanat et le commerce, du 22 février 196620), est modifiée comme suit:
 fédérale sur le
 travail dans
 Art. 4
@@ -1277,16 +1277,16 @@ commerce
 Abrogation
 
 Art. 78 Sont abrogés:
-a) la loi concernant le marché du travail, le service de l'emploi, l'assurancechômage et les mesures de crise, du 30 septembre 199620);
+a) la loi concernant le marché du travail, le service de l'emploi, l'assurancechômage et les mesures de crise, du 30 septembre 199621);
 b) le décret concernant le contrôle du marché cantonal de l'emploi, du
-24 octobre 200021);
-c) la loi concernant les contrats collectifs de travail, du 17 mai 193922);
+24 octobre 200022);
+c) la loi concernant les contrats collectifs de travail, du 17 mai 193923);
 d) le décret concernant le financement des mesures de crise destinées à lutter
 contre le chômage et à apporter un soutien aux personnes physiques
-victimes du chômage, du 25 mars 199223);
+victimes du chômage, du 25 mars 199224);
 e) le décret chargeant le Conseil d'Etat d'exécuter les dispositions de la loi
 fédérale permettant d'étendre le champ d'application de la convention
-collective de travail du 28 septembre 1956, du 15 avril 196924).
+collective de travail du 28 septembre 1956, du 15 avril 196925).
 
 Référendum et
 entrée en vigueur
@@ -1308,21 +1308,21 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 30 août 2004.
 L'entrée en vigueur est fixée avec effet au 1er septembre 2004.
 
-18)
+19)
 
 RSN 152.130
 RSN 811.10
-20)
-FO 1996 N° 75
 21)
-FO 2000 N° 84
+FO 1996 N° 75
 22)
-RLN I 734
+FO 2000 N° 84
 23)
-RLN XVI 394
+RLN I 734
 24)
+RLN XVI 394
+25)
 RLN IV 251
-19)
+20)
 
 17
 
@@ -1536,9 +1536,7 @@ a) répartition entre l'Etat et les communes ..........
 60
 61
 62
-
 63
-
 19
 
 813.10
