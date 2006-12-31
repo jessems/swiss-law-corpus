@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033"
 title: "Legge federale del 29 aprile 1998 sull'agricoltura (Legge sull'agricoltura, LAgr)"
 short: "LAgr"
 lang: "it"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20061001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20061001-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -71,8 +71,8 @@ sostiene i miglioramenti strutturali;
 
 RU 1998 3033
 1
-Queste disposizioni corrispondono agli art. 45, 46 cpv. 1, 102, 103, 104, 120, 123 e 147
-della Cost. federale del 18 apr. 1999 (RS 101).
+[CS 1 3; RU 1996 2503]. Queste disposizioni corrispondono agli art. 45, 46 cpv. 1, 102,
+103, 104, 120, 123 e 147 della Cost. federale del 18 apr. 1999 (RS 101).
 2
 Nuovo testo giusta in n. 8 dell’all. alla L sull’ingegneria genetica del 21 mar. 2003,
 in vigore dal 1° gen. 2004 (SR 814.91).
@@ -153,8 +153,8 @@ Consiglio federale prende provvedimenti di durata limitata per migliorarne la si
 2
 
 Nuova espressione giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4217 4232; FF 2002 4208 6458). Di detta modificazione è stato tenuto conto in
-tutto il presente testo.
+(RU 2003 4217 4232; FF 2002 4208 6458). Di detta modifica è stato tenuto conto in tutto
+il presente testo.
 
 910.1
 
@@ -521,7 +521,7 @@ Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 200
 Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4217 4232; FF 2002 4208 6458).
 Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° ott. 2006
-(RU 2006 3861 3862; FF 2004 6275 6289).
+(RU 2006 3861 3862; FF FF 2004 6275 6289).
 
 7
 
@@ -2506,6 +2506,14 @@ tributi federali:
 
 89
 
+RS 210
+
+35
+
+910.1
+
+Agricoltura
+
 a.
 
 le superfici agricole siano gestite in modo ecologicamente sostenibile e le
@@ -2514,14 +2522,6 @@ superfici di compensazione ecologica e i biotopi siano gestiti adeguatamente;
 b.
 
 le opere, gli impianti e gli edifici agricoli siano mantenuti in modo adeguato.
-
-RS 210
-
-35
-
-910.1
-
-Agricoltura
 
 2 In caso di negligenza grave nella gestione o nella manutenzione nonché di cura
 
@@ -2575,6 +2575,11 @@ Crediti d’investimento per provvedimenti individuali
 1 I proprietari che gestiscono essi stessi la loro azienda agricola o la gestiranno essi
 
 stessi dopo l’investimento ricevono crediti d’investimento:
+
+90
+
+36
+
 a.
 
 come aiuto iniziale unico per giovani agricoltori;
@@ -2584,22 +2589,15 @@ b.
 per la costruzione, la trasformazione e le migliorie di edifici d’abitazione e
 edifici d’economia rurale;
 
-c.91 per provvedimenti di diversificazione dell’attività nel settore agricolo e nei
-settori affini, allo scopo di creare ulteriori possibilità di reddito.
-90
-91
-
-36
-
 Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4217 4232; FF 2002 4208 6458).
-Introdotta dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4217 4232; FF 2002 4208 6458).
 
 910.1
 
 Legge federale
 
+c.91 per provvedimenti di diversificazione dell’attività nel settore agricolo e nei
+settori affini, allo scopo di creare ulteriori possibilità di reddito.
 2 Gli affittuari ricevono crediti d’investimento:
 
 a.
@@ -2649,7 +2647,7 @@ la lavorazione, l’immagazzinamento e lo smercio dei prodotti della regione;
 
 c.98 la costituzione di organizzazioni contadine di solidarietà nell’ambito della
 produzione conforme al mercato e della conduzione aziendale.
-
+91
 92
 93
 94
@@ -2658,6 +2656,8 @@ produzione conforme al mercato e della conduzione aziendale.
 97
 98
 
+Introdotta dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4217 4232; FF 2002 4208 6458).
 RS 220
 Introdotta dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4217 4232; FF 2002 4208 6458).
@@ -3444,16 +3444,14 @@ In generale
 1 Contro le decisioni di organizzazioni e ditte secondo l’articolo 180 è ammissibile il
 
 ricorso dinnanzi all’ufficio federale competente.
-2 Le decisioni prese in applicazione della presente legge e delle relative disposizioni
+2 Contro le decisioni prese in applicazione della presente legge e delle relative
 
-d’esecuzione dagli uffici federali, dai dipartimenti e dai Cantoni in ultima istanza
-possono essere impugnate dinanzi alla Commissione di ricorso del Dipartimento
-federale dell’economia (DFE); fanno eccezione le decisioni cantonali sui miglioramenti strutturali sostenuti mediante contributi.119
-2bis Le decisioni delle autorità federali di cui al capoverso 2 che concernono l’importazione, l’esportazione o l’immissione in commercio di prodotti fitosanitari possono
-essere impugnate dinanzi alla Commissione di ricorso in materia di prodotti chimici.
-I Servizi di valutazione implicati nella procedura dinanzi all’autorità inferiore sono
-invitati ad uno scambio di scritti secondo l’articolo 57 della legge federale del
-20 dicembre 1968120 sulla procedura amministrativa.121
+disposizioni d’esecuzione dagli uffici federali, dai dipartimenti e dai Cantoni in
+ultima istanza è ammissibile il ricorso al Tribunale amministrativo federale; fanno
+eccezione le decisioni cantonali sui miglioramenti strutturali sussidiati.119
+2bis Prima di decidere su ricorsi concernenti l’importazione, l’esportazione o l’immissione in commercio di prodotti fitosanitari, il Tribunale amministrativo federale
+sente gli organi di valutazione che hanno partecipato alla procedura di precedente
+istanza.120
 3 L’ufficio federale competente può avvalersi dei mezzi di ricorso del diritto federale
 
 e cantonale contro le decisioni delle autorità cantonali in applicazione della presente
@@ -3464,11 +3462,11 @@ all’ufficio federale competente. Il Consiglio federale può prevedere eccezion
 
 119
 
-Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4217 4232; FF 2002 4208 6458).
-120 RS 172.021
-121 Introdotto dal n. II 4 dell’all. alla L del 15 dic. 2000 sui prodotti chimici, in vigore dal
-1° ago. 2005 (RS 813.1; RU 2005 2293).
+Nuovo testo giusta il n. 125 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+120 Introdotto dal n. II 4 dell’all. alla L del 15 dic. 2000 sui prodotti chimici (RS 813.1).
+Nuovo testo giusta il n. 125 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 49
 
@@ -3482,7 +3480,8 @@ Contingentamento lattiero
 
 1 Contro le decisioni di prima istanza sul contingentamento lattiero è ammissibile il
 
-ricorso dinnanzi a una commissione regionale di ricorso. Le decisioni di quest’ultima possono essere impugnate dinnanzi alla Commissione di ricorso del DFE.
+ricorso dinnanzi a una commissione regionale di ricorso. Le decisioni di
+quest’ultima possono essere impugnate dinanzi al Tribunale amministrativo federale.121
 2 L’Ufficio federale ha facoltà di ricorrere contro le decisioni di prima istanza e con-
 
 tro le decisioni della commissione regionale di ricorso.
@@ -3535,6 +3534,20 @@ sequestro;
 
 h.122 multa disciplinare sino a un importo equivalente al ricavo derivante dai prodotti commercializzati illegalmente o ai contributi indebitamente riscossi o
 alle basi di calcolo notificate in modo non veritiero.
+
+121
+
+Nuovo testo del per. giusta il n. 125 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+122 Introdotta dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4217 4232; FF 2002 4208 6458).
+
+50
+
+910.1
+
+Legge federale
+
 Art. 170
 
 Riduzione e diniego di contributi
@@ -3542,18 +3555,6 @@ Riduzione e diniego di contributi
 1 I contributi possono essere ridotti o negati se il richiedente viola la presente legge,
 
 le relative disposizioni d’esecuzione o le decisioni prese in loro applicazione.
-
-122
-
-50
-
-Introdotta dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4217 4232; FF 2002 4208 6458).
-
-910.1
-
-Legge federale
-
 2 La riduzione e il diniego vigono almeno per gli anni durante i quali il richiedente
 
 ha violato le disposizioni.
@@ -3568,7 +3569,7 @@ adempite o se oneri e condizioni non sono rispettati, i contributi devono essere
 
 compensati indipendentemente dall’applicazione delle disposizioni penali.
 
-Capitolo 3: Disposizioni penali
+Capitolo 3: Disposizioni penali123
 Art. 172
 
 Delitti
@@ -3591,6 +3592,9 @@ Contravvenzioni
 1 Per quanto un’altra disposizione non commini una pena più severa, è punito con
 
 l’arresto o con la multa sino a 40 000 franchi chiunque intenzionalmente:
+
+123
+
 a.
 
 contravviene alle prescrizioni sui procedimenti di fabbricazione, sulle caratteristiche specifiche dei prodotti e sulle regioni di montagna, emanate o
@@ -3611,11 +3615,9 @@ d.
 in una procedura per l’attribuzione di contributi o di un contingente fornisce
 indicazioni inveritiere o ingannevoli;
 
-e.
-
-fabbrica o mette in commercio latte o latticini senza rispettare le prescrizioni
-o le decisioni che la Confederazione ha emanato sulla base della presente
-legge;
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
 
 51
 
@@ -3623,7 +3625,13 @@ legge;
 
 Agricoltura
 
-f.123 impianta vigneti senza autorizzazione, non osserva le disposizioni sulla classificazione o non ottempera ai suoi obblighi nel commercio del vino;
+e.
+
+fabbrica o mette in commercio latte o latticini senza rispettare le prescrizioni
+o le decisioni che la Confederazione ha emanato sulla base della presente
+legge;
+
+f.124 impianta vigneti senza autorizzazione, non osserva le disposizioni sulla classificazione o non ottempera ai suoi obblighi nel commercio del vino;
 g.
 
 contravviene alle prescrizioni sull’inseminazione artificiale di cui all’articolo 145;
@@ -3662,7 +3670,7 @@ contravviene all’obbligo di informare di cui all’articolo 183.
 multa sino a 5000 franchi chiunque intenzionalmente:
 a.
 
-si avvale di un titolo di cui agli articoli 128, 132, 134 o 135124 senza aver
+si avvale di un titolo di cui agli articoli 128, 132, 134 o 135125 senza aver
 superato i relativi esami;
 
 b.
@@ -3678,16 +3686,16 @@ Art. 174
 Comunità di persone e persone giuridiche
 
 Se l’infrazione è commessa da una persona giuridica o da una comunità di persone,
-si applicano gli articoli 6 e 7 della legge federale del 22 marzo 1974125 sul diritto
+si applicano gli articoli 6 e 7 della legge federale del 22 marzo 1974126 sul diritto
 penale amministrativo.
 
-123
+124
 
 Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4217 4232; FF 2002 4208 6458).
-124 Questi art. sono abrogati. Vedi ora la L del 13 dic. 2002 sulla formazione professionale
+125 Questi art. sono abrogati. Vedi ora la L del 13 dic. 2002 sulla formazione professionale
 (RS 412.10).
-125 RS 313.0
+126 RS 313.0
 
 52
 
@@ -3703,12 +3711,12 @@ Perseguimento penale
 2 Chi viola le prescrizioni concernenti le importazioni, le esportazioni o il transito è
 
 perseguito e punito in base alla legislazione in materia doganale. Nei casi di infrazione di esigua gravità nella gestione dei contingenti d’importazione di prodotti
-agricoli si può prescindere dal perseguimento penale.126
+agricoli si può prescindere dal perseguimento penale.127
 Art. 176
 
 Esclusione degli articoli 37 a 39 della legge sui sussidi
 
-Gli articoli 37 a 39 della legge sui sussidi del 5 ottobre 1990127 concernenti i delitti,
+Gli articoli 37 a 39 della legge sui sussidi del 5 ottobre 1990128 concernenti i delitti,
 il conseguimento fraudolento di un profitto e il perseguimento penale non sono
 applicabili.
 
@@ -3724,7 +3732,7 @@ legge non disciplini altrimenti la competenza.
 2 Può delegare al Dipartimento oppure ai servizi o uffici federali a esso subordinati il
 
 compito di emanare prescrizioni di natura prevalentemente tecnica o amministrativa.
-Art. 177a128
+Art. 177a129
 
 Accordi internazionali
 
@@ -3747,12 +3755,12 @@ il riconoscimento dei rapporti di esame, delle valutazioni della conformità e
 delle omologazioni nell’ambito della protezione dei vegetali e dei mezzi di
 produzione, nonché dei metodi di produzione;
 
-126
+127
 
 Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4217 4232; FF 2002 4208 6458).
-127 RS 616.1
-128 Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
+128 RS 616.1
+129 Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4217 4232; FF 2002 4208 6458).
 
 53
@@ -3842,20 +3850,20 @@ Controllo
 
 rilevamenti necessari all’esecuzione della presente legge, delle relative disposizioni
 d’esecuzione o delle decisioni fondate su di esse. Se l’attività di controllo riguarda
-nello stesso tempo anche l’esecuzione di altre leggi federali, essi la esercitano congiuntamente e in coordinazione con gli organi di controllo competenti.129
+nello stesso tempo anche l’esecuzione di altre leggi federali, essi la esercitano congiuntamente e in coordinazione con gli organi di controllo competenti.130
 2 Le persone, ditte o organizzazioni il cui comportamento scorretto dà adito a con-
 
 trolli, li ostacola o li impedisce sono tenute a coprire i costi che ne risultano.
 3 Il Consiglio federale può delegare singole misure di controllo e rilevamenti ai Can-
 
 toni.
-Art. 182130
+Art. 182131
 
 Perseguimento di infrazioni
 
-1 Il Consiglio federale coordina l’esecuzione della legge del 9 ottobre 1992131 sulle
+1 Il Consiglio federale coordina l’esecuzione della legge del 9 ottobre 1992132 sulle
 
-derrate alimentari, della legge del 1° ottobre 1925132 sulle dogane e della presente
+derrate alimentari, della legge del 1° ottobre 1925133 sulle dogane e della presente
 legge; può inoltre obbligare l’Amministrazione federale delle contribuzioni a fornire
 informazioni.
 2 Il Consiglio federale istituisce un servizio centrale per l’accertamento di infrazioni
@@ -3890,14 +3898,14 @@ Assistenza amministrativa fra le autorità
 le informazioni necessarie alle autorità incaricate dell’esecuzione della presente
 legge.
 
-129
+130
 
 Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4217 4232; FF 2002 4208 6458).
-130 Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
+131 Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4217 4232; FF 2002 4208 6458).
-131 RS 817.0
-132 RS 631.0
+132 RS 817.0
+133 RS 631.0
 
 55
 
@@ -3950,7 +3958,7 @@ Il Consiglio federale istituisce una commissione consultiva permanente di 15 mem
 Capitolo 2: Disposizioni transitorie
 Art. 187
 
-Disposizioni transitorie concernenti la legge sull’agricoltura133
+Disposizioni transitorie concernenti la legge sull’agricoltura134
 
 1 Le disposizioni abrogate nell’allegato alla presente legge rimangono applicabili a
 
@@ -3962,7 +3970,7 @@ modo ordinato e il processo di riforma coinvolga tutti i livelli del mercato. Du
 un periodo transitorio di cinque anni al massimo a decorrere dall’entrata in vigore
 della presente legge, esso disciplina in particolare:
 
-133
+134
 
 56
 
@@ -3996,32 +4004,32 @@ durata minima di tali contratti.
 
 rale può derogare mediante ordinanza alle disposizioni del titolo secondo se ragioni
 imperative lo richiedono.
-6 Nell’applicazione della legislazione sull’agricoltura, durante il periodo di transizione di cui all’articolo 1 lettera f dell’Accordo GATT del 15 aprile 1994134
+6 Nell’applicazione della legislazione sull’agricoltura, durante il periodo di transizione di cui all’articolo 1 lettera f dell’Accordo GATT del 15 aprile 1994135
 sull’agricoltura, i mezzi finanziari che devono essere distolti dal sostegno interno in
 virtù degli impegni GATT contratti dalla Svizzera sono devoluti a favore di provvedimenti per i quali la normativa GATT non prevede lo smantellamento. A questo
 proposito occorre tener conto della situazione economica generale e delle condizioni
 quadro sociali e finanziarie.
 7 Gli articoli 5 capoverso 2 lettera b, 10 capoverso 3, 10e, 15 capoverso 2 lettera c e
-112a della legge sull’agricoltura del 3 ottobre 1951135 rimangono in vigore per le
+112a della legge sull’agricoltura del 3 ottobre 1951136 rimangono in vigore per le
 scuole tecniche superiori sino al loro riconoscimento da parte della Confederazione
-come scuole universitarie professionali136.
+come scuole universitarie professionali137.
 8 La
 
 disposizione sui premi per la coltivazione di cereali da foraggio prevista
-dall’articolo 20 del decreto federale del 21 giugno 1991137 concernente una modifica
+dall’articolo 20 del decreto federale del 21 giugno 1991138 concernente una modifica
 temporanea della legge sull’agricoltura rimane in vigore fino all’abrogazione della
-legge del 20 marzo 1959138 sui cereali.
-9 L’articolo 10 della legge del 15 giugno 1962139 sulla vendita di bestiame, concer-
+legge del 20 marzo 1959139 sui cereali.
+9 L’articolo 10 della legge del 15 giugno 1962140 sulla vendita di bestiame, concer-
 
 nente la vendita di lana di pecore indigene, rimane in vigore durante un periodo transitorio di cinque anni; i contributi sono smantellati gradualmente.
-134
 135
-
 136
+
 137
 138
-
 139
+
+140
 
 RS 0.632.20 all. 1A.3
 [RU 1953 1133, 1962 1191 art. 14, 1967 760, 1968 95, 1971 1461 in fine, disp. fin. e
@@ -4036,7 +4044,7 @@ RU 1991 2611, 1996 2783
 [RU 1959 1021 1044, 1965 455, 1968 87 817, 1974 1676 1857 all. n. 19, 1976 1484,
 1977 2249 I 10.11, 1978 391 II 6, 1981 1499, 1985 660 I 71, 1991 857 all. n. 28 2629,
 1992 288 all. n. 48, 1993 325 I 11, 1995 1940 3470, 1996 2763, 1997 1190 II 2.
-RU 2001 1539 I 1]. Questa legge è abrogata dal 1° lug. 2001.
+RU 2001 1539 I 1]. Questa L è abrogata dal 1° lug. 2001.
 [RU 1962 1191, 1977 2249 I 941, 1978 1407, 1991 857 all. n. 29, 1992 288 all. n. 52,
 1993 325 I 13. RU 1998 3033 all. lett. i]
 
@@ -4054,23 +4062,23 @@ in cui le difficoltà finanziarie ai sensi dell’articolo 78 capoverso 2 siano 
 12 La somma dei contributi federali versati per l’esportazione (art. 26), il settore del
 latte (art. 38 a 40), il settore del bestiame da macello e della carne (art. 50) e il settore della produzione vegetale (art. 54 e 56 a 59) dev’essere ridotta di un terzo
 rispetto alle spese per il 1998, entro cinque anni dall’entrata in vigore della presente
-legge.140
+legge.141
 13 Gli effetti dei provvedimenti adottati per promuovere lo smercio (art. 12), l’esportazione (art. 26), il settore del latte (art. 38 a 40), il settore del bestiame da macello e
 della carne (art. 50) e il settore della produzione vegetale (art. 54 e 56 a 59) devono
 essere valutati cinque anni dopo l’entrata in vigore della presente legge.
 14 Il Consiglio federale emana prescrizioni sul ritiro degli anticipi concessi all’orga-
 
 nismo comune secondo l’articolo 1 capoverso 2 della legge federale del 27 giugno
-1969141 sulla commercializzazione del formaggio. I dipartimenti e gli uffici designati a tal fine dal Consiglio federale sono abilitati a dare istruzioni all’organismo
+1969142 sulla commercializzazione del formaggio. I dipartimenti e gli uffici designati a tal fine dal Consiglio federale sono abilitati a dare istruzioni all’organismo
 comune sulla realizzazione degli attivi e sull’adempimento degli obblighi; le prestazioni della Confederazione presuppongono il rispetto di tali istruzioni. La scelta dei
 liquidatori che l’organismo comune deve nominare è subordinata all’approvazione
 del dipartimento designato a tale scopo dal Consiglio federale. La Confederazione
 copre i costi di liquidazione dell’organismo comune. Il Consiglio federale vigila
 affinché i responsabili di quest’ultimo non traggano profitto dalla liquidazione; parimenti, decide in quale misura il capitale azionario debba essere rimborsato.
 15 L’articolo 55 entrerà in vigore soltanto dopo l’abrogazione della legge del
-20 marzo 1959142 sui cereali.
+20 marzo 1959143 sui cereali.
 
-Art. 187a143
+Art. 187a144
 
 Disposizioni transitorie concernenti l’abrogazione della legge
 sui cereali
@@ -4083,13 +4091,13 @@ sulla quantità di cereali panificabili indigeni ed esteri (eccettuato il grano 
 trasformati nell’anno cerealicolo 2000/2001. Se non si trovano nel mulino, i cereali
 sono forniti franco stazione del mulino.
 
-140
+141
 
 Nuovo testo giusta il n. I della LF dell’8 ott. 1999, in vigore dal 1° gen. 2001
 (RU 2000 2232 233; FF 1999 5092).
-141 [RU 1969 1067, 1991 857 all. n. 32, 1993 901 all. n. 28]
-142 Questa legge è abrogata dal 1° lug. 2001.
-143 Introdotto dal n. III della LF del 24 mar. 2000 concernente l’abrogazione della L sui
+142 [RU 1969 1067, 1991 857 all. n. 32, 1993 901 all. n. 28]
+143 Questa L è abrogata dal 1° lug. 2001.
+144 Introdotto dal n. III della LF del 24 mar. 2000 concernente l’abrogazione della L sui
 cereali, in vigore dal 1° lug. 2001 (RU 2001 1539 1541; FF 1999 8173).
 
 58
@@ -4111,7 +4119,7 @@ uffici. Emana le decisioni in relazione all’abrogazione.
 
 contingentamento dello smercio di farina panificabile per fornire informazioni e
 spiegazioni sul pane quale alimento di base sano e importante.
-Art. 187b144
+Art. 187b145
 
 Disposizioni transitorie relative alla modifica
 del 20 giugno 2003
@@ -4136,7 +4144,7 @@ animali del Paese, sempreché non siano messe all’asta conformemente al capove
 
 partire dall’anno di contingentamento 2005.
 5 L’articolo 138 entra in vigore soltanto con l’entrata in vigore della legge del
-13 dicembre 2002145 sulla formazione professionale.
+13 dicembre 2002146 sulla formazione professionale.
 6 L’articolo 139 rimane in vigore sino all’entrata in vigore della legge del 13 dicem-
 
 bre 2002 sulla formazione professionale.
@@ -4145,11 +4153,11 @@ bre 2002 sulla formazione professionale.
 ganizzazione del mercato lattiero e delle misure collaterali dopo l’abolizione del
 contingentamento lattiero.
 
-144
+145
 
 Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4217 4232; FF 2002 4208 6458).
-145 RS 412.10
+146 RS 412.10
 
 59
 
@@ -4159,7 +4167,7 @@ Agricoltura
 
 8 L’abrogazione dell’articolo 70 capoverso 5 lettera d entra in vigore il 1° gennaio
 
-2008.146
+2008.147
 
 Capitolo 3: Referendum ed entrata in vigore
 Art. 188
@@ -4168,15 +4176,15 @@ Art. 188
 3 Gli articoli 38 a 42 sono applicabili durante 10 anni dall’entrata in vigore della pre-
 
 sente legge.
-Data dell’entrata in vigore: 147 1° gennaio 1999
+Data dell’entrata in vigore: 148 1° gennaio 1999
 Art. 28 a 45 e lett. l-n dell’all.: 1° maggio 1999
 Art. 160 cpv. 7 e n. 7 dell’all: 1° agosto 1999
 
-146
+147
 
 Introdotto dal n. I 15 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore
 dal 1° gen. 2005 (RU 2004 1633 1647; FF 2003 4857).
-147 DCF del 7 dic. 1998 (RU 1998 3082).
+148 DCF del 7 dic. 1998 (RU 1998 3082).
 
 60
 
@@ -4189,62 +4197,62 @@ Abrogazione e modifica del diritto vigente
 Diritto previgente: abrogazione
 Sono abrogati:
 
-148
 149
 150
-
 151
+
 152
 153
 154
 155
 156
+157
 
 a.
 
-il decreto federale del 20 giugno 1939148 che accorda un sussidio ai Cantoni
+il decreto federale del 20 giugno 1939149 che accorda un sussidio ai Cantoni
 di Svitto e di Glarona per la costruzione della strada del Pragel tra Hintertal
 e Vorauen;
 
 b.
 
-il decreto federale del 25 settembre 1941149 che accorda un sussidio al Cantone di San Gallo per la bonifica della pianura del Reno;
+il decreto federale del 25 settembre 1941150 che accorda un sussidio al Cantone di San Gallo per la bonifica della pianura del Reno;
 
 c.
 
-la legge sull’agricoltura del 3 ottobre 1951150; è fatto salvo l’articolo 187
+la legge sull’agricoltura del 3 ottobre 1951151; è fatto salvo l’articolo 187
 capoverso 7 della presente legge;
 
 d.
 
-la legge federale del 14 dicembre 1979151 istituente contributi per la gestione
+la legge federale del 14 dicembre 1979152 istituente contributi per la gestione
 del suolo agricolo in condizioni difficili;
 
 e.
 
-il decreto federale del 28 marzo 1952152 che assegna sussidi per i lavori di
+il decreto federale del 28 marzo 1952153 che assegna sussidi per i lavori di
 bonifica fondiaria resi necessari dalle devastazioni cagionate dalle forze della natura;
 
 f.
 
-la legge federale del 23 marzo 1962153 sui crediti agricoli di investimento e
+la legge federale del 23 marzo 1962154 sui crediti agricoli di investimento e
 gli aiuti per la conduzione aziendale agricola;
 
 g.
 
-il decreto sullo zucchero del 23 giugno 1989154;
+il decreto sullo zucchero del 23 giugno 1989155;
 
 h.
 
-il decreto federale del 19 giugno 1992155 sulla viticoltura;
+il decreto federale del 19 giugno 1992156 sulla viticoltura;
 
 i.
 
-la legge federale del 15 giugno 1962156 sulla vendita di bestiame; è fatto salvo l’articolo 187 capoverso 9 della presente legge;
+la legge federale del 15 giugno 1962157 sulla vendita di bestiame; è fatto salvo l’articolo 187 capoverso 9 della presente legge;
 
 k.
 
-la legge federale del 28 giugno 1974157 sui contributi ai tenutari di bestiame
+la legge federale del 28 giugno 1974158 sui contributi ai tenutari di bestiame
 nella regione di montagna e nella zona prealpina collinare;
 
 [CS 4 1068]
@@ -4270,39 +4278,31 @@ trans. tit. X art. 6 n. 7, 1974 763, 1975 1204, 1977 2249 I 921 942 931, 1979 20
 
 Agricoltura
 
-il decreto del 29 settembre 1953158 sullo statuto del latte;
+il decreto del 29 settembre 1953159 sullo statuto del latte;
 
 l.
 
-m. il decreto federale del 16 dicembre 1988159 sull’economia lattiera;
+m. il decreto federale del 16 dicembre 1988160 sull’economia lattiera;
 n.
 
-il disciplinamento del mercato caseario del 27 giugno 1969160;
+il disciplinamento del mercato caseario del 27 giugno 1969161;
 
 o.
 
-la legge federale del 21 dicembre 1960161 sui prezzi delle merci protette e la
+la legge federale del 21 dicembre 1960162 sui prezzi delle merci protette e la
 cassa di compensazione dei prezzi delle uova e dei prodotti di uova.
 
 Modifica del diritto vigente
-1. La legge federale del 20 dicembre 1968162 sulla procedura
+1. La legge federale del 20 dicembre 1968163 sulla procedura
 amministrativa è modificata come segue:
 Art. 71 d lett. h
 ...
 
-2. La legge federale del 16 dicembre 1943163 sull’organizzazione
+2. La legge federale del 16 dicembre 1943164 sull’organizzazione
 giudiziaria è modificata come segue:
 Art. 100 cpv. 1 lett. m n. 2
 ...
 
-3. La legge sulla tariffa delle dogane del 9 ottobre 1986164
-è modificata come segue:
-Art. 4 cpv. 3 lett. c
-...
-Art. 10 cpv. 3 e 4
-...
-
-157
 158
 159
 160
@@ -4321,35 +4321,44 @@ Art. 10 cpv. 3 e 4
 1995 2077]
 [RU 1969 1067, 1991 325 all. n. 32, 1993 901 all. n. 28]
 [RU 1961 273, 1987 2324, 1993 901 all. n. 30, 1995 2097]
-RS 172.021. La modifica qui appresso è inserita nel testo menzionato.
-RS 173.110. La modifica qui appresso è inserita nel testo menzionato.
-RS 632.10. Le modifiche qui appresso sono inserite nel testo menzionato.
+RS 172.021. La modifica qui appresso è stata inserita nel testo menzionato.
+[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
+1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31
+n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1,
+1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33
+let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227
+all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155
+all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3, 1999 1118 all. n. 1 3071 n. I 2, 2000 273
+all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029
+art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133
+all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1,
+2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1].
 
 Legge federale
 
 910.1
 
-4. La legge 21 giugno 1932165 sull’alcool è modificata come segue:
+3. La legge sulla tariffa delle dogane del 9 ottobre 1986165
+è modificata come segue:
+Art. 4 cpv. 3 lett. c
+...
+Art. 10 cpv. 3 e 4
+...
+
+4. La legge 21 giugno 1932166 sull’alcool è modificata come segue:
 Art. 24 a 24quater
 Abrogati
 
-5. La legge 9 ottobre 1992166 sulle derrate alimentari è modificata
+5. La legge 9 ottobre 1992167 sulle derrate alimentari è modificata
 come segue:
 Art. 9 lett. a
 ...
 
-6. La legge federale del 24 gennaio 1991167 sulla protezione delle acque
+6. La legge federale del 24 gennaio 1991168 sulla protezione delle acque
 è modificata come segue:
 Art. 62a
 ...
-Art. 67 secondo periodo
-...
-
-7. La legge federale del 21 marzo 1969168 sul commercio dei veleni
-è modificata come segue:
-Art. 3a
-...
-Art. 32 n. 1, nuovo comma tra il comma 2 e il comma 3
+Art. 67 secondo per.
 ...
 
 165
@@ -4357,16 +4366,27 @@ Art. 32 n. 1, nuovo comma tra il comma 2 e il comma 3
 167
 168
 
+RS 632.10. Le modifiche qui appresso sono state inserite nel testo menzionato.
 RS 680
 RS 817.0. La modifica qui appresso è stata inserita nel testo menzionato.
 RS 814.20. Le modifiche qui appresso sono state inserite nel testo menzionato.
-[RU 1972 4360, 1977 2249 n. I 541, 1982 1676 all. n. 10, 1984 1122 art. 66 n. 4,
-1985 660 n. I 41, 1991 362 n. II 403, 1997 1155 all. ch. 4. RU 2004 4763 all. n. I].
 
 63
 
 910.1
 
+Agricoltura
+
+7. La legge federale del 21 marzo 1969169 sul commercio dei veleni
+è modificata come segue:
+Art. 3a
+...
+Art. 32 n. 1, nuovo comma tra il comma 2 e il comma 3
+...
+
+169
+
 64
 
-Agricoltura
+[RU 1972 4360, 1977 2249 n. I 541, 1982 1676 all. n. 10, 1984 1122 art. 66 n. 4,
+1985 660 n. I 41, 1991 362 n. II 403, 1997 1155 all. ch. 4. RU 2004 4763 all. n. I].
