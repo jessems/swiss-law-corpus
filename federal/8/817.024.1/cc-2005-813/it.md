@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/813"
 title: "Ordinanza del DFI del 23 novembre 2005 sui requisiti igienici (ORI)"
 short: "ORI"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/813/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-813-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/813/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-813-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI sui requisiti igienici
 817.024.1
 
 (ORI)
-del 23 novembre 2005 (Stato 27 dicembre 2005)
+del 23 novembre 2005 (Stato 12 dicembre 2006)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 48 capoverso 1 lettere a–d dell’ordinanza del 23 novembre 20051
@@ -46,14 +46,11 @@ d.
 
 le disposizioni igieniche particolari destinate a determinate derrate alimentari di origine animale;
 
-e.
-
-i valori limite e i valori di tolleranza per la presenza di microrganismi in derrate alimentari e oggetti d’uso.
-
-2 Sono fatti salvi i requisiti specifici formulati dall’ordinanza del 23 novembre 20052
+e.2 i criteri microbiologici per le derrate alimentari e gli oggetti d’uso.
+2 Sono fatti salvi i requisiti specifici formulati dall’ordinanza del 23 novembre 20053
 
 sulla produzione primaria.
-Art. 2
+Art. 24
 
 Deroghe
 
@@ -66,25 +63,39 @@ produttori che, direttamente o attraverso aziende al dettaglio locali, consegnan
 
 b.
 
-aziende di commercio al dettaglio che consegnano derrate alimentari ai consumatori esclusivamente per via diretta;
+aziende di commercio al dettaglio che consegnano derrate alimentari ai consumatori esclusivamente per via diretta.
 
 RU 2005 6521
 1
 RS 817.02
 2
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+3
 RS 916.020
+4
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
 
 1
 
 817.024.1
-c.
 
 Derrate alimentari e oggetti d'uso
 
-aziende situate in zone geograficamente svantaggiate; per tali zone si intendono le regioni di montagna, di cui all’allegato della legge federale del
-21 marzo 19973 sull’aiuto agli investimenti nelle regioni di montagna.
+2 In singoli casi, le competenti autorità cantonali di esecuzione possono emanare
+deroghe agli articoli 8, 10 e 14 per:
 
-2 Devono in ogni caso essere osservati i principi di cui all’articolo 47 ODerr.
+a.
+
+la fabbricazione di derrate alimentari che presentano caratteristiche tradizionali;
+
+b.
+
+aziende situate in zone geograficamente svantaggiate; per tali zone si intendono le regioni di montagna, di cui all’allegato della legge federale del
+21 marzo 19975 sull’aiuto agli investimenti nelle regioni di montagna.
+
+3 Devono in ogni caso essere osservati i principi di cui all’articolo 47 ODerr.
 
 Art. 3
 
@@ -100,16 +111,19 @@ a.
 
 siano rispettate le prescrizioni relative alla temperatura delle derrate alimentari e non sia interrotta la catena del freddo;
 
-b.
-
-non siano superati i valori limite e i valori di tolleranza per le derrate alimentari e per gli oggetti d’uso di cui agli allegati 1 e 2.
-
+b.6 siano rispettati i criteri microbiologici di cui agli allegati 1–3.
 Art. 4
 
 Categorie di prodotti
 
 Per la valutazione igienica e microbiologica si distinguono le seguenti categorie di
 prodotti:
+
+5
+6
+
+2
+
 a.
 
 prodotti pronti per il consumo:
@@ -131,39 +145,76 @@ c.
 
 oggetti d’uso.
 
-Art. 5
-
-Valori limite e valori di tolleranza per i microrganismi
-
-1 I valori limite ai sensi dell’allegato 1 definiscono la quantità di microrganismi
-
-superata la quale un prodotto è ritenuto pericoloso per la salute.
-
-3
-
-2
-
 RS 901.1
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
 
 817.024.1
 
 Igiene
 
-2 I valori di tolleranza di cui all’articolo 48 capoverso 3 e all’allegato 2 definiscono
+Art. 57
 
-la quantità di microrganismi che, in base all’esperienza, non è superata se le materie
-prime sono state scelte accuratamente, se è stata rispettata la buona prassi di fabbricazione e se il prodotto è stato conservato adeguatamente. I prodotti, i cui valori di
-tolleranza sono stati superati, sono considerati di qualità inferiore.
-Art. 6
+Criteri microbiologici, valori limite e valori di tolleranza
+per i microrganismi
 
-Metodi di esame
+1 Un criterio microbiologico è un criterio che stabilisce l’accettabilità di un prodotto,
+di una partita di derrate alimentari, di un processo o di un oggetto d’uso in base
+all’assenza, alla presenza o al numero di microrganismi o in base alla quantità delle
+relative tossine, per unità stabilita. Si distingue tra:
 
-1 I campioni devono essere controllati ufficialmente in base ai metodi microbiologici
+a.
 
-di riferimento del Manuale svizzero delle derrate alimentari4.
-2 Sono ammessi altri metodi di esame, purché sia comprovato che giungano a con-
+criterio di sicurezza delle derrate alimentari, e
 
-clusioni paragonabili a quelle dei metodi di riferimento.
+b.
+
+criterio di igiene del processo.
+
+2 Un criterio di sicurezza delle derrate alimentari e degli oggetti d’uso stabilisce
+
+l’accettabilità di un prodotto immesso sul mercato.
+3 Un criterio di igiene del processo definisce l’accettabilità del processo di fabbrica-
+
+zione. In caso di superamento di tale criterio occorre adottare misure correttive volte
+a garantire l’igiene del processo. I criteri di igiene non si applicano ai prodotti immessi sul mercato.
+4 I criteri microbiologici sono espressi mediante valori limite e valori di tolleranza.
+5 Un valore limite definisce il numero di microrganismi superato il quale un prodotto
+
+è ritenuto pericoloso per la salute.
+6 Un
+
+valore di tolleranza definisce il numero di microrganismi che, in base
+all’esperienza, non deve essere superato qualora le materie prime siano state scelte
+accuratamente, sia stata rispettata la buona prassi di fabbricazione e il prodotto sia
+stato conservato adeguatamente. I prodotti, i cui valori di tolleranza sono stati superati, sono considerati di qualità inferiore.
+Art. 68
+
+Metodi di analisi
+
+1 L’analisi microbiologica dei campioni deve essere effettuata in base ai metodi
+
+microbiologici di riferimento del Manuale svizzero delle derrate alimentari9.
+2 Sono ammessi altri metodi di analisi purché siano convalidati con il metodo di
+
+riferimento conformemente ai protocolli riconosciuti a livello internazionale e giungano a conclusioni paragonabili a quelle dei metodi di riferimento.
+
+7
+8
+9
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+Non pubblicato nella RU. Può essere richiesto presso l’UFCL, Vendita di pubblicazioni
+federali, 3003 Berna.
+
+3
+
+817.024.1
+
+Derrate alimentari e oggetti d'uso
 
 Capitolo 2:
 Prescrizioni igieniche generali per il trattamento di derrate alimentari
@@ -178,9 +229,6 @@ puliti e mantenuti sempre in buono stato.
 
 concepiti, sistemati, costruiti, ubicati e dimensionati affinché siano adempiti i
 seguenti requisiti:
-
-4
-
 a.
 
 devono poter essere mantenuti nello stato appropriato all’uso, puliti e disinfettati in modo conveniente; devono essere evitate o limitate al minimo le
@@ -203,15 +251,6 @@ d.
 
 si deve disporre, se necessario, di appropriati locali di lavorazione e depositi
 sufficientemente grandi, dotati di un sistema per il controllo della temperatura, che consentano di conservare gli alimenti in condizioni termiche adeguate e di sorvegliare o, se necessario, registrare la temperatura di conservazione;
-
-Non pubblicato nella RU. Può essere richiesto presso l’UFCL, Vendita di pubblicazioni
-federali, 3003 Berna.
-
-3
-
-817.024.1
-
-Derrate alimentari e oggetti d'uso
 
 e.
 
@@ -241,9 +280,13 @@ Disposizioni particolari per i locali
 
 essere concepiti e sistemati in modo da garantire una buona igiene delle stesse e da
 impedire una contaminazione durante le fasi di lavorazione e tra una fase e l’altra.
-2 Essi devono in particolare adempire i requisiti seguenti:
-
 4
+
+817.024.1
+
+Igiene
+
+2 Essi devono in particolare adempire i requisiti seguenti:
 
 a.
 
@@ -274,10 +317,6 @@ l’accumulo di sporcizia. Se si possono aprire verso l’esterno devono essere
 munite, se necessario, di reti antinsetti facilmente amovibili per la pulizia.
 Qualora l’apertura delle finestre provochi contaminazioni, esse devono restare chiuse durante il processo di fabbricazione, di lavorazione e trattamento;
 
-Igiene
-
-817.024.1
-
 e.
 
 le porte devono essere facili da pulire e, se necessario, da disinfettare. A tal
@@ -299,15 +338,26 @@ tare gli strumenti di lavoro e le attrezzature. Questi dispositivi devono essere
 acqua calda e fredda.
 Art. 9
 
-Vasche per il lavaggio delle derrate alimentari
+Dispositivi per il lavaggio delle derrate alimentari10
 
 1 Se necessario, vanno installati dispositivi separati, adatti al lavaggio delle derrate
 
 alimentari.
-2 Ogni dispositivo per il lavaggio delle derrate alimentari deve essere munito, a
+10
 
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+
+5
+
+817.024.1
+
+Derrate alimentari e oggetti d'uso
+
+2 Ogni dispositivo per il lavaggio delle derrate alimentari deve essere munito, a
 seconda delle necessità, di un’adeguata erogazione di acqua potabile calda o fredda.
 Deve essere mantenuto pulito e, se necessario, disinfettato.
+
 Art. 10
 
 Impianti sanitari
@@ -337,13 +387,7 @@ settore pulito.
 3 I sistemi di ventilazione devono essere installati in modo da consentire un facile
 
 accesso ai filtri e ad altri elementi da pulire o sostituire.
-
-5
-
-817.024.1
 Art. 12
-
-Derrate alimentari e oggetti d'uso
 
 Impianti mobili e distributori automatici
 
@@ -353,6 +397,8 @@ banchi vendita e impianti mobili analoghi, così come i distributori automatici 
 affinché possano essere evitati nella misura del possibile i rischi di contaminazione,
 in particolare da parte di animali, parassiti e organismi nocivi.
 2 In particolare, in caso di necessità, devono essere adempiti i seguenti requisiti:
+
+6
 
 a.
 
@@ -374,6 +420,10 @@ d.
 
 se le derrate alimentari devono essere lavate, si deve provvedere affinché le
 diverse fasi di lavorazione si svolgano in condizioni igieniche ineccepibili;
+
+Igiene
+
+817.024.1
 
 e.
 
@@ -405,21 +455,15 @@ Trasporto
 mantenuti in buono stato al fine di proteggere le derrate alimentari da contaminazioni e devono essere concepiti e costruiti in modo da poter essere puliti e disinfettati appropriatamente.
 2 Se vi è il pericolo che le derrate alimentari vengano contaminate da altre merci
 
-trasportate, i contenitori devono essere adibiti esclusivamente al trasporto di derrate
-alimentari.
+trasportate, i contenitori utilizzati devono essere adibiti esclusivamente al trasporto
+di derrate alimentari.11
 3 Se i contenitori sono adibiti al trasporto di altra merce oltre alle derrate alimentari
 
 o se vi sono trasportati contemporaneamente diversi tipi di derrate alimentari, i vari
 prodotti devono essere rigorosamente separati.
 4 Le derrate alimentari liquide, granulari o in polvere utilizzate in grandi masse
 
-devono essere trasportate in contenitori adibiti esclusivamente alle derrate alimenta6
-
-817.024.1
-
-Igiene
-
-ri. Sui contenitori deve essere specificata in una lingua ufficiale in modo visibile e
+devono essere trasportate in contenitori adibiti esclusivamente alle derrate alimentari. Sui contenitori deve essere specificata in una lingua ufficiale in modo visibile e
 indelebile la loro esclusiva destinazione al trasporto di derrate alimentari.
 5 Se sono stati utilizzati per il trasporto di merci diverse da derrate alimentari o per il
 
@@ -427,11 +471,11 @@ trasporto di diversi tipi di derrate alimentari, i contenitori devono essere pul
 6 Nei contenitori, le derrate alimentari devono essere collocate e protette in modo da
 
 limitare per quanto possibile il rischio di contaminazione.
-7 I contenitori utilizzati per il trasporto di derrate alimentari a determinate condizioni
+7 I contenitori utilizzati per il trasporto di derrate alimentari che devono essere
 
-termiche devono essere concepiti in modo da conservare le derrate alimentari a una
-temperatura adeguata e consentire il controllo delle condizioni termiche durante il
-trasporto.
+mantenute a determinate condizioni termiche, devono essere concepiti in modo da
+conservare le derrate alimentari a una temperatura adeguata e consentire il controllo
+delle condizioni termiche durante il trasporto.12
 Art. 14
 
 Attrezzature
@@ -439,6 +483,20 @@ Attrezzature
 1 I recipienti, gli apparecchi, gli strumenti e altri oggetti e attrezzature che entrano in
 
 contatto con le derrate alimentari (attrezzature) devono essere:
+11
+12
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+
+7
+
+817.024.1
+
+Derrate alimentari e oggetti d'uso
+
 a.
 
 regolarmente puliti a fondo e, se necessario, disinfettati, per evitare ogni
@@ -473,10 +531,8 @@ a.
 
 i cani che guidano o accompagnano persone disabili;
 
-b.
-
-i cani nelle sale da pranzo di ristoranti, purché il responsabile lo consenta.
-
+b.13 i cani che accompagnano clienti nelle sale da pranzo di ristoranti, purché il
+responsabile lo consenta.
 Art. 16
 
 Rifiuti
@@ -490,17 +546,10 @@ mantenuti in buono stato, facili da pulire e, se necessario, da disinfettare.
 3 I rifiuti alimentari, i sottoprodotti non commestibili e gli altri scarti devono essere
 
 depositati temporaneamente ed eliminati in modo adeguato.
-
-7
-
-817.024.1
-
-Derrate alimentari e oggetti d'uso
-
 4 I locali di deposito dei rifiuti devono essere concepiti e gestiti in modo da poter
 
-essere mantenuti puliti ed esenti da animali e parassiti. Se necessario, la temperatura
-di tali locali deve essere raffreddata.
+essere mantenuti puliti ed esenti da animali e altri organismi nocivi. Se necessario, la
+temperatura di tali locali deve essere abbassata.14
 5 I rifiuti devono essere eliminati in maniera igienicamente ineccepibile. Non devono
 
 costituire una fonte di contaminazione diretta né indiretta delle derrate alimentari.
@@ -508,13 +557,28 @@ costituire una fonte di contaminazione diretta né indiretta delle derrate alime
 
 tenuto a dimostrare alle competenti autorità cantonali di esecuzione che essi sono
 altrettanto adeguati.
+
+13
+14
+
+8
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+
+817.024.1
+
+Igiene
+
 Art. 17
 
 Rifornimento idrico
 
 1 Nelle aziende che trattano derrate alimentari, l’acqua potabile deve essere disponi-
 
-bile in quantità sufficiente, secondo l’ordinanza del DFI del 23 novembre 20055
+bile in quantità sufficiente, secondo l’ordinanza del DFI del 23 novembre 200515
 concernente l’acqua potabile, l’acqua sorgiva e l’acqua minerale.
 2 Quando si deve garantire che le derrate alimentari non siano contaminate, si utiliz-
 
@@ -550,16 +614,6 @@ derrate alimentari crude non pronte al consumo devono essere conservate
 separatamente dalle derrate alimentari pronte al consumo. Durante la trasformazione
 o la lavorazione (lavaggio, preparazione, ecc.) è opportuno adottare adeguati provvedimenti in tal senso.
 
-5
-
-8
-
-RS 817.022.102
-
-817.024.1
-
-Igiene
-
 3 Le materie prime e gli ingredienti depositati in un’azienda alimentare devono
 
 essere conservati in modo da evitare la contaminazione e un deterioramento pericoloso per la salute.
@@ -570,7 +624,17 @@ contaminazione che le rende non idonee al consumo.
 5 Le sostanze pericolose per la salute o non commestibili devono essere adeguata-
 
 mente etichettate e immagazzinate in contenitori separati e ben chiusi.
+
+15
+
+RS 817.022.102
+
+9
+
+817.024.1
 Art. 19
+
+Derrate alimentari e oggetti d'uso
 
 Derrate alimentari direttamente accessibili
 
@@ -620,12 +684,6 @@ Persone malate o ferite
 1 È vietato l’accesso ai settori di trattamento delle derrate alimentari alle persone
 
 affette da malattie acute trasmissibili attraverso le derrate alimentari.
-9
-
-817.024.1
-
-Derrate alimentari e oggetti d'uso
-
 2 Le persone che dopo la guarigione sono ancora portatrici di germi patogeni o che
 
 presentano ferite infette, piaghe o simili, non sono autorizzate ad accedere ai settori
@@ -636,6 +694,13 @@ indiretta delle derrate alimentari.
 
 in un’azienda alimentare devono annunciare immediatamente la malattia e i sintomi
 al responsabile, precisandone se possibile anche le cause.
+
+10
+
+817.024.1
+
+Igiene
+
 4 Se diverse persone occupate in un’azienda alimentare presentano contemporanea-
 
 mente malattie trasmissibili per via alimentare, il responsabile deve informare le
@@ -650,7 +715,7 @@ alimentari sia sorvegliato e abbia ricevuto un’istruzione o una formazione in 
 d’igiene delle derrate alimentari adeguata alla sua attività.
 2 Il responsabile deve garantire che il personale addetto allo sviluppo e all’applica-
 
-zione del sistema HACCP6 sia istruito in merito a tutte le questioni relative a tale
+zione del sistema HACCP16 sia istruito in merito a tutte le questioni relative a tale
 applicazione.
 Art. 24
 
@@ -678,19 +743,7 @@ particolare i valori limite e i valori di tolleranza per i microrganismi stabili
 allegati 1 e 2.
 3 La catena del freddo non deve essere interrotta. È consentito derogare alle prescri-
 
-zioni relative alla temperatura al massimo per un periodo limitato, se ciò è necessa-
-
-6
-
-10
-
-Hazard Analysis and Critical Control Points.
-
-817.024.1
-
-Igiene
-
-rio durante la preparazione, il trasporto, il deposito, la consegna o il servizio delle
+zioni relative alla temperatura al massimo per un periodo limitato, se ciò è necessario durante la preparazione, il trasporto, il deposito, la consegna o il servizio delle
 derrate alimentari e non comporta un rischio per la salute dei consumatori.
 Art. 26
 
@@ -702,9 +755,19 @@ derrate alimentari che si prestano alla surgelazione possono subire questo
 trattamento allo scopo di prolungare la loro conservabilità o aumentare la sicurezza
 igienico-batteriologica.
 
-2 La surgelazione deve modificare il meno possibile la composizione e le proprietà
+16
 
-fisiche, fisiologico-nutrizionali e organolettiche delle derrate alimentari.
+Hazard Analysis and Critical Control Points.
+
+11
+
+817.024.1
+
+Derrate alimentari e oggetti d'uso
+
+2 Tale trattamento deve modificare il meno possibile la composizione e le proprietà
+
+fisiche, fisiologico-nutrizionali e organolettiche delle derrate alimentari.17
 3I
 
 prodotti surgelati devono essere conservati a una temperatura non superiore
@@ -747,17 +810,15 @@ scopo di prolungare la loro conservabilità o aumentare la sicurezza igienicobat
 alimentari.
 2 Le derrate alimentari sono considerate:
 
+17
+
+12
+
 a.
 
 pastorizzate, se sono state riscaldate ad almeno 63 °C e conservate a questa
 temperatura o a temperatura più elevata fino all’eliminazione di tutti i germi
 patogeni vegetativi;
-
-11
-
-817.024.1
-
-Derrate alimentari e oggetti d'uso
 
 b.
 
@@ -768,6 +829,12 @@ c.
 
 sterilizzate, se sono state sottoposte a un procedimento che garantisce che la
 derrata alimentare, in condizioni normali di conservazione, non subisca alterazione microbiologica né enzimatica.
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+
+817.024.1
+
+Igiene
 
 3 Sono autorizzati altri tipi di trattamento termico entro i limiti posti dal capoverso 1.
 Sono fatte salve le disposizioni speciali per determinati prodotti di cui al capitolo 5.
@@ -809,12 +876,6 @@ la proliferazione di microrganismi nocivi.
 
 garantita in ogni momento mediante termometri adeguati e impianti di raffreddamento, surgelazione o riscaldamento ed essere oggetto di autocontrollo.
 
-12
-
-817.024.1
-
-Igiene
-
 Capitolo 5:
 Disposizioni speciali concernenti le derrate alimentari di origine
 animale
@@ -836,7 +897,12 @@ b.
 la lavorazione delle diverse partite di produzione sia cronologicamente
 distinta; oppure
 
+13
+
+817.024.1
 c.
+
+Derrate alimentari e oggetti d'uso
 
 la carne destinata alla trasformazione sia portata nei locali di lavoro progressivamente, secondo le necessità.
 
@@ -859,13 +925,9 @@ c.
 dispositivi per la disinfezione degli strumenti di lavoro, nei quali la temperatura dell’acqua non deve essere inferiore a 82 °C o di un sistema alternativo
 con effetto equivalente;
 
-d.
-
-locali la cui attrezzatura garantisca che durante le operazioni di sezionamento, disossamento, spezzettatura, fabbricazione di preparazioni di carne, confezionamento e imballaggio, la carne e le preparazioni di carne possano
-essere conservate alle temperature di cui all’articolo 31 capoverso 1, grazie a
-una temperatura ambiente non superiore a 12 °C o a un sistema alternativo
-con effetto equivalente.
-
+d.18 locali la cui attrezzatura garantisca che durante le operazioni di sezionamento, disossamento, spezzettatura, fabbricazione di preparati di carne, confezionamento e imballaggio, la carne e i preparati di carne possano essere conservati alle temperature di cui all’articolo 31 capoverso 1, grazie a una
+temperatura ambiente non superiore a 12 °C o a un sistema alternativo con
+effetto equivalente.
 3 Il capoverso 2 lettera d è applicabile solo alle aziende che beneficiano di un’auto-
 
 rizzazione secondo l’articolo 13 capoverso 1 ODerr.
@@ -883,18 +945,18 @@ del macello, oppure se le carcasse alla temperatura di macellazione sono state t
 
 evitare le contaminazioni reciproche. A questo scopo il sezionamento di specie
 diverse deve essere effettuato in tempi o in luoghi ben distinti.
-13
-
-817.024.1
 Art. 31
-
-Derrate alimentari e oggetti d'uso
 
 Prescrizioni concernenti la temperatura
 
 1 Dopo la macellazione o la fabbricazione, la carne e i prodotti della sua trasforma-
 
 zione devono essere portati al più presto e conservati alle temperature seguenti:
+
+18
+
+14
+
 a.
 
 carne di ungulati domestici, rettili d’allevamento e selvaggina (ad eccezione
@@ -905,13 +967,18 @@ b.
 carne di volatili da cortile, ratiti, conigli domestici, uccelli selvatici, conigli
 selvatici, lepri, marmotte e nutrie: 4 °C;
 
-c.
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
 
-preparazioni di carne e prodotti a base di carne: 4 °C;
+817.024.1
 
+Igiene
+
+c.19 preparati di carne e prodotti a base di carne: 4 °C;
 d.
 
-sottoprodotti della macellazione (frattaglie, sangue) di specie animali ai sensi dell’articolo 2 lettere a–e dell’ordinanza del 23 novembre 20057 sulle derrate alimentari di origine animale: 3 °C;
+sottoprodotti della macellazione (frattaglie, sangue) di specie animali ai sensi dell’articolo 2 lettere a–e dell’ordinanza del 23 novembre 200520 sulle
+derrate alimentari di origine animale: 3 °C;
 
 e.
 
@@ -939,13 +1006,13 @@ a.
 
 prodotti sterilizzati;
 
-b.
+b.21
 
-insaccati crudi da maturazione interrotta;
+insaccati crudi maturati e insaccati salmistrati crudi;
 
 c.
 
-insaccati crudi maturati e insaccati salmistrati crudi;
+...22
 
 d.
 
@@ -953,43 +1020,58 @@ altri prodotti a base di carne con un valore aw inferiore a 0,93.
 
 Art. 32
 
-Carne macinata e preparazioni di carne
+Carne macinata e preparati di carne23
 
-1 La carne surgelata usata per la produzione di carne macinata o di preparazioni di
+1 La carne surgelata usata per la produzione di carne macinata o di preparati di carne
 
-carne deve essere disossata prima della congelazione.
+deve essere disossata prima della congelazione.24
 2 La carne macinata a base di carne refrigerata deve essere preparata entro i seguenti
 
 termini dal momento della macellazione:
+
+19
+20
+21
+22
+23
+24
+
 a.
 
-7
-
-14
-
 3 giorni per i volatili da cortile;
-
-RS 817.022.108
-
-817.024.1
-
-Igiene
 
 b.
 
 6 giorni per tutti gli altri animali;
 
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+RS 817.022.108
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+Abrogata dal n. I dell’O del DFI del 15 nov. 2006, con effetto dal 1° gen. 2007
+(RU 2006 5129).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+
+15
+
+817.024.1
 c.
+
+Derrate alimentari e oggetti d'uso
 
 15 giorni per la carne di manzo disossata e imballata sotto vuoto.
 
-3 La carne macinata e le preparazioni di carne devono essere confezionate o imballa-
+3 La carne macinata e i preparati di carne devono essere confezionati o imballati
 
-te immediatamente dopo la fabbricazione, e refrigerate o surgelate alle temperature
-di cui all’articolo 31 capoverso 1.
-4 Dopo essere state scongelate, la carne macinata e le preparazioni di carne non
+immediatamente dopo la fabbricazione, e refrigerati o surgelati alle temperature di
+cui all’articolo 31 capoverso 1.25
+4 Dopo essere stati scongelati, la carne macinata e i preparati di carne non possono
 
-possono essere ricongelate.
+essere ricongelati.26
 5 Le aziende di commercio al dettaglio possono:
 
 a.
@@ -997,10 +1079,7 @@ a.
 derogare ai termini previsti dal capoverso 2, purché la sicurezza delle derrate
 alimentari sia costantemente garantita;
 
-b.
-
-vendere carne macinata e preparazioni di carne senza imballaggio.
-
+b.27 vendere carne macinata e preparati di carne senza imballaggio.
 Art. 33
 
 Carne separata meccanicamente
@@ -1031,16 +1110,27 @@ meccanicamente deve essere surgelata, confezionata, imballata e conservata surge
 5 La carne separata meccanicamente surgelata non deve essere conservata per più di
 3 mesi. Dopo essere stata scongelata, non può essere ricongelata.
 
+25
+26
+27
+
+16
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+
+817.024.1
+
+Igiene
+
 Sezione 2: Stomachi, vesciche e intestini trattati
 Art. 34
 Stomachi, vesciche e intestini trattati devono essere refrigerati e conservati alle
 temperature di cui all’articolo 31 capoverso 1. Se sono stati salati, riscaldati o essiccati, possono essere conservati a temperatura ambiente.
-
-15
-
-817.024.1
-
-Derrate alimentari e oggetti d'uso
 
 Sezione 3: Gelatina e collagene
 Art. 35
@@ -1097,6 +1187,12 @@ Fabbricazione di collagene
 1 Per essere trasportate e immagazzinate, le materie prime destinate alla fabbricazio-
 
 ne di collagene devono essere refrigerate o surgelate, a meno che non siano trasformate entro 24 ore dalla loro produzione.
+17
+
+817.024.1
+
+Derrate alimentari e oggetti d'uso
+
 2 È consentito trasportare e immagazzinare a temperatura ambiente:
 
 a.
@@ -1114,13 +1210,6 @@ pelli e pellicce trattate con soluzioni alcaline o acidi.
 3 Il collagene deve essere fabbricato mediante un procedimento che assicuri che le
 
 materie prime siano sottoposte a un trattamento di lavaggio, di adeguamento del pH
-
-16
-
-817.024.1
-
-Igiene
-
 mediante soluzioni alcaline o acidi, seguito da uno o più risciacqui, filtrazione ed
 estrusione.
 4 Possono essere utilizzati altri procedimenti, a condizione che siano considerati
@@ -1170,6 +1259,13 @@ prodotte.
 2 I ciccioli ottenuti a una temperatura non superiore a 70 °C devono essere conser-
 
 vati:
+
+18
+
+817.024.1
+
+Igiene
+
 a.
 
 a una temperatura non superiore a 7 °C per al massimo 24 ore; o
@@ -1177,12 +1273,6 @@ a una temperatura non superiore a 7 °C per al massimo 24 ore; o
 b.
 
 surgelati.
-
-17
-
-817.024.1
-
-Derrate alimentari e oggetti d'uso
 
 3 I ciccioli ottenuti a una temperatura superiore a 70 °C e con un tenore di umidità
 
@@ -1237,7 +1327,12 @@ c.
 
 le persone che hanno accesso ai locali non vi devono introdurre altri animali.
 
+19
+
+817.024.1
 Art. 41
+
+Derrate alimentari e oggetti d'uso
 
 Prodotti freschi della pesca
 
@@ -1245,12 +1340,6 @@ Prodotti freschi della pesca
 
 giunti all’azienda di destinazione, i prodotti della pesca refrigerati non imballati
 devono essere conservati sotto ghiaccio in strutture adeguate. Deve essere reimmesso ghiaccio ogni qualvolta sia necessario.
-18
-
-817.024.1
-
-Igiene
-
 2 I prodotti freschi della pesca imballati devono essere refrigerati alla temperatura
 
 del ghiaccio in fusione (non superiore a 2 °C).
@@ -1302,6 +1391,13 @@ prodotto finito.
 3 Il trattamento di cui al capoverso 1 non deve essere eseguito se, sulla base di dati
 
 epidemiologici, il responsabile è in grado di dimostrare alle competenti autorità
+
+20
+
+817.024.1
+
+Igiene
+
 cantonali di esecuzione che i fondali di provenienza non comportano alcun pericolo
 parassitario.
 4 Prima dell’immissione sul mercato, i prodotti della pesca devono essere sottoposti
@@ -1309,13 +1405,7 @@ parassitario.
 a un controllo a occhio nudo (controllo visivo), allo scopo di individuare parassiti
 visibili. I prodotti della pesca palesemente infestati da parassiti non devono essere
 consegnati per il consumo umano.
-
-19
-
-817.024.1
 Art. 43
-
-Derrate alimentari e oggetti d'uso
 
 Crostacei e molluschi trasformati
 
@@ -1361,18 +1451,18 @@ b.
 
 i prodotti della pesca cotti, affumicati a caldo o a freddo: 5 °C.
 
+21
+
+817.024.1
+
+Derrate alimentari e oggetti d'uso
+
 Sezione 7: Cosce di rana
 Art. 45
 Immediatamente dopo la produzione, le cosce di rana devono essere accuratamente
 lavate con acqua corrente potabile, refrigerate senza indugio alla temperatura del
 ghiaccio in fusione (non superiore a 2 °C) e conservate, congelate o trasformate a
 tale temperatura.
-
-20
-
-817.024.1
-
-Igiene
 
 Sezione 8: Latte e prodotti di latte
 Art. 46
@@ -1386,26 +1476,12 @@ latte non deve superare la temperatura di 10 °C.
 2 È possibile derogare a queste temperature, se il latte è raccolto o trasformato entro
 
 due ore dalla fine della mungitura.
-Art. 47
+Art. 4728
 
 Consegna di latte crudo
 
-1 Il latte crudo preimballato consegnato direttamente ai consumatori deve essere
-
-pulito meccanicamente dalle impurità, refrigerato a una temperatura non superiore a
-5 °C e conservato tale fino al momento della consegna.
-2 Se il latte crudo è consegnato aperto, il punto di consegna è tenuto a informare
-
-adeguatamente i consumatori:
-a.
-
-sul fatto che il latte crudo non è ancora pronto al consumo e che prima deve
-essere riscaldato almeno a 70 °C;
-
-b.
-
-sulla conservabilità del latte crudo e sulle relative condizioni.
-
+Il latte crudo preimballato consegnato direttamente ai consumatori deve essere pulito
+meccanicamente dalle impurità.
 Art. 48
 
 Aziende di trasformazione del latte
@@ -1428,6 +1504,11 @@ ciò è necessario per ragioni tecnologiche e la sicurezza delle derrate aliment
 3 Le aziende che fabbricano prodotti di latte devono mettere in atto procedimenti tesi
 
 a garantire che prima della trasformazione siano osservati i seguenti valori di tolleranza:
+
+28
+
+22
+
 a.
 
 latte crudo: tenore di germi inferiore a 300 000 per ml a 30 °C;
@@ -1440,27 +1521,23 @@ c.
 
 panna: tenore di germi inferiore a 300 000 per ml a 30 °C.
 
-4 I valori di cui al capoverso 3 vanno verificati sulla base di metodi di riferimento
-
-del Manuale svizzero delle derrate alimentari8.
-
-8
-
-Non pubblicato nella RU. Può essere richiesto presso l’UFCL, Vendita di pubblicazioni
-federali, 3003 Berna.
-
-21
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
 
 817.024.1
-Art. 49
 
-Derrate alimentari e oggetti d'uso
+Igiene
+
+4 I valori di cui al capoverso 3 vanno verificati sulla base di metodi di riferimento
+
+del Manuale svizzero delle derrate alimentari29.
+Art. 49
 
 Trattamento termico
 
-1 Il latte è considerato pronto al consumo soltanto se è stato sottoposto a un tratta-
+1 Il latte è considerato pronto per il consumo soltanto se è stato sottoposto a un
 
-mento sufficiente. È considerato tale:
+trattamento sufficiente. È considerato tale:30
 a.
 
 il riscaldamento a una temperatura minima di 72 °C durante 15 secondi o
@@ -1472,10 +1549,11 @@ b.
 il riscaldamento a temperatura ultra alta ai sensi dell’articolo 27 capoverso 2
 lettera b;
 
-c.
-
-la sterilizzazione ai sensi dell’articolo 27 capoverso 2 lettera c;
-
+c.31 la sterilizzazione ai sensi dell’articolo 27 capoverso 2 lettera c, purché la
+stabilità microbiologica dei prodotti dopo un periodo d’incubazione di
+15 giorni a 30 °C o di 7 giorni a 55 °C in un recipiente chiuso o dopo che sia
+stato applicato un altro metodo in grado di dimostrare un trattamento termico
+appropriato, sia assicurata;
 d.
 
 altri trattamenti che portino a una conservabilità e a un’igienizzazione equivalenti almeno a quelle dei procedimenti menzionati alla lettera a.
@@ -1500,12 +1578,29 @@ termico
 deve essere versato in contenitori chiusi, per evitare contaminazioni. Il sistema di
 chiusura deve essere concepito in modo da poter riconoscere e verificare facilmente
 se il contenitore è stato aperto.
+
+29
+30
+31
+
+Non pubblicato nella RU. Può essere richiesto presso l’UFCL, Vendita di pubblicazioni
+federali, 3003 Berna.
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+
+23
+
+817.024.1
+
+Derrate alimentari e oggetti d'uso
+
 2 Immediatamente
 
 dopo il trattamento termico, il latte pastorizzato deve essere
-raffreddato a una temperatura non superiore a 5 °C e conservatovi fino al momento
-della consegna.
 
+raffreddato.32
 3 Il latte riscaldato a temperatura ultra alta e il latte sterilizzato non devono più
 essere sottoposti a un nuovo riscaldamento.
 
@@ -1518,31 +1613,16 @@ Consegna di latte pronto al consumo
 gnati preimballati; fa eccezione il latte destinato a esercizi pubblici e mense collettive.
 2 Il latte pastorizzato può essere consegnato aperto ai consumatori, se il dispositivo
 
-di mescita (recipiente, rubinetto ecc, ) garantisce un prelievo privo di contaminazio22
-
-817.024.1
-
-Igiene
-
-ni. Il punto di consegna è tenuto a informare i consumatori sulla conservabilità del
+di mescita (recipiente, rubinetto ecc, ) garantisce un prelievo privo di contaminazioni. Il punto di consegna è tenuto a informare i consumatori sulla conservabilità del
 latte e sulle relative condizioni.
-Art. 52
-
-Temperature per i prodotti di latte
-
-1 Dopo la fabbricazione, i prodotti di latte devono essere refrigerati a una temperatu-
-
-ra non superiore a 5 °C e conservati in tale stato fino al momento della consegna.
-2 Fanno eccezione i prodotti UHT non aperti e i prodotti stabilizzati per essere
-
-conservati a temperatura ambiente.
+Art. 5233
 Art. 53
 
 Latte e prodotti di latte di altri mammiferi
 
-1 Gli articoli 46–52 sono applicabili per analogia al latte di altri mammiferi e ai
+1 Gli articoli 46–52, eccettuato l’articolo 48 capoverso 3, sono applicabili per analo-
 
-prodotti derivati.
+gia al latte di altri mammiferi e ai prodotti derivati.34
 2 Nel caso di latte che, per motivi tecnici legati alla produzione, non può essere
 
 sottoposto a trattamento termico (p. es. latte di giumenta), il responsabile deve
@@ -1565,6 +1645,23 @@ temperatura deve essere mantenuta, nella misura del possibile, costante.
 3 Le uova devono essere consegnate al consumatore entro 21 giorni dalla deposi-
 
 zione.
+32
+33
+34
+
+24
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+Abrogato dal n. I dell’O del DFI del 15 nov. 2006, con effetto dal 1° gen. 2007
+(RU 2006 5129).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+
+817.024.1
+
+Igiene
+
 Art. 55
 
 Aziende di lavorazione delle uova
@@ -1581,12 +1678,7 @@ b.
 la rottura delle uova per la raccolta del contenuto e l’eliminazione delle parti
 di gusci e delle membrane.
 
-23
-
-817.024.1
 Art. 56
-
-Derrate alimentari e oggetti d'uso
 
 Separazione delle uova di diverse specie
 
@@ -1608,11 +1700,11 @@ zioni, in particolare separando le fasi di lavorazione.
 
 È parimenti vietato procedere a centrifugazione di gusci vuoti per ottenere residui di
 albumi destinati al consumo umano.
-4 Dopo la rottura, ogni parte dell’uovo deve essere sottoposta al più presto a un
+4 Dopo la rottura, ogni parte dell’uovo liquido deve essere sottoposta al più presto a
 
-trattamento per eliminare i rischi microbiologici o per ridurli a un livello accettabile.
-Una partita il cui trattamento sia stato insufficiente può essere sottoposta immediatamente a un nuovo trattamento nella stessa azienda, purché sia in questo modo resa
-idonea al consumo.
+un trattamento per eliminare i rischi microbiologici o per ridurli a un livello accettabile. Una partita il cui trattamento sia stato insufficiente può essere sottoposta
+immediatamente a un nuovo trattamento nella stessa azienda, purché sia in questo
+modo resa idonea al consumo.35
 5 L’albume destinato alla fabbricazione di albumina in polvere o cristallizzata sotto-
 
 posta a successivo trattamento termico non deve essere trattato ai sensi del capoverso 4.
@@ -1628,6 +1720,17 @@ privati degli zuccheri, purché tale processo sia eseguito al più presto.
 8 Gli ovoprodotti che non siano stati stabilizzati per la conservazione a temperatura
 
 ambiente devono essere refrigerati a una temperatura non superiore a 4 °C.
+35
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+
+25
+
+817.024.1
+
+Derrate alimentari e oggetti d'uso
+
 9 I prodotti da congelare devono essere surgelati immediatamente dopo il tratta-
 
 mento.
@@ -1637,15 +1740,161 @@ Art. 58
 Se per la produzione di una derrata alimentare sono utilizzati prodotti di base di
 origine animale contenenti anche ingredienti di origine vegetale (p. es. ravioli), i
 prodotti di base di origine animale devono essere ottenuti e trasformati secondo le
+disposizioni speciali del presente capitolo e dell’ordinanza del 23 novembre 200536
+sulle derrate alimentari di origine animale.
 
-24
+Capitolo 5a37
+Disposizioni speciali per l’analisi e la campionatura microbiologici
+Art. 58a
+
+Obblighi del responsabile
+
+1 Il responsabile deve prendere tutti i provvedimenti necessari nell’ambito del suo
+
+controllo autonomo, affinché:
+a.
+
+i criteri di igiene del processo siano rispettati per le materie prime e le derrate alimentari sottoposte al suo controllo;
+
+b.
+
+i criteri di sicurezza alimentare applicabili per l’intera durata del periodo di
+conservabilità dei prodotti possano essere rispettati a condizioni ragionevolmente prevedibili di distribuzione, conservazione e uso.
+
+2 Nel convalidare o verificare il corretto funzionamento delle sue procedure basate
+
+sui principi del metodo HACCP o sulla corretta prassi igienica, il responsabile
+effettua, all’occorrenza, analisi fondate sui criteri microbiologici definiti negli allegati 1, 2 e 3.
+Art. 58b
+
+Analisi e campionatura microbiologici
+
+1 Il numero di unità campionarie da prelevare secondo i piani di campionatura di cui
+
+agli allegati 1–3 può essere ridotto se il responsabile è in grado di documentare
+l’applicazione da parte sua di procedure efficaci basate sui principi del metodo
+HACCP.
+2 Se le analisi hanno lo scopo di valutare in modo specifico l’accettabilità di una
+
+partita di derrate alimentari o di un determinato processo, occorre rispettare almeno i
+piani di campionatura di cui agli allegati 1 e 3.
+
+36
+37
+
+26
+
+RS 817.022.108
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
 
 817.024.1
 
 Igiene
 
-disposizioni speciali del presente capitolo e dell’ordinanza del 23 novembre 20059
-sulle derrate alimentari di origine animale.
+3 Il responsabile può applicare altre procedure di campionatura e di analisi se può
+
+dimostrare all’autorità di esecuzione competente che tali procedure forniscono
+garanzie almeno equivalenti. Queste procedure possono prevedere siti di campionatura alternativi e l’utilizzazione di analisi delle tendenze.
+4 Le analisi basate su altri microrganismi e su valori connessi nonché l’esecuzione di
+
+analisi diverse da quelle microbiologiche sono autorizzate solo per i criteri di igiene
+del processo.
+Art. 58c
+
+Frequenza della campionatura
+
+1 Nel quadro del controllo autonomo il responsabile stabilisce la frequenza della
+
+campionatura.
+2 La frequenza della campionatura può essere adeguata alla natura e alle dimensioni
+
+dell’azienda del settore alimentare purché la sicurezza dei prodotti sia garantita in
+ogni momento.
+3 Il responsabile di un’azienda del settore alimentare che produce carne macinata,
+
+preparati di carne o carni separate meccanicamente preleva almeno una volta alla
+settimana campioni per l’analisi microbiologica. Il giorno di campionatura deve
+variare di settimana in settimana, affinché sia coperto ogni giorno della stessa.
+4 La frequenza della campionatura può essere ridotta a una volta ogni quindici
+
+giorni:
+a.
+
+per analisi destinate alla ricerca di E. coli e di germi aerobi mesofili qualora
+si ottengano risultati soddisfacenti per sei settimane consecutive;
+
+b.
+
+per analisi destinate alla ricerca di Salmonella qualora si ottengano risultati
+soddisfacenti per 30 settimane consecutive.
+
+5 Le aziende di commercio al dettaglio sono esonerate dagli obblighi di cui ai capo-
+
+versi 3 e 4.
+Art. 58d
+
+Campionatura nelle aree di trasformazione e delle attrezzature
+
+1 Se necessario per verificare il rispetto dei criteri, sono prelevati campioni dalle aree
+
+di trasformazione e dalle attrezzature utilizzate, impiegando come metodo di riferimento la norma ISO/DIN 1859338.
+2 Le aziende del settore alimentare che fabbricano derrate alimentari pronte per il
+
+consumo che possono presentare un rischio per la salute umana dovuto a Listeria
+monocytogenes, prelevano campioni nelle aree di lavorazione e dalle attrezzature
+utilizzate per individuare la presenza di Listeria monocytogenes nell’ambito del loro
+piano di campionatura.
+3 Le aziende del settore alimentare che fabbricano alimenti in polvere per lattanti o
+derrate alimentari in polvere a fini medici speciali destinate a bambini di età inferio38
+
+Le norme tecniche sono consultabili gratuitamente presso l’Ufficio federale della sanità
+pubblica, 3003 Berna oppure possono essere ordinate dietro pagamento presso
+l’Associazione svizzera di normalizzazione, Bürglistrasse 29, 8400 Winterthur o
+all’indirizzo www.snv.ch.
+
+27
+
+817.024.1
+
+Derrate alimentari e oggetti d'uso
+
+re ai sei mesi che possono comportare un rischio da Enterobacter sakazakii tengono
+sotto sorveglianza, nell’ambito del loro piano di campionatura, le aree di lavorazione
+e le attrezzature utilizzate per individuare la presenza di enterobatteriacee.
+Art. 58e
+
+Analisi delle tendenze
+
+Il responsabile analizza le tendenze dei risultati delle analisi microbiologiche. Qualora osservi una tendenza verso risultati insoddisfacenti, adotta senza indugio provvedimenti adeguati per correggere la situazione e prevenire l’insorgere di rischi
+microbiologici.
+Art. 58f
+
+Risultati insoddisfacenti
+
+1 Qualora i risultati delle analisi fondate sui criteri di cui agli allegati 1–3 siano
+
+insoddisfacenti, il responsabile adotta le misure correttive stabilite nell’ambito del
+controllo autonomo nonché le misure di cui ai capoversi 2–5.
+2 Il responsabile adotta misure per individuare la causa dei risultati insoddisfacenti al
+
+fine di evitare che la contaminazione microbiologica inaccettabile si verifichi nuovamente.
+3 Se un valore limite è superato il prodotto o la partita di derrate alimentari sono
+
+ritirati o richiamati conformemente all’articolo 54 ODerr. I prodotti immessi sul
+mercato che non hanno ancora raggiunto lo stadio della vendita al dettaglio possono
+essere sottoposti a un’ulteriore trasformazione destinata a eliminare il rischio in
+questione. Tale trattamento può essere eseguito soltanto da un’azienda del settore
+alimentare che non appartiene al livello della vendita al dettaglio.
+4 I prodotti o le partite di derrate alimentari ritirati o richiamati possono essere
+
+utilizzati per scopi diversi da quelli a cui erano destinati inizialmente, purché tale
+uso non comporti un rischio per la salute umana o animale, sia stato deciso
+nell’ambito delle procedure basate sui principi del metodo HACCP e sia autorizzato
+dall’autorità di esecuzione competente.
+5 Se i risultati relativi ai criteri di igiene del processo sono insoddisfacenti, vanno
+
+adottate le misure previste nell’allegato 3
 
 Capitolo 6: Disposizioni finali
 Art. 59
@@ -1654,11 +1903,18 @@ Adeguamento degli allegati
 
 L’Ufficio federale della sanità pubblica adegua regolarmente gli allegati alla presente ordinanza allo stato attuale della scienza e della tecnica nonché al diritto dei più
 importanti partner commerciali della Svizzera.
+
+28
+
+817.024.1
+
+Igiene
+
 Art. 60
 
 Diritto previgente: abrogazione
 
-L’ordinanza sui requisiti igienici del 26 giugno 199510 è abrogata.
+L’ordinanza sui requisiti igienici del 26 giugno 199539 è abrogata.
 Art. 61
 
 Disposizioni transitorie
@@ -1673,663 +1929,505 @@ Art. 62
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
+Disposizione finale della modifica del 15 novembre 200640
+Le derrate alimentari e gli oggetti d’uso possono ancora essere fabbricati secondo il
+diritto previgente fino al 30 giugno 2007. Possono essere consegnati ai consumatori
+fino a esaurimento delle scorte.
 
-9
-10
+39
+40
 
-RS 817.022.108
 [RU 1995 3445, 1998 321, 2000 368, 2002 839, 2004 543]
-
-25
-
-817.024.1
-
-Derrate alimentari e oggetti d'uso
-
-Allegato 1
-(art. 3 cpv. 2 lett. b, 5 cpv. 1 e 25 cpv. 2)
-
-Valori limite per i microrganismi
-legenda:
-
-nr
-= non rilevabili
-UFC = unità formanti colonia
-
-metodi:
-
-metodi di riferimento del Manuale svizzero delle derrate alimentari11
-
-Microrganismi
-
-Categorie di prodotti/Prodotti
-
-Bacillus cereus
-
-– derrate alimentari non pronte per il consumo
-– derrate alimentari pronte per il consumo,
-eccetto le spezie
-– alimenti per lattanti e alimenti di proseguimento, pronti o meno per il consumo
-– acqua potabile
-– derrate alimentari pronte per il consumo
-– derrate alimentari non pronte per il consumo
-– derrate alimentari pronte per il consumo
-– alimenti per lattanti e alimenti di proseguimento, pronti o meno per il consumo
-– derrate alimentari pronte per il consumo
-– latte e prodotti di latte pronti per il consumo
-– alimenti per lattanti e alimenti di proseguimento, pronti o meno per il consumo
-– cosmetici per bimbi e cosmetici da applicarsi
-in prossimità degli occhi
-– acqua potabile
-– alimenti per lattanti e alimenti di proseguimento pronti o meno per il consumo
-– derrate alimentari pronte per il consumo
-– derrate alimentari non pronte per il consumo
-– derrate alimentari pronte per il consumo
-– alimenti per lattanti e alimenti di proseguimento non pronti per il consumo
-– alimenti per lattanti e alimenti di proseguimento pronti per il consumo
-
-Campylobacter spp.
-termotollerante
-Clostridium perfringens
-
-Listeria monocytogenes
-
-Pseudomonas aeruginosa
-Salmonella spp.
-
-Stafilococchi a coagulasi
-positiva
-
-11
-
-26
-
-Valori limite UFC
-
-105 per g
-104 per g
-103 per g
-nr per 5 l
-nr per 25 g
-105 per g
-104 per g
-103 per g
-102 per g
-nr per 25 g
-nr per 25 g
-101 per g
-nr per 5 l
-nr per 50 g
-nr per 25 g
-105 per g
-104 per g
-103 per g
-102 per g
-
-Non pubblicato nella RU. Può essere richiesto presso l’UFCL, Vendita di pubblicazioni
-federali, 3003 Berna.
-
-817.024.1
-
-Igiene
-
-Allegato 2
-(art. 3 cpv. 2 lett. b, 5 cpv. 2 e 25 cpv. 2)
-
-Valori di tolleranza per microrganismi
-A. Prodotti
-legenda:
-
-UFC = unità formanti colonia
-
-metodi:
-
-metodi di riferimento del Manuale svizzero delle derrate alimentari12
-
-Prodotto
-
-criteri d’analisi
-
-valori di
-tolleranza
-UFC
-
-1
-
-Latte pastorizzato
-
-2
-
-Latticello, siero di
-latte, bevande a base
-di latte, di siero di
-latte, di latticello
-
-Germi aerobi, mesofili
-Enterobacteriaceae
-Germi aerobi, mesofili
-Enterobacteriaceae
-
-100 000/g
-10/g
-100 000/g
-10/g
-
-3
-
-Latte acido, yogurt,
-denso, rimestato,
-liquido, con o senza
-ingredienti
-Kefir
-Latte in polvere
-
-4
-5
-6
-61
-62
-
-Panna
-– fluida,
-pastorizzata
-– montata,
-pastorizzata
-
-Enterobacteriaceae
-Lieviti
-
-10/g
-1 000/g
-
-Enterobacteriaceae
-Germi aerobi, mesofili
-Enterobacteriaceae
-
-10/g
-50 000/g
-10/g
-
-Germi aerobi, mesofili
-Enterobacteriaceae
-Germi aerobi, mesofili
-Escherichia coli
-Stafilococchi a coagulasi
-positiva
-Germi aerobi, mesofili
-Enterobacteriaceae
-
-100 000/g
-10/g
-1 mio/g
-10/g
-100/g
-
-osservazioni
-
-Per i prodotti
-acidulati non è
-possibile applicare il valore
-relativo ai germi
-aerobi mesofili.
-
-63
-
-– montata, UHT
-
-12
-
-Non pubblicato nella RU. Può essere richiesto presso l’UFCL, Vendita di pubblicazioni
-federali, 3003 Berna.
-
-100 000/g
-10/g
-
-27
-
-817.024.1
-
-Prodotto
-
-Derrate alimentari e oggetti d'uso
-
-criteri d’analisi
-
-valori di
-tolleranza
-UFC
-
-7
-71
-
-Formaggi
-Formaggi extra duri Escherichia coli
-Stafilococchi a coagulasi
-e duri nonché
-formaggio grattugiato positiva
-e miscele di formaggi
-duri
-
-72
-
-Formaggi semiduri
-nonché formaggio
-grattugiato e
-miscele di
-formaggi semiduri
-
-Escherichia coli
-Stafilococchi a coagulasi
-positiva
-
-1 000/g
-1 000/g
-
-73
-
-Formaggio a pasta
-molle (compresa la
-porzione di crosta
-commestibile)
-Formaggio fresco
-
-Escherichia coli
-Stafilococchi a coagulasi
-positiva
-
-1 000/g
-1 000/g
-
-Enterobacteriaceae
-Stafilococchi a coagulasi
-positiva
-Enterobacteriaceae
-Stafilococchi a coagulasi
-positiva
-
-1 000/g
-100/g
-
-Germi aerobi, mesofili
-Escherichia coli
-Lieviti
-
-100 000/g
-10/g
-50 000/g
-
-Germi aerobi, mesofili
-Escherichia coli
-Stafilococchi a coagulasi
-positiva
-
-1 mio/g
-10/g
-100/g
-
-74
-75
-
-8
-81
-
-Formaggio fuso,
-formaggio fuso
-da spalmare,
-preparazioni di
-formaggio fuso
-Burro
-– da panna
-pastorizzata
-
-82
-
-– da panna
-non pastorizzata
-
-13
-
-RS 817.022.108
-
-28
-
-10/g
-100/g
-
-osservazioni
-
-Formaggi
-grattugiati e
-miscele di
-formaggi:
-v. anche art. 42
-O sulle derrate
-alimentari di
-origine animale13
-Formaggi
-grattugiati e
-miscele di
-formaggi:
-v. anche art. 42
-O sulle derrate
-alimentari di
-origine animale
-
-10/g
-100/g
-
-Per il burro
-acidulato di cui
-all’art. 51 cpv. 2
-lett. b O sulle
-derrate alimentari di origine
-animale
-non è possibile
-applicare il
-valore relativo
-ai germi aerobi
-mesofili.
-
-817.024.1
-
-Igiene
-
-Prodotto
-
-criteri d’analisi
-
-Carne,
-Prodotti a base di carne
-91 – Carne cruda
-Escherichia coli
-sminuzzata o
-macinata per
-tartare o prodotti
-simili consumati
-crudi
-92 – Prodotti a base
-Enterobacteriaceae
-di carne da
-Clostridium perfringens
-consumare crudi, Stafilococchi a coagulasi
-stagionati
-positiva
-(prodotti salmistrati
-crudi e insaccati
-crudi maturati)
-93 – Prodotti a base
-Enterobacteriaceae
-di carne da
-Clostridium perfringens
-consumare crudi, Stafilococchi a coagulasi
-da maturazione
-positiva
-interrotta
-(insaccati crudi
-da maturazione
-interrotta)
-94 – Prodotti a base
-Germi aerobi, mesofili
-di carne cotti
-Enterobacteriaceae
-Inoltre per i
-Clostridium perfringens
-prodotti non
-salmistrati
-95 – Prodotti
-Germi aerobi, mesofili
-pastorizzati
-Enterobacteriaceae
-nell’imballaggio
-Inoltre per i
-Clostridium perfringens
-prodotti non
-salmistrati
-96 – Pesci affumicati
-Germi aerobi, mesofili
-Enterobacteriaceae
-Stafilococchi a coagulasi
-positiva
-97 – Prodotti a base di Germi aerobi, mesofili
-pesce, crostacei e Enterobacteriaceae
-molluschi cotti
-Stafilococchi a coagulasi
-positiva
-10 Minestre
-101 – pronte per il
-Germi aerobi, mesofili
-consumo
-Escherichia coli
-Stafilococchi a coagulasi
-positiva
-
-valori di
-tolleranza
-UFC
-
-osservazioni
-
-9
-
-100/g
-
-100/g
-100/g
-1 000/g
-
-10 000/g
-100/g
-1 000/g
-
-1 mio/g
-1 000/g
-100/g
-10 000/g
-10/g
-10/g
-1 mio/g
-1 000/g
-1 000/g
-100 000/g
-100/g
-1 000/g
-
-100 000/g
-10/g
-100/g
+RU 2006 5129
 
 29
 
-817.024.1
+Prodotti immessi sul mercato durante il loro periodo di conservabilità
 
-Prodotto
+Il risultato è insoddisfacente se più di c/n analisi rilevano un valore ≥ M (valore limite).
 
-Derrate alimentari e oggetti d'uso
+Campo d’applicazione:
 
-criteri d’analisi
-
-valori di
-tolleranza
-UFC
-
-Germi aerobi, mesofili
-Enterobacteriaceae
-Stafilococchi a coagulasi
-positiva
-Germi aerobi, mesofili
-Enterobacteriaceae
-Stafilococchi a coagulasi
-positiva
-Come 112, ma con la seguente
-aggiunta:
-ripieno di carne Clostridium perfringens
-ripieno vegetale Bacillus cereus
-
-100 000/g
-1 000/g
-10 000/g
-
-Germi aerobi, mesofili
-Escherichia coli
-Stafilococchi a coagulasi
-positiva
-
-100 000/g
-10/g
-100/g
-
-Alimenti per lattanti,
-alimenti di proseguimento
-131 – pronti per il
-consumo
-
-Germi aerobi, mesofili
-Enterobacteriaceae
-
-10 000/g
-10/g
-
-132 – non pronti per
-il consumo
-
-Germi aerobi, mesofili
-Enterobacteriaceae
-
-100 000/g
-100/g
-
-Paste alimentari non
-cotte
-111 – secche
-
-osservazioni
-
-11
-
-112 – non essiccate
-
-113 – non essiccate e
-farcite
-
-12
-
-Uova e ovoprodotti
-
-1 mio/g
-10 000/g
-1 000/g
-
-100/g
-1 000/g
-
-Per i prodotti
-con ingredienti
-fermentati non è
-possibile applicare il valore
-relativo ai germi
-aerobi mesofili.
-
-13
-
-14
+Interpretazione dei
+risultati delle analisi
 
 30
 
-Articoli di pasticceria Germi aerobi, mesofili
-Escherichia coli
-Stafilococchi a coagulasi
-positiva
+Nuovo testo giusta il n. II dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5129).
+Non pubblicato nella RU; è disponibile presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna.
 
-1 mio/g
-10/g
-100/g
+Metodi di riferimento del Manuale svizzero delle derrate alimentari42
 
-Per i prodotti
-con ingredienti
-fermentati non
-è possibile
-applicare il
-valore relativo
-ai germi aerobi
-mesofili.
-Per i prodotti
-con ingredienti
-fermentati non
-è possibile
-applicare il
-valore relativo
-ai germi aerobi
-mesofili.
-Per i prodotti
-con ingredienti
-fermentati non
-è possibile
-applicare il
-valore relativo
-ai germi aerobi
-mesofili.
+Metodi:
+
+= non rilevabili
+= unità formanti colonia
+= most probable number
+= numero di unità che costituiscono il campione
+= numero di unità campionarie i cui valori si situano tra m e M
+
+nr
+UFC
+MPN
+n
+c
+
+Legenda:
+
+41
+42
+
+817.024.1
+Allegato 141
+(art. 3 cpv. 2 lett. b, 5, 25 cpv. 2, 58a cpv. 2, 58b cpv. 1 e 2, 58f cpv. 1 e 5)
+
+Criteri di sicurezza delle derrate alimentari, valori limite
+
+Derrate alimentari e oggetti d'uso
+
+31
+
+Salmonella spp.
+
+– Derrate alimentari pronte per il consumo che possono
+favorire il moltiplicarsi di Listeria monocytogenes
+
+Listeria monocytogenes
+
+10
+
+1
+30
+
+– Alimenti per lattanti e alimenti di proseguimento, pronti
+o meno per il consumo
+
+– Acqua potabile
+
+– Alimenti in polvere per lattanti e derrate alimentari in
+polvere a fini medici speciali destinate a lattanti di età
+inferiore ai 6 mesi
+
+5
+
+0
+0
+
+0
+
+0
+
+0
+
+5
+
+– Derrate alimentari pronte per il consumo che non favoriscono il moltiplicarsi di Listeria monocytogenes
+
+0
+
+5
+
+nr in 5 l
+nr in 25 g
+
+nr in 25 g
+
+102 per g
+
+nr in 25 g
+
+102 per g
+
+m=M
+
+Tale criterio deve essere
+rispettato soltanto se il
+criterio di igiene del processo
+per questo tipo di alimento
+rileva la presenza di
+Enterobacteriaceae.
+
+Il responsabile deve essere in
+grado di dimostrare che il
+prodotto non supererà il
+valore limite durante il
+periodo di conservabilità.
+Tale criterio si applica ai
+prodotti prima che lascino il
+controllo diretto del responsabile, se quest’ultimo non è
+in grado di dimostrare che il
+prodotto non supererà il
+limite di 100 ufc/g durante il
+periodo di conservabilità.
+I prodotti con pH ≤ 4,4 o aw ≤
+0,92, i prodotti con pH ≤ 5,0
+e aw ≤ 0,94 e i prodotti con
+un periodo di conservabilità
+inferiore a cinque giorni sono
+attribuiti automaticamente a
+questa categoria.
+
+Osservazioni
+
+c
+
+n
+
+Valore limite UFC
+
+Fase di preparazione/Prodotti
+
+Microrganismi
+
+Piano di campionatura
 
 817.024.1
 
 Igiene
 
-Prodotto
+32
 
-criteri d’analisi
+– Latte in polvere, siero di latte in polvere
+– Gelatina e collagene
 
-valori di
-tolleranza
+– Derrate alimentari pronte per il consumo a base di uova
+crude, eccettuati i prodotti per i quali il procedimento
+di trasformazione o la composizione del prodotto
+permettono di escludere il rischio di salmonella
+– Molluschi bivalvi vivi ed echinodermi, tunicati e
+gasteropodi marini vivi
+– Crostacei e molluschi cotti
+– Semi germogliati pronti per il consumo
+– Frutta e verdura pretagliata pronta per il consumo
+– Succhi di frutta e di verdura non pastorizzati pronti per il
+consumo
+– Ovoprodotti, eccettuati i prodotti per i quali il procedimento di fabbricazione o la composizione del prodotto
+permettono di escludere il rischio di salmonella
+– Gelati, eccettuati i prodotti per i quali il procedimento di
+fabbricazione o la composizione del prodotto
+permettono di escludere il rischio di salmonella
+– Formaggi, burro o panna ottenuti da latte crudo o da
+latte sottoposto a trattamento termico a una temperatura
+inferiore a quella della pastorizzazione;
+0
+0
+0
+0
+0
+0
+0
+
+5
+5
+5
+5
+5
+5
+5
+
+0
+0
+
+0
+
+5
+
+5
+5
+
+0
+
+5
+
+c
+
+nr in 25 g
+nr in 25 g
+
+nr in 25 g
+
+nr in 25 g
+
+nr in 25 g
+
+nr in 25 g
+nr in 25 g
+nr in 25 g
+nr in 25 g
+
+nr in 25 g
+
+nr in 25 g
+
+m=M
+
+Valore limite UFC
+
+Tale criterio si applica
+soltanto ai gelati contenenti
+ingredienti a base di latte
+Ad eccezione dei prodotti per
+i quali il responsabile può
+dimostrare, con soddisfazione dell’autorità di esecuzione
+competente, che grazie al
+tempo di maturazione e
+all’aw del prodotto, non vi è
+rischio di contaminazione da
+salmonella.
+
+Osservazioni
+
+n
+
+Piano di campionatura
+
+Microrganismi
+
+Fase di preparazione/Prodotti
+
+817.024.1
+
+Derrate alimentari e oggetti d'uso
+
+33
+
+RS 817.022.108
+
+– Cosmetici per bimbi e cosmetici da applicarsi in
+prossimità degli occhi
+
+Pseudomonas aeruginosa
+
+43
+
+– Acqua potabile
+
+1
+
+1
+
+1
+
+Molluschi bivalvi vivi ed echinodermi, tunicati e
+gasteropodi marini vivi
+
+0
+1
+
+5
+5
+
+0
+
+0
+
+0
+
+0
+
+0
+
+5
+
+30
+
+0
+
+5
+
+– Alimenti in polvere per lattanti e derrate alimentari in
+polvere a fini medici speciali destinate a lattanti di età
+inferiore ai sei mesi
+
+Campylobacter spp.
+Thermotolerante
+
+Escherichia coli
+
+Enterobacter sakazakii
+
+– Prodotti a base di carne destinati a essere consumati
+crudi, eccettuati i prodotti per i quali il procedimento di
+fabbricazione o la composizione del prodotto
+permettono di escludere il rischio di salmonella
+– Carne macinata, preparati di carne destinati a essere
+consumati crudi
+– Carni separate meccanicamente
+– Carne macinata e preparati di carne di ogni specie
+destinate a essere consumate cotte; prodotti a base di
+carne di pollame destinati a essere consumati cotti
+
+c
+
+101 per g
+
+230 MPN/100 g
+di carne e liquido
+intravalvare
+nr in 5 l
+
+nr in 10 g
+
+nr in 10 g
+nr in 10 g
+
+nr in 25 g
+
+nr in 25 g
+
+m=M
+
+Valore limite UFC
+
+C = 0 per i prodotti esportati
+nei Paesi elencati nell’articolo 9a dell’ordinanza del
+DFI del 23 novembre 200543
+sulle derrate alimentari di
+origine animale.
+Tale criterio deve essere
+rispettato soltanto se il
+criterio di igiene del processo
+per questo tipo di alimento
+rileva la presenza di Enterobacteriaceae.
+Campione aggregato
+costituito da almeno
+10 animali.
+
+Osservazioni
+
+n
+
+Piano di campionatura
+
+Microrganismi
+
+Fase di preparazione/Prodotti
+
+817.024.1
+
+Igiene
+
+Bevande da distributori automatici
+
+Nuovo testo giusta il n. II dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5129).
+Non pubblicato nella RU; è disponibile presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna.
+
+3
+
+44
+45
+
+34
+
+Articoli di pasticceria
+
+10 000 000/g
+10/g
+100/g
+1 000 000/g
+10/g
+100/g
+100 000/g
+
+2
+
+Germi aerobi, mesofili
+Escherichia coli
+Stafilococchi a coagulasi positiva
+Germi aerobi, mesofili
+Escherichia coli
+Stafilococchi a coagulasi positiva
+Germi aerobi, mesofili
+
+Panna montata
+
+Valore di tolleranza
 UFC
 
-15
+Per i prodotti con ingredienti fermentati non
+è possibile applicare il valore relativo ai
+germi aerobi mesofili.
 
-Gelati
+Osservazioni
 
-16
+Acqua potabile, acqua minerale, acqua sorgiva e ghiaccio
 
-Bevande da
-distributori automatici
+Elenco B:
+
+Criteri d’analisi
+
+Prodotti fabbricati, trasformati o preparati dal rivenditore al dettaglio durante il loro periodo
+di conservabilità. Sono fatti salvi i prodotti di cui all’allegato 3.
+
+1
+
+Prodotto
+
+817.024.1
+Allegato 244
+(art. 3 cpv. 2 lett. b, 5, 25 cpv. 2 e 58a cpv. 2)
+
+Elenco A:
+
+A. Categorie di prodotto
+
+Campo d’applicazione:
+
+Metodi:
+
+= unità formanti colonia
+
+UFC
+
+Metodi di riferimento del Manuale svizzero delle derrate alimentari45
+
+Legenda:
+
+Criteri di sicurezza delle derrate alimentari, valori di tolleranza
+
+Derrate alimentari e oggetti d'uso
+
+Prodotti pronti per il consumo non appartenenti
+alle categorie A4 e A5 (prodotti miscelati)
+
+Derrate alimentari pronte per il consumo,
+eccettuati gli alimenti fatti maturare con muffe
+specifiche
+
+5
+
+6
+
+7
+
+Germi aerobi, mesofili
+Escherichia coli
+Stafilococchi a coagulasi positiva
+Muffe
 
 Germi aerobi, mesofili
 Enterobacteriaceae
 Stafilococchi a coagulasi positiva
-Germi aerobi, mesofili
+Bacillus cereus
 
-100 000/g
-100/g
-100/g
-100 000/g
+Escherichia coli
+Stafilococchi a coagulasi positiva
 
-osservazioni
+Criteri d’analisi
 
-31
+– nella rete di distribuzione
 
-817.024.1
+12
 
-Derrate alimentari e oggetti d'uso
+35
 
-B. Acqua potabile, acqua minerale, acqua sorgiva e ghiaccio
-legenda:
-
-nr
-= non rilevabili
-UFC = unità formanti colonia
-
-metodi:
-
-metodi di riferimento del Manuale svizzero delle derrate alimentari
-
-prodotto
+Acqua potabile non trattata
+– nel punto di captazione
 
 1
 11
 
-Acqua potabile non
-trattata
-– nel punto di
-captazione
-
-criteri d’analisi
+Prodotto
 
 Germi aerobi, mesofili
 Escherichia coli
@@ -2337,197 +2435,675 @@ Enterococchi
 Germi aerobi, mesofili
 Escherichia coli
 Enterococchi
-Escherichia coli
-Enterococchi
-Pseudomonas aeruginosa
 
-12
+Criteri d’analisi
 
-– nella rete di
-distribuzione
+B. Acqua potabile, acqua minerale, acqua sorgiva e ghiaccio
 
-13
+Derrate alimentari pronte per il consumo allo
+stato naturale e derrate alimentari crude
+preparate per il consumo (art. 4, lett. a, n. 1 e 2)
+Derrate alimentari trattate termicamente pronte
+per il consumo, fredde o calde
+(art. 4, lett. a, n. 3)
+
+4
+
+Prodotto
+
+Igiene
+
+100/ml
+nr/100 ml
+nr/100 ml
+300/ml
+nr/100 ml
+nr/100 ml
+
+Valore di tolleranza
+UFC
+
+10 000 000/g
+100/g
+100/g
+Non visibile
+a occhio nudo
+
+1 000 000/g
+100/g
+100/g
+1000/g
+
+100/g
+100/g
+
+Valore di tolleranza
+UFC
+
+Osservazioni
+
+Per i prodotti con ingredienti fermentati non
+è possibile applicare il valore relativo ai
+germi aerobi mesofili.
+
+Per i prodotti con ingredienti fermentati non
+è possibile applicare il valore relativo ai
+germi aerobi mesofili.
+
+Osservazioni
+
+817.024.1
+
+Acqua potabile trattata
+– dopo il trattamento
+
+– nella rete di distribuzione
+– in recipienti
+Acqua potabile nei distributori di acqua
+– in boccioni o in una rete di distribuzione
+
+Acqua minerale e acqua sorgiva
+– alla fonte
 
 – in recipienti
+
+Ghiaccio aggiunto a derrate alimentari
+o bevande
 
 2
 21
-
-Acqua potabile trattata
-– dopo trattamento
-Germi aerobi, mesofili
-Escherichia coli
-Enterococchi
-– nella rete di
-Come 12
-distribuzione
-– in recipienti
-Come 13
-Acqua minerale e
-acqua sorgiva
-– alla fonte
-Germi aerobi, mesofili
-Escherichia coli
-Enterococchi
-Pseudomonas aeruginosa
-– in recipienti
-Escherichia coli
-Enterococchi
-Pseudomonas aeruginosa
-Ghiaccio aggiunto
-Germi aerobi, mesofili
-a derrate alimentari
-Escherichia coli
-o bevande
-Enterococchi
-Pseudomonas aeruginosa
 
 22
 23
 3
 31
 
-32
 4
+41
 
-32
+42
 
-valori
-di tolleranza
-UFC
+5
+
+36
+
+– in recipienti
+
+13
+
+Prodotto
+
+Derrate alimentari e oggetti d'uso
+
+Germi aerobi, mesofili
+Escherichia coli
+Enterococchi
+Pseudomonas aeruginosa
+Escherichia coli
+Enterococchi
+Pseudomonas aeruginosa
+Germi aerobi, mesofili
+Escherichia coli
+Enterococchi
+Pseudomonas aeruginosa
+
+Escherichia coli
+Enterococchi
+Pseudomonas aeruginosa
+
+Germi aerobi, mesofili
+Escherichia coli
+Enterococchi
+come 12
+come 13
+
+Escherichia coli
+Enterococchi
+Pseudomonas aeruginosa
+
+Criteri d’analisi
 
 100/ml
-nr/100ml
-nr/100ml
-300/ml
-nr/100ml
-nr/100ml
-nr/100ml
-nr/100ml
-nr/100ml
+nr/100 ml
+nr/100 ml
+nr/100 ml
+nr/100 ml
+nr/100 ml
+nr/100 ml
+3000 / ml
+nr / 100 ml
+nr / 100 ml
+nr / 100 ml
+
+nr/100 ml
+nr/100 ml
+nr/100 ml
+
 20/ml
 nr/100 ml
 nr/100 ml
 
-100/ml
-nr/100ml
-nr/100ml
-nr/100ml
-nr/100ml
-nr/100ml
-nr/100ml
-3 000/ml
-nr/100ml
-nr/100ml
-nr/100ml
+nr/100 ml
+nr/100 ml
+nr/100 ml
 
-osservazioni
+Valore di tolleranza
+UFC
+
+Osservazioni
 
 817.024.1
 
-Igiene
+37
 
-C. Categorie di prodotti
-legenda:
+500 000/g
 
-UFC = unità formanti colonia
-
-metodi:
-
-metodi di riferimento del Manuale svizzero delle derrate alimentari
-
-prodotto
-
-criteri d’analisi
-
-1
-
-Derrate alimentari
-Escherichia coli
-pronte per il consumo Stafilococchi a coagulasi
-allo stato naturale
-positiva
-e derrate alimentari
-crude preparate per
-il consumo
-(art. 4 lett. a n. 1 e 2).
+Introdotto dal n. II dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5129).
+Non pubblicato nella RU; è disponibile presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna.
 
 2
 
-Derrate alimentari
-che hanno subìto un
-trattamento termico,
-pronte per il consumo
-(art. 4 lett. a n. 3)
+46
+47
 
-3
+5
 
-Prodotti pronti per
-Germi aerobi, mesofili
-il consumo non appar- Escherichia coli
-tenenti alle categorie Stafilococchi a coagulasi
-C1 o C2 (prodotti
-positiva
-miscelati)
+m
 
-4
+Carne macinata, carni separa- Germi aerobi, mesofili
+te meccanicamente
 
-Derrate alimentari
-Muffe
-pronte per il consumo,
-eccettuati gli alimenti
-fatti maturare con
-muffe specifiche
+c
 
-Germi aerobi, mesofili
-Enterobacteriaceae
-Stafilococchi a coagulasi
-positiva
-Bacillus cereus
+Valore di tolleranza UFC
 
-valori di
-tolleranza
+1
+
+n
+
+Piano di campionatura
+
+5 000 000/g
+
+M
+
+Tale criterio non si applica alla carne
+macinata prodotta al dettaglio quando la
+conservabilità del prodotto è inferiore a
+24 ore.
+
+Osservazioni e azioni in caso di risultati
+insoddisfacenti
+
+Il risultato è insoddisfacente quando almeno un’analisi rileva un valore ≥ M o quando più di c/n analisi rilevano
+valori ≥ m.
+
+Interpretazione dei
+risultati della analisi
+
+Microrganismi
+
+Prodotti alla fine del processo di fabbricazione
+
+Campo d’applicazione:
+
+Prodotto
+
+Metodi di riferimento del Manuale svizzero delle derrate alimentari47
+
+Metodi:
+
+= unità formanti colonia
+= numero di unità che costituiscono il campione
+= numero di unità campionarie i cui valori si situano tra m e M
+= non rilevabili
+
 UFC
+n
+c
+nr
 
-osservazioni
-
-10/g I valori di
-100/g tolleranza per
-le categorie di
-prodotti non si
-applicano
-quando dei
-valori specifici
-siano già
-presenti
-nell’allegato 2,
-elenco A,
-«Valori di
-tolleranza per i
-prodotti».
-1 mio/g Come al punto 1.
-100/g
-100/g
-1 000/g
-10 mio/g Come al punto 1.
-10/g Il valore per
-100/g germi aerobi,
-mesofili, non
-può essere
-applicato a
-prodotti con
-ingredienti
-fermentati.
-Muffa
-non
-visibile a
-occhio
-nudo
-
-33
+Allegato 346
+(art. 3 cpv. 2 lett. b, 5, 58a cpv. 2, 58b cpv. 1 e 2 e 58f cpv. 1 e 5)
 
 817.024.1
 
-34
+Legenda:
+
+Criteri di igiene del processo, valori di tolleranza
+
+Igiene
+
+Latte pastorizzato e altri
+prodotti lattiero-caseari
+liquidi pastorizzati
+
+Formaggi a base di latte o
+siero di latte sottoposto a
+trattamento termico
+
+3
+
+4
+
+38
+
+Preparati di carne
+
+2
+
+Prodotto
+
+Derrate alimentari e oggetti d'uso
+
+Escherichia coli
+
+Enterobacteriaceae
+
+Escherichia coli
+
+Escherichia coli
+
+Microrganismi
+
+5
+
+5
+
+5
+
+5
+
+n
+
+2
+
+2
+
+2
+
+2
+
+c
+
+Piano di campionatura
+
+m
+
+100/g
+
+< 1/ml
+
+500/g
+
+50/g
+
+Valore di tolleranza UFC
+
+500/g
+
+1 000/g
+
+5/ml
+
+5 000/g
+
+M
+
+Tale criterio non si applica ai prodotti
+destinati a essere ulteriormente
+trasformati.
+Azione: controllo dell’efficacia del
+trattamento termico, prevenzione della
+ricontaminazione e verifica della qualità
+delle materie prime.
+Tale criterio si applica al momento in cui
+si prevede che il numero di E. coli sia più
+elevato, in genere dopo la compressione.
+Azione: miglioramento delle condizioni
+igieniche durante la fabbricazione e della
+scelta delle materie prime.
+
+Azioni per i punti 1+ 2: miglioramento
+delle condizioni igieniche durante la
+fabbricazione e della scelta delle materie
+prime.
+
+Osservazioni e azioni in caso di risultati
+insoddisfacenti
+
+817.024.1
+
+39
+
+7
+
+Formaggi a base di latte
+Stafilococchi a coagulasi
+sottoposto a trattamento
+positiva
+termico a una temperatura
+inferiore a quella della
+pastorizzazione e formaggi
+stagionati a base di latte o
+siero di latte sottoposto a
+pastorizzazione o a trattamento termico a una temperatura
+più elevata di quella della
+pastorizzazione
+Formaggi a pasta molle non Stafilococchi a coagulasi
+stagionati (formaggi freschi) positiva
+a base di latte o siero di latte
+sottoposto a pastorizzazione o
+a trattamento termico a una
+temperatura più elevata di
+quella della pastorizzazione
+
+6
+
+Stafilococchi a coagulasi
+positiva
+
+Formaggi a base di latte
+crudo
+
+Microrganismi
+
+5
+
+Prodotto
+
+Igiene
+
+5
+
+5
+
+5
+
+n
+
+2
+
+2
+
+2
+
+c
+
+Piano di campionatura
+
+10/g
+
+100/g
+
+10 000/g
+
+m
+
+Valore di tolleranza UFC
+
+100/g
+
+1 000/g
+
+100 000/g
+
+M
+
+Tale criterio non si applica, se il responsabile è in grado di dimostrare, con
+soddisfazione delle autorità di esecuzione
+competenti, che il prodotto non presenta
+un rischio per quanto concerne
+l’enterotossina stafilococcica.
+
+Tale criterio si applica al momento in cui
+si prevede che il numero di stafilococchi
+a coagulasi positiva sia più elevato,
+in genere dopo la compressione.
+Azione per i punti 5–7: miglioramento
+delle condizioni igieniche durante la
+fabbricazione e della scelta delle materie
+prime. Se si rilevano valori superiori a
+100 000 ufc/g, la partita di formaggio
+deve essere sottoposta alle prove sulle
+enterotossine stafilococciche.
+Tale criterio si applica al momento in cui
+si prevede che il numero di stafilococchi
+a coagulasi positiva sia più elevato,
+in genere dopo la compressione.
+Tale criterio non si applica, se il responsabile è in grado di dimostrare, con
+soddisfazione delle autorità di esecuzione
+competenti, che il prodotto non presenta
+un rischio per quanto concerne
+l’enterotossina stafilococcica.
+
+Osservazioni e azioni in caso di risultati
+insoddisfacenti
+
+817.024.1
+
+40
+
+Gelati e dessert a base di
+latte congelati
+
+11
+
+Enterobacteriaceae
+
+Alimenti in polvere per
+Enterobacteriaceae
+lattanti e derrate alimentari in
+polvere a fini medici speciali
+destinate a lattanti di età
+inferiore ai 6 mesi
+
+Stafilococchi a coagulasi
+positiva
+
+Burro e panna a base di latte Escherichia coli
+crudo sottoposto a trattamento termico a una
+temperatura inferiore a
+quella della pastorizzazione
+Enterobacteriaceae
+Latte in polvere e siero di
+latte in polvere
+
+Microrganismi
+
+10
+
+9
+
+8
+
+Prodotto
+
+Derrate alimentari e oggetti d'uso
+
+5
+
+10
+
+2
+
+0
+
+2
+
+0
+
+5
+
+5
+
+2
+
+c
+
+5
+
+n
+
+Piano di campionatura
+
+m
+
+10/g
+
+nr in 10 g
+
+10/g
+
+10/g
+
+10/g
+
+Valore di tolleranza UFC
+
+M
+
+100/g
+
+100/g
+
+100/g
+
+Tali criteri non si applicano ai prodotti
+destinati a essere ulteriormente trasformati.
+Azione: controllo dell’efficacia del
+trattamento termico e prevenzione della
+ricontaminazione.
+Azione: miglioramento delle condizioni
+igieniche durante la produzione. Se si
+rilevano valori superiori ai 100 000 ufc/g,
+la partita di formaggio deve essere
+sottoposta alle prove sulle enterotossine
+stafilococciche.
+Azione: miglioramento delle condizioni
+igieniche durante la fabbricazione per
+ridurre la contaminazione. Se in una delle
+unità campionarie sono rilevate enterobatteriacee, la partita deve essere sottoposta alla ricerca di E. sakazakii e Salmonella.
+Tale criterio si applica soltanto ai gelati
+contenenti ingredienti a base di latte.
+Azione: miglioramento delle condizioni
+igieniche durante la produzione.
+
+Azione: miglioramento delle condizioni
+igieniche durante la fabbricazione e della
+scelta delle materie prime.
+
+Osservazioni e azioni in caso di risultati
+insoddisfacenti
+
+817.024.1
+
+Succhi di frutta e di verdura Escherichia coli
+non pastorizzati (pronti per il
+consumo)
+
+15
+
+41
+
+14
+
+Prodotti a base di crostacei e Escherichia coli
+molluschi cotti e sgusciati
+Stafilococchi a coagulasi
+positiva
+Frutta e verdura pretagliata Escherichia coli
+(pronta per il consumo)
+
+13
+
+Enterobacteriaceae
+
+Ovoprodotti
+
+Microrganismi
+
+12
+
+Prodotto
+
+Igiene
+
+5
+
+2
+
+2
+
+2
+
+5
+5
+
+2
+
+2
+
+c
+
+5
+
+5
+
+n
+
+Piano di campionatura
+
+100/g
+
+100/g
+
+100/g
+
+1/g
+
+10/g o ml
+
+m
+
+Valore di tolleranza UFC
+
+1 000/g
+
+1 000/g
+
+1 000/g
+
+10/g
+
+100/g o ml
+
+M
+
+Fase a cui si applica il criterio: durante il
+processo di lavorazione.
+Azione: miglioramento delle condizioni
+igieniche durante la fabbricazione e della
+scelta delle materie prime.
+Fase a cui si applica il criterio: durante il
+processo di fabbricazione.
+Azione: miglioramento delle condizioni
+igieniche durante la fabbricazione e della
+scelta delle materie prime.
+
+Azione: Controllo dell’efficacia del
+trattamento termico e prevenzione della
+ricontaminazione.
+Azione: miglioramento delle condizioni
+igieniche durante la fabbricazione.
+
+Osservazioni e azioni in caso di risultati
+insoddisfacenti
+
+817.024.1
+
+817.024.1
+
+42
 
 Derrate alimentari e oggetti d'uso
