@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/423"
 title: "Loi fédérale du 21 mars 2003 encourageant le logement à loyer ou à prix modérés (Loi sur le logement, LOG)"
 short: "LOG"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/423/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-423-20050101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/423/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-423-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ encourageant le logement à loyer ou à prix modérés
 842
 
 (Loi sur le logement, LOG)
-du 21 mars 2003 (Etat le 6 avril 2004)
+du 21 mars 2003 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 108 de la Constitution1,
@@ -669,7 +669,8 @@ Art. 43
 
 Mise à disposition des moyens financiers
 
-L’Assemblée fédérale adopte par arrêté fédéral simple les crédits d’engagement limités dans le temps qui visent à garantir:
+L’Assemblée fédérale adopte par arrêté fédéral simple les crédits d’engagement
+limités dans le temps qui visent à garantir:
 a.
 
 les prêts sans intérêt ou à taux préférentiel visés aux art. 11, let. a, 23, let. a,
@@ -880,17 +881,10 @@ Voies de droit
 
 faîtières et des autres institutions concernées peuvent faire l’objet d’un recours
 devant l’office.
-2 Les décisions et les décisions sur recours de l’office peuvent faire l’objet d’un
-
-recours devant la Commission de recours du DFE.
+2 ...10
 3 Pour le reste, les dispositions générales de la procédure fédérale s’appliquent.
 
-Art. 57
-
-Contestations relatives aux mandats de prestations
-
-La Commission de recours du DFE statue comme organe d’arbitrage sur les contestations relatives aux mandats de prestations qui opposent l’office et les organismes
-mandatés.
+Art. 5711
 
 Section 9
 
@@ -903,12 +897,12 @@ Abrogation du droit en vigueur
 Sont abrogés:
 1.
 
-la loi fédérale du 19 mars 1965 concernant l’encouragement à la construction de logements10;
+la loi fédérale du 19 mars 1965 concernant l’encouragement à la construction de logements12;
 
 2.
 
 l’arrêté fédéral du 11 mars 1971 relatif à de nouvelles mesures visant à
-encourager la construction de logements11.
+encourager la construction de logements13.
 
 Art. 59
 
@@ -916,18 +910,25 @@ Dispositions transitoires
 
 1 Les demandes d’aide fédérale qui ont été déposées en vertu de la loi fédérale du
 
-4 octobre 1974 encourageant la construction et l’accession à la propriété de logements (LCAP)12 et qui n’ont pas fait l’objet d’une décision avant l’entrée en vigueur
+4 octobre 1974 encourageant la construction et l’accession à la propriété de logements (LCAP)14 et qui n’ont pas fait l’objet d’une décision avant l’entrée en vigueur
 de la présente loi sont traitées selon le nouveau droit.
 2 Sur présentation d’une demande, l’aide fédérale prévue par la présente loi peut être
 
 également accordée pour les logements dont les travaux ont commencé à partir du
 1er janvier 2003.
+
 9
 10
 11
 12
+13
+14
 
 RS 616.1
+Abrogé par le ch. 116 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+Abrogé par le ch. 116 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 [RO 1966 449, 1970 891, 1973 448 1116, 1977 2249 ch. I 622, 1991 362 ch. 2 415,
 1992 288 annexe ch. 40]
 [RO 1971 348]
@@ -971,7 +972,7 @@ Art. 60
 Prêts accordés en vertu de l’ancien droit
 
 Dès l’entrée en vigueur de la présente loi, l’office gère les prêts accordés conformément à l’arrêté fédéral du 7 octobre 1947 tendant à encourager la construction de
-logements pour le personnel de la Confédération13.
+logements pour le personnel de la Confédération15.
 Art. 61
 
 Référendum et entrée en vigueur
@@ -979,10 +980,10 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er octobre 200314
+Date de l’entrée en vigueur: 1er octobre 200316
 
-13
-14
+15
+16
 
 14
 

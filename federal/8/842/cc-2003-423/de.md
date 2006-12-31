@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/423"
 title: "Bundesgesetz vom 21. März 2003 über die Förderung von preisgünstigem Wohnraum (Wohnraumförderungsgesetz, WFG)"
 short: "WFG"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/423/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-423-20050101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/423/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-423-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 842
 
 (Wohnraumförderungsgesetz, WFG)
-vom 21. März 2003 (Stand am 6. April 2004)
+vom 21. März 2003 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 108 der Bundesverfassung1,
@@ -787,9 +787,9 @@ Behörden durch unrichtige Angaben oder durch Vorspiegelung oder
 Unterdrückung von Tatsachen irregeführt oder wird eine solche Irreführung versucht, so ist die Zusicherung oder Ausrichtung der Bundeshilfe zu verweigern.
 Bereits erfolgte Leistungen sind zurückzufordern.
 
-2 Personen, die gegen Absatz 1 oder gegen die Artikel 37 und 38 des Subventionsgesetzes vom 5. Oktober 19906 verstossen, können von der Gewährung von Bundeshilfen nach diesem Gesetz oder nach anderen Erlassen des Bundes ausgeschlossen oder
-bei der Vergabe von Arbeiten des Bundes gesperrt werden.
+2 Personen, die gegen Absatz 1 oder gegen die Artikel 37 und 38 des Subventions-
 
+gesetzes vom 5. Oktober 19906 verstossen, können von der Gewährung von Bundeshilfen nach diesem Gesetz oder nach anderen Erlassen des Bundes ausgeschlossen oder bei der Vergabe von Arbeiten des Bundes gesperrt werden.
 Art. 52
 
 Strafbestimmungen
@@ -850,27 +850,24 @@ Rechtsschutz
 1 Verfügungen von Hypothekar-Bürgschaftseinrichtungen, Dachorganisationen und
 
 anderen Institutionen unterliegen der Beschwerde an das Bundesamt.
-2 Verfügungen
-
-und Beschwerdeentscheide des Bundesamtes unterliegen der
-Beschwerde an die Rekurskommission EVD.
-
+2 ...10
 3 Im Übrigen gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-Art. 57
-
-Streitigkeiten aus Leistungsaufträgen
-
-Über Streitigkeiten aus Leistungsaufträgen zwischen dem Bundesamt und den
-Beauftragten entscheidet die Rekurskommission EVD als Schiedskommission.
+Art. 5711
 
 8
 9
+10
+11
 
 12
 
 SR 220
 SR 616.1
+Aufgehoben durch Anhang Ziff. 116 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+Aufgehoben durch Anhang Ziff. 116 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
 Wohnraumförderungsgesetz
 
@@ -884,12 +881,12 @@ Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 1.
 
-Das Bundesgesetz vom 19. März 196510 über Massnahmen zur Förderung des
+Das Bundesgesetz vom 19. März 196512 über Massnahmen zur Förderung des
 Wohnungsbaus.
 
 2.
 
-Der Bundesbeschluss vom 11. März 197111 über die zusätzliche Finanzierung
+Der Bundesbeschluss vom 11. März 197113 über die zusätzliche Finanzierung
 des Wohnungsbaus.
 
 Art. 59
@@ -898,7 +895,7 @@ Art. 59
 
 1 Gesuche, die auf Grund des Wohnbau- und Eigentumsförderungsgesetzes vom
 
-4. Oktober 197412 (WEG) eingereicht wurden und für die vor dem Inkrafttreten
+4. Oktober 197414 (WEG) eingereicht wurden und für die vor dem Inkrafttreten
 dieses Gesetzes keine Verfügung über die Zusicherung von Bundeshilfe erlassen
 wurde, werden nach neuem Recht behandelt.
 2 Die Bundeshilfe nach diesem Gesetz kann auf Gesuch hin auch für Wohnungen
@@ -936,11 +933,11 @@ Art. 60
 Altrechtlich gewährte Darlehen
 
 Mit Inkrafttreten dieses Gesetzes verwaltet das Bundesamt die Darlehen, die gestützt
-auf den Bundesbeschluss vom 7. Oktober 194713 über Wohnungsfürsorge für Bundespersonal gewährt wurden.
-10
-11
+auf den Bundesbeschluss vom 7. Oktober 194715 über Wohnungsfürsorge für Bundespersonal gewährt wurden.
 12
 13
+14
+15
 
 [AS 1966 433, 1970 891, 1973 448 1116, 1977 2249 Ziff. I 622, 1991 362 Ziff. 2 415,
 1992 288 Anhang Ziff. 40]
@@ -961,10 +958,10 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 200314
+Datum des Inkrafttretens: 1. Oktober 200316
+
+16
 
 14
 
-14
-
-BRB vom 19. Aug. 2003 (AS 2003 3096)
+BRB vom 19. Aug. 2003 (AS 2003 3096).
