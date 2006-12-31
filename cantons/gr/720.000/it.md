@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.000"
 title: "Steuergesetz für den Kanton Graubünden"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/43167/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/43192/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8092"
 format: "pdf"
 ---
@@ -51,9 +51,16 @@ Le designazioni di persone, funzioni e professioni contenute nella presente legg
 riferiscono ad ambo i sessi, ove dal senso delle disposizioni non risulti altrimenti.
 Art.
 
+1b 8
+
+III. Unione domestica registrata
+
+I partner registrati secondo la legge sull'unione domestica registrata9 sono equiparati ai contribuenti sposati.
+Art.
+
 2
 
-III. Applicazione della legge
+IV. Applicazione della legge
 
 1 Nell'esercizio dei loro diritti e nell'adempimento dei loro doveri i contribuenti e le autorità fiscali devono attenersi al
 
@@ -61,13 +68,13 @@ principio della buona fede.
 2 Se per la stipulazione di negozi giuridici vengono scelte forme giuridiche in evidente contrasto con la fattispecie
 
 economica, le imposte vanno riscosse in base a quest'ultima.
-3 Non si riconoscono strutture giuridiche che servono all'evasione fiscale. 8
+3 Non si riconoscono strutture giuridiche che servono all'evasione fiscale. 10
 
 Art.
 
 3
 
-IV. Imposta cantonale semplice e tasso fiscale
+V. Imposta cantonale semplice e tasso fiscale
 
 1 L'imposta calcolata secondo i tassi fiscali legali sul reddito, sulla sostanza, sull'utile e sul capitale nonché l'imposta alla
 
@@ -76,33 +83,34 @@ fonte costituiscono l'imposta cantonale semplice al 100 percento.
 3 Per le persone giuridiche fa stato il tasso fiscale valido alla fine del periodo fiscale.
 4
 
-9 Il Gran Consiglio fissa annualmente il tasso fiscale in percentuale dell'imposta cantonale semplice per l'imposta alla
+11 Il Gran Consiglio fissa annualmente il tasso fiscale in percentuale dell'imposta cantonale semplice per l'imposta alla
 
 fonte dei comuni nonché delle Chiese di Stato e dei loro comuni parrocchiali.
 Art.
-1
 
 4
 
-V. Variazione del valore monetario
+VI. Variazione del valore monetario
 
-10 Se nel luglio di un anno civile l'indice nazionale dei prezzi al consumo varia del 10 percento o del relativo multiplo
-
+12 Se nel luglio di un anno civile l'indice nazionale dei prezzi al consumo varia del 10 percento o del relativo multiplo
 rispetto alla situazione di fine dicembre 1986, gli importi fissati in franchi nell'articolo 10 capoversi 2 e 3, articolo 31
 lettera e), articolo 36 lettera h), articolo 38, articolo 39, articolo 40a, articolo 52 capoversi 1 e 3, articolo 63 capoverso 1,
 articolo 64 capoverso 1, articolo 87, articolo 91, articolo 97c, articolo 114 capoversi da 1 a 2 e articolo 120 capoverso 1
 per il prossimo anno fiscale rispettivamente anno civile variano del 10 percento oppure del relativo multiplo. Gli importi
 delle deduzioni sociali devono essere arrotondati a 100 franchi.
+1
+
 2 Per le persone giuridiche fanno stato gli importi validi alla fine del periodo fiscale.
 
 Art.
 
 5
 
-VI. Agevolazioni fiscali
+VII. Agevolazioni fiscali
 
 Nell'interesse dell'economia pubblica grigione il Governo, dopo aver ascoltato i comuni interessati, può concedere
 agevolazioni fiscali per un periodo al massimo di dieci anni:
+
 a)
 
 a nuove imprese,
@@ -113,11 +121,15 @@ a imprese esistenti per l'avvio di nuovi rami di produzione,
 
 c)
 
-... 11
+... 13
 
 d)
 
 per agevolare la ristrutturazione di imprese dal profilo aziendale, della produzione e dello smercio.
+
+2
+
+14 La decisione del Governo è definitiva.
 
 I.
 
@@ -125,16 +137,16 @@ Le imposte delle persone fisiche
 
 1.
 
-ASSOGGETTAMENTO 12
+ASSOGGETTAMENTO 15
 
 Art.
 1
 
 6
 
-I. Assoggettamento illimitato 13
+I. Assoggettamento illimitato 16
 
-14 Le persone fisiche sono imponibili in misura illimitata 15 in forza di appartenenza personale, se hanno il loro
+17 Le persone fisiche sono imponibili in misura illimitata 18 in forza di appartenenza personale, se hanno il loro
 
 domicilio o la loro dimora fiscale nel Cantone.
 2 Una persona ha domicilio fiscale dove dimora con l'intenzione di restarvi durevolmente o dove il diritto federale le
@@ -176,7 +188,7 @@ hanno proprietà, usufrutto o simili diritti su fondi nel Cantone,
 
 d)
 
-... 16
+... 19
 
 Art.
 
@@ -208,29 +220,29 @@ da un datore di lavoro o da un istituto di previdenza avente la sede o uno stabi
 
 e)
 
-17 ricevono prestazioni da istituzioni della previdenza professionale svizzere di diritto privato o da forme
+20 ricevono prestazioni da istituzioni della previdenza professionale svizzere di diritto privato o da forme
 
 riconosciute della previdenza individuale vincolata,
 f)
 
-18 quali lavoratori dipendenti ricevono da un datore di lavoro avente la sua sede o il suo stabilimento d'impresa nel
+21 quali lavoratori dipendenti ricevono da un datore di lavoro avente la sua sede o il suo stabilimento d'impresa nel
 
 Cantone uno stipendio o altri compensi per lavoro svolto nei trasporti internazionali,
+
+22 commerciano con fondi situati nel Cantone o fungono da intermediari degli stessi.
+
 g)
 
-19 commerciano con fondi situati nel Cantone o fungono da intermediari degli stessi.
-
-2 Se le retribuzioni non spettano alle persone suddette bensì a terzi, questi ultimi sono imponibili 20 per esse.
+2 Se le retribuzioni non spettano alle persone suddette bensì a terzi, questi ultimi sono imponibili 23 per esse.
 
 Art.
+1
 
 9
 
 III. Calcolo d'imposta
 
-1
-
-21 I contribuenti parzialmente assoggettati all'imposta sul reddito e sulla sostanza nel Cantone devono l'imposta sugli
+24 I contribuenti parzialmente assoggettati all'imposta sul reddito e sulla sostanza nel Cantone devono l'imposta sugli
 
 elementi imponibili nel Cantone al tasso corrispondente alla totalità dei loro redditi e delle loro sostanze; importi esenti
 dall'imposta sono loro accordati in misura proporzionale.
@@ -246,34 +258,35 @@ IV. Condizioni speciali
 
 1 Il reddito e la sostanza dei coniugi viventi di fatto e di diritto in costanza di matrimonio vengono addizionati senza tener
 
-conto del regime dei beni. 22
-23 L'imposta sul reddito viene calcolata sul reddito totale dei coniugi. Per determinare il tasso fiscale, dal reddito totale
+conto del regime dei beni. 25
+2
+
+26 L'imposta sul reddito viene calcolata sul reddito totale dei coniugi. Per determinare il tasso fiscale, dal reddito totale
+
 imponibile si deduce il 40 percento, almeno 6 000 franchi, al massimo tuttavia 30 000 franchi. Questa deduzione viene
 accordata anche ai contribuenti vedovi, separati, divorziati e celibi/nubili che vivono da soli nella propria economia
 domestica con figli o persone a carico e al cui mantenimento provvedono principalmente.
-2
-
 3
 
-24 I contribuenti ai quali viene negata la deduzione di cui al capoverso 2, possono dedurre dal reddito totale imponibile
+27 I contribuenti ai quali viene negata la deduzione di cui al capoverso 2, possono dedurre dal reddito totale imponibile
 
 il 20 percento, almeno 4 000 franchi, al massimo tuttavia 20 000 franchi per determinare il tasso fiscale, se convivono
-con figli nella propria economia domestica e al cui mantenimento provvedono principalmente. 25
+con figli nella propria economia domestica e al cui mantenimento provvedono principalmente. 28
 4
 
-26 Per l'applicazione della tariffa giusta i capoversi 2 e 3 fa stato la situazione personale alla fine del periodo fiscale o
+29 Per l'applicazione della tariffa giusta i capoversi 2 e 3 fa stato la situazione personale alla fine del periodo fiscale o
 
-dell'assoggettamento. 27
-5
-
-28 Il reddito e la sostanza del figlio soggetto all'autorità parentale o alla custodia, ad eccezione del reddito proveniente
-
+dell'assoggettamento. 30
+31 Il reddito e la sostanza del figlio soggetto all'autorità parentale o alla custodia, ad eccezione del reddito proveniente
 da attività lucrativa e sostitutivo nonché degli utili da sostanza immobiliare, vengono aggiunti al titolare dell'autorità
 parentale o della custodia fino al termine del periodo fiscale che precede l'entrata nella maggiore età.
-29 In caso di contribuenti tassati separatamente con autorità parentale congiunta il Governo disciplina l'assegnazione
-delle deduzioni giusta i capoversi 2 e 3 nonché l'aggiunta dei fattori fiscali del figlio.
+5
+
 6
 
+32 In caso di contribuenti tassati separatamente con autorità parentale congiunta il Governo disciplina l'assegnazione
+
+delle deduzioni giusta i capoversi 2 e 3 nonché l'aggiunta dei fattori fiscali del figlio.
 Art.
 
 11
@@ -286,9 +299,9 @@ accomandita e di altre unioni di persone senza personalità giuridica vengono ag
 partecipanti.
 2 Se le partecipazioni sono incerte o non comprovabili, il reddito e la sostanza vengono imposti come un tutto secondo le
 
-regole valide per le persone fisiche. 30
-3 ... 31
-4 Le società commerciali estere e altre unioni di persone straniere senza personalità giuridica, che sono imponibili 32 in
+regole valide per le persone fisiche. 33
+3 ... 34
+4 Le società commerciali estere e altre unioni di persone straniere senza personalità giuridica, che sono imponibili 35 in
 
 forza della loro appartenenza economica, versano le imposte secondo le disposizioni valide per le persone giuridiche.
 Art.
@@ -301,10 +314,11 @@ Art.
 2 Gli eredi rispondono solidalmente delle imposte dovute dal testatore fino all'ammontare della loro sostanza acquisita
 
 compresi gli anticipi sull'eredità.
-33 Il coniuge superstite risponde con la sua parte dell'eredità e con la parte dell'aumento o dei beni comuni che eccede
-ciò che egli ottiene in base al diritto dei beni matrimoniali.
 3
 
+36 Il coniuge superstite risponde con la sua parte dell'eredità e con la parte dell'aumento o dei beni comuni che eccede
+
+ciò che egli ottiene in base al diritto dei beni matrimoniali.
 Art.
 1
 
@@ -312,19 +326,20 @@ Art.
 
 4. Responsabilità e corresponsabilità fiscale
 
-34 Per i periodi fiscali in cui vengono tassati in comune, i coniugi rispondono solidalmente per l'imposta complessiva.
+37 Per i periodi fiscali in cui vengono tassati in comune, i coniugi rispondono solidalmente per l'imposta complessiva.
 
 Ogni coniuge risponde tuttavia solo per la sua quota dell'imposta complessiva, se l'altro coniuge è insolvente.
+
 2
 
-35 I titolari dell'autorità parentale rispondono solidalmente per quella quota dell'imposta complessiva che risulta dal
+38 I titolari dell'autorità parentale rispondono solidalmente per quella quota dell'imposta complessiva che risulta dal
 
 reddito e dalla sostanza del figlio.
 3 Rispondono solidalmente con il contribuente:
 
 a)
 
-36 i figli soggetti all'autorità parentale fino all'ammontare della quota dell'imposta complessiva che li concerne,
+39 i figli soggetti all'autorità parentale fino all'ammontare della quota dell'imposta complessiva che li concerne,
 
 b)
 
@@ -348,11 +363,11 @@ all'ammontare dell'eredità netta.
 
 f)
 
-37 giusta l'articolo 176 il terzo partecipante per il ricupero d'imposta fino a concorrenza dell'imposta sottratta.
+40 giusta l'articolo 176 il terzo partecipante per il ricupero d'imposta fino a concorrenza dell'imposta sottratta.
 
 Art.
 
-14 38
+14 41
 
 5. Imposizione secondo il dispendio
 a. Presupposti
@@ -401,7 +416,7 @@ pretende l'esonero totale o parziale oppure la restituzione di imposte straniere
 
 3
 
-39 Per la tassazione e la riscossione delle imposte secondo il dispendio i comuni indennizzano il Cantone. Il Governo
+42 Per la tassazione e la riscossione delle imposte secondo il dispendio i comuni indennizzano il Cantone. Il Governo
 
 fissa l'ammontare dell'indennizzo.
 
@@ -417,7 +432,7 @@ I. Entrate imponibili
 1 Sono soggette all'imposta sul reddito tutte le entrate ricorrenti e una tantum.
 2 Sono imponibili anche le entrate in natura, soprattutto il vitto e l'alloggio gratuiti, e il valore di prodotti e merci della
 
-propria azienda consumati in proprio. 40
+propria azienda consumati in proprio. 43
 3 Il reddito viene stimato per lo meno secondo il dispendio delle persone che ne vivono. Al contribuente resta riservata la
 
 prova che il dispendio è stato finanziato da entrate esenti da imposta o da sostanza.
@@ -437,22 +452,22 @@ Art.
 3. Da attività lucrativa indipendente
 a. Principio
 
-1 Sono soggette all'imposta tutte le entrate 41 derivanti dall'esercizio di un'azienda commerciale, industriale, artigianale,
+1 Sono soggette all'imposta tutte le entrate 44 derivanti dall'esercizio di un'azienda commerciale, industriale, artigianale,
 
-agricola e forestale 42 , da una libera professione e da ogni altra attività lucrativa indipendente.
+agricola e forestale 45 , da una libera professione e da ogni altra attività lucrativa indipendente.
 2
 
-43 Sono considerate entrate derivanti da attività lucrativa indipendente anche tutti gli utili in capitale 44 ottenuti con
+46 Sono considerate entrate derivanti da attività lucrativa indipendente anche tutti gli utili in capitale 47 ottenuti con
 
 l'alienazione, la realizzazione o la rivalutazione contabile della sostanza commerciale. Sono parificati all'alienazione il
-trasferimento di sostanza commerciale nella sostanza privata 45 e lo spostamento intero o parziale dell'attività lucrativa
+trasferimento di sostanza commerciale nella sostanza privata 48 e lo spostamento intero o parziale dell'attività lucrativa
 fuori dalla Svizzera. Vengono considerate sostanze commerciali tutti i valori patrimoniali che servono del tutto o
 prevalentemente all'attività lucrativa indipendente; lo stesso vale per partecipazioni di almeno il 20 percento al capitale
 azionario o sociale di una società di capitali o società cooperativa per quanto il proprietario le dichiari quale sostanza
 commerciale al momento dell'acquisto.
 3
 
-46 Se immobili della sostanza fissa necessaria all'azienda 47 vengono trasferiti nella sostanza privata senza
+49 Se immobili della sostanza fissa necessaria all'azienda 50 vengono trasferiti nella sostanza privata senza
 
 successiva alienazione, gli utili sono imponibili come reddito soltanto nella misura in cui in precedenza erano stati
 ammessi degli ammortamenti. Se questi immobili vengono alienati dal contribuente o dal suo successore entro cinque
@@ -460,10 +475,10 @@ anni, l'utile è soggetto all'imposta sul reddito. Sono parificati all'alienazio
 capoverso 2.
 4
 
-48 È considerata attività lucrativa indipendente anche l'alienazione di beni, segnatamente di titoli e immobili, nella
+51 È considerata attività lucrativa indipendente anche l'alienazione di beni, segnatamente di titoli e immobili, nella
 
 misura in cui l'alienazione non avvenga nel quadro della semplice amministrazione della propria sostanza.
-19 49
+19 52
 
 Art.
 
@@ -472,13 +487,13 @@ b. Agricoltura
 1 Il reddito agricolo deve essere tassato secondo il risultato della contabilità o in base a distinte ai sensi dell'articolo 127
 
 capoverso 3.
-2 ... 50
+2 ... 53
 3 Gli utili provenienti dall'alienazione, realizzazione e rivalutazione contabile di fondi agricoli e forestali vengono aggiunti
 
 alle entrate imponibili solo fino all'ammontare dei costi d'investimento.
 Art.
 
-20 51
+20 54
 
 1 Le riserve occulte di un'impresa di persone (ditta individuale, società di persone) non sono imponibili nell'ambito di
 
@@ -515,14 +530,16 @@ Art.
 
 a)
 
-gli interessi su crediti,
+55 gli interessi su averi incluso il reddito proveniente dall'alienazione o dal rimborso di obbligazioni
 
+preponderantemente a interesse unico (obbligazioni a interesse globale, obbligazioni a cedola zero), versato al
+portatore,
 b)
 
-52 i dividendi, le quote di utili, le eccedenze di liquidazione 53 e i vantaggi valutabili in denaro derivanti da
+56 i dividendi, le quote di utili, le eccedenze di liquidazione 57 e i vantaggi valutabili in denaro derivanti da
 
 partecipazioni di ogni genere. Un reddito patrimoniale conseguito al momento della resa di diritti di partecipazione
-giusta l'articolo 4a LIP 54 alla società di capitali o società cooperativa è considerato realizzato nell'anno in cui
+giusta l'articolo 4a LIP 58 alla società di capitali o società cooperativa è considerato realizzato nell'anno in cui
 sorge il credito dell'imposta preventiva (art. 12 cpv. 1 e 1bis LIP),
 c)
 
@@ -538,15 +555,16 @@ le entrate derivanti da beni immateriali,
 
 f)
 
-2
+59 i proventi da quote di partecipazione a investimenti collettivi di capitale conformemente alla legge sugli
 
-le entrate derivanti da quote di fondo d'investimento, nella misura in cui i proventi complessivi del fondo
-d'investimento superino quelli derivanti da proprietà fondiaria diretta.
-55 È considerata eccedenza di liquidazione l'importo del ricavo di liquidazione che supera il prezzo di costo. Vengono
-
+investimenti collettivi 60 , nella misura in cui la totalità dei proventi dell'investimento collettivo di capitale supera i
+proventi del possesso fondiario diretto.
+61 È considerata eccedenza di liquidazione l'importo del ricavo di liquidazione che supera il prezzo di costo. Vengono
 considerati prezzi di costo il prezzo d'acquisto, i costi accessori legati all'acquisto e le spese incrementanti il valore. Se il
 prezzo d'acquisto non può essere comprovato, fa stato il valore nominale quale prezzo d'acquisto. In caso d'acquisizione
 gratuita è determinante il prezzo d'acquisto del predecessore legale.
+2
+
 Art.
 
 22
@@ -562,7 +580,7 @@ le entrate da locazione, affitto, usufrutto o altra utilizzazione,
 b)
 
 il valore locativo di fabbricati o parti di fabbricati che il contribuente riserva per uso proprio in qualità di proprietario o
-usufruttuario, 56
+usufruttuario, 62
 
 c)
 
@@ -574,16 +592,16 @@ le entrate dallo sfruttamento di forze idriche, ghiaia, sabbia e altre component
 
 2
 
-57 Per l'immobile abitato stabilmente al proprio domicilio viene calcolato il 70 percento del valore locativo. Si deve tener
+63 Per l'immobile abitato stabilmente al proprio domicilio viene calcolato il 70 percento del valore locativo. Si deve tener
 
-conto di un'evidente sottoutilizzazione con una riduzione del valore locativo proprio. Il Governo disciplina i particolari. 58
+conto di un'evidente sottoutilizzazione con una riduzione del valore locativo proprio. Il Governo disciplina i particolari. 64
 3
 
-59 Il valore locativo giusta il capoverso 1 lettera b) è imponibile anche quando il fondo è dato in locazione o affitto ad
+65 Il valore locativo giusta il capoverso 1 lettera b) è imponibile anche quando il fondo è dato in locazione o affitto ad
 
 una persona, con la quale s'intrattengono stretti rapporti, ad una pigione considerevolmente divergente dal valore
 locativo di mercato.
-23 60
+23 66
 
 Art.
 
@@ -594,27 +612,27 @@ Art.
 professionale e da forme riconosciute di previdenza individuale vincolata, comprese le liquidazioni in capitale e il
 rimborso dei versamenti, premi e contributi.
 2 Le rendite vitalizie nonché i proventi da vitalizi sono imponibili nella misura del 40 percento.
-3 ... 61
+3 ... 67
 
 Art.
 
-24 62
+24 68
 
 Art.
 
-25 63
+25 69
 
 Art.
 
-26 64
+26 70
 
 Art.
 
-27 65
+27 71
 
 Art.
 
-28 66
+28 72
 
 Art.
 
@@ -631,39 +649,38 @@ partecipazioni alle eccedenze,
 
 b)
 
-67 i proventi da assicurazioni di capitali con premio unico suscettibili di riscatto in caso di sopravvivenza o di
+73 i proventi da assicurazioni di capitali con premio unico suscettibili di riscatto in caso di sopravvivenza o di
 
 riscatto, tranne che se queste assicurazioni di capitale servono alla previdenza. Serve alla previdenza il
 versamento della prestazione assicurativa dopo i 60 anni compiuti dell'assicurato in base ad un rapporto
 contrattuale che dura da almeno cinque anni, il quale è stato contratto prima del compimento del 66esimo anno di
 età,
+74 i versamenti in capitale da altre assicurazioni, se la somma assicurata non serve da compenso per un danno
+
 c)
 
-68 i versamenti in capitale da altre assicurazioni, se la somma assicurata non serve da compenso per un danno
-
 patrimoniale subentrato,
+75 le prestazioni da istituzioni della previdenza professionale, da forme riconosciute della previdenza individuale
+
 d)
 
-69 le prestazioni da istituzioni della previdenza professionale, da forme riconosciute della previdenza individuale
-
 vincolata e da polizze di libero passaggio nonché da pagamenti dello stesso genere del datore di lavoro,
-
-70 tutte le altre entrate che sostituiscono quelle provenienti da attività lucrativa comprese le indennità per perdita di
+76 tutte le altre entrate che sostituiscono quelle provenienti da attività lucrativa comprese le indennità per perdita di
 
 e)
 
 guadagno,
 f)
 
-71 le indennità per la cessazione o l'omissione di un'attività e per il non esercizio di un diritto,
+77 le indennità per la cessazione o l'omissione di un'attività e per il non esercizio di un diritto,
 
 g)
 
-72 le entrate derivanti da concorsi, lotterie e manifestazioni simili a lotterie,
+78 le entrate derivanti da concorsi, lotterie e manifestazioni simili a lotterie,
 
 h)
 
-73 gli alimenti che il coniuge separato o divorziato riceve per se stesso nonché gli alimenti che un genitore riceve
+79 gli alimenti che il coniuge separato o divorziato riceve per se stesso nonché gli alimenti che un genitore riceve
 
 per i figli sotto la sua autorità o custodia.
 Art.
@@ -683,14 +700,14 @@ il ricavo da diritti d'opzione, ove i diritti patrimoniali appartengano alla sos
 
 c)
 
-74 le entrate da diritti di quote delle corporazioni,
+80 le entrate da diritti di quote delle corporazioni,
 
 d)
 
-75 i pagamenti di assicurazioni e di casse assistenziali comprovatamente destinati a coprire le spese mediche,
+81 i pagamenti di assicurazioni e di casse assistenziali comprovatamente destinati a coprire le spese mediche,
 
 ospedaliere o di cura che vengono usati a tale scopo,
-76 i versamenti in capitale ricevuti al momento di assumere un nuovo impiego dal datore di lavoro o da un istituto di
+82 i versamenti in capitale ricevuti al momento di assumere un nuovo impiego dal datore di lavoro o da un istituto di
 
 e)
 
@@ -698,34 +715,34 @@ previdenza per il personale, se il beneficiario entro un anno li usa per riscatt
 previdenza per il personale oppure per l'acquisto di una polizza di libero passaggio,
 f)
 
-77 gli aiuti ricevuti da fondi pubblici o privati necessari al sostentamento,
+83 gli aiuti ricevuti da fondi pubblici o privati necessari al sostentamento,
 
 g)
 
-78 le prestazioni per l'adempimento di obblighi legati al diritto di famiglia, eccettuati gli alimenti giusta l'articolo 29
+84 le prestazioni per l'adempimento di obblighi legati al diritto di famiglia, eccettuati gli alimenti giusta l'articolo 29
 
 lettera h),
 h)
 
-79 il soldo per servizio militare, di protezione civile e dei pompieri,
+85 il soldo per servizio militare, di protezione civile e dei pompieri,
 
 i)
 
-80 i compensi per la contribuzione alle spese e dei lavori domestici che non sono stati dedotti dai genitori o nonni
+86 i compensi per la contribuzione alle spese e dei lavori domestici che non sono stati dedotti dai genitori o nonni
 
 nelle precedenti tassazioni ordinarie,
 k)
 
-81 i pagamenti di somme per riparazione morale,
+87 i pagamenti di somme per riparazione morale,
 
 l)
 
-82 le entrate in base alla legislazione federale sulle prestazioni complementari all'assicurazione per la vecchiaia, i
+88 le entrate in base alla legislazione federale sulle prestazioni complementari all'assicurazione per la vecchiaia, i
 
 superstiti e l'invalidità nonché altre prestazioni complementari dell'ente pubblico,
 m)
 
-83 gli utili conseguiti con giochi d'azzardo praticati in case da gioco ai sensi della legge sulle case da gioco.
+89 gli utili conseguiti con giochi d'azzardo praticati in case da gioco ai sensi della legge sulle case da gioco.
 
 Art.
 
@@ -736,7 +753,7 @@ Art.
 III. Accertamento del reddito netto
 1. In caso di attività lucrativa dipendente
 
-84 Chi svolge attività lucrativa dipendente può dedurre come spese professionali:
+Chi svolge attività lucrativa dipendente può dedurre come spese professionali:
 
 a)
 
@@ -751,11 +768,11 @@ c)
 le altre spese necessarie all'esercizio della professione, comprese le spese di perfezionamento direttamente
 congiunte con tale professione, in misura del 10 percento delle entrate da attività lucrativa, al minimo 800 franchi,
 al massimo comunque 2 000 franchi; invece di questa deduzione il contribuente può far valere le effettive spese
-necessarie comprovandole. 85
 
+necessarie comprovandole. 90
 2 Per i gettoni di presenza e simili entrate il Governo fissa un limite d'esenzione d'imposta nonché un importo forfettario a
 
-titolo di spese per conseguire gli utili. 86
+titolo di spese per conseguire gli utili. 91
 Art.
 
 32
@@ -767,32 +784,32 @@ a. In genere
 
 a)
 
-gli ammortamenti comprovati per diminuzioni di valore della sostanza commerciale 87 , 88
+gli ammortamenti comprovati per diminuzioni di valore della sostanza commerciale 92 , 93
 
 b)
 
 gli accantonamenti per impegni il cui importo non è ancora definito oppure per altri rischi di perdite imminenti
-esistenti durante l'esercizio commerciale 89 ,
+esistenti durante l'esercizio commerciale 94 ,
 
 c)
 
-90 le riserve per future spese di ricerca e sviluppo nel quadro delle disposizioni esecutive 91 del Governo,
+95 le riserve per future spese di ricerca e sviluppo nel quadro delle disposizioni esecutive 96 del Governo,
 
 d)
 
-92 le perdite di sostanza commerciale 93 subentrate e contabilizzate,
+97 le perdite di sostanza commerciale 98 subentrate e contabilizzate,
 
 e)
 
-94 i contributi periodici e una tantum, versati nel quadro della legge federale sulla previdenza professionale per la
+99 i contributi periodici e una tantum, versati nel quadro della legge federale sulla previdenza professionale per la
 
-vecchiaia, i superstiti e l'invalidità (LPP) 95 , a istituzioni di previdenza a favore del proprio personale, per quanto
+vecchiaia, i superstiti e l'invalidità (LPP) 100 , a istituzioni di previdenza a favore del proprio personale, per quanto
 sia escluso qualsiasi impiego contrario allo scopo,
-96 gli interessi su debiti commerciali nonché gli interessi relativi a partecipazioni giusta l'articolo 18 capoverso 2.
+101 gli interessi su debiti commerciali nonché gli interessi relativi a partecipazioni giusta l'articolo 18 capoverso 2.
 
 f)
 
-2 97 Non sono deducibili retribuzioni corruttive ai sensi del diritto penale svizzero fatte a pubblici ufficiali svizzeri o
+2 102 Non sono deducibili retribuzioni corruttive ai sensi del diritto penale svizzero fatte a pubblici ufficiali svizzeri o
 
 stranieri.
 Art.
@@ -802,37 +819,36 @@ Art.
 
 b. Sostituzione di beni
 
-98 In caso di sostituzione di beni patrimoniali investiti 99 o necessari all'azienda con beni patrimoniali dello stesso
+103 In caso di sostituzione di beni patrimoniali investiti 104 o necessari all'azienda con beni patrimoniali dello stesso
 
-genere le riserve occulte 100 possono essere trasferite sul bene sostituito.
-101 È escluso il trasferimento di riserve occulte dalla Svizzera.
-2 Se la sostituzione dei beni non viene effettuata nello stesso esercizio commerciale 102 anno d'esercizio, può venir
+genere le riserve occulte 105 possono essere trasferite sul bene sostituito.
+106 È escluso il trasferimento di riserve occulte dalla Svizzera.
+2 Se la sostituzione dei beni non viene effettuata nello stesso esercizio commerciale 107 anno d'esercizio, può venir
 
-costituito un accantonamento nell'ambito delle riserve occulte 103 , che di regola deve essere impiegato entro due
-anni 104 per l'ammortamento del bene sostituito oppure accreditato al conto profitti e perdite.
-3
-
-105 Sono considerati necessari all'azienda solo gli immobilizzi che servono direttamente all'esercizio; sono esclusi in
-
+costituito un accantonamento nell'ambito delle riserve occulte 108 , che di regola deve essere impiegato entro due
+anni 109 per l'ammortamento del bene sostituito oppure accreditato al conto profitti e perdite.
+110 Sono considerati necessari all'azienda solo gli immobilizzi che servono direttamente all'esercizio; sono esclusi in
 particolare gli elementi patrimoniali che servono all'azienda unicamente come investimento patrimoniale o solo
 attraverso il loro reddito.
+3
+
 Art.
+1
 
 34
 
 c. Deduzione delle perdite
 
-106 Le eccedenze di perdite dei sette esercizi commerciali precedenti il periodo fiscale possono venir dedotte per
-quanto non abbiano potuto essere considerate nel calcolo del reddito imponibile degli anni precedenti.
-1
+111 Le eccedenze di perdite dei sette esercizi commerciali precedenti il periodo fiscale possono venir dedotte per
 
+quanto non abbiano potuto essere considerate nel calcolo del reddito imponibile degli anni precedenti.
 2 Con le prestazioni di terzi, fatte per pareggiare un bilancio passivo nell'ambito di un risanamento, possono venir
 
 compensate anche perdite risalenti a esercizi commerciali precedenti che fino allora non si potevano compensare con il
 reddito.
 3
 
-107 Il capoverso 1 si applica anche in caso di trasferimento del domicilio fiscale o del luogo di esercizio all'interno della
+112 Il capoverso 1 si applica anche in caso di trasferimento del domicilio fiscale o del luogo di esercizio all'interno della
 
 Svizzera.
 Art.
@@ -845,30 +861,30 @@ Art.
 
 a)
 
-108 le necessarie spese di amministrazione 109 da parte di terzi e le imposte alla fonte estere che non possono
+113 le necessarie spese di amministrazione 114 da parte di terzi e le imposte alla fonte estere che non possono
 
 essere né rimborsate né computate;
 b)
 
-le spese di manutenzione di fondi. 110
+le spese di manutenzione di fondi. 115
 
 2 Entrando in possesso di fondi sovredificati il contribuente può pretendere una deduzione globale fissata dal Governo in
 
-sostituzione di quella delle effettive spese d'amministrazione e di manutenzione. 111 Il cambiamento dalla deduzione
+sostituzione di quella delle effettive spese d'amministrazione e di manutenzione. 116 Il cambiamento dalla deduzione
+
 globale a quella dei costi effettivi è consentito se il contribuente prova che a lungo andare la deduzione globale non
 copre le spese effettive.
 3 La deduzione globale non è consentita per fabbricati in cui hanno sede ditte e uffici. Lo stesso dicasi per altri fondi, il
 
-cui provento annuo lordo supera per ogni fondo l'importo da fissarsi nell'ordinanza d'esecuzione. 112
+cui provento annuo lordo supera per ogni fondo l'importo da fissarsi nell'ordinanza d'esecuzione. 117
 Art.
 
-36 113
+36 118
 
 4. Deduzioni generali
 
 Si deducono dalle entrate:
 Interessi passivi
-
 a)
 
 gli interessi passivi privati nella misura dell'utile patrimoniale imponibile giusta gli articoli 21 e 22 con l'aggiunta di
@@ -906,16 +922,16 @@ massimo giusta la LPP,
 Spese per malattia e infortunio
 g)
 
-114 le spese per malattia e infortunio del contribuente e delle persone al cui sostentamento egli provvede, quando
+119 le spese per malattia e infortunio del contribuente e delle persone al cui sostentamento egli provvede, quando
 
 tali spese sono sopportate dal contribuente medesimo e superano il 5 per cento del reddito netto nell'anno di
 computo,
 Deduzione per disabili
 gbis)
 
-115 le spese per disabilità del contribuente o delle persone disabili ai sensi della legge del 13 dicembre 2002 sui
+120 le spese per disabilità del contribuente o delle persone disabili ai sensi della legge del 13 dicembre 2002 sui
 
-disabili 116 al cui sostentamento egli provvede, quando tali spese sono sopportate dal contribuente medesimo,
+disabili 121 al cui sostentamento egli provvede, quando tali spese sono sopportate dal contribuente medesimo,
 Deduzione per assicurazioni
 h)
 
@@ -945,14 +961,16 @@ i)
 
 i versamenti volontari a persone giuridiche con sede in Svizzera che sono esentate dall'assoggettamento fiscale in
 considerazione degli scopi pubblici o esclusivamente di pubblica utilità che perseguono (art. 78, cpv. 1, lett. a-d e
-lett. f), fino al 10 percento del reddito netto, 117
 
+lett. f), fino al 10 percento del reddito netto, 122
 Acquisto di anni di contribuzione
 k)
-Art.
 
 i contributi dell'assicurato, versati giusta la legge e le disposizioni regolamentari e statuarie che su essa si fondano,
 per l'acquisto di anni di contribuzione a istituzioni riconosciute della previdenza professionale.
+
+Art.
+
 37
 
 5. Spese non deducibili
@@ -990,7 +1008,7 @@ Importi reddituali esenti da imposte
 
 a)
 
-118 5 500 franchi fino a un reddito netto di 6 000 franchi,
+123 5 500 franchi fino a un reddito netto di 6 000 franchi,
 
 4 000 franchi fino a un reddito netto da 6 001 a 8 000 franchi,
 2 000 franchi fino a un reddito netto da 8 001 a 10 000 franchi,
@@ -998,7 +1016,7 @@ a)
 Deduzione per doppio reddito
 b)
 
-119 2 500 franchi se i coniugi tassati congiuntamente esercitano nel complesso un'attività lucrativa oltre il 150
+124 2 500 franchi se i coniugi tassati congiuntamente esercitano nel complesso un'attività lucrativa oltre il 150
 
 percento,
 Deduzione per la famiglia
@@ -1011,61 +1029,62 @@ persone a carico, per i quali viene concesso un importo esente da imposta ai sen
 Deduzione per i figli
 d)
 
-120 2 400 franchi per ogni figlio minorenne o in fase d'istruzione professionale, al cui sostentamento provvede
+125 2 400 franchi per ogni figlio minorenne o in fase d'istruzione professionale, al cui sostentamento provvede
 
-principalmente il contribuente 121 e per il quale al contribuente non viene concessa alcuna deduzione giusta
-l'articolo 36 lettera c 122 ,
+principalmente il contribuente 126 e per il quale al contribuente non viene concessa alcuna deduzione giusta
+l'articolo 36 lettera c 127 ,
 Deduzione per l'istruzione in altro luogo
 e)
 
-123 1 200 franchi per ogni figlio, maggiorenne o sotto l'autorità parentale o la custodia del contribuente, il quale
+128 1 200 franchi per ogni figlio, maggiorenne o sotto l'autorità parentale o la custodia del contribuente, il quale
 
-attende a un'istruzione scolastica o professionale in altro luogo 124 ,
+attende a un'istruzione scolastica o professionale in altro luogo 129 ,
 6 000 franchi per ogni figlio, maggiorenne o sotto l'autorità parentale o la custodia del contribuente, il quale attende a
 un'istruzione scolastica o professionale e per essa deve dimorare in modo stabile nel luogo esterno in cui segue
-l'istruzione 125 .
+l'istruzione 130 .
 Le borse di studio vengono conteggiate nella misura di due terzi,
 Deduzione per persone a carico
 f)
 
-126 2 400 franchi per ogni persona a carico del contribuente e da lui mantenuta; la deduzione non è concessa per il
+131 2 400 franchi per ogni persona a carico del contribuente e da lui mantenuta; la deduzione non è concessa per il
 
 coniuge o il partner vivente in concubinato e per i figli che beneficiano della deduzione di cui alla lettera d) nonché
-per prestazioni per le quali viene concessa una deduzione giusta l'articolo 36 lettera c) 127 ,
+per prestazioni per le quali viene concessa una deduzione giusta l'articolo 36 lettera c) 132 ,
 Deduzione per l'assistenza ai figli
+
 g)
 
-128 2 000 franchi per ogni figlio inferiore ai 14 anni, per il quale è concessa una deduzione ai sensi della lettera d),
+133 2 000 franchi per ogni figlio inferiore ai 14 anni, per il quale è concessa una deduzione ai sensi della lettera d),
 
 per quanto durante l'orario di lavoro maturino spese per l'assistenza ai figli da parte di terzi. La deduzione è
 accordata alle famiglie monoparentali e alle coppie di coniugi con doppio reddito, se assieme questi ultimi
 esercitano un'attività lucrativa oltre il 120 percento,
-h)
+134 nel caso di contribuenti tassati separatamente con autorità parentale congiunta il Governo disciplina
 
-129 nel caso di contribuenti tassati separatamente con autorità parentale congiunta il Governo disciplina
+h)
 
 l'assegnazione delle deduzioni giusta le lettere c), d), e) e g),
 i)
 
-... 130
+... 135
 
 k)
 
-... 131
+... 136
 
 l)
 
-... 132
+... 137
 
 m)
 
-... 133
+... 138
 
 n)
 
-... 134
+... 139
 
-2 ... 135
+2 ... 140
 
 Art.
 
@@ -1174,29 +1193,31 @@ fr.
 
 11,0 %
 
-per l'intero reddito imponibile superiore a
+per l'intero reddito
+imponibile
+superiore a
 
 fr.
 
 500 000.–
 
+141 Ai contribuenti vedovi, separati, divorziati e celibi/nubili senza obblighi di mantenimento viene concessa per la
+determinazione del tasso fiscale una deduzione del 3 percento del reddito imponibile, al massimo 2 000 franchi.
 2
 
-136 Ai contribuenti vedovi, separati, divorziati e celibi/nubili senza obblighi di mantenimento viene concessa per la
-
-determinazione del tasso fiscale una deduzione del 3 percento del reddito imponibile, al massimo 2 000 franchi.
 3
 
-137 Se il reddito che determina i tassi fiscali per persone sole ammonta a meno di 10 000 franchi e per coniugati a
+142 Se il reddito che determina i tassi fiscali per persone sole ammonta a meno di 10 000 franchi e per coniugati a
 
 meno di 12 000 franchi, l'imposta sul reddito non viene riscossa. L'articolo 4 non è applicato. L'onere fiscale limite per i
 successivi livelli di reddito non deve superare il 30 percento.
 4
 
-138 Gli utili distribuiti provenienti da società di capitali e cooperative imponibili in Svizzera in misura illimitata vengono
+143 Gli utili distribuiti provenienti da società di capitali e cooperative imponibili in Svizzera in misura illimitata vengono
 
 tassati alla metà dell'aliquota del reddito complessivo imponibile, se la persona imponibile partecipa almeno in misura del
 10 percento al capitale azionario o sociale.
+
 Art.
 
 40
@@ -1204,7 +1225,7 @@ Art.
 2. Tacitamenti in capitale
 a. Per prestazioni ricorrenti
 
-139 Se il reddito comprende tacitamenti in capitale per prestazioni ricorrenti, l'imposta sul reddito è calcolata, tenendo
+144 Se il reddito comprende tacitamenti in capitale per prestazioni ricorrenti, l'imposta sul reddito è calcolata, tenendo
 conto delle altre entrate e delle deduzioni autorizzate, al tasso fiscale che sarebbe applicabile se fosse corrisposta una
 prestazione annua invece della prestazione unica.
 
@@ -1215,20 +1236,19 @@ Art.
 
 b. Prestazioni da previdenza
 
-140 Le prestazioni in capitale giusta l'articolo 29 capoverso 1 lettera d) nonché le somme versate in seguito a decesso,
+145 Le prestazioni in capitale giusta l'articolo 29 capoverso 1 lettera d) nonché le somme versate in seguito a decesso,
 
 lesione corporale permanente o pregiudizio durevole della salute sono imposte separatamente al tasso che risulterebbe,
 se al posto della prestazione in capitale venisse corrisposta una prestazione annuale pari a un quindicesimo della
 prestazione in capitale. Le prestazioni in capitale sono sempre soggette a un'imposta annuale intera. L'imposta annua
 viene riscossa almeno al tasso dell'1.5 percento per coniugi, che vivono de iure et de facto in costanza di matrimonio, e
-
 al tasso del 2 percento per gli altri contribuenti. L'onere massimo comporta il 5.2 percento per i coniugi e il 6 percento per
 gli altri contribuenti.
 2 Le deduzioni sociali e le deduzioni generali non vengono concesse.
 3 Le prestazioni in capitale corrisposte nel medesimo anno vengono addizionate.
 4 Le prestazioni in capitale inferiori a 4 000 franchi non vengono tassate.
 
-IMPOSTA SUGLI UTILI DA SOSTANZA IMMOBILIARE 141
+IMPOSTA SUGLI UTILI DA SOSTANZA IMMOBILIARE 146
 
 3.
 Art.
@@ -1237,7 +1257,7 @@ Art.
 
 I. Oggetto dell'imposta
 
-1 Sono soggetti all'imposta sugli utili da sostanza immobiliare 142 :
+1 Sono soggetti all'imposta sugli utili da sostanza immobiliare 147 :
 
 a)
 
@@ -1249,7 +1269,7 @@ gli utili realizzati dall'agricoltore con l'alienazione di fondi agricoli e fore
 
 c)
 
-143 gli utili realizzati con l'alienazione di fondi da parte di persone giuridiche ai sensi dell'articolo 78 lettere e)-h); le
+148 gli utili realizzati con l'alienazione di fondi da parte di persone giuridiche ai sensi dell'articolo 78 lettere e)-h); le
 
 disposizioni dell'articolo 81 lettera e) come pure dell'articolo 84 vengono applicate per analogia.
 2 I diritti a sé stanti e permanenti non intavolati nel registro fondiario vengono parificati ai fondi.
@@ -1261,10 +1281,10 @@ Art.
 II. Alienazione
 1. Alienazione causante l'imposizione
 
-1 Ogni alienazione concernente il trasferimento della proprietà di un fondo crea un assoggettamento. 144
+1 Ogni alienazione concernente il trasferimento della proprietà di un fondo crea un assoggettamento. 149
 2
 
-145 Sono parificati all'alienazione specialmente:
+150 Sono parificati all'alienazione specialmente:
 
 a)
 
@@ -1273,11 +1293,11 @@ di disporre di fondi,
 
 b)
 
-il trasferimento di fondi nella sostanza commerciale 146 , 147
+il trasferimento di fondi nella sostanza commerciale 151 , 152
 
 c)
 
-148 l'aggravio di un fondo con servitù di diritto privato o restrizioni di diritto pubblico alla proprietà fondiaria, se
+153 l'aggravio di un fondo con servitù di diritto privato o restrizioni di diritto pubblico alla proprietà fondiaria, se
 
 pregiudicano lo sfruttamento incondizionato o il valore di alienazione del fondo in modo duraturo e importante e
 per questo viene corrisposto un indennizzo.
@@ -1290,26 +1310,27 @@ Art.
 L'imposizione è rinviata in caso di:
 a)
 
-149 trapasso di proprietà tramite successione (devoluzione dell'eredità, divisione, legato), anticipo sull'eredità o
+154 trapasso di proprietà tramite successione (devoluzione dell'eredità, divisione, legato), anticipo sull'eredità o
 
 donazione,
 b)
 
-150 trapasso di proprietà tra coniugi nel contesto del regime dei beni nonché per indennizzo di contributi straordinari
+155 trapasso di proprietà tra coniugi nel contesto del regime dei beni nonché per indennizzo di contributi straordinari
 
 di un coniuge al mantenimento della famiglia (art. 165 CC) e di diritti relativi alla legislazione sul divorzio, per
 quanto entrambi i coniugi siano d'accordo,
 c)
 
-151 ricomposizione particellare allo scopo di raggruppare terreni, arrotondare poderi agricoli, pianificare quartieri,
+156 ricomposizione particellare allo scopo di raggruppare terreni, arrotondare poderi agricoli, pianificare quartieri,
 
 rettificare confini o ricomporre particelle nella procedura d'espropriazione rispettivamente in caso di minaccia
 d'espropriazione,
 d)
-Art.
 
-... 152
-44 153
+... 157
+44 158
+
+Art.
 
 III. Rimborso e esenzione
 
@@ -1317,16 +1338,16 @@ III. Rimborso e esenzione
 
 a)
 
-il ricavato dall'alienazione del primo immobile abitato permanentemente nel proprio domicilio entro due anni 154
+il ricavato dall'alienazione del primo immobile abitato permanentemente nel proprio domicilio entro due anni 159
 venga impiegato per l'acquisto di un fondo sostitutivo situato in Svizzera e destinato allo stesso uso,
 
 b)
 
 il ricavato dall'alienazione di un fondo agricolo o forestale entro due anni venga impiegato per l'acquisto di un fondo
 sostitutivo dello stesso genere, gestito in proprio e situato in Svizzera, oppure per migliorare i propri fondi agricoli
-
 o forestali gestiti in proprio e situati in Svizzera.
-2 ... 155
+
+2 ... 160
 
 Art.
 
@@ -1335,10 +1356,10 @@ Art.
 IV. Soggetto fiscale
 
 1 L'alienante è soggetto all'obbligo fiscale.
-2 La moglie e i figli vengono imposti indipendentemente per i loro utili da sostanza immobiliare 156 .
+2 La moglie e i figli vengono imposti indipendentemente per i loro utili da sostanza immobiliare 161 .
 3 I proprietari in comune versano le imposte in ragione delle loro aliquote con responsabilità solidale; se le aliquote non
 
-sono accertabili oppure non comprovabili, gli utili da sostanza immobiliare 157 vengono imposti nel loro insieme.
+sono accertabili oppure non comprovabili, gli utili da sostanza immobiliare 162 vengono imposti nel loro insieme.
 Art.
 
 46
@@ -1358,13 +1379,13 @@ Art.
 2. Ricavo da alienazione
 
 1 Si considerano ricavo tutte le prestazioni dell'acquirente.
-2 In caso di trasferimento di fondi nella sostanza commerciale 158 (art. 42 cpv. 2 lett. b) il ricavo è rappresentato dal
+2 In caso di trasferimento di fondi nella sostanza commerciale 163 (art. 42 cpv. 2 lett. b) il ricavo è rappresentato dal
 
 valore con cui l'oggetto patrimoniale viene portato all'attivo nell'impresa.
 3 I risarcimenti di pregiudizi comprovabili subiti nella procedura d'espropriazione o in caso di cessione volontaria di fondi
 
 gravati da un diritto d'espropriazione, non sono considerati ricavo, ma vengono imposti secondo l'articolo 29 capoverso 1
-lettera d) 159 , per quanto sostituiscano delle entrate mancate.
+lettera d) 164 , per quanto sostituiscano delle entrate mancate.
 Art.
 
 48
@@ -1374,11 +1395,11 @@ a. Prezzo d'acquisto
 
 1 È considerato prezzo d'acquisto il prezzo documentato della compra più tutte le altre prestazioni dell'acquirente. Le
 
-prestazioni fornite eludendo l'assoggettamento 160 non vengono considerate.
+prestazioni fornite eludendo l'assoggettamento 165 non vengono considerate.
 2 Se il prezzo d'acquisto non è accertabile, invece dello stesso si considera valore sostitutivo il valore imponibile della
 
 sostanza al momento dell'ultima alienazione causante l'imposizione.
-3 Se il fondo è stato trasferito dalla sostanza commerciale 161 a quella privata, quale prezzo d'acquisto viene considerato
+3 Se il fondo è stato trasferito dalla sostanza commerciale 166 a quella privata, quale prezzo d'acquisto viene considerato
 
 il valore contabile determinante per il fisco al momento del trasferimento più gli utili per i quali si sono pagate le imposte
 all'atto del trasferimento.
@@ -1398,8 +1419,8 @@ aumento del valore del fondo,
 b)
 
 i contributi dei proprietari fondiari, quali i contributi di comprensorio per la costruzione e la correzione di strade,
-migliorie fondiarie, arginature di fiumi e torrenti nonché ripari antivalangari,
 
+migliorie fondiarie, arginature di fiumi e torrenti nonché ripari antivalangari,
 c)
 
 i costi connessi con l'acquisto e l'alienazione del fondo comprese le usuali provvigioni e tasse di mediazione.
@@ -1418,7 +1439,6 @@ c. Variazioni del valore monetario
 
 Se dall'ultima alienazione causante l'imposizione l'indice nazionale dei prezzi al consumo è variato di oltre il 10 percento,
 le spese d'investimento devono essere adeguate in ragione della metà della variazione.
-
 Art.
 
 51
@@ -1437,7 +1457,7 @@ Art.
 VI. Tassazione
 1. Tassi fiscali
 
-1 L'imposta sugli utili da sostanza immobiliare 162 comporta:
+1 L'imposta sugli utili da sostanza immobiliare 167 comporta:
 
 5%
 
@@ -1620,19 +1640,18 @@ Art.
 
 2. Riduzione e aumento
 
+168 Se durante più di dieci anni il fondo è stato di proprietà dell'alienante, l'importo fiscale per ogni ulteriore anno intero
+verrà ridotto dell'1.5 percento, al massimo tuttavia del 51 percento.
 1
 
-163 Se durante più di dieci anni il fondo è stato di proprietà dell'alienante, l'importo fiscale per ogni ulteriore anno intero
-
-verrà ridotto dell'1.5 percento, al massimo tuttavia del 51 percento.
 2 Se il fondo è rimasto per meno di due anni di proprietà dell'alienante, l'importo verrà aumentato del 2 percento per ogni
 
 mese in meno.
 3 Nel caso di acquisto del fondo in seguito a trapasso di proprietà rinviante l'imposizione si calcolerà la durata della
 
 proprietà in base all'ultima alienazione causante l'imposizione. A tale trapasso di proprietà viene parificato il
-trasferimento di sostanza commerciale 164 nella sostanza privata.
-4 ... 165
+trasferimento di sostanza commerciale 169 nella sostanza privata.
+4 ... 170
 
 4.
 
@@ -1645,12 +1664,13 @@ Art.
 I. Oggetto dell'imposta
 
 1 È soggetta all'imposta la sostanza netta.
-2 La sostanza in usufrutto viene aggiunta all'usufruttuario. 166
+2 La sostanza in usufrutto viene aggiunta all'usufruttuario. 171
 3
 
-167 Nel caso di quote di partecipazione ai fondi d'investimento ai sensi dell'articolo 74 capoverso 2 è imponibile la
+172 Le quote di partecipazione a investimenti collettivi di capitale con possesso fondiario diretto sono imponibili in
 
-differenza di valore fra il totale degli attivi del fondo d'investimento e il suo possesso fondiario diretto.
+funzione della differenza di valore tra il totale degli attivi dell'investimento collettivo di capitale e il suo possesso fondiario
+diretto.
 Art.
 
 55
@@ -1659,7 +1679,7 @@ II. Attivi
 1. In genere
 
 1 Sono imponibili tutti gli attivi mobili e immobili.
-2 Gli attivi vengono stimati al valore venale 168 , ove non sia stabilito diversamente nelle norme che seguono.
+2 Gli attivi vengono stimati al valore venale 173 , ove non sia stabilito diversamente nelle norme che seguono.
 
 Art.
 
@@ -1668,16 +1688,16 @@ Art.
 2. Fondi
 a. Regola
 
-1 È considerato valore fiscale dei fondi il loro valore venale 169 , tenuti in debito conto il reddito e la capacità di reddito.
-2 Le case d'abitazione e quelle con negozi e uffici si stimano basandosi sulla media del valore venale 170 e del doppio
+1 È considerato valore fiscale dei fondi il loro valore venale 174 , tenuti in debito conto il reddito e la capacità di reddito.
+2 Le case d'abitazione e quelle con negozi e uffici si stimano basandosi sulla media del valore venale 175 e del doppio
 
 del valore di reddito degli ultimi tre anni.
-3 ... 171
-
-172 Edifici di importanza storica e degni di essere protetti quali monumenti storici, la cui conservazione richiede ai
-proprietari determinati sacrifici, sono tassati principalmente al valore reddituale.
+3 ... 176
 4
 
+177 Edifici di importanza storica e degni di essere protetti quali monumenti storici, la cui conservazione richiede ai
+
+proprietari determinati sacrifici, sono tassati principalmente al valore reddituale.
 Art.
 
 57
@@ -1690,6 +1710,7 @@ dicasi per i necessari edifici rurali e per l'abitazione facente parte dell'azie
 2 Sono esenti da imposta quegli stabili di un'azienda agricola che durevolmente non possono venir usati né a scopo
 
 agricolo né altrimenti.
+
 3 I fondi acquistati a scopo di speculazione o d'investimento di capitali o che servono chiaramente a questi scopi
 
 vengono imposti secondo l'articolo 56.
@@ -1699,12 +1720,13 @@ Art.
 
 3. Beni mobili e crediti
 
-1 I beni mobili e i crediti facenti parte della sostanza commerciale 173 vengono imposti al valore determinante per
+1 I beni mobili e i crediti facenti parte della sostanza commerciale 178 vengono imposti al valore determinante per
 
-l'imposta sul reddito. 174
-2
+l'imposta sul reddito.
+2 … 179
+3
 
-175 Le suppellettili domestiche e gli oggetti personali di uso corrente sono esenti da imposta.
+180 Le suppellettili domestiche e gli oggetti personali di uso corrente sono esenti da imposta.
 
 Art.
 1
@@ -1713,13 +1735,12 @@ Art.
 
 4. Cartevalori e partecipazioni
 
-176 Per cartevalori che costituiscono l'oggetto di regolari transazioni, quale valore fiscale fa stato il valore del corso del
+181 Per cartevalori che costituiscono l'oggetto di regolari transazioni, quale valore fiscale fa stato il valore del corso del
 
 giorno di riferimento determinante per l'imposta sulla sostanza.
-
 2
 
-177 Per titoli, quote di cooperative e altri diritti di partecipazione non negoziati in continuazione il valore venale 178 deve
+182 Per titoli, quote di cooperative e altri diritti di partecipazione non negoziati in continuazione il valore venale 183 deve
 
 essere accertato in base al loro valore intrinseco.
 3 I diritti di quote delle corporazioni sono esenti da imposta.
@@ -1733,7 +1754,7 @@ Art.
 1 I beni immateriali quali i diritti d'autore, i diritti su brevetti, campioni e modelli, sono imponibili come sostanza se
 
 acquistati contro pagamento.
-2 I beni immateriali facenti parte della sostanza commerciale 179 vengono imposti al valore determinante per l'imposta
+2 I beni immateriali facenti parte della sostanza commerciale 184 vengono imposti al valore determinante per l'imposta
 
 sul reddito.
 Art.
@@ -1755,9 +1776,7 @@ III. Passivi
 1 Si tiene conto interamente dei debiti di cui il contribuente risponde da solo, mentre altri debiti, ad esempio debiti solidali
 
 e di fideiussione, sono deducibili solo nella misura in cui il contribuente debba onorarli.
-2
-
-180 L'obbligo di versare una rendita viene considerato alla stregua di debito, basandosi sul suo valore in contanti del
+2 L'obbligo di versare una rendita viene considerato alla stregua di debito, basandosi sul suo valore in contanti del
 
 momento, a meno che essa non sia stata assegnata a titolo gratuito e in adempimento di obblighi familiari previsti dalla
 legge.
@@ -1774,29 +1793,33 @@ a)
 
 per coniugi viventi in costanza di matrimonio
 
-fr. 40 000.–,
-
 b)
 
 per ogni figlio non imposto indipendentemente
-
-fr. 15 000.–, 181
 
 c)
 
 per tutti gli altri contribuenti
 
-fr. 30 000.–.
+fr.
+
+fr.
+fr.
+
+40 000.–,
+15 000.–, 185
+
+30 000.–.
 
 2 L'importo esente da imposta aumenta della metà per i contribuenti che percepiscono una rendita AVS o un'invalidità
 
 completa.
 3
 
-182 Gli importi esenti da imposta vengono stabiliti in base alle condizioni esistenti alla fine del periodo fiscale o
+186 Gli importi esenti da imposta vengono stabiliti in base alle condizioni esistenti alla fine del periodo fiscale o
 
 dell'assoggettamento.
-4 In caso di assoggettamento 183 parziale l'esenzione viene concessa pro rata.
+4 In caso di assoggettamento 187 parziale l'esenzione viene concessa pro rata.
 
 Art.
 
@@ -1872,7 +1895,9 @@ fr.
 
 2,25 ‰
 
-per l'intera sostanza imponibile superiore a
+per l'intera sostanza
+imponibile
+superiore a
 
 fr.
 
@@ -1883,7 +1908,7 @@ fr.
 percento del provento dalla sostanza, possono chiedere una relativa riduzione dell'imposta sulla sostanza. In ogni caso
 si deve tuttavia versare un'imposta sulla sostanza pari al 5 per mille della sostanza imponibile. Le mancate imposte
 vanno a carico degli enti pubblici interessati in rapporto al loro gettito fiscale lordo.
-3 184 Le partecipazioni ai sensi dell'articolo 39 capoverso 4 vengono tassate alla metà dell'aliquota della sostanza
+3 188 Le partecipazioni ai sensi dell'articolo 39 capoverso 4 vengono tassate alla metà dell'aliquota della sostanza
 
 complessiva imponibile.
 
@@ -1893,14 +1918,13 @@ TESTATICO
 
 Art.
 
-65 185
-
-BASI TEMPORALI 186
+65 189
 
 6.
 Art.
 
-66 187
+BASI TEMPORALI 190
+66 191
 
 I. Periodo fiscale
 
@@ -1916,7 +1940,7 @@ le deduzioni limitate e stabilite in ragione dell'importo per le spese periodich
 proporzionale; per la determinazione dell'aliquota fiscale vengono computate interamente.
 Art.
 
-67 188
+67 192
 
 II. Determinazione del reddito
 
@@ -1931,7 +1955,7 @@ indipendente. In caso di assunzione dell'attività lucrativa indipendente dopo i
 chiusura dei conti.
 Art.
 
-68 189
+68 193
 
 III. Determinazione della sostanza
 
@@ -1943,14 +1967,14 @@ modifiche della ripartizione intercantonale o internazionale d'imposta resta ris
 base al capitale proprio esistente alla fine dell'esercizio commerciale chiuso durante il periodo fiscale.
 3
 
-190 Se le condizioni d'assoggettamento sono realizzate unicamente per una parte del periodo fiscale, è prelevata
+194 Se le condizioni d'assoggettamento sono realizzate unicamente per una parte del periodo fiscale, è prelevata
 
 l'imposta corrispondente a questa parte. E' fatto salvo l'articolo 70 capoverso 2.
 4 Se il contribuente eredita della sostanza nel corso del periodo fiscale, fa stato per analogia il capoverso 3.
 
 Art.
 
-69 191
+69 195
 
 IV. Determinazione per coniugi
 
@@ -1961,7 +1985,7 @@ IV. Determinazione per coniugi
 quale conclusione dell'assoggettamento di entrambi i coniugi e quale inizio dell'assoggettamento del coniuge superstite.
 Art.
 
-70 192
+70 196
 
 V. Modifica dell'assoggettamento
 
@@ -1978,18 +2002,18 @@ e la sostanza sono ripartiti fra i cantoni interessati sulla base delle regole d
 doppia imposizione intercantonale, applicabili per analogia.
 Art.
 
-71 193
+71 197
 
-VI. Disposizioni esecutive 194
+VI. Disposizioni esecutive 198
 
 Il Governo regola i dettagli circa le basi temporali.
 Art.
 
-72 195
+72 199
 
 Art.
 
-73 196
+73 200
 
 II.
 
@@ -1997,48 +2021,51 @@ Le imposte delle persone giuridiche
 
 1.
 
-ASSOGGETTAMENTO 197
+ASSOGGETTAMENTO 201
 
 Art.
 1
 
-74 198
+74 202
 
 I. Assoggettamento illimitato
 
-199 Le società di capitali, le società cooperative, le associazioni, le fondazioni e le rimanenti persone giuridiche 200
+203 Le società di capitali, le società cooperative, le associazioni, le fondazioni e le rimanenti persone giuridiche 204
 
 sono assoggettate all'imposta, se la loro sede o la loro effettiva amministrazione si situa nel Cantone.
-1bis
-
-201 La persona giuridica che trasferisce la sede o l'amministrazione effettiva da un cantone a un altro nel corso di un
-
+205 La persona giuridica che trasferisce la sede o l'amministrazione effettiva da un cantone a un altro nel corso di un
 periodo fiscale è assoggettata all'imposta in entrambi i cantoni per l'intero periodo fiscale. L'autorità di tassazione ai
 sensi dell'articolo 165 della legge è quella del cantone della sede e dell'amministrazione effettiva alla fine del periodo
 fiscale.
-2 Sono parificati alle altre persone giuridiche i fondi d'investimento con possesso fondiario diretto ai sensi dell'articolo 36
+1bis
 
-capoverso 2 lettera a) della legge federale sui fondi d'investimento del 18 marzo 1994 202 .
+2
+
+206 Sono assimilati alle altre persone giuridiche gli investimenti collettivi di capitale con possesso fondiario diretto ai
+
+sensi dell'articolo 58 LICol 207 . Le società di investimento a capitale fisso ai sensi dell'articolo 110 LICol sono tassate
+come le società di capitali.
 3 Le persone giuridiche e le società commerciali estere nonché le collettività di persone straniere contribuenti ai sensi
 
 dell'articolo 11 capoverso 4 sono parificate a quelle persone giuridiche indigene a cui assomigliano di più di fatto o di
 diritto.
 4
 
-203 L'assoggettamento in un cantone diverso da quello della sede o dell'amministrazione effettiva in virtù
+208 L'assoggettamento in un cantone diverso da quello della sede o dell'amministrazione effettiva in virtù
 
 dell'appartenenza economica giusta l'articolo 75 capoverso 1 della legge vale per l'intero periodo fiscale, anche se è
 cominciato, è stato modificato o è stato soppresso nel corso del periodo fiscale.
+
 5
 
-204 L'utile e il capitale sono ripartiti fra i cantoni interessati sulla base delle regole del diritto federale concernenti il
+209 L'utile e il capitale sono ripartiti fra i cantoni interessati sulla base delle regole del diritto federale concernenti il
 
 divieto di doppia imposizione intercantonale, applicabili per analogia.
 Art.
 
 75
 
-II. Assoggettamento 205 limitato
+II. Assoggettamento 210 limitato
 
 1 Le persone giuridiche che non hanno né la sede né l'effettiva amministrazione nel Cantone sono soggette all'obbligo
 
@@ -2053,16 +2080,17 @@ conducono nel Cantone stabilimenti d'impresa,
 
 c)
 
-206 hanno proprietà fondiarie nel Cantone, sono titolari di diritti di godimento reali limitati o diritti di godimento
+211 hanno proprietà fondiarie nel Cantone, sono titolari di diritti di godimento reali limitati o diritti di godimento
 
-personali economicamente equivalenti a questi 207 ,
+personali economicamente equivalenti a questi 212 ,
+... 213
+
 d)
 2
 
-a)
+214 Le persone giuridiche con sede e amministrazione effettiva all'estero sono inoltre soggette all'obbligo fiscale se:
 
-... 208
-209 Le persone giuridiche con sede e amministrazione effettiva all'estero sono inoltre soggette all'obbligo fiscale se:
+a)
 
 sono titolari o usufruttuarie di crediti garantiti da fondi situati nel Cantone,
 
@@ -2107,7 +2135,7 @@ i soci di società commerciali estere o di altre collettività di persone strani
 
 b)
 
-210 la direzione di un fondo d'investimento con possesso fondiario diretto.
+215 la direzione di un fondo d'investimento con possesso fondiario diretto.
 
 4 Se una persona giuridica trasferisce attivi e passivi ad un'altra persona giuridica, le imposte da essa dovute sono da
 
@@ -2138,7 +2166,7 @@ i beni di prebenda ed ecclesiastici delle due Chiese di Stato e dei loro comuni 
 
 e)
 
-211 le altre persone giuridiche che nell'interesse cantonale o nazionale perseguono scopi di culto, limitatamente
+216 le altre persone giuridiche che nell'interesse cantonale o nazionale perseguono scopi di culto, limitatamente
 
 all'utile e al capitale che servono esclusivamente, irrevocabilmente e direttamente a questi scopi,
 f)
@@ -2147,9 +2175,9 @@ le persone giuridiche con sede in Svizzera che nell'interesse cantonale o nell'i
 scopi pubblici o di esclusiva utilità pubblica, limitatamente all'utile e al capitale che servono esclusivamente e
 irrevocabilmente a questi scopi,
 
-g)
+217 le casse svizzere d'assicurazione sociale e di compensazione e soprattutto le casse d'assicurazione contro la
 
-212 le casse svizzere d'assicurazione sociale e di compensazione e soprattutto le casse d'assicurazione contro la
+g)
 
 disoccupazione, contro le malattie, per la vecchiaia, l'invalidità e i superstiti, per quanto previsto dal diritto
 federale,
@@ -2157,18 +2185,25 @@ h)
 
 gli istituti di previdenza di imprese con sede o stabilimento d'impresa in Svizzera e di imprese aventi stretti rapporti
 con gli stessi, per quanto le loro entrate e il loro valori patrimoniali servano permanentemente ed esclusivamente
-alla previdenza professionale, fatta eccezione per i plusvalori risultanti dall'alienazione di immobili.
+alla previdenza professionale, fatta eccezione per i plusvalori risultanti dall'alienazione di immobili,
 
 i)
 
-213 gli Stati esteri per quanto concerne i loro immobili situati in Svizzera e destinati esclusivamente all'uso diretto da
+218 gli Stati esteri per quanto concerne i loro immobili situati in Svizzera e destinati esclusivamente all'uso diretto da
 
-parte delle loro rappresentanze diplomatiche e consolari, con riserva di reciprocità.
+parte delle loro rappresentanze diplomatiche e consolari, con riserva di reciprocità,
+219 gli investimenti collettivi di capitale con possesso fondiario diretto sempreché i loro investitori siano
+
+j)
+
+esclusivamente casse svizzere d'assicurazione sociale e di compensazione esentate dall'imposta
+conformemente alla lettera g o istituti di previdenza professionale esentati dall'imposta conformemente alla lettera
+h.
 2
 
-214 Le persone giuridiche citate al capoverso 1 lettere e)-h) sottostanno tuttavia all'imposta sugli utili da sostanza
+220 Le persone giuridiche menzionate nel capoverso 1 lettere e-h e j sottostanno nondimeno all'imposta sugli utili da
 
-immobiliare giusta l'articolo 41 sgg., per quanto ammesso dal diritto federale.
+sostanza immobiliare secondo l'articolo 41 e segg., se il diritto federale lo consente.
 
 2.
 Art.
@@ -2179,7 +2214,7 @@ IMPOSTA SULL'UTILE
 I. Oggetto fiscale
 1. Calcolo dell'utile netto in genere
 
-1 L'imposta sull'utile 215 ha per oggetto l'utile netto. Esso si compone
+1 L'imposta sull'utile 221 ha per oggetto l'utile netto. Esso si compone
 
 a)
 
@@ -2224,24 +2259,23 @@ le assegnazioni a terzi non giustificate dall'uso commerciale,
 
 c)
 
-216 dei proventi non accreditati al conto profitti e perdite compresi gli utili in capitale, di liquidazione e di
+222 dei proventi non accreditati al conto profitti e perdite compresi gli utili in capitale, di liquidazione e di
 
 rivalutazione; il trasferimento della sede nonché dell'amministrazione di un'azienda commerciale o di uno
 stabilimento d'impresa all'estero è parificato alla liquidazione riguardo alle riserve occulte,
-... 217
-
 d)
+
+... 223
 
 2 Le prestazioni a favore di soci o di persone con le quali esistono stretti rapporti personali, devono essere stimate
 
 secondo il loro valore reale.
-3
-
-218 Le prestazioni che imprese miste d'interesse pubblico procurano in prevalenza a persone loro vicine devono essere
-
+224 Le prestazioni che imprese miste d'interesse pubblico procurano in prevalenza a persone loro vicine devono essere
 stimate al valore di mercato, al loro prezzo di costo con l'aggiunta di un margine adeguato oppure al loro prezzo di
 vendita finale dedotto un margine di utile adeguato; il risultato di ciascuna impresa deve essere conformemente
-rettificato. Il Governo può emanare le relative disposizioni esecutive. 219
+rettificato. Il Governo può emanare le relative disposizioni esecutive. 225
+3
+
 Art.
 
 80
@@ -2250,9 +2284,10 @@ Art.
 
 Fanno parte dell'utile imponibile delle società di capitali e delle cooperative anche gli interessi passivi di quella parte del
 capitale di terzi che deve essere considerata capitale proprio.
+
 Art.
 
-81 220
+81 226
 
 3. Spese giustificate dall'uso commerciale
 
@@ -2261,36 +2296,36 @@ Art.
 a)
 
 le imposte della Confederazione, dei cantoni, dei comuni e dei circoli, eccettuate le imposte penali e le multe
-fiscali 221
+fiscali 227
 
 b)
 
-gli ammortamenti comprovati per diminuzione di valore della sostanza commerciale 222 ,
+gli ammortamenti comprovati per diminuzione di valore della sostanza commerciale 228 ,
 
 c)
 
 gli accantonamenti per gli impegni il cui ammontare non è ancora stato stabilito oppure per altri imminenti rischi di
-perdite esistenti durante l'esercizio commerciale 223 ,
+perdite esistenti durante l'esercizio commerciale 229 ,
 
 d)
 
-gli accantonamenti per future spese di ricerca e sviluppo nel quadro delle disposizioni esecutive 224 del Governo,
+gli accantonamenti per future spese di ricerca e sviluppo nel quadro delle disposizioni esecutive 230 del Governo,
 
 e)
 
-le perdite sulla sostanza commerciale 225 , per quanto siano state contabilizzate,
+le perdite sulla sostanza commerciale 231 , per quanto siano state contabilizzate,
 
 f)
 
-226 i contributi periodici e una tantum, versati nel quadro della legge federale sulla previdenza professionale per la
+232 i contributi periodici e una tantum, versati nel quadro della legge federale sulla previdenza professionale per la
 
-vecchiaia, i superstiti e l'invalidità (LPP) 227 , a istituzioni di previdenza a favore del proprio personale, per quanto
+vecchiaia, i superstiti e l'invalidità (LPP) 233 , a istituzioni di previdenza a favore del proprio personale, per quanto
 sia escluso qualsiasi impiego contrario allo scopo,
 g)
 
 le prestazioni volontarie a persone giuridiche con sede in Svizzera, che sono esentate dall'imposta in virtù del loro
 scopo pubblico o di esclusiva utilità pubblica (art. 78 lett. a-d nonché lett. f) fino al 10 per cento dell'utile netto
-imponibile, 228
+imponibile, 234
 
 h)
 
@@ -2299,12 +2334,12 @@ eccedenze di compagnie d'assicurazione destinate alla ripartizione fra gli assic
 
 2
 
-229 Rettifiche del valore nonché ammortamenti sulle spese di produzione di partecipazioni pari almeno al 20 percento
+235 Rettifiche del valore nonché ammortamenti sulle spese di produzione di partecipazioni pari almeno al 20 percento
 
 vengono aggiunti all'utile imponibile, per quanto non siano più giustificati.
 3
 
-230 Gli oneri giustificati dall'uso commerciale non comprendono le retribuzioni corruttive ai sensi del diritto penale
+236 Gli oneri giustificati dall'uso commerciale non comprendono le retribuzioni corruttive ai sensi del diritto penale
 
 svizzero fatte a pubblici ufficiali svizzeri o stranieri.
 Art.
@@ -2324,7 +2359,7 @@ gli aumenti di capitale in seguito a eredità, legato e donazione.
 
 Art.
 
-83 231
+83 237
 
 5. Ristrutturazioni
 
@@ -2361,6 +2396,7 @@ corrispondenti riserve occulte già tassate come utili.
 3 Partecipazioni dirette o indirette di almeno il 20 percento al capitale azionario o sociale di un'altra società di capitali o
 
 società cooperativa, esercizi o rami di attività e immobilizzi aziendali possono essere trasferiti, al valore fino ad allora
+
 determinante per l'imposta sull'utile, tra società di capitali o cooperative svizzere che, nel contesto delle circostanze
 concrete, grazie alla detenzione della maggioranza dei voti o in altro modo sono riunite sotto la direzione unica di una
 società di capitali o cooperativa. È fatto salvo il trasferimento a una filiale secondo il capoverso 1 lettera d.
@@ -2386,47 +2422,47 @@ Art.
 
 1 Nel caso di sostituzione di beni patrimoniali investiti necessari all'azienda con beni patrimoniali dello stesso genere, le
 
-riserve occulte 232 possono essere trasferite al bene sostituito.
+riserve occulte 238 possono essere trasferite al bene sostituito.
 2
 
-233 È escluso il trasferimento di riserve occulte fuori dalla Svizzera.
+239 È escluso il trasferimento di riserve occulte fuori dalla Svizzera.
 
-3 Se la sostituzione dei beni non viene effettuata nel corso dello stesso esercizio commerciale 234 , può essere costituito
+3 Se la sostituzione dei beni non viene effettuata nel corso dello stesso esercizio commerciale 240 , può essere costituito
 
-un accantonamento pari all'ammontare delle riserve occulte 235 . L'accantonamento è da utilizzare di regola entro due
+un accantonamento pari all'ammontare delle riserve occulte 241 . L'accantonamento è da utilizzare di regola entro due
 anni per l'ammortamento del bene sostituito o da stornare a favore del conto profitti e perdite.
-
 4
 
-236 Sono considerati necessari all'azienda solo gli immobilizzi che servono direttamente all'esercizio; sono esclusi in
+242 Sono considerati necessari all'azienda solo gli immobilizzi che servono direttamente all'esercizio; sono esclusi in
 
 particolare gli elementi patrimoniali che servono all'azienda unicamente come investimento o soltanto tramite il loro
 reddito.
-237 In caso di sostituzione di partecipazioni, le riserve occulte possono essere trasferite su una nuova partecipazione
-se la partecipazione alienata è pari almeno al 20 percento del capitale azionario o sociale dell'altra società e la società di
-capitali o la società cooperativa l'ha detenuta come tale per almeno un anno.
 5
 
+243 In caso di sostituzione di partecipazioni, le riserve occulte possono essere trasferite su una nuova partecipazione
+
+se la partecipazione alienata è pari almeno al 20 percento del capitale azionario o sociale dell'altra società e la società di
+capitali o la società cooperativa l'ha detenuta come tale per almeno un anno.
 Art.
 
 85
 
-7. Norme speciali per associazioni, fondazioni e fondi d'investimento
+7. 244 Prescrizioni speciali per associazioni, fondazioni e investimenti collettivi di capitale
 
 1 Le quote sociali pagate a un'associazione secondo il suo statuto e gli apporti al patrimonio di una fondazione non
 
 vengono aggiunti all'utile imponibile.
-238 Dai proventi imponibili delle associazioni possono essere dedotte integralmente le spese necessarie per
+245 Dai proventi imponibili delle associazioni possono essere dedotte integralmente le spese necessarie per
 conseguirli, le altre spese possono essere dedotte solo nella misura in cui superano i contributi dei membri.
 2
 
 3
 
-239 I fondi d'investimento sono soggetti all'imposta sull'utile per il provento da possesso fondiario diretto.
+246 Gli investimenti collettivi di capitale soggiacciono all'imposta sull'utile per il reddito da possesso fondiario diretto.
 
 Art.
 
-86 240
+86 247
 
 8. Compensazione delle perdite
 
@@ -2439,12 +2475,12 @@ dell'articolo 82 lettera a), si possono compensare anche perdite sorte in period
 potuto essere compensate con utili.
 3
 
-241 I capoversi 1 e 2 si applicano anche in caso di trasferimento della sede o dell'amministrazione effettiva all'interno
+248 I capoversi 1 e 2 si applicano anche in caso di trasferimento della sede o dell'amministrazione effettiva all'interno
 
 della Svizzera.
 Art.
 
-87 242 II. Calcolo delle imposte
+87 249 II. Calcolo delle imposte
 1. In generale
 
 1 L'imposta sull'utile comporta:
@@ -2555,37 +2591,38 @@ fr.
 
 15,00 %
 
-per l'intero utile imponibile superiore a
+per l'intero utile
+imponibile
+superiore a
 
 fr.
 
 1 200 000.–
 
-2 Le associazioni, le fondazioni e le rimanenti persone giuridiche 243 non pagano l'imposta sull'utile, se l'utile netto
+2 Le associazioni, le fondazioni e le rimanenti persone giuridiche 250 non pagano l'imposta sull'utile, se l'utile netto
 
 imponibile è inferiore a 20 000 franchi.
-88 244 2. Società con partecipazioni
-a. Principio
-
 Art.
+
+88 251 2. Società con partecipazioni
+a. Principio
 
 1 Per le società di capitali e le cooperative che partecipano almeno nella misura del 20 percento al capitale azionario o
 
 sociale di altre società o cooperative oppure la cui partecipazione a un capitale del genere comporta un valore
-venale 245 di almeno due milioni di franchi, l'imposta sull'utile si riduce nella proporzione esistente fra il ricavo netto
+venale 252 di almeno due milioni di franchi, l'imposta sull'utile si riduce nella proporzione esistente fra il ricavo netto
 realizzato con questa partecipazione e l'utile netto complessivo.
-2
-
-246 Il ricavato netto corrisponde al provento di queste partecipazioni dedotte le rispettive spese di finanziamento e un
-
+253 Il ricavato netto corrisponde al provento di queste partecipazioni dedotte le rispettive spese di finanziamento e un
 contributo del 5 percento per la copertura delle spese amministrative; resta riservata la comprova delle effettive spese
 amministrative. Sono considerate spese di finanziamento gli interessi passivi nonché ulteriori dispendi economicamente
 equiparabili agli interessi passivi.
+2
+
 3 Non sono considerati proventi da partecipazioni specialmente:
 
 a)
 
-... 247
+... 254
 
 b)
 
@@ -2593,18 +2630,18 @@ i proventi che rappresentano spese giustificate dall'uso commerciale per la soci
 
 c)
 
-248 gli utili di rivalutazioni,
+255 gli utili di rivalutazioni,
 
 d)
 
-... 249
+... 256
 
 4 Il provento da una partecipazione non viene considerato nel calcolo della riduzione, quando un ammortamento legato
 
 alla distribuzione degli utili è effettuato su questa partecipazione a carico dell'utile netto imponibile.
-88a 250
-
 Art.
+
+88a 257
 
 b. Utili in capitale su partecipazioni
 
@@ -2626,19 +2663,19 @@ un taglio della riduzione giusta l'articolo 88 capoverso 4.
 
 si basa sulle spese di produzione originarie.
 Art.
-1
 
 89
 
 3. Società holding
 
-251 Le persone giuridiche il cui scopo principale consiste nell'amministrazione durevole di partecipazioni e che non
-
+258 Le persone giuridiche il cui scopo principale consiste nell'amministrazione durevole di partecipazioni e che non
 esercitano alcuna attività commerciale in Svizzera, non pagano l'imposta sull'utile, se a lunga scadenza le partecipazioni
 o il reddito delle stesse rappresentano almeno due terzi degli attivi o ricavi complessivi.
+1
+
 2
 
-252 L'imposta sull'utile in progressione propria 253 è comunque riscossa:
+259 L'imposta sull'utile in progressione propria 260 è comunque riscossa:
 
 a)
 
@@ -2650,19 +2687,19 @@ b)
 sui ricavi per i quali viene richiesto uno sgravio dalle imposte estere alla fonte sempre che una convenzione
 internazionale ne disponga l'imposizione ordinaria in Svizzera.
 
-3 ... 254
+3 ... 261
 
 Art.
 
-89a 255
+89a 262
 
-4. Società di domicilio 256
+4. Società di domicilio 263
 
 1 Le persone giuridiche che esercitano un'attività amministrativa in Svizzera, senza tuttavia esercitarvi un'attività
 
 commerciale, non pagano l'imposta sull'utile per ricavi da partecipazioni ai sensi dell'articolo 88 nonché su utili in capitale
 e di rivalutazione su tali partecipazioni.
-2 Esse versano tuttavia l'imposta sull'utile in progressione propria 257 :
+2 Esse versano tuttavia l'imposta sull'utile in progressione propria 264 :
 
 a)
 
@@ -2680,9 +2717,9 @@ imposte estere alla fonte, sempre che la convenzione internazionale ne disponga 
 
 essere dedotte da questi ultimi. Le perdite subite su partecipazioni giusta il capoverso 1 possono essere compensate
 unicamente con i ricavi da tali partecipazioni.
-89b 258
-
 Art.
+
+89b 265
 
 5. Società miste
 
@@ -2691,11 +2728,9 @@ esercitano in Svizzera soltanto un'attività commerciale subordinata, versano l'
 altri proventi derivanti dall'estero vengono tassati nella misura dell'attività commerciale esercitata in Svizzera.
 
 3.
-
-IMPOSTA SUL CAPITALE
-
 Art.
 
+IMPOSTA SUL CAPITALE
 90
 
 I. Oggetto
@@ -2706,7 +2741,7 @@ I. Oggetto
 a)
 
 nelle società di capitali e nelle cooperative del capitale azionario o sociale versato, delle riserve dichiarate e delle
-riserve occulte 259 costituite dall'utile per il quale sono state pagate delle imposte; è imponibile almeno il capitale
+riserve occulte 266 costituite dall'utile per il quale sono state pagate delle imposte; è imponibile almeno il capitale
 azionario o sociale versato,
 
 b)
@@ -2717,6 +2752,7 @@ disposizioni per le persone fisiche.
 3 Il capitale proprio imponibile di società di capitali e cooperative viene aumentato della parte del capitale di terzi che dal
 
 punto di vista economico viene considerata capitale proprio.
+
 Art.
 
 91
@@ -2732,7 +2768,8 @@ per i primi
 
 2,5 ‰
 
-per l'importo rimanente.
+per l'importo
+rimanente.
 
 fr.
 
@@ -2782,7 +2819,8 @@ fr.
 
 5,7 ‰
 
-per l'importo rimanente.
+per l'importo
+rimanente.
 
 3 Dalla sostanza netta delle associazioni, delle fondazioni e delle altre persone giuridiche vengono detratti 30 000
 
@@ -2794,16 +2832,15 @@ Art.
 
 2. Società di domicilio e società holding
 
-260 Il capitale proprio imponibile per società holding e società di domicilio 261 consiste nel capitale azionario o sociale
+267 Il capitale proprio imponibile per società holding e società di domicilio 268 consiste nel capitale azionario o sociale
 
 liberato, nelle riserve palesi e nella quota di riserve occulte costituita con l'utile tassato in caso di imposizione dell'utile.
-
 L'imposta sul capitale ammonta allo 0.05 per mille, pari comunque almeno a 300 franchi.
 2
 
-262 Non vengono riscosse imposte di culto e imposte complementari.
+269 Non vengono riscosse imposte di culto e imposte complementari.
 
-3 ... 263
+3 ... 270
 
 4.
 
@@ -2811,17 +2848,17 @@ IMPOSTA MINIMA
 
 Art.
 
-93 264
+93 271
 
 Art.
 
-94 265
+94 272
 
 Art.
 
-95 266
+95 273
 
-BASI TEMPORALI 267
+BASI TEMPORALI 274
 
 5.
 Art.
@@ -2831,12 +2868,12 @@ Art.
 
 I. Periodo fiscale
 
-268 Le imposte sull'utile e sul capitale vengono fissate e riscosse per ogni periodo fiscale.
+275 Le imposte sull'utile e sul capitale vengono fissate e riscosse per ogni periodo fiscale.
 
 2 Si considera periodo fiscale l'anno d'esercizio.
 3
 
-269 In ogni anno civile, fatta eccezione per l'anno di fondazione, devono essere chiusi i conti e allestiti un bilancio e un
+276 In ogni anno civile, fatta eccezione per l'anno di fondazione, devono essere chiusi i conti e allestiti un bilancio e un
 
 conto profitti e perdite. La chiusura dei conti viene inoltre richiesta in caso di trasferimento all'estero della sede,
 dell'amministrazione, di un'azienda commerciale o di uno stabilimento d'impresa nonché alla chiusura della liquidazione.
@@ -2846,10 +2883,11 @@ Art.
 
 II. Calcolo dell'utile netto e del capitale
 
-1 L'imposta sull'utile è calcolata in base 270 all'utile netto conseguito nel periodo fiscale.
+1 L'imposta sull'utile è calcolata in base 277 all'utile netto conseguito nel periodo fiscale.
+
 2
 
-271 L'imposta sul capitale è calcolata in base alla situazione alla fine dell'esercizio commerciale.
+278 L'imposta sul capitale è calcolata in base alla situazione alla fine dell'esercizio commerciale.
 
 3 Se un esercizio commerciale comprende più o meno 12 mesi:
 
@@ -2859,11 +2897,11 @@ il tasso fiscale per l'imposta sull'utile viene determinato in base all'utile ne
 
 b)
 
-272 l'imposta sul capitale viene calcolata 273 per la durata effettiva del periodo fiscale.
+279 l'imposta sul capitale viene calcolata 280 per la durata effettiva del periodo fiscale.
 
 4
 
-274 Se una persona giuridica viene sciolta o trasferisce all'estero la propria sede, l'amministrazione, un'azienda
+281 Se una persona giuridica viene sciolta o trasferisce all'estero la propria sede, l'amministrazione, un'azienda
 
 commerciale o uno stabilimento d'impresa, le riserve occulte costituite dall'utile netto non imposto vengono imposte
 assieme con l'utile netto dell'ultimo esercizio commerciale.
@@ -2871,9 +2909,11 @@ assieme con l'utile netto dell'ultimo esercizio commerciale.
 
 mutamento va effettuata una tassazione intermedia.
 III.
+
+Contribuzione straordinaria sul capitale e sulla sostanza 282
+
 Art.
 
-Contribuzione straordinaria sul capitale e sulla sostanza 275
 97a
 
 I. Assoggettamento
@@ -2881,15 +2921,16 @@ I. Assoggettamento
 Soggiacciono all'imposta speciale:
 a)
 
-276 le persone fisiche, associazioni, fondazioni, altre persone giuridiche e i fondi d'investimento soggetti all'obbligo
+283 le persone fisiche, associazioni, fondazioni, altre persone giuridiche e i fondi d'investimento soggetti all'obbligo
 
 fiscale giusta la presente legge,
 b)
 
+le società di capitale e le società cooperative soggette all'obbligo fiscale secondo la presente legge senza le società
+di domicilio 284 e le società holding.
+
 Art.
 
-le società di capitale e le società cooperative soggette all'obbligo fiscale secondo la presente legge senza le società
-di domicilio 277 e le società holding.
 97b
 
 II. Oggetto fiscale
@@ -3187,7 +3228,7 @@ fr.
 
 2
 
-278 Le partecipazioni ai sensi dell'articolo 39 capoverso 4 vengono tassate alla metà dell'aliquota della sostanza
+285 Le partecipazioni ai sensi dell'articolo 39 capoverso 4 vengono tassate alla metà dell'aliquota della sostanza
 
 complessiva imponibile.
 Art.
@@ -3205,7 +3246,7 @@ rispettivamente all'imposta sul capitale.
 IV.
 Art.
 
-Imposta alla fonte 279
+Imposta alla fonte 286
 98
 
 I. Contribuenti
@@ -3214,7 +3255,7 @@ a. Senza permesso di residenza o con domicilio all'estero
 
 1 Sono soggetti all'imposizione alla fonte:
 
-280 i lavoratori stranieri senza un permesso di residenza della polizia degli stranieri, che hanno domicilio o dimora
+287 i lavoratori stranieri senza un permesso di residenza della polizia degli stranieri, che hanno domicilio o dimora
 
 a)
 
@@ -3232,37 +3273,38 @@ per acqua, aria o terra da datori di lavoro con sede o stabilimento d'impresa ne
 
 2
 
-281 I coniugi che vivono in costanza di matrimonio di diritto o di fatto sono tassati nella procedura ordinaria, se uno di
+288 I coniugi che vivono in costanza di matrimonio di diritto o di fatto sono tassati nella procedura ordinaria, se uno di
 
 essi possiede la cittadinanza svizzera o il permesso di residenza.
 Art.
-1
 
 99
 
 b. Calcolo dell'imposta
 
-282 L'imposta è calcolata sulle entrate lorde in ragione dei tassi fiscali validi per il calcolo dell'imposta sul reddito delle
-
+289 L'imposta è calcolata sulle entrate lorde in ragione dei tassi fiscali validi per il calcolo dell'imposta sul reddito delle
 persone fisiche.
+1
+
 2 Le prestazioni in natura e le mance vengono valutate in base alle aliquote valide per l'assicurazione federale vecchiaia
 
 e superstiti.
 3
 
-283 Nel determinare le tariffe fiscali si tiene conto degli importi globali per le spese professionali (art. 31), dei premi
+290 Nel determinare le tariffe fiscali si tiene conto degli importi globali per le spese professionali (art. 31), dei premi
 
 d'assicurazione (art. 36 lett. d, e, f, h) nonché delle deduzioni per gli oneri familiari (art. 38 lett. d, f).
-4
-
-284 L'imposta per coniugi viventi in costanza di matrimonio ed esercitanti entrambi attività lucrativa viene calcolata in
-
+291 L'imposta per coniugi viventi in costanza di matrimonio ed esercitanti entrambi attività lucrativa viene calcolata in
 base ad una tariffa dei doppi redditi coniugali che tiene conto degli importi globali e delle deduzioni ai sensi del
 capoverso 3 nonché della deduzione in caso di attività lucrativa di entrambi i coniugi (art. 10 cpv. 2, art. 38 lett. b, c).
-285 L'imposta per contribuenti ai sensi dell'articolo 10 capoverso 3 viene calcolata secondo una tariffa di concubinato,
+4
+
+5
+
+292 L'imposta per contribuenti ai sensi dell'articolo 10 capoverso 3 viene calcolata secondo una tariffa di concubinato,
+
 che tiene conto degli importi forfettari e deduzioni giusta il capoverso 3 nonché della deduzione secondo l'articolo 10
 capoverso 3.
-5
 
 Art.
 1
@@ -3271,46 +3313,44 @@ Art.
 
 2. Artisti e sportivi
 
-286 I professionisti dello spettacolo residenti all'estero quali i musicisti, gli attori nonché gli sportivi e i conferenzieri
+293 I professionisti dello spettacolo residenti all'estero quali i musicisti, gli attori nonché gli sportivi e i conferenzieri
 
 vengono imposti alla fonte per le entrate dalla loro attività personale nel Cantone e per altre indennità ad essa congiunte.
+294 La deduzione alla fonte si fa anche se le indennità non spettano all'artista, allo sportivo o al conferenziere, bensì a
+una terza persona.
 2
 
-287 La deduzione alla fonte si fa anche se le indennità non spettano all'artista, allo sportivo o al conferenziere, bensì a
-
-una terza persona.
 3 L'organizzatore dello spettacolo nel Cantone risponde solidalmente dell'imposta.
 4
 
-288 Le imposte per il Cantone e i comuni ammontano per ognuno al 6 percento dei proventi imponibili.
+295 Le imposte per il Cantone e i comuni ammontano per ognuno al 6 percento dei proventi imponibili.
 
+296 Sono considerati proventi imponibili le entrate lorde, comprensive di redditi accessori e indennità, fatta deduzione
+dei costi di conseguimento.
 5
 
-289 Sono considerati proventi imponibili le entrate lorde, comprensive di redditi accessori e indennità, fatta deduzione
-
-dei costi di conseguimento.
 Art.
-1
 
 101
 
 3. Consiglieri d'amministrazione
 
-290 I membri residenti all'estero dell'amministrazione o della direzione di persone giuridiche con sede o
+1
 
-amministrazione effettiva nel Cantone vengono imposti alla fonte per i tantième, i gettoni di presenza, le indennità fisse e
-simili rimunerazioni percepite.
+I membri residenti all'estero dell'amministrazione o della direzione di persone giuridiche con sede o amministrazione
+effettiva nel Cantone vengono imposti alla fonte per i tantième, i gettoni di presenza, le indennità fisse e simili
+rimunerazioni percepite.
 2 I membri residenti all'estero dell'amministrazione o della direzione di imprese estere, che conducono nel Cantone
 
 stabilimenti d'impresa o aziende commerciali, vengono imposti alla fonte per i tantième, i gettoni di presenza, le indennità
 fisse e simili rimunerazioni versate a carico degli stabilimento d'impresa o delle aziende.
 3
 
-291 Le imposte per il Cantone e i comuni ammontano per ognuno al 10 percento delle entrate lorde.
+297 Le imposte per il Cantone e i comuni ammontano per ognuno al 10 percento delle entrate lorde.
 
 Art.
 
-102 292
+102 298
 
 4. Creditori ipotecari
 
@@ -3320,14 +3360,13 @@ garanzia su tali fondi vengono imposti alla fonte per i proventi loro versati.
 2 Le imposte per il Cantone e i comuni ammontano per ognuno al 6 percento dei proventi lordi.
 
 Art.
+1
 
-103 293
+103 299
 
 5. Beneficiari di prestazioni di previdenza
 
-1
-
-294 I beneficiari residenti all'estero di pensioni, assegni di quiescenza o altre prestazioni, versati in base ad un
+300 I beneficiari residenti all'estero di pensioni, assegni di quiescenza o altre prestazioni, versati in base ad un
 
 precedente rapporto di lavoro di diritto pubblico da un datore di lavoro o da una cassa di previdenza con sede nel
 Cantone, sono soggetti all'obbligo fiscale per tali prestazioni.
@@ -3337,7 +3376,7 @@ forme riconosciute della previdenza individuale vincolata con sede o rappresenta
 all'obbligo fiscale per tali prestazioni.
 3
 
-295 Le imposte per il Cantone e i comuni ammontano per ognuno al 6 percento delle entrate lorde.
+301 Le imposte per il Cantone e i comuni ammontano per ognuno al 6 percento delle entrate lorde.
 
 Art.
 
@@ -3355,7 +3394,7 @@ natura e mance) riscuotere l'imposta dovuta dal creditore della prestazione,
 
 b)
 
-296 compilare per il contribuente una distinta o una ricevuta della deduzione fiscale effettuata,
+302 compilare per il contribuente una distinta o una ricevuta della deduzione fiscale effettuata,
 
 c)
 
@@ -3365,7 +3404,7 @@ riscossione.
 
 2
 
-297 La deduzione fiscale va fatta anche se il contribuente è assoggettato all'imposta in un altro cantone.
+303 La deduzione fiscale va fatta anche se il contribuente è assoggettato all'imposta in un altro cantone.
 
 3 Il debitore della prestazione imponibile risponde del pagamento dell'imposta alla fonte.
 
@@ -3380,12 +3419,12 @@ III. Riserva della tassazione ordinaria
 
 soggetto a deduzione fiscale alla fonte nonché per la loro sostanza nella procedura ordinaria. Per il tasso fiscale fa stato
 per analogia l'articolo 9.
-2 ... 298
-3 ... 299
+2 ... 304
+3 ... 305
 
 Art.
 
-105a 300
+105a 306
 
 2. Tassazione ordinaria successiva
 
@@ -3394,7 +3433,7 @@ Art.
 lettera a) superano in un anno civile l'importo fissato dal Governo, viene effettuata una tassazione successiva per il
 reddito e la sostanza complessivi. L'imposta dedotta alla fonte viene computata senza l'aggiunta degli interessi; le
 imposte riscosse in eccedenza vengono rimborsate senza interessi.
-2 Se l'assoggettamento 301 nel Cantone non è durato un anno civile intero, fanno stato le entrate lorde tassate alla fonte
+2 Se l'assoggettamento 307 nel Cantone non è durato un anno civile intero, fanno stato le entrate lorde tassate alla fonte
 
 e convertite su dodici mesi.
 3 Negli anni seguenti fino al termine dell'assoggettamento all'imposta alla fonte viene eseguita una tassazione posticipata
@@ -3402,29 +3441,29 @@ e convertite su dodici mesi.
 per il reddito e la sostanza complessivi anche nel caso in cui l'importo stabilito dal Governo sia inferiore.
 Art.
 
-105b 302 IV. Rapporti intercantonali
+105b 308 IV. Rapporti intercantonali
 1. Contribuenti extracantonali
 
 1 Se il contribuente, per il quale il debitore della prestazione imponibile con domicilio, sede o stabilimento d'impresa nel
 
 Cantone ha effettuato la deduzione fiscale, non è soggetto all'obbligo fiscale nel Cantone, l'autorità fiscale cantonale
 bonifica le imposte pagate alla competente autorità fiscale del cantone autorizzato all'imposizione.
-303 Se una persona fisica assoggettata all'imposta secondo l'articolo 98 capoverso 1 lettera a) e capoverso 2, nonché
-gli articoli 99 e 105a della legge trasferisce il proprio domicilio o la propria dimora all'interno della Svizzera, il cantone di
-domicilio o di dimora interessato ha diritto di tassarla proporzionalmente alla durata dell'assoggettamento.
 2
 
+309 Se una persona fisica assoggettata all'imposta secondo l'articolo 98 capoverso 1 lettera a) e capoverso 2, nonché
+
+gli articoli 99 e 105a della legge trasferisce il proprio domicilio o la propria dimora all'interno della Svizzera, il cantone di
+domicilio o di dimora interessato ha diritto di tassarla proporzionalmente alla durata dell'assoggettamento.
 Art.
 
-105c 304
+105c 310
 
 2. Debitori extracantonali
 
-1 I contribuenti imponibili in misura illimitata o limitata 305 nel Cantone, per i quali un debitore extracantonale della
+1 I contribuenti imponibili in misura illimitata o limitata 311 nel Cantone, per i quali un debitore extracantonale della
 
 prestazione imponibile ha effettuato la deduzione fiscale, sono soggetti all'obbligo dell'imposta alla fonte secondo la
 presente legge.
-
 2 L'imposta dedotta e versata dal debitore extracantonale viene computata senza interessi a quella dovuta secondo la
 
 presente legge.
@@ -3433,7 +3472,7 @@ presente legge.
 insufficiente vengono incassate presso quest'ultimo senza interessi.
 Art.
 
-105d 306
+105d 312
 
 V. Quote dei comuni e dei comuni parrocchiali
 
@@ -3442,7 +3481,7 @@ V. Quote dei comuni e dei comuni parrocchiali
 della prestazione imponibile:
 a)
 
-il lavoratore straniero assoggettato nel Cantone in misura illimitata 307 all'imposta ha il proprio domicilio o dimora
+il lavoratore straniero assoggettato nel Cantone in misura illimitata 313 all'imposta ha il proprio domicilio o dimora
 fiscale;
 
 b)
@@ -3471,15 +3510,17 @@ degli abitanti alla fine dell'anno precedente in base alla statistica federale a
 dell'appartenenza a una chiesa nel relativo comune.
 Art.
 
-105e 308
+105e 314
 
 VI. Ordinanza d'esecuzione
 
 Il Governo emana le necessarie prescrizioni per l'esecuzione delle imposte alla fonte.
 V.
+
+Imposta sulle successioni 315
+
 Art.
 
-Imposta sulle successioni 309
 106
 
 I. Oggetto dell'imposta
@@ -3504,7 +3545,7 @@ la trasmissione di sostanza in seguito a donazione in caso di morte,
 
 e)
 
-... 310
+... 316
 
 f)
 
@@ -3520,7 +3561,7 @@ Art.
 
 107
 
-II. Assoggettamento 311
+II. Assoggettamento 317
 
 1 Il beneficiario dell'assegnazione è soggetto all'obbligo fiscale, se:
 
@@ -3553,7 +3594,7 @@ l'imposizione allo Stato sede dello stabilimento d'impresa oppure allo Stato del
 
 2
 
-312 Il coniuge superstite è esente dall'imposta.
+318 Il coniuge superstite è esente dall'imposta.
 
 Art.
 
@@ -3565,11 +3606,11 @@ III. Momento dell'imposizione
 2 La fine ereditaria viene imposta al momento dell'assegnazione in base all'intera sostanza del testatore.
 3
 
-313 L'anticipo sull'eredità è imposto al momento della devoluzione in base all'intera sostanza complessiva di chi opera
+319 L'anticipo sull'eredità è imposto al momento della devoluzione in base all'intera sostanza complessiva di chi opera
 
-l'assegnazione 314 . Qualora la sostanza complessiva non possa essere accertata, l'imposizione avviene all'aliquota
+l'assegnazione 320 . Qualora la sostanza complessiva non possa essere accertata, l'imposizione avviene all'aliquota
 massima.
-4 ... 315
+4 ... 321
 
 Art.
 
@@ -3588,13 +3629,14 @@ Art.
 2. Computo oggettivo
 a. Attivi
 
-1 Gli attivi vengono valutati al loro valore venale 316 .
+1 Gli attivi vengono valutati al loro valore venale 322 .
+
 2 Vengono calcolati al valore di reddito:
 
 a)
 
-gli immobili sovraedificati della sostanza commerciale 317 che servono direttamente a un'azienda artigianale,
-commerciale o industriale, inclusi le adiacenze e i depositi necessari all'esercizio, 318
+gli immobili sovraedificati della sostanza commerciale 323 che servono direttamente a un'azienda artigianale,
+commerciale o industriale, inclusi le adiacenze e i depositi necessari all'esercizio, 324
 
 b)
 
@@ -3603,12 +3645,12 @@ rurali e l'abitazione facente parte dell'azienda agricola,
 
 c)
 
-319 gli edifici di importanza storica o degni di essere protetti quali monumenti storici la cui conservazione esige dai
+325 gli edifici di importanza storica o degni di essere protetti quali monumenti storici la cui conservazione esige dai
 
 proprietari determinati sacrifici.
 3 I fondi che servono all'investimento di capitali oppure alla speculazione vengono valutati in ogni caso al valore
 
-venale 320 .
+venale 326 .
 Art.
 
 111
@@ -3621,7 +3663,7 @@ da fideiussione, sono deducibili solo nella misura in cui gli eredi ne debbano r
 2 Gli usufrutti, i diritti d'abitazione, altri diritti di godimento e gli obblighi di prestazione ricorrenti, se esistenti sia prima che
 
 dopo il decesso del testatore, vengono calcolati al loro valore capitalizzato.
-3 In caso di assoggettamento 321 parziale i passivi si conteggiano pro rata.
+3 In caso di assoggettamento 327 parziale i passivi si conteggiano pro rata.
 
 Art.
 
@@ -3647,7 +3689,7 @@ d)
 
 le spese di mantenimento, nell'economia domestica del defunto, ai sensi dell'articolo 606 CC.
 
-3 In caso di assoggettamento 322 parziale le deduzioni si fanno pro rata.
+3 In caso di assoggettamento 328 parziale le deduzioni si fanno pro rata.
 
 Art.
 
@@ -3675,7 +3717,7 @@ le quote ereditarie non superanti i 10 000 franchi di discendenti o di persone i
 
 b)
 
-... 323
+... 329
 
 c)
 
@@ -3684,7 +3726,7 @@ orfani di padre e di madre e non dispongono di altra sostanza.
 
 2
 
-324 L'imposta sulle successioni è calcolata sull'intera successione, compresi gli anticipi sull'eredità. L'imposta ammonta
+330 L'imposta sulle successioni è calcolata sull'intera successione, compresi gli anticipi sull'eredità. L'imposta ammonta
 
 a:
 1%
@@ -3737,8 +3779,9 @@ fr.
 
 4%
 
-per una successione netta superiore a
-
+per una successione
+netta superiore
+a
 fr.
 
 400 000.–.
@@ -3748,7 +3791,7 @@ fr.
 all'intera successione.
 4
 
-325 L'imposta spettante al coniuge superstite non viene riscossa.
+331 L'imposta spettante al coniuge superstite non viene riscossa.
 
 Art.
 
@@ -3766,7 +3809,7 @@ dei beneficiari residenti in Svizzera si limita a quella parte d'imposta che ess
 VI.
 Art.
 
-Imposta sulle donazioni 326
+Imposta sulle donazioni 332
 116
 
 I. Oggetto dell'imposta
@@ -3821,17 +3864,17 @@ allo scopo privilegiato fiscalmente e non può essere sottratta allo stesso,
 
 f)
 
-327 la cessione di edifici ai sensi dell'articolo 56 capoverso 4 e i mezzi necessari alla manutenzione a una
+333 la cessione di edifici ai sensi dell'articolo 56 capoverso 4 e i mezzi necessari alla manutenzione a una
 
 fondazione o un'associazione, se così facendo si mira alla conservazione degli oggetti.
-2 Il Governo può estendere l'esenzione anche a donatari 328 di fuori Cantone se e nella misura in cui l'altro cantone o
+2 Il Governo può estendere l'esenzione anche a donatari 334 di fuori Cantone se e nella misura in cui l'altro cantone o
 
 Stato accordi la reciprocità.
 Art.
 
 118
 
-II. Assoggettamento 329
+II. Assoggettamento 335
 
 1 L'imposta è dovuta dal donatario, se:
 
@@ -3850,11 +3893,11 @@ l'imposizione allo Stato sede dello stabilimento d'impresa oppure allo Stato del
 
 2
 
-330 Il coniuge è esente dall'imposta.
+336 Il coniuge è esente dall'imposta.
 
 3
 
-331 Il diritto fiscale si costituisce al momento del trasferimento della sostanza.
+337 Il diritto fiscale si costituisce al momento del trasferimento della sostanza.
 
 Art.
 
@@ -3876,22 +3919,26 @@ IV. Calcolo dell'imposta
 1 Nel calcolo dell'imposta vengono dedotti:
 
 a)
+
+338 da una donazione ai genitori, ai discendenti, ai figli adottivi e affidati nonché ai
+
+figliastri e ai loro discendenti
 b)
-
-332 da una donazione ai genitori, ai discendenti, ai figli
-
-adottivi e affidati nonché ai figliastri e ai loro discendenti
-
-fr. 10 000.–,
 
 da ogni altra donazione
 
-fr. 5 000.–.
+fr.
+
+fr.
+
+10 000.–,
+
+5 000.–.
 
 2 Nel caso in cui il donatario riceva dalla stessa persona ripetute assegnazioni per lo stesso motivo, potrà far valere solo
 
 una volta la suddetta deduzione.
-3 In caso di assoggettamento 333 parziale la deduzione è concessa pro rata.
+3 In caso di assoggettamento 339 parziale la deduzione è concessa pro rata.
 4 L'imposta sulle donazioni comporta il 5 percento.
 
 Art.
@@ -3911,7 +3958,7 @@ complessivamente.
 
 VII.
 
-Diritto procedurale 334
+Diritto procedurale 340
 
 1.
 
@@ -3927,25 +3974,24 @@ I. Doveri d'ufficio
 1 Le autorità, i funzionari e gli impiegati del Cantone, dei circoli e dei comuni devono tenere strettamente segreto quanto
 
 vengono a sapere nell'esercizio delle loro funzioni d'ufficio. Essi rispondono delle contravvenzioni a norma di legge.
-2
-
-335 Gli atti fiscali non sono accessibili a terzi. Hanno diritto di prenderne visione le autorità giudiziarie e amministrative
-
+341 Gli atti fiscali non sono accessibili a terzi. Hanno diritto di prenderne visione le autorità giudiziarie e amministrative
 svizzere, se il diritto federale o cantonale lo prevede oppure nella misura in cui sussista un interesse pubblico
 preponderante. Entrambi i coniugi tassati in comune hanno il diritto di prendere visione dei loro atti fiscali.
+2
+
 3 Col consenso del contribuente si possono fornire a terzi su richiesta scritta informazioni dai registri delle imposte.
 
 Art.
 
-122a 336
+122a 342
 
 2. Assistenza fra le autorità fiscali
 
-Le autorità fiscali rilasciano gratuitamente alle autorità fiscali della Confederazione, dei cantoni, dei circoli 337 e dei
+Le autorità fiscali rilasciano gratuitamente alle autorità fiscali della Confederazione, dei cantoni, dei circoli 343 e dei
 comuni le informazioni necessarie e su richiesta accordano loro il diritto di prendere visione degli atti ufficiali.
 Art.
 
-122b 338)
+122b 344)
 
 Trattamento dei dati
 
@@ -3953,6 +3999,7 @@ Trattamento dei dati
 
 essere utili per l'adempimento dei loro compiti. Le autorità di cui all'articolo 123 trasmettono alle autorità fiscali i dati che
 possono essere importanti per l'esecuzione della presente legge.
+
 2 I dati sono trasmessi singolarmente, mediante liste o su supporti elettronici di dati. Possono essere resi accessibili
 
 anche mediante una procedura di richiamo. Questa assistenza amministrativa è gratuita.
@@ -3976,30 +4023,31 @@ d)
 le prestazioni di un ente pubblico.
 
 Art.
-1
 
 123
 
 3. Assistenza di altre autorità
 
-339 Le autorità della Confederazione e del Cantone nonché dei distretti, circoli 340 e comuni rilasciano, gratuitamente e
-
+345 Le autorità della Confederazione e del Cantone nonché dei distretti, circoli 346 e comuni rilasciano, gratuitamente e
 incuranti dell'eventuale obbligo di segretezza, su richiesta tutte le informazioni necessarie alle autorità incaricate
 dell'esecuzione della presente legge. Da parte loro esse possono informare queste autorità se suppongono che una
 tassazione sia incompleta.
+1
+
 2
 
-341 Gli uffici del registro fondiario notificano all'Amministrazione delle imposte ogni trapasso di proprietà entro il termine
+347 Gli uffici del registro fondiario notificano all'Amministrazione delle imposte ogni trapasso di proprietà entro il termine
 
 di un mese. Inoltre se la fattispecie fiscale non è chiara, essi trasmettono all'Amministrazione delle imposte una copia
 dell'atto contrattuale.
-342 La sovrastanza comunale o l'ufficio da essa designato dell'ultimo luogo di domicilio di una persona, porta
-l'Amministrazione cantonale delle imposte immediatamente a conoscenza dei decessi ad essa comunicati.
 3
 
+348 La sovrastanza comunale o l'ufficio da essa designato dell'ultimo luogo di domicilio di una persona, porta
+
+l'Amministrazione cantonale delle imposte immediatamente a conoscenza dei decessi ad essa comunicati.
 Art.
 
-123a 343
+123a 349
 
 II. Posizione dei coniugi nei confronti dell'imposta sul reddito e sulla sostanza
 
@@ -4008,7 +4056,7 @@ II. Posizione dei coniugi nei confronti dell'imposta sul reddito e sulla sostanz
 giusta la presente legge spettano al contribuente.
 2 Essi sottoscrivono assieme la dichiarazione fiscale. Qualora la dichiarazione fiscale sia firmata da uno solo dei due
 
-coniugi, viene accordato all'altro coniuge un periodo di tempo 344 . Una volta decorso inutilizzato il termine si presume la
+coniugi, viene accordato all'altro coniuge un periodo di tempo 350 . Una volta decorso inutilizzato il termine si presume la
 delega contrattuale tra coniugi.
 3 I rimedi legali e altre istanze sono considerati inoltrati tempestivamente se un coniuge agisce entro il termine.
 4 Tutte le comunicazioni delle autorità fiscali a contribuenti coniugati che vivono in costanza di matrimonio di fatto e di
@@ -4017,7 +4065,7 @@ diritto vengono indirizzate ad entrambi i coniugi. Consegne a coniugi separati d
 singolarmente per ogni coniuge, nella misura in cui la separazione sia stata comunicata alle autorità fiscali.
 Art.
 
-123b 345
+123b 351
 
 III. Delega contrattuale
 
@@ -4029,7 +4077,7 @@ legge, per quanto la sua personale collaborazione non sia necessaria.
 a comprovare in forma scritta la sua procura.
 Art.
 
-123c 346
+123c 352
 
 IV. Delega necessaria
 
@@ -4049,22 +4097,26 @@ V. Termini
 2 Un termine fissato da un'autorità deve essere prorogato, se esistono sufficienti motivi e se la richiesta è stata
 
 presentata entro la scadenza del termine.
-3 Per il calcolo e la restituzione dei termini fanno stato per analogia le norme del codice di procedura civile347 , fatta
+3 353 Per il calcolo, il rispetto e la restituzione dei termini fanno stato le norme della legge sulla giustizia
 
-eccezione per le disposizioni sulle ferie giudiziarie.
+amministrativa 354 .
+
 Art.
 
-125 348 VI. Prescrizione
+125
+
+VI. Prescrizione
 1. Prescrizione della tassazione
 
-1 Il diritto di tassare cade in prescrizione, per imposte periodiche dopo cinque anni dalla fine del periodo fiscale349 , per
+1 355 Il diritto di tassare cade in prescrizione, per imposte periodiche dopo cinque anni dalla fine del periodo fiscale356 ,
 
-imposte non periodiche dopo cinque anni dalla fine dell'anno in cui si è verificata la fattispecie causante l'imposizione.
+per imposte non periodiche dopo cinque anni dalla fine dell'anno in cui si è verificata la fattispecie causante
+l'imposizione.
 2 La prescrizione non ha inizio o non decorre:
 
 a)
 
-per la durata di una procedura di reclamo, ricorso, gravame o revisione,
+357 per la durata di una procedura di reclamo, ricorso o revisione,
 
 b)
 
@@ -4076,12 +4128,12 @@ finché il contribuente non ha domicilio fiscale in Svizzera oppure se non se ne
 
 3
 
-350 La prescrizione inizia da capo con ogni operazione d'ufficio intesa ad accertare o a far valere il credito fiscale e
+358 La prescrizione inizia da capo con ogni operazione d'ufficio intesa ad accertare o a far valere il credito fiscale e
 
 notificata al contribuente o al corresponsabile.
 4
 
-351 Il diritto di eseguire una tassazione si prescrive in ogni caso 10 anni dopo la fine del periodo fiscale.
+359 Il diritto di eseguire una tassazione si prescrive in ogni caso 10 anni dopo la fine del periodo fiscale.
 
 Art.
 
@@ -4092,11 +4144,11 @@ Art.
 1 Le imposte tassate cadono in prescrizione cinque anni dopo essere divenute esecutorie.
 2
 
-352 Per l'impedimento e la sospensione della prescrizione fa stato l'articolo 125 capoverso 2.
+360 Per l'impedimento e la sospensione della prescrizione fa stato l'articolo 125 capoverso 2.
 
 3
 
-353 La prescrizione inizia da capo con:
+361 La prescrizione inizia da capo con:
 
 a)
 
@@ -4118,7 +4170,7 @@ fiscale.
 
 4
 
-354 La prescrizione subentra in ogni caso 10 anni dopo la fine dell'anno civile in cui le imposte sono state fissate con
+362 La prescrizione subentra in ogni caso 10 anni dopo la fine dell'anno civile in cui le imposte sono state fissate con
 
 effetto esecutivo.
 
@@ -4128,7 +4180,7 @@ PROCEDURA DI TASSAZIONE
 
 Art.
 
-126a 355
+126a 363
 
 I. Diritti procedurali del contribuente
 
@@ -4150,19 +4202,20 @@ Art.
 II. Obblighi procedurali
 1. Dichiarazione d'imposta
 
-356 I contribuenti sono invitati a presentare una dichiarazione d'imposta con un avviso pubblico o con l'invio del relativo
+364 I contribuenti sono invitati a presentare una dichiarazione d'imposta con un avviso pubblico o con l'invio del relativo
 
-modulo 357 . Coloro che non ricevono il modulo devono chiederlo all'autorità fiscale comunale. Deve essere inoltrata una
+modulo 365 . Coloro che non ricevono il modulo devono chiederlo all'autorità fiscale comunale. Deve essere inoltrata una
 dichiarazione d'imposta anche al termine dell'assoggettamento.
 2 Il contribuente deve compilare la sua dichiarazione d'imposta in modo veritiero e completo, firmarla validamente e
 
-inviarla con i documenti richiesti entro il termine stabilito. 358
-359 Le persone fisiche con reddito da attività lucrativa indipendente e le persone giuridiche devono allegare alla
+inviarla con i documenti richiesti entro il termine stabilito. 366
+3
+
+367 Le persone fisiche con reddito da attività lucrativa indipendente e le persone giuridiche devono allegare alla
+
 dichiarazione d'imposta i conti annuali (bilanci, conto profitti e perdite e allegato) del periodo di computo oppure, se in
 base al diritto delle obbligazioni non sono vincolati a tenere libri contabili, una distinta degli attivi e passivi, delle entrate e
 uscite nonché dei prelievi e apporti privati.
-3
-
 4 I moduli compilati in modo difettoso vengono rispediti per essere completati, fissando un termine adeguato.
 
 Art.
@@ -4177,19 +4230,18 @@ fissando un termine adeguato.
 2 Essa può ordinare in modo particolare l'esame dei libri contabili, effettuare sopralluoghi, far capo a perizie di esperti e
 
 chiedere di essere informata circa tutti i dati necessari a una tassazione esatta.
-3
-
-360 Le spese per le operazioni giusta il capoverso 2 possono essere interamente o in parte addebitate al contribuente o
-
+368 Le spese per le operazioni giusta il capoverso 2 possono essere interamente o in parte addebitate al contribuente o
 a chiunque altra persona tenuta a fornire informazioni, la quale ha reso necessarie le spese a causa di una violazione
 colposa degli obblighi procedurali.
+3
+
 4
 
-361 Le persone fisiche con un reddito derivante da un'attività lucrativa indipendente e le persone giuridiche sono tenute
+369 Le persone fisiche con un reddito derivante da un'attività lucrativa indipendente e le persone giuridiche sono tenute
 
 a conservare per 10 anni libri contabili, distinte si sensi dell'articolo 127 capoverso 3 e altri documenti che hanno un
 rapporto con la loro attività. Il tipo e il modo della tenuta, della conservazione e dell'edizione si conformano alle
-disposizioni del codice delle obbligazioni del 30 marzo 1911 362 (art. 957 e art. 963 cpv. 2).
+disposizioni del codice delle obbligazioni del 30 marzo 1911 370 (art. 957 e art. 963 cpv. 2).
 Art.
 
 129
@@ -4223,7 +4275,6 @@ le persone che sono o erano in rapporti d'affari con il contribuente, sulle reci
 2 Se il contribuente nonostante invito non presenta tali attestazioni, l'autorità fiscale può pretenderle direttamente da
 
 terzi. Resta riservato il segreto professionale tutelato dalla legge.
-
 Art.
 
 130
@@ -4246,13 +4297,19 @@ loro diritti verso la società stessa e su tutte le condizioni importanti per la
 
 d)
 
-363 le istituzioni della previdenza professionale e della previdenza individuale vincolata in merito alle prestazioni
+371 le istituzioni della previdenza professionale e della previdenza individuale vincolata in merito alle prestazioni
 
-effettuate a favore di assicurati o beneficiari.
-130a 364 III. Tassazione in generale
-1. Tassazione ordinaria
+effettuate a favore di assicurati o beneficiari,
+e) 372
+f)
 
+373 gli investimenti collettivi di capitale con possesso fondiario diretto sui rapporti determinanti per la tassazione del
+
+possesso fondiario diretto e dei suoi redditi.
 Art.
+
+130a 374 III. Tassazione in generale
+1. Tassazione ordinaria
 
 L'autorità di tassazione esamina la dichiarazione d'imposta, emana direttive, richiede mezzi di prova, effettua le
 necessarie indagini e stabilisce le condizioni di fatto e di diritto determinanti ai fini di un'imposizione completa e corretta.
@@ -4263,6 +4320,7 @@ Art.
 2. Tassazione secondo apprezzamento
 
 1La tassazione è effettuata secondo doveroso apprezzamento, se:
+
 a)
 
 il contribuente nonostante diffida e comminatoria di una valutazione secondo apprezzamento non ha ottemperato ai
@@ -4277,12 +4335,13 @@ c)
 il risultato comprovato si scosta fortemente dai dati empirici e il contribuente non è in grado di giustificare
 sufficientemente tale fatto.
 
-365 La tassazione viene effettuata tenendo conto di tutti i fatti noti al momento della valutazione e deve essere
-motivata. In modo particolare si può tener conto dei dati empirici, dell'evoluzione della sostanza e del dispendio del
-contribuente.
 2
 
-3 ... 366
+375 La tassazione viene effettuata tenendo conto di tutti i fatti noti al momento della valutazione e deve essere
+
+motivata. In modo particolare si può tener conto dei dati empirici, dell'evoluzione della sostanza e del dispendio del
+contribuente.
+3 ... 376
 
 Art.
 
@@ -4293,11 +4352,11 @@ Art.
 1 La decisione di tassazione deve essere notificata al contribuente per iscritto e munita di un'istruzione sui rimedi legali.
 2
 
-367 La notifica deve indicare e motivare brevemente ogni singola divergenza dalla dichiarazione d'imposta.
+377 La notifica deve indicare e motivare brevemente ogni singola divergenza dalla dichiarazione d'imposta.
 
 3
 
-368 Qualora i contribuenti senza recapito in Svizzera omettano, malgrado la richiesta dell'autorità di tassazione, di
+378 Qualora i contribuenti senza recapito in Svizzera omettano, malgrado la richiesta dell'autorità di tassazione, di
 
 indicare una persona delegata residente in Svizzera, il recapito può essere sostituito, a spese del contribuente, con la
 pubblicazione sul Foglio ufficiale cantonale.
@@ -4311,7 +4370,7 @@ IV. Norme speciali
 1 Qualora i creditori o i debitori della prestazione imponibile non acconsentano alla deduzione d'imposta,
 
 l'Amministrazione cantonale delle imposte emana una decisione sulla sussistenza e l'estensione
-dell'assoggettamento 369 .
+dell'assoggettamento 379 .
 2 Finché tale decisione non ha acquistato effetto esecutivo, il debitore di una prestazione imponibile resta soggetto alla
 
 deduzione fiscale.
@@ -4324,12 +4383,12 @@ Art.
 
 2. Imposta sulle successioni
 
-1 ... 370
+1 ... 380
+
+381 In mancanza di una sollecitazione, gli eredi o il loro rappresentante devono presentare all'Amministrazione delle
+imposte una dichiarazione d'imposta entro sei mesi dal decesso del testatore rispettivamente dall'anticipo sull'eredità.
 2
 
-371 In mancanza di una sollecitazione, gli eredi o il loro rappresentante devono presentare all'Amministrazione delle
-
-imposte una dichiarazione d'imposta entro sei mesi dal decesso del testatore rispettivamente dall'anticipo sull'eredità.
 Art.
 
 135
@@ -4341,9 +4400,9 @@ Art.
 cantonale delle imposte entro 90 giorni dalla ricezione dell'assegnazione.
 2 Se i donatari sono più d'uno, possono presentare insieme la dichiarazione d'imposta.
 
-135a 372
-
 Art.
+
+135a 382
 
 4. Imposta sugli utili da sostanza immobiliare
 
@@ -4353,11 +4412,11 @@ Art.
 
 136
 
-V. Decisione preliminare sull'assoggettamento 373 soggettivo
+V. Decisione preliminare sull'assoggettamento 383 soggettivo
 
 1 Una volta avviata la procedura di tassazione, il contribuente può pretendere dall'autorità di tassazione una decisione
 
-preliminare sulla sussistenza di un assoggettamento 374 soggettivo.
+preliminare sulla sussistenza di un assoggettamento 384 soggettivo.
 2 La decisione di accertamento in merito è parificata alle decisioni di tassazione e vale solo per il relativo periodo fiscale.
 
 3.
@@ -4365,35 +4424,34 @@ preliminare sulla sussistenza di un assoggettamento 374 soggettivo.
 RIMEDI LEGALI E RETTIFICA
 
 Art.
-1
 
 137
 
 I. Reclamo
 1.Presupposti
 
-375 Contro le decisioni definitive di tassazione il contribuente può presentare reclamo scritto all'autorità di tassazione
-
+385 Contro le decisioni definitive di tassazione il contribuente può presentare reclamo scritto all'autorità di tassazione
 entro 30 giorni dalla notifica della decisione di tassazione.
+1
+
 2 Il reclamo presentato da un coerede contro una decisione di tassazione concernente l'imposta sulle successioni vale
 
 anche per le altre persone colpite dalla decisione.
 3
 
-376 Se il reclamo non contiene una proposta, non è motivato o non vengono menzionati gli eventuali mezzi di prova,
+386 Se il reclamo non contiene una proposta, non è motivato o non vengono menzionati gli eventuali mezzi di prova,
 
 l'autorità di tassazione può invitare il contribuente a completare il suo reclamo entro un termine di 10 giorni.
-4
-
-377 Il contribuente può impugnare una tassazione secondo doveroso apprezzamento ai sensi dell'articolo 131
-
+387 Il contribuente può impugnare una tassazione secondo doveroso apprezzamento ai sensi dell'articolo 131
 capoverso 1 lettere a) e b) soltanto a causa di una palese inesattezza. Il reclamo va motivato e deve citare gli eventuali
 mezzi di prova. Qualora il reclamo non soddisfi questi requisiti, non si entra nel merito dello stesso.
+4
+
+137a 388
+
 Art.
 
-137a 378
-
-2. Ricorso omisso medio 379
+2. Ricorso omisso medio 389
 
 Se il reclamo è rivolto contro una decisione di tassazione motivata in modo esauriente, con l'approvazione del
 reclamante e dell'autorità di tassazione esso può essere trasmesso come ricorso al Tribunale amministrativo.
@@ -4408,14 +4466,14 @@ Art.
 di tassazione. Il contribuente può inoltre pretendere un colloquio con l'autorità di tassazione.
 2 L'autorità di tassazione procede d'ufficio a tutti gli accertamenti del caso ed effettua quindi una nuova tassazione. Dopo
 
-aver ascoltato il contribuente essa può modificare la tassazione anche a svantaggio dello stesso 380 . In ogni caso la
+aver ascoltato il contribuente essa può modificare la tassazione anche a svantaggio dello stesso 390 . In ogni caso la
 decisione deve essere motivata, comunicata per iscritto e munita di un'istruzione sui rimedi legali.
 3 La procedura di reclamo è gratuita. Si possono tuttavia addebitare del tutto o in parte al reclamante le spese di speciali
 
 indagini da lui causate con grave trasgressione degli obblighi procedurali.
 4
 
-381 Non si dà seguito al ritiro del reclamo 382 , se giusta le circostanze si deve presupporre che la tassazione era
+391 Non si dà seguito al ritiro del reclamo 392 , se giusta le circostanze si deve presupporre che la tassazione era
 
 errata.
 Art.
@@ -4426,16 +4484,13 @@ Art.
 II. Ricorso
 1. Presupposti
 
-383 Contro le decisioni di reclamo il contribuente può presentare ricorso scritto al Tribunale amministrativo entro 30
+393 Contro le decisioni di reclamo e le decisioni relative a condoni fiscali il contribuente può presentare ricorso scritto al
 
-giorni dalla notifica della decisione di reclamo. Per il calcolo dei termini viene applicata la disposizione della legge sul
-Tribunale amministrativo 384 sulle ferie giudiziarie.
+Tribunale amministrativo entro 30 giorni dalla notifica della decisione.
 2 Il ricorso va presentato in due esemplari, deve contenere il petito, la fattispecie, una proposta quantificata nonché una
 
 breve motivazione e va firmato. Le prove vanno indicate con precisione e, se possibile, allegate.
-3 I ricorsi che non contengono alcuna proposta o motivazione vengono rispediti al ricorrente per il completamento
-
-fissando un termine d'emergenza di 20 giorni.
+3 … 394
 4 Il Tribunale amministrativo non può né assumere né accettare prove che sono state intenzionalmente celate all'autorità
 
 di tassazione.
@@ -4455,7 +4510,7 @@ procedura di tassazione. Un dibattimento orale ha luogo solo eccezionalmente.
 
 Art.
 
-141 385 III. Revisione
+141 395 III. Revisione
 1. Presupposti
 
 1 Le decisioni di tassazione nonché di reclamo e di ricorso cresciute in giudicato possono essere rivedute a favore del
@@ -4468,8 +4523,8 @@ in un secondo tempo si scoprono fatti rilevanti o prove decisive,
 b)
 
 l'autorità che ha deciso, ha trascurato fatti rilevanti o prove decisive che conosceva o doveva conoscere oppure
-violato in altro modo criteri di procedura,
 
+violato in altro modo criteri di procedura,
 c)
 
 un crimine o un delitto ha influito sulla decisione o sulla sentenza.
@@ -4478,44 +4533,36 @@ un crimine o un delitto ha influito sulla decisione o sulla sentenza.
 
 avrebbe potuto far valere già nella procedura ordinaria quello che adduce come motivo di revisione.
 Art.
-1
 
 142
 
 2. Procedura
 
-386 L'istanza di revisione si deve presentare entro 90 giorni da che si è scoperto il motivo di revisione, al più tardi
-
+396 L'istanza di revisione si deve presentare entro 90 giorni da che si è scoperto il motivo di revisione, al più tardi
 tuttavia entro dieci anni dalla notifica della decisione.
+1
+
 2 L'Amministrazione cantonale delle imposte è competente per giudicare le istanze di revisione di decisioni di tassazione
 
 e di reclamo, mentre la revisione di decisioni di ricorso spetta al Tribunale amministrativo.
+397 Le norme procedurali adottate per la precedente decisione sono applicabili per analogia. Le decisioni di revisione
+dell'Amministrazione delle imposte possono essere impugnate mediante ricorso entro 30 giorni.
 3
 
-387 Le norme procedurali adottate per la precedente decisione sono applicabili per analogia. Le decisioni di revisione
-
-dell'Amministrazione delle imposte possono essere impugnate mediante ricorso entro 30 giorni.
 Art.
 
-143
-
-IV. Gravame
-
-1 Contro le decisioni di natura amministrativa delle autorità fiscali può essere presentato gravame al Dipartimento delle
-
-finanze entro 20 giorni dalla comunicazione.
-2 Sono applicabili le disposizioni della legge sulla procedura nelle pratiche amministrative e costituzionali.
+143 398
 
 Art.
-1
 
 144
 
-V. Rettifica
+IV. Rettifica 399
 
-388 Gli errori di calcolo e di scrittura contenuti in decisioni passate in giudicato sono da rettificare a richiesta o d'ufficio
-
+400 Gli errori di calcolo e di scrittura contenuti in decisioni passate in giudicato sono da rettificare a richiesta o d'ufficio
 dall'autorità a cui sono sfuggiti, entro cinque anni dalla loro notifica.
+1
+
 2 La rettifica o il rifiuto di rettifica si può impugnare con i medesimi rimedi legali di cui ci si è valsi contro la decisione.
 
 4.
@@ -4529,18 +4576,18 @@ Art.
 
 I. Presupposti
 
-389 Se da fatti o da prove ignoti all'autorità di tassazione risulta che una tassazione è stata omessa ingiustamente o
+401 Se da fatti o da prove ignoti all'autorità di tassazione risulta che una tassazione è stata omessa ingiustamente o
 
 che una tassazione passata in giudicato è incompleta o che una tassazione omessa o incompleta è dovuta a un crimine
 o a un delitto contro l'autorità di tassazione, l'imposta non incassata verrà riscossa insieme con l'interesse a titolo di
 ricupero d'imposta.
 2
 
-390 Quale nuovo dato di fatto vale anche l'inosservanza del termine di divieto 391 ai sensi degli articoli 20 e 83.
+402 Quale nuovo dato di fatto vale anche l'inosservanza del termine di divieto 403 ai sensi degli articoli 20 e 83.
 
 3
 
-392 Il ricupero d'imposta non può essere operato, nemmeno nel caso di valutazione insufficiente, se il contribuente ha
+404 Il ricupero d'imposta non può essere operato, nemmeno nel caso di valutazione insufficiente, se il contribuente ha
 
 presentato una dichiarazione completa e precisa del reddito, della sostanza, dell'utile netto o del capitale proprio e se
 l'autorità di tassazione ha accettato la valutazione.
@@ -4551,51 +4598,54 @@ Art.
 
 II. Perenzione
 
-393 Il diritto di avviare la procedura per il ricupero d'imposta si prescrive entro dieci anni dalla fine del periodo fiscale
+405 Il diritto di avviare la procedura per il ricupero d'imposta si prescrive entro dieci anni dalla fine del periodo fiscale
 
 per il quale la tassazione è stata indebitamente omessa o per il quale la tassazione cresciuta in giudicato era incompleta.
-2 L'apertura di una procedura penale a causa di sottrazione d'imposta 394 vale allo stesso tempo quale introduzione della
+2 L'apertura di una procedura penale a causa di sottrazione d'imposta 406 vale allo stesso tempo quale introduzione della
 
 procedura di ricupero d'imposta.
 3 Il diritto di stabilire un ricupero d'imposta si estingue dopo 15 anni dalla fine del periodo fiscale a cui esso si riferisce.
 
 Art.
-1
 
 147
 
 III. Procedura
 
-395 La procedura di ricupero d'imposta viene svolta dall'Amministrazione cantonale delle imposte.
+1
 
-396 L'avvio della procedura di ricupero d'imposta è comunicato per iscritto al contribuente, indicandone i motivi. Il
-contribuente ha il diritto di farsi interrogare e di prendere visione degli atti.
+407 La procedura di ricupero d'imposta viene svolta dall'Amministrazione cantonale delle imposte.
+
 2
 
+408 L'avvio della procedura di ricupero d'imposta è comunicato per iscritto al contribuente, indicandone i motivi. Il
+
+contribuente ha il diritto di farsi interrogare e di prendere visione degli atti.
 3 Una procedura non ancora introdotta o terminata all'atto del decesso del contribuente viene introdotta o continuata nei
 
 confronti degli eredi.
-397 Sono applicabili per analogia le prescrizioni sui principi procedurali generali, sulla procedura di tassazione e su
-quella di ricorso nonché le disposizioni sulla riscossione dell'imposta.
 4
+
+409 Sono applicabili per analogia le prescrizioni sui principi procedurali generali, sulla procedura di tassazione e su
+
+quella di ricorso nonché le disposizioni sulla riscossione dell'imposta.
 
 5.
 
 INVENTARIO
 
 Art.
-1
 
 148
 
 I. Obbligo d'inventario e misure cautelative
 
-398 Dopo il decesso di un contribuente si allestisce un inventario, a meno che non si possa presumere che esiste solo
+1 Dopo il decesso di un contribuente si allestisce un inventario, a meno che non si possa presumere che esiste solo poca
 
-poca sostanza.
+sostanza.
 2
 
-399 L'inventario deve comprendere la sostanza del testatore, quella del coniuge vivente in costanza di matrimonio e
+410 L'inventario deve comprendere la sostanza del testatore, quella del coniuge vivente in costanza di matrimonio e
 
 quella dei figli minorenni soggetti alla sua autorità parentale, secondo l'ammontare esistente il giorno del decesso.
 3 L'autorità d'inventario può ordinare un divieto di disporre limitato a 90 giorni, come pure l'apposizione dei sigilli.
@@ -4645,26 +4695,24 @@ legale di eredi minorenni o interdetti.
 indennità.
 
 6.
-
-RISCOSSIONE E GARANZIA DELLE IMPOSTE
-
 Art.
 
+RISCOSSIONE E GARANZIA DELLE IMPOSTE
 151
 
 I. Scadenza
 
 1 Le imposte hanno le seguenti scadenze:
 
-400 le imposte sul reddito e sulla sostanza per fine dicembre dell'anno fiscale; le imposte sul reddito e sulla
-
 a)
+
+411 le imposte sul reddito e sulla sostanza per fine dicembre dell'anno fiscale; le imposte sul reddito e sulla
 
 sostanza fatturate dopo questa data di scadenza generale scadono con la notifica della decisione definitiva o
 provvisoria di tassazione,
-401 l'imposta sull'utile e sul capitale con la notifica della decisione di tassazione; la notifica deve essere effettuata al
-
 b)
+
+412 l'imposta sull'utile e sul capitale con la notifica della decisione di tassazione; la notifica deve essere effettuata al
 
 più tardi entro due mesi dalla fine dell'esercizio commerciale,
 c)
@@ -4675,7 +4723,7 @@ le altre imposte e le multe con la notifica della decisione di tassazione o di m
 
 a)
 
-402 se si estingue l'assoggettamento nel Cantone o è dichiarato il fallimento,
+413 se si estingue l'assoggettamento nel Cantone o è dichiarato il fallimento,
 
 b)
 
@@ -4696,11 +4744,12 @@ II. Riscossione
 1 Se un'imposta al momento della scadenza non è ancora stata tassata definitivamente, verrà riscossa provvisoriamente
 
 in base alla dichiarazione d'imposta, all'ultima tassazione esecutoria oppure in base al probabile importo dovuto. La
+
 tassazione provvisoria non è impugnabile.
 2 Se l'importo da versare risulta superiore a quello pagato, la differenza viene pretesa successivamente, se risulta
 
 inferiore, viene restituito con gli interessi.
-3 Il Dipartimento delle finanze fissa il tasso d'interesse per ogni anno civile.
+3 414 Il Dipartimento delle finanze fissa il tasso d'interesse per ogni anno civile. La decisione è definitiva.
 
 Art.
 
@@ -4712,7 +4761,7 @@ Art.
 
 a)
 
-403 le imposte sul reddito e sulla sostanza in due rate, la cui scadenza viene fissata dal Governo,
+415 le imposte sul reddito e sulla sostanza in due rate, la cui scadenza viene fissata dal Governo,
 
 b)
 
@@ -4721,21 +4770,28 @@ le altre imposte e multe entro 90 giorni dalla scadenza.
 2 In caso di imminente partenza dal Cantone, tutte le imposte e multe devono essere pagate subito.
 3
 
-404 Per pagamenti tardivi è dovuto un interesse di mora. Il Dipartimento delle finanze fissa l'interesse di mora per ogni
+416 Per pagamenti tardivi è dovuto un interesse di mora. Il Dipartimento delle finanze fissa l'interesse di mora per ogni
 
-anno civile. Le decisioni concernenti la determinazione degli interessi di mora sono equiparate a decisioni di tassazione
-ai sensi dell'articolo 137.
+anno civile; la decisione è definitiva. Le decisioni concernenti la determinazione degli interessi di mora sono equiparate a
+decisioni di tassazione ai sensi dell'articolo 137.
 Art.
 
 154
 
 3. Facilitazioni di pagamento
 
-1 Se il pagamento entro il termine fissato dell'imposta, delle spese o di una multa riesce oltremodo gravoso al debitore,
+1 417 In circostanze particolari l'Amministrazione delle imposte può prolungare il termine di pagamento o autorizzare
 
-l'Amministrazione cantonale delle imposte può prorogare il termine di pagamento o concedere pagamenti rateali. Essa
-può anche rinunciare a un interesse di mora.
+pagamenti rateali per imposte, interessi o multe dovuti. Essa può rinunciare a un interesse di mora. L'Amministrazione
+delle imposte decide in via definitiva.
 2 Al riguardo possono essere pretese adeguate garanzie.
+3
+
+418 Una volta avviata l'esecuzione non è più possibile entrare nel merito di una domanda di facilitazione di pagamento.
+
+419 Le facilitazioni di pagamento concesse vengono annullate se vengono meno i loro presupposti o se le condizioni
+alle quali sono vincolate non sono soddisfatte.
+4
 
 Art.
 
@@ -4750,47 +4806,49 @@ senza precedente diffida.
 3 Le tassazioni e le altre decisioni passate in giudicato sono parificate a sentenze giudiziarie esecutorie ai sensi
 
 dell'articolo 80 della legge federale sull'esecuzione e sul fallimento.
-4 Lo stralcio amministrativo di imposte, spese o multe non riscuotibili viene disciplinato nell'ordinanza d'esecuzione. 405
+4 Lo stralcio amministrativo di imposte, spese o multe non riscuotibili viene disciplinato nell'ordinanza d'esecuzione. 420
 
 Art.
 
 156
 
-406
+421
 
 III. Condono
-
 1. In generale
+
 1 Le imposte, le spese o le multe possono venir condonate del tutto o in parte a contribuenti venuti a trovarsi nel disagio
 
 o ai quali il pagamento riuscirebbe oltremodo gravoso per altre ragioni.
-2 La domanda di condono, motivata e corredata dei mezzi di prova necessari, va presentata per iscritto
+2 422 La domanda di condono, motivata e corredata dei mezzi di prova necessari, va presentata per iscritto
 
-all'Amministrazione cantonale delle imposte.
+all'Amministrazione cantonale delle imposte. Non si può entrare nel merito di una domanda di condono che è stata
+presentata soltanto dopo l'avvio dell'esecuzione.
 3 Decidono la domanda di condono:
 
 a)
 
-407 l'Amministrazione cantonale delle imposte fino all'importo di 5 000 franchi per anno civile,
+423 l'Amministrazione cantonale delle imposte fino all'importo di 5 000 franchi per anno civile,
 
 b)
 
-408 il Dipartimento delle finanze per importi superiori,
+424 il Dipartimento delle finanze per importi superiori,
 
 c)
 
-... 409
+... 425
 
 Art.
 
-156a 410
+156a 426
 
 2. Casi particolari
 
 1 In casi particolari in cui una riscossione delle imposte pare impossibile e potrebbe essere concesso un condono fiscale,
 
 l'autorità di tassazione può emanare una tassazione zero.
-2 Il Governo disciplina i dettagli.
+
+2 Il Governo disciplina i dettagli. 427
 
 Art.
 
@@ -4808,7 +4866,7 @@ Art.
 V. Garanzia
 1. Decisione di garanzia
 
-411 Se il contribuente non ha domicilio in Svizzera oppure il pagamento dell'imposta o della multa da lui dovuta sembra
+428 Se il contribuente non ha domicilio in Svizzera oppure il pagamento dell'imposta o della multa da lui dovuta sembra
 
 compromesso, l'Amministrazione cantonale delle imposte può pretendere in ogni momento una garanzia anche prima
 che l'accertamento dell'importo sia passato in giudicato.
@@ -4817,7 +4875,7 @@ che l'accertamento dell'importo sia passato in giudicato.
 giudiziaria nel senso dell'articolo 80 della legge federale sull'esecuzione e sul fallimento.
 2bis
 
-412 La garanzia deve essere prestata in denaro, tramite il deposito di titoli sicuri e quotati, con pegno immobiliare o
+429 La garanzia deve essere prestata in denaro, tramite il deposito di titoli sicuri e quotati, con pegno immobiliare o
 
 tramite fideiussioni.
 3 La decisione di garanzia deve essere notificata al contribuente per iscritto e può essere impugnata con ricorso al
@@ -4827,13 +4885,13 @@ Tribunale amministrativo.
 
 Art.
 
-158a 413
+158a 430
 
 2. Sequestro
 
 1 La decisione di richiesta di garanzie è parificata al decreto di sequestro giusta l'articolo 274 della legge federale
 
-sull'esecuzione e sul fallimento 414 . Il sequestro è eseguito dal competente ufficio d'esecuzione.
+sull'esecuzione e sul fallimento 431 . Il sequestro è eseguito dal competente ufficio d'esecuzione.
 2 Non è ammessa l'opposizione al decreto di sequestro previsto nell'articolo 278 della legge federale sull'esecuzione e
 
 sul fallimento.
@@ -4850,7 +4908,7 @@ con consenso dell'Amministrazione cantonale delle imposte.
 
 Art.
 
-160 415
+160 432
 
 4. Pegno legale
 
@@ -4859,16 +4917,15 @@ Art.
 
 rispettiva garanzia. Se il venditore non dà seguito a questo invito, l'acquirente può garantire le presumibili imposte con
 pegno sul prezzo d'acquisto.
-
-3 Le parti devono essere informate circa il diritto di pegno secondo le disposizioni dell'ordinanza d'esecuzione 416 .
-
-Art.
-
-161 417
+3 Le parti devono essere informate circa il diritto di pegno secondo le disposizioni dell'ordinanza d'esecuzione 433 .
 
 Art.
 
-162 418
+161 434
+
+Art.
+
+162 435
 
 Art.
 
@@ -4893,28 +4950,29 @@ I. Governo
 2 Esso regola l'organizzazione dell'Amministrazione cantonale delle imposte.
 
 Art.
-1
 
 165
 
 II. Amministrazione cantonale delle imposte
 
-419 L'esecuzione della presente legge spetta all'Amministrazione cantonale delle imposte, se le disposizioni qui di
+1
+
+436 L'esecuzione della presente legge spetta all'Amministrazione cantonale delle imposte, se le disposizioni qui di
 
 seguito elencate non prevedono altrimenti.
-2 ... 420
+2 ... 437
 
 Art.
 
-166 421
+166 438
 
 Art.
 
-167 422
+167 439
 
 Art.
 
-168 423
+168 440
 
 Art.
 
@@ -4925,11 +4983,11 @@ Art.
 IV. Comuni
 1. Preparazione della tassazione
 
-424 I comuni sono tenuti a:
+441 I comuni sono tenuti a:
 
 a)
 
-425 eseguire, senza indennizzo, i lavori di preparazione prescritti dall'ordinanza d'esecuzione 426 ,
+442 eseguire, senza indennizzo, i lavori di preparazione prescritti dall'ordinanza d'esecuzione 443 ,
 
 b)
 
@@ -4938,7 +4996,7 @@ essi è stato affidato dall'Amministrazione cantonale delle imposte l'incarico d
 
 c)
 
-427 provvedere alla tassazione dell'imposta sul reddito e sulla sostanza nonché riscuotere e consegnare senza
+444 provvedere alla tassazione dell'imposta sul reddito e sulla sostanza nonché riscuotere e consegnare senza
 
 indugio crediti fiscali pendenti nel caso in cui il contribuente secondo evidenza intende abbandonare
 definitivamente il Cantone (art. 151 cpv. 2 lett. a),
@@ -4946,7 +5004,7 @@ d)
 
 riscuotere e consegnare immediatamente le imposte alla fonte ai sensi degli articoli 98 e 100.
 
-2 ... 428
+2 ... 445
 
 Art.
 
@@ -4956,22 +5014,22 @@ Art.
 
 1
 
-429 D'intesa con l'Amministrazione cantonale delle imposte il comune può collaborare alla tassazione.
+446 D'intesa con l'Amministrazione cantonale delle imposte il comune può collaborare alla tassazione.
 
 2
 
-430 L'estensione della collaborazione 431 viene fissata dall'Amministrazione cantonale delle imposte su proposta del
+447 L'estensione della collaborazione 448 viene fissata dall'Amministrazione cantonale delle imposte su proposta del
 
 comune.
 Art.
 
-171 432
+171 449
 
 3. Indennità
 
 1 Per la tassazione dell'imposta sul reddito e sulla sostanza il comune riceve un'indennità giusta le prescrizioni delle
 
-disposizioni esecutive 433 emanate dal Governo. L'indennità va calcolata sulla base delle prestazioni effettive e in
+disposizioni esecutive emanate dal Governo. 450 L'indennità va calcolata sulla base delle prestazioni effettive e in
 considerazione delle spese del comune. Il Governo può versare complessivamente per tutti i comuni al massimo il 2 per
 cento del gettito fiscale cantonale risultante dall'imposta sul reddito e sulla sostanza.
 2 Il comune riceve:
@@ -5016,11 +5074,11 @@ inimicizia o una concorrenza in affari.
 
 VIII.
 
-Disposizioni penali 434
+Disposizioni penali 451
 
 Art.
 
-173 435 I. Contravvenzioni
+173 452 I. Contravvenzioni
 1. Violazione di obblighi procedurali
 
 Chi nonostante diffida viene meno intenzionalmente o per negligenza a un obbligo impostogli dalle norme della presente
@@ -5028,7 +5086,7 @@ legge oppure a un invito rivoltogli in base alla stessa, viene punito con una mu
 recidiva fino a 10 000 franchi.
 Art.
 
-174 436 2. Sottrazione d'imposta
+174 453 2. Sottrazione d'imposta
 a. Sottrazione consumata
 
 1 È punito con una multa:
@@ -5074,11 +5132,11 @@ contribuente, intenzionalmente la attua o vi partecipa, è punito con la multa i
 contribuente.
 2
 
-437 La multa va sino a 10 000 franchi e in casi gravi o di recidiva sino a 50 000 franchi.
+454 La multa va sino a 10 000 franchi e in casi gravi o di recidiva sino a 50 000 franchi.
 
 Art.
 
-176a 438
+176a 455
 
 3. Procedura d'inventario
 
@@ -5109,30 +5167,31 @@ Art.
 viene multata la persona giuridica.
 2
 
-439 L'articolo 176 si applica se nell'esercizio dell'attività di una persona giuridica è stata consumata (istigazione, aiuto o
+456 L'articolo 176 si applica se nell'esercizio dell'attività di una persona giuridica è stata consumata (istigazione, aiuto o
 
 partecipazione) sottrazione d'imposta commessa da un terzo.
 3
 
-440 Sono salve le pene inflitte agli organi e ai rappresentanti della persona giuridica in virtù dell'articolo 176.
+457 Sono salve le pene inflitte agli organi e ai rappresentanti della persona giuridica in virtù dell'articolo 176.
 
-441 I capoversi da l a 3 s'applicano per analogia alle corporazioni e agli stabilimenti di diritto estero, come anche alle
-comunità di persone straniere senza personalità giuridica.
 4
 
+458 I capoversi da l a 3 s'applicano per analogia alle corporazioni e agli stabilimenti di diritto estero, come anche alle
+
+comunità di persone straniere senza personalità giuridica.
 Art.
 
 178
 
 5. Responsabilità degli eredi
 
-1 ... 442
-2 ... 443
-3 ... 444
+1 ... 459
+2 ... 460
+3 ... 461
+
+178a 462
 
 Art.
-
-178a 445
 
 6. Coniugi
 
@@ -5149,38 +5208,38 @@ Art.
 
 7. Procedura
 
-1 L'introduzione di una procedura penale per sottrazione d'imposta 446 deve essere comunicata per iscritto alle persone
+1 L'introduzione di una procedura penale per sottrazione d'imposta 463 deve essere comunicata per iscritto alle persone
 
 incolpate. Si dà loro occasione di pronunciarsi sulle accuse e di prendere visione degli atti.
 2 Terminata l'inchiesta l'autorità emana una decisione penale o di abbandono e ne informa i colpiti per iscritto.
-3 A chi è punito per sottrazione d'imposta 447 vengono addebitate tutte le spese di procedura. Esse possono venire
+3 A chi è punito per sottrazione d'imposta 464 vengono addebitate tutte le spese di procedura. Esse possono venire
 
 addebitate all'incolpato anche nel caso di abbandono dell'inchiesta, se egli ha causato la procedura con un
 comportamento colpevole oppure ha notevolmente ostacolato o ritardato l'inchiesta.
 4
 
-448 Per il resto sono applicabili per analogia le norme, applicabili nella procedura ordinaria di tassazione, sui diritti
+465 Per il resto sono applicabili per analogia le norme, applicabili nella procedura ordinaria di tassazione, sui diritti
 
 processuali del contribuente sugli obblighi di partecipazione di terzi e di uffici. Contro la decisione penale possono essere
 adottati i medesimi rimedi legali come contro un'ordinaria decisione di tassazione.
 5
 
-449 Se l'oggetto della procedura penale non costituisce un caso di poca importanza e crea difficoltà dal profilo dei fatti o
+466 Se l'oggetto della procedura penale non costituisce un caso di poca importanza e crea difficoltà dal profilo dei fatti o
 
 del diritto, alle quali l'imputato non è in grado di far fronte, su richiesta di quest'ultimo gli viene fornito un difensore
 d'ufficio, se non dispone di mezzi per ricompensare un difensore. Il Dipartimento delle finanze e militare decide in merito
 alla richiesta.
 Art.
-1
 
 180
 
 8. Autorità
 
-450 L'Amministrazione cantonale delle imposte giudica le contravvenzioni in seguito a violazione dei doveri procedurali
-
+467 L'Amministrazione cantonale delle imposte giudica le contravvenzioni in seguito a violazione dei doveri procedurali
 nonché in seguito a tentata e consumata sottrazione fiscale.
-2 ... 451
+1
+
+2 ... 468
 
 Art.
 1
@@ -5189,7 +5248,7 @@ Art.
 
 9. Prescrizione dell'azione penale
 
-452 L'azione penale si prescrive:
+469 L'azione penale si prescrive:
 
 a)
 
@@ -5207,13 +5266,13 @@ distratti i beni nella procedura d'inventario.
 
 2
 
-453 La prescrizione è interrotta da ogni atto del procedimento penale nei confronti del contribuente o di una delle
+470 La prescrizione è interrotta da ogni atto del procedimento penale nei confronti del contribuente o di una delle
 
 persone designate dall'articolo 176. L'interruzione è opponibile al contribuente e a queste persone. Un nuovo termine
 decorre a contare da ogni interruzione, ma la prescrizione non può protrarsi complessivamente per più della metà della
 sua durata iniziale.
-3 ... 454
-4 ... 455
+3 ... 471
+4 ... 472
 
 Art.
 
@@ -5226,42 +5285,44 @@ Art.
 cosa giudicata.
 2
 
-456 Resta riservato l'articolo 126 capoversi da 2 a 4.
+473 Resta riservato l'articolo 126 capoversi da 2 a 4.
 
 Art.
 
-182a 457 II. Delitti
+182a 474 II. Delitti
 1. Frode fiscale
 
-1 Chiunque per commettere una sottrazione d'imposta ai sensi degli articoli 174-176 fa uso, a scopo d'inganno, di
-
+475 Chiunque per commettere una sottrazione d'imposta ai sensi degli articoli 174-176 fa uso, a scopo d'inganno, di
 documenti falsi, alterati o contenutisticamente inesatti, quali libri contabili, bilanci, conti economici o certificati di salario e
-altre attestazioni di terzi, è punito con la detenzione o con la multa sino a 30 000 franchi.
+altre attestazioni di terzi, è punito con la pena detentiva fino a tre anni o con la pena pecuniaria.
+1
+
 2 Resta riservata la pena per sottrazione d'imposta.
 
 Art.
+1
 
-183 458
+183 476
 
 2. Appropriazione indebita di imposte alla fonte
 
-1 Chiunque, tenuto a trattenere un'imposta alla fonte, impiega a profitto proprio o di un terzo la ritenuta d'imposta, è
+477 Chiunque, tenuto a trattenere un'imposta alla fonte, impiega a profitto proprio o di un terzo la ritenuta d'imposta, è
 
-punito con la detenzione o con la multa sino a 30 000 franchi.
+punito con la pena detentiva fino a tre anni o con la pena pecuniaria.
 2 Se viene commessa un'appropriazione indebita di imposte alla fonte nella sfera d'affari di una persona giuridica, di una
 
 società di persone, di un ente o di un istituto di diritto pubblico, è applicabile il capoverso 1 alle persone che hanno agito
 o che avrebbero dovuto agire per conto delle citate persone giuridiche.
 Art.
 
-183a 459
+183a 478
 
 3. Procedura
 
-Per la procedura fanno stato le norme della legge sulla giustizia penale. 460
+Per la procedura fanno stato le norme della legge sulla giustizia penale. 479
 Art.
 
-183b 461
+183b 480
 
 4. Prescrizione
 
@@ -5270,10 +5331,11 @@ Art.
 
 L'interruzione è opponibile a ciascuna delle persone coinvolte. Un nuovo termine decorre a contare da ogni interruzione,
 ma la prescrizione non può protrarsi complessivamente per più di cinque anni.
+Disposizioni finali e transitorie 481
+
 IX.
 Art.
 
-Disposizioni finali e transitorie 462
 184
 
 I. Adeguamento del diritto previgente
@@ -5281,12 +5343,12 @@ I. Adeguamento del diritto previgente
 
 1 Nell'articolo 2 capoverso 1 della legge sull'assoggettamento delle persone giuridiche a un'imposta di culto del 26
 
-ottobre 1958 463 i termini «imposte sulla sostanza e sul reddito» vengono sostituiti con «imposte sugli utili e sul
+ottobre 1958 482 i termini «imposte sulla sostanza e sul reddito» vengono sostituiti con «imposte sugli utili e sul
 capitale».
 2. Legge sul conguaglio finanziario
 2
 
-464 La legge sul conguaglio finanziario del 26 settembre 1993 465 viene modificata come segue:
+483 La legge sul conguaglio finanziario del 26 settembre 1993 484 viene modificata come segue:
 
 a)
 
@@ -5316,12 +5378,12 @@ e)
 articolo 22 lettera a) aa): delle imposte sul reddito e sulla sostanza delle persone fisiche e delle imposte sull'utile e
 sul capitale delle persone giuridiche sulla base del tasso cantonale.
 
-3 ... 466
+3 ... 485
 
 4. Legge sui diritti d'acqua
 4
 
-467 La legge sui diritti d'acqua del Cantone dei Grigioni del 12 marzo 1995 468 viene modificata come segue:
+486 La legge sui diritti d'acqua del Cantone dei Grigioni del 12 marzo 1995 487 viene modificata come segue:
 
 Articolo 33 capoverso 4: il Cantone riscuote, per impianti con una potenza installata di oltre 300 kW, un'imposta sugli
 impianti idraulici che ammonta alla metà del corrispondente canone d'acqua massimo previsto dal diritto federale. In casi
@@ -5329,7 +5391,7 @@ particolari il Cantone può rinunciare allo sfruttamento del massimo.
 5. Legge d'introduzione al CC
 5
 
-469 La legge d'introduzione al codice civile svizzero del 12 giugno 1994 470 viene modificata come segue:
+488 La legge d'introduzione al codice civile svizzero del 12 giugno 1994 489 viene modificata come segue:
 
 Articolo 130 capoverso 2: i pegni che prevalgono su tutti gli altri, tra di loro occupano lo stesso rango. Le altre ipoteche
 legali ottengono il rango secondo la loro costituzione.
@@ -5339,16 +5401,15 @@ Art.
 
 II. Ordinanza d'esecuzione
 
-Il Gran Consiglio emana le norme necessarie all'esecuzione della presente legge 471 per quanto la stessa o un atto
+Il Gran Consiglio emana le norme necessarie all'esecuzione della presente legge 490 per quanto la stessa o un atto
 legislativo del Gran Consiglio non vi autorizzi il Governo.
 Art.
 
 186
 
 III. Rimborso di riserve di crisi
-
 Se la Confederazione favorisce la costituzione di riserve di crisi dell'economia privata mediante agevolazioni fiscali, il
-Gran Consiglio può decidere delle agevolazioni fiscali per tali riserve. 472
+Gran Consiglio può decidere delle agevolazioni fiscali per tali riserve. 491
 Art.
 
 187
@@ -5367,7 +5428,7 @@ causante l'imposizione.
 precedente, salvo che la presente legge preveda pene minori.
 Art.
 
-187a 473
+187a 492
 
 2. Liquidazione di società immobiliari
 
@@ -5385,7 +5446,7 @@ la riduzione fiscale non può essere concessa.
 
 Art.
 
-187b 474
+187b 493
 
 3. Riserve a seguito di dilazione fiscale
 
@@ -5397,13 +5458,11 @@ nel Cantone è equiparata a una realizzazione.
 2 L'articolo 88a è applicato per analogia.
 3
 
-475 Ai trasferimenti di patrimonio all'interno del gruppo o ad una filiale che sono stati trattati in base alle regole della
+494 Ai trasferimenti di patrimonio all'interno del gruppo o ad una filiale che sono stati trattati in base alle regole della
 
-legge sulla fusione 476 prima dell'entrata in vigore della presente revisione parziale, si applica per analogia l'articolo 83
+legge sulla fusione 495 prima dell'entrata in vigore della presente revisione parziale, si applica per analogia l'articolo 83
 capoversi 2 e 4.
-Art.
-
-187c 477
+Art. 187c 496
 
 Intermediari di immobili
 
@@ -5423,22 +5482,22 @@ a. In generale
 
 Art.
 
-188a 478
+188a 497
 
 b. Passaggio al metodo della preponderanza
 
-1 Se immobili appartenenti per intero o in parte alla sostanza commerciale 479 vengono assegnati alla sostanza privata
+1 Se immobili appartenenti per intero o in parte alla sostanza commerciale 498 vengono assegnati alla sostanza privata
 
 tramite il passaggio al metodo della preponderanza, gli utili sono imponibili come reddito unicamente nella misura in cui
-in precedenza sono stati ammessi ammortamenti. Per l'imposta sugli utili da sostanza immobiliare 480 vengono applicati
+in precedenza sono stati ammessi ammortamenti. Per l'imposta sugli utili da sostanza immobiliare 499 vengono applicati
 di conseguenza per analogia l'articolo 48 capoverso 3 e l'articolo 53 capoverso 3.
-2 Se gli immobili appartenenti per intero o in arte alla sostanza privata vengono assegnati alla sostanza commerciale 481
+2 Se gli immobili appartenenti per intero o in arte alla sostanza privata vengono assegnati alla sostanza commerciale 500
 
 tramite il passaggio al metodo della preponderanza, vale come ricavo ai sensi dell'articolo 47 il valore con il quale
 l'oggetto patrimoniale è stato registrato nella contabilità dell'impresa.
 Art.
 
-188b 482
+188b 501
 
 c. Imposta annuale
 
@@ -5448,17 +5507,17 @@ realizzazione di sostanza privata mobile. La medesima cosa vale per il ricavo da
 sostanza privata e per liquidazioni di riparazione morale.
 2 Le liquidazioni in capitale provenienti dalla previdenza vengono tassate con un'imposta annuale secondo il vecchio
 
-diritto, se scadono prima del 1o gennaio 1996 483 . Se le liquidazioni in capitale scadono il 1o gennaio 1996 o più tardi, la
+diritto, se scadono prima del 1o gennaio 1996 502 . Se le liquidazioni in capitale scadono il 1o gennaio 1996 o più tardi, la
 tassazione viene effettuata secondo le disposizioni della presente revisione parziale.
 Art.
 
-188c 484
+188c 503
 
 d. Prestazioni LPP
 
 1 Le rendite e le liquidazioni in capitale provenienti dalla previdenza professionale decorrenti o esigibili entro la fine del
 
-2001 485 e fondate su un rapporto previdenziale già esistente il 1o gennaio 1987 sono imponibili come segue:
+2001 504 e fondate su un rapporto previdenziale già esistente il 1o gennaio 1987 sono imponibili come segue:
 a)
 
 per i tre quinti, se le prestazioni (come conferimenti, contributi, premi) su cui poggia la pretesa del contribuente
@@ -5479,14 +5538,14 @@ stesso vale per le prestazioni di terzi, se il contribuente ha acquisito la pret
 legato o donazione.
 Art.
 
-188d 486
+188d 505
 
 e. Cambiamento delle basi temporali
 
 1 Le imposte sul reddito e sulla sostanza per il periodo fiscale 2001 sono riscosse giusta il nuovo diritto.
 2 I proventi straordinari, percepiti negli anni 1999 e 2000 o durante un esercizio commerciale chiuso in questi anni, sono
 
-tassati con un'imposta annua ai sensi delle disposizioni della legge sulle imposte finora in vigore. 487 Possono essere
+tassati con un'imposta annua ai sensi delle disposizioni della legge sulle imposte finora in vigore. 506 Possono essere
 dedotte le spese che sono in diretto rapporto con il conseguimento dei proventi straordinari. L'imposta annua è riscossa
 all'aliquota del reddito complessivo degli anni 1999 e 2000.
 3 Sono considerati proventi straordinari specialmente le liquidazioni in capitale per prestazioni ricorrenti o in caso di
@@ -5495,12 +5554,13 @@ cessazione del rapporto di lavoro, le componenti straordinarie del salario, gli 
 reddito proveniente dall'alienazione o dal rimborso di obbligazioni preponderantemente a interesse unico e con dividendi
 della sostanza, le vincite alla lotteria, gli utili in capitale e di rivalutazione, lo scioglimento di accantonamenti e di riserve
 occulte, l'omissione degli ammortamenti e degli accantonamenti usuali nel rispettivo esercizio nonché altri utili
+
 straordinari derivanti da un'attività lucrativa indipendente.
 4 Le spese straordinarie maturate negli anni fiscali 1999 e 2000 durante l'assoggettamento nel Cantone devono essere
 
 dedotte in via supplementare dai redditi imponibili posti alla base del periodo fiscale 2001 e 2002, per quanto sussista
 l'assoggettamento nel Cantone.
-4bis 488 Se una persona fisica trasferisce il proprio domicilio fiscale all'interno della Svizzera nel corso dell'anno 2001, le
+4bis 507 Se una persona fisica trasferisce il proprio domicilio fiscale all'interno della Svizzera nel corso dell'anno 2001, le
 
 spese straordinarie degli anni 1999/2000 vengono dedotte dal reddito imponibile del periodo fiscale 1999/2000; le
 tassazioni già cresciute in giudicato vengono rivedute.
@@ -5530,7 +5590,7 @@ quanti esercitano attività lucrativa indipendente nonché la sostanza di quanti
 indipendente.
 Art.
 
-188e 489
+188e 508
 
 f. Modifica dell'assoggettamento
 
@@ -5540,7 +5600,7 @@ Grigioni e l'altro cantone, nel caso l'altro cantone adotti le basi temporali gi
 non conosca alcuna disposizione corrispondente all'articolo 70.
 Art.
 
-188f 490
+188f 509
 
 g. Imposta sulle successioni: anticipo ereditario
 
@@ -5553,17 +5613,15 @@ momento della devoluzione dell'eredità unitamente alla rimanente successione. P
 determinante la situazione al momento del versamento.
 Art.
 
-188g
+188g 510)
 
-Responsabilità degli eredi
+h. Responsabilità degli eredi
 
-1 Le multe ai sensi dell'articolo 178 non sono più esecutive e le autorità fiscali non possono
+1 Le multe ai sensi dell'articolo 178 non sono più esecutive e le autorità fiscali non possono più riscuoterle in via di
 
-più riscuoterle in via di compensazione. 491
+compensazione.
+2 Su richiesta della persona interessata, le iscrizioni relative a queste multe sono cancellate dal registro delle esecuzioni.
 
-2 A richiesta degli interessati, le iscrizioni relative a queste multe sono cancellate dal
-
-registro delle esecuzioni. 492
 Art.
 
 189
@@ -5574,31 +5632,31 @@ a. Imposta speciale su utili straordinari
 1 Le persone giuridiche versano un'imposta speciale sugli utili straordinari degli esercizi commerciali chiusi negli anni
 
 civili 1985 e 1986, al massimo tuttavia entro i limiti del risultato d'esercizio; questa imposta si calcola in base agli articoli
-55 e 56 della previgente legge sulle imposte 493 .
+55 e 56 della previgente legge sulle imposte 511 .
 2 Per l'imposizione secondo il capoverso 1 si addizionano gli utili imponibili dei due anni; la perdita d'esercizio di un anno
 
 può essere compensata con l'utile imponibile dell'altro anno.
 3 Sono considerati utili straordinari specialmente gli utili di capitale, gli aumenti del valore contabile di beni patrimoniali, lo
 
-scioglimento di accantonamenti e di riserve occulte 494 e l'omissione degli ammortamenti usuali nel rispettivo esercizio.
+scioglimento di accantonamenti e di riserve occulte 512 e l'omissione degli ammortamenti usuali nel rispettivo esercizio.
 4 L'imposta annuale viene fissata in base a una speciale dichiarazione d'imposta. Sono applicabili per analogia le
 
 disposizioni procedurali e penali della presente legge.
 Art.
 
-189a 495
+189a 513
 
 b. Imposta deducibile come spesa
 
-1 Le imposte dovute o pagate per gli esercizi commerciali 496 fino al 1996 compreso non costituiscono una spesa
+1 Le imposte dovute o pagate per gli esercizi commerciali 514 fino al 1996 compreso non costituiscono una spesa
 
 motivata dall'uso commerciale.
-2 Se l'accordo contrattuale per le centrali elettriche scade, soltanto le imposte dovute per gli esercizi commerciali 497
+2 Se l'accordo contrattuale per le centrali elettriche scade, soltanto le imposte dovute per gli esercizi commerciali 515
 
 successivi costituiscono una spesa motivata dall'uso commerciale.
 Art.
 
-189b 498
+189b 516
 
 c. Comunioni di comproprietari di proprietà per piani
 
@@ -5610,15 +5668,15 @@ Art.
 
 d. Computo di imposte di anni precedenti
 
-1 Se un esercizio commerciale 499 che finisce nell'anno civile 1987 ha inizio in anni civili precedenti, l'imposta
+1 Se un esercizio commerciale 517 che finisce nell'anno civile 1987 ha inizio in anni civili precedenti, l'imposta
 
-corrispondente a questo periodo di tempo secondo il diritto previgente 500 viene aggiunta all'imposta riscossa in base
+corrispondente a questo periodo di tempo secondo il diritto previgente 518 viene aggiunta all'imposta riscossa in base
 alla presente legge per lo stesso periodo di tempo.
 2 Un'eccedenza non viene rimborsata.
 
 Art.
 
-191 501
+191 519
 
 Art.
 
@@ -5638,7 +5696,7 @@ V. Entrata in vigore e abrogazioni
 
 1 La presente legge entra in vigore il 1o gennaio 1987.
 2 Con l'entrata in vigore della presente legge sono abrogate le disposizioni contrastanti di altri atti legislativi.
-3 È abrogata in modo particolare le legge cantonale sulle imposte del 21 giugno 1964 502 con le sue successive
+3 È abrogata in modo particolare le legge cantonale sulle imposte del 21 giugno 1964 520 con le sue successive
 
 modifiche, ove la presente legge non disponga diversamente.
 4 Se in disposizioni del diritto cantonale si rinvia a norme abrogate dalla presente legge, questi rinvii devono riferirsi alle
@@ -5674,75 +5732,73 @@ Introduzione giusta art. 104 n. 2 della legge stradale, CSC 807.100
 
 7
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 8
 
-Modifica linguistica in italiano
-
-9
-
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007, 410; posta in vigore
+retroattivamente al 1° gen. 2007 con DG del 6 feb. 2007
 
 10
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Modifica linguistica in italiano
 
 11
 
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 12
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» = assoggettamento)
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 13
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» = assoggettamento)
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 14
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3413; entrata in vigore
+il 1° gen. 2007.
 
 15
 
-Modifica linguistica in italiano
+La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» = assoggettamento)
 
 16
 
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» = assoggettamento)
 
 17
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 18
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Modifica linguistica in italiano
 
 19
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 20
 
-Modifica linguistica in italiano
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 21
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 22
 
-Art. 1 OELIG
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 23
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Modifica linguistica in italiano
 
 24
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 25
 
@@ -5750,96 +5806,96 @@ Art. 1 OELIG
 
 26
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 27
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» = assoggettamento)
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 28
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Art. 1 OELIG
 
 29
 
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 30
 
-Art. 2 cpv. 1 OELIG
+La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» = assoggettamento)
 
 31
 
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 32
 
-Modifica linguistica in italiano
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 33
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Art. 2 cpv. 1 OELIG
 
 34
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 35
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Modifica linguistica in italiano
 
 36
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 37
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 38
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 39
+
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+40
+
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+41
+
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+
+42
 
 Testo giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posto in vigore il 1° gen. 2005 con DG
 del 6 dic. 2004
 
-40
+43
 
 Art. 3 OELIG
 
-41
+44
 
 Art. 4 OELIG
 
-42
+45
 
 Art. 5 OELIG
 
-43
+46
 
 Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
-44
+47
 
 Art. 6 OELIG
 
-45
-
-Art. 7 OELIG
-
-46
-
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-
-47
-
-Art. 7a OELIG
-
 48
 
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Art. 7 OELIG
 
 49
 
@@ -5847,96 +5903,94 @@ Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 50
 
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Art. 7a OELIG
 
 51
+
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+52
+
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+
+53
+
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+54
 
 Testo giusta DGC del 18 ott. 2005; M del 29 ago. 2005, 947; PGC 2005/2006, 543; posto in vigore retroattivamente al 1°
 gen. 2006 con DG del 13 feb. 2006.
 
-52
-
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-53
-
-Art. 10a OELIG
-
-54
-
-Legge federale sull'imposta preventiva; RS 642.21
-
 55
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007, 410; posto in vigore retroattivamente al 1°
+gen. 2007 con DG del 6 feb. 2007
 
 56
 
-Art. 11 OELIG
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 57
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Art. 10a OELIG
 
 58
 
-Ordinanza sulla deduzione per sottoutilizzazione del 22 ott. 1996, CSC 720.030
+Legge federale sull'imposta preventiva; RS 642.21
 
 59
 
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-60
-
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007, 410; posto in vigore retroattivamente al 1°
+gen. 2007 con DG del 6 feb. 2007
 
 61
 
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 62
 
-Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Art. 11 OELIG
 
 63
 
-Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 64
 
-Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Art. 12 e segg. DE della LIG; CSC 720.015
 
 65
 
-Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 66
 
-Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 67
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 68
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 69
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 70
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 71
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 72
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 73
 
@@ -5964,7 +6018,7 @@ Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 79
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 80
 
@@ -5980,7 +6034,7 @@ Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 83
 
-Introduzione giusta art. 14 n. 2 della legge sugli apparecchi automatici da gioco e sugli esercizi da gioco, CSC935.600
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 84
 
@@ -5988,61 +6042,58 @@ Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 85
 
-Art. 13 OELIG
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 86
 
-Limite libero fr. 500.– all'anno; per importi superiori fanno stato il 50%, al massimo fr. 500.– quali spese forfettarie per
-conseguire gli utili; spese superiori per conseguire gli utili devono essere comprovate
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 87
+
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+
+88
+
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+
+89
+
+Introduzione giusta art. 14 n. 2 della legge sugli apparecchi automatici da gioco e sugli esercizi da gioco, CSC935.600
+
+90
+
+Art. 13 OELIG
+
+91
+
+Art. 17 DE della LIG; CSC 720.015
+
+92
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsvermögen» = sostanza
 commerciale)
 
-88
+93
 
 Art. 14 OELIG
 
-89
+94
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsjahr» = esercizio
 commerciale)
 
-90
+95
 
 Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
-91
+96
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Ausführungsbestimmungen» =
 disposizioni esecutive)
 
-92
-
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-
-93
-
-La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsvermögen» = sostanza
-commerciale)
-
-94
-
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-95
-
-RS 831.40
-
-96
-
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
 97
 
-Testo giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posto in vigore il 1° gen. 2005 con DG
-del 6 dic. 2004
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 98
 
@@ -6051,32 +6102,33 @@ commerciale)
 
 99
 
-Art. 15 cpv. 1 OELIG
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 100
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («stille Reserven» = riserve occulte)
+RS 831.40
 
 101
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 102
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsjahr» = esercizio
-commerciale)
+Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posto in vigore il 1° gen. 2005
+con DG del 6 dic. 2004
 
 103
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («stille Reserven» = riserve occulte)
+La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsvermögen» = sostanza
+commerciale)
 
 104
 
-Art. 15 cpv. 2-3 OELIG
+Art. 15 cpv. 1 OELIG
 
 105
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+La versione italiana adotta una nuova terminologia conforme a quella federale («stille Reserven» = riserve occulte)
 
 106
 
@@ -6084,86 +6136,87 @@ Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 107
 
-Testo giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posto in vigore il 1° gen. 2005 con DG
-del 6 dic. 2004
+La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsjahr» = esercizio
+commerciale)
 
 108
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+La versione italiana adotta una nuova terminologia conforme a quella federale («stille Reserven» = riserve occulte)
 
 109
 
-Art. 16 cpv. 1 OELIG
+Art. 15 cpv. 2-3 OELIG
 
 110
 
-Art. 16 cpv. 2 OELIG
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 111
 
-Art. 16 cpv. 3 OELIG
-
-112
-
-Art. 16 cpv. 3 OELIG
-
-113
-
 Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
-114
-
-Testo giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posto in vigore il 1° gen. 2005 con DG
-del 6 dic. 2004
-
-115
+112
 
 Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posta in vigore il 1° gen. 2005
 con DG del 6 dic. 2004
 
+113
+
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+
+114
+
+Art. 16 cpv. 1 OELIG
+
+115
+
+Art. 16 cpv. 2 OELIG
+
+116
+
+Art. 21 DE della LIG; CSC 720.015
+
 117
 
-Art. 22a DE della LIG
+Art. 16 cpv. 3 OELIG
 
 118
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 119
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posto in vigore il 1° gen. 2005 con DG
+del 6 dic. 2004
 
 120
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-
-121
-
-Art. 1a OELIG
+Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posta in vigore il 1° gen. 2005
+con DG del 6 dic. 2004
 
 122
 
-Art. 19 OELIG
+Art. 22a DE della LIG
 
 123
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 124
 
-Art. 19 OELIG
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 125
 
-Art. 19 OELIG
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 126
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Art. 1a OELIG
 
 127
 
-Art. 19, 20 e 20 a OELIG
+Art. 19 OELIG
 
 128
 
@@ -6171,27 +6224,27 @@ Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 129
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Art. 19 OELIG
 
 130
 
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Art. 19 OELIG
 
 131
 
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 132
 
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Art. 19, 20 e 20 a OELIG
 
 133
 
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 134
 
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 135
 
@@ -6199,238 +6252,238 @@ Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett.
 
 136
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 137
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 138
+
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+139
+
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+140
+
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+141
+
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+
+142
+
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+143
 
 Introduzione giusta DGC del 18 ott. 2005; M del 29 ago. 2005, 947; PGC 2005/2006, 543; posta in vigore
 retroattivamente al 1° gen. 2006 con DG del 13 feb. 2006.
 
-139
+144
 
 Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
-140
+145
 
 Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1; l'art. 40a è entrato in vigore
 retroattivamente il 1o gen. 1996
 
-141
+146
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Grundstückgewinnsteuer» = imposta
 sugli utili da sostanza immobiliare)
 
-142
+147
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Grundstückgewinnsteuer» = imposta
 sugli utili da sostanza immobiliare)
 
-143
+148
 
 Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
-144
+149
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» = assoggettamento)
 
-145
+150
 
 Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
-146
+151
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsvermögen » = sostanza
 commerciale)
 
-147
+152
 
 Art. 22 OELIG
 
-148
+153
 
 Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
-149
-
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-150
-
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-151
-
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-
-152
-
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-153
-
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
 154
 
-Art. 23 OELIG
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 155
 
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 156
 
-Modifica linguistica in italiano sulla base della terminologia federale
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 157
 
-Modifica linguistica in italiano sulla base della terminologia federale
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 158
+
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+159
+
+Art. 23 OELIG
+
+160
+
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+161
+
+Modifica linguistica in italiano sulla base della terminologia federale
+
+162
+
+Modifica linguistica in italiano sulla base della terminologia federale
+
+163
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsvermögen», = sostanza
 commerciale)
 
-159
+164
 
 Recte: lettera e)
 
-160
+165
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» = assoggettamento)
 
-161
+166
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsvermögen» = sostanza
 commerciale)
 
-162
+167
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Grundstückgewinnsteuer» = imposta
 sugli utili da sostanza immobiliare)
 
-163
+168
 
 Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
-164
+169
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsvermögen» = sostanza
 commerciale)
-
-165
-
-Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-
-166
-
-Art. 24 OELIG
-
-167
-
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-168
-
-La versione italiana adotta una nuova terminologia conforme a quella federale («Verkehrswert» = valore venale)
-
-169
-
-La versione italiana adotta una nuova terminologia conforme a quella federale («Verkehrswert» = valore venale)
 
 170
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Verkehrswert» = valore venale)
+Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 171
 
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Art. 24 OELIG
 
 172
 
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007, 410; posto in vigore retroattivamente al
+1° gen. 2007 con DG del 6 feb. 2007
 
 173
+
+La versione italiana adotta una nuova terminologia conforme a quella federale («Verkehrswert» = valore venale)
+
+174
+
+La versione italiana adotta una nuova terminologia conforme a quella federale («Verkehrswert» = valore venale)
+
+175
+
+La versione italiana adotta una nuova terminologia conforme a quella federale («Verkehrswert» = valore venale)
+
+176
+
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+177
+
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+178
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsvermögen» = sostanza
 commerciale)
 
-174
+179
+
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+180
 
 Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
-175
-
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-176
+181
 
 Testo giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posto in vigore il 1° gen. 2005 con DG
 del 6 dic. 2004
 
-177
+182
 
 Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
-178
+183
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Verkehrswert» = valore venale)
 
-179
+184
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsvermögen» = sostanza
 commerciale)
 
-180
-
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-
-181
+185
 
 Art. 28 OELIG
 
-182
+186
 
 Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
-183
+187
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» = assoggettamento)
 
-184
+188
 
 Introduzione giusta DGC del 18 ott. 2005; M del 29 ago. 2005, 947; PGC 2005/2006, 543; posta in vigore
 retroattivamente al 1° gen. 2006 con DG del 13 feb. 2006.
 
-185
+189
 
 Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
-186
+190
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («zeitliche Bemessung» = basi
 temporali)
-
-187
-
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-188
-
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-189
-
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-190
-
-Testo giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posto in vigore il 1° gen. 2005 con DG
-del 6 dic. 2004
 
 191
 
@@ -6438,8 +6491,7 @@ Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 192
 
-Testo giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posto in vigore il 1° gen. 2005 con DG
-del 6 dic. 2004
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 193
 
@@ -6447,96 +6499,95 @@ Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 194
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Ausführungsbestimmungen» =
-disposizioni esecutive)
+Testo giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posto in vigore il 1° gen. 2005 con DG
+del 6 dic. 2004
 
 195
 
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-196
-
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-197
-
-La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» = assoggettamento)
-
-198
-
 Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
-199
+196
 
 Testo giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posto in vigore il 1° gen. 2005 con DG
 del 6 dic. 2004
 
+197
+
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+198
+
+La versione italiana adotta una nuova terminologia conforme a quella federale («Ausführungsbestimmungen» =
+disposizioni esecutive)
+
+199
+
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
 200
 
-Art. 33 OELIG
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 201
 
-Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posta in vigore il 1° gen. 2005
-con DG del 6 dic. 2004
+La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» = assoggettamento)
 
 202
 
-RS 951.31
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 203
 
-Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posta in vigore il 1° gen. 2005
-con DG del 6 dic. 2004
+Testo giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posto in vigore il 1° gen. 2005 con DG
+del 6 dic. 2004
 
 204
 
-Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posta in vigore il 1° gen. 2005
-con DG del 6 dic. 2004
+Art. 33 OELIG
 
 205
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» = assoggettamento)
+Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posta in vigore il 1° gen. 2005
+con DG del 6 dic. 2004
 
 206
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-
-207
-
-Art. 33a OELIG
+Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007, 410; posto in vigore retroattivamente al
+1° gen. 2007 con DG del 6 feb. 2007
 
 208
 
-Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posta in vigore il 1° gen. 2005
+con DG del 6 dic. 2004
 
 209
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posta in vigore il 1° gen. 2005
+con DG del 6 dic. 2004
 
 210
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» = assoggettamento)
 
 211
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 212
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Art. 33a OELIG
 
 213
 
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 214
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 215
 
-Art. 34 OELIG
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 216
 
@@ -6544,114 +6595,114 @@ Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 217
 
-Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 218
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 219
+
+Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007, 410; posta in vigore
+retroattivamente al 1° gen. 2007 con DG del 6 feb. 2007
+
+220
+
+Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007, 410; posto in vigore retroattivamente al
+1° gen. 2007 con DG del 6 feb. 2007
+
+221
+
+Art. 34 OELIG
+
+222
+
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+223
+
+Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+
+224
+
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+
+225
 
 Con DG del 19 ago. 1997 il Governo ha posto in vigore con effetto retroattivo al 1o gen. 1997 l'art. 79 cpv. 3. Con
 l'entrata in vigore viene abrogato l'art. 191. La versione italiana adotta una nuova terminologia conforme a quella
 federale («Ausführungsbestimmungen» = disposizioni esecutive)
 
-220
+226
 
 Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
-221
+227
 
 Art. 34a OELIG
 
-222
+228
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsvermögen»= sostanza
 commerciale)
 
-223
+229
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsjahr» = esercizio
 commerciale)
 
-224
+230
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Ausführungsbestimmungen» =
 disposizioni esecutive)
 
-225
+231
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsvermögen»= sostanza
 commerciale)
 
-226
+232
 
 Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
-227
+233
 
 RS 831.40
 
-228
+234
 
 Art. 22a DE della LIG
 
-229
+235
 
 Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
-230
+236
 
-Testo giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posto in vigore il 1° gen. 2005 con DG
-del 6 dic. 2004
+Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posta in vigore il 1° gen. 2005
+con DG del 6 dic. 2004
 
-231
+237
 
 Testo e introduzione dei capoversi 5 e 6 giusta DGC del 18 ott. 2005; M del 29 ago. 2005, 947; PGC 2005/2006, 543;
 posti in vigore retroattivamente al 1° gen. 2006 con DG del 13 feb. 2006.
 
-232
+238
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («stille Reserven» = riserve occulte)
 
-233
+239
 
 Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
-234
+240
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsjahr» = esercizio
 commerciale)
 
-235
-
-La versione italiana adotta una nuova terminologia conforme a quella federale («stille Reserven» = riserve occulte)
-
-236
-
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-
-237
-
-Introduzione giusta DGC del 18 ott. 2005; M del 29 ago. 2005, 947; PGC 2005/2006, 543; posta in vigore
-retroattivamente al 1° gen. 2006 con DG del 13 feb. 2006.
-
-238
-
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-239
-
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-240
-
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
-
 241
 
-Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posta in vigore il 1° gen. 2005
-con DG del 6 dic. 2004
+La versione italiana adotta una nuova terminologia conforme a quella federale («stille Reserven» = riserve occulte)
 
 242
 
@@ -6659,47 +6710,51 @@ Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 243
 
-Art. 33 OELIG
+Introduzione giusta DGC del 18 ott. 2005; M del 29 ago. 2005, 947; PGC 2005/2006, 543; posta in vigore
+retroattivamente al 1° gen. 2006 con DG del 13 feb. 2006.
 
 244
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007, 410; posto in vigore retroattivamente al
+1° gen. 2007 con DG del 6 feb. 2007
 
 245
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Verkehrswert» = valore venale)
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 246
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007, 410; posto in vigore retroattivamente al
+1° gen. 2007 con DG del 6 feb. 2007
 
 247
 
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 248
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posta in vigore il 1° gen. 2005
+con DG del 6 dic. 2004
 
 249
 
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 250
 
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Art. 33 OELIG
 
 251
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 252
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+La versione italiana adotta una nuova terminologia conforme a quella federale («Verkehrswert» = valore venale)
 
 253
 
-Art. 36 OELIG
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 254
 
@@ -6707,62 +6762,61 @@ Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett.
 
 255
 
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 256
+
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+257
+
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+258
+
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+259
+
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+260
+
+Art. 36 OELIG
+
+261
+
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+262
+
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+263
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Domizilgesellschaft» = società di
 domicilio)
 
-257
+264
 
 Art. 36 OELIG
 
-258
+265
 
 Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
-259
+266
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («stille Reserven» = riserve occulte)
 
-260
-
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-261
-
-La versione italiana adotta una nuova terminologia conforme a quella federale («Domizilsgesellschaft» = società di
-domicilio)
-
-262
-
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-263
-
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-264
-
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-265
-
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-266
-
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
 267
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («zeitliche Bemessung» = basi
-temporali)
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 268
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+La versione italiana adotta una nuova terminologia conforme a quella federale («Domizilsgesellschaft» = società di
+domicilio)
 
 269
 
@@ -6770,27 +6824,28 @@ Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 270
 
-Modifica linguistica in italiano
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 271
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 272
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 273
 
-Rettifica nella versione italiana
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 274
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+La versione italiana adotta una nuova terminologia conforme a quella federale («zeitliche Bemessung» = basi
+temporali)
 
 275
 
-Introduzione parte terza giusta art. 104 n. 2 della legge stradale, CSC 807.100
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 276
 
@@ -6798,29 +6853,27 @@ Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 277
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Domizilsgesellschaft» = società di
-domicilio)
+Modifica linguistica in italiano
 
 278
 
-Introduzione giusta DGC del 18 ott. 2005; M del 29 ago. 2005, 947; PGC 2005/2006, 543; posta in vigore
-retroattivamente al 1° gen. 2006 con DG del 13 feb. 2006.
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 279
 
-Numerazione delle parti giusta art. 104 n. 2 della legge stradale, CSC 807.100
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 280
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Rettifica nella versione italiana
 
 281
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 282
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Introduzione parte terza giusta art. 104 n. 2 della legge stradale, CSC 807.100
 
 283
 
@@ -6828,27 +6881,29 @@ Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 284
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+La versione italiana adotta una nuova terminologia conforme a quella federale («Domizilsgesellschaft» = società di
+domicilio)
 
 285
 
-Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Introduzione giusta DGC del 18 ott. 2005; M del 29 ago. 2005, 947; PGC 2005/2006, 543; posta in vigore
+retroattivamente al 1° gen. 2006 con DG del 13 feb. 2006.
 
 286
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Numerazione delle parti giusta art. 104 n. 2 della legge stradale, CSC 807.100
 
 287
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 288
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 289
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 290
 
@@ -6860,11 +6915,11 @@ Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 292
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 293
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 294
 
@@ -6876,7 +6931,7 @@ Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 296
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 297
 
@@ -6884,36 +6939,35 @@ Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 298
 
-Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 299
 
-Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 300
 
-Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 301
 
-Modifica linguistica in italiano («Steuerpflicht» = assoggettamento)
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 302
 
-Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 303
 
-Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posta in vigore il 1° gen. 2005
-con DG del 6 dic. 2004
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 304
 
-Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 305
 
-Modifica linguistica in italiano
+Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 306
 
@@ -6921,7 +6975,7 @@ Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 307
 
-Modifica linguistica in italiano
+Modifica linguistica in italiano («Steuerpflicht» = assoggettamento)
 
 308
 
@@ -6929,68 +6983,69 @@ Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 309
 
-Numerazione delle parti giusta art. 104 n. 2 della legge stradale, CSC 807.100
+Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posta in vigore il 1° gen. 2005
+con DG del 6 dic. 2004
 
 310
 
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 311
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerplicht» = assoggettamento)
+Modifica linguistica in italiano
 
 312
 
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 313
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Modifica linguistica in italiano
 
 314
 
-Rettifica in italiano
+Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 315
 
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Numerazione delle parti giusta art. 104 n. 2 della legge stradale, CSC 807.100
 
 316
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Verkehrswert» = valore venale)
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 317
+
+La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerplicht» = assoggettamento)
+
+318
+
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+319
+
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+320
+
+Rettifica in italiano
+
+321
+
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+322
+
+La versione italiana adotta una nuova terminologia conforme a quella federale («Verkehrswert» = valore venale)
+
+323
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsvermögen» = sostanza
 commerciale)
 
-318
-
-Art. 37 OELIG
-
-319
-
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-320
-
-La versione italiana adotta una nuova terminologia conforme a quella federale («Verkehrswert» = valore venale)
-
-321
-
-La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» = assoggettamento)
-
-322
-
-La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» = assoggettamento)
-
-323
-
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
 324
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Art. 37 OELIG
 
 325
 
@@ -6998,19 +7053,19 @@ Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett
 
 326
 
-Numerazione delle parti giusta art. 104 n. 2 della legge stradale, CSC 807.100
+La versione italiana adotta una nuova terminologia conforme a quella federale («Verkehrswert» = valore venale)
 
 327
 
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» = assoggettamento)
 
 328
 
-Rettifica in italiano
+La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» = assoggettamento)
 
 329
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» = assoggettamento)
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 330
 
@@ -7022,113 +7077,115 @@ Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett
 
 332
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Numerazione delle parti giusta art. 104 n. 2 della legge stradale, CSC 807.100
 
 333
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» = assoggettamento)
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 334
 
-Numerazione delle parti giusta art. 104 n. 2 della legge stradale, CSC 807.100
+Rettifica in italiano
 
 335
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» = assoggettamento)
 
 336
 
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 337
 
-Rettifica in italiano
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 338
+
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+339
+
+La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» = assoggettamento)
+
+340
+
+Numerazione delle parti giusta art. 104 n. 2 della legge stradale, CSC 807.100
+
+341
+
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+342
+
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+343
+
+Rettifica in italiano
+
+344
 
 Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posta in vigore il 1° gen. 2005
 con DG del 6 dic. 2004
 
-339
+345
 
 Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
-340
+346
 
 Rettifica in italiano
 
-341
+347
 
 Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
-342
+348
 
 Testo giusta art. 163 n. 10 della legge d'introduzione al Codice civile svizzero; decisione del Gran Consiglio del 20
 ott. 2004; M del 29 giu. 2004, 1027; PGC 2004/2005, 615; posto in vigore il 1° gen. 2005 con DG del 1° feb. 2005.
 
-343
-
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-344
-
-Art. 39 OELIG
-
-345
-
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-346
-
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-347
-
-Art. 59 e segg. CPC, CSC 320.000
-
-348
-
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett.
-
 349
 
-Modifica linguistica in italiano
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 350
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Art. 39 OELIG
 
 351
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 352
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 353
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3413; entrato in vigore il
+1° gen. 2007
 
 354
 
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+CSC 370.100
 
 355
 
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett.
 
 356
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Modifica linguistica in italiano
 
 357
 
-Art. 38 OELIG
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3413; entrato in vigore il
+1° gen. 2007
 
 358
 
-Art. 39 OELIG
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 359
 
@@ -7140,12 +7197,11 @@ Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 361
 
-Testo giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posto in vigore il 1° gen. 2005 con DG
-del 6 dic. 2004
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 362
 
-RS 220
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 363
 
@@ -7153,19 +7209,19 @@ Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett
 
 364
 
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 365
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Art. 38 OELIG
 
 366
 
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Art. 39 OELIG
 
 367
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 368
 
@@ -7173,71 +7229,73 @@ Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 369
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» = assoggettamento)
+Testo giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posto in vigore il 1° gen. 2005 con DG
+del 6 dic. 2004
 
 370
 
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+RS 220
 
 371
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 372
 
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+La lett. e verrà posta in vigore in un secondo momento.
 
 373
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» =assoggettamento)
+Introduzione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007, 410; posta in vigore
+retroattivamente al 1° gen. 2007 con DG del 6 feb. 2007
 
 374
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» =assoggettamento)
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 375
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 376
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 377
 
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 378
 
-Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 379
 
-Rettifica in italiano
+La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» = assoggettamento)
 
 380
 
-Rettifica in italiano
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 381
 
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 382
 
-Modifica linguistica in italiano
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 383
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» =assoggettamento)
 
 384
 
-CSC 370.100
+La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerpflicht» =assoggettamento)
 
 385
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 386
 
@@ -7245,36 +7303,37 @@ Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 387
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 388
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 389
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Rettifica in italiano
 
 390
 
-Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Rettifica in italiano
 
 391
 
-Rettifica in italiano
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 392
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Modifica linguistica in italiano
 
 393
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3413; entrato in vigore il
+1° gen. 2007
 
 394
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerhinterziehung» = sottrazione
-d'imposta)
+Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3413; entrata in vigore
+il 1° gen. 2007
 
 395
 
@@ -7286,19 +7345,21 @@ Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 397
 
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 398
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3413; entrata in vigore
+il 1° gen. 2007.
 
 399
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3413; entrato in vigore il
+1° gen. 2007.
 
 400
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 401
 
@@ -7306,24 +7367,24 @@ Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 402
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 403
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Rettifica in italiano
 
 404
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 405
 
-Art. 40 OELIG
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 406
 
-Testo della marginale giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posto in vigore il 1°
-gen. 2005 con DG del 6 dic. 2004.
+La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerhinterziehung» = sottrazione
+d'imposta)
 
 407
 
@@ -7335,182 +7396,185 @@ Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 409
 
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 410
 
-Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posta in vigore il 1° gen. 2005
-con DG del 6 dic. 2004
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 411
 
-Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posta in vigore il 1° gen. 2005
-con DG del 6 dic. 2004
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 412
 
-Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posta in vigore il 1° gen. 2005
-con DG del 6 dic. 2004
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 413
 
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 414
 
-RS 281.1
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3413; entrato in vigore il
+1° gen. 2007
 
 415
 
-Testo giusta art. 163 n. 3 LICC, CSC 210.100
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 416
 
-Art. 41 OELIG
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3413; entrato in vigore il
+1° gen. 2007
 
 417
 
-Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3413; entrato in vigore il
+1° gen. 2007
 
 418
 
-Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3413; entrata in vigore
+il 1° gen. 2007
 
 419
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3414; entrata in vigore
+il 1° gen. 2007
 
 420
 
-Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Art. 40 OELIG
 
 421
 
-Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Testo della marginale giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posto in vigore il 1°
+gen. 2005 con DG del 6 dic. 2004.
 
 422
 
-Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3414; entrato in vigore il
+1° gen. 2007
 
 423
 
-Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 424
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 425
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 426
 
-Art. 43 OELIG
+Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posta in vigore il 1° gen. 2005
+con DG del 6 dic. 2004
 
 427
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Art. 48a DE della LIG; CSC 720.015
 
 428
 
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posta in vigore il 1° gen. 2005 con DG
+del 6 dic. 2004
 
 429
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posta in vigore il 1° gen. 2005
+con DG del 6 dic. 2004
 
 430
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 431
 
-Art. 44 OELIG
+RS 281.1
 
 432
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta art. 163 n. 3 LICC, CSC 210.100
 
 433
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Ausführungsbestimmungen» =
-disposizioni esecutive)
+Art. 41 OELIG
 
 434
 
-Numerazione delle parti giusta art. 104 n. 2 della legge stradale, CSC 807.100
+Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 435
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 436
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 437
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 438
 
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 439
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 440
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 441
 
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 442
 
-Questa disposizione diviene nulla in seguito all'abrogazione dell'art. 57 cpv. 3 LAID. L'abrogazione entra in vigore il
-1° mar. 2005; cfr. art. 10b DE della LIG.
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 443
 
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Art. 43 OELIG
 
 444
 
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 445
 
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 446
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerhinterziehung» = sottrazione
-d'imposta)
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 447
 
-La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerhinterziehung» = sottrazione
-d'imposta)
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 448
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Art. 44 OELIG
 
 449
 
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 450
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Art. 53 DE della LIG; CSC 720.015
 
 451
 
-Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Numerazione delle parti giusta art. 104 n. 2 della legge stradale, CSC 807.100
 
 452
 
@@ -7522,15 +7586,15 @@ Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 454
 
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 455
 
-Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 456
 
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 457
 
@@ -7538,39 +7602,42 @@ Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 458
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 459
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Abrogazione giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007, 410; posta in vigore
+retroattivamente al 1° gen. 2007 con DG del 6 feb. 2007
 
 460
 
-CSC 350.00
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 461
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 462
 
-Numerazione delle parti giusta art. 104 n. 2 della legge stradale, CSC 807.100
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 463
 
-CSC 720.400
+La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerhinterziehung» = sottrazione
+d'imposta)
 
 464
 
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+La versione italiana adotta una nuova terminologia conforme a quella federale («Steuerhinterziehung» = sottrazione
+d'imposta)
 
 465
 
-CSC 720.350
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 466
 
-Abrogazione giusta art. 104 n. 2 della legge stradale, CSC 807.100
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 467
 
@@ -7578,27 +7645,27 @@ Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 468
 
-CSC 810.100
+Abrogazione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
 469
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 470
 
-CSC 210.100
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 471
 
-CSC 720.010
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 472
 
-Art. 45-46 OELIG
+Abrogazione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 473
 
-Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 474
 
@@ -7606,123 +7673,191 @@ Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett
 
 475
 
-Introduzione giusta DGC del 18 ott. 2005; M del 29 ago. 2005, 947; PGC 2005/2006, 543; posta in vigore
-retroattivamente al 1° gen. 2006 con DG del 13 feb. 2006.
+Testo giusta art. 230, cpv. 2, n. 1 LGP, CSC 350.000
 
 476
 
-Legge federale del 3 ott. 2003 sulla fusione, la scissione, la trasformazione e il trasferimento di patrimonio (Legge
-sulla fusione, LFus), RS 221.301
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
 477
+
+Testo giusta art. 230, cpv. 2, n. 1 LGP, CSC 350.000
+
+478
+
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+479
+
+CSC 350.00
+
+480
+
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+481
+
+Numerazione delle parti giusta art. 104 n. 2 della legge stradale, CSC 807.100
+
+482
+
+CSC 720.400
+
+483
+
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+484
+
+CSC 720.350
+
+485
+
+Abrogazione giusta art. 104 n. 2 della legge stradale, CSC 807.100
+
+486
+
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+
+487
+
+CSC 810.100
+
+488
+
+Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+
+489
+
+CSC 210.100
+
+490
+
+CSC 720.010
+
+491
+
+Art. 45-46 OELIG
+
+492
+
+Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+
+493
+
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+494
+
+Introduzione giusta DGC del 18 ott. 2005; M del 29 ago. 2005, 947; PGC 2005/2006, 543; posta in vigore
+retroattivamente al 1° gen. 2006 con DG del 13 feb. 2006.
+
+496
 
 Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posta in vigore il 1° gen. 2005
 con DG del 6 dic. 2004
 
-478
+497
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
-479
+498
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsvermögen» = sostanza
-
 commerciale)
-480
+
+499
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Grundstückgewinnsteuer» = imposta
 sugli utili da sostanza immobiliare)
 
-481
+500
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsvermögen» = sostanza
 commerciale)
 
-482
+501
 
-Testo giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
+Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
-483
-
-Rettifica in italiano
-
-484
-
-Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-485
+502
 
 Rettifica in italiano
 
-486
+503
 
 Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
-487
+504
+
+Rettifica in italiano
+
+505
+
+Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+
+506
 
 Art. 31 und 32 OELIG
 
-488
+507
 
 Introduzione giusta DGC del 18 giu. 2004; M del 9 mar. 2004, 211; PGC 2004/2005, 157; posta in vigore il 1° gen. 2005
 con DG del 6 dic. 2004
 
-489
+508
 
 Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
-490
+509
 
 Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
-491
+510
 
-Questa disposizione corrisponde a quella dell'art. 78c cpv. 1 LAID; cfr. art. 10b cpv. 2 DE della LIG.
+Testo giusta DGC del 17 ott. 2006; M dell'8 ago. 2006, 1155; PGC 2006/2007, 410; posto in vigore retroattivamente al
+1° gen. 2007 con DG del 6 feb. 2007
 
-492
-
-Questa disposizione corrisponde a quella dell'art. 78c cpv. 2 LAID; cfr. art. 10b cpv. 3 DE della LIG.
-
-493
+511
 
 Modifica linguistica in italiano
 
-494
+512
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («stille Reserven» = riserve occulte)
 
-495
+513
 
 Introduzione giusta decreto popolare del 10 mar. 1996; vedi nota all'art. 1
 
-496
+514
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsjahr» = esercizio
 commerciale)
 
-497
+515
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsjahr» = esercizio
 commerciale)
 
-498
+516
 
 Introduzione giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
 
-499
+517
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («Geschäftsjahr» = esercizio
 commerciale)
 
-500
+518
 
 La versione italiana adotta una nuova terminologia conforme a quella federale («bisheriges Recht» = diritto
 previgente)
 
-501
+519
 
 Con l'entrata in vigore dell'art. 79 cpv. 3 l'art. 191 è abrogato; vedi nota 3 all'art. 79
 
-502
+520
 
 RC 1964, 441
