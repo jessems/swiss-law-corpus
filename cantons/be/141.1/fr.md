@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/129090/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/129100/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -1341,9 +1341,9 @@ Art. 77d [Ancien article 77c]
 1 Les communes supportent les frais d'envoi des documents de propagande électorale lors des élections
 
 citées à l'article 77 b.
-2 L'Etat verse aux communes des subventions pour les frais causés par les élections énumérées à l'article
+2 Le canton [Teneur du 14. 12. 2004] verse aux communes des subventions pour les frais causés par les
 
-77b, 1er alinéa, lettres a à d. [Teneur du 10. 3. 1997]
+élections énumérées à l'article 77b, 1er alinéa, lettres a à d. [Teneur du 10. 3. 1997]
 3 Le Conseil-exécutif fixe les modalités de détail.
 
 Art. 78
@@ -1394,7 +1394,8 @@ Gratuité des actes accomplis dans le cadre de la présente loi
 1 Il ne peut être prélevé aucun émolument pour les actes prévus par la présente loi aux articles 67 à 73,
 
 ainsi que par ses dispositions d'exécution, accomplis par les autorités et le préposé au registre des
-électeurs. L'Etat et les communes supportent les frais de leurs actes respectifs.
+électeurs. Le canton [Teneur du 14. 12. 2004] et les communes supportent les frais de leurs actes
+respectifs.
 2 L'article 95 s'applique aux frais occasionnés par les recours.
 
 VII. Procédure et dispositions pénales
@@ -1405,6 +1406,7 @@ Sur requête
 
 scrutin le réexamen des bulletins de vote ou des bulletins électoraux de leur circonscription, en adressant
 une requête motivée au Conseil-exécutif.
+
 2 S'il se révèle que la demande de réexamen est justifiée, la Chancellerie d'Etat y procède; ce réexamen
 
 est alors concluant pour la détermination du résultat de l'élection ou de la votation dans la circonscription
@@ -1482,8 +1484,8 @@ accepter son mandat ou ne peut plus continuer à l'exercer pour cause d'incompat
 3 Celui qui est concerné par la décision constatant l'incompatibilité a également qualité pour former
 
 recours en matière électorale. [Introduit le 5. 11. 1990]
-Art. 89
 
+Art. 89
 Droit d'interjeter recours; délai
 1 Quiconque est concerné par une décision relative à une élection ou votation et a un intérêt digne de
 
@@ -1578,10 +1580,11 @@ la charge du recourant. [Ancien 3e alinéa]
 
 3. Dispositions pénales
 Art. 96
-1 Les fonctionnaires cantonaux ou communaux ainsi que les membres des autorités communales ou des
+1 Les agents [Teneur du 14. 12. 2004] cantonaux ou communaux ainsi que les membres des autorités
 
-bureaux électoraux qui violent les devoirs de fonction que leur imposent la présente loi ou ses dispositions
-d'application, soit intentionnellement soit par négligence grave, seront punis de l'amende ou des arrêts.
+communales ou des bureaux électoraux qui violent les devoirs de fonction que leur imposent la présente
+loi ou ses dispositions d'application, soit intentionnellement soit par négligence grave, seront punis de
+l'amende [Teneur du 14. 12. 2004] .
 2 Quiconque refuse sans motif de récusation d'assumer la charge de membre non permanent d'un bureau
 
 électoral sera puni d'une amende de 500 francs au plus. [Teneur du 16. 3. 1998]
@@ -1607,9 +1610,9 @@ des juridictions civile et pénale; RSB 161.1.];
 3. Loi du 3 décembre 1971 sur les œuvres sociales [Abrogée par L du 11. 6. 2001 sur l'aide sociale
 (LASoc); RSB 860.1].
 Art. 100
+
 Abrogation du droit en vigueur
 Les textes qui suivent sont abrogés:
-
 1. loi du 30 janvier 1921 concernant les votations et élections populaires;
 2. loi du 28 février 1932 sur la simplification de certaines élections de fonctionnaires;
 3. décret du 10 mai 1921 concernant le mode de procéder aux votations et élections populaires;
@@ -1654,9 +1657,9 @@ ROB 95–64 (art. 111); L sur l'organisation des juridictions civile et pénale;
 le 1. 1. 1997 [ACE No 2348 du 6. 9. 1995]
 10.3.1997 L
 ROB 97–122; en vigueur dès le 1. 1. 1998
+
 16.3.1998 L
 ROB 98–57 (art. 140); L sur les communes; en vigueur dès le 1. 1. 1999
-
 26.11.1998 L
 ROB 99–60 (II.); L sur l'introduction du Code civil suisse; en vigueur dès le 1. 1. 2000
 6.6.2000 L
@@ -1669,5 +1672,7 @@ ROB 04–10; en vigueur dès le 1. 1. 2006
 13.9.2004 L
 ROB 05–43 (art. 71); L sur le statut particulier du Jura bernois et sur la minorité francophone du district
 bilingue de Bienne (L sur le statut particulier, LStP); en vigueur dès le 1. 1. 2006
+14.12.2004 L
+ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
 18.4.2005 L
 ROB 05–113; en vigueur dès le 1. 1. 2006
