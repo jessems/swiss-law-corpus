@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828"
 title: "Legge federale del 9 ottobre 1992 sulla protezione delle topografie di prodotti a semiconduttori (Legge sulle topografie, LTo)"
 short: "LTo"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20050101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ a semiconduttori
 231.2
 
 (Legge sulle topografie LTo)
-del 9 ottobre 1992 (Stato 21 dicembre 2004)
+del 9 ottobre 1992 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 64 e 64bis della Costituzione federale1;
@@ -165,7 +165,7 @@ legge del 9 ottobre 19923 sul diritto d’autore.
 confisca di cui all’articolo 63 della legge summenzionata.
 Art. 11
 
-Disposizioni penali
+Disposizioni penali4
 
 1 A querela della parte lesa è punito con la detenzione sino a un anno o con la multa
 
@@ -187,30 +187,33 @@ suo possesso prodotti o messi in circolazione illecitamente.
 2 Se l’autore fa mestiere di tali atti, si procede d’ufficio. La pena è la detenzione e la
 
 multa fino a 100 000 franchi.
-Art. 12
 
-Intervento dell’Amministrazione delle dogane
-
-L’intervento dell’Amministrazione delle dogane è retto dagli articoli 75 a 77 della
-legge del 9 ottobre 19924 sul diritto d’autore.
 3
 4
 
 RS 231.1
-RS 231.1
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
 
 3
 
 231.2
+Art. 12
 
 Proprietà intellettuale
+
+Intervento dell’Amministrazione delle dogane
+
+L’intervento dell’Amministrazione delle dogane è retto dagli articoli 75 a 77 della
+legge del 9 ottobre 19925 sul diritto d’autore.
 
 Capitolo 2: Registro delle topografie
 Art. 13
 
 Competenza
 
-L’Istituto federale della proprietà intellettuale (Istituto)5 tiene il registro delle topografie.
+L’Istituto federale della proprietà intellettuale (Istituto)6 tiene il registro delle topografie.
 Art. 14
 
 Deposito della domanda d’iscrizione
@@ -260,7 +263,22 @@ Pubblicità del registro
 
 Ognuno può, versando una tassa, consultare il registro e i documenti della domanda
 ed informarsi del contenuto di tali documenti.
-Art. 16a6
+
+5
+6
+
+4
+
+RS 231.1
+Nuova espr. giusta il n. 3 dell’all. alla L del 19 dic. 2003 sulla firma elettronica, in vigore
+dal 1° gen. 2005 (RS 943.03). Di detta modifica è stato tenuto conto in tutto il presente
+testo.
+
+231.2
+
+Topografie – LF
+
+Art. 16a7
 
 Comunicazione elettronica con le autorità
 
@@ -269,22 +287,6 @@ Comunicazione elettronica con le autorità
 via elettronica nel quadro delle disposizioni generali sull’amministrazione della
 giustizia federale.
 2 I fascicoli e gli atti possono essere tenuti e conservati in forma elettronica.
-5
-
-6
-
-4
-
-Nuova espr. giusta il n. 3 dell'all. alla L del 19 dic. 2003 sulla firma elettronica, in vigore
-dal 1° gen. 2005 (RS 943.03). Di detta modifica è stato tenuto conto in tutto il presente
-testo.
-Introdotto dal n. 3 dell'all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal
-1° gen. 2005 (RS 943.03).
-
-231.2
-
-Topografie – LF
-
 3 Il registro delle topografie può essere tenuto in forma elettronica.
 4 L’Istituto può rendere i suoi dati accessibili a terzi in particolare attraverso la
 
@@ -294,12 +296,7 @@ servizio.
 
 elettronica è tuttavia determinante soltanto se i dati sono pubblicati esclusivamente
 in forma elettronica.
-Art. 17
-
-Rimedi di diritto
-
-Le decisioni dell’Istituto relative alla registrazione delle topografie possono essere
-impugnate davanti alla Commissione di ricorso per la proprietà intellettuale.
+Art. 178
 
 Capitolo 3: Disposizioni finali
 Sezione 1: Esecuzione
@@ -327,8 +324,13 @@ Contratti esistenti
 
 presente legge, nonché gli atti di disposizione effettuati sulla base di tali contratti
 permangono efficaci secondo le norme del diritto anteriore.
-2 Salvo pattuizione contraria, tali contratti non si applicano ai diritti instaurati dalla
-presente legge.
+7
+8
+
+Introdotto dal n. 3 dell’all. alla L del 19 dic. 2003 sulla firma elettronica, in vigore dal
+1° gen. 2005 (RS 943.03).
+Abrogato dal n. 20 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
 
 5
 
@@ -336,18 +338,21 @@ presente legge.
 
 Proprietà intellettuale
 
+2 Salvo pattuizione contraria, tali contratti non si applicano ai diritti instaurati dalla
+presente legge.
+
 Sezione 3: Referendum ed entrata in vigore
 Art. 21
 1 La presente legge sottostà al referendum facoltativo.
-2 Essa entra in vigore simultaneamente alla legge del 9 ottobre 19927 sul diritto
+2 Essa entra in vigore simultaneamente alla legge del 9 ottobre 19929 sul diritto
 
 d’autore.
-Data dell’entrata in vigore: 1° luglio 19938
-Articolo 17: 1° gennaio 19949
+Data dell’entrata in vigore: 1° luglio 199310
+Articolo 17: 1° gennaio 199411
 
-7
-8
 9
+10
+11
 
 6
 

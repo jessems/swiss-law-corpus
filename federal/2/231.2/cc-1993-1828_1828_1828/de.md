@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828"
 title: "Bundesgesetz vom 9. Oktober 1992 über den Schutz von Topographien von Halbleitererzeugnissen (Topographiengesetz, ToG)"
 short: "ToG"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20050101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von Halbleitererzeugnissen
 231.2
 
 (Topographiengesetz, ToG)
-vom 9. Oktober 1992 (Stand am 21. Dezember 2004)
+vom 9. Oktober 1992 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 64 und 64bis der Bundesverfassung1,
@@ -102,13 +102,13 @@ die Topographie nachzubilden, gleichviel mit welchen Mitteln oder in welcher For
 b.
 
 die Topographie oder nachgebildete Ausführungen der Topographie in Verkehr zu bringen, anzubieten, zu veräussern, zu vermieten, zu verleihen oder
-sonstwie zu verbreiten oder zu diesen Zwecken einzuführen.
+sonst wie zu verbreiten oder zu diesen Zwecken einzuführen.
 
 Art. 6
 
 Erschöpfungsgrundsatz
 
-Hat ein Hersteller oder eine Herstellerin eine Ausführung einer Topographie veräussert oder der Veräusserung zugestimmt, so darf diese weiterveräussert oder sonstwie
+Hat ein Hersteller oder eine Herstellerin eine Ausführung einer Topographie veräussert oder der Veräusserung zugestimmt, so darf diese weiterveräussert oder sonst wie
 verbreitet werden.
 Art. 7
 
@@ -166,7 +166,7 @@ des Urheberrechtsgesetzes vom 9. Oktober 19923.
 big erworbene Halbleitererzeugnisse (Art. 8).
 Art. 11
 
-Strafbestimmungen
+Strafbestimmungen4
 
 1 Auf Antrag der in ihren Rechten verletzten Person wird mit Gefängnis bis zu
 
@@ -179,7 +179,7 @@ nachbildet;
 b.
 
 eine Topographie oder nachgebildete Ausführungen einer Topographie in
-Verkehr bringt, anbietet, veräussert, vermietet, verleiht oder sonstwie verbreitet oder zu diesen Zwecken einführt;
+Verkehr bringt, anbietet, veräussert, vermietet, verleiht oder sonst wie verbreitet oder zu diesen Zwecken einführt;
 
 c.
 
@@ -191,8 +191,12 @@ befindlichen, rechtswidrig hergestellten oder in Verkehr gebrachten Gegenstände
 verfolgt. Die Strafe ist Gefängnis und Busse bis zu 100 000 Franken.
 
 3
+4
 
 SR 231.1
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
 
 3
 
@@ -204,14 +208,14 @@ Urheberrecht
 Hilfeleistung durch die Zollverwaltung
 
 Die Hilfeleistung durch die Zollverwaltung richtet sich nach den Artikeln 75–77 des
-Urheberrechtsgesetzes vom 9. Oktober 19924.
+Urheberrechtsgesetzes vom 9. Oktober 19925.
 
 2. Kapitel: Das Register
 Art. 13
 
 Zuständigkeit
 
-Das Eidgenössische Institut für Geistiges Eigentum (Institut)5 führt das Register
+Das Eidgenössische Institut für Geistiges Eigentum (Institut)6 führt das Register
 über die Topographien.
 Art. 14
 
@@ -265,8 +269,8 @@ Art. 16
 Jede Person kann gegen Gebühr in das Register und die Anmeldungsunterlagen
 Einsicht nehmen und über den Inhalt der Dokumente Auskünfte einholen.
 
-4
 5
+6
 
 4
 
@@ -277,7 +281,7 @@ berücksichtigt.
 
 Topographiengesetz
 
-Art. 16a6
+Art. 16a7
 
 231.2
 
@@ -298,13 +302,7 @@ Institut kann seine Datenbestände insbesondere im elektronischen Abrufverfahren
 
 elektronische Fassung ist jedoch nur massgebend, wenn die Daten ausschliesslich
 elektronisch veröffentlicht werden.
-Art. 17
-
-Rechtsmittel
-
-Verfügungen des Institutes betreffend die Registrierung von Topographien können
-mit Beschwerde bei der Rekurskommission für geistiges Eigentum angefochten
-werden.
+Art. 178
 
 3. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug
@@ -319,10 +317,10 @@ Bestehende Topographien
 1 Dieses Gesetz gilt auch für Topographien, die vor seinem Inkrafttreten entwickelt
 
 worden sind.
-2 Der Schutz von Topopgraphien, die vor dem Inkrafttreten dieses Gesetzes verbrei-
+2 Der Schutz von Topographien, die vor dem Inkrafttreten dieses Gesetzes verbreitet
 
-tet worden sind, erlischt zwei Jahre nach Inkrafttreten dieses Gesetzes, falls sie bis
-zu diesem Zeitpunkt nicht zum Registereintrag angemeldet wurden.
+worden sind, erlischt zwei Jahre nach Inkrafttreten dieses Gesetzes, falls sie bis zu
+diesem Zeitpunkt nicht zum Registereintrag angemeldet wurden.
 Art. 20
 
 Bestehende Verträge
@@ -331,10 +329,18 @@ Bestehende Verträge
 
 graphien und aufgrund solcher Verträge getroffene Verfügungen bleiben nach dem
 bisherigen Recht wirksam.
-6
+2 Soweit
+
+nichts anderes vereinbart ist, sind diese Verträge nicht anwendbar auf
+Rechte, die durch dieses Gesetz geschaffen werden.
+
+7
+8
 
 Eingefügt durch Anhang Ziff. 3 des BG vom 19. Dez. 2003 über die elektronische
 Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03).
+Aufgehoben durch Anhang Ziff. 20 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
 5
 
@@ -342,21 +348,16 @@ Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03).
 
 Urheberrecht
 
-2 Soweit
-
-nichts anderes vereinbart ist, sind diese Verträge nicht anwendbar auf
-Rechte, die durch dieses Gesetz geschaffen werden.
-
 3. Abschnitt: Referendum und Inkrafttreten
 Art. 21
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Es tritt gleichzeitig mit dem Urheberrechtsgesetz vom 9. Oktober 19927 in Kraft.
+2 Es tritt gleichzeitig mit dem Urheberrechtsgesetz vom 9. Oktober 19929 in Kraft.
 
-Datum des Inkrafttretens:8 1. Juli 1993
+Datum des Inkrafttretens:10 1. Juli 1993
 Art. 17: 1. Januar 1994
 
-7
-8
+9
+10
 
 6
 
