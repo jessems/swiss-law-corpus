@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 10.01"
 title: "Règlement d'application de la loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité"
 lang: "fr"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/170282/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/170284/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30928"
 format: "pdf"
 ---
@@ -13,6 +13,7 @@ Règlement d'application de la loi sur les
 prestations fédérales complémentaires à
 l'assurance-vieillesse et survivants et à
 l'assurance-invalidité
+(RPFC)
 
 J 7 10.01
 
@@ -23,19 +24,19 @@ du 23 décembre 1998
 Le CONSEIL D'ETAT de la République et canton de Genève,
 vu l'article 2, alinéa 2, lettre a, de la loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 14 octobre 1965, (ci-après :
 loi);(2)
-vu l'ordonnance 03 concernant les adaptations dans le régime des prestations complémentaires à l'AVS/AI arrêtée par le Conseil fédéral, (2)
+vu l'ordonnance 07 concernant les adaptations dans le régime des prestations complémentaires à l'AVS/AI, du 22 septembre 2006, (6)
 arrête :
 
 Chapitre I Bases de calcul cantonales
 Art. 1 (4)
-Art. 2 (3) Besoins vitaux
-Dès le 1 er janvier 2005, les montants destinés à la couverture des besoins vitaux se montent à :
-a) 17 640 F pour les personnes seules;
-b) 26 460 F pour les couples;
-c) 9 225 F pour les orphelins;
-d) 9 225 F pour le 1 er et 2 e enfant donnant droit à une rente pour enfant de l'assurance-vieillesse ou de l'assurance-invalidité;
-e) 6 150 F pour le 3 e et 4 e enfant ou orphelin;
-f) 3 075 F à partir du 5 e enfant ou orphelin et pour les suivants.
+Art. 2 (6) Besoins vitaux
+Dès le 1 er janvier 2007, les montants destinés à la couverture des besoins vitaux se montent à :
+a) 18 140 F pour les personnes seules;
+b) 27 210 F pour les couples;
+c) 9 480 F pour les orphelins;
+d) 9 480 F pour le 1 er et 2 e enfant donnant droit à une rente pour enfant de l'assurance-vieillesse ou de l'assurance-invalidité;
+e) 6 320 F pour le 3 e et 4 e enfant ou orphelin;
+f) 3 160 F à partir du 5 e enfant ou orphelin et pour les suivants.
 Art. 3 Dépense pour loyer
 1 La dépense maximale pour frais de loyer est fixée à 13 200 F par an pour les personnes seules et à 15 000 F par an pour les couples et les personnes qui ont des enfants ayant ou
 donnant droit à une rente.(1)
@@ -43,9 +44,10 @@ donnant droit à une rente.(1)
 Art. 4 Séjour dans un home ou dans un établissement médico-social
 1 Les frais de séjour dans un home ou dans un établissement médico-social pour personnes âgées ou pour invalides sont pris en compte jusqu'à concurrence du prix maximum admis
 par l'office cantonal des personnes âgées (ci-après : office).
-2 La prestation versée pour une personne séjournant dans un home ou dans un établissement médico-social ne peut dépasser, par année, 30 900 F. (3)
+2 La prestation versée pour une personne séjournant dans un home ou dans un établissement médico-social ne peut dépasser, par année, 31 740 F. (6)
 3 Le montant laissé à disposition des personnes séjournant dans un home ou dans un établissement médico-social pour leurs dépenses personnelles s'élève à 3 600 F par an pour les
-personnes âgées et à 4 800 F par an pour les invalides. Toutefois, son versement est suspendu lorsque le pensionnaire dispose d'un montant capitalisé supérieur à 1 200 F.
+personnes âgées et à 4 800 F par an pour les invalides. Toutefois, son versement est suspendu lorsque le pensionnaire dispose d'un montant capitalisé supérieur à 1 200 F (personnes
+âgées) et 1 600 F (personnes invalides). (6)
 4 Les alinéas 1, 2 et 3 s'appliquent également dans le cas d'un séjour de longue durée dans un hôpital.
 Art. 5 Franchise pour les immeubles
 Si le bénéficiaire de prestations complémentaires ou une autre personne comprise dans le calcul de prestations complémentaires est propriétaire d'un immeuble qui sert d'habitation à
@@ -61,8 +63,8 @@ Art. 7 Demande
 1 La demande de prestations doit être faite au moyen d'une formule officielle à disposition à l'office.
 2 La demande déposée au titre de la loi sur les prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 25 octobre 1968, tient lieu
 de demande pour les prestations complémentaires fédérales.
-3 L'ayant droit, son représentant légal, son conjoint, ses parents ou grands-parents, ses enfants ou petits-enfants, ses frères et soeurs, ainsi que le tiers ou l'autorité qui s'occupe des
-affaires de l'ayant droit, sont compétents pour faire la demande. Ils doivent la signer.
+3 L'ayant droit, son représentant légal, son conjoint ou son partenaire enregistré, ses parents ou grands-parents, ses enfants ou petits-enfants, ses frères et soeurs, ainsi que le tiers ou
+l'autorité qui s'occupe des affaires de l'ayant droit, sont compétents pour faire la demande. Ils doivent la signer.(5)
 4 L'intéressé qui déclare à l'office un fait de nature à entraîner le versement de prestations de la loi qui est à la base du présent règlement est dispensé de présenter une nouvelle
 demande, s'il s'agit :
 a) d'un bénéficiaire de la loi sur les prestations complémentaires cantonales;
@@ -86,10 +88,10 @@ la partie générale du droit des assurances sociales, du 11 septembre 2002.
 2 Il fixe l'étendue de l'obligation de restituer par décision.
 3 Dans sa décision en restitution, l'office indique la possibilité d'une demande de remise.
 4 Lorsqu'il est manifeste que les conditions d'une remise sont réunies, l'office décide, dans sa décision, de renoncer à la restitution.
+
 Art. 12A(4) Remise
 1 La restitution entière ou partielle des prestations allouées indûment, mais reçues de bonne foi, ne peut être exigée si l'intéressé se trouve dans une situation difficile.
 2 La demande de remise doit être présentée par écrit. Elle doit être motivée, accompagnée des pièces utiles et déposée au plus tard 30 jours à compter de l'entrée en force de la
-
 décision en restitution.
 3 La remise fait l'objet d'une décision.
 Art. 12B(4) Situation difficile
@@ -155,6 +157,12 @@ survivants et à l’assurance-invalidité
 01.01.2005
 01.04.2005
 
+01.11.2006
+29.11.2006
+
+01.01.2007
+01.01.2007
+
 Modifications :
 1. n.t. : 2, 3/1, 4/2, 11
 2. n. : 2°cons.; n.t. : 1°cons., 2, 4/2
@@ -162,9 +170,9 @@ Modifications :
 4. n. : 12A-B, (d. : chap. III
 n.t. : chap. II, 7/5, 12;
 a. : 1, 9
+5. n.t. : 7/3
+6. n.t. : 2°cons., 2, 4/2, 4/3
 
 chap. IV) chap. III, (d. : 13-14
 
-17-18) 13-16,
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+17-18) 13-16;
