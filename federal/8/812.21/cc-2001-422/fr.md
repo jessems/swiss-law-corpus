@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Loi fédérale du 15 décembre 2000 sur les médicaments et les dispositifs médicaux (Loi sur les produits thérapeutiques, LPTh)"
 short: "LPTh"
 lang: "fr"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20040201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20040201-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les médicaments et les dispositifs médicaux
 812.21
 
 (Loi sur les produits thérapeutiques, LPTh)
-du 15 décembre 2000 (Etat le 20 janvier 2004)
+du 15 décembre 2000 (Etat le 27 décembre 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 95, al. 1, et 118, al. 2, de la Constitution1,
@@ -64,7 +64,8 @@ la recherche et le développement dans le domaine pharmaceutique se déroulent d
 
 c.
 
-les acteurs en concurrence sur le marché répondent aux mêmes exigences légales de sécurité et de qualité.
+les acteurs en concurrence sur le marché répondent aux mêmes exigences
+légales de sécurité et de qualité.
 
 RO 2001 2790
 1
@@ -92,8 +93,7 @@ marché;
 
 b.
 
-aux stupéfiants visés par la loi du 3 octobre 1951 sur les stupéfiants3
-lorsqu’ils sont utilisés comme produits thérapeutiques;
+aux stupéfiants visés par la loi du 3 octobre 1951 sur les stupéfiants3 lorsqu’ils sont utilisés comme produits thérapeutiques;
 
 c.
 
@@ -264,41 +264,43 @@ marché sont réservés.
 a.
 
 les médicaments qui sont préparés sur ordonnance médicale par une officine
-publique ou une pharmacie d’hôpital ou, sur mandat de celles-ci, par un autre établissement titulaire d’une autorisation de fabrication, et qui sont destinés à une personne ou à un cercle de personnes déterminés ou à un animal
-ou à un cheptel déterminé (formule magistrale);
+publique ou une pharmacie d’hôpital ou, sur mandat de celles-ci, par un
+autre établissement titulaire d’une autorisation de fabrication, et qui sont
+destinés à une personne ou à un cercle de personnes déterminés ou à un animal ou à un cheptel déterminé (formule magistrale);
 
 b.
 
-les médicaments qui sont préparés en petites quantités par une officine publique, par une pharmacie d’hôpital, par une droguerie ou par un autre établissement titulaire d’une autorisation de fabrication, conformément à une monographie spéciale de la Pharmacopée ou encore d’une autre pharmacopée
-ou d’un formularium reconnus par l’institut, et qui sont destinés à être remis
-aux clients de l’établissement (formule officinale);
+les médicaments qui sont préparés en petites quantités par une officine publique, par une pharmacie d’hôpital, par une droguerie ou par un autre établissement titulaire d’une autorisation de fabrication, conformément à une
+monographie spéciale de la Pharmacopée ou encore d’une autre pharmacopée ou d’un formularium reconnus par l’institut, et qui sont destinés à être
+remis aux clients de l’établissement (formule officinale);
 
 c.
 
 les médicaments qui sont préparés en petites quantités par une officine publique, par une pharmacie d’hôpital, par une droguerie ou par un autre établissement titulaire d’une autorisation de fabrication, d’après une formule propre à l’établissement, dans les limites du droit de remise de la personne
 responsable de la fabrication (art. 25), et qui sont destinés à être remis aux
 clients de l’établissement; le détenteur de la formule peut charger un autre
-établissement titulaire d’une autorisation de fabrication de fabriquer les médicaments destinés à ses propres clients;
+établissement titulaire d’une autorisation de fabrication de fabriquer les
+médicaments destinés à ses propres clients;
+
+Médicaments et les dispositifs médicaux
 
 d.
 
 les médicaments qui sont destinés à des essais cliniques;
 
-Médicaments et les dispositifs médicaux
-
 e.
 
-812.21
-
 les médicaments qui ne peuvent être standardisés.
+
+812.21
 
 3 Le Conseil fédéral peut prévoir le régime de l’autorisation de mise sur le marché
 
 pour le procédé d’obtention ou de fabrication des médicaments qui ne peuvent être
 standardisés.
-4 L’institut peut autoriser, pour une durée limitée, la distribution ou la remise de mé-
+4 L’institut peut autoriser, pour une durée limitée, la distribution ou la remise de
 
-dicaments contre des maladies mortelles qui ne sont pas autorisés à être mis sur le
+médicaments contre des maladies mortelles qui ne sont pas autorisés à être mis sur le
 marché si une telle autorisation est compatible avec la protection de la santé, qu’une
 grande utilité thérapeutique est attendue de l’administration de ces médicaments et
 qu’il n’existe pas de médicament équivalent.
@@ -365,19 +367,19 @@ h.
 
 les résultats des essais cliniques.
 
-2 Le Conseil fédéral:
-
-a.
-
-fixe, compte tenu des directives et des normes reconnues sur le plan international, les exigences auxquelles doivent satisfaire l’organisation, le déroule-
-
 5
 
 812.21
 
 Substances thérapeutiques
 
-ment et l’enregistrement des essais pharmacologiques et toxicologiques visés à l’al. 1, let. g, et arrête des dispositions sur la procédure de contrôle;
+2 Le Conseil fédéral:
+
+a.
+
+fixe, compte tenu des directives et des normes reconnues sur le plan international, les exigences auxquelles doivent satisfaire l’organisation, le déroulement et l’enregistrement des essais pharmacologiques et toxicologiques
+visés à l’al. 1, let. g, et arrête des dispositions sur la procédure de contrôle;
+
 b.
 
 détermine les langues dans lesquelles doivent être rédigés l’étiquetage et
@@ -421,8 +423,9 @@ Procédures simplifiées d’autorisation de mise sur le marché
 
 1 L’institut prévoit des procédures simplifiées d’autorisation de mise sur le marché
 
-pour certains médicaments, lorsque cela est compatible avec les exigences en matière de qualité, de sécurité et d’efficacité, et qu’aucun intérêt de la Suisse ni aucun
-engagement international ne s’y opposent. Cette règle vaut notamment pour:
+pour certains médicaments, lorsque cela est compatible avec les exigences en
+matière de qualité, de sécurité et d’efficacité, et qu’aucun intérêt de la Suisse ni
+aucun engagement international ne s’y opposent. Cette règle vaut notamment pour:
 
 6
 
@@ -442,14 +445,14 @@ de fabrication, d’après une formule propre à l’établissement (spécialit�
 comptoir), conformément à la Pharmacopée ou encore à une autre pharmacopée ou à un formularium reconnus par l’institut, et qui sont remis aux
 clients de l’établissement;
 
+Médicaments et les dispositifs médicaux
+
+812.21
+
 d.
 
 les médicaments qui sont fabriqués par une pharmacie d’hôpital et qui sont
 destinés aux besoins hospitaliers;
-
-Médicaments et les dispositifs médicaux
-
-812.21
 
 e.
 
@@ -478,9 +481,11 @@ celles concernant l’étiquetage et l’information mentionnées à l’art. 11
 
 b.
 
-si cet autre responsable de la mise sur le marché d’un médicament est en mesure de garantir de façon durable que tous les médicaments dont il assure la
-distribution et pour lesquels il a obtenu une autorisation de mise sur le marché remplissent les mêmes exigences de sécurité et de qualité que ceux du
-premier requérant.
+si cet autre responsable de la mise sur le marché d’un médicament est en
+mesure de garantir de façon durable que tous les médicaments dont il assure
+la distribution et pour lesquels il a obtenu une autorisation de mise sur le
+marché remplissent les mêmes exigences de sécurité et de qualité que ceux
+du premier requérant.
 
 3 Un médicament ne peut être autorisé au sens de l’al. 2 tant que le médicament qui
 
@@ -571,9 +576,10 @@ les organisations internationales.
 
 4 L’entreposage dans un entrepôt douanier est assimilé à une importation.
 5 Le Conseil fédéral peut édicter des dispositions spéciales sur le transit.
-6 Si un autre Etat exige des certificats d’exportation et des attestations pour les médicaments à importer, l’institut peut délivrer ces pièces aux personnes autorisées à
-exporter.
+6 Si un autre Etat exige des certificats d’exportation et des attestations pour les
 
+médicaments à importer, l’institut peut délivrer ces pièces aux personnes autorisées
+à exporter.
 Art. 19
 
 Conditions de délivrance de l’autorisation
@@ -630,9 +636,9 @@ b.
 restreindre ou interdire l’importation de médicaments s’il ressort des circonstances qu’ils pourraient être destinés à des fins illégales ou à un usage
 abusif.
 
-4 L’institut établit une liste des médicaments dont l’importation est restreinte ou in-
+4 L’institut établit une liste des médicaments dont l’importation est restreinte ou
 
-terdite.
+interdite.
 Art. 21
 
 Restrictions à l’exportation et au commerce à l’étranger
@@ -652,12 +658,12 @@ s’il ressort des circonstances qu’ils pourraient être destinés à des fins
 
 sur le marché n’est pas autorisée en Suisse ou dans le pays de destination soit, dans
 les cas d’espèce, interdite par l’institut ou soumise à restrictions.
-3 L’institut établit une liste des médicaments dont l’exportation est restreinte ou in-
+3 L’institut établit une liste des médicaments dont l’exportation est restreinte ou
 
-terdite.
-4 Il peut, dans les cas d’espèce, autoriser des dérogations aux restrictions ou aux in-
+interdite.
+4 Il peut, dans les cas d’espèce, autoriser des dérogations aux restrictions ou aux
 
-terdictions d’exportation, notamment si l’autorité du pays de destination y consent.
+interdictions d’exportation, notamment si l’autorité du pays de destination y consent.
 
 9
 
@@ -701,8 +707,7 @@ Remise de médicaments soumis à ordonnance
 
 a.
 
-les pharmaciens, sur ordonnance médicale et, dans des cas exceptionnels
-justifiés, sans ordonnance médicale;
+les pharmaciens, sur ordonnance médicale et, dans des cas exceptionnels justifiés, sans ordonnance médicale;
 
 b.
 
@@ -766,8 +771,9 @@ territoire cantonal. Le Conseil fédéral détermine les conditions auxquelles c
 est accordé.
 5 Sous réserves des al. 2 et 3, les cantons peuvent accorder à des personnes ayant une
 
-formation reconnue sur le plan cantonal le droit de remettre certains groupes de médicaments, tels que les médicaments de la médecine complémentaire. L’institut doit
-en être informé.
+formation reconnue sur le plan cantonal le droit de remettre certains groupes de
+médicaments, tels que les médicaments de la médecine complémentaire. L’institut
+doit en être informé.
 Art. 26
 
 Principe de la prescription et de la remise
@@ -835,9 +841,9 @@ Art. 29
 
 Exigences en matière de commerce de gros
 
-1 Quiconque fait le commerce de gros de médicaments doit respecter les règles re-
+1 Quiconque fait le commerce de gros de médicaments doit respecter les règles
 
-connues des Bonnes pratiques du commerce de gros.
+reconnues des Bonnes pratiques du commerce de gros.
 2 Le Conseil fédéral précise les règles reconnues des Bonnes pratiques du commerce
 
 de gros. Ce faisant, il tient compte des normes et des directives reconnues sur le plan
@@ -872,7 +878,9 @@ b.
 
 la publicité destinée au public pour les médicaments non soumis à ordonnance.
 
-2 Le Conseil fédéral fixe les conditions auxquelles des comparaisons de prix de médicaments soumis à ordonnance peuvent être publiées.
+2 Le Conseil fédéral fixe les conditions auxquelles des comparaisons de prix de
+
+médicaments soumis à ordonnance peuvent être publiées.
 3 Il peut, pour protéger la santé et empêcher la tromperie, restreindre ou interdire la
 
 publicité de certains médicaments ou groupes de médicaments et édicter des prescriptions concernant la publicité transfrontière.
@@ -987,9 +995,9 @@ Autorisation d’importer à l’unité
 1 Toute importation de sang et de produits sanguins est soumise à autorisation.
 
 L’entreposage dans un entrepôt douanier est assimilé à une importation.
-2 Le Conseil fédéral peut prévoir des dérogations à l’obligation de posséder une au-
+2 Le Conseil fédéral peut prévoir des dérogations à l’obligation de posséder une
 
-torisation d’importer si tout danger pour des personnes est exclu.
+autorisation d’importer si tout danger pour des personnes est exclu.
 Art. 36
 
 Aptitude à donner son sang
@@ -1169,10 +1177,10 @@ connaît l’animal ou le cheptel.
 2 Si le médicament est destiné à des animaux de rente, le prescripteur doit aussi con-
 
 naître l’état de santé des animaux.
-3 Le Conseil fédéral peut interdire pour les animaux de rente la prescription et la re-
+3 Le Conseil fédéral peut interdire pour les animaux de rente la prescription et la
 
-mise des médicaments qui sont préparés d’après une formule magistrale (art. 9, al. 2,
-let. a).
+remise des médicaments qui sont préparés d’après une formule magistrale (art. 9,
+al. 2, let. a).
 Art. 43
 
 Obligation de tenir un registre
@@ -1238,9 +1246,10 @@ Procédure d’évaluation de la conformité
 1 Quiconque met un dispositif médical sur le marché doit pouvoir prouver qu’il a été
 
 soumis aux procédures d’évaluation de la conformité prescrites.
-2 Le Conseil fédéral règle les procédures d’évaluation de la conformité. Il fixe no-
+2 Le
 
-tamment:
+Conseil fédéral règle les procédures d’évaluation de la conformité. Il fixe
+notamment:
 a.
 
 les types de procédure;
@@ -1318,9 +1327,9 @@ Art. 49
 
 Obligation d’assurer la maintenance
 
-1 Quiconque utilise un dispositif médical à titre professionnel ou l’applique sur au-
+1 Quiconque utilise un dispositif médical à titre professionnel ou l’applique sur
 
-trui est tenu de prendre toutes les mesures d’entretien qui sont nécessaires pour
+autrui est tenu de prendre toutes les mesures d’entretien qui sont nécessaires pour
 maintenir les performances et la sécurité du dispositif médical.
 2 Le Conseil fédéral peut:
 
@@ -1391,11 +1400,10 @@ Principe
 1 Tout essai clinique de produits thérapeutiques sur l’être humain doit se dérouler
 
 conformément aux règles reconnues des Bonnes pratiques des essais cliniques.
-2 Le Conseil fédéral précise les règles des Bonnes pratiques des essais cliniques re-
+2 Le Conseil fédéral précise les règles des Bonnes pratiques des essais cliniques
 
-connues. Il fixe notamment les obligations auxquelles l’investigateur et le promoteur
-sont soumis et arrête des dispositions sur la procédure de contrôle. Ce faisant, il tient
-compte des normes et des directives reconnues sur le plan international.
+reconnues. Il fixe notamment les obligations auxquelles l’investigateur et le promoteur sont soumis et arrête des dispositions sur la procédure de contrôle. Ce faisant, il
+tient compte des normes et des directives reconnues sur le plan international.
 Art. 54
 
 Conditions et obligation d’annoncer
@@ -1414,16 +1422,18 @@ que les sujets de recherche aient donné leur consentement libre, exprès et
 6. leur liberté de retirer leur consentement à tout moment sans préjudice
 pour leur prise en charge thérapeutique;
 
+19
+
+812.21
+
+Substances thérapeutiques
+
 b.
 
 qu’une compensation pleine et entière des dommages subis dans le cadre de
 l’essai soit garantie aux sujets de recherche;
-19
 
-812.21
 c.
-
-Substances thérapeutiques
 
 que la commission d’éthique compétente ait donné un avis favorable.
 
@@ -1485,27 +1495,30 @@ discernement auraient refusé de participer aux essais.
 
 sujets de recherche peuvent être effectués sur des personnes mineures, interdites ou
 incapables de discernement si, en sus des conditions énoncées à l’al. 1:
-a.
 
 6
 
 20
 
-ces essais permettent d’escompter l’acquisition de connaissances importantes sur l’état des sujets de recherche, leur maladie ou leurs souffrances, en
-vue d’obtenir, à terme, un bénéfice pour eux-mêmes, pour d’autres personRectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051].
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
 
 Médicaments et les dispositifs médicaux
 
 812.21
 
-nes de la même classe d’âges ou pour les personnes atteintes de la même
-maladie ou présentant les mêmes caractéristiques;
-b.
+a.
 
-Art. 56
+ces essais permettent d’escompter l’acquisition de connaissances importantes sur l’état des sujets de recherche, leur maladie ou leurs souffrances, en
+vue d’obtenir, à terme, un bénéfice pour eux-mêmes, pour d’autres personnes de la même classe d’âges ou pour les personnes atteintes de la même
+maladie ou présentant les mêmes caractéristiques;
+
+b.
 
 les risques et les désagréments que doivent subir les sujets de recherche sont
 minimes.
+
+Art. 56
+
 Essais cliniques en situation d’urgence médicale
 
 Exceptionnellement, des essais cliniques peuvent être effectués en situation d’urgence médicale:
@@ -1574,17 +1587,18 @@ cation, la distribution et la remise des produits thérapeutiques ainsi que la p
 2 L’institut vérifie les produits thérapeutiques mis sur le marché. Il vérifie que les
 
 médicaments sont conformes à l’autorisation de mise sur le marché et que les dispositifs médicaux satisfont aux exigences légales.
-3 L’institut est chargé de surveiller la sécurité des produits thérapeutiques. A cet ef-
+3 L’institut est chargé de surveiller la sécurité des produits thérapeutiques. A cet
 
-fet, il procède notamment à la collecte des annonces visées à l’art. 597 et à leur évaluation, et prend les mesures administratives nécessaires.
+effet, il procède notamment à la collecte des annonces visées à l’art. 597 et à leur
+évaluation, et prend les mesures administratives nécessaires.
 4 L’institut et les cantons peuvent prélever gratuitement les échantillons nécessaires
 
 à cet effet, exiger les renseignements et les documents indispensables et demander
 tout autre soutien.
 5 Les cantons signalent à l’institut tout événement, toute constatation ou contestation
 
-résultant de l’application de l’al. 1. L’institut prend les mesures administratives nécessaires. Les cantons peuvent aussi prendre les mesures administratives nécessaires
-en cas de menace grave et immédiate pour la santé.
+résultant de l’application de l’al. 1. L’institut prend les mesures administratives
+nécessaires. Les cantons peuvent aussi prendre les mesures administratives nécessaires en cas de menace grave et immédiate pour la santé.
 Art. 59
 
 Obligation d’annoncer, système de notification et droit d’annoncer
@@ -1619,7 +1633,7 @@ incidents qui leur sont imputables.
 
 22
 
-Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051].
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
 
 Médicaments et les dispositifs médicaux
 
@@ -1746,7 +1760,9 @@ Emoluments
 Art. 65
 1 L’institut et les autres autorités chargées de l’exécution de la présente loi perçoi-
 
-vent des émoluments pour les autorisations qu’ils délivrent, les contrôles qu’ils effectuent et les prestations de service qu’ils fournissent. En outre, l’institut peut percevoir des émoluments pour la réception des annonces.
+vent des émoluments pour les autorisations qu’ils délivrent, les contrôles qu’ils
+effectuent et les prestations de service qu’ils fournissent. En outre, l’institut peut
+percevoir des émoluments pour la réception des annonces.
 2 L’institut peut percevoir un émolument sur les médicaments prêts à l’emploi ven-
 
 dus en Suisse pour surveiller leur commerce.
@@ -1762,7 +1778,8 @@ Médicaments et les dispositifs médicaux
 
 4 L’institut fixe le montant des émoluments visés aux al. 2 et 3 de façon qu’ils cou-
 
-vrent aussi les frais que lui occasionnent l’élaboration de normes de qualité des médicaments, la surveillance du marché de ceux-ci, l’information de la population à
+vrent aussi les frais que lui occasionnent l’élaboration de normes de qualité des
+médicaments, la surveillance du marché de ceux-ci, l’information de la population à
 leur propos et les mesures à prendre contre leur usage abusif ou incorrect.
 5 Il fixe le montant de ses émoluments de façon qu’ils remplissent les conditions du
 
@@ -1838,8 +1855,9 @@ Information du public
 1 L’institut veille à ce que le public soit informé des événements particuliers en rela-
 
 tion avec les produits thérapeutiques présentant un danger pour la santé, et à ce que
-des recommandations sur le comportement à adopter soient émises. Il publie les informations d’intérêt général en rapport avec les produits thérapeutiques, notamment
-les décisions d’autorisation de mise sur le marché et de révocation ainsi que les modifications d’informations destinées aux professionnels et aux patients.
+des recommandations sur le comportement à adopter soient émises. Il publie les
+informations d’intérêt général en rapport avec les produits thérapeutiques, notamment les décisions d’autorisation de mise sur le marché et de révocation ainsi que les
+modifications d’informations destinées aux professionnels et aux patients.
 2 Les
 
 services compétents de la Confédération peuvent informer le public sur
@@ -1924,10 +1942,10 @@ l’organe de révision.
 
 2 Le Conseil fédéral nomme les membres du conseil de l’institut et son président.
 
-Les cantons peuvent proposer la nomination de trois membres au plus. L’art. 6a, al.
-1 à 5, de la loi du 24 mars 2000 sur le personnel de la Confédération8 s’applique par
-analogie aux honoraires et aux autres conditions contractuelles convenues avec les
-membres du conseil de l’institut.9
+Les cantons peuvent proposer la nomination de trois membres au plus. L’art. 6a,
+al. 1 à 5, de la loi du 24 mars 2000 sur le personnel de la Confédération8 s’applique
+par analogie aux honoraires et aux autres conditions contractuelles convenues avec
+les membres du conseil de l’institut.9
 3 Le Conseil fédéral nomme le directeur après avoir entendu le conseil de l’institut et
 désigne l’organe de révision.
 
@@ -1986,8 +2004,8 @@ RS 172.220.1
 Phrase introduite par le ch. I 4 de la LF du 20 juin 2003 sur la rémunération et sur
 d’autres conditions contractuelles convenues avec les cadres du plus haut niveau
 hiérarchique et les membres des organes dirigeants des entreprises et établissements de la
-Confédération, en vigueur depuis le 1er fév. 2004 (RO 2004 297 300; FF 2002 6972
-6990).
+Confédération, en vigueur depuis le 1er fév. 2004 (RO 2004 297 300;
+FF 2002 6972 6990).
 
 27
 
@@ -2071,8 +2089,8 @@ RS 172.220.1
 Phrase introduite par le ch. I 4 de la LF du 20 juin 2003 sur la rémunération et sur
 d’autres conditions contractuelles convenues avec les cadres du plus haut niveau
 hiérarchique et les membres des organes dirigeants des entreprises et établissements de la
-Confédération, en vigueur depuis le 1er fév. 2004 (RO 2004 297 300; FF 2002 6972
-6990).
+Confédération, en vigueur depuis le 1er fév. 2004 (RO 2004 297 300;
+FF 2002 6972 6990).
 
 Médicaments et les dispositifs médicaux
 
@@ -2198,40 +2216,45 @@ Procédure administrative et voies de droit
 
 Art. 84
 
-Procédure fédérale
+...14
 
 1 A moins que la présente loi n’en dispose autrement, la procédure administrative et
 
-les voies de droit sont régies par la loi fédérale du 20 décembre 1968 sur la procédure administrative14 et par la loi fédérale du 16 décembre 1943 d’organisation judiciaire15.
-2 L’institut est habilité à utiliser les voies de recours du droit cantonal et du droit fé-
+les voies de droit sont régies par la loi fédérale du 20 décembre 1968 sur la procédure administrative15, par la loi du 17 juin 2005 sur le Tribunal administratif fédéral16 et par la loi du 17 juin 2005 sur le Tribunal fédéral17.18
+2 L’institut est habilité à utiliser les voies de recours du droit cantonal et du droit
 
-déral contre les décisions rendues par les autorités cantonales en application de la
-présente loi et de ses dispositions d’exécution.
-Art. 85
-
-Commission de recours en matière de produits thérapeutiques
-
-1 Un recours peut être formé auprès de la commission de recours en matière de pro-
-
-duits thérapeutiques contre les décisions rendues par l’institut ou par d’autres autorités fédérales en application de la présente loi et de ses dispositions d’exécution.
-2 Le Conseil fédéral nomme les membres de la commission de recours en matière de
-
-produits thérapeutiques. Il veille à ce qu’elle soit composée de manière appropriée
-de juristes et de spécialistes des produits thérapeutiques.
+fédéral contre les décisions rendues par les autorités cantonales et le Tribunal administratif fédéral en application de la présente loi et de ses dispositions d’exécution.19
+Art. 8520
 
 14
 15
+16
+17
+18
+19
+
+20
 
 30
 
+Abrogé par le ch. 89 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 RS 172.021
+RS 173.32
 RS 173.110
+Nouvelle teneur selon le ch. 89 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. I 12 de l’O de l’Ass. féd. du 20 déc. 2006 concernant
+l’adaptation d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi
+sur le Tribunal administratif fédéral (RO 2006 5599; FF 2006 7351).
+Abrogé par le ch. 89 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 
 Médicaments et les dispositifs médicaux
 
 Chapitre 8
 
-Dispositions pénales
+Dispositions pénales21
 
 Art. 86
 
@@ -2241,8 +2264,8 @@ Délits
 
 1 Est passible de l’emprisonnement ou d’une amende de 200 000 francs au plus, à
 
-moins qu’il n’ait commis une infraction plus grave au sens du code pénal16 ou de la
-loi du 3 octobre 1951 sur les stupéfiants17, quiconque met intentionnellement en
+moins qu’il n’ait commis une infraction plus grave au sens du code pénal22 ou de la
+loi du 3 octobre 1951 sur les stupéfiants23, quiconque met intentionnellement en
 danger la santé d’êtres humains du fait qu’il:
 a.
 
@@ -2257,7 +2280,7 @@ d’autres dispositions de la présente loi;
 
 c.
 
-remet des produits thérapeutiques18 sans y être habilité;
+remet des produits thérapeutiques24 sans y être habilité;
 
 d.
 
@@ -2287,13 +2310,15 @@ Art. 87
 
 Contraventions
 
-1 Est passible des arrêts ou d’une amende de 50 000 francs au plus, quiconque, in-
+1 Est passible des arrêts ou d’une amende de 50 000 francs au plus, quiconque,
 
-tentionnellement:
+intentionnellement:
 
-16
-17
-18
+21
+
+22
+23
+24
 
 a.
 
@@ -2307,15 +2332,12 @@ contrevient aux dispositions sur la publicité pour les médicaments;
 c.
 
 contrevient à l’obligation d’annoncer;
-
-d.
-
-contrevient à l’obligation d’étiqueter, de tenir un registre, d’archiver ou de
-collaborer;
-
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
 RS 311.0
 RS 812.121
-Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051].
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
 
 31
 
@@ -2323,10 +2345,15 @@ Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1
 
 Substances thérapeutiques
 
+d.
+
+contrevient à l’obligation d’étiqueter, de tenir un registre, d’archiver ou de
+collaborer;
+
 e.
 
-enfreint l’obligation de garder le secret, à moins qu’il y ait infraction aux art.
-162, 320 ou 321 du code pénal19;
+enfreint l’obligation de garder le secret, à moins qu’il y ait infraction aux
+art. 162, 320 ou 321 du code pénal25;
 
 f.
 
@@ -2349,7 +2376,7 @@ Art. 88
 
 Application d’autres dispositions pénales
 
-Les dispositions pénales de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce20 s’appliquent aux faux, aux constatations fausses, à l’obtention
+Les dispositions pénales de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce26 s’appliquent aux faux, aux constatations fausses, à l’obtention
 frauduleuse de constatations fausses, à l’utilisation d’attestations fausses ou inexactes, à l’établissement non autorisé de déclarations de conformité, à l’apposition et à
 l’utilisation non autorisées de signes de conformité ainsi qu’aux avantages patrimoniaux acquis de façon illicite au sens des art. 23 à 29 de ladite loi.
 Art. 89
@@ -2357,7 +2384,7 @@ Art. 89
 Droit pénal administratif
 
 Les art. 6 et 7 (infractions commises dans une entreprise) de la loi fédérale du
-22 mars 1974 sur le droit pénal administratif21 s’appliquent également à la poursuite
+22 mars 1974 sur le droit pénal administratif27 s’appliquent également à la poursuite
 pénale cantonale.
 Art. 90
 
@@ -2366,15 +2393,15 @@ Poursuite pénale
 1 La poursuite pénale dans le domaine d’exécution de la Confédération est assurée
 
 par l’institut, conformément aux dispositions de la loi fédérale du 22 mars 1974 sur
-le droit pénal administratif22.
+le droit pénal administratif28.
 2 La poursuite pénale dans le domaine d’exécution des cantons relève de la compé-
 
 tence de ceux-ci.
 
-19
-20
-21
-22
+25
+26
+27
+28
 
 32
 
@@ -2410,9 +2437,9 @@ Art. 92
 
 Droit transitoire concernant le personnel
 
-1 Le Conseil fédéral nomme le premier directeur de l’institut sur proposition du Dé-
+1 Le Conseil fédéral nomme le premier directeur de l’institut sur proposition du
 
-partement fédéral de l’intérieur.
+Département fédéral de l’intérieur.
 2 Le Département fédéral de l’intérieur procède à la première nomination des autres
 
 membres de la direction. Leur nomination sera confirmée par le conseil de l’institut
@@ -2437,9 +2464,9 @@ Procédures pendantes
 l’Office fédéral de la santé publique, l’Office vétérinaire fédéral, l’Office intercantonal de contrôle des médicaments, les organes de l’Union intercantonale de contrôle
 des médicaments ainsi que devant les autorités cantonales administratives de première instance sont menées à chef conformément à la présente loi et par les autorités
 qu’elle désigne.
-2 Les actes de procédure des autorités qui étaient compétentes avant l’entrée en vi-
+2 Les actes de procédure des autorités qui étaient compétentes avant l’entrée en
 
-gueur de la présente loi restent valables pour autant qu’ils ne soient pas contraires
+vigueur de la présente loi restent valables pour autant qu’ils ne soient pas contraires
 aux dispositions matérielles de celle-ci.
 
 33
@@ -2451,9 +2478,9 @@ Substances thérapeutiques
 
 Dispositions transitoires
 
-1 Les enregistrements de médicaments effectués par l’Office fédéral de la santé pu-
+1 Les enregistrements de médicaments effectués par l’Office fédéral de la santé
 
-blique, par l’Office vétérinaire fédéral et par l’Office intercantonal de contrôle des
+publique, par l’Office vétérinaire fédéral et par l’Office intercantonal de contrôle des
 médicaments sont valables pendant cinq ans au plus à compter de la date de l’entrée
 en vigueur de la présente loi.
 2 Les autorisations cantonales de médicaments sont valables pendant sept ans à
@@ -2484,10 +2511,8 @@ l’entrée en vigueur de la présente loi.
 l’ancien droit sont valables jusqu’à l’expiration de la durée de leur validité ou pendant cinq ans au plus à compter de la date de l’entrée en vigueur de la présente loi.
 6 Les personnes qui ne satisfont pas aux dispositions relatives à la remise de médi-
 
-caments (art. 24 et 25) doivent cesser d’en remettre dans le délai de sept ans à
-compter de la date de l’entrée en vigueur de la présente loi. Le Conseil fédéral peut
-cependant prévoir des dérogations pour les personnes qui apportent la preuve
-qu’elles possèdent une formation appropriée suffisante.
+caments (art. 24 et 25) doivent cesser d’en remettre dans le délai de sept ans à compter de la date de l’entrée en vigueur de la présente loi. Le Conseil fédéral peut cependant prévoir des dérogations pour les personnes qui apportent la preuve qu’elles
+possèdent une formation appropriée suffisante.
 7 Les mesures administratives prises par l’institut et visées à l’art. 66 sont réservées.
 
 34
@@ -2504,10 +2529,10 @@ Art. 96
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:23
+Date de l’entrée en vigueur:29
 art. 71 et 72:
 
-23
+29
 
 1er janv. 2002
 1er oct. 2001
@@ -2524,10 +2549,12 @@ Annexe
 
 Abrogation et modification du droit en vigueur
 I
-La loi du 6 octobre 1989 sur la pharmacopée24 est abrogée.
+La loi du 6 octobre 1989 sur la pharmacopée30 est abrogée.
 II
 Le droit en vigueur est modifié comme suit:
-1. Loi fédérale du 17 mars 1972 encourageant la gymnastique et les sports25
+
+1. Loi fédérale du 17 mars 1972 encourageant la gymnastique et
+les sports31
 Préambule
 ...
 Art. 1, let. h
@@ -2543,9 +2570,8 @@ Art. 11e
 ...
 Art. 11f
 ...
-
-24
-25
+30
+31
 
 36
 
@@ -2556,15 +2582,16 @@ Médicaments et les dispositifs médicaux
 
 812.21
 
-2. Loi fédérale du 21 juin 1991 sur la radio et la télévision26
+2. Loi fédérale du 21 juin 1991 sur la radio et la télévision32
 Préambule
 ...
 Art. 18, al. 5 et 6
 ...
-3. Loi du 3 octobre 1951 sur les stupéfiants27
+
+3. Loi du 3 octobre 1951 sur les stupéfiants33
 Préambule
 ...
-Remplacement d’un terme:28
+Remplacement d’un terme:34
 1 A l’art. 1, al. 4, le terme «Office fédéral de la santé publique» est remplacé par
 
 «Institut suisse des produits thérapeutiques (institut)».
@@ -2580,9 +2607,9 @@ Art. 17, al. 2
 Art. 31, al. 1
 ...
 
-26
-27
-28
+32
+33
+34
 
 RS 784.40. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 812.121. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -2594,12 +2621,13 @@ Dans les textes allemand et italien les 2 alinéas ci-après sont réunis en un 
 
 Substances thérapeutiques
 
-4. Loi du 7 octobre 1983 sur la protection de l’environnement29
+4. Loi du 7 octobre 1983 sur la protection de l’environnement35
 Préambule
 ...
 Art. 44, al. 3
 ...
-5. Loi du 9 octobre 1992 sur les denrées alimentaires30
+
+5. Loi du 9 octobre 1992 sur les denrées alimentaires36
 Préambule
 ...
 Art. 5, phrase introductive
@@ -2608,7 +2636,8 @@ Art. 8, al. 6
 ...
 Art. 36, al. 5
 ...
-6. Loi du 18 décembre 1970 sur les épidémies31
+
+6. Loi du 18 décembre 1970 sur les épidémies37
 Préambule
 ...
 Art. 5, al. 1bis, 1ter et 2
@@ -2616,9 +2645,9 @@ Art. 5, al. 1bis, 1ter et 2
 Art. 30 et 30a
 Abrogés
 
-29
-30
-31
+35
+36
+37
 
 38
 
@@ -2639,8 +2668,9 @@ Abrogée
 
 Art. 38a
 Abrogé
+
 7. Arrêté fédéral du 22 mars 1996 sur le contrôle du sang, des produits
-sanguins et des transplants32
+sanguins et des transplants38
 Titre
 ...
 Préambule
@@ -2658,7 +2688,7 @@ Art. 4
 Chapitre 2 (art. 5 à 16)
 Abrogé
 
-32
+38
 
 RS 818.111. Les modifications mentionnées ci-dessous sont insérées dans ledit arrêté.
 Actuellement "AF sur le contrôle des transplants".
@@ -2666,6 +2696,9 @@ Actuellement "AF sur le contrôle des transplants".
 39
 
 812.21
+
+Substances thérapeutiques
+
 Art. 20, al. 3
 ...
 Art. 21, al. 2
@@ -2687,14 +2720,15 @@ Art. 29
 Art. 32, al. 1, phrase introductive, let. a et b
 ...
 Art. 33, al. 1, let. a à d
-a. ...
+a.
+
+...
+
 b. à d. Abrogées
 Art. 36
 Abrogé
 
 40
-
-Substances thérapeutiques
 
 Médicaments et les dispositifs médicaux
 
@@ -2704,39 +2738,43 @@ Art. 37, al. 3
 ...
 Annexe
 Abrogée
-8. Loi fédérale du 18 mars 1994 sur l’assurance-maladie33
+
+8. Loi fédérale du 18 mars 1994 sur l’assurance-maladie39
 Préambule
 ...
 Art. 83, al. 2
 ...
 Art. 92, let. d
 ...
-9. Loi du 1er juillet 1966 sur les épizooties34
+
+9. Loi du 1er juillet 1966 sur les épizooties40
 Préambule
 ...
 Art. 27, al. 1 et 3
 1 Abrogé
 3 ...
 
-10. Loi fédérale du 5 octobre 1990 sur l’information des consommatrices et
-des consommateurs35
-Préambule
-...
-Art. 2, al. 5
-...
-
-33
-34
-35
+39
+40
 
 RS 832.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 916.40. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 944.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
 41
 
 812.21
 
+Substances thérapeutiques
+
+10. Loi fédérale du 5 octobre 1990 sur l’information des
+consommatrices et des consommateurs41
+Préambule
+...
+Art. 2, al. 5
+...
+
+41
+
 42
 
-Substances thérapeutiques
+RS 944.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
