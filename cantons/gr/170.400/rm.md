@@ -1,246 +1,258 @@
 ---
 jurisdiction: "GR"
 number: "170.400"
-title: "Verordnung über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden"
+title: "Gesetz über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden"
 lang: "rm"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/49931/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49934/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9430"
 format: "pdf"
 ---
 
-170.400 Ordinaziun davart la relaziun da lavur da las collavuraturas e dals collavuraturs dal chantun Grischun
-(ordinaziun dal persunal, OP) 1
-sa basond sin ils art. 15, 17 e 32 CC 2
-relaschada dal cussegl grond ils 27 da settember 1989 3
+170.400 Lescha davart la relaziun da lavur da las collavuraturas e dals collavuraturs dal chantun Grischun
+(lescha dal persunal, LP)
+dals 14 da zercladur 2006
+Il cussegl grond dal chantun Grischun 1 ,
+sa basond sin ils art. 31 e 50 da la constituziun chantunala 2 ,
+suenter avair gì invista da la missiva da la regenza dals 7 da mars 2006 3 ,
+concluda:
 I.
-
-Champ d'applicaziun e noziuns
-
 Art.
 
-1 4
-
-Egualitad da las schlattainas
-
-Las indicaziuns davart las persunas, davart las funcziuns e davart las professiuns en questa ordinaziun sa refereschan a
-domaduas schlattainas, uschenavant ch'i na resulta nagut auter or dal senn da questa ordinaziun.
-Art.
-
-1a 5
-
-Champ d'applicaziun
-
-1 Questa ordinaziun regla la relaziun da lavur dals collavuraturs chantunals. 6
-2 Ella vala plinavant per ils collavuraturs:
-
-a)
-
-da l'institut d'assicuranza sociala dal chantun Grischun;
-
-b)
-
-da las dretgiras chantunalas;
-
-c)
-
-da l'institut d'assicuranza d'edifizis e da la cassa per donns elementars;
-
-d)
-
-7 dal center da furmaziun per la sanadad ed ils fatgs socials.
-
-3 Sch'i na pon vegnir prendidas naginas prescripziuns or da l'ordinaziun u or da sias disposiziuns executivas 8 , valan
-
-cumplementarmain las disposiziuns dal dretg d'obligaziuns 9 .
-Art.
+Disposiziuns generalas
 1
 
+Politica da persunal
+
+1 Il chantun ed ils instituts ch'èn suttamess a questa lescha concepeschan lur politica da persunal uschia, che lur
+
+incumbensas pon vegnir ademplidas da tut temp en moda economica, confurm al temp e cun la qualitad necessaria.
+2 Per quest intent vegnan las collavuraturas ed ils collavuraturs engaschads tant en moda adequata sco er en moda
+
+economicamain e socialmain responsabla; i vegnan prendidas las mesiras necessarias ed adattadas per quest intent.
+Art.
+
 2
 
-Noziuns
+Definiziun legala da la designaziun "chantun"
 
-10 Collavuraturs en plazza cumplaina èn emploiads per almain la mesadad dal temp da lavur normal en ina plazza dal
-
-plan da plazzas.
-11 Collavuraturs en plazza parziala èn emploiads per main che la mesadad dal temp da lavur normal en ina plazza dal
-plan da plazzas.
-2
+La designaziun "chantun" en questa lescha sa referescha a tut las ulteriuras patrunas ed a tut ils ulteriurs patruns tenor
+l'artitgel 3 alinea 2 literas a e b, sch'i na resulta nagut auter or dal senn da questa lescha.
+Art.
 
 3
 
-12 Gidanters èn emploiads per ina lavur en plazza parziala u per ina lavur temporara ordaifer il plan da plazzas.
+Object e champ d'applicaziun
 
-4 Collavuraturs en uffizi accessori lavuran ordaifer l'organisaziun da l'administraziun pli stretga. Els vegnan designads
+1 Questa lescha regla la relaziun da lavur da las collavuraturas e dals collavuraturs chantunals.
+2 Ella vala plinavant per las collavuraturas e per ils collavuraturs:
 
-sco tals da la lescha u da la regenza. Latiers appartegnan spezialmain commembers da cumissiuns, inspecturs, experts,
-cumissaris, cussegliaders ed autras persunas incumbensadas.
-Cumenzament e finiziun da las relaziuns da lavur 13
+a)
 
+dals instituts chantunals autonoms;
+
+b)
+
+da las dretgiras.
+
+3 Las collavuraturas ed ils collavuraturs da la banca chantunala grischuna èn exceptads dal champ d'applicaziun da
+
+questa lescha.
+4 Collavuraturas e collavuraturs en uffizi accessoric lavuran ordaifer l'organisaziun da l'administraziun pli stretga. Ellas ed
+
+els vegnan designads sco talas e sco tals tras la lescha u tras la regenza.
+Art.
+
+4
+
+Dretg subsidiar e dretg divergent
+
+1 Sch'i na po betg vegnir prendida ina prescripziun or da questa lescha u or da sias disposiziuns executivas, valan
+
+cumplementarmain las disposiziuns dal dretg d'obligaziuns.
+2 Per empruvar durant in temp limità novs models da gestiun publica po la regenza divergiar da las disposiziuns da la
+
+lescha dal persunal per singuls posts da servetsch.
 II.
 Art.
 
-3 14
+Cumenzament e finiziun da las relaziuns da lavur
+5
+
+Publicaziun da las plazzas
+
+1 Plazzas libras ston per regla vegnir publitgadas.
+2 La regenza decida, en tge cas ch'i po vegnir renunzià ad ina publicaziun uffiziala.
+
+Art.
+
+6
 
 Natira giuridica e spezia d'engaschament
 
 Las relaziuns da lavur vegnan cumenzadas cun in contract da dretg public.
 Art.
-1
 
-4
-
-Publicaziun da las plazzas
-
-15 Plazzas budgetadas libras vegnan per regla publitgads en il fegl uffizial dal chantun, en la pressa ed en revistas
-
-professiunalas.
-2 La publicaziun sa drizza en general a domaduas schlattainas.
-3 La regenza decida, en tge cas ch'i po vegnir renunzià ad ina publicaziun uffiziala.
-
-Art.
-
-5 16
-
-Art.
-
-6 17
+7
 
 Temp d'emprova
 
-1 Il temp d'emprova per collavuraturs en plazza cumplaina e parziala importa per regla sis mais. En cas d'in champ da
+1 Il temp d'emprova importa per regla sis mais. Tut tenor las pretensiuns po el vegnir reducì a trais mais u auzà a
 
-lavur simpel po l'instanza d'engaschament reducir il temp d'emprova fin a trais mais u en cas da grondas pretensiuns al
-dauzar fin a dudesch mais.
+dudesch mais.
+2 Sche las prestaziuns u sch'il cumportament na persvadan betg, po il temp d'emprova vegnir prolungà a maximalmain
 
-2 Avant la scadenza dal temp d'emprova fa il post da servetsch in rapport per mauns da l'uffizi da persunal e
+dudesch mais.
 
-d'organisaziun. Sche las prestaziuns u sch'il cumportament essenzial per exequir las lavurs na persvadan betg, po la
-l'instanza d'engaschament prolungar il temp d'emprova per maximalmain in onn.
-3 Il temp d'emprova dals gidanters sto vegnir adattà a la durada probabla da la relaziun da lavur.
+3 Sch'i fa da basegn ina scolaziun per exequir ina tscherta lavur, po il temp d'emprova vegnir prolungà fin a la fin da
 
+questa scolaziun.
+4 Per relaziuns da lavur che n'èn betg concepidas per pli ditg u che han in pitschen grad d'occupaziun pon vegnir fixads
+
+temps d'emprova pli curts.
 Art.
 
-7 18
-
-Art.
-
-8 19
+8
 
 Termins da desditga
 
-1 Ils termins per desdir la relaziun da lavur suenter il temp d'emprova importan per regla da domaduas varts:
+1 Il termin per desdir la relaziun da lavur suenter il temp d'emprova importa per regla per omaduas parts contrahentas
 
-a)
+quatter mais.
+2 Durant il temp d'emprova importa il termin da desditga per regla in mais.
+3 Tar posiziuns da cader u tar relaziuns da lavur che n'èn betg concepidas per pli ditg u che han in pitschen grad
 
-quatter mais per collavuraturs en plazza cumplaina u parziala;
-
-b)
-
-in mais per ils gidanters.
-
-2 Durant il temp d'emprova importan ils termins da desditga per regla da domaduas varts:
-
-a)
-
-in mais per collavuraturs en plazza cumplaina u parziala;
-
-b)
-
-in'emna per ils gidanters.
-
-3 ...
-4 La relaziun da lavur po vegnir desditga per la fin dal mais, en il cas da l'alinea 2 litera b per la fin da l'emna.
-5 ...
+d'occupaziun pon vegnir fixads auters termins da desditga.
+4 En enclegientscha vicendaivla po vegnir divergià dal termin da desditga ch'è fixà en il contract.
 
 Art.
 
-9 20
+9
 
-Desditga ordinaria
+Desditga ordinaria tras il chantun
 
-1 Sche la cuntinuaziun da l'engaschament d'in collavuratur na cunvegn betg cun l'interess public sin basa da fatgs
+1 La desditga tras il chantun premetta in motiv objectiv suffizient.
+2 Motivs objectivs suffizients èn spezialmain:
 
-cumprovads, po l'instanza d'engaschament desdir la relaziun da lavur da collavuraturs en plazza cumplaina u en
-parziala da tut temp observond ils termins.
-2 Sch'il collavuratur n'ademplescha betg sias incumbensas per mancanza da la cumpetenza dal rom, da la cumpetenza
+a)
 
-da direcziun u da la cumpetenza sociala u sch'el furnescha prestaziuns manglusas, sto l'instanza d'engaschament –
-avant che pronunziar la desditga – conceder ad el in temp adequat per sa cumprovar. La desditga immediata tenor
-l'artitgel 10 resta resalvada. La regenza regla la procedura.
-3 Observond ils termins po la relaziun da lavur dals gidanters vegnir desditga da tut temp, sche quai è giustifitgà
+prestaziuns insuffizientas u in cumportament nuncuntentaivel;
 
-objectivamain.
-4 Il collavuratur po desdir da tut temp la relaziun da lavur observond ils termins.
+b)
+
+la violaziun d'obligaziuns legalas u fixadas;
+
+c)
+
+la mancanza da la qualificaziun u la perdita respectivamain l'inadempliment da cundiziuns d'engaschament legalas
+u fixadas;
+
+d)
+
+l'aboliziun d'ina plazza per motivs da manaschi u per motivs economics.
 
 Art.
 
-10 21
+10
 
 Desditga immediata
 
-1 Il collavuratur u l'instanza d'engaschament po desdir da tut temp la relaziun da lavur per motivs relevants, e quai senza
+1 Per in motiv impurtant po la relaziun da lavur vegnir schliada immediatamain da tut temp dad omaduas parts
 
-observar ils termins.
-2 In motiv è relevant, sche la cuntinuaziun da la relaziun da lavur è insupportabla.
+contrahentas.
+2 Relevant è mintga motiv che renda insupportabel per la part contrahenta disdenta da cuntinuar cun la relaziun da lavur.
 
 Art.
 
-10a 22
+11
 
 Transfurmaziun da la relaziun da lavur
 
 Sch'ina part contrahenta n'accepta betg ina transfurmaziun raschunaivla ed objectivamain giustifitgada da las cundiziuns
-da lavur, che vegn purschida da la cuntrapart, po la cuntrapart desdir la relaziun da lavur observond ils termins. Fin a la
-fin da la relaziun da lavur valan en quest cas las cundiziuns d'engaschament vertentas.
-Art.
-
-10b 23
-
-Contract d'annullaziun
-
-Cun il consentiment da domadus varts pon las parts contrahentas annullar da tut temp la relaziun da lavur.
-Art.
-1
-
-11
-
-24 Cuntanscher la limita da vegliadetgna, pensiunament administrativ
-
-25 La limita da vegliadetgna vegn cuntanschida cun il 65avel onn da vegliadetgna.
-
-2 La regenza po ordinar in pensiunament anticipà, sche quai è en l'interess dal chantun d'occupar ina plazza da nov. Ella
-
-fixescha l'indemnisaziun.
+da lavur ch'è vegnida purschida da la cuntrapart, po la cuntrapart desdir la relaziun da lavur observond ils termins. Fin a
+la fin da la relaziun da lavur valan en quest cas las cundiziuns d'engaschament vertentas.
 Art.
 
 12
 
-26 Pensiunament anticipà per motivs da sanadad
+Consequenzas en cas d'ina desditga abusiva u nungiustifitgada
 
-1
+En cas d'ina desditga abusiva u nungiustifitgada en il senn dal dretg d'obligaziuns 4 u da l'artitgel 9 alinea 2 importa
+l'indemnisaziun maximalmain dudesch salaris mensils.
+Art.
 
-27 Il collavuratur u il post da servetsch pon proponer in pensiunament anticipà per motivs da sanadad.
+13
 
-2 La regenza decida suenter avair examinà l'expertisa dal medi da confidenza.
+Contract d'annullaziun
+
+Cun il consentiment dad omaduas varts pon las parts contrahentas annullar da tut temp la relaziun da lavur.
+Art.
+
+14
+
+Dispensaziun da la prestaziun da lavur
+
+Sche la relaziun da lavur vegn schliada tenor las disposiziuns dals artitgels 9 e 13 e sch'igl èn avant maun interess
+publics, decida l'instanza d'engaschament davart ina dispensaziun da la prestaziun da lavur e davart il pajament
+cumplain u parzial dal salari.
+Art.
+
+15
+
+Cuntanscher la limita da vegliadetgna, pensiunament administrativ
+
+1 La relaziun da lavur finescha, cur ch'il 65avel onn da vegliadetgna vegn cumplenì.
+2 La regenza po ordinar in pensiunament anticipà, sch'igl exista in interess public d'occupar ina plazza da nov. Ella
+
+fixescha l'indemnisaziun tenor las disposiziuns da l'artitgel 17.
+3 La collavuratura u il collavuratur po sa laschar pensiunar anticipadamain tenor il reglament per il pensiunament anticipà
+
+u tenor il model da retratga per il cader superiur. In pensiunament anticipà na dastga per regla betg chaschunar custs
+supplementars.
+
+4 Ina cuntinuaziun da l'engaschament suenter la cumplenida dal 65avel onn da vegliadetgna è pussaivla mo en cas
+
+excepziunals e sche la cuntinuaziun è en l'interess spezial dal chantun.
+Art.
+
+16
+
+Pensiunament anticipà per motivs da sanadad
+
+1 La collavuratura, il collavuratur u il post da servetsch po dumandar il pensiunament per motivs da sanadad.
+2 La regenza concluda suenter avair prendì enconuschientscha da la decisiun da l'uffizi chantunal da la AI.
 
 Art.
 
-13 28
+17
 
-Aboliziun da la plazza
+Aboliziun d'ina plazza
 
-1 Sche la plazza d'in collavuratur en plazza cumplaina u parziala vegn abolida, senza ch'i possia vegnir purschì ad el
+1 Sch'ina plazza vegn abolida per motivs economics u per motivs da manaschi, senza ch'i possia vegnir purschida a la
 
-in'autra plazza raschunaivla u senza ch'ina rescolaziun cun custs raschunaivels pussibiliteschia ina cuntinuaziun da
-l'engaschament, vegn extendì il termin da desditga a sis mais.
-2 La regenza fixescha ina indemnisaziun adequata che dastga cumportar maximalmain dus salaris da basa annuals
+collavuratura u al collavuratur in'autra plazza raschunaivla u senza ch'ina rescolaziun cun custs raschunaivels
+pussibiliteschia ina cuntinuaziun da l'engaschament, vegn pajada ina indemnisaziun adequata, sche:
+a)
 
-inclusiv ils supplements da funcziun tenor l'artitgel 19. En cas excepziunals po la regenza divergiar da quai. Supplements
-en renconuschientscha da prestaziuns spezialas na tutgan betg latiers.
+la relaziun da lavur ha durà almain diesch onns e per regla senza interrupziun; u
+
+b)
+
+la collavuratura u il collavuratur ha cumplenì il 40avel onn da vegliadetgna il mument da la finiziun da la relaziun da
+lavur e n'ha betg dapli che 63 onns; u
+
+c)
+
+la collavuratura u il collavuratur sto ademplir obligaziuns da sustegn.
+
+2 La regenza regla l'autezza da l'indemnisaziun.
+3 L'indemnisaziun importa per regla maximalmain dudesch salaris mensils inclusiv ils supplements da funcziun tenor
+
+l'artitgel 26. En cas da collavuraturas e da collavuraturs cun in pensum variabel è decisiva la media dal salari dals ultims
+tschintg onns.
 III.
 
-Dretgs dals collavuraturs
+Dretgs da las collavuraturas e dals collavuraturs
 
 1.
 
@@ -248,458 +260,264 @@ SALARISAZIUN
 
 Art.
 
-14 29
-
-Classas da salari e stgalims da salari
-
-1 I valan las suandantas classas da salari ed ils suandants stgalims da salari:
-
-classa da salari
-
-minimum en francs
-(12 salaris mensils)
-
-maximum en francs
-(12 salaris mensils)
-
-28
-
-128 688
-
-182 736
-
-27
-
-122 028
-
-173 280
-
-26
-
-115 632
-
-164 196
-
-25
-
-109 536
-
-155 544
-
-24
-
-103 728
-
-147 288
-
-23
-
-98 208
-
-139 452
-
-22
-
-92 964
-
-132 012
-
-21
-
-87 948
-
-124 884
-
-20
-
-83 196
-
-118 140
-
-19
-
-78 696
-
-111 744
-
 18
 
-74 424
+Classas da salari, salari fundamental
 
-105 684
+1 I dat 28 classas da salari. 1 è la classa da salari la pli bassa, 28 la pli auta.
+2 Il salari annual minimal inclusiv il 13avel salari mensil da la classa da salari 1 importa var 34 000 francs, quel da la
 
-17
+classa da salari 28 var 147 000 francs. La differenza d'ina classa da salari a l'autra importa 5 fin 6 pertschient.
+3 En mintga classa da salari datti ina differenza da 42 pertschient tranter il minimum ed il maximum.
+4 Las tariffas tenor l'alinea 2 correspundan al stadi da l'index naziunal dals pretschs da consum da 100,1 puncts (index
 
-70 380
+da basa dal december 2005) e furman il salari fundamental.
+5 La regenza fixescha il salari minimal. En las classas da salari inferiuras divergescha quel dal minimum vers ensi, sche
 
-99 936
-
-16
-
-66 564
-
-94 524
-
-15
-
-62 952
-
-89 388
-
-14
-
-59 544
-
-84 552
-
-13
-
-56 316
-
-79 968
-
-12
-
-53 292
-
-75 672
-
-11
-
-50 460
-
-71 652
-
-10
-
-47 772
-
-67 836
-
-9
-
-45 252
-
-64 260
-
-8
-
-42 900
-
-60 924
-
-7
-
-40 680
-
-57 768
-
-6
-
-38 604
-
-54 816
-
-5
-
-36 648
-
-52 044
-
-4
-
-34 824
-
-49 452
-
-3
-
-33 120
-
-47 028
-
-2
-
-31 512
-
-44 748
-
-1
-
-29 988
-
-42 588
-
-2 Las tariffas da salari correspundan al stadi da l'index naziunal dals pretschs da consum da 103,9 puncts (index da basa
-
-dal matg 1993).
-3 Suenter il minimum da mintga classa da salari suondan 21 stgalims da salari. Ils emprims tschintg stgalims da salari
-
-importan mintgamai 3, ils proxims sis adina 2 ed ils ultims diesch mintgamai 1,5 pertschient dal minimum.
-4 Sin basa da la prestaziun e dal cumportament essenzial per exequir la lavur pon ils manaders dals posts da servetsch
-
-conceder nulla fin dus stgalims da salari, e quai per regla mintgamai per il 1. da schaner. En media na duai l'augment dal
-salari betg surpassar in stgalim da salari.
-5 En cas da relaziuns da lavur desditgas na vegn il stgalim da salari per regla betg concedì.
-
-Art.
-
-15
-
-Salari da basa, cumpensaziun da la chareschia
-
-1 La regenza fixescha annualmain ils salaris da basa. Quels consistan da las tariffas da salari tenor l'artitgel 14 e da la
-
-cumpensaziun da la chareschia integrada en il salari.
-30 La regenza cumpensescha la chareschia mintgamai la fin da l'onn per il proxim onn chalendar. Il stadi da l'index
-naziunal dals pretschs da consum la fin da november è decisiv en quest connex. En temps cun ina situaziun economica
-debla e cun finanzas chantunalas precaras po vegnir desistì da cumpensar cumplainamain la chareschia. En cas da
-relaziuns midadas po la regenza puspè integrar pli tard cumplainamain u parzialmain la chareschia betg cumpensada en
-il salari da basa.
-2
-
-3
-
-31 La regenza po utilisar ina part da la cumpensaziun da la chareschia per il bonus da prestaziun.
-
-Art.
-1
-
-16
-
-Classificaziun da las plazzas e da las funcziuns
-
-32 La regenza fixescha il plan da classificaziun. Ella fixescha las instanzas ch'èn cumpetentas per classifitgar las
-
-plazzas en las classas da funcziun.
-2 La regenza relascha disposiziuns per la valitaziun da las plazzas da lavur.
-3
-
-33 En cas spezials po l'instanza d'engaschament fixar la salarisaziun tenor ils princips d'indemnisaziun vertents senza
-
-classifitgar en ina classa u po agiuntar stgalims intermediars.
-Art.
-
-17
-
-Classa iniziala e classa da funcziun, fixaziun dal salari inizial
-
-1 Per la durada da l'introducziun en la nova lavur po il collavuratur vegnir classifitgà en classas inizialas.
-2
-
-34 Suenter che quest termin è scadì, classifitgescha l'uffizi da persunal e d'organisaziun – sin proposta dal post da
-
-servetsch – il collavuratur en ina classa iniziala pli auta, en in stgalim intermediar u en ina classa da funcziun.
-3 ... 35
-4
-
-36 La regenza regla, sche la scolaziun e sche activitads precedentas duain vegnir messas a quint per fixar il salari
-
-inizial.
-Art.
-
-18 37
-
-Augments extraordinaris e reducziuns extraordinarias dal salari
-
-1 En cas da prestaziuns extraordinariamain bunas u per auters motivs impurtants po il post da servetsch – suenter avair
-
-tadlà l'uffizi da persunal e d'organisaziun – permetter augments dal salari pli gronds che quels previs en l'artitgel 14
-alinea 4.
-2 Il post da servetsch po reducir il salari da tut temp, sche las prestaziuns èn insuffizientas u sch'il cumportament
-
-essenzial per exequir la lavur na satisfa betg.
-3 Sch'il collavuratur n'è betg d'accord cun la reducziun dal salari tenor l'alinea 2 e sch'el desdi la relaziun da lavur entaifer
-
-in mais dapi la communicaziun, ston las cundiziuns d'engaschament vertentas vegnir mantegnidas fin a la fin da la
-relaziun da lavur.
-Art.
-
-18a 38
-
-39 Bonus da prestaziun
-
-1 Ensemen cun il preventiv chantunal po il cussegl grond approvar in credit per indemnisar prestaziuns spezialmain
-
-bunas.
-2
-
-40 Il pajament dal bonus da prestaziun premetta ch'il persunal vegnia giuditgà regularmain.
-
+quai è inditgà per motivs sociopolitics u sche quai serva a garantir l'existenza da las collavuraturas e dals collavuraturs
+pertutgads.
 Art.
 
 19
 
-Supplements da funcziun
+Summa totala dals salaris
 
-1 Sche las incumbensas d'in collavuratur vegnan augmentadas considerablamain en moda qualitativa, po la regenza
+1 En il rom dal preventiv propona la regenza al cussegl grond ils custs prognostitgads per la cumpensaziun da
 
-pajar in supplement da funcziun da maximalmain 20 pertschient dal salari da basa. L'autezza sa drizza tenor il gener da
-las incumbensas supplementaras.
-2 En cas extraordinaris po la regenza surpassar il salari da basa per survegnir u per mantegnair collavuraturs
-
-spezialmain capavels u per renconuscher prestaziuns spezialas. Supplements en renconuschientscha da prestaziuns
-spezialas ston vegnir limitads u pajads en furma d'in pajament unic.
-20 41
-
-Art.
-
-13avel salari mensil
-
-1 Sche la relaziun da lavur ha durà dapli che sis mais u sch'ella è vegnida surpigliada per dapli che sis mais, vegn pajà in
-
-13avel salari mensil als collavuraturs en plazza cumplaina u parziala il november, als gidanters per regla il december.
-2 ...
-3 Il 13avel salari mensil importa 1/12 dal salari da basa annual retratg inclusiv ils supplements da funcziun tenor l'artitgel
-
-19. Supplements en renconuschientscha da prestaziuns spezialas na tutgan betg latiers.
-4 La regenza po reducir, stritgar u sistir il 13avel salari mensil:
+chareschia sco er l'augment procentual previs da la summa totala dals salaris per ils svilups individuals dals salaris e per
+l'administraziun da las plazzas.
+2 Per augmentar la summa totala dals salaris per ils svilups individuals dals salaris vegnan resguardads spezialmain:
 
 a)
 
-sche las prestaziuns èn insuffizientas; u
+la situaziun finanziala dal chantun;
 
 b)
 
-sch'il cumportament essenzial per exequir la lavur na satisfà betg.
+la situaziun economica generala;
 
 c)
 
-...
-
-Art.
-
-21
-
-Prestaziuns en cas da mort
-
-1 Sch'in collavuratur mora, vegnan pajads il salari da basa, ils supplements da funcziun ed ils supplements socials per il
-
-mais da la mort. Exclus da quai èn supplements en renconuschientscha da prestaziuns spezialas.
-2 Per ulteriurs trais mais survegnan questas prestaziuns:
-
-a)
-
-il conjugal;
-
-b)
-
-ils parents en lingia directa u fragliuns ch'èn vegnids sustegnids regularmain;
-
-c)
-
-ils uffants tgirads u ils geniturs tgirads ch'èn vegnids sustegnids regularmain;
+la cumpetitivitad dal chantun sin il martgà da lavur;
 
 d)
 
-ils uffants adoptivs u ils geniturs adoptivs ch'èn vegnids sustegnids regularmain;
+il svilup general dals salaris en las administraziuns publicas ed en l'economia privata.
 
-e)
+3 Per ils svilups individuals dals salaris vegn la summa effectiva dals salaris, ch'è decisiva per il preventiv sco summa da
 
-42 autras persunas ch'èn cumprovadamain vegnidas sustegnidas regularmain dal collavuratur defunct sin basa da
+basa dals salaris, augmentada mintga onn per almain 1 pertschient. Vitiers vegn la cumpensaziun da chareschia tenor
+l'artitgel 20.
+Art.
 
-disposiziuns legalas u da decisiuns giudizialas.
-3 Sche las persunas surviventas retiran prestaziuns da l'assicuranza obligatoria cunter accidents, ston vegnir reducidas
+20
 
-las prestaziuns dal chantun correspundentamain.
+Cumpensaziun da chareschia
+
+1 La regenza cumpensescha la chareschia mintgamai la fin da l'onn per il proxim onn chalendar. Il stadi da l'index
+
+naziunal dals pretschs da consum da la fin da november è decisiv en quest connex. En temps cun ina situaziun
+economica flaivla e cun finanzas chantunalas precaras po vegnir desistì da cumpensar cumplainamain la chareschia. En
+cas da relaziuns midadas po la regenza reintegrar pli tard cumplainamain u parzialmain la chareschia betg cumpensada
+en il salari fundamental.
+2 La regenza fixescha annualmain il minimum ed il maximum da mintga classa da salari. Quels consistan da las tariffas
+
+da salari tenor las disposiziuns dals artitgels 18 e 19 sco er da la cumpensaziun da chareschia integrada.
+Art.
+
+21
+
+Plan da classificaziun e princips per fixar ils salaris
+
+1 La regenza fixescha il plan da classificaziun. Quel cuntegna posiziuns directivas ordinadas tenor secturs d'activitad e
+
+tenor classas da salari che valan er per ils instituts chantunals autonoms e per las dretgiras chantunalas.
+2 Per valitar la plazza da lavur vegnan resguardadas cunzunt las pretensiuns fundamentalas, spiertalas e corporalas, las
+
+pretensiuns da caracter sco er la chargia da lavur e las cundiziuns da lavur.
 Art.
 
 22
 
-Salarisaziun dal persunal en emprendissadi e dals praticants
+Fixaziun individuala dal salari
 
-1 L'uffizi da persunal e d'organisaziun fixescha ils salaris dal persunal en emprendissadi e dals praticants.
-2 La salarisaziun en las scolas – sco scolas da polizia e scolas dal sectur da la sanadad – vegn fixada da la regenza.
+1 Ils posts da servetsch fixeschan da nov il salari da lur collavuraturas e da lur collavuraturs, e quai per regla mintgamai
+
+per il 1. da schaner. Il salari sa drizza tenor:
+a)
+
+in'eventuala cumpensaziun da chareschia;
+
+b)
+
+la prestaziun ed il cumportament da la collavuratura u dal collavuratur;
+
+c)
+
+l'agen nivel da salari en la cumparegliaziun traversala interna ed externa;
+
+d)
+
+il svilup da l'agen salari da fin ussa;
+
+e)
+
+las directivas finanzialas.
+
+2 Al salari fundamental da l'onn precedent vegn l'emprim quintà vitiers in'eventuala cumpensaziun da chareschia.
+
+Suenter po il salari vegnir augmentà per maximalmain 10 pertschient entaifer la dimensiun da la classa da salari
+resguardond ils criteris tenor l'alinea 1 literas b fin e.
+Art.
+
+23
+
+Reducziun dal salari
+
+Il post da servetsch po reducir il salari, sche las prestaziuns èn insuffizientas u sch'il cumportament na cuntenta betg.
+Art.
+
+24
+
+Premia da prestaziun e premia spontana
+
+1 La premia da prestaziun vegn pajada cunzunt per:
+
+a)
+
+activitads che surpassan considerablamain ubain il champ d'incumbensas tenor la descripziun da la plazza ubain
+las cunvegnas da finamiras;
+
+b)
+
+activitads che pretendan ina lavur extraordinaria u in engaschi spezial;
+
+c)
+
+lavurs da project spezialmain pretensiusas e cun in success spezial;
+
+d)
+
+prestaziuns ch'èn permanentamain fitg bunas.
+
+2 La premia da prestaziun importa almain 1 pertschient da la summa dal salari.
+3 Prestaziuns u engaschis spezials unics da persunas singulas u da teams pon vegnir onurads cun ina premia spontana.
+
+Cun il preventiv dumonda la regenza il cussegl grond in credit correspundent.
+4 La premia spontana po vegnir utilisada er per finanziar occurrenzas u arranschaments communabels.
+
+Art.
+
+25
+
+13avel salari mensil
+
+1 Sche la relaziun da lavur ha durà dapli che sis mais u sch'ella è vegnida surpigliada per dapli che sis mais, vegn pajà il
+
+november in 13avel salari mensil a las collavuraturas ed als collavuraturs ch'èn engaschads cun salari mensil e per regla
+il december a las ulteriuras collavuraturas ed als ulteriurs collavuraturs.
+2 Il 13avel salari mensil importa 1/12 dal salari ch'è vegnì retratg l'onn chalendar respectiv tenor l'artitgel 22 inclusiv ils
+
+supplements da funcziun tenor l'artitgel 26.
+3 La regenza po reducir, stritgar u sistir il 13avel salari mensil, sche las prestaziuns èn insuffizientas u sch'il
+
+cumportament na cuntenta betg.
+
+Art.
+
+26
+
+Supplements da funcziun
+
+1 Sche las incumbensas d'ina collavuratura u d'in collavuratur vegnan augmentadas considerablamain en moda
+
+qualitativa, po l'instanza d'engaschament conceder in supplement da funcziun da maximalmain 10 pertschient dal salari
+fundamental mensil.
+2 En cas extraordinaris po l'instanza d'engaschament surpassar il salari fundamental per survegnir u per mantegnair
+
+collavuraturas e collavuraturs spezialmain versads.
+Art.
+
+27
+
+Prestaziuns en cas da mort
+
+1 En cas ch'ina collavuratura u ch'in collavuratur mora, vegn pajà il salari fundamental inclusiv ils supplements da
+
+funcziun ed ils supplements socials per il mais da la mort.
+2 Sch'il sustegn finanzial da las persunas surviventas era chaussa da la persuna defuncta, survegnan las persunas
+
+surviventas las prestaziuns per trais ulteriurs mais.
 
 2.
 Art.
 
 SUPPLEMENTS SOCIALS, FOND D'ASSISTENZA PER IL PERSUNAL
-23
+28
 
 Supplement per uffants
 
-Il supplement per uffants sa drizza tenor la lescha chantunala davart ils supplements da famiglia 43 .
+Il supplement per uffants sa drizza tenor la lescha chantunala davart ils supplements da famiglia.
 Art.
 
-24 44
+29
 
 Supplement social spezial
 
-1 Il supplement social spezial importa 2 400 francs per onn e vegn pajà da princip als collavuraturs che han obligaziuns
+1 Il supplement social spezial importa 2 640 francs per onn e vegn pajà da princip a las collavuraturas ed als
 
-finanzialas da sustegn.
-
-2 La regenza:
-
-a)
-
-definescha en il cas singul ils collavuraturs cun dretg da retrair il supplement social spezial;
-
-b)
-
-adatta periodicamain il supplement social spezial a la chareschia.
+collavuraturs che han obligaziuns da sustegn finanzialas.
+2 La regenza po adattar periodicamain il supplement social spezial a la chareschia.
 
 Art.
 
-25
+30
 
-Supplements per lavurants en l'agricultura
+Supplements da famiglia per lavurantas e per lavurants en l'agricultura
 
-Supplements per uffants e supplements da chasada per lavurants en l'agricultura sa drizzan tenor il dretg da la
-confederaziun. Quests supplements duain dentant cuntanscher ensemen almain las tariffas dals artitgels 23 e 24.
-Art.
-
-26
-
-Fond d'assistenza per il persunal
-
-1 Ils collavuraturs pon vegnir sustegnids a quint dal fond d'assistenza per il persunal tenor il reglament da la regenza.
-2
-
-45 Surplis da las premias ed eventualas restituziuns da l'assicuranza dal persunal cunter accidents van en il fond
-
-d'assistenza per il persunal.
-
-3.
-
-SUPPLEMENTS SPEZIALS, SPESAS
-
-Art.
-
-27 46
-
-Art.
-
-28 47
-
-Art.
-
-29 48
-
-Supplements per incumbensas e per obligaziuns spezialas
-
-La regenza regla ils supplements per las incumbensas, per las obligaziuns e per ils custs che resultan da l'adempliment
-da la lavur, sco la translocaziun en in auter lieu da lavur u en il lieu da lavur allontanà, custs da viver pli auts al nov lieu
-da lavur u activitads uffizialas ordaifer il temp da lavur che pretendan ina gronda preparaziun.
-Art.
-
-30 49
-
-Prestaziuns da lavur spezialas
-
-1 Prestaziuns spezialas – sco lavur ils dis da festa generals, servetsch da dumengia, da notg, da pichet, da squadra sco
-
-er uras supplementaras – vegnan cumpensadas cun temp liber u finanzialmain.
-2 Il servetsch da sonda po vegnir cumpensà cun temp liber u finanzialmain.
-
+Ils supplements per uffants ed ils supplements da chasada per lavurantas e per lavurants en l'agricultura sa drizzan
+tenor il dretg federal. Sche quests dus supplements èn totalmain pli bass, vegnan els cumplettads fin a l'autezza da las
+tariffas tenor ils artitgels 28 e 29.
 Art.
 
 31
 
+Fond d'assistenza per il persunal
+
+1 Il chantun maina in fond d'assistenza per il persunal.
+2 En cas d'urgenza pon las collavuraturas ed ils collavuraturs vegnir sustegnids finanzialmain a quint dal fond. En cas
+
+motivads pon er vegnir concedids emprests da daners cun u senza tschains.
+3 Surplis da las premias ed eventualas restituziuns da l'assicuranza dal persunal cunter accidents van en il fond
+
+d'assistenza per il persunal.
+
+3.
+Art.
+
+SUPPLEMENTS SPEZIALS E SPESAS
+32
+
+Supplements per incumbensas e per obligaziuns spezialas
+
+Per las incumbensas e per las obligaziuns spezialas sco er per ils custs spezials che resultan da l'adempliment da la
+lavur – sco la translocaziun en in auter lieu da lavur u en il lieu da lavur allontanà, custs da viver pli auts al nov lieu da
+lavur ubain incunvegnientschas ed adempliment da las incumbensas durant il temp liber – vegnan pajads supplements.
+Art.
+
+33
+
+Indemnisaziun da prestaziuns da lavur spezialas
+
+Prestaziuns spezialas – sco lavur ils dis da festa generals, servetsch da dumengia, da notg, da pichet, da
+preschientscha, da squadra sco er uras supplementaras – vegnan indemnisadas cun temp liber u en daners.
+Art.
+
+34
+
 Spesas
 
-Spesas ed expensas dals collavuraturs vegnan indemnisadas per:
+Spesas ed expensas da las collavuraturas e dals collavuraturs vegnan indemnisadas per:
 a)
 
 ademplir las incumbensas uffizialas;
@@ -710,74 +528,67 @@ translocaziuns da servetsch;
 
 c)
 
-locals d'uffizi en localitads privatas dal collavuratur.
+locals ed indrizs da lavur en localitads privatas da las collavuraturas e dals collavuraturs.
 
 4.
-
-SALARISAZIUN DURANT L'IMPEDIMENT DA LAVURAR
-
 Art.
 
-32 50
+SALARISAZIUN DURANT L'IMPEDIMENT DA LAVURAR, PREVENZIUN PROFESSIUNALA
+35
 
 Pajament dal salari durant il servetsch militar, durant il servetsch civil e durant il servetsch da
 protecziun civila
 
 1 Durant il servetsch militar, durant il servetsch civil e durant il servetsch da protecziun civila vegn pajà il salari cumplain.
 
-Resalvadas restan las disposiziuns spezialas per il servetsch activ e per la scola da recrut.
-2 Il salari durant ils servetschs da promoziun po per part vegnir pretendì enavos, sche la relaziun da lavur vegn desditga.
-3 Sch'in collavuratur è impedì da lavurar, perquai ch'el sto expiar in chasti ordaifer il servetsch militar ordinari, ordaifer il
+Resalvadas restan disposiziuns spezialas per il servetsch activ e per la recruta.
+2 Il salari durant ils servetschs da promoziun po vegnir pretendì enavos per part, sche la relaziun da lavur vegn desditga.
+3 Sch'ina collavuratura u sch'in collavuratur è impedì da lavurar pervia da l'expiaziun d'in chasti ordaifer il servetsch
 
-servetsch civil ordinari u ordaifer il servetsch da protecziun civila ordinari, scada il pajament dal salari per quest temp.
-4 La regenza regla il pajament dal salari durant servetschs voluntaris ed il dretg da l'indemnisaziun da la perdita da
+militar ordinari, ordaifer il servetsch civil ordinari u ordaifer il servetsch da protecziun civila ordinari, scada il pajament dal
+salari durant quest temp.
+4 La regenza regla il pajament dal salari durant servetschs voluntars ed il dretg da l'indemnisaziun da la perdita da
 
 gudogn.
 Art.
-1
 
-33 51
+36
 
 Pajament dal salari en cas da malsogna
 
-52 Durant ina inabilitad da lavurar cumprovada pervi da malsogna vegn pajà il salari cumplain per regla fin a 12 mais,
+1 Durant ina inabilitad da lavurar cumprovada pervia da malsogna vegn pajà il salari per regla durant 24 mais, sche la
 
-sche la relaziun da lavur ha durà dapli che trais mais u sch'ella è vegnida surpigliada per dapli che trais mais.
-2 La regenza regla:
+relaziun da lavur ha durà dapli che trais mais u sch'ella è vegnida surpigliada per dapli che trais mais.
+2 La regenza:
 
 a)
 
-la graduaziun dal pajament dal salari tenor onns da lavur;
+po reducir il pajament dal salari a 90 pertschient suenter il 12avel mais da l'incapacitad da lavurar;
 
 b)
 
-il pajament da salari suenter la scadenza da 12 mais;
+decida davart la cuntinuaziun da l'assicuranza interna da diaria per persunas malsaunas u davart la conclusiun
+d'ina assicuranza externa da diaria per persunas malsaunas e davart la repartiziun da las premias;
 
 c)
 
-l'imputaziun da prestaziuns d'assicuranza al salari;
+regla il pajament dal salari durant congedis da recreaziun;
 
 d)
 
-il pajament dal salari durant congedis da recreaziun;
+regla il pajament dal salari durant l'inabilitad da lavurar per atgna culpa.
 
-e)
-
-il pajament dal salari durant ina inabilitad da lavurar per atgna culpa;
-
-f)
-
-... 53
+3 La participaziun a l'assicuranza da diaria per persunas malsaunas è obligatorica.
 
 Art.
 
-33a 54
+37
 
 Pajament dal salari en cas d'accident durant la lavur u ordaifer la lavur
 
-1 Durant ina inabilitad da lavurar cumprovada pervi d'in accident durant la lavur u ordaifer la lavur vegn pajà il salari
+1 Durant ina inabilitad da lavurar cumprovada pervia d'in accident durant la lavur u ordaifer la lavur vegn pajà il salari
 
-cumplain fin che la lavur vegn recumenzada u fin che la relaziun da lavur vegn desditga.
+cumplain, fin che la lavur vegn recumenzada u fin che la relaziun da lavur vegn desditga.
 2 La regenza regla:
 
 a)
@@ -794,34 +605,43 @@ la repartiziun da las premias sin las parts contrahentas.
 
 Art.
 
-34 55
+38
 
-Pajament dal salari durant la gravidanza e suenter la pagliola
+Pajament dal salari durant la gravidanza e suenter la naschientscha
 
-1 A partir dal sisavel mais da gravidanza vegn concedì in congedi pajà dad otg emnas. En quests cas po la collavuratura
+1 Durant il temp ch'il chantun survegn ina indemnisaziun en cas d'ina maternitad tenor la lescha federala, importa il
 
-desdir la relaziun da lavur per la fin dal congedi pajà. Il termin per desdir la relaziun da lavur sto dentant vegnir observà.
-2 Sch'i vegn puspè cumenzà a lavurar suenter la pagliola en ina relaziun da lavur betg desditga e sche questa relaziun
+pajament dal salari 90 pertschient.
+2 Las duas emnas avant il termin da naschientscha prognostitgà pon vegnir retratgas sco congedi da gravidanza pajà.
 
-da lavur dura almain anc diesch mais, importa il congedi pajà quattordesch emnas.
+Art.
+
+39
+
+Prevenziun professiunala
+
+1 L'assicuranza cunter las consequenzas economicas da vegliadetgna, d'invaliditad e da mort sa drizza tenor las
+
+disposiziuns da la lescha davart la cassa da pensiun chantunala. Las collavuraturas ed ils collavuraturs èn obligads da
+sa participar a la cassa da pensiun chantunala, sche la lescha prevesa quai.
+2 Las contribuziuns a la cassa da pensiun vegnan repartidas tranter las collavuraturas ed ils collavuraturs ed il chantun.
+
+Fin al 40avel onn da vegliadetgna surpiglia il chantun almain la mesadad da las contribuziuns, a partir dal 40avel onn da
+vegliadetgna en moda s'augmentanta dapli che la mesadad da las contribuziuns.
+Art.
+
+40
+
+Indemnisaziun da partenza
+
+L'indemnisaziun da partenza a collavuraturas ed a collavuraturs che n'èn – pervia da lur entrada pitschna – betg
+assicurads tar la cassa da pensiun chantunala importa almain dus e maximalmain otg salaris mensils.
 
 5.
-
-... 56
-
-Art.
-
-35 57
-
-Art.
-
-36 58
-
-6.
 Art.
 
 ULTERIURS DRETGS
-37
+41
 
 Vacanzas
 
@@ -829,13 +649,13 @@ Vacanzas
 
 a)
 
-fin il 49avel onn da vegliadetgna
+fin al 49avel onn da vegliadetgna
 
 4 emnas
 
 b)
 
-dal 50avel fin il 59avel onn da vegliadetgna
+dal 50avel fin al 59avel onn da vegliadetgna
 
 5 emnas
 
@@ -846,525 +666,471 @@ a partir dal 60avel onn da vegliadetgna
 6 emnas
 
 2 Decisiv è l'onn chalendar che l'onn da vegliadetgna vegn cumplenì.
-3 Il dretg da vacanzas da las persunas d'instrucziun da la scola chantunala grischuna e da la scola da dunnas dal
+3 Il dretg da vacanzas da las persunas d'instrucziun a las scolas ch'èn suttamessas a quest dretg sa drizza tenor il temp
 
-Grischun sa drizza tenor il temp da scola e tenor ils basegns dal manaschi.
-4 La regenza regla:
+da scola e tenor ils basegns dal manaschi.
+4 Las collavuraturas giuvnas ed ils collavuraturs giuvens han in dretg da tschintg emnas vacanzas per onn fin e cun l'onn
 
-a)
-
-il dretg da vacanzas dal persunal en emprendissadi, dals lavurants giuvens e dals gidanters;
-
-b)
-
-la cumpensaziun da dis da malsogna e dis d'accidents durant las vacanzas;
-
-c)
-
-la reducziun pervi da l'absenza da la lavur;
-
-d)
-
-il transferiment sin il proxim onn chalendar;
-
-e)
-
-l'indemnisaziun finanziala.
+chalendar ch'ellas e ch'els cumpleneschan il 20avel onn da vegliadetgna.
+5 Il persunal en emprendissadi ha in dretg da tschintg emnas vacanzas per onn, fin ch'il temp da scolaziun è terminà.
 
 Art.
 
-37a 59
+42
 
-Collavuraziun da blers onns: congedi, onuraziun, regal da cumià
+Congedi per onns da lavur, onuraziun, regal da cumià
 
 1 A partir dal 10avel onn da lavur vegn concedì mintga tschintg onns in congedi pajà. Quel importa duas emnas cun 10,
 
 15 e 20 onns da lavur e quatter emnas a partir dal 25avel onn da lavur.
 2 Sch'i n'è betg pussaivel da retrair il congedi per motivs dal manaschi, po il congedi vegnir retratg cumplainamain u
 
-parzialmain en furma d'in supplement. En quest connex correspunda in di da congedi che n'è betg vegnì retratg ad in
-20avel dal salari da basa mensil inclusiv ils supplements da funcziun tenor l'artitgel 19. Supplements en
-renconuschientscha da prestaziuns spezialas na tutgan betg latiers.
-3 La regenza:
+parzialmain en furma d'in supplement. In di da congedi che na vegn betg retratg correspunda en quest connex ad in
+20avel dal salari fundamental mensil inclusiv ils supplements da funcziun tenor l'artitgel 26.
+3 Collavuraturas e collavuraturs da blers onns survegnan in'onuraziun e – tar la partenza – in regal da cumià.
 
-a)
-
-regla l'onuraziun da collavuraturs da blers onns;
-
-b)
-
-fixescha il rom per surdar in regal da cumià.
-
-Art.
-
-38
-
-Congedis
-
-1 Suenter avair tadlà l'uffizi da persunal e d'organisaziun èn ils departaments autorisads da conceder congedis pajads da
-
-fin in'emna. Per congedis pajads pli lungs è cumpetenta la regenza.
-2 La regenza fixescha, en tge cas ch'i vegnan concedids congedis curts, sco per festas da famiglia, per mortoris e per
-
-midadas d'abitaziun.
-3
-
-60 La regenza regla la permissiun da congedis betg pajads.
-
-Art.
-
-39 61
-
-Attestat da lavur
-
-1 Il collavuratur po pretender da tut il temp dal superiur in attestat davart il gener e davart la durada da la relaziun da
-
-lavur sco er davart la prestaziun e davart il cumportament durant la lavur.
-2 Las indicaziuns ston sa restrenscher sin il gener e sin la durada da la relaziun da lavur, sch'il collavuratur pretenda
-
-quai.
-Art.
-
-40
-
-Invista da datas persunalas
-
-Il dretg da prender invista da las datas persunalas sa drizza tenor las disposiziuns chantunalas davart la protecziun da
-datas 62 .
-IV.
-Art.
-1
-
-Obligaziuns dals collavuraturs
-41
-
-Introducziun dal collavuratur
-
-63 L'uffizi sto introducir concretamain il nov collavuratur en ses dretgs, en sias obligaziuns ed en sias incumbensas.
-
-2 Nua che quai è raschunaivel, ston vegnir fixadas las incumbensas en scrit.
-
-Art.
-
-42
-
-Obligaziuns generalas da lavur
-
-1 Il collavuratur sto sa cumportar correctamain.
-2 Il collavuratur è obligà da prestar persunalmain la lavur. El sto mantegnair ils interess da la communitad ed ademplir
-
-sias incumbensas en urden, en moda conscienziusa e raziunala sco er cun atgna iniziativa.
-3 Il temp da lavur prescrit sto vegnir impundì per ademplir las incumbensas uffizialas. Il collavuratur è obligà da prestar
-
-uras supplementaras, sch'il manaschi pretenda quai.
 Art.
 
 43
 
-Temp da lavur
+Congedis
 
-1 Il temp da lavur emnil importa 42 uras en la media annuala. Quest temp da lavur vegn cuntanschì tras ina lavur emnila
+1 Sin proposta dal post da servetsch e suenter avair tadlà l'uffizi da persunal e d'organisaziun pon ils departaments
 
-da 43 uras e tras 5 dis libers. Sco dis libers valan ils 2 da schaner, l'avantmezdi dals 24 da december ed ils 31 da
-december. Sche quests dis crodan sin in di liber, fixescha la regenza ina cumpensaziun. Ils ulteriurs 21/2 dis fixescha il
-collavuratur en cunvegnientscha cun il superiur.
-2 La regenza po permetter als post da servetsch in'autra regulaziun, sch'il manaschi pretenda quai u sche la lavur po
+conceder congedis pajads da fin in'emna. Per congedis pajads pli lungs è cumpetenta la regenza.
+2 Per eveniments sco festas da famiglia, mortoris, midadas d'abitaziun, occurrenzas da sport e da cultura vegnan
 
-vegnir organisada en moda pli cunvegnenta tras quai.
+concedids congedis pajads curts.
+3 Davart la concessiun da congedis betg pajads decidan ils posts da servetsch resguardond ils basegns dal manaschi ed
 
-3 Il temp da lavur emnil dals collavuraturs che lavuran en l'agricultura vegn fixà da la regenza.
-4 Il dumber da lecziuns en las scolas chantunalas vegn fixà en las ordinaziuns correspundentas.
-5 La regenza:
-
-a)
-
-regla las furmas dal temp da lavur;
-
-b)
-
-fixescha ils firads ed ils dis libers da lavur;
-
-c)
-
-64 relascha prescripziuns per prestar uras supplementaras, servetsch da notg, da sonda, da dumengia, da pichet e
-
-da squadra sco er per lavurar durant ils firads generals;
-65 po reducir il temp da lavur annual per dus dis e scursanir correspundentamain il salari en temps da finanzas
-
-d)
-
-precaras.
+ils basegns individuals.
 Art.
 
 44
 
-Substituziun
+Attestat da lavur
 
-Ils collavuraturs èn obligads da surpigliar substituziuns. Ad els pon er vegnir confidadas incumbensas pretendablas che
-n'appartegnan betg a lur champ da lavur spezial.
+1 Las collavuraturas ed ils collavuraturs pon pretender da tut temp in attestat davart il gener e davart la durada da la
+
+relaziun da lavur sco er davart la prestaziun e davart il cumportament durant la lavur.
+2 Las indicaziuns ston sa restrenscher al gener ed a la durada da la relaziun da lavur, sche la collavuratura u sch'il
+
+collavuratur pretenda quai.
 Art.
 
 45
 
-Obligaziun dal secret professiunal, ediziun d'actas, perditga davant dretgira, infurmaziun da las
-medias
+Restricziun dal dretg da far chauma
 
-1 Il collavuratur sto taschair envers terzas persunas davart fatschentas uffizialas. Terzas persunas na dastgan betg avair
-
-invista da las actas uffizialas.
-2
-
-66 L'obligaziun dal secret professiunal vala er suenter la finiziun da la relaziun da lavur.
-
-3 La regenza regla l'infurmaziun da las medias, la cumpetenza per dispensar da l'obligaziun dal secret professiunal per
-
-edir actas e per dar perditga davant dretgira.
+Il dretg da far chauma è abolì, sche las prestaziuns da servetsch indispensablas per la vita, per la sanadad e per la
+segirezza da la populaziun èn periclitadas tras la chauma u sche incumbensas da segirezza na pon betg vegnir
+ademplidas u na pon betg vegnir ademplidas a temp.
 Art.
 
 46
 
-Recusaziun
+Protecziun da la persunalitad, da la sanadad e da la segirezza
 
-1 Il collavuratur sto prender recusaziun en atgna chaussa, sch'el ha in interess privat direct vi da questa chaussa.
-2 L'obligaziun da prender recusaziun vala er en chaussas:
-
-a)
-
-dal conjugal;
-
-b)
-
-dals parents e dals quinads en lingia directa;
-
-c)
-
-dals fragliuns e da lur conjugals.
-
-3
-
-67 En cas motivads po l'instanza d'engaschament disponer che ulteriuras persunas ston prender recusaziun.
-
+Il chantun respecta e protegia la persunalitad da las collavuraturas e dals collavuraturs. El promova la sanadad e la
+segirezza da las collavuraturas e dals collavuraturs a la plazza da lavur.
 Art.
 
-47 68
+47
 
+Assistenza giuridica
+
+1 Il chantun protegia las collavuraturas ed ils collavuraturs cunter attatgas e cunter pretensiuns nungiustifitgadas che
+
+stattan en connex cun lur activitads uffizialas.
+2 La regenza regla la surpigliada dals custs che resultan tras quai.
+
+IV.
 Art.
 
+Obligaziuns da las collavuraturas e dals collavuraturs
 48
 
-1
+Obligaziuns generalas da lavur
 
-Scumond d'acceptar regals
+1 Las collavuraturas ed ils collavuraturs ston mantegnair ils interess publics. Tut quai che fa donn a quests interess sto
 
-69 Il collavuratur na dastga ni pretender ni acceptar ni sa laschar empermetter regals u auters avantatgs per sasez u
+vegnir tralaschà.
+2 Sch'il manaschi pretenda quai, èn las collavuraturas ed ils collavuraturs obligads da prestar uras supplementaras e da
 
-per autras persunas, sche quai succeda en connex cun sia activitad uffiziala. In'excepziun èn regals da pauca valur.
-2 Cundiziuns da preferenza che vegnan fixadas d'organisaziuns professiunalas per lur commembers na valan betg sco
-
-regals u sco auters avantatgs en il senn da l'alinea 1.
+surpigliar substituziuns. Ad ellas ed ad els pon er vegnir confidadas incumbensas pretendiblas che n'appartegnan betg a
+lur champ da lavur spezial. En cas excepziunals po er vegnir attribuì in auter lieu da lavur.
 Art.
 
-49 70
+49
 
-Domicil, abitaziun da servetsch
+Temp da lavur
 
-1 Ils collavuraturs pon tscherner sezs lur domicil.
-2 Sche la lavur pretenda quai, po l'instanza d'engaschament obligar ils collavuraturs da:
+1 Cun in pensum cumplain importa il temp da lavur emnil 42 uras en la media annuala. Il temp da lavur regular per onn
 
-a)
+vegn cuntanschì cun lavurar en media 43 uras per emna e cun pudair retrair per quai mintga onn tschintg dis libers.
+2 Als posts da servetsch po vegnir permessa in'autra regulaziun, sch'il manaschi pretenda quai u sche la lavur po tras
 
-prender domicil en in tschert lieu u en in tschert territori; u
-
-b)
-
-retrair in'abitaziun da servetsch.
+quai vegnir organisada en ina moda ch'è pli cunvegnenta e che s'orientescha meglier als basegns da la clientella.
+3 Il temp da lavur per las collavuraturas e per ils collavuraturs che lavuran en l'agricultura vegn fixà da la regenza.
+4 Il temp da lavur ed il dumber da lecziuns en las scolas chantunalas vegn fixà en ils relaschs correspundents.
+5 La regenza regla las furmas dal temp da lavur e fixescha ils firads ed ils dis libers da lavur.
 
 Art.
 
 50
 
-Vestgadira da lavur
+Obligaziun dal secret professiunal, ediziun d'actas, perditga davant dretgira, infurmaziun da las
+medias
 
-La regenza regla la consegna gratuita e l'utilisaziun da vestgadira da lavur e da protecziun.
+1 Visavi terzas persunas èn las collavuraturas ed ils collavuraturs obligads a la discreziun davart chaussas uffizialas che
 
+ston vegnir tegnidas secretas tenor lur natira u tenor prescripziuns spezialas.
+2 L'obligaziun dal secret professiunal vala er suenter la finiziun da la relaziun da lavur.
+3 La regenza regla la cumpetenza per la dispensaziun da l'obligaziun dal secret professiunal per edir actas, per dar
+
+perditga davant dretgira e per infurmar las medias.
 Art.
 
 51
 
-Controlla da la sanadad
+Recusaziun
 
-Per incumbensa da l'instanza cumpetenta po l'uffizi da persunal e d'organisaziun ordinar mesiras per mantegnair la
-sanadad sco er controllas tras in medi da confidenza.
+1 Las collavuraturas ed ils collavuraturs ston prender recusaziun, sche:
+
+a)
+
+ellas sezzas ed els sezs;
+
+b)
+
+lur conjugala u lur conjugal;
+
+c)
+
+la partenaria registrada u il partenari registrà;
+
+d)
+
+ina persuna, cun la quala ellas ed els mainan facticamain ina communitad da vita;
+
+e)
+
+ubain ina da lur parentas e quinadas u in da lur parents e quinads fin al quart grad
+
+han in interess privat direct vi d'ina chaussa.
+2 En cas motivads po l'instanza d'engaschament extender l'obligaziun da prender recusaziun.
+
 Art.
 
 52
 
+Scumond d'acceptar regals
+
+1 Las collavuraturas ed ils collavuraturs na dastgan pretender, acceptar u sa laschar empermetter nagins regals u auters
+
+avantatgs per sasezs u per autras persunas, sche quai succeda en connex cun lur activitad uffiziala. Exceptà da quai è
+l'acceptaziun da regals da pauca valur.
+2 Cundiziuns da preferenza che vegnan fixadas d'organisaziuns professiunalas per lur commembras e per lur
+
+commembers na valan betg sco regals u sco auters avantatgs en il senn da l'alinea 1.
+Art.
+
+53
+
+Domicil, abitaziun da servetsch
+
+1 Las collavuraturas ed ils collavuraturs pon tscherner libramain lur domicil.
+2 Sche las incumbensas uffizialas pretendan quai, po l'instanza d'engaschament obligar las collavuraturas ed ils
+
+collavuraturs da:
+a)
+
+prender domicil en in tschert lieu u en in tschert territori;
+
+b)
+Art.
+
+retrair in'abitaziun da servetsch.
+54
+
+Vestgadira da lavur e da protecziun
+
+Ils departaments reglan il diever e la consegna gratuita da vestgadira da lavur e da protecziun.
+Art.
+
+55
+
 Vehichels a motor privats per viadis da lavur
 
-Cunter ina indemnisaziun po il collavuratur vegnir obligà d'utilisar ses vehichels a motor privats per viadis da lavur.
+Cunter ina indemnisaziun pon las collavuraturas ed ils collavuraturs vegnir obligads da duvrar lur vehichels a motor
+privats per viadis da lavur.
 V.
-
-... 71
-
-Art.
-
-53 72
-
-Art.
-
-54 73
-
-Art.
-
-55 74
-
-Art.
-
-56 75
-
-Art.
-
-57 76
-
-VI.
 Art.
 
 Differentas disposiziuns
-58
+56
 
 Prestaziuns en natiralias
 
 La regenza regla la cumpensaziun da prestaziuns en natiralias, sco custs d'alimentaziun, d'alloschi e da laschiva.
 Art.
-1
 
-59
+57
 
-Uffizis accessoris publics ed occupaziuns accessorias publicas
+Uffizis accessorics publics ed occupaziuns accessoricas publicas
 
-77 Cun ina permissiun dal departament dastga il collvuratur exequir uffizis accessoris publics u occupaziuns
+1 Las collavuraturas ed ils collavuraturs dastgan exequir uffizis accessorics publics u occupaziuns accessoricas publicas
 
-accessorias publicas che sa cumportan cun sia posiziun uffiziala e che na restrenschan betg sias incumbensas
-uffizialas.
+che sa cumportan cun lur posiziun uffiziala e che na restrenschan betg lur incumbensas uffizialas.
 2 La regenza fixescha:
 
 a)
 
-ils uffizis accessoris e las occupaziuns accessorias che basegnan ina permissiun;
+ils uffizis accessorics e las occupaziuns accessoricas che basegnan ina permissiun;
 
 b)
 
-il diever da temp da lavur;
+il diever dal temp da lavur;
 
 c)
 
 la consegna da taxas e d'indemnisaziuns.
 
+3 L'instanza da permissiun è il departament.
+
+Art.
+
+58
+
+Incumpatibilitad d'uffizis
+
+1 Las collavuraturas ed ils collavuraturs na dastgan betg esser a medem temp commembras u commembers da
+
+l'assamblea federala, dal cussegl grond, da la regenza, da las dretgiras chantunalas u dal cussegl da banca. Exceptads
+da quai èn collavuraturas e collavuraturs che han in grad d'occupaziun total da maximalmain 40 pertschient tar il
+chantun.
+2 Sch'ina collavuratura u sch'in collavuratur cun in grad d'occupaziun pli grond vegn elegì en ina da questas autoritads,
+
+sto il grad d'occupaziun vegnir reducì correspundentamain. Sche quai n'è betg pussaivel per motivs da manaschi, sto la
+relaziun da lavur vegnir terminada entaifer sis mais suenter l'elecziun.
+Art.
+
+59
+
+Post spezialisà e post da cussegliaziun
+
+1 L'uffizi da persunal e d'organisaziun è il post spezialisà ed il post da cussegliaziun per dumondas da persunal e
+
+d'organisaziun. El sustegna la regenza e l'administraziun tar la realisaziun da la politica da persunal ed tar l'applicaziun
+unitara dal dretg da persunal.
+2 L'uffizi da persunal e d'organisaziun collavura directamain cun tut las partiziuns administrativas. El prepara contracts,
+
+disposiziuns e conclus da natira dal dretg da persunal, uschenavant che la regenza na fixescha nagut auter. El
+examinescha, sche las decisiuns previsas correspundan als relaschs dal dretg da persunal ed a la pratica e po relaschar
+directivas specificas en ses champ d'incumbensas.
 Art.
 
 60
 
-Scolaziun e furmaziun supplementara
+Elavuraziun da datas
 
-1 La scolaziun e la furmaziun supplementara dals collavuraturs e dal persunal en emprendissadi vegnan promovidas.
-2 La regenza regla:
+1 Ils posts ch'èn incumbensads cun l'execuziun da la lescha èn autorisads d'elavurar datas da persunas ch'èn
 
-a)
+necessarias per la relaziun da lavur.
+2 Ils posts cumpetents dastgan dar vinavant datas da persunas a terzas persunas mo, sch'igl exista ina basa legala
 
-l'obligaziun da dumandar ina permissiun;
-
-b)
-
-la surpigliada dals custs;
-
-c)
-
-il diever da temp da lavur.
-
+correspundenta u sche las persunas pertutgadas han dà lur consentiment en scrit.
 Art.
 
 61
 
-Giudicament da la prestaziun e dal cumportament
+Cumissiun dal persunal
+1. incumbensas
 
-La prestaziun ed il cumportament dal collavuratur ston vegnir guiditgads periodicamain. En quest connex sto vegnir
-resguardada la basa d'organisaziun existenta.
+1 La cumissiun dal persunal è l'interlocutura e l'organ consultativ da la regenza en chaussas dal persunal.
+2 Ad ella vegnan suttamessas fatschentas dal persunal impurtantas sco midadas da la lescha dal persunal e da
+
+l'ordinaziun dal persunal e la fixaziun da la cumpensaziun da chareschia.
 Art.
 
 62
 
-Propostas davart il manaschi
+2. cumposiziun ed elecziun
 
-1 Propostas dals collavuraturs per meglierar la rentabilitad, l'organisaziun, la segirezza u la collavuraziun pon vegnir
+1 La cumissiun dal persunal sa cumpona dad indesch commembras e commembers e da diesch substitutas e substituts.
+2 La scheffa u il schef dal departament da finanzas maina il presidi. La regenza elegia las ulteriuras commembras ed ils
 
-recumpensadas.
-2 La regenza relascha in reglament per talas propostas davart il manaschi.
+ulteriurs commembers, las substitutas ed ils substituts e l'actuariat.
+3 Per l'elecziun da sis commembras e commembers e da sis substitutas e substituts han las associaziuns dal persunal in
 
-Art.
+dretg da proposta impegnativ. Sch'i na vegn betg chattada ina cunvegna davart la repartiziun dals sezs, decida la
+regenza definitivamain.
+4 Las associaziuns dal persunal pon vegnir envidadas a las sesidas sco observaturas.
 
-62a 78
+VI.
 
-Cassa da pensiun, repartiziun da las contribuziuns
+Cumpetenzas, protecziun giuridica e procedura
 
-Las contribuziuns a la cassa da pensiun vegnan repartidas sco suonda tranter ils collavuraturs ed il chantun:
+1.
 
-vegliadetgna tenor la
-LPP um / dunna
-
-contribuziun entira % lavurants %
-
-chantun %
-
-18–24
-
-2,5
-
-1,25
-
-1,25
-
-25–29
-
-13,0
-
-6,50
-
-6,50
-
-30–34
-
-15,0
-
-7,50
-
-7,50
-
-35–39
-
-17,0
-
-8,50
-
-8,50
-
-40–44
-
-19,0
-
-9,00
-
-10,00
-
-45–49
-
-21,0
-
-9,50
-
-11,50
-
-50–54
-
-23,0
-
-9,75
-
-13,25
-
-55–65
-
-25,0
-
-10,00
-
-15,00
+CUMPETENZAS
 
 Art.
 
 63
 
-Preparaziun da decisiuns concernent il dretg dal persunal
+Cumpetenzas d'engaschament e da desditga
 
-Disposiziuns e decisiuns concernent il dretg dal persunal vegnan preparadas da l'uffizi da persunal e d'organisaziun,
-sche la regenza na fixescha nagut auter. El examinescha, sche las propostas correspundan als relaschs concernent il
-dretg dal persunal ed a la pratica.
+1 Cun resalva d'autras disposiziuns èn cumpetents per ils engaschaments e per las desditgas:
+
+a)
+
+la regenza per las manadras e per ils manaders dals posts da servetsch, per lur substitutas e per lur substituts sco
+er per las secretarias e per ils secretaris dals departaments;
+
+b)
+
+ils departaments e la chanzlia chantunala per las ulteriuras collavuraturas e per ils ulteriurs collavuraturs a partir da
+la classa da salari 16;
+
+c)
+
+ils posts da servetsch per lur collavuraturas e per lur collavuraturs en las classas da salari 1 fin 15.
+
+2 Ils instituts chantunals autonoms pon fixar las cumpetenzas d'engaschament e da desditga tenor auters criteris.
+
 Art.
 
 64
 
-Elavuraziun da datas
+Ulteriuras cumpetenzas
+1. per l'administraziun
 
-Ils posts ch'èn incumbensads cun l'administraziun dal persunal èn autorisads da registrar e d'elavurar datas da
-persunas.
+1 Sch'i n'è fixà nagut auter en questa lescha u en ils relaschs executivs respectivs, valan ils departaments e la chanzlia
+
+chantunala sco instanzas cumpetentas per tut las decisiuns concernent il dretg da persunal.
+2 Sch'i na vegn betg chattada ina cunvegna tranter l'instanza cumpetenta e l'uffizi da persunal e d'organisaziun, decida la
+
+regenza definitivamain.
 Art.
 
 65
 
-Cumissiun dal persunal
-1. incumbensas
+2. per ils instituts chantunals autonoms e per las dretgiras chantunalas
 
-1 La cumissiun dal persunal è interlocutura ed organ consultativ da la regenza en chaussas dal persunal.
-2 Ad ella vegnan suttamessas fatschentas dal persunal impurtantas, sco:
+1 Ils instituts chantunals autonoms e las dretgiras chantunalas han las medemas cumpetenzas sco la regenza.
 
+Exceptadas da quai èn las disposiziuns da l'artitgel 4 alinea 2, da l'artitgel 20, da l'artitgel 29 alinea 2, da l'artitgel 35
+alinea 4, da l'artitgel 36 alinea 2, da l'artitgel 37 alinea 2 e da l'artitgel 73 alinea 2.
+2 Ils instituts chantunals autonoms e las dretgiras chantunalas fixeschan las instanzas cumpetentas. Resalvadas restan
+
+disposiziuns spezialas en las leschas d'organisaziun.
+3 L'uffizi da persunal e d'organisaziun prepara – sin dumonda e cunter indemnisaziun – contracts, disposiziuns e conclus
+
+dal dretg da persunal dals instituts chantunals autonoms sco er da las dretgiras chantunalas en il senn da l'artitgel 59
+alinea 2.
+4 La classificaziun da las plazzas sto vegnir coordinada cun l'uffizi da persunal e d'organisaziun. Sch'i na vegn betg
+
+chattada ina cunvegna tranter l'institut u tranter la dretgira e l'uffizi da persunal e d'organisaziun, decida definitivamain:
 a)
 
-midadas da l'ordinaziun dal persunal e da las disposiziuns executivas 79 ;
+la regenza tar ils instituts chantunals autonoms;
 
 b)
 
-la fixaziun da la cumpensaziun da la chareschia.
+la cumissiun designada dal cussegl grond tar las dretgiras chantunalas.
 
+5 Per lur collavuraturas e per lur collavuraturs pon ils instituts chantunals autonoms relaschar las disposiziuns executivas
+
+tar questa lescha.
+
+2.
 Art.
 
+PROTECZIUN GIURIDICA E PROCEDURA
 66
 
-2. cumposiziun ed elecziun
+Contestabladad da decisiuns concernent il dretg da persunal
 
-1 La cumissiun dal persunal sa cumpona dad indesch commembers e da diesch substituts.
-2 Il schef dal departament da finanzas funcziuna è il president. La regenza elegia ils ulteriurs commembers, ils substituts
+1 Cunter decisiuns dals departaments, da la chanzlia chantunala e dals posts da servetsch concernent il dretg da
 
-e l'actuar.
-3 Per l'elecziun da sis commembers e da sis substituts han las asscociaziuns dal persunal in dretg da proposta liant.
+persunal po vegnir fatg recurs administrativ.
 
-Sch'i na vegn betg chattada ina cunvegna davart la repartiziun dals sezs, decida la regenza definitivamain.
-4 A las sesidas po il president envidar represchentants d'associaziuns dal persunal sco observaturs.
+2 Cunter decisiuns dals posts da servetsch concernent il dretg da persunal po vegnir fatg recurs tar ils departaments,
 
+cunter decisiuns dals departaments e da la chanzlia chantunala concernent il dretg da persunal po vegnir fatg recurs tar
+la regenza.
+3 Cunter decisiuns da recurs dals departaments è il recurs tar la regenza admissibel mo, sch'in ulteriur recurs tar la
+
+dretgira administrativa è exclus.
+4 Cun in recurs tar la dretgira administrativa pon vegnir contestadas entaifer 30 dis dapi la communicaziun en scrit:
+
+a)
+
+desditgas da la relaziun da lavur suenter il temp d'emprova;
+
+b)
+
+reducziuns dal salari da dapli ch'in salari mensil ed ulteriuras pretensiuns da dretg patrimonial;
+
+c)
+
+pretensiuns tenor la lescha federala davart l'egualitad da dunna ed um.
+
+5 Per ils instituts chantunals autonoms vala – cun resalva da prescripziuns spezialas en las leschas d'organisaziun – la
+
+procedura pertutgant la contestabladad da decisiuns concernent il dretg da persunal.
+6 Cunter decisiuns d'ina dretgira chantunala concernent il dretg da persunal po vegnir fatg recurs entaifer 30 dis dapi la
+
+communicaziun en scrit tar l'autra dretgira chantunala, uschenavant ch'il dretg chantunal da persunal prevesa la
+contestabladad.
 Art.
 
 67
 
-Eveniments da tristezza
+Decisiuns giudizialas
 
-La regenza relascha in urden da protocol per eveniments da tristezza 80 .
-VII.
-
-Dretgs ed obligaziuns dals collavuraturs en uffizi accessori
-
+Sche la dretgira administrativa è da l'avis ch'ina decisiun concernent il dretg da persunal tenor l'artitgel 66 alinea 4 literas
+a e b na saja betg giustifitgada, relascha ella ina decisiun da constataziun correspundenta.
 Art.
 
 68
 
+Procedura en cas d'ina decisiun immediata
+
+Sch'ina decisiun immediata è necessaria en l'interess public, po ella vegnir prendida ad interim. Suenter sto l'attenziun
+giuridica vegnir concedida uschè svelt sco pussaivel.
+VII.
+
+Dretgs ed obligaziuns da las collavuraturas e dals collavuraturs en uffizi accessoric
+
+Art.
+
+69
+
 Champ d'applicaziun
 
-1 Per ils collavuraturs en uffizi accessori valan las disposiziuns da questa part, sche la regenza na fixescha nagut auter.
-2 La regenza relascha in'ordinaziun davart ils collavuraturs en uffizi accessori 81 .
+1 Per las collavuraturas e per ils collavuraturs en uffizi accessoric valan las disposiziuns da questa part, sche la lescha u
+
+sch'ils relaschs executivs na prevesan nagut auter e sche la regenza na fixescha nagut auter.
+2 La regenza relascha in'ordinaziun per las collavuraturas e per ils collavuraturs en uffizi accessoric.
 3 Questa ordinaziun:
 
 a)
 
-designescha ils collavuraturs en uffizi accessori;
+regla il champ d'applicaziun e la natira giuridica da las relaziuns d'uffizi;
 
 b)
 
-fixescha l'instanza electorala, sche quella n'è betg fixada tenor la lescha;
+nominescha l'instanza electorala, sche quella n'è betg fixada tenor la lescha;
 
 c)
 
-regla la durada e la schliaziun da la relaziun d'uffizi;
+regla la durada e la schliaziun da las relaziuns d'uffizi;
 
 d)
 
-fixescha l'indemnisaziun da lavur sin basa da l'artitgel 69;
+fixescha l'indemnisaziun da lavur sin basa da l'artitgel 70;
 
 e)
 
@@ -1372,10 +1138,17 @@ regla l'indemnisaziun da spesas;
 
 f)
 
-fixescha ils detagls davart indemnisaziuns pauschalas, davart fixums e davart parts da taxas.
-69 82
+fixescha ils detagls davart indemnisaziuns pauschalas, davart fixums e davart parts da taxas;
+
+g)
+
+cuntegna ulteriuras disposiziuns sco davart l'obligaziun dal secret professiunal, davart l'ediziun d'actas, davart la
+perditga davant dretgira, davart l'infurmaziun da las medias, davart l'assistenza giuridica, davart la protecziun da
+datas e davart la recusaziun.
 
 Art.
+
+70
 
 Indemnisaziun da lavur
 
@@ -1387,337 +1160,125 @@ francs
 
 1
 
-200.–
+250
 
 2
 
-175.–
+220
 
 3
 
-150.–
+190
 
 4
 
-140.–
+175
 
 5
 
-125.–
+160
 
-2 Per incumbensas spezialas po la regenza augmentar las indemnisaziuns tenor l'alinea 1 per maximalmain 50
+2 En cas motivads po la regenza augmentar las indemnisaziuns tenor l'alinea 1 per maximalmain 50 pertschient u
 
-pertschient u integrar stgalims intermediars.
+integrar stgalims intermediars. En situaziuns excepziunalas spezialas po la regenza divergiar da questas tariffas.
 3 La regenza po adattar periodicamain questas tariffas a la chareschia.
 
 VIII.
 
-1.
-
-Cumpetenza, protecziun giuridica e procedura
-
-CUMPETENZAS
+Disposiziuns finalas
 
 Art.
-
-70 83
-
-Cumpetenzas d'engaschament
-
-Cun resalva d'autras disposiziuns èn cumpetents per ils engaschaments:
-a)
-
-la regenza per ils collavuraturs en plazza cumplaina e parziala da las classas da salari 21 fin 28;
-
-b)
-
-ils schefs dals departaments ed il chancelier per lur collavuraturs en plazza cumplaina e parziala da las classas da
-salari 16 fin 20 e per tut ils gidanters davent da la classa da salarisaziun 16;
-
-c)
-
-ils schefs dals posts da servetsch per collavuraturs da las classas da salari 1 fin 15;
-
-d)
-
-84 las dretgiras dal chantun, la cumissiun administrativa da l'assicuranza d'edifizis, la cumissiun administrativa da la
-
-cassa per donns elementars, la cumissiun administrativa da l'assicuranza sociala ed il cussegl da scola dal center
-da furmaziun per la sanadad ed ils fatgs socials per lur collavuraturs tenor la litera a;
-85 ils presidents da las dretgiras, la direcziun da l'assicuranza d'edifizis, la direcziun da la cassa da donns
-
-e)
-
-elementars, la direcziun da l'institut d'assicuranza sociala e la direcziun dal center da furmaziun per la sanadad ed
-ils fatgs socials per lur collavuraturs tenor las literas b e c.
-Art.
-1
 
 71
 
-Ulteriuras cumpetenzas
-1. per l'administraziun
+Midada dal dretg vertent
 
-86 Sch'i n'è fixà nagut auter en questa ordinaziun u en las disposiziuns executivas respectivas, valan ils departaments
-
-u la chanzlia chantunala sco instanzas cumpetentas per tut las decisiuns concernent il dretg da persunal.
-2 Sch'i na vegn betg chattada ina cunvegna tranter l'instanza cumpetenta e l'uffizi da persunal e d'organisaziun, decida la
-
-regenza.
-Art.
-
-72 87
-
-2. 88 per las dretgiras chantunalas, per l'institut d'assicuranza d'edifizis e per la cassa da donns
-elementars sco er per l'institut d'assicuranza sociala e per il center da furmaziun per la sanadad ed
-ils fatgs socials
-
-1 89 Las dretgiras chantunalas, la cumissiun administrativa da l'assicuranza d'edifizis, la cumissiun administrativa da la
-
-cassa per donns elementars, la cumissiun administrativa da l'institut d'assicuranza sociala ed il cussegl da scola dal
-center da furmaziun per la sanadad ed ils fatgs socials han las medemas cumpetenzas per lur collavuraturs sco la
-regenza. Resalvà resta l'artitgel 63.
-
-2 90 Per ils presidents da las dretgiras, per la direcziun da l'assicuranza d'edifizis, per la direcziun da la cassa da donns
-
-elementars, per la direcziun da l'institut d'assicuranza sociala sco er per la direcziun dal center da furmaziun per la
-sanadad ed ils fatgs socials vala l'artitgel 71 alinea 1 confurm al senn.
-3 Sch'i na vegn cuntanschì nagina cunvegna tranter l'instanza cumpetenta e l'uffizi da persunal e d'organisaziun per
-
-classifitgar las plazzas e las funcziuns tenor l'artitgel 16 alineas 1 e 2, decida definitivamain:
-a)
-
-la cumissiun da gestiun dal cussegl grond per ils collavuraturs da las dretgiras chantunalas;
-
-b)
-
-91 la regenza per ils collavuraturs da l'institut d'assicuranza d'edifizis, da la cassa da donns elementars, da l'institut
-
-d'assicuranza sociala e dal center da furmaziun per la sanadad ed ils fatgs socials.
-
-2.
-
-PROTECZIUN GIURIDICA
-
-Art.
-
-73 92
-
-Contestabladad da decisiuns concernent il dretg da persunal
-
-1 Cunter decisiuns dals departaments, da la chanzlia chantunala e dals posts da servetsch concernent il dretg da
-
-persunal po vegnir fatg recurs administrativ.
-2 Cunter decisiuns dals posts da servetsch concernent il dretg da persunal po vegnir fatg recurs tar ils departaments,
-
-cunter decisiuns dals departaments e da la chanzlia chantunala concernent il dretg da persunal po vegnir fatg recurs tar
-la regenza.
-3 Cunter decisiuns da recurs dals departaments è il recurs tar la regenza mo admissibel, sch'in ulteriur recurs tar la
-
-dretgira administrativa è exclus.
-4 Cun in recurs tar la dretgira administrativa pon vegnir contestadas entaifer 20 dis dapi la communicaziun en scrit:
-
-a)
-
-desditgas da la relaziun da lavur suenter il temp d'emprova;
-
-b)
-
-reducziuns dal salari da dapli ch'in salari mensil;
-
-c)
-
-pretensiuns tenor la lescha federala davart l'egualitad da dunna ed um.
-
-5
-
-93 Per las dretgiras chantunalas, per l'institut d'assicuranza d'edifizis, per la cassa da donns elementars, per l'institut
-
-d'assicuranza sociala e per il center da furmaziun per la sanadad ed ils fatgs socials vala confurm al senn la procedura
-concernent la contestabladad da decisiuns concernent il dretg da persunal.
-Art.
-
-74 94
-
-Decisiuns giudizialas
-
-1 Sche la dretgira administrativa è da l'avis ch'ina decisiun concernent il dretg da persunal tenor l'artitgel 73 alinea 4 na
-
-saja betg giustifitgada, relascha ella ina decisiun da constataziun corrrespundenta.
-2 Sch'il departament u sche la regenza na midan betg la decisiun davart la desditga da la relaziun da lavur, ha la persuna
-
-pertutgada il dretg d'ina indemnisaziun dal donn ch'è resultà.
-
-3.
-Art.
-
-PROCEDURA
-75 95
-
-Attenziun giuridica
-
-1 Avant mintga decisiun administrativa engrevgianta sto vegnir dada la pussaivladad a la persuna pertutgada da prender
-
-posiziun en scrit u a bucca.
-2 Sch'i fa basegn d'ina decisiun immediata en l'interess public, po quella vegnir prendida provisoriamain. L'audienza sto
-
-vegnir prendida suenter il pli prest pussaivel.
-3 Tgi che vegn pertutgà d'ina decisiun, ha il dretg da prender invista da las actas.
-
-Art.
-
-76
-
-Dretg da represchentanza e giurisdicziun gratuita
-
-1 Sch'i vegn introducida ina procedura cunter in collavuratur, stoi vegnir rendì attent ch'el possia sa laschar
-
-represchentar.
-2 Per la giurisdicziun gratuita en la procedura da recurs valan confurm al senn las disposiziuns correspundentas da la
-
-lescha chantunala davart la dretgira administrativa (LDA) 96 .
-
-Art.
-
-77
-
-Ulteriuras disposiziuns da procedura
-
-Per la procedura e per la protecziun giuridica valan dal rest confurm al senn las disposiziuns da la part II (La procedura
-en fatgs administrativs) da la lescha davart la procedura en fatgs administrativs e constituziunals (LPAC) 97 .
-IX.
-
-Disposiziuns transitorias e finalas
-
-Art.
-
-78
-
-Aboliziun dal dretg vertent
-
-Cun l'entrada en vigur da questa ordinaziun vegnan abolidas tut las disposiziuns dal cussegl grond che stattan en
-cuntradicziun cun ella, spezialmain l'ordinaziun davart la relaziun da servetsch dals funcziunaris dal chantun Grischun
-(ordinaziun dal persunal) dals 29 da november 1951 98 .
-Art.
-
-79 99
-
-Art.
-
-80 100
-
-Art.
-
-81 101
-
-Art.
-
-82
-
-Disposiziuns executivas
-
-La regenza relascha las disposiziuns executivas necessarias 102 .
-Art.
-
-83
-
-Entrada en vigur
-
-1 La regenza metta en vigur questa ordinaziun 103 .
-2 Supplementarmain ha il cussegl grond decidì la suandanta disposiziun transitoria:
-
-Per las disposiziuns davart il temp da lavur, davart il sistem da salarisaziun, davart il 13avel salari mensil e davart
-l'indemnisaziun dals collavuraturs en uffizi accessori – ch'èn vegnidas surpigliadas senza midadas or da la revisiun
-parziala dals 30 da settember 1987 –, ha cumenzà il temp da bloccada da dus onns tenor l'artitgel 3 alinea 1 cifra 2
-CC 104 il 1. da schaner 1988 e finescha pia – malgrà questa revisiun totala – ils 31 da december 1989.
-Disposiziuns finalas tar la midada da l'ordinaziun dal persunal dals 29 da settember 1994 105
-
-X.
-Art.
-
-84
-
-Possess actual dal salari tenor l'import
-
-Sche la plazza d'in collavuratur vegn classifitgada pli bass cun il nov sistem da salari, vegni garantì il possess actual
-areguard l'import.
-Art.
-
-85
-
-Adattaziun dal dretg vertent
-
-Ils suandants relaschs vegnan midads:
+Cun l'entrada en vigur da questa lescha vegnan midads ils relaschs qua sutvart sco suonda:
 1.
 
-Ordinaziun davart la cassa da pensiun chantunala dal Grischun 106 :
-Artitgel 22
-Il salari maximal assicurabel correspunda al salari da basa da la 25avla classa da salari, stgalim da salari 18,
-reducida per la deducziun da coordinaziun.
+Lescha davart l'organisaziun dals servetschs psichiatrics chantunals e da las chasas chantunalas da
+dimora per persunas cun impediments psichics dal chantun Grischun (lescha davart l'organisaziun da la
+psichiatria) dals 10 da zercladur 2001 (DG 500.900)
+Art. 12 Persunal
+1. en general
+Las relaziuns da lavur èn da natira da dretg public e sa drizzan tenor la lescha davart la relaziun da lavur da las
+collavuraturas e dals collavuraturs dal chantun Grischun (lescha dal persunal, LP).
+Art. 12a 2. contestabladad da decisiuns concernent il dretg da persunal
+1 Tar la cumissiun administrativa po vegnir fatg recurs administrativ cunter:
 
+a)
+
+decisiuns concernent il dretg da persunal ch'èn vegnidas prendidas dal presidi da la cumissiun
+administrativa e da la direcziun;
+
+b)
+
+decisiuns concernent il dretg da persunal, cunter las qualas igl è admissibel da recurrer tar la dretgira
+administrativa.
+
+2 Cunter decisiuns concernent il dretg da persunal ch'èn vegnidas prendidas da la presidenta u dal president da la
+
+direcziun, cunter las qualas in recurs tar la cumissiun administrativa è exclus, po vegnir fatg recurs tar il presidi da
+la cumissiun administrativa.
+3 Decisiuns concernent il dretg da persunal ch'èn vegnidas prendidas da las ulteriuras collavuraturas e dals ulteriurs
+
+collavuraturs, cunter las qualas in recurs tar la cumissiun administrativa è exclus, pon vegnir contestadas en
+emprima instanza tar la presidenta u tar il president da la direcziun ed en segunda instanza tar il presidi da la
+cumissiun administrativa.
 2.
 
-Conclus dal cussegl grond dals 24 da matg 1965 davart las pajas dals commembers da la regenza 107 :
-cifra 1
-La paja fundamentala annuala dals cussegliers guvernativs importa 118 pertschient dal maximum da la pli auta
-classa da salarisaziun inclusiv il tredeschavel salari mensil tenor l'ordinaziun dal persunal.
+Lescha davart las finanzas dal chantun Grischun dals 18 da zercladur 2004 (DG 710.100)
+Art. 20 al. 2 lit. h
+per spustaments da credits en il sectur dals custs da persunal da l'administraziun chantunala sco er mintgamai
+entaifer ils credits dals custs reals d'in post da servetsch ed entaifer ils credits da cumplettaziun da las singulas
+categorias da vias;
 
 3.
 
-Ordinaziun davart la salarisaziun dals presidents e dals derschaders da la dretgira chantunala e da la dretgira
-administrativa 108 :
-Artitgel 1
-Il salari fundamental annual dal president da la dretgira chantunala e dal president da la dretgira administrativa
-importa mintgamai 107 pertschient, quel dals vicepresidents mintgamai 102 pertschient dal maximum da la classa
-da salarisaziun la pli auta inclusiv il tredeschavel salari mensil tenor l'ordinaziun dal persunal. Tar ils salaris
-fundamentals vertents vegnan quintads ils medems supplements socials sco per il persunal chantunal.
+Lescha davart l'incumpatibilitad d'uffizis en il chantun Grischun (lescha d'incumpatibilitad) dals 3 da mars
+1968 (DG 170.010)
+Art. 3
+abolì
+Art. 4
+abolì
+
+4.
+
+Lescha davart la cassa da pensiun chantunala dal Grischun (LCPG) dals 16 da zercladur 2005 (DG 170.450)
+Art. 30
+abolì
 
 Art.
 
-86 109
-Disposiziuns finalas tar la midada da l'ordinaziun dal persunal dals 29 da mars 2000 110
+72
 
-XI.
+Disposiziuns transitoricas
+
+1 Questa lescha vala er per proceduras pendentas. Sche l'autoritad u sch'il post da servetsch s'occupa gia d'in cas,
+
+mantegna ella u el sia cumpetenza.
+2 Per fixar la salarisaziun individuala per l'onn 2007 valan las disposiziuns da l'ordinaziun dal persunal che vegn abolida
+
+tras questa lescha, cunzunt l'artitgel 14 alineas 3 fin 5.
+3 Sche collavuraturas e sche collavuraturs èn vegnids elegids – avant che questa lescha entria en vigur – en in'autoritad,
+
+da la quala il mandat n'è betg cumpatibel cun l'engaschament tar il chantun tenor l'artitgel 58, dastgan ellas ed els
+exequir il mandat fin a la fin da la perioda d'uffizi.
 Art.
 
-87 111
+73
 
-Aboliziun dal dretg vertent
+Referendum ed entrada en vigur
 
-Il suandant relasch vegn abolì:
-Ordinaziun davart l'assicuranza dal persunal chantunal cunter accidents dals 24 da november 1983.
-Art.
+1 Questa lescha è suttamessa al referendum facultativ 5 .
+2 La regenza fixescha il termin da l'entrada en vigur 6 da questa lescha.
+3 L'artitgel 65 alinea 5 entra mo en vigur, sche la revisiun parziala da l'artitgel 50 da la constituziun chantunala vegn
 
-88 112 Disposiziuns transitorias
-1. congedi per ina collavuraziun da blers onns
-
-Ils collavuraturs che disponan l'onn da l'entrada en vigur da questa revisiun parziala da dapli che 10, dentant da pli pauc
-che 15 onns da lavur e stattan uschia en in onn intermediar, survegnan in congedi pajà proporziunalmain. Quel importa
-dus dis per mintga onn avant ch'il 15avel onn da lavur u avant ch'il pensiunament è ademplì.
-Art.
-
-89 113
-
-2. supplement dal lieu da lavur
-
-1 A collavuraturs che han custs da viver extraordinariamain gronds pervi dal lieu da lavur po la regenza conceder ina
-
-indemnisaziun dal lieu da lavur.
-2 L'indemnisaziun dal lieu da lavur vegn abolida per il 1. da schaner 2004. La regenza regla la reducziun successiva.
-
-Art.
-
-90 114
-
-Artitgel d'experiment per novs models da la gestiun publica
-
-Per experimentar en moda limitada novs models da gestiun publica (projects da pilot) po la regenza concluder
-divergenzas da las disposiziuns da l'ordinaziun dal persunal per singuls posts da servetsch e per manaschis
-subvenziunads.
+acceptada 7 .
 annotaziun finala
 1
 
-versiun tenor CCG dals 29 da mars 2000; M dals 14 da december 1999, 413; PCG 1999/2000, 939
+PCG 2005/2006, 1299
 
 2
 
@@ -1725,448 +1286,20 @@ DG 110.100
 
 3
 
-M dals 29 da matg 1989, 75; PCG 1989/90, 397
+pagina 1989
 
 4
 
-versiun tenor CCG dals 29 da settember 1994; M dals 13 da zercladur 1994, 315, PCG 1994/95, 424
+CS 220
 
 5
 
-integraziun tenor CCG dals 29 da settember 1994; vesair A tar l'art. 1
+il termin da referendum è scadì ils 27 da december 2006 senza esser vegnì duvrà
 
 6
 
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
+messa en vigur cun CR dals 12 da december 2006 per il 1. da schaner 2007
 
 7
 
-integraziun tenor CCG dals 29 da matg 2002; M dals 5 da favrer 2002, 57; PCG 2002/2003, 116
-
-8
-
-DG 170.410
-
-9
-
-CS 220
-
-10
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-11
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-12
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-13
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-14
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-15
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-16
-
-abolì tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-17
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-18
-
-abolì tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-19
-
-versiun resp. aboliziun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-20
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-21
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-22
-
-integraziun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-23
-
-integraziun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-24
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-25
-
-versiun tenor CCG dals 26 da matg 1993; M dals 23 da favrer 1993, 69; PCG 1993/94, 82
-
-26
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-27
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-28
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-29
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-30
-
-versiun tenor CCG dals 29 da settember 1994; vesair A tar l'art. 1
-
-31
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-32
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-33
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-34
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-35
-
-abolì tenor CCG dals 29 da settember 1994; vesair A tar l'art. 1
-
-36
-
-versiun tenor CCG dals 29 da settember 1994; vesair A tar l'art. 1
-
-37
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-38
-
-integraziun tenor CCG dals 29 da settember 1994; vesair A tar l'art. 1
-
-39
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-40
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-41
-
-versiun resp. aboliziun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-42
-
-integraziun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-43
-
-DG 548.100
-
-44
-
-versiun tenor CCG dals 29 da settember 1994; vesair A tar l'art. 1
-
-45
-
-integraziun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-46
-
-abolì tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-47
-
-abolì tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-48
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-49
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-50
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-51
-
-versiun vertenta cf. art. 30 da la lescha davart la cassa da pensiun, DG 170.450; entrada en vigur il 1. da schaner 2006
-
-52
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-53
-
-abolì tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-54
-
-integraziun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-55
-
-versiun vertenta cf. art. 30 da la lescha davart la cassa da pensiun, DG 170.450; entrada en vigur il 1. da schaner 2006
-
-56
-
-abolì tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-57
-
-abolì tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-58
-
-abolì tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-59
-
-integraziun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-60
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-61
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-62
-
-betg publitgadas en la CUL
-
-63
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-64
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-65
-
-versiun tenor CCG dals 30 da november 1999; M vesair preventiv 2000, pagina A83, PCG 1999/2000, 604
-
-66
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-67
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-68
-
-abolì tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-69
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-70
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-71
-
-abolì tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-72
-
-abolì tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-73
-
-abolì tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-74
-
-abolì tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-75
-
-abolì tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-76
-
-abolì tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-77
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-78
-
-integraziun tenor l'art. 44 da l'ordinaziun davart la cassa da pensiun, DG 170.450
-
-79
-
-DG 170.410
-
-80
-
-betg publitgà en la CUL
-
-81
-
-DG 170.420
-
-82
-
-versiun tenor CCG dals 30 da matg 1990; vesair A tar l'art. 14
-
-83
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-84
-
-integraziun tenor CCG dals 29 da matg 2002; vesair A tar l'art. 1a lit. d
-
-85
-
-integraziun tenor CCG dals 29 da matg 2002; vesair A tar l'art. 1a lit. d
-
-86
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-87
-
-versiun tenor l'art. 12 lit. a OECGtLItLAVS/LAI, DG 544.010
-
-88
-
-versiun tenor CCG dals 29 da matg 2002; vesair A tar l'art. 1a lit. d
-
-89
-
-versiun tenor CCG dals 29 da matg 2002; vesair A tar l'art. 1a lit. d
-
-90
-
-versiun tenor CCG dals 29 da matg 2002; vesair A tar l'art. 1a lit. d
-
-91
-
-versiun tenor CCG dals 29 da matg 2002; vesair A tar l'art. 1a lit. d
-
-92
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-93
-
-versiun tenor CCG dals 29 da matg 2002; vesair A tar l'art. 1a lit. d
-
-94
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-95
-
-versiun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-96
-
-DG 370.100
-
-97
-
-DG 370.500
-
-98
-
-DG 170.400 e midadas tenor il register da materias dal DG
-
-99
-
-abolì tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-100
-
-abolì tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-101
-
-abolì tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-102
-
-DG 170.410
-
-103
-
-messa en vigur cun il conclus dals 26 da favrer 1990 per il 1. da fanadur 1990
-
-104
-
-DG 110.100
-
-105
-
-integraziun cun CCG dals 29 da settember 1994, vesair A tar l'art. 1
-
-106
-
-DG 170.450
-
-107
-
-DG 170.380
-
-108
-
-DG 173.140
-
-109
-
-abolì tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-110
-
-integraziun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-111
-
-integraziun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-112
-
-integraziun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-113
-
-integraziun tenor CCG dals 29 da mars 2000; vesair A tar il titel
-
-114
-
-integraziun tenor CCG dals 29 da mars 2000; vesair A tar il titel
+questa revisiun parziala è vegnida acceptada dal pievel ils 24 da settember 2006
