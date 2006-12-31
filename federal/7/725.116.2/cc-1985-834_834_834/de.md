@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/834_834_834"
 title: "Bundesgesetz vom 22. März 1985 über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassen- und Luftverkehr zweckgebundener Mittel (MinVG)"
 short: "MinVG"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/834_834_834/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-834_834_834-20050101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/834_834_834/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-834_834_834-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -77,23 +77,14 @@ berücksichtigt.
 
 Öffentliche Werke
 
-1.
-
-Beiträge an die Aufhebung oder Sicherung von Niveauübergängen, an
-private Anschlussgeleise und an andere Massnahmen zur Trennung von
-öffentlichem und privatem Verkehr;
-Beiträge zur Förderung des kombinierten Verkehrs und des Transportes
+1.8 Beiträge an Massnahmen zur Trennung von öffentlichem und privatem
+Verkehr sowie an private Anschlussgeleise;
+2. Beiträge zur Förderung des kombinierten Verkehrs und des Transportes
 begleiteter Motorfahrzeuge;
-...8
-Beiträge an strassenverkehrsbedingte Umweltschutzmassnahmen;
-Beiträge an strassenverkehrsbedingte Landschaftsschutzmassnahmen;
-Beiträge an Schutzbauten gegen Naturgewalten längs Strassen;
-
-2.
-3.
-4.
-5.
-6.
+3. ...9
+4. Beiträge an strassenverkehrsbedingte Umweltschutzmassnahmen;
+5. Beiträge an strassenverkehrsbedingte Landschaftsschutzmassnahmen;
+6. Beiträge an Schutzbauten gegen Naturgewalten längs Strassen;
 d.
 
 für nicht werkgebundene Beiträge:
@@ -142,9 +133,12 @@ gelegt; er beträgt mindestens 12 Prozent der für den Strassenverkehr bestimmte
 Mineralölsteuer.
 
 8
+9
 
 2
 
+Fassung gemäss Ziff. I 8 des BG vom 19. Dez. 2003 über das Entlastungsprogramm
+2003, in Kraft seit 1. Jan. 2007 (AS 2004 1633 1647 4625 Ziff. II; BBl 2003 5615).
 Aufgehoben durch Ziff. I 7 des BG vom 24. März 1995 über die Sanierungsmassnahmen
 1994 (AS 1995 3517 5365, 1998 2308 Art. 1; BBl 1995 I 89).
 
@@ -199,14 +193,14 @@ strasse von überwiegendem gesamtschweizerischem Interesse, so kann der Bundesra
 Höchstansatz darf jedoch um höchstens 7 Prozent der anrechenbaren Kosten überschritten werden.
 4 Die Kantone tragen die Kosten für den Bau von Anlagen im Sinne von Artikel 6
 
-des Bundesgesetzes vom 8. März 19609 über die Nationalstrassen vollumfänglich,
+des Bundesgesetzes vom 8. März 196010 über die Nationalstrassen vollumfänglich,
 die auf ihren Wunsch erstellt werden und überwiegend kantonalen, regionalen oder
 lokalen Interessen dienen. Ausnahmsweise kann der Bund dem Kanton entsprechend
 dessen Finanzkraft Finanzhilfen von 15–30 Prozent der anrechenbaren Kosten
-gewähren.10
+gewähren.11
 
-9
 10
+11
 
 SR 725.11
 Eingefügt durch Ziff. I 7 des BG vom 24. März 1995 über die Sanierungsmassnahmen
@@ -242,7 +236,7 @@ d.
 die Aufwendungen für Umwelt- und Landschaftsschutzmassnahmen sowie
 Schutzmassnahmen gegen Naturgewalten;
 
-e.11 die Kosten der Einrichtungen, die der Sicherheit und der Entlastung der
+e.12 die Kosten der Einrichtungen, die der Sicherheit und der Entlastung der
 Strasse dienen, wie Chemiewehrstützpunkte, Vorrichtungen für Gewichtskontrollen, Abstellspuren und -flächen.
 2 Nicht anrechenbar sind die Kosten der Nebenanlagen an Nationalstrassen sowie
 
@@ -257,7 +251,7 @@ angemessene Verzinsung bevorschussen oder in Härtefällen Darlehen gewähren.
 Der Bundesrat bestimmt die Einzelheiten des Zahlungsverkehrs.
 
 2. Abschnitt: Beteiligung an den Unterhalts- und Betriebskosten
-Art. 1012
+Art. 1013
 
 Höhe der Beteiligung
 
@@ -272,8 +266,8 @@ Finanzkraft unzumutbar belastet, so kann der Bundesrat die Beteiligung um höchs
 3 Der Bund übernimmt 40–80 Prozent der anrechenbaren Kosten für den Betrieb der
 
 Nationalstrassen. Wird ein Kanton durch die Kosten für den Betrieb seiner Nationalstrassen im Verhältnis zu seinem Interesse an der Strasse und seiner Finanzkraft
-11
 12
+13
 
 4
 
@@ -293,7 +287,7 @@ der Belastung der Kantone durch die Nationalstrassen, ihrem Interesse an diesen
 Strassen und ihrer Finanzkraft.
 5 An die Kosten der Erneuerung und des baulichen Unterhalts von Anlagen im Sinne
 
-von Artikel 6 des Bundesgesetzes vom 8. März 196013 über die Nationalstrassen, die
+von Artikel 6 des Bundesgesetzes vom 8. März 196014 über die Nationalstrassen, die
 überwiegend kantonalen, regionalen oder lokalen Interessen dienen und auf Wunsch
 der Kantone erstellt wurden, kann der Bund im gleichen Umfang wie für deren
 Erstellung Finanzhilfen gewähren.
@@ -312,9 +306,9 @@ der Bauaufsicht und der Verwaltung.
 
 Sicherheit und Betriebsbereitschaft der Strassen notwendig sind, wie die Schadenwehren, die Schneeräumung und Reinigung der Fahrbahnen und Standspuren sowie
 die Pflege der Mittelstreifen und der Böschungen, alle Arbeiten zur Erhaltung einer
-dauernden Betriebsbereitschaft der Verkehrseinrichtungen sowie kleinere Reparaturen.14 Anrechenbar sind die Kosten der Projektierung, der Arbeiten selbst, der Aufsicht und der Verwaltung.
-3 ...15
-4 Der Bundesrat bestimmt die anrechenbaren Kosten im einzelnen und regelt den
+dauernden Betriebsbereitschaft der Verkehrseinrichtungen sowie kleinere Reparaturen.15 Anrechenbar sind die Kosten der Projektierung, der Arbeiten selbst, der Aufsicht und der Verwaltung.
+3 ...16
+4 Der Bundesrat bestimmt die anrechenbaren Kosten im Einzelnen und regelt den
 
 Zahlungsverkehr.
 
@@ -329,9 +323,9 @@ dessen Bau der Bund Beiträge gewährt.
 2 Das Hauptstrassennetz umfasst Strassen von allgemein schweizerischer oder inter-
 
 nationaler Bedeutung, die nicht dem Nationalstrassennetz angehören.
-13
 14
 15
+16
 
 SR 725.11
 Fassung gemäss Art. 6 Ziff. 3 des Verkehrsverlagerungsgesetzes vom 8. Okt. 1999,
@@ -384,7 +378,7 @@ Beitragssätze
 1 Die Beiträge des Bundes an die Kosten des Ausbaues oder Neubaues von Haupt-
 
 strassen im Alpengebiet und im Jura betragen 40–70 Prozent und ausserhalb dieser
-Gebiete 15–55 Prozent der anrechenbaren Kosten.16
+Gebiete 15–55 Prozent der anrechenbaren Kosten.17
 2 Der Bundesrat bestimmt die Beitragssätze nach dem Interesse des Kantons an der
 
 betreffenden Strasse, nach seiner Finanzkraft, seinen Strassenlasten und den Kosten
@@ -395,7 +389,7 @@ Verhältnis zu seiner Finanzkraft unzumutbar belastet, so kann der Bundesrat den
 Beitrag über den Höchstansatz hinaus erhöhen. Der Höchstansatz darf jedoch um
 höchstens 5 Prozent der anrechenbaren Kosten überschritten werden.
 3bis An Projekte, deren anrechenbare Kosten unter 2,5 Millionen Franken liegen,
-werden keine Beiträge geleistet.17
+werden keine Beiträge geleistet.18
 4 Der Bundesrat legt die Beitragsvoraussetzungen fest und teilt nach Anhören der
 
 Kantone in den Mehrjahresprogrammen die Mittel zu.
@@ -405,8 +399,8 @@ Anrechenbare Kosten
 
 1 Anrechenbar sind:
 
-16
 17
+18
 
 6
 
@@ -449,7 +443,7 @@ Art. 16
 
 Enteignungsrecht
 
-Die Kantone können in ihren Ausführungsbestimmungen vorschreiben, dass Enteignungen nach dem Bundesgesetz vom 20. Juni 193018 über die Enteignung durchgeführt werden. Für diesen Fall wird ihnen das Enteignungsrecht im Sinne von Artikel 3 Absatz 2 des Bundesgesetzes vom 20. Juni 1930 über die Enteignung
+Die Kantone können in ihren Ausführungsbestimmungen vorschreiben, dass Enteignungen nach dem Bundesgesetz vom 20. Juni 193019 über die Enteignung durchgeführt werden. Für diesen Fall wird ihnen das Enteignungsrecht im Sinne von Artikel 3 Absatz 2 des Bundesgesetzes vom 20. Juni 1930 über die Enteignung
 übertragen.
 Art. 17
 
@@ -459,26 +453,30 @@ Die Kantone bauen, unterhalten und betreiben die Hauptstrassen.
 
 5. Kapitel: Übrige werkgebundene Beiträge
 1. Abschnitt:
-Beiträge an die Aufhebung oder Sicherung von Niveauübergängen,
-an private Anschlussgeleise und an andere Massnahmen zur Trennung
-von öffentlichem und privatem Verkehr
+Beiträge an Massnahmen zur Trennung von öffentlichem und
+privatem Verkehr sowie an private Anschlussgeleise20
 Art. 18
 
 Grundsatz
 
-1 Der Bund fördert die Aufhebung oder Sicherung von Niveauübergängen; er unter-
+1 Der Bund unterstützt Massnahmen zur Trennung von öffentlichem und privatem
 
-stützt Massnahmen zur Trennung von öffentlichem und privatem Verkehr. Den Vorrang haben Massnahmen, welche die Verkehrssicherheit rasch und wirksam heben,
-sowie solche, die dem Umweltschutz dienen. Der Bund kann überdies Beiträge an
-die Kosten der Erstellung privater Anschlussgeleise leisten.
-2 Bei der Bemessung der Beiträge an die Erstellung, die Ergänzung und den Umbau
-
-von Anlagen zur Sicherung von Niveauübergängen werden die Aufwendungen für
-Unterhalt und Erneuerung mitberücksichtigt.
+Verkehr.21
+2 ...22
 3 Der Bund leistet seine Beiträge an die Gesamtkosten.
-18
+
+19
+20
+21
+22
 
 SR 711
+Fassung gemäss Ziff. I 8 des BG vom 19. Dez. 2003 über das Entlastungsprogramm
+2003, in Kraft seit 1. Jan. 2007 (AS 2004 1633 1647 4625 Ziff. II; BBl 2003 5615).
+Fassung gemäss Ziff. I 8 des BG vom 19. Dez. 2003 über das Entlastungsprogramm
+2003, in Kraft seit 1. Jan. 2007 (AS 2004 1633 1647 4625 Ziff. II; BBl 2003 5615).
+Aufgehoben durch Ziff. I 8 des BG vom 19. Dez. 2003 über das Entlastungsprogramm
+2003, mit Wirkung seit 1. Jan. 2007 (AS 2004 1633 1647 4625 Ziff. II; BBl 2003 5615).
 
 7
 
@@ -493,25 +491,21 @@ Beitragssätze
 2 Der Bundesrat bestimmt die Beitragssätze nach den Kosten der Massnahmen und
 
 nach der Finanzkraft der Beteiligten.
-3 Werden
+3 Werden die Beteiligten durch die Kosten der Massnahmen zur Trennung des Ver-
 
-die Beteiligten durch die Kosten für die Aufhebung oder Sicherung
-von Niveauübergängen oder durch Massnahmen zur Trennung des Verkehrs im
-Verhältnis zu ihrer Finanzkraft unzumutbar belastet, so kann der Bundesrat den
-Beitrag über den Höchstansatz hinaus erhöhen. Der Höchstansatz darf jedoch um
-höchstens 10 Prozent der anrechenbaren Kosten überschritten werden.
-
+kehrs im Verhältnis zu ihrer Finanzkraft unzumutbar belastet, so kann der Bundesrat
+den Beitrag über den Höchstansatz hinaus erhöhen.23 Der Höchstansatz darf jedoch
+um höchstens 10 Prozent der anrechenbaren Kosten überschritten werden.
 4 Der Bundesrat teilt nach Anhören der Kantone die Mittel zu.
 
-Art. 20
+Art. 2024
 
 Verhältnis zu andern Anteilen und Beiträgen
 (Nationalstrassen und Hauptstrassen)
 
-Werden an die Aufhebung oder Sicherung von Niveauübergängen oder an bauliche
-Massnahmen zur Trennung des Verkehrs bereits aufgrund des Nationalstrassen- oder
-des Hauptstrassenrechts Anteile und Beiträge ausgerichtet, so sind die Artikel 18
-und 19 sinngemäss anwendbar.
+Werden an bauliche Massnahmen zur Trennung des Verkehrs bereits aufgrund des
+Nationalstrassen- oder des Hauptstrassenrechts Anteile und Beiträge ausgerichtet, so
+sind die Artikel 18 und 19 sinngemäss anwendbar.
 
 2. Abschnitt:
 Beiträge zur Förderung des kombinierten Verkehrs
@@ -537,13 +531,21 @@ ermöglichen, die im verkehrs- und umweltpolitischen Interesse liegen.
 
 nach der sachlichen und zeitlichen Dringlichkeit zu.
 
+23
+24
+
 8
+
+Fassung gemäss Ziff. I 8 des BG vom 19. Dez. 2003 über das Entlastungsprogramm
+2003, in Kraft seit 1. Jan. 2007 (AS 2004 1633 1647 4625 Ziff. II; BBl 2003 5615).
+Fassung gemäss Ziff. I 8 des BG vom 19. Dez. 2003 über das Entlastungsprogramm
+2003, in Kraft seit 1. Jan. 2007 (AS 2004 1633 1647 4625 Ziff. II; BBl 2003 5615).
 
 Verwendung der zweckgebundenen Mineralölsteuer
 
 725.116.2
 
-3. Abschnitt: ...19
+3. Abschnitt: ...25
 Art. 23–24
 
 4. Abschnitt:
@@ -577,7 +579,7 @@ Die Beiträge für Umweltschutzmassnahmen an bestehenden Nationalstrassen und
 Hauptstrassen bemessen sich nach den Ansätzen, zu denen sich der Bund an den
 Erstellungskosten dieser Strassen beteiligt. Die erforderlichen Umweltschutzmassnahmen sind bei Neu- und Ausbauten solcher Strassen Bestandteil des Projektes.
 
-19
+25
 
 Aufgehoben durch Ziff. I 7 des BG vom 24. März 1995 über die Sanierungsmassnahmen
 1994 (AS 1995 3517 5365, 1998 2308 Art. 1; BBl 1995 I 89).
@@ -590,7 +592,7 @@ Aufgehoben durch Ziff. I 7 des BG vom 24. März 1995 über die Sanierungsmassnah
 
 5. Abschnitt:
 Beiträge an strassenverkehrsbedingte Landschaftsschutzmassnahmen
-Art. 2820
+Art. 2826
 
 Grundsatz
 
@@ -626,24 +628,24 @@ und Steinschlagverbauungen, Galerien, Wildbachverbauungen und Gewässerkorrektio
 sowie von Eisenbahnanlagen, die während eines Teiles des Jahres anstelle der Strasse den motorisierten Verkehr aufnehmen, gegen Naturgewalten erforderlich sind.
 2 Er leistet Beiträge an Tunnels und Galerien nur, soweit sie dem Schutz von Natio-
 
-nal- und Hauptstrassen dienen.21
+nal- und Hauptstrassen dienen.27
 3 An Schutzmassnahmen, welche die übrigen Strassen selber betreffen (Galerien,
 
 Tunnels, Strassenverschiebungen, Entwässerungen usw.), werden keine Beiträge
-geleistet.22
+geleistet.28
 
-20
-21
-22
+26
+27
+28
 
 10
 
 Fassung gemäss Ziff. I 8 des BG vom 19. Dez. 2003 über das Entlastungsprogramm
-2003, in Kraft seit 1. Jan. 2005 (AS 2004 1633 1647 4625 Ziff. II; BBl 2003 5615).
+2003, in Kraft seit 1. Jan. 2005 (AS 2004 1633 1647 4625; BBl 2003 5615).
 Eingefügt durch Ziff. I 8 des BG vom 19. Dez. 2003 über das Entlastungsprogramm
-2003, in Kraft seit 1. Jan. 2005 (AS 2004 1633 1647 4625 Ziff. II; BBl 2003 5615).
+2003, in Kraft seit 1. Jan. 2005 (AS 2004 1633 1647 4625; BBl 2003 5615).
 Eingefügt durch Ziff. I 8 des BG vom 19. Dez. 2003 über das Entlastungsprogramm
-2003, in Kraft seit 1. Jan. 2005 (AS 2004 1633 1647 4625 Ziff. II; BBl 2003 5615).
+2003, in Kraft seit 1. Jan. 2005 (AS 2004 1633 1647 4625; BBl 2003 5615).
 
 Verwendung der zweckgebundenen Mineralölsteuer
 
@@ -696,7 +698,7 @@ der steuerlichen Belastung des Motorfahrzeugverkehrs.
 2 In Härtefällen können finanz- oder bevölkerungsschwachen Kantonen, die durch
 
 die Erstellung, die Erneuerung, den baulichen und den betrieblichen Unterhalt von
-Strassen sowie die polizeiliche Verkehrsüberwachung und Verkehrsregelung besonders belastet werden, zusätzliche Beiträge gewährt werden.23
+Strassen sowie die polizeiliche Verkehrsüberwachung und Verkehrsregelung besonders belastet werden, zusätzliche Beiträge gewährt werden.29
 3 Der Bundesrat ordnet die Einzelheiten nach Anhören der Kantone.
 
 Art. 35
@@ -708,7 +710,7 @@ Kantone ohne Nationalstrassen
 
 dem internationalen Verkehr dienenden Alpenstrassen jährliche Beiträge ausgerichtet. Die Beiträge bemessen sich nach der Bedeutung der internationalen Alpenstrassen, der Belastung der Kantone durch diese Strassen und nach deren Finanzkraft.
 
-23
+29
 
 Fassung gemäss Ziff. I 6 des BG vom 18. März 1994 über die Sanierungsmassnahmen
 1993, in Kraft seit 1. Jan. 1995 (AS 1994 1634; BBl 1993 IV 293).
@@ -748,32 +750,31 @@ Art. 38
 
 Vollzug
 
-Der Bundesrat ist mit dem Vollzug beauftragt; er erlässt die Ausführungsbestimmungen und regelt insbesondere das Verfahren für die Gewährung der Bundesanteile und -beiträge sowie die Rückforderung ungerechtfertigter Anteile und Beiträge.
-Er kann, statt auf die effektiven Kosten abzustellen, Pauschalen festlegen.
+Der Bundesrat ist mit dem Vollzug beauftragt; er erlässt die Ausführungsbestimmungen und regelt insbesondere das Verfahren für die Gewährung der Bundesanteile und -beiträge sowie die Rückforderung ungerechtfertigter Anteile und Beiträge. Er kann, statt auf die effektiven Kosten abzustellen, Pauschalen festlegen.
 Art. 39
 
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 
-24
-25
-26
+30
+31
+32
 
 12
 
 1.
 
-der Bundesbeschluss vom 23. Dezember 195924 über die Verwendung des
+der Bundesbeschluss vom 23. Dezember 195930 über die Verwendung des
 für den Strassenbau bestimmten Anteils am Treibstoffzollertrag;
 
 2.
 
-der Bundesbeschluss vom 17. März 197225, über die Finanzierung der Nationalstrassen;
+der Bundesbeschluss vom 17. März 197231, über die Finanzierung der Nationalstrassen;
 
 3.
 
-der Bundesbeschluss vom 21. Februar 196426 über Beiträge an die Aufhebung oder Sicherung von Niveauübergängen.
+der Bundesbeschluss vom 21. Februar 196432 über Beiträge an die Aufhebung oder Sicherung von Niveauübergängen.
 
 [AS 1960 368, 1962 5 Art. 4, 1972 596, 1977 2249 Ziff. I 822, 1984 1122 Art. 66 Ziff. 2]
 [AS 1972 651, 1975 1709, 1977 2249 Ziff. I 821]
@@ -787,7 +788,7 @@ Art. 40
 
 Änderung bisherigen Rechts
 
-Das Bundesgesetz vom 8. März 196027 über die Nationalstrassen wird wie folgt
+Das Bundesgesetz vom 8. März 196033 über die Nationalstrassen wird wie folgt
 geändert:
 Art. 57
 ...
@@ -801,7 +802,7 @@ Art. 41
 
 1 Dieses Gesetz ist rückwirkend anzuwenden auf den Zeitpunkt des Inkrafttretens
 
-der Artikel 36bis Absatz 4 und 36ter der Bundesverfassung28 für folgende Beiträge an
+der Artikel 36bis Absatz 4 und 36ter der Bundesverfassung34 für folgende Beiträge an
 die Kantone:
 a.
 
@@ -821,7 +822,7 @@ BV).
 2 Auf die Verzinsung der seit dem Inkrafttreten der Artikel 36bis und 36ter der Bundesverfassung den Kantonen zur Wahrung des Besitzstandes vorgeschossenen
 Beträge wird verzichtet; die Vorschüsse werden mit der Rückstellung verrechnet.
 
-Art. 41a29
+Art. 41a35
 
 Übergangsbestimmung zur Änderung vom 19. März 1999
 
@@ -832,9 +833,10 @@ Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Es tritt rückwirkend auf den 1. Januar 1985 in Kraft.
-27
-28
-29
+
+33
+34
+35
 
 SR 725.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 [AS 1983 444, 1994 267, 1996 1491]. Den genannten Bestimmungen entsprechen heute
