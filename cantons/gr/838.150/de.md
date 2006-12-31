@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "838.150"
 title: "Ausführungsbestimmungen zur Feuerpolizeiverordnung"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/41145/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/41147/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7880"
 format: "pdf"
 ---
@@ -126,8 +126,8 @@ Art.
 3. Bewilligungsgesuche
 
 Die feuerpolizeilichen Bewilligungsgesuche sind der Gemeinde mit Plänen und Baubeschrieb auf den vorgeschriebenen
-Formularen einzureichen.
 
+Formularen einzureichen.
 Art.
 
 7
@@ -193,7 +193,9 @@ Art.
 9. Ausstand
 
 1 Personen, welche befangen sind, dürfen bei der Kontrolle nicht mitwirken.
-2 Für den Ausstand gelten die Bestimmungen von Artikel 18 des Gerichtsverfassungsgesetzes 3 sinngemäss.
+2
+
+3 Für den Ausstand gelten die Bestimmungen des Gerichtsorganisationsgesetzes sinngemäss.
 
 Art.
 
@@ -499,7 +501,7 @@ Art.
 
 34
 
-Grösse des Löschwassevorrates
+Grösse des Löschwasservorrates
 
 1 Das Fassungsvermögen der Löschwasserbehälter von Hydrantenanlagen und der Feuerweiher und die
 
@@ -890,7 +892,8 @@ BR 838.100
 
 3
 
-BR 310.000
+Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
+Gerichtsorganisationsgesetz Art. 1, Ziff. 11, AGS 2007, KA 1055; am 1. Januar 2007 in Kraft getreten.
 
 4
 
