@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.030"
 title: "Interkantonale Vereinbarung für Soziale Einrichtungen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/2910/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/2912/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/929"
 format: "pdf"
 ---
@@ -664,6 +664,11 @@ Datum der Veröffentlichung: 17. November 2003
 Ablauf der Referendumsfrist: 16. Februar 2004
 Inkrafttreten: 1. Januar 2006 1)
 
+Der Regierungsrat hat am 8. November 2006 den Beitritt zum Bereich B
+beschlossen.
+Inkrafttreten: 1. Januar 2007 2)
+
 1) RRB vom 23. November 2005 (AGS 2005 S. 549)
+2) AGS 2006 S. 136
 
 14
