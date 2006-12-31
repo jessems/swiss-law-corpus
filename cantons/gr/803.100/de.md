@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "803.100"
 title: "Enteignungsgesetz des Kantons Graubünden"
 lang: "de"
-version: "2005-11-01"
-source: "https://www.lexfind.ch/tolv/42063/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/42067/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7970"
 format: "pdf"
 ---
@@ -25,8 +25,8 @@ Geltungsbereich
 2 Dieses Gesetz gilt unter Vorbehalt des Bundesrechtes und des kantonalen Raumplanungsrechtes für alle
 
 Enteignungen und die Feststellung und Folgen enteignungsähnlicher Eigentumsbeschränkungen.
-3 Ist eine Enteignung nach eidgenössischem und kantonalem Recht möglich, so kann der Enteigner bestimmen, nach
-welchem Rechte sie durchzuführen ist. Nach Erteilung des Enteignungsrechts besteht dieses Wahlrecht nicht mehr.
+3 Ist eine Enteignung nach eidgenössischem und kantona-lem Recht möglich, so kann der Enteigner bestimmen, nach
+welchem Rechte sie durchzuführen ist Nach Erteilung des Enteignungsrechts besteht dieses Wahlrecht nicht mehr.
 2
 
 Art.
@@ -38,19 +38,20 @@ Grundsatz
 Die Enteignung ist nur für öffentliche oder im öffentlichen Interesse liegende Werke zulässig, sofern und soweit sie zur
 Erreichung des Zwecks erforderlich und eine gütliche Einigung nicht oder nur unter unverhältnismässigem
 Kostenaufwand möglich ist.
-Art.
-
 2a 4
+
+Art.
 
 Gleichstellung der Geschlechter
 
 Personen-, Funktions- und Berufsbezeichnungen in diesem Gesetz beziehen sich auf beide Geschlechter, soweit sich
 aus dem Sinn des Gesetzes nicht etwas anderes ergibt.
 II.
-Art.
 
 Das Enteignungsrecht
 3 5
+
+Art.
 
 Legitimation
 
@@ -63,7 +64,7 @@ die Ausführung öffentlicher Werke schliessen die Befugnis zur Anwendung der En
 3 Über die Erteilung des Enteignungsrechtes für Werke, bei denen der Kanton nicht Bauherr ist, entscheidet das
 
 Departement.
-4 Entscheide und Verfügungen des Departements können mit Rekurs an das Verwaltungsgericht weitergezogen werden.
+4 … 6
 
 Art.
 
@@ -74,12 +75,13 @@ Gegenstand
 1 Enteignet werden können dingliche Rechte an Grundstücken sowie die aus dem Grundeigentum hervorgehenden
 
 Nachbarrechte, ferner die Rechte von Mietern und Pächtern des von der Enteignung betroffenen Grundstückes.
-6 Rechte an Grundstücken, die einem öffentlichen Zwecke dienen, können ebenfalls enteignet werden, sofern nicht
+2
+
+7 Rechte an Grundstücken, die einem öffentlichen Zwecke dienen, können ebenfalls enteignet werden, sofern nicht
+
 durch das Gesetz etwas anderes bestimmt wird. Das Departement auferlegt dem Enteigner die zur Erhaltung der nötigen
 Verbindungen oder im Interesse der öffentlichen Sicherheit und der benachbarten Grundstücke erforderlichen
 Bedingungen.
-2
-
 3 Wo die Einräumung eines beschränkten dinglichen Rechtes genügt, darf das Eigentum ohne Zustimmung des
 
 Enteigneten nicht entzogen werden. Ebenso darf gegen den Willen des Enteigneten nicht für die Dauer enteignet
@@ -140,7 +142,7 @@ Art.
 
 Verzicht
 
-7 Der Enteigner kann innert 20 Tagen seit rechtskräftiger Festsetzung der Entschädigung, sofern er nicht bereits die
+8 Der Enteigner kann innert 20 Tagen seit rechtskräftiger Festsetzung der Entschädigung, sofern er nicht bereits die
 vorzeitige Besitzeseinweisung verlangt hat, dem Enteigneten schriftlich den Verzicht auf den Vollzug der Enteignung
 erklären.
 1
@@ -185,16 +187,16 @@ b)
 der Minderwert, der entsteht, wenn von einem Grundstück oder von mehreren wirtschaftlich zusammenhängenden
 Grundstücken nur ein Teil in Anspruch genommen wird;
 
-c) 8
+c)
 
-ein angemessener Anteil an den Wiederbeschaffungskosten, sofern der subjektive Schaden eines Enteigneten,
+9 ein angemessener Anteil an den Wiederbeschaffungskosten, sofern der subjektive Schaden eines Enteigneten,
+
 der auf die Wiederbeschaffung angewiesen ist, höher ist als der Verkehrswert des enteigneten Objektes. Den
 Mehrwert muss sich der Enteignete anrechnen lassen.
+d) 10
 
-d) 9
-
-alle weiteren den Enteigneten treffenden Nachteile, die sich nach dem gewöhnlichen Lauf der Dinge als Folge der
-Enteignung voraussehen lassen.
+alle weiteren den Enteigneten treffenden Nachteile, die sich nach dem gewöhnlichen Lauf der Dinge als Folge
+der Enteignung voraussehen lassen.
 
 2 Lässt sich der Nachteil bei Anordnung des Entzuges oder der Beschränkung eines Rechtes nicht feststellen, so kann
 
@@ -246,7 +248,7 @@ Art.
 IV.
 Art.
 
-14 10
+14 11
 Das Enteignungsverfahren
 15
 
@@ -258,14 +260,14 @@ müssen nach rechtzeitiger Benachrichtigung des Eigentümers geduldet werden. De
 zu leisten.
 2
 
-11 Für solche vorbereitende Handlungen ist die Bewilligung des Departementes einzuholen, das diese von einer
+12 Für solche vorbereitende Handlungen ist die Bewilligung des Departementes einzuholen, das diese von einer
 
 Sicherheitsleistung abhängig machen kann.
 3 Schadenersatzklagen werden durch die ordentlichen Gerichte beurteilt.
 
 Art.
 
-16 12
+16 13
 
 Einleitung des Verfahrens
 
@@ -282,14 +284,14 @@ Art.
 
 Enteignungsbann
 
-1 Vom Tage der öffentlichen Bekanntmachung der Auflage und, im abgekürzten Verfahren 13 , vom Tage der Zustellung
+1 Vom Tage der öffentlichen Bekanntmachung der Auflage und, im abgekürzten Verfahren 14 , vom Tage der Zustellung
 
 der Vorladung an, dürfen ohne Zustimmung des Enteigners keine die Enteignung erschwerenden rechtlichen oder
 tatsächlichen Verfügungen mehr getroffen werden. Nötigenfalls kann bei den von der Enteignung betroffenen
 Grundstücken auch eine Verfügungsbeschränkung im Grundbuch vorgemerkt werden.
 2
 
-14 Widerhandlungen werden vom Departement mit Busse bis zu 1000 Franken geahndet.
+15 Widerhandlungen werden vom Departement mit Busse bis zu 1000 Franken geahndet.
 
 3 Für den aus dem Enteignungsbann nachweisbar entstehenden Schaden hat der Enteigner vollen Ersatz zu leisten.
 
@@ -302,7 +304,7 @@ Die Enteignungsorgane
 
 Enteignungskreise
 
-Die Regierung bestimmt die Enteignungskreise. 15
+Die Regierung bestimmt die Enteignungskreise. 16
 Art.
 1
 
@@ -310,13 +312,13 @@ Art.
 
 Enteignungskommission
 
-16 Für alle in einem Enteignungskreis vorkommenden Enteignungsfälle wählt die Regierung für eine Amtsdauer von 4
+17 Für alle in einem Enteignungskreis vorkommenden Enteignungsfälle wählt die Regierung für eine Amtsdauer von 4
 
 Jahren eine Enteignungskommission von drei Mitgliedern und zwei Stellvertretern. Der Präsident wird von der Regierung
 bezeichnet. Über die Protokollführung entscheidet die Kommission.
 2
 
-17 Für den Ausstand sind die Bestimmungen des Gerichtsverfassungsgesetzes 18 massgebend.
+18 Für den Ausstand sind die Bestimmungen des Gerichtsverfassungsgesetzes 19 massgebend.
 
 3 Erstreckt sich das auszuführende Werk über mehrere Enteignungskreise, so bestimmt die Regierung eine einzige
 
@@ -350,7 +352,7 @@ vorzeitige Besitzeseinweisung und damit verbundene Massnahmen,
 
 f)
 
-... 19
+... 20
 
 g)
 
@@ -366,33 +368,41 @@ Möglichkeit des Rückforderungsrechtes und Höhe der allfälligen Gegenleistung
 
 k)
 
-20 Entschädigungsforderungen wegen enteignungsähnlicher Tatbestände (materielle Enteignung),
+21 Entschädigungsforderungen wegen enteignungsähnlicher Tatbestände (materielle Enteignung),
 
 l)
 
-21 nachträgliche Entschädigungsansprüche, sofern ein Enteignungsverfahren nicht oder nicht gegen den
+22 nachträgliche Entschädigungsansprüche, sofern ein Enteignungsverfahren nicht oder nicht gegen den
 
 Geschädigten durchgeführt worden ist.
 m)
 
-22 das Vorliegen einer materiellen Enteignung.
+23 das Vorliegen einer materiellen Enteignung.
 
 Art.
 
-21 23
+21 24)
 
 Art.
 
-22 24
+22 25
 
 Verwaltungsgericht
 
 1 Der Enteigner und der Enteignete können, wenn nicht ausdrücklich etwas anderes bestimmt ist, alle Sachentscheide
 
-der Enteignungskommission an das Verwaltungsgericht weiterziehen. 25
-2 Wird von einer Partei Rekurs eingereicht, so steht der Gegenpartei das Recht des Anschlussrekurses zu.
-3 ... 26
-4 ... 27
+der Enteignungskommission an das Verwaltungsgericht weiterziehen. 26
+2
+
+27 Wird von einer Partei Beschwerde eingereicht, so steht der Gegenpartei das Recht der Anschlussbeschwerde zu.
+
+3 ...
+
+28
+
+4 ...
+
+29
 
 VI.
 
@@ -408,28 +418,32 @@ Die Entschädigung für die Enteignung wird mit der rechtskräftigen Feststellun
 fünf Prozent zu verzinsen, sofern der Enteignete nicht in seinem Einverständnis über diesen Zeitpunkt hinaus im
 Genusse des enteigneten Rechtes verbleibt.
 Art.
+1 ...
 
 24
 
 Zahlung der Entschädigung
 
-1 ... 28
+30
+
 2 Wo die genaue Höhe der Entschädigung vor Abschluss der Bauarbeiten nicht ermittelt werden kann, sind zunächst
 
 80 % der voraussichtlichen Summe und der Rest sofort nach der Vermarkung und Vermessung zu bezahlen.
-3 ... 29
+3 ...
 
 Art.
-1
+
+31
 
 25
 
 Verteilung
 
-30 Der Enteigner darf die für das enteignete Grundstück und den Minderwert eines nicht enteigneten Grundstückes
-
+32 Der Enteigner darf die für das enteignete Grundstück und den Minderwert eines nicht enteigneten Grundstückes
 bezahlte Entschädigung dem Eigentümer nur mit Zustimmung allfälliger Berechtigter aus beschränkten dinglichen und
 vorgemerkten persönlichen Rechten auszahlen.
+1
+
 2 Zur Auszahlung der Entschädigung für die enteigneten Dienstbarkeiten an die Berechtigten ist die Zustimmung
 
 allfälliger Grundpfand- und Grundlastberechtigter des herrschenden Grundstückes erforderlich.
@@ -472,7 +486,7 @@ Art.
 
 Vorzeitige Besitzeseinweisung
 
-31 Der Enteigner kann nach Einleitung des Schätzungsverfahrens durch den Kommissionspräsidenten nach
+33 Der Enteigner kann nach Einleitung des Schätzungsverfahrens durch den Kommissionspräsidenten nach
 vorgenommenem Augenschein und nach Anhören der Abtretungspflichtigen ermächtigt werden, das Grundstück schon
 vor der Zahlung der Entschädigung in Anspruch zu nehmen, wenn für den Enteigner aus einer Verzögerung bedeutende
 Nachteile entstehen würden.
@@ -480,7 +494,7 @@ Nachteile entstehen würden.
 
 2
 
-32 Wenn der Kommissionspräsident einem solchen Gesuch entspricht, hat er gleichzeitig die Massnahmen
+34 Wenn der Kommissionspräsident einem solchen Gesuch entspricht, hat er gleichzeitig die Massnahmen
 
 anzuordnen, die die spätere Festsetzung der Entschädigung sichern. Auf Antrag des Enteigneten kann er zudem eine
 Sicherheitsleistung verlangen.
@@ -543,13 +557,13 @@ Art.
 
 Vollziehungsverordnung
 
-33 Der Grosse Rat regelt das Verfahren für die Ausübung des Enteignungsrechtes durch den Kanton, für die Erteilung
+35 Der Grosse Rat regelt das Verfahren für die Ausübung des Enteignungsrechtes durch den Kanton, für die Erteilung
 
 des Enteignungsrechtes durch das Departement, für die Beurteilung von Forderungen aus materieller Enteignung und
-für die Festsetzung der Enteignungsentschädigung. 34
+für die Festsetzung der Enteignungsentschädigung. 36
 2
 
-35 Das Verfahren ist so zu ordnen, dass unter Wahrung der schutzwürdigen Interessen des Enteigneten eine möglichst
+37 Das Verfahren ist so zu ordnen, dass unter Wahrung der schutzwürdigen Interessen des Enteigneten eine möglichst
 
 rasche Durchführung der Enteignung gewährleistet ist.
 Art.
@@ -558,10 +572,10 @@ Art.
 
 Inkraftsetzung, Aufhebung bisherigen Rechts
 
-1 Die Regierung setzt dieses Gesetz nach Annahme durch das Volk in Kraft. 36
+1 Die Regierung setzt dieses Gesetz nach Annahme durch das Volk in Kraft. 38
 2 Auf diesen Zeitpunkt werden das Gesetz über Abtretung von liegendem Privateigentum zu öffentlichen Zwecken vom
 
-13. Juli 1839, 37 die Zusatzartikel vom 8. Januar 1853 38 sowie die Artikel 2 bis 6 des Baugesetzes vom 6. Mai 1894 39
+13. Juli 1839, 39 die Zusatzartikel vom 8. Januar 1853 40 sowie die Artikel 2 bis 6 des Baugesetzes vom 6. Mai 1894 41
 aufgehoben.
 Art.
 
@@ -600,7 +614,8 @@ Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
 
 6
 
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
+Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3323, am 1. Januar
+2007 in Kraft getreten.
 
 7
 
@@ -612,15 +627,15 @@ Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
 
 9
 
-Literanummer gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
+Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
 
 10
 
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
+Literanummer gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
 
 11
 
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
+Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
 
 12
 
@@ -628,13 +643,17 @@ Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
 
 13
 
-Vgl. dazu Art. 3 GVV zum Enteignungsgesetz, BR 803.110
+Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
 
 14
 
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
+Vgl. dazu Art. 3 GVV zum Enteignungsgesetz, BR 803.110
 
 15
+
+Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
+
+16
 
 Gemäss RB vom 30. Dezember 1958 und vom 19. März 1962 ist der ganze Kanton in acht Enteignungskreise eingeteilt
 worden, welche mit Ausnahme des einen eigenen Enteignungskreis bildenden Gebietes der Stadt Chur den
@@ -650,8 +669,8 @@ Landesgrenze, die Engadinerstrasse von Silvaplana bis Punt ota oberhalb Brail, d
 von Celerina/Schlarigna über Pontresina–Poschiavo bis Campocologno; dann die Albulastrasse von Preda bis La
 Punt–Chamues–ch und die Verbindungsstrassen sowie die Stationsstrassen der RhB, die der kantonalen
 Strassenpolizeiordnung unterstellt sind;
-
 4. Bezirk mit Sitz in Scuol, umfassend die Engadinerstrasse von Punt ota oberhalb Brail bis Martina–Vinadi–
+
 Landesgrenze, die Ofenberg- und Münstertalerstrasse von Zernez bis zur Landesgrenze bei Müstair, die
 Umbrailstrasse bis zur Landesgrenze auf der Passhöhe, die Flüelastrasse von Susch bis Grenze Susch/Davos und die
 Samnaunerstrasse von Vinadi bis Spissermühle, die Verbindungsstrassen und die der kantonalen
@@ -671,25 +690,21 @@ Splügenpass bis Landesgrenze, die Averserstrasse, die Schynstrasse von Thusis b
 Oberländerstrasse von Bonaduz bis Grenze Versam/Valendas, die Safierstrasse von Versam bis Safien-Thalkirch und
 die Domleschgerstrasse von Rothenbrunnen bis Sils i.D. sowie die Verbindungsstrassen und die Zufahrtsstrassen zu
 den Stationen der RhB, die der kantonalen Strassenpolizeiordnung unterstellt sind.
-16
-
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
-
 17
 
 Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
 
 18
 
-BR 310.000
+Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
 
 19
 
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
+BR 310.000
 
 20
 
-Eingefügt durch Volksbeschluss vom 24. September 1978; siehe FN zu Art. 1
+Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
 
 21
 
@@ -697,27 +712,28 @@ Eingefügt durch Volksbeschluss vom 24. September 1978; siehe FN zu Art. 1
 
 22
 
-Einfügung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
+Eingefügt durch Volksbeschluss vom 24. September 1978; siehe FN zu Art. 1
 
 23
 
-Aufgehoben durch Art. 83 Ziff. 7 VGG, BR 370.100
+Einfügung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
 
 24
 
-Neu gefasst durch Volksbeschluss vom 24. September 1978; siehe FN zu Art. 1
+Aufgehoben durch Art. 83 Ziff. 7 VGG, BR 370.100
 
 25
 
-Siehe Art. 52 ff. VGG, BR 370.100
+Neu gefasst durch Volksbeschluss vom 24. September 1978; siehe FN zu Art. 1
 
 26
 
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
+Siehe Art. 52 ff. VGG, BR 370.100
 
 27
 
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3323, am 1. Januar 2007
+in Kraft getreten.
 
 28
 
@@ -729,11 +745,11 @@ Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
 
 30
 
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
+Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
 
 31
 
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
+Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
 
 32
 
@@ -745,27 +761,35 @@ Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
 
 34
 
-Vgl. GVV zu diesem Gesetz, BR 803.110
+Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
 
 35
+
+Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2a
+
+36
+
+Vgl. GVV zu diesem Gesetz, BR 803.110
+
+37
 
 Fassung gemäss Revision durch Art. 1 Ziff. 14 Gesetz über die Anpassung von Gesetzen an Art. 6 Ziff. 1, EMRK und
 Art. 98a OG; AGS 1995, 3410
 
-36
+38
 
 Gesetz mit RB vom 30. Dezember 1958 auf den 1. Januar 1959, Revision vom 24. September 1978 mit RB vom 30.
 Oktober 1978 auf den 1. Januar 1979 in Kraft gesetzt
 
-37
+39
 
 aRB 966
 
-38
+40
 
 aRB 968
 
-39
+41
 
 aRB 965, ganzes Gesetz aufgehoben durch Bau- und Planungsgesetz vom 26. April 1964, AGS 1964, 430, dieses
 wiederum ersetzt durch Raumplanungsgesetz vom 20. Mai 1973, BR 801.100
