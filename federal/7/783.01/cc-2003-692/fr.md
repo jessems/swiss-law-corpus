@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/692"
 title: "Ordonnance du 26 novembre 2003 sur la poste (OPO)"
 short: "OPO"
 lang: "fr"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/692/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-692-20060401-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/692/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-692-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la poste
 783.01
 
 (OPO)
-du 26 novembre 2003 (Etat le 10 janvier 2006)
+du 26 novembre 2003 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 3, 4, al. 2, 5, al. 1, 6, al. 1 et 5, 7, al. 2, 9, al. 2, et 21
@@ -70,7 +70,7 @@ RO 2003 4753
 1
 RS 783.0
 2
-Nouvelle teneur selon le ch. I de l'O du 16 nov. 2005, en vigueur depuis le 1er avril 2006
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2005, en vigueur depuis le 1er avril 2006
 (RO 2006 3).
 
 1
@@ -98,7 +98,7 @@ Services réservés
 
 1 Les services réservés comprennent l’acheminement des envois adressés de la poste
 
-aux lettres postés en Suisse ou en provenance de l’étranger dont le poids n'est pas
+aux lettres postés en Suisse ou en provenance de l’étranger dont le poids n’est pas
 supérieur à 100 grammes.3
 2 En sont exclus le transport d’envois par l’expéditeur lui-même ou par une personne
 
@@ -143,9 +143,9 @@ de l’énergie et de la communication (département).
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du 16 nov. 2005, en vigueur depuis le 1er avril 2006
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2005, en vigueur depuis le 1er avril 2006
 (RO 2006 3).
-Nouvelle teneur selon le ch. I de l'O du 16 nov. 2005, en vigueur depuis le 1er avril 2006
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2005, en vigueur depuis le 1er avril 2006
 (RO 2006 3).
 
 783.01
@@ -648,14 +648,12 @@ Système de contrôle externe
 
 L’autorité de régulation peut prévoir un système de contrôle externe pour vérifier
 l’exactitude des données fournies par les concessionnaires.
-Art. 36
+Art. 366
 
-Protection juridique
+Voies de droit
 
-1 Les décisions du département et de l’autorité de régulation rendues sur la base des
-
-dispositions de la présente section peuvent faire l’objet d’un recours devant la commission de recours du département.
-2 La procédure est soumise aux règles du droit administratif fédéral.
+Les décisions du département et de l’autorité de régulation rendues sur la base des
+dispositions de la présente section sont sujettes à recours devant le Tribunal administratif fédéral.
 
 Section 8
 
@@ -673,6 +671,8 @@ Art. 38
 Les prix préférentiels prévus à l’art. 15 LPO s’appliquent au transport des journaux
 et des périodiques qui:
 
+6
+
 10
 
 a.
@@ -686,6 +686,9 @@ ne pèsent pas plus de 1 kg, encarts compris;
 c.
 
 sont remis à 1000 abonnés au moins;
+Nouvelle teneur selon le ch. II 78 de l'O du 8 nov. 2006 portant adaptation d'ordonnances
+du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
 
 783.01
 
@@ -862,13 +865,13 @@ Art. 45
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 29 octobre 1997 sur la poste6 est abrogée.
+L’ordonnance du 29 octobre 1997 sur la poste7 est abrogée.
 Art. 46
 
 Modification du droit en vigueur
 
 L’ordonnance du 6 décembre 1999 sur l’organisation du Département fédéral de
-l’environnement, des transports, de l’énergie et de la communication7 est modifiée
+l’environnement, des transports, de l’énergie et de la communication8 est modifiée
 comme suit:
 Art. 13a
 ...
@@ -885,8 +888,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-6
 7
+8
 
 [RO 1997 2461, 2000 1662]
 RS 172.217.1. La modification mentionnée ci-dessous est insérée dans ladite
