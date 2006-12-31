@@ -4,8 +4,8 @@ sr: "631.251.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/73"
 title: "Ordinanza del DFF del 1° febbraio 2002 concernente la tariffa doganale per il traffico viaggiatori"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/73/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-73-20050101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/73/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-73-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -155,8 +155,8 @@ esente
 Aliquota forfettaria
 Franchi
 
-Aggiornato dai n. I delle O del DFF del 22 lug. 2003(RU 2003 4743) e dall’8 dic. 2004
-(RU 2007 35).
+Aggiornato dai n. I delle O del DFF dell’8 dic. 2004 (RU 2007 35) e del 9 ott. 2006 in
+vigore dal 1° gen. 2007 (RU 2007 37).
 
 Tariffa doganale per il traffico viaggiatori
 
@@ -286,7 +286,7 @@ Franchi
 – tabacco trinciato
 – carta da sigarette
 
-124.05 il kg
+136.–– il kg
 11.70 il kg
 1.50 ct. il pezzo
 
