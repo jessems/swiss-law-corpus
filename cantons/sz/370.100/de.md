@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "370.100"
 title: "Gesetz über die Familienzulagen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/85064/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/85066/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17248"
 format: "pdf-layout"
 ---
@@ -271,11 +271,9 @@ Die mit der Durchführung dieses Gesetzes betrauten Personen und die Kontrollorg
 
 Wer Ordnungs- und Kontrollvorschriften der zuständigen Kasse verletzt, ohne eine Übertretung gemäss § 30 zu begehen, wird nach erfolgloser, mit Strafandrohung versehener Mahnung mit einer Ordnungsbusse bis zu 1 000 Franken belegt. Im Wiederholungsfalle innert zweier Jahre kann eine Ordnungsbusse bis zu 5 000 Franken ausgesprochen werden.
 
-###### § 32 Verantwortlichkeit
+###### § 32[^8] Verantwortlichkeit
 
-<sup>1</sup> Wird die Übertretung im Geschäftsbetrieb einer juristischen Person, einer Personengesellschaft oder einer Einzelfirma begangen, so finden die Strafbestimmungen auf die Personen Anwendung, welche für sie gehandelt haben oder hätten handeln sollen, jedoch in der Regel unter solidarischer Haftung der juristischen Person, der Personengesellschaft oder des Inhabers der Einzelfirma für Busse und Kosten.
-
-<sup>2</sup> Verursacht ein Arbeitgeber durch vorsätzliche oder grobfahrlässige Missachtung von Vorschriften einen Schaden, so hat er diesen der Kasse zu ersetzen. Art. 52 AHVG ist sinngemäss anwendbar.
+Verursacht ein Arbeitgeber durch vorsätzliche oder grobfahrlässige Missachtung von Vorschriften einen Schaden, so hat er diesen der Kasse zu ersetzen. Art. 52 AHVG ist sinngemäss anwendbar.
 
 # X. Übergangs- und Schlussbestimmungen
 
@@ -289,7 +287,7 @@ Der Kantonsrat ist ermächtigt, dieses Gesetz zwingendem eidgenössischem Recht 
 
 ###### § 35 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Familienzulagen vom 11. September 1991[^8] aufgehoben.
+Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Familienzulagen vom 11. September 1991[^9] aufgehoben.
 
 ###### § 36 Vollzug
 
@@ -310,14 +308,15 @@ Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Familienzulagen 
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^9]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^10]
 
-[^1]: Abl 2002 1559.
+[^1]: GS 20-297 mit Änderung vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61o).
 [^2]: Angenommen in der Volksabstimmung vom 24. November 2002 mit 37 027 Ja gegen 8 875 Nein (Abl 2002 1980).
 [^3]: SR 831.10.
 [^4]: SR 831.20.
 [^5]: SR 834.1.
 [^6]: SR 837.0.
 [^7]: SRSZ 362.100.
-[^8]: GS 18-161.
-[^9]: Am 1. Januar 2003 in Kraft gesetzt (Abl 2002 2123).
+[^8]: Abs. 1 aufgehoben am 15. Februar 2006.
+[^9]: GS 18-161.
+[^10]: Am 1. Januar 2003 in Kraft gesetzt (Abl 2002 2123); Änderung vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090).
