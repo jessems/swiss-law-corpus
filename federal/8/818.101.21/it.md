@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/602"
 title: "Ordinanza del 20 novembre 2002 concernente la prevenzione della malattia di Creutzfeldt-Jakob negli interventi medici e chirurgici (OMCJ)"
 short: "OMCJ"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/602/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-602-20030101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/602/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-602-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,12 @@ Ordinanza
 concernente la prevenzione della malattia
 di Creutzfeldt-Jakob negli interventi chirurgici e medici
 (OMCJ)
-del 20 novembre 2002 (Stato 10 dicembre 2002)
+del 20 novembre 2002 (Stato 1° gennaio 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10 e 35 capoverso 2 della legge del 18 dicembre 19701
 sulle epidemie,
 ordina:
-
 Art. 1
 
 Scopo
@@ -45,15 +44,15 @@ b.
 essere sterilizzati a 134 °C con vapore acqueo saturo sotto pressione durante
 18 minuti.
 
-2 La procedura di sterilizzazione di cui al capoverso 1 lettera b non si applica ai di-
+2 La procedura di sterilizzazione di cui al capoverso 1 lettera b non si applica ai
 
-spositivi medici che, secondo le indicazioni del fabbricante, possono essere danneggiati da tale procedura. Questi dispositivi medici non devono essere riutilizzati se
+dispositivi medici che, secondo le indicazioni del fabbricante, possono essere danneggiati da tale procedura. Questi dispositivi medici non devono essere riutilizzati se
 possono essere sostituiti con dispositivi medici comparabili che tollerano la procedura.
-3 Altre strutture sanitarie diverse da ospedali e cliniche, segnatamente gli studi me-
+3 Altre
 
-dici, devono trattare conformemente ai capoversi 1 e 2 i dispositivi medici che sono
-stati impiegati per interventi neurochirurgici, oftalmologici, otorinolaringologici o
-per interventi chirurgici alla mascella.
+strutture sanitarie diverse da ospedali e cliniche, segnatamente gli studi
+medici, devono trattare conformemente ai capoversi 1 e 2 i dispositivi medici che
+sono stati impiegati per interventi neurochirurgici, oftalmologici, otorinolaringologici o per interventi chirurgici alla mascella.
 Art. 3
 
 Divieto
@@ -67,7 +66,6 @@ RS 818.101
 1
 
 818.101.21
-
 Art. 4
 
 Lotta contro le malattie
@@ -75,7 +73,7 @@ Lotta contro le malattie
 Disposizione penale
 
 Chiunque intenzionalmente o per negligenza contravviene all’obbligo della sterilizzazione di cui all’articolo 2 o al divieto di trapiantare dura madre di origine umana
-di cui all’articolo 3 è punito con l’arresto o con la multa.
+di cui all’articolo 3 è punito con la multa.2
 Art. 5
 
 Esecuzione
@@ -84,12 +82,14 @@ Esecuzione
 
 cui all’articolo 2 capoverso 1.
 2 I Cantoni sorvegliano l’osservanza della procedura di sterilizzazione. Hanno in
+
 particolare il diritto di chiedere agli ospedali e alle cliniche una copia delle istruzioni.
 3 L’Ufficio federale della sanità pubblica sorveglia l’osservanza del divieto di cui
+
 all’articolo 3.
 4 L’Ufficio federale della sanità pubblica segue l’evoluzione della scienza e informa
-le cerchie interessate.
 
+le cerchie interessate.
 Art. 6
 
 Disposizioni transitorie
@@ -109,3 +109,8 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 2003.
 
 2
+
+2
+
+Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nella versione della LF
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
