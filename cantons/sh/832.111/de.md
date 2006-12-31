@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "832.111"
 title: "Verordnung über den Vollzug des Krankenversicherungsgesetzes"
 lang: "de"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/71164/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/71166/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14093"
 format: "pdf"
 ---
@@ -326,91 +326,87 @@ Inkrafttreten
 1 Diese Verordnung tritt rückwirkend auf den 1. Januar 1996 in Kraft.
 2 Sie ist im Amtsblatt zu veröffentlichen 12) und in die kantonale Gesetzessammlung aufzunehmen.
 
-Durchführung der Prämienverbilligung
-im Jahre 2006 24)
-
-Anhang
-
+Durchführung der Prämienverbilligung im Jahre 2007 27) Anhang
 1. Berechnungsgrundlagen, ordentliches Verfahren
 1 Die Richtprämien gemäss § 11 des Dekretes (Jahresprämien) werden wie folgt festgelegt:
 
-a) Personen der Jahrgänge 1980 und älter
+a) Personen der Jahrgänge 1981 und älter
 
-Fr. 3’024.--
+Fr. 3’120.-
 
-b) Personen der Jahrgänge 1981-1987
+b) Personen der Jahrgänge 1982-1988
 
-Fr. 2’376.--
+Fr. 2’520.-
 
-c) Kinder (Jahrgänge 1988 und jünger)
+c) Kinder (Jahrgänge 1989 und jünger)
 
-Fr. 744.--
+Fr. 750.-
 
 2 Der maximale Beitrag im Sinne von § 13 Abs. 3 des Dekretes wird auf 75 Prozent der Richtprämie festgelegt.
 3 Zur Bestimmung des anrechenbaren Einkommens im Sinne von § 12 der Verordnung wird auf die Steuerfaktoren abgestellt, die an einem von
 
-den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im März 2006 verfügbar sind.
+den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im März 2007 verfügbar sind.
 
 2. Richtprämien Sozialhilfe
 1 Die Richtprämien für Personen, die durch die öffentliche Sozialhilfe unterstützt werden (§ 19 des Dekretes, § 19 der Verordnung,
 
 Jahresprämien) werden für die Prämienregion 1 (Stadt Schaffhausen und Gemeinde Neuhausen am Rheinfall) wie folgt festgelegt:
-a) Personen der Jahrgänge 1980 und älter,
+a) Personen der Jahrgänge 1981 und älter
 
-Fr. 3’300.--
+Fr. 3’348.-
 
-b) Personen der Jahrgänge 1981-1987
+b) Personen der Jahrgänge 1982-1988
 
-Fr. 2’562.--
+Fr. 2’682.-
 
-c) Kinder (Jahrgänge 1988 und jünger)
+c) Kinder (Jahrgänge 1989 und jünger)
 
-Fr. 810.--
+Fr. 817.-
 
 2 Für Personen mit Wohnsitz in der Prämienregion 2 (übrige Gemeinden), die durch die Sozialhilfe unterstützt werden, gelten folgende
 
 Richtprämien:
-a) Personen der Jahrgänge 1980 und älter
+a) Personen der Jahrgänge 1981 und älter
 
-Fr. 3’180.--
+Fr. 3’276.-
 
-b) Personen der Jahrgänge 1981-1987
+b) Personen der Jahrgänge 1982-1988
 
-Fr. 2’460.--
+Fr. 2’574.-
 
-c) Kinder (Jahrgänge 1988 und jünger)
+c) Kinder (Jahrgänge 1989 und jünger)
 
-Fr. 780.--
+Fr. 789.-
 
 3. Versand Antragsformulare
 Antragsformulare sind durch die AHV-Ausgleichskasse zumindest jenen direkt besteuerten Personen zuzustellen, deren anrechenbares
 Einkommen im Sinne von § 12 des Dekrets über den Vollzug des Krankenversicherungsgesetzes die folgenden Grenzwerte unterschreitet:
-a) Alleinstehende Jahrgang 1980 und älter
+a) Alleinstehende Jahrgang 1981 und älter
 
-Fr. 25’000.--
+Fr. 25’750.-
 
-b) Alleinstehende Jahrgang 1981 bis 1985
+b) Alleinstehende Jahrgang 1982 bis 1986
 
-Fr. 19’550.--
+Fr. 20’750.-
 
 c) Verheiratete (gemeinsam besteuert)
 
-Fr. 50’150.--
+Fr. 51’750.-
 
-d) Zuschlag pro Kind Jahrgang 1988 und jünger
+d) Zuschlag pro Kind Jahrgang 1989 und jünger
 
-Fr. 6'200.--
+Fr. 6'250.-
 
-e) Zuschlag pro Kind Jahrgang 1986 / 1987
+e) Zuschlag pro Kind Jahrgang 1987 / 1988
 
-Fr. 19’800.--
+Fr. 21’000.-
 
 4. Fristen
 1 Für das Antragsverfahren gelten die folgenden Termine:
 
-a) Versand der Antragsformulare an ordentlich besteuerte Personen bis 15. April 2006;
-b) ordentliche Frist zur Einreichung der Anträge: 30. September 2006;
-c) letzte Nachfrist bei wichtigen Gründen gemäss § 15 Abs. 2: 15. November 2006.
+a) Versand der Antragsformulare an ordentlich besteuerte Personen bis 15. April 2007;
+b) ordentliche Frist zur Einreichung der Anträge: 30. September 2007;
+c) letzte Nachfrist bei wichtigen Gründen gemäss § 15 Abs. 2: 15. November 2007.
 2 Die Auszahlung der Prämienverbilligungsbeiträge erfolgt laufend nach Eingang der Anträge, spätestens jedoch im Dezember. Spätere
 
 Auszahlungen in Einzelfällen mit besonderem Klärungsbedarf bleiben vorbehalten.
@@ -444,9 +440,9 @@ Januar 2003 (Amtsblatt 2002, S. 2067).
 2005 (Amtsblatt 2005, S. 117).
 23) Aufgehoben durch RRB vom 18. Januar 2005, in Kraft getreten am 1. Januar
 2005 (Amtsblatt 2005, S. 117).
-24) Fassung gemäss RRB vom 15. November 2005, in Kraft getreten am 1. Januar
-2006 (Amtsblatt 2005, S. 1566).
 25) Eingefügt durch RRB vom 3. Oktober 2006, in Kraft getreten am 1. Oktober
 2006 (Amtsblatt 2006, S. 1359).
 26) Fassung gemäss RRB vom 3. Oktober 2006, in Kraft getreten am 1. Oktober
 2006 (Amtsblatt 2006, S. 1359).
+27) Fassung gemäss RRB vom 5. Dezember 2006, in Kraft getreten am 1. Januar
+2007 (Amtsblatt 2006, S. 1683).
