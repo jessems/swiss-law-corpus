@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "113.21"
 title: "Vollziehungsverordnung zum Bundesgesetz über Aufenthalt und Niederlassung von ausländischen Personen"
 lang: "de"
-version: "1997-02-01"
-source: "https://www.lexfind.ch/tolv/66125/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/66127/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12827"
 format: "pdf"
 ---
@@ -33,28 +33,23 @@ Fremdenpolizei
 Die Fremdenpolizei vollzieht die Aufgaben auf dem Gebiet der
 Bundesgesetzgebung über Aufenthalt und Niederlassung von ausländischen
 Personen, soweit keine andere Behörde zuständig ist.
-
 2
 
 Die Fremdenpolizei erteilt die auf die Person lautende Bewilligung zur
 Erwerbstätigkeit gestützt auf den Vorentscheid bzw. die Stellungnahme des
 Arbeitsamtes im Sinne der Verordnung über die Begrenzung der Zahl der
 Ausländer5.
-
 Art. 2
 
 Arbeitsamt
 
 1
-
-Das Arbeitsamt ist die kantonale Arbeitsmarktbehörde im Sinne von
-Art. 49 BVO.
-
+Das Arbeitsamt ist die kantonale Arbeitsmarktbehörde im Sinne von Art. 49
+BVO.
 2
 
 Es erlässt Verfügungen über die Grundzuteilung von Saisonbewilligungen
 an die einzelnen Betriebe.
-
 3
 
 Das Arbeitsamt kann der Fremdenpolizei die Zustimmung für bestimmte
@@ -71,20 +66,17 @@ melden
 der
 Fremdenpolizei
 Zivilstandsänderungen sowie Geburt und Tod ausländischer Personen.
-
 2
 
 Sie unterstützen die Fremdenpolizei, soweit möglich, durch nötige
 Abklärungen und zeigen ihr Zuwiderhandlungen gegen die Vorschriften des
 Aufenthalts- und Niederlassungsrechts an.
-
 3
 
 Die Einwohnerkontrollstellen führen auf Verlangen des zuständigen
 Departementes eine Kontrolle über die Ausländerinnen und Ausländer, die
 sich in ihrer Gemeinde aufhalten.
 Art. 4
-
 1
 
 Kantonspolizei
@@ -94,7 +86,8 @@ Verhöramtes Abklärungen sowie Durchsuchungen im Sinne von Art. 14
 Abs. 3 und 4 ANAG durch. Sie vollzieht die von der Fremdenpolizei
 verfügten Verhaftungen und Ausschaffungen.
 
-Aufenthalt und Niederlassung von ausländischen Personen
+Vollziehungsverordnung zum Bundesgesetz über Aufenthalt und
+Niederlassung von ausländischen Personen
 
 113.21
 
@@ -121,13 +114,13 @@ Art. 7
 An- und Abmeldung
 
 1
-
 Ausländische Personen haben sich nach den bundesrechtlichen
 Meldevorschriften bei der Fremdenpolizei an- und abzumelden.
-
 2
 
-Die Fremdenpolizei erstattet
+Die
+Fremdenpolizei
+erstattet
 erforderlichen Meldungen.
 Art. 8
 
@@ -150,7 +143,6 @@ Gesuch um Anwesenheits- oder Arbeitsbewilligung
 
 Gesuche für eine Anwesenheitsbewilligung sind der Fremdenpolizei
 einzureichen.
-
 2
 
 Gesuche um Bewilligung zur Erwerbstätigkeit sind direkt dem Arbeitsamt
@@ -176,10 +168,10 @@ Einwohnergemeinde ein, sofern ein Entscheidungsspielraum besteht.
 
 III. Zwangsmassnahmen
 Art. 12
-1
 
 Verfügungen
 
+1
 Die Fremdenpolizei erlässt die Verfügungen über die
 Ausgrenzung sowie die Vorbereitungs- und Ausschaffungshaft.
 
@@ -187,7 +179,8 @@ Ein-
 
 und
 
-Aufenthalt und Niederlassung von ausländischen Personen
+Vollziehungsverordnung zum Bundesgesetz über Aufenthalt und
+Niederlassung von ausländischen Personen
 
 113.21
 
@@ -213,7 +206,6 @@ e. anzufragen, ob eine Person oder Organisation in der Schweiz über die
 Inhaftierung benachrichtigt werden soll,
 f. über die persönlichen und familiären Verhältnisse zu befragen,
 g. über die Umstände des Haftvollzugs zu orientieren.
-
 2
 
 Die Fremdenpolizei führt über die Orientierung und Befragung Protokoll.
@@ -224,18 +216,19 @@ Benachrichtigung
 
 1
 
-Die Fremdenpolizei meldet den zuständigen Bundesbehörden
-unverzüglich die angeordnete Vorbereitungs- und Ausschaffungshaft sowie
-die Ein- oder Ausgrenzung6.
-
+Die Fremdenpolizei meldet den zuständigen Bundesbehörden unverzüglich
+die angeordnete Vorbereitungs- und Ausschaffungshaft sowie die Ein- oder
+Ausgrenzung6.
 2
 
 Die Fremdenpolizei überweist die Haftakten sofort dem Kantonsgerichtspräsidium.
-
 3
 
-Sie benachrichtigt die gemäss Art. 13 Abs. 1 Bst. e dieser Vollziehungsverordnung bezeichnete Person oder Organisation.
+Sie benachrichtigt die gemäss Art. 13 Abs. 1 Bst. e
+Vollziehungsverordnung bezeichnete Person oder Organisation.
 Art. 15
+
+dieser
 
 Vorbereitung der mündlichen Verhandlung
 
@@ -244,7 +237,6 @@ Vorbereitung der mündlichen Verhandlung
 Das Kantonsgerichtspräsidium bestimmt den Termin für die mündliche
 Verhandlung, erlässt die Vorladung und bietet, soweit erforderlich, einen
 Dolmetscher oder eine Dolmetscherin auf.
-
 2
 
 Die Fremdenpolizei ist zur mündlichen Verhandlung vorzuladen.
@@ -267,19 +259,17 @@ Entscheid und Eröffnung
 
 Das Kantonsgerichtspräsidium entscheidet in der Regel unmittelbar nach
 der mündlichen Verhandlung.
-
 2
 
 Der Entscheid wird nach Möglichkeit mündlich eröffnet und nachträglich
 schriftlich und begründet zugestellt.
-
 3
 
 Im Entscheid ist auf das Recht, ein Haftentlassungsgesuch zu stellen,
 aufmerksam zu machen.
 
-Aufenthalt und Niederlassung von ausländischen Personen
-
+Vollziehungsverordnung zum Bundesgesetz über Aufenthalt und
+Niederlassung von ausländischen Personen
 Art. 18
 
 113.21
@@ -293,7 +283,6 @@ Abs. 2 ANAG, so hört sie dazu die inhaftierte Person an und erstellt darüber
 ein Protokoll. Der Antrag auf Zustimmung ist samt Anhörungsprotokoll
 spätestens vier Arbeitstage vor Ablauf der bereits bewilligten Haft beim
 Kantonsgerichtspräsidium einzureichen.
-
 2
 
 Die Vorschriften der Art. 15 ff. dieser Vollziehungsverordnung finden
@@ -306,19 +295,16 @@ Haftvollzug
 
 Die Haft wird nach Art. 13d ANAG und sinngemäss nach den Vorschriften
 der kantonalen Gefängnisordnung7 vollzogen.
-
 2
 
 Über die Haftmodalitäten, wie Besuche, ärztliche Betreuung usw.,
 entscheidet die Fremdenpolizei.
-
 3
 
 Die Vorbereitungs- und Ausschaffungshaft im kantonalen Gefängnis in
 Sarnen soll grundsätzlich die Dauer von zwei Monaten nicht übersteigen.
 Eine längerdauernde Haft hat in der Regel in geeigneteren Räumlichkeiten
 zu erfolgen.
-
 4
 
 Nach einer Haftdauer von 14 Tagen hat die Fremdenpolizei auf Antrag der
@@ -333,31 +319,19 @@ Haftentlassungsgesuch
 Sofern die Fremdenpolizei auf ein Haftentlassungsgesuch hin die
 inhaftierte Person nicht entlässt, überweist sie das Gesuch unverzüglich
 dem Kantonsgerichtspräsidium.
-
 2
 
 Die Fremdenpolizei kann an der mündlichen Verhandlung vor dem
 Kantonsgerichtspräsidium teilnehmen und Anträge stellen.
-
 3
 
-Im übrigen finden die
-sinngemäss Anwendung.
-
-Art. 15
-
-ff.
-
-dieser
-
-Vollziehungsverordnung
-
+Im übrigen finden die Art. 15 ff. dieser Vollziehungsverordnung sinngemäss
+Anwendung.
 4
 
-Bei einem negativen Entscheid ist die inhaftierte Person auf die
-Möglichkeit eines weitern Haftentlassungsgesuchs gemäss Art. 13c Abs. 4
-ANAG aufmerksam zu machen.
-
+Bei einem negativen Entscheid ist die inhaftierte Person auf die Möglichkeit
+eines weitern Haftentlassungsgesuchs gemäss Art. 13c Abs. 4 ANAG
+aufmerksam zu machen.
 5
 
 Bei weiteren Haftentlassungsgesuchen ist das Verfahren sinngemäss
@@ -373,25 +347,23 @@ Art. 22
 Durchsuchung von Wohnungen und andern Räumen
 
 1
-
 Das Kantonsgerichtspräsidium ordnet auf begründetes Begehren der
 Fremdenpolizei die Durchsuchung von Wohnungen und andern Räumen
 nach Art. 14 Abs. 4 ANAG an.
-
 2
 
 Die Kantonspolizei führt die Durchsuchung durch. Die Art. 80 ff. der
 Strafprozessordnung8 finden sinngemäss Anwendung.
-
 Art. 23
-1
 
 Beschwerdeverfahren
 
+1
 Gegen Verfügungen der Fremdenpolizei über die Ein- und Ausgrenzung
 sowie des Kantonsgerichtspräsidiums betreffend die Vorbereitungs- und
 
-Aufenthalt und Niederlassung von ausländischen Personen
+Vollziehungsverordnung zum Bundesgesetz über Aufenthalt und
+Niederlassung von ausländischen Personen
 
 113.21
 
@@ -405,7 +377,6 @@ Der Beschwerde kommt keine aufschiebende Wirkung zu.
 
 Die Obergerichtskommission entscheidet aufgrund der Akten. Sie kann
 eine mündliche Verhandlung anordnen.
-
 4
 
 Der Entscheid ist schriftlich zu erlassen.
@@ -419,10 +390,10 @@ Amtlicher Rechtsbeistand
 Personen, die sich in Vorbereitungs- oder Ausschaffungshaft befinden,
 haben nach Ablauf von drei Wochen Anrecht auf einen amtlichen
 Rechtsbeistand.
-
 2
 
-Das Kantonsgerichtspräsidium kann jederzeit einen
+Das Kantonsgerichtspräsidium kann jederzeit
+einen
 Rechtsbeistand bewilligen, sofern es dies für erforderlich hält.
 Art. 25
 
@@ -431,12 +402,10 @@ amtlichen
 Aufschiebende Wirkung und sofortiger Vollzug
 
 1
-
 Das Gesuch um Wiederherstellung der aufschiebenden Wirkung bei
 sofortigem Vollzug der Wegweisung im Asylverfahren gemäss Art. 47 Abs. 1
 des Asylgesetzes9 ist innert 24 Stunden seit der Eröffnung des Entscheids
 an die Asylrekurskommission zu richten.
-
 2
 
 Die Asylrekurskommission erlässt innert 48 Stunden einen Entscheid.
@@ -463,14 +432,12 @@ Staatsverwaltung12.
 
 Die Fremdenpolizei weicht ausnahmsweise von den Höchstansätzen ab,
 wenn es die finanziellen Verhältnisse der Betroffenen rechtfertigen.
-
 3
 
 Rechtmässig geforderte und bezahlte Gebühren werden nicht
 zurückerstattet, auch wenn von der Bewilligung nicht Gebrauch gemacht
 wird, die Aufenthaltsdauer abgekürzt und die Bewilligung widerrufen oder
 entzogen worden ist.
-
 4
 
 Die Gebühren des Arbeitsamtes betragen Fr. 30.– bis 500.–. Der
@@ -480,19 +447,17 @@ Art. 28
 Strafbestimmungen
 
 1
-
 Wer vorsätzlich oder fahrlässig gegen diese Verordnung oder
 Ausführungsbestimmungen oder darauf gestützte Verfügungen verstösst,
-wird mit Haft oder Busse bestraft.
-
+wird mit Busse bestraft.13
 2
 
 Insbesondere wird bestraft, wer gegen die Meldepflicht verstösst, die
 erforderlichen Ausweise oder Bescheinigungen nicht beibringt oder
 unrichtige Angaben macht.
 
-Aufenthalt und Niederlassung von ausländischen Personen
-
+Vollziehungsverordnung zum Bundesgesetz über Aufenthalt und
+Niederlassung von ausländischen Personen
 Art. 29
 
 113.21
@@ -506,7 +471,6 @@ Arbeitsamtes kann innert 20 Tagen beim Regierungsrat Beschwerde
 erhoben werden, soweit nicht die Beschwerde an die Obergerichtskommission gemäss Art. 23 Abs. 1 dieser Vollziehungsverordnung zulässig
 ist. Die Beschwerde hat schriftlich zu erfolgen und muss einen Antrag und
 eine Begründung enthalten.
-
 2
 
 Den Beschwerden kommt nur aufschiebende Wirkung zu, wenn es der
@@ -518,9 +482,9 @@ Aufhebung bisherigen Rechts
 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 a. Art. 14 bis 17, Art. 18 Abs. 2, Art. 19 sowie Art. 20 Abs. 2 und 3 der
 Verordnung über Einwohnerkontrolle, Niederlassung und Aufenthalt vom
-19. Dezember 197413;
+19. Dezember 197414;
 b. die Ausführungsbestimmungen zur Verordnung über die Begrenzung der
-Zahl der Ausländer vom 30. Juni 198714.
+Zahl der Ausländer vom 30. Juni 198715.
 Art. 31
 
 Inkrafttreten
@@ -529,6 +493,7 @@ Diese Vollziehungsverordnung tritt auf den 1. Februar 1997 in Kraft. Sie
 unterliegt dem fakultativen Referendum.
 
 1
+
 2
 3
 4
@@ -542,18 +507,22 @@ unterliegt dem fakultativen Referendum.
 12
 13
 14
+15
 
-LB XXIV, 128
+LB XXIV, 128; geändert durch das Einführungsgesetz zur Änderung des
+Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom
+14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896)
 SR 142.20
 SR 823.21
-LB XIII, 1
+GDB 101
 SR 823.21
 Art. 13a, 13b und 13c ANAG
-LB XIX, 133
-LB XIII, 185
+GDB 330.21
+GDB 320.11
 SR 142.31
-LB XIII, 185
+GDB 320.11
 SR 142.241
-LB XVII, 8
+GDB 643.1
+Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 2.)
 LB XV, 120, und XX, 236
 LB XX, 46, und XXII, 104
