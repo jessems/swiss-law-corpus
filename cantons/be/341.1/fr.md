@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.1"
 title: "Gesetz über den Straf- und Massnahmenvollzug"
 lang: "fr"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/119258/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/119277/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21616"
 format: "pdf"
 ---
@@ -15,9 +15,9 @@ format: "pdf"
 Loi
 sur l'exécution des peines et mesures (LEPM)
 Le Grand Conseil du canton de Berne,
-vu les articles 374 et 382 du Code pénal suisse du 21 décembre 1937 (CP) [RS 311.0] ainsi que les
-articles 4 et 6 de l'ordonnance (1) du 13 novembre 1973 relative au CP [RS 311.01] et l'article 6 de
-l'ordonnance (3) du 16 décembre 1985 relative au CP [RS 311.03],
+vu les articles 375 et 380 du Code pénal suisse du 21 décembre 1937 (CP) [RS 311.0], [Teneur du 14. 12.
+2004]
+
 sur proposition du Conseil-exécutif,
 arrête:
 1. Dispositions générales
@@ -159,8 +159,8 @@ Les établissements pénitentiaires concordataires du canton sont les suivants: 
 Hindelbank, de Thorberg, de Witzwil et de St-Jean. Dans le cadre du droit fédéral, ils sont destinés à
 l’exécution anticipée des peines et mesures, à l’exécution des peines et mesures prononcées contre des
 adultes, ainsi qu’à d’autres tâches d’exécution. Ils sont dirigés par un directeur ou une directrice.
-
 Art. 10
+
 Prisons
 Les prisons sont destinées à l’exécution des formes de détention suivantes:
 a
@@ -238,7 +238,6 @@ peines et mesures.
 5. Régimes d'exécution
 Art. 15
 Régime normal
-
 1 Les peines privatives de liberté et les mesures de placement sont en règle générale subies dans des
 
 établissements d’exécution ouverts ou semi-ouverts. Pour les peines privatives de liberté de courte durée,
@@ -247,24 +246,34 @@ l’article 10 est réservé.
 
 un établissement d’exécution fermé ou dans la section fermée d’un établissement d’exécution ouvert ou
 semi-ouvert, pour des raisons de sécurité ou si leur traitement l’exige.
-Art. 16
-Régimes d’exécution particuliers
-1 Les peines privatives de liberté qui ne dépassent pas la durée fixée par le Conseil-exécutif par voie
+Art. 15a [Introduit le 14. 12. 2004]
+Travail d’intérêt général
+1 A la place d’une peine privative de liberté de moins de six mois ou d’une peine pécuniaire de 180 jours-
 
-d’ordonnance peuvent être subies sous la forme de la semi-détention, de l’exécution par journées
-séparées ou d’un travail d’intérêt général.
+amende au plus, le tribunal peut ordonner, avec l’accord de la personne condamnée, un travail d’intérêt
+général de 720 heures au plus.
+2 Le travail d’intérêt général est réalisé gratuitement en faveur d’institutions sociales, d’oeuvres d’utilité
+
+publique, d’administrations publiques ou de personnes dans le besoin.
+Art. 15b [Introduit le 14. 12. 2004]
+Semi-détention
+1 Les peines privatives de liberté de six mois à un an sont exécutées sous la forme de la semi-détention
+
+s’il n’y a pas lieu de craindre que la personne détenue ne s’enfuie ou ne commette de nouvelles
+infractions.
 2 En cas de semi-détention, la personne détenue continue à suivre sa formation ou à travailler en dehors
 
 de l’établissement et passe son temps libre et de repos dans l’établissement.
-3 En cas d’exécution par journées séparées, la peine est divisée en plusieurs étapes, qui coïncident avec
+Art. 16
+Exécution par journées séparées [Teneur du 14. 12. 2004]
+1 Les peines privatives de liberté qui ne dépassent pas quatre semaines peuvent être subies sous la
 
-les jours de repos ou les jours de congé des condamnés.
-4 Le travail d’intérêt général est réalisé gratuitement en faveur d’institutions sociales, d’œuvres d’utilité
+forme de l’exécution par journées séparées. [Teneur du 14. 12. 2004]
+2 En cas d’exécution par journées séparées, la peine est divisée en plusieurs étapes, qui coïncident avec
 
-publique, d’administrations publiques ou de personnes dans le besoin.
-5 D’autres régimes d’exécution particuliers sont possibles dans le cadre des autorisations octroyées par la
+les jours de repos ou les jours de congé de la personne détenue. [Teneur du 14. 12. 2004]
+3 à 5 ... [Abrogés le 14. 12. 2004]
 
-Confédération.
 6. Buts et principes de l'exécution
 Art. 17
 Buts de l’exécution
@@ -290,6 +299,7 @@ pour une autre raison.
 Art. 19
 Droits de la personne détenue
 1 La personne détenue a droit au respect de sa personnalité et de sa dignité.
+
 2 Ses droits constitutionnels et légaux ne peuvent être restreints que dans la mesure où la privation de
 
 liberté et la vie commune dans l’établissement d’exécution l’exigent.
@@ -300,7 +310,6 @@ liberté et la vie commune dans l’établissement d’exécution l’exigent.
 des propositions pour les affaires qui concernent le fonctionnement de l’établissement.
 Art. 20
 Devoirs de la personne détenue
-
 1 La personne entrant en détention doit se soumettre à un examen médical effectué par un professionnel
 
 ou une professionnelle de la santé, destiné à déceler d’éventuels problèmes de santé.
@@ -353,6 +362,7 @@ Si un régime d’exécution particulier entre en ligne de compte, l’autorité
 les 30 jours après avoir entendu la personne concernée.
 Art. 25
 Capacité de purger la peine ou de subir la mesure
+
 1 En cas d’incapacité de purger la peine ou de subir la mesure, l’exécution est ajournée jusqu’à la
 
 disparition du motif d’incapacité.
@@ -365,7 +375,6 @@ requiert la sécurité publique.
 Art. 26
 Placement
 1 L’autorité compétente rend une décision de placement.
-
 2 La décision de placement comprend les indications suivantes: destinataire, jugement, nom de
 
 l’établissement, dates de l’exécution, prescriptions particulières et indication des voies de droit.
@@ -418,6 +427,7 @@ Transfert
 
 détenue, pour la suite de l’exécution, dans un autre établissement d’exécution, dans une clinique
 psychiatrique ou dans une institution privée reconnue si son état, son comportement ou la sécurité
+
 l’exigent, si son traitement le requiert ou si sa réinsertion en est facilitée.
 2 Pour des motifs de sécurité, de discipline ou de place, la personne peut être provisoirement transférée
 
@@ -457,7 +467,7 @@ la détention communautaire,
 
 c
 
-la semi-liberté,
+... [Abrogée le 14. 12. 2004]
 
 d
 
@@ -483,37 +493,26 @@ Détention communautaire
 règle générale, logée séparément des autres personnes détenues pendant la nuit.
 2 Le régime ordinaire est la détention communautaire.
 
-Art. 35
-Semi-liberté
-1 La semi-liberté peut être accordée après que la personne détenue a purgé une partie de sa peine, en
+Art. 35 [Teneur du 14. 12. 2004]
+Logement et travail à l’extérieur [Teneur du 14. 12. 2004]
+1 Le travail à l’extérieur peut être accordé après que la personne détenue a subi une partie de sa privation
 
-règle générale au moins la moitié, pour autant que cette phase de la détention puisse raisonnablement
-être appliquée. La personne détenue peut être transférée dans un établissement de transition reconnu,
-dans une section autonome d’un établissement d’exécution ou dans un établissement spécial.
-2 La personne détenue travaille en règle générale dans une entreprise publique ou privée qui ne fait pas
+de liberté, en règle générale au moins la moitié s’il s’agit d’une peine, et s’il n’y a pas lieu de craindre
+qu’elle ne s’enfuie ou ne commette de nouvelles infractions.
+2 En cas de travail à l’extérieur, la personne détenue travaille hors de l’établissement d’exécution et passe
 
-partie de l’établissement d’exécution. Le salaire est administré par l’établissement d’exécution.
-3 L’autorité de placement et d’exécution compétente décide de l’autorisation et de la révocation, sur
+ses heures de loisirs et de repos dans l’établissement. En cas de logement et de travail à l’extérieur, la
+personne détenue loge et travaille hors de l’établissement d’exécution, mais reste soumise à l’autorité de
+placement et d’exécution.
+3 L’assistance dans la phase de logement et de travail à l’extérieur est assurée par le service compétent
 
-proposition de la direction de l’établissement d’exécution. Les dispositions de l’article 27, alinéas 2 et 3
-s’appliquent par analogie.
+de la Direction de la police et des affaires militaires.
+
+4 L’autorité de placement et d’exécution compétente décide de l’autorisation et de la révocation. Les
+
+dispositions de l’article 27, alinéas 2 et 3 sont applicables par analogie.
 Art. 36
-Logement et travail à l’extérieur
-1 Le logement et le travail à l’extérieur peuvent être accordés à la personne qui subit une mesure de
-
-placement s’il existe des motifs fondés de croire qu’ils contribuent de façon décisive à atteindre le but de la
-mesure. La personne placée occupe en règle générale un logement privé et travaille dans une entreprise
-publique ou privée qui ne fait pas partie de l’établissement d’exécution. Le salaire est administré par
-l’établissement d’exécution.
-2 L’assistance dans la phase de logement et de travail à l’extérieur est assurée par les organes de
-
-l’établissement d’exécution concerné ou par le service de la Direction de la police et des affaires militaires
-
-qui est responsable de la probation.
-3 L’autorité de placement et d’exécution compétente décide de l’autorisation et de la révocation, sur
-
-proposition de la direction de l’établissement d’exécution. Les dispositions de l’article 27, alinéas 2 et 3
-sont applicables par analogie.
+... [Abrogé le 14. 12. 2004]
 Art. 37
 Libération
 La personne détenue est libérée définitivement
@@ -572,9 +571,9 @@ Art. 42
 1 Le service médical de l’établissement d’exécution et le service de santé veillent à la bonne santé
 
 physique et psychique de la personne détenue. Celle-ci a droit au traitement thérapeutique jugé
+
 nécessaire suite aux examens effectués pendant l’enquête pénale et pendant l’exécution. Le libre choix du
 médecin traitant est exclu.
-
 2 La personne détenue qui ne travaille pas à l’air libre a la possibilité de passer une heure par jour à l’air
 
 libre.
@@ -630,10 +629,10 @@ Principes
 1 La personne détenue a le droit d’entretenir des contacts avec des personnes externes à l’établissement.
 
 En règle générale, elle supporte elle-même les frais qui en résultent.
+
 2 Les contacts avec l’extérieur peuvent être contrôlés et limités voire interdits aussitôt qu’un abus ou une
 
 mise en danger de la sécurité et de l’ordre est à craindre, ou lorsqu’ils vont à l’encontre du but de
-
 l’exécution.
 3 Les relations avec les autorités consulaires sont régies par l’article 36, lettres b et c de la Convention de
 
@@ -650,7 +649,7 @@ admissible.
 3 La personne détenue peut téléphoner à condition de respecter le règlement de l’établissement
 
 d’exécution. Les communications téléphoniques ne sont transmises que dans les cas urgents. L’alinéa 2
-s’applique par analogie
+s’applique par analogie.
 Art. 50
 Paquets
 Les paquets destinés à la personne détenue peuvent être soumis à un contrôle. Les objets qu’ils
@@ -674,9 +673,9 @@ surveillée, mais les entretiens ne peuvent pas être écoutés et le contenu de
 3 Des objets peuvent être remis lors de la visite dans les limites fixées par les directives de l’établissement
 
 d’exécution.
-Pour des raisons d’ordre ou de sécurité dans l’établissement d’exécution, une visite peut être subordonnée
-à l’obligation pour le visiteur ou la visiteuse de subir une fouille. Les dispositions de l’article 57, alinéas 1 et
-3 s’appliquent par analogie.
+Pour des raisons d’ordre ou de sécurité dans l’établissement d’exécution, une visite peut être
+subordonnée à l’obligation pour le visiteur ou la visiteuse de subir une fouille. Les dispositions de l’article
+57, alinéas 1 et 3 s’appliquent par analogie.
 Art. 54
 Sorties et congés
 1 L’autorité compétente peut accorder à la personne détenue des sorties ou des congés accompagnés ou
@@ -695,7 +694,6 @@ de l’établissement, ainsi que pour préparer la libération (congé spécial)
 2 L’autorisation d’accorder des sorties ou des congés peut être déléguée à la direction de l’établissement
 
 d’exécution.
-
 3 La personne détenue ne peut faire valoir de droit à une sortie ni à un congé.
 
 9.7 Ordre et sécurité
@@ -776,7 +774,6 @@ de manière appropriée, le cas échéant avec la collaboration d’un médecin.
 
 Art. 59
 Situations extraordinaires
-
 Dans les situations extraordinaires, un état-major de crise décide des mesures et des moyens à engager.
 Sa composition et son cahier des charges sont définis par écrit par la direction de l’établissement
 d’exécution.
@@ -807,8 +804,8 @@ Médication sous contrainte
 établissement bernois
 a
 
-quand il s’agit de l’exécution d’une mesure ordonnée par le juge sur la base des articles 43 ou 44
-CP [RS 311.0] et
+quand il s’agit de l’exécution d’une mesure ordonnée par le juge sur la base des articles 59, 60
+ou 64 CP [RS 311.0] et [Teneur du 14. 12. 2004]
 
 b
 
@@ -844,11 +841,11 @@ Art. 64
 
 de médication sous contrainte, sur proposition d’un professionnel ou d’une professionnelle de la santé du
 service de santé de l’établissement.
+
 2 Il importe de mettre en œuvre tous les moyens possibles afin d’éviter la médication sous contrainte. La
 
 personne concernée doit garder le libre choix dans la mesure où cela est compatible avec sa sécurité et
 avec celle de la collectivité.
-
 3 Il y a lieu d’adopter la médication sous contrainte la moins rigoureuse possible, qui doit en outre être
 
 limitée au laps de temps requis par les conditions qui l’ont justifiée.
@@ -907,9 +904,9 @@ L’interruption de la peine ou de la mesure est réservée.
 est soumise au règlement de cet établissement dans la mesure où l’autorité de placement et d’exécution
 compétente n’en dispose pas autrement. Le séjour dans cet établissement est imputé sur la durée de la
 peine ou de la mesure.
+
 Art. 70
 Dispositions particulières pour l’exécution des mesures
-
 1 La personne qui subit une mesure de placement ne peut être isolée que lorsque cet isolement est
 
 provisoirement indispensable pour des raisons thérapeutiques, pour sa propre protection ou pour la
@@ -968,6 +965,7 @@ Infractions disciplinaires
 instructions complémentaires ou aux ordres de la direction de l’établissement d’exécution sont des
 infractions disciplinaires et peuvent être sanctionnés en tant que tels s’ils compromettent l’ordre régnant
 dans l’établissement.
+
 2 Sont notamment considérés comme des infractions disciplinaires
 
 a
@@ -1062,6 +1060,7 @@ Prescription
 
 ci. La prescription est suspendue tant que la personne détenue est absente de l’établissement. Au terme
 d’une année, l’infraction disciplinaire ne peut plus être poursuivie.
+
 2 L’exécution d’une sanction disciplinaire se prescrit par six mois à compter de l’entrée en force de la
 
 décision.
@@ -1218,22 +1217,12 @@ Art. 88
 Frais d’exécution ordinaires
 Le canton supporte les frais d’exécution ordinaires dans les cas de personnes en détention provisoire
 ordonnée par les organes de justice bernois.
-Art. 89
+Art. 89 [Teneur du 14. 12. 2004]
 Frais d’exécution extraordinaires
-Le canton supporte les frais d’exécution extraordinaires
-a
-
-si ceux-ci ne peuvent pas être couverts par les ressources financières de la personne concernée;
-
-b
-
-si aucune caisse-maladie ou autre assurance n’est tenue de les assumer ni qu’aucun autre
-organe ne les prend en charge, et
-
-c
-
-qu’aucune convention intercantonale ne prévoie de répartition des frais.
-
+Pendant la durée de la détention provisoire, les frais d’exécution extraordinaires sont portés à la
+compensation des charges de l’aide sociale; le canton en assure le financement préalable. La collectivité
+publique chargée de l’aide sociale examine les prétentions en remboursement pouvant être exigées de
+tiers conformément à la loi sur l’aide sociale et procède à l’encaissement.
 13.5 Concordat
 Art. 90
 L’adhésion à un concordat intercantonal sur le paiement des frais d’exécution des peines et mesures
@@ -1264,6 +1253,12 @@ le chancelier: Nuspliger
 ACE no 1263 du 28 avril 2004:
 entrée en vigueur le 1er juillet 2004, hormis les dispositions des articles 5, lettres a et f, 6, alinéa 1, lettre d,
 14 et 23.
+ACE no 2062 du 22 novembre 2006: (ROB 06–132)
+Les articles 14 et 23 entrent en vigueur le 1er janvier 2007
 Appendice
 25.6.2003 L
-ROB 04–25; en vigueur dès le 1. 7. 2004
+ROB 04–25; en vigueur dès le 1. 7. 2004 et le 1. 1. 2007
+
+Modification
+14.12.2004 L
+ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
