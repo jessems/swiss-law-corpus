@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "871.11"
 title: "Feuerschutz- und Feuerwehrgesetz"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/101557/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/101566/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19780"
 format: "pdf"
 ---
@@ -212,8 +212,8 @@ Sur demande, tous les sapeurs-pompiers [Teneur du 25. 3. 2002] soutiennent les s
 [Teneur du 25. 3. 2002] voisins qui ne peuvent pas maîtriser seuls un événement dommageable.
 Art. 16
 Centres de renfort
-Après consultation des communes concernées, le Conseil-exécutif peut désigner des centres de renfort de
-sapeurs-pompiers [Teneur du 25. 3. 2002] pour soutenir d'autres communes.
+Après consultation des communes concernées, le Conseil-exécutif peut désigner des centres de renfort
+de sapeurs-pompiers [Teneur du 25. 3. 2002] pour soutenir d'autres communes.
 Art. 17
 Interventions spéciales, centres d'intervention spéciaux
 
@@ -367,6 +367,7 @@ Art. 31
 Emoluments
 Les communes peuvent percevoir des émoluments pour la mise à contribution des sapeurs-pompiers
 [Teneur du 25. 3. 2002] , notamment
+
 a
 
 auprès des personnes qui ont recours aux sapeurs-pompiers [Teneur du 25. 3. 2002] selon l'article
@@ -573,7 +574,7 @@ d
 n'accomplit pas les obligations qu'implique un bon fonctionnement des sapeurs-pompiers.
 [Teneur du 25. 3. 2002]
 
-2 Dans les cas graves, une peine d'arrêts peut être cumulée avec l'amende.
+2 Dans les cas graves, l’amende peut aller jusqu’à 50 000 francs. [Teneur du 14. 12. 2004]
 3 Dans les cas de très peu de gravité, l'auteur peut être exempté de toute peine.
 
 Art. 48
@@ -637,3 +638,5 @@ ROB 02–67; en vigueur dès le 1. 1. 2003
 24.6.2004 L
 ROB 04–100 (art. 82); L cantonale sur la protection de la population et sur la protection civile (LCPPCi); en
 vigueur dès le 1. 1. 2005
+14.12.2004 L
+ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
