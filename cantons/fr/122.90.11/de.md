@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.90.11"
 title: "Beschluss über die Haushaltsführung der Verwaltungseinheiten, die versuchsweise die Führung mit Leistungsauftrag anwenden"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/23327/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/23329/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5314"
 format: "pdf"
 ---
@@ -102,8 +102,11 @@ umschrieben.
 2 Er führt insbesondere Abweichungen vom buchmässigen Grundsatz der
 qualitativen, quantitativen und zeitlichen Bindung ein.
 Art. 3
+
 Mehrjahreskredite
+
 1 Zur Bestätigung des Leistungsauftrags legt die Verwaltungseinheit einen
+
 Mehrjahreskredit für jede Produktegruppe vor. Dieser Kredit kann von Zeit
 zu Zeit aktualisiert werden.
 2 Der Staatsrat nimmt die Mehrjahreskredite an. Sie verpflichten den
@@ -170,11 +173,8 @@ und nur in zweiter Linie von einer anderen Direktion sichergestellt.
 5 Die Nachtragskredite werden periodisch zusammen mit den anderen
 Gesuchen um Nachtragskredite dem Grossen Rat unterbreitet.
 Art. 10
-
 Kreditübertragung in Form der Rückstellung
-
 1 Wenn für ein und dieselbe Produktegruppe die vorgesehenen Kredite bis
-
 zum Ende eines Geschäftsjahres nicht oder nur teilweise gebraucht
 wurden, kann unter folgenden Voraussetzungen eine Kreditübertragung,
 die als Rückstellung zu verbuchen ist, stattfinden:
@@ -201,7 +201,7 @@ werden können, werden spätestens am Ende der Versuchsperiode, am
 31. Dezember 2004, aufgelöst.
 Art. 11
 1 Dieser Beschluss tritt am 1. Januar 2001 in Kraft und gilt bis zum
-31. Dezember 2006.
+31. Dezember 2007.
 2 Er
 wird im Amtsblatt veröffentlicht und in die Amtliche
 Gesetzessammlung aufgenommen.
