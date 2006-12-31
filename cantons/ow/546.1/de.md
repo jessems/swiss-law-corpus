@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "546.1"
 title: "Gesetz über den Schutz gegen Feuer und andere Naturgewalten"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/67790/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/67791/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13213"
 format: "pdf"
 ---
@@ -40,13 +40,11 @@ Die Feuerpolizei ist Aufgabe der Einwohnergemeinden.
 Aufgabe des Kantons ist die Überwachung und Koordination der
 feuerpolizeilichen Massnahmen sowie der Organisation der Feuerwehren in
 den Gemeinden.
-
 3
 
 Der Kantonsrat bestimmt durch Verordnung die feuerpolizeilichen Organe
 und ihre Zuständigkeit.
 Art. 3
-
 1
 
 Zusammenarbeit der Gemeinden
@@ -67,19 +65,15 @@ Beiträge der Feuerversicherungsgesellschaften
 Die Feuerversicherungsgesellschaften haben jährlich einen nach
 Massgabe der Versicherungssummen berechneten Beitrag an den Kanton
 zu entrichten.
-
 2
 
 Den Beitragssatz und die Mindestleistung legt der Kantonsrat durch
 Verordnung fest.
-
 3
 
 Der Regierungsrat regelt die Einzelheiten mit den Gesellschaften in einem
 Vertrag.
-
 4
-
 Die Beiträge der Feuerversicherungsgesellschaften werden für
 Massnahmen verwendet, die dem Zweck dieses Gesetzes entsprechen.
 
@@ -97,7 +91,6 @@ Bewilligungspflicht
 Bauten und Feuerungsanlagen sind nach den Regeln der Baukunde so zu
 erstellen und feuergefährliche Tätigkeiten so durchzuführen, dass eine
 Brand- oder Explosionsgefahr vermieden wird.
-
 2
 
 Der Kantonsrat regelt durch Verordnung, welche Bauten und Anlagen
@@ -135,9 +128,9 @@ an
 die
 
 3
-
 Die kantonalen Feuerpolizeiorgane sind berechtigt, den Gemeinden
 Weisungen zu erteilen.
+
 Art. 7
 
 Kaminfegerdienst
@@ -196,12 +189,9 @@ Art. 10a4
 Stützpunktaufgaben
 
 1
-
 Der Regierungsrat bezeichnet die für Stützpunktaufgaben geeigneten
 Gemeindefeuerwehren und legt deren Aufgaben sowie Einsatzmittel fest.
-
 2
-
 Stützpunktaufgaben beinhalten die Bekämpfung von speziellen Schadenereignissen wie Öl-, Chemie- und Strahlenunfälle sowie Unfälle auf
 
 Feuerschutzgesetz
@@ -222,12 +212,9 @@ Art. 11
 Löschmittel
 
 1
-
 Die Einwohnergemeinden haben für genügend Löschwasser und für
 andere Löschmittel zu sorgen.
-
 2
-
 Eigentümer
 von
 Löscheinrichtungen,
@@ -236,7 +223,6 @@ oder
 Speziallöschmitteln sind verpflichtet, diese im Brandfall zur Verfügung zu
 stellen. Die Abgabe von Speziallöschmitteln erfolgt gegen gleichwertigen
 Ersatz oder volle Entschädigung.
-
 3
 
 Für Bauten und Anlagen, welche die Bereitstellung besonders kostspieliger
@@ -250,23 +236,21 @@ Aufgaben und Rechte
 
 Die Feuerwehr leistet unverzüglich Hilfe bei Feuergefahr und in
 Brandfällen.
-
 2
 
 Sie kann auch zur Hilfeleistung bei anderen Schaden- und Unglücksfällen,
 insbesondere für die Wasser- und Ölwehr, sowie für die Verkehrsregelung
 aufgeboten werden.
-
 3
 
 Sie hat auf Verlangen in Nachbargemeinden Hilfe zu leisten.
 
 4
-
 Sie ist berechtigt, bei Einsätzen öffentliche und private Grundstücke zu
 benützen, geeignete Lokale zur Unterbringung geretteter Personen und
 Sachen in Anspruch zu nehmen und von Motorfahrzeugbesitzern zu
 verlangen, dass diese ihr Fahrzeug zur Verfügung stellen.
+
 Art. 135
 
 Kostenersatz
@@ -279,21 +263,18 @@ spezieller Geräte sowie die Kosten eines länger dauernden Einsatzes ganz
 oder teilweise auf die am Einsatz Interessierten abwälzen.
 
 2
-
 Bei Hilfeleistung einer Nachbargemeinde hat die Gemeinde dieser zu
 vergüten:
 a. die Kosten von Einsätzen besonders kostspieliger und spezieller Geräte,
 b. die Kosten eines länger dauernden Einsatzes,
 c. das Verbrauchsmaterial,
 d. das beim Einsatz beschädigte Material.
-
 3
 
 Bei Hilfeleistung durch eine Gemeindefeuerwehr mit Stützpunktaufgaben
 hat die Gemeinde dieser zusätzlich die Soldentschädigung gemäss Ansatz
 der hilfeleistenden Gemeindefeuerwehr mit Stützpunktaufgaben zu
 vergüten.
-
 4
 
 Auf Personen, die den Einsatz der Feuerwehr durch eine vorsätzliche oder
@@ -316,7 +297,6 @@ Die Feuerwehrpflicht wird durch Dienstleistung oder Ersatzabgabe erfüllt.
 
 Feuerwehrpflichtig sind Frauen und Männer in ihrer Wohnsitzgemeinde
 vom erfüllten 20. bis zum erfüllten 48. Altersjahr.6
-
 3
 
 ...7
@@ -327,7 +307,6 @@ Alle Dienstpflichtigen haben den Dienst persönlich zu leisten und die
 notwendigen Ausbildungsdienste zu bestehen. Sie können zum Besuch von
 Kader- und Spezialistenkursen sowie zur Übernahme der entsprechenden
 Funktion verpflichtet werden.8
-
 Art. 15
 
 Befreiung von der Feuerwehrpflicht
@@ -337,7 +316,6 @@ Befreiung von der Feuerwehrpflicht
 Von der Feuerwehrpflicht befreit sind chronisch Kranke oder behinderte
 Personen, die zum Feuerwehrdienst nicht befähigt sind. Die Befreiung
 erfolgt auf Antrag beim Feuerwehrrat unter Vorlage eines Arztzeugnisses.9
-
 2
 
 Wer in einer Betriebsfeuerwehr eingeteilt und ausgebildet ist, wird von der
@@ -358,17 +336,14 @@ Die Höhe der Ersatzabgabe wird vom Kantonsrat durch Verordnung
 festgesetzt; dabei sind die Einkommens- und Vermögensverhältnisse sowie
 geleisteter Feuerwehrdienst einerseits und die Aufwendungen der
 Gemeinden für die Feuerwehr andererseits angemessen zu berücksichtigen.
-
 2
 
 Der Ertrag der Ersatzabgabe fällt der Einwohnergemeinde zu und ist
 ausschliesslich für die Feuerwehr zu verwenden.11
-
 3
 
 Gegen die Veranlagung der Ersatzabgabe kann innert 30 Tagen beim
 Einwohnergemeinderat schriftlich Einsprache erhoben werden.12
-
 Art. 18
 
 Versicherung
@@ -379,10 +354,10 @@ Krankheit und Haftpflicht, die als Folge ihres Einsatzes auftreten,
 ausreichend zu versichern. In den Versicherungsschutz sind auch
 Privatfahrzeuge einzubeziehen, deren Benützung verfügt worden ist.
 Art. 19
-1
 
 Gemeindereglemente
 
+1
 Die Gemeindereglemente über die Feuerwehr
 Bestimmungen zu enthalten, insbesondere über:
 a. Feuerwehrrat,
@@ -418,12 +393,9 @@ Löschgruppen und Betriebsfeuerwehren
 Industrielle und gewerbliche Betriebe sind verpflichtet, eine den
 betrieblichen Gegebenheiten angepasste Löschgruppe zu organisieren, die
 im Brandfall während der Betriebszeit fähig ist, Löschgeräte einzusetzen.
-
 2
-
 Grössere Betriebe können vom Regierungsrat verpflichtet werden, auf ihre
 Kosten eine Betriebsfeuerwehr aufzustellen und zu unterhalten.
-
 3
 
 Die Kommando-Ordnung ist durch das Gemeindereglement festzulegen.
@@ -438,18 +410,16 @@ Rechtsschutz
 Gegen Verfügungen und Entscheide des Gemeinderates oder der
 kantonalen Feuerpolizeiorgane kann innert 20 Tagen an den Regierungsrat
 Beschwerde geführt werden.
-
 2
 
 Beschwerdeberechtigt gegen Verfügungen und Entscheide der kantonalen
 Feuerpolizeiorgane ist auch der Einwohnergemeinderat.
-Art. 22
+Art. 2213
 
 Strafen
 
 Wer vorsätzlich diesem Gesetz oder gestützt darauf erlassenen Vorschriften
-und Weisungen zuwiderhandelt, wird mit Haft oder Busse bestraft.
-Dienstpflichtverletzungen werden nur disziplinarisch bestraft.
+und Weisungen zuwiderhandelt, wird mit Busse bestraft. Dienstpflichtverletzungen werden disziplinarisch bestraft.
 Art. 23
 
 Anpassung und Ersatzvornahme
@@ -459,13 +429,10 @@ Anpassung und Ersatzvornahme
 Bauten und Anlagen müssen neuen Bestimmungen nicht angepasst
 werden, wenn sie den bisherigen Vorschriften entsprechen und keine
 überdurchschnittliche Brandgefahr bilden.
-
 2
-
 Werden bestehende Bauten und Anlagen erweitert, geändert oder einem
 neuen Zweck zugeführt, so sind sie in zumutbarem Mass den neuen
 Bestimmungen anzupassen.
-
 3
 
 Bauten und Anlagen mit besonderer Brandgefahr kann der Gemeinderat
@@ -484,7 +451,7 @@ Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden
 Vorschriften aufgehoben, insbesondere das Gesetz betreffend das
-Feuerlöschwesen und die Feuerpolizei vom 11. Mai 195213.
+Feuerlöschwesen und die Feuerpolizei vom 11. Mai 195214.
 
 Feuerschutzgesetz
 
@@ -494,13 +461,14 @@ Inkrafttreten und Vollzug
 
 1
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.14
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.15
 
 2
 
 Er wird mit dem Vollzug beauftragt.
 
 1
+
 2
 3
 4
@@ -514,11 +482,13 @@ Er wird mit dem Vollzug beauftragt.
 12
 13
 14
+15
 
 546.1
 
 LB XVII, 331; geändert durch Nachtrag vom 18. Dezember 2003, in Kraft seit 1. Januar
-2004 (ABl 2003, 1518)
+2004 (ABl 2003, 1518), und das Einführungsgesetz zur Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober
+2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896)
 GDB 101
 Geändert durch Nachtrag vom 18. Dezember 2003
 Eingefügt durch Nachtrag vom 18. Dezember 2003
@@ -530,5 +500,6 @@ Geändert durch Nachtrag vom 18. Dezember 2003
 Aufgehoben durch Nachtrag vom 18. Dezember 2003
 Geändert durch Nachtrag vom 18. Dezember 2003
 Eingefügt durch Nachtrag vom 18. Dezember 2003
+Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 6.)
 LB IX, 68
 Vom Regierungsrat auf 1. Januar 1981 in Kraft gesetzt
