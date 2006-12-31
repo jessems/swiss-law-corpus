@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "932.160"
 title: "Verordnung über die Förderung der wirtschaftlichen Entwicklung im Kanton Graubünden"
 lang: "rm"
-version: "2004-11-01"
-source: "https://www.lexfind.ch/tolv/39808/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/39810/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7757"
 format: "pdf"
 ---
@@ -17,11 +17,11 @@ I.
 Art.
 
 Cumpetenzas
-1
+1 3
 
 Departement, post da servetsch
 
-Il departament cumpetent per promover il svilup economic è il departament da l'intern e da l'economia publica
+Il departament cumpetent per promover il svilup economic è il departament d'economia publica e fatgs socials
 (departament). Il post da servetsch chantunal è l'uffizi per economia e turissem (UET).
 II.
 Art.
@@ -87,7 +87,7 @@ la cunvegna da prestaziun che sto vegnir controllada annualmain vegn ademplida.
 Grischun sco lieu economic e vegnan per regla renconuschidas internaziunalmain.
 3 I po vegnir fatg part da commembranzas, sche quellas han in connex direct cun las finamiras da la lescha per il svilup
 
-economic 3 .
+economic 4 .
 Art.
 
 6
@@ -392,7 +392,7 @@ Art.
 Agid d'investiziun
 
 Il chantun sustegna las organisaziuns regiunalas ad elavurar e realisar ils concepts da svilup regiunals ed ils programs
-da plirs onns tenor la lescha federala davart agids d'investiziun per territoris da muntogna (LIM) 4 .
+da plirs onns tenor la lescha federala davart agids d'investiziun per territoris da muntogna (LIM) 5 .
 Art.
 
 23
@@ -480,14 +480,14 @@ Art.
 Aboliziun dal dretg vertent
 
 Il mument che questa ordinaziun entra en vigur vegnan abolidas las disposiziuns executivas tar l'ordinaziun per
-promover l'economia publica en il chantun Grischun dals 23 da mars 1998 5 .
+promover l'economia publica en il chantun Grischun dals 23 da mars 1998 6 .
 Art.
 
 30
 
 Entrada en vigur
 
-L'ordinaziun entra en vigur cun la lescha per promover il svilup economic en il chantun Grischun 6 .
+L'ordinaziun entra en vigur cun la lescha per promover il svilup economic en il chantun Grischun 7 .
 annotaziun finala
 1
 
@@ -499,16 +499,20 @@ DG 932.100
 
 3
 
-DG 932.100
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4306; entrà en vigur il 1. da schaner 2007
 
 4
 
-CS 901.1
+DG 932.100
 
 5
 
-CUL 1998_4050
+CS 901.1
 
 6
+
+CUL 1998_4050
+
+7
 
 1. da november 2004
