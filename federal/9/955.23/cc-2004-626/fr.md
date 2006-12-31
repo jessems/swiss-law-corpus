@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/626"
 title: "Ordonnance du 25 août 2004 sur le Bureau de communication en matière de blanchiment d'argent (OBCBA)"
 short: "OBCBA"
 lang: "fr"
-version: "2006-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20060529/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-626-20060529-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-626-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de blanchiment d’argent
 955.23
 
 (OBCBA)
-du 25 août 2004 (Etat le 23 mai 2006)
+du 25 août 2004 (Etat le 21 novembre 2006)
 
 Le Conseil fédéral suisse,
 vu la loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)1,
@@ -222,13 +222,18 @@ Accès aux systèmes d’information
 
 1 Pour accomplir ses tâches légales, le bureau peut vérifier par procédure d’appel si
 
-le nom de la personne qui lui a été communiqué ou dénoncé est enregistré dans un
-des systèmes d’information suivant:
+la personne dont le nom lui a été communiqué ou qui a fait l'objet d'une dénonciation est enregistrée dans un des systèmes d’information suivants:5
 a.
 
 système de recherches informatisées de police RIPOL;
 
-b.5 système d’information central sur la migration (SYMIC);
+b.6 système d’information central sur la migration SYMIC;
+bbis.7système d’enregistrement automatisé des personnes AUPER;
+
+5
+6
+7
+
 c.
 
 système informatisé de gestion et d’indexation de dossiers et de personnes
@@ -238,22 +243,23 @@ d.
 
 système informatisé de la Police judiciaire fédérale JANUS;
 
-e.
-
-casier judiciaire informatisé VOSTRA.
-
-2 Le maître du fichier peut l’autoriser à accéder à d’autres données.
-
-5
-
-Nouvelle teneur selon le ch. 14 de l'annexe 3 à l’O du 12 avril 2006 sur le système
-d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
+Nouvelle teneur selon le ch. I de l'O du 1er nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4641).
+Nouvelle teneur selon le ch. I de l'O du 1er nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4641).
+Introduite par le ch. I de l'O du 1er nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4641).
 
 3
 
 955.23
+e.
 
 Blanchiment d'argent
+
+casier judiciaire informatisé VOSTRA.
+
+2 Le maître du fichier peut l’autoriser à accéder à d’autres données.
 
 Art. 6
 
@@ -315,7 +321,14 @@ si des circonstances particulières s’y opposent.
 2 Si l’affaire est transmise à une autorité de poursuite pénale, toute information ulté-
 
 rieure de l’intermédiaire financier est soumise à l’autorisation préalable de celle-ci.
+
+4
+
+Bureau de communication
+
 Art. 10
+
+955.23
 
 Information des autorités de surveillance
 
@@ -323,13 +336,6 @@ Information des autorités de surveillance
 
 les et l’autorité de contrôle en matière de lutte contre le blanchiment d’argent de la
 suite donnée à l’affaire si celles-ci ont procédé à une dénonciation au bureau conformément à l’art. 2, let. b à d.
-
-4
-
-Bureau de communication
-
-955.23
-
 2 Lorsque le bureau constate qu’un intermédiaire financier n’a pas observé ses obli-
 
 gations de diligence ou ses obligations en cas de soupçon de blanchiment d’argent, il
@@ -405,17 +411,16 @@ d.
 
 de l’autorité de contrôle en matière de lutte contre le blanchiment d’argent.
 
-2 S’il apparaît qu’une autorité de poursuite pénale mène déjà une enquête contre des
-
-personnes mentionnées dans la demande, le bureau dirige l’autorité requérante vers
-l’autorité suisse pour l’obtention de nouvelles informations.
-
 5
 
 955.23
 
 Blanchiment d'argent
 
+2 S’il apparaît qu’une autorité de poursuite pénale mène déjà une enquête contre des
+
+personnes mentionnées dans la demande, le bureau dirige l’autorité requérante vers
+l’autorité suisse pour l’obtention de nouvelles informations.
 Art. 13
 
 Autorités étrangères
@@ -495,14 +500,14 @@ d.
 des annonces des autorités de poursuite pénale de la Confédération et des
 cantons selon l’art. 29, al. 2, LBA;
 
+Bureau de communication
+
+955.23
+
 e.
 
 des annonces selon les art. 4 et 8, al. 1, LOC, pour autant qu’elles servent à
 remplir les tâches légales du bureau;
-
-Bureau de communication
-
-955.23
 
 f.
 
@@ -554,7 +559,7 @@ b.
 
 les personnes et les sociétés faisant l’objet de soupçons fondés d’appartenir à
 une organisation criminelle au sens de l’art. 260ter ou de financer un acte
-selon l’art. 260quinquies CP6 ou de lui apporter leur soutien;
+selon l’art. 260quinquies CP8 ou de lui apporter leur soutien;
 
 c.
 
@@ -579,10 +584,7 @@ Structure
 1 La structure du système d’information GEWA est modulaire. Elle se compose des
 
 éléments suivants:
-a.
-6
-
-gestion des communications et des dénonciations (gestion des cas);
+8
 
 RS 311.0
 
@@ -591,6 +593,10 @@ RS 311.0
 955.23
 
 Blanchiment d'argent
+
+a.
+
+gestion des communications et des dénonciations (gestion des cas);
 
 b.
 
@@ -634,8 +640,8 @@ Sécurité des données et journalisation
 
 1 La sécurité des données est régie par l’ordonnance du 14 juin 1993 relative à la loi
 
-fédérale sur la protection des données7 et l’ordonnance du 26 septembre 2003 sur
-l’informatique dans l’administration fédérale8.
+fédérale sur la protection des données9 et l’ordonnance du 26 septembre 2003 sur
+l’informatique dans l’administration fédérale10.
 2 L’Office fédéral de la police fixe, dans un règlement de traitement des données, les
 
 mesures organisationnelles et techniques à prendre pour éviter le traitement non
@@ -647,8 +653,8 @@ Accès à GEWA
 
 1 Ont accès à GEWA par procédure d’appel:
 
-7
-8
+9
+10
 
 8
 
@@ -774,7 +780,7 @@ Contrôle
 
 Les données personnelles sont transmises sur requête aux autorités de surveillance
 de la Confédération et des cantons, ainsi qu’au Préposé fédéral à la protection des
-données, pour l’exercice de leurs fonctions de contrôle.
+données et à la transparence11, pour l’exercice de leurs fonctions de contrôle.
 Art. 25
 
 Communication des données
@@ -812,23 +818,29 @@ Délai de conservation et effacement des données
 1 Les données de GEWA sont conservées pendant dix ans au plus à compter de leur
 
 enregistrement par le bureau. Les enregistrements sont effacés séparément.
+
+11
+
+10
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+
+Bureau de communication
+
+955.23
+
 2 Si une personne est mentionnée dans plusieurs enregistrements, le bureau n’efface
 
 que ceux qui sont échus. Les données relatives à la personne sont effacées en même
 temps que le dernier enregistrement la concernant.
-
-10
-
-Bureau de communication
-
 Art. 29
-
-955.23
 
 Remise des données et des documents aux Archives fédérales
 
 La remise des données et des documents du bureau aux Archives fédérale est régie
-par la loi fédérale du 26 juin 1998 sur l’archivage9 et ses ordonnances d’exécution10.
+par la loi fédérale du 26 juin 1998 sur l’archivage12 et ses ordonnances
+d’exécution13.
 
 Chapitre 7
 
@@ -838,22 +850,30 @@ Art. 30
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 16 mars 1998 sur le Bureau de communication en matière de blanchiment d’argent11 est abrogée.
+L’ordonnance du 16 mars 1998 sur le Bureau de communication en matière de blanchiment d’argent14 est abrogée.
 Art. 31
 
-Entrée en vigueur
+Entrée en vigueur et durée de validité15
 
-La présente ordonnance entre en vigueur le 1er octobre 2004 et a effet jusqu’au
+1 La présente ordonnance entre en vigueur le 1er octobre 2004 et a effet jusqu’au
+
 31 décembre 2006.
+2 La présente ordonnance est prorogée jusqu’au 31 décembre 2008.16
 
-9
-10
-11
+12
+13
+14
+15
+16
 
 RS 152.1
 RS 152.11/.22
 [RO 1998 905, 2000 1369 art. 30 ch. 2, 2002 96 art. 30 111 art. 19 ch. 2 4362, 2003 3687
 annexe ch. II 6]
+Nouvelle teneur selon le ch. I de l'O du 1er nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4641).
+Introduit par le ch. I de l'O du 1er nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4641).
 
 11
 
