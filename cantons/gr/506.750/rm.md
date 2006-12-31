@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.750"
 title: "Verordnung über die Führung von Pools an den öffentlichen Spitälern"
 lang: "rm"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/45273/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45275/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8438"
 format: "pdf"
 ---
@@ -20,14 +20,14 @@ Installaziun
 
 Per tscherts intents pon vegnir installads pools d'ospital e pools da clinica/d'institut (pools d'onurari en in senn pli vast) en
 ils ospitals chantunals publics.
-Art.
+2 2
 
-2
+Art.
 
 Approvaziun
 
 Per mintga pool sto vegnir relaschà in agen reglament da pool. Ils reglaments da pool ston vegnir approvads da la
-cumissiun d'ospital (cumissiun da gestiun) e dal departament da giustia, polizia e sanitad.
+cumissiun d'ospital (cumissiun da gestiun) e dal departament da giustia, segirezza e sanadad.
 Art.
 
 3
@@ -38,7 +38,7 @@ Il pool serva a la gulivaziun facultativa da las entradas tranter medis ed a la 
 pon betg vegnir messas a quint al quint da l'ospital.
 Art.
 
-4 2
+4 3
 
 Art.
 
@@ -89,7 +89,7 @@ k)
 per acquistar apparats ed instruments fin maximalmain 20 000 francs per unitad, sch'i na dat nagins custs
 consecutivs per l'ospital.
 
-2 L'acquisiziun d'apparts e d'instruments sto vegnir annunziada a temp a la direcziun da l'ospital. Sche l'acquisiziun stat
+2 L'acquisiziun d'apparats e d'instruments sto vegnir annunziada a temp a la direcziun da l'ospital. Sche l'acquisiziun stat
 
 en cuntradicziun cun las finamiras da la politica da sanadad u da la politica da manaschi u cun las incaricas da
 prestaziun, n'è l'acquisiziun betg admessa.
@@ -99,15 +99,15 @@ Art.
 
 Taxas e prestaziuns socialas
 
-1 ... 3
-
-4 Indemnisaziuns dal pool cun caracter da salari valan – tenor il dretg d'assicuranza sociala – sco entradas or d'ina
-activitad da gudogn dependenta.
+1 … 4
 2
 
+5 Indemnisaziuns dal pool cun caracter da salari valan – tenor il dretg d'assicuranza sociala – sco entradas or d'ina
+
+activitad da gudogn dependenta.
 3
 
-5 L'indemnisaziun sto vegnir assegnada ensemen cun la taxa d'ospital a l'ospital per il pajament.
+6 L'indemnisaziun sto vegnir assegnada ensemen cun la taxa d'ospital a l'ospital per il pajament.
 
 Art.
 
@@ -122,6 +122,7 @@ schefmedi cumpetent definitivamain. Directivas internas pon fixar ils detagls.
 2 Ordinaziuns da pajament a donn e cust dal pool ston vegnir suttascrittas da dus commembers dal pool (schefmedi, co-
 
 schefmedi, substitut dal schefmedi u medi directur).
+
 3 Sch'i dat mo in schefmedi u in medi directur tranter ils commembers dal pool, è quel autorisà da disponer sulet.
 
 Art.
@@ -157,9 +158,10 @@ Controlla
 ed en moda adequata e sche las contribuziuns tenor l'artitgel 4 èn succedidas correctamain. Ella ha da tut temp il dretg
 da prender invista da la contabilitad.
 2 Il quint dal pool sto vegnir approvà da la cumissiun d'ospital (cumissiun da gestiun).
-3 La controlla chantunala da finanzas u il departament da giustia, polizia e sanitad pon controllar periodicamain il quint
+3
 
-dal pool.
+7 La controlla chantunala da finanzas u l'uffizi da sanadad pon controllar periodicamain il quint dal pool.
+
 Art.
 
 12
@@ -170,7 +172,7 @@ In pool po vegnir liquidà, sch'almain dus terzs dals commembers dal pool e la c
 approveschan quai.
 Art.
 
-13 6
+13 8
 
 Pools d'onurari
 
@@ -193,7 +195,7 @@ Entrada en vigur
 1 Questa ordinaziun entra en vigur il 1. da settember 1995.
 2
 
-7 Ella vala fin ils 31 da december 2006.
+9 Ella vala fin ils 31 da december 2006.
 
 annotaziun finala
 1
@@ -202,12 +204,20 @@ DG 506.000
 
 2
 
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4296; entrà en vigur il 1. da schaner 2007
+
+3
+
 abolì tenor CR dals 17 da zercladur 2003; entra en vigur il 1. da schaner 2004
 
-6
+7
+
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4296; entrà en vigur il 1. da schaner 2007
+
+8
 
 versiun tenor CR dals 29 da matg 2000; vesair A tar l'art. 4 al. 1 lit. a
 
-7
+9
 
 integraziun tenor CR dals 17 da zercladur 2003; entra en vigur il 1. da schaner 2004

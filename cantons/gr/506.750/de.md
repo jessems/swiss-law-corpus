@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.750"
 title: "Verordnung über die Führung von Pools an den öffentlichen Spitälern"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/45273/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45275/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8438"
 format: "pdf"
 ---
@@ -20,14 +20,14 @@ Errichtung
 
 An den öffentlichen kantonalen Spitälern können für bestimmte Zwecke Spitalpools und Klinik-/Institutpools
 (Honorarpools im weiteren Sinn) errichtet werden.
-Art.
+2 2
 
-2
+Art.
 
 Genehmigung
 
 Für jeden Pool ist ein eigenes Poolreglement zu erlassen. Die Poolreglemente müssen von der Spitalkommission
-(Betriebskommission) und vom Justiz-, Polizei- und Sanitätsdepartement genehmigt werden.
+(Betriebskommission) und vom Departement für Justiz, Sicherheit und Gesundheit genehmigt werden.
 Art.
 
 3
@@ -38,7 +38,7 @@ Der Pool dient dem freiwilligen Einkommensausgleich unter Ärzten und der Finanz
 der Spitalrechnung belastet werden können.
 Art.
 
-4 2
+4 3
 
 Art.
 
@@ -99,15 +99,15 @@ Art.
 
 Abgaben und Sozialleistungen
 
-1 … 3
-
-4 Entschädigungen aus dem Pool mit Lohncharakter gelten sozialversicherungsrechtlich als Einkommen aus
-unselbständiger Erwerbstätigkeit.
+1 … 4
 2
 
+5 Entschädigungen aus dem Pool mit Lohncharakter gelten sozialversicherungsrechtlich als Einkommen aus
+
+unselbständiger Erwerbstätigkeit.
 3
 
-5 Die Entschädigung ist zusammen mit der Spitalabgabe dem Spital zur Auszahlung zu überweisen.
+6 Die Entschädigung ist zusammen mit der Spitalabgabe dem Spital zur Auszahlung zu überweisen.
 
 Art.
 
@@ -122,6 +122,7 @@ zuständige Chefarzt abschliessend. Interne Weisungen können Näheres bestimmen
 2 Vergütungsaufträge zu Lasten des Pools müssen von zwei Poolmitgliedern (Chefarzt, Co-Chefarzt, Stellvertretender
 
 Chefarzt oder Leitender Arzt) unterzeichnet werden.
+
 3 Sofern sich unter den Poolmitgliedern nur ein Chefarzt oder Leitender Arzt befindet, ist dieser allein
 
 verfügungsberechtigt.
@@ -158,9 +159,10 @@ Kontrolle
 
 Abgaben gemäss Artikel 4 richtig erfolgt sind. Ihr steht das Recht zu, jederzeit in die Buchhaltung Einsicht zu nehmen.
 2 Die Poolrechnung ist von der Spitalkommission (Betriebskommission) zu genehmigen.
-3 Die kantonale Finanzkontrolle oder das Justiz-, Polizei- und Sanitätsdepartement können die Poolrechnung periodisch
+3
 
-kontrollieren.
+7 Die kantonale Finanzkontrolle oder das Gesundheitsamt können die Poolrechnung periodisch kontrollieren.
+
 Art.
 
 12
@@ -171,7 +173,7 @@ Ein Pool kann aufgelöst werden, sofern mindestens zwei Drittel der Poolmitglied
 (Betriebskommission) zustimmen.
 Art.
 
-13 6
+13 8
 
 Honorarpools
 
@@ -194,7 +196,7 @@ Inkrafttreten
 1 Diese Verordnung tritt am 1. September 1995 in Kraft.
 2
 
-7 Sie gilt bis 31. Dezember 2006.
+9 Sie gilt bis 31. Dezember 2006.
 
 Endnoten
 1
@@ -203,7 +205,7 @@ BR 506.000
 
 2
 
-Aufgehoben gemäss RB vom 17. Juni 2003; tritt am 1. Januar 2004 in Kraft
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4296; am 1. Januar 2007 in Kraft getreten
 
 3
 
@@ -211,16 +213,24 @@ Aufgehoben gemäss RB vom 17. Juni 2003; tritt am 1. Januar 2004 in Kraft
 
 4
 
-Fassung gemäss RB vom 17. Juni 2003; tritt am 1. Januar 2004 in Kraft
+Aufgehoben gemäss RB vom 17. Juni 2003; tritt am 1. Januar 2004 in Kraft
 
 5
 
-Einfügung gemäss RB vom 29. Mai 2000; siehe FN zu Art. 4 Abs.1 lit. a
+Fassung gemäss RB vom 17. Juni 2003; tritt am 1. Januar 2004 in Kraft
 
 6
 
-Fassung gemäss RB vom 29. Mai 2000; siehe FN zu Art. 4 Abs.1 lit. a
+Einfügung gemäss RB vom 29. Mai 2000; siehe FN zu Art. 4 Abs.1 lit. a
 
 7
+
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4296; am 1. Januar 2007 in Kraft getreten
+
+8
+
+Fassung gemäss RB vom 29. Mai 2000; siehe FN zu Art. 4 Abs.1 lit. a
+
+9
 
 Einfügung gemäss RB vom 17. Juni 2003; tritt am 1. Januar 2004 in Kraft
