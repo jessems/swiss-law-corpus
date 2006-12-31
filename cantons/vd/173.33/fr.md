@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.33"
 title: "LOI sur la rémunération et les pensions des juges cantonaux"
 lang: "fr"
-version: "2005-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b7f94e64-9631-40e4-bf14-1d8373fb3f48/html"
+version: "2007-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/37d466f9-cebe-4fb9-9c2e-f3383ca4c892/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19250"
 format: "portal-html"
 ---
@@ -70,9 +70,9 @@ décrète
 
 ###### Art. 5 …[^10]
 
-###### Art. 6 b) Pension de conjoint[^11]
+###### Art. 6[^11] – b) Pension de conjoint ou de partenaire enregistré
 
-<sup>1</sup> Le conjoint d'un juge cantonal décédé en fonction ou alors qu'il était pensionné reçoit une pension durant sa viduité,
+<sup>1</sup> Le conjoint ou le partenaire enregistré d'un juge cantonal décédé en fonction ou alors qu'il était pensionné reçoit une pension durant sa viduité,
 
 - a. s'il a un ou plusieurs enfants donnant droit à une pension d'enfant selon l'article 7;
 - b. s'il a 45 ans révolus;
@@ -80,21 +80,21 @@ décrète
 
 <sup>2</sup> La pension est égale à 60 % de la pension dont bénéficiait le juge ou dont il aurait bénéficié à la date de son décès s'il était devenu invalide.
 
-<sup>3</sup> Lorsque le mariage a été contracté par un juge cantonal pensionné avec un conjoint d'au moins quinze ans plus jeune que lui, la pension, calculée selon l'alinéa 2, est réduite de 3 % par année complète de différence d'âge dépassant quinze ans, mais de 50 % au maximum. Aucune réduction n'est opérée si un enfant est issu du mariage.
+<sup>3</sup> Lorsque le mariage ou le partenariat enregistré a été contracté par un juge cantonal pensionné avec une personne d'au moins quinze ans plus jeune que lui, la pension, calculée selon l'alinéa 2, est réduite de 3 % par année complète de différence d'âge dépassant quinze ans, mais de 50 % au maximum. Aucune déduction n'est opérée si un enfant est issu du mariage.
 
 ###### Art. 6a[^12]
 
-<sup>1</sup> Lorsqu'il n'a pas droit à une pension selon l'article 6, le conjoint d'un juge cantonal obtient une allocation unique qui s'élève
+<sup>1</sup> Lorsqu'il n'a pas droit à une pension selon l'article 6, le conjoint ou le partenaire enregistré d'un juge cantonal obtient une allocation unique qui s'élève
 
-- au quadruple de la pension de conjoint selon l'article 6, s'il n'a pas 35 ans révolus lors de son veuvage;
-- au quintuple, s'il a entre 35 et 40 ans révolus lors de son veuvage;
-- au sextuple, s'il a plus de 40 ans révolus lors de son veuvage.
+- au quadruple de la pension de conjoint ou de partenaire selon l'article 6, s'il n'a pas 35 ans révolus lors du décès;
+- quintuple, s'il a entre 35 et 40 ans révolus lors du décès;
+- au sextuple, s'il a plus de 40 ans révolus lors du décès.
 
-<sup>2</sup> L'allocation est réduite de moitié si le mariage a duré moins d'une année.
+<sup>2</sup> L'allocation est réduite de moitié si le mariage ou le partenariat enregistré a duré moins d'une année.
 
 ###### Art. 6b[^13]
 
-<sup>1</sup> Le conjoint divorcé est assimilé au conjoint survivant si le mariage avait duré dix ans au moins.
+<sup>1</sup> Le conjoint divorcé ou le partenaire avec lequel le partenariat enregistré a été dissous est assimilé au conjoint ou partenaire survivant, lorsque le mariage ou le partenariat avait duré plus de dix ans.
 
 <sup>2</sup> Toutefois, il n'a droit à des prestations que dans la mesure où le décès le prive d'une pension alimentaire que lui devait le juge cantonal décédé.
 
@@ -108,17 +108,17 @@ décrète
 
 ###### Art. 8[^16] – d) Réduction
 
-<sup>1</sup> La pension d'un ancien juge cantonal, les pensions de conjoint ou d'enfant sont réduites dans la mesure où, globalement ou cumulées avec
+<sup>1</sup> La pension d'un ancien juge cantonal, les pensions de conjoint, de partenaire enregistré ou d'enfant sont réduites dans la mesure où, globalement ou cumulées avec
 
-le salaire de fonctions publiques ou le revenu d'une autre activité lucrative du juge,
+le traitement de fonctions publiques ou le revenu d'une autre activité lucrative du juge,
 
-des prestations découlant de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité ou toute autre rente, pension ou prestation financière en tenant lieu, reçue en raison d'une autre fonction ou activité, pour lesquelles les primes ou les cotisations ont été payées en tout ou partie par l'employeur,
+les prestations résultant de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité ou toute autre rente, pension, prestation financière en tenant lieu, reçue en raison d'une autre fonction ou activité, pour lesquelles les primes ou les cotisations ont été payées en tout ou en partie par l'employeur,
 
 les prestations de l'assurance-accidents fédérale, de l'assurance militaire ou d'une autre assurance-maladie ou accidents obligatoire en vertu de la législation fédérale,
 
-les prestations de l'assurance-invalidité et de l'assurance-vieillesse et survivants fédérales, à l'exception des rentes de vieillesse,
+les prestations de l'assurance-invalidité ou de l'assurance-vieillesse et survivants fédérale, à l'exception des rentes de vieillesse,
 
-elles excèdent le salaire d'un juge cantonal en fonction (art. 1, al. 1).
+elles excèdent le traitement d'un juge cantonal en fonction (art. 1, al. 1)
 
 <sup>2</sup> La comparaison se fait entre prestations de même nature; les prestations en capital versées à la place d'une rente, d'une pension ou d'un autre montant périodique sont converties en rente pour le calcul de la réduction.
 
