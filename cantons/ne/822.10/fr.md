@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "822.10"
 title: "Loi sur les allocations familiales"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/58576/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/58578/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11078"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les allocations familiales (LAF)1)
 
 Etat au
 er
-1 janvier 2006
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition de la commission législative, du 20 septembre 1996,
@@ -71,7 +71,6 @@ L'administration de chaque caisse doit être séparée de celle des organisation
 professionnelles ou interprofessionnelles; elle est assumée par un organisme
 paritaire comprenant un nombre égal d'employeurs et d'employés.
 1)
-
 2)
 3)
 
@@ -158,7 +157,6 @@ approbation.
 4)
 5)
 6)
-
 7)
 
 2
@@ -389,9 +387,6 @@ Sortes
 d'allocations
 
 Art. 26 Les allocations familiales comprennent:
-a) les allocations pour enfant;
-b) les allocations de formation professionnelle;
-c) les allocations de naissance.
 
 Droit aux
 allocations
@@ -405,6 +400,10 @@ b) exceptions
 Art. 28 1Le droit aux allocations familiales est maintenu lorsque l'ayant droit
 est empêché de travailler sans sa faute, notamment en cas d'accident,
 maladie, chômage, service militaire.
+
+a) les allocations pour enfant;
+b) les allocations de formation professionnelle;
+c) les allocations de naissance.
 
 5
 
@@ -442,8 +441,9 @@ Enfants donnant
 droit aux
 allocations
 
-Art. 30 Sont considérés comme enfants au sens de la présente loi, les
-enfants de parents mariés ou non mariés, les enfants du conjoint, les enfants
+Art. 3016) Sont considérés comme enfants au sens de la présente loi, les
+enfants de parents mariés ou non mariés, les enfants du conjoint ou du
+partenaire enregistré au sens de la loi fédérale sur le partenariat, les enfants
 adoptés ou recueillis.
 
 Allocation pour
@@ -482,11 +482,14 @@ pour le même enfant en vertu de la présente loi et d'autres prescriptions
 légales, le droit aux prestations appartient dans l'ordre suivant:
 a) à la personne qui a la garde de l'enfant;
 b) au détenteur de l'autorité parentale;
-c) à la personne qui subvient en majeure partie à l'entretien de l'enfant.
+16)
 
 6
 
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+
 822.10
+c) à la personne qui subvient en majeure partie à l'entretien de l'enfant.
 2
 
 A la demande de l'enfant majeur, la caisse peut, pour de justes motifs, lui
@@ -501,54 +504,52 @@ allocation inférieure au montant fixé par le Conseil d'Etat.
 Cette allocation sera cumulée avec l'allocation versée en application des
 dispositions de la loi fédérale sur les allocations familiales dans l'agriculture.
 
-TITRE III16)
+TITRE III17)
 Allocation de maternité
 CHAPITRE PREMIER
 Champ d'application
 Ayants droit
 
-Art. 3517)
+Art. 3518)
 
 Conditions
 économiques
 
-Art. 3618)
+Art. 3619)
 
 CHAPITRE 2
 Prestations
 Nature et durée
 
-Art. 3719)
+Art. 3720)
 
 Naissance et fin
 du droit
 
-Art. 3820)
+Art. 3821)
 
 Montant de
 l'allocation
 
-Art. 3921)
+Art. 3922)
 
 Exercice du droit
 
-Art. 4022)
+Art. 4023)
 
 Versement de
 l'allocation
 
-Art. 4123)
+Art. 4124)
 
 Organe
 d'exécution
 
-Art. 4224)
+Art. 4225)
 
-16)
+17)
 
 Abrogé par L du 7 décembre 2005 (FO 2005 N° 96)
-Abrogé par L du 7 décembre 2005 (FO 2005 N° 96)
-18)
 Abrogé par L du 7 décembre 2005 (FO 2005 N° 96)
 19)
 Abrogé par L du 7 décembre 2005 (FO 2005 N° 96)
@@ -562,7 +563,9 @@ Abrogé par L du 7 décembre 2005 (FO 2005 N° 96)
 Abrogé par L du 7 décembre 2005 (FO 2005 N° 96)
 24)
 Abrogé par L du 7 décembre 2005 (FO 2005 N° 96)
-17)
+25)
+Abrogé par L du 7 décembre 2005 (FO 2005 N° 96)
+18)
 
 7
 
@@ -633,20 +636,23 @@ CHAPITRE 2
 Dispositions pénales
 En général
 
-Art. 48 Celui qui contrevient à la présente loi ou à ses dispositions
+Art. 4826) Celui qui contrevient à la présente loi ou à ses dispositions
 d'exécution, notamment:
 a) celui qui, assujetti à la présente loi, ne s'affilie pas à une caisse de
 compensation;
 b) celui qui élude ou tente d'éluder de payer ses contributions;
-c) celui qui s'oppose aux contrôles prescrits pour assurer l'application de la
-présente loi ou l'empêche;
+26)
 
 8
 
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+
 822.10
+c) celui qui s'oppose aux contrôles prescrits pour assurer l'application de la
+présente loi ou l'empêche;
 d) celui qui, étant astreint à donner des renseignements, en fournit sciemment
 de faux ou d'incomplets, ou refuse d'en fournir;
-est passible des arrêts ou d'une amende, ou des deux peines cumulées.
+est passible de l'amende.
 En matière d'ordre
 et de contrôle
 
@@ -658,7 +664,7 @@ CHAPITRE 3
 Dispositions finales
 Abrogation
 
-Art. 50 La loi sur les allocations familiales, du 25 juin 198625), est abrogée.
+Art. 50 La loi sur les allocations familiales, du 25 juin 198627), est abrogée.
 
 Référendum
 
@@ -675,7 +681,7 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 21 mai 1997.
 L'entrée en vigueur est fixée au 1er janvier 1998.
 
-25)
+27)
 
 RLN XII 25
 
