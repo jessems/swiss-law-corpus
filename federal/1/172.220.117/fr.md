@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/518"
 title: "Ordonnance du 26 septembre 2003 relative aux conditions de travail du personnel du Tribunal pénal fédéral, du Tribunal administratif fédéral et du Tribunal fédéral des brevets (OPersT)"
 short: "OPersT"
 lang: "fr"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/518/20051001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-518-20051001-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/518/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-518-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -175,18 +175,13 @@ Art. 1115
 Comité de suivi des partenaires sociaux
 
 Le comité de suivi des partenaires sociaux selon l’art. 108 OPers16 n’est pas compétent pour le Tribunal pénal fédéral ou pour le Tribunal administratif fédéral.
-Art. 12
-
-Voie de recours
-
-Les décisions de première instance du Tribunal pénal fédéral peuvent être attaquées
-par la voie du recours devant la Commission fédérale de recours en matière de personnel.
+Art. 1217
 Art. 13
 
 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée en annexe.
-Art. 13a17
+Art. 13a18
 
 Dispositions transitoires concernant la modification
 du 7 septembre 2005
@@ -197,16 +192,21 @@ un poste ne peut être attribué à une personne externe que si le recrutement p
 collaborateurs des anciens services et commissions de recours ne donne pas de
 résultat. Sont réservés les postes pour lesquels il n’existe pas d’emplois comparables
 au sein des services et commissions de recours. Les collaborateurs précédemment
+employés par les services et commissions de recours sont directement contactés et
+invités à présenter leur candidature; ils doivent dans tous les cas être invités à un
+entretien de candidature.
 13
 14
 15
 16
 17
+18
 
 Nouvelle teneur selon le ch. I de l’O du 7 sept. 2005 (RO 2005 4595).
 Nouvelle teneur selon le ch. I de l’O du 7 sept. 2005 (RO 2005 4595).
 Nouvelle teneur selon le ch. I de l’O du 7 sept. 2005 (RO 2005 4595).
 RS 172.220.111.3
+Abrogé par le ch. I de l’O du 7 sept. 2005, avec effet au 1er janv. 2007 (RO 2005 4595).
 Introduit par le ch. I de l’O du 7 sept. 2005 (RO 2005 4595).
 
 3
@@ -215,16 +215,13 @@ Introduit par le ch. I de l’O du 7 sept. 2005 (RO 2005 4595).
 
 Personnel fédéral
 
-employés par les services et commissions de recours sont directement contactés et
-invités à présenter leur candidature; ils doivent dans tous les cas être invités à un
-entretien de candidature.
 2 Lorsqu’une personne est transférée d’une commission ou d’un service de recours,
 
 il est possible de renoncer à la soumettre au temps d’essai.
 3 Si le Tribunal administratif fédéral engage une personne pour un poste rangé dans
 
 une classe de salaire inférieure, les prescriptions sur la garantie salariale selon
-l’art. 52a, al. 1 et 2, OPers18 sont applicables.
+l’art. 52a, al. 1 et 2, OPers19 sont applicables.
 Art. 14
 
 Entrée en vigueur
@@ -234,7 +231,7 @@ Entrée en vigueur
 2003.
 2 Les ch. 6 à 8 de l’annexe entrent en vigueur le 1er avril 2004.
 
-18
+19
 
 4
 
@@ -251,29 +248,29 @@ Annexe
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-1. Ordonnance du 8 septembre 1999 sur l’archivage19
+1. Ordonnance du 8 septembre 1999 sur l’archivage20
 Art. 7, al. 2
 ...
 
 2. Ordonnance-cadre du 20 décembre 2000 relative à la loi
-sur le personnel de la Confédération20
+sur le personnel de la Confédération21
 Art. 4, al. 6
 ...
 
-3. Ordonnance du 17 octobre 2001 sur la durée de fonction21
+3. Ordonnance du 17 octobre 2001 sur la durée de fonction22
 Art. 1, al. 1, let. e
 ...
 
 4. Ordonnance du 18 décembre 2002 relative à l’assurance des
 employés de l’administration fédérale dans la Caisse fédérale de
-pension PUBLICA22
+pension PUBLICA23
 Art. 1, al. 2, let. b
 ...
 
-19
 20
 21
 22
+23
 
 RS 152.11. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 172.220.11. La modification mentionnée ci-dessous est insérée dans ladite
@@ -290,17 +287,17 @@ ordonnance.
 Personnel fédéral
 
 5. Ordonnance du 18 décembre 2002 concernant le fonds de secours
-du personnel de la Confédération23
+du personnel de la Confédération24
 Art. 3, let. c
 ...
 
 6. Ordonnance du 25 novembre 1974 sur les frais et indemnités
-en procédure pénale administrative24
+en procédure pénale administrative25
 Art. 1, al. 3
 ...
 
 7. Ordonnance du 1er décembre 1999 sur le casier judiciaire
-informatisé25
+informatisé26
 Art. 2, let. a
 ...
 Art. 3, al. 2, let. b
@@ -308,14 +305,14 @@ Art. 3, al. 2, let. b
 Art. 20, al. 1
 ...
 
-8. Ordonnance du 24 février 1982 sur l’entraide pénale internationale26
+8. Ordonnance du 24 février 1982 sur l’entraide pénale internationale27
 Art. 4, al. 1
 ...
 
-23
 24
 25
 26
+27
 
 6
 
