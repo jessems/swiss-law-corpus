@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.480"
 title: "Reglement über den Fonds für nichtversicherte Risiken der kantonalen Verwaltungs- und Schulbetriebe"
 lang: "it"
-version: "1999-10-26"
-source: "https://www.lexfind.ch/tolv/49784/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49786/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9409"
 format: "pdf"
 ---
@@ -43,14 +43,17 @@ Art.
 
 Autorità competenti
 
-1 Le domande di erogazione dal fondo vanno presentate per iscritto al Dipartimento delle finanze e militare.
+1
+
+1 Le domande di erogazione dal fondo vanno presentate per iscritto al Dipartimento delle finanze e dei comuni.
+
 2
 
-1 La competenza di decisione circa il danno totale fatto valere per un evento spetta alle seguenti autorità:
+2 La competenza di decisione circa il danno totale fatto valere per un evento spetta alle seguenti autorità:
 
 a)
 
-al Dipartimento delle finanze e militare fino all'importo di 10 000 franchi;
+3 al Dipartimento delle finanze e dei comuni fino all'importo di 10 000 franchi;
 
 b)
 
@@ -58,7 +61,7 @@ al Governo per importi superiori ai 10 000 franchi.
 
 3
 
-2 È riservata una sentenza giudiziaria a norma della legge sulla responsabilità. 3
+4 È riservata una sentenza giudiziaria a norma della legge sulla responsabilità. 5
 
 Art.
 
@@ -78,12 +81,20 @@ Il presente regolamento entra in vigore il 1o settembre 1963.
 Note finali
 1
 
-Testo giusta DG del 26 ott. 1999
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4281; entrato in vigore il 1° gen. 2007
 
 2
 
-Testo giusta DG del 21 mar. 1972
+Testo giusta DG del 26 ott. 1999
 
 3
+
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4281; entrato in vigore il 1° gen. 2007
+
+4
+
+Testo giusta DG del 21 mar. 1972
+
+5
 
 CSC 170.050
