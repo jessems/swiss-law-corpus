@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "736.12"
 title: "Verordnung über die Schifffahrt"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/75263/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/75264/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14968"
 format: "pdf"
 ---
 
 736.12
 Verordnung über die Schiffahrt
-RRB vom 24. Oktober 1994 (Stand 1. August 2005)
+RRB vom 24. Oktober 1994 (Stand 1. Januar 2007)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 3 und 58 des Bundesgesetzes über die Binnenschiff1
@@ -315,31 +315,30 @@ Zonen werden vom Regierungsrat festgelegt.
 § 21. Bewilligung für Schiffsanbindeplätze
 1
 Die Bewilligung für einen Schiffsanbindeplatz ist grundsätzlich persönlich
-und nur zwischen Ehegatten und direkten Nachkommen übertragbar. Eine
-3
-Übertragung ist dem Bau- und Justizdepartement ) unverzüglich zu melden. Der neue Bewilligungsinhaber beziehungsweise die neue Bewilli2
-gungsinhaberin hat dem Bau- und Justizdepartement ) für Boote ab 6 kW
-spätestens 1 Jahr nach der Übertragung einen gültigen Führerausweis
-vorzulegen, andernfalls erlischt die Bewilligung.
+und nur zwischen Ehegatten, eingetragenen Partnern und eingetragenen
+Partnerinnen sowie direkten Nachkommen übertragbar. Eine Übertragung
+ist dem Bau- und Justizdepartement unverzüglich zu melden. Der neue
+Bewilligungsinhaber beziehungsweise die neue Bewilligungsinhaberin hat
+dem Bau- und Justizdepartement für Boote ab 6 kW spätestens 1 Jahr nach
+
 ________________
 1
 
 )
 )
-)
 
 2
-3
 
 neue Departementsbezeichnung ab 1. August 2000.
 Die Übersichtspläne werden nicht abgedruckt.
-neue Departementsbezeichnung ab 1. August 2000.
 
 5
 
 736.12
+der Übertragung einen gültigen Führerausweis vorzulegen, andernfalls
+1
+erlischt die Bewilligung. )
 2
-
 Die Bewilligungsdauer beträgt in jedem Fall 15 Jahre mit einer einmaligen Verlängerungsmöglichkeit um 5 Jahre. Die Bewilligung erlischt auch,
 wenn der Bewilligungsinhaber oder die Bewilligungsinhaberin das Schiff
 verkauft und nicht innert 6 Monaten für den eigenen Gebrauch ein anderes Schiff erwirbt.
@@ -362,7 +361,7 @@ werden.
 
 § 23. Warteliste
 1
-1
+2
 Das Bau- und Justizdepartement ) führt eine Warteliste über eingehende
 Gesuche für die Bewilligung von Schiffsanbindeplätzen an bereits bewilligten Anlagen.
 2
@@ -378,28 +377,30 @@ Wer gegen Vorschriften dieser Verordnung verstösst, wird, soweit nicht
 andere Strafbestimmungen, insbesondere solche der Gewässerschutzgesetzgebung, anwendbar sind, mit Haft oder Busse bestraft.
 § 25. Rechtsmittel
 1
-Verfügungen der Motorfahrzeugkontrolle und der Kantonspolizei kön2
+Verfügungen der Motorfahrzeugkontrolle und der Kantonspolizei kön3
 nen innert 10 Tagen mit Beschwerde an das Polizei-Departement ) weitergezogen werden.
-2
-Verfügungen der Departemente können innert 10 Tagen mit Beschwerde
-an das Verwaltungsgericht weitergezogen werden. Bei Verfügungen des
-
 ________________
 1
 
 )
 )
+)
 
 2
+3
 
 6
 
+§ 21 Absatz 1 Fassung vom 23. Oktober 2006 Notariatsverordnung.
 neue Departementsbezeichnung ab 1. August 2000.
 heute Departement des Innern.
 
 736.12
-1
+2
 
+Verfügungen der Departemente können innert 10 Tagen mit Beschwerde
+an das Verwaltungsgericht weitergezogen werden. Bei Verfügungen des
+1
 Bau- und Justizdepartementes ) bleibt § 50 Absatz 2 litera d) des Gesetzes
 1
 über die Gerichtsorganisation vom 13. März 1977 ) vorbehalten.
@@ -427,6 +428,7 @@ ________________
 BGS 125.12.
 GS 88, 299 (BGS 736.12).
 Inkrafttreten der Änderungen vom:
-- 15. März 2005 am 1. August 2005.
+- 15. März 2005 am 1. August 2005;
+- 23. Oktober 2006 am 1. Januar 2007.
 
 7
