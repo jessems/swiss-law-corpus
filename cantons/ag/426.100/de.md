@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "426.100"
 title: "Aargauisches Fachhochschulgesetz"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/1555/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/1557/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/598"
 format: "pdf"
 ---
@@ -431,25 +431,29 @@ D. Strafbestimmungen
 § 33
 1
 Wer einen Titel nach § 9 Abs. 4 dieses Gesetzes führt, ohne die erfor- Titelschutz,
-der
-derlichen Prüfungen bestanden zu haben, wird mit Haft oder Busse Schutz
+Schutz der
+derlichen Prüfungen bestanden zu haben, wird mit Busse bestraft. 1)
 Bezeichnung
-bestraft.
 «Fachhochschule»
-2
-Wer eine Schule ohne die entsprechende Bewilligung oder Anerkennung
-als Fachhochschule, Hochschule oder Kunsthochschule im Sinne dieses
-Gesetzes führt oder bezeichnet, wird mit Haft oder Busse bestraft.
-Vorbehalten bleibt Art. 22 FHSG im Bereich der Bundesgesetzgebung.
+1) Fassung gemäss Ziffer I./9. der Übergangsverordnung über die Umsetzung der
+
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
+November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 329).
+
 9
 
 426.100
 
 Aargauisches Fachhochschulgesetz (AFHG)
 
+Wer eine Schule ohne die entsprechende Bewilligung oder Anerkennung
+als Fachhochschule, Hochschule oder Kunsthochschule im Sinne dieses
+Gesetzes führt oder bezeichnet, wird mit Busse bestraft. Vorbehalten
+bleibt Art. 22 FHSG im Bereich der Bundesgesetzgebung.
+3
 Widerhandlungen sind auch strafbar, wenn sie fahrlässig begangen
 werden.
-3
+2
 
 E. Übergangs- und Schlussbestimmungen
 
@@ -482,16 +486,11 @@ bisherigen Rechts
 Aufhebung
 bisherigen Rechts
 
-Publikation,
-Inkrafttreten
-
 Das Schulgesetz vom 17. März 1981 1) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 37
 Das Gesetz über die Höhere Technische Lehranstalt, Ingenieurschule vom
 13. Februar 1962 2) wird aufgehoben.
-§ 38
-Dieses Gesetz ist in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
 1) AGS Bd. 10 S. 529; Bd. 11 S. 335; Bd. 12 S. 524; Bd. 14 S. 189; 1995 S. 142
 
@@ -503,6 +502,11 @@ Dieses Gesetz ist in der Gesetzessammlung zu publizieren. Der Regierungsrat best
 Aargauisches Fachhochschulgesetz (AFHG)
 
 426.100
+
+§ 38
+Dieses Gesetz ist in der Gesetzessammlung zu publizieren. Der Regie- Publikation,
+Inkrafttreten
+rungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
 Angenommen in der Volksabstimmung vom 28. September 1997.
 Inkrafttreten: 1. Dezember 1997 1)
