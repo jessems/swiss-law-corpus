@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.331"
 title: "Verordnung über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen"
 lang: "de"
-version: "2002-08-01"
-source: "https://www.lexfind.ch/tolv/938/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/939/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/290"
 format: "pdf"
 ---
@@ -78,16 +78,19 @@ ihr 9. obligatorisches Schuljahr absolvieren. Es können auch Realschülerinnen 
 2
 Für das Werkjahr erlässt der Regierungsrat einen speziellen Lehrplan.
 
-B. Integrative Schulungsform (ISF)
+B. Integrierte Heilpädagogik 1)
 
 Zweck
-
-2
 
 § 6
 Wo die pädagogischen, organisatorischen und strukturellen Voraussetzungen es zulassen, Kinder oder Jugendliche mit besonderen schulischen
 Bedürfnissen auf der Grundlage des Unterrichts in Regelklassen zu unterrichten und zu fördern, können Regelklassen heilpädagogisch unterstützt
 werden. Diese können auch an die Stelle von Kleinklassen und Einschulungsklassen treten.
+1) Fassung gemäss Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007
+
+(AGS 2006 S. 137).
+
+2
 
 V besondere schulische Bedürfnisse
 
@@ -102,13 +105,10 @@ in eine Klein- bzw. Einschulungsklasse.
 Das Departement Bildung, Kultur und Sport bewilligt Pensen für die Zuteilung von
 Einführung einer heilpädagogischen Unterstützung von Regelklassen, Ressourcen
 wenn:
-a) die beteiligten Lehrpersonen gemeinsame pädagogische Grundsätze
-zur Umsetzung der ISF erarbeitet haben;
-b) die beteiligten Lehrpersonen Zeitgefässe zur Umsetzung der ISF
-während ihrer gemeinsamen unterrichtsfreien Arbeitszeit festgelegt
-haben;
-c) in den betroffenen Regelklassen erweiterte Lehr- und Lernformen
-Eingang finden;
+a) 1) die Schule pädagogische Grundsätze zur Integration erarbeitet hat;
+b) 2) die Schule Zeitgefässe zur Förderplanung während der gemeinsamen
+unterrichtsfreien Arbeitszeit ihrer Lehrpersonen festgelegt hat;
+c) 3) in den betroffenen Regelklassen individualisierende Unterrichtsformen Eingang finden;
 d) mindestens auf Primarschulstufe ein fortlaufender Regelklassenzug
 mit heilpädagogischer Unterstützung gewährleistet ist;
 e) bei paralleler Führung von Regelklassen mit heilpädagogischer
@@ -116,9 +116,7 @@ Unterstützung und Kleinklassen die vom Kanton zu leistenden
 Besoldungen nicht höher sind als bei Führung von Regelklassen mit
 heilpädagogischer Unterstützung allein.
 2
-Das Departement Bildung, Kultur und Sport bewilligt Pensen für die
-Weiterführung einer heilpädagogischen Unterstützung von Regelklassen,
-wenn die gemeinsame Weiterentwicklung der ISF nachgewiesen ist.
+Aufgehoben. 4)
 3
 Die Pensenzuteilung basiert auf einem Richtwert von wöchentlich
 0.15 Lektionen pro Schülerin oder Schüler der Primar- und Realschule zur
@@ -128,11 +126,20 @@ Für Regelklassen mit heilpädagogischer Unterstützung ist der Lehrplan Lehrpla
 der jeweiligen Regelklasse verbindlich, wobei Schülerinnen und Schüler
 mit Lernbehinderungen nicht an dasselbe Ziel geführt werden müssen.
 § 10
-Schulpflegen von Gemeinden oder Gemeindeverbänden, die sich zur Füh- Begleitung und
+Schulpflegen von Gemeinden und Gemeindeverbänden, die sich zur Füh- Begleitung und
 rung von Regelklassen mit heilpädagogischer Unterstützung entschieden Berichterstattung
-haben, werden bei Bedarf vom Departement Bildung, Kultur und Sport
-begleitet. Sie sind verpflichtet, dem Departement Bildung, Kultur und
-Sport jeweils am Ende eines Schuljahres Bericht zu erstatten.
+1) Fassung gemäss Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007
+
+(AGS 2006 S. 137).
+2) Fassung gemäss Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007
+
+(AGS 2006 S. 137).
+3) Fassung gemäss Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007
+
+(AGS 2006 S. 137).
+4) Aufgehoben durch Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007
+
+(AGS 2006 S. 137).
 
 3
 
@@ -140,18 +147,19 @@ Sport jeweils am Ende eines Schuljahres Bericht zu erstatten.
 
 V besondere schulische Bedürfnisse
 
+haben, werden bei Bedarf von einer durch das Departement Bildung,
+Kultur und Sport bezeichneten Stelle begleitet. Das Inspektorat kann
+jeweils am Ende jedes zweiten Schuljahrs einen Bericht verlangen. 1)
+
 C. Integration fremdsprachiger Kinder
 und Jugendlicher
 
 Zweck
 
-Mundartkurse
+Deutsch im
+Kindergarten
 
 Stützkurse
-
-Intensivkurse
-
-4
 
 § 11
 1
@@ -164,16 +172,13 @@ Vertretungen und privaten Institutionen ergänzt die entsprechenden
 Massnahmen und verfolgt das Ziel, dass fremdsprachige Schülerinnen und
 Schüler parallel zur Integration in ihrer Muttersprache und der Kultur
 ihres Heimatlandes verwurzelt bleiben.
-§ 12
-Gemeinden, die ihren fremdsprachigen Kindern auf der Kindergartenstufe einen ein- oder zweijährigen Mundartkurs mit bis zu 3 Lektionen
-pro Woche anbieten, werden vom Kanton unterstützt.
-2
-Die Höhe der kantonalen Leistungen richtet sich nach den Staatsbeiträgen, die im Zusammenhang mit den Entlöhnungen der Lehrpersonen an
-Kindergärten ausgerichtet werden.
-1
-
+§ 12 2)
+Für Kindergartenschülerinnen und -schüler, deren Erstsprache nicht
+Deutsch ist, bewilligt das Departement Bildung, Kultur und Sport den
+Gemeinden ab 3 Kindern 3 Zusatzstunden, ab 7 Kindern 6 Zusatzstunden
+und ab 13 Kindern für jeweils 6 weitere Kinder je 2 weitere Zusatzstunden. Ausnahmsweise kann es auf Antrag der Schulpflege auch für
+weniger als 3 Kinder bis 2 Zusatzstunden bewilligen.
 § 13
-1
 Schülerinnen und Schüler, deren Erstsprache nicht Deutsch ist, haben
 von der 1. bis in die 3. Klasse und in Ausnahmefällen in höheren Klassen
 Anspruch auf den Besuch eines Stützkurses von 2 Lektionen pro Woche.
@@ -181,21 +186,33 @@ Werden nicht mindestens 2 Schülerinnen oder Schüler gemeinsam unterrichtet, be
 2
 Das Departement Bildung, Kultur und Sport bewilligt die Stützkurse. In
 der Regel werden in einem Kurs maximal 6 Schülerinnen und Schüler
-gemeinsam unterrichtet. Bei der Bildung grösserer Kurse können mehr als
-2 Lektionen pro Woche bewilligt werden.
-§ 14
-Schülerinnen und Schüler, die zu Beginn oder während der Schulzeit aus
-einem fremdsprachigen Land oder Gebiet einreisen, haben Anspruch auf
-den Besuch eines Deutsch-Intensivkurses von 4 bis 6 Lektionen pro
-Woche für die Dauer eines Jahres; in Ausnahmefällen kann das
-Departement Bildung, Kultur und Sport eine Verlängerung dieser
-Massnahme bewilligen. Werden nicht mindestens 2 Schülerinnen oder
 1
+
+1) Fassung gemäss Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007
+
+(AGS 2006 S. 137).
+2) Fassung gemäss Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007
+
+(AGS 2006 S. 137).
+
+4
 
 V besondere schulische Bedürfnisse
 
 421.331
 
+gemeinsam unterrichtet. Bei der Bildung grösserer Kurse können mehr als
+2 Lektionen pro Woche bewilligt werden.
+3
+Die Lektionen sind gleichmässig über die Woche zu verteilen. 1)
+§ 14
+1
+Schülerinnen und Schüler, die zu Beginn oder während der Schulzeit aus Intensivkurse
+einem fremdsprachigen Land oder Gebiet einreisen, haben Anspruch auf
+den Besuch eines Deutsch-Intensivkurses von 4 bis 6 Lektionen pro
+Woche für die Dauer eines Jahres; in Ausnahmefällen kann das
+Departement Bildung, Kultur und Sport eine Verlängerung dieser
+Massnahme bewilligen. Werden nicht mindestens 2 Schülerinnen oder
 Schüler gemeinsam unterrichtet, besteht nur ein Anspruch auf 4
 Lektionen.
 2
@@ -204,6 +221,8 @@ Schülerinnen und Schüler gemeinsam unterrichtet. Bei der Bildung
 grösserer Kurse können mehr als 6 Lektionen pro Woche bewilligt
 werden. In Ausnahmefällen können auch Intensivkurse mit anderem
 Fächerinhalt bewilligt werden.
+3
+Die Lektionen sind gleichmässig über die Woche zu verteilen. 2)
 § 15
 1
 Schülerinnen und Schülern, die zu Beginn oder während der Schulzeit Einschulungsaus einem fremdsprachigen Land oder Gebiet einreisen und grosse schuli- begleitung
@@ -218,29 +237,15 @@ Das Departement Bildung, Kultur und Sport kann Gemeinden mit
 mindestens 6 neu zugezogenen fremdsprachigen Kindern und
 Jugendlichen als feste Einschulungsbegleitung gestützt auf die erhobenen
 Bedürfnisse Lektionen im Rahmen von Absatz 2 für die Dauer von einem
-oder zwei Semestern bewilligen. 1)
-§ 16
-1
-Das Departement Bildung, Kultur und Sport kann einer Gemeinde oder Kommunale
-regionale
-mehreren Gemeinden einer Region mit mindestens 6 neu zugezogenen und
-Integrationskurse
-fremdsprachigen Kindern und Jugendlichen oder einem bereits
-vorhandenen hohen Anteil fremdsprachiger Schülerinnen und Schüler an
-Stelle des Intensivunterrichts gemäss § 15 dieser Verordnung im gleichen
-Umfang einen auf ein Jahr befristeten Integrationskurs bewilligen.
-2
-In kommunalen Integrationskursen werden die Schülerinnen und Schüler
-individuell, schrittweise in eine Klasse integriert.
-3
-In den regionalen Integrationskursen bleiben Schülerinnen und Schüler
-während 3 Monaten bis zu einem Jahr und werden anschliessend in eine
-Klasse ihrer Wohngemeinde eingeschult. 2)
+oder zwei Semestern bewilligen. 3)
 
-1) Fassung gemäss Ziff. II der Verordnung der Volksschule vom 19. Juni 2002, in
+1) Eingefügt durch Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007
 
-Kraft seit 1. August 2002 (AGS 2002 S. 193).
-2) Fassung gemäss Ziff. II der Verordnung der Volksschule vom 19. Juni 2002, in
+(AGS 2006 S. 137).
+2) Eingefügt durch Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007
+
+(AGS 2006 S. 137).
+3) Fassung gemäss Ziff. II der Verordnung der Volksschule vom 19. Juni 2002, in
 
 Kraft seit 1. August 2002 (AGS 2002 S. 193).
 
@@ -249,6 +254,12 @@ Kraft seit 1. August 2002 (AGS 2002 S. 193).
 421.331
 
 V besondere schulische Bedürfnisse
+
+Kommunale
+und regionale
+Integrationskurse
+
+1
 
 Kurse in
 heimatlicher
@@ -259,6 +270,19 @@ Kultur
 
 Verfahren
 
+§ 16
+Das Departement Bildung, Kultur und Sport kann einer Gemeinde oder
+mehreren Gemeinden einer Region mit mindestens 6 neu zugezogenen
+fremdsprachigen Kindern und Jugendlichen oder einem bereits vorhandenen hohen Anteil fremdsprachiger Schülerinnen und Schüler anstelle von
+Intensivkursen gemäss § 14 und Einschulungsbegleitungen gemäss § 15
+einen auf ein Jahr befristeten Integrationskurs bewilligen. 1)
+2
+In kommunalen Integrationskursen werden die Schülerinnen und Schüler
+individuell, schrittweise in eine Klasse integriert.
+3
+In den regionalen Integrationskursen bleiben Schülerinnen und Schüler
+während 3 Monaten bis zu einem Jahr und werden anschliessend in eine
+Klasse ihrer Wohngemeinde eingeschult. 2)
 § 17
 Das Departement Bildung, Kultur und Sport vermittelt zwischen
 Schulpflegen, Konsulaten und Elternvereinigungen Kurse in heimatlicher
@@ -266,7 +290,10 @@ Sprache und Kultur.
 2
 Die Kurse werden durch Konsulate und Elternvereinigungen organisiert
 und können nach Bedarf bis zu 4 Unterrichtsstunden pro Woche umfassen. Die zuständigen Stellen und Behörden fördern durch eine angemessene Stundenplangestaltung, durch allfällige Dispensationen und durch
-unentgeltliche Überlassung von Schulraum und Lehrmitteln die Integration dieser Kurse in die bestehende Schulorganisation.
+unentgeltliche Überlassung von Schulraum und Verbrauchsmaterialien die
+Integration dieser Kurse in die bestehende Schulorganisation. 3)
+3
+Der Besuch der Kurse wird im Zeugnis vermerkt. 4)
 § 18
 1
 Das Departement Bildung, Kultur und Sport klärt im Hinblick auf die
@@ -274,29 +301,20 @@ gemäss den §§ 13–17 bereitzustellenden Angebote die jeweiligen
 Bedürfnisse von Schülerinnen und Schülern, die dem regulären Unterricht
 aus sprachlichen oder anderen Gründen nicht zu folgen vermögen, sowie
 der Schule vor Ort ab und koordiniert die entsprechenden
-Pensenmeldungen der Schulpflegen. 1)
-2
-Die Schulpflege entscheidet über die Zuweisung der betroffenen Schülerinnen und Schüler in das jeweilige Angebot, nachdem die entsprechenden Pensenbewilligungen des Departement Bildung, Kultur und Sportes
-vorliegen.
+Pensenmeldungen der Schulpflegen. 5)
+1) Fassung gemäss Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007
 
-D. Fördermassnahmen für Schülerinnen und Schüler
-mit besonderen Begabungen
+(AGS 2006 S. 137).
+2) Fassung gemäss Ziff. II der Verordnung der Volksschule vom 19. Juni 2002, in
 
-Zweck
+Kraft seit 1. August 2002 (AGS 2002 S. 193).
+3) Fassung gemäss Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007
 
-Förderangebote;
-Grundsatz
+(AGS 2006 S. 137).
+4) Eingefügt durch Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007
 
-§ 19
-Massnahmen zur Begabungsförderung sollen helfen, herausragende
-Fähigkeiten frühzeitig zu erkennen, überdurchschnittliche Leistungsbereitschaft zu unterstützen, Sach-, Sozial- und Selbstkompetenz zu stärken und Fehlentwicklungen zu vermeiden.
-§ 20
-1
-Die Schulpflege hat dafür zu sorgen, dass die Begabungsförderung in
-erster Linie innerhalb der bestehenden Schulorganisation und mit den zur
-Verfügung stehenden Mitteln vor Ort sichergestellt ist.
-
-1) Fassung gemäss Ziff. II der Verordnung der Volksschule vom 19. Juni 2002, in
+(AGS 2006 S. 137).
+5) Fassung gemäss Ziff. II der Verordnung der Volksschule vom 19. Juni 2002, in
 
 Kraft seit 1. August 2002 (AGS 2002 S. 193).
 
@@ -306,13 +324,26 @@ V besondere schulische Bedürfnisse
 
 421.331
 
+Die Schulpflege entscheidet über die Zuweisung der betroffenen Schülerinnen und Schüler in das jeweilige Angebot, nachdem die entsprechenden Pensenbewilligungen des Departement Bildung, Kultur und Sportes
+vorliegen.
+2
+
+D. Fördermassnahmen für Schülerinnen und Schüler
+mit besonderen Begabungen
+§ 19
+Massnahmen zur Begabungsförderung sollen helfen, herausragende Zweck
+Fähigkeiten frühzeitig zu erkennen, überdurchschnittliche Leistungsbereitschaft zu unterstützen, Sach-, Sozial- und Selbstkompetenz zu stärken und Fehlentwicklungen zu vermeiden.
+§ 20
+1
+Die Schulpflege hat dafür zu sorgen, dass die Begabungsförderung in Förderangebote;
+erster Linie innerhalb der bestehenden Schulorganisation und mit den zur Grundsatz
+Verfügung stehenden Mitteln vor Ort sichergestellt ist.
 2
 Die Schulpflege kann Schülerinnen und Schülern mit besonderen Begabungen den Besuch von Lektionen in einer höheren Klasse oder in einem
 anderen Schultyp gestatten.
 3
 Die Schulpflege kann in Ergänzung zur bestehenden Schulorganisation
 Gruppen- und Einzelangebote für Schülerinnen und Schüler mit besonderen Begabungen einrichten.
-
 § 21
 1
 Sind die innerhalb der bestehenden Schulorganisation möglichen För- Gruppenangebote
@@ -330,6 +361,12 @@ die betroffenen Gemeinden ein regionales Angebot bereitstellen.
 1
 Personen, welche bei Schülerinnen und Schülern mit besonderen Bega- Einzelangebote
 bungen die elterliche Sorge ausüben, können bei der Schulpflege ein
+7
+
+421.331
+
+V besondere schulische Bedürfnisse
+
 Gesuch stellen, in Ergänzung zu den bereits ergriffenen Fördermassnahmen ein Einzelangebot einzurichten.
 2
 Mit dem schriftlichen Gesuch sind folgende Unterlagen einzureichen:
@@ -342,17 +379,23 @@ Gewährung eines Einzelangebots an das Departement Bildung, Kultur und
 Sport weiterzuleiten.
 4
 Mit der individuellen Lernvereinbarung sind die Zielsetzung, die vorgesehenen Massnahmen und die Verantwortlichkeiten aller am Förderprozess beteiligten Personen auszuweisen.
+
+Zuteilung von
+Ressourcen
+
+Regionale
+Förderangebote
+
+Berichterstattung
+
+8
+
 § 23
 1
-Das Departement Bildung, Kultur und Sport teilt aus dem für Zuteilung von
-Fördermassnahmen bereitgestellten Kredit den ein Gesuch stellenden Ressourcen
+Das Departement Bildung, Kultur und Sport teilt aus dem für
+Fördermassnahmen bereitgestellten Kredit den ein Gesuch stellenden
 Schulpflegen die entsprechenden Ressourcen zu.
-7
-
-421.331
-
-V besondere schulische Bedürfnisse
-
+2
 Das Departement Bildung, Kultur und Sport berücksichtigt bei seinem
 Entscheid über die Zuteilung von Beiträgen zur Errichtung spezieller
 Förderangebote an Schulen im Wesentlichen folgende Aspekte:
@@ -361,13 +404,6 @@ bereitzustellen;
 b) die Bereitschaft der Gemeinde oder des Gemeindeverbandes, Schülerinnen und Schüler mit besonderen Begabungen aus anderen
 Gemeinden ohne Überbindung von Schulgeldern in ihr Förderprogramm aufzunehmen;
 c) die Schülerzahlen der bestehenden Abteilungen.
-2
-
-Regionale
-Förderangebote
-
-Berichterstattung
-
 § 24
 Das Departement Bildung, Kultur und Sport kann Förderangebote in
 Form von regionalen Einrichtungen für mehrere Schulen gemeinsam
@@ -377,38 +413,71 @@ Schulpflegen von Gemeinden oder Gemeindeverbänden, denen in Ergänzung ihres Sc
 jeweils am Ende eines Schuljahres oder nach Abschluss dieser
 Massnahmen Bericht zu erstatten.
 
+V besondere schulische Bedürfnisse
+
+421.331
+
 E. Unterstützende Massnahmen im Einzelfall
-
-Bewilligung
-kostenwirksamer
-Massnahmen
-
-8
-
 § 26
 1
-Das Departement Bildung, Kultur und Sport kann auf Gesuch der
-Schulpflege heilpädagogische oder andere unterstützende Massnahmen im
+Das Departement Bildung, Kultur und Sport kann auf Gesuch der Schul- Bewilligung
+pflege heilpädagogische oder andere unterstützende Massnahmen im kostenwirksamer
+Massnahmen
 Einzelfall gewähren, wo schulpflichtige, in den Regelklassenunterricht
-integrierte Kinder oder Jugendliche auf Grund ihrer körperlichen oder
-geistigen Behinderung oder auf Grund einer anderen erheblichen
-Beeinträchtigung auf zusätzliche Hilfe angewiesen sind. Nicht unter
-solche Massnahmen fallen Therapien.
+integrierte Kinder und Jugendliche auf Grund einer erheblichen gesundheitlichen Beeinträchtigung auf zusätzliche Hilfe angewiesen sind. Nicht
+unter solche Massnahmen fallen Therapien. 1)
 2
 Die Schulpflege hat dem Gesuch folgende Unterlagen beizulegen:
 a) Bericht über die Vorgeschichte aus der Sicht der Eltern oder der
 betroffenen Lehrperson;
 b) Bericht einer psychologischen oder medizinischen Fachstelle.
+c) 2) Individuelle Lernvereinbarung.
+3
+Für die Dauer eines Schulausschlusses gemäss § 38c lit. f und § 38d des
+Schulgesetzes vom 17. März 1981 3) kann das Departement Bildung,
+Kultur und Sport auf Antrag der Schulpflege und Empfehlung des
+Inspektorats unterstützende Massnahmen im Einzelfall bis maximal 6
+Lektionen pro Woche bewilligen. 4)
+§ 26a 5)
+Schulpflegen von Gemeinden oder Gemeindeverbänden, denen in Ergän- Berichterstattung
+zung ihres Schulangebots zusätzliche unterstützende Massnahmen im
+Einzelfall bewilligt wurden, haben dem Departement Bildung, Kultur und
+Sport jeweils am Ende eines Schuljahrs oder nach Abschluss dieser Massnahmen Bericht zu erstatten.
 
-V besondere schulische Bedürfnisse
+1) Fassung
+
+gemäss Ziffer III./3. der Verordnung über die Einrichtungen für
+Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsverordnung)
+vom 8. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 233).
+2) Eingefügt durch Ziffer III./3. der Verordnung über die Einrichtungen für
+Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsverordnung)
+vom 8. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 233).
+3) SAR 401.100
+4) Eingefügt durch Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007
+(AGS 2006 S. 137).
+5) Eingefügt durch Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007
+(AGS 2006 S. 137).
+
+9
 
 421.331
 
+V besondere schulische Bedürfnisse
+
 F. Promotionsbestimmungen
 I. Einschulungsklasse
+
+Einschulung
+
+Zeugnis,
+Leistungs- und
+Verhaltensbericht
+
+Laufbahnentscheid
+
 § 27
 1
-Die Zuweisung erfolgt in dem Jahr, in dem das Kind schulpflichtig wird. Einschulung
+Die Zuweisung erfolgt in dem Jahr, in dem das Kind schulpflichtig wird.
 2
 Versetzungen aus der 1. Klasse der Primarschule sind in Ausnahmefällen
 zulässig.
@@ -416,26 +485,27 @@ zulässig.
 Rückversetzungen aus der 2. Klasse in die Einschulungsklasse sind nicht
 zulässig.
 § 28
-Die Eltern erhalten am Ende eines jeden Schulhalbjahres einen schriftli- Zeugnis,
-und
-chen Bericht, der über den Stand der Leistungen des Kindes Auskunft LeistungsVerhaltensbericht
+Die Eltern erhalten am Ende eines jeden Schulhalbjahres einen schriftlichen Bericht, der über den Stand der Leistungen des Kindes Auskunft
 gibt. Am Ende des zweiten Schuljahres wird zusätzlich ein Zeugnis
 gemäss den Promotionsbestimmungen für die Volksschule ausgestellt.
 § 29
 1
-Erreicht das Kind nach 2 Jahren das Lernziel der 1. Klasse, wird es defi- Laufbahnentscheid
-nitiv in die 2. Klasse befördert.
+Erreicht das Kind nach 2 Jahren das Lernziel der 1. Klasse, wird es definitiv in die 2. Klasse befördert.
 2
 Bei Schülerinnen und Schülern, die nach 2 Jahren das Lernziel der
 1. Klasse nicht erreicht haben, ist die Zuweisung in die Kleinklasse
 Primarschule zu prüfen.
 
 II. Kleinklasse Primarschule und Oberstufe mit Werkjahr
+
+Zeugnis,
+Leistungs- und
+Verhaltensbericht
+
 § 30
 1
-Die Eltern erhalten am Ende jedes Schulhalbjahres einen Bericht, der Zeugnis,
-und
-über den Stand der Leistungen sowie des Lern- und Sozialverhaltens ihres LeistungsVerhaltensbericht
+Die Eltern erhalten am Ende jedes Schulhalbjahres einen Bericht, der
+über den Stand der Leistungen sowie des Lern- und Sozialverhaltens ihres
 Kindes Auskunft gibt.
 2
 Ein Zeugnis wird erstellt, wenn die Beurteilung im Sinne der Promotionsordnung für die Volksschule vom 16. Juni 1990 1) für die Zuweisung in
@@ -444,18 +514,16 @@ ist.
 
 1) SAR 421.351
 
-9
-
-421.331
+10
 
 V besondere schulische Bedürfnisse
 
-Laufbahnentscheid
-
-1
+421.331
 
 § 31
-Innerhalb der Kleinklasse gibt es keine Beförderung oder Rückversetzung.
+1
+Innerhalb der Kleinklasse gibt es keine Beförderung oder Rückverset- Laufbahnentscheid
+zung.
 2
 Am Ende jedes Schuljahres überprüft die Kleinklassenlehrperson den
 Übertritt in eine entsprechende Regelklasse. Sie stellt Antrag an die
@@ -465,18 +533,12 @@ Bei einem Übertritt werden die Schülerinnen und Schüler provisorisch in
 die Regelklasse aufgenommen. Die definitive Aufnahme in die Regelklasse oder die Remotion in die Kleinklasse erfolgt nach dem ersten
 Schulhalbjahr.
 
-III. Integrative Schulungsform (ISF)
-
-Zeugnis,
-Leistungs- und
-Verhaltensbericht
-
-Laufbahnentscheid
-
+III. Integrierte Heilpädagogik 1)
 § 32
 1
-Schülerinnen und Schüler, die mit heilpädagogischer Unterstützung in
-Regelklassen unterrichtet werden, sind in den Fächern von der Erreichung
+Schülerinnen und Schüler, die mit heilpädagogischer Unterstützung in Zeugnis,
+und
+Regelklassen unterrichtet werden, sind in den Fächern von der Erreichung LeistungsVerhaltensbericht
 der Lernziele zu befreien, in denen sie diese auf Grund ihrer Belastung
 nicht erreichen können.
 2
@@ -488,9 +550,21 @@ des Lernzieles der Klasse vorgesehen ist, verfassen die betreffenden
 Lehrpersonen einen Leistungs- und Verhaltensbericht, auf den im Zeugnis
 an Stelle einer Note verwiesen wird.
 § 33
-Schülerinnen und Schüler, bei welchen in mindestens einem Promotionsfach keine Note gesetzt wurde, werden auf Grund einer Gesamtbeurteilung und mit Blick auf die Förderplanung definitiv oder provisorisch
+Schülerinnen und Schüler, bei welchen in mindestens einem Promotions- Laufbahnfach keine Note gesetzt wurde, werden auf Grund einer Gesamtbeurtei- entscheid
+lung und mit Blick auf die Förderplanung definitiv oder provisorisch
 befördert, nicht befördert oder zurückversetzt. Die Promotionsordnung für
-die Volksschule vom 16. Juni 1990 1) ist dabei sinngemäss anwendbar.
+die Volksschule vom 16. Juni 1990 2) ist dabei sinngemäss anwendbar.
+
+1) Fassung gemäss Verordnung vom 20. Juni 2006, in Kraft seit 1. Januar 2007
+
+(AGS 2006 S. 137).
+2) SAR 421.351
+
+11
+
+421.331
+
+V besondere schulische Bedürfnisse
 
 IV. Fremdsprachige Schülerinnen und Schüler
 
@@ -501,26 +575,23 @@ und Schüler
 § 34
 Für fremdsprachige Schülerinnen und Schüler sind in den Fächern, in
 denen sie auf Grund ihrer Fremdsprachigkeit die Lernziele nicht erreichen
-können, mindestens für die Dauer der unterstützenden Massnahme ent1) SAR 421.351
-
-10
-
-V besondere schulische Bedürfnisse
-
-421.331
-
-sprechend angepasste individuelle Lernziele festzusetzen. Im Übrigen
+können, mindestens für die Dauer der unterstützenden Massnahme entsprechend angepasste individuelle Lernziele festzusetzen. Im Übrigen
 gelten die §§ 32 und 33 dieser Verordnung sinngemäss.
 
 G. Übergangs- und Schlussbestimmungen
-§ 35
-Die Verordnung über die Kleinklassen (Kleinklassenverordnung) vom Aufhebung
+
+Aufhebung
 bisherigen Rechts
+
+Inkrafttreten
+
+§ 35
+Die Verordnung über die Kleinklassen (Kleinklassenverordnung) vom
 15. März 1995 1) wird aufgehoben.
 § 36
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Inkrafttreten
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
 am 1. Oktober 2000 in Kraft.
 
 1) AGS 1995 S. 36 (SAR 421.331)
 
-11
+12
