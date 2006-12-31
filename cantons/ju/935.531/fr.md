@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "935.531"
 title: "Ordonnance concernant les appareils de jeu à l’argent et les totalisateurs"
 lang: "fr"
-version: "1979-01-01"
-source: "https://www.lexfind.ch/tolv/48487/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48492/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9146"
 format: "pdf"
 ---
@@ -22,6 +22,7 @@ cantonale,
 vu les articles 10 et 84 de la loi du 26 octobre 1978 sur le commerce,
 l'artisanat et l'industrie2),
 arrête :
+
 Article premier Le Département de l'Economie publique (dénommé ciaprès : "Département") peut, dans l'intérêt du tourisme, accorder aux
 casinos et établissements similaires l'autorisation d'établir des appareils
 de jeu de divertissement n'ayant pas le caractère de purs jeux de hasard
@@ -41,22 +42,21 @@ la police auront, à cet effet, libre accès en tout temps auxdits jeux.
 Art. 5 En cas de plaintes fondées, d'inobservation des conditions
 imposées, ou pour des raisons de bien public, le permis accordé peut
 être retiré en tout temps, sans indemnité.
-Art. 6 Les appareils de jeu établis sans permis pour l'usage public, de
-même que ceux qui n'auraient pas été enlevés malgré le retrait de
-l'autorisation, seront séquestrés par les organes de la police.
 
 1
 
 935.531
 
+Art. 6 Les appareils de jeu établis sans permis pour l'usage public, de
+même que ceux qui n'auraient pas été enlevés malgré le retrait de
+l'autorisation, seront séquestrés par les organes de la police.
 Art. 7 1 Les demandes en autorisation de faire usage de totalisateurs à
 l'occasion de courses de chevaux, régates, tournois de football et
 d'autres manifestations de cette espèce seront présentées par écrit au
 moins trois semaines à l'avance au Département, à l'intention du
 Gouvernement. Il ne sera pas entré en matière sur les requêtes tardives.
-2
+2 A la demande seront jointes les indications utiles concernant la société
 
-A la demande seront jointes les indications utiles concernant la société
 organisatrice et les personnes responsables de l'exploitation du
 totalisateur.
 3
@@ -67,27 +67,24 @@ communale compétente.
 Art. 8
 cas.
 
-1
+1 Le Gouvernement fixera les conditions du permis dans chaque
 
-Le Gouvernement fixera les conditions du permis dans chaque
+2 Le montant de l'émolument à percevoir est fixé
 
-2
+dans un décret 3) du
 
-Le montant de l'émolument à percevoir est fixé dans un décret3) du
 Parlement.
 Art. 9 1 Après la manifestation, il sera remis dans chaque cas au
 Département un compte exact concernant le produit du totalisateur, avec
 les pièces justificatives voulues.
-2
+2 Il est loisible à cette autorité de faire contrôler par les organes de la
 
-Il est loisible à cette autorité de faire contrôler par les organes de la
 police l'observation des conditions imposées, à l'effet de quoi ils devront
 avoir en tout temps libre accès au totalisateur.
 Art. 10 En cas d'inobservation des conditions fixées, le requérant ne
 pourra plus obtenir de permis à l'avenir.
-Art. 11 Toute infraction à la présente ordonnance est passible d'une
-amende de 1 à 200 francs ou des arrêts pendant trois jours au plus, en
-tant d'ailleurs que d'autres actes législatifs ne les frappent pas d'une
+Art. 115) Toute infraction à la présente ordonnance est passible d'une
+amende, en tant que d'autres actes législatifs ne les frappent pas d'une
 peine plus rigoureuse.
 
 2
@@ -108,12 +105,15 @@ Le secrétaire général : Joseph Boinay
 2)
 3)
 4)
+5)
 
 Ordonnance du 3 août 1926 concernant les appareils de jeu à l'argent et les
 totalisateurs (RSB 935.531)
 RSJU 930.1
 Voir le décret fixant les émoluments de l'administration cantonale (RSJU 176.21)
-er
-1 janvier 1979
+1er janvier 1979
+Nouvelle teneur selon le ch. XV de l'ordonnance du 6 mars 2007 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1 er janvier
+2007
 
 3
