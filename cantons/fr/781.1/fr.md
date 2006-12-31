@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.1"
 title: "Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/23945/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/23946/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5400"
 format: "pdf"
 ---
@@ -105,9 +105,9 @@ de circulation publique appartenant à des particuliers.
 attribuées par les dispositions d’exécution de la présente loi.
 1) Actuellement :
 
-Direction de l’aménagement, de l’environnement et des
-
 constructions.
+
+Direction de l’aménagement, de l’environnement et des
 
 Art. 6
 Préfets
@@ -128,12 +128,9 @@ routiers ou d’autres travaux touchant au domaine public des routes.
 par le droit fédéral et par les dispositions d’exécution de la présente loi.
 Art. 8
 Commission des mesures administratives
-La commission des mesures administratives est compétente pour
+1 La commission des mesures administratives est compétente pour
 prononcer :
 a) le refus ou le retrait du permis de conduire ou d’élève conducteur ;
-
-1
-
 3
 
 Circulation routière – L
@@ -263,7 +260,7 @@ les cas prévus par le droit fédéral.
 Art. 22
 Contraventions de droit cantonal
 1 Les dispositions d’exécution de la présente loi peuvent prévoir pour les
-infractions qu’elles définissent une amende de 20 à 2000 francs.
+infractions qu’elles définissent une amende de 50 à 2000 francs.
 2 L’amende est prononcée par le préfet conformément au code de
 procédure pénale.
 
