@@ -3,33 +3,45 @@ jurisdiction: "AR"
 number: "811.11"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "1996-09-09"
-source: "https://www.lexfind.ch/tolv/187053/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/187056/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1951"
 format: "pdf"
 ---
 
-609
+966
 
+Ausserrhodische Gesetzessammlung
 Ausserrhodische Gesetzessammlung
 
 811.11
 
 Verordnung
 zum Gesundheitsgesetz
-Änderung vom 9. September 19961)
-Der Kantonsrat des Kantons Appenzell A.Rh.
+Änderung vom 26. Juni 20061)
+Der Kantonsrat von Appenzell Ausserrhoden
 beschliesst:
-
 I.
-Die Verordnung vom 8. Dezember 1986 zum Gesundheitsgesetz wird wie folgt
-geändert:
-1. In Art. 3 Abs. 2 lit. f wird «…den Verkehr mit Lebensmitteln und Gebrauchsgegenständen…» gestrichen.
-2. Art. 9 Abs. 2 lit. c, d und e und Art. 11 werden aufgehoben.
+Die Verordnung vom 8. Dezember 1986 zum Gesundheitsgesetz wird wie
+folgt geändert:
+
+Art. 3
+(Abs. 1 und 3 unverändert)
+2
+
+Insbesondere obliegen ihr folgende Aufgaben:
+h) Sie wählt gemäss Art. 119 Abs. 4 des Schweizerischen Strafgesetzbuches2)
+die Fachärzte zur Begutachtung der Zulässigkeit eines Schwangerschaftsabbruchs und nimmt die nach Art. 119 Abs. 5 des Schweizerischen Strafgesetzbuches2) erforderlichen Berichte entgegen.
+i) Sie ordnet gestützt auf Art. 379 Abs. 2 StGB2) und Art. 12 ff. JStG3) die ärztliche Aufsicht an über jene privaten Anstalten, Institutionen und Organisationen, die für den Vollzug von erzieherischen und sichernden Massnahmen bestimmt sind.
+(lit. a–g unverändert).
 II.
-Die Änderungen treten sofort in Kraft.
+Die Änderung tritt am 1. Januar 2007 in Kraft.
 
 1)
 
-Änderung gemäss Art. 12 Abs. 1 der Verordnung vom 9. September 1996 über die
-Lebensmittelkontrolle (bGS 815.11)
+Änderung aufgrund von III. der Änderung vom 26. Juni 2006 des Gesetzes über den
+Strafprozess (Strafprozessordnung; lf. Nr. 953)
+2)
+SR 311.0
+3)
+SR 311.1
