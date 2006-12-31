@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.43"
 title: "Beschluss über die rechtliche Stellung der Besucher von Gefangenen"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/22458/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/22460/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5121"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ Visiteurs des détenus – A
 
 Art. 3
 Les candidatures sont soumises pour préavis à la direction des
-Etablissements de Bellechasse et à celle de la Prison centrale.
+Etablissements de Bellechasse et au chef du Service des prisons.
 Art. 4
 1 Le visiteur reçoit une formation de base obligatoire et est tenu de
 participer régulièrement aux cours et séances déterminés par le Service de
@@ -59,6 +59,7 @@ Art. 5
 1 Les visiteurs des détenus sont placés sous l’autorité et la surveillance
 
 directes du Service de probation.
+
 2 Sur proposition des établissements de détention, le Service de probation
 
 désigne les personnes à visiter et fixe les modalités générales des visites ; il
@@ -92,6 +93,7 @@ Visiteurs des détenus – A
 
 détenus ; le Service de probation peut accorder des dérogations. Les
 compétences des autres autorités sont réservées.
+
 Art. 8
 Le visiteur a droit à une équitable indemnité pour ses frais de déplacement.
 Art. 9
