@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "442.111"
 title: "Vollzugsverordnung zur Strassenverordnung"
 lang: "de"
-version: "2005-11-29"
-source: "https://www.lexfind.ch/tolv/82245/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/82247/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16686"
 format: "pdf-layout"
 ---
@@ -319,9 +319,9 @@ Der Anhang zur Vollzugsverordnung zur Verordnung über die Umweltverträglichkei
 | Gemeinde Sattel Steinerstrasse | Hauptstrasse Nr. 371 (Ecce Homo) | Gemeindegrenze Steinen | 202 |
 |---|---|---|---|
 
-| Gemeinde Unteriberg Studenstrasse | Bezirksgrenze Einsiedeln | Sihlbrücke Studen (exklusiv) 61 |
+| Gemeinde Unteriberg[^13] Studenstrasse Bezirksgrenze Einsiedeln | Sihlbrücke Studen (inklusive) | 85 |
 |---|---|---|
-| Waagtalstrasse | Hauptstrasse Nr. 386 (Unteriberg) | Weglosen 4449 4510 |
+| Waagtalstrasse Hauptstrasse Nr. 386 | Weglosen | 4449 4534 |
 
 | Gemeinde Morschach Morschacherstrasse Katastergrenze Bezirksstrasse | Post Morschach | 331 |
 |---|---|---|
@@ -345,14 +345,13 @@ Der Anhang zur Vollzugsverordnung zur Verordnung über die Umweltverträglichkei
 | Gemeinde Feusisberg Brandstrasse | Hauptstrasse Nr. 8 (Verkehrskreisel Chrüzstrasse) | Kirche Feusisberg | 1735 |
 |---|---|---|---|
 
-Oberallmeindkorporation Schwyz[^13]
+Oberallmeindkorporation Schwyz[^14]
 
-Genossame Muotathal[^14]
+Genossame Muotathal[^15]
 
-Elektrizitätswerk des Bezirkes Schwyz[^15]
+Elektrizitätswerk des Bezirkes Schwyz[^16]
 
-| Etzelwerk AG, Altendorf Studenstrasse | Sihlbrücke in Studen | 24 |
-|---|---|---|
+Etzelwerk AG, Altendorf[^17]
 
 | Strassenkonsortium Studen-Ochsenboden Studenstrasse | Sihlbrücke (exklusiv) | Dorfeingang Studen | 253 |
 |---|---|---|---|
@@ -364,7 +363,7 @@ Elektrizitätswerk des Bezirkes Schwyz[^15]
 | SOB-Übergang in Wilen (Wilenstrasse) | 25 81 |
 | Total Länge | 90 847 |
 
-[^1]: GS 19-482 mit Änderungen vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196) und vom 29. November 2005 (GS 21-43).
+[^1]: GS 19-482 mit Änderungen vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 29. November 2005 (GS 21-43) und vom 24. Oktober 2006 (GS 21-90).
 [^2]: SRSZ 442.110.
 [^3]: SRSZ 400.100.
 [^4]: Fassung vom 7. Januar 2002.
@@ -374,8 +373,10 @@ Elektrizitätswerk des Bezirkes Schwyz[^15]
 [^8]: Bezugsadresse: Schweizer Licht Gesellschaft, Postgasse 17, 3008 Bern.
 [^9]: GS 15-110.
 [^10]: SRSZ 711.114.
-[^11]: Änderung vom 7. Januar 2002 ist am 1. Januar 2002 (Abl 2002 54); vom 29. November 2005 am 29. November 2005 (Abl 2005 1971) in Kraft getreten.
+[^11]: Änderungen vom 7. Januar 2002 sind am 1. Januar 2002 (Abl 2002 54); vom 29. November 2005 am 29. November 2005 (Abl 2005 1971); vom 24. Oktober 2006 am 1. Januar 2007 (Abl 2006 1902) in Kraft getreten.
 [^12]: Fassung vom 29. November 2005.
-[^13]: Aufgehoben am 29. November 2005.
+[^13]: Fassung vom 24. Oktober 2006.
 [^14]: Aufgehoben am 29. November 2005.
 [^15]: Aufgehoben am 29. November 2005.
+[^16]: Aufgehoben am 29. November 2005.
+[^17]: Aufgehoben am 24. Oktober 2006.
