@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "328.2"
 title: "Dekret über die Gebühren in der Jugendrechtspflege"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/119413/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/119426/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21645"
 format: "pdf"
 ---
@@ -12,7 +12,8 @@ format: "pdf"
 328.2
 4. September 1997
 
-Dekret über die Gebühren in der Jugendrechtspflege (GebDJRP)
+Dekret
+über die Gebühren in der Jugendrechtspflege (GebDJRP)
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 106 des Gesetzes vom 14. März 1995 über die Organisation der Gerichtsbehörden in
 Zivil- und Strafsachen [BSG 161.1] (GOG), Artikel 123 und 384 des Gesetzes vom 15. März 1995 über das
@@ -24,8 +25,8 @@ auf Antrag des Regierungsrates,
 beschliesst:
 Art. 1
 Grundsatz
-Die Bestimmungen des Dekretes betreffend die Gebühren in Strafsachen finden auf die Verrichtungen des
-Jugendgerichtes als richterliche Behörde sinngemässe Anwendung, soweit dieses Dekret keine
+Die Bestimmungen des Dekretes betreffend die Gebühren in Strafsachen finden auf die Verrichtungen
+des Jugendgerichtes als richterliche Behörde sinngemässe Anwendung, soweit dieses Dekret keine
 abweichenden Bestimmungen enthält.
 Art. 2
 Verfahrenskosten
@@ -40,98 +41,111 @@ Taxpunktsystem
 Wert des Taxpunktes.
 Art. 4
 Pauschalgebühren
-1 Die Pauschalgebühren betragen:
+1 Die Pauschalgebühren betragen: [Absatz 1 Fassung vom 8. 9. 2005]
 
 Taxpunkte
 a
 
 für die Durchführung einer
 Untersuchung einschliesslich
-Aufhebungs- oder
-Überweisungsbeschluss (Art. 36 bis 46
-JRPG [BSG 322.1])
-
-50 bis 800
+Aufhebungs-, Einstellungs- oder
+Überweisungsbeschluss (Art. 36
+bis 46 JRPG [BSG 322.1])
 
 b
 
-im schriftlichen Verfahren (Art. 32
+im schriftlichen Verfahren (Art. 32 10 bis 100
 JRPG)
-
-10 bis 100
 
 c
 
 im mündlichen Verfahren
-aa für Urteile ohne Hauptverhandlung
-inklusive Untersuchungskosten (Art. 47
+aa für Urteile ohne
+Hauptverhandlung inklusive
+Untersuchungskosten (Art. 47 ff.
 JRPG)
+
+50 bis 800
 
 20 bis 150
 
 bb für die Durchführung einer
+Hauptverhandlung (Art. 51 ff.
+JRPG
+– vor der
+Jugendgerichtspräsidentin oder
+dem Jugendgerichtspräsidenten
+
 30 bis 150
-Hauptverhandlung (Art. 51 JRPG [BSG
-322.1])
-– vor der Jugendgerichtspräsidentin
-oder dem Jugendgerichtspräsidenten
+
 – vor dem Kollegialgericht
 
 70 bis 300
 
+ccfür die schriftliche Begründung 50 bis 200
+auf Verlangen (Art. 60 Abs. 3
+JRPG)
 d
 
 im nachträglichen schriftlichen
-Verfahren vor dem urteilenden oder
-vollziehenden Gericht (Art. 64 und 66
-JRPG)
+Verfahren vor dem urteilenden
+oder vollziehenden Gericht (Art.
+61a JRPG)
 
 20 bis 70
 
 e
 
-im nachträglichen mündlichen Verfahren 20 bis 100
-vor dem urteilenden oder vollziehenden
-Gericht (Art. 63 und 65 JRPG)
+im nachträglichen mündlichen
+Verfahren vor dem urteilenden
+oder vollziehenden Gericht (Art.
+63 JRPG)
+
+20 bis 100
 
 f
 
-im Rechtsmittelverfahren betreffend
-Versetzung und Versetzung aus
-disziplinarischen Gründen (Art. 81 Abs.
-3 und Art. 82 Abs. 3 JRPG)
-
+im Rechtsmittelverfahren
 20 bis 100
+betreffend Versetzung,
+Versetzung aus disziplinarischen
+Gründen und Arrest (Art. 81 Abs.
+3, Art. 82 Abs. 3 und Art. 83 Abs.
+4 JRPG)
+
+g
+
+im Mediationsverfahren (Art. 45b, 100 bis 500
+47a und 47b JRPG)
 
 2 Diese Pauschalgebühren sind auch im Falle der Rückweisung einer Sache durch die zuständige
 
 Strafkammer zur neuen Beurteilung durch das Jugendgericht zu überbinden.
 Art. 5
 Pauschalgebühren der zuständigen Strafkammer
-Die Pauschalgebühren der zuständigen Strafkammer im Rechtsmittelverfahren betragen:
+Die Pauschalgebühren der zuständigen Strafkammern im Rechtsmittelverfahren betragen:
 Taxpunkte
 a
 
-für Entscheide bei Appellation oder
-Nichtigkeitsklage (Art. 71 bis 77 JRPG
-[BSG 322.1])
+für Entscheide bei Appellation
+(Art. 71 bis 74 JRPG) [Fassung
 
 50 bis 300
 
+vom 8. 9. 2005]
+
 b
 
-für Entscheide bei Weiterziehung von
-Beschlüssen gemäss Artikel 24 Absatz
-5 und Artikel 44 Absatz 2 JRPG
-
-30 bis 150
+für Entscheide bei Rekurs gegen 30 bis 150
+Beschlüsse gemäss Artikel 24
+Absatz 5 und Artikel 44 Absatz 3
+JRPG [Fassung vom 8. 9. 2005]
 
 c
 
-für Entscheide bei Beschwerden im
-Sinne von Artikel 25 Absatz 1 JRPG
-
-30 bis 300
+für Entscheide bei Beschwerden 30 bis 300
+im Sinne von Artikel 25 Absatz 1
+JRPG
 
 Art. 6
 Ausnahmen
@@ -145,35 +159,11 @@ Strafkammer nicht an die in Artikel 4 und 5 genannten Höchstwerte gebunden.
 
 von der Auflage der Verfahrenskosten ganz oder teilweise Umgang genommen werden.
 Art. 7
+
 Besondere Fälle
-1 Im nachträglichen schriftlichen oder mündlichen Verfahren werden in den folgenden Fällen keine
+1 In einfachen nachträglichen Verfahren kann von der Auflage von Verfahrenskosten ganz oder teilweise
 
-Pauschalgebühren erhoben:
-a
-
-Verlängerung der Probezeit,
-
-b
-
-Aufhebung der Massnahmen, Weisungen und der Schutzaufsicht,
-
-c
-
-Löschung im Strafregister,
-
-d
-
-Bedingte Entlassung,
-
-e
-
-Feststellung der Bewährung,
-
-f
-
-Versetzung (Art. 81 Abs. 1 JRPG [BSG 322.1]) oder Versetzung aus disziplinarischen Gründen
-(Art. 82 Abs. 1 JRPG).
-
+abgesehen werden. [Fassung vom 8. 9. 2005]
 2 Für die Verrichtungen und besonderen Beschlüsse der Jugendstaatsanwaltschaft werden keine
 
 Gebühren erhoben.
@@ -191,3 +181,6 @@ Der Vizestaatsschreiber: Krähenbühl
 Anhang
 4.9.1997 D
 BAG 97–141, in Kraft am 1. 1. 1998
+Änderung
+8.9.2005 D
+BAG 07–18, in Kraft am 1. 1. 2007
