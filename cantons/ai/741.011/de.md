@@ -1,34 +1,37 @@
 ---
 jurisdiction: "AI"
 number: "741.011"
-title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2006"
+title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2007"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/187773/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/4130/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1195"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 1
 
-763
+741.011
 
 Standeskommissionsbeschluss
 über die Höhe der Strassenverkehrsabgaben
-für das Jahr 2006
-vom 20. Dezember 2005
+für das Jahr 2007
+vom 19. Dezember 2006
+
 Die Standeskommission des Kantons Appenzell I.Rh.,
-in Anwendung von Art. 16 der Verordnung zum Einführungsgesetz zum Strassenverkehrsgesetz vom 22. Juni 1992 (VEG SVG),
+gestützt auf Art. 16 der Verordnung zum Einführungsgesetz zum Strassenverkehrsgesetz vom 22. Juni 1992 (VEG SVG),
 beschliesst:
+
 I. Sonderbewilligungen
+
 Allgemeine Bestimmungen
 1.
 
 Bei Sonderbewilligungen mit mehreren Ausnahmegründen wird zur Berechnung
 der Gebühr nur die am höchsten veranschlagte Ausnahme berücksichtigt. Ist
-das betreffende Fahrzeug unter Ziff. A aufgeführt, erfolgt auch die Berechnung
-der Abgabe nach Ziff. A.
+das betreffende Fahrzeug unter lit. A aufgeführt, erfolgt auch die Berechnung
+der Abgabe nach lit. A.
 
 2.
 
@@ -36,8 +39,8 @@ Für Ausnahmetransporte mit Übergewicht ist in jedem Fall das Gesamtzuggewicht 
 
 3.
 
-Bei Sonderbewilligungen für Fahrzeuge mit Wechselschildern wird für das 1.
-Fahrzeug die volle Gebühr und für das 2. Fahrzeug die halbe Gebühr erhoben.
+Bei Sonderbewilligungen für Fahrzeuge mit Wechselschildern wird für das erste
+Fahrzeug die volle Gebühr und für das zweite Fahrzeug die halbe Gebühr erhoben.
 
 4.
 
@@ -56,9 +59,9 @@ Die Kosten für eine allfällig notwendige Polizeibegleitung sind in den Sonderb
 Sind zur Erteilung einer Sonderbewilligung besondere Abklärungen (z.B. Streckenführung, Transportbegleitung etc.) notwendig, werden diese nach Aufwand
 berechnet.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-763
+741.011
 
 2
 
@@ -181,11 +184,10 @@ Fr.
 20.—
 25.—
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-
-763
-
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 3
+
+741.011
 
 2. Führerausweise
 2.1 Führerausweise
@@ -276,7 +278,8 @@ Fr.
 5.1 Mahngebühr
 5.2 Schilderübertragungen
 
-Fr. 20.—
+Fr.
+20.—
 Fr. 200.—
 
 6. Führerprüfungen
@@ -305,9 +308,9 @@ Fr.
 150.—
 150.—
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-763
+741.011
 
 4
 
@@ -321,8 +324,10 @@ Spezialkategorien
 6.13 Kat. F
 6.14 Kat. M
 
-Fr. 75.—
-Fr. 75.—
+Fr.
+75.—
+Fr.
+75.—
 Fr. 150.—
 Fr. 150.—
 Fr. 150.—
@@ -333,13 +338,17 @@ Fr.
 25.—
 
 6.15 Basistheorie Gruppe
-Fr. 30.—
+Fr.
+30.—
 6.16 Basistheorie Einzel
-Fr. 60.—
+Fr.
+60.—
 6.17 Zusatztheorie
-Fr. 40.—
+Fr.
+40.—
 6.18 Theorie für Spezialkategorien
-Fr. 20.—
+Fr.
+20.—
 6.19 Ausbleibegebühr:
 Bei Nichterscheinen oder verspäteter Abmeldung ist die entsprechende Prüfungsgebühr als Ausbleibegebühr zu entrichten.
 7. Fahrzeugprüfungen
@@ -379,23 +388,39 @@ Anhänger
 < 3.5 t
 > 3.5 t
 
-Fr. 50.—
-Fr. 40.—
-Fr. 50.—
+Fr.
+50.—
+Fr.
+40.—
+Fr.
+50.—
 Fr. 150.—
-Fr. 40.—
-Fr. 15.—
-Fr. 30.—
-Fr. 30.—
-Fr. 30.—
-Fr. 30.—
-Fr. 20.—
-Fr. 40.—
-Fr. 75.—
-Fr. 40.—
-Fr. 75.—
-Fr. 30.—
-Fr. 40.—
+Fr.
+40.—
+Fr.
+15.—
+Fr.
+30.—
+Fr.
+30.—
+Fr.
+30.—
+Fr.
+30.—
+Fr.
+20.—
+Fr.
+40.—
+Fr.
+75.—
+Fr.
+40.—
+Fr.
+75.—
+Fr.
+30.—
+Fr.
+40.—
 Fr. 100.—
 
 7.14 Zuschlag für nichttypengeprüfte Fahrzeuge
@@ -405,9 +430,9 @@ nach Zeitaufwand siehe Punkt. 7.18
 7.16 Zuschlag für Eiltermine
 100 %
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-763
+741.011
 
 5
 
@@ -456,11 +481,13 @@ Fr. 600.—
 Fr. 300.—
 Fr. 600.—
 Fr. 150.—
-Fr. 80.—
+Fr.
+80.—
 Fr. 5.— bis Fr. 100.—
 Fr. 20.— bis Fr. 60.—
 
 Alle in diesem Gebührentarif nicht aufgeführten Positionen werden von Fall zu Fall
 festgelegt.
 III. Inkrafttreten
-Dieser Beschluss tritt nach Annahme durch die Standeskommission auf den 1. Januar 2006 in Kraft.
+Dieser Beschluss tritt nach Annahme durch die Standeskommission auf 1. Januar
+2007 in Kraft.
