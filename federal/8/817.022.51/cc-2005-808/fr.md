@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/808"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les denrées alimentaires génétiquement modifiées (ODAlGM)"
 short: "ODAlGM"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance du DFI
 sur les denrées alimentaires génétiquement modifiées
 (ODAlGM)
-du 23 novembre 2005 (Etat le 27 décembre 2005)
+du 23 novembre 2005 (Etat le 12 décembre 2006)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 22, al. 4, 23, al. 2, 24, al. 5, 25, al. 2, 26, al. 5, et 80, al. 9, de l’ordonnance
@@ -117,7 +117,7 @@ Examen du dossier
 L’OFSP examine le dossier et établit un rapport à l’attention:
 a.
 
-de l’Office fédéral de l’environnement, des forêts et du paysage;
+de l’Office fédéral de l’environnement3;
 
 b.
 
@@ -133,7 +133,7 @@ Octroi et retrait de l’autorisation
 
 1 L’OFSP octroie l’autorisation si le produit OGM satisfait aux exigences fixées à
 
-l’art. 21, al. 2, ODAlOUs.
+l’art. 22, al. 2, ODAlOUs.4
 2 Il publie l’autorisation dans la Feuille officielle suisse du commerce.
 3 L’autorisation est limitée à dix ans. Elle peut être renouvelée sur demande. Elle
 
@@ -146,6 +146,13 @@ n’exigent pas un réexamen.
 5 Elle est retirée lorsque les conditions auxquelles elle a été octroyée ne sont plus
 
 remplies, notamment:
+
+2
+3
+4
+
+2
+
 a.
 
 lorsque le titulaire de l’autorisation contrevient gravement aux charges attachées à cette dernière;
@@ -155,21 +162,20 @@ b.
 lorsqu’on a des raisons fondées de soupçonner que le produit OGM autorisé
 présente un danger pour la santé ou pour l’environnement.
 
-6 L’OFSP publie le retrait de l’autorisation dans la Feuille officielle suisse du com-
-
-merce.
-
-2
-
-2
-
 RS 814.911
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Nouvelle teneur selon le ch. I de l'O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4987).
 
 Denrées alimentaires génétiquement modifiées
 
-Art. 6
-
 817.022.51
+
+6 L’OFSP publie le retrait de l’autorisation dans la Feuille officielle suisse du com-
+
+merce.
+Art. 6
 
 Obligation d’annoncer
 
@@ -184,7 +190,7 @@ Etiquetage
 Art. 7
 1 Les denrées alimentaires et les additifs qui sont des produits OGM doivent porter
 
-l’indication «produit à partir de X génétiquement modifié»3.
+l’indication «produit à partir de X génétiquement modifié»5.
 2 Les auxiliaires technologiques qui sont des produits OGM et qui sont remis comme
 
 tels doivent porter l’indication visée à l’al. 1.
@@ -192,7 +198,7 @@ tels doivent porter l’indication visée à l’al. 1.
 
 denrées alimentaires qui contiennent des microorganismes génétiquement
 modifiés employés à des fins technologiques doivent porter l’indication «produit à
-partir de Y génétiquement modifié»4. Si les microorganismes sont remis comme tels,
+partir de Y génétiquement modifié»6. Si les microorganismes sont remis comme tels,
 ils doivent porter sur l’étiquette l’indication «génétiquement modifié».
 
 4 L’indication doit figurer dans la liste des ingrédients, entre parenthèses, immédia-
@@ -224,9 +230,8 @@ lorsqu’il peut être prouvé que les mesures appropriées ont été prises pou
 prévenir la présence d’un tel matériel dans l’ingrédient.
 8 Les denrées alimentaires, les additifs et les auxiliaires technologiques peuvent
 porter l’indication «produit sans recours au génie génétique»:
-
-3
-4
+5
+6
 
 X = nom de l’organisme génétiquement modifié
 Y = nom des microorganismes génétiquement modifiés.
@@ -262,7 +267,7 @@ organismes.
 9 Aucune autre mention que celles visées dans le présent article n’est admise. Fait
 
 exception à cette règle la mention requise à l’art. 13, al. 1, let. b, du règlement (CE)
-n° 1829/2003 du Parlement européen et du Conseil du 22 septembre 2003 concernant les denrées alimentaires et les aliments pour animaux génétiquement modifiés5.
+n° 1829/2003 du Parlement européen et du Conseil du 22 septembre 2003 concernant les denrées alimentaires et les aliments pour animaux génétiquement modifiés7.
 
 Section 4
 
@@ -274,9 +279,9 @@ Contenu
 
 1 La documentation visée à l’art. 24 ODAlOUs doit:
 
-5
+7
 
-6
+8
 
 4
 
@@ -292,7 +297,7 @@ l’additif ou l’auxiliaire technologique;
 c.
 
 indiquer le lot, pour autant que cette indication soit requise en vertu de l’art.
-20 de l’ordonnance du DFI du 23 novembre 2005 sur l’étiquetage et la publicité des denrées alimentaires6; et
+20 de l’ordonnance du DFI du 23 novembre 2005 sur l’étiquetage et la publicité des denrées alimentaires8; et
 
 d.
 
@@ -311,7 +316,7 @@ Denrées alimentaires génétiquement modifiées
 2 L’OGM doit être spécifié par son identificateur unique au sens de l’annexe du
 
 règlement (CE) n° 65/2004 de la Commission du 14 janvier 2004 instaurant un
-système pour l’élaboration et l’attribution d’identificateurs uniques pour les organismes génétiquement modifiés7. A défaut d’un tel code, il y a lieu de spécifier
+système pour l’élaboration et l’attribution d’identificateurs uniques pour les organismes génétiquement modifiés9. A défaut d’un tel code, il y a lieu de spécifier
 l’identité de l’OGM en mentionnant ses propriétés et caractéristiques essentielles.
 3 L’OFSP peut préciser, par voie d’ordonnance, les denrées alimentaires, les additifs
 
@@ -332,7 +337,7 @@ Toute personne utilisant des denrées alimentaires, des additifs ou des auxiliai
 technologiques qui sont ou qui contiennent des OGM est tenue de garantir la séparation des flux de produits visée à l’art. 25 ODAlOUs et de se doter d’un système
 d’assurance-qualité adapté propre à garantir notamment:
 
-7
+9
 
 a.
 
@@ -381,7 +386,7 @@ Abrogation du droit en vigueur
 
 L’ordonnance du 19 novembre 1996 concernant la procédure d’autorisation relative
 aux denrées alimentaires OGM, aux additifs OGM et aux auxiliaires technologiques
-OGM8 est abrogée.
+OGM10 est abrogée.
 Art. 12
 
 Disposition transitoire
@@ -389,16 +394,16 @@ Disposition transitoire
 En dérogation à l’art. 80, al. 7, ODAlOUs:
 a.
 
-la modification du 26 janvier 20059 de l’ordonnance du 1er mars 1995 sur les
-denrées alimentaires fait l’objet d’un délai transitoire expirant le 28 février
-2006;
+la modification du 26 janvier 200511 de l’ordonnance du 1er mars 1995 sur
+les denrées alimentaires fait l’objet d’un délai transitoire expirant le
+28 février 2006;
 
 b.
 
 il peut être renoncé jusqu’au 30 juin 2007 à l’indication visée à l’art. 7, al. 1
 et 2, pour les denrées alimentaires, les additifs et les auxiliaires technologiques qui sont obtenus à partir de microorganismes génétiquement modifiés,
 lorsque la fabrication a lieu en milieu confiné au sens de l’art. 3, let. d, de
-l’ordonnance du 25 août 1999 sur l’utilisation confinée10 et que les substances considérées ont été séparées de l’organisme et épurées.
+l’ordonnance du 25 août 1999 sur l’utilisation confinée12 et que les substances considérées ont été séparées de l’organisme et épurées.
 
 Art. 13
 
@@ -406,9 +411,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-8
-9
 10
+11
+12
 
 6
 
