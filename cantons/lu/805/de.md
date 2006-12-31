@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "805"
 title: "Verordnung über die Medizinalpersonen"
 lang: "de"
-version: "1995-07-01"
-source: "https://www.lexfind.ch/tolv/59049/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/59051/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11179"
 format: "pdf"
 ---
@@ -12,8 +12,9 @@ format: "pdf"
 Verordnung
 über die Medizinalpersonen
 vom 17. Dezember 1985 *
+
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 2 Abs. 2 des Gesetzes über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 1981 1,
+gestützt auf § 2 Abs. 2 des Gesetzes über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 1981, 1
 auf Antrag des Sanitätsdepartementes,
 
 beschliesst:
@@ -24,7 +25,6 @@ I. Allgemeine Bestimmungen
 Medizinalpersonen
 
 Medizinalpersonen sind Ärzte, Zahnärzte, Tierärzte und Apotheker.
-
 §2
 
 Geltungsbereich
@@ -36,48 +36,44 @@ die gewerbsmässige Ausübung der Berufe der Medizinalpersonen in eigener fachli
 
 b. die Führung einer Privatapotheke durch Ärzte, Zahnärzte, Tierärzte und Heilanstalten;
 c.
-
-die Bewilligung von Stellvertretern und Assistenten.
-
 §3
 
+die Bewilligung von Stellvertretern und Assistenten.
 Bewilligungsgesuch
 
-Mit dem Gesuch um Bewilligung zur Ausübung des Berufes einer Medizinalperson sind dem
-Sanitätsdepartement einzureichen:
+Mit dem Gesuch um Bewilligung zur Ausübung des Berufes einer Medizinalperson sind dem Gesundheitsund Sozialdepartement 2 einzureichen:
 1
 
 a.
 
-der Ausweis über den Besitz des Diploms gemäss § 27 des Gesundheitsgesetzes 2;
+der Ausweis über den Besitz des Diploms gemäss § 27 des Gesundheitsgesetzes 3 ;
 
 b. ein Auszug aus dem Zentralstrafregister.
 Ausserdem ist das Praxisdomizil anzugeben.
 
 2
 
-Das Sanitätsdepartement kann weitere Unterlagen verlangen.
+Das Gesundheits- und Sozialdepartement kann weitere Unterlagen verlangen.
 
 §4
 
 Mitteilungspflicht
 
-Eröffnung, Verlegung und Aufgabe der Praxis oder der Apotheke sind dem Sanitätsdepartement mitzuteilen.
-
+Eröffnung, Verlegung und Aufgabe der Praxis oder der Apotheke sind dem Gesundheits- und
+Sozialdepartement mitzuteilen.
 §5
 
 Notfalldienste
 
-Die Notfalldienste gemäss § 28 Abs. 2 des Gesundheitsgesetzes 3 sind so zu organisieren, dass sie jederzeit zur Verfügung
+Die Notfalldienste gemäss § 28 Abs. 2 des Gesundheitsgesetzes sind so zu organisieren, dass sie jederzeit zur
 
-stehen.
+Verfügung stehen.
 §6
 
 Arzneimittelmissbrauch
 
-Die Medizinalpersonen haben jedem Arzneimittelmissbrauch entgegenzuwirken. Bei Verdacht auf Missbrauch sind die Verordnung und die
-Abgabe von Arzneimitteln zu verweigern.
-
+Die Medizinalpersonen haben jedem Arzneimittelmissbrauch entgegenzuwirken. Bei Verdacht auf
+Missbrauch sind die Verordnung und die Abgabe von Arzneimitteln zu verweigern.
 §7
 
 Inhalt von Rezepten
@@ -99,8 +95,8 @@ II. Arzt
 
 Praxisführung
 
-Der Arzt darf in eigener fachlicher Verantwortung und gewerbsmässig tätig sein, wenn er die Bewilligung zur Berufsausübung besitzt.
-
+Der Arzt darf in eigener fachlicher Verantwortung und gewerbsmässig tätig sein, wenn er die Bewilligung
+zur Berufsausübung besitzt.
 §9
 
 Spezialistenbezeichnung
@@ -110,7 +106,7 @@ Schweizer Ärzte verliehen worden ist.
 1
 
 Er darf sich als Spezialarzt nur bezeichnen, wenn er eine dem Spezialarzt FMH gleichwertige Ausbildung
-nachweist und eine vom Sanitätsdepartement ausgestellte Bewilligung besitzt.
+nachweist und eine vom Gesundheits- und Sozialdepartement ausgestellte Bewilligung besitzt.
 2
 
 III. Zahnarzt
@@ -118,38 +114,36 @@ III. Zahnarzt
 
 Praxisführung
 
-Der Zahnarzt darf in eigener fachlicher Verantwortung und gewerbsmässig tätig sein, wenn er die Bewilligung zur Berufsausübung besitzt.
-
+Der Zahnarzt darf in eigener fachlicher Verantwortung und gewerbsmässig tätig sein, wenn er die
+Bewilligung zur Berufsausübung besitzt.
 § 11
 
 Spezialistenbezeichnung
 
-Der Zahnarzt darf sich als Spezialist SSO nur bezeichnen, wenn ihm dieser Titel von der Schweizerischen Zahnärztegesellschaft verliehen
-worden ist.
+Der Zahnarzt darf sich als Spezialist SSO nur bezeichnen, wenn ihm dieser Titel von der Schweizerischen
+Zahnärztegesellschaft verliehen worden ist.
 
 IV. Tierarzt
 § 12
 
 Praxisführung
 
-Der Tierarzt darf in eigener fachlicher Verantwortung und gewerbsmässig tätig sein, wenn er die Bewilligung zur Berufsausübung besitzt.
-
+Der Tierarzt darf in eigener fachlicher Verantwortung und gewerbsmässig tätig sein, wenn er die
+Bewilligung zur Berufsausübung besitzt.
 § 13
 
 Spezialistenbezeichnung
 
-Der Tierarzt darf sich als Spezialtierarzt FVH nur bezeichnen, wenn ihm dieser Titel von der Gesellschaft Schweizerischer Tierärzte verliehen
-worden ist.
+Der Tierarzt darf sich als Spezialtierarzt FVH nur bezeichnen, wenn ihm dieser Titel von der Gesellschaft
+Schweizerischer Tierärzte verliehen worden ist.
 
 V. Apotheker und öffentliche Apotheken
 § 14
 
 Führung einer öffentlichen Apotheke
 
-Der Apotheker darf in eigener fachlicher Verantwortung und gewerbsmässig eine öffentliche Apotheke führen, wenn er die Bewilligung zur
-
-Berufsausübung besitzt.
-
+Der Apotheker darf in eigener fachlicher Verantwortung und gewerbsmässig eine öffentliche Apotheke
+führen, wenn er die Bewilligung zur Berufsausübung besitzt.
 § 15
 1
 
@@ -161,19 +155,21 @@ a.
 
 ärztliche Rezepte auszuführen;
 
-b. Arzneimittel herzustellen; vorbehalten bleiben die Bewilligungen für Herstellung und Grosshandel gemäss § 46 des Gesundheitsgesetzes 4;
+b. Arzneimittel herzustellen; vorbehalten bleiben die Bewilligungen für Herstellung und Grosshandel
+gemäss § 46 des Gesundheitsgesetzes;
 c.
 
 Heilmittel vorrätig zu halten und an das Publikum, an Ärzte oder Heilanstalten abzugeben;
 
-d. klinisch-chemische und mikroskopische Untersuchungen nach Massgabe der Berufsausbildung durchzuführen.
+d. klinisch-chemische und mikroskopische Untersuchungen nach Massgabe der Berufsausbildung
+durchzuführen.
 
 2
 
 In den Apotheken sind die gebräuchlichen und die bei Notfällen erforderlichen Arzneimittel zu führen.
 
-Die verantwortlichen Leiter einer Apotheke können mit ihrem Einverständnis vom Sanitätsdepartement
-beauftragt werden, spezielle präventiv-medizinische Leistungen zu erbringen.
+Die verantwortlichen Leiter einer Apotheke können mit ihrem Einverständnis vom Gesundheits- und
+Sozialdepartement beauftragt werden, spezielle präventiv-medizinische Leistungen zu erbringen.
 3
 
 4
@@ -197,8 +193,9 @@ Der Apotheker hat sich mit dem Rezeptaussteller zu verständigen, wenn:
 
 a.
 
-Zweifel an der Echtheit oder am Inhalt des Rezeptes oder an der Bezugsberechtigung des Patienten bzw. des Bezügers bestehen;
+Zweifel an der Echtheit oder am Inhalt des Rezeptes oder an der Bezugsberechtigung des Patienten bzw.
 
+des Bezügers bestehen;
 b. das Rezept missverständlich oder unvollständig ist;
 c.
 
@@ -220,8 +217,6 @@ Arzneimittel sind so zu kennzeichnen, dass sie identifiziert werden können. Pha
 sind grundsätzlich in der Originalpackung mit Packungsprospekt abzugeben, es sei denn, der Arzt verlange
 eine Abgabe «sine confectione» oder «sine prospectu».
 1
-
-2
 
 2
 
@@ -318,7 +313,7 @@ c.
 
 «sine confectione» verordneten Arzneimitteln,
 
-d. weiteren, vom Sanitätsdepartement bezeichneten Arzneimitteln
+d. weiteren, vom Gesundheits- und Sozialdepartement bezeichneten Arzneimitteln
 sind fortlaufend Aufzeichnungen zu machen. Die Aufzeichnungen sind 10 Jahre aufzubewahren.
 
 2
@@ -329,20 +324,21 @@ a.
 
 den Namen des Patienten und des Rezeptausstellers;
 
-b. die Art und die Menge des abgegebenen Arzneimittels, im Falle von Abs. 1b die genaue und vollständige Zusammensetzung;
+b. die Art und die Menge des abgegebenen Arzneimittels, im Falle von Abs. 1b die genaue und vollständige
+Zusammensetzung;
 c.
 
 das Datum der Abgabe und in den Fällen von Abs. 1b und c die Identifikationsnummer;
 
 d. die vom Rezeptaussteller vorgeschriebene Gebrauchsanweisung.
-
 § 21
+1
 
 Betriebsbewilligung
 
-Der Betrieb einer Apotheke bedarf einer Bewilligung des Sanitätsdepartementes (§ 40 Abs. 1
-Gesundheitsgesetz 5).
-1
+Der Betrieb einer Apotheke bedarf einer Bewilligung des Gesundheits- und Sozialdepartementes (§ 40 Abs.
+
+1 Gesundheitsgesetz).
 
 Die Bewilligung lautet auf den verantwortlichen Apotheker, der eine Praxisbewilligung besitzt. Sie ist nicht
 übertragbar.
@@ -360,9 +356,9 @@ Sind die Voraussetzungen für die Bewilligung nicht mehr erfüllt, so wird sie e
 
 Pläne
 
-Pläne für den Neubau oder den Umbau einer Apotheke sind vom Bauherrn dem Sanitätsdepartement zur Genehmigung vorzulegen. Vor der
-Genehmigung darf mit der Ausführung nicht begonnen werden.
-
+Pläne für den Neubau oder den Umbau einer Apotheke sind vom Bauherrn dem Gesundheits- und
+Sozialdepartement zur Genehmigung vorzulegen. Vor der Genehmigung darf mit der Ausführung nicht
+begonnen werden.
 § 23
 
 Räumlichkeiten, Einrichtungen, Ausrüstung
@@ -417,29 +413,27 @@ Weise bezeichnet werden, welche die Berechtigung zur Führung einer Apotheke vor
 
 Einbezug einer Drogerie
 
-Die Apotheke kann ohne zusätzliche Bewilligung unter der Bezeichnung «Apotheke und Drogerie» betrieben werden.
+Die Apotheke kann ohne zusätzliche Bewilligung unter der Bezeichnung «Apotheke und Drogerie» betrieben
+werden.
 
 VI. Privatapotheken
 § 26
 
 Führung einer Privatapotheke
 
-Ärzte, Zahnärzte, Tierärzte und Heilanstalten dürfen in eigener fachlicher Verantwortung und gewerbsmässig eine Privatapotheke führen, wenn
-sie dazu die Bewilligung des Sanitätsdepartementes besitzen.
-
+Ärzte, Zahnärzte, Tierärzte und Heilanstalten dürfen in eigener fachlicher Verantwortung und gewerbsmässig
+eine Privatapotheke führen, wenn sie dazu die Bewilligung des Gesundheits- und Sozialdepartementes
+besitzen.
 § 27
 
 Bewilligungsvoraussetzungen
 
 Die Bewilligung wird erteilt, wenn:
-a.
-
-abschliessbare Räume oder Kästen zur Aufbewahrung von Arzneimitteln vorhanden sind, zu denen die Patienten keinen Zugang haben;
-
+a. abschliessbare Räume oder Kästen zur Aufbewahrung von Arzneimitteln vorhanden sind, zu denen die
+Patienten keinen Zugang haben;
 b. für nur gekühlt haltbare Arzneimittel ein Kühlschrank vorhanden ist;
-c. Einrichtungen vorhanden sind, in denen Betäubungsmittel und betäubungsmittelähnliche Arzneimittel gesondert und unter Verschluss
-aufbewahrt werden können.
-
+c. Einrichtungen vorhanden sind, in denen Betäubungsmittel und betäubungsmittelähnliche Arzneimittel
+gesondert und unter Verschluss aufbewahrt werden können.
 § 28
 
 Arzneimittelabgabe
@@ -471,6 +465,7 @@ a.
 Namen und Adresse der Medizinalperson;
 
 b. Namen des Patienten bzw. Bezeichnung des Tieres und Namen des Tierhalters;
+
 c.
 
 Gebrauchsanweisung;
@@ -516,6 +511,7 @@ Die Heilanstalten haben für ihre Apotheke einen verantwortlichen Apotheker oder
 VII. Bewilligung für Stellvertreter und Assistenten
 
 1. Gemeinsame Bestimmungen
+
 § 31
 1
 
@@ -532,14 +528,15 @@ schweizerischen Hochschule oder einem gleichwertigen ausländischen Diplom zugel
 
 Als Stellvertreter und Assistenten können ausserdem zugelassen werden:
 
-a. Kandidaten der Humanmedizin schweizerischer Nationalität, die an einer schweizerischen medizinischen Fakultät immatrikuliert sind und
-mindestens sechs Wochen des Wahlstudienjahres beim betreffenden Arzt absolviert haben;
-b. Kandidaten der Zahnmedizin schweizerischer Nationalität, die an einer schweizerischen zahnmedizinischen Fakultät immatrikuliert sind
-und vier klinische Semester absolviert haben;
-c. Kandidaten der Tiermedizin schweizerischer Nationalität, die an einer schweizerischen veterinärmedizinischen Fakultät immatrikuliert sind
-und vier klinische Semester absolviert haben;
-d. Personen, welche die eidgenössische Apothekerassistentenprüfung bestanden haben.
+a. Kandidaten der Humanmedizin schweizerischer Nationalität, die an einer schweizerischen medizinischen
+Fakultät immatrikuliert sind und mindestens sechs Wochen des Wahlstudienjahres beim betreffenden Arzt
+absolviert haben;
+b. Kandidaten der Zahnmedizin schweizerischer Nationalität, die an einer schweizerischen
 
+zahnmedizinischen Fakultät immatrikuliert sind und vier klinische Semester absolviert haben;
+c. Kandidaten der Tiermedizin schweizerischer Nationalität, die an einer schweizerischen
+veterinärmedizinischen Fakultät immatrikuliert sind und vier klinische Semester absolviert haben;
+d. Personen, welche die eidgenössische Apothekerassistentenprüfung bestanden haben.
 § 32
 1
 
@@ -561,6 +558,7 @@ Stellvertreterbewilligungen gemäss § 31 Abs. 3d auf 3 Monate.
 Aus wichtigen Gründen können die Bewilligungen verlängert werden.
 
 2. Stellvertreter
+
 § 33
 
 Bei vorübergehender Verhinderung
@@ -583,52 +581,50 @@ c.
 der Kantonstierarzt für Stellvertreter von Tierärzten;
 
 d. der Kantonsapotheker für Stellvertreter von Apothekern.
-
 § 34
 
 Beim Tod einer Medizinalperson
 
-Das Sanitätsdepartement kann zur vorübergehenden Fortführung der Praxis einer verstorbenen Medizinalperson einen Stellvertreter bewilligen.
+Das Gesundheits- und Sozialdepartement kann zur vorübergehenden Fortführung der Praxis einer
+verstorbenen Medizinalperson einen Stellvertreter bewilligen.
 
 3. Assistenten
+
 § 35
 
 Bewilligung
 
-Die Bewilligung für die Einstellung eines Assistenten wird vom Sanitätsdepartement erteilt. Für die Absolvierung des Wahlstudienjahres
-gemäss der bundesrätlichen Verordnung über die Prüfung für Ärzte vom 19. November 1980 6 bedarf es keiner Bewilligung.
+Die Bewilligung für die Einstellung eines Assistenten wird vom Gesundheits- und Sozialdepartement erteilt.
+Für die Absolvierung des Wahlstudienjahres gemäss der bundesrätlichen Verordnung über die Prüfung für
+Ärzte vom 19. November 1980 4 bedarf es keiner Bewilligung.
 
 VIII. Schlussbestimmungen
 § 36
 
 Massnahmen
 
-Bei wiederholter vorschriftswidriger Lagerung oder Abgabe von Arzneimitteln kann das Sanitätsdepartement die Bewilligung einschränken
-oder entziehen.
-
-§ 37
+Bei wiederholter vorschriftswidriger Lagerung oder Abgabe von Arzneimitteln kann das Gesundheits- und
+Sozialdepartement die Bewilligung einschränken oder entziehen.
+§ 37 5
 
 Strafbestimmungen
 
-Wer vorsätzlich oder fahrlässig die §§ 4, 6, 7, 15 Abs. 4, 16, 17, 18 Abs. 1 und 2, 19 Abs. 1 und 3, 20, 21 Abs. 1, 22, 23 Abs. 2 bis 4, 24, 28
-und 29 dieser Verordnung übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind,
-mit Haft oder Busse bestraft. Beide Strafen können miteinander verbunden werden.
-
+Wer vorsätzlich oder fahrlässig die §§ 4, 6, 7, 15 Abs. 4, 16, 17, 18 Abs. 1 und 2, 19 Abs. 1 und 3, 20, 21
+Abs. 1, 22, 23 Abs. 2 bis 4, 24, 28 und 29 dieser Verordnung übertritt oder bei deren Übertretung Hilfe
+leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft.
 § 38
 
 Übergangsbestimmungen
 
 Die vor dem Inkrafttreten dieser Verordnung erteilten Bewilligungen bleiben in Kraft.
-
 § 39
 
 Aufhebung bisherigen Rechts
 
-Durch diese Verordnung werden die §§ 1–11 der Verordnung betreffend die Assistenten und Stellvertreter der Medizinalpersonen und das
-medizinische Hilfspersonal vom 26. Dezember 1923 7 sowie die Verordnung über die Rechte und Pflichten der nicht
-
-eidgenössisch diplomierten zahnärztlichen Assistenten und deren Prinzipale vom 31. Oktober 1946
-8 aufgehoben.
+Durch diese Verordnung werden die §§ 1–11 der Verordnung betreffend die Assistenten und Stellvertreter
+der Medizinalpersonen und das medizinische Hilfspersonal vom 26. Dezember 1923 6 sowie die Verordnung
+über die Rechte und Pflichten der nicht eidgenössisch diplomierten zahnärztlichen Assistenten und deren
+Prinzipale vom 31. Oktober 1946 7 aufgehoben.
 § 40
 
 Inkrafttreten
@@ -640,3 +636,51 @@ Luzern, 17. Dezember 1985
 Im Namen des Regierungsrates
 Der Schultheiss: Kennel
 Der Staatsschreiber: Schwegler
+
+* G 1985 192
+1 SRL Nr. 800
+2 Departementsbezeichnung in den §§ 3, 4, 9, 15, 20–22, 26 und 34–36 gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem
+1. Juli 1995 (G 1995 263).
+3 SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+4 SR 811.112.2
+5 Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
+6 V X 48
+7 V XIII 822
+
+Tabelle der Änderungen der Verordnung über die Medizinalpersonen vom 17. Dezember 1985 (G
+1985 192)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+12. 12. 06
+
+—
+
+G 2006 451
+
+§ 37
+
+geändert
+
+1
