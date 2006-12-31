@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/340_340_340"
 title: "Ordonnance du 29 novembre 1995 sur l'administration de l'armée (OAA)"
 short: "OAA"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/340_340_340/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-340_340_340-20050101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/340_340_340/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-340_340_340-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur l’administration de l’armée
 510.301
 
 (OAA)
-du 29 novembre 1995 (Etat le 28 décembre 2004)
+du 29 novembre 1995 (Etat le 7 novembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 167, al. 3, de l’arrêté fédéral du 30 mars 1949 concernant l’administration
-de l’armée1;
+de l’armée1,
 vu l’art. 142 de la loi fédérale du 3 février 1995 sur l’armée et l’administration
 militaire2 (LAAM),
 arrête:
@@ -123,7 +123,7 @@ formations:
 
 la Base logistique de l’armée;
 le quartier-maître ou le chef du
-service du commissariat de l’étatmajor supérieur. 8
+service du commissariat de l’étatmajor supérieur.8
 
 2 Le directeur de la Base logistique de l’armée peut ordonner des contrôles dans les
 
@@ -146,7 +146,7 @@ dans tout le présent texte.
 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4007).
 
-Administration de l’armée - O
+Administration de l’armée – O
 
 Art. 5
 
@@ -154,12 +154,13 @@ Art. 5
 
 Contrôles
 
-Même si leur état-major n’est pas au service, les organes responsables font, au cours
-d’un service, des contrôles inopinés du service du commissariat ou du service technique des comptables qui leur sont subordonnés administrativement (caisses, livres
-et pièces comptables, dépôt et placement des espèces, fonds, stocks de marchandises
-et inventaires, etc.). Ces vérifications ont lieu au moins une fois dans les services de
-courte durée et une fois par mois dans les services de longue durée.
-Art. 6 et 79
+Même si leur état-major n’est pas au service, les organes responsables procèdent, au
+cours d’un service, à des contrôles inopinés du service du commissariat ou du service technique auprès des comptables qui leur sont administrativement subordonnés
+(caisses, extraits de comptes postaux, livres et pièces comptables, dépôt et placement
+des espèces, justificatifs de fortune, stocks de marchandises, inventaires, etc.).9 Ces
+vérifications ont lieu au moins une fois dans les services de courte durée et une fois
+par mois dans les services de longue durée.
+Art. 6 et 710
 Art. 8
 
 Résultat des contrôles
@@ -196,7 +197,10 @@ n’est pas admise.
 doivent être justifiés.
 
 9
+10
 
+Nouvelle teneur selon le ch. I de l'O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4269).
 Abrogés par le ch. I de l’O du 22 oct. 2003, avec effet au 1er janv. 2004 (RO 2003 4007).
 
 3
@@ -210,7 +214,7 @@ Comptabilités modèles
 
 1 Les comptabilités de la troupe et du service technique doivent être tenues selon les
 
-comptabilités modèles établies dans la formation d’application de la logistique.10
+comptabilités modèles établies dans la formation d’application de la logistique.11
 2 La Base logistique de l’armée détermine les formules qui sont utilisées en matière
 
 de comptabilité.
@@ -220,9 +224,10 @@ Signature
 
 1 Les documents de la comptabilité de la troupe doivent être signés comme suit:
 
-a.11 les commandants des écoles et des cours attestent l’exactitude des documents de base de la comptabilité de la troupe conformément à l’art. 15 et
-prennent connaissance des livres de caisse. Les commandants des Grandes
-Unités peuvent confier cette tâche à leur chef d’état-major.
+a.12 les commandants des écoles et des cours attestent l’exactitude des documents de base de la comptabilité de la troupe conformément à l’art. 15 et
+consultent les livres de caisse ainsi que les extraits de comptes postaux.13
+Les commandants des Grandes Unités peuvent confier cette tâche à leur chef
+d’état-major.
 b.
 
 le comptable atteste l’exactitude de toutes les clôtures, des décomptes et des
@@ -238,27 +243,27 @@ concerné par la dépense ou la recette, ou qui a traité l’affaire.
 2 L’exactitude des pièces de la comptabilité du service technique est attestée par le
 
 comptable. L’officier du service technique ou le commandant attestent par leur
-signature qu’ils ont pris connaissance de la comptabilité.12
+signature qu’ils ont pris connaissance de la comptabilité.14
 3 Le chef de l’armée édicte des directives sur la manière de signer les documents de
 
-la comptabilité de la troupe pour les services militaires effectués dans l’administration militaire. Il les communique aux services concernés.13
+la comptabilité de la troupe pour les services militaires effectués dans l’administration militaire. Il les communique aux services concernés.15
 Art. 12
 
 Période comptable
 
 1 La période comptable de la comptabilité de la troupe est d’un mois civil au maxi-
 
-mum.14
+mum.16
 2 La comptabilité du service technique est arrêtée à la fin de la période de service
 
 technique au service d’instruction et au service d’appui, tous les mois au service
 actif.
-
-10
 11
 12
 13
 14
+15
+16
 
 4
 
@@ -266,13 +271,15 @@ Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1e
 (RO 2003 4007).
 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4007).
+Nouvelle teneur selon le ch. I de l'O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4269).
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
 (RO 1999 3532).
 Introduit par le ch. I de l’O du 22 nov. 2000 (RO 2000 2976). Nouvelle teneur selon le
 ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4007).
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 878).
 
-Administration de l’armée - O
+Administration de l’armée – O
 
 Art. 13
 
@@ -295,7 +302,7 @@ adresse par la voie hiérarchique une demande de crédit à la Base logistique d
 2 La Base logistique de l’armée décide des demandes de crédit d’un montant ne
 dépassant pas 20 000 francs; le Secrétariat général du Département fédéral de la
 défense, de la protection de la population et des sports (DDPS) décide des demandes
-dépassant ce montant.15
+dépassant ce montant.17
 3 La Base logistique de l’armée tient le contrôle de ces dépenses spéciales et, au
 
 besoin, règle leur mise en compte.
@@ -308,7 +315,7 @@ Documents de base de la comptabilité de la troupe
 Art. 15
 Les documents de base de la comptabilité de la troupe comprennent:
 
-15
+17
 
 a.
 
@@ -339,7 +346,7 @@ Caisses
 Dispositions générales
 
 Art. 16
-1 Les caisses temporaires sont tenues pendant le service.16
+1 Les caisses temporaires sont tenues pendant le service.18
 2 Le comptable veille à ce que les espèces soient en sécurité pendant le service.
 3 Il est interdit de déposer des fonds privés dans la même caisse que les fonds du
 
@@ -362,24 +369,24 @@ Caisse de dépôt
 
 Une caisse de dépôt doit être tenue lorsque les militaires d’une unité (état-major)
 désirent déposer de l’argent pendant le service.
-Art. 1917
+Art. 1919
 
 Caisse de cantine
 
-Lorsque la troupe n’a pas la possibilité d’acheter des boissons, du tabac, etc., au
-cantonnement ou à proximité immédiate, l’unité (état-major) est autorisée à tenir une
-cantine et une caisse correspondante. Lors de la dissolution de la cantine à la fin du
-service, le bénéfice éventuel est versé au crédit de la caisse de service, et les justificatifs sont joints à la pièce comptable.
+Lorsque la troupe a une cantine, elle doit tenir une caisse de cantine.20 Lors de la
+dissolution de la cantine à la fin du service, le bénéfice éventuel est versé au crédit
+de la caisse de service, et les justificatifs sont joints à la pièce comptable.
 
 Section 3
 
 Caisses permanentes
 
-Art. 20 et 2118
+Art. 20 et 2121
 
-16
-17
 18
+19
+20
+21
 
 6
 
@@ -387,14 +394,16 @@ Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1e
 (RO 2003 4007).
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
 (RO 1999 3532).
+Nouvelle teneur selon le ch. I de l'O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4269).
 Abrogés par le ch. I de l’O du 20 nov. 2002, avec effet au 1er janv. 2004 (RO 2002 4201).
 
-Administration de l’armée - O
+Administration de l’armée – O
 
 510.301
 
-Art. 2219
-Art. 23 à 2820
+Art. 2222
+Art. 23 à 2823
 
 Chapitre 4
 
@@ -423,8 +432,8 @@ montants des factures ou les paie comptant.
 2 Il est interdit de payer les fournisseurs par avance, de leur accorder des prêts ou des
 
 acomptes.
-3 Les comptabilités annuelles doivent être tenues sans espèces.21
-4 La Base logistique de l’armée statue sur les exceptions.22
+3 Les comptabilités annuelles doivent être tenues sans espèces.24
+4 La Base logistique de l’armée statue sur les exceptions.25
 
 Chapitre 5
 
@@ -433,16 +442,16 @@ Conservation des documents comptables
 Art. 31
 1 Le livre de caisse de la caisse de service doit être conservé pendant cinq ans après
 
-sa clôture.23
+sa clôture.26
 2 Tous les autres documents de la comptabilité de la troupe et de la comptabilité du
 
 service technique doivent être conservés pendant deux ans.
 
-19
-20
-21
 22
 23
+24
+25
+26
 
 Abrogé par le ch. I de l’O du 22 oct. 2003, avec effet au 1er janv. 2004 (RO 2003 4007).
 Abrogés par le ch. I de l’O du 20 nov. 2002, avec effet au 1er janv. 2004 (RO 2002 4201).
@@ -480,7 +489,7 @@ explications. Ni la solde ni aucune indemnité ne sont alors versées.
 2 Le DDPS peut autoriser la Base logistique de l’armée à faire appel à des experts
 
 pour le contrôle de dépenses extraordinaires.
-Art. 3424
+Art. 3427
 
 Révision au service d’appui et au service actif
 
@@ -515,7 +524,7 @@ mettre en route la veille de l’entrée en service, n’ont pas droit à la sol
 Ceux qui ne peuvent regagner leur domicile le jour du licenciement n’ont pas droit à
 la solde le lendemain. Il en est de même pour les militaires convoqués avant l’heure
 
-24
+27
 
 8
 
@@ -524,7 +533,7 @@ Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1e
 
 510.301
 
-Administration de l’armée - O
+Administration de l’armée – O
 
 normale d’entrée au service le jour du rassemblement (réception du matériel, visite
 sanitaire, etc.).
@@ -535,7 +544,7 @@ Changement de commandement ou remise de fonction
 1 La remise d’un commandement ou d’une fonction en dehors du service donne droit
 
 au transport de la caisse de bureau. La lettre de voiture nécessaire peut être obtenue
-auprès de la Base logistique de l’armée.25
+auprès de la Base logistique de l’armée.28
 2 Pour autant qu’une prise de contact personnelle entre l’ancien et le nouveau com-
 
 mandant soit nécessaire lors de la remise d’un commandement en dehors du service,
@@ -548,12 +557,12 @@ b.
 
 à l’indemnité de subsistance en pension;
 
-c.26 au voyage avec l’ordre de marche.
+c.29 au voyage avec l’ordre de marche.
 3 Le commandant supérieur certifie l’exactitude des pièces justificatives.
 
 Chapitre 2
 Taux de la solde selon le grade et taux de la solde de fonction
-Art. 3827
+Art. 3830
 1 La solde selon le grade se monte par jour à:
 Fr.
 
@@ -573,9 +582,9 @@ Adjudant sous-officier
 Sergent-major chef
 Fourrier
 Sergent-major
-25
-26
-27
+28
+29
+30
 
 30.—
 27.—
@@ -631,7 +640,7 @@ une solde plus élevée.
 3 Les indemnités de transport des bagages militaires, du domicile à la gare et vice
 
 versa, sont comprises dans la solde selon le grade.
-Art. 3928
+Art. 3931
 
 Taux de la solde de fonction
 
@@ -641,7 +650,7 @@ Chapitre 3
 
 Supplément de solde et allocation de vol
 
-Art. 4029
+Art. 4032
 
 Montants
 
@@ -668,11 +677,11 @@ solde en tenant compte du grade et de la fonction des militaires, mais aussi de 
 nature, de la durée et des particularités des services d’instruction de base.
 3 Le montant de l’allocation de vol s’élève à 8 francs par jour.
 
-Art. 4130
+Art. 4133
 
-28
-29
-30
+31
+32
+33
 
 10
 
@@ -682,7 +691,7 @@ Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1e
 (RO 2004 3197).
 Abrogé par le ch. I de l’O du 22 oct. 2003, avec effet au 1er janv. 2004 (RO 2003 4007).
 
-Administration de l’armée - O
+Administration de l’armée – O
 
 Chapitre 4
 
@@ -708,7 +717,7 @@ Chapitre 5
 
 Cas particuliers
 
-Art. 4331
+Art. 4334
 
 Employés de l’administration militaire
 
@@ -727,7 +736,7 @@ les militaires qui sont incorporés dans des formations professionnelles.
 
 tences que leur accorde le grade que pour les prestations comprises dans le cadre du
 service militaire de milice pour lequel ils ont été convoqués.
-Art. 4432
+Art. 4435
 Art. 45
 
 Visites à la troupe et inspections
@@ -737,8 +746,8 @@ Visites à la troupe et inspections
 les visites à la troupe ou les inspections, la solde et les indemnités réglementaires.
 Les officiers des états-majors des Grandes Unités ont le même droit lorsque, sur
 ordre de leur commandant, ils visitent les cours des troupes subordonnées. Font
-exception à cette règle les militaires mentionnés à l’art. 43, al. 1.33
-2 Ils voyagent avec un ordre de marche.34
+exception à cette règle les militaires mentionnés à l’art. 43, al. 1.36
+2 Ils voyagent avec un ordre de marche.37
 3 Le commandant supérieur certifie l’exactitude des pièces justificatives.
 
 Art. 46
@@ -748,10 +757,10 @@ Reconnaissances et services d’arbitrage
 1 Les reconnaissances autorisées et les services d’arbitrage donnent droit, sauf pour
 
 les militaires mentionnés à l’art. 43, al. 1:
-31
-32
-33
 34
+35
+36
+37
 
 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4007).
@@ -781,13 +790,13 @@ c.
 
 d.
 
-au voyage avec un ordre de marche.35
+au voyage avec un ordre de marche.38
 
 2 Le commandant supérieur ou le chef de l’arbitrage désigné par le directeur de
 
 l’exercice certifie l’exactitude des pièces justificatives.
-Art. 4736
-Art. 4837
+Art. 4739
+Art. 4840
 Art. 49
 
 Promotion
@@ -807,7 +816,7 @@ Congés
 
 congé personnel de deux jours (jours de voyage non compris). Si le congé personnel
 est de plus de deux jours, il ne leur est versé aucune solde pour toute la durée du
-congé.38
+congé.41
 2 Les jours de voyage sont en principe des jours de service donnant droit à la solde.
 3 Les militaires licenciés au cours d’un congé ont droit à la solde jusqu’au jour du
 départ en congé y compris.
@@ -822,10 +831,10 @@ aux examens d’admission, aux examens intermédiaires ou aux examens finaux des
 universités et des écoles techniques supérieures ont droit à la solde pendant la durée
 des examens, même si le congé est de plus de deux jours effectifs.
 
-35
-36
-37
 38
+39
+40
+41
 
 12
 
@@ -833,9 +842,9 @@ Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1e
 (RO 2003 4007).
 Abrogé par le ch. I de l’O du 20 nov. 2002 (RO 2002 4201).
 Abrogé par le ch. I de l’O du 22 oct. 2003, avec effet au 1er janv. 2004 (RO 2003 4007).
-Nouvelle teneur selon le ch. IV de l'O du 10 déc. 2004 (RO 2004 5319).
+Nouvelle teneur selon le ch. IV de l’O du 10 déc. 2004 (RO 2004 5319).
 
-Administration de l’armée - O
+Administration de l’armée – O
 
 510.301
 
@@ -916,32 +925,23 @@ Collaborateurs ecclésiastiques
 
 Lorsqu’il n’est pas possible de convoquer un aumônier, la troupe peut faire appel à
 des collaborateurs ecclésiastiques, qui reçoivent les indemnités fixées par le DDPS.
-Art. 60
-
-Personnel enseignant
-
-1 Les personnes n’accomplissant pas le service soldé, engagées pour compléter le
-
-personnel instructeur des écoles et des cours, le sont à titre civil.
-2 Le DDPS fixe les conditions d’engagement.
-3 En ce qui concerne l’assurance militaire, ce personnel enseignant peut être assimilé
-
-aux instructeurs extraordinaires conformément à l’ordonnance du 21 novembre 1990
-concernant le corps des instructeurs39. Les demandes dans ce sens doivent être
-adressées à temps au Secrétariat général du DDPS.
+Art. 6042
 
 Chapitre 6
 
 Paiement de la solde
 
 Art. 61
+
+Principe43
+
 1 Le paiement de la solde a lieu à la fin de chaque période comptable.
 2 Le commandant peut autoriser une avance de solde dans les limites des jours de
 
 service accomplis.
-Art. 61a40
+Art. 61a44
 
-Particularités dans les services d’instruction de base
+Particularités45
 
 1 Les retenues de solde ne peuvent être utilisées que pour couvrir les dépenses
 
@@ -952,19 +952,22 @@ responsable.
 Les recettes et les dépenses sont comptabilisées dans la caisse de service (compte
 particulier).
 
-39
-
-40
+42
+43
+44
+45
 
 14
 
-[RO 1990 1943, 1992 388 art. 14 al. 2 let. b, 1995 113, 1996 161, 1997 13,
-1999 2903, art. 121 ch. 2, 2000 2429 ch. II 2, 2001 190 I art. 121 ch. 2. RO 2001 2197
-annexe ch. I 29]
+Abrogé par le ch. I de l'O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
+Introduit par le ch. I de l'O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4269).
 Introduit par le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4007).
+Nouvelle teneur selon le ch. I de l'O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4269).
 
-Administration de l’armée - O
+Administration de l’armée – O
 
 Titre 3
 Chapitre 1
@@ -995,21 +998,23 @@ Utilisation du crédit de subsistance
 
 1 Si le crédit de subsistance des écoles et des cours figurant au tableau des cours et
 
-des écoles n’a pas été utilisé à la fin du service, il ne peut plus l’être.41
+des écoles n’a pas été utilisé à la fin du service, il ne peut plus l’être.46
 2 Si le crédit de subsistance est dépassé, le montant manquant est versé à la caisse de
 
 service. Un report au service suivant n’est pas autorisé. Si les circonstances le justifient, les commandants de corps de troupe peuvent ordonner une compensation au
 sein de leur formation.
 3 Dans des cas particuliers, la Base logistique de l’armée décide si d’éventuels
-dépassements du crédit de subsistance peuvent être pris en charge par la Confédération.42
+dépassements du crédit de subsistance peuvent être pris en charge par la Confédération.47
 
 Art. 65
 
 Subsistance de secours et ration journalière
 
-1 La Base logistique de l’armée détermine la composition des subsistances de se-
+1 La
 
-cours (rations de secours, provisions d’ouvrages, etc.).43
+Base logistique de l’armée détermine la composition des subsistances de
+secours (rations de secours, provisions d’ouvrages, etc.).48
+
 2 La Base logistique de l’armée fixe, en accord avec les organes de l’approvision-
 
 nement économique du pays, la ration journalière, valable pour le service actif.
@@ -1020,9 +1025,9 @@ Consommation obligatoire
 Pour permettre le renouvellement des réserves de l’armée, la Base logistique de
 l’armée peut ordonner la consommation de quantités et de denrées déterminées.
 
-41
-42
-43
+46
+47
+48
 
 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4007).
@@ -1041,7 +1046,7 @@ Section 2
 
 Ordinaire de la troupe
 
-Art. 6744
+Art. 6749
 
 Exigences
 
@@ -1067,9 +1072,9 @@ Indemnité de service de table
 
 1 Lorsque les officiers et les sous-officiers supérieurs reçoivent l’ordinaire de la
 
-troupe et qu’ils ont le couvert à la cantine militaire d’une place d’armes ou de ses
-annexes, la Confédération alloue une indemnité au cantinier, prélevée sur la caisse
-de service. Le DDPS fixe le montant de cette indemnité.
+troupe dans les restaurants des places d’armes et de leurs annexes, une indemnité
+prélevée sur la caisse de service est versée, pour autant que le versement ait été
+approuvé par la Base logistique de l’armée.50
 2 Dans tous les autres cas, la Confédération n’assume aucuns frais pour le service de
 
 table. Les frais sont assumés exclusivement par les militaires. L’indemnité de vaisselle est comprise dans l’indemnité de cantonnement de la troupe (annexe, ch. 1.1.,
@@ -1082,7 +1087,9 @@ Subsistance remise à des tiers
 
 tés suivantes au comptable:
 
-44
+49
+50
+51
 
 16
 
@@ -1101,24 +1108,9 @@ agents de la Confédération:
 
 prix fixé par le DDPS;
 
-c.45
+c.
 
-ordonnances civiles auxiliaires,
-employés des foyers du soldat,
-participants à des cours d’instruction
-de la protection civile, à des cours
-de formation prémilitaire, à des
-cours hors du service ou organisés
-par «Jeunesse et sport»:
-
-part correspondante du crédit de
-subsistance;
-
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 878).
-
-510.301
-
-Administration de l’armée - O
+...51
 
 d.
 
@@ -1127,6 +1119,15 @@ la Base logistique de l’armée:
 
 prix fixé par la Base logistique de
 l’armée.
+
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 878).
+Nouvelle teneur selon le ch. I de l'O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4269).
+Abrogée par le ch. I de l'O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
+
+Administration de l’armée – O
+
+510.301
 
 2 Toutes les recettes provenant de repas fournis par la troupe sont versées à la caisse
 
@@ -1152,31 +1153,35 @@ Chapitre 2
 Section 1
 
 Subsistance en pension
-Dispositions générales
+...52
 
 Art. 74
-1 S’il n’est pas possible de servir la subsistance en nature et dans des cas particuliers,
-la subsistance en pension peut être ordonnée exceptionnellement.
-2 La subsistance en pension doit être conforme à la subsistance de la troupe. Elle
+1 S’il n’est pas possible de servir la subsistance en nature, la subsistance en pension
 
-comprend aussi bien les repas que les boissons non alcoolisées.46
+peut être ordonnée dans les cas fixés par la Base logistique de l’armée.53
+2 ...54
 3 La Base logistique de l’armée fixe les indemnités de subsistance en pension. Elles
 
 se montent au plus à 50 francs par personne et par jour. Seuls les repas effectivement
-pris sont payés.47
+pris sont payés.55
 4 Le droit à l’indemnité de subsistance en pension commence au premier repas pris
 
 en commun au stationnement de la troupe, le jour de l’entrée au service et cesse au
 dernier repas pris en commun au stationnement de la troupe, le jour du licenciement.
+Les mêmes dispositions s’appliquent par analogie au départ en congé et au retour
+d’un congé.
+5 Lors de services isolés, l’indemnité de subsistance en pension peut, pour le jour
 
-45
-46
-47
+d’entrée au service ou celui du licenciement, être mise en compte comme suit:
+52
+53
+54
+55
 
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 2706).
+Abrogée par le ch. I de l'O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
+Nouvelle teneur selon le ch. I de l'O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4269).
+Abrogé par le ch. I de l'O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 2706).
 
@@ -1186,11 +1191,6 @@ Nouvelle teneur selon le ch. I de l’O du 24 oct. 2001, en vigueur depuis le 1e
 
 Organisation et administration
 
-Les mêmes dispositions s’appliquent par analogie au départ en congé et au retour
-d’un congé.
-5 Lors de services isolés, l’indemnité de subsistance en pension peut, pour le jour
-
-d’entrée au service ou celui du licenciement, être mise en compte comme suit:
 a.
 
 pour le déjeuner, lorsque le domicile est quitté avant 6 h. 30;
@@ -1207,59 +1207,16 @@ après 19 h. 30.
 
 Section 2
 
-Subsistance en pension sans autorisation particulière
+...
 
-Art. 75
-
-Compétence
-
-La Base logistique de l’armée fixe les cas dans lesquels la subsistance en pension
-peut être ordonnée par la troupe, sans autorisation particulière préalable.
-Art. 76 à 7848
+Art. 7556
+Art. 76 à 7857
 
 Section 3
 
-Autorisation de l’indemnité de subsistance en pension
+...
 
-Art. 7949
-
-Subsistance des officiers et des sous-officiers supérieurs sur
-les places d’armes
-
-Le commandant des Forces terrestres édicte des directives concernant la subsistance
-des officiers et des sous-officiers supérieurs sur les places d’armes. Ces directives
-peuvent être consultées au commandement de la place d’armes ou à l’intendance de
-la place d’armes ou de la caserne.
-Art. 8050
-
-Grandes Unités et offices fédéraux
-
-Si la subsistance en nature n’est pas possible, l’autorisation de payer l’indemnité de
-subsistance en pension aux états-majors est donnée par les commandants des Grandes Unités ou par les directeurs des offices fédéraux. La Base logistique de l’armée
-doit être informée de l’octroi de telles autorisations.
-
-48
-49
-50
-
-18
-
-Abrogés par le ch. I de l’O du 22 oct. 2003, avec effet au 1er janv. 2004 (RO 2003 4007).
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-
-Administration de l’armée - O
-
-Art. 81
-
-510.301
-
-Autres cas
-
-Dans tous les autres cas, la subsistance en pension est soumise à une autorisation
-particulière de la Base logistique de l’armée.
+Art. 79 à 8158
 
 Chapitre 3
 Section 1
@@ -1278,10 +1235,33 @@ Art. 83
 Utilisation des subsistances
 
 1 Les subsistances livrées à la troupe sont destinées exclusivement à son usage.
-2 Il est interdit: 51
+2 Il est interdit: 59
 
-a.52 de collecter des subsistances sans passer par le comptable;
-abis.53 de faire commerce de denrées alimentaires;
+a.60 de collecter des subsistances sans passer par le comptable;
+abis.61 de faire commerce de denrées alimentaires;
+56
+57
+58
+59
+60
+61
+
+18
+
+Abrogé par le ch. I de l'O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
+Abrogés par le ch. I de l’O du 22 oct. 2003, avec effet au 1er janv. 2004 (RO 2003 4007).
+Abrogés par le ch. I de l'O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+Introduite par le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+
+Administration de l’armée – O
+
+510.301
+
 b.
 
 d’épuiser le montant destiné à la subsistance sans qu’il existe un besoin réel;
@@ -1305,34 +1285,13 @@ sur la base de contrats de fourniture ou des prescriptions de la Base logistique
 l’armée sur l’acquisition des subsistances par achats de gré à gré.
 2 Au service actif, le recours aux ressources est assuré selon les instructions du
 
-commandement de l’armée.54
-
-51
-52
-53
-54
-
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-Introduite par le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997
-(RO 1996 2752).
-
-19
-
-510.301
-
-Organisation et administration
-
+commandement de l’armée.62
 3 Les subsistances acquises par achats de gré à gré qui ne peuvent être consommées
+
 avant la fin du service doivent être vendues aux meilleures conditions; le montant de
 la vente doit être porté en recette dans la caisse de service et au crédit du décompte
 de la subsistance.
-
-Art. 8555
+Art. 8563
 
 Recours aux ressources sur les places d’armes
 
@@ -1361,7 +1320,20 @@ Commande des vivres de l’armée
 
 La troupe se procure les vivres figurant au prix courant de la Base logistique de
 l’armée au Magasin des subsistances de l’armée ou auprès d’autres troupes.
-Art. 8856
+62
+63
+
+Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997
+(RO 1996 2752).
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+
+19
+
+510.301
+Art. 8864
+
+Organisation et administration
 
 Service technique des troupes de la logistique
 
@@ -1376,25 +1348,9 @@ Section 4
 
 ...
 
-Art. 8957
-
-55
-56
-57
-
-20
-
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-Abrogé par le ch. I de l’O du 22 oct. 2003, avec effet au 1er janv. 2004 (RO 2003 4007).
-
-Administration de l’armée - O
+Art. 8965
 
 Section 5
-
-510.301
 
 Subsistance fournie par les communes
 
@@ -1412,10 +1368,24 @@ Chapitre 1
 Logement
 Casernement
 
-Art. 9158
+Art. 9166
 S’il existe des casernements qui appartiennent à la Confédération ou dont l’utilisation est réglée par un contrat, dans les régions d’exercices, les commandants doivent
 les requérir et les utiliser. Les attributions de l’Etat-major de conduite de l’armée ont
 force obligatoire pour la troupe.
+
+64
+65
+66
+
+20
+
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+Abrogé par le ch. I de l’O du 22 oct. 2003, avec effet au 1er janv. 2004 (RO 2003 4007).
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+
+Administration de l’armée – O
 
 Chapitre 2
 
@@ -1424,6 +1394,8 @@ Cantonnements
 Art. 92
 
 Installations de cantonnement
+
+510.301
 
 Les commandants s’adressent aux autorités communales pour obtenir les installations de cantonnement indispensables et prendre les mesures nécessaires à la protection des locaux. Les communes se procurent le matériel nécessaire selon les indications des commandants et le tiennent à la disposition d’autres troupes. Autant que
 possible, la troupe procède elle-même aux installations.
@@ -1444,17 +1416,6 @@ Absences temporaires
 
 peut garder à sa disposition les locaux et les installations de cantonnement. En cas
 d’absence plus longue, les locaux doivent être rendus.
-58
-
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-
-21
-
-510.301
-
-Organisation et administration
-
 2 En revanche, les chambres doivent être libérées si l’absence dure plus de trois nuits
 
 et que d’autres chambres sont occupées au nouveau stationnement. Lors d’absence
@@ -1479,9 +1440,16 @@ ou matelas.
 
 pent d’autres chambres ou cantonnements que ceux qui leur ont été attribués, paient
 les frais supplémentaires.
+
+21
+
+510.301
+
+Organisation et administration
+
 4 Dans des cas particuliers, la Base logistique de l’armée peut augmenter le prix des
 
-chambres jusqu’au montant de 100 francs par personne et par nuit.59
+chambres jusqu’au montant de 100 francs par personne et par nuit.67
 Art. 96
 
 Indemnités de cantonnement
@@ -1501,18 +1469,7 @@ Confédération.
 
 lesquels de telles conventions ont été conclues.
 
-59
-
-22
-
-Introduit par le ch. I de l’O du 24 oct. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 2706).
-
-Administration de l’armée - O
-
 Chapitre 3
-
-510.301
 
 Bivouac
 
@@ -1526,12 +1483,18 @@ Chapitre 4
 
 Indemnité de nuitée
 
-Art. 9960
+Art. 9968
 
 Paiement
 
 L’indemnité de nuitée est payée, s’il n’est pas possible d’utiliser des logements selon
 l’art. 91 ni des cantonnements:
+
+67
+68
+
+22
+
 a.
 
 lors de voyages de service (voyages selon l’art. 36 compris);
@@ -1543,6 +1506,15 @@ cours préparatoires de cadres avant le cours de répétition), dans les écoles
 d’officiers, lors de reconnaissances et pour les services isolés accomplis
 individuellement par des militaires;
 
+Introduit par le ch. I de l’O du 24 oct. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2706).
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+
+Administration de l’armée – O
+
+510.301
+
 c.
 
 aux militaires soldés, chauffeurs de commandants des Grandes Unités et de
@@ -1553,7 +1525,7 @@ d.
 
 dans les cas particuliers autorisés par la Base logistique de l’armée.
 
-Art. 10061
+Art. 10069
 
 Montants
 
@@ -1561,30 +1533,13 @@ Montants
 
 concurrence de 46 francs par personne et par nuit. Dans des cas particuliers, la Base
 logistique de l’armée peut augmenter le prix des chambres jusqu’au montant de
-100 francs au plus par personne et par nuit.62
+100 francs au plus par personne et par nuit.70
 2 Si la chambre n’est utilisée que pour une à quatre nuits, l’indemnité de nuitée est
 
 majorée de 25 %.
 3 Les frais de chauffage, d’éclairage, le service et la taxe sur la valeur ajoutée au
 
 taux normal sont compris dans l’indemnité de nuitée.
-
-60
-61
-62
-
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997
-(RO 1996 2752).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 2706).
-
-23
-
-510.301
-
-Organisation et administration
 
 Chapitre 5
 
@@ -1603,7 +1558,7 @@ Cabanes de montagne dans des régions isolées
 Lorsque la troupe loge dans des cabanes de montagne appartenant à des associations
 touristiques, elle paie au maximum la taxe de logement applicable aux membres de
 l’association.
-Art. 10363
+Art. 10371
 
 Eglises et lieux de culte
 
@@ -1615,9 +1570,26 @@ Chambre privée
 1 Lorsque le militaire est autorisé à loger à son domicile, il n’a droit à aucune indem-
 
 nité de chambre ni de nuitée.
+69
+70
+71
+
+Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997
+(RO 1996 2752).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2706).
+Nouvelle teneur selon le ch. I de l’O du 20 nov. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4201).
+
+23
+
+510.301
+
+Organisation et administration
+
 2 Lorsque le personnel militaire accomplit un service non soldé, il subvient lui-
 
-même à son logement et paie directement le logeur.64
+même à son logement et paie directement le logeur.72
 Art. 105
 
 Foyers du soldat
@@ -1631,20 +1603,6 @@ Installations de tir
 La Confédération paie une indemnité pour les installations de tir que les communes
 doivent mettre à la disposition de la troupe. Le DDPS fixe le montant de cette
 indemnité.
-
-63
-64
-
-24
-
-Nouvelle teneur selon le ch. I de l’O du 20 nov. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 4201).
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-
-Administration de l’armée - O
-
-510.301
 
 Chapitre 6
 
@@ -1664,15 +1622,33 @@ b.
 
 les soldats de la troupe.
 
-Art. 10865
+Art. 10873
 
 Personnel d’exploitation
 
 Pendant la durée du service en caserne des écoles de recrues et des cours d’instruction selon le tableau des écoles (à l’exception des cours qui comptent comme cours
 de répétition), la Base logistique de l’armée peut, à la demande du commandant,
 employer du personnel d’exploitation pour entretenir l’équipement personnel et le
-logement des officiers, des sous-officiers supérieurs, des sous-officiers, des candidats officiers66, des pilotes et des élèves pilotes militaires.
-Art. 10967
+logement des officiers, des sous-officiers supérieurs, des sous-officiers, des candidats officiers74, des pilotes et des élèves pilotes militaires.
+
+72
+73
+74
+
+24
+
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 878).
+Nouvelle expression selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis
+le 1er janv. 2004 (RO 2003 4007). Il a été tenu compte de cette modification
+dans tout le présent texte.
+
+Administration de l’armée – O
+
+Art. 10975
+
+510.301
 
 Personnel supplémentaire
 
@@ -1702,24 +1678,7 @@ Dispositions d’exécution
 La Base logistique de l’armée fixe, en accord avec les entreprises de transports
 publics, les dispositions d’exécution applicables aux voyages et transports de la
 troupe ainsi que des autorités militaires.
-
-65
-66
-
-67
-
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 878).
-Nouvelle expression selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4007). Il a été tenu compte de cette modification
-dans tout le présent texte.
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 878).
-
-25
-
-510.301
 Art. 111
-
-Organisation et administration
 
 Pièces de légitimation et titres de transport
 
@@ -1731,25 +1690,41 @@ ordonnés par la troupe et les autorités militaires.
 ports publics, les documents nécessaires à la mise en compte des frais de transport
 (prix des billets et des transports de bagages, de véhicules, d’animaux, de matériel et
 des marchandises nécessaires à l’armée).
-3 ...68
+3 ...76
 
 Section 2
 
 Voyages
 
-Art. 11269
+Art. 11277
 
 Parcours, droit
 
 Les officiers et les sous-officiers supérieurs ont droit au transport en première classe
 lorsqu’ils voyagent aux frais de la Confédération; tous les autres militaires voyagent
 en deuxième classe.
-Art. 11370
+
+75
+76
+77
+
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 878).
+Abrogé par le ch. I de l’O du 22 oct. 2003, avec effet au 1er janv. 2004 (RO 2003 4007).
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+
+25
+
+510.301
+
+Organisation et administration
+
+Art. 11378
 Art. 114
 
 Remboursement du prix du billet
 
-Les frais du transport, pris en charge par l’administration militaire peuvent être remboursés par le comptable:71
+Les frais du transport, pris en charge par l’administration militaire peuvent être remboursés par le comptable:79
 a.
 
 aux militaires qui, à défaut de pièce justificative valable, doivent payer leur
@@ -1760,7 +1735,7 @@ b.
 dans des cas dûment motivés et autorisés à titre exceptionnel par la Base
 logistique de l’armée.
 
-Art. 11572
+Art. 11580
 
 Billet de congé
 
@@ -1772,44 +1747,14 @@ entreprises de transports publics.
 concerné a droit pendant la durée du service au transport gratuit sur le territoire
 suisse par les entreprises de transports publics.
 
-68
-69
-70
-71
-72
-
-26
-
-Abrogé par le ch. I de l’O du 22 oct. 2003, avec effet au 1er janv. 2004 (RO 2003 4007).
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-Abrogé par le ch. I de l’O du 20 nov. 2002 (RO 2002 4201).
-Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2976).
-Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2976).
-
-Administration de l’armée - O
-
-510.301
-
 Section 3
 Indemnité de voyage aux militaires entrant au service depuis l’étranger
-Art. 116
+Art. 11681
 
 Entrée à l’école de recrues
 
-1 Les frais de voyage des Suisses de l’étranger qui se rendent en Suisse pour y
-
-accomplir l’école de recrues et, l’école de recrues terminée, regagnent leur domicile
-à l’étranger, sont payés par le Département fédéral des affaires étrangères, du domicile à l’étranger à la gare frontière ou à l’aéroport. Ces dispositions s’appliquent
-également au licenciement anticipé, s’il ne découle pas d’une faute de la part de la
-recrue.
-2 Les frais de voyage sur territoire suisse, le cas échéant dès l’aéroport, lors de l’en-
-
-trée au service et du licenciement, sont à la charge du DDPS.
-3 Le Département fédéral des affaires étrangères et le DDPS règlent les détails.
-
+Le DDPS paie aux Suisses de l’étranger entrant à l’école de recrues les frais de
+voyage du domicile à l’étranger jusqu’au lieu d’entrée au service et du lieu de licenciement jusqu’au domicile à l’étranger.
 Art. 117
 
 Entrée au service pour les autres services d’instruction
@@ -1822,8 +1767,28 @@ frontière ou à l’aéroport. Il en est de même lors du licenciement.
 
 d’un congé pour l’étranger est indispensable pour un service d’instruction qui souffre d’une carence de cadres, et que le militaire est prêt à faire du service volontaire,
 la Base logistique de l’armée peut, sur la base d’une demande dûment justifiée et
+
+78
+79
+80
+81
+
+26
+
+Abrogé par le ch. I de l’O du 20 nov. 2002 (RO 2002 4201).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2976).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2976).
+Nouvelle teneur selon le ch. I de l'O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4269).
+
+Administration de l’armée – O
+
+510.301
+
 adressée avant le service, autoriser le remboursement du billet pour le parcours aller
-et retour à l’étranger.73
+et retour à l’étranger.82
 Art. 118
 
 Entrée au service actif
@@ -1840,18 +1805,6 @@ Art. 119
 
 si les moyens de la troupe ne permettent pas d’atteindre le même but dans le délai
 utile.
-
-73
-
-Nouvelle teneur selon le ch. I de l’O du 20 nov. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 4201).
-
-27
-
-510.301
-
-Organisation et administration
-
 2 Peuvent autoriser de tels transports:
 
 a.
@@ -1860,16 +1813,37 @@ jusqu’à 50 personnes, les commandants de bataillon;
 
 b.
 
-dès 51 personnes, les commandants des Grandes Unités.74
+dès 51 personnes, les commandants des Grandes Unités.83
 
 3 Les
 
 factures sont transmises à la Base logistique de l’armée pour paiement.
-L’autorisation est jointe à la facture.75
+L’autorisation est jointe à la facture.84
 
-Chapitre 376 ...
-Art. 120
+Chapitre 3
+
 ...
+
+Art. 12085
+
+82
+83
+84
+85
+
+Nouvelle teneur selon le ch. I de l’O du 20 nov. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4201).
+Nouvelle teneur selon le ch. I de l’O du 20 nov. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4201).
+Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
+(RO 1999 3532).
+Abrogé par le ch. I de l’O du 24 nov. 1999 (RO 1999 3532).
+
+27
+
+510.301
+
+Organisation et administration
 
 Titre 6
 Chapitre 1
@@ -1903,29 +1877,8 @@ Epidémies
 peut, sur proposition du commandant, autoriser l’engagement temporaire de personnel infirmier civil qualifié.
 2 Le personnel soignant civil engagé avec l’autorisation du médecin en chef de l’ar-
 
-mée est indemnisé selon les directives de l’Etat-major de conduite de l’armée77.
-
-74
-75
-76
-77
-
-28
-
-Nouvelle teneur selon le ch. I de l’O du 20 nov. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 4201).
-Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
-(RO 1999 3532).
-Abrogé par le ch. I de l’O du 24 nov. 1999 (RO 1999 3532).
-Nouvelle expression selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4007). Il a été tenu compte de cette modification
-dans tout le présent texte.
-
-Administration de l’armée - O
-
-Art. 12378
-
-510.301
+mée est indemnisé selon les directives de l’Etat-major de conduite de l’armée86.
+Art. 12387
 
 Soins donnés à la population civile
 
@@ -1941,6 +1894,20 @@ de rapports médicaux peuvent être convoqués au siège de l’Etat-major de co
 de l’armée par le médecin en chef de l’armée, en vue d’établir ou de compléter ces
 rapports, de donner des renseignements ou d’effectuer d’autres travaux complémentaires. Ces convocations ne donnent droit ni à la solde ni à aucune autre indemnité.
 
+86
+
+87
+
+28
+
+Nouvelle expression selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis
+le 1er janv. 2004 (RO 2003 4007). Il a été tenu compte de cette modification
+dans tout le présent texte.
+Nouvelle teneur selon le ch. I de l’O du 20 nov. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4201).
+
+Administration de l’armée – O
+
 Chapitre 2
 
 Médicaments et matériel sanitaire
@@ -1948,6 +1915,8 @@ Médicaments et matériel sanitaire
 Art. 125
 
 Médicaments
+
+510.301
 
 En général, les médicaments sont fournis par la Pharmacie de l’armée; les achats
 dans le commerce sont autorisés s’ils sont minimes.
@@ -1970,18 +1939,7 @@ Lorsque des militaires des troupes sanitaires sont engagés pour servir dans des
 hôpitaux civils, une indemnité par militaire et par jour, fixée par le DDPS, est versée
 à la direction de l’hôpital pour les inconvénients subis.
 
-78
-
-Nouvelle teneur selon le ch. I de l’O du 20 nov. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 4201).
-
-29
-
-510.301
-
-Organisation et administration
-
-Chapitre 479 Camps de l’armée pour personnes handicapées
+Chapitre 488 Camps de l’armée pour personnes handicapées
 Art. 128
 Dans les camps du service sanitaire de l’armée destinés aux personnes handicapées,
 on tient la comptabilité des hôtes en plus de la comptabilité de la troupe. Le DDPS
@@ -1989,6 +1947,17 @@ fixe la quote-part de la contribution des personnes handicapées qui est versée
 caisse de service pour la subsistance et le logement. A la fin du service, le solde actif
 éventuel de la comptabilité des hôtes est versé au fonds des camps pour personnes
 handicapées.
+
+88
+
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+
+29
+
+510.301
+
+Organisation et administration
 
 Titre 7
 Chapitre 1
@@ -2010,7 +1979,7 @@ cubes et de 8 kg de foin.
 et le foin, 1 kg de fourrage en cubes équivalant à 2 kg de foin.
 3 La troupe peut, dans des cas exceptionnels et avec l’accord de la Base logistique de
 
-l’armée80, remplacer la ration journalière normale par d’autres fourrages (p. ex:
+l’armée89, remplacer la ration journalière normale par d’autres fourrages (p. ex:
 avoine, paille).
 4 Au service actif, si l’on ne dispose pas de fourrage en cubes, on distribue 4 kg
 
@@ -2026,23 +1995,7 @@ Art. 131
 Ration de secours
 
 La ration de secours des chevaux et mulets est définie par la Base logistique de l’armée avec l’accord de la Base logistique de l’armée.
-
-79
-80
-
-30
-
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-Nouvelle expression selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4007). Il a été tenu compte de cette modification
-dans tout le présent texte.
-
-Administration de l’armée - O
-
 Art. 132
-
-510.301
 
 Droit au fourrage
 
@@ -2056,11 +2009,26 @@ Section 2
 
 Approvisionnement en fourrages
 
-Art. 13381
+Art. 13390
 Les art. 82 à 88 et l’art. 90 concernant l’approvisionnement en subsistances sont
 applicables par analogie à l’approvisionnement en fourrages.
+89
+
+90
+
+30
+
+Nouvelle expression selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis
+le 1er janv. 2004 (RO 2003 4007). Il a été tenu compte de cette modification
+dans tout le présent texte.
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+
+Administration de l’armée – O
 
 Section 3
+
+510.301
 
 Indemnité de fourrage
 
@@ -2096,24 +2064,13 @@ Traitement vétérinaire
 
 La Confédération prend à sa charge le traitement vétérinaire des chiens militaires au
 service.
-
-81
-
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-
-31
-
-510.301
 Art. 138
-
-Organisation et administration
 
 Activités hors du service
 
 La Base logistique de l’armée alloue une indemnité annuelle fixée par le DDPS pour
 les activités hors du service des conducteurs de chiens militaires.
-Art. 138a82
+Art. 138a91
 
 Médicaments
 
@@ -2121,7 +2078,18 @@ En règle générale, les médicaments pour les animaux d’armée sont command�
 auprès du service vétérinaire de l’armée; ils peuvent être acquis dans le commerce
 s’il s’agit de petites quantités.
 
-Titre 883
+91
+
+Introduit par le ch. I de l’O du 30 sept. 1996 (RO 1996 2752). Nouvelle teneur selon le
+ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4007).
+
+31
+
+510.301
+
+Organisation et administration
+
+Titre 892
 Chapitre 1
 
 Disponibilité et emploi de véhicules civils
@@ -2165,18 +2133,6 @@ Définitions
 
 Sont réputés véhicules, tous les véhicules à moteur, véhicules exceptionnels et véhicules dépourvus de moteur. Sont notamment considérés comme des véhicules exceptionnels les camions-grues ainsi que les machines et engins du génie civil.
 
-82
-83
-
-32
-
-Introduit par le ch. I de l’O du 30 sept. 1996 (RO 1996 2752). Nouvelle teneur selon le
-ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4007).
-Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
-(RO 1999 3532).
-
-Administration de l’armée - O
-
 Chapitre 2
 
 Location de véhicules civils
@@ -2185,8 +2141,6 @@ Art. 141
 
 Procédure
 
-510.301
-
 1 En qualité de preneur, la Base logistique de l’armée conclut, avec le détenteur civil
 
 du véhicule concerné, un contrat de bail régi par le droit civil.
@@ -2194,7 +2148,18 @@ du véhicule concerné, un contrat de bail régi par le droit civil.
 3 Les véhicules loués circulent avec leurs plaques de contrôle cantonales. Les véhicules exceptionnels qui ne peuvent circuler sur les routes publiques ne doivent pas
 être immatriculés.
 
+92
+
+32
+
+Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
+(RO 1999 3532).
+
+Administration de l’armée – O
+
 Art. 142
+
+510.301
 
 Utilisateurs de véhicules exceptionnels
 
@@ -2204,7 +2169,7 @@ profession civile, conduisent de tels véhicules, et qui sont titulaires du perm
 conduire militaire correspondant.
 2 La Base logistique de l’armée est responsable de l’engagement, en collaboration
 
-avec l’Etat-major de conduite de l’armée et les autorités cantonales compétentes.84
+avec l’Etat-major de conduite de l’armée et les autorités cantonales compétentes.93
 
 Chapitre 3
 Mandat de transport ou travail confié à des entreprises civiles
@@ -2233,18 +2198,6 @@ militaires qui en sont les détenteurs ou par leurs mandataires, et elles circul
 les plaques de contrôle cantonales sous l’assurance responsabilité civile de leur
 détenteur.
 3 La mise à disposition de ces véhicules est volontaire et ne peut être ordonnée.
-
-84
-
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-
-33
-
-510.301
-
-Organisation et administration
-
 4 Les détenteurs doivent être renseignés au préalable sur les conditions fixées aux
 
 art. 145 à 148.
@@ -2257,6 +2210,18 @@ Autorisation
 dée pour huit jours au maximum si les moyens de transport publics ne permettent
 pas d’atteindre le même but dans un délai raisonnable et si aucun véhicule militaire
 adapté n’est disponible.
+
+93
+
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+
+33
+
+510.301
+
+Organisation et administration
+
 2 Sont compétents pour accorder l’autorisation:
 
 a.
@@ -2272,7 +2237,7 @@ b.
 au service actif:
 1. le Quartier général de l’armée,
 2. les chefs du service des transports des Grandes Unités, pour les troupes
-qui leur sont techniquement subordonnées.85
+qui leur sont techniquement subordonnées.94
 
 Art. 146
 
@@ -2280,7 +2245,7 @@ Indemnité
 
 Le DDPS fixe l’indemnité kilométrique pour l’utilisation des voitures civiles pour
 les besoins du service. Cette indemnité couvre les frais d’exploitation et de maintenance résultant de l’utilisation de celles-ci, taxes et assurances incluses.
-Art. 14786
+Art. 14795
 
 Responsabilité
 
@@ -2301,8 +2266,9 @@ Utilisation sans autorisation
 
 L’utilisation de voitures civiles sans autorisation ne donne droit à aucune indemnité.
 La Confédération ne répond pas des dommages.
-85
-86
+
+94
+95
 
 34
 
@@ -2311,32 +2277,15 @@ Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2976).
 
-Administration de l’armée - O
+Administration de l’armée – O
 
 Chapitre 5
 
-Transports ou travaux non planifiables
-
-Art. 149
-
-Autonomie spontanée
-
 510.301
 
-1 L’autonomie spontanée garantit à la troupe une liberté d’action accrue lui permet-
+...
 
-tant de faire face à un engagement non prévu dans un délai de 12 heures. Dans une
-telle situation, les véhicules utilisés sont toujours conduits par le personnel civil du
-détenteur.
-2 Si les conditions figurant à l’art. 139 sont remplies, le commandant d’école ou de
-
-cours, le commandant d’un bataillon ou le commandant d’un groupe mandate directement une entreprise civile pour effectuer un transport ou un travail.
-3 En règle générale, des mandats ne peuvent être confiés que pour un montant maxi-
-
-mum de 2000 francs par période comptable. Dans les situations d’urgence (vies
-humaines en danger, preuve que les frais occasionnés seront moins élevés que le
-montant d’un dommage éventuel), le mandant décide sous sa propre responsabilité
-d’une augmentation de ce montant.
+Art. 14996
 Art. 150 et 151
 Abrogés
 
@@ -2356,25 +2305,14 @@ Art. 153
 Acquisition
 
 L’acquisition des carburants et lubrifiants par la troupe a lieu par la voie du ravitaillement ou par le recours aux ressources.
-Art. 15487
+Art. 15497
 
 Ravitaillement
 
 La troupe se ravitaille, en principe, en carburants et en lubrifiants aux stations
 d’essence désignées par la Base logistique de l’armée, auprès des troupes de la
 logistique ou aux dépôts d’autres troupes.
-
-87
-
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-
-35
-
-510.301
 Art. 155
-
-Organisation et administration
 
 Recours aux ressources
 
@@ -2385,16 +2323,33 @@ la Base logistique de l’armée.
 2 En service actif, le commandement de l’armée peut, avec l’accord des organes de
 
 l’approvisionnement économique du pays, ordonner le recours aux ressources pour
-certaines troupes.88
+certaines troupes.98
+
+96
+97
+98
+
+Abrogé par le ch. I de l'O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+
+35
+
+510.301
+
+Organisation et administration
 
 Titre 10
 Service de la poste, du téléphone et du télégraphe
 Chapitre 1 Service postal à la troupe
 Art. 156
-1 L’officier de ravitaillement est responsable de l’organisation du service postal au
+1 Le quartier-maître est responsable de l’organisation du service postal au sein du
 
-sein du bataillon ou du groupe. Il règle le soutien postal dans son domaine, en se
-fondant sur les directives concernant le service postal et après entente avec le sousofficier de la poste de campagne et tous les autres organes intéressés.89
+bataillon ou du groupe.99 Il règle le soutien postal dans son domaine, en se fondant
+sur les directives concernant le service postal et après entente avec le sous-officier
+de la poste de campagne et tous les autres organes intéressés.100
 2 Le comptable est responsable de l’organisation du service postal au sein de l’unité.
 
 Chapitre 2
@@ -2408,29 +2363,11 @@ Raccordements civils
 1 Les conversations téléphoniques empruntant le réseau civil des fournisseurs de
 
 services de télécommunications et échangées par les troupes au service d’instruction
-et au service d’appui sont soumises à la taxe.90
+et au service d’appui sont soumises à la taxe.101
 2 Au service actif, les organes de commandements militaires bénéficient de la fran-
 
 chise de taxe pour les conversations téléphoniques de service.
-
-88
-89
-90
-
-36
-
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-Nouvelle teneur selon le ch. II 26 de l’O du 1er déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1997 2779).
-
-Administration de l’armée - O
-
-510.301
-
-Art. 15891
+Art. 158102
 Art. 159
 
 Militarisation de raccordements civils
@@ -2442,8 +2379,31 @@ l’abonné, militariser son raccordement civil.
 2 L’organe compétent des fournisseurs de services de télécommunications relève le
 
 compteur avant la militarisation et communique l’état du compteur ainsi que le
-moment du relevé à l’abonné et à la troupe.92
-Art. 16093
+moment du relevé à l’abonné et à la troupe.103
+
+99
+100
+101
+102
+103
+
+36
+
+Nouvelle teneur selon le ch. I de l'O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4269).
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+Nouvelle teneur selon le ch. II 26 de l’O du 1er déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2779).
+Abrogé par le ch. II 26 de l’O du 1er déc. 1997 (RO 1997 2779).
+Nouvelle teneur selon le ch. II 26 de l’O du 1er déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2779).
+
+Administration de l’armée – O
+
+Art. 160104
+
+510.301
 
 Raccordements militaires
 
@@ -2469,7 +2429,7 @@ Chapitre 3
 
 Télex et transmission de données
 
-Art. 16294
+Art. 162105
 
 Réseaux de transmission de la voix et des données des fournisseurs
 de services de télécommunications
@@ -2478,37 +2438,32 @@ de services de télécommunications
 
 nisseurs de services de télécommunications peuvent être établis à des fins militaires.
 Le secret d’affaires des fournisseurs doit être sauvegardé.
-
-91
-92
-93
-94
-
-Abrogé par le ch. II 26 de l’O du 1er déc. 1997 (RO 1997 2779).
-Nouvelle teneur selon le ch. II 26 de l’O du 1er déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1997 2779).
-Nouvelle teneur selon le ch. II 26 de l’O du 1er déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1997 2779).
-Nouvelle teneur selon le ch. II 26 de l’O du 1er déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1997 2779).
-
-37
-
-510.301
-
-Organisation et administration
-
 2 Seuls les fournisseurs de services de télécommunications, la brigade d’aide au
 
 commandement 41 et les troupes instruites à cet effet sont autorisés à établir des
-lignes de raccordement et à raccorder des terminaux appropriés. Le secret des affaires des fournisseurs concernés de services de télécommunications doit être sauvegardé.95
+lignes de raccordement et à raccorder des terminaux appropriés. Le secret des affaires des fournisseurs concernés de services de télécommunications doit être sauvegardé.106
 Art. 163
 
 Raccordements télex civils
 
 Les raccordements télex civils ne peuvent être militarisés au service d’instruction ou
 au service d’appui.
+
+104
+
+Nouvelle teneur selon le ch. II 26 de l’O du 1er déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2779).
+105 Nouvelle teneur selon le ch. II 26 de l’O du 1er déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2779).
+106 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+
+37
+
+510.301
 Art. 164
+
+Organisation et administration
 
 Installations de transmission de données
 
@@ -2521,13 +2476,13 @@ Titre 11
 
 Matériel de bureau
 
-Art. 16596
+Art. 165107
 
 Commande
 
 Les troupes mentionnées au tableau des cours (règlement 51.76/II) se procurent le
 matériel de bureau ordinaire auprès de leur arsenal de base.
-Art. 16697
+Art. 166108
 
 Achat
 
@@ -2538,40 +2493,21 @@ Titre 12
 
 ...
 
-Art. 16798
-
-95
-96
-97
-98
-
-38
-
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997
-(RO 1996 2752).
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-Abrogé par le ch. I de l’O du 22 oct. 2003, avec effet au 1er janv. 2004 (RO 2003 4007).
-
-Administration de l’armée - O
+Art. 167109
 
 Titre 13
 
-Dommages et intérêts99
+Dommages et intérêts110
 
 Art. 168
 
 Compétence
 
-510.301
-
 1 Sont compétents pour statuer en première instance sur les prétentions pécuniaires:
 
-99
-
 a.
+
+107
 
 le Secrétariat général du DDPS (centre des sinistres) pour:
 1. les actions en dommages et intérêts d’un tiers visées aux art. 134 à 136
@@ -2580,7 +2516,27 @@ LAAM, si aucun autre service n’est compétent,
 des militaires aux véhicules de l’armée (véhicules à moteur et bicyclettes) et aux bateaux militaires selon l’art. 139, al. 1 LAAM,
 3. les indemnités en cas de perte ou de détérioration d’objets personnels
 des militaires selon l’art. 137 LAAM,
-4. le droit de recours contre les militaires selon l’art. 138 LAAM, si aucun
+
+Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997
+(RO 1996 2752).
+108 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+109 Abrogé par le ch. I de l’O du 22 oct. 2003, avec effet au 1er janv. 2004 (RO 2003 4007).
+110 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+
+38
+
+Administration de l’armée – O
+
+4.
+
+111
+112
+
+510.301
+
+le droit de recours contre les militaires selon l’art. 138 LAAM, si aucun
 autre service n’est compétent;
 
 b.
@@ -2591,8 +2547,7 @@ de la troupe et l’indemnisation des organisations faîtières,
 2. les prétentions financières des cantons ou d’institutions privées résultant de cours d’instruction prémilitaires ou de subsides versés par la
 Confédération à des organisations privées, ainsi que les demandes de
 remboursement formulées par la Confédération,
-3. les prétentions financières résultant du traitement de chevaux et de
-chiens militaires malades ou blessés,
+3. ...111
 4. les prétentions financières résultant du louage de chevaux et de chiens
 militaires,
 5. les prétentions financières résultant de la remise aux militaires de chevaux du train,
@@ -2609,22 +2564,8 @@ c.
 les Forces aériennes pour:
 1. les actions en dommages et intérêts à la suite de dommages causés à des
 aéronefs par des militaires,
-2. les actions en dommages et intérêts résultant de la perte, de la détérioration et du manque d’entretien du matériel spécial ainsi que des installations de l’infrastructure permanente des Forces aériennes,
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-
-39
-
-510.301
-3.
-
-100
-
-40
-
-Organisation et administration
-
-les primes, les indemnités et les suppléments alloués à des militaires
+2. ...112
+3. les primes, les indemnités et les suppléments alloués à des militaires
 pour le service de vol militaire;
 
 d.
@@ -2640,7 +2581,19 @@ d’autres prestations en faveur de la troupe,
 4. les actions en dommages et intérêts à la suite des dommages dus à la
 négligence dans la tenue et le contrôle des comptes,
 5. les frais d’inhumation des militaires décédés,
-6. les actions en dommages et intérêts découlant des dommages dus à la
+
+Abrogé par le ch. I de l'O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
+Abrogé par le ch. I de l'O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
+
+39
+
+510.301
+
+Organisation et administration
+
+6.
+
+les actions en dommages et intérêts découlant des dommages dus à la
 perte ou à la dilapidation de munitions, d’explosifs et de leur matériel
 d’emballage,
 7. les actions en dommages et intérêts découlant des dommages dus à la
@@ -2653,8 +2606,10 @@ détérioration ou au manque d’entretien des bâtiments et des installations, 
 12. les prétentions financières résultant du traitement médical de militaires
 malades ou accidentés,
 13. les prétentions financières résultant de la location, de la perte ou de la
-détérioration de matériel sanitaire ou d’installations sanitaires;
-
+détérioration de matériel sanitaire ou d’installations sanitaires,
+14.113 les prétentions financières résultant du traitement de chevaux et de
+chiens militaires malades ou blessés,
+15.114 les actions en dommages et intérêts résultant de la perte, de la détérioration et du manque d’entretien du matériel spécial ainsi que des installations de l’infrastructure permanente des Forces aériennes;
 e.
 
 Armasuisse, domaine des constructions, pour les actions en dommages et
@@ -2664,14 +2619,7 @@ aucun autre service n’est compétent ;
 f.
 
 l’Office fédéral de topographie, pour la facturation des cartes remises en prêt
-à la troupe et qui n’ont pas été rendues.100
-
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-
-Administration de l’armée - O
-
-510.301
+à la troupe et qui n’ont pas été rendues.115
 
 2 Lorsque, à la suite d’un dommage, plusieurs actions en réparation sont engagées
 
@@ -2680,16 +2628,32 @@ concertent pour déterminer la compétence.
 3 En cas de doute, le DDPS désigne l’organe compétent pour statuer en première
 
 instance.
+
+113
+
+Introduit par le ch. I de l'O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4269).
+114 Introduit par le ch. I de l'O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4269).
+115 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+
+40
+
+Administration de l’armée – O
+
+510.301
+
 4 Le Secrétariat général du DDPS (centre des sinistres) peut déléguer, au moyen de
 
 directives particulières, le règlement de petits sinistres aux unités administratives du
-DDPS ou à la troupe.101
-Art. 168a102
+DDPS ou à la troupe.116
+Art. 168a117
 
 Banque de données du Centre de dommages du DDPS
 
 Le Centre de dommages du DDPS tient une banque de données électronique destinée à la liquidation des cas de dommage et des cas engageant la responsabilité civile.
-Art. 168b103
+Art. 168b118
 
 Recueil des données et catégories
 
@@ -2726,7 +2690,7 @@ e.
 
 nées du Centre de dommages du DDPS, l’annexe 3 définit l’étendue de l’accès aux
 données et le droit à les traiter.
-Art. 168c104
+Art. 168c119
 
 Accès aux données personnelles
 
@@ -2736,20 +2700,6 @@ a.
 
 les collaborateurs à titre principal du Centre de dommages du DDPS ont un
 accès illimité aux données par une procédure d’appel;
-
-101
-
-Introduit par le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-102 Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5097).
-103 Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5097).
-104 Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5097).
-
-41
-
-510.301
-
-Organisation et administration
 
 b.
 
@@ -2761,24 +2711,37 @@ c.
 
 les experts en véhicules n’ont d’accès qu’aux données nécessaires à l’exécution de leur mandat, par une procédure d’appel;
 
+116
+
+Introduit par le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+117 Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5097).
+118 Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5097).
+119 Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5097).
+
+41
+
+510.301
 d.
+
+Organisation et administration
 
 lorsqu’une assurance traite le dommage, le Centre de dommages du DDPS
 peut lui communiquer les données relatives à ce dommage.
 
-Art. 168d105
+Art. 168d120
 
 Sécurité des données, archivage, destruction
 
 1 La sécurité des données est régie par l’ordonnance du 14 juin 1993 relative à la loi
 
-fédérale sur la protection des données106, par les art. 8 et 9 de l’ordonnance du
-26 septembre 2003 sur l’informatique dans l’administration fédérale107 et par les
+fédérale sur la protection des données121, par les art. 8 et 9 de l’ordonnance du
+26 septembre 2003 sur l’informatique dans l’administration fédérale122 et par les
 recommandations de l’Unité de stratégie informatique de la Confédération.
 2 Les données sont conservées dans le système dix ans au plus après la clôture du cas
 
 et sont ensuite mises à la disposition des Archives fédérales. Les données personnelles refusées par les Archives fédérales doivent être détruites.
-Art. 169108
+Art. 169123
 
 Procédure
 
@@ -2800,10 +2763,18 @@ moyens de preuve, pour autant que l’école, l’unité ou l’état-major les 
 
 ner des retenues de soldes destinées à couvrir la perte ou la détérioration de matériel.
 
-105
-106
-107
-108
+Titre 14
+
+Détermination des indemnités
+
+Art. 171
+Le DDPS fixe les indemnités figurant dans la présente ordonnance en accord avec le
+Département fédéral des finances.
+
+120
+121
+122
+123
 
 42
 
@@ -2813,17 +2784,7 @@ RS 172.010.58
 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4007).
 
-Administration de l’armée - O
-
-Titre 14
-
-510.301
-
-Détermination des indemnités
-
-Art. 171
-Le DDPS fixe les indemnités figurant dans la présente ordonnance en accord avec le
-Département fédéral des finances.
+Administration de l’armée – O
 
 Titre 15
 
@@ -2833,19 +2794,21 @@ Art. 172
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 12 août 1986 sur l’administration de l’armée109 est abrogée.
-Art. 173110
+510.301
+
+L’ordonnance du 12 août 1986 sur l’administration de l’armée124 est abrogée.
+Art. 173125
 Art. 174
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1996.
 
-109
+124
 
 [RO 1986 1724, 1989 2387, 1990 3 art. 5 1737 ch. I et II, 1991 2396 ch. I et II,
 1992 2200 ch. I et II, 1993 815, 1994 2434 ch. I et II]
-110 Abrogé par le ch. I de l’O du 7 déc. 1998 (RO 1999 878).
+125 Abrogé par le ch. I de l’O du 7 déc. 1998 (RO 1999 878).
 
 43
 
@@ -2853,7 +2816,7 @@ La présente ordonnance entre en vigueur le 1er janvier 1996.
 
 Organisation et administration
 
-Annexe 1111
+Annexe 1126
 (art. 96)
 
 Indemnités de cantonnement
@@ -2877,7 +2840,7 @@ Cantonnements
 1.2.4.
 1.2.5.
 
-111
+126
 
 44
 
@@ -2965,7 +2928,7 @@ du 20 nov. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 4201).
 
 510.301
 
-Administration de l’armée - O
+Administration de l’armée – O
 
 Par personne
 et par jour
@@ -3072,7 +3035,8 @@ a
 b
 
 Chambres
-Service des chambres et de l’équipement personnel par la troupe (voir art. 107 à 109)
+Service des chambres et de l’équipement
+personnel par la troupe (voir art. 107 à 109)
 Officiers et sous-officiers supérieurs et militaires
 féminins isolés qui doivent être logés en
 chambre:
@@ -3192,7 +3156,7 @@ jour
 
 510.301
 
-Administration de l’armée - O
+Administration de l’armée – O
 
 Par
 
@@ -3422,9 +3386,9 @@ Fr.
 
 510.301
 
-Administration de l’armée - O
+Administration de l’armée – O
 
-Annexe 2112
+Annexe 2127
 (art. 168b, al. 3)
 Domaine
 
@@ -3502,7 +3466,7 @@ Sexe, nom et prénom, rue, no postal, lieu,
 téléphone (professionnel, privé, portable),
 courrier électronique et lieu de résidence
 
-112
+127
 
 Introduite par le ch. II al. 1 de l’O du 5 déc. 2003 (RO 2003 5097).
 
@@ -3566,8 +3530,8 @@ dommage
 II. Etablissement d’un dossier pour d’autres dommages
 Etablissement des faits
 
-Indications quant au service qui a établi
-les faits (troupe, lésé, autres)
+Indications quant au service qui a
+établi les faits (troupe, lésé, autres)
 
 Décision quant à la responsabilité
 
@@ -3579,7 +3543,7 @@ degré de responsabilité
 
 510.301
 
-Administration de l’armée - O
+Administration de l’armée – O
 
 Domaine
 
@@ -3623,7 +3587,7 @@ no de compte et raison du paiement
 
 Organisation et administration
 
-Annexe 3113
+Annexe 3128
 (art. 168b, al. 3)
 Catégorie de collaborateurs
 du Centre des dommages du DDPS
@@ -3678,7 +3642,7 @@ Expertises de dommages
 Experts externes:
 Expertises particulières
 
-113
+128
 
 52
 
@@ -3695,15 +3659,13 @@ véhicule
 collaborateurs à titre principal, le
 (collaborateur
 droit de lecture et d’écriture pour
-du Parc automobile de l’armée) les données particulières
-indispensables à l’exécution de
-tâche. externes ne
-– Experts auxquels leur
-Les experts
+du Parc automobile de l’armée) les données particulières indispensables à l’exécution de leur tâche.
+– Experts auxquels
 il a été fait appel
 pour un cas
 particulier
 
+Les experts externes ne
 bénéficient pas de droits de
 lecture et d’écriture directes dans
 l’application. Les dossiers
