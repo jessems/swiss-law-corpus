@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "210.100"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/72917/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/72918/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14429"
 format: "pdf"
 ---
@@ -153,6 +153,8 @@ Art. 59 (7e). Bewilligung der Eheschliessung von Ausländern. 13)
 OR
 9. Art. 406c Bewilligung und Aufsicht betreffend die berufsmässige Ehe- oder Partnerschaftsvermittlung von Personen oder an
 Personen im Ausland. 74)
+a) PartG 89)
+10. Art. 9 Abs. 2: Erhebung der Klage auf Ungültigerklärung der eingetragenen Partnerschaft. 89)
 und ist
 b) die Gesamtbehörde für:
 ZGB
@@ -175,7 +177,6 @@ Bewilligung zum Betriebe des Pfandleihgewerbes. 19)
 
 7. Art. 916-918 Ermächtigung von Anstalten zur Ausgabe von Pfandbriefen. 20)
 OR
-
 8. Art. 246
 
 Begehren um Vollziehung einer vom Schenker im Interesse des Kantons oder mehrerer Gemeinden gemachten Auflage.
@@ -206,19 +207,23 @@ Art. 195a
 Errichtung eines Inventars.
 Art. 337
 Abschluss des Vertrages über die Begründung einer Gemeinderschaft.
-Art. 499 und
+
 Art. 512
-Errichtung von öffentlichen letztwilligen Verfügungen und Erbverträgen.
 Art. 763
+
+Art. 499 und
+Errichtung von öffentlichen letztwilligen Verfügungen und Erbverträgen.
 Errichtung des Inventars über die Gegenstände einer Nutzniessung.
+
 OR
 Art. 522
-3.
 
 Abschluss von Verpfründungsverträgen.
 
-... 23)
-
+PartG 89)
+Art. 20 Abs. 1: Errichtung eines Inventars mit öffentlicher Urkunde.
+Art. 25: Abschluss, Abänderung und Aufhebung von Vermögensverträgen. 89)
+3. ... 23)
 4. den Grundbuchverwalter oder dessen Stellvertreter bei: 24)
 ZGB
 Art. 650
@@ -254,7 +259,6 @@ durch den Gemeinderatspräsidenten oder den durch die Gemeindeverfassung hiezu e
 Art. 24 28)
 Die Gemeinden sind berechtigt, die Beurkundung der in Art. 21 Ziff. 2 und die Beglaubigung der in Art. 23 Abs. 2 vorgesehenen Geschäfte mit
 Genehmigung des Regierungsrates einer besonderen Amtsstelle zu übertragen.
-
 Art. 25
 1 Die zu beurkundenden Schriftstücke können von den Beteiligten selbst abgefasst oder ihre Abfassung kann dem Beamten übertragen werden.
 2 Der Beamte hat namentlich darüber zu wachen, dass die Identität und Urteilsfähigkeit der vor ihm erscheinenden Personen oder ihrer Vertreter
@@ -313,6 +317,7 @@ Personenrecht
 A. Zivilstandswesen
 Art. 32 84)
 1 Der Kanton Schaffhausen bildet einen einzigen Zivilstandskreis.
+
 2 Der Regierungsrat regelt die Führung des Zivilstandsamtes, die Wahl der Zivilstandsbeamten sowie die Gebühren.
 3 Er kann die Führung des Zivilstandsamtes einer Gemeinde übertragen.
 4 Die Finanzierung des Zivilstandswesens erfolgt durch den Kanton.
@@ -368,12 +373,14 @@ Unterhaltsverträge
 
 Art. 41 76)
 Die Genehmigung von Unterhaltsbeiträgen im Sinne von Art. 287 Abs. 2 und Art. 288 Abs. 2 ZGB obliegt dem für die Aufsicht im
+
 Vormundschaftswesen zuständigen Departement.
 
 b)
 
-Inkassohilfe
+1/2007
 
+Inkassohilfe
 Art. 42 6)
 Die Inkassohilfe gemäss Art. 290 ZGB obliegt der Vormundschaftsbehörde. Der Gemeinderat ist befugt, diese Aufgabe einer anderen
 Gemeindebehörde oder einer privaten Inkassostelle zu übertragen. ... 77)
@@ -1059,10 +1066,11 @@ bei Handänderungen an Verwandte in auf- und absteigender Linie
 sowie an Stiefkinder der Veräusserer 3 ‰ der Vertragssumme bzw.
 des Steuer- oder Ertragswertes;
 3.
-bei Handänderungen infolge Ehevertrages, Rechtsgeschäftes unter
-Ehegatten, Güterausscheidung zwischen den Ehegatten, Erbfolge
-und Erbteilung 1 ‰ des Übernahmepreises bzw. des Steuer- oder
-Ertragswertes;
+bei Handänderungen infolge Ehe- oder Vermögensvertrag,
+Rechtsgeschäft unter Ehegatten oder eingetragenen Partnern,
+güterrechtliche Auseinandersetzung, Erbgang, Erbteilung und
+Vermächtnis 1 ‰ des Übernahmepreises bzw. des Steuer- oder
+Ertragswertes; 90)
 4.
 bei Grundpfandrechten 2 ‰ der Pfandsumme.
 4 Der Regierungsrat regelt in einer Verordnung: 64)
@@ -1131,9 +1139,9 @@ Wer ein Interesse an der Vorzeigung einer andern beweglichen Sache glaubhaft mac
 Einsicht vorlege.
 Art. 147
 Gefahr und Kosten der Vorlegung trägt, wer diese begehrt.
+
 Art. 148
 Der Editionspflichtige haftet für allen Schaden, wenn er die Vorlegung ohne zureichenden Grund verweigert oder auf arglistige Weise
-
 verunmöglicht.
 Art. 149
 Die besonderen Bestimmungen über die Öffentlichkeit der im Zivilgesetzbuch vorgesehenen Register und über die Vorlegung der
@@ -1187,11 +1195,11 @@ bestimmt.
 
 Art. 161 71)
 1 Die Durchführung der amtlichen Vermessung obliegt dem Kanton. Näheres wird durch Dekret des Kantonsrates 88) geregelt.
+
 2 Der Kanton ist Träger der Datenhoheit. Die Verwaltung und Abgabe von Plänen, Daten, Auszügen und Auswertungen ist seine Sache.
 3 Wer Daten, Pläne, Auszüge oder Auswertungen der amtlichen Vermessung bezieht, hat eine Gebühr für die Beteiligung an der Investition der
 
 amtlichen Vermessung und für die Betriebskosten zu bezahlen. Die Gebühr wird durch Verordnung des Regierungsrates festgelegt.
-
 Vorbehalten bleibt die aufwandabhängige Entschädigung der Datenausgabestelle, welche vom zuständigen Departement festgelegt wird.
 4 Die Einwohnergemeinden haben für den Bezug zwecks Erfüllung ihrer Aufgaben keine Gebühr zu entrichten.
 5 Der Kanton kann, gestützt auf die Daten der amtlichen Vermessung, Landinformationssysteme aufbauen und betreiben.
@@ -1261,11 +1269,11 @@ Art. 164
 1 Mit dem Inkrafttreten des Zivilgesetzbuches und dieses Einführungsgesetzes werden alle entgegenstehenden Vorschriften kantonaler Gesetze
 
 und Verordnungen aufgehoben.
+
 2 Insbesondere treten ausser Kraft, soweit nicht durch das Zivilgesetzbuch oder dieses Gesetz etwas anderes vorgesehen ist:
 
 das privatrechtliche Gesetzbuch für den Kanton Schaffhausen;
 das Gesetz betreffend die Einführung der §§ 1–415 des Privatrechtlichen Gesetzbuches vom 20. Dezember 1864;
-
 das Gesetz betreffend die Einführung des dritten, vierten und fünften Buches des privatrechtlichen Gesetzbuches vom 28. März 1865;
 das Gesetz betreffend die Abänderung des dritten Buches des Privatrechtes vom 27. Februar 1874;
 das Gesetz betreffend die Revision des Privatrechtes in bezug auf die ausserordentliche Vormundschaft vom 3. Dezember 1875;
@@ -1357,13 +1365,13 @@ Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991 (SR
 26)
 Aufgehoben durch G vom 20. März 1995, in Kraft getreten am 1. August 1995
 (Amtsblatt 1995, S. 408 und 946).
+
 27)
 Eingefügt durch G vom 20. März 1995, in Kraft getreten am 1. August 1995
 (Amtsblatt 1995, S. 408 und 946).
 28)
 Fassung gemäss G vom 20. März 1995, in Kraft getreten am 1. August 1995
 (Amtsblatt 1995, S. 408 und 946).
-
 29)
 Aufgehoben durch Art. 56 G über den Rechtsschutz in Verwaltungssachen vom 20.
 September 1971, SHR 172.200.
@@ -1469,13 +1477,13 @@ Fassung gemäss G vom 30. März 1998, in Kraft getreten am 1. Juli 1999
 (Amtsblatt 1998, S. 1639).
 74)
 Eingefügt durch G vom 20. September 1999, in Kraft getreten am 1. Januar 2000
+
 (Amtsblatt 1999, S. 1341; 2000, S. 22).
 75)
 Aufgehoben durch G vom 20. September 1999, in Kraft getreten am 1. Januar 2000
 (Amtsblatt 1999, S. 1341; 2000, S. 22).
 76)
 Fassung gemäss G vom 20. September 1999, in Kraft getreten am 1. Januar 2000
-
 (Amtsblatt 1999, S. 1341; 2000, S. 22).
 77)
 Satz 3 aufgehoben durch G vom 20. September 1999, in Kraft getreten am 1.
@@ -1513,3 +1521,9 @@ Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004
 88)
 Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004
 (Amtsblatt 2004, S. 707, S. 1263).
+89)
+Eingefügt durch G vom 3. Juli 2006, in Kraft getreten am 1. Januar 2007
+(Amtsblatt 2006, S. 929, S. 1547).
+90)
+Fassung gemäss G vom 3. Juli 2006, in Kraft getreten am 1. Januar 2007
+(Amtsblatt 2006, S. 929, S. 1547).
