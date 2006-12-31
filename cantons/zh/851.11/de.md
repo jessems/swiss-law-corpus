@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.11"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2006-05-01"
-source: "https://zh.odat.ch/cc/851.11-053.html"
+version: "2007-01-01"
+source: "https://zh.odat.ch/cc/851.11-055.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21688"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -117,15 +117,18 @@ Personen, die Hilfesuchende beraten und betreuen, müssen auf Grund ihrer Ausbil
 
 ## I. Art und Umfang
 
-###### § 16 Eigene Mittel des Hilfesuchenden
+###### § 16[^7] Eigene Mittel des Hilfesuchenden
 
 <sup>1</sup> Wirtschaftliche Hilfe wird gewährt, wenn die eigenen Mittel des Hilfesuchenden für seinen Lebensunterhalt und den seiner Familienangehörigen nicht ausreichen.
 
-<sup>2</sup> Zu den eigenen Mitteln gehören alle Einkünfte und das Vermögen des Hilfesuchenden sowie seines nicht von ihm getrennt lebenden Ehegatten. Von der Verwendung des Vermögens kann abgesehen werden, soweit dadurch für den Hilfesuchenden und seine Angehörigen eine Härte entstünde.
+<sup>2</sup> Zu den eigenen Mitteln gehören alle Einkünfte und das Vermögen
 
-<sup>3</sup> Leben berufstätige Kinder oder andere Personen im Haushalt des Hilfesuchenden, wird ein angemessenes Entgelt für die ihnen erbrachten Leistungen einbezogen.
+- a. der hilfesuchenden Person,
+- b. des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners dieser Person, sofern sie nicht getrennt leben.
 
-###### § 17[^7] Soziales Existenzminimum
+<sup>3</sup> Von der Verwendung des Vermögens kann abgesehen werden, soweit dadurch für die hilfesuchende Person und ihre Angehörigen eine Härte entstünde.
+
+###### § 17[^8] Soziales Existenzminimum
 
 <sup>1</sup> Die wirtschaftliche Hilfe trägt den persönlichen und örtlichen Verhältnissen Rechnung und gewährleistet das soziale Existenzminimum des Hilfesuchenden. Sie bemisst sich nach den Richtlinien der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) in der Fassung vom Dezember 2004. Vorbehalten bleiben begründete Abweichungen im Einzelfall.
 
@@ -151,7 +154,7 @@ Bietet ein Hilfesuchender keine Gewähr für die zweckentsprechende Verwendung v
 
 <sup>2</sup> Sie bezeichnen allfällige Garanten und enthalten Angaben über Notwendigkeit, Art, Umfang und Dauer der Leistungen.
 
-###### § 21[^7] c. Gesuche für Krankheitskosten
+###### § 21[^8] c. Gesuche für Krankheitskosten
 
 <sup>1</sup> Gesuche um Übernahme von medizinischen Behandlungskosten sind innert folgender Fristen zu stellen:
 
@@ -173,7 +176,7 @@ Mit der wirtschaftlichen Hilfe können insbesondere folgende Auflagen und Weisun
 - c. Verwaltung der Einkünfte durch eine geeignete Person oder Stelle,
 - d. Bestimmungen über die Verwendung der wirtschaftlichen Hilfe, die Aufnahme einer zumutbaren Arbeit oder ähnliche Verhaltensmassregeln, die nach den Umständen angebracht erscheinen.
 
-###### § 24[^7] Kürzung von Leistungen
+###### § 24[^8] Kürzung von Leistungen
 
 Werden Anordnungen nicht befolgt und wurde vorgängig oder wird in der Folge schriftlich auf die Möglichkeit einer Leistungskürzung hingewiesen, können die Leistungen so weit gekürzt werden, als dadurch der Lebensunterhalt des Hilfeempfängers und seiner Angehörigen nicht gefährdet wird.
 
@@ -223,7 +226,7 @@ Werden Anordnungen nicht befolgt und wurde vorgängig oder wird in der Folge sch
 
 ###### § 31 Entscheid
 
-<sup>1</sup> Sind die Verhältnisse hinreichend geklärt, trifft die Fürsorgebehörde ihren Entscheid. Für die Mitteilung gilt § 10 des Verwaltungsrechtspflegegesetzes[^8].
+<sup>1</sup> Sind die Verhältnisse hinreichend geklärt, trifft die Fürsorgebehörde ihren Entscheid. Für die Mitteilung gilt § 10 des Verwaltungsrechtspflegegesetzes[^9].
 
 <sup>2</sup> In dringenden Fällen wird die Hilfe sofort geleistet.
 
@@ -249,9 +252,9 @@ Die Fürsorgebehörde überprüft periodisch, mindestens einmal jährlich, alle 
 
 ###### § 35 b. Einsprache nach Bundesrecht
 
-<sup>1</sup> Erachtet eine Gemeinde die Voraussetzungen zur Einsprache im Sinne von Art. 33 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger[^9] für gegeben, teilt sie dies der Sicherheitsdirektion[^5] innert zehn Tagen seit Empfang der Anzeige, der Abrechnung oder des Begehrens auf Richtigstellung unter Angabe der Gründe schriftlich mit.
+<sup>1</sup> Erachtet eine Gemeinde die Voraussetzungen zur Einsprache im Sinne von Art. 33 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger[^10] für gegeben, teilt sie dies der Sicherheitsdirektion[^5] innert zehn Tagen seit Empfang der Anzeige, der Abrechnung oder des Begehrens auf Richtigstellung unter Angabe der Gründe schriftlich mit.
 
-<sup>2</sup> Das gleiche gilt sinngemäss für Abweisungsbeschluss und Beschwerde nach Art. 34 des Bundesgesetzes[^9].
+<sup>2</sup> Das gleiche gilt sinngemäss für Abweisungsbeschluss und Beschwerde nach Art. 34 des Bundesgesetzes[^10].
 
 ###### § 36 c. Ersatzpflicht des Staates
 
@@ -259,7 +262,7 @@ Die Fürsorgebehörde überprüft periodisch, mindestens einmal jährlich, alle 
 
 <sup>2</sup> Sie kann die Kosten von Hilfeleistungen direkt vergüten, wenn die Wohngemeinde des Hilfesuchenden nicht feststeht oder er über keinen Wohnsitz verfügt und die Hilfe ohne Mitwirkung der Aufenthaltsgemeinde geleistet worden ist.[^4]
 
-###### § 37[^10] Staatsbeiträge – a. Zuständigkeit
+###### § 37[^11] Staatsbeiträge – a. Zuständigkeit
 
 Die Kostenanteile an die wirtschaftliche Hilfe der Gemeinden werden durch die Sicherheitsdirektion[^5] festgesetzt und ausgerichtet.
 
@@ -271,7 +274,7 @@ Die Kostenanteile an die wirtschaftliche Hilfe der Gemeinden werden durch die Si
 
 <sup>3</sup> Nicht angerechnet werden Kosten, die Asylsuchende betreffen oder welche die Gemeinde wegen Nichtbeachtung von Bestimmungen über den Kostenersatz tragen muss.[^4]
 
-###### § 39[^10] c. Bemessung
+###### § 39[^11] c. Bemessung
 
 Die Kostenanteile werden auf Grund des Finanzkraftindexes bemessen, welcher für das dem Rechnungsjahr folgende Jahr gilt:
 
@@ -301,7 +304,7 @@ Bestreitet eine Gemeinde, dass die Hilfepflicht oder Kostentragung für wirtscha
 
 ###### § 43 Bisherige Unterstützungen; anwendbares Recht
 
-<sup>1</sup> Die Rückerstattung von Unterstützungen, die auf Grund des Gesetzes über die Armenfürsorge[^11] ausgerichtet worden sind, erfolgt nach neuem Recht, sofern das bisherige Recht für den Betroffenen nicht günstiger ist.
+<sup>1</sup> Die Rückerstattung von Unterstützungen, die auf Grund des Gesetzes über die Armenfürsorge[^12] ausgerichtet worden sind, erfolgt nach neuem Recht, sofern das bisherige Recht für den Betroffenen nicht günstiger ist.
 
 <sup>2</sup> Dasselbe gilt im Rekursverfahren für die Beurteilung von Art und Mass der Unterstützungen, die noch nach bisherigem Recht festgelegt worden sind.
 
@@ -332,8 +335,9 @@ Diese Verordnung tritt am 1. Januar 1982 in Kraft.
 [^4]: Fassung gemäss RRB vom 11. Februar 1998 (OS 54, 494). In Kraft seit 1. Januar 1998.
 [^5]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
 [^6]: Heute: Gesetz über die Bezirksverwaltung vom 10. März 1985 (LS 173.1).
-[^7]: Fassung gemäss RRB vom 2. März 2005 (OS 60, 74). In Kraft seit 1. April 2005.
-[^8]: LS 175.2.
-[^9]: SR 851.1.
-[^10]: Fassung gemäss RRB vom 19. Dezember 1990 (OS 51, 384). In Kraft seit 1. Januar 1991.
-[^11]: OS 33, 511; heute aufgehoben.
+[^7]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 499; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
+[^8]: Fassung gemäss RRB vom 2. März 2005 (OS 60, 74). In Kraft seit 1. April 2005.
+[^9]: LS 175.2.
+[^10]: SR 851.1.
+[^11]: Fassung gemäss RRB vom 19. Dezember 1990 (OS 51, 384). In Kraft seit 1. Januar 1991.
+[^12]: OS 33, 511; heute aufgehoben.
