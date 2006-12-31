@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.50"
 title: "Loi sur les collectes"
 lang: "fr"
-version: "1993-01-01"
-source: "https://www.lexfind.ch/tolv/60955/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/60957/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11535"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ septembre
 
 Loi
 sur les collectes
+
+Etat au
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 26 août 1987, et d'une commission
@@ -111,8 +115,8 @@ mars 19832).
 
 Pénalités
 
-Art. 10 1Les infractions à la présente loi et à ses dispositions d'exécution sont
-punies des arrêts ou de l'amende.
+Art. 103) 1Les infractions à la présente loi et à ses dispositions d'exécution
+sont punies de l'amende.
 2
 La tentative et la complicité sont punissables.
 
@@ -133,8 +137,10 @@ janvier 1993.
 
 1)
 2)
+3)
 
 2
 
 RSN 152.130
 RSN 152.100
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
