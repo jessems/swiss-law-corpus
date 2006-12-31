@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "618.100"
 title: "Vollziehungsverordnung zur Ausländer- und Asylgesetzgebung des Bundes"
 lang: "it"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/43902/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/43906/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8166"
 format: "pdf"
 ---
@@ -134,15 +134,11 @@ L'Ufficio per l'economia e il turismo, Divisione industria, arti e mestieri e la
 lavoro ai sensi del diritto federale.
 Art.
 
-6
+6 5
 
-Ufficio cantonale del servizio sociale
-
-L'Ufficio cantonale del servizio sociale è competente per l'assistenza di richiedenti l'asilo, per ammessi in via provvisoria
-e per bisognosi di protezione, per quanto la loro ammissione non sia assegnata ai comuni.
 Art.
 
-7 5
+7 6
 
 Autorità giudiziaria
 
@@ -166,9 +162,9 @@ valutazione di domande di scarcerazione (art. 13c cpv. 4 LDDS);
 
 4.
 
-decisione di gravame concernente il divieto di abbandonare o di accedere a un dato territorio (art. 13e cpv. 3
-LDDS);
+7 decisione di ricorso concernente il divieto di abbandonare o di accedere a un dato territorio (art. 13e cpv. 3
 
+LDDS);
 5.
 
 disposizione di perquisizione di un'abitazione o di altri locali (art. 14 cpv. 4 LDDS);
@@ -179,7 +175,7 @@ nomina di un patrocinatore legale d'ufficio.
 
 3
 
-6 Il Cantone si assume le spese delle misure coercitive in materia di diritto degli stranieri, in particolare per l’esame
+8 Il Cantone si assume le spese delle misure coercitive in materia di diritto degli stranieri, in particolare per l’esame
 
 giudiziario delle decisioni e per il gratuito patrocinio.
 Art.
@@ -197,7 +193,7 @@ Art.
 
 2. Polizia locale, ulteriori compiti
 
-1 I comuni esercitano un controllo sugli stranieri ai sensi dell'articolo 2 capoverso 2 LDDS 7 e designano gli organi
+1 I comuni esercitano un controllo sugli stranieri ai sensi dell'articolo 2 capoverso 2 LDDS 9 e designano gli organi
 
 (polizia locale) responsabili in materia. Se ciò non avviene la sovrastanza comunale funge da polizia locale ai sensi della
 suddetta legge.
@@ -207,9 +203,11 @@ unificato.
 3 Il Governo può affidare a singoli comuni compiti supplementari di polizia degli stranieri.
 
 II.
-Art.
 
 Obbligo di notifica e procedura in materia di permessi
+
+Art.
+
 10
 
 Stranieri assoggettati all'obbligo di notifica
@@ -225,9 +223,8 @@ datore di lavoro nella sede dell'impresa.
 4 Al momento della notifica va esibito un passaporto. La Polizia degli stranieri può esigere il deposito del passaporto o di
 
 un documento equivalente per la durata del permesso e fino alla notifica della partenza.
-5 L'Ufficio cantonale del servizio sociale effettua le notifiche di arrivo e di partenza degli stranieri da esso assistiti giusta
+5 … 10
 
-l'articolo 6 della presente ordinanza.
 Art.
 
 11
@@ -246,7 +243,7 @@ Art.
 
 Procedura in materia di permessi
 
-8 Le domande per il rilascio, la modifica o la proroga di un permesso di residenza vanno inoltrate al servizio designato
+11 Le domande per il rilascio, la modifica o la proroga di un permesso di residenza vanno inoltrate al servizio designato
 
 dalla Polizia degli stranieri.
 2 Per singoli tipi di permessi la procedura può essere semplificata tramite un'approvazione forfettaria dell'autorità
@@ -287,7 +284,7 @@ per persone singole
 fr. 10 000.– - fr. 100 000.–
 
 3 Essa deve essere versata in contanti oppure tramite una dichiarazione di garanzia da parte di un terzo solvente.
-4 Il Governo emana le necessarie disposizioni di attuazione 9 .
+4 Il Governo emana le necessarie disposizioni di attuazione 12 .
 
 Art.
 
@@ -303,7 +300,7 @@ di residenza.
 2 I comuni notificano alla Polizia degli stranieri tutte le mutazioni in materia di ufficio di stato civile e rilevanti dal profilo di
 
 polizia degli stranieri nonché all'Ufficio federale degli stranieri tutte le informazioni giusta l'ordinanza sul Registro centrale
-degli stranieri 10 .
+degli stranieri 13 .
 Art.
 
 16
@@ -312,14 +309,14 @@ Obbligo di notifica dell'alloggiatore
 
 1 Chi alloggia uno straniero dietro indennizzo o gratuitamente è tenuto a notificare quest'ultimo alla polizia locale giusta
 
-l'articolo 2 capoverso 2 LDDS 11 .
-2 Resta riservato l'obbligo di notifica giusta l'ordinanza concernente la notifica degli alloggiati alla polizia 12 .
+l'articolo 2 capoverso 2 LDDS 14 .
+2 Resta riservato l'obbligo di notifica giusta l'ordinanza concernente la notifica degli alloggiati alla polizia 15 .
 
 III.
-Art.
 
-Promozione dell’integrazione 13
-16a 14
+Promozione dell’integrazione 16
+
+Art. 16a 17
 
 Spese di integrazione
 
@@ -334,7 +331,7 @@ assegnazione dei mezzi finanziari per progetti degni di promozione.
 IV.
 Art.
 
-Misure coercitive in materia di diritto degli stranieri 15
+Misure coercitive in materia di diritto degli stranieri 18
 17
 
 Divieto di abbandonare e di accedere a un dato territorio
@@ -343,12 +340,13 @@ Divieto di abbandonare e di accedere a un dato territorio
 2 Essa dispone queste misure, se non sono sufficienti provvedimenti più miti. Per quanto riguarda la durata e il raggio i
 
 divieti di abbandonare e di accedere a un dato territorio vanno limitati allo stretto necessario.
+
 3 Se i requisiti per la disposizione del divieto di abbandonare e di accedere a un dato territorio cambiano o decadono, le
 
 misure vengono, d'ufficio o su proposta dello straniero, adeguate alle mutate condizioni o abrogate.
 Art.
 
-18 16
+18 19
 
 Carcerazione preventiva e carcerazione prolungata in vista di allontanamento
 
@@ -365,7 +363,7 @@ La Polizia degli stranieri avvisa immediatamente una persona, residente in Svizz
 stato di fermo, circa l'arresto e il luogo di detenzione.
 Art.
 
-20 17
+20 20
 
 Preparazione dell'audizione per la verifica dell'arresto
 
@@ -379,7 +377,7 @@ essere data l'occasione di nominare un patrocinatore legale.
 comparizione.
 Art.
 
-21 18
+21 21
 
 Patrocinatore legale
 
@@ -397,13 +395,13 @@ lo richiedono difficoltà di fatto e di diritto.
 
 2
 
-19
+22
 
 3 Il patrocinatore legale scelto liberamente deve avere l'esercizio dei diritti civili e godere di buona reputazione.
 
 Art.
 
-22 20
+22 23
 
 Audizione per la verifica dell'arresto
 
@@ -416,7 +414,7 @@ di esprimersi dal profilo de iure et de facto.
 complementari.
 Art.
 
-23 21
+23 24
 
 Decisione e notifica
 
@@ -428,7 +426,7 @@ ufficiale.
 
 Art.
 
-24 22
+24 25
 
 Proroga della carcerazione prolungata in vista di allontanamento
 
@@ -439,13 +437,13 @@ una domanda di proroga della carcerazione.
 2 La Polizia degli stranieri ascolta la persona arrestata prima dell'inoltro della domanda di proroga della carcerazione e
 
 stende in proposito un protocollo che va presentato unitamente agli atti.
-
 3 Sulla domanda di proroga della carcerazione si deve decidere nel corso di un'audizione in procedura orale. Fanno stato
 
 per analogia le prescrizioni circa la verifica dell'arresto.
+
 Art.
 
-25 23
+25 26
 
 Domanda di scarcerazione
 
@@ -453,7 +451,7 @@ Le domande di scarcerazione devono essere inoltrate presso la Polizia degli stra
 domanda, unitamente alla propria presa di posizione, all'autorità giudiziaria per una decisione.
 Art.
 
-26 24
+26 27
 
 Decisione
 
@@ -509,24 +507,24 @@ reclusione di al massimo dieci giorni.
 
 Art.
 
-29 25
+29 28
 
 Perquisizione
 
-1 Se in base all'articolo 14 capoversi 3 e 4 LDDS 26 la Polizia degli stranieri intende effettuare la perquisizione di un
+1 Se in base all'articolo 14 capoversi 3 e 4 LDDS 29 la Polizia degli stranieri intende effettuare la perquisizione di un
 
 appartamento o di altri locali, deve inoltrare all'autorità giudiziaria una domanda motivata unitamente agli atti.
 2 L'autorità giudiziaria decide di regola sulla base degli atti. Essa può disporre misure di comprova complementari.
 
 Art.
 
-30 27
+30 30
 
 Obbligo di notifica del presidente di circolo
 
 L'autorità giudiziaria trasmette la decisione circa la verifica dell'arresto, la proroga dell'arresto o la scarcerazione
 all'autorità competente per la decisione di allontanamento o di espulsione nonché all'autorità federale competente giusta
-l'articolo 103 lettera b della legge federale sull'organizzazione giudiziaria del 16 dicembre 1943 28 .
+l'articolo 103 lettera b della legge federale sull'organizzazione giudiziaria del 16 dicembre 1943 31 .
 Art.
 
 31
@@ -542,7 +540,7 @@ degli stranieri. Resta riservato il decreto federale del 15 giugno 1909 che mett
 rimpatrio degli stranieri indigenti.
 V.
 
-Amministrazione della giustizia 29
+Amministrazione della giustizia 32
 
 1.
 
@@ -550,22 +548,18 @@ GIUSTIZIA AMMINISTRATIVA
 
 Art.
 
-32
+32 33
 
 Rimedi legali
-1. In generale
 
+1. In generale
 1 Contro decisioni della Polizia degli stranieri del Cantone dei Grigioni la persona interessata può, riservato l'articolo 3
 
-capoverso 3 cifre 6-12 della presente ordinanza, presentare gravame al Dipartimento di giustizia, polizia e sanità entro
-20 giorni.
-2 Decisioni del Dipartimento di giustizia, polizia e sanità possono essere impugnate con ricorso presso il Tribunale
+capoverso 3 cifre 6-12 della presente ordinanza, presentare ricorso al Dipartimento entro 30 giorni.
+2 Decisioni del Dipartimento possono essere impugnate con ricorso presso il Tribunale amministrativo.
+3 Contro la disposizione dell’obbligo di notifica, nonché contro la disposizione che vieta di abbandonare o di accedere a
 
-amministrativo.
-30 Contro la disposizione dell’obbligo di notifica, nonché contro la disposizione che vieta di abbandonare o di accedere
-a un dato territorio l'interessato può presentare gravame all’autorità giudiziaria entro 20 giorni.
-3
-
+un dato territorio l'interessato può presentare ricorso all’autorità giudiziaria entro dieci giorni.
 Art.
 1
 
@@ -573,14 +567,14 @@ Art.
 
 2. In caso di arresto
 
-31 Contro disposizioni e decisioni di gravame della Polizia degli stranieri, che riguardano pene disciplinari o diritti
+34 Contro disposizioni e decisioni di ricorso della Polizia degli stranieri, che riguardano pene disciplinari o diritti
 
-costituzionali, la persona arrestata può presentare gravame all’autorità giudiziaria entro 10 giorni.
+costituzionali, la persona arrestata può presentare ricorso all’autorità giudiziaria entro 10 giorni.
 2
 
-32 L’autorità giudiziaria non è vincolata all'istanza di gravame.
+35 L’autorità giudiziaria non è vincolata all'istanza di ricorso.
 
-3 Contro decisioni ai sensi dell'articolo 47 capoverso 2bis LAsi 33 non è dato alcun rimedio legale cantonale.
+3 Contro decisioni ai sensi dell'articolo 47 capoverso 2bis LAsi 36 non è dato alcun rimedio legale cantonale.
 
 Art.
 
@@ -590,14 +584,14 @@ Effetto sospensivo
 
 I rimedi legali non possiedono alcun effetto sospensivo, per quanto quest'ultimo non sia espressamente accordato
 tramite le rispettive istanze di rimedi legali.
-Art.
+35 37
 
-35
+Art.
 
 Prescrizioni procedurali
 
 Per quanto la presente ordinanza non contenga particolari prescrizioni, vengono applicate per analogia in prima linea le
-disposizioni della legge sulla procedura nelle pratiche amministrative e costituzionali 34 .
+disposizioni della legge sulla giustizia amministrativa 38 .
 
 2.
 
@@ -610,10 +604,10 @@ Art.
 
 Azione penale, denuncia
 
-35 Per la valutazione di violazioni giusta l’articolo 23 e l’articolo 23a LDDS sono competenti i tribunali ordinari. La
+39 Per la valutazione di violazioni giusta l’articolo 23 e l’articolo 23a LDDS sono competenti i tribunali ordinari. La
 
 competenza per territorio e per materia si conforma alle disposizioni della legge sulla giustizia penale.
-2 .... 36
+2 ... 40
 3 Le collaboratrici e i collaboratori della Polizia degli stranieri sono tenuti ad effettuare denuncie penali, se nel corso della
 
 loro attività hanno notizia di violazioni contro prescrizioni di polizia degli stranieri.
@@ -626,19 +620,20 @@ Disposizioni penali
 1 Infrazioni alla presente ordinanza vengono punite dall'Ufficio per questioni di polizia giusta l'articolo 23 capoverso 6
 
 LDDS.
-2 Omissioni o mancanze commesse dagli organi di polizia degli stranieri vengono punite dal Dipartimento di giustizia,
+2
 
-polizia e sanità con multa fino a 1 000 franchi. La decisione d'infliggere la multa può essere impugnata con ricorso al
-Tribunale amministrativo.
+41 Omissioni o mancanze commesse dagli organi di polizia degli stranieri vengono punite dal Dipartimento con multa
+
+fino a 1 000 franchi. La decisione d'infliggere la multa può essere impugnata con ricorso al Tribunale amministrativo.
 VI.
 Art.
 
-Disposizioni transitorie e finali 37
+Disposizioni transitorie e finali 42
 38
 
 Disposizioni di attuazione
 
-Il Governo emana le necessarie disposizioni di attuazione 38 .
+Il Governo emana le necessarie disposizioni di attuazione 43 .
 Art.
 
 39
@@ -658,28 +653,29 @@ diritto degli stranieri.
 
 Art.
 
-40 39
+40 44
 
 Modifica di atti legislativi
 
-L'ordinanza sulla procedura penale amministrativa del 28 maggio 1975 40 viene modificata come segue:
+L'ordinanza sulla procedura penale amministrativa del 28 maggio 1975 45 viene modificata come segue:
+
 Art. 3 cpv. 1 lett. a n. 1
 Abrogato
 Art.
 
-41 41
+41 46
 
 Art.
 
-41a 42
+41a 47
 
 Procedure pendenti
 
 1 Per la data dell’entrata in vigore della presente ordinanza l’Ufficio per questioni di polizia dei Grigioni ed il Dipartimento
 
-di giustizia, polizia e sanità trasmettono al tribunale locale competente tutte le procedure di prima istanza pendenti
+di giustizia, polizia e sanità 48 trasmettono al tribunale locale competente tutte le procedure di prima istanza pendenti
 presso di loro.
-2 Il Dipartimento di giustizia, polizia e sanità giudica secondo il diritto previgente le procedure di opposizione contro
+2 Il Dipartimento di giustizia, polizia e sanità 49 giudica secondo il diritto previgente le procedure di opposizione contro
 
 mandati penali dell’Ufficio per questioni di polizia dei Grigioni pendenti al momento dell’entrata in vigore.
 3 L’ammissibilità di un rimedio giuridico contro decisioni impugnate prima dell’entrata in vigore della revisione parziale,
@@ -691,7 +687,7 @@ Art.
 
 Entrata in vigore
 
-La presente ordinanza d'esecuzione viene dichiarata in vigore 43 dal Governo.
+La presente ordinanza d'esecuzione viene dichiarata in vigore 50 dal Governo.
 Note finali
 1
 
@@ -711,64 +707,66 @@ Testo giusta PGC del 27 nov. 2002
 
 5
 
-Testo giusta DGC 5 ott. 1999; M del 23 feb. 1999, 57; PGC 1999/2000, 179 (1a lettura), 417 (2a lettura)
+Abrogazione giusta ordinanza sull'abrogazione e sull'adeguamento di atti normativi del Gran Consiglio in relazione alla
+riorganizzazione dell'Amministrazione cantonale; AGS 2006, FUC 4266; entrata in vigore il 1° gen. 2007
 
 6
 
-Introduzione giusta DGC del 27 nov. 2002
+Testo giusta DGC 5 ott. 1999; M del 23 feb. 1999, 57; PGC 1999/2000, 179 (1a lettura), 417 (2a lettura)
 
 7
 
-RS 142.20
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa del 31 ago. 2006; entrato in vigore il 1° gen. 2007
 
 8
 
-Testo giusta DGC del 27 nov. 2002
+Introduzione giusta DGC del 27 nov. 2002
 
 9
 
-Non ancora emanate
+RS 142.20
 
 10
 
-RS 142.215
+Abrogazione giusta ordinanza sull'abrogazione e sull'adeguamento di atti normativi del Gran Consiglio in relazione
+alla riorganizzazione dell'Amministrazione cantonale; AGS 2006, FUC 4266; entrata in vigore il 1° gen. 2007
 
 11
 
-RS 142.20
+Testo giusta DGC del 27 nov. 2002
 
 12
 
-CSC 618.400
+Non ancora emanate
 
 13
 
-Introduzione giusta DGC del 27 nov. 2002
+RS 142.215
 
 14
 
-Introduzione giusta DGC del 27 nov. 2002
+RS 142.20
 
 15
 
-Testo giusta DGC del 27 nov. 2002
+CSC 618.400
 
 16
 
-Testo giusta DGC 5 ott. 1999; vedi nota art. 7
+Introduzione giusta DGC del 27 nov. 2002
 
 17
 
-Testo giusta DGC 5 ott. 1999; vedi nota art. 7
+Introduzione giusta DGC del 27 nov. 2002
 
 18
 
-Testo giusta DGC 5 ott. 1999; vedi nota art. 7
+Testo giusta DGC del 27 nov. 2002
 
 19
 
-Abrogazione giusta art. 2 dell'ordinanza sull'abrogazione e sulla modifica di ordinanze del Gran Consiglio in relazione
-all'emanazione della legge sugli avvocati; entrata in vigore il 1° luglio 2006
+Testo giusta DGC 5 ott. 1999; vedi nota art. 7
 
 20
 
@@ -780,7 +778,8 @@ Testo giusta DGC 5 ott. 1999; vedi nota art. 7
 
 22
 
-Testo giusta DGC 5 ott. 1999; vedi nota art. 7
+Abrogazione giusta art. 2 dell'ordinanza sull'abrogazione e sulla modifica di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sugli avvocati; entrata in vigore il 1° lug. 2006
 
 23
 
@@ -796,7 +795,7 @@ Testo giusta DGC 5 ott. 1999; vedi nota art. 7
 
 26
 
-RS 142.20
+Testo giusta DGC 5 ott. 1999; vedi nota art. 7
 
 27
 
@@ -804,19 +803,19 @@ Testo giusta DGC 5 ott. 1999; vedi nota art. 7
 
 28
 
-RS 173.110
+Testo giusta DGC 5 ott. 1999; vedi nota art. 7
 
 29
 
-Testo giusta DGC del 27 nov. 2002
+RS 142.20
 
 30
 
-Testo giusta DGC del 27 nov. 2002
+Testo giusta DGC 5 ott. 1999; vedi nota art. 7
 
 31
 
-Testo giusta DGC del 27 nov. 2002
+RS 173.110
 
 32
 
@@ -824,27 +823,31 @@ Testo giusta DGC del 27 nov. 2002
 
 33
 
-RS 142.31
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5019; entrato in vigore il 1° gen. 2007
 
 34
 
-CSC 370.500
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa del 31 ago. 2006; entrato in vigore il 1° gen. 2007
 
 35
 
-Testo giusta DGC del 27 nov. 2002
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa del 31 ago. 2006; entrato in vigore il 1° gen. 2007
 
 36
 
-Abrogazione giusta DGC del 27 nov. 2002
+RS 142.31
 
 37
 
-Testo giusta DGC del 27 nov. 2002
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5019; entrato in vigore il 1° gen. 2007
 
 38
 
-Non ancora emanate
+CSC 370.100
 
 39
 
@@ -852,17 +855,46 @@ Testo giusta DGC del 27 nov. 2002
 
 40
 
-CSC 350.490
+Abrogazione giusta DGC del 27 nov. 2002
 
 41
 
-Abrogazione giusta DGC del 27 nov. 2002
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5020; entrato in vigore il 1° gen. 2007
 
 42
 
-Introduzione giusta DGC del 27 nov. 2002
+Testo giusta DGC del 27 nov. 2002
 
 43
+
+Non ancora emanate
+
+44
+
+Testo giusta DGC del 27 nov. 2002
+
+45
+
+CSC 350.490
+
+46
+
+Abrogazione giusta DGC del 27 nov. 2002
+
+47
+
+Introduzione giusta DGC del 27 nov. 2002
+
+48
+
+Ora Dipartimento di giustizia, sicurezza e sanità
+
+49
+
+Ora Dipartimento di giustizia, sicurezza e sanità
+
+50
 
 Entrata in vigore il 1o gen. 1997 con DG del 3 dic. 1996; pubblicata sul FUC del 13 dic. 1996; le modifiche secondo DGC
 del 27 nov. 2002 entrano in vigore il 1° ago. 2003.
