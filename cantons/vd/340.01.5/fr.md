@@ -1,361 +1,331 @@
 ---
 jurisdiction: "VD"
 number: "340.01.5"
-title: "RÈGLEMENT sur l'exécution des courtes peines par l'accomplissement d'un travail d'intérêt général"
+title: "RÈGLEMENT sur l'exécution du travail d'intérêt général"
 lang: "fr"
-version: "1997-04-23"
-source: "https://www.lexfind.ch/tolv/132130/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/132159/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23535"
 format: "pdf"
 ---
 
-340.01.5
+Adopté le 22.11.2006, entrée en vigueur le 01.01.2007 - Etat au 01.01.2007 (en vigueur)
+
 RÈGLEMENT
-sur l'exécution des courtes peines par l'accomplissement
-d'un travail d'intérêt général
-(RTig)
-du 23 avril 1997 (état: 01.04.2004)
+sur l'exécution du travail d'intérêt général
+(Rtig)
+
+340.01.5
+
+du 22 novembre 2006
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu l'article 397 bis, alinéa 4, du Code pénal suisse du 21 décembre 1937 A
-vu l'article 3a de l'ordonnance 3 du 16 décembre 1985 relative au Code pénal
-suisse B
-vu l'article 69 de la loi du 18 septembre 1973 sur l'exécution des condamnations
-pénales et de la détention préventive (LEP) C
-vu l'autorisation du 21 mars 1990 du Département fédéral de justice et police
-vu le préavis du Département de la justice, de la police et des affaires militaires D
+vu la partie générale et l'article 375 du Code pénal suisse (CP) A
+vu l'article 11 de l'ordonnance du 19 septembre 2006 relative au Code pénal suisse B
+vu la loi du 4 juillet 2006 sur l'exécution des condamnations pénales (LEP) C
+vu la loi du 17 novembre 1969 sur les sentences municipales (LSM) D
+vu le préavis du Département de la sécurité et de l'environnement
 arrête
 
 Chapitre I
-Art. 1
 
 Dispositions générales
-Principes d'application
 
+Art. 1
+Champ d'application
 1
-
-Les peines privatives de liberté d'une durée de trois mois au plus peuvent être exécutées, à la demande du condamné, sous la forme d'un travail d'intérêt général.
+Le présent règlement est applicable :
+a. aux condamnés à l'encontre desquels les autorités vaudoises ont ordonné un travail d'intérêt général;
+b. aux condamnés à l'encontre desquels les autorités d'un autre canton ou les autorités pénales de la Confédération
+ont ordonné un travail d'intérêt général, dont l'exécution de la peine est confiée au canton de Vaud.
 Art. 2
+Définitions
 1
-Le condamné travaille, sans rémunération, pendant son temps libre au profit d'un
-organisme à but social ou d'utilité publique désigné par l'autorité compétente.
+Le travail d'intérêt général est l'obligation d'accomplir, auprès de collectivités publiques, d'établissements publics ou
+d'institutions privées à but non lucratif, un travail non rémunéré utile à la société dont la durée est fixée par l'autorité qui a
+prononcé ladite peine.
 2
 
-Les frais de transport du domicile au lieu de travail et retour et ceux occasionnés
-par d'éventuels repas sont à la charge du condamné.
-
-340.01.5
-
-R. exécution des courtes peines : travail d'intérêt général
-
-Art. 3
-
-Délais
-
-1
-
-Le travail d'intérêt général doit s'effectuer sur une période fixée de cas en cas par
-l'autorité, mais ne pas dépasser douze mois. Le condamné fournit en principe au
-moins dix heures de travail par semaine.
-2
-
-L'exécution de la peine sous forme de travail d'intérêt général débute dès le premier jour d'activité auprès de l'organisme.
-
+Est un employeur, au sens du présent règlement, tout organisme auprès duquel un condamné exécute un travail d'intérêt
+général.
 3
 
-Le premier jour d'activité est fixé par l'autorité compétente.
-
-4
-
-Le travail d'intérêt général est achevé lorsque la somme des heures exécutées est
-égale à celle des heures devant être exécutées.
+Lorsque le travail d'intérêt général est exécuté au profit de la commune qui l'a prononcé, cette dernière est, au sens du
+présent règlement, l'employeur du condamné.
+Art. 3
+Description
+1
+Le condamné exécute son travail d'intérêt général durant son temps libre.
 Art. 4
-
-Conversion
-
+Délégation de compétences
 1
-
-Quatre heures de travail d'intérêt général correspondent à un jour de privation de
-liberté.
-2
-
-Les entretiens, la prise de contact avec la personne responsable de l'organisme, la
-durée des déplacements et le temps des repas ne sont pas comptés comme travail
-d'intérêt général.
+L'Office d'exécution des peines peut déléguer à une institution publique ou privée, notamment la Fondation vaudoise de
+probation, les compétences liées à la mise en oeuvre et au suivi de l'exécution du travail d'intérêt général.
 Art. 5
-
-Conditions d'application
-
+Principe
 1
-
-L'exécution de la peine sous forme d'un travail d'intérêt général peut être accordée
-au condamné qui en fait la demande et:
-a.
-b.
-
-qui est apte à exécuter la peine sous cette forme et qui, au vu de son caractère et de ses antécédents, paraît réceptif à son effet éducatif et capable
-d'en respecter les conditions;
-qui, sauf cas exceptionnel, ne s'est pas vu refuser pour la peine concernée
-le régime de semi-détention en raison de ses antécédents.
-
-Art. 6
-
-Compétence
-
-1
-
-L'autorité compétente est le Département de la justice, de la police et des affaires
-militaires A (ci-après: le département), Service pénitentiaire.
+L'autorité communale qui a ordonné un travail d'intérêt général le fait, en principe, exécuter à son profit.
 
 Chapitre II
-Art. 7
+
+Modalités d'exécution du travail d'intérêt général
+
+Art. 6
+Délais
 1
-
-Procédure
-Demande
-
-L'autorité compétente adresse au condamné un questionnaire.
-
+Le travail d'intérêt général doit s'effectuer sur une période fixée de cas en cas par l'Office d'exécution des peines ou
+l'autorité communale, mais qui ne doit pas dépasser :
+– un an, lorsqu'il est relatif à une contravention,
+– deux ans, lorsqu'il est relatif à un délit.
 2
 
-Le condamné qui souhaite exécuter sa peine sous forme de travail d'intérêt général doit l'indiquer dans le questionnaire. Un délai de trente jours lui est imparti pour
-le renvoyer.
+Dans le cas où des travaux d'intérêt général sont exécutables simultanément, et pour autant que leur durée totale excède
+360 heures ou 720 heures, l'autorité compétente ou l'autorité communale peut prolonger de manière appropriée les délais
+mentionnés à l'alinéa premier, respectivement.
 3
 
-En faisant la demande d'exécution de la peine sous forme de travail d'intérêt général, le condamné accepte que toutes les informations, utiles à l'analyse des expé-
-
-Exécution des peines et des mesures
+En tout état de cause, le condamné doit s'efforcer d'effectuer le travail d'intérêt général ordonné à son endroit dans les plus
+brefs délais.
 
 340.01.5
 
-riences faites avec cette forme d'exécution, soient mises à la disposition du
-département et des personnes mandatées pour cette tâche. Dans la mesure du possible, les informations recueillies seront traitées anonymement.
+R.exécution du travail d'intétêt général
+
+Art. 7
+Début et fin du travail d'intérêt général
+1
+L'exécution du travail d'intérêt général débute le premier jour d'activité auprès de l'employeur désigné.
+2
+
+Le travail d'intérêt général est achevé lorsque la somme des heures exécutées est égale à celle des heures devant être
+effectuées.
 Art. 8
-
-Décision
-
+Comptabilisation des heures
 1
-
-L'autorité compétente convoque le condamné pour un entretien. Elle évalue la situation et discute des modalités de l'exécution.
-
-2
-Elle statue ensuite sur la demande. Si cette dernière est acceptée, elle fixe la date
-du début de l'exécution et le travail à accomplir.
-3
-
-Elle lui remet à cette occasion un exemplaire du présent règlement.
-
+La durée des déplacements et le temps des repas ne sont pas pris en compte dans le calcul des heures d'exécution du
+travail d'intérêt général.
 Art. 9
-
-Déclaration de santé
-
+Affectation
 1
-
-Si le condamné est atteint dans sa santé, l'autorité compétente peut exiger qu'il
-produise un certificat médical.
+L'Office d'exécution des peines désigne l'employeur au profit duquel les condamnés effectuent leur travail d'intérêt
+général.
 2
 
-Si un doute subsiste sur l'aptitude à exécuter une peine sous forme de travail d'intérêt général, l'avis du médecin cantonal peut être requis.
-
+A cette fin, il tient notamment compte des aptitudes du condamné, de son état de santé ainsi que des disponibilités des
+employeurs.
 3
 
-Avant de commencer son travail d'intérêt général, le condamné signe une attestation par laquelle il déclare:
--
-
-ne pas être atteint à sa connaissance d'une affection dangereuse pour les
-autres travailleurs;
-
--
-
-être apte au travail auquel l'autorité compétente entend l'affecter.
+L'alinéa 1 du présent article n'est pas applicable à l'exécution d'un travail d'intérêt général au profit d'une commune.
 
 Art. 10
-
-Réexamen
-
+Programme
 1
-
-Si le condamné ne se manifeste pas, ou fait preuve de mauvaise volonté pendant
-la procédure qui précède l'exécution effective du travail d'intérêt général, l'autorité
-compétente pourra lui adresser une mise en garde. S'il persiste dans son attitude, le
-condamné n'aura plus la possibilité d'exécuter sa peine sous forme de travail d'intérêt général.
-
+Un programme fixant les conditions d'exécution du travail d'intérêt général est défini par l'Office d'exécution des peines,
+après consultation de l'employeur et du condamné.
 2
 
-Au cours de la procédure qui précède le début de l'exécution, s'il apparaît que le
-condamné ne remplit plus les conditions d'application d'une exécution de peine
-sous forme de travail d'intérêt général, la situation peut être réexaminée. Une exclusion pourra être prononcée et la peine sera subie selon un régime à définir.
-Art. 11
-
-1
-
-Recours
-
-La décision peut faire l'objet d'un recours à la Cour de cassation pénale du Tribunal cantonal dans les cas prévus à l'article 76, alinéa 1 LEP A. Dans les autres cas,
-la décision peut faire l'objet d'un recours au Tribunal administratif, conformément
-à l'article 4, alinéa 1, de la loi sur la juridiction et la procédure administratives B.
-
-340.01.5
-Art. 12
-
-R. exécution des courtes peines : travail d'intérêt général
-
-Renonciation
-
-1
-En cours d'exécution, le condamné peut renoncer à l'exécution sous forme de travail d'intérêt général.
-2
-
-Si des raisons non imputables au condamné sont à l'origine de la renonciation, le
-solde de la peine peut être subi selon un régime à définir.
+Lorsque le travail d'intérêt général est exécuté au profit d'une commune, le programme est défini par l'autorité
+communale, après consultation du condamné. Il est soumis à l'Office d'exécution des peines pour accord.
 3
 
-Dans les autres cas, l'article 22 est applicable.
+Il comporte, en tout cas :
+– la désignation de l'employeur au profit duquel le condamné exécute son travail d'intérêt général,
+– la désignation du responsable assurant la direction et le contrôle technique du travail,
+– les dates du premier jour et du dernier jour d'exécution du travail d'intérêt général,
+– les jours et les heures de présence sur le lieu d'exécution du travail d'intérêt général.
 
-Chapitre III
+Art. 11
+Contrat
+1
+Un contrat est conclu entre l'Office d'exécution des peines et l'employeur. Il désigne notamment le responsable assurant la
+direction et le contrôle technique du travail.
+2
+
+L'employeur s'engage à informer, sans délai, l'Office d'exécution des peines de la mauvaise volonté dont le condamné fait
+preuve dans l'accomplissement de la tâche qui lui a été confiée, de toute violation du programme ainsi que de tout incident
+causé ou subi par le condamné dans l'exécution de son travail d'intérêt général.
+3
+
+L'alinéa 1 du présent article n'est pas applicable à l'exécution d'un travail d'intérêt général au profit d'une commune.
+
+Art. 12
+Contrôle
+1
+Afin de s'assurer de l'exécution du travail d'intérêt général, l'Office d'exécution des peines prend toutes les mesures qui lui
+apparaissent utiles.
+2
+
+A ce titre, il peut notamment aller voir le condamné sur son lieu de travail.
+
 Art. 13
-
-Du travail, de la responsabilité civile et de l'assurance accident
-
-Durée du travail
-
+Prestation du condamné
 1
-
-Le travail d'intérêt général peut se cumuler avec la durée légale du travail. Toutefois, la durée hebdomadaire cumulée de cette activité et du travail d'intérêt général
-ne doit pas priver l'intéressé de tout repos quotidien ou hebdomadaire.
-
-2
-
-Pour le restant, la législation sur le travail A s'applique, par analogie, dans la mesure où l'organisme bénéficiaire du travail d'intérêt général y est lui-même soumis.
+Le travail que l'Office d'exécution des peines juge insuffisant n'est pas considéré comme accompli.
 Art. 14
-
-Responsabilité
-
+Santé du condamné
 1
-
-L'Etat répond du dommage causé à autrui par un condamné et qui résulte directement de l'application d'une décision comportant l'obligation d'accomplir un travail
-d'intérêt général.
-
+L'Office d'exécution des peines peut exiger du condamné qui invoque une atteinte à sa santé la production d'un certificat
+médical.
 2
 
-L'Etat est subrogé dans les droits de la victime.
+Si un doute subsiste quant à l'aptitude du condamné à effectuer son travail d'intérêt général, l'avis du médecin cantonal
+peut être requis.
+3
+
+Avant de commencer son travail d'intérêt général, le condamné signe une attestation par laquelle il déclare :
+– ne pas être, à sa connaissance, atteint d'une affection dangereuse pour les autres travailleurs,
+– être apte au travail auquel l'autorité compétente l'a affecté.
 
 Art. 15
-
-Assurance accident
-
+Frais
 1
-
-Les condamnés, qui exécutent leur peine sous la forme du travail d'intérêt général,
-sont assurés contre les accidents, à titre supplétif, par l'Etat.
-
-Chapitre IV
-Art. 16
-
-Du contrôle, de la suspension, de l'interruption et de
-la fin du travail
-
-Contrôle
-
-1
-
-L'autorité compétente s'assure de l'exécution du travail d'intérêt général, le cas
-échéant en allant voir le condamné sur son lieu de travail.
-Art. 17
-1
-
-Organisme
-
-Un contrat est conclu entre l'autorité compétente et l'organisme. Il désigne notamment le responsable assurant la direction et le contrôle technique du travail.
+Les frais de transport du domicile au lieu de travail et retour ainsi que ceux occasionnés par d'éventuels repas sont à la
+charge du condamné.
 
 Exécution des peines et des mesures
 
-Art. 18
-
 340.01.5
 
-Information
-
+Art. 16
+Responsabilité
 1
+Lorsque le condamné cause à autrui un dommage qui résulte directement de l'exécution d'un travail d'intérêt général, l'Etat
+répond dudit dommage.
+2
 
-Le responsable de l'organisme informe, sans délai, l'autorité compétente de toute
-violation de l'obligation de travail et de tout incident causé ou subi par le condamné
-à l'occasion de l'exécution de sa tâche.
+L'Etat est subrogé dans les droits de la victime à l'encontre du condamné.
+
+Chapitre III
+
+Procédure d'exécution
+
+Art. 17
+Ouverture de la procédure d'exécution
+1
+Une fois la décision ordonnant le travail d'intérêt général exécutoire, l'Office d'exécution des peines impartit au condamné
+un délai de dix jours pour se mettre en contact avec lui ou avec l'autorité communale, en vue de définir le programme fixant
+les conditions d'exécution du travail d'intérêt général.
+Art. 18
+Elaboration du programme
+1
+Le condamné est tenu de collaborer avec l'autorité chargée de fixer son programme. A ce titre, il doit notamment
+communiquer à cette dernière, dans les délais qui lui sont impartis, toutes les informations utiles concernant sa situation et
+ses disponibilités.
+2
+
+Si elle le juge nécessaire, l'autorité convoque le condamné pour un entretien.
+
 Art. 19
-
-Suspension
-
+Remise du programme
 1
-
-Si le condamné ne respecte pas les conditions fixées ou fait preuve de mauvaise
-volonté dans l'accomplissement de la tâche qui lui a été confiée, l'autorité compétente peut suspendre le travail d'intérêt général.
+Avant le début de l'exécution effective du travail d'intérêt général, l'Office d'exécution des peines ou l'autorité communale
+adresse le programme au condamné.
 2
 
-Elle peut aussi ordonner la suspension de l'exécution du travail pour des raisons
-non directement imputables au condamné.
-Art. 20
+Une copie dudit programme est envoyée à l'employeur du condamné.
 
-Interruption
-
-1
-
-Si le condamné ne respecte pas les conditions fixées ou fait preuve de mauvaise
-volonté dans l'accomplissement de la tâche qui lui a été confiée, l'autorité compétente lui adressera tout d'abord un avertissement formel et pourra ensuite ordonner
-l'interruption du travail d'intérêt général.
-2
-
-Dans les cas graves, cette interruption peut être ordonnée sans avertissement préalable.
 3
 
-L'interruption peut également être ordonnée pour d'autres raisons non directement imputables au condamné.
-4
+L'alinéa 2 du présent article n'est pas applicable à l'exécution d'un travail d'intérêt général au profit d'une commune.
 
-Dans ce cas, le solde de la peine est subi selon un régime à définir.
+Art. 20
+Modification du programme
+1
+Le programme peut, au cours de l'exécution du travail d'intérêt général, être modifié par l'Office d'exécution des peines
+lorsque celui-ci estime que la situation du condamné ou celle de l'employeur le justifie.
+2
 
-5
+L'Office d'exécution des peines informe le condamné et l'employeur des modifications apportées au programme.
 
-La journée de travail d'intérêt général, qui n'a pas été entièrement exécutée, n'est
-pas prise en compte.
+3
 
-6
-
-Cette décision peut faire l'objet d'un recours. L'article 11 du présent règlement
-s'applique par analogie.
+Dans le cas d'un travail d'intérêt général exécuté au profit d'une commune, le programme peut être modifié par l'autorité
+communale lorsque celle-ci estime que sa situation ou celle du condamné le justifie. Les modifications apportées au
+programme sont soumises à l'Office d'exécution des peines pour accord.
 Art. 21
-
-Fin du travail
-
+Rapport final
 1
+Une fois le travail d'intérêt général exécuté, l'employeur adresse à l'Office d'exécution des peines un rapport.
+2
 
-Dès que le condamné a terminé son travail d'intérêt général, l'organisme délivre
-à l'autorité compétente une attestation répertoriant les heures de travail et indiquant
-la qualité du travail fourni.
+Celui-ci doit contenir, en tout cas :
+– les dates du premier et du dernier jour d'exécution du travail d'intérêt général,
+– l'indication de l'activité exercée,
+– le nombre d'heures exécutées.
 
-Chapitre V
+Chapitre IV
+
+Inexécution ou mauvaise exécution du travail d'intérêt général
+
 Art. 22
+Avertissement formel
 1
+L'Office d'exécution des peines peut adresser un avertissement au condamné qui ne se manifeste pas, fait preuve de
+mauvaise volonté dans le cadre de l'élaboration du programme ou ne respecte pas ce dernier.
+Art. 23
+Saisine du juge d'application des peines
+1
+Si, en dépit d'un avertissement, le condamné persiste dans son comportement, l'Office d'exécution des peines propose, à
+teneur d'un rapport écrit, au juge d'application des peines de convertir le travail d'intérêt général en une amende, une peine
+pécuniaire ou une peine privative de liberté.
+Art. 24
+Suspension du travail d'intérêt général
+1
+Lorsqu'il entend saisir le juge d'application des peines, l'Office d'exécution des peines prononce la suspension immédiate
+de l'exécution du travail d'intérêt général.
+2
 
-De la sanction
-Exécution
-
-En cas de renonciation ou d'interruption du travail d'intérêt général au sens de l'article 12, alinéa 1, et de l'article 20, alinéas 1 et 2, du présent règlement, le solde de
-la peine sera subi, dans les plus brefs délais, en régime ordinaire.
+Il en informe le condamné et l'employeur.
 
 340.01.5
-Chapitre VI
+Chapitre V
 
-R. exécution des courtes peines : travail d'intérêt général
+R.exécution du travail d'intétêt général
 
 Dispositions transitoires et finales
 
-Art. 23
+Art. 25
+Abrogation
 1
-
-Le présent règlement est également applicable aux peines d'une durée de trois
-mois au plus prononcées avant son entrée en vigueur et dont l'exécution n'a pas encore commencé.
-Art. 24
+Le règlement du 23 avril 1997 sur l'exécution des courtes peines par l'accomplissement d'un travail d'intérêt général est
+abrogé. Il reste toutefois applicable au travail d'intérêt général exécuté en vertu d'une peine prononcée avant le 1er janvier
+2007.
+Art. 26
+Entrée en vigueur
 1
+Le Département de la sécurité et de l'environnement est chargé de l'exécution du présent règlement qui entre en vigueur le
+1er janvier 2007.
 
-Le Département de la justice, de la police et des affaires militaires A est chargé de
-l'exécution du présent règlement qui entre immédiatement en vigueur.
+Tableau des modifications ( Rtig )
+
+340.01.5
+
+en vigueur
+Etat au 01.01.2007
+
+Règlement sur l'exécution du travail d'intérêt général (Rtig)
+du 22.11.2006
+
+(RA/FAO 28.11.2006)
+
+ev le 01.01.2007
+
+(RA/FAO 28.11.2006)
+
+340.01.5
+
+Tableau des commentaires (Rtig)
+
+en vigueur
+
+lien vers acte en vigueur
+
+Règlement sur l'exécution du travail d'intérêt général (Rtig)
+du 22.11.2006
+Préambule
+Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
+Comm. B : Cette ordonnance a été abrogée
+Comm. C : Loi du 04.07.2006 sur l’exécution des condamnations pénales (RSV 340.01)
+Comm. D : Loi du 17.11.1969 sur les sentences municipales ( RSV 312.15). Abrogé par loi
+du 19.05.2009 sur les contraventions
