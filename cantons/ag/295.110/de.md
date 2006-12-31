@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "295.110"
 title: "Notariatsordnung"
 lang: "de"
-version: "1993-07-01"
-source: "https://www.lexfind.ch/tolv/180/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/181/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35"
 format: "pdf"
 ---
@@ -197,9 +197,7 @@ von Liegenschaftsverträgen besitzt, ist zuständig zur öffentlichen Beurkundun
 2. über Aufhebung oder Abänderung gesetzlicher Eigentumsbeschränkungen,
 3. über Dienstbarkeiten, die der öffentlichen Beurkundung bedürfen.
 2
-Ausgeschlossen sind alle familienrechtlichen Verträge, Erbverträge und
-letztwilligen Verfügungen, auch wenn darin über das Eigentum oder
-beschränkte dingliche Rechte an Liegenschaften verfügt wird.
+Ausgeschlossen sind alle familienrechtlichen Verträge, Vermögensverträge gemäss Art. 25 des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (Partnerschaftsgesetz, PartG) vom
 
 5
 
@@ -207,6 +205,8 @@ beschränkte dingliche Rechte an Liegenschaften verfügt wird.
 
 Notariatsordnung
 
+18. Juni 2004 1), Erbverträge und letztwilligen Verfügungen, auch wenn
+darin über das Eigentum oder beschränkte dingliche Rechte an Liegenschaften verfügt wird. 2)
 § 23
 1
 Seine Zuständigkeit zur öffentlichen Beurkundung erstreckt sich nur auf
@@ -236,21 +236,28 @@ Kenntnis erhält.
 2
 Abschriften darf er nur den Parteien oder ihren Rechtsnachfolgern
 verabfolgen.
-§ 27
-Mit der Ausübung der Urkundsberechtigung sind unvereinbar:
-1. das Wirtschaftsgewerbe sowie der Handel mit geistigen Getränken.
-Den Urkundspersonen ist auch untersagt, das Wirtschaftsgewerbe
-durch die Ehefrau oder durch andere in der Hausgemeinschaft
-lebende Personen betreiben zu lassen,
-2. die dauernde Anstellung im Staatsdienste oder bei einem Geldinstitute,
-3. der gewerbsmässige Betrieb des Wechsel- und Diskontogeschäftes,
-4. Börsenspekulationen.
+
+1) SR 211.231
+2) Fassung gemäss Ziffer 6 des Dekrets über die Anpassungen der kantonalen
+
+Dekrete an das Partnerschaftsgesetz vom 14. November 2006, in Kraft seit 1.
+Januar 2007 (AGS 2006 S. 249).
+
 6
 
 Notariatsordnung
 
 295.110
 
+§ 27
+Mit der Ausübung der Urkundsberechtigung sind unvereinbar:
+1. 1) das Wirtschaftsgewerbe sowie der Handel mit geistigen Getränken.
+Den Urkundspersonen ist auch untersagt, das Wirtschaftsgewerbe
+durch den Ehegatten bzw. den eingetragenen Partner oder durch
+andere in der Hausgemeinschaft lebende Personen betreiben zu lassen,
+2. die dauernde Anstellung im Staatsdienste oder bei einem Geldinstitute,
+3. der gewerbsmässige Betrieb des Wechsel- und Diskontogeschäftes,
+4. Börsenspekulationen.
 III. Titel
 
 Verfahren und Formen
@@ -275,6 +282,18 @@ ist, so soll er die öffentliche Beurkundung verweigern.
 Der Beurkundende soll durch angemessenes Befragen den wahren Willen
 der Parteien erforschen und ihn in der Urkunde vollständig und mit
 unzweideutigen Worten wiedergeben.
+
+1) Fassung gemäss Ziffer 6 des Dekrets über die Anpassungen der kantonalen
+
+Dekrete an das Partnerschaftsgesetz vom 14. November 2006, in Kraft seit 1.
+Januar 2007 (AGS 2006 S. 250).
+
+7
+
+295.110
+
+Notariatsordnung
+
 § 31
 1
 Die Urkundsperson darf zu keiner der Parteien in einem dauernden
@@ -293,21 +312,15 @@ Sie sind verpflichtet, ihm wahrheitsgetreue Angaben zu machen.
 3
 Die Urkundsperson haftet nicht für Schaden, der infolge unrichtiger
 Angaben entsteht.
-
-7
-
-295.110
-
-Notariatsordnung
-
 § 33
-1
 Bedarf ein Rechtsgeschäft der Zustimmung einer Behörde, so ist der
 beurkundete Vertrag ihr einzureichen und ihre Zustimmung darin einzutragen.
 2
 Bedarf eine Partei für das Rechtsgeschäft der Einwilligung eines Dritten,
 so haben beide bei der Beurkundung als Partei mitzuwirken und kann der
 eine für den andern nicht als Bevollmächtigter handeln.
+1
+
 § 34
 Jede öffentliche Urkunde muss ausser dem Inhalt des Rechtsgeschäftes
 enthalten:
@@ -322,6 +335,12 @@ dass die Urkunde von ihm verfasst und bei deren Errichtung die
 gesetzlichen Vorschriften befolgt worden sind,
 6. seine eigenhändige Unterschrift und
 7. seinen Amtsstempel.
+8
+
+Notariatsordnung
+
+295.110
+
 § 35
 1
 Die Urkunde muss in dauerhafter, deutlicher Schrift geschrieben sein
@@ -338,16 +357,9 @@ die Urkunde zu unterzeichnen.
 1
 Wenn eine Urkunde mehrere Bogen oder Blätter umfasst, so sind diese
 mit einer durch Siegel gehaltenen Schnur zu verbinden.
-8
-
-Notariatsordnung
-
-295.110
-
 2
 In gleicher Weise ist eine allfällige Übersetzung der Urkunde mit ihr zu
 verbinden.
-
 § 38
 1
 Die für das Grundbuchamt bestimmten Verträge sind immer in deutscher
@@ -368,12 +380,18 @@ Empfangsschein zu verabfolgen.
 Originalurkunden, die nicht einer Behörde eingereicht werden müssen,
 sind den Parteien einzuhändigen oder auf deren Wunsch vom Notar
 aufzubewahren.
+
+9
+
+295.110
+
+Notariatsordnung
+
 § 41
 1
 Die Notare haben ein eingebundenes und mit fortlaufender Seitenzahl
-versehenes Protokoll zu führen, in das die von ihnen beurkundeten familienrechtlichen Verträge, letztwilligen Verfügungen und Erbverträge der
-Zeitfolge nach einzutragen sind, mit der Angabe, wem das Original
-eingehändigt worden ist.
+versehenes Protokoll zu führen, in das die von ihnen beurkundeten familienrechtlichen Verträge, Vermögensverträge gemäss Art. 25 PartG, letztwilligen Verfügungen und Erbverträge der Zeitfolge nach einzutragen
+sind, mit der Angabe, wem das Original ausgehändigt worden ist. 1)
 2
 Von den übrigen Verträgen hat der Beurkundende in einem Tagebuch
 die Namen der Parteien, die Art des Vertrages, die Zeit der Beurkundung
@@ -383,20 +401,13 @@ Von jeder Verabfolgung von Abschriften ist im Protokolle oder Tagebuch Vormerkun
 4
 Die Wechselproteste sind in ein besonderes Register einzutragen.
 § 42
-1
 Die auf die Beurkundungen sich beziehenden Schriftstücke, die nicht
 einer Behörde oder der Partei selbst verabfolgt werden, sind sorgfältig
-
-9
-
-295.110
-
-Notariatsordnung
-
 aufzubewahren, und zwar vom Notar in seinem Büro, vom Gemeindeschreiber im Archiv der Gemeindekanzlei.
 2
 Beim Tode eines Notars sind die Akten von der Notariatskommission
 einzuziehen, die Akten der Gemeindeschreiber bleiben im Gemeindearchiv.
+1
 
 Vierter Abschnitt
 
@@ -410,6 +421,18 @@ gesetzlichen Bestimmungen zuwiderhandelt, mit Verweis oder
 Ordnungsbusse bis auf Fr. 200.– zu belegen oder ihn im Berufe vorübergehend bis auf drei Monate einzustellen oder ihm das Patent zu entziehen.
 2
 Er kann das Patent auch entziehen, wenn die Urkundsperson zur Ausübung des Berufes sich als unfähig erweist.
+
+1) Fassung gemäss Ziffer 6 des Dekrets über die Anpassungen der kantonalen
+
+Dekrete an das Partnerschaftsgesetz vom 14. November 2006, in Kraft seit 1.
+Januar 2007 (AGS 2006 S. 250).
+
+10
+
+Notariatsordnung
+
+295.110
+
 § 44
 Das Patent erlischt:
 1. mit dem Verzicht auf dasselbe,
@@ -427,12 +450,6 @@ Amtsblatte zu veröffentlichen.
 Die Notariatskommission sorgt überdies für die Einziehung der Protokolle, Akten, Stempel und Siegel.
 1
 
-10
-
-Notariatsordnung
-
-295.110
-
 Fünfter Abschnitt
 
 Tarif
@@ -448,22 +465,6 @@ Die Urkundsperson kann ganz oder teilweise auf das Honorar verzichten, wenn eine
 1
 Das Honorar bemisst sich nach dem Wert der Sache, nach Zeitaufwand Bemessung
 oder nach festen Ansätzen.
-2
-Bei der Berechnung des Honorars nach Zeitaufwand gelangt ein Stundenansatz von Fr. 170.– bis Fr. 225.– zur Anwendung. Für die Festlegung
-des Stundenansatzes sind die Bedeutung und die Schwierigkeit der Sache
-sowie die damit verbundene Verantwortung der Urkundsperson
-massgebend.
-3
-Grundsätzlich hat der Kunde das Recht, eine detaillierte Offerte zu
-verlangen. Die Urkundsperson hat eine detaillierte Rechnung auszustellen.
-§ 46b 4)
-1
-Das Honorar ist das Entgelt für die allgemeinen Vorbereitungsarbeiten Gegenstand des
-nach
-(Feststellen der Identität, Erheben der Personalien, Einsichtnahme in die Honorars
-dem Wert der
-Register, Ermitteln des Parteiwillens, Entwerfen und Ausfertigen der Sache
-Originalurkunde), für den eigentlichen Beurkundungsakt, die Ausfertigung und Beglaubigung der notwendigen Kopien sowie die Grundbuchanmeldung.
 
 1) Fassung gemäss Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
 
@@ -474,9 +475,6 @@ Bd. 14 S. 299).
 3) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
 
 Bd. 14 S. 299).
-4) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
-
-Bd. 14 S. 299).
 
 11
 
@@ -484,21 +482,38 @@ Bd. 14 S. 299).
 
 Notariatsordnung
 
-Im Honorar nicht inbegriffen ist das Entgelt für zusätzliche Vorbereitungsarbeiten wie Dienstbarkeitsbereinigungen, Pfandentlassungen,
-Nachgangserklärungen, Verfassen von Nutzungs- und Verwaltungsordnungen für Stockwerk- oder Miteigentümergemeinschaften, Ausarbeiten von Gesellschaftsstatuten oder allgemeinen Sacheinlageverträgen usw.
-sowie für die Einholung von Genehmigungen und für Nachbeurkundungen.
-
+Bei der Berechnung des Honorars nach Zeitaufwand gelangt ein Stundenansatz von Fr. 170.– bis Fr. 225.– zur Anwendung. Für die Festlegung
+des Stundenansatzes sind die Bedeutung und die Schwierigkeit der Sache
+sowie die damit verbundene Verantwortung der Urkundsperson
+massgebend.
+3
+Grundsätzlich hat der Kunde das Recht, eine detaillierte Offerte zu
+verlangen. Die Urkundsperson hat eine detaillierte Rechnung auszustellen.
 2
+
+Gegenstand des
+Honorars nach
+dem Wert der
+Sache
 
 Auslagen
 
 Verletzung
 des Tarifs
 
-Anpassung an
-die Teuerung
+§ 46b 1)
+Das Honorar ist das Entgelt für die allgemeinen Vorbereitungsarbeiten
+(Feststellen der Identität, Erheben der Personalien, Einsichtnahme in die
+Register, Ermitteln des Parteiwillens, Entwerfen und Ausfertigen der
+Originalurkunde), für den eigentlichen Beurkundungsakt, die Ausfertigung und Beglaubigung der notwendigen Kopien sowie die Grundbuchanmeldung.
+2
+Im Honorar nicht inbegriffen ist das Entgelt für zusätzliche Vorbereitungsarbeiten wie Dienstbarkeitsbereinigungen, Pfandentlassungen,
+Nachgangserklärungen, Verfassen von Nutzungs- und Verwaltungsordnungen für Stockwerk- oder Miteigentümergemeinschaften, Ausarbeiten von Gesellschaftsstatuten oder allgemeinen Sacheinlageverträgen usw.
+sowie für die Einholung von Genehmigungen und für Nachbeurkundungen.
+1
 
-§ 46c 1)
+§ 46c 2)
+1
 Ausser dem Honorar hat die Urkundsperson Anspruch auf den Ersatz der
 notwendigen Auslagen (Reisespesen, Porti, Telefon-, Telegramm-, Telexund Telefaxgebühren, Kopien usw.).
 2
@@ -506,16 +521,9 @@ Die Entschädigung für Fahrten entspricht derjenigen der Staatsbeamten
 für Dienstreisen mit dem privaten Motorfahrzeug.
 3
 Die Entschädigung für eine kopierte Seite beträgt Fr. –.45.
-1
-
-§ 46d 2)
+§ 46d 3)
 Urkundspersonen, die den Tarif nicht einhalten, unterliegen den in § 43
 der Notariatsordnung vorgesehenen Disziplinarstrafen.
-§ 46e 3)
-Der Regierungsrat kann alle frankenmässig festgesetzten Beträge einschliesslich der Fixbeträge durch Verordnung um rund 10 % erhöhen,
-sobald die Teuerung gegenüber der letzten Anpassung 10 % ausmacht.
-Massgebend ist der Landesindex der Konsumentenpreise gemäss Bundesamt für Statistik. Ausgangspunkt ist der Indexstand per Inkrafttreten.
-
 1) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
 
 Bd. 14 S. 299).
@@ -532,8 +540,14 @@ Notariatsordnung
 
 295.110
 
-B. Honorar für Beurkundungen 1)
-§ 47 2)
+§ 46e 1)
+Der Regierungsrat kann alle frankenmässig festgesetzten Beträge ein- Anpassung an
+schliesslich der Fixbeträge durch Verordnung um rund 10 % erhöhen, die Teuerung
+sobald die Teuerung gegenüber der letzten Anpassung 10 % ausmacht.
+Massgebend ist der Landesindex der Konsumentenpreise gemäss Bundesamt für Statistik. Ausgangspunkt ist der Indexstand per Inkrafttreten.
+
+B. Honorar für Beurkundungen 2)
+§ 47 3)
 1
 Das Honorar für die Beurkundung von Verträgen zur Übertragung von Handänderung
 Grundstücken und für die Erstellung von Steigerungsprotokollen richtet von
@@ -555,7 +569,7 @@ plus 0,5 ‰ vom Mehrbetrag über Fr. 15 Mio.
 2
 Wird keine Vertragssumme genannt oder liegt diese wesentlich unter
 dem Wert der Sache, ist der massgebliche Wert gemäss § 8 Abs. 2 des
-Gesetzes über die Grundbuchabgaben vom 7. Mai 1980 3) zu berechnen.
+Gesetzes über die Grundbuchabgaben vom 7. Mai 1980 4) zu berechnen.
 3
 Bei der Begründung von Stockwerkeigentum sowie von selbstständigen
 und dauernden Baurechten berechnet sich das Honorar nach den vorstehenden Ansätzen. Dabei sind der Verkehrswert des Bodens und der
@@ -563,13 +577,34 @@ Errichtungswert des erstellten oder zu erstellenden Gebäudes massgebend.
 4
 Die Summen, von denen das Honorar berechnet wird, sind auf jeweils
 Fr. 1'000.– auf- oder abzurunden.
-§ 47a 4)
+§ 47a 5)
 1
 Das Honorar für die Beurkundung eines Vorvertrages richtet sich nach Vorvertrag,
 demjenigen für den Hauptvertrag. Wird dieser von der gleichen limitiertes
 Vorkaufsrecht,
-Urkundsperson beurkundet, so beträgt das Honorar für den Hauptvertrag Kaufs- und
+Kaufs- und
 Rückkaufsrecht
+1) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+2) Fassung gemäss Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+3) Fassung gemäss Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+4) SAR 725.100
+5) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+
+13
+
+295.110
+
+Notariatsordnung
+
+Urkundsperson beurkundet, so beträgt das Honorar für den Hauptvertrag
 die Hälfte.
 2
 Bei der Begründung oder Übertragung eines limitierten Vorkaufsrechts,
@@ -579,37 +614,18 @@ Vorkaufsrechts, Kaufs- oder Rückkaufsrechts im Zusammenhang mit
 einem Handänderungsvertrag, beträgt das Honorar die Hälfte der Ansätze
 von § 47.
 
-1) Fassung gemäss Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
-
-Bd. 14 S. 299).
-2) Fassung gemäss Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
-
-Bd. 14 S. 299).
-3) SAR 725.100
-4) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
-
-Bd. 14 S. 299).
-
-13
-
-295.110
-
 Pfandverträge
 
 Übrige sachenrechtliche
 Urkunden
 
-Eheverträge;
+Eheverträge;Vermögensverträge
+gemäss PartG;
 Verfügungen von
 Todes wegen;
-Inventar
-
-Gesellschaften
-
-Notariatsordnung
+Inventar 4)
 
 § 47b 1)
-1
 Das Honorar für die Beurkundung von Grundpfandverträgen und für die
 Errichtung oder Erhöhung von Eigentümer- und Inhaberschuldbriefen
 richtet sich nach der Pfandsumme und beträgt zwei Drittel der Ansätze
@@ -620,19 +636,48 @@ errichtet, berechnet sich das Honorar vom Gesamtbetrag der Pfandsummen.
 3
 Das Honorar für die Rangänderungsurkunden, Teilung und Umwandlung
 von Schuldbriefen und dergleichen bemisst sich nach dem Zeitaufwand.
+1
+
 § 47c 2)
 Das Honorar für übrige sachenrechtliche Urkunden wie Parzellierungen,
 die Begründung von Dienstbarkeiten, Grundlasten, An- und Vormerkungen, bemisst sich nach dem Zeitaufwand.
 § 47d 3)
 1
-Das Honorar für Eheverträge, letztwillige Verfügungen, Erbverträge und
-die Errichtung eines Inventars berechnet sich nach Zeitaufwand.
+Das Honorar für Eheverträge, Vermögensverträge gemäss Art. 25 PartG,
+letztwillige Verfügungen, Erbverträge und die Errichtung eines Inventars
+berechnet sich nach Zeitaufwand. 5)
+
+1) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+2) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+3) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+4) Fassung gemäss Ziffer 6 des Dekrets über die Anpassungen der kantonalen
+
+Dekrete an das Partnerschaftsgesetz vom 14. November 2006, in Kraft seit 1.
+Januar 2007 (AGS 2006 S. 250).
+5) Fassung gemäss Ziffer 6 des Dekrets über die Anpassungen der kantonalen
+Dekrete an das Partnerschaftsgesetz vom 14. November 2006, in Kraft seit 1.
+Januar 2007 (AGS 2006 S. 250).
+
+14
+
+Notariatsordnung
+
+295.110
+
 2
 Bei Grundstückübertragungen durch Ehevertrag gilt § 47 in Verbindung
 mit § 46b.
-§ 47e 4)
+
+§ 47e 1)
 1
-Das Honorar für die Beurkundung der Gründung einer Aktiengesellschaft oder Gesellschaft mit beschränkter Haftung richtet sich nach dem
+Das Honorar für die Beurkundung der Gründung einer Aktiengesell- Gesellschaften
+schaft oder Gesellschaft mit beschränkter Haftung richtet sich nach dem
 Gesellschaftskapital und beträgt:
 4‰
 von den ersten Fr. 200'000.–,
@@ -644,26 +689,6 @@ plus 0,5 ‰ vom Mehrbetrag über Fr. 2'000'000.–.
 2
 Bei Kapitalerhöhungen oder -herabsetzungen gelangen die gleichen
 Ansätze für den Betrag der Erhöhung oder Herabsetzung zur Anwendung.
-
-1) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
-
-Bd. 14 S. 299).
-2) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
-
-Bd. 14 S. 299).
-3) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
-
-Bd. 14 S. 299).
-4) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
-
-Bd. 14 S. 299).
-
-14
-
-Notariatsordnung
-
-295.110
-
 Bei Herabsetzungen mit gleichzeitiger Wiedererhöhung des Kapitals wird
 je die Hälfte nach den vorstehenden Ansätzen berechnet.
 3
@@ -671,27 +696,18 @@ Bei einer Fusion wird das Honorar nach den vorstehenden Ansätzen von
 der Differenz zwischen dem neuen und dem bisherigen Grundkapital
 berechnet. Findet keine Veränderung des Grundkapitals statt, berechnet
 sich das Honorar nach Zeitaufwand.
-§ 47f 1)
+§ 47f 2)
 Das Honorar für die Errichtung einer Stiftung berechnet sich nach Zeit- Stiftungen
 aufwand.
-§ 47g 2)
+§ 47g 3)
+1
 Das Honorar für die Abtretung eines Gesellschaftsanteils einer Gesell- Abtretung eines
 schaft mit beschränkter Haftung berechnet sich nach den Ansätzen von Gesellschaftsanteils einer
 § 47e. Massgebend ist das übertragene Kapital bzw. die Gegenleistung, GmbH
 wenn diese höher ist.
 2
 Wird nur die Verpflichtung beurkundet oder eine beurkundete Verpflichtung vollzogen, beträgt das Honorar die Hälfte.
-1
 
-§ 47h 3)
-Das Honorar für übrige gesellschaftsrechtliche Urkunden wie Statu- Übrige geselltenänderungen, Änderungen von Stiftungsurkunden, Feststellungen usw. schaftsrechtliche
-Urkunden
-berechnet sich nach Zeitaufwand.
-§ 47i 4)
-Das Honorar für einen Wechselprotest beträgt 1 ‰ der Wechselsumme, Wechselprotest
-mindestens Fr. 100.–.
-§ 47k 5)
-Bei der Errichtung eines Verpfründungsvertrages ist das Honorar vom VerpfründungsVermögenswert nach den Ansätzen von § 47 zu berechnen, wenn Grund- vertrag
 1) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
 
 Bd. 14 S. 299).
@@ -701,56 +717,43 @@ Bd. 14 S. 299).
 3) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
 
 Bd. 14 S. 299).
-4) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
-
-Bd. 14 S. 299).
-5) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
-
-Bd. 14 S. 299).
 
 15
 
 295.110
 
+Übrige gesellschaftsrechtliche
+Urkunden
+
+Wechselprotest
+
+Verpfründungsvertrag
+
 Notariatsordnung
 
-stücke übertragen werden. Bei Verpfründungen ohne Grundstückübertragungen bemisst sich das Honorar nach dem Zeitaufwand.
+§ 47h 1)
+Das Honorar für übrige gesellschaftsrechtliche Urkunden wie Statutenänderungen, Änderungen von Stiftungsurkunden, Feststellungen usw.
+berechnet sich nach Zeitaufwand.
+§ 47i 2)
+Das Honorar für einen Wechselprotest beträgt 1 ‰ der Wechselsumme,
+mindestens Fr. 100.–.
+§ 47k 3)
+Bei der Errichtung eines Verpfründungsvertrages ist das Honorar vom
+Vermögenswert nach den Ansätzen von § 47 zu berechnen, wenn Grundstücke übertragen werden. Bei Verpfründungen ohne Grundstückübertragungen bemisst sich das Honorar nach dem Zeitaufwand.
 
 Bürgschaft
 
-§ 47l 1)
+§ 47l 4)
 Bei der Beurkundung von Bürgschaften beträgt das Honorar 1 ‰ der
 Haftungssummen, mindestens Fr. 100.–.
 
 Andere
 Beurkundungen
 
-§ 47m 2)
+§ 47m 5)
 Bei der Beurkundung von beurkundungsbedürftigen Geschäften, für die
 keine besondere Tarifposition besteht, ist das Honorar nach Zeitaufwand
 zu berechnen.
-
-C. Honorar für Beglaubigungen 3)
-
-Unterschriften
-
-Kopien und
-Auszüge
-
-§ 47n 4)
-1
-Das Honorar für die Beglaubigung einer Unterschrift beträgt Fr. 20.–.
-2
-Bei gleichzeitiger Beglaubigung mehrerer Unterschriften auf dem gleichen Schriftstück beträgt das Honorar Fr. 20.– für die erste und Fr. 5.– für
-jede weitere Unterschrift.
-§ 47o 5)
-1
-Bei der Beglaubigung von Kopien (Abschriften, Fotokopien, Durchschlagskopien usw.) oder Auszügen (Buch-, Protokollauszügen usw.)
-beträgt das Honorar Fr. 10.– für die erste und Fr. 2.– für jede weitere
-Seite.
-2
-Bei der Beglaubigung von selbst verfassten Urkunden beträgt das
-Honorar Fr. 1.– pro Seite.
 
 1) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
 
@@ -758,7 +761,7 @@ Bd. 14 S. 299).
 2) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
 
 Bd. 14 S. 299).
-3) Fassung gemäss Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+3) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
 
 Bd. 14 S. 299).
 4) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
@@ -774,9 +777,27 @@ Notariatsordnung
 
 295.110
 
+C. Honorar für Beglaubigungen 1)
+§ 47n 2)
+1
+Unterschriften
+Das Honorar für die Beglaubigung einer Unterschrift beträgt Fr. 20.–.
+2
+Bei gleichzeitiger Beglaubigung mehrerer Unterschriften auf dem gleichen Schriftstück beträgt das Honorar Fr. 20.– für die erste und Fr. 5.– für
+jede weitere Unterschrift.
+§ 47o 3)
+1
+Bei der Beglaubigung von Kopien (Abschriften, Fotokopien, Durch- Kopien und
+schlagskopien usw.) oder Auszügen (Buch-, Protokollauszügen usw.) Auszüge
+beträgt das Honorar Fr. 10.– für die erste und Fr. 2.– für jede weitere
+Seite.
+2
+Bei der Beglaubigung von selbst verfassten Urkunden beträgt das
+Honorar Fr. 1.– pro Seite.
+
 D. Amtliche Festsetzung der Entschädigung der
-Urkundsperson 1)
-§ 48 2)
+Urkundsperson 4)
+§ 48 5)
 1
 Ist die Höhe der Entschädigung streitig, können die Urkundsperson oder Verfahren
 die Klientschaft die Notariatskommission um deren amtliche Festsetzung
@@ -785,11 +806,37 @@ ersuchen.
 Die Parteien können den Entscheid der Notariatskommission innert
 20 Tagen an den Regierungsrat weiterziehen, welcher endgültig entscheidet.
 3
-Im Übrigen richtet sich das Verfahren nach dem Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968 3).
-§ 48a 4)
-1
-Die Klientschaft hat das Gesuch um Festsetzung der Entschädigung Einleitung des
+Im Übrigen richtet sich das Verfahren nach dem Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968 6).
+
+1) Fassung gemäss Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+2) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+3) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+4) Fassung gemäss Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+5) Fassung gemäss Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+6) SAR 271.100
+
+17
+
+295.110
+
+Einleitung des
 Verfahrens
+
+Notariatsordnung
+
+§ 48a 1)
+1
+Die Klientschaft hat das Gesuch um Festsetzung der Entschädigung
 innert dreissig Tagen seit Erhalt der Rechnung einzureichen.
 Hat sie die Rechnung vorbehaltlos bezahlt, kann sie die amtliche Festsetzung nicht mehr verlangen.
 2
@@ -804,29 +851,15 @@ Die vor ihrem Erlass erteilten Notariatspatente und die auf Grund des
 § 160 des Einführungsgesetzes erteilten Patente für Beurkundung von
 Liegenschaftsverträgen werden den in dieser Verordnung vorgesehenen
 Patenten gleichgestellt.
-
-1) Fassung gemäss Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
-
-Bd. 14 S. 299).
-2) Fassung gemäss Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
-
-Bd. 14 S. 299).
-3) SAR 271.100
-4) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
-
-Bd. 14 S. 299).
-
-17
-
-295.110
-
-Notariatsordnung
-
 § 51
 Die vom Obergericht vor Inkrafttreten dieser Verordnung gewährten
 Zulassungen zur Notariatsprüfung bleiben anerkannt; jedoch findet die
 Durchführung der Prüfung nach den neuen Vorschriften statt.
 § 52
 Der Regierungsrat ist mit dem weiteren Vollzug der Verordnung beauftragt.
+
+1) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
 
 18
