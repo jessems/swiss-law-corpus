@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.510"
 title: "Loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/60922/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/60923/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11530"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur le statut de la fonction publique (LSt)
 
 Etat au
 er
-1 janvier 2006
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 3 mai 1995,
@@ -717,6 +717,7 @@ graves ne permettent plus la poursuite des rapports de service, l'autorité qui 
 a) principe
 
 nommé peut ordonner le renvoi d'un titulaire de fonction publique.
+
 2
 
 Aucun renvoi ne peut être prononcé de façon abusive au sens de l'article 336
@@ -820,7 +821,6 @@ prescription de l'action pénale n'est pas acquise.
 Il ne peut plus être fait état des faits qui ont motivé un blâme ou un
 déplacement après l'écoulement d'un laps de temps de cinq ans à compter du
 jour où ils ont été prononcés.
-
 12)
 13)
 
@@ -1236,6 +1236,15 @@ différer l'octroi du congé pour une durée d'une année au maximum.
 
 Au surplus, le Conseil d'Etat fixe les modalités du congé sabbatique par voie
 réglementaire.
+Temps consacré à
+l'allaitement
+
+Art. 75b19) 1Lorsque la mère allaite son enfant sur le lieu de son travail, le
+temps consacré à l'allaitement est réputé temps de travail.
+2
+
+Lorsque la mère quitte son lieu de travail pour allaiter son enfant, la moitié du
+temps consacré à l'allaitement est réputé temps de travail.
 Certificat de travail Art. 76
 
 1
@@ -1279,6 +1288,16 @@ l'amélioration du fonctionnement des services de l'Etat, de ses
 
 Le Conseil d'Etat règle l'organisation du service du personnel et fixe ses
 attributions.
+
+18)
+19)
+
+16
+
+Introduit par L du 27 septembre 2005 (FO 2005 N° 79) avec effet au 1er janvier 2006
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+
+152.510
 Consultation des
 employeurs et des
 associations du
@@ -1290,14 +1309,6 @@ a) sur toute question de portée générale concernant le personnel, ses
 conditions de travail et de traitement ainsi que sur les questions de principe
 relatives à l'application de la présente loi ou de ses dispositions d'exécution;
 b) sur tout projet de dispositions d'exécution générales de la présente loi.
-
-18)
-
-16
-
-Introduit par L du 27 septembre 2005 (FO 2005 N° 79) avec effet au 1er janvier 2006
-
-152.510
 2
 
 La consultation des associations du personnel s'effectue au sein d'une
@@ -1334,7 +1345,7 @@ subordonnée ou par un chef de service concernant la situation d'un titulaire de
 fonction publique peut faire l'objet d'un recours au département compétent,
 puis au Tribunal administratif conformément à la loi sur la procédure et la
 juridiction administratives, du 27 juin 1979, et à la loi sur l'organisation du
-Conseil d'Etat et de l'administration cantonale, du 22 mars 198319).
+Conseil d'Etat et de l'administration cantonale, du 22 mars 198320).
 2
 
 En dérogation à l'alinéa précédent, les décisions concernant la marche du
@@ -1348,9 +1359,18 @@ provisoire (art. 51) peuvent faire l'objet d'un recours au Tribunal administrati
 Procédure
 
 Art. 83 Sous réserve des dispositions particulières de la présente loi, la loi
-sur la procédure et la juridiction administratives, du 27 juin 197920), est
+sur la procédure et la juridiction administratives, du 27 juin 197921), est
 applicable.
 
+20)
+21)
+
+RSN 152.100
+RSN 152.130
+
+17
+
+152.510
 TITRE IV
 Dispositions transitoires et finales
 Anciens rapports
@@ -1367,16 +1387,6 @@ l'ancien droit.
 
 La situation du personnel auxiliaire engagé sous l'empire de l'ancien droit est
 réglée par le Conseil d'Etat.
-
-19)
-20)
-
-RSN 152.100
-RSN 152.130
-
-17
-
-152.510
 Plafonnement de
 l'allocation de
 renchérissement
@@ -1405,7 +1415,7 @@ retraite:
 professions
 pénibles
 
-Art. 8721) Le supplément temporaire prévu à l'article 67, alinéa 1, in fine, est à
+Art. 8722) Le supplément temporaire prévu à l'article 67, alinéa 1, in fine, est à
 la charge de la Caisse de pensions de l'Etat jusqu'au 31 décembre 2006
 conformément à l'article 118 de la loi sur la Caisse de pensions de l'Etat de
 Neuchâtel.
@@ -1414,16 +1424,16 @@ Dispositions
 modifiées
 
 Art. 88 Les articles 28, alinéa 2, et 31, lettre d, de la loi sur la procédure et la
-juridiction administratives, du 27 juin 197922), sont abrogés et remplacés par
+juridiction administratives, du 27 juin 197923), sont abrogés et remplacés par
 les dispositions suivantes:
-Art. 2823)
-Art. 3124)
+Art. 2824)
+Art. 3125)
 
 Abrogation du droit Art. 89
 antérieur
 
 La loi concernant le statut général du personnel relevant du budget de
-l'Etat, du 4 février 198125), est abrogée.
+l'Etat, du 4 février 198126), est abrogée.
 
 Référendum
 
@@ -1438,6 +1448,21 @@ l'exécution de la présente loi.
 
 Il fixe la date de son entrée en vigueur.
 
+22)
+
+Teneur selon L du 7 décembre 2005 (FO 2005 N° 96)
+RSN 152.130
+24)
+Texte inséré dans ladite loi
+25)
+Texte inséré dans ladite loi
+26)
+RLN VII 984
+23)
+
+18
+
+152.510
 Loi promulguée par le Conseil d'Etat le 18 décembre 1995.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1996, sous réserve des
 articles 34, 40, 52 à 55, 67 et 87.
@@ -1447,53 +1472,41 @@ articles 27, 49 à 68a, 75 à 78, 104b et 104f, alinéa 2.
 Par arrêté du 18 décembre 1996, le Conseil d'Etat a fixé au 1er janvier 1997
 l'entrée en vigueur des articles 34, 40, 52 à 55, 67 et 87 (FO 1996 N° 97).
 
-21)
-
-Teneur selon L du 7 décembre 2005 (FO 2005 N° 96)
-RSN 152.130
-23)
-Texte inséré dans ladite loi
-24)
-Texte inséré dans ladite loi
-25)
-RLN VII 984
-22)
-
-18
+19
 
 152.510
 Tableau des traitements versés par l'Etat
-aux titulaires de fonctions publiques26)
+aux titulaires de fonctions publiques27)
 (art. 53 de la loi sur le statut de la fonction publique)
 
 Traitements annuels de base au 1er janvier 2001
 (en francs, indice des prix à la consommation de référence 101,1, de
 novembre 2000, selon base 100 de mai 2000).
 1. Conseillère ou conseiller d'Etat ........................
-
-214.680.–
-
 2. Magistrates ou magistrats de l'ordre judiciaire
 – membre du Tribunal cantonal ..........................
 – procureur général ............................................
 – substitut du procureur général .........................
+– présidente ou président d'un tribunal de district
+.........................................................................
+– présidente ou président du tribunal fiscal28) .....
+– juge d'instruction .............................................
+– présidente ou président des autorités
+régionales de conciliation ................................
+3. Fonctionnaires ...............................................
+4. Membres d'une direction d'école .....................
+5. Personnel enseignant ......................................
+– professeur à l'Université
+6. Supplément extraordinaire ..............................
 
+214.680.–
 170.980.–
 170.980.–
 164.650.–
 Minimum
+143.020.–
 
 Maximum
-
-– présidente ou président d'un tribunal de district
-.........................................................................
-– présidente ou président du tribunal fiscal27) .....
-– juge d'instruction .............................................
-– présidente ou président des autorités
-régionales de conciliation ................................
-
-143.020.–
-
 158.560.–
 
 143.020.–
@@ -1506,32 +1519,10 @@ régionales de conciliation ................................
 
 158.560.–
 
-3. Fonctionnaires ...............................................
-
-44.780.–
-
-170.980.–
-
-4. Membres d'une direction d'école .....................
-
-102.590.–
-
-158.560.–
-
-5. Personnel enseignant ......................................
-
-54.100.–
-
-122.820.–
-
-– professeur à l'Université ..................................
-
-130.580.–
-
-170.980.–
-
-6. Supplément extraordinaire ..............................
-
+44.780.– 170.980.–
+102.590.– 158.560.–
+54.100.– 122.820.–
+130.580.– 170.980.–
 jusqu'à 31.100.–
 
 7. Les traitements annuels de base au 1er janvier 2001, tels qu'ils sont
@@ -1541,19 +1532,29 @@ des traitements versés dès le 1er janvier 2002.
 définis ci-devant, sont augmentés de 3% hors indexation pour le calcul
 des traitements versés dès le 1er janvier 2003.
 9. Les traitements annuels de base au 1er janvier 2001, tels qu'ils sont
+définis ci-devant, sont augmentés de 3,33% hors indexation pour le
+calcul des traitements versés dès le 1er janvier 200729).
+10.Les traitements annuels de base au 1er janvier 2001, tels qu'ils sont
+définis ci-devant, sont augmentés de 3,66% hors indexation pour le
+calcul des traitements versés dès le 1er janvier 200830).
+11.Les traitements annuels de base au 1er janvier 2001, tels qu'ils sont
 définis ci-devant, sont augmentés de 4% hors indexation pour le calcul
-des traitements versés dès le 1er janvier 200728).
+des traitements versés dès le 1er janvier 200931).
 
-26)
+27)
 
 Teneur selon L du 19 novembre 2001 (FO 2001 N° 90)
 Introduit par L du 3 octobre 2000 (FO 2000 N° 77)
+29)
+Teneur selon L du 2 décembre 2003 (FO 2003 N° 95), L du 7 décembre 2005 (FO 2005 N°
+96) et L du 5 décembre 2006 (FO 2006 N° 95)
+30)
+Introduit par L du 5 décembre 2006 (FO 2006 N° 95)
+31)
+Introduit par L du 5 décembre 2006 (FO 2006 N° 95)
 28)
-Teneur selon L du 2 décembre 2003 (FO 2003 N° 95) et L du 7 décembre 2005 (FO 2005 N°
-96)
-27)
 
-19
+20
 
 152.510
 Loi sur le statut de la fonction publique
@@ -1625,6 +1626,12 @@ Autres dispositions ............................................................
 
 CHAPITRE 3
 
+9
+10
+11
+12
+13
+14
 15
 16
 17
@@ -1653,17 +1660,10 @@ Cessation des rapports de service
 Causes .................................................................................................
 Mise à la retraite
 a) en général ........................................................................................
-20
-
-9
-10
-11
-12
-13
-14
 
 37
 38
+21
 
 152.510
 b) directeurs et membres du personnel enseignant et administratif
@@ -1698,13 +1698,28 @@ Autres dispositions ............................................................
 
 Section 2
 
-60
-61
-
 62
 63
 64
 65
+66
+67
+68
+69
+
+Autres droits
+
+Vacances
+a) en général ........................................................................................
+b) pour les membres de direction et du personnel enseignant des
+établissements d'enseignement public ............................................
+Congés
+a) de courte durée ................................................................................
+b) de longue durée ...............................................................................
+22
+
+60
+61
 
 Pension de retraite
 
@@ -1766,39 +1781,23 @@ Section 3
 43
 44
 
-66
-67
-68
-69
-
-Autres droits
-
-Vacances
-a) en général ........................................................................................
-b) pour les membres de direction et du personnel enseignant des
-établissements d'enseignement public ............................................
-Congés
-a) de courte durée ................................................................................
-b) de longue durée ...............................................................................
-
 70
 71
 72
 73
-21
 
 152.510
 c) de maternité .....................................................................................
 d) d'adoption .........................................................................................
 e) sabbatique pour les membres de la direction et du personnel
 enseignant des établissements d'enseignement publics .................
+Temps consacré à l'allaitement ............................................................
 Certificat de travail ................................................................................
 
 TITRE III
 
-22
-
 75a
+75b
 76
 
 Application de la loi
@@ -1850,3 +1849,5 @@ fonctions publiques
 
 Page
 24
+
+23
