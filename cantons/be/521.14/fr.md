@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "521.14"
 title: "Verordnung über die Einsatzkostenversicherung der Gemeinden bei Katastrophen und in Notlagen"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/111777/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/111786/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20771"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 17 mars 1999
 
 Ordonnance
-concernant l'assurance pour les frais d'intervention des communes
-dans les situations extraordinaires (Ordonnance concernant les frais
-d'intervention, OFInt)
+concernant l’assurance des communes pour les frais d’intervention
+en cas de catastrophe ou en situation d’urgence (Ordonnance sur les
+frais d’intervention, OFInt) [Teneur du 18. 10. 2006]
 Le Conseil-exécutif du canton de Berne,
 vu les articles 73 et 78 de la loi cantonale sur la protection de la population et sur la protection civile
 (LCPPCi) [RSB 521.1], [Préambule selon teneur du 27. 10. 2004]
@@ -177,7 +177,9 @@ Contribution
 1 Chaque commune verse des contributions à l’assurance pour les frais d’intervention, sous forme de
 
 montants forfaitaires fixes selon tableau en annexe. [Teneur du 27. 10. 2004]
-2 Les contributions forfaitaires sont de 250 francs au moins et de 25 000 francs au plus.
+2 Les contributions forfaitaires sont de 375 francs au moins et de 50 000 francs au plus. [Teneur du 18. 10.
+
+2006]
 3 Sous réserve de l'article 5, chaque commune s'acquitte de ses contributions forfaitaires annuelles, dès
 
 l'an 2000. Cette obligation est toutefois limitée au versement d'une contribution forfaitaire double par
@@ -189,22 +191,25 @@ année civile. [Teneur du 27. 10. 2004]
 6 L'AIB fait au besoin une avance sur les prestations d'assurance dues. Elle perçoit un intérêt dont le taux
 
 est égal à celui de la Banque cantonale bernoise (BCBE) pour les prêts aux communes.
-Art. 15
+Art. 15 [Teneur du 18. 10. 2006]
 Limitation des prestations
-1 L'assurance verse, au maximum, deux millions de francs par sinistre et quatre millions par an.
-2 Les prestations d'assurance doivent être réduites en proportion pour chaque commune touchée lorsque,
+1 L’assurance verse, au maximum, six millions de francs par année civile.
+2 Les prestations d’assurance doivent être réduites en proportion pour chaque commune touchée lorsque
 
-dans le cadre d'un sinistre reconnu, les limites prévues par le 1er alinéa sont dépassées.
-Art. 16
+les limites prévues par l’alinéa 1 sont dépassées.
+3 Le conseil de fondation peut verser des acomptes.
+
+Art. 16 [Teneur du 18. 10. 2006]
 Franchise
-La commune touchée prend à sa charge une franchise équivalant, par sinistre, à dix fois sa contribution
-forfaitaire simple, mais d'au moins 5000 francs.
+La commune touchée prend à sa charge une franchise équivalant, par sinistre, à sept fois sa contribution
+forfaitaire simple, mais d’au moins 5000 francs.
 VI. Protection juridique
 Art. 17
 Recours
 1 La commune concernée peut recourir contre les décisions du conseil de fondation dans un délai de 30
 
 jours.
+
 2 L'instance de recours est constituée par une commission de recours composée de trois membres et
 
 nommée par le Conseil-exécutif.
@@ -225,106 +230,118 @@ Berne, 17 mars 1999
 Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
-Annexe
+Annexe [Teneur du 18. 10. 2006]
 Financement (art. 14)
-Chaque commune verse des contributions à l'assurance pour les frais d'intervention, sous forme de
+Chaque commune verse des contributions à l’assurance pour les frais d’intervention, sous forme de
 montants forfaitaires fixes, selon le tableau ci-dessous:
 Habitants
 
 Contribution forfaitaire
-simple fr.
+simple CHF
 
 Habitants
 
 Contribution forfaitaire
-simple fr.
+simple CHF
 
 < 100
 
-250.–
-
-3 001–3 500
-
-6 000.–
-
-101–200
-
-500.–
+375.–
 
 3 501–4 000
 
-7 000.–
+10 500.–
 
-201–250
+101–250
 
-500.–
+750.–
 
 4 001–5 000
 
-8 000.–
+12 000.–
 
 251–300
 
-600.–
+900.–
 
 5 001–6 000
 
-10 000.–
+15 000.–
 
 301–400
 
-800.–
+1 200.–
 
 6 001–7 500
 
-12 000.–
+18 000.–
 
 401–500
 
-1 000.–
+1 500.–
 
 7 501–8 000
 
-15 000.–
+22 500.–
 
 501–750
 
-1 200.–
+1 800.–
 
 8 001–10 000
 
-16 000.–
+24 000.–
 
 751–1 000
 
-1 500.–
+2 250.–
 
 10 001–15 000
 
-20 000.–
+30 000.–
 
-1 001–1 500 2 000.–
+1 001–1 500
+
+3 000.–
 
 15 001–20 000
 
-22 000.–
+33 000.–
 
-1 501–2 000 3 000.–
+1 501–2 000
 
-30 000–50 000
+4 500.–
 
-24 000.–
+20 001–50 000
 
-2 001–2 500 4 000.–
+36 000.–
 
-> 50 001
+2 001–2 500
 
-25 000.–
+6 000.–
 
-2 501–3 000 5 000.–
+50 001–100 000
+
+37 500.–
+
+2 501–3 000
+
+7 500.–
+
+> 100 001
+
+50 000.–
+
+3 001–3 500
+
+9 000.–
+
 Appendice
 17.3.1999 O
 ROB 99–29; en vigueur dès le 1. 4. 1999
-Modification
+Modifications
 27.10.2004 O
 ROB 04–91 (art. 60); O sur la protection de la population (OPP); en vigueur dès le 1. 1. 2005
+18.10.2006 O
+
+ROB 06–108; en vigueur dès le 1. 1. 2007
