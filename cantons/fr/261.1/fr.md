@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "261.1"
 title: "Gesetz über das Notariat"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/24418/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/24419/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5474"
 format: "pdf"
 ---
@@ -84,15 +84,15 @@ l’Etat ;
 e) avec l’exercice d’une activité professionnelle permanente en la forme
 commerciale, notamment celle de courtier en immeubles ou de
 tenancier d’établissement public ; il y a également incompatibilité avec
-
+l’exercice par son conjoint ou par son partenaire enregistré des
 2
 
 Notariat – L
 
 261.1
 
-l’exercice par son conjoint des professions de courtier en immeubles et
-de tenancier d’établissement public.
+professions de courtier en immeubles et de tenancier d’établissement
+public.
 2 Le Conseil d’Etat peut autoriser des exceptions en faveur d’agents de
 banques et de magistrats ou fonctionnaires communaux.
 3 Les incompatibilités prévues par d’autres lois sont réservées.
@@ -159,8 +159,11 @@ Délivrance d’une nouvelle patente
 1 Une nouvelle patente peut être délivrée lorsque les conditions d’octroi
 
 sont de nouveau réunies.
-2 Toutefois, en cas de retrait en application de l’article 13 al. 2, une
+Toutefois, en cas de retrait en application de l’article 13 al. 2, une
 nouvelle patente ne peut être délivrée qu’après cinq ans.
+
+2
+
 Art. 15
 Publication
 Toutes décisions relatives à la patente sont publiées dans la Feuille
@@ -231,8 +234,9 @@ comme partie, représentant ou autorisant ou qui contiendrait une
 disposition en sa faveur.
 2 Il ne peut, de même, recevoir aucun acte dans lequel interviennent en
 qualité de partie :
-a) ses descendants, ascendants, frères et sœurs, leurs conjoints ainsi que
-son conjoint ;
+a) ses descendants, ascendants, frères et sœurs, leurs conjoints ou
+partenaires enregistrés ainsi que son conjoint ou son partenaire
+enregistré ;
 b) son employeur, employé ou stagiaire ;
 c) une société en nom collectif ou une société en commandite dont il est
 associé ou dont un associé est avec lui dans un des rapports de parenté
@@ -261,7 +265,6 @@ l’acte est l’exécution.
 3 Le notaire qui n’est qu’actionnaire d’une société anonyme ou d’une
 société en commandite par actions, associé non gérant d’une société à
 responsabilité limitée ou d’une société coopérative peut recevoir les actes
-
 6
 
 Notariat – L
@@ -334,6 +337,7 @@ consentir à des commissions sous une quelconque forme. Dans des cas
 exceptionnels, des réductions peuvent toutefois être autorisées par la
 Direction pour les émoluments et par la Chambre des notaires pour les
 honoraires. La décision de la Chambre des notaires est définitive.
+
 Art. 30
 2. Paiement des émoluments
 1 Les parties répondent solidairement du paiement des émoluments et
@@ -507,13 +511,15 @@ Art. 43
 1 Le notaire concerné a le droit d’être entendu avant le prononcé d’une
 
 sanction.
-2 Le prononcé est motivé. Il est communiqué aux intéressés et, le cas
+Le prononcé est motivé. Il est communiqué aux intéressés et, le cas
 échéant, à la Direction et à la Chambre des notaires.
 3 Le prononcé peut être publié dans la Feuille officielle lorsque le notaire
 ne respecte pas la décision de suspension ou que la réputation de la
 profession l’exige.
 4 L’émolument dû pour les frais de procédure est fixé dans les limites de
 50 à 3000 francs.
+2
+
 Art. 44
 Prescription
 1 L’action disciplinaire se prescrit par cinq ans dès l’infraction, à moins
@@ -698,10 +704,12 @@ Notariat – L
 2 Le représentant doit produire une procuration.
 
 3 La personne qui a besoin d’une autorisation pour passer un acte doit la
+
 produire au notaire, à moins que l’autorisant ne signe l’acte.
-4 Le notaire ne peut accepter la procuration ou l’autorisation d’une
+Le notaire ne peut accepter la procuration ou l’autorisation d’une
 personne dont la signature n’est pas légalisée, à moins que les comparants
 à l’acte n’en reconnaissent l’authenticité.
+4
 
 Art. 57
 
@@ -715,11 +723,11 @@ dispositions contraires du droit fédéral sont réservées (CCS 501, 502 et
 Art. 58
 2. Capacité
 Ne peuvent être témoins :
-1. les personnes qui n’ont pas l’exercice des droits civils ;
-2. ...
-3. celles qui ne savent ni lire ni écrire ;
-4. les descendants, ascendants, frères et sœurs des parties, leurs conjoints
-et les conjoints des parties.
+a) les personnes qui n’ont pas l’exercice des droits civils ;
+b) celles qui ne savent ni lire ni écrire ;
+c) les descendants, ascendants, frères et sœurs des parties, ainsi que leurs
+conjoints ou partenaires enregistrés, et les conjoints ou partenaires
+enregistrés des parties.
 Art. 59
 Auxiliaires
 1 La minute est écrite par le notaire ou par un tiers.
@@ -733,6 +741,7 @@ Lecture de l’acte
 
 1 Le notaire doit lire personnellement l’acte aux parties.
 2 L’acte peut aussi être lu par les parties, hormis le cas où l’une d’elles ne
+
 peut signer. Le notaire doit alors assister à la lecture et s’assurer qu’elle a
 été complète.
 
@@ -745,10 +754,12 @@ Notariat – L
 3 Aussitôt la lecture terminée, les parties déclarent au notaire que l’acte
 
 contient l’expression de leur volonté.
-4 Immédiatement après cette déclaration, les parties, cas échéant les
+Immédiatement après cette déclaration, les parties, cas échéant les
 témoins, et le notaire signent l’acte.
 5 Si les parties ont lu l’acte, elles doivent en outre déclarer par une note
 manuscrite l’avoir lu.
+4
+
 Art. 61
 Comparant d’une autre langue ou infirme
 1 Lorsqu’une partie ne comprend pas la langue de l’acte, la traduction lui
@@ -833,19 +844,19 @@ Ouverture des testaments et des pactes successoraux
 1 Les testaments sont ouverts selon la procédure prévue aux articles 168 à
 
 172 de la loi d’application du code civil suisse.
-2 Sont également ouvertes selon la même procédure les dispositions
+Sont également ouvertes selon la même procédure les dispositions
 testamentaires des pactes successoraux ainsi que leurs autres dispositions
 qui entrent en force au décès du disposant et qui concernent sa succession.
+
+2
+
 Art. 68
 Enchères publiques
 Les enchères publiques sont régies par les articles 351 à 359 de la loi
 d’application du code civil.
 Art. 69
-
 Inventaire
-
 1 Lorsque, de par la loi ou la volonté des parties, il y a lieu d’estimer des
-
 objets à inventorier, le notaire fait appel en règle générale à un expert.
 2 Le notaire indique le lieu de l’inventaire et la date à laquelle il a été
 dressé. L’article 62 al. 2 n’est pas applicable.
@@ -907,8 +918,10 @@ Art. 74
 
 la garde de la minute.
 2 La délivrance de toute expédition, le nom de son destinataire et la date de
+
 sa remise doivent être transcrits sur la minute.
 3 Les parties à l’acte et tout intéressé ont droit à une expédition ; d’autres
+
 exemplaires peuvent également leur être remis. Cependant, si l’acte
 consiste essentiellement en un titre de créance, l’expédition ne peut être
 délivrée qu’au créancier ; une nouvelle expédition ne pourra être établie et
@@ -948,8 +961,8 @@ Dispositions pénale, finales et transitoires
 Art. 76bis Disposition pénale
 1 Celui qui, sans être au bénéfice d’une patente, exerce des fonctions qui
 relèvent de la compétence du notaire ou celui qui s’arroge le titre de
-notaire sans qu’il lui ait été attribué par une autorité compétente, est puni
-d’arrêts ou d’amende.
+notaire sans qu’il lui ait été attribué par une autorité compétente est puni de
+l’amende.
 2 Le jugement peut être publié.
 Art. 77
 Abrogation
