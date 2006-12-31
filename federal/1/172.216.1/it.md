@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/344"
 title: "Ordinanza del 14 giugno 1999 sull'organizzazione del Dipartimento federale dell'economia, della formazione e della ricerca (Org-DEFR)"
 short: "Org-DEFR"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-344-20060401-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-344-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ dell’economia
 172.216.1
 
 (Org–DFE)
-del 14 giugno 1999 (Stato 4 aprile 2006)
+del 14 giugno 1999 (Stato 14 novembre 2006)
 
 Il Consiglio federale svizzero,
-visti gli articoli 43 capoverso 2 e 55 della legge 21 marzo 1997 sull’organizzazione
-del Governo e dell’Amministrazione1 (LOGA);
+visti gli articoli 43 capoverso 2 e 55 della legge 21 marzo 19971 sull’organizzazione
+del Governo e dell’Amministrazione (LOGA);
 visto l’articolo 28 dell’ordinanza del 25 novembre 19982 sull’organizzazione del
 Governo e dell’Amministrazione (OLOGA),
 ordina:
@@ -146,12 +146,12 @@ Art. 5
 
 Segretariato di Stato dell’economia
 
-1 Il Segretariato di Stato dell’economia (Seco) è il centro di competenza della Con-
+1 Il Segretariato di Stato dell’economia (SECO) è il centro di competenza della Con-
 
 federazione per tutte le principali questioni inerenti alla politica economica, in particolare la politica del mercato del lavoro, la politica economica esterna e, in comune
 con la Direzione dello sviluppo e della cooperazione (DSC) del Dipartimento federale degli affari esteri (DFAE), la politica di sviluppo e la cooperazione con i Paesi
 orientali.
-2 Il Seco persegue in particolare i seguenti obiettivi:
+2 Il SECO persegue in particolare i seguenti obiettivi:
 
 a.
 
@@ -190,6 +190,8 @@ h.
 
 partecipare all’elaborazione di condizioni quadro nel campo della legislazione sul lavoro e alla protezione sociale dei lavoratori;
 
+k.3 gestire il servizio d’accreditamento svizzero (SAS) che accredita in Svizzera
+gli organismi privati e pubblici di prova e di valutazione della conformità secondo le prescrizioni internazionali riconosciute.
 i.
 
 promuovere l’inserimento o il reinserimento nel processo lavorativo delle
@@ -197,20 +199,15 @@ persone alla ricerca di un impiego e garantire ai disoccupati un reddito sostitu
 
 j.
 
-favorire le relazioni fra le parti sociali;
+favorire le relazioni fra le parti sociali.
 
-k.3
-
-gestire il servizio d’accreditamento svizzero (SAS) che accredita in Svizzera
-gli organismi privati e pubblici di prova e di valutazione della conformità secondo le prescrizioni internazionali riconosciute.
-
-3 I compiti e le competenze del Seco nell’ambito della cooperazione allo sviluppo e
+3 I compiti e le competenze del SECO nell’ambito della cooperazione allo sviluppo e
 
 con i Paesi dell’Est sono disciplinati da atti legislativi particolari4.
 3
 4
 
-Introdotta dal n. III 3 dell'O del 10 mar. 2006 (RU 2006 1089).
+Introdotta dal n. III 3 dell’O del 10 mar. 2006 (RU 2006 1089).
 O del 12 dic. 1977 su la cooperazione allo sviluppo e l’aiuto umanitario internazionali
 (RS 974.01).
 O del 6 mag. 1992 concernente i provvedimenti di rafforzamento della cooperazione con
@@ -224,9 +221,11 @@ globale nei Paesi in sviluppo (RS 172.018).
 
 Cancelleria federale e Dipartimenti federali
 
-4 Il Seco è competente per la legislazione in materia di politica economica; sono fatti
-salvi i compiti di politica del mercato del lavoro del Dipartimento federale di giustizia e polizia (DFGP) in materia di stranieri e di rifugiati nonché la legislazione relativa al diritto privato.
+4 Il SECO è competente per la legislazione in materia di politica economica; sono
 
+fatti salvi i compiti di politica del mercato del lavoro del Dipartimento federale di
+giustizia e polizia (DFGP) in materia di stranieri e di rifugiati nonché la legislazione
+relativa al diritto privato.
 Art. 6
 
 Ufficio federale della formazione professionale e della tecnologia
@@ -259,31 +258,27 @@ nuove conoscenze a prodotti e a processi innovativi.
 
 centro di competenza per il promovimento dell’innovazione, nonché per il trasferimento delle conoscenze e delle tecnologie. L’organizzazione e i compiti della CTI
 sono disciplinati da atti legislativi particolari5.
-4 L’UFFT dirige l’Istituto pedagogico svizzero di formazione professionale (ISPFP).
-
-Esso è il centro di competenza della Confederazione nel campo della formazione e
-del perfezionamento degli insegnanti nell’ambito della formazione professionale.
-L’organizzazione e i compiti dell’ISPFP sono disciplinati da atti legislativi particolari6.
+4 Il Dipartimento può affidare all’UFFT dei compiti in relazione con l’Istituto universitario federale per la formazione professionale (IUFFP) che sono di competenza
+dipartimentale.6
 5 Nell’ambito politico della formazione, della ricerca e della tecnologia, l’UFFT e la
 
 Segreteria di Stato7 del DFI assumono in comune la responsabilità della pianificazione strategica delle prestazioni e delle risorse. L’UFFT assume la responsabilità
 primaria della politica federale nei campi della formazione professionale, delle
 scuole universitarie professionali e della tecnologia, inclusi i compiti di politica
 tecnologica a livello internazionale.
+
 5
 6
-
 7
 
 4
 
 O del 17 dic. 1982 concernente i sussidi per il promovimento della tecnologia e
 dell’innovazione (RS 823.312).
-Art. 48 della L del 13 dic. 2002 sulla formazione professionale (RS 412.10);
-O del 7 set. 1983 concernente l’Istituto pedagogico svizzero di formazione professionale
-(RS 412.104.7).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell'art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Nuovo testo giusta il n. 1 dell’all. all’O del 14 set. 2005 sull’IUFFP, in vigore dal
+1° gen. 2007 (RS 412.106.1).
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
+17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 Organizzazione del Dipartimento federale dell’economia
 
@@ -317,7 +312,8 @@ sono disciplinati da atti legislativi particolari8.
 4 L’Istituto federale di allevamento equino di Avenches (Istituto di allevamento
 
 equino) è subordinato all’UFAG. Esso è il centro di competenza della Confederazione per il sostegno di un allevamento equino di carattere contadino, competitivo e
-conforme al principio dello sviluppo sostenibile. L’organizzazione e i compiti dell’Istituto di allevamento equino sono disciplinati da atti legislativi particolari9.
+conforme al principio dello sviluppo sostenibile. L’organizzazione e i compiti
+dell’Istituto di allevamento equino sono disciplinati da atti legislativi particolari9.
 5 L’UFAG gestisce la segreteria del Comitato nazionale dell’Organizzazione delle
 
 Nazioni Unite per l’Alimentazione e l’Agricoltura (Comitato FAO).
@@ -339,7 +335,7 @@ seguenti obiettivi:
 9
 10
 
-Art. 114 e 115 della L del 29 apr. 1998 sull’agricoltura (RS 910.1); O del 26 nov. 2003
+Art. 114 e 115 della L del 29 apr. 1998 sull’agricoltura (RS 910.1); O del 9 giu. 2006
 concernente la ricerca agronomica (RS 915.7)
 Art. 147 della L del 29 apr. 1998 sull’agricoltura (RS 910.1); art. 14 dell’O del
 7 dic. 1998 concernente l’allevamento di animali (RS 916.310).
@@ -357,7 +353,9 @@ garantire che gli animali siano esenti da epizoozie trasmissibili ad altri anima
 
 b.
 
-vigilare sulla protezione degli animali contro i dolori, le sofferenze o le lesioni e sull’utilizzazione sostenibile degli animali che vivono allo stato selvatico;
+vigilare sulla protezione degli animali contro i dolori, le sofferenze o le
+lesioni e sull’utilizzazione sostenibile degli animali che vivono allo stato
+selvatico;
 
 c.
 
@@ -432,15 +430,18 @@ e adempie i compiti connessi con la legislazione sulle pigioni.
 
 a.
 
-aiutare i gruppi sfavoriti della popolazione a procurarsi un alloggio, promuovere la costruzione di abitazioni di pubblica utilità, il mantenimento della sostanza abitativa esistente e la proprietà di abitazioni;
+aiutare i gruppi sfavoriti della popolazione a procurarsi un alloggio, promuovere la costruzione di abitazioni di pubblica utilità, il mantenimento
+della sostanza abitativa esistente e la proprietà di abitazioni;
 
 b.
 
-migliorare le condizioni di alloggio nelle regioni e nelle zone abitative confrontate con particolari problemi di approvvigionamento;
+migliorare le condizioni di alloggio nelle regioni e nelle zone abitative
+confrontate con particolari problemi di approvvigionamento;
 
 c.
 
-impedire pretese abusive derivanti dai rapporti di locazione e vigilare sull’equilibrio degli interessi divergenti dei locatori e dei conduttori;
+impedire pretese abusive derivanti dai rapporti di locazione e vigilare
+sull’equilibrio degli interessi divergenti dei locatori e dei conduttori;
 
 d.
 
@@ -506,7 +507,7 @@ del DFAE.
 2 Esso è direttamente subordinato al Segretario di Stato del DFAE e al Segretario di
 
 Stato del dipartimento e costituisce il servizio per l’Unione europea (Servizio UE)
-della Direzione politica del DFAE e del Seco.
+della Direzione politica del DFAE e del SECO.
 3 Esso assume in particolare i seguenti compiti:
 
 a.
@@ -613,23 +614,26 @@ giudiziaria).18
 
 ticolari19.
 
-Capitolo 4: Disposizioni finali
-Art. 16
-
-Regolamento d’organizzazione
-
-Il dipartimento emana un regolamento d’organizzazione ai sensi dell’articolo 29
-OLOGA.
-
 16
 17
+
 18
 19
 
 LF del 6 ott. 1995 sul mercato interno (RS 943.02).
 LF del 6 ott. 1995 sui cartelli (RS 251).
-RS 173.110
-Introdotto dal n. I dell'O del 10 mar. 2006 (RU 2006 1067).
+[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
+1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31
+n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1,
+1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33 let.
+a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n.
+3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n.
+6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000
+273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029
+art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n.
+7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685
+all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale federale (RS 173.110).
+Introdotto dal n. I dell’O del 10 mar. 2006 (RU 2006 1067).
 LF del 6 ott. 1995 sul mercato interno (RS 943.02).
 LF del 6 ott. 1995 sui cartelli (RS 251).
 LF del 21 dic. 1948 sulla navigazione aerea (RS 748.0).
@@ -637,9 +641,35 @@ LF del 21 dic. 1948 sulla navigazione aerea (RS 748.0).
 9
 
 172.216.1
-Art. 17
+Art. 15a20
 
 Cancelleria federale e Dipartimenti federali
+
+Istituto universitario federale per la formazione professionale
+
+1 L’IUFFP è il centro di competenze della Confederazione per l’insegnamento e la
+
+ricerca nei campi della pedagogia per la formazione professionale, della formazione
+professionale e dello sviluppo professionale.
+2 L’organizzazione
+
+e i compiti dell’Istituto universitario sono disciplinati
+nell’ordinanza IUFFP del 14 settembre 200521.
+
+Art. 15b22
+
+Assicurazione svizzera contro i rischi delle esportazioni
+
+L’organizzazione e i compiti dell’Assicurazione svizzera contro i rischi delle esportazioni (ASRE) sono definiti dalla legge federale del 16 dicembre 200523 concernente l’Assicurazione contro i rischi delle esportazioni.
+
+Capitolo 4: Disposizioni finali
+Art. 16
+
+Regolamento d’organizzazione
+
+Il dipartimento emana un regolamento d’organizzazione ai sensi dell’articolo 29
+OLOGA.
+Art. 17
 
 Modifica e abrogazione del diritto vigente
 
@@ -647,19 +677,47 @@ Modifica e abrogazione del diritto vigente
 
 a.
 
-il decreto del Consiglio federale del 15 gennaio 194620 sull’organizzazione
+il decreto del Consiglio federale del 15 gennaio 194624 sull’organizzazione
 dell’Ufficio federale dell’industria, delle arti e mestieri e del lavoro;
 
 b.
 
-l’ordinanza del 1° luglio 199221 concernente l’Istituto di virologia e d’immunoprofilassi (OIVI).
+l’ordinanza del 1° luglio 199225 concernente l’Istituto di virologia e d’immunoprofilassi (OIVI).
 
-2 L’ordinanza del 9 maggio 197922 sui compiti dei dipartimenti, dei gruppi e degli
+2 L’ordinanza del 9 maggio 197926 sui compiti dei dipartimenti, dei gruppi e degli
 uffici è modificata come segue:
 
 Sezione 7 (Art. 12 e 13)
 Abrogati
-3 L’ordinanza del 28 marzo 199023 sulle competenze delegate ai dipartimenti e agli
+
+20
+21
+22
+23
+24
+25
+26
+
+10
+
+Introdotto dal n. 1 dell’all. all’O del 14 set. 2005 sull’IUFFP, in vigore dal 1° gen. 2007
+(RS 412.106.1).
+RS 412.106.1
+Introdotto dall'art. 30 n. 1 dell'O del 25 ott. 2006 concernente l’Assicurazione svizzera
+contro i rischi delle esportazioni, in vigore dal 1° gen. 2007 (RS 946.101).
+RS 946.10
+[CS 1 396; RU 1948 119]
+[RU 1992 1506]
+[RU 1979 684, 1983 1051, 1987 1026, 1990 606 art. 30 n. 1 1535 1611,
+1992 2 art. 2 lett. b 366 art. 31 cpv. 2, 1994 1080, 1998 650, 1999 909,
+2000 243 all. n. 3 291 all. n. II 2 330 art. 18 cpv. 2 1239 art. 12 n. 1 1837 art. 19 n. 1.
+RU 2001 267 art. 32 lett. a].
+
+Organizzazione del Dipartimento federale dell’economia
+
+172.216.1
+
+3 L’ordinanza del 28 marzo 199027 sulle competenze delegate ai dipartimenti e agli
 uffici loro subordinati è modificata come segue:
 
 Sezione 6 (Art. 20 e 21)
@@ -673,38 +731,22 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1999.
 
-20
-21
-22
+27
 
-23
-
-10
-
-[CS 1 396; RU 1948 119]
-[RU 1992 1506]
-[RU 1979 684, 1983 1051, 1987 1026, 1990 606 art. 30 n. 1 1535 1611, 1992 2 art. 2
-lett. b 366 art. 31 cpv. 2, 1994 1080, 1998 650, 1999 909, 2000 243 all. n. 3 291
-all. n. II 2 330 art. 18 cpv. 2 1239 art. 12 n. 1 1837 art. 19 n. 1. RU 2001 267 art. 32
-lett. a].
 [RU 1990 606 1591 n. I 3, 1996 2239, 1998 660, 1999 913, 2000 243 all. n. 4 291
 all. n. II 3 1239 art. 12 n. 2 1837 art. 19 n. 2. RU 2001 267 art. 32 lett. c].
-
-Organizzazione del Dipartimento federale dell’economia
-
-172.216.1
-Allegato
-
-...24
-
-24
-
-Testo inserito nell’OLOGA (RS 172.010.1).
 
 11
 
 172.216.1
 
+Cancelleria federale e Dipartimenti federali
+
+Allegato
+...28
+
+28
+
 12
 
-Cancelleria federale e Dipartimenti federali
+Testo inserito nell’OLOGA (RS 172.010.1).
