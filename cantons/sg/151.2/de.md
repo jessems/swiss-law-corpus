@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "151.2"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2006-01-24"
-source: "https://www.lexfind.ch/tolv/81165/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/81166/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16433"
 format: "pdf"
 ---
@@ -694,8 +694,8 @@ nehmen.
 2
 Auf Verlangen werden ihnen Protokollauszüge ausgehändigt.
 Strafen
-Art. 68.
-1 Mit Haft oder mit Busse wird bestraft:
+Art. 68.36
+1 Mit Busse wird bestraft:
 a) wer für die Bürgerversammlung einen Stimmausweis fälscht, verfälscht
 oder unberechtigterweise gebraucht;
 b) wer wissentlich einen gefälschten oder verfälschten Stimmausweis
@@ -704,8 +704,7 @@ c) wer Ruhe und Ordnung an einer Bürgerversammlung stört;
 d) wer ohne Bewilligung mit technischen Hilfsmitteln die Verhandlungen
 einer Bürgerversammlung aufzeichnet.
 2 Versuch und Gehilfenschaft sind strafbar.
-3
-Art. 279 ff. des Schweizerischen Strafgesetzbuches 36 bleiben vorbehalten.
+3 Art. 279 ff. des Schweizerischen Strafgesetzbuches bleiben vorbehalten.
 Unmöglichkeit der Durchführung
 Art. 69.
 1 Verhindern ausserordentliche Verhältnisse die Durchführung einer
@@ -742,21 +741,20 @@ Konstituierung
 Art. 72.40
 1 Die Geschäftsprüfungskommission wählt den Präsidenten aus ihrer Mitte
 und den Schreiber.
-Ausstand
 
+Ausstand
 Art. 73.
 1
 Der Ausstand richtet sich sachgemäss nach den Vorschriften des Gesetzes
 über die Verwaltungsrechtspflege41.
-2 Wer frühere eigene Verrichtungen prüfen müsste, hat in Ausstand zu treten.
+2
+Wer frühere eigene Verrichtungen prüfen müsste, hat in Ausstand zu treten.
 Kontrollaufgaben
 Art. 74.
-1
-Die Geschäftsprüfungskommission prüft die Führung des
+1 Die Geschäftsprüfungskommission prüft die Führung des
 Gemeindehaushaltes im abgelaufenen Jahr sowie die Anträge des Rates über
 Voranschlag und Steuerfuss für das nächste Jahr.
-2
-Sie prüft die Amtsführung des Rates und der Verwaltung im abgelaufenen
+2 Sie prüft die Amtsführung des Rates und der Verwaltung im abgelaufenen
 Jahr. Sie stellt durch Einsichtnahme in Protokolle und andere Akten, durch
 Besichtigung von Unternehmen und Liegenschaften der Gemeinde, durch
 Befragung von Behördemitgliedern, Beamten und Angestellten sowie auf
@@ -772,16 +770,14 @@ Berichterstattung
 Art. 76.42
 1 Die Geschäftsprüfungskommission berichtet der Bürgerversammlung über
 das Ergebnis ihrer Prüfung.
-2
-Bevor sie ihren Bericht veröffentlicht, gibt sie dem Rat Gelegenheit zur
+2 Bevor sie ihren Bericht veröffentlicht, gibt sie dem Rat Gelegenheit zur
 Stellungnahme und verlangt Berichtigung von Rechnungsfehlern und
 Verschrieben.
 3 Die Bürgerschaft kann Ergänzungsberichte verlangen.
 Anträge
 a) Rechnungsgeschäfte
 Art. 77.
-1
-Die Geschäftsprüfungskommission unterbreitet der Bürgerschaft Anträge
+1 Die Geschäftsprüfungskommission unterbreitet der Bürgerschaft Anträge
 über die Abnahme der Jahresrechnung.
 2 Sie kann Anträge über Voranschlag und Steuerfuss stellen.
 b) andere Geschäfte
@@ -793,7 +789,8 @@ Zusammenarbeit mit dem Rat
 Art. 79.
 1 Der Rat kann die Geschäftsprüfungskommission ausnahmsweise zur
 Beratung einzelner Geschäfte beiziehen.
-2 Die Geschäftsprüfungskommission kann von sich aus dem Rat Anregungen
+2
+Die Geschäftsprüfungskommission kann von sich aus dem Rat Anregungen
 unterbreiten und gemeinsame Aussprachen verlangen.
 Ausschluss weiterer Aufgaben
 Art. 80.
@@ -2718,7 +2715,8 @@ Krummenau, nGS 39-68 (sGS 151.31); RRB über die Aufhebung der
 Ortsgemeinden Häggenschwil und Waldkirch vom 14. Dezember 2004, nGS
 40-4 (sGS 151.22); Art. 7 des G über die Vereinigung der politischen
 Gemeinden Rapperswil und Jona vom 24. Januar 2006, nGS 41-24 (sGS
-151.32).
+151.32); Abschnitt II Ziff. 2 des III. Nachtrags zum StP vom 21. November
+2006, nGS 42-30 (sGS 962.1).
 2 ABl 1976, 1227.
 3 sGS 17.
 4 Departement für Inneres und Militär, soweit nicht Angelegenheiten
@@ -2760,10 +2758,10 @@ Erziehungsdepartement; Art. 22 lit. c und Art. 23 lit. c GeschR, sGS 141.3.
 31 Art. 138 dieses G.
 32 Art. 93 Abs. 1 KV, sGS 111.1.
 33 Art. 6 UAG, sGS 125.3.
-34 Fassung gemäss NG.
 
+34 Fassung gemäss NG.
 35 sGS 951.1.
-36 SR 311.0.
+36 Geändert durch III. Nachtrag zum StP.
 37 Departement für Inneres und Militär, für Schulgemeinden
 Erziehungsdepartement; Art. 22 lit. c und Art. 23 lit. c GeschR, sGS 141.3.
 38 Departement für Inneres und Militär; Art. 22 lit. c GeschR, sGS 141.3.
@@ -2833,8 +2831,8 @@ vom 21. Dezember 1937, SR 311.0; VG, sGS 161.1.
 98 Fassung gemäss NG.
 99 Fassung gemäss NG.
 100 Fassung gemäss NG.
-101 Fassung gemäss NG.
 
+101 Fassung gemäss NG.
 102 Fassung gemäss NG.
 103 Fassung gemäss NG.
 104 Departement für Inneres und Militär, für Schulgemeinden
@@ -2906,8 +2904,8 @@ sGS 141.3.
 33-104 (sGS 381.1).
 160 sGS 731.1.
 161 Überholt durch Abschnitt I des NG zum BauG vom 6. Januar 1983, nGS
-18-56 (sGS 731.1).
 
+18-56 (sGS 731.1).
 162 sGS 911.1.
 163 sGS 951.1.
 164 nGS 9, 1 (sGS 151.11).
