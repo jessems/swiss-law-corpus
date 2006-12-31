@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379"
 title: "Verordnung vom 3. Oktober 1994 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge (WEFV)"
 short: "WEFV"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2379_2379_2379-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2379_2379_2379-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ mit Mitteln der beruflichen Vorsorge
 831.411
 
 (WEFV)
-vom 3. Oktober 1994 (Stand am 30. August 2005)
+vom 3. Oktober 1994 (Stand am 17. Oktober 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 30c Absatz 7, 30f und 97 Absatz 1 des Bundesgesetzes
@@ -72,15 +72,6 @@ b.
 
 das Miteigentum, namentlich das Stockwerkeigentum;
 
-c.
-
-das Eigentum der versicherten Person mit ihrem Ehegatten zu gesamter
-Hand;
-
-d.
-
-das selbständige und dauernde Baurecht.
-
 AS 1994 2379
 1
 SR 831.40
@@ -90,10 +81,14 @@ SR 220
 1
 
 831.411
-Art. 3
 
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
+c.3 das Eigentum der versicherten Person mit ihrem Ehegatten oder mit der eingetragenen Partnerin oder dem eingetragenen Partner zu gesamter Hand;
+d.
+Art. 3
+
+das selbständige und dauernde Baurecht.
 Beteiligungen
 
 Zulässige Beteiligungen sind:
@@ -135,6 +130,11 @@ Freizügigkeitseinrichtungen.
 4 Hat die versicherte Person das Alter 50 überschritten, darf sie höchstens den grös-
 
 seren der beiden nachfolgenden Beträge beziehen:
+
+3
+
+2
+
 a.
 
 den im Alter 50 ausgewiesenen Betrag der Freizügigkeitsleistung, erhöht um
@@ -148,25 +148,21 @@ die Hälfte der Differenz zwischen der Freizügigkeitsleistung im Zeitpunkt
 des Vorbezugs und der für das Wohneigentum in diesem Zeitpunkt bereits
 eingesetzten Freizügigkeitsleistung.
 
+Fassung gemäss Ziff. I 1 der V vom 29. Sept. 2006 über die Umsetzung des
+Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
+Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
+
+Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge
+
 Art. 6
+
+831.411
 
 Auszahlung
 
 1 Die Vorsorgeeinrichtung zahlt den Vorbezug spätestens nach sechs Monaten aus,
 
-nachdem die versicherte Person ihren Anspruch geltend gemacht hat.3
-
-3
-
-2
-
-Fassung gemäss Anhang Ziff. 2 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4643).
-
-Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge
-
-831.411
-
+nachdem die versicherte Person ihren Anspruch geltend gemacht hat.4
 2 Die Vorsorgeeinrichtung zahlt den Vorbezug gegen Vorweis der entsprechenden
 
 Belege und im Einverständnis der versicherten Person direkt an den Verkäufer,
@@ -178,9 +174,9 @@ pfändeten Freizügigkeitsleistung.
 
 möglich oder zumutbar, so erstellt die Vorsorgeeinrichtung eine Prioritätenordnung,
 die der Aufsichtsbehörde zur Kenntnis zu bringen ist.
-5–6 ...4
+5–6 ...5
 
-Art. 6a5
+Art. 6a6
 
 Beschränkung der Auszahlung bei Unterdeckung
 
@@ -205,18 +201,12 @@ in einem einzigen Betrag zu leisten.
 
 bezugs auf dem von der Eidgenössischen Steuerverwaltung herausgegebenen Formular zu bescheinigen.
 
-2. Abschnitt: Verpfändung
-Art. 8
-
-Begrenzung
-
-1 Der Anspruch auf Verpfändung eines Betrages maximal in der Höhe der Frei-
-
-zügigkeitsleistung ist für eine versicherte Person vor dem Alter 50 auf die Freizügigkeitsleistung im Zeitpunkt der Pfandverwertung begrenzt.
-
 4
 5
+6
 
+Fassung gemäss Anhang Ziff. 2 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4643).
 Eingefügt durch Ziff. III der V vom 21. Mai 2003 (AS 2003 1725). Aufgehoben durch
 Anhang Ziff. 2 der V vom 27. Okt. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 4643).
 Eingefügt durch Anhang Ziff. 2 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005
@@ -228,6 +218,14 @@ Eingefügt durch Anhang Ziff. 2 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2
 
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
+2. Abschnitt: Verpfändung
+Art. 8
+
+Begrenzung
+
+1 Der Anspruch auf Verpfändung eines Betrages maximal in der Höhe der Frei-
+
+zügigkeitsleistung ist für eine versicherte Person vor dem Alter 50 auf die Freizügigkeitsleistung im Zeitpunkt der Pfandverwertung begrenzt.
 2 Der Anspruch auf Verpfändung der Freizügigkeitsleistung einer versicherten Per-
 
 son, die das Alter 50 überschritten hat, richtet sich sinngemäss nach Artikel 5
@@ -248,11 +246,9 @@ b.
 
 die Auszahlung der Vorsorgeleistung;
 
-c.
-
-die Übertragung eines Teils der Freizügigkeitsleistung infolge Scheidung auf
-eine Vorsorgeeinrichtung des anderen Ehegatten (Art. 22 des Freizügigkeitsgesetzes vom 17. Dez. 19936).
-
+c.7 die Übertragung eines Teils der Freizügigkeitsleistung infolge Scheidung
+oder gerichtlicher Auflösung einer eingetragenen Partnerschaft auf eine Vorsorgeeinrichtung des anderen Ehegatten oder der anderen eingetragenen
+Partnerin oder des anderen eingetragenen Partners (Art. 22 und 22d des Freizügigkeitsgesetzes vom 17. Dezember 19938).
 2 Verweigert der Pfandgläubiger die Zustimmung, so hat die Vorsorgeeinrichtung
 
 den entsprechenden Betrag sicherzustellen.
@@ -268,17 +264,28 @@ Nachweis
 
 Macht die versicherte Person ihren Anspruch auf Vorbezug oder Verpfändung geltend, so hat sie gegenüber der Vorsorgeeinrichtung den Nachweis zu erbringen, dass
 die Voraussetzungen dafür erfüllt sind.
+
+7
+
+8
+
+4
+
+Fassung gemäss Ziff. I 1 der V vom 29. Sept. 2006 über die Umsetzung des
+Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
+Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
+SR 831.42
+
+Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge
+
 Art. 11
+
+831.411
 
 Information der versicherten Person
 
 Die Vorsorgeeinrichtung informiert die versicherte Person bei einem Vorbezug, bei
 einer Verpfändung oder auf ihr schriftliches Gesuch hin über:
-
-6
-
-4
-
 a.
 
 das ihr für das Wohneigentum zur Verfügung stehende Vorsorgekapital;
@@ -301,13 +308,8 @@ e.
 
 den bei Rückzahlung des Vorbezugs oder den bei Rückzahlung nach einer
 vorgängig erfolgten Pfandverwertung bestehenden Anspruch auf Rückerstattung der bezahlten Steuern sowie über die zu beachtende Frist.
-SR 831.42
-
-Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge
 
 Art. 12
-
-831.411
 
 Mitteilungspflicht der bisherigen Vorsorgeeinrichtung
 
@@ -327,11 +329,17 @@ und Pfandverwertungen sowie über die Rückzahlungen der Vorbezüge.
 3 Sie bestätigt der versicherten Person auf deren schriftliches Ersuchen hin die Höhe
 
 der ausstehenden Vorbezüge und weist sie auf die für die Rückerstattung der bezahlten Steuern zuständige Behörde hin.
+
+5
+
+831.411
 Art. 14
+
+Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
 Steuerliche Behandlung
 
-1 ...7
+1 ...9
 2 Bei Rückzahlung des Vorbezugs wird der bezahlte Steuerbetrag ohne Zins zurück-
 
 erstattet. Liegen mehrere Vorbezüge vor, so erfolgt bei deren Rückzahlung die
@@ -360,17 +368,6 @@ Berechnung des Verkaufserlöses
 
 Für die Berechnung des Verkaufserlöses nach Artikel 30d Absatz 5 BVG werden die
 innerhalb von zwei Jahren vor dem Verkauf des Wohneigentums eingegangenen
-7
-
-Aufgehoben durch Anhang Ziff. 1 der V vom 10. Juni 2005, mit Wirkung seit
-1. Jan. 2006 (AS 2005 4279).
-
-5
-
-831.411
-
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-
 Darlehensverpflichtungen nicht berücksichtigt, es sei denn, die versicherte Person
 weise nach, dass diese zur Finanzierung ihres Wohneigentums notwendig gewesen
 sind.
@@ -394,54 +391,58 @@ Kosten der Zusatzversicherung
 
 Die Kosten der Zusatzversicherung nach Artikel 30c Absatz 4 BVG und Artikel 331e Absatz 4 OR trägt die versicherte Person.
 
+9
+
+6
+
+Aufgehoben durch Anhang Ziff. 1 der V vom 10. Juni 2005, mit Wirkung seit
+1. Jan. 2006 (AS 2005 4279).
+
+Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge
+
+831.411
+
 5. Kapitel: Schlussbestimmungen
 Art. 18
 
 Wirkungsanalyse
 
-Das Bundesamt für Sozialversicherung führt mit den Fachkreisen der beruflichen
-Vorsorge eine Analyse über die Wirkungen der Wohneigentumsförderung bei den
-Vorsorgeeinrichtungen und bei den Versicherten durch.
+Das Bundesamt für Sozialversicherungen10 führt mit den Fachkreisen der beruflichen Vorsorge eine Analyse über die Wirkungen der Wohneigentumsförderung bei
+den Vorsorgeeinrichtungen und bei den Versicherten durch.
 Art. 19
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Mai 19868 über die Wohneigentumsförderung mit den
+Die Verordnung vom 7. Mai 198611 über die Wohneigentumsförderung mit den
 Mitteln der beruflichen Altersvorsorge wird aufgehoben.
 Art. 20
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 13. November 19859 über die steuerliche Abzugsberechtigung
-für Beiträge an anerkannte Vorsorgeformen (BVV 3) wird wie folgt geändert:
+Die Verordnung vom 13. November 198512 über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen (BVV 3) wird wie folgt geändert:
 Art. 3 Abs. 3–5
 ...
 Art. 4 Abs. 1 und 2
 ...
-8
-9
-
-6
-
-[AS 1986 864]
-SR 831.461.3. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge
-
 Art. 21
-
-831.411
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-Schlussbestimmung der Änderung vom 27. Oktober 200410
+Schlussbestimmung der Änderung vom 27. Oktober 200413
 Für Gesuche um einen Vorbezug, die vor dem 1. Januar 2005 eingereicht wurden,
 gelten bezüglich der Einschränkung oder Verweigerung der Auszahlung bei Unterdeckung die Bestimmungen des bisherigen Rechts.
 
 10
+11
+12
+13
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+[AS 1986 864]
+SR 831.461.3. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 AS 2004 4643 Anhang Ziff. 2
 
 7
