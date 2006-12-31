@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "810.1"
 title: "Gesetz über das Gesundheitswesen"
 lang: "de"
-version: "2006-07-01"
-source: "https://zh.odat.ch/cc/810.1-053.html"
+version: "2007-01-01"
+source: "https://zh.odat.ch/cc/810.1-055.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22315"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -34,7 +34,7 @@ Staat und Gemeinden haben die Aufgabe, die Gesundheit des Volkes zu fördern und
 
 <sup>2</sup> Die Sanitätskommission kann Fachleute mit beratender Stimme beiziehen.
 
-<sup>3</sup> Für besondere Aufgaben, namentlich für die Beaufsichtigung der kantonalen Krankenhäuser, kann der Regierungsrat weitere Kommissionen bestellen.
+<sup>3</sup> Für besondere Aufgaben, namentlich für die Beaufsichtigung der kantonalen Krankenhäuser ohne eigene Rechtspersönlichkeit, kann der Regierungsrat weitere Kommissionen bestellen.[^4]
 
 ###### § 4 Bezirksärzte
 
@@ -48,9 +48,9 @@ Staat und Gemeinden haben die Aufgabe, die Gesundheit des Volkes zu fördern und
 
 <sup>1</sup> Die Gemeinden erfüllen die Aufgaben, die ihnen die Gesundheitsgesetzgebung überträgt.
 
-<sup>2</sup> Sie bestimmen nach dem Gemeindegesetz[^4] die zuständigen Behörden und ihre Aufgaben. Der Gemeinderat kann ihnen die Behandlung der Übertretungen auf dem Gebiete des Gesundheitswesens übertragen.
+<sup>2</sup> Sie bestimmen nach dem Gemeindegesetz[^5] die zuständigen Behörden und ihre Aufgaben. Der Gemeinderat kann ihnen die Behandlung der Übertretungen auf dem Gebiete des Gesundheitswesens übertragen.
 
-<sup>3</sup> Die Gemeinden können im Rahmen ihrer Zuständigkeit Verordnungen erlassen . . .[^5]
+<sup>3</sup> Die Gemeinden können im Rahmen ihrer Zuständigkeit Verordnungen erlassen . . .[^6]
 
 ###### § 6 Aufsichtsrechtliches Einschreiten
 
@@ -78,7 +78,7 @@ Staat und Gemeinden haben die Aufgabe, die Gesundheit des Volkes zu fördern und
 
 <sup>1</sup> Die Direktion des Gesundheitswesens erteilt die Bewilligung, wenn der Gesuchsteller die durch dieses Gesetz verlangten fachlichen Anforderungen erfüllt, vertrauenswürdig ist und nicht an einem geistigen oder körperlichen Gebrechen leidet, das ihn zur Berufsausübung offensichtlich unfähig macht.
 
-<sup>2</sup> Sofern in einer Berufsart, für deren Ausübung dieses Gesetz ein eidgenössisches oder eidgenössisch anerkanntes ausländisches Diplom verlangt, nicht genügend Berufsangehörige vorhanden sind, um die Betreuung der Bevölkerung sicherzustellen, kann die Direktion des Gesundheitswesens auch Personen mit einem gleichwertigen anderen Diplom zur Berufsausübung zulassen. Die Bewilligungen können mit Bedingungen über Art und Ort der Tätigkeit verbunden werden. Diese Bedingungen sind auf höchstens acht Jahre zu befristen.[^6]
+<sup>2</sup> Sofern in einer Berufsart, für deren Ausübung dieses Gesetz ein eidgenössisches oder eidgenössisch anerkanntes ausländisches Diplom verlangt, nicht genügend Berufsangehörige vorhanden sind, um die Betreuung der Bevölkerung sicherzustellen, kann die Direktion des Gesundheitswesens auch Personen mit einem gleichwertigen anderen Diplom zur Berufsausübung zulassen. Die Bewilligungen können mit Bedingungen über Art und Ort der Tätigkeit verbunden werden. Diese Bedingungen sind auf höchstens acht Jahre zu befristen.[^7]
 
 <sup>3</sup> Der Regierungsrat regelt die Zulassung von Assistenten und Vertretern auf dem Verordnungswege.
 
@@ -94,7 +94,7 @@ Staat und Gemeinden haben die Aufgabe, die Gesundheit des Volkes zu fördern und
 
 <sup>1</sup> Der Inhaber der Bewilligung hat die bewilligte Tätigkeit persönlich auszuüben. Bei Abwesenheit, Krankheit oder Todesfall ist vorübergehend eine Vertretung zulässig.
 
-<sup>2</sup> Vorbehalten bleiben die besonderen Bestimmungen über die Apotheken, die Drogerien und die Herstellungs- und Grosshandelsbetriebe für Arzneimittel[^7].
+<sup>2</sup> Vorbehalten bleiben die besonderen Bestimmungen über die Apotheken, die Drogerien und die Herstellungs- und Grosshandelsbetriebe für Arzneimittel[^8].
 
 ###### § 11 Berufsausübung in wirtschaftlicher Hinsicht
 
@@ -108,15 +108,15 @@ Die Praxis der Ärzte, Zahnärzte, Chiropraktoren, Zahnprothetiker und Hebammen 
 
 <sup>3</sup> Staat und Gemeinden sorgen für eine zweckmässige Organisation der Notfalldienste, wo solche noch nicht bestehen.
 
-###### § 13[^6] Auskündungen
+###### § 13[^7] Auskündungen
 
 <sup>1</sup> Auskündungen von Berufen der Gesundheitspflege dürfen nicht aufdringlich sein und nicht zu Täuschungen Anlass geben.
 
 <sup>2</sup> Die Ausübung eines Berufes der Gesundheitspflege im Kanton Zürich darf nur auskünden, wer die zur Berufsausübung erforderliche Bewilligung der Direktion des Gesundheitswesens besitzt.
 
-###### § 13a[^8] Anzeigepflicht bei zeitlich begrenzter selbstständiger Tätigkeit
+###### § 13a[^9] Anzeigepflicht bei zeitlich begrenzter selbstständiger Tätigkeit
 
-<sup>1</sup> Inhaber einer ausserkantonalen oder ausländischen Berufsausübungsbewilligung, die ihren Beruf im Sinne von Art. 5 des bilateralen Abkommens vom 21. Juni 1999 über die Freizügigkeit[^9] an nicht mehr als 90 Arbeitstagen pro Kalenderjahr im Kanton Zürich ausüben wollen, zeigen dies der Direktion des Gesundheitswesens an.
+<sup>1</sup> Inhaber einer ausserkantonalen oder ausländischen Berufsausübungsbewilligung, die ihren Beruf im Sinne von Art. 5 des bilateralen Abkommens vom 21. Juni 1999 über die Freizügigkeit[^10] an nicht mehr als 90 Arbeitstagen pro Kalenderjahr im Kanton Zürich ausüben wollen, zeigen dies der Direktion des Gesundheitswesens an.
 
 <sup>2</sup> Der Anzeige ist beizulegen:
 
@@ -143,11 +143,11 @@ Die Praxis der Ärzte, Zahnärzte, Chiropraktoren, Zahnprothetiker und Hebammen 
 
 <sup>1</sup> Der Staat fördert, soweit es notwendig ist, den Nachwuchs für die Berufe der Gesundheitspflege.[^3]
 
-<sup>2</sup> Der Staat kann für die Ausbildung des Nachwuchses in den Berufen der Gesundheitspflege nach der finanziellen Leistungsfähigkeit der Gesuchsteller Subventionen bis zu 90% der beitragsberechtigten Ausgaben gewähren oder dazu eigene Einrichtungen schaffen.[^10]
+<sup>2</sup> Der Staat kann für die Ausbildung des Nachwuchses in den Berufen der Gesundheitspflege nach der finanziellen Leistungsfähigkeit der Gesuchsteller Subventionen bis zu 90% der beitragsberechtigten Ausgaben gewähren oder dazu eigene Einrichtungen schaffen.[^11]
 
 ## B. Die Ärzte
 
-###### § 16[^6] Fachliche Anforderungen, Ausnahmen von der Bewilligungspflicht
+###### § 16[^7] Fachliche Anforderungen, Ausnahmen von der Bewilligungspflicht
 
 <sup>1</sup> Die Bewilligung zur selbstständigen ärztlichen Tätigkeit wird Inhabern eines eidgenössischen oder eidgenössisch anerkannten ausländischen Arztdiploms erteilt, welche zusätzlich einen eidgenössischen oder eidgenössisch anerkannten ausländischen Weiterbildungstitel erworben haben.
 
@@ -162,7 +162,7 @@ Die Ärzte ausserhalb der Städte Zürich und Winterthur sind berechtigt, mit Be
 
 ## C. Die Zahnärzte
 
-###### § 18[^6] Fachliche Anforderungen, Ausnahmen von der Bewilligungspflicht
+###### § 18[^7] Fachliche Anforderungen, Ausnahmen von der Bewilligungspflicht
 
 <sup>1</sup> Die Bewilligung zur selbstständigen zahnärztlichen Tätigkeit wird Inhabern eines eidgenössischen oder eidgenössisch anerkannten ausländischen Zahnarztdiploms erteilt.
 
@@ -173,7 +173,7 @@ Die Ärzte ausserhalb der Städte Zürich und Winterthur sind berechtigt, mit Be
 
 ## D. Die Chiropraktoren
 
-###### § 19[^6] Fachliche Anforderungen
+###### § 19[^7] Fachliche Anforderungen
 
 Die Bewilligung zur selbstständigen Ausübung der Chiropraktik wird Inhabern eines von der Schweizerischen Sanitätsdirektorenkonferenz ausgestellten oder von dieser anerkannten ausländischen Diploms erteilt.
 
@@ -181,17 +181,17 @@ Die Bewilligung zur selbstständigen Ausübung der Chiropraktik wird Inhabern ei
 
 ###### § 20 Fachliche Anforderungen, Befugnisse
 
-<sup>1</sup> Die Bewilligung zur selbstständigen zahnprothetischen Tätigkeit wird Inhabern eines zürcherischen Zahnprothetikdiploms oder eines gleichwertigen von einem anderen Kanton oder einem Mitgliedsstaat der Europäischen Gemeinschaft ausgestellten Diploms erteilt.[^6]
+<sup>1</sup> Die Bewilligung zur selbstständigen zahnprothetischen Tätigkeit wird Inhabern eines zürcherischen Zahnprothetikdiploms oder eines gleichwertigen von einem anderen Kanton oder einem Mitgliedsstaat der Europäischen Gemeinschaft ausgestellten Diploms erteilt.[^7]
 
 <sup>2</sup> Die Bewilligung berechtigt den Inhaber, selbstständig abnehmbaren Zahnersatz (Ganz- und Teilgebisse) herzustellen und die dazu erforderlichen Abdrücke und Einpassungen vorzunehmen. Dagegen ist er zu zahnärztlicher Tätigkeit wie namentlich zu zahnchirurgischen, zahnkonservierenden und orthodontischen Behandlungen, zum Beschleifen von Zähnen und zu prothetischen Parodontosebehandlungen nicht berechtigt.
 
-###### § 21[^6] Kantonale Zahnprothetikprüfung
+###### § 21[^7] Kantonale Zahnprothetikprüfung
 
 Das zürcherische Zahnprothetikdiplom wird auf Grund einer Prüfung erteilt. Der Regierungsrat legt die Zulassungsvoraussetzungen fest und erlässt das Prüfungsregelment.
 
-## F. Die Psychotherapeuten[^11]
+## F. Die Psychotherapeuten[^12]
 
-###### § 22[^11] Zulassungsvoraussetzungen
+###### § 22[^12] Zulassungsvoraussetzungen
 
 <sup>1</sup> Die Bewilligung zur selbstständigen nichtärztlichen psychotherapeutischen Berufstätigkeit wird an Gesuchstellende erteilt, die sich ausweisen über:
 
@@ -204,7 +204,7 @@ Das zürcherische Zahnprothetikdiplom wird auf Grund einer Prüfung erteilt. Der
 - a. die nach Absatz 1 lit. b absolvierten integralen Spezialausbildungen,
 - b. die Qualitätsanforderungen der Institutionen und Praxen nach Absatz 1 lit. c.
 
-###### § 22a[^12] Ausbildende
+###### § 22a[^13] Ausbildende
 
 Selbsterfahrung, Supervision und klinische Tätigkeit müssen bei Fachpersonen absolviert werden, die einer der folgenden Berufskategorien angehören:
 
@@ -212,7 +212,7 @@ Selbsterfahrung, Supervision und klinische Tätigkeit müssen bei Fachpersonen a
 - b. Ärzte, welche eine Spezialausbildung in Psychotherapie gemäss § 22 Absatz 1 lit. b absolviert haben und eine mindestens fünfjährige hauptberufliche psychotherapeutische Tätigkeit nachweisen,
 - c. Ärzte mit Facharzttitel Psychiatrie und Psychotherapie FMH.
 
-###### § 22b[^12] Tätigkeitsbereich
+###### § 22b[^13] Tätigkeitsbereich
 
 <sup>1</sup> Die Bewilligung berechtigt zur selbstständigen Feststellung von psychischen und psychosomatischen Krankheiten und Störungen sowie zu deren Behandlung mit psychotherapeutischen Methoden.
 
@@ -220,13 +220,13 @@ Selbsterfahrung, Supervision und klinische Tätigkeit müssen bei Fachpersonen a
 
 ## G. Die Apotheker
 
-###### § 23[^6] Fachliche Anforderungen, Inhaber der Apotheke
+###### § 23[^7] Fachliche Anforderungen, Inhaber der Apotheke
 
 <sup>1</sup> Die Bewilligung zum Betrieb einer Apotheke wird Inhabern eines eidgenössischen oder eidgenössisch anerkannten ausländischen Apothekerdiploms erteilt. Ein Apotheker darf nur eine Apotheke betreiben.
 
 <sup>2</sup> Die Bewilligung wird auch Genossenschaften erteilt, deren Mitglieder vom Bund anerkannte Krankenkassen sind, sofern die Leitung der Apotheke einem Inhaber eines eidgenössischen oder eidgenössisch anerkannten ausländischen Apothekerdiploms übertragen wird.
 
-###### § 24[^6] Krankheit oder Tod des Apothekers
+###### § 24[^7] Krankheit oder Tod des Apothekers
 
 Bei Krankheit oder Tod des Apothekers kann der Weiterbetrieb der Apotheke im Namen und auf Rechnung des Inhabers oder der Erben gestattet werden, sofern die Leitung einem Inhaber eines eidgenössischen oder eidgenössisch anerkannten ausländischen Apothekerdiploms übertragen wird. Solche Bewilligungen werden in der Regel auf höchstens 15 Jahre befristet.
 
@@ -238,11 +238,11 @@ Bei Krankheit oder Tod des Apothekers kann der Weiterbetrieb der Apotheke im Nam
 
 ###### § 26 Offenhalten der Apotheken
 
-Das Offenhalten der Apotheken wird durch die Direktion des Gesundheitswesens geordnet.[^13]
+Das Offenhalten der Apotheken wird durch die Direktion des Gesundheitswesens geordnet.[^14]
 
 ## H. Die Drogisten
 
-###### § 27[^6] Fachliche Anforderungen
+###### § 27[^7] Fachliche Anforderungen
 
 Die Bewilligung zum Betrieb einer Drogerie wird erteilt, wenn der Inhaber oder Leiter über ein eidgenössisches oder eidgenössisch anerkanntes ausländisches Diplom verfügt.
 
@@ -262,15 +262,15 @@ Eine Drogerie muss zweckmässige Räume und Einrichtungen aufweisen. Der Verkauf
 
 ###### § 31 Abgrenzung der Verkaufsbefugnisse
 
-Die Abgrenzung der Befugnisse zwischen Apotheken und Drogerien richtet sich nach den Vorschriften über die Heilmittel[^7].
+Die Abgrenzung der Befugnisse zwischen Apotheken und Drogerien richtet sich nach den Vorschriften über die Heilmittel[^8].
 
-## I. Die andern Berufe der Gesundheitspflege[^14]
+## I. Die andern Berufe der Gesundheitspflege[^15]
 
-###### § 31a[^6] Bewilligungs-formen
+###### § 31a[^7] Bewilligungs-formen
 
 <sup>1</sup> Die Ausbildung und die Tätigkeit anderer Berufe der Gesundheitspflege werden vom Regierungsrat durch Verordnung geregelt. Im Bereich der von dieser Verordnung erfassten Berufe werden die gemäss der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen sowie die in Staatsverträgen anerkannten ausserkantonalen und ausländischen Ausbildungsabschlüsse den kantonal anerkannten gleichgestellt.
 
-<sup>2</sup> Die Bewilligungen zur Berufsausübung können befristet werden, sind aber auf Gesuch hin zu erneuern, wenn die Voraussetzungen fortbestehen. Die Direktion des Gesundheitswesens kann die Inhaber der von ihr anerkannten Diplome gesamthaft ermächtigen, ihren Beruf ohne persönliche Bewilligung auszuüben.[^14]
+<sup>2</sup> Die Bewilligungen zur Berufsausübung können befristet werden, sind aber auf Gesuch hin zu erneuern, wenn die Voraussetzungen fortbestehen. Die Direktion des Gesundheitswesens kann die Inhaber der von ihr anerkannten Diplome gesamthaft ermächtigen, ihren Beruf ohne persönliche Bewilligung auszuüben.[^15]
 
 ## J. Die Herstellungs- und Grosshandelsbetriebe für Arzneimittel
 
@@ -290,13 +290,13 @@ Arzneimittel dürfen im Grosshandel nur an Personen geliefert werden, die befugt
 
 ###### § 34 Direktion des Regierungsrates
 
-Die zuständige Direktion[^15] vollzieht die Vorschriften über das Veterinärwesen.
+Die zuständige Direktion[^16] vollzieht die Vorschriften über das Veterinärwesen.
 
 ###### § 35 Bezirkstierärzte
 
-Der Regierungsrat wählt für jeden Bezirk einen Bezirkstierarzt und einen Adjunkten, die der zuständigen Direktion[^15] unterstehen. Er kann ihre Zahl nach Bedarf erhöhen.
+Der Regierungsrat wählt für jeden Bezirk einen Bezirkstierarzt und einen Adjunkten, die der zuständigen Direktion[^16] unterstehen. Er kann ihre Zahl nach Bedarf erhöhen.
 
-###### § 36[^6] Tierärzte
+###### § 36[^7] Tierärzte
 
 <sup>1</sup> Für die tierärztliche Tätigkeit ist eine Bewilligung der zuständigen Direktion erforderlich. Die Bewilligung zur selbstständigen tierärztlichen Tätigkeit wird Inhabern eines eidgenössischen oder eidgenössisch anerkannten ausländischen Tierarztdiploms erteilt.
 
@@ -319,17 +319,17 @@ Für die Tierärzte gelten sinngemäss die §§ 7
 
 # V. Die Krankenhäuser
 
-###### § 39[^16] Aufgaben von Staat und Gemeinden
+###### § 39[^17] Aufgaben von Staat und Gemeinden
 
 <sup>1</sup> Der Staat errichtet und betreibt zentrale Kantonsspitäler, Heil- und Pflegeanstalten für psychisch Kranke und Spezialkrankenhäuser, deren Einzugsgebiet sich über den ganzen Kanton erstreckt.
 
-<sup>2</sup> Die Errichtung und der Betrieb anderer Spitäler und Krankenheime sind Sache der Gemeinde. Als Krankenheime gelten auch Pflegeabteilungen in Altersheimen.[^17]
+<sup>2</sup> Die Errichtung und der Betrieb anderer Spitäler und Krankenheime sind Sache der Gemeinde. Als Krankenheime gelten auch Pflegeabteilungen in Altersheimen.[^18]
 
 <sup>3</sup> Die Wohngemeinde des Versicherten trägt den vom Bundesrecht vorgeschriebenen Anteil der öffentlichen Hand an der Finanzierung der stationären Spitalbehandlung von obligatorisch Krankenversicherten mit Wohnsitz im Kanton Zürich in den Halbprivat- und Privatabteilungen der Krankenhäuser.
 
-<sup>4</sup> Der Regierungsrat kann für die Umsetzung der bedarfsgerechten Planung der Spital- und Pflegeheimversorgung nach Massgabe der Bestimmungen über die Krankenversicherung einzelne Gemeinden zur Zusammenarbeit in einem Zweckverband verpflichten.[^18]
+<sup>4</sup> Der Regierungsrat kann für die Umsetzung der bedarfsgerechten Planung der Spital- und Pflegeheimversorgung nach Massgabe der Bestimmungen über die Krankenversicherung einzelne Gemeinden zur Zusammenarbeit in einem Zweckverband verpflichten.[^19]
 
-###### § 39a[^14] Nebenbeschäftigung
+###### § 39a[^15] Nebenbeschäftigung
 
 <sup>1</sup> Den in staatlichen Krankenhäusern tätigen Ärzten in leitenden Funktionen kann der Regierungsrat bewilligen, in beschränktem Umfang Patienten auf eigene Rechnung zu behandeln.
 
@@ -337,26 +337,26 @@ Für die Tierärzte gelten sinngemäss die §§ 7
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung.
 
-###### § 39b[^19] Spital- und Pflegeheimlisten
+###### § 39b[^20] Spital- und Pflegeheimlisten
 
-<sup>1</sup> Der Regierungsrat erstellt eine bedarfsgerechte Planung, die als Grundlage für den Erlass der Spital- und Pflegeheimlisten gemäss dem Bundesgesetz über die Krankenversicherung[^20] dient. Die Planung umfasst die Bereiche Untersuchung, Behandlung und Pflege von Kranken einschliesslich medizinische Prävention, Rehabilitation und eine auch Sterbebegleitung umfassende Palliation.
+<sup>1</sup> Der Regierungsrat erstellt eine bedarfsgerechte Planung, die als Grundlage für den Erlass der Spital- und Pflegeheimlisten gemäss dem Bundesgesetz über die Krankenversicherung[^21] dient. Die Planung umfasst die Bereiche Untersuchung, Behandlung und Pflege von Kranken einschliesslich medizinische Prävention, Rehabilitation und eine auch Sterbebegleitung umfassende Palliation.
 
 <sup>2</sup> Die Direktion des Gesundheitswesens kann die Leistungsaufträge der Spital- und Pflegeheimlisten in Vereinbarungen mit den Leistungserbringern spezifizieren und quantifizieren. Kommt keine Einigung zu Stande, setzt die Direktion die Detaillierung der Leistungsaufträge in einer anfechtbaren Verfügung fest.
 
-###### § 40[^10] Staatsbeiträge
+###### § 40[^11] Staatsbeiträge und Beiträge an Krankenhäuser mit kantonaler Trägerschaft
 
 <sup>1</sup> Der Staat leistet Kostenanteile an die Investitionen und den Betrieb der den Bedürfnissen der Bevölkerung dienenden Krankenhäuser. Die Kostenanteile richten sich nach der finanziellen Leistungsfähigkeit der Gesuchsteller. Sie betragen:
 
 - a. bis zu 90% der beitragsberechtigten Ausgaben der Gemeinden für kommunale und regionale Krankenhäuser,
 - b. bis zu 100% der beitragsberechtigten Ausgaben für überregionale öffentliche Krankenhäuser und gemeinnützige private Krankenhäuser.
 
-<sup>2</sup> Der Staat richtet den Gemeinden Kostenanteile an ihre Leistungen nach § 39 Abs. 3 aus. Die Höhe des Kostenanteils richtet sich nach dem Finanzkraftindex der Wohngemeinde und dem für sie anwendbaren Staatsbeitragssatz für kommunale und regionale Spitäler.[^21]
+<sup>2</sup> Der Staat richtet den Gemeinden Kostenanteile an ihre Leistungen nach § 39 Abs. 3 aus. Die Höhe des Kostenanteils richtet sich nach dem Finanzkraftindex der Wohngemeinde und dem für sie anwendbaren Staatsbeitragssatz für kommunale und regionale Spitäler.[^22]
 
 ###### § 41 Aufnahmepflicht
 
 Die Krankenhäuser sind verpflichtet, Personen aufzunehmen, die dringend eine Krankenhausbehandlung benötigen.
 
-###### § 42[^22] Aufsicht, Abgrenzung der Krankenhäuser von ähnlichen Anstalten
+###### § 42[^23] Aufsicht, Abgrenzung der Krankenhäuser von ähnlichen Anstalten
 
 <sup>1</sup> Die Krankenhäuser unterstehen in gesundheitspolizeilicher Beziehung der Aufsicht der Direktion des Gesundheitswesens.
 
@@ -366,31 +366,31 @@ Die Krankenhäuser sind verpflichtet, Personen aufzunehmen, die dringend eine Kr
 
 ###### § 42
 
-- a. [^23]
+- a. [^24]
 
 ###### § 43 Bewilligungspflicht
 
-<sup>1</sup> Zum Betrieb von Krankenhäusern, Altersheimen sowie Alters- und Pflegeheimen bedarf es einer Bewilligung der Direktion des Gesundheitswesens.[^22]
+<sup>1</sup> Zum Betrieb von Krankenhäusern, Altersheimen sowie Alters- und Pflegeheimen bedarf es einer Bewilligung der Direktion des Gesundheitswesens.[^23]
 
 <sup>2</sup> Aus schwerwiegenden Gründen kann die Direktion des Gesundheitswesens die Bewilligung verweigern oder entziehen.
 
 # VI. Die Betreuung psychisch Kranker
 
-§§ 44–52.[^23]
+§§ 44–52.[^24]
 
 ###### § 53 Kantonale Familienpflege
 
 <sup>1</sup> Die ärztlich geleitete kantonale Familienpflege befasst sich mit der Unterbringung und Beaufsichtigung psychisch Kranker in Privatfamilien und Heimen.
 
-<sup>2</sup> Sie kann Kranke, die sie von einem Krankenhaus für psychisch Kranke übernommen hat, in dieses Krankenhaus zurückverlegen, sofern ihnen die nötige persönliche Fürsorge nicht anders erwiesen werden kann. Die Zuständigkeit und das Verfahren richten sich nach den Bestimmungen des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^24].
+<sup>2</sup> Sie kann Kranke, die sie von einem Krankenhaus für psychisch Kranke übernommen hat, in dieses Krankenhaus zurückverlegen, sofern ihnen die nötige persönliche Fürsorge nicht anders erwiesen werden kann. Die Zuständigkeit und das Verfahren richten sich nach den Bestimmungen des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^25].
 
 # VII. Gesundheitliche Vor- und Fürsorge
 
 ###### § 54 Schwangeren- und Mütterberatung, Geburtshilfe
 
-<sup>1</sup> . . .[^25]
+<sup>1</sup> . . .[^26]
 
-<sup>2</sup> Die Gemeinden sorgen ferner dafür, dass für Hausgeburten genügend Hebammen vorhanden sind. Der Regierungsrat erlässt die erforderliche Verordnung[^26].
+<sup>2</sup> Die Gemeinden sorgen ferner dafür, dass für Hausgeburten genügend Hebammen vorhanden sind. Der Regierungsrat erlässt die erforderliche Verordnung[^27].
 
 ###### § 55 Gesundheitsunterricht in den Schulen
 
@@ -402,11 +402,11 @@ Die Krankenhäuser sind verpflichtet, Personen aufzunehmen, die dringend eine Kr
 
 <sup>1</sup> Die Gemeinden sorgen für ärztliche Überwachung der Gesundheit der Lehrer, Kinder und Jugendlichen in allen Schulen und Anstalten ihres Gebietes.
 
-<sup>2</sup> . . .[^27]
+<sup>2</sup> . . .[^28]
 
 <sup>3</sup> Für die vom Staate betriebenen Schulen und Anstalten trifft der Regierungsrat die entsprechenden Massnahmen.
 
-###### § 57[^10] Volkszahnpflege, Staatsbeiträge
+###### § 57[^11] Volkszahnpflege, Staatsbeiträge
 
 Der Staat und die Gemeinden fördern die Volkszahnpflege. Ihre Organisation und Überwachung obliegt der Direktion des Gesundheitswesens. Der Staat kann zu diesem Zwecke eigene Einrichtungen schaffen oder Subventionen nach der finanziellen Leistungsfähigkeit bis zu einem Drittel der beitragsberechtigten Ausgaben gewähren.
 
@@ -416,13 +416,13 @@ Der Staat und die Gemeinden fördern die Volkszahnpflege. Ihre Organisation und 
 
 <sup>2</sup> Die Kosten der Untersuchung werden von den Gemeinden getragen. Die Kosten der Behandlung können den Eltern nach ihrer finanziellen Leistungsfähigkeit ganz oder teilweise überbunden werden.
 
-<sup>3</sup> . . .[^27]
+<sup>3</sup> . . .[^28]
 
 ###### § 59[^3] Spitalexterne Kranken- und Gesundheitspflege, Staatsbeiträge
 
 <sup>1</sup> Die Gemeinden sorgen für die spitalexterne Kranken- und Gesundheitspflege. Sie können diese Aufgabe privaten Stellen übertragen.
 
-<sup>2</sup> Der Staat leistet an die spitalexterne Kranken- und Gesundheitspflege nach der finanziellen Leistungsfähigkeit der Gesuchsteller einen Kostenanteil bis zu 40% der beitragsberechtigten Kosten.[^10]
+<sup>2</sup> Der Staat leistet an die spitalexterne Kranken- und Gesundheitspflege nach der finanziellen Leistungsfähigkeit der Gesuchsteller einen Kostenanteil bis zu 40% der beitragsberechtigten Kosten.[^11]
 
 <sup>3</sup> An akut Kranke, die wegen Platzmangels in den allgemeinen Abteilungen des Universitätsspitals, des Kantonsspitals Winterthur oder der kantonalen psychiatrischen Kliniken in Krankenhäuser mit höheren Taxen eingewiesen werden müssen, kann der Staat einen angemessenen Beitrag an die Mehrkosten ausrichten.
 
@@ -434,7 +434,7 @@ Die Gemeinden organisieren den Transport von Kranken und Verunfallten.
 
 ###### § 61 Massnahmen gegen übertragbare Krankheiten
 
-<sup>1</sup> Der Regierungsrat regelt die Massnahmen gegen übertragbare Krankheiten durch Verordnung<sup>12 , soweit sie nicht durch Bun</sup>desrecht[^28] geordnet sind.
+<sup>1</sup> Der Regierungsrat regelt die Massnahmen gegen übertragbare Krankheiten durch Verordnung<sup>12 , soweit sie nicht durch Bun</sup>desrecht[^29] geordnet sind.
 
 <sup>2</sup> Einschneidende Massnahmen, wie Einweisung von Kranken in Krankenhäuser, Schliessung von Betrieben, Verbot von Massenveranstaltungen, dürfen nur angeordnet werden, wenn sich die Ausbreitung einer übertragbaren Krankheit auf andere Art nicht wirksam bekämpfen lässt.
 
@@ -444,9 +444,9 @@ Die Gemeinden organisieren den Transport von Kranken und Verunfallten.
 
 <sup>1</sup> Zur Durchführung der Massnahmen können die Gesundheitsbehörden der Gemeinden, Ärzte und gemeinnützige Organisationen, die sich mit der Bekämpfung übertragbarer Krankheiten befassen, beigezogen werden.
 
-<sup>2</sup> Der Staat leistet einen Kostenanteil bis zur vollen Höhe an die Aufwendungen, welche den Gemeinden oder gemeinnützigen Organisationen aus den Massnahmen gegen übertragbare Krankheiten erwachsen.[^10]
+<sup>2</sup> Der Staat leistet einen Kostenanteil bis zur vollen Höhe an die Aufwendungen, welche den Gemeinden oder gemeinnützigen Organisationen aus den Massnahmen gegen übertragbare Krankheiten erwachsen.[^11]
 
-###### § 63[^10] Massnahmen gegen nicht übertragbare Krankheiten, Staatsbeiträge
+###### § 63[^11] Massnahmen gegen nicht übertragbare Krankheiten, Staatsbeiträge
 
 Der Staat und die Gemeinden fördern Massnahmen gegen andere Krankheiten, die besonders verbreitet oder bösartig sind. Der Staat leistet einen Kostenanteil bis zur vollen Höhe der beitragsberechtigten Ausgaben oder kann eigene Massnahmen treffen.
 
@@ -482,17 +482,17 @@ Der Staat und die Gemeinden fördern Massnahmen gegen andere Krankheiten, die be
 
 ###### § 68 Listen und Gutachten der IKS
 
-Für die Abgrenzung der Abgabeberechtigung und der Rezeptpflicht sowie die Zulassung von Anpreisungen sind die Listen und Gutachten der Interkantonalen Kontrollstelle für Heilmittel (IKS)[^29] verbindlich.
+Für die Abgrenzung der Abgabeberechtigung und der Rezeptpflicht sowie die Zulassung von Anpreisungen sind die Listen und Gutachten der Interkantonalen Kontrollstelle für Heilmittel (IKS)[^30] verbindlich.
 
 ###### § 69 Pharmazeutische Spezialitäten und medizinische Apparate und Vorrichtungen
 
-<sup>1</sup> Die pharmazeutischen Spezialitäten und medizinischen Apparate und Vorrichtungen sowie ihre Anpreisungen, die von der Interkantonalen Kontrollstelle für Heilmittel (IKS)[^29] zu prüfen sind, dürfen erst in den Verkehr gebracht werden, nachdem sie von ihr als zulässig befunden wurden.
+<sup>1</sup> Die pharmazeutischen Spezialitäten und medizinischen Apparate und Vorrichtungen sowie ihre Anpreisungen, die von der Interkantonalen Kontrollstelle für Heilmittel (IKS)[^30] zu prüfen sind, dürfen erst in den Verkehr gebracht werden, nachdem sie von ihr als zulässig befunden wurden.
 
 <sup>2</sup> Pharmazeutische Spezialitäten, die der Inhaber einer Apotheke nach seiner eigenen Formel herstellt oder herstellen lässt und die er nur in seinen Verkaufsräumen abgibt und anpreist (Hausspezialitäten), sind von dieser Prüfung ausgenommen. Sie sind jedoch der Direktion des Gesundheitswesens zur Registrierung zu melden.
 
 ###### § 70 Besondere Anordnungen in Ausnahmefällen
 
-<sup>1</sup> Die Direktion des Gesundheitswesens kann allgemein und unabhängig von der Interkantonalen Kontrollstelle für Heilmittel (IKS)[^29] Anpreisung und Abgabe von Heilmitteln, von denen Schädigungen der Gesundheit zu befürchten sind, verbieten oder die Abgabe unter Rezeptpflicht stellen.
+<sup>1</sup> Die Direktion des Gesundheitswesens kann allgemein und unabhängig von der Interkantonalen Kontrollstelle für Heilmittel (IKS)[^30] Anpreisung und Abgabe von Heilmitteln, von denen Schädigungen der Gesundheit zu befürchten sind, verbieten oder die Abgabe unter Rezeptpflicht stellen.
 
 <sup>2</sup> Sie kann auch die Abgabeberechtigung erweitern, sofern dadurch keine Gefährdung der Gesundheit zu erwarten ist.
 
@@ -510,13 +510,13 @@ Von der Direktion des Gesundheitswesens können eingezogen werden:
 
 ###### § 72 Aufgaben des Regierungsrates
 
-Der Regierungsrat erlässt, unter Vorbehalt der Bundesgesetzgebung, Vorschriften zum Schutze von Leben und Gesundheit vor Giften[^30] und ionisierenden Strahlen[^31].
+Der Regierungsrat erlässt, unter Vorbehalt der Bundesgesetzgebung, Vorschriften zum Schutze von Leben und Gesundheit vor Giften[^31] und ionisierenden Strahlen[^32].
 
 # XI. Lebensmittel und Gebrauchsgegenstände
 
 ###### § 73 Aufgaben des Regierungsrates
 
-Der Regierungsrat erlässt die Vorschriften zum Vollzug der Bundesgesetzgebung über die Lebensmittel und Gebrauchsgegenstände[^32].
+Der Regierungsrat erlässt die Vorschriften zum Vollzug der Bundesgesetzgebung über die Lebensmittel und Gebrauchsgegenstände[^33].
 
 # XII. Allgemeine Hygiene
 
@@ -528,7 +528,7 @@ Der Regierungsrat erlässt die Vorschriften zum Vollzug der Bundesgesetzgebung �
 
 ###### § 75 Ausführungsverordnungen
 
-Die Gemeinden können hierüber Verordnungen erlassen. Erweist sich zur Bekämpfung bestimmter Gefahren für die Gesundheit eine einheitliche Regelung als notwendig, kann der Regierungsrat sie treffen[^33].
+Die Gemeinden können hierüber Verordnungen erlassen. Erweist sich zur Bekämpfung bestimmter Gefahren für die Gesundheit eine einheitliche Regelung als notwendig, kann der Regierungsrat sie treffen[^34].
 
 # XIII. Wohn- und Arbeitsräume
 
@@ -571,9 +571,9 @@ Die vom Regierungsrat auf Grund dieses Gesetzes erlassenen Verordnungen sind dem
 - a. die Staatsbeiträge,
 - b. die Kostgeldtaxen in den kantonalen Anstalten,
 - c. die allgemeine Hygiene (Kapitel XII),
-- d. [^12] die selbstständige und unselbstständige Berufsausübung der nicht ärztlichen Psychotherapie.
+- d. [^13] die selbstständige und unselbstständige Berufsausübung der nicht ärztlichen Psychotherapie.
 
-###### § 84[^27]
+###### § 84[^28]
 
 ###### § 85 Strafbestimmungen
 
@@ -595,7 +595,7 @@ wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraf
 
 ###### § 87 Aufgehobene Gesetze
 
-Mit Inkrafttreten dieses Gesetzes werden aufgehoben: . . .[^34]
+Mit Inkrafttreten dieses Gesetzes werden aufgehoben: . . .[^35]
 
 ###### § 88 Inkrafttreten
 
@@ -620,36 +620,37 @@ Art. II
 [^1]: OS 41, 291 und GS VI, 3.
 [^2]: Fassung gemäss G vom 29. Oktober 2001 (OS 57, 124; ABl 2001, 418). In Kraft seit 1. Januar 2002 (OS 57, 125).
 [^3]: Fassung gemäss G vom 6. September 1987 (OS 50, 217).
-[^4]: LS 131.1.
-[^5]: Aufgehoben durch G vom 6. September 1987 (OS 50, 217).
-[^6]: Fassung gemäss G vom 10. März 2003 (OS 58, 157; ABl 2002, 305). In Kraft seit 1. Juni 2002.
-[^7]: LS 812.1.
-[^8]: Eingefügt durch G vom 10. März 2003 (OS 58, 157; ABl 2002, 305). In Kraft seit 1. Juni 2002.
-[^9]: SR 0.142.112.681.
-[^10]: Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
-[^11]: Fassung gemäss G vom 21. August 2000 (OS 56, 398; ABl 1999, 209). In Kraft seit 1. Januar 2002 (OS 57, 94).
-[^12]: Eingefügt durch G vom 21. August 2000 (OS 56, 398; ABl 1999, 209). In Kraft seit 1. Januar 2002 (OS 57, 94).
-[^13]: LS 811.411.
-[^14]: Eingefügt durch G vom 6. September 1987 (OS 50, 217).
-[^15]: Fassung gemäss G vom 15. März 1998 (OS 54, 517). In Kraft seit 1. August 1998 (OS 54, 624).
-[^16]: Fassung gemäss G vom 15. März 2004 (OS 59, 496; ABl 2003, 1643). In Kraft seit 1. Januar 2005 (OS 59, 498).
-[^17]: Fassung gemäss G vom 27. September 1992 (OS 52, 251). In Kraft seit 1. Januar 1993 (OS 52, 253).
-[^18]: Eingefügt durch EG zum KVG vom 13. Juni 1999 (OS 55, 436; ABl 1999, 169). In Kraft seit 1. Januar 2001 (OS 55, 443).
-[^19]: Eingefügt durch G vom 19. Dezember 2005 (OS 61, 141). In Kraft seit 1. Juli 2006.
-[^20]: SR 832.10.
-[^21]: Eingefügt durch G vom 15. März 2004 (OS 59, 496; ABl 2003, 1643). In Kraft seit 1. Januar 2005 (OS 59, 498).
-[^22]: Fassung gemäss G vom 4. November 2002 (OS 58, 21; ABl 2002, 1884). In Kraft seit 1. Januar 2003 (OS 58, 25).
-[^23]: Aufgehoben durch Patientinnen- und Patientengesetz vom 5. April 2004 (OS 59, 180; ABl 2002, 273). In Kraft seit 1. Januar 2005 (OS 59, 360).
-[^24]: LS 230.
-[^25]: Aufgehoben durch Jugendhilfegesetz vom 14. Juni 1981 (OS 48, 210).
-[^26]: LS 811.31.
-[^27]: Aufgehoben durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
-[^28]: SR 818.1 ff.
-[^29]: LS 812.2; heute: Bundesgesetz über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) vom 15. Dezember 2000, in Kraft seit 1. Januar 2002 (SR 812.21).
-[^30]: LS 812.5.
-[^31]: Aufgehoben; OS 46, 272 und GS V, 387.
-[^32]: LS 817.1.
-[^33]: LS 710.3.
-[^34]: Text siehe OS 41, 311.
-[^35]: LS 818.11.
-[^36]: SR 210.
+[^4]: Fassung gemäss G über das Universitätsspital Zürich (USZG) vom 19. September 2005 (OS 61, 426; ABl 2003, 126). In Kraft seit 1. Januar 2007.
+[^5]: LS 131.1.
+[^6]: Aufgehoben durch G vom 6. September 1987 (OS 50, 217).
+[^7]: Fassung gemäss G vom 10. März 2003 (OS 58, 157; ABl 2002, 305). In Kraft seit 1. Juni 2002.
+[^8]: LS 812.1.
+[^9]: Eingefügt durch G vom 10. März 2003 (OS 58, 157; ABl 2002, 305). In Kraft seit 1. Juni 2002.
+[^10]: SR 0.142.112.681.
+[^11]: Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
+[^12]: Fassung gemäss G vom 21. August 2000 (OS 56, 398; ABl 1999, 209). In Kraft seit 1. Januar 2002 (OS 57, 94).
+[^13]: Eingefügt durch G vom 21. August 2000 (OS 56, 398; ABl 1999, 209). In Kraft seit 1. Januar 2002 (OS 57, 94).
+[^14]: LS 811.411.
+[^15]: Eingefügt durch G vom 6. September 1987 (OS 50, 217).
+[^16]: Fassung gemäss G vom 15. März 1998 (OS 54, 517). In Kraft seit 1. August 1998 (OS 54, 624).
+[^17]: Fassung gemäss G vom 15. März 2004 (OS 59, 496; ABl 2003, 1643). In Kraft seit 1. Januar 2005 (OS 59, 498).
+[^18]: Fassung gemäss G vom 27. September 1992 (OS 52, 251). In Kraft seit 1. Januar 1993 (OS 52, 253).
+[^19]: Eingefügt durch EG zum KVG vom 13. Juni 1999 (OS 55, 436; ABl 1999, 169). In Kraft seit 1. Januar 2001 (OS 55, 443).
+[^20]: Eingefügt durch G vom 19. Dezember 2005 (OS 61, 141). In Kraft seit 1. Juli 2006.
+[^21]: SR 832.10.
+[^22]: Eingefügt durch G vom 15. März 2004 (OS 59, 496; ABl 2003, 1643). In Kraft seit 1. Januar 2005 (OS 59, 498).
+[^23]: Fassung gemäss G vom 4. November 2002 (OS 58, 21; ABl 2002, 1884). In Kraft seit 1. Januar 2003 (OS 58, 25).
+[^24]: Aufgehoben durch Patientinnen- und Patientengesetz vom 5. April 2004 (OS 59, 180; ABl 2002, 273). In Kraft seit 1. Januar 2005 (OS 59, 360).
+[^25]: LS 230.
+[^26]: Aufgehoben durch Jugendhilfegesetz vom 14. Juni 1981 (OS 48, 210).
+[^27]: LS 811.31.
+[^28]: Aufgehoben durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
+[^29]: SR 818.1 ff.
+[^30]: LS 812.2; heute: Bundesgesetz über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) vom 15. Dezember 2000, in Kraft seit 1. Januar 2002 (SR 812.21).
+[^31]: LS 812.5.
+[^32]: Aufgehoben; OS 46, 272 und GS V, 387.
+[^33]: LS 817.1.
+[^34]: LS 710.3.
+[^35]: Text siehe OS 41, 311.
+[^36]: LS 818.11.
+[^37]: SR 210.
