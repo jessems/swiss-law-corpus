@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.100"
 title: "Allgemeine Ausführungsverordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/97853/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/97856/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19201"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ Allgemeine Ausführungsverordnung
 zum Einführungsgesetz zum Schweizerischen
 Zivilgesetzbuch
 vom 4. Oktober 2000
-
+______________________________________________________________
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 57 Absatz 2 der Kantonsverfassung;
 eingesehen die Artikel 10, 22, 23, 27, 65 Absatz 4 und 174 Absatz 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 24. März 1998;
-auf Vorschlag des Departements für Sicherheit und Institutionen,
+auf Antrag des Departements für Sicherheit und Institutionen,
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -251,7 +251,7 @@ Die Stiftungen sind verpflichtet, der Aufsichtsbehörde innert sechs Monaten
 nach Abschluss eines jeden Rechnungsabschlusses die Bilanz, die Gewinnund Verlustrechnung, den Verwaltungsbericht sowie den Revisionsbericht zu
 unterbreiten.
 2
-Unter Beachtung des Verhältnismässigkeitsprinz ips verfügt die Aufsichtsbehörde bei der Ausübung ihrer Aufsichtsaufgaben über umfangreiche Befugnisse, insbesondere:
+Unter Beachtung des Verhältnismässigkeitsprinzips verfügt die Aufsichtsbehörde bei der Ausübung ihrer Aufsichtsaufgaben über umfangreiche Befugnisse, insbesondere:
 a) hat sie Zugang zu allen Büchern, Registern, Berichten, Protokollen, Dokumenten und Korrespondenzen der Stiftungen;
 b) kann sie Untersuchungen und Rechnungsgutachten, gegebenenfalls auf
 Kosten der Stiftungen, vornehmen oder durchführen lassen;
@@ -315,7 +315,7 @@ Das Jugendgesetz und das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch 
 zum Erlass der Entscheide und Massnahmen, vorgesehen in:
 a) der Verordnung über die Aufnahme von Pflegekindern;
 b) der Verordnung über die Adoptionsvermittlung.
-Art. 22
+Art. 222
 Beschwerden
 1
 Die Entscheide eines Departements im Bereich der Adoption, der Aufnahme
@@ -326,23 +326,19 @@ oder der Vermittlertätigkeit sind mit Verwaltungsgerichtsbeschwerde beim
 Kantonsgericht anfechtbar, sofern die Verwaltungsgerichtsbeschwerde ans
 Bundesgericht möglich ist.
 3
-Die Entscheide des Staatsrates im Bereich der Adoption unterliegen:
-a) der Berufung ans Kantonsgericht wenn die Berufung ans Bundesgericht
-zulässig ist;
-b) der Berufung an den Bezirksrichter in den anderen Fällen betreffend eine
-Streitigkeit über Rechte oder Pflichten ziviler Natur.
+Die Entscheide des Staatsrates im Bereich der Adoption unterliegen der Berufung an die zivilrechtliche Abteilung des Kantonsgerichts.
 
 5. Abschnitt: Ehe- oder Partnerschaftsvermittlung
 Art. 23
 Zuständige Behörden
 1
-Die Erteilung, die Ernennung, der Entzug und die Aufhebung der Bewilligung zur berufsmässige Ausübung der Tätigkeit der Ehe- oder Partnerschafts-
-
-211.100
--8vermittlung im Sinne der Bundesverordnung untersteht dem Verwaltungs- und
+Die Erteilung, die Ernennung, der Entzug und die Aufhebung der Bewilligung zur berufsmässige Ausübung der Tätigkeit der Ehe- oder Partnerschaftsvermittlung im Sinne der Bundesverordnung untersteht dem Verwaltungs- und
 Rechtsdienst des Departements für Sicherheit und Institutionen (nachfolgend :
 Dienststelle).
-2
+
+211.100
+-82
+
 Diese Tätigkeit wird durch die Dienststelle und die Kantonspolizei beaufsichtigt.
 3
 Die Behörde, die im Rahmen ihrer amtlichen Tätigkeit einen Verstoss gegen
@@ -383,12 +379,12 @@ die Tätigkeit zur Ehe- und Partnerschaftsvermittlung ist;
 b) sich verpflichten, die Kaution nur mit Zustimmung der Dienststelle freizugeben.
 3
 Der durch die Bundesverordnung festgelegte Mindestbetrag der Kaution
-betrifft eine nebenberuflich, unregelmässig, ohne öffentliche Werbung betrie-
+betrifft eine nebenberuflich, unregelmässig, ohne öffentliche Werbung betriebene Vermittlungstätigkeit in den nahe der Schweiz gelegenen Ländern.
+4
+Damit die Dienststelle den Betrag der Kaution festlegen kann, muss der Gesuchsteller angeben, ob er die Vermittlungstätigkeit haupt- oder nebenberuf-
 
 211.100
--9bene Vermittlungstätigkeit in den nahe der Schweiz gelegenen Ländern.
-4
-Damit die Dienststelle den Betrag der Kaution festlegen kann, muss der Gesuchsteller angeben, ob er die Vermittlungstätigkeit haupt- oder nebenberuflich, regelmässig oder unregelmässig, mit oder ohne öffentliche Werbung,
+-9lich, regelmässig oder unregelmässig, mit oder ohne öffentliche Werbung,
 selbständig oder im Dienst oder Auftrag einer Drittperson, betreiben will.
 Art. 26
 Verfahren
@@ -436,12 +432,12 @@ Die Handelsregisterämter sind dem Statut der Regie unterworfen, welches
 folgenden Bestimmungen entspricht.
 2
 Alle Vorgänge eines Amtes werden in einer speziellen Betriebsbuchhaltung
-verbucht. Der Vorsteher erwirbt den Erlös im Rahmen der durch den Staats-
+verbucht. Der Vorsteher erwirbt den Erlös im Rahmen der durch den Staatsratsbeschluss festgelegten Begrenzung.
+3
+Der Vorsteher hat so viele Mitarbeiter einzustellen, wie es das Arbeitsvolumen erfordert. Der Vorsteher stellt das Personal an und entlohnt es im Rah-
 
 211.100
-- 10 ratsbeschluss festgelegten Begrenzung.
-3
-Der Vorsteher hat so viele Mitarbeiter einzustellen, wie es das Arbeitsvolumen erfordert. Der Vorsteher stellt das Personal an und entlohnt es im Rahmen der durch den Staatsratsbeschluss festgelegten Begrenzung.
+- 10 men der durch den Staatsratsbeschluss festgelegten Begrenzung.
 4
 Der Vorsteher kann keine andere hauptberufliche Erwerbstätigkeit ausüben.
 Die Ausübung jeder entgeltlichen Nebenbeschäftigung bedarf einer Bewilligung des Staatsrates; diese wird verweigert, wenn die Beschäftigung die
@@ -459,8 +455,11 @@ a) das garantierte Mindest- sowie das Höchsteinkommen des Vorstehers;
 b) das System der Entlohnung des Vorstehers und des Stellvertreters, die einzelnen Positionen und die Führung der Betriebsbuchhaltung;
 c) den Maximallohn des Personals des Amtes.
 Art. 30
+
 Lokale - Material
+
 1
+
 Die Kosten für die Beschaffung der für die Ämter notwendigen Lokale sowie
 die EDV-Ausstattung, die Register, die Karteien, die Formulare, das Briefpapier und die Briefumschläge, werden der Betriebsbuchhaltung belastet.
 2
@@ -470,8 +469,10 @@ Nebenkosten werden der Betriebsbuchhaltung des Amtes belastet.
 3
 Die Wahl der Lokale untersteht der Genehmigung der kantonalen Aufsichtsbehörde.
 Art. 31
-Finanzielle Kontrolle
 1
+
+Finanzielle Kontrolle
+
 Die finanzielle Geschäftsführung der Ämter wird entsprechend den Bestimmungen des Gesetzes über die Geschäftsführung und den Finanzhaushalt und
 deren Kontrolle geprüft.
 2
@@ -613,18 +614,24 @@ Der Staatskanzler: Henri v. Roten
 Genehmigt durch das Eidgenössische Justiz- und Polizeidepartement am
 27. Oktober 2000.
 Die Änderungen vom 13. April 2005 wurden am 6. Mai 2005 genehmigt.
-Titel und Änderungen
+
+211.100
+- 14 Titel und Änderungen
 Allgemeine Ausführungsverordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 4. Oktober 2000
 1
 Änderung vom 13. April 2005: n.W.: Art. 4, 15
+2
+Änderung vom 11. Oktober 2006: n.W.: Art. 22
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 Publikation
 
 In Kraft
 
-GS/VS 2000,
-Abl. Nr. 36/2005
+GS/VS 2000, 179
+GS/VS2005, 180
+Abl. Nr. 43/2006
 
 1.1.2001
 1.1.2006
+1.1.2007
