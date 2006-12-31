@@ -4,8 +4,8 @@ sr: "412.106.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/600"
 title: "Verordnung vom 14. September 2005 über das Eidgenössische Hochschulinstitut für Berufsbildung (EHB-Verordnung)"
 lang: "de"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/600/20061001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-600-20061001-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/600/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-600-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -269,6 +269,9 @@ Art. 14
 Hochschulangehörige
 
 Angehörige des Hochschulinstituts sind:
+
+4
+
 a.
 
 die Mitglieder der Hochschulleitung;
@@ -293,22 +296,21 @@ f.
 
 die Studierenden.
 
-Art. 15
-1 Die
-
-Hochschulversammlung
-
-Hochschulversammlung setzt sich paritätisch aus den Vertreterinnen und
-Vertretern der verschiedenen Gruppen von Hochschulangehörigen zusammen. Jede
-
-4
-
 EHB-Verordnung
+
+Art. 15
 
 412.106.1
 
+Hochschulversammlung
+
+1 Die
+
+Hochschulversammlung setzt sich paritätisch aus den Vertreterinnen und
+Vertretern der verschiedenen Gruppen von Hochschulangehörigen zusammen. Jede
 Gruppe wählt ihre Vertretung. Dabei wird auf eine angemessene Vertretung der
 Sprachregionen und der Geschlechter geachtet.
+
 2 Der EHB-Rat konsultiert die Hochschulversammlung, bevor er Beschlüsse fällt,
 
 die für das Hochschulinstitut von allgemeinem Interesse sind.
@@ -359,10 +361,6 @@ Rechte an Immaterialgütern
 1 Mit Ausnahme der Urheberrechte gehören dem Hochschulinstitut alle Rechte an
 
 Immaterialgütern, die von Personen, die zum Hochschulinstitut in einem Arbeitsverhältnis stehen, in Ausübung ihrer dienstlichen Tätigkeit und in Erfüllung ihrer vertraglichen Pflichten geschaffen worden sind.
-2 Bei Computerprogrammen, die von Personen, die zum Hochschulinstitut in einem
-
-Arbeitsverhältnis stehen, in Ausübung ihrer dienstlichen Tätigkeit und in Erfüllung
-ihrer vertraglichen Pflichten geschaffen worden sind, hat das Hochschulinstitut die
 4
 5
 6
@@ -377,6 +375,10 @@ SR 172.222.0
 
 Spezialausbildung
 
+2 Bei Computerprogrammen, die von Personen, die zum Hochschulinstitut in einem
+
+Arbeitsverhältnis stehen, in Ausübung ihrer dienstlichen Tätigkeit und in Erfüllung
+ihrer vertraglichen Pflichten geschaffen worden sind, hat das Hochschulinstitut die
 ausschliesslichen Verwendungsbefugnisse. Für die Übertragung von Rechten im
 Bereich der übrigen urheberrechtlichen Werkkategorien kann das Hochschulinstitut
 vertragliche Regelungen mit den Rechtsinhabern treffen.
@@ -763,10 +765,9 @@ Organe des Hochschulinstituts werden beauftragt und ermächtigt, die nötigen Vo
 
 12
 
-412.106.1
-
 EHB-Verordnung
 
+412.106.1
 Anhang
 (Art. 36)
 
@@ -776,36 +777,20 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 1. Organisationsverordnung vom 14. Juni 199911 für das
 Eidgenössische Volkswirtschaftsdepartement
 Art. 6 Abs. 4
-4 Aufgaben
-
-im Zusammenhang mit dem Eidgenössischen Hochschulinstitut für
-Berufsbildung (EHB), die in die Zuständigkeit des Departements fallen, kann dieses
-dem BBT übertragen.
+...
 Art. 15a
+...
 
-Eidgenössisches Hochschulinstitut für Berufsbildung
-
-1 Das EHB ist das Kompetenzzentrum des Bundes für Lehre und Forschung in der
-
-Berufspädagogik, der Berufsbildung und der Berufsentwicklung.
-2 Organisation und Aufgaben des Hochschulinstituts werden durch die EHB-Ver-
-
-ordnung vom 14. September 200512 geregelt.
-
-2. Rahmenverordnung vom 20. Dezember 200013 zum
+2. Rahmenverordnung vom 20. Dezember 200012 zum
 Bundespersonalgesetz
 Art. 2 Abs. 4
-4 Zusätzlich zu den in Artikel 3 Absatz 1 BPG genannten Arbeitgebern ist auch das
-
-Eidgenössische Hochschulinstitut für Berufsbildung Arbeitgeber.
+...
 
 11
 12
-13
 
-SR 172.216.1
-SR 412.106.1
-SR 172.220.11
+SR 172.216.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 172.220.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 13
 
