@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "166.10"
 title: "Loi sur le notariat"
 lang: "fr"
-version: "2002-06-01"
-source: "https://www.lexfind.ch/tolv/55833/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/55834/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10517"
 format: "pdf"
 ---
@@ -17,8 +17,9 @@ août
 Loi
 sur le notariat (LN)
 
-Etat en
-juin 2002
+Etat au
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 52 et 55 du titre final du code civil suisse1);
@@ -594,20 +595,13 @@ sur les émoluments avec les parties ou leurs intermédiaires.
 
 Lorsque les circonstances l'exigent, le département peut toutefois autoriser le
 notaire, dans un cas particulier, à déroger aux normes du tarif.
+1
+
 Modalités
 d'exécution
 
 Art. 47
 
-1
-
-Le notaire peut exiger une provision suffisante avant d'instrumenter.
-
-2
-
-Les parties à l'acte, de même que les personnes qui en requièrent
-l'instrumentation, répondent solidairement du paiement de la créance du
-notaire, nonobstant toute convention contraire entre elles.
 Contestations
 a) compétence
 
@@ -619,6 +613,15 @@ b) procédure
 
 Art. 49 1La procédure s'ouvre par le dépôt d'une requête motivée, en deux
 exemplaires, avec pièces à l'appui.
+
+Le notaire peut exiger une provision suffisante avant d'instrumenter.
+
+2
+
+Les parties à l'acte, de même que les personnes qui en requièrent
+l'instrumentation, répondent solidairement du paiement de la créance du
+notaire, nonobstant toute convention contraire entre elles.
+
 2
 
 Aussitôt qu'elle est en possession de la requête, la Cour en transmet le
@@ -655,7 +658,7 @@ instrumenter
 Section 1: Devoirs généraux
 Inhabilité
 
-Art. 51
+Art. 513)
 
 1
 
@@ -667,14 +670,19 @@ exécutif d'une collectivité publique;
 b) si son conjoint, même divorcé, ou l'un de ses parents ou alliés en ligne
 directe, ou en ligne collatérale au second degré, est personnellement
 concerné par l'acte;
-c) s'il agit au nom d'autrui.
 2)
+3)
 
 8
 
 RS 281.1
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 
 166.10
+c) si son partenaire enregistré au sens de la loi fédérale ou cantonale sur le
+partenariat, même après dissolution judiciaire ou radiation du partenariat,
+est personnellement concerné par l’acte;
+d) s'il agit au nom d'autrui.
 2
 
 Ne constitue pas un cas d'inhabilité, au sens des dispositions qui précèdent,
@@ -754,6 +762,10 @@ Il est responsable de la discrétion de ses stagiaires et employés.
 Le notaire peut toutefois révéler un secret si l'intéressé y consent ou si le
 département l'y autorise, parce que la révélation paraît indispensable à la
 protection d'intérêts prépondérants, publics ou privés.
+
+9
+
+166.10
 4
 
 Sont en outre réservées les dispositions du droit fédéral et cantonal
@@ -763,10 +775,6 @@ confiés
 
 Art. 58 1Le notaire doit être en mesure de restituer en tout temps les fonds et
 les autres biens mobiliers qui lui ont été confiés.
-
-9
-
-166.10
 2
 
 Ceux-ci doivent être gérés séparément des affaires du notaire.
@@ -827,6 +835,13 @@ authentiques
 
 Art. 63
 
+Mesures
+conservatoires
+
+Art. 64
+
+10
+
 1
 
 Les actes reçus par le notaire sont des actes authentiques.
@@ -835,19 +850,15 @@ Les actes reçus par le notaire sont des actes authentiques.
 
 L'original de l'acte constitue la minute.
 
-Mesures
-conservatoires
-
-Art. 64
+2
 
 1
 
 L'acte notarié est établi sur du papier et en caractères inaltérables.
 
-2
-
 Il est conservé dans des conditions qui en excluent toute dégradation.
 
+166.10
 3
 
 Le Conseil d'Etat arrête les dispositions d'exécution nécessaires. Il peut
@@ -856,17 +867,15 @@ d'écriture et de reproduction déterminés.
 Langue
 
 Art. 65
-2
 
 1
 
 Les actes notariés sont rédigés en français.
 
+2
+
 Les protêts, les légalisations, les vidimus de copies et les visas pour date
 certaine, de même que les procurations, les déclarations, les attestations, les
-10
-
-166.10
 inventaires et les constats, peuvent être rédigés dans une autre langue,
 comprise du notaire.
 Texte
@@ -932,6 +941,13 @@ justificatives
 
 Art. 71
 
+Passation
+a) lecture et
+signature
+
+Art. 72 1Le notaire fait lecture de l'acte aux comparants ou le leur donne à lire
+en sa présence.
+
 1
 
 L'acte mentionne les pièces justificatives des faits qu'il énonce.
@@ -940,16 +956,14 @@ L'acte mentionne les pièces justificatives des faits qu'il énonce.
 
 Le règlement détermine celles qui doivent être conservées.
 
-Passation
-a) lecture et
-signature
-
-Art. 72 1Le notaire fait lecture de l'acte aux comparants ou le leur donne à lire
-en sa présence.
 2
 
 Lecture faite, les comparants déclarent que l'acte contient l'expression de leur
 volonté et le signent avec le notaire.
+
+11
+
+166.10
 3
 
 La lecture et la signature de l'acte se suivent sans interruption en présence de
@@ -962,17 +976,13 @@ b) cas spéciaux
 
 Art. 73 1Si l'un des comparants ne peut signer, le notaire mentionne le fait et
 en indique la cause.
-
-11
-
-166.10
 2
 
 Les muets et les sourds-muets qui savent écrire mentionnent de leur main,
 avant la signature, qu'ils ont lu l'acte et l'ont trouvé conforme à leur volonté.
 3
 
-Les dispositions des articles 500, 501 et 502 du code civil suisse3) sont
+Les dispositions des articles 500, 501 et 502 du code civil suisse4) sont
 réservées.
 c) traduction
 
@@ -1030,6 +1040,13 @@ Art. 78
 Sont exceptés de cette règle:
 
 a) les protêts;
+4)
+
+12
+
+RS 210
+
+166.10
 b) les légalisations, les vidimus de copies et les visas pour date certaine;
 c) les procurations, les déclarations, les attestations, les inventaires et les
 constats.
@@ -1037,13 +1054,6 @@ constats.
 
 Le notaire conserve une copie des actes mentionnés sous lettres a et c, avec
 les pièces qui s'y rapportent.
-3)
-
-12
-
-RS 210
-
-166.10
 c) testament
 
 Art. 79 1La minute du testament peut être supprimée à la demande écrite du
@@ -1121,6 +1131,9 @@ Il peut être apposé sur les pièces mentionnées dans un acte.
 
 Tout autre usage est interdit.
 
+13
+
+166.10
 Pièces
 justificatives
 
@@ -1130,9 +1143,6 @@ acte que si le département ou un jugement l'y autorise.
 
 Il conserve une copie légalisée de la pièce remise.
 
-13
-
-166.10
 CHAPITRE 5
 Archives notariales et mesures conservatoires
 Définition
@@ -1211,6 +1221,9 @@ pourvoit à leur conservation.
 
 Il exécute les mesures arrêtées par le Conseil d'Etat.
 
+14
+
+166.10
 c) achèvement
 des actes
 
@@ -1221,9 +1234,6 @@ administratifs qui n'ont pas encore été faites.
 
 Il requiert les autorisations et les ratifications qui sont encore nécessaires.
 
-14
-
-166.10
 d) inhabilité
 
 Art. 96 Si le notaire commissaire se trouve dans un cas d'inhabilité, le
@@ -1233,14 +1243,14 @@ CHAPITRE 6
 Voies de droit
 Recours
 
-Art. 974) 1Les décisions du département et de la Commission d'examen du
+Art. 975) 1Les décisions du département et de la Commission d'examen du
 notariat peuvent faire l'objet d'un recours au Tribunal administratif, celles de la
 Commission de surveillance du notariat à l'Autorité de recours des avocates,
 des avocats et du notariat.
 2
 
 La procédure de recours est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19795).
+administratives (LPJA), du 27 juin 19796).
 
 CHAPITRE 7
 Dispositions transitoires et finales
@@ -1250,7 +1260,7 @@ a) stage
 
 Art. 98 1Les candidats qui ont commencé valablement leur stage avant
 l'entrée en vigueur de la présente loi restent soumis aux dispositions de la loi
-sur le notariat, du 27 février 19736).
+sur le notariat, du 27 février 19737).
 2
 
 L'examen est cependant régi par la présente loi dès son entrée en vigueur.
@@ -1279,37 +1289,34 @@ ans.
 Modification du
 Art. 102 L'article 51 de la loi concernant l'introduction du code civil suisse, du
 droit antérieur
-22 mars 19107), est complété par l'alinéa 2 suivant:
+22 mars 19108), est complété par l'alinéa 2 suivant:
 a) loi concernant
 l'introduction du
-Art. 518)
+Art. 519)
 code civil suisse
+
+5)
+6)
+7)
+8)
+9)
+
+Teneur selon L du 19 juin 2002 (FO 2002 N° 47)
+RSN 152.130
+RLN V 303
+RSN 211.1
+Texte inséré dans ladite loi
+
+15
+
+166.10
 b) loi sur les
 améliorations
 foncières
 
 Art. 103 1L'article 56, alinéas 2 et 3, de la loi sur les améliorations foncières,
-du 17 décembre 19809), est abrogé et remplacé par les dispositions suivantes:
-Art. 5610)
-4)
-
-Teneur selon L du 19 juin 2002 (FO 2002 N° 47)
-RSN 152.130
-6)
-RLN V 303
-7)
-RSN 211.1
-8)
-Texte inséré dans ladite loi
-9)
-RLN VII 983; actuellement L du 10 novembre 1999 (RSN 913.1)
-10)
-Texte inséré dans ladite loi
-5)
-
-15
-
-166.10
+du 17 décembre 198010), est abrogé et remplacé par les dispositions suivantes:
+Art. 5611)
 2
 
 Aux articles 56, alinéa 1, 57, alinéa 1, et 59 de ladite loi, la mention de
@@ -1318,14 +1325,14 @@ du registre foncier".
 c) code de
 procédure civile
 
-Art. 104 L'article 480 du code de procédure civile, du 30 septembre 199111),
+Art. 104 L'article 480 du code de procédure civile, du 30 septembre 199112),
 est abrogé et remplacé par la disposition suivante:
-Art. 48012)
+Art. 48013)
 
 Abrogation du droit Art. 105
 antérieur
 
-La loi sur le notariat, du 27 février 197313), est abrogée.
+La loi sur le notariat, du 27 février 197314), est abrogée.
 
 Promulgation
 
@@ -1346,13 +1353,17 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 22 décembre 1997.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1998.
 
-11)
+10)
 
-RSN 251.1
-Texte inséré dans ledit code
-13)
-RLN V 303
+RLN VII 983; actuellement L du 10 novembre 1999 (RSN 913.1)
+Texte inséré dans ladite loi
 12)
+RSN 251.1
+13)
+Texte inséré dans ledit code
+14)
+RLN V 303
+11)
 
 16
 
