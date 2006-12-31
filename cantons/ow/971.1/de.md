@@ -3,387 +3,243 @@ jurisdiction: "OW"
 number: "971.1"
 title: "Gastgewerbegesetz"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/66343/de"
+version: "2007-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/971.1/versions/1247/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12882"
-format: "pdf"
+format: "lexwork"
 ---
 
 971.1
+
 Gastgewerbegesetz
-vom 8. Juni 19971
+
+vom 08.06.1997 (Stand 01.01.2007)
 
 Das Volk des Kantons Obwalden,
-gestützt auf Artikel 24, 25, 32, 34 und 35 der Kantonsverfassung vom
-19. Mai 19682,
+
+gestützt auf Artikel 24, 25, 32, 34 und 35 der Kantonsverfassung vom 19. Mai 1968[^1],
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-Art. 1
+# 1. Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-Dieses Gesetz regelt das Gastgewerbe und den Kleinhandel mit gebrannten
-Wassern.
-Art. 2
+<sup>1</sup> Dieses Gesetz regelt das Gastgewerbe und den Kleinhandel mit gebrannten Wassern.
 
-Aufgaben und Zuständigkeiten des Kantons
-a. Aufgaben
+###### Art. 2 Aufgaben und Zuständigkeiten des Kantons a. Aufgaben
 
-Der Kanton übt die Oberaufsicht über das Gastgewerbe und den
-Kleinhandel mit gebrannten Wassern aus.
-Art. 3
+<sup>1</sup> Der Kanton übt die Oberaufsicht über das Gastgewerbe und den Kleinhandel mit gebrannten Wassern aus.
 
-b. Regierungsrat
+###### Art. 3 b. Regierungsrat
 
-Dem Regierungsrat obliegt die Allgemeinverbindlicherklärung der Richtlinien
-der Fachorganisationen über die Anforderungen an die Räumlichkeiten.
-Art. 4
+<sup>1</sup> Dem Regierungsrat obliegt die Allgemeinverbindlicherklärung der Richtlinien der Fachorganisationen über die Anforderungen an die Räumlichkeiten.
 
-c. Zuständiges Departement
+###### Art. 4 c. Zuständiges Departement
 
-Soweit keine andere kantonale Vollzugsbehörde bestimmt ist, vollzieht das
-zuständige Departement die dem Kanton übertragenen Aufgaben.
-Art. 5
+<sup>1</sup> Soweit keine andere kantonale Vollzugsbehörde bestimmt ist, vollzieht das zuständige Departement die dem Kanton übertragenen Aufgaben.
 
-Aufgaben und Zuständigkeiten der Einwohnergemeinden
-a. Aufgaben
+###### Art. 5 Aufgaben und Zuständigkeiten der Einwohnergemeinden a. Aufgaben
 
-Die Einwohnergemeinden vollziehen die Aufgaben auf dem Gebiet des
-Gastgewerbes und des Kleinhandels mit gebrannten Wassern.
-Art. 6
+<sup>1</sup> Die Einwohnergemeinden vollziehen die Aufgaben auf dem Gebiet des Gastgewerbes und des Kleinhandels mit gebrannten Wassern.
 
-b. Einwohnergemeinderat
+###### Art. 6 b. Einwohnergemeinderat
 
-1
+<sup>1</sup> Der Einwohnergemeinderat ist zuständig für:
 
-Der Einwohnergemeinderat ist zuständig für:
-a. die Aufsicht,
-b. die Erteilung und den Entzug von Bewilligungen,
-c. die Anordnung von Massnahmen und betrieblichen Auflagen.
-2
-Der Einwohnergemeinderat kann seine Befugnisse ganz oder teilweise
-einer Kommission oder einem Mitglied übertragen; deren Verfügungen sind
-an den Einwohnergemeinderat weiterziehbar.
+- a. die Aufsicht;
+- b. die Erteilung und den Entzug von Bewilligungen;
+- c. die Anordnung von Massnahmen und betrieblichen Auflagen.
 
-Gastgewerbegesetz
+<sup>2</sup> Der Einwohnergemeinderat kann seine Befugnisse ganz oder teilweise einer Kommission oder einem Mitglied übertragen; deren Verfügungen sind an den Einwohnergemeinderat weiterziehbar.
 
-971.1
+# 2. Gastgewerbe
 
-II. Gastgewerbe
-A. Bewilligung
-1. Bewilligungspflicht und -arten
-Art. 7
+## 2.1. Bewilligung
 
-Bewilligungspflicht
+### 2.1.1. Bewilligungspflicht und -arten
 
-1
+###### Art. 7 Bewilligungspflicht
 
-Einer Bewilligung bedarf:
-a. wer gegen Entgelt an allgemein zugänglichen Örtlichkeiten Speisen oder
-Getränke zum Genuss an Ort und Stelle verabreicht,
-b. wer den Kleinhandel mit gebrannten Wassern betreibt.
-2
-Die Erteilung der Bewilligung kann mit Bedingungen und Auflagen
-verbunden und befristet werden.
-3
-Der Kantonsrat regelt durch Verordnung die Ausnahmen von der
-Bewilligungspflicht.
+<sup>1</sup> Einer Bewilligung bedarf:
 
-Art. 8
-1
+- a. wer gegen Entgelt an allgemein zugänglichen Örtlichkeiten Speisen oder Getränke zum Genuss an Ort und Stelle verabreicht;
+- b. wer den Kleinhandel mit gebrannten Wassern betreibt.
 
-Bewilligungsarten
+<sup>2</sup> Die Erteilung der Bewilligung kann mit Bedingungen und Auflagen verbunden und befristet werden.
 
-Die Gastwirtschaftsbewilligung berechtigt, Gäste zu bewirten.
+<sup>3</sup> Der Kantonsrat regelt durch Verordnung die Ausnahmen von der Bewilligungspflicht.
 
-2
+###### Art. 8 Bewilligungsarten
 
-Die Bewilligung für eine Gelegenheitswirtschaft berechtigt zum Führen
-einer zeitlich befristeten Gastwirtschaft.
-2. Bewilligungsvoraussetzungen
-Art. 9
+<sup>1</sup> Die Gastwirtschaftsbewilligung berechtigt, Gäste zu bewirten.
 
-a. Allgemeines
+<sup>2</sup> Die Bewilligung für eine Gelegenheitswirtschaft berechtigt zum Führen einer zeitlich befristeten Gastwirtschaft.
 
-1
-Die Bewilligung wird erteilt, wenn die gesetzlichen Voraussetzungen erfüllt
-sind.
-2
-Bis zur Erledigung des Bewilligungsverfahrens kann eine vorläufige
-Bewilligung erteilt werden, wenn voraussichtlich keine Verweigerungsgründe
-vorliegen.
-3
+### 2.1.2. Bewilligungsvoraussetzungen
 
-Sind die gesetzlichen Voraussetzungen nicht mehr erfüllt, so kann die
-Bewilligung entzogen werden.
-Art. 10
+###### Art. 9 a. Allgemeines
 
-b. Betriebliche Voraussetzungen
+<sup>1</sup> Die Bewilligung wird erteilt, wenn die gesetzlichen Voraussetzungen erfüllt sind.
 
-1
+<sup>2</sup> Bis zur Erledigung des Bewilligungsverfahrens kann eine vorläufige Bewilligung erteilt werden, wenn voraussichtlich keine Verweigerungsgründe vorliegen.
 
-Die Räume, Flächen und Einrichtungen müssen für die Bedürfnisse der
-Gäste und Angestellten zweckmässig und in bezug auf die Auswirkungen
-auf die Nachbarschaft zumutbar angeordnet und erstellt werden.
-Insbesondere müssen sie hygienisch einwandfrei, betriebssicher und leicht
-kontrollierbar sein sowie den feuer- und lebensmittelpolizeilichen
-Vorschriften entsprechen.
-2
+<sup>3</sup> Sind die gesetzlichen Voraussetzungen nicht mehr erfüllt, so kann die Bewilligung entzogen werden.
 
-Der Kantonsrat regelt die betrieblichen Voraussetzungen, denen Räume
-und Einrichtungen von Gastwirtschaftsbetrieben entsprechen müssen, im
-einzelnen durch Verordnung.
-Art. 11
+###### Art. 10 b. Betriebliche Voraussetzungen
 
-c. Persönliche Voraussetzungen
+<sup>1</sup> Die Räume, Flächen und Einrichtungen müssen für die Bedürfnisse der Gäste und Angestellten zweckmässig und in Bezug auf die Auswirkungen auf die Nachbarschaft zumutbar angeordnet und erstellt werden. Insbesondere müssen sie hygienisch einwandfrei, betriebssicher und leicht kontrollierbar sein sowie den feuer- und lebensmittelpolizeilichen Vorschriften entsprechen.
 
-1
+<sup>2</sup> Der Kantonsrat regelt die betrieblichen Voraussetzungen, denen Räume und Einrichtungen von Gastwirtschaftsbetrieben entsprechen müssen, im Einzelnen durch Verordnung.
 
-Wer sich um eine Bewilligung bewirbt, muss handlungsfähig sein und die
-Voraussetzungen für eine einwandfreie Führung der Gastwirtschaft erfüllen.
-2
+###### Art. 11 c. Persönliche Voraussetzungen
 
-Der Kantonsrat regelt die persönlichen Voraussetzungen im einzelnen
-durch Verordnung.
+<sup>1</sup> Wer sich um eine Bewilligung bewirbt, muss handlungsfähig sein und die Voraussetzungen für eine einwandfreie Führung der Gastwirtschaft erfüllen.
 
-Gastgewerbegesetz
+<sup>2</sup> Der Kantonsrat regelt die persönlichen Voraussetzungen im einzelnen durch Verordnung.
 
-971.1
+### 2.1.3. Geltungsbereich
 
-3. Geltungsbereich
-Art. 12
+###### Art. 12 Persönliche Geltung
 
-Persönliche Geltung
+<sup>1</sup> Die Bewilligung lautet auf die für die Betriebsführung verantwortliche Person und ist nicht übertragbar.
 
-1
+<sup>2</sup> Scheidet die für die Betriebsführung verantwortliche Person aus dem Betrieb aus, so kann die Bewilligung für die Weiterführung des Betriebs unter einer verantwortlichen Person angemessen verlängert werden.
 
-Die Bewilligung lautet auf die für die Betriebsführung verantwortliche
-Person und ist nicht übertragbar.
-2
-Scheidet die für die Betriebsführung verantwortliche Person aus dem
-Betrieb aus, so kann die Bewilligung für die Weiterführung des Betriebs
-unter einer verantwortlichen Person angemessen verlängert werden.
+###### Art. 13 Örtliche Geltung
 
-Art. 13
+<sup>1</sup> Die Bewilligung wird für einen bestimmten Betrieb ausgestellt. Sie gilt nur für die genehmigten Räumlichkeiten und Flächen.
 
-Örtliche Geltung
+## 2.2. Betriebsführung
 
-Die Bewilligung wird für einen bestimmten Betrieb ausgestellt. Sie gilt nur für
-die genehmigten Räumlichkeiten und Flächen.
-B. Betriebsführung
-Art. 14
+###### Art. 14 Grundsatz
 
-Grundsatz
+<sup>1</sup> Der Inhaber oder die Inhaberin der Bewilligung ist für die Aufrechterhaltung der Sicherheit sowie von Ordnung und guter Sitte im Betrieb verantwortlich. Die nach der Art des Betriebs dem Betriebsleiter oder der Betriebsleiterin obliegenden Pflichten sind persönlich zu erfüllen.
 
-1
-Der Inhaber oder die Inhaberin der Bewilligung ist für die
-Aufrechterhaltung der Sicherheit sowie von Ordnung und guter Sitte im
-Betrieb verantwortlich. Die nach der Art des Betriebs dem Betriebsleiter oder
-der Betriebsleiterin obliegenden Pflichten sind persönlich zu erfüllen.
-2
+<sup>2</sup> Der Inhaber oder die Inhaberin der Bewilligung hat für die Zeit der persönlichen Abwesenheit eine verantwortliche Person mit der Stellvertretung zu beauftragen. Dieser obliegen die gleichen Pflichten.
 
-Der Inhaber oder die Inhaberin der Bewilligung hat für die Zeit der
-persönlichen Abwesenheit eine verantwortliche Person mit der
-Stellvertretung zu beauftragen. Dieser obliegen die gleichen Pflichten.
-3
-Der Inhaber oder die Inhaberin der Bewilligung ist für das Verhalten der im
-Betrieb tätigen Personen verantwortlich.
+<sup>3</sup> Der Inhaber oder die Inhaberin der Bewilligung ist für das Verhalten der im Betrieb tätigen Personen verantwortlich.
 
-Art. 15
+###### Art. 15 Aufsicht
 
-Aufsicht
+<sup>1</sup> Die Aufsicht obliegt dem Einwohnergemeinderat; sie wird durch die Polizeiorgane vollzogen.
 
-1
-Die Aufsicht obliegt dem Einwohnergemeinderat; sie wird durch die
-Polizeiorgane vollzogen.
-2
+<sup>2</sup> Der Polizei ist jederzeit Zugang zu allen Betriebsräumen zu gewähren.
 
-Der Polizei ist jederzeit Zugang zu allen Betriebsräumen zu gewähren.
+###### Art. 16 Alkoholfreie Getränke
 
-Art. 16
+<sup>1</sup> Alkoholführende Gastwirtschaften haben eine Auswahl alkoholfreier Getränke preisgünstiger anzubieten als das billigste alkoholhaltige Getränk in der gleichen Menge.
 
-Alkoholfreie Getränke
+###### Art. 17 Bewirtung von Jugendlichen und Kindern
 
-Alkoholführende Gastwirtschaften haben eine Auswahl alkoholfreier
-Getränke preisgünstiger anzubieten als das billigste alkoholhaltige Getränk
-in der gleichen Menge.
-Art. 17
+<sup>1</sup> Jugendliche unter 16 Jahren, die nicht von Eltern oder deren Vertretern begleitet sind, dürfen sich nach 22.00 Uhr nicht mehr in den Gastwirtschaften aufhalten.
 
-Bewirtung von Jugendlichen und Kindern
+<sup>2</sup> Kinder unter zwölf Jahren dürfen sich nur in Begleitung von Erwachsenen oder mit Bewilligung der Eltern in Gastwirtschaften aufhalten.
 
-1
+###### Art. 18 Alkoholabgabeverbot
 
-Jugendliche unter 16 Jahren, die nicht von Eltern oder deren Vertretern
-begleitet sind, dürfen sich nach 22.00 Uhr nicht mehr in den
-Gastwirtschaften aufhalten.
-2
-Kinder unter zwölf Jahren dürfen sich nur in Begleitung von Erwachsenen
-oder mit Bewilligung der Eltern in Gastwirtschaften aufhalten.
+<sup>1</sup> Die Abgabe von nicht gebrannten alkoholhaltigen Getränken an Jugendliche unter 16 Jahren ist verboten[^2].
 
-Art. 18
+<sup>2</sup> Die Abgabe von gebrannten Wassern an Kinder und Jugendliche richtet sich nach dem Bundesrecht[^3].
 
-Alkoholabgabeverbot
+###### Art. 19 Immissionen
 
-1
-Die Abgabe von nicht gebrannten
-Jugendliche unter 16 Jahren ist verboten.
+<sup>1</sup> Für Gastwirtschaften und Gelegenheitswirtschaften, die wegen Lärm oder Unfug wiederholt Anlass zum Einschreiten gegeben haben, können betriebliche Auflagen angeordnet werden.
 
-alkoholhaltigen
+# 3. Kleinhandel mit gebrannten Wassern
 
-Getränken
+###### Art. 20 Bewilligungspflicht
 
-an
+<sup>1</sup> Der Kleinhandel mit gebrannten Wassern ist nach Massgabe des Bundesrechts[^4] bewilligungspflichtig.
 
-2
-Die Abgabe von gebrannten Wassern an Kinder und Jugendliche richtet
-sich nach dem Bundesrecht3.
+###### Art. 21 Persönliche Voraussetzungen
 
-Gastgewerbegesetz
+<sup>1</sup> Wer sich um eine Bewilligung bewirbt, muss handlungsfähig sein und die Voraussetzungen für die einwandfreie Führung des Betriebs erfüllen.
 
-Art. 19
+# 4. Bewilligungsgebühren und Abgaben
 
-971.1
+###### Art. 22 Gebühren
 
-Immissionen
+<sup>1</sup> Die Behörden beziehen für sämtliche Verrichtungen kostendeckende Gebühren.
 
-Für Gastwirtschaften und Gelegenheitswirtschaften, die wegen Lärm oder
-Unfug wiederholt Anlass zum Einschreiten gegeben haben, können
-betriebliche Auflagen angeordnet werden.
+<sup>2</sup> Der Kantonsrat regelt die Höhe der Gebühren durch Verordnung.
 
-III. Kleinhandel mit gebrannten Wassern
-Art. 20
+###### Art. 23 Abgabe für Kleinhandelsbewilligungen
 
-Bewilligungspflicht
+<sup>1</sup> Für die Bewilligung des Kleinhandels mit gebrannten Wassern und des Ausschanks von gebrannten Wassern wird zusätzlich eine einmalige Abgabe erhoben.
 
-Der Kleinhandel mit gebrannten Wassern ist nach Massgabe des
-Bundesrechts4 bewilligungspflichtig.
-Art. 21
+<sup>2</sup> Der Kantonsrat regelt die Höhe der Abgabe durch Verordnung.
 
-Persönliche Voraussetzungen
+# 5. Massnahmen und Strafen
 
-Wer sich um eine Bewilligung bewirbt, muss handlungsfähig sein und die
-Voraussetzungen für die einwandfreie Führung des Betriebs erfüllen.
+###### Art. 24 Massnahmen
 
-IV. Bewilligungsgebühren und Abgaben
-Art. 22
+<sup>1</sup> Bei Verstössen gegen Vorschriften dieses Gesetzes sowie darauf gestützter Erlasse und Verfügungen verwarnt der Einwohnergemeinderat oder verfügt geeignete Massnahmen oder betriebliche Auflagen, wie den Entzug der Bewilligung, die Wegnahme der im Betrieb befindlichen alkoholhaltigen Getränke oder die Betriebsschliessung.
 
-Gebühren
+<sup>2</sup> Er kann geeignete Sofortmassnahmen verfügen, wenn der Jugendschutz nicht mehr gewährleistet ist oder wenn die öffentliche Ruhe, Ordnung oder Sicherheit schwerwiegend gestört sind.
 
-1
-Die Behörden beziehen für sämtliche Verrichtungen kostendeckende
-Gebühren.
-2
+<sup>3</sup> Unter den gleichen Voraussetzungen kann die Polizei geeignete Sofortmassnahmen ergreifen. Sie benachrichtigt unverzüglich den Einwohnergemeinderat. Dieser entscheidet, ob die Sofortmassnahmen aufrechterhalten bleiben.
 
-Der Kantonsrat regelt die Höhe der Gebühren durch Verordnung.
+###### Art. 25 Strafen
 
-Art. 23
+<sup>1</sup> Vorsätzliche und fahrlässige Widerhandlungen gegen Vorschriften dieses Gesetzes sowie gegen darauf gestützte Erlasse und Verfügungen werden mit Busse bestraft. Strafbar ist insbesondere: \*
 
-Abgabe für Kleinhandelsbewilligungen
+- a. wer als verantwortliche Person eine gastgewerbliche Tätigkeit oder den Kleinhandel mit gebrannten Wassern ohne Bewilligung ausübt;
+- b. wer als verantwortliche Person die mit der Bewilligung verbundenen Pflichten oder die gesetzlichen Anforderungen an die Betriebsführung verletzt;
+- c. wer als Gast den Anordnungen der verantwortlichen Person zur Einhaltung von Ruhe, Ordnung und guter Sitte keine Folge leistet.
 
-1
+<sup>2</sup> Verwaltungsmassnahmen können unabhängig vom Ausgang eines Strafverfahrens angeordnet werden.
 
-Für die Bewilligung des Kleinhandels mit gebrannten Wassern und des
-Ausschanks von gebrannten Wassern wird zusätzlich eine einmalige
-Abgabe erhoben.
-2
+# 6. Übergangs- und Schlussbestimmungen
 
-Der Kantonsrat regelt die Höhe der Abgabe durch Verordnung.
+###### Art. 26 Anpassung bisheriger Patente und Bewilligungen
 
-V. Massnahmen und Strafen
-Art. 24
+<sup>1</sup> Bisherige Patente und Bewilligungen werden durch Bewilligungen nach neuem Recht ersetzt.
 
-Massnahmen
+###### Art. 27 Anwendbares Recht
 
-1
+<sup>1</sup> Bei Inkrafttreten dieses Gesetzes hängige Verfahren sind nach neuem Recht weiterzuführen.
 
-Bei Verstössen gegen Vorschriften dieses Gesetzes sowie darauf
-gestützter Erlasse und Verfügungen verwarnt der Einwohnergemeinderat
-oder verfügt geeignete Massnahmen oder betriebliche Auflagen, wie den
-Entzug der Bewilligung, die Wegnahme der im Betrieb befindlichen
-alkoholhaltigen Getränke oder die Betriebsschliessung.
-2
+###### Art. 28 Vollzugsverordnung
 
-Er kann geeignete Sofortmassnahmen verfügen, wenn der Jugendschutz
-nicht mehr gewährleistet ist oder wenn die öffentliche Ruhe, Ordnung oder
-Sicherheit schwerwiegend gestört sind.
-3
+<sup>1</sup> Der Kantonsrat erlässt die zum Vollzug dieses Gesetzes notwendigen Vorschriften durch Verordnung.
 
-Unter den gleichen Voraussetzungen kann die Polizei geeignete
-Sofortmassnahmen ergreifen. Sie benachrichtigt unverzüglich den
-Einwohnergemeinderat. Dieser entscheidet, ob die Sofortmassnahmen
-aufrechterhalten bleiben.
-Art. 25
+###### Art. 29 Aufhebung und Anpassung bisherigen Rechts
 
-Strafen
+<sup>1</sup> Die diesem Gesetz widersprechenden Bestimmungen, insbesondere die Bestimmungen des Gastwirtschaftsgesetzes vom 5. März 1972[^5] werden, mit Ausnahme der Artikel 34a bis 36, aufgehoben. Diese Bestimmungen[^6] gelten bis zum Erlass eines neuen entsprechenden Gesetzes als «Tourismusgesetz».
 
-1
-Vorsätzliche und fahrlässige Widerhandlungen gegen Vorschriften dieses
-Gesetzes sowie gegen darauf gestützte Erlasse und Verfügungen werden
-mit Haft oder Busse bestraft. Strafbar ist insbesondere:
+###### Art. 30 Inkrafttreten
 
-Gastgewerbegesetz
+<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^7]
 
-971.1
+**Informationen zum Erlass**
 
-a. wer als verantwortliche Person eine gastgewerbliche Tätigkeit oder den
-Kleinhandel mit gebrannten Wassern ohne Bewilligung ausübt;
-b. wer als verantwortliche Person die mit der Bewilligung verbundenen
-Pflichten oder die gesetzlichen Anforderungen an die Betriebsführung
-verletzt;
-c. wer als Gast den Anordnungen der verantwortlichen Person zur
-Einhaltung von Ruhe, Ordnung und guter Sitte keine Folge leistet.
-2
-Verwaltungsmassnahmen können unabhängig vom Ausgang eines
-Strafverfahrens angeordnet werden.
+Ursprüngliche Fundstelle: OGS 1997, 84
 
-VI. Übergangs- und Schlussbestimmungen
-Art. 26
+geändert durch
 
-Anpassung bisheriger Patente und Bewilligungen
+- das Einführungsgesetz zur Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in Kraft seit 1. Januar 2007 (OGS 2005, 61, OGS 2006, 91)
 
-Bisherige Patente und Bewilligungen werden durch Bewilligungen nach
-neuem Recht ersetzt.
-Art. 27
+OGS 1997, 84
 
-Anwendbares Recht
+# Änderungstabelle - Nach Beschluss
 
-Bei Inkrafttreten dieses Gesetzes hängige Verfahren sind nach neuem
-Recht weiterzuführen.
-Art. 28
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 08.06.1997 | 01.11.1997 | Erlass | Erstfassung | OGS 1997, 84 |
+| 14.10.2005 | 01.01.2007 | Art. 25 Abs. 1 | geändert | OGS 2005, 61 |
 
-Vollzugsverordnung
+# Änderungstabelle - Nach Artikel
 
-Der Kantonsrat erlässt die zum Vollzug dieses Gesetzes notwendigen
-Vorschriften durch Verordnung.
-Art. 29
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 08.06.1997 | 01.11.1997 | Erstfassung | OGS 1997, 84 |
+| Art. 25 Abs. 1 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
 
-Aufhebung und Anpassung bisherigen Rechts
-
-Die diesem Gesetz widersprechenden Bestimmungen, insbesondere die
-Bestimmungen des Gastwirtschaftsgesetzes vom 5. März 19725 werden, mit
-Ausnahme der Artikel 34a bis 36, aufgehoben. Diese Bestimmungen6 gelten
-bis zum Erlass eines neuen entsprechenden Gesetzes als
-«Tourismusgesetz».
-Art. 30
-
-Inkrafttreten
-
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.7
-
-1
-2
-3
-4
-5
-6
-7
-
-LB XXIV, 348
-LB XIII, 1
-Art. 41 Abs. 1 Bst. i des Bundesgesetzes über die gebrannten Wasser (SR 680)
-Art. 41a des Bundesgesetzes über die gebrannten Wasser (SR 680)
-LB XIII, 373, XV, 165, und XIX, 336
-Art. 34a bis 36 aufgehoben durch Art. 27 des Tourismusgesetzes vom 8. Juni 1997
-(LB XXIV, 361)
-Vom Regierungsrat auf 1. November 1997, Art. 26 auf 1. Januar 1998, in Kraft gesetzt
+[^1]: GDB 101.0
+[^2]: Art. 68 Abs. 3 Gesundheitsgesetz (GDB 810.1)
+[^3]: Art. 41 Abs. 1 Bst. i des Bundesgesetzes über die gebrannten Wasser (SR 680)
+[^4]: Art. 41a des Bundesgesetzes über die gebrannten Wasser (SR 680)
+[^5]: OGS 1973, 16, OGS 1976, 39, und OGS 1986, 119
+[^6]: Art. 34a bis 36 aufgehoben durch Art. 27 des Tourismusgesetzes vom 8. Juni 1997 (OGS 1997, 86)
+[^7]: Vom Regierungsrat auf 1. November 1997, Art. 26 auf 1. Januar 1998, in Kraft gesetzt
