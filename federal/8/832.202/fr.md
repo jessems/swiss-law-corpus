@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/38_38_38"
 title: "Ordonnance du 20 décembre 1982 sur l'assurance-accidents (OLAA)"
 short: "OLAA"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-accidents
 832.202
 
 (OLAA)
-du 20 décembre 1982 (Etat le 6 décembre 2005)
+du 20 décembre 1982 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -181,8 +181,8 @@ ans.20 L’assureur peut, sur demande, porter cette durée à six ans au total.
 20
 
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
-17 nov. 2004 sur les publications officielles (RS 170.512.1).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 Nouvelle teneur de la phrase selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 
@@ -1321,7 +1321,7 @@ les responsables et les assurances intéressés.
 
 fessionnels; en cas d’accidents non professionnels, il consigne les renseignements
 fournis par l’assuré dans la déclaration d’accident. La victime de l’accident reçoit,
-sauf dans les cas bénins, une fiche d’accident; l’assuré conserve celle-ci jusqu’au
+
 73
 74
 75
@@ -1338,6 +1338,7 @@ Anciennement chap. 5.
 
 Ordonnance
 
+sauf dans les cas bénins, une fiche d’accident; l’assuré conserve celle-ci jusqu’au
 terme du traitement médical et la rend ensuite à l’employeur, qui se chargera de la
 transmettre à l’assureur.
 3 Les assureurs remettent gratuitement des formules de déclaration d’accident
@@ -1551,7 +1552,8 @@ Les art. 44, et 46 à 54 de l’ordonnance du 27 juin 199592 sur l’assurance-m
 s’appliquent également au droit des chiropraticiens, des personnes prodiguant des
 soins sur prescription médicale et des organisations qui les emploient (personnel
 paramédical) et des laboratoires de pratiquer à la charge de l’assurance-accidents.93
-Le département peut désigner d’autres professions paramédicales qui, dans les limi89
+
+89
 90
 91
 92
@@ -1571,7 +1573,7 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 
 Ordonnance
 
-tes d’une autorisation cantonale, peuvent être exercées à la charge de l’assuranceaccidents.
+Le département peut désigner d’autres professions paramédicales qui, dans les limites d’une autorisation cantonale, peuvent être exercées à la charge de l’assuranceaccidents.
 
 Chapitre 1a94
 
@@ -1623,8 +1625,6 @@ Coordination des tarifs
 
 peuvent être appliqués également dans d’autres branches des assurances sociales. Le
 département peut édicter des directives.
-2 Les assureurs remboursent les médicaments, les spécialités pharmaceutiques et les
-analyses de laboratoire d’après les listes qui ont été établies conformément à
 
 94
 95
@@ -1644,6 +1644,8 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 
 Assurance-accidents
 
+2 Les assureurs remboursent les médicaments, les spécialités pharmaceutiques et les
+analyses de laboratoire d’après les listes qui ont été établies conformément à
 l’art. 52, al. 1, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie98 (LAMal).99
 3 Le département peut établir un tarif pour le remboursement des moyens et appa-
 
@@ -2527,7 +2529,6 @@ dans une mesure identique.129
 
 en vertu de l’art. 92, al. 5, de la loi et portant sur l’attribution des entreprises aux
 classes et degrés de celui-ci, doivent être communiquées aux entreprises intéressées
-au moins deux mois avant la fin de l’exercice comptable en cours. Les demandes des
 
 128
 129
@@ -2541,6 +2542,7 @@ Nouvelle teneur de la phrase selon le ch. I de l’O du 15 déc. 1997 (RO 1998 1
 
 Ordonnance
 
+au moins deux mois avant la fin de l’exercice comptable en cours. Les demandes des
 exploitants qui requièrent la modification de l’attribution pour le prochain exercice
 comptable doivent être déposées dans les mêmes délais.130
 Art. 114131
@@ -2932,18 +2934,18 @@ Art. 130161
 Art. 131162
 Art. 132163
 
-Recours de droit administratif formé par l’office fédéral
+Recours formé par l’office fédéral
 
-1 Les tribunaux arbitraux cantonaux prévus à l’art. 57 de la loi, les tribunaux canto-
+1 Les tribunaux arbitraux cantonaux prévus à l’art 57 de la loi, les tribunaux can-
 
-naux des assurances prévus à l’art. 57 LPGA et la commission fédérale de recours en
-matière d’assurance-accidents prévue à l’art. 109 de la loi doivent également communiquer leurs décisions à l’office fédéral.164
-2 L’office fédéral peut former recours de droit administratif auprès du Tribunal
+tonaux des assurances prévus à l’art. 57 LPGA et le Tribunal administratif fédéral
+lorsqu’il statue sur la base de l’art. 109 de la loi doivent également communiquer
+leurs décisions à l’office fédéral.
+2 L’OFSP a qualité pour former un recours devant le Tribunal fédéral contre des
 
-fédéral des assurances contre les décisions des tribunaux arbitraux cantonaux, des
-tribunaux cantonaux des assurances et de la commission fédérale de recours en
-matière d’assurance-accidents.
-Art. 133165
+décisions des tribunaux arbitraux cantonaux, des tribunaux cantonaux des assurances
+et du Tribunal administratif fédéral.
+Art. 133164
 
 Titre 9
 
@@ -2963,28 +2965,23 @@ facultative que si elles ont été assurées à titre obligatoire pendant toute 
 3 L’assureur peut, pour des raisons fondées, notamment en cas d’atteintes à la santé
 
 préexistantes importantes et durables ainsi qu’en présence d’une menace sérieuse au
-sens de l’art. 78, al. 2, de l’ordonnance du 19 décembre 1983166 sur la prévention des
+sens de l’art. 78, al. 2, de l’ordonnance du 19 décembre 1983165 sur la prévention des
 accidents et des maladies professionnelles, refuser de conclure une assurance
-facultative.167
+facultative.166
 
 161
 162
 163
-164
-165
-166
-167
 
 Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3914).
 Abrogé par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
-Nouvelle teneur selon le ch. I de l’O du 26 oct. 1994, en vigueur depuis le 1er janv. 1995
-(RO 1994 2483).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3914).
-Abrogé par le ch. 17 de l’annexe 3 à l’O du 3 fév. 1993 concernant l’organisation et la
+Nouvelle teneur selon le ch. II 97 de l'O du 8 nov. 2006 portant adaptation d'ordonnances
+du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
+164 Abrogé par le ch. 17 de l’annexe 3 à l’O du 3 fév. 1993 concernant l’organisation et la
 procédure des commissions fédérales de recours et d’arbitrage (RS 173.31).
-RS 832.30
-Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
+165 RS 832.30
+166 Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 151).
 
 45
 
@@ -3037,7 +3034,7 @@ trois mois au plus après la cessation de l’activité lucrative.
 
 la fin d’une année d’assurance, à condition d’observer un délai de préavis qui sera
 fixé dans le contrat, mais ne dépassera pas trois mois. L’assureur dispose du même
-droit. La résiliation doit en pareil cas être motivée et communiquée par écrit.168
+droit. La résiliation doit en pareil cas être motivée et communiquée par écrit.167
 4 L’assureur peut exclure l’assuré qui, malgré sommation écrite, ne paie pas ses pri-
 
 mes ou qui a fait de fausses déclarations lors de la conclusion du contrat ou lors d’un
@@ -3053,7 +3050,7 @@ civile. Pour les personnes exerçant une activité lucrative indépendante, ce m
 ne peut être inférieur à la moitié du montant maximum du gain assuré; pour les
 membres de la famille collaborant à cette activité, il ne peut être inférieur au tiers de
 ce même montant.
-168
+167
 
 46
 
@@ -3090,32 +3087,32 @@ Abrogation d’ordonnances
 Art. 141
 Sont abrogées:
 
+168
 169
 170
 171
 172
-173
 
 a.
 
-l’ordonnance I du 25 mars 1916169 sur l’assurance-accidents;
+l’ordonnance I du 25 mars 1916168 sur l’assurance-accidents;
 
 b.
 
-l’ordonnance II du 3 décembre 1917170 sur l’assurance-accidents;
+l’ordonnance II du 3 décembre 1917169 sur l’assurance-accidents;
 
 c.
 
-l’ordonnance du 17 décembre 1973171 sur les maladies professionnelles;
+l’ordonnance du 17 décembre 1973170 sur les maladies professionnelles;
 
 d.
 
-l’ordonnance du 9 mars 1954172 concernant l’assurance contre les accidents
+l’ordonnance du 9 mars 1954171 concernant l’assurance contre les accidents
 professionnels et la prévention des accidents dans l’agriculture;
 
 e.
 
-l’ordonnance du 23 décembre 1966173 supprimant des restrictions relatives à
+l’ordonnance du 23 décembre 1966172 supprimant des restrictions relatives à
 la liberté des conventions en matière d’assurances cantonales obligatoires
 contre les accidents.
 
@@ -3135,12 +3132,12 @@ Assurance-accidents
 
 Modifications d’ordonnances
 
-Art. 142174
+Art. 142173
 Art. 143
 
 Règlement sur l’assurance-vieillesse et survivants
 
-Le règlement du 31 octobre 1947175 sur l’assurance-vieillesse et survivants est modifié comme il suit:
+Le règlement du 31 octobre 1947174 sur l’assurance-vieillesse et survivants est modifié comme il suit:
 Art. 6, al. 2, let. f
 ...
 Art. 49, al. 1 à 3
@@ -3158,21 +3155,21 @@ Art. 144
 
 Règlement sur l’assurance-invalidité
 
-Le règlement du 17 janvier 1961176 sur l’assurance-invalidité est modifié comme il
+Le règlement du 17 janvier 1961175 sur l’assurance-invalidité est modifié comme il
 suit:
 F. Le rapport avec l’assurance-accidents et l’assurance militaire
 Art. 39bis
 ...
-Art. 66177
+Art. 66176
 ...
 
-174
+173
 
 Abrogé par le ch. 4 de l’annexe à l’O du 27 juin 1995 sur l’assurance-maladie
 (RS 832.102).
-175 RS 831.101. Les modifications mentionnées ci-dessous sont insérées dans ledit règlement.
-176 RS 831.201. La modification mentionnée ci-dessous est insérée dans ledit règlement.
-177 Cet art. a actuellement une nouvelle teneur.
+174 RS 831.101. Les modifications mentionnées ci-dessous sont insérées dans ledit règlement.
+175 RS 831.201. La modification mentionnée ci-dessous est insérée dans ledit règlement.
+176 Cet art. a actuellement une nouvelle teneur.
 
 48
 
@@ -3180,7 +3177,7 @@ Abrogé par le ch. 4 de l’annexe à l’O du 27 juin 1995 sur l’assurance-ma
 
 Ordonnance
 
-Art. 76, al. 1, let. e178
+Art. 76, al. 1, let. e177
 ...
 
 Chapitre 3
@@ -3191,7 +3188,7 @@ Art. 145
 
 Prestations pour maladies professionnelles
 
-Des prestations d’assurance pour les maladies mentionnées à l’annexe 1, qui ne donnaient droit à aucune prestation selon l’ordonnance du 17 décembre 1973179 sur les
+Des prestations d’assurance pour les maladies mentionnées à l’annexe 1, qui ne donnaient droit à aucune prestation selon l’ordonnance du 17 décembre 1973178 sur les
 maladies professionnelles, seront allouées à partir de l’entrée en vigueur de la présente ordonnance.
 Art. 146
 
@@ -3217,7 +3214,7 @@ résiliation.
 3 S’agissant des contrats d’assurance multirisques couvrant entre autres le risque
 
 d’accidents, il est possible d’en dénoncer, suivant le deuxième alinéa, la clause concernant les accidents, sauf s’il s’agit d’assurances sur la vie.
-Art. 147a180
+Art. 147a179
 
 Disposition transitoire relative à la modification
 du 15 décembre 1997
@@ -3225,9 +3222,9 @@ du 15 décembre 1997
 Les prestations d’assurance allouées pour les accidents qui sont survenus avant l’entrée en vigueur de la présente modification et pour les maladies professionnelles qui
 se sont déclarées avant cette date sont régies par l’ancien droit.
 
+177
 178
 179
-180
 
 Cet art. a actuellement une nouvelle teneur.
 [RO 1974 47]
@@ -3246,19 +3243,19 @@ Entrée en vigueur
 Art. 148
 La présente ordonnance entre en vigueur le 1er janvier 1984.
 
-Dispositions transitoires de la modification du 9 décembre 1996181
+Dispositions transitoires de la modification du 9 décembre 1996180
 1 Les rentes complémentaires visées aux art. 20, al. 2, et 31, al. 4, de la loi qui ont
 
 été fixées avant l’entrée en vigueur de la présente modification sont régies par
 l’ancien droit.
 2 Si les rentes en cours de l’AVS et de l’AI sont remplacées, conformément aux dis-
 
-positions transitoires de la 10e révision de l’AVS182, par des rentes de vieillesse ou
+positions transitoires de la 10e révision de l’AVS181, par des rentes de vieillesse ou
 d’invalidité du nouveau droit, il n’est pas procédé à un nouveau calcul des rentes
 complémentaires.
 
+180
 181
-182
 
 50
 
@@ -3269,7 +3266,7 @@ RS 831.10
 
 Ordonnance
 
-Annexe 1183
+Annexe 1182
 (art. 14 et 77, let. b)
 
 Maladies professionnelles
@@ -3320,7 +3317,7 @@ alliages
 Bitumes
 Bois, poussières
 
-183
+182
 
 Brai de goudron
 Brome
@@ -3518,7 +3515,7 @@ tropicales et subtropicales
 
 Assurance-accidents
 
-Annexe 2184
+Annexe 2183
 (art. 25, al. 1)
 
 Calcul de l’indemnité journalière
@@ -3602,7 +3599,7 @@ Indemnité journalière:
 Nombre de jours indemnisés: 22
 Total: 22 × 111.– =
 
-184
+183
 
 54
 
@@ -3617,7 +3614,7 @@ Nouvelle teneur selon le ch. II de l’O du 15 déc. 1997 (RO 1998 151).
 
 Ordonnance
 
-Annexe 3185
+Annexe 3184
 (art. 36, al. 2)
 
 Evaluation des indemnités pour atteinte à l’intégrité
@@ -3659,7 +3656,7 @@ Perte de l’ouïe d’un côté
 Surdité totale
 Luxation récidivante de l’épaule
 
-185
+184
 
 Pour-cent
 
