@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "103.11"
 title: "Publikationsverordnung"
 lang: "de"
-version: "2002-05-01"
-source: "https://www.lexfind.ch/tolv/129884/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/129890/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23105"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 
 Publikationsverordnung (PuV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 13, 20 und 29 des Publikationsgesetzes vom 18. Januar 1993 [BSG 103.1] (PuG),
+gestützt auf Artikel 13, 20 und 29 des Publikationsgesetzes vom 18. Januar 1993 (PuG [BSG 103.1]),
 auf Antrag der Staatskanzlei,
 beschliesst:
 1. Bernische Amtliche Gesetzessammlung (BAG)
@@ -39,13 +39,17 @@ Inkraftsetzungsbeschluss.
 2 Gesetze werden in der Bernischen Amtlichen Gesetzessammlung veröffentlicht,
 
 a
-b
-c
 
 wenn eine Volksabstimmung stattfindet, nach der Annahme durch das Volk zur gleichen Zeit wie
 der Erwahrungsbeschluss im Amtsblatt;
+
+b
+
 wenn die Referendumsfrist unbenutzt abgelaufen ist, zur gleichen Zeit wie der
 Feststellungsbeschluss im Amtsblatt;
+
+c
+
 wenn das Inkrafttreten noch festzusetzen ist, möglichst rasch nach dem
 Inkraftsetzungsbeschluss.
 
@@ -59,55 +63,21 @@ Art. 3
 Zeitpunkt des Inkrafttretens
 Die Veröffentlichung erfolgt unter Hinweis auf das Inkrafttreten des Erlasses.
 2. Amtsblätter
-2.1 Vergebung und Herausgabe
-Art. 4
-Vergebung
-1. Verfahren
-1 Die Staatskanzlei schreibt die Vergebung der Amtsblätter öffentlich aus und führt die Verhandlungen mit
-
-den Bewerberinnen und Bewerbern.
-2 Sie unterbreitet die bereinigten Vergebungsverträge dem Regierungsrat zur Genehmigung.
-
-3 Soweit diese Verordnung nichts Abweichendes regelt, gelten für das Verfahren der Vergebung und für
-
-den Rechtschutz die Bestimmungen des allgemeinen Submissionrechts. [Fassung vom 25. 10. 1995]
-4 ... [Aufgehoben am 25. 10. 1995]
-
-Art. 5
-2. Kriterien
-1 Berücksichtigt wird das insgesamt vorteilhafteste Angebot.
-2 Bei der Beurteilung der Angebote werden insbesondere berücksichtigt
-
-a
-b
-c
-
-das Verhältnis zwischen dem Ertrag oder den Aufwendungen für den Kanton und den erbrachten
-Leistungen,
-die Betriebsorganisation und
-die technischen und personellen Möglichkeiten.
-
-3 ... [Aufgehoben am 25. 10. 1995]
-
-Art. 6
-Dauer und Verlängerung des Vertrages
-1 Der Vergebungsvertrag wird für die Dauer von sechs Jahren abgeschlossen.
-2 Der Vertrag kann ohne Ausschreibung um jeweils höchstens drei Jahre verlängert werden.
-
-Art. 7 [Fassung vom 27. 2. 2002]
+2.1 Erscheinen [Fassung vom 18. 10. 2006]
+Art. 4 bis 6
+... [Aufgehoben am 18. 10. 2006]
+Art. 7 [Fassung vom 18. 10. 2006]
 Erscheinen
-1 Die Amtsblätter erscheinen einmal wöchentlich, in der Regel am Mittwoch.
-2 Sie erscheinen am letzten Werktag vor dem Mittwoch, wenn dieser auf einen öffentlichen Feiertag fällt.
+Die Amtsblätter erscheinen einmal wöchentlich.
 
 2.2 Veröffentlichungen im amtlichen Teil
-Art. 8
+Art. 8 [Fassung vom 18. 10. 2006]
 Kantonale Behörden
-1 Der Vergebungsvertrag regelt den Geschäftsverkehr zwischen den kantonalen Behörden und den
+1 Die Beziehungen zwischen den Kantonsbehörden und der Verlegerin oder dem Verleger werden in
 
-Verlegerinnen und Verlegern.
-2 Ein Anhang zum Vergebungsvertrag bezeichnet die Veröffentlichungen kantonaler Behörden, die
+einem Verlagsvertrag geregelt.
+2 Der Verlagsvertrag bezeichnet die Veröffentlichungen kantonaler Behörden, die kostenlos erfolgen.
 
-kostenlos erfolgen.
 Art. 9
 Bund, andere Kantone und Gemeinden
 1 Der Bund, die andern Kantone und die Gemeinden verkehren direkt mit den Verlegerinnen und
@@ -141,12 +111,16 @@ Politische Veröffentlichungen
 
 enthalten dürfen:
 a
-b
-c
 
 Ankündigungen von politischen Veranstaltungen wie Vorträge und Orientierungsversammlungen,
+
+b
+
 Inserate, mit denen für oder gegen die Unterzeichnung von Initiativen, Referenden und Petitionen
 geworben wird,
+
+c
+
 Veröffentlichungen im Zusammenhang mit Wahlen und Abstimmungen von Bund, Kanton,
 Amtsbezirken und Gemeinden.
 
@@ -160,6 +134,7 @@ Gesteckte Beilagen dürfen keinen politischen Inhalt aufweisen.
 Art. 14
 Abweisung unzulässiger Veröffentlichungen
 1 Die Verlegerin oder der Verleger weist unzulässige Inserate oder Beilagen ab.
+
 2 Die Abweisung erfolgt auf Verlangen schriftlich. Sie ist zu begründen und mit einer
 
 Rechtsmittelbelehrung zu versehen.
@@ -171,7 +146,7 @@ Verwaltungsbeschwerde erhoben werden.
 2 Gegen den Entscheid der Staatskanzlei kann beim Regierungsrat Verwaltungsbeschwerde erhoben
 
 werden. Dieser entscheidet endgültig.
-3 Im übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege [BSG 155.21] .
+3 Im übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege [BSG 155.21].
 
 3. Bernische Systematische Gesetzessammlung (BSG)
 Art. 16
@@ -186,7 +161,6 @@ Nichtaufnahme von Erlassen
 In der Bernischen Amtlichen Gesetzessammlung veröffentlichte Erlasse mit einer Geltungsdauer von
 weniger als einem Jahr werden nicht in die Bernische Systematische Gesetzessammlung aufgenommen.
 4. Abonnemente
-
 Art. 19
 1 Die Bernische Amtliche Gesetzessammlung und die Amtsblätter sind im Abonnement erhältlich.
 2 Die Bernische Systematische Gesetzessammlung ist als ganzes oder nach einzelnen Teilen getrennt bei
@@ -209,7 +183,13 @@ Im Namen des Regierungsrates
 Der Präsident: Fehr
 Der Staatsschreiber: Nuspliger
 Anhang
-23. 6. 1993 V GS 1993/443, in Kraft am 1. 1. 1994
+
+23.6.1993 V
+GS 1993/443, in Kraft am 1. 1. 1994
 Änderungen
-25. 10. 1995 V Submissionsverordnung, BAG 95–105 (II.), in Kraft am 1. 1. 1996
-27. 2. 2002 V BAG 02–19, in Kraft am 1. 5. 2002
+25.10.1995 V
+Submissionsverordnung, BAG 95–105 (II.), in Kraft am 1. 1. 1996
+27.2.2002 V
+BAG 02–19, in Kraft am 1. 5. 2002
+18.10.2006 V
+BAG 06–107, in Kraft am 1. 1. 2007
