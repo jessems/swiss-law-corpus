@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "711c"
 title: "Verordnung zum Schutz des Sempachersees und seiner Ufer"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/60885/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/60886/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11521"
 format: "pdf"
 ---
@@ -70,17 +70,18 @@ Schutzpläne sind Bestandteil dieser Verordnung.
 1
 
 Die Pläne liegen in den Kanzleien der Gemeinden Eich, Neuenkirch, Nottwil, Oberkirch, Schenkon,
-Sempach und Sursee sowie beim Amt für Natur- und Landschaftsschutz zur Einsicht auf.
+Sempach und Sursee sowie bei der Dienststelle Umwelt und Energie 1a zur Einsicht auf.
 2
 
 §4
 
 Markierung
 
-Die Ruhezonen für Wasservögel und die Reservatzone werden durch das Amt für Natur- und
-Landschaftsschutz markiert, soweit dafür ein Bedarf besteht und die Berufsfischerei nicht behindert wird.
+Die Ruhezonen für Wasservögel und die Reservatzone werden durch die Dienststelle Umwelt und Energie
+markiert, soweit dafür ein Bedarf besteht und die Berufsfischerei nicht behindert wird.
 
 II. Schutz- und Nutzungsbestimmungen
+
 1. Nutzungsbeschränkungen für die einzelnen Zonen
 
 §5
@@ -131,13 +132,12 @@ b. das Schwimmen.
 Erlaubt ist zudem das Angeln vom ruhig liegenden Schiff aus vom 15. August bis 15. November.
 
 §8
-1
 
 Ruhezone B
 
 In der Ruhezone B für Wasservögel sind sämtliche Erholungs- und Sportaktivitäten während der Brutzeit
-
 vom 1. April bis 15. August verboten.
+1
 
 2
 
@@ -198,12 +198,10 @@ und die Kantonsstrasse K48 besonders betroffen sind, bleiben Lärmschutzmassnahm
 zum Bau eines Rad-/Gehweges vorbehalten.
 3
 
-4
-
 In der Uferschutzzone sind Einrichtungen für den Privatgebrauch gestattet (Tische, Sitzbänke, Cheminées,
-
 Spielgeräte und dergleichen), wenn sie zur Wasserzone einen Abstand von mindestens 8 m einhalten und
 sich in die Uferlandschaft eingliedern. Für kleine Grundstücke können Ausnahmen gestattet werden.
+4
 
 Die Pflege von Gärten, die zu bewohnten Bauten gehören, ist gestattet, wobei ausser eigenem Kompost
 keine Dünger und keine Pflanzenschutzmittel verwendet werden dürfen.
@@ -429,7 +427,7 @@ Seeanstösserinnen und Seeanstössern ist der Zugang zu den eigenen Bauten und A
 
 4)
 
-Vorbehalten bleiben abweichende Vereinbarungen mit dem Amt für Natur- und Landschaftsschutz.
+Vorbehalten bleiben abweichende Vereinbarungen mit der Dienststelle Umwelt und Energie.
 
 5)
 
@@ -440,20 +438,20 @@ zulässig ausserhalb des unmittelbaren Uferbereichs
 Pflege und Bewirtschaftung der Reservat- und der Naturschutzzone
 
 Die Bewirtschafterinnen und Bewirtschafter pflegen und bewirtschaften die Flächen der Reservat- und der
-Naturschutzzone. Das Amt für Natur- und Landschaftsschutz kann mit ihnen Pflege- und
+Naturschutzzone. Die Dienststelle Umwelt und Energie kann mit ihnen Pflege- und
 Bewirtschaftungsvereinbarungen abschliessen.
 1
 
 Die Streueflächen sind einmal pro Jahr zu mähen. Die extensiv genutzten Wiesen dürfen zwei- bis dreimal
 pro Jahr gemäht werden. Streueflächen dürfen frühestens am 15. September, extensiv genutzte Wiesen
 frühestens am 15. Juni gemäht werden; das Schnittgut ist bis 15. Februar wegzuführen. Besteht eine
-Bewirtschaftungsvereinbarung mit dem Amt für Natur- und Landschaftsschutz, gelten die darin festgelegten
+Bewirtschaftungsvereinbarung mit der Dienststelle Umwelt und Energie, gelten die darin festgelegten
 Schnittintervalle und -zeitpunkte.
 2
 
 3
 
-Der Unterhalt bestehender Gräben ist in Absprache mit dem Amt für Natur- und Landschaftsschutz zulässig.
+Der Unterhalt bestehender Gräben ist in Absprache mit der Dienststelle Umwelt und Energie zulässig.
 
 Wird die Pflege der Reservat- oder der Naturschutzzone vernachlässigt, kann der Kanton
 Ersatzmassnahmen treffen.
@@ -489,8 +487,8 @@ Der Schutz, die Nutzung und die Pflege der Gehölze richten sich nach den Bestim
 zum Schutz der Hecken, Feldgehölze und Uferbestockungen vom 19. Dezember 1989 6 .
 1
 
-Die Bewilligung für das Fällen von Bäumen im Schutzgebiet erteilt das Amt für Natur- und
-Landschaftsschutz. Im Wald ist die Revierförsterin oder der Revierförster zuständig 7 .
+Die Bewilligung für das Fällen von Bäumen im Schutzgebiet erteilt die Dienststelle Umwelt und Energie.
+Im Wald ist die Revierförsterin oder der Revierförster zuständig 7 .
 2
 
 Für Ufergehölze oder andere Pflanzungen sind einheimische, standortgerechte Baum- und Straucharten zu
@@ -501,7 +499,7 @@ verwenden.
 
 Revitalisierung
 
-Das Amt für Natur- und Landschaftsschutz fördert die Wiederherstellung der natürlichen Ried- und
+Die Dienststelle Umwelt und Energie fördert die Wiederherstellung der natürlichen Ried- und
 Ufervegetation oder anderer naturnaher und standortgerechter Lebensräume für Tiere und Pflanzen.
 1
 
@@ -537,11 +535,12 @@ Zuständigkeit
 
 Zuständig ist
 
-a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG das Raumplanungsamt gemäss § 58 der
-Planungs- und Bauverordnung vom 27. November 2001 9 ,
-b. für andere Ausnahmebewilligungen das Amt für Natur- und Landschaftsschutz.
+a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung,
+Wirtschaftsförderung und Geoinformation 8a gemäss § 58 der Planungs- und Bauverordnung vom 27.
+November 2001 9 ,
+b. für andere Ausnahmebewilligungen die Dienststelle Umwelt und Energie.
 
-Über ein Bewilligungsgesuch zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Naturund Heimatschutz vom 1. Juli 1966 10 entscheidet das Amt für Natur- und Landschaftsschutz.
+Über ein Bewilligungsgesuch zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Naturund Heimatschutz vom 1. Juli 1966 10 entscheidet die Dienststelle Umwelt und Energie.
 2
 
 III. Widerhandlungen
@@ -550,9 +549,9 @@ III. Widerhandlungen
 Strafbestimmungen
 
 Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss §
-53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz 11 mit Gefängnis bis zu einem Jahr oder
-mit Busse bis 100000 Franken bestraft. In leichten Fällen oder wenn der Täter fahrlässig handelt, ist die
-Strafe Haft oder Busse bis 40000 Franken.
+53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz 11 mit Freiheitsstrafe bis zu einem Jahr
+oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter fahrlässig handelt, ist die Strafe Busse bis
+40000 Franken. 11a
 1
 
 Wer die Vorschriften der §§ 5 Absatz 3, 7, 8, 10 Absatz 3, 14, 15 Absätze 2 und 3 und 16 Absätze 1 und 2
@@ -577,3 +576,60 @@ Luzern, 14. Februar 2003
 Im Namen des Regierungsrates
 Schultheiss: Margrit Fischer-Willimann
 Staatsschreiber: Viktor Baumeler
+
+* G 2003 13
+1 SRL Nr. 709a
+1a Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde in den §§ 3, 4, 14, 15, 17, 18 und 20 die
+Bezeichnung «Amt für Natur- und Landschaftsschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+2 SRL Nr. 760
+3 SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+4 SR 700.1
+5 SRL Nr. 703a
+6 SRL Nr. 717
+7 § 21 Kantonales Waldgesetz (SRL Nr. 945)
+8 SR 101
+8a Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Raumplanungsamt»
+durch «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» ersetzt.
+9 SRL Nr. 736
+10 SR 451
+11 SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+11a Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
+12 V XVI 860 (SRL Nr. 711c)
+
+Tabelle der Änderungen der Verordnung zum Schutz des Sempachersees und seiner Ufer vom 14.
+Februar 2003 (G 2003 13)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+12. 12. 06
+
+—
+
+G 2006 451
+
+§ 21
+
+geändert
+
+1
