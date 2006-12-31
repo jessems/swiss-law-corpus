@@ -4,8 +4,8 @@ sr: "194.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/410"
 title: "Bundesgesetz vom 24. März 2000 über die Pflege des schweizerischen Erscheinungsbildes im Ausland"
 lang: "de"
-version: "2000-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/410/20001115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-410-20001115-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/410/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-410-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,12 @@ Erscheinungsbildes im Ausland
 
 194.1
 
-vom 24. März 2000 (Stand am 7. November 2000)
+vom 24. März 2000 (Stand am 27. Dezember 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 54 Absatz 1 der Bundesverfassung1,
 nach Einsicht in die Botschaft des Bundesrates vom 8. September 19992,
 beschliesst:
-
 Art. 1
 
 Gegenstand
@@ -42,7 +41,9 @@ Personen und Institutionen und beschafft die notwendigen Informationen zur Wahrn
 2 Sie erarbeitet und aktualisiert regelmässig Grundbotschaften, die der Vermittlung
 
 eines realistischen und positiven Bildes der Schweiz im Ausland förderlich sind.
-3 Sie arbeitet insbesondere mit den betroffenen Bundesämtern und den Auslandsvertretungen des Eidgenössischen Departementes für auswärtige Angelegenheiten
+3 Sie arbeitet insbesondere mit den betroffenen Bundesämtern und den Auslands-
+
+vertretungen des Eidgenössischen Departementes für auswärtige Angelegenheiten
 eng zusammen.
 4 Sie steht in Verbindung mit schweizerischen Unternehmen im Ausland, mit den
 
@@ -63,7 +64,6 @@ BBl 1999 9559
 1
 
 194.1
-
 Art. 3
 
 Pflege des schweizerischen Erscheinungsbildes
@@ -114,12 +114,7 @@ c.
 
 den Leiter oder die Leiterin der Geschäftsstelle.
 
-Art. 7
-
-Verwaltungsrechtspflege
-
-Verfügungen der Geschäftsstelle und der Kommission unterliegen der Beschwerde
-an das Eidgenössische Departement für auswärtige Angelegenheiten.
+Art. 73
 Art. 8
 
 Berichterstattung
@@ -131,22 +126,28 @@ Ausführungsbestimmungen
 
 1 Der Bundesrat erlässt die Ausführungsbestimmungen.
 2 Er regelt im Rahmen der bestehenden gesetzlichen Vorschriften die Organisation
-von Präsenz Schweiz sowie deren Stellung gegenüber Bundesbehörden und Organisationen, die für die Präsenz der Schweiz im Ausland tätig sind.
-3 Er legt die Voraussetzungen für die Unterstützung von Massnahmen zum Zwecke
 
-der Pflege des schweizerischen Erscheinungsbildes im Ausland fest.
+von Präsenz Schweiz sowie deren Stellung gegenüber Bundesbehörden und Organisationen, die für die Präsenz der Schweiz im Ausland tätig sind.
+
+3
 
 2
+
+Aufgehoben durch Ziff. I 4 der V der BVers vom 20. Dez. 2006 über die Anpassung von
+Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759).
 
 194.1
 
 Bundesgesetz
 
+3 Er legt die Voraussetzungen für die Unterstützung von Massnahmen zum Zwecke
+
+der Pflege des schweizerischen Erscheinungsbildes im Ausland fest.
 Art. 10
 
 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 19. März 19763 über die Einsetzung einer Koordinationskommission für die Präsenz der Schweiz im Ausland wird aufgehoben.
+Das Bundesgesetz vom 19. März 19764 über die Einsetzung einer Koordinationskommission für die Präsenz der Schweiz im Ausland wird aufgehoben.
 Art. 11
 
 Übergangsbestimmung
@@ -160,10 +161,10 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 15. November 20004
+Datum des Inkrafttretens: 15. November 20005
 
-3
 4
+5
 
 [AS 1976 2087]
 BRB vom 25. Okt. 2000 (AS 2000 2587).
