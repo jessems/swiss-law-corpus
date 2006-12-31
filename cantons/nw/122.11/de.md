@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "122.11"
 title: "Vollziehungsverordnung zum Gesetz über die Niederlassung der Schweizer"
 lang: "de"
-version: "2003-10-01"
-source: "https://www.lexfind.ch/tolv/68346/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/68347/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13332"
 format: "pdf"
 ---
@@ -76,7 +76,7 @@ Der Heimatschein wird durch das kantonale Zivilstandsamt ausgestellt.
 
 Formulare 8
 
-Die zuständige Direktion legt m Rahmen der Bundesvorschriften die Gestaltung der Heimatscheinformulare fest.
+Die zuständige Direktion legt im Rahmen der Bundesvorschriften die Gestaltung der Heimatscheinformulare fest.
 § 5
 
 Kontrolle 8
@@ -195,8 +195,7 @@ muss, dass der Wegzug endgültig ist.
 
 Strafbestimmung
 
-Wer die Meldepflicht oder trotz Aufforderung die Pflicht zur Hinterlegung der Schriften verletzt, wird mit Busse oder Haft
-bestraft.
+Wer die Meldepflicht oder trotz Aufforderung die Pflicht zur Hinterlegung der Schriften verletzt, wird mit Busse 9 bestraft.
 § 33
 
 Rechtsmittel
@@ -238,7 +237,7 @@ die Verordnung vom 4. Juli 1969 über die Ausweisschriften.
 Endnoten
 1
 
-A 1981, 1089, 1314
+A 1981, 1089, 1314; vom Bund genehmigt am 18. Dezember 1996
 
 2
 
@@ -267,3 +266,7 @@ Fassung gemäss Regierungsratsbeschluss vom 17. Dezember 2002, A 2002, 2022; in 
 8
 
 Fassung gemäss Landratsbeschluss vom 25. Juni 2003, A 2003, 825, 1221; in Kraft seit 1. Oktober 2003
+
+9
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
