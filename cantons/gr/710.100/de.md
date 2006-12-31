@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.100"
 title: "Gesetz über den Finanzhaushalt des Kantons Graubünden"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/43664/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/43666/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8140"
 format: "pdf"
 ---
@@ -342,9 +342,9 @@ für jährliche Mehrausgaben bis 20 Prozent eines Verpflichtungskredites;
 
 h)
 
-für Kreditumlagerungen jeweils innerhalb der Konten Personalaufwand und Sachaufwand einer Dienststelle sowie
-innerhalb der Ausbaukredite der einzelnen Strassenkategorien;
+4 Für Kreditumlagerungen im Bereich der Personalaufwendungen der kantonalen Verwaltung sowie jeweils
 
+innerhalb der Sachaufwandkredite einer Dienststelle und der Ausbaukredite der einzelnen Strassenkategorien;
 i)
 
 für Ausgaben, welche die Regierung in eigener Kompetenz beschliessen kann.
@@ -406,10 +406,12 @@ Art.
 
 Ausgabenkompetenzen
 
-1 Für die Kompetenz zur Bewilligung neuer Ausgaben gelten die Bestimmungen über das Finanzreferendum 4 . Werden
+1 Für die Kompetenz zur Bewilligung neuer Ausgaben gelten die Bestimmungen über das Finanzreferendum 5 . Werden
 
 die Grenzen des fakultativen Finanzreferendums erreicht, ist eine besondere Botschaft an den Grossen Rat zu richten.
-2 Gebundene Ausgaben bewilligt der Grosse Rat unabhängig von ihrem Umfang über das Budget. Er kann vorgängig
+2 Gebundene Ausgaben bewilligt der Grosse Rat
+
+unabhängig von ihrem Umfang über das Budget. Er kann vorgängig
 
 auch Verpflichtungskredite beschliessen.
 Art.
@@ -724,7 +726,7 @@ die Regierung bei ihrer Finanzaufsicht über die kantonale Verwaltung.
 
 Finanz- und Verwaltungskontrolle.
 5 Sie bildet administrativ eine Dienststelle des Finanz- und Militärdepartementes.
-6 Der Grosse Rat erlässt nähere Bestimmungen zur Finanzkontrolle in einer Verordnung. 5
+6 Der Grosse Rat erlässt nähere Bestimmungen zur Finanzkontrolle in einer Verordnung. 6
 
 Art.
 
@@ -760,26 +762,22 @@ Art.
 
 Ausführungsbestimmungen
 
-Die Regierung erlässt die Ausführungsbestimmungen. 6
+Die Regierung erlässt die Ausführungsbestimmungen. 7
 Art.
 
 45
 
 Aufhebung von Erlassen
 
-Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über den Finanzhaushalt vom 7. Juni 1998 7 aufgehoben.
+Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über den Finanzhaushalt vom 7. Juni 1998 8 aufgehoben.
 Art.
 
 46
 
 Änderung von Erlassen
 
-Das Wasserrechtsgesetz vom 12. März 1995 8 wird wie folgt geändert:
-Art.
-
-13
-
-Beteiligungen des Kantons an Kraftwerkunternehmen
+Das Wasserrechtsgesetz vom 12. März 1995 9 wird wie folgt geändert:
+Art. 13 Beteiligungen des Kantons an Kraftwerkunternehmen
 Über die Beteiligung des Kantons an Kraftwerkunternehmen entscheidet:
 
 Art.
@@ -799,7 +797,6 @@ Im Falle der Aufstockung einer bestehenden Beteiligung: die Regierung. Dieser En
 Die mit In-Kraft-Treten dieses Gesetzes erforderlichen Überführungen von Vermögenswerten vom Finanz- ins
 Verwaltungsvermögen werden ohne weiteres Ausgabenbewilligungsverfahren über die Bestandesrechnung
 vorgenommen.
-
 Art.
 
 48
@@ -807,10 +804,10 @@ Art.
 Referendum und In-Kraft-Treten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens dieses Gesetzes. 9
+2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens dieses Gesetzes. 10
 3 Artikel 10 Absatz 2, Artikel 18 Absatz 3, Artikel 20 Absatz 1 und Absatz 2 Buchstabe i), Artikel 21 und Artikel 46 treten
 
-nur in Kraft, wenn die Revision von Artikel 35 der Kantonsverfassung angenommen worden ist. 10
+nur in Kraft, wenn die Revision von Artikel 35 der Kantonsverfassung angenommen worden ist. 11
 4 Sofern die Revision von Artikel 35 der Kantonsverfassung abgelehnt wird, bleiben Artikel 9 Absatz 3, Artikel 18 Absatz
 
 1 und Artikel 20 des Finanzhaushaltsgesetzes vom 7. Juni 1998 unverändert in Kraft.
@@ -819,38 +816,38 @@ Endnoten
 
 BR 110.100
 
-2
-
-Seite 93
-
 3
 
 GRP 2004/05, 137
 
 4
 
-Art. 16 Ziff. 4 KV, BR 110.100
+Fassung gemäss Art. 71, Ziff. 2 Personalgesetz, BR 170.400; am 1. Januar 2007 in Kraft getreten.
 
 5
 
-BR 710.300
+Art. 16 Ziff. 4 KV, BR 110.100
 
 6
 
-BR 710.110
+BR 710.300
 
 7
 
-AGS 1998, 4099
+BR 710.110
 
 8
 
-BR 810.100
+AGS 1998, 4099
 
 9
 
-Mit RB vom 14. Dezember 2004 auf den 1. Januar 2005 in Kraft gesetzt.
+BR 810.100
 
 10
+
+Mit RB vom 14. Dezember 2004 auf den 1. Januar 2005 in Kraft gesetzt.
+
+11
 
 Die Revision von Art. 35 KV wurde mit Volksbeschluss vom 26. September 2004 angenommen.
