@@ -1,31 +1,28 @@
 ---
 jurisdiction: "NE"
 number: "821.102"
-title: "Arrêté fixant les normes de classification et le montant des subsides en matière d'assurance-maladie obligatoire des soins pour l'année 2006"
+title: "Arrêté fixant les normes de classification et le montant des subsides en matière d'assurance-maladie obligatoire des soins pour l'année 2007"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/54732/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/54733/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10298"
 format: "pdf"
 ---
 
 821.102
-21
-décembre
-2005
+29
+novembre
+2006
 
 Arrêté
 fixant les normes de classification et le montant
-des subsides en matière d'assurance-maladie
-obligatoire des soins pour l'année 2006
+des subsides en matière d’assurance-maladie
+obligatoire des soins pour l’année 2007
 
-Etat au
-1er janvier 2006
-
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
+Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l’assurance-maladie (LAMal), du 18 mars 19941);
-vu la loi d’introduction de la loi fédérale sur l’assurance-maladie (ci-après:
-LILAMal), du 4 octobre 19952);
+vu la loi d’introduction de la loi fédérale sur l’assurance-maladie (LILAMal), du
+4 octobre 19952);
 vu le règlement d’application de la loi d’introduction de la loi fédérale sur
 l’assurance-maladie (RALILAMal), du 31 janvier 19963);
 vu la loi sur les contributions directes (LCdir), du 21 mars 20004);
@@ -40,43 +37,34 @@ de référence
 
 Article premier Les personnes soumises à l'assurance-maladie obligatoire,
 affiliées auprès d’un assureur autorisé au sens de la législation fédérale, sont
-classifiées dans le courant de l'année 2006 sur la base des données
-disponibles résultant de leur déclaration fiscale 2005.
+classifiées dans le courant de l'année 2007 sur la base des données
+disponibles résultant de leur déclaration fiscale 2006.
 
 Cercle des
 bénéficiaires
-a) en général
+a) bas revenus
 
 Art. 2 1Les assurés majeurs, qui ne sont pas en formation initiale au sens de
-l'article 6, dont le revenu déterminant est égal ou inférieur à 28.800 francs pour
-une personne seule et 42.300 francs pour un couple, bénéficient de subsides
-pour le paiement de leurs primes, au sens des articles 8 et 9.
+l'article 7, dont le revenu déterminant est égal ou inférieur à 29.600 francs pour
+une personne seule et 44.400 francs pour un couple, bénéficient de subsides
+pour le paiement de leurs primes, au sens des articles 9 et 10.
 2
 
-Les limites de revenu déterminant sont augmentées d'un supplément de
-10.000 francs pour chaque enfant mineur à charge.
-b) enfant mineur
+Les limites de revenu déterminant sont augmentées, par enfant mineur à
+charge, d'un supplément de
+– 10.000 francs pour le premier enfant
+– 9.000 francs pour le second
+– 8.000 francs pour le troisième
+– 7.000 francs pour le quatrième
+– 6.000 francs pour le cinquième
+– 5.000 francs dès le sixième.
+b) autres revenus
 
-Art. 3
-ans.
-
-1
-
-Est considéré comme "enfant mineur" l'enfant à charge âgé de 0 à 18
-
-2
-
-La catégorie de classification correspond à celle obtenue par le ou les parents
-auquel/auxquels l'enfant est rattaché.
-c) jeune adulte en
-formation
-initiale
-
-Art. 4 1Est considéré comme "jeune adulte en formation" l'enfant majeur à
-charge, âgé de 19 à 25 ans, dont la formation correspond à celle définie à
-l'article 6.
-
-FO 2005 No 100
+Art. 3 L’enfant mineur ou le jeune adulte en formation initiale issu d’une
+famille dont le revenu déterminant est au maximum de Fr. 15.000 plus élevé
+que les limites prévues à l'article 2, est classifié dans la catégorie "OSL"
+(objectif social LAMal).
+FO 2006 No 92
 1)
 RS 832.10
 2)
@@ -89,44 +77,68 @@ RSN 631.0
 1
 
 821.102
+c) enfant mineur
+
+Art. 4
+ans.
+
+1
+
+Est considéré comme "enfant mineur" l'enfant à charge âgé de 0 à 18
+
 2
 
-Le revenu déterminant du ou des parents débiteur(s) de l'obligation d'entretien
-du jeune adulte en formation, augmenté par analogie du supplément prévu à
-l'article 2, alinéa 2, fixe sa catégorie de classification.
+La catégorie de classification correspond à celle obtenue par le ou les parents
+auquel/auxquels l'enfant est rattaché.
+d) jeune adulte en
+formation
+initiale
+
+Art. 5 1Est considéré comme "jeune adulte en formation initiale" l'enfant
+majeur à charge, âgé de 19 à 25 ans, dont la formation correspond à celle
+définie à l'article 7.
+2
+
+Le revenu déterminant du ou des parent(s) débiteur(s) de l'obligation
+d'entretien du jeune adulte en formation, augmenté par analogie du
+supplément prévu à l'article 2, alinéa 2, fixe, cas échéant, le droit au subside
+de la catégorie OSL. En concours avec des d'enfants mineurs, le supplément
+est celui prévu pour l'enfant mineur suivant.
 3
 
 Cas échéant, le calcul du revenu déterminant tient compte des éventuels
 revenus et fortune propres du jeune adulte.
 4
 
-Le subside correspond à celui prévu pour les "jeunes adultes en formation de
-19 à 25 ans".
-d) autres adultes
+Le subside correspond à celui prévu pour les "jeunes adultes en formation
+initiale de 19 à 25 ans".
+e) autres adultes
 en formation
 initiale
 
-Art. 5 1Est considéré comme "adulte en formation" l'enfant majeur à chargé,
-âgé de plus de 25 ans, dont la formation correspond à celle définie à l'article 6.
+Art. 6 1Est considéré comme "adulte en formation initiale" l'enfant majeur à
+charge, dès 26 ans, dont la formation correspond à celle définie à l'article 7.
 2
 
-Le revenu déterminant du ou des parents débiteur(s) de l'obligation d'entretien
-de l'adulte en formation, augmenté par analogie du supplément prévu à l'article
-2, alinéa 2, fixe sa catégorie de classification.
+Le revenu déterminant du ou des parent(s) débiteur(s) de l'obligation
+d'entretien de l'adulte en formation initiale, augmenté par analogie du
+supplément prévu à l'article 2, alinéa 2, fixe sa catégorie de classification. En
+concours avec des enfants mineurs, le supplément est celui prévu pour l'enfant
+mineur suivant.
 3
 
 Cas échéant, le calcul du revenu déterminant tient compte des éventuels
-revenus et fortune propres de l'adulte en formation.
+revenus et fortune propres de l'adulte en formation initiale.
 4
 
-Le subside correspond à celui prévu pour les "adultes dès 19 ans, sans
-enfants à charge".
-e) définition de la
+Le subside correspond à celui prévu pour les "adultes en formation initiale dès
+26 ans".
+f) définition de la
 formation
 initiale
 
-Art. 6 1Par formation initiale, on entend le cycle fondant l'obligation d'entretien
-des parents au sens de l'article 277 du code civil, dans la mesure où la
+Art. 7 1Par formation initiale, on entend le cycle fondant l'obligation d'entretien
+des parents au sens de l'article 277 du code civil suisse, dans la mesure où la
 formation entreprise permet d'accéder au marché du travail.
 2
 
@@ -147,40 +159,37 @@ Les cas de rigueur sont réservés.
 Catégories de
 classification
 
-Art. 7 1Sous réserve des personnes bénéficiaires de l'aide sociale matérielle
+2
+
+Art. 8 1Sous réserve des personnes bénéficiaires de l'aide sociale matérielle
 ou de prestations complémentaires à l'AVS/AI (PC AVS/AI), les bénéficiaires
+
+821.102
 de subsides sont répartis en fonction de leur revenu déterminant dans l'une
 des catégories de classification.
 2
 
 La catégorie de classification détermine le montant maximum des subsides,
-conformément à l'article 10.
+conformément à l'article 12.
 a) personnes
 seules
 
-Art. 8 Les personnes majeures, célibataires, veuves, divorcées ou séparées
+Art. 9 Les personnes majeures, célibataires, veuves, divorcées ou séparées
 sont classifiées, selon leur revenu déterminant, dans les catégories suivantes:
 Catégories
+
+Revenu déterminant.
 
 Catégorie 1
 Catégorie 2
 Catégorie 3
-
-2
-
-Revenu déterminant.
-
-sup. à Fr. 23.401.–
-sup. à Fr. 26.101.–
-
-égal ou inf. à Fr. 23.400.–
-égal ou inf. à Fr. 26.100.–
-égal ou inf. à Fr. 28.800.–
-
-821.102
 b) couples
 
-Art. 9 Les personnes mariées, ainsi que celles vivant en communauté
+égal ou inf. à Fr. 24.100.–
+sup. à Fr. 24.101.– égal ou inf. à Fr. 26.800.–
+sup. à Fr. 26.801.– égal ou inf. à Fr. 29.600.–
+
+Art. 10 Les personnes mariées, ainsi que celles vivant en communauté
 domestique au sens de l’article 21 LILAMal, sont classifiées, selon leur revenu
 déterminant, dans les catégories suivantes:
 Catégories
@@ -190,24 +199,185 @@ Revenu déterminant.
 Catégorie 1
 Catégorie 2
 Catégorie 3
+c) Catégorie OSL
+
+sup. à Fr. 36.101.–
+sup. à Fr. 40.301.–
+
+égal ou inf. à Fr. 36.100.–
+égal ou inf. à Fr. 40.300.–
+égal ou inf. à Fr. 44.400.–
+
+Art. 11 Les enfants et les jeunes adultes en formation initiale sont classifiés
+dans la catégorie "OSL" pour autant que le revenu déterminant de la famille
+dont ils dépendent se situe dans les limites suivantes:
+a) un parent seul avec
+Nombre
+d'enfant(s) et/ou
+jeune(s)
+adulte(s) en
+formation
+initiale
+1
+2
+3
+4
+5
+6
+7
+8
+9
+
+de Fr.
+
+à Fr.
+
+Fr.
+
+Subside pour
+jeune adulte
+en formation
+initiale
+Fr.
+
+39.601.–
+48.601.–
+56.601.–
+63.601.–
+69.601.–
+74.601.–
+79.601.–
+84.601.–
+89.601.–
+
+54.600.–
+63.600.–
+71.600.–
+78.600.–
+84.600.–
+89.600.–
+94.600.–
+99.600.–
+104.600.–
+
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
+43.–
+
+153.–
+153.–
+153.–
+153.–
+153.–
+153.–
+153.–
+153.–
+153.–
+
+Limites de revenu déterminant
+
+Subside pour
+enfant
+
+b) un couple avec
+Nombre
+d'enfant(s) et/ou
+jeune(s)
+adulte(s) en
+formation
+initiale
+1
+2
+3
+4
+
+de Fr.
+
+à Fr.
+
+Fr.
+
+Subside pour
+jeune adulte
+en formation
+initiale
+Fr.
+
+54.401.–
+63.401.–
+71.401.–
+78.401.–
+
+69.400.–
+78.400.–
+86.400.–
+93.400.–
+
+43.–
+43.–
+43.–
+43.–
+
+153.–
+153.–
+153.–
+153.–
+
+Limites de revenu déterminant
+
+Subside pour
+enfant
+
+3
+
+821.102
+5
+6
+7
+8
+9
 Montants des
 subsides
 
-sup. à Fr. 34.201.–
-sup. à Fr. 37.801.–
+84.401.–
+89.401.–
+94.401.–
+99.401.–
+104.401.–
 
-égal ou inf. à Fr. 34.200.–
-égal ou inf. à Fr. 37.800.–
-égal ou inf. à Fr. 42.300.–
+99.400.–
+104.400.–
+109.400.–
+114.400.–
+119.400.–
 
-Art. 105) 1Les montants maximums des subsides, par catégorie, pour la
-franchise annuelle au sens de l'article 103, alinéa 1, OAMal sont les
+43.–
+43.–
+43.–
+43.–
+43.–
+
+153.–
+153.–
+153.–
+153.–
+153.–
+
+Art. 12 1Les montants maximums des subsides, par catégorie, pour la
+franchise annuelle au sens de l'article 103, alinéa 1, OAMal, sont les suivants:
 
 Catégories
 
 1
 2
 3
+OSL
 Aide sociale
 PC AVS/AI
 
@@ -218,80 +388,75 @@ Fr.
 55.–
 43.–
 43.–
+43.–
 86.–
 86.–
 
 Jeunes
-Adultes de Adultes de
+Jeunes
+Adultes en
 adultes en
-19 à 25
-19 à 25
+adultes actifs formation
 formation
-ans sans ans avec
 (de 19 à 25
-enfant(s) enfant(s)
+initiale
+initiale (de
 ans)
+(dès 26 ans)
+19 à 25 ans)
 Fr.
-152.–
-152.–
-152.–
-304.–
-304.–
+153.–
+153.–
+153.–
+153.–
+306.–
+306.–
 
 Fr.
-40.–
-30.–
-20.–
-304.–
-304.–
+152.–
+113.–
+76.–
+-.306.–
+306.–
 
 Fr.
-178.–
-88.–
-44.–
-304.–
-304.–
+153.–
+153.–
+153.–
+153.–
+367.–
+367.–
 
 Adultes
-Adultes dès
-dès
-26 ans
-26 ans
-avec
-sans
-enfant(s)
-enfant(s)
+actifs
+dès 26 ans
 Fr.
-40.–
-30.–
-20.–
-362.–
-362.–
-
-Fr.
-178.–
-88.–
-44.–
-362.–
-362.–
+184.–
+138.–
+93.–
+-.367.–
+367.–
 
 2
 
 Les montants prévus à l'alinéa 1 sont diminués dans la même mesure que les
 réductions accordées par les assureurs en cas de formes particulières
-d'assurances au sens de l'article 62 LAMal ainsi qu'en cas de suspension de la
-couverture des accidents.
+d'assurances au sens de l'article 62 LAMal.
 3
 
 Les primes des assurés bénéficiaires de l'aide sociale matérielle, dépassant le
 montant prévu à l'alinéa 1, sont provisoirement prises en charge intégralement
 jusqu'au terme de résiliation de l'assurance le plus proche, à partir duquel le
 montant maximum prévu est applicable.
+4
+
+Pour les cas de rigueur reconnus au sens de l'article 42, alinéa 2, RALILAMal,
+le subside correspond au celui prévu pour les adultes en formation initiale.
 Revenu
 déterminant
 
-Art. 11 1Le revenu déterminant se fonde sur les données disponibles
-résultant de la déclaration fiscale 2005 et se compose:
+Art. 13 1Le revenu déterminant se fonde sur les données disponibles
+résultant de la déclaration fiscale 2006 et se compose:
 a) du revenu effectif tel qu'il ressort du chiffre 5.5 (colonne revenu) de la
 déclaration fiscale, à l'exclusion des valeurs locatives privées (chiffres 4.1 et
 4.2), et sous seules déductions des cotisations AVS/AI/APG/AC versées par
@@ -308,18 +473,14 @@ un couple et 5000 francs par enfant mineur à charge.
 Le revenu effectif des assurés bénéficiant de rentes de vieillesse, de retraite,
 d'invalidité, viagères, d'accident ou de rentes militaires est calculé en prenant
 en compte la totalité des rentes versées.
-
-5)
-
-Teneur selon A du 23 janvier 2006 (FO 2006 N° 7) avec effet rétroactif au 1er janvier 2006
-
-3
-
-821.102
 3
 
 Les loyers, fermages et autres rendements au sens des chiffres 4.1 et 4.2 de
 la déclaration fiscale, à l'exclusion de la valeur locative privée, sont pris en
+
+4
+
+821.102
 considération sous les seules déductions de la part d'éventuels frais d'entretien
 et d'intérêts passifs (chiffre 6.2) y afférents.
 4
@@ -334,7 +495,7 @@ maximum 10.000 francs.
 Assurés soumis à
 l'impôt à la source
 
-Art. 12 1En dérogation à l’article premier, les assurés soumis à l'impôt à la
+Art. 14 1En dérogation à l’article premier, les assurés soumis à l'impôt à la
 source sont reclassifiés sur la base des données déterminantes résultant de la
 décision de taxation fiscale définitive de l'année précédente.
 2
@@ -342,43 +503,37 @@ décision de taxation fiscale définitive de l'année précédente.
 Pour le surplus, les dispositions du présent arrêté sont applicables par
 analogie au calcul du revenu déterminant.
 Classification des
-jeunes adultes en
-formation
+jeunes adultes et
+des adultes en
+formation initiale
 
-Art. 13 1Les jeunes adultes en formation au sens de l'article 6 sont
-exclusivement classifiés sur demande.
+Art. 15 1Le jeune adulte et l'adulte en formation initiale au sens de l'article 7
+sont exclusivement classifiés sur demande, selon les règles fixées à l'article 41
+RALILAMal.
 2
 
-La demande doit être présentée au service de l'assurance-maladie (ci-après:
-le SAM) jusqu'au 31 mars de l'année courante.
+L’assuré est tenu de déposer, à l'appui de sa demande, tous les justificatifs
+utiles à établir notamment:
+a) sa formation;
+b) la situation financière de ses parents.
 3
 
-Le subside est accordé cas échéant pour l'année civile.
-
-4
-
-En cas de cessation de formation, l'assuré est tenu d'en informer le SAM sans
-délai afin que la classification soit adaptée en conséquence.
-5
-
-Les assurés sont tenus de déposer, à l'appui de leur demande, tous les
-justificatifs utiles à établir notamment:
-a) leur formation;
-b) la situation financière de leurs parents.
+En cas de cessation de la formation initiale, l'assuré est tenu d'en informer le
+SAM sans délai afin que la classification soit adaptée en conséquence.
 Classification
 présumée des
 adultes
 
-Art. 14 1Les assurés majeurs, célibataires, veufs, divorcés ou séparés, âgés
+Art. 16 1Les assurés majeurs, célibataires, veufs, divorcés ou séparés, âgés
 de moins de 25 ans, sans enfant à charge, ainsi que les assurés dont le
-revenu effectif au sens de l’article 7 est inférieur à 15.000 francs pour une
+revenu effectif au sens de l’article 8 est inférieur à 15.000 francs pour une
 personne seule, 20.000 francs pour un couple, sont classifiés dans le groupe
 des personnes non bénéficiaires.
 2
 
 S’ils entendent néanmoins bénéficier de subsides, compte tenu de leur
 situation personnelle ou familiale, ils peuvent demander une révision de leur
-classification selon la procédure prévue à l’article 19.
+classification selon la procédure prévue à l’article 22.
 3
 
 La limite fixée à l'alinéa 1 est augmentée de 3000 francs par enfant mineur à
@@ -386,42 +541,55 @@ charge.
 Dates d'effet de la
 classification
 
-Art. 15 1Lorsque la déclaration fiscale 2005 a été déposée par l'assuré dans
+Art. 17 1Lorsque la déclaration fiscale 2006 a été déposée par l'assuré dans
 le délai ordinaire prescrit par le service des contributions, la classification
-prend effet au 1er janvier 2006 si elle est en sa faveur, au 1er du mois suivant si
+prend effet au 1er janvier 2007 si elle est en sa faveur, au 1er du mois suivant si
 elle est en sa défaveur.
 2
 
 Lorsqu'un délai supplémentaire a été accordé par le service des contributions
-pour le dépôt de la déclaration fiscale 2005, la classification prend effet au 1er
-janvier 2006 si elle est en faveur de l'assuré, au 1er avril 2006 si elle est en sa
+pour le dépôt de la déclaration fiscale 2006, la classification prend effet au 1er
+janvier 2007 si elle est en faveur de l'assuré, au 1er avril 2007 si elle est en sa
 défaveur.
-
-4
-
-821.102
 3
 
-Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale 2005 dans
+Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale 2006 dans
 le délai ordinaire imparti par le service des contributions sans avoir obtenu de
 ce service un délai supplémentaire, il est classifié d'office dans la catégorie des
-personnes non bénéficiaires avec effet au 1er avril 2006. L'assuré peut
+personnes non bénéficiaires avec effet au 1er avril 2007. L'assuré peut
+
+5
+
+821.102
 demander à bénéficier d'une classification intermédiaire au sens de l'article 18,
 alinéa 3, LILAMal.
 4
 
-Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale 2005 dans
+Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale 2006 dans
 le délai supplémentaire accordé par le service des contributions, il est classifié
 d'office dans la catégorie des personnes non bénéficiaires avec effet au 1er
-avril 2006. L'assuré peut demander à bénéficier d'une classification
+avril 2007. L'assuré peut demander à bénéficier d'une classification
 intermédiaire au sens de l'article 18, alinéa 3, LILAMal.
-Communication de Art. 16 1Le SAM communique aux assurés bénéficiaires leur classification
+Communication de Art. 18 1Le SAM communique aux assurés de condition indépendante au
 la classification
-dès que les données déterminantes résultant de leur déclaration fiscale 2005
+sens fiscal leur éventuelle qualité de bénéficiaires potentiels dès que les
 annuelle
+données déterminantes résultant de leur déclaration fiscale 2006 sont établies.
+a) assurés
+indépendants
+2
 
-sont connues.
+Une liste de mutations est adressée à l’assureur conventionné dès que la
+demande prévue à l’article 33a, alinéa 3, RALILAMal est déposée.
+3
 
+L'assuré qui n'agit pas dans le délai de l'alinéa 2 reste "non-bénéficiaire" pour
+toute l'année courante.
+b) autres assurés
+
+Art. 19 1Le SAM communique aux assurés bénéficiaires leur classification
+dès que les données déterminantes résultant de leur déclaration fiscale 2006
+sont établies.
 2
 
 Une liste de mutations est adressée à l’assureur conventionné.
@@ -430,11 +598,11 @@ Comparaison et
 restitution de
 subside
 
-Art. 17 1Le SAM procède, sur la base des données de la taxation définitive
-2005 rendue par le service des contributions dès l'année 2006, à une
+Art. 20 1Le SAM procède, sur la base des données de la taxation définitive
+2006 rendue par le service des contributions dès l'année 2007, à une
 comparaison entre le droit au subside fondé sur la classification résultant des
-données de la déclaration fiscale remplie en 2005 (déclaration 2004) et le droit
-résultant des données de la taxation définitive valable pour l'année 2005.
+données de la déclaration fiscale remplie en 2006 (déclaration 2005) et le droit
+résultant des données de la taxation définitive valable pour l'année 2006.
 2
 
 Lorsque la différence de revenu déterminant résultant de la comparaison
@@ -442,13 +610,13 @@ dépasse 20%, le SAM peut exiger la restitution du subside indu.
 Dérogation aux
 critères fiscaux
 
-Art. 18 Lors d'une révision de classification, le SAM peut déroger aux critères
+Art. 21 Lors d'une révision de classification, le SAM peut déroger aux critères
 fiscaux lorsque leur application conduirait à une classification manifestement
 inéquitable.
 
 Formule
 
-Art. 19 1La demande de révision de la classification doit être présentée au
+Art. 22 1La demande de révision de la classification doit être présentée au
 moyen de la formule officielle éditée par le SAM.
 2
 
@@ -456,25 +624,25 @@ Cette formule doit être remplie, datée, signée, indiquer ses motifs et être
 accompagnée de toutes pièces justificatives utiles.
 Abrogation
 
-Art. 20 L'arrêté fixant les normes de classification et le montant des subsides
-en matière d'assurance-maladie obligatoire des soins, du 1er décembre 20046),
+Art. 23 L'arrêté fixant les normes de classification et le montant des subsides
+en matière d'assurance-maladie obligatoire des soins, du 21 décembre 20055),
 est abrogé dès l'entrée en vigueur du présent arrêté.
 
 Entrée en vigueur
 et publication
 
-Art. 21
+Art. 24
 
-1
-
-Le présent arrêté entre en vigueur avec effet au 1er janvier 2006.
+Le présent arrêté entre en vigueur avec effet au 1er janvier 2007.
 
 2
 
 Il sera publié dans la Feuille officielle.
 
-6)
+5)
 
-FO 2004 N° 95
+6
 
-5
+1
+
+FO 2005 N° 100
