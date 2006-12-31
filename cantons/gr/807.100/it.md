@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "807.100"
 title: "Strassengesetz des Kantons Graubünden"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/41862/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/41864/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7951"
 format: "pdf"
 ---
@@ -936,17 +936,13 @@ essa, i responsabili possono essere obbligati a ripristinare lo stato legale.
 
 spese di questi ultimi.
 3 Le decisioni emanate in caso di pericolo incombente per la strada e la circolazione diventano subito esecutive.
-4 Per il resto l'esecuzione si conforma alla legge sulla procedura nelle pratiche amministrative e costituzionali.
+4
+
+5 Per il resto l'esecuzione si conforma alla legge sulla giustizia amministrativa.
 
 Art.
 
-64
-
-Rimedi giuridici
-
-1 Le decisioni dell'Ufficio tecnico possono essere impugnate con ricorso al Dipartimento.
-2 Contro decisioni di prima istanza e decisioni su ricorso del Dipartimento può essere presentato ricorso al Governo.
-3 Contro decisioni del Governo è data facoltà di ricorso al Tribunale amministrativo.
+64 6
 
 VIII.
 
@@ -958,7 +954,7 @@ Art.
 
 Abrogazione del diritto previgente
 
-Con l'emanazione della presente legge viene abrogata la legge stradale del Cantone dei Grigioni del 10 marzo 1985 5 .
+Con l'emanazione della presente legge viene abrogata la legge stradale del Cantone dei Grigioni del 10 marzo 1985 7 .
 Art.
 
 66
@@ -977,7 +973,7 @@ Art.
 Entrata in vigore
 
 1 La presente legge è soggetta a referendum facoltativo.
-2 Il Governo stabilisce l'entrata in vigore 6 della presente legge.
+2 Il Governo stabilisce l'entrata in vigore 8 della presente legge.
 
 Note finali
 1
@@ -998,9 +994,18 @@ Pagina 321
 
 5
 
-AGS 1985, 1440, AGS 1998, 4156 e AGS 2005, FUC 850
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3416; entrato in vigore il 1° gen.
+2007
 
 6
 
-Il termine di referendum è scaduto inutilizzato il 7 dicembre 2005. Posta in vigore per il 1° gen. 2006 con DG del 20 dic.
-2005.
+Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3416; entrata in vigore il
+1° gen. 2007.
+
+7
+
+AGS 1985, 1440, AGS 1998, 4156 e AGS 2005, FUC 850
+
+8
+
+Il termine di referendum è scaduto inutilizzato il 7 dic. 2005. Posta in vigore per il 1° gen. 2006 con DG del 20 dic. 2005.

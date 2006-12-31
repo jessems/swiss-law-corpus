@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "807.100"
 title: "Strassengesetz des Kantons Graubünden"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/41862/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/41864/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7951"
 format: "pdf"
 ---
@@ -530,7 +530,7 @@ Art.
 
 Schadenwehr
 
-1 Für die Brandbekämpfung sowie für die Öl- und Chemiewehr auf Kanntonsstrassen können Stützpunkte errichtet
+1 Für die Brandbekämpfung sowie für die Öl- und Chemiewehr auf Kantonsstrassen können Stützpunkte errichtet
 
 werden.
 2 Die Kosten der Massnahmen zur Schadensbekämpfung können den Verursachern überbunden werden.
@@ -675,17 +675,18 @@ anderen besonderen Verhältnissen oder in Härtefällen, sofern dadurch die Verk
 2 Ausnahmebewilligungen können mit einem Mehrwert- oder Beseitigungsrevers versehen werden.
 
 Art.
+1
 
 48
 
 Bauliche Anforderungen
 
-1 Bauten und Anlagen an Kantonsstrassen sind so zu erstellen und zu unterhalten, dass sie den Einwirkungen der
-
+Bauten und Anlagen an Kantonsstrassen sind so zu erstellen und zu unterhalten, dass sie den Einwirkungen der
 Strasse sowie der Beanspruchung durch den Verkehr und den Strassenunterhalt standhalten.
 
-2 Sofern die Verkehrssicherheit es erfordert, kann von den Eigentümerinnen und Eigentümern der anstossenden
+2
 
+Sofern die Verkehrssicherheit es erfordert, kann von den Eigentümerinnen und Eigentümern der anstossenden
 Grundstücke gegen Entschädigung die Anpassung oder Beseitigung von unter altem Recht erstellten beziehungsweise
 angebrachten Bauten, Anlagen und Bepflanzungen verlangt werden.
 Art.
@@ -960,20 +961,13 @@ verstossen, können die Verursacher zur Wiederherstellung des rechtmässigen Zus
 
 Zustandes angeordnet und durchgesetzt.
 3 Verfügungen in Fällen unmittelbar drohender Gefahr für Strasse und Verkehr sind sofort vollstreckbar.
-4 Im Übrigen richtet sich die Vollstreckung nach dem Gesetz über das Verfahren in Verwaltungs- und
+4
 
-Verfassungssachen.
+5 Im Übrigen richtet sich die Vollstreckung nach dem Verwaltungsrechtspflegegesetz 6 .
+
 Art.
 
-64
-
-Rechtsmittel
-
-1 Verfügungen des Tiefbauamtes können mit Beschwerde beim Departement angefochten werden.
-2 Gegen erstinstanzliche Verfügungen sowie Beschwerdeentscheide des Departementes kann bei der Regierung
-
-Beschwerde erhoben werden.
-3 Gegen Entscheide der Regierung steht der Rekurs an das Verwaltungsgericht offen.
+64 7
 
 VIII.
 
@@ -985,7 +979,7 @@ Art.
 
 Aufhebung bisherigen Rechts
 
-Mit Erlass dieses Gesetzes wird das Strassengesetz des Kantons Graubünden vom 10. März 1985 5 aufgehoben.
+Mit Erlass dieses Gesetzes wird das Strassengesetz des Kantons Graubünden vom 10. März 1985 8 aufgehoben.
 Art.
 
 66
@@ -1004,7 +998,7 @@ Art.
 In-Kraft-Treten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 6 dieses Gesetzes.
+2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 9 dieses Gesetzes.
 
 Endnoten
 1
@@ -1025,9 +1019,23 @@ Seite 321
 
 5
 
-AGS 1985, 1440, AGS 1998, 4156 und AGS 2005, KA 850
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3324, am 1. Januar 2007
+in Kraft getreten.
 
 6
+
+BR 370.100
+
+7
+
+Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3324, am 1. Januar
+2007 in Kraft getreten.
+
+8
+
+AGS 1985, 1440, AGS 1998, 4156 und AGS 2005, KA 850
+
+9
 
 Die Referendumsfrist ist am 7. Dezember 2005 unbenutzt abgelaufen. Mit RB vom 20. Dezember 2005 auf den 1. Januar
 2006 in Kraft gesetzt.
