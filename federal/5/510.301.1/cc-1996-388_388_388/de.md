@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/388_388_388"
 title: "Verordnung des VBS vom 12. Dezember 1995 über die Verwaltung der Armee (VVA-VBS)"
 short: "VVA-VBS"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20050101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des VBS1
 510.301.1
 
 (VVA-VBS)
-vom 12. Dezember 1995 (Stand am 28. Dezember 2004)
+vom 12. Dezember 1995 (Stand am 7. November 2006)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
 gestützt auf Artikel 171 der Verordnung vom 29. November 19952
@@ -82,18 +82,21 @@ Zusätzlich erhalten sie die Transportauslagen (Billett 1. Klasse) zurückerstat
 (Art. 40 VVA)
 
 Art. 4a
-1 Die Soldzulage pro Tag für alle Angehörigen der Armee der nachstehenden Kader-
+1 Die Soldzulage pro Tag für alle Angehörigen der Armee in den nachstehenden
 
-Grundausbildungsdienste, unabhängig des Grades, beträgt in:
-a.
+Kader-Grundausbildungsdiensten beträgt unabhängig vom Grad in:6
+a.7 den Anwärterschulen, Unteroffiziersschulen für Korporale, Küchencheflehrgängen, Lehrgängen für höhere Unteroffiziere und Ausbildungslehrgängen
+zum Oberwachtmeister 5 Franken;
+b.8 den Unteroffiziersschulen für Wachtmeister-Gruppenführer, Technischen
+Lehrgängen für technische Feldweibel, Ausbildungslehrgängen zum Logistikzugführer, Offiziersanwärterschulen, Offizierslehrgängen, Kadervorkursen zu Praktika und den Praktika als Unteroffiziere 10 Franken;
 
-den Anwärterschulen, Unteroffiziersschulen für Kpl, Küchencheflehrgängen
-und den Lehrgängen für höhere Unteroffiziere 5 Franken;
+5
+6
+7
+8
+9
 
-b.
-
-den Unteroffiziersschulen für Wm Gruppenführer, Technischen Lehrgängen
-für technische Fw, Offiziersanwärterschulen, Offizierslehrgängen, Kadervorkursen zu Praktika und den Praktika als Unteroffiziere 10 Franken;
+2
 
 c.
 
@@ -109,52 +112,54 @@ e.
 den Kadervorkursen zu Praktischen Diensten sowie den Praktischen Diensten als Korporal, Wachtmeister, Feldweibel, Fourrier und Hauptfeldweibel
 40 Franken;
 
-f.
+f.9
 
 den Kadervorkursen zu Praktischen Diensten und den Praktischen Diensten
-als Leutnant 50 Franken;
+als Adjutantunteroffizier und Leutnant 50 Franken;
 
 g.
 
 den Grundausbildungsdiensten als höherer Unteroffizier oder als Subalternoffizier im Hinblick auf die Funktion eines Einheitskommandanten oder
 eines Führungsgehilfen Stufe Truppenkörper 80 Franken.
 
-2 Für die Wochenenden zwischen zwei Grundausbildungsdiensten gemäss Artikel 13
-
-Absatz 1 der Verordnung vom 19. November 20036 über die Militärdienstpflicht
-(MDV) besteht das Anrecht auf die Soldzulage des nachfolgenden Grundausbildungsdienstes.
-3 Während den längeren allgemeinen Urlauben gemäss Artikel 40 MDV besteht kein
-
-Anrecht auf Soldzulage.
-
-5
-6
-
-2
-
 Eingefügt durch Ziff. I der V des VBS vom 25. Juni 2004, in Kraft seit 1. Jan. 2004
 (AS 2004 3515).
-SR 512.21
+Fassung gemäss Ziff. I der V des VBS vom 17. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4273).
+Fassung gemäss Ziff. I der V des VBS vom 17. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4273).
+Fassung gemäss Ziff. I der V des VBS vom 17. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4273).
+Fassung gemäss Ziff. I der V des VBS vom 17. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4273).
 
 Verwaltung der Armee - V des VBS
 
 510.301.1
 
+2 Für die Wochenenden zwischen zwei Grundausbildungsdiensten gemäss Artikel 13
+
+Absatz 1 der Verordnung vom 19. November 200310 über die Militärdienstpflicht
+(MDV) besteht das Anrecht auf die Soldzulage des nachfolgenden Grundausbildungsdienstes.
+3 Während den längeren allgemeinen Urlauben gemäss Artikel 40 MDV besteht kein
+
+Anrecht auf Soldzulage.
+
 3. Kapitel: Naturalverpflegung
-Art. 57
+Art. 511
 
 Serviceentschädigung
 (Art. 70 VVA)
 
 Bei Truppenverpflegung beträgt die Serviceentschädigung (Bedienung, Gedeck,
 Tischwäsche und kleine Zutaten) an die Kantiniers je Offizier oder höheren Unteroffizier, inklusive Mehrwertsteuer zum Normalsatz, maximal 8 Franken pro Tag.
-Art. 68
+Art. 612
 
 Verpflegung der Angestellten der Bundesverwaltung
 (Art. 71 Abs. 1 Bst. b VVA)
 
 Für die bei Nachweis eines dienstlichen Interesses vom Truppenhaushalt bezogene
-Verpflegung haben Angestellte der Bundesverwaltung, mit Einschluss der Berufsund Zeitmilitärs nach Artikel 47 des Militärgesetzes vom 3. Februar 19959, pro
+Verpflegung haben Angestellte der Bundesverwaltung, mit Einschluss der Berufsund Zeitmilitärs nach Artikel 47 des Militärgesetzes vom 3. Februar 199513, pro
 Frühstück 7 Franken und pro Mittag- und Nachtessen 10 Franken zu bezahlen.
 Art. 7
 
@@ -164,30 +169,34 @@ Verpflegungszubereitung
 1 Für die Zubereitung der Verpflegung durch Gaststätten oder Private beträgt die
 
 Entschädigung inklusive Küchenbenützung und Brennmaterial:
-a.
-b.
 
 Franken
+
+a.
 
 pro Person und Verpflegungstag (bis 20 Personen):
 (Frühstück Fr. 1.20, Mittag- und Nachtessen je Fr. 2.40)
 
 6.–
 
+b.
+
 Ab 21 Personen jedoch höchstens pro Tag:
 (Frühstück Fr. 24.–, Mittag- und Nachtessen je Fr. 48.–)
 
-120.–10
+120.–14
 
 2 In besonderen Fällen kann das Bundesamt für Betriebe des Heeres die Ansätze
 
 angemessen erhöhen.
 
-7
-8
-9
 10
+11
+12
+13
+14
 
+SR 512.21
 Fassung gemäss Ziff. I der V des VBS vom 6. Dez. 1999 (AS 2000 67).
 Fassung gemäss Ziff. I der V des VBS vom 20. Dez. 2004 (AS 2004 5295).
 SR 510.10
@@ -205,7 +214,7 @@ Organisation und Verwaltung
 Art. 8
 
 Strohberechtigung
-(Art. 42 Abs. 2 des BB vom 30. März 1949 über die Verwaltung der Armee - BVA11)
+(Art. 42 Abs. 2 des BB vom 30. März 1949 über die Verwaltung der Armee - BVA15)
 
 1 Die Truppe hat Anrecht auf folgende Mengen Stroh:
 
@@ -254,7 +263,7 @@ wie für das Kantonnement.
 
 Gebrauch bestmöglich zu verwerten. Der Erlös ist in der Dienstkasse zu verbuchen.
 
-11
+15
 
 4
 
@@ -291,7 +300,7 @@ für Bereitstellung, Übernahme und Übergabe der Anlage,
 sofern keine Stundenentschädigung nach Buchstabe b
 gefordert wird
 
-b.12
+b.16
 
 Stundenentschädigung
 für die Aufsicht während des Schiessens auf elektrischen
@@ -319,11 +328,11 @@ pro Schuss
 
 2 Der Zeiger- und Sicherungsdienst hat durch die Truppe selbst zu erfolgen.
 
-4. Abschnitt:13 ...
+4. Abschnitt:17 ...
 Art. 13
 
-12
-13
+16
+17
 
 Fassung gemäss Ziff. I der V des VBS vom 21. Okt. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2623).
@@ -335,7 +344,7 @@ Aufgehoben durch Ziff. I der V des VBS vom 8. Dez. 1998 (AS 1999 882).
 
 Organisation und Verwaltung
 
-5. Kapitel:14 ...
+5. Kapitel:18 ...
 Art. 14
 
 6. Kapitel: Sanitätsdienst
@@ -347,7 +356,7 @@ Inkonvenienzentschädigung
 1 Für die Inkonvenienzen beim Einsatz von Angehörigen der Sanitätstruppen in
 
 Zivilspitälern wird folgende Pauschalentschädigung pro Person und Tag bezahlt:
-a.15 2 Franken, wenn der fachtechnische Einsatz bei Dienstleistungen im Truppenverband durch den Führungsstab der Armee angeordnet bzw. bewilligt
+a.19 2 Franken, wenn der fachtechnische Einsatz bei Dienstleistungen im Truppenverband durch den Führungsstab der Armee angeordnet bzw. bewilligt
 wird;
 b.
 
@@ -358,7 +367,7 @@ Spitalpraktika während den Sanitätsrekrutenschulen (Einzeldienstleistungen).
 
 gung der verschiedenen Arbeitsräume, Abgabe, Reinigung und Instandstellung der
 Spitalwäsche und sonstige Nebenauslagen sowie in der Regel die Haftpflichtversicherung inbegriffen.
-Art. 1616
+Art. 1620
 
 Gästebeitrag
 (Art. 128 VVA)
@@ -378,9 +387,9 @@ Stallstroh
 Schlachtvieh.
 2 Für den Entlassungs- bzw. Schlachttag besteht kein Anspruch auf eine Strohration.
 
-14
-15
-16
+18
+19
+20
 
 6
 
@@ -432,14 +441,14 @@ Für die ausserdienstliche Tätigkeit mit den Militärhunden wird den Militärhu
 von 200 Franken ausgerichtet.
 
 8. Kapitel: Fahrzeuge
-Art. 2317
+Art. 2321
 
 Kilometerentschädigung
 (Art. 145 VVA)
 
 Die Entschädigung für die dienstliche Verwendung ziviler Fahrzeuge beträgt unabhängig vom Hubraum je dienstlich gefahrenen Kilometer:
 
-17
+21
 
 a.
 
@@ -509,14 +518,14 @@ Fr.
 2 Die Benützung von Hochdruckschmieranlagen sowie von Abdampfgeräten darf
 
 von der Truppe nicht entschädigt werden.
-Art. 2518
+Art. 2522
 
 9. Kapitel: Schlussbestimmungen
 Art. 26
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EMD vom 15. August 198619 über die Verwaltung der Armee
+Die Verordnung des EMD vom 15. August 198623 über die Verwaltung der Armee
 wird aufgehoben.
 Art. 27
 
@@ -524,8 +533,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
-18
-19
+22
+23
 
 8
 
