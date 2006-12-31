@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "148"
 title: "Verordnung über die Versicherung des Staatspersonals bei Betriebsunfall"
 lang: "de"
-version: "1979-08-01"
-source: "https://www.lexfind.ch/tolv/56844/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/56845/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10762"
 format: "pdf"
 ---
@@ -12,12 +12,13 @@ format: "pdf"
 Verordnung
 über die Versicherung des Staatspersonals bei Betriebsunfall
 vom 6. November 1972 *
+
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 53 des Gesetzes über das Dienstverhältnis der Behörden, Beamten und Angestellten (Beamtengesetz) 1,
+gestützt auf § 53 des Gesetzes über das Dienstverhältnis der Behörden, Beamten und Angestellten
+(Beamtengesetz) 1
 auf den Antrag des Finanzdepartementes,
 
 beschliesst:
-
 §1
 
 Hauptamtliches Staatspersonal 2
@@ -28,7 +29,7 @@ der Verordnung umschriebenen Leistungen.
 1
 
 Den in Abs. 1 genannten Personen sind im Sinne dieser Verordnung das nicht öffentlich-rechtlich gewählte
-vollamtliche Lehrpersonal an kantonalen Schulen und die ineinem zivilrechtlichen Dienstverhältnis
+vollamtliche Lehrpersonal an kantonalen Schulen und die in einem zivilrechtlichen Dienstverhältnis
 stehenden vollamtlich tätigen Angestellten gleichgestellt.
 2
 
@@ -44,25 +45,26 @@ wird nach dieser Verordnung ein anteilsmässiger Versicherungsschutz gewährt.
 
 Für das Reinigungspersonal wird eine besondere Regelung vorbehalten.
 
-§ 2 bis 3
-Der Versicherungsschutz der Lehrlinge und Lehrtöchter im Staatsdienst, die nicht bei der SUVA versichert sind, richtet sich für die
-Betriebsunfälle nach der Vereinbarung zwischen der Deutschschweizerischen Berufsbildungsämter-Konferenz mit der Schweizerischen
-Unfalldirektoren-Konferenz über die Normalunfallversicherung für Lehrlinge und Lehrtöchter.
-
+§ 2bis 3
+Der Versicherungsschutz der Lehrlinge und Lehrtöchter im Staatsdienst, die nicht bei der SUVA versichert
+sind, richtet sich für die Betriebsunfälle nach der Vereinbarung zwischen der Deutschschweizerischen
+Berufsbildungsämter-Konferenz mit der Schweizerischen Unfalldirektoren-Konferenz über die
+Normalunfallversicherung für Lehrlinge und Lehrtöchter.
 §3
 
 Umfang der Deckung
 
 Ob ein Betriebsunfall im Sinne dieser Verordnung vorliegt, entscheidet sich nach den Bestimmungen des
-Bundesgesetzes über die Kranken- und Unfallversicherung 4.
+Bundesgesetzes über die Kranken- und Unfallversicherung 4
 1
 
 Dem Betriebsunfall im Sinne von Abs. 1 wird der Unfall gleichgestellt, den eine Person auf dem direkten
 Weg zu oder von der Arbeitsstelle erleidet, jedoch mit Ausschluss von Unfällen innerhalb des vom
 Verunfallten bewohnten Hauses oder auf dessen Umgelände. Für Versicherte mit Wohnsitz im Betriebsareal
 beginnt die Betriebsunfalldeckung mit dem Verlassen des dem Privatbereich zugehörenden Geländes oder
-der Dienstwohnung.
 2
+
+der Dienstwohnung.
 
 Den Betriebsunfällen werden Erkrankungen gleichgestellt, die unmittelbar und ausschliesslich durch
 besondere Gefahren dienstlicher Obliegenheiten verursacht werden.
@@ -102,9 +104,9 @@ Monate die volle Besoldung zu. Nachher werden bis zur allfälligen Festsetzung d
 
 Hat der Betriebsunfall voraussichtlich eine bleibende gänzliche oder teilweise Erwerbsunfähigkeit oder den
 Tod einer der in den §§ 1 und 2 bezeichneten Personen zur Folge, so bemisst sich die Entschädigung an den
-Verunfallten oder seine Hinterlassenen nach dem Bundesgesetz über die Kranken- und Unfallversicherung 6.
+Verunfallten oder seine Hinterlassenen nach dem Bundesgesetz über die Kranken- und Unfallversicherung 6
 Die im Zeitpunkt des Unfalles massgebende Besoldung gilt dabei ohne Abzug als Jahresverdienst im Sinne
-von Art. 78 des Bundesgesetzes 6.
+von Art. 78 des Bundesgesetzes 6
 2
 
 Die Pensionskasse oder die Sparversicherung erbringt in jedem Falle ihre statutarischen Leistungen, wobei
@@ -124,39 +126,31 @@ dem Invaliden
 
 bei gänzlicher Erwerbsunfähigkeit bis zum Ableben
 
+80% der Bruttobesoldung
+
+– bei Teilinvalidität den dem Grad dieser Invalidität entsprechenden Anteil an der möglichen
+Arbeitsfähigkeit gemäss Praxis der SUVA
+b. den Hinterlassenen
+(den Waisen bis zum 18. Altersjahr, für Waisen, die in Ausbildung begriffen sind, bis zum Abschluss der
+Ausbildung, längstens aber bis zum vollendeten 25. Altersjahr):
 –
 
-bei Teilinvalidität den dem Grad dieser Invalidität entsprechenden Anteil ander möglichen Arbeitsfähigkeit gemäss Praxis der SUVA
-
-80%
-
-der Brutto besoldung
-
-b. den Hinterlassenen
-(den Waisen bis zum 18. Altersjahr, für Waisen, die in Ausbildung begriffen sind, bis zum Abschluss der Ausbildung, längstens aber bis
-zum vollendeten
-25. Altersjahr):
 –
 
 der Witwe bis zu ihrem Ableben oder ihrer Wiederverheiratung
-
 –
 
 allein
-
-40%
-
-der Brutto besoldung
 
 –
 
 mit Kindern:
 
-–
+40% der Bruttobesoldung
 
 1 Kind
 
-50%
+50% der Bruttobesoldung
 
 2 und 3 Kinder
 
@@ -166,12 +160,7 @@ mit Kindern:
 
 65%
 
-der Bruttobesoldung
-
-den Kindern allein, wenn die Witwe wiederverheiratet ist:
-
-–
-
+den Kindern allein, wenn die Witwe wieder verheiratet ist:
 1 Kind
 
 15%
@@ -192,30 +181,27 @@ den Kindern allein, wenn die Witwe wiederverheiratet ist:
 
 55%
 
-Der Witwer hat für sich und seine Kinder nur so
-weit Anspruch auf eine Hinterlassenenrente, als
-er nicht in der Lage ist, den Lebensunterhalt zu
-bestreiten. In diesem Fall finden die Bestim
-mungen über die Witwen- und Waisenrente sinn
-gemäss Anwendung.
-
+– Der Witwer hat für sich und seine Kinder nur so weit Anspruch auf eine Hinterlassenenrente, als er nicht
+in der Lage ist, den Lebensunterhalt zu bestreiten. In diesem Fall finden die Bestimmungen über die Witwenund Waisenrente sinngemäss Anwendung.
+– Der überlebende eingetragene Partner oder die überlebende eingetragene Partnerin hat für sich nur so
+weit Anspruch auf eine Hinterlassenenrente, als er oder sie nicht in der Lage ist, den Lebensunterhalt zu
+bestreiten. In diesem Fall finden die Bestimmungen über die Witwenrente sinngemäss Anwendung. 6a
 –
 
 Vollwaisen
 
-c.
+20%
 
-Ehegatten und Kinder aus einer erst nach dem Unfall geschlossenen Ehe haben keinen Entschädigungsanspruch.
+c. Ehegatten und Kinder aus einer erst nach dem Unfall geschlossenen Ehe sowie Partnerinnen und Partner
+einer erst nach dem Unfall eingetragenen Partnerschaft haben keinen Entschädigungsanspruch. 6a
 
 5
-
-20%
 
 An die Ansprüche gegen den Staat im Sinne dieser Verordnung werden angerechnet:
 
 –
 
-Lohnzahlungen gemäss Besoldungsdekret 6a;
+Lohnzahlungen gemäss Besoldungsdekret 6b ;
 
 –
 
@@ -229,13 +215,15 @@ Leistungen der Kantonalen Pensionskasse oder einer andern Versicherungskasse;
 
 Leistungen der SUVA und der Militärversicherung;
 
-– Renten und Taggelder der AHV und IV, soweit sie zusammen mit den Ansprüchen nach dieser Verordnung den entgangenen
-mutmasslichen Jahresverdienst übersteigen;
 –
 
-6
+Renten und Taggelder der AHV und IV, soweit sie zusammen mit den Ansprüchen nach dieser
 
-Renten an Hinterlassene werden soweit gekürzt, als sie 80% des entgangenen mutmasslichen Jahresverdienstes übersteigen.
+Verordnung den entgangenen mutmasslichen Jahresverdienst übersteigen;
+– Renten an Hinterlassene werden soweit gekürzt, als sie 80% des entgangenen mutmasslichen
+Jahresverdienstes übersteigen.
+
+6
 
 Auf den zugesicherten Entschädigungen wird der Teuerungsausgleich gewährt.
 
@@ -243,13 +231,11 @@ Auf den zugesicherten Entschädigungen wird der Teuerungsausgleich gewährt.
 
 Rückgriff des Staates
 
-Im Umfange der staatlichen Leistungen gehen allfällige Ansprüche des verunfallten Beamten und seiner Hinterlassenen gegen einen
-haftpflichtigen Dritten auf den Staat über. § 46 Abs. 4 und 5 des Beamtengesetzes 7 ist sinngemäss anwendbar.
-
+Im Umfange der staatlichen Leistungen gehen allfällige Ansprüche des verunfallten Beamten und seiner
+Hinterlassenen gegen einen haftpflichtigen Dritten auf den Staat über. § 46 Abs. 4 und 5 des
+Beamtengesetzes 7 ist sinngemäss anwendbar.
 §7
 1
-
-2
 
 Sachschäden
 
@@ -263,23 +249,23 @@ verwendeten privaten Fahrzeugen.
 
 Selbstverschulden
 
-Bei absichtlicher oder grobfahrlässiger Herbeiführung des Betriebsunfalles hat der Beamte die Heilungskosten ganz oder teilweise (im Grade
-des Selbstverschuldens) selbst zu tragen. Entschädigungen im Sinne von § 5 können in diesem Falle ganz oder teilweise gekürzt werden. Für
-den Ersatz von Sachschäden kann der Staat ganz oder teilweise auf den fehlbaren Beamten Rückgriff nehmen.
-
+Bei absichtlicher oder grobfahrlässiger Herbeiführung des Betriebsunfalles hat der Beamte die
+Heilungskosten ganz oder teilweise (im Grade des Selbstverschuldens) selbst zu tragen. Entschädigungen im
+Sinne von § 5 können in diesem Falle ganz oder teilweise gekürzt werden. Für den Ersatz von Sachschäden
+kann der Staat ganz oder teilweise auf den fehlbaren Beamten Rückgriff nehmen.
 §9
 
 Spätfolgen
 
-Für nachgewiesene Spätfolgen eines versicherten Betriebsunfalles haftet der Staat auch nach Beendigung des Dienstverhältnisses.
-
+Für nachgewiesene Spätfolgen eines versicherten Betriebsunfalles haftet der Staat auch nach Beendigung des
+Dienstverhältnisses.
 § 10
 
 Meldepflicht
 
-Der Verunfallte oder seine Hinterlassenen sind verpflichtet, ein betriebsbedingtesUnfallereignis, für das eine
-Entschädigungsleistung des Staates anbegehrt werden will, ungesäumt dem Finanzdepartement schriftlich
-anzuzeigen. Spätfolgen sind wie neue Unfälle zu melden.
+Der Verunfallte oder seine Hinterlassenen sind verpflichtet, ein betriebsbedingtes Unfallereignis, für das
+eine Entschädigungsleistung des Staates anbegehrt werden will, ungesäumt dem Finanzdepartement
+schriftlich anzuzeigen. Spätfolgen sind wie neue Unfälle zu melden.
 1
 
 2
@@ -299,16 +285,15 @@ Verordnung entstehen, gehen voll zu Lasten des Staates.
 
 Gegen Entscheide des Finanzdepartementes kann innert 20 Tagen seit Zustellung an den Regierungsrat
 rekurriert und nach Einführung des Verwaltungsgerichtes bei diesem Verwaltungsgerichtsbeschwerde
-erhoben werden.
 2
 
+erhoben werden.
 § 12
 
 Übertragung und Verpfändung von Ansprüchen
 
-Ansprüche nach dieser Verordnung können vor ihrer endgültigen Festsetzung ohne ausdrückliche Zustimmung des Finanzdepartementes weder
-übertragen noch verpfändet werden.
-
+Ansprüche nach dieser Verordnung können vor ihrer endgültigen Festsetzung ohne ausdrückliche
+Zustimmung des Finanzdepartementes weder übertragen noch verpfändet werden.
 § 13
 
 Kündigung von Verträgen
@@ -333,3 +318,69 @@ Luzern, 6. November 1972
 Im Namen des Regierungsrates
 Der Schultheiss: Wili
 Der Staatsschreiber: Krieger
+
+* V XVIII 477
+1 SRL Nr. 51
+2 Gemäss Änderung vom 13. Juli 1979, in Kraft seit dem 1. August 1979 (G 1979 99), wurden die Randtitel (Marginalien) zu
+Sachüberschriften. Bei den Sachüberschriften der folgenden Paragraphen wird auf diese Änderung nicht besonders hingewiesen.
+3 Eingefügt durch Änderung vom 13. Juli 1979, in Kraft seit dem 1. August 1979 (G 1979 99).
+4 SR 832.01
+5 SR 832.01
+6 SR 832.01
+6a Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+6b Heute: Besoldungsordnung.
+7 SRL Nr. 51
+8 SR 832.01
+
+Tabelle der Änderungen der Verordnung über die Versicherung des Staatspersonals bei
+Betriebsunfall vom 6. November 1972 (V XVIII 477)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+13. 7. 79
+
+—
+
+G 1979 99
+
+Die Randtitel
+(Marginalien)
+werden zu Sachüberschriften
+§ 2bis
+§5
+
+geändert
+
+2.
+
+Änderung
+
+1. 12. 06
+
+—
+
+G 2006 377
+
+eingefügt
+geändert
