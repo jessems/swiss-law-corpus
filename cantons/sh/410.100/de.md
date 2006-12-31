@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/72172/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/72175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14283"
 format: "pdf"
 ---
@@ -99,7 +99,7 @@ Ferien.
 4 Das Schuljahr und die Ferien der Pädagogischen Hochschule entsprechen der Regelung der Pädagogischen Hochschule Zürich. 38)
 
 Art. 10
-Unentgeltlich- keit des Unterrichtes, Schulgeld
+Unentgeltlichkeit des Unterrichtes, Schulgeld
 1 Der Unterricht an den öffentlichen Schulen ist vorbehältlich von Abs. 4 unentgeltlich:
 
 a) während der Dauer der Schulpflicht für Schüler mit tatsächlichem Aufenthalt im Kanton,
@@ -166,7 +166,7 @@ a) aus den Bildungszielen,
 b) aus der Kindergarten- und Schulpflicht,
 c) aus dem Recht auf Schulbildung.
 Art. 17 43)
-Kindergarten- und Schulpflicht
+Kindergartenund Schulpflicht
 1 Alle Kinder mit tatsächlichem Aufenthalt im Kanton unterstehen der Kindergarten- und Schulpflicht.
 2 Vor der Schulpflicht ist der Besuch des 2. Kindergartenjahres für alle Kinder obligatorisch. Vorbehalten bleibt der vorzeitige Schuleintritt in
 
@@ -179,7 +179,7 @@ Regel auf Ende des Schulhalbjahres.
 
 und die Eltern bzw. Erziehungsberechtigten sind anzuhören.
 Art. 18 43)
-Erfüllung der Kindergarten- bzw. Schulpflicht
+Erfüllung der Kindergartenbzw. Schulpflicht
 1 Die Kinder erfüllen ihre Kindergarten- bzw. Schulpflicht durch den Besuch der öffentlichen Schulen. Verantwortlich für die Erfüllung sind die
 
 Eltern bzw. Erziehungsberechtigten. Sind diese um die Erfüllung der Kindergarten- bzw. Schulpflicht durch die Kinder nicht genügend besorgt,
@@ -297,17 +297,15 @@ Schule Rechnung zu tragen. Notwendige Strafen und disziplinarische Massnahmen si
 3 Die Schulordnungen regeln u.a. das Absenzenwesen und die Höhe der durch die Schulbehörden bzw. Aufsichtskommissionen auszufällenden
 
 Bussen für unentschuldigte Versäumnisse. Schwere Fälle werden auf Antrag der Schulbehörde durch das Erziehungsdepartement der
-zuständigen kantonalen Behörde 6) zur Bestrafung mit Haft oder Busse überwiesen.
+zuständigen kantonalen Behörde 6) zur Bestrafung mit Busse 52) überwiesen.
 Art. 26
 Schulleitung
 1 Jeder Schule steht ein Schulleiter vor.
 2 Der Schulleiter (Schulvorsteher, Rektor) vertreten die Schule gegenüber den Eltern und den Schulbehörden; sie sind dafür besorgt, dass der
 
 Unterricht den organisatorischen Bestimmungen entspricht, welche das Gesetz und dessen Ausführungsbestimmungen vorschreiben.
-3 Die Schulvorsteher werden durch die Schulbehörde gewählt. Der Rektor und die Prorektoren der Pädagogischen Hochschule sowie der
+3 ...50)
 
-Kantonsschule und der Leiter der Diplommittelschule werden auf Antrag des Erziehungsrates durch den Regierungsrat gewählt. Die
-Lehrerschaft hat ein Vorschlagsrecht. 39)
 Art. 27
 Schulversuche, Versuchsklassen
 
@@ -362,8 +360,8 @@ Schüler
 2 Der Unterricht für die Schüler der Sonderklassen berücksichtigt die besonderen Möglichkeiten dieser Schüler.
 
 Art. 35
-
 Schülerzahl
+
 1 Die Zahl der Schüler in einer Klasse darf in der Regel in der ersten bis sechsten Klasse 25 nicht übersteigen. 41)
 2 Die Höchstzahl der Schüler in zusammengelegten Klassen, Sonderklassen und im Fachunterricht wird durch Dekret des Kantonsrates 11) 48)
 
@@ -562,7 +560,7 @@ Gestaltung des Studiums
 Zwischenabschlüssen.
 3 Das Basisstudium dient insbesondere der Eignungsabklärung sowie der Stufenorientierung und schliesst mit einer Prüfung ab.
 4 Das Diplomstudium vermittelt die für die gewählte Ausbildung erforderlichen Kenntnisse und Fähigkeiten.
-5 Der Kantonsrat 48) regelt durch Dekret die Organisation, die Dauer und die Aufnahmebedingungen an der Pädagogischen Hochschule.
+5 Der Kantonsrat regelt durch Dekret die Organisation und die Dauer der Pädagogischen Hochschule. 51)
 
 Art. 54c 38)
 Organisation der Studierenden
@@ -662,9 +660,10 @@ Wahl der Schulbehörde
 Die Schulbehörde und deren Präsident werden gemäss den Bestimmungen des Wahlgesetzes 23) durch die Gemeinde gewählt. Sie besteht aus
 mindestens fünf Mitgliedern. Ein Mitglied des Gemeinderates ist als Schulreferent von Amtes wegen Mitglied der Schulbehörde.
 Art. 73
-Zusammensetzung und Wahl
-der Schulbehörden von
-gemeinsamen
+Zusammensetzung
+und Wahl der
+Schulbehörden
+von gemeinsamen
 Schulen und von
 Kreisschulen
 1 In Schulkreisen haben die Gemeinden, die nicht Schulort sind, zusammen Anspruch auf mindestens einen Vertreter in der Schulbehörde der
@@ -894,9 +893,9 @@ Amtsblatt 1981, S. 829; Rechtsbuch 1964, Nr. 53
 4) SHR 411.111.
 5) Fassung gemäss D vom 24. März 1986, in Kraft getreten am 1. Januar 1989
 (Amtsblatt 1986, S. 303).
+
 6) Fassung gemäss V vom 9. Dezember 1986, in Kraft getreten am 1. Januar
 1987 (Amtsblatt 1986, S. 1043).
-
 7) Fassung gemäss G vom 20. September 1993, in Kraft getreten am 1. Mai 1994
 (Amtsblatt 1994, S. 275).
 8) SHR 410.611.
@@ -956,7 +955,6 @@ beiden Seminare weiterhin anwendbar.
 2003 (Amtsblatt 2003, S. 265, S. 992).
 42) Fassung gemäss G vom 22. September 2003, in Kraft getreten am 1. Januar
 2004 (Amtsblatt 2003, S. 1387; 2004 S. 33).
-
 43) Fassung gemäss G vom 1. März 2004, in Kraft getreten am 1. August 2004
 (Amtsblatt 2004, S. 303, S. 882).
 44) Fassung gemäss G vom 19. Januar 2004, in Kraft getreten am 1. Januar 2005
@@ -975,3 +973,10 @@ beiden Seminare weiterhin anwendbar.
 Juli 2005 entzogen, wenn bis zu diesem Zeitpunkt keine
 Leistungsvereinbarung zustande gekommen ist (Übergangsbestimmung
 gemäss G vom 19. Januar 2004, Amtsblatt 2004, S. 1319).
+50) Aufgehoben durch G vom 8. Mai 2006, in Kraft getreten am 1. Januar 2007
+(Amtsblatt 2006, S. 611, 1160).
+51) Fassung gemäss G vom 8. Mai 2006, in Kraft getreten am 1. Januar 2007
+(Amtsblatt 2006, S. 611, S. 1160).
+52) Fassung gemäss G vom 3. Juli 2006, in Kraft getreten am 1. Januar 2007
+(Amtsblatt 2006, S. 913, S. 1545).
+1/2007
