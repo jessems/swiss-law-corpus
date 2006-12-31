@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.000"
 title: "Gesetz über die Mittelschulen im Kanton Graubünden"
 lang: "rm"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/47430/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/47448/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8908"
 format: "pdf"
 ---
@@ -26,17 +26,17 @@ Intent
 
 2 El sustegna plinavant l'instrucziun en las scolas medias privatas en il chantun Grischun cun contribuziuns spezialas.
 
-Art.
-
 1bis 3
+
+Art.
 
 Egualitad da las schlattainas
 
-Las indicaziuns davart las persunas, las funcziuns e las professiuns en questa lescha sa refereschan a domaduas
-schlattainas, uschenavant ch'i na resulta nagut auter or dal senn da questa lescha.
-Art.
-
+Las indicaziuns davart las persunas, davart las funcziuns e davart las professiuns en questa lescha sa refereschan ad
+omaduas schlattainas, uschenavant ch'i na resulta nagut auter or dal senn da questa lescha.
 2 4
+
+Art.
 
 Surveglianza e coordinaziun
 
@@ -44,11 +44,11 @@ Surveglianza e coordinaziun
 
 1.
 
-5 da la cumissiun da surveglianza dals fatgs da scola media,
+5 da la cumissiun da surveglianza dals fatgs da scola media;
 
 2.
 
-dal departament d'educaziun,
+dal departament d'educaziun;
 
 3.
 
@@ -57,6 +57,22 @@ da la regenza.
 2 La coordinaziun tranter las scolas medias privatas sco er tranter questas e la scola chantunala è chaussa dal
 
 departament d'educaziun che deleghescha incumbensas a la conferenza grischuna dals recturs gimnasials.
+2bis 6
+
+Art.
+
+Retratga da la permissiun d'instruir
+
+1 Il departament po retrair la permissiun d'instruir e remartgar la retratga en il diplom d'instrucziun, sche la qualificaziun
+
+per instruir manca. Sche las relaziuns sa midan essenzialmain, po il departament revocar la retratga ed emetter per la
+persuna pertutgada in diplom d'instrucziun senza remartga.
+2 Il departament po communitgar la retratga e la reconcessiun da la permissiun d'instruir a las autoritads ch'engaschan
+
+persunas d'instrucziun entaifer il chantun ed annunziar quai al post ch'è incumbensà da manar ina glista naziunala
+davart persunas d'instrucziun senza permissiun d'instruir.
+3 … 7
+
 Art.
 
 3
@@ -64,14 +80,14 @@ Art.
 Servetsch medicinal da scola
 
 Il servetsch medicinal da scola vegn realisà en tut las scolas medias tenor las prescripziuns da la confederaziun e dal
-chantun 6 . Visitas da controlla èn obligatoricas.
+chantun 8 . Visitas da controlla èn obligatoricas.
 II.
 
 La scola chantunala grischuna
 
 Art.
 
-4 7
+4 9
 
 Intent
 
@@ -87,43 +103,42 @@ ina scolaziun professiunala
 
 e promova sin basa cristiana il svilup spiertal-psichic e corporal dals scolars. Ella accentuescha sur la varietad culturala,
 linguistica e confessiunala dal pajais or ils facturs che uneschan e promovan la cuminanza. Ella duai pudair vegnir
-frequentada da commembras e da commembers da tut las confessiuns senza pregiuditgar la libertad da cretta e
-conscienza.
+frequentada da commembers da tut las confessiuns senza pregiuditgar la libertad da cretta e conscienza.
 Art.
 1
 
+5
+
 Organisaziun
 
-8 La scola chantunala cumpiglia:
+10 La scola chantunala cumpiglia:
 
-1. 9
+1. 11
 
 las suandantas partiziuns da scola media:
 a)
 
 il gimnasi;
 
-b)
-
 la scola media commerziala e la partiziun da traffic;
 
 c)
 
-la scola media da diplom 10 .
+la scola media da diplom 12 .
 
-...a 11
+… 13
 
 2.
 2
 
-5
+b)
 
-12 Il cussegl grond decida davart il manar ina partiziun da traffic a la scola media commerziala e davart il manar la
+14 Il cussegl grond decida davart il manar ina partiziun da traffic a la scola media commerziala e davart il manar la
 
 scola media da diplom.
 Art.
 
-6 13
+6 15
 
 Finamira dal gimnasi
 
@@ -139,21 +154,22 @@ Art.
 
 Finamira da la scola media commerziala e da la partiziun da traffic
 
-14 La scola media commerziala prepara ils scolars per la professiun commerziala e per il servetsch administrativ ed
+16 La scola media commerziala prepara ils scolars per la professiun commerziala e per il servetsch administrativ ed
 
 intermediescha ad els ultra da las enconuschientschas fundamentalas professiunalas er ina furmaziun generala
-adequata. Ella terminescha cun il diplom 15 .
-16 La partiziun da traffic prepara per ina carriera professiunala en manaschis da traffic e d'aministraziun. La scolaziun
-terminescha cun in diplom.
+adequata. Ella terminescha cun il diplom 17 .
 2
 
+18 La partiziun da traffic prepara per ina carriera professiunala en manaschis da traffic e d'administraziun. La scolaziun
+
+terminescha cun in diplom.
 Art.
 
-7bis 17
+7bis 19
 
 Finamira da la scola media da diplom
 
-1 La scola media da diplom 18 intermediescha ina buna furmaziun generala sco preparaziun per la scolaziun
+1 La scola media da diplom 20 intermediescha ina buna furmaziun generala sco preparaziun per la scolaziun
 
 professiunala consecutiva en il sectur d'ina activitad sociala ed educativa sco er en il sectur da las professiuns
 medicinalas auxiliaras. La scolaziun terminescha cun in diplom.
@@ -161,33 +177,33 @@ medicinalas auxiliaras. La scolaziun terminescha cun in diplom.
 
 Art.
 
-8 19
+8 21
 
 Art.
 
-9 20
+9 22
 
 Art.
 
 10
 
-Schulgeld
+Daners da scola
 
 Ils scolars pajan daners da scola che vegnan fixads da la regenza. Els pon vegnir graduads. A scolars basegnus pon ils
-daners da scola vegnir relaschads. 21
+daners da scola vegnir relaschads 23 .
 Art.
 
-11 22
+11 24
 
 Convict
 
 Il chantun mantegna u sustegna ina u pliras dunsenas (convicts) nua ch'ils scolars da la scola chantunala survegnan –
-en ina cuminanza famigliara – dunsena ed alloschi per in pretsch adequat. 23
+en ina cuminanza famigliara – dunsena ed alloschi per in pretsch adequat 25 .
 Art.
 III.
 Art.
 
-12 24
+12 26
 Las scolas medias privatas
 13
 
@@ -195,31 +211,31 @@ Noziun
 
 Scolas medias privatas en il senn da questa lescha èn tut las scolas medias che na vegnan betg manadas dal chantun.
 Art.
+1
 
 14
 
 Renconuschientscha dals attestats
 
-25 La regenza po renconuscher attestats da matura, diploms da commerzi e da scolas medias da diplom da scolas
-medias privatas en il chantun Grischun, sch'ina repartiziun regiunala equilibrada da las scolas medias e lur existenza è
-garantida, sche la scola garantescha ina buna educaziun e scolaziun e sche las cundiziuns d'admissiun e da promoziun
-sco er ils plans d'instrucziun correspundan a las disposiziuns per la scola chantunala. Ils plans d'instrucziun ed ils urdens
-d'examen basegnan l'approvaziun da la regenza.
-1
+27 La regenza po renconuscher attestats da matura, diploms da commerzi e da scolas medias da diplom che vegnan
 
+emess da scolas medias privatas en il chantun Grischun, sch'ina repartiziun regiunala equilibrada da las scolas medias
+e lur existenza è garantida, sche la scola garantescha ina buna educaziun e scolaziun e sche las cundiziuns d'admissiun
+e da promoziun sco er ils plans d'instrucziun correspundan a las disposiziuns per la scola chantunala. Ils plans
+d'instrucziun ed ils urdens d'examen basegnan l'approvaziun da la regenza.
+28 Ils examens finals han lieu en las scolas medias privatas. Il departament d'educaziun deleghescha experts
+chantunals a quests examens.
 2
 
-26 Ils examens finals han lieu en las scolas medias privatas. Il departament d'educaziun deleghescha experts
-
-chantunals a quests examens.
 3 Ils attestats renconuschids dal chantun vegnan consuttascrits dal schef dal departament d'educaziun.
+
 4
 
-27 La regenza po proponer a las instanzas cumpetentas da renconuscher attestats renconuschids dal chantun.
+29 La regenza po proponer a las instanzas cumpetentas da renconuscher attestats renconuschids dal chantun.
 
 Art.
 
-15 28
+15 30
 
 Contribuziuns
 a) princip
@@ -229,7 +245,7 @@ diploms èn renconuschids dal chantun u per ils quals la procedura d'approvaziun
 contribuziuns annualas a talas scolas.
 Art.
 
-16 29
+16 31
 
 b) premissas
 
@@ -248,7 +264,7 @@ Art.
 
 c) calculaziun
 
-30 La contribuziun a la singula scola media privata vegn pajada annualmain per scolar en il senn da l'artitgel 16. Ella
+32 La contribuziun a la singula scola media privata vegn pajada annualmain per scolar en il senn da l'artitgel 16. Ella
 
 correspunda en ses import als custs nets ch'il chantun sto pajar per in scolar da la scola chantunala grischuna. Per la
 calculaziun dals custs vegnan resguardadas las expensas per la construcziun nova, per ina renovaziun cumplessiva e
@@ -259,7 +275,7 @@ La calculaziun dals custs succeda annualmain.
 maximala vala dentant l'alinea 1.
 Art.
 
-17bis 31
+17bis 33
 
 Contribuziuns a scolas da maturitad per creschids
 
@@ -268,7 +284,7 @@ maturitad per creschids renconuschidas da la confederaziun. Las contribuziuns ga
 dals meds finanzials mess a disposiziun annualmain en il preventiv.
 Art.
 
-17ter 32
+17ter 34)
 
 Contribuziuns a scolas medias en il chantun Tessin
 
@@ -287,12 +303,11 @@ po il cussegl grond reducir u abolir las contribuziuns a las scolas medias priva
 2 Scolas medias privatas che han ina direcziun u ina scolaziun che na cuntenta betg, po la regenza privar da la
 
 contribuziun.
-Via giudiziala 33
-
 IV.
 Art.
 
-18bis 34
+Via giudiziala 35)
+18bis 36
 
 Via giudiziala
 
@@ -310,22 +325,23 @@ c)
 
 decisiuns concernent l'examen final betg reussì en scolas medias grischunas;
 
-2 Il termin da recurs importa 14 dis.
-3 La decisiun dal departament è definitiva.
+2
 
-Execuziun ed entrada en vigur 35
+37 Il termin da recurs importa 10 dis. La decisiun dal departament è definitiva.
 
 V.
 Art.
 
+Execuziun ed entrada en vigur 38)
 19
 
 Execuziun
 
 La regenza regla l'execuziun da questa lescha.
+
 Art.
 
-20 36
+20 39
 
 Entrada en vigur
 
@@ -355,103 +371,108 @@ versiun tenor l'art. 59a da la lescha chantunala da scola; DG 421.000
 
 6
 
-cf. latiers OR davart il servetsch medicinal da scola, DG 421.800
+integraziun tenor l'art. 1 da la lescha davart l'adattaziun da relaschs a la cunvegna interchantunala davart la
+renconuschientscha da certificats da scolaziun dals 25 d'avrigl 2006; CUL 2006, FUC 2006_1797; entrà en vigur il 1. da
+schaner 2007
 
 7
 
-versiun tenor l'art. 58 da la lescha chantunala davart la furmaziun professiunala; DG430.000
+abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3315; entrà en vigur il
+1. da schaner 2007
 
 8
 
-versiun tenor il conclus dal pievel dals 28 da settember 1986; M dals 17 da favrer 1986, 50; PCG 1986/87, 61
+cf. latiers OR davart il servetsch medicinal da scola; DG 421.800
 
 9
 
-versiun tenor il conclus dal pievel dals 27 da settember 1998; vesair A tar l'art. 1bis
+versiun tenor l'art. 58 da la lescha chantunala davart la furmaziun professiunala; CUL 1995, 3366
 
 10
 
-ussa scola media professiunala
+versiun tenor il conclus dal pievel dals 28 da settember 1986; M dals 17 da favrer 1986, 50; PCG 1986/87, 61
 
 11
 
-abolì tenor l'art. 23 da la lescha davart la scola auta professiunala da pedagogia (LSAP); DG 427.200
+versiun tenor il conclus dal pievel dals 27 da settember 1998; vesair A tar l'art. 1bis
 
 12
 
-integraziun tenor l'art. 58 da la lescha chantunala davart la furmaziun professiunala; DG 430.000
+ussa scola media professiunala
 
 13
 
-versiun tenor il conclus dal pievel dals 27 da settember 1998; vesair A tar l'art. 1bis
+abolì tenor l'art. 23 da la lescha davart la scola auta professiunala da pedagogia (LSAP); CUL 2000, 4631; entrà en
+vigur il 1. da settember 2005, CUL 2005, FUC 2724
 
 14
 
-versiun tenor il conclus dal pievel dals 28 da settember 1986; vesair A tar l'art. 5
+integraziun tenor l'art. 58 da la lescha chantunala davart la furmaziun professiunala; CUL 1995, 3366
 
 15
 
-ussa certificat d'ina scola media professiunala
+versiun tenor il conclus dal pievel dals 27 da settember 1998; vesair A tar l'art. 1bis
 
 16
 
-integraziun tenor l'art. 58 da la lescha chantunala davart la furmaziun professiunala; DG 430.000
+versiun tenor il conclus dal pievel dals 28 da settember 1986; vesair A tar l'art. 5
 
 17
 
-integraziun tenor l'art. 58 da la lescha chantunala davart la furmaziun professiunala; DG 430.000
+ussa certificat d'ina scola media professiunala
 
 18
 
-ussa scola media professiunala
+integraziun tenor l'art. 58 da la lescha chantunala davart la furmaziun professiunala; CUL 1995, 3366
 
 19
 
-abolì tenor l'art. 23 da la lescha davart la scola auta professiunala da pedagogia (LSAP); DG 427.200
+integraziun tenor l'art. 58 da la lescha chantunala davart la furmaziun professiunala; CUL 1995, 3366
 
 20
 
-abolì tenor l'art. 59a da la lescha chantunala da scola; DG 421.000
+ussa scola media professiunala
 
 21
 
-vesair OR davart ils daners da scola e las taxas da la scola chantunala grischuna, DG 425.120
+abolì tenor l'art. 23 da la lescha davart la scola auta professiunala da pedagogia (LSAP); CUL 2000, 4631; entrà en
+vigur il 1. da settember 2005, CUL 2005, FUC 2724
 
 22
 
-versiun tenor il conclus dal pievel dals 27 da settember 1998; vesair A tar l'art. 1bis
+abolì tenor l'art. 59a da la lescha chantunala da scola; DG 421.000
 
 23
 
-cf. latiers OR davart las chasas da dimora da las scolas dal chantun, DG 420.200
+vesair OR davart ils daners da scola e las taxas da la scola chantunala grischuna; DG 425.120
 
 24
 
-abolì tenor il conclus dal pievel dals 28 da settember 1986; vesair A tar l'art. 5
+versiun tenor il conclus dal pievel dals 27 da settember 1998; vesair A tar l'art. 1bis
 
 25
 
-versiun tenor l'art. 23 da la lescha davart la scola auta professiunala da pedagogia (LSAP); DG 427.200
+cf. latiers OR davart las chasas da dimora da las scolas dal chantun; DG 420.200
 
 26
 
-versiun tenor il conclus dal pievel dals 27 da settember 1998; vesair A tar l'art. 1bis
+abolì tenor il conclus dal pievel dals 28 da settember 1986; vesair A tar l'art. 5
 
 27
 
-versiun tenor l'art. 58 da la lescha chantunala davart la furmaziun professiunala; DG430.000
+versiun tenor l'art. 23 da la lescha davart la scola auta professiunala da pedagogia (LSAP); DG 427.200
 
 28
 
-versiun tenor il conclus dal pievel dals 28 da settember 1986; vesair A tar l'art. 5
+versiun tenor il conclus dal pievel dals 27 da settember 1998; vesair A tar l'art. 1bis
 
 29
 
-versiun tenor il conclus dal pievel dals 28 da settember 1986; vesair A tar l'art. 5
+versiun tenor l'art. 58 da la lescha chantunala davart la furmaziun professiunala; DG430.000
 
 30
 
-versiun tenor il conclus dal pievel dals 27 da settember 1998; vesair A tar l'art. 1bis
+versiun tenor il conclus dal pievel dals 28 da settember 1986; vesair A tar l'art. 5
 
 31
 
@@ -461,6 +482,19 @@ versiun tenor il conclus dal pievel dals 28 da settember 1986; vesair A tar l'ar
 
 versiun tenor il conclus dal pievel dals 27 da settember 1998; vesair A tar l'art. 1bis
 
-36
+33
+
+versiun tenor il conclus dal pievel dals 28 da settember 1986; vesair A tar l'art. 5
+
+34
+
+versiun tenor il conclus dal pievel dals 27 da settember 1998; vesair A tar l'art. 1bis
+
+37
+
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3315; entrà en vigur il
+1. da schaner 2007
+
+39
 
 la revisiun parziala dals 28 da settember 1986 entra en vigur per l'onn da scola 1987/88
