@@ -4,67 +4,75 @@ sr: "173.711.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/315"
 title: "Ordinanza dell'Assemblea federale del 13 dicembre 2002 concernente i rapporti di lavoro e la retribuzione dei giudici del Tribunale amministrativo federale, dei giudici ordinari del Tribunale penale federale e dei giudici ordinari del Tribunale federale dei brevetti (Ordinanza sui giudici)"
 lang: "it"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20030801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20030801-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+173.711.2
 Ordinanza dell’Assemblea federale
 concernente i rapporti di lavoro e la retribuzione
-dei giudici del Tribunale penale federale
-
-173.711.2
-
-(Ordinanza sui giudici)
-del 13 dicembre 2002 (Stato 22 luglio 2003)
+dei giudici del Tribunale penale federale e del Tribunale
+amministrativo federale
+(Ordinanza sui giudici)1
+del 13 dicembre 2002 (Stato 31 ottobre 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 12 capoverso 3 della legge federale del 4 ottobre 20021 sul Tribunale
+visto l’articolo 12 capoverso 3 della legge federale del 4 ottobre 20022 sul Tribunale
 penale federale;
-visto il messaggio del Consiglio federale del 28 febbraio 20012;
+visto il messaggio del Consiglio federale del 28 febbraio 20013;
 visto il rapporto complementare della Commissione degli affari giuridici del
-Consiglio degli Stati del 23 maggio 20023,
+Consiglio degli Stati del 23 maggio 20024,
 decreta:
 
 Sezione 1: Oggetto
-Art. 1
+Art. 15
+
+Oggetto
+
 La presente ordinanza disciplina i rapporti di lavoro e la retribuzione dei giudici del
-Tribunale penale federale.
+Tribunale penale federale e del Tribunale amministrativo federale.
 
 Sezione 2: Costituzione e risoluzione del rapporto di lavoro
 Art. 2
 
 Costituzione del rapporto di lavoro
 
-1 Il rapporto di lavoro sorge in forza della decisione di nomina dell’Assemblea fede-
+1 Il rapporto di lavoro sorge in forza della decisione di nomina dell’Assemblea
 
-rale, fermo restando l’accordo dell’interessato.
+federale, fermo restando l’accordo dell’interessato.
 2 I dettagli del rapporto di lavoro (inizio, grado di occupazione, stipendio iniziale,
 
 previdenza professionale) sono determinati dalla commissione giudiziaria. Essi sono
 di regola determinati prima dell’elezione e con riserva della stessa.
-Art. 3
-
-Durata della carica
-
-La durata della carica è disciplinata dall’articolo 9 della legge del 4 ottobre 2002 sul
-Tribunale penale federale.
 
 RU 2003 2159
 1
-RS 173.71
+Nuovo testo giusta l’art. 2 dell’O del 17 giu. 2005 sui posti di giudice, in vigore dal
+1° gen. 2007 (RS 173.321).
 2
-FF 2001 3764
+RS 173.71
 3
+FF 2001 3764
+4
 FF 2002 5273
+5
+Nuovo testo giusta l’art. 2 dell’O del 17 giu. 2005 sui posti di giudice, in vigore dal
+1° gen. 2007 (RS 173.321).
 
 1
 
 173.711.2
-
-Art. 4
+Art. 36
 
 Autorità giudiziarie federali
+
+Durata della carica
+
+La durata della carica è disciplinata dall’articolo 9 della legge del 4 ottobre 20027 sul
+Tribunale penale federale e dall’articolo 9 della legge del 17 giugno 20058 sul
+Tribunale amministrativo federale.
+Art. 4
 
 Disdetta
 
@@ -82,26 +90,76 @@ Stipendio
 
 1 I giudici sono classificati nella classe di stipendio 33 secondo l’articolo 36 dell’or-
 
-dinanza del 3 luglio 20014 sul personale della Confederazione.
-2 Per determinare lo stipendio iniziale la commissione giudiziaria tiene conto in giusta misura della formazione e dell’esperienza professionale e di vita del giudice nonché della situazione sul mercato del lavoro. Lo stipendio iniziale corrisponde almeno
-all’80 per cento dell’importo massimo del livello di valutazione A della classe di
-stipendio 29 secondo l’articolo 36 dell’ordinanza del 3 luglio 2001 sul personale
-della Confederazione.
-3 Il 1° gennaio di ogni anno lo stipendio aumenta del tre per cento dell’importo mas-
+dinanza del 3 luglio 20019 sul personale della Confederazione.
+2 Per determinare lo stipendio iniziale la commissione giudiziaria si basa innanzi
 
-simo del livello di valutazione A della classe di stipendio 33, fino al raggiungimento
-di tale importo massimo.
-Art. 6
+tutto sull’età del giudice. Tiene inoltre conto in giusta misura della formazione e
+dell’esperienza professionale e di vita del giudice, nonché della situazione sul mercato del lavoro. Lo stipendio iniziale corrisponde almeno all’80 per cento
+dell’importo massimo del livello di valutazione A della classe di stipendio 29 secondo l’articolo 36 dell’ordinanza del 3 luglio 2001 sul personale federale.10
+3 Il 1° gennaio di ogni anno lo stipendio aumenta dell’1,2 per cento dell’importo
 
-Assegno di presidenza
+massimo del livello di valutazione A della classe di stipendio 33, fino al raggiungimento di tale importo massimo.11
+Art. 612
 
-1 Il presidente del Tribunale penale federale riceve un assegno di presidenza non
+Assegni di presidenza
 
-assicurato di 30 000 franchi all’anno.
-2 Il vicepresidente del Tribunale penale federale riceve un assegno di presidenza non
-assicurato di 20 000 franchi all’anno.
-3 I presidenti delle corti del Tribunale penale federale ricevono un assegno di presidenza non assicurato di 10 000 franchi all’anno.
+1 Il presidente del Tribunale penale federale e quello del Tribunale amministrativo
 
+federale ricevono un assegno di presidenza non assicurato di 30 000 franchi
+all’anno.
+
+6
+7
+8
+9
+10
+11
+
+12
+
+2
+
+Nuovo testo giusta l’art. 2 dell’O del 17 giu. 2005 sui posti di giudice, in vigore dal
+1° gen. 2007 (RS 173.321).
+RS 173.71
+RS 173.32
+RS 172.220.111.3
+Nuovo testo giusta il n. I dell’O dell'AF del 6 ott. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4217; FF 2006 2021).
+Nuovo testo giusta il n. I dell’O dell'AF del 6 ott. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4217; FF 2006 2021). Vedi anche la disp. trans. di detta modifica alla fine
+del presente testo.
+Nuovo testo giusta l’art. 2 dell’O del 17 giu. 2005 sui posti di giudice, in vigore dal
+1° gen. 2007 (RS 173.321).
+
+Rapporti di lavoro e la retribuzione
+dei giudici del Tribunale penale federale
+
+173.711.2
+
+2 Il vicepresidente del Tribunale penale federale e quello del Tribunale amministra-
+
+tivo federale ricevono un assegno di presidenza non assicurato di 20 000 franchi
+all’anno.
+3 I presidenti delle corti del Tribunale penale federale e del Tribunale amministrativo
+federale ricevono un assegno di presidenza non assicurato di 10 000 franchi
+all’anno.
+4 I presidenti delle camere del Tribunale amministrativo federale ricevono un asse-
+
+gno di presidenza non assicurato di 5000 franchi all’anno.13
+5 Chi esercita simultaneamente più funzioni presidenziali riceve il più alto degli
+assegni previsti per tali funzioni.14
+
+Art. 6a15
+
+Assegno di funzione
+
+1 I membri della commissione amministrativa ricevono un assegno non assicurato di
+
+10 000 franchi all’anno.
+2 I membri della commissione amministrativa che esercitano anche una funzione
+
+presidenziale ricevono il più alto degli assegni previsti per le loro funzioni.
 Art. 7
 
 Indennità di residenza, compensazione del rincaro, assegni
@@ -116,22 +174,30 @@ Retribuzione in caso di lavoro a tempo parziale
 Lo stipendio, l’indennità di residenza e gli assegni dei giudici a tempo parziale sono
 determinati secondo il grado di occupazione.
 
-4
+Sezione 4: Prestazioni sociali
+Art. 9
+Le prestazioni che il datore di lavoro versa ai giudici in caso d’impedimento al
+lavoro dovuto a malattia, infortunio, invalidità, servizio militare, servizio di protezione civile, servizio civile e maternità nonché le prestazioni che il datore di lavoro
 
-2
+13
+14
+15
 
-RS 172.220.111.3
+Introdotto dal n. I dell’O dell'AF del 6 ott. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4217; FF 2006 2021).
+Introdotto dal n. I dell’O dell'AF del 6 ott. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4217; FF 2006 2021).
+Introdotto dal n. I dell’O dell'AF del 6 ott. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4217; FF 2006 2021).
 
-Rapporti di lavoro e la retribuzione
-dei giudici del Tribunale penale federale
+3
 
 173.711.2
 
-Sezione 4: Prestazioni sociali
-Art. 9
-Le prestazioni che il datore di lavoro versa ai giudici in caso d’impedimento al lavoro dovuto a malattia, infortunio, invalidità, servizio militare, servizio di protezione
-civile, servizio civile e maternità nonché le prestazioni che il datore di lavoro versa
-ai superstiti in caso di decesso del giudice sono disciplinate dalle disposizioni concernenti i rapporti di lavoro del personale dell’Amministrazione federale.
+Autorità giudiziarie federali
+
+versa ai superstiti in caso di decesso del giudice sono disciplinate dalle disposizioni
+concernenti i rapporti di lavoro del personale dell’Amministrazione federale.
 
 Sezione 5: Tempo di lavoro, vacanze, congedi
 Art. 10
@@ -169,6 +235,7 @@ Congedo
 
 1 Su richiesta, la direzione del Tribunale può concedere al giudice un congedo.
 2 Nell’esame della richiesta, la direzione del Tribunale tiene conto delle disposizioni
+
 concernenti il congedo del personale dell’Amministrazione federale.
 
 Sezione 6: Rimborso delle spese
@@ -176,14 +243,11 @@ Art. 13
 1 Ai giudici sono rimborsate le spese supplementari sostenute nell’esercizio della
 
 loro funzione.
+2 Gli importi stabiliti dal Dipartimento federale delle finanze per il personale federa-
 
-3
+le si applicano per analogia per:
 
-173.711.2
-
-Autorità giudiziarie federali
-
-2 Gli importi stabiliti dal Dipartimento federale delle finanze per il personale federale si applicano per analogia per:
+4
 
 a.
 
@@ -205,6 +269,11 @@ e.
 
 spese di rappresentanza.
 
+Rapporti di lavoro e la retribuzione
+dei giudici del Tribunale penale federale
+
+173.711.2
+
 Sezione 7: Obblighi dei giudici
 Art. 14
 
@@ -219,17 +288,30 @@ Segreto d’ufficio
 
 conoscenza nell’esercizio della loro funzione e che sono per loro natura confidenziali.
 2 La direzione del Tribunale federale è considerata autorità superiore competente per
-sciogliere dal segreto d’ufficio (art. 320 n. 2 del Codice penale5).
+
+sciogliere dal segreto d’ufficio (art. 320 n. 2 del Codice penale16).
 
 Sezione 8: Disposizione finale
 Art. 16
 La presente ordinanza dell’Assemblea federale entra in vigore simultaneamente alla
-legge federale del 4 ottobre 20026 sul Tribunale penale federale il 1° agosto 2003.
+legge federale del 4 ottobre 200217 sul Tribunale penale federale il 1° agosto 2003.
 
-5
-6
+Disposizione transitoria della modifica del 6 ottobre 200618
+Per i giudici del Tribunale penale federale che sono stati eletti dall’Assemblea federale il 1° ottobre 2003 l’articolo 5 capoverso 3 nel tenore del 6 ottobre 2006 vale
+soltanto a partire dall’inizio del secondo mandato.
 
-4
+16
+17
+18
 
 RS 311.0
 RS 173.71
+RU 2006 4217; FF 2006 2021
+
+5
+
+173.711.2
+
+6
+
+Autorità giudiziarie federali
