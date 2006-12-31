@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/142"
 title: "Eisenbahn-Netzzugangsverordnung vom 25. November 1998 (NZV)"
 short: "NZV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-142-20040101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-142-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -68,7 +68,8 @@ Begriffe
 In dieser Verordnung bedeuten:
 a.
 
-Infrastrukturbetreiberin: eine Unternehmung nach Artikel 1 Absatz 1, welche den Netzzugang gewähren muss;
+Infrastrukturbetreiberin: eine Unternehmung nach Artikel 1 Absatz 1, welche
+den Netzzugang gewähren muss;
 
 b.
 
@@ -117,8 +118,9 @@ eine Konzession nach Artikel 5 des EBG besitzen.
 2 Die Bewilligung kann auf bestimmte Verkehrsarten oder auf Netzteile beschränkt
 
 werden.
-3 Die Bewilligung muss mindestens drei Monate vor der geplanten Betriebsaufnahme beantragt werden.
+3 Die Bewilligung muss mindestens drei Monate vor der geplanten Betriebsauf-
 
+nahme beantragt werden.
 Art. 4
 
 Zuverlässigkeit
@@ -145,8 +147,7 @@ c.
 schweren oder wiederholten Widerhandlungen gegen die Sicherheitsbestimmungen im Eisenbahnverkehr oder gegen die Fahrdienstvorschriften;
 oder
 
-d.2 schweren oder wiederholten Widerhandlungen gegen die Bestimmungen
-über das Zollwesen.
+d.2 schweren oder wiederholten Widerhandlungen gegen die Bestimmungen über das Zollwesen.
 3 Gegen die ersuchende Unternehmung oder ihre geschäftsführenden Personen dür-
 
 fen keine offenen Verlustscheinforderungen bestehen.
@@ -156,7 +157,8 @@ Finanzielle Leistungsfähigkeit
 
 1 Die ersuchende Unternehmung ist finanziell leistungsfähig (Art. 9 Abs. 2 Bst. d
 
-EBG), wenn das Verhältnis zwischen Eigenkapital (einschliesslich des risikotragenden Fremdkapitals) und Fremdkapital, die offenen und stillen Reserven, die verfügbaren flüssigen Mittel, die Schulden und die gesicherten Einnahmen erwarten las2
+EBG), wenn das Verhältnis zwischen Eigenkapital (einschliesslich des risikotragenden Fremdkapitals) und Fremdkapital, die offenen und stillen Reserven, die verfügbaren flüssigen Mittel, die Schulden und die gesicherten Einnahmen erwarten lassen,
+2
 
 2
 
@@ -167,10 +169,13 @@ Netzzugangsverordnung
 
 742.122
 
-sen, dass die Unternehmung den finanziellen Verpflichtungen während mindestens
-einem Jahr nachkommen kann. Die erforderlichen Angaben richten sich nach Anhang 1. Ist die Voraussetzung nicht erfüllt, jedoch eine finanzielle Sanierung im
-Gange, kann eine provisorische Bewilligung für höchstens sechs Monate erteilt werden.
-2 Übersteigen die finanziellen Verpflichtungen die flüssigen Mittel und Erlöse, welche im Inland verfügbar sind, so kann das Bundesamt eine Bankgarantie oder eine
+dass die Unternehmung den finanziellen Verpflichtungen während mindestens einem
+Jahr nachkommen kann. Die erforderlichen Angaben richten sich nach Anhang 1. Ist
+die Voraussetzung nicht erfüllt, jedoch eine finanzielle Sanierung im Gange, kann
+eine provisorische Bewilligung für höchstens sechs Monate erteilt werden.
+2 Übersteigen die finanziellen Verpflichtungen die flüssigen Mittel und Erlöse, wel-
+
+che im Inland verfügbar sind, so kann das Bundesamt eine Bankgarantie oder eine
 Bürgschaft eines solventen Schweizerischen Unternehmens verlangen.
 3 Die ersuchende Unternehmung muss dem Bundesamt nachweisen, dass sie gegen
 
@@ -219,6 +224,7 @@ die Betriebsvorschriften der Infrastrukturbetreiberin eingehalten werden.
 2 Aus den Anschriften am Fahrzeug muss hervorgehen, in welchem Land die Zulas-
 
 sung erfolgte und wann die letzte periodische Hauptkontrolle erfolgt ist.
+
 3
 4
 
@@ -228,7 +234,6 @@ SR 742.141.1
 3
 
 742.122
-
 Art. 8
 
 Eisenbahnen
@@ -247,6 +252,7 @@ Art. 9
 
 gen zwischenstaatlichen Abkommen.
 2 Auch wenn im zwischenstaatlichen Abkommen die gegenseitige Anerkennung von
+
 Netzzugangsbewilligungen vorgesehen ist, benötigen die ausländischen Unternehmungen eine Schweizer Sicherheitsbescheinigung.
 
 4. Abschnitt: Grundsätze des Netzzuganges
@@ -280,8 +286,8 @@ EBV5) publiziert.
 
 2 Das Bundesamt legt die Art und Weise der Publikationen fest.
 3 Die Infrastrukturbetreiberin muss die notwendigen Instruktionen zum Erwerb der
-Streckenkundigkeit allen Triebfahrzeugführenden anbieten.
 
+Streckenkundigkeit allen Triebfahrzeugführenden anbieten.
 5
 
 4
@@ -301,8 +307,7 @@ Antragsfrist für Trassen
 Das Bundesamt legt die Fristen für die Beantragung von Trassen und das Zuteilungsverfahren zusammen mit jenen für das Fahrplanverfahren fest.
 2 Wer ausserhalb der Fristen nach Absatz 1, aber wenigstens 60 Tage vor der ersten
 
-Fahrt, eine Trasse beantragt, erhält innert 30 Tagen die Mitteilung, ob die
-gewünschte Trasse frei ist.
+Fahrt, eine Trasse beantragt, erhält innert 30 Tagen die Mitteilung, ob die gewünschte Trasse frei ist.
 3 Die letzte Frist, um eine Trasse zu beantragen, ist:
 
 a.
@@ -330,9 +335,9 @@ Trassenzuteilung
 1 Die Infrastrukturbetreiberin teilt die Trassen nach der Prioritätenordnung von Arti-
 
 kel 9a des EBG zu. Bei gleichrangigen Anträgen berücksichtigt sie den Antrag, welcher einen höheren Deckungsbeitrag ergibt.
-2 Eine Zuteilung ist nichtig, wenn sie zur Umgehung der Prioritätenordnung abge-
+2 Eine Zuteilung ist nichtig, wenn sie zur Umgehung der Prioritätenordnung abgege-
 
-geben wurde.7
+ben wurde.7
 3 Wird eine Trasse nicht oder nicht zur gewünschten Zeit zugeteilt, ist dies gegen-
 
 über der antragstellenden Unternehmung zu begründen.
@@ -362,14 +367,15 @@ Eingefügt durch Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. Jan. 2004
 Eisenbahnen
 
 5 Das Bundesamt kann dem Güterverkehr auf Antrag der Infrastrukturbetreiberin
+
 vollständig oder teilweise Vorrang im Sinne von Artikel 9a Absatz 3 des EBG
 gewähren, wenn er nur so auf der Schiene abgewickelt werden kann. Auf Strecken,
 auf denen pro Tag und Sparte mindestens 1000 Fahrgäste befördert werden, bleibt
 der Vorrang für je ein stündliches Zugspaar des Fern- und Regionalverkehrs bestehen. Beträgt die Zahl der Fahrgäste einer Sparte mehr als 4000, erstreckt sich der
 Vorrang auf zwei Zugspaare.
 6 Vorbehalten bleiben die Bestimmungen über die Gesamtverteidigungstransporte
-(Art. 8a Transportgesetz vom 4. Okt. 19859).
 
+(Art. 8a Transportgesetz vom 4. Okt. 19859).
 Art. 12a10
 
 Überlastete Strecken
@@ -385,9 +391,9 @@ Ersatz anzubieten.
 tigt, bereits zugesicherte Trassen für fakultativ verkehrende Züge zu streichen und
 nicht mehr anzubieten, sofern dadurch die Kapazität der Strecke besser genutzt wird.
 4 Die Infrastrukturbetreiberin ermittelt bei einer Streckenüberlastung deren Gründe
-
 und legt kurz- und mittelfristige Massnahmen zu deren Abhilfe dar. Diese Kapazitätsanalyse ist dem Bundesamt innerhalb von drei Monaten, nachdem die Strecke für
 überlastet erklärt worden ist, zu unterbreiten.
+
 Art. 12b11
 
 Rahmenvereinbarung
@@ -397,9 +403,11 @@ Rahmenvereinbarung
 eine Rahmenvereinbarung abschliessen. Darin werden die Merkmale der zugeteilten
 Trassen festgelegt.
 2 Die Rahmenvereinbarung wird in der Regel für zwei Fahrplanperioden, höchstens
+
 aber für zehn Jahre geschlossen.
 3 Sie darf keine ausschliesslichen Nutzungsrechte zusichern.
 4 Sie kann von der Infrastrukturbetreiberin im Interesse einer besseren Nutzung der
+
 Strecken gekündigt werden. Für diesen Fall kann die Vereinbarung Entschädigungszahlungen vorsehen.
 
 9
@@ -492,7 +500,6 @@ Ergänzendes Recht
 
 Sieht die Vereinbarung nichts anderes vor, gelten folgende Bestimmungen:
 a.
-
 12
 
 Die Vereinbarung geht ohne weiteres auf einen allfälligen Rechtsnachfolger
@@ -502,7 +509,6 @@ Aufgehoben durch Ziff. I der V vom 16. Juni 2003 (AS 2003 2479).
 7
 
 742.122
-
 b.
 
 Art. 17
@@ -524,7 +530,9 @@ Grundsatz
 1 Der Trassenpreis nach Artikel 9b des EBG setzt sich zusammen aus einem Grund-
 
 preis und den Preisen für Zusatzleistungen.
-2 Der Grundpreis setzt sich zusammen aus dem Mindestpreis und dem Deckungsbeitrag.
+2 Der Grundpreis setzt sich zusammen aus dem Mindestpreis und dem Deckungs-
+
+beitrag.
 3 Der Trassenpreis für eine Strecke ist immer nach den gleichen Ansätzen diskrimi-
 
 nierungsfrei festzulegen.
@@ -627,9 +635,9 @@ nach Anhörung der betroffenen Infrastrukturbetreiberinnen, Netzbenutzerinnen un
 
 b.
 
-für die anderen Verkehre bei der Konzessionserteilung aufgrund des
-Gesuchs und des Antrages der betroffenen Infrastrukturbetreiberinnen; wird
-die Konzession für mehr als fünf Jahre erteilt, ist eine periodische Überprüfung und Neufestlegung des Deckungsbeitrages vorzusehen.
+für die anderen Verkehre bei der Konzessionserteilung aufgrund des Gesuchs und des Antrages der betroffenen Infrastrukturbetreiberinnen; wird die
+Konzession für mehr als fünf Jahre erteilt, ist eine periodische Überprüfung
+und Neufestlegung des Deckungsbeitrages vorzusehen.
 
 3 Die Deckungsbeiträge sind zu publizieren (Art. 10).
 
@@ -650,21 +658,21 @@ Bezug von Energie ab Fahrdraht;
 c.
 
 die sichere und zeitgerechte Betriebsabwicklung auf der Strecke, in den
-durchfahrenen Bahnhöfen und in den Knoten, einschliesslich der für die
-Betriebsabwicklung erforderlichen Telekommunikations- und Informatikleistungen;
+durchfahrenen Bahnhöfen und in den Knoten, einschliesslich der für die Betriebsabwicklung erforderlichen Telekommunikations- und Informatikleistungen;
 
 d.
 
 für Reisezüge das Zur-Verfügung-Stellen eines Gleises mit Perronkante in
 den Ausgangs-, Zwischen- und Endstationen im Rahmen der Anforderungen
-des Systemverkehrs und der Zugang der Reisenden zu den Publikumsanlagen dieser Stationen;
+
 9
 
 742.122
 
-e.
-
 Eisenbahnen
+
+des Systemverkehrs und der Zugang der Reisenden zu den Publikumsanlagen dieser Stationen;
+e.
 
 die Gleisbenützung durch den unveränderten Zug im Güterverkehr zwischen
 vereinbartem Ausgangs- und Endpunkt.
@@ -674,7 +682,8 @@ vereinbartem Ausgangs- und Endpunkt.
 der Leistung des Schienennetzes durch ein Bonus/Malus-System ergänzt. Dieses
 kann Konventionalstrafen für Störungen des Netzbetriebs, eine Entschädigung für
 von Störungen betroffene Unternehmen und eine Bonusregelung für Leistungen, die
-das geplante Leistungsniveau übersteigen, umfassen. Das Bundesamt regelt die Einzelheiten.13
+das geplante Leistungsniveau übersteigen, umfassen. Das Bundesamt regelt die
+Einzelheiten.13
 Art. 22
 
 Zusatzleistungen
@@ -717,9 +726,14 @@ Offenhaltung einer Strecke ausserhalb der üblichen Betriebszeiten;
 
 i.15 Rangierdienstleistungen, soweit sie nicht in Rangierbahnhöfen erbracht werden.
 2 Die Preise nach Absatz 1 Buchstaben a, b, c und f sind als Knappheitspreise in
+
 Funktion von Nachfrage und Anlagewert standortabhängig zu bilden. Die übrigen
 Preise sind sinngemäss nach den Vorgaben der Artikel 19 und 20 festzulegen.
-3 Leistungen nach Absatz 1 Buchstabe i können von der Netzbenutzerin zu frei aushandelbaren Preisen auch bei anderen Unternehmungen als der Infrastrukturbetreiberin zugekauft werden. In diesem Fall gelten sie als Serviceleistungen (Art. 23).16
+3 Leistungen
+
+nach Absatz 1 Buchstabe i können von der Netzbenutzerin zu frei
+aushandelbaren Preisen auch bei anderen Unternehmungen als der Infrastrukturbetreiberin zugekauft werden. In diesem Fall gelten sie als Serviceleistungen (Art.
+23).16
 
 13
 14
@@ -778,17 +792,17 @@ Kontrollrecht der Infrastrukturbetreiberin
 der Vorschriften durch die Netzbenutzerinnen zu machen. Die Kontrollen dürfen,
 ausser bei objektiv erhärtetem Verdacht, den Betrieb nicht behindern.
 2 Bei offensichtlicher Gefährdung von Passagieren, Dritten, Anlagen oder anderen
+
 Zügen kann die Infrastrukturbetreiberin die Weiterfahrt eines Zuges verbieten. Sie
 informiert darüber unverzüglich das Bundesamt.
-
 Art. 25
 
 Schiedskommission
 
-1 Organisation und Verfahren der Schiedskommission nach Artikel 40a des EBG
+1 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
 
-richten sich nach der Verordnung vom 3. Februar 199318 über Organisation und
-Verfahren eidgenössischer Rekurs- und Schiedskommissionen.
+tion regelt Organisation und Verfahren der Schiedskommission nach Artikel 40a
+EBG.18
 2 Die Mitglieder der Kommission brauchen nicht Schweizerische Staatsangehörige
 
 zu sein.
@@ -797,21 +811,23 @@ zu sein.
 
 fällen und den Parteien zu eröffnen.
 5 Hat die Kommission grundsätzliche Fragen zu beurteilen, die das Kartellgesetz
+
 vom 6. Oktober 199519 berühren, so hört sie die Wettbewerbskommission an. Die
 Schiedskommission führt die Stellungnahme in ihrem Entscheid an.
 
 17
 18
+
 19
 
 Aufgehoben durch Ziff. I der V vom 16. Juni 2003 (AS 2003 2479).
-SR 173.31
+Fassung gemäss Ziff. II 67 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
 SR 251
 
 11
 
 742.122
-
 Art. 26
 
 Eisenbahnen
@@ -821,13 +837,17 @@ Einsicht in die Vereinbarungen
 1 Das Bundesamt und die Schiedskommission können bei der Infrastrukturbetrei-
 
 berin Einsicht in die Vereinbarungen verlangen.
-2 Wer ein schutzwürdiges Interesse nachweist, insbesondere selbst eine Strecke
+2 Wer
+
+ein schutzwürdiges Interesse nachweist, insbesondere selbst eine Strecke
 befährt oder zu befahren plant, kann die Bekanntgabe der Trassenpreise verlangen.
 Ist ein Einsichtsrecht streitig, entscheidet die Schiedskommission.
 
 8. Abschnitt: Widerruf der Netzzugangsbewilligung
 Art. 27
-1 Das Bundesamt widerruft die Netzzugangsbewilligung, wenn die Bewilligungsinhaberin die Voraussetzungen nicht mehr erfüllt.
+1 Das Bundesamt widerruft die Netzzugangsbewilligung, wenn die Bewilligungs-
+
+inhaberin die Voraussetzungen nicht mehr erfüllt.
 2 Erfüllt die Inhaberin einer ausländischen Bewilligung die Anforderungen der Arti-
 
 kel 4–8 nicht mehr, verbietet ihr das Bundesamt den Netzzugang. Das Bundesamt
@@ -906,8 +926,7 @@ vorlegen können, anhand der Jahresbilanz. Für diese Prüfung sind ausführlich
 Angaben insbesondere zu folgenden Punkten zu machen:
 a.
 
-verfügbare Finanzmittel einschliesslich Bankguthaben sowie zugesagte
-Überziehungskredite und Darlehen;
+verfügbare Finanzmittel einschliesslich Bankguthaben sowie zugesagte Überziehungskredite und Darlehen;
 
 b.
 
@@ -938,7 +957,6 @@ Darin müssen Angaben zu den in Ziffer 1 genannten Punkten enthalten sein.
 Netzzugangsverordnung
 
 742.122
-
 Anhang 2
 (Art. 8)
 
@@ -973,8 +991,8 @@ Sicherheiten;
 
 g.
 
-eine formelle Erklärung (Attest) der Netzbenutzerin, dass nach intern
-erfolgter Prüfung die Sicherheitsbestimmungen in Bezug auf die zu benutzenden Strecken eingehalten werden.
+eine formelle Erklärung (Attest) der Netzbenutzerin, dass nach intern erfolgter Prüfung die Sicherheitsbestimmungen in Bezug auf die zu benutzenden
+Strecken eingehalten werden.
 
 15
 
