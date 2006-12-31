@@ -3,18 +3,18 @@ jurisdiction: "GR"
 number: "915.120"
 title: "Ausführungsbestimmungen zum Meliorationsgesetz des Kantons Graubünden"
 lang: "rm"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/40217/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40222/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7797"
 format: "pdf"
 ---
 
 915.120 Disposiziuns executivas tar la lescha da meglieraziun dal chantun Grischun
-sa basond sin l’art. 43 da l’ordinaziun executiva tar la lescha da meglieraziun dals 19 da november 1980 1
+sa basond sin l'art. 43 da l'ordinaziun executiva tar la lescha da meglieraziun dals 19 da november 1980 1
 relaschadas da la regenza ils 25 da november 2003
 I.
 
-Contribuziun d’investiziun a meglieraziuns
+Contribuziun d'investiziun a meglieraziuns
 
 1.
 
@@ -26,7 +26,7 @@ Art.
 
 Decisiun da princip
 
-1 La regenza po prender ina decisiun da princip sa basond sin ina disposiziun da princip da l’uffizi federal u sin ina
+1 La regenza po prender ina decisiun da princip sa basond sin ina disposiziun da princip da l'uffizi federal u sin ina
 
 cunvegna da prestaziun tar ina meglieraziun.
 2 Ella garantescha là ils pajaments da contribuziuns tenor il princip e decida definitivamain davart la participaziun
@@ -38,9 +38,9 @@ Art.
 
 Cumpetenza
 
-1 En il rom da la decisiun da princip prendida da la regenza è il departament cumpetent per l’execuziun e las garanzias
+1 En il rom da la decisiun da princip prendida da la regenza è il departament cumpetent per l'execuziun e las garanzias
 
-da las contribuziuns per las singulas etappas da meglieraziuns, e quai independentamain da l’autezza da las
+da las contribuziuns per las singulas etappas da meglieraziuns, e quai independentamain da l'autezza da las
 contribuziuns.
 2 El collia cundiziuns e pretensiuns a las garanzias da contribuziun.
 
@@ -80,9 +80,9 @@ gruppas 4 – 5
 2 La procentuala da la participaziun chantunala e communala che vegn fixada per etappa vala definitivamain per questa
 
 etappa.
-3 Sche la confederaziun reducescha las contribuziuns sin fundament da la forza finanziala d’ina vischnanca, po la
+3 Sche la confederaziun reducescha las contribuziuns sin fundament da la forza finanziala d'ina vischnanca, po la
 
-regenza desister totalmain u parzialmain d’ina participaziun da la vischnanca.
+regenza desister totalmain u parzialmain d'ina participaziun da la vischnanca.
 
 2.
 Art.
@@ -94,11 +94,11 @@ Cumpetenza
 
 1 Il departament decida, sin fundament da las autezzas da contribuziun pauschalisadas per edifizis agriculs ed edifizis
 
-agriculs da construcziun auta orientads ad in project, sch’in project vegn sustegnì u betg.
-2 El è cumpetent per l’execuziun e las garanzias da contribuziun per edifizis agriculs ed edifizis agriculs da construcziun
+agriculs da construcziun auta orientads ad in project, sch'in project vegn sustegnì u betg.
+2 El è cumpetent per l'execuziun e las garanzias da contribuziun per edifizis agriculs ed edifizis agriculs da construcziun
 
-auta, e quai independentamain da l’autezza da las contribuziuns, sch’i vegnan concedidas mo las contribuziuns
-chantunalas premissas tenor l’artitgel 20 da l’ordinaziun davart las meglieraziuns da structura 5 .
+auta, e quai independentamain da l'autezza da las contribuziuns, sch'i vegnan concedidas mo las contribuziuns
+chantunalas premissas tenor l'artitgel 20 da l'ordinaziun davart las meglieraziuns da structura 5 .
 3 Davart in eventual import libramain disponibel fin al stgalim suprem previs per la concessiun da contribuziuns dal
 
 chantun 6 da 30 pertschient po il departament disponer mo en il rom da las DEtLFC 7 .
@@ -118,8 +118,8 @@ mesiras per proteger il terren productiv u construcziuns autas agriculas cunter 
 eveniments da la natira;
 b)
 
-reparaziun u reconstrucziun da cultira sco er d’edifizis e stabiliments agriculs devastads u destruids tras
-eveniments da la natira;
+reparaziun u reconstrucziun da cultira sco er d'edifizis e stabiliments agriculs devastads u destruids tras eveniments
+da la natira;
 
 c)
 
@@ -150,7 +150,7 @@ Art.
 
 Premissas per las contribuziuns
 
-Las contribuziuns vegnan pajadas per regla mo ad ovras, per las qualas n’èn vegnidas pajadas naginas contribuziuns
+Las contribuziuns vegnan pajadas per regla mo ad ovras, per las qualas n'èn vegnidas pajadas naginas contribuziuns
 ordinarias.
 Art.
 
@@ -168,9 +168,9 @@ Art.
 
 Dumonda
 
-1 La dumonda da contribuziun sto vegnir inoltrada avant l’entschatta da las lavurs cun ils documents necessaris a l’uffizi
+1 8 La dumonda da contribuziun sto vegnir inoltrada avant il cumenzament da las lavurs cun ils documents necessaris a
 
-d’agricultura, meglieraziun da structura e mesiraziun.
+l'uffizi d'agricultura e da geoinfurmaziun.
 2 Per lavurs gia exequidas na vegnan pajadas naginas contribuziuns.
 
 Art.
@@ -220,3 +220,7 @@ DG 915.100, art. 49
 7
 
 DG 710.110
+
+8
+
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4303; entrà en vigur il 1. da schaner 2007

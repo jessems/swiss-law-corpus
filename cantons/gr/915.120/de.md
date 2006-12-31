@@ -3,14 +3,14 @@ jurisdiction: "GR"
 number: "915.120"
 title: "Ausführungsbestimmungen zum Meliorationsgesetz des Kantons Graubünden"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/40217/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40222/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7797"
 format: "pdf"
 ---
 
 915.120 Ausführungsbestimmungen zum Meliorationsgesetz des Kantons Graubünden
-Gestützt auf Art. 43 der Vollziehungsverordnung zum Meliorationsgesetz vom 19. November 19801
+Gestützt auf Art. 43 der Vollziehungsverordnung zum Meliorationsgesetz vom 19. November 1980 1
 von der Regierung erlassen am 25. November 2003
 I.
 
@@ -56,20 +56,21 @@ Gruppe 1
 
 (sehr finanzstark)
 
+20 %
+
 Gruppe 2
 
 (finanzstark)
+
+13 %
 
 Gruppe 3
 
 (finanzmittelstark)
 
-Gruppen 4 – 5
-
-20 %
-
-13 %
 6%
+
+Gruppen 4 – 5
 
 (finanzschwach und ausgleichsberechtigt)
 
@@ -99,7 +100,7 @@ unabhängig der Höhe der Beiträge, sofern nur die gemäss Artikel 20 der Struk
 vorausgesetzten Kantonsleistungen gewährt werden.
 3 Über einen allfälligen frei verfügbaren Betrag bis zur gesetzlich vorgesehenen Obergrenze der Beitragsgewährung
 
-durch den Kanton 6 von 30 Prozent kann das Departement nur im Rahmen der ABzFHG7 verfügen.
+durch den Kanton 6 von 30 Prozent kann das Departement nur im Rahmen der ABzFHG 7 verfügen.
 II.
 Art.
 
@@ -163,14 +164,15 @@ Gesuchstellerin oder des
 
 Gesuchstellers von der Regierung festgelegt.
 Art.
+1
 
 9
 
 Gesuch
 
-1 Das Beitragsgesuch ist vor Beginn der Arbeiten mit den erforderlichen Unterlagen dem Amt für Landwirtschaft,
+8 Das Beitragsgesuch ist vor Beginn der Arbeiten mit den erforderlichen Unterlagen dem Amt für Landwirtschaft und
 
-Strukturverbesserungen und Vermessung einzureichen.
+Geoinformation einzureichen.
 2 Für bereits ausgeführte Arbeiten werden keine Beiträge ausgerichtet.
 
 Art.
@@ -220,3 +222,7 @@ BR 915.100, Art. 49
 7
 
 BR 710.110
+
+8
+
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4303; am 1. Januar 2007 in Kraft getreten
