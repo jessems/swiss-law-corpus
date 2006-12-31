@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "841.3.12"
 title: "Verordnung über die massgebenden Beträge für den Bezug von Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/20585/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/20588/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4713"
 format: "pdf"
 ---
 
 841.3.12
 Verordnung
-vom 7. Dezember 2004
+vom 5. Dezember 2006
 
 über die massgebenden Beträge für den Bezug von
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und
@@ -24,7 +24,7 @@ zur
 Alters-,
 Hinterlassenenund
 Invalidenversicherung;
-gestützt auf die Verordnung des Bundesrats vom 24. September 2004 über
+gestützt auf die Verordnung des Bundesrats vom 22. September 2006 über
 Anpassungen bei den Ergänzungsleistungen zur AHV/IV;
 in Erwägung:
 Der Artikel 1 Abs. 3 des genannten kantonalen Gesetzes überträgt dem
@@ -32,7 +32,7 @@ Staatsrat die Kompetenz, im Rahmen der bundesrechtlichen Bestimmungen
 die für die Berechnung der Ergänzungsleistungen massgebenden Beträge
 anzupassen.
 Parallel zu seinem Entscheid über die Rentenanpassung auf den 1. Januar
-2005 hob der Bundesrat in seiner Verordnung vom 24. September 2004
+2007 hob der Bundesrat in seiner Verordnung vom 22. September 2006
 auch bei den Ergänzungsleistungen die Beträge zur Deckung des
 Lebensbedarfs auf die folgenden Höchstgrenzen an:
 Fr.
@@ -42,21 +42,26 @@ Fr.
 –
 
 für Alleinstehende
-17 640.–
+18 140.–
 für Ehepaare
-26 460.–
+27 210.–
 für Waisen und Kinder, die einen Anspruch auf
 Kinderrente der AHV oder IV begründen
-9 225.–
-Der Staatsrat hält diese neuen Höchstbeträge für gerechtfertigt. Der
-Mehraufwand macht 1 400 000 Franken jährlich aus. Da der Bundesbeitrag
-35 % beträgt, gehen 910 000 Franken zu Lasten der Freiburger
-öffentlichen Hand.
-Es ist Sache der Kantonalen Ausgleichskasse, die Ergänzungsleistungen
-dieser Verordnung anzupassen.
+9 480.–
+Der Staatsrat hält diese neuen Höchstbeträge für gerechtfertigt. Dies
+bedeutet einen Mehraufwand von 2 100 000 Franken jährlich. Da der
+Bundesbeitrag 35 % ausmacht, beläuft sich der Anteil zu Lasten der
+Freiburger öffentlichen Hand auf 1 365 000 Franken. Gemäss Artikel 15
+des Gesetzes vom 16. November 1965 über Ergänzungsleistungen zur
+Alters-, Hinterlassenen- und Invalidenversicherung müssen von diesem
+Betrag 1 023 750 Franken vom Staat und 341 250 Franken von allen
 1
 
 841.3.12
+Gemeinden zusammen übernommen werden. Im Jahresvoranschlag 2007 ist
+dieser Aufwand berücksichtigt.
+Es ist Sache der Kantonalen Ausgleichskasse, die Ergänzungsleistungen
+dieser Verordnung anzupassen.
 Auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
@@ -65,15 +70,15 @@ Die massgebenden Beträge für den Bezug von Ergänzungsleistungen zur
 Alters-, Hinterlassenen- und Invalidenversicherung durch Personen, die
 nicht dauernd oder während langer Zeit in einem Heim oder Spital leben,
 werden wie folgt festgesetzt:
-a) Beträge zur Deckung des Lebensbedarfs, jährlich:
 Fr.
+a) Beträge zur Deckung des Lebensbedarfs, jährlich:
 – für Alleinstehende
-17 640.–
+18 140.–
 – für Ehepaare
-26 460.–
+27 210.–
 – für Waisen und Kinder, die einen Anspruch auf
 Kinderrente der AHV oder IV begründen
-9 225.–
+9 480.–
 b) Maximal anrechenbare Mietzinsausgaben:
 – für Alleinstehende
 13 200.–
@@ -82,13 +87,13 @@ Anspruch auf Rente haben oder begründen
 15 000.–
 c) Freibetrag für eine Liegenschaft, die von einer in der
 Berechnung der Ergänzungsleistung inbegriffenen
-Person bewohnt wird:
+Person bewohnt wird
 100 000.–
 Art. 2
-Die Verordnung vom 3. Dezember 2002 über die massgebenden Beträge
+Die Verordnung vom 7. Dezember 2004 über die massgebenden Beträge
 für den Bezug von Ergänzungsleistungen zur Alters-, Hinterlassenen- und
 Invalidenversicherung (SGF 841.3.12) wird aufgehoben.
 Art. 3
-Diese Verordnung tritt am 1. Januar 2005 in Kraft.
+Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
 2
