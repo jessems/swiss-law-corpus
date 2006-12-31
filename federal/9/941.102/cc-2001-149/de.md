@@ -4,8 +4,8 @@ sr: "941.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/149"
 title: "Verordnung vom 16. März 2001 über die Verwendung des Gewinns aus dem Verkauf numismatischer Produkte der «swissmint» (Prägegewinnverordnung)"
 lang: "de"
-version: "2001-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/149/20010401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-149-20010401-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/149/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-149-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,12 @@ Verordnung
 über die Verwendung des Gewinns aus dem Verkauf
 numismatischer Produkte der «swissmint»
 (Prägegewinnverordnung)
-vom 16. März 2001 (Stand am 17. April 2001)
+vom 16. März 2001 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 6 Absatz 1 des Bundesgesetzes vom 22. Dezember 19991
 über die Währung und die Zahlungsmittel,
 verordnet:
-
 Art. 1
 
 Begriff und Höhe
@@ -82,17 +81,17 @@ SR 941.10
 
 Handel
 
-4 Keine Unterstützung wird geleistet an die Betriebskosten bereits bestehender Ein-
+4 Keine
 
-richtungen, es sei denn, diese werden grundlegend neu konzipiert.
+Unterstützung wird geleistet an die Betriebskosten bereits bestehender
+Einrichtungen, es sei denn, diese werden grundlegend neu konzipiert.
 Art. 4
 
 Gesuche
 
-1 Die Gesuche um Unterstützung sind beim Bundesamt für Kultur (Bundesamt) ein-
+1 Die Gesuche um Unterstützung sind beim BAK einzureichen. Das BAK nimmt die
 
-zureichen. Das Bundesamt nimmt die Gesuche laufend entgegen und prüft Höhe und
-Zeitpunkt einer allfälligen Unterstützung.
+Gesuche laufend entgegen und prüft Höhe und Zeitpunkt einer allfälligen Unterstützung.
 2 Dem Gesuch müssen beigelegt werden:
 
 a.
@@ -103,10 +102,10 @@ b.
 
 ein detaillierter Voranschlag und ein Finanzierungsplan.
 
-3 Das Bundesamt kann weitere Unterlagen verlangen.
-4 Das Bundesamt prüft, ob das Gesuch die Voraussetzungen nach Artikel 3 erfüllt.
+3 Das BAK kann weitere Unterlagen verlangen.
+4 Das BAK prüft, ob das Gesuch die Voraussetzungen nach Artikel 3 erfüllt. Gesu-
 
-Gesuche, welche die Voraussetzungen nicht erfüllen, werden vom Bundesamt abgewiesen.
+che, welche die Voraussetzungen nicht erfüllen, werden vom BAK abgewiesen.
 Art. 5
 
 Ausrichtung der Beiträge
@@ -121,45 +120,28 @@ Art. 6
 
 Entscheid
 
-1 Das Bundesamt entscheidet über Beiträge bis zu 200 000 Franken.
+1 Das BAK entscheidet über Beiträge bis zu 200 000 Franken.
 2 Über Beiträge, die 200 000 Franken übersteigen, entscheidet das Eidgenössische
-Departement des Innern (Departement) auf Antrag des Bundesamtes.
 
+Departement des Innern auf Antrag des BAK.
 Art. 7
 
 Berichterstattung
 
-Die Gesuchstellerin oder der Gesuchsteller berichtet dem Bundesamt jährlich über
-den Verlauf des unterstützten Vorhabens und reicht ihm spätestens sechs Monate
-nach dessen Abschluss einen Schlussbericht ein.
-Art. 8
-
-Rechtsmittel
-
-1 Verfügungen des Bundesamts können innerhalb von 30 Tagen nach Eröffnung mit
-
-Beschwerde beim Departement angefochten werden.
-2 Verfügungen des Departements können innerhalb von 30 Tagen beim Bundesrat
-
-angefochten werden.
-3 Die Bestimmungen der Bundesverwaltungsrechtspflege sind anwendbar.
-
-2
-
-Prägegewinnverordnung
-
+Die Gesuchstellerin oder der Gesuchsteller berichtet dem BAK jährlich über den
+Verlauf des unterstützten Vorhabens und reicht ihm spätestens sechs Monate nach
+dessen Abschluss einen Schlussbericht ein.
+Art. 82
 Art. 9
-
-941.102
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2001 in Kraft.
 
-3
+2
 
-941.102
+2
 
-4
-
-Handel
+Aufgehoben durch Ziff. II 106 der V vom 8. Nov. 2006 über die Anpassung von
+Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4705).

@@ -4,8 +4,8 @@ sr: "941.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/149"
 title: "Ordinanza del 16 marzo 2001 sull'impiego dell'utile della vendita di prodotti numismatici di «swissmint» (Ordinanza sull'utile di coniatura)"
 lang: "it"
-version: "2001-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/149/20010401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-149-20010401-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/149/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-149-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,12 @@ di prodotti numismatici di «swissmint»
 941.102
 
 (Ordinanza sull’utile di coniatura)
-del 16 marzo 2001 (Stato 17 aprile 2001)
+del 16 marzo 2001 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 6 capoverso 1 della legge federale del 22 dicembre 19991 sull’unità
 monetaria e i mezzi di pagamento,
 ordina:
-
 Art. 1
 
 Definizione e ammontare
@@ -53,7 +52,7 @@ Presupposti
 
 a.
 
-d'interesse nazionale;
+d’interesse nazionale;
 
 b.
 
@@ -91,10 +90,9 @@ Art. 4
 
 Richieste
 
-1 Le richieste di sostegno vanno presentate all’Ufficio federale della cultura (Uffi-
+1 Le richieste di sostegno vanno presentate all’UFC. Esso le riceve durante tutto
 
-cio). Esso le riceve durante tutto l’anno ed esamina l’ammontare e il momento di un
-eventuale sostegno.
+l’anno ed esamina l’ammontare e il momento di un eventuale sostegno.
 2 La richiesta deve essere corredata di:
 
 a.
@@ -105,9 +103,10 @@ b.
 
 un preventivo circostanziato e un piano di finanziamento.
 
-3 L’Ufficio può richiedere altri documenti.
-4 L’Ufficio esamina se la richiesta soddisfa i presupposti di cui all’articolo 3. Respinge le richieste che non li soddisfano.
+3 L’UFC può richiedere altri documenti.
+4 L’UFC esamina se la richiesta soddisfa i presupposti di cui all’articolo 3. Respinge
 
+le richieste che non li soddisfano.
 Art. 5
 
 Erogazione dei contributi
@@ -121,25 +120,16 @@ Art. 6
 
 Decisione
 
-1 L’Ufficio decide circa l’attribuzione di contributi fino a 200 000 franchi.
-2 Per i contributi superiori a 200 000 franchi la decisione spetta al Dipartimento federale dell’interno (Dipartimento) su proposta dell’Ufficio.
+1 L’UFC decide circa l’attribuzione di contributi fino a 200 000 franchi.
+2 Per i contributi superiori a 200 000 franchi la decisione spetta al Dipartimento fe-
 
+derale dell’interno su proposta dell’UFC.
 Art. 7
 
 Rendiconto
 
-Il richiedente rende annualmente conto all’Ufficio sull’andamento del progetto sostenuto e gli presenta un rapporto finale entro sei mesi dalla conclusione dei lavori.
-Art. 8
-
-Rimedi giuridici
-
-1 Contro le decisioni dell’Ufficio può essere interposto ricorso presso il Diparti-
-
-mento entro 30 giorni dalla notifica.
-2 Le decisioni del Dipartimento sono impugnabili dinanzi al Consiglio federale entro
-30 giorni.
-3 Sono applicabili le disposizioni della procedura amministrativa federale.
-
+Il richiedente rende annualmente conto all’UFC sull’andamento del progetto sostenuto e gli presenta un rapporto finale entro sei mesi dalla conclusione dei lavori.
+Art. 82
 Art. 9
 
 Entrata in vigore
@@ -147,3 +137,9 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° aprile 2001.
 
 2
+
+2
+
+Abrogato dal n. II 106 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
+del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).

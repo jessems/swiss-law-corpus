@@ -4,8 +4,8 @@ sr: "941.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/149"
 title: "Ordonnance du 16 mars 2001 concernant l'affectation des bénéfices de la frappe de produits numismatiques de «swissmint» (Ordonnance sur les bénéfices de frappe)"
 lang: "fr"
-version: "2001-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/149/20010401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-149-20010401-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/149/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-149-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,12 @@ de produits numismatiques de «swissmint»
 941.102
 
 (Ordonnance sur les bénéfices de frappe)
-du 16 mars 2001 (Etat le 17 avril 2001)
+du 16 mars 2001 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 6, al. 1, de la loi fédérale du 22 décembre 1999 sur l’unité monétaire et les
 moyens de paiement1,
 arrête:
-
 Art. 1
 
 Définition et montant
@@ -68,10 +67,10 @@ d.
 ne pourraient être réalisés sans le soutien de la Confédération.
 
 2 Peut également bénéficier d’un soutien tout projet qui ne remplit pas les conditions
-
 fixées à l’al. 1, let. a à c, mais qui est de nature, par son originalité ou par son caractère novateur, à donner de nouvelles impulsions culturelles.
-3 En règle générale, seuls peuvent être soutenus les projets qui ne sont pas déjà financés par le biais d’un autre crédit fédéral.
+3 En règle générale, seuls peuvent être soutenus les projets qui ne sont pas déjà fi-
 
+nancés par le biais d’un autre crédit fédéral.
 RO 2001 1026
 1
 RS 941.10
@@ -104,8 +103,9 @@ b.
 devis détaillé et plan de financement.
 
 3 L’OFC peut exiger d’autres documents.
-4 L’OFC examine si la demande répond aux conditions fixées à l’art. 3. Si ces conditions ne sont pas remplies, il rejette la demande.
+4 L’OFC examine si la demande répond aux conditions fixées à l’art. 3. Si ces condi-
 
+tions ne sont pas remplies, il rejette la demande.
 Art. 5
 
 Allocation des contributions
@@ -122,42 +122,26 @@ Décision
 1 Les décisions portant octroi d’une contribution allant jusqu’à 200 000 francs res-
 
 sortissent à l’OFC.
-2 Pour les montants supérieurs à 200 000 francs, le Département fédéral de l’intérieur (département) décide sur proposition de l’OFC.
+2 Pour les montants supérieurs à 200 000 francs, le Département fédéral de l’inté-
 
+rieur décide sur proposition de l’OFC.
 Art. 7
 
 Obligation d’informer
 
 Le requérant informe une fois par an l’OFC sur le déroulement du projet et lui remet
 un rapport final six mois au plus tard après l’achèvement de celui-ci.
-Art. 8
-
-Voies de droit
-
-1 Les décisions de l’OFC peuvent faire l’objet d’un recours au département dans un
-
-délai de 30 jours à compter de leur notification.
-2 Les décisions du département peuvent faire l’objet d’un recours au Conseil fédéral
-
-dans un délai de 30 jours à compter de leur notification.
-3 Les dispositions de la procédure administrative fédérale sont applicables.
-
-2
-
-Ordonnance sur les bénéfices de frappe
-
+Art. 82
 Art. 9
-
-941.102
 
 Entrée en vigueur
 
 Le présente ordonnance entre en vigueur le 1er avril 2001.
 
-3
+2
 
-941.102
+2
 
-4
-
-Commerce
+Abrogé par le ch. II 106 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
+Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+(RO 2006 4705).
