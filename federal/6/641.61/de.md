@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371"
 title: "Mineralölsteuergesetz vom 21. Juni 1996 (MinöStG)"
 short: "MinöStG"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20020101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Mineralölsteuergesetz
 641.61
 
 (MinöStG)
-vom 21. Juni 1996 (Stand am 4. September 2001)
+vom 21. Juni 1996 (Stand am 2. August 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 36ter Absatz 2 sowie 41ter Absatz 1 und 4 Buchstabe a
@@ -31,7 +31,8 @@ Grundsatz
 Der Bund erhebt:
 a.
 
-eine Mineralölsteuer auf Erdöl, anderen Mineralölen, Erdgas und den bei ihrer Verarbeitung gewonnenen Produkten sowie auf Treibstoffen;
+eine Mineralölsteuer auf Erdöl, anderen Mineralölen, Erdgas und den bei ihrer
+Verarbeitung gewonnenen Produkten sowie auf Treibstoffen;
 
 b.
 
@@ -53,8 +54,10 @@ b.
 
 Erdöle oder Öle aus bituminösen Mineralien, roh (Zolltarifnummer 2709);
 
-c.4 Erdöle oder Öle aus bituminösen Mineralien (andere als rohe Öle); anderweit weder genannte noch inbegriffene Zubereitungen mit einem Gewichtsanteil an Erdölen oder Ölen aus bituminösen Mineralien von 70 Prozent
-oder mehr, in denen diese Öle den wesentlichen Bestandteil bilden; Ölabfälle (Tarifnummer 2710);
+c.4 Erdöle oder Öle aus bituminösen Mineralien (andere als rohe Öle); anderweit
+weder genannte noch inbegriffene Zubereitungen mit einem Gewichtsanteil
+an Erdölen oder Ölen aus bituminösen Mineralien von 70 Prozent oder mehr,
+in denen diese Öle den wesentlichen Bestandteil bilden; Ölabfälle (Tarifnummer 2710);
 d.
 
 Erdgas und andere gasförmige Kohlenwasserstoffe (Zolltarifnummer 2711);
@@ -80,7 +83,8 @@ Fassung gemäss Anhang Ziff. 1 der V vom 3. Juli 2001, in Kraft seit 1. Jan. 200
 
 Steuern
 
-2 Treibstoffe im Sinne dieses Gesetzes sind folgende Waren, soweit sie als Treibstoffe verwendet werden:
+2 Treibstoffe im Sinne dieses Gesetzes sind folgende Waren, soweit sie als Treibstoffe
+verwendet werden:
 
 a.
 
@@ -122,8 +126,8 @@ Erzeugnisse der Zolltarifnummer 3824;
 
 i.
 
-andere Waren, die unvermischt oder vermischt zu Treibstoffen bestimmt
-sind oder als Treibstoffe verwendet werden.
+andere Waren, die unvermischt oder vermischt zu Treibstoffen bestimmt sind
+oder als Treibstoffe verwendet werden.
 
 3 Im Sinne dieses Gesetzes gilt als:
 
@@ -133,8 +137,7 @@ a.
 
 b.
 
-«Importeur»: die Person, die eine Ware über die Grenze bringt, sowie die
-Person, auf deren Rechnung die Ware eingeführt wird;
+«Importeur»: die Person, die eine Ware über die Grenze bringt, sowie die Person, auf deren Rechnung die Ware eingeführt wird;
 
 c.
 
@@ -197,12 +200,13 @@ Zeitpunkt ihrer Herstellung.
 a.
 
 für die Steuerdifferenz bei versteuerten Waren, die nachträglich zu Zwecken
-abgegeben oder verwendet werden, die einem höheren Steuersatz unterliegen, im Zeitpunkt der Abgabe zu dieser Verwendung oder, wenn sie nicht
-abgegeben werden, vor deren Verwendung;
+abgegeben oder verwendet werden, die einem höheren Steuersatz unterliegen,
+im Zeitpunkt der Abgabe zu dieser Verwendung oder, wenn sie nicht abgegeben werden, vor deren Verwendung;
 
 b.
 
-bei steuerfreien Waren, die nachträglich zu Zwecken abgegeben oder verwendet werden, die der Steuer unterliegen, im Zeitpunkt der Abgabe zu dieser Verwendung oder, wenn sie nicht abgegeben werden, vor deren Verwendung.
+bei steuerfreien Waren, die nachträglich zu Zwecken abgegeben oder verwendet werden, die der Steuer unterliegen, im Zeitpunkt der Abgabe zu dieser
+Verwendung oder, wenn sie nicht abgegeben werden, vor deren Verwendung.
 
 Art. 5
 
@@ -210,7 +214,8 @@ Steuerbehörde
 
 1 Steuerbehörde ist die Eidgenössische Zollverwaltung. Sie vollzieht alle Massnah-
 
-men, die dieses Gesetz vorsieht, und erlässt alle dafür erforderlichen Weisungen, deren Erlass nicht ausdrücklich einer anderen Behörde vorbehalten ist.
+men, die dieses Gesetz vorsieht, und erlässt alle dafür erforderlichen Weisungen,
+deren Erlass nicht ausdrücklich einer anderen Behörde vorbehalten ist.
 2 Auf den Einnahmen aus der Steuer auf Treibstoffen rechnet die Steuerbehörde die
 
 Erhebungskosten an.
@@ -241,15 +246,16 @@ b.
 Organisationen, die Massnahmen der wirtschaftlichen Landesversorgung
 vollziehen.
 
-2 Die Polizei von Kantonen und Gemeinden zeigt alle Verletzungen des Mineralöl-
-
-steuerrechts, von denen sie bei der Ausübung ihrer amtlichen Tätigkeit Kenntnis er3
+3
 
 641.61
 
 Steuern
 
-langt, der Steuerbehörde an und unterstützt diese bei der Feststellung des Tatbestandes und der Verfolgung der Täterschaft.
+2 Die Polizei von Kantonen und Gemeinden zeigt alle Verletzungen des Mineralöl-
+
+steuerrechts, von denen sie bei der Ausübung ihrer amtlichen Tätigkeit Kenntnis
+erlangt, der Steuerbehörde an und unterstützt diese bei der Feststellung des Tatbestandes und der Verfolgung der Täterschaft.
 3 Gegenüber der Steuerbehörde auskunftspflichtig sind, sofern die verlangten Aus-
 
 künfte für den Vollzug dieses Gesetzes von Bedeutung sein können:
@@ -264,7 +270,8 @@ die Behörden der Kantone, Bezirke, Kreise und Gemeinden;
 
 c.
 
-die mit öffentlich-rechtlichen Aufgaben betrauten Organisationen im Rahmen ihres Aufgabenbereichs.
+die mit öffentlich-rechtlichen Aufgaben betrauten Organisationen im Rahmen
+ihres Aufgabenbereichs.
 
 Art. 8
 
@@ -300,17 +307,16 @@ Art. 10
 
 Steuernachfolge
 
-1 Der Steuernachfolger oder die Steuernachfolgerin tritt in die sich aus diesem Ge-
+1 Der Steuernachfolger oder die Steuernachfolgerin tritt in die sich aus diesem Gesetz
 
-setz ergebenden Rechte und Pflichten der steuerpflichtigen Person ein.
+ergebenden Rechte und Pflichten der steuerpflichtigen Person ein.
 2 Die Steuernachfolge treten an:
 
 4
 
 a.
 
-die Erben beim Tod der steuerpflichtigen Person beziehungsweise des
-Steuernachfolgers oder der Steuernachfolgerin;
+die Erben beim Tod der steuerpflichtigen Person beziehungsweise des Steuernachfolgers oder der Steuernachfolgerin;
 
 b.
 
@@ -336,8 +342,8 @@ Art. 11
 
 Mithaftung für die Steuer
 
-Mit der steuerpflichtigen Person beziehungsweise mit dem Steuernachfolger oder
-der Steuernachfolgerin haften solidarisch:
+Mit der steuerpflichtigen Person beziehungsweise mit dem Steuernachfolger oder der
+Steuernachfolgerin haften solidarisch:
 a.
 
 für die Steuer einer aufgelösten juristischen Person oder Gesellschaft ohne
@@ -347,7 +353,8 @@ Konkurs- oder im Nachlassverfahren, bis zum Betrag des Liquidationsergebnisses;
 b.
 
 für die Steuer einer juristischen Person, die ihren Sitz ohne Liquidation ins
-Ausland verlegt: die Organe persönlich bis zum Betrag des reinen Vermögens der juristischen Person.
+Ausland verlegt: die Organe persönlich bis zum Betrag des reinen Vermögens
+der juristischen Person.
 
 3. Abschnitt: Tarife
 Art. 12
@@ -426,8 +433,7 @@ Waren, die als Proben zu Untersuchungszwecken verwendet werden;
 c.
 
 Waren, die vor Entstehung der Steuerforderung nachweislich durch höhere
-Gewalt, durch einen Unfall oder durch Fehlmanipulation untergegangen
-sind;
+Gewalt, durch einen Unfall oder durch Fehlmanipulation untergegangen sind;
 
 d.
 
@@ -444,16 +450,15 @@ die in Steuerfreilagern durch Verdunstung entstandenen, nachgewiesenen
 Lagerverluste, sofern sie das übliche Mass nicht übersteigen.
 
 2 Der Bundesrat kann Treibstoffe ganz oder teilweise von der Steuer befreien, wenn
-sie:
 
+sie:
 a.
 
 der Versorgung von Luftfahrzeugen im Linienverkehr dienen;
 
 b.
 
-der Versorgung von Luftfahrzeugen vor dem direkten Abflug ins Ausland
-dienen;
+der Versorgung von Luftfahrzeugen vor dem direkten Abflug ins Ausland dienen;
 
 c.
 
@@ -466,8 +471,8 @@ in Pilot- und Demonstrationsanlagen aus erneuerbaren Rohstoffen gewonnen
 werden.
 
 3 Treibstoffe, die durch die vom Bund konzessionierten Transportunternehmungen
-verwendet werden, sind ganz oder teilweise von der Steuer zu befreien.
 
+verwendet werden, sind ganz oder teilweise von der Steuer zu befreien.
 6
 
 Mineralölsteuergesetz
@@ -496,7 +501,8 @@ einen Rückerstattungsantrag stellt.
 oder Forstwirtschaft oder für die Berufsfischerei verwendet worden ist.
 3 Das Eidgenössische Finanzdepartement kann die Rückerstattung der Steuer zulas-
 
-sen, wenn dafür eine wirtschaftliche Notwendigkeit nachgewiesen wird und die Ware zu einem im allgemeinen Interesse liegenden Zweck verwendet worden ist.
+sen, wenn dafür eine wirtschaftliche Notwendigkeit nachgewiesen wird und die Ware
+zu einem im allgemeinen Interesse liegenden Zweck verwendet worden ist.
 4 Der Bundesrat regelt das Rückerstattungsverfahren. Geringfügige Beträge werden
 
 nicht rückerstattet.
@@ -523,6 +529,7 @@ Periodische Steueranmeldung
 die über eine Bewilligung der Oberzolldirektion zur periodischen
 Steueranmeldung verfügen, sowie zugelassene Lagerinhaber müssen periodisch eine
 definitive Steueranmeldung abgeben.
+
 2 Der Bundesrat setzt die Fristen für die periodische Steueranmeldung fest.
 
 Art. 21
@@ -533,9 +540,10 @@ Steuerveranlagung
 
 Steueranmeldung erhoben.
 2 In den anderen Fällen setzt die Steuerbehörde den Steuerbetrag fest.
-3 Die Steueranmeldung ist für die Person, die sie ausgestellt hat, als Grundlage für
+3 Die Steueranmeldung ist für die Person, die sie ausgestellt hat, als Grundlage für die
 
-die Festsetzung des Steuerbetrages verbindlich. Das Ergebnis einer amtlichen Prüfung bleibt vorbehalten.
+Festsetzung des Steuerbetrages verbindlich. Das Ergebnis einer amtlichen Prüfung
+bleibt vorbehalten.
 
 7
 
@@ -548,9 +556,13 @@ Art. 22
 Fälligkeit der Steuer
 
 1 Die Steuer wird mit der Entstehung der Steuerforderung fällig.
-2 Bei periodischer Steueranmeldung läuft die Zahlungsfrist bis zum 15. Tag des Monats, der auf den Fälligkeitstag folgt. Der Bundesrat setzt die übrigen Zahlungsfristen fest.
-3 Bei verspäteter Zahlung wird ein Verzugszins geschuldet. Das Eidgenössische Finanzdepartement setzt den Zinssatz fest.
+2 Bei periodischer Steueranmeldung läuft die Zahlungsfrist bis zum 15. Tag des
 
+Monats, der auf den Fälligkeitstag folgt. Der Bundesrat setzt die übrigen Zahlungsfristen fest.
+3 Bei
+
+verspäteter Zahlung wird ein Verzugszins geschuldet. Das Eidgenössische
+Finanzdepartement setzt den Zinssatz fest.
 Art. 23
 
 Sicherstellung der Steuer
@@ -580,14 +592,15 @@ nicht oder zu niedrig oder einen rückerstatteten Steuerbetrag zu hoch festgeset
 fordert sie den Betrag innerhalb eines Jahres nach Eröffnung der Verfügung nach.
 2 Wird bei einer amtlichen Prüfung der Steuerveranlagung innerhalb eines Jahres
 
-festgestellt, dass eine Steuer zu Unrecht erhoben worden ist, so wird der zuviel bezahlte Steuerbetrag von Amtes wegen rückerstattet.
+festgestellt, dass eine Steuer zu Unrecht erhoben worden ist, so wird der zuviel
+bezahlte Steuerbetrag von Amtes wegen rückerstattet.
 Art. 25
 
 Verjährung der Steuerforderung
 
-1 Die Steuerforderung verjährt zehn Jahre nach Ablauf des Kalenderjahres, in dem
+1 Die Steuerforderung verjährt zehn Jahre nach Ablauf des Kalenderjahres, in dem sie
 
-sie entstanden ist.
+entstanden ist.
 2 Die Verjährung wird unterbrochen:
 
 a.
@@ -599,9 +612,9 @@ b.
 durch jede Amtshandlung, mit der die Steuerforderung bei der steuerpflichtigen Person geltend gemacht wird.
 
 3 Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen.
-4 Die Steuerforderung verfällt in jedem Fall 15 Jahre nach Ablauf des Kalenderjah-
+4 Die Steuerforderung verfällt in jedem Fall 15 Jahre nach Ablauf des Kalenderjahres,
 
-res, in dem sie entstanden ist.
+in dem sie entstanden ist.
 
 5
 
@@ -635,8 +648,8 @@ Art. 27
 
 Herstellung, Gewinnung, Lagerung
 
-Die Herstellung und Gewinnung von Waren, die diesem Gesetz unterliegen, sowie
-die Lagerung unversteuerter Waren müssen in einem zugelassenen Lager erfolgen.
+Die Herstellung und Gewinnung von Waren, die diesem Gesetz unterliegen, sowie die
+Lagerung unversteuerter Waren müssen in einem zugelassenen Lager erfolgen.
 Art. 28
 
 Bewilligung
@@ -666,11 +679,13 @@ zugelassenen Lagern fest; die Steuerbehörde erteilt die Bewilligung.
 
 a.
 
-wenn die Voraussetzungen für die Bewilligungserteilung nicht mehr gegeben sind; oder
+wenn die Voraussetzungen für die Bewilligungserteilung nicht mehr gegeben
+sind; oder
 
 b.
 
-wenn der zugelassene Lagerinhaber seinen Verpflichtungen nach diesem Gesetz nicht nachkommt.
+wenn der zugelassene Lagerinhaber seinen Verpflichtungen nach diesem
+Gesetz nicht nachkommt.
 
 5 Für Waren, die der Pflichtlagerhaltung unterliegen, kann der Bundesrat besondere
 
@@ -685,7 +700,6 @@ werden.
 9
 
 641.61
-
 Art. 30
 
 Steuern
@@ -693,15 +707,16 @@ Steuern
 Sicherheitsleistung
 
 Die zugelassenen Lagerinhaber leisten für die Steuer und die anderen Abgaben eine
-angemessene Sicherheit. Für die Sicherheitsleistung werden weder Gebühren erhoben noch Zinsen bezahlt.
+angemessene Sicherheit. Für die Sicherheitsleistung werden weder Gebühren erhoben
+noch Zinsen bezahlt.
 Art. 31
 
 Warenbuchhaltung und Meldepflicht
 
-1 Die zugelassenen Lagerinhaber sind verpflichtet, für jede Warenart Aufzeichnun-
+1 Die zugelassenen Lagerinhaber sind verpflichtet, für jede Warenart Aufzeichnungen
 
-gen zu führen über Lagerbestände, Ein- und Ausgänge, Produktion, Eigenverbrauch
-und Verluste. Sie erstatten der Steuerbehörde darüber periodisch Meldung.
+zu führen über Lagerbestände, Ein- und Ausgänge, Produktion, Eigenverbrauch und
+Verluste. Sie erstatten der Steuerbehörde darüber periodisch Meldung.
 2 Sie können, unter ihrer Verantwortung, die Erfüllung von Verpflichtungen nach
 
 Absatz 1 einer Lagerfirma übertragen.
@@ -709,10 +724,10 @@ Art. 32
 
 Beförderung unversteuerter Waren
 
-1 Werden eingeführte, unversteuerte Waren von der Grenze in ein zugelassenes La-
+1 Werden eingeführte, unversteuerte Waren von der Grenze in ein zugelassenes Lager
 
-ger befördert, so müssen die Importeure die sich aus diesem Gesetz ergebenden
-Pflichten erfüllen; sie leisten für die Steuer und die anderen Abgaben Sicherheit.
+befördert, so müssen die Importeure die sich aus diesem Gesetz ergebenden Pflichten
+erfüllen; sie leisten für die Steuer und die anderen Abgaben Sicherheit.
 2 Werden unversteuerte Waren zwischen zugelassenen Lagern oder, bei auszufüh-
 
 renden Waren, von einem zugelassenen Lager zur Grenze befördert, so müssen die
@@ -757,53 +772,58 @@ Einsprache
 erstinstanzliche Verfügungen der Oberzolldirektion kann innerhalb von
 30 Tagen Einsprache erhoben werden. Ausgenommen sind Verfügungen über die
 Sicherstellung.
+
 2 Für das Einspracheverfahren gelten sinngemäss die Bestimmungen über das Ver-
 
-waltungsbeschwerdeverfahren (Art. 51 ff. Verwaltungsverfahrensgesetz6).
+waltungsbeschwerdeverfahren (Art. 51 ff. Verwaltungsverfahrensgesetz vom
+20. Dez. 19686).
 Art. 35
 
 Beschwerde an die Zollkreisdirektionen und
 an die Oberzolldirektion
 
-1 Gegen Verfügungen der Zollämter kann innerhalb von 30 Tagen Beschwerde bei
+1 Gegen Verfügungen der Zollämter kann innerhalb von 30 Tagen Beschwerde bei der
 
-der Zollkreisdirektion erhoben werden.
-2 Gegen Verfügungen und Beschwerdeentscheide der Zollkreisdirektion kann inner-
+Zollkreisdirektion erhoben werden.
+2 Gegen erstinstanzliche Verfügungen der Zollkreisdirektionen kann innerhalb von
 
-halb von 30 Tagen Beschwerde bei der Oberzolldirektion erhoben werden.
-Art. 36
-
-Beschwerde an die Zollrekurskommission
-
-Gegen Einsprache- und Beschwerdeentscheide der Oberzolldirektion kann innerhalb
-von 30 Tagen bei der Eidgenössischen Zollrekurskommission Beschwerde erhoben
-werden.
+30 Tagen bei der Oberzolldirektion Beschwerde erhoben werden.7
+Art. 368
 Art. 37
 
 Beschwerde gegen Sicherstellungsverfügungen
 
-1 Gegen erstinstanzliche Sicherstellungsverfügungen der Oberzolldirektion kann in-
+1 ...9
+2 Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wir-
 
-nerhalb von 30 Tagen bei der Eidgenössischen Zollrekurskommission Beschwerde
-erhoben werden.
-2 Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wirkung.
+kung.
 
-9. Abschnitt: Strafbestimmungen
+9. Abschnitt: Strafbestimmungen10
 Art. 38
 
 Gefährdung oder Hinterziehung der Steuer
 
 1 Wer die Steuer vorsätzlich oder fahrlässig gefährdet oder hinterzieht oder sich oder
 
-einer anderen Person sonstwie einen unrechtmässigen Steuervorteil verschafft oder
+einer anderen Person sonst wie einen unrechtmässigen Steuervorteil verschafft oder
 zu verschaffen versucht, wird mit Busse bis zum Fünffachen der gefährdeten oder
-hinterzogenen Steuer oder des unrechtmässigen Vorteils bestraft. Vorbehalten bleiben die Artikel 14–16 des Verwaltungsstrafrechtsgesetzes7.
 
 6
 7
+8
+9
+10
 
 SR 172.021
-SR 313.0
+Fassung gemäss Anhang Ziff. 55 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Aufgehoben durch Anhang Ziff. 55 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+Aufgehoben durch Anhang Ziff. 55 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
 
 11
 
@@ -811,10 +831,11 @@ SR 313.0
 
 Steuern
 
-2 Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um
+hinterzogenen Steuer oder des unrechtmässigen Vorteils bestraft. Vorbehalten bleiben
+die Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 197411.
+2 Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die
 
-die Hälfte erhöht. Zudem kann auf Gefängnis erkannt werden. Als erschwerende
-Umstände gelten:
+Hälfte erhöht. Zudem kann auf Gefängnis erkannt werden. Als erschwerende Umstände gelten:
 a.
 
 die Anwerbung mehrerer Personen für eine Widerhandlung;
@@ -826,15 +847,17 @@ die gewerbs- oder gewohnheitsmässige Verübung von Widerhandlungen.
 3 Kann der gefährdete oder hinterzogene Steuerbetrag nicht genau ermittelt werden,
 
 so wird er durch die Steuerbehörde geschätzt.
-4 Erfüllt eine Handlung zugleich den Tatbestand einer Gefährdung oder Hinterziehung der Steuer und einer durch die Zollverwaltung zu verfolgenden Widerhandlung
-gegen andere Abgabenerlasse des Bundes, so wird die für die schwerste Widerhandlung verwirkte Strafe verhängt; diese kann angemessen erhöht werden.
+4 Erfüllt eine Handlung zugleich den Tatbestand einer Gefährdung oder Hinterzie-
 
+hung der Steuer und einer durch die Zollverwaltung zu verfolgenden Widerhandlung
+gegen andere Abgabenerlasse des Bundes, so wird die für die schwerste Widerhandlung verwirkte Strafe verhängt; diese kann angemessen erhöht werden.
 Art. 39
 
 Steuerhehlerei
 
-Wer Waren, von denen er oder sie weiss oder annehmen muss, dass die darauf geschuldete Steuer hinterzogen worden ist, erwirbt, sich schenken lässt, zu Pfand oder
-sonstwie in Gewahrsam nimmt, verheimlicht, absetzen hilft oder in Verkehr bringt,
+Wer Waren, von denen er oder sie weiss oder annehmen muss, dass die darauf
+geschuldete Steuer hinterzogen worden ist, erwirbt, sich schenken lässt, zu Pfand oder
+sonst wie in Gewahrsam nimmt, verheimlicht, absetzen hilft oder in Verkehr bringt,
 wird nach der Strafandrohung bestraft, die für die Täterschaft gilt.
 Art. 40
 
@@ -846,32 +869,36 @@ Art. 41
 
 Ordnungswidrigkeiten
 
-Wer vorsätzlich oder fahrlässig einer Vorschrift dieses Gesetzes oder eines Ausführungserlasses oder einer aufgrund solcher Vorschriften erlassenen Weisung oder einer unter Hinweis auf die Strafandrohung dieses Artikels an ihn oder sie gerichteten
+Wer vorsätzlich oder fahrlässig einer Vorschrift dieses Gesetzes oder eines Ausführungserlasses oder einer aufgrund solcher Vorschriften erlassenen Weisung oder einer
+unter Hinweis auf die Strafandrohung dieses Artikels an ihn oder sie gerichteten
 Einzelverfügung zuwiderhandelt, wird mit Busse bis zu 2000 Franken bestraft.
 Art. 42
 
-Verhältnis zum Verwaltungsstrafrechtsgesetz8
+Verhältnis zum Verwaltungsstrafrechtsgesetz12
 
-1 Widerhandlungen werden nach dem Verwaltungsstrafrechtsgesetz verfolgt und beurteilt.
+1 Widerhandlungen werden nach dem Verwaltungsstrafrechtsgesetz vom 22. März
+
+1974 verfolgt und beurteilt.
 2 Verfolgende und urteilende Behörde ist die Eidgenössische Zollverwaltung.
 
-Art. 43
-
-Verwendung der Bussen
-
-Für die Verwendung der Busseneinnahmen gelten die entsprechenden Bestimmungen des Zollgesetzes9.
-
-8
-9
+11
+12
 
 12
 
 SR 313.0
-SR 631.0
+SR 313.0
 
 Mineralölsteuergesetz
 
+Art. 43
+
 641.61
+
+Verwendung der Bussen
+
+Für die Verwendung der Busseneinnahmen gelten die entsprechenden Bestimmungen
+des Zollgesetzes vom 1. Oktober 192513.
 
 10. Abschnitt: Übergangsbestimmungen
 Art. 44
@@ -885,8 +912,8 @@ Art. 45
 
 Zollbegünstigt eingeführte Waren
 
-Wer Waren, die vor Inkrafttreten dieses Gesetzes aufgrund ihres Verwendungszweckes begünstigt verzollt worden sind, zu Zwecken abgibt oder verwendet, welche höheren Abgaben unterliegen, muss die Differenz zwischen den bezahlten Zollabgaben
-und der Steuer bezahlen.
+Wer Waren, die vor Inkrafttreten dieses Gesetzes aufgrund ihres Verwendungszweckes begünstigt verzollt worden sind, zu Zwecken abgibt oder verwendet, welche
+höheren Abgaben unterliegen, muss die Differenz zwischen den bezahlten Zollabgaben und der Steuer bezahlen.
 Art. 46
 
 Waren innerhalb und ausserhalb von zugelassenen Lagern
@@ -894,9 +921,10 @@ Waren innerhalb und ausserhalb von zugelassenen Lagern
 1 Wer Waren, die vor Inkrafttreten dieses Gesetzes unverzollt eingelagert worden
 
 sind, ausserhalb von zugelassenen Lagern lagert, muss die Steuer am Tag des Inkrafttretens dieses Gesetzes bezahlen.
-2 Die nachweislich vor Inkrafttreten dieses Gesetzes bezahlten Zollabgaben für Wa-
+2 Die
 
-ren, die am Tag des Inkrafttretens in einem zugelassenen Lager lagern, werden auf
+nachweislich vor Inkrafttreten dieses Gesetzes bezahlten Zollabgaben für
+Waren, die am Tag des Inkrafttretens in einem zugelassenen Lager lagern, werden auf
 Antrag zurückbezahlt; der Antrag ist innerhalb von 30 Tagen ab Inkrafttreten dieses
 Gesetzes der Steuerbehörde einzureichen.
 Art. 47
@@ -905,48 +933,56 @@ Heizöl
 
 1 Wer Waren besitzt, die vor Inkrafttreten dieses Gesetzes als Heizöl zu Feuerungs-
 
-zwecken verzollt worden sind und die nicht vorschriftsgemäss gefärbt und gekennzeichnet sind, muss die Differenz zwischen den bezahlten Zollabgaben und der
-Steuer für Dieselöl am Tag des Inkrafttretens dieses Gesetzes bezahlen, ausgenommen für Heizöl mittel und Heizöl schwer.
+zwecken verzollt worden sind und die nicht vorschriftsgemäss gefärbt und gekennzeichnet sind, muss die Differenz zwischen den bezahlten Zollabgaben und der Steuer
+für Dieselöl am Tag des Inkrafttretens dieses Gesetzes bezahlen, ausgenommen für
+Heizöl mittel und Heizöl schwer.
 2 Die nach Zollrecht nicht reverspflichtigen Verbraucher und Verbraucherinnen von
 
 Heizöl sind von den Verpflichtungen nach Absatz 1 befreit; für sie gelten die zollrechtlichen Bestimmungen weiter.
-3 Die Steuerbehörde kann bei den nach Zollrecht reverspflichtigen Verbrauchern
-und Verbraucherinnen auf die Nacherhebung der Steuer verzichten, sofern sie Gewähr dafür leisten, dass sie die Ware selber zu Feuerungszwecken verwenden.
+3 Die Steuerbehörde kann bei den nach Zollrecht reverspflichtigen Verbrauchern und
 
-Art. 48
+Verbraucherinnen auf die Nacherhebung der Steuer verzichten, sofern sie Gewähr
+dafür leisten, dass sie die Ware selber zu Feuerungszwecken verwenden.
 
-Rückerstattungen
+13
 
-Rückerstattungsgesuche für zollbegünstigte Waren, die vor Inkrafttreten dieses Gesetzes verbraucht worden sind, werden nach den Bestimmungen dieses Gesetzes behandelt.
+SR 631.0
 
 13
 
 641.61
+Art. 48
+
+Steuern
+
+Rückerstattungen
+
+Rückerstattungsgesuche für zollbegünstigte Waren, die vor Inkrafttreten dieses
+Gesetzes verbraucht worden sind, werden nach den Bestimmungen dieses Gesetzes
+behandelt.
 
 11. Abschnitt: Referendum und Inkrafttreten
 Art. 49
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 199710
+Datum des Inkrafttretens: 1. Januar 199714
 
-10
+14
 
 14
 
 BRB vom 20. Nov. 1996 (AS 1996 3383).
 
-Steuern
-
 641.61
 
 Mineralölsteuergesetz
 
-Anhang 111
+Anhang 115
 (Art. 12 Abs. 1)
 
 Mineralölsteuertarif
-Zolltarifnummer12
+Zolltarifnummer16
 
 Warenbezeichnung
 
@@ -968,23 +1004,24 @@ bei 15 °C
 
 5010
 5090
-6010
-6090
 9110
 9190
 9910
 9990
 2709.
-0010
-0090
 2710.
 
-11
-12
+15
+16
+
+0010
+0090
 
 Öle und andere Erzeugnisse der Destillation des
-Hochtemperatur-Steinkohlenteers; ähnliche Erzeugnisse, in denen die aromatischen Bestandteile im
-Gewicht gegenüber den nichtaromatischen Bestandteilen überwiegen:
+Hochtemperatur-Steinkohlenteers; ähnliche
+Erzeugnisse, in denen die aromatischen Bestandteile im
+Gewicht gegenüber den nichtaromatischen
+Bestandteilen überwiegen:
 – Benzol:
 – – zur Verwendung als Treibstoff
 – – andere
@@ -1003,11 +1040,8 @@ ASTM D 86, 65 % Vol oder mehr (einschliesslich
 Verluste) bis 250 °C übergehen:
 – – zur Verwendung als Treibstoff
 – – andere
-– Phenole:
-– – zur Verwendung als Treibstoff
-– – andere
 – andere:
-– Kreosotöle:
+– – Kreosotöle:
 – – zur Verwendung als Treibstoff
 – – andere
 – andere:
@@ -1016,11 +1050,12 @@ Verluste) bis 250 °C übergehen:
 Erdöle oder Öle aus bituminösen Mineralien, roh:
 – – zur Verwendung als Treibstoff
 – – andere
-Erdöle oder Öle aus bituminösen Mineralien, andere
-als rohe Öle; anderweit weder genannte noch inbegriffene Zubereitungen mit einem Gewichtsanteil an
-Erdölen oder Ölen aus bituminösen Mineralien von
-70 % oder mehr, in denen diese Öle den wesentlichen
-Bestandteil bilden; Ölabfälle:
+Erdöle oder Öle aus bituminösen Mineralien, andere als
+rohe Öle; anderweit weder genannte noch inbegriffene
+Zubereitungen mit einem Gewichtsanteil an Erdölen
+oder Ölen aus bituminösen Mineralien von 70 % oder
+mehr, in denen diese Öle den wesentlichen Bestandteil
+bilden; Ölabfälle:
 
 431.20
 8.80
@@ -1039,18 +1074,16 @@ Bestandteil bilden; Ölabfälle:
 8.80
 431.20
 8.80
-431.20
-8.80
 
-Bereinigt gemäss Anhang Ziff. 1 der V vom 3. Juli 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2091).
+Bereinigt gemäss Anhang Ziff. 1 der V vom 3. Juli 2001 (AS 2001 2091) sowie Anhang 4
+Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2995).
 SR 632.10 Anhang
 
 15
 
 641.61
 
-Zolltarifnummer13
+Zolltarifnummer
 
 1111
 1112
@@ -1070,7 +1103,8 @@ Warenbezeichnung
 
 – Erdöle oder Öle aus bituminösen Mineralien (andere
 als rohe Öle) und anderweit weder genannte noch
-inbegriffene Zubereitungen mit einem Gewichtsanteil an Erdölen oder Ölen aus bituminösen
+inbegriffene Zubereitungen mit einem Gewichtsanteil
+an Erdölen oder Ölen aus bituminösen
 Mineralien von 70 % oder mehr, in denen diese Öle
 den wesentlichen Bestandteil bilden, andere als
 Abfälle:
@@ -1091,7 +1125,7 @@ Abfälle:
 – – – zu andern Zwecken:
 – – – – Petroleum
 – – – – Heizöle zu Feuerungszwecken:
-– extraleicht
+– – – – – extraleicht
 
 Steuersatz
 Fr.
@@ -1116,7 +1150,7 @@ je 1000 kg
 9100
 9900
 
-– mittel und schwer
+– – – – – mittel und schwer
 – – – – Mineralöldestillate, bei denen weniger
 als 20 % Vol vor 300 °C übergehen,
 unvermischt
@@ -1147,7 +1181,8 @@ bei 15 °C
 1290
 1310
 1390
-13
+1410
+1490
 
 16
 
@@ -1162,11 +1197,14 @@ Erdgas und andere gasförmige Kohlenwasserstoffe:
 – – Butane:
 – – – zur Verwendung als Treibstoff
 – – – andere
-
-SR 632.10 Anhang
+– – Ethylen, Propylen, Butylen und Butadien:
+– – – zur Verwendung als Treibstoff
+– – – andere
 
 184.90
 –.90
+209.10
+1.10
 209.10
 1.10
 209.10
@@ -1176,18 +1214,24 @@ SR 632.10 Anhang
 
 Mineralölsteuergesetz
 
-Zolltarifnummer14
-
-1410
-1490
-1910
-1990
+Zolltarifnummer
 
 Warenbezeichnung
 
-– – Ethylen, Propylen, Butylen und Butadien:
+1910
+1990
+
+– – andere:
 – – – zur Verwendung als Treibstoff
 – – – andere
+
+2110
+2190
+
+– in gasförmigem Zustand:
+– – Erdgas:
+– – – zur Verwendung als Treibstoff
+– – – anderes
 – – andere:
 – – – zur Verwendung als Treibstoff
 – – – andere
@@ -1197,22 +1241,10 @@ Fr.
 
 209.10
 1.10
-209.10
-1.10
 je 1000 kg
 
-2110
-2190
 2910
 2990
-
-– in gasförmigem Zustand:
-– – Erdgas:
-– – – zur Verwendung als Treibstoff
-– – – anderes
-– – andere:
-– – – zur Verwendung als Treibstoff
-– – – andere
 
 409.90
 2.10
@@ -1235,15 +1267,17 @@ bei 15 °C
 1110
 1910
 2010
-
-14
+3010
+4110
+4210
+4310
 
 Kohlenwasserstoffe, acyclische:
 – gesättigt:
 – – gasförmige, auch verflüssigt:
 – – – zur Verwendung als Treibstoff
 – – andere als gasförmige:
-– – – zur Verwendung als Treibstoff
+– – zur Verwendung als Treibstoff
 – ungesättigt:
 – – Ethylen:
 – – – zur Verwendung als Treibstoff
@@ -1270,63 +1304,6 @@ Kohlenwasserstoffe, cyclische:
 – Benzol:
 – – zur Verwendung als Treibstoff
 – – Toluol:
-
-209.10
-439.80
-209.10
-209.10
-209.10
-209.10
-439.80
-209.10
-439.80
-
-439.80
-439.80
-439.80
-
-SR 632.10 Anhang
-
-17
-
-641.61
-
-Zolltarifnummer15
-
-3010
-4110
-4210
-4310
-4410
-6010
-7010
-9010
-2905.
-
-1110
-1210
-1410
-1510
-1610
-1910
-2210
-2910
-2909.
-
-1910
-2010
-
-15
-
-18
-
-Steuern
-
-Warenbezeichnung
-
-Steuersatz
-Fr.
-
 – – zur Verwendung als Treibstoff
 – Xylole:
 – – o-Xylol:
@@ -1336,7 +1313,59 @@ Fr.
 – – p-Xylol:
 – – – zur Verwendung als Treibstoff
 
+209.10
 439.80
+209.10
+209.10
+209.10
+209.10
+439.80
+209.10
+439.80
+
+439.80
+439.80
+439.80
+439.80
+439.80
+439.80
+439.80
+
+17
+
+641.61
+
+Zolltarifnummer
+
+4410
+6010
+7010
+9010
+2905.
+
+1110
+1210
+1410
+1610
+1920
+2210
+2910
+2909.
+
+1910
+2010
+3010
+
+4310
+4420
+4910
+5010
+
+18
+
+Steuern
+
+Warenbezeichnung
 
 – – Xylol-Isomerengemische:
 – – – zur Verwendung als Treibstoff
@@ -1355,8 +1384,6 @@ Acyclische Alkohole und ihre Halogen-, Sulfo-, Nitrooder Nitrosoderivate:
 – – – zur Verwendung als Treibstoff
 – – andere Butanole:
 – – – zur Verwendung als Treibstoff
-– – Pentanol (Amylalkohol) und seine Isomere:
-– – – zur Verwendung als Treibstoff
 – – Octanol (Octylalkohol) und seine Isomere:
 – – – zur Verwendung als Treibstoff
 – – andere:
@@ -1365,7 +1392,7 @@ Acyclische Alkohole und ihre Halogen-, Sulfo-, Nitrooder Nitrosoderivate:
 – – acyclische Terpenalkohole:
 – – – zur Verwendung als Treibstoff
 – – andere:
-– – – zur Verwendung als Treibstoff
+– – – – zur Verwendung als Treibstoff
 Ether, Etheralkohole, Etherphenole, Etherphenolalkohole, Alkoholperoxide, Etherperoxide, Ketonperoxide
 (auch chemisch nicht einheitlich) und ihre Halogen-,
 Sulfo-, Nitro- oder Nitrosoderivate:
@@ -1375,55 +1402,8 @@ Sulfo-, Nitro- oder Nitrosoderivate:
 – alicyclische Ether und ihre Halogen-, Sulfo-, Nitrooder Nitrosoderivate:
 – – zur Verwendung als Treibstoff
 – aromatische Ether und ihre Halogen-, Sulfo-, Nitrooder Nitrosoderivate:
-
-SR 632.10 Anhang
-
-439.80
-439.80
-439.80
-439.80
-439.80
-439.80
-439.80
-
-439.80
-439.80
-439.80
-439.80
-439.80
-439.80
-439.80
-439.80
-
-420.60
-420.60
-
-641.61
-
-Mineralölsteuergesetz
-
-Zolltarifnummer16
-
-3010
-
-4210
-4310
-4410
-4910
-5010
-
-6010
-
-Warenbezeichnung
-
-Steuersatz
-Fr.
-
 – – zur Verwendung als Treibstoff
 – Etheralkohole und ihre Halogen-, Sulfo-, Nitrooder Nitrosoderivate:
-– – Monomethylether des Ethylenglycols oder des
-Diethylenglycols:
-– – – zur Verwendung als Treibstoff
 – – Monobutylether des Ethylenglycols oder des
 Diethylenglycols:
 – – – zur Verwendung als Treibstoff
@@ -1435,17 +1415,48 @@ des Diethylenglycols:
 – Etherphenole, Etherphenolalkohole und ihre
 Halogen-, Sulfo-, Nitro- oder Nitrosoderivate:
 – – zur Verwendung als Treibstoff
+
+Steuersatz
+Fr.
+
+439.80
+439.80
+439.80
+439.80
+
+439.80
+439.80
+439.80
+439.80
+439.80
+439.80
+439.80
+
+420.60
+420.60
+420.60
+
+420.60
+420.60
+420.60
+420.60
+
+641.61
+
+Mineralölsteuergesetz
+
+Zolltarifnummer
+
+6010
+
+Warenbezeichnung
+
 – Alkoholperoxide, Etherperoxide, Ketonperoxide,
 und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate:
 – – zur Verwendung als Treibstoff
 
-420.60
-
-420.60
-420.60
-420.60
-420.60
-420.60
+Steuersatz
+Fr.
 
 420.60
 je 1000 kg
@@ -1457,9 +1468,10 @@ je 1000 kg
 
 Zubereitete Schmiermittel (einschliesslich Schneidöle,
 Zubereitungen zum Lösen von Schrauben, zubereitete
-Rostschutz- oder Korrosionsschutzmittel und Formentrennmittel, auf der Grundlage von Schmierstoffen)
-und Zubereitungen der als Schmälzmittel für Spinnstoffe, Mittel zum Ölen oder Fetten von Leder, Pelzen
-oder anderen Stoffen verwendeten Art, ausgenommen
+Rostschutz- oder Korrosionsschutzmittel und Formentrennmittel, auf der Grundlage von Schmierstoffen) und
+Zubereitungen der als Schmälzmittel für Spinnstoffe,
+Mittel zum Ölen oder Fetten von Leder, Pelzen oder
+anderen Stoffen verwendeten Art, ausgenommen
 solche, die als wesentlichen Bestandteil 70 Gewichtsprozent oder mehr Erdöl oder Öl aus bituminösen
 Mineralien enthalten:
 – Erdöl oder Öl aus bituminösen Mineralien
@@ -1478,27 +1490,6 @@ bei 15 °C
 9010
 3814.
 
-16
-
-Antiklopfmittel, Antioxidantien, Antigums, Viskositätsverbesserer, Antikorrosivadditive und andere zubereitete Additive für Mineralöle (einschliesslich
-Treibstoffe) oder für andere zu gleichen Zwecken wie
-Mineralöle verwendete Flüssigkeiten:
-– andere (als Antiklopfmittel und Additive für
-Schmieröle):
-– – zur Verwendung als Treibstoff
-Zusammengesetzte organische Lösungs- und Verdünnungsmittel, anderweit weder genannt noch inbegriffen; Zubereitungen zum Entfernen von Farben
-oder Lacken:
-
-420.60
-
-SR 632.10 Anhang
-
-19
-
-641.61
-
-Zolltarifnummer17
-
 0010
 3817.
 0010
@@ -1506,17 +1497,15 @@ Zolltarifnummer17
 
 9030
 
-17
-
-20
-
-Steuern
-
-Warenbezeichnung
-
-Steuersatz
-Fr.
-
+Antiklopfmittel, Antioxidantien, Antigums, Viskositätsverbesserer, Antikorrosivadditive und andere
+zubereitete Additive für Mineralöle (einschliesslich
+Treibstoffe) oder für andere zu gleichen Zwecken wie
+Mineralöle verwendete Flüssigkeiten:
+– andere (als Antiklopfmittel und Additive für
+Schmieröle):
+– – zur Verwendung als Treibstoff
+Zusammengesetzte organische Lösungs- und Verdünnungsmittel, anderweit weder genannt noch inbegriffen; Zubereitungen zum Entfernen von Farben
+oder Lacken:
 – zur Verwendung als Treibstoff
 Alkylbenzol-Gemische und Alkylnaphtalin-Gemische,
 ausgenommen solche der Nrn. 2707 oder 2902:
@@ -1526,31 +1515,40 @@ Zubereitete Bindemittel für Giessereiformen oder
 chemischen Industrie oder verwandter Industrien (einschliesslich Mischungen von Naturprodukten), anderweit weder genannt noch inbegriffen:
 – andere:
 – – Erzeugnisse zur Verwendung als Treibstoffe
-
-420.60
-
-SR 632.10 Anhang
+Treibstoffe aus anderen Ausgangsstoffen
 
 420.60
 
 420.60
+420.60
 
-Mineralölsteuergesetz
+420.60
+420.60
+
+19
 
 641.61
+
+Steuern
 
 Anhang 2
 
 Änderung bisherigen Rechts
-1. Das Bundesgesetz vom 8. Oktober 198218 über die wirtschaftliche Landesversorgung wird wie folgt geändert:
+1. Das Bundesgesetz vom 8. Oktober 198217 über die wirtschaftliche
+Landesversorgung wird wie folgt geändert:
 Art. 57 Abs. 3
 ...
-2. Das Zollgesetz19 wird wie folgt geändert:
+
+2. Das Zollgesetz vom 1. Oktober 192518 wird wie folgt geändert:
 Art. 42 Abs. 3
 Aufgehoben
-3. Der Anhang zum Zolltarifgesetz vom 9. Oktober 198620 (ZTG) wird wie folgt geändert:
+
+3. Der Anhang zum Zolltarifgesetz vom 9. Oktober 198619 (ZTG)
+wird wie folgt geändert:
 ...
-4. Der Bundesbeschluss vom 22. März 198521 über die Differenzierung des Treibstoffzolles wird wie folgt geändert:
+
+4. Der Bundesbeschluss vom 22. März 198520 über die Differenzierung
+des Treibstoffzolles wird wie folgt geändert:
 Titel
 ...
 Art. 2
@@ -1558,31 +1556,34 @@ Art. 2
 Art. 4 Abs. 3
 ...
 
+17
 18
 19
 20
-21
+
+20
 
 SR 531. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 SR 631.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 SR 632.10 Anhang. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 [AS 1985 829, 1987 2325. AS 1999 2498 Ziff. II Bst. a]
 
-21
+Mineralölsteuergesetz
 
 641.61
 
-Steuern
-
-5. Das Treibstoffzollgesetz vom 22. März 198522 wird wie folgt geändert:
+5. Das Treibstoffzollgesetz vom 22. März 198521 wird wie folgt geändert:
 Titel
 ...
 Art. 1 und 2
 Aufgehoben
 Ersatz eines Ausdrucks:
 Gliederungstitel vor Art. 3 und Art. 3, Art. 4 Abs. 1 und 5, Art. 5:
-Der Ausdruck «Treibstoffzölle» wird unter grammatikalischer Anpassung der betreffenden Textstellen durch «...» ersetzt.
-6. Das Umweltschutzgesetz vom 7. Oktober 198323 wird wie folgt geändert:
+Der Ausdruck «Treibstoffzölle» wird unter grammatikalischer Anpassung der
+betreffenden Textstellen durch «...» ersetzt.
+
+6. Das Umweltschutzgesetz vom 7. Oktober 198322 wird wie folgt
+geändert:
 Art. 35b Abs. 1
 ...
 Art. 35c Abs. 1, 3 und 3bis
@@ -1590,10 +1591,17 @@ Art. 35c Abs. 1, 3 und 3bis
 Art. 61a Abs. 4
 ...
 
-22
-23
-
+21
 22
 
-SR 725.116.2. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+SR 725.116.2. Heute: BG über die Verwendung der zweckgebundenen Mineralölsteuer.
+Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 SR 814.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+
+21
+
+641.61
+
+22
+
+Steuern
