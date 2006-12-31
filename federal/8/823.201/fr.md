@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Ordonnance du 21 mai 2003 sur les travailleurs détachés en Suisse (Odét)"
 short: "Odét"
 lang: "fr"
-version: "2006-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20060529/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20060529-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les travailleurs détachés en Suisse
 823.201
 
 (Odét)
-du 21 mai 2003 (Etat le 23 mai 2006)
+du 21 mai 2003 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 2, 4, 6, 7, 9, 14 et 15 de la loi fédérale du 8 octobre 1999
@@ -77,6 +77,8 @@ RO 2003 1380
 RS 823.20
 2
 RS 220
+
+1
 
 823.201
 Art. 2
@@ -216,7 +218,7 @@ travaux d’une durée supérieure à huit jours par année civile.
 ces travaux relèvent:
 a.
 
-de la construction, du génie civil et du second oeuvre;
+de la construction, du génie civil et du second œuvre;
 
 b.
 
@@ -315,6 +317,7 @@ document qu’il a effectivement versé des contributions sociales à l’étran
 faveur de ses travailleurs:
 
 5
+
 6
 7
 
@@ -330,17 +333,21 @@ b.
 si l’employeur n’a pas satisfait spontanément ou n’a satisfait que de façon
 incomplète à l’obligation d’annoncer visée à l’art. 6 de la loi;
 
+[RO 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 ch. 3, 2003 1380
+art. 18 ch. 1, 2004 1569 ch. II 3 4813 annexe ch. 4, 2005 1321. RO 2006 1945 art. 23].
+Voir actuellement O du 12 avril 2006 sur le système d’information central sur la migration (RS 142.513).
+RS 142.513
+Introduit par le ch. 11 de l’annexe 3 à l’O du 12 avril 2006 sur le système d’information
+central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
+
+Travailleurs détachés - O
+
 c.
+
+823.201
 
 si d’autres éléments amènent l’autorité à douter que l’employeur ait respecté
 la loi.
-
-RS 142.215
-RS 142.513
-Introduit par le ch. 11 de l'annexe 3 à l’O du 12 avril 2006 sur le système
-d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
-
-Travailleurs détachés - O
 
 Chapitre 2
 
@@ -349,8 +356,6 @@ Financement des commissions paritaires8
 Art. 8a9
 
 Contributions aux frais de contrôle et d’exécution
-
-823.201
 
 Les employeurs étrangers qui détachent des travailleurs en Suisse sont également
 redevables des contributions aux frais de contrôle et d’exécution imposées aux
@@ -385,21 +390,12 @@ Nomination
 
 La Confédération et les cantons désignent les représentants des partenaires sociaux
 au sein des commissions tripartites parmi les personnes proposées par les associations représentatives des employeurs et des travailleurs, pour autant que ces dernières aient fait usage de leur droit de faire des propositions (360b, al. 2, CO12).
-Art. 11
-
-Tâches des commissions tripartites
-
-1 Les commissions tripartites doivent au moins:
-
-a.
 
 8
 9
 10
 11
 12
-
-évaluer la documentation, les informations et les statistiques existantes relatives aux salaires et à la durée du travail;
 
 Anciennement avant l’art. 9.
 Introduit par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
@@ -413,8 +409,17 @@ RS 220
 5
 
 823.201
+Art. 11
 
 Marché du travail et possibilité de travail
+
+Tâches des commissions tripartites
+
+1 Les commissions tripartites doivent au moins:
+
+a.
+
+évaluer la documentation, les informations et les statistiques existantes relatives aux salaires et à la durée du travail;
 
 b.
 
@@ -481,11 +486,7 @@ Collaboration, coordination et formation
 1 Les commissions tripartites de la Confédération et des cantons ainsi que les com-
 
 missions paritaires instituées par des conventions collectives de travail déclarées de
-force obligatoire coopèrent entre elles. En particulier, elles échangent à titre gratuit
-les informations et documents nécessaires à leur activité.
-2 La Confédération favorise ces échanges par des moyens appropriés, notamment en
 
-fournissant le matériel nécessaire et en créant les plates-formes d’échanges adéquates.
 13
 14
 
@@ -498,6 +499,11 @@ Travailleurs détachés - O
 
 823.201
 
+force obligatoire coopèrent entre elles. En particulier, elles échangent à titre gratuit
+les informations et documents nécessaires à leur activité.
+2 La Confédération favorise ces échanges par des moyens appropriés, notamment en
+
+fournissant le matériel nécessaire et en créant les plates-formes d’échanges adéquates.
 3 La Confédération assure la formation initiale et la formation continue des membres
 
 des commissions tripartites et des commissions paritaires concernées.
@@ -551,7 +557,6 @@ représentants des cantons.
 Direction du travail du Secrétariat d’Etat à l’économie, laquelle assure aussi le
 secrétariat. Elle se constitue au surplus elle-même. Elle édicte un règlement qui fixe
 les détails de son organisation et notamment ses compétences, celles des sous-commissions, des membres et de la présidence. Elle soumet son règlement à l’approbation du Département de l’économie.
-
 7
 
 823.201
@@ -715,8 +720,8 @@ tion du travail du Secrétariat d’Etat à l’économie.
 2 L’autorité fédérale compétente pour connaître des litiges découlant de l’exécution
 
 de contrôles par la commission tripartite au sens de l’art. 360b, al. 5, CO17 est la
-Commission de recours du Département fédéral de l’économie.
-Art. 17a18
+Département fédéral de l’économie.18
+Art. 17a19
 
 Liste des employeurs sanctionnés
 
@@ -724,36 +729,39 @@ Liste des employeurs sanctionnés
 
 dure d’appel de données, des employeurs qui ont fait l’objet des sanctions suivantes:
 a.
-
-amendes;
-
-b.
-
-interdiction temporaire d’offrir leurs services en Suisse.
-
-2 Les sanctions sont biffées de la liste cinq ans après leur prononcé.
 17
 18
 
+19
+
+amendes;
 RS 220
+Nouvelle teneur selon le ch. II 86 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
+du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
 Introduit par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
 (RO 2006 965).
 
 9
 
 823.201
+b.
+
+Marché du travail et possibilité de travail
+
+interdiction temporaire d’offrir leurs services en Suisse.
+
+2 Les sanctions sont biffées de la liste cinq ans après leur prononcé.
 
 Chapitre 5
 Section 1
-
-Marché du travail et possibilité de travail
 
 Dispositions finales
 Modification du droit en vigueur
 
 Art. 18
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-1. Ordonnance du 23 novembre 1994 sur le Registre central des étrangers19
+1. Ordonnance du 23 novembre 1994 sur le Registre central des étrangers20
 Art. 2, al. 1, let. e
 ...
 Art. 4, al. 1, let. m
@@ -761,7 +769,7 @@ Art. 4, al. 1, let. m
 Art. 7, al. 2, let. h
 ...
 2. Ordonnance du 20 mai 1987 sur les taxes perçues en application de la loi
-fédérale sur le séjour et l’établissement des étrangers (Tarif des taxes LSEE)20
+fédérale sur le séjour et l’établissement des étrangers (Tarif des taxes LSEE)21
 Art. 12, al. 1, let. n
 ...
 
@@ -773,23 +781,25 @@ Art. 19
 1 La présente ordonnance entre en vigueur, sous réserve de l’al. 2, le 1er juin 2003.
 2 Les art. 1 à 9, 17 et 18 entrent en vigueur le 1er juin 2004.
 
-19
 20
+
+21
 
 10
 
-[RO 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 ch. 3, 2003 1380
-art. 18 ch. 1, 2004 1569 ch. II 3 4813 annexe ch. 4, 2005 1321. RO 2006 1945 art. 23]
+[RO 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 ch. 3,
+2003 1380 art. 18 ch. 1, 2004 1569 ch. II 3 4813 annexe ch. 4, 2005 1321.
+RO 2006 1945 art. 23]
 RS 142.241. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 
 Travailleurs détachés - O
 
 823.201
-Annexe21
+Annexe22
 
-21
+22
 
-Abrogée par le ch. 11 de l'annexe 3 à l’O du 12 avril 2006 sur le système
+Abrogée par le ch. 11 de l’annexe 3 à l’O du 12 avril 2006 sur le système
 d’information central sur la migration, avec effet au 29 mai 2006 (RS 142.513).
 
 11
