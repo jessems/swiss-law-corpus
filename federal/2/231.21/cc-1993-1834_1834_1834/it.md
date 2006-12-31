@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834"
 title: "Ordinanza del 26 aprile 1993 sulla protezione delle topografie di prodotti a semiconduttori (Ordinanza sulle topografie, OTo)"
 short: "OTo"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1834_1834_1834-20050101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1834_1834_1834-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ a semiconduttori
 231.21
 
 (Ordinanza sulle topografie, OTo)
-del 26 aprile 1993 (Stato 21 dicembre 2004)
+del 26 aprile 1993 (Stato 21 novembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 2, 12 e 18 della legge federale del 9 ottobre 19921
@@ -78,7 +78,8 @@ Firma
 1 Le domande e la documentazione devono essere firmate.
 2 Mancando la firma legalmente valida su una domanda o un documento, la data di
 
-presentazione originaria è riconosciuta qualora una domanda o un documento identico per contenuto e firmato sia fornito entro un mese dall’ingiunzione da parte dell’Istituto.
+presentazione originaria è riconosciuta qualora una domanda o un documento identico per contenuto e firmato sia fornito entro un mese dall’ingiunzione da parte
+dell’Istituto.
 3 La firma sulla domanda d’iscrizione nel registro non è necessaria. L’Istituto può
 designare altri documenti per i quali non è necessaria la firma.
 Art. 2b7
@@ -265,16 +266,12 @@ Art. 12
 
 Modifica e radiazione di iscrizioni nel registro
 
-1 La richiesta di modifica di iscrizioni registrate (art. 7 lett. c, h o i) è soggetta a
-
-emolumento.15
-2 Se per la stessa topografia è chiesta contemporaneamente la registrazione di più
-modifiche, è dovuto un unico emolumento.16
-3 Per le modifiche determinate da una sentenza che ha forza esecutiva o da un prov-
-
-vedimento esecutivo, nonché per le restrizioni della facoltà di disporre pronunciate
-da tribunali e autorità d’esecuzione non viene riscosso alcun emolumento. La richiesta di modifica deve essere corredata di una copia della sentenza e dell’attestato
-relativo all’esecutività.17
+1 e 2 ...15
+3 Le modifiche determinate da una sentenza che ha forza esecutiva o da un provvedimento esecutivo, nonché le restrizioni della facoltà di disporre pronunciate da
+tribunali e autorità d’esecuzione sono iscritte fornendo una copia della sentenza con
+l’attestato relativo all’esecutività.16
+4 Le modifiche sono riportate nel fascicolo, iscritte nel registro e attestate dall’Istituto.
+5 ...17
 
 12
 13
@@ -285,22 +282,20 @@ relativo all’esecutività.17
 
 4
 
-Nuovo testo giusta il n. 1dell’all. all’O dell’8 mar. 2002, in vigore dal 1° lug. 2002
+Nuovo testo giusta il n. 1 dell’all. all’O dell’8 mar. 2002, in vigore dal 1° lug. 2002
 (RS 232.121).
 Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5037).
 Abrogato dal n. I dell’O del 3 dic. 2004 (RU 2004 5037).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5037).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5037).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5037).
+Abrogati dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4477).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4477).
+Introdotto dal n. I dell’O del 3 dic. 2004 (RU 2004 5037). Abrogato dal n. I dell’O
+del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4477).
 
 231.21
 
 Topografie – O
 
-4 Le modifiche sono riportate nel fascicolo, iscritte nel registro e attestate dall’Istituto.
-5 La radiazione totale è esente da emolumenti. Per una radiazione parziale, l’Istituto
-
-riscuote un emolumento.18
 Art. 13
 
 Rettifica
@@ -310,11 +305,11 @@ Rettifica
 diritto alla topografia.
 2 Qualora l’errore fosse imputabile all’Istituto, la rettifica viene effettuata d’ufficio.
 
-Art. 1419
+Art. 1418
 
 Estratti del registro
 
-L’Istituto rilascia estratti del registro su richiesta e dietro pagamento di un emolumento.
+L’Istituto rilascia estratti del registro su richiesta.
 Art. 15
 
 Conservazione e restituzione
@@ -329,29 +324,14 @@ d’ufficio. Qualora fosse impossibile stabilire l’indirizzo degli aventi diri
 oggetti depositati vengono distrutti insieme agli atti.
 
 Sezione 4: Intervento dell’Amministrazione delle dogane
-Art. 1620
+Art. 1619
 
 Portata
 
 L’intervento dell’Amministrazione delle dogane copre l’importazione e l’esportazione di prodotti a semiconduttori in merito ai quali esiste il sospetto che la messa in
 circolazione violi la legislazione vigente in Svizzera relativa alla protezione di topografie di prodotti a semiconduttori, nonché l’immagazzinamento di siffatti prodotti
 in un deposito doganale.
-
-18
-19
-20
-
-Introdotto dal n. I dell’O del 3 dic. 2004 (RU 2004 5037).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5037).
-Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
-(RU 1995 1779).
-
-5
-
-231.21
 Art. 17
-
-Proprietà intellettuale
 
 Domanda d’intervento
 
@@ -359,31 +339,48 @@ Domanda d’intervento
 
 rale delle dogane. In casi urgenti, la domanda può essere presentata direttamente
 all’ufficio doganale attraverso il quale si presume che i prodotti a semiconduttori
-sospetti siano importati o esportati.21
+sospetti siano importati o esportati.20
 2 La domanda ha effetto per due anni, a meno che all’atto del deposito sia stata fissa-
 
 ta una durata inferiore. La domanda è rinnovabile.
+
+18
+19
+20
+
+Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4477).
+Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
+(RU 1995 1779).
+Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
+(RU 1995 1779).
+
+5
+
+231.21
 Art. 18
+
+Proprietà intellettuale
 
 Ritenzione
 
 1 Se l’ufficio doganale trattiene prodotti a semiconduttori, ne assume la custodia
 
-dietro pagamento di un emolumento oppure li affida a terzi, a spese del richiedente.22
+dietro pagamento di un emolumento oppure li affida a terzi, a spese del richiedente.21
 2 Il richiedente è autorizzato ad esaminare i prodotti a semiconduttori trattenuti. Gli
 
 aventi diritto a disporre dei prodotti a semiconduttori possono assistere all’esame.
 3 Qualora, prima della scadenza del termine previsto all’articolo 77 capoverso 2 e al
 
-capoverso 2bis legge del 9 ottobre 199223 sul diritto d'autore, risulti che il richiedente
-non possa ottenere provvedimenti cautelari, i prodotti a semiconduttori sono sbloccati immediatamente.24
-Art. 1925
+capoverso 2bis legge del 9 ottobre 199222 sul diritto d’autore, risulti che il richiedente
+non possa ottenere provvedimenti cautelari, i prodotti a semiconduttori sono sbloccati immediatamente.23
+Art. 1924
 
 Emolumenti
 
 Gli emolumenti riscossi per una domanda d’intervento, nonché per la custodia di
 prodotti a semiconduttori trattenuti, sono stabiliti nell’ordinanza del 22 agosto
-198426 sulle tasse dell’amministrazione delle dogane.
+198425 sulle tasse dell’amministrazione delle dogane.
 
 Sezione 5: Entrata in vigore
 Art. 20
@@ -394,12 +391,9 @@ La presente ordinanza entra in vigore il 1° luglio 1993.
 23
 24
 25
-26
 
 6
 
-Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
-(RU 1995 1779).
 Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5037).
 RS 231.1
 Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995

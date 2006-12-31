@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834"
 title: "Verordnung vom 26. April 1993 über den Schutz von Topographien von Halbleitererzeugnissen (Topographienverordnung, ToV)"
 short: "ToV"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1834_1834_1834-20050101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1834_1834_1834-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,13 +17,13 @@ von Halbleitererzeugnissen
 231.21
 
 (Topographienverordnung, ToV)
-vom 26. April 1993 (Stand am 21. Dezember 2004)
+vom 26. April 1993 (Stand am 21. November 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 2, 12 und 18 des Topographiengesetzes vom
-9. Oktober 19921 (ToG) und auf Artikel 13 des Bundesgesetzes vom
-24. März 19952 über Statut und Aufgaben des Eidgenössischen Instituts für
-Geistiges Eigentum (IGEG),3
+9. Oktober 19921 (ToG)
+und auf Artikel 13 des Bundesgesetzes vom 24. März 19952 über Statut und
+Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum (IGEG),3
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -269,17 +269,13 @@ Art. 12
 
 Änderung und Löschung von Einträgen
 
-1 Der Antrag auf Änderung von Registereintragungen (Art. 7 Bst. c, h oder i) ist
+1−2 ...15
+3 Änderungen,
 
-gebührenpflichtig.15
-2 Wird für dieselbe Topographie gleichzeitig die Eintragung mehrerer Änderungen
+die auf einem vollstreckbaren Gerichtsurteil oder auf einer Vollstreckungsmassnahme beruhen, sowie Verfügungsbeschränkungen von Gerichten
+und Vollstreckungsbehörden werden gegen Vorlage einer Kopie des Urteils mit
+Bescheinigung der Rechtskraft eingetragen.16
 
-beantragt, so ist nur die einfache Gebühr zu entrichten.16
-3 Änderungen, die auf einem vollstreckbaren Gerichtsurteil oder auf einer Vollstre-
-
-ckungsmassnahme beruhen, sowie Verfügungsbeschränkungen von Gerichten und
-Vollstreckungsbehörden werden gebührenfrei eingetragen. Es ist eine Kopie des
-Urteils mit Bescheinigung der Rechtskraft beizufügen.
 12
 13
 14
@@ -292,8 +288,10 @@ Fassung gemäss Anhang Ziff. 1 der Designverordnung vom 8. März 2002, in Kraft 
 1. Juli 2002 (SR 232.121).
 Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5037).
 Aufgehoben durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5037).
-Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5037).
-Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5037).
+Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
+(AS 2006 4477).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4477).
 
 Topographienverordnung
 
@@ -302,10 +300,8 @@ Topographienverordnung
 4 Änderungen werden im Aktenheft vorgemerkt, im Register eingetragen und vom
 
 Institut bescheinigt.
-5 Die
+5 ...17
 
-vollständige Löschung ist gebührenfrei. Für eine Teillöschung erhebt das
-Institut eine Gebühr.17
 Art. 13
 
 Berichtigung
@@ -316,11 +312,11 @@ unverzüglich berichtigt.
 2 Beruht der Fehler auf einem Versehen des Institutes, so erfolgt die Berichtigung
 
 von Amtes wegen.
-Art. 14
+Art. 1418
 
 Registerauszüge
 
-Das Institut erstellt auf Antrag und gegen Gebühr Auszüge aus dem Register.
+Das Institut erstellt auf Antrag Auszüge aus dem Register.
 Art. 15
 
 Aufbewahrung und Rückgabe
@@ -334,38 +330,38 @@ rungsfrist nicht zurückverlangt, kann sie das Institut auch ohne Antrag zurück
 werden die hinterlegten Gegenstände zusammen mit den Akten vernichtet.
 
 4. Abschnitt: Hilfeleistung der Zollverwaltung
-Art. 1618
+Art. 1619
 
 Umfang
 
 Die Hilfeleistung der Zollverwaltung erstreckt sich auf die Ein- und Ausfuhr von
 Halbleitererzeugnissen, bei denen der Verdacht besteht, dass ihre Verbreitung gegen
 die in der Schweiz geltende Gesetzgebung über den Schutz von Topographien von
-Halbleitererzeugnissen verstösst, sowie auf die Lagerung solcher Halbleitererzeugnisse in einem Zollager.
-Art. 17
-
-Antrag auf Hilfeleistung
-
-1 Die Berechtigten müssen den Antrag auf Hilfeleistung bei der Oberzolldirektion
-
-stellen. In dringenden Fällen kann der Antrag unmittelbar beim Zollamt gestellt werden, bei dem verdächtige Halbleitererzeugnisse ein- oder ausgeführt werden sollen.19
+Halbleitererzeugnissen verstösst, sowie auf die Lagerung solcher Halbleitererzeugnisse in einem Zolllager.
 
 17
 18
 19
 
-Eingefügt durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5037).
-Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
-(AS 1995 1779).
+Eingefügt durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5037). Aufgehoben durch Ziff. I
+der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4477).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4477).
 Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
 (AS 1995 1779).
 
 5
 
 231.21
+Art. 17
 
 Urheberrecht
 
+Antrag auf Hilfeleistung
+
+1 Die Berechtigten müssen den Antrag auf Hilfeleistung bei der Oberzolldirektion
+
+stellen. In dringenden Fällen kann der Antrag unmittelbar beim Zollamt gestellt werden, bei dem verdächtige Halbleitererzeugnisse ein- oder ausgeführt werden sollen.20
 2 Der Antrag gilt während zwei Jahren, wenn er nicht für eine kürzere Geltungsdauer
 
 gestellt wird. Er kann erneuert werden.
@@ -383,14 +379,15 @@ Halbleitererzeugnisse zu besichtigen. Die zur Verfügung über die Halbleitererz
 3 Steht
 
 schon vor Ablauf der Frist nach Artikel 77 Absatz 2 beziehungsweise
-Absatz 2bis des BG vom 9. Oktober 199220 über das Urheberrecht und verwandte
-Schutzrechte fest, dass die Antragsteller oder Antragstellerinnen vorsorgliche Massnahmen nicht erwirken können, so werden die Halbleitererzeugnisse sogleich freigegeben.21
+Absatz 2bis des BG vom 9. Oktober 199221 über das Urheberrecht und verwandte
+Schutzrechte fest, dass die Antragsteller oder Antragstellerinnen vorsorgliche Massnahmen nicht erwirken können, so werden die Halbleitererzeugnisse sogleich freigegeben.22
+
 Art. 19
 
 Gebühren
 
 Die Gebühren für die Behandlung des Antrags auf Hilfeleistung sowie für die Verwahrung zurückbehaltener Halbleitererzeugnisse richten sich nach der Verordnung
-vom 22. August 198422 über die Gebühren der Zollverwaltung.
+vom 22. August 198423 über die Gebühren der Zollverwaltung.
 
 5. Abschnitt: Inkrafttreten
 Art. 20
@@ -399,9 +396,12 @@ Diese Verordnung tritt am 1. Juli 1993 in Kraft.
 20
 21
 22
+23
 
 6
 
+Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
+(AS 1995 1779).
 SR 231.1
 Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
 (AS 1995 1779).

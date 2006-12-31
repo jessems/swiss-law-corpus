@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834"
 title: "Ordonnance du 26 avril 1993 sur la protection des topographies de produits semi-conducteurs (Ordonnance sur les topographies, OTo)"
 short: "OTo"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1834_1834_1834-20050101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1834_1834_1834-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ semi-conducteurs
 231.21
 
 (Ordonnance sur les topographies, OTo)
-du 26 avril 1993 (Etat le 21 décembre 2004)
+du 26 avril 1993 (Etat le 21 novembre 2006)
 
 Le Conseil fédéral suisse,
-vu les art. 2, al. 2, 12 et 18 de la loi du 9 octobre 1992 sur les topographies, LTo)1,
+vu les art. 2, al. 2, 12 et 18 de la loi du 9 octobre 1992 sur les topographies (LTo)1,
 vu l’art. 13 de la loi fédérale du 24 mars 1995 sur le statut et les tâches
 de l’Institut fédéral de la Propriété intellectuelle (LIPI)2,3
 arrête:
@@ -71,7 +71,7 @@ présent texte.
 
 231.21
 
-Droit d'auteur
+Droit d’auteur
 
 Art. 2a6
 
@@ -79,7 +79,6 @@ Signature
 
 1 Les documents doivent être signés.
 2 Lorsqu’un document n’est pas valablement signé, la date à laquelle celui-ci a été
-
 présenté est reconnue à condition qu’un document au contenu identique et signé soit
 fourni dans le délai d’un mois suivant l’injonction de l’Institut.
 3 Il n’est pas obligatoire de signer la demande d’inscription au registre. L’Institut
@@ -142,8 +141,8 @@ fabriquer le produit semi-conducteur;
 c.
 
 dessins ou photographies de différentes couches du produit semi-conducteur.
-Introduit par le ch. I de l'O du 3 déc. 2004 (RO 2004 5037).
-Introduit par le ch. I de l'O du 3 déc. 2004 (RO 2004 5037).
+Introduit par le ch. I de l’O du 3 déc. 2004 (RO 2004 5037).
+Introduit par le ch. I de l’O du 3 déc. 2004 (RO 2004 5037).
 Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5156).
 [RO 1995 5174, 1997 773]. Voir actuellement le R du 28 avril 1997 sur les taxes de
@@ -230,7 +229,7 @@ k.
 
 la date de la radiation.
 
-Introduit par le ch. I de l'O du 3 déc. 2004 (RO 2004 5037).
+Introduit par le ch. I de l’O du 3 déc. 2004 (RO 2004 5037).
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 8 mars 2002 sur les designs,
 en vigueur depuis le 1er juillet 2002 (RS 232.121).
 
@@ -239,7 +238,7 @@ en vigueur depuis le 1er juillet 2002 (RS 232.121).
 231.21
 Art. 8
 
-Droit d'auteur
+Droit d’auteur
 
 Dossier
 
@@ -272,55 +271,47 @@ Publication
 3 Sur demande et contre indemnisation des frais, il établit des copies sur papier de
 
 données publiées exclusivement sous forme électronique.13
-4 ... 14
+4 ...14
 
 Art. 12
 
 Modification et radiation d’inscriptions enregistrées
 
-1 La modification d’inscriptions enregistrées (art. 7, let. c, h ou i) est soumise à une
+1 et 2 ...15
+3 Les modifications découlant d’un jugement entré en force ou les restrictions au
 
-taxe. 15
-2 Lorsque,
+pouvoir de disposition ordonnées par des tribunaux et des autorités chargées de
+l’exécution forcée sont enregistrées sur présentation d’une copie du jugement et
+d’une attestation d’entrée en force.16
+4 Les modifications sont versées au dossier, inscrites au registre et attestées par
 
-pour une même topographie, l’enregistrement simultané de plusieurs
-modifications est requis, la taxe n’est perçue qu’une seule fois.16
-
-3 Ne
-
-donne pas lieu au paiement d’une taxe l’enregistrement de modifications
-découlant d’un jugement entré en force ou de restrictions au pouvoir de disposition
-ordonnées par des tribunaux et des autorités chargées de l’exécution forcée. Une
-copie du jugement et une attestation d’entrée en force doivent être jointes à la
-demande de modification.
+l’Institut.
+5 ...17
 
 12
 13
 14
 15
 16
+17
 
 4
 
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 8 mars 2002 sur les designs,
 en vigueur depuis le 1er juillet 2002 (RS 232.121).
-Nouvelle teneur selon le ch. I de l'O du 3 déc. 2004 (RO 2004 5037).
-Abrogé par le ch. I de l'O du 3 déc. 2004 (RO 2004 5037).
-Nouvelle teneur selon le ch. I de l'O du 3 déc. 2004 (RO 2004 5037).
-Nouvelle teneur selon le ch. I de l'O du 3 déc. 2004 (RO 2004 5037).
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5037).
+Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5037).
+Abrogés par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4477).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4477).
+Introduit par le ch. I de l’O du 3 déc. 2004 (RO 2004 5037). Abrogé par le ch. I de l’O du
+18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4477).
 
 Topographies – O
 
-231.21
-
-4 Les modifications sont versées au dossier, inscrites au registre et attestées par
-
-l’Institut.
-5 La
-
-radiation totale n’est soumise à aucune taxe. Pour une radiation partielle,
-l’Institut prélève une taxe. 17
 Art. 13
+
+231.21
 
 Rectification
 
@@ -329,12 +320,11 @@ Rectification
 sans retard.
 2 Lorsque l’erreur est imputable à l’Institut, elle est rectifiée d’office.
 
-Art. 14
+Art. 1418
 
 Extraits du registre
 
-Sur demande et moyennant le paiement d’une taxe, l’Institut établit des extraits du
-registre.
+Sur demande, l’Institut établit des extraits du registre.
 Art. 15
 
 Conservation et restitution
@@ -352,36 +342,40 @@ Section 4
 
 Intervention de l’Administration des douanes
 
-Art. 1618
+Art. 1619
 
 Etendue
 
 L’intervention de l’Administration des douanes s’étend à l’importation et à l’exportation de produits semi-conducteurs lorsqu’il y a lieu de soupçonner que la mise en
 circulation de ces produits contrevient à la législation en vigueur en Suisse concernant la protection des topographies de produits semi-conducteurs. Elle s’étend également à l’entreposage de tels produits dans un entrepôt douanier.
+Art. 17
 
-17
+Demande d’intervention
+
+1 Les ayants droit doivent déposer leur demande d’intervention auprès de la Direc-
+
+tion générale des douanes. Dans les cas urgents, la demande peut être déposée directement auprès du bureau de douane par lequel les produits semi-conducteurs suspects doivent être importés ou exportés.20
+2 La demande est valable deux ans à moins qu’elle ait été déposée pour une période
+
+plus courte. Elle peut être renouvelée.
+
 18
+19
+20
 
-Introduit par le ch. I de l'O du 3 déc. 2004 (RO 2004 5037).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4477).
+Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juillet 1995
+(RO 1995 1779).
 Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juillet 1995
 (RO 1995 1779).
 
 5
 
 231.21
-Art. 17
-
-Droit d'auteur
-
-Demande d’intervention
-
-1 Les ayants droit doivent déposer leur demande d’intervention auprès de la Direc-
-
-tion générale des douanes. Dans les cas urgents, la demande peut être déposée directement auprès du bureau de douane par lequel les produits semi-conducteurs suspects doivent être importés ou exportés.19
-2 La demande est valable deux ans à moins qu’elle ait été déposée pour une période
-
-plus courte. Elle peut être renouvelée.
 Art. 18
+
+Droit d’auteur
 
 Rétention
 
@@ -394,15 +388,15 @@ requérant.
 sonne en droit de disposer des produits semi-conducteurs peut assister à l’examen.
 3 Lorsqu’il est établi, avant l’échéance des délais prévus à l’art. 77, al. 2 et 2bis, de la
 
-loi fédérale du 9 octobre 1992 sur le droit d’auteur et les droits voisins20, que le
-requérant n’est pas à même d’obtenir des mesures provisionnelles, les produits semiconducteurs sont immédiatement libérés.21
+loi fédérale du 9 octobre 1992 sur le droit d’auteur et les droits voisins21, que le
+requérant n’est pas à même d’obtenir des mesures provisionnelles, les produits semiconducteurs sont immédiatement libérés.22
 Art. 19
 
 Taxes
 
 Les taxes perçues pour une demande d’intervention ainsi que pour l’entreposage des
 produits semi-conducteurs sont fixées dans l’ordonnance du 22 août 1984 sur les
-taxes de l’Administration des douanes22.
+taxes de l’Administration des douanes23.
 
 Section 5
 
@@ -411,15 +405,12 @@ Entrée en vigueur
 Art. 20
 La présente ordonnance entre en vigueur le 1er juillet 1993.
 
-19
-20
 21
 22
+23
 
 6
 
-Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juillet 1995
-(RO 1995 1779).
 RS 231.1
 Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juillet 1995
 (RO 1995 1779).
