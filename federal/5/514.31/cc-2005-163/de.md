@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/163"
 title: "Verordnung vom 23. Februar 2005 über die Fahrzeuge des Bundes und ihre Führer und Führerinnen (VFBF)"
 short: "VFBF"
 lang: "de"
-version: "2005-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20050315/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20050315-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Führerinnen
 514.31
 
 (VFBF)
-vom 23. Februar 2005 (Stand am 5. April 2005)
+vom 23. Februar 2005 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 und 47 des Regierungs- und
@@ -138,8 +138,7 @@ werden;
 
 c.
 
-als Militärfahrzeuge die Fahrzeuge, die für die Armee gekauft, gemietet,
-geliehen oder requiriert werden (Art. 4 Bst. a VMSV8);
+als Militärfahrzeuge die Fahrzeuge, die für die Armee gekauft, gemietet, geliehen oder requiriert werden (Art. 4 Bst. a VMSV8);
 
 d.
 
@@ -509,8 +508,7 @@ dem Generalsekretariat VBS (Schadenzentrum);
 b.
 
 dem zuständigen militärischen Untersuchungsrichter oder der zuständigen
-militärischen Untersuchungsrichterin bei angeordneter vorläufiger Beweisaufnahme oder Voruntersuchung, sofern Beteiligte dem Militärstrafrecht
-unterstehen.
+militärischen Untersuchungsrichterin bei angeordneter vorläufiger Beweisaufnahme oder Voruntersuchung, sofern Beteiligte dem Militärstrafrecht unterstehen.
 
 2 Die Meldung hat mit dem Formular «Unfallmeldung/Schadenanzeige» zu erfolgen.
 
@@ -518,8 +516,8 @@ Das Formular ist auch einzureichen, wenn eine polizeiliche Tatbestandsaufnahme
 erfolgt ist oder ein Untersuchungsrichter oder eine Untersuchungsrichterin beigezogen wurde.
 3 Schäden an Bundesfahrzeugen und dienstlich verwendeten Privatfahrzeugen müs-
 
-sen nicht gemeldet werden, wenn die Reparatur voraussichtlich den Betrag von 1000
-Franken bei Radfahrzeugen und den Betrag von 2000 Franken bei Raupenfahrzeugen nicht übersteigt, ausser wenn:
+sen nicht gemeldet werden, wenn die Reparatur voraussichtlich den Betrag von
+1000 Franken bei Radfahrzeugen und den Betrag von 2000 Franken bei Raupenfahrzeugen nicht übersteigt, ausser wenn:
 
 7
 
@@ -551,8 +549,7 @@ Privatfahrzeugen erfolgt die Schadenregulierung unter Einbezug des Generalsekret
 
 Generalsekretariat VBS (Schadenzentrum) entscheidet erstinstanzlich über
 Rückgriffe und Schadensbeteiligungen gegenüber Angestellten des Bundes aus
-Schadenfällen im Zusammenhang mit Bundesfahrzeugen. Sein Entscheid kann bei
-der Eidgenössischen Personalrekurskommission angefochten werden.
+Schadenfällen im Zusammenhang mit Bundesfahrzeugen. ...11
 
 3 Fahrzeugführerinnen und Fahrzeugführer des Bundes dürfen keine Schuldanerken-
 
@@ -567,46 +564,42 @@ Weisungen der Untersuchungsorgane oder des SVSAA.
 
 6. Abschnitt:
 Beschaffung, Zulassung und Instandhaltung von Bundesfahrzeugen
-Art. 23
+Art. 2312
 
 Beschaffung von Verwaltungsfahrzeugen
 
-1 Die Stellen nach Artikel 2 Absatz 1 dürfen Verwaltungsfahrzeuge nur beschaffen,
+1 Die Stellen nach Artikel 2 Absatz 1 bestellen die zu beschaffenden Verwaltungs-
 
-wenn:
-a.
+fahrzeuge bei der armasuisse. Die Beschaffungskosten werden den Krediten der
+betreffenden Stellen belastet.
+2 Dem Kauf sind die Miete oder das Leasing von Fahrzeugen vorzuziehen, wenn
 
-der Bedarf nach einer Neu- oder Ersatzbeschaffung nachgewiesen wurde;
+sich diese Beschaffungsarten als ökonomisch und ökologisch sinnvoller erweisen.
+3 Die Fahrzeuge sind nach ökonomischen und ökologischen Grundsätzen auszuwäh-
 
-b.
+len, insbesondere nach dem Grundsatz der Energieeffizienz. Nicht gestattet ist die
 
-die Zustimmung der EFV vorliegt; und
+11
 
-c.
-
-der Kredit zur Beschaffung im Rahmen des Voranschlages durch die betreffende Stelle budgetiert worden ist.
-
-2 Von Stellen mit grösseren Fahrzeugbeständen braucht der Bedarf nicht für jedes
-
-einzelne Fahrzeug nachgewiesen zu werden. Diese Stellen erlassen mit Zustimmung
-der EFV Richtlinien zur Abklärung des Bedarfs.
-3 Dem Kauf ist die Miete oder das Leasing von Fahrzeugen vorzuziehen, wenn sich
-
-diese Beschaffungsarten als ökonomisch und ökologisch sinnvoller erweisen.
+12
 
 8
+
+Zweiter Satz aufgehoben durch Ziff. II 39 der V vom 8. Nov. 2006 über die Anpassung
+von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung
+seit 1. Jan. 2007 (AS 2006 4705).
+Fassung gemäss Ziff. I der V vom 22. Febr. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 793).
 
 Fahrzeuge des Bundes und ihre Führer und Führerinnen
 
 514.31
 
-4 Die Fahrzeuge sind nach ökonomischen und ökologischen Grundsätzen auszuwäh-
+Beschaffung von Fahrzeugen der Energieeffizienz-Kategorien E, F und G (Anhang
+3.6 der Energieverordnung vom 7. Dez. 199813).
+4 Die Beschaffung persönlicher Dienstfahrzeuge richtet sich nach Artikel 71 der
 
-len, insbesondere nach dem Grundsatz der Energieeffizienz. Marke und Typ der
-Fahrzeuge bedürfen der Zustimmung durch die EFV.
-5 Die Stellen bestellen die zu beschaffenden Fahrzeuge bei der armasuisse, die für
-
-die Beschaffung von Verwaltungsfahrzeugen zuständig ist. Die Beschaffung persönlicher Dienstfahrzeuge richtet sich nach dem Bundespersonalrecht.
+Bundespersonalverordnung vom 3. Juli 200114.
 Art. 24
 
 Zulassung und Prüfung von Verwaltungsfahrzeugen
@@ -632,32 +625,46 @@ Instandhaltung von Verwaltungsfahrzeugen
 
 1 Die Stellen nach Artikel 2 Absatz 1 sind für die Instandhaltung ihrer Verwaltungs-
 
-fahrzeuge verantwortlich. Sie beauftragen für alle Instandhaltungsarbeiten nach
-Vorgaben der EFV das zivile Automobilgewerbe. Entsprechende Kredite sind im
-Rahmen des Voranschlages der betreffenden Stellen einzustellen.
+fahrzeuge verantwortlich. Sie beauftragen für die Instandhaltungsarbeiten die offiziellen Markenvertretungen. Entsprechende Kredite sind im Rahmen des Voranschlages der betreffenden Stellen einzustellen.15
 2 Die Logistikbetriebe der LBA erbringen gegenüber den zivilen Stellen nach Arti-
 
 kel 2 Absatz 1 grundsätzlich keine Dienstleistungen. In begründeten Fällen oder für
 Fahrzeuge mit sensiblen oder klassifizierten Ausrüstungen können sie Ausnahmen
 bewilligen.
-Art. 26
+Art. 2616
 
 Ausserdienststellung von Verwaltungsfahrzeugen
 
-Für die Ausserdienststellung ist die Stelle nach Artikel 2 Absatz 1 verantwortlich.
-Verkaufserlöse sind in der Finanzrechnung der EFV zu vereinnahmen.
-Art. 27
+1 Für die Ausserdienststellung sind die Stellen nach Artikel 2 Absatz 1 verantwort-
 
-Zulassung von Motorfahrrädern und Fahrrädern
+lich.
+2 Sie verwerten die ausser Dienst gestellten Fahrzeuge nach marktüblichen Kriterien
 
-Motorfahrräder und Fahrräder werden durch das SVSAA mit Post- und RegieKontrollschildern (PR-Schilder) in Verkehr gesetzt.
+und Preisen.
+
+13
+14
+15
+16
+
+SR 730.01
+SR 172.220.111.3
+Fassung gemäss Ziff. I der V vom 22. Febr. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 793).
+Fassung gemäss Ziff. I der V vom 22. Febr. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 793).
 
 9
 
 514.31
-Art. 28
+Art. 27
 
 Ausrüstung
+
+Zulassung von Motorfahrrädern und Fahrrädern
+
+Motorfahrräder und Fahrräder werden durch das SVSAA mit Post- und RegieKontrollschildern (PR-Schilder) in Verkehr gesetzt.
+Art. 28
 
 Militärfahrzeuge
 
@@ -682,13 +689,13 @@ Art. 30
 Aufhebung und Änderung bisherigen Rechts
 
 Die Aufhebung und Änderung bisherigen Rechts ist im Anhang geregelt.
-Art. 3111
+Art. 3117
 
 Inkrafttreten
 
 Diese Verordnung tritt am 15. März 2005 in Kraft.
 
-11
+17
 
 10
 
@@ -705,50 +712,50 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Verordnung vom 31. März 197112 über die Motorfahrzeuge des Bundes und
+Verordnung vom 31. März 197118 über die Motorfahrzeuge des Bundes und
 ihre Führer (VMBF);
 
 2.
 
-Verordnung vom 5. Dezember 197813 über die Motorfahrzeuge des Sicherheitsdienstes der Armee und ihre Führer;
+Verordnung vom 5. Dezember 197819 über die Motorfahrzeuge des Sicherheitsdienstes der Armee und ihre Führer;
 
 3.
 
-Verordnung vom 21. November 199014 über die Benützung von Leih- und
+Verordnung vom 21. November 199020 über die Benützung von Leih- und
 Repräsentationsfahrzeugen durch Bedienstete des Bundes;
 
 4.
 
-Verordnung vom 20. Dezember 197815 über Beiträge an armeetaugliche
+Verordnung vom 20. Dezember 197821 über Beiträge an armeetaugliche
 Motorfahrzeuge;
 
 5.
 
-Bundesratsbeschluss vom 29. November 194916 über die Abgabe von
+Bundesratsbeschluss vom 29. November 194922 über die Abgabe von
 Dienstmotorfahrzeugen;
 
 6.
 
-Verfügung des EMD vom 16. Januar 196717 über die Abgabe von Dienstmotorfahrzeugen.
+Verfügung des EMD vom 16. Januar 196723 über die Abgabe von Dienstmotorfahrzeugen.
 
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Verordnung vom 30. Dezember 195818 zum
+1. Verordnung vom 30. Dezember 195824 zum
 Verantwortlichkeitsgesetz
 Art. 5 Abs. 1
 ...
 
-12
-13
-14
-15
-16
-17
 18
+19
+20
+21
+22
+23
+24
 
-[AS 1971 399, 1983 627 Art. 88 Ziff. 2, 1985 907, 1989 937, 1990 1838 Art. 8, 1994
-2211 Art. 63 Ziff. 2, 1998 1796 Art. 1 Ziff. 16, 1999 891]
+[AS 1971 399, 1983 627 Art. 88 Ziff. 2, 1985 907, 1989 937, 1990 1838 Art. 8,
+1994 2211 Art. 63 Ziff. 2, 1998 1796 Art. 1 Ziff. 16, 1999 891]
 [AS 1978 1982, 1994 1667]
 [AS 1990 1838 2002, 1997 2779 Ziff. II 7, 2000 198 Art. 32 Ziff. 2]
 [AS 1979 61, 1985 254, 1988 565, 1990 16]
@@ -762,20 +769,20 @@ SR 170.321. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 Ausrüstung
 
-2. Verkehrsversicherungsverordnung vom 20. November 195919 (VVV)
+2. Verkehrsversicherungsverordnung vom 20. November 195925 (VVV)
 Art. 5 Abs. 1 Bst. b
 ...
 Anhang 3 Buchstabe B
 ...
 
-3. Verordnung vom 19. Juni 199520 über
+3. Verordnung vom 19. Juni 199526 über
 die technischen Anforderungen an Strassenfahrzeuge (VTS)
 Art. 29 Abs. 3
 ...
 Art. 33 Abs. 5
 ...
 
-4. Verkehrszulassungsverordnung vom 27. Oktober 197621 (VZV)
+4. Verkehrszulassungsverordnung vom 27. Oktober 197627 (VZV)
 Art. 63
 Aufgehoben
 Art. 64 Abs. 2 und 3
@@ -788,9 +795,9 @@ Art. 71 Abs. 1 Bst. a
 ...
 Art. 84 Abs. 3
 ...
-19
-20
-21
+25
+26
+27
 
 12
 
@@ -802,10 +809,10 @@ Fahrzeuge des Bundes und ihre Führer und Führerinnen
 
 514.31
 
-Art. 151g22
+Art. 151g28
 ...
 
-5. Verordnung vom 25. November 199823 über die
+5. Verordnung vom 25. November 199829 über die
 Personenbeförderungskonzession (VPK)
 Art. 25a
 ...
@@ -816,18 +823,18 @@ Art. 27
 Art. 31 Abs. 2
 ...
 
-6. Trolleybus-Verordnung vom 6. Juli 195124
+6. Trolleybus-Verordnung vom 6. Juli 195130
 Art. 15 Abs. 5
 ...
 
-7. Chauffeurverordnung vom 19. Juni 199525
+7. Chauffeurverordnung vom 19. Juni 199531
 Art. 4 Abs. 2 Bst. c
 ...
 
-22
-23
-24
-25
+28
+29
+30
+31
 
 AS 2005 1587
 SR 744.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
