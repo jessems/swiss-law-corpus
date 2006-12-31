@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "141.1"
 title: "Kantonsratsbeschluss über die Geschäftsordnung des Kantonsrats"
 lang: "de"
-version: "2005-03-05"
-source: "https://www.lexfind.ch/tolv/110418/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/110420/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20641"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Fassung gemäss Änderung vom 31. Okt. 1996 (GS 25, 621); in Kraft am 1. Jan. 19
 2)
 
 1
-1. 4. 2005 - 28
+2. A. – 1. 1. 2007 – 0
 
 141.1
 §3
@@ -132,7 +132,7 @@ Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
 Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
 
 3
-1. 4. 2005 - 28
+2. A. – 1. 1. 2007 – 0
 
 141.1
 §9
@@ -199,7 +199,7 @@ Der Standesweibel oder sein Stellvertreter führt die Präsenzliste und bedient 
 Der Präsident kann die Polizei beiziehen.
 2. Die Kommissionen
 § 17
-Ständige Kommissionen
+Ständige Kommissionen, Kommissionen mit ständigem Auftrag
 1
 Der Kantonsrat ernennt jeweils zu Beginn und für die ganze Amtsdauer
 folgende ständige Kommissionen:
@@ -222,13 +222,15 @@ Fassung gemäss Änderung vom 29. Jan. 2004 (GS 28, 15); in Kraft am 1. Mai 2004
 3)
 
 5
-1. 4. 2005 - 28
+2. A. – 1. 1. 2007 – 0
 
 141.1
 2
 Hauptamtliche Beamte und Angestellte des Kantons können weder in
 die Staatswirtschaftskommission noch in die Justizprüfungskommission gewählt werden, und in der Justizprüfungskommission dürfen praktizierende
 Rechtsanwälte nicht die Mehrheit bilden.1)
+3
+Der Kantonsrat kann Kommissionen mit ständigem Auftrag wählen.2)
 
 § 18
 Staatswirtschaftskommission
@@ -238,32 +240,31 @@ folgende Befugnisse:
 1. sie prüft die Voranschläge des Staates und seiner Anstalten;1)
 2. sie prüft den Rechenschaftsbericht des Regierungsrates, wie auch die Verwaltungsberichte der staatlichen Anstalten;
 3. sie prüft die Rechnung des Staates und seiner Anstalten;1)
-4. sie prüft die Nachtragskreditbegehren;2)
-5. sie gibt ihren Bericht ab zu jedem Antrag oder Gesetzesvorschlag, dessen
-Annahme die Einnahmen wesentlich beeinflussen würde oder eine neue
-einmalige Ausgabe von mehr als Fr. 100 000.– oder eine neue wiederkehrende Ausgabe von mehr als Fr. 20 000.– zur Folge hätte;1)
+4. sie prüft die Nachtragskreditbegehren;3)
+5. sie gibt ihren Bericht zu jedem Antrag oder Gesetzesvorschlag ab, der die
+Einnahmen oder Ausgaben einmalig um Fr. 100 000.– oder wiederkehrend um Fr. 20 000.– beeinflusst;4)
 6. sie kann die Anstalten des Staates nach vorheriger Mitteilung an die zuständige Direktion besichtigen;
 7. sie kann ausserdem Anträge stellen auf Erlass von Gesetzen, Verordnungen und Beschlüssen über die verschiedenen Verwaltungszweige;
 8. sie prüft die Globalbudgets und die Leistungsaufträge der Pilotämter oder
--abteilungen des Projektes Pragma (Verwaltungsführung mit Leistungsauftrag und Globalbudget).3)
+-abteilungen des Projektes Pragma (Verwaltungsführung mit Leistungsauftrag und Globalbudget).5)
 2
 Für die Behandlung der unter Ziffern 1 bis 3 von Absatz 1 angeführten
 Geschäfte, nämlich Voranschlag, Rechenschaftsbericht und Staatsrechnung,
 wird die Staatswirtschaftskommission um acht auf 15 Mitglieder erweitert.
-Die Wahl dieser zusätzlichen Mitglieder erfolgt für die ganze Amtsdauer.2)
+Die Wahl dieser zusätzlichen Mitglieder erfolgt für die ganze Amtsdauer.3)
 3
 Bei der Prüfung des Rechenschaftsberichtes und der Rechnung teilen
 sich die Mitglieder in die Arbeit, bevor sie zur Beratung zusammentreten.1)
 4
 Die Kommission teilt dem Kantonsrat und dem Regierungsrat ihren Bericht und Antrag rechtzeitig schriftlich mit.1)
-§ 191)
-Justizprüfungskommission
-1
-Die Justizprüfungskommission prüft die Rechenschaftsberichte des
-Obergerichts und des Verwaltungsgerichts.
+
 Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
-Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
+Fassung gemäss Änderung vom 26. Okt. 2006 (GS 28, 805); in Kraft am 4. Nov. 2006.
 3)
+Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
+4)
+Fassung gemäss § 54 FHG vom 31. Aug. 2006 (GS 28, 819); in Kraft am 1. Jan. 2007.
+5)
 Fassung gemäss Änderung vom 27. Mai 2004 (GS 28, 161); in Kraft am 1. Jan. 2005.
 1)
 2)
@@ -271,15 +272,19 @@ Fassung gemäss Änderung vom 27. Mai 2004 (GS 28, 161); in Kraft am 1. Jan. 200
 6
 
 141.1
+§ 191)
+Justizprüfungskommission
+1
+Die Justizprüfungskommission prüft die Rechenschaftsberichte des
+Obergerichts und des Verwaltungsgerichts.
+2
 Der Justizprüfungskommission obliegen ausserdem:
 a) die Prüfung der Begnadigungsgesuche;
 b) die Begutachtung von Petitionen, sofern diese vom Kantonsrat nicht der
 Regierung zur Berichterstattung und Antragstellung oder zur direkten Erledigung überwiesen werden.
 3
-Für die Behandlung von Geschäften aus dem Bereich der Justizgesetzgebung wird die Justizprüfungskommission um acht auf 15 Mitglieder erweitert. Die Wahl dieser zusätzlichen Mitglieder erfolgt für die ganze Amtsdauer.1)
-2
-
-§ 19bis 2)
+Für die Behandlung von Geschäften aus dem Bereich der Justizgesetzgebung wird die Justizprüfungskommission um acht auf 15 Mitglieder erweitert. Die Wahl dieser zusätzlichen Mitglieder erfolgt für die ganze Amtsdauer.2)
+§ 19bis 3)
 Konkordatskommission
 1
 Die Konkordatskommission besteht aus sieben Mitgliedern. Sie wirkt
@@ -293,7 +298,7 @@ c) das Recht, dem Regierungsrat für die Verhandlungen und Entscheide
 Empfehlungen zu erteilen;
 d) die Berichterstattung und Unterbreitung eines Antrags an den Kantonsrat
 gleichzeitig mit der Vorlage des Regierungsrates.
-§ 203)
+§ 201)
 Redaktionskommission
 Die Redaktionskommission besorgt die sprachliche Bereinigung der vom
 Kantonsrat durchberatenen Gesetze und Beschlüsse. Sie hat alle Änderungen
@@ -303,17 +308,17 @@ Begleitkommission Pragma
 1
 Der Regierungsrat erstattet dem Kantonsrat jährlich Bericht über die
 Entwicklung des Pilotprojektes Pragma.
-Fassung gemäss Änderung vom 24. Febr. 2005 (GS 28, 311); in Kraft am 5. März 2005.
-Fassung gemäss Änderung vom 29. Jan. 2004 (GS 28, 15); in Kraft am 1. Mai 2004.
-3)
 Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
+Fassung gemäss Änderung vom 24. Febr. 2005 (GS 28, 311); in Kraft am 5. März 2005.
+3)
+Fassung gemäss Änderung vom 29. Jan. 2004 (GS 28, 15); in Kraft am 1. Mai 2004.
 4)
 Fassung gemäss Änderung vom 27. Mai 2004 (GS 28, 161); in Kraft am 1. Jan. 2005.
 1)
 2)
 
 7
-1. 4. 2005 - 28
+2. A. – 1. 1. 2007 – 0
 
 141.1
 2
@@ -406,7 +411,7 @@ Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
 Fassung gemäss Änderung vom 29. Jan. 2004 (GS 28, 15); in Kraft am 1. Mai 2004.
 
 9
-1. 4. 2005 - 28
+2. A. – 1. 1. 2007 – 0
 
 141.1
 3
@@ -425,7 +430,7 @@ III. Die Verhandlungen des Kantonsrates
 § 272)
 Einberufung
 1
-Der Rat versammelt sich an den vom Büro festgelegten Daten. Im übrigen beruft der Präsident den Rat ein, wenn der Regierungsrat oder ein Viertel
+Der Rat versammelt sich an den vom Büro festgelegten Daten. Im Übrigen beruft der Präsident den Rat ein, wenn der Regierungsrat oder ein Viertel
 der Ratsmitglieder es unter Angabe der Gründe schriftlich verlangen.
 2
 Sitzungstermine und Beratungsgegenstände werden in der Regel zweimal, erstmals mindestens 10 Tage vor der Sitzung, im Amtsblatt bekanntgegeben. Ausserdem stellt die Staatskanzlei den Ratsmitgliedern eine schriftliche Einladung zu.3)
@@ -486,7 +491,7 @@ Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
 Eingefügt durch Änderung vom 28. Juni 1990 (GS 23, 627).
 
 11
-1. 4. 2005 - 28
+2. A. – 1. 1. 2007 – 0
 
 141.1
 § 31bis 1)
@@ -576,7 +581,7 @@ Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
 2)
 
 13
-1. 4. 2005 - 28
+2. A. – 1. 1. 2007 – 0
 
 141.1
 2
@@ -651,7 +656,8 @@ schriftlich zu beantworten. Die Antwort der Regierung ist dem Kantonsrat
 schriftlich zuzustellen, womit das Geschäft für den Rat erledigt ist.
 § 41
 Petitionen und Beschwerden
-Petitionen und Beschwerden werden erst nach vorgängiger Berichterstattung und Antragstellung durch den Regierungsrat behandelt. Stehen sie dagegen in Zusammenhang mit einem vor dem Rat hängigen Beratungsgegenstand, so werden sie von der betreffenden kantonsrätlichen Kommission begutachtet, oder, sofern keine solche besteht, vom Rat direkt behandelt. Über
+Petitionen und Beschwerden werden erst nach vorgängiger Berichterstattung und Antragstellung durch den Regierungsrat behandelt. Stehen sie dagegen in Zusammenhang mit einem vor dem Rat hängigen Beratungsgegenstand, so werden sie von der betreffenden kantonsrätlichen Kommission
+begutachtet, oder, sofern keine solche besteht, vom Rat direkt behandelt. Über
 die Erledigung der Eingaben ist den Gesuchstellern Bericht zu geben.
 
 1)
@@ -659,7 +665,7 @@ die Erledigung der Eingaben ist den Gesuchstellern Bericht zu geben.
 Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
 
 15
-1. 4. 2005 - 28
+2. A. – 1. 1. 2007 – 0
 
 141.1
 3. Die Beratung
@@ -669,7 +675,8 @@ Der Präsident eröffnet die Sitzung und gibt die Traktandenliste bekannt.
 Der Kantonsrat setzt die Reihenfolge der zu behandelnden Gegenstände endgültig fest.
 § 43
 Eintretensfrage
-Bei jedem Beratungsgegenstand ist zuerst die Eintretensfrage zu behandeln. Wird Eintreten und sofortige Behandlung beschlossen, so folgt die artikelweise Beratung, sofern der Rat nicht beschliesst, die Vorlage abschnittweise oder in ihrer Gesamtheit zu beraten. Nach erfolgtem Eintretensbeschluss können Anträge auf Verschiebung, Rückzug der Vorlage oder Übergang zur Tagesordnung nur noch mit 2⁄3 -Mehrheit der anwesenden Mitglieder
+Bei jedem Beratungsgegenstand ist zuerst die Eintretensfrage zu behandeln. Wird Eintreten und sofortige Behandlung beschlossen, so folgt die
+artikelweise Beratung, sofern der Rat nicht beschliesst, die Vorlage abschnittweise oder in ihrer Gesamtheit zu beraten. Nach erfolgtem Eintretensbeschluss können Anträge auf Verschiebung, Rückzug der Vorlage oder Übergang zur Tagesordnung nur noch mit 2⁄3 -Mehrheit der anwesenden Mitglieder
 beschlossen werden. Der Rat kann jedoch immer mit einfacher Mehrheit die
 Überweisung einzelner Abschnitte oder Artikel an die Kommissionen oder an
 den Regierungsrat zu nochmaliger Prüfung und Berichterstattung beschliessen.
@@ -733,7 +740,7 @@ Sitzung verfügen.
 Fassung gemäss Änderung vom 29. Jan. 2004 (GS 28, 15); in Kraft am 1. Mai 2004.
 
 17
-1. 4. 2005 - 28
+2. A. – 1. 1. 2007 – 0
 
 141.1
 § 491)
@@ -814,7 +821,7 @@ Fassung gemäss Änderung vom 29. März 1990 (GS 23, 499).
 2)
 
 19
-1. 4. 2005 - 28
+2. A. – 1. 1. 2007 – 0
 
 141.1
 3
@@ -899,7 +906,7 @@ Präsident setzt den Wortlaut der Stimmabgabe fest.
 Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
 
 21
-1. 4. 2005 - 28
+2. A. – 1. 1. 2007 – 0
 
 141.1
 2
@@ -980,7 +987,7 @@ Bestätigungswahl
 1
 Das dem Kantonsrate für Wahlen anderer Behörden zustehende Bestätigungsrecht wird in der Form ausgeübt, dass über die Bestätigung mit Stimmzettel durch einfaches Ja oder Nein abgestimmt wird.
 23
-1. 4. 2005 - 28
+2. A. – 1. 1. 2007 – 0
 
 141.1
 2
