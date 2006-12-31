@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.211"
 title: "Reglement über die Arbeitszeit in der kantonalen Verwaltung"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/181988/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/181989/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32189"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Reglement
 über die Arbeitszeit in der kantonalen Verwaltung
 vom 14. November 2001
-
+______________________________________________________________
 Der Staatsrat des Kantons Wallis
 eingesehen das Gesetz vom 11. Mai 1983 betreffend das Dienstverhältnis der
 Beamten und Angestellten des Staates Wallis (Beamtengesetz);
@@ -26,20 +26,20 @@ auf Antrag des Departements für Finanzen, Landwirtschaft und äussere Angelegen
 beschliesst:
 
 1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+Art. 11
 Geltungsbereich
 1
-Das vorliegende Reglement gilt für alle Beamten, Angestellten und Hilfsangestellten der kantonalen Verwaltung, sowie für das Verwaltungspersonal
-der Gerichte, Anstalten und kantonalen Schulen (nachstehend Beamte genannt).
+Das vorliegende Reglement gilt für alle Beamten, Angestellten, Hilfsangestellten und Lernende der kantonalen Verwaltung, sowie für das Verwaltungspersonal der Kantonspolizei, Gerichte, Anstalten und kantonalen Schulen
+(nachstehend Beamte genannt).
 2
 Vorbehalten bleiben Sonderbestimmungen des Staatsrates, welche durch
-spezifische Obliegenheiten in Dienststellen und Anstalten bedingt sind.
+spez ifische Obliegenheiten in Dienststellen und Anstalten bedingt sind.
 Art. 2
 Gleichstellung von Mann und Frau
 Jede Bezeichnung der Person, des Statuts oder der Funktion im vorliegenden
 Reglement gilt in gleicher Weise für Männer und Frauen.
 
-2. Abschnitt: Arbeitszeit und Arbeitszeitmodelle
+2. Abschnitt: Ar beitszeit und Arbeitszeitmodelle
 Art. 3
 Arbeitszeit
 1
@@ -64,7 +64,7 @@ Folgende Arbeitszeitmodelle sind möglich:
 a) Gleitende Arbeitszeit (Standardmodell)
 b) Jahresarbeitszeit
 c) Gruppenarbeitszeit
-Art. 5
+Art. 51
 Grundsätze und Zuständigkeiten
 1
 In Einheiten, in denen es die dienstlichen Verhältnisse gestatten, wird die
@@ -92,26 +92,29 @@ der Gruppenarbeitszeit anzuhören.
 8
 Vorbehalten bleiben für alle Arbeitszeitmodelle die spezifischen Richtlinien
 des Staatsrates.
+9
+Die Dienstchefs sind gehalten, auf Verlangen der Dienststelle für Personal
+und Organisation die Situation der Überzeit, der Gleitzeit und der restlichen
+Ferientage für alle ihre Beamten aufzuzeigen.
 
 3. Abschnitt: Gemeinsame Bestimmungen für alle
 Arbeitszeitmodelle
 Art. 6
 Erfassung der Arbeitszeit
 1
-Die Arbeitszeit wird täglich (einschliesslich nachts, an Wochenenden, Feiertagen oder arbeitsfreien Tagen) durch ein zentrales elektronisches Kontrollsystem
+Die Arbeitszeit wird täglich (einschliesslich nachts, an Wochenenden, Feiert agen oder arbeitsfreien Tagen) durch ein zentrales elektronisches Kontrollsystem
 oder ein anderes, von der Dienststelle für Personal und Organisation anerkanntes System erfasst.
 2
 Die Zeiterfassung durch Dritte ist verboten.
 3
 Erfasst werden muss:
-a) jeder Arbeitsbeginn
+
+172.211
+-3a) jeder Arbeitsbeginn
 b) jedes Arbeitsende
 c) jede Arbeitsunterbrechung (mit Ausnahme der kurzen Arbeitspausen)
 d) jede als Arbeitszeit erfasste Abwesenheit
-
-172.211
--34
-
+4
 Verlässt der Beamte das Dienstgebäude für eine dienstliche Verrichtung, so
 braucht er die Abwesenheit nicht zu erfassen, sofern er vor Arbeitsschluss
 (Mittag oder Abend) an seinen Arbeitsplatz zurückkehrt und in seinem ordentlichen Dienstort verbleibt.
@@ -153,15 +156,17 @@ zählende Pause von je 15 Minuten (inkl. Verschiebungszeit) eingeräumt.
 2
 Diese Arbeitspausen müssen in der Regel in dafür eingerichteten Lokalitäten
 verbracht werden und dürfen nicht in öffentlichen Gaststätten verbracht werden.
+
+172.211
+-41
+
 Art. 10
 Aussendienst
 1
 Bei Aussendienst setzt sich die Arbeitszeit grundsätzlich aus der tatsächlich
-geleisteten Arbeitszeit und der anrechenbaren Reisezeit zusammen;
-
-172.211
--42
-
+geleisteten Arbeitszeit und der anrechenbaren Reisezeit zusammen, höchstens
+jedoch bis zur maximalen täglichen Arbeitszeit (10 Std. 24).
+2
 Als anrechenbare Reisezeit gilt die Fahrzeit zwischen Reiseziel und dem
 normalen Dienstort bzw. dem Wohnort, wenn dieser dem Reiseziel näher
 liegt.
@@ -171,52 +176,112 @@ ersten und letzten Tag anwendbar. Für die übrigen Aussendienst-Tage wird
 für jeden ganzen Arbeitstag 8 Std. 24 angerechnet.
 4
 Es darf jedoch keine Zeit als Überzeit erfasst werden.
-Art. 11
+5
+Die Mittagspause gilt nicht als Arbeitszeit.
+Art. 111
 Ausbildungskurse
 1
 Bei Ausbildungskursen beträgt die anrechenbare Arbeitszeit 8 Std. 24 pro
-Tag und 4 Std. 12 pro halben Tag.
+Tag und 4 Std. 12 pro halben Tag. Im Falle einer Anwesenheit am Arbeitsplatz vor und/oder nach dem Kurs wird die erfasste Arbeitszeit ergänzt durch
+die tatsächliche Zeit des Kurses bis zur maximalen täglichen Arbeitszeit (10
+Std. 24).
 2
 Findet die Ausbildung nicht am üblichen Dienstort statt, so wird die Reise
 zwischen dem Kursort und dem Dienstort bzw. Wohnort, wenn dieser dem
-Kursort näher liegt, zur normalen Arbeitszeit hinzugerechnet; es darf jedoch
-keine Zeit als Überzeit erfasst werden.
+Kursort näher liegt, zur normalen Arbeitszeit hinzugerechnet. Die gesamte
+erfasste Zeit darf jedoch die maximale tägliche Arbeitszeit (10 Std. 24) nicht
+übersteigen.
 3
 Arbeits-, Informations-, Dienststellensitzungen usw., bei denen die effektive
 Dauer anrechenbar ist, gelten nicht als Ausbildungskurse.
 4
 Es darf jedoch keine Zeit als Überzeit erfasst werden.
-Art. 12
+5
+Die Mittagspause gilt nicht als Arbeitszeit.
+Art. 121
 Abwesenheit
 1
 Im Umfang der gesetzlichen Ansprüche gelten folgende Abwesenheiten als
 Arbeitszeit:
-a) Krankheit und Unfall
-b) Mutterschaft
-c) Militär- und Zivilschutzdienst
-d) Ferien, Sonderurlaube und unbezahlte Urlaube
+a) Krankheit und Unfall;
+b) Mutterschaft und Adoption;
+c) Militär- und Zivilschutzdienst;
+d) Ferien, Sonderurlaube und unbezahlte Urlaube;
 e) andere Absenzen auf Vormeinung der Dienststelle für Personal und Organisation.
 2
-Bei Erkrankung oder Unfall während des Arbeitstages wird die durch die
-Zeiterfassung ausgewiesene Zeit auf die reglementarische Arbeitszeit ergänzt.
+Aufgehoben
 3
 Ganze Abwesenheitstage umfassen 8 Std. 24, halbe 4 Std. 12.
 4
 Für jede Abwesenheit ist eine schriftliche Erlaubnis oder Bestätigung des
 Dienstchefs einzuholen.
-Art. 13
+Art. 12bis1 Ärztliches Zeugnis
+1
+Abwesenheiten infolge Krankheit oder Unfall müssen grundsätzlich durch
+ein ärztliches Zeugnis bestätigt werden, und zwar:
+
+172.211
+-5a) für vollamtliche Beamte nach dem dritten aufeinander folgenden Arbeitstag;
+b) für Beamte in Teilzeit nach dem dritten aufeinander folgenden Werktag
+(ohne Samstage und arbeitsfreie Tage).
+2
+Der Dienstchef kann ausnahmsweise ein ärztliches Zeugnis ab dem ersten
+Tag der Abwesenheit einverlangen, sofern er den Beamten vorgängig davon
+in Kenntnis setzte.
+3
+Bei Krankheit oder Unfall während den Ferien muss ein ärztliches Zeugnis
+ab dem ersten Krankheits- oder Unfalltag beigebracht werden, um die Ferientage wieder gutzuschreiben.
+4
+Bei längerer Abwesenheit muss der Beamte monatlich ein neues ärztliches
+Zeugnis vorlegen.
+5
+Ein Gutachten beim Vertrauensarzt kann jederzeit verlangt werden.
+Art. 12ter1 Ärztliche Untersuchungen
+1
+Die ärztlichen Untersuchungen müssen ausserhalb der Arbeitszeit vereinbart
+werden.
+2
+Hingegen ist zwischen 7 und 18 Uhr unabhängig der Dauer der Untersuchung und des Beschäftigungsgrades eine Stunde (inklusiv Reisezeit) pro
+Arbeitstag für die ärztliche Untersuchung gestattet. Bei einem Notfall während des Arbeitstages zählt die tatsächliche Dauer der Abwesenheit als Arbeitszeit bis zur Dauer der normalen Arbeitszeit (8 Std. 24).
+3
+Bei Krankheit oder Unfall während dem Arbeitstag kann die erfasste Arbeitszeit bis zur normalen Arbeitszeit (8 Std. 24) ergänzt werden.
+4
+Bei ärztlichen Untersuchungen ausserhalb des Kantons wird aufgrund einer
+vorgängigen Bewilligung des Dienstchefs die notwendige Zeit für die Untersuchung und die Reise gewährt, höchstens jedoch die Dauer der normalen
+Arbeitszeit (8 Std. 24).
+5
+Häufige Behandlungen bilden Gegenstand einer Vereinbarung mit dem
+Dienstchef in Zusammenarbeit mit der Dienststelle für Personal und Organisation.
+6
+Als ärztliche Untersuchungen gelten einzelne Termine zur Durchführung von
+medizinischen Untersuchungen, Behandlungen oder Pflegeleistungen, welche
+von den Krankenversicherungen übernommen werden, und die durch Ärzte,
+Zahnärzte, Chiropraktiker oder allen anderen Personen ausgeführt werden, die
+Leistungen auf ärztliche Anordnung hin anbieten. Die Blutspende auf Aufgebot wird einer ärztlichen Untersuchung gleichgestellt.
+7
+Die Dienststelle für Personal und Organisation ist die Bezugsinstanz im Bereich der ärztlichen Untersuchungen.
+Art. 131
 Beendigung des Dienstverhältnisses
-Bei der Auflösung des Dienstverhältnisses ist der Beamte verpflichtet, vor
-dem Austrittstag die zu leistenden Arbeitsstunden mit den tatsächlich geleisteten Arbeitsstunden inklusive Ferien und Überzeit auszugleichen. Die Barvergütung von Zeitguthaben ist unzulässig. Eine allfällige Zeitschuld wird mit
-dem Lohn verrechnet.
+1
+Bei der Auflösung des Dienstverhältnisses ist der Beamte verpflichtet, die
+Saldi der Gleitzeit, der Ferien und der Überzeit auszugleichen. Ein Positivsaldo kann nicht bar vergütet werden. Ein Negativsaldo wird vom Lohn in Abzug gebracht. Der Dienstchef bzw. der Departementsvorsteher für die Dienstchefs achtet darauf, dass die Bedingungen es dem Beamten ermögl ichen, die
+
+172.211
+-6Saldi der Gleitzeit, der Ferien und der Überzeit vor seinem Austritt vollumfänglich zu kompensieren.
+2
+Vorbehalten bleiben die Bestimmungen über die Besoldung der Beamten.
+Art. 13bis1 Besondere Ereignisse
+1
+Bei Abwesenheiten infolge von Katastrophen und ausserordentlichen Lagen
+kann der Staatsrat die Grundsätze der Anrechnung der Abwesenheiten aufgrund dieser Ereignisse in einem Entscheid festhalten.
+2
+Für die übrigen Situationen (unterbrochene Verkehrswege, Erdrutsch, Lawinen usw.) legt der Dienstchef in Zusammenarbeit mit der Dienststelle für Personal und Organisation die Modalitäten zur Anrechnung der Abwesenheit fest.
 
 4. Abschnitt: Gleitende Arbeitszeit
 Art. 14
 Verteilung der Arbeitszeit
 Die wöchentliche Arbeitszeit ist von Montag bis Freitag zu leisten.
-
-172.211
--5Art. 15
+Art. 15
 Block- und Gleitzeiten
 1
 Der Arbeitstag setzt sich aus der Blockzeit und der gleitenden Arbeitszeit
@@ -249,7 +314,9 @@ von Überzeit oder den Abbau von Zeitguthaben verlangen.
 8
 Wenn dienstliche Gründe es erfordern, kann der Departementsvorsteher für
 einzelne Dienststellen abweichende Block- und Gleitzeiten bewilligen.
-Art. 16
+
+172.211
+-7Art. 16
 Mittagspause
 1
 Zwischen 11.00 Uhr und 14.00 Uhr ist die Arbeit durch eine obligatorische
@@ -269,9 +336,7 @@ In keinem Fall und selbst während des Monats dürfen das Gleitzeitguthaben
 60 Stunden oder die Gleitzeitschulden 20 Stunden übersteigen.
 3
 Arbeitsstunden, welche das höchstmögliche Gleitzeitguthaben von 60 Stunden übersteigen, verfallen täglich und ohne Entschädigung oder Ausgleich,
-
-172.211
--6sofern sie nicht vom Vorgesetzten nachträglich in Überzeit umgewandelt werden und aufgezeigt wird, dass der Beamte sie aus dienstlichen Gründen nicht
+sofern sie nicht vom Vorgesetzten nachträglich in Überzeit umgewandelt werden und aufgezeigt wird, dass der Beamte sie aus dienstlichen Gründen nicht
 vorgängig kompensieren konnte.
 4
 Gleitzeitschulden von mehr als 20 Stunden dürfen nur mit Bewilligung des
@@ -292,7 +357,7 @@ Abweichungen.
 4
 Sofern es das Arbeitsvolumen erlaubt, kann der Dienstchef vom Beamten
 verlangen, dass er sein Zeitguthaben über Kompensationen oder einer reduzierten Arbeitszeit abbaut.
-Art. 19
+Art. 191
 Überzeit
 1
 Die Arbeitszeit ist dem Arbeitsanfall anzupassen. Überzeit darf nur in Ausnahmefällen geleistet werden.
@@ -300,13 +365,16 @@ Die Arbeitszeit ist dem Arbeitsanfall anzupassen. Überzeit darf nur in Ausnahme
 Als Überzeit gelten
 – die Arbeitsstunden, welche die tägliche Höchstarbeitszeit übersteigen (ausser bei Aussendienst und Ausbildungskursen)
 – die zwischen 19.00 Uhr und 06.00 Uhr geleisteten Arbeitsstunden, soweit
-die während des Tages tatsächlich geleisteten Arbeitsstunden die reglementarische Arbeitszeit übersteigen (ausser bei Aussendienst und Ausbildungskursen)
+die während des Tages tatsächlich geleisteten Arbeitsstunden die reglemen-
+
+172.211
+-8tarische Arbeitszeit übersteigen (ausser bei Aussendienst und Ausbildungskursen)
 – die an Samstagen, Sonntagen, Feiertagen und arbeitsfreien Tagen geleisteten Arbeitsstunden.
 3
 Überzeit wird durch den Dienstchef angeordnet oder nachträglich anerkannt,
 welcher auch die diesbezüglichen Belege visiert.
 4
-Überzeit kann in Form von Tagen, Halbtagen oder einzelnen Stunden kompensiert werden.
+Überzeit muss in Form von Tagen, Halbtagen oder einzelnen Stunden kompensiert werden.
 5
 Bei Kompensation in Form von Tagen oder Halbtagen werden 8 Std. 24 bzw.
 4 Std. 12 vom Saldo der Überzeit in Abzug gebracht. Bei Kompensation durch
@@ -315,15 +383,23 @@ einzelne Stunden wird nur die Zeit abgerechnet, die zur Erreichung der Blockzeit
 Der Beamte kann Überzeit mit Gleitzeitschulden verrechnen.
 7
 Das Zeiterfassungssystem führt eine Kontrolle über die geleistete und kompensierte Überzeit.
-
-172.211
--7Art. 20
-Kompensation der Überzeit von Dienstchefs
+8
+Der Dienstchef achtet in Zusammenarbeit mit der Dienststelle für Personal
+und Organisation darauf, dass die Überzeit kompensiert wird. Überzeit, welche 100 Stunden übersteigt, wird ohne Entschädigung und Umbuchung jährlich am 31. Dezember gestrichen.
+Art. 201
+Spezifische Regelungen für Dienstchefs
 1
+Die Dienstchefs verwalten Ihre Arbeitszeit selbständig.
+2
+Sie kommen in den Genuss der gleitenden Arbeitszeit ist für sie anwendbar
+und unterstehen keinem Kontrolldispositiv.
+3
+Die Arbeitsstunden der Dienstchefs, welche die die Referenzarbeitszeit übersteigen, geben keinen Anspruch auf jegliche finanzielle Entschädigung.
+4
 Zur Kompensation von allfälliger Überzeit von Dienstchefs, die dem Kontrolldispositiv nicht unterstellt sind, kann ihnen der Departementsvorsteher auf
 ihr hinreichend begründetes Gesuch hin bis zu fünf zusätzliche Ferientage pro
 Kalenderjahr gewähren.
-2
+5
 In diesem Fall übermittelt der Departementsvorsteher das genehmigte Gesuch zur Erfassung an die Dienststelle für Personal und Organisation.
 Art. 21
 Teilzeitbeschäftigte
@@ -340,6 +416,9 @@ Für Teilzeitbeschäftigte wird die Anzahl der zulässigen Kompensationen
 gemäss Art. 18 Abs. 3 im Verhältnis ihres Beschäftigungsgrades berechnet.
 4
 Für Teilzeitbeschäftigte gilt dieselbe Blockzeit wie für Vollzeitbeschäftigte.
+
+172.211
+-9-
 
 5. Abschnitt: Jahresarbeitszeit
 Art. 22
@@ -368,15 +447,13 @@ um 19 Uhr, wobei der Arbeitstag 10 Std. 24 nicht übersteigen darf.
 2
 Im Rahmen dieses Arbeitsplanes und unter Vorbehalt des guten Arbeitsablaufs kann der Beamte jeden Tag den Beginn und das Ende seiner Arbeit
 selbst festlegen.
-
-172.211
--83
-
-Die vor 06.00 Uhr und nach 19.00 Uhr geleistete Arbeitszeit, sowie jene, die
-10 Std. 24 übersteigt, oder an Sonntagen, Feiertagen und arbeitsfreien Tagen
-geleistet wird, wird vom System erfasst, jedoch nicht verbucht; sie kann nur
-dann als Arbeitszeit oder als Überzeit berücksichtigt werden, wenn sie vom
-Dienstchef angeordnet oder nachträglich anerkannt wird. Dieser hat eine unterzeichnete Bestätigung auszustellen.
+3
+Die vor 6 Uhr und nach 19 Uhr geleistete Arbeitszeit, sowie jene, die 10 Std.
+24 übersteigt, oder an Sonntagen, Feiertagen und arbeitsfreien Tagen geleistet
+wird, wird vom System erfasst, jedoch nicht verbucht; sie kann nur dann als
+Arbeitszeit oder als Überzeit berücksichtigt werden, wenn sie vom Dienstchef
+angeordnet oder nachträglich anerkannt wird. Dieser hat eine unterzeichnete
+Bestätigung auszustellen.
 4
 Sofern es der Arbeitsanfall oder die Bedürfnisse der Dienststelle erfordern,
 kann der Dienstchef die Leistung der täglichen reglementarischen Arbeitszeit,
@@ -396,7 +473,9 @@ Art. 26
 Arbeitszeitübertragung
 1
 Die Differenz zwischen den täglich zu leistenden und den tatsächlich geleisteten Arbeitsstunden kann ein ständiges Zeitguthaben (positiver Saldo) oder
-eine ständige Zeitschuld (negativer Saldo) aufweisen.
+
+172.211
+- 10 eine ständige Zeitschuld (negativer Saldo) aufweisen.
 2
 Am 31. Dezember jeden Jahres dürfen das Gleitzeitguthaben 60 Stunden
 oder die Gleitzeitschulden 20 Stunden nicht übersteigen.
@@ -422,15 +501,12 @@ Stunden kompensiert werden.
 2
 Im Falle von Kompensation wird die fehlende Arbeitszeit zwischen der tatsächlichen Arbeitszeit und der reglementarischen täglichen Arbeitszeit vom
 Guthaben in Abzug gebracht.
-
-172.211
--93
-
+3
 Sofern es das Arbeitsvolumen erlaubt sowie im Rahmen der jährlichen oder
 regelmässigen Arbeitsplanung, kann der Dienstchef vom Beamten verlangen,
 dass er sein Zeitguthaben über ein- oder mehrtägige Kompensationen oder
 über eine reduzierte Arbeitszeit abbaut.
-Art. 28
+Art. 281
 Überzeit
 1
 Die Arbeitszeit ist in Berücksichtigung der Jahresplanung dem Arbeitsanfall
@@ -445,17 +521,22 @@ die während des Tages tatsächlich geleisteten Arbeitsstunden die reglementaris
 Überzeit wird durch den Dienstchef angeordnet oder nachträglich anerkannt,
 welcher auch die diesbezüglichen Belege visiert.
 4
-Überzeit kann in Form von Tagen, Halbtagen oder einzelnen Stunden kompensiert werden.
+Überzeit muss in Form von Tagen, Halbtagen oder einzelnen Stunden kompensiert werden.
 5
 Bei Kompensation in Form von Tagen oder Halbtagen werden 8 Std. 24 bzw.
 4 Std. 12 vom Saldo der Überzeit in Abzug gebracht. Bei Kompensation durch
-einzelne Stunden wird nur die Zeit abgerechnet, die zur Erreichung der Blockzeit
+
+172.211
+- 11 einzelne Stunden wird nur die Zeit abgerechnet , die zur Erreichung der Blockzeit
 notwendig ist.
 6
 Der Beamte kann Überzeit mit einem negativen Saldo der Jahresarbeitszeit
 verrechnen.
 7
 Das Zeiterfassungssystem führt eine Kontrolle über die geleistete und kompensierte Überzeit.
+8
+Der Dienstchef achtet in Zusammenarbeit mit der Dienststelle für Personal
+und Organisation darauf, dass die Überzeit kompensiert wird. Überzeit, welche 100 Stunden übersteigt, wird ohne Entschädigung und Umbuchung jährlich am 31. Dezember gestrichen.
 Art. 29
 Teilzeitbeschäftigte
 1
@@ -471,10 +552,7 @@ Art. 30
 1
 Die Gruppenarbeitszeit ist für Gruppen mit spezifischen Bedürfnissen bestimmt, die nicht unter die Bestimmungen der gleitenden Arbeitszeit oder der
 Jahresarbeitszeit fallen.
-
-172.211
-- 10 2
-
+2
 Jede Gruppenarbeitszeit wird aufgrund der Bedürfnisse und Möglichkeiten
 der betroffenen Gruppe in einer Vereinbarung festgelegt.
 3
@@ -490,7 +568,9 @@ Sanktionen
 Der Beamte, der die Bestimmungen dieses Reglements missachtet, unterliegt
 den disziplinarischen Massnahmen im Sinne von Art. 16 des Beamtengesetzes
 vom 11. Mai 1983.
-Art. 32
+
+172.211
+- 12 Art. 32
 Aufhebung bisherigen Rechts und Inkrafttreten
 1
 Mit dem Inkrafttreten des vorliegenden Reglements werden alle diesem widersprechenden Bestimmungen aufgehoben, insbesondere
@@ -503,3 +583,21 @@ Das vorliegende Reglement tritt am 1. Januar 2002 in Kraft.
 So beschlossen im Staatsrat zu Sitten, am 14. November 2001.
 Der Präsident des Staatsrates: Wilhelm Schnyder
 Der Staatskanzler: Henri v. Roten
+Titel und Änderungen
+R über die Arbeitszeit in der kantonalen Verwaltung vom 14. November 2001
+1
+Änderung vom 24. Januar 2007; n.: Art. 12bis,
+12ter, 13bis; n.W.: Art. 1, 5, 10-13, 19, 20, 28
+a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+
+Publikation
+
+In Kraft
+
+GS/VS 2001, 258
+
+1.1.2002
+
+Abl. Nr. 6/2007
+
+1.1.2007
