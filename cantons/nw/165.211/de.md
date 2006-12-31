@@ -3,76 +3,59 @@ jurisdiction: "NW"
 number: "165.211"
 title: "Landratsbeschluss über die Teuerungszulage an Rentenbezügerinnen und Rentenbezüger der kantonalen Pensionskasse"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/67462/de"
+version: "2007-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/165.211/versions/593/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13149"
-format: "pdf"
+format: "lexwork"
 ---
 
-165.211 Landratsbeschluss über die Teuerungszulage an Rentenbezügerinnen und
-Rentenbezüger der kantonalen Pensionskasse
-vom 17. Dezember 2003 1
+165.211
+
+Landratsbeschluss<br>über die Teuerungszulage an Rentenbezügerinnen und Rentenbezüger der kantonalen Pensionskasse
+
+vom 25.10.2006 (Stand 01.01.2007)
+
 Der Landrat von Nidwalden,
-in Ausführung von Art. 16 Abs. 1 des Gesetzes über die kantonale Pensionskasse (Pensionskassengesetz) 2 sowie von
-§ 85 der Pensionskassenverordnung 3 ,
+
+in Ausführung von Art. 16 Abs. 1 des Gesetzes vom 24. April 1988 über die kantonale Pensionskasse (Pensionskassengesetz)[^1] sowie von § 85 der Vollziehungsverordnung vom 25. Oktober 1995 zum Gesetz über die kantonale Pensionskasse (Pensionskassenverordnung)[^2],
+
 beschliesst:
-1.
-Die Teuerungszulage an Rentenbezügerinnen und Rentenbezüger der kantonalen Pensionskasse beträgt:
-bei Beginn des Rentenbezuges in
-den Jahren
-1953-1960
 
-Fr. 9'900.–
+###### Ziff. 1
 
-1961-1964
+<sup>1</sup> Die Teuerungszulage an Rentenbezügerinnen und Rentenbezüger der kantonalen Pensionskasse beträgt bei Beginn des Rentenbezuges in den Jahren:
 
-Fr. 9'300.–
+- 1. 1965–1969:
+- 2. 1970–1973:
+- 3. 1974–1978:
+- 4. 1979–1981:
+- 5. 1982–1986:
+- 6. 1987–1989:
 
-1965-1969
+###### Ziff. 2
 
-Fr. 8'700.–
+<sup>1</sup> Für die Teuerungszulagen gemäss Ziff. 1 hat die ehemalige Arbeitgeberin oder der ehemalige Arbeitgeber der Rentenbezügerin beziehungsweise des Rentenbezügers aufzukommen.
 
-1970-1973
+###### Ziff. 3
 
-Fr. 6'900.–
+<sup>1</sup> Dieser Beschluss tritt auf den 1. Januar 2007 in Kraft.
 
-1974-1978
+<sup>2</sup> Der Landratsbeschluss vom 17. Dezember 2003 über die Teuerungszulage an Rentenbezügerinnen und Rentenbezüger der kantonalen Pensionskasse[^3] wird aufgehoben.
 
-Fr. 5'700.–
+A 2006, 1788
 
-1979-1981
+# Änderungstabelle - Nach Beschluss
 
-Fr. 5'100.–
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 25.10.2006 | 01.01.2007 | Erlass | Erstfassung | A 2006, 1788 |
 
-1982-1986
+# Änderungstabelle - Nach Artikel
 
-Fr. 4'500.–
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.10.2006 | 01.01.2007 | Erstfassung | A 2006, 1788 |
 
-1987-1989
-
-Fr. 3'900.–
-
-2.
-Für die Teuerungszulagen gemäss Ziff. 1 hat die ehemalige Arbeitgeberin oder der ehemalige Arbeitgeber der
-Rentenbezügerin beziehungsweise des Rentenbezügers aufzukommen.
-3.
-1 Dieser Beschluss tritt auf den 1. Januar 2004 in Kraft.
-2 Der Landratsbeschluss vom 20. Dezember 2000 betreffend die Teuerungszulage an Rentenbezüger der
-Pensionskasse des Kantons Nidwalden 4 wird aufgehoben.
-
-Endnoten
-1
-
-A 2003, 1872
-
-2
-
-NG 165.2
-
-3
-
-NG 165.21
-
-4
-
-A 2000, 1805
+[^1]: NG 165.2
+[^2]: NG 165.21
+[^3]: A 2003, 1872
