@@ -3,33 +3,37 @@ jurisdiction: "AR"
 number: "811.1"
 title: "Gesetz über das Gesundheitswesen"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/187048/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/187050/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2536"
 format: "pdf"
 ---
 
-443
+949
 
 Ausserrhodische Gesetzessammlung
 
 811.1
 
+Ausserrhodische Gesetzessammlung
+
 Gesetz
 über das Gesundheitswesen
-Änderung vom 25. April 19931)
-Die Landsgemeinde des Kantons Appenzell A.Rh.
+(Gesundheitsgesetz)
+Änderung vom 26. Juni 20061)
+Der Kantonsrat von Appenzell Ausserrhoden
 beschliesst:
-
 I.
-Das Gesetz vom 25. April 1965 über das Gesundheitswesen wird wie folgt
-geändert:
-Art. 18 Abs. 3, aufgehoben
+Das Gesetz vom 25. April 1965 über das Gesundheitswesen wird wie folgt geändert:
+Art. 34
+Wer dieses Gesetz oder die gestützt darauf erlassenen Verordnungen, Reglemente oder Verfügungen übertritt oder bei der Übertretung mitwirkt, wird,
+soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bis
+zu Fr. 40 000.– bestraft.
 
 II.
-Die Änderung tritt am 1. Januar 1995 in Kraft.
+Diese Änderung tritt am 1. Januar 2007 in Kraft.
 
-————————————
 1)
 
-Änderung gemäss Art. 16 Ziffer 12 des Gesetzes vom 25. April 1993 über die Verwaltungsgerichtsbarkeit (bGS 143.6)
+Änderung aufgrund von Art. 31 lit. k des Gesetzes über das kantonale Strafrecht
+(bGS 311)
