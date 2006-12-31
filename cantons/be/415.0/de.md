@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "415.0"
 title: "Kirchensteuergesetz"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/117849/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/117857/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21424"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 
 Kirchensteuergesetz (KStG)
 Der Grosse Rat des Kantons Bern,
-in Ausführung der Artikel 125 Absatz 3 der Kantonsverfassung vom 6. Juni 1993 [BSG 101.1] ,
+in Ausführung der Artikel 125 Absatz 3 der Kantonsverfassung vom 6. Juni 1993 [BSG 101.1],
 auf Antrag des Regierungsrates,
 beschliesst:
 I. Steuerhoheit
@@ -34,10 +34,12 @@ Natürliche Personen
 1. im Allgemeinen
 Der Kirchensteuerpflicht unterliegen die natürlichen Personen, die
 a
-b
 
 im Gebiet einer Kirchgemeinde nach Massgabe des Steuergesetzes ihren steuerrechtlichen
 Wohnsitz oder Aufenthalt haben oder wirtschaftlich zugehörig sind und
+
+b
+
 am Ende des Steuerjahres, beim Ende der Steuerpflicht im Kanton Bern oder beim Ende der
 Kirchensteuerpflicht einer bernischen Landeskirche oder einer ihr entsprechenden Konfession
 oder kirchlichen Namensbezeichnung angehören.
@@ -54,18 +56,19 @@ Art. 4
 3. Steuernachfolge
 Beim Tod einer steuerpflichtigen Person treten ihre Erben ohne Rücksicht auf ihre eigene
 Konfessionszugehörigkeit für die bis zum Tod geschuldete Kirchensteuer in die Steuerpflicht ein.
-Art. 5
-4. Ehegatten
-1 Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, sind für die Steuern auf Einkommen
+Art. 5 [Fassung vom 8. 9. 2005]
+Ehegatten, eingetragene Partnerschaft
+1 Personen, die in rechtlich und tatsächlich ungetrennter Ehe oder eingetragener Partnerschaft leben, sind
 
-und Vermögen gemeinsam steuerpflichtig.
-2 Gehören gemeinsam steuerpflichtige Ehegatten verschiedenen Landeskirchen an oder ist nur ein
+für die Steuern auf Einkommen und Vermögen gemeinsam steuerpflichtig.
+2 Gehören gemeinsam steuerpflichtige Ehegatten, eingetragene Partnerinnen oder eingetragene Partner
 
-Ehegatte Mitglied einer Landeskirche, so berechnet sich der Steueranteil der anspruchsberechtigten
-Kirchgemeinde auf der Hälfte der gemeinsam veranlagten einfachen Steuer.
+verschiedenen Landeskirchen an oder ist nur ein Ehegatte beziehungsweise eine eingetragene Partnerin
+oder ein eingetragener Partner Mitglied einer Landeskirche, so berechnet sich der Steueranteil der
+anspruchsberechtigten Kirchgemeinde auf der Hälfte der gemeinsam veranlagten einfachen Steuer.
+
 Art. 6
 5. Ausnahmen
-
 Von der Kirchensteuer befreit sind die nach Artikel 17 des Steuergesetzes [BSG 661.11] steuerbefreiten
 Personen. [Fassung vom 21. 5. 2000]
 Art. 7
@@ -119,6 +122,7 @@ betroffenen Kirchgemeinden erhoben.
 IV. Verfahren
 Art. 13
 Registerführung
+
 1 Die Einwohnergemeinden und die gemischten Gemeinden führen die Kirchensteuerregister.
 2 Die Steuerregisterführer und Steuerregisterführerinnen der Einwohnergemeinden und der gemischten
 
@@ -170,9 +174,9 @@ Vorschriften des Steuergesetzes [Fassung vom 21. 5. 2000] .
 
 Art. 18
 Zuständigkeit
-1 Der Bezug der Kirchensteuer obliegt der für die Kantonssteuer zuständigen Behörde. [Fassung vom 21. 5.
+1 Der Bezug der Kirchensteuer obliegt der für die Kantonssteuer zuständigen Behörde. [Fassung vom 21.
 
-2000]
+5. 2000]
 2 Die Bezugsbehörde erhält für den Bezug und die Überweisung der Kirchensteuer eine Provision von
 
 zwei Prozent der abgerechneten Steuern.
@@ -185,7 +189,6 @@ anspruchsberechtigt sind, aufgeteilt.
 
 oder Ansprechergemeinde im Verhältnis zur Zahl der Konfessionsangehörigen der anspruchsberechtigten
 Kirchgemeinden.
-
 3 Für die Ermittlung der Konfessionsangehörigkeit sind die letzten gültig erklärten Ergebnisse einer
 
 eidgenössischen Volkszählung massgebend.
@@ -208,7 +211,7 @@ Art. 22
 Erbenhaftung
 Die Erben haften für die vom Erblasser geschuldeten Kirchensteuern im gleichen Umfang wie für dessen
 Staatssteuern, mit Einschluss der Nach- und Strafsteuern (Art. 181 Abs. 3 StG [Aufgehoben durch
-Steuergesetz vom 21. 5. 2000; BSG 661.11] ).
+Steuergesetz vom 21. 5. 2000; BSG 661.11]).
 VI. Quellensteuer
 Art. 23
 Ausländische Arbeitnehmerinnen und Arbeitnehmer
@@ -235,7 +238,11 @@ Im Namen des Grossen Rates
 Der Präsident: Bieri
 Der Vizestaatsschreiber: Krähenbühl
 Anhang
-16. 3. 1994 G BAG 94–80, in Kraft am 1. 1. 1995
 
-Änderung
-21. 5. 2000 G Steuergesetz, BAG 00–124 (Art. 290), in Kraft am 1. 1. 2001
+16.3.1994 G
+BAG 94–80, in Kraft am 1. 1. 1995
+Änderungen
+21.5.2000 G
+Steuergesetz, BAG 00–124 (Art. 290), in Kraft am 1. 1. 2001
+8.9.2005 G
+BAG 06–39, in Kraft am 1. 1. 2007
