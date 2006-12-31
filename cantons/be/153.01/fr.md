@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.01"
 title: "Personalgesetz"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/126175/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/126194/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22583"
 format: "pdf"
 ---
@@ -577,7 +577,7 @@ Détermination de la faute en matière de prévoyance
 1 Si l’autorité de nomination résilie les rapports de travail, elle détermine si le licenciement est fautif ou
 
 non au sens des conditions fixées pour bénéficier de prestations de prévoyance spéciales ou de
-l’indemnité de dépArt. Cette détermination lie l’institution de prévoyance, sous réserve de la décision de
+l’indemnité de départ. Cette détermination lie l’institution de prévoyance, sous réserve de la décision de
 l’instance juridictionnelle compétente en vertu de la loi fédérale sur la prévoyance professionnelle
 vieillesse, survivants et invalidité (LPP).
 2 La détermination de la faute incombe à la Direction concernée ou la Chancellerie d’Etat d’entente avec
@@ -652,12 +652,12 @@ fonction en lui indiquant les motifs de son intention. Pour que la nonreconducti
 valable, elle doit avoir été annoncée à la personne concernée en respectant le délai de préavis.
 Art. 40
 Démission pendant la période de fonction
-Les membres d’autorité à titre principal et les ecclésiastiques qui désirent démissionner pendant la période
+Les membres d’autorité à titre principal et les ecclésiastiques qui désirent démissionner pendant la
 
-de fonction font parvenir leur démission à l’autorité de surveillance moyennant un préavis d’au moins trois
-mois. Il incombe à l’autorité de surveillance de l’accepter ou de la refuser; elle doit l’accepter à moins que
-des motifs impératifs d’intérêt public ne s’y opposent. La démission ne peut intervenir que pour la fin d’un
-mois.
+période de fonction font parvenir leur démission à l’autorité de surveillance moyennant un préavis d’au
+moins trois mois. Il incombe à l’autorité de surveillance de l’accepter ou de la refuser; elle doit l’accepter à
+moins que des motifs impératifs d’intérêt public ne s’y opposent. La démission ne peut intervenir que pour
+la fin d’un mois.
 Art. 41
 Révocation de membres d’autorité
 1 La résiliation des rapports de travail en cours de période de fonction est prononcée par jugement du
@@ -711,7 +711,7 @@ La Direction de la justice, des affaires communales et des affaires ecclésiasti
 d’ecclésiastiques par voie de décision, sur proposition du conseil de paroisse compétent ou de l’autorité
 ecclésiastique supérieure.
 Art. 43
-Conséquences d’une révocation, d’une nonréélection ou d’une nonreconduction de la nomination non
+Conséquences d’une révocation, d’une non-réélection ou d’une non-reconduction de la nomination non
 fautive
 1 En cas de révocation, de non-réélection ou de non-reconduction de la nomination non fautive, les
 
@@ -734,7 +734,7 @@ vertu de l’article 36.
 Art. 45
 Liberté d’établissement
 1 Les agents et les agentes peuvent choisir librement leur lieu de domicile.
-2 Lorsque des intérêts publics prépondérants l’exigent, le Conseilexécutif peut, par voie d’ordonnance,
+2 Lorsque des intérêts publics prépondérants l’exigent, le Conseil-exécutif peut, par voie d’ordonnance,
 
 instituer une obligation de résidence pour certaines catégories professionnelles.
 3 Lorsque la fonction l’exige, les agents et les agentes peuvent être contraints par l’autorité de nomination
@@ -820,12 +820,12 @@ faute de leur part, l’indemnisation peut être réduite.
 3.2 Devoirs
 Art. 55
 Principe
-Les agents et les agentes sont tenus de servir l’intérêt de leur employeur et d’accomplir leurs tâches vis-àvis de la population et de leur employeur de manière conforme au droit, consciencieuse, économique et en
-faisant preuve d’initiative.
+Les agents et les agentes sont tenus de servir l’intérêt de leur employeur et d’accomplir leurs tâches visà-vis de la population et de leur employeur de manière conforme au droit, consciencieuse, économique et
+en faisant preuve d’initiative.
 Art. 56
 Participation à la formation
-Le Conseil-exécutif règle, par voie d’ordonnance, l’éventualité et les modalités d’une obligation des agents
-et des agentes de collaborer à la formation d’apprentis et d’apprenties ainsi que de stagiaires.
+Le Conseil-exécutif règle, par voie d’ordonnance, l’éventualité et les modalités d’une obligation des
+agents et des agentes de collaborer à la formation d’apprentis et d’apprenties ainsi que de stagiaires.
 Art. 57
 Horaire de travail et formes de travail
 Le Conseil-exécutif fixe l’horaire de travail et les formes de travail par voie d’ordonnance. Il est en
@@ -862,8 +862,9 @@ s’il ou elle a participé à l’élaboration d’une décision précédente;
 c
 
 s’il ou elle est parente ou alliée d’une partie en ligne directe, ou jusqu’au troisième degré en ligne
-collatérale, ou s’il ou elle lui est unie par mariage ou adoption, la dissolution du mariage ne
-supprimant pas le motif de récusation;
+collatérale, s’il ou elle lui est unie par mariage, partenariat enregistré ou adoption ou s’il ou elle
+mène de fait une vie de couple avec elle. La dissolution du mariage ou du partenariat enregistré
+ne supprime pas le motif de récusation; [Teneur du 8. 9. 2005]
 
 d
 
@@ -1149,8 +1150,9 @@ ont droit à la totalité de l’allocation pour enfant si leurs degrés d’occ
 cent.
 3 Lorsqu’ils travaillent au moins à 25 pour cent, les agents et les agentes qui élèvent seuls leur enfant et
 
-ceux dont le conjoint n’exerce pas d’activité lucrative et touche une rente en vertu de la loi fédérale du 19
-juin 1959 sur l’assurance-invalidité (LAI) [ RS 831.20] , ont droit à la totalité de l’allocation pour enfant.
+ceux dont le conjoint ou le partenaire enregistré n’exerce pas d’activité lucrative et touche une rente en
+vertu de la loi fédérale du 19 juin 1959 sur l’assuranceinvalidité (LAI) [RS 831.20], ont droit à la totalité de
+l’allocation pour enfant. [Teneur du 8. 9. 2005]
 4 Les allocations pour enfant sont adaptées au renchérissement en vertu des dispositions de la loi du 5
 
 mars 1961 sur les allocations pour enfants aux personnes salariées (LAE) [ RSB 832.71] .
@@ -1186,7 +1188,6 @@ enfants jusqu’à l’âge de douze ans.
 2 Si le père et la mère perçoivent tous les deux l’allocation d’entretien prévue par la présente loi ou des
 
 allocations analogues versées par d’autres employeurs, le montant total qu’ils perçoivent à eux deux ne
-
 peut être supérieur au montant maximal de l’alinéa 1.
 3 Les agents et les agentes travaillant à temps partiel ont droit à l’allocation d’entretien
 
@@ -1369,7 +1370,7 @@ personnes ou des organisations extérieures à l’administration est exercée c
 de la LPJA.
 2 Une action contre le canton n’est recevable que si ses auteurs se sont auparavant adressés sans
 
-succès au Conseil-exécutif ou si celuici n’a pas donné de réponse dans les 90 jours suivant le dépôt de la
+succès au Conseil-exécutif ou si celui-ci n’a pas donné de réponse dans les 90 jours suivant le dépôt de la
 demande.
 3 Le dépôt de cette demande auprès du Conseil-exécutif interrompt la prescription.
 
@@ -1714,3 +1715,7 @@ Traitement de base
 Appendice
 16.9.2004 L
 ROB 05–45; en vigueur dès le 1. 7. 2005
+Modification
+8.9.2005 L
+ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
+personnes du même sexe; en vigueur dès le 1. 1. 2007
