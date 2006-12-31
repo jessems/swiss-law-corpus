@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.130"
 title: "Dekret über die Löhne des kantonalen Personals"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/3006/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/3008/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/954"
 format: "pdf"
 ---
@@ -369,14 +369,17 @@ Beim Tod einer Mitarbeiterin oder eines Mitarbeiters wird an Hinter- Leistungen 
 bliebene, welche die verstorbene Person regelmässig unterstützte, der Todesfall
 Lohn bis zum Ende des 6. Monats, der dem Sterbemonat folgt, weiter ausgerichtet.
 2
-Anspruch auf Lohnfortzahlung hat in erster Linie die überlebende Ehepartnerin bzw. der überlebende Ehepartner, in zweiter Linie richtet sich
-die Anspruchsberechtigung der übrigen regelmässig unterstützten Hinterbliebenen nach den entsprechenden Bestimmungen der Personalvor7
+Anspruch auf Lohnfortzahlung hat in erster Linie die überlebende Ehepartnerin oder der überlebende Ehepartner bzw. die überlebende eingetragene Partnerin oder der überlebende eingetragene Partner, in zweiter
+Linie richtet sich die Anspruchsberechtigung der übrigen regelmässig
+7
 
 165.130
 
 Lohndekret
 
-sorgeeinrichtung, bei der die verstorbene Person vor ihrem Ableben versichert war.
+unterstützten Hinterbliebenen nach den entsprechenden Bestimmungen
+der Personalvorsorgeeinrichtung, bei der die verstorbene Person vor ihrem
+Ableben versichert war. 1)
 
 VI. Besondere Personalgruppen
 
@@ -393,7 +396,7 @@ Leistungsanteils ein fester Grundlohn ausbezahlt:
 a) die vom Volk oder vom Grossen Rat gewählten Richterinnen und
 Richter;
 b) Chefärztinnen und Chefärzte sowie Leitende Ärztinnen und Ärzte;
-c) 1)
+c) 2)
 d) Personen mit einem fest vereinbarten Beschäftigungsgrad von weniger als 20 % der Jahresarbeitszeit;
 e) weitere in Anhang II aufgeführte Personalgruppen, bei denen auf
 Grund der besonderen Natur der Arbeitsverhältnisse oder der Tätigkeitsbereiche eine Leistungsbeurteilung nicht sinnvoll ist.
@@ -417,8 +420,11 @@ Rates zur Kenntnis zu bringen. Beträgt die Abweichung mehr als 10 %
 des nach dem Dekret möglichen Maximallohnes, so ist vorgängig ihre
 Stellungnahme einzuholen.
 
-1) Aufgehoben durch Dekret vom 20. März 2001, in Kraft seit 1. April 2001 (AGS
+1) Fassung gemäss Ziffer 3 des Dekrets über die Anpassungen der kantonalen
 
+Dekrete an das Partnerschaftsgesetz vom 14. November 2006, in Kraft seit 1.
+Januar 2007 (AGS 2006 S. 248).
+2) Aufgehoben durch Dekret vom 20. März 2001, in Kraft seit 1. April 2001 (AGS
 2001 S. 77).
 
 8
