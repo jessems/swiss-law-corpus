@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Legge federale del 16 dicembre 1994 sugli acquisti pubblici (LAPub)"
 short: "LAPub"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli acquisti pubblici
 
 172.056.1
 
-del 16 dicembre 1994 (Stato 27 dicembre 2005)
+del 16 dicembre 1994 (Stato 27 dicembre 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 85 numero 1 della Costituzione federale1;
@@ -160,8 +160,7 @@ Stati Parte all’Accordo GATT, sempre che questi Stati garantiscano la reciproc
 b.
 
 altri Stati, sempre che la Svizzera abbia contratto con tali Stati impegni in
-questo ambito o il Consiglio federale abbia constatato che gli offerenti
-svizzeri vi beneficiano di parità di trattamento.
+questo ambito o il Consiglio federale abbia constatato che gli offerenti svizzeri vi beneficiano di parità di trattamento.
 
 Art. 5
 
@@ -222,9 +221,12 @@ Posta svizzera appaltano in esecuzione delle loro attività di trasporto passegg
 
 Nuovo testo giusta il n. 3 dell’all. alla L sull’organizzazione delle poste del
 30 apr. 1997, in vigore dal 1° gen. 1998 (RS 783.1).
-Per l’anno 2006 questi valori soglia ammontano rispettivamente a 248 950 fr. per
-forniture e servizi, 9,575 milioni e 766 000 fr. per le opere edili (art. 1 dell’O del DFE del
-30 nov. 2005 – RS 172.056.12).
+Per l’anno 2007 questi valori soglia ammontano rispettivamente a 248 950 franchi per
+forniture, a 248 950 franchi per prestazioni di servizi, a 9,575 milioni di franchi per opere
+edili ed a 766 000 franchi per forniture e servizi su incarico di un committente o per
+commesse che i servizi automobilistici della Posta Svizzera appaltano per esercitare in
+Svizzera la loro attività nel settore del trasporto passeggeri (art. 1 dell’O del DFE del
+30 nov. 2006 – RS 172.056.12).
 
 3
 
@@ -243,14 +245,9 @@ Valore della commessa
 1 Una commessa non può essere suddivisa con l’intento di eludere l’applicazione
 
 della presente legge.
-2 Se,
+2 Se, per la realizzazione di un’opera edile, il committente aggiudica diverse com-
 
-per la realizzazione di un’opera edile, il committente aggiudica diverse
-commesse edili, è determinante il loro valore complessivo. Il Consiglio federale
-stabilisce l’ammontare delle singole commesse edili che in ogni caso sottostanno
-alla presente legge, nonché la loro parte percentuale nel valore globale (clausola
-bagattellare).
-
+messe edili, è determinante il loro valore complessivo. Il Consiglio federale stabilisce l’ammontare delle singole commesse edili che in ogni caso sottostanno alla presente legge, nonché la loro parte percentuale nel valore globale (clausola bagattellare).
 3 Se il committente aggiudica diverse commesse di forniture o di servizi, simili fra di
 loro, o suddivide una commessa di forniture o di servizi in diverse commesse singole
 (lotti), simili fra di loro, il valore della commessa è calcolato in base:
@@ -290,21 +287,16 @@ tra gli offerenti svizzeri ed esteri;
 b.
 
 il committente aggiudica la commessa per prestazioni in Svizzera solo ad
-offerenti che garantiscono il rispetto delle disposizioni in materia di
-protezione del lavoro e delle condizioni di lavoro della manodopera. Sono
-determinanti le disposizioni vigenti nel luogo della prestazione;
+offerenti che garantiscono il rispetto delle disposizioni in materia di protezione del lavoro e delle condizioni di lavoro della manodopera. Sono determinanti le disposizioni vigenti nel luogo della prestazione;
 
 c.
 
 il committente aggiudica la commessa solo ad offerenti che garantiscono la
-parità tra uomo e donna, in ambito salariale, ai lavoratori che forniscono
-prestazioni in Svizzera;
+parità tra uomo e donna, in ambito salariale, ai lavoratori che forniscono prestazioni in Svizzera;
 
 d.
 
-il committente tutela la natura confidenziale di tutti i dati comunicatigli
-dall’offerente. Sono salve le comunicazioni che saranno pubblicate dopo
-l’aggiudicazione e le informazioni previste dall’articolo 23 capoversi 2 e 3.
+il committente tutela la natura confidenziale di tutti i dati comunicatigli dall’offerente. Sono salve le comunicazioni che saranno pubblicate dopo l’aggiudicazione e le informazioni previste dall’articolo 23 capoversi 2 e 3.
 
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 
@@ -381,8 +373,8 @@ nazionali che traspongono norme internazionali.
 
 8
 
-Termine rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974
-1051].
+Termine rettificato dalla Commissione di redazione dell’AF [art. 33 LRC –
+RU 1974 1051].
 
 5
 
@@ -460,8 +452,7 @@ Requisiti formali
 
 1 Gli offerenti devono presentare le loro domande di partecipazione e la loro offerta
 
-per scritto, in modo completo e tempestivo. Domande di partecipazione alla
-procedura possono anche essere inoltrate per telegramma, telex o telefax.
+per scritto, in modo completo e tempestivo. Domande di partecipazione alla procedura possono anche essere inoltrate per telegramma, telex o telefax.
 2 Il Consiglio federale può prevedere eccezioni.
 3 Il committente esclude dalla procedura ulteriore le offerte e le domande di parteci-
 
@@ -498,22 +489,25 @@ dine d’importanza.
 3 Trattandosi di beni ampiamente standardizzati, l’aggiudicazione dell’appalto può
 
 avvenire anche tenendo conto unicamente del criterio del minor prezzo.
-Art. 22
+Art. 2210
 
 Conclusione del contratto
 
 1 Il contratto con l’offerente può essere concluso dopo l’aggiudicazione, tranne nel
 
-caso in cui la Commissione di ricorso per gli acquisti pubblici (Commissione di ricorso) abbia attribuito ad un ricorso effetto sospensivo giusta l’articolo 28 capoverso
-2.
-2 Se una procedura di ricorso è pendente, il committente comunica senza indugio la
+caso in cui il Tribunale amministrativo federale abbia attribuito ad un ricorso effetto
+sospensivo giusta l’articolo 28 capoverso 2.
+2 Se è pendente una procedura di ricorso contro la decisione di aggiudicazione, il
 
-conclusione del contratto alla Commissione di ricorso.
-
+committente comunica senza indugio la conclusione del contratto al Tribunale
+amministrativo federale.
 9
+10
 
 Nuovo testo giusta il n. 3 dell’all. alla L sull’organizzazione delle poste del
 30 apr. 1997, in vigore dal 1° gen. 1998 (RS 783.1).
+Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 7
 
@@ -527,9 +521,9 @@ Notificazione di decisioni
 1 Il committente notifica le decisioni, motivate sommariamente, di cui all’articolo 29
 
 secondo i dettami dell’articolo 24 capoverso 1 o mediante recapito.
-2 Su richiesta, il committente deve comunicare senza indugio agli offerenti non
+2 Su richiesta, il committente deve comunicare senza indugio agli offerenti non con-
 
-considerati le seguenti informazioni:
+siderati le seguenti informazioni:
 a.
 
 la procedura d’aggiudicazione seguita;
@@ -540,8 +534,7 @@ il nome dell’offerente scelto;
 
 c.
 
-il prezzo dell’offerta scelta o i prezzi inferiore e maggiore delle offerte
-considerate per la procedura di aggiudicazione;
+il prezzo dell’offerta scelta o i prezzi inferiore e maggiore delle offerte considerate per la procedura di aggiudicazione;
 
 d.
 
@@ -597,27 +590,28 @@ strativa federale, sempre che la presente legge non disponga altrimenti.
 
 Acquisti pubblici
 
-2 Gli articoli 22a, 24 a 28, 30, 30a e 31 della legge federale del 20 dicembre 196810
+2 Gli articoli 22a, 24 a 28, 30, 30a e 31 della legge federale del 20 dicembre 196811
 sulla procedura amministrativa non si applicano alla procedura decisionale prevista
 nella sezione 4.
 
-Art. 27
+Art. 2712
 
 Ricorso
 
-1 Contro le decisioni del committente è ammesso il ricorso alla Commissione di
+1 Contro le decisioni del committente è ammesso il ricorso al Tribunale amministra-
 
-ricorso. Questa decide definitivamente.
-2 La Commissione di ricorso informa senza indugio il committente sulla proposi-
+tivo federale.
+2 Il Tribunale amministrativo federale informa senza indugio il committente sulla
 
-zione del ricorso.
+proposizione del ricorso.
 Art. 28
 
 Effetto sospensivo
 
 1 Il ricorso non ha effetto sospensivo.
-2 La Commissione di ricorso può accordare, su richiesta, l’effetto sospensivo.
+2 Il Tribunale amministrativo federale può accordare, su richiesta, l’effetto sospen-
 
+sivo.13
 Art. 29
 
 Decisioni impugnabili
@@ -641,8 +635,7 @@ l’esclusione a tenore dell’articolo 11;
 
 e.
 
-la decisione relativa all’inclusione dell’offerente nell’elenco di cui
-all’articolo 10.
+la decisione relativa all’inclusione dell’offerente nell’elenco di cui all’articolo 10.
 
 Art. 30
 
@@ -654,43 +647,51 @@ Art. 31
 Motivi di ricorso
 
 Nell’ambito della procedura di ricorso non può essere addotto il motivo dell’inadeguatezza.
-Art. 32
 
-Decisione su ricorso
-
-1 La Commissione di ricorso decide essa stessa nel merito o rimanda la pratica al
-
-committente con istruzioni vincolanti.
-2 Se il ricorso si rivela giustificato e il contratto con l’offerente è già stato concluso,
-
-la Commissione di ricorso constata unicamente in quale misura la decisione impugnata violi il diritto federale.
-10
+11
+12
+13
 
 RS 172.021
+Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 9
 
 172.056.1
-Art. 33
+Art. 3214
 
 Regolamenti per l'amministrazione
 
+Decisione su ricorso
+
+1 Il Tribunale amministrativo federale decide esso stesso nel merito o rimanda la
+
+pratica al committente con istruzioni vincolanti.
+2 Se il ricorso si rivela giustificato e il contratto con l’offerente è già stato concluso,
+
+il Tribunale amministrativo federale accerta unicamente in quale misura la decisione
+impugnata violi il diritto federale.
+Art. 3315
+
 Revisione
 
-Se la Commissione di ricorso è chiamata a decidere su una domanda di revisione,
-l’articolo 32 capoverso 2 è applicabile per analogia.
+Se il Tribunale amministrativo federale è chiamato a decidere su una domanda di
+revisione, l’articolo 32 capoverso 2 è applicabile per analogia.
 Art. 34
 
 Risarcimento dei danni
 
 1 La Confederazione o il committente estraneo all’amministrazione ordinaria della
 
-Confederazione rispondono dei danni da loro occasionati con una decisione, accertata che ne sia l’illiceità secondo la procedura prevista dagli articoli 32 capoverso 2 o
-33.
+Confederazione rispondono dei danni da loro occasionati con una decisione, accertata che ne sia l’illiceità secondo la procedura prevista dagli articoli 32 capoverso 2
+o 33.
 2 La responsabilità di cui al capoverso 1 si limita alle spese indispensabili a carico
 
 dell’offerente, in relazione con la procedura di aggiudicazione e di ricorso.
-3 Per il rimanente, si applica la legge federale del 14 marzo 195811 sulla responsabi-
+3 Per il rimanente, si applica la legge federale del 14 marzo 195816 sulla responsabi-
 
 lità.
 Art. 35
@@ -700,19 +701,34 @@ Domanda di risarcimento dei danni e termine
 1 L’offerente presenta una domanda di risarcimento dei danni presso il committente.
 
 Il Consiglio federale designa il servizio cui spetta la decisione.
-2 Contro la decisione è ammissibile il ricorso alla Commissione di ricorso. Quest’ul-
+2 Contro la decisione è ammissibile il ricorso al Tribunale amministrativo federale.17
 
-tima decide definitivamente.
-3 La domanda di risarcimento deve essere presentata al più tardi un anno dopo l’ac-
+14
+15
+16
+17
 
-certamento dell’illiceità nella procedura di cui agli articoli 32 capoverso 2 o 33.
+10
+
+Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+RS 170.32
+Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+
+172.056.1
+
+Acquisti pubblici
 
 Sezione 6: Disposizioni finali
 Art. 36
 
 Modificazione del diritto vigente
 
-La legge federale sull’organizzazione giudiziaria12 è modificata come segue:
+La legge federale del 16 dicembre 194318 sull’organizzazione giudiziaria è
+modificata come segue:
 Art. 100 lett. x
 ...
 Art. 37
@@ -723,19 +739,6 @@ La presente legge si applica a tutte le commesse previste che sono state messe a
 prima della sua entrata in vigore non è ancora stato concluso il relativo contratto. Gli
 altri casi sottostanno al diritto previgente e non sono determinanti ai fini del calcolo
 del valore soglia.
-
-11
-12
-
-10
-
-RS 170.32
-RS 173.110. La modificazione qui appresso è inserita nella L menzionata.
-
-172.056.1
-
-Acquisti pubblici
-
 Art. 38
 
 Referendum ed entrata in vigore
@@ -743,10 +746,24 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 199613
+Data dell’entrata in vigore: 1° gennaio 199619
 
-13
+18
 
+19
+
+[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
+1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31
+n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1,
+1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33 let.
+a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227
+all. n. 3 4093 all. n. 4, 1996 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6
+2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273
+all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029
+art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133
+all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1,
+2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul
+Tribunale federale (RS 173.110).
 DCF dell’11 dic. 1995 (RU 1996 517)
 
 11
