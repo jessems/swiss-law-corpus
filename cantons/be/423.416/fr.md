@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.416"
 title: "Verordnung über die regionale Kulturkonferenz Thun"
 lang: "fr"
-version: "2001-08-01"
-source: "https://www.lexfind.ch/tolv/117458/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/117476/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21369"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Ordonnance
 sur la conférence culturelle régionale de Thoune (OCCRég Thoune)
 Le Conseil-exécutif du canton de Berne,
 vu l'article 13c et l'article 17 de la loi du 11 février 1975 sur l'encouragement des activités culturelles
-(LEAC) [RSB 423.11] ,
+(LEAC) [Abrogée par L du 12. 6. 2012 sur l'encouragement des activités culturelles (LEAC); RSB 423.11] ,
 sur proposition de la Direction de l'instruction publique,
 arrête:
 1. Généralités
@@ -25,10 +25,12 @@ Conférence culturelle régionale de Thoune
 1 La conférence culturelle régionale de Thoune (CCRég Thoune) se compose
 
 a
-b
 
 de la commune municipale de Thoune et des communes périphériques tenues de verser des
 subventions en vertu de la présente ordonnance, en tant que responsables du financement,
+
+b
+
 des institutions culturelles désignées dans la présente ordonnance.
 
 2 Le canton participe à la CCRég Thoune en tant que responsable du financement.
@@ -36,7 +38,7 @@ des institutions culturelles désignées dans la présente ordonnance.
 Art. 2
 Commune centrale
 La commune municipale de Thoune constitue une commune centrale au sens de l'article 13c, alinéa 1,
-lettre a LEAC [RSB 423.11] .
+lettre a LEAC [Abrogée par L du 12. 6. 2012 sur l'encouragement des activités culturelles (LEAC); RSB 423.11] .
 Art. 3
 Organisation et adhésion
 1 La CCRég Thoune décide en toute autonomie de l'organisation lui paraissant appropriée pour accomplir
@@ -49,27 +51,35 @@ Art. 4
 Tâches
 1 La CCRég Thoune assume pour la région de Thoune les tâches que lui attribue la LEAC, notamment
 
-l'élaboration des contrats de subventionnement prévus à l'article 13d LEAC [RSB 423.11] .
+l'élaboration des contrats de subventionnement prévus à l'article 13d LEAC [Abrogée par L du 12. 6. 2012
+sur l'encouragement des activités culturelles (LEAC); RSB 423.11].
 2 Elle peut se charger d'autres tâches dans le cadre de l'encouragement des activités culturelles ou de sa
 
 propre action culturelle dans la région de Thoune.
 2. Les institutions culturelles et les responsables de leur financement
 Art. 5
 Institutions culturelles importantes
-Dans la région de Thoune, les dispositions des articles 13b à 13f LEAC [RSB 423.11] régissent le
-financement des institutions culturelles suivantes :
+Dans la région de Thoune, les dispositions des articles 13b à 13f LEAC [Abrogée par L du 12. 6. 2012 sur
+l'encouragement des activités culturelles (LEAC); RSB 423.11] régissent le financement des institutions
+culturelles suivantes :
 a
-b
 
 le Musée des beaux-arts de Thoune (institution de la Ville de Thoune),
+
+b
+
 la Bibliothèque régionale de Thoune (institution de la Ville de Thoune),
 
 c
-d
-e
 
 la Société des arts de Thoune,
+
+d
+
 la Fondation du Musée du château de Thoune,
+
+e
+
 la Société d'orchestre de Thoune.
 
 Art. 6
@@ -90,13 +100,13 @@ statistique a désignées comme communes de l'agglomération de Thoune, à l'iss
 2 Les communes de l'agglomération mentionnées à l'alinéa 1 sont Heimberg, Hilterfingen, Oberhofen am
 
 Thunersee, Seftigen, Spiez, Steffisburg, Thierachern, Uetendorf et Uttigen.
-Art. 8
+Art. 8 [Teneur du 1. 11. 2006]
 Autres communes
 Les autres communes périphériques tenues de verser des subventions sont Aeschi bei Spiez,
-Amsoldingen, Blumenstein, Brenzikofen, Buchholterberg, Burgistein, Eriz, Fahrni, Forst, Gurzelen,
-Heiligenschwendi, Höfen, Homberg, Horrenbach-Buchen, Kienersrüti, Krattigen, Längenbühl,
-Niederstocken, Oberlangenegg, Oberstocken, Pohlern, Reutigen, Schwendibach, Sigriswil, Teuffenthal,
-Uebeschi, Unterlangenegg, Wachseldorn, Wattenwil, Wimmis et Zwieselberg.
+Amsoldingen, Blumenstein, Brenzikofen, Buchholterberg, Burgistein, Eriz, Fahrni, Forst-Längenbühl,
+Gurzelen, Heiligenschwendi, Höfen, Homberg, Horrenbach-Buchen, Kienersrüti, Krattigen, Niederstocken,
+Oberlangenegg, Oberstocken, Pohlern, Reutigen, Schwendibach, Sigriswil, Teuffenthal, Uebeschi,
+Unterlangenegg, Wachseldorn, Wattenwil, Wimmis et Zwieselberg.
 Art. 9
 Fixation des subventions
 1 Les subventions des différentes communes sont échelonnées et fixées de manière appropriée dans les
@@ -105,15 +115,22 @@ contrats de subventionnement.
 2 Les communes tenues de verser des subventions ont droit à une réduction adéquate de leurs
 
 contributions si de leur côté, elles participent de manière substantielle au financement de grandes
-institutions culturelles d'une importance au moins régionale au sens de l'article 11, alinéa 2 LEAC [RSB
-423.11] et situées sur leur territoire.
+institutions culturelles d'une importance au moins régionale au sens de l'article 11, alinéa 2 LEAC
+[Abrogée par L du 12. 6. 2012 sur l'encouragement des activités culturelles (LEAC); RSB 423.11] et situées sur
+leur territoire.
 4. Disposition finale
 Art. 10
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1 er août 2001.
+La présente ordonnance entre en vigueur le 1er août 2001.
 Berne, le 16 mai 2001
 Au nom du Conseil-exécutif,
 la présidente: Andres
 le chancelier: Nuspliger
 Appendice
-16. 5. 2001 O ROB 01–38; en vigueur dès le 1. 8. 2001
+16.5.2001
+ROB 01–38; en vigueur dès le 1. 8. 2001
+Modification
+
+1.11.2006 O
+ROB 06–127 (II.); O concernant la subdivision des régions de poursuite et d'administration des faillites en
+cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2007
