@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.16"
 title: "Verordnung über die Behindertenhilfe"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/14239/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/14241/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3427"
 format: "pdf"
 ---
@@ -92,7 +92,7 @@ Invalidenversicherungsgesetzgebung entspricht, und
 GS 29.276, SGS 100
 GS 34.143, SGS 850
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 §6
 
@@ -186,7 +186,7 @@ Fassung vom 25. April 2006 (GS 35.926), in Kraft seit 1. Mai 2006.
 Fassung vom 15. Oktober 2002 (GS 34.669), in Kraft seit 1. Januar 2003.
 SR 831.301.1
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 850.16
 
@@ -248,22 +248,34 @@ Fassung vom 15. Oktober 2002 (GS 34.669), in Kraft seit 1. Januar 2003.
 
 850.16
 
-5
-1
+6
+
+850.16
 
 Der Kanton kann anerkannten, inner- und ausserkantonalen Behindertenheimen
 und -einrichtungen Bau- und Betriebsbeiträge ausrichten.
 2
 Die Beitragshöhe richtet sich nach dem Anteil der kantonalen Benutzerinnen
 und Benutzer.
+
+e.
+
+ihr Platzangebot und ihr Konzept einem ausgewiesenen qualitativen und
+quantitativen Bedarf des Kantons oder einer Region entsprechen.
+
+5
+1
+
 § 14
 Gesuch
 Gesuche um Beiträge sind der Fachstelle einzureichen.
 
 D.
-I.
 
 Anerkennung von Behindertenheimen und -einrichtungen
+
+I.
+
 Innerkantonal
 
 § 15
@@ -284,7 +296,9 @@ quantitativen Bedarf des Kantons oder einer Region entsprechen.
 
 2
 
-Ein Anspruch auf Anerkennung besteht nicht.
+...
+
+1
 
 § 16
 Anerkennung von Behinderteneinrichtungen
@@ -296,29 +310,25 @@ c. sie ihre Betriebsrechnungen offenlegen, eine Kostenrechnung führen und
 einen wirtschaftlichen Betrieb gewährleisten können,
 d. sie Betriebsbeiträge der eidgenössischen Invalidenversicherung erhalten,
 und
-e. ihr Platzangebot und ihr Konzept einem ausgewiesenen qualitativen und
-quantitativen Bedarf des Kantons oder einer Region entsprechen.
 
 1
+
+1
+
+Aufgehoben am 5. September 2006 (GS 35.982), mit Wirkung ab 1. Januar 2007.
+
+78 - 1.1.2007
 
 2
 
-In Ausnahmefällen kann von der Erfüllung der Voraussetzungen gemäss Absatz
-
-77 - 1.9.2006
-
-850.16
-
-6
-1 Buchstaben b und d abgewichen werden.
-Ein Anspruch auf Anerkennung besteht nicht.
-
+In Ausnahmefällen kann von der Erfüllung der Voraussetzungen gemäss
+Absatz 1 Buchstaben b und d abgewichen werden.
 3
-
+...1
 § 17
 Entscheid
 1
-Die Fachstelle entscheidet über die Anerkennungsgesuche.1
+Die Fachstelle entscheidet über die Anerkennungsgesuche.2
 2
 Vor einem Anerkennungsentscheid ist zu § 15 Absatz 1 Buchstabe e bzw. zu
 § 16 Absatz 1 Buchstabe e die Stellungnahme der Kommission "Gemeinsame
@@ -326,21 +336,20 @@ Planung Jugend- und Behindertenhilfe der Kantone Basel-Stadt und Basel-Landschaf
 3
 Die Fachstelle unterstellt anerkannte Behindertenheime und -einrichtungen der
 Interkantonalen Vereinbarung für soziale Einrichtungen, sofern diese deren
-Bedingungen erfüllen.2
+Bedingungen erfüllen.3
 § 18
 Leistungsvereinbarung
+1
 Der Kanton und die anerkannten Behindertenheime und -einrichtungen regeln
 die gegenseitigen Leistungen in einer Leistungsvereinbarung.
 2
 Die Fachstelle ist zum Abschluss zuständig.
 
-1
-
 II.
 
 Ausserkantonal
 
-§ 193
+§ 194
 
 Anerkennung aufgrund der Interkantonalen Vereinbarung für
 soziale Einrichtungen
@@ -353,18 +362,16 @@ In Ausnahmefällen kann er die Anerkennung verweigern oder widerrufen.
 § 20
 Weitere Anerkennung
 Der Kanton kann ausserkantonale Behindertenheime und -einrichtungen, die
-nicht der Interkantonale Vereinbarung für soziale Einrichtungen4 unterstellt sind,
-anerkennen, wenn5
-a. ihr Leistungsangebot und Konzept einem ausgewiesenen, qualitativen und
-quantitativen Bedarf des Kantons entsprechen,
-b. sie im Besitze einer Betriebsbewilligung des Standortkantons sind,
-
+nicht der Interkantonale Vereinbarung für soziale Einrichtungen5 unterstellt sind,
+anerkennen, wenn6
 1
 2
 3
 4
 5
+6
 
+Aufgehoben am 5. September 2006 (GS 35.982), mit Wirkung ab 1. Januar 2007.
 Fassung vom 19. August 2003 (GS 34.1153), rückwirkend in Kraft seit 1. Juli 2003.
 Fassung vom 15. November 2005 (GS 35.741), in Kraft seit 1. Januar 2006.
 Fassung vom 15. November 2005 (GS 35.741), in Kraft seit 1. Januar 2006.
@@ -375,17 +382,18 @@ Fassung vom 15. November 2005 (GS 35.741), in Kraft seit 1. Januar 2006.
 
 850.16
 
-8
+a.
 
-c.
-
+ihr Leistungsangebot und Konzept einem ausgewiesenen, qualitativen und
+quantitativen Bedarf des Kantons entsprechen,
+sie im Besitze einer Betriebsbewilligung des Standortkantons sind,
 sie Betriebsbeiträge der eidgenössischen Invalidenversicherung erhalten,
 und
 sie ihre Betriebsrechnungen offenlegen, eine Kostenrechnung führen und
 einen wirtschaftlichen Betrieb gewährleisten können.
 
-E.
-
+b.
+c.
 d.
 
 § 21 1
@@ -402,6 +410,11 @@ Die Fachstelle ist zum Abschluss zuständig.
 III. Individuell2
 
 850.16
+
+8
+
+E.
+
 Schlussbestimmungen
 
 § 23
@@ -409,7 +422,6 @@ Schlussbestimmungen
 Beiträge an behinderte Erwachsene, die vor dem Inkrafttreten dieser Verordnung verfügt worden sind, bleiben der Höhe nach bis zum Ablauf der Verfügung bestehen.
 2
 Beiträge an Aufenthalte in anerkannten Heimen im Einzelfall werden nur gewährt, sofern der Eintritt nach dem 31. Dezember 2005 erfolgt ist.1
-
 1
 
 § 24
@@ -422,7 +434,6 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
 § 22 bis 3 Anerkennung von Heimen im Einzelfall
-1
 Heime, welche die Kriterien von Artikel 15 Absatz 1 Buchstaben b und d dieser
 Verordnung nicht erfüllen, können für die Dauer des Aufenthaltes einer bestimmten behinderten Person anerkannt werden, wenn
 a. das Heim behinderte Erwachsene tags- oder nachtsüber dauernd zur Betreuung aufnimmt,
@@ -430,6 +441,9 @@ b. das Heim mit einem Betreuungskonzept die notwendige Pflege, Förderung
 und Tagesgestaltung im Einzelfall nachweist,
 c. die behinderte Person eine Rente der eidgenössischen Invalidenversicherung
 bezieht.
+
+1
+
 2
 
 Die Fachstelle entscheidet über die Anerkennung.
@@ -441,7 +455,6 @@ Der Kanton und die anerkannten Heime im Einzelfall regeln die gegenseitigen
 Leistungen in einer Leistungsvereinbarung.
 2
 Die Fachstelle ist zum Abschluss zuständig.
-
 1
 2
 3
@@ -452,7 +465,7 @@ Ergänzung vom 25. April 2006 (GS 35.926), in Kraft seit 1. Mai 2006.
 Ergänzung vom 25. April 2006 (GS 35.926), in Kraft seit 1. Mai 2006.
 Ergänzung vom 25. April 2006 (GS 35.926), in Kraft seit 1. Mai 2006.
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 1
 2
