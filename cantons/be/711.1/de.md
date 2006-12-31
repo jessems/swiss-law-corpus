@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "711.1"
 title: "Verordnung zum Gesetz vom 3. Oktober 1965 über die Enteignung"
 lang: "de"
-version: "2005-03-01"
-source: "https://www.lexfind.ch/tolv/108539/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/108549/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20449"
 format: "pdf"
 ---
@@ -23,6 +23,7 @@ einheitliche Gebühr. In dieser Gebühr sind die Auslagen wie Reiseentschädigun
 Expertenhonorare, Porti, Telephonspesen usw. nicht inbegriffen.
 Art. 2 [Fassung vom 23. 3. 1983]
 Die Pauschalgebühr beträgt:
+
 1. Für Entscheide über Art und Höhe der
 Entschädigung, über nachträgliche
 Entschädigungsforderungen, über die
@@ -30,8 +31,7 @@ Höhe der Entschädigung bei Verzicht auf
 die Enteignung, über das
 Rückforderungsrecht und damit
 zusammenhängende Begehren, über
-Entschädigung aus dem
-Enteignungsbann
+Entschädigung aus dem Enteignungsbann
 bei einem Schätzungswert
 von 50.– bis 5 000.–
 von 5 000.– bis 20 000.–
@@ -52,8 +52,8 @@ und Enteigneten
 
 100.– bis 400.–
 
-3. Für Entscheide über Voraussetzungen
-und Bedingungen des Realersatzes
+3. Für Entscheide über Voraussetzungen und
+Bedingungen des Realersatzes
 
 100.– bis 400.–
 
@@ -61,8 +61,8 @@ und Bedingungen des Realersatzes
 
 100.– bis 400.–
 
-5. Für Entscheide über Gegenstände, die
-der Schätzungskommission durch
+5. Für Entscheide über Gegenstände, die der
+Schätzungskommission durch
 Vereinbarung übertragen werden
 
 200.– bis 600.–
@@ -84,16 +84,14 @@ näher bezeichnet sind
 
 Art. 3 [Fassung vom 23. 3. 1983]
 
-Für Entscheide des
-Verwaltungsgerichtes beträgt die
-Gebühr
-
-Fr. 200.– bis 10 000.–
-
+Für Entscheide des Verwaltungsgerichtes beträgt Fr. 200.– bis 10 000.–
+die Gebühr
 Für Entscheide der Mitglieder des
+Verwaltungsgerichtes als Einzelrichter [Fassung
+
 40.– bis 400.–
-Verwaltungsgerichtes als Einzelrichter
-[Fassung vom 2. 12. 1992]
+
+vom 2. 12. 1992]
 
 Art. 4
 In besonders umfangreichen und zeitraubenden Fällen mit hohem Streitwert sind die Gerichtsbehörden
@@ -107,19 +105,19 @@ vom 27. 11. 2004]
 2 ... [Aufgehoben am 27. 11. 2004]
 
 Art. 6 [Fassung vom 23. 9. 1987]
-1 Das Taggeld der Mitglieder der Schätzungskommission beträgt 240 Franken [Fassung vom 4. 2. 2003] .
-2 Als Berichterstatter erhält das Mitglied zudem eine Entschädigung von 240 bis 480 Franken [Fassung
+1 Das Taggeld der Mitglieder der Schätzungskommission beträgt 245 Franken [Fassung vom 13. 1. 2007] .
+2 Als Berichterstatter erhält das Mitglied zudem eine Entschädigung von 245 bis 492 Franken [Fassung
 
-vom 4. 2. 2003] für jedes behandelte Geschäft. Die Entschädigung wird vom Präsidenten der
+vom 13. 1. 2007] für jedes behandelte Geschäft. Die Entschädigung wird vom Präsidenten der
 
 Schätzungskommission nach der Bedeutung und dem Umfang des Geschäftes festgelegt.
 3 In sehr umfangreichen und schwierigen Fällen kann der Präsident der Schätzungskommission dem
 
 Referenten mit Zustimmung der Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 10. 11. 1993] eine
 höhere Entschädigung bewilligen.
-4 Die übrigen Mitglieder erhalten für das Aktenstudium eine Entschädigung von 66 Franken [Fassung vom
+4 Die übrigen Mitglieder erhalten für das Aktenstudium eine Entschädigung von 68 Franken [Fassung vom
 
-4. 2. 2003] pro Geschäft.
+13. 1. 2007] pro Geschäft.
 5 Hat ein Mitglied aufgrund einer Verfügung des Präsidenten durch persönliche Erhebungen besondere
 
 Fachfragen abzuklären oder an einer Instruktionsverhandlung teilzunehmen, so hat es Anspruch auf das
@@ -150,8 +148,8 @@ Franken [Fassung vom 25. 1. 1994] auszurichten.
 
 Sekretär auf Antrag des Kommissionspräsidenten für die Motivierung eine Sonderentschädigung
 zusprechen.
-
 Art. 9
+
 1 Sämtliche Mitglieder und der Sekretär der Schätzungskommission erhalten als Entschädigung für die
 
 Reise an den Gerichtstagungsort Ersatz der Bahnauslagen erster Klasse.
@@ -196,7 +194,7 @@ bis Ende Januar einen Bericht über das abgelaufene Geschäftsjahr zuzustellen.
 Art. 13 [Eingefügt am 25. 4. 1967]
 Vom Tage der Bekanntmachung der Einleitung des Verfahrens an kann der Enteigner gegen Ausweis
 über die Benachrichtigung der zu Enteignenden den Bann im Sinne von Artikel 31 Enteignungsgesetz
-[BSG 711] im Grundbuch auf den betroffenen Grundstücken anmerken lassen.
+[BSG 711.0] im Grundbuch auf den betroffenen Grundstücken anmerken lassen.
 Bern, 2. September 1966
 Im Namen des Regierungsrates
 Der Präsident: Blaser
@@ -214,9 +212,9 @@ GS 1970/1, in Kraft 1. 1. 1970
 29.12.1971 V
 GS 1971/442, in Kraft 1. 1. 1972
 1.12.1972 B
-
 GS 1972/462, in Kraft 1. 1. 1973
 15.1.1974 B
+
 [Beschluss der Justizdirektion im Einvernehmen mit der Finanzdirektion] GS 1974/16, in Kraft 1. 1. 1974
 
 30.12.1974 B
@@ -252,3 +250,5 @@ BAG 01–6, in Kraft am 1. 1. 2001
 BAG 03–35, in Kraft am 1. 1. 2003
 27.11.2004 V
 BAG 05–5, in Kraft am 1. 3. 2005
+13.1.2007 V
+BAG 07–31, in Kraft am 1. 1. 2007

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "711.1"
 title: "Verordnung zum Gesetz vom 3. Oktober 1965 über die Enteignung"
 lang: "fr"
-version: "2005-03-01"
-source: "https://www.lexfind.ch/tolv/108539/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/108549/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20449"
 format: "pdf"
 ---
@@ -25,14 +25,16 @@ Art. 2 [Teneur du 23. 3. 1983]
 Les émoluments sont les suivants:
 1.
 
-Pour jugements relatifs au genre et au fr.
-montant de l'indemnité d'expropriation,
-aux demandes ultérieures d'indemnité,
-au montant de l'indemnité en cas de
-renonciation à l'expropriation, au droit à
-rétrocession et aux demandes qui en
-découlent, aux indemnités en raison du
-ban d'expropriation, lorsque la valeur
+Pour jugements relatifs au genre fr.
+et au montant de l'indemnité
+d'expropriation, aux demandes
+ultérieures d'indemnité, au
+montant de l'indemnité en cas de
+renonciation à l'expropriation, au
+droit à rétrocession et aux
+demandes qui en découlent, aux
+indemnités en raison du ban
+d'expropriation, lorsque la valeur
 litigieuse est
 de 50.– à 5 000.–
 
@@ -56,17 +58,17 @@ de 1 000 000.– et plus
 
 2.
 
-Pour jugements relatifs à l'extension de 100.– à 400.–
-l'expropriation à la demande de
-l'expropriant ou de l'exproprié
+Pour jugements relatifs à
+100.– à 400.–
+l'extension de l'expropriation à la
+demande de l'expropriant ou de
+l'exproprié
 
 3.
 
-Pour jugements sur les cas et les
-conditions du dédommagement en
-nature
-
-100.– à 400.–
+Pour jugements sur les cas et les 100.– à 400.–
+conditions du dédommagement
+en nature
 
 4.
 
@@ -77,42 +79,47 @@ d'adaptation
 
 5.
 
-Pour jugements sur les objets soumis
-par entente à la commission
-d'estimation
+Pour jugements sur les objets
+soumis par entente à la
+commission d'estimation
 
 200.– à 600.–
 
 6.
 
-Pour jugements rendus par le président 100.– à 200.–
-en qualité de juge unique
+Pour jugements rendus par le
+président en qualité de juge
+unique
+
+100.– à 200.–
 
 7.
 
-Pour l'audience de conciliation devant le 100.– à 200.–
-président
+Pour l'audience de conciliation
+devant le président
+
+100.– à 200.–
 
 8.
 
 Pour d'autres jugements non
+100.– à 600.–
 spécialement désignés ci-dessus
 
 Art. 3 [Teneur du 23. 3. 1983]
 
-100.– à 600.–
+Pour les jugements du Tribunal administratif,
+l'émolument est de
 
-Pour les jugements du Tribunal 200.– à 10 000.–
-administratif, l'émolument est
-de
-Pour les jugements du
+200.– à 10 000.–
+
+Pour les jugements du président de la cour
+compétente du Tribunal administratif et des
+membres du Tribunal administratif statuant en
+qualité de juges uniques [Teneur du 2. 12. 1992]
+
 40.– à 400.–
-président de la cour
-compétente du Tribunal
-administratif et des membres
-du Tribunal administratif
-statuant en qualité de juges
-uniques [Teneur du 2. 12. 1992]
+
 Art. 4
 Pour les affaires longues et compliquées, ayant une valeur litigieuse élevée, les autorités judiciaires sont
 autorisées à dépasser jusqu'à concurrence du double les émoluments maximums fixés ci-dessus en
@@ -125,21 +132,21 @@ février 1995 fixant les émoluments de l'administration cantonale (ordonnance s
 2 ... [Abrogé le 27. 11. 2004]
 
 Art. 6 [Teneur du 23. 9. 1987]
-1 Les membres de la commission d'estimation ont droit à une indemnité journalière de 240 francs [Teneur
+1 Les membres de la commission d'estimation ont droit à une indemnité journalière de 245 francs [Teneur
 
-du 4. 2. 2003].
+du 13. 1. 2007].
 2 Pour chaque affaire à laquelle il participe en tant que rédacteur du rapport le membre de cette
 
-commission reçoit en outre une indemnité comprise entre 240 et 480 francs [Teneur du 4. 2. 2003] . Le
+commission reçoit en outre une indemnité comprise entre 245 et 492 francs [Teneur du 13. 1. 2007] . Le
 montant de l'indemnité est fixé par le président de la commission d'estimation suivant l'importance et le
 volume de l'affaire traitée.
 3 Pour les affaires très longues et très complexes, le président de la commission d'estimation peut, avec
 
 approbation de la Direction de la justice, des affaires communales et des affaires ecclésiastiques [Teneur
 du 10. 11. 1993] accorder une indemnité plus élevée au rapporteur.
-4 L'indemnité que perçoivent les autres membres pour l'étude des dossiers est de 66 francs [Teneur du 4.
+4 L'indemnité que perçoivent les autres membres pour l'étude des dossiers est de 68 francs [Teneur du 13.
 
-2. 2003] par affaire.
+1. 2007] par affaire.
 5 Lorsqu'un membre est chargé par une ordonnance du président d'élucider certaines questions spéciales
 
 par des recherches personnelles ou de participer à l'instruction d'une affaire, il a droit à l'indemnité
@@ -167,7 +174,6 @@ cantonale, ils reçoivent en plus une indemnité pour frais de téléphone et d'
 
 Art. 8
 1 Le secrétaire est le comptable de la commission.
-
 2 Il a droit à la même indemnité que les membres de la commission.
 3 Dans chaque procédure, il lui est alloué en plus une indemnité de 240 francs [Teneur du 25. 1. 1994]
 
@@ -234,8 +240,8 @@ le chancelier: Hof
 Appendice
 2.9.1966 O
 BL 1966/197; en vigueur dès le 24. 9. 1966
-Modifications
 
+Modifications
 25.4.1967 O
 BL 1967/77; en vigueur dès le 30. 5. 1967
 19.1.1968 O
@@ -281,3 +287,5 @@ ROB 01–6; en vigueur dès le 1. 1. 2001
 ROB 03–35; en vigueur dès le 1. 1. 2003
 27.11.2004 O
 ROB 05–5; en vigueur dès le 1. 3. 2005
+13.1.2007 O
+ROB 07–31; en vigueur dès le 1. 1. 2007
