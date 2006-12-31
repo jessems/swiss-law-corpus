@@ -5,206 +5,101 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/475"
 title: "Verordnung vom 20. September 2002 über den S-Verkehr (VSV)"
 short: "VSV"
 lang: "de"
-version: "2002-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/475/20020923/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-475-20020923-de-pdf-a.pdf"
-format: "pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/475/20070101/de/xml/fedlex-data-admin-ch-eli-cc-2002-475-20070101-de-xml-5.xml"
+format: "akn"
 ---
 
-Verordnung
-über den S-Verkehr
-
 741.631
+
+Verordnung <br>über den S-Verkehr
 
 (VSV)
-vom 20. September 2002 (Stand am 15. Oktober 2002)
+
+vom 20. September 2002 (Stand am 1. Januar 2007)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 8, 57, 103 und 106 des Strassenverkehrsgesetzes vom
-19. Dezember 19581,
+
+gestützt auf die Artikel 8, 57, 103 und 106 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^1],
+
 verordnet:
 
-Art. 1
+###### Art. 1 Schwere Motorwagen zum Sachentransport im S-Verkehr
 
-Schwere Motorwagen zum Sachentransport im S-Verkehr
+<sup>1</sup> Schwere Motorwagen zum Sachentransport und entsprechende Anhänger dürfen im S‑Verkehr vorne und hinten mit dem Zeichen nach Anhang 4 der Verordnung vom 19. Juni 1995[^2] über die technischen Anforderungen an Strassenfahrzeuge (VTS) versehen sein.
 
-1 Schwere Motorwagen zum Sachentransport und entsprechende Anhänger dürfen
+<sup>2</sup> Der S-Verkehr umfasst alpenquerende, nicht grenzüberschreitende Transporte, die nachweislich ausschliesslich in Kantonen beginnen und enden, die für die Wirtschaft der Südschweiz von besonderer Bedeutung sind, sowie mit diesen Transporten direkt zusammenhängende Leerfahrten. Die betreffenden Kantone werden im Anhang aufgezählt.
 
-im S-Verkehr vorne und hinten mit dem Zeichen nach Anhang 4 der Verordnung
-vom 19. Juni 19952 über die technischen Anforderungen an Strassenfahrzeuge
-(VTS) versehen sein.
-2 Der S-Verkehr umfasst alpenquerende, nicht grenzüberschreitende Transporte, die
+<sup>3</sup>
 
-nachweislich ausschliesslich in Kantonen beginnen und enden, die für die Wirtschaft der Südschweiz von besonderer Bedeutung sind, sowie mit diesen Transporten direkt zusammenhängende Leerfahrten. Die betreffenden Kantone werden im
-Anhang aufgezählt.
-3 Alpenquerende,
+Alpenquerende, nicht grenzüberschreitende Transporte, die nachweislich ausschliesslich in Betrieben beginnen oder enden, die für die Wirtschaft der Südschweiz von besonderer Bedeutung sind, sowie mit diesen Transporten direkt zusammenhängende Leerfahrten können als S‑Verkehr bewilligt werden. Als Betriebe, die für die Wirtschaft der Südschweiz von besonderer Bedeutung sind, gelten:
 
-nicht grenzüberschreitende Transporte, die nachweislich ausschliesslich in Betrieben beginnen oder enden, die für die Wirtschaft der Südschweiz von besonderer Bedeutung sind, sowie mit diesen Transporten direkt zusammenhängende Leerfahrten können als S-Verkehr bewilligt werden. Als Betriebe,
-die für die Wirtschaft der Südschweiz von besonderer Bedeutung sind, gelten:
-a.
+- a. Zweigniederlassungen von in der Südschweiz domizilierten Unternehmungen;
+- b. Betriebe mit Verteilfunktion, die wöchentlich mindestens einen Transport mit Quellort in der Südschweiz aufweisen;
+- c. Betriebe, die monatlich mindestens zehn Transporte mit Ziel- oder Quellort in der Südschweiz aufweisen.
 
-Zweigniederlassungen von in der Südschweiz domizilierten Unternehmungen;
+<sup>4</sup> Der Anhang dieser Verordnung kann vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation geändert werden.
 
-b.
+###### Art. 2 Bewilligungen
 
-Betriebe mit Verteilfunktion, die wöchentlich mindestens einen Transport
-mit Quellort in der Südschweiz aufweisen;
+<sup>1</sup> Fahrten von und zu Betrieben nach Artikel 1 Absatz 3 sind nur auf Grund einer schriftlichen Bewilligung zulässig.
 
-c.
+<sup>2</sup> Die zuständigen Behörden der Kantone Tessin und Graubünden erteilen Bewilligungen für jene Betriebe, die für die Wirtschaft des jeweiligen Kantonsgebiets von besonderer Bedeutung sind.
 
-Betriebe, die monatlich mindestens zehn Transporte mit Ziel- oder Quellort
-in der Südschweiz aufweisen.
+<sup>3</sup> Die Bewilligung ist auf höchstens 12 Monate zu beschränken; bei unveränderten Verhältnissen kann die Bewilligung verlängert werden.
 
-4 Der Anhang dieser Verordnung kann vom Eidgenössischen Departement für Um-
+<sup>4</sup>
 
-welt, Verkehr, Energie und Kommunikation geändert werden.
-Art. 2
+In der Bewilligung sind anzugeben:
 
-Bewilligungen
+- a. Name und Ort des Betriebs gemäss Artikel 1 Absatz 3,
+- b. Auflage, wonach der Fahrzeugführer jederzeit den Nachweis gemäss Artikel 1 Absatz 3 zu erbringen hat.
 
-1 Fahrten von und zu Betrieben nach Artikel 1 Absatz 3 sind nur auf Grund einer
+<sup>5</sup> Die Bewilligung kann jederzeit entzogen werden, namentlich wenn sie missbraucht wurde.
 
-schriftlichen Bewilligung zulässig.
-AS 2002 3187
-1
-SR 741.01
-2
-SR 741.41
+###### Art. 3 Strafbestimmung
 
-1
+Wer das Zeichen nach Anhang 4 VTS[^3] unerlaubterweise verwendet, um einen unrechtmässigen Vorteil zu erzielen, wird mit Busse nicht unter 500 Franken bestraft.[^4]
 
-741.631
-
-Strassenverkehr
-
-2 Die zuständigen Behörden der Kantone Tessin und Graubünden erteilen Bewilli-
-
-gungen für jene Betriebe, die für die Wirtschaft des jeweiligen Kantonsgebiets von
-besonderer Bedeutung sind.
-3 Die Bewilligung ist auf höchstens 12 Monate zu beschränken; bei unveränderten
-
-Verhältnissen kann die Bewilligung verlängert werden.
-4 In der Bewilligung sind anzugeben:
-
-a.
-
-Name und Ort des Betriebs gemäss Artikel 1 Absatz 3,
-
-b.
-
-Auflage, wonach der Fahrzeugführer jederzeit den Nachweis gemäss Artikel
-1 Absatz 3 zu erbringen hat.
-
-5 Die Bewilligung kann jederzeit entzogen werden, namentlich wenn sie missbraucht
-
-wurde.
-Art. 3
-
-Strafbestimmung
-
-Wer das Zeichen nach Anhang 4 VTS3 unerlaubterweise verwendet, um einen unrechtmässigen Vorteil zu erzielen, wird mit Haft oder Busse nicht unter 500 Franken
-bestraft.
-Art. 4
-
-Inkrafttreten
+###### Art. 4 Inkrafttreten
 
 Diese Verordnung tritt am 23. September 2002 in Kraft.
 
-3
-
-2
-
-SR 741.41
-
-S-Verkehr
-
-741.631
-
 Anhang
+
 (Art. 1 Abs. 3)
+
 Folgende Kantone gelten als besonders bedeutsam für die Wirtschaft der Südschweiz:
+
 A. Wirtschaftsraum Nationalstrassenachse N2:
-1.
 
-Aargau
-
-2.
-
-Basel-Land
-
-3.
-
-Basel-Stadt
-
-4.
-
-Luzern
-
-5.
-
-Nidwalden
-
-6.
-
-Obwalden
-
-7.
-
-Solothurn
-
-8.
-
-Tessin
-
-9.
-
-Uri
+- 1. Aargau
+- 2. Basel-Land
+- 3. Basel-Stadt
+- 4. Luzern
+- 5. Nidwalden
+- 6. Obwalden
+- 7. Solothurn
+- 8. Tessin
+- 9. Uri
 
 B. Wirtschaftsraum Nationalstrassenachse N4:
-1.
 
-Schaffhausen
-
-2.
-
-Schwyz
-
-3.
-
-Thurgau
-
-4.
-
-Zug
-
-5.
-
-Zürich
+- 1. Schaffhausen
+- 2. Schwyz
+- 3. Thurgau
+- 4. Zug
+- 5. Zürich
 
 C. Wirtschaftsraum Nationalstrassenachse N13:
-1.
 
-Appenzell-Innerrhoden
+- 1. Appenzell-Innerrhoden
+- 2. Appenzell-Ausserrhoden
+- 3. Glarus
+- 4. Graubünden
+- 5. St. Gallen
 
-2.
-
-Appenzell-Ausserrhoden
-
-3.
-
-Glarus
-
-4.
-
-Graubünden
-
-5.
-
-St. Gallen
-
-3
-
-741.631
-
-4
-
-Strassenverkehr
+[^1]: SR 741.01
+[^2]: SR 741.41
+[^3]: SR 741.41
+[^4]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
