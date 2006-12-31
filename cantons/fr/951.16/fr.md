@@ -1,192 +1,140 @@
 ---
 jurisdiction: "FR"
 number: "951.16"
-title: "Beschluss über die örtlichen Aufenthaltstaxen"
+title: "Verordnung über die örtlichen Aufenthaltstaxen"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/23496/fr"
+version: "2007-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/951.16/versions/5739/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5333"
-format: "pdf"
+format: "lexwork"
 ---
 
 951.16
-Arrêté
-du 7 février 2000
 
-fixant les taxes locales de séjour
+Ordonnance fixant les taxes locales de séjour
 
-Le Conseil d’Etat du canton de Fribourg
-Vu la loi du 20 septembre 1990 sur le tourisme ;
-Vu le règlement du 12 mars 1991 d’exécution de la loi précitée ;
-Considérant :
-Le tarif des taxes locales de séjour est demeuré inchangé depuis le
-1er janvier 1995. Compte tenu de l’augmentation du coût de la vie survenue
-dans l’intervalle et afin de donner aux sociétés de développement (des
-catégories 1 et 2) qui exploitent un office de tourisme permanent les
-moyens adéquats pour accomplir leurs tâches, ce tarif doit être adapté.
-Le montant maximal des taxes locales de séjour perçues par les sociétés de
-développement des catégories 3 et 4 n’est en revanche pas modifié.
-Sur la proposition de la Direction de l’économie, des transports et de
-l’énergie,
+(OTLS)
 
-Arrête :
-Art. 1
-Le montant maximal des taxes locales de séjour dans les établissements
-hôteliers ou analogues, apparthôtels, motels, établissements de cure ou
-paramédicaux et tous les autres établissements d’hébergement similaires
-est le suivant :
-a) 1 fr. 55 par nuitée et par personne pour les sociétés de développement
-de la catégorie 1 ;
-b) 1 fr. 30 par nuitée et par personne pour les sociétés de développement
-de la catégorie 2 ;
-c) 95 centimes par nuitée et par personne pour les sociétés de
-développement de la catégorie 3 ;
-1
+du 02.10.2006 (version entrée en vigueur le 01.01.2007)
 
-Taxes locales de séjour – A
+Le Conseil d'Etat du canton de Fribourg
 
-951.16
+Vu la loi du 13 octobre 2005 sur le tourisme;
 
-d) 80 centimes par nuitée et par personne pour les sociétés de
-développement de la catégorie 4.
-Art. 2
-Le montant maximal des taxes locales de séjour dans les institutions à
-service hôtelier en tout genre, centres de formation, résidences secondaires,
-immobilières ou mobilières, ainsi que dans les chalets et appartements de
-vacances et dans les logements ou chambres en location est le suivant :
-a) 1 fr. 30 par nuitée et par personne pour les sociétés de développement
-de la catégorie 1 ;
-b) 1 fr. 05 par nuitée et par personne pour les sociétés de développement
-de la catégorie 2 ;
-c) 80 centimes par nuitée et par personne pour les sociétés de
-développement de la catégorie 3 ;
-d) 65 centimes par nuitée et par personne pour les sociétés de
-développement de la catégorie 4.
-Art. 3
-Le montant maximal des taxes locales de séjour dans les tentes, caravanes
-tractées ou autotractées est le suivant :
-a) 1 fr. 10 par nuitée et par personne pour les sociétés de développement
-de la catégorie 1 ;
-b) 90 centimes par nuitée et par personne pour les sociétés de
-développement de la catégorie 2 ;
-c) 65 centimes par nuitée et par personne pour les sociétés de
-développement de la catégorie 3 ;
-d) 55 centimes par nuitée et par personne pour les sociétés de
-développement de la catégorie 4.
-Art. 4
-Le montant maximal des taxes locales de séjour dans les bateaux habitables
-est le suivant :
-a) 80 centimes par nuitée et par personne pour les sociétés de
-développement de la catégorie 1 ;
-b) 70 centimes par nuitée et par personne pour les sociétés de
-développement de la catégorie 2 ;
-c) 50 centimes par nuitée et par personne pour les sociétés de
-développement de la catégorie 3 ;
-2
+Vu le règlement du 21 février 2006 sur le tourisme;
 
-Taxes locales de séjour – A
+Considérant:
 
-951.16
+Le tarif des taxes locales de séjour est demeuré inchangé depuis le 1<sup>er</sup> janvier 2001. Compte tenu de l'augmentation du coût de la vie et de l'amélioration de l'offre touristique survenues dans l'intervalle, et afin de donner aux sociétés de développement, notamment à celles qui exploitent un office de tourisme permanent (catégorie 1), les moyens adéquats pour accomplir leurs tâches, le montant maximal des taxes locales de séjour doit être adapté.
 
-d) 40 centimes par nuitée et par personne pour les sociétés de
-développement de la catégorie 4.
-Art. 5
-Le montant maximal des taxes locales de séjour dans les auberges de
-jeunesse, maisons d’hébergement collectif, cabanes ou maisons de clubs et
-dans tous les autres établissements similaires est le suivant :
-A. Tarif adultes
-a) 1 fr. 10 par nuitée et par personne pour les sociétés de développement
-de la catégorie 1 ;
-b) 1 franc par nuitée et par personne pour les sociétés de développement
-de la catégorie 2 ;
-c) 65 centimes par nuitée et par personne pour les sociétés de
-développement de la catégorie 3 ;
-d) 55 centimes par nuitée et par personne pour les sociétés de
-développement de la catégorie 4.
-B. Tarif enfants
-a) 55 centimes par nuitée et par
-développement de la catégorie 1 ;
-b) 50 centimes par nuitée et par
-développement de la catégorie 2 ;
-c) 35 centimes par nuitée et par
-développement de la catégorie 3 ;
-d) 25 centimes par nuitée et par
-développement de la catégorie 4.
+Compte tenu de la prise en compte régionale des prestations à la disposition des hôtes et en raison de la réduction, dès le 1<sup>er</sup> janvier 2007, du nombre de sociétés de développement reconnues, celles-ci sont désormais classées en deux catégories (au lieu de quatre précédemment).
 
-personne pour les sociétés de
-personne pour les sociétés de
-personne pour les sociétés de
-personne pour les sociétés de
+Sur la proposition de la Direction de l'économie et de l'emploi,
 
-Art. 6
-Le montant maximal des taxes locales de séjour dans les instituts,
-pensionnats, université, appartements et chambres pour étudiants et dans
-tous les autres établissements ou logements similaires est le suivant :
-a) 3 francs par mois et fraction de mois supérieure à dix jours pour les
-sociétés de développement de la catégorie 1 ;
-b) 3 francs par mois et fraction de mois supérieure à dix jours pour les
-sociétés de développement de la catégorie 2 ;
+Arrête:
 
-3
+###### Art. 1
 
-Taxes locales de séjour – A
+<sup>1</sup> Le montant maximal des taxes locales de séjour dans les établissements hôteliers ou analogues, apparthôtels, motels, établissements de cure ou paramédicaux et tous les autres établissements d'hébergement similaires est le suivant:
 
-951.16
+- a) 1 fr. 80 par nuitée et par personne pour les sociétés de développement de la catégorie 1;
+- b) 1 fr. 20 par nuitée et par personne pour les sociétés de développement de la catégorie 2.
 
-c) 2 francs par mois et fraction de mois supérieure à dix jours pour les
-sociétés de développement de la catégorie 3 ;
-d) 2 francs par mois et fraction de mois supérieure à dix jours pour les
-sociétés de développement de la catégorie 4.
-Art. 7
-La classification des sociétés de développement prévue par l’article 31 al.
-1 de la loi du 20 septembre 1990 sur le tourisme figure en annexe au
-présent arrêté.
-Art. 8
-La taxe locale de séjour s’ajoute à la taxe cantonale de séjour.
-Art. 9
-L’arrêté du 13 septembre 1994 fixant les taxes locales de séjour (RSF
-951.16) est abrogé.
-Art. 10
-1 Le présent arrêté entre en vigueur le 1er janvier 2001.
-2 Il est publié dans la Feuille officielle et inséré dans le Bulletin des lois.
+###### Art. 2
 
-Classification des sociétés de développement
-du canton de Fribourg
-1. Sociétés de développement de la catégorie 1 :
-– Charmey, Châtel-sur-Montsalvens, Cerniat et Crésuz
-– Fribourg et environs
-– Morat et environs
-2. Sociétés de développement de la catégorie 2 :
-– Bulle et environs
-– Châtel-Saint-Denis / Les Paccots
-– Estavayer-le-Lac et environs
-– Gruyères / Moléson
-– Schwarzsee, Plaffeien et environs
-3. Sociétés de développement de la catégorie 3 :
-– Broc, Botterens, Villarbeney et Morlon
-4
+<sup>1</sup> Le montant maximal des taxes locales de séjour dans les institutions à service hôtelier en tout genre, centres de formation, résidences secondaires, immobilières ou mobilières, ainsi que dans les chalets et appartements de vacances et dans les logements ou chambres en location est le suivant:
 
-Taxes locales de séjour – A
+- a) 1 fr. 50 par nuitée et par personne pour les sociétés de développement de la catégorie 1;
+- b) 1 franc par nuitée et par personne pour les sociétés de développement de la catégorie 2.
 
-951.16
+###### Art. 3
 
-– Cheyres / Châbles
-– Delley / Portalban / Gletterens
-– Düdingen
-– Jaun / Im Fang
-– Lac de la Gruyère
-– Marly et environs
-– Plasselb
-– Romont
-– Vully
-4. Sociétés de développement de la catégorie 4 :
-– Attalens
-– Ecuvillens-Posieux
-– Granges
-– Heitenried–St. Antoni
-– Intyamon
-– Kerzers
-– Le Pâquier
-– Semsales
+<sup>1</sup> Le montant maximal des taxes locales de séjour dans les tentes, caravanes tractées ou autotractées est le suivant:
 
-5
+- a) 1 fr. 30 par nuitée et par personne pour les sociétés de développement de la catégorie 1;
+- b) 90 centimes par nuitée et par personne pour les sociétés de développement de la catégorie 2.
+
+<sup>2</sup> La taxe due est réduite de 50 % pour les enfants de moins de 16 ans, non accompagnés de leurs parents ou représentants légaux.
+
+###### Art. 4
+
+<sup>1</sup> Le montant maximal des taxes locales de séjour dans les bateaux habitables est le suivant:
+
+- a) 90 centimes par nuitée et par personne pour les sociétés de développement de la catégorie 1;
+- b) 70 centimes par nuitée et par personne pour les sociétés de développement de la catégorie 2.
+
+<sup>2</sup> La taxe due est réduite de 50 % pour les enfants de moins de 16 ans, non accompagnés de leurs parents ou représentants légaux.
+
+###### Art. 5
+
+<sup>1</sup> Le montant maximal des taxes locales de séjour dans les maisons d'hébergement collectif, auberges de jeunesse, cabanes ou maisons de clubs et dans tous les autres établissements similaires est le suivant:
+
+- a) 1 fr. 30 par nuitée et par personne pour les sociétés de développement de la catégorie 1;
+- b) 90 centimes par nuitée et par personne pour les sociétés de développement de la catégorie 2.
+
+<sup>2</sup> La taxe due est réduite de 50 % pour les enfants de moins de 16 ans, non accompagnés de leurs parents ou représentants légaux.
+
+###### Art. 6
+
+<sup>1</sup> Le montant maximal des taxes locales de séjour dans les instituts, pensionnats, hautes écoles, appartements et chambres pour étudiants et dans tous les autres établissements ou logements similaires est le suivant:
+
+- a) 4 francs par mois et fraction de mois supérieure à dix jours pour les sociétés de développement de la catégorie 1;
+- b) 3 francs par mois et fraction de mois supérieure à dix jours pour les sociétés de développement de la catégorie 2.
+
+###### Art. 7
+
+<sup>1</sup> La classification des sociétés de développement prévue par l'article 34 al. 2 de la loi du 13 octobre 2005 sur le tourisme figure dans l'annexe 1 à la présente ordonnance.
+
+###### Art. 8
+
+<sup>1</sup> La taxe locale de séjour s'ajoute à la taxe cantonale et, le cas échéant, à la taxe régionale de séjour.
+
+###### Art. 9
+
+<sup>1</sup> L'arrêté du 7 février 2000 fixant les taxes locales de séjour (RSF 951.16) est abrogé.
+
+###### Art. 10
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2007.
+
+# A1 ANNEXE 1 – Classification des sociétés de développement du canton de Fribourg (art. 7)
+
+###### Art. A1-1
+
+<sup>1</sup> Les sociétés de développement de la catégorie 1 sont:
+
+- a) Fribourg Tourisme
+- b) Schwarzsee, Plaffeien et environs
+- c) Bulle et environs
+- d) Charmey, Châtel-sur-Montsalvens, Cerniat et Crésuz
+- e) Gruyères / Moléson
+- f) Morat Tourisme
+- g) Romont
+- h) Estavayer-le-Lac et environs
+- i) Châtel-Saint-Denis / Les Paccots
+
+<sup>2</sup> Les sociétés de développement de la catégorie 2 sont:
+
+- a) Düdingen
+- b) Broc, Botterens, Villarbeney et Morlon
+- c) Intyamon
+- d) Jaun / Im Fang
+- e) Lac de la Gruyère
+- f) Kerzers
+- g) Vully Tourisme
+- h) Cheyres / Châbles
+- i) Delley / Portalban / Gletterens
+
+2006_102
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 02.10.2006 | Acte | acte de base | 01.01.2007 | 2006_102 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 02.10.2006 | 01.01.2007 | 2006_102 |
