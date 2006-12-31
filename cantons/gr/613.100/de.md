@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.100"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/44052/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/44054/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8189"
 format: "pdf"
 ---
@@ -13,16 +13,19 @@ format: "pdf"
 Gestützt auf Art. 39 des Polizeigesetzes 1 des Kantons Graubünden vom 20. Oktober 2004
 von der Regierung erlassen am 21. Juni 2005
 I.
-Art.
 
 Führung und Organisation
+
+Art.
+1
+
 1
 
 Unterstellung, Leitung und Zusammensetzung
 
-1 Die Kantonspolizei ist dem Justiz-, Polizei- und Sanitätsdepartement unterstellt. Sie steht unter der Leitung der
+2 Die Kantonspolizei ist dem Departement für Justiz, Sicherheit und Gesundheit unterstellt. Sie steht unter der Leitung
 
-Polizeikommandantin oder des Polizeikommandanten.
+der Polizeikommandantin oder des Polizeikommandanten.
 2 Die Kantonspolizei setzt sich aus Korpsangehörigen (Polizistinnen und Polizisten), Sicherheitsassistentinnen und
 
 Sicherheitsassistenten sowie Zivilangestellten zusammen.
@@ -103,8 +106,8 @@ Polizeikommandant kann im Rahmen der Gradstruktur Verschiebungen vornehmen.
 a)
 
 Oberes Kader
-Oberst, Oberstleutnant (Oberstlt), Major (Maj), Hauptmann (Hptm), Oberleutnant (Oblt), Leutnant (Lt)
 
+Oberst, Oberstleutnant (Oberstlt), Major (Maj), Hauptmann (Hptm), Oberleutnant (Oblt), Leutnant (Lt)
 b)
 
 Mittleres Kader
@@ -118,8 +121,8 @@ Wachtmeister mit besonderen Aufgaben (Wm mbA), Wachtmeister (Wm)
 d)
 
 Mannschaft
-Wachtmeister (Wm), Korporal mit besonderen Aufgaben (Kpl mbA), Korporal (Kpl), Gefreiter (Gfr),
-Polizistin/Polizist (Pol)
+Wachtmeister (Wm), Korporal mit besonderen Aufgaben (Kpl mbA), Korporal (Kpl), Gefreiter (Gfr), Polizistin/Polizist
+(Pol)
 
 5 Die Mannschaftsgrade mit Ausnahme des Wachtmeisters (Wm) werden nicht der Gradstruktur zugeordnet.
 
@@ -199,6 +202,7 @@ Art.
 Dienstbereitschaft
 
 Die Mitarbeitenden haben auch ausserhalb ihrer Dienstzeit einem Aufgebot Folge zu leisten.
+
 Art.
 
 13
@@ -295,14 +299,12 @@ Rückerstattungspflicht
 Ausbildungskosten zurückzuerstatten.
 2 Die Rückerstattungspflicht beträgt beim Austritt:
 
-während der Polizeischule bis zum Abschluss des praktischen
-Dienstes
-
-Fr. 5 000.–
-
+während der Polizeischule bis zum Abschluss des praktischen Dienstes
 anschliessend bis zum Abschluss der Polizeischule
 
 Fr. 25 000.–
+
+Fr. 5 000.–
 
 im 1. Dienstjahr
 
@@ -414,16 +416,15 @@ Art.
 Polizeiliche Unterstützung
 
 Über polizeiliche Unterstützung von maximal 250 Manntagen im Sinne von Artikel 4 Absatz 2 und 3 des
-Polizeigesetzes 2 entscheidet die Polizeikommandantin oder der Polizeikommandant.
+Polizeigesetzes 3 entscheidet die Polizeikommandantin oder der Polizeikommandant.
 Art.
 
 31
 
 Unterstützung durch auswärtige Polizeikräfte
 
-Leisten Polizistinnen und Polizisten gemäss Artikel 4 des Polizeigesetzes 3 Hilfe, unterstehen sie nur im Rahmen dieser
+Leisten Polizistinnen und Polizisten gemäss Artikel 4 des Polizeigesetzes 4 Hilfe, unterstehen sie nur im Rahmen dieser
 Hilfeleistung auf dem Kantonsgebiet dem Polizeikommando. Sie haben in diesem Fall die gleichen Kompetenzen und
-
 Pflichten wie die Mitarbeitenden der Kantonspolizei. Personal- und versicherungsrechtlich bleiben sie ihrem Stammkorps
 unterstellt.
 Art.
@@ -432,7 +433,7 @@ Art.
 
 Polizeiliche Zusammenarbeit mit den Gemeinden
 
-1 Über die gegenseitige Unterstützung im Sinne von Artikel 5 Absatz 1 und 2 des Polizeigesetzes 4 entscheidet die
+1 Über die gegenseitige Unterstützung im Sinne von Artikel 5 Absatz 1 und 2 des Polizeigesetzes 5 entscheidet die
 
 Polizeikommandantin oder der Polizeikommandant.
 2 Ein Kostenersatz nach Artikel 5 Absatz 1 des Polizeigesetzes ist ausgeschlossen, soweit eine vertraglich vereinbarte
@@ -447,7 +448,7 @@ Polizeiliche Massnahmen
 Über die folgenden polizeilichen Massnahmen entscheidet der Pikettoffizier:
 a)
 
-Anhaltung gemäss Artikel 9 Absatz 4 des Polizeigesetzes 5 ,
+Anhaltung gemäss Artikel 9 Absatz 4 des Polizeigesetzes 6 ,
 
 b)
 
@@ -471,7 +472,7 @@ Art.
 
 Kostenersatz
 
-Die Gebühren für die Leistungen der Kantonspolizei werden in einer separaten Gebührenverordnung 6 geregelt.
+Die Gebühren für die Leistungen der Kantonspolizei werden in einer separaten Gebührenverordnung 7 geregelt.
 VI.
 Art.
 
@@ -487,7 +488,7 @@ absolvieren.
 2 Erfolgt der Dienst bewaffnet, erfordert dies die Ausbildung zur Polizistin oder zum Polizisten mit eidgenössischem
 
 Fachausweis.
-3 Es gelten die gleichen Übergangsbestimmungen wie bei der Einführung der eidgenössischen Berufsprüfung. 7
+3 Es gelten die gleichen Übergangsbestimmungen wie bei der Einführung der eidgenössischen Berufsprüfung. 8
 
 Art.
 
@@ -511,7 +512,7 @@ Geltungsbereich
 1 Die Bestimmungen dieses Abschnitts gelten für die Bearbeitung personen-, fall- und sachbezogener Daten durch die
 
 Kantonspolizei soweit sie nicht als Gerichtspolizei tätig ist.
-2 Die Bearbeitung gerichtspolizeilicher Daten untersteht der Strafprozessordnung 8 . Dies betrifft sämtliche Daten, welche
+2 Die Bearbeitung gerichtspolizeilicher Daten untersteht der Strafprozessordnung 9 . Dies betrifft sämtliche Daten, welche
 
 zur Abklärung einer strafbaren Handlung erhoben werden.
 3 Für Daten, welche in Systemen des Bundes bearbeitet werden, gelten die bundesrechtlichen Bestimmungen.
@@ -531,14 +532,13 @@ entgegennehmen oder im Abrufverfahren anfragen.
 3 Kantonale und kommunale Amtsstellen oder Behörden sowie meldepflichtige Private können für die Kantonspolizei
 
 relevante Daten im Abrufverfahren zugänglich machen.
-
 Art.
 
 39
 
 Daten über gewaltbereite Personen
 
-1 Daten über gewaltbereite Personen nach Artikel 28 des Polizeigesetzes 9 werden bearbeitet, wenn der Verdacht auf
+1 Daten über gewaltbereite Personen nach Artikel 28 des Polizeigesetzes 10 werden bearbeitet, wenn der Verdacht auf
 
 eine strafbare Handlung besteht.
 2 Die Prüfung der Gewaltbereitschaft erfolgt auf gerichtspolizeilichem Weg.
@@ -570,7 +570,7 @@ Einsichtsrecht
 
 1 Jedermann kann bei der Kantonspolizei Einsicht über die seine Person betreffenden Daten verlangen. Die
 
-Einschränkungen richten sich nach dem kantonalen Datenschutzgesetz 10 .
+Einschränkungen richten sich nach dem kantonalen Datenschutzgesetz 11 .
 2 Die betroffene Person kann deren Berichtigung verlangen, sofern unrichtige Daten gespeichert sind.
 3 Die betroffene Person kann die Löschung der Daten, die sie betreffen, beantragen, wenn sie begründen kann, weshalb
 
@@ -602,8 +602,8 @@ Art.
 In-Kraft-Treten, Aufheben bisherigen Rechts
 
 Diese Verordnung tritt auf den 1. Juli 2005 in Kraft. Gleichzeitig werden das Dienst- und Organisationsreglement der
-Kantonspolizei vom 24. August 1987 11 und das Rekrutierungs- und Beförderungsreglement der Kantonspolizei
-Graubünden vom 27. Oktober 1998 12 aufgehoben.
+Kantonspolizei vom 24. August 1987 12 und das Rekrutierungs- und Beförderungsreglement der Kantonspolizei
+Graubünden vom 27. Oktober 1998 13 aufgehoben.
 Endnoten
 1
 
@@ -611,7 +611,7 @@ BR 613.000
 
 2
 
-BR 613.000
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4299; am 1. Januar 2007 in Kraft getreten
 
 3
 
@@ -627,28 +627,32 @@ BR 613.000
 
 6
 
-BR 613.140
+BR 613.000
 
 7
 
-Art. 30 Regelement des SPI über die Berufsprüfung für Polizist/Polizistin, genehmigt vom EVD
+BR 613.140
 
 8
 
-BR 350.000
+Art. 30 Regelement des SPI über die Berufsprüfung für Polizist/Polizistin, genehmigt vom EVD
 
 9
 
-BR 613.000
+BR 350.000
 
 10
 
-BR 171.100
+BR 613.000
 
 11
 
-AGS 1987, 1827 und Änderungen gemäss Register AGS
+BR 171.100
 
 12
+
+AGS 1987, 1827 und Änderungen gemäss Register AGS
+
+13
 
 AGS 1998, 4270 und AGS 2000, 4582
