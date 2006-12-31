@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "823.1"
 title: "Gesetz zur Reinhaltung der Luft"
 lang: "de"
-version: "2004-06-01"
-source: "https://www.lexfind.ch/tolv/104371/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/104382/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20035"
 format: "pdf"
 ---
@@ -49,9 +49,9 @@ Art. 5
 ... [Aufgehoben am 18. 6. 2003]
 Art. 6
 3. Brände zu Übungszwecken
-Brände zu Übungs- und Vorführzwecken sind im Freien unter Vorbehalt der Verwendung von Brennstoffen
-nach Anhang 5 LRV [SR 814.318.142.1] gestattet; verboten ist die Verwendung von Heizöl «Mittel» oder
-«Schwer».
+Brände zu Übungs- und Vorführzwecken sind im Freien unter Vorbehalt der Verwendung von
+Brennstoffen nach Anhang 5 LRV [SR 814.318.142.1] gestattet; verboten ist die Verwendung von Heizöl
+«Mittel» oder «Schwer».
 III. Vollzug
 Art. 7
 Regierungsrat
@@ -239,7 +239,7 @@ Art. 22
 Strafen
 1 Wer vorsätzlich den Artikeln 2–6 dieses Gesetzes oder den gestützt darauf erlassenen Verfügungen
 
-zuwiderhandelt, wird mit Busse oder Haft bestraft.
+zuwiderhandelt, wird mit Busse [Fassung vom 14. 12. 2004] bestraft.
 2 Im übrigen gelten die Strafbestimmungen der Artikel 60–62 USG [SR 814.01].
 
 Art. 23
@@ -289,3 +289,5 @@ BAG 97–94, in Kraft am 1. 1. 1998
 Gemeindegesetz, BAG 98–57 (Art. 10), in Kraft am 1. 1. 1999
 18.6.2003 G
 über die Abfälle, BAG 04–14 (Art. 40), in Kraft am 1. 6. 2004
+14.12.2004 G
+über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
