@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "551.1"
 title: "Loi sur la police cantonale"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/50496/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50499/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9547"
 format: "pdf"
 ---
@@ -23,7 +23,8 @@ I. Dispositions générales
 Mission
 
 Article premier 1 La police cantonale a pour mission de veiller à la sécurité
-publique, de maintenir l'ordre et d'assurer l'exécution et l'observation des lois.
+publique, de maintenir l'ordre et d'assurer l'exécution et l'observation des
+lois.
 2
 
 Son rôle est préventif, éducatif et répressif.
@@ -79,28 +80,26 @@ Lorsque les deux polices collaborent, la direction des opérations est
 assumée en principe par la police cantonale.
 3
 
-Les agents des polices communales ont, lorsqu'ils sont appelés, en fonction
-de leur formation, à collaborer avec la police cantonale, les mêmes
+Les agents des polices communales ont, lorsqu'ils sont appelés, en
+fonction de leur formation, à collaborer avec la police cantonale, les mêmes
 compétences et devoirs que celle-ci sur l'ensemble du territoire cantonal.
 4
 
 Le Département peut, d'entente avec les conseils communaux concernés,
-passer des conventions portant sur la coopération entre la police cantonale et
-les polices communales.
+passer des conventions portant sur la coopération entre la police cantonale
+et les polices communales.
 Coopération
 policière
 extracantonale
 
-Art. 6 1 La police cantonale coopère directement avec les autorités de police
-de la Confédération, des autres cantons, du corps des gardes-frontières et
-des pays limitrophes, en particulier dans le cadre de concordats et d'accords
-transfrontaliers.
+Art. 6 1 La police cantonale coopère directement avec les autorités de
+police de la Confédération, des autres cantons, du corps des gardesfrontières et des pays limitrophes, en particulier dans le cadre de
+concordats et d'accords transfrontaliers.
 2
 
-Elle est habilitée à transférer des données personnelles aux autres autorités
-de police pour autant que le transfert soit nécessaire à l'accomplissement de
-tâches de police.
-
+Elle est habilitée à transférer des données personnelles aux autres
+autorités de police pour autant que le transfert soit nécessaire à
+l'accomplissement de tâches de police.
 3
 
 Le Gouvernement peut, par voie de convention, régler la coopération
@@ -153,12 +152,11 @@ c) la gendarmerie territoriale;
 d) la section des opérations et de la circulation.
 2
 
-Le commandement regroupe le personnel chargé d'exécuter des tâches au
-profit de l'ensemble de la police cantonale. Les agents de la police travaillant
-en civil dans différents groupes spécialisés appartiennent au corps de la
-police judiciaire. Le corps de la gendarmerie comprend tous les agents de
-police travaillant en uniforme.
-
+Le commandement regroupe le personnel chargé d'exécuter des tâches
+au profit de l'ensemble de la police cantonale. Les agents de la police
+travaillant en civil dans différents groupes spécialisés appartiennent au
+corps de la police judiciaire. Le corps de la gendarmerie comprend tous les
+agents de police travaillant en uniforme.
 3
 
 Ces différentes sections collaborent étroitement sous la direction du
@@ -168,8 +166,8 @@ Commandant
 de la police
 cantonale
 
-Art. 11 Le responsable de la police cantonale porte le titre de commandant. Il
-dispose d'un secrétariat, des services généraux et du responsable de
+Art. 11 Le responsable de la police cantonale porte le titre de commandant.
+Il dispose d'un secrétariat, des services généraux et du responsable de
 l'informatique.
 
 3
@@ -188,9 +186,9 @@ Officiers de
 police
 
 Art. 13 1 Les officiers de la gendarmerie territoriale et de la section des
-opérations et de la circulation ont le grade de lieutenant, de premier lieutenant
-ou de capitaine, selon la répartition fixée dans une ordonnance du
-Gouvernement.
+opérations et de la circulation ont le grade de lieutenant, de premier
+lieutenant ou de capitaine, selon la répartition fixée dans une ordonnance
+du Gouvernement.
 2
 
 Les officiers de la police judiciaire ont le grade de commissaire, selon la
@@ -201,13 +199,13 @@ Le commandant et le chef de la police judiciaire sont, de par leur fonction,
 officiers de la police cantonale.
 4
 
-Le Code de procédure pénale de la République et Canton du Jura2) fixe les
-conditions pour acquérir le titre d'officier de police judiciaire (OPJ).
+Le Code de procédure pénale de la République et Canton du Jura2) fixe
+les conditions pour acquérir le titre d'officier de police judiciaire (OPJ).
 Matériel
 
 Art. 14 La police cantonale est dotée de l'armement, de l'équipement et de
-l'habillement nécessaires à l'accomplissement de ses tâches. Ce matériel est
-choisi par le Département sur proposition du commandant de la police
+l'habillement nécessaires à l'accomplissement de ses tâches. Ce matériel
+est choisi par le Département sur proposition du commandant de la police
 cantonale.
 C. Services généraux et responsable de l'informatique
 
@@ -219,8 +217,8 @@ attributions qui intéressent l'ensemble de la police cantonale. Ils sont
 directement subordonnés au commandant de la police cantonale.
 2
 
-Leurs attributions et leur composition sont fixées par le Gouvernement dans
-une ordonnance d'exécution.
+Leurs attributions et leur composition sont fixées par le Gouvernement
+dans une ordonnance d'exécution.
 D. Gendarmerie territoriale
 Mission
 
@@ -238,19 +236,18 @@ contraventions ou de délits et, en collaboration avec la police judiciaire, en
 présence de délits graves ou de crimes.
 3
 
-Elle assume des tâches de police de la circulation, seule ou en collaboration
-avec la section des opérations et de la circulation.
+Elle assume des tâches de police de la circulation, seule ou en
+collaboration avec la section des opérations et de la circulation.
 Organisation
 
 Art. 17 1 La gendarmerie territoriale est placée sous les ordres d'un chef
-ayant le grade de capitaine, qui est assisté d'un ou de plusieurs officiers ayant
-le grade de premier lieutenant ou de lieutenant.
+ayant le grade de capitaine, qui est assisté d'un ou de plusieurs officiers
+ayant le grade de premier lieutenant ou de lieutenant.
 2
 
 Elle est en outre composée de sous-officiers supérieurs (adjudants et
 sergents-majors), de sous-officiers (sergents et caporaux), d'appointés et de
 gendarmes, dont le nombre est arrêté par le Gouvernement.
-
 Uniforme
 
 Art. 18 1 Les agents de la gendarmerie territoriale portent l'uniforme, sauf
@@ -258,14 +255,15 @@ exceptions prévues dans l'ordonnance d'exécution.
 2
 
 Il est interdit à toute personne étrangère à la police cantonale de porter
-l'uniforme ou des vêtements pouvant être confondus avec celui-ci, sous peine
-d'arrêts ou d'amende; les objets constitutifs du corps du délit peuvent être
-saisis.
+l'uniforme ou des vêtements pouvant être confondus avec celui-ci, sous
+peine de l'amende; les objets constitutifs du corps du délit peuvent être
+saisis.6)
 E. Police judiciaire
+
 Mission
 
-Art. 19 La police judiciaire est spécialement chargée de la prévention et de la
-répression des crimes et des délits, ainsi que de l'identification de leurs
+Art. 19 La police judiciaire est spécialement chargée de la prévention et de
+la répression des crimes et des délits, ainsi que de l'identification de leurs
 auteurs.
 
 Organisation
@@ -289,8 +287,8 @@ F. Section des opérations et de la circulation
 Mission
 
 Art. 21 La section des opérations et de la circulation est chargée de la
-gestion du central d'engagement et de télécommunications, de la police de la
-route, des relevés techniques des accidents et de l'éducation routière.
+gestion du central d'engagement et de télécommunications, de la police de
+la route, des relevés techniques des accidents et de l'éducation routière.
 
 Organisation
 
@@ -309,10 +307,9 @@ l'uniforme, sauf exceptions prévues dans l'ordonnance d'exécution.
 2
 
 Il est interdit à toute personne étrangère à la police cantonale de porter
-l'uniforme ou des vêtements pouvant être confondus avec celui-ci, sous peine
-d'arrêts ou d'amende; les objets constitutifs du corps de délit peuvent être
-saisis.
-
+l'uniforme ou des vêtements pouvant être confondus avec celui-ci, sous
+peine de l'amende; les objets constitutifs du corps de délit peuvent être
+saisis.6)
 III. Statut des membres de la police cantonale
 Principe
 
@@ -320,8 +317,8 @@ Art. 24 Sous réserve des présentes dispositions, les membres de la police
 cantonale sont soumis aux lois et règlements qui fixent le statut et le
 traitement des fonctionnaires de l'Etat.
 Art. 25 1 Chaque membre de la police cantonale jouit du respect de ses
-droits fondamentaux, notamment du respect de sa dignité, de sa personne et
-de sa vie privée.
+droits fondamentaux, notamment du respect de sa dignité, de sa personne
+et de sa vie privée.
 2
 
 Les droits et les devoirs des agents de la police cantonale peuvent faire
@@ -331,8 +328,8 @@ d'admission
 
 Art. 26 1 Peut être nommée en qualité d'agent de la police cantonale, toute
 personne de citoyenneté suisse ou au bénéfice d'un permis d'établissement
-de type C qui a l'exercice des droits civils, jouit d'une bonne réputation, d'une
-bonne santé et remplit les conditions suivantes :
+de type C qui a l'exercice des droits civils, jouit d'une bonne réputation,
+d'une bonne santé et remplit les conditions suivantes :
 a) être âgée de 20 à 28 ans au plus;
 6
 
@@ -357,19 +354,17 @@ d'essai de douze mois conduisant à une nomination définitive comme
 inspecteur.
 3
 
-Les chances d'admission et de promotion sont les mêmes pour les femmes
-et les hommes.
-
+Les chances d'admission et de promotion sont les mêmes pour les
+femmes et les hommes.
 Postulation
 
-Art. 27 Les candidatures doivent être adressées au commandant de la police
-cantonale. Ce dernier vérifie si les candidats remplissent les conditions fixées
-par la mise au concours et par la loi.
+Art. 27 Les candidatures doivent être adressées au commandant de la
+police cantonale. Ce dernier vérifie si les candidats remplissent les
+conditions fixées par la mise au concours et par la loi.
 
 Nomination
 
-Art. 28
-Les membres de la police cantonale sont nommés par le
+Art. 28 Les membres de la police cantonale sont nommés par le
 Gouvernement.
 
 Promesse
@@ -377,24 +372,26 @@ solennelle
 
 Art. 29 Avant d'entrer en fonction, les membres de la police cantonale font,
 devant le chef du Département, la promesse solennelle suivante :
-"Je promets de défendre les libertés et les droits du peuple et des citoyens, de
-respecter la Constitution et les lois et de remplir consciencieusement les
+"Je promets de défendre les libertés et les droits du peuple et des citoyens,
+de respecter la Constitution et les lois et de remplir consciencieusement les
 devoirs de ma charge."
 
 Domicile
 
 Art. 30 Les agents de la police cantonale doivent élire domicile dans le
-Canton, dans un secteur déterminé par l'ordonnance d'exécution. Ils peuvent
-être tenus d'occuper un logement de service.
+Canton, dans un secteur déterminé par l'ordonnance d'exécution. Ils
+peuvent être tenus d'occuper un logement de service.
 
 Horaire de travail
 
 Art. 31 1 En dehors de l'horaire normal de travail prescrit, les agents de la
 police cantonale sont astreints à des services de piquet et de permanence
 durant lesquels ils peuvent être requis en tout temps.
+
 7
 
 551.1
+
 2
 
 Les agents de la police cantonale sont tenus d'intervenir, au besoin, même
@@ -402,26 +399,23 @@ s'ils ne sont pas de service. Ils ont alors droit à un congé d'une durée
 équivalente majorée conformément à l'ordonnance concernant le travail
 supplémentaire, le travail de nuit et le travail accompli hors des jours
 ouvrables par le personnel de l'Etat3).
-
 Déposition en
 justice
 
 Art. 32 1 Les agents de la police cantonale ne peuvent déposer en justice
 comme partie, témoin ou expert sur des faits dont ils ont eu connaissance
-dans l'exercice de leurs fonctions qu'avec l'autorisation écrite de leur autorité
-de nomination. Cette autorisation demeure nécessaire après la cessation des
-fonctions.
+dans l'exercice de leurs fonctions qu'avec l'autorisation écrite de leur
+autorité de nomination. Cette autorisation demeure nécessaire après la
+cessation des fonctions.
 2
 
 Cette autorisation n'est pas requise en cas de citation comme agent
 dénonciateur.
-
 3
 
-L'autorisation ne peut être refusée que si un intérêt public majeur l'exige. Au
-besoin, l'autorité compétente peut faire préciser les points sur lesquels doit
-porter la déposition des agents de la police cantonale.
-
+L'autorisation ne peut être refusée que si un intérêt public majeur l'exige.
+Au besoin, l'autorité compétente peut faire préciser les points sur lesquels
+doit porter la déposition des agents de la police cantonale.
 4
 
 Les mêmes règles s'appliquent à la production en justice de pièces
@@ -446,9 +440,9 @@ proportionnalité et d'intérêt public, ainsi que le principe d'opportunité.
 
 Ordres reçus
 
-Art. 35 Tout agent du corps de police se conforme aux ordres reçus sauf s'ils
-sont manifestement contraires aux principes de l'article 34 ou émanent d'une
-autorité qui ne dispose pas de compétences pour en donner.
+Art. 35 Tout agent du corps de police se conforme aux ordres reçus sauf
+s'ils sont manifestement contraires aux principes de l'article 34 ou émanent
+d'une autorité qui ne dispose pas de compétences pour en donner.
 
 8
 
@@ -460,13 +454,13 @@ d'identification
 
 Art. 36 1 Les agents de la police cantonale ont le droit d'exiger que toute
 personne qu'ils interpellent dans l'intérêt public établisse son identité. Ils
-doivent faire connaître préalablement leur qualité en présentant une pièce de
-légitimation.
+doivent faire connaître préalablement leur qualité en présentant une pièce
+de légitimation.
 2
 
-Lorsque la personne interpellée n'est pas en mesure de prouver son identité
-ou qu'un contrôle supplémentaire se révèle nécessaire, elle peut être conduite
-dans un poste ou un bureau de police pour y être identifiée.
+Lorsque la personne interpellée n'est pas en mesure de prouver son
+identité ou qu'un contrôle supplémentaire se révèle nécessaire, elle peut
+être conduite dans un poste ou un bureau de police pour y être identifiée.
 Recours aux
 armes
 
@@ -480,13 +474,13 @@ ultime moyen de contrainte :
 imminente;
 3. pour permettre à la police de s'acquitter de sa mission, notamment :
 a) lorsqu'une personne ayant commis ou étant fortement soupçonnée
-d'avoir commis un crime ou un délit grave, ou faisant courir à autrui un
-danger grave et imminent pour sa vie ou sa santé, tente de se
+d'avoir commis un crime ou un délit grave, ou faisant courir à autrui
+un danger grave et imminent pour sa vie ou sa santé, tente de se
 soustraire à une arrestation ou à une détention en cours d'exécution;
 b) pour libérer un otage;
 c) pour empêcher une atteinte criminelle grave et imminente à des
-installations servant à la collectivité et dont la destruction causerait un
-important préjudice.
+installations servant à la collectivité et dont la destruction causerait
+un important préjudice.
 3
 
 L'usage d'une arme à feu est précédé d'une sommation si la mission et les
@@ -512,8 +506,8 @@ V. Dispositions finales
 Dispositions
 d'application
 
-Art. 38 Le Gouvernement édicte les dispositions d'application de la présente
-loi.
+Art. 38 Le Gouvernement édicte les dispositions d'application de la
+présente loi.
 
 Abrogation
 
@@ -541,11 +535,14 @@ Le vice-chancelier : Jean-Claude Montavon
 3)
 4)
 5)
+6)
 
 RSJU 101
 RSJU 321.1
 RSJU 173.11.3
 RSJU 173.11
 1er janvier 2005
+Nouvelle teneur selon le ch. Xlll de la loi du 22 novembre 2006 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
 
 10
