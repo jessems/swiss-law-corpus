@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/735"
 title: "Ordonnance du 9 novembre 2005 sur la surveillance des entreprises d'assurance privées (Ordonnance sur la surveillance, OS)"
 short: "OS"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-735-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-735-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la surveillance des entreprises d’assurance privées
 (Ordonnance sur la surveillance, OS)
-du 9 novembre 2005 (Etat le 6 décembre 2005)
+du 9 novembre 2005 (Etat le 14 novembre 2006)
 
 Le Conseil fédéral suisse,
 vu la loi du 17 décembre 2004 sur la surveillance des assurances (LSA)1,
@@ -179,9 +179,8 @@ Principe
 
 plusieurs risques, la branche ou le risque exigeant le montant le plus élevé est pris en
 considération pour la fixation du capital minimum.
-2 L’exploitation ne peut commencer qu’après que le capital minimum a été entière-
+2 ...5
 
-ment versé.
 Art. 7
 
 Assurance sur la vie
@@ -216,6 +215,9 @@ Assurance dommages
 
 Pour les entreprises d’assurance qui exploitent l’assurance dommages, le capital
 minimum s’élève à:
+5
+
+Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4425).
 
 3
 
@@ -1853,13 +1855,7 @@ Assurance privée
 destinés à préparer des acquisitions, à augmenter le revenu ou à garantir des flux de
 paiement découlant des réserves techniques peuvent être affectés à la fortune liée.
 L’autorité de surveillance définit les limites et les conditions.
-Art. 80
-
-Immeubles d’habitation et commerciaux
-
-Pour l’affectation d’immeubles d’habitation et commerciaux situés en Suisse,
-l’assentiment de l’autorité de surveillance est nécessaire. Celle-ci détermine les
-informations et les documents qui doivent être fournis dans ce but.
+Art. 806
 Art. 81
 
 Biens admis pour les assurances vie liées à des participations
@@ -1867,7 +1863,7 @@ Biens admis pour les assurances vie liées à des participations
 1 La fortune liée pour la partie épargne des contrats d’assurance dans les branches
 
 d’assurance A2.1, A2.2 et A2.3 ne peut être constituée que de parts à des fonds de
-placements existants et soumis à la loi fédérale du 18 mars 19945 sur les fonds de
+placements existants et soumis à la loi fédérale du 18 mars 19947 sur les fonds de
 placement.
 2 La fortune liée pour la partie épargne des contrats d’assurance dans les branches
 
@@ -1906,7 +1902,8 @@ en tout temps négociables.
 
 investisseur unique dans la mesure où ceux-ci:
 
-5
+6
+7
 
 26
 
@@ -1922,9 +1919,6 @@ c.
 
 garantissent en tout temps la mainmise sur les placements individuels du
 fonds;
-RS 951.31
-
-Ordonnance sur la surveillance
 
 d.
 
@@ -1933,6 +1927,10 @@ effectuent des placements selon l’art. 79, et
 e.
 
 remplissent les conditions de l’art. 87.
+Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4425).
+RS 951.31
+
+Ordonnance sur la surveillance
 
 961.011
 
@@ -2427,7 +2425,7 @@ du fonds.
 
 l’exception de ceux qui servent à garantir la partie épargne des contrats d’assurances
 conclus dans les branches d’assurance A2.1, A2.2 et A2.3, figurent dans le bilan
-conformément à l’art. 667, al. 1 et 2, du code des obligations6.
+conformément à l’art. 667, al. 1 et 2, du code des obligations8.
 4 Avec
 
 l’autorisation de l’autorité de surveillance, l’entreprise d’assurance peut
@@ -2472,7 +2470,7 @@ fonction du risque, en particulier en ce qui concerne la négociabilité, les fr
 d’annulation et d’exécution, le risque de crédit ou l’importance des positions propres
 par rapport au volume du marché.
 
-6
+8
 
 34
 
@@ -2603,8 +2601,20 @@ droits et des obligations s’écartant fortement de la nature du contrat.
 
 2 Constitue également un abus le préjudice porté à une personne assurée ou à un
 
-ayant droit et qui est juridiquement ou actuariellement injustifiable.
+ayant droit par une inégalité de traitement importante et juridiquement ou actuariellement injustifiable.9
+
+9
+
+36
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4425).
+
+Ordonnance sur la surveillance
+
 Art. 118
+
+961.011
 
 Prestations d’assurance avec délai d’attente
 
@@ -2612,13 +2622,6 @@ Prestations d’assurance avec délai d’attente
 
 d’assurance ne perçoit plus de prime dès que l’assuré ne peut plus bénéficier de
 prestations.
-
-36
-
-Ordonnance sur la surveillance
-
-961.011
-
 2 Cette disposition ne s’applique pas à la libération des primes ni aux prestations
 
 découlant de contrats d’assurance collective.
@@ -2669,16 +2672,15 @@ Tables de mortalité et autres bases statistiques
 1 Pour la tarification des contrats d’assurance sur la vie, l’entreprise d’assurance
 
 utilise des tables de mortalité et d’autres bases statistiques reconnues par l’autorité
-de surveillance. Elle peut y intégrer les données statistiques provenant de son propre
-portefeuille d’assurés selon une procédure appropriée, reconnue par l’autorité de
-surveillance.
-
 37
 
 961.011
 
 Assurance privée
 
+de surveillance. Elle peut y intégrer les données statistiques provenant de son propre
+portefeuille d’assurés selon une procédure appropriée, reconnue par l’autorité de
+surveillance.
 2 L’entreprise d’assurance révise régulièrement ses propres bases statistiques utili-
 
 sées pour la tarification et les adapte au moins tous les dix ans, sur la base des
@@ -2737,8 +2739,9 @@ médical (garantie d’assurabilité).
 2 Lorsqu’elle accorde une garantie d’assurabilité, l’entreprise d’assurance limite les
 
 augmentations et règle les points suivants dans le contrat:
-
 38
+
+Ordonnance sur la surveillance
 
 a.
 
@@ -2747,8 +2750,6 @@ les limites de chaque augmentation;
 b.
 
 les limites de l’ensemble des modifications possibles;
-
-Ordonnance sur la surveillance
 
 961.011
 
@@ -2823,7 +2824,6 @@ Choix du capital
 
 Si l’entreprise d’assurance permet d’opter pour un capital, la prestation en capital
 doit être mentionnée dans les bases contractuelles. Dans ce cas, l’entreprise d’assurance ne peut opérer de déductions sur la valeur de rachat.
-
 39
 
 961.011
@@ -2890,7 +2890,7 @@ décès est de 2500 francs au maximum. Si l’enfant décède avant d’avoir at
 de douze ans révolus, le montant du capital que l’entreprise d’assurance est autorisée
 à payer en cas de décès est de 20 000 francs au maximum pour l’ensemble des
 contrats sur la tête de l’enfant en cours chez elle.
-3 Si elle dépasse la somme en cas de décès visée à l’al. 1, la somme des primes
+2 Si elle dépasse la somme en cas de décès visée à l’al. 1, la somme des primes
 payées pour l’enfant, majorée d’un intérêt de 5 %, doit être remboursée.
 
 Art. 132
@@ -3222,10 +3222,10 @@ des preneurs d’assurance (quote-part de distribution). La quote-part de distri
 comprend au moins 90 % des composantes (quote-part minimum).
 2 Si la composante épargne atteint 6 % ou plus de la réserve mathématique et que le
 taux minimum prévu à l’art. 15 de la loi fédérale du 25 juin 1982 sur la prévoyance
-professionnelle vieillesse, survivants et invalidité (LPP)7 correspond à deux tiers ou
+professionnelle vieillesse, survivants et invalidité (LPP)10 correspond à deux tiers ou
 moins de ce taux en pour-cent, les excédents sont répartis de la manière suivante:
 
-7
+10
 
 a.
 
@@ -3369,12 +3369,12 @@ du fonds d’excédents par année.
 2 Les parts d’excédents sont distribuées aux institutions de prévoyance en fonction
 
 de la part à la réserve mathématique, du cours des sinistres pour les risques assurés
-et des dépenses de gestion causées, tout en tenant compte de l’art. 68a LPP8.
+et des dépenses de gestion causées, tout en tenant compte de l’art. 68a LPP11.
 3 Pour des motifs particuliers, l’autorité de surveillance peut prononcer des déroga-
 
 tions à la règle des deux tiers selon l’al. 1.
 
-8
+11
 
 RS 831.40
 
@@ -3734,7 +3734,7 @@ aux serres, ainsi qu’aux vitrages et plantes de couche;
 g.
 
 aux installations nucléaires selon l’art. 3, let. d, de la loi fédérale du 21 mars
-2003 sur l’énergie nucléaire9.
+2003 sur l’énergie nucléaire12.
 
 2 Est réputé chantier de construction l’ensemble du terrain sur lequel se trouvent des
 
@@ -3753,7 +3753,7 @@ neige, les éboulements de rochers, les chutes de pierres et les glissements de 
 découvre les maisons dans le voisinage des choses assurées.
 3 Ne sont pas des dommages dus aux événements naturels:
 
-9
+12
 
 a.
 
@@ -3805,7 +3805,7 @@ b.
 
 les dommages dus aux tempêtes et à l’eau que subissent les bateaux lorsqu’ils se trouvent sur l’eau.
 
-Art. 175
+Art. 17513
 
 Franchise
 
@@ -3813,30 +3813,30 @@ Franchise
 
 a.
 
-dans l’assurance de l’inventaire du ménage, 200 francs par événement;
+dans l’assurance de l’inventaire du ménage, 500 francs par événement;
 
 b.
 
-dans l’assurance de l’inventaire agricole, 10 % de l’indemnité due par événement, mais 200 francs au minimum et 2000 francs au maximum;
+dans l’assurance de l’inventaire agricole, 10 % de l’indemnité due par événement, mais 1000 francs au minimum et 10 0000 francs au maximum;
 
 c.
 
 dans l’assurance des autres objets mobiliers, 10 % de l’indemnité due par
-événement, mais 500 francs au minimum et 10 000 francs au maximum;
+événement, mais 2500 francs au minimum et 50 000 francs au maximum;
 
 d.
 
 dans l’assurance des immeubles:
-1. 10 % de l’indemnité, mais au minimum 200 francs et au maximum
-2000 francs pour les bâtiments servant uniquement à l’habitation et à
+1. 10 % de l’indemnité, mais au minimum 1000 francs et au maximum
+10 000 francs pour les bâtiments servant uniquement à l’habitation et à
 des buts agricoles,
-2. 10 % de l’indemnité, mais au minimum 500 francs et au maximum
-10 000 francs pour tous les autres bâtiments.
+2. 10 % de l’indemnité, mais au minimum 2500 francs et au maximum
+50 000 francs pour tous les autres bâtiments.
 
 2 La franchise est déduite lors de chaque événement, une fois pour l’assurance des
 objets mobiliers et une fois pour l’assurance des bâtiments. Lorsqu’un événement
-touche plusieurs bâtiments d’un même preneur d’assurance pour lesquels des franchises différentes sont prévues, la franchise est de 500 francs au minimum et de
-10 000 francs au maximum.
+touche plusieurs bâtiments d’un même preneur d’assurance pour lesquels des franchises différentes sont prévues, la franchise est de 2500 francs au minimum et de
+50 000 francs au maximum.
 
 Art. 176
 
@@ -3847,19 +3847,24 @@ Limitation des prestations
 Suisse ont à verser en raison d’un événement assuré à un seul preneur d’assurance
 dépassent 25 millions de francs, ces indemnités seront alors réduites à ce montant.
 Une réduction plus importante selon l’al. 2 demeure réservée.
-2 Si les indemnités que toutes les entreprises d’assurance qui ont le droit d’opérer en
 
-Suisse ont à verser en raison d’un événement assuré dépassent 250 millions de
-francs, les indemnités revenant aux différents ayants droit seront réduites de sorte
-qu’elles ne dépassent pas ensemble ce montant.
-3 Les indemnités pour meubles et immeubles ne sont pas additionnées.
+13
 
 54
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4425).
 
 Ordonnance sur la surveillance
 
 961.011
 
+2 Si les indemnités que toutes les entreprises d’assurance qui ont le droit d’opérer en
+
+Suisse ont à verser en raison d’un événement assuré dépassent 1 milliard de francs,
+les indemnités revenant aux différents ayants droit seront réduites de sorte qu’elles
+ne dépassent pas ensemble ce montant.14
+3 Les indemnités pour meubles et immeubles ne sont pas additionnées.
 4 Des dommages qui surviennent en des moments et en des lieux distincts consti-
 
 tuent un seul événement s’ils dus à la même cause d’ordre atmosphérique ou tectonique.
@@ -3903,6 +3908,18 @@ situation de l’assurance des dommages dus aux événements naturels, en partic
 sur les primes, les dépenses pour sinistres (paiements effectués et provisions nécessaires pour sinistres à régler par année de statistique) et la somme d’assurance, ainsi
 que sur les sinistres qui ont entraîné l’application d’une limitation des prestations
 selon l’art. 176.
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4425).
+
+55
+
+961.011
+
+Assurance privée
+
 3 Les personnes chargées de l’élaboration de la statistique sur l’assurance des dom-
 
 mages dus aux événements naturels sont soumises au devoir de discrétion. Elles ne
@@ -3915,13 +3932,6 @@ Exceptions
 1 Les dommages dus à des événements naturels qui ne sont pas soumis à l’obligation
 
 d’assurance en vertu de l’art. 172 ne sont pas inclus dans la statistique.
-
-55
-
-961.011
-
-Assurance privée
-
 2 L’autorité de surveillance peut, sur demande motivée, dispenser une entreprise
 
 d’assurance de l’obligation de fournir des données au bureau de statistique ou, sur
@@ -3959,6 +3969,9 @@ Obligation d’enregistrement
 1 L’intermédiaire d’assurance n’est pas soumis à l’obligation de se faire inscrire dans
 
 le registre selon l’art. 43, al. 1, LSA:
+
+56
+
 a.
 
 si ses commissions proviennent en majorité d’une ou de deux entreprises
@@ -3976,6 +3989,10 @@ si des accords de collaboration ou autres arrangements qu’il a conclus avec
 une entreprise d’assurance entament sa liberté de choisir une entreprise
 d’assurance;
 
+Ordonnance sur la surveillance
+
+961.011
+
 d.
 
 s’il possède directement ou indirectement une participation s’élevant à plus
@@ -3990,13 +4007,6 @@ l’entreprise d’assurance.
 2 L’intermédiaire d’assurance n’est pas non plus soumis à l’obligation de se faire
 
 inscrire dans le registre selon l’art. 43, al. 1, LSA, si une entreprise d’assurance:
-
-56
-
-Ordonnance sur la surveillance
-
-961.011
-
 a.
 
 possède une participation de plus de 10 % dans le capital de son entreprise
@@ -4056,6 +4066,12 @@ civile professionnelle qui l’inclut dans la couverture.
 
 fournir une sûreté financière équivalente. L’autorité de surveillance décide dans
 chaque cas si la sûreté financière peut être considérée comme équivalente.
+57
+
+961.011
+
+Assurance privée
+
 4 La personne qui souhaite s’inscrire au registre en tant qu’intermédiaire aussi bien
 
 selon l’art. 43, al. 1, que selon l’art. 43, al. 2, LSA, doit prouver l’existence des
@@ -4068,12 +4084,6 @@ Registre
 
 registre contient les renseignements suivants concernant les intermédiaires
 d’assurance:
-57
-
-961.011
-
-Assurance privée
-
 a.
 
 leurs nom et adresse;
@@ -4124,6 +4134,9 @@ Modification de faits déterminants pour l’enregistrement
 1 Les intermédiaires inscrits communiquent les modifications suivantes à l’autorité
 
 de surveillance, dans les 15 jours à compter de celui où ils en ont connaissance:
+
+58
+
 a.
 
 un changement de nom;
@@ -4146,6 +4159,10 @@ e.
 le passage d’une activité d’intermédiation au sens de l’art. 43, al. 1, LSA à
 une activité d’intermédiaire au sens de l’art. 43, al. 2, LSA, ou vice-versa;
 
+Ordonnance sur la surveillance
+
+961.011
+
 f.
 
 le changement de l’entreprise d’assurance pour qui l’intermédiaire au sens
@@ -4163,12 +4180,6 @@ un changement d’adresse.
 2 L’entreprise d’assurance avec laquelle l’intermédiaire a conclu une assurance de
 
 responsabilité civile professionnelle en vertu de l’art. 186, al. 1, doit informer
-58
-
-Ordonnance sur la surveillance
-
-961.011
-
 immédiatement l’autorité de surveillance lorsque cette assurance est suspendue ou
 supprimée. Il en est de même lorsque la couverture descend en dessous du minimum
 prescrit.
@@ -4218,6 +4229,12 @@ d’assurance remet à l’autorité de surveillance un organigramme du groupe c
 dans lequel figurent toutes les entreprises du groupe. L’autorité de surveillance peut
 exiger la remise de ce document à intervalles plus rapprochés.
 
+59
+
+961.011
+
+Assurance privée
+
 2 Le groupe d’assurance annonce à l’autorité de surveillance, au plus tard lors de la
 
 conclusion du contrat, la création, l’acquisition ou la vente d’une participation
@@ -4226,13 +4243,7 @@ importante par l’une des entreprises du groupe.
 
 par une participation importante, en se fondant sur la taille et la complexité du
 groupe d’assurance.
-
-59
-
-961.011
 Art. 193
-
-Assurance privée
 
 Transactions internes
 
@@ -4291,6 +4302,10 @@ personnes physiques ou morales extérieures au groupe d’assurance, en vue de s
 valeurs minimales en tenant compte de la taille et de la complexité du groupe
 d’assurance.
 
+60
+
+Ordonnance sur la surveillance
+
 Section 2
 
 Gestion des risques
@@ -4299,16 +4314,11 @@ Art. 195
 
 But et contenu
 
+961.011
+
 Les art. 96 et 98 s’appliquent par analogie au but et au contenu de la gestion des
 risques.
-
-60
-
-Ordonnance sur la surveillance
-
 Art. 196
-
-961.011
 
 Documentation
 
@@ -4363,6 +4373,13 @@ entreprises non soumises à des exigences prudentielles de fonds propres.
 selon les art. 23 ss. L’autorité de surveillance détermine le calcul de la marge de
 solvabilité exigée pour les entreprises non soumises à des exigences prudentielles de
 fonds propres.
+
+61
+
+961.011
+
+Assurance privée
+
 4 Dans des cas exceptionnels, l’autorité de surveillance peut:
 
 a.
@@ -4375,12 +4392,7 @@ b.
 exclure certaines entreprises du calcul de la solvabilité du groupe, lorsque
 leur prise en compte serait inadéquate ou pourrait induire en erreur.
 
-61
-
-961.011
 Art. 200
-
-Assurance privée
 
 Marge de solvabilité disponible
 
@@ -4442,13 +4454,15 @@ annuellement que le groupe d’assurance respecte les obligations contenues dans
 présente ordonnance et qu’il applique les processus de contrôle de risques décrits
 dans la documentation visée à l’art. 196. Il rédige à ce sujet un rapport à l’attention
 de l’autorité de surveillance.
-2 L’autorité de surveillance fixe des directives pour la vérification. Elle peut autori-
-
-ser qu’une tierce personne, qualifiée et indépendante, effectue la vérification.
-
 62
 
 Ordonnance sur la surveillance
+
+961.011
+
+2 L’autorité de surveillance fixe des directives pour la vérification. Elle peut autori-
+
+ser qu’une tierce personne, qualifiée et indépendante, effectue la vérification.
 
 Chapitre 2
 
@@ -4458,11 +4472,8 @@ Art. 204
 
 Dispositions applicables
 
-961.011
-
 Les art. 191 à 198, 200 à 203 et 216 concernant les groupes d’assurance s’appliquent
 par analogie aux conglomérats d’assurance.
-
 Art. 205
 
 Répartition des entreprises entre les secteurs assurance et financier
@@ -4543,7 +4554,7 @@ les finances de la Confédération.
 2 L’autorité de surveillance peut faire figurer dans son budget un crédit global,
 
 conformément à l’art. 25, al. 1, de l’ordonnance du 11 juin 1990 sur les finances de
-la Confédération10.
+la Confédération15.
 
 Chapitre 2
 
@@ -4558,7 +4569,7 @@ Taxe de surveillance des entreprises d’assurance
 émoluments selon l’art. 212 sont couverts par une taxe de surveillance perçue chaque année auprès des entreprises d’assurance.
 2 Les coûts de la surveillance sont constitués par:
 
-10
+15
 
 64
 
@@ -4583,7 +4594,9 @@ d.
 les coûts non couverts de la surveillance des intermédiaires d’assurance
 selon l’art. 43, al. 2.
 
-RS 611.01
+[RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 1999 1167
+annexe ch. 5, 2000 198 art. 32 ch. 1, 2001 267 art. 33 ch. 2, 2003 537, 2004 4471 art. 15.
+RO 2006 1295 art. 76]. Voir actuellement l’O du 5 avril 2006 (RS 611.01).
 
 Ordonnance sur la surveillance
 
@@ -4611,7 +4624,7 @@ pour les entreprises qui n’exercent leur activité qu’en matière de réassu
 
 3 Pour les caisses-maladie soumises à la surveillance en vertu de l’art. 12, al. 3, de la
 
-loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)11, le montant déterminant est égal à la moitié des contributions encaissées dans les branches d’assurance soumises à la surveillance.
+loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)16, le montant déterminant est égal à la moitié des contributions encaissées dans les branches d’assurance soumises à la surveillance.
 4 Pour les groupes et les conglomérats d’assurance, la taxe de surveillance est cou-
 
 verte par les taxes payées par les entreprises d’assurance qui en font partie.
@@ -4625,7 +4638,7 @@ arrondie au franc.
 2 La taxe de surveillance est de 3000 francs au moins pour les entreprises d’assu-
 
 rance et de 1500 francs au moins pour les caisses-maladie soumises à la surveillance
-en vertu de l’article 12, al. 3, LAMal12.
+en vertu de l’article 12, al. 3, LAMal17.
 3 La taxe de surveillance échoit quatre semaines après la notification de la décision
 
 aux entreprises d’assurance.
@@ -4637,13 +4650,13 @@ Emolument
 
 niveau de fonction du personnel exécutant. Le montant de l’émolument se situe entre
 500 et 10 000 francs.
-2 Au surplus, l’ordonnance générale du 8 septembre 2004 sur les émoluments13
+2 Au surplus, l’ordonnance générale du 8 septembre 2004 sur les émoluments18
 
 s’applique.
 
-11
-12
-13
+16
+17
+18
 
 RS 832.10
 RS 832.10
@@ -4714,15 +4727,16 @@ d’assurance un délai de trois ans au maximum, à compter de l’entrée en vi
 la présente ordonnance, pour s’adapter aux nouvelles exigences en matière de capital
 minimum (art. 6 à 9), de cautionnement (art. 15, al. 2) et de marge de solvabilité
 disponible (art. 37 à 39).
-3 D’éventuelles réserves d’évaluation selon l’art. 37, al. 2, let. c, constituées sur des
 
-papiers-valeurs à taux d’intérêt fixe peuvent être prises en compte pendant cinq dans
 66
 
 Ordonnance sur la surveillance
 
 961.011
 
+3 D’éventuelles réserves d’évaluation selon l’art. 37, al. 2, let. c, constituées sur des
+
+papiers-valeurs à taux d’intérêt fixe peuvent être prises en compte pendant cinq dans
 les limites suivantes: ne peut être prise en compte pendant la période transitoire que
 la valeur la plus basse des réserves d’évaluation lors de la dernière clôture des comptes avant l’entrée en vigueur de la présente ordonnance ou de lors de l’évaluation
 suivante à la fin de l’exercice.
@@ -4731,8 +4745,9 @@ suivante à la fin de l’exercice.
 à 50), les dispositions suivantes s’appliquent:
 a.
 
-les entreprises d’assurance prennent toutes les mesures nécessaires pour déterminer le capital cible et le capital porteur de risques dans le délai de deux
-ans à compter de l’entrée en vigueur de la présente ordonnance;
+les entreprises d’assurance prennent toutes les mesures nécessaires pour
+déterminer le capital cible et le capital porteur de risques dans le délai de
+deux ans à compter de l’entrée en vigueur de la présente ordonnance;
 
 b.
 
@@ -4753,10 +4768,11 @@ ordonnance;
 
 e.
 
-les entreprises d’assurance qui exercent l’assurance sur la vie et qui ont atteint pour l’année 2005 un volume de primes dépassant le milliard de francs,
-déterminent le capital cible et le capital porteur de risques pour les affaires
-suisses, dans le cadre d’un exercice en situation réelle, dès l’entrée en
-vigueur de la présente ordonnance;
+les entreprises d’assurance qui exercent l’assurance sur la vie et qui ont
+atteint pour l’année 2005 un volume de primes dépassant le milliard de
+francs, déterminent le capital cible et le capital porteur de risques pour les
+affaires suisses, dans le cadre d’un exercice en situation réelle, dès l’entrée
+en vigueur de la présente ordonnance;
 
 f.
 
@@ -4785,15 +4801,15 @@ teurs à l’étranger, les participations et les prêts existants à l’intér
 ainsi que les placements collectifs qui ne répondent pas aux critères de l’art. 82
 peuvent être affectés à la fortune liée pendant trois ans au plus à compter de l’entrée
 en vigueur de la présente ordonnance.
-6 Au plus tard lors de la première information annuelle qui aura lieu après l’entrée en
-
-vigueur de la présente ordonnance en application de l’art. 130, let. e, l’entreprise
 67
 
 961.011
 
 Assurance privée
 
+6 Au plus tard lors de la première information annuelle qui aura lieu après l’entrée en
+
+vigueur de la présente ordonnance en application de l’art. 130, let. e, l’entreprise
 d’assurance fournit aux preneurs d’assurance un avenant au contrat, contenant les
 détails de la participation aux excédents selon l’art. 130. Cet avenant doit correspondre aux données contenues dans le plan d’exploitation.
 7 Les informations selon l’art. 140 «Devoirs d’information» doivent être communi-
@@ -4814,7 +4830,7 @@ plan d’exploitation.
 d’assurance sur la vie et qui, à la date de l’entrée en vigueur de la présente ordonnance, avaient inclus le paiement d’une indemnité de décès dans des couvertures
 d’assurance avec des prestations limitées en cas d’accident, de maladie ou d’invalidité, comme par exemple l’assurance par abonnement à un périodique, peuvent
 maintenir cet arrangement concernant l’indemnité de décès jusqu’à l’échéance du
-contrat ou jusqu’à la survenance du cas d’assurance. Pour les caisses-maladie reconnues, l’art. 14 de l’ordonnance du 27 juin 1995 sur l’assurance-maladie14 est réservé.
+contrat ou jusqu’à la survenance du cas d’assurance. Pour les caisses-maladie reconnues, l’art. 14 de l’ordonnance du 27 juin 1995 sur l’assurance-maladie19 est réservé.
 11 Les conditions générales d’assurance et les tarifs qui ont été soumis pour approbation et pour lesquels la procédure d’examen est en cours lors de l’entrée en vigueur
 de la présente ordonnance, ne doivent plus être approuvés s’ils ne sont plus soumis à
 l’obligation d’approbation.
@@ -4829,11 +4845,8 @@ jusqu’à ce que l’autorité de surveillance ait statué sur leur demande.
 d’assurance s’appliquent aux contrats en cours, à l’exception des articles 118 et 120
 à 124. Les documents faisant partie du contrat doivent être adaptés dans le délai d’un
 an après l’entrée en vigueur de la présente ordonnance.
-15 Des demandes se référant à l’art. 90, al. 8, LSA doivent être remises à l’autorité
-de surveillance dans les quatre mois suivant l’entrée en vigueur de la LSA et de la
-présente ordonnance.
 
-14
+19
 
 68
 
@@ -4841,76 +4854,76 @@ RS 832.102
 
 Ordonnance sur la surveillance
 
-Art. 217
-
 961.011
+
+15 Des demandes se référant à l’art. 90, al. 8, LSA doivent être remises à l’autorité
+de surveillance dans les quatre mois suivant l’entrée en vigueur de la LSA et de la
+présente ordonnance.
+16 Les art. 175 et 176, al. 2, s’appliquent aux contrats d’assurance en cours au
+moment de l’entrée en vigueur de la modification du 18 octobre 2006 et à ceux qui
+sont conclus après cette date.20
+
+Art. 217
 
 Abrogation du droit en vigueur
 
 Les actes suivants sont abrogés:
-1.
 
-Arrêté du Conseil fédéral du 22 novembre 1978 concernant l’entrée en
-vigueur de la loi sur la surveillance des assurances et le maintien en vigueur
-de certains actes législatifs15;
-
-2.
-
-Ordonnance du 19 novembre 1997 sur l’utilisation des instruments financiers dérivés par les institutions d’assurance16;
-
-3.
-
-Ordonnance du 11 septembre 1931 sur la surveillance des institutions
-d’assurance privées17;
-
-4.
-
-Ordonnance du 11 février 1976 délimitant le champ d’application des dispositions sur la surveillance des assurances18;
-
-5.
-
-Ordonnance du 3 décembre 1979 sur l’exercice d’activités étrangères à
-l’assurance par les institutions d’assurance privées19;
-
-6.
-
-Arrêté du Conseil fédéral du 22 novembre 1955 sur l’assurance par abonnement à un périodique et l’assurance des acheteurs et de la clientèle20;
-
-7.
-
-Ordonnance du 18 novembre 1992 sur l’assurance de la protection juridique21;
-
-8.
-
-Ordonnance du 18 novembre 1992 sur l’assurance des dommages dus à des
-événements naturels22;
-
-9.
-
-Ordonnance du 29 novembre 1993 sur l’assurance directe sur la vie23;
-
-10. Ordonnance 8 septembre 1993 sur l’assurance directe autre que l’assurance
-sur la vie24;
-11. Ordonnance du 18 novembre 1992 sur la réserve d’équilibrage dans l’assurance-crédit25.
-Art. 218
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2006.
-
-15
-16
-17
-
-18
-19
 20
 21
 22
 23
+
 24
 25
+26
+27
+28
+29
 
+1.
+
+Arrêté du Conseil fédéral du 22 novembre 1978 concernant l’entrée en
+vigueur de la loi sur la surveillance des assurances et le maintien en vigueur
+de certains actes législatifs21;
+
+2.
+
+Ordonnance du 19 novembre 1997 sur l’utilisation des instruments financiers dérivés par les institutions d’assurance22;
+
+3.
+
+Ordonnance du 11 septembre 1931 sur la surveillance des institutions
+d’assurance privées23;
+
+4.
+
+Ordonnance du 11 février 1976 délimitant le champ d’application des dispositions sur la surveillance des assurances24;
+
+5.
+
+Ordonnance du 3 décembre 1979 sur l’exercice d’activités étrangères à
+l’assurance par les institutions d’assurance privées25;
+
+6.
+
+Arrêté du Conseil fédéral du 22 novembre 1955 sur l’assurance par abonnement à un périodique et l’assurance des acheteurs et de la clientèle26;
+
+7.
+
+Ordonnance du 18 novembre 1992 sur l’assurance de la protection juridique27;
+
+8.
+
+Ordonnance du 18 novembre 1992 sur l’assurance des dommages dus à des
+événements naturels28;
+
+9.
+
+Ordonnance du 29 novembre 1993 sur l’assurance directe sur la vie29;
+
+Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4425).
 [RO 1978 1856, 1985 885 art. 4, 1986 689 art. 6, 1988 116 ch. II al. 1 let. c]
 [RO 1998 84]
 [RS 10 301; RO 1979 1588, 1986 2529, 1988 116, 1990 787, 1992 2415,
@@ -4923,9 +4936,6 @@ La présente ordonnance entre en vigueur le 1er janvier 2006.
 [RO 1992 2359, 1995 1063 1452, 2000 24]
 [RO 1993 3230, 1994 358, 1996 208 art. 2 let. s 2243 ch. I 39, 1998 84 annexe ch. 2,
 2003 4991, 2004 1615, 2005 2387]
-[RO 1993 2620, 1995 5690, 1998 84 annexe ch. 3, 2001 1286 ch. II, 2003 4999,
-2005 2389]
-[RO 1992 2380]
 
 69
 
@@ -4933,6 +4943,27 @@ La présente ordonnance entre en vigueur le 1er janvier 2006.
 
 Assurance privée
 
+10. Ordonnance 8 septembre 1993 sur l’assurance directe autre que l’assurance
+sur la vie30;
+11. Ordonnance du 18 novembre 1992 sur la réserve d’équilibrage dans l’assurance-crédit31.
+Art. 218
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2006.
+
+30
+31
+
+70
+
+[RO 1993 2620, 1995 5690, 1998 84 annexe ch. 3, 2001 1286 ch. II, 2003 4999,
+2005 2389]
+[RO 1992 2380]
+
+Ordonnance sur la surveillance
+
+961.011
 Annexe 1
 
 Branches d’assurance
@@ -4942,7 +4973,8 @@ Assurance sur la vie
 
 A1
 
-Assurance collective sur la vie dans le cadre de la prévoyance professionnelle
+Assurance collective sur la vie dans le cadre de la prévoyance
+professionnelle
 
 A2
 
@@ -4987,8 +5019,6 @@ Opérations tontinières
 B.
 B1
 
-70
-
 Assurance dommages
 Accidents (y compris les accidents de travail et les maladies professionnelles)
 – prestations forfaitaires
@@ -4996,8 +5026,9 @@ Accidents (y compris les accidents de travail et les maladies professionnelles)
 – combinaisons de prestations
 – personnes transportées
 
-Ordonnance sur la surveillance
+71
 
+961.011
 B2
 
 Maladie
@@ -5009,7 +5040,7 @@ B3
 
 Corps de véhicules terrestres (autres que ferroviaires)
 
-961.011
+Assurance privée
 
 Tout dommage subi par:
 – les véhicules terrestres automoteurs
@@ -5059,12 +5090,13 @@ branches B3, B4, B5, B6 et B7) lorsque ce dommage est causé par la grêle,
 la gelée ou par tout autre événement qui n’est pas compris dans la branche 8,
 tel le vol
 
-71
+72
 
-961.011
+Ordonnance sur la surveillance
+
 B10
 
-Assurance privée
+961.011
 
 Responsabilité civile pour véhicules terrestres automoteurs
 Toute responsabilité civile résultant de l’emploi de véhicules terrestres automoteurs (y compris la responsabilité du transporteur)
@@ -5121,14 +5153,12 @@ B17
 
 Protection juridique
 Protection juridique
-
-72
-
-Ordonnance sur la surveillance
-
-B18
+73
 
 961.011
+B18
+
+Assurance privée
 
 Assistance
 Assistance aux personnes en difficultés au cours de déplacements ou
@@ -5151,11 +5181,11 @@ C3
 
 Réassurance exercée par les captives
 
-73
+74
 
 961.011
 
-Assurance privée
+Ordonnance sur la surveillance
 
 Annexe 2
 
@@ -5202,7 +5232,8 @@ P[X > qα] = α.
 
 (1)
 
-L’Expected Shortfall de X avec la probabilité de survenance α est l’espérance mathématique de X si cette valeur est plus grande que qα:
+L’Expected Shortfall de X avec la probabilité de survenance α est l’espérance
+mathématique de X si cette valeur est plus grande que qα:
 ES[X] = E[ X | X > qα].
 3.
 
@@ -5224,11 +5255,12 @@ ES[X] =1/α · E[ max( X- qα, 0 )] + qα.
 Le cas avec une répartition continue est compris dans le cas général. Dans le cas
 avec répartition continue, les formules (2) et (4) sont confondues.
 
-74
-
-Ordonnance sur la surveillance
+75
 
 961.011
+
+Assurance privée
+
 Annexe 3
 
 Evaluation proche du marché
@@ -5286,14 +5318,15 @@ l’intérêt sans risque (emprunts de la Confédération), en tenant compte des
 suivants:
 a.
 
+76
+
 exhaustivité: tous les engagements sont évalués, en particulier les options et
 les garanties implicites et explicites, les points suivants devant être observés:
 1. les options financières sont évaluées selon des méthodes de mathématiques financières reconnues, en tenant compte des particularités des
 options comme la durée ou du comportement des assurés,
 
-75
+Ordonnance sur la surveillance
 
-961.011
 2.
 
 3.
@@ -5301,7 +5334,7 @@ options comme la durée ou du comportement des assurés,
 4.
 5.
 
-Assurance privée
+961.011
 
 pour l’évaluation d’options intégrées dans les produits, comme les
 annulations, les options de rachat, les augmentations de couverture
@@ -5322,9 +5355,6 @@ Pour les sinistres dont le montant n’est pas encore connu, on constitue une
 provision à hauteur de la valeur escomptée du montant du sinistre. Pour les
 sinistres déjà survenus mais non encore annoncés (IBNyR), une provision
 appropriée est constituée;
-
-76
-
 b.
 
 principe de la valeur estimative la meilleure possible: l’évaluation ne comprend pas de suppléments implicites ou explicites de sécurité, de fluctuations
@@ -5342,3 +5372,11 @@ d.
 
 transparence: les modèles, les paramètres et les écarts par rapport aux bases
 reconnues sont exposés explicitement et soumis à l’autorité de surveillance.
+
+77
+
+961.011
+
+78
+
+Assurance privée
