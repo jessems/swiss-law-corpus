@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "561.1"
 title: "Loi sur la police cantonale"
 lang: "fr"
-version: "2005-05-31"
-source: "https://www.lexfind.ch/tolv/57649/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/57651/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10914"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 sur la police cantonale
 
 Etat au
-31 mai 2005
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 2 février 1987, et d'une commission
@@ -155,7 +156,6 @@ La police cantonale comprend trois sections:
 a) la gendarmerie;
 b) la police de sûreté;
 c) les services généraux.
-
 3)
 
 2
@@ -207,20 +207,13 @@ d'aspirants gendarmes et d'assistants de police.
 La gendarmerie est répartie sur l'ensemble du territoire cantonal qui
 est divisé en arrondissements couvrant un ou plusieurs districts déterminés par
 le Conseil d'Etat.
+1
 
 3. Brigades et
 postes
 
 Art. 16
 
-1
-
-La gendarmerie est constituée en brigades.
-
-2
-
-Le Conseil d'Etat arrête le nombre des brigades et des postes, ainsi que leur
-lieu de stationnement.
 4. Missions
 
 Art. 17 La gendarmerie veille notamment au maintien de l'ordre, de la
@@ -234,6 +227,18 @@ Police de sûreté
 
 Art. 18
 
+2. Détachements
+
+Art. 19 1La police de sûreté comprend deux détachements stationnés, l'un à
+Neuchâtel, l'autre à La Chaux-de-Fonds.
+
+La gendarmerie est constituée en brigades.
+
+2
+
+Le Conseil d'Etat arrête le nombre des brigades et des postes, ainsi que leur
+lieu de stationnement.
+
 1
 
 La police de sûreté est placée sous les ordres du chef de la sûreté.
@@ -243,10 +248,7 @@ La police de sûreté est placée sous les ordres du chef de la sûreté.
 Elle est composée de commissaires et du chef du service d'identification
 judiciaire qui forment l'état-major à disposition du chef de la sûreté,
 d'inspecteurs, d'aspirants inspecteurs et d'assistants de police.
-2. Détachements
 
-Art. 19 1La police de sûreté comprend deux détachements stationnés, l'un à
-Neuchâtel, l'autre à La Chaux-de-Fonds.
 2
 
 Le Conseil d'Etat fixe la répartition des districts attribués à chaque
@@ -337,7 +339,6 @@ d'Etat et tenant compte des besoins du service et de la répartition territorial
 Avant de statuer sur les mutations, le commandant de la police cantonale
 entend les intéressés et tient compte, dans toute la mesure du possible, de
 leur situation personnelle et familiale.
-
 4)
 5)
 
@@ -391,9 +392,9 @@ Disposition pénale
 Port interdit de
 l'uniforme
 
-Art. 31 1Le fait, pour un tiers, de porter des vêtements pouvant prêter à
+Art. 316) 1Le fait, pour un tiers, de porter des vêtements pouvant prêter à
 confusion avec l'uniforme remis aux membres de la gendarmerie est passible
-des arrêts ou de l'amende.
+de l'amende.
 2
 
 La saisi des objets constitutifs de l'infraction est réservée.
@@ -406,12 +407,14 @@ procédure pénale
 neuchâtelois
 
 Art. 32 L'article 93 du code de procédure pénale neuchâtelois, du 19 avril
-19456), est abrogé et remplacé par la disposition suivante:
-Art. 93 7)
+19457), est abrogé et remplacé par la disposition suivante:
+Art. 93 8)
 
 6)
 7)
+8)
 
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 RSN 322.0
 Texte introduit dans ledit code
 
@@ -427,7 +430,7 @@ circulation
 routière
 
 Art. 33 L'article 4 de la loi d'introduction des prescriptions fédérales sur la
-circulation routière, du 1er octobre 19688), est abrogé et remplacé par la
+circulation routière, du 1er octobre 19689), est abrogé et remplacé par la
 disposition suivante:
 
 3. Loi
@@ -439,7 +442,7 @@ navigation
 intérieure
 
 Art. 34 L'article 14 de la loi d'introduction de la législation fédérale en matière
-de navigation intérieure, du 14 octobre 198610), est abrogé et remplacé par la
+de navigation intérieure, du 14 octobre 198611), est abrogé et remplacé par la
 disposition suivante:
 
 II. Dispositions
@@ -447,11 +450,11 @@ abrogées
 
 Art. 35 Sont abrogées:
 
-Art. 4 9)
+Art. 4 10)
 
-Art 14 11)
+Art 14 12)
 
-a) la loi sur la police cantonale, du 2 décembre 194812);
+a) la loi sur la police cantonale, du 2 décembre 194813);
 b) toute autre disposition contraire à la présente loi.
 
 Référendum
@@ -472,16 +475,16 @@ fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 25 mai 1988.
 L'entrée en vigueur est immédiate.
 
-8)
+9)
 
 RSN 761.10
 Texte introduit dans ladite loi
-10)
-RSN 766.10
 11)
-Texte introduit dans ladite loi
+RSN 766.10
 12)
+Texte introduit dans ladite loi
+13)
 RLN II 162
-9)
+10)
 
 6
