@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "261.1"
 title: "Gesetz über das Notariat"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/24418/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/24419/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5474"
 format: "pdf"
 ---
@@ -42,9 +42,9 @@ für das Notariatswesen zuständige Direktion 1) (die Direktion) die
 
 1
 
-261.1
-
 Notariat – G
+
+261.1
 
 fehlenden Posten unter den Inhabern des Notariatsfähigkeitsausweises zur
 Bewerbung aus.
@@ -65,11 +65,8 @@ sich bestehen haben;
 f) Inhaber des freiburgischen Notariatsfähigkeitsausweises sein;
 g) im Kanton Wohnsitz haben.
 Art. 5
-
 Fähigkeitsausweis
-
 1 Wer den Notariatsfähigkeitsausweis erlangen will, muss ein Praktikum
-
 durchlaufen und eine Prüfung bestehen.
 2 Der Staatsrat legt die Bedingungen und Modalitäten für Praktikum und
 Prüfung in einem Reglement fest.
@@ -93,7 +90,7 @@ oder Gastwirtes; Unvereinbarkeit besteht auch mit der Ausübung des
 Notariat – G
 
 Berufs eines Liegenschaftsvermittlers oder Gastwirtes durch seinen
-Ehegatten.
+Ehegatten oder seinen eingetragenen Partner.
 2 Der Staatsrat kann Ausnahmen gestatten für Bankagenten, Gemeinderäte
 oder Gemeindebeamte.
 3 Die in anderen Gesetzen vorgesehenen Unvereinbarkeiten bleiben
@@ -278,7 +275,8 @@ Stellvertreter oder Vollmachtgeber mitwirkt oder die eine Verfügung zu
 seinen Gunsten enthält.
 2 Auch kann er keine Urkunde ausstellen, in welcher als Partei mitwirken:
 a) seine Verwandten in gerader Linie, seine Geschwister, deren Ehegatten
-sowie sein Ehegatte;
+oder eingetragene Partner sowie sein Ehegatte oder sein eingetragener
+Partner;
 b) sein Arbeitgeber, Arbeitnehmer oder Praktikant;
 c) eine Kollektivgesellschaft oder Kommanditgesellschaft, deren
 Gesellschafter er ist oder von der ein Gesellschafter mit ihm verwandt
@@ -293,16 +291,17 @@ Beziehungen zwischen dem Notar und dem Versteigerer anwendbar.
 4 Sie sind nicht anwendbar auf die Beglaubigung von Unterschriften,
 ausser wenn es sich um die eigene Unterschrift des Notars handelt. Das
 gleiche gilt für die Beglaubigung von Abschriften.
-Art. 22
-Ausnahmen
-1 Das Amt für Justiz kann durch spezielle oder generelle Ermächtigung
-einem Notar gestatten, Beurkundungen vorzunehmen, bei welchen eine
+
 6
 
 Notariat – G
 
 261.1
 
+Art. 22
+Ausnahmen
+1 Das Amt für Justiz kann durch spezielle oder generelle Ermächtigung
+einem Notar gestatten, Beurkundungen vorzunehmen, bei welchen eine
 Gemeinde beteiligt ist, deren Gemeinderat er angehört oder deren
 Schreiber er ist. Das gleiche gilt für ein Kreditinstitut mit Sitz im Kanton,
 dessen Verwaltungsrat er ohne Zeichnungsberechtigung angehört oder
@@ -336,6 +335,13 @@ die Tragweite ihrer Entschlüsse aufzuklären.
 1bis Er macht sie auf die steuerrechtlichen Folgen der zu beurkundenden
 Rechtsgeschäfte aufmerksam.
 2 Er hat die Interessen der Vertragsparteien unparteiisch zu wahren.
+
+7
+
+261.1
+
+Notariat – G
+
 Art. 26
 Schweigepflicht
 1 Der Notar ist verpflichtet, alle ihm in Ausübung seines Amtes
@@ -343,12 +349,6 @@ anvertrauten Geheimnisse zu wahren, sofern er nicht durch Gesetz zur
 Bekanntgabe verpflichtet ist.
 2 Er hat auch dafür zu sorgen, dass seine Angestellten und Praktikanten die
 Schweigepflicht beachten.
-7
-
-261.1
-
-Notariat – G
-
 Art. 27
 Anvertraute Werte
 1 Die dem Notar anvertrauten Gelder und sonstigen Wertsachen sind
@@ -386,13 +386,6 @@ oder sich auf die Gewährung von Kommissionen in irgendwelcher Form
 einzulassen. In Ausnahmefällen kann die Direktion eine Ermässigung der
 Gebühren und die Notariatskammer eine Ermässigung der Honorare
 bewilligen. Der Entscheid der Notariatskammer ist endgültig.
-Art. 30
-2. Bezahlung der Gebühren
-1 Die Parteien haften solidarisch für die Bezahlung der Gebühren und
-Auslagen des Notars. Unbeschadet dieser Solidarität, und sofern nichts
-anderes verabredet wurde, sind die Kosten zu Lasten:
-a) des Käufers oder des Erwerbers für jede Urkunde betreffend
-Eigentumsübertragung;
 
 8
 
@@ -400,6 +393,13 @@ Notariat – G
 
 261.1
 
+Art. 30
+2. Bezahlung der Gebühren
+1 Die Parteien haften solidarisch für die Bezahlung der Gebühren und
+Auslagen des Notars. Unbeschadet dieser Solidarität, und sofern nichts
+anderes verabredet wurde, sind die Kosten zu Lasten:
+a) des Käufers oder des Erwerbers für jede Urkunde betreffend
+Eigentumsübertragung;
 b) der Parteien bei Tausch oder Teilung;
 c) des Verkäufers für das Versteigerungsprotokoll, und des Ersteigerers
 für die Verrichtung betreffend Eigentumsübertragung;
@@ -437,12 +437,6 @@ Art. 32
 4. Retentionsrecht
 1 Unter Vorbehalt entgegenstehender Gesetzesbestimmungen kann der
 Notar bis zur vollen Bezahlung seiner Gebühren und Auslagen alle in
-seinem Besitze befindlichen Akten, mit Ausnahme von Identitätspapieren,
-zurückbehalten.
-2 Ein gleiches Retentionsrecht an den anvertrauten Wertsachen steht ihm
-zu, sofern diese ausschliesslich dem Kostenpflichtigen auszuhändigen sind.
-3 Bei Streitigkeiten über das Retentionsrecht wird gemäss den Artikeln 31
-und 31bis verfahren.
 
 9
 
@@ -450,6 +444,12 @@ Notariat – G
 
 261.1
 
+seinem Besitze befindlichen Akten, mit Ausnahme von Identitätspapieren,
+zurückbehalten.
+2 Ein gleiches Retentionsrecht an den anvertrauten Wertsachen steht ihm
+zu, sofern diese ausschliesslich dem Kostenpflichtigen auszuhändigen sind.
+3 Bei Streitigkeiten über das Retentionsrecht wird gemäss den Artikeln 31
+und 31bis verfahren.
 4. KAPITEL
 Die Verantwortlichkeit
 Art. 33
@@ -480,22 +480,23 @@ mehrere Inspektoren.
 Der Staatsrat kann gewisse Kontrollbefugnisse auch an die
 Notariatskammer oder von ihr vorgeschlagenen Personen übertragen.
 3 Die Inspektoren haben der Direktion Bericht zu erstatten.
-4 Die Inspektoren und andere mit Inspektionsaufgaben beauftragte
-Personen sind an das Amtsgeheimnis gebunden.
-Art. 37
-Inspektion
-1 Mindestens alle zwei Jahre findet eine Inspektion der Notariatsbüros
-statt. Wenn es die Umstände rechtfertigen, können häufigere Inspektionen
-durchgeführt werden.
-
 10
 
 Notariat – G
 
 261.1
 
-2 Die Inspektion bezieht sich insbesondere auf:
+4
 
+Die Inspektoren und andere mit Inspektionsaufgaben beauftragte
+Personen sind an das Amtsgeheimnis gebunden.
+
+Art. 37
+Inspektion
+1 Mindestens alle zwei Jahre findet eine Inspektion der Notariatsbüros
+statt. Wenn es die Umstände rechtfertigen, können häufigere Inspektionen
+durchgeführt werden.
+2 Die Inspektion bezieht sich insbesondere auf:
 a) die Befolgung des Artikels 9;
 b) den Zustand der Urschriften (mit Ausnahme der Verfügungen von
 Todes wegen vor ihrer Eröffnung), Belege, Verzeichnisse, der
@@ -526,6 +527,12 @@ Gesetz, den Eid oder die Sitte auferlegten Berufspflichten von Amtes
 wegen oder auf Anzeige ein.
 2 Die Eröffnung einer Disziplinaruntersuchung ist der Direktion
 anzuzeigen, die gegebenenfalls ein Untersuchungsorgan bestimmt.
+11
+
+Notariat – G
+
+261.1
+
 Dieses
 ordnet
 von
@@ -539,12 +546,6 @@ Franken aussprechen.
 3 Das Untersuchungsorgan legt seinen Untersuchungsbericht der Direktion
 vor, die ihn gegebenenfalls an die zuständige Disziplinarbehörde
 weiterleitet.
-11
-
-Notariat – G
-
-261.1
-
 Art. 41
 2. Verhältnis zum Strafverfahren
 1 Wird neben der Disziplinaruntersuchung wegen des gleichen
@@ -575,13 +576,6 @@ Art. 43
 der Direktion und der Notariatskammer mitzuteilen.
 3 Der Entscheid kann im Amtsblatt veröffentlicht werden, wenn der Notar
 den Einstellungsentscheid nicht befolgt oder die Berufsehre es erfordert.
-4 Die Gebühr für die Verfahrenskosten wird im Rahmen von 50 bis 3000
-Franken festgesetzt.
-Art. 44
-Verjährung
-1 Die disziplinarische Strafverfolgung verjährt nach fünf Jahren seit der
-Begehung der zu ahndenden Tat; ist die strafrechtliche Verjährungsdauer
-länger, so gilt diese.
 
 12
 
@@ -589,8 +583,15 @@ Notariat – G
 
 261.1
 
-2 Beschwerden, Anzeigen und Untersuchungshandlungen unterbrechen die
+4 Die Gebühr für die Verfahrenskosten wird im Rahmen von 50 bis 3000
 
+Franken festgesetzt.
+Art. 44
+Verjährung
+1 Die disziplinarische Strafverfolgung verjährt nach fünf Jahren seit der
+Begehung der zu ahndenden Tat; ist die strafrechtliche Verjährungsdauer
+länger, so gilt diese.
+2 Beschwerden, Anzeigen und Untersuchungshandlungen unterbrechen die
 Verjährungsdauer, verlängern diese aber nicht mehr als um die Hälfte.
 3 Die Bussen verjähren fünf Jahre nach ihrer Verhängung.
 6. KAPITEL
@@ -611,6 +612,13 @@ Art. 45
 Begriff
 1 Die notarielle Urkunde ist eine öffentliche Urkunde.
 2 Ihre Rechtswirkung richtet sich nach dem Zivilrecht.
+
+13
+
+Notariat – G
+
+261.1
+
 Art. 46
 Beurkundungsverfahren
 Unter Vorbehalt abweichender bundesrechtlicher Vorschriften ist die
@@ -622,12 +630,6 @@ Urschriften
 und Unterschriften der Parteien, der Zeugen und des Notars.
 2 Der Notar hat die Urschriften der von ihm errichteten Urkunden
 aufzubewahren, sofern das Gesetz nicht deren Errichtung in einfacher
-13
-
-Notariat – G
-
-261.1
-
 Bescheinigung vorsieht, d. h. die Aushändigung des Originals an die
 Parteien.
 Art. 48
@@ -654,6 +656,13 @@ Statuten, sofern sie nicht eingetragen sind, Art ihrer Tätigkeit und Sitz;
 d) Namen und Vornamen, Beruf und Wohnort der übrigen mitwirkenden
 Personen (wie Stellvertreter, Vollmachtgeber, Dolmetscher, Zeugen
 usw.);
+
+14
+
+Notariat – G
+
+261.1
+
 e) Erwähnung der eingebrachten Vollmachten, Ermächtigungen,
 Registerauszüge und sonstiger Schriftstücke, unter Angabe des Datums
 und des Ausstellers;
@@ -662,15 +671,7 @@ g) Ort, Jahr, Monat, Tag und Stunde der Beurkundung;
 h) die Bescheinigung, dass die Formvorschriften der Artikel 60 bis 62
 eingehalten wurden;
 i) die Unterschriften aller bei der Beurkundung mitwirkenden Personen.
-
-14
-
-Notariat – G
-
-261.1
-
 2 Handelt es sich um Beurkundungen über Liegenschaften, so sind diese
-
 gemäss Grundbuchauszug, gegebenenfalls gemäss Teilungsverbal zu
 beschreiben.
 3 Bei Vorverträgen oder in anderen vom Staatsrat zugelassenen Fällen
@@ -700,6 +701,12 @@ Verwendung erklärt wurden.
 erfolgen durch Hinweise oder Zusätze.
 7 Die Zahl der weggelassenen Wörter sowie die Verweise und Zusätze
 müssen in der Urkunde enthalten sein; sie können auch am Rande oder am
+15
+
+Notariat – G
+
+261.1
+
 Schlusse angebracht werden, sofern sie von allen mitwirkenden Personen
 unterschrieben werden.
 8 Überschreibungen und Zwischenlinien gehören nicht zur Urkunde; das
@@ -709,12 +716,6 @@ Art. 51
 Sprache
 1 Die notariellen Urkunden können in französischer oder deutscher
 Sprache verfasst werden. Auf Antrag können die in den Artikeln 63–65
-15
-
-Notariat – G
-
-261.1
-
 erwähnten Urkunden ausnahmsweise in englischer Sprache verfasst
 werden.
 2 Versteht eine der Parteien bzw. deren Stellvertreter die Sprache nicht, in
@@ -746,6 +747,12 @@ b) falls die Vorschriften der Artikel 17, 18, 46, 47, 48, 49, 50 Abs. 1, 51,
 Art. 54
 2. Sonderfälle
 Die Urkunde hat trotzdem öffentlichen Charakter:
+16
+
+261.1
+
+Notariat – G
+
 a) wenn die Bezeichnung des Beurkundungsgegenstandes oder der
 mitwirkenden Personen zwar nicht den Vorschriften des Gesetzes
 entspricht, jedoch genügt, um jeglichen Zweifel darüber
@@ -754,12 +761,6 @@ b) wenn die Stunde der Beurkundung nicht angegeben ist;
 c) wenn die Vorschriften des Artikels 49 Bst. e nicht beachtet wurden;
 d) wenn die in den Artikeln 501, 502 und 512 ZGB vorgesehenen Formen
 verwendet wurden statt jener des kantonalen Rechts.
-16
-
-Notariat – G
-
-261.1
-
 2. KAPITEL
 Die mitwirkenden Personen
 Art. 55
@@ -767,11 +768,16 @@ Notar
 Die notarielle Urkunde wird von einem oder mehreren Notaren
 aufgenommen.
 Art. 56
+
 Parteien und Stellvertreter
+
 1 Die Parteien haben der Beurkundung persönlich beizuwohnen oder sich
+
 vertreten zu lassen.
 2 Der Stellvertreter hat eine Vollmacht vorzuweisen.
-3 Personen, die zur Errichtung einer Urkunde einer Ermächtigung
+3
+
+Personen, die zur Errichtung einer Urkunde einer Ermächtigung
 bedürfen, haben diese dem Notar vorzuweisen, sofern die zur
 Ermächtigung zuständige Person die Urkunde nicht selber unterschreibt.
 4 Der Notar darf eine Vollmacht oder Ermächtigung einer Person, deren
@@ -789,23 +795,23 @@ Zeugen notwendig.
 Art. 58
 2. Zeugenfähigkeit
 Es können nicht als Zeugen mitwirken:
-a) Personen, die nicht handlungsfähig sind;
-b) …
-c) Personen, die des Schreibens und Lesens unkundig sind;
-d) Blutsverwandte in gerader Linie, Geschwister der Parteien und deren
-Ehegatten und die Ehegatten der Parteien.
-Art. 59
-Hilfspersonen
-1 Die Urkunde kann vom Notar oder von einem Dritten geschrieben
-werden.
+
 17
 
 Notariat – G
 
 261.1
 
+a) Personen, die nicht handlungsfähig sind;
+b) Personen, die des Schreibens und Lesens unkundig sind;
+c) Verwandte in gerader Linie und Geschwister der Parteien und deren
+Ehegatten oder eingetragene Partner und die Ehegatten oder
+eingetragenen Partner der Parteien.
+Art. 59
+Hilfspersonen
+1 Die Urkunde kann vom Notar oder von einem Dritten geschrieben
+werden.
 2 Dolmetscher und Sachverständige müssen den gleichen Voraussetzungen
-
 entsprechen wie die Zeugen.
 3. KAPITEL
 Das ordentliche Beurkundungsverfahren
@@ -832,7 +838,14 @@ Lesen vorgelegt, worauf sie eigenhändig zu erklären hat, dass sie die
 Urkunde durchgelesen habe und dass diese der Ausdruck ihres Willens ist.
 3 Der Stumme bestätigt auf die gleiche Weise, dass die Urkunde der
 Ausdruck seines Willens ist.
+18
+
+261.1
+
+Notariat – G
+
 4 Einem Tauben oder Taubstummen, der nicht lesen kann, wird der Inhalt
+
 der Urkunde durch einen Sachverständigen zur Kenntnis gebracht, dem er
 erklärt, dass er die Urkunde verstanden hat und dass diese seinem Willen
 entspricht.
@@ -841,15 +854,7 @@ entspricht.
 den Inhalt der Urkunde den Beteiligten gewissenhaft zur Kenntnis gebracht
 haben und dass diese die in den Absätzen 4 und 5 vorgeschriebenen
 Erklärungen abgegeben haben.
-
-18
-
-261.1
-
-Notariat – G
-
 7 Kann eine Partei nicht schreiben oder ist sie blind, so sind zwei Zeugen
-
 beizuziehen.
 Art. 62
 Einheit des Aktes
@@ -861,10 +866,14 @@ Unterbrechung zu Ende zu führen.
 4. KAPITEL
 Die speziellen Beurkundungsverfahren
 Art. 63
+
 Beglaubigung
+
 1 Die Beglaubigung einer Unterschrift besteht in der Bescheinigung des
+
 Notars, dass die Unterschrift diejenige einer identifizierten Person ist.
 2 Der Notar beglaubigt eine Unterschrift, wenn sie in seiner Gegenwart
+
 beigesetzt oder anerkannt wurde oder wenn sie einer Vorlage entspricht,
 die in seiner Gegenwart angefertigt und in seinem Büro hinterlegt wurde.
 3 Der Notar kann auf eigene Verantwortung eine Unterschrift beglaubigen,
@@ -875,18 +884,6 @@ Gegenwart beigesetzt oder anerkannt wurde.
 5 Der Notar hat in der Beglaubigung anzugeben, wie er die Identität des
 Unterzeichners und die Echtheit der Unterschrift oder des Handzeichens
 festgestellt hat.
-Art. 64
-
-Abschriften
-
-1 Die Beglaubigung einer Abschrift geschieht durch eine unter diese zu
-
-setzende Bescheinigung, dass sie mit dem Akt, der dem Notar vorgewiesen
-wurde, übereinstimmt.
-2 Die Bescheinigung bezeichnet die Natur des Schriftstückes (ob selbst
-Urschrift oder Ausfertigung bzw. beglaubigte Abschrift), dessen Abschrift
-zu beglaubigen ist. Die Abschrift hat Zusätze, Zwischenlinien,
-Änderungen, Löschungen und Streichungen wiederzugeben.
 
 19
 
@@ -894,6 +891,15 @@ Notariat – G
 
 261.1
 
+Art. 64
+Abschriften
+1 Die Beglaubigung einer Abschrift geschieht durch eine unter diese zu
+setzende Bescheinigung, dass sie mit dem Akt, der dem Notar vorgewiesen
+wurde, übereinstimmt.
+2 Die Bescheinigung bezeichnet die Natur des Schriftstückes (ob selbst
+Urschrift oder Ausfertigung bzw. beglaubigte Abschrift), dessen Abschrift
+zu beglaubigen ist. Die Abschrift hat Zusätze, Zwischenlinien,
+Änderungen, Löschungen und Streichungen wiederzugeben.
 Art. 65
 Feststellungen
 1 Der Notar stellt das genaue Datum einer Urkunde durch Anbringen einer
@@ -924,6 +930,13 @@ Art. 68
 Öffentliche Versteigerungen
 Die öffentlichen Versteigerungen sind durch die Artikel 351 bis 359
 EGZGB geregelt.
+
+20
+
+Notariat – G
+
+261.1
+
 Art. 69
 Inventar
 1 Sofern Gesetz oder der Wille der Beteiligten eine Schätzung der zu
@@ -933,14 +946,7 @@ Regel einen Sachverständigen bei.
 ist nicht anwendbar.
 3 Das Inventar ist sowohl vom Notar, gegebenenfalls auch von den
 Parteien und dem Sachverständigen zu unterzeichnen.
-20
-
-Notariat – G
-
-261.1
-
 4 Die besonderen Vorschriften bleiben vorbehalten (Art. 155, 181 ff., 316
-
 EGZGB).
 5. KAPITEL
 Aufbewahrung der Urkunden - Ausfertigungen - Abschriften Register
@@ -964,6 +970,13 @@ geben.
 Urschriftensammlung beizulegen.
 3 Der Notar kann ein Testament nur gemäss den Artikeln 150 und 151
 EGZGB herausgeben.
+
+21
+
+261.1
+
+Notariat – G
+
 Art. 72
 Einsicht in die Urkunden
 Ohne ausdrückliche Verfügung der zuständigen Behörde darf der Notar die
@@ -977,14 +990,7 @@ Ausfertigungen
 tritt an die Stelle des Originals.
 2 Sie wird als handschriftliche, maschinenschriftliche (Original) oder
 gedruckte Abschrift erstellt.
-21
-
-261.1
-
-Notariat – G
-3
-
-Als Ausfertigung kann auch ein Doppel oder eine Fotokopie
+3 Als Ausfertigung kann auch ein Doppel oder eine Fotokopie
 ausgehändigt werden.
 4 Die ordnungsgemäss auf der Urschrift vorgenommenen Änderungen,
 Berichtigungen oder Zusätze werden in den Text der Ausfertigung
@@ -1015,7 +1021,15 @@ Anmeldungen – Aushändigung
 deren Fehlen, innert dreissig Tagen, alle Vorkehren zu treffen und alle
 Begehren zu stellen, die sich aus der von ihm errichteten Urkunde ergeben
 und die für ihre volle Rechtswirksamkeit erforderlich sind.
-2 Genehmigungsbegehren haben innert fünfzehn Tagen seit der
+22
+
+Notariat – G
+
+261.1
+
+2
+
+Genehmigungsbegehren haben innert fünfzehn Tagen seit der
 Beurkundung zu erfolgen, Anmeldungen an das Grundbuch- und andere
 Ämter, innert dreissig Tagen. Falls eine Genehmigung nötig ist und diese
 später eintrifft, wird eine zusätzliche Frist von fünf Tagen ab
@@ -1029,13 +1043,6 @@ auszuhändigen;
 das
 Retentionsrecht gemäss Artikel 32 bleibt vorbehalten.
 4…
-
-22
-
-Notariat – G
-
-261.1
-
 Art. 76
 Nummerierung – Aufbewahrung – Register
 Der Staatsrat erlässt in der Ausführungsverordnung die nötigen
@@ -1049,7 +1056,7 @@ Art. 76bis Strafbestimmung
 1 Wer, ohne ein Patent zu besitzen, Handlungen vornimmt, die in die
 Zuständigkeit des Notars fallen, oder wer sich den Titel eines Notars
 anmasst, ohne dass er ihm durch eine zuständige Behörde verliehen wurde,
-wird mit Haft oder Busse bestraft.
+wird mit Busse bestraft.
 2 Das Urteil kann veröffentlicht werden.
 Art. 77
 Aufgehobene Bestimmungen
@@ -1062,6 +1069,12 @@ c) die Artikel 1 und 2 des Gesetzes vom 13. Mai 1942 betreffend die
 Bürgschaft;
 d) das Gesetz vom 9. Mai 1939 betreffend den Entzug des Patentes,
 soweit es die Notare betrifft.
+23
+
+261.1
+
+Notariat – G
+
 Art. 78
 Änderung des EGZGB
 Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch für den
@@ -1072,12 +1085,6 @@ Art. 79
 Das Gesetz vom 4. Mai 1934 betreffend die Einregistrierungsgebühren
 wird geändert wie folgt:
 …
-23
-
-261.1
-
-Notariat – G
-
 Art. 80
 Ausführungsverordnung
 Der Staatsrat erlässt die Ausführungsverordnung.
