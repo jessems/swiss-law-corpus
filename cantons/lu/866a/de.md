@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "866a"
 title: "Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 lang: "de"
-version: "2002-06-01"
-source: "https://www.lexfind.ch/tolv/58222/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/58224/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11015"
 format: "pdf"
 ---
@@ -29,29 +29,48 @@ Geltungsbereich
 Die Verordnung regelt die Einzelheiten der Festsetzung des Anspruchs auf Prämienverbilligung. Vorbehalten
 bleiben bundesrechtliche und staatsvertragliche Bestimmungen.
 
-II. Prozentsatz
-§24
+II. Anspruch auf Prämienverbilligung 4
+§25
 
-Höhe
+Genereller Anspruch
 
-Ein Anspruch auf Prämienverbilligung besteht, soweit die anrechenbaren Prämien 11,5 Prozent des
+Ein Anspruch auf Prämienverbilligung besteht, soweit die anrechenbaren Prämien 14,5 Prozent des
 steuerbaren Einkommens zuzüglich 10 Prozent des steuerbaren Vermögens übersteigen.
+§ 2a 6
+
+Prämienverbilligung für Kinder und junge Erwachsene
+
+Die Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Lebensjahr leben, haben
+Anspruch auf die Verbilligung der anrechenbaren Prämien der Kinder um die Hälfte, sofern die persönlichen
+Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes vom 24. Januar 1995 erfüllt sind.
+1
+
+Die Prämien von jungen Erwachsenen bis zum vollendeten 25. Altersjahr werden um die Hälfte verbilligt,
+sofern die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllt sind.
+2
+
+§ 2b 7
+
+Leistungen bei mehreren Ansprüchen
+
+Prämienverbilligungen gemäss § 2a sind von den Leistungen, die gemäss § 2 festgesetzt werden, abzuziehen.
 
 III. Berechnungsgrundlagen
-§35
 
-Generelle Richtprämien
+§38
+
+Anrechenbare Prämien 9
 
 Zur Berechnung des Anspruchs auf Prämienverbilligung gelten die vom Bund festgelegten monatlichen
 Durchschnittsprämien für die obligatorische Krankenpflegeversicherung. Die monatlichen
 Durchschnittsprämien werden auf den nächsten Franken gerundet.
 §4
 
-Letzte rechtskräftige Steuerveranlagung 6
+Letzte rechtskräftige Steuerveranlagung 10
 
-Die Ausgleichskasse berücksichtigt in Fällen gemäss § 7 Absatz 2 des Prämienverbilligungsgesetzes auch
+Die Ausgleichskasse berücksichtigt in Fällen gemäss § 7 Absatz 3 des Prämienverbilligungsgesetzes auch
 rechtskräftige Steuerveranlagungen für vorangehende Veranlagungsperioden mit Auswirkungen auf das Jahr,
-für das Prämienverbilligung beansprucht wird (Anspruchsjahr). 6
+für das Prämienverbilligung beansprucht wird (Anspruchsjahr). 11
 1
 
 Bei mehreren Veranlagungsverfügungen mit gleichem Datum ist diejenige massgebend, die den jüngeren
@@ -62,27 +81,27 @@ Veranlagungszeitraum vor dem Anspruchsjahr betrifft.
 
 Nötigenfalls sistiert die Ausgleichskasse das Verfahren.
 
-§57
+§ 5 12
 
 Abstellen auf die wirtschaftliche Leistungsfähigkeit
 
 Wird mit dem Abstellen auf die Steuerwerte der letzten rechtskräftigen Steuerveranlagung der Zweck der
 Prämienverbilligung nicht erreicht, sind beim Entscheid die tatsächlichen Einkommens- und
-Vermögensverhältnisse zu berücksichtigen. Vorbehalten bleibt § 6 dieser Verordnung. 8
+Vermögensverhältnisse zu berücksichtigen. Vorbehalten bleibt § 6 dieser Verordnung. 13
 1
 
 Die zuständige Steuerbehörde meldet der Ausgleichskasse Sachverhalte im Sinn von Absatz 1 und macht
-die notwendigen Berechnungen. 8
+die notwendigen Berechnungen. 13
 2
 
-§69
+§ 6 14
 
 Bezüger von Sozialhilfe
 
 Obligatorisch Versicherte haben insoweit Anspruch auf die volle Vergütung der monatlichen
 Durchschnittsprämien nach § 3 dieser Verordnung, als sie wirtschaftliche Sozialhilfe gemäss den §§ 28
-Absatz 1, 29 Absatz 1 und 61 Absatz 1 des Sozialhilfegesetzes vom 24. Oktober 1989 10 oder
-Mutterschaftsbeihilfe gemäss § 54 des Sozialhilfegesetzes 10 beziehen. 11
+Absatz 1, 29 Absatz 1 und 61 Absatz 1 des Sozialhilfegesetzes vom 24. Oktober 1989 15 oder
+Mutterschaftsbeihilfe gemäss § 54 des Sozialhilfegesetzes 15 beziehen. 16
 1
 
 Die zuständige Sozialbehörde meldet der Ausgleichskasse Beginn und Ende der wirtschaftlichen Sozialhilfe
@@ -91,11 +110,11 @@ des Prämienverbilligungsgesetzes.
 2
 
 Die Absätze 1 und 2 gelten nicht für unterstützungsbedürftige Asylbewerber (Art. 10a Abs. 1 der
-Asylverordnung 2 über Finanzierungsfragen vom 22. Mai 1991 12 ) und vorläufig aufgenommene Ausländer
-ohne Flüchtlingseigenschaft mit Ausländerausweis F. 11
+Asylverordnung 2 über Finanzierungsfragen vom 22. Mai 1991 17 ) und vorläufig aufgenommene Ausländer
+ohne Flüchtlingseigenschaft mit Ausländerausweis F. 16
 3
 
-§ 6a 13
+§ 6a 18
 
 Obligatorisch Versicherte mit Familienangehörigen in EG-Staaten
 
@@ -103,9 +122,10 @@ Schweizer Staatsangehörige und Angehörige eines EG-Staates, welche die Vorauss
 Prämienverbilligungsgesetzes erfüllen, können mit einem Zusatzblatt zur ordentlichen Anmeldung für sich
 und ihre in einem EG-Staat wohnhaften, nicht erwerbstätigen Familienangehörigen, die beim gleichen
 Krankenversicherer obligatorisch versichert sind, einen Gesamtanspruch auf Prämienverbilligung nach
-Artikel 65a des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 14 (KVG) geltend
-machen. Das Verfahren richtet sich nach § 12 des Prämienverbilligungsgesetzes.
 1
+
+Artikel 65a des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 19 (KVG) geltend
+machen. Das Verfahren richtet sich nach § 12 des Prämienverbilligungsgesetzes.
 
 Der Gesamtanspruch wird unter Vorbehalt der folgenden Bestimmungen nach den allgemeinen Vorschriften
 des Prämienverbilligungsgesetzes berechnet. Fehlen kantonale Vorschriften, sind die Regeln der
@@ -116,7 +136,7 @@ Die vom Bund festgelegten Durchschnittsprämien der EG-Staaten gelten als Richtp
 in EG-Staaten wohnen. Ausländische Einkommen und Vermögen werden aufgrund der Regeln der
 Prämienverbilligung nach Artikel 66a KVG angerechnet. Vermögen, das nicht belegt wird, kann aufgrund
 des Kapitalertrags in sinngemässer Anwendung von Artikel 28 Absatz 2 der Verordnung über die Alters- und
-Hinterlassenenversicherung vom 31. Oktober 1947 15 festgelegt werden.
+Hinterlassenenversicherung vom 31. Oktober 1947 20 festgelegt werden.
 3
 
 Der Gesamtanspruch wird in der Regel dem zuständigen Krankenversicherer in der Schweiz ausbezahlt.
@@ -124,9 +144,9 @@ Ausnahmsweise kann die Auszahlung an die in der Schweiz wohnhafte Person oder an
 der Schweiz erfolgen, wenn die zweckmässige Verwendung der Mittel gewährleistet ist.
 4
 
-§ 6b 16
+§ 6b 21
 
-Anspruch im Jahr des Inkrafttretens des Freizügigkeitsabkommens 17
+Anspruch im Jahr des Inkrafttretens des Freizügigkeitsabkommens 22
 
 Versicherte in EG-Staaten haben für die Monate ab 1. Juni 2002 bis zum Ende des Jahres 2002 anteilmässig
 Anspruch auf Prämienverbilligung.
@@ -144,7 +164,7 @@ Für die Berechnung des Gesamtanspruchs sind die Verhältnisse der Familienangeh
 wenn eine unterjährige Abgrenzung nur mit erhöhtem Aufwand möglich ist.
 3
 
-§ 6c 18
+§ 6c 23
 
 Angehörige von EFTA-Staaten
 
@@ -152,18 +172,18 @@ Für Angehörige von EFTA-Staaten und ihre Familienangehörigen, die nach Artike
 sind, gelten die Bestimmungen der §§ 6a und 6b sinngemäss.
 
 IV. Geringfügige Beträge
-§7
+§ 7 24
 
 Ausschluss der Auszahlung
 
-Liegt der Anspruch auf Prämienverbilligung unter 60 Franken, wird der Betrag nicht ausbezahlt. Dies gilt
-auch bei einem Gesamtanspruch im Sinn von § 5 Absatz 2 des Prämienverbilligungsgesetzes.
-§ 7a 19
+Liegt der gesamte Anspruch auf Prämienverbilligung unter 300 Franken, wird der Betrag nicht ausbezahlt.
+Dies gilt auch bei einem Gesamtanspruch im Sinn von § 5 Absatz 2 des Prämienverbilligungsgesetzes.
+§ 7a 25
 
 Meldung an die kantonale Steuerverwaltung
 
 Zur richtigen Durchführung von Artikel 33 Absatz 1g des Bundesgesetzes über die direkte Bundessteuer
-vom 14. Dezember 1990 20 meldet die Ausgleichskasse der kantonalen Steuerverwaltung diejenigen
+vom 14. Dezember 1990 26 meldet die Ausgleichskasse der kantonalen Steuerverwaltung diejenigen
 Prämienverbilligungen, die sie ab 1997 ausgerichtet hat.
 
 V. Schlussbestimmungen
@@ -175,7 +195,6 @@ Folgende Beschlüsse werden aufgehoben:
 a. Regierungsratsbeschluss Nr. 777 über den Prozentsatz gemäss § 7 Absatz 1 und über geringfügige
 Beträge gemäss § 20 Absatz 2 des Prämienverbilligungsgesetzes vom 28. März 1995,
 b. Regierungsratsbeschluss Nr. 1046 betreffend die Anspruchsberechtigung und die wirtschaftliche
-
 Leistungsfähigkeit vom 2. Mai 1995.
 §9
 
@@ -188,3 +207,155 @@ Luzern, 12. Dezember 1995
 Im Namen des Regierungsrates
 Der Schultheiss: Fässler
 Der Staatsschreiber: Baumeler
+
+* K 1995 3554 und G 1995 502
+1 SRL Nr. 866. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+2 Fassung des Ingresses gemäss Änderung vom 18. November 1997, in Kraft seit dem 1. Januar 1998 (G 1997 413).
+3 Fassung gemäss Änderung vom 14. Mai 2002, in Kraft seit dem 1. Juni 2002 (G 2002 142).
+4 Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 358).
+5 Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 358).
+6 Eingefügt durch Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 358).
+7 Eingefügt durch Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 358).
+8 Fassung gemäss Änderung vom 18. November 1997, in Kraft seit dem 1. Januar 1998 (G 1997 413).
+9 Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 358).
+10 Fassung gemäss Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430).
+11 Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 358).
+12 Fassung gemäss Änderung vom 19. November 1996, in Kraft seit dem 1. Januar 1997 (G 1996 301).
+13 Fassung gemäss Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430).
+14 Fassung gemäss Änderung vom 10. Dezember 1996, in Kraft seit dem 1. Januar 1997 (G 1996 364).
+15 SRL Nr. 892
+16 Fassung gemäss Änderung vom 18. November 1997, in Kraft seit dem 1. Januar 1998 (G 1997 413).
+17 SR 142.312
+18 Eingefügt durch Änderung vom 14. Mai 2002, in Kraft seit dem 1. Juni 2002 (G 2002 142).
+19 SR 832.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+20 SR 831.101
+21 Eingefügt durch Änderung vom 14. Mai 2002, in Kraft seit dem 1. Juni 2002 (G 2002 142).
+22 Abkommen über die Freizügigkeit zwischen der EG und der Schweiz vom 21. Juni 1999, SR 0.142.112.681, in Kraft seit dem 1. Juni
+2002.
+23 Eingefügt durch Änderung vom 14. Mai 2002, in Kraft seit dem 1. Juni 2002 (G 2002 142).
+24 Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 358).
+25 Eingefügt durch Änderung vom 18. November 1997, in Kraft seit dem 1. Januar 1998 (G 1997 413).
+26 SR 642.11
+
+Tabelle der Änderungen der Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 1995 (G 1995 502)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+2.
+3.
+
+Änderung
+Änderung
+Änderung
+
+19. 11. 96
+10. 12. 96
+18. 11. 97
+
+K 1996 3208
+—
+—
+
+G 1996 301
+G 1996 364
+G 1997 413
+
+4.
+5.
+6.
+7.
+
+Änderung
+Änderung
+Steuerverordnung
+Änderung
+
+3. 11. 98
+7. 12. 99
+12. 12. 00
+14. 5. 02
+
+—
+—
+—
+K 2002 1239
+
+G 1998 373
+G 1999 344
+G 2000 430
+G 2002 142
+
+8.
+9.
+10.
+11.
+
+Änderung
+Änderung
+Änderung
+Änderung
+
+9. 12. 03
+23. 11. 04
+22. 11. 05
+28. 11. 06
+
+—
+—
+—
+—
+
+G 2003 397
+G 2004 541
+G 2005 417
+G 2006 358
+
+§5
+§§ 2, 3, 6
+Ingress, §§ 2–4, 6
+§ 7a
+§2
+§2
+§§ 4, 5
+§1
+§§ 6a–c
+§2
+§2
+§2
+Titel vor § 2, §§ 2, 3, 4, 7
+§§ 2a, 2b
+
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+1
