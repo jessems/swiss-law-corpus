@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "770.100"
 title: "Legge sulle funi metalliche"
 lang: "it"
-version: "2004-11-12"
-source: "https://www.lexfind.ch/tolv/114241/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/114251/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21041"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ Legge
 sulle funi metalliche
 (del 3 dicembre 1912)
 IL GRAN CONSIGLIO
-DELLA REPUBBLICA E CANTONE DEL TICINO
-visti gli artt. 702 e 695 del CCS;
+DELLA REPUBBLICA E CANTONE TICINO
+visti gli art. 702 e 695 del CCS;
 sulla proposta del Consiglio di Stato,
 d e c r e t a :
 Art. 1
@@ -29,7 +29,7 @@ Sono telefori di utilità pubblica quelli che vengono dichiarati tali dal Consig
 Art. 31)
 L’impianto e l’esercizio non possono avvenire che dietro concessione accordata dal Consiglio di
 Stato.
-Contro la revoca o la limitazione della concessione è dato ricorso al Tribunale cantonale amministrativo.
+Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
 Art. 4
 Alla domanda devono unirsi un piano sommario, una relazione che indichi specialmente lo scopo
 e la durata dell’impianto ed un elenco degli immobili che vengono ad essere soggetti alla servitù colla
@@ -50,8 +50,8 @@ di espropriazione.
 Ove non esista l’utilità pubblica, la domanda non è ammessa.
 Art. 8
 La durata della concessione è limitata ad un massimo di 20 anni. Potrà essere rinnovata su
-istanza del concessionario, previa pubblicazione dell’istanza e successiva procedura come agli artt. 5, 6, 7
-e relativi.
+istanza del concessionario, previa pubblicazione dell’istanza e successiva procedura come agli art. 5, 6, 7 e
+relativi.
 Art. 9
 Il Consiglio di Stato può variare o modificare il piano di esecuzione.
 Ove la variazione o modiﬁcazione interessi nuovi beni, il richiedente deve presentare un nuovo disegno ed
@@ -99,7 +99,7 @@ Quando l’istante per la concessione presenti col progetto l’adesione di tutt
 fa luogo all’esposizione prevista dall’art. 5.
 Telefori di interesse privato
 Art. 21
-I telefori di utilità privata soggiacciono alle norme stabilite dagli artt. 691, 692 e 693 del Codice
+I telefori di utilità privata soggiacciono alle norme stabilite dagli art. 691, 692 e 693 del Codice
 civile svizzero.
 Art. 222)
 Per i telefori di interesse privato deve essere chiesta la concessione all’ispettorato forestale del
@@ -109,20 +109,22 @@ legge vigente.
 Quando sorgesse dubbio circa la prevalenza dell’interesse pubblico su quello privato, l’ispettorato forestale
 di circondario ne riferirà al competente dicastero perché sia provveduto all’eventuale applicazione delle
 norme contemplate dagli art. 2 e successivi della già citata legge.
-Art. 233)
+Contro le decisioni dell’ispettorato forestale di circondario è dato ricorso al Consiglio di Stato.
+Art. 23
 
-...
+...3)
 
-Art. 24
+Art. 244)
 Nell’atto di concessione deve essere precisato l’ammontare del deposito da versarsi dal
-concessionario, a titolo di garanzia, alla cassa del comune maggiormente interessato dall’impianto. Detto
+concessionario, a titolo di garanzia alla cassa del comune maggiormente interessato dall’impianto. Detto
 deposito vi sarà conservato sino alla rimozione del teleforo per il risarcimento di eventuali danni ai terzi. Per
 il deposito cauzionale faranno stato le norme che al riguardo saranno promulgate dal dicastero competente.
 Disposizioni diverse
+Art. 24a5) Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
 Art. 25
 Rimangono ferme le disposizioni di legge cantonale che prevedono un sussidio all’impianto di
 telefori in relazione a leggi federali.
-Art. 264)
+Art. 266)
 Le concessioni sono soggette ad una tassa da fr. 10.-- a fr. 500.-- a seconda dell’importanza e
 della durata dell’impianto.
 Art. 27
@@ -132,27 +134,26 @@ federale. Il Consiglio di Stato, pronunciando, prende norma dalla decisione dell
 Art. 28
 I possessori di impianti teleforici esistenti all’entrata in vigore di questa legge e soggetti a
 concessione a mente della stessa, devono chiedere la concessione entro il termine di un anno.
+
 Restano impregiudicati i diritti acquisiti, di natura privata.
-Art. 295)
-
+Art. 297)
 Le contravvenzioni a questa legge od agli ordini dell’autorità competente sono passibili di una
-
 multa da fr. 5.-- a fr. 500.-- da infliggersi dal Consiglio di Stato.
 La multa potrà essere portata a fr. 1000.-- in caso di recidiva.
-È applicabile la Legge di procedura per le contravvenzioni.
-Art. 306)
+È applicabile la legge di procedura per le contravvenzioni.
+Art. 308)
 La presente legge, che abroga ogni disposizione contraria od incompatibile, entra in vigore
 trascorsi i termini per l’esercizio del diritto di referendum.
 
+Pubblicata nel BU 1913, 93.
+
 Note:
 1)
-
-Art. modificato dalla L del 19.4.1966 - BU 1966, 276.
-
+Art. modiﬁcato dalla L del 10.10.2005; in vigore dal 1.1.2007 - BU 2006, 436; precedente
+modifica: BU 1966, 276.
 2)
-
-Art. modificato dal DL 16.12.1924; in vigore dal 3.2.1925 - BU 1925, 41.
-
+Art. modiﬁcato dalla L 10.10.2005; in vigore dal 1.1.2007 - BU 2006, 436; precedente modiﬁca:
+BU 1925, 41.
 3)
 
 Art. abrogato dal DL 16.12.1924; in vigore dal 3.2.1925 - BU 1925, 41.
@@ -162,8 +163,16 @@ Art. abrogato dal DL 16.12.1924; in vigore dal 3.2.1925 - BU 1925, 41.
 Art. modificato dal DL 16.12.1924; in vigore dal 3.2.1925 - BU 1925, 41.
 
 5)
-Art. modiﬁcato dal DL 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 389; precedente modiﬁca:
-BU 1966, 276.
+
+Art. introdotto dalla L 10.10.2005; in vigore dal 1.1.2007 - BU 2006, 436.
+
 6)
+
+Art. modificato dal DL 16.12.1924; in vigore dal 3.2.1925 - BU 1925, 41.
+
+7)
+Art. modiﬁcato dalla L 10.10.2005; in vigore dal 1.1.2007 - BU 2006, 436; precedenti modiﬁche:
+BU 1966, 276; BU 2004, 389.
+8)
 
 Entrata in vigore: 3 maggio 1913 - BU 1913, 93.
