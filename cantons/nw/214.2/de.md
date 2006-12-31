@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "214.2"
 title: "Verordnung über die amtliche Vermessung und das Landinformationssystem"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/67199/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/67201/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13092"
 format: "pdf"
 ---
@@ -21,11 +21,10 @@ I.
 AMTLICHE VERMESSUNG
 
 § 1
-1
 
 Inhalt (Art. 5 und 10 VAV)
-Der Mindestinhalt der amtlichen Vermessung (AV) richtet sich nach den Bestimmungen des Bundesrechts.
 
+1 Der Mindestinhalt der amtlichen Vermessung (AV) richtet sich nach den Bestimmungen des Bundesrechts.
 2 Als kantonale Mehranforderung wird die Informationsebene Dienstbarkeiten bestimmt, sofern dieselben lagemässig
 eindeutig definiert sind.
 3 Der Regierungsrat kann im Rahmen der vom Landrat bewilligten Kredite weitere kantonale Mehranforderungen
@@ -44,20 +43,15 @@ Vermessungsprogramm (Art. 3 und 21 VAV)
 
 1 Die zuständige Direktion vereinbart mit dem Bund ein Jahresprogramm und ein langfristiges Programm der
 Vermessungsvorhaben.
-2 Das langfristige Programm gilt als Absichtserklärung; das Jahrespro-gramm ist unter dem Vorbehalt der vom
-Landrat bewilligten Kredite verbindlich.
+2 Das langfristige Programm gilt als Absichtserklärung; das Jahresprogramm ist unter dem Vorbehalt der vom Landrat
+bewilligten Kredite verbindlich.
 
 § 4
 
 Duldungspflicht der Grundeigentümer
 
-1
-
-Die Grundeigentümer haben Arbeiten der amtlichen Vermessung zu dulden.
-
-2
-
-Sie haben insbesondere:
+1 Die Grundeigentümer haben Arbeiten der amtlichen Vermessung zu dulden.
+2 Sie haben insbesondere:
 
 1.
 
@@ -73,20 +67,18 @@ hinzunehmen;
 
 unentgeltlich zu dulden, dass Fixpunktzeichen und Grenzzeichen auf ihrem Grundstück errichtet und unterhalten
 werden sowie unverändert bestehen bleiben.
-3
+3 Erhebliche dauernde Schädigungen werden nach den Grundsätzen des Enteignungsrechts vergütet.
 
 § 5
 
-Erhebliche dauernde Schädigungen werden nach den Grundsätzen des Enteignungsrechts vergütet.
 Vermarkung (Art. 11 und 12 VAV)
 
-1 Jeder Grundeigentümer und jeder Inhaber eines selbständigen und dauernden Rechts, das zu vermarken ist, hat
-bei der Vermarkung mitzuwirken und die erforderlichen Auskünfte zu erteilen.
-2
+1 Jeder Grundeigentümer und jeder Inhaber eines selbständigen und dauernden Rechts, das zu vermarken ist, hat bei
+der Vermarkung mitzuwirken und die erforderlichen Auskünfte zu erteilen.
+2 Die Vermarkung ist nicht selbständig anfechtbar. Die Klage beim Zivilrichter bleibt vorbehalten.
 
 § 6
 
-Die Vermarkung ist nicht selbständig anfechtbar. Die Klage beim Zivilrichter bleibt vorbehalten.
 Grenzfeststellung (Art. 13 VAV)
 
 1 Die Grenzen werden durch den beauftragten patentierten Ingenieur-Geometer in der Regel an Ort und Stelle in
@@ -96,10 +88,10 @@ einzuladen.
 betroffenen Grundeigentümer damit einverstanden sind.
 
 § 7
-1
 
 Grenzzeichen (Art. 15-17 VAV)
-Ist der Grenzverlauf bestimmt, werden die Grenzzeichen angebracht. Keine Grenzzeichen müssen gesetzt werden:
+
+1 Ist der Grenzverlauf bestimmt, werden die Grenzzeichen angebracht. Keine Grenzzeichen müssen gesetzt werden:
 
 1.
 
@@ -113,11 +105,10 @@ in Landwirtschafts- und Forstwirtschaftsgebieten im Berggebiet gemäss Viehwirts
 3.
 
 in Alp- und Weidegebieten sowie in unproduktiven Gebieten.
-2
+2 Der Kantonsgeometer bestimmt die Art der Grenzzeichen.
 
 § 8
 
-Der Kantonsgeometer bestimmt die Art der Grenzzeichen.
 Ersatz von Grenzzeichen
 
 Der Nachführungsgeometer hat verschwundene oder beschädigte Grenzzeichen von Amtes wegen zu ersetzen.
@@ -131,9 +122,7 @@ Zweck und Inhalt (Art. 1 Abs. 2 VAV)
 
 1 Das Landinformationssystem für den Kanton Nidwalden (LIS NW) bezweckt den rationellen und koordinierten
 Umgang mit raumbezogenen Daten, namentlich deren Beschaffung, Nachführung, Verwaltung und Weitergabe.
-2
-
-Das LIS NW umfasst:
+2 Das LIS NW umfasst:
 
 1.
 
@@ -155,12 +144,11 @@ Mittel
 Das LIS NW wird mit den Mitteln der Informatik geführt.
 III.
 § 11
-1
 
 ORGANISATION
 Regierungsrat (Art. 42 und 43 VAV)
-Der Regierungsrat ist die administrative Aufsichtsbehörde über die amtliche Vermessung.
 
+1 Der Regierungsrat ist die administrative Aufsichtsbehörde über die amtliche Vermessung.
 2 Er bestimmt den Kantonsgeometer. Zu diesem Zweck kann er mit dem Bund, mit anderen Kantonen oder mit
 Privaten Vereinbarungen abschliessen.
 
@@ -174,12 +162,10 @@ sind.
 
 Kantonsgeometer (Art. 42 VAV)
 
-1 Als kantonale Vermessungsaufsicht leitet, überwacht und verifiziert der Kantonsgeometer die Arbeiten der
-amtlichen Vermessung. Er sorgt für die Koordination der amtlichen Vermessung mit dem LIS NW und mit anderen
+1 Als kantonale Vermessungsaufsicht leitet, überwacht und verifiziert der Kantonsgeometer die Arbeiten der amtlichen
+Vermessung. Er sorgt für die Koordination der amtlichen Vermessung mit dem LIS NW und mit anderen
 Vermessungsvorhaben.
-2
-
-Er hat insbesondere sicherzustellen, dass
+2 Er hat insbesondere sicherzustellen, dass
 
 1.
 
@@ -204,13 +190,8 @@ Arbeiten im Zusammenhang mit der amtlichen Vermessung leisten, insbesondere auch
 
 Nachführungsgeometer
 
-1
-
-Der Regierungsrat regelt die Rechte und Pflichten des Nachführungsgeometers in einem Vertrag.
-
-2
-
-Der Nachführungsgeometer hat insbesondere folgende Aufgaben:
+1 Der Regierungsrat regelt die Rechte und Pflichten des Nachführungsgeometers in einem Vertrag.
+2 Der Nachführungsgeometer hat insbesondere folgende Aufgaben:
 
 1.
 
@@ -230,8 +211,8 @@ weiterzuleiten.
 
 LIS Nidwalden AG, Institution und Aufgaben
 
-1 Für die Führung des LIS NW wird eine gemischtwirtschaftliche
-Aktiengesellschaft mit Sitz im Kanton gegründet. Der Kanton beteiligt sich an der LIS Nidwalden AG.
+1 Für die Führung des LIS NW wird eine gemischtwirtschaftliche Aktiengesellschaft mit Sitz im Kanton gegründet. Der
+Kanton beteiligt sich an der LIS Nidwalden AG.
 2 Die Aufgaben der LIS Nidwalden AG sind durch den Regierungsrat in einem Vertrag zu umschreiben. Die LIS
 Nidwalden AG hat insbesondere folgende Aufgaben:
 
@@ -249,31 +230,24 @@ die Schnittstellen des LIS NW sicherzustellen.
 
 3 Der Vertrag regelt im weiteren den Nutzungsbeitrag der LIS Nidwalden AG an die Kosten der Erneuerung und
 Nachführung der Daten der amtlichen Vermessung im Rahmen von § 36.
-4
-
-Soweit die übertragenen Aufgaben das erfordern, ist die LIS Nidwalden AG befugt, hoheitlich zu handeln.
-
-5
-
-Im übrigen bleibt die marktwirtschaftliche Tätigkeit der LIS Nidwalden AG gewahrt.
+4 Soweit die übertragenen Aufgaben das erfordern, ist die LIS Nidwalden AG befugt, hoheitlich zu handeln.
+5 Im übrigen bleibt die marktwirtschaftliche Tätigkeit der LIS Nidwalden AG gewahrt.
 
 IV.
 § 16
-1
 
 ERNEUERUNG DER AMTLICHEN VERMESSUNG
 Etappenweise Ausführung (Art. 21 VAV)
-Die Erneuerung der amtlichen Vermessung kann in Etappen ausgeführt werden.
 
-2 Im Rahmen des Bundesrechts und der vereinbarten Vermessungsprogramme bestimmt der Regierungsrat den
-Inhalt der einzelnen Etappen. Er schliesst die entsprechenden Verträge ab.
+1 Die Erneuerung der amtlichen Vermessung kann in Etappen ausgeführt werden.
+2 Im Rahmen des Bundesrechts und der vereinbarten Vermessungsprogramme bestimmt der Regierungsrat den Inhalt
+der einzelnen Etappen. Er schliesst die entsprechenden Verträge ab.
 
 § 17
-1
 
 Verifikation (Art. 26 und 27 VAV)
-Der Kantonsgeometer prüft sämtliche Bestandteile der amtlichen Vermessung.
 
+1 Der Kantonsgeometer prüft sämtliche Bestandteile der amtlichen Vermessung.
 2 Allfällige Mängel sind vom ausführenden patentierten Ingenieur-Geometer zu beheben. Soweit Grundeigentümer in
 ihren Rechten berührt sind, ist ihr Einverständnis erforderlich.
 3 Nach der Mängelbehebung unterbreitet der Kantonsgeometer das Vermessungswerk der eidgenössischen
@@ -286,18 +260,15 @@ Auflage- und Rechtsmittelverfahren (Art. 28 VAV)
 
 1 Sind durch die Erneuerung Grundeigentümer in ihren Rechten berührt, legt die zuständige Direktion die für die
 Grundbuchführung erstellten Auszüge nach erfolgter Verifikation öffentlich auf.
-2
+2 Die Auflagefrist beträgt 30 Tage. Beginn, Ort und Dauer der Auflage sind im Amtsblatt zu veröffentlichen.
 
 § 19
 
-Die Auflagefrist beträgt 30 Tage. Beginn, Ort und Dauer der Auflage sind im Amtsblatt zu veröffentlichen.
 2. Mitteilung
 
 1 Die zuständige Direktion orientiert die beteiligten Grundeigentümer mit eingeschriebenem Brief über die öffentliche
 Auflage.
-2
-
-Diese Mitteilung muss mindestens enthalten:
+2 Diese Mitteilung muss mindestens enthalten:
 
 1.
 
@@ -328,12 +299,11 @@ Genehmigung und Anerkennung (Art. 29 und 30 VAV)
 1 Sind das öffentliche Auflage- und das Einspracheverfahren abgeschlossen, genehmigt der Regierungsrat die zum
 Zweck der Grundbuchführung erstellten Auszüge aus dem Grunddatensatz, ungeachtet der gerichtlich zu erledigenden
 Streitfälle.
-2
+2 Die Genehmigung erfolgt unter dem Vorbehalt der Anerkennung durch den Bund.
 
 V.
 § 22
 
-Die Genehmigung erfolgt unter dem Vorbehalt der Anerkennung durch den Bund.
 NACHFÜHRUNG DER AMTLICHEN VERMESSUNG UND DES LIS NW
 Nachführungsgrundsatz (Art. 22-24 VAV)
 
@@ -383,11 +353,10 @@ Amtliche Vermessung (Art. 31 VAV)
 1 Der Nachführungsgeometer sichert den Bestand und die Qualität sämtlicher Daten der amtlichen Vermessung. Bis
 die erneuerten oder periodisch nachgeführten Daten beim Nachführungsgeometer eingetroffen sind, ist der damit
 beauftragte patentierte Ingenieur-Geometer hiefür verantwortlich.
-2
+2 Der Nachführungsgeometer ist verantwortlich für den Unterhalt:
 
 1.
 
-Der Nachführungsgeometer ist verantwortlich für den Unterhalt:
 der Fixpunkt- und Grenzzeichen;
 
 2.
@@ -417,23 +386,19 @@ AUSZÜGE UND AUSWERTUNGEN
 
 Einsichtsrecht (Art. 34 VAV)
 
-1
-
-Die Daten der amtlichen Vermessung und des LIS NW sind öffentlich.
-
+1 Die Daten der amtlichen Vermessung und des LIS NW sind öffentlich.
 2 Auf Verlangen ist jeder Person Einsicht in diese Daten zu gewähren. Vorbehalten bleiben überwiegende öffentliche
 Interessen, die dem Begehren entgegenstehen.
 
 § 30
 
-Abgabe von Auszügen und Auswertungen (Art. 34
-und 36 VAV)
+Abgabe von Auszügen und Auswertungen (Art. 34 und 36 VAV)
 
-1 Die LIS Nidwalden AG hat auf Verlangen Auszüge und Auswertungen aus den Daten der amtlichen Vermessung
-und des LIS NW zu erstellen. Diese Auszüge und Auswertungen dürfen nur für den im Gesuch angegebenen Zweck
+1 Die LIS Nidwalden AG hat auf Verlangen Auszüge und Auswertungen aus den Daten der amtlichen Vermessung und
+des LIS NW zu erstellen. Diese Auszüge und Auswertungen dürfen nur für den im Gesuch angegebenen Zweck
 verwendet werden.
-2 Die LIS Nidwalden AG kann den direkten Zugriff mit Informatikmitteln auf diese Daten bewilligen. Art. 36 Abs. 2
-VAV bleibt vorbehalten und gilt auch für die Daten des LIS NW.
+2 Die LIS Nidwalden AG kann den direkten Zugriff mit Informatikmitteln auf diese Daten bewilligen. Art. 36 Abs. 2 VAV
+bleibt vorbehalten und gilt auch für die Daten des LIS NW.
 
 § 31
 
@@ -445,8 +410,8 @@ Sinne der eidgenössischen Verordnung über die gewerbliche Nutzung der Daten de
 
 Gebühren (Art. 38 VAV)
 
-1 Für die Abgabe von Auszügen und Auswertungen aus den Daten der amtlichen Vermessung und des LIS NW
-erhebt die LIS Nidwalden AG Gebühren.
+1 Für die Abgabe von Auszügen und Auswertungen aus den Daten der amtlichen Vermessung und des LIS NW erhebt
+die LIS Nidwalden AG Gebühren.
 2 Die Gebühren werden durch die LIS Nidwalden AG in einem Tarif festgelegt, welcher der Genehmigung durch den
 Regierungsrat bedarf. Pauschalgebühren sind zulässig.
 3 Gebühren für Dienstleistungen, die im Tarif nicht aufgeführt werden, sind nach dem Zeitaufwand zu bemessen.
@@ -471,17 +436,15 @@ der Bundesbeiträge verbleiben, gehen zulasten des Kantons.
 Bundesbeiträge verbleiben, gehen zulasten des Kantons.
 
 § 35
-1
 
 Nachführung
-Die Kosten der Nachführung der amtlichen Vermessung trägt der Verursacher.
 
+1 Die Kosten der Nachführung der amtlichen Vermessung trägt der Verursacher.
 2 Bei der Erteilung einer Baubewilligung sind 80 % der provisorisch berechneten Nachführungskosten als
 Akontozahlung durch die politische Gemeinde einzuziehen.
-
 3 Die nicht überwälzbaren Kosten der Nachführung, die nach Abzug des Beitrages der LIS Nidwalden AG und der
-Bundesbeiträge verbleiben, tragen je zur Hälfte der Kanton und die zuständige politische Gemeinde.
 
+Bundesbeiträge verbleiben, tragen je zur Hälfte der Kanton und die zuständige politische Gemeinde.
 § 36
 
 Beitrag der LIS Nidwalden AG
@@ -504,12 +467,14 @@ werden.
 Beschwerde beim Verwaltungsgericht erhoben werden.
 
 X.
-§ 38
-1
 
 STRAF- UND SCHLUSSBESTIMMUNGEN
+
+§ 38
+
 Strafbestimmung
-Mit Haft oder Busse wird bestraft, wer vorsätzlich:
+
+1 Mit Busse 9 wird bestraft, wer vorsätzlich:
 
 1.
 
@@ -526,11 +491,10 @@ die Meldepflicht im Sinne von § 23 verletzt;
 4.
 
 Auszüge und Auswertungen im Sinne von § 30 zweckwidrig verwendet.
-2
+2 Das Verfahren richtet sich nach den Bestimmungen der Strafprozessordnung 6 .
 
 § 39
 
-Das Verfahren richtet sich nach den Bestimmungen der Strafprozessordnung 6 .
 Vollzug und Ausführungsbestimmungen
 
 1 Der Regierungsrat vollzieht das Bundesrecht und diese Verordnung. Er erlässt die erforderlichen
@@ -542,14 +506,44 @@ vereinbaren.
 
 Rechtskraft
 
+1 Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
+2 Sie tritt gemäss Art. 46 des Organisationsgesetzes 7 in Kraft und ist in die Gesetzessammlung aufzunehmen.
+3 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Einführungsverordnung
+vom 30. März 1974 zur Bundesgesetzgebung über die Grundbuchvermessung 8 .
+
+Endnoten
 1
 
-Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
+A 1996, 1101, 1642
 
 2
 
-Sie tritt gemäss Art. 46 des Organisationsgesetzes 7 in Kraft und ist in die Gesetzessammlung aufzunehmen.
+SR 211.432.2
 
-Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Einführungsverordnung
-vom 30. März 1974 zur Bundesgesetzgebung über die Grundbuchvermessung 8 .
 3
+
+SR 211.432.21
+
+4
+
+SR 510.622
+
+5
+
+Fassung gemäss Landratsbeschluss vom 3. Juni 1998, A 1998, 1028, 1530; in Kraft seit 1. Januar 1999
+
+6
+
+NG 263.1
+
+7
+
+NG 151.1 (heute aufgehoben)
+
+8
+
+A 1974, 464
+
+9
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
