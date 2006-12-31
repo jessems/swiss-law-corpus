@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.6"
 title: "Gesetz über die finanzielle Beteiligung des Staates an den Wahlkampfkosten"
 lang: "de"
-version: "2001-11-01"
-source: "https://www.lexfind.ch/tolv/28487/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/28488/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6053"
 format: "pdf"
 ---
@@ -29,8 +29,8 @@ politischen Parteien und Wählergruppen für eidgenössische und kantonale
 Wahlen.
 2 Die Übernahme der Druckkosten und die Verteilung der Wahllisten
 richtet sich nach der Gesetzgebung über die politischen Rechte.
-3 Die Entschädigungen der Fraktionen des Grossen Rates werden im
-Gesetz über das Reglement des Grossen Rates geregelt.
+3 Die Entschädigungen der Fraktionen des Grossen Rates werden in der
+Gesetzgebung über den Grossen Rat geregelt.
 Art. 2
 
 Beitrag an die Wahlkampfkosten
@@ -68,12 +68,14 @@ durchgeführt wird.
 eine Liste eingereicht haben, in den Genuss eines Beitrags kommen.
 Art. 4
 c) Gesamtbetrag für jede Wahl
-1 Der Gesamtbetrag der den politischen Parteien und Wählergruppen
+Der Gesamtbetrag der den politischen Parteien und Wählergruppen
 ausgerichteten Beiträge an die Wahlkampfkosten entspricht für jede Wahl
 den vom Grossen Rat verabschiedeten Voranschlagskrediten.
 2 Dieser Betrag wird bei den Grossratswahlen im Verhältnis zur Zahl der
 am Wahltag im Stimmregister eingetragenen Wählerinnen und Wähler auf
 die Wahlkreise verteilt.
+1
+
 2. VERTEILUNGSSCHLÜSSEL
 Art. 5
 Proporzwahl
@@ -115,6 +117,6 @@ Art. 10
 Inkrafttreten
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er
 bestimmt den Zeitpunkt des Inkrafttretens. 1)
-1) Datum des Inkrafttretens : 1. November 2001 (StRB 9.10.2001).
+1) Datum des Inkrafttretens: 1. November 2001 (StRB 9.10.2001).
 
 3
