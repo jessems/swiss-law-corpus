@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.1"
 title: "Loi de santé"
 lang: "fr"
-version: "2006-10-30"
-source: "https://www.lexfind.ch/tolv/55888/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/55891/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10527"
 format: "pdf"
 ---
@@ -17,7 +17,8 @@ février
 Loi de santé (LS)
 
 Etat au
-30 octobre 2006
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 21 août 1991, et d'une commission
@@ -2143,9 +2144,8 @@ Dispositions pénales et mesures administratives
 Dispositions
 pénales
 
-Art. 122 1Les infractions à la présente loi et à ses dispositions d'exécution
-sont punies des arrêts ou de l'amende jusqu'à 20.000 francs, ces deux peines
-pouvant être cumulées.
+Art. 12284) 1Les infractions à la présente loi et à ses dispositions d'exécution
+sont punies de l'amende jusqu'à 40.000 francs.
 2
 
 La tentative et la complicité sont punissables.
@@ -2171,8 +2171,8 @@ de droit
 Sous réserve des dispositions particulières de la présente loi et de
 ses dispositions d'exécution, la procédure et les voies de droit sont régies par
 la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-197984), et par la loi sur l'organisation du Conseil d'Etat et de l'administration
-cantonale, du 22 mars 198385).
+197985), et par la loi sur l'organisation du Conseil d'Etat et de l'administration
+cantonale, du 22 mars 198386).
 
 CHAPITRE 11
 Dispositions transitoires et finales
@@ -2195,10 +2195,12 @@ A défaut, les autorisations pourront être maintenues aux conditions et selon
 les modalités fixées par le Conseil d'Etat, notamment en ce qui concerne la
 formation requise.
 84)
-85)
 
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 RSN 152.130
+86)
 RSN 152.100
+85)
 
 27
 
@@ -2232,18 +2234,18 @@ Modification de la
 LESPA
 
 Art. 130 1Les articles 5, 6, 13, alinéa 1, et 16 de la loi sur les établissements
-spécialisés pour personnes âgées (LESPA), du 21 mars 197286), sont abrogés
+spécialisés pour personnes âgées (LESPA), du 21 mars 197287), sont abrogés
 et remplacés par les dispositions suivantes:
-Art. 5 87)
-Art. 6 88)
-Art. 13 89)
-Art. 16 90)
+Art. 5 88)
+Art. 6 89)
+Art. 13 90)
+Art. 16 91)
 2
 
 La loi sur les établissements spécialisés pour personnes âgées est complétée
 par les articles 13a et 19a suivants:
-Art. 13a 91)
-Art. 19a 92)
+Art. 13a 92)
+Art. 19a 93)
 3
 
 Les articles 27 et 28 de la loi sur les établissements spécialisés pour
@@ -2253,18 +2255,16 @@ antérieur
 
 Sont abrogés dès l'entrée en vigueur de la présente loi:
 
-a) l'article 31 du code pénal neuchâtelois, du 20 novembre 194093);
+a) l'article 31 du code pénal neuchâtelois, du 20 novembre 194094);
 
-b) l'article 94 du code de procédure pénale neuchâtelois, du 19 avril 194594);
-c) la loi sur la police sanitaire, du 17 novembre 195995);
-d) la loi sur l'exercice des professions médicales, du 21 mai 195296);
-e) la loi sur les vaccinations, du 28 février 196197);
+b) l'article 94 du code de procédure pénale neuchâtelois, du 19 avril 194595);
+c) la loi sur la police sanitaire, du 17 novembre 195996);
+d) la loi sur l'exercice des professions médicales, du 21 mai 195297);
+e) la loi sur les vaccinations, du 28 février 196198);
 
-86)
+87)
 
 RSN 832.30
-Texte inséré dans ladite loi
-88)
 Texte inséré dans ladite loi
 89)
 Texte inséré dans ladite loi
@@ -2275,24 +2275,26 @@ Texte inséré dans ladite loi
 92)
 Texte inséré dans ladite loi
 93)
-RSN 312.0
+Texte inséré dans ladite loi
 94)
-RSN 322.0
+RSN 312.0
 95)
-RLN II 812
+RSN 322.0
 96)
-RLN II 379
+RLN II 812
 97)
+RLN II 379
+98)
 RLN III 24
-87)
+88)
 
 28
 
 800.1
 f) la loi sur la protection et la surveillance des personnes atteintes d'affections
-mentales, du 17 novembre 193698);
+mentales, du 17 novembre 193699);
 g) la loi sur le traitement, la surveillance et l'internement des personnes
-atteintes d'alcoolisme, du 21 mai 195299).
+atteintes d'alcoolisme, du 21 mai 1952100).
 Référendum
 
 Art. 132 La présente loi est soumise au référendum facultatif.
@@ -2308,8 +2310,8 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 13 décembre 1995.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1996.
 
-98)
 99)
+100)
 
 RLN I 663
 RLN II 386
