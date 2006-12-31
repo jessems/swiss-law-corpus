@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "781.100"
 title: "Legge cantonale di applicazione alla legge federale del 3 ottobre 1975 sulla navigazione interna"
 lang: "it"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/113285/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/113288/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20941"
 format: "pdf"
 ---
@@ -16,67 +16,59 @@ sulla navigazione interna
 (del 22 novembre 1982)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE DEL TICINO
-richiamate la legge federale sulla navigazione interna del 3 ottobre 1975 1) (in seguito LF) e l’ ordinanza
-sulla navigazione nelle acque svizzere dell’ 8 novembre 19782) (in seguito OF),
-visto il messaggio 14 aprile 1981 n. 2515 del Consiglio di Stato,
-
 -
 
+richiamate la legge federale sulla navigazione interna del 3 ottobre 1975 1) (in seguito LF) e l’ordinanza
+sulla navigazione nelle acque svizzere dell’8 novembre 19782) (in seguito OF),
+visto il messaggio 14 aprile 1981 n. 2515 del Consiglio di Stato,
 d e c r e t a :
+
 Competenze del Consiglio di Stato
-1Il Consiglio di Stato stabilisce le norme relative alla navigazione interna nell’ ambito delle
+1Il Consiglio di Stato stabilisce le norme relative alla navigazione interna nell’ambito delle
 Art. 1
-competenze delegate dalla legislazione federale e della presente legge, in particolare dall’ art. 3 cpv. 2 della
+competenze delegate dalla legislazione federale e della presente legge, in particolare dall’art. 3 cpv. 2 della
 legge federale sulla navigazione interna del 3 ottobre 1975 tenendo particolarmente conto delle esigenze di
 natura ambientale ed ecologica e del benessere della popolazione.
-2Sono riservate le disposizioni della legislazione federale e cantonale contro l’ inquinamento delle acque.
+2Sono riservate le disposizioni della legislazione federale e cantonale contro l’inquinamento delle acque.
 Imposte di navigazione
-1Il rilascio della licenza di navigazione è soggetto alle seguenti imposte annue di navigazione:
+1
 Art. 2
-a)
-natanti a motore con potenza propulsiva:
-fr.
-24.-- + (4,20 x kW);3)
-b)
-
-natanti a vela:
-fr.
-25.-- con deriva e superficie velica fino a 15 mq.
-fr.
-40.-- con deriva e superficie velica superiore a 15 mq.
-fr.
-50.-- con chiglia e superficie velica fino a 15 mq.
-fr.
-70.-- con chiglia e superficie velica superiore a 15 mq. 4)
-
-c)
-fr.
-15.-- natanti a remi o pedali;
-d)
-fr.
-200.-- targhe professionali.
-2L’ imposta di navigazione per un natante su cui possono essere collocati alternativamente due motori è
+Il rilascio della licenza di navigazione è soggetto alle seguenti imposte annue di navigazione:
+a) natanti a motore con potenza propulsiva:
+fr. 25.– + (4,50 x kW);
+b) natanti a vela:
+fr. 26.– con deriva e superficie velica fino a 15 mq;
+fr. 42.– con deriva e superficie velica superiore a 15 mq;
+fr. 52.– con chiglia e superficie velica fino a 15 mq;
+fr. 74.– con chiglia e superficie velica superiore a 15 mq;
+c) fr. 16.– natanti a remi o pedali;
+d) fr. 210.– targhe professionali.3)
+2
+L’imposta di navigazione per un natante su cui possono essere collocati alternativamente due motori è
 dovuta soltanto per il motore di maggiore potenza; quando i due motori vengono applicati
-contemporaneamente, l’ imposta è calcolata sommando la potenza di entrambi i motori.
-3Più natanti dello stesso genere appartenenti ad un solo proprietario possono essere usati alternativamente
-con la medesima targa di controllo se il detentore paga l’ importo dovuto per il natante soggetto all’ imposta
-più elevata.5)
-4Ad un natante a vela munito di motore ausiliario, oltre all’ importo previsto secondo il cpv. 1 lett. b), viene
-pure prelevata l’ imposta concernente tale motore, ridotta del 50%.6)
-5Qualora ad un natante viene applicato nel corso dell’ anno un motore di potenza superiore viene percepita
-la differenza che intercorre fra le imposte previste per le due categorie di natanti.7)
+contemporaneamente, l’imposta è calcolata sommando la potenza di entrambi i motori.
+3
+Più natanti dello stesso genere appartenenti ad un solo proprietario possono essere usati alternativamente
+con la medesima targa di controllo se il detentore paga l’importo dovuto per il natante oggetto all’imposta
+più elevata.4)
+4
+Ad un natante a vela munito di motore ausiliario, oltre all’importo previsto secondo il cpv. 1 lett. b), viene
+pure prelevata l’imposta concernente tale motore, ridotta del 50%.5)
+5
+Qualora ad un natante viene applicato nel corso dell’anno un motore di potenza superiore viene percepita
+la differenza che intercorre fra le imposte previste per le due categorie di natanti.6)
 Motori a due tempi
-Art. 2b8) Ai natanti muniti di motore a due tempi, con potenza propulsiva superiore a 7,36 kW, l’ imposta
+Art. 2b7) Ai natanti muniti di motore a due tempi, con potenza propulsiva superiore a 7,36 kW, l’imposta
 annua di navigazione è raddoppiata.
 Riduzioni
 Art. 3
 Le imposte annuali sono ridotte del 50% quando riguardano natanti:
-a) da pesca di proprietà e usati dai pescatori professionisti ai sensi dell’ art . 3, cpv. 1, della legge federale
+a) da pesca di proprietà e usati dai pescatori professionisti ai sensi dell’art. 3, cpv. 1, della legge federale
 8 dicembre 1975 sulla pesca;
 b)
 i cui detentori sono autorizzati dalle autorità competenti a esercitare il trasporto delle persone quale
-attività lucrativa prevalente;9)
-c) non immatricolati altrove e usati dai turisti esteri per un periodo massimo di un mese. 10)
+attività lucrativa prevalente;8)
+c) non immatricolati altrove e usati dai turisti esteri per un periodo massimo di un mese. 9)
 Esenzioni
 Art. 4
 Sono esenti da imposte:
@@ -90,19 +82,19 @@ e)
 
 navigare nelle acque italiane del Ceresio e del Verbano;
 i natanti immatricolati in Svizzera e usati da turisti confederati per un periodo massimo di un mese;
-i natanti immatricolati all’ estero e usati dai turisti esteri per un periodo massimo di un mese;
+i natanti immatricolati all’estero e usati dai turisti esteri per un periodo massimo di un mese;
 i natanti destinati esclusivamente alle operazioni di salvataggio, ricerca e ricupero o adibiti a servizi di
 pubblica utilità ufficialmente riconosciuti tali dal Consiglio di Stato;
-i natanti per i quali si rinuncia all’ immatricolazione entro il 30 aprile di ogni anno. 11)
+i natanti per i quali si rinuncia all’immatricolazione entro il 30 aprile di ogni anno. 10)
 
 Tasse in generale
 Art. 5
 Il Consiglio di Stato ﬁssa per regolamento le tasse per il collaudo dei natanti e per i rispettivi
-controlli periodici, per le licenze e le patenti di navigazione, per gli esami di conduttore, per l’ autorizzazione
+controlli periodici, per le licenze e le patenti di navigazione, per gli esami di conduttore, per l’autorizzazione
 di manifestazioni nautiche, nonché per qualsiasi altra prestazione del Dipartimento competente.
 Stabilimenti balneari
-1I Municipi sono competenti ad autorizzare l’ apertura degli stabilimenti balneari nella loro
-Art. 612)
+1I Municipi sono competenti ad autorizzare l’apertura degli stabilimenti balneari nella loro
+Art. 611)
 giurisdizione ed a vegliare sulla loro gestione.
 2I Municipi prelevano una tassa per il rilascio dell'autorizzazione e una tassa annuale per l'esercizio dello
 stabilimento comprese fra fr. 100.-- e fr. 1000.--.
@@ -112,56 +104,59 @@ balneare.
 compresa fra fr. 20.-- e fr. 5000.--.
 5Il Consiglio di Stato stabilisce norme generali vincolanti.
 Impianti di sicurezza e opere di prevenzione
-contro l’ inquinamento
-Art. 6a13) 1I porti devono essere provvisti di un’ adeguata segnaletica per la sicurezza della navigazione e
-delle necessarie opere per la prevenzione contro l’ inquinamento delle acque.
+contro l’inquinamento
+Art. 6a12) 1I porti devono essere provvisti di un’adeguata segnaletica per la sicurezza della navigazione e
+delle necessarie opere per la prevenzione contro l’inquinamento delle acque.
 2Gli impianti sono a carico di chi realizza il porto e devono essere eseguiti secondo le direttive del Cantone.
-3Il Cantone può concedere sussidi ﬁno al 50% dei costi per le opere di prevenzione contro l’ inquinamento
-tenuto conto dell’ interesse generale e nella misura in cui gli impianti non sono destinati ai soli utenti del
+3Il Cantone può concedere sussidi ﬁno al 50% dei costi per le opere di prevenzione contro l’inquinamento
+tenuto conto dell’interesse generale e nella misura in cui gli impianti non sono destinati ai soli utenti del
 porto.
-4La presente disposizione è applicabile anche ai porti esistenti che devono adeguarvisi entro tre anni dall’
-entrata in vigore della modifica legislativa.
+4La presente disposizione è applicabile anche ai porti esistenti che devono adeguarvisi entro tre anni
+dall’entrata in vigore della modifica legislativa.
 Salvataggio e attività analoghe
 Art. 7
-Il Dipartimento competente coordina l’ attività e disciplina l’ intervento delle società di salvataggio
+Il Dipartimento competente coordina l’attività e disciplina l’intervento delle società di salvataggio
 o di persone che svolgono attività analoghe.
 Disposizioni diverse
 I) Rimozione forzata di natanti
-Art. 7a14) 1Il Dipartimento competente può ordinare la rimozione di natanti stazionati illecitamente.
+1Il Dipartimento competente può ordinare la rimozione di natanti stazionati illecitamente.
+Art. 7a13)
 2In caso di inosservanza di questo ordine da parte del detentore il Dipartimento competente, previa diﬃda,
 vi provvede direttamente.
-3Se l’ illecito stazionamento è di grave intralcio alla sicurezza della navigazione o alla protezione dell’
-ambiente o della natura il Dipartimento competente può provvedere direttamente alla rimozione del natante.
+3Se l’illecito stazionamento è di grave intralcio alla sicurezza della navigazione o alla protezione
+dell’ambiente o della natura il Dipartimento competente può provvedere direttamente alla rimozione del
+natante.
 4Nei casi di cui ai cpv. 2 e 3 le spese di rimozione sono a carico del detentore.
 II) Obbligo di informare
-Art. 7b15) 1Se richiesto il detentore di un natante ha l’ obbligo di fornire agli organi di polizia le informazioni
-necessarie al ﬁne di identiﬁcare l’ autore di un’ infrazione alla legislazione sulla navigazione commessa con
-il suo natante.
+Art. 7b14) 1Se richiesto il detentore di un natante ha l’obbligo di fornire agli organi di polizia le informazioni
+necessarie al ﬁne di identiﬁcare l’autore di un’infrazione alla legislazione sulla navigazione commessa con il
+suo natante.
 2Sono applicabili per analogia le norme della procedura penale cantonale relative ai testimoni.
 III) Contravventori non domiciliati in Svizzera
-Art. 7c16)
-Al contravventore non domiciliato in Svizzera responsabile di un’ infrazione alle norme della
-navigazione, può essere chiesto un deposito cauzionale proporzionato alla gravità dei fatti oppure un’ altra
+Art. 7c15)
+Al contravventore non domiciliato in Svizzera responsabile di un’infrazione alle norme della
+navigazione, può essere chiesto un deposito cauzionale proporzionato alla gravità dei fatti oppure un’altra
 garanzia adeguata.
-Provvedimenti amministrativi e penalità17)
-1I provvedimenti amministrativi previsti dalla Legge federale sono presi dal Dipartimento
-Art. 818)
+Provvedimenti amministrativi e penalità16)
 
-competente, fatta riserva dell’ art. 55, cpv. 2, della stessa legge.
+1I provvedimenti amministrativi previsti dalla Legge federale sono presi dal Dipartimento
+Art. 817)
+competente, fatta riserva dell’art. 55, cpv. 2, della stessa legge.
 2Le decisioni del Dipartimento sono impugnabili con ricorso al Consiglio di Stato.
 3Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
 4E’ applicabile la legge di procedura per le cause amministrative.
 5Le multe ﬁno a fr. 5’000.- sono inﬂitte conformemente alle norme della legge di procedura per le
 contravvenzioni.
+
 Abrogazione
 Art. 9
 La legge cantonale sulla polizia lacuale e ﬂuviale e sugli stabilimenti balneari aperti al pubblico
 del 20 giugno 1966 è abrogata.
 Entrata in vigore
 Art. 10
-Trascorsi i termini per l’ esercizio del diritto di referendum la presente legge è pubblicata nel
-Bollettino uﬃciale delle leggi e degli atti esecutivi. Il Consiglio di Stato ne ﬁssa la data dell’ entrata in vigore.
-19)
+Trascorsi i termini per l’esercizio del diritto di referendum la presente legge è pubblicata nel
+Bollettino uﬃciale delle leggi e degli atti esecutivi. Il Consiglio di Stato ne ﬁssa la data dell’entrata in vigore.
+18)
 
 Pubblicata nel BU 1982, 321.
 
@@ -175,66 +170,62 @@ RS 747.201
 RS 747.201.1
 
 3)
-Lett. modiﬁcata dalla L 24.6.1997; in vigore dal 1°.1.1998 - BU 1997, 396; precedente modiﬁca:
-BU 1987, 69.
+Cpv. modiﬁcato dalla L 20.2.2006; in vigore dal 1.1.2007 - BU 2006, 148; precedenti modiﬁche:
+BU 1987, 69; BU 1997, 396.
 4)
 
-Lett. modificata dalla L 9.2.1987; in vigore dal 1°.1.1987 - BU 1987, 69.
+Cpv. modificato dalla L 9.2.1987; in vigore dal 1.1.1987 - BU 1987, 69.
 
 5)
 
-Cpv. modificato dalla L 9.2.1987; in vigore dal 1°.1.1987 - BU 1987, 69.
+Cpv. modificato dalla L 9.2.1987; in vigore dal 1.1.1987 - BU 1987, 69.
 
 6)
 
-Cpv. modificato dalla L 9.2.1987; in vigore dal 1°.1.1987 - BU 1987, 69.
+Cpv. modificato dalla L 9.2.1987; in vigore dal 1.1.1987 - BU 1987, 69.
 
 7)
 
-Cpv. modificato dalla L 9.2.1987; in vigore dal 1°.1.1987 - BU 1987, 69.
+Art. introdotto dalla L 9.2.1987; in vigore dal 1.1.1987 - BU 1987, 69.
 
 8)
 
-Art. introdotto dalla L 9.2.1987; in vigore dal 1°.1.1987 - BU 1987, 69.
+Lett. modificata dalla L 9.2.1987; in vigore dal 1.1.1987 - BU 1987, 69.
 
 9)
 
-Lett. modificata dalla L 9.2.1987; in vigore dal 1°.1.1987 - BU 1987, 69.
+Lett. introdotta dalla L 9.2.1987; in vigore dal 1.1.1987 - BU 1987, 69.
 
 10)
 
-Lett. introdotta dalla L 9.2.1987; in vigore dal 1°.1.1987 - BU 1987, 69.
+Lett. introdotta dalla L 9.2.1987; in vigore dal 1.1.1987 - BU 1987, 69.
 
 11)
-
-Lett. introdotta dalla L 9.2.1987; in vigore dal 1°.1.1987 - BU 1987, 69.
-
-12)
-Art. modiﬁcato dalla L 24.6.1997; in vigore dal 1°.1.1998 - BU 1997, 396; precedente modiﬁca:
+Art. modiﬁcato dalla L 24.6.1997; in vigore dal 1.1.1998 - BU 1997, 396; precedente modiﬁca:
 BU 1987, 69.
+12)
+
+Art. introdotto dalla L 9.2.1987; in vigore dal 1.1.1987 - BU 1987, 69.
+
 13)
 
-Art. introdotto dalla L 9.2.1987; in vigore dal 1°.1.1987 - BU 1987, 69.
+Art. introdotto dalla L 9.2.1987; in vigore dal 1.1.1987 - BU 1987, 69.
 
 14)
 
-Art. introdotto dalla L 9.2.1987; in vigore dal 1°.1.1987 - BU 1987, 69.
+Art. introdotto dalla L 9.2.1987; in vigore dal 1.1.1987 - BU 1987, 69.
 
 15)
 
-Art. introdotto dalla L 9.2.1987; in vigore dal 1°.1.1987 - BU 1987, 69.
+Art. introdotto dalla L 9.2.1987; in vigore dal 1.1.1987 - BU 1987, 69.
 
 16)
-
-Art. introdotto dalla L 9.2.1987; in vigore dal 1°.1.1987 - BU 1987, 69.
-
-17)
 Nota marginale modiﬁcata dalla L 12.3.1997; in vigore dal 9.5.1997 - BU 1997, 216; precedente
 modifica: BU 1987, 69.
-18)
+17)
 
 Art. modificato dalla L 12.3.1997; in vigore dal 9.5.1997 - BU 1997, 216.
 
-19)
+18)
 
 Entrata in vigore: 1° gennaio 1983 - BU 1982, 321.
