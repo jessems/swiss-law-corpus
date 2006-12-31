@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.411"
 title: "Gesetz über die Berner Fachhochschule"
 lang: "fr"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/114506/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/114515/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21062"
 format: "pdf"
 ---
@@ -932,7 +932,7 @@ désignation de ses membres.
 Art. 61
 Dispositions pénale
 Toute personne qui s'arroge un diplôme cantonal relevant de l'article 3 sans avoir réussi les examens
-requis sera punie des arrêts ou de l'amende.
+requis sera punie de l'amende [Teneur du 14. 12. 2004] .
 Art. 61a [Introduit le 8. 9. 2004]
 Droit disciplinaire
 1 Afin d’assurer le bon fonctionnement de la Haute école spécialisée bernoise, les statuts prévoient des
@@ -1053,7 +1053,9 @@ entrée en vigueur le 1er janvier 2004
 Appendice
 19.6.2003 L
 ROB 03–114; en vigueur dès le 1. 1. 2004
-Modification
+Modifications
 8.9.2004 L
 ROB 05–65 (art. 81); L sur la Haute école pédagogique germanophone (LHEP); en vigueur dès le 1. 9.
 2005
+14.12.2004 L
+ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
