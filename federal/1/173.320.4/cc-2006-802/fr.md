@@ -1,0 +1,359 @@
+---
+jurisdiction: "CH"
+sr: "173.320.4"
+eli: "https://fedlex.data.admin.ch/eli/cc/2006/802"
+title: "Règlement du 11 décembre 2006 du Tribunal administratif fédéral relatif à l'information"
+lang: "fr"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/802/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-802-20070101-fr-pdf-a.pdf"
+format: "pdf"
+---
+
+173.320.4
+Règlement
+du Tribunal administratif fédéral relatif à l’information
+du 11 décembre 2006 (Etat le 19 décembre 2006)
+
+La Direction provisoire du Tribunal administratif fédéral,
+vu l’art. 3, al. 3, let. a, de la loi du 18 mars 2005 concernant la mise en place du
+Tribunal administratif fédéral1,
+édicte le règlement suivant:
+
+Section 1
+
+Dispositions générales
+
+Art. 1
+
+Objet
+
+Le présent règlement régit l’information du public sur l’activité du Tribunal administratif fédéral (tribunal).
+Art. 2
+
+Principe
+
+1 Le tribunal informe de manière ouverte et transparente.
+2 Le président du tribunal et le Secrétariat général sont compétents pour l’informa-
+
+tion, à moins que le présent règlement n’en dispose autrement.
+Art. 3
+
+Service de presse
+
+Le tribunal dispose d’un service de presse rattaché au Secrétariat général.
+
+Section 2
+
+Information d’office
+
+Art. 4
+
+Prononcé des arrêts
+
+1 Le tribunal met à la disposition du public la page de garde et le dispositif de tous
+
+ses arrêts pendant 30 jours à compter de leur notification et de la levée de l’embargo
+conformément à l’art. 42 de la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral (LTAF)2.
+2 Le tribunal met ses arrêts à la disposition du public sous une forme non anonyme, à
+
+moins que la protection de la personnalité ou d’autres intérêts privés ou publics
+n’imposent leur anonymisation.
+
+RO 2006 5315
+1
+[RO 2005 4603]
+2
+RS 173.32
+
+1
+
+173.320.4
+
+Autorités judiciaires fédérales
+
+3 Les arrêts sont mis à la disposition du public sous forme imprimée ou sous forme
+
+électronique.
+Art. 5
+
+Publication d’arrêts
+
+Le tribunal publie ses arrêts dans une banque de données électronique et dans un
+recueil officiel. Le Recueil officiel des arrêts du tribunal (recueil officiel) est publié
+sur papier et sous forme électronique.
+Art. 6
+
+Banque de données des arrêts
+
+1 Les arrêts matériels sont publiés dans la banque de données électronique.
+2 Les arrêts formels sont publiés s’ils présentent un intérêt pour le public.
+3 Les arrêts sont publiés dans leur intégralité.
+4 L’accès à la banque de données est gratuit.
+
+Art. 7
+
+Recueil officiel
+
+1 Sont publiés dans le recueil officiel les arrêts entrés en force qui ont une portée
+
+significative, notamment pour le développement du droit. Les principes suivants
+s’appliquent:
+a.
+
+la décision est précédée d’un sommaire (régeste) dans les trois langues officielles; s’agissant d’arrêts rendus en romanche, le sommaire doit également
+être rédigé dans cette langue;
+
+b.
+
+les éléments de l’état de fait nécessaires à la compréhension des considérants
+en droit sont résumés à l’essentiel;
+
+c.
+
+les considérants en droit sont abrégés si nécessaire ou ne sont que partiellement publiés.
+
+2 L’accès au recueil officiel sur papier est payant. L’accès au recueil officiel sous
+
+forme électronique peut être payant.
+Art. 8
+
+Anonymisation
+
+1 Le tribunal publie ses arrêts sous forme anonyme. L’art. 4 est réservé.
+2 La publication des noms des parties est autorisée, notamment lorsqu’ils sont déjà
+
+connus, qu’aucun intérêt digne de protection n’est manifestement touché ou que les
+parties ont donné leur accord. Le juge instructeur recueille l’assentiment des parties.
+3 La Conférence des présidents règle les compétences, la procédure et les modalités
+
+relatives à l’anonymisation.
+Art. 9
+
+Commission de rédaction du recueil officiel
+
+1 La Conférence des présidents nomme une Commission de rédaction, chargée de
+
+veiller à l’uniformité du recueil officiel. La commission est constituée d’un représentant de chaque cour. Ses membres sont proposés par la cour à laquelle ils appar2
+
+Règlement du Tribunal administratif fédéral relatif à l'information
+
+173.320.4
+
+tiennent et nommés par la Conférence des présidents pour une période de deux ans.
+La représentation linguistique doit être équilibrée. La commission s’organise ellemême.
+2 Les arrêts portant sur les questions juridiques tranchées conformément à l’art. 25
+
+LTAF3 sont transmis à la commission, en vue de leur publication. Dans tous les
+autres cas, la Commission de rédaction décide, sur proposition de la cour compétente, de la publication d’un arrêt dans le recueil officiel. Elle peut proposer la
+publication d’un arrêt déterminé.
+3 La Commission de rédaction veille à ce que les arrêts proposés par les cours soient
+
+publiés de manière coordonnée et uniforme. Elle édicte des directives à cet effet,
+après avoir consulté la Conférence des présidents.
+4 Les membres de la Commission de rédaction sont déchargés de leurs tâches judi-
+
+ciaires, dans la mesure où l’accomplissement de leur activité l’exige.
+
+Section 3
+
+Information sur demande
+
+Art. 10
+
+Renseignements
+
+Quiconque souhaite un renseignement doit en faire la demande au service de presse
+du Secrétariat général. Celui-ci répond directement ou transmet la demande à l’organe compétent.
+Art. 11
+
+Accès aux documents officiels
+
+1 L’organe responsable d’un document officiel peut en autoriser l’accès conformé-
+
+ment à la loi du 17 décembre 2004 sur la transparence4. En règle générale, il est
+répondu par oral aux demandes orales et par écrit aux demandes écrites.
+2 Si l’accès doit être limité, différé ou refusé, la demande est transmise à la Commis-
+
+sion administrative. La procédure de médiation est exclue.
+3 La Commission administrative se prononce sur les demandes écrites en rendant
+
+une décision au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative5.
+4 Le préposé à la protection des données du tribunal exerce la fonction de conseiller
+
+à la transparence au sens de l’art. 20 de l’ordonnance du 24 mai 2006 sur la transparence6. Il lui incombe également de faire rapport au sens de l’art. 19 de la loi du
+17 décembre 2004 sur la transparence.
+
+3
+4
+5
+6
+
+RS 173.32
+RS 152.3
+RS 172.021
+RS 152.31
+
+3
+
+173.320.4
+
+Autorités judiciaires fédérales
+
+5 La perception d’émoluments est régie par le règlement du 11 décembre 2006 sur
+
+les émoluments administratifs du Tribunal administratif fédéral7. Si le règlement ne
+prévoit aucune disposition applicable en la matière, le tarif des émoluments annexé à
+l’ordonnance du 24 mai 2006 sur la transparence s’applique.
+6 Pour le reste, l’ordonnance du 24 mai 2006 sur la transparence s’applique par
+
+analogie.
+
+Section 4
+
+Chronique de l’activité judiciaire
+
+Art. 12
+
+Principe
+
+Quiconque tient la chronique de l’activité judiciaire du tribunal est tenu de prendre
+en considération les intérêts dignes de protection des participants à la procédure, en
+particulier leur sphère privée.
+Art. 13
+
+Accréditation
+
+1 Les journalistes qui entendent tenir régulièrement la chronique de l’activité judi-
+
+ciaire du tribunal pour les médias paraissant ou établis en Suisse doivent demander
+leur accréditation par écrit au Secrétariat général. La demande peut se limiter à la
+chronique de l’activité judiciaire de certaines cours.
+2 L’accréditation est accordée si:
+
+a.
+
+le requérant est déjà accrédité auprès du Tribunal fédéral ou du Tribunal
+pénal fédéral; la demande doit être accompagnée d’une attestation de cette
+accréditation, d’un curriculum vitae et d’une photographie;
+
+b.
+
+le requérant remplit les conditions d’inscription au registre professionnel; la
+demande doit être accompagnée d’un curriculum vitae et d’une photographie, ainsi que d’un dossier contenant la carte de journaliste, une attestation
+de l’employeur ou tout autre document équivalent.
+
+3 L’accréditation peut être refusée lorsqu’il existe de sérieux doutes que celui qui la
+
+sollicite n’est pas digne de confiance.
+Art. 14
+
+Durée et révocation de l’accréditation
+
+1 L’accréditation est accordée pour une période de quatre ans ou, si celle-ci a déjà
+
+commencé, pour la durée restante. Les journalistes doivent demander à temps le
+renouvellement de leur accréditation.
+2 Le Secrétariat général révoque l’accréditation lorsque les conditions de son octroi
+
+ne sont plus remplies.
+
+7
+
+4
+
+RS 173.320.3
+
+Règlement du Tribunal administratif fédéral relatif à l'information
+
+Art. 15
+
+173.320.4
+
+Carte de légitimation
+
+1 Les journalistes accrédités reçoivent une carte de légitimation.
+2 La carte de légitimation doit être rendue immédiatement après la révocation ou
+
+l’expiration de l’accréditation.
+Art. 16
+
+Prestations de services du tribunal
+
+1 Le tribunal fournit les prestations de services suivantes aux journalistes accrédités:
+
+a.
+
+communication des dates des audiences publiques;
+
+b.
+
+sur demande, communication des faits concernant des affaires pour lesquelles des débats ou des délibérations publics sont inscrits à l’ordre du jour;
+
+c.
+
+remise des arrêts dont la publication dans le recueil officiel est prévue;
+
+d.
+
+remise des arrêts qui, du point de vue des journalistes ou du tribunal, présentent un intérêt particulier pour le public;
+
+e.
+
+sur demande, renseignements sur l’avancement de la procédure (effet suspensif, désistement, reprise de cause), pour autant que le président de cour
+ou de chambre compétent ait donné son accord;
+
+f.
+
+remise du rapport de gestion avant sa publication;
+
+g.
+
+remise de communiqués de presse;
+
+h.
+
+accès gratuit aux banques de données payantes, à l’aide d’un code personnel.
+
+2 Les arrêts prévus à l’al. 1, let. c, sont remis avant leur publication dans la banque
+
+de données électronique; le cas échéant, un embargo est mis.
+3 La remise des arrêts prévue à l’al. 1, let. d, a lieu en même temps que l’envoi des
+
+arrêts aux parties; un embargo est mis.
+Art. 17
+
+Embargo
+
+1 Le tribunal peut mettre un embargo sur la chronique de l’activité judiciaire.
+2 En règle générale, l’embargo prend fin à 12 heures le septième jour suivant l’envoi
+
+des arrêts aux parties (jour de l’envoi non compris).
+3 L’embargo est caduc lorsque, avant son échéance, le public a déjà eu connaissance
+
+du contenu de l’arrêt par une autre source d’information.
+Art. 18
+
+Sanctions
+
+1 Les journalistes accrédités qui enfreignent les dispositions du présent règlement de
+
+manière fautive peuvent faire l’objet d’un avertissement.
+2 Dans les cas graves, l’accréditation peut être provisoirement suspendue ou définiti-
+
+vement révoquée.
+
+5
+
+173.320.4
+
+Section 5
+
+Autorités judiciaires fédérales
+
+Entrée en vigueur
+
+Art. 19
+Le présent règlement entre en vigueur le 1er janvier 2007.
+
+6
