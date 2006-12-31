@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "890.100"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2001-07-01"
-source: "https://www.lexfind.ch/tolv/19332/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/19336/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4483"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ Die im Einzelfall notwendige und sinnvolle persönliche und wirtschaftliche Hilf
 SG 111.100.
 
 1
-1. 10. 2006 74
+1. 1. 2007 75
 
 890.100
 
@@ -93,8 +93,10 @@ festgelegten Umfang, so ist die wirtschaftliche Hilfe entsprechend einzuschränk
 
 2
 
-§ 7 Abs. 3: Die vom Wirtschafts- und Sozialdepartement erlassenen Unterstützungsrichtlinien können bei der Sozialhilfe der Stadt Basel oder im Internet
-unter: www.wsd.bs.ch/dienstleistungen/rekurs-sozialbehoerde/grundlagen.html
+§ 7 Abs. 3: Die vom Wirtschafts- und Sozialdepartement (WSD) erlassenen
+Unterstützungsrichtlinien können beim Rechtsdienst des WSD, Rathaus,
+Marktplatz 9, oder bei der Sozialhilfe der Stadt Basel, Klybeckstrasse 15, oder
+im Internet unter: www.wsd.bs.ch/dienstleistungen/soziale_sicherheit.html
 eingesehen werden.
 
 Sozialhilfegesetz
@@ -135,7 +137,7 @@ Schulungen und Weiterbildungen umfassen.
 Die Angebote sind auf die Vereinbarkeit von beruflichen und familiären Aufgaben auszurichten.
 
 3
-1. 10. 2006 74
+1. 1. 2007 75
 
 890.100
 
@@ -203,8 +205,9 @@ weitere Leistungen Dritter, welche ihrem Zweck nach dem Unterhalt
 der bedürftigen Person dienen, ausgerichtet werden.
 Rückerstattung aufgrund wirtschaftlicher Verhältnisse
 § 17. Wenn die unterstützte Person zu erheblichem Vermögen gelangt oder wenn sie nach ihrem Tode Vermögen hinterlässt, ist die für
-sie selbst, den Ehegatten oder unmündige Kinder bezogene wirtschaftliche Hilfe bis zur Höhe des erhaltenen Vermögens oder des Nachlasses
-zurückzuerstatten.
+sie selbst, den Ehegatten, unmündige Kinder oder für die eingetragene
+Partnerin oder den eingetragenen Partner bezogene wirtschaftliche
+Hilfe bis zur Höhe des erhaltenen Vermögens oder des Nachlasses zurückzuerstatten.1b)
 2
 Wirtschaftliche Hilfe, die jemand vor dem vollendeten 18. Altersjahr
 bezogen hat, darf vom Unterstützten selbst nicht zurückgefordert werden.
@@ -214,8 +217,13 @@ Erstausbildung ausgerichtet wurde.
 Rückerstattung aus dem Nachlass
 § 18. Die Rückerstattungspflicht der Erbinnen und Erben beschränkt sich auf die empfangene Erbschaft.
 
+1b)
+
+§ 17 Abs. 1 in der Fassung von Abschn. II., 16., des GRB vom 18. 10. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01).
+
 5
-1. 10. 2006 74
+1. 1. 2007 75
 
 890.100
 
@@ -294,7 +302,7 @@ letztinstanzliche Verfügungen der zuständigen Gemeindebehörden
 kann gemäss den Bestimmungen des Gemeindegesetzes und des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung an den Regierungsrat rekurriert werden.
 
 7
-1. 10. 2006 74
+1. 1. 2007 75
 
 890.100
 
