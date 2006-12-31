@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Ordinanza del 21 maggio 2003 sui lavoratori distaccati in Svizzera (ODist)"
 short: "ODist"
 lang: "it"
-version: "2006-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20060529/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20060529-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui lavoratori distaccati in Svizzera
 823.201
 
 (ODist)
-del 21 maggio 2003 (Stato 23 maggio 2006)
+del 21 maggio 2003 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2, 4, 6, 7, 9, 14 e 15 della legge federale dell’8 ottobre 19991
@@ -298,6 +298,7 @@ documento che provi i versamenti dei contributi sociali all’estero a favore de
 lavoratori se:
 
 5
+
 6
 7
 
@@ -318,10 +319,13 @@ c.
 altri elementi fanno sorgere nell’autorità il dubbio sul mancato rispetto della
 legge da parte del datore di lavoro.
 
-RS 142.215
+[RU 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 n. 3, 2003 1380 art.
+18 n. 1, 2004 1569 n. II 3 4813 all. n. 4, 2005 1321. RU 2006 1945 art. 23]. Vedi ora l'O
+del 12 apr. 2006 concernente il sistema d'informazione centrale sulla migrazione
+(RS 142.513).
 RS 142.513
-Introdotto dal n. 11 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema d’informazione
-centrale sulla migrazione, in vigore dal 29 mag. 2006 (RS 142.513).
+Introdotto dal n. 11 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema
+d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RS 142.513).
 
 Lavoratori distaccati - O
 
@@ -636,21 +640,17 @@ e.
 
 controllo dei libri paga;
 
-f.
-
-esame dei casi dubbi, segnatamente mediante:
-
 RS 220
 
 Lavoratori distaccati - O
 
-1.
-2.
-
 823.201
 
-raccolta di documenti supplementari,
-contatti con i datori di lavoro, gli istituti svizzeri o esteri delle assicurazioni sociali e altre autorità;
+f.
+
+esame dei casi dubbi, segnatamente mediante:
+1. raccolta di documenti supplementari,
+2. contatti con i datori di lavoro, gli istituti svizzeri o esteri delle assicurazioni sociali e altre autorità;
 
 g.
 
@@ -680,11 +680,11 @@ Capitolo 4: Autorità federali competenti
 Art. 17
 1 L’autorità federale competente ai sensi degli articoli 9 capoverso 3 e 14 della legge
 è la Direzione del lavoro del Seco.
-2 La commissione di ricorso del Dipartimento federale dell’economia è l’autorità
+2 Il Dipartimento federale dell’economia è l’autorità federale competente per trattare
 
-federale competente per trattare i litigi che sorgono dall’esecuzione di controlli da
-parte della commissione tripartita ai sensi dell’articolo 360b capoverso 5 CO17.
-Art. 17a18
+i litigi che sorgono dall’esecuzione di controlli da parte della commissione tripartita
+ai sensi dell’articolo 360b capoverso 5 CO17.18
+Art. 17a19
 
 Elenco dei datori di lavoro sanzionati
 
@@ -705,7 +705,12 @@ divieto temporaneo di offrire i propri servizi in Svizzera.
 17
 18
 
+19
+
 RS 220
+Nuovo testo giusta il n. II 86 dell'O dell'8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 Introdotto dal n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
 
 9
@@ -718,44 +723,43 @@ Capitolo 5: Disposizioni finali
 Sezione 1: Modifica del diritto previgente
 Art. 18
 Le seguenti ordinanze sono modificate come segue:
-1. Ordinanza del 23 novembre 199419 sul Registro centrale degli stranieri
+1. Ordinanza del 23 novembre 199420 sul Registro centrale degli stranieri
 (Ordinanza RCS)
 Art 2 cpv. 1 lett. e
-...
+…
 Art. 4 cpv. 1 lett. m
-...
-
+…
 Art. 7 cpv. 2 lett. h
-...
-2. Ordinanza del 20 maggio 198720 sulle tasse da riscuotere in applicazione
+…
+2. Ordinanza del 20 maggio 198721 sulle tasse da riscuotere in applicazione
 della legge federale concernente la dimora e il domicilio degli stranieri
 (Ordinanza sulle tasse LDDS)
 Art. 12 cpv. 1 lett. n
-...
+…
 
 Sezione 2: Entrata in vigore
 Art. 19
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° giugno 2003.
 2 Gli articoli 1–9 e 17–18 entrano in vigore il 1° giugno 2004.
 
-19
 20
+21
 
 10
 
-[RU 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 n. 3, 2004 1569 n. II
-3 4813 all. n. 4, 2005 1321. RU 2006 1945 art. 23]
-RS 142.241. La modificazione qui appresso è stata inserita nell’O menzionata.
+[RU 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 n. 3,
+2004 1569 n. II 3 4813 all. n. 4, 2005 1321. RU 2006 1945 art. 23]
+RS 142.241. La modifica qui appresso è inserita nell’O menzionata.
 
 Lavoratori distaccati - O
 
 823.201
-Allegato21
+Allegato22
 
-21
+22
 
-Abrogato dal n. 11 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema d’informazione
-centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
+Abrogato dal n. 11 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema
+d’informazione centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
 
 11
 
