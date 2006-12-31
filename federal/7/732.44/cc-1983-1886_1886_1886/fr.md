@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1886_1886_1886"
 title: "Loi fédérale du 18 mars 1983 sur la responsabilité civile en matière nucléaire (LRCN)"
 short: "LRCN"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1886_1886_1886/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1886_1886_1886-20050201-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1886_1886_1886/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1886_1886_1886-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sur la responsabilité civile en matière nucléaire
 732.44
 
 (LRCN)
-du 18 mars 1983 (Etat le 28 décembre 2004)
+du 18 mars 1983 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 24quinquies de la constitution1;2
+vu l’art. 24quinquies de la constitution1,2
 vu le message du Conseil fédéral du 10 décembre 19793,
 arrête:
 
@@ -279,11 +279,10 @@ Art. 11
 1 Celui qui encoure une responsabilité aux termes de la présente loi doit, pour couvrir
 
 les risques assurables, contracter auprès d’un assureur autorisé à opérer en Suisse,
-une assurance de 300 millions de francs au moins par installation nucléaire, plus 30
-millions de francs au moins pour les intérêts et les frais de procédure. Pour le transit
-de substances nucléaires par la Suisse, le montant assuré pour chaque transport devra
-être de 50 millions de francs au moins, plus 5 millions de francs au moins pour les
-intérêts et les frais de procédure.
+une assurance de 300 millions de francs au moins par installation nucléaire, plus
+30 millions de francs au moins pour les intérêts et les frais de procédure. Pour le
+transit de substances nucléaires par la Suisse, le montant assuré pour chaque transport devra être de 50 millions de francs au moins, plus 5 millions de francs au moins
+pour les intérêts et les frais de procédure.
 2 Lorsque le marché des assurances offre une couverture plus élevée à des conditions
 
 acceptables, le Conseil fédéral est tenu d’augmenter ces montants minimaux.
@@ -321,8 +320,11 @@ au mieux la couverture des coûts.
 2 Le Conseil fédéral fixe le montant des contributions.
 3 L’unité administrative désignée par le Conseil fédéral détermine et perçoit les
 
-contributions. Ses décisions peuvent être déférées au Tribunal fédéral par un recours
-de droit administratif.
+contributions. ...10
+10
+
+Phrase abrogée par le ch. 71 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 
 5
 
@@ -353,11 +355,11 @@ b.
 lorsque le dommage en question a été causé par une installation nucléaire ou
 par un transport pour lesquels aucune assurance n’avait été contractée;
 
-c.10 lorsque le dommage a été causé par un dépôt en profondeur qui ne relève
+c.11 lorsque le dommage a été causé par un dépôt en profondeur qui ne relève
 plus de la législation sur l’énergie nucléaire;
-d.11 lorsque l’assureur, insolvable, n’est pas en mesure d’assumer la couverture
+d.12 lorsque l’assureur, insolvable, n’est pas en mesure d’assumer la couverture
 du dommage et que la personne responsable en est également incapable;
-e.12 lorsqu’une personne, ayant subi en Suisse un dommage d’origine nucléaire
+e.13 lorsqu’une personne, ayant subi en Suisse un dommage d’origine nucléaire
 consécutif à un événement survenu à l’étranger, ne peut obtenir dans le pays
 en cause de réparation conformément à la présente loi.
 2 La Confédération peut réduire ses prestations ou même les refuser lorsque le lésé a
@@ -389,9 +391,9 @@ Rétablissement de la couverture intégrale
 1 Si l’assureur privé ou la Confédération fournit des prestations ou alimente des
 
 réserves à la suite d’un événement dommageable, la couverture se réduit d’autant.
-10
 11
 12
+13
 
 6
 
@@ -424,7 +426,7 @@ Action directe. Exceptions
 dans les limites du montant couvert par l’assurance.
 2 Les exceptions tirées du contrat d’assurance ou de la loi fédérale du 2 avril 1908
 
-sur le contrat d’assurance13 ne peuvent pas lui être opposées.
+sur le contrat d’assurance14 ne peuvent pas lui être opposées.
 Art. 20
 
 Recours des assureurs
@@ -433,7 +435,7 @@ Recours des assureurs
 
 ou contre l’assuré dans la mesure où ils sont habilités à refuser ou à réduire leurs
 prestations en vertu du contrat d’assurance ou de la loi fédérale du 2 avril 1908 sur le
-contrat d’assurance14. Ils ne peuvent faire valoir leur recours que dans la mesure où
+contrat d’assurance15. Ils ne peuvent faire valoir leur recours que dans la mesure où
 ils ne portent pas préjudice aux lésés.
 2 L’assureur privé et la Confédération ne sont subrogés à la personne responsable
 
@@ -445,6 +447,18 @@ Suspension et cessation de l’assurance
 L’assureur annoncera à l’unité administrative compétente la suspension et la cessation de l’assurance. L’une et l’autre ne produiront leurs effets que six mois après
 réception de l’annonce de l’assureur, à moins que l’assurance n’ait, au préalable, été
 remplacée par une autre.
+
+14
+15
+
+RS 221.229.1
+RS 221.229.1
+
+7
+
+732.44
+
+Energie
 
 Chapitre 4
 
@@ -458,21 +472,9 @@ Conservation des preuves
 
 un événement dommageable d’une certaine gravité, le Conseil fédéral
 ordonne une enquête. Il invite par publication toutes les personnes qui estiment avoir
-
-13
-14
-
-RS 221.229.1
-RS 221.229.1
-
-7
-
-732.44
-
-Energie
-
 été victimes d’un dommage d’origine nucléaire à s’annoncer dans les trois mois qui
 suivent la publication, en indiquant la date du dommage et l’endroit où elles l’auraient subi, à l’autorité qu’il désigne.
+
 2 La
 
 publication doit indiquer que l’inobservation de l’obligation de s’annoncer
@@ -484,14 +486,14 @@ Art. 23
 Juridiction cantonale unique
 
 Chaque canton est tenu de désigner pour son territoire un tribunal qui sera seul compétent pour statuer sur les actions en réparation de dommages d’origine nucléaire.
-Art. 2415
+Art. 2416
 Art. 25
 
 Recours
 
 Le jugement du tribunal cantonal peut faire l’objet d’un recours devant le Tribunal
 fédéral conformément aux dispositions de la loi fédérale d’organisation judiciaire du
-16 décembre 194316.
+16 décembre 194317.
 Art. 26
 
 Principes applicables à la procédure
@@ -501,6 +503,32 @@ Principes applicables à la procédure
 nécessaires et les apprécie librement. Il n’est pas lié par les conclusions des parties.
 S’il entend statuer au-delà des conclusions du plaignant, il donne préalablement aux
 parties l’occasion de s’exprimer à ce sujet.
+
+16
+17
+
+8
+
+Abrogé par le ch. 16 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
+1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
+1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1986 926
+art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe ch. II 1, 1989 504
+art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945
+annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36
+750 art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6
+2465 appendice ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118
+annexe ch. 1 3071 ch. I 2, 2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1
+2719, 2001 114 ch. I 4 894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904
+art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4
+let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719 annexe ch. II 1,
+2005 5685 annexe ch. 7, 2006 2003 ch. III. RO 2006 1205 art. 131 al. 1]. Voir
+actuellement la loi du 17 juin 2005 sur le Tribunal fédéral (RS 173.110).
+
+Responsabilité civile en matière nucléaire – LF
+
+732.44
+
 2 Si une action est dirigée contre la personne responsable, l’assureur privé ou la Con-
 
 fédération, le tribunal donne aux deux autres parties concernées la possibilité de
@@ -518,16 +546,6 @@ Avances
 S’il y a lieu de prévoir que la procédure judiciaire durera un certain temps, le tribunal
 peut accorder des avances qui ne préjugent en rien la décision finale.
 
-15
-16
-
-8
-
-Abrogé par le ch. 16 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
-RS 173.110
-
-Responsabilité civile en matière nucléaire – LF
-
 Chapitre 5
 
 Grands sinistres
@@ -535,8 +553,6 @@ Grands sinistres
 Art. 29
 
 Principes
-
-732.44
 
 1 S’il y a lieu de prévoir que les moyens financiers dont disposent la personne res-
 
@@ -576,6 +592,12 @@ c.
 
 sur la déduction de telles primes des prestations.
 
+9
+
+732.44
+
+Energie
+
 2 Cette compétence ne s’étend pas aux assurances en matière de responsabilité civile
 
 qui doivent être contractées en vertu des art. 11, 12 et 18. Le Conseil fédéral est
@@ -584,7 +606,7 @@ des assurances de droit public.
 
 Chapitre 6
 
-Dispositions pénales
+Dispositions pénales18
 
 Art. 31
 
@@ -597,13 +619,7 @@ constituer des réserves sera puni de l’emprisonnement et de l’amende jusqu�
 2 Si le coupable a agi par négligence, il sera puni de l’emprisonnement pour un an au
 
 plus ou de l’amende jusqu’à 20 000 francs.
-
-9
-
-732.44
 Art. 32
-
-Energie
 
 Contrevenants
 
@@ -614,7 +630,7 @@ Art. 33
 
 Compétence
 
-La loi fédérale du 22 mars 1974 sur le droit pénal administratif17 est applicable.
+La loi fédérale du 22 mars 1974 sur le droit pénal administratif19 est applicable.
 L’Office fédéral de l’énergie est l’autorité administrative compétente pour poursuivre et juger.
 
 Chapitre 7
@@ -629,6 +645,19 @@ l’Etat étranger prévoit un traitement au moins équivalent à l’égard de 
 couverture maximum ne doit alors pas être inférieure à 50 millions de francs, même
 si l’Etat étranger prévoit une limite moins élevée de la responsabilité civile.
 
+18
+
+19
+
+10
+
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
+RS 313.0
+
+Responsabilité civile en matière nucléaire – LF
+
 Chapitre 8
 
 Dispositions finales
@@ -637,35 +666,22 @@ Art. 35
 
 Exécution
 
+732.44
+
 Le Conseil fédéral est chargé de l’exécution de la présente loi.
 Art. 36
 
 Modifications du droit en vigueur
 
-1. La loi fédérale d’organisation judiciaire du 16 décembre 194318
+1. La loi fédérale d’organisation judiciaire du 16 décembre 194320
 est modifiée comme il suit:
-Art. 41, let. b19
+Art. 41, let. b
 ...
 Art. 45, let. c
 ...
-
-17
-18
-19
-
-10
-
-RS 313.0
-RS 173.110. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-Actuellement «art. 41 al. 1 let. b».
-
-Responsabilité civile en matière nucléaire – LF
-
-732.44
-
 Art. 117, let. abis
 ...
-2. La loi fédérale du 23 décembre 195920 sur l’utilisation pacifique de l’énergie
+2. La loi fédérale du 23 décembre 195921 sur l’utilisation pacifique de l’énergie
 atomique et la protection contre les radiations est modifiée comme il suit:
 Art. 12 à 28
 Abrogés
@@ -678,11 +694,38 @@ Dispositions transitoires
 1 Lorsque des dommages d’origine nucléaire sont survenus avant l’entrée en vigueur
 
 de la présente loi mais n’ont été connus qu’après son entrée en vigueur, la Confédération en répond, conformément aux dispositions du nouveau droit et à la place de la
+
+20
+
+21
+
+[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
+1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
+1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1986 926
+art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe ch. II 1, 1989 504 art. 33
+let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945 annexe ch. 1,
+1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750 art. 17 1445 annexe ch. 2
+1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice ch. 5, 1998 2847 annexe ch. 3
+3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe ch. 6 416
+ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3 1029
+art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133
+annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1
+4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003 ch. III. RO 2006 1205
+art. 131 al. 1].
+[RO 1960 585, 1987 544, 1993 901 annexe ch. 9, 1994 1933 art. 48 ch. 1, 1995 4954,
+2002 3673 art. 17 ch. 3, 2004 3503 annexe ch. 4. RO 2004 4719 annexe ch. I 1].
+
+11
+
+732.44
+
+Energie
+
 personne responsable, dans la mesure où celle-ci n’est pas tenue de les réparer en
 vertu de la législation antérieure.
 2 La fortune du fonds pour dommages atomiques différés (art. 19 de la LF du 23 déc.
 
-195921 sur l’utilisation pacifique de l’énergie atomique et la protection contre les
+195922 sur l’utilisation pacifique de l’énergie atomique et la protection contre les
 radiations) est transférée au fonds pour dommages d’origine nucléaire créé en vertu
 de l’art. 15 de la présente loi.
 Art. 38
@@ -692,24 +735,15 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 198422
-
-20
-21
+Date de l’entrée en vigueur: 1er janvier 198423
 
 22
 
-[RO 1960 585, 1987 544, 1993 901 annexe ch. 9, 1994 1933 art. 48 ch. 1, 1995 4954,
-2002 3673 art. 17 ch. 3, 2004 3503 annexe ch. 4. RO 2004 4719 annexe ch. I 1].
+23
+
+12
+
 [RO 1960 585, 1983 1886 art. 36 ch. 2, 1987 544, 1993 901 annexe ch. 9,
 1994 1933 art. 48 ch. 1, 1995 4954, 2002 3673 art. 17 ch. 3, 2004 3503 annexe ch. 4.
 RO 2004 4719 annexe ch. I 1].
 ACF du 5 déc. 1983 (RO 1983 1897)
-
-11
-
-732.44
-
-12
-
-Energie
