@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "121.1"
 title: "Gesetz über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2006-06-01"
-source: "https://www.lexfind.ch/tolv/129614/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/129630/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23067"
 format: "pdf"
 ---
@@ -91,8 +91,10 @@ seit mindestens zwei Jahren ohne Unterbruch wohnen oder gewohnt haben.
 
 ohne dass diese Wohnsitzvoraussetzung erfüllt ist.
 Art. 9
-Ehepaare
-1 Ehepaare können das Gesuch um Einbürgerung gemeinsam stellen.
+Paare
+1 Personen, die miteinander verheiratet sind oder in eingetragener Partnerschaft leben, können das
+
+Gesuch um Einbürgerung gemeinsam stellen. [Fassung vom 8. 9. 2005]
 2 Sie werden in der Regel gleichzeitig eingebürgert.
 
 Art. 10
@@ -320,6 +322,8 @@ Inkraftsetzung auf den 1. April 1997
 Anhang
 9.9.1996 G
 BAG 97–23, in Kraft am 1. 4. 1997
-Änderung
+Änderungen
+8.9.2005 G
+BAG 06–39, in Kraft am 1. 1. 2007
 25.9.2005 G
 BAG 05–114, in Kraft am 1. 6. 2006
