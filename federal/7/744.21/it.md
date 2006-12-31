@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1951/665_663_685"
 title: "Legge federale del 29 marzo 1950 sulle imprese filoviarie (Legge sulle imprese filoviarie, LIF)"
 short: "LIF"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/665_663_685/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1951-665_663_685-20010101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/665_663_685/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1951-665_663_685-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulle imprese filoviarie
 
 744.21
 
-del 29 marzo 1950 (Stato 3 ottobre 2000)
+del 29 marzo 1950 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 23, 26, 36, 37bis, 41bis, 64 e 64bis della Costituzione federale1;2
@@ -36,15 +36,16 @@ circola sulla via pubblica senza guida di rotaie e che è azionato da un
 motore alimentato dalla corrente di una linea di contatto. Nei casi
 dubbi, il Consiglio federale decide su l’applicazione della presente
 legge.
-3 Sono riservate le disposizioni contrarie di accordi internazionali ap-
+3 Sono
 
-plicabili ai filobus.
+riservate le disposizioni contrarie di accordi internazionali
+applicabili ai filobus.
 Art. 2
+
 Espropriazione
 
 Le imprese a cui è applicabile la presente legge possono esercitare il
 diritto d’espropriazione conformemente alla legge federale del 20 giugno 19304 sull’espropriazione.
-Art. 3
 
 Costituzione di
 pegni e
@@ -53,18 +54,18 @@ forzata
 
 1 Le disposizioni della legislazione federale concernenti la costituzione
 
+Art. 3
 di pegni sulle imprese di strade ferrate e la loro liquidazione forzata
 sono applicabili alle imprese disciplinate dalla presente legge.
-2 Il pegno comprende i fondi e gli edifici, gli impianti elettrici e i vei-
+2 Il pegno comprende i fondi e gli edifici, gli impianti elettrici e i veicoli adibiti all’esercizio.
 
-coli adibiti all’esercizio.
 RU 1951 685
 1
 [CS 1 3; RU 1958 375, 1973 429, 1985 1026]. Queste disposizioni corrispondono agli
-art. 81, 82, 87, 92, 122 e123 della Cost. federale del 18 apr. 1999 (RS 101).
+art. 81, 82, 87, 92, 122 e 123 della Cost. federale del 18 apr. 1999 (RS 101).
 2
-Nuovo testo giusta il n. 20 dell'all. alla L del 24 mar. 2000 sul foro, in vigore dal 1° gen.
-2001 (RS 272).
+Nuovo testo giusta il n. 20 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal
+1° gen. 2001 (RS 272).
 3
 FF 1949 713
 4
@@ -89,25 +90,26 @@ rilascio di una concessione federale. Essa è rilasciata per una durata
 determinata dal Dipartimento federale dell’ambiente, dei trasporti,
 dell’energia e delle comunicazioni (Dipartimento), che chiede il preavviso del Governo cantonale interessato e delle imprese di trasporti
 pubblici della regione.5
-2 La concessione è rilasciata soltanto se l’autorità competente nel Cantone ha autorizzato l’uso della via pubblica per la posa degli impianti
-elettrici.
+2 La concessione è rilasciata soltanto se l’autorità competente nel Can-
 
+tone ha autorizzato l’uso della via pubblica per la posa degli impianti
+elettrici.
 Art. 5
 2. Obbligo del
 concessionario
 
 Il concessionario ha il diritto e il dovere di esercitare l’impresa conformemente alle disposizioni della presente legge e della concessione.
-Art. 6
 
 3. Trasferimento
 della
 concessione
 
+1 Il
+
+Art. 6
 Dipartimento6 può, dopo aver sentito il Cantone, trasferire ad
 un’altra impresa la concessione o determinati diritti od obblighi che ne
 derivano.
-1 Il
-
 2 In caso di trasferimento di determinati diritti ed obblighi derivanti
 
 dalla concessione, il concessionario continua a rispondere del compimento di questi obblighi.
@@ -130,28 +132,27 @@ loro concorso. Il Consiglio federale disciplina la collaborazione tra le
 autorità interessate.
 
 Nuovo testo del per. giusta il n. I 10 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d'approvazione dei piani, in vigore dal 1° gen. 2000
+semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071 3124; FF 1998 2029).
 Nuova denominazione giusta il n. I 10 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d'approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029). Di detta modificazione è stato tenuto conto in tutto
-il presente testo.
+semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
+(RU 1999 3071 3124; FF 1998 2029). Di detta modifica è stato tenuto conto in tutto il
+presente testo.
 
 744.21
 
 Legge federale
 
-Art. 8
+Art. 87
 2. Ricorso
 
-1 Contro le decisioni del Dipartimento relative al rilascio, al rifiuto, al
+1 La procedura di ricorso è retta dalle disposizioni generali sull’ammi-
 
-trasferimento od al ritiro della concessione è ammissibile il ricorso al
-Consiglio federale da parte tanto dell’impresa quanto del Cantone interessato.
-2 Le decisioni degli uffici subordinati possono essere impugnate di-
+nistrazione della giustizia federale.
+2 Contro le decisioni del Dipartimento relative al rilascio, al rifiuto, al
 
-nanzi alla Commissione di ricorso del DATEC.7
-3 ...8
+trasferimento od al ritiro della concessione ha diritto di ricorrere anche
+il Governo del Cantone interessato.
 
 IV. Costruzione ed esercizio
 Art. 9
@@ -168,8 +169,9 @@ Art. 10
 sugli impianti
 elettrici
 
-La posa, la manutenzione e l’esercizio degli impianti elettrici sono disciplinati dalle disposizioni della legislazione su detti impianti.
-Art. 119
+La posa, la manutenzione e l’esercizio degli impianti elettrici sono
+disciplinati dalle disposizioni della legislazione su detti impianti.
+Art. 118
 
 3. Legislazione
 sulle ferrovie
@@ -179,40 +181,21 @@ dei piani
 1 Le costruzioni e gli impianti, destinati totalmente o prevalentemente
 
 alla costruzione e all’esercizio di una linea filoviaria (impianti filoviari) possono essere costruiti o modificati unicamente previa approvazione dei piani da parte dell’autorità di vigilanza.
-2 La procedura di approvazione dei piani è disciplinata dalle disposi-
+2 La procedura di approvazione dei piani è disciplinata dalle disposizioni della legge del 20 dicembre 19579 sulle ferrovie.
 
-zioni della legge del 20 dicembre 195710 sulle ferrovie.
-
-7
-
-8
-9
-
-10
-
-Nuovo testo giusta il n. I 10 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d'approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-Abrogato dal n. I 10 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d'approvazione dei piani (RU 1999 3071; FF 1998 2029).
-Nuovo testo giusta il n. I 10 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d'approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-RS 742.101
-
-3
-
-744.21
-
-Imprese filoviarie
-
-Art. 11a11
+Art. 11a10
 b. Ulteriori
 disposizioni
 
-1 Le disposizioni applicabili alle ferrovie secondarie sono parimenti
+7
+8
 
+9
+10
+
+1 Le disposizioni applicabili alle ferrovie secondarie sono parimenti
 applicabili alle imprese filoviarie, particolarmente per quanto concerne:
+
 a.
 
 gli orari, le interruzioni del traffico e la notificazione di infortuni;
@@ -220,6 +203,22 @@ gli orari, le interruzioni del traffico e la notificazione di infortuni;
 b.
 
 le condizioni di trasporto e le tariffe;
+
+Nuovo testo giusta il n. 77 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. I 10 della LF del 18 giu. 1999 sul coordinamento e la
+semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
+(RU 1999 3071 3124; FF 1998 2029).
+RS 742.101
+Introdotto dal n. I 10 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124;
+FF 1998 2029).
+
+3
+
+744.21
+
+Imprese filoviarie
 
 c.
 
@@ -243,7 +242,7 @@ g.
 la polizia ferroviaria in materia di trasporto di viaggiatori e di
 merci.
 
-2 Sono fatti salvi gli articoli 12-15.
+2 Sono fatti salvi gli articoli 12–15.
 
 Art. 12
 4. Legislazione
@@ -269,9 +268,9 @@ l’apertura dell’esercizio sono soggetti all’autorizzazione dell’autorit�
 di vigilanza. Ogni veicolo deve portare il segno distintivo dell’impresa
 ed un numero.
 2 L’autorizzazione equivale alla licenza di circolazione ed il numero
+
 del veicolo alla targa di controllo. L’autorizzazione è notificata tanto
 all’impresa quanto all’autorità cantonale competente.
-
 Art. 14
 c. Licenza di
 condurre
@@ -283,17 +282,6 @@ dei conducenti di filobus.
 3 Il rifiuto o il ritiro della licenza di condurre devono essere comuni-
 
 cati, con la motivazione, all’autorità di vigilanza.
-11
-
-4
-
-Introdotto dal n. I 10 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d'approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124;
-FF 1998 2029).
-
-744.21
-
-Legge federale
 
 V. Responsabilità ed assicurazione
 Art. 15
@@ -301,43 +289,35 @@ Art. 15
 
 porale ad una persona o un danno materiale, l’impresa è responsabile
 conformemente alle disposizioni della legge federale del 15 marzo
-193212 sulla circolazione degli autoveicoli e dei velocipedi. Non sono
+
+4
+
+744.21
+
+Legge federale
+
+193211 sulla circolazione degli autoveicoli e dei velocipedi. Non sono
 applicabili le disposizioni di detta legge concernenti la responsabilità
 civile in caso di cambiamento del detentore.
-2 Se la morte, la lesione corporale o il danno materiale sono stati cau-
-
-sati dall’esercizio di un impianto elettrico o dall’effetto della corrente
-elettrica sul veicolo, l’impresa è responsabile conformemente alle disposizioni della legge federale del 24 giugno 190213 concernente gl’impianti elettrici a corrente forte e a corrente debole.
-3 ...14
+2 Se la morte, la lesione corporale o il danno materiale sono stati causati dall’esercizio di un impianto elettrico o dall’effetto della corrente
+elettrica sul veicolo, l’impresa è responsabile conformemente alle disposizioni della legge federale del 24 giugno 190212 concernente gl’impianti elettrici a corrente forte e a corrente debole.
+3 ...13
 
 Art. 16
 2. Assicurazione
 
 1 L’impresa è tenuta a conchiudere un’assicurazione di responsabilità
-civile che copra i danni cagionati dal suo esercizio. Le somme assicurate non devono essere inferiori a quelle che la legislazione sulla circolazione degli autoveicoli e dei velocipedi prescrive al detentore di autoveicoli pesanti adibiti al trasporto di persone.
-2 L’assicurazione dev’essere conchiusa presso una società d’assicurazioni autorizzata dal Consiglio federale ad esercitare la sua attività
+
+civile che copra i danni cagionati dal suo esercizio. Le somme assicurate non devono essere inferiori a quelle che la legislazione sulla circolazione degli autoveicoli e dei velocipedi prescrive al detentore di
+autoveicoli pesanti adibiti al trasporto di persone.
+2 L’assicurazione dev’essere conchiusa presso una società d’assicura-
+
+zioni autorizzata dal Consiglio federale ad esercitare la sua attività
 nella Svizzera o presso un istituto riconosciuto dall’autorità di vigilanza. Il contratto d’assicurazione deve essere approvato dall’autorità
 di vigilanza.
 3 L’esercizio può essere aperto e mantenuto soltanto se i rischi sono
 
 coperti da un’assicurazione. L’assicuratore è tenuto ad avvertire l’autorità di vigilanza di qualsiasi sospensione o cessazione dell’assicurazione.
-
-12
-
-13
-14
-
-[CS 7 535 555; RU 1948 478, 1949 II 1525 art. 4, 1960 1205 art. 28 cpv. 1 n. 1 1365
-art. 4 cpv. 6; RU 1962 1420 art. 99 cpv. 3. RU 1959 685 art. 107 cpv. 3]. Ora:
-conformemente alla LF del 19 dic. 1958 sulla circolazione stradale (RS 741.01).
-RS 734.0
-Abrogato dal n. 20 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
-
-5
-
-744.21
-
-Imprese filoviarie
 
 VI. Provvedimenti amministrativi e disposizioni penali
 Art. 17
@@ -346,20 +326,40 @@ disciplinare e
 ritiro della
 concessione
 
-1 ...15
+11
+
+12
+13
+14
+
+1 ...14
 2 In caso d’inosservanza grave e reiterata delle prescrizioni della pre-
 
 sente legge, delle sue disposizioni esecutive o della concessione, o
 qualora la concessione sia divenuta priva d’oggetto, il Dipartimento
 potrà ritirare la concessione senza corrispondere indennità al titolare di
 essa. Il Governo del Cantone sarà sentito in precedenza.
-Art. 18
 
+[CS 7 535 555; RU 1948 478, 1949 II 1525 art. 4, 1960 1205 art. 28 cpv. 1 n. 1 1365 art. 4
+cpv. 6; RU 1962 1420 art. 99 cpv. 3. RU 1959 685 art. 107 cpv. 3]. Ora: conformemente
+alla LF del 19 dic. 1958 sulla circolazione stradale (RS 741.01).
+RS 734.0
+Abrogato dal n. 20 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
+Abrogato dall’art. 96 cpv. 1 n. 9 della LF del 20 dic. 1957 sulle ferrovie (RS 742.101).
+
+5
+
+744.21
+
+Imprese filoviarie
+
+Art. 18
 2. Delitti e
 contravvenzioni
 
-Sono applicabili le disposizioni penali della legge federale del 15 marzo 193216 sulla circolazione degli autoveicoli e dei velocipedi, ad eccezione di quelle concernenti la circolazione senza licenza e la targa di
-controllo.
+Sono applicabili le disposizioni penali della legge federale del 15 marzo 193215 sulla circolazione degli autoveicoli e dei velocipedi, ad
+eccezione di quelle concernenti la circolazione senza licenza e la targa
+di controllo.
 
 VII. Disposizioni transitorie e finali
 Art. 19
@@ -367,61 +367,46 @@ Disposizioni
 transitorie
 
 1 La presente legge è parimente applicabile alle imprese filoviarie la
-cui concessione è anteriore alla data della sua entrata in vigore. Le disposizioni concernenti la concessione saranno, nel termine di tre anni,
-adeguate nel modo richiesto alle nuove prescrizioni legali.
-2 Il Consiglio federale è autorizzato
 
-a prendere, fino a quando una
+cui concessione è anteriore alla data della sua entrata in vigore. Le
+disposizioni concernenti la concessione saranno, nel termine di tre
+anni, adeguate nel modo richiesto alle nuove prescrizioni legali.
+2 Il Consiglio federale è autorizzato a prendere, fino a quando una
+
 legge li disciplinerà, i provvedimenti riconosciuti necessari in conseguenza di novità tecniche nel campo dei trasporti per filobus.
-Art. 19a17
-
+Art. 19a16
 Disposizioni
 transitorie
 della modifica
 del 18 giugno
 1999
 
-15
-16
-
-17
-
-6
-
 1 Le domande pendenti al momento dell’entrata in vigore della pre-
 
 sente modifica sono giudicate secondo il nuovo diritto procedurale.
 2 Ai ricorsi pendenti si applica il diritto procedurale previgente.
-
-Abrogato dall’art. 96 cpv. 1 n. 9 della LF del 20 dic. 1957 sulle ferrovie (RS 742.101).
-[CS 7 535 555; RU 1948 478, 1949 II 1525 art. 4, 1960 1205 art. 28 cpv. 1 n. 1 1365
-art. 4 cpv. 6; RU 1962 1420 art. 99 cpv. 3. RU 1959 685 art. 107 cpv. 3]. Ora: sono
-applicabili le disposizioni penali della LF del 19 dic. 1958 sulla circolazione stradale
-(RS 741.01).
-Introdotto dal n. I 10 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d'approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124;
-FF 1998 2029).
-
-744.21
-
-Legge federale
 
 Art. 20
 Entrata in vigore
 ed esecuzione
 
 Il Consiglio federale fissa l’entrata in vigore della presente legge e
-prende i provvedimenti per la sua esecuzione. Esso chiede in precedenza il parere delle autorità competenti in materia di circolazione degli autoveicoli e delle imprese concessionarie.
-Data dell’entrata in vigore: 20 luglio 195118
+prende i provvedimenti per la sua esecuzione. Esso chiede in precedenza il parere delle autorità competenti in materia di circolazione
+degli autoveicoli e delle imprese concessionarie.
+Data dell’entrata in vigore: 20 luglio 195117
 
-18
+15
 
+16
+
+17
+
+6
+
+[CS 7 535 555; RU 1948 478, 1949 II 1525 art. 4, 1960 1205 art. 28 cpv. 1 n. 1 1365 art. 4
+cpv. 6; RU 1962 1420 art. 99 cpv. 3. RU 1959 685 art. 107 cpv. 3]. Ora: sono applicabili
+le disposizioni penali della LF del 19 dic. 1958 sulla circolazione stradale (RS 741.01).
+Introdotto dal n. I 10 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124;
+FF 1998 2029).
 DCF del 6 lug. 1951 (RU 1951 690).
-
-7
-
-744.21
-
-8
-
-Imprese filoviarie
