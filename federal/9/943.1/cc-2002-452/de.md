@@ -4,8 +4,8 @@ sr: "943.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/452"
 title: "Bundesgesetz vom 23. März 2001 über das Gewerbe der Reisenden"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/452/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-452-20030101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/452/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-452-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Bundesgesetz
 
 943.1
 
-vom 23. März 2001 (Stand am 1. Oktober 2002)
+vom 23. März 2001 (Stand am 1. Januar 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 und 97 der Bundesverfassung1
@@ -90,7 +90,8 @@ Ausnahmen von der Bewilligungspflicht
 
 a.
 
-seine Waren oder Dienstleistungen ausserhalb ständiger Verkaufsräumlichkeiten an einer von der zuständigen Behörde angesetzten, zeitlich und örtlich begrenzten öffentlichen Veranstaltung anbietet (Markt);
+seine Waren oder Dienstleistungen ausserhalb ständiger Verkaufsräumlichkeiten an einer von der zuständigen Behörde angesetzten, zeitlich und örtlich
+begrenzten öffentlichen Veranstaltung anbietet (Markt);
 
 b.
 
@@ -99,34 +100,32 @@ oder zum Kauf anbietet;
 
 c.
 
-eine Tätigkeit ausübt, für die er oder die Person, für welche er handelt,
-bereits eine behördliche Bewilligung erhalten hat.
+eine Tätigkeit ausübt, für die er oder die Person, für welche er handelt, bereits eine behördliche Bewilligung erhalten hat.
 
 2 Der Bundesrat kann den Betrieb eines befristeten Wanderlagers im Freien mit
+
 Waren wie selbst erzeugten Landwirtschaftsprodukten oder Zeitungen von der
 Bewilligungspflicht ausnehmen.
-
 Art. 4
 
 Bewilligungsvoraussetzungen für Reisende
 
-1 Anrecht auf eine Bewilligung hat jedermann, es sei denn, er ist innerhalb der letz-
+1 Anrecht auf eine Bewilligung hat jedermann, es sei denn, er ist innerhalb der
 
-ten zwei Jahre vor Einreichung des Bewilligungsgesuches wegen eines Vergehens
-oder Verbrechens verurteilt worden und die Ausübung des Reisendengewerbes birgt
-eine Wiederholungsgefahr in sich. Bei einer vollzogenen Freiheitsstrafe wird die
-Frist vom Zeitpunkt der Entlassung an gerechnet.
+letzten zwei Jahre vor Einreichung des Bewilligungsgesuches wegen eines Vergehens oder Verbrechens verurteilt worden und die Ausübung des Reisendengewerbes
+birgt eine Wiederholungsgefahr in sich. Bei einer vollzogenen Freiheitsstrafe wird
+die Frist vom Zeitpunkt der Entlassung an gerechnet.
 2 Zusammen mit dem Bewilligungsgesuch sind folgende Dokumente einzureichen:
 
 a.
 
 der Handelsregisterauszug des Unternehmens, für das die gesuchstellende
-Person tätig ist, oder ein Identitätsausweis, sofern die gesuchstellende Person selbst oder das Unternehmen, für das sie tätig ist, nicht der Eintragungspflicht ins Handelsregister untersteht;
+Person tätig ist, oder ein Identitätsausweis, sofern die gesuchstellende Person
+selbst oder das Unternehmen, für das sie tätig ist, nicht der Eintragungspflicht ins Handelsregister untersteht;
 
 b.
 
-der Strafregisterauszug der zuständigen Bundesstelle für in der Schweiz
-ansässige beziehungsweise eine gleichwertige Urkunde, Bescheinigung oder
+der Strafregisterauszug der zuständigen Bundesstelle für in der Schweiz ansässige beziehungsweise eine gleichwertige Urkunde, Bescheinigung oder
 amtliche Beglaubigung für im Ausland ansässige gesuchstellende Personen;
 
 c.
@@ -138,6 +137,7 @@ d.
 die Zustimmung des gesetzlichen Vertreters oder der gesetzlichen Vertreterin, sofern die gesuchstellende Person unmündig oder entmündigt ist.
 
 3 Die Altersgrenze für jugendliche Reisende richtet sich nach Artikel 29 ff. des
+
 Arbeitsgesetzes vom 20. März 19984.
 4 Der Bundesrat regelt die Einzelheiten.
 4
@@ -148,14 +148,11 @@ SR 822.11
 
 Gewerbe der Reisenden - BG
 
-Art. 5
-
 943.1
 
+Art. 5
 Bewilligungsvoraussetzungen für Schausteller und Zirkusse
-
 1 Unternehmen des Schausteller- und Zirkusgewerbes wird die Bewilligung erteilt,
-
 wenn:
 a.
 
@@ -170,7 +167,8 @@ die Sicherheit der von ihnen betriebenen Anlagen gewährleistet ist.
 a.
 
 der Handelsregisterauszug des Unternehmens, für das die gesuchstellende
-Person tätig ist, oder ein Identitätsausweis, sofern die gesuchstellende Person selbst oder das Unternehmen, für das sie tätig ist, nicht der Eintragungspflicht ins Handelsregister untersteht;
+Person tätig ist, oder ein Identitätsausweis, sofern die gesuchstellende Person
+selbst oder das Unternehmen, für das sie tätig ist, nicht der Eintragungspflicht ins Handelsregister untersteht;
 
 b.
 
@@ -195,9 +193,13 @@ die Voraussetzungen dieses Gesetzes erfüllen.
 2 Die Bestimmungen des Ausländerrechts bleiben vorbehalten.
 
 Art. 7
+
 Erteilung der Bewilligung
-1 Die zuständige kantonale Behörde erteilt die Bewilligung, wenn die Voraussetzungen nach Artikel 4 oder 5 erfüllt sind. Die Bewilligung wird in der Form einer Ausweiskarte erteilt; ausgenommen davon ist die Bewilligung für das Schausteller- und
-Zirkusgewerbe.
+
+1 Die zuständige kantonale Behörde erteilt die Bewilligung, wenn die Voraussetzun-
+
+gen nach Artikel 4 oder 5 erfüllt sind. Die Bewilligung wird in der Form einer
+Ausweiskarte erteilt; ausgenommen davon ist die Bewilligung für das Schaustellerund Zirkusgewerbe.
 2 Kommt eine Verweigerung nach Artikel 4 Absatz 1 in Frage, so holt die zuständige kantonale Behörde vorgängig bei der vom Bundesrat bezeichneten Bundesbehörde einen Vorbescheid ein. Die Bundesbehörde kann zur Entscheidfindung Einblick
 in die Strafakten der gesuchstellenden Person nehmen.
 Art. 8
@@ -211,7 +213,6 @@ tenden die Ausweiskarte abzugeben, wenn das Unternehmen Gewähr dafür bietet,
 dass seine Mitarbeitenden die Voraussetzungen nach diesem Gesetz erfüllen. Unter
 den gleichen Voraussetzungen ermächtigt die zuständige kantonale Behörde einen
 Branchenverband, seinen Mitgliedern die Ausweiskarte abzugeben. Ist das Mitglied
-
 3
 
 943.1
@@ -222,29 +223,30 @@ des Branchenverbandes kein Einzelkaufmann, so werden die Ausweise direkt den
 Personen abgegeben, die für das Mitglied tätig sind.
 2 Das Unternehmen oder der Branchenverband meldet der zuständigen kantonalen
 
-Behörde die Mitarbeitenden beziehungsweise die Mitglieder oder die für diese tätigen Personen, die eine Ausweiskarte erhalten. Eine Kopie des Strafregisterauszuges
-der Reisenden ist beizulegen. Die zuständige kantonale Behörde prüft stichprobenweise, ob die ermächtigten Unternehmen und Branchenverbände die gesetzlichen
+Behörde die Mitarbeitenden beziehungsweise die Mitglieder oder die für diese
+tätigen Personen, die eine Ausweiskarte erhalten. Eine Kopie des Strafregisterauszuges der Reisenden ist beizulegen. Die zuständige kantonale Behörde prüft stichprobenweise, ob die ermächtigten Unternehmen und Branchenverbände die gesetzlichen
 Voraussetzungen erfüllen.
-3 Kommt eine Verweigerung nach Artikel 4 Absatz 1 in Frage, so leitet das Unternehmen oder der Branchenverband das Gesuch an die zuständige kantonale Behörde
-weiter. Diese holt den Vorbescheid nach Artikel 7 Absatz 2 ein und entscheidet.
+3 Kommt eine Verweigerung nach Artikel 4 Absatz 1 in Frage, so leitet das Unter-
 
+nehmen oder der Branchenverband das Gesuch an die zuständige kantonale Behörde
+weiter. Diese holt den Vorbescheid nach Artikel 7 Absatz 2 ein und entscheidet.
 Art. 9
 
 Wirksamkeit und Geltungsdauer der Bewilligung
 
 1 Wer die Bewilligung einer zuständigen kantonalen Behörde hat, kann das Reisen-
 
-dengewerbe auf dem ganzen Gebiet der Schweiz ausüben. Das Gleiche gilt für Personen mit einer Ausweiskarte eines Unternehmens oder eines Branchenverbandes,
-das beziehungsweise der zur Abgabe der Ausweiskarte berechtigt ist.
+dengewerbe auf dem ganzen Gebiet der Schweiz ausüben. Das Gleiche gilt für
+Personen mit einer Ausweiskarte eines Unternehmens oder eines Branchenverbandes, das beziehungsweise der zur Abgabe der Ausweiskarte berechtigt ist.
 2 Die Kompetenz der Kantone zur Überprüfung der Sicherheit beim Aufstellen und
 
 beim Betrieb der Anlagen von Unternehmen des Schaustell- und Zirkusgewerbes
 wird durch die Bewilligung nicht eingeschränkt.
 3 Die Bewilligung ist persönlich und unübertragbar. Sie gilt fünf Jahre lang. Die
 
-Bewilligung für das Schausteller- oder Zirkusgewerbe ist ein Jahr lang gültig.
-Erneuerungen erfolgen nach einem vereinfachten Verfahren.
+Bewilligung für das Schausteller- oder Zirkusgewerbe ist ein Jahr lang gültig. Erneuerungen erfolgen nach einem vereinfachten Verfahren.
 4 Ausländischen Personen mit Aufenthalt, Wohnsitz oder Sitz im Ausland kann eine
+
 Bewilligung mit kürzerer Gültigkeitsdauer abgegeben werden.
 5 Der Bundesrat erlässt die näheren Vorschriften über die Erteilung und Erneuerung
 
@@ -265,13 +267,17 @@ keine Gewähr für eine ordnungsgemässe Ausübung des Reisendengewerbes
 mehr geboten ist.
 
 2 Die zuständige kantonale Behörde kann bei der in Artikel 7 Absatz 2 vorgesehenen
+
 Bundesbehörde einen Vorbescheid einholen; diese Bestimmung ist sinngemäss
 anwendbar.
-3 Ausweiskarten, die von einem Unternehmen oder einem Branchenverband abgegeben wurden, werden auch von diesen entzogen.
-4 Einem Unternehmen
+3 Ausweiskarten, die von einem Unternehmen oder einem Branchenverband abgege-
 
-oder einem Branchenverband wird die Ermächtigung zur
-Abgabe der Ausweiskarten entzogen, wenn sie die Einhaltung der gesetzlichen Voraussetzungen nicht mehr gewährleisten.
+ben wurden, werden auch von diesen entzogen.
+4 Einem
+
+Unternehmen oder einem Branchenverband wird die Ermächtigung zur
+Abgabe der Ausweiskarten entzogen, wenn sie die Einhaltung der gesetzlichen
+Voraussetzungen nicht mehr gewährleisten.
 
 4
 
@@ -304,18 +310,17 @@ ligung eine Gebühr.
 
 4. Abschnitt: Datenschutz
 Art. 13
-1 Die zuständige kantonale Behörde bearbeitet die zur Erteilung, zur Erneuerung
-und zum Entzug der Bewilligung notwendigen Personendaten. Nur sie ist zum
-Zugriff auf diese Daten berechtigt; vorbehalten bleibt die Zugriffsberechtigung der
-zuständigen Bundesbehörde im Rahmen ihrer Aufsichtsfunktion.
-2 Absatz 1
+1 Die zuständige kantonale Behörde bearbeitet die zur Erteilung, zur Erneuerung und
 
-erster Satz gilt sinngemäss auch für Branchenverbände und Unter-
+zum Entzug der Bewilligung notwendigen Personendaten. Nur sie ist zum Zugriff
+auf diese Daten berechtigt; vorbehalten bleibt die Zugriffsberechtigung der zuständigen Bundesbehörde im Rahmen ihrer Aufsichtsfunktion.
+2 Absatz 1 erster Satz gilt sinngemäss auch für Branchenverbände und Unternehmen.
+3 Die
 
-nehmen.
-3 Die zuständige kantonale Behörde kann Dritten, die ein berechtigtes Interesse
+zuständige kantonale Behörde kann Dritten, die ein berechtigtes Interesse
 nachweisen, bekannt geben, ob eine das Reisendengewerbe ausübende Person eine
 Bewilligung hat.
+
 4 Die zuständige Bundesbehörde bearbeitet die zur Erfüllung ihrer Aufgaben not-
 
 wendigen Personendaten, namentlich das Gesuch, den Strafregisterauszug sowie
@@ -339,12 +344,11 @@ Art. 14
 
 Übertretungen
 
-1 Mit Haft oder mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich:
+1 Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich:6
 
 a.
 
-unvollständige, unrichtige oder irreführende Angaben macht, um in den
-Besitz einer Bewilligung zu gelangen;
+unvollständige, unrichtige oder irreführende Angaben macht, um in den Besitz einer Bewilligung zu gelangen;
 
 b.
 
@@ -357,8 +361,7 @@ Ausweiskarten abgibt, ohne dazu ermächtigt zu sein;
 d.
 
 seinen Mitarbeitenden, Mitgliedern oder den für diese tätigen Personen die
-Ausweiskarte abgibt, ohne dass diese die gesetzlichen Voraussetzungen
-erfüllen;
+Ausweiskarte abgibt, ohne dass diese die gesetzlichen Voraussetzungen erfüllen;
 
 e.
 
@@ -376,7 +379,7 @@ Art. 15
 Widerhandlungen in Geschäftsbetrieben
 
 Für Widerhandlungen in Geschäftsbetrieben, durch Beauftragte oder andere Personen in ähnlichen Funktionen sind die Artikel 6 und 7 des Bundesgesetzes vom
-22. März 19746 über das Verwaltungsstrafrecht anwendbar.
+22. März 19747 über das Verwaltungsstrafrecht anwendbar.
 Art. 16
 
 Strafverfolgung
@@ -394,9 +397,12 @@ erklärt.
 2 Der Bundesrat beaufsichtigt den Vollzug des Gesetzes durch die Kantone.
 
 6
+7
 
 6
 
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
 SR 313.0
 
 Gewerbe der Reisenden - BG
@@ -406,7 +412,7 @@ Gewerbe der Reisenden - BG
 Art. 18
 Internationale Gewerbelegitimationskarte für Grossreisende
 Der Bundesrat regelt die Abgabe der internationalen Gewerbelegitimationskarte für
-Grossreisende im Sinne des Internationalen Abkommens vom 3. November 19237
+Grossreisende im Sinne des Internationalen Abkommens vom 3. November 19238
 zur Vereinfachung der Zollförmlichkeiten.
 Art. 19
 
@@ -417,29 +423,32 @@ Art. 20
 
 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 4. Oktober 19308 über die Handelsreisenden wird aufgehoben.
+Das Bundesgesetz vom 4. Oktober 19309 über die Handelsreisenden wird aufgehoben.
 Art. 21
 
 Übergangsbestimmungen
 
 1 Ausweiskarten und Wandergewerbebewilligungen, die auf Grund des Bundesge-
 
-setzes vom 4. Oktober 19309 über die Handelsreisenden oder auf Grund bisherigen
+setzes vom 4. Oktober 193010 über die Handelsreisenden oder auf Grund bisherigen
 kantonalen Rechts ausgestellt worden sind, bleiben bis zu ihrem Verfall gültig.
 2 Der Bundesrat regelt die sachlichen und zeitlichen Anforderungen an den Nach-
 
 weis der Sicherheit von Anlagen im Sinne von Artikel 5 Absatz 1 Buchstabe b, die
 beim Inkrafttreten dieses Gesetzes bereits in Betrieb sind.
 Art. 22
+
 Referendum und Inkrafttreten
+
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
-Datum des Inkrafttretens: 1. Januar 200310
 
-7
+Datum des Inkrafttretens: 1. Januar 200311
+
 8
 9
 10
+11
 
 SR 0.631.121.1
 [BS 10 219; AS 2000 2355 Anhang Ziff. 26]
