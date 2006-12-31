@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/33_33_33"
 title: "Verordnung vom 3. Dezember 1973 über die Stempelabgaben (StV)"
 short: "StV"
 lang: "de"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/33_33_33/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-33_33_33-20060701-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/33_33_33/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-33_33_33-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 641.101
 
 (StV)
-vom 3. Dezember 1973 (Stand am 20. Juni 2006)
+vom 3. Dezember 1973 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 22 Buchstabe a und 54 des Bundesgesetzes
@@ -31,11 +31,14 @@ Art. 1
 
 Eidgenössische Steuerverwaltung
 
-Die Eidgenössische Steuerverwaltung erlässt die allgemeinen Weisungen und trifft die
-Einzelverfügungen, die für die Erhebung der Stempelabgaben erforderlich sind; sie
-bestimmt Form und Inhalt der Formulare für die Anmeldung als Abgabepflichtiger
+1 Die Eidgenössische Steuerverwaltung erlässt die allgemeinen Weisungen und trifft
+
+die Einzelverfügungen, die für die Erhebung der Stempelabgaben erforderlich sind;
+sie bestimmt Form und Inhalt der Formulare für die Anmeldung als Abgabepflichtiger
 sowie für die Steuerabrechnungen, Steuererklärungen, Register und Fragebogen.
-Art. 23
+2 Sie ist zur Beschwerde an das Bundesgericht berechtigt.3
+
+Art. 24
 
 Buchführung des Abgabepflichtigen
 
@@ -43,18 +46,14 @@ Buchführung des Abgabepflichtigen
 
 ihnen die für die Abgabepflicht und Abgabebemessung massgebenden Tatsachen
 ohne besonderen Aufwand zuverlässig ermitteln und nachweisen lassen. Die abgabepflichtigen Effektenhändler, die gemäss Obligationenrecht nicht buchführungspflichtig sind, haben bei der Führung ihrer Umsatzregister die Bestimmungen der
-Geschäftsbücherverordnung vom 24. April 20024 sinngemäss anzuwenden.
+Geschäftsbücherverordnung vom 24. April 20025 sinngemäss anzuwenden.
 2 Werden die Bücher elektronisch oder auf vergleichbare Weise geführt und auf-
 
 bewahrt, müssen alle steuerlich wesentlichen Geschäftsvorfälle und Zahlen vom
 Urbeleg bis zur Jahresrechnung und Steuerabrechnung sichergestellt sein.
 3 Die Bücher sind sorgfältig, geordnet und vor schädlichen Einwirkungen geschützt
 
-aufzubewahren. Sie müssen von der Eidgenössischen Steuerverwaltung innert
-angemessener Frist eingesehen und geprüft werden können.
-4 Soweit für die Buchprüfung erforderlich, sind das entsprechende Personal sowie die
-
-Geräte oder Hilfsmittel für die Eidgenössische Steuerverwaltung unentgeltlich verfügbar zu halten. Dabei muss die Möglichkeit bestehen, die Geschäftsunterlagen oder
+aufzubewahren. Sie müssen von der Eidgenössischen Steuerverwaltung innert angemessener Frist eingesehen und geprüft werden können.
 
 AS 1974 33
 1
@@ -62,8 +61,11 @@ SR 641.10
 2
 Fassung gemäss Ziff. I der V vom 9. März 1998 (AS 1998 961).
 3
-Fassung gemäss Ziff. I der V vom 24. Mai 2006, in Kraft seit 1. Juli 2006 (AS 2006 2349).
+Eingefügt durch Ziff. II 44 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
 4
+Fassung gemäss Ziff. I der V vom 24. Mai 2006, in Kraft seit 1. Juli 2006 (AS 2006 2349).
+5
 SR 221.431
 
 1
@@ -72,6 +74,9 @@ SR 221.431
 
 Steuern
 
+4 Soweit für die Buchprüfung erforderlich, sind das entsprechende Personal sowie die
+
+Geräte oder Hilfsmittel für die Eidgenössische Steuerverwaltung unentgeltlich verfügbar zu halten. Dabei muss die Möglichkeit bestehen, die Geschäftsunterlagen oder
 Teile davon der Eidgenössischen Steuerverwaltung auf deren Begehren auf Papier
 ausgedruckt zur Verfügung zu stellen.
 Art. 3
@@ -119,14 +124,10 @@ Sicherheitsleistung
 
 1 Die nach Artikel 43 des Gesetzes verfügte Sicherstellung ist gemäss der Verordnung
 
-vom 21. Juni 19575 über Sicherstellungen zugunsten der Eidgenossenschaft durch
+vom 21. Juni 19576 über Sicherstellungen zugunsten der Eidgenossenschaft durch
 Realkaution, Bürgschaften, Garantien oder Kautionsversicherung zu leisten.
-2 Eine geleistete Sicherheit ist freizugeben, sobald die sichergestellten Abgaben, Zin-
 
-sen und Kosten bezahlt sind oder der Grund der Sicherstellung dahingefallen ist.
-3 ...6
-
-5
+6
 
 2
 
@@ -135,21 +136,25 @@ Art. 49 der Finanzhaushaltverordnung vom 5. April 2006 (SR 611.01).
 
 Stempelabgaben - V
 
-Art. 7
-
 641.101
+
+2 Eine geleistete Sicherheit ist freizugeben, sobald die sichergestellten Abgaben, Zin-
+
+sen und Kosten bezahlt sind oder der Grund der Sicherstellung dahingefallen ist.
+3 ...7
+
+Art. 7
 
 Löschung im Handelsregister
 
 1 Eine
 
-Aktiengesellschaft, Kommanditaktiengesellschaft, Gesellschaft mit
-beschränkter Haftung oder Genossenschaft darf im Handelsregister erst dann gelöscht
+Aktiengesellschaft, Kommanditaktiengesellschaft, Gesellschaft mit beschränkter Haftung oder Genossenschaft darf im Handelsregister erst dann gelöscht
 werden, wenn die Eidgenössische Steuerverwaltung dem kantonalen Handelsregisteramt angezeigt hat, dass die geschuldeten Stempelabgaben bezahlt sind.
 
 2 Auf die Löschung einer andern Firma im Sinne von Artikel 10 der Verordnung vom
 
-7. Juni 19377 über das Handelsregister findet Absatz 1 Anwendung, wenn die Eidgenössische Steuerverwaltung dem kantonalen Handelsregisteramt mitgeteilt hat, dass
+7. Juni 19378 über das Handelsregister findet Absatz 1 Anwendung, wenn die Eidgenössische Steuerverwaltung dem kantonalen Handelsregisteramt mitgeteilt hat, dass
 die Firma auf Grund des Gesetzes abgabepflichtig geworden ist.
 Art. 8
 
@@ -177,13 +182,26 @@ sinngemässe Anwendung; kommt der Gesuchsteller seinen Auskunftspflichten nicht
 nach und kann der Anspruch ohne die von der Eidgenössischen Steuerverwaltung
 verlangten Auskünfte nicht abgeklärt werden, so wird das Gesuch abgewiesen.
 
+7
+8
+
+Aufgehoben durch Anhang 3 Ziff. 13 der V vom 3. Febr. 1993 über Organisation und
+Verfahren eidgenössischer Rekurs- und Schiedskommissionen (SR 173.31).
+SR 221.411. Heute: der Handelsregisterverordnung.
+
+3
+
+641.101
+
+Steuern
+
 2
 21
 
 Emissionsabgabe
 Abgabe auf Aktien, Partizipationsscheinen und
 Stammeinlagen von Gesellschaften mit beschränkter
-Haftung8
+Haftung9
 
 Art. 9
 
@@ -193,41 +211,26 @@ Begründung und Erhöhung des Nennwertes von Beteiligungsrechten
 
 Gesellschaft mit beschränkter Haftung beim kantonalen Handelsregisteramt die entgeltliche oder unentgeltliche Begründung oder Erhöhung des Nennwertes von Aktien,
 Partizipationsscheinen oder Stammeinlagen angemeldet, so hat die Gesellschaft die
-6
-7
-8
-
-Aufgehoben durch Anhang 3 Ziff. 13 der V vom 3. Febr. 1993 über Organisation und
-Verfahren eidgenössischer Rekurs- und Schiedskommissionen (SR 173.31).
-SR 221.411. Heute: der Handelsregisterverordnung.
-Fassung gemäss Ziff. I der V vom 28. Okt. 1992, in Kraft seit 1. April 1993 (AS 1993 228).
-
-3
-
-641.101
-
-Steuern
-
 Abgabe auf Grund der Abrechnung nach amtlichem Formular innert 30 Tagen nach
 der Eintragung im Handelsregister unaufgefordert der Eidgenössischen Steuerverwaltung zu entrichten. Für Beteiligungsrechte, die im Verfahren der bedingten
 Kapitalerhöhung ausgegeben werden, ist die Abgabe auf Grund der Abrechnung nach
 amtlichem Formular innert 30 Tagen nach Ablauf des Vierteljahres, in welchem die
-Beteiligungsrechte ausgegeben wurden, zu entrichten.9
+Beteiligungsrechte ausgegeben wurden, zu entrichten.10
 2 Der Abrechnung sind die öffentliche Urkunde über die Gründung oder die Kapital-
 
 erhöhung, ein unterzeichnetes Exemplar der Statuten oder des Protokolls der Generalversammlung über die Statutenänderung, der Beschluss des Verwaltungsrates über
 die genehmigte Kapitalerhöhung, der Emissionsprospekt sowie bei Sacheinlagen der
 Sacheinlagevertrag, die Eingangsbilanz und eine Erklärung nach amtlichem Formular
 über den Verkehrswert der Sacheinlagen samt der Prüfungsbestätigung des Revisors
-beizulegen.10
-3 ...11
+beizulegen.11
+3 ...12
 4 Jede
 
 inländische Aktiengesellschaft, Kommanditaktiengesellschaft oder Gesellschaft mit beschränkter Haftung hat unaufgefordert der Eidgenössischen Steuerverwaltung innert 30 Tagen nach Genehmigung der Jahresrechnung den Geschäftsbericht
 oder eine unterzeichnete Abschrift der Jahresrechnung (Bilanz und Gewinn- und
 Verlustrechnung) einzureichen.
 
-5 ...12
+5 ...13
 
 Art. 10
 
@@ -236,6 +239,15 @@ Zuschüsse; Handwechsel der Mehrheit von Beteiligungsrechten
 1 Jede
 
 inländische Aktiengesellschaft, Kommanditaktiengesellschaft oder Gesellschaft mit beschränkter Haftung,
+
+9
+10
+11
+12
+13
+
+4
+
 a.
 
 die von ihren Gesellschaftern Zuschüsse im Sinne von Artikel 5 Absatz 2
@@ -245,21 +257,8 @@ b.
 
 deren Beteiligungsrechte unter den in Artikel 5 Absatz 2 Buchstabe b des
 Gesetzes genannten Umständen zur Mehrheit die Hand gewechselt haben,
-hat die Abgabe auf Grund der Abrechnung nach amtlichem Formular innert 30
-Tagen nach dem Zuschuss oder dem Handwechsel unaufgefordert der Eidgenössischen Steuerverwaltung zu entrichten.
 
-2 Der Abrechnung sind ein unterzeichnetes Exemplar der Beschlüsse und eine Erklä-
-
-rung nach amtlichem Formular über den Verkehrswert der Sacheinlagen beizulegen;
-beim Handwechsel der Mehrheit der Beteiligungsrechte ist überdies die dem Handwechsel zugrunde liegende Bilanz beizufügen.
-
-9
-10
-11
-12
-
-4
-
+Fassung gemäss Ziff. I der V vom 28. Okt. 1992, in Kraft seit 1. April 1993 (AS 1993 228).
 Fassung gemäss Ziff. I der V vom 28. Okt. 1992, in Kraft seit 1. April 1993 (AS 1993 228).
 Fassung gemäss Ziff. I der V vom 28. Okt. 1992, in Kraft seit 1. April 1993 (AS 1993 228).
 Aufgehoben durch Ziff. I der V vom 9. März 1998 (AS 1998 961).
@@ -267,15 +266,22 @@ Aufgehoben durch Ziff. I der V vom 28. Okt. 1992 (AS 1993 228).
 
 Stempelabgaben - V
 
-22
-
 641.101
+
+hat die Abgabe auf Grund der Abrechnung nach amtlichem Formular innert 30
+Tagen nach dem Zuschuss oder dem Handwechsel unaufgefordert der Eidgenössischen Steuerverwaltung zu entrichten.
+2 Der Abrechnung sind ein unterzeichnetes Exemplar der Beschlüsse und eine Erklä-
+
+rung nach amtlichem Formular über den Verkehrswert der Sacheinlagen beizulegen;
+beim Handwechsel der Mehrheit der Beteiligungsrechte ist überdies die dem Handwechsel zugrunde liegende Bilanz beizufügen.
+
+22
 
 Abgabe auf Genussscheinen von Aktiengesellschaften,
 Kommanditaktiengesellschaften und Gesellschaften
 mit beschränkter Haftung
 
-Art. 1113
+Art. 1114
 1 Jede
 
 inländische Aktiengesellschaft, Kommanditaktiengesellschaft oder Gesellschaft mit beschränkter Haftung, die beschliesst, dass Genussscheine begründet werden können, hat unaufgefordert der Eidgenössischen Steuerverwaltung innert
@@ -312,13 +318,7 @@ unaufgefordert bei der Eidgenössischen Steuerverwaltung anzumelden; der Anmeldu
 2 Die Eidgenössische Steuerverwaltung fordert die Genossenschaften, deren Statuten
 
 ein Genossenschaftskapital oder Genussscheine vorsehen, alljährlich auf, ihr die im
-abgelaufenen Jahr erfolgten Veränderungen im Bestand des einbezahlten Genossenschaftskapitals, der Genussscheine und der erhaltenen Zuschüsse im Sinne von Artikel
-5 Absatz 2 Buchstabe a des Gesetzes mit amtlichem Formular anzumelden. Der
-Anmeldung sind der Geschäftsbericht oder die Jahresrechnung, Beschlüsse über die
-Erhöhung des einbezahlten Kapitals- oder des Genussscheinbestandes, der Emissionsprospekt sowie bei Sacheinlagen der Sacheinlagevertrag und eine Erklärung nach
-amtlichem Formular über den Verkehrswert der Sacheinlagen beizulegen.
-
-13
+14
 
 Fassung gemäss Ziff. I der V vom 28. Okt. 1992, in Kraft seit 1. April 1993 (AS 1993 228).
 
@@ -328,6 +328,11 @@ Fassung gemäss Ziff. I der V vom 28. Okt. 1992, in Kraft seit 1. April 1993 (AS
 
 Steuern
 
+abgelaufenen Jahr erfolgten Veränderungen im Bestand des einbezahlten Genossenschaftskapitals, der Genussscheine und der erhaltenen Zuschüsse im Sinne von Artikel
+5 Absatz 2 Buchstabe a des Gesetzes mit amtlichem Formular anzumelden. Der
+Anmeldung sind der Geschäftsbericht oder die Jahresrechnung, Beschlüsse über die
+Erhöhung des einbezahlten Kapitals- oder des Genussscheinbestandes, der Emissionsprospekt sowie bei Sacheinlagen der Sacheinlagevertrag und eine Erklärung nach
+amtlichem Formular über den Verkehrswert der Sacheinlagen beizulegen.
 3 Die Abgaben werden durch Veranlagungsverfügung der Eidgenössischen Steuer-
 
 verwaltung festgesetzt; die Veranlagungsverfügung ist ein Entscheid im Sinne von
@@ -340,7 +345,7 @@ anlagungsverfügung zu entrichten.
 
 ...
 
-Art. 13–1514
+Art. 13–1515
 
 25
 
@@ -353,7 +358,7 @@ Abgabebefreiung
 
 1 Das Gesuch um Abgabebefreiung nach Artikel 6 Absatz 1 Buchstaben a, c, d, f und g
 
-des Gesetzes ist der Eidgenössischen Steuerverwaltung einzureichen.15 Es hat eine
+des Gesetzes ist der Eidgenössischen Steuerverwaltung einzureichen.16 Es hat eine
 Begründung mit Angabe der Beweismittel zu enthalten; die als Beweismittel angerufenen Urkunden sind beizulegen.
 2 Die Eidgenössische Steuerverwaltung kann vom Gesuchsteller über alle Tatsachen,
 
@@ -370,15 +375,8 @@ oder stillen Sanierung entstanden sind (Art. 12 des Gesetzes), ist bei der Eidge
 die zu ihrer Beseitigung getroffenen und vorgesehenen Massnahmen darzustellen;
 Unterlagen über die Sanierung, wie Rundschreiben, Rechenschaftsberichte, Generalversammlungsprotokolle sowie die Geschäftsberichte oder Jahresrechnungen der
 letzten Jahre und eine Aufstellung der Sanierungsbuchungen sind beizulegen. Mit
-besonderem amtlichem Formular sind die von den Gesellschaftern oder Genossenschaftern bei der Sanierung erlittenen Einbussen und ihre in Beteiligungsrechte umgewandelten Forderungen zu melden.
-2 Die Eidgenössische Steuerverwaltung kann vom Gesuchsteller über alle Tatsachen,
-
-die für die Stundung oder den Erlass von Bedeutung sein können, die erforderlichen
-Auskünfte und Belege verlangen; erfüllt der Gesuchsteller die Auflage nicht, so wird
-das Gesuch abgewiesen.
-
-14
-15
+besonderem amtlichem Formular sind die von den Gesellschaftern oder Genossen15
+16
 
 6
 
@@ -389,11 +387,15 @@ Stempelabgaben - V
 
 641.101
 
+schaftern bei der Sanierung erlittenen Einbussen und ihre in Beteiligungsrechte umgewandelten Forderungen zu melden.
+2 Die Eidgenössische Steuerverwaltung kann vom Gesuchsteller über alle Tatsachen,
+
+die für die Stundung oder den Erlass von Bedeutung sein können, die erforderlichen
+Auskünfte und Belege verlangen; erfüllt der Gesuchsteller die Auflage nicht, so wird
+das Gesuch abgewiesen.
 3 Die Einspracheentscheide der Eidgenössischen Steuerverwaltung über Stundung
 
-und Erlass von Abgaben können nach Massgabe der Artikel 44 ff. des Bundesgesetzes
-vom 20. Dezember 196816 über das Verwaltungsverfahren innert 30 Tagen nach der
-Eröffnung durch Beschwerde beim Eidgenössischen Finanzdepartement17 angefochten werden.
+und Erlass von Abgaben unterliegen der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.17
 
 2618
 
@@ -431,34 +433,26 @@ spekt usw.) zu ergänzen und gilt damit als Anmeldung.
 3 Die Abgabe auf Kassenobligationen und diesen gleichgestellten Titeln ist mit dem
 
 amtlichen Formular wie folgt anzumelden und zu entrichten:
+a.
 
-16
 17
 
 18
 
-a.
-
 in einem annäherungsweise ermittelten Betrag innert 30 Tagen nach Ablauf
 des Geschäftsvierteljahres für die in diesem Zeitraum ausgegebenen Titel;
-
-b.
-
-im genau ermittelten Betrag innert 30 Tagen nach Ablauf des letzten
-Geschäftsvierteljahres für die im ganzen Geschäftsjahr ausgegebenen Titel,
-abzüglich der für die ersten drei Quartale abgelieferten Abgaben.
-
-SR 172.021
-Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die
-Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der Departemente
-und Ämter.
+Fassung gemäss Ziff. II 44 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
 Eingefügt durch Ziff. I der V vom 28. Okt. 1992, in Kraft seit 1. April 1993 (AS 1993 228).
 
 7
 
 641.101
+b.
 
 Steuern
+
+im genau ermittelten Betrag innert 30 Tagen nach Ablauf des letzten Geschäftsvierteljahres für die im ganzen Geschäftsjahr ausgegebenen Titel, abzüglich der für die ersten drei Quartale abgelieferten Abgaben.
 
 4 Um unverhältnismässige Umtriebe zu vermeiden, kann die Eidgenössische Steuer-
 
@@ -506,7 +500,6 @@ Abgabepflicht erforderlichen Belege (Statuten, Bilanzen, Beschlüsse über Kapit
 
 meldenden Tatsachen und einzureichenden Belegen, insbesondere die Errichtung
 neuer Zweigniederlassungen, sind unaufgefordert der Eidgenössischen Steuerverwaltung zu melden.
-
 19
 20
 
@@ -573,11 +566,9 @@ Buchstaben a, b oder d–g des Gesetzes von der Abgabe ausgenommen ist. Der Zugr
 auf die Daten der nicht einzutragenden Geschäfte ist für Kontrollzwecke der Eidgenössischen Steuerverwaltung auf deren Begehren zu gewährleisten.23
 4 In der Spalte «Art des Geschäftes» ist das Geschäft, sofern es sich nicht um einen
 
-einfachen Kauf oder Verkauf handelt, nach seiner Art zu bezeichnen (z. B.
-Umwandlung, Unterbeteiligung, Report, Tausch). In der Spalte «Name, Domizil,
-Ansässigkeitsstaat und Effektenhändler-Nummer des Käufers und des Verkäufers» ist
-der Ansässigkeitsstaat aufzuführen (mindestens die Angabe Schweiz/Liechtenstein
-oder Ausland); das Domizil ist nur anzugeben, wenn keine Abgabe geschuldet ist.24
+einfachen Kauf oder Verkauf handelt, nach seiner Art zu bezeichnen (z. B. Umwandlung, Unterbeteiligung, Report, Tausch). In der Spalte «Name, Domizil, Ansässigkeitsstaat und Effektenhändler-Nummer des Käufers und des Verkäufers» ist der
+Ansässigkeitsstaat aufzuführen (mindestens die Angabe Schweiz/Liechtenstein oder
+Ausland); das Domizil ist nur anzugeben, wenn keine Abgabe geschuldet ist.24
 
 21
 22
@@ -611,8 +602,7 @@ erfolgen, sofern die in Artikel 2 erwähnten Voraussetzungen erfüllt sind.26
 
 Gesetzes müssen die mit inländischen Banken im Sinne des Bankengesetzes wie auch
 die mit inländischen Händlern nach Artikel 13 Absatz 3 Buchstabe b Ziffer 1 des
-Gesetzes getätigten Geschäfte nicht im Register eintragen, wenn sie sich beim
-Abschluss dieser Geschäfte nicht als Effektenhändler ausgewiesen haben.27
+Gesetzes getätigten Geschäfte nicht im Register eintragen, wenn sie sich beim Abschluss dieser Geschäfte nicht als Effektenhändler ausgewiesen haben.27
 Art. 22
 
 Eintragung des Entgelts
@@ -714,8 +704,7 @@ und diesen Widerruf der Eidgenössischen Steuerverwaltung unter Beilage des in
 Artikel 23 Absatz 2 erwähnten Verzeichnisses zu melden.33
 5 Innert 30 Tagen nach der Streichung als registrierter Effektenhändler sind der Eid-
 
-genössischen Steuerverwaltung die Schlussabrechnung einzureichen und die
-geschuldeten Abgaben zu überweisen.
+genössischen Steuerverwaltung die Schlussabrechnung einzureichen und die geschuldeten Abgaben zu überweisen.
 31
 32
 33
@@ -746,8 +735,7 @@ Urkunden gewerbsmässig betreiben.
 
 der liberierten Titel, welche der gewerbsmässige Effektenhändler mit der Absicht der
 Weiterveräusserung für eigene Rechnung erworben hat. Die von der Schweizerischen
-Nationalbank zur Durchführung ihrer Geld- und Währungspolitik erworbenen
-Urkunden gelten als Handelsbestand der Nationalbank.
+Nationalbank zur Durchführung ihrer Geld- und Währungspolitik erworbenen Urkunden gelten als Handelsbestand der Nationalbank.
 4 Nicht zum Handelsbestand gehören steuerbare Urkunden, die:
 
 a.
@@ -776,8 +764,7 @@ vom Effektenhändler bei einer Emission fest übernommen werden.
 die Überführung von:
 a.
 
-steuerfrei erworbenen Titeln aus dem Handelsbestand in einen anderen
-Bestand;
+steuerfrei erworbenen Titeln aus dem Handelsbestand in einen anderen Bestand;
 
 b.
 
@@ -794,7 +781,7 @@ Anmeldung als Abgabepflichtiger
 1 Die der Aufsicht des Bundes unterstellten sowie die inländischen öffentlichrechtli-
 
 chen Versicherer haben sich, bevor sie Versicherungen übernehmen, unaufgefordert
-bei der Eidgenössischen Steuerverwaltung anzumelden. Nicht verpflichtet zur
+bei der Eidgenössischen Steuerverwaltung anzumelden. Nicht verpflichtet zur An-
 
 34
 35
@@ -812,7 +799,7 @@ Stempelabgaben - V
 
 641.101
 
-Anmeldung sind Versicherer, die ausschliesslich Versicherungen übernehmen, deren
+meldung sind Versicherer, die ausschliesslich Versicherungen übernehmen, deren
 Prämien von der Abgabe ausgenommen sind (Art. 22 des Gesetzes).
 2 In der Anmeldung sind anzugeben: der Name (die Firma) und der Sitz des Unternehmens sowie aller inländischen Zweigniederlassungen, auf welche die Voraussetzungen der Abgabepflicht (Art. 21 f. des Gesetzes) zutreffen, das Rechnungsjahr, das
 Datum der Aufnahme der Geschäftstätigkeit und die zu betreibenden Versicherungszweige.
@@ -874,10 +861,9 @@ Eingefügt durch Ziff. I der V vom 9. März 1998 (AS 1998 961).
 
 Steuern
 
-2 Keine
+2 Keine periodische Prämienzahlung im Sinne von Artikel 22 Buchstabe a des Ge-
 
-periodische Prämienzahlung im Sinne von Artikel 22 Buchstabe a des
-Gesetzes liegt insbesondere vor, wenn:
+setzes liegt insbesondere vor, wenn:
 a.
 
 die Vertragslaufzeit weniger als fünf Jahre beträgt; oder
