@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "931.1"
 title: "Bergregalgesetz"
 lang: "de"
-version: "2004-03-01"
-source: "https://www.lexfind.ch/tolv/99918/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/99927/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19522"
 format: "pdf"
 ---
@@ -426,7 +426,7 @@ Art. 31
 8.1 Strafbestimmungen
 Art. 32
 Tatbestände
-1 Mit Haft oder Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich
+1 Mit Busse [Fassung vom 14. 12. 2004] bis zu 100 000 Franken wird bestraft, wer vorsätzlich
 
 a
 
@@ -488,3 +488,6 @@ Inkraftsetzung auf den 1. März 2004
 Anhang
 18.6.2003 G
 BAG 04–2, in Kraft am 1. 3. 2004
+Änderung
+14.12.2004 G
+über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007

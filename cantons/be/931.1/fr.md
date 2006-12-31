@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "931.1"
 title: "Bergregalgesetz"
 lang: "fr"
-version: "2004-03-01"
-source: "https://www.lexfind.ch/tolv/99918/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/99927/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19522"
 format: "pdf"
 ---
@@ -283,9 +283,9 @@ La construction, l'exploitation et l'entretien des installations doivent être c
 actuelles.
 Art. 20
 Réception des installations
-Les installations d’exploitation des matières premières minérales ou de la géothermie profonde ne peuvent
-être mises en service qu’après avoir été réceptionnées par le service compétent de la Direction des
-travaux publics, des transports et de l’énergie ou par les tiers qu'il a mandatés.
+Les installations d’exploitation des matières premières minérales ou de la géothermie profonde ne
+peuvent être mises en service qu’après avoir été réceptionnées par le service compétent de la Direction
+des travaux publics, des transports et de l’énergie ou par les tiers qu'il a mandatés.
 
 Art. 21
 Application
@@ -367,8 +367,8 @@ est soumise à des redevances de concession.
 concession.
 Art. 27
 Taxe de surface
-La taxe de surface se monte à dix francs par année entamée et par kilomètre carré du territoire défini dans
-le permis de prospection ou d'exploration.
+La taxe de surface se monte à dix francs par année entamée et par kilomètre carré du territoire défini
+dans le permis de prospection ou d'exploration.
 Art. 28
 Redevance unique de concession
 Une redevance unique est due pour l’octroi, le renouvellement et la modification d’une concession
@@ -446,9 +446,9 @@ Art. 31
 8.1 Dispositions pénales
 Art. 32
 Eléments constitutifs d’une infraction
-1 Sera punie des arrêts ou d’une amende jusqu’à concurrence de 100 000 francs toute personne qui aura
+1 Sera punie d’une amende [Teneur du 14. 12. 2004] jusqu’à concurrence de 100 000 francs toute
 
-intentionnellement
+personne qui aura intentionnellement
 a
 
 accompli des travaux au sens des articles 10 et 12 sans être au bénéfice des permis
@@ -511,3 +511,6 @@ entrée en vigueur le 1er mars 2004
 Appendice
 18.6.2003 L
 ROB 04–2; en vigueur dès le 1. 3. 2004
+Modification
+14.12.2004 L
+ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
