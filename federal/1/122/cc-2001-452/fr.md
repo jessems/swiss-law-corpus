@@ -4,8 +4,8 @@ sr: "122"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
 title: "Ordonnance du 7 novembre 2001 interdisant le groupe «Al-Qaïda» et les organisations apparentées"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/452/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-452-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/452/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-452-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ et les organisations apparentées1
 
 122
 
-du 7 novembre 2001 (Etat le 13 décembre 2005)
+du 7 novembre 2001 (Etat le 1er janvier 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 184, al. 3, et 185, al. 3, de la Constitution2,
@@ -36,24 +36,18 @@ Dispositions pénales
 1 Quiconque s’associe sur le territoire suisse à un groupe interdit au sens de l’art. 1,
 
 met à sa disposition des ressources humaines ou matérielles, organise des actions de
-propagande en faveur du groupe ou de ses objectifs, recrute des adeptes ou encourage ses activités de toute autre manière sera puni de l’emprisonnement ou de
-l’amende, sous réserve de dispositions pénales plus sévères.4
+propagande en faveur du groupe ou de ses objectifs, recrute des adeptes ou encourage ses activités de toute autre manière est puni d’une peine privative de liberté de
+trois ans au plus ou d’une peine pécuniaire, sous réserve de dispositions pénales plus
+sévères.4
 2 Est aussi punissable quiconque commet l’infraction à l’étranger, s’il est arrêté en
 
-Suisse et n’est pas extradé. L’art. 6, ch. 2, du code pénal5 est applicable.
+Suisse et n’est pas extradé. L’art. 7, al. 4 et 5, du code pénal5 est applicable.6
 Art. 3
 
 Confiscation de valeurs patrimoniales
 
-Les dispositions générales du code pénal6, en particulier l’art. 59, ch. 3 et 4, sont
+Les dispositions générales du code pénal7, en particulier l’art. 59, ch. 3 et 4, sont
 applicables.
-Art. 4
-
-Communication des décisions
-
-Les autorités compétentes communiquent au Ministère public de la Confédération et
-à l’Office fédéral de la police, en expédition intégrale, sans retard ni frais, tous les
-jugements, prononcés administratifs et ordonnances de non-lieu.
 
 RO 2001 3040
 1
@@ -63,10 +57,14 @@ RS 101
 3
 RO 2002 376
 4
-RO 2002 376
+Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
 5
 RS 311.0
 6
+Nouvelle teneur de la phrase selon l'art. 334 du code pénal (RS 311.0), dans la teneur de
+la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+7
 RS 311.0
 
 1
@@ -75,6 +73,13 @@ RS 311.0
 
 Sécurité de la Confédération
 
+Art. 4
+
+Communication des décisions
+
+Les autorités compétentes communiquent au Ministère public de la Confédération et
+à l’Office fédéral de la police, en expédition intégrale, sans retard ni frais, tous les
+jugements, prononcés administratifs et ordonnances de non-lieu.
 Art. 5
 
 Entrée en vigueur et durée de validité
@@ -82,11 +87,11 @@ Entrée en vigueur et durée de validité
 1 La présente ordonnance entre en vigueur le 8 novembre 2001 et a effet jusqu’au
 
 31 décembre 2003.
-2 Sa durée de validité est prorogée jusqu’au 31 décembre 2005.7
-3 Sa durée de validité est prorogée jusqu’au 31 décembre 2008.8
+2 Sa durée de validité est prorogée jusqu’au 31 décembre 2005.8
+3 Sa durée de validité est prorogée jusqu’au 31 décembre 2008.9
 
-7
 8
+9
 
 2
 
