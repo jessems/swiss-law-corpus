@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/213"
 title: "Ordonnance du 29 mars 2000 relative à la loi fédérale régissant la taxe sur la valeur ajoutée (OLTVA)"
 short: "OLTVA"
 lang: "fr"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/213/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-213-20060701-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/213/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-213-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi sur la TVA
 641.201
 
 (OLTVA)
-du 29 mars 2000 (Etat le 20 juin 2006)
+du 29 mars 2000 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 2 septembre 1999 régissant la taxe sur la valeur ajoutée
@@ -892,15 +892,16 @@ dans la facture ou dans un document équivalent s’élève au total à 100 fran
 moins (impôt inclus). Ce montant minimum ne s’applique ni aux prestations de services en matière de télécommunications au sens de l’art. 1 ni aux livraisons d’eau
 amenée par des conduites, ni aux livraisons de gaz et d’électricité par des entreprises
 de distribution.
-4 Les conditions prévues aux al. 1 à 3 pour faire valoir l’exonération d’impôt ne
 
-s’appliquent pas aux acquisitions de carburant pour lesquelles une institution béné13
+13
 
 641.201
 
 Impôts
 
-ficiaire ou une personne bénéficiaire peut faire valoir l’exonération de l’impôt sur
+4 Les conditions prévues aux al. 1 à 3 pour faire valoir l’exonération d’impôt ne
+
+s’appliquent pas aux acquisitions de carburant pour lesquelles une institution bénéficiaire ou une personne bénéficiaire peut faire valoir l’exonération de l’impôt sur
 les huiles minérales en vertu des art. 26 à 28 de l’ordonnance du 20 novembre 1996
 sur l’imposition des huiles minérales15, des art. 30 et 31 de l’ordonnance du 23 août
 1989 concernant les privilèges douaniers des missions diplomatiques à Berne et des
@@ -936,12 +937,7 @@ Obligation de conserver les documents
 
 L’assujetti doit conserver tous les originaux des formules officielles utilisées avec
 les autres pièces justificatives, en vertu de l’art. 58, al. 2, de la loi. En ce qui concerne les formules officielles transmises et conservées électroniquement, les dispositions des art. 43 à 45 sont applicables par analogie.
-Art. 26
 
-Déduction de l’impôt préalable
-
-L’impôt grevant les livraisons, les importations de biens et les prestations de services utilisées pour faire des livraisons de biens imposables ou des prestations de services imposables à des institutions ou des personnes bénéficiaires peut être déduit au
-titre de l’impôt préalable.
 15
 16
 17
@@ -956,9 +952,15 @@ Introduit par le ch. I de l’O du 10 déc. 2004 (RO 2004 5387).
 
 Ordonnance relative à la loi sur la TVA
 
-Art. 27
+Art. 26
 
 641.201
+
+Déduction de l’impôt préalable
+
+L’impôt grevant les livraisons, les importations de biens et les prestations de services utilisées pour faire des livraisons de biens imposables ou des prestations de services imposables à des institutions ou des personnes bénéficiaires peut être déduit au
+titre de l’impôt préalable.
+Art. 27
 
 Perception ultérieure de l’impôt et infractions
 
@@ -998,10 +1000,20 @@ Ayants droit
 
 nir sur le territoire suisse, à titre onéreux, des prestations des genres désignés aux
 art. 6 et 7 de la loi et qui, en outre:
-
 19
 20
 21
+
+RS 0.191.01
+RS 0.191.02
+Introduit par le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4353).
+
+15
+
+641.201
+
+Impôts
 
 a.
 
@@ -1017,16 +1029,6 @@ c.
 
 prouve sa qualité d’entrepreneur dans le pays où il a son domicile ou son
 siège social.
-RS 0.191.01
-RS 0.191.02
-Introduit par le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4353).
-
-15
-
-641.201
-
-Impôts
 
 2 Le droit au remboursement de l’impôt demeure lorsque le requérant:
 
@@ -1073,7 +1075,14 @@ Délai pour demander le remboursement
 
 Les demandes de remboursement doivent être déposées dans les six mois qui suivent
 la fin de l’année civile au cours de laquelle une facture ouvrant droit au remboursement a été établie pour la prestation fournie.
+
+16
+
+Ordonnance relative à la loi sur la TVA
+
 Art. 31
+
+641.201
 
 Procédure
 
@@ -1085,13 +1094,7 @@ l’art. 37 de la loi.
 
 Suisse.
 
-16
-
-Ordonnance relative à la loi sur la TVA
-
 Section 11
-
-641.201
 
 Imprimés et médicaments
 (art. 90, al. 2, let. c, LTVA)
@@ -1138,21 +1141,9 @@ Médicaments
 
 Sont réputés médicaments au sens de l’art. 36, al. 1, let. a, ch. 8, de la loi:
 a.22 les médicaments prêts à l’emploi et les prémélanges pour aliments médicamenteux à usage vétérinaire classés dans les catégories de remise A à D;
-abis.23 les médicaments prêts à l’emploi au sens de l’art. 9, al. 2, let. b et c de la
-loi du 15 décembre 2000 sur les produits thérapeutiques24;
-b.25 les médicaments homéopathiques et anthroposophiques prêts à l’emploi dans
-la mesure où ils correspondent à la législation sur les produits thérapeutiques;
 
 22
-23
-24
-25
 
-Nouvelle teneur selon le ch. II 4 de l’O du 17 oct. 2001, en vigueur depuis le
-1er janv. 2002 (RO 2001 3294).
-Introduite par le ch. II 4 de l’O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 3294).
-RS 812.21
 Nouvelle teneur selon le ch. II 4 de l’O du 17 oct. 2001, en vigueur depuis le
 1er janv. 2002 (RO 2001 3294).
 
@@ -1162,6 +1153,10 @@ Nouvelle teneur selon le ch. II 4 de l’O du 17 oct. 2001, en vigueur depuis le
 
 Impôts
 
+abis.23 les médicaments prêts à l’emploi au sens de l’art. 9, al. 2, let. b et c de la
+loi du 15 décembre 2000 sur les produits thérapeutiques24;
+b.25 les médicaments homéopathiques et anthroposophiques prêts à l’emploi dans
+la mesure où ils correspondent à la législation sur les produits thérapeutiques;
 c.
 
 les préparations magistrales, au sens strict, de la médecine classique ou complémentaire, qui sont utilisées pour prévenir, diagnostiquer (in vivo) ou traiter des maladies de l’homme ou des animaux;
@@ -1221,7 +1216,28 @@ l’or sous forme de déchets ou de rebuts.
 
 contiennent en poids 2 % ou plus d’or ou qui, comprenant du platine, contiennent
 plus d’or que de platine.
+
+23
+24
+25
+26
+27
+
+18
+
+Introduite par le ch. II 4 de l’O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3294).
+RS 812.21
+Nouvelle teneur selon le ch. II 4 de l’O du 17 oct. 2001, en vigueur depuis le
+1er janv. 2002 (RO 2001 3294).
+Abrogée par le ch. II 4 de l’O du 17 oct. 2001 (RO 2001 3294).
+RS 632.10 annexe
+
+Ordonnance relative à la loi sur la TVA
+
 Art. 37
+
+641.201
 
 Déduction de l’impôt préalable
 
@@ -1229,19 +1245,7 @@ L’impôt grevant les livraisons et les importations de biens ainsi que les pre
 de services, affectées à des opérations et à des importations au sens de l’art. 36, est
 déductible au titre de l’impôt préalable.
 
-26
-27
-
-18
-
-Abrogée par le ch. II 4 de l’O du 17 oct. 2001 (RO 2001 3294).
-RS 632.10 annexe
-
-Ordonnance relative à la loi sur la TVA
-
 Section 13
-
-641.201
 
 Report du paiement de l’impôt
 (art. 90, al. 2, let. e, LTVA)
@@ -1304,7 +1308,12 @@ Disparition des conditions de l’autorisation
 
 Si l’une des conditions de l’autorisation n’est plus remplie, l’assujetti doit en aviser
 immédiatement l’Administration fédérale des contributions par écrit.
+19
+
+641.201
 Art. 41
+
+Impôts
 
 Retrait de l’autorisation
 
@@ -1313,12 +1322,6 @@ Retrait de l’autorisation
 déroulement de la procédure ou s’il a enfreint les prescriptions fiscales. Dans les cas
 de peu de gravité, le maintien de l’autorisation peut être subordonné à la fourniture
 de sûretés destinées à couvrir les prétentions présumées.
-19
-
-641.201
-
-Impôts
-
 2 Aucune nouvelle autorisation ne pourra être accordée dans les cinq ans qui sui-
 
 vront la fin de l’année au cours de laquelle un retrait sera entré en force.
@@ -1371,7 +1374,6 @@ Reproduction
 façon analogue des données et des informations pertinentes pour la déduction de
 l’impôt préalable, pour la perception ou pour le recouvrement de l’impôt doivent
 garantir que ces données et ces informations puissent être lisibles en tout temps pendant la durée du délai légal de conservation. A cet effet, l’assujetti doit mettre à disposition les moyens nécessaires. Il doit, sur demande, permettre à l’Administration
-fédérale des contributions d’accéder directement aux données conservées électroniquement ou de façon analogue.
 
 20
 
@@ -1379,6 +1381,7 @@ Ordonnance relative à la loi sur la TVA
 
 641.201
 
+fédérale des contributions d’accéder directement aux données conservées électroniquement ou de façon analogue.
 2 En ce qui concerne la tenue et la conservation par un moyen électronique ou de
 
 façon analogue des livres comptables, des pièces comptables et de la correspondance
@@ -1399,6 +1402,34 @@ Un vice de forme n’entraîne pas à lui seul une reprise d’impôt s’il app
 l’assujetti prouve que la Confédération n’a subi aucun préjudice financier du fait du
 non-respect d’une prescription de forme prévue par la loi ou par la présente ordonnance sur l’établissement de justificatifs.
 
+Section 14b30 Procédure de recours
+Art. 45b
+1 Le recours contre les décisions sur réclamation et les demandes de sûretés de
+
+l’Administration fédérale des contributions est régi par les dispositions générales de
+la procédure fédérale.
+2 L’Administration
+
+fédérale des contributions a également qualité pour recourir
+devant le Tribunal fédéral.
+
+28
+29
+30
+
+RS 220
+Introduite par le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juillet 2006
+(RO 2006 2353).
+Introduite par le ch. II 45 de l'O du 8 nov. 2006 portant adaptation d'ordonnances du
+Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
+
+21
+
+641.201
+
+Impôts
+
 Section 15
 
 Dispositions finales
@@ -1408,51 +1439,30 @@ Art. 46
 Abrogation du droit en vigueur
 
 Sont abrogées:
-
-28
-29
-30
-31
-32
-33
-
 a.
 
 l’ordonnance du 26 juin 1995 relative au dégrèvement de la taxe sur la
 valeur ajoutée pour les missions diplomatiques, les missions permanentes,
-les postes consulaires et les organisations internationales, ainsi que pour certaines catégories de personnes30;
+les postes consulaires et les organisations internationales, ainsi que pour certaines catégories de personnes31;
 
 b.
 
 l’ordonnance du 14 décembre 1994 régissant le remboursement de l’impôt à
-des destinataires dont le domicile ou le siège social est à l’étranger31;
+des destinataires dont le domicile ou le siège social est à l’étranger32;
 
 c.
 
-l’ordonnance du 14 décembre 1994 relative à la délimitation des biens imposables au taux réduit32;
+l’ordonnance du 14 décembre 1994 relative à la délimitation des biens imposables au taux réduit33;
 
 d.
 
 l’ordonnance du 14 décembre 1994 relative à l’imposition des opérations et
-de l’importation de monnaies d’or et d’or fin33;
+de l’importation de monnaies d’or et d’or fin34;
 
-RS 220
-Introduite par le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juillet 2006
-(RO 2006 2353).
-[RO 1995 2888]
-[RO 1994 3162]
-[RO 1994 3164]
-[RO 1994 3166]
-
-21
-
-641.201
 e.
 
-Impôts
-
 l’ordonnance du 14 décembre 1994 relative au report du paiement de
-l’impôt34.
+l’impôt35.
 
 Art. 47
 
@@ -1468,8 +1478,16 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2001.
 
+31
+32
+33
 34
+35
 
 22
 
+[RO 1995 2888]
+[RO 1994 3162]
+[RO 1994 3164]
+[RO 1994 3166]
 [RO 1994 3168]
