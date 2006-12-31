@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/755"
 title: "Ordonnance du 5 décembre 2003 concernant l'équipement personnel des militaires (OEPM)"
 short: "OEPM"
 lang: "fr"
-version: "2005-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/755/20050401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-755-20050401-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/755/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-755-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ concernant l’équipement personnel des militaires
 514.10
 
 (OEPM)
-du 5 décembre 2003 (Etat le 22 mars 2005)
+du 5 décembre 2003 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
-vu les art. 110, al. 3, 113, 114, al. 2 et 3, et 150, al. 1, de la loi fédérale
-du 3 février 1995 sur l’armée et l’administration militaire (LAAM)1,
+vu les art. 110, al. 3, 113, 114, al. 3, et 150, al. 1, de la loi fédérale
+du 3 février 1995 sur l’armée et l’administration militaire (LAAM)1,2
 arrête:
 
 Chapitre 1
@@ -59,6 +59,19 @@ b.
 
 de porter l’uniforme à l’étranger.
 
+RO 2003 5137
+1
+RS 510.10
+2
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4791).
+
+1
+
+514.10
+
+Equipement
+
 Chapitre 2
 
 Maintenance, dépôt et reprise
@@ -70,16 +83,6 @@ Art. 2
 1 Les militaires sont tenus d’entrer en service avec un équipement complet, propre et
 
 prêt à l’engagement, ainsi qu’avec du linge de corps personnel et les articles nécessaires au sport et aux soins du corps.
-RO 2003 5137
-1
-RS 510.10
-
-1
-
-514.10
-
-Equipement
-
 2 Avant d’entrer en service, les militaires:
 
 a.
@@ -91,13 +94,10 @@ b.
 remplacent ou font remettre en état les effets d’équipement manquants ou
 endommagés;
 
-c.
+c.3 se font retoucher ou échanger les effets d’uniforme qui ne conviennent plus.
+3 Les organes de convocation peuvent désigner d’autres articles que les militaires
 
-présentent les effets d’uniforme qui ne conviennent plus à l’arsenal de remise en état le plus proche, pour retouches ou échange.
-
-3 Les Forces terrestres et les Forces aériennes désignent les articles que les conscrits
-
-doivent emporter à l’école de recrues.
+doivent emporter au service militaire.4
 Art. 3
 
 Adaptation
@@ -105,9 +105,9 @@ Adaptation
 1 L’équipement des militaires qui font l’objet d’une mutation, d’une nouvelle incor-
 
 poration ou d’une promotion dans une autre arme, dans une autre formation professionnelle, dans un autre service auxiliaire ou dans une autre fonction, doit être adapté en conséquence.
-2 L’adaptation de l’équipement est assurée par l’arsenal pendant le service militaire.
+2 L’adaptation de l’équipement est assurée par la Base logistique de l’armée (BLA)
 
-Les insignes de grade doivent être échangés sans délai.
+pendant le service militaire.5 Les insignes de grade doivent être échangés sans délai.
 Art. 4
 
 Maintenance
@@ -117,22 +117,45 @@ Maintenance
 frais de la Confédération.
 2 Les effets d’équipement qui doivent être échangés, réparés ou remplacés par la
 
-faute ou la négligence des militaires (art. 139 LAAM) sont facturés à leur valeur vénale. Des réductions sont accordées en fonction des jours de service accomplis.
-3 Les militaires qui restituent des effets d’équipement sales à l’arsenal paient les
+faute ou la négligence des militaires (art. 139 LAAM) sont facturés à leur valeur
+vénale. Des réductions sont accordées en fonction des jours de service accomplis.
+3 Les militaires qui restituent des effets d’équipement sales paient les frais de net-
 
-frais de nettoyage.
+toyage.6
+
+3
+4
+5
+6
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4791).
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4791).
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4791).
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4791).
+
+Equipement personnel des militaires - O
+
 Art. 5
+
+514.10
 
 Conservation de l’équipement
 
-En règle générale, le militaire conserve son équipement à domicile. L’art. 6 est réservé.
+En règle générale, le militaire conserve son équipement à domicile. L’art. 6 est
+réservé.
 Art. 6
 
 Dépôt d’effets d’équipement
 
-1 Le militaire peut conserver tout ou partie de son équipement exceptionnellement
+1 Le militaire peut, à titre exceptionnel, conserver tout ou partie de son équipement
 
-ailleurs qu’à son domicile ou le confier à un arsenal contre émolument:
+ailleurs qu’à son domicile ou le confier à la BLA contre le versement d’une taxe:7
 a.
 
 pendant un séjour à l’étranger;
@@ -147,13 +170,7 @@ s’il réside à l’étranger à proximité de la frontière.
 
 2 Les frais de voyage et de transport sont à la charge du militaire.
 
-2
-
-Equipement personnel des militaires - O
-
-Art. 7
-
-514.10
+Art. 78
 
 Reprise préventive de l’arme personnelle
 
@@ -161,25 +178,46 @@ Reprise préventive de l’arme personnelle
 
 arme, un danger pour lui-même ou pour des tiers, ou qu’il pourrait en faire un usage
 abusif, le commandement d’arrondissement compétent peut la lui reprendre à titre
-préventif; le militaire lui-même ou encore une tierce personne peut aussi aller déposer l’arme auprès de l’arsenal le plus proche.
+préventif; le militaire lui-même ou encore une tierce personne peut aussi déposer
+l’arme auprès de la BLA.
 2 Il incombe à l’État-major de conduite de l’armée de décider, dans les douze mois,
 
-si l’arme doit être définitivement conservée par l’arsenal ou si elle peut être restituée
-au militaire.
+si l’arme doit être définitivement conservée ou si elle peut être restituée au militaire.
 Art. 8
 
 Reprise de l’équipement en cas de négligence ou d’usage abusif
 
-1 L’arsenal signale les militaires qui négligent tout ou partie de leur équipement, ou
+1 La BLA signale les militaires qui négligent tout ou partie de leur équipement, ou
 
 qui en font un usage abusif, au commandement d’arrondissement compétent pour le
-domicile de la personne fautive.
+domicile de la personne fautive.9
 2 Le commandement d’arrondissement examine les faits et ordonne, le cas échéant,
 
-la reprise de l’équipement et son dépôt à l’arsenal.
+la reprise de l’équipement et son dépôt.10
 3 Si c’est l’arme personnelle qui a fait l’objet d’un usage abusif, la décision quant à
 
 une reprise définitive incombe à l’État-major de conduite de l’armée.
+
+7
+8
+9
+10
+
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4791).
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4791).
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4791).
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4791).
+
+3
+
+514.10
+
+Equipement
+
 Art. 9
 
 Contrôle de l’équipement
@@ -205,18 +243,12 @@ peuvent conserver en toute propriété les effets d’équipement.
 2 Les militaires qui sont exclus du service ou de l’armée ne reçoivent aucun effet
 
 d’équipement en toute propriété. Il incombe à l’État-major de conduite de l’armée de
-décider quant à une cession en toute propriété des effets d’équipement pour les militaires qui font l’objet d’une procédure d’exclusion au moment de leur licenciement.
+décider quant à une cession en toute propriété des effets d’équipement pour les
+militaires qui font l’objet d’une procédure d’exclusion au moment de leur licenciement.
 3 Le DDPS fixe quels autres objets peuvent être exceptés de la cession en toute pro-
 
 priété.
-
-3
-
-514.10
-
-Equipement
-
-Art. 112
+Art. 1111
 
 Cession du fusil d’assaut
 
@@ -238,14 +270,19 @@ si aucun motif médical d’inaptitude au service ne s’oppose à la cession en
 toute propriété de l’arme personnelle. Il incombe au DDPS de désigner quels
 sont les motifs médicaux d’inaptitude au service;
 
-d.
-
-s’il n’y a aucun motif selon l’art. 8, al. 2, de la loi du 20 juin 1997 sur les armes3.
-
+d.12 s’il atteste par écrit qu’il n’y a aucun motif d’empêchement selon l’art. 8,
+al. 2, de la loi du 20 juin 1997 sur les armes13.
 2 Le militaire qui remplit les conditions mentionnées à l’al. 1 reçoit en toute pro-
 
 priété, contre le versement d’une indemnité, le fusil d’assaut avec lequel il a été
 équipé pendant l’école de recrues. Le montant de l’indemnité est de:
+
+11
+12
+13
+
+4
+
 a.
 
 60 francs pour le fusil d’assaut 57;
@@ -254,9 +291,20 @@ b.
 
 100 francs pour le fusil d’assaut 90.
 
-3 Avant d’être cédé, le fusil d’assaut est transformé par la Base logistique de l’armée
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1413).
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4791).
+RS 514.54
 
-(BLA) en arme à feu semi-automatique au tir coup par coup.
+Equipement personnel des militaires - O
+
+514.10
+
+3 Avant d’être cédé, le fusil d’assaut est transformé par la BLA en arme à feu semi-
+
+automatique au tir coup par coup.14
+4 Les indications du militaire peuvent faire l’objet d’un contrôle.15
+
 Art. 12
 
 Cession du pistolet
@@ -269,54 +317,19 @@ a.
 si le bénéficiaire a droit à tout ou partie de son équipement conformément à
 l’art. 10;
 
-b.4 si aucun motif médical d’inaptitude au service ne s’oppose à la cession en
+b.16 si aucun motif médical d’inaptitude au service ne s’oppose à la cession en
 toute propriété du pistolet. Il incombe au DDPS de désigner quels sont les
 motifs médicaux d’inaptitude au service;
-c.
+c.17 s’il atteste pas écrit qu’il n’y a aucun motif d’empêchement selon l’art. 8,
+al. 2, de la loi du 20 juin 1997 sur les armes18.
+2 Le
 
-s’il n’y a aucun motif selon l’art. 8, al. 2, de la loi du 20 juin 1997 sur les armes5.
+pistolet est remis au militaire contre le versement d’une indemnité de
+30 francs.19
 
-2 Le pistolet est remis au militaire contre le versement d’une indemnité de
-30 francs.6
+3 Les indications du militaire peuvent faire l’objet d’un contrôle.20
 
-2
-3
-4
-5
-6
-
-4
-
-Nouvelle teneur selon le ch. I de l'O du 11 mars 2005 (RO 2005 1413).
-RS 514.54
-Nouvelle teneur selon le ch. I de l'O du 11 mars 2005 (RO 2005 1413).
-RS 514.54
-Introduit par le ch. I de l'O du 11 mars 2005 (RO 2005 1413).
-
-Equipement personnel des militaires - O
-
-Art. 13
-
-514.10
-
-Agents du Corps des gardes-frontière (Cgfr)
-
-Les agents du Cgfr, lorsqu’ils quittent le Cgfr, peuvent choisir de recevoir en toute
-propriété un pistolet 75 ou un F ass 57, sans présentation d’une attestation de tir:
-a.
-
-s’ils ne sont plus réincorporés dans l’armée;
-
-b.
-
-si aucun motif médical d’inaptitude au service ne s’oppose à la cession en
-toute propriété de l’arme personnelle. Il incombe au DDPS de désigner quels
-sont les motifs médicaux d’inaptitude au service;
-
-c.
-
-s’il n’y a aucun motif selon l’art. 8, al. 2, de la loi du 20 juin 1997 sur les armes7.
-
+Art. 1321
 Art. 14
 
 Consignation
@@ -324,6 +337,16 @@ Consignation
 1 Lors de la cession en toute propriété du fusil d’assaut ou du pistolet, la BLA consi-
 
 gne par écrit:
+
+14
+15
+16
+17
+18
+19
+20
+21
+
 a.
 
 le nom et le prénom du bénéficiaire;
@@ -343,6 +366,26 @@ le numéro de l’arme;
 e.
 
 l’année de la cession.
+
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4791).
+Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4791).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1413).
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4791).
+RS 514.54
+Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1413).
+Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4791).
+Abrogé par le ch. I de l’O du 8 nov. 2006, avec effet au 1er janv. 2007
+(RO 2006 4791).
+
+5
+
+514.10
+
+Equipement
 
 2 Les données sont conservées pendant au moins dix ans.
 3 L’arme est estampillée d’un «P» signifiant «Propriété privée».
@@ -365,9 +408,6 @@ Exécution
 
 Le DDPS est chargé d’édicter les prescriptions complémentaires et les prescriptions
 d’exécution concernant notamment:
-
-7
-
 a.
 
 la composition et la nature de l’équipement personnel ainsi que les principes
@@ -380,14 +420,6 @@ la réparation des armes à feu d’ordonnance et des chaussures militaires;
 c.
 
 le dépôt de l’équipement;
-
-RS 514.54
-
-5
-
-514.10
-
-Equipement
 
 d.
 
@@ -402,7 +434,7 @@ Art. 17
 
 Abrogation du droit antérieur
 
-L’ordonnance du 25 octobre 1995 concernant l’équipement personnel (OEPers)8 est
+L’ordonnance du 25 octobre 1995 concernant l’équipement personnel (OEPers)22 est
 abrogée.
 Art. 18
 
@@ -410,7 +442,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-8
+22
 
 6
 
