@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.111"
 title: "Gemeindeverordnung"
 lang: "fr"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/122609/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/122625/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22113"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Le Conseil-exécutif du canton de Berne,
 vu l'article 139 de la loi du 16 mars 1998 sur les communes (LCo) [RSB 170.11],
 sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
-I. Création, modification et suppression de commun
+I. Création, modification et suppression de communes
 Article premier
 Introduction de la procédure
 1 La procédure visant à la création ou à la suppression (en particulier en vue d'une fusion) d'une ou de
@@ -335,8 +335,8 @@ arrondissement de leur commune de domicile.
 IV. Publicité et publications
 Art. 33
 Publicité
-La publicité des assemblées communales, des séances des organes communaux et des procès-verbaux y
-afférents ainsi que des dossiers de la commune est régie par les législations sur l'information du public et
+La publicité des assemblées communales, des séances des organes communaux et des procès-verbaux
+y afférents ainsi que des dossiers de la commune est régie par les législations sur l'information du public et
 sur la protection des données.
 Art. 34
 Publications
@@ -461,8 +461,8 @@ Modification et abrogation de prescriptions
 Les prescriptions communales sont modifiées ou abrogées selon la procédure applicable à leur édiction.
 Art. 47
 Accès aux actes législatifs
-Les actes législatifs mis à jour doivent être disponibles auprès de la commune, qui peut les remettre contre
-un émolument couvrant les coûts.
+Les actes législatifs mis à jour doivent être disponibles auprès de la commune, qui peut les remettre
+contre un émolument couvrant les coûts.
 Art. 48
 Information du canton
 1 Les communes remettent au préfet ou à la préfète une copie de tous leurs actes législatifs à son
@@ -521,8 +521,8 @@ Art. 55
 1 L'amende entrée en force doit être payée dans un délai de 30 jours à la commune.
 2 Si l'amende n'est pas payée dans le délai imparti, la commune transmet le mandat de répression à
 
-l'arrondissement judiciaire compétent en vue de sa conversion en arrêts (art. 49, ch. 3 du Code pénal
-suisse; CP [RS 311.0]).
+l'arrondissement judiciaire compétent afin qu'il fixe la peine privative de liberté de substitution (art. 36, al. 2
+en relation avec l'art. 106, al. 5 CP [RS 311.0]). [Teneur du 26. 4. 2006]
 Art. 56
 Perception des amendes prononcées judiciairement
 Le canton perçoit les amendes prononcées judiciairement et transmet les montants encaissés aux
@@ -795,8 +795,8 @@ du découvert.
 
 Art. 74
 Patrimoine financier
-Le patrimoine financier comprend les valeurs qui peuvent être aliénées sans nuire à l'exécution des tâches
-publiques.
+Le patrimoine financier comprend les valeurs qui peuvent être aliénées sans nuire à l'exécution des
+tâches publiques.
 Art. 75
 Patrimoine administratif
 Le patrimoine administratif comprend les valeurs indispensables à l'accomplissement des tâches
@@ -1730,7 +1730,6 @@ le chancelier: Nuspliger
 Appendice
 16.12.1998 O
 ROB 99–7; en vigueur dès le 1. 1. 1999
-
 Modifications
 25.10.2000 O
 ROB 00–113 (art. 43); O sur la protection du patrimoine; en vigueur dès le 1. 1. 2001
@@ -1742,3 +1741,5 @@ Disposition transitoire
 Les dispositions relatives au contenu élargi de l'annexe au compte annuel (art. 80a), à l'intégration des
 entreprises communales (art. 95, al. 2) ainsi qu'au registre devant être tenu par la commune (art. 97)
 s'appliquent pour la première fois à la reddition du compte annuel de 2006.
+26.4.2006 O
+ROB 06–51; en vigueur dès le 1. 1. 2007
