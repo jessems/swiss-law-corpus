@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "497.100"
 title: "Vollziehungsverordnung zum Bundesgesetz über den Tierschutz"
 lang: "it"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/46025/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46026/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8603"
 format: "pdf"
 ---
@@ -284,19 +284,9 @@ V.
 Tutela giuridica
 
 Art.
-
-19 19
-
-Gravami
-
-1 Contro le disposizioni degli organi d'esecuzione è ammesso il gravame di diritto amministrativo al dipartimento
-
-competente giusta la legge cantonale sulla procedura nelle pratiche amministrative e costituzionali. 20
-2 Contro le decisioni e disposizioni del dipartimento è ammesso il ricorso al Tribunale amministrativo giusta la legge
-
-cantonale sulla giustizia amministrativa 21 .
 VI.
 
+19 19
 Procedura penale
 
 Art.
@@ -305,10 +295,10 @@ Art.
 
 Azione
 
-1 Per l'azione penale fanno stato le disposizioni della legge sulla giustizia penale. 22
+1 Per l'azione penale fanno stato le disposizioni della legge sulla giustizia penale. 20
 2 Se in caso di contravvenzioni viene contemplata a priori solo una multa, il giudizio spetta al Governo in conformità
 
-all'ordinanza sulla procedura penale amministrativa. 23
+all'ordinanza sulla procedura penale amministrativa. 21
 VII.
 
 Disposizioni finali
@@ -320,7 +310,7 @@ Art.
 Entrata in vigore
 
 La presente ordinanza d'esecuzione viene dichiarata in vigore dal Governo dopo l'approvazione da parte del Consiglio
-Federale. 24
+Federale. 22
 Art.
 
 22
@@ -403,25 +393,18 @@ CSC 914.000
 
 19
 
-Testo giusta DGC 26 mag. 1994; vedi la nota all'art. 2
+Abrogazione giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5017; entrata in vigore il 1° gen. 2007
 
 20
 
-CSC 370.500
+CSC 350.000
 
 21
 
-CSC 370.100
-
-22
-
-CSC 350.000
-
-23
-
 CSC 350.490
 
-24
+22
 
 Approvata del Consiglio federale il 18 nov. 1982 e dichiarata in vigore dal Governo il 1o gen. 1983; revisione parziale
 del 26 mag. 1994 approvata dal DFEP il 22 ago. 1994 e dichiarata in vigore con DG del 6 dic. 1994 per il 1o gen. 1995
