@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "415.0.11"
 title: "Reglement für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport untersteht"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/22574/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/22576/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5153"
 format: "pdf"
 ---
@@ -53,6 +53,7 @@ Personnel enseignant – R
 Les membres du corps enseignant de l’Université, de la Haute Ecole
 pédagogique, de l’Ecole du personnel soignant et de la Haute Ecole de
 travail social ne sont pas soumis à ce règlement.
+
 Art. 3
 Personnel enseignant
 Par personnel enseignant, on entend :
@@ -81,6 +82,7 @@ des autres degrés d’enseignement.
 2 Les autres attributions dévolues aux chef-fe-s de service par le règlement
 sur le personnel de l’Etat sont exercées par le ou la chef-fe de service
 concerné-e de la Direction, selon le degré d’enseignement.
+
 Art. 6
 Année administrative
 Pour le personnel enseignant, l’année administrative commence le 1er
@@ -141,6 +143,7 @@ Personnel enseignant – R
 par un enseignant ou une enseignante remplaçant-e engagé-e pour une
 durée déterminée, mais au maximum jusqu’au dernier jour de classe ; le
 poste est mis au concours pour l’année scolaire suivante.
+
 Art. 11
 
 Examen des candidatures
@@ -189,14 +192,24 @@ Personnel enseignant – R
 écrit à l’autorité d’engagement, dans les cinq jours qui suivent la
 communication de l’engagement. Passé ce délai, elle est considérée comme
 ayant donné son accord à l’autorité d’engagement.
+
 Art. 14
+
 Période probatoire
+
 1 La durée de la période probatoire est de :
-– un mois pour un engagement inférieur à quatre mois ;
-– deux mois pour un engagement inférieur à six mois ;
-– quatre mois pour un engagement inférieur à douze mois ;
-– six mois pour un engagement d’un an ;
-– un an pour un engagement de plus d’un an ou de durée indéterminée.
+
+–
+–
+–
+–
+–
+
+un mois pour un engagement inférieur à quatre mois ;
+deux mois pour un engagement inférieur à six mois ;
+quatre mois pour un engagement inférieur à douze mois ;
+six mois pour un engagement d’un an ;
+un an pour un engagement de plus d’un an ou de durée indéterminée.
 2 Durant la période probatoire, les rapports de service peuvent être résiliés
 librement de part et d’autre, par lettre signature.
 3 Durant les trois premiers mois de la période probatoire, les rapports de
@@ -209,6 +222,7 @@ l’enseignante a déjà exercé antérieurement la fonction concernée. De
 même, l’autorité d’engagement peut imposer une période probatoire à
 l’enseignant ou l’enseignante qui, en cours d’emploi, augmente son taux
 d’activité de manière significative.
+
 Art. 15
 Garantie de poste
 1 La garantie de poste est exprimée dans le contrat d’engagement en unités
@@ -289,6 +303,7 @@ Personnel enseignant – R
 En cas de diminution temporaire du taux d’activité demandée par
 l’enseignant ou l’enseignante pour une durée ne dépassant pas deux ans, un
 congé partiel non payé est octroyé, et la garantie du poste est conservée.
+
 CHAPITRE 3
 Mandat professionnel
 Art. 16
@@ -376,7 +391,9 @@ Personnel enseignant – R
 2 Les enseignants et enseignantes engagés à plein temps ont droit à une
 
 décharge de deux unités hebdomadaires.
+
 3 Les enseignants et enseignantes engagés à temps partiel ont droit à une
+
 décharge proportionnelle à leur taux d’activité, prise en compte dans le
 calcul de leur traitement.
 4 Les enseignants et enseignantes qui souhaitent obtenir la décharge dès le
@@ -389,8 +406,11 @@ La maîtrise d’une classe du cycle d’orientation ou du secondaire du
 deuxième degré donne droit à une décharge d’une unité d’enseignement
 hebdomadaire.
 Art. 23
+
 Temps de présence sur le lieu de travail
+
 1 En plus de l’horaire des élèves, les enseignants et enseignantes seront
+
 présents sur leur lieu de travail quelques minutes avant et après les cours
 pour l’accueil et la surveillance des élèves.
 2 De plus, afin de permettre le bon déroulement des tâches décrites à
@@ -407,8 +427,8 @@ Formation continue
 1 La formation continue prend les formes suivantes :
 a) une partie obligatoire, en principe collective, organisée par l’autorité
 d’engagement ou une institution mandatée par elle ou par le ou la
-supérieur-e immédiat-e ; le corps enseignant y est astreint, quel que soit
-le taux d’activité ;
+supérieur-e immédiat-e ; le corps enseignant y est astreint, quel que
+soit le taux d’activité ;
 b) une partie facultative, choisie individuellement parmi les cours
 proposés par le service de la formation continue de la Haute Ecole
 pédagogique de Fribourg ou une autre institution de formation agréée
@@ -479,6 +499,7 @@ Nombre d’unités d’enseignement hebdomadaire à plein temps × 52 semaines
 3 Les heures supplémentaires ne sont pas assurées auprès de la Caisse de
 
 prévoyance du personnel de l’Etat.
+
 Art. 28
 Rémunération de l’heure complémentaire
 1 L’heure complémentaire est rémunérée. Elle est égale à la rémunération
@@ -488,9 +509,12 @@ Traitement de base annuel à plein temps de l’enseignant ou de l’enseignante
 Nombre d’unités d’enseignement hebdomadaire à plein temps × 52 semaines
 2 Le treizième salaire est égal à 8,33 % de la rémunération de base.
 3 Le droit aux vacances s’élève à 15,55 % et les jours chômés, à 2 % de la
+
 rémunération de base.
-4 Les heures complémentaires sont assurées auprès de la Caisse de
+Les heures complémentaires sont assurées auprès de la Caisse de
 prévoyance du personnel de l’Etat.
+
+4
 
 CHAPITRE 5
 Vacances et congés
@@ -547,10 +571,10 @@ correspondant à 9,6 jours par semaine d’enseignement non accomplie ;
 c) congé d’une année et plus : le traitement est suspendu durant toute la
 période du congé.
 Art. 34
-Congé de mariage
-Le congé de mariage ne peut être pris que lors de l’événement qui le
-justifie et les jours qui le précèdent ou le suivent.
-
+Congé de mariage ou d’enregistrement d’un partenariat
+Le congé de mariage ou d’enregistrement d’un partenariat ne peut être pris
+que lors de l’événement qui le justifie et les jours qui le précèdent ou le
+suivent.
 11
 
 Personnel enseignant – R
@@ -620,8 +644,8 @@ personnes restées au service de l’Etat et ayant eu le même parcours
 professionnel.
 3 Pour une période transitoire allant jusqu’au 31 août 2009, lorsque les
 années d’enseignement ont été dispensées avant le 1er janvier 2004, le
-traitement est au moins égal au traitement atteint au moment de la cessation
-d’activité.
+traitement est au moins égal au traitement atteint au moment de la
+cessation d’activité.
 4 A la suite de l’obtention d’un diplôme dans un degré subséquent, le
 traitement de la personne qui change de degré est au moins égal à l’ancien,
 majoré d’un palier.

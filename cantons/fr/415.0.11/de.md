@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "415.0.11"
 title: "Reglement für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport untersteht"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/22574/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/22576/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5153"
 format: "pdf"
 ---
@@ -71,8 +71,9 @@ Art. 5
 Befugnisse und Delegation der Kompetenzen der
 Dienstchefinnen und Dienstchefs
 1 Die Befugnisse, die nach den Artikeln 67 Abs. 1, 68 Abs. 1 Bst. a, 70
-Abs. 1 Bst. a für Urlaube bis zu einem Tag, 79 Abs. 2 und 123 Abs. 2 StPR
-den Dienstchefinnen und Dienstchefs zustehen, werden ausgeübt von:
+Abs. 1 Bst. a für Urlaube bis zu einem Tag, 79 Abs. 2 und 123 Abs. 2
+StPR den Dienstchefinnen und Dienstchefs zustehen, werden ausgeübt
+von:
 a) den Schulinspektorinnen und Schulinspektoren für das Lehrpersonal
 des Kindergartens und der Primarschule;
 b) den Schuldirektionen für das Lehrpersonal der anderen Schulstufen.
@@ -125,9 +126,9 @@ Anstellungsbehörde eine Liste der Kandidatinnen und Kandidaten.
 Art. 10
 Sonderfälle
 1 Wird innerhalb von drei Monaten nach der Ausschreibung einer
-bestimmten Stelle eine ähnliche Stelle frei, so kann die Anstellungsbehörde
-auf eine erneute Ausschreibung verzichten und aus den Bewerberinnen und
-Bewerbern der ersten Ausschreibung auswählen.
+bestimmten Stelle eine ähnliche Stelle frei, so kann die
+Anstellungsbehörde auf eine erneute Ausschreibung verzichten und aus
+den Bewerberinnen und Bewerbern der ersten Ausschreibung auswählen.
 
 3
 
@@ -140,6 +141,7 @@ Lehrpersonal – R
 stellvertretende Lehrperson besetzt, die für eine bestimmte Dauer,
 höchstens jedoch bis zum letzten Unterrichtstag des Schuljahres, angestellt
 wird. Die Stelle wird für das folgende Schuljahr ausgeschrieben.
+
 Art. 11
 Prüfung der Bewerbungen
 1 Die Schulkommissionen und die Schuldirektionen prüfen unverzüglich
@@ -167,7 +169,7 @@ ausreichend, sofern die Vertragsdauer weniger als drei Monate beträgt oder
 besondere Umstände es erfordern.
 Art. 13
 Vertragsabschluss
-1 Die Anstellungsbehörde erstellt und unterzeichnet den schriftlichen
+Die Anstellungsbehörde erstellt und unterzeichnet den schriftlichen
 Vertrag und verschickt ihn in zwei Exemplaren an die betroffene Person.
 Diese sendet ein Exemplar unterschrieben an die Anstellungsbehörde
 zurück.
@@ -175,6 +177,7 @@ zurück.
 Vorgesetzten, das Amt für Personal und Organisation und die
 Pensionskasse des Staatspersonals erhalten von der Anstellungsbehörde je
 ein Vertragsexemplar.
+1
 
 4
 
@@ -357,7 +360,8 @@ beträgt
 bei
 einer
 Vollzeitanstellung in der Regel 1900 Stunden. Sie verteilt sich je nach
-Schulstufe und Rahmenbedingungen wie folgt auf die vier Arbeitsbereiche:
+Schulstufe und Rahmenbedingungen wie folgt auf die vier
+Arbeitsbereiche:
 a) Unterricht: 80–85 %;
 b) Begleitung der Schülerinnen und Schüler: 5–10 %;
 c) Schulleben: 5–10 %;
@@ -418,11 +422,8 @@ Entlastung der Klassenlehrperson
 Die Klassenlehrperson der Orientierungsschule und der Sekundarstufe 2
 wird um eine wöchentliche Unterrichtseinheit entlastet.
 Art. 23
-
 Präsenzzeit am Arbeitsort
-
 1 Zusätzlich zur eigentlichen Unterrichtszeit sind die Lehrpersonen einige
-
 Minuten vor und nach dem Unterricht zur Beaufsichtigung der
 Schülerinnen und Schüler anwesend.
 2 Für eine gute Ausführung der Aufgaben gemäss Art. 17 Bst. c erfüllen
@@ -468,12 +469,10 @@ Lehrperson im Dienste der Freiburger Schule.
 Über- und Zusatzstunden
 Art. 25
 Definition
-Überstunden sind Unterrichtslektionen, die zusätzlich zu einem
+1 Überstunden sind Unterrichtslektionen, die zusätzlich zu einem
 Vollpensum geleistet werden.
 2 Zusatzstunden sind Unterrichtslektionen, die zusätzlich zu einem
 Teilpensum geleistet werden.
-1
-
 Art. 26
 Grundsätze
 1 Die Lehrperson hat keinen Anspruch auf Über- oder Zusatzstunden.
@@ -513,6 +512,7 @@ Anzahl wöchentlicher Unterrichtseinheiten des Vollzeitunterrichts × 52 Wochen
 3 Diese Überstunden sind bei der Pensionskasse des Staatspersonals nicht
 
 versichert.
+
 Art. 28
 Vergütung der Zusatzstunden
 1 Die Zusatzstunde wird vergütet. Sie entspricht dem Grundgehalt, das um
@@ -521,11 +521,12 @@ erhöht wird. Die Vergütung wird wie folgt berechnet:
 Jährliche Grundbesoldung für ein Vollpensum der Lehrperson
 Anzahl wöchentlicher Unterrichtseinheiten des Vollzeitunterrichts × 52 Wochen
 2 Das 13. Monatsgehalt beträgt 8,33 % des Grundgehalts.
-3 Der Ferienanteil beträgt 15,55 % und der Feiertageanteil 2 % des
+3
+
+Der Ferienanteil beträgt 15,55 % und der Feiertageanteil 2 % des
 Grundgehalts.
 4 Die Zusatzstunden sind bei der Pensionskasse des Staatspersonals
 versichert.
-
 5. KAPITEL
 Ferien und Urlaub
 Art. 29
@@ -589,9 +590,10 @@ ganzen Urlaubsdauer unterbrochen.
 Lehrpersonal – R
 
 Art. 34
-Heiratsurlaub
-Der Heiratsurlaub kann nur zum Zeitpunkt der Heirat und an den
-vorhergehenden oder darauffolgenden Tagen bezogen werden.
+Urlaub bei Heirat oder Eintragung einer Partnerschaft
+Der Heiratsurlaub oder der Urlaub bei Eintragung einer Partnerschaft kann
+nur zum Zeitpunkt des betreffenden Ereignisses und an den
+vorhergehenden oder darauf folgenden Tagen bezogen werden.
 6. KAPITEL
 Vergütung für Dienstreisen
 Art. 35
@@ -717,8 +719,8 @@ Stellvertreter
 Die Gehälter der Stellvertreterinnen und Stellvertreter sind die folgenden:
 a) Lehrpersonen, die bereits unter Vertrag stehen, bleiben in derselben
 Lohnklasse wie bisher eingereiht;
-b) Lehrpersonen mit weniger als drei Jahren Unterrichtserfahrung erhalten
-die der Funktion zugeordneten Lohnklasse Stufe 0;
+b) Lehrpersonen mit weniger als drei Jahren Unterrichtserfahrung
+erhalten die der Funktion zugeordneten Lohnklasse Stufe 0;
 c) Lehrpersonen mit drei Jahren und mehr, aber weniger als sechs Jahren
 Unterrichtserfahrung erhalten die der Funktion zugeordneten
 Lohnklasse Stufe 4;
@@ -744,8 +746,8 @@ Unterrichtswoche bezahlt.
 Gehälter von Personen ohne entsprechendes Diplom
 Art. 47
 Personen in Ausbildung
-1 Die Anstellungsbehörde kann Personen in Ausbildung für ein Teilpensum
-beschäftigen.
+1 Die Anstellungsbehörde kann Personen in Ausbildung für ein
+Teilpensum beschäftigen.
 2 Die oder der Studierende muss an einer Universität oder einer
 Pädagogischen Hochschule eingeschrieben sein, und das Pensum beträgt
 weniger als 50 %.
