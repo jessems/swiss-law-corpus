@@ -3,247 +3,141 @@ jurisdiction: "VD"
 number: "172.41.1"
 title: "RÈGLEMENT sur l'assurance-accidents du personnel de l'Etat de Vaud"
 lang: "fr"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/107449/fr"
+version: "2007-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/172.41.1?id=c346fc60-a5ce-4b5f-bc9b-c7b1f5e47a41"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20342"
-format: "pdf"
+format: "portal-html"
 ---
 
-172.41.1
 RÈGLEMENT
+
 sur l'assurance-accidents du personnel de l'Etat de Vaud
+
 (RAPers)
-du 2 décembre 1983 (état: 01.04.2004)
+
+du 2 décembre 1983
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi fédérale sur l'assurance-accidents du 20 mars 1981 (LAA) A
-vu l'ordonnance fédérale sur l'assurance-accidents du 20 décembre 1982 (OLAA) B
-vu la loi du 9 juin 1947 sur le statut général des fonctions publiques cantonales (le
-statut) C
-vu le préavis du Département des finances
+vu la loi fédérale sur l'assurance-accidents du 20 mars 1981 (LAA)[^1]
+
+vu l'ordonnance fédérale sur l'assurance-accidents du 20 décembre 1982 (OLAA)[^2]
+
+vu la loi du 9 juin 1947 sur le statut général des fonctions publiques cantonales (le statut)[^3]
+
+vu le préavis du Département des finances[^4]
+
 arrête
 
-Chapitre I
-Art. 1
+# Chapitre I Assureurs
 
-Assureurs
+###### Art. 1[^5]
 
-4
+<sup>1</sup> Le personnel employé de l'Etat de Vaud, y compris notamment celui de l'Université de Lausanne, de l'Etablissement cantonal d'assurance contre l'incendie et les éléments naturels, est assuré conformément à la loi fédérale sur l'assurance-accidents[^1] auprès de :
 
-1
+- a. la Caisse Nationale Suisse d'assurance en cas d'accident (SUVA) : pour le Département des infrastructures dans son ensemble, le Service des eaux, sols et assainissement , le Service des forêts, de la faune et de la nature , les gérances du Service des gérances et achats, la direction des arsenaux ;
+- b. la Caisse cantonale vaudoise d'assurance maladie et accidents (Caisse vaudoise) : pour les autres services, unités administratives ou entreprises de l'Etat ;
+- c. Dans les relations avec les ayants droit, la Caisse vaudoise représente le ou les assureurs qui allouent, conformément à l'article 70, alinéa 2, LAA, les prestations qu'elle ne fournit pas elle-même ; si la situation de droit ne le permet pas, elle en avise les ayants droit.
 
-Le personnel employé de l'Etat de Vaud, y compris notamment celui de l'Université de Lausanne, de l'Etablissement cantonal d'assurance contre l'incendie et les
-éléments naturels, est assuré conformément à la loi fédérale sur l'assuranceaccidents A auprès de:
-a.
+<sup>2</sup> Par décision spéciale, le Conseil d'Etat peut soumettre le personnel d'autres établissements et corporations, dotés de la personnalité morale, aux mêmes conditions d'assurance que le personnel de l'Etat.
 
-b.
+# Chapitre II Accidents non professionnels
 
-la Caisse Nationale Suisse d'assurance en cas d'accident (SUVA): pour le
-Département des infrastructures dans son ensemble, le Service des eaux,
-sols et assainissement, le Service des forêts, de la faune et de la nature,
-les gérances du Service des gérances et achats B, la direction des arsenaux;
-la Caisse cantonale vaudoise d'assurance maladie et accidents (Caisse
-vaudoise): pour les autres services, unités administratives ou entreprises
-de l'Etat;
-Dans les relations avec les ayants droit, la Caisse vaudoise représente le
-ou les assureurs qui allouent, conformément à l'article 70, alinéa 2, LAA,
+## Section I Assurés
 
-172.41.1
+###### Art. 2
 
-R. assurance-accidents du personnel de l'Etat
+<sup>1</sup> Toute personne dont le degré d'activité n'est pas durablement inférieur à 28 pour cent est assurée contre les accidents non professionnels.
 
-les prestations qu'elle ne fournit pas elle-même; si la situation de droit ne
-le permet pas, elle en avise les ayants droit.
-2
-Par décision spéciale, le Conseil d'Etat peut soumettre le personnel d'autres établissements et corporations, dotés de la personnalité morale, aux mêmes conditions d'assurance que le personnel de l'Etat.
+## Section II Primes
 
-Chapitre II
+###### Art. 3[^6]
 
-Accidents non professionnels
+<sup>1</sup> Les primes de l'assurance contre les accidents non professionnels sont à la charge des assurés jusqu'à concurrence de la prime la moins élevée de la Caisse Vaudoise ou de la SUVA, selon l'article 115 OLAA[^2] ; le solde de la prime est supporté par l'Etat ou par l'employeur selon l'article premier.
 
-SECTION I
+<sup>2</sup> L'Etat supporte l'entier de la prime des apprentis et des personnes qui leur sont assimilés par la législation, dans la mesure où la loi vaudoise du 19 septembre 1990 sur la formation professionnelle[^7] lui en fait l'obligation.
 
-ASSURÉS
+## Section III Personne sans rémunération
 
-Art. 2
-1
+###### Art. 4[^8]
 
-Toute personne dont le degré d'activité n'est pas durablement inférieur à 28 pour
-cent est assurée contre les accidents non professionnels.
+<sup>1</sup> Le service qui engage un stagiaire, un volontaire ou une personne se préparant au choix d'une profession ou occupée dans une école de métier, un atelier protégé ou de réadaptation doit veiller à percevoir auprès de l'assuré la prime d'assurance contre les accidents non professionnels dans les limites de l'article 3.
 
-SECTION II
+<sup>2</sup> Le conjoint ou le partenaire enregistré du fonctionnaire ou de l'employé qui, au regard des conditions d'engagement de ce dernier, doit participer à son activité sans avoir droit à une rétribution, est assimilé à un volontaire selon l'alinéa 1.
 
-PRIMES
+# Chapitre III Transfert
 
-Art. 3 1, 2, 3, 4
-1
+###### Art. 5
 
-Les primes de l'assurance contre les accidents non professionnels sont à la charge
-des assurés jusqu'à concurrence de la prime la moins élevée de la Caisse Vaudoise
-ou de la SUVA, selon l'article 115 OLAA A; le solde de la prime est supporté par
-l'Etat ou par l'employeur selon l'article premier.
-2
+<sup>1</sup> A l'expiration de tout ou partie de son assujettissement à l'assurance fédérale obligatoire ou de la prolongation de 180 jours prévue à l'article 3, alinéa 3, LAA[^1] , tout assuré auprès d'un des assureurs mentionnés à l'article 1er peut conclure un contrat d'assurance-accidents auprès de la Caisse vaudoise, qui lui garantit le transfert sans limite d'âge et sans réserve ; la demande doit être présentée avant la fin de l'affiliation à l'assurance fédérale.
 
-L'Etat supporte l'entier de la prime des apprentis et des personnes qui leur sont
-assimilés par la législation, dans la mesure où la loi vaudoise du 19 septembre 1990
-sur la formation professionnelle B lui en fait l'obligation.
+# Chapitre IV Annonce du sinistre
 
-SECTION III
+###### Art. 6
 
-PERSONNE SANS RÉMUNÉRATION
+<sup>1</sup> Outre ses obligations à l'égard de l'assureur, tout assuré victime d'un accident ou d'une maladie professionnels ou d'un accident non professionnel doit immédiatement l'annoncer à son supérieur direct, au chef de service ou à l'autorité dont il dépend; il doit fournir tous les renseignements utiles sur les circonstances de l'accident, les prestations d'autres assurances auxquelles il peut prétendre, ses droits contre un éventuel tiers responsable. En cas de décès, ces obligations incombent à ses ayants droit.
 
-Art. 4
-1
+<sup>2</sup> L'autorité ou le supérieur renseigne sans délai le Département des finances (Service de l'administration des finances) .
 
-Le service qui engage un stagiaire, un volontaire ou une personne se préparant au
-choix d'une profession ou occupée dans une école de métier, un atelier protégé ou
-de réadaptation doit veiller à percevoir auprès de l'assuré la prime d'assurance contre les accidents non professionnels dans les limites de l'article 3.
+<sup>3</sup> Le Service de l'administration des finances, en collaboration avec le Secrétariat général du Département des finances et, le cas échéant, le Service de justice et législation , prend les mesures nécessaires à la sauvegarde des droits de l'Etat.
 
-2
+# Chapitre V Indemnités journalières
 
-Le conjoint du fonctionnaire ou de l'employé qui, au regard des conditions d'engagement de ce dernier, doit participer à son activité sans avoir droit à une rétribution, est assimilé à un volontaire selon l'alinéa 1.
+###### Art. 7
 
-Chapitre III
+<sup>1</sup> L'Etat encaisse les indemnités journalières dues à l'assuré aussi longtemps qu'il lui verse tout ou partie de son traitement selon l'article 57 du statut ou selon la décision du Conseil d'Etat sur le paiement du traitement en cas d'absence pour cause de maladie ou d'accident du personnel engagé par contrat de droit privé.
 
-Transfert
+# Chapitre VI Subrogation
 
-Art. 5
-1
-A l'expiration de tout ou partie de son assujettissement à l'assurance fédérale obligatoire ou de la prolongation de 180 jours prévue à l'article 3, alinéa 3, LAA A, tout
+###### Art. 8
 
-Salaires, retraites, assurances du personnel de l'État
+<sup>1</sup> L'Etat est subrogé dans les droits de l'assuré ou de ses ayants droit à l'égard d'un tiers responsable jusqu'à concurrence des prestations qui restent à sa charge (traitement versé ; indemnité selon l'article 70 du statut ), dans la mesure où ses prestations, jointes à celles d'autres assurances au paiement des primes desquelles l'Etat a participé et aux indemnités dues par le tiers responsable, excèdent le dommage.
 
-172.41.1
+# Chapitre VII Employeur
 
-assuré auprès d'un des assureurs mentionnés à l'article 1er peut conclure un contrat
-d'assurance-accidents auprès de la Caisse vaudoise, qui lui garantit le transfert sans
-limite d'âge et sans réserve; la demande doit être présentée avant la fin de l'affiliation à l'assurance fédérale.
+###### Art. 9
 
-Chapitre IV
+<sup>1</sup> L'Etat, en sa qualité d'employeur, est représenté par le Département des finances (Service de l'administration des finances ).
 
-Annonce du sinistre
+<sup>2</sup> Toutes décisions doivent être communiquées au Service de l'administration des finances (art. 99 LAA)[^1] ; dans la mesure où la décision concerne un assuré, celle-ci doit également être communiquée au service, au supérieur ou à l'autorité dont il dépend.
 
-Art. 6
-1
+<sup>3</sup> Le Service de l'administration des finances, en collaboration avec le Secrétariat général du Département des finances et, le cas échéant, le Service de justice et législation exerce les droits d'opposition et de recours des articles 105 ss LAA.
 
-Outre ses obligations à l'égard de l'assureur, tout assuré victime d'un accident ou
-d'une maladie professionnels ou d'un accident non professionnel doit immédiatement l'annoncer à son supérieur direct, au chef de service ou à l'autorité dont il dépend; il doit fournir tous les renseignements utiles sur les circonstances de
-l'accident, les prestations d'autres assurances auxquelles il peut prétendre, ses
-droits contre un éventuel tiers responsable. En cas de décès, ces obligations incombent à ses ayants droit.
+# Chapitre VIII Commission
 
-2
-L'autorité ou le supérieur renseigne sans délai le Département des finances (Service de l'administration des finances A).
-3
+###### Art. 10
 
-Le Service de l'administration des finances, en collaboration avec le Secrétariat
-général du Département des finances et, le cas échéant, le Service de justice et
-législation B, prend les mesures nécessaires à la sauvegarde des droits de l'Etat.
+<sup>1</sup> La Commission tripartite des assurances du personnel, formée de trois représentants de l'Etat, de trois représentants du personnel et de trois consultants provenant de milieux extérieurs à l'Etat,
 
-Chapitre V
+- a. veille à l'application uniforme de la législation sur l'assurance-accidents dans l'administration cantonale ;
+- b. veille à l'information du personnel ;
+- c. en cas de litige, entend l'assuré à sa demande, et propose, le cas échéant, une conciliation ;
+- d. est informée des cas de rachat de rente (art. 35 LAA[^1] ) et de réduction et refus de prestations d'assurances (art. 36 ss LAA).
 
-Indemnités journalières
+<sup>2</sup> Un représentant des assureurs assiste, sur demande, aux séances de la commission; il fournit les renseignements nécessaires dans les limites des articles 102 LAA et 122 ss OLAA[^2] .
 
-Art. 7
-1
+# Chapitre IX Disposition transitoire et finale
 
-L'Etat encaisse les indemnités journalières dues à l'assuré aussi longtemps qu'il
-lui verse tout ou partie de son traitement selon l'article 57 du statut A ou selon la
-décision du Conseil d'Etat sur le paiement du traitement en cas d'absence pour cause de maladie ou d'accident du personnel engagé par contrat de droit privé.
+###### Art. 11
 
-Chapitre VI
+<sup>1</sup> Le présent règlement entrera en vigueur le 1er janvier 1984.
 
-Subrogation
+<sup>2</sup> Sont abrogés:
 
-Art. 8
-1
+- l'arrêté du 29 décembre 1953 sur l'assurance du personnel de l'Etat contre les risques d'accident et de maladie professionnels;
+- l'arrêté du 16 janvier 1970 réglant les conséquences des accidents non professionnels du personnel de l'administration cantonale;
+- la décision du Conseil d'Etat du 28 décembre 1954 sur l'assurance du personnel de l'Etat contre les risques d'accident et de maladie professionnels;
+- les chiffres 6 et 7 de la décision du Conseil d'Etat du 13 février 1953 pour les cas de tuberculose;
+- les instructions du Département des finances du 27 décembre 1971 sur les déclarations à l'Office du personnel des accidents professionnels et non professionnels.
 
-L'Etat est subrogé dans les droits de l'assuré ou de ses ayants droit à l'égard d'un
-tiers responsable jusqu'à concurrence des prestations qui restent à sa charge (traitement versé; indemnité selon l'article 70 du statut A), dans la mesure où ses prestations, jointes à celles d'autres assurances au paiement des primes desquelles l'Etat
-a participé et aux indemnités dues par le tiers responsable, excèdent le dommage.
-
-172.41.1
-
-R. assurance-accidents du personnel de l'Etat
-
-Chapitre VII
-
-Employeur
-
-Art. 9
-1
-
-L'Etat, en sa qualité d'employeur, est représenté par le Département des finances
-(Service de l'administration des finances A).
-
-2
-
-Toutes décisions doivent être communiquées au Service de l'administration des
-finances (art. 99 LAA B); dans la mesure où la décision concerne un assuré, celleci doit également être communiquée au service, au supérieur ou à l'autorité dont il
-dépend.
-
-3
-
-Le Service de l'administration des finances, en collaboration avec le Secrétariat
-général du Département des finances et, le cas échéant, le Service de justice et
-législation C exerce les droits d'opposition et de recours des articles 105 ss LAA.
-
-Chapitre VIII
-
-Commission
-
-Art. 10
-1
-
-La Commission tripartite des assurances du personnel, formée de trois représentants de l'Etat, de trois représentants du personnel et de trois consultants provenant
-de milieux extérieurs à l'Etat,
-a.
-
-veille à l'application uniforme de la législation sur l'assurance-accidents
-dans l'administration cantonale;
-b.
-veille à l'information du personnel;
-c.
-en cas de litige, entend l'assuré à sa demande, et propose, le cas échéant,
-une conciliation;
-d.
-est informée des cas de rachat de rente (art. 35 LAA A) et de réduction et
-refus de prestations d'assurances (art. 36 ss LAA).
-2
-Un représentant des assureurs assiste, sur demande, aux séances de la commission; il fournit les renseignements nécessaires dans les limites des articles 102
-LAA et 122 ss OLAA B.
-
-Chapitre IX
-
-Disposition transitoire et finale
-
-Art. 11
-1
-
-Le présent règlement entrera en vigueur le 1er janvier 1984.
-
-2
-
-Sont abrogés:
--
-
-l'arrêté du 29 décembre 1953 sur l'assurance du personnel de l'Etat contre
-les risques d'accident et de maladie professionnels;
-l'arrêté du 16 janvier 1970 réglant les conséquences des accidents non
-professionnels du personnel de l'administration cantonale;
-
-Salaires, retraites, assurances du personnel de l'État
-
--
-
-172.41.1
-
-la décision du Conseil d'Etat du 28 décembre 1954 sur l'assurance du personnel de l'Etat contre les risques d'accident et de maladie professionnels;
-les chiffres 6 et 7 de la décision du Conseil d'Etat du 13 février 1953 pour
-les cas de tuberculose;
-les instructions du Département des finances du 27 décembre 1971 sur les
-déclarations à l'Office du personnel des accidents professionnels et non
-professionnels.
-3
-Les arrêtés et décisions précités, en vigueur jusqu'au 31 décembre 1983, demeurent toutefois applicables aux maladies professionnelles et accidents survenus
-avant cette date.
+<sup>3</sup> Les arrêtés et décisions précités, en vigueur jusqu'au 31 décembre 1983, demeurent toutefois applicables aux maladies professionnelles et accidents survenus avant cette date.
+
+[^1]: Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
+[^2]: Ordonnance du 20.12.1982 sur l’assurance-accidents (RS 832.202)
+[^3]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^4]: Voir l'organigramme de l'Etat de Vaud
+[^5]: Historique: Modif. 4 du 10.11.1999 (Modification Al. 1 a; entrée en vigueur au 01.01.2000)
+[^6]: Historique: Modif. 1 du 16.05.1986 (Modification Al. 1; entrée en vigueur au 01.01.1985) / Modif. 2 du 23.12.1993 (Modification Art. 3; entrée en vigueur au 01.01.1994) / Modif. 3 du 01.02.1995 (Modification Art. 3; entrée en vigueur au 01.01.1995) / Modif. 4 du 10.11.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000)
+[^7]: Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
+[^8]: Historique: Modif. 5 du 13.12.2006 (Modification Al. 2; entrée en vigueur au 01.01.2007)
+[^9]: Loi du 09.06.2009 sur la formation professionnelle ( BLV 413.01)
