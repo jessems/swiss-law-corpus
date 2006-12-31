@@ -1,165 +1,213 @@
 ---
 jurisdiction: "NE"
 number: "161.3"
-title: "Loi sur l'assistance judiciaire et administrative"
+title: "Loi sur l’assistance pénale, civile et administrative"
 lang: "fr"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/56967/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/56968/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10786"
 format: "pdf"
 ---
 
 161.3
-2
-février
-1999
+27
+juin
+2006
 
 Loi
-sur l'assistance judiciaire et administrative (LAJA)
+sur l’assistance pénale, civile et administrative (LAPCA)
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-sur la proposition du Conseil d'Etat, du 7 décembre 1998,
+vu l'article 28, alinéa 3, de la Constitution de la République et Canton de
+Neuchâtel, du 24 septembre 20001);
+considérant que les termes désignant des personnes s'appliquent
+indifféremment aux femmes et aux hommes;
+sur la proposition du Conseil d'Etat, des 19 avril et 6 juin 2006,
 décrète:
 
 CHAPITRE PREMIER
 Dispositions générales
-But et champ
-d'application
+But
 
 Article premier 1La présente loi a pour but de garantir aux personnes
-dénuées de moyens financiers la faculté de défendre leurs droits en justice
-de la même manière que celles qui en ont les moyens.
+physiques dont les ressources sont insuffisantes la défense de leurs droits
+devant les autorités judiciaires et administratives.
 2
 
-Elle s'applique aux causes civiles, pénales et administratives instruites par
-les autorités judiciaires ou administratives du canton.
-3
+Elle définit les conditions de l'assistance pénale, civile et administrative (ciaprès: l'assistance).
+Champ
+d'application
 
-L'aide juridique octroyée en application de la loi fédérale sur l'aide aux
-victimes d'infractions (LAVI), du 4 octobre 19911), est réservée.
-Droit à
-l'assistance
-
-Art. 2 1L'assistance judiciaire et administrative est accordée aux
-personnes dont les revenus ou la fortune ne permettent pas d'assumer les
-frais nécessaires à la défense de leur cause.
+Art. 2 1La loi s'applique aux causes pénales, civiles et administratives
+instruites par les autorités judiciaires ou administratives du canton.
 2
 
-Elle est toutefois subsidiaire aux obligations du droit de la famille dans ce
-domaine.
-3
+Les dispositions du droit fédéral sur l'assistance sont réservées.
 
-En matière civile, y compris l'action civile devant le juge pénal, et en
-matière administrative, ainsi qu'en procédure de recours, son octroi exige
-en outre que la cause n'apparaisse pas d'emblée dénuée de chance de
-succès.
+Autorités
+d'application
 
-o
+Art. 3 1Le Conseil d'Etat arrête les dispositions nécessaires à l'exécution et à
+l'application uniforme de la présente loi.
+2
 
-FO 1999 N 12
+Il désigne le département compétent à cet effet.
+
+Droit à l'assistance Art. 4
+1. Indigence
+
+1
+
+L'assistance est accordée au requérant qui ne peut pas assumer les
+frais liés à la défense de ses droits sans porter atteinte au minimum nécessaire
+à son entretien et celui de sa famille.
+
+2
+
+Elle est subsidiaire aux obligations du droit civil.
+
+2. Chances de
+succès
+
+Art. 5 1En matière civile, y compris l'action civile devant le juge pénal, et en
+matière administrative, ainsi qu'en procédure de recours, l'octroi de
+l'assistance exige en outre que la cause n'apparaisse pas d'emblée dénuée de
+chances de succès.
+2
+
+Il en est de même, en matière pénale, pour le lésé lors d'une enquête
+préalable confiée au juge d'instruction et pour le plaignant.
+FO 2006 No 50
 1)
-RS 312.5
+RSN 101
 
 1
 
 161.3
+3. Abus de
+procédure
+
+Art. 6 Dans tous les cas, l'assistance est refusée si la cause apparaît
+d'emblée procédurière ou à tout autre égard abusive.
+
 Effets de
 l'assistance
 
-Art. 3 1L'assistance judiciaire et administrative a pour effet de dispenser
-le bénéficiaire d'avoir à avancer ou à garantir les frais de procédure, et à
-fournir caution en matière civile.
+Art. 7 1L'assistance a pour effet de dispenser le bénéficiaire d'avancer ou de
+garantir des frais de procédure, et de fournir des sûretés.
 2
 
-Elle implique en outre la désignation d'un avocat d'office, dont la
-rémunération est prise en charge par l'Etat, lorsque l'assistance d'un
-avocat est nécessaire à la protection des intérêts légitimes du bénéficiaire.
+Sur demande du bénéficiaire, elle comprend en cas de nécessité la
+désignation d'un avocat chargé du mandat d'assistance, dont la rémunération
+est avancée par l'Etat.
 Nécessité d'un
-avocat d'office
+avocat
 
-1
-
-Art. 4 En matière pénale, le prévenu, cas échéant la personne suspecte
-lors d'une enquête préalable confiée au juge d'instruction, a droit à un
-avocat d'office. Devant le tribunal de police, le prévenu n'y a cependant
-droit que si le ministère public requiert contre lui une peine privative de
-liberté ou si la cause présente pour lui des difficultés particulières.
+Art. 8 1Devant le tribunal de police, il n'y a désignation d'un avocat que si le
+ministère public requiert contre le prévenu une peine privative de liberté ou si
+la cause présente pour lui des difficultés particulières.
 2
 
-En matière civile et administrative, ainsi que pour le plaignant en matière
-pénale, cas échéant pour le lésé lors d'une enquête préalable confiée au
-juge d'instruction, la nécessité de désigner un avocat d'office dépend en
-particulier de la difficulté de la cause pour le requérant, de la portée du
-jugement ou de la décision à rendre, ainsi que de la représentation de la
-partie adverse par un avocat.
+Pour le lésé lors d'une enquête préalable confiée au juge d'instruction et pour
+le plaignant en matière pénale, la désignation d'un avocat exige que le
+bénéficiaire ne soit pas en mesure d'assumer seul la défense de ses intérêts.
+3
+
+Il en est de même en matière civile, y compris l'action civile devant le juge
+pénal, en matière administrative, ainsi qu'en procédure de recours.
 Devoir
 d'information
 
-Art. 5 1L'autorité saisie informe la personne prévenue, justiciable ou
-administrée de son droit à l'assistance et des conditions auxquelles elle
-peut l'obtenir.
+Art. 9 1L'autorité saisie informe la personne de son droit à l'assistance et des
+obligations de remboursement qui en découlent.
 2
 
-Les avocats veillent à une information de leurs clients.
+Les avocats en informent leurs clients.
 
 CHAPITRE 2
 Procédure d'octroi
 Moment de la
 requête
 
-Art. 6 L'assistance peut être requise avant l'introduction de l'instance, ou
-en tout état de cause.
+Art. 10 L'assistance peut être requise avant l'introduction de l'instance, ou en
+tout état de cause.
 
-Autorité
-compétente
-
-Art. 7 1L'assistance est accordée par l'autorité saisie de la cause, ou que
-le requérant se propose de saisir.
-2
-
-Si l'autorité compétente est formée d'un collège, la décision est du ressort
-de son président, ou du membre qu'il désigne à cet effet.
 Forme de la
 requête
 
-Art. 8 1La requête d'assistance est adressée par écrit à l'autorité
-compétente avec pièces à l'appui.
+Art. 11 1La requête d'assistance est adressée par écrit à l'autorité saisie, ou
+que le requérant se propose de saisir.
 2
 
-Elle doit être motivée.
+Elle doit être sommairement motivée.
+
+Instruction
+
+Art. 12 L'autorité saisie procède aux investigations nécessaires et requiert les
+renseignements et les pièces utiles.
+
+Obligation de
+collaborer
+
+Art. 13 1Le requérant est tenu de fournir les renseignements et les pièces
+requises.
+2
+
+A défaut, la requête est rejetée.
+
+Décision
+
+Art. 14
+
+1
+
+L'autorité saisie statue sur la requête d'assistance.
+
+2
+
+Si l'autorité est formée d'un collège, la décision est prise par son président, ou
+par le membre qu'il désigne à cet effet.
+3
+
+La décision est communiquée au requérant et, cas échéant, à l'avocat chargé
+du mandat d'assistance, ainsi qu'au département.
+4
+
+Elle est sommairement motivée.
 
 2
 
 161.3
+Assistance à titre
+provisoire
 
-3
-
-Au besoin, l'autorité compétente aide la personne requérante à rédiger sa
-demande.
-Instruction
-
-Art. 9 1L'autorité compétente procède aux investigations nécessaires et
-requiert au besoin les renseignements et les pièces qui lui manquent.
+Art. 15 1En cas d'urgence, l'autorité saisie octroie, sur demande, l'assistance
+à titre provisoire, avant instruction de la requête.
 2
 
-Le requérant est tenu de fournir les informations et les justificatifs requis.
+Le rejet de la requête d'assistance n'a pas d'effet rétroactif.
 
 3
 
-Le refus du requérant de fournir les renseignements nécessaires peut
-entraîner la déchéance du droit à l'assistance.
+Il n'y a pas lieu à assistance à titre provisoire en procédure de recours.
+
 Information
 subséquente
 
-Art. 10 Les bénéficiaires de l'assistance sont tenus de porter
-immédiatement à la connaissance de l'autorité saisie de la cause les
-modifications de revenus et de fortune, ainsi que tous autres faits
-nouveaux touchant aux conditions d'octroi de l'assistance qui leur a été
-accordée.
+Art. 16 Le bénéficiaire de l'assistance est tenu de communiquer
+immédiatement à l'autorité saisie toute modification des faits sur lesquels
+repose la décision d'octroi de l'assistance, ainsi que la survenance de tout
+autre fait relatif aux conditions d'octroi de l'assistance.
 
-Gratuité
+Frais de la
+procédure
 
-Art. 11
+Art. 17
+
+Réexamen
+
+Art. 18 1L'autorité saisie peut procéder au réexamen des conditions d'octroi
+de l'assistance.
 
 1
 
@@ -167,225 +215,316 @@ La procédure tendant à l'octroi de l'assistance est gratuite.
 
 2
 
-En cas de requête téméraire, l'autorité compétente peut toutefois mettre
-des frais à la charge du requérant.
+En cas de requête manifestement infondée, procédurière ou à tout autre
+égard abusive, l'autorité saisie peut toutefois en mettre les frais à la charge du
+requérant.
+
+2
+
+Les dispositions sur l'instruction des requêtes d'assistance s'appliquent par
+analogie.
 Durée de
 l'assistance
 
-1
-
-Art. 12 L'assistance prend effet le jour où elle a été requise et se
-termine, sauf retrait, à la fin de la procédure cantonale de recours.
+Art. 19 1L'assistance prend effet le jour où elle a été requise et se termine,
+sauf retrait, à la fin de la procédure cantonale de recours.
 2
 
-L'autorité compétente peut, si elle le juge opportun, accorder l'assistance
-avec effet rétroactif.
+L'autorité saisie peut accorder l'assistance avec effet rétroactif si les
+circonstances particulières de la cause le justifient.
 Retrait de
 l'assistance
+1. En général
 
-Art. 13 1L'autorité saisie retire l'assistance, d'office ou sur requête,
-lorsqu'elle constate que le bénéficiaire n'y a plus droit ou que l'assistance a
-été accordée à tort.
+Art. 20 1L'autorité saisie retire l'assistance lorsqu'elle constate que le
+bénéficiaire n'y a plus droit ou que l'assistance a été accordée à tort.
 2
 
-Le retrait n'a pas d'effet rétroactif.
+Elle communique sa décision au département.
 
 3
 
-Les autorités de recours peuvent retirer l'assistance pour l'ensemble de la
-procédure se déroulant devant elles, lorsqu'il apparaît que le recours était
-téméraire.
+Si l'autorité est formée d'un collège, la décision est prise par son président, ou
+par le membre qu'il désigne à cet effet.
+4
+
+Le retrait n'a pas d'effet rétroactif.
+
+2. Procédure de
+recours
+
+Art. 21 1L'autorité de recours retire l'assistance pour l'ensemble de la
+procédure de recours lorsqu'il apparaît que le recours était d'emblée dénué de
+chances de succès.
+2
+
+Le rejet du recours ne signifie pas nécessairement qu'il était d'emblée dénué
+de chances de succès.
+
+CHAPITRE 3
+Mandat d'assistance
+Attribution
+
+Art. 22 1Le mandat d'assistance est confié à un avocat inscrit à un registre
+cantonal des avocats.
+2
+
+L'autorité saisie nomme l'avocat auquel est confié le mandat d'assistance.
 
 3
 
 161.3
-CHAPITRE 3
-Avocat d'office
-Nomination
-
-Art. 14 1L'avocat d'office est choisi parmi les avocats autorisés à plaider
-dans le canton.
-2
-
-Il est nommé par l'autorité compétente sur proposition du bénéficiaire de
-l'assistance.
-3
-
-A défaut de proposition du bénéficiaire, l'autorité compétente choisit ellemême l'avocat qu'elle commet d'office.
 Obligation
 d'accepter le
 mandat
 
-Art. 15 L'avocat établi dans le canton pour y exercer professionnellement
-le barreau, à titre indépendant ou comme collaborateur d'un avocat
-indépendant, a le devoir d'accepter le mandat d'avocat d'office, à moins
-qu'il ne puisse invoquer de justes motifs de refus.
+Art. 23 L'avocat inscrit au rôle officiel du barreau neuchâtelois est tenu
+d'accepter le mandat d'assistance, à moins qu'il ne puisse invoquer de justes
+motifs de refus.
 
 Devoirs
 
-Art. 16 L'avocat d'office est soumis aux dispositions légales sur
-l'exercice de la profession d'avocat.
-
-1
-
+Art. 24 1L'avocat ne peut demander au bénéficiaire de l'assistance, ni
+accepter de lui une prestation quelconque en sus de sa rémunération légale.
 2
 
-Il ne peut demander au bénéficiaire de l'assistance, ni accepter de lui une
-prestation quelconque en sus de sa rémunération légale.
+Il limite son activité à ce qui est nécessaire à la défense des intérêts qui lui
+sont confiés, en tenant compte de la nature, de l'importance et de la difficulté
+de la cause ainsi que de la responsabilité qu'il est appelé à assumer.
+Responsabilité
+civile
+1. Principe
+
+Art. 25 1L'avocat est civilement responsable de tout dommage qu'il cause
+dans l'exercice du mandat d'assistance, intentionnellement ou par négligence.
+2
+
+La responsabilité civile de l'avocat est soumise aux dispositions du code des
+obligations.
 3
 
-Son activité doit se limiter à ce qui est nécessaire à la défense des
-intérêts qui lui sont confiés.
-4
+Les tribunaux civils sont compétents.
 
-Sa responsabilité est soumise aux règles ordinaires du mandat.
+2. Exclusion
 
-Rémunération
-a) principe
-
-1
-
-Art. 17 L'avocat a droit à une indemnité fixée selon le tarif horaire arrêté
-par le Conseil d'Etat, ainsi qu'au remboursement de ses débours.
-2
-
-La rémunération de l'avocat d'office tient compte de la nature, de
-l'importance et de la difficulté de la cause, ainsi que du temps que l'avocat
-y a consacré et de la responsabilité qu'il a assumée.
-b) autorité
-compétente
-
-1
-
-Art. 18 La rémunération de l'avocat d'office est fixée par l'autorité qui
-statue sur la cause.
-2
-
-Si cette autorité est formée d'un collège, la décision est du ressort de son
-président ou du membre qu'il désigne à cet effet.
-c) mémoire
-d'activité
-
-4
-
-Art. 19 1L'avocat d'office remet à l'autorité compétente un mémoire
-d'activité contenant la liste des opérations donnant lieu à rémunération,
-
-161.3
-avec l'indication du temps qui leur a été consacré, ainsi que les débours
-dont le remboursement est réclamé.
-2
-
-Ce mémoire doit être remis au plus tard dans les dix jours qui suivent le
-prononcé du jugement ou de la décision qui met fin à l'instance.
-3
-
-A défaut, l'autorité statue au vu du dossier.
-
-d) acomptes
-
-Art. 20 L'avocat d'office peut demander le versement d'acomptes en
-cours d'instance lorsque son mandat implique un engagement important et
-de longue durée.
+Art. 26 L'Etat ne répond pas des conséquences civiles des fautes commises
+par l'avocat.
 
 CHAPITRE 4
 Frais et dépens
 Fixation
 
-1
-
-Art. 21 L'autorité qui statue sur la cause fixe les frais et les dépens et les
-répartit conformément au droit de procédure applicable en la matière. Elle
-n'est pas liée par les accords particuliers des parties.
+Art. 27 1L'autorité judiciaire ou administrative qui statue sur la cause fixe les
+frais et les dépens et les répartit conformément au droit de procédure
+applicable en la matière.
 2
 
-Elle communique au département un extrait du dispositif de son jugement
-ou de sa décision.
+L'autorité judiciaire ou administrative communique au département le dispositif
+de son jugement ou de sa décision.
 Sort pour le
-Art. 22 Le bénéficiaire de l'assistance s'acquitte lui-même des frais et
+Art. 28 Le bénéficiaire de l'assistance condamné à rembourser à l'adverse
 bénéficiaire
-a) perte du procès dépens qu'il est condamné à payer à la partie adverse.
-b) gain du procès
+partie les frais avancés par elle et à lui verser des dépens s'en acquitte lui1. Perte du procès
 
-Art. 23 1Lorsqu'elle est condamnée à supporter les frais, la partie adverse
+même.
+
+2. Gain du procès
+
+Art. 29 1Lorsqu'elle est condamnée à supporter les frais, la partie adverse
 paie à l'Etat les frais que ce dernier a avancés pour le bénéficiaire.
 2
 
-Lorsque des dépens ont été alloués au bénéficiaire de l'assistance, la
-partie qui les doit s'en acquitte en main de l'Etat jusqu'à concurrence de la
-rémunération accordée à l'avocat d'office. Le surplus est dû à l'avocat
-personnellement.
+Lorsque des dépens ont été alloués au bénéficiaire de l'assistance, la partie
+qui les doit s'en acquitte en main de l'Etat jusqu'à concurrence de la
+rémunération accordée à l'avocat chargé du mandat d'assistance. Le surplus
+est dû à l'avocat personnellement.
 3
 
-Si la partie adverse est elle-même au bénéfice de l'assistance judiciaire ou
-administrative, l'Etat ne peut la rechercher qu'aux conditions et selon les
-modalités prévues aux articles 25 à 27 de la présente loi.
+Le bénéficiaire reste débiteur envers l'Etat des sommes que ce dernier ne
+peut recouvrer auprès de la partie condamnée à supporter les frais et à verser
+des dépens. Son paiement le subroge aux droits de l'Etat.
 Titre exécutoire
 
-Art. 24 L'extrait du jugement ou de la décision, dûment attesté, vaut titre
-exécutoire en faveur de l'Etat, au sens de l'article 80 de la loi fédérale sur
-la poursuite pour dettes et la faillite (LP), du 11 avril 18892).
+Art. 30 Le dispositif du jugement ou de la décision, dûment attesté, vaut titre
+exécutoire en faveur de l'Etat, au sens de l'article 80 de la loi fédérale sur la
+poursuite pour dettes et la faillite (LP), du 11 avril 18892).
+
 2)
 
+4
+
 RS 281.1
+
+161.3
+CHAPITRE 5
+Rémunération de l'avocat
+Principe
+
+Art. 31
+d'Etat.
+
+1
+
+L'avocat a droit à une rémunération selon le tarif arrêté par le Conseil
+
+2
+
+Il a droit au remboursement de ses débours.
+
+Procédure
+1. Informations
+complémentaires
+
+Art. 32 1A la fin de l'instance, l'autorité saisie requiert de l'avocat tous
+renseignements complémentaires utiles à la fixation de sa rémunération,
+portant notamment sur les opérations donnant lieu à rémunération, avec
+l'indication du temps qui leur a été consacré, ainsi que sur les débours dont le
+remboursement est réclamé.
+2
+
+Elle l'informe qu'à défaut, elle statuera au vu du dossier de la cause.
+
+2. Observations
+
+Art. 33 L'autorité saisie donne connaissance au bénéficiaire et au
+département des éléments permettant de fixer la rémunération de l'avocat, en
+leur impartissant un délai pour faire part de leurs éventuelles observations.
+
+3. Décision
+
+Art. 34 1L'autorité saisie fixe la rémunération de l'avocat dans une décision
+sommairement motivée.
+2
+
+Si l'autorité est formée d'un collège, la décision est prise par son président, ou
+par le membre qu'il désigne à cet effet.
+3
+
+La décision est notifiée à l'avocat et au bénéficiaire, ainsi qu'au département.
+
+4. Frais de la
+procédure
+
+Art. 35
+
+1
+
+La procédure de fixation de la rémunération de l'avocat est gratuite.
+
+2
+
+En cas de recours manifestement infondé, procédurier ou à tout autre égard
+abusif contre la décision fixant la rémunération de l'avocat, l'autorité de recours
+peut toutefois mettre les frais de la procédure à la charge du recourant.
+3
+
+Il n'y a pas lieu à octroi de l'assistance pour la procédure de fixation de la
+rémunération de l'avocat.
+5. Acomptes
+
+Art. 36 L'avocat peut demander le versement d'acomptes en cours d'instance
+lorsque le mandat implique un engagement important et de longue durée.
+
+CHAPITRE 6
+Remboursement des prestations de l'Etat
+Remboursement
+anticipé
+
+Art. 37 Dès l'octroi de l'assistance, le département peut convenir avec le
+bénéficiaire du versement d'acomptes à valoir sur les prestations de l'Etat.
+
+Convention
+
+Art. 38 1A l'issue de la procédure, le département convient avec le
+bénéficiaire de l'assistance des modalités de paiement des frais mis à sa
+charge et du remboursement des prestations accordées par l'Etat au titre de
+l'assistance.
+2
+
+Le département tient compte notamment des charges prises en considération
+pour l'octroi de l'assistance ainsi que de la situation personnelle et familiale du
+bénéficiaire.
 
 5
 
 161.3
-
-CHAPITRE 5
-Remboursement des prestations de l'Etat
-Principes
-
-Art. 25 1L'Etat réclame le remboursement de ses prestations si le
-bénéficiaire de l'assistance revient à meilleure fortune.
-2
-
-Lorsque l'assistance a été accordée ou maintenue à tort, il réclame
-immédiatement le remboursement des prestations versées indûment.
 3
 
-En matière pénale, l'Etat peut renoncer au remboursement, ou en
-modaliser les conditions, s'il apparaît que la réinsertion sociale de
-l'intéressé en serait compromise.
-Contestation
+Lorsque l'assistance a été accordée ou maintenue à tort, le département
+réclame immédiatement le remboursement des prestations versées indûment.
+Exécution forcée
 
-Art. 26 Si le bénéficiaire de l'assistance conteste son obligation, l'Etat
-porte le litige devant le Tribunal administratif par la voie de l'action de droit
-administratif.
+Art. 39 1A défaut d'entente avec le bénéficiaire ou lorsque celui-ci ne se tient
+pas à l'arrangement convenu, le département recouvre les prestations de l'Etat
+par voie d'exécution forcée.
+2
 
-Péremption
+Le dispositif du jugement ou de la décision fixant les frais avancés par l'Etat,
+de même que la décision fixant la rémunération de l'avocat, dûment attestés,
+valent titre exécutoire en faveur de l'Etat, au sens de l'article 80 de la loi
+fédérale sur la poursuite pour dettes et la faillite (LP), du 11 avril 1889.
+Prescription
 
-Art. 27 L'action de l'Etat se périme par dix ans dès l'entrée en force du
-jugement ou de la décision qui a mis fin à la cause.
+Art. 40 Les créances de l'Etat résultant de l'assistance se prescrivent par dix
+ans dès l'entrée en force du jugement ou de la décision qui a mis fin à la
+cause.
 
-CHAPITRE 6
+CHAPITRE 7
 Procédure et voies de droit
 Procédure
 
-Art. 28 Sous réserve des dispositions particulières de la présente loi, la
-procédure est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19793).
+Art. 41 Sous réserve des dispositions particulières de la présente loi, la
+procédure est régie par la loi sur la procédure et la juridiction administratives
+(LPJA), du 27 juin 19793).
 
 Recours
+1. En matière
+d'octroi de
+l'assistance et de
+rémunération de
+l'avocat
 
-Art. 29 Toute décision relative à l'assistance judiciaire et administrative,
-à l'exception des décisions prises par le Tribunal cantonal, par l'une de ses
-sections ou par la Cour d'assises, peut faire l'objet d'un recours au Tribunal
-administratif.
+Art. 42 1Les décisions en matière d'octroi de l'assistance, y compris la
+désignation d'un avocat chargé du mandat d'assistance, et de rémunération de
+l'avocat, sont susceptibles de recours au Tribunal administratif.
 
-1
+2. En matière de
+remboursement
+des prestations de
+l'Etat
+
+Art. 43 Les décisions du département sont susceptibles de recours au
+Tribunal administratif.
 
 2
 
-Toutefois, les décisions prises par le Conseil d'Etat, en première instance
-ou sur recours, ne peuvent être portées devant le Tribunal administratif
-que si ce dernier peut également connaître du litige sur le fond.
-Dispositions
-particulières
+Le département a qualité pour recourir.
 
-Art. 30 1Le département désigné par le Conseil d'Etat a qualité pour
-recourir (art. 32, lettre b, LPJA).
+CHAPITRE 8
+Causes instruites devant d'autres autorités
+Effets de
+l'assistance
+
+Art. 44 1Lorsque l'assistance est accordée pour une cause instruite par une
+autorité autre qu'une autorité judiciaire ou administrative cantonale, la
+désignation de l'avocat chargé du mandat d'assistance est de la compétence
+de l'autorité saisie de la cause. La rémunération de l'avocat est prise en charge
+par la collectivité dont relève l'autorité saisie de la cause.
+2
+
+Les dispositions de la présente loi s'appliquent par analogie à la collectivité
+concernée.
+
+CHAPITRE 9
+Disposition pénale
+Obtention illicite de Art. 45
+l'assistance
+
+1
+
+Celui qui, intentionnellement, aura fait, oralement ou par écrit, une
+déclaration inexacte ou incomplète en vue d'obtenir ou de maintenir
+
 3)
 
 6
@@ -393,275 +532,114 @@ recourir (art. 32, lettre b, LPJA).
 RSN 152.130
 
 161.3
-
+l'assistance, ou de faire obtenir ou maintenir à un tiers l'assistance, sera puni
+de l'amende.
 2
 
-Les décisions concernant le droit à l'assistance judiciaire ou administrative
-constituent des décisions incidentes susceptibles de recours (art. 27, al. 2,
-lettre h, LPJA).
-Responsabilité de
-l'Etat
+Le bénéficiaire qui, intentionnellement, aura omis de communiquer une
+modification des faits sur lesquels repose la décision d'octroi de l'assistance,
+ou la survenance de tout autre fait relatif aux conditions d'octroi de
+l'assistance, sera puni de l'amende.
 
-Art. 31 1L'Etat assume une responsabilité concurrente pour les actes
-illicites commis par l'avocat d'office dans l'exercice de ses fonctions.
-2
-
-Il a un droit de recours contre l'avocat.
-
-3
-
-Les dispositions du droit des obligations relatives à la responsabilité pour
-actes illicites sont applicables à titre de droit cantonal supplétif.
-4
-
-Les tribunaux civils sont compétents.
-
-CHAPITRE 7
-Causes instruites devant d'autres autorités
-Effets de
-l'assistance
-
-1
-
-Art. 32 Lorsque l'assistance est accordée pour une cause ne relevant
-pas de l'exécution du droit fédéral ou cantonal, instruite par une autorité
-autre qu'une autorité judiciaire ou administrative cantonale, la rémunération
-de l'avocat d'office est prise en charge par la collectivité dont relève
-l'autorité saisie de la cause.
-2
-
-Les articles 23, 24, 25 à 27, 28 à 31 de la présente loi s'appliquent par
-analogie à la collectivité concernée.
-
-CHAPITRE 8
-Dispositions pénales, transitoires et finales
-Obtention illicite
-de l'assistance
-
-Art. 33 Celui qui aura fait sciemment, oralement ou par écrit, une
-déclaration inexacte ou incomplète en vue d'obtenir ou de faire obtenir à
-un tiers l'assistance judiciaire ou administrative, sera puni des arrêts ou de
-l'amende.
-
+CHAPITRE 10
+Dispositions transitoires et finales
 Dispositions
 transitoires
 
-Art. 34 La présente loi s'applique, dès son entrée en vigueur, aux
-requêtes d'assistance pendantes à cette date, ainsi qu'aux effets des
-décisions antérieures accordant l'assistance judiciaire ou administrative.
-
-1
-
+Art. 46 1La présente loi s'applique dès son entrée en vigueur aux requêtes
+d'assistance pendantes à cette date, ainsi qu'aux effets des décisions
+antérieures accordant l'assistance, sous réserve des alinéas 2 et 3.
 2
 
-La désignation d'un avocat d'office ne peut toutefois être remise en
-question.
+L'article 21 s'applique aux seules procédures de recours introduites après
+l'entrée en vigueur de la présente loi.
+3
 
-7
+La désignation d'un avocat chargé du mandat d'assistance ne peut toutefois
+être remise en question.
+Abrogation et
+modification du
+droit en vigueur
 
-161.3
-
-Modification du
-droit antérieur
-a) loi sur la
-procédure et la
-juridiction
-administratives
-
-Art. 35 Les articles 27, alinéa 2, lettre h, et 47, alinéa 5, de la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 19794), sont
-modifiés comme suit:
-Art. 27
-
-2
-
-...
-
-h)5)
-Art. 476)
-b) code de
-Art. 36
-procédure civile
-7)
-
-L'article 139 du code de procédure civile (CPC), du 30 septembre
-1991 , est complété par l'alinéa 3 suivant:
-Art. 139
-
-c) code de
-procédure
-pénale
-neuchâtelois
-
-8)
-
-Art. 37 L'article 87, alinéa 3, du code de procédure pénale neuchâtelois
-9)
-(CPP), du 19 avril 1945 , est modifié comme suit:
-Art. 8710)
-
-Abrogation du
-droit antérieur
-
-Art. 38 Sont abrogés dès l'entrée en vigueur de la présente loi:
-a) la loi sur l'assistance judiciaire et administrative (LAJA), du 24 mars
-198011);
-b) l'article 56 du code pénal neuchâtelois, du 20 novembre 194012).
+Art. 47 L'abrogation et la modification du droit en vigueur sont réglées dans
+l'annexe.
 
 Référendum
 
-Art. 39 La présente loi est soumise au référendum facultatif.
+Art. 48 La présente loi est soumise au référendum facultatif.
 
-4)
-
-152.130
-Texte inséré dans ladite L
-6)
-Texte inséré dans ladite L
-7)
-RSN 251.1
-8)
-Texte inséré dans ledit code
-9)
-RSN 322.0
-10)
-Texte inséré dans ledit code
-11)
-RLN VII 581
-12)
-RSN 312.0
-5)
-
-8
-
-161.3
 Promulgation
 
-Art. 40 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
+Art. 49 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
 l'exécution de la présente loi.
 2
 
 Il fixe la date de son entrée en vigueur.
 
-Loi promulguée par le Conseil d'Etat le 8 décembre 1999.
-L'entrée en vigueur est fixée avec effet au 1er janvier 2000.
+Loi promulguée par le Conseil d’Etat le 23 août 2006.
+L’entrée en vigueur est fixée avec effet au 1er janvier 2007.
 
-9
-
-161.3
-LOI SUR L'ASSISTANCE JUDICIAIRE ET ADMINISTRATIVE (LAJA)
-TABLE DES MATIERES
-Articles
-
-CHAPITRE 1
-
-Dispositions générales
-But et champ d'application .........................................................
-1
-Droit à l'assistance ................................................................
-2
-Effets de l'assistance ................................................................
-3
-Nécessité d'un avocat d'office ................................
-4
-Devoir d'information ................................................................
-5
-
-CHAPITRE 2
-
-Procédure d'octroi
-Moment de la requête ................................................................
-6
-Autorité compétente ................................................................
 7
-Forme de la requête ................................................................
-8
-Instruction ................................................................
-9
-Information subséquente ...........................................................
-10
-Gratuité ................................................................
-11
-Durée de l'assistance ................................................................
-12
-Retrait de l'assistance ................................................................
-13
-
-CHAPITRE 3
-
-Avocat d'office
-Nomination ................................................................ 14
-Obligation d'accepter le mandat ................................ 15
-Devoirs ................................................................
-16
-Rémunération
-a) principe ................................................................ 17
-b) autorité compétente .....................................
-18
-c) mémoire d'activité ................................................................
-19
-d) acomptes ................................................................ 20
-
-CHAPITRE 4
-
-Frais et dépens
-Fixation ................................................................
-21
-Sort pour le bénéficiaire
-a) perte du procès ................................................................
-22
-b) gain du procès ................................................................
-23
-Titre exécutoire ................................................................
-24
-
-CHAPITRE 5
-
-Remboursement des prestations de l'Etat
-Principes ................................................................
-
-10
-
-25
 
 161.3
-Contestation ................................................................ 26
-Péremption ................................................................ 27
+ANNEXE
+Article 47
 
-CHAPITRE 6
+Abrogation et modification du droit en vigueur
+I
+La loi sur l'assistance judiciaire et administrative (LAJA), du 2 février 19994),
+est abrogée.
+II
+Les actes législatifs ci-après sont modifiés comme suit:
 
-Procédure et voies de droit
-Procédure ................................................................ 28
-Recours ................................................................
-29
-Dispositions particulières ...........................................................
-30
-Responsabilité de l'Etat .............................................................
-31
+Loi d'introduction de la loi fédérale sur le séjour et l'établissement
+des étrangers (LILSEE), du 12 novembre 19965)
+Art. 226)
 
-CHAPITRE 7
+Loi sur la procédure et la juridiction administratives (LPJA), du 27
+juin 19797)
+Art. 13, al. 48)
+Art. 27, al. 2, lettre h9)
+Art. 4610)
 
-Causes instruites devant d'autres autorités
-Effets de l'assistance ................................................................
-32
+Code de procédure pénale neuchâtelois (CPPN), du 19 avril 194511)
+Art. 7d, al. 112)
+Art. 53, al. 2, 3 (nouveau)13)
+Art. 54, al. 3 et 414)
+Art. 5815)
 
-CHAPITRE 8
+Loi d'introduction de la loi fédérale sur l'aide aux victimes
+d'infractions (LILAVI), du 23 juin 199716)
+Art. 517)
 
-Dispositions pénales, transitoires et finales
-Obtention illicite de l'assistance ................................ 33
-Dispositions transitoires .............................................................
-34
-Modification du droit antérieur
-a) loi sur la procédure et la juridiction
-administratives ................................................................
-35
-b) code de procédure civile ................................
-36
-c) code de procédure pénale neuchâtelois ...............................
-37
-Abrogation du droit antérieur ................................
-38
-Référendum ................................................................ 39
-Promulgation ................................................................40
+4)
 
-11
+FO 1999 N° 12
+RSN 132.02
+6)
+Texte inséré dans ladite L
+7)
+RSN 152.130
+8)
+Texte inséré dans ladite L
+9)
+Texte inséré dans ladite L
+10)
+Texte inséré dans ladite L
+11)
+RSN 322.0
+12)
+Texte inséré dans ledit code
+13)
+Texte inséré dans ledit code
+14)
+Texte inséré dans ledit code
+15)
+Texte inséré dans ledit code
+16)
+RSN 322.04
+17)
+Texte inséré dans ladite L
+5)
+
+8
