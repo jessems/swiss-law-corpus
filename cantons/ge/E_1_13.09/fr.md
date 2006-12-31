@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "E 1 13.09"
 title: "Règlement fixant le tarif des émoluments en matière de changement de nom"
 lang: "fr"
-version: "2001-09-27"
-source: "https://www.lexfind.ch/tolv/173723/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/173728/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31270"
 format: "pdf"
 ---
 
 Règlement fixant le tarif des émoluments en
 matière de changement de nom
+(REmNom)
 
 E 1 13.09
 
@@ -22,38 +23,26 @@ Le CONSEIL D'ETAT de la République et canton de Genève,
 vu l'article 10 de la loi sur l'état civil, du 19 décembre 1953,
 arrête :
 Art. 1 Disposition générale
-Le département des institutions perçoit des taxes et émoluments conformément aux articles 1 à 6 du règlement sur les émoluments de l'administration cantonale, du 15 septembre
+Le département des institutions (2) perçoit des taxes et émoluments conformément aux articles 1 à 6 du règlement sur les émoluments de l'administration cantonale, du 15 septembre
 1975, et au tarif prévu à l'article 2.
-Art. 2 Changement de nom
+Art. 2 (3) Changement de nom
 Changement de nom en application de l'article 30, alinéa 1, du code civil :
-1°
+a) changement de prénom
 
-francisation du prénom
+300 F
 
-gratuit
+b) changement de nom d'un enfant
 
-2°
+350 F
 
-changement de prénom
-
-200 F
-
-3°
-
-changement de nom d'un enfant
+c) option de nom conformément à la loi fédérale sur le droit international
+privé, du 18 décembre 1987
 
 250 F
 
-4°
+d) autres cas
 
-option de nom conformément à la loi fédérale sur le droit international privé, du 18 décembre 1987
-120 F
-
-5°
-
-autre cas
-
-500 F
+600 F
 
 Art. 3 Indigence
 Sur requête, les émoluments prévus à l'article 2 peuvent être remis, partiellement ou totalement, à une personne privée de ressources suffisantes.
@@ -82,8 +71,14 @@ Entrée en vigueur
 01.01.2000
 
 19.09.2001
+28.02.2006
+13.12.2006
 
 27.09.2001
+28.02.2006
+01.01.2007
 
-Modification :
+Modifications :
 1. a. : 2/2
+2. n.t. : rectification selon 7C/1, B 2 05 (1)
+3. n.t. : 2
