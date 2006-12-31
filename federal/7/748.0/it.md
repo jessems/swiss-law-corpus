@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1950/471_491_479"
 title: "Legge federale del 21 dicembre 1948 sulla navigazione aerea (LNA)"
 short: "LNA"
 lang: "it"
-version: "2006-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20060601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20060601-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla navigazione aerea
 748.0
 
 (LNA1)
-del 21 dicembre 1948 (Stato 23 maggio 2006)
+del 21 dicembre 1948 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 36 e 37ter della Costituzione federale2;3
@@ -144,11 +144,11 @@ Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 199
 Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° giu. 2006
 (RU 2006 1989 1990; FF 2005 3479).
 Nuova denominazione giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
-(RU 1994 3010 3024; FF 1992 I 540). Di detta modificazione è tenuto conto in tutto il
-presente testo.
+(RU 1994 3010 3024; FF 1992 I 540). Di detta modifica è tenuto conto in tutto il presente
+testo.
 Nuova denominazione giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
-(RU 1994 3010 3024; FF 1992 I 540). Di detta modificazione è tenuto conto in tutto il
-presente testo.
+(RU 1994 3010 3024; FF 1992 I 540). Di detta modifica è tenuto conto in tutto il presente
+testo.
 
 748.0
 
@@ -247,8 +247,8 @@ Art. 618
 
 1 Le decisioni fondate sulla presente legge e sulle sue disposizioni
 
-d’esecuzione possono essere impugnate dinanzi alla Commissione di
-ricorso del DATEC.19
+d’esecuzione possono essere impugnate mediante ricorso secondo le
+disposizioni generali sull’amministrazione della giustizia federale.19
 2 Contro le inchieste sugli infortuni aeronautici sono ammessi soltanto
 
 i ricorsi previsti dall’articolo 26a.
@@ -300,7 +300,6 @@ possono aver luogo sulle aree d’atterramento designate dal Dipartimento, d’i
 
 18
 19
-
 20
 21
 22
@@ -309,9 +308,8 @@ possono aver luogo sulle aree d’atterramento designate dal Dipartimento, d’i
 
 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
 (RU 1994 3010 3024; FF 1992 I 540).
-Nuovo testo gisuta il n. I 13 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
+Nuovo testo giusta il n. 82 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
 (RU 1994 3010 3024; FF 1992 I 540).
 RS 0.748.0
@@ -375,8 +373,8 @@ Stato ospitante o sorvolato.
 23
 24
 
-Nuova denominazioen giusta il DCF non pubblicato del 19 dic. 1997. Di detta
-modificazione è stato tenuto conto in tutto il presente testo.
+Nuova denominazioen giusta il DCF non pubblicato del 19 dic. 1997. Di detta modifica è
+stato tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I della LF del 14 giu. 1963, in vigore dal 1° mag. 1964
 (RU 1964 317 320).
 
@@ -602,8 +600,8 @@ salvataggio
 
 L’Ufficio federale può emanare disposizioni sull’organizzazione del
 servizio di salvataggio negli infortuni aerei.
-Art. 2338
 
+Art. 2338
 2. Provvedimenti 1 Gli infortuni aeronautici devono essere comunicati, coi mezzi più
 d’urgenza
 
@@ -650,7 +648,6 @@ gato al Dipartimento.
 
 autorità giudiziarie e amministrative competenti in altre procedure e
 allestisce il suo rapporto.
-
 37
 38
 39
@@ -1418,7 +1415,9 @@ possesso anticipata. Si presume che, senza l’immissione in possesso
 anticipata, l’espropriante subirebbe un significativo pregiudizio. Per il
 rimanente si applica l’articolo 76 LEspr.
 Art. 37l82
-7. Ricomposizione particellare. Competenza
+7. Ricomposizione
+particellare.
+Competenza
 
 1 Se consente di assicurare i diritti reali necessari a un progetto per
 
@@ -1470,7 +1469,8 @@ possono essere presi altri provvedimenti di diritto cantonale.
 
 3 Il terreno ceduto all’impresa richiedente per i suoi bisogni mediante
 
-riduzioni di superficie è bonificato all’impresa di ricomposizione particellare, al valore venale.
+riduzioni di superficie è bonificato all’impresa di ricomposizione
+particellare, al valore venale.
 4 Se il diritto cantonale non prevede una procedura particolare, si
 applica la procedura di rilottizzazione delle aree edificabili rispettivamente di raggruppamento dei fondi e delle foreste; la zona di rilottizzazione e il perimetro possono essere limitati al conseguimento dello
 scopo della ricomposizione particellare per la costruzione aeroportuale.
@@ -1617,8 +1617,7 @@ ricorso.
 3 I principi dell’indebito arricchimento s’applicano per analogia ai casi
 
 in cui è stata versata un’indennità. In caso di cambiamento di proprietario, il nuovo proprietario è tenuto alla restituzione. In caso di
-lite, decide la Commissione di stima. È fatto salvo il ricorso di diritto
-amministrativo.
+lite, decide la Commissione di stima. ...90
 
 87
 
@@ -1626,6 +1625,8 @@ amministrativo.
 
 89
 
+90
+
 Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
 delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071 3124; FF 1998 2029).
@@ -1635,6 +1636,8 @@ delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
 delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071 3124; FF 1998 2029).
+Per. abrogato dal n. 82 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, con effetto dal 1° gen. 2007 (RS 173.32).
 
 23
 
@@ -1642,15 +1645,15 @@ delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 
 Navigazione aerea
 
-Art. 37t90
+Art. 37t91
 C. Atti
 preparatori
 
-All’interno degli allineamenti e delle zone riservate già stabiliti o previsti possono essere effettuati atti preparatori. L’articolo 15 LEspr91 si
+All’interno degli allineamenti e delle zone riservate già stabiliti o previsti possono essere effettuati atti preparatori. L’articolo 15 LEspr92 si
 applica per analogia.
 
 10. Diritto
-d’uso92
+d’uso93
 
 1 In quanto gli interessi militari lo consentano, gli aerodromi e gli
 
@@ -1663,9 +1666,9 @@ civile.
 3 Rimangono riservati speciali accordi regolanti i diritti d’uso di cui ai
 
 capoversi 1 e 2.
-Art. 3993
+Art. 3994
 11. Tasse
-d’aerodromo94
+d’aerodromo95
 
 1 L’Ufficio federale sorveglia le tasse degli aerodromi pubblici, nella
 
@@ -1673,7 +1676,7 @@ misura in cui sono riscosse per l’uso degli impianti nel traffico aereo.
 2 Per la fissazione delle tasse, l’esercente dell’aerodromo tiene pari-
 
 menti conto delle emissioni foniche e di sostanze nocive degli aeromobili.
-Art. 4095
+Art. 4096
 II. Servizio della
 sicurezza aerea
 1. In generale
@@ -1685,13 +1688,13 @@ servizio militare della sicurezza aerea a una società anonima ad economia mista
 del Consiglio federale. Il servizio civile e il servizio militare della
 sicurezza aerea vanno coordinati in funzione dei bisogni. La Confede-
 
-90
-
 91
+
 92
 93
 94
 95
+96
 
 24
 
@@ -1711,24 +1714,24 @@ Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 199
 Legge federale
 
 razione è responsabile per quanto attiene all’esercizio della sovranità
-dello Stato.96
+dello Stato.97
 2bis La Confederazione assicura un’adeguata dotazione di capitale
 della società. La società, se realizza un utile, può utilizzarlo per la
 costituzione di riserve; le riserve servono al finanziamento degli
-investimenti e alla copertura di eventuali perdite.97
+investimenti e alla copertura di eventuali perdite.98
 2ter La Confederazione può finanziare inizialmente, in tutto o in parte,
 
 gli impegni supplementari della società nei confronti dei suoi istituti di
-previdenza risultanti da un rendiconto conforme a standard internazionalmente riconosciuti.98
+previdenza risultanti da un rendiconto conforme a standard internazionalmente riconosciuti.99
 2quater La Confederazione finanzia totalmente o parzialmente, a favore
 degli istituti di previdenza della società, il capitale di copertura supplementare messo a disposizione secondo il diritto anteriore per i
 controllori militari del traffico aereo in occasione del pensionamento
-anticipato.99
+anticipato.100
 2quinquies Il
 
 Consiglio federale stabilisce le modalità d’attuazione,
 nonché il momento e l’entità del finanziamento della società e dei
-pagamenti ai suoi istituti di previdenza.100
+pagamenti ai suoi istituti di previdenza.101
 3 La società è esentata da qualsiasi imposta della Confederazione, dei
 
 Cantoni e dei Comuni.
@@ -1737,17 +1740,14 @@ Cantoni e dei Comuni.
 dromi con l’autorizzazione dell’Ufficio federale; se la sicurezza aerea
 lo esige, l’Ufficio federale può altresì imporre l’istituzione di un
 simile servizio.
-5 ...101
+5 ...102
 6 L’attività dei servizi di sicurezza aerea non è limitata alle frontiere
 
 nazionali.
 
-96
+97
 
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° ago. 2003
-(RU 2003 2179, 2180; FF 2002 3947).
-97
-Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° ago. 2003
 (RU 2003 2179, 2180; FF 2002 3947).
 98
 Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° ago. 2003
@@ -1757,7 +1757,9 @@ Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° ago. 2003
 (RU 2003 2179, 2180; FF 2002 3947).
 100 Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° ago. 2003
 (RU 2003 2179, 2180; FF 2002 3947).
-101 Abrogato dal n. I della LF del 21 mar. 2003 (RU 2003 2179; FF 2002 3947).
+101 Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° ago. 2003
+(RU 2003 2179, 2180; FF 2002 3947).
+102 Abrogato dal n. I della LF del 21 mar. 2003 (RU 2003 2179; FF 2002 3947).
 
 25
 
@@ -1765,7 +1767,7 @@ Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° ago. 2003
 
 Navigazione aerea
 
-Art. 40a102
+Art. 40a103
 2. Impianti
 
 1 Per la costruzione e le modifiche importanti di un impianto di sicurez-
@@ -1775,12 +1777,12 @@ za aerea occorre l’approvazione dei piani da parte dell’Ufficio federale.
 3 All’impresa che chiede l’approvazione dei piani per provvedimenti
 
 di sicurezza aerea spetta il diritto d’espropriazione.
-Art. 40b103
+Art. 40b104
 3. Uso della
 proprietà di terzi
 
 La Confederazione e la società hanno il diritto di usare proprietà pubbliche o private per gli impianti di sicurezza aerea.
-Art. 41104
+Art. 41105
 
 III. Ostacoli
 alla navigazione
@@ -1793,13 +1795,13 @@ o per adeguarli ai bisogni della sicurezza della navigazione aerea.
 2 Per la soppressione totale o parziale di ostacoli alla navigazione
 
 aerea è applicabile la legislazione federale sull’espropriazione.
-Art. 42105
+Art. 42106
 IV. Limitazioni
 della proprietà
 fondiaria
 a. In generale
 
-102
+103
 
 1 Il Consiglio federale può prescrivere mediante ordinanza che:
 
@@ -1821,11 +1823,11 @@ Introdotto dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Nuo
 giusta il n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
 procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124;
 FF 1998 2029).
-103 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
+104 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
 (RU 1994 3010 3024; FF 1992 I 540).
-104 Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
-(RU 1973 1738 1750; FF 1971 I 197).
 105 Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
+(RU 1973 1738 1750; FF 1971 I 197).
+106 Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
 (RU 1973 1738 1750; FF 1971 I 197).
 
 26
@@ -1837,20 +1839,20 @@ Legge federale
 2 Il Consiglio federale può prescrivere tali zone di sicurezza e di rumo-
 
 re su territorio svizzero anche per aerodromi pubblici, impianti del
-servizio di sicurezza o vie aeree situati all’estero.106
+servizio di sicurezza o vie aeree situati all’estero.107
 3 L’estensione territoriale e la natura delle restrizioni della proprietà in
 
 favore di un aerodromo pubblico situato su territorio svizzero devono
 essere stabilite in piani di zona da parte dell’esercente dell’aerodromo;
-devono essere uditi i Governi dei Cantoni interessati, l’Ufficio federale e l’Ufficio federale dell’ambiente, delle foreste e del paesaggio107.108
+devono essere uditi i Governi dei Cantoni interessati, l’Ufficio federale e l’Ufficio federale dell’ambiente108.109
 4 Per gli aerodromi pubblici situati all’estero l’Ufficio federale suben-
 
 tra al posto dell’esercente dell’aerodromo, giusta il capoverso 3; esso
-agisce d’accordo con gli altri uffici federali interessati.109
+agisce d’accordo con gli altri uffici federali interessati.110
 5 Sono fatte salve le prescrizioni della legislazione sulla protezione
 
-dell’ambiente relative al rumore.110
-Art. 43111
+dell’ambiente relative al rumore.111
+Art. 43112
 b. Procedura
 
 1 I piani di zona sono depositati pubblicamente nei Comuni, con un
@@ -1860,7 +1862,7 @@ sono stabiliti in favore di un aerodromo situato su territorio svizzero e
 dall’Ufficio federale se sono stabiliti in favore di un aerodromo situato
 all’estero, di un impianto del servizio di sicurezza o di una via aerea.
 Senza l’autorizzazione del depositante, dal momento del deposito non
-può più essere presa, in merito al fondo sottoposto a restrizione, nessuna decisione contraria al piano di zona.112
+può più essere presa, in merito al fondo sottoposto a restrizione, nessuna decisione contraria al piano di zona.113
 2 Se è fatta opposizione e risulta impossibile un’intesa, l’autorità can-
 
 tonale competente trasmette l’opposizione all’Ufficio federale.
@@ -1871,17 +1873,18 @@ zona sottopostigli dagli esercenti d’aerodromo o dall’Ufficio federale.
 
 nel Foglio ufficiale cantonale.
 
-106
 107
 108
 109
 110
 111
 112
+113
 
 Nuovo testo giusta il n. I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978
 (RU 1977 2110 2115; FF 1976 III 1235).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 Nuovo testo giusta il n. I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978
 (RU 1977 2110 2115; FF 1976 III 1235).
 Introdotto dal n. I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978
@@ -1899,7 +1902,7 @@ Nuovo testo giusta il n. I della LF del 24 giu. 1977, in vigore dal 1° gen. 197
 
 Navigazione aerea
 
-Art. 44113
+Art. 44114
 c. Indennizzo
 
 1 La restrizione della proprietà fondiaria mediante un piano di zona dà
@@ -1918,17 +1921,17 @@ presso l’esercente dell’aerodromo, se il piano di zona è stabilito in favor
 
 b.
 
-presso l’Ufficio federale, se il piano di zona è stabilito in favore di un aerodromo situato all’estero, d’un impianto del servizio di sicurezza o di una via aerea.114
+presso l’Ufficio federale, se il piano di zona è stabilito in favore di un aerodromo situato all’estero, d’un impianto del servizio di sicurezza o di una via aerea.115
 
 4 Se è contestata l’esistenza o l’entità della pretesa s’applica, per ana-
 
 logia, la procedura di stima prevista nella legislazione federale
 sull’espropriazione.
-Art. 44a115
+Art. 44a116
 
 d. ...
 
-Art. 44b116
+Art. 44b117
 e. Aerodromi
 privati
 
@@ -1942,18 +1945,18 @@ forme del diritto privato.
 
 scrizioni pertinenti, l’autorizzazione di esercitare l’aerodromo è negata
 o revocata.
-Art. 45117
+Art. 45118
 V. Ripartizione
 delle spese
 1. Esercente
 dell’aerodromo
 
-113
-
 114
+
 115
 116
 117
+118
 
 28
 
@@ -1986,9 +1989,9 @@ situato su territorio svizzero;
 b.
 
 le indennità dovute conformemente all’articolo 44 capoverso
-1, se l’aerodromo è situato su territorio svizzero.118
+1, se l’aerodromo è situato su territorio svizzero.119
 
-3 ...119
+3 ...120
 
 Art. 46
 2. Imprese di
@@ -2001,7 +2004,7 @@ delle imprese di trasporti aerei interessate.
 
 1I
 
-Art. 47120
+Art. 47121
 terzi che costruiscono successivamente nuovi impianti devono
 assumersi tutte le spese d’adattamento alle esigenze della sicurezza
 della navigazione aerea.
@@ -2009,7 +2012,7 @@ della navigazione aerea.
 2 La Confederazione può versare un’indennità speciale, se l’adatta-
 
 mento di un nuovo impianto indispensabile provoca spese eccessivamente elevate.
-Art. 48121
+Art. 48122
 4. Confederazione
 
 1 Fatti salvi gli articoli 45–47, la Confederazione assume le spese:
@@ -2033,15 +2036,15 @@ impianto di sicurezza aerea.
 
 spese di sicurezza aerea.
 
-118
+119
 
 Nuovo testo giusta il n. I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978
 (RU 1977 2110 2115; FF 1976 III 1235).
-119 Abrogato dal n. I 62 della LF del 14 dic. 1984 sui provvedimenti di risparmio 1984
+120 Abrogato dal n. I 62 della LF del 14 dic. 1984 sui provvedimenti di risparmio 1984
 (RU 1985 660; FF 1984 I 1013).
-120 Nuovo testo giusta il n. I 62 della LF del 14 dic. 1984 sui provvedimenti di risparmio
+121 Nuovo testo giusta il n. I 62 della LF del 14 dic. 1984 sui provvedimenti di risparmio
 1984, in vigore dal 1° gen. 1986 (RU 1985 660; FF 1984 I 1013).
-121 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
+122 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
 (RU 1994 3010 3024; FF 1992 I 540).
 
 29
@@ -2057,13 +2060,13 @@ Confederazione costituisce un’unità e le tasse vanno riscosse in funzione dei
 
 tasse riscosse dalla società sottostanno all’approvazione del
 Dipartimento.
-Art. 49122
+Art. 49123
 
-Art. 50123
+Art. 50124
 
 Titolo secondo: Aeromobili e personale aeronautico
 Capo primo: Aeromobili
-Art. 51124
+Art. 51125
 I. Classificazione 1 Il Consiglio federale emana le disposizioni per la classificazione
 
 degli aeromobili in singole categorie.
@@ -2083,7 +2086,7 @@ particolari (art. 2 e 108).
 minate categorie di aeromobili senza occupanti in vista della riduzione
 degli effetti nocivi sull’ambiente e dei pericoli ai quali sono esposti
 persone e beni al suolo.
-Art. 52125
+Art. 52126
 II. Matricola
 degli aeromobili
 1. In generale
@@ -2093,8 +2096,8 @@ degli aeromobili
 
 se:
 
-122
 123
+124
 
 a.
 
@@ -2107,9 +2110,9 @@ adempie le condizioni d’ammissione agli esami prescritti;
 Abrogato dal n. I della LF del 17 dic. 1971 (RU 1973 1738; FF 1971 I 197).
 Abrogato dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
 delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029).
-124 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
+125 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
 (RU 1994 3010 3024; FF 1992 I 540).
-125 Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
+126 Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
 (RU 1973 1738 1750; FF 1971 I 197).
 
 30
@@ -2125,7 +2128,7 @@ fissati dal Consiglio federale. Per quanto concerne i cittadini
 di Stati esteri, il Consiglio federale può subordinare l’iscrizione alla condizione che questi Stati concedano reciprocità ai
 cittadini svizzeri, sempreché non vi si oppongano obblighi
 internazionali. A tal fine, può concludere accordi con gli Stati
-esteri.126
+esteri.127
 
 3 Oltre al proprietario può essere iscritto nella matricola anche l’eser-
 
@@ -2134,22 +2137,22 @@ dalla proprietà.
 4 Il Consiglio federale emana prescrizioni particolareggiate su le con-
 
 dizioni, il contenuto, la modificazione e la cancellazione delle immatricolazioni.
-Art. 53 e 54127
+Art. 53 e 54128
 2. e 3 ...
 
 Art. 55
 4. Effetti
 giuridici
 
-Gli aeromobili iscritti nella matricola svizzera128 sono considerati
+Gli aeromobili iscritti nella matricola svizzera129 sono considerati
 come aeromobili svizzeri.
-Art. 56129
+Art. 56130
 
 III. Certificati
 
 1 L’Ufficio aeronautico certifica per gli aeromobili iscritti nella matri-
 
-cola svizzera:130
+cola svizzera:131
 a.
 
 l’immatricolazione, nel certificato d’immatricolazione;
@@ -2158,17 +2161,11 @@ b.
 
 la navigabilità, nel certificato di navigabilità;
 
-c.131 l’emissione di rumori e sostanze nocive degli aeromobili a
+c.132 l’emissione di rumori e sostanze nocive degli aeromobili a
 motore, nel certificato di rumore e di emissione di sostanze
 nocive.
 d.
 
-...132
-
-2 Il Consiglio federale può prescrivere la riunione dei certificati di
-
-navigabilità, di rumore e di emissione di sostanze nocive.133
-126
 127
 128
 129
@@ -2176,6 +2173,8 @@ navigabilità, di rumore e di emissione di sostanze nocive.133
 131
 132
 133
+
+...133
 
 Nuovo testo giusta il n.I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994
 (RU 1994 733 734; FF 1993 I 609).
@@ -2188,8 +2187,6 @@ Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 199
 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
 (RU 1994 3010 3024; FF 1992 I 540).
 Abrogata dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540).
-Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
-(RU 1994 3010 3024; FF 1992 I 540).
 
 31
 
@@ -2197,11 +2194,14 @@ Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 199
 
 Navigazione aerea
 
-3 ...134
+2 Il Consiglio federale può prescrivere la riunione dei certificati di
+
+navigabilità, di rumore e di emissione di sostanze nocive.134
+3 ...135
 4 Il Consiglio federale emana, secondo gli accordi internazionali, pre-
 
-scrizioni sul rilascio, la durata di validità, il rinnovo e il ritiro di licenze e certificati.135
-Art. 57136
+scrizioni sul rilascio, la durata di validità, il rinnovo e il ritiro di licenze e certificati.136
+Art. 57137
 IV. Costruzione
 e esercizio di
 aeromobili
@@ -2215,7 +2215,7 @@ parti di aeromobili.
 3 Le aziende di costruzione e di manutenzione devono essere titolari di
 
 una licenza dell’Ufficio federale.
-Art. 58137
+Art. 58138
 V. Esame degli
 aeromobili e
 degli apparecchi
@@ -2224,23 +2224,16 @@ aeronautici
 1 La navigabilità degli aeromobili iscritti nella matricola svizzera non-
 
 ché l’emissione di rumori e di sostanze nocive degli aeromobili a
-motore sottostanno a controllo.138
+motore sottostanno a controllo.139
 2 Il Dipartimento emana prescrizioni sulle condizioni di navigabilità
 
 nonché sulla limitazione delle emissioni foniche e delle sostanze
-nocive prodotte dagli aeromobili a motore.139
+nocive prodotte dagli aeromobili a motore.140
 3 L’Ufficio federale emana un regolamento concernente l’esame degli
 
 aeromobili. Esso designa quegli apparecchi i quali, pur non essendo
 aeromobili, soggiacciono all’esame.
 4 Il richiedente sopporta le spese di controllo.
-
-Art. 59
-VI. Contrassegni
-
-1 Qualsiasi aeromobile che circola nello spazio aereo svizzero deve
-
-portare contrassegni ben visibili.
 
 134
 135
@@ -2248,9 +2241,12 @@ portare contrassegni ben visibili.
 137
 138
 139
+140
 
 32
 
+Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
+(RU 1994 3010 3024; FF 1992 I 540).
 Abrogato dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540).
 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
 (RU 1994 3010 3024; FF 1992 I 540).
@@ -2268,6 +2264,12 @@ di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003
 
 Legge federale
 
+Art. 59
+VI. Contrassegni
+
+1 Qualsiasi aeromobile che circola nello spazio aereo svizzero deve
+
+portare contrassegni ben visibili.
 2 L’Ufficio federale fissa il genere dei contrassegni, se non sono pre-
 
 scritti da accordi internazionali.
@@ -2295,7 +2297,7 @@ d’allievo
 
 licenza conformemente all’articolo 60, deve ottenere una tessera
 d’allievo dall’Ufficio federale.
-2 ...140
+2 ...141
 
 Art. 62
 III. Certificati
@@ -2314,7 +2316,7 @@ e obblighi
 del personale
 aeronautico
 
-140
+141
 
 Il Consiglio federale determina i diritti e gli obblighi del personale
 aeronautico mediante ordinanze e regolamenti speciali, entro i limiti
@@ -2414,7 +2416,7 @@ assicurazione
 1 L’esercente
 
 Art. 70
-di un aeromobile iscritto nella matricola svizzera141
+di un aeromobile iscritto nella matricola svizzera142
 degli aeromobili deve, con riserva dell’articolo 71, essere assicurato
 contro la responsabilità civile verso i terzi presso una società autorizzata dal Consiglio federale ad esercitare nella Svizzera questo genere
 d’assicurazione.
@@ -2437,7 +2439,7 @@ Svizzera.
 
 possibilità che le somme da essi rappresentate vengano diminuite per
 il pagamento di una indennità.
-141
+142
 
 RU 1960 1331
 
@@ -2461,7 +2463,7 @@ stranieri
 L’obbligo di prestare garanzia per gli aeromobili stranieri è regolato
 dagli accordi internazionali. In mancanza di tali accordi, l’Ufficio
 federale può subordinare l’uso dello spazio aereo svizzero alla prestazione anticipata di una garanzia.
-Art. 74142
+Art. 74143
 
 5. Altre
 prescrizioni
@@ -2482,7 +2484,7 @@ siglio federale può emanare prescrizioni relative ai danni causati da
 aeromobili sconosciuti o non assicurati.
 
 Titolo secondo: Diritto di trasporto aereo
-Art. 75143
+Art. 75144
 I. In generale
 
 1 Il Consiglio federale, consultata la Commissione della navigazione
@@ -2504,11 +2506,11 @@ responsabilità civile in favore del danneggiato per il traffico interno ed
 il traffico internazionale non soggetto a convenzioni internazionali
 sulla responsabilità civile nel trasporto aereo, vincolanti per la Svizzera.
 
-142
+143
 
 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
 (RU 1994 3010 3024; FF 1992 I 540).
-143 Nuovo testo giusta il n. I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978
+144 Nuovo testo giusta il n. I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978
 (RU 1977 2110 2115; FF 1976 III 1235).
 
 36
@@ -2528,14 +2530,14 @@ sistema di indennizzo da parte di un’assicurazione che, in caso di limitazione
 complementare la copertura totale o parziale dei diritti di risarcimento
 in caso di morte o di lesioni corporali; esso può prevedere che premi
 corrispondenti siano riscossi al momento della vendita dei biglietti di
-volo.144
+volo.145
 Art. 76
 II. Riserva della
 legislazione
 postale
 
 Per il trasporto degli invii postali per via aerea sono riservate le disposizioni speciali della legislazione postale.
-Art. 76a145
+Art. 76a146
 
 III. Copertura
 
@@ -2556,17 +2558,17 @@ federale contro
 gli infortuni
 
 1 I diritti derivanti dalla presente legge sono garantiti alle persone
-danneggiate assicurate giusta la legge federale del 20 marzo 1981146
+danneggiate assicurate giusta la legge federale del 20 marzo 1981147
 sull’assicurazione contro gli infortuni. L’assicuratore dispone del
 diritto di regresso nei confronti degli assicurati conformemente agli
 
-144
+145
 
 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
 (RU 1994 3010 3024; FF 1992 I 540).
-145 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
+146 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
 (RU 1994 3010 3024; FF 1992 I 540).
-146 RS 832.20
+147 RS 832.20
 
 37
 
@@ -2574,8 +2576,8 @@ Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
 
 Navigazione aerea
 
-articoli 72–75 della legge federale del 6 ottobre 2000147 sulla parte
-generale del diritto delle assicurazioni sociali.148
+articoli 72–75 della legge federale del 6 ottobre 2000148 sulla parte
+generale del diritto delle assicurazioni sociali.149
 2 Più ampi diritti, derivanti da infortunio causato da un aeromobile,
 
 sono acquisiti alla vittima o ai suoi superstiti.
@@ -2591,7 +2593,7 @@ Art. 79
 III. Diritto delle
 obbligazioni
 
-Sono applicabili le disposizioni del Codice delle obbligazioni149, in
+Sono applicabili le disposizioni del Codice delle obbligazioni150, in
 quanto gli articoli 64 a 78, come pure le prescrizioni emanate dal
 Consiglio federale per la loro esecuzione, non dispongono altrimenti.
 
@@ -2609,8 +2611,8 @@ Art. 81
 
 II. Esclusione
 
-147
 148
+149
 
 1 Sono esclusi dal sequestro conservativo:
 
@@ -2624,15 +2626,10 @@ b.
 gli aeromobili effettivamente in servizio su una linea di trasporti pubblici esercitata regolarmente e gli aeromobili di
 riserva indispensabili;
 
-c.
-
-tutti gli altri aeromobili destinati o adibiti al trasporto retribuito di persone e di cose, quando sono pronti a prendere il
-volo per eseguire il trasporto, a meno che non si tratti di un
-
 RS 830.1
 Nuovo testo giusta il n. 5 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-149 RS 220
+150 RS 220
 
 38
 
@@ -2640,8 +2637,13 @@ delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 
 Legge federale
 
+c.
+
+tutti gli altri aeromobili destinati o adibiti al trasporto retribuito di persone e di cose, quando sono pronti a prendere il
+volo per eseguire il trasporto, a meno che non si tratti di un
 debito contratto per compiere il viaggio o di un credito sorto
 durante il viaggio.
+
 2 Le disposizioni del presente articolo non si applicano al sequestro
 
 conservativo domandato dal proprietario spossessato del suo aeromobile mediante atto illecito.
@@ -2668,7 +2670,7 @@ IV. Procedura
 decisa con una procedura sommaria e rapida.
 2 I Governi cantonali emanano mediante ordinanza le prescrizioni pro-
 
-cedurali necessarie. ...150
+cedurali necessarie. ...151
 Art. 84
 V. Risarcimento
 dei danni
@@ -2681,7 +2683,7 @@ ingiustificato
 
 bile nel senso della presente legge, o quando il debitore ha dovuto
 fornire garanzie per impedire il sequestro o per ottenerne la revoca, il
-creditore sequestrante risponde conformemente al Codice delle obbligazioni151 del danno causato all’esercente o al proprietario.
+creditore sequestrante risponde conformemente al Codice delle obbligazioni152 del danno causato all’esercente o al proprietario.
 2 La stessa norma si applica in caso di sequestro conservativo ingiusti-
 
 ficato.
@@ -2695,11 +2697,11 @@ VI. Riserve
 Le prescrizioni che precedono non si applicano ai provvedimenti conservativi presi in virtù della legislazione sul fallimento, del diritto
 amministrativo o del diritto penale.
 
-150
+151
 
-Per. 2 abrogato dal n. II 33 della LF del 15 dic. 1989 concernente l’approvazione di atti
+Per. abrogato dal n. II 33 della LF del 15 dic. 1989 concernente l’approvazione di atti
 legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149).
-151 RS 220
+152 RS 220
 
 39
 
@@ -2712,7 +2714,7 @@ VII. Aeromobili
 stranieri
 
 Gli articoli 80 a 85 sono applicabili anche agli aeromobili stranieri,
-purché lo Stato ove sono iscritti nella matricola152 garantisca la reciprocità.
+purché lo Stato ove sono iscritti nella matricola153 garantisca la reciprocità.
 Art. 87
 
 VIII. Protezione
@@ -2722,7 +2724,7 @@ industriale
 Restano riservate le convenzioni internazionali sulla protezione della
 proprietà industriale.
 
-Titolo quinto: Disposizioni penali
+Titolo quinto: Disposizioni penali154
 Capo primo: Reati
 Art. 88
 I. Delitti
@@ -2758,21 +2760,24 @@ sei mesi o la multa fino a 10 000 franchi.
 4 È parimente punibile chiunque pilota o fa pilotare fuori della Sviz-
 
 zera un aeromobile indebitamente munito dei contrassegni svizzeri. È
-applicabile l’articolo 4 capoverso 2 del Codice penale svizzero153.
+applicabile l’articolo 4 capoverso 2 del Codice penale svizzero155.
 
-152
 153
-
-40
+154
 
 RU 1960 1331
-RS 311.0
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
+155 RS 311.0
+
+40
 
 748.0
 
 Legge federale
 
-Art. 89a154
+Art. 89a156
 2a. Inosservanza
 delle istruzioni
 di un aeromobile
@@ -2794,7 +2799,7 @@ b.
 di un aeromobile straniero utilizzato da un esercente con sede
 principale o con residenza permanente in Svizzera.
 
-3 È applicabile l’articolo 4 capoverso 2 del Codice penale svizzero155.
+3 È applicabile l’articolo 4 capoverso 2 del Codice penale svizzero157.
 
 Art. 90
 3. Pericoli
@@ -2810,7 +2815,7 @@ in tal modo scientemente in pericolo la persona o i beni di terzi a terra,
 2 Se il colpevole ha agito per negligenza, la pena è la detenzione fino a
 
 sei mesi o la multa fino a 10 000 franchi.
-Art. 90bis156
+Art. 90bis158
 4. Facoltà
 menomate dei
 membri
@@ -2822,7 +2827,7 @@ sangue o a una visita medica completiva, ordinati dall’autorità, oppure
 fa in modo che questi provvedimenti non possano perseguire il loro
 scopo,
 è punito con la detenzione o con la multa.
-Art. 91157
+Art. 91159
 
 II. Contravvenzioni
 
@@ -2830,14 +2835,14 @@ II. Contravvenzioni
 presente legge, a accordi internazionali sulla navigazione aerea, a prescrizioni d’esecuzione o a una decisione significatagli in virtù di dette
 disposizioni sotto comminatoria della pena prevista nel presente articolo,
 
-154
+156
 
 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
 (RU 1994 3010 3024; FF 1992 I 540).
-155 RS 311.0
-156 Introdotto dal n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
+157 RS 311.0
+158 Introdotto dal n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
 (RU 1973 1738 1750; FF 1971 I 197). Originario art. 44 ter.
-157 Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
+159 Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
 (RU 1973 1738 1750; FF 1971 I 197).
 
 41
@@ -2849,13 +2854,13 @@ Navigazione aerea
 chiunque non ottempera un obbligo derivante da concessione o autorizzazione accordata in virtù della presente legge, delle sue prescrizioni d’esecuzione o di un accordo internazionale sulla navigazione
 aerea,
 è punito con l’arresto o con la multa fino a ventimila franchi.
-2.158 Nei casi di esigua gravità si può prescindere da ogni pena.
-Art. 91bis 159
+2.160 Nei casi di esigua gravità si può prescindere da ogni pena.
+Art. 91bis 161
 IIa. Altre
 disposizioni
 penali
 
-Le disposizioni speciali della legge federale del 15 giugno 1934160 sul
+Le disposizioni speciali della legge federale del 22 marzo 1974162 sul
 diritto penale amministrativo (art. 14 a 18) sono applicabili.
 Art. 92
 
@@ -2874,7 +2879,7 @@ b.
 il sequestro di aeromobili che metterebbero in pericolo la sicurezza pubblica se usati ulteriormente, o di cui vi sia da temere
 l’uso abusivo.
 
-Art. 93161
+Art. 93163
 2. Ritiro della
 concessione
 
@@ -2887,14 +2892,14 @@ giuridiche
 e società
 commerciali
 
-Art. 94162
+Art. 94164
 
-158
-
-159
 160
+
 161
 162
+163
+164
 
 42
 
@@ -2911,30 +2916,30 @@ Abrogato dal n. 15 dell’all. al DPA (RS 313.0).
 
 Legge federale
 
-Art. 95163
+Art. 95165
 V. Disposizioni
 generali
 
 1 Alle contravvenzioni a tenore dell’articolo 91 si applicano le dispo-
 
-sizioni generali della legge federale del 22 marzo 1974164 sul diritto
+sizioni generali della legge federale del 22 marzo 1974166 sul diritto
 penale amministrativo.
 2 Alle altre infrazioni si applicano le disposizioni generali del Codice
 
-penale svizzero165.
+penale svizzero167.
 
 Capo secondo:
 Campo d’applicazione e perseguimento penale
-Art. 96166
+Art. 96168
 I. Applicabilità
 per territorio
 delle disposizioni penali
 1. Massima
 
 Con riserva degli articoli 89 capoverso 4, 97 e 97bis della presente
-legge, o degli articoli 4 a 6 del Codice penale svizzero167 , le disposizioni penali sono applicabili soltanto a chi ha commesso un reato nella
+legge, o degli articoli 4 a 6 del Codice penale svizzero169 , le disposizioni penali sono applicabili soltanto a chi ha commesso un reato nella
 Svizzera.
-Art. 97168
+Art. 97170
 
 2. Reati a bordo
 di aeromobili
@@ -2950,7 +2955,7 @@ fuori dell’aeromobile nell’adempimento delle loro funzioni professionali.
 3 Il giudizio è ammesso soltanto se l’autore si trova nella Svizzera e
 
 non è stato estradato all’estero o quando è stato estradato alla Confederazione a cagione dell’atto commesso.
-4 L’articolo 6 numero 2 del Codice penale svizzero169 è applicabile
+4 L’articolo 6 numero 2 del Codice penale svizzero171 è applicabile
 indipendentemente dalla cittadinanza dell’autore.
 
 Art. 98
@@ -2958,25 +2963,25 @@ II. Giurisdizione
 
 1 Con riserva del capoverso 2 i reati commessi a bordo di un aero-
 
-mobile soggiacciono alla giurisdizione penale federale.170
-163
-164
+mobile soggiacciono alla giurisdizione penale federale.172
 165
 166
 167
 168
 169
 170
+171
+172
 
 Nuovo testo giusta il n. 15 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
 RS 313.0
 RS 311.0
 Nuovo testo giusta il n. I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978
 (RU 1977 2110 2115; FF 1976 III 1235).
-RS 311.0
+RS 311.0. Ora: art. 4 - 7.
 Nuovo testo giusta il n. I della LF del 24 giu. 1977, in vigore dal 1° gen. 1978
 (RU 1977 2110 2115; FF 1976 III 1235).
-RS 311.0
+RS 311.0. Ora: art. 6 cpv. 3.
 Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
 (RU 1973 1738 1750; FF 1971 I 197).
 
@@ -2989,12 +2994,12 @@ Navigazione aerea
 2 Le contravvenzioni a tenore dell’articolo 91 sono perseguite e giudi-
 
 cate dall’Ufficio federale secondo le norme procedurali della legge
-federale del 22 marzo 1974171 sul diritto penale amministrativo.172
+federale del 22 marzo 1974173 sul diritto penale amministrativo.174
 3 Se i reati sono stati commessi a bordo di un aeromobile straniero
 
 sopra il territorio svizzero o a bordo di un aeromobile svizzero fuori
 della Svizzera, l’autorità svizzera competente a procedere penalmente
-può rinunciare al procedimento penale.173
+può rinunciare al procedimento penale.175
 Art. 99
 III. Attribuzioni
 del comandante
@@ -3002,23 +3007,23 @@ del comandante
 1 Se
 
 un reato è commesso a bordo di un aeromobile svizzero, il
-comandante deve raccogliere ed assicurare le prove.174
+comandante deve raccogliere ed assicurare le prove.176
 
 2 Egli compie, fino al momento dell’arrivo delle autorità competenti,
 
-gli atti d’inchiesta che non soffrono indugio.175
+gli atti d’inchiesta che non soffrono indugio.177
 3 È autorizzato a perquisire i passeggeri e i membri dell’equipaggio
 
-nonché a sequestrare gli oggetti che possono servire di prova.176
+nonché a sequestrare gli oggetti che possono servire di prova.178
 4 Se vi è pericolo nel ritardo, il comandante ha il diritto di procedere al
 
-fermo delle persone sospette.177
+fermo delle persone sospette.179
 5 Sono applicabili per analogia gli articoli 39, 40 e 45 a 52 della legge
 
-federale del 22 marzo 1974178 sul diritto penale amministrativo circa
+federale del 22 marzo 1974180 sul diritto penale amministrativo circa
 l’interrogatorio dell’imputato, la raccolta di informazioni orali,
 l’attuazione di provvedimenti coattivi, il sequestro, la perquisizione e
-il fermo.179
+il fermo.181
 Art. 100
 IV. Obbligo
 di denuncia
@@ -3026,15 +3031,13 @@ di denuncia
 Tutte le autorità, sia di polizia sia giudiziarie, sono tenute a denunciare
 all’Ufficio federale qualsiasi atto punibile che potrebbe provocare il
 ritiro di autorizzazioni, licenze e certificati nel senso dell’articolo 92.
-Art. 100bis180
+Art. 100bis182
 
 V. Provve
 dimenti per
 prevenire
 attentati
 
-171
-172
 173
 174
 175
@@ -3043,6 +3046,8 @@ attentati
 178
 179
 180
+181
+182
 
 44
 
@@ -3075,7 +3080,7 @@ tenuti a coadiuvare gli organi di polizia nell’esecuzione di tali provvediment
 esistano sospetti che possa essere commesso un attentato
 mediante invii postali o bagaglio aerei, il comandante di polizia menzionato al capoverso 1 ha diritto di ordinare un controllo e se necessario la perquisizione degli invii postali o del bagaglio di cui si tratta. I
 servizi della Posta svizzera e i loro agenti devono consegnare alla
-polizia cantonale gli invii postali sospetti.181
+polizia cantonale gli invii postali sospetti.183
 
 3 Ove
 
@@ -3092,9 +3097,9 @@ essere garantito il trattamento doganale.
 5 La responsabilità per i danni inerenti alle operazioni di controllo è
 
 disciplinata secondo le disposizioni della legge federale del 14 marzo
-1958182 sulla responsabilità della Confederazione, dei membri delle
+1958184 sulla responsabilità della Confederazione, dei membri delle
 autorità federali e dei funzionari federali.
-Art. 100ter183
+Art. 100ter185
 VI. Accertamento dell’ebrietà
 e di altri stati
 analoghi
@@ -3113,12 +3118,12 @@ l’operato della polizia se i sospetti di cui al capoverso 1 siano confermati d
 prelievo e l’analisi del sangue e sugli altri provvedimenti verso gli
 utenti della strada.
 
-181
+183
 
 Nuovo testo giusta il n. 18 dell’all. alla LF del 30 apr. 1997 sull’organizzazione delle
 poste, in vigore dal 1° gen. 1998 (RS 783.1).
-182 RS 170.32
-183 Introdotto dal n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
+184 RS 170.32
+185 Introdotto dal n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
 (RU 1973 1738 1750; FF 1971 I 197). Originario art. 44 ter.
 
 45
@@ -3128,28 +3133,28 @@ poste, in vigore dal 1° gen. 1998 (RS 783.1).
 Navigazione aerea
 
 Parte terza: Promovimento della navigazione aerea
-Art. 101184
+Art. 101186
 I. Prestazioni
 della
 Confederazione
 1. Alle imprese
 del traffico di
-linea185
+linea187
 
 1 La Confederazione può concedere sussidi o prestiti alla navigazione
 
-aerea svizzera per l’esercizio di linee aeree regolari.186
+aerea svizzera per l’esercizio di linee aeree regolari.188
 2 In ogni singolo caso è tenuto conto della situazione finanziaria del
 
 beneficiario.
-Art. 101a187
+Art. 101a189
 
 2. Agli
 aerodromi
 
 1 La Confederazione può concedere prestiti con interessi e condizioni
 
-d’ammortamento preferenziali per migliorie e ampliamenti degli aeroporti di Basilea-Mulhouse, Ginevra e Zurigo sino a concorrenza del
+d’ammortamento preferenziali per migliorie e ampliamenti degli aeroporti di Basilea–Mulhouse, Ginevra e Zurigo sino a concorrenza del
 25 per cento delle spese di costruzione; se motivi importanti lo giustificano, essa può in via eccezionale superare questo limite.
 2 La Confederazione può concedere prestiti con interessi preferenziali
 
@@ -3165,14 +3170,14 @@ b.
 
 delle indennità che devono essere versate per le restrizioni della proprietà fondiaria giusta l’articolo 44 capoverso 1.
 
-Art. 102188
+Art. 102190
 II. Partecipazioni
 
-184
-185
 186
 187
 188
+189
+190
 
 46
 
@@ -3195,14 +3200,14 @@ Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 197
 
 Legge federale
 
-Art. 103189
+Art. 103191
 III. Esame degli
 aiuti pubblici
 
 1 La
 
 Commissione della concorrenza esamina la compatibilità con
-l’articolo 13 dell’accordo del 21 giugno 1999190 tra la Confederazione
+l’articolo 13 dell’accordo del 21 giugno 1999192 tra la Confederazione
 Svizzera e la Comunità europea sul trasporto aereo:
 a.
 
@@ -3226,7 +3231,7 @@ Consiglio federale e dall’Amministrazione.
 3 Le autorità competenti per la decisione tengono conto del risultato di
 
 tale esame.
-Art. 103a191
+Art. 103a193
 IV. Istruzione e
 perfezionamento
 aeronautici
@@ -3245,13 +3250,13 @@ spese al prezzo di costo. I dettagli sono disciplinati in via contrattuale.
 
 incaricato di conciliare gli interessi dei servizi interessati.
 
-189
+191
 
 Abrogato giusta il n. I della LF del 26 giu. 1998 (RU 1998 2566; FF 1997 III 982).
 Nuovo testo giusta il n. I della LF del 19 mar. 2004, in vigore dal 1° set. 2004
 (RU 2004 3867 3868; FF 2003 5424).
-190 RS 0.748.127.192.68
-191 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
+192 RS 0.748.127.192.68
+193 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
 (RU 1994 3010 3024; FF 1992 I 540).
 
 47
@@ -3260,7 +3265,7 @@ Nuovo testo giusta il n. I della LF del 19 mar. 2004, in vigore dal 1° set. 200
 
 Navigazione aerea
 
-Art. 103b192
+Art. 103b194
 V. Scuola
 svizzera di
 aviazione da
@@ -3277,11 +3282,11 @@ dell’Ufficio federale per esercitare la propria attività.
 3 Il Consiglio federale stabilisce i dettagli dei compiti, delle condizioni
 
 di ammissione, dell’esercizio e della ripartizione dei costi.
-Art. 103c193
+Art. 103c195
 2. Sorveglianza
 
 La Scuola sottostà alla sorveglianza dell’Ufficio federale.
-Art. 103d194
+Art. 103d196
 
 3. Prestazioni
 finanziarie
@@ -3290,7 +3295,7 @@ Il Dipartimento disciplina le prestazioni finanziarie degli allievi e delle
 imprese di navigazione aerea alla Scuola.
 
 Parte quarta: Applicazione e disposizioni finali
-Art. 104195
+Art. 104197
 I. Riserva della
 legislazione sulle
 telecomunicazioni
@@ -3313,7 +3318,7 @@ aeromobili
 militari
 1. In generale
 
-192
+194
 
 1 La Confederazione risponde soltanto conformemente agli articoli 64
 
@@ -3322,11 +3327,11 @@ persone ed a beni che si trovano a terra.
 
 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
 (RU 1994 3010 3024; FF 1992 I 540).
-193 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
+195 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
 (RU 1994 3010 3024; FF 1992 I 540).
-194 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
+196 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
 (RU 1994 3010 3024; FF 1992 I 540).
-195 Nuovo testo giusta il n. 18 dell’all. alla LF del 30 apr. 1997 sull’organizzazione delle
+197 Nuovo testo giusta il n. 18 dell’all. alla LF del 30 apr. 1997 sull’organizzazione delle
 poste, in vigore dal 1° gen. 1998 (RS 783.1).
 
 48
@@ -3356,7 +3361,7 @@ dei dati
 
 1 L’Ufficio federale tratta i dati personali necessari all’applicazione
 
-Art. 107a196
+Art. 107a198
 della presente legge, compresi i dati:
 a.
 
@@ -3396,14 +3401,14 @@ gli aeromobili a motore senza occupanti;
 d.
 
 gli aeromobili a motore con occupanti e il cui peso o carico
-alare sono minimi.197
+alare sono minimi.199
 
-196
+198
 
 Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
 delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071 3124; FF 1998 2029).
-197 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
+199 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
 (RU 1994 3010 3024; FF 1992 I 540).
 
 49
@@ -3444,14 +3449,14 @@ Con l’entrata in vigore della presente legge sono abrogate tutte le
 disposizioni contrarie ad essa; in particolare:
 a.
 
-il decreto del Consiglio federale del 27 gennaio 1920198 che
+il decreto del Consiglio federale del 27 gennaio 1920200 che
 regola la circolazione aerea in Svizzera e le prescrizioni esecutive emanate dal Dipartimento federale dell’ambiente, dei
 trasporti, dell’energia e delle comunicazioni e dall’Ufficio
 federale;
 
 b.
 
-le prescrizioni del Consiglio federale del 24 gennaio 1921199
+le prescrizioni del Consiglio federale del 24 gennaio 1921201
 concernenti la circolazione degli aeromobili sopra e sulle
 acque.
 
@@ -3462,11 +3467,11 @@ Esecuzione
 
 Il Consiglio federale fissa la data dell’entrata in vigore della presente
 legge; esso è incaricato di eseguirla.
-Data dell’entrata in vigore: 15 giugno 1950200
+Data dell’entrata in vigore: 15 giugno 1950202
 
-198
-199
 200
+201
+202
 
 50
 
@@ -3479,7 +3484,7 @@ DCF del 5 giu. 1950 (RU 1950 I 504).
 Legge federale
 
 Disposizioni finali della modificazione
-del 17 dicembre 1971201
+del 17 dicembre 1971203
 III
 1 Nell’applicazione
 
@@ -3489,17 +3494,17 @@ zone di rumore.
 
 2 Le procedure giusta l’articolo 44 che, al momento dell’entrata in
 
-vigore della presente legge202, sono avviate secondo il diritto cantonale nell’intento di istituire zone di sicurezza o di rumore vanno portate
+vigore della presente legge204, sono avviate secondo il diritto cantonale nell’intento di istituire zone di sicurezza o di rumore vanno portate
 a termine secondo il diritto cantonale.
 IV
-Dopo due anni dall’entrata in vigore della presente legge203,
+Dopo due anni dall’entrata in vigore della presente legge205,
 l’iscrizione di aeromobili cui è applicabile l’articolo 53 è cancellata
 d’ufficio dalla matricola se il proprietario o l’esercente non rispondono alle prescrizioni di detto articolo.
 V
 La consegna del certificato di rumore previsto nell’articolo 56 capoverso 1 lettera c può essere attuata successivamente per le diverse
 categorie d’aeromobili.
 
-Disposizioni finali della modificazione del 26 giugno 1998204
+Disposizioni finali della modificazione del 26 giugno 1998206
 1 Le autorizzazioni di esercizio rilasciate in virtù del diritto previgente
 
 rimangono in vigore fino alla scadenza della loro validità. Non possono più essere modificate o rinnovate.
@@ -3510,15 +3515,15 @@ presente modifica. Essi vengono ripresi nelle concessioni di rotta. Se
 tali diritti venissero pregiudicati da accordi internazionali, non può
 essere preteso alcun indennizzo dalla Confederazione. I diritti in concessione esistenti possono essere revocati o limitati con riserva di
 indennizzo.
-201
-202
+203
+204
 
 RU 1973 1738; FF 1971 I 197
-Questa legge è entrata in vigore il 1° gen. 1974, salvo l’art. 34 che è entrato in vigore il
+Questa L è entrata in vigore il 1° gen. 1974, salvo l’art. 34 che è entrato in vigore il
 23 nov. 1973 (RU 1973 1750).
-203 Questa legge è entrata in vigore il 1° gen. 1974, salvo l’art. 34 che è entrato in vigore il
+205 Questa L è entrata in vigore il 1° gen. 1974, salvo l’art. 34 che è entrato in vigore il
 23 nov. 1973 (RU 1973 1750).
-204 RU 1998 2566; FF 1997 III 982
+206 RU 1998 2566; FF 1997 III 982
 
 51
 
@@ -3526,14 +3531,14 @@ Questa legge è entrata in vigore il 1° gen. 1974, salvo l’art. 34 che è ent
 
 Navigazione aerea
 
-Disposizioni finali della modificazione del 18 giugno 1999205
+Disposizioni finali della modificazione del 18 giugno 1999207
 1 Le procedure di concessione edilizia e di autorizzazione di costru-
 
 zione pendenti al momento dell’entrata in vigore della presente modifica sono continuate come procedure d’approvazione dei piani. Per le
 espropriazioni va, se del caso, attuata a posteriori la procedura d’opposizione.
 2 Ai ricorsi pendenti si applica il diritto procedurale previgente.
 
-205
+207
 
 52
 
