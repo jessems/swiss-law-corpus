@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/141"
 title: "Verordnung vom 10. April 2002 über die Rekrutierung (VREK)"
 short: "VREK"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/141/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-141-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/141/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-141-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 511.11
 
 (VREK)
-vom 10. April 2002 (Stand am 29. November 2005)
+vom 10. April 2002 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 3, 8 Absätze 1 und 2, 16 Absatz 2, 41 Absatz 3,
@@ -54,9 +54,7 @@ Zulassung zum waffenlosen Militärdienst einreichen.
 2 Die Rekrutierung der Auslandschweizer und Auslandschweizerinnen wird durch
 
 die Verordnung vom 24. Sept. 20044 über die Militärdienstpflicht der Auslandschweizer und Auslandschweizerinnen sowie der Doppelbürger und Doppelbürgerinnen geregelt.5
-3 Die Rekrutierung der Anwärterinnen für den Rotkreuzdienst wird durch die Ver-
 
-ordnung vom 19. Oktober 19946 über den Rotkreuzdienst geregelt.
 AS 2002 723
 1
 SR 510.10
@@ -72,15 +70,17 @@ SR 511.13
 Fassung gemäss Art. 7 der V vom 24. Sept. 2004 über die Militärdienstpflicht der
 Auslandschweizer und Auslandschweizerinnen sowie der Doppelbürger und
 Doppelbürgerinnen, in Kraft seit 1. Jan. 2005 (SR 511.13).
-6
-SR 513.52
 
 1
 
 511.11
-Art. 2
 
 Wehrpflicht
+
+3 Die Rekrutierung der Anwärterinnen für den Rotkreuzdienst wird durch die Ver-
+
+ordnung vom 19. Oktober 19946 über den Rotkreuzdienst geregelt.
+Art. 2
 
 Ziele der Rekrutierung
 
@@ -145,16 +145,20 @@ Vororientierung
 Jahr, in dem sie ihr 16. Altersjahr vollenden, durch die Kantone über die Pflichten
 und Möglichkeiten betreffend die Dienstleistung in der Armee, im Zivildienst, im
 Zivilschutz und im Rotkreuzdienst sowie über die vordienstliche Ausbildung schriftlich vororientiert.
-2 Die Gemeinden liefern den Kantonen die für die Adressierung notwendigen Perso-
-
-nendaten unentgeltlich.
+6
 
 2
+
+[AS 1994 2462, 1995 4317, 1999 589. AS 2006 4177 Art. 14]. Siehe heute die V vom
+29. Sept. 2006 (SR 513.52).
 
 511.11
 
 Rekrutierung
 
+2 Die Gemeinden liefern den Kantonen die für die Adressierung notwendigen Perso-
+
+nendaten unentgeltlich.
 Art. 5
 
 Teilnahme am Orientierungstag
@@ -221,6 +225,13 @@ Art. 7
 
 übernehmen wollen, reichen beim Kreiskommando bzw. bei dem für den Zivilschutz
 zuständigen Amt ihres Wonhnsitzkantons eine schriftliche Anmeldung ein.
+
+3
+
+511.11
+
+Wehrpflicht
+
 2 Über die Annahme der Anmeldung entscheidet:
 
 a.
@@ -230,12 +241,6 @@ die UG Pers A für den Militärdienst;
 b.
 
 der Kanton für die Schutzdienstpflicht.
-
-3
-
-511.11
-
-Wehrpflicht
 
 3 Die Anmeldung ist anzunehmen, sofern keine triftigen Gründe dagegen sprechen.
 
@@ -294,18 +299,12 @@ Verschiebung nur noch innerhalb dieses Jahres zulässig.8
 2 Mit der Bewilligung eines Verschiebungsgesuches ist der neue Zeitpunkt der Teil-
 
 nahme festzulegen.
-3 Im Übrigen gelten für die Verschiebung der Teilnahme an den Rekrutierungstagen
-
-die Vorschriften der MDV.9
 7
 8
-9
 
 4
 
 SR 512.21
-Eingefügt durch Art. 44 der V vom 10. Dez. 2004 über das militärische Kontrollwesen
-(SR 511.22).
 Eingefügt durch Art. 44 der V vom 10. Dez. 2004 über das militärische Kontrollwesen
 (SR 511.22).
 
@@ -313,6 +312,9 @@ Eingefügt durch Art. 44 der V vom 10. Dez. 2004 über das militärische Kontrol
 
 Rekrutierung
 
+3 Im Übrigen gelten für die Verschiebung der Teilnahme an den Rekrutierungstagen
+
+die Vorschriften der MDV.9
 Art. 10
 
 Dauer und Anrechnung
@@ -373,21 +375,14 @@ Leistungsprofil
 1 Zur Ermittlung ihres Leistungsprofils wird bei den Stellungspflichtigen in Testver-
 
 fahren Folgendes geprüft und untersucht:
-
+9
 10
 11
 12
 13
 
-a.
-
-ihr Gesundheitszustand;
-
-b.
-
-ihre körperliche Leistungsfähigkeit: Kondition, mit ihren Komponenten
-Ausdauer, Kraft, Schnelligkeit sowie Beweglichkeit und koordinative Fähigkeiten, nach sportmedizinischen Massstäben. Stellungspflichtige, welche die
-
+Eingefügt durch Art. 44 der V vom 10. Dez. 2004 über das militärische Kontrollwesen
+(SR 511.22).
 Eingefügt durch Art. 44 der V vom 10. Dez. 2004 über das militärische Kontrollwesen
 (SR 511.22).
 SR 512.21
@@ -402,7 +397,16 @@ der Diensttauglichkeit und der Dienstfähigkeit, in Kraft seit 1. Jan. 2005 (SR 
 
 Wehrpflicht
 
+a.
+
+ihr Gesundheitszustand;
+
+b.
+
+ihre körperliche Leistungsfähigkeit: Kondition, mit ihren Komponenten
+Ausdauer, Kraft, Schnelligkeit sowie Beweglichkeit und koordinative Fähigkeiten, nach sportmedizinischen Massstäben. Stellungspflichtige, welche die
 Bewertung «sehr gut» erreichen, haben Anspruch auf die Militärsportauszeichnung;
+
 c.
 
 ihre Intelligenz und Persönlichkeit: die allgemeine Intelligenz, die Problemlösefähigkeit, die Konzentrationsfähigkeit und Aufmerksamkeit, die Flexibilität, die Gewissenhaftigkeit und das Selbstbewusstsein sowie seine Neigungen;
@@ -441,7 +445,7 @@ Untersuchungen, Prüfungen und Auswertungen
 der Führungsstab der Armee fest:
 a.
 
-die Prüfungensanforderungen;
+die Prüfungsanforderungen;
 
 b.
 
@@ -454,12 +458,6 @@ die Fachprüfungen.
 2 Alle Untersuchungen sind so anzulegen, dass für die zuständige Behörde eine
 
 Erkennung beziehungsweise Früherkennung eines allfälligen medizinischen Problems ermöglicht wird.
-3 Bei Tests, deren Resultate anhand von Wertungstabellen in Form einer Gesamt-
-
-wertung zusammengefasst werden, wird nur die Gesamtwertung erfasst und bearbeitet.
-4 Der Führungsstab der Armee legt in Zusammenarbeit mit den entsprechenden
-
-Fachstellen und den Teilstreitkräften Heer und Luftwaffe fest:
 
 14
 
@@ -472,6 +470,12 @@ der Diensttauglichkeit und der Dienstfähigkeit, in Kraft seit 1. Jan. 2005 (SR 
 
 Rekrutierung
 
+3 Bei Tests, deren Resultate anhand von Wertungstabellen in Form einer Gesamt-
+
+wertung zusammengefasst werden, wird nur die Gesamtwertung erfasst und bearbeitet.
+4 Der Führungsstab der Armee legt in Zusammenarbeit mit den entsprechenden
+
+Fachstellen und den Teilstreitkräften Heer und Luftwaffe fest:
 a.
 
 die Funktionen, für welche Fachprüfungen zu bestehen sind;
@@ -501,9 +505,7 @@ dienst aber den Anforderungen an den Schutzdienst genügt, ist schutzdiensttaugl
 denjenigen an den Schutzdienst genügt.
 4 Die Beurteilung der medizinischen Tauglichkeit für den Militärdienst oder Schutz-
 
-dienst richtet sich nach der Verordnung vom 9. September 199816 über die
-medizinische Beurteilung der Diensttauglichkeit und Dienstfähigkeit bzw. nach der
-Verordnung vom 5. Dezember 200317 über die ärztliche Beurteilung der Schutzdienstpflichtigen.18
+dienst richtet sich nach der Verordnung vom 9. September 199816 über die medizinische Beurteilung der Diensttauglichkeit und Dienstfähigkeit bzw. nach der Verordnung vom 5. Dezember 200317 über die ärztliche Beurteilung der Schutzdienstpflichtigen.18
 Art. 14
 
 Zuteilung der Stellungspflichtigen
@@ -515,20 +517,12 @@ Zulassung zum Zivildienst.
 3 Freiwillige werden jener Organisation zugeteilt, für die sie diensttauglich sind und
 
 sich angemeldet haben.
-Art. 15
 
-Zuteilung in eine Funktion
-
-1 Stellungspflichtige, die der Armee oder dem Zivilschutz zugeteilt worden sind,
-
-werden zum Abschluss der Rekrutierung einer Funktion in der Armee bzw. im
-Zivilschutz zugeteilt. Für die Zuteilung werden berücksichtigt:19
 15
 16
 
 17
 18
-19
 
 Eingefügt durch Anhang 3 der V vom 24. Nov. 2004 über die medizinische Beurteilung
 der Diensttauglichkeit und der Dienstfähigkeit, in Kraft seit 1. Jan. 2005 (SR 511.12).
@@ -538,15 +532,21 @@ der Dienstfähigkeit (SR 511.12).
 SR 520.15
 Fassung gemäss Art. 24 der V vom 5. Dez. 2003 über die ärztliche Beurteilung der
 Schutzdienstpflichtigen (SR 520.15).
-Fassung gemäss Ziff. III 2 der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5099).
 
 7
 
 511.11
-a.
+Art. 15
 
 Wehrpflicht
+
+Zuteilung in eine Funktion
+
+1 Stellungspflichtige, die der Armee oder dem Zivilschutz zugeteilt worden sind,
+
+werden zum Abschluss der Rekrutierung einer Funktion in der Armee bzw. im
+Zivilschutz zugeteilt. Für die Zuteilung werden berücksichtigt:19
+a.
 
 das Leistungsprofil der stellungspflichtigen Person;
 
@@ -577,19 +577,17 @@ Wohnortkantons zu richten.
 3 Über die Bewilligung der Verschiebung entscheidet die UG Pers A. Mit der Bewil-
 
 ligung ist der neue Zeitpunkt der Rekrutenschule festzulegen.
-4 Im Übrigen gelten für die Verschiebung der Rekrutenschule die Vorschriften der
 
-MDV24.25
-
+19
 20
 21
 22
 23
-24
-25
 
 8
 
+Fassung gemäss Ziff. III 2 der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5099).
 Fassung gemäss Ziff. III 2 der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5099).
 Fassung gemäss Ziff. III 2 der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
@@ -598,13 +596,14 @@ Eingefügt durch Art. 9 Ziff. 1 der V vom 26. Nov. 2003 über die vordienstliche
 Ausbildung, in Kraft seit 1. Jan. 2004 (SR 512.15).
 Aufgehoben durch Ziff. III 2 der V vom 9. Nov. 2005, mit Wirkung seit 1. Jan. 2006
 (AS 2005 5099).
-SR 512.21
-Fassung gemäss Art. 44 der V vom 10. Dez. 2004 über das militärische Kontrollwesen
-(SR 511.22).
 
 511.11
 
 Rekrutierung
+
+4 Im Übrigen gelten für die Verschiebung der Rekrutenschule die Vorschriften der
+
+MDV24.25
 
 3. Kapitel: Waffenloser Militärdienst aus Gewissensgründen
 1. Abschnitt: Gesuchstellung
@@ -660,6 +659,20 @@ Wirkungen des Gesuchs
 
 von der ausserdienstlichen Schiesspflicht dispensiert, bis über das Gesuch rechtskräftig entschieden ist. Die Inspektionspflicht bleibt jedoch bestehen.
 2 Die kontrollführende Behörde ordnet die Dispensation von der Schiesspflicht an.
+
+24
+25
+
+SR 512.21
+Fassung gemäss Art. 44 der V vom 10. Dez. 2004 über das militärische Kontrollwesen
+(SR 511.22).
+
+9
+
+511.11
+
+Wehrpflicht
+
 3 Wer sein Gesuch zu spät oder während eines Militärdienstes einreicht, ist zum
 
 Militärdienst mit der Waffe verpflichtet, bis dem Gesuch stattgegeben wird.
@@ -670,12 +683,6 @@ Art. 20
 Bewilligungsinstanzen
 
 1 Für jedes Rekrutierungszentrum besteht eine Bewilligungsinstanz bestehend aus:
-
-9
-
-511.11
-
-Wehrpflicht
 
 a.
 
@@ -725,29 +732,24 @@ Entscheid kann innert 30 Tagen seit der schriftlichen Eröffnung mit
 Beschwerde an das VBS weitergezogen werden.
 
 2 Das VBS setzt Fachkommissionen zur Instruktion der Beschwerden ein.27
-3 Es ernennt die Mitglieder auf Vorschlag der kantonalen Militärbehörden auf eine
-
-Dauer von vier Jahren.
-4 Der Beschwerdeentscheid kann innert 30 Tagen seit der schriftlichen Eröffnung
-
-mit Beschwerde an den Bundesrat weitergezogen werden. Der Bundesrat entscheidet
-endgültig.28
 
 26
 27
-28
 
 10
 
 SR 172.021
 Fassung gemäss Art. 44 der V vom 10. Dez. 2004 über das militärische Kontrollwesen
 (SR 511.22).
-Fassung gemäss Art. 44 der V vom 10. Dez. 2004 über das militärische Kontrollwesen
-(SR 511.22).
 
 511.11
 
 Rekrutierung
+
+3 Es ernennt die Mitglieder auf Vorschlag der kantonalen Militärbehörden auf eine
+
+Dauer von vier Jahren.
+4 ...28
 
 3. Abschnitt: Wirkungen der Bewilligung
 Art. 23
@@ -781,6 +783,9 @@ Art. 26
 
 oder den Friedensförderungsdienst werden die Kandidaten und Kandidatinnen
 geprüft oder untersucht betreffend:
+
+28
+
 a.
 
 ihren Gesundheitszustand;
@@ -801,6 +806,16 @@ e.
 
 ihre soziale Kompetenz.
 
+Aufgehoben durch Ziff. II 35 der V vom 8. Nov. 2006 über die Anpassung von
+Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4705).
+
+11
+
+511.11
+
+Wehrpflicht
+
 2 Das VBS regelt die Inhalte der Prüfungen und Untersuchungen. Es kann weitere
 
 für den speziellen Einsatz im Friedensförderungsdienst erforderliche Prüfungen und
@@ -812,12 +827,6 @@ Prüfungen und Untersuchungen nach Absatz 1 teilnehmen lassen.
 
 denen die Kandidaten und Kandidatinnen persönlich erscheinen müssen, gelten als
 Ausbildungsdienst; ausgenommen hiervon ist die Eignungsababklärung als Zeitkader.
-11
-
-511.11
-
-Wehrpflicht
-
 5 Die für die Ermittlung der Eignung für den Friedensförderungsdienst erforder-
 
 lichen Tage gelten nicht als Ausbildungsdienst oder Zivildienst.
@@ -850,6 +859,38 @@ Verordnung vom 26. Februar 199733 über den Friedensförderungsdienst.
 die Bearbeitung der sanitätsdienstlichen Daten der Schutzdienstpflichtigen
 gelten die Bestimmungen in der Verordnung vom 9. September 199834 über die
 medizinische Beurteilung der Diensttauglichkeit und Dienstfähigkeit.35
+
+29
+30
+31
+32
+
+33
+34
+
+35
+
+12
+
+Eingefügt durch Anhang 3 der V vom 24. Nov. 2004 über die medizinische Beurteilung
+der Diensttauglichkeit und der Dienstfähigkeit, in Kraft seit 1. Jan. 2005 (SR 511.12).
+[AS 1999 941 2903 Art. 121 Ziff. 1, 2001 190 Ziff. I Art. 121 Ziff. 1. AS 2004 5299
+Art. 43]. Siehe heute: die V vom 10. Dez. 2004 (SR 511.22).
+[AS 1994 2688, 1998 2678. AS 2003 5147 Art. 42 Bst. g]. Heute: die Zivilschutzverordnung vom 5. Dez. 2003 (SR 520.11).
+[AS 1996 1343, 1999 2449, 2001 121. AS 2005 5607 Art. 41]. Siehe heute die V vom 2.
+Dez. 2005 über das Personal für die Friedensförderung, die Stärkung der Menschenrechte
+und die humanitäre Hilfe (SR 172.220.111.9).
+SR 172.221.104.41
+[AS 1998 2656, 2002 723 Anhang 2 Ziff. 3. AS 2004 4955 Art. 17 Abs. 1]. Heute:
+die V vom 24. Nov. 2004 über die medizinische Beurteilung der Diensttauglichkeit und
+der Dienstfähigkeit (SR 511.12).
+Fassung gemäss Art. 24 der V vom 5. Dez. 2003 über die ärztliche Beurteilung der
+Schutzdienstpflichtigen (SR 520.15).
+
+511.11
+
+Rekrutierung
+
 Art. 27a36
 
 Medizinische Rekrutierungsdaten
@@ -860,39 +901,6 @@ Verordnung vom 24. November 200437 über die medizinische Beurteilung der
 Diensttauglichkeit und der Dienstfähigkeit (VMBDD). Die angestellten Ärzte des
 Führungsstabes der Armee erheben und bearbeiten die sanitätsdienstlichen Daten für
 die Dauer der Rekrutierung (medizinische Rekrutierungsdaten). Inhaber der Datensammlung ist der Führungsstab der Armee.
-
-29
-30
-31
-32
-33
-34
-
-35
-36
-37
-
-12
-
-Eingefügt durch Anhang 3 der V vom 24. Nov. 2004 über die medizinische Beurteilung
-der Diensttauglichkeit und der Dienstfähigkeit, in Kraft seit 1. Jan. 2005 (SR 511.12).
-SR 511.22
-[AS 1994 2688, 1998 2678. AS 2003 5147 Art. 42 Bst. g]. Heute: die Zivilschutzverordnung vom 5. Dez. 2003 (SR 520.11).
-SR 172.221.104.4
-SR 172.221.104.41
-[AS 1998 2656, 2002 723 Anhang 2 Ziff. 3. AS 2004 4955 Art. 17 Abs. 1]. Heute:
-die V vom 24. Nov. 2004 über die medizinische Beurteilung der Diensttauglichkeit und
-der Dienstfähigkeit (SR 511.12).
-Fassung gemäss Art. 24 der V vom 5. Dez. 2003 über die ärztliche Beurteilung der
-Schutzdienstpflichtigen (SR 520.15).
-Eingefügt durch Anhang 3 der V vom 24. Nov. 2004 über die medizinische Beurteilung
-der Diensttauglichkeit und der Dienstfähigkeit, in Kraft seit 1. Jan. 2005 (SR 511.12).
-SR 511.12
-
-511.11
-
-Rekrutierung
-
 2 Die
 
 sanitätsdienstlichen Rekrutierungsdaten werden innert Wochenfrist an die
@@ -934,23 +942,33 @@ die Verordnung vom 16. September 199639 über den waffenlosen Militärdienst aus
 
 2 Die Änderungen bisherigen Rechts finden sich im Anhang 2.
 
-Art. 30
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Mai 2002 in Kraft.
-
+36
+37
 38
 39
 
+Eingefügt durch Anhang 3 der V vom 24. Nov. 2004 über die medizinische Beurteilung
+der Diensttauglichkeit und der Dienstfähigkeit, in Kraft seit 1. Jan. 2005 (SR 511.12).
+SR 511.12
 [AS 1994 2446, 1996 2676 Art. 14 3270, 1999 2893, 2000 1227 Anhang Ziff. II 12]
 [AS 1996 2676]
 
 13
 
 511.11
+Art. 30
 
 Wehrpflicht
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Mai 2002 in Kraft.
+
+14
+
+511.11
+
+Rekrutierung
 
 Anhang 1
 (Art. 3 Abs. 3)
@@ -1021,15 +1039,15 @@ Deutsch
 deutschsprachige Personen der Kantone
 Glarus, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Graubünden
 
-14
-
 Italienisch
 
 Einzugsgebiet
 
+15
+
 511.11
 
-Rekrutierung
+Wehrpflicht
 
 Anhang 2
 (Art. 29 Abs. 2)
@@ -1062,16 +1080,16 @@ Art. 18 Abs. 1 zweiter Satz
 41
 42
 
+16
+
 [AS 2000 330, 2001 124 Art. 12 Ziff. 1, 2002 723 Anhang 2 Ziff. 1 1453, 2003 237.
 AS 2003 1808 Art. 17 Abs. 1].
 SR 415.01. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 [AS 1998 2656, 2002 723 Anhang 2 Ziff. 3. AS 2004 4955 Art. 17 Abs. 1].
 
-15
+Rekrutierung
 
 511.11
-
-Wehrpflicht
 
 Art. 22 Bst. a
 ...
@@ -1100,14 +1118,14 @@ Art. 60 Abs. 1–4
 
 43
 
-16
-
 [AS 1999 2903, 2001 190 2197 Anhang Ziff. II 7, 2002 723 Anhang 2 Ziff. 4.
 AS 2003 4609 Art. 84 Bst. a].
 
-Rekrutierung
+17
 
 511.11
+
+Wehrpflicht
 
 Anhang 6
 2. Abschnitt: Zuständigkeit und Verfahren
@@ -1138,17 +1156,17 @@ Art. 28 Abs. 1
 45
 46
 
+18
+
 [AS 1995 706, 1996 163 Ziff. I – III, 2000 85 2860, 2001 3333.
 AS 2003 4731 Art. 8 Bst. a]
 [AS 1994 2646, 1997 2779 Ziff. II 33 2833 Art. 67, 1998 2677, 1999 4 Art. 28 Abs. 1.
 AS 2003 5147 Art. 42 Bst. a]
 SR 833.11. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
-17
-
 511.11
 
-Wehrpflicht
+Rekrutierung
 
 8. Verordnung vom 24. Dezember 195947 zur Erwerbsersatzordnung
 (EOV)
@@ -1163,9 +1181,15 @@ Rekrutierungstage
 
 47
 
-18
-
 [AS 1959 2143, 1964 337, 1969 315, 1973 2153, 1976 63, 1981 1020 Art. 5,
 1983 919 Art. 5, 1987 1397, 1992 1842, 1994 2177, 1996 2685 Anhang 3 Ziff. 9,
 1999 1854, 2002 723 Anhang 2 Ziff. 8 3350 3942, 2003 5215 Ziff. II, 2004 4377.
 AS 2005 1251 Art. 44 Ziff. 1]
+
+19
+
+511.11
+
+20
+
+Wehrpflicht

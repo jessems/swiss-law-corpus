@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/141"
 title: "Ordinanza del 10 aprile 2002 sul reclutamento (OREC)"
 short: "OREC"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/141/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-141-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/141/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-141-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul reclutamento
 511.11
 
 (OREC)
-del 10 aprile 2002 (Stato 29 novembre 2005)
+del 10 aprile 2002 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 3, 8 capoversi 1 e 2, 16 capoverso 2, 41 capoverso 3,
@@ -80,9 +80,10 @@ degli Svizzeri all’estero e delle persone con doppia cittadinanza, in vigore d
 
 Obbligo militare
 
-3 Il reclutamento delle candidate al Servizio della Croce Rossa è disciplinato dal-
+3 Il
 
-l’ordinanza del 19 ottobre 19946 sul Servizio della Croce Rossa.
+reclutamento delle candidate al Servizio della Croce Rossa è disciplinato
+dall’ordinanza del 19 ottobre 19946 sul Servizio della Croce Rossa.
 Art. 2
 
 Obiettivi del reclutamento
@@ -145,17 +146,18 @@ Informazione preliminare
 1 Nell’anno in cui compiono i 16 anni, tutti gli Svizzeri e tutte le Svizzere domiciliati
 
 in Svizzera ricevono dai Cantoni un’informazione preliminare scritta in merito agli
-obblighi e alle possibilità relativi alla prestazione del servizio nell’esercito, nel
 6
 
 2
 
-RS 513.52
+[RU 1994 2462, 1955 4317, 1999 589. RU 2006 4177 art. 14]. Vedi ora l’O
+del 29 set. 2006 sul Servizio della Croce Rossa (RS 513.52).
 
 511.11
 
 Reclutamento
 
+obblighi e alle possibilità relativi alla prestazione del servizio nell’esercito, nel
 servizio civile, nella protezione civile e nel Servizio della Croce Rossa nonché in
 merito all’istruzione premilitare.
 2 I Comuni forniscono gratuitamente ai Cantoni i dati personali necessari per la
@@ -176,7 +178,8 @@ compiono i 18 anni;
 b.
 
 le persone soggette all’obbligo di leva più anziane e le Svizzere che si sono
-annunciate per il servizio militare, fino al limite massimo d’età stabilito dall’articolo 8 capoverso 2 LM;
+annunciate per il servizio militare, fino al limite massimo d’età stabilito
+dall’articolo 8 capoverso 2 LM;
 
 c.
 
@@ -304,7 +307,7 @@ Differimento della partecipazione alle giornate di reclutamento
 sono presentate al comando di circondario del Cantone di domicilio.
 1bis La partecipazione alle giornate di reclutamento può essere differita al massimo
 
-sino al compimento del 22º anno d’età; dopodiché possono essere autorizzati soltan4
+sino al compimento del 22º anno d’età; dopodichè possono essere autorizzati soltan4
 
 511.11
 
@@ -777,9 +780,7 @@ notifica scritta.
 3 Su proposta delle autorità militari cantonali, esso nomina i membri della commis-
 
 sione per un periodo di quattro anni.
-4 Contro la decisione sul ricorso può essere presentato ricorso al Consiglio federale
-
-entro 30 giorni dalla notifica scritta. La decisione del Consiglio federale è definitiva.27
+4 ...27
 
 Sezione 3: Effetti dell’autorizzazione
 Art. 23
@@ -807,7 +808,9 @@ GrpEs, di prestare servizio militare con l’arma.
 
 27
 
-Nuovo testo giusta l’art. 44 dell’O del 10 dic. 2004 sui controlli militari (RS 511.22).
+Abrogato dal n. II 35 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
+del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
 
 11
 
@@ -880,7 +883,8 @@ protezione civile.
 Introdotta dall’all. 3 dell’O del 24 nov. 2004 concernente l’apprezzamento medico
 dell’idoneità al servizio e dell’idoneità a prestare servizio, in vigore dal 1° gen. 2005
 (RS 511.12).
-RS 511.22
+[RU 1999 941 2903 art. 121 n. 1, 2001 190 art. 121 n. 1. RU 2004 5299]. Vedi ora l’O del
+10 dic. 2004 sui controlli militari (RS 511.22).
 [RU 1994 2688, 1998 2678. RU 2003 5147 art. 42 lett. g]. Vedi ora l’O del 5 dic. 2003
 sulla protezione civile (RS 520.11).
 
@@ -929,10 +933,9 @@ organi di reclutamento di emanare istruzioni.
 
 nuovo sistema di reclutamento secondo la presente ordinanza, fino alla disponibilità
 operativa integrale dei centri di reclutamento.
-3 Per quanto riguarda il servizio civile, l’esecuzione avviene d’intesa con il Diparti-
 
-mento competente.
 31
+
 32
 33
 
@@ -941,9 +944,11 @@ mento competente.
 
 36
 
-RS 172.221.104.4
+[RU 1996 1343, 1999 2449, 2001 121. RU 2005 5607 art. 41]. Vedi ora l’O del
+2 dic. 2005 sul personale impiegato per la promozione della pace, il rafforzamento dei
+diritti dell'uomo e l'aiuto umanitario (RS 172.220.111.9).
 RS 172.221.104.41
-[RU 1998 2656, 2002 723 all. 2 n. 3. RU 2004 4955 art. 17 cpv. 1]. Ora: l’O del
+[RU 1998 2656, 2002 723 all. 2 n. 3. RU 2004 4955 art. 17 cpv. 1]. Vedi ora l’O del
 24 nov. 2004 concernente l’apprezzamento medico dell’idoneità al servizio e dell’idoneità
 a prestare servizio, in vigore dal 1° gen. 2005 (RS 511.12).
 Nuovo testo giusta l’art. 24 dell’O del 5 dic. 2003 sull’apprezzamento medico delle
@@ -959,6 +964,9 @@ RS 511.12
 
 Obbligo militare
 
+3 Per quanto riguarda il servizio civile, l’esecuzione avviene d’intesa con il Diparti-
+
+mento competente.
 4 I Cantoni provvedono alla registrazione delle persone soggette all’obbligo di leva
 
 nel controllo militare. Organizzano l’informazione preliminare e la giornata informativa destinata alle persone soggette all’obbligo di leva e convocano quest’ultime
@@ -1114,7 +1122,7 @@ Art. 18 cpv. 1
 
 [RU 2000 330, 2001 124 art. 12 cpv. 1, 2002 723 all. 2 n. 1 1453, 2003 237.
 RU 2003 1808 art. 17 cpv. 1]
-RS 415.01. La modificazione qui appresso é stata inserita nell’O menzionata.
+RS 415.01. La modifica qui appresso é inserita nell’O menzionata.
 [RU 1998 2656, 2002 723 all. 2 n. 3. RU 2004 4955 art. 17 cpv. 1].
 
 Reclutamento
@@ -1217,7 +1225,7 @@ Art. 12b
 45
 46
 
-RS 833.11. La modificazione qui appresso é stata inserita nell’O menzionata.
+RS 833.11. La modifica qui appresso é inserita nell’O menzionata.
 [RU 1959 2240, 1964 332, 1969 324, 1973 2153, 1976 63, 1978 420, 1981 1020 art. 5,
 1983 919 art. 5, 1987 1397, 1989 1233, 1990 1108, 1991 2123, 1992 1842, 1994 2177,
 1996 2685 appendice 3 n. 9, 1999 1854, 2002 3350 3942, 2003 5215 n. II, 2004 4377.
