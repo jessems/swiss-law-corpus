@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "923.11"
 title: "Fischereigesetz"
 lang: "de"
-version: "2003-05-01"
-source: "https://www.lexfind.ch/tolv/100161/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/100173/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19558"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 22 Absatz 2 des Bundesgesetzes vom 21. Juni 1991 über die Fischerei [SR 923.0]
 Artikel 699 Absatz 2 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 [SR 210] (ZGB)
 sowie in Ausführung von Artikel 31 Absatz 2 und 52 Absatz 1 Buchstabe d der Kantonsverfassung [BSG
-101.1] ,
+101.1],
 auf Antrag des Regierungsrates,
 beschliesst:
 1. Allgemeine Bestimmungen
@@ -25,16 +25,24 @@ Art. 1
 Zweck
 Die Vorschriften dieses Gesetzes bezwecken,
 a
-b
-c
-d
-e
 
 die natürliche Artenvielfalt und den Bestand einheimischer Fische, Krebse und Fischnährtiere
 sowie deren Lebensräume zu erhalten, zu verbessern oder nach Möglichkeit wiederherzustellen,
+
+b
+
 bedrohte Arten und Rassen von Fischen und Krebsen sowie deren Lebensräume zu schützen,
+
+c
+
 eine nachhaltige Nutzung der Fisch- und Krebsbestände zu gewährleisten,
+
+d
+
 das Fischereiregal des Kantons zu regeln und
+
+e
+
 die Berufs- und Angelfischerei sowie die Fischereiforschung zu fördern.
 
 Art. 2
@@ -70,30 +78,42 @@ Allgemeine Pflicht der Behörden
 1 Die Behörden des Kantons und der Gemeinden berücksichtigen bei der Erfüllung ihrer Aufgaben die
 
 Anliegen der Fischerei.
+
 2 Sie arbeiten bei der Beurteilung von Vorhaben, welche die Interessen der Fischerei berühren, eng mit
 
 der zuständigen Stelle der Volkswirtschaftsdirektion zusammen.
-
 2. Schutz und Nutzung
 2.1 Grundsatz
 Art. 5
 Der Kanton sorgt für die Erhaltung der natürlichen Artenvielfalt und des Bestandes einheimischer Fische,
 Krebse und Fischnährtiere sowie für eine nachhaltige Nutzung der Bestände, indem er
 a
-b
-c
-d
-e
-f
-g
 
 Schutz- und Schongebiete schafft;
+
+b
+
 Massnahmen für die Erhaltung und Verbesserung von Gewässern und Uferpartien unterstützt,
 die dem Laichen und Aufwachsen von Fischen und Krebsen dienen;
+
+c
+
 Massnahmen für die Wiederherstellung zerstörter Lebensräume unterstützt;
+
+d
+
 geeignete Lebensräume wiederbesetzt;
+
+e
+
 einen bestandeserhaltenden Besatz unterstützt;
+
+f
+
 eine einseitige Bewirtschaftung einzelner Arten oder Rassen verhindert und
+
+g
+
 eine Über- oder Unternutzung von Fisch- und Krebsbeständen verhindert.
 
 2.2 Schutzvorschriften
@@ -103,20 +123,24 @@ Erhaltung der Arten und Rassen
 
 Fische und Krebse mit dem Gefährdungsstatus 1 bis 3 leben, Fang- oder
 Bewirtschaftungsbeschränkungen und Fischereiverbote erlassen.
-2 Ist für den Schutz auch der Einbezug von Landabschnitten erforderlich, erfolgt deren Sicherung nach den
+2 Ist für den Schutz auch der Einbezug von Landabschnitten erforderlich, erfolgt deren Sicherung nach
 
-Vorschriften der Naturschutzgesetzgebung.
+den Vorschriften der Naturschutzgesetzgebung.
 Art. 7
 Wiederherstellung und Verbesserung der Lebensräume
 1 Der Kanton kann Anstrengungen der Trägerschaft der Wasserbaupflicht für die lokale Verbesserung und
 
 Wiederherstellung von Lebensräumen unterstützen, wenn
 a
-b
-c
 
 ein erheblicher fischereilicher Nutzen entsteht;
+
+b
+
 ein Laichgebiet geschaffen oder erschlossen wird oder
+
+c
+
 die Artenvielfalt erhöht wird.
 
 2 Die Planung und Durchführung der Massnahmen erfolgt in Zusammenarbeit mit der zuständigen Stelle
@@ -138,22 +162,27 @@ Stadium der Vorarbeiten zur Festsetzung der fischereitechnischen Massnahmen zu u
 3 Gleiches gilt für Projekte betreffend
 
 a
-b
-c
-d
 
 Meliorationen,
+
+b
+
 Kraftwerk- und Verkehrsanlagen,
+
+c
+
 Kies- und Wasserentnahmen und
+
+d
+
 andere erhebliche Eingriffe.
 
 Art. 9
-
 2. Zuständigkeit
 1 Die Erteilung der Bewilligung obliegt der zuständigen Stelle der Volkswirtschaftsdirektion.
-2 Erfordert das Vorhaben gleichzeitig weitere Bewilligungen, richten sich Zuständigkeit und Verfahren nach
+2 Erfordert das Vorhaben gleichzeitig weitere Bewilligungen, richten sich Zuständigkeit und Verfahren
 
-den Vorschriften des Koordinationsgesetzes.
+nach den Vorschriften des Koordinationsgesetzes.
 Art. 10
 Sanierungsmassnahmen
 1 Bei bestehenden Wassernutzungsanlagen, für deren Neuerstellung eine Konzession erforderlich wäre,
@@ -198,13 +227,13 @@ der Fische und Krebse gesichert ist und andererseits ein nachhaltiger Ertrag erz
 
 natürlichen Artenvielfalt eine übermässige Befischung und ein Überhandnehmen einzelner Arten
 verhindert werden.
+
 Art. 16
 Schongebiete
 1 Schongebiete sind Gewässer oder Gewässerabschnitte, in denen die Ausübung der Fischerei zeitweilig
 
 oder ganzjährig verboten ist.
 2 Schongebiete werden für eine ein- oder mehrjährige Dauer geschaffen.
-
 3 Sie können nach fischereibiologischen Erfordernissen in periodischen Abständen verlegt werden.
 
 Art. 17
@@ -241,9 +270,9 @@ Neubauten, Zutrittsverbote
 
 Regalgewässern erschweren oder verunmöglichen, bedarf einer Bewilligung der zuständigen Stelle der
 Volkswirtschaftsdirektion.
-2 Erfordert das Vorhaben gleichzeitig weitere Bewilligungen, richten sich Zuständigkeit und Verfahren nach
+2 Erfordert das Vorhaben gleichzeitig weitere Bewilligungen, richten sich Zuständigkeit und Verfahren
 
-den Vorschriften des Koordinationsgesetzes.
+nach den Vorschriften des Koordinationsgesetzes.
 3 Ein Zutrittsverbot, welches das Uferbegehungsrecht einschränkt, darf nur mit Zustimmung der
 
 zuständigen Stelle der Volkswirtschaftsdirektion erlassen werden.
@@ -254,31 +283,47 @@ Die Durchführung von gewerbsmässig veranstalteten Wettfischen ist verboten.
 Art. 23
 Grundsatz
 Bewirtschaftung, Aufzucht und Besatz sind auf einen gewässergerechten und nachhaltigen Ertrag
+
 auszurichten.
 Art. 24
 Sonderfänge
 Im Interesse der Bewirtschaftung und der Erhaltung der Artenvielfalt sowie der Bestände kann die
 zuständige Stelle der Volkswirtschaftsdirektion Sonderfänge bewilligen, durchführen oder anordnen,
-
 namentlich
 a
-b
-c
-d
-e
-f
-g
-h
-i
 
 zur Laichgewinnung,
+
+b
+
 zur Bewirtschaftung von Aufzuchtgewässern,
+
+c
+
 zur Bekämpfung von Krankheiten,
+
+d
+
 zur Bestandesregulierung,
+
+e
+
 zum Abfischen vor Ausführung technischer Eingriffe,
+
+f
+
 zur Grundlagenbeschaffung,
+
+g
+
 zu Ausbildungs- oder zu wissenschaftlichen Zwecken,
+
+h
+
 zur Entfernung nicht einheimischer oder standortfremder Fische und Krebse sowie
+
+i
+
 im Falle plötzlich auftretender Ereignisse wie Fischvergiftungen, Abtrocknungen oder
 Hochwasser.
 
@@ -318,6 +363,7 @@ durch Verpachtung aus.
 3 Vorbehalten bleiben die bestehenden privaten Fischereirechte.
 
 Art. 29
+
 Freiangelei
 Das Fischen vom Ufer aus ist am Brienzer-, Thuner- und Bielersee im Rahmen der
 Ausführungsvorschriften ohne Patent gestattet.
@@ -375,13 +421,13 @@ eine angemessene Bewirtschaftung und Pflege des Gewässers bietet.
 Art. 36
 Beilagen
 An Personen, welche ein Patent beziehen oder einen Pachtvertrag abschliessen, werden die
+
 massgeblichen Fischereivorschriften abgegeben.
 Art. 37
 Regalgebühren
 1. Grundsatz
 1 Der Kanton erhebt für die von ihm erteilten Patente Regalgebühren.
 2 Von Jugendlichen wird ein ermässigter Ansatz erhoben.
-
 3 Für Kollektivpatente werden lediglich Verwaltungsgebühren erhoben.
 
 Art. 38
@@ -456,13 +502,13 @@ Art. 42
 Bei Verhinderung an der Ausübung der Fischerei besteht kein Rechtsanspruch auf Rückerstattung der
 Gebühren.
 Art. 43
+
 7. Zweckbindung
 Mindestens fünf Prozent der Gebühreneinnahmen sind für Renaturierungs- und
 Bewirtschaftungsmassnahmen Dritter zu verwenden.
 Art. 44
 Private Fischereirechte
 1. Besitzstand, Erstehungs- und Enteignungsrecht
-
 1 Nachgewiesene private Fischereirechte werden in ihrem Bestand gewahrt.
 2 Der Kanton kann diese Rechte freihändig erwerben.
 3 Der Regierungsrat kann private Fischereirechte in Patentgewässern nach den Vorschriften der
@@ -480,11 +526,12 @@ Abgeltungen
 Der Kanton kann im Rahmen des Voranschlages Abgeltungen gewähren
 a
 
-b
-
 für Sanierungsmassnahmen bei konzessionsbedürftigen Anlagen, welche die Fischwanderung
 erschweren oder verhindern, falls diese Massnahmen ohne die Abgeltung wirtschaftlich nicht
 tragbar wären, sowie
+
+b
+
 für die Aufwendungen der Trägerschaft der Wasserbaupflicht für die Massnahmen zur
 Verbesserung der Lebensbedingungen der Fische, Krebse und Fischnährtiere sowie zur lokalen
 Wiederherstellung zerstörter Lebensräume, sofern diese Massnahmen ausschliesslich im
@@ -498,15 +545,23 @@ vertraglich beigezogenen Dritten Finanzhilfen bis zu 80 Prozent der Kosten gewä
 2 Er kann überdies Finanzhilfen bis zu 50 Prozent der Kosten gewähren für
 
 a
-b
-c
-d
-e
 
 Forschungsarbeiten,
+
+b
+
 die Information der Bevölkerung über die Pflanzen- und Tierwelt in Gewässern,
+
+c
+
 die Ausbildung der Jungfischerinnen und Jungfischer,
+
+d
+
 Massnahmen zur Förderung des Absatzes inländischer Fische und Krebse und
+
+e
+
 weitere gemeinnützige Bestrebungen der Berufsfischerei sowie von Privaten oder
 Personengemeinschaften, die sich mit den Anliegen der Fischerei befassen.
 
@@ -519,9 +574,10 @@ Rückforderung
 
 oder fordert gewährte Beiträge ganz oder teilweise zurück, falls die Beitragsempfängerin oder der
 Beitragsempfänger die Bedingungen und Auflagen missachtet.
-2 Sie kann in gleicher Weise vorgehen, falls die von der Beitragsempfängerin oder vom Beitragsempfänger
 
-erwartete Leistung nur teilweise oder nicht zeitgerecht erbracht wird.
+2 Sie kann in gleicher Weise vorgehen, falls die von der Beitragsempfängerin oder vom
+
+Beitragsempfänger erwartete Leistung nur teilweise oder nicht zeitgerecht erbracht wird.
 Art. 50
 Öffentlichkeitsarbeit
 1 Die zuständige Stelle der Volkswirtschaftsdirektion sorgt für eine angemessene Öffentlichkeitsarbeit zu
@@ -542,19 +598,25 @@ Aufsichtsorgane
 1 Die Fischereiaufsicht wird ausgeübt durch
 
 a
-b
-c
-d
 
 die kantonalen und die freiwilligen Fischereiaufseherinnen und -aufseher sowie subsidiär durch
 die [Fassung vom 25. 3. 2002]
+
+b
+
 übrigen kantonalen und kommunalen Polizeiorgane. [Fassung vom 25. 3. 2002]
-... [Aufgehoben am 25. 3. 2002]
+
+c
+
 ... [Aufgehoben am 25. 3. 2002]
 
-2 Die Aufsichtsorgane vertreten sich gegenseitig, wo es die Aufgabe erlaubt oder die Situation es erfordert.
+d
 
-[Fassung vom 25. 3. 2002]
+... [Aufgehoben am 25. 3. 2002]
+
+2 Die Aufsichtsorgane vertreten sich gegenseitig, wo es die Aufgabe erlaubt oder die Situation es
+
+erfordert. [Fassung vom 25. 3. 2002]
 3 Das Kantonsgebiet wird in Fischereiaufsichtskreise eingeteilt. [Entspricht dem bisherigen Absatz 2]
 
 Art. 53
@@ -572,11 +634,15 @@ Fischereiaufseherinnen und Fischereiaufseher.
 2 Die kantonalen Fischereiaufseherinnen und Fischereiaufseher sind insbesondere verantwortlich für
 
 a
-b
-c
 
 die Leitung der Aufsichtskreise,
+
+b
+
 den Betrieb der kantonalen Fischzuchtanlagen und
+
+c
+
 die Überwachung der Berufs- und Angelfischerei.
 
 3 Die zuständige Stelle der Volkswirtschaftsdirektion zieht zur Unterstützung der kantonalen
@@ -597,16 +663,19 @@ beratender Stimme teil.
 Art. 56
 Schadenberechnung
 1 Die Haftpflichtbestimmungen der Bundesgesetzgebung sind anwendbar.
-
 2 Bei der Berechnung des Schadens sind insbesondere zu berücksichtigen
 
 a
-b
-c
 
 die Verminderung des Ertragsvermögens der geschädigten Fischgewässer,
+
+b
+
 die Aufwendungen für die Durchführung von Massnahmen zur Wiederherstellung des
 ursprünglichen Zustandes und
+
+c
+
 die durch das Schadenereignis verursachten Umtriebe.
 
 Art. 57
@@ -620,9 +689,9 @@ Pächterinnen und Pächter von kantonalen Gewässern sind berechtigt, den ihnen 
 selbständig einzufordern, falls der Kanton hierauf verzichtet.
 Art. 59
 Streitigkeiten
-1 Die zuständige Stelle der Volkswirtschaftsdirektion macht ihre Ansprüche gegen die haftpflichtige Person
+1 Die zuständige Stelle der Volkswirtschaftsdirektion macht ihre Ansprüche gegen die haftpflichtige
 
-mittels Verfügung geltend.
+Person mittels Verfügung geltend.
 2 Das Verwaltungsgericht beurteilt öffentlichrechtliche Ansprüche von Privatpersonen gegen den Kanton
 
 im Klageverfahren.
@@ -632,31 +701,44 @@ Regierungsstatthalterin oder der Regierungsstatthalter im Klageverfahren.
 7. Strafbestimmungen
 Art. 60
 Übertretungen
-1 Mit Haft oder Busse bis zu 20 000 Franken wird bestraft, wer
+1 Mit Busse [Fassung vom 14. 12. 2004] bis zu 20 000 Franken wird bestraft, wer
 
 a
-b
-c
-d
-
-e
-f
-g
-h
 
 die Fischerei ohne Berechtigung ausübt;
+
+b
+
 ohne Bewilligung eine bewilligungspflichtige Handlung vornimmt oder eine Bewilligung verletzt;
+
+c
+
 eine Handlung begeht, die zu einer nachhaltigen Schädigung der Fische, Krebse oder
 Fischnährtiere führt;
+
+d
+
 die Vorschriften über die Schongebiete und -zeiten, die Fang- und
 Bewirtschaftungsbeschränkungen, die Fischereiverbote, die Sorgfaltspflichten, die Fang- und
 Hilfsgeräte, die Fangmethoden, die Fangmindestmasse, den Laichfischfang, den Fang von
 Köderfischen und Fischnährtieren, die Wettfischen, die Schutz- und Nutzungsvorschriften
 missachtet;
+
+e
+
 ohne Zustimmung der zuständigen Stelle der Volkswirtschaftsdirektion die Begehung der Ufer mit
 kantonalem Fischereirecht behindert oder verunmöglicht;
+
+f
+
 die Pflicht zur Führung und Einreichung der Fangstatistik missachtet;
+
+g
+
 die Vorschriften über die Beschränkung zur Ausübung von sportlichen Aktivitäten missachtet oder
+
+h
+
 einer unter Hinweis auf die Strafandrohung dieses Artikels an ihn gerichteten vollstreckbaren
 Anordnung nicht nachkommt.
 
@@ -667,7 +749,6 @@ Verjährung
 Verfolgung und Strafe der Übertretungen verjähren nach drei Jahren, in jedem Falle aber nach sechs
 Jahren.
 Art. 62
-
 Strafverfolgung
 1 Die Strafverfolgung obliegt den ordentlichen Behörden der Strafrechtspflege.
 2 Die zuständige Stelle der Volkswirtschaftsdirektion kann im Strafverfahren Parteirechte ausüben.
@@ -708,9 +789,10 @@ Vollzug
 1 Soweit dieses Gesetz nichts anderes bestimmt, obliegt der Vollzug der eidgenössischen und kantonalen
 
 Vorschriften der Fischereigesetzgebung der zuständigen Stelle der Volkswirtschaftsdirektion.
-2 Die zuständige Stelle der Volkswirtschaftsdirektion kann für die Erfüllung ihrer Aufgaben vertraglich Dritte
+2 Die zuständige Stelle der Volkswirtschaftsdirektion kann für die Erfüllung ihrer Aufgaben vertraglich
 
-beiziehen, namentlich für Renaturierungen und Bewirtschaftungsmassnahmen.
+Dritte beiziehen, namentlich für Renaturierungen und Bewirtschaftungsmassnahmen.
+
 3 Der Abschluss von Verträgen über die Fischerei in interkantonalen Gewässern obliegt dem
 
 Regierungsrat. Er kann die Befugnis an die Volkswirtschaftsdirektion übertragen.
@@ -720,15 +802,23 @@ Ausführungsverordnung
 2 Er erlässt Ausführungsvorschriften, insbesondere über
 
 a
-b
-c
-d
-e
 
 den Schutz vor Beeinträchtigungen während der Schonzeit,
+
+b
+
 die Beschränkung der Ausübung von sportlichen Aktivitäten in Gewässern,
+
+c
+
 allgemeine zeitliche Beschränkungen der Ausübung der Fischerei,
+
+d
+
 die Gewährung von Beiträgen,
+
+e
+
 Fang- und Bewirtschaftungsbeschränkungen sowie Fischereiverbote zum Schutz der
 gefährdeten Arten und Rassen sowie deren Lebensräume,
 
@@ -737,23 +827,55 @@ f
 die Vorbereitung und Durchführung von Massnahmen für Neuanlagen gemäss Artikel 9 Absatz 1
 des Bundesgesetzes über die Fischerei [SR 923.0] sowie von Verbesserungs- und
 Wiederherstellungsmassnahmen,
-g Fanggeräte und -methoden, einschliesslich der Grundsätze über die Festlegung der Anzahl der
+
+g
+
+Fanggeräte und -methoden, einschliesslich der Grundsätze über die Festlegung der Anzahl der
 von den Berufsfischern einzusetzenden Fanggeräte,
-h die Schongebiete,
+
+h
+
+die Schongebiete,
+
 i
+
 Fangzahlbeschränkungen,
-k die Sorgfaltspflichten beim Umgang mit Wassertieren,
+
+k
+
+die Sorgfaltspflichten beim Umgang mit Wassertieren,
+
 l
+
 den Fang von Laich- und Köderfischen sowie von Fischnährtieren,
+
 m Sonderfänge,
-n Fangstatistiken,
-o die Freiangelei,
-p die Abgabe von unpersönlichen Kollektivpatenten,
-q die Verpachtung der Fischgewässer, einschliesslich der Grundsätze über deren Bewirtschaftung
+n
+
+Fangstatistiken,
+
+o
+
+die Freiangelei,
+
+p
+
+die Abgabe von unpersönlichen Kollektivpatenten,
+
+q
+
+die Verpachtung der Fischgewässer, einschliesslich der Grundsätze über deren Bewirtschaftung
 sowie über die Ausübung der Fischerei in diesen,
-r die Aufteilung des Kantonsgebietes in Fischereiaufsichtskreise und
-s die Dauer der Schonzeiten und über die Fangmindestmasse unter Vorbehalt der
+
+r
+
+die Aufteilung des Kantonsgebietes in Fischereiaufsichtskreise und
+
+s
+
+die Dauer der Schonzeiten und über die Fangmindestmasse unter Vorbehalt der
 bundesrechtlichen Vorschriften.
+
 3 Er kann seine Befugnisse gemäss Absatz 2 Buchstabe e bis s an die Volkswirtschaftsdirektion
 
 übertragen.
@@ -774,23 +896,23 @@ Vorschriften zur Beschränkung der Ausübung sportlicher Aktivitäten *
 Bis der erforderliche Schutz in allgemeinverbindlich erklärten Vereinbarungen gemäss Artikel 14 Absatz 2
 geregelt ist, kann der Regierungsrat die notwendigen Einschränkungen nach Anhören der betroffenen
 Kreise durch Verordnung erlassen. [Durch die Redaktionskommission am 4. August 1995 in Anwendung von
+
 Artikel 25 des Publikationsgesetzes berichtigt.]
 
 Art. 71
 Anwendbares Recht
-Bei Inkrafttreten dieses Gesetzes hängige Verwaltungsverfahren sind nach neuem, hängige Strafverfahren
-nach altem Recht zu beurteilen.
+Bei Inkrafttreten dieses Gesetzes hängige Verwaltungsverfahren sind nach neuem, hängige
+Strafverfahren nach altem Recht zu beurteilen.
 Art. 72
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
 1. Gesetz vom 3. Dezember 1950 über die Nutzung des Wassers [Aufgehoben durch
-Wassernutzungsgesetz vom 23.11. 1997; BSG 752.41] :
+Wassernutzungsgesetz vom 23.11. 1997; BSG 752.41]:
 2. Gesetz vom 9. April 1967 über Jagd, Wild- und Vogelschutz [Aufgehoben durch G vom 25. 3. 2002
-über Jagd und Wildtierschutz; BSG 922.11] :
-3. Naturschutzgesetz vom 15. September 1992 [BSG 426.11] :
+über Jagd und Wildtierschutz; BSG 922.11]:
+3. Naturschutzgesetz vom 15. September 1992 [BSG 426.11]:
 Art. 73
 Aufhebung von Erlassen
-
 Folgende Erlasse werden aufgehoben:
 1. Gesetz vom 4. Dezember 1960 über die Fischerei,
 2. Gesetz vom 14. Dezember 1865 über die Bereinigung und den Loskauf der Fischezenrechte,
@@ -806,5 +928,10 @@ Vom Eidgenössischen Departement des Innern genehmigt am 13. September 1995
 RRB Nr. 3301 vom 29. November 1995:
 Inkraftsetzung auf den 1. Januar 1996
 Anhang
-21. 6. 1995 G BAG 95–110, in Kraft am 1. 1. 1996
-25. 3. 2002 G über Jagd und Wildtierschutz, BAG 02–68 (Art. 36), in Kraft am 1. 5. 2003
+21.6.1995 G
+BAG 95–110, in Kraft am 1. 1. 1996
+Änderungen
+25.3.2002 G
+über Jagd und Wildtierschutz, BAG 02–68 (Art. 36), in Kraft am 1. 5. 2003
+14.12.2004 G
+über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
