@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "842.6"
 title: "Gesetz betreffend individuelle Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/105300/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/105304/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20130"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 4. 2007 – 1
 
 842.6
 2
@@ -59,6 +59,7 @@ Gesuche diejenigen der Ausgleichskasse.
 2
 Sie sind verpflichtet, gemäss Rechnungsstellung der Gesundheitsdirektion1) auch während des Betriebsjahres Teilzahlungen an die Ausgleichskasse
 zu leisten.
+
 2. Abschnitt
 Prämienverbilligung
 § 42)
@@ -94,62 +95,105 @@ Fassung gemäss Änderung vom 27. März 2004 (GS 28, 191); in Kraft am 1. Jan. 2
 Massgebende Prämien
 Für die Berechnung des Anspruchs auf Prämienverbilligung sind Richtprämien massgebend, die der Regierungsrat pro Kalenderjahr festlegt. Dabei
 orientiert er sich an den Prämien für die gesetzliche Krankenpflegeversicherung.
-§6
+§ 61)
 Berechnung des Anspruchs im Allgemeinen
 1
-Die massgebenden Prämien werden verbilligt, soweit sie einen vom Regierungsrat festgelegten Prozentsatz der Summe aus dem reinen Einkommen
-und 10 % des reinen Vermögens übersteigen. Zum reinen Einkommen werden allfällig abgezogene Beiträge an die gebundene Selbstvorsorge (Säule 3a)
-hinzugerechnet, der pauschale Kinderabzug gemäss kantonalem Steuergesetz
-dagegen abgezogen.
+Die massgebenden Prämien werden verbilligt, soweit sie einen vom
+Regierungsrat festgelegten Prozentsatz des massgebenden Einkommens
+übersteigen. Das massgebende Einkommen entspricht der Summe aus dem
+Reineinkommen und 10 % des Reinvermögens, wobei allfällig abgezogene
+Beiträge an die gebundene Selbstvorsorge (Säule 3a) hinzugerechnet, der
+Kinderabzug dagegen abgezogen werden.
 2
-Massgebend sind nach kantonalem Steuerrecht die Steuerwerte der letzten Veranlagungsperiode bzw. der letzten Zwischenveranlagung. Bei Neuzuzügern sind die Werte der Nachtragssteuer-Erklärung massgebend. Der Regierungsrat regelt die Einzelheiten bei ausstehenden Veranlagungen, Zwischenveranlagungen und für Neuzuzüger.
+Massgebend für die Berechnung der Prämienverbilligung sind die
+Steuerfaktoren der rechtskräftigen Veranlagung der vorletzten Steuerperiode
+beziehungsweise der letzten Steuerperiode für neu zugezogene Personen.
 3
-Der Regierungsrat kann die Auszahlung von minimalen Prämienbeiträgen ausschliessen.
-§ 6bis 1)
+Der Regierungsrat kann die Auszahlung von minimalen Prämienbeiträgen ausschliessen und Obergrenzen für das massgebende Einkommen festlegen, ab denen nur noch ein reduzierter oder kein Anspruch mehr auf
+Prämienverbilligung besteht.
+§ 6bis 2)
 Berechnung des Anspruchs von Personen im Sinne von Art. 65a KVG
 1
 Die anspruchsberechtigte Person im Kanton Zug und ihre Familienangehörigen im Ausland haben einen Gesamtanspruch auf Prämienverbilligung.
 2
 Die Berechnung des Gesamtanspruchs erfolgt grundsätzlich nach den
 allgemeinen Vorschriften dieses Gesetzes. Für die Anrechnung der Prämien
-der Familienangehörigen und für die Ermittlung der Einkommen und Vermögen von Personen im Ausland gelten sinngemäss die Bestimmungen der Prämienverbilligung des Bundes für Personen im Ausland2). Wird das effektive
+der Familienangehörigen und für die Ermittlung der Einkommen und Vermögen von Personen im Ausland gelten sinngemäss die Bestimmungen der Prämienverbilligung des Bundes für Personen im Ausland3). Wird das effektive
 Vermögen nicht nachgewiesen, kann ermessensweise ein hypothetisches Vermögen zugrunde gelegt werden.
 3
 Die Auszahlung erfolgt an die anspruchsberechtigte Person in der
 Schweiz.
-§ 6ter 3)
-Neuberechnung
-1
-Liegt das massgebende Einkommen gemäss der dem Durchführungsjahr
-vorangehenden Steuerperiode 25 % tiefer als das massgebende Einkommen
-Eingefügt durch Änderung vom 25. April 2002 (GS 27, 409); in Kraft am 1. Juni 2002.
-SR 832.112.5
+
+Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 55); in Kraft am 1. Jan. 2007.
+Fassung gemäss Änderung vom 25. April 2002 (GS 27, 409); in Kraft am 1. Juni 2002.
 3)
-Fassung gemäss Änderung vom 27. Mai 2004 (GS 28, 191); in Kraft am 1. Jan. 2005.
+SR 832.112.5
 1)
 2)
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 4. 2007 – 1
 
 842.6
+§ 6ter 1)
+Neuberechnung
+1
+Liegt das massgebende Einkommen gemäss der dem Durchführungsjahr
+vorangehenden Steuerperiode 25 % tiefer als das massgebende Einkommen
 gemäss § 6 Abs. 2, wird auf begründetes Gesuch hin darauf abgestellt. Nach
 Vorliegen der rechtskräftigen Steuerveranlagung erfolgt die definitive Abrechnung.
 2
 Veränderungen der persönlichen, familiären und wirtschaftlichen Verhältnisse im Durchführungsjahr werden erst im Folgejahr berücksichtigt.
 §7
-Sonderregelungen1)
+Sonderregelungen2)
 1
 Für die Berechnung des Anspruchs von Personen, welche an der Quelle
 besteuert werden, ist das der Quellensteuer zugrundeliegende Einkommen
 massgebend.
 2
-Bei Personen, welche Ergänzungsleistungen zur AHV/IV beziehen oder
-wirtschaftliche Sozialhilfe gemäss §§ 19 und 20 des Gesetzes über die Sozialhilfe im Kanton Zug vom 16. Dezember 19822) beziehen und bei Frauen,
-welche gemäss Gesetz über die Ausrichtung kantonaler Mutterschaftsbeiträge Anspruch auf Mutterschaftsbeiträge haben, werden die massgebenden Prämien voll vergütet, sofern die Voraussetzungen gemäss § 4 Abs. 3 dieses Gesetzes erfüllt sind.1)
+Personen, welche Ergänzungsleistungen zur AHV/IV erhalten, werden
+die massgebenden Prämien während dem Bezug der Ergänzungsleistungen
+voll vergütet.
 3
-Der Regierungsrat regelt die Bedingungen der Anspruchsberechtigung
-von selbstständig besteuerten Personen in Ausbildung.
+Personen, welche wirtschaftliche Sozialhilfe gemäss §§ 19 und 20 des
+Gesetzes über die Sozialhilfe im Kanton Zug vom 16. Dezember 19823) beziehen, haben Anspruch auf Prämienverbilligung, soweit die Einwohner- oder
+Bürgergemeinden ausstehende oder laufende Prämien im Durchführungsjahr
+bezahlen müssen, höchstens jedoch bis zur massgebenden Prämie.
+4
+Frauen, welche Mutterschaftsbeiträge gemäss dem Gesetz über die Ausrichtung kantonaler Mutterschaftsbeiträge4) erhalten, werden die massgebenden Prämien während dem Bezug der Beiträge voll vergütet.
+§ 7bis 2)
+Kinder und junge Erwachsene in Ausbildung
+1
+Junge Erwachsene in Ausbildung haben zusammen mit ihren Eltern
+einen Gesamtanspruch auf Prämienverbilligung, sofern für sie ein Kinderabzug gewährt wird.
+2
+Steht mehreren Personen ein Gesamtanspruch zu, so wird für Kinder und
+junge Erwachsene in Ausbildung mindestens die Hälfte der für sie massgebenden Prämie verbilligt. Beträgt der gemäss § 6 berechnete Gesamtanspruch
+weniger als dieser Mindestanspruch, so wird der Mindestanspruch vergütet.
+Fassung gemäss Änderung vom 27. Mai 2004 (GS 28, 191); in Kraft am 1. Jan. 2005.
+Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 55); in Kraft am 1. Jan. 2007.
+3)
+BGS 861.4
+4)
+BGS 826.25
+1)
+2)
+
+4
+
+842.6
+3
+Steht einer oder einem jungen Erwachsenen in Ausbildung ein selbstständiger Anspruch auf Prämienverbilligung zu, so wird mindestens die Hälfte der massgebenden Prämie vergütet.
+
+§ 7ter 1)
+Anwendung des kantonalen Steuergesetzes
+Folgende Rechtsbegriffe dieses Gesetzes richten sich nach dem kantonalen Steuergesetz2):
+a) das Reineinkommen gemäss § 6 Abs. 1,
+b) das Reinvermögen gemäss § 6 Abs. 1,
+c) Beiträge an die gebundene Selbstvorsorge (Säule 3a) gemäss § 6 Abs .1,
+d) der Kinderabzug gemäss § 6 Abs. 1 und § 7bis Abs. 1,
+e) Steuerperioden gemäss § 6 Abs. 2 und § 6ter Abs. 1,
+f) Ausbildung gemäss § 7bis.
 
 3. Abschnitt
 Verfahren
@@ -166,16 +210,17 @@ Auskunfts- und Schweigepflicht
 1
 Personen, die Anspruch auf Prämienverbilligung erheben, ihre gesetzlichen oder bevollmächtigten Vertreter sowie die Krankenversicherer haben
 den zuständigen Organen die nötigen Auskünfte wahrheitsgetreu zu erteilen,
+nötigenfalls zu belegen und eingetretene Änderungen mitzuteilen. Soweit erforderlich, haben sie Behörden und Institutionen zur Auskunfterteilung zu ermächtigen.
 1)
 2)
 
-4
+Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 55); in Kraft am 1. Jan. 2007.
+BGS 632.1
 
-Fassung gemäss Änderung vom 27. Mai 2004 (GS 28, 191); in Kraft am 1. Jan. 2005.
-BGS 861.4
+5
+2. A. – 1. 4. 2007 – 1
 
 842.6
-nötigenfalls zu belegen und eingetretene Änderungen mitzuteilen. Soweit erforderlich, haben sie Behörden und Institutionen zur Auskunfterteilung zu ermächtigen.
 2
 Die Verwaltungs- und Rechtspflegeorgane des Kantons und der Gemeinden, die Versicherer sowie Stellen oder Personen, die anspruchsberechtigte Personen unterstützen, haben den Organen der Prämienverbilligung kostenlos die erforderlichen Auskünfte zu erteilen und die nötigen Unterlagen
 einzureichen.
@@ -183,6 +228,7 @@ einzureichen.
 Alle Personen, die mit dem Vollzug dieses Gesetzes betraut sind, haben
 über ihre Wahrnehmungen Verschwiegenheit zu bewahren. Art. 50 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung ist sinngemäss
 anwendbar.
+
 § 10
 Bescheinigung
 1
@@ -212,12 +258,12 @@ Vorprüfung des Gesuches
 Die zuständige Gemeindestelle prüft die eingereichten Gesuche auf
 Vollständigkeit, kontrolliert die Richtigkeit der Personalien und veranlasst die
 notwendigen Ergänzungen und zusätzlichen Abklärungen.
+
 1)
 
-Fassung gemäss Änderung vom 27. Mai 2004 (GS 28, 191); in Kraft am 1. Jan. 2005.
+6
 
-5
-2. A. – 1. 1. 2007 – 0
+Fassung gemäss Änderung vom 27. Mai 2004 (GS 28, 191); in Kraft am 1. Jan. 2005.
 
 842.6
 2
@@ -259,7 +305,8 @@ Die Versicherer bringen die Prämienbeiträge von den Prämien des laufenden Jah
 2
 Die Versicherer weisen die Prämienverbilligung gegenüber den anspruchsberechtigten versicherten Personen im Einzelfall aus. Sie haben der
 Ausgleichskasse über die Verwendung der Prämienbeiträge Rechenschaft abzulegen. Diese kann besondere Kontrollen anordnen.
-6
+7
+2. A. – 1. 4. 2007 – 1
 
 842.6
 § 17
@@ -296,10 +343,9 @@ begründet Beschwerde geführt werden.
 
 1)
 
-BGS 311.1
+8
 
-7
-2. A. – 1. 1. 2007 – 0
+BGS 311.1
 
 842.6
 5. Abschnitt
@@ -319,7 +365,8 @@ Kantonsverfassung am 1. Januar 1995 in Kraft.
 1)
 2)
 
-8
-
 GS 20, 125
 GS 15, 469; die Änderung ist mit dem StG vom 25. Mai 2000 obsolet.
+
+9
+2. A. – 1. 4. 2007 – 1
