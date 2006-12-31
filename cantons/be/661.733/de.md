@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.733"
 title: "Verordnung über den Bezug und die Verzinsung von Abgaben und anderen zum Inkasso übertragenen Forderungen, über Zahlungserleichterungen, Erlass sowie Abschreibungen infolge Uneinbringlichkeit"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/109278/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/109291/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20539"
 format: "pdf"
 ---
@@ -34,8 +34,8 @@ Abschreibungen infolge Uneinbringlichkeit, soweit nicht die Bundesgesetzgebung e
 Art. 2
 Fälligkeit
 1. Raten
-Die Raten für die periodischen Kantons-, Gemeinde- und Kirchensteuern der natürlichen Personen werden
-wie folgt fällig:
+Die Raten für die periodischen Kantons-, Gemeinde- und Kirchensteuern der natürlichen Personen
+werden wie folgt fällig:
 a
 
 die erste Rate am 10. Juni,
@@ -122,8 +122,8 @@ Festsetzung weiter. [Fassung vom 29. 10. 2003]
 
 Art. 13
 5. Betroffenes Steuerjahr
-Der vom Regierungsrat festgesetzte Zinssatz für Verzugs- und Vergütungszinsen bleibt für das betreffende
-Steuerjahr unverändert.
+Der vom Regierungsrat festgesetzte Zinssatz für Verzugs- und Vergütungszinsen bleibt für das
+betreffende Steuerjahr unverändert.
 Art. 14
 6. Entscheid
 Unter einem Entscheid im Zusammenhang mit der Zinsberechnung ist jede Festsetzung und Veränderung
@@ -206,8 +206,8 @@ steuerpflichtige Person überwälzt werden.
 3. Zahlungserleichterungen
 Art. 27
 Ziel und Zweck
-Zahlungserleichterungen sollen zeitlich beschränkte, erhebliche Zahlungsschwierigkeiten beheben, die das
-wirtschaftliche Fortkommen gefährden.
+Zahlungserleichterungen sollen zeitlich beschränkte, erhebliche Zahlungsschwierigkeiten beheben, die
+das wirtschaftliche Fortkommen gefährden.
 Art. 28
 Anspruch
 Sind die gesetzlichen Voraussetzungen erfüllt, so hat die steuerpflichtige Person Anspruch auf
@@ -593,11 +593,9 @@ Bern, 18. Oktober 2000
 Im Namen des Regierungsrates
 Die Präsidentin: Andres
 Der Staatsschreiber: Nuspliger
-Anhang I [Eingefügt am 29. 10. 2003]
-Für das Steuerjahr 2004 gilt für den Verzugs- und den Vergütungszins der Prozentsatz gemäss
-nachstehender Tabelle: [Die Tabelle enthält pro memoria noch immer gültige Zinssätze der früheren
-Steuerjahre]
-
+Anhang I [Fassung vom 29. 11. 2006]
+Für das Steuerjahr 2007 gilt für den Verzugs- und Vergütungszins der Prozentsatz gemäss nachstehender
+Tabelle: [Die Tabelle enthält pro memoria noch immer gültige Zinssätze der früheren Steuerjahre 1996 bis 2006]
 Steuerjahr
 
 Verzugs- und
@@ -608,93 +606,75 @@ Steuerjahr
 Verzugs- und
 Vergütungszinssatz
 
-2004
+2007
+
+3,5
+
+2001 [RRB vom
+
+4,25
+
+20.12.2000 für das
+Steuerjahr 2001]
+
+2006
 
 3,25
 
-1998 [RRB vom
+2000 [RRB vom
+
+4
+
+14.12.1999 für das
+Steuerjahr 2000]
+
+2005
+
+3,25
+
+1999 [RRB vom
+
+4
+
+20.12.1998 für das
+Steuerjahr 1999]
+
+2004 [Änderung
+
+3,25
+
+Bezugsverordnung vom
+29. Oktober 2003]
+
+2003 [Verordnung vom
 
 4
 
 22.10.1997 für das
 Steuerjahr 1998]
 
-2003
-
 3,5
 
-2002 [RRB
+27.11.2002 über Verzugsund Vergütungszins bei
+den direkten Steuern
+(BSG 661.738.2) für das
+Steuerjahr 2003]
 
-3,75
+2002 [RRB vom
 
-vom 19.12.2001
-für das
-Steuerjahr
-2002]
+1998 [RRB vom
 
-2001 [RRB
-
-4,25
-
-1996 [RRB vom
-
-5
-
-1995 [RRB vom
-
-5
-
-14.12.1994 für das
-Steuerjahr 1995]
-
-4
-
-vom 14.12.1999
-für das
-Steuerjahr
-2000]
-
-1999 [RRB
+1997 [RRB vom
 
 4,5
 
-14.12.1994 unverändert für
-das Steuerjahr 1996]
-
-vom 20.12.2000
-für das
-Steuerjahr
-2001]
-
-2000 [RRB
-
-1997 [RRB vom
 13.11.1996 für das
 Steuerjahr 1997]
 
-[Verordnung
-vom 27.11.2002
-über Verzugsund
-Vergütungszins
-bei den direkten
-Steuern (BSG
-661.738.2) für
-das Steuerjahr
-2003]
+3,75
 
-1994 [RRB vom
-
-5
-
-22.12.1993 für das
-Steuerjahr 1994]
-
-4
-
-vom 20.10.1998
-für das
-Steuerjahr
-1999]
+19.12.2001 für das
+Steuerjahr 2002]
 
 Anhang II
 18.10.2000 V
@@ -704,9 +684,12 @@ BAG 00–101, in Kraft am 1. 1. 2001
 BAG 03–107, in Kraft am 1. 1. 2004
 10.11.2004 V
 BAG 04–99, in Kraft am 1. 1. 2005
+29.11.2006 V
+BAG 07–15, in Kraft am 1. 1. 2007
 
-1993 [RRB vom
-06.01.1993 für das
-Steuerjahr 1993]
+1996 [RRB vom
+14.12.1994
+unverändert für das
+Steuerjahr 1996]
 
-6,5
+5
