@@ -4,8 +4,8 @@ sr: "817.022.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/801"
 title: "Ordinanza del DFI del 23 novembre 2005 sulle derrate alimentari di origine animale"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/801/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-801-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/801/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-801-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulle derrate alimentari di origine animale
 
 817.022.108
 
-del 23 novembre 2005 (Stato 27 dicembre 2005)
+del 23 novembre 2005 (Stato 12 dicembre 2006)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 4 capoverso 2, 26 capoversi 2 e 5 e 27 capoverso 3 dell’ordinanza
@@ -31,16 +31,16 @@ Oggetto e campo d’applicazione
 
 mente la carne, il pesce, il latte, le uova e il miele, nonché i prodotti derivati, ne
 stabilisce i requisiti e ne disciplina la particolare caratterizzazione.
-2 Sono considerati derrate alimentari di origine animale anche i molluschi bivalvi,
+2 I molluschi bivalvi, gli echinodermi, i tunicati e gasteropodi marini vivi destinati al
 
-gli echinodermi, i tunicati e gasteropodi marini vivi destinati al consumo umano
-nonché altri animali consegnati vivi ai consumatori e preparati a tal fine.
+consumo umano, nonché altri animali consegnati vivi ai consumatori e preparati a tal
+fine, sono parimenti considerati derrate alimentari di origine animale.2
 3 I requisiti concernenti i grassi di origine animale e i ciccioli sono disciplinati
 
-dall’ordinanza del DFI del 23 novembre 20052 concernente l’olio e il grasso commestibili nonché i prodotti da essi ottenuti.
+dall’ordinanza del DFI del 23 novembre 20053 concernente l’olio e il grasso commestibili nonché i prodotti da essi ottenuti.
 4 I requisiti d’igiene concernenti le derrate alimentari di origine animale sono disci-
 
-plinati dall’ordinanza del DFI del 23 novembre 20053 sui requisiti igienici.
+plinati dall’ordinanza del DFI del 23 novembre 20054 sui requisiti igienici.
 Art. 2
 
 Specie animali ammesse
@@ -59,8 +59,11 @@ RU 2005 6043
 1
 RS 817.02
 2
-RS 817.022.105
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
 3
+RS 817.022.105
+4
 RS 817.024.1
 
 1
@@ -192,16 +195,19 @@ volatili:
 caruncola),
 2. esofago,
 3. gozzo,
-4. frattaglie,
+4.5 frattaglie, ad eccezione del fegato, del cuore e del ventriglio,
 5. organi genitali,
 6. piume.
 
 2 L’impiego delle parti di animali di cui agli articoli 179d e 180c dell’ordinanza del
 
-27 giugno 19954 sulle epizoozie per fabbricare gelatina commestibile, sevo o prodotti a base di sevo o per produrre aminoacidi e peptidi è vietato.
+27 giugno 19956 sulle epizoozie per fabbricare gelatina commestibile, sevo o prodotti a base di sevo o per produrre aminoacidi e peptidi è vietato.
 
-4
+5
+6
 
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
 RS 916.401
 
 3
@@ -210,7 +216,7 @@ RS 916.401
 
 Derrate alimentari e oggetti d'uso
 
-Sezione 3: Materie prime per carne macinata e preparati di carne
+Sezione 3: Carne macinata e preparati di carne7
 Art. 5
 1 Per la fabbricazione di carne macinata e di preparati di carne può essere utilizzata
 
@@ -250,9 +256,19 @@ b.
 
 carne di suini e volatili separata meccanicamente.
 
+4 Il responsabile assicura che la carne macinata adempia i requisiti di cui all’alle-
+
+gato 1a.8
+
 Sezione 4: Stomaci, vesciche e intestini trattati
 Art. 6
 Gli stomaci, le vesciche e gli intestini possono essere utilizzati unicamente se:
+
+7
+8
+
+4
+
 a.
 
 provengono da animali che sono stati macellati in un macello autorizzato e
@@ -267,6 +283,15 @@ c.
 dopo il trattamento di cui alla lettera b sono state prese misure adeguate per
 impedire la ricontaminazione.
 
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+
+Derrate alimentari di origine animale
+
+817.022.108
+
 Sezione 5: Carne separata meccanicamente
 Art. 7
 1 La carne separata meccanicamente è un prodotto ottenuto mediante rimozione
@@ -276,12 +301,6 @@ muscolo-fibrosa.
 2 La carne separata meccanicamente può essere ottenuta solo da carne secondo
 
 l’articolo 3 capoverso 1.
-4
-
-Derrate alimentari di origine animale
-
-817.022.108
-
 3 Non possono essere utilizzate:
 
 a.
@@ -299,7 +318,17 @@ le zampe, la pelle del collo e la testa dei volatili.
 
 4 Sono fatti salvi gli articoli 179d capoverso 5 e 180c capoverso 5 dell’ordinanza del
 
-27 giugno 19955 sulle epizoozie.
+27 giugno 19959 sulle epizoozie.
+5 Il tenore di calcio della carne separata meccanicamente:
+
+a.
+
+non deve superare lo 0,1 % (= 100 mg per 100g o 1 000 ppm) del prodotto
+fresco;
+
+b.
+
+è determinato secondo un metodo standardizzato internazionalmente riconosciuto.10
 
 Sezione 6: Caratterizzazione
 Art. 8
@@ -309,6 +338,10 @@ Denominazione specifica
 1 La denominazione specifica per la carne, i preparati di carne e i prodotti a base di
 
 carne deve comprendere:
+
+9
+10
+
 a.
 
 l’indicazione delle specie animali dalle quali proviene la carne;
@@ -322,6 +355,20 @@ ramo specifico,
 carne usuale nel ramo specifico) da consumare cotto» per i preparati di
 carne che devono essere scaldati prima del consumo (per prodotti di
 carne macinata crudi, salsicce crude, ecc.),
+
+RS 916.401
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+
+5
+
+817.022.108
+
+Derrate alimentari e oggetti d'uso
+
+2bis.11 «preparato a base di carne (oppure la denominazione delle parti della
+carne usuale nel ramo specifico) da consumare crudo» per prodotti a
+base di carne che possono essere consumati crudi (Tartar ecc.),
 3. «prodotto a base di carne (oppure la denominazione delle parti della
 carne usuale nel ramo specifico) da consumare cotto» per prodotti a
 base di carne che devono essere scaldati prima del consumo (per prodotti salmistrati da cuocere, ecc.),
@@ -331,33 +378,21 @@ base di carne che possono essere consumati crudi (prodotti salmistrati
 crudi, insaccati crudi ecc.),
 5. «prodotto a base di carne (oppure la denominazione delle parti della
 carne usuale nel ramo specifico) cotto» per tutti i prodotti a base di carne cotti (per prodotti salmistrati cotti, salsicce scottate e insaccati scottati, salsicce cotte e insaccati cotti, pasticci, terrine, mousse ecc.).
-
 2 Se il prodotto non può essere assegnato a nessuno dei gruppi di prodotti menzionati
 
 nel capoverso 1 lettera b, al loro posto vanno indicati la tecnologia di fabbricazione
 o il genere di trattamento.
 3 Nella denominazione specifica dei preparati di carne e dei prodotti a base di carne
 devono essere inoltre indicati gli ingredienti non abituali estranei alla carne.
+4 Invece di una denominazione specifica ai sensi del capoverso 1, le seguenti deno-
 
-5
-
-RS 916.401
-
-5
-
-817.022.108
-
-Derrate alimentari e oggetti d'uso
-
-4 Invece di una denominazione specifica secondo i capoversi 1 o 2, le seguenti
-
-denominazioni possono essere impiegate come denominazioni specifiche soltanto
-per i seguenti prodotti a base di carne: sanguinaccio (sanguinaccio alla panna), carne
+minazioni possono essere impiegate come denominazioni specifiche soltanto per i
+seguenti prodotti a base di carne: sanguinaccio (sanguinaccio alla panna), carne
 secca dei Grigioni, cervelas, fleischkäse, salsiccia di vitello da arrostire, landjäger,
 salsiccia di fegato, salsiccia di Lione, mortadella, pancetta piana, prosciutto crudo,
 salame (Milano, Nostrano, Varzi), prosciutto (cotto contadino, cotto di coscia, cotto
 di spalla, cotto sottovuoto), schüblig, salsiccia di maiale da arrostire, carne secca del
-Ticino, carne secca del Vallese, salsicce di Vienna.
+Ticino, carne secca del Vallese, salsicce di Vienna.12
 5 Non è necessario indicare le specie animali per i prodotti a base di carne che sono
 
 costituiti esclusivamente da carne di animali delle specie bovina o suina e quando
@@ -371,20 +406,34 @@ Ulteriore caratterizzazione
 1 Nell’elenco degli ingredienti dei preparati di carne e dei prodotti a base di carne gli
 
 ingredienti carnei devono essere indicati nel seguente modo:
+
+11
+12
+
+6
+
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+
+Derrate alimentari di origine animale
+
+817.022.108
+
 a.
 
-carne muscolare: «carne di …6»; se per tale ingrediente sono superati i valori
-massimi per le parti di grasso e tessuto connettivo fissati nell’allegato 1 e
-sono soddisfatti tutti gli altri criteri di cui all’articolo 3 capoverso 5, la parte
-di carne muscolare deve essere ridotta adeguatamente e l’elenco degli ingredienti deve essere completato con l’indicazione dell’ingrediente grasso o tessuto connettivo;
+carne muscolare: «carne di …13»; se per tale ingrediente sono superati i valori massimi per le parti di grasso e tessuto connettivo fissati nell’allegato 1
+e sono soddisfatti tutti gli altri criteri di cui all’articolo 3 capoverso 5, la parte di carne muscolare deve essere ridotta adeguatamente e l’elenco degli ingredienti deve essere completato con l’indicazione dell’ingrediente grasso o
+tessuto connettivo;
 
 b.
 
-frattaglie (organi): «…7 (indicazione dell’organo)»;
+frattaglie (organi): «…14 (indicazione dell’organo)»;
 
 c.
 
-tessuto grasso: «grasso di …8»;
+tessuto grasso: «grasso di …15»;
 
 d.
 
@@ -393,7 +442,7 @@ specie animali;
 
 e.
 
-carne separata meccanicamente: «carne separata meccanicamente di …9».
+carne separata meccanicamente: «carne separata meccanicamente di …16».
 
 2 Stomaci, vesciche e intestini trattati devono essere dichiarati indicando la specie
 
@@ -401,14 +450,6 @@ animale da cui derivano.
 3 Gli involucri degli insaccati devono essere dichiarati nell’elenco degli ingredienti
 
 nel seguente modo:
-
-6
-7
-8
-9
-
-6
-
 a.
 
 per gli involucri di insaccati di budello naturale o artificiale non atti al consumo: «involucro non atto al consumo»;
@@ -418,28 +459,135 @@ b.
 involucri di insaccati colorati o trattati con massa d’immersione: «involucro
 colorato».
 
-Specie animale
-Specie animale
-Specie animale
-Specie animale
+4 Per quanto concerne la carne macinata, i preparati di carne o i prodotti a base di
 
-Derrate alimentari di origine animale
+carne da consumare cotti e i preparati di carne con carne separata meccanicamente,
+destinati a essere consegnati ai consumatori, sugli imballaggi e sugli involucri deve
+figurare l’indicazione che tali prodotti devono essere cotti completamente prima del
+consumo.17
+5 Sugli imballaggi e gli involucri della carne, dei preparati di carne e dei prodotti a
+
+base di carne non destinati a essere consegnati ai consumatori, deve figurare una
+datazione ai sensi degli articoli 12 e 14 dell’ordinanza del DFI del 23 novembre
+200518 sulla caratterizzazione e la pubblicità delle derrate alimentari (OCDerr).
+Invece della data minima di conservabilità o della data di consumo può essere indicata:
+
+13
+14
+15
+16
+17
+18
+19
+
+a.
+
+per la carne: la data di imballaggio;
+
+b.
+
+per i preparati di carne o per i prodotti a base di carne: la data di fabbricazione.19
+
+Specie animale
+Specie animale
+Specie animale
+Specie animale
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+RS 817.022.21
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+
+7
 
 817.022.108
 
-4 Sugli imballaggi e gli involucri contenenti carne macinata di pollame o di solipedi
-o preparati di carne con carne separata meccanicamente e destinati direttamente al
-consumatore deve figurare l’indicazione che tali prodotti devono essere cotti prima
-del consumo.
-5 Sugli imballaggi e gli involucri della carne, dei preparati di carne o dei prodotti a
+Derrate alimentari e oggetti d'uso
 
-base di carne non destinati a essere consegnati ai consumatori deve figurare una
-datazione ai sensi degli articoli 12 e 14 dell’ordinanza del DFI del 23 novembre
-200510 sulla caratterizzazione delle derrate alimentari (OCDerr).
 6 L’affumicatura, il condimento, la marinatura o l’impanatura di carne e prodotti a
 
 base di carne non sono considerati una lavorazione o trasformazione sufficienti
 secondo l’articolo 15 capoverso 3 OCDerr.
+7 Sugli imballaggi e gli involucri della carne macinata devono inoltre figurare le
+
+seguenti indicazioni di cui all’allegato 1a:
+a.
+
+«tenore di grasso inferiore a ...»,
+
+b.
+
+«rapporto tessuto connettivo e proteine di carne inferiore a ...».20
+
+8 Gli imballaggi e gli involucri della carne di cui all’articolo 31 capoverso 2 lettera b
+
+dell’ordinanza del 23 novembre 200521 concernente la macellazione e il controllo
+delle carni, che non è stata sottoposta all’esame trichinoscopico, devono essere
+caratterizzati per la consegna al consumatore con un contrassegno definito nell’allegato 7. I preparati di carne o i prodotti a base di carne preconfezionati che sono stati
+fabbricati con tale carne devono anch’essi essere contrassegnati in tal modo.22
+9 Sugli imballaggi e sugli involucri della carne macinata e dei preparati di carne da
+consumare cotti, nonché dei prodotti a base di carne di pollame da consumare cotti,
+che adempiono i requisiti microbiologici per Salmonella spp. secondo l’allegato 1
+dell’ordinanza del DFI del 23 novembre 200523 sui requisiti igienici e che sono
+destinati solamente alla vendita sul mercato svizzero, deve figurare per la consegna
+ai consumatori un contrassegno definito nell’allegato 8.24
+
+Sezione 7:25 Restrizioni all’esportazione
+Art. 9a
+La carne, i preparati di carne e i prodotti a base di carne caratterizzati secondo
+l’articolo 9 capoversi 8 e 9 non devono essere esportati nei seguenti Stati:
+
+20
+21
+22
+23
+24
+25
+
+8
+
+a.
+
+Stati membri dell’Unione Europea e dello Spazio economico europeo;
+
+b.
+
+Stati Uniti d’America;
+
+c.
+
+Canada;
+
+d.
+
+Cile;
+
+e.
+
+Nuova Zelanda;
+
+f.
+
+San Marino;
+
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+RS 817.190
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+RS 817.024.1
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+Introdotta dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+
+Derrate alimentari di origine animale
+
+g.
+
+817.022.108
+
+Andorra.
 
 Capitolo 3: Prodotti di carne
 Sezione 1: Gelatina
@@ -486,8 +634,6 @@ pelli e spine di pesce.
 
 2 Le materie prime menzionate nel capoverso 1 lettere a–e devono provenire da:
 
-10
-
 a.
 
 animali macellati in un macello autorizzato e risultati idonei al consumo
@@ -496,14 +642,6 @@ umano in seguito all’ispezione della carne; o
 b.
 
 selvaggina risultata idonea al consumo umano.
-
-RS 817.022.21
-
-7
-
-817.022.108
-
-Derrate alimentari e oggetti d'uso
 
 3 L’uso di pelli che non sono destinate alla produzione di derrate alimentari e che
 
@@ -526,6 +664,12 @@ Requisiti
 1 Per la produzione di collagene destinato a essere utilizzato in derrate alimentari
 
 possono essere impiegate solo le seguenti materie prime:
+9
+
+817.022.108
+
+Derrate alimentari e oggetti d'uso
+
 a.
 
 pelli di ruminanti tenuti come animali da reddito;
@@ -569,12 +713,6 @@ le altre specie animali (p. es. «gelatina commestibile di manzo»).
 «gelatina idonea al consumo umano» o «collagene idoneo al consumo umano»,
 come pure della data di fabbricazione.
 
-8
-
-Derrate alimentari di origine animale
-
-817.022.108
-
 Capitolo 4: Molluschi, echinodermi, tunicati e gasteropodi vivi
 Art. 15
 
@@ -605,13 +743,19 @@ rimanere chiusi fino alla consegna al consumatore.
 
 rivolta verso il basso.
 Art. 16
+1
 
 Denominazione specifica
 
-1
-
 La denominazione specifica di molluschi, echinodermi, tunicati e gasteropodi vivi
 deve comprendere:
+
+10
+
+Derrate alimentari di origine animale
+
+817.022.108
+
 a.
 
 l’indicazione della specie animale;
@@ -619,9 +763,9 @@ l’indicazione della specie animale;
 b.
 
 una delle seguenti denominazioni corrispondenti alle caratteristiche del prodotto:
-1. «…11 da consumare cotto» per i molluschi, gli echinodermi, i tunicati e
+1. «…26 da consumare cotto» per i molluschi, gli echinodermi, i tunicati e
 i gasteropodi vivi che devono essere scaldati prima del consumo (molluschi bivalvi, gasteropodi marini, cetrioli di mare, ecc.),
-2. «…12 da consumare crudo» per i molluschi vivi che possono essere
+2. «…27 da consumare crudo» per i molluschi vivi che possono essere
 mangiati crudi (ostriche, ecc.).
 
 2 Si può rinunciare a indicare la specie animale secondo il capoverso 1 lettera a
@@ -645,19 +789,8 @@ la data di imballaggio (almeno il giorno e il mese).
 2 La data di conservabilità minima può essere sostituita dall’indicazione seguente:
 
 «Al momento della vendita questi animali devono essere vivi».
-11
-12
-
-Specie animale o denominazione usuale nel ramo
-Specie animale o denominazione usuale nel ramo
-
-9
-
-817.022.108
-
-Derrate alimentari e oggetti d'uso
-
 3 Le etichette degli imballaggi e degli involucri di molluschi bivalvi vivi, che non
+
 sono imballaggi singoli destinati al consumo, dopo la ripartizione del contenuto
 dell’invio devono essere conservate dal dettagliante per almeno 60 giorni.
 
@@ -683,6 +816,19 @@ derivati.
 
 compresi i prodotti imballati sotto vuoto o in atmosfera controllata. Ai fini della
 conservazione, i prodotti sono stati refrigerati, ma non sottoposti ad altri trattamenti.
+
+26
+27
+
+Specie animale o denominazione usuale nel ramo
+Specie animale o denominazione usuale nel ramo
+
+11
+
+817.022.108
+
+Derrate alimentari e oggetti d'uso
+
 3 I prodotti della pesca preparati sono prodotti non trasformati sottoposti a processi,
 
 quali l’eviscerazione, la decapitazione, l’affettatura, la sfilettatura o la tritatura, che
@@ -694,9 +840,7 @@ Art. 19
 
 Denominazione specifica
 
-La denominazione specifica per i prodotti della pesca deve comprendere:
-
-10
+1 La denominazione specifica per i prodotti della pesca deve comprendere:
 
 a.
 
@@ -716,18 +860,59 @@ affumicati, ecc.),
 tutti i prodotti della pesca cotti (crostacei cotti, molluschi bivalvi
 cotti, ecc.).
 
-Derrate alimentari di origine animale
+2 Nella denominazione specifica per i prodotti della pesca devono essere inoltre
 
+indicati gli ingredienti estranei al pesce e inusuali.28
 Art. 20
+
+Ulteriore caratterizzazione e imballaggio29
+
+1 Per l’immissione sul mercato, i prodotti della pesca trattati ai sensi dell’articolo 42
+
+dell’ordinanza del DFI del 23 novembre 200530 sui requisiti igienici devono essere
+muniti di un certificato del fabbricante, dal quale risulta il genere di trattamento a cui
+sono stati sottoposti. Fa eccezione la consegna diretta ai consumatori.
+2 I prodotti della pesca appartenenti alla famiglia delle Gempylidae, in particolare
+
+Ruvettus pretiosus e Lepidocybium flavobrunneum, possono essere immessi sul
+mercato soltanto sotto forma di prodotti confezionati o imballati.31
+3 Sull’etichetta dei prodotti della pesca di cui al capoverso 2 devono figurare:
+
+a.
+
+28
+29
+30
+31
+
+12
+
+le modalità di preparazione o cottura;
+
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+RS 817.024.1
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+
+Derrate alimentari di origine animale
 
 817.022.108
 
-Ulteriore caratterizzazione
+b.
 
-Per l’immissione sul mercato, i prodotti della pesca trattati ai sensi dell’articolo 42
-dell’ordinanza del DFI del 23 novembre 200513 sui requisiti igienici devono essere
-muniti di un certificato del fabbricante, dal quale risulta il genere di trattamento a cui
-sono stati sottoposti. Fa eccezione la consegna diretta ai consumatori.
+un’indicazione in merito al rischio connesso alla presenza di sostanze con
+effetti gastrointestinali avversi;
+
+c.
+
+oltre alla denominazione specifica, il nome scientifico.32
+
+4 L’etichettatura contiene indicazioni relative al metodo di produzione (cattura in
+
+mare o nelle acque interne oppure allevamento). Ciò non si applica a piccoli quantitativi di prodotti consegnati direttamente ai consumatori dai pescatori o dai produttori dell’acquacoltura.33
 Art. 21
 
 Restrizioni
@@ -738,7 +923,24 @@ paralizzano i muscoli, non possono essere immessi sul mercato.
 2 Sono esclusi i prodotti della pesca ottenuti da molluschi bivalvi, echinodermi,
 
 tunicati e gasteropodi marini che soddisfano i requisiti del Regolamento (CE)
-n. 853/2004 del Parlamento europeo e del Consiglio del 29 aprile 200414 che stabilisce norme specifiche in materia di igiene per gli alimenti di origine animale.
+n. 853/2004 del Parlamento europeo e del Consiglio del 29 aprile 200434 che stabilisce norme specifiche in materia di igiene per gli alimenti di origine animale.
+3 I prodotti della pesca non trasformati appartenenti alle seguenti categorie di specie
+
+sono considerati impropri al consumo da parte dell’essere umano, qualora dal controllo organolettico emergano dubbi circa la loro freschezza e i controlli chimici
+dimostrino che i seguenti valori limite di azoto basico volatile totale (ABVT) sono
+superati:
+a.
+
+Sebastes spp., Helicolenus dactylopterus, Sebastichthys capensis;
+
+b.
+
+specie appartenenti alla famiglia dei Pleuronettidi (ad eccezione dell’halibut:
+Hippoglossus spp.);
+
+c.
+
+Salmo salar, specie appartenenti alla famiglia dei Merluccidi e specie appartenenti alla famiglia dei Madidi.35
 
 Capitolo 6: Lumache e cosce di rana
 Art. 22
@@ -746,6 +948,13 @@ Art. 22
 Specie di lumache ammesse
 
 Sono ammessi come derrate alimentari i gasteropodi terrestri delle seguenti specie:
+
+32
+33
+34
+
+35
+
 a.
 
 Helix pomatia Linné;
@@ -753,6 +962,22 @@ Helix pomatia Linné;
 b.
 
 Helix aspersa Muller;
+
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949
+GU L 226 del 25.06.2004, pag. 22–82. Il testo del regolamento può essere consultato
+presso l’Ufficio federale della sanità pubblica, ordinato all’UFCL, Vendita di pubblicazioni federali, 3003 Berna o consultato su Internet all’indirizzo
+http://www.europa.eu.int/eurolex/it/index.html
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+
+13
+
+817.022.108
+
+Derrate alimentari e oggetti d'uso
 
 c.
 
@@ -780,24 +1005,11 @@ Denominazione specifica
 
 a.
 
-13
-14
-
 un’indicazione della specie animale;
 
-RS 817.024.1
-GU L 226 del 25.06.2004, pag. 22–82. Il testo del regolamento può essere consultato
-presso l’Ufficio federale della sanità pubblica, ordinato all’UFCL, Vendita di pubblicazioni federali, 3003 Berna o consultato su Internet all’indirizzo
-http://www.europa.eu.int/eurolex/it/index.html
-
-11
-
-817.022.108
 b.
 
-Derrate alimentari e oggetti d'uso
-
-una denominazione: «…15 da consumare cotto» per lumache e cosce di rana
+una denominazione: «…36 da consumare cotto» per lumache e cosce di rana
 che devono essere scaldate prima del consumo.
 
 2 Si può rinunciare a indicare la specie animale secondo il capoverso 1 lettera a,
@@ -823,8 +1035,20 @@ Art. 26
 né sottoposto ad altri trattamenti dalle conseguenze simili.
 3 Il latte è ritenuto pronto al consumo, se è stato sottoposto a un trattamento confor-
 
-memente all’articolo 49 dell’ordinanza del DFI del 23 novembre 200516 sui requisiti
+memente all’articolo 49 dell’ordinanza del DFI del 23 novembre 200537 sui requisiti
 igienici.
+
+36
+37
+
+14
+
+Specie animale o denominazione usuale nel ramo
+RS 817.024.1
+
+Derrate alimentari di origine animale
+
+817.022.108
 
 Sezione 2: Requisiti
 Art. 27
@@ -834,12 +1058,6 @@ Categorie di tenori di grasso nel latte pronto al consumo
 1 Per quanto riguarda il tenore di grasso nel latte pronto al consumo vale quanto
 
 segue:
-
-15
-16
-
-12
-
 a.
 
 nel latte intero il tenore di grasso non può essere inferiore a 35 g per kg. Il
@@ -860,14 +1078,7 @@ d.
 il latte scremato (latte magro) deve avere un tenore di grasso di al massimo
 5 g per kg;
 
-Specie animale o denominazione usuale nel ramo
-RS 817.024.1
-
-Derrate alimentari di origine animale
-
 e.
-
-817.022.108
 
 il latte arricchito con panna (latte arricchito di grasso) deve avere un tenore
 di grasso di almeno 50 g per kg, ma inferiore a 150 g per kg.
@@ -911,34 +1122,30 @@ camente utili conformemente all’articolo 18 ODerr, eccetto il latte intero.
 38 g per kg. Per arricchirlo possono essere utilizzate unicamente proteine del latte.
 Non è permesso ridurre in precedenza il tenore di proteine del latte.
 3 Una riduzione del tenore di proteine non è permessa.
-4 Al fine di diminuire il tenore di lattosio nel latte è permesso trasformare il lattosio
 
-in glucosio e galattosio.
-
-Sezione 3: Caratterizzazione
-Art. 30
-
-Denominazioni specifiche per il latte
-
-Come denominazioni specifiche per il latte si devono impiegare le denominazioni
-secondo l’articolo 27 capoverso 1.
-Art. 31
-
-Ulteriore caratterizzazione per il latte pronto al consumo
-
-Nel caso del latte pronto al consumo, oltre alle indicazioni secondo l’articolo 2
-OCDerr17 devono figurare:
-
-17
-
-RS 817.022.21
-
-13
+15
 
 817.022.108
 
 Derrate alimentari e oggetti d'uso
 
+4 Al fine di diminuire il tenore di lattosio nel latte è permesso trasformare il lattosio
+
+in glucosio e galattosio.
+
+Sezione 3: Caratterizzazione
+Art. 3038
+
+Denominazioni specifiche per il latte pronto al consumo
+
+Come denominazioni specifiche per il latte pronto al consumo si devono impiegare
+le denominazioni secondo l’articolo 27 capoverso 1.
+Art. 31
+
+Ulteriore caratterizzazione per il latte pronto al consumo
+
+Nel caso del latte pronto al consumo, oltre alle indicazioni secondo l’articolo 2
+OCDerr39 devono figurare:
 a.
 
 il tipo di trattamento; sono ammesse abbreviazioni quali «past», «UHT» o
@@ -953,15 +1160,9 @@ c.
 
 indicazioni su modifiche del tenore secondo l’articolo 29;
 
-d.
-
-nel caso del latte pastorizzato la menzione «conservare a 5°C al massimo»; il
-pittogramma previsto nell’allegato 2 è ammesso;
-
-e.
-
-la menzione «conservare al riparo dalla luce»;
-
+d.40 nel caso del latte da conservare al fresco, l’indicazione della temperatura di
+conservazione;
+e.41 nel caso del latte sottoposto a pastorizzazione o pastorizzazione alta, la menzione «conservare al riparo dalla luce»;
 f.
 
 se il latte è stato sottoposto a omogeneizzazione, la menzione «omogeneizzato».
@@ -972,16 +1173,38 @@ Ulteriore caratterizzazione per il latte crudo
 
 1 Se il latte crudo è consegnato preimballato, oltre alle indicazioni secondo l’arti-
 
-colo 2 OCDerr18 devono figurare:
-a.
-
-la menzione «conservare a 5 °C al massimo»; il pittogramma previsto nell’allegato 2 è permesso;
-
+colo 2 OCDerr42 devono figurare:
+a.43 l’indicazione della temperatura di conservazione;
 b.
 
-una menzione che il latte crudo deve essere riscaldato ad almeno 70°C prima
-del consumo.
+38
+39
+40
+41
+42
+43
 
+16
+
+una menzione che il latte crudo deve essere riscaldato ad almeno 70°C prima
+del consumo;
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+RS 817.022.21
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+RS 817.022.21
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+
+Derrate alimentari di origine animale
+
+817.022.108
+
+c.44 la menzione «conservare al riparo dalla luce».
 2 Se il latte crudo è servito sfuso, il punto di consegna è tenuto a informare adegua-
 
 tamente i consumatori sul fatto che il latte crudo non è pronto al consumo e che deve
@@ -1007,36 +1230,19 @@ Prodotti di latte con ingredienti non lattei
 I prodotti di latte possono contenere al massimo 300 g di ingredienti non lattei per
 kg. Gli ingredienti non lattei non possono sostituire i componenti del latte dal profilo
 funzionale né interamente né in parte.
-
-18
-
-14
-
-RS 817.022.21
-
-Derrate alimentari di origine animale
-
 Art. 35
-
-817.022.108
 
 Caratterizzazione
 
-1 Nel caso dei prodotti di latte, oltre alle indicazioni secondo l’articolo 2 OCDerr19
+1 Nel caso dei prodotti di latte, oltre alle indicazioni secondo l’articolo 2 OCDerr45
 
 devono figurare:
 a.
 
 il tenore di grasso in g per kg, in g per 100 g o in percentuale («%»);
 
-b.
-
-se devono essere conservati al fresco, la menzione «conservare a 5°C al massimo» oppure il pittogramma previsto nell’allegato 2;
-
-c.
-
-il tipo di trattamento termico.
-
+b.46 se devono essere conservati al fresco: l’indicazione della temperatura di conservazione;
+c.47 il tipo di trattamento termico.
 2 Sono fatte salve le prescrizioni relative alla caratterizzazione specifiche dei pro-
 
 dotti.
@@ -1044,9 +1250,29 @@ dotti.
 
 le indicazioni secondo i capoversi 1 e 2 e l’articolo 2 capoverso 1 OCDerr possono
 figurare sull’imballaggio multiplo. Sono eccettuate le indicazioni secondo l’articolo 2 capoverso 1 lettere a, n e o OCDerr.
-4 I prodotti di latte fabbricati con latte crudo secondo l’articolo 26 capoverso 2
+44
+45
+46
+47
 
-devono essere denominati «di latte crudo». Sono fatte salve le disposizioni specifiche dei prodotti.
+Introdotta dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+RS 817.022.21
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949.
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+
+17
+
+817.022.108
+
+Derrate alimentari e oggetti d'uso
+
+4 I prodotti di latte fabbricati con latte crudo secondo l’articolo 26 capoverso 2, il cui
+
+processo di fabbricazione non presuppone un trattamento termico o un trattamento
+fisico o chimico, devono recare la menzione «fabbricato con latte crudo».48
 5 È permessa l’indicazione di microrganismi specifici impiegati per la fabbricazione,
 
 se nel prodotto finito è presente almeno di 1 milione di unità formanti colonia (UFC)
@@ -1073,17 +1299,7 @@ fiorita, a crosta untuosa, a crosta secca o anche maturato senza crosta.
 
 fabbricazione di formaggio maturato devono essere aggiunti, oltre alle
 sostanze di cui all’articolo 37, soltanto componenti del latte.
-
-19
-
-RS 817.022.21
-
-15
-
-817.022.108
 Art. 37
-
-Derrate alimentari e oggetti d'uso
 
 Coadiuvanti tecnologici e procedimenti
 
@@ -1100,9 +1316,14 @@ l’impiego di coadiuvanti tecnologici (art. 16 ODerr) e di sale commestibile.
 
 2 Per conferire sapore sono permessi:
 
+48
+49
+
+18
+
 a.
 
-il trattamento con bevande spiritose secondo gli articoli 57–77 dell’ordinanza del DFI del 23 novembre 200520 sulle bevande alcoliche, e con vino,
+il trattamento con bevande spiritose secondo gli articoli 57–77 dell’ordinanza del DFI del 23 novembre 200549 sulle bevande alcoliche, e con vino,
 sidro e aceto;
 
 b.
@@ -1112,6 +1333,14 @@ l’affumicatura;
 c.
 
 l’aggiunta di spezie e di loro estratti nonché di altri ingredienti adatti a conferire sapore.
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+RS 817.022.110
+
+817.022.108
+
+Derrate alimentari di origine animale
 
 Art. 38
 
@@ -1193,30 +1422,17 @@ più di 650 g/kg.
 
 mo di 880 g per kg. Nella gelatina di formaggio fresco, il valore tafs deve essere
 superiore a 880 g per kg, ma al massimo di 890 g per kg.
-
-20
-
-16
-
-RS 817.022.110
-
-Derrate alimentari di origine animale
-
 Art. 39
-
-817.022.108
 
 Requisiti del formaggio con denominazione di origine o indicazione
 di provenienza
 
-1 Per i formaggi registrati con denominazione di origine protetta ai sensi dell’ordi21
+1 Per i formaggi registrati con denominazione di origine protetta ai sensi dell’ordi50
 
 nanza del 28 maggio 1997 sulla protezione delle denominazioni di origine e delle
 indicazioni geografiche dei prodotti agricoli e dei prodotti agricoli trasformati (ordinanza DOP/IGP), sono inoltre applicabili le prescrizioni specifiche del rispettivo
 elenco degli obblighi.
-2 Al Vacherin friborghese e al formaggio da raclette vallesano sono applicabili i
-
-requisiti di cui all’allegato 3.
+2 Al formaggio da raclette vallesano si applicano i requisiti di cui all’allegato 3.51
 3 All’Emmental sono applicabili i requisiti di cui all’allegato 4.
 
 Art. 40
@@ -1227,12 +1443,25 @@ Caratterizzazione
 
 ne di formaggio. Sono considerate denominazioni di formaggio le denominazioni di
 origine e di provenienza e le indicazioni di provenienza.
+50
+51
+
+RS 910.12
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+
+19
+
+817.022.108
+
+Derrate alimentari e oggetti d'uso
+
 2 Per i formaggi svizzeri valgono le seguenti prescrizioni:
 
 a.
 
 è permesso usare una denominazione di origine se si tratta di una denominazione di origine protetta ai sensi dell’ordinanza DOP/IGP del 28 maggio
-199722 o una denominazione secondo l’articolo 39 capoverso 2;
+199752 o una denominazione secondo l’articolo 39 capoverso 2;
 
 b.
 
@@ -1248,12 +1477,7 @@ specifica «formaggio»;
 3 Il formaggio con una designazione di fantasia o con una designazione di formaggio
 
 non protetta deve recare la denominazione specifica «formaggio».
-4 Oltre alle indicazioni secondo l’articolo 2 OCDerr23 devono figurare:
-
-21
-22
-23
-24
+4 Oltre alle indicazioni secondo l’articolo 2 OCDerr53 devono figurare:
 
 a.
 
@@ -1269,25 +1493,7 @@ c.
 nel caso del formaggio maturato, il grado di consistenza (duro, semiduro,
 ecc.) secondo l’articolo 38 capoverso 2;
 
-d.
-
-la denominazione «pastorizzato» o «da latte pastorizzato», se in una fase
-della fabbricazione il latte o la massa di formaggio sono stati sottoposti a un
-trattamento termico corrispondente alla pastorizzazione secondo l’articolo
-49 capoverso 1 lettera a dell’ordinanza del DFI del 23 novembre 200524 sui
-requisiti igienici;
-
-RS 910.12
-RS 910.12
-RS 817.022.21
-RS 817.024.1
-
-17
-
-817.022.108
-
-Derrate alimentari e oggetti d'uso
-
+d.54 ...
 e.
 
 la denominazione «di latte crudo» o «formaggio di latte crudo» o un’altra
@@ -1296,15 +1502,40 @@ per fabbricare il formaggio è ammessa soltanto se tutta la quantità di latte
 impiegata per la fabbricazione del formaggio è conforme alla definizione di
 latte crudo secondo l’articolo 26 capoverso 2;
 
-f.
+f.55 la menzione «fabbricato con latte crudo» se una parte del latte impiegato per
+la fabbricazione è conforme alla definizione di latte crudo secondo l’articolo 26 capoverso 2 e se il processo di fabbricazione non presuppone un trattamento termico o un trattamento fisico o chimico.
+5 La denominazione «da latte termizzato» può essere utilizzata, se il latte impiegato
 
-la denominazione «prodotti in parte di latte crudo», se una parte della quantità di latte impiegata per la fabbricazione del formaggio è conforme alla definizione di latte crudo secondo l’articolo 26 capoverso 2.
+per la fabbricazione del formaggio è stato riscaldato a una temperatura superiore a
+40 °C e inferiore a 72 °C durante almeno 15 secondi e il latte presenta una reazione
+positiva al test della fosfatasi.56
+5bis La denominazione «pastorizzato» o «da latte pastorizzato» può essere utilizzata,
+se il latte o la massa di formaggio sono stati sottoposti in una fase del processo di
+fabbricazione a un trattamento termico corrispondente alla pastorizzazione secondo
 
-5 La denominazione «di latte termizzato» è ammessa, se in una fase della fabbrica-
+52
+53
+54
+55
+56
 
-zione il latte è stato riscaldato del tutto o in parte a una termperatura superiore a 40 e
-inferiore a 72 °C durante almeno 15 secondi e il latte presenta una reazione positiva
-al test della fosfatasi.
+20
+
+RS 910.12
+RS 817.022.21
+Abrogata dal n. I dell’O del DFI del 15 nov. 2006, con effetto dal 1° gen. 2007
+(RU 2006 4949).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+
+Derrate alimentari di origine animale
+
+817.022.108
+
+l’articolo 49 capoverso 1 lettera a dell’ordinanza del DFI del 23 novembre 200557
+sui requisiti igienici.58
 6 Invece del tenore di grasso secondo l’articolo 35 capoverso 1 lettera a, si deve
 
 indicare la categoria di tenore di grasso secondo l’articolo 38 capoverso 1.
@@ -1316,7 +1547,7 @@ Per marchiare la crosta del formaggio possono essere impiegati:
 a.
 
 gli additivi ammessi quali coloranti alimentari ai sensi dell’ordinanza del 23
-novembre 200525 sugli additivi;
+novembre 200559 sugli additivi;
 
 b.
 
@@ -1330,9 +1561,9 @@ Art. 42
 
 Formaggio grattugiato e miscele di formaggi
 
-1 Il formaggio grattugiato e le miscele di formaggi per fondue e focacce al formag-
+1 Il formaggio grattugiato e le miscele di formaggi per fondue, focacce al formaggio
 
-gio devono contenere solamente formaggio.
+e prodotti simili devono contenere solamente formaggio.60
 2 È vietato grattugiare anche le croste di formaggio.
 
 Sezione 3: Prodotti di formaggio
@@ -1352,15 +1583,10 @@ Fondue pronta, chips di formaggio
 diante l’impiego di calore e di un procedimento di emulsionamento.
 2 La sua composizione deve avere le seguenti caratteristiche:
 
-25
-
-18
-
-RS 817.022.31
-
-817.022.108
-
-Derrate alimentari di origine animale
+57
+58
+59
+60
 
 a.
 
@@ -1372,7 +1598,20 @@ b.
 a seconda del tenore di grasso presente nella sostanza secca (grasso s.s.), è
 suddivisa nelle seguenti categorie di tenore di grasso:
 
+RS 817.024.1
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+RS 817.022.31
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+
+21
+
+817.022.108
+
 c.
+
+Derrate alimentari e oggetti d'uso
 
 1.
 
@@ -1501,11 +1740,12 @@ meno di 150
 400
 
 300
-19
+
+22
+
+Derrate alimentari di origine animale
 
 817.022.108
-
-Derrate alimentari e oggetti d'uso
 
 6 La sostanza secca (s.s.) deve essere di almeno:
 
@@ -1587,11 +1827,11 @@ fuso, invece del tenore di grasso secondo l’articolo 35 capoverso 1 lettera a 
 indicare la categoria di tenore di grasso o il tenore minimo di grasso nella sostanza
 secca (grasso s.s.) secondo l’articolo 45 capoverso 5.
 
-20
-
-Derrate alimentari di origine animale
+23
 
 817.022.108
+
+Derrate alimentari e oggetti d'uso
 
 3 Nei preparati di formaggio, invece del tenore di grasso secondo l’articolo 35 capo-
 
@@ -1631,12 +1871,13 @@ ganismi appropriati e trattata termicamente.
 5 La panna addensata è una panna sottoposta all’azione di addensanti fino a diventa-
 
 re da densa a spalmabile. Alla panna addensata sono applicabili per analogia i capoversi 1, 2 e 4.
-Art. 49
+Art. 4961
 
 Caratterizzazione
 
 Come denominazione specifica per la panna si devono impiegare le denominazioni
-secondo l’articolo 48 capoverso 3.
+secondo l’articolo 48 capoverso 3. Tali denominazioni sono applicabili per analogia
+alla panna acidula.
 
 Sezione 5:
 Burro, grassi lattieri da spalmare, preparati di burro e altri prodotti
@@ -1649,17 +1890,23 @@ Definizioni
 
 possono utilizzare esclusivamente le sostanze di cui all’articolo 51. È ammessa
 l’aggiunta di sale.
+
+61
+
+24
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+
+817.022.108
+
+Derrate alimentari di origine animale
+
 2 I grassi lattieri da spalmare (compresi il burro tre quarti grasso e il burro mezzo
 
 grasso) sono prodotti sotto forma di emulsione solida e malleabile, prevalentemente
 del tipo acqua in grasso, ottenuti esclusivamente dal latte o da determinati prodotti di
 latte, di cui i grassi sono la parte valorizzante essenziale; vi si possono aggiungere
-21
-
-817.022.108
-
-Derrate alimentari e oggetti d'uso
-
 altre sostanze necessarie alla loro fabbricazione, purché non siano destinate a sostituire del tutto o in parte un componente del latte.
 3 I preparati di burro sono miscele di burro con ingredienti che modificano sensibil-
 
@@ -1741,15 +1988,14 @@ Denominazioni specifiche
 
 a.
 
-22
-
 «burro», «burro tre quarti grasso», «burro mezzo grasso», «burro salato»,
 «preparato di burro» e «grasso lattiero da spalmare»: secondo il rispettivo
 tenore di grasso secondo l’articolo 52 capoverso 1;
-
-Derrate alimentari di origine animale
+25
 
 817.022.108
+
+Derrate alimentari e oggetti d'uso
 
 b.
 
@@ -1803,12 +2049,6 @@ da spalmare, il tenore di sale deve essere indicato in % nell’elenco degli ing
 
 la denominazione specifica, il punto di fusione limpido in °C.
 
-23
-
-817.022.108
-
-Derrate alimentari e oggetti d'uso
-
 Sezione 6: Latte acidulato, latte acidificato, yogurt, kefir, latticello
 Art. 55
 
@@ -1818,6 +2058,13 @@ Latte acidulato, latte acidificato
 
 microrganismi adeguati.
 2 Il latte acidificato è prodotto mediante aggiunta di acidificanti adeguati.
+
+26
+
+Derrate alimentari di origine animale
+
+817.022.108
+
 3 Per il tenore di grasso di latte sono applicabili per analogia le disposizioni relative
 allo yogurt.
 4 Nel caso del latte acidulato occorre menzionare che il trattamento termico è stato
@@ -1878,17 +2125,18 @@ Latticello, latticello acidulato
 1 Il latticello (latticello dolce) è il liquido residuale del processo di burrificazione di
 
 panna non acidificata.
-24
-
-Derrate alimentari di origine animale
-
-817.022.108
-
 2 Esso deve contenere almeno 80 g di sostanza secca del latte sgrassata per kg.
 3 Il latticello acidulato è il liquido residuale del processo di burrificazione di panna
 pastorizzata acidificata. Può essere ottenuto anche da latticello dolce mediante
 acidificazione microbica.
 4 Esso deve contenere almeno 80 g di sostanza secca sgrassata del latte per kg.
+
+27
+
+817.022.108
+
+Derrate alimentari e oggetti d'uso
+
 5 Il tenore di sostanza secca sgrassata del latte può essere aumentato mediante con-
 
 centrazione di latticello e di latticello acidulato.
@@ -1907,6 +2155,9 @@ mente fermentato con microrganismi adeguati.
 3 Il siero di latte acidificato è prodotto mediante l’aggiunta di acidificanti adeguati al
 
 siero di latte.
+4 Il siero di latte demineralizzato è un siero di latte i cui sali minerali sono stati
+
+parzialmente o totalmente eliminati mediante un procedimento appropriato.62
 Art. 60
 
 Scotta
@@ -1918,13 +2169,43 @@ o dal siero di latte.
 
 ficata.
 
-Sezione 8: Ziger
+Sezione 8: 63 Formaggio di siero di latte
 Art. 61
-1 Lo ziger (ricotta) è un prodotto ottenuto per coagulazione a caldo e acidificazione
 
-dal siero di latte grasso o magro, con eventuale aggiunta di latte magro o latticello. È
-permesso sottrarre il liquido prima dell’acidificazione.
-2 La composizione dello ziger deve presentare le seguenti caratteristiche:
+Definizione e requisiti
+
+1 Il formaggio di siero di latte è un prodotto ottenuto mediante:
+
+a.
+
+coagulazione a caldo e acidificazione dal siero di latte grasso o magro, con
+eventuale aggiunta di latte magro o latticello; o
+
+b.
+
+evaporazione (concentrazione ecc.) e messa in forma del siero di latte o di
+una miscela di siero di latte e latte, panna o altri ingredienti di latte.
+
+2 È permesso sottrarre il liquido prima dell’acidificazione.
+3 Al formaggio di siero di latte ottenuto per concentrazione può essere aggiunto
+
+dello zucchero.
+4 Il formaggio di siero di latte ottenuto per coagulazione deve presentare le seguenti
+
+caratteristiche nella composizione:
+62
+63
+
+28
+
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+
+Derrate alimentari di origine animale
+
+817.022.108
 
 a.
 
@@ -1938,22 +2219,13 @@ finito;
 
 c.
 
-lo ziger deve contenere più di 150 g di grasso per kg di sostanza secca;
+esso deve contenere più di 150 g di grasso per kg di sostanza secca. Il formaggio di siero di latte magro può contenere al massimo 150 g di grasso per
+kg di sostanza secca.
 
-d.
-
-lo ziger magro può contenere al massimo 150 g di grasso per kg di sostanza
-secca.
-25
-
-817.022.108
-
-Derrate alimentari e oggetti d'uso
-
-3 Lo ziger è pronto al consumo subito dopo la fabbricazione, lo ziger maturato e lo
-
-ziger magro maturato soltanto dopo un certo periodo di maturazione.
-4 Come coadiuvanti tecnologici sono permessi:
+5 Il formaggio di siero di latte non maturato è pronto al consumo subito dopo la
+fabbricazione, il formaggio di siero di latte maturato e il formaggio di siero di latte
+magro maturato soltanto dopo un certo periodo di maturazione.
+6 Come coadiuvanti tecnologici per il formaggio di siero di latte, ottenuto per coagulazione, sono permessi:
 
 a.
 
@@ -1965,9 +2237,13 @@ l’acido citrico;
 
 c.
 
-l’acido acetico.
+l’acido acetico;
 
-5 Per conferire sapore sono permessi:
+d.
+
+altre sostanze coagulanti innocue per la salute.
+
+7 Per conferire sapore sono permessi:
 
 a.
 
@@ -1981,6 +2257,12 @@ c.
 
 l’affumicatura.
 
+Art. 61a
+
+Denominazione specifica
+
+Il formaggio di siero di latte fabbricato mediante coagulazione può essere denominato «Ziger» o «Ricotta».
+
 Sezione 9:
 Latte concentrato, latte in polvere, prodotti di latte in polvere, proteina
 del latte
@@ -1992,6 +2274,13 @@ Latte concentrato
 
 una parte essenziale d’acqua.
 2 Deve avere le seguenti quantità di sostanza secca e i seguenti tenori di grasso:
+
+29
+
+817.022.108
+
+Derrate alimentari e oggetti d'uso
+
 s.s. in g per kg
 
 Tenore di grasso
@@ -2030,14 +2319,7 @@ tenendo conto della percentuale di zucchero.
 almeno il 34 % della sostanza secca di latte sgrassata. Per standardizzare il tenore di
 proteine del latte sono ammessi esclusivamente componenti del latte. Il rapporto tra
 le proteine del siero e la caseina non deve essere modificato.
-
-26
-
-Derrate alimentari di origine animale
-
 Art. 63
-
-817.022.108
 
 Latte in polvere
 
@@ -2092,7 +2374,14 @@ della loro totalità.
 2 La sostanza secca delle proteine del latte deve contenere almeno 500 g di proteine
 
 per kg.
+
+30
+
+Derrate alimentari di origine animale
+
 Art. 66
+
+817.022.108
 
 Caratterizzazione
 
@@ -2119,17 +2408,13 @@ di grasso/kg di parte di latte»).
 4 Nel caso del latte in polvere con elevato tenore di grasso, nella denominazione
 
 specifica occorre menzionare il tenore di grasso.
-27
-
-817.022.108
-
-Derrate alimentari e oggetti d'uso
 
 Capitolo 9: Latte e prodotti di latte di altri mammiferi
 Art. 67
 1 Al latte e ai prodotti di latte di altri mammiferi sono applicabili per analogia le
 
-disposizioni dei capitoli 7 e 8.
+disposizioni dei capitoli 7 e 8. Sono eccettuate le disposizioni sul trattamento termico per il latte che, per motivi tecnici, non può essere sottoposto ad alcun tipo di
+trattamento termico (p. es. latte di giumenta).64
 2 Il latte e i prodotti di latte di altri mammiferi devono essere designati come tali.
 3 Nel caso di mescolanze di latte proveniente da diverse specie animali, destinate al
 
@@ -2139,6 +2424,9 @@ capra», «latte di pecora con Y % di latte vaccino»).
 4 Per i formaggi da latte di capra o di pecora valgono, se non è stato usato esclusi-
 
 vamente latte di capra o latte di pecora, le seguenti denominazioni specifiche:
+
+64
+
 a.
 
 «formaggio mezzo-capra» o «formaggio mezzo-pecora», se il latte destinato
@@ -2150,6 +2438,15 @@ b.
 «formaggio con aggiunta di X % di latte di capra» oppure «formaggio con
 Y% di latte di pecora», se il latte destinato alla fabbricazione è composto di
 meno di 500 g per kg di latte di capra o di pecora.
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+
+31
+
+817.022.108
+
+Derrate alimentari e oggetti d'uso
 
 Capitolo 10: Uova e ovoprodotti
 Sezione 1: Definizioni e requisiti
@@ -2183,14 +2480,7 @@ zione del guscio.
 4 Per uovo incrinato s’intende un uovo il cui guscio è danneggiato, ma la cui pellico-
 
 la è ancora intatta.
-
-28
-
-Derrate alimentari di origine animale
-
 Art. 69
-
-817.022.108
 
 Ovoprodotti
 
@@ -2220,6 +2510,8 @@ Uova con difetti
 ti; è fatto salvo l’articolo 71 capoverso 2.
 2 Non possono essere usate come derrate alimentari:
 
+32
+
 a.
 
 le uova con guscio screpolato e pellicola lacerata («uova ammaccate», «uova
@@ -2229,7 +2521,11 @@ b.
 
 le uova non fecondate provenienti dall’incubatrice;
 
+Derrate alimentari di origine animale
+
 c.
+
+817.022.108
 
 le uova appena incubate con l’embrione morto.
 
@@ -2261,12 +2557,6 @@ completamente sviluppato e non presentare incrinature.
 purché lo stabilimento di produzione o il centro di imballaggio le consegni direttamente a uno stabilimento di trasformazione e siano rotte al più presto.
 3 Si può procedere alla rottura delle uova soltanto se sono pulite e asciutte.
 
-29
-
-817.022.108
-
-Derrate alimentari e oggetti d'uso
-
 Sezione 2: Caratterizzazione
 Art. 72
 
@@ -2274,15 +2564,19 @@ Uova
 
 1 Sugli imballaggi di vendita al dettaglio di uova, le indicazioni richieste dall’arti-
 
-colo 2 OCDerr26 devono essere completate:
+colo 2 OCDerr65 devono essere completate:
 a.
 
-dall’indicazione della temperatura di conservazione se il prodotto è consegnato refrigerato;
+da un’indicazione quale «da vendere entro il ….66»;
 
 b.
 
+dall’indicazione della temperatura di conservazione, se il prodotto è consegnato refrigerato;
+
+c.
+
 dal numero di uova e dal peso netto o dal numero di uova e dal peso netto
-minimo per uovo in g.
+minimo per uovo in g.67
 
 2 Se è indicata la data di deposizione, questa deve essere chiaramente riconoscibile
 
@@ -2290,27 +2584,43 @@ come tale.
 3 L’indicazione del Paese di produzione può anche essere abbreviata. Come abbre-
 
 viazione è ammesso esclusivamente il codice ISO 2 secondo l’elenco dei Paesi per la
-statistica del commercio estero nella tariffa d’uso27, nella versione del 1° gennaio
+statistica del commercio estero nella tariffa d’uso68, nella versione del 1° gennaio
 2004.
+
+65
+66
+67
+68
+
+RS 817.022.21
+Completato dall’indicazione del 21° giorno dalla data di deposizione.
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+La tariffa d’uso è consultabile o ottenibile presso la Direzione generale delle dogane,
+Monbijoustrasse 40, 3003 Berna.
+
+33
+
+817.022.108
 Art. 73
+
+Derrate alimentari e oggetti d'uso
 
 Ovoprodotti
 
-Le indicazioni secondo l’articolo 2 OCDerr28 devono essere completate come segue:
+Le indicazioni secondo l’articolo 2 OCDerr69 devono essere completate come segue:
 a.
 
 per gli ovoprodotti che non sono destinati al commercio al dettaglio, ma utilizzati come ingredienti per la fabbricazione di un altro prodotto dev’essere
 indicato a quale temperatura vanno conservati e per quanto tempo può essere
 garantita la conservabilità del prodotto a tale temperatura;
 
-b.
-
-per gli ovoprodotti mescolati ad altre derrate alimentari, il tenore di uova deve essere indicato in % in massa, riferito al prodotto finito;
-
+b.70 per gli ovoprodotti a cui sono aggiunte altre derrate alimentari, il tenore di
+uova deve essere indicato in % in massa, riferito al prodotto finito;
 c.
 
 nel caso di uova liquide di cui all’articolo 57 capoverso 7 dell’ordinanza del
-DFI del 23 novembre 200529 sui requisiti igienici dev’essere apposta oltre
+DFI del 23 novembre 200571 sui requisiti igienici dev’essere apposta oltre
 all’indicazione di cui alla lettera b, la dicitura «uova liquide non pastorizzate – da trattare nel luogo di destinazione», come pure la data e l’ora in cui
 sono state sbattute.
 
@@ -2324,23 +2634,6 @@ Uova che non provengono da galline
 (p. es. uova di anitra o uova di piccione).
 2 Gli imballaggi, gli involucri e i recipienti contenenti uova di anitra devono recare
 una dicitura del tipo «cuocere per almeno dieci minuti prima del consumo!».
-
-26
-27
-28
-29
-
-30
-
-RS 817.022.21
-La tariffa d’uso è consultabile o ottenibile presso la Direzione generale delle dogane,
-Monbijoustrasse 40, 3003 Berna.
-RS 817.022.21
-RS 817.024.1
-
-Derrate alimentari di origine animale
-
-817.022.108
 
 Sezione 3: Coloranti ammessi
 Art. 75
@@ -2357,6 +2650,21 @@ Definizioni
 
 dalla mielata o da altre secrezioni zuccherine che si trovano su parti vive di piante,
 che esse bottinano, combinano con sostanze specifiche proprie, trasformano, immagazzinano nei favi e fanno maturare. Il miele può essere fluido, denso o cristallizzato.
+69
+70
+71
+
+34
+
+RS 817.022.21
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+RS 817.024.1
+
+Derrate alimentari di origine animale
+
+817.022.108
+
 2 Il miele di fiori è miele proveniente principalmente dai succhi del nettare di fiori.
 3 Il miele di mielata è miele proveniente principalmente da secrezioni di parti vive di
 
@@ -2392,16 +2700,9 @@ per il miele di brughiera (Calluna) e il miele di trifoglio (Trifolium sp.): del
 2 Il miele non deve essere surriscaldato. Quali criteri di surriscaldamento valgono la
 
 diastasi e il tenore di idrossimetilfurfurale del miele.
-
-31
-
-817.022.108
-
-Derrate alimentari e oggetti d'uso
-
 3 I requisiti sono disciplinati dal capitolo 23A «Miele» del Manuale svizzero delle
 
-derrate alimentari30.
+derrate alimentari72.
 Art. 78
 
 Caratterizzazione
@@ -2432,6 +2733,18 @@ miele torchiato.
 2 Il miele in favi o dischi e il miele con parti di favi devono essere designati come
 
 tali.
+
+72
+
+Non pubblicato nella RU; può essere richiesto all’UFCL, Vendita di pubblicazioni
+federali, 3003 Berna.
+
+35
+
+817.022.108
+
+Derrate alimentari e oggetti d'uso
+
 3 Il miele che presenta sapore od odore estranei, che ha iniziato a fermentare o a
 
 schiumeggiare o è stato riscaldato eccessivamente deve essere designato come
@@ -2449,7 +2762,7 @@ b.
 
 un nome regionale, territoriale o topografico, se il miele proviene dalla
 regione indicata. Sono fatte salve le disposizioni dell’ordinanza DOP/IGP
-del 28 maggio 199731.
+del 28 maggio 199773.
 
 Sezione 2: Pappa reale
 Art. 79
@@ -2464,20 +2777,7 @@ Requisiti
 1 La pappa reale può contenere al massimo il 70 % in massa di acqua.
 2 Il tenore di acido 10-idrossidecenoico deve essere di almeno 1,4 % in massa.
 
-30
-31
-
-32
-
-Non pubblicato nella RU; può essere richiesto all’UFCL, Vendita di pubblicazioni
-federali, 3003 Berna.
-RS 910.12
-
-Derrate alimentari di origine animale
-
 Art. 81
-
-817.022.108
 
 Denominazione specifica
 
@@ -2496,7 +2796,18 @@ tra le api a fini di nutrimento come palline di polline e raccolte con speciali 
 2 Il polline con capsula frantumata è un polline il cui involucro è modificato mecca-
 
 nicamente in modo tale che il contenuto possa essere meglio utilizzato dall’organismo umano.
+
+73
+
+36
+
+RS 910.12
+
+Derrate alimentari di origine animale
+
 Art. 83
+
+817.022.108
 
 Requisiti
 
@@ -2513,39 +2824,40 @@ Art. 85
 Abrogazione del diritto previgente
 
 Sono abrogate:
-
-32
-33
-
 1.
 
-l’ordinanza del 22 dicembre 200032 concernente l’impiego di medicinali per
+l’ordinanza del 22 dicembre 200074 concernente l’impiego di medicinali per
 animali destinati alla produzione di derrate alimentari,
 
 2.
 
-l’ordinanza del DFI del 10 dicembre 198133 concernente la designazione dei
+l’ordinanza del DFI del 10 dicembre 198175 concernente la designazione dei
 formaggi svizzeri.
 
-[RU 2001 17]
-[RU 1982 3, 1990 765, 2002 848, 2004 1261]
-
-33
-
-817.022.108
 Art. 86
-
-Derrate alimentari e oggetti d'uso
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
+Disposizione transitoria della modifica del 15 novembre 200676
+Le derrate alimentari interessate dalle modifiche di cui alle cifre I e II possono
+essere importate, fabbricate e caratterizzate secondo il diritto anteriore fino al
+31 dicembre 2007. Possono essere consegnate ai consumatori fino ad esaurimento
+delle scorte.
 
-34
+74
+75
+76
+
+[RU 2001 17]
+[RU 1982 3, 1990 765, 2002 848, 2004 1261]
+RU 2006 4949
+
+37
 
 817.022.108
 
-Derrate alimentari di origine animale
+Derrate alimentari e oggetti d'uso
 
 Allegato 1
 (art. 9 cpv. 1 lett. a)
@@ -2581,29 +2893,86 @@ Uccelli e conigli
 1
 2
 
+38
+
 Specie animale
 La percentuale di tessuto connettivo è calcolata in base al rapporto fra tenore di
 collagene e di proteine carnee. Il tenore di collagene è pari a 8 volte il tenore
 di idrossiprolina.
 
-35
+817.022.108
+
+Derrate alimentari di origine animale
+
+Allegato 1a77
+(art. 5 cpv. 4 e 9 cpv. 7)
+
+Requisiti nella composizione della carne macinata
+Grasso
+(%)
+
+Rapporto tra
+proteine del tessuto
+connettivo1 e
+proteine di carne2
+(%)
+
+Carne macinata magra
+
+≤7
+
+≤ 12
+
+Carne macinata di solo manzo
+
+≤ 20
+
+≤ 15
+
+Carne macinata contenente carne suina
+
+≤ 30
+
+≤ 18
+
+Carne macinata di altre specie
+
+≤ 25
+
+≤ 15
+
+1
+2
+
+77
+
+È considerato proteina del tessuto connettivo (collagene) il tenore di idrossiprolina
+moltiplicato per il fattore 8.
+È considerato proteina di carne il tenore in azoto moltiplicato per il fattore 6,25.
+
+Introdotto dal n. II cpv. 1 dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949). Vedi anche la disp. fin. della modifica del 15 nov. 2006 alla fine del
+presente testo.
+
+39
 
 817.022.108
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 2
-(art. 31 lett. d, 32 cpv. 1 lett. a e 35 cpv. 1 lett. b)
+Allegato 278
 
-Pittogramma indicante la temperatura di conservazione
-massima autorizzata
+78
 
-36
+40
+
+Abrogato dal n. II cpv. 2 dell’O del DFI del 15 nov. 2006, con effetto dal 1° gen. 2007
+(RU 2006 4949).
 
 Derrate alimentari di origine animale
 
 817.022.108
-Allegato 3
+Allegato 379
 (art. 39 cpv. 2)
 
 Requisiti dei formaggi con denominazione di origine
@@ -2653,6 +3022,11 @@ Sapore:
 
 g.
 
+Composizione
+Tenore in grasso:
+
+79
+
 forma con crosta untuosa, da gialla a grigio-bruna
 6–9 cm
 30–40 cm
@@ -2660,32 +3034,32 @@ forma con crosta untuosa, da gialla a grigio-bruna
 di regola scarsa
 adatta al taglio, di colorazione da avorio a giallo paglierino
 dolce, col progredire della maturazione aromatico
-
-Composizione
-Tenore in grasso:
-Consistenza:
-
 – almeno 45 % in peso di grasso nella
 sostanza secca (grasso s.s.)
 – almeno 23 % in peso di grasso nel formaggio
+
+Aggiornato dal n. II cpv. 3 dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+
+41
+
+817.022.108
+Consistenza:
+
+Derrate alimentari e oggetti d'uso
+
 – semidura: tenore di acqua presente nel formaggio
 sgrassato da 63 a 66 % in peso (tafs)
 – al massimo 48 % in peso di acqua, ossia almeno 52
 % in peso di sostanza secca nel formaggio
 
-37
-
-817.022.108
-
-Derrate alimentari e oggetti d'uso
-
 2. Formaggio da raclette vallesano
 a.
 
 Denominazione di origine
-italiano: Formaggio da raclette vallesano
+italiano: Formaggio vallesano da raclette
 francese: Fromage à raclette valaisan
-tedesco: Walliser Raclette-Käse
+tedesco: Walliser Raclettekäse
 Il formaggio da raclette vallesano deve portare inciso sulla crosta una delle
 seguenti denominazioni di origine:
 Anniviers
@@ -2754,24 +3128,24 @@ Heida
 Wasmer
 Illiez
 
+42
+
+Derrate alimentari di origine animale
+
 b.
+
+817.022.108
 
 Zona di produzione
 Le regioni menzionate nella lettera a.
 
-38
-
-Derrate alimentari di origine animale
-
 c.
-
-817.022.108
 
 Fabbricazione e trattamento
 Il Formaggio da raclette vallesano è prodotto da latte di caseificio crudo con
 colture di batteri acidolattici e sostanze del presame. La cagliata viene
 riscaldata ad almeno 35 °C e pressata. La grana del formaggio non viene
-lavata. Per ottenere l’unto della crosta, il formaggio è trattato regolarmente,
+lavata. Per ottenere una crosta untuosa, il formaggio è trattato regolarmente,
 durante la maturazione, con Brevibacterium linens e acqua salata.
 
 d.
@@ -2783,7 +3157,7 @@ e.
 
 Maturazione
 Il Formaggio da raclette vallesano è pronto al consumo dopo almeno
-90 giorni
+90 giorni.
 
 f.
 
@@ -2798,14 +3172,14 @@ Sapore:
 
 g.
 
-forma con crosta untuosa, bruno-rossastra
+forma con crosta untuosa bruno-rossastra
 6–7 cm
 30–42 cm
 5–7 kg
 in prevalenza 2–3 mm di diametro, rotonda,
 piuttosto scarsa, ripartita uniformemente
-adatta al taglio e alla fusione, di colorazione da avorio
-a giallo paglierino
+adatta al taglio e alla fusione, di colorazione da
+avorio a giallo paglierino
 dolce, col progredire della maturazione più
 aromatico
 
@@ -2813,15 +3187,15 @@ Composizione
 Tenore in grasso:
 Consistenza:
 
-– almeno 50 % in peso di grasso nella sostanza secca
-(grasso s.s.)
+– almeno 50 % in peso di grasso nella sostanza
+secca (grasso s.s.)
 – almeno 29 % in peso di grasso nel formaggio
 – semidura: tenore di acqua presente nel formaggio
 sgrassato da 55 a 62 % in peso (tafs)
 – al massimo 42,5 % in peso di acqua, ossia almeno
 57,5 % in peso di sostanza secca nel formaggio
 
-39
+43
 
 817.022.108
 
@@ -2879,7 +3253,7 @@ Occhiatura:
 Pasta
 Sapore:
 
-40
+44
 
 forma con crosta solida e secca, giallo-bruna
 13–25 cm
@@ -2912,7 +3286,7 @@ sgrassato da 51 a 54 % in peso (tafs)
 – al massimo 39 % in peso di acqua, ossia almeno
 61 % in peso di sostanza secca
 
-41
+45
 
 817.022.108
 
@@ -2950,7 +3324,7 @@ per il burro acidulato: di al massimo 5,5.
 Il punto di fusione limpido delle frazioni di burro deve essere compreso tra 30
 e 38°C.
 
-42
+46
 
 Derrate alimentari di origine animale
 
@@ -2964,7 +3338,7 @@ Per colorare i gusci delle uova possono essere utilizzati:
 a.
 
 i coloranti ammessi quali additivi alimentari dall’ordinanza del DFI del 23
-novembre 200534 sugli additivi;
+novembre 200580 sugli additivi;
 
 b.
 
@@ -3013,7 +3387,7 @@ silicato di potassio e alluminio (E555).
 2. Stampigliatura delle uova
 Per stampigliare le uova possono essere utilizzati:
 
-34
+80
 
 a.
 
@@ -3025,10 +3399,50 @@ il Violetto di metile B (n. CI 42535).
 
 RS 817.022.31
 
-43
+47
 
 817.022.108
 
-44
+Derrate alimentari e oggetti d'uso
+
+Allegato 781
+(art. 9 cpv. 8)
+
+Caratterizzazione della carne non sottoposta all’esame
+trichinoscopico
+La carne non sottoposta all’esame trichinoscopico deve essere caratterizzata con un
+contrassegno quadrato che contiene l’indicazione «solo CH».
+
+81
+
+48
+
+Introdotto dal n. II cpv. 1 dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+
+Derrate alimentari di origine animale
+
+817.022.108
+Allegato 882
+(art. 9 cpv. 9)
+
+Caratterizzazione della carne macinata e dei preparati di carne
+da consumare cotti, nonché dei prodotti a base di carne
+di pollame da consumare cotti
+La carne macinata e i preparati di carne da consumare cotti, nonché i prodotti a base
+di carne di pollame da consumare cotti, destinati alla vendita sul mercato svizzero
+devono essere caratterizzati con un contrassegno quadrato su cui figura l’indicazione
+«solo CH».
+
+82
+
+Introdotto dal n. II cpv. 1 dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4949).
+
+49
+
+817.022.108
+
+50
 
 Derrate alimentari e oggetti d'uso
