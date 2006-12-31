@@ -4,8 +4,8 @@ sr: "431.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/326"
 title: "Ordinanza del 25 giugno 2003 sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione"
 lang: "it"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/326/20030801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-326-20030801-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/326/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-326-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 sugli emolumenti e le indennità per le prestazioni di servizi
 statistici delle unità amministrative della Confederazione
-del 25 giugno 2003 (Stato 29 luglio 2003)
+del 25 giugno 2003 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoverso 2 e 21 della legge federale del 9 ottobre 19921
@@ -53,8 +53,8 @@ compiti di ricerca, analisi e consulenza (art. 19 cpv. 3 LStat);
 
 f.
 
-autorizzazioni per l’utilizzazione di risultati statistici a scopo di lucro
-(art. 20 cpv. 2 LStat).
+autorizzazioni per l’utilizzazione di risultati statistici a scopo di lucro (art. 20
+cpv. 2 LStat).
 
 Art. 2
 
@@ -74,10 +74,9 @@ RS 431.01
 1
 
 431.09
+Art. 3
 
 Statistica
-
-Art. 3
 
 Fatturazione e preventivo
 
@@ -91,16 +90,11 @@ Art. 4
 Pagamento anticipato
 
 In casi giustificati (ad es. domicilio all’estero, morosità, ecc.), le unità amministrative possono esigere il pagamento anticipato.
-Art. 5
+Art. 52
 
-Decisione; rimedi giuridici
+Decisione
 
-1 Gli emolumenti sono notificati mediante decisione.
-2 Contro la decisione sugli emolumenti è ammesso, entro 30 giorni, il ricorso al
-
-Dipartimento federale competente.
-3 La procedura è disciplinata dalla legge federale del 20 dicembre 19682 sulla procedura amministrativa.
-
+Gli emolumenti sono notificati mediante decisione.
 Art. 6
 
 Scadenza
@@ -117,8 +111,8 @@ con il passaggio in giudicato della decisione sugli stessi o della decisione su
 ricorso.
 
 2 Il termine di pagamento è di 30 giorni a partire dalla scadenza. In casi particolari,
-le unità amministrative possono prorogare il termine di pagamento.
 
+le unità amministrative possono prorogare il termine di pagamento.
 Art. 7
 
 Prescrizione
@@ -132,7 +126,9 @@ nei confronti del debitore.
 
 2
 
-RS 172.021
+Nuovo testo giusta il n. II 29 dell'O dell'8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 
 Prestazioni di servizi statistici delle unità amministrative della Confederazione.
 Emolumenti e indennità
@@ -167,8 +163,8 @@ Spese
 
 1 Le spese sono fatturate separatamente.
 2 Per spese s’intendono tutti i costi supplementari dovuti ai singoli servizi non in
-
 linea, segnatamente:
+
 a.
 
 le spese di porto, telefono e fax in caso di comunicazioni con l’estero;
@@ -234,9 +230,10 @@ Utilizzazione per scopi commerciali
 
 gna di un’autorizzazione ed è tenuto a versare un’indennità. L’autorizzazione può
 essere vincolata a condizioni e oneri. L’unità amministrativa che fornisce le prestazioni emana la relativa decisione.
-2 La decisione indica l’ammontare dell’indennità e stabilisce almeno i seguenti one-
+2 La
 
-ri:
+decisione indica l’ammontare dell’indennità e stabilisce almeno i seguenti
+oneri:
 a.
 
 la determinazione della portata dell’utilizzazione;
@@ -250,8 +247,8 @@ offerto;
 3. indicare in modo visibile la fonte dei dati.
 
 3 L’indennità può essere stabilita sotto forma di importo forfettario unico o annuale.
-L’importo forfettario annuale comprende:
 
+L’importo forfettario annuale comprende:
 a.
 
 cinque volte l’emolumento riscosso per prestazioni secondo il capoverso 2,
@@ -332,7 +329,9 @@ al massimo.
 2 In caso di acquisto di più esemplari di una stessa pubblicazione (stampata o offerta
 
 non in linea su supporti informatici) è accordato uno sconto del 20 per cento a partire dal decimo esemplare.
-3 Uno sconto del 40 per cento è accordato ai rivenditori delle pubblicazioni (stampate o offerte non in linea su supporti non informatici).
+3 Uno sconto del 40 per cento è accordato ai rivenditori delle pubblicazioni (stam-
+
+pate o offerte non in linea su supporti non informatici).
 4 Gli emolumenti per le utilizzazioni a più riprese di offerte digitali sono calcolati in
 
 modo decrescente secondo il numero di utenti (v. allegato).
@@ -348,7 +347,6 @@ riscossione delle spese.
 5
 
 431.09
-
 Art. 18
 
 Statistica
@@ -412,7 +410,8 @@ c.
 
 alle organizzazioni di utilità pubblica, ai partiti e alle organizzazioni politiche.
 
-3 L’autorità amministrativa competente presta i servizi di cui all’articolo 1 lettere b –
+3 L’autorità amministrativa competente presta i servizi di cui all’articolo 1 lettere b–
+
 e gratuitamente fino a dieci ore di tempo impiegato e con una riduzione del 20 per
 cento per il tempo supplementare ai seguenti utenti:
 
@@ -498,7 +497,8 @@ Art. 23
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 30 giugno 19936 sugli emolumenti per le prestazioni di servizi statistici delle unità amministrative della Confederazione è abrogata.
+L’ordinanza del 30 giugno 19936 sugli emolumenti per le prestazioni di servizi
+statistici delle unità amministrative della Confederazione è abrogata.
 Art. 24
 
 Entrata in vigore
