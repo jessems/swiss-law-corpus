@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.111"
 title: "Vollzugsverordnung zur Personal- und Besoldungsverordnung"
 lang: "de"
-version: "2005-08-12"
-source: "https://www.lexfind.ch/tolv/83015/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/83017/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16814"
 format: "pdf-layout"
 ---
@@ -357,11 +357,13 @@ Als Dienstabwesenheit werden anerkannt:
 
 ###### § 40[^25] Mutterschaftsurlaub
 
-<sup>1</sup> Die Mitarbeiterin hat nach der Niederkunft Anspruch auf einen Mutterschaftsurlaub von 14 Wochen. In Bezug auf die Mutterschaftsentschädigung gelten Art. 16b ff. Erwerbsersatzgesetz.[^26]
+<sup>1</sup> Die Mitarbeiterin hat nach der Niederkunft Anspruch auf einen Mutterschaftsurlaub von 14 Wochen. Die Mitarbeiterin hat während dem Mutterschaftsurlaub Anspruch auf 80 % der Besoldung.
 
 <sup>2</sup> Dauert das Arbeitsverhältnis zum Zeitpunkt der Niederkunft schon mindestens zwei Jahre, hat die Mitarbeiterin Anspruch auf einen Mutterschaftsurlaub von 16 Wochen. Mindestens 14 Wochen des Mutterschaftsurlaubs müssen nach der Niederkunft bezogen werden. Die Mitarbeiterin hat während des Mutterschaftsurlaubs Anspruch auf volle Besoldung.
 
-###### § 41[^27] Fort- und Weiterbildung – a) Fortbildung
+<sup>3</sup> Der Erwerbsersatz fällt dem Kanton zu. § 39 Abs. 1 Satz 2 und Abs. 2 Vollzugsverordnung zur Personal- und Besoldungsverordnung gelten sinngemäss.
+
+###### § 41[^26] Fort- und Weiterbildung – a) Fortbildung
 
 <sup>1</sup> Die Mitarbeiter können während der Arbeitszeit Fortbildungskurse besuchen, die vom Amt für Personal und Informatik organisiert oder von den Departementen, Ämtern, Anstalten oder Gerichten angeordnet oder bewilligt werden.
 
@@ -369,7 +371,7 @@ Als Dienstabwesenheit werden anerkannt:
 
 <sup>3</sup> Der Kanton trägt die Kurskosten.
 
-###### § 42[^28] b) Weiterbildung
+###### § 42[^27] b) Weiterbildung
 
 <sup>1</sup> Die Mitarbeiter können während der Arbeitszeit eine Weiterbildung absolvieren, um zusätzliche berufliche Qualifikationen zu erwerben. Sie können zu diesem Zweck besoldeten oder unbesoldeten Urlaub beantragen.
 
@@ -380,7 +382,7 @@ Als Dienstabwesenheit werden anerkannt:
 - a) besoldeten Urlaub von höchstens 40 Arbeitstagen im Kalenderjahr zu gewähren, sofern die Weiterbildung auch im Interesse des Kantons liegt;
 - b) die Beteiligung an den Kosten der Weiterbildung zu bewilligen.
 
-###### § 43[^29] c) Verpflichtung
+###### § 43[^28] c) Verpflichtung
 
 <sup>1</sup> Beansprucht ein Mitarbeiter für eine Weiterbildung mehr als 20 Arbeitstage, so kann ihm ein besoldeter Urlaub gewährt werden, wenn er sich vertraglich verpflichtet, nach Abschluss der Weiterbildung noch mindestens zwei Jahre im Dienste des Kantons zu verbleiben.
 
@@ -429,7 +431,7 @@ Als Dienstabwesenheit werden anerkannt:
 
 # VII. Besoldung
 
-###### § 49[^30] Lohn – a) Grundlage
+###### § 49[^29] Lohn – a) Grundlage
 
 <sup>1</sup> Die Beamten und Angestellten werden nach Massgabe des Einreihungsplans (Anhang) und auf der Basis der Einweisung in eine Lohnklasse und in eine Lohnstufe besoldet.
 
@@ -441,7 +443,7 @@ Als Dienstabwesenheit werden anerkannt:
 
 <sup>2</sup> Die Beförderung in den Lohnstufen erfolgt auf den 1. Januar.
 
-###### § 50a[^31] Leistungszulage
+###### § 50a[^30] Leistungszulage
 
 <sup>1</sup> Die Leistungszulage beträgt mindestens 500 Franken und höchstens 6 % des Grundlohns gemäss § 41 Personal- und Besoldungsverordnung.
 
@@ -458,7 +460,7 @@ Die Mitarbeiterbeurteilung ist ein Führungsinstrument und dient folgenden Ziele
 - c) Einsatz der Mitarbeiter nach ihren Fähigkeiten;
 - d) Anerkennung und Belohnung der Leistungen der Mitarbeiter.
 
-###### § 51a[^32] b) Instrumente
+###### § 51a[^31] b) Instrumente
 
 <sup>1</sup> Die Mitarbeiterbeurteilung findet in Form einer Standortbestimmung einmal pro Jahr statt.
 
@@ -466,7 +468,7 @@ Die Mitarbeiterbeurteilung ist ein Führungsinstrument und dient folgenden Ziele
 
 <sup>3</sup> Der Vorgesetzte ist verpflichtet, auf Wunsch des Mitarbeiters eine Potenzialbeurteilung durchzuführen. Die Potenzialbeurteilung kann erst dann stattfinden, wenn der Mitarbeiter seit einer gewissen Zeit in der gleichen Funktion und mit den gleichen Aufgaben beschäftigt worden ist.
 
-###### § 51b[^33] c) Ablauf
+###### § 51b[^32] c) Ablauf
 
 <sup>1</sup> Die Standortbestimmung besteht aus einer Selbsteinschätzung des Mitarbeiters und einer Beurteilung durch den Vorgesetzten.
 
@@ -474,7 +476,7 @@ Die Mitarbeiterbeurteilung ist ein Führungsinstrument und dient folgenden Ziele
 
 <sup>3</sup> Keiner Überprüfung unterliegen Beurteilungen des Departementsvorstehers und des Gerichtspräsidenten.
 
-###### § 52[^34] d) Durchführung
+###### § 52[^33] d) Durchführung
 
 <sup>1</sup> Der Regierungsrat erteilt Weisung über die Durchführung der Mitarbeiterbeurteilung.
 
@@ -501,7 +503,7 @@ Das Dienstaltersgeschenk wird auf der Grundlage des von Januar bis November ausg
 
 <sup>3</sup> Bei Teilzeitarbeit oder bei teilweisem Barbezug des Dienstaltersgeschenkes wird der besoldete Urlaub anteilmässig festgesetzt.
 
-###### § 55[^35] Familienzulage – a) Voraussetzungen
+###### § 55[^34] Familienzulage – a) Voraussetzungen
 
 <sup>1</sup> Der Mitarbeiter, der regelmässig während mindestens der halben Normalarbeitszeit tätig ist, hat Anspruch auf eine Familienzulage, wenn er eine der folgenden Voraussetzungen erfüllt:
 
@@ -511,19 +513,19 @@ Das Dienstaltersgeschenk wird auf der Grundlage des von Januar bis November ausg
 
 <sup>2</sup> Der Anspruch, der den Unterhalt eines Kindes voraussetzt, stimmt mit dem Gesetz über die Familienzulagen überein. Der Anspruch, der Unterhaltsbeiträge voraussetzt, entsteht nur, wenn diese insgesamt mindestens Fr. 6000.- pro Kalenderjahr betragen.
 
-###### § 56[^36] b) Höhe
+###### § 56[^35] b) Höhe
 
 <sup>1</sup> Erfüllt der Mitarbeiter die Voraussetzungen nach § 55 Abs. 1 Buchstabe a, beträgt die Familienzulage Fr. 170.- pro Monat.
 
 <sup>2</sup> Die Familienzulage nach § 55 Abs. 1 Buchstabe c beträgt Fr. 100.- pro Monat.
 
-###### § 57[^37] c) Anteil
+###### § 57[^36] c) Anteil
 
 <sup>1</sup> Haben zwei Mitarbeiter für das gleiche Kind Anspruch, wird die Familienzulage anteilmässig, aber insgesamt nur einmal ausgerichtet.
 
 <sup>2</sup> Wenn der Mitarbeiter Teilzeitarbeit leistet, wird die Familienzulage anteilmässig ausgerichtet. Ist der Mitarbeiter während eines Monats unbesoldet beurlaubt, wird keine Familienzulage ausgerichtet.
 
-###### § 58[^38] d) Meldepflicht
+###### § 58[^37] d) Meldepflicht
 
 Der Mitarbeiter hat dem Amt für Personal und Informatik alle Tatsachen zu melden, die seinen Anspruch auf die Familienzulage beeinflussen. Nachforderung und Rückerstattung von Familienzulagen richten sich nach dem Gesetz über die Familienzulagen.
 
@@ -535,7 +537,7 @@ Stirbt ein Mitarbeiter, wird die Besoldung mit den Zulagen für den Sterbemonat 
 
 Wird der Lohn aufgrund der tatsächlich geleisteten Arbeitszeit festgesetzt, hat der Mitarbeiter die Abrechnung monatlich seinem Vorgesetzten einzureichen.
 
-###### § 61[^39] Zahlungen
+###### § 61[^38] Zahlungen
 
 <sup>1</sup> Die Zahlungen durch den Kanton erfolgen bargeldlos auf folgende Zeitpunkte:
 
@@ -601,19 +603,19 @@ Wird die Organisation oder der Arbeitsablauf auf Vorschlag eines Mitarbeiters we
 
 <sup>3</sup> Anrechenbar sind die mit dem Halbtaxabonnement verbilligten Fahrkarten.
 
-###### § 71[^40] Privatfahrzeuge – a) Benützung für Dienstfahrten
+###### § 71[^39] Privatfahrzeuge – a) Benützung für Dienstfahrten
 
 <sup>1</sup> Ist die Benützung der öffentlichen Verkehrsmittel bedingt durch das Reiseziel nicht möglich oder unwirtschaftlich, kann der Mitarbeiter im Einzelfall ein Privatfahrzeug für eine Dienstfahrt verwenden.
 
 <sup>2</sup> Bedingt die Aufgabenerfüllung des Mitarbeiters die regelmässige Benützung eines Privatfahrzeuges für Dienstfahrten, ist eine Bewilligung des Regierungsrates erforderlich. Sie wird erteilt, wenn der Mitarbeiter in der Regel an mindestens drei Tagen pro Woche Dienstfahrten zu besorgen hat.
 
-###### § 72[^41] b) Kostenersatz
+###### § 72[^40] b) Kostenersatz
 
 <sup>1</sup> Der Kostenersatz für die Benützung eines Privatfahrzeuges für Dienstfahrten beträgt 70 Rappen pro Kilometer.
 
 <sup>2</sup> Mitarbeitern, die im Einzelfall ein Privatfahrzeug für eine Dienstfahrt verwenden, werden die erforderlichen Parkgebühren ersetzt. Mitarbeitern, die eine Bewilligung zur regelmässigen Benützung eines Privatfahrzeuges für Dienstfahrten besitzen, wird für die Dauerbenützung eines Parkplatzes am Arbeitsort eine reduzierte Parkgebühr in Rechnung gestellt und werden die erforderlichen auswärtigen Parkgebühren ersetzt
 
-###### § 73[^42] Auswärtige Verpflegung
+###### § 73[^41] Auswärtige Verpflegung
 
 Mitarbeiter, die sich aus dienstlichen Gründen ausserhalb ihres Arbeitsortes aufhalten müssen und sich nicht am gewohnten Ort verpflegen können, haben Anspruch auf folgende Auslagen für auswärtige Verpflegung:
 
@@ -622,7 +624,7 @@ Mitarbeiter, die sich aus dienstlichen Gründen ausserhalb ihres Arbeitsortes au
 | b) Morgenessen | 7.- Fr. |
 | c) Hauptmahlzeiten | 20.- Fr. |
 
-###### § 74[^43] Auswärtige Übernachtung
+###### § 74[^42] Auswärtige Übernachtung
 
 Muss der Mitarbeiter aus dienstlichen Gründen ausserhalb seines Wohnortes übernachten, werden ihm die belegten Kosten für die auswärtige Übernachtung ersetzt.
 
@@ -659,15 +661,15 @@ Der Mitarbeiter hat Anspruch auf eine angemessene Kleiderentschädigung, wenn er
 
 ###### § 80 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieser Verordnung werden die Ausführungsvorschriften zur Verordnung über die Besoldung der Behörden und das Dienstverhältnis des Staatspersonals vom 17. September 1973[^44] und alle dem neuen Recht widersprechenden Vorschriften aufgehoben.
+Mit Inkrafttreten dieser Verordnung werden die Ausführungsvorschriften zur Verordnung über die Besoldung der Behörden und das Dienstverhältnis des Staatspersonals vom 17. September 1973[^43] und alle dem neuen Recht widersprechenden Vorschriften aufgehoben.
 
 ###### § 81 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird zusammen mit dem Einreihungsplan im Anhang im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. Januar 1992 in Kraft.[^45]
+<sup>2</sup> Sie tritt am 1. Januar 1992 in Kraft.[^44]
 
-# Anhang: Einreihung der Funktionen zu den Lohnklassen und Funktionskategorien[^46]
+# Anhang: Einreihung der Funktionen zu den Lohnklassen und Funktionskategorien[^45]
 
 | Ge-Allgemeine Verwaltung Technik und Handwerk | Erziehung und Soziales | Gerichte, Justiz und |  |
 |---|---|---|---|
@@ -786,7 +788,7 @@ Angestellter Equipenchef Hauswirtschaftl. Angestellter
 | 1 Bürohilfe | Techn. Gehilfe Betriebsgehilfe Baugehilfe Forst-/Landwirtschaftl. Gehilfe Hauswirtschaftl. Gehilfe |
 |---|---|
 
-[^1]: GS 18-175 mit Änderungen vom 16. November 1993 (GS 18-372), vom 4. November 1997 (GS 19-234), vom 27. Juni 2000 (GS 19-621), vom 19. Dezember 2000 (GS 19-651), vom 10. Dezember 2003 (Abl 2003 2047), vom 14. Dezember 2004 (Abl 2004 2102) und vom 9. August 2005 (Abl 2005 1300).
+[^1]: GS 18-175 mit Änderungen vom 16. November 1993 (GS 18-372), vom 4. November 1997 (GS 19-234), vom 27. Juni 2000 (GS 19-621), vom 19. Dezember 2000 (GS 19-651), vom 10. Dezember 2003 (GS 20-472), vom 14. Dezember 2004 (GS 20-606), vom 9. August 2005 (GS 21-31) und vom 7. November 2006 (GS 21-94).
 [^2]: SRSZ 145.110.
 [^3]: Aufgehoben am 27. Juni 2000.
 [^4]: Abs. 1 in der Fassung vom 27. Juni 2000.
@@ -810,25 +812,24 @@ Angestellter Equipenchef Hauswirtschaftl. Angestellter
 [^22]: Abs. 2 in der Fassung vom 27. Juni 2000.
 [^23]: Abs. 1 in der Fassung vom 27. Juni 2000.
 [^24]: Abs. 2 in der Fassung vom 10. Dezember 2003.
-[^25]: Fassung vom 9. August 2005; Abs. 3 aufgehoben.
-[^26]: SR 834.1.
-[^27]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 10. Dezember 2003. Bisheriger Abs. 2 wird zu Abs. 3.
-[^28]: Abs. 3 Bst. a in der Fassung vom 10. Dezember 2003.
-[^29]: Fassung vom 10. Dezember 2003.
-[^30]: Fassung vom 27. Juni 2000.
+[^25]: Abs. 1 in der Fassung vom und Abs. 3 neu eingefügt am 7. November 2006; Abs. 2 in der Fassung vom 9. August 2005.
+[^26]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 10. Dezember 2003. Bisheriger Abs. 2 wird zu Abs. 3.
+[^27]: Abs. 3 Bst. a in der Fassung vom 10. Dezember 2003.
+[^28]: Fassung vom 10. Dezember 2003.
+[^29]: Fassung vom 27. Juni 2000.
+[^30]: Neu eingefügt am 10. Dezember 2003.
 [^31]: Neu eingefügt am 10. Dezember 2003.
 [^32]: Neu eingefügt am 10. Dezember 2003.
-[^33]: Neu eingefügt am 10. Dezember 2003.
-[^34]: Überschrift in der Fassung vom 10. Dezember 2003.
-[^35]: Abs. 1 Bst. b und Abs. 3 aufgehoben am 14. Dezember 2004.
+[^33]: Überschrift in der Fassung vom 10. Dezember 2003.
+[^34]: Abs. 1 Bst. b und Abs. 3 aufgehoben am 14. Dezember 2004.
+[^35]: Abs. 1 in der Fassung vom 14. Dezember 2004.
 [^36]: Abs. 1 in der Fassung vom 14. Dezember 2004.
-[^37]: Abs. 1 in der Fassung vom 14. Dezember 2004.
-[^38]: Fassung vom 10. Dezember 2003.
-[^39]: Abs. 2 in der Fassung vom 27. Juni 2000.
-[^40]: Fassung vom 4. November 1997.
-[^41]: Abs. 1 in der Fassung vom 19. Dezember 2000 und Abs. 2 in der Fassung vom 4. November 1997.
-[^42]: Abs. 1 Bst. c in der Fassung vom 19. Dezember 2000 und Abs. 2 Bst. a-c in der Fassung vom 16. November 1993.
-[^43]: Abs. 2 und 3 aufgehoben am 14. Dezember 2004.
-[^44]: GS 16-327.
-[^45]: In Kraft getreten am 1. Januar 1992 (Abl 1992 21); Änderung vom 16. November 1993 am 1. Januar 1994 (Abl 1993 1473), vom 4. November 1997 am 1. Januar 1998 (Abl 1997 1680), vom 27. Juni 2000 am 1. Juli 2000 (Abl 2000 1006), vom 19. Dezember 2000 am 1. Januar 2001 (Abl 2000 2014), vom 10. Dezember 2003 am 1. Januar 2004 (Abl 2003 2049) vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103) und vom 9. August 2005 am 12. August 2005 (Abl 2005 1301).
-[^46]: Funktionseinreihungen der Rubrik „Erziehung und Soziales“ in den Gehaltsklassen 15 bis 21 gemäss dem Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsschulen vom 4. Juli 2000 (SRSZ 145.112) geändert (Abl 2000 993).
+[^37]: Fassung vom 10. Dezember 2003.
+[^38]: Abs. 2 in der Fassung vom 27. Juni 2000.
+[^39]: Fassung vom 4. November 1997.
+[^40]: Abs. 1 in der Fassung vom 19. Dezember 2000 und Abs. 2 in der Fassung vom 4. November 1997.
+[^41]: Abs. 1 Bst. c in der Fassung vom 19. Dezember 2000 und Abs. 2 Bst. a-c in der Fassung vom 16. November 1993.
+[^42]: Abs. 2 und 3 aufgehoben am 14. Dezember 2004.
+[^43]: GS 16-327.
+[^44]: In Kraft getreten am 1. Januar 1992 (Abl 1992 21); Änderung vom 16. November 1993 am 1. Januar 1994 (Abl 1993 1473), vom 4. November 1997 am 1. Januar 1998 (Abl 1997 1680), vom 27. Juni 2000 am 1. Juli 2000 (Abl 2000 1006), vom 19. Dezember 2000 am 1. Januar 2001 (Abl 2000 2014), vom 10. Dezember 2003 am 1. Januar 2004 (Abl 2003 2049) vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103), vom 9. August 2005 am 12. August 2005 (Abl 2005 1301) und vom 7. November 2006 am 1. Januar 2007 (Abl 2006 1995).
+[^45]: Funktionseinreihungen der Rubrik „Erziehung und Soziales“ in den Gehaltsklassen 15 bis 21 gemäss dem Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsschulen vom 4. Juli 2000 (SRSZ 145.112) geändert (Abl 2000 993).
