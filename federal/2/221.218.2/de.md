@@ -4,400 +4,206 @@ sr: "221.218.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/493"
 title: "Verordnung vom 10. November 1999 über die berufsmässige Vermittlung von Personen aus dem Ausland oder ins Ausland zu Ehe oder fester Partnerschaft"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/493/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-493-20000101-de-pdf-a.pdf"
-format: "pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/493/20070101/de/xml/fedlex-data-admin-ch-eli-cc-1999-493-20070101-de-xml-2.xml"
+format: "akn"
 ---
 
 221.218.2
-Verordnung
-über die berufsmässige Vermittlung von Personen
-aus dem Ausland oder ins Ausland zu Ehe oder fester
-Partnerschaft
-vom 10. November 1999 (Stand am 28. Dezember 1999)
+
+Verordnung<br>über die berufsmässige Vermittlung von Personen <br>aus dem Ausland oder ins Ausland zu Ehe oder fester <br>Partnerschaft
+
+vom 10. November 1999 (Stand am 1. Januar 2007)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 406c Absatz 2 des Obligationenrechts1 (OR)
+
+gestützt auf Artikel 406*c* Absatz 2 des Obligationenrechts[^1] (OR)
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-Diese Verordnung regelt die Bewilligung für die berufsmässige Vermittlung von
-Personen oder an Personen aus dem Ausland zum Zweck der Eingehung einer Ehe
-oder einer festen Partnerschaft sowie die Aufsicht über die Vermittlungstätigkeit.
-Art. 2
+Diese Verordnung regelt die Bewilligung für die berufsmässige Vermittlung von Personen oder an Personen aus dem Ausland zum Zweck der Eingehung einer Ehe oder einer festen Partnerschaft sowie die Aufsicht über die Vermittlungstätigkeit.
 
-Bewilligungspflicht
+###### Art. 2 Bewilligungspflicht
 
-1 Einer Bewilligung bedürfen natürliche und juristische Personen sowie Kollektiv-
+<sup>1</sup>
 
-und Kommanditgesellschaften mit Wohnsitz oder Sitz in der Schweiz, welche berufsmässig im Auftrag:
-a.
+Einer Bewilligung bedürfen natürliche und juristische Personen sowie Kollektiv- und Kommanditgesellschaften mit Wohnsitz oder Sitz in der Schweiz, welche berufsmässig im Auftrag:
 
-einer Person in der Schweiz Personen im Ausland für die Ehe oder für eine
-feste Partnerschaft vermitteln; oder
+- a. einer Person in der Schweiz Personen im Ausland für die Ehe oder für eine feste Partnerschaft vermitteln; oder
+- b. einer Person im Ausland Personen in der Schweiz für die Ehe oder für eine feste Partnerschaft vermitteln.
 
-b.
+<sup>2</sup> Unter die Bewilligungspflicht fällt auch die blosse Weitergabe an die Auftraggeberin oder den Auftraggeber von Namen und Adressen sowie von Katalogen mit Personenbeschreibungen oder Fotos.
 
-einer Person im Ausland Personen in der Schweiz für die Ehe oder für eine
-feste Partnerschaft vermitteln.
+<sup>3</sup> Personen ohne Wohnsitz oder Sitz in der Schweiz bedürfen einer Bewilligung, wenn sie in der Schweiz eine Zweigniederlassung oder eine andere Geschäftsstelle haben.
 
-2 Unter die Bewilligungspflicht fällt auch die blosse Weitergabe an die Auftragge-
+###### Art. 3 Berufsmässigkeit
 
-berin oder den Auftraggeber von Namen und Adressen sowie von Katalogen mit
-Personenbeschreibungen oder Fotos.
-3 Personen ohne Wohnsitz oder Sitz in der Schweiz bedürfen einer Bewilligung,
+<sup>1</sup> Berufsmässig handelt, wer gegen Vergütung die Vermittlung haupt- oder nebenberuflich, regelmässig oder unregelmässig, selbstständig oder im Dienst oder Auftrag einer Drittperson, mit oder ohne öffentliche Werbung betreibt.
 
-wenn sie in der Schweiz eine Zweigniederlassung oder eine andere Geschäftsstelle
-haben.
-Art. 3
+<sup>2</sup> Nicht berufsmässig handeln Hilfspersonen, die im Dienst von Personen mit einer Bewilligung tätig sind.
 
-Berufsmässigkeit
+###### Art. 4 Unvereinbarkeit der Vermittlung mit anderen Tätigkeiten
 
-1 Berufsmässig handelt, wer gegen Vergütung die Vermittlung haupt- oder nebenbe-
+Weder die gesuchstellende Person noch die für die Vermittlung verantwortlichen Personen noch ihre Hilfspersonen dürfen haupt- oder nebenberuflich, direkt oder indirekt, selbstständig oder unselbstständig ein anderes Gewerbe ausüben, das geeignet ist, die Personen, die vermittelt werden sollen, in ihrer Entscheidungsfreiheit zu beeinträchtigen oder in ein Abhängigkeitsverhältnis zu bringen.
 
-ruflich, regelmässig oder unregelmässig, selbstständig oder im Dienst oder Auftrag
-einer Drittperson, mit oder ohne öffentliche Werbung betreibt.
+# 2. Abschnitt: Bewilligung
 
-AS 1999 3498
-SR 220
+###### Art. 5 Bewilligungsgesuch
 
-1
+<sup>1</sup> Das Bewilligungsgesuch ist schriftlich bei der zuständigen Behörde des Kantons einzureichen, in dem die gesuchstellende Person oder Gesellschaft ihren Wohnsitz oder Sitz hat; mangels eines Wohnsitzes oder Sitzes ist es bei der Behörde des Kantons einzureichen, in dem sie ihre Zweigniederlassung oder ihre Geschäftsstelle hat.
 
-1
+<sup>2</sup>
 
-221.218.2
+Aus dem Bewilligungsgesuch müssen hervorgehen:
 
-Ergänzungs- und Ausführungserlasse zum OR
+- a. die Personalien, die Berufsausbildung und die bisherigen beruflichen Tätigkeiten der gesuchstellenden Person und der Personen, die für die Vermittlung verantwortlich sind;
+- b. das Land oder die Länder, aus denen beziehungsweise in die Personen vermittelt werden sollen;
+- c. die Arbeitsmethode, namentlich wie die gesuchstellende Person mit ausländischen Kontaktpersonen zusammenarbeiten, nach welchem Konzept sie Werbung betreiben und wie sie die Personen, die vermittelt werden sollen, über ihren Anspruch auf Vergütung der Rückreisekosten informieren will;
+- d. die Informationen, die den Auftraggeberinnen oder den Auftraggebern und den Personen, die vermittelt werden sollen, über die einschlägigen Länder gegeben werden, namentlich die Vorschriften über die Einreise und den Aufenthalt.
 
-2 Nicht berufsmässig handeln Hilfspersonen, die im Dienst von Personen mit einer
+<sup>3</sup>
 
-Bewilligung tätig sind.
-Art. 4
+Dem Bewilligungsgesuch sind beizulegen:
 
-Unvereinbarkeit der Vermittlung mit anderen Tätigkeiten
+- a. der Strafregisterauszug für die gesuchstellende Person und für die Personen, die für die Vermittlung verantwortlich sind;
+- b. eine Erklärung, dass bei der gesuchstellenden Person, bei den für die Vermittlung verantwortlichen Personen und ihren Hilfspersonen keine Unvereinbarkeit im Sinne von Artikel 4 vorliegt;
+- c. eine Erklärung der für die Vermittlung verantwortlichen Personen, dass sie die jeweiligen ausländerrechtlichen Vorschriften, namentlich diejenigen über die Einreise und den Aufenthalt in der Schweiz, kennen.
 
-Weder die gesuchstellende Person noch die für die Vermittlung verantwortlichen
-Personen noch ihre Hilfspersonen dürfen haupt- oder nebenberuflich, direkt oder
-indirekt, selbstständig oder unselbstständig ein anderes Gewerbe ausüben, das
-geeignet ist, die Personen, die vermittelt werden sollen, in ihrer Entscheidungsfreiheit zu beeinträchtigen oder in ein Abhängigkeitsverhältnis zu bringen.
-
-2. Abschnitt: Bewilligung
-Art. 5
-
-Bewilligungsgesuch
-
-1 Das Bewilligungsgesuch ist schriftlich bei der zuständigen Behörde des Kantons
-
-einzureichen, in dem die gesuchstellende Person oder Gesellschaft ihren Wohnsitz
-oder Sitz hat; mangels eines Wohnsitzes oder Sitzes ist es bei der Behörde des
-Kantons einzureichen, in dem sie ihre Zweigniederlassung oder ihre Geschäftsstelle
-hat.
-2 Aus dem Bewilligungsgesuch müssen hervorgehen:
-
-a.
-
-die Personalien, die Berufsausbildung und die bisherigen beruflichen Tätigkeiten der gesuchstellenden Person und der Personen, die für die Vermittlung verantwortlich sind;
-
-b.
-
-das Land oder die Länder, aus denen beziehungsweise in die Personen vermittelt werden sollen;
-
-c.
-
-die Arbeitsmethode, namentlich wie die gesuchstellende Person mit ausländischen Kontaktpersonen zusammenarbeiten, nach welchem Konzept sie
-Werbung betreiben und wie sie die Personen, die vermittelt werden sollen,
-über ihren Anspruch auf Vergütung der Rückreisekosten informieren will;
-
-d.
-
-die Informationen, die den Auftraggeberinnen oder den Auftraggebern und
-den Personen, die vermittelt werden sollen, über die einschlägigen Länder
-gegeben werden, namentlich die Vorschriften über die Einreise und den Aufenthalt.
-
-3 Dem Bewilligungsgesuch sind beizulegen:
-
-2
-
-a.
-
-der Strafregisterauszug für die gesuchstellende Person und für die Personen,
-die für die Vermittlung verantwortlich sind;
-
-b.
-
-eine Erklärung, dass bei der gesuchstellenden Person, bei den für die Vermittlung verantwortlichen Personen und ihren Hilfspersonen keine Unvereinbarkeit im Sinne von Artikel 4 vorliegt;
-
-c.
-
-eine Erklärung der für die Vermittlung verantwortlichen Personen, dass sie
-die jeweiligen ausländerrechtlichen Vorschriften, namentlich diejenigen über
-die Einreise und den Aufenthalt in der Schweiz, kennen.
-
-Berufsmässige Vermittlung von Personen aus dem Ausland oder ins Ausland
-zu Ehe oder fester Partnerschaft
-
-Art. 6
-
-221.218.2
-
-Erteilung der Bewilligung
+###### Art. 6 Erteilung der Bewilligung
 
 Die Bewilligung wird erteilt, wenn:
-a.
 
-das Bewilligungsgesuch den Anforderungen von Artikel 5 entspricht;
+- a. das Bewilligungsgesuch den Anforderungen von Artikel 5 entspricht;
+- b. auf Grund des Bewilligungsgesuchs und der beigelegten Dokumente, namentlich der Strafregisterauszüge, anzunehmen ist, dass die Vermittlungstätigkeit sorgfältig und rechtmässig sein wird;
+- c. die Kaution nach Artikel 8 Absatz 2 geleistet worden ist.
 
-b.
+###### Art. 7 Dauer und Umfang der Bewilligung
 
-auf Grund des Bewilligungsgesuchs und der beigelegten Dokumente, namentlich der Strafregisterauszüge, anzunehmen ist, dass die Vermittlungstätigkeit sorgfältig und rechtmässig sein wird;
+<sup>1</sup> Die Bewilligung wird für eine bestimmte Dauer, höchstens jedoch für fünf Jahre erteilt; sie kann bei Ablauf der Gültigkeitsdauer auf Gesuch hin erneuert werden.
 
-c.
+<sup>2</sup> Sie wird für die Vermittlung von oder an Personen aus bestimmten Ländern erteilt und berechtigt zur Vermittlung in der ganzen Schweiz.
 
-die Kaution nach Artikel 8 Absatz 2 geleistet worden ist.
+<sup>3</sup> Die Erteilung der Bewilligung kann mit Bedingungen und Auflagen verbunden werden.
 
-Art. 7
+<sup>4</sup> Die Bewilligung an eine juristische Person, eine Kollektiv- oder eine Kommanditgesellschaft gilt nur für die in der Bewilligung aufgeführten für die Vermittlung verantwortlichen Personen.
 
-Dauer und Umfang der Bewilligung
+# 3. Abschnitt: Kaution für die Rückreisekosten der Personen, die vermittelt werden sollen
 
-1 Die Bewilligung wird für eine bestimmte Dauer, höchstens jedoch für fünf Jahre
+###### Art. 8 Zweck und Höhe
 
-erteilt; sie kann bei Ablauf der Gültigkeitsdauer auf Gesuch hin erneuert werden.
-2 Sie wird für die Vermittlung von oder an Personen aus bestimmten Ländern erteilt
+<sup>1</sup> Wer die Vermittlung betreiben will, muss zur Sicherung der Kosten einer allfälligen Rückreise der Personen, die vermittelt werden sollen, eine Kaution leisten (Art. 406*c* Abs. 2 Bst. c OR).
 
-und berechtigt zur Vermittlung in der ganzen Schweiz.
-3 Die Erteilung der Bewilligung kann mit Bedingungen und Auflagen verbunden
+<sup>2</sup> Die zuständige Behörde bestimmt unter Berücksichtigung des voraussichtlichen Geschäftsumfangs und der Entfernung der jeweiligen Länder, für welche eine Bewilligung zur Vermittlung erteilt werden soll, die Höhe der Kaution; diese beträgt mindestens 10 000 Franken.
 
-werden.
-4 Die Bewilligung an eine juristische Person, eine Kollektiv- oder eine Kommandit-
+<sup>3</sup> Die zuständige Behörde kann die Kaution entsprechend dem Geschäftsgang oder aus anderen wichtigen Gründen nachträglich anpassen.
 
-gesellschaft gilt nur für die in der Bewilligung aufgeführten für die Vermittlung verantwortlichen Personen.
+###### Art. 9 Form
 
-3. Abschnitt:
-Kaution für die Rückreisekosten der Personen, die vermittelt
-werden sollen
-Art. 8
+<sup>1</sup>
 
-Zweck und Höhe
+Die Kaution kann geleistet werden:
 
-1 Wer die Vermittlung betreiben will, muss zur Sicherung der Kosten einer allfälli-
+- a. als Bürgschaft oder Garantieerklärung einer Bank oder einer Versicherungsanstalt;
+- b. als Kautionsversicherung, sofern die Versicherungsleistungen unabhängig von der Zahlung der Prämien erbracht werden;
+- c. in Form von Kassenobligationen;
+- d. in Form von Geld.
 
-gen Rückreise der Personen, die vermittelt werden sollen, eine Kaution leisten
-(Art. 406c Abs. 2 Bst. c OR).
-2 Die zuständige Behörde bestimmt unter Berücksichtigung des voraussichtlichen
+<sup>2</sup> Die Erträge aus Kassenobligationen und Kautionen in Form von Geld stehen der kautionspflichtigen Person zu.
 
-Geschäftsumfangs und der Entfernung der jeweiligen Länder, für welche eine Bewilligung zur Vermittlung erteilt werden soll, die Höhe der Kaution; diese beträgt
-mindestens 10 000 Franken.
-3 Die zuständige Behörde kann die Kaution entsprechend dem Geschäftsgang oder
+###### Art. 10 Freigabe und Herausgabe
 
-aus anderen wichtigen Gründen nachträglich anpassen.
-Art. 9
+<sup>1</sup>
 
-Form
+Die zuständige Behörde darf die Kaution oder Teile davon zu Gunsten einer Drittperson, die Anspruch auf Vergütung der Rückreisekosten hat (Art. 406*b*OR), nur dann freigeben, wenn:
 
-1 Die Kaution kann geleistet werden:
+- a. die Person, welche die Kaution geleistet hat, zugestimmt hat; oder
+- b. ein rechtskräftiger Zahlungsbefehl oder ein rechtskräftiges Gerichtsurteil vorliegt.
 
-a.
+<sup>2</sup> Wird die Kaution ganz oder teilweise zu Gunsten einer Drittperson freigegeben, so kann die zuständige Behörde verlangen, dass die kautionspflichtige Person sie ganz oder teilweise aufstockt.
 
-als Bürgschaft oder Garantieerklärung einer Bank oder einer Versicherungsanstalt;
+<sup>3</sup> Die zuständige Behörde gibt die Kaution zwei Jahre nach Ablauf, Entzug oder Aufhebung der Bewilligung heraus. Sofern in diesem Zeitpunkt gegen die kautionspflichtige Person Ansprüche auf Vergütung der Rückreisekosten (Art. 406*b* Abs. 1 OR) hängig sind, bleibt die Kaution im entsprechenden Umfang bestehen, bis die Ansprüche erfüllt oder erlöscht sind.
 
-3
+# 4. Abschnitt: Entzug und Aufhebung der Bewilligung
 
-221.218.2
-
-b.
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-als Kautionsversicherung, sofern die Versicherungsleistungen unabhängig
-von der Zahlung der Prämien erbracht werden;
-
-c.
-
-in Form von Kassenobligationen;
-
-d.
-
-in Form von Geld.
-
-2 Die Erträge aus Kassenobligationen und Kautionen in Form von Geld stehen der
-
-kautionspflichtigen Person zu.
-Art. 10
-
-Freigabe und Herausgabe
-
-1 Die zuständige Behörde darf die Kaution oder Teile davon zu Gunsten einer Dritt-
-
-person, die Anspruch auf Vergütung der Rückreisekosten hat (Art. 406b OR), nur
-dann freigeben, wenn:
-a.
-
-die Person, welche die Kaution geleistet hat, zugestimmt hat; oder
-
-b.
-
-ein rechtskräftiger Zahlungsbefehl oder ein rechtskräftiges Gerichtsurteil
-vorliegt.
-
-2 Wird die Kaution ganz oder teilweise zu Gunsten einer Drittperson freigegeben, so
-
-kann die zuständige Behörde verlangen, dass die kautionspflichtige Person sie ganz
-oder teilweise aufstockt.
-3 Die zuständige Behörde gibt die Kaution zwei Jahre nach Ablauf, Entzug oder
-
-Aufhebung der Bewilligung heraus. Sofern in diesem Zeitpunkt gegen die kautionspflichtige Person Ansprüche auf Vergütung der Rückreisekosten (Art. 406b Abs. 1
-OR) hängig sind, bleibt die Kaution im entsprechenden Umfang bestehen, bis die
-Ansprüche erfüllt oder erlöscht sind.
-
-4. Abschnitt: Entzug und Aufhebung der Bewilligung
-Art. 11
-
-Entzug
+###### Art. 11 Entzug
 
 Die zuständige Behörde entzieht die Bewilligung, wenn:
 
-4
+- a. diese durch unwahre oder irreführende Angaben oder durch Verschweigen wesentlicher Tatsachen erwirkt oder aufrechterhalten wurde;
+- b. eine der Bewilligungsvoraussetzungen nicht mehr erfüllt ist, namentlich wenn die bei der Vermittlungsstelle tätigen Personen Verpflichtungen nach den Bestimmungen des Obligationenrechts über den Auftrag zur Ehe- oder zur Partnerschaftsvermittlung oder dieser Verordnung wiederholt oder in schwerer Weise verletzt haben oder einer Verletzung der massgebenden ausländerrechtlichen Bestimmungen, namentlich der Vorschriften über die Einreise und den Aufenthalt, Vorschub geleistet haben.
 
-a.
+###### Art. 12 Aufhebung
 
-diese durch unwahre oder irreführende Angaben oder durch Verschweigen
-wesentlicher Tatsachen erwirkt oder aufrechterhalten wurde;
+Teilt der Bewilligungsinhaber oder die Bewilligungsinhaberin der zuständigen Behörde die Einstellung der Geschäftstätigkeit mit, so verfügt diese die Aufhebung der Bewilligung.
 
-b.
+# 5. Abschnitt: Behörden und Verfahren
 
-eine der Bewilligungsvoraussetzungen nicht mehr erfüllt ist, namentlich
-wenn die bei der Vermittlungsstelle tätigen Personen Verpflichtungen nach
-den Bestimmungen des Obligationenrechts über den Auftrag zur Ehe- oder
-zur Partnerschaftsvermittlung oder dieser Verordnung wiederholt oder in
-schwerer Weise verletzt haben oder einer Verletzung der massgebenden
-ausländerrechtlichen Bestimmungen, namentlich der Vorschriften über die
-Einreise und den Aufenthalt, Vorschub geleistet haben.
+###### Art. 13 Zuständige Behörden
 
-Berufsmässige Vermittlung von Personen aus dem Ausland oder ins Ausland
-zu Ehe oder fester Partnerschaft
+<sup>1</sup>
 
-Art. 12
+Jeder Kanton bestimmt:
 
-221.218.2
+- a. die für die Erteilung, die Erneuerung, den Entzug und die Aufhebung der Bewilligung nach Artikel 6 sowie für die Ausübung der Aufsicht über die im Kanton ansässigen Vermittlungsstellen zuständige Behörde;
+- b. die für die Entgegennahme der Kaution nach Artikel 8 zuständige Behörde.
 
-Aufhebung
+<sup>2</sup> Die Aufgaben nach Absatz 1 können derselben Behörde übertragen werden.
 
-Teilt der Bewilligungsinhaber oder die Bewilligungsinhaberin der zuständigen Behörde die Einstellung der Geschäftstätigkeit mit, so verfügt diese die Aufhebung der
-Bewilligung.
+<sup>3</sup> Mehrere Kantone können sie einer gemeinsamen Behörde übertragen.
 
-5. Abschnitt: Behörden und Verfahren
-Art. 13
+###### Art. 14 Mitteilung der Verfügungen an Bundesbehörden, Verzeichnis der Vermittlungsstellen mit Bewilligung
 
-Zuständige Behörden
+Jede Verfügung und jeder rechtskräftige Entscheid über eine Bewilligung (Erteilung, Erneuerung, Entzug und Aufhebung) ist dem Bundesamt für Justiz mitzuteilen. Dieses führt ein Verzeichnis der Vermittlungsstellen mit Bewilligung und stellt es den zuständigen Behörden periodisch zu.
 
-1 Jeder Kanton bestimmt:
+###### Art. 15 Anzeigepflichten und Rechtshilfe
 
-a.
+<sup>1</sup> Personen, die im Rahmen ihrer amtlichen Tätigkeit Verstösse gegen diese Verordnung feststellen, die nach Artikel 18 unter Strafe stehen, sind verpflichtet, bei der zuständigen Behörde ihres Kantons sofort Anzeige zu erstatten.
 
-die für die Erteilung, die Erneuerung, den Entzug und die Aufhebung der
-Bewilligung nach Artikel 6 sowie für die Ausübung der Aufsicht über die im
-Kanton ansässigen Vermittlungsstellen zuständige Behörde;
+<sup>2</sup> Die zuständigen Behörden haben sich beim Vollzug dieser Verordnung gegenseitig Amts- und Rechtshilfe zu leisten.
 
-b.
+###### Art. 16 Mitteilungspflichten
 
-die für die Entgegennahme der Kaution nach Artikel 8 zuständige Behörde.
+<sup>1</sup> Der Bewilligungsinhaber oder die Bewilligungsinhaberin muss jede Änderung gegenüber den Angaben im Bewilligungsgesuch unverzüglich schriftlich der zuständigen Behörde mitteilen.
 
-2 Die Aufgaben nach Absatz 1 können derselben Behörde übertragen werden.
-3 Mehrere Kantone können sie einer gemeinsamen Behörde übertragen.
+<sup>2</sup> Auf Verlangen sind der zuständigen Behörde ergänzende Auskünfte über die Geschäftstätigkeit zu erteilen.
 
-Art. 14
+<sup>3</sup> Der Bewilligungsinhaber oder die Bewilligungsinhaberin meldet der zuständigen Behörde einmal jährlich die Anzahl der vermittelten Personen und deren Geschlecht sowie die Länder, aus denen beziehungsweise in die diese Personen vermittelt wurden.
 
-Mitteilung der Verfügungen an Bundesbehörden, Verzeichnis
-der Vermittlungsstellen mit Bewilligung
+<sup>4</sup> Die Einstellung der Geschäftstätigkeit ist der zuständigen Behörde schriftlich mitzuteilen.
 
-Jede Verfügung und jeder rechtskräftige Entscheid über eine Bewilligung (Erteilung,
-Erneuerung, Entzug und Aufhebung) ist dem Bundesamt für Justiz mitzuteilen. Dieses führt ein Verzeichnis der Vermittlungsstellen mit Bewilligung und stellt es den
-zuständigen Behörden periodisch zu.
-Art. 15
+###### Art. 17[^2]
 
-Anzeigepflichten und Rechtshilfe
+# 6. Abschnitt: Strafbestimmungen
 
-1 Personen, die im Rahmen ihrer amtlichen Tätigkeit Verstösse gegen diese Verord-
+###### Art. 18
 
-nung feststellen, die nach Artikel 18 unter Strafe stehen, sind verpflichtet, bei der
-zuständigen Behörde ihres Kantons sofort Anzeige zu erstatten.
-2 Die zuständigen Behörden haben sich beim Vollzug dieser Verordnung gegenseitig
+<sup>1</sup>
 
-Amts- und Rechtshilfe zu leisten.
-Art. 16
+Mit Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich:
 
-Mitteilungspflichten
+- a. ohne die erforderliche Bewilligung die Vermittlung betreibt;
+- b. durch unrichtige oder irreführende Angaben oder durch Verschweigen wesentlicher Tatsachen eine Bewilligung erwirkt oder deren Entzug erschwert oder verhindert.
 
-1 Der Bewilligungsinhaber
+<sup>2</sup> Fahrlässige Begehung wird mit Busse bis zu 5000 Franken bestraft.
 
-oder die Bewilligungsinhaberin muss jede Änderung
-gegenüber den Angaben im Bewilligungsgesuch unverzüglich schriftlich der zuständigen Behörde mitteilen.
-2 Auf Verlangen sind der zuständigen Behörde ergänzende Auskünfte über die Ge-
+<sup>3</sup> Auf Widerhandlungen in Geschäftsbetrieben sind die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^3] anwendbar.
 
-schäftstätigkeit zu erteilen.
-3 Der Bewilligungsinhaber oder die Bewilligungsinhaberin meldet der zuständigen
+<sup>4</sup> Die Strafe verjährt in fünf Jahren.
 
-Behörde einmal jährlich die Anzahl der vermittelten Personen und deren Geschlecht
+# 7. Abschnitt: Schlussbestimmungen
 
-5
+###### Art. 19 Übergangsbestimmung
 
-221.218.2
+Personen, die im Zeitpunkt des Inkrafttretens dieser Verordnung bereits eine Vermittlungstätigkeit betreiben, die nach dem neuen Recht bewilligungspflichtig ist, müssen innerhalb von drei Monaten das Bewilligungsgesuch einreichen oder die Vermittlung einstellen.
 
-Ergänzungs- und Ausführungserlasse zum OR
-
-sowie die Länder, aus denen beziehungsweise in die diese Personen vermittelt wurden.
-4 Die Einstellung der Geschäftstätigkeit ist der zuständigen Behörde schriftlich mit-
-
-zuteilen.
-Art. 17
-
-Beschwerdeverfahren
-
-Die gestützt auf diese Verordnung ergangenen letztinstanzlichen kantonalen Verfügungen richterlicher Behörden unterliegen der Verwaltungsgerichtsbeschwerde an
-das Bundesgericht (Art. 97 ff. des Bundesrechtspflegegesetzes2).
-
-6. Abschnitt: Strafbestimmungen
-Art. 18
-1 Mit Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich:
-
-a.
-
-ohne die erforderliche Bewilligung die Vermittlung betreibt;
-
-b.
-
-durch unrichtige oder irreführende Angaben oder durch Verschweigen wesentlicher Tatsachen eine Bewilligung erwirkt oder deren Entzug erschwert
-oder verhindert.
-
-2 Fahrlässige Begehung wird mit Busse bis zu 5000 Franken bestraft.
-3 Auf Widerhandlungen in Geschäftsbetrieben sind die Artikel 6 und 7 des Verwal-
-
-tungsstrafrechtsgesetzes3 anwendbar.
-4 Die Strafe verjährt in fünf Jahren.
-
-7. Abschnitt: Schlussbestimmungen
-Art. 19
-
-Übergangsbestimmung
-
-Personen, die im Zeitpunkt des Inkrafttretens dieser Verordnung bereits eine Vermittlungstätigkeit betreiben, die nach dem neuen Recht bewilligungspflichtig ist,
-müssen innerhalb von drei Monaten das Bewilligungsgesuch einreichen oder die
-Vermittlung einstellen.
-
-Art. 20
-
-Inkrafttreten
+###### Art. 20 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
-2
-3
-
-6
-
-SR 173.110
-SR 313.0
+[^1]: SR 220
+[^2]: Aufgehoben durch Ziff. II 21 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
+[^3]: SR 313.0
