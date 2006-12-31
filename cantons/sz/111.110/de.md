@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "111.110"
 title: "Verordnung über die Niederlassung und den Aufenthalt von Schweizern"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/84594/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/84595/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17142"
 format: "pdf-layout"
 ---
@@ -74,11 +74,11 @@ Wer ein Geschäft eröffnet oder aufgibt, hat dies innert 14 Tagen zu melden.
 
 <sup>3</sup> Die Gemeinde bestätigt die Hinterlegung des Heimatausweises im Aufenthaltsausweis.
 
-###### § 9 Kinder, Ehegatten
+###### § 9[^5] Kinder, Ehegatten
 
 <sup>1</sup> Ausweise, die den Inhabern der elterlichen Gewalt ausgestellt werden, gelten auch für die mit ihnen im gemeinsamen Haushalt lebenden, unmündigen Kinder.
 
-<sup>2</sup> Ehegatten können die Ausstellung eigener Niederlassungs- oder Aufenthaltsausweise verlangen.
+<sup>2</sup> Ehegatten und eingetragene Partner können die Ausstellung eigener Niederlassungs- oder Aufenthaltsausweise verlangen.
 
 ###### § 10 Gültigkeitsdauer
 
@@ -102,7 +102,7 @@ Wer ein Geschäft eröffnet oder aufgibt, hat dies innert 14 Tagen zu melden.
 
 # III. Meldestellen
 
-###### § 13[^5] Einwohnerkontrolle
+###### § 13[^6] Einwohnerkontrolle
 
 <sup>1</sup> Jede Gemeinde führt eine Einwohnerkontrolle.
 
@@ -120,7 +120,7 @@ Wer ein Geschäft eröffnet oder aufgibt, hat dies innert 14 Tagen zu melden.
 
 # IV. Gebühren
 
-###### § 15[^6] Gebühren
+###### § 15[^7] Gebühren
 
 Der Regierungsrat bezeichnet die gebührenpflichtigen Tätigkeiten und legt die Gebührenansätze fest.
 
@@ -132,7 +132,7 @@ Wer der Melde- oder Auskunftspflicht nicht nachkommt oder trotz Aufforderung die
 
 ###### § 17 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung vom 10. September 1970 über die Niederlassung von Schweizerbürgern und die Geschäftsniederlassung[^7] aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung vom 10. September 1970 über die Niederlassung von Schweizerbürgern und die Geschäftsniederlassung[^8] aufgehoben.
 
 ###### § 18 Referendum, Inkrafttreten
 
@@ -140,13 +140,14 @@ Mit dem Inkrafttreten dieser Verordnung wird die Verordnung vom 10. September 19
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des lnkrafttretens.[^8]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des lnkrafttretens.[^9]
 
-[^1]: GS 17-659 mit Änderungen vom 27. Januar 1993 (GS 18-338), vom 10. September 1997 (Abl 1997 1450) und vom 21. Oktober 1998 (Abl 1998 1499).
+[^1]: GS 17-659 mit Änderungen vom 27. Januar 1993 (GS 18-338), vom 10. September 1997 (GS 19-213), vom 21. Oktober 1998 (GS 19-326) und vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 21-98a).
 [^2]: GS 3-161.
-[^3]: Abs. 2 in der Fassung vom 10. September 1997 aufgehoben; in Kraft getreten am 1. Januar 1999 (Abl 1998 1099).
+[^3]: Abs. 2 in der Fassung vom 10. September 1997 aufgehoben.
 [^4]: Neu eingefügt am 10. September 1997.
-[^5]: Abs. 2 in der Fassung vom 27. Januar 1993; in Kraft getreten am 1. August 1993 (GS 18-339).
-[^6]: Fassung vom 21. Oktober 1998; in Kraft getreten am 1. Januar 1999 (Abl 1998 1774).
-[^7]: GS 15-789.
-[^8]: In Kraft getreten am 1. Januar 1988 (GS 17-662).
+[^5]: Abs. 2 in der Fassung vom 22. November 2006.
+[^6]: Abs. 2 in der Fassung vom 27. Januar 1993.
+[^7]: Fassung vom 21. Oktober 1998.
+[^8]: GS 15-789.
+[^9]: In Kraft getreten am 1. Januar 1988 (GS 17-662). Inkrafttreten der Änderungen: vom 27. Januar 1993 am 1. August 1993 (Abl 1993 506), vom 10. September 1997 am 1. Januar 1999 (Abl 1998 1099), vom 21. Oktober 1998 am 1. Januar 1999 (Abl 1998 1774) und vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51).
