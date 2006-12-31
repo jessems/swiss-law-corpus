@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "921.1"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Landwirtschaft, die landwirtschaftliche Pacht und das bäuerliche Bodenrecht"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/110552/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/110554/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20649"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ BGS 111.1
 2)
 
 1
-1. 1. 2001 - 15
+2. A. – 1. 1. 2007 – 0
 
 921.1
 §2
@@ -71,7 +71,7 @@ k) kann bei Eintritt von nicht versicherbaren Elementarschäden Beiträge
 sprechen.
 3
 Dem Landwirtschaftsamt obliegt der Vollzug der Gesetzgebung. Es ist
-die zuständige Behörde gemäss eidgenössicher Landwirtschaftsgesetzgebung, soweit nicht eine andere Behörde bestimmt ist.
+die zuständige Behörde gemäss eidgenössischer Landwirtschaftsgesetzgebung, soweit nicht eine andere Behörde bestimmt ist.
 4
 Die Gemeinden unterstützen den Kanton bei der Durchführung von
 agrarpolitischen Massnahmen, namentlich bei der Erhebung von Daten und bei
@@ -107,7 +107,8 @@ Pflege von Brachland, wenn dafür ein öffentliches Interesse besteht.
 §6
 Kantonale Hangbeiträge
 1
-Der Kanton richtet jährlich Bewirtschaftungsbeiträge für als Mähwiesen, Streue und Weiden genutzte Hang- und Steillagen mit mehr als 18 Prozent Neigung aus.
+Der Kanton richtet jährlich Bewirtschaftungsbeiträge für als Mähwiesen, Streue und Weiden genutzte Hang- und Steillagen mit mehr als 18 %
+Neigung aus.
 2
 Die Beiträge werden nur an Bewirtschaftende mit Wohnsitz im Kanton
 Zug und für Flächen innerhalb des Kantons ausbezahlt. Im Übrigen entsprechen die Bedingungen und Auflagen jenen der Hangbeiträge des Bundes.
@@ -125,7 +126,7 @@ eine finanzielle Leistung erbringt und diese eine kantonale Leistung voraussetzt
 2
 Er kann weitere Massnahmen und Projekte im Bereich der Absatzförderung unterstützen.
 3
-1. 1. 2001 - 15
+2. A. – 1. 1. 2007 – 0
 
 921.1
 §9
@@ -175,10 +176,10 @@ Für Projekte, die nicht zur Ausführung gelangen, werden weder Beiträge noch I
 § 13
 Gemeinschaftliche Unternehmen
 1
-Grundeigentümerinnen und Grundeigentümer, die an einem Bodenverbesserungsunternehmen nach Artikel 703 ZGB1) beteiligt sind, bilden eine öffentlich-rechtliche Bodenverbesserungsgenossenschaft.
+Grundeigentümerinnen und Grundeigentümer, die an einem Bodenverbesserungsunternehmen nach Art. 703 ZGB1) beteiligt sind, bilden eine öffentlich-rechtliche Bodenverbesserungsgenossenschaft.
 2
-Das Verfahren für die Durchführung von Bodenverbesserungsunternehmen richtet sich sinngemäss nach den Artikeln 100 und 101 LwG2) sowie nach
-den einschlägigen Bestimmungen des Planungs- und Baugesetzes3).
+Das Verfahren für die Durchführung von Bodenverbesserungsunternehmen richtet sich sinngemäss nach den Art. 100 und 101 LwG2) sowie nach den
+einschlägigen Bestimmungen des Planungs- und Baugesetzes3).
 3
 Die Verteilung der Kosten erfolgt nach der Grösse des Nutzens, welcher
 der pflichtigen Liegenschaft aus dem Unternehmen entsteht, und dem Wert
@@ -202,7 +203,7 @@ BGS 721.11
 2)
 
 5
-1. 1. 2001 - 15
+2. A. – 1. 1. 2007 – 0
 
 921.1
 § 16
@@ -219,11 +220,15 @@ Denkmalpflege kostenrelevante Auflagen gemacht werden;
 c) das zu erstellende Werk einen wesentlichen Beitrag zur Sicherung der Bewirtschaftung einer Gegend darstellt;
 d) das zu erstellende Werk aus Kostengründen zeitgleich mit einem öffentlichen Werk erstellt werden soll.
 3
-An Beiträgen können im Einzelfall höchstens 100 000 Franken innerhalb eines jährlichen Gesamtkostendachs von 500 000 Franken bewilligt werden.
+An Beiträgen können im Einzelfall höchstens 100 000 Franken innerhalb
+eines jährlichen Gesamtkostendachs von 500 000 Franken bewilligt werden.
 § 17
 Haftung
 1
-Aus der Genehmigung eines Strukturverbesserungsprojekts und der Gewährung von Investitionshilfen kann keine Haftung des Kantons für das Projekt, die Bauausführung sowie die wirtschaftliche Tragbarkeit abgeleitet werden.
+Aus der Genehmigung eines Strukturverbesserungsprojekts und der
+Gewährung von Investitionshilfen kann keine Haftung des Kantons für das
+Projekt, die Bauausführung sowie die wirtschaftliche Tragbarkeit abgeleitet
+werden.
 2
 Der Bauherrschaft obliegt die Pflicht, das Werk zu versichern.
 
@@ -271,7 +276,7 @@ Kanton liegt, haben die Nachkommen der Eigentümerin bzw. des Eigentümers das V
 SR 221.213.2
 
 7
-1. 1. 2001 - 15
+2. A. – 1. 1. 2007 – 0
 
 921.1
 § 23
@@ -286,7 +291,7 @@ Schätzung des Ertragswerts
 1
 Die kantonale Liegenschaftsschätzungskommission ist zuständig:
 a) für die Durchführung von Ertragswertschätzungen (Art. 87 Abs. 1
-BGBB1);
+BGBB1));
 b) für die Genehmigung der von Expertinnen und Experten durchgeführten
 Ertragswertschätzungen (Art. 87 Abs. 2 BGBB1)).
 2
@@ -304,16 +309,18 @@ Aufsichtsbehörde
 Die Direktion des Innern kann gemäss Art. 83 Abs. 3 BGBB1) gegen die
 Erteilung einer Bewilligung bei der Beschwerdeinstanz Beschwerde führen.
 § 26
-Grundbuchamt
+Grundbuch- und Vermessungsamt1)
 1
-Das Grundbuchamt kann die Überprüfung der Anmerkungspflicht verlangen (Art. 86 BGBB1)).
+Das Grundbuch- und Vermessungsamt1) kann die Überprüfung der Anmerkungspflicht verlangen (Art. 86 BGBB2)).
 2
 Es stellt dem Landwirtschaftsamt alle für eine Beurteilung im Sinn des
-BGBB1) notwendigen Unterlagen und Daten zur Verfügung.
+BGBB2) notwendigen Unterlagen und Daten zur Verfügung.
 1)
+2)
 
 8
 
+Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 779); in Kraft am 1. Jan. 2007.
 SR 211.412.11
 
 921.1
@@ -321,8 +328,8 @@ SR 211.412.11
 Kantonale Vorkaufsrechte
 Es werden folgende, in dieser Reihenfolge prioritäre, kantonale Vorkaufsrechte vorgesehen:
 a) an Nutzungs- und Anteilsrechten an einer Allmend, Alp oder Weide für
-Körperschaften wie Allmend- und Alpgenossenschaften, die Eigentümerinnen und Eigentümer dieser Allmend, Alp oder Weide sind (Art. 56 Abs.
-1 Bst. c BGBB1));
+Körperschaften wie Allmend- und Alpgenossenschaften, die Eigentümerinnen und Eigentümer dieser Allmend, Alp oder Weide sind (Art. 56
+Abs.1 Bst. c BGBB1));
 b) an landwirtschaftlichen Grundstücken für Körperschaften, die zum
 Zweck von Bodenverbesserungen gegründet worden sind, sofern das
 Grundstück in ihrem Einzugsgebiet liegt und der Erwerb dem Zweck der
@@ -333,7 +340,7 @@ Rechtsschutz
 § 28
 Schlichtungsstelle in Pachtstreitigkeiten
 1
-Wer einen Rechtstreit aus einem Pachtvertrag und insbesondere gemäss
+Wer einen Rechtsstreit aus einem Pachtvertrag und insbesondere gemäss
 Art. 4 – 29 LPG2) anheben will, hat zunächst die kantonale Schlichtungsstelle in Pachtstreitigkeiten um eine Vermittlungsverhandlung zu ersuchen.
 2
 Das Verfahren richtet sich sinngemäss nach den Bestimmungen der
@@ -355,13 +362,13 @@ BGS 222.1
 2)
 
 9
-1. 1. 2001 - 15
+2. A. – 1. 1. 2007 – 0
 
 921.1
 § 30
 Zivilrechtspflege im Pachtrecht
 Die Präsidentin oder der Präsident des Kantonsgerichts beurteilt Klagen
-auf Erstreckung des Pachtverhältnisses (Art. 26 LPG1)) im summarischen Verfahren. Alle übrigen Klagen aus landwirtschftlichen Pachtverträgen werden
+auf Erstreckung des Pachtverhältnisses (Art. 26 LPG1)) im summarischen Verfahren. Alle übrigen Klagen aus landwirtschaftlichen Pachtverträgen werden
 im beschleunigten Verfahren gemäss § 58 ZPO2) beurteilt.
 § 31
 Rechtsschutz
@@ -439,16 +446,14 @@ GS 17, 343
 2)
 
 11
-1. 1. 2001 - 15
+2. A. – 1. 1. 2007 – 0
 
 921.1
 § 35
 Inkrafttreten
-Die Paragraphen 2 und 22–32 dieses Gesetzes bedürfen zu ihrer Gültigkeit der Genehmigung des Bundes. Dieses Gesetz untersteht dem fakultativen
-Referendum gemäss § 34 der Kantonsverfassung1). Es tritt am 1. Januar 2001
-in Kraft.
+Die §§ 2 und 22–32 dieses Gesetzes bedürfen zu ihrer Gültigkeit der Genehmigung des Bundes. Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung1). Es tritt am 1. Januar 2001 in Kraft.
 
-Die Paragraphen 2 und 22–32 betreffend LPG und BGBB vom Bund genehmigt am 14. August 2000.
+Die §§ 2 und 22–32 betreffend LPG und BGBB wurden vom Bund genehmigt am 14. August 2000.
 
 1)
 
