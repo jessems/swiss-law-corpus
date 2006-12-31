@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "631.12"
 title: "Verordnung des Regierungsrates über die Gebühren des Strassenverkehrsamtes"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/91616/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/91618/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18392"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Guthaben werden mit Forderungen jeder Art verrechnet oder zurückerstattet, wenn
 Noch nicht zurückbezahlte Guthaben werden bei einer nächsten Rechnungsstellung verrechnet.
 1
 
-1/2006
+1/2007
 
 Grundsatz
 
@@ -82,26 +82,28 @@ Führerprüfungen
 § 7 1)
 Für Führerausweise werden Gebühren wie folgt erhoben:
 1. Führerausweis
-2. Lernfahrausweis
-3. Änderung, Duplikat und Ersatz eines Ausweises gemäss
-Ziffern 1 und 2
-4. Internationaler Führerausweis
-§ 8 1)
+2. Bearbeitung Gesuch für einen Lernfahrausweis
+3. Lernfahrausweis
+4. Änderung, Duplikat und Ersatz eines Ausweises
+gemäss Ziffern 1 und 3
+5. Internationaler Führerausweis
+§ 8 2)
 Für Führerprüfungen werden Gebühren wie folgt erhoben:
 1. Theorieprüfungen:
 a. Gruppenprüfung
 b. Einzelprüfung
-2. Fahrprüfungen, Kontrollfahrten:
+2. 1) Fahrprüfungen:
 a. Kategorie A1, A
-b. Kategorie B, B1, C1, F, BE, C1E, D1E, DE
-c. Kategorie C, D1, CE (inklusive Ergänzungsprüfung
-für berufsmässigen Personentransport)
+b. Kategorie B, B1, C1, F, BE, C1E, D1, D1E,
+DE, BPT
+c. Kategorie C, CE
 d. Kategorie D
 e. Kategorie M, G
 
 Fr.
 60.–
-80.–
+30.–
+50.–
 40.–
 40.–
 
@@ -114,15 +116,22 @@ Fr.
 240.–
 60.–
 
-1) Fassung gemäss RRV vom 25. März 2003.
+1) Fassung gemäss RRV vom 19. Dezember 2006.
+2) Fassung gemäss RRV vom 25. März 2003.
 
 2
 
-1/2006
+1/2007
 
 631.12
 
 Gebühren des Strassenverkehrsamtes - RRV
+
+f.
+
+Kontrollfahrten für alle Kategorien
+
+180.–
 
 § 9
 Für Administrativ-Massnahmen werden Gebühren wie folgt erhoben:
@@ -171,14 +180,8 @@ b. Jahresbewilligung
 a. Ausweis
 b. Versicherungsprämie
 4. Internationaler Fahrzeugausweis
-5. Kollektiv-Fahrzeugausweis
-6. Änderung, Duplikat, Ersatz, Verlängerung, Aufforderung
-7. Mofa:
-a. Fahrzeugausweis
-b. Blanko-Ausweis
-8. Änderung, Duplikat, Ersatz
-
-1/2006
+5. 1) Grüne Versicherungskarte
+6. 1) Kollektiv-Fahrzeugausweis
 
 Fr.
 60.–
@@ -190,105 +193,124 @@ Fahrzeugausweise
 60.–
 Tarif
 40.–
-60.–
 30.–
-40.–
-5.–
-20.–
+60.–
+
+1) Fassung gemäss RRV vom 19. Dezember 2006.
+
+1/2007
 
 3
 
 631.12
 
-Fahrzeugprüfungen
-
-Kontrollschilder
-
 Gebühren des Strassenverkehrsamtes - RRV
 
-§ 12 1)
+7. 1) Änderung (ohne Adressmutation), Duplikat,
+Ersatz, Verlängerung, Aufforderung:
+a. Einzelausweise
+b. bei Wechsel des Firmennamens bzw. der
+Rechtsform bis 10 Fahrzeuge pro Fahrzeug
+inkl. Kontrollschildübertragung
+c. bei Wechsel des Firmennamens bzw. der
+Rechtsform ab dem 11. Fahrzeug pro Fahrzeug
+inkl. Kontrollschildübertragung
+8. 1) Mofa:
+a. Fahrzeugausweis
+b. Blanko-Ausweis
+c. Änderung, Duplikat, Ersatz
+
+Fahrzeugprüfungen
+
+§ 12 2)
 Für Fahrzeugprüfungen werden Gebühren wie folgt erhoben:
-Fr.
 01. Motorrad, Motorfahrrad, Kleinmotorrad und Kleinmotorrad-Dreirad
-40.–
 02. Motorrad mit Seitenwagen, Motorrad-Dreirad, Leicht-,
 Klein- und dreirädrige Motorfahrzeuge
-70.–
 03. Leichte Motorwagen
-80.–
 04. Schwere Motorwagen nach Gesamtgewicht:
 a. bis 18 000 kg
-180.–
 b. 18 001 bis 26 000 kg
-200.–
 c. über 26 000 kg
-220.–
 05. Tankfahrzeuge zum Transport gefährlicher Güter:
 a. Zugfahrzeug, Zuschlag
-60.–
 b. Anhänger, Zuschlag
-30.–
 06. Motoreinachser
-40.–
 07. Motorkarren, Traktor
-80.–
 08. Anhänger nach Gesamtgewicht:
 a. bis 750 kg
-40.–
 b. 751 kg bis 3500 kg
-80.–
 c. über 3500 kg
-160.–
-09. Teilprüfung, Nachkontrolle, technische Änderung,
-Änderung im Verwendungszweck, Prüfung von
-Fahrzeugteilen, Arbeitsfahrzeugen und Ausnahmefahrzeugen, zusätzliche Arbeiten für die Fahrzeugzulassung
-Zeitaufwand
-10. Verwendung U-Schild Strassenverkehrsamt für
-Fahrzeugprüfung
+09. 1)Nachkontrolle
+10. 1)Nachprüfung
+
+30.–
+60.–
+10.–
+40.–
+5.–
 20.–
-§ 13
-Für Kontrollschilder werden Gebühren wie folgt erhoben:
-01. Schilderpaar
-02. Einzelschild
-03. Depotgebühr für ein Jahr
-04. Für max. ein weiteres Jahr zusätzlich
-0
 
 Fr.
 40.–
+70.–
+80.–
+180.–
+200.–
+220.–
+60.–
 30.–
 40.–
-50.–
+80.–
+40.–
+80.–
+160.–
+20.–
+40.–
 
-1) Fassung gemäss RRV vom 25. März 2003.
+1) Fassung gemäss RRV vom 19. Dezember 2006.
+2) Fassung gemäss RRV vom 25. März 2003.
 
 4
 
-1/2006
+1/2007
 
 Gebühren des Strassenverkehrsamtes - RRV
 
 631.12
 
-5. 1) Schilderübertragung:
-a. innerhalb der Familie oder des Konkubinates, bei
-landwirtschaftlichen Fahrzeugen, Arbeitsmotorfahrzeugen, Ausnahmefahrzeugen, Kleinmotorräder
+11. 1)Teilprüfung, technische Änderung, Änderung im
+Verwendungszweck, Prüfung von Fahrzeugteilen,
+Arbeitsfahrzeugen und Ausnahmefahrzeugen, zusätzliche
+Arbeiten für die Fahrzeugzulassung
+Zeitaufwand
+12. 1)Verwendung U-Schild Strassenverkehrsamt für
+Fahrzeugprüfung
+20.–
+§ 13 1)
+Für Kontrollschilder werden Gebühren wie folgt erhoben:
+Fr.
+1. Schilderpaar
+40.–
+2. Einzelschild
 30.–
-b. bei Wechsel des Firmennamens oder der
-Rechtsform bis und mit 10 Schildern, pro Schild
-30.–
-c. bei Wechsel des Firmennamens oder der
-Rechtsform ab 11 Schildern, pro Schild
-5.–
-d. in allen übrigen Fällen
-300.–
-6. Kaution für Tagesschilder
+3. Depotgebühr pro Jahr
+50.–
+4. Schilderübertragung (exkl. Wechsel des
+Firmennamens oder der Rechtsform)
+50.–
+5. Kaution für Tagesschilder
 100.– bis 500.–
-7. Ausschreibung zur Fahndung
+6. Kontrollschilder Verlust:
+a. Bearbeitungsgebühr verlorene Kontrollschilder
 60.–
-8. Mofa-Schild
+b. Ausschreibung nach Diebstahl oder Verlust
+60.–
+c. Ausschreibung aufgrund unzustellbarer Verfügungen
+60.–
+7. Mofa-Schild
 12.–
-9. Vignette für Mofa (ohne Versicherung)
+8. Vignette für Mofa (ohne Versicherung)
 5.–
 § 14
 Für Entscheide im Zusammenhang mit der Verkehrszulassung von Fahrzeugen werden Gebühren wie folgt erhoben:
@@ -302,6 +324,8 @@ Fr.
 4. Entzug von Ausweisen und Kontrollschildern
 120.–
 
+Kontrollschilder
+
 Entscheide
 
 IV. Sonderbewilligungen, verschiedene Gebühren
@@ -313,20 +337,13 @@ a. Einzelbewilligung
 80.– bis 360.–
 b. Jahresbewilligung
 120.– bis 360.–
-c. Erneuerung von unveränderten Jahresbewilligungen
-80.–
-2. Werkinterner Verkehr:
-a. Gesuchsprüfung, Reisekosten
-Zeitaufwand
-b. Bewilligung
-120.–
 
 Sonderbewilligungen
 
-1) Fassung gemäss RRV vom 25. März 2003.
+1) Fassung gemäss RRV vom 19. Dezember 2006.
 2) SR 741.51
 
-1/2006
+1/2007
 
 5
 
@@ -334,39 +351,38 @@ Sonderbewilligungen
 
 Gebühren des Strassenverkehrsamtes - RRV
 
-3.
+c.
 
-4.
-
-5.
-
-6.
-
-7.
-8.
+Erneuerung von unveränderten Jahresbewilligungen
+2. Werkinterner Verkehr:
+a. Gesuchsprüfung, Reisekosten
+b. Bewilligung
+3. Selbstabnahme von Fahrzeugen:
+a. Gesuchsprüfung, Reisekosten, Betriebskontrollen, Ausbildung des Personals usw.
+b. Bewilligung
+c. 1) Änderung oder Erneuerung der Bewilligung
+4. Ausbildung von Lastwagenführerlehrlingen:
+a. Gesuchsprüfung
+b. Bewilligung
+5. Gesuchsprüfung, Reisekosten, Betriebskontrollen
+bei Kollektiv-Fahrzeugausweisen
+(ohne Ausweis und Kontrollschilder)
+6. ARV 2)-Bewilligungen:
+a. Gesuchsprüfung, Reisekosten, Betriebskontrollen
+b. Bewilligung
+c. 3) Bearbeitungsgebühr Fahrerkarte DFS
+(Belastung durch Bund)
+7. Bewilligungen anderer Art
+8. Entzug von Bewilligungen
+9. 3) Ausweis zu Befreiung von der Gurtentragpflicht
 
 Nichterscheinen,
 Abmeldung,
 Rückzug
 
-Verschiedene
-Dienstleistungen
-
-Selbstabnahme von Fahrzeugen:
-a. Gesuchsprüfung, Reisekosten, Betriebskontrollen, Ausbildung des Personals usw.
-b. Bewilligung
-c. 1) Änderung oder Erneuerung der Bewilligung
-Ausbildung von Lastwagenführerlehrlingen:
-a. Gesuchsprüfung
-b. Bewilligung
-Gesuchsprüfung, Reisekosten, Betriebskontrollen
-bei Kollektiv-Fahrzeugausweisen
-(ohne Ausweis und Kontrollschilder)
-ARV 2)-Bewilligungen:
-a. Gesuchsprüfung, Reisekosten, Betriebskontrollen
-b. Bewilligung
-Bewilligungen anderer Art
-Entzug von Bewilligungen
+80.–
+Zeitaufwand
+120.–
 
 Zeitaufwand
 120.–
@@ -378,8 +394,10 @@ Zeitaufwand
 
 Zeitaufwand
 120.–
+30.–
 80.– bis 360.–
 120.– bis 360.–
+30.–
 
 § 16
 1)1 Bei Nichterscheinen oder Abmeldung später als vier Arbeitstage vor
@@ -389,6 +407,19 @@ beschränkt sich diese Gebühr auf den zusätzlichen Administrationsaufwand. Bei
 2
 Bei Rückzug von Anträgen auf eine Dienstleistung wird die erbrachte
 Leistung nach Zeitaufwand verrechnet.
+
+1) Fassung gemäss RRV vom 25. März 2003.
+2) SR 822.221, 822.222
+3) Fassung gemäss RRV vom 19. Dezember 2006.
+
+6
+
+1/2007
+
+631.12
+
+Gebühren des Strassenverkehrsamtes - RRV
+
 § 17
 1
 Gutachten, Expertisen, Bescheinigungen, Abklärungen, Auskünfte, Aufforderungen usw. sowie Dienstleistungen ausserhalb des Strassenverkehrsamtes werden nach Zeitaufwand verrechnet. Der Stundenansatz
@@ -396,38 +427,31 @@ beträgt Fr. 120.–.
 2
 Abklärungen für die Verkehrszulassung von invaliden Personen erfolgen
 kostenlos.
-
-1) Fassung gemäss RRV vom 25. März 2003.
-2) SR 822.221, 822.222
-
-6
-
-1/2006
-
-Gebühren des Strassenverkehrsamtes - RRV
-
-§ 18
+§ 18 1)
 Die Kanzleigebühren betragen für:
+1. Beglaubigte Kopien von Prüfberichten
+2. Mahngebühr (2. Mahnung / Verfügung)
+3. Polizeiauftrag Zustellung einer Verfügung
+4. Einzug von Ausweisen und Kontrollschildern
+5. Bearbeitungsgebühr für Betreibung
+6. Nichteinlösung einer Nachnahme
+7. Nachforschungen infolge unzustellbarer Post
+8. Strafregisterauszüge
+9. Drucksachen
+
 Fr.
-1. Fotokopien, pro Seite
-1.–
-2. Beglaubigte Kopien von Prüfberichten
-10.–
-3. Polizeiaufträge (Zustellung von Verfügungen und Einzug
-von Ausweisen und Kontrollschildern)
-120.–
-4. Bearbeitungsgebühr für Betreibung, Pfändung, Pfandverwertung, Konkurs (ohne Verfahrenskosten)
-120.–
-5. Nichteinlösen einer Nachnahme
+30.–
 20.–
-6. Nachforschungen wegen nicht zustellbaren Postsendungen
-40.–
-7. Strafregisterauszüge
+130.–
+140.–
+120.–
 20.–
-8. Drucksachen
+30.–
+20.–
 Selbstkosten
 
-631.12
+Verschiedene
+Dienstleistungen
 
 Kanzleigebühren
 
@@ -450,15 +474,26 @@ möglich.
 Ausgabe
 Kontrollschilder
 
+1) Fassung gemäss RRV vom 19. Dezember 2006.
+
+1/2007
+
+7
+
+631.12
+
+Gebühren des Strassenverkehrsamtes - RRV
+
 VI. Schlussbestimmungen
 § 20 1)
-§ 21
-Diese Verordnung tritt auf den 1. Januar 1998 in Kraft.
 
 Inkrafttreten
 
+§ 21
+Diese Verordnung tritt auf den 1. Januar 1998 in Kraft.
+
 1) Aufhebung bisherigen Rechtes, ABl. 1997, Seite 2387.
 
-1/2006
+8
 
-7
+1/2007
