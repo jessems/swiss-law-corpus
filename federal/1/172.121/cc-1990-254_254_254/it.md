@@ -4,125 +4,77 @@ sr: "172.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/254_254_254"
 title: "Legge federale del 6 ottobre 1989 concernente la retribuzione e la previdenza professionale dei magistrati"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/254_254_254/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-254_254_254-20020101-it-pdf-a.pdf"
-format: "pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/254_254_254/20070101/it/xml/fedlex-data-admin-ch-eli-cc-1990-254_254_254-20070101-it-xml-6.xml"
+format: "akn"
 ---
 
-Legge federale
-concernente la retribuzione e la previdenza
-professionale dei magistrati
-
 172.121
 
-del 6 ottobre 1989 (Stato 28 dicembre 2001)
+Legge federale <br>concernente la retribuzione e la previdenza professionale dei magistrati
+
+del 6 ottobre 1989 (Stato 1° gennaio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 85 numero 3 della Costituzione federale1; 2
-visto il messaggio del Consiglio federale del 14 settembre 19883,
+
+visto l’articolo 85 numero 3 della Costituzione federale[^1];[^2] visto il messaggio del Consiglio federale del 14 settembre 1988[^3],
+
 decreta:
 
-Art. 1
+###### Art. 1 Onorario e assegno presidenziale
 
-Onorario e assegno presidenziale
+<sup>1</sup> L’Assemblea federale stabilisce mediante ordinanza l’importo della retribuzione dei membri del Consiglio federale, dei giudici ordinari del Tribunale federale e del cancelliere della Confederazione (magistrati), nonché le diarie dei giudici federali non di carriera. La retribuzione dei giudici ordinari del Tribunale federale e del cancelliere della Confederazione è fissata in percentuale della retribuzione dei membri del Consiglio federale.[^4]
 
-1 L’Assemblea federale stabilisce l’importo degli onorari dei membri del Consiglio
+<sup>2</sup> All’onorario di cui al capoverso 1 si aggiungono le indennità di rincaro secondo l’ordinamento dei funzionari.
 
-federale e del Tribunale federale e del cancelliere della Confederazione (magistrati)
-mediante un’ordinanza dell’Assemblea federale. I membri del Tribunale federale e il
-cancelliere della Confederazione ricevono un onorario fissato in percentuale della
-retribuzione dei membri del Consiglio federale.4
-2 All’onorario di cui al capoverso 1 si aggiungono le indennità di rincaro secondo
+<sup>3</sup> Il presidente della Confederazione come anche i presidenti del Tribunale federale ricevono un assegno presidenziale non assicurato, stabilito nel bilancio di previsione.
 
-l’ordinamento dei funzionari.
-3 Il presidente della Confederazione come anche i presidenti del Tribunale federale
+<sup>4</sup> *...*[^5]
 
-ricevono un assegno presidenziale non assicurato, stabilito nel bilancio di previsione.
-4 ...5
-
-Art. 2
-
-Spese di rappresentanza
+###### Art. 2 Spese di rappresentanza
 
 Un credito annuo destinato a coprire le spese di rappresentanza dei membri del Consiglio federale e del cancelliere della Confederazione è iscritto nel bilancio di previsione.
-Art. 3
 
-Previdenza professionale
+###### Art. 2a[^6] Spese di viaggio
 
-1 L’Assemblea federale disciplina la previdenza professionale dei magistrati median-
+Il rimborso delle spese per le trasferte ufficiali dei giudici ordinari e dei giudici non di carriera del Tribunale federale è disciplinato mediante ordinanza dell’Assemblea federale.
 
-te decreto federale di obbligatorietà generale non sottoposto a referendum.
+###### Art. 3 Previdenza professionale
 
-RU 1990 254
-1
-[CS 1 3]. A questa disposizione corrisponde ora l’art. 173 cpv. 2 della Cost. federale del
-18 apr. 1999 (RS 101).
-2
-Nuovo testo giusta l’art. 40 n. 2 della LF del 24 mar. 2000 sul personale, in vigore dal 1°
-gen. 2001 (RS 172.220.1).
-3
-FF 1988 III 637
-4
-Nuovo testo giusta l’art. 40 n. 2 della LF del 24 mar. 2000 sul personale, in vigore per le
-FFS dal 1° gen. 2001 e dal 1° gen. 2002 per l’Amministrazione federale e per la Posta (RS
-172.220.1).
-5
-Abrogato dall’art. 40 n. 2 della LF del 24 mar. 2000 sul personale (RS 172.220.1).
+<sup>1</sup> L’Assemblea federale disciplina la previdenza professionale dei magistrati mediante decreto federale di obbligatorietà generale non sottoposto a referendum.
 
-1
+<sup>2</sup> Le prestazioni della previdenza professionale si compongono della pensione e delle rendite per superstiti.
 
-172.121
+<sup>3</sup> I magistrati in carica non sono assoggettati all’assicurazione obbligatoria secondo la legge federale del 25 giugno 1982[^7] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
 
-Onorari e pensioni
+<sup>4</sup> Per i magistrati che, prima della loro entrata in funzione, erano assicurati presso la Cassa federale d’assicurazione[^8], presso la Cassa pensioni e di soccorso delle Ferrovie federali svizzere[^9] o presso un altro istituto di previdenza della Confederazione può essere previsto un regime che deroghi agli statuti e ai regolamenti di dette istituzioni.
 
-2 Le prestazioni della previdenza professionale si compongono della pensione e delle
+###### Art. 4 Disposizioni finali
 
-rendite per superstiti.
-3 I magistrati in carica non sono assoggettati all’assicurazione obbligatoria secondo
+<sup>1</sup>
 
-la legge federale del 25 giugno 19826 sulla previdenza professionale per la vecchiaia,
-i superstiti e l’invalidità.
-4 Per i magistrati che, prima della loro entrata in funzione, erano assicurati presso la
+Sono abrogati:
 
-Cassa federale d’assicurazione, presso la Cassa pensioni e di soccorso delle Ferrovie
-federali svizzere o presso un altro istituto di previdenza della Confederazione può
-essere previsto un regime che deroghi agli statuti e ai regolamenti di dette istituzioni.
-Art. 4
+- a. il decreto federale del 3 ottobre 1968[^10] concernente gli onorari e le pensioni dei membri del Consiglio federale;
+- b. il decreto federale del 3 ottobre 1968[^11] concernente gli onorari e le pensioni dei membri del Tribunale federale e del Tribunale federale delle assicurazioni;
+- c. il decreto federale del 3 ottobre 1968[^12] concernente l’onorario del Cancelliere della Confederazione.
 
-Disposizioni finali
+<sup>2</sup> La presente legge sottostà al referendum facoltativo.
 
-1 Sono abrogati:
+<sup>3</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-a.
+Data dell’entrata in vigore: 24 gennaio 1990.[^13]
 
-il decreto federale del 3 ottobre 19687 concernente gli onorari e le pensioni
-dei membri del Consiglio federale;
-
-b.
-
-il decreto federale del 3 ottobre 19688 concernente gli onorari e le pensioni
-dei membri del Tribunale federale e del Tribunale federale delle assicurazioni;
-
-c.
-
-il decreto federale del 3 ottobre 19689 concernente l’onorario del Cancelliere
-della Confederazione.
-
-2 La presente legge sottostà al referendum facoltativo.
-3 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore: 24 gennaio 1990.10
-
-6
-7
-8
-9
-10
-
-2
-
-RS 831.40
-[RU 1968 1167, 1971 1834]
-[RU 1968 1171, 1971 1834 n. III]
-[RU 1968 1170, 1971 1834 n. II]
-DCF del 24 gen. 1990 (RU 1990 255).
+[^1]: [CS 1 3]. A questa disposizione corrisponde ora l’art. 173 cpv. 2 della Cost. federale del 18 apr. 1999 (RS 101).
+[^2]: Nuovo testo giusta l’art. 40 n. 2 della LF del 24 mar. 2000 sul personale, in vigore dal 1° gen. 2001 (RU 2001 894; FF 1999 1343).
+[^3]: FF 1988 III 637
+[^4]: Nuovo testo giusta il n. 3 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
+[^5]: Abrogato dall’art. 40 n. 2 della LF del 24 mar. 2000 sul personale, con effetto dal 1° gen. 2001 (RU 2001 894; FF 1999 1343).
+[^6]: Introdotto dal n. 3 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
+[^7]: RS 831.40
+[^8]: Ora: PUBLICA
+[^9]: Ora: Cassa Pensioni FFS
+[^10]: [RU 1968 1167, 1971 1834]
+[^11]: [RU 1968 1171, 1971 1834 n. III]
+[^12]: [RU 1968 1170, 1971 1834 n. II]
+[^13]: DCF del 24 gen. 1990.
