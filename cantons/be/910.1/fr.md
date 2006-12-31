@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.1"
 title: "Kantonales Landwirtschaftsgesetz"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/101279/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/101290/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19751"
 format: "pdf"
 ---
@@ -586,11 +586,11 @@ L'organe compétent en matière financière statue en dernier ressort sur l'octr
 subventions non remboursables versées aux projets d'améliorations foncières.
 10. Dispositions pénales
 Art. 49
-Arrêts et amende
+Amende [Teneur du 14. 12. 2004]
 1 Quiconque contrevient intentionnellement aux dispositions de la présente loi ou à ses dispositions
 
-d'exécution sera puni des arrêts ou d'une amende de 20 000 francs au plus, sous réserve du 3e alinéa,
-lorsque ces dispositions concernent
+d'exécution sera puni d'une amende [Teneur du 14. 12. 2004] de 20 000 francs au plus, sous réserve du 3e
+alinéa, lorsque ces dispositions concernent
 a
 
 le maintien de la santé des animaux et la lutte contre les épizooties,
@@ -718,6 +718,8 @@ ROB 00–137 (III.); L sur la formation et l'orientation professionnelles (LFOP)
 29.11.2000 L
 ROB 01–43; L sur la modification des dispositions concernant les écolages et les taxes d'études; en
 vigueur dès le 1. 8. 2001
+14.12.2004 L
+ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
 14.6.2005 L
 ROB 05–142 (art. 61); L sur la formation professionnelle, la formation continue et l'orientation
 professionnelle (LFOP); en vigueur dès le 1. 1. 2006
