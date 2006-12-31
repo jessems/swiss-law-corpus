@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "282.111"
 title: "Verordnung über die Einteilung der Schuldbetreibungs- und Konkursregionen in Weibelkreise"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/120081/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/120088/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21743"
 format: "pdf"
 ---
@@ -25,8 +25,7 @@ Art. 1
 Subdivision en cercles
 Les régions de poursuite et d'administration des faillites sont subdivisées en cercles comprenant les
 communes municipales, ou parties de communes, suivantes: [Teneur du 14. 1. 2004]
-I. Région Jura bernois –
-Seeland
+I. Région Jura bernois – Seeland
 A. Aaarberg
 1er cercle:
 
@@ -236,7 +235,7 @@ Worben
 
 Brügg
 
-II. Région Emmental – HauteArgovie
+II. Région Emmental – Haute-Argovie
 A. Aarwangen
 1er cercle:
 
@@ -256,12 +255,11 @@ Roggwil
 Untersteckholz
 Wynau
 
-3e cercle:
+3e cercle: [Teneur du 1. 11. 2006]
 
 Bleienbach
 Bützberg/Thunstetten
 Lotzwil
-Gutenburg
 Rütschelen
 
 4e cercle:
@@ -433,7 +431,6 @@ Eriswil
 Wyssachen
 
 F. Wangen
-
 1er cercle:
 
 Attiswil
@@ -516,7 +513,9 @@ Rubigen
 Tägertschi
 Trimstein
 
-5e cercle: [Teneur du 14. 1. 2004] Kiesen
+5e cercle: [Teneur du 14. 1. 2004]
+
+Kiesen
 Oppligen
 Wichtrach
 
@@ -533,8 +532,8 @@ Oberdiessbach
 C. Laupen
 1er cercle:
 
-Ferenbalm sud-ouest de la ligne de chemin de fer BN/STB (sans
-Kleingümmenen et Wittenberg)
+Ferenbalm sud-ouest de la ligne de chemin de fer
+BN/STB (sans Kleingümmenen et Wittenberg)
 Kriechenwil
 Laupen
 Neuenegg
@@ -542,8 +541,9 @@ Neuenegg
 2e cercle:
 
 Clavaleyres
-Ferenbalm nord-est de la ligne de chemin de fer BN/STB (y
-compris Kleingümmenen et Wittenberg)
+Ferenbalm nord-est de la ligne de chemin de fer
+BN/STB (y compris Kleingümmenen et
+Wittenberg)
 Frauenkappelen
 Golaten
 Gurbrü
@@ -573,8 +573,11 @@ Belpberg
 Kehrsatz
 Toffen (y compris Heitern)
 
-2e cercle: [Teneur du 14. 1. 2004] Niedermuhlern
+2e cercle: [Teneur du 14. 1. 2004]
+
+Niedermuhlern
 Wald (BE)
+
 3e cercle:
 
 Rüeggisberg (sans Hasli et Nünenenberg)
@@ -750,8 +753,8 @@ Gsteig
 G. Thoune
 1er cercle:
 
-Thun (la ville, la subdivision en sous-cercles est réservée; voir
-cercle 4)
+Thun (la ville, la subdivision en sous-cercles est
+réservée; voir cercle 4)
 
 2e cercle:
 
@@ -768,7 +771,8 @@ Teuffenthal
 Buchholterberg
 Eriz
 Fahrni
-Horrenbach-Buchen (seulement le hameau de Rüteggli)
+Horrenbach-Buchen (seulement le hameau de
+Rüteggli)
 Oberlangenegg
 Unterlangenegg
 Wachseldorn
@@ -780,17 +784,16 @@ Heiligenschwendi
 Hilterfingen
 Oberhofen
 Sigriswil
-Thun (la ville, la subdivision en sous-cercles est réservée; voir
-cercle 1)
+Thun (la ville, la subdivision en sous-cercles est
+réservée; voir cercle 1)
 
 5e cercle:
 
 Allmendingen
 Amsoldingen
 Blumenstein
-Forst
+Forst-Langenbühl [Teneur du 1. 11. 2006]
 Höfen
-Längenbühl
 Pohlern
 Thierachern
 Uebeschi
@@ -802,7 +805,6 @@ Modification de la subdivision
 La Direction de la justice, des affaires communales et des affaires ecclésiastiques peut autoriser des
 dérogations temporaires à ces subdivisions.
 Art. 3
-
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 1997.
 Berne, 9 octobre 1996
@@ -813,6 +815,8 @@ Approuvée le 12 novembre 1996 par le Département fédéral de justice et polic
 Appendice
 9.10.1996 O
 ROB 96–87; en vigueur dès le 1. 1. 1997
-Modification
+Modifications
 14.1.2004 O
 ROB 04–6; en vigueur dès le 1. 1. 2004
+1.11.2006 O
+ROB 06–127; en vigueur dès le 1. 1. 2007
