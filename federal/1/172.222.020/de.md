@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/38"
 title: "Verordnung vom 18. Dezember 2002 über die Versicherung der Angestellten der Bundesverwaltung in der Pensionskasse des Bundes PUBLICA (VVAP)"
 short: "VVAP"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/38/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-38-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/38/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-38-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ in der Pensionskasse des Bundes PUBLICA
 172.222.020
 
 (VVAP)
-vom 18. Dezember 2002 (Stand am 20. Dezember 2005)
+vom 18. Dezember 2002§ (Stand am 27. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 4 Absätze 2 und 3 des PKB-Gesetzes vom 23. Juni 20001,
@@ -63,12 +63,13 @@ SR 220
 
 Bundespersonal
 
-b.7 Angestellte der eidgenössischen Schieds- und Rekurskommissionen, des
-Bundesstrafgerichts und der ihm administrativ unterstellten Verwaltungseinheiten, der Parlamentsdienste und des Bundesgerichts;
+b.7 Angestellte des Bundesverwaltungsgerichts, des Bundesstrafgerichts und der
+ihm administrativ unterstellten Verwaltungseinheiten, der Parlamentsdienste
+und des Bundesgerichts;
 c.
 
 Personen, die durch das Eidgenössische Departement für auswärtige Angelegenheiten (EDA) im Ausland angestellt werden (Lokalpersonal) und für
-die das EDA gegenüber der AHV beitragspflichtig ist;
+die das EDA gegenüber der AHV beitragspflichtig ist.
 
 d.8 Personen, die nach der Verordnung vom 2. Dezember 20059 über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die
 humanitäre Hilfe (PVFMH) angestellt sind.
@@ -86,8 +87,7 @@ Massgebender Jahreslohn
 
 Leistungen des Arbeitgebers nach Kapitel 4 der BPV11, die in dieser Verordnung
 nicht erwähnt sind, und Zulagen nach der Verordnung vom 10. Dezember 200412
-über einmalige Lohnzulagen für das Bundespersonal in den Jahren 2005 und 2006
-werden in den Vorsorgeplänen nicht versichert.
+über eine Lohnzulage für das Bundespersonal im Jahr 2007 werden in den Vorsorgeplänen nicht versichert.
 Art. 4
 
 Versicherung im Kernplan und Ergänzungsplan
@@ -104,21 +104,19 @@ zungsplan versichert werden.
 
 9
 10
-
 11
 12
 
 2
 
-Fassung gemäss Anhang Ziff. 4 der V vom 26. Sept. 2003 über die Arbeitsverhältnisse
-des Personals, in Kraft seit 1. Nov. 2003 (SR 172.220.117).
+Fassung gemäss Anhang Ziff. 5 der V vom 7. Sept. 2005, in Kraft seit 1. Jan. 2007
+(AS 2005 4595).
 Eingefügt durch Art. 42 Ziff. 2 der V vom 2. Dez. 2005 über das Personal für die
 Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe
 (SR 172.220.111.9).
 SR 172.220.111.9
-Fassung gemäss Art. 5 der V vom 10. Dez. 2004 über einmalige Lohnzulagen für
-das Bundespersonal in den Jahren 2005 und 2006, in Kraft bis 31. Dez. 2006
-(SR 172.220.111.8).
+Fassung gemäss Ziff. II der V vom 15. Dez. 2006, in Kraft bis 31. Dez. 2007
+(AS 2006 5627).
 SR 172.220.111.3
 SR 172.220.111.8
 
@@ -459,5 +457,5 @@ SR 831.20
 [AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Abs. 3, 1991 857 Anhang Ziff. 4,
 1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2, Anhang Ziff. 1,
 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2. AS 2003 4557 Anhang
-Ziff. I 1]. Siehe heute: die V vom 13. Dez. 2002 (SR 412.10).
+Ziff. I 1]. Siehe heute: die V vom 13. Dez. 2002 (SR 412.10)
 SR 172.220.111.9
