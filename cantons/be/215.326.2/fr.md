@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.326.2"
 title: "Gesetz betreffend die Handänderungssteuer"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/120870/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/120877/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21875"
 format: "pdf"
 ---
@@ -152,7 +152,8 @@ Taux d'imposition
 1 L'impôt sur les mutations s'élève à 1,8 pour cent. [Teneur du 26. 1. 1999]
 2 L'impôt s'élève à 0,9 pour cent lorsqu'un immeuble est acquis en vertu d'un acte juridique par un
 
-descendant ou une descendante ou par le conjoint ou la conjointe. [Teneur du 26. 1. 1999]
+descendant ou une descendante, par le conjoint ou la conjointe ou par le ou la partenaire enregistrée.
+[Teneur du 8. 9. 2005]
 3 Il n'est pas perçu d'impôt inférieur à 50 francs.
 
 Art. 12
@@ -176,7 +177,8 @@ personnes ni leurs parts respectives changent;
 d
 
 en cas de succession, de liquidation du régime matrimonial, de donation ainsi qu'en cas
-d'acquisition par le conjoint survivant ou la conjointe survivante lors d'un partage successoral;
+d'acquisition par le conjoint survivant, la conjointe survivante, le ou la partenaire enregistrée
+survivante lors d'un partage successoral; [Teneur du 8. 9. 2005]
 
 e
 
@@ -229,6 +231,7 @@ Cas d'assujettissement
 constitution de nouveaux gages immobiliers.
 Art. 14
 Exemptions
+
 1 Aucun impôt n'est à acquitter
 
 a
@@ -293,8 +296,8 @@ Taxation complémentaire
 S'il s'avère, sur la base de faits ou de moyens de preuve restés inconnus du bureau du registre foncier
 malgré toute l'attention requise, qu'une taxation a été faite de manière incomplète, il sera procédé à une
 taxation complémentaire.
-V. Perception, remise et sursis
 
+V. Perception, remise et sursis
 Art. 20 [Teneur du 26. 1. 1999]
 Perception
 1. Principe
@@ -352,7 +355,6 @@ Procédure
 2 Devant les instances cantonales, la personne assujettie peut se faire représenter par un ou une notaire
 
 inscrite au registre des notaires du canton de Berne. [Teneur du 22. 11. 2005]
-
 Art. 27
 Voies de droit
 1 La taxation à laquelle a procédé le bureau du registre foncier peut être frappée d'opposition.
@@ -401,8 +403,8 @@ Au nom du Grand Conseil,
 le président: Suter
 le vice-chancelier: Krähenbühl
 ACE no 3404 du 2 septembre 1992:
-entrée en vigueur le 1er octobre 1992
 
+entrée en vigueur le 1er octobre 1992
 Appendice
 18.3.1992 O
 BL 1992/69; en vigueur dès le 1.10.1992
@@ -419,3 +421,6 @@ ROB 03–45; en vigueur dès le 1. 8. 2003
 ROB 05–27 (II.); L sur les impôts (LI); en vigueur dès le 1. 1. 2005
 22.11.2005 L
 ROB 06–40 (art. 63); L sur le notariat (LN); en vigueur dès le 1. 7. 2006
+8.9.2005 L
+ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
+personnes du même sexe; en vigueur dès le 1. 1. 2007
