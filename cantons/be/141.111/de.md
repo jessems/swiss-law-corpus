@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.111"
 title: "Dekret betreffend die Einteilung des Staatsgebietes in Abstimmungskreise"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/129039/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/129044/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22985"
 format: "pdf"
 ---
@@ -34,7 +34,7 @@ Nachgenannte Einwohnergemeinden werden zu einem und demselben Abstimmungskreise 
 
 2.
 
-die Gemeinden Forst und Längenbühl (Amtsbezirk Thun) mit Sitz in Forst;
+... [Aufgehoben am 8. 8. 2006]
 
 3.
 
@@ -67,7 +67,7 @@ die Gemeinden Niederösch und Oberösch (Amtsbezirk Burgdorf) mit Sitz in Nieder
 
 10
 
-die Gemeinden Lotzwil und Gutenburg (Amtsbezirk Aarwangen) mit Sitz in Lotzwil;
+... [Aufgehoben am 8. 8. 2006]
 
 11. die Gemeinden Büren und Meienried (Amtsbezirk Büren) mit Sitz in Büren;
 12. ... [Aufgehoben am 24. 8. 1981]
@@ -106,3 +106,7 @@ GS 1990/103, in Kraft am 6. 2. 1990
 GS 1993/560, in Kraft am 1. 1. 1994
 18.4.2005 D
 BAG 05–74, in Kraft am 1. 1. 2006
+8.8.2006 GRB
+BAG 06–98, in Kraft am 1. 1. 2007
+8.8.2006 GRB
+BAG 06–99, in Kraft am 1. 1. 2007
