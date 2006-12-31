@@ -1,154 +1,173 @@
 ---
 jurisdiction: "BL"
 number: "784.22"
-title: "Verordnung über Gebühren für die Abfallentsorgung"
+title: "Verordnung über Preise für die Entsorgung von Abfällen und speziellen Abwässern"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/15030/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/15032/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3565"
 format: "pdf"
 ---
 
-1
-
 784.22
+
+1
 
 Verordnung
-über Gebühren für die Abfallentsorgung
-Vom 20. Dezember 1994
-
-GS 31.899
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 31 des
-Umweltschutzgesetzes Basel-Landschaft vom 27. Februar 19911 und § 24 des
-Verwaltungsverfahrensgesetzes vom 13. Juni 19882, beschliesst:
-Geltungsbereich
-§ 13
-Diese Verordnung regelt die Gebühren des Amtes für Industrielle Betriebe für
-die Ensorgung von Abfällen.
-§2
-Gebührenansätze
-1
-Die Gebühren werden entsprechend dem Gewicht der angelieferten Abfälle
-und dem Aufwand des Kantons für die Abfallbewirtschaftung erhoben.
-2
-Für Abfälle, deren Beseitigung einen grösseren Aufwand zur Folge hat, wird
-eine erhöhte Gebühr erhoben.
-3
-Für Abfälle, die innerhalb der Deponie für bauliche Massnahmen benutzt
-werden, wird eine reduzierte Gebühr erhoben.
-4
-Für Kleinlieferungen wird unabhängig vom Gewicht eine Minimalgebühr erhoben.
-5
-Die Gebühren sind im Anhang zu dieser Verordnung aufgeführt.
-§3
-Festlegung der Gebühren, Rechtsmittel
-1
-Die Gebühren werden monatlich mit einer Rechnung erhoben. Wer mit der
-Rechnung nicht einverstanden ist, kann eine Gebührenverfügung verlangen.
-2
-Gegen die Gebührenverfügung kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden.
-Fälligkeit, Verzugszins, Mahngebühren
-§4
-1
-Die Zahlungsfrist beträgt 30 Tage.
-1
-2
-3
-
-GS 30.787, SGS 780
-GS 29.677, SGS 175
-Fassung vom 15. Juli 1997 (GS 32.884), in Kraft seit 1. Januar 1998.
-
-74 - 1.1.2005
-
-2
-2
+über Preise für die Entsorgung von Abfällen und
+speziellen Abwässern
+Vom 6. März 2007
 
 784.22
 
-Nach Ablauf der Zahlungsfrist wird ein Verzugszins von 5% erhoben.
-Die Mahngebühren betragen für die zweite und jede weitere Mahnung 40
-Franken.
-3
+2
 
 §5
+Schlussbestimmungen
+Die Verordnung vom 20. Dezember 1994 1 über die Gebühren für die Abfallentsorgung wird aufgehoben.
+§6
 Inkrafttreten
-Diese Verordnung tritt am 1. Januar 1995 in Kraft.
+Diese Verordnung tritt rückwirkend per 1. Januar 2007 in Kraft.
 
+GS 36.0027
+
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
+Kantonsverfassung vom 17. Mai 1984 1 und § 5 des Finanzhaushaltsgesetzes
+vom 18. Juni 1987 2 beschliesst:
+§1
+Geltungsbereich
+Diese Verordnung regelt die Preise für die Entsorgung und Verwertung von
+Abfällen auf der Deponie Elbisgraben und von speziellen Abwässern in den
+Abwasserreinigungsanlagen des Amtes für Industrielle Betriebe, soweit das
+Gesetz nichts anderes vorschreibt.
+§2
+Grundsatz
+1
+Für die Deponierung von Abfällen und die Behandlung von speziellen Abwässern werden verursachergerechte und kostendeckende Preise verlangt.
+2
+Die Preise richten sich nach der Art und der Menge der Abfälle bzw. Abwässer.
+§3
+Zuständigkeit
+1
+Der Regierungsrat erlässt die Tarife für die einzelnen Abfall- und Abwasserarten gemäss § 2.
+2
+Die Tarife sind im Anhang zu dieser Verordnung aufgeführt.
+§4
+Fälligkeit, Mahngebühren und Verzugszinsen
+1
+Die Zahlungsfrist beträgt 30 Tage ab Rechnungsstellung.
+2
+Ab der zweiten und für jede weitere Mahnung werden CHF 40 in Rechnung
+gestellt.
 3
+Nach Ablauf der Zahlungsfrist wird ein Verzugszins von 5% erhoben.
 
-784.22
+1
+2
 
-Anhang1 (zu § 2) - Gebührentarif
-1.
-Ordentliche Gebühr
-Die ordentliche Gebühr beträgt exklusive Mehrwertsteuer:
-a. für die Entsorgung brennbarer Abfälle
-entsprechend dem jeweils gültiim Reaktor-Kompartiment Elbisgraben gen Tarif der KVA Basel
-für nicht brennbare Abfälle
-b. Ablagerungen im Reaktor-Komparti140 Fr. je gelieferte Tonne Abment Elbisgraben
-fall
-c. Ablagerungen im Reststoff-Komparti105 Fr. je gelieferte Tonne Abment Elbisgraben
-fall
-d. Ablagerungen im Schlacke-Komparti- 110 Fr. je gelieferte Tonne Abment Elbisgraben und in der Deponie
-fall
-Hinterm Chestel in Liesberg
-Erhöhte Gebühr
-2.
-Für Abfälle, die auf der Deponieanlage
-Elbisgraben einen erhöhten Ablagerungsaufwand zur Folge haben, wie asbesthaltige Abfälle, wird zur ordentlichen Gebühr
-des vorgesehenen Kompartimentes ein
-Zuschlag verrechnet. Der Zuschlag beträgt exklusive Mehrwertsteuer
-3.
-Reduzierte Gebühr
-a. für Abfälle wie Bauschutt, die im Elbisgraben, unabhängig vom vorgesehenen Kompartiment, für bauliche
-Massnahmen innerhalb der Deponie
-benutzt werden, beträgt die Gebühr
-exklusive Mehrwertsteuer
-b. für Abfälle, die wegen geringfügiger
-Abweichung von der Reststoffqualität
-im Reaktor-Kompartiment Elbisgraben
-entsorgt werden müssen und keinen
-erhöhten Ablagerungsaufwand zur
-Folge haben, beträgt die Gebühr exklusive Mehrwertsteuer
+GS 29.276, SGS 100
+GS 29.492, SGS 310
+
+79 - 1.9.2007
 
 1
 
-Zuschlag
-50 Fr. je gelieferte Tonne Abfall
+GS 31.859, SGS 310
 
-90 Fr. je gelieferte Tonne Abfall
-
-115 Fr. je gelieferte Tonne Abfall
-
-Fassung vom 14. Dezember 2004 (GS 35.412), in Kraft seit 1. Januar 2005.
-
-74 - 1.1.2005
-
-4
-c. für homogene Abfälle, die in grösseren Mengen anfallen, unter Langzeitaspekten ein günstiges Deponieverhalten aufweisen und deren Qualität
-durch den Abfallerzeuger regelmässig
-dokumentiert wird, kann die Bau- und
-Umweltschutzdirektion die ordentliche
-Ablagerungsgebühr des vorgesehenen
-Kompartimentes auf Antrag des Amtes für Industrielle Betriebe reduzieren. Die Reduktion beträgt exklusive
-Mehrwertsteuer maximal
+79 - 1.9.2007
 
 784.22
-Reduktion um maximal 20 Fr.
-je gelieferte Tonne Abfall
 
-Berechnung
+3
+Anhang (zu § 2): Tarife
+
+A.
+
+Tarif für deponierbare Abfälle
+
+1.
+Grundpreise (exklusive Mehrwertsteuer)
+a. Ablagerungen brennbarer Abfälle im Reaktor-Komparti- entsprechend dem
+ment Elbisgraben
+jeweils gültigen
+Tarif der KVA Basel
+b. für nicht brennbare Abfälle
+1. Ablagerungen im Reaktor-Kompartiment
+140 Fr. je gelieferte
+Tonne Abfall
+Elbisgraben
+2. Ablagerungen im Reststoff-Kompartiment
+Elbisgraben
+3. Ablagerungen im Schlacke-Kompartiment
+Elbisgraben und in der Deponie Hinterm Chestel in
+Liesberg
+
+105 Fr. je gelieferte
+Tonne Abfall
+95 Fr. je gelieferte
+Tonne Abfall
+
+c. für homogene Abfälle, die in grösseren Mengen anfallen, unter Langzeitaspekten ein günstiges Deponieverhalten aufweisen und deren Qualität durch den Abfallerzeuger oder Abfalllieferant regelmässig dokumentiert
+wird, kann das Amt für Industrielle Betriebe Mehrjahresverträge mit gegenüber den Grundpreisen reduzierten Preisen abschliessen. Die Preisreduktion beträgt
+
+maximal 200 Fr. je
+gelieferte Tonne
+Abfall
+
+3.
+Reduzierte Preise (exklusive Mehrwertsteuer)
+a. für Abfälle wie Bauschutt, die im Elbisgraben, unabhän- 90 Fr. je gelieferte
+gig vom vorgesehenen Kompartiment, für bauliche
+Tonne Abfall
+Massnahmen innerhalb der Deponie benutzt werden,
+beträgt der Preis
+b. für Abfälle, die wegen geringfügiger Abweichung von
+115 Fr. je gelieferte
+der Reststoffqualität im Reaktor-Kompartiment ElbisTonne Abfall
+graben entsorgt werden müssen und keinen erhöhten
+Aufwand zur Folge haben, beträgt der Preis
+
+79 - 1.9.2007
+
+maximal 20 Fr. je
+gelieferte Tonne
+Abfall
+
 4.
-Die in einem Kalendermonat gelieferten Abfälle werden zusammengezählt und
-gemeinsam berechnet. Für angebrochene Tonnen wird die Gebühr anteilmässig berechnet.
-Minimalgebühr
+Abrechnung
+Die von einem Abfalllieferanten in einem Kalendermonat einzeln gelieferten
+Abfallmengen der gleichen Art werden zusammengezählt und gemeinsam in
+Rechnung gestellt. Für angebrochene Tonnen wird der anteilmässige Betrag
+berechnet.
 5.
-Für Kleinlieferungen wird – unabhängig vom benutzten Kompartiment – eine
-Minimalgebühr von 50 Fr. pro Monat exklusive Mehrwertsteuer erhoben, auch
-wenn die berechnete Gebühr einen kleineren Betrag ergibt.
-6.
-Gebühr für die Entsorgung von Oel- und Fettabfällen
-Für die Entsorgung von Oel- und Fettabfällen in den kantonalen Kläranlagen
-Birs 1 in Reinach und Ergolz 2 in Füllinsdorf beträgt die Gebühr 55 Fr. je
-angelieferter Kubikmeter exklusive Mehrwertsteuer.
+Pauschalbetrag
+Für Kleinlieferungen wird - unabhängig vom benutzten Kompartiment - eine
+Pauschale von 50 Fr. pro Monat exklusive Mehrwertsteuer in Rechnung gestellt.
+
+B.
+2.
+Erhöhte Preise (exklusive Mehrwertsteuer)
+Für Abfälle, die auf der Deponieanlage Elbisgraben einen erhöhten Aufwand zur Folge haben, wie asbesthaltige Abfälle, wird zum ordentlichen Preis des vorgesehenen Kompartimentes ein Zuschlag verrechnet. Der
+Zuschlag beträgt
+
+784.22
+
+4
+
+Tarif für die Annahme und Behandlung von Abfällen und
+speziellen Abwässern in Abwasseranlagen.
+
+1.
+Fäkalschlämme
+Fäkalschlämme aus Gruben, Baustellen-WC etc. werden in der Regel gratis
+angenommen.
+2.
+Fette und Oele, weitere verwertbare Abfälle
+Die Preise für die Annahme und Verwertung betragen je nach Zusammensetzung des Materials und nach Aufwand für Annahme und Behandlung bis Fr. 70./m 3 .
+3.
+Spezielle Abwässer aus Gewerbe und Industrie
+Die Preise/m 3 sind unter Berücksichtigung der Zusammensetzung des Materials
+und des Aufwandes für Annahme und Behandlung jeweils pro Abwasserart
+einzeln vom Amt für Industrielle Betriebe festzulegen.
+
+79 - 1.9.2007
