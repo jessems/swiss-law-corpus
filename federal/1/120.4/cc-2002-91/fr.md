@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/91"
 title: "Ordonnance du 19 décembre 2001 sur les contrôles de sécurité relatifs aux personnes (OCSP)"
 short: "OCSP"
 lang: "fr"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20061101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20061101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les contrôles de sécurité relatifs aux personnes
 120.4
 
 (OCSP)
-du 19 décembre 2001 (Etat le 24 octobre 2006)
+du 19 décembre 2001 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 19, 21 et 30 de la loi fédérale du 21 mars 1997 instituant des mesures
@@ -104,8 +104,7 @@ Employés de la Confédération
 
 1 Sont soumises à un contrôle de sécurité, dans l’administration fédérale, les postu-
 
-lants ou les employés appelés à remplir une nouvelle fonction recensée dans
-l’annexe 1.
+lants ou les employés appelés à remplir une nouvelle fonction recensée dans l’annexe 1.
 2 Le service qui, aux termes de l’art. 2 de l’ordonnance du 3 juillet 2001 sur le per-
 
 sonnel de la Confédération4, a la compétence d’instituer ou de modifier les rapports
@@ -313,9 +312,10 @@ Art. 12
 
 Contrôle de sécurité élargi avec audition
 
-1 Le contrôle de sécurité élargi avec audition s’applique aux postulants et aux em-
+1 Le
 
-ployés de la Confédération:
+contrôle de sécurité élargi avec audition s’applique aux postulants et aux
+employés de la Confédération:
 a.
 
 lorsque ces personnes ont régulièrement et largement connaissance de
@@ -546,8 +546,8 @@ quant à la fréquence des contrôles pour le personnel engagé à l’étranger
 la discipline des transferts.
 5 Les personnes ayant accès à des informations militaires étrangères classifiées doi-
 
-vent être soumis à un nouveau contrôle selon les dispositions prévues par les accords
-internationaux en cause, mais au plus tard après cinq ans.
+vent être soumises à un nouveau contrôle selon les dispositions prévues par les
+accords internationaux en cause, mais au plus tard après cinq ans.
 6 L’autorité requérante est l’instance responsable de l’ouverture de la procédure de
 
 répétition du contrôle.
@@ -636,25 +636,25 @@ selon l’art. 23, et aux éventuels tiers habilités à recourir.
 3 Le service spécialisé communique en outre à l’employeur ou aux éventuelles per-
 
 sonnes habilitées à recourir les décisions relatives à des tiers, selon l’al. 1, let. b à d.
-Art. 22
-
-Voies de recours
-
-Les décisions peuvent faire l’objet d’un recours auprès de la Commission de recours
-du DDPS.
+Art. 2215
 Art. 23
 
 Autorités de décision
 
 Les autorités responsables de l’engagement, de l’attribution de la nouvelle fonction
-ou des nouvelles tâches (autorités de décision) sont les suivantes:15
+ou des nouvelles tâches (autorités de décision) sont les suivantes:16
 a.
 
 15
 
+16
+
 pour les employés de l’administration fédérale: le service responsable de
 l’engagement ou de l’attribution des tâches;
 
+Abrogé par le ch. II 1 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil
+fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+(RO 2006 4705).
 Nouvelle teneur selon le ch. I de l’O du 7 sept. 2005 (RO 2005 4571).
 
 9
@@ -669,7 +669,7 @@ pour les militaires à qui le service spécialisé a délivré une décision pos
 relativement au risque: le service administratif ou l’office teneur du contrôle
 de corps;
 
-c.16 pour les militaires à qui le service spécialisé a délivré une décision négative
+c.17 pour les militaires à qui le service spécialisé a délivré une décision négative
 relativement au risque, une décision sur le risque assortie de réserves ou une
 constatation établie par manque de données disponibles:
 1. pour les militaires des états-majors du Conseil fédéral et du Quartier
@@ -719,7 +719,7 @@ gestion du personnel de l’armée (PISA).
 après avoir obtenu l’accord écrit de la personne concernée, prendre connaissance des
 pièces du contrôle. Elles peuvent avoir avec la personne concernée un entretien destiné à clarifier les questions en suspens et y associer le service spécialisé.
 
-16
+17
 
 10
 
@@ -781,7 +781,7 @@ Art. 28
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 20 janvier 1999 sur les contrôles de sécurité relatifs aux personnes17 est abrogée.
+L’ordonnance du 20 janvier 1999 sur les contrôles de sécurité relatifs aux personnes18 est abrogée.
 Art. 29
 
 Dispositions transitoires
@@ -789,7 +789,7 @@ Dispositions transitoires
 1 Les déclarations de sécurité déjà délivrées gardent leur validité aussi longtemps
 
 qu’un nouveau contrôle n’aura pas été effectué selon la procédure définie par la présente ordonnance.
-17
+18
 
 [RO 1999 655]
 
@@ -824,11 +824,11 @@ La présente ordonnance entre en vigueur le 1er janvier 2002.
 
 Contrôles de sécurité relatifs aux personnes
 
-Annexe 118
+Annexe 119
 (art. 2, al. 1)
 
 Liste des fonctions de l’administration fédérale
-devant subir un contrôle de sécurité relatif aux personnes19
+devant subir un contrôle de sécurité relatif aux personnes20
 (Etat: avril 2005)
 
 1. Fonctions générales intégrées dans les départements
@@ -847,8 +847,8 @@ Huissiers du Conseil fédéral et chauffeurs du Conseil fédéral
 Membres d’états-majors pour des situations extraordinaires
 Directeurs de groupements et d’offices et leurs suppléants avec les exceptions suivantes:
 
-18
 19
+20
 
 –
 
@@ -906,7 +906,7 @@ eaux
 
 –
 
-Office fédéral de métrologie20
+Office fédéral de métrologie21
 
 –
 
@@ -920,9 +920,9 @@ Office fédéral du personnel
 
 Caisse fédérale de pensions PUBLICA
 
-20
 21
 22
+23
 
 14
 
@@ -952,7 +952,7 @@ Office fédéral des transports
 
 –
 
-...21
+...22
 
 –
 
@@ -964,7 +964,7 @@ Office fédéral de la communication
 
 –
 
-Office fédéral de l’environnement22
+Office fédéral de l’environnement23
 
 –
 
@@ -1663,7 +1663,7 @@ télématique, des systèmes d’instruction
 
 Office fédéral pour les systèmes Chef et collaborateurs du soutien de la direction,
 d’armes, les véhicules
-des systèmes de navigation aérienne,des
+des systèmes de navigation aérienne, des
 et le matériel
 systèmes terrestres et des munitions, vhc trsp,
 mat génie et sauv, équipement, mat protection
@@ -2089,7 +2089,7 @@ exemple lorsque la personne concernée doit pouvoir avoir accès à des informat
 
 Sécurité de la Confédération
 
-Annexe 223
+Annexe 224
 (art. 2, al. 2)
 
 Liste des fonctions de l’armée devant subir un contrôle
@@ -2146,7 +2146,7 @@ Gr art fort
 
 Toutes
 
-23
+24
 
 30
 
