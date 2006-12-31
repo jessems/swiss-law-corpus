@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2006-06-01"
-source: "https://www.lexfind.ch/tolv/50107/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50112/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -181,7 +181,7 @@ Art.
 
 Stimmenzählende
 
-Die Stimmenzählenden führen die Präsenzlisten und zählen bei Abstimmungen die Stimmen in dem ihnen
+Die Stimmenzählenden führen die Präsenzlisten und zählen bei Abstim-mungen die Stimmen in dem ihnen
 zugewiesenen Sektor.
 
 2.
@@ -252,7 +252,7 @@ die Wahl der Vorberatungskommissionen in dringlichen Fällen;
 
 l)
 
-die Ergänzung bereits bestellter Vorberatungskommissionen in dringlichen Fällen;
+die Ergänzung bereits bestellter Vorberatungskommissionen in dring-lichen Fällen;
 
 m)
 
@@ -388,7 +388,7 @@ Art.
 Öffentlichkeit und Information
 
 1 Die Kommissionssitzungen und deren Protokolle sind nicht öffentlich.
-2 Die Kommissionen orientieren durch eine von ihnen bezeichnete Sprecherin oder durch einen von ihnen bezeichneten
+2 Die Kommissionen orientieren durch eine von ihnen bezeichnete Spre-cherin oder durch einen von ihnen bezeichneten
 
 Sprecher die Öffentlichkeit über den Verlauf der Kommissionsverhandlungen, wenn diese von erheblichem allgemeinen
 Interesse sind.
@@ -559,7 +559,7 @@ vorlegen will.
 
 a)
 
-neue Stellen schaffen und Stellenumwandlungen mit grösseren finanziellen Auswirkungen bewilligen;
+…7
 
 b)
 
@@ -610,15 +610,15 @@ Art.
 4. Berichterstattung und Protokolle
 
 1 Die Geschäftsprüfungskommission erstellt jährlich über ihre Tätigkeit einen Bericht mit Anträgen an den Grossen Rat.
-2 Über besonders wichtige Geschäfte orientiert die Geschäftsprüfungskommission den Grossen Rat während des Jahres
+2 Über besonders wichtige Geschäfte orientiert die Geschäftsprüfungs-kommission den Grossen Rat während des
 
-und stellt allenfalls Anträge.
-3 Die Präsidentenkonferenz, die Mitglieder der Regierung, das Ratssekretariat und die Standeskanzlei erhalten zur
+Jahres und stellt allenfalls Anträge.
+3 Die Präsidentenkonferenz, die Mitglieder der Regierung, das Ratssekre-tariat und die Standeskanzlei erhalten zur
 
 Information eine Traktandenliste der Sitzung der Gesamtkommission.
 4 Mittels Protokollauszügen werden die Regierung über Grundsatzentscheide der Geschäftsprüfungskommission und die
 
-einzelnen Departementsvorsteherinnen oder Departementsvorsteher über wichtige behandelte Sachgeschäfte ihres
+einzelnen Departe-mentsvorsteherinnen oder Departementsvorsteher über wichtige behan-delte Sachgeschäfte ihres
 Departementes informiert.
 Art.
 
@@ -643,7 +643,7 @@ Erwahrung der Regierungsratswahlen;
 
 c)
 
-Beschwerden an den Grossen Rat im Sinne von Artikel 52 Grossratsgesetz 7 ;
+Beschwerden an den Grossen Rat im Sinne von Artikel 52 Grossratsgesetz 8 ;
 
 d)
 
@@ -684,7 +684,7 @@ Redaktionskommission
 1 Die Redaktionskommission besteht aus vier Mitgliedern.
 2 Ihr gehören zudem von Amtes wegen die Standespräsidentin oder der Standespräsident und die
 
-Standesvizepräsidentin oder der Standesvizepräsident an.
+Standesvizepräsidentin oder der Standesvize-präsident an.
 3 Die Standespräsidentin oder der Standespräsident leitet die Sitzungen, zu denen auch die Protokollführenden
 
 beigezogen werden.
@@ -709,7 +709,7 @@ die Genehmigung der Erläuterung an das Volk.
 
 5 Die Redaktionskommission kann zur Abklärung umstrittener Sachverhalte Rats- und Regierungsmitglieder sowie die
 
-zuständigen Departementsmitarbeitenden zu ihren Sitzungen einladen.
+zuständigen Departe-mentsmitarbeitenden zu ihren Sitzungen einladen.
 C.
 Art.
 
@@ -726,7 +726,7 @@ Art.
 
 Parlamentarische Untersuchungskommission
 
-Die näheren Bestimmungen über die Organisation der Untersuchungskommission und die Durchführung der
+Die näheren Bestimmungen über die Organisation der Untersuchungs-kommission und die Durchführung der
 Untersuchung erlässt der Grosse Rat im Rahmen des Einsetzungsbeschlusses. Er regelt insbesondere die
 Verfahrensrechte der Betroffenen und die Stellung der Regierung beziehungsweise der obersten Gerichtsbehörde im
 Verfahren.
@@ -1242,7 +1242,7 @@ Stimmabgabe bei Sachgeschäften
 1 Während der Abstimmungen haben sich die Abgeordneten an ihren Plätzen aufzuhalten.
 2 Die Stimmabgabe erfolgt bei offenen Abstimmungen durch Aufstehen.
 3 Es zählen nur Stimmen, die am eigenen Platz abgegeben werden.
-4 Die Stimmenzählerinnen oder Stimmenzähler ermitteln die Abstimmungsergebnisse und melden diese der
+4 Die Stimmenzählerinnen oder Stimmenzähler ermitteln die Abstim-mungsergebnisse und melden diese der
 
 Protokollführerin oder dem Protokollführer zuhanden der Präsidentin oder des Präsidenten.
 5 Wenn 25 Mitglieder einem entsprechenden Antrag zustimmen, erfolgt die Abstimmung geheim.
@@ -1259,13 +1259,10 @@ Stichentscheid
 
 Die Präsidentin oder der Präsident stimmt mit. Stehen die Stimmen ein, so entscheidet sie oder er, und zwar ohne
 Rücksicht auf die schon abgegebene Stimme.
-
 4.
-
-WIEDERERWÄGUNG
-
 Art.
 
+WIEDERERWÄGUNG
 64
 
 Verfahren
@@ -1312,7 +1309,7 @@ sie nicht die richtige Form aufweisen;
 b)
 
 der Gegenstand des Vorstosses in der laufenden Legislaturperiode schon einmal beraten wurde und die Sachlage
-sich in der Zwischenzeit nicht geändert hat ;
+sich in der Zwischenzeit nicht geändert hat;
 
 c)
 
@@ -1369,7 +1366,6 @@ Beratung
 1 Eine Diskussion findet nur statt, wenn ein Auftrag von der Regierung oder aus der Ratsmitte bekämpft oder Diskussion
 
 vom Rat beschlossen wird. Sinngemäss gelten diesfalls die allgemeinen Regeln über die Redezeit.
-
 2 Wenn ein sachlicher Zusammenhang mit einem hängigen Geschäft besteht, können beantwortete Aufträge gleichzeitig
 
 beraten werden.
@@ -1463,8 +1459,8 @@ vorgelegt wird.
 5 Die Standespräsidentin oder der Standespräsident stellt nach der Beratung durch Abstimmung fest, ob die
 
 parlamentarische Initiative von der Mehrheit der anwesenden Ratsmitglieder vorläufig unterstützt wird. Trifft dies zu, wird
-
 die Initiative einer Kommission zur Vorberatung überwiesen.
+
 Art.
 
 74
@@ -1509,7 +1505,7 @@ Wahlvorbereitung
 
 1 Die Präsidentenkonferenz nimmt die notwendigen Abklärungen zur Besetzung der Ämter gemäss Artikel 36 Ziffern 3
 
-und 4 der Kantonsverfassung 8 vor.
+und 4 der Kantonsverfassung 9 vor.
 2 Vorschläge müssen der Konferenz in der Regel bis zwei Monate vor der Wahl schriftlich eingereicht werden. Als
 
 Unterlagen sind ein Lebenslauf der kandidierenden Person sowie Angaben zu Ausbildung, Beruf und spezifischer
@@ -1560,7 +1556,7 @@ Art.
 Anwendbares Recht
 
 Fragen, die in der Geschäftsordnung des Grossen Rates nicht geregelt sind, beurteilen sich sinngemäss nach den
-Bestimmungen des Gesetzes über die Ausübung der politischen Rechte im Kanton Graubünden.
+Bestimmungen des Gesetzes über die Ausübung der politischen Rechte im Kanton Graubünden 10 .
 Art.
 
 81
@@ -1570,7 +1566,6 @@ Stimmenzählende und Mitteilung der Ergebnisse
 1 Die Präsidentenkonferenz setzt für die Ermittlung der Wahlergebnisse besondere Stimmenzählerinnen oder
 
 Stimmenzähler ein.
-
 2 Die Wahl beziehungsweise Wiederwahl ist den Gewählten, sofern sie nicht Mitglieder der Regierung oder des Grossen
 
 Rates sind, schriftlich mitzuteilen.
@@ -1624,19 +1619,19 @@ Aufhebung bisherigen Rechts
 Mit dem In-Kraft-Treten dieser Geschäftsordnung werden nachfolgende Erlasse aufgehoben:
 1.
 
-Geschäftsordnung des Grossen Rates vom 29. Mai 1956 9 ;
+Geschäftsordnung des Grossen Rates vom 29. Mai 1956 11 ;
 
 2.
 
-Verordnung über die Entschädigung der Mitglieder und der Fraktionen des Grossen Rates vom 31. Mai 1972 10 ;
+Verordnung über die Entschädigung der Mitglieder und der Fraktionen des Grossen Rates vom 31. Mai 1972 12 ;
 
 3.
 
-Reglement für die Geschäftsprüfungskommission des Grossen Rates vom 26. September 1994 11 ;
+Reglement für die Geschäftsprüfungskommission des Grossen Rates vom 26. September 1994 13 ;
 
 4.
 
-Reglement für die Justizkommission des Grossen Rates vom 5. Oktober 1998 12 .
+Reglement für die Justizkommission des Grossen Rates vom 5. Oktober 1998 14 .
 
 Art.
 
@@ -1672,24 +1667,32 @@ BR 170.100
 
 7
 
-BR 170.100
+Aufgehoben gemäss GRP 2005/2006, 1299; B vom 7. März 2006; 1200; am 1. Januar 2007 in Kraft getreten.
 
 8
 
-BR 110.100
+BR 170.100
 
 9
 
-aRB 67; AGS 1967, 358, AGS 1971, 12, AGS 1972, 6 und 116 sowie weitere Änderungen gemäss Register AGS
+BR 110.100
 
 10
 
-AGS 1972, 136, AGS 1974, 658 und weitere Änderungen gemäss Register AGS
+BR 150.100
 
 11
 
-AGS 1994, 3205
+aRB 67; AGS 1967, 358, AGS 1971, 12, AGS 1972, 6 und 116 sowie weitere Änderungen gemäss Register AGS
 
 12
+
+AGS 1972, 136, AGS 1974, 658 und weitere Änderungen gemäss Register AGS
+
+13
+
+AGS 1994, 3205
+
+14
 
 KA 2000, 658 und AGS 2003, 1490
