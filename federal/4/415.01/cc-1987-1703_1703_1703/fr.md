@@ -4,8 +4,8 @@ sr: "415.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703"
 title: "Ordonnance du 21 octobre 1987 concernant l'encouragement de la gymnastique et des sports (Ordonnance sur l'encouragement des sports)"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1703_1703_1703-20050201-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1703_1703_1703-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ et des sports
 415.01
 
 (Ordonnance sur l’encouragement des sports)1
-du 21 octobre 1987 (Etat le 25 janvier 2005)
+du 21 octobre 1987 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 16, al. 2, de la loi fédérale du 17 mars 1972 encourageant la gymnastique et
@@ -134,7 +134,7 @@ Nouvelle teneur selon le ch. I de l’O du 13 nov. 1996, en vigueur depuis le 1e
 (RO 1996 3018).
 RS 415.022
 
-Encouragement des sports - O
+Encouragement des sports – O
 
 Section 3
 
@@ -200,11 +200,11 @@ cours centraux pour maîtres d’éducation physique aux écoles normales;
 
 Nouvelle teneur selon le ch. I de l’O du 13 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3018).
-La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
-17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
 cette modification dans tout le présent texte.
-La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
-17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
 cette modification dans tout le présent texte.
 RS 415.023
 
@@ -286,7 +286,7 @@ Nouvelle teneur selon le ch. I de l’O du 13 mai 1998 (RO 1998 1472).
 Nouvelle teneur selon le ch. I de l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 4003).
 
-Encouragement des sports - O
+Encouragement des sports – O
 
 Art. 13
 
@@ -406,7 +406,7 @@ cadres.
 
 6
 
-Encouragement des sports - O
+Encouragement des sports – O
 
 Art. 20
 
@@ -539,7 +539,7 @@ Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004 , en vigueur depuis le 1
 Introduit par le ch. I de l’O du 10 nov. 2004 , en vigueur depuis le 1er janv. 2005
 (RO 2004 4593).
 
-Encouragement des sports - O
+Encouragement des sports – O
 
 Art. 23b
 
@@ -690,7 +690,7 @@ Introduit par le ch. I de l’O du 10 nov. 2004 , en vigueur depuis le 1er janv.
 (RO 2004 4593).
 RS 446.1
 
-Encouragement des sports - O
+Encouragement des sports – O
 
 415.01
 
@@ -820,7 +820,7 @@ recherche, conformément à la loi du 7 octobre 1983 sur la recherche22.
 Abrogé par le ch. I de l’O du 6 nov. 2002 (RO 2002 4003).
 RS 420.1
 
-Encouragement des sports - O
+Encouragement des sports – O
 
 415.01
 
@@ -974,7 +974,7 @@ Nouvelle teneur selon le ch. I de l’O du 13 nov. 1996, en vigueur depuis le 1e
 (RO 1996 3018).
 Introduit par le ch. I de l’O du 10 nov. 2004 (RO 2004 4593).
 
-Encouragement des sports - O
+Encouragement des sports – O
 
 Chapitre 7
 
@@ -1042,8 +1042,8 @@ Nouvelle teneur selon le ch. 2 de l’appendice 2 à l’O du 10 avril 2002 sur 
 (RS 511.11).
 Introduit par le ch. I de l’O du 13 mai 1998 (RO 1998 1472).
 Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2966).
-La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
-17 nov. 2004 sur les publications officielles (RS 170.512.1).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Nouvelle teneur selon le ch. I de l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 4003).
 
@@ -1133,7 +1133,7 @@ d.
 Nouvelle teneur selon le ch. I de l’O du 13 mai 1998 (RO 1998 1472).
 Nouvelle teneur selon le ch. I de l’O du 12 janv. 2005 (RO 2005 257).
 
-Encouragement des sports - O
+Encouragement des sports – O
 
 415.01
 
@@ -1283,7 +1283,7 @@ RS 415.023
 Nouvelle teneur selon le ch. I de l’O du 13 mai 1998 (RO 1998 1472).
 Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2000 2966).
 
-Encouragement des sports - O
+Encouragement des sports – O
 
 Art. 46
 
@@ -1328,20 +1328,20 @@ Chapitre 9
 
 juridiction
 
-Art. 49
-1 Les décisions prises en première instance par l’OFSPO peuvent faire l’objet d’un
-
-recours devant le département dans les 30 jours à compter de leur notification.
-2 Les recours contre les décisions de première instance prises par le département et
-
-contre les décisions qu’il a prises sur recours ainsi que les recours contre les décisions prises en dernière instance par les cantons sont régis par les dispositions générales sur la juridiction fédérale.
+Art. 4949
+La procédure de recours contre les décisions prises en première instance par
+l’OFSPO est régie par les dispositions générales de la procédure fédérale.
 
 47
 48
+49
 
 Nouvelle teneur selon le ch. I de l’O du 13 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3018).
 Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2966).
+Nouvelle teneur selon le ch. II 28 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
+du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
 
 19
 
@@ -1358,21 +1358,21 @@ Sont abrogées:
 1.
 
 l’ordonnance du 26 juin 1972 concernant la loi fédérale sur l’encouragement
-de la gymnastique et des sports49;
+de la gymnastique et des sports50;
 
 2.
 
 l’ordonnance du DMF du 21 décembre 1972 sur l’éducation physique à
-l’école50;
+l’école51;
 
 3.
 
 l’ordonnance du 20 décembre 1972 réglant l’octroi de subventions pour les
-places de sport51;
+places de sport52;
 
 4.
 
-l’ordonnance du DMF du 27 février 1973 concernant les demandes de subventions pour les places de sport52.
+l’ordonnance du DMF du 27 février 1973 concernant les demandes de subventions pour les places de sport53.
 
 Art. 51
 
@@ -1380,10 +1380,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1988.
 
-49
 50
 51
 52
+53
 
 20
 
@@ -1515,7 +1515,7 @@ CA/CS
 
 CA/CS
 
-Annexe 153
+Annexe 154
 (art. 23b à 23e)
 
 415.01
@@ -1526,7 +1526,7 @@ Maximum
 
 Jour de camp
 
-53
+54
 
 Catégorie
 Maximum
@@ -1578,7 +1578,7 @@ Groupe d’utilisateurs 1
 
 Montant des subsides pour la formation des jeunes
 
-Encouragement des sports - O
+Encouragement des sports – O
 
 Maximum
 Maximum
@@ -1677,8 +1677,7 @@ Gymnastique et sports
 
 8–12
 
-1/ cours saisonnier
-2
+1/2 cours saisonnier
 
 × 0.5
 × 0.5
@@ -1708,8 +1707,7 @@ CA/CS
 
 3–7
 
-1/ CS
-2
+1/2 CS
 
 415.01
 
@@ -1776,8 +1774,7 @@ Taille du groupe
 
 Durée d’une leçon
 
-1/ cours
-2
+1/2 cours
 saisonnier
 
 8–16
@@ -1802,7 +1799,7 @@ Par jour et par participant
 
 Groupe d’utilisateurs 4 (sans Alpinisme et Excursions à skis)
 
-Encouragement des sports - O
+Encouragement des sports – O
 
 × 0.5
 × 0.5
@@ -1830,8 +1827,7 @@ CA/CS
 
 –
 
-1/ cours
-2
+1/2 cours
 saisonnier
 
 × 0.8
@@ -2005,16 +2001,16 @@ JK
 
 415.01
 
-Encouragement des sports - O
+Encouragement des sports – O
 
 415.01
-Annexe 254
+Annexe 255
 (art. 23f)
 
 Indemnisation des guides de montagne patentés
 au bénéfice d’une reconnaissance J+S
 
-54
+55
 
 1.
 
@@ -2035,7 +2031,7 @@ Introduite par l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003 (RO 200
 
 Gymnastique et sports
 
-Annexe 355
+Annexe 356
 (art. 23h)
 
 Subsides pour la formation des cadres
@@ -2090,7 +2086,7 @@ La Confédération verse aux organisateurs les indemnités suivantes:
 pour moniteur ou coach J+S;
 – des bons demi-tarif pour les déplacements des participants, de la direction et du personnel des cours avec les transports publics.
 
-55
+56
 
 26
 
@@ -2098,14 +2094,14 @@ Introduite par l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003 (RO 200
 
 415.01
 
-Encouragement des sports - O
+Encouragement des sports – O
 
-Annexe 456
+Annexe 457
 (art. 23i)
 
 Indemnisation des commissions consultatives
 
-56
+57
 
 1.
 
@@ -2134,7 +2130,7 @@ Introduite par l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003 (RO 200
 
 Gymnastique et sports
 
-Annexe 557
+Annexe 558
 (art. 23j)
 
 Indemnisation forfaitaire des fédérations
@@ -2150,7 +2146,7 @@ b.
 c.
 2.
 
-57
+58
 
 28
 

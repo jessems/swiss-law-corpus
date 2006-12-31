@@ -4,8 +4,8 @@ sr: "415.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703"
 title: "Verordnung vom 21. Oktober 1987 über die Förderung von Turnen und Sport (Sportförderungsverordnung)"
 lang: "de"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1703_1703_1703-20050201-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1703_1703_1703-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 415.01
 
 (Sportförderungsverordnung)1
-vom 21. Oktober 1987 (Stand am 25. Januar 2005)
+vom 21. Oktober 1987 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 16 Absatz 2 des Bundesgesetzes vom 17. März 19722
@@ -171,8 +171,9 @@ Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4003).
 Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4003).
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im
-ganzen Erlass vorgenommen.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Erlass vorgenommen.
 
 3
 
@@ -215,6 +216,15 @@ Finanzdepartements.19
 
 Fortbildung der Lehrkräfte dienen, durch Beiträge unterstützen.
 
+2. Kapitel:20 Jugend+Sport
+1. Abschnitt: Allgemeines
+Art. 10
+
+Grundsatz
+
+Die Förderung im Rahmen von Jugend+Sport (J+S) umfasst die Ausbildung von
+Jugendlichen in bestimmten Sportarten in J+S-Kursen und J+S-Lagern sowie die
+Kaderbildung.
 14
 
 15
@@ -222,6 +232,7 @@ Fortbildung der Lehrkräfte dienen, durch Beiträge unterstützen.
 17
 18
 19
+20
 
 4
 
@@ -236,21 +247,14 @@ Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4003).
 Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4003).
+Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4003).
 
 Sportförderungsverordnung
 
-415.01
-
-2. Kapitel:20 Jugend+Sport
-1. Abschnitt: Allgemeines
-Art. 10
-
-Grundsatz
-
-Die Förderung im Rahmen von Jugend+Sport (J+S) umfasst die Ausbildung von
-Jugendlichen in bestimmten Sportarten in J+S-Kursen und J+S-Lagern sowie die
-Kaderbildung.
 Art. 11
+
+415.01
 
 Sportarten
 
@@ -300,18 +304,6 @@ Anleitung in einer beständigen Gruppe Sport üben und anwenden.
 Organisationen angeboten, die mit Jugendlichen regelmässig, zielgerichtet und unter
 Anleitung in einer beständigen Gruppe Sport üben und anwenden. Die Regelmässigkeit der Aktivitäten ist abhängig von den äusseren Bedingungen, namentlich
 von Wind, Wasser oder Schnee.
-
-20
-
-Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4003).
-
-5
-
-415.01
-
-Turnen und Sport
-
 4 J+S-Angebote der NG 3 werden von Jugendverbänden angeboten. Die Arbeit mit
 
 den Jugendlichen besteht aus der Pflege der sozialen Aspekte und dem Erleben von
@@ -323,6 +315,13 @@ Sportverbänden angeboten. Die Arbeit mit den Jugendlichen besteht aus dem Erleb
 Lagerlebens.
 
 6 J+S-Angebote der NG 5 werden von Schulen angeboten. Ausserhalb des Pflichtpensums der Schüler und Schülerinnen können J+S-Kurse und J+S-Lager durchgeführt werden. J+S-Lager können auch während der Schulzeit durchgeführt werden. Die Bundesbeiträge werden jedoch reduziert.
+
+5
+
+415.01
+
+Turnen und Sport
+
 7 J+S-Angebote der NG 6 werden von Sportverbänden angeboten, deren Sportart
 
 nicht vollumfänglich dem J+S-Sportverständnis entspricht. Sie erhalten nur Beiträge
@@ -363,13 +362,7 @@ Kurse oder Lager an.
 -vereine, Jugendverbände und -vereine sowie Schulen. J+S-Kurse können auch von
 kommerziellen Anbietern, J+S-Lager auch von Bund, Kantonen und Gemeinden
 angeboten werden.
-6
-
-Sportförderungsverordnung
-
 Art. 17
-
-415.01
 
 Organisator der Kaderbildung
 
@@ -383,6 +376,13 @@ Teilnehmer und Teilnehmerinnen der Jugendausbildung
 rige sowie in der Schweiz wohnhafte ausländische Staatsangehörige vom 1. Januar
 des Jahres, in dem sie 10 Jahre alt werden, bis zum 31. Dezember des Jahres, in dem
 sie 20 Jahre alt werden, teilnehmen.
+
+6
+
+Sportförderungsverordnung
+
+415.01
+
 2 Jugendliche, die zu Beginn eines J+S-Kurses bzw. J+S-Lagers im 10. Lebensjahr
 
 stehen, können teilnehmen, wenn sie im selben J+S-Kurs bzw. J+S-Lager 10-jährig
@@ -434,12 +434,6 @@ Amtsstelle für J+S bzw. dem BASPO gemeldet.
 3 Das Departement legt die Aufgaben der J+S-Coachs fest und regelt die Zulassung
 
 sowie die Aus- und Weiterbildung.
-7
-
-415.01
-
-Turnen und Sport
-
 Art. 20b
 
 J+S-Ausbilder und -Ausbilderinnen und J+S-Experten
@@ -451,6 +445,13 @@ als J+S-Ausbilder oder -Ausbilderin oder als J+S-Experte oder -Expertin anerkann
 2 J+S-Ausbilder und -Ausbilderinnen und J+S-Experten und -Expertinnen bilden
 
 J+S-Leiter und -Leiterinnen und J+S-Coachs aus.
+
+7
+
+415.01
+
+Turnen und Sport
+
 3 Das Departement legt die Aufgaben der J+S-Ausbilder und -Ausbilderinnen und
 
 der J+S-Experten und -Expertinnen fest und regelt die Zulassung sowie die Aus- und
@@ -493,15 +494,21 @@ J+S aktiv durch eine angemessene Promotion.
 der Kaderbildung, soweit diese nicht vom Bund mitfinanziert werden, gemäss den
 Ansätzen in Anhang 3 dieser Verordnung.
 
+4. Abschnitt: Leistungen des Bundes
+Art. 2321
+
+21
+
 8
+
+Aufgehoben durch Ziff. I der V vom 10. Nov. 2004, mit Wirkung seit 1. Jan. 2005
+(AS 2004 4593).
 
 Sportförderungsverordnung
 
-415.01
-
-4. Abschnitt: Leistungen des Bundes
-Art. 2321
 Art. 23a
+
+415.01
 
 Beiträge an die Jugendausbildung
 
@@ -557,12 +564,18 @@ einem zusätzlichen Beitrag, der von der Kursdauer und der Anzahl der Teilnehmer
 
 3 Die Ansätze sind in Anhang 1 festgelegt.
 
-21
+Art. 23c
+
+Beiträge für J+S-Lager der NG 3 und 4
+
+1 Die Beiträge für J+S-Lager der Nutzergruppen 3 und 4 berechnen sich nach der
+
+Anzahl der Teilnehmer und Teilnehmerinnen und nach der Anzahl der Lagertage.
+2 Die Ansätze sind in Anhang 1 festgelegt.
+
 22
 23
 
-Aufgehoben durch Ziff. I der V vom 10. Nov. 2004, mit Wirkung seit 1. Jan. 2005
-(AS 2004 4593).
 Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4593).
 Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
@@ -573,15 +586,6 @@ Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
 415.01
 
 Turnen und Sport
-
-Art. 23c
-
-Beiträge für J+S-Lager der NG 3 und 4
-
-1 Die Beiträge für J+S-Lager der Nutzergruppen 3 und 4 berechnen sich nach der
-
-Anzahl der Teilnehmer und Teilnehmerinnen und nach der Anzahl der Lagertage.
-2 Die Ansätze sind in Anhang 1 festgelegt.
 
 Art. 23d
 
@@ -645,13 +649,7 @@ Gesamtsumme.
 
 Amtsstelle für J+S oder des BASPO, die im Rahmen ihrer dienstlichen Tätigkeit
 eine Coachfunktion übernehmen.
-10
-
-Sportförderungsverordnung
-
 Art. 23h
-
-415.01
 
 Kaderbildung
 
@@ -659,9 +657,18 @@ Kaderbildung
 
 entrichtet den Organisatoren, welche die übrige Kaderbildung durchführen, eine
 Entschädigung.
+
+10
+
+Sportförderungsverordnung
+
+415.01
+
 1bis Die Abrechnungsunterlagen müssen spätestens einen Monat nach Abschluss der
 Kaderbildung beim BASPO eingereicht werden.24
-1ter Wird die Frist nicht eingehalten, so kann die Entschädigung verweigert werden.25
+1ter Wird die Frist nicht eingehalten, so kann die Entschädigung verweigert wer-
+
+den.25
 2 Die Ansätze für die Entschädigungen sind in Anhang 3 festgelegt.
 3 Die von Jugendverbänden organisierte Kaderbildung wird nach Ansätzen, die im
 
@@ -700,6 +707,12 @@ Transportvergünstigungen
 Das Departement legt mit Zustimmung des Eidgenössischen Departements für
 Umwelt, Verkehr, Energie und Kommunikation fest, für wen der Bund Fahrkosten
 übernimmt.
+Art. 23m
+
+Leihmaterial, Truppenunterkünfte
+
+Das Departement regelt die Abgabe von Leihmaterial, das für J+S bestimmt ist,
+sowie die Überlassung von Truppenunterkünften.
 
 24
 25
@@ -717,12 +730,6 @@ SR 446.1
 
 Turnen und Sport
 
-Art. 23m
-
-Leihmaterial, Truppenunterkünfte
-
-Das Departement regelt die Abgabe von Leihmaterial, das für J+S bestimmt ist,
-sowie die Überlassung von Truppenunterkünften.
 Art. 23n
 
 Drucksachen und Auszeichnungen
@@ -774,6 +781,10 @@ Dachverband und für gezielte Massnahmen zugunsten des Sportes aus.
 berechnet nach der Mitgliederzahl, der Zahl der Vereine oder Klubs, den Eigenleistungen für Kurse und der Stellung des Verbandes im Wettkampfsport. Die Verbände
 haben den Beitrag für die Ausbildung der Leiter und Leiterinnen und der Wettkämpfer und Wettkämpferinnen sowie für die dabei anfallenden Kosten der Planung und
 Organisation zu verwenden.28
+3 Der Beitrag an andere Bestrebungen und Organisationen des Jugend- und des
+
+Erwachsenensportes wird pauschal festgelegt. Er ist insbesondere für die Leiterausbildung sowie für die dabei anfallenden Kosten der Planung und Organisation zu
+verwenden.
 27
 28
 
@@ -788,10 +799,6 @@ Sportförderungsverordnung
 
 415.01
 
-3 Der Beitrag an andere Bestrebungen und Organisationen des Jugend- und des
-
-Erwachsenensportes wird pauschal festgelegt. Er ist insbesondere für die Leiterausbildung sowie für die dabei anfallenden Kosten der Planung und Organisation zu
-verwenden.
 4 ...29
 5 Das Departement regelt die Einzelheiten für die Verteilung und die Verwendung
 
@@ -833,6 +840,7 @@ Statistik
 
 Das Departement kann sportstatistische Erhebungen und Untersuchungen anordnen.
 Diese werden vom Bundesamt für Statistik durchgeführt.
+
 29
 30
 31
@@ -910,6 +918,12 @@ b.
 
 Turn- und Sportanlagen;
 
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004 (AS 2004 4593).
+Fassung gemäss Ziff. I der V vom 13. Nov. 1996, in Kraft seit 1. Jan. 1997
+(AS 1996 3018).
+
+Sportförderungsverordnung
+
 c.
 
 die Fortbildung der Lehrkräfte;
@@ -917,12 +931,6 @@ die Fortbildung der Lehrkräfte;
 d.
 
 sportwissenschaftliche Forschungsvorhaben.
-
-Fassung gemäss Ziff. I der V vom 10. Nov. 2004 (AS 2004 4593).
-Fassung gemäss Ziff. I der V vom 13. Nov. 1996, in Kraft seit 1. Jan. 1997
-(AS 1996 3018).
-
-Sportförderungsverordnung
 
 415.01
 
@@ -983,13 +991,10 @@ bei der Prüfung der körperlichen Leistungsfähigkeit bei der Rekrutierung mit.
 
 34
 35
-36
 
 Fassung gemäss Ziff. I der V vom 13. Nov. 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 3018).
 Eingefügt durch Ziff. I der V vom 10. Nov. 2004 (AS 2004 4593).
-Fassung gemäss Anhang 2 Ziff. 2 der V vom 10. April 2002 über die Rekrutierung
-(SR 511.11).
 
 15
 
@@ -1003,7 +1008,6 @@ regeln die Zusammenarbeit in einem Vertrag.37
 
 Arbeits- und Projektgruppen mitarbeiten.38
 4 Es bearbeitet zuhanden des Bundesamtes für Berufsbildung und Technologie39 und
-
 des Bundesamtes für Landwirtschaft Fachfragen des Turn- und Sportunterrichts an
 Berufsschulen.
 5 Es beschafft das Turn- und Sportmaterial des Bundes.
@@ -1048,10 +1052,8 @@ für J + S.
 
 für höhere Leiterausbildung sowie für National- und Nachwuchsmannschaften zur
 Verfügung.
-4 Das BASPO bearbeitet allgemeine Entwicklungsfragen im Bereich von Turnen
 
-und Sport. Es kann Lehrmittel herausgeben, in besonderen Fällen Trainer und Trai-
-
+36
 37
 38
 39
@@ -1060,9 +1062,12 @@ und Sport. Es kann Lehrmittel herausgeben, in besonderen Fällen Trainer und Tra
 
 16
 
+Fassung gemäss Anhang 2 Ziff. 2 der V vom 10. April 2002 über die Rekrutierung
+(SR 511.11).
 Eingefügt durch Ziff. I der V vom 13. Mai 1998 (AS 1998 1472).
 Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2966).
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4003).
 Fassung gemäss Ziff. I der V vom 13. Mai 1998 (AS 1998 1472).
@@ -1071,7 +1076,9 @@ Sportförderungsverordnung
 
 415.01
 
-nerinnen für den Spitzensport zur Verfügung stellen und mit regionalen Sportzentren
+4 Das BASPO bearbeitet allgemeine Entwicklungsfragen im Bereich von Turnen
+
+und Sport. Es kann Lehrmittel herausgeben, in besonderen Fällen Trainer und Trainerinnen für den Spitzensport zur Verfügung stellen und mit regionalen Sportzentren
 fachlich zusammenarbeiten.42
 Art. 3743
 
@@ -1131,14 +1138,6 @@ Das BASPO kann ein Fachbrevet für eine bestimmte Sportart an eine Person vergeb
 43
 44
 
-a.
-
-über ein Diplom eines privaten Sportverbandes verfügt, das sie zu einer Ausbildungstätigkeit in dieser Sportart ermächtigt; und
-
-b.
-
-mindestens 60 Kreditpunkte im Bachelorstudiengang erworben hat.
-
 Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4003).
 Fassung gemäss Ziff. I der V vom 12. Jan. 2005 (AS 2005 257).
@@ -1149,6 +1148,14 @@ Eingefügt durch Ziff. I der V vom 12. Jan. 2005 (AS 2005 257).
 415.01
 
 Turnen und Sport
+
+a.
+
+über ein Diplom eines privaten Sportverbandes verfügt, das sie zu einer Ausbildungstätigkeit in dieser Sportart ermächtigt; und
+
+b.
+
+mindestens 60 Kreditpunkte im Bachelorstudiengang erworben hat.
 
 Art. 38
 
@@ -1216,7 +1223,7 @@ Art. 4247
 415.01
 
 Aufgaben der ESK als Aufsichtsorgan der Abteilung ESSM und
-der Fachhochschule Sport 48
+der Fachhochschule Sport48
 
 1 Die ESK übt die Aufsicht über die Abteilung ESSM, insbesondere über den Fach-
 
@@ -1324,17 +1331,14 @@ für besondere Aufgaben Delegierte und Projektgruppen bestimmen.
 ralsekretärin. Das Generalsekretariat ist administrativ dem BASPO unterstellt.59
 
 9. Kapitel: Rechtspflege
-Art. 49
-1 Erstinstanzliche Verfügungen des BASPO können innert 30 Tagen seit der Eröff-
-
-nung beim Departement durch Beschwerde angefochten werden.
-2 Für Beschwerden gegen erstinstanzliche Verfügungen oder Beschwerdeentscheide
-
-des Departements sowie gegen letztinstanzliche kantonale Entscheide gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
+Art. 4960
+Das Beschwerdeverfahren gegen erstinstanzliche Verfügungen des BASPO richtet
+sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
 57
 58
 59
+60
 
 20
 
@@ -1343,6 +1347,8 @@ Fassung gemäss Ziff. I der V vom 13. Nov. 1996, in Kraft seit 1. Jan. 1997
 Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2966).
 Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4003).
+Fassung gemäss Ziff. II 28 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
 
 Sportförderungsverordnung
 
@@ -1356,22 +1362,22 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 1.
 
-die Verordnung vom 26. Juni 197260 zum Bundesgesetz über die Förderung
+die Verordnung vom 26. Juni 197261 zum Bundesgesetz über die Förderung
 von Turnen und Sport;
 
 2.
 
-die Verordnung des EMD vom 21. Dezember 197261 über Turnen und Sport
+die Verordnung des EMD vom 21. Dezember 197262 über Turnen und Sport
 in der Schule;
 
 3.
 
-die Verordnung vom 20. Dezember 197262 über Beiträge an Anlagen für
+die Verordnung vom 20. Dezember 197263 über Beiträge an Anlagen für
 sportliche Ausbildung;
 
 4.
 
-die Verordnung des EMD vom 27. Februar 197363 über Gesuche für Beiträge an Anlagen für sportliche Ausbildung.
+die Verordnung des EMD vom 27. Februar 197364 über Gesuche für Beiträge an Anlagen für sportliche Ausbildung.
 
 Art. 51
 
@@ -1379,10 +1385,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1988 in Kraft.
 
-60
 61
 62
 63
+64
 
 [AS 1972 1009, 1976 1403 Art. 18, 1977 2273 I 51, 1983 1055 Art. 3 Bst. a, 10]
 [AS 1973 323, 1978 38, 1983 1055 Art. 15 Abs. 2 Bst. a]
@@ -1512,7 +1518,7 @@ JK/SK
 
 JK/SK
 
-Anhang 164
+Anhang 165
 (Art. 23b–23e)
 
 Eingefügt durch V vom 6. Nov. 2002 (AS 2002 4003). Fassung gemäss Ziff. II der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4593).
@@ -1521,7 +1527,7 @@ maximal
 
 Lagertag
 
-64
+65
 
 Kategorie
 maximal
@@ -1996,13 +2002,13 @@ JK
 
 Turnen und Sport
 
-Anhang 265
+Anhang 266
 (Art. 23f)
 
 Entschädigung für patentierte Bergführer und Bergführerinnen
 mit J+S-Anerkennung
 
-65
+66
 
 26
 
@@ -2023,7 +2029,7 @@ Eingefügt durch V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4003).
 
 Sportförderungsverordnung
 
-Anhang 366
+Anhang 367
 (Art. 23h)
 
 Entschädigung für die Kaderbildung
@@ -2075,7 +2081,7 @@ Der Bund leistet folgende Entschädigungen an die Organisatoren:
 – 40 Franken pro Tag für jeden Teilnehmer und jede Teilnehmerin von
 Weiterbildungsmodulen für J+S-Leiter und -Leiterinnen und J+SCoachs;
 
-66
+67
 
 Eingefügt durch V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4003).
 
@@ -2096,12 +2102,12 @@ der Teilnehmer und Teilnehmerinnen, die Kursleitung und das Kurspersonal.
 
 Sportförderungsverordnung
 
-Anhang 467
+Anhang 468
 (Art. 23i)
 
 Entschädigung der beratenden Kommissionen
 
-67
+68
 
 1.
 
@@ -2128,7 +2134,7 @@ Eingefügt durch V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4003).
 
 Turnen und Sport
 
-Anhang 568
+Anhang 569
 (Art. 23j)
 
 Pauschalentschädigung an die Verbände
@@ -2143,7 +2149,7 @@ b.
 c.
 2.
 
-68
+69
 
 30
 
