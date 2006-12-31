@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.4"
 title: "Dekret über die Errichtung einer Sanitätsnotruf-Zentrale 144"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/20698/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/20700/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4740"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Dekret
 vom 12. Februar 1998
 
 über die Errichtung einer Sanitätsnotruf-Zentrale 144 1)
-1) Verlängert bis zum 31.12.2006 gemäss Verordnung vom 3.5.2004.
+1) Verlängert bis zum 31.12.2008 gemäss Verordnung vom 12.12.2006.
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Sanitätsgesetz vom 6. Mai 1943;
@@ -63,8 +63,11 @@ nach Abzug der Beteiligung Dritter, zu Lasten des Staates.
 Art. 7
 Kommissionen
 Für die Zentrale wird eine Aufsichtskommission für Finanz- und
-Verwaltungsangelegenheiten (Aufsichtskommission) und eine Kommission
-für medizinisch-technische Angelegenheiten geschaffen.
+Verwaltungsangelegenheiten
+(Aufsichtskommission)
+und
+eine
+Kommission für medizinisch-technische Angelegenheiten geschaffen.
 Art. 8
 a) Aufsichtskommission
 Die Aufsichtskommission setzt sich aus mindestens fünf Mitgliedern
@@ -88,7 +91,6 @@ b) Kommission für medizinisch-technische Angelegenheiten
 Die Kommission für medizinisch-technische Angelegenheiten besteht aus
 fünf Mitgliedern; diese werden vom Staatsrat nach Anhören der durch die
 präklinische Notfallmedizin betroffenen Kreise ernannt.
-
 2
 
 Sanitätsnotruf-Zentrale 144 – D
@@ -120,10 +122,11 @@ Art. 13
 
 Schlussbestimmungen
 
-1 Dieses Dekret gilt bis zum 31. Dezember 2003. 1)
-2 Der Staatsrat wird mit dem Vollzug des Dekrets beauftragt. Er ist befugt,
+1 Dieses Dekret gilt bis zum 31. Dezember 2003.
+2 Der
 
-die Geltungsdauer um fünf Jahre zu verlängern.
+Staatsrat wird mit dem Vollzug des Dekrets beauftragt 1). Er ist
+befugt, die Geltungsdauer um fünf Jahre zu verlängern.
 1) Datum des Inkrafttretens: 3. Juni 1998 (StRB 3.6.1998).
 
 3
