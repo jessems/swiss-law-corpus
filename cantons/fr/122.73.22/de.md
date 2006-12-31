@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.73.22"
 title: "Beschluss über die Bestandteile des massgebenden AHV-Lohnes für die Berechnung des koordinierten Lohnes der Pensionskasse des Staatspersonals"
 lang: "de"
-version: "2004-10-01"
-source: "https://www.lexfind.ch/tolv/24168/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/24172/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5436"
 format: "pdf"
 ---
@@ -40,15 +40,14 @@ f) Vertretungsentschädigungen;
 g) Abgeltung des Ferienanspruchs für nicht bezogene Ferien bei
 Auflösung des Dienstverhältnisses;
 h) sonstige gelegentlich ausgerichtete Entschädigungen;
-
-1
-
-122.73.22
 i) der Teil der Honorare, der den Ärztinnen und Ärzten der Spitäler und
 kantonalen Dienste abgetreten wird, oder die entsprechende
 Entschädigung;
-j) die den Mitgliedern der Kantonspolizei ausgerichtete Entschädigung
-für die Beteiligung an den Krankenversicherungskosten.
+1
+
+122.73.22
+j) die den Mitgliedern der Kantonspolizei ausgerichtete Entschädigung für
+die Beteiligung an den Krankenversicherungskosten.
 2 Die kantonale Familienzulage, die Arbeitgeberzulage für Kinder, die
 Zulage für unterhaltspflichtige Mitarbeiter sowie die Honorare werden
 grundsätzlich nicht in den massgebenden AHV-Lohn einbezogen und
@@ -63,7 +62,7 @@ d) die Treueprämie;
 e) Naturalleistungen;
 f) bezahlte Ferien bei Stundenlohn;
 g) die ständige, pauschale Inkonvenienzentschädigung des Personals der
-Kantonspolizei und des Zentralgefängnisses sowie die pauschale
+Kantonspolizei und der Gefängnisse sowie die pauschale
 Inkonvenienzentschädigung der Wildhüter-Fischereiaufseher;
 h) der ausserordentliche Gehaltszuschuss;
 i) sonstige ständige Lohnbestandteile, die durch Entscheid des Staatsrates
@@ -75,11 +74,8 @@ Altersguthaben massgebend.
 Art. 4
 1 Dieser Beschluss tritt am 1. Januar 1994 in Kraft.
 2
+
 Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
 
 2
-
-122.73.22
-
-3
