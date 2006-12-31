@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.11"
 title: "Gesetz über Niederlassung und Aufenthalt der Schweizer"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/129573/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/129584/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23060"
 format: "pdf"
 ---
@@ -57,14 +57,15 @@ Aufenthalt
 (Art. 3) zu erfüllen, meldet sich zum Aufenthalt an.
 2 Aufenthalter haben einen Heimatausweis zu hinterlegen und erhalten einen Aufenthaltsausweis.
 
-Art. 5
-Familienniederlassung und -aufenthalt
-1 Ehegatten erhalten eigene Niederlassungs- oder Aufenthaltsausweise. Sie können einen gemeinsamen
+Art. 5 [Fassung vom 8. 9. 2005]
+Niederlassung und Aufenthalt unmündiger Kinder
+1 Unmündige Kinder, die im gemeinsamen Haushalt ihrer miteinander verheirateten Eltern leben, werden
 
-Ausweis verlangen.
-2 Ausweise, die den Inhabern der elterlichen Gewalt ausgestellt sind, gelten auch für die mit ihnen in
+mit ihren vollständigen Personalien im Ausweis des Vaters oder der Mutter aufgeführt, sofern ihnen kein
+eigener Ausweis abgegeben wird.
+2 Unmündige Kinder, deren Eltern nicht miteinander verheiratet sind oder die nicht im gemeinsamen
 
-gemeinsamem Haushalte lebenden unmündigen Kinder.
+Haushalt ihrer Eltern leben, erhalten einen eigenen Ausweis.
 Art. 6
 Ausstellung der Ausweise
 1 Die Niederlassungs- und Aufenthaltsausweise werden von der Einwohnerkontrolle ausgestellt.
@@ -135,8 +136,8 @@ Art. 14
 Ersatzvornahme
 1 Wird die benötigte Ausweisschrift trotz Mahnung nicht hinterlegt, kann sie vom Gemeinderat oder von
 
-der nach Gemeindereglement zuständigen Amtsstelle durch Ersatzvornahme (Art. 66 Gemeindegesetz
-[BSG 170.1]) beschafft werden.
+der nach Gemeindereglement zuständigen Amtsstelle durch Ersatzvornahme beschafft werden. [Fassung
+vom 8. 9. 2005]
 2 Säumige tragen die Kosten des Verfahrens.
 
 Art. 15
@@ -176,3 +177,5 @@ GS 1986/30, in Kraft am 1. 7. 1986
 GS 1992/332, in Kraft am 15. 12. 1992
 8. 6.1997 G
 Polizeigesetz, BAG 97–135 (Art. 65), in Kraft am 1. 1. 1998
+8.9.2005 G
+BAG 06–39, in Kraft am 1. 1. 2007
