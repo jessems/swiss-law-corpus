@@ -1,64 +1,113 @@
 ---
 jurisdiction: "GR"
 number: "170.380"
-title: "Gehälter der Mitglieder der Regierung"
+title: "Gesetz über die Gehälter und die berufliche Vorsorge der Mitglieder der Regierung"
 lang: "de"
-version: "1994-09-29"
-source: "https://www.lexfind.ch/tolv/50005/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/263052/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9451"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-170.380 Gehälter der Mitglieder der Regierung 1
-Grossratsbeschluss vom 24. Mai 1965 2
-3 Das Jahresgrundgehalt der Regierungsräte beträgt 118 Prozent des Maximums der höchsten Gehaltsklasse
+Gesetz über die Gehälter und die berufliche Vorsorge der Mitglieder der Regierung (GGVR)
 
-1.
+Vom 19. Oktober 2006 (Stand 1. Januar 2007)
 
-einschliesslich dreizehnter Monatslohn gemäss Personalverordnung.
-2.
+Der Grosse Rat des Kantons Graubünden[^1],
 
-Dazu kommen die Teuerungs- und Sozialzulagen, wie sie dem kantonalen Personal ausgerichtet werden.
+gestützt auf Art. 31 der Kantonsverfassung[^2],
 
-3. )
+nach Einsicht in die Botschaft der Regierung vom 4. Juli 2006[^3],
 
-4 Die Präsidialzulage beträgt einen halben Monatslohn.
+beschliesst:
 
-4.
+###### Art. 1 Jahresgehalt
 
-5 Einkünfte der Regierungsräte aus Vertretungen des Staates in Organen von juristischen Personen oder
+<sup>1</sup> Das Jahresgehalt der Mitglieder der Regierung beträgt 118 Prozent des jeweiligen Maximums der höchsten Gehaltsklasse einschliesslich des dreizehnten Monatslohns gemäss kantonalem Personalgesetz[^4].
 
-von öffentlichen Organisationen fallen in die Staatskasse. Davon ausgenommen sind die Taggelder und die
-Spesenvergütungen.
-Dieser Beschluss ersetzt den Grossratsbeschluss vom 23. November 1962 6 und tritt rückwirkend auf den 1.
-Januar 1965 in Kraft.
+<sup>2</sup> Das Jahresgehalt wird in zwölf gleich grossen Monatsraten ausbezahlt.
 
-5.
+###### Art. 2 Präsidialzulage
 
-Endnoten
-1
+<sup>1</sup> Die Präsidialzulage beträgt 1/24 des Jahresgehalts und wird monatlich ausgerichtet.
 
-Dieser Beschluss regelte auch die Gehälter des Kantonsgerichtspräsidenten und des Verwaltungsgerichtspräsidenten;
-für diese siehe nunmehr GrV über die Besoldung und den Versicherungsschutz für die Präsidenten und Richter des
-Kantonsgerichts und des Verwaltungsgerichts, BR 173.140
+###### Art. 3 Sozialzulagen, Leistungen im Todesfall
 
-2
+<sup>1</sup> Die Besondere Sozialzulage, die Kinderzulagen und die Leistungen im Todesfall richten sich nach den Bestimmungen der kantonalen Personalgesetzgebung.
 
-Keine Botschaft; Bericht der grossrätlichen Vorberatungskommission vom 18. Mai 1965 siehe GRP 1965, 94;
-Beschlussfassung des Grossen Rates siehe GRP 1965, 100
+###### Art. 4 Gehalt bei Verhinderung an der Arbeitsleistung
 
-3
+<sup>1</sup> Das Gehalt bei Verhinderung an der Arbeitsleistung, insbesondere während Krankheit, Berufs- und Nichtberufsunfalls sowie während der Schwangerschaft und nach der Niederkunft richtet sich nach den Bestimmungen der kantonalen Personalgesetzgebung.
 
-Fassung gemäss Art. 85 Ziff. 2 Personalverordnung; BR 170.400
+###### Art. 5 Auslagenersatz
 
-4
+<sup>1</sup> Auslagen, die in Ausübung der regierungsrätlichen Tätigkeit anfallen, werden nach den Bestimmungen der kantonalen Personalgesetzgebung vergütet.
 
-Fassung gemäss Art. 85 Ziff. 2 Personalverordnung; BR 170.400
+###### Art. 6 Nebeneinkünfte
 
-5
+<sup>1</sup> Nebeneinkünfte aus Vertretungen im Sinne von Artikel 41 KV[^5] fallen in die Staatskasse. Davon ausgenommen sind die Taggelder und die Spesenvergütungen.
 
-Änderung von Ziff. 4 gemäss GRB vom 27. Mai 1986; GRP 1986/87, 49
+###### Art. 7 Berufliche Vorsorge
 
-6
+<sup>1</sup> Die Mitglieder der Regierung werden für die berufliche Vorsorge bei der Pensionskasse Graubünden (PKGR) versichert. Die Beiträge und Leistungen richten sich nach dem Gesetz über die Pensionskasse Graubünden (PKG)[^6].
 
-AGS 1963, 212
+###### Art. 8 Ruhegehalt 1. Leistungen
+
+<sup>1</sup> Nach dem Ausscheiden aus der Regierung besteht zusätzlich Anspruch auf ein lebenslängliches Ruhegehalt. Das Ruhegehalt beträgt für jedes Amtsjahr dreieinhalb Prozent des zuletzt bezogenen Gehalts, wobei jedes angefangene Amtsjahr als volles Jahr gilt.
+
+<sup>2</sup> Solange ein ehemaliges Mitglied der Regierung ein Erwerbseinkommen erzielt, das zusammen mit dem Ruhegehalt das Jahresgehalt eines amtierenden Mitglieds übersteigt, ist das Ruhegehalt um den Mehrbetrag zu kürzen. Leistungen aus der beruflichen Vorsorge gelten zum Rentenwert als Erwerbseinkommen.
+
+<sup>3</sup> Wird ein Regierungsmitglied während der Amtszeit vollinvalid, entspricht die Invalidenleistung dem anwartschaftlichen Ruhegehalt.
+
+<sup>4</sup> Die Ehegattenrente beträgt 60 Prozent des laufenden oder anwartschaftlichen Ruhegehalts.
+
+###### Art. 9 2. Anrechnung anderer Versicherungsleistungen
+
+<sup>1</sup> Besteht im Invaliditätsfall gleichzeitig ein Anspruch auf Leistungen der PKGR und auf andere anrechenbare Leistungen im Sinne von Artikel 18 PKG[^7], wird das Ruhegehalt so gekürzt, dass alle Zahlungen zusammen höchstens 60 Prozent des zuletzt bezogenen Gehalts erreichen. Im Todesfall eines amtierenden Regierungsmitglieds beträgt diese Begrenzung für die Hinterlassenen 50 Prozent.
+
+###### Art. 10 3. Finanzierung
+
+<sup>1</sup> Die Ruhegehälter und die mitversicherten Leistungen werden im Umlageverfahren vom Kanton finanziert.
+
+###### Art. 11 4. Übrige Bestimmungen
+
+<sup>1</sup> Im Übrigen gelten sinngemäss die Bestimmungen des PKG[^8].
+
+<sup>2</sup> Die Auszahlung der Leistungen besorgt die PKGR.
+
+###### Art. 12 5. Übergangsbestimmungen
+
+<sup>1</sup> Die nach altem Recht entstandenen Leistungen bleiben unverändert.
+
+<sup>2</sup> Die gesamten aufgezinsten Einlagen der Sparversicherung jedes amtierenden Regierungsmitglieds werden zu dessen Gunsten als Freizügigkeitsleistung der PKGR übertragen.
+
+<sup>3</sup> Amtierenden Regierungsmitgliedern wird für die bis zum Zeitpunkt des In-Kraft-Tretens dieses Gesetzes erfüllten Amtsjahre ein Ruhegehalt von vier Prozent des zuletzt bezogenen Gehalts angerechnet.
+
+###### Art. 13 Referendum und In-Kraft-Treten
+
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum[^9].
+
+<sup>2</sup> Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens[^10].
+
+Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 19.10.2006 | 01.01.2007 | Erlass | Erstfassung | - |
+
+Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.10.2006 | 01.01.2007 | Erstfassung | - |
+
+[^1]: GRP 2006/2007, 543
+[^2]: BR 110.100
+[^3]: Seite 1079
+[^4]: BR 170.400
+[^5]: BR 110.100
+[^6]: BR 170.450
+[^7]: BR 170.450
+[^8]: BR 170.450
+[^9]: Die Referendumsfrist ist am 24. Januar 2007 unbenutzt abgelaufen.
+[^10]: Mit RB vom 30. Januar 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt.
