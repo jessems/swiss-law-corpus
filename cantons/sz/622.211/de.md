@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "622.211"
 title: "Reglement über die Berufsmaturität im Kanton Schwyz"
 lang: "de"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/84393/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/84394/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17082"
 format: "pdf"
 ---
@@ -27,18 +27,21 @@ I. Allgemeine Bestimmungen
 
 §1
 
+4
+
 Geltungsbereich
 
-Das Reglement gilt für die kantonalen Berufsschulen sowie jene Schulen im
-Kanton Schwyz, deren berufskundlicher Unterricht Berufsverbänden übertragen
-ist.
+Das Reglement gilt für die Berufsfachschulen im Kanton Schwyz.
 §2
+
+5
 
 Grundsätze
 
 1
 
-Die Ausbildungen an den Berufsmaturitätsabteilungen der Berufsschulen bereiten auf die Berufsmaturität vor.
+Die Ausbildungen an den Berufsmaturitätsabteilungen der Berufsfachschulen
+bereiten auf die Berufsmaturität vor.
 2
 Inhalt, Struktur und Umfang des Unterrichts, die Zulassung, die Leistungsbeurteilung, die Promotion sowie die Berufsmaturitätsprüfung richten sich nach der
 Verordnung des Bundesrates über die Berufsmaturität vom 30. November 1998
@@ -48,6 +51,8 @@ II. Zuständigkeiten
 
 §3
 
+6
+
 Regierungsrat
 
 1
@@ -56,28 +61,27 @@ Der Regierungsrat übt die Aufsicht über die Berufsmaturität aus.
 Er bestimmt
 a) die Richtungen, die angeboten werden;
 b) die Richtung und die Form der Ausbildung (lehr- oder berufsbegleitend, in
-Vollzeit nach der Grundausbildung) an den einzelnen Berufsschulen;
+Vollzeit nach der Grundbildung) an den einzelnen Berufsfachschulen;
 c) die Anzahl der Berufsmaturitätsklassen.
 2
 
 §4
 
-Berufsbildungsrat
+7
 
-Der Berufsbildungsrat beantragt dem Regierungsrat die Schulstandorte, die
-Richtungen und Form der Ausbildungen.
-
-SRSZ 1.2.2007
-
-1
-
-622.211
 §5
+
+8
 
 Erziehungsdepartement
 
 Das Erziehungsdepartement:
 a) stellt die Verbindungen zu den eidgenössischen und regionalen Berufsmaturitätsgremien sicher;
+SRSZ 1.2.2007
+
+1
+
+622.211
 b) stellt den Antrag um eidgenössische Anerkennung der Berufsschulen an das
 Bundesamt für Berufsbildung und Technologie;
 c) gewährleistet die notwendige fachliche Koordination zwischen den Berufsmaturitätsschulen des Kantons;
@@ -88,14 +92,13 @@ g) erlässt Wegleitungen für Examinierende, Expertinnen und Experten zu den
 Abschlussprüfungen;
 h) stellt die Berufsmaturitätszeugnisse aus;
 i) ist für die Organisation und Durchführung von Ersatzprüfungen besorgt;
-j) setzt die Prüfungsgebühren fest;
+j) ….;
 k) entscheidet in allen Fragen, welche nicht einer anderen Instanz zugewiesen
 sind.
-
 III. Zulassung und Aufnahme
 §6
 
-4
+9
 
 Zulassung
 
@@ -107,36 +110,38 @@ b) eine schriftliche Aufnahmeprüfung besteht.
 2
 Zur Berufsmaturitätsausbildung für gelernte Berufsleute wird zugelassen, wer
 a) ein eidgenössisches Fähigkeitszeugnis einer mindestens dreijährigen Grundbildung vorweist;
-b) eine schriftliche Aufnahmeprüfung besteht.
+b) eine schriftliche Aufnahmeprüfung besteht, vorbehältlich § 7b.
 3
 Die Schulleitung beurteilt (im Sinne der Weisungen der eidgenössischen Berufsmaturitätsverordnung und des Erziehungsdepartements) Gesuche über die
 teilweise oder vollständige Dispensation von der Aufnahmeprüfung.
 §7
 1
 
-5
+10
 
 Aufnahmeprüfung
 
 Die Aufnahmeprüfung umfasst je nach der gewählten Richtung folgende Prüfungsfächer:
 a) kaufmännische Richtung: Deutsch, Mathematik, Französisch und Englisch;
-b) technische Richtung: Deutsch, Algebra (inklusive Arithmetik), Geometrie
-und Französisch oder Englisch, wobei die Fremdsprache von der Prüfungskandidatin bzw. vom Prüfungskandidaten gewählt werden kann.
+b) technische Richtung: Deutsch, Algebra (inklusive Arithmetik), Geometrie,
+Französisch und Englisch;
+c) gesundheitlich-soziale Richtung: Deutsch, Mathematik, Französisch und
+Englisch.
 2
 Der Prüfungsstoff für die Aufnahmeprüfung hat dem Lehrplan der Orientierungsschulen (Sekundarstufe I) des Kantons Schwyz zu entsprechen.
+3
+Die einzelnen Prüfungsfächer werden bei der Berechnung des Notendurchschnitts wie folgt berechnet:
+a) kaufmännische und gesundheitlich-soziale Richtung: der Notendurchschnitt
+in Französisch und Englisch zählt als eine Fremdsprachennote, die zusammen mit den Noten in Deutsch und Mathematik je einfach gezählt wird (Gewichtung zu einem Drittel);
 2
 
 622.211
-3
-
-Die einzelnen Prüfungsfächer werden bei der Berechnung des Notendurchschnittes wie folgt gewichtet:
-a) kaufmännische Richtung: der Notendurchschnitt in Französisch und Englisch zählt als eine Fremdsprachennote, die zusammen mit den Noten in
-Deutsch und Mathematik je einfach gezählt wird (Gewichtung zu einem Drittel);
-b) technische Richtung: die Noten der vier Prüfungsfächer werden je einfach
-gezählt (Gewichtung zu einem Viertel).
+b) technische Richtung: der Notendurchschnitt in Französisch und Englisch
+zählt als eine Fremdsprachennote, die zusammen mit den Noten in Deutsch,
+Algebra und Geometrie je einfach gezählt wird (Gewichtung zu einem Viertel).
 § 7a
 
-6
+11
 
 Aufnahme
 
@@ -157,7 +162,7 @@ des Erziehungsdepartements Gesuche über die Aufnahme in ein höheres Semester.
 Die Aufnahme erfolgt nach bestandener Aufnahmeprüfung definitiv.
 § 7b
 
-7
+12
 
 Prüfungsfreie Aufnahme
 
@@ -177,7 +182,7 @@ mindestens 4,7 nachweisen. Es darf höchstens eine Note unter 4 sein. Die
 Aufnahme des Berufsmaturitätslehrganges hat innerhalb eines halben Jahres
 nach Abschluss der Grundbildung zu erfolgen.
 2
-Die Aufnahme erfolgt provisorisch. Wer nach einem Semester die Promotions8
+Die Aufnahme erfolgt provisorisch. Wer nach einem Semester die Promotions13
 bedingungen der eidgenössischen Verordnung über die Berufsmaturität nicht
 erfüllt, wird von der Ausbildung ausgeschlossen.
 IV. Unterricht
@@ -187,23 +192,16 @@ Grundlagenfächer
 
 Grundlagenfächer der Berufsmaturitätsrichtungen sind:
 a) Deutsch
+b) Französisch
+c) Englisch
+d) Geschichte und Staatslehre
 SRSZ 1.2.2007
 
 3
 
 622.211
-b)
-c)
-d)
-e)
-f)
-
-Französisch
-Englisch
-Geschichte und Staatslehre
-Volkswirtschaft/Betriebswirtschaft/Recht
-Mathematik
-
+e) Volkswirtschaft/Betriebswirtschaft/Recht
+f) Mathematik
 §9
 
 Schwerpunkt- und Ergänzungsfächer
@@ -248,22 +246,23 @@ und des Kantons. Das Erziehungsdepartement kann weiteren Personen den Besuch der
 § 13
 1
 
+14
+
 Zulassung zur Berufsmaturitätsprüfung
 
 Zu den Berufsmaturitätsprüfungen wird zugelassen, wer während oder nach der
-Berufslehre den entsprechenden Ausbildungsgang an einer Berufsschule im
+Berufslehre den entsprechenden Ausbildungsgang an einer Berufsfachschule im
 Kanton Schwyz regelmässig besucht.
 2
 Im Weiteren müssen die Kandidatinnen und Kandidaten zum Zeitpunkt der
 Berufsmaturitätsabschlussprüfung über einen anerkannten Berufsabschluss
 verfügen oder spätestens im Jahr der Berufsmaturitätsprüfung zur Lehrabschlussprüfung zugelassen sein.
+3
+Die Prüfung wird an jener Berufsmaturitätsschule abgelegt, an welcher der
+Unterricht zuletzt besucht wurde.
 4
 
 622.211
-3
-
-Die Prüfung wird an jener Berufsmaturitätsschule abgelegt, an welcher der
-Unterricht zuletzt besucht wurde.
 § 14
 
 Prüfungsstoff
@@ -274,6 +273,8 @@ Der Prüfungsstoff orientiert sich an den Rahmenlehrplänen des Bundesamtes
 für Berufsbildung und Technologie. Das Erziehungsdepartement legt die zu
 prüfenden Schwerpunktfächer fest.
 § 15
+
+15
 
 Prüfungsorganisation
 
@@ -287,9 +288,6 @@ Schulen führen das Prüfungssekretariat.
 In den Schulfächern nehmen grundsätzlich die unterrichtenden Lehrkräfte die
 Prüfungen ab. Sie setzen die Maturitätsprüfungsnoten in Absprache mit den
 Expertinnen und Experten fest.
-4
-Im Fach Praktische Arbeiten/Kenntnisse aus Lehrbetrieb und Branche (kaufm.
-Berufsmaturität) setzen die Expertinnen und Experten die Maturitätsprüfungsnoten fest.
 2
 
 § 16
@@ -329,17 +327,18 @@ wird vom Erziehungsdepartement ausgestellt und von der Schulleitung mitunterzeic
 Das Berufsmaturitätszeugnis enthält die Maturitätsnoten der Berufsmaturitätsfächer und die Gesamtnote der Maturitätsprüfung.
 4
 Das Zeugnis wird erst abgegeben, wenn ein Fähigkeitszeugnis über einen Berufsabschluss vorliegt.
-SRSZ 1.2.2007
-
-5
-
-622.211
 § 19
 
 Wiederholung der Berufsmaturitätsprüfung
 
 Die Wiederholung findet in der Regel frühestens nach einem Jahr an derselben
 Schule wie die erste Prüfung statt.
+
+SRSZ 1.2.2007
+
+5
+
+622.211
 § 20
 
 Unredlichkeit
@@ -361,16 +360,12 @@ wird mit der Note 1 bewertet.
 VII. Besondere Bestimmungen
 § 21
 
-Prüfungsgebühren
+16
 
-1
+Gebühren
 
-Der Kanton erhebt Prüfungsgebühren für die Abschlussprüfungen.
-Im Fall eines Rückzugs der Anmeldung nach Ablauf der Anmeldefrist oder bei
-Nichtbestehen der Berufsmaturitätsprüfung wird die Prüfungsgebühr nicht zurückerstattet.
-
-2
-
+Bei unbegründetem Fernbleiben oder Zurücktreten von der Prüfung erheben die
+Schulen eine vom Regierungsrat festgesetzte Gebühr.
 § 22
 
 Rechtsmittel
@@ -383,7 +378,7 @@ IX. Schlussbestimmungen
 § 23
 § 24
 
-9
+17
 
 Veröffentlichung und Inkrafttreten
 
@@ -392,7 +387,7 @@ Veröffentlichung und Inkrafttreten
 Das Reglement wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-10
+18
 Das Reglement tritt am 1. Oktober 2000 in Kraft.
 1
 
@@ -401,26 +396,42 @@ GS 19-634 mit Änderungen vom 25. November 2003 (GS 20-460) und 25. April 2006 (
 SR 412.103.1.
 3
 SRSZ 622.110.
+4
+Fassung vom 25. April 2006.
+5
+Abs. 1 in der Fassung vom 25. April 2006.
+6
+Abs. 2 Bst. b in der Fassung vom 25. April 2006.
+7
+Aufgehoben am 25. April 2006.
+8
+Bst. j aufgehoben am 25. April 2006.
+9
+Abs. 1 und 2 Bst. a in der Fassung vom und Abs. 3 neu eingefügt am 25. November 2003; Abs.
+2 Bst. b in der Fassung vom 25. April 2006.
 6
 
 622.211
-4
-
-Abs. 1 und 2 in der Fassung vom und Abs. 3 neu eingefügt am 25. November 2003.
-Fassung vom 25. November 2003 (Abs. 4 und 5 aufgehoben).
-6
-Neu eingefügt am 25. November 2003.
-7
-Neu eingefügt am 25. April 2006
-8
-SR 412.103.1.
-9
-Aufgehoben am 25. November 2003.
 10
+
+Abs. 1 Bst. b und Abs. 3 in vom und Abs. 1 Bst. c neu eingefügt am 25. April 2006.
+Neu eingefügt am 25. November 2003.
+12
+Neu eingefügt am 25. April 2006
+13
+SR 412.103.1.
+14
+Abs. 1 in der Fassung vom 25. April 2006.
+15
+Abs. 4 aufgehoben am 25. April 2006.
+16
+Fassung vom 25. April 2006; bisheriger Abs. 2 aufgehoben.
+17
+Aufgehoben am 25. November 2003.
+18
 Abl 2000 1499; Inkrafttreten der Änderungen: vom 25. November 2003 am 1. Januar 2004
-(Abl 2003 1942) und vom 25. April 2006 am 1. April 2006 (§ 7b) sowie am 1. Januar 2007
-(restliche Bestimmungen, Abl 2006 756).
-5
+(Abl 2003 1942), vom 25. April 2006 am 1. April 2006 (§ 7b) sowie am 1. Januar 2007 (restliche Bestimmungen, Abl 2006 756).
+11
 
 SRSZ 1.2.2007
 
