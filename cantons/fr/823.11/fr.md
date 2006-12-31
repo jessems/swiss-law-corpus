@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "823.11"
 title: "Reglement über die Hilfe und Pflege zu Hause"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/28248/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/28250/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6017"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ des vêtements
 4. Logement
 – entretenir le ménage (à l’exception des grands travaux de
 nettoyage pour lesquels le service peut, avec l’accord de la
-famille, faire appel à un tiers)
+famille ou du partenaire enregistré, faire appel à un tiers)
 – encourager la personne à maintenir son habitat propre et salubre
 5. Occupation des enfants
 – jeux, promenades, lecture, devoirs scolaires ;
@@ -87,7 +87,6 @@ besoin.
 fournies par des ergothérapeutes.
 3 Les prestations relevant exclusivement de l’aide à domicile sont
 effectuées par le personnel d’aide selon sa formation et ses compétences,
-
 2
 
 Aide et soins à domicile – R
@@ -96,8 +95,8 @@ Aide et soins à domicile – R
 
 conformément à l’évaluation faite par un ou une aide familial-e et validée
 par la personne responsable du service. Elles peuvent être temporairement
-fournies toute la journée en cas d’incapacité de la personne de s’occuper
-de la tenue du ménage, de l’entretien et de l’éducation des enfants.
+fournies toute la journée en cas d’incapacité de la personne de s’occuper de
+la tenue du ménage, de l’entretien et de l’éducation des enfants.
 Art. 3
 
 Commission de district
@@ -145,6 +144,7 @@ district sont entendus en vue de l’établissement des normes de qualité
 reconnues. Ces organismes, les commissions de district ainsi que
 l’association de communes sont également entendus en vue de
 l’établissement des normes qualitatives et quantitatives de dotation.
+
 Art. 6
 
 Subvention
@@ -172,7 +172,7 @@ l'Etat (RPers) s’appliquent par analogie aux durées du travail et des
 vacances ainsi qu’aux salaires subventionnés.
 Art. 7
 b) Autres mesures
-1 La Direction subventionne les mandats de prestations qu’elle attribue
+La Direction subventionne les mandats de prestations qu’elle attribue
 conformément à la loi.
 2 La subvention est attribuée sous la forme d’un montant forfaitaire fondé
 sur les coûts à engager pour l’exécution du mandat. Demeurent réservées
@@ -180,6 +180,7 @@ les dispositions de la loi sur les subventions.
 3 Les institutions de santé fournissant les autres mesures de maintien à
 domicile doivent remettre leur demande de subvention jusqu’au 31 mars de
 l’année précédant l’exercice comptable à subventionner.
+1
 
 4
 
