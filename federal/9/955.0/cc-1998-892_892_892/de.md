@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892"
 title: "Bundesgesetz vom 10. Oktober 1997 über die Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung (Geldwäschereigesetz, GwG)"
 short: "GwG"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ im Finanzsektor
 955.0
 
 (Geldwäschereigesetz, GwG)
-vom 10. Oktober 1997 (Stand am 6. Dezember 2005)
+vom 10. Oktober 1997 (Stand am 19. Dezember 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis Absatz 2, 31quater, 34 Absatz 2 und 64bis
@@ -43,17 +43,13 @@ a.
 
 die Banken nach dem Bankengesetz vom 8. November 19344;
 
-b.
+b.5
 
-die Fondsleitungen nach dem Anlagefondsgesetz vom 18. März 19945,
-sofern sie Anteilskonten führen oder selbst Anteile eines Anlagefonds anbieten oder vertreiben;
+die Fondsleitungen, sofern sie Anteilskonten führen und selbst Anteile einer
+kollektiven Kapitalanlage anbieten oder vertreiben;
 
-c.
-
-die Versicherungseinrichtungen nach dem Versicherungsaufsichtsgesetz
-vom 23. Juni 19786, welche die direkte Lebensversicherung betreiben oder
-Anteile eines Anlagefonds anbieten oder vertreiben;
-
+bbis.6die Investmentgesellschaften mit variablem Kapital, die Kommanditgesellschaften für kollektive Kapitalanlagen, die Investmentgesellschaften mit festem Kapital und die Vermögensverwalter im Sinne des Kollektivanlagengesetzes vom 23. Juni 20067, sofern sie selbst Anteile einer kollektiven
+Kapitalanlage anbieten oder vertreiben;
 AS 1998 892
 1
 [BS 1 3]. Den genannten Bestimmungen entsprechen heute die Art. 95, 98, 103 und 123
@@ -65,23 +61,31 @@ SR 311.0
 4
 SR 952.0
 5
-SR 951.31
+Fassung gemäss Anhang Ziff. II 9 des Kollektivanlagengesetzes vom 23. Juni 2006, in
+Kraft seit 1. Jan. 2007 (SR 951.31).
 6
-[AS 1978 1836, 1988 414, 1992 288 Anhang Ziff. 66 733 SchlB Art. 7 Ziff. 3 2363
-Anhang Ziff. 2, 1993 3204, 1995 1328 Anhang Ziff. 2 3517 Ziff. I 12 5679, 2000 2355
-Anhang Ziff. 28, 2003 232, 2004 1677 Anhang Ziff. 4 2617 Anhang Ziff. 12.
-AS 2005 5269 Anhang Ziff. I 3]. Siehe heute das BG vom 17. Dez. 2004 (961.01).
+Eingefügt durch Anhang Ziff. II 9 des Kollektivanlagengesetzes vom 23. Juni 2006, in
+Kraft seit 1. Jan. 2007 (SR 951.31).
+7
+SR 951.31
 
 1
 
 955.0
-d.
 
 Geldwäscherei
 
-die Effektenhändler nach dem Börsengesetz vom 24. März 19957;
+c.8 die Versicherungseinrichtungen nach dem Versicherungsaufsichtsgesetz
+vom 17. Dezember 20049, welche die direkte Lebensversicherung betreiben
+oder Anteile einer kollektiven Kapitalanlage anbieten oder vertreiben;
+d.
 
-e.8 die Spielbanken nach dem Spielbankengesetz vom 18. Dezember 19989.
+die Effektenhändler nach dem Börsengesetz vom 24. März 199510;
+
+e.11
+
+die Spielbanken nach dem Spielbankengesetz vom 18. Dezember 199812.
+
 3 Finanzintermediäre sind auch Personen, die berufsmässig fremde Vermögenswerte
 
 annehmen oder aufbewahren oder helfen, sie anzulegen oder zu übertragen; insbesondere Personen, die:
@@ -102,7 +106,7 @@ und Wertrechte) sowie deren Derivaten handeln;
 
 d.
 
-...10
+...13
 
 e.
 
@@ -117,6 +121,15 @@ g.
 Effekten aufbewahren oder verwalten.
 
 4 Vom Geltungsbereich dieses Gesetzes ausgenommen sind:
+
+8
+9
+10
+11
+12
+13
+
+2
 
 a.
 
@@ -136,24 +149,9 @@ Finanzintermediäre nach Absatz 3, die ihre Dienstleistungen ausschliesslich
 gegenüber Finanzintermediären nach Absatz 2 erbringen oder gegenüber
 ausländischen Finanzintermediären, die einer gleichwertigen Aufsicht unterstellt sind wie diese.
 
-2. Kapitel: Pflichten der Finanzintermediäre
-1. Abschnitt: Sorgfaltspflichten
-Art. 3
-
-Identifizierung der Vertragspartei
-
-1 Der
-
-Finanzintermediär muss bei der Aufnahme von Geschäftsbeziehungen die
-Vertragspartei aufgrund eines beweiskräftigen Dokumentes identifizieren.
-
-7
-8
-9
-10
-
-2
-
+Fassung gemäss Anhang Ziff. II 9 des Kollektivanlagengesetzes vom 23. Juni 2006, in
+Kraft seit 1. Jan. 2007 (SR 951.31).
+SR 961.01
 SR 954.1
 Eingefügt durch Anhang Ziff. 4 des Spielbankengesetz vom 18. Dez. 1998, in Kraft seit
 1. April 2000 (SR 935.52).
@@ -164,6 +162,17 @@ Aufgehoben durch Anhang Ziff. II 8 des Versicherungsaufsichtsgesetzes vom
 955.0
 
 BG
+
+2. Kapitel: Pflichten der Finanzintermediäre
+1. Abschnitt: Sorgfaltspflichten
+Art. 3
+
+Identifizierung der Vertragspartei
+
+1 Der
+
+Finanzintermediär muss bei der Aufnahme von Geschäftsbeziehungen die
+Vertragspartei aufgrund eines beweiskräftigen Dokumentes identifizieren.
 
 2 Bei Kassageschäften mit einer nicht bereits identifizierten Vertragspartei besteht
 
@@ -217,6 +226,13 @@ oder die Feststellung nach den Artikeln 3 und 4 wiederholt werden.
 
 tungen die wirtschaftlich berechtigte Person zudem erneut feststellen, wenn im Versicherungsfall oder bei Rückkauf die anspruchsberechtigte Person nicht identisch ist
 mit derjenigen im Zeitpunkt des Vertragsabschlusses.
+
+3
+
+955.0
+
+Geldwäscherei
+
 Art. 6
 
 Besondere Abklärungspflicht
@@ -227,16 +243,10 @@ a.
 
 sie ungewöhnlich erscheint, es sei denn, ihre Rechtmässigkeit sei erkennbar;
 
-3
-
-955.0
-
-Geldwäscherei
-
 b.
 
 Anhaltspunkte vorliegen, dass Vermögenswerte aus einem Verbrechen herrühren oder der Verfügungsmacht einer kriminellen Organisation unterliegen
-(Art. 260ter Ziff. 1 StGB11).
+(Art. 260ter Ziff. 1 StGB14).
 
 Art. 7
 
@@ -267,23 +277,14 @@ Meldepflicht
 1 Ein Finanzintermediär, der weiss oder den begründeten Verdacht hat, dass die in
 
 die Geschäftsbeziehung involvierten Vermögenswerte im Zusammenhang mit einer
-strafbaren Handlung nach Artikel 305bis StGB12 stehen, dass die Vermögenswerte
+strafbaren Handlung nach Artikel 305bis StGB15 stehen, dass die Vermögenswerte
 aus einem Verbrechen herrühren oder der Verfügungsmacht einer kriminellen Organisation unterliegen (Art. 260ter Ziff. 1 StGB), muss der Meldestelle für Geldwäscherei nach Artikel 23 (Meldestelle) unverzüglich Meldung erstatten.
 2 Der Meldepflicht nicht unterworfen sind Anwältinnen, Anwälte, Notarinnen und
 
 Notare, soweit ihre Tätigkeit dem Berufsgeheimnis nach Artikel 321 StGB untersteht.
-Art. 10
 
-Vermögenssperre
-
-1 Ein Finanzintermediär muss ihm anvertraute Vermögenswerte, die mit der Mel-
-
-dung in Zusammenhang stehen, unverzüglich sperren.
-2 Er erhält die Vermögenssperre aufrecht, bis eine Verfügung der zuständigen Straf-
-
-verfolgungsbehörde bei ihm eintrifft, längstens aber fünf Werktage ab dem Zeitpunkt, in dem er der Meldestelle Meldung erstattet hat.
-11
-12
+14
+15
 
 4
 
@@ -294,6 +295,16 @@ SR 311.0
 
 BG
 
+Art. 10
+
+Vermögenssperre
+
+1 Ein Finanzintermediär muss ihm anvertraute Vermögenswerte, die mit der Mel-
+
+dung in Zusammenhang stehen, unverzüglich sperren.
+2 Er erhält die Vermögenssperre aufrecht, bis eine Verfügung der zuständigen Straf-
+
+verfolgungsbehörde bei ihm eintrifft, längstens aber fünf Werktage ab dem Zeitpunkt, in dem er der Meldestelle Meldung erstattet hat.
 3 Er darf während der durch ihn verhängten Vermögenssperre weder Betroffene
 
 noch Dritte über die Meldung informieren.
@@ -302,7 +313,7 @@ Art. 11
 Straf- und Haftungsausschluss
 
 Der Finanzintermediär kann für die Meldung nach Artikel 9 dieses Gesetzes oder
-Artikel 305ter Absatz 2 StGB13 und eine damit zusammenhängende Vermögenssperre nicht wegen Verletzung des Amts-, Berufs- oder Geschäftsgeheimnisses belangt
+Artikel 305ter Absatz 2 StGB16 und eine damit zusammenhängende Vermögenssperre nicht wegen Verletzung des Amts-, Berufs- oder Geschäftsgeheimnisses belangt
 oder wegen Vertragsverletzung haftbar gemacht werden, wenn er mit der nach den
 Umständen gebotenen Sorgfalt vorgegangen ist.
 
@@ -335,8 +346,7 @@ Selbstregulierungsorganisation angeschlossen sind.
 
 werden, wenn:
 
-13
-14
+16
 
 a.
 
@@ -348,6 +358,14 @@ b.
 
 der Finanzintermediär die Voraussetzungen von Artikel 14 Absatz 2 einhält;
 
+SR 311.0
+
+5
+
+955.0
+
+Geldwäscherei
+
 c.
 
 der Finanzintermediär der spezialgesetzlichen Aufsichtsbehörde alle Auskünfte und Unterlagen zur Verfügung stellt, die sie zur Erfüllung ihrer Aufgabe benötigt; und
@@ -355,31 +373,21 @@ der Finanzintermediär der spezialgesetzlichen Aufsichtsbehörde alle Auskünfte
 d.
 
 die Gruppe zusichert, die Einhaltung der Pflichten nach diesem Gesetz durch
-den Finanzintermediär zu überwachen und durchzusetzen.14
+den Finanzintermediär zu überwachen und durchzusetzen.17
 
-SR 311.0
-Eingefügt durch Anhang Ziff. II 8 des Versicherungsaufsichtsgesetzes vom
-17. Dez. 2004, in Kraft seit 1. Jan. 2006 (SR 961.01).
-
-5
-
-955.0
 Art. 14
-
-Geldwäscherei
 
 Bewilligungs- und Anschlusspflicht
 
 1 Finanzintermediäre nach Artikel 2 Absatz 3, die weder einer anerkannten Selbst-
 
 regulierungsorganisation angeschlossen sind noch einer spezialgesetzlichen Aufsicht
-nach Artikel 13 Absatz 2 unterstehen, müssen bei der Kontrollstelle eine Bewilligung für die Ausübung ihrer Tätigkeit einholen.15
+nach Artikel 13 Absatz 2 unterstehen, müssen bei der Kontrollstelle eine Bewilligung für die Ausübung ihrer Tätigkeit einholen.18
 2 Die Bewilligung wird nur erteilt, wenn der Finanzintermediär:
 
 a.
 
-als kaufmännische Firma im Handelsregister eingetragen oder aufgrund
-einer behördlichen Bewilligung tätig ist;
+als kaufmännische Firma im Handelsregister eingetragen oder aufgrund einer behördlichen Bewilligung tätig ist;
 
 b.
 
@@ -410,6 +418,20 @@ diese Sorgfaltspflichten und ihre Erfüllung regelt.
 
 jeweiligen Aufsichtsgesetzgebung zustehen, Massnahmen im Sinne von Artikel 20
 ergreifen.
+17
+18
+
+6
+
+Eingefügt durch Anhang Ziff. II 8 des Versicherungsaufsichtsgesetzes vom
+17. Dez. 2004, in Kraft seit 1. Jan. 2006 (SR 961.01).
+Fassung gemäss Anhang Ziff. II 8 des Versicherungsaufsichtsgesetzes vom
+17. Dez. 2004, in Kraft seit 1. Jan. 2006 (SR 961.01).
+
+955.0
+
+BG
+
 3 Sie erstatten Anzeige nach Artikel 21.
 
 3. Abschnitt: Kontrollstelle für die Bekämpfung der Geldwäscherei
@@ -418,17 +440,6 @@ Art. 17
 Zuordnung
 
 Die Eidgenössische Finanzverwaltung führt die Kontrollstelle.
-15
-
-6
-
-Fassung gemäss Anhang Ziff. II 8 des Versicherungsaufsichtsgesetzes vom
-17. Dez. 2004, in Kraft seit 1. Jan. 2006 (SR 961.01).
-
-955.0
-
-BG
-
 Art. 18
 
 Aufgaben
@@ -442,13 +453,11 @@ Anerkennung.
 
 b.
 
-Sie beaufsichtigt die Selbstregulierungsorganisationen und die ihr direkt
-unterstellten Finanzintermediäre.
+Sie beaufsichtigt die Selbstregulierungsorganisationen und die ihr direkt unterstellten Finanzintermediäre.
 
 c.
 
-Sie genehmigt die von den Selbstregulierungsorganisationen erlassenen
-Reglemente nach Artikel 25 sowie deren Änderungen.
+Sie genehmigt die von den Selbstregulierungsorganisationen erlassenen Reglemente nach Artikel 25 sowie deren Änderungen.
 
 d.
 
@@ -486,6 +495,13 @@ Massnahmen
 1 Erhält die Kontrollstelle von Verletzungen dieses Gesetzes durch ihr direkt unter-
 
 stellte Finanzintermediäre Kenntnis, so trifft sie die zur Wiederherstellung des ordnungsgemässen Zustandes notwendigen Massnahmen. Sie kann namentlich:
+
+7
+
+955.0
+
+Geldwäscherei
+
 a.
 
 bei Widersetzlichkeit gegen eine vollstreckbare Verfügung diese im Schweizerischen Handelsamtsblatt veröffentlichen oder in anderer Form bekannt
@@ -493,15 +509,8 @@ machen, sofern sie diese Massnahme vorher angedroht hat;
 
 b.
 
-die Bewilligung für die Tätigkeit als Finanzintermediär nach Artikel 14 entziehen, falls Finanzintermediäre oder die mit ihrer Verwaltung oder
-Geschäftsführung betrauten Personen die Voraussetzungen hierfür nicht
-mehr erfüllen oder sie ihre gesetzlichen Pflichten wiederholt oder grob verletzen.
-
-7
-
-955.0
-
-Geldwäscherei
+die Bewilligung für die Tätigkeit als Finanzintermediär nach Artikel 14 entziehen, falls Finanzintermediäre oder die mit ihrer Verwaltung oder Geschäftsführung betrauten Personen die Voraussetzungen hierfür nicht mehr
+erfüllen oder sie ihre gesetzlichen Pflichten wiederholt oder grob verletzen.
 
 2 Wird die Bewilligung einer juristischen Person, einer Kollektiv- oder Kommandit-
 
@@ -512,10 +521,10 @@ Art. 21
 Anzeigepflicht
 
 Schöpft die Kontrollstelle begründeten Verdacht, dass eine strafbare Handlung nach
-Artikel 260ter Ziffer 1, 305bis oder 305ter StGB16 vorliegt oder dass Vermögenswerte
+Artikel 260ter Ziffer 1, 305bis oder 305ter StGB19 vorliegt oder dass Vermögenswerte
 aus einem Verbrechen herrühren oder der Verfügungsmacht einer kriminellen Organisation unterliegen, erstattet sie der Meldestelle Anzeige, soweit nicht bereits durch
 den ihr direkt unterstellten Finanzintermediär oder die Selbstregulierungsorganisation eine Meldung erfolgt ist.
-Art. 2217
+Art. 2220
 
 Gebühren und Aufsichtsabgabe
 
@@ -534,36 +543,31 @@ unterstellten Finanzintermediäre nach dem Bruttoertrag und der Betriebsgrösse
 bemessen.
 4 Der Bundesrat regelt die Einzelheiten, namentlich die Gebührenansätze, die anrechenbaren Aufsichtskosten und die Aufteilung der Aufsichtsabgabe unter die Selbstregulierungsorganisationen und die der Kontrollstelle direkt unterstellten Finanzintermediäre.
 
-4. Abschnitt: Meldestelle für Geldwäscherei
-Art. 23
-1 Das Bundesamt für Polizei18 führt die Meldestelle für Geldwäscherei.
-2 Die Meldestelle prüft die eingegangenen Meldungen und trifft die Massnahmen
-
-nach dem Bundesgesetz vom 7. Oktober 199419 über kriminalpolizeiliche Zentralstellen des Bundes.
-16
-17
-18
 19
+20
 
 8
 
 SR 311.0
 Fassung gemäss Ziff. I 17 des BG vom 19. Dez. 2003 über das Entlastungsprogramm
 2003, in Kraft seit 1. Jan. 2006 (AS 2004 1633 1647; BBl 2003 5615).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-SR 360
 
 955.0
 
 BG
 
+4. Abschnitt: Meldestelle für Geldwäscherei
+Art. 23
+1 Das Bundesamt für Polizei21 führt die Meldestelle für Geldwäscherei.
+2 Die Meldestelle prüft die eingegangenen Meldungen und trifft die Massnahmen
+
+nach dem Bundesgesetz vom 7. Oktober 199422 über kriminalpolizeiliche Zentralstellen des Bundes.
 3 Sie unterhält für den Bereich der Geldwäscherei ein eigenes Datenbearbeitungs-
 
 system.
 4 Schöpft sie begründeten Verdacht, dass eine strafbare Handlung nach Artikel 260ter
 
-Ziffer 1, 305bis oder 305ter StGB20 vorliegt oder dass Vermögenswerte aus einem Verbrechen herrühren oder der Verfügungsmacht einer kriminellen Organisation unterliegen, so zeigt sie dies unverzüglich der zuständigen Strafverfolgungsbehörde an.
+Ziffer 1, 305bis oder 305ter StGB23 vorliegt oder dass Vermögenswerte aus einem Verbrechen herrühren oder der Verfügungsmacht einer kriminellen Organisation unterliegen, so zeigt sie dies unverzüglich der zuständigen Strafverfolgungsbehörde an.
 
 5. Abschnitt: Selbstregulierungsorganisationen
 Art. 24
@@ -571,6 +575,10 @@ Art. 24
 Anerkennung
 
 1 Als Selbstregulierungsorganisationen werden Organisationen anerkannt, die:
+
+21
+22
+23
 
 a.
 
@@ -583,15 +591,25 @@ nach dem zweiten Kapitel einhalten; und
 
 c.
 
-sicherstellen, dass die von ihr mit der Kontrolle betrauten Personen und
-Revisionsstellen:
+sicherstellen, dass die von ihr mit der Kontrolle betrauten Personen und Revisionsstellen:
 1. die erforderlichen Fachkenntnisse aufweisen,
 2. Gewähr für eine einwandfreie Prüfungstätigkeit bieten, und
 3. von der Geschäftsleitung und der Verwaltung der zu kontrollierenden
 Finanzintermediäre unabhängig sind.
 
-2 Die Selbstregulierungsorganisationen der PTT-Betriebe21 nach dem PTT-Organisationsgesetz vom 6. Oktober 196022 und der Schweizerischen Bundesbahnen nach
-dem Bundesgesetz vom 23. Juni 194423 über die Schweizerischen Bundesbahnen
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+SR 360
+SR 311.0
+
+9
+
+955.0
+
+Geldwäscherei
+
+2 Die Selbstregulierungsorganisationen der PTT-Betriebe24 nach dem PTT-Organisationsgesetz vom 6. Oktober 196025 und der Schweizerischen Bundesbahnen nach
+dem Bundesgesetz vom 23. Juni 194426 über die Schweizerischen Bundesbahnen
 müssen von der Geschäftsleitung unabhängig sein.
 
 Art. 25
@@ -605,29 +623,8 @@ Sorgfaltspflichten nach dem zweiten Kapitel und legt fest, wie diese zu erfülle
 3 Es legt zudem fest:
 
 a.
-20
-21
-22
-
-23
 
 die Voraussetzungen für Anschluss und Ausschluss von Finanzintermediären;
-SR 311.0
-Heute: Schweizerische Post
-[AS 1961 17, 1970 706 1619, 1977 2117, 1979 114 Art. 68 679, 1987 600 Art. 17 Ziff. 4,
-1992 288 Anhang Ziff. 31 581 Anhang Ziff. 3, 1993 901 Anhang Ziff. 16,
-1995 3680 Ziff. II 4 5489 Ziff. II. AS 1997 2465 Anhang Ziff. 1]. Siehe heute das BG
-vom 30. April 1997 über die Organisation der Postunternehmung des Bundes (SR 783.1).
-[BS 7 195; AS 1962 359, 1968 1221 Ziff. II Abs. 1, 1977 2249 Ziff. I 813,
-1979 114 Art. 69, 1982 1225, 1986 1974 Art. 53 Ziff. 6, 1987 263, 1997 3017.
-AS 1998 2847 Anhang Ziff. 1]. Siehe heute Bundesgesetz vom 20. März 1998 über die
-Schweizerischen Bundesbahnen (SR 742.31).
-
-9
-
-955.0
-
-Geldwäscherei
 
 b.
 
@@ -661,10 +658,35 @@ dieses Gesetzes.
 Kontrollstelle in geeigneter Weise dokumentarisch fest.
 4 Schöpfen
 
-sie begründeten Verdacht, dass eine strafbare Handlung nach Artikel 260ter Ziffer 1 oder 305bis StGB24 vorliegt oder dass Vermögenswerte aus einem
+sie begründeten Verdacht, dass eine strafbare Handlung nach Artikel 260ter Ziffer 1 oder 305bis StGB27 vorliegt oder dass Vermögenswerte aus einem
 Verbrechen herrühren oder der Verfügungsmacht einer kriminellen Organisation
 unterliegen, so zeigen sie dies der Meldestelle unverzüglich an, soweit nicht bereits
 durch einen ihnen angeschlossenen Finanzintermediär eine Meldung erfolgt ist.
+
+24
+25
+
+26
+
+27
+
+10
+
+Heute: Schweizerische Post
+[AS 1961 17, 1970 706 1619, 1977 2117, 1979 114 Art. 68 679, 1987 600 Art. 17 Ziff. 4,
+1992 288 Anhang Ziff. 31 581 Anhang Ziff. 3, 1993 901 Anhang Ziff. 16,
+1995 3680 Ziff. II 4 5489 Ziff. II. AS 1997 2465 Anhang Ziff. 1]. Siehe heute das BG
+vom 30. April 1997 über die Organisation der Postunternehmung des Bundes (SR 783.1).
+[BS 7 195; AS 1962 359, 1968 1221 Ziff. II Abs. 1, 1977 2249 Ziff. I 813,
+1979 114 Art. 69, 1982 1225, 1986 1974 Art. 53 Ziff. 6, 1987 263, 1997 3017.
+AS 1998 2847 Anhang Ziff. 1]. Siehe heute Bundesgesetz vom 20. März 1998 über die
+Schweizerischen Bundesbahnen (SR 742.31).
+SR 311.0
+
+955.0
+
+BG
+
 Art. 28
 
 Entzug der Anerkennung
@@ -684,16 +706,6 @@ sofern sie sich nicht innerhalb von zwei Monaten einer anderen Selbstregulierung
 
 sind, müssen sich innerhalb von zwei Monaten einer anderen Selbstregulierungsorganisation anschliessen, wenn ihrer bisherigen die Anerkennung entzogen wurde.
 
-24
-
-10
-
-SR 311.0
-
-955.0
-
-BG
-
 4. Kapitel: Amtshilfe
 1. Abschnitt: Zusammenarbeit inländischer Behörden
 Art. 29
@@ -704,7 +716,7 @@ erteilen und Unterlagen übermitteln.
 2 Die kantonalen Strafverfolgungsbehörden melden der Meldestelle sämtliche hängi-
 
 gen Verfahren im Zusammenhang mit den Artikeln 260ter Ziffer 1, 305bis und 305ter
-StGB25 und stellen ihr Urteile und Einstellungsbeschlüsse zu.
+StGB28 und stellen ihr Urteile und Einstellungsbeschlüsse zu.
 3 Die Meldestelle orientiert die Kontrollstelle oder die zuständige spezialgesetzliche
 
 Aufsichtsbehörde über die Entscheide der kantonalen Strafverfolgungsbehörden.
@@ -724,17 +736,23 @@ Kontrollstelle
 
 sichtsbehörden um Erteilung von Auskünften oder Übermittlung von Unterlagen
 ersuchen.
+
+28
+
+SR 311.0
+
+11
+
+955.0
+
+Geldwäscherei
+
 2 Sie darf ausländischen Finanzmarktaufsichtsbehörden nicht öffentlich zugängliche
 
 Auskünfte oder Unterlagen nur übermitteln, sofern diese Behörden:
-
-25
-26
-
 a.
 
-solche Informationen ausschliesslich zur direkten Beaufsichtigung von
-Finanzintermediären verwenden;
+solche Informationen ausschliesslich zur direkten Beaufsichtigung von Finanzintermediären verwenden;
 
 b.
 
@@ -743,39 +761,27 @@ an ein Amts- oder Berufsgeheimnis gebunden sind; und
 c.
 
 diese Informationen nicht ohne vorgängige Zustimmung der Kontrollstelle
-oder aufgrund einer generellen Ermächtigung in einem Staatsvertrag an
-zuständige Behörden und an Organe, die mit im öffentlichen Interesse liegenden Aufsichtsaufgaben betraut sind, weiterleiten. Die Weiterleitung von
-Informationen an Strafverfolgungsbehörden ist unzulässig, wenn die Rechtshilfe in Strafsachen ausgeschlossen wäre. Die Kontrollstelle entscheidet im
-Einvernehmen mit dem Bundesamt für Polizei26.
-
-SR 311.0
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-
-11
-
-955.0
-
-Geldwäscherei
+oder aufgrund einer generellen Ermächtigung in einem Staatsvertrag an zuständige Behörden und an Organe, die mit im öffentlichen Interesse liegenden Aufsichtsaufgaben betraut sind, weiterleiten. Die Weiterleitung von Informationen an Strafverfolgungsbehörden ist unzulässig, wenn die Rechtshilfe in Strafsachen ausgeschlossen wäre. Die Kontrollstelle entscheidet im
+Einvernehmen mit dem Bundesamt für Polizei29.
 
 3 Soweit die von der Kontrollstelle zu übermittelnden Informationen einzelne Kun-
 
 den von Finanzintermediären betreffen, ist das Verwaltungsverfahrensgesetz vom
-20. Dezember 196827 anwendbar.
+20. Dezember 196830 anwendbar.
 Art. 32
 
 Meldestelle
 
 1 Für die Meldestelle richtet sich die Zusammenarbeit mit ausländischen Strafverfol-
 
-gungsbehörden nach Artikel 13 Absatz 2 des Bundesgesetzes vom 7. Oktober 199428
+gungsbehörden nach Artikel 13 Absatz 2 des Bundesgesetzes vom 7. Oktober 199431
 über kriminalpolizeiliche Zentralstellen des Bundes.
 2 Die Meldestelle kann Personendaten zudem an entsprechende ausländische Behör-
 
 den weitergeben, wenn ein Gesetz oder Staatsvertrag dies vorsieht oder wenn:
 a.
 
-die Information ausschliesslich benötigt wird, um die Geldwäscherei zu
-bekämpfen;
+die Information ausschliesslich benötigt wird, um die Geldwäscherei zu bekämpfen;
 
 b.
 
@@ -792,7 +798,24 @@ Art. 33
 Grundsatz
 
 Die Bearbeitung von Personendaten richtet sich nach dem Bundesgesetz vom
-19. Juni 199229 über den Datenschutz.
+19. Juni 199232 über den Datenschutz.
+
+29
+30
+31
+32
+
+12
+
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+SR 172.021
+SR 360
+SR 235.1
+
+955.0
+
+BG
+
 Art. 34
 
 Datensammlungen im Zusammenhang mit der Meldepflicht
@@ -805,24 +828,8 @@ hang mit der Meldung stehenden Unterlagen enthalten.
 regulierungsorganisationen, die Meldestelle und Strafverfolgungsbehörden weitergeben.
 3 Das Auskunftsrecht betroffener Personen nach Artikel 8 des Bundesgesetzes vom
 
-19. Juni 199230 über den Datenschutz ist während der Vermögenssperre nach Artikel 10 Absätze 1 und 2 ausgeschlossen.
+19. Juni 199233 über den Datenschutz ist während der Vermögenssperre nach Artikel 10 Absätze 1 und 2 ausgeschlossen.
 4 Fünf Jahre nach erfolgter Meldung sind die Daten zu vernichten.
-
-27
-28
-29
-30
-
-12
-
-SR 172.021
-SR 360
-SR 235.1
-SR 235.1
-
-955.0
-
-BG
 
 Art. 35
 
@@ -830,7 +837,7 @@ Bearbeitung durch die Meldestelle
 
 1 Die Bearbeitung von Personendaten durch die Meldestelle richtet sich nach dem
 
-Bundesgesetz vom 7. Oktober 199431 über kriminalpolizeiliche Zentralstellen des
+Bundesgesetz vom 7. Oktober 199434 über kriminalpolizeiliche Zentralstellen des
 Bundes.
 2 Der Informationsaustausch zwischen der Meldestelle und den spezialgesetzlichen
 
@@ -859,39 +866,37 @@ Widerhandlungen gegen Verfügungen
 Mit Busse bis zu 50 000 Franken wird bestraft, wer einer Verfügung nicht Folge
 leistet, die von einer spezialgesetzlichen Aufsichtsbehörde oder der Kontrollstelle
 unter Hinweis auf die Strafdrohung dieses Artikels ergangen ist.
+
+33
+34
+
+SR 235.1
+SR 360
+
+13
+
+955.0
 Art. 39
+
+Geldwäscherei
 
 Strafverfolgung und Verjährung
 
 1 Auf Widerhandlungen im Sinne der Artikel 36–38 ist das Verwaltungsstrafrechts-
 
-gesetz vom 22. März 197432 anwendbar. Verfolgende und urteilende Behörde ist das
+gesetz vom 22. März 197435 anwendbar. Verfolgende und urteilende Behörde ist das
 Eidgenössische Finanzdepartement.
 2 Die Verfolgung von Widerhandlungen verjährt nach fünf Jahren. Die Verjährung
 
 kann durch Unterbrechung um höchstens die Hälfte der Frist hinausgeschoben werden.
-
-31
-32
-
-SR 360
-SR 313.0
-
-13
-
-955.0
 Art. 40
-
-Geldwäscherei
 
 Rechtsschutz
 
-1 Bei
+1 Bei Verfügungen der Aufsichtsbehörden richtet sich das Verfahren nach den Be-
 
-Verfügungen der Aufsichtsbehörden richtet sich das Verfahren nach den
-Bestimmungen der jeweiligen Spezialgesetze.
-
-2 Im übrigen gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
+stimmungen der jeweiligen Spezialgesetze.
+2 Im Übrigen gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
 
 7. Kapitel: Schlussbestimmungen
 Art. 41
@@ -905,11 +910,9 @@ Art. 42
 
 Übergangsbestimmungen
 
-1 Dieses
+1 Dieses Gesetz gilt ab Inkrafttreten für die Finanzintermediäre nach Artikel 2 Ab-
 
-Gesetz gilt ab Inkrafttreten für die Finanzintermediäre nach Artikel 2
-Absatz 2. Die Meldepflicht nach Artikel 9 gilt ab diesem Zeitpunkt für alle Finanzintermediäre.
-
+satz 2. Die Meldepflicht nach Artikel 9 gilt ab diesem Zeitpunkt für alle Finanzintermediäre.
 2 Innerhalb eines Jahres haben die Selbstregulierungsorganisationen bei der Kon-
 
 trollstelle ein Gesuch um Anerkennung zu stellen und das Selbstregulierungsreglement zur Genehmigung einzureichen.
@@ -926,6 +929,16 @@ Art. 43
 Änderung bisherigen Rechts
 
 Betrifft nur den französischen Text
+35
+
+14
+
+SR 313.0
+
+955.0
+
+BG
+
 Art. 44
 
 Referendum und Inkrafttreten
@@ -933,10 +946,16 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. April 199833
+Datum des Inkrafttretens: 1. April 199836
 
-33
-
-14
+36
 
 BRB vom 16. März 1998 (AS 1998 904)
+
+15
+
+955.0
+
+16
+
+Geldwäscherei
