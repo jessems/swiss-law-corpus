@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.261.1"
 title: "Verordnung für die Wahl der Delegierten der Bernischen Lehrerversicherungskasse"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/116227/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/116233/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21230"
 format: "pdf"
 ---
@@ -135,7 +135,7 @@ Amtsdauer
 1 Die Amtsdauer der Delegierten (Artikel 29 Absatz 2 BLVKG [BSG 430.261]) beginnt jeweils am 1.
 
 August.
-2 Ersatzwahlen erfolgen für den Rest der Amtsdaur.
+2 Ersatzwahlen erfolgen für den Rest der Amtsdauer.
 
 1.4 Vorstand
 Art. 9
@@ -202,7 +202,7 @@ Art. 15
 2 Die Wahlkreisversammlung kann die Anwesenheit von Nichtstimmberechtigten aus Gründen des
 
 Persönlichkeitsschutzes ausschliessen.
-Art. 16<�h3>
+Art. 16
 Traktanden
 Die Versammlung darf nur traktandierte Wahlen durchführen.
 Art. 17
@@ -210,8 +210,8 @@ Verletzung von Zuständigkeits- und Verfahrensvorschriften
 Stellt eine stimmberechtigte Person die Verletzung von Zuständigkeits- oder Verfahrensvorschriften fest,
 hat sie die Präsidentin oder den Präsidenten sofort auf diese hinzuweisen.
 Art. 18
-Vorsitz
 
+Vorsitz
 Die Präsidentin oder der Präsident leitet die Wahlkreisversammlung.
 Art. 19
 Eröffnung
@@ -260,8 +260,8 @@ Präsident die Vorgeschlagenen als gewählt.
 
 Art. 24
 Stille Wahl
-Liegen genau so viele Wahlvorschläge vor als Sitze zu besetzen sind, erklärt die Präsidentin oder
-derPräsident die Vorgeschlagenen als gewählt.
+Liegen genau so viele Wahlvorschläge vor als Sitze zu besetzen sind, erklärt die Präsidentin oder der
+Präsident die Vorgeschlagenen als gewählt.
 Art. 25
 Wahl
 1 Liegen mehr Wahlvorschläge vor, als Sitze zu besetzen sind, wählt die Versammlung geheim.
@@ -275,8 +275,8 @@ nur wählen, wer vorgeschlagen ist.
 5 Sie prüfen zusammen mit der Sekretärin oder dem Sekretär, ob sie nicht mehr Zettel eingesammelt
 
 haben als verteilt worden sind, scheiden ungültige Zettel von den gültigen und ermitteln das Ergebnis.
-Art. 26
 
+Art. 26
 Ungültiger Wahlgang
 Die Präsidentin oder der Präsident lässt den Wahlgang wiederholen, wenn die Zahl der eingesammelten
 Zettel die der ausgeteilten übersteigt.
@@ -318,8 +318,8 @@ Massgebend ist die Stimmenzahl beim vorhergehenden Wahlgang.
 3 Gewählt sind diejenigen Personen, die das absolute Mehr erreichen.
 4 Haben in diesem Wahlgang wiederum zu wenig Personen das absolute Mehr erreicht, ordnet die
 
-Präsidentin oder der Präsident so lange eitere Wahlgänge an, bis alle Sitze besetzt sind. Es gelten jeweils
-die Absätze 2 und 3.
+Präsidentin oder der Präsident so lange weitere Wahlgänge an, bis alle Sitze besetzt sind. Es gelten
+jeweils die Absätze 2 und 3.
 Art. 30
 Los
 Bei Stimmengleichheit entscheidet das Los.
@@ -335,10 +335,10 @@ anderer geeigneter Form bekannt.
 3. Übergangs- und Schlussbestimmungen
 Art. 33
 Erstmalige Wahlkreisversammlungen
+
 1 Die ersten Wahlen gemäss dieser Verordnung werden von einem Interimsvorstand einberufen und
 
 durchgeführt.
-
 2 Folgende Personen bilden den Interimsvorstand für die erste Versammlung folgender Wahlkreise:
 
 Wahlkreis für die Angestellten der BLVK und die
@@ -421,12 +421,11 @@ Art. 36
 Inkrafttreten
 Diese Verordnung tritt rückwirkend am 1. Juni 2005 in Kraft.
 Bern, 24. August 2005
+
 Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
-
-Anhang 1
-Emmental
+Anhang 1 [Fassung vom 1. 11. 2006]
 Gemeinde
 
 Wahlkreis
@@ -497,7 +496,7 @@ Berner Jura
 
 La Neuveville
 
-Berner Jura<�p>
+Berner Jura
 
 Lamboing
 
@@ -996,6 +995,9 @@ Bowil
 Emmental
 
 Brenzikofen
+
+Emmental
+
 Burgdorf
 
 Emmental
@@ -1224,10 +1226,6 @@ Graben
 
 Oberaargau
 
-Gutenburg
-
-Oberaargau
-
 Heimenhausen
 
 Oberaargau
@@ -1440,7 +1438,7 @@ Fahrni
 
 Oberland–Nord
 
-Forst
+Forst–Längenbühl
 
 Oberland–Nord
 
@@ -1473,10 +1471,6 @@ Horrenbach-Buchen
 Oberland–Nord
 
 Kienersrüti
-
-Oberland–Nord
-
-Längenbühl
 
 Oberland–Nord
 
@@ -1976,7 +1970,7 @@ Siselen
 
 Seeland
 
-Studen
+Studen (BE)
 
 Seeland
 
@@ -2017,8 +2011,13 @@ Wengi
 Seeland
 
 Worben
+
+Seeland
+
 Anhang 2
 24.8.2005 V
 BAG 05–105, in Kraft am 1. 6. 2005
-
-Seeland
+Änderung
+1.11.2006 V
+über die Einteilung der Schuldbetreibungs– und Konkursregionen in Weibelkreise, BAG 06–127 (II.), in
+Kraft am 1. 1. 2007
