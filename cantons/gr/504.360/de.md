@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "504.360"
 title: "Verordnung über die Meldepflicht für den Anbau von Hanf (cannabis sativa) und dessen Verwendung im Kanton Graubünden"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/45489/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45490/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8480"
 format: "pdf"
 ---
@@ -20,9 +20,11 @@ Art.
 Meldepflicht
 
 1 Personen, welche im Kanton Graubünden Hanfkraut anbauen oder ernten, unterstehen einer generellen Meldepflicht.
-2 Hanfanpflanzungen zur gewerbsmässigen Verwendung sowie für den privaten Gebrauch sind vor der Aussaat, jedoch
+2
 
-spätestens bis zum 15. Mai des laufenden Jahres, dem kantonalen Landwirtschaftsamt zu melden.
+3 Hanfanpflanzungen zur gewerbsmässigen Verwendung sowie für den privaten Gebrauch sind vor der Aussaat,
+
+jedoch spätestens bis zum 15. Mai des laufenden Jahres, dem Amt für Landwirtschaft und Geoinformation zu melden.
 3 Davon ausgenommen sind Pflanzungen von weniger als 10 Pflanzen.
 
 Art.
@@ -64,32 +66,35 @@ g)
 
 die bekannten Abnehmer (Vertrag).
 
-3 Ein Meldeformular kann beim Landwirtschaftsamt bezogen werden.
+3
+
+4 Ein Meldeformular kann beim Amt für Landwirtschaft und Geoinformation bezogen werden.
 
 Art.
+1
 
 3
 
 Angaben über Erntezeitpunkt und Verwendung
 
-1 Der voraussichtliche Erntezeitpunkt ist dem Landwirtschaftsamt mindestens 15 Tage im voraus, spätestens jedoch bis
+5 Der voraussichtliche Erntezeitpunkt ist dem Amt für Landwirtschaft und Geoinformation mindestens 15 Tage im
 
-15. August des laufenden Jahres, schriftlich unter Angabe der konkreten Verwendungsart (Produkte), sowie den
-Lagerungs- und Verarbeitungsort zu melden.
+voraus, spätestens jedoch bis 15. August des laufenden Jahres, schriftlich unter Angabe der konkreten Verwendungsart
+(Produkte), sowie den Lagerungs- und Verarbeitungsort zu melden.
 2 Sofern die Ernte nicht selber verarbeitet wird, ist der Abnehmer bekannt zu geben.
 
 Art.
 
-4
+4 6
 
-Kontrolle des THC- Gehaltes
+Kontrolle des THC-Gehaltes
 
-1Das Landwirtschaftsamt kontrolliert die Angaben hinsichtlich des Saatgutes, der zu erwartenden THC-Werte und dem
+1 Das Amt für Landwirtschaft und Geoinformation kontrolliert die Angaben hinsichtlich des Saatgutes, der zu erwartenden
 
-angegebenen Verwendungszweck.
-2Das Chemische Labor entnimmt in Absprache mit dem Landwirtschaftsamt Hanfproben und untersucht diese auf den
+THC-Werte und dem angegebenen Verwendungszweck.
+2 Das Amt für Lebensmittelsicherheit und Tiergesundheit entnimmt in Absprache mit dem Amt für Landwirtschaft und
 
-aktuellen THC-Gehalt.
+Geoinformation Hanfproben und untersucht diese auf den aktuellen THC-Gehalt.
 Art.
 
 5
@@ -114,8 +119,8 @@ Sicherstellung der Ernte
 1 Liegen Anzeichen dafür vor, dass die Ernte zur Gewinnung von Betäubungsmitteln verwendet wird oder Produkte
 
 angeboten werden, welche die zulässigen Grenzwerte übersteigen oder für den Konsum im Sinne des
-Betäubungsmittelgesetzes geeignet sind, so können diese nach den Bestimmungen der eidgenössischen
 
+Betäubungsmittelgesetzes geeignet sind, so können diese nach den Bestimmungen der eidgenössischen
 Lebensmittelgesetzgebung und nach Artikel 50 des Gesundheitsgesetzes sichergestellt werden.
 2 Die Sicherstellung wird aufgehoben, wenn der Nachweis erbracht wird, dass die Ernte oder die Produkte für legale
 
@@ -134,7 +139,7 @@ Art.
 
 Widerhandlungen
 
-Zuwiderhandlungen gegen Bestimmungen dieser Verordnung werden gemäss Artikel 22 Betäubungsmittelgesetz 3
+Zuwiderhandlungen gegen Bestimmungen dieser Verordnung werden gemäss Artikel 22 Betäubungsmittelgesetz 7
 geahndet, sofern nicht im Rahmen einer Strafuntersuchung andere Bestimmungen zur Anwendung gelangen.
 Art.
 
@@ -153,5 +158,21 @@ SR 812.121
 SR 812.121.1
 
 3
+
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4294; am 1. Januar 2007 in Kraft getreten
+
+4
+
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4294; am 1. Januar 2007 in Kraft getreten
+
+5
+
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4294; am 1. Januar 2007 in Kraft getreten
+
+6
+
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4294; am 1. Januar 2007 in Kraft getreten
+
+7
 
 SR 812.121
