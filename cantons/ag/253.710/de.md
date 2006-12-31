@@ -3,194 +3,160 @@ jurisdiction: "AG"
 number: "253.710"
 title: "Dekret über die Begnadigung"
 lang: "de"
-version: "1982-01-01"
-source: "https://www.lexfind.ch/tolv/1875/de"
+version: "2007-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.710/versions/688/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/707"
-format: "pdf"
+format: "lexwork"
 ---
 
 253.710
 
-Dekret
-über die Begnadigung
-Vom 17. März 1981
+Dekret<br>über die Begnadigung
+
+Vom 17.03.1981 (Stand 01.01.2007)
 
 Der Grosse Rat des Kantons Aargau,
-gestützt auf § 19 des Gesetzes über die Strafrechtspflege (Strafprozessordnung) vom 11. November 1958 1) und § 3 des Gesetzes über die
-Begnadigung vom 17. März 1981 2),
+
+gestützt auf § 19 des Gesetzes über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958[^1], \*
+
 beschliesst:
-§ 1
-Durch Begnadigung können alle durch rechtskräftiges Urteil auferlegten Arten und
-der
-Strafen ganz oder teilweise erlassen oder die Strafen in mildere Strafarten Umfang
-Begnadigung
-umgewandelt werden (Art. 396 Abs. 1 StGB).
-2
-Der Gnadenerlass bestimmt den Umfang der Begnadigung (Art. 396
-Abs. 2 StGB).
-1
 
-§ 2
-1
-Die Begnadigung kann mit Bedingungen und Auflagen verknüpft wer- Bedingte
-Begnadigung
-den.
-und Widerruf der
-2
-Über den Widerruf der bedingten Begnadigung befindet die Behörde, Begnadigung
-welche die Begnadigung gewährt hat.
-3
-Im übrigen gelten die Bestimmungen des Art. 41 StGB über den
-bedingten Strafvollzug sinngemäss.
-§ 3
-1
-Das Begnadigungsgesuch kann vom Verurteilten, von seinem gesetzli- Begnadichen Vertreter und, mit Einwilligung des Verurteilten, von seinem Vertei- gungsgesuch
-diger oder von seinem Ehegatten gestellt werden (Art. 395 Abs. 1 StGB).
-1) SAR 251.100
-2) Durch
+###### § 1 \* Arten und Umfang der Begnadigung
 
-Fassung gemäss Ziff. IV. des Gesetzes über die Strafrechtspflege
-(Strafprozessordnung, StPO) vom 2. Juli 2002 (AGS 2002 S. 379) wurde das
-Gesetz über die Begnadigung (SAR 253.700) per 1. Januar 2003 aufgehoben.
+<sup>1</sup> Durch Begnadigung können alle durch rechtskräftiges Urteil auferlegten Strafen ganz oder teilweise erlassen oder die Strafen in mildere Strafarten umgewandelt werden (Art. 383 Abs. 1 StGB).
 
-1
+<sup>2</sup> Der Gnadenerlass bestimmt den Umfang der Begnadigung (Art. 383 Abs. 2 StGB).
 
-253.710
+###### § 2 Bedingte Begnadigung und Widerruf der Begnadigung
 
-D Begnadigung
+<sup>1</sup> Die Begnadigung kann mit Bedingungen und Auflagen verknüpft werden.
 
-Bei politischen Verbrechen und Vergehen und bei Straftaten, die mit
-einem politischen Verbrechen oder Vergehen zusammenhängen, ist überdies der Regierungsrat zur Einleitung des Begnadigungsverfahrens befugt
-(Art. 395 Abs. 2 StGB).
-3
-Wird eine in Haft umgewandelte Busse nachträglich hinterlegt, kann
-zudem das Departement des Innern 1) beantragen, es sei gnadenhalber auf
-den Vollzug der Umwandlungsstrafe zu verzichten.
-2
+<sup>2</sup> Über den Widerruf der bedingten Begnadigung befindet die Behörde, welche die Begnadigung gewährt hat.
 
-Form
+<sup>3</sup> Im Übrigen gelten die Bestimmungen des Art. 42–46 StGB über den bedingten Strafvollzug sinngemäss. \*
 
-Aufschiebende
-Wirkung
+###### § 3 Begnadigungsgesuch
 
-§ 4
-Gnadengesuche sind mit Begründung schriftlich beim Departement des
-Innern 2) einzureichen.
-§ 5
-Das Begnadigungsgesuch eines Verurteilten, der sich wegen dieser
-Sache schon in Haft befindet, hat keine aufschiebende Wirkung in Bezug
-auf den Strafvollzug.
-2
-In allen anderen Fällen kann das Departement des Innern 3) von sich aus
-oder auf begründetes Gesuch hin die aufschiebende Wirkung erteilen, sofern das Begnadigungsgesuch innert 30 Tagen nach der ersten Vorladung
-zum Strafantritt eingereicht wird oder die Aufschubsgründe erst darnach
-eintreten.
-1
+<sup>1</sup> Das Begnadigungsgesuch kann von der verurteilten Person, von deren gesetzlichen Vertretung und, mit Einwilligung der verurteilten Person, von deren Verteidigung, deren Ehegatten und Ehegattin oder deren eingetragenem Partner und eingetragenen Partnerin gestellt werden (Art. 382 Abs. 1 StGB). \*
 
-§ 6
-Vorbehandlung
-des Gesuches
+<sup>2</sup> Bei politischen Verbrechen und Vergehen und bei Straftaten, die mit einem politischen Verbrechen oder Vergehen zusammenhängen, ist überdies der Regierungsrat zur Einleitung des Begnadigungsverfahrens befugt (Art. 382 Abs. 2 StGB). \*
 
-Das Departement des Innern 4) beschafft die zur Beurteilung des Gesuches
-notwendigen Unterlagen und erstellt zuhanden der Begnadigungskommission Bericht und Antrag.
+<sup>3</sup> … \*
 
-Aktenzirkulation
+###### § 4 \* Form
 
-1
+<sup>1</sup> Gnadengesuche sind mit Begründung schriftlich beim Departement Volkswirtschaft und Inneres einzureichen.
 
-§ 7
-Der Präsident der Begnadigungskommission setzt die Akten bei mindestens drei Mitgliedern der Kommission in Zirkulation und bestimmt den
-Referenten.
-2
-Jedes dieser drei Kommissionsmitglieder erstattet schriftlich einen
-begründeten Antrag.
+###### § 5 Aufschiebende Wirkung
 
-1) Heute: Departement Volkswirtschaft und Inneres
-2) Heute: Departement Volkswirtschaft und Inneres
-3) Heute: Departement Volkswirtschaft und Inneres
-4) Heute: Departement Volkswirtschaft und Inneres
+<sup>1</sup> Das Begnadigungsgesuch eines Verurteilten, der sich wegen dieser Sache schon in Haft befindet, hat keine aufschiebende Wirkung in Bezug auf den Strafvollzug.
 
-2
+<sup>2</sup> In allen anderen Fällen kann das Departement Volkswirtschaft und Inneres von sich aus oder auf begründetes Gesuch hin die aufschiebende Wirkung erteilen, sofern das Begnadigungsgesuch innert 30 Tagen nach der ersten Vorladung zum Strafantritt eingereicht wird oder die Aufschubsgründe erst danach eintreten. \*
 
-D Begnadigung
+###### § 6 \* Vorbehandlung des Gesuches
 
-253.710
+<sup>1</sup> Das Departement Volkswirtschaft und Inneres beschafft die zur Beurteilung des Gesuchs notwendigen Unterlagen und erstellt zuhanden der Kommission für Justiz Bericht und Antrag.
 
-§ 8
-1
-Die Begnadigungskommission ist beschlussfähig, wenn wenigstens zwei Verfahren vor der
-BegnadigungsDrittel ihrer Mitglieder anwesend sind.
-kommission
-2
-Zur Behandlung eines Gesuches müssen der Referent und ein weiteres
-vorberatendes Kommissionsmitglied anwesend sein.
-3
-Zur Begnadigung oder zur Stellung eines entsprechenden Antrages an
-den Grossen Rat bedarf es der Zustimmung von zwei Dritteln der anwesenden Kommissionsmitglieder.
-§ 9
-Über die Verhandlungen der Begnadigungskommission ist ein Beschluss- Protokoll der
-Begnadigungsprotokoll zu führen.
-kommission
-§ 10
-1
-Der Präsident des Grossen Rates gibt in der Traktandenliste bekannt, Eröffnung im
-dass das Beschlussprotokoll der Begnadigungskommission und die Akten Grossen Rat
-ab sofort bei der Staatskanzlei zur Einsichtnahme aufliegen.
-2
-Am Tage der Verhandlung gibt der Präsident der Begnadigungskommission ohne weitere Angaben die Zahl der Entscheide bekannt, welche die
-Begnadigungskommission in eigener Kompetenz gefällt hat (§ 2 des
-Gesetzes über die Begnadigung), mit dem Hinweis, dass der Grosse Rat
-durch besonderen Beschluss den Entscheid über ein einzelnes oder mehrere dieser Gesuche an sich ziehen kann. Macht der Grosse Rat von diesem Recht keinen Gebrauch, bleibt es beim Entscheid der Kommission.
-3
-Hierauf eröffnet der Präsident der Begnadigungskommission in den
-Fällen, die in die ordentliche Entscheidungsbefugnis des Grossen Rates
-gehören, sowie in jenen, die der Grosse Rat gemäss Absatz 2 an sich
-gezogen hat, das Kommissionsprotokoll, indem er ohne Angaben der Personalien des Gesuchstellers die Delikte, die ausgefällte Strafe, die geltend
-gemachten Begnadigungsgründe sowie die Anträge des Departementes
-des Innern 1) und der Begnadigungskommission bekannt gibt.
-§ 11
-Der gemäss § 10 Abs. 3 eröffnete Kommissionsantrag wird vor dem Rat Begründung der
-Anträge im
-nur begründet, wenn
-Grossen Rat
-a) der Antrag der Kommission mit demjenigen des Departementes des
-Innern 2) nicht übereinstimmt, oder
+###### § 7 Aktenzirkulation
 
-1) Heute: Departement Volkswirtschaft und Inneres
-2) Heute: Departement Volkswirtschaft und Inneres
+<sup>1</sup> Der Präsident der Kommission für Justiz setzt die Akten bei mindestens drei Mitgliedern der Kommission in Zirkulation und bestimmt den Referenten. \*
 
-3
+<sup>2</sup> Jedes dieser drei Kommissionsmitglieder erstattet schriftlich einen begründeten Antrag.
 
-253.710
+###### § 8 Verfahren vor der Kommission für Justiz
 
-D Begnadigung
+<sup>1</sup> Die Kommission für Justiz ist beschlussfähig, wenn wenigstens zwei Drittel ihrer Mitglieder anwesend sind. \*
 
-b)
-c)
+<sup>2</sup> Zur Behandlung eines Gesuches müssen der Referent und ein weiteres vorberatendes Kommissionsmitglied anwesend sein.
 
-Eröffnung des
-Entscheides
+<sup>3</sup> Zur Begnadigung oder zur Stellung eines entsprechenden Antrages an den Grossen Rat bedarf es der Zustimmung von zwei Dritteln der anwesenden Kommissionsmitglieder.
 
-Inkrafttreten
+###### § 9 \* Protokoll der Kommission für Justiz
 
-ein Mitglied des Grossen Rates dies schriftlich oder mündlich verlangt, oder
-die Kommission in Fällen, die in die ordentliche Zuständigkeit des
-Grossen Rates fallen, einen entsprechenden Beschluss gefasst hat.
+<sup>1</sup> Über die Verhandlung der Kommission für Justiz ist ein Beschlussprotokoll zu führen.
 
-§ 12
-1
-Der Entscheid wird dem Gesuchsteller ohne Begründung schriftlich
-eröffnet.
-2
-Die Entscheide des Grossen Rates eröffnet die Staatskanzlei, jene der
-Begnadigungskommission deren Präsident.
-§ 13
-Dieses Dekret wird vom Regierungsrat zusammen mit dem Gesetz über
-die Begnadigung vom 17. März 1981 1) in Kraft gesetzt und ist in der
-Gesetzessammlung zu publizieren.
-Inkrafttreten: 1. Januar 1982 2)
+###### § 10 \* Eröffnung im Grossen Rat
 
-1) SAR 253.700
-2) RRB vom 14. Dezember 1981 (AGS Bd. 10 S. 560).
+<sup>1</sup> Der Präsident des Grossen Rates gibt in der Traktandenliste bekannt, dass das Beschlussprotokoll der Kommission für Justiz und die Akten ab sofort beim Parlamentsdienst zur Einsichtnahme aufliegen.
 
-4
+<sup>2</sup> Am Tag der Verhandlung gibt der Präsident der Kommission für Justiz ohne weitere Angaben die Zahl der Entscheide bekannt, welche die Kommission in eigener Kompetenz gefällt hat (§ 19 Abs. 1<sup>bis</sup> der Strafprozessordnung, StPO), mit dem Hinweis, dass der Grosse Rat durch besonderen Beschluss den Entscheid über ein einzelnes oder mehrere dieser Gesuche an sich ziehen kann. Macht der Grosse Rat von diesem Recht keinen Gebrauch, bleibt es beim Entscheid der Kommission.
+
+<sup>3</sup> Hierauf eröffnet der Präsident der Kommission für Justiz in den Fällen, die in die ordentliche Entscheidungsbefugnis des Grossen Rates gehören, sowie in jenen, die der Grosse Rat gemäss Absatz 2 an sich gezogen hat, das Kommissionsprotokoll, indem er ohne Angaben der Personalien des Gesuchstellers die Delikte, die ausgefällte Strafe, die geltend gemachten Begnadigungsgründe sowie die Anträge des Departements Volkswirtschaft und Inneres und der Kommission für Justiz bekannt gibt.
+
+###### § 11 Begründung der Anträge im Grossen Rat
+
+<sup>1</sup> Der gemäss § 10 Abs. 3 eröffnete Kommissionsantrag wird vor dem Rat nur begründet, wenn
+
+- a) \* der Antrag der Kommission mit demjenigen des Departements Volkswirtschaft und Inneres nicht übereinstimmt, oder
+- b) ein Mitglied des Grossen Rates dies schriftlich oder mündlich verlangt, oder
+- c) die Kommission in Fällen, die in die ordentliche Zuständigkeit des Grossen Rates fallen, einen entsprechenden Beschluss gefasst hat.
+
+###### § 12 Eröffnung des Entscheides
+
+<sup>1</sup> Der Entscheid wird dem Gesuchsteller ohne Begründung schriftlich eröffnet.
+
+<sup>2</sup> Die Entscheide des Grossen Rates eröffnet der Parlamentsdienst, jene der Kommission für Justiz deren Präsident. \*
+
+###### § 13 Inkrafttreten
+
+<sup>1</sup> Dieses Dekret wird vom Regierungsrat zusammen mit dem Gesetz über die Begnadigung vom 17. März 1981[^2] in Kraft gesetzt und ist in der Gesetzessammlung zu publizieren.
+
+Aarau, den 17. März 1981
+
+Präsident des Grossen Rates
+
+Müller
+
+Staatsschreiber
+
+Sieber
+
+*Inkrafttreten: 1. Januar 1982*[^3]
+
+Bd. 10 S. 556
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 17.03.1981 | 01.01.1982 | Erlass | Erstfassung | Bd. 10 S. 556 |
+| 14.11.2006 | 01.01.2007 | Ingress | geändert | 2006 S. 254 |
+| 14.11.2006 | 01.01.2007 | § 1 | totalrevidiert | 2006 S. 254 |
+| 14.11.2006 | 01.01.2007 | § 2 Abs. 3 | geändert | 2006 S. 254 |
+| 14.11.2006 | 01.01.2007 | § 3 Abs. 1 | geändert | 2006 S. 254 |
+| 14.11.2006 | 01.01.2007 | § 3 Abs. 2 | geändert | 2006 S. 255 |
+| 14.11.2006 | 01.01.2007 | § 3 Abs. 3 | aufgehoben | 2006 S. 255 |
+| 14.11.2006 | 01.01.2007 | § 4 | totalrevidiert | 2006 S. 255 |
+| 14.11.2006 | 01.01.2007 | § 5 Abs. 2 | geändert | 2006 S. 255 |
+| 14.11.2006 | 01.01.2007 | § 6 | totalrevidiert | 2006 S. 255 |
+| 14.11.2006 | 01.01.2007 | § 7 Abs. 1 | geändert | 2006 S. 255 |
+| 14.11.2006 | 01.01.2007 | § 8 Abs. 1 | geändert | 2006 S. 255 |
+| 14.11.2006 | 01.01.2007 | § 9 | totalrevidiert | 2006 S. 255 |
+| 14.11.2006 | 01.01.2007 | § 10 | totalrevidiert | 2006 S. 256 |
+| 14.11.2006 | 01.01.2007 | § 11 Abs. 1, lit. a) | geändert | 2006 S. 256 |
+| 14.11.2006 | 01.01.2007 | § 12 Abs. 2 | geändert | 2006 S. 256 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.03.1981 | 01.01.1982 | Erstfassung | Bd. 10 S. 556 |
+| Ingress | 14.11.2006 | 01.01.2007 | geändert | 2006 S. 254 |
+| § 1 | 14.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 254 |
+| § 2 Abs. 3 | 14.11.2006 | 01.01.2007 | geändert | 2006 S. 254 |
+| § 3 Abs. 1 | 14.11.2006 | 01.01.2007 | geändert | 2006 S. 254 |
+| § 3 Abs. 2 | 14.11.2006 | 01.01.2007 | geändert | 2006 S. 255 |
+| § 3 Abs. 3 | 14.11.2006 | 01.01.2007 | aufgehoben | 2006 S. 255 |
+| § 4 | 14.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 255 |
+| § 5 Abs. 2 | 14.11.2006 | 01.01.2007 | geändert | 2006 S. 255 |
+| § 6 | 14.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 255 |
+| § 7 Abs. 1 | 14.11.2006 | 01.01.2007 | geändert | 2006 S. 255 |
+| § 8 Abs. 1 | 14.11.2006 | 01.01.2007 | geändert | 2006 S. 255 |
+| § 9 | 14.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 255 |
+| § 10 | 14.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 256 |
+| § 11 Abs. 1, lit. a) | 14.11.2006 | 01.01.2007 | geändert | 2006 S. 256 |
+| § 12 Abs. 2 | 14.11.2006 | 01.01.2007 | geändert | 2006 S. 256 |
+
+[^1]: SAR 251.100
+[^2]: SAR 253.700
+[^3]: RRB vom 14. Dezember 1981 (AGS Bd. 10 S. 560)
