@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "810.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/70771/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/70773/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14017"
 format: "pdf"
 ---
@@ -265,8 +265,8 @@ geben.
 verweigert werden, wenn besonders schützenswerte Interessen Dritter dies erfordern.
 3 Drittpersonen darf nur mit Zustimmung des Patienten Einsicht in die Krankengeschichte oder Auskunft über seinen Gesundheitszustand
 
-gewährt werden. Diese Zustimmung wird beim Ehegatten oder Lebenspartner und in Notfällen auch bei den nächsten Angehörigen vermutet,
-wenn sich der Patient nicht anderweitig geäussert hat oder sich aus den Umständen etwas anderes ergibt.
+gewährt werden. Diese Zustimmung wird beim Ehegatten, beim eingetragenen Partner oder Lebenspartner und in Notfällen auch bei den
+nächsten Angehörigen vermutet, wenn sich der Patient nicht anderweitig geäussert hat oder sich aus den Umständen etwas anderes ergibt. 16)
 4 Einzelheiten, namentlich über den Inhalt, die Aufbewahrung und Herausgabe der Krankengeschichte und die Ausübung des Einsichtsrechts
 
 regelt der Regierungsrat durch Verordnung.
@@ -512,3 +512,5 @@ Amtsblatt 1970, S. 1798; Rechtsbuch 1964, Nr. 113
 (Amtsblatt 2004, S. 707, S. 1263).
 15) Aufgehoben durch G vom 22. November 2004, in Kraft getreten am 1. Januar
 2006 (Amtsblatt 2005, S. 1763, S. 1775).
+16) Fassung gemäss G vom 3. Juli 2006, in Kraft getreten am 1. Januar 2007
+(Amtsblatt 2006, S. 929, S. 1547).
