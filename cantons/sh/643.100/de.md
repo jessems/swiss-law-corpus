@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "643.100"
 title: "Gesetz über die Erbschafts- und Schenkungssteuer"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/71580/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/71582/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14166"
 format: "pdf"
 ---
@@ -43,9 +43,9 @@ d) Personalvorsorgeeinrichtungen von Unternehmen mit Sitz oder Betriebsstätte i
 ausschliesslich der Personalvorsorge dienen;
 e) juristische Personen im Kanton Schaffhausen, die in der Schweiz oder im gesamtschweizerischen Interesse ausschliesslich öffentliche,
 religiöse, erzieherische oder gemeinnützige Zwecke verfolgen;
-3) die Ehegatten sowie die Nachkommen, Adoptiv- und Stiefkinder. Den Nachkommen gleichgestellt sind Pflegekinder, sofern das
 f)
-Pflegeverhältnis mindestens zwei Jahre ununterbrochen gedauert hat.
+die Ehegatten, die eingetragenen Partner sowie die Nachkommen, Adoptiv- und Stiefkinder. Den Nachkommen gleichgestellt sind
+Pflegekinder, sofern das Pflegeverhältnis mindestens zwei Jahre ununterbrochen gedauert hat. 18)
 2 Vermögensanfälle und Zuwendungen an andere Kantone und an ausserkantonale Gemeinden sowie an ausserkantonale juristische Personen für
 
 ausschliesslich öffentliche, religiöse, erzieherische oder gemeinnützige Zwecke sind steuerfrei, wenn die Kantone Gegenrecht halten. Zum
@@ -229,10 +229,14 @@ den fünffachen Betrag. 7)
 erhält, auch wenn ein Teil nicht im Kanton steuerpflichtig ist.
 5 Macht der Erblasser oder Schenker dem gleichen Empfänger mehrere Zuwendungen, so wird auf den Gesamtbetrag der Zuwendung abgestellt.
 
-Art. 13
+Art. 13 17)
 Vor- und Nacherbe
+1 Der Vorerbe versteuert beim Anfall nach seinem Verwandtschaftsgrad zum Erblasser den kapitalisierten Ertrag des Nachlasses.
+2 Der Vorerbe entrichtet beim Anfall nach seinem Verwandtschaftsgrad zum Erblasser die ordentliche Steuer, sofern der Nacherbe auf den
 
-Vorerbe und Nacherbe entrichten je beim Anfall die Steuer nach ihrem Verwandtschaftsgrad zum Erblasser.
+Überrest gesetzt ist.
+3 Erwirbt der Vorerbe zufolge Wegfalls des Nacherben den Nachlass endgültig, so entrichtet er hiefür die ordentliche Steuer.
+4 Der Nacherbe entrichtet beim Anfall die Steuer nach seinem Verwandtschaftsgrad zum Erblasser.
 
 IV.
 
@@ -247,10 +251,10 @@ Art. 15
 Meldepflicht
 
 Schenker, Beschenkte und Grundbuchamt haben der Erbschaftsbehörde des Wohnsitzes des Schenkers innert dreissig Tagen seit dem
+
 Vermögensübergang schriftlich Mitteilung zu machen. Die Meldepflicht wird erfüllt durch Abgabe der Steuererklärung oder der
 Handänderungsmitteilung.
 Art. 16
-
 Veranlagungs-verjährung
 1 Das Recht, eine Veranlagung einzuleiten, verfällt, vorbehältlich des Artikels 25 Abs. 2 und 3, fünf Jahre nach Ablauf des Jahres, in dem der
 
@@ -312,13 +316,13 @@ befreit nicht von der Pflicht, Verzugszinsen zu bezahlen.
 Art. 23
 Zahlungspflicht, Haftung
 1 Die Steuer ist vom Erben, Vermächtnisnehmer, Beschenkten oder Begünstigten zu bezahlen.
+
 2 Sind die Vermögensanfälle und Zuwendungen mit einer Nutzniessung belastet, so sind die Steuern aus dem Nutzniessungsvermögen zu
 
 entrichten.
 3 Für die Schenkungssteuer haftet auch der Schenker, wenn die Steuer beim Beschenkten uneinbringlich ist. In diesen Fällen findet Art. 10 keine
 
 Anwendung.
-
 Art. 24 16)
 Art. 25
 Bezugsverjährung
@@ -384,7 +388,6 @@ Fussnoten:
 Amtsblatt 1977, S. 1443; Rechtsbuch 1964, Nr. 41
 1) SHR 101.000.
 2) Aufgehoben durch G vom 20. Mai 1996, in Kraft getreten am 1. Januar 1997
-
 (Amtsblatt 1996, S. 1641).
 3) Fassung gemäss G vom 15. Dezember 1991, in Kraft getreten am 16.
 Dezember 1991 (Amtsblatt 1992, S. 24).
@@ -410,3 +413,5 @@ am 16. Dezember 1991 (Amtsblatt 1992, S. 24).
 2004 (Amtsblatt 2003, S. 1387; 2004 S. 33)
 17) Fassung gemäss G vom 20. März 2006, in Kraft getreten am 1. Juli 2006
 (Amtsblatt 2006, S. 395, S. 848).
+18) Fassung gemäss G vom 3. Juli 2006, in Kraft getreten am 1. Januar 2007
+(Amtsblatt 2006, S. 929, S. 1547, S. 1825).
