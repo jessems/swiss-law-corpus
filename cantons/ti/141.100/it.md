@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "141.100"
 title: "Legge sulla cittadinanza ticinese e sull’attinenza comunale"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/120934/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/120937/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21885"
 format: "pdf"
 ---
@@ -120,6 +120,10 @@ coniugale è ricevibile anche se soltanto una soddisfa le condizioni di cui alla
 risieda da almeno tre anni nel Cantone.
 3I termini previsti nel cpv. 2 si applicano anche al richiedente il cui coniuge è già stato naturalizzato
 individualmente.
+4
+I cpv. 2 e 3 sono applicabili inoltre per analogia alle coppie di partner stranieri che vivono in unione
+domestica registrata e al partner straniero che vive da almeno tre anni in unione domestica registrata,
+costituita con un partner svizzero.3)
 II. Concessione dell’attinenza comunale
 Requisiti
 Art. 13
@@ -127,10 +131,11 @@ L’attinenza comunale può essere concessa dal comune in cui il richiedente ha 
 tre anni, dei quali ininterrottamente gli ultimi due precedenti la domanda.
 III. Idoneità
 Art. 14
+
 La cittadinanza cantonale e l’attinenza comunale possono essere conferite a uno straniero se è
+
 integrato nella comunità ticinese e idoneo della concessione.
 IV. Procedura
-
 1. Domanda al Municipio
 1Lo straniero che intende chiedere la cittadinanza cantonale e l’attinenza comunale, e con ciò la
 Art. 15
@@ -161,11 +166,11 @@ Art. 19
 Conferita l’attinenza comunale e rilasciata l’autorizzazione federale, il Gran Consiglio si
 pronuncia inappellabilmente sulla concessione della cittadinanza cantonale.
 C. Tasse:
-I. tassa comunale3)
-Art. 204) Per le procedure di concessione dell’attinenza comunale ai confederati e agli stranieri, l’autorità
+I. tassa comunale4)
+Art. 205) Per le procedure di concessione dell’attinenza comunale ai confederati e agli stranieri, l’autorità
 comunale competente preleva una tassa che copra le spese causate.
-II. tassa cantonale5)
-Art. 216)
+II. tassa cantonale6)
+Art. 217)
 Per le procedure di concessione della cittadinanza cantonale ai confederati e agli stranieri,
 l’autorità cantonale competente preleva una tassa che copra le spese causate. Il regolamento
 d’applicazione ne stabilisce l’importo.
@@ -180,20 +185,20 @@ frequentato la scuola ticinese.
 2Nel calcolo degli otto anni di residenza, il tempo che il richiedente ha trascorso in Ticino tra i dieci e i venti
 anni compiuti è computato due volte.
 3
-La cittadinanza agevolata cantonale è concessa dal Consiglio di Stato. 7)
+La cittadinanza agevolata cantonale è concessa dal Consiglio di Stato. 8)
 4Il comune di attinenza, che è quello in cui il richiedente ha risieduto ininterrottamente durante gli ultimi due
 anni precedenti la domanda, deve essere sentito in via consultiva; esso svolge l’accertamento previsto
 dall’art. 9 cpv. 1.
 5
 L’autorità cantonale e comunale prelevano ciascuna una tassa che copra tutte le spese causate. Il
-regolamento d’applicazione stabilisce l’importo della tassa cantonale.8)
+regolamento d’applicazione stabilisce l’importo della tassa cantonale.9)
 B. Stranieri
 I. Acquisto della cittadinanza in via agevolata
+
 e reintegrazione secondo il diritto federale
 Art. 23
 L’acquisto in via agevolata e la reintegrazione nella cittadinanza cantonale e nell’attinenza
 comunale di uno straniero che ha perso la cittadinanza svizzera sono disciplinate dalla legge federale,
-
 riservato l’art. 24.
 II. Acquisto della cittadinanza in via
 agevolata secondo il diritto cantonale
@@ -202,13 +207,13 @@ Art. 24
 possono acquistare in via agevolata la cittadinanza cantonale se ne fanno domanda entro i ventidue anni
 compiuti.
 2
-La cittadinanza agevolata cantonale è concessa dal Consiglio di Stato. 9)
+La cittadinanza agevolata cantonale è concessa dal Consiglio di Stato. 10)
 3Il comune di attinenza, che è quello in cui il richiedente ha risieduto ininterrottamente durante gli ultimi tre
 anni precedenti la domanda, dev’essere sentito in via consultiva; esso svolge l’accertamento previsto
 dall’art. 16 cpv. 1.
 4
 Le autorità cantonale e comunale prelevano ciascuna una tassa che copra tutte le spese causate. Il
-regolamento d’applicazione stabilisce l’importo della tassa cantonale.10)
+regolamento d’applicazione stabilisce l’importo della tassa cantonale.11)
 A. Reintegrazione secondo il diritto cantonale
 1Chi ha rinunciato alla cittadinanza cantonale e all’attinenza comunale in seguito a
 Art. 25
@@ -250,14 +255,14 @@ legge per l’acquisto della cittadinanza in via ordinaria o agevolata.
 CAPITOLO IV
 Perdita della cittadinanza per rinuncia, svincolo o revoca
 A. Rinuncia
-1Il ticinese che è nel contempo cittadino di un altro Cantone può rinunciare alla cittadinanza
 Art. 30
+
+1Il ticinese che è nel contempo cittadino di un altro Cantone può rinunciare alla cittadinanza
+
 ticinese e all’attinenza comunale.
 2Il ticinese che è in possesso di più attinenze comunali può rinunciare a una o più delle stesse, purché ne
 conservi una.
-
 3La rinuncia all’attinenza comunale e alla cittadinanza cantonale si estende ai ﬁgli minorenni del richiedente
-
 posti sotto la sua autorità parentale; i ﬁgli di oltre sedici anni non sono tuttavia compresi nella rinuncia se
 non vi consentono per iscritto.
 B. Svincolo dalla cittadinanza svizzera
@@ -315,12 +320,14 @@ Il Consiglio di Stato è competente:
 a)
 a formulare all’autorità federale il consenso del Cantone all’annullamento dell’acquisto della
 cittadinanza o di una reintegrazione;
-b) a pronunciare l’annullamento dell’acquisto della cittadinanza nei casi previsti dalla legge federale;
-c) a formulare all’autorità federale il consenso del Cantone in una procedura di revoca della cittadinanza
-in virtù della legge federale;
 
+b)
+c)
 d)
 
+a pronunciare l’annullamento dell’acquisto della cittadinanza nei casi previsti dalla legge federale;
+a formulare all’autorità federale il consenso del Cantone in una procedura di revoca della cittadinanza
+in virtù della legge federale;
 a decidere, d’uﬃcio o su domanda, in caso di dubbio sulla cittadinanza cantonale e sull’attinenza
 comunale.
 
@@ -338,20 +345,20 @@ Art. 41
 Sono legittimati a ricorrere al Tribunale federale o al Consiglio federale il Consiglio di Stato per il
 Cantone e il Municipio per il comune, nei casi previsti dalla legge federale.
 TITOLO V
-Protezione giuridica11)
+Protezione giuridica12)
 Ricorso alla Camera civile del Tribunale di appello
-Art. 41a12) Contro le decisioni del Consiglio di Stato in materia di annullamento dell'acquisto della
+Art. 41a13) Contro le decisioni del Consiglio di Stato in materia di annullamento dell'acquisto della
 cittadinanza, di svincolo dalla cittadinanza svizzera e di accertamento in caso di dubbio sulla cittadinanza
 cantonale e sull'attinenza comunale è dato ricorso alla Camera civile del Tribunale di appello; sono
 applicabili le disposizioni della legge di procedura per le cause amministrative.
-TITOLO VI13)
+TITOLO VI14)
 Disposizioni transitorie e finali
-A. Competenze del Consiglio di Stato 14)
+A. Competenze del Consiglio di Stato 15)
 1Il Consiglio di Stato emana il regolamento di applicazione della legge.
 Art. 42
 2Il Consiglio di Stato emana le norme d’applicazione alla legislazione federale in materia di documenti di
-frontiera.15)
-3Il Consiglio di Stato emana le norme d’applicazione alla legislazione federale in materia di atto d’origine. 16)
+frontiera.16)
+3Il Consiglio di Stato emana le norme d’applicazione alla legislazione federale in materia di atto d’origine. 17)
 B. Abrogazione della legge anteriore
 Art. 43
 La legge abroga quella sull’acquisto e la perdita della cittadinanza ticinese e dell’attinenza
@@ -365,10 +372,9 @@ C. Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la legge è pubblicata nel Bollettino
 Art. 45
 ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato stabilisce la data dell’entrata in vigore. 17)
+2Il Consiglio di Stato stabilisce la data dell’entrata in vigore. 18)
 
 Pubblicato nel BU 1995, 471.
-
 Note:
 1)
 
@@ -380,60 +386,64 @@ Art. modificato dalla L 9.6.1997; in vigore dal 22.7.1997 - BU 1997, 372.
 
 3)
 
-Nota marginale modificata dalla L 28.11.2005; in vigore dal 1.1.2006 - BU 2006, 29.
+Cpv. introdotto dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 575.
 
 4)
 
-Art. modificato dalla L 28.11.2005; in vigore dal 1.1.2006 - BU 2006, 29.
+Nota marginale modificata dalla L 28.11.2005; in vigore dal 1.1.2006 - BU 2006, 29.
 
 5)
 
-Nota marginale modificata dalla L 28.11.2005; in vigore dal 1.1.2006 - BU 2006, 29.
+Art. modificato dalla L 28.11.2005; in vigore dal 1.1.2006 - BU 2006, 29.
 
 6)
 
-Art. modificato dalla L 28.11.2005; in vigore dal 1.1.2006 - BU 2006, 29.
+Nota marginale modificata dalla L 28.11.2005; in vigore dal 1.1.2006 - BU 2006, 29.
 
 7)
 
-Cpv. modificato dalla L 28.11.2005; in vigore dal 1.1.2006 - BU 2006, 29.
+Art. modificato dalla L 28.11.2005; in vigore dal 1.1.2006 - BU 2006, 29.
 
 8)
 
-Cpv. introdotto dalla L 28.11.2005; in vigore dal 1.1.2006 - BU 2006, 29.
+Cpv. modificato dalla L 28.11.2005; in vigore dal 1.1.2006 - BU 2006, 29.
 
 9)
 
-Cpv. modificato dalla L 28.11.2005; in vigore dal 1.1.2006 - BU 2006, 29.
+Cpv. introdotto dalla L 28.11.2005; in vigore dal 1.1.2006 - BU 2006, 29.
 
 10)
 
-Cpv. introdotto dalla L 28.11.2005; in vigore dal 1.1.2006 - BU 2006, 29.
+Cpv. modificato dalla L 28.11.2005; in vigore dal 1.1.2006 - BU 2006, 29.
 
 11)
 
-Titolo modificato dalla L 12.3.1997; in vigore dal 9.5.1997 - BU 1997, 211.
+Cpv. introdotto dalla L 28.11.2005; in vigore dal 1.1.2006 - BU 2006, 29.
 
 12)
 
-Art. introdotto dalla L 12.3.1997; in vigore dal 9.5.1997 - BU 1997, 211.
+Titolo modificato dalla L 12.3.1997; in vigore dal 9.5.1997 - BU 1997, 211.
 
 13)
 
-Numero del titolo modificato dalla L 12.3.1997; in vigore dal 9.5.1997 - BU 1997, 211.
+Art. introdotto dalla L 12.3.1997; in vigore dal 9.5.1997 - BU 1997, 211.
 
 14)
 
-Nota marginale modificata dalla L 9.6.1997; in vigore dal 22.7.1997 - BU 1997, 372.
+Numero del titolo modificato dalla L 12.3.1997; in vigore dal 9.5.1997 - BU 1997, 211.
 
 15)
 
-Cpv. introdotto dalla L 9.6.1997; in vigore dal 22.7.1997 - BU 1997, 372.
+Nota marginale modificata dalla L 9.6.1997; in vigore dal 22.7.1997 - BU 1997, 372.
 
 16)
 
 Cpv. introdotto dalla L 9.6.1997; in vigore dal 22.7.1997 - BU 1997, 372.
 
 17)
+
+Cpv. introdotto dalla L 9.6.1997; in vigore dal 22.7.1997 - BU 1997, 372.
+
+18)
 
 Entrata in vigore: 1° gennaio 1996 - BU 1995, 471.
