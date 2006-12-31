@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/178"
 title: "Ordinanza dell' 11 aprile 2001 sugli emolumenti del Museo nazionale svizzero (Ordinanza sugli emolumenti del MNS, Ose-MNS)"
 short: "Ose-MNS"
 lang: "it"
-version: "2001-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/178/20010501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-178-20010501-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/178/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-178-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,11 @@ sugli emolumenti del Museo nazionale svizzero
 432.39
 
 (Ordinanza sugli emolumenti del MNS, Oem-MNS)
-Dell’11 aprile 2001 (Stato 15 maggio 2001)
+Dell’11 aprile 2001 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
-visto l’articolo 4 della legge federale del 4 ottobre 19741 a sostegno di provvedimenti per migliorare le finanze federali,
+visto l’articolo 4 della legge federale del 4 ottobre 19741 a sostegno
+di provvedimenti per migliorare le finanze federali,
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -46,8 +47,8 @@ Esenzione dagli emolumenti
 
 ché altri organi che svolgono compiti pubblici non sono tenuti a pagare gli emolumenti, se utilizzano essi stessi una prestazione.
 2 Non sono tenute a pagare un emolumento nemmeno le istituzioni estere pubbliche
-
-e private le cui finalità sono paragonabili a quella del Museo nazionale. Restano riservate disposizioni divergenti in accordi di cooperazione internazionale.
+e private le cui finalità sono paragonabili a quella del Museo nazionale. Restano
+riservate disposizioni divergenti in accordi di cooperazione internazionale.
 3 Chiunque è esentato dall’obbligo di pagare gli emolumenti può essere tenuto a
 
 rimborsare le spese.
@@ -106,7 +107,8 @@ oggetti nonché di questioni museografiche in genere;
 
 f.
 
-lavori di laboratorio e di officina, nella misura in cui non figurano già in altre tariffe;
+lavori di laboratorio e di officina, nella misura in cui non figurano già in
+altre tariffe;
 
 g.
 
@@ -124,7 +126,7 @@ riproduzioni.
 
 a.
 
-il costo delle ore di lavoro (art. 5 cpv. 1 lett. a-g);
+il costo delle ore di lavoro (art. 5 cpv. 1 lett. a–g);
 
 b.
 
@@ -170,7 +172,8 @@ Museo nazionale svizzero - Emolumenti
 
 c.
 
-spese postali, telefoniche, di fax e di telex nonché altre spese legate alla comunicazione;
+spese postali, telefoniche, di fax e di telex nonché altre spese legate alla
+comunicazione;
 
 d.
 
@@ -217,7 +220,9 @@ gono le finalità e i compiti del Museo nazionale o di altre istituzioni della C
 3 Oltre alle riduzioni concesse ai bambini, ai giovani e alle famiglie, alle persone in
 
 formazione o in servizio militare nonché ai beneficiari di rendite AI e PC, è previsto
-l’esonero dagli emolumenti per determinati visitatori o gruppi di visitatori, se la visita è determinata dalla formazione o dalla specializzazione o da altre ragioni valide.
+l’esonero dagli emolumenti per determinati visitatori o gruppi di visitatori, se la
+visita è determinata dalla formazione o dalla specializzazione o da altre ragioni
+valide.
 4 Se il Museo nazionale stipula un contratto di sponsorizzazione con un’istituzione,
 
 esso può applicare la riduzione o l’esonero da singoli emolumenti quale contropartita.
@@ -243,15 +248,16 @@ singole mostre temporanee vengono realizzate insieme ad altre istituzioni
 nazionali o internazionali (allegato 1).
 
 2 Per i lavori commissionati a terzi il Museo nazionale può fatturare, oltre alle spese,
+
 un supplemento amministrativo del 20 per cento ai sensi dell’articolo 6.
 
 3
 
 432.39
 
-Art. 9
-
 Archivi. Biblioteche. Musei
+
+Art. 9
 
 Preventivo
 
@@ -266,17 +272,12 @@ assoggettata, in particolare se essa è in mora o domiciliata all’estero.
 2 Se l’esecuzione di una prestazione è dispendiosa in termini di tempo può essere
 
 richiesto un anticipo prima di decidere sull’ammontare dell’emolumento.
-Art. 11
+Art. 113
 
-Decisione; rimedi giuridici
+Decisione
 
-1 Il Museo nazionale decide l’ammontare degli emolumenti non appena la presta-
-
-zione è stata fornita.
-2 La decisione sugli emolumenti può essere impugnata presentando ricorso entro 30
-
-giorni al Dipartimento federale dell’interno. Sono applicabili le disposizioni della
-procedura amministrativa federale.
+Il Museo nazionale decide l’ammontare degli emolumenti appena la prestazione è
+fornita.
 Art. 12
 
 Esigibilità
@@ -310,7 +311,13 @@ Prescrizione
 
 tesa presso i debitori.
 
+3
+
 4
+
+Nuovo testo giusta il n. II 31dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 
 Museo nazionale svizzero - Emolumenti
 
@@ -321,7 +328,7 @@ Art. 15
 
 Abrogazione del diritto previgente
 
-L’ordinanza del 17 marzo 19863 sugli emolumenti del Museo nazionale svizzero è
+L’ordinanza del 17 marzo 19864 sugli emolumenti del Museo nazionale svizzero è
 abrogata.
 Art. 16
 
@@ -329,7 +336,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2001.
 
-3
+4
 
 [RU 1986 570, 1995 all. 1 n. 4]
 
@@ -426,12 +433,6 @@ b.
 
 i privati, se la visita è guidata da personale permanente.
 
-7
-
-432.39
-
-Archivi. Biblioteche. Musei
-
 II. Casa della corporazione Zur Meisen, Zurigo
 1. Ammissione a mostre permanenti e temporanee
 Bambini e giovani fino a 16 anni
@@ -471,6 +472,8 @@ Gruppi di 25 persone circa
 Emolumenti per visite guidate:
 Costo orario di una guida
 
+Fr.
+
 Privati
 Scuole
 
@@ -478,9 +481,6 @@ Scuole
 60.–
 
 Sono tenuti a pagare solo l’emolumento per l’entrata in conformità al numero 1:
-
-8
-
 a.
 
 le scuole militari e i corsi militari;
@@ -489,9 +489,11 @@ b.
 
 i privati, se la visita è guidata da personale permanente.
 
+7
+
 432.39
 
-Museo nazionale svizzero - Emolumenti
+Archivi. Biblioteche. Musei
 
 III. Museo dell’abitazione Bärengasse, Zurigo
 1. Ammissione a mostre permanenti e temporanee
@@ -545,6 +547,8 @@ Gruppi di 25 persone circa
 Emolumenti per visite guidate:
 Costo orario di una guida
 
+Fr.
+
 Privati
 Scuole
 
@@ -552,6 +556,9 @@ Scuole
 60.–
 
 Sono tenuti a pagare solo l’emolumento per l’entrata in conformità al numero 1:
+
+8
+
 a.
 
 le scuole militari e i corsi militari;
@@ -560,11 +567,9 @@ b.
 
 i privati, se la visita è guidata da personale permanente.
 
-9
-
 432.39
 
-Archivi. Biblioteche. Musei
+Museo nazionale svizzero - Emolumenti
 
 IV. Castello di Prangins
 1. Ammissione a mostre permanenti e temporanee
@@ -626,6 +631,8 @@ Gruppi di 25 persone circa
 Emolumenti per visite guidate:
 Costo orario di una guida
 
+Fr.
+
 Privati
 Scuole
 
@@ -633,9 +640,6 @@ Scuole
 60.–
 
 Sono tenuti a pagare solo l’emolumento per l’entrata in conformità al numero 1:
-
-10
-
 a.
 
 le scuole militari e i corsi militari;
@@ -643,10 +647,11 @@ le scuole militari e i corsi militari;
 b.
 
 i privati, se la visita è guidata da personale permanente.
+9
 
 432.39
 
-Museo nazionale svizzero - Emolumenti
+Archivi. Biblioteche. Musei
 
 V. Castello di Wildegg
 1. Ammissione a mostre permanenti e temporanee
@@ -681,6 +686,8 @@ Gruppi di oltre 15 persone (senza guida)
 Emolumenti per visite guidate:
 Costo orario di una guida
 
+Fr.
+
 Privati
 Scuole
 
@@ -695,12 +702,6 @@ le scuole militari e i corsi militari;
 b.
 
 i privati, se la visita è guidata da personale permanente.
-
-11
-
-432.39
-
-Archivi. Biblioteche. Musei
 
 VI. Forum della storia svizzera, Svitto
 1. Ammissione a mostre permanenti e temporanee
@@ -719,6 +720,13 @@ Soci e membri onorari delle seguenti organizzazioni:
 – Association des Amis du Château de Prangins
 – Associazione dei musei svizzeri (AMS)
 – Conseil International des Musées (ICOM)
+
+10
+
+432.39
+
+Museo nazionale svizzero - Emolumenti
+
 Combinazione mostra permanente e mostra temporanea
 Adulti
 AVS, AI, militari, studenti, scolari (con tessera)
@@ -744,7 +752,7 @@ Per accompagnatore di scolaresca
 Al di fuori dell’orario d’apertura
 Spese in caso di disdetta (meno di 24 ore prima)
 
-12
+Fr.
 
 supplemento
 
@@ -753,10 +761,6 @@ supplemento
 3.–
 50.–
 30.–
-
-432.39
-
-Museo nazionale svizzero - Emolumenti
 
 VII. Museo degli automi musicali, Seewen SO
 1. Ammissione a mostre permanenti e temporanee
@@ -776,24 +780,31 @@ Soci e membri onorari delle seguenti organizzazioni:
 – Associazione dei musei svizzeri (AMS)
 – Conseil International des Musées (ICOM)
 Mostra permanente
-
-Fr.
-
 Bambini
 Adulti
 Famiglie
 AVS, AI, militari, studenti, scolari (con tessera)
 Gruppi di oltre 15 persone (senza guida)
 
+Fr.
+
 5.–
 10.–
 25.–
 8.–
 
+11
+
+432.39
+
+Archivi. Biblioteche. Musei
+
 2. Visite guidate
 Gruppi di 25 persone circa
 Emolumenti per visite guidate:
 Costo orario di una guida
+
+Fr.
 
 Privati
 Scuole
@@ -802,6 +813,9 @@ Scuole
 75.–
 
 Sono tenuti a pagare solo l’emolumento per l’entrata in conformità al numero 1:
+
+12
+
 a.
 
 le scuole militari e i corsi militari;
@@ -811,11 +825,9 @@ b.
 i privati, se la visita è guidata da personale permanente al di fuori dell’orario
 di lavoro.
 
-13
-
 432.39
 
-Archivi. Biblioteche. Musei
+Museo nazionale svizzero - Emolumenti
 
 Allegato 2
 
@@ -824,38 +836,53 @@ I. Impiego di personale
 
 Fr.
 
-1. Portineria, sicurezza, pulizia
+1.
+
+Portineria, sicurezza, pulizia
 
 50.– all’ora
 
-2. Trasporto
+2.
 
-Auto 1.–/km, Furgone 2.–/km
+Trasporto
 
-3. Restauro, conservazione, mansioni
-amministrative incluse
+Auto 1.–/km,
+Furgone 2.–/km
+
+3.
+
+Restauro, conservazione,
+mansioni amministrative incluse
 
 80.– all’ora
 
-4. Perizie scientifiche, ricerche, materiale incluso
+4.
+
+Perizie scientifiche, ricerche,
+materiale incluso
 
 150.– all’ora
 
-5. Informazioni, verifiche
+5.
+
+Informazioni, verifiche
 – a persone ancora in formazione
 – altre
 
 da 20.– a 40.– all’ora
 da 40.– a 80.– all’ora
 
-6. Lavori di scrittura
+Lavori di scrittura
 
 da 10.– a 50.– alla pagina
+
+6.
 
 II. Emolumenti per la realizzazione di reprografie
 1. Emolumenti per fotocopie
 Emolumenti per fotocopie effettuate dagli utenti stessi con gli apparecchi a disposizione nella biblioteca del Museo nazionale:
 Fr.
+
 – da supporti originali
 
 per copia A4
@@ -873,45 +900,60 @@ ogni ulteriore copia
 1.– alla pag.
 
 2. Emolumenti di base per riproduzioni fotografiche
-Per tutti gli incarichi affidati all’archivio fotografico del Museo nazionale viene riscosso un emolumento di base di 20 franchi in aggiunta agli emolumenti fatturati per
-la prestazione vera e propria.
+Per tutti gli incarichi affidati all’archivio fotografico del Museo nazionale viene
+riscosso un emolumento di base di 20 franchi in aggiunta agli emolumenti fatturati
+per la prestazione vera e propria.
 2.1. Ingrandimenti
+Riproduzioni in bianco e nero (su carta)
 
 Fr.
 
-Riproduzioni in bianco e nero (su carta)
-
-9×13 cm
-13×18 cm
-18×24 cm
-20×25 cm
-30×40 cm
+9 x 13 cm
 
 15.–
+
+13 x 18 cm
+
 20.–
+
+18 x 24 cm
+
 25.–
+
+20 x 25 cm
+
 25.–
-40.–
-
-Riproduzioni a colori (su carta)
-
-9×13 cm
-13×18 cm
-18×24 cm
-20×25 cm
-30×40 cm
-
-15.–
-20.–
-30.–
-30.–
-50.–
-
-14
+13
 
 432.39
 
-Museo nazionale svizzero - Emolumenti
+Archivi. Biblioteche. Musei
+
+30 x 40 cm
+
+40.–
+
+9 x 13 cm
+
+15.–
+
+13 x 18 cm
+
+20.–
+
+18 x 24 cm
+
+30.–
+
+20 x 25 cm
+
+30.–
+
+30 x 40 cm
+
+50.–
+
+Riproduzioni a colori (su carta)
 
 2.2. Riprese dei pezzi delle collezioni
 
@@ -925,6 +967,9 @@ Altri formati: prezzi su richiesta
 Per gli incarichi di maggiori dimensioni viene applicata una tariffa di 1400 franchi
 (materiale di ripresa escluso) quale indennità giornaliera.
 2.3. Emolumenti di autorizzazione alla riproduzione
+
+Fr.
+
 Prima immagine pubblicata
 
 100.–
@@ -935,38 +980,63 @@ in base ad accordi speciali
 
 Per l’utilizzazione nell’ambito della ricerca e dell’insegnamento si applicano riduzioni fino al 50 per cento.
 3. Prestito di diapositive
-Diapositive (24×36 mm) per conferenze
-Diapositive (24×36 mm) per pubblicazioni
-Ectachrome (diapositive di maggiori dimensioni)
 
-4:5 inch/6×6cm/6×7cm
+Fr.
+
+Diapositive (24×36 mm) per conferenze
 
 5.–
+
+Diapositive (24×36 mm) per pubblicazioni
+
 20.–
+
+Ectachrome (diapositive di maggiori dimensioni) 4:5 inch/6×6cm/6×7cm
+
 80.–
 
 Le diapositive vengono date in prestito per un periodo di 6 mesi al massimo. In casi
 fondati il termine di prestito può essere prorogato di tre mesi al massimo. Successivamente le diapositive devono essere restituite. L’emolumento è dovuto per il prestito.
+Fr.
+
 Emolumento per la sostituzione in caso di smarrimento
 
 300.–
 
 4. Supporti digitali di immagini
-Per la fornitura su supporti digitali (dischetto, CD-ROM o on-line) valgono, a seconda della risoluzione, le tariffe applicate per gli ingrandimenti di riprese esistenti e
-costi di laboratorio per le riprese inedite (scan o mastering). I costi dei supporti dati
-sono fatturati a parte. Per supporti di immagini speciali, come Kodak Foto-CD, vengono messe in conto le tariffe ufficiali di mastering.
+Per la fornitura su supporti digitali (dischetto, CD-ROM o on-line) valgono, a
+seconda della risoluzione, le tariffe applicate per gli ingrandimenti di riprese esistenti e costi di laboratorio per le riprese inedite (scan o mastering). I costi dei supporti
+dati sono fatturati a parte. Per supporti di immagini speciali, come Kodak Foto-CD,
+vengono messe in conto le tariffe ufficiali di mastering.
+
+14
+
+432.39
+
+Museo nazionale svizzero - Emolumenti
+
 Pictoprint da dati digitali
+
+Fr.
+
 – A4
+
+30.–
+
 – A3
 
-30.–
 40.–
 
-Photo - CD
-– Photo - CD Amateur
-– Photo - CD Professional
+Photo – CD
+
+Fr.
+
+– Photo – CD Amateur
 
 30.–
+
+– Photo – CD Professional
+
 60.–
 
 Diapositiva di piccolo formato da dati digitali
