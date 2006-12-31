@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "155.21"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/124138/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/124172/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22313"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Art. 2
 
 a
 
-les organes de l'Etat, de ses établissements et de ses collectivités,
+les organes du canton [Teneur du 28. 3. 2006] , de ses établissements et de ses collectivités,
 
 b
 
@@ -128,9 +128,10 @@ si elle a participé à l'élaboration de la décision précédente;
 
 c
 
-si elle est parente ou alliée d'une partie en ligne directe, ou jusqu'au troisième degré en ligne
-collatérale, ou si elle lui est unie par mariage ou adoption; la dissolution du mariage ne supprime
-pas le motif de récusation;
+si elle est parente ou alliée d’une partie en ligne directe, ou jusqu’au troisième degré en ligne
+collatérale ou si elle lui est unie par mariage, adoption ou partenariat enregistré ou qu’elle mène
+de fait une vie de couple avec elle. La dissolution du mariage ou du partenariat enregistré ne
+supprime pas le motif de récusation; [Teneur du 8. 9. 2005]
 
 d
 
@@ -147,10 +148,9 @@ si, pour d'autres raisons, elle pourrait apparaître comme prévenue en faveur d
 2 L'autorité de recours compétente au fond statue sur les demandes de récusation ainsi que sur les
 
 contestations de récusations. S'il s'agit de la récusation de membres d'un collège, celui-ci statue
-
-souverainement en l'absence des membres concernés. La Direction de la justice,des affaires communales
-et des affaires ecclésiastiques [Teneur du 10.11.1993] statue définitivement dans tous les cas où un préfet
-est concerné.
+souverainement en l'absence des membres concernés. La Direction de la justice, des affaires
+communales et des affaires ecclésiastiques [Teneur du 10.11.1993] statue définitivement dans tous les cas
+où un préfet est concerné.
 3 Sont réservées les prescriptions spéciales régissant l'organisation du Conseil-exécutif ainsi que les
 
 dispositions de la loi sur les communes relatives aux motifs d'incompatibilité et de récusation.
@@ -212,8 +212,8 @@ Appel en cause et intervention
 1 L'autorité chargée de l'instruction appelle en cause, d'office ou sur requête, les tiers dont les intérêts
 
 dignes de protection sont touchés par la décision, la décision sur recours ou le jugement; la décision, la
-décision sur recours ou le jugement leur devient dans ce cas opposable.
 
+décision sur recours ou le jugement leur devient dans ce cas opposable.
 2 En procédure, les appelés en cause disposent des droits de partie.
 3 L'intervention de tiers n'est admissible qu'en procédure d'action; elle est régie par les dispositions du
 
@@ -227,17 +227,18 @@ faire représenter moyennant une procuration écrite.
 
 de mémoires reproduits à plusieurs exemplaires, l'autorité chargée de l'instruction peut leur impartir un
 délai pour élire un domicile commun. Elle le fixera si ces personnes n'obtempèrent pas.
-3 Les avocates et avocats autorisés à exercer dans le canton de Berne sont réputés disposer des
+3 Les avocats et avocates autorisés à représenter des tiers en justice dans le canton de Berne selon la
 
-pouvoirs nécessaires; une procuration sera toutefois produite en temps utile.
+législation sur les avocats et les avocates sont réputés disposer des pouvoirs nécessaires; une procuration
+sera toutefois produite en temps utile. [Teneur du 28. 3. 2006]
 4 Sauf dans le domaine du droit des assurances sociales et sous réserve de toute disposition légale
 
 contraire, seuls les avocats et avocates sont admis comme mandataires dans les procès du ressort des
-autorités de justice administrative. Ils doivent être en possession de l'autorisation d'exercer la profession
-dans le canton de Berne.
-5 L'Etat et les communes peuvent également exercer leurs droits de partie par l'intermédiaire de
+autorités de justice administrative. Ils doivent être autorisés à représenter des tiers en justice dans le
+canton de Berne selon la législation sur les avocats et les avocates. [Teneur du 28. 3. 2006]
+5 Le canton [Teneur du 28. 3. 2006] et les communes peuvent également exercer leurs droits de partie par
 
-fonctionnaires autorisés.
+l'intermédiaire de fonctionnaires autorisés.
 6 Les parties vivant à l'étranger doivent indiquer un domicile de notification. La notification aux parties qui
 
 n'ont pas indiqué de domicile de notification peut ne pas être faite ou être effectuée par voie de publication
@@ -365,7 +366,6 @@ donné en outre l'occasion de s'exprimer et de fournir des contre-preuves.
 3 La loi sur la protection des données [RSB 152.04] s'applique aux procédures closes.
 
 Art. 24
-
 Droit de se prononcer
 Les parties ont le droit de se prononcer sur le résultat de l'administration des preuves.
 5. Nouveaux allégués
@@ -428,7 +428,6 @@ en exiger réparation de l'autre partie requérante si cette dernière succombe 
 
 soit ordonnée, être tenue de fournir des sûretés convenables; ces dernières ne seront restituées qu'à
 partir du moment où il est établi qu'aucune action en dommages-intérêts n'a été intentée. L'autorité peut
-
 impartir un délai pour l'ouverture de cette action; les sûretés seront restituées une fois que ce délai aura
 expiré sans avoir été mis à profit.
 3 Le Tribunal administratif connaît de l'action en dommages-intérêts; elle doit être introduite dans le délai
@@ -486,9 +485,9 @@ langue étrangère seront traduites dans une des deux langues nationales.
 8. Publicité des débats
 Art. 36
 Séances d'instruction
+
 Les tiers n'ont accès aux séances d'instruction qu'avec l'accord de l'autorité chargée de l'instruction et des
 parties à la procédure.
-
 Art. 37
 Audience des débats
 1 Le Tribunal administratif délibère et rend son jugement publiquement, sauf
@@ -557,7 +556,6 @@ représentation diplomatique ou consulaire suisse.
 3 Les délais sont également observés lorsque l'écrit est adressé en temps utile à une autorité
 
 administrative ou judiciaire bernoise ou fédérale qui est incompétente.
-
 Art. 43
 Prolongation et restitution
 1 Les délais impartis par l'autorité peuvent être prolongés si la requête en est faite avant leur expiration;
@@ -613,6 +611,7 @@ Interdiction d'informer
 Il est interdit aux autorités de s'entretenir, hors de la procédure, d'une affaire pendante devant elles avec
 une partie, sa représentante ou son représentant.
 III. Procédure administrative
+
 1. Prééminence de la décision
 Art. 49
 1 L'autorité compétente règle d'office ou sur requête les rapports juridiques de droit public en rendant des
@@ -694,10 +693,10 @@ Art. 54
 Forme et délai
 L'opposition doit être déposée par écrit auprès de l'autorité administrative dans les 30 jours à compter de
 la notification de la décision et doit respecter les exigences de forme fixées à l'article 32.
+
 Art. 55
 Nouvelle décision
 1 L'autorité administrative réexamine les faits au regard de l'opposition et statue à nouveau.
-
 2 Elle n'est pas liée par les conclusions des parties.
 3 Dans la mesure où la nouvelle décision peut toucher des tiers, ces derniers seront entendus avant le
 
@@ -759,11 +758,11 @@ IV. Procédure de recours administratif
 1. Objet du recours administratif
 Art. 60
 Principe
+
 1 La décision peut faire l'objet d'un recours administratif si la présente loi n'en dispose pas autrement.
 2 La procédure spéciale de plainte en matière communale selon les dispositions de la loi sur les
 
 communes [RSB 170.11] est réservée.
-
 Art. 61
 Décisions incidentes
 1 Les décisions incidentes sont susceptibles de recours séparément lorsqu'elles peuvent causer un
@@ -848,6 +847,7 @@ Art. 64
 Conseil-exécutif
 Le Conseil-exécutif connaît des recours administratifs formés contre les décisions et décisions sur recours
 de ses Directions et des préfectures et, si la législation le prévoit, contre les décisions des organes
+
 administratifs des Directions ou des communes, dans la mesure où
 a
 
@@ -934,7 +934,6 @@ Instruction
 l'instruction en communique un double à l'instance précédente et aux autres participants à la procédure et
 dirige l'échange des mémoires.
 2 L'instance précédente doit remettre son dossier à l'autorité de recours dans le même délai.
-
 3 L'autorité de recours peut ordonner un nouvel échange de mémoires ou prévoir une audience.
 
 Art. 70
@@ -1001,11 +1000,11 @@ V. Procédure de recours devant les autorités de justice indépendantes de l'ad
 1. Devant le Tribunal administratif
 1.1 Compétence
 Art. 74
+
 1. Principe
 1 En qualité de dernière instance cantonale, le Tribunal administratif connaît des recours contre les
 
 décisions et décisions sur recours fondées sur le droit public.
-
 2 L'article 61 est applicable par analogie aux recours contre les décisions et décisions sur recours
 
 incidentes.
@@ -1102,7 +1101,8 @@ l
 le sursis au paiement ou la remise de contributions dues ainsi que l'octroi de facilités ou de
 privilèges en la matière,
 
-m le résultat d'examens professionnels, d'examens de maîtrise ou d'autres examens de capacité,
+m le résultat d’examens professionnels, d’examens de maîtrise ou d’autres examens de capacité,
+sauf dans le domaine du droit applicable aux avocats et avocates, [Teneur du 28. 3. 2006]
 n
 
 d'autres objets pour lesquels le droit fédéral exclut le recours de droit administratif fédéral contre
@@ -1128,7 +1128,8 @@ b
 c
 
 les questions disciplinaires; le recours de droit administratif reste recevable contre les mesures
-disciplinaires conformément à la législation sur les notaires et les avocats; [Teneur du 16. 9. 2004]
+disciplinaires conformément aux législations sur les notaires et sur les avocats et les avocates;
+[Teneur du 28. 3. 2006]
 
 d
 
@@ -1167,7 +1168,7 @@ l'introduction du Code civil suisse;
 
 k
 
-la fixation des émoluments, honoraires et débours des avocats; [Teneur du 26. 11. 1997]
+... [Abrogée le 28. 3. 2006]
 
 l
 
@@ -1192,6 +1193,7 @@ la désignation de centres hospitaliers régionaux par le Conseil-exécutif. [In
 Art. 79
 Qualité pour recourir
 A qualité pour former un recours de droit administratif
+
 a
 
 quiconque a un intérêt digne de protection à ce que la décision ou la décision sur recours soit
@@ -1202,7 +1204,6 @@ b
 toute autre personne, organisation ou autorité qu'une loi ou un décret autorise à recourir.
 
 Art. 80
-
 Motifs de recours
 Le recours de droit administratif peut être formé
 a
@@ -1257,11 +1258,11 @@ Art. 86
 Procédure
 Si la législation ne prévoit pas de règles de procédure particulières, la procédure devant les autres
 autorités de justice indépendantes de l'administration est régie par la présente loi; les articles 65 à 73
+
 notamment sont applicables par analogie.
 VI. Procédure d'action
 1. Compétences
 Art. 87
-
 Tribunal administratif
 Le Tribunal administratif connaît en instance unique des actions portant sur
 a
@@ -1338,6 +1339,7 @@ civile [RSB 271.1].
 assurances sociales, la demande reconventionnelle n'est recevable que si, en tant qu'action indépendante,
 elle relèverait également de la compétence du Tribunal arbitral. [Introduit le 6. 6. 2000]
 Art. 91
+
 Instruction
 1 Pour autant que la législation n'en dispose pas autrement, l'instruction de la procédure d'action est
 
@@ -1402,12 +1404,12 @@ révision.
 2 Si dix ans se sont écoulés depuis la notification d'une décision sur recours ou d'un jugement, une
 
 modification ou une annulation n'est admise que pour les raisons mentionnées à l'article 95, lettre a.
+
 Art. 97
 Demande de révision
 1 La demande de révision sera adressée à l'autorité de justice administrative dont la décision sur recours
 
 ou le jugement devraient être révisés.
-
 2 La demande indiquera en quoi consistent la modification de la décision sur recours ou du jugement et, le
 
 cas échéant, la restitution demandées.
@@ -1461,12 +1463,12 @@ VIII. Frais
 Art. 102
 Les dispositions légales particulières à la réglementation des frais priment les articles 103 à 110.
 2. Genres
+
 Art. 103
 Frais de procédure
 1 Les frais de procédure sont perçus sous la forme d'un émolument forfaitaire. Un émolument
 
 supplémentaire peut être perçu pour les enquêtes particulières, les expertises ou d'autres mesures
-
 d'instruction. [Teneur du 24. 3. 1994]
 2 L'autorité fixe l'émolument dans les limites de son pouvoir d'appréciation, en se fondant sur la
 
@@ -1480,9 +1482,10 @@ mesure probatoire a été requise par une partie.
 recours ou du jugement. [Teneur du 24. 3. 1994]
 Art. 104
 Dépens
-1 Les dépens comprennent les frais découlant de la représentation d'une partie par une avocate ou un
+1 Les dépens comprennent les frais découlant de la représentation d’une partie par un avocat ou une
 
-avocat agissant à titre professionnel.
+avocate agissant à titre professionnel. La législation sur les avocats et les avocates s’applique à la
+détermination du montant du remboursement des dépens. [Teneur du 28. 3. 2006]
 2 Dans le cas d'une procédure onéreuse, l'autorité de justice administrative peut adjuger aux personnes
 
 privées ayant elles-mêmes conduit leur procès une indemnité de partie équitable et le remboursement de
@@ -1528,7 +1531,6 @@ Art. 108
 1 Les frais de procédure sont mis à la charge de la partie qui succombe à moins que le comportement
 
 d'une partie au cours de la procédure permette une répartition différente ou qu'il soit justifié par des
-
 circonstances particulières de ne pas percevoir de frais.
 2 Il n'est pas mis de frais de procédure à la charge des autorités au sens de l'article 2, 1er alinéa, lettre a.
 
@@ -1580,18 +1582,20 @@ Art. 112
 Procédure et moyens de droit
 1 Il n'est pas perçu de frais de procédure pour la décision sur la requête d'assistance judiciaire gratuite;
 
-l'avocate ou l'avocat d'office est indemnisé conformément aux dispositions particulières du décret sur les
-honoraires des avocats. Il n'est pas adjugé de dépens à la partie adverse qui obtient gain de cause dans la
-procédure de requête.
+l'avocate ou l'avocat d'office est indemnisé conformément aux dispositions particulières de la législation
+sur les avocats et les avocates [Teneur du 28. 3. 2006] . Il n'est pas adjugé de dépens à la partie adverse
+qui obtient gain de cause dans la procédure de requête.
 2 Si l'assistance judiciaire gratuite est refusée ou retirée, la décision est sujette aux mêmes moyens de
 
 droit que l'affaire au fond. Le 1er alinéa s'applique par analogie.
+3 La décision sur le montant de l’indemnité est susceptible de recours conformément à la législation sur
+
+les avocats et les avocates. [Introduit le 28. 3. 2006]
 Art. 113
 Perception des frais et paiement ultérieur
 La perception des frais et l'obligation pour la partie de les acquitter après coup sont soumises aux
 dispositions du Code de procédure civile [RSB 271.1].
 IX. Exécution
-
 Art. 114
 Condition de la force de chose jugée
 1 Les décisions, décisions sur recours et jugements sont exécutoires lorsqu'ils ne peuvent plus être
@@ -1645,6 +1649,7 @@ Art. 118
 une somme d'argent ou à fournir des sûretés sont exécutés, si l'obligée n'obtempère pas, d'après les
 dispositions de la loi fédérale sur la poursuite pour dettes et la faillite [RS 281.1] ainsi que celles de la loi
 fédérale réglant la poursuite pour dettes contre les communes et autres collectivités de droit public
+
 cantonal [RS 282.11].
 2 Dans les autres cas, l'autorité de surveillance impartit un délai d'exécution convenable et prend, en cas
 
@@ -1652,7 +1657,6 @@ de défaut, les mesures prévues par le droit applicable en matière de surveill
 X. Election et organisation du Tribunal administratif
 1. Constitution du tribunal
 Art. 119 [Teneur du 6. 6. 2000]
-
 Tribunal administratif, composition et effectifs [Teneur du 6. 6. 2000]
 1 Il est constitué pour l'ensemble du canton un tribunal administratif dont le siège est à Berne.
 2 Le Tribunal administratif comprend
@@ -1717,9 +1721,9 @@ Art. 121
 Eligibilité des juges
 1 Les membres du Tribunal administratif doivent avoir suivi une formation juridique complète qui leur
 
-donne droit à l'octroi d'une autorisation d'exercer la profession d'avocat ou d'avocate ou à l’inscription au
-registre des notaires du canton de Berne, et connaître les deux langues nationales. Les membres de la
-Cour des affaires de langue française doivent être de langue maternelle française. [Teneur du 22. 11. 2005]
+donne le droit de s’inscrire à un registre cantonal des avocats et des avocates ou au registre des notaires
+du canton de Berne, et connaître les deux langues nationales. Les membres de la Cour des affaires de
+langue française doivent être de langue maternelle française. [Teneur du 28. 3. 2006]
 2 Les représentants et représentantes des assureurs et des fournisseurs de prestations au Tribunal
 
 arbitral des assurances sociales doivent connaître les deux langues nationales. Aucune formation juridique
@@ -1727,10 +1731,11 @@ n'est requise de leur part. [Teneur du 6. 6. 2000]
 3 Ils ne peuvent pas être députés au Grand Conseil. [Alinéa 3 correspond à l'ancien alinéa 2]
 4 Les parents et alliés en ligne directe, ceux en ligne collatérale jusqu'au troisième degré inclusivement ou
 
-les personnes unies par mariage ne peuvent pas être simultanément membres, greffier ou greffiers de
-chambre du Tribunal administratif. [Alinéa 4 correspond à l'ancien alinéa 3]
-Art. 122
+les personnes unies par mariage ou partenariat enregistré ou menant de fait une vie de couple ne peuvent
+pas être simultanément membres, greffiers ou greffiers de chambre du Tribunal administratif. [Teneur du 8.
+9. 2005]
 
+Art. 122
 Représentation entre juges
 1 Les juges se remplacent mutuellement au sein d'une cour.
 2 Ils peuvent fonctionner dans la Cour des affaires de langue française pour constituer l'autorité de
@@ -1748,8 +1753,8 @@ procès-verbal; cette tâche incombe au greffier ou à la greffière ou aux gref
 et de greffières de chambre est fixé par un décret du Grand Conseil. [Teneur du 6. 6. 2000]
 3 Les personnes tenant les procès-verbaux doivent, en règle générale, avoir suivi une formation juridique
 
-complète qui leur donne droit à l'octroi d'une autorisation d'exercer la profession d'avocat ou d’avocate ou
-à l’inscription au registre des notaires du canton de Berne. [Teneur du 22. 11. 2005]
+complète qui leur donne le droit de s’inscrire à un registre cantonal des avocats et des avocates ou au
+registre des notaires du canton de Berne. [Teneur du 28. 3. 2006]
 2. Autorités de jugement et compétences
 Art. 124 [Teneur du 16. 9. 2004]
 Compétence de la Cour plénière
@@ -1786,6 +1791,7 @@ lors de conflits de compétences.
 3 Elles statuent dans une composition de deux juges lorsqu'il s'agit d'affaires manifestement fondées ou
 
 manifestement infondées.
+
 4 Elles statuent par voie de circulation en cas d'unanimité. Les litiges qui ne sont pas d'une importance
 
 fondamentale ou qui n'ont pas une grande portée peuvent être jugés par voie de circulation, la décision
@@ -1939,7 +1945,6 @@ Art. 133
 Le Grand Conseil procède pour la première fois à l'élection du Tribunal administratif selon les dispositions
 de la présente loi en automne 1989.
 2. Droit de procédure applicable après l'entrée en vigueur de la présente loi
-
 Art. 134
 1 Les procédures administratives pendantes sont liquidées par l'autorité compétente selon l'ancien droit.
 2 Dans de tels cas, les recours administratifs sont également tranchés par l'autorité de justice compétente
@@ -1982,6 +1987,7 @@ l'Etat de Berne (RSB 153.311):
 7. Décret du 18 septembre 1972 sur les traitements des ecclésiastiques des Eglises nationales
 bernoises (RSB 414.51):
 8. Loi du 3 décembre 1950 sur l'utilisation des eaux (RSB 752.41):
+
 9. Loi du 4 juin 1961 portant introduction de la loi fédérale sur l'assurance-invalidité (RSB 841.21):
 6. Abrogation du droit en vigueur
 Art. 138
@@ -2063,15 +2069,19 @@ Art. 141
 1 D'ici 1994 au plus tard, le Grand Conseil adaptera, par voie de décret, les dispositions en matière de
 
 procédure et de compétence contenues dans les lois et décrets en fonction de la présente loi.
+
 2 Dans le même délai et de façon appropriée, le Conseil-exécutif mettra à jour les ordonnances.
 
 8. Entrée en vigueur
+Art. 142
+1 Les dispositions sur l'élection du Tribunal administratif entrent en vigueur le 1er octobre 1989.
+2 Pour le reste, la présente loi entre en vigueur le 1er janvier 1990.
+
 Berne, 23 mai 1989
 Au nom du Grand Conseil,
 le président: Schmidlin
 le chancelier: Nuspliger
 Appendice
-
 23.5.1989 L
 BL 1989/285; en vigueur dès le 1. 1. 1990
 Modifications
@@ -2105,3 +2115,9 @@ ROB 05–49 (II.); L sur les constructions (LC); en vigueur dès le 1. 8. 2005
 ROB 05–106 (art. 109); L sur les soins hospitaliers (LSH); en vigueur dès le 1. 1. 2006
 22.11.2005 L
 ROB 06–40 (art. 63); L sur le notariat (LN); en vigueur dès le 1. 7. 2006
+8.9.2005 L
+ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
+personnes du même sexe; en vigueur dès le 1. 1. 2007
+
+28.3.2006 L
+ROB 06–94 (art. 47); L sur les avocats et les avocates (LA); en vigueur dès le 1. 1. 2007
