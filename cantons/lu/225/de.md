@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "225"
 title: "Grundbuch-Gesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/55887/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/55889/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10528"
 format: "pdf"
 ---
@@ -98,8 +98,8 @@ Die nicht im Privateigentum stehenden und die dem öffentlichen Gebrauche dienen
 das Grundbuch aufzunehmen.
 § 12
 Die öffentlich-rechtlichen Beschränkungen des Grundeigentums bestehen ohne Eintragung im Grundbuche.
-Dagegen sind sie auf Verlangen der zuständigen Behörden im Grundbuche anzumerken.
 
+Dagegen sind sie auf Verlangen der zuständigen Behörden im Grundbuche anzumerken.
 § 13
 Unter der alten Rechtsordnung entstandene dingliche Rechte, die nach Grundbuchrecht nicht mehr begründet
 werden können, wie Stockwerkeigentum, Eigentum an Bäumen auf fremdem Boden und dergl., sind
@@ -147,8 +147,8 @@ nicht abbezahlt und gelöscht werden.
 Der Staat und die Gemeinden leisten an die Kosten, die bei der Ablösung der Einzinsereien und der alten
 Reallasten sowie bei der in § 15 vorgesehenen Umwandlung oder Neuausfertigung von Pfandtiteln entstehen,
 die gleichen Beiträge wie an die Kosten der Bereinigung der dinglichen Rechte überhaupt.
-§ 20
 
+§ 20
 Die Kosten der Bereinigung der dinglichen Rechte und der Einführung des Grundbuches sind, soweit damit
 die Grundeigentümer belastet werden, vom Gemeinderate, spätestens nachdem das Grundbuch für die
 Gemeinde in Kraft gesetzt ist, einzuziehen.
@@ -183,10 +183,10 @@ Promille der Vertragssumme beziehungsweise der Pfandsumme. Sie berechnet sich na
 wenn die Vertragssumme niedriger oder nicht angegeben ist.
 3
 
-Wird Eigentum zu Lebzeiten durch Ehe- oder Erbvertrag oder durch Veräusserung an den Ehegatten oder an
-Verwandte in auf- und absteigender Linie übertragen, beträgt die Gebühr die Hälfte des Ansatzes gemäss
-Abs. 3. Wechselt das Eigentum infolge Erbgangs, beträgt die Gebühr ein Promille des Katasterwertes,
-höchstens aber 5000 Franken.
+Wird Eigentum zu Lebzeiten durch Ehe- oder Erbvertrag oder durch Veräusserung an den Ehegatten, an den
+eingetragenen Partner oder an Verwandte in auf und absteigender Linie übertragen, beträgt die Gebühr die
+Hälfte des Ansatzes gemäss Absatz 3. Wechselt das Eigentum infolge Erbgangs, beträgt die Gebühr ein
+Promille des Katasterwertes, höchstens aber 5000 Franken. 10a
 4
 
 Für die Eintragung einer Wasserrechtskonzession oder eines Bergwerks beträgt die Gebühr 100 bis 1 0000
@@ -247,7 +247,6 @@ und die Grundbucheintragungen zu machen.
 Das Nähere bestimmt eine Verordnung des Regierungsrates.
 
 § 29 17
-
 § 30 18
 § 31
 Das Obergericht ist die kantonale Aufsichtsbehörde für die Grundbuchämter, den Grundbuchinspektor und
@@ -281,5 +280,232 @@ Volksabstimmung – zur Vollziehung mitzuteilen und urschriftlich in das Staatsa
 Luzern, 14. Juli 1930
 
 Namens des Grossen Rates
+
 Der Präsident: J. Wismer
 Die Sekretäre: Jos. Theiler, J. Wüest
+
+* G XI 218. Vom Bundesrat am 29. September 1930 genehmigt.
+1 SRL Nr. 200
+2 SR 210
+3 GR 1930 48
+4 Fassung gemäss Änderung vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245).
+5 Aufgehoben durch Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003 (G 2002 305).
+6 Aufgehoben durch Änderung vom 25. Januar 1965, in Kraft seit dem 1. April 1965 (G XVI 617).
+7 Fassung gemäss Änderung vom 25. Januar 1965, in Kraft seit dem 1. April 1965 (G XVI 617).
+8 SRL Nr. 200
+9 Fassung gemäss Änderung vom 17. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 287). Vom Bund genehmigt am 2. Juni
+1998.
+10 Fassung gemäss Änderung vom 2. Dezember 1991, in Kraft seit dem 1. April 1992 (G 1992 34).
+10a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+11 Gemäss Änderung vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245), wurde Absatz 7 neu gefasst und Absatz 8
+eingefügt.
+12 Eingefügt durch Änderung vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245).
+13 SR 210
+14 Aufgehoben durch Beurkundungsgesetz vom 18. September 1973, in Kraft seit dem 1. Januar 1974 (SRL Nr. 255).
+15 Aufgehoben durch G über die öffentlichen Beurkundungen vom 8. Mai 1944, in Kraft seit dem 1. Januar 1945 (G XIII 107).
+16 Gemäss Gemeindegesetz vom 9. Oktober 1962 (SRL Nr. 150) ist der Ausdruck «Gemeinderatskanzlei» überholt; neue Bezeichnung:
+«Gemeindekanzlei».
+17 Aufgehoben durch Änderung vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245).
+18 Aufgehoben durch G über die Abänderung des G über die Stempelabgaben (Stempelgesetz) vom 10. April 1972, in Kraft seit dem 1. Juli
+1972 (G XVIII 162).
+19 SR 210
+20 Aufgehoben durch Änderung vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245).
+21 Aufgehoben durch G über die Abänderung des G über die Gerichtsorganisation und die Zivilprozessordnung vom 15. April 1969, in
+Kraft seit dem 1. Juli 1969 (SRL Nr. 260).
+22 G IX 186
+23 G X 461
+24 Dieses Gesetz wurde am 18. Juli 1930 im Kantonsblatt veröffentlicht (K 1930 740). Die Referendumsfrist lief am 27. August 1930
+unbenützt ab (K 1930 1125).
+
+Tabelle der Änderungen des Grundbuch-Gesetzes vom 14. Juli 1930 (G XI 218)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Band/Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+8. 5. 44
+
+K 1944 513
+
+G XIII 107
+
+§ 27
+
+geändert
+
+26. 7. 49
+
+K 1949 609
+
+G XIV 154
+
+§ 29
+
+geändert
+
+25. 1. 65
+
+K 1965 134
+
+G XVI 617
+
+§7
+§9
+
+aufgehoben
+geändert
+
+15. 4. 69
+
+K 1969 562
+
+G XVII 502
+
+§ 33
+
+aufgehoben
+
+10. 4. 72
+
+K 1972 560
+
+G XVIII 162
+
+§ 30
+
+aufgehoben
+
+18. 9.73
+
+K 1973 1182
+
+G XVIII 361
+
+§ 26
+
+aufgehoben
+
+28. 6. 83
+
+K 1983 836
+
+G 1983 151
+
+§ 29
+
+geändert
+
+8.
+9.
+10.
+11.
+
+G über die
+öffentlichen
+Beurkundungen
+G über die
+Abänderung des
+GrundbuchGesetzes vom
+14. Juli 1930
+G über die
+Abänderung des
+GrundbuchGesetzes
+G über die
+Abänderung des
+G über die
+Gerichtsorganisation und die
+Zivilprozessordnung
+G über die
+Abänderung des
+G über die
+Stempelabgaben
+(Stempelgesetz)
+G über die
+öffentlichen
+Beurkundungen
+(Beurkundungsgesetz)
+G über die
+Handänderungssteuer
+Änderung
+Änderung
+Änderung
+Änderung
+
+2. 12. 91
+22. 11. 93
+17. 9. 96
+14. 6. 99
+
+K 1991 2800
+K 1993 2899
+K 1996 2554
+K 1999 1537
+
+G 1992 34
+G 1994 135
+G 1996 287
+G 1999 245
+
+12.
+13.
+
+Personalgesetz
+Änderung
+
+26. 6. 01
+11. 9. 06
+
+K 2001 1707
+K 2006 2196
+
+G 2002 305
+G 2006 316
+
+§ 23
+§2
+§ 21
+§§ 29, 32
+§§ 2, 23
+§ 23a
+§2
+§ 23
+
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
+
+1
