@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "521.11_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden (Anhang 1)"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/182282/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/182283/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32208"
 format: "pdf"
 ---
@@ -55,15 +55,13 @@ Hubraum)
 
 Fr.
 
-700.-
+700.
 
 je Jahr
 
 2.
 
-Motorräder (über 50 cm³ Hubraum)
-
-Fr.
+Motorräder (über 50 cm³ Hubraum) Fr.
 
 0.40
 
@@ -71,16 +69,18 @@ je km
 
 3.
 
-Autos für die ersten 10 000 km
+Autos
 
-3 .2
-1.
+für die ersten 10 000 km
+
+Fr.
 
 0.65
 
 je km
 
-für die nächsten 10 000 km
+für die nächsten 10 000
+km
 
 Fr.
 
@@ -96,7 +96,12 @@ Fr.
 
 je km
 
-Mehrkosten für auswärtige Verpflegung
+3 .2
+
+Mehrkosten für auswärtige Verpflegung 7
+
+1.
+
 Bei auswärtiger Verpflegung beziehungsweise Schicht- oder Nachtarbeit:
 
 a)
@@ -105,61 +110,54 @@ b)
 
 2.
 
-Fr.
-
-voller Abzug
-
-halber Abzug
-
-je Hauptmahlzeit bzw.
-Tag
+voller Abzug je Hauptmahlzeit
+bzw. Tag
 
 Fr.
 
-14.-
+15.
 
 im Jahr
 
 Fr.
 
-3000.-
+3200.
 
-je Hauptmahlzeit bzw.
-Tag
+je Hauptmahlzeit
+bzw. Tag
 
 Fr.
 
-7.-
+7.50
 
 im Jahr
 
 Fr.
 
-1500.-
+1600.
 
-im Tag
+voller Abzug im Tag
 
 Fr.
 
-28.-
+30.
 
 im Jahr
 
 Fr.
 
-6000.-
-
-im Tag
+6400.
 
 Fr.
 
-21.-
-
-im Jahr
+22.50
 
 Fr.
 
-4500.-
+4800.
+
+halber
+Abzug
 
 Bei auswärtigem Wochenaufenthalt:
 
@@ -167,10 +165,12 @@ a)
 
 b)
 
-voller Abzug
-
 gekürzter
 Abzug
+
+im Tag
+
+im Jahr
 
 Der gekürzte Abzug ist anzuwenden, wenn für eine der beiden
 Hauptmahlzeiten nur ein halber Abzug zulässig ist.
@@ -179,27 +179,27 @@ Hauptmahlzeiten nur ein halber Abzug zulässig ist.
 
 Mehrkosten für Unterkunft bei Wochenaufenthalt
 
-Die Pauschale für die Unterkunft bei auswärtigem Wochenaufenthalt beträgt Fr. 2 500.-.
+Die Pauschale für die Unterkunft bei auswärtigem Wochenaufenthalt beträgt Fr. 2 500..
 
 3 .4
 
 Übrige Berufskosten
 
-Die Pauschale für übrige Berufskosten beträgt 5 Prozent des Nettolohnes, höchstens jedoch Fr. 7 000.- je
+Die Pauschale für übrige Berufskosten beträgt 5 Prozent des Nettolohnes, höchstens jedoch Fr. 7 000. je
 Jahr.
 
 3 .5
 
 Nebenberufliche Behördentätigkeit
 
-Die Pauschale für nebenberufliche Behördentätigkeit beträgt Fr. 4 000.- je Jahr.
+Die Pauschale für nebenberufliche Behördentätigkeit beträgt Fr. 4 000. je Jahr.
 
 3 .6
 
-Nebenerwerb
+Nebenerwerb 7
 
-Die Pauschale für gelegentliche, unselbstständige Nebenerwerbstätigkeit beträgt 20 Prozent der
-Nettoeinkünfte, mindestens jedoch Fr. 700.- und höchstens Fr. 2 200.- je Jahr.
+Die Pauschale für unselbständige Nebenerwerbstätigkeit beträgt 20 Prozent der Nettoeinkünfte, mindestens
+jedoch Fr. 800. und höchstens Fr. 2 400. je Jahr.
 
 4
 
@@ -254,12 +254,12 @@ Ausgleichszuschlag
 Wertschriftenverwaltungskosten 3
 
 Die Pauschale für die Verwahrung und Verwaltung von Wertschriften beträgt 3 Promille des Steuerwertes
-der durch Dritte verwalteten Wertschriften des Privatvermögens. Sie ist auf höchstens Fr. 9 000.- je Jahr
+der durch Dritte verwalteten Wertschriften des Privatvermögens. Sie ist auf höchstens Fr. 9 000. je Jahr
 begrenzt.
 
 6 Krankheits- und Unfallkosten sowie behinderungsbedingte
 Kosten 6
-Der Pauschalabzug bei einer ärztlich angeordneten, lebensnotwendigen Diät beträgt Fr. 2 500.-.
+Der Pauschalabzug bei einer ärztlich angeordneten, lebensnotwendigen Diät beträgt Fr. 2 500..
 Der Pauschalabzug für behinderungsbedingte Kosten beträgt für Bezügerinnen und Bezüger einer
 Hilflosenentschädigung:
 
@@ -267,21 +267,21 @@ Hilflosenentschädigung:
 
 Fr.
 
-2 500.-
+2 500.
 
 2. Behinderung mittleren Grades:
 
 Fr.
 
-5 000.-
+5 000.
 
 3. Behinderung schweren Grades:
 
 Fr.
 
-7 500.-
+7 500.
 
-Unabhängig vom Bezug einer Hilflosenentschädigung können einen Pauschalabzug von Fr. 2 500.- geltend
+Unabhängig vom Bezug einer Hilflosenentschädigung können einen Pauschalabzug von Fr. 2 500. geltend
 machen:
 
 1. Gehörlose;
@@ -303,59 +303,59 @@ Steuerwerte der Alptitel 5
 
 Die Steuerwerte der Alptitel (1 Rind) werden wie folgt festgesetzt:
 
-- Arni
+Arni
 
 Fr.
 
-2 055.-
+2 055.
 
-- Bannalp
-
-Fr.
-
-1 095.-
-
-- Dürrenboden
+Bannalp
 
 Fr.
 
-2 520.-
+1 095.
 
-- Kernalp
-
-Fr.
-
-715.-
-
-- Lutersee
+Dürrenboden
 
 Fr.
 
-2 140.-
+2 520.
 
-- Niederbauen
-
-Fr.
-
-1 150.-
-
-- Sinsgäu
+Kernalp
 
 Fr.
 
-2 300.-
+715.
 
-- Steinalp
-
-Fr.
-
-1 880.-
-
-- Trübsee
+Lutersee
 
 Fr.
 
-20 720.-
+2 140.
+
+Niederbauen
+
+Fr.
+
+1 150.
+
+Sinsgäu
+
+Fr.
+
+2 300.
+
+Steinalp
+
+Fr.
+
+1 880.
+
+Trübsee
+
+Fr.
+
+20 720.
 
 7 .3
 
@@ -368,18 +368,17 @@ Der Prozentsatz gemäss Art. 49 Abs. 2 des Steuergesetzes beträgt 100 Prozent.
 Zinssätze
 
 Der Verzugszinssatz gemäss Art. 238 Abs. 1 des Steuergesetzes beträgt nach der letzten Schlussrechnung
-gemäss § 92 der Steuerverordnung 5 Prozent.
+gemäss § 84 der Steuerverordnung 5 Prozent. 7
 1
 
-Der Zinssatz gemäss Art. 238 Abs. 2 des Steuergesetzes für Steuerrückerstattungen gemäss Art. 243 des
-Steuergesetzes beträgt 5 Prozent.
 2
 
-3
+... 7
 
 Der Vergütungszinssatz für Vorauszahlungen gemäss Art. 238 Abs. 3 des Steuergesetzes beträgt 2,5
-
 Prozent. 6
+3
+
 Der Ausgleichszinssatz gemäss Art. 238 Abs. 5 des Steuergesetzes beträgt 2,5 Prozent. Der gleiche
 Zinssatz gilt auch für alle übrigen verzinslichen Beträge, die nicht in vorstehenden Absätzen geregelt sind.
 4
@@ -392,12 +391,12 @@ Quellensteuern
 
 Abzüge für Berufskosten; Zweitverdienerabzug
 
-Die Pauschale für die Berufskosten beträgt 5 Prozent des Bruttolohnes, höchstens jedoch Fr. 7 000.- je Jahr.
-Beim zweitverdienenden Ehegatten wird zusätzlich zu Abs. 1 Fr. 1 000.- in Abzug gebracht.
+Die Pauschale für die Berufskosten beträgt 5 Prozent des Bruttolohnes, höchstens jedoch Fr. 7 000. je Jahr.
+Beim zweitverdienenden Ehegatten wird zusätzlich zu Abs. 1 Fr. 1 000. in Abzug gebracht.
 
 9 .2
 
-Versicherungsprämien
+Versicherungsprämien 7
 
 Der Abzug für Versicherungsprämien wird in folgendem Ausmass angerechnet:
 1.
@@ -406,15 +405,15 @@ AHV/IV/EO-Beiträge: 5,05 %;
 
 2.
 
-Beiträge an die Arbeitslosenkasse: 1,5 %, höchstens Fr. 3 204.-;
+Beiträge an die Arbeitslosenkasse: bis Fr. 106 800. 1,0 %, höchstens Fr. 1 068.;
 
 3.
 
-Beiträge an die Nichtberufsunfallversicherung: 1,2 %, höchstens Fr. 1 282.-;
+Beiträge an die Nichtberufsunfallversicherung: 1,4 %, höchstens Fr. 1 495.20;
 
 4.
 
-Berufliche Vorsorge: 4,5 %;
+Berufliche Vorsorge: 5,5 %;
 
 5.
 
@@ -422,41 +421,34 @@ Prämien für Krankenkassen, Unfall- und Lebensversicherungen:
 
 a)
 
-Ledige: 3 %, höchstens Fr. 1 500.-;
+Ledige: 3 %, höchstens Fr. 1 700.;
 
 b)
 
-Verheiratete: 5 %, höchstens Fr. 3 100.-, zuzüglich Fr. 700.- je Kind.
+Verheiratete: 5 %, höchstens Fr. 3 300., zuzüglich Fr. 700. je Kind.
 
 9 .3
 
-Abzüge für Familienlasten
+Abzüge für Familienlasten 7
 
-Die Abzüge für Familienlasten gemäss Art. 39 des Steuergesetzes betragen:
-1.
-
-für das 1. Kind: Fr. 5 000.-;
-
-2.
-
-für alle weiteren Kinder: Fr. 2 500.-.
+Die Abzüge für Familienlasten gemäss Art. 39 des Steuergesetzes betragen Fr. 5 000. für jedes Kind.
 
 9 .4
 
-Steuerfuss
+Steuerfuss 7
 
-Dem Tarif wird für die Kantons- und Gemeindesteuern auf der Basis des gewogenen Mittels 2000 ein
-Steuerfuss von 5,6 Einheiten zugrunde gelegt.
+Dem Tarif wird für die Kantons- und Gemeindesteuern auf der Basis des gewogenen Mittels 2006 ein
+Steuerfuss von 5,3 Einheiten zugrunde gelegt.
 
 9 .5
 
 Quellensteuertarife
 
 (siehe nachfolgende Tabellen)
-
 Endnoten
 1 Fassung gemäss Regierungsratsbeschluss vom 17. Dezember 2002, A 2002, 2025; in Kraft seit 1. Januar
 2003
+
 2 Fassung gemäss Regierungsratsbeschluss vom 16. Dezember 2003, A 2003, 1824; in Kraft seit 1. Januar
 2004
 3 Fassung gemäss Regierungsratsbeschluss vom 7. Dezember 2004, A 2004, 2101; in Kraft seit 1. Januar
@@ -467,3 +459,5 @@ Endnoten
 Dezember 2005
 6 Fassung gemäss Regierungsratsbeschluss vom 6. Dezember 2005, A 2005, 1909; in Kraft seit 1. Januar
 2006
+7 Fassung gemäss Regierungsratsbeschluss vom 31. Oktober 2006, A 2006, 1894; in Kraft seit 1. Januar
+2007
