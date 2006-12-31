@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "212.5.1"
 title: "Gesetz über die Organisation des Vormundschaftswesens"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/26642/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/26643/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5805"
 format: "pdf"
 ---
@@ -83,6 +83,7 @@ Verwaltung des Vormundschaftswesens verlangen.
 4 Sie nimmt wenigstens einmal im Jahr Inspektionen und Kontrollen der
 Friedensgerichte vor. Sie kann hiefür ihren Präsidenten abordnen, der ihr
 in diesem Fall Bericht über seine Tätigkeit zu erstatten hat.
+
 Art. 5
 b) Beschwerde
 Die Vormundschaftskammer des Bezirksgerichtes erkennt über die
@@ -102,6 +103,8 @@ Organisation des Vormundschaftswesens – G
 
 212.5.1
 
+Art. 6a
+
 Abis. Aufsichtskommission im Bereich der fürsorgerischen
 Freiheitsentziehung
 Die Aufgaben und die Zuständigkeit der Aufsichtskommission im Bereich
@@ -112,9 +115,6 @@ werden
 durch
 die
 Spezialgesetzgebung geregelt.
-
-Art. 6a
-
 Art. 7
 
 B. Vormundschaftskammer des Kantonsgerichtes
@@ -334,6 +334,7 @@ Organisation des Vormundschaftswesens – G
 Werden alle Mitglieder der Vormundschaftskammer des
 Kantonsgerichtes durch das Begehren betroffen, so wird die Angelegenheit
 dem in Artikel 14 Bst.e vorgesehenen Gericht überwiesen.
+
 Art. 21
 D. Wirkung der Annahme des Begehrens
 1 Wird dem Begehren entsprochen, so werden die unter Verletzung der
@@ -389,6 +390,7 @@ Der Beschluss ist innert kurzer Frist zu redigieren. Die
 Redaktionsanzeige ist den Beteiligten sofort durch eingeschriebenen Brief
 mitzuteilen. Die Beschwerdefristen und die Behörde, an welche der
 Beschluss weitergezogen werden kann, sind darin anzugeben.
+
 Art. 26
 
 II. Beschwerde
@@ -408,6 +410,7 @@ hat, kann bei der Vormundschaftskammer des Kantonsgerichtes
 Beschwerde geführt werden.
 3 Die Beschwerde gegen Zwischenentscheide ist gleichzeitig mit
 derjenigen über die Hauptsache zu erheben.
+
 Art. 27
 2. Form, Frist
 1 Die kurz begründete Beschwerde ist in zwei Exemplaren der Kanzlei der
@@ -444,18 +447,8 @@ Organisation des Vormundschaftswesens – G
 
 III. KAPITEL
 Jugendamt
-Art. 28
-I. Im Allgemeinen
-Es besteht für den Kanton ein Jugendamt. Dieses hat für den Schutz der
-Minderjährigen und die Zusammenarbeit unter den vormundschaftlichen
-Behörden, den Gerichts- und Verwaltungsbehörden und den öffentlichen
-und privaten Einrichtungen auf dem Gebiete der Minderjährigen und der
-Verwaltung des Vormundschafts- und Beistandswesens zu sorgen.
-Art. 29
-II. Organisation
-1 Organisation und Befugnisse des Jugendamtes werden vom Staatsrat
-bestimmt.
-2 ...
+Art. 28-29
+...
 IV. KAPITEL
 Schluss- und Übergangsbestimmungen
 Art. 30
@@ -478,16 +471,10 @@ Art. 33
 
 IV. Übergangsbestimmungen
 
-9
-
-Organisation des Vormundschaftswesens – G
-
-212.5.1
-
 Art. 34
 V. Veröffentlichung und Inkrafttreten
 Der Staatsrat ist mit der Veröffentlichung dieses Gesetzes beauftragt. Er
 bestimmt den Zeitpunkt des Inkrafttretens. 1)
 1) Datum des Inkrafttretens: 15. September 1950 (StRB 25.7.1950).
 
-10
+9
