@@ -3,205 +3,126 @@ jurisdiction: "NE"
 number: "701.05"
 title: "Décret concernant la protection des marais, des sites marécageux et des zones alluviales d'importance nationale"
 lang: "fr"
-version: "1990-08-29"
-source: "https://www.lexfind.ch/tolv/56231/fr"
+version: "2007-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/701.05.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10584"
-format: "pdf"
+format: "portal-html"
 ---
 
-701.05
-27
-juin
-1990
+27 juin 1990
 
-Décret
-concernant la protection des marais,
+Décret<br>concernant la protection des marais,
+
 des sites marécageux et des zones alluviales
+
 d'importance nationale
 
+[^1]
+
+Etat au<br>1<sup>er</sup> janvier 2007
+
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu l'article 24 sexies, alinéa 5, de la Constitution fédérale1);
-vu la loi fédérale sur la protection de la nature et du paysage, du 1er juillet
-19662);
-vu l'article 27 de la loi fédérale sur l'aménagement du territoire (LAT), du 22
-juin 19793);
-vu la loi cantonale sur l'aménagement du territoire (LCAT), du 24 juin 19864);
+
+vu l'article 24 sexies, alinéa 5, de la Constitution fédérale[^2];
+
+vu la loi fédérale sur la protection de la nature et du paysage, du 1<sup>er</sup> juillet 1966[^3];
+
+vu l'article 27 de la loi fédérale sur l'aménagement du territoire (LAT), du 22 juin 1979[^4];
+
+vu la loi cantonale sur l'aménagement du territoire (LCAT), du 24 juin 1986[^5];
+
 sur la proposition du Conseil d'Etat, du 9 mai 1990,
-décrète:
 
-I. Dispositions
-générales
-1. But
+*décrète:*
 
-Article premier Le présent décret a pour but de conserver intacts les marais
-et sites marécageux d'une beauté particulière et d'importance nationale qui
-tombent selon toute probabilité sous le coup de la protection assurée par
-l'article 24 sexies, alinéa 5, de la Constitution fédérale (zones protégées), ainsi
-que les zones alluviales d'importance nationale.
+###### Article premier I. Dispositions générales – 1. But
 
-2. Zones
-réservées
-a) principe
+Le présent décret a pour but de conserver intacts les marais et sites marécageux d'une beauté particulière et d'importance nationale qui tombent selon toute probabilité sous le coup de la protection assurée par l'article 24 sexies, alinéa 5, de la Constitution fédérale (zones protégées), ainsi que les zones alluviales d'importance nationale.
 
-Art. 2 1Sont déclarées zones réservées au sens des articles 27 LAT et 41
-LCAT, pour une durée de 5 ans, les zones délimitées conformément aux plans
-à l'échelle 1:5000 déposés à la chancellerie d'Etat, au service de
-l'aménagement du territoire et dans les communes concernées.
-2
+###### Art. 2 2. Zones réservées – a) principe
 
-Le statut de ces zones peut être prolongé par le Grand Conseil en raison de
-circonstances particulières.
-3
+<sup>1</sup> Sont déclarées zones réservées au sens des articles 27 LAT et 41 LCAT, pour une durée de 5 ans, les zones délimitées conformément aux plans à l'échelle 1:5000 déposés à la chancellerie d'Etat, au service de l'aménagement du territoire et dans les communes concernées.
 
-Le plan annexé au présent décret correspond à la réduction des plans au
-1:5000 et à une valeur indicative.
-b) définition
+<sup>2</sup> Le statut de ces zones peut être prolongé par le Grand Conseil en raison de circonstances particulières.
 
-Art. 3
+<sup>3</sup> Le plan annexé au présent décret correspond à la réduction des plans au 1:5000 et à une valeur indicative.
 
-1
+###### Art. 3 b) définition
 
-Les zones réservées comprennent:
+<sup>1</sup> Les zones réservées comprennent:
 
-a) les zones alluviales, les hauts-marais, les marais de transition et les basmarais;
-b) les sites marécageux.
-2
+- a) les zones alluviales, les hauts-marais, les marais de transition et les bas-marais;
+- b) les sites marécageux.
 
-Les zones alluviales, les hauts-marais, les marais de transition et les basmarais englobent les écosystèmes proprement dits ainsi que leurs zones de
-protection (zones-tampons).
-RLN XV 150
-1)
-RS 101
-2)
-RS 451
-3)
-RS 700
-4)
-RSN 701.0; actuellement L du 2 octobre 1991
+<sup>2</sup> Les zones alluviales, les hauts-marais, les marais de transition et les bas-marais englobent les écosystèmes proprement dits ainsi que leurs zones de protection (zones-tampons).
 
-1
+###### Art. 4 II. Restrictions d'utilisation – 1. Principe – a) zones alluviales, hauts-marais, marais de transition et bas-marais
 
-701.05
-II. Restrictions
-d'utilisation
-1. Principe
-a) zones
-alluviales,
-hauts-marais,
-marais de
-transition et
-bas-marais
+<sup>1</sup> A l'intérieur des zones alluviales, des hauts-marais, des marais de transition et des bas-marais, il est interdit de construire, d'exploiter de la tourbe et d'effectuer des nouveaux drainages ou des travaux de réfection des drainages existants.
 
-Art. 4 1A l'intérieur des zones alluviales, des hauts-marais, des marais de
-transition et des bas-marais, il est interdit de construire, d'exploiter de la tourbe
-et d'effectuer des nouveaux drainages ou des travaux de réfection des
-drainages existants.
+<sup>2</sup> Les autorisations d'exploiter la tourbe délivrées jusqu'à l'entrée en vigueur du présent décret sont caduques.
 
-b) sites
-marécageux
+<sup>3</sup> Il est également interdit d'exploiter de nouveaux champs, prés ou pâturages.
 
-Art. 5 1A l'intérieur des sites marécageux, toute nouvelle exploitation de
-tourbe est interdite.
+###### Art. 5 b) sites marécageux
 
-2
+<sup>1</sup> A l'intérieur des sites marécageux, toute nouvelle exploitation de tourbe est interdite.
 
-Les autorisations d'exploiter la tourbe délivrées jusqu'à l'entrée en vigueur du
-présent décret sont caduques.
-3
+<sup>2</sup> Les exploitations de tourbe autorisées depuis le 1<sup>er</sup> juin 1983 ou entreprises depuis cette date sans autorisation sont suspendues. Avec l'accord du département désigné par le Conseil d'Etat, les exploitations de tourbe autorisées avant le 1<sup>er</sup> juin 1983 peuvent être poursuivies moyennant le dépôt d'un plan d'exploitation.
 
-Il est également interdit d'exploiter de nouveaux champs, prés ou pâturages.
+<sup>3</sup> Il est également interdit de construire, à l'exception des constructions conformes à l'affectation de la zone agricole.
 
-2
+<sup>4</sup> Le département compétent pour approuver des dérogations conformément à l'article 45 LCAT se prononce sur la conformité à l'affectation de la zone des projets de construction.
 
-Les exploitations de tourbe autorisées depuis le 1er juin 1983 ou entreprises
-depuis cette date sans autorisation sont suspendues. Avec l'accord du
-département désigné par le Conseil d'Etat, les exploitations de tourbe
-autorisées avant le 1er juin 1983 peuvent être poursuivies moyennant le dépôt
-d'un plan d'exploitation.
-3
+###### Art. 6 2. Dérogations
 
-Il est également interdit de construire, à l'exception des constructions
-conformes à l'affectation de la zone agricole.
-4
+Le département désigné par le Conseil d'Etat peut octroyer des dérogations dans la mesure où les constructions ou les modifications du terrain projetées ne sont pas contraires au but visé par la protection.
 
-Le département compétent pour approuver des dérogations conformément à
-l'article 45 LCAT se prononce sur la conformité à l'affectation de la zone des
-projets de construction.
-2. Dérogations
+###### Art. 7 III. Procédure – Mise à l'enquête
 
-Art. 6 Le département désigné par le Conseil d'Etat peut octroyer des
-dérogations dans la mesure où les constructions ou les modifications du terrain
-projetées ne sont pas contraires au but visé par la protection.
+<sup>1</sup> Le Conseil d'Etat est chargé de mettre à l'enquête les plans des zones réservées à l'échelle 1:5000, dans les communes intéressées et au service de l'aménagement du territoire.
 
-III. Procédure
-Mise à l'enquête
+<sup>2</sup> L'avis de mise à l'enquête est publié deux fois dans la Feuille officielle.
 
-Art. 7 1Le Conseil d'Etat est chargé de mettre à l'enquête les plans des zones
-réservées à l'échelle 1:5000, dans les communes intéressées et au service de
-l'aménagement du territoire.
-2
+###### Art. 8 Opposition
 
-L'avis de mise à l'enquête est publié deux fois dans la Feuille officielle.
+<sup>1</sup> Tout intéressé peut faire une opposition écrite et motivée au Conseil d'Etat pendant le délai de mise à l'enquête.
 
-Opposition
+<sup>2</sup> Les oppositions sont dépourvues d'effet suspensif.
 
-Art. 8 1Tout intéressé peut faire une opposition écrite et motivée au Conseil
-d'Etat pendant le délai de mise à l'enquête.
-2
+<sup>3</sup> Le Conseil d'Etat statue sur les oppositions.
 
-Les oppositions sont dépourvues d'effet suspensif.
+###### Art. 9 Rapport au Grand Conseil
 
-3
+Le Conseil d'Etat adresse un rapport au Grand Conseil concernant les oppositions dont il a été saisi et les décisions qu'il a prises.
 
-Le Conseil d'Etat statue sur les oppositions.
+###### Art. 10 Modifications du projet
 
-Rapport au Grand
-Conseil
+<sup>1</sup> Si des modifications importantes sont apportées au plan à la suite des oppositions, le Grand Conseil est appelé à se prononcer sur les secteurs touchés.
 
-Art. 9 Le Conseil d'Etat adresse un rapport au Grand Conseil concernant les
-oppositions dont il a été saisi et les décisions qu'il a prises.
+<sup>2</sup> Dans les cas de rectifications mineures de limites, le plan est modifié et le Grand Conseil en est informé.
 
-Modifications du
-projet
+###### Art. 11[^6] IV. Dispositions finales – Dispositions pénales
 
-Art. 10 1Si des modifications importantes sont apportées au plan à la suite
-des oppositions, le Grand Conseil est appelé à se prononcer sur les secteurs
-touchés.
-2
+Toute infraction aux dispositions du présent décret est passible de l'amende jusqu'à 40.000 francs.
 
-Dans les cas de rectifications mineures de limites, le plan est modifié et le
-Grand Conseil en est informé.
+###### Art. 12 Exécution
 
-2
+Le Conseil d'Etat désigne le département chargé de l'exécution du présent décret.
 
-701.05
-IV. Dispositions
-finales
-Dispositions
-pénales
+###### Art. 13 Entrée en vigueur
 
-Art. 11 Toute infraction aux dispositions du présent décret est passible des
-arrêts ou de l'amende jusqu'à 10.000 francs.
+<sup>1</sup> Le présent décret est soumis au référendum facultatif.
 
-Exécution
-
-Art. 12 Le Conseil d'Etat désigne le département chargé de l'exécution du
-présent décret.
-
-Entrée en vigueur
-
-Art. 13
-
-1
-
-Le présent décret est soumis au référendum facultatif.
-
-2
-
-Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution. Il
-fixe la date de son entrée en vigueur.
+<sup>2</sup> Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution. Il fixe la date de son entrée en vigueur.
 
 Décret promulgué par le Conseil d'Etat le 29 août 1990.
+
 L'entrée en vigueur est immédiate.
 
-3
+[^1]: RLN XV 150
+[^2]: RS 101
+[^3]: RS 451
+[^4]: RS 700
+[^5]: RSN 701.0; actuellement L du 2 octobre 1991
+[^6]: Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
