@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "548.120"
 title: "Ausführungsbestimmungen zum Gesetz über die Familienzulagen"
 lang: "it"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/44279/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/44283/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8226"
 format: "pdf"
 ---
@@ -12,9 +12,11 @@ format: "pdf"
 548.120 Disposizioni esecutive della legge sugli assegni familiari (Disp. LAF)
 emanate dal Governo il 1° giugno 2004
 I.
-Art.
 
 Disposizioni generali
+
+Art.
+
 1
 
 Persone assoggettate
@@ -29,9 +31,11 @@ indipendente.
 
 quello della propria famiglia attingendo del tutto o in misura principale al reddito dell’attività lucrativa indipendente.
 II.
-Art.
 
 Assegni familiari
+
+Art.
+
 2
 
 Assegni familiari per figli incapaci di esercitare un'attività lucrativa
@@ -83,20 +87,21 @@ versamento del salario e per il mese della ripresa dell’attività lavorativa.
 di un’assicurazione d’indennità giornaliera in caso di malattia, il diritto agli assegni per i figli dura fino a quando dovrebbe
 venire versato il salario se non vi fosse compensazione.
 Art.
+1
 
 5
 
 Quote degli assegni
 
-1 La quota minima dell’assegno per i figli ammonta al mese a:
+2 La quota minima dell’assegno per i figli ammonta al mese a:
 
 a)
 
-185 franchi per figli fino al compimento del 16° anno d’età;
+195 franchi per figli fino al compimento del 16° anno d’età;
 
 b)
 
-210 franchi per figli dopo il compimento del 16° anno d’età;
+220 franchi per figli dopo il compimento del 16° anno d’età;
 
 2 La cassa di compensazione per gli assegni familiari del Cantone dei Grigioni versa la quota minima.
 
@@ -121,11 +126,11 @@ al 75 percento della quota minima legale, se la differenza si situa tra il 25 ed
 
 c)
 
-2 al 50 percento della quota minima legale, se la differenza si situa tra il 50 ed il 75 percento;
+3 al 50 percento della quota minima legale, se la differenza si situa tra il 50 ed il 75 percento;
 
 d)
 
-3 al 25 percento della quota minima legale, se la differenza è superiore al 75 percento.
+4 al 25 percento della quota minima legale, se la differenza è superiore al 75 percento.
 
 3 L‘Istituto delle assicurazioni sociali del Cantone dei Grigioni (IASG) pubblica ogni anno un elenco delle quote.
 
@@ -241,9 +246,11 @@ contributo dell’1,80 percento del reddito soggetto all’AVS dei dipendenti.
 2 Le persone esercitanti attività lucrativa indipendente aventi diritto ad assegni versano un contributo pari al 2,4 percento
 
 del reddito soggetto all’AVS.
-3 Le casse di compensazione per gli assegni familiari per dipendenti versano agli assegni per le persone esercitanti
+3
 
-un’attività lucrativa indipendente un contributo dello 0,10 percento della massa salariale soggetta all’AVS versata dai
+5 Le casse di compensazione per gli assegni familiari per dipendenti versano agli assegni per le persone esercitanti
+
+un’attività lucrativa indipendente un contributo dello 0,08 percento della massa salariale soggetta all’AVS versata dai
 propri membri nel Cantone dei Grigioni.
 Art.
 
@@ -301,7 +308,9 @@ interessi di mora sui contributi.
 3 Le casse di compensazione per gli assegni familiari private forniscono all’IASG le informazioni e la documentazione da
 
 esso richieste.
-4 La tassa di conguaglio ammonta allo 0,04 percento delle masse salariali soggette a contributi.
+4
+
+6 La tassa di conguaglio ammonta allo 0,02 percento delle masse salariali soggette a contributi.
 
 V.
 
@@ -313,14 +322,14 @@ Art.
 
 Abrogazione del diritto previgente
 
-Vengono abrogate le disposizioni esecutive della legge sugli assegni familiari del 21 maggio 2002 4 .
+Vengono abrogate le disposizioni esecutive della legge sugli assegni familiari del 21 maggio 2002 7 .
 Art.
 
 19
 
 Entrata in vigore
 
-Le presenti disposizioni esecutive entrano in vigore unitamente alla legge sugli assegni familiari 5 .
+Le presenti disposizioni esecutive entrano in vigore unitamente alla legge sugli assegni familiari 8 .
 Note finali
 1
 
@@ -328,16 +337,28 @@ RS 831.10
 
 2
 
-Testo giusta DG del 23 nov. 2004
+Testo giusta DG del 7 nov. 2006; entrato in vigore il 1° gen. 2007
 
 3
 
-Introduzione giusta DG del 23 nov. 2004
+Testo giusta DG del 23 nov. 2004
 
 4
 
-AGS 2002, FUC 2002_3866 e modifica AGS 2003, FUC 2003_3848
+Introduzione giusta DG del 23 nov. 2004
 
 5
+
+Testo giusta DG del 7 nov. 2006; entrato in vigore il 1° gen. 2007
+
+6
+
+Testo giusta DG del 7 nov. 2006; entrato in vigore il 1° gen. 2007
+
+7
+
+AGS 2002, FUC 2002_3866 e modifica AGS 2003, FUC 2003_3848
+
+8
 
 Posta in vigore con DG del 1° giu. 2004 per il 1° gen. 2005.

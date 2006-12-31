@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "548.120"
 title: "Ausführungsbestimmungen zum Gesetz über die Familienzulagen"
 lang: "rm"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/44279/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/44283/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8226"
 format: "pdf"
 ---
@@ -12,9 +12,11 @@ format: "pdf"
 548.120 Disposiziuns executivas tar la lescha davart ils supplements da famiglia (DERtLSF)
 relaschadas da la regenza il 1. da zercladur 2004
 I.
-Art.
 
 Disposiziuns generalas
+
+Art.
+
 1
 
 Persunas suttamessas
@@ -29,9 +31,11 @@ persunas cun activitad da gudogn independenta.
 
 da gudogn independenta cumplainamain u per gronda part per sia existenza er per l'existenza da sia famiglia.
 II.
-Art.
 
 Supplements da famiglia
+
+Art.
+
 2
 
 Supplements da famiglia per uffants ch'èn incapabels da gudagnar
@@ -39,7 +43,7 @@ Supplements da famiglia per uffants ch'èn incapabels da gudagnar
 1 Sco uffants ch'èn incapabels da gudagnar valan uffants che na pon – per motivs da sanadad – betg realisar in gudogn
 
 suffizient u che n'èn betg en cas d'absolver ina scolaziun.
-2 L'incapacitad da gudagnar vegn cumprovada d'in attestat dal medi.
+2 L'incapacitad da gudagnar vegn cumprovada d'in attestat da la media u dal medi.
 
 Art.
 
@@ -66,38 +70,39 @@ mesiras professiunalas da l'assicuranza d'invaliditad.
 2 Temps da spetga tranter duas scolaziuns fin a sis mais sco er l'absolver il servetsch militar svizzer u il servetsch civil
 
 da cumpensaziun n'interrumpan betg il dretg da supplements da scolaziun.
-3 Ina scolaziun a l'exteriur vegn renconuschida, sche l'emprendissadi u la frequentaziun d'ina scolaziun è equivalenta a
+3 Ina scolaziun a l'exteriur vegn renconuschida, sche l'emprendissadi u sche la frequentaziun d'ina scolaziun è
 
-quella en Svizra.
+equivalenta a quella en Svizra.
 Art.
 
 4
 
 Supplements da famiglia en cas da la perdita da salari temporara e senza culpa
 
-1 Lavurantas e lavurants, dals quals il dretg da salari scada temporarmain pervi da l'incapacitad da lavurar senza che la
+1 Lavurantas e lavurants, dals quals il dretg da salari scada temporarmain pervia da l'incapacitad da lavurar senza che la
 
-relaziun da lavur vegness desditga, han il dretg dal supplement da famiglia cumplain per il mais, il qual l'obligaziun da
+relaziun da lavur vegniss desditga, han il dretg dal supplement da famiglia cumplain per il mais, il qual l'obligaziun da
 pajar il salari scada, e per il mais, il qual la lavur vegn reprendida.
 2 Sche l'obligaziun da pajar il salari en cas da malsognas vegn indemnisada da la patruna u dal patrun cun far
 
 in'assicuranza da diaria per malsauns, dura il dretg da survegnir supplements per uffants uschè ditg sco ch'i stuess
 vegnir pajà in salari, sch'i na dess nagina indemnisaziun.
 Art.
+1
 
 5
 
 Tariffas dals supplements
 
-1 La tariffa minimala dal supplement per uffants importa mintga mais:
+2 La tariffa minimala dal supplement per uffants importa mintga mais:
 
 a)
 
-185 francs per uffants fin la cumplenida dal 16avel onn da vegliadetgna;
+195 francs per uffants fin la cumplenida dal 16avel onn da vegliadetgna;
 
 b)
 
-210 francs per uffants suenter la cumplenida dal 16avel onn da vegliadetgna.
+220 francs per uffants suenter la cumplenida dal 16avel onn da vegliadetgna.
 
 2 La cassa da cumpensaziun per famiglias dal chantun Grischun paja la tariffa minimala.
 
@@ -123,11 +128,11 @@ a 75 pertschient da la tariffa minimala legala, sche la differenza importa trant
 
 c)
 
-2 a 50 pertschient da la tariffa minimala legala, sche la differenza importa tranter 50 e 75 pertschient;
+3 50 pertschient da la tariffa minimala legala, sche la differenza importa tranter 50 e 75 pertschient;
 
 d)
 
-3 a 25 pertschient da la tariffa minimala legala, sche la differenza importa dapli che 75 pertschient.
+4 25 pertschient da la tariffa minimala legala, sche la differenza importa dapli che 75 pertschient.
 
 3 L'institut d'assicuranza sociala dal chantun Grischun (IASG) publitgescha annualmain ina cumpilaziun da las tariffas.
 
@@ -189,7 +194,7 @@ Restituziun da supplements da famiglia pajads
 cumpensaziun per famiglias ha disponì prestaziuns.
 2 La restituziun succeda per regla ils termins ch'èn decisivs per il pajament da la contribuziun.
 3 Durant l'onn vegnan las prestaziuns fixadas sin basa dals supplements disponids u sin basa d'anteriurs rendaquints.
-4 Davart las prestaziuns ch'èn vegnidas fixadas provosoriamain vegni fatg giu quint sin basa da las indicaziuns
+4 Davart las prestaziuns ch'èn vegnidas fixadas provisoricamain vegni fatg giu quint sin basa da las indicaziuns
 
 definitivas da las patrunas e dals patruns suenter la fin da la perioda da rendaquint cun pajar la differenza u cun
 pretender la restituziun. Resalvada resta la scuntrada.
@@ -242,14 +247,16 @@ Tariffas da contribuziun
 
 1 Las patrunas ed ils patruns ch'èn associads a la cassa da cumpensaziun per famiglias dal chantun Grischun prestan
 
-ina contribuziun dad 1.80 pertschient da l'entrada da las lavurantas e dals lavurants suttamessa a las contribuziuns da la
-AVS.
+ina contribuziun dad 1.80 pertschient da l'entrada da las lavurantas e dals lavurants ch'è suttamessa a las contribuziuns
+da la AVS.
 2 Las persunas cun activitad da gudogn independenta cun dretg da retrair supplements per uffants prestan ina
 
-contribuziun da 2.40 pertschient da l'entrada suttamessa a las contribuziuns da la AVS.
-3 Als supplements per persunas cun activitad da gudogn independenta prestan las cassas da cumpensaziun per
+contribuziun da 2.40 pertschient da l'entrada ch'è suttamessa a las contribuziuns da la AVS.
+3
 
-famiglias per lavurantas e lavurants ina contribuziun da 0.10 pertschient da la summa dal salari suttamessa a las
+5 Als supplements per persunas cun activitad da gudogn independenta prestan las cassas da cumpensaziun per
+
+famiglias per lavurantas e lavurants ina contribuziun da 0.08 pertschient da la summa dal salari suttamessa a las
 contribuziuns da la AVS pajada en il chantun Grischun da sias commembras e da ses commembers.
 Art.
 
@@ -259,7 +266,7 @@ Fixaziun da las contribuziuns
 
 Las contribuziuns da las persunas cun activitad da gudogn independenta vegnan per regla fixadas sin basa da la
 disposiziun da contribuziun da la AVS per l'onn da la retratga. Sche la disposiziun da contribuziun da la AVS per l'onn da
-la retratga n'è anc betg definitiva, vala provisoriamain l'ultima disposiziun da contribuziun aquint.
+la retratga n'è anc betg definitiva, vala provisoricamain l'ultima disposiziun da contribuziun aquint.
 Art.
 
 17
@@ -310,7 +317,9 @@ AVS.
 3 Las cassas privatas da cumpensaziun per famiglias dattan al IASG las infurmaziuns ed ils documents che vegnan
 
 dumandads da quel.
-4 La taxa da gulivaziun importa 0.04 pertschient da las summas da il salari suttamessas a las contribuziuns.
+4
+
+6 La taxa da gulivaziun importa 0.02 pertschient da las summas dal salari suttamessas a las contribuziuns.
 
 V.
 Art.
@@ -320,14 +329,14 @@ Disposiziuns finalas
 
 Aboliziun dal dretg vertent
 
-Las disposiziuns executivas tar la lescha davart ils supplements da famiglia dals 21 da matg 2002 4 vegnan abolidas.
+Las disposiziuns executivas tar la lescha davart ils supplements da famiglia dals 21 da matg 2002 7 vegnan abolidas.
 Art.
 
 19
 
 Entrada en vigur
 
-Questas disposiziuns executivas entran en vigur ensemen cun la lescha davart ils supplements da famiglia 5 .
+Questas disposiziuns executivas entran en vigur ensemen cun la lescha davart ils supplements da famiglia 8 .
 annotaziun finala
 1
 
@@ -335,16 +344,28 @@ CS 831.10
 
 2
 
-versiun tenor CR dals 23 da november 2004
+versiun tenor CR dals 7 da november 2006; entrada en vigur il 1. da schaner 2007
 
 3
 
-integraziun tenor CR dals 23 da november 2004
+Fassung gemäss RB vom 23. November 2004
 
 4
 
-CUL 2002, FUC 2002, 3866 e midada CUL 2003, FUC 2003, 3848
+integraziun tenor CR dals 23 da november 2004
 
 5
+
+versiun tenor CR dals 7 da november 2006; entrada en vigur il 1. da schaner 2007
+
+6
+
+versiun tenor CR dals 7 da november 2006; entrada en vigur il 1. da schaner 2007
+
+7
+
+CUL 2002, FUC 2002, 3866 e midada CUL 2003, FUC 2003, 3848
+
+8
 
 messa en vigur cun CR dal 1. da zercladur 2004 per il 1. da schaner 2005
