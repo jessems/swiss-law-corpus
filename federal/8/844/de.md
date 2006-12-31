@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176"
 title: "Bundesgesetz vom 20. März 1970 über die Verbesserung der Wohnverhältnisse in Berggebieten"
 short: "VWBG"
 lang: "de"
-version: "2006-04-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/172_176_176/20060418/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-172_176_176-20060418-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/172_176_176/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-172_176_176-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ in Berggebieten
 
 844
 
-vom 20. März 1970 (Stand am 18. April 2006)
+vom 20. März 1970 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 34sexies Absatz 2 Buchstabe b der Bundesverfassung1,2
@@ -111,7 +111,6 @@ Erwerb sinnvoller ist als ein Neu- oder ein Ergänzungsbau.
 2 Finanzhilfen werden nicht gewährt für:10
 
 6
-
 7
 8
 9
@@ -134,8 +133,7 @@ Bundesgesetz vom 23. März 196211 über Investitionskredite
 und Betriebshilfe in der Landwirtschaft;
 
 Ausdruck gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991
-(AS 1991 202 204; BBl 1989 III 412). Diese Änderung ist im ganzen Erlass
-berücksichtigt.
+(AS 1991 202 204; BBl 1989 III 412). Diese Änd. ist im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991
 (AS 1991 202 204; BBl 1989 III 412).
 Eingefügt durch Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991
@@ -296,7 +294,9 @@ Verbesserung in Berggebieten – BG
 844
 
 Art. 10
-Form der kantonalen Leistung
+Form der
+kantonalen
+Leistung
 
 1 Kantons-
 
@@ -340,16 +340,17 @@ Rückerstattungspflicht
 aussetzungen oder die daran geknüpften Bedingungen nicht oder
 unvollständig erfüllt, so kann der zugesicherte Beitrag gekürzt oder
 die Zusicherung rückgängig gemacht werden. Bereits bezogene Leistungen sind ganz oder teilweise zurückzuerstatten.
-2 Wird ein Objekt, für das Finanzhilfe gewährt wurde, innerhalb von
 
-20 Jahren nach der Auszahlung der Beiträge (bei Akontozahlungen
-nach der Schlusszahlung) seinem Zweck entfremdet oder ändert die
 5
 
 844
 
 Wohnverhältnisse
 
+2 Wird ein Objekt, für das Finanzhilfe gewährt wurde, innerhalb von
+
+20 Jahren nach der Auszahlung der Beiträge (bei Akontozahlungen
+nach der Schlusszahlung) seinem Zweck entfremdet oder ändert die
 Liegenschaft in dieser Frist mit Gewinn die Hand, so sind die vom
 Bund bezogenen Leistungen ganz oder teilweise zurückzuerstatten.
 Eine volle oder teilweise Rückerstattung kann auch verlangt werden,
@@ -373,6 +374,23 @@ durch Errichtung einer Grundpfandverschreibung verlangt oder zu
 diesem Zwecke ein gesetzliches Pfandrecht im Sinne des Artikels 836
 des Zivilgesetzbuches (ZGB)23 einführt, hat sich diese Sicherung auch
 auf den Rückerstattungsanspruch des Bundes zu erstrecken.
+
+21
+22
+23
+
+6
+
+Fassung gemäss Ziff. I des BG vom 9. März 1978, in Kraft seit 1. Febr. 1979
+(AS 1979 149 151; BBl 1977 III 69).
+Fassung gemäss Ziff. I des BG vom 9. März 1978, in Kraft seit 1. Febr. 1979
+(AS 1979 149 151; BBl 1977 III 69).
+SR 210
+
+Verbesserung in Berggebieten – BG
+
+844
+
 6 Bei
 
 Streitigkeiten über die Rückerstattung von Bundesbeiträgen
@@ -390,30 +408,6 @@ Amtsstelle vom Anspruch des Bundes Kenntnis erhalten hat, in jedem
 Falle aber innert Ablauf von zehn Jahren seit der Entstehung des
 Anspruches. Wird jedoch der Anspruch aus einer strafbaren Handlung
 hergeleitet, für die das Strafrecht eine längere Verjährungsfrist vorsieht, so gilt diese.
-
-21
-22
-23
-24
-25
-
-6
-
-Fassung gemäss Ziff. I des BG vom 9. März 1978, in Kraft seit 1. Febr. 1979
-(AS 1979 149 151; BBl 1977 III 69).
-Fassung gemäss Ziff. I des BG vom 9. März 1978, in Kraft seit 1. Febr. 1979
-(AS 1979 149 151; BBl 1977 III 69).
-SR 210
-SR 173.110
-Eingefügt durch Ziff. I des BG vom 9. März 1978 (AS 1979 149; BBl 1977 III 69).
-Fassung gemäss Anhang Ziff. 23 der V vom 3. Febr. 1993 über Vorinstanzen des
-Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan.1994
-(SR 173.51).
-
-Verbesserung in Berggebieten – BG
-
-844
-
 2 Die Verjährung wird durch jede Einforderungshandlung unterbro-
 
 chen; sie ruht, solange der Pflichtige in der Schweiz nicht betrieben
@@ -431,6 +425,36 @@ Verbesserungen oder Neubauten beitragsberechtigte Arbeiten ausgeführt oder Mate
 
 dem Bauherrn nach dem Stand der Bauarbeiten zusteht und noch nicht
 ausbezahlt worden ist. Dieser Teil wird vom Kanton endgültig festgesetzt.
+24
+
+25
+
+[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
+767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
+1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
+Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665
+Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5,
+1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093
+Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2,
+1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang
+Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2
+505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029
+Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1,
+2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1,
+2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7.
+AS 2006 1205 Art. 131 Abs. 1]. Siehe heute das Bundesgerichtsgesetz vom 17. Juni 2005
+(SR 173.110).
+Eingefügt durch Ziff. I des BG vom 9. März 1978 (AS 1979 149; BBl 1977 III 69).
+Fassung gemäss Anhang Ziff. 23 der V vom 3. Febr. 1993 über Vorinstanzen des
+Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994
+(SR 173.51).
+
+7
+
+844
+
+Wohnverhältnisse
+
 3 Das Pfandrecht entsteht mit der Zusicherung der Beiträge und geht
 
 mit ihrer Auszahlung an den Bauherrn oder seinen Bevollmächtigten
@@ -449,26 +473,21 @@ Art. 16
 b. Rang der
 Pfandrechte
 
-26
-
 Werden innert nützlicher Frist nach Artikel 15 Absätze 1–4 mehrere
 Pfandrechte geltend gemacht, so haben sie unter sich den gleichen
 Anspruch auf Befriedigung aus dem Pfandgegenstand, ohne Rücksicht
 auf den Zeitpunkt des Entstehens der gesicherten Forderung oder der
 Geltendmachung des Pfandrechtes.
 
-SR 210
-
-7
-
-844
-
-Wohnverhältnisse
-
 IV. Auskunftspflicht, Sanktionen Strafbestimmungen
 und Rechtsschutz27
 Art. 17
 Auskunftspflicht
+
+26
+27
+
+8
 
 1 Den
 
@@ -477,6 +496,14 @@ Kantone und der Gemeinden ist von den durch Finanzhilfe Begünstigten jede gewü
 die betreffenden Bücher, Abrechnungen und Unterlagen zu gewähren.
 Die Auskunftspflicht besteht auch für alle an der Planung, Finanzierung, Ausführung oder Verwaltung der betreffenden Arbeiten oder des
 betreffenden Wohnhaus Beteiligten.
+
+SR 210
+Fassung gemäss Ziff. 42 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
+(AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
+
+Verbesserung in Berggebieten – BG
+
+844
 
 2 Wird
 
@@ -504,29 +531,6 @@ Wohnbaumassnahmen ist zu sperren.
 2 Die strafrechtliche Verfolgung bleibt vorbehalten.
 
 Art. 18a30
-Rechtsschutz
-
-27
-28
-29
-30
-
-8
-
-Verfügungen des Bundesamtes für Wohnungswesen unterliegen der
-Beschwerde an die Rekurskommission EVD; diese entscheidet endgültig, soweit die Verwaltungsgerichtsbeschwerde an das Bundesgericht unzulässig ist.
-
-Fassung gemäss Ziff. 42 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
-(AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
-SR 311.0
-Fassung gemäss Anhang Ziff. 23 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit
-1. April 1991 (SR 616.1).
-Eingefügt durch Anhang Ziff. 42 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
-(AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
-
-Verbesserung in Berggebieten – BG
-
-844
 
 V. Finanzielle Mittel
 Art. 1931
@@ -540,6 +544,26 @@ Kontrolle
 und die Einhaltung der an die Finanzhilfe geknüpften Bedingungen zu
 überwachen.
 2 Das Aufsichts- und Kontrollrecht des Bundes wird vorbehalten.
+
+28
+29
+30
+
+31
+
+SR 311.0
+Fassung gemäss Anhang Ziff. 23 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit
+1. April 1991 (SR 616.1).
+Eingefügt durch Anhang Ziff. 42 des BG vom 4. Okt. 1991 (AS 1992 288; BBl 1991 II
+465). Aufgehoben durch Anhang Ziff. 118 des Verwaltungsgerichtsgesetzes vom
+17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+Aufgehoben durch Ziff. I des BG vom 10. Okt. 1980 (AS 1981 96; BBl 1980 II 229).
+
+9
+
+844
+
+Wohnverhältnisse
 
 Art. 2132
 Befristung der
@@ -561,14 +585,20 @@ Eidgenössischen Volkswirtschaftsdepartement und diesem nachgeordneten Stellen �
 rungsvorschriften für ihren Bereich. Sie bringen sie dem Eidgenössischen Volkswirtschaftsdepartement zur Kenntnis.34
 3–5 ...35
 
-31
+Art. 23
+Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses
+Gesetzes.
+Datum des Inkrafttretens: 1. Januar 197136
+
 32
 33
 34
 
 35
+36
 
-Aufgehoben durch Ziff. I des BG vom 10. Okt. 1980 (AS 1981 96; BBl 1980 II 229).
+10
+
 Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 18. April 2006
 (AS 2006 1259 1260; BBl 2005 5277).
 BBl 2003 6591
@@ -576,20 +606,4 @@ Fassung des zweiten Satzes gemäss Ziff. II 417 des BG vom 15. Dez. 1989 über d
 Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991
 (AS 1991 362 369; BBl 1988 II 1333).
 Aufgehoben durch Ziff. I des BG vom 9. März 1978 (AS 1979 149; BBl 1977 III 69).
-
-9
-
-844
-
-Wohnverhältnisse
-
-Art. 23
-Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses
-Gesetzes.
-Datum des Inkrafttretens: 1. Januar 197136
-
-36
-
-10
-
 BRB vom 13. Jan. 1971 (AS 1971 181).
