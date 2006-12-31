@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "814.015"
 title: "Loi sur les déchets"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/49615/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49618/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9375"
 format: "pdf"
 ---
@@ -40,9 +40,15 @@ b) Traitement
 
 3
 
+Par traitement, la loi entend toute modification physique, biologique ou
+chimique des déchets.
+
 c) Déchets
 
 4
+
+Sont réputés déchets les choses meubles dont le détenteur se défait ou dont
+l'élimination est commandée par l'intérêt public.
 
 Responsabilisation
 
@@ -58,10 +64,6 @@ supportés par celui qui les a causés.
 Par élimination, la loi entend la valorisation des déchets ou leur stockage
 définitif, ainsi que les étapes préalables que sont la collecte, le transport, le
 stockage provisoire et le traitement.
-Par traitement, la loi entend toute modification physique, biologique ou
-chimique des déchets.
-Sont réputés déchets les choses meubles dont le détenteur se défait ou dont
-l'élimination est commandée par l'intérêt public.
 
 1
 
@@ -613,11 +615,11 @@ matière d'élimination des déchets,
 10
 
 814.015
-sera puni des arrêts ou d'une amende de 20 000 francs au plus, à moins que
-l'état de fait ne constitue une infraction au sens de la loi fédérale sur la
-protection de l'environnement. Si l'auteur a agi par négligence, l'amende sera
-de 10 000 francs au plus. Dans les cas graves ou de récidive, une amende de
-50 000 francs au maximum pourra être prononcée.
+sera puni d'une amende de 20 000 francs au plus, à moins que l'état de fait
+ne constitue une infraction au sens de la loi fédérale sur la protection de
+l'environnement. Si l'auteur a agi par négligence, l'amende sera de 10 000
+francs au plus. Dans les cas graves, une amende de 50 000 francs au plus
+pourra être prononcée.12)
 2
 
 La tentative et la complicité sont punissables.
@@ -746,8 +748,7 @@ RSJU 190.11
 RS 814.610
 7)
 Nouvelle teneur selon le ch. l de la loi du 20 novembre 2002, en vigueur depuis le
-er
-1 janvier 2004
+1er janvier 2004
 8)
 RS 814.011
 9)
@@ -756,6 +757,9 @@ RSJU 175.1
 RSJU 741.11
 11) er
 1 juillet 1999
+12)
+Nouvelle teneur selon le ch. XXl de la loi du 22 novembre 2006 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
 2)
 
 13
