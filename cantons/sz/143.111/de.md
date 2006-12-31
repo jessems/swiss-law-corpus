@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "143.111"
 title: "Vollzugsverordnung über die Aufgaben und die Gliederung der Departemente und der Staatskanzlei"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/85654/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/85655/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17414"
 format: "pdf-layout"
 ---
@@ -185,7 +185,9 @@ Das Volkswirtschaftsdepartement ist wie folgt gegliedert:
   - - Landwirtschaftsamt,
   - - Amt für landwirtschaftliche Beratung und Weiterbildung,
   - - Meliorationsamt,
-  - - Amt für Wald, Jagd und Fischerei.
+  - - Kantonsforstamt.
+- c) Direkt unterstellte Dienststelle:
+  - - Jagd und Fischerei.
 
 ###### § 12[^14] 4. Erziehungsdepartement
 
@@ -307,7 +309,7 @@ Anhang
 
 Die Ziffern 4 bis 8 des Anhangs werden aufgehoben.
 
-[^1]: GS 18-237 mit Änderungen vom 7. Januar 2002 (GS 20-193), vom 11. Februar 2003 (GS 20-404), vom 18. März 2003 (GS 20-403), vom 21. Dezember 2004 (GS 20-636), vom 1. Februar 2005 (GS 21-6), vom 20. Dezember 2005 (GS 21-53) und vom 27. Juni 2006 (GS 21-77).
+[^1]: GS 18-237 mit Änderungen vom 7. Januar 2002 (GS 20-193), vom 11. Februar 2003 (GS 20-404), vom 18. März 2003 (GS 20-403), vom 21. Dezember 2004 (GS 20-636), vom 1. Februar 2005 (GS 21-6), vom 20. Dezember 2005 (GS 21-53), vom 27. Juni 2006 (GS 21-77) und vom 6. Februar 2007 (GS 21-112).
 [^2]: SRSZ 143.110.
 [^3]: Bst. c und e in der Fassung vom 7. Januar 2002; Bst. g aufgehoben am 20. Dezember 2005.
 [^4]: Fassung vom 7. Januar 2002; ausgenommen Bst. i in der Fassung vom 20. Dezember 2005.
@@ -319,14 +321,14 @@ Die Ziffern 4 bis 8 des Anhangs werden aufgehoben.
 [^10]: Bst. h und i in der Fassung vom 7. Januar 2002, Bst. f in der Fassung vom 1. Februar 2005 und Bst. b in der Fassung vom 20. Dezember 2005.
 [^11]: Abs. 2 in der Fassung vom 20. Dezember 2005.
 [^12]: Bst. a und c in der Fassung vom 7. Januar 2002.
-[^13]: Bst. b in der Fassung vom 27. Juni 2006 und Bst. c aufgehoben am 20. Dezember 2005.
+[^13]: Bst. b in der Fassung vom und Bst. c neu eingefügt am 6. Februar 2007.
 [^14]: Bst. b in der Fassung vom 11. Februar 2003 und Bst. d in der Fassung vom 20. Dezember 2005.
 [^15]: Bst. b und c. in der Fassung vom 7. Januar 2002.
 [^16]: Bst. b in der Fassung vom und Bst. c aufgehoben am 20. Dezember 2005.
 [^17]: Bst. b in der Fassung vom 18. März 2003 und Bst. c in der Fassung vom 20. Dezember 2005.
 [^18]: Bst. c in der Fassung vom 1. Februar 2005.
 [^19]: GS 17-641.
-[^20]: Änderungen vom 7. Januar 2002 sind am 1. Januar 2002 (Abl 2002 54); vom 11. Februar 2003 am 1. Juli 2003 (Abl 2003 1036), vom 18. März 2003 am 1. April 2003 (Abl 2003 498), vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2196), vom 1. Februar 2005 am 1. Februar 2005 (Abl 2005 218), vom 20. Dezember 2005 am 1. Januar 2006 (Abl 2005 2140) und vom 27. Juni 2006 am 1. August 2006 (Abl 2006 1170) in Kraft getreten.
+[^20]: Änderungen vom 7. Januar 2002 sind am 1. Januar 2002 (Abl 2002 54); vom 11. Februar 2003 am 1. Juli 2003 (Abl 2003 1036), vom 18. März 2003 am 1. April 2003 (Abl 2003 498), vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2196), vom 1. Februar 2005 am 1. Februar 2005 (Abl 2005 218), vom 20. Dezember 2005 am 1. Januar 2006 (Abl 2005 2140), vom 27. Juni 2006 am 1. August 2006 (Abl 2006 1170) und vom 6. Februar 2007 am 1. Januar 2007 (Abl 2007 293) in Kraft getreten.
 [^21]: Fassung vom 7. Januar 2002.
 [^22]: SRSZ 400.111.
 [^23]: SRSZ 442.111.
