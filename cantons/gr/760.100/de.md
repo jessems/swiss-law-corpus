@@ -3,694 +3,572 @@ jurisdiction: "GR"
 number: "760.100"
 title: "Kantonales Fischereigesetz"
 lang: "de"
-version: "2004-02-01"
-source: "https://www.lexfind.ch/tolv/42472/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/42480/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8004"
 format: "pdf"
 ---
 
-760.100 Kantonales Fischereigesetz (KFG)
-Vom Volke angenommen am 26. November 2000 1
+760.100
+
+Kantonales Fischereigesetz (KFG)
+Vom Volke angenommen am 26. November 2000 1)
+
 I.
-Art.
 
 Geltungsbereich und Zweck
+
+Art. 1
 1
-
 Geltungsbereich
-
-1 Dieses Gesetz gilt für alle öffentlichen und privaten Gewässer.
-2 Für Fischzuchtanlagen und für künstlich angelegte private Gewässer, in die Fische und Krebse auf natürliche Weise
-
-nicht gelangen können, gelten die Bestimmungen des Bundesrechts.
-Art.
-
+Dieses Gesetz gilt für alle öffentlichen und privaten Gewässer.
 2
-
+Für Fischzuchtanlagen und für künstlich angelegte private Gewässer, in
+die Fische und Krebse auf natürliche Weise nicht gelangen können, gelten
+die Bestimmungen des Bundesrechts.
+Art. 2
 Zweck
-
 Dieses Gesetz bezweckt:
-a.
+a. die natürliche Artenvielfalt und den Bestand einheimischer Fische,
+Krebse und Fischnährtiere sowie deren Lebensräume zu erhalten, zu
+verbessern oder nach Möglichkeit wiederherzustellen;
+b. bedrohte Arten und Rassen von Fischen und Krebsen sowie deren Lebensräume zu schützen;
+c. die nachhaltige Nutzung der Fischbestände zu gewährleisten.
+Art. 3
+Personen-, Funktions- und Berufsbezeichnungen in diesem Gesetz bezie- Gleichstellung
+hen sich auf beide Geschlechter, soweit sich aus dem Sinn des Gesetzes der Geschlechter
+nicht etwas anderes ergibt.
 
-die natürliche Artenvielfalt und den Bestand einheimischer Fische, Krebse und Fischnährtiere sowie deren
-Lebensräume zu erhalten, zu verbessern oder nach Möglichkeit wiederherzustellen;
-
-b.
-
-bedrohte Arten und Rassen von Fischen und Krebsen sowie deren Lebensräume zu schützen;
-
-c.
-
-die nachhaltige Nutzung der Fischbestände zu gewährleisten.
-
-Art.
-
-3
-
-Gleichstellung der Geschlechter
-
-Personen-, Funktions- und Berufsbezeichnungen in diesem Gesetz beziehen sich auf beide Geschlechter, soweit sich
-aus dem Sinn des Gesetzes nicht etwas anderes ergibt.
 II.
-Art.
 
 Fischereiregal und Fischereiberechtigung
+
+Art. 4
+1
+Das Recht der Fischerei in allen Gewässern des Kantons Graubünden Fischereiregal
+steht unter Vorbehalt bestehender Sonderfischereirechte dem Kanton zu.
+2
+Der Kanton verleiht die Fischereiberechtigung nach dem Patentsystem.
+Art. 5
+1
+Das Recht zur Ausübung der Fischerei wird mit dem Bezug des Fische- Fischereipatent
+reipatentes erworben.
+
+1) B vom 14. Dezember 1999/413, GRP 1999/2000, 939
+
+1.07.2007
+
+1
+
+760.100
+
+Fischereigesetz
+Berechtigt zum Bezug des Fischereipatentes ist, wer im Bezugsjahr mindestens das 14. Altersjahr erfüllt.
+3
+Bewerber für ein Fischereipatent können verpflichtet werden, sich über
+die notwendigen fischereilichen Kenntnisse auszuweisen. Die Regierung
+regelt das Nähere in der Verordnung 1).
 4
-
-Fischereiregal
-
-1 Das Recht der Fischerei in allen Gewässern des Kantons Graubünden steht unter Vorbehalt bestehender
-
-Sonderfischereirechte dem Kanton zu.
-2 Der Kanton verleiht die Fischereiberechtigung nach dem Patentsystem.
-
-Art.
-
+Das Fischereipatent ist persönlich und unübertragbar. Es berechtigt den
+Patentinhaber unter Vorbehalt bestehender Sonderfischereirechte zur Ausübung der Fischerei im ganzen Kanton.
 5
-
-Fischereipatent
-
-1 Das Recht zur Ausübung der Fischerei wird mit dem Bezug des Fischereipatentes erworben.
-2 Berechtigt zum Bezug des Fischereipatentes ist, wer im Bezugsjahr mindestens das 14. Altersjahr erfüllt.
-3 Bewerber für ein Fischereipatent können verpflichtet werden, sich über die notwendigen fischereilichen Kenntnisse
-
-auszuweisen. Die Regierung regelt das Nähere in der Verordnung 2 .
-4 Das Fischereipatent ist persönlich und unübertragbar. Es berechtigt den Patentinhaber unter Vorbehalt bestehender
-
-Sonderfischereirechte zur Ausübung der Fischerei im ganzen Kanton.
-5 Die Regierung erlässt die nötigen Bestimmungen über die Abgabe, die Ausfertigung und das Mittragen der kantonalen
-
-Fischereipatente 3 .
-Art.
-
-6
+Die Regierung erlässt die nötigen Bestimmungen über die Abgabe, die
+Ausfertigung und das Mittragen der kantonalen Fischereipatente 2).
+2
 
 Mitangelrecht
 
-1 Das Mitangelrecht berechtigt Jugendliche bis 13 Jahre zur Ausübung der Fischerei unter Aufsicht eines mündigen
+Art. 6
+1
+Das Mitangelrecht berechtigt Jugendliche bis 13 Jahre zur Ausübung der
+Fischerei unter Aufsicht eines mündigen Patentinhabers. Massgebend für
+die Altersgrenze des Mitanglers ist das Kalenderjahr.
+Die Ausübung des Mitangelrechtes hat mit dem Angelgerät des aufsichtspflichtigen Patentinhabers zu erfolgen. Gefangene Fische werden einem allfälligen Tageskontingent des Patentinhabers angerechnet.
 
-Patentinhabers. Massgebend für die Altersgrenze des Mitanglers ist das Kalenderjahr.
-2 Die Ausübung des Mitangelrechtes hat mit dem Angelgerät des aufsichtspflichtigen Patentinhabers zu erfolgen.
-
-Gefangene Fische werden einem allfälligen Tageskontingent des Patentinhabers angerechnet.
-Art.
-
-7
+2
 
 Verweigerungsgründe
 
-Die Abgabe des Fischereipatentes wird Personen verweigert, welche:
-a.
-
-von der Fischereiberechtigung ausgeschlossen worden sind;
-
-b.
-
-im Straf- oder stationären Massnahmenvollzug stehen;
-
-c.
-
-fällige Bussen, Kosten, Gebühren und Wertersatzbeiträge wegen im Kanton begangener
-Fischereirechtsverletzungen nicht bezahlt haben.
-
-Art.
-
-8
-
 Auskunftspflicht
-
-Bewerber für ein Fischereipatent haben den Patentabgabestellen über die Bezugsvoraussetzungen und
-Verweigerungsgründe wahrheitsgemäss Auskunft zu erteilen.
-Art.
-
-9
 
 Patentgebühren
 
-1 Die Gebührenhöhe für die Fischereipatente richtet sich nach der Gültigkeitsdauer, wobei für Personen mit Wohnsitz im
-
-Kanton folgende Ansätze gelten:
-a.
-
-Jahrespatent
-
+Art. 7
+Die Abgabe des Fischereipatentes wird Personen verweigert, welche:
+a. von der Fischereiberechtigung ausgeschlossen worden sind;
+b. im Straf- oder stationären Massnahmenvollzug stehen;
+c. fällige Bussen, Kosten, Gebühren und Wertersatzbeiträge wegen im
+Kanton begangener Fischereirechtsverletzungen nicht bezahlt haben.
+Art. 8
+Bewerber für ein Fischereipatent haben den Patentabgabestellen über die
+Bezugsvoraussetzungen und Verweigerungsgründe wahrheitsgemäss Auskunft zu erteilen.
+Art. 9
+Die Gebührenhöhe für die Fischereipatente richtet sich nach der Gültigkeitsdauer, wobei für Personen mit Wohnsitz im Kanton folgende Ansätze
+gelten:
 Fr. 200.–
-
-b.
-
-Monatspatent
-
+a. Jahrespatent
+b. Monatspatent
 Fr. 150.–
-
-c.
-
-Halbmonatspatent
-
+c. Halbmonatspatent
 Fr. 120.–
-
-d.
-
-Wochenpatent
-
+d. Wochenpatent
 Fr. 80.–
-
-e.
-
-Tagespatent
-
+e. Tagespatent
 Fr. 30.–
+1
 
-2 Personen ohne Wohnsitz im Kanton haben höchstens die dreifache Gebühr zu entrichten.
-3 Die Patentgebühren für Jugendliche bis 16 Jahre betragen für alle Bewerber höchstens die Hälfte der Ansätze gemäss
+1) BR 760.110
+2) BR 760.180
 
-den Absätzen 1 und 2 dieser Bestimmung. Massgebend für die Altersgrenze ist das Kalenderjahr.
-4 Für die Ausübung des Mitangelrechtes werden keine Patentgebühren erhoben.
-5 Die Gebührenansätze gemäss den Absätzen 2 und 3 dieser Bestimmung werden von der Regierung festgelegt.
-6 Die Regierung kann die Gebühren der Teuerung anpassen.
+2
+
+1.07.2007
+
+Fischereigesetz
+
+760.100
+
+2
+Personen ohne Wohnsitz im Kanton haben höchstens die dreifache Gebühr zu entrichten.
+3
+Die Patentgebühren für Jugendliche bis 16 Jahre betragen für alle Bewerber höchstens die Hälfte der Ansätze gemäss den Absätzen 1 und 2
+dieser Bestimmung. Massgebend für die Altersgrenze ist das Kalenderjahr.
+4
+Für die Ausübung des Mitangelrechtes werden keine Patentgebühren erhoben.
+5
+Die Gebührenansätze gemäss den Absätzen 2 und 3 dieser Bestimmung
+werden von der Regierung festgelegt.
+6
+Die Regierung kann die Gebühren der Teuerung anpassen.
 
 III.
-Art.
 
 Schutz und Nutzung der Fische und Krebse
-10
 
-Bewirtschaftung
-1. Grundsatz
+Art. 10
+Die Bewirtschaftung der Gewässer ist darauf auszurichten, dass einerseits Bewirtschaftung
+die natürliche Artenvielfalt und der Bestand einheimischer Fische und 1. Grundsatz
+Krebse erhalten, verbessert oder nach Möglichkeit wiederhergestellt wird
+und andererseits ein nachhaltiger Ertrag erzielt wird.
+Art. 11
+1
+2. Zuständigkeit,
+Die Bewirtschaftung der Regalgewässer obliegt dem Kanton.
+Grundlagen, Be2
+Grundlagen für die Bewirtschaftung der Fischgewässer bilden insbeson- satz
+dere deren Erfassung, die Aufnahme der Fischbestände und die Einschätzung des Ertragsvermögens der Fischgewässer. Gestützt darauf werden
+die Pläne für den Besatz der Fischgewässer erstellt.
+3
+Für den Besatz der Fischgewässer besorgt der Kanton den Laichfischfang und betreibt Fischzuchtanlagen.
+Art. 12
+1
+Die Regierung erlässt zur Erhaltung der natürlichen Artenvielfalt sowie Erhaltung der naArtenzum Schutz und zur nachhaltigen Nutzung der Fische und Krebse insbe- türlichen
+vielfalt und nachsondere Bestimmungen über:
+haltige Nutzung
+a. die zu schützenden Arten;
+b. die Schongebiete und Schonzeiten;
+c. die Fangmasse und Fangzahl;
+d. die Fang- und Hilfsgeräte und ihre Verwendung;
+e. die Fangmethoden und Fischköder;
+f. den Fang und das Verwenden von Köderfischen;
+g. den Fang von Fischnährtieren;
+h. das Zurückversetzen von geschonten Fischen und Krebsen;
+i. das Halten von Fischen;
+j. den Laichfischfang;
+1.07.2007
 
-Die Bewirtschaftung der Gewässer ist darauf auszurichten, dass einerseits die natürliche Artenvielfalt und der Bestand
-einheimischer Fische und Krebse erhalten, verbessert oder nach Möglichkeit wiederhergestellt wird und andererseits ein
-nachhaltiger Ertrag erzielt wird.
-Art.
+3
 
-11
+760.100
 
-2. Zuständigkeit, Grundlagen, Besatz
+Fischereigesetz
+k. den Besatz der Gewässer;
+l. die Grundlagenbeschaffung.
+2
+Inhaber eines Fischereipatentes können zur Führung einer Fangstatistik
+verpflichtet werden.
+Art. 13
+Fische und Krebse dürfen beim Fang nicht unnötig verletzt werden.
+2
+Gefangene Fische sind fachgerecht vom Angel zu lösen und zu hältern
+oder zu töten.
 
-1 Die Bewirtschaftung der Regalgewässer obliegt dem Kanton.
-2 Grundlagen für die Bewirtschaftung der Fischgewässer bilden insbesondere deren Erfassung, die Aufnahme der
-
-Fischbestände und die Einschätzung des Ertragsvermögens der Fischgewässer. Gestützt darauf werden die Pläne für
-den Besatz der Fischgewässer erstellt.
-3 Für den Besatz der Fischgewässer besorgt der Kanton den Laichfischfang und betreibt Fischzuchtanlagen.
-
-Art.
-
-12
-
-Erhaltung der natürlichen Artenvielfalt und nachhaltige Nutzung
-
-1 Die Regierung erlässt zur Erhaltung der natürlichen Artenvielfalt sowie zum Schutz und zur nachhaltigen Nutzung der
-
-Fische und Krebse insbesondere Bestimmungen über:
-a.
-
-die zu schützenden Arten;
-
-b.
-
-die Schongebiete und Schonzeiten;
-
-c.
-
-die Fangmasse und Fangzahl;
-
-d.
-
-die Fang- und Hilfsgeräte und ihre Verwendung;
-
-e.
-
-die Fangmethoden und Fischköder;
-
-f.
-
-den Fang und das Verwenden von Köderfischen;
-
-g.
-
-den Fang von Fischnährtieren;
-
-h.
-
-das Zurückversetzen von geschonten Fischen und Krebsen;
-
-i.
-
-das Halten von Fischen;
-
-j.
-
-den Laichfischfang;
-
-k.
-
-den Besatz der Gewässer;
-
-l.
-
-die Grundlagenbeschaffung.
-
-2 Inhaber eines Fischereipatentes können zur Führung einer Fangstatistik verpflichtet werden.
-
-Art.
-
-13
-
-Ausübung der Fischerei
+Ausübung der
+Fischerei
 1. Tierschutz
 
-1 Fische und Krebse dürfen beim Fang nicht unnötig verletzt werden.
-2 Gefangene Fische sind fachgerecht vom Angel zu lösen und zu hältern oder zu töten.
-
-Art.
-
-14
+1
 
 2. Watverbot
 
-1 Zur Ausübung der Fischerei dürfen die Ufer des Festlandes und von Inseln bis zum Wasserrand betreten werden.
-2 Ohne gleichzeitig zu fischen, dürfen Fischereiberechtigte das Flussbett watend betreten, um es zu durchqueren oder
-
-Hänger zu lösen.
-Art.
-
-15
+1
 
 3. Uferbegehung
 
-1 Die Grundeigentümer haben die Begehung des Ufers durch Patentinhaber zu dulden, soweit dies für die Ausübung der
+Art. 14
+Zur Ausübung der Fischerei dürfen die Ufer des Festlandes und von Inseln bis zum Wasserrand betreten werden.
+2
+Ohne gleichzeitig zu fischen, dürfen Fischereiberechtigte das Flussbett
+watend betreten, um es zu durchqueren oder Hänger zu lösen.
+Art. 15
+1
+Die Grundeigentümer haben die Begehung des Ufers durch Patentinhaber zu dulden, soweit dies für die Ausübung der Fischerei notwendig ist.
+Für daraus entstehende Schäden haften die Patentinhaber nach den Bestimmungen des Zivilrechts.
+2
+Durch das Erstellen von Bauten, Anlagen und Einfriedungen sowie
+durch den Erlass von Zutrittsverboten darf das Uferbegehungsrecht nicht
+unnötig erschwert oder verunmöglicht werden.
+3
+Die Regierung kann dauernde oder zeitlich beschränkte Uferbegehungsverbote erlassen, sofern dies aus überwiegenden öffentlichen Interessen
+erforderlich ist.
 
-Fischerei notwendig ist. Für daraus entstehende Schäden haften die Patentinhaber nach den Bestimmungen des
-Zivilrechts.
-2 Durch das Erstellen von Bauten, Anlagen und Einfriedungen sowie durch den Erlass von Zutrittsverboten darf das
-
-Uferbegehungsrecht nicht unnötig erschwert oder verunmöglicht werden.
-3 Die Regierung kann dauernde oder zeitlich beschränkte Uferbegehungsverbote erlassen, sofern dies aus
-
-überwiegenden öffentlichen Interessen erforderlich ist.
 IV.
-Art.
-
-Schutz der Lebensräume
-16
-
 Grundsatz
-
-1 Die Lebensräume von Fischen, Krebsen und Fischnährtieren sind zu erhalten und nach Möglichkeit zu verbessern oder
-
-wiederherzustellen.
-2 Die Regierung kann die Ausübung von Freizeitaktivitäten und Wassersportarten in Gewässern beschränken oder
-
-untersagen, sofern der Schutz dieser Gewässer, der Ufer, der Pflanzen- und Tierwelt oder andere gewichtige öffentliche
-Interessen es erfordern.
-Art.
-
-17
 
 Kantonsbeiträge
 
-Der Kanton kann Beiträge für Massnahmen zur Verbesserung der Lebensbedingungen der Fische und Krebse sowie zur
-lokalen Wiederherstellung zerstörter Lebensräume gewähren, sofern diese Massnahmen im überwiegenden Interesse
-der Fischerei liegen.
-Art.
+4
 
-18
+Schutz der Lebensräume
 
-Technische
-Eingriffe
-1. Massgebendes Recht
+Art. 16
+1
+Die Lebensräume von Fischen, Krebsen und Fischnährtieren sind zu erhalten und nach Möglichkeit zu verbessern oder wiederherzustellen.
+2
+Die Regierung kann die Ausübung von Freizeitaktivitäten und Wassersportarten in Gewässern beschränken oder untersagen, sofern der Schutz
+dieser Gewässer, der Ufer, der Pflanzen- und Tierwelt oder andere gewichtige öffentliche Interessen es erfordern.
+Art. 17
+Der Kanton kann Beiträge für Massnahmen zur Verbesserung der Lebensbedingungen der Fische und Krebse sowie zur lokalen Wiederherstellung
 
-Die Bewilligungspflicht für technische Eingriffe sowie die Anordnung von Massnahmen für Neuanlagen und für
-bestehende Anlagen richten sich nach dem Bundesrecht.
-Art.
+1.07.2007
 
-19
+Fischereigesetz
 
-2. Fischereirechtliche Bewilligung
+760.100
 
-1 Die fischereirechtliche Bewilligung für technische Eingriffe wird vom Departement erteilt. Es kann diese Befugnisse
+zerstörter Lebensräume gewähren, sofern diese Massnahmen im überwiegenden Interesse der Fischerei liegen.
+Art. 18
+Die Bewilligungspflicht für technische Eingriffe sowie die Anordnung Technische
+von Massnahmen für Neuanlagen und für bestehende Anlagen richten sich Eingriffe
+1. Massgebendes
+nach dem Bundesrecht.
+Recht
+Art. 19
+1)Die fischereirechtliche Bewilligung für technische Eingriffe wird vom 2. FischereiDepartement erteilt. Es kann diese Befugnisse ganz oder teilweise dem rechtliche
+Bewilligung
+zuständigen Amt übertragen.
+2
+Erfordert ein Vorhaben weitere kantonale Bewilligungen, bestimmt die
+Regierung das Leitverfahren und bezeichnet die für die Erteilung der fischereirechtlichen Bewilligung zuständige Leitbehörde. Das Anhörungsrecht der kantonalen Fachstellen bleibt gewährleistet.
+1
 
-ganz oder teilweise dem Fischereiinspektorat übertragen.
-2 Erfordert ein Vorhaben weitere kantonale Bewilligungen, bestimmt die Regierung das Leitverfahren und bezeichnet die
+Art. 20
+Die Anordnung von Massnahmen für bestehende Anlagen erfolgt durch 3. Massnahmen
+für bestehende
+die Regierung.
+Anlagen
+Art. 21 2)
+Die Aufsicht über die Planung und Ausführung von Massnahmen, welche 4. Aufsicht und
+gestützt auf Artikel 19 und Artikel 20 dieses Gesetzes angeordnet werden, Ersatzvornahme
+obliegt dem zuständigen Amt. Werden entsprechende Massnahmen nicht
+umgesetzt, kann das Departement die Ersatzvornahme auf Kosten des
+Pflichtigen anordnen.
+Art. 22
+Wird das Fischertragsvermögen eines Gewässers durch technische Ein- 5. Entschädigung
+griffe geschmälert, setzt die für die Erteilung der fischereirechtlichen Bewilligung zuständige Behörde eine Entschädigung für den Ausfall des Fischertrages fest oder ordnet gleichwertige Ersatzmassnahmen an.
+Art. 23
+1
+Haftung, Kosten
+Die Haftung für Schäden richtet sich nach dem Bundesrecht.
+für vorsorgliche
+2
+Das Departement kann die Kosten für vorsorgliche Massnahmen, welche Massnahmen
+die Behörden oder Dritte zur Feststellung, Abwehr oder Behebung einer
+1) Fassung gemäss Art. 55 des Jagdgesetzes; BR 740.000; am 1. Januar 2007 in
 
-für die Erteilung der fischereirechtlichen Bewilligung zuständige Leitbehörde. Das Anhörungsrecht der kantonalen
-Fachstellen bleibt gewährleistet.
-Art.
+Kraft getreten.
+2) Fassung gemäss Art. 55 des Jagdgesetzes; BR 740.000; am 1. Januar 2007 in
 
-20
+Kraft getreten.
+1.07.2007
 
-3. Massnahmen für bestehende Anlagen
+5
 
-Die Anordnung von Massnahmen für bestehende Anlagen erfolgt durch die Regierung.
+760.100
 
-Art.
+Fischereigesetz
+unmittelbar drohenden schädigenden Einwirkung auf Wassertiere und deren Lebensräume treffen, den Personen überbinden, die beim Schadenseintritt haftpflichtig würden.
 
-21
-
-4. Aufsicht und Ersatzvornahme
-
-Die Aufsicht über die Planung und Ausführung von Massnahmen, welche gestützt auf Artikel 19 und Artikel 20 dieses
-Gesetzes angeordnet werden, obliegt dem Fischereiinspektorat. Werden entsprechende Massnahmen nicht umgesetzt,
-kann das Departement die Ersatzvornahme auf Kosten des Pflichtigen anordnen.
-Art.
-
-22
-
-5. Entschädigung
-
-Wird das Fischertragsvermögen eines Gewässers durch technische Eingriffe geschmälert, setzt die für die Erteilung der
-fischereirechtlichen Bewilligung zuständige Behörde eine Entschädigung für den Ausfall des Fischertrages fest oder
-ordnet gleichwertige Ersatzmassnahmen an.
-Art.
-
-23
-
-Haftung, Kosten für vorsorgliche Massnahmen
-
-1 Die Haftung für Schäden richtet sich nach dem Bundesrecht.
-2 Das Departement kann die Kosten für vorsorgliche Massnahmen, welche die Behörden oder Dritte zur Feststellung,
-
-Abwehr oder Behebung einer unmittelbar drohenden schädigenden Einwirkung auf Wassertiere und deren Lebensräume
-treffen, den Personen überbinden, die beim Schadenseintritt haftpflichtig würden.
 V.
-Art.
 
 Information, Ausbildung und Forschung
-24
 
 Information
 
+Art. 24
 Das Departement sorgt für eine angemessene Information der Öffentlichkeit im Bereich der Fischerei.
-Art.
-
-25
 
 Ausbildung
 
-Der Kanton fördert die Aus- und Weiterbildung der Fischer. Er kann diese Aufgabe Dritten übertragen und Beiträge für
-die Aus- und Weiterbildung der Fischer gewähren.
-Art.
-
-26
+Art. 25
+Der Kanton fördert die Aus- und Weiterbildung der Fischer. Er kann diese
+Aufgabe Dritten übertragen und Beiträge für die Aus- und Weiterbildung
+der Fischer gewähren.
 
 Forschung
 
-Der Kanton kann Beiträge an Forschungsprojekte entrichten, wenn die Projekte im kantonalen Interesse liegen.
+Art. 26
+Der Kanton kann Beiträge an Forschungsprojekte entrichten, wenn die
+Projekte im kantonalen Interesse liegen.
+
 VI.
-Art.
-
-Sonderfischereirechte
-27
-
 Besitzstand
-
-Nachgewiesene Sonderfischereirechte werden in ihrem Bestand gewahrt.
-Art.
-
-28
 
 Bewirtschaftung
 
-1 Die Inhaber von Sonderfischereirechten haben für den Besatz der Gewässer die Bewilligung des
-
-Fischereiinspektorates einzuholen.
-2 Das Fischereiinspektorat kann im Rahmen der Bewilligung den Besatz der Gewässer aus fischökologischen Gründen
-
-einschränken oder untersagen.
-Art.
-
-29
-
 Fischereipolizei
 
-1 Die Ausübung der Sonderfischereirechte untersteht den fischereipolizeilichen Bestimmungen dieses Gesetzes.
-2 Die Regierung kann Bestimmungen über die Ausfertigung und das Mittragen der Fischereiausweise erlassen.
+Sonderfischereirechte
+
+Art. 27
+Nachgewiesene Sonderfischereirechte werden in ihrem Bestand gewahrt.
+Art. 28 1)
+1
+Die Inhaber von Sonderfischereirechten haben für den Besatz der Gewässer die Bewilligung des zuständigen Amtes einzuholen.
+2
+Das zuständige Amt kann im Rahmen der Bewilligung den Besatz der
+Gewässer aus fischökologischen Gründen einschränken oder untersagen.
+Art. 29
+1
+Die Ausübung der Sonderfischereirechte untersteht den fischereipolizeilichen Bestimmungen dieses Gesetzes.
+2
+Die Regierung kann Bestimmungen über die Ausfertigung und das Mittragen der Fischereiausweise erlassen.
+
+1) Fassung gemäss Art. 55 des Jagdgesetzes; BR 740.000; am 1. Januar 2007 in
+
+Kraft getreten.
+
+6
+
+1.07.2007
+
+Fischereigesetz
 
 VII.
 
+760.100
+
 Zuständigkeiten
 
-Art.
-
-30
-
+Art. 30
+1
 Regierung
-
-1 Die Regierung erlässt die Ausführungsbestimmungen 4 .
-2 Sie ist ermächtigt, die nötigen Vollzugsbestimmungen zu internationalen Fischereiabkommen zu erlassen und mit
-
-anderen Kantonen Vereinbarungen über die Fischerei in interkantonalen Gewässern abzuschliessen.
-Art.
-
-31
+Die Regierung erlässt die Ausführungsbestimmungen 1).
+2
+Sie ist ermächtigt, die nötigen Vollzugsbestimmungen zu internationalen
+Fischereiabkommen zu erlassen und mit anderen Kantonen Vereinbarungen über die Fischerei in interkantonalen Gewässern abzuschliessen.
+Art. 31
+Das Departement übt die allgemeine Aufsicht über die Fischerei aus.
 
 Departement
 
-Das Departement übt die allgemeine Aufsicht über die Fischerei aus.
-Art.
-
-32
-
-Fischereiinspektorat
-
-1 Das Fischereiinspektorat ist die kantonale Fachstelle für das Fischereiwesen. Es ist insbesondere zuständig für die
-
-Erfüllung von hegerischen, fischereiwirtschaftlichen und fischereipolizeilichen Aufgaben.
-
-2 Das Fischereiinspektorat kann zur Erfüllung seiner Aufgaben sowie zu Ausbildungs- und Forschungszwecken
-
-Sonderfänge bewilligen, durchführen oder anordnen.
-Art.
-
-33
-
+Art. 32 2)
+1
+Das zuständige Amt ist die kantonale Fachstelle für das Fischereiwesen. Zuständiges Amt
+Es ist insbesondere zuständig für die Erfüllung von hegerischen, fischereiwirtschaftlichen und fischereipolizeilichen Aufgaben.
+2
+Das zuständige Amt kann zur Erfüllung seiner Aufgaben sowie zu
+Ausbildungs- und Forschungszwecken Sonderfänge bewilligen, durchführen oder anordnen.
+Art. 33
+1
 Aufsichtsorgane
+Die Fischereiaufsicht wird ausgeübt durch:
+a. 3)den Vorsteher des zuständigen Amtes;
+b. die kantonalen Fischereiaufseher;
+c. die kantonale Wildhut;
+d. die Kantonspolizei;
+e. die Nationalparkwächter;
+f. die freiwilligen Fischereiaufseher.
+2 4)
+Der Vorsteher des zuständigen Amtes, die kantonalen Fischereiaufseher, die kantonale Wildhut sowie die Nationalparkwächter sind Organe
+der Strafverfolgungsbehörden. Im Rahmen einer Strafverfolgung haben
+sie die gleichen Rechte und Pflichten wie die Kantonspolizei.
+3
+Die Regierung regelt die Aufgaben und Befugnisse der Fischereiaufsichtsorgane.
 
-1 Die Fischereiaufsicht wird ausgeübt durch:
+1) BR 760.150
+2) Fassung gemäss Art. 55 des Jagdgesetzes; BR 740.000; am 1. Januar 2007 in
 
-a.
+Kraft getreten.
+3) Fassung gemäss Art. 55 des Jagdgesetzes; BR 740.000; am 1. Januar 2007 in
 
-den Fischereiinspektor;
+Kraft getreten.
+4) Fassung gemäss Art. 55 des Jagdgesetzes; BR 740.000; am 1. Januar 2007 in
 
-b.
+Kraft getreten.
+1.07.2007
 
-die kantonalen Fischereiaufseher;
+7
 
-c.
-
-die kantonale Wildhut;
-
-d.
-
-die Kantonspolizei;
-
-e.
-
-die Nationalparkwächter;
-
-f.
-
-die freiwilligen Fischereiaufseher.
-
-2 Der Fischereiinspektor, die kantonalen Fischereiaufseher, die kantonale Wildhut sowie die Nationalparkwächter sind
-
-Organe der Strafverfolgungsbehörden. Im Rahmen einer Strafverfolgung haben sie die gleichen Rechte und Pflichten
-wie die Kantonspolizei.
-3 Die Regierung regelt die Aufgaben und Befugnisse der Fischereiaufsichtsorgane.
-
-Art.
-
-34
+760.100
 
 Fischereikommission
 
-1 Die Regierung wählt jeweils für die Dauer von vier Jahren eine aus fünf bis sieben Mitgliedern bestehende
+Fischereigesetz
 
-Fischereikommission. Der Vorsitz obliegt dem Departementsvorsteher.
-2 Die Fischereikommission berät die Regierung und das Departement in wichtigen Fragen des Fischereiwesens.
-3 Die Amtszeit der Kommissionsmitglieder beträgt höchstens 12 Jahre.
+Art. 34
+1
+Die Regierung wählt jeweils für die Dauer von vier Jahren eine aus fünf
+bis sieben Mitgliedern bestehende Fischereikommission. Der Vorsitz obliegt dem Departementsvorsteher.
+2
+Die Fischereikommission berät die Regierung und das Departement in
+wichtigen Fragen des Fischereiwesens.
+3
+Die Amtszeit der Kommissionsmitglieder beträgt höchstens 12 Jahre.
 
-VIII.
-
-Rechtsschutz
-
-Art.
-
-35
-
+VIII. Rechtsschutz
 Rechtsmittel
 
-1 Verfügungen des Fischereiinspektorates können mit Verwaltungsbeschwerde beim Departement angefochten werden.
-2 Erstinstanzliche Entscheide der Regierung sowie Beschwerdeentscheide und erstinstanzliche Verfügungen des
-
-Departementes können mit Rekurs an das Verwaltungsgericht weitergezogen werden.
-3 Wird die fischereirechtliche Bewilligung von einer Leitbehörde gemäss Artikel 19 Absatz 2 dieses Gesetzes erteilt,
-
-befindet die im Rahmen des Leitverfahrens zuständige Rechtsmittelinstanz auch über die fischereirechtliche Bewilligung.
-IX.
-Art.
-
-Strafbestimmungen
-36
-
-Übertretungen kantonalen Rechts
-
-1 Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich oder fahrlässig gegen dieses Gesetz oder darauf
-
-beruhende Erlasse und Verfügungen verstösst, sofern die Übertretung nicht bereits nach Bundesrecht geahndet wird.
-Versuch und Gehilfenschaft sind strafbar.
+Art. 35
+1
+… 1)
 2
+… 2)
+3
+Wird die fischereirechtliche Bewilligung von einer Leitbehörde gemäss
+Artikel 19 Absatz 2 dieses Gesetzes erteilt, befindet die im Rahmen des
+Leitverfahrens zuständige Rechtsmittelinstanz auch über die fischereirechtliche Bewilligung.
 
-5 Soweit das Bundesrecht oder dieses Gesetz nichts anderes bestimmt, richtet sich das Verfahren nach der kantonalen
-
-Strafprozessordnung.
-Art.
-
-36a 6
+IX.
+Übertretungen
+kantonalen
+Rechts
 
 Ordnungsbussenverfahren
 
-1 Übertretungen können in einem vereinfachten Verfahren mit Ordnungsbussen geahndet werden, wenn es sich um
+Strafbestimmungen
 
-einfache und klar erfassbare Tatbestände handelt. Die Ordnungsbusse darf höchstens 300 Franken betragen. Dabei
-dürfen keine zusätzlichen Kosten erhoben werden.
-2 Vorleben und persönliche Verhältnisse des Täters werden im Rahmen des Ordnungsbussenverfahrens nicht
+Art. 36
+1
+Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich oder
+fahrlässig gegen dieses Gesetz oder darauf beruhende Erlasse und Verfügungen verstösst, sofern die Übertretung nicht bereits nach Bundesrecht
+geahndet wird. Versuch und Gehilfenschaft sind strafbar.
+2 3)
+Soweit das Bundesrecht oder dieses Gesetz nichts anderes bestimmt,
+richtet sich das Verfahren nach der kantonalen Strafprozessordnung.
+Art. 36a 4)
+1
+Übertretungen können in einem vereinfachten Verfahren mit Ordnungsbussen geahndet werden, wenn es sich um einfache und klar erfass-
 
-berücksichtigt.
-3 Das Ordnungsbussenverfahren ist ausgeschlossen:
+1) Aufgehoben
 
-a)
+gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
+(VRG), AGS 2006, KA 3322, am 1. Januar 2007 in Kraft getreten.
+2) Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
+(VRG), AGS 2006, KA 3322, am 1. Januar 2007 in Kraft getreten.
+3) Fassung gemäss Volksbeschluss vom 30. November 2003; Bericht Struktur- und
+Leistungsüberprüfung zur Sanierung des Kantonshaushalts vom 11. März 2003,
+3; GRP 2003/04, 299; tritt auf den 1. Februar 2004 in Kraft
+4) Einfügung gemäss Volksbeschluss vom 30. November 2003; Bericht Strukturund Leistungsüberprüfung zur Sanierung des Kantonshaushalts vom 11. März
+2003, 3; GRP 2003/04, 299; tritt auf den 1. Februar 2004 in Kraft
 
-bei Widerhandlungen, durch die der Täter Personen gefährdet oder verletzt oder Sachschaden verursacht hat;
+8
 
-b)
+1.07.2007
 
-bei Widerhandlungen, die nicht von einem ermächtigten Fischereiaufsichtsorgan selber beobachtet oder festgestellt
+Fischereigesetz
 
-wurden;
-c)
+760.100
 
-bei Widerhandlungen von Kindern;
-
-d)
-
-bei Vergehen und Übertretungen gemäss eidgenössischer Fischereigesetzgebung mit Ausnahme der
-Widerhandlungen gegen die Schonbestimmungen;
-
-e)
-
-wenn dem Täter zusätzlich eine Widerhandlung vorgeworfen wird, die nicht in der Bussenliste aufgeführt ist.
-
-4 Bezahlt ein Täter, der nicht in der Schweiz Wohnsitz hat, die Busse nicht sofort, so hat er den Betrag zu hinterlegen
-
-oder eine andere angemessene Sicherheit zu leisten.
-5 Die Regierung regelt das Nähere in einer Verordnung. Sie erstellt insbesondere eine Liste der Übertretungen, welche
-
-durch Ordnungsbussen zu ahnden sind, bestimmt den Bussenbetrag, bezeichnet die zur Erhebung von Ordnungsbussen
-ermächtigten Fischereiaufsichtsorgane, bestimmt deren Pflichten und umschreibt die Voraussetzungen, bei welchen
-zwingend ein ordentliches Strafverfahren durchzuführen ist.
-Art.
-
-36b 7
-
-Nichtabgabe der Fangstatistik
-
-Die Nichtabgabe oder die verspätete Abgabe der Statistikkarte oder des Statistikbüchleins werden vom
-Fischereiinspektorat nach Massgabe der Bestimmungen über das Strafverfahren vor Verwaltungsbehörden mit Busse
-bis zu 200 Franken geahndet.
-Art.
-
-37
-
-Widerrechtlich behändigte Fische
-
-1 Widerrechtlich behändigte Fische gehören dem Kanton.
-2 Für widerrechtlich behändigte Fische, welche nicht mehr verwertet werden können, ist dem Kanton eine Entschädigung
-
-zu entrichten. Diese bemisst sich nach dem Marktwert lebender Fische.
-8 Die Strafbehörde, welche die widerrechtliche Behändigung beurteilt, hat gleichzeitig auch über die Entschädigung zu
-befinden.
+bare Tatbestände handelt. Die Ordnungsbusse darf höchstens 300 Franken
+betragen. Dabei dürfen keine zusätzlichen Kosten erhoben werden.
+2
+Vorleben und persönliche Verhältnisse des Täters werden im Rahmen des
+Ordnungsbussenverfahrens nicht berücksichtigt.
 3
+Das Ordnungsbussenverfahren ist ausgeschlossen:
+a) bei Widerhandlungen, durch die der Täter Personen gefährdet oder
+verletzt oder Sachschaden verursacht hat;
+b) bei Widerhandlungen, die nicht von einem ermächtigten Fischereiaufsichtsorgan selber beobachtet oder festgestellt wurden;
+c) bei Widerhandlungen von Kindern;
+d) bei Vergehen und Übertretungen gemäss eidgenössischer Fischereigesetzgebung mit Ausnahme der Widerhandlungen gegen die Schonbestimmungen;
+e) wenn dem Täter zusätzlich eine Widerhandlung vorgeworfen wird,
+die nicht in der Bussenliste aufgeführt ist.
+4
+Bezahlt ein Täter, der nicht in der Schweiz Wohnsitz hat, die Busse nicht
+sofort, so hat er den Betrag zu hinterlegen oder eine andere angemessene
+Sicherheit zu leisten.
+5
+Die Regierung regelt das Nähere in einer Verordnung. Sie erstellt insbesondere eine Liste der Übertretungen, welche durch Ordnungsbussen zu
+ahnden sind, bestimmt den Bussenbetrag, bezeichnet die zur Erhebung
+von Ordnungsbussen ermächtigten Fischereiaufsichtsorgane, bestimmt deren Pflichten und umschreibt die Voraussetzungen, bei welchen zwingend
+ein ordentliches Strafverfahren durchzuführen ist.
+Art. 36b 1)
+Die Nichtabgabe oder die verspätete Abgabe der Statistikkarte oder des Nichtabgabe der
+Statistikbüchleins werden vom zuständigen Amt nach Massgabe der Be- Fangstatistik
+stimmungen über das Strafverfahren vor Verwaltungsbehörden mit Busse
+bis zu 200 Franken geahndet.
+Art. 37
+1
+Widerrechtlich
+Widerrechtlich behändigte Fische gehören dem Kanton.
+behändigte Fische
+2
+Für widerrechtlich behändigte Fische, welche nicht mehr verwertet werden können, ist dem Kanton eine Entschädigung zu entrichten. Diese bemisst sich nach dem Marktwert lebender Fische.
 
-Art.
+1) Fassung gemäss Art. 55 des Jagdgesetzes; BR 740.000; am 1. Januar 2007 in
 
-38
+Kraft getreten.
+1.07.2007
+
+9
+
+760.100
+
+Fischereigesetz
+1)Die Strafbehörde, welche die widerrechtliche Behändigung beurteilt,
+hat gleichzeitig auch über die Entschädigung zu befinden.
+3
 
 Entzug der
 Fischereiberechtigung
 
-1 Der Entzug der Fischereiberechtigung als Nebenstrafe richtet sich nach dem Bundesrecht.
-2 Wird das Fischereipatent erschlichen, ist die Fischereiberechtigung durch den Richter als Administrativmassnahme für
+Art. 38
+1
+Der Entzug der Fischereiberechtigung als Nebenstrafe richtet sich nach
+dem Bundesrecht.
+2
+Wird das Fischereipatent erschlichen, ist die Fischereiberechtigung durch
+den Richter als Administrativmassnahme für mindestens ein Jahr und
+höchstens fünf Jahre zu entziehen.
 
-mindestens ein Jahr und höchstens fünf Jahre zu entziehen.
 X.
+Aufhebung bisherigen Rechts
 
 Schlussbestimmungen
 
-Art.
-
-39
-
-Aufhebung bisherigen Rechts
-
-Das Fischereigesetz des Kantons Graubünden vom 20. Oktober 1968 9 wird aufgehoben.
-Art.
-
-40
+Art. 39
+Das Fischereigesetz des Kantons Graubünden vom 20. Oktober 1968 2)
+wird aufgehoben.
 
 Übergangsbestimmungen
 
-Dieses Gesetz findet auch auf im Zeitpunkt des Inkrafttretens rechtshängige Straf- und Verwaltungsverfahren
-Anwendung, sofern die entsprechenden Bestimmungen für die Betroffenen günstiger sind.
-Art.
-
-41
+Art. 40
+Dieses Gesetz findet auch auf im Zeitpunkt des Inkrafttretens rechtshängige Straf- und Verwaltungsverfahren Anwendung, sofern die entsprechenden Bestimmungen für die Betroffenen günstiger sind.
 
 In-Kraft-Treten
 
-Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens dieses Gesetzes. 10
-Endnoten
-1
+Art. 41
+Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens dieses Gesetzes. 3)
 
-B vom 14. Dezember 1999/413, GRP 1999/2000, 939
+1) Fassung gemäss Volksbeschluss vom 30. November 2003; Bericht Struktur- und
 
-2
-
-BR 760.110
-
-3
-
-BR 760.180
-
-4
-
-BR 760.150
-
-5
-
-Fassung gemäss Volksbeschluss vom 30. November 2003; Bericht Struktur- und Leistungsüberprüfung zur Sanierung
-des Kantonshaushalts vom 11. März 2003, 3; GRP 2003/04, 299; tritt auf den 1. Februar 2004 in Kraft
-
-6
-
-Einfügung gemäss Volksbeschluss vom 30. November 2003; Bericht Struktur- und Leistungsüberprüfung zur
-Sanierung des Kantonshaushalts vom 11. März 2003, 3; GRP 2003/04, 299; tritt auf den 1. Februar 2004 in Kraft
-
-7
-
-Einfügung gemäss Volksbeschluss vom 30. November 2003; Bericht Struktur- und Leistungsüberprüfung zur
-
-Sanierung des Kantonshaushalts vom 11. März 2003, 3; GRP 2003/04, 299; tritt auf den 1. Februar 2004 in Kraft
-8
-
-Fassung gemäss Volksbeschluss vom 30. November 2003; Bericht Struktur- und Leistungsüberprüfung zur Sanierung
-des Kantonshaushalts vom 11. März 2003, 3; GRP 2003/04, 299; tritt auf den 1. Februar 2004 in Kraft
-
-9
-
-aRB 1969, 54 und Änderungen gemäss Register AGS
+Leistungsüberprüfung zur Sanierung des Kantonshaushalts vom 11. März 2003,
+3; GRP 2003/04, 299; tritt auf den 1. Februar 2004 in Kraft
+2) aRB 1969, 54 und Änderungen gemäss Register AGS
+3) Artikel 5 Absatz 2, Artikel 6 und Artikel 9 Absatz 3 und Absatz 5 treten gemäss
+RB vom 5. Dezember 2000 auf den 1. Januar 2001 in Kraft; Alle übrigen Bestimmungen auf den 1. Januar 2002.
 
 10
 
-Artikel 5 Absatz 2, Artikel 6 und Artikel 9 Absatz 3 und Absatz 5 treten gemäss RB vom 5. Dezember 2000 auf den 1.
-Januar 2001 in Kraft; Alle übrigen Bestimmungen auf den 1. Januar 2002.
+1.07.2007
