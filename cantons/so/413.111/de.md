@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "413.111"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/80306/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/80312/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16242"
 format: "pdf"
 ---
 
 413.111
 Volksschulgesetz
-Vom 14. September 1969 (Stand 1. August 2006)
+Vom 14. September 1969 (Stand 1. Januar 2007)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 47 der Kantonsverfassung vom 23. Oktober 1887
@@ -397,8 +397,8 @@ Im Wiederholungsfall meldet der Lehrer den Namen des Schülers dem
 Schulleiter. Der Schulleiter ermahnt die Eltern und verfügt den Schulbesuch schriftlich mit Vollstreckungs- und Bussenandrohung.
 3
 Nach erfolgloser Ermahnung kann der Schulleiter
-den Schulbesuch vom Oberamt vollstrecken lassen
-die Eltern mit einer Busse bis zu 1‘000 Franken bestrafen
+a) den Schulbesuch vom Oberamt vollstrecken lassen
+b) die Eltern mit einer Busse bis zu 1‘000 Franken bestrafen
 1
 
 3
@@ -641,25 +641,30 @@ Regierungsrat erlässt über die Durchführung des vorbereitenden Unterrichts di
 3
 Bezirksschulen, die aus regionalen Gründen auf den Übertritt ins Gymnasium vorbereiten, können mit Schülern der sechsten beziehungsweise der
 fünften Primarschulklasse Vorkurse in Latein durchführen.
+4
+Der Regierungsrat kann Bezirksschulen die Führung progymnasialer
+Lehrgänge übertragen. Die Ausgestaltung des progymnasialen Unterrichts
+1
+richtet sich nach der einschlägigen Gesetzgebung. )
 § 35. Dispensation
 1
 Vom neunten Schuljahr wird dispensiert, wer einen weiterführenden,
 allgemeinbildenden und gleichwertigen Unterricht in einer andern öffentlichen oder privaten Schule besucht.
 2
-1
-Zuständig für die Dispensation ist die kantonale Aufsichtsbehörde. )
 2
+Zuständig für die Dispensation ist die kantonale Aufsichtsbehörde. )
+3
 
 3. Kleinklassen )
 § 36. Grundsatz
 Schüler, die dem Unterricht der Primar- und Oberschule nicht zu folgen
-3
+4
 vermögen, sind in Kleinklassen ) auszubilden.
 
 4. Sonderschule
 § 37. Grundsatz
 1
-Kinder, die wegen körperlicher, geistiger oder charakterlicher Behinde4
+Kinder, die wegen körperlicher, geistiger oder charakterlicher Behinde5
 rung nicht imstande sind, dem Unterricht in der Kleinklasse ) zu folgen,
 sind in Sonderschulen auszubilden.
 2
@@ -668,13 +673,7 @@ privaten Institutionen oder mit andern Kantonen für die Schulungsmöglichkeit s
 nachschulpflichtigen Alter.
 3
 Auf die Sonderschulen finden die Bestimmungen dieses Gesetzes sinngemäss Anwendung.
-5
 
-5. ... )
-6
-§ 38. ... )
-7
-§ 39. ... )
 ________________
 1
 
@@ -685,24 +684,26 @@ ________________
 )
 5
 )
-6
-)
-7
-)
 2
 3
 
 10
 
+§ 34 Absatz 4 angefügt am 29. Juni 2005 Mittelschulgesetz.
 § 35 Absatz 2 Fassung vom 24. April 2005.
 Fassung vom 19. September 1983; GS 89, 317.
 Fassung vom 19. September 1983; GS 89, 317.
 Fassung vom 19. September 1983; GS 89, 317.
-5. Titel aufgehoben am 24. April 2005.
-§ 38 aufgehoben am 24. April 2005.
-§ 39 aufgehoben am 7. Dezember 1986.
 
 413.111
+1
+
+5. ... )
+2
+§ 38. ... )
+3
+§ 39. ... )
+
 IV. Teil
 
 Schulgemeinden und Schulkreise
@@ -714,7 +715,7 @@ Kleine Gemeinden können sich mit Genehmigung des Regierungsrates zu
 einer Schulgemeinde zusammenschliessen oder durch Beschluss des Regierungsrates zu einer solchen vereinigt werden. Sie bilden eine Körperschaft
 des öffentlichen Rechts.
 3
-1
+4
 Der Beschluss des Regierungsrates kann innert 30 ) Tagen an den Kantonsrat weitergezogen werden.
 § 41.
 
@@ -729,33 +730,39 @@ entspricht.
 2
 Die beteiligten Gemeinden haben an die Bau-, Unterhalts- und Betriebskosten der Schulen Beiträge zu leisten.
 3
-2
+5
 Der Beschluss des Regierungsrates kann innert 30 ) Tagen an den Kantonsrat weitergezogen werden.
 § 42. b) vertragliche Übereinkunft
 1
 Wird ein Schulkreis auf Grund einer vertraglichen Übereinkunft gebildet,
 sind der Schulort, die Pflichten der Schulgemeinde und der übrigen Gemeinden sowie die weitere Organisation der Schule in einer Vereinbarung
-festzulegen. Diese bedarf der Genehmigung der kantonalen Aufsichtsbe3
+festzulegen. Diese bedarf der Genehmigung der kantonalen Aufsichtsbe6
 hörde. )
 2
 Wird eine Einigung über die Vereinbarung nicht erzielt, entscheidet der
 Regierungsrat.
-§ 43. c) Zweckverband
-Für die Bildung eines Schulkreises in der Form eines Zweckverbandes gelten ergänzend die Bestimmungen des Gemeindegesetzes.
-
 ________________
 1
 
 )
-
-2
-
 )
-
+)
+4
+)
+2
 3
 
+5
+
 )
 
+6
+
+)
+
+5. Titel aufgehoben am 24. April 2005.
+§ 38 aufgehoben am 24. April 2005.
+§ 39 aufgehoben am 7. Dezember 1986.
 Wo gegen Beschlüsse des RR Beschwerde an den KR geführt werden kann,
 beträgt die Frist, im Gegensatz zu § 32 VRG, 30 Tage.
 Wo gegen Beschlüsse des RR Beschwerde an den KR geführt werden kann,
@@ -765,6 +772,8 @@ beträgt die Frist, im Gegensatz zu § 32 VRG, 30 Tage.
 11
 
 413.111
+§ 43. c) Zweckverband
+Für die Bildung eines Schulkreises in der Form eines Zweckverbandes gelten ergänzend die Bestimmungen des Gemeindegesetzes.
 § 44. Führung von Schulen durch andere Gemeinden
 Eine Schulgemeinde kann durch vertragliche Übereinkunft die Führung
 einzelner Schularten, Schulstufen oder Unterrichtszweige für andere Gemeinden übernehmen, ohne dass ein Schulkreis gebildet wird.
@@ -1689,7 +1698,6 @@ Kraft. Der Regierungsrat wird mit dem Vollzug beauftragt.
 
 Inkrafttreten am 15. April 1970. )
 § 53 Absatz 2 am 16. September 1969.
-
 ________________
 1
 
@@ -1718,6 +1726,7 @@ Zeitpunkt fest.
 - vom 4. September 2001 am 1. August 2002;
 - 23. Juni 2004 am 1. Januar 2005;
 - 31. August 2004 am 1. Januar 2005;
-- 24. April 2005 am 1. August 2006.
+- 24. April 2005 am 1. August 2006;
+- 29. Juni 2005 am 1. Januar 2007.
 
 25
