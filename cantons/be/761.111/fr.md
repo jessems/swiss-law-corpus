@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "761.111"
 title: "Strassenverkehrsverordnung"
 lang: "fr"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/106590/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/106613/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20260"
 format: "pdf"
 ---
@@ -393,15 +393,122 @@ ne sont pas remplis correctement ou qui ne sont pas annexés des documents néce
 admis.
 2 En cas d’attribution d’un numéro d’immatriculation déterminé, une taxe supplémentaire est perçue pour
 
-l’avantage particulier accordé, outre l’émolument prévu pour la délivrance d’un permis de circulation et des
-plaques de contrôle. Le requérant ou la requérante déclare explicitement accepter la perception de cette
-taxe supplémentaire par l’apposition de sa signature sur le formulaire de demande.
-3 Un nouveau numéro d’immatriculation est attribué lorsque des plaques de contrôle ont été déposées ou
+une attribution particulière au sens de l’article 11, alinéa 3 LCCR [RSB 761.11], outre l’émolument prévu
+pour la délivrance d’un permis de circulation et des plaques de contrôle. [Teneur du 17. 5. 2006]
+3 Par l’apposition de sa signature sur le formulaire de demande ou l’acceptation des conditions de la
 
-demeurent retirées durant plus d’une année et si le détenteur ou la détentrice n’a pas demandé la
-prolongation de la durée de réservation, soumise au versement de l’émolument respectif. Le numéro
-d’immatriculation devenu libre peut être attribué à un nouveau détenteur ou à une nouvelle détentrice de
-véhicule.
+procédure de vente aux enchères, le requérant ou la requérante déclare accepter la perception de
+l’émolument ordinaire ainsi que de la taxe supplémentaire prévue à l’alinéa 2. [Teneur du 17. 5. 2006]
+4 Un nouveau numéro d’immatriculation est attribué lorsque des plaques de contrôle ont été déposées ou
+
+demeurent retirées durant plus d’une année. Le numéro d’immatriculation devenu libre peut être attribué à
+un nouveau détenteur ou à une nouvelle détentrice de véhicule. [Introduit le 17. 5. 2006]
+5 L’autorité compétente en matière de circulation routière peut prévoir la possibilité pour le détenteur ou la
+
+détentrice de demander, contre émolument, la prolongation de la durée de réservation. Elle définit la
+procédure et les exceptions. Il n’y a pas de droit à la prolongation. [Introduit le 17. 5. 2006]
+Art. 26a [Introduit le 17. 5. 2006]
+3. Taxe pour attribution d’un numéro d’immatriculation particulier
+1 L’autorité compétente en matière de circulation routière fixe selon le cadre suivant la taxe
+
+supplémentaire due pour l’attribution d’un numéro particulier. Ce faisant, elle peut tenir compte de la
+combinaison particulière de chiffres. La taxe est comprise dans les limites suivantes.
+CHF
+a
+
+Automobiles
+
+1.
+
+Immatriculation par nombre à un 30 000.– à 100 000. –
+chiffre
+
+2.
+
+Immatriculation par nombre à
+deux chiffres
+
+20 000.– à 60 000. –
+
+3.
+
+Immatriculation par nombre à
+trois chiffres
+
+10 000.– à 30 000. –
+
+4.
+
+Immatriculation par nombre à
+quatre chiffres
+
+1000.– à 10 000. –
+
+5.
+
+Immatriculation par nombre à
+cinq chiffres
+
+300.– à 5 000. –
+
+6.
+
+Immatriculation par nombre à six 100.– à 3 000. –
+chiffres
+
+b
+
+Motocycles
+
+1.
+
+Immatriculation par nombre à un 1 000.– à 5 000. –
+chiffre
+
+2.
+
+Immatriculation par nombre à
+deux chiffres
+
+400.– à 4 000. –
+
+3.
+
+Immatriculation par nombre à
+trois chiffres
+
+300.– à 3 000. –
+
+4.
+
+Immatriculation par nombre à
+quatre chiffres
+
+200.– à 2 000. –
+
+5.
+
+Immatriculation par nombre à
+cinq chiffres
+
+100.– à 1 000. –
+
+c
+
+Autres véhicules
+
+100.– à 1 000. –
+
+2 L’attribution au plus offrant par vente aux enchères au sens de l’article 25, alinéa 4 est réservée.
+
+Art. 26b [Introduit le 4. 4. 2007]
+4. Retrait d’un numéro d’immatriculation pour nouvelle attribution illimitée
+
+L’autorité compétente en matière de circulation routière peut retirer des plaques de contrôle pour effectuer
+une nouvelle attribution illimitée et échanger gratuitement ces plaques contre des plaques portant un autre
+numéro. Le retrait de plaques de contrôle pour nouvelle attribution peut être indemnisé par un montant
+maximal de 2000 francs. La condition en est qu’il y ait entente sur les conditions du retrait et que le
+détenteur ou la détentrice renonce à ses plaques par écrit.
 Art. 27
 Transfert de plaques de contrôle
 1. Principes
@@ -415,16 +522,20 @@ tiers.
 3 L’authenticité de la signature de la personne qui a renoncé à son numéro d’immatriculation peut être
 
 contrôlée. La qualité de représentant doit être prouvée sur demande.
-Art. 28
+Art. 28 [Teneur du 17. 5. 2006]
 2. Véhicules soumis à des conditions particulières
-1 Si le transfert concerne des plaques de contrôle prévues pour des véhicules soumis à certaines
+1 Si le transfert à un nouveau détenteur ou à un nouveau véhicule concerne des plaques de contrôle
 
-conditions (par exemple les véhicules affectés au transport de personnes), le numéro d’immatriculation ne
-pourra être attribué qu’à des véhicules du même genre. Le nouveau détenteur ou la nouvelle détentrice
-est soumise aux mêmes restrictions lors d’un transfert ultérieur des plaques de contrôle.
-2 L’autorité compétente en matière de circulation routière peut autoriser le transfert libre si la taxe
+prévues pour des véhicules soumis à certaines conditions (par exemple les véhicules affectés au transport
+de personnes), le numéro d’immatriculation ne pourra être attribué qu’à des véhicules du même genre.
+Les plaques interchangeables ne sont possibles que si tous les véhicules concernés remplissent les
+conditions. Le nouveau détenteur ou la nouvelle détentrice est soumise aux mêmes restrictions lors d’un
+transfert ultérieur des plaques de contrôle.
+2 L’autorité compétente en matière de circulation routière peut admettre le transfert à un véhicule ne
 
-supplémentaire est versée conformément à l’article 26.
+remplissant pas ou plus les conditions définies à l’alinéa 1. Ce processus est assimilé à une nouvelle
+attribution, et l’ancien ou le nouveau détenteur ou l’ancienne ou la nouvelle détentrice doit s’acquitter de la
+taxe supplémentaire prévue à l’article 26a.
 Art. 29
 3. Procédure
 1 La déclaration de renonciation doit être présentée, par écrit et à l’aide du formulaire officiel, à l’autorité
@@ -436,11 +547,50 @@ ne sont pas annexés de tous les documents nécessaires ne sont pas admis.
 
 factures du nouveau détenteur ou de la nouvelle détentrice est exclue, à l’exception d’un transfert effectué
 à la suite du décès de l’ancien détenteur ou de l’ancienne détentrice.
-4 Un émolument de base est perçu pour le transfert d’un numéro d’immatriculation en sus de l’émolument
+4 En plus des émoluments ordinaires dus pour l’établissement du permis de circulation, la remise des
 
-ordinaire dû pour la délivrance d’un permis de circulation et de plaques de contrôle. Le requérant ou la
-requérante accepte le versement de cet émolument supplémentaire par l’apposition de sa signature sur le
-formulaire de demande.
+plaques de contrôle et le transfert administratif du numéro d’immatriculation, une taxe supplémentaire est
+perçue selon l’article 29a pour le transfert d’un numéro d’immatriculation particulier. Par l’apposition de sa
+signature sur le formulaire de demande, le requérant ou la requérante déclare accepter la perception de
+l’émolument ordinaire ainsi que de la taxe supplémentaire. [Teneur du 17. 5. 2006]
+Art. 29a [Introduit le 17. 5. 2006]
+4. Taxe pour transfert d’un numéro d’immatriculation particulier
+L’autorité compétente en matière de circulation routière fixe selon le cadre suivant la taxe supplémentaire
+due pour le transfert d’un numéro d’immatriculation particulier. Ce faisant, elle peut tenir compte de la
+combinaison particulière de chiffres. La taxe est comprise dans les limites suivantes.
+CHF
+a
+
+Automobiles
+
+1.
+
+Immatriculation par nombre à un 500.– à 10 000. –
+chiffre
+
+2.
+
+Immatriculation par nombre à
+deux ou trois chiffres
+
+200.– à 5 000. –
+
+b
+
+Motocycles
+
+1.
+
+Immatriculation par nombre à un 200.– à 2 000. –
+chiffre
+
+2.
+
+Immatriculation par nombre à
+deux chiffres
+
+100.– à 1 000. –
+
 Art. 30
 Permis à court terme
 1 L’autorité compétente en matière de circulation routière peut exiger le versement d’une caution
@@ -452,7 +602,6 @@ utilisées de manière abusive.
 
 des véhicules circulant avec un permis à court terme.
 Art. 31
-
 Permis de circulation collectifs et plaques professionnelles
 1 L’autorité compétente en matière de circulation routière examine périodiquement, en collaboration avec
 
@@ -496,6 +645,7 @@ de contrôle pour cyclomoteurs.
 
 contrôle pour cyclomoteurs qui leur sont confiés. L’autorité compétente en matière de circulation routière
 peut faire dépendre la désignation ou le maintien d’un point de distribution de garanties appropriées, du
+
 versement de sûretés et d’un système de décompte ordonné.
 5 Il n’existe aucun droit à la désignation ou au maintien d’un point de distribution.
 
@@ -515,7 +665,6 @@ Registre des cycles
 Des organisations privées peuvent tenir un registre sur les données techniques relatives aux cycles à
 l’intention des propriétaires de cycles intéressés.
 10. Traitement et transmission des données
-
 Art. 37
 Traitement et transmission des données
 Le traitement des données dans les registres relatifs à la circulation routière et la transmission de celles-ci
@@ -524,10 +673,11 @@ la protection des données. La transmission des données à des fins commerciale
 publicitaires, est exclue.
 Art. 38
 Communication des données à la police
-Les autorités pénales et la police peuvent consulter les données de l’autorité compétente en matière de
-circulation routière par procédure d’appel électronique afin de contrôler si les conducteurs et conductrices
-de véhicules sont titulaires d’une autorisation de circuler et si les véhicules sont admis à la circulation, de
-même que pour identifier les détenteurs et détentrices de véhicules.
+Les autorités pénales, la police et les autorités communales assumant des tâches de police [Teneur du 4.
+4. 2007] peuvent consulter les données de l’autorité compétente en matière de circulation routière par
+procédure d’appel électronique afin de contrôler si les conducteurs et conductrices de véhicules sont
+titulaires d’une autorisation de circuler et si les véhicules sont admis à la circulation, de même que pour
+identifier les détenteurs et détentrices de véhicules.
 Art. 39
 Communication des données pour des raisons de contrôle
 L’autorité compétente en matière de circulation routière peut permettre à des centres d’expertises privés
@@ -544,12 +694,13 @@ consulter les données concernant leurs assurés par procédure d’appel élect
 cela sert le traitement correct des cas d'assurance-responsabilité civile.
 2 Elle peut aussi, dans le cadre des prescriptions fédérales et cantonales, charger des tiers de la
 
-communication des données . La communication des données est réglée par voie de contrat.
+communication des données. La communication des données est réglée par voie de contrat.
 3 L’autorité compétente en matière de circulation routière accorde par voie de décision l’autorisation
 
 d’accès aux données aux compagnies d’assurance-responsabilité civile ou le retrait d’une telle
 autorisation. La validité des contrats conclus individuellement par des tiers avec des compagnies
 d’assurances dépend des termes de cette décision.
+
 Art. 41
 2. Transmission des données
 1 L’autorité compétente en matière de circulation routière détermine par écrit le contenu et le volume des
@@ -575,11 +726,89 @@ consulter les données.
 contractuelles que celles prévues, pour des analyses non conformes au but prévu, etc.) ou de modification
 des conditions légales, l’autorisation de consulter les données peut être révoquée en tout temps et avec
 effet immédiat.
-
 3 Tous les intervenants sont tenus de fournir des renseignements complets lors de contrôles. Les organes
 
 de contrôle permettent à tout moment la consultation des documents, des contrats et des fichiers journaux
 électroniques.
+10a. Parrainage et publicité [Introduit le 17. 5. 2006]
+Art. 42a [Introduit le 17. 5. 2006]
+Directives
+L’autorité de surveillance édicte des directives pour le parrainage et la publicité.
+Art. 42b [Introduit le 17. 5. 2006]
+Concept
+La conclusion de contrats de parrainage et de publicité au sens de l’article 2 LCCR [RSB 761.11]
+présuppose un concept écrit évaluant préalablement les facteurs de risque et aspects suivants:
+a
+
+compatibilité avec les objectifs et les lignes politiques,
+
+b
+
+compatibilité avec les tâches et les objectifs de l’autorité compétente,
+
+c
+
+incidences sur l’image de l’autorité compétente et de l’administration publique dans la population,
+
+d
+
+influence sur les organes décisionnels,
+
+e
+
+création de rapports de dépendance,
+
+f
+
+risque de corruption ou de favoritisme,
+
+g
+
+neutralité lors de l’adjudication,
+
+h
+
+relation contraignante avec un produit ou avec des acquisitions ultérieures,
+
+i
+
+frais consécutifs.
+
+Art. 42c [Introduit le 17. 5. 2006]
+Contenu du contrat
+1 L’autorité d’exécution responsable est compétente pour conclure le contrat. Les prescriptions de la
+
+législation sur les finances cantonales s’appliquent, notamment celles portant sur les compétences en
+matière de dépenses.
+2 Les contrats de parrainage et de publicité doivent être écrits et contenir au moins les éléments suivants:
+
+a
+
+description précise et concrète des prestations échangées,
+
+b
+
+dépendances réciproques s’il y a plusieurs prestataires,
+
+c
+
+durée de l’échange des prestations,
+
+d
+
+modalités de paiement (échéances, tranches, etc.),
+
+e
+
+réglementation de la résiliation anticipée (restitution de prestations, etc.).
+
+Art. 42d [Introduit le 17. 5. 2006]
+Information
+1 Le concept et les contrats doivent être transmis à l’autorité de surveillance pour information.
+2 Les contrats portant sur un grand volume de prestations doivent être commentés en conséquence dans
+
+le rapport de gestion. L’autorité de surveillance peut prévoir d’autres mesures, dans le cadre de l’article
+42a, pour garantir une plus grande transparence.
 11. Véhicules à traction animale
 Art. 43
 Sécurité
@@ -627,6 +856,7 @@ sportives se déroulent sur des routes communales.
 4 L’octroi d’autorisations supplémentaires par d’autres autorités, qui s’avèrent requises sur la base de
 
 prescriptions légales particulières, est réservé.
+
 5 Il n’existe aucun droit à l’octroi d’une autorisation pour des manifestations ou compétitions sportives ou
 
 d'autres manifestations similaires qui ont lieu sur la voie publique ou hors de la voie publique.
@@ -637,7 +867,6 @@ dépôt de sa demande d’autorisation un concept montrant les mesures prises po
 les déviations requises, le service d’ordre et la gestion du stationnement.
 Art. 46
 Manifestations sportives
-
 1 Sont considérées comme manifestations sportives celles qui présentent un aspect de compétition et
 
 pour lesquelles la performance des participants et participantes est jugée selon des critères définis et pour
@@ -699,6 +928,7 @@ certifiée lors d’une procédure de licence par les associations sportives con
 2 Il incombe à l’organisateur ou à l’organisatrice d’une manifestation de prouver que les conditions
 
 requises sont remplies.
+
 3 L’organisateur ou l’organisatrice d’une manifestation doit présenter toutes les indications relatives à la
 
 licence requise pour les catégories autorisées et concernant l’âge minimal exigé de la part des participants
@@ -712,7 +942,6 @@ et sur des pistes spécialement construites ou aménagées à cet effet.
 
 matière de circulation routière détermine les principes concernant les mesures de sécurité ainsi que
 l’horaire d’exploitation.
-
 3 Les conducteurs et conductrices de karts non licenciés doivent être âgés d’au moins dix ans. Ils doivent
 
 être capables, physiquement et psychiquement, de piloter ces véhicules avec assurance. Les exploitants
@@ -760,6 +989,7 @@ une sécurité de fonctionnement suffisante peut être garantie.
 2 Les autorisations spéciales ne sont délivrées que pour les véhicules dont les dimensions maximales ne
 
 dépassent pas celles prévues ci-après:
+
 a
 
 La hauteur du véhicule, superstructure ou chargement compris, ne doit pas excéder 4,50 mètres.
@@ -831,6 +1061,7 @@ circuler que s’ils répondent aux exigences de l’article 57, alinéa 2.
 2 Les véhicules à moteur considérés ne peuvent circuler que s’il y a suffisamment de neige.
 
 Art. 60
+
 Motoneiges et véhicules qui leur sont assimilés
 L’autorité compétente en matière de circulation routière peut fixer des critères d’autorisation restrictifs
 pour les motoneiges et les véhicules qui leur sont assimilés (quadricycles, etc.) qui peuvent porter atteinte
@@ -840,7 +1071,6 @@ Cycles et véhicules qui leur sont assimilés
 Les communes peuvent, en collaboration avec les organisations touristiques locales, émettre des
 directives de comportement applicables aux cycles et aux véhicules qui leur sont assimilés. Elles peuvent
 aussi publier des parcours recommandés, de même que désigner et signaler des parcours spéciaux. Les
-
 instances cantonales concernées doivent être entendues.
 15. Haut-parleurs
 Art. 62
@@ -886,6 +1116,7 @@ Art. 64c [Introduit le 17. 5. 2006]
 
 de contrôle, demander d’autres informations aux requérants ainsi qu’à d’autres personnes concernées et
 exiger des documents complémentaires.
+
 2 La demande n’est traitée qu’une fois que les documents exigés ont tous été remis et sont complets.
 
 Art. 64d [Introduit le 17. 5. 2006]
@@ -897,7 +1128,6 @@ médicaux à titre professionnel au domicile des patients.
 2 L’autorité prend en compte les directives de la Commission intercantonale de la circulation routière pour
 
 ce qui concerne les conditions préalables et l’étendue de l’autorisation ainsi que l’établissement et le retrait
-
 des cartes de stationnement.
 3 La validité de l’autorisation est généralement limitée au territoire de la commune qui l’a délivrée. Une
 
@@ -945,6 +1175,7 @@ Voies de droit
 1 Une opposition peut être formée contre les décisions rendues par l’autorité compétente en matière de
 
 circulation routière. La procédure d’opposition est régie par la loi du 23 mai 1989 sur la procédure et la
+
 juridiction administratives (LPJA) [RSB 155.21].
 2 Aucune opposition ne peut être formée contre le retrait d’un permis de conduire.
 
@@ -981,9 +1212,22 @@ le chancelier: Nuspliger
 Appendice
 20.10.2004 O
 ROB 04–84; en vigueur dès le 1. 1. 2005
-Modification
+Modifications
 17.5.2006 O
-ROB 06–66; en vigueur dès le 1. 8. 2006
+ROB 06–66; en vigueur dès le 1. 8. 2006 et le 1. 1. 2007
 Dispositions transitoires
 Les rapports de médecins-conseils déjà établis sont maintenus. Le renouvellement est soumis à l’article
 12c, alinéa 2.
+Entrée en vigueur
+a
+
+les dispositions suivantes entrent en vigueur le 1er août 2006: les articles 4a, 12 à 12i, 25, 45a,
+58a, 64a à 64d ainsi que les modifications de l’OCAO et de l’OCSR;
+
+b
+
+les dispositions suivantes entrent en vigueur le 1er janvier 2007: les articles 26, 26a, 28, 29, 29a,
+42a à 42d ainsi que les modifications de l’OEmo.
+
+4.4.2007 O
+ROB 07–44; en vigueur dès le 1. 7. 2007

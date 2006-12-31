@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "761.111"
 title: "Strassenverkehrsverordnung"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/106590/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/106613/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20260"
 format: "pdf"
 ---
@@ -97,7 +97,7 @@ fest.
 2 Die Strassenverkehrsbehörde legt die Sprachen fest, in welchen die Theorieprüfungen abgenommen
 
 werden. Die Prüfungsabnahme erfolgt mindestens in den Amtssprachen des Kantons.
-3 Die bei der Computerunterstützten Theorieprüfung (CUT) erzielten Ergebnisse werden als
+3 Die bei der computerunterstützten Theorieprüfung (CUT) erzielten Ergebnisse werden als
 
 Personendaten während zehn Jahren aufbewahrt. Die Daten werden zu statistischen Zwecken
 ausgewertet. Die Weitergabe der Daten an Dritte darf nur in anonymisierter Form erfolgen.
@@ -384,23 +384,124 @@ Kontrollschildnummer beantragen. Das Gesuch ist schriftlich auf amtlichem Formul
 Strassenverkehrsbehörde einzureichen. Unvollständig ausgefüllte Formulare oder solche mit fehlenden
 Unterlagen werden zurückgewiesen.
 
-2 Bei der Zuteilung einer bestimmten Kontrollschildnummer ist neben der ordentlichen Gebühr für die
+2 Bei der Zuteilung einer bestimmten Kontrollschildnummer wird neben den ordentlichen Gebühren für die
 
-Erstellung eines Fahrzeugausweises und die Abgabe der Kontrollschilder eine zusätzlich Gebühr für die
-Einräumung eines besonderen Vorteils bei der Zuteilung geschuldet. Die Gesuchstellerin oder der
-Gesuchsteller anerkennt mit ihrer oder seiner Unterschrift auf dem Formular ausdrücklich diese
-Zusatzgebühr.
-3 Wenn die Kontrollschilder länger als ein Jahr hinterlegt oder entzogen worden sind und durch die
+Erstellung eines Fahrzeugausweises und die Ausgabe der Kontrollschilder eine Sonderabgabe für die
+Zuteilung einer Kontrollschildnummer auf besonderen Wunsch (Art. 11 Abs. 3 KSVG) geschuldet.
+[Fassung vom 17. 5. 2006]
+3 Die Gesuchstellerin oder der Gesuchsteller anerkennt mit ihrer oder seiner Unterschrift auf dem
 
-Fahrzeughalterin oder den Fahrzeughalter keine gebührenpflichtige Verlängerung der Reservation verlangt
-worden ist, wird eine andere Nummer zugeteilt. Die frei werdende Kontrollschildnummer wird einer neuen
-Fahrzeughalterin oder einem neuen Fahrzeughalter zugeteilt.
+Formular oder der Zustimmung zu den Geschäftsbedingungen des Versteigerungsverfahrens ausdrücklich
+die ordentlichen Gebühren und die Sonderabgabe nach Absatz 2. [Fassung vom 17. 5. 2006]
+4 Wenn die Kontrollschilder länger als ein Jahr hinterlegt oder entzogen worden sind, wird eine andere
+
+Nummer zugeteilt. Die freiwerdende Kontrollschildnummer kann einer neuen Fahrzeughalterin oder einem
+neuen Fahrzeughalter zugeteilt werden. [Eingefügt am 17. 5. 2006]
+5 Die Strassenverkehrsbehörde kann vorsehen, dass gegen Gebühr eine Verlängerung der Reservation
+
+vorgenommen wird. Sie legt das Verfahren fest und regelt die Ausnahmen. Es besteht kein Anspruch auf
+Verlängerung der Reservation. [Eingefügt am 17. 5. 2006]
+Art. 26a [Eingefügt am 17. 5. 2006]
+3. Sonderabgabe für die Zuteilung einer bestimmten Kontrollschildnummer
+1 Die Strassenverkehrsbehörde legt die Sonderabgabe für die Zuteilung einer bestimmten
+
+Kontrollschildnummer anhand des nachfolgenden Rahmens fest. Sie kann bei der Festlegung namentlich
+auch das Vorliegen besonderer Zahlenkombinationen berücksichtigen. Die Sonderabgabe beträgt:
+CHF
+a
+
+für Motorwagen
+
+1.
+
+Kontrollschild mit einstelliger Zahl 30 000.– bis 100 000. –
+
+2.
+
+Kontrollschild mit zweistelliger
+Zahlenkombination
+
+20 000.– bis 60 000. –
+
+3.
+
+Kontrollschild mit dreistelliger
+Zahlenkombination
+
+10 000.– bis 30 000. –
+
+4.
+
+Kontrollschild mit vierstelliger
+Zahlenkombination
+
+1000.– bis 10 000. –
+
+5.
+
+Kontrollschild mit fünfstelliger
+Zahlenkombination
+
+300.– bis 5 000. –
+
+6.
+
+Kontrollschild mit sechsstelliger
+Zahlenkombination
+
+100.– bis 3 000. –
+
+b
+
+für Motorräder
+
+1.
+
+Kontrollschild mit einstelliger Zahl 1 000.– bis 5 000. –
+
+2.
+
+Kontrollschild mit zweistelliger
+Zahlenkombination
+
+400.– bis 4 000. –
+
+3.
+
+Kontrollschild mit dreistelliger
+Zahlenkombination
+
+300.– bis 3 000. –
+
+4.
+
+Kontrollschild mit vierstelliger
+Zahlenkombination
+
+200.– bis 2 000. –
+
+5.
+
+Kontrollschild mit fünfstelliger
+Zahlenkombination
+
+100.– bis 1 000. –
+
+c
+
+für alle übrigen Fahrzeugarten
+
+100.– bis 1 000. –
+
+2 Vorbehalten bleibt die Versteigerung an meistbietende Personen im Sinne von Artikel 25.
+
 Art. 27
 Kontrollschildübertragung
 1. Grundsätze
 1 Die bisherige Fahrzeughalterin oder der bisherige Fahrzeughalter kann vor Ablauf der
 
 Aufbewahrungsfrist zugunsten eines Dritten auf ihre oder seine Kontrollschildnummer verzichten.
+
 2 Beim Tod der bisherigen Fahrzeughalterin oder des bisherigen Fahrzeughalters kann die Vertreterin
 
 oder der Vertreter der Erbengemeinschaft zugunsten eines Dritten auf die Kontrollschildnummer
@@ -408,17 +509,21 @@ verzichten.
 3 Die Echtheit der Unterschrift der verzichtenden Person kann überprüft werden. Die Vertretungsbefugnis
 
 ist auf Verlangen nachzuweisen.
-Art. 28
+Art. 28 [Fassung vom 17. 5. 2006]
 2. Fahrzeuge mit besonderen Voraussetzungen
-1 Wurde die zur Übertragung beantragte Kontrollschildnummer ursprünglich nur für Fahrzeuge
+1 Wurde die zur Übertragung auf eine neue Fahrzeughalterin oder einen neuen Fahrzeughalter bzw. auf
 
-abgegeben, die bestimmte Voraussetzungen erfüllen mussten (z.B. gewerbsmässiger Personentransport),
-so kann diese Kontrollschildnummer nur auf entsprechende Fahrzeuge übertragen werden. Die neue
-Fahrzeughalterin oder der neue Fahrzeughalter unterliegen derselben Beschränkung bei zukünftigen
-Übertragungen.
-2 Die Strassenverkehrsbehörde kann die unbeschränkte Übertragung zulassen, wenn die Zusatzgebühr
+ein anderes Fahrzeug beantragte Kontrollschildnummer ursprünglich nur für Fahrzeuge abgegeben, die
+bestimmte Voraussetzungen erfüllen mussten (z. B. gewerbsmässiger Personentransport), so kann diese
+Kontrollschildnummer nur auf entsprechende Fahrzeuge übertragen werden. Wechselschilder sind nur
+möglich, wenn alle darauf eingelösten Fahrzeuge die Voraussetzungen erfüllen. Bei zukünftigen
+Übertragungen unterliegt die neue Fahrzeughalterin oder der neue Fahrzeughalter derselben
+Einschränkung.
+2 Die Strassenverkehrsbehörde kann die Übertragung auf ein Fahrzeug, das die Voraussetzungen nach
 
-gemäss Artikel 26 bezahlt wurde.
+Absatz 1 nicht oder nicht mehr erfüllt, zulassen. Dieser Vorgang wird einer Neuzuteilung gleichgestellt, und
+die bisherige oder neue Halterin, bzw. der bisherige oder neue Halter hat die Sonderabgabe nach Artikel
+26a zu bezahlen.
 Art. 29
 3. Verfahren
 1 Die Verzichtserklärung ist schriftlich auf amtlichem Formular bei der Strassenverkehrsbehörde
@@ -431,12 +536,51 @@ zurückgewiesen.
 Rechnungen der neuen Fahrzeughalterin oder des neuen Fahrzeughalters ist mit Ausnahme der
 Übertragung zufolge Tod der bisherigen Fahrzeughalterin oder des bisherigen Fahrzeughalters
 ausgeschlossen.
-4 Neben der ordentlichen Gebühr für die Erstellung eines Fahrzeugausweises und die Abgabe der
+4 Neben den ordentlichen Gebühren für die Erstellung eines Fahrzeugausweises, die Ausgabe der
 
-Kontrollschilder ist zusätzlich eine Grundgebühr für die Übertragung der Kontrollschildnummer geschuldet.
-Die Gesuchstellerin oder der Gesuchsteller anerkennt mit ihrer oder seiner Unterschrift auf dem Formular
-ausdrücklich diese Zusatzgebühr.
+Kontrollschilder sowie die administrative Übertragung der Kontrollschildnummer wird bei besonderen
+Kontrollschildnummern zusätzlich eine Sonderabgabe nach Artikel 29a für die Übertragung einer
+bestimmten Kontrollschildnummer geschuldet. Die Gesuchstellerin oder der Gesuchsteller anerkennt mit
+ihrer oder seiner Unterschrift auf dem Formular ausdrücklich diese ordentlichen Gebühren und die
+Sonderabgabe. [Fassung vom 17. 5. 2006]
+Art. 29a [Eingefügt am 17. 5. 2006]
+4. Sonderabgabe für die Übertragung einer bestimmten Kontrollschildnummer
+Die Strassenverkehrsbehörde legt die Sonderabgabe für die Übertragung einer bestimmten
+Kontrollschildnummer anhand des nachfolgenden Rahmens fest. Sie kann bei der Festlegung namentlich
+auch das Vorliegen besonderer Zahlenkombinationen berücksichtigen. Die Sonderabgabe beträgt:
+CHF
+a
+
+für Motorwagen
+
+1.
+
+Kontrollschild mit einstelliger Zahl 500.– bis 10 000. –
+
+2.
+
+Kontrollschild mit zwei- oder
+dreistelliger Zahlenkombination
+
+b
+
+für Motorräder
+
+1.
+
+Kontrollschild mit einstelliger Zahl 200.– bis 2 000. –
+
+2.
+
+Kontrollschild mit zweistelliger
+Zahlenkombination
+
 Art. 30
+
+200.– bis 5 000. –
+
+100.– bis 1 000. –
+
 Tagesausweise
 1 Die Strassenverkehrsbehörde kann von den Bewerberinnen und Bewerbern um einen Tagesausweis
 
@@ -447,7 +591,6 @@ Kontrollschilder nicht vorschriftsgemäss zurückgegeben oder missbraucht werden
 werden, eine Kollektivhaftpflichtversicherung ab.
 Art. 31
 Kollektivfahrzeugausweise und Händlerschilder
-
 1 Die Strassenverkehrsbehörde überprüft in Zusammenarbeit mit weiteren interessierten Behörden
 
 periodisch, ob die Inhaberinnen und Inhaber von Händlerschildern die Voraussetzungen für die Erteilung
@@ -500,6 +643,7 @@ betrauten Stellen wird eine Entschädigung ausgerichtet.
 Art. 35
 Information
 Die Strassenverkehrsbehörde informiert die interessierten Kreise zweckmässig über den jährlichen Bezug
+
 der Motorfahrradkontrollmarken.
 Art. 36
 Fahrradregister
@@ -507,10 +651,9 @@ Private Organisationen können für die an einem Eintrag interessierten Fahrradb
 Fahrradbesitzer Register mit den technischen Daten von Fahrrädern führen.
 10. Datenbearbeitung und Datenweitergabe
 Art. 37
-
 Datenbearbeitung und Datenweitergabe
 Die Bearbeitung und Weitergabe von Daten aus den Registern des Strassenverkehrs an Dritte richtet sich
-nach den eidgenössischen Vorschriften über den Strassenverkehr sowie die kantonale
+nach den eidgenössischen Vorschriften über den Strassenverkehr sowie der kantonale
 Datenschutzgesetzgebung. Die Datenweitergabe zu kommerziellen Zwecken, namentlich für die Werbung,
 ist ausgeschlossen.
 Art. 38
@@ -556,6 +699,7 @@ auch Sperrungen nach Artikel 13 DSG.
 
 und Expertenvermerke sowie Besteuerungsdaten.
 Art. 42
+
 3. Aufsicht
 1 Die Strassenverkehrsbehörde übt die Aufsicht über die Durchführung des elektronischen
 
@@ -569,7 +713,89 @@ werden.
 
 Beteiligten. Die mit der Durchführung beauftragten Stellen gewähren jederzeit Einblick in die vorhandenen
 Unterlagen, Verträge und elektronischen Protokolldateien.
+10a. Sponsoring- und Werbeverträge [Eingefügt am 17. 5. 2006]
+Art. 42a [Eingefügt am 17. 5. 2006]
+Richtlinien
+Die Aufsichtsbehörde erstellt Richtlinien zum Sponsoring und zur Werbung.
+Art. 42b [Eingefügt am 17. 5. 2006]
+Konzept
+Der Abschluss von Sponsoring- und Werbeverträgen nach Artikel 2 KSVG setzt ein schriftliches Konzept
+voraus, wobei folgende Risikofaktoren vorgängig zu beurteilen sind:
+a
 
+Einvernehmlichkeit mit den politischen Zielsetzungen und Vorgaben,
+
+b
+
+Einvernehmlichkeit mit den Aufgaben und Zielsetzungen der zuständigen Behörde,
+
+c
+
+Auswirkungen auf das Ansehen der zuständigen Behörde und der öffentlichen Verwaltung in der
+Bevölkerung,
+
+d
+
+Einflussnahme auf Entscheidungsträger,
+
+e
+
+Schaffung von Abhängigkeitsverhältnissen,
+
+f
+
+Gefahr von Bestechlichkeits- und Vorteilsannahmetatbeständen,
+
+g
+
+Wettbewerbsneutralität bei der Vergabe,
+
+h
+
+Produktebindung oder Bindung im Hinblick auf Folgebeschaffungen,
+
+i
+
+Folgekosten.
+
+Art. 42c [Eingefügt am 17. 5. 2006]
+Vertragsinhalt
+1 Zuständig für den Vertragsabschluss ist die verantwortliche Vollzugsbehörde. Die Vorschriften der
+
+Finanzhaushaltsgesetzgebung, namentlich im Bereich der Ausgabenkompetenzen, sind zu beachten.
+2 Sponsoring- und Werbeverträge sind schriftlich abzufassen und haben folgenden Mindestinhalt
+
+aufzuweisen:
+a
+
+die konkrete und präzise Umschreibung der gegenseitigen Leistungen,
+
+b
+
+gegenseitige Abhängigkeiten bei einer Mehrzahl von Leistungserbringern,
+
+c
+
+die geplante Dauer des Leistungsaustausches,
+
+d
+
+die Zahlungsmodalitäten (Fälligkeiten, Raten usw.),
+
+e
+
+die Regelung bei vorzeitiger Vertragsbeendigung (Rückgewährung von Leistungen usw.).
+
+Art. 42d [Eingefügt am 17. 5. 2006]
+Kenntnisnahme
+1 Konzept sowie Sponsoring- und Werbeverträge sind der Aufsichtsbehörde vor deren Abschluss zur
+
+Kenntnis zu bringen.
+2 Sponsoring- und Werbeverträge mit erheblichem Leistungsumfang sind im Rahmen der Kommentierung
+
+des Geschäftsberichtes transparent zu machen. Die Aufsichtsbehörde kann im Rahmen von Artikel 42a
+
+weiter gehende Vorgaben zur Sicherstellung einer umfassenden Transparenz vorsehen.
 11. Tierfuhrwerke
 Art. 43
 Sicherheit
@@ -629,6 +855,7 @@ Sportliche Veranstaltungen
 Teilnehmenden aufgrund bestimmter Kriterien gemessen und eine Rangfolge ermittelt wird (Rennen,
 wettbewerbsmässige Parcoursfahrten wie Rallies, Verbrauchswettbewerbe, Zuverlässigkeits-,
 Orientierungs-, Stern- oder Zielfahrten, Geschicklichkeitswettbewerbe mit Ranglisten nach Fehlerpunkten,
+
 Trials, Tractor-Pulling usw.).
 2 Hinsichtlich der Bewilligungserteilung sind folgende Veranstaltungen den sportlichen Veranstaltungen
 
@@ -704,8 +931,8 @@ Verhaltensregeln einzuweisen.
 5 Zu Rennen zugelassen werden dürfen nur Führerinnen und Führer, die im Besitz einer gültigen, vom
 
 zuständigen Sportverband ausgestellten Lizenz sind. Bei Tageslizenzen ist die Renntauglichkeit vorgängig
-von einer fachkundigen Person zu überprüfen.
 
+von einer fachkundigen Person zu überprüfen.
 Art. 51
 Trainingsfahrten
 1 Die Strassenverkehrsbehörde kann motorsportliche Trainingsfahrten an bestimmten und geeigneten
@@ -771,8 +998,8 @@ Anwendbares Recht
 Das SVG sowie die dazugehörenden Verordnungen gelten bei Verwendung von Fahrzeugen nach diesem
 Kapitel sinngemäss ausserhalb der öffentlichen Strassen, soweit diese Verordnung keine Ausnahmen oder
 ergänzenden Vorschriften vorsieht.
-Art. 57
 
+Art. 57
 Voraussetzungen
 1 Die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen wird durch die
 
@@ -787,7 +1014,7 @@ ein Bedürfnis vorliegt und eine andere Beförderungsart unzweckmässig ist.
 
 2 Die Motorfahrzeugführerin oder der Motorfahrzeugführer muss den Führerausweis der entsprechenden
 
-Kategorie besitzen und das Fahrzeug muss nach dem Strassenverkehrsrecht des Bundes zum
+Kategorie besitzen, und das Fahrzeug muss nach dem Strassenverkehrsrecht des Bundes zum
 öffentlichen Verkehr zugelassen sein. Die Erteilung der Bewilligungen kann vom Bestehen einer
 besonderen Haftpflichtversicherung abhängig gemacht werden.
 3 Artikel 47 dieser Verordnung kommt bei der Beurteilung der Kriterien zur Bewilligungserteilung
@@ -828,8 +1055,8 @@ Art. 63
 Motorfahrzeuge und Anhänger an Motorfahrzeugen
 Liegen besondere Verhältnisse vor, kann die Strassenverkehrsbehörde Lautsprecher an Motorfahrzeugen
 und deren Anhängern auf Gesuch hin ausnahmsweise bewilligen.
-Art. 64
 
+Art. 64
 Motorlose Fahrzeuge
 Die Bewilligungserteilung von Lautsprechern an motorlosen Fahrzeugen erfolgt durch diejenige
 Gemeinde, auf deren Gebiet das Fahrzeug verkehren soll.
@@ -889,8 +1116,8 @@ Art. 65
 Polizeivorschriften
 Die Gemeinden können über den gesteigerten Gemeingebrauch von öffentlichen Strassen und Plätzen
 Polizeivorschriften erlassen.
-Art. 66
 
+Art. 66
 Bewilligungspflicht
 1 Veranstaltungen und Verrichtungen, für welche die öffentliche Strasse über den Gemeingebrauch
 
@@ -945,8 +1172,8 @@ Folgende Erlasse werden geändert:
 761.611.1]):
 Art. 72
 Aufhebung von Erlassen
-Folgende Erlasse werden aufgehoben:
 
+Folgende Erlasse werden aufgehoben:
 1. Verordnung vom 11. Januar 1978 über die Strassenpolizei und Strassensignalisation
 (Strassenpolizeiverordnung) (BSG 761.151)
 2. Verordnung vom 12. Juni 1991 über Veranstaltungen im Strassenverkehr sowie über die
@@ -965,8 +1192,19 @@ Anhang
 BAG 04–84, in Kraft am 1. 1. 2005
 Änderung
 17.5.2006 V
-BAG 06–66, in Kraft am 1. 8. 2006
+BAG 06–66, in Kraft am 1. 8. 2006, bzw. 1. 1. 2007
 III.
 Übergangsbestimmungen
 Bestehende Vertrauensarztverhältnisse werden übernommen. Die Erneuerung richtet sich nach Artikel 12c
 Abs. 2.
+Inkrafttreten
+Die Bestimmungen treten wie folgt in Kraft:
+a
+
+auf den 1. August 2006:
+die Artikel 4a, 12 bis 12i, 25, 45a, 58a, 64a bis 64d
+
+b
+
+auf den 1. Januar 2007:
+die Artikel 26, 26a, 28, 29, 29a, 42a bis 42d
