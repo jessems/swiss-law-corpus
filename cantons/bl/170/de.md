@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "170"
 title: "Gesetz über die Organisation der Gerichte und der Strafverfolgungsbehörden"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/11592/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/11594/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2998"
 format: "pdf"
 ---
@@ -23,6 +23,7 @@ Gesetz
 
 II.
 Vom 22. Februar 2001 1
+
 GS 34.0161
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:
@@ -105,7 +106,7 @@ den Prozessordnungen und nach den anderen Gesetzen.
 Für die Jugendstrafrechtspflege gelten die Bestimmungen des Gesetzes vom
 In der Volksabstimmung vom 10. Juni 2001 angenommen.
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 1
 
@@ -165,7 +166,7 @@ d. es beschliesst über besonders wichtige Vernehmlassungen und Verwaltungsangel
 
 Damit das Gesamtgericht gültig entscheiden kann, müssen mindestens zwei
 Drittel der ordentlichen Mitglieder anwesend sein.
-77 - 1.9.2006
+78 - 1.1.2007
 
 4
 
@@ -276,11 +277,12 @@ IV. Bezirksgerichte
 Gerichtsbezirke
 1
 Der Kanton ist in folgende 6 Gerichtsbezirke eingeteilt:
+
 1
 
 Ergänzung vom 3. November 2005 (GS 35.881), in Kraft seit 1. Januar 2006.
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 170
 den Gerichtsbezirk Arlesheim mit Sitz des Gerichts in Arlesheim,
@@ -423,7 +425,7 @@ b. die Geschäfts- und Personalführung innerhalb des Gerichts;
 1
 2
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 170
 
@@ -535,7 +537,7 @@ Statthalterämter und Besonderes Untersuchungsrichteramt
 GS 27.672, SGS 242
 GS 33.825, SGS 251
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 I.
 
@@ -667,41 +669,16 @@ Richterinnen und Richter sollen über Fachkenntnisse verfügen, die für die
 
 Ergänzung vom 3. November 2005 (GS 35.881), in Kraft seit 1. Januar 2006.
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 170
 
 170
-
-14
-
-170
-
-richter.
-
-c.
-
-wenn andere Umstände vorliegen, die geeignet sind, sie als befangen erscheinen zu lassen.
-
-II.
-
-§ 38
-Entscheid über den Ausstand
-1
-Ist streitig, ob ein Ausschlussgrund besteht, oder wird ein Ablehnungsgrund
-geltend gemacht, entscheidet
-a. der betreffende Spruchkörper des Gerichts über den Ausstand von Richterinnen und Richtern sowie von Gerichtsschreiberinnen und Gerichtsschreibern, unter Ausschluss der betroffenen Gerichtsperson;
-b. das Vizepräsidium über den Ausstand des Präsidiums als Einzelrichterin
-oder Einzelrichter;
-c. das Verfahrensgericht in Strafsachen über den Ausstand von Staatsanwältinnen und Staatsanwälten, Statthalterinnen und Statthaltern, der Besonderen
-Untersuchungsrichterin oder des Besonderen Untersuchungsrichters sowie
-der Untersuchungsbeamtinnen und Untersuchungsbeamten;
-d. die Präsidentin oder der Präsident der für Zivilsachen zuständigen Abteilung
-des Kantonsgerichts über den Ausstand von Friedensrichterinnen oder
-Friedensrichtern;
-e. der Regierungsrat über den Ausstand der Jugendanwältin oder des Jugendanwalts.
 
 13
+richter.
+
+II.
 
 Ausstand
 
@@ -714,8 +691,8 @@ Amtes ausgeschlossen:
 a. bei eigener Beteiligung, das heisst in eigener Sache oder in einer Sache, von
 deren Behandlung oder Entscheid die betreffende Person einen Vorteil oder
 Nachteil zu erwarten hat;
-b. in Sachen der Ehegattin oder des Ehegatten, auch wenn die Ehe durch Tod
-oder Scheidung aufgelöst ist, der oder des Verlobten und der Lebenspartnerin oder des Lebenspartners;
+b. 1 in Sachen der Ehegattin oder des Ehegatten sowie der eingetragenen Partnerin oder des eingetragenen Partners, auch wenn die Ehe oder die eingetragene Partnerschaft durch Tod oder Scheidung bzw. gerichtlich aufgelöst ist,
+der oder des Verlobten und der Lebenspartnerin oder des Lebenspartners;
 c. in Sachen der Verwandten und Verschwägerten bis und mit dem vierten
 Grad, der Stiefeltern, Stiefkinder und Stiefgeschwister, der Adoptiveltern und
 Adoptivkinder sowie in Sachen, in denen eine dieser Personen mit einer
@@ -733,13 +710,38 @@ bestritten wird, vorgenommen haben.
 Ablehnungsgründe
 Die in § 36 genannten Personen können von einer Partei abgelehnt werden oder
 selber den Ausstand verlangen:
-a. in Sachen einer juristischen Person, deren Mitglied sie selbst, ihre Ehegattin
-oder ihr Ehegatte oder ihre Lebenspartnerin oder ihr Lebenspartner sind;
+
+1
+
+Fassung vom 2. November (GS 36.5), in Kraft seit 1. Januar 2007.
+
+78 - 1.1.2007
+
+14
+
+170
+
+a.2 in Sachen einer juristischen Person, deren Mitglied sie selbst, ihre Ehegattin
+oder ihr Ehegatte, ihre eingetragene Partnerin oder ihr eingetragener Partner,
+ihre Lebenspartnerin oder ihr Lebenspartner sind;
 b. wenn zwischen ihnen und einer Partei Freundschaft, Feindschaft oder ein
 Pflicht- oder Abhängigkeitsverhältnis besteht;
-
-77 - 1.9.2006
-
+c. wenn andere Umstände vorliegen, die geeignet sind, sie als befangen erscheinen zu lassen.
+§ 38
+Entscheid über den Ausstand
+1
+Ist streitig, ob ein Ausschlussgrund besteht, oder wird ein Ablehnungsgrund
+geltend gemacht, entscheidet
+a. der betreffende Spruchkörper des Gerichts über den Ausstand von Richterinnen und Richtern sowie von Gerichtsschreiberinnen und Gerichtsschreibern, unter Ausschluss der betroffenen Gerichtsperson;
+b. das Vizepräsidium über den Ausstand des Präsidiums als Einzelrichterin
+oder Einzelrichter;
+c. das Verfahrensgericht in Strafsachen über den Ausstand von Staatsanwältinnen und Staatsanwälten, Statthalterinnen und Statthaltern, der Besonderen
+Untersuchungsrichterin oder des Besonderen Untersuchungsrichters sowie
+der Untersuchungsbeamtinnen und Untersuchungsbeamten;
+d. die Präsidentin oder der Präsident der für Zivilsachen zuständigen Abteilung
+des Kantonsgerichts über den Ausstand von Friedensrichterinnen oder
+Friedensrichtern;
+e. der Regierungsrat über den Ausstand der Jugendanwältin oder des Jugendanwalts.
 2
 
 Gegen den Entscheid über den Ausstand in einem erstinstanzlichen Verfahren
@@ -747,7 +749,6 @@ kann innert 10 Tagen seit Eröffnung beim Kantonsgericht Beschwerde erhoben
 werden. Die Beschwerde hat keine aufschiebende Wirkung. Zuständig für die
 Beurteilung ist die Abteilung, welche Verfassungs- und Verwaltungssachen
 beurteilt.
-
 § 39
 Ersetzung eines Gerichts infolge Ausstands
 1
@@ -759,22 +760,33 @@ erklärt die Geschäftsleitung des Kantonsgerichts ein anderes Bezirksgericht f�
 zuständig.
 3
 Reichen zur vollständigen Besetzung des Strafgerichts oder des Steuer- und
-Enteignungsgerichts in einem bestimmten Verfahren die Mitglieder des betreffenden Gerichts nicht aus, wählt der Landrat die weiteren Richterinnen und Richter.
-4
-Befinden sich sämtliche Mitglieder des Kantonsgerichts im Ausstand, wählt der
-Landrat aus den Präsidien und Vizepräsidien und, soweit erforderlich, aus den
-übrigen Mitgliedern der erstinstanzlichen Gerichte ein besonderes Kantonsgericht.
+Enteignungsgerichts in einem bestimmten Verfahren die Mitglieder des betreffen1
+
+Fassung vom 2. November (GS 36.5), in Kraft seit 1. Januar 2007.
 
 15
 
 170
 
+den Gerichts nicht aus, wählt der Landrat die weiteren Richterinnen und Richter.
+4
+Befinden sich sämtliche Mitglieder des Kantonsgerichts im Ausstand, wählt der
+Landrat aus den Präsidien und Vizepräsidien und, soweit erforderlich, aus den
+übrigen Mitgliedern der erstinstanzlichen Gerichte ein besonderes Kantonsgericht.
+
 16
 
 170
 
+Verfahren die Urteilsberatung nicht öffentlich und unter Ausschluss der Parteien
+durchführen, sofern wichtige Gründe dies gebieten.
+§ 42
+Unzulässige Beeinflussung der Gerichtsmitglieder
+Private Vorsprachen der Parteien, ihrer Rechtsvertreterinnen und Rechtsvertreter
+oder Dritter zum Zweck der Beeinflussung der Mitglieder des Gerichts sind
+verboten.
+
 III. Verhandlungen vor den Gerichten
-IV. Sitzungsordnung, Ungebührliche Eingaben
 § 40
 Öffentlichkeit der Parteiverhandlungen, Ausnahmen
 1
@@ -792,15 +804,6 @@ geboten erscheint. Bis zur Hauptverhandlung entscheidet darüber das
 Präsidium, während der Hauptverhandlung das Gericht. Das Präsidium
 beziehungsweise das Gericht kann die Medien unter Erteilung von Auflagen
 zulassen.
-
-Die Vorsitzenden der Gerichte können Ordnungsbussen bis zu 1'000 Franken
-auferlegen.
-4
-Entscheide gemäss den Absätzen 2 und 3 sind endgültig.
-5
-Für Angeklagte in Strafverfahren, die von der Sitzung ausgeschlossen werden,
-gelten die Bestimmungen des Gesetzes vom 3. Juni 1999 1 betreffend die Strafprozessordnung über das verschuldete Fernbleiben von der Hauptverhandlung.
-
 § 41
 Öffentlichkeit der Urteilsberatungen, Ausnahmen
 Öffentliche Urteilsberatungen finden unter Vorbehalt von Absatz 2 in folgenden
@@ -808,30 +811,9 @@ Verfahren statt:
 a. in Zivilsachen;
 b. in Verfassungs- und Verwaltungssachen.
 
-§ 44
-Zurückweisung von Eingaben
-Die Präsidien weisen schriftliche Eingaben mit ungebührlichem Inhalt unter
-Ansetzung einer kurzen Nachfrist zur Änderung zurück, verbunden mit der
-Androhung der Sanktion für den Widerhandlungsfall. Erfolgen innert der Nachfrist
-die verlangten Änderungen nicht, gilt die Eingabe als zurückgezogen.
-
 1
 
-§ 43
-Wortentzug, Ordnungsbusse, Wegweisung
-Die Vorsitzenden der Gerichte sind für Ruhe und Ordnung während den Sitzungen verantwortlich.
 2
-Sie ermahnen Personen, welche die Sitzungen stören oder sich auf andere
-Weise ungebührlich verhalten. In schweren Fällen und im Wiederholungsfall
-können sie den Verantwortlichen:
-a. das Wort entziehen, oder
-b. sie von der Sitzung ausschliessen und soweit nötig von der Polizei wegführen lassen.
-1
-
-3
-
-2
-
 In Verfahren gemäss § 40 Absatz 2 sind nur die Parteien zu den Urteilsberatungen zugelassen.
 3
 Nicht öffentlich und unter Ausschluss der Parteien finden die Urteilsberatungen
@@ -840,30 +822,43 @@ a. in Strafsachen;
 b. in Sachen fürsorgerischer Freiheitsentziehung, Kindesschutzmassnahmen,
 Entmündigung und Beiratschaft;
 c. in Sozialversicherungssachen nach Massgabe des Bundesrechts.
+4
+
+Das Gericht kann in Einzelfällen durch besonderen Beschluss in weiteren
+
+78 - 1.1.2007
+
+IV. Sitzungsordnung, Ungebührliche Eingaben
+§ 43
+Wortentzug, Ordnungsbusse, Wegweisung
+1
+Die Vorsitzenden der Gerichte sind für Ruhe und Ordnung während den Sitzungen verantwortlich.
+2
+Sie ermahnen Personen, welche die Sitzungen stören oder sich auf andere
+Weise ungebührlich verhalten. In schweren Fällen und im Wiederholungsfall
+können sie den Verantwortlichen:
+a. das Wort entziehen, oder
+b. sie von der Sitzung ausschliessen und soweit nötig von der Polizei wegführen lassen.
+3
+
+Die Vorsitzenden der Gerichte können Ordnungsbussen bis zu 1'000 Franken
+auferlegen.
+4
+Entscheide gemäss den Absätzen 2 und 3 sind endgültig.
+5
+Für Angeklagte in Strafverfahren, die von der Sitzung ausgeschlossen werden,
+gelten die Bestimmungen des Gesetzes vom 3. Juni 1999 1 betreffend die Strafprozessordnung über das verschuldete Fernbleiben von der Hauptverhandlung.
+§ 44
+Zurückweisung von Eingaben
+Die Präsidien weisen schriftliche Eingaben mit ungebührlichem Inhalt unter
+Ansetzung einer kurzen Nachfrist zur Änderung zurück, verbunden mit der
+Androhung der Sanktion für den Widerhandlungsfall. Erfolgen innert der Nachfrist
+die verlangten Änderungen nicht, gilt die Eingabe als zurückgezogen.
 
 V. Medien
 § 45
 Berichtigung
 Die Medien sind verpflichtet, eine vom zuständigen Gericht angeordnete Berichtigung ihrer Berichterstattung zu veröffentlichen.
-
-4
-
-Das Gericht kann in Einzelfällen durch besonderen Beschluss in weiteren
-Verfahren die Urteilsberatung nicht öffentlich und unter Ausschluss der Parteien
-durchführen, sofern wichtige Gründe dies gebieten.
-§ 42
-Unzulässige Beeinflussung der Gerichtsmitglieder
-Private Vorsprachen der Parteien, ihrer Rechtsvertreterinnen und Rechtsvertreter
-oder Dritter zum Zweck der Beeinflussung der Mitglieder des Gerichts sind
-verboten.
-77 - 1.9.2006
-
-VI. Fristen
-§ 46
-Fristenlauf
-1
-Bei der Berechnung von Fristen wird der Tag, an dem die Frist zu laufen beginnt, nicht mitgezählt.
-
 1
 
 GS 33.825, SGS 251
@@ -872,8 +867,18 @@ GS 33.825, SGS 251
 
 170
 
+18
+
+170
+
 2
 
+VI. Fristen
+§ 46
+Fristenlauf
+1
+Bei der Berechnung von Fristen wird der Tag, an dem die Frist zu laufen beginnt, nicht mitgezählt.
+2
 Ist der letzte Tag der Frist ein Samstag, ein Sonntag oder ein staatlich anerkannter Feiertag, so endet die Frist am nächstfolgenden Werktag. Als Feiertage
 im Sinne dieser Bestimmung gelten auch Tage, an denen die Büros der kantonalen Verwaltung ganztägig geschlossen sind.
 3
@@ -913,21 +918,12 @@ zuletzt, ausser sie oder er will einen Gegenantrag stellen.
 § 49
 Mehrheitsbeschluss und Stichentscheid
 Die Mehrheit der Stimmen entscheidet.
-2
+
 Ist die Zahl der an der Abstimmung teilnehmenden Richterinnen und Richter
 eine gerade und besteht zwischen den verschiedenen Ansichten Stimmengleichheit, so gilt der Stichentscheid des Präsidiums.
-
-1
-
 § 50
 Schriftliche Urteilsbegründung
 Die Prozessordnungen legen fest, unter welchen Voraussetzungen Urteile
-77 - 1.9.2006
-
-18
-
-170
-
 schriftlich zu begründen sind.
 
 VIII.Rechtshilfe
@@ -938,7 +934,7 @@ Die Gerichte sowie die Statthalterämter und das Besondere Untersuchungsrichtera
 2
 Die Rechtshilfe gegenüber Untersuchungs- und Gerichtsbehörden anderer
 Kantone richtet sich nach den Bestimmungen des Konkordats vom 5. November
-1992 1 über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen.
+19921 über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen.
 3
 Der Regierungsrat ist ermächtigt, unter Vorbehalt des Grundsatzes des Gegenrechts den Anwendungsbereich des Konkordats auf die kantonale Gesetzgebung
 auszudehnen.
@@ -960,13 +956,10 @@ Die Gebühren können bis auf 60'000 Franken, ausnahmsweise bis auf 500'000
 Franken erhöht werden, wenn:
 a. die Akten umfangreich sind;
 b. komplizierte rechtliche oder tatsächliche Verhältnisse vorliegen;
-c. der Streitwert besonders hoch ist;
-d. Strafsachen mit zivilen Adhäsionsklagen verbunden werden.
-4
 
-Das Kantonsgericht erlässt einen Gebührentarif.
-Jedes Gericht bestimmt im Einzelfall selbständig die Entschädigung der Zeuginnen, Zeugen, Sachverständigen und Auskunftspersonen.
-5
+1
+
+78 - 1.1.2007
 
 1
 
@@ -975,10 +968,23 @@ GS 32.294, SGS 260.1
 170
 
 19
+c.
+d.
+
+der Streitwert besonders hoch ist;
+Strafsachen mit zivilen Adhäsionsklagen verbunden werden.
+
+170
 
 20
 
-170
+Obergerichts und der Aufsicht über Schuldbetreibung und Konkurs wird aufgehoben.
+
+4
+
+Das Kantonsgericht erlässt einen Gebührentarif.
+Jedes Gericht bestimmt im Einzelfall selbständig die Entschädigung der Zeuginnen, Zeugen, Sachverständigen und Auskunftspersonen.
+5
 
 § 53
 Kostenrechnungen abgeschlossener Verfahren
@@ -987,15 +993,7 @@ Artikel 80 Absatz 2 des Bundesgesetzes vom 11. April 1889 / 16. Dezember
 19941 über Schuldbetreibung und Konkurs und im Sinne von Artikel 2 des Konkordats vom 28. Oktober 1971 2 über die Gewährung gegenseitiger Rechtshilfe
 zur Vollstreckung öffentlich-rechtlicher Ansprüche gleichgestellt.
 
-Das Einführungsgesetz vom 27. November 1997 1 zum Gleichstellungsgesetz (EG
-GlG) wird wie folgt geändert: ...2
-
 D.
-
-3.
-Gesetz über die politischen Rechte
-Das Gesetz vom 7. September 1981 5 über die politischen Rechte wird wie folgt
-geändert: ...6
 
 Aufhebung und Änderung bisherigen Rechts
 
@@ -1003,12 +1001,24 @@ Aufhebung und Änderung bisherigen Rechts
 
 Aufhebung bisherigen Rechts
 
+§ 55
+
+Änderung bisherigen Rechts
+
+1.
+Einführungsgesetz zum Gleichstellungsgesetz
+Das Einführungsgesetz vom 27. November 1997 1 zum Gleichstellungsgesetz (EG
+GlG) wird wie folgt geändert: ...2
 2.
 
 Kantonales Gesetz über die Zwangsmassnahmen im
 Ausländerrecht
-Das Kantonale Gesetz vom 20. Mai 1996 3 über die Zwangsmassnahmen im
+Das Kantonale Gesetz vom 20. Mai 19963 über die Zwangsmassnahmen im
 Ausländerrecht vom wird wie folgt geändert: ...4
+3.
+Gesetz über die politischen Rechte
+Das Gesetz vom 7. September 1981 5 über die politischen Rechte wird wie folgt
+geändert: ...6
 
 1.
 Gerichtsverfassungsgesetz
@@ -1017,7 +1027,7 @@ Behörden (Gerichtsverfassungsgesetz) wird aufgehoben.
 
 4.
 Landratsgesetz
-Das Gesetz vom 21. November 1994 7 über die Organisation und die Geschäftsführung des Landrats (Landratsgesetz) wird wie folgt geändert: ...8
+Das Gesetz vom 21. November 19947 über die Organisation und die Geschäftsführung des Landrats (Landratsgesetz) wird wie folgt geändert: ...8
 
 2.
 
@@ -1038,28 +1048,15 @@ Der Landratsbeschluss vom 15. November 1971 5 betreffend die Zahl der Staatsanw�
 
 6.
 Dekret zum Verwaltungsorganisationsgesetz
-Das Dekret vom 6. Juni 198311 zum Verwaltungsorganisationsgesetz wird wie
+Das Dekret vom 6. Juni 1983 11 zum Verwaltungsorganisationsgesetz wird wie
 folgt geändert: ...12
 
 4.
-
-7.
-Personalgesetz
-Das Gesetz vom 25. September 1997 13 über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ...14
 
 Gesetz betreffend Änderungen in der Organisation des
 Obergerichts und der Aufsicht über Schuldbetreibung und
 Konkurs
 Das Gesetz vom 28. Juni 18976 betreffend Änderungen in der Organisation des
-Obergerichts und der Aufsicht über Schuldbetreibung und Konkurs wird aufgehoben.
-§ 55
-
-Änderung bisherigen Rechts
-
-1.
-
-Einführungsgesetz zum Gleichstellungsgesetz
-
 1
 2
 3
@@ -1074,7 +1071,7 @@ GS 18.700, SGS 170.1
 GS 24.610, SGS 170.2
 GS 14.388, SGS 171
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 1 GS 33.0091, SGS 108
 2 GS 34.179
@@ -1088,223 +1085,224 @@ GS 14.388, SGS 171
 10 GS 34.183
 11 GS 28.448, SGS 140.1
 12 GS 34.183
-13 GS 32.1008, SGS 150
-14 GS 34.183
 
 21
 
 170
 
+7.
+Personalgesetz
+Das Gesetz vom 25. September 19971 über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ...2
 8.
 Gesetz über den Ombudsman
-Das Gesetz vom 23. Juni 1988 1 über den Ombudsman wird wie folgt geändert:
-...2
+Das Gesetz vom 23. Juni 1988 3 über den Ombudsman wird wie folgt geändert:
+...4
 9.
 Verwaltungsverfahrensgesetz
-Das Verwaltungsverfahrensgesetz vom 13. Juni 1988 3 wird wie folgt geändert: ...4
+Das Verwaltungsverfahrensgesetz vom 13. Juni 1988 5 wird wie folgt geändert: ...6
 10.
 Gemeindegesetz
-Das Gesetz vom 28. Mai 19705 über die Organisation und die Verwaltung der
-Gemeinden (Gemeindegesetz) wird wie folgt geändert:...6
+Das Gesetz vom 28. Mai 19707 über die Organisation und die Verwaltung der
+Gemeinden (Gemeindegesetz) wird wie folgt geändert:...8
 11.
 Einführungsgesetz zum ZGB
-Das Gesetz vom 30. Mai 1911 7 über die Einführung des Zivilgesetzbuches (EG
-ZGB) wird wie folgt geändert: ...8
+Das Gesetz vom 30. Mai 19119 über die Einführung des Zivilgesetzbuches (EG
+ZGB) wird wie folgt geändert: ...10
 12.
 Einführungsgesetz zum Obligationenrecht
-Das Gesetz vom 19. November 1981 9 über die Einführung des Obligationenrechts (EG OR) wird wie folgt geändert: 10
+Das Gesetz vom 19. November 1981 11 über die Einführung des Obligationenrechts (EG OR) wird wie folgt geändert: 12
 13.
 Notariatsgesetz
-Das Notariatsgesetz vom 28. September 1997 11 wird wie folgt geändert: ...12
+Das Notariatsgesetz vom 28. September 1997 13 wird wie folgt geändert: ...14
 14.
 Zivilprozessordnung
-Das Gesetz vom 21. September 1961 13 betreffend die Zivilprozessordnung (ZPO)
-wird wie folgt geändert: 14
-15.
-
-Gesetz über die Behörden und das Verfahren bei Streitigkeiten
-aus Miete und Pacht von unbeweglichen Sachen
-Das Gesetz vom 22. März 199515 über die Behörden und das Verfahren bei
-1 GS 29.704, SGS 160
-2 GS 34.185
-3 GS 29.677, SGS 175
-4 GS 34.186
-5 GS 24.293, SGS 180
+Das Gesetz vom 21. September 1961 15 betreffend die Zivilprozessordnung (ZPO)
+1 GS 32.1008, SGS 150
+2 GS 34.183
+3 GS 29.704, SGS 160
+4 GS 34.185
+5 GS 29.677, SGS 175
 6 GS 34.186
-7 GS 16.104, SGS 211
-8 GS 34.187
-9 GS 28.87, SGS 212
-10 GS 34.188
-11 GS 33.98, SGS 217
+7 GS 24.293, SGS 180
+8 GS 34.186
+9 GS 16.104, SGS 211
+10 GS 34.187
+11 GS 28.87, SGS 212
 12 GS 34.188
-13 GS 22.34, SGS 221
-14 GS 34.189
-15 GS 32.210, SGS 223
+13 GS 33.98, SGS 217
+14 GS 34.188
+15 GS 22.34, SGS 221
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 170
 
 22
+wird wie folgt geändert: 1
+15.
 
+Gesetz über die Behörden und das Verfahren bei Streitigkeiten
+aus Miete und Pacht von unbeweglichen Sachen
+Das Gesetz vom 22. März 1995 2 über die Behörden und das Verfahren bei
 Streitigkeiten aus Miete und Pacht von unbeweglichen Sachen wird wie folgt
-geändert: ...1
+geändert: ...3
 16.
 Einführungsgesetz zum SchKG
-Das Gesetz vom 19. September 1996 2 betreffend die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs (EG SchKG) wird wie folgt geändert:
-...3
+Das Gesetz vom 19. September 1996 4 betreffend die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs (EG SchKG) wird wie folgt geändert:
+...5
 17.
 Einführungsgesetz zum StGB
-Das Gesetz vom 30. Oktober 1941 4 betreffend die Einführung des Schweizerischen Strafgesetzbuches wird wie folgt geändert: ...5
+Das Gesetz vom 30. Oktober 1941 6 betreffend die Einführung des Schweizerischen Strafgesetzbuches wird wie folgt geändert: ...7
 18.
 Gesetz über die Jugendstrafrechtspflege
-Das Gesetz vom 1. Dezember 1980 6 über die Jugendstrafrechtspflege wird wie
-folgt geändert: ...7
+Das Gesetz vom 1. Dezember 1980 8 über die Jugendstrafrechtspflege wird wie
+folgt geändert: ...9
 19.
 Strafprozessordnung
-Das Gesetz vom 3. Juni 1999 8 betreffend die Strafprozessordnung (StPO) wird
-wie folgt geändert: ...9
+Das Gesetz vom 3. Juni 1999 10 betreffend die Strafprozessordnung (StPO) wird
+wie folgt geändert: ...11
 20.
 Verordnung über internationale Rechtshilfe in Strafsachen
-Die Verordnung vom 29. März 1982 10 über internationale Rechtshilfe in Strafsachen wird wie folgt geändert: ...11
+Die Verordnung vom 29. März 1982 12 über internationale Rechtshilfe in Strafsachen wird wie folgt geändert: ...13
 21.
+
 Verwaltungsprozessordnung
-Das Gesetz vom 16. Dezember 1993 12 über die Verfassungs- und Verwaltungsprozessordnung (Verwaltungsprozessordnung, VPO) wird wie folgt geändert: ...13
-22.
 
-Finanzhaushaltsgesetz
-
-1 GS 34.193
-2 GS 32.753, SGS 233
+1 GS 34.189
+2 GS 32.210, SGS 223
 3 GS 34.193
-4 GS 18.592, SGS 241
-5 GS 34.194
-6 GS 27.672, SGS 242
-7 GS 34. 195
-8 GS 33.825, SGS 251
-9 GS 34.197
-10 GS 28.73, SGS 261.1
-11 GS 34.202
-12 GS 31.847, SGS 271
-13 GS 34.203
+4 GS 32.753, SGS 233
+5 GS 34.193
+6 GS 18.592, SGS 241
+7 GS 34.194
+8 GS 27.672, SGS 242
+9 GS 34. 195
+10 GS 33.825, SGS 251
+11 GS 34.197
+12 GS 28.73, SGS 261.1
+13 GS 34.202
 
 23
 
 170
 
-Das Finanzhaushaltsgesetz vom 18. Juni 1987 1 wird wie folgt geändert: ...2
+Das Gesetz vom 16. Dezember 1993 1 über die Verfassungs- und Verwaltungsprozessordnung (Verwaltungsprozessordnung, VPO) wird wie folgt geändert: ...2
+22.
+Finanzhaushaltsgesetz
+Das Finanzhaushaltsgesetz vom 18. Juni 1987 3 wird wie folgt geändert: ...4
 23.
 Steuer- und Finanzgesetz
-Das Gesetz vom 7. Februar 1974 3 über die Staats- und Gemeindesteuern und
-den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...4
+Das Gesetz vom 7. Februar 1974 5 über die Staats- und Gemeindesteuern und
+den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...6
 24.
 Dekret zum Steuer- und Finanzgesetz
-Das Dekret zum Steuer- und Finanzgesetz vom 19. September 1974 5 wird wie
-folgt geändert: ...6
+Das Dekret zum Steuer- und Finanzgesetz vom 19. September 1974 7 wird wie
+folgt geändert: ...8
 25.
 Dekret zum Bundesgesetz über die Verrechnungssteuer
-Das Dekret vom 13. März 19677 zum Bundesgesetz über die Verrechnungssteuer
-vom 13. Oktober 1965 wird wie folgt geändert: ...8
+Das Dekret vom 13. März 19679 zum Bundesgesetz über die Verrechnungssteuer
+vom 13. Oktober 1965 wird wie folgt geändert: ...10
 26.
 Sachversicherungsgesetz
-Das Gesetz vom 12. Januar 1981 9 über die Versicherung von Gebäuden, Grundstücken und Fahrhabe (Sachversicherungsgesetz) wird wie folgt geändert: ...10
+Das Gesetz vom 12. Januar 198111 über die Versicherung von Gebäuden, Grundstücken und Fahrhabe (Sachversicherungsgesetz) wird wie folgt geändert: ...12
 27.
 Raumplanungs- und Baugesetz
-Das Raumplanungs- und Baugesetz (RBG) vom 8. Januar 1998 11 wird wie folgt
-geändert: ...12
+Das Raumplanungs- und Baugesetz (RBG) vom 8. Januar 1998 13 wird wie folgt
+geändert: ...14
 28.
 Enteignungsgesetz
-Das Gesetz vom 19. Juni 1950 13 über die Enteignung wird wie folgt geändert: ...14
+Das Gesetz vom 19. Juni 1950 15 über die Enteignung wird wie folgt geändert: ...16
+
 29.
 Gesetz über den Wasserbau und die Nutzung der Gewässer
-Das Gesetz vom 2. September 1974 15 über den Wasserbau und die Nutzung der
-Gewässer wird wie folgt geändert: ...16
-1 GS 29.492, SGS 310
-2 GS 34.205
-3 GS 25.427, SGS 331
-4 GS 34.205
-5 GS 25.541, SGS 331.1
-6 GS 34.207
-7 GS 23.391, SGS 336.3
-8 GS 34.207
-9 GS 27.690, SGS 350
-10 GS 34.208
-11 GS 33.0289, SGS 400
-12 GS 34.208
-13 GS 20.169, SGS 410
-14 GS 34.208
-15 GS 25.653, SGS 445
-16 GS 34.211
+Das Gesetz vom 2. September 19741 über den Wasserbau und die Nutzung der
+Gewässer wird wie folgt geändert: ...2
+30.
+Wirtschaftsgesetz
+Das Gesetz vom 26. Februar 19593 über das Gastgewerbe und den Klein- und
+Mittelhandel mit alkoholhaltigen Getränken (Wirtschaftsgesetz) wird wie folgt
+geändert: ...4
+31.
+Dekret zum Wirtschaftsgesetz
+Das Dekret vom 30. April 1959 5 zum Wirtschaftsgesetz wird wie folgt geändert:
+...6
+32.
+Gesetz über die Berufsbildung
+Das Gesetz vom 10. Juni 1985 7 über die Berufsbildung wird wie folgt geändert:
+...8
+33.
+Polizeigesetz
+Das Polizeigesetz (PolG) vom 28. November 19969 wird wie folgt geändert: ...10
+34.
+Natur- und Landschaftsschutzgesetz
+Das Gesetz vom 20. November 199111 über den Natur- und Landschaftsschutz
+wird wie folgt geändert: ...12
+35.
+Denkmal- und Heimatschutzgesetz
+Das Gesetz vom 9. April 1992 13 über den Denkmal- und Heimatschutz wird wie
+folgt geändert: ...14
+36.
 
-77 - 1.9.2006
+1 GS 31.847, SGS 271
+2 GS 34.203
+3 GS 29.492, SGS 310
+4 GS 34.205
+5 GS 25.427, SGS 331
+6 GS 34.205
+7 GS 25.541, SGS 331.1
+8 GS 34.207
+9 GS 23.391, SGS 336.3
+10 GS 34.207
+11 GS 27.690, SGS 350
+12 GS 34.208
+13 GS 33.0289, SGS 400
+14 GS 34.208
+15 GS 20.169, SGS 410
+16 GS 34.208
+
+78 - 1.1.2007
 
 170
 
 24
 
-30.
-Wirtschaftsgesetz
-Das Gesetz vom 26. Februar 1959 1 über das Gastgewerbe und den Klein- und
-Mittelhandel mit alkoholhaltigen Getränken (Wirtschaftsgesetz) wird wie folgt
-geändert: ...2
-31.
-Dekret zum Wirtschaftsgesetz
-Das Dekret vom 30. April 1959 3 zum Wirtschaftsgesetz wird wie folgt geändert:
-...4
-32.
-Gesetz über die Berufsbildung
-Das Gesetz vom 10. Juni 1985 5 über die Berufsbildung wird wie folgt geändert:
-...6
-33.
-Polizeigesetz
-Das Polizeigesetz (PolG) vom 28. November 19967 wird wie folgt geändert: ...8
-34.
-Natur- und Landschaftsschutzgesetz
-Das Gesetz vom 20. November 1991 9 über den Natur- und Landschaftsschutz
-wird wie folgt geändert: ...10
-35.
-Denkmal- und Heimatschutzgesetz
-Das Gesetz vom 9. April 1992 11 über den Denkmal- und Heimatschutz wird wie
-folgt geändert: ...12
-36.
 Einführungsgesetz zum AHVG/IVG
-Das Einführungsgesetz vom 22. September 199413 zu den Bundesgesetzen über
-die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG
-AHVG/IVG - BL) wird wie folgt geändert: ...14
-37.
 
-Ergänzungsleistungsgesetz
-
-1 GS 21.425, SGS 540
+1 GS 25.653, SGS 445
 2 GS 34.211
-3 GS 21.454, SGS 540.1
+3 GS 21.425, SGS 540
 4 GS 34.211
-5 GS 29.124, SGS 681
+5 GS 21.454, SGS 540.1
 6 GS 34.211
-7 GS 32.778, SGS 700
+7 GS 29.124, SGS 681
 8 GS 34.211
-9 GS 31.59, SGS 790
-10 GS 34.212
-11 GS 31.132, SGS 791
+9 GS 32.778, SGS 700
+10 GS 34.211
+11 GS 31.59, SGS 790
 12 GS 34.212
-13 GS 31.882, SGS 831
+13 GS 31.132, SGS 791
 14 GS 34.212
 
 170
 
 25
 
-Das Ergänzungsleistungsgesetz vom 15. Februar 1973 1 zur AHV und IV wird wie
-folgt geändert: ...2
+Das Einführungsgesetz vom 22. September 19941 zu den Bundesgesetzen über
+die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG
+AHVG/IVG - BL) wird wie folgt geändert: ...2
+37.
+Ergänzungsleistungsgesetz
+Das Ergänzungsleistungsgesetz vom 15. Februar 1973 3 zur AHV und IV wird wie
+folgt geändert: ...4
 38.
 Arbeitslosenversicherungsgesetz
-Das Gesetz vom 25. März 1999 3 über die Arbeitsvermittlung und die Arbeitslosenversicherung (AVLG) wird wie folgt geändert: ...4
+Das Gesetz vom 25. März 19995 über die Arbeitsvermittlung und die Arbeitslosenversicherung (AVLG) wird wie folgt geändert: ...6
 39.
 Kinderzulagengesetz
-Das Kinderzulagengesetz vom 5. Juni 1978 5 wird wie folgt geändert: ...6
+Das Kinderzulagengesetz vom 5. Juni 1978 7 wird wie folgt geändert: ...8
 40.
 Spitalgesetz
-Das Spitalgesetz vom 24. Juni 1976 7 wird wie folgt geändert: ...8
+Das Spitalgesetz vom 24. Juni 1976 9 wird wie folgt geändert: ...10
 
 E.
 
@@ -1316,26 +1314,18 @@ Der Landrat erlässt die ausführenden Bestimmungen zu diesem Gesetz im
 Dekret.
 § 57
 Inkrafttreten
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 9 .
+Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 11 .
 
-1
-2
-3
-4
-5
-6
-7
-8
-9
+1 GS 31.882, SGS 831
+2 GS 34.212
+3 GS 25.130, SGS 833
+4 GS 34.213
+5 GS 33.790, SGS 837
+6 GS 34.213
+7 GS 26.806, SGS 838
+8 GS 34.213
+9 GS 26.187, SGS 930
+10 GS 34.214
+11 Vom Regierungsrat am 26. Juni 2001 auf den 1. April 2002 in Kraft gesetzt.
 
-GS 25.130, SGS 833
-GS 34.213
-GS 33.790, SGS 837
-GS 34.213
-GS 26.806, SGS 838
-GS 34.213
-GS 26.187, SGS 930
-GS 34.214
-Vom Regierungsrat am 26. Juni 2001 auf den 1. April 2002 in Kraft gesetzt.
-
-77 - 1.9.2006
+78 - 1.1.2007
