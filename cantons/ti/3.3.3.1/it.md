@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "3.3.3.1"
 title: "Codice di procedura penale"
 lang: "it"
-version: "2006-08-18"
-source: "https://www.lexfind.ch/tolv/102720/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/102731/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19874"
 format: "pdf"
 ---
@@ -84,7 +84,7 @@ Ogni sentenza delle Corti di assise, della Corte di cassazione e revisione e dei
 Pretura penale e ogni decreto di accusa vengono trasmessi, a cura della cancelleria, entro tre giorni dalla
 crescita in giudicato:
 a) al Servizio di coordinamento cantonale in materia di casellario giudiziale;
-b) alla Sezione dell’esecuzione delle pene e delle misure.
+b) all’autorità di esecuzione delle pene e delle misure. 6)
 SEZIONE 2
 Spese e ripetibili
 A. Condanna alle spese e ripetibili
@@ -128,20 +128,7 @@ F. Spese della contumacia
 Art. 16
 In caso di revoca della contumacia, la Corte decide anche sulle spese del precedente giudizio.
 
-G. Spese di esecuzione della sentenza
-Art. 17
-Le spese di esecuzione della sentenza sono a carico dello Stato. Sono riservate le eccezioni per
-i detenuti in semiprigionia e in semilibertà stabilite dal Consiglio di Stato con regolamento.
-H. Spese di internamento e collocamento
-1Sono assunte dallo Stato le spese derivanti dall’internamento dei delinquenti abituali ordinato ai
-Art. 18
-sensi dell’art. 42 CPS, quelle relative all’applicazione dell’art. 43 CPS nei confronti degli ammalati mentali,
-dell’art. 44 CPS nei confronti degli alcolizzati e dei tossicomani e dell’art. 100 bis CPS nei confronti dei
-giovani adulti. È riservato il cpv. 2.
-2L’Autorità giudicante può porre totalmente o parzialmente le spese d’esecuzione dei provvedimenti previsti
-al capoverso precedente a carico degli interessati, ove ne riconosca l’opportunità. Il regresso verso il
-coniuge o verso altri parenti può essere deciso, per gli stessi motivi, solo nei limiti dei relativi obblighi di
-assistenza, previsti dal Codice civile.
+Art. 17-18 …7)
 SEZIONE 3
 Termini e restituzione
 A. Termini
@@ -187,7 +174,6 @@ dell’interrogato, possono fungere essi stessi da interprete.
 3Durante il dibattimento, all’accusato si deve far conoscere il riassunto sostanziale delle decisioni della
 Corte e del suo presidente, delle deposizioni, della requisitoria del Procuratore pubblico e delle arringhe
 della parte civile e della difesa.
-
 B. Esclusione e ricusa
 1L’interprete è escluso e può essere ricusato per le stesse cause che determinano la ricusa o la
 Art. 24
@@ -200,6 +186,7 @@ conoscenza del motivo di ricusa.
 C. Interprete per il sordomuto
 Art. 25
 L’art. 23 è applicabile per analogia quando l’indiziato, l’accusato o il testimone sia sordomuto e
+
 non sia possibile sottoporgli per scritto le domande e ottenere, per scritto, le risposte.
 D. Giuramento o promessa
 1L’interprete presta giuramento o promessa di adempiere fedelmente il suo compito davanti
@@ -220,7 +207,7 @@ B. Pubblicità delle udienze
 Art. 28
 Le udienze davanti ai giudici della Pretura penale, alle Corti d’assise e alla Corte di cassazione
 e revisione sono pubbliche; nondimeno è vietato ai minori di anni quindici di assistere ai dibattimenti, salvo
-decisione contraria del presidente della Corte.6)
+decisione contraria del presidente della Corte.8)
 2Il processo può aver luogo a porte chiuse, a seguito di decreto motivato del presidente, quando ciò sembri
 necessario per tutelare la morale o l’ordine pubblico, oppure quando lo esiga la tutela della vita privata delle
 parti e di testimoni nel processo; il presidente della Corte anche in questo caso può consentire la presenza
@@ -243,31 +230,29 @@ sino a fr. 2’000.--. In caso di recidiva, la multa può essere raddoppiata ed 
 altresì sino a venti giorni di arresto, riservata l’azione penale.
 2
 Queste sanzioni disciplinari sono applicate rispettivamente dal Procuratore pubblico, dal Giudice
-dell’istruzione e dell’arresto, dal giudice della Pretura penale e dal presidente della Camera dei ricorsi
-penali e delle Corti delle assise e di cassazione. 7)
+dell’istruzione e dell’arresto, dal Giudice dell’applicazione della pena, dal giudice della Pretura penale e dal
+presidente della Camera dei ricorsi penali e delle Corti delle assise e di cassazione.9)
 II. Riesame
 Art. 31
 Il condannato ad una sanzione disciplinare che non ha potuto presentare le sue giustiﬁcazioni,
 può farle valere per scritto, nel termine di dieci giorni dalla comunicazione della decisione, al magistrato che
-
 l’ha pronunciata, il quale decide nuovamente, assunte le debite informazioni.
 III. Ricorso
-Art. 32
-Contro la decisione ﬁnale il condannato ad una sanzione disciplinare può ricorrere, nel termine di
-quindici giorni dalla sua intimazione, al Tribunale cantonale amministrativo. È in tal caso applicabile la legge
-di procedura per le contravvenzioni.
+Art. 3210) Contro la decisione ﬁnale il condannato ad una sanzione disciplinare può ricorrere, nel termine
+di quindici giorni dalla sua intimazione, al Tribunale cantonale amministrativo. È applicabile la legge di
+procedura per le cause amministrative.
 IV. Spese
 Art. 33
 Le persone dichiarate colpevoli possono essere condannate a pagare tutte o parte delle spese
 da loro causate.
 TITOLO II
 Giurisdizione
+
 CAPITOLO I
 Competenza
 A. Per materia
-Art. 34
-La competenza del giudice per ragioni di materia è determinata dalla legge organica giudiziaria
-civile e penale.
+Art. 3411) La competenza del giudice per ragioni di materia è determinata dalla legge sull’organizzazione
+giudiziaria.
 B. Connessione
 I. In generale
 1Le cause connesse, che individualmente apparterrebbero alla cognizione di giudici di diverso
@@ -307,35 +292,32 @@ Art. 40
 Ogni giudice, Procuratore pubblico, segretario od assessore-giurato è escluso per legge
 dall’esercitare il suo ufficio:
 a) quando sia stato danneggiato egli stesso dal reato od abbia interesse nel processo;
-b) quando sia coniuge, tutore o curatore della parte lesa o dell’accusato o lo sia stato;
+b)
+quando sia coniuge, partner registrato, partner convivente, tutore o curatore della parte lesa o
+dell’accusato o lo sia stato;12)
 c) quando sia parente od aﬃne in linea retta, parente ﬁno al quarto grado in linea collaterale od aﬃne sino
 al secondo grado nella stessa linea con la parte lesa o con l’accusato;
 d) quando sia parente od aﬃne negli stessi gradi con un avvocato che partecipa al processo, oppure se lo
-
-e)
-f)
-g)
-
 sia con un avvocato collega di studio del patrocinatore di una parte;
-quando abbia avuto parte al processo come magistrato o funzionario della polizia, come procuratore
+e) quando abbia avuto parte al processo come magistrato o funzionario della polizia, come procuratore
 della parte lesa o difensore;
-quando sia stato sentito nel processo come testimone o come perito;
-quando egli, un suo parente o aﬃne in linea retta, o un suo parente od aﬃne sino al secondo grado in
+f) quando sia stato sentito nel processo come testimone o come perito;
+g) quando egli, un suo parente o aﬃne in linea retta, o un suo parente od aﬃne sino al secondo grado in
 linea collaterale, sia parte in un processo civile, penale o amministrativo pendente con una delle parti.
-
 II. Conseguenze
 Art. 41
 Ogni magistrato o funzionario, dal momento in cui viene a conoscenza di una causa che lo
 esclude, deve astenersi da qualsiasi atto giudiziario, pena la nullità degli atti giudiziari ulteriormente
 compiuti.
+
 III. Notifica
 1
 Art. 42
 I presidenti del Tribunale penale cantonale, della Corte di cassazione e revisione penale e della
-Camera dei ricorsi penali, il giudice della Pretura penale, il Giudice dell’istruzione e dell’arresto ed il
-Procuratore pubblico notiﬁcano la loro esclusione alla Camera dei ricorsi penali; i giudici alla presidenza del
-collegio di cui fanno parte; gli assessori-giurati al presidente della Corte di assise alla quale sono chiamati; i
-segretari al giudice presso il quale funzionano.8)
+Camera dei ricorsi penali, il giudice della Pretura penale, il Giudice dell’istruzione e dell’arresto, il Giudice
+dell’applicazione della pena ed il Procuratore pubblico notiﬁcano la loro esclusione alla Camera dei ricorsi
+penali; i giudici alla presidenza del collegio di cui fanno parte; gli assessori-giurati al presidente della Corte
+di assise alla quale sono chiamati; i segretari al giudice presso il quale funzionano.13)
 2L’autorità competente a ricevere la notiﬁcazione, veriﬁcata la causa di esclusione, provvede alla
 sostituzione; essa deve pronunciare anche in mancanza di qualsiasi domanda quando vi sia dubbio se un
 giudice debba essere escluso per legge.
@@ -353,20 +335,19 @@ II. Procedura
 Art. 44
 La domanda di ricusa viene trasmessa per scritto al collegio cui appartiene il giudice ed alla
 Camera dei ricorsi penali quando si tratti del presidente del Tribunale penale cantonale, del presidente delle
-Assise correzionali, del giudice della Pretura penale, del Giudice dell’istruzione e dell’arresto o del
-Procuratore pubblico. 9)
+Assise correzionali, del giudice della Pretura penale, del Giudice dell’istruzione e dell’arresto, del Giudice
+dell’applicazione della pena o del Procuratore pubblico.14)
 2Nella domanda vanno indicati i motivi di ricusa e le prove; il magistrato ricusato è invitato ad esporre le sue
-
 osservazioni sull’addotto motivo di ricusa.
 III. Giudizio
-Art. 45
-Il giudizio del collegio, che si completa a norma della legge organica giudiziaria civile e penale, e
+Art. 4515) Il giudizio del collegio, che si completa a norma della legge sull’organizzazione giudiziaria, e
 quello della Camera dei ricorsi penali sono definitivi; è riservata la norma di cui all’art. 288 lett. b).
 IV. Termine
-1La domanda di ricusa dei giudici delle Corti giudicanti, dei membri della Camera dei ricorsi
+1
 Art. 46
-penali, del Giudice dell’istruzione e dell’arresto e del Procuratore pubblico deve essere presentata entro
-cinque giorni dalla conoscenza del motivo di ricusa.
+La domanda di ricusa dei giudici delle Corti giudicanti, dei membri della Camera dei ricorsi
+penali, del Giudice dell’istruzione e dell’arresto, del Giudice dell’applicazione della pena e del Procuratore
+pubblico deve essere presentata entro cinque giorni dalla conoscenza del motivo di ricusa.16)
 2Se il ragionevole motivo per dubitare dell’imparzialità del giudice o dei giurati si manifesta durante il
 dibattimento, esso va immediatamente notiﬁcato, pena la sua irricevibilità. La Corte si pronuncia sulla ricusa
 e il suo giudizio è impugnabile con il ricorso per cassazione giusta l’art. 288 lett. b).
@@ -379,7 +360,6 @@ A. Accusato
 Art. 47
 2Lo statuto di accusato, con i connessi diritti di difesa, cessa con la crescita in giudicato del decreto di
 abbandono o della sentenza definitiva.
-
 B. Estensione dei diritti della difesa
 Art. 48
 I diritti della difesa sono garantiti anche alla persona oggetto di un procedimento di revoca del
@@ -393,37 +373,38 @@ facoltà deve essergli comunicata con la promozione dell’accusa.
 L’accusato deve obbligatoriamente essere assistito da un difensore:
 a) se l’arresto si protrae oltre quattro giorni;
 b) durante la custodia per l’allestimento di una perizia psichiatrica;
+
 c) dopo l’emanazione dell’atto di accusa di cui all’art. 199 CPP;
-d) se al dibattimento per opposizione a decreto di accusa partecipa il Procuratore pubblico. 10)
+d) se al dibattimento per opposizione a decreto di accusa partecipa il Procuratore pubblico. 17)
 3
 Se l’Autorità nel corso del procedimento costata che l’accusato a piede libero non è capace di difendersi
 con la necessaria chiarezza, può diﬃdarlo a munirsi entro breve termine di un difensore, riservata la
-designazione di un difensore d’ufficio.11)
+designazione di un difensore d’ufficio.18)
 4La scelta del difensore non deve essere causa di ritardo nel processo.
 5
 Il difensore deve essere scelto fra gli avvocati ammessi al libero esercizio della professione nel Cantone,
 conformemente alle disposizione della Legge federale sulla libera circolazione degli avvocati e della Legge
 sull’avvocatura o fra i praticanti legali iscritti nell’apposito elenco. La Camera per l’avvocatura e il notariato
 può ammettere all’uﬃcio di difensore altri avvocati oppure professori di diritto delle università: il difensore
-senza recapito in Svizzera deve eleggervi domicilio per la valida intimazione degli atti. 12)
+senza recapito in Svizzera deve eleggervi domicilio per la valida intimazione degli atti. 19)
 II. Difesa d’ufficio
 1. Designazione
 Art. 50
-…13)
+…20)
 2. Obbligo di assunzione e retribuzione
 Art. 51
-…14)
+…21)
 III. Gratuito patrocinio
 Art. 52
-…15)
+…22)
 IV. Revoca
 Art. 53
 
-…16)
+…23)
 
 V. Sostituzione
 Art. 54
-…17)
+…24)
 VI. Pluralità di accusati
 Art. 55
 Più accusati in un processo possono essere assistiti dallo stesso difensore, di ﬁducia o d’uﬃcio,
@@ -435,7 +416,7 @@ patrocinio.
 2È obbligatoria la designazione di un unico difensore abilitato a ricevere validamente l’intimazione degli atti
 giudiziari. In mancanza di tale designazione basta l’intimazione ad uno qualsiasi dei difensori.
 3Quando la presenza del difensore è obbligatoria basta quella di uno dei difensori designati.
-Art. 56bis18)
+Art. 56bis25)
 La disciplina della difesa d’uﬃcio e del gratuito patrocinio è retta dalla Legge sul patrocinio
 d’ufficio e sull’assistenza giudiziaria.
 D. Diritti della difesa
@@ -446,7 +427,6 @@ procedurali.
 2L’esercizio dei diritti della difesa non può costituire motivo di rinvio di atti procedurali, salvo obbligatoria
 presenza e partecipazione dell’accusato o del suo difensore. È riservato l’eﬀetto sospensivo di reclami e
 ricorsi, ai sensi di legge.
-
 II. Difesa da parte dell’accusato
 1Compatibilmente con il suo statuto e con le esigenze dell’inchiesta, l’accusato può
 Art. 58
@@ -458,6 +438,7 @@ III. Assistenza del difensore
 1Al difensore deve essere intimata copia di tutti gli atti destinati al suo patrocinato.
 Art. 59
 2Salvo contraria disposizione di legge, è sufficiente l’intimazione al difensore.
+
 2. Partecipazione all’istruzione formale
 a) In generale
 1Il difensore può partecipare all’assunzione delle prove e proporne di proprie, ai sensi di legge.
@@ -472,7 +453,7 @@ suo segretario, salvo contrarie esigenze di inchiesta.
 termine dell’interrogatorio.
 3Non è ammessa la presenza di difensori agli interrogatori dinnanzi ad agenti di polizia; se l'accusato o il
 suo difensore ne fanno richiesta, il relativo verbale può essere opposto all'accusato solo dopo essere stato
-chiarito dinnanzi al magistrato con la partecipazione del difensore.19)
+chiarito dinnanzi al magistrato con la partecipazione del difensore.26)
 4
 Sono riservate le norme relative al decreto di accusa.
 c) Interrogatorio di terzi
@@ -508,7 +489,6 @@ al mittente.
 E. Autonomia del difensore
 1Il difensore ha un diritto proprio di reclamo e di ricorso, ad ogni stadio del procedimento. Spetta
 Art. 66
-
 al difensore di compiutamente informare l’accusato.
 2Il mancato uso di questo diritto non comporta responsabilità, riservate le norme deontologiche, e non è
 motivo di restituzione dei termini.
@@ -519,6 +499,7 @@ opposizione dell’accusato o di revoca del mandato successiva al gravame.
 difensore con un termine per le osservazioni.
 CAPITOLO II
 Denunciante, querelante, parte lesa e parte civile
+
 A. Denunciante
 1Chiunque può presentare al Procuratore pubblico denuncia per reato di azione pubblica.
 Art. 67
@@ -557,19 +538,19 @@ Cantone, conformemente alle disposizione della Legge federale sulla libera circo
 della Legge sull’avvocatura o fra i praticanti legali iscritti nell’apposito elenco. La Camera per l’avvocatura e
 il notariato può ammettere all’uﬃcio di patrocinatore altri avvocati oppure professori di diritto delle
 università: il patrocinatore senza recapito in Svizzera deve eleggervi domicilio per la valida intimazione degli
-atti. 20)
+atti. 27)
 3Salvo contraria disposizione di legge, sono valide le intimazioni al solo patrocinatore.
 
 2. Patrocinio d’ufficio
 Art. 72
-…21)
+…28)
 3. Gratuito patrocinio
 Art. 73
-…22)
+…29)
 4. Revoca
 Art. 74
 
-…23)
+…30)
 
 5. Pluralità di parti civili
 Art. 75
@@ -581,8 +562,10 @@ Art. 76
 gratuito patrocinio.
 2È obbligatoria la designazione di un unico patrocinatore abilitato a ricevere validamente l’intimazione degli
 atti giudiziari. In mancanza di tale designazione basta l’intimazione ad uno qualsiasi dei difensori.
-Art. 76bis24)
+Art. 76bis31)
+
 L a disciplina del patrocinio d’uﬃcio e del gratuito patrocinio è retta dalla Legge sul
+
 patrocinio d’ufficio e sull’assistenza giudiziaria.
 III. Diritti della parte civile
 1. In generale
@@ -633,7 +616,6 @@ CAPITOLO III
 Vittime di reati che ledono direttamente l’integrità fisica,
 sessuale o psichica
 A. Protezione della personalità
-
 1Le autorità tutelano in ogni stadio del procedimento la personalità delle vittime di reati di cui
 Art. 84
 all’art. 2 cpv. 1 della legge federale concernente l’aiuto alle vittime di reati.
@@ -641,7 +623,6 @@ all’art. 2 cpv. 1 della legge federale concernente l’aiuto alle vittime di r
 sua età.
 3La vittima di reato contro l’integrità sessuale può esigere di essere interrogata da persone del suo stesso
 sesso; tale regola si applica parimenti alla procedura di inchiesta.
-
 B. Compiti della polizia e delle autorità istruttorie
 1
 Art. 85
@@ -649,17 +630,18 @@ In occasione della prima audizione la polizia e le autorità istruttorie informa
 sull’esistenza dei consultori e sul diritto di farsi assistere da un legale o da un’altra persona di fiducia.
 2
 La polizia e le autorità istruttorie comunicano a un consultorio nome e indirizzo della vittima. Avvertono
+
 previamente la vittima della possibilità di rifiutare tale comunicazione.
 3
 Se la vittima è minorenne, il procuratore pubblico o il magistrato dei minorenni possono fare la
-segnalazione al consultorio anche senza il consenso se particolari circostanze lo giustificano.25)
+segnalazione al consultorio anche senza il consenso se particolari circostanze lo giustificano.32)
 C. Vittime minorenni
-I. Definizione26)
-Art. 8627) Per minorenne ai sensi del presente capitolo si intende la vittima che al momento dell’apertura
+I. Definizione33)
+Art. 8634) Per minorenne ai sensi del presente capitolo si intende la vittima che al momento dell’apertura
 del procedimento penale ha meno di 18 anni.
 II. Audizioni
 1
-Art. 86a28) Durante tutto il procedimento, la vittima minorenne non può essere sottoposta, di regola, a più
+Art. 86a35) Durante tutto il procedimento, la vittima minorenne non può essere sottoposta, di regola, a più
 di due audizioni.
 2
 La prima audizione deve avvenire il più presto possibile. È condotta, in presenza di uno specialista, da
@@ -684,9 +666,9 @@ La vittima può farsi accompagnare da una persona di ﬁducia se è interrogata 
 testimone o persona tenuta a dare informazioni.
 2
 Nei casi di vittime minorenni, l’autorità può derogare al cpv. 1 ed escludere dal procedimento la persona di
-fiducia qualora quest’ultima possa esercitare un’influenza determinante sul minore.29)
+fiducia qualora quest’ultima possa esercitare un’influenza determinante sul minore.36)
 3
-La vittima può rifiutarsi di deporre su fatti concernenti la sua sfera intima. 30)
+La vittima può rifiutarsi di deporre su fatti concernenti la sua sfera intima. 37)
 E. Composizione del tribunale
 Art. 88
 Le vittime di reati contro l’integrità sessuale possono esigere che del tribunale giudicante faccia
@@ -705,20 +687,15 @@ L’interrogatorio della vittima minorenne durante il dibattimento avviene di re
 separato, collegato all’aula penale da un mezzo audiovisivo.
 2
 Nei casi di vittime minorenni particolarmente vulnerabili per condizioni psichiche o per età, il Procuratore
-pubblico propone al Presidente del Tribunale di rinunciare alla presenza della vittima al dibattimento.31)
+pubblico propone al Presidente del Tribunale di rinunciare alla presenza della vittima al dibattimento.38)
 II. Protezione della personalità
 1
 Art. 91
 La vittima minorenne viene interrogata esclusivamente dal presidente del tribunale.
 2
-
-2
-
 Alle parti è garantita la possibilità di sottoporre delle domande tramite il presidente.
-Il presidente non ammette domande inutilmente lesive della sfera intima.
-
 3
-
+Il presidente non ammette domande inutilmente lesive della sfera intima.
 H. Confronto
 I. In generale
 1
@@ -729,13 +706,16 @@ accusato può essere ordinata se il diritto dell’accusato di essere sentito o 
 perseguimento penale lo esigono imperativamente.
 2
 In caso di reati contro l’integrità sessuale, un confronto contro la volontà della vittima può essere ordinato
-soltanto se il diritto dell’imputato di essere sentito non può essere garantito in altro modo.32)
+soltanto se il diritto dell’imputato di essere sentito non può essere garantito in altro modo.39)
 3
+
+3
+
 Se il confronto si svolge solo in fase predibattimentale, viene registrato con un mezzo audiovisivo e
 trasmesso al dibattimento.
 II. Con vittime minorenni
 1
-Art. 92a33) In caso di reati contro l’integrità sessuale, le autorità non devono mettere a confronto la vittima
+Art. 92a40) In caso di reati contro l’integrità sessuale, le autorità non devono mettere a confronto la vittima
 minorenne con l’imputato.
 2
 In caso di altri reati, il confronto è escluso se esso provoca al minore un forte trauma psichico.
@@ -748,7 +728,7 @@ In ogni stadio del procedimento la vittima, anche senza costituirsi parte civile
 assistere da un legale o da un’altra persona di fiducia.
 2
 Nei casi di vittime minorenni il Procuratore pubblico può proporre la nomina di un patrocinatore d’uﬃcio
-indipendentemente dal parere dei rappresentanti legali.34)
+indipendentemente dal parere dei rappresentanti legali.41)
 3
 Per il gratuito patrocinio valgono le norme previste per la parte civile.
 L. Pretese di diritto civile
@@ -764,7 +744,7 @@ limitarsi a prendere una decisione di principio sull’azione civile e per il ri
 civile. Per quanto possibile, deve però giudicare integralmente le pretese di lieve entità.
 M. Desistenza dal procedimento
 1
-Art. 94a35) L’autorità competente incaricata del procedimento penale può eccezionalmente decidere il
+Art. 94a42) L’autorità competente incaricata del procedimento penale può eccezionalmente decidere il
 non luogo a procedere o l’abbandono se:
 a)
 l’interesse del minore lo esige imperativamente e questo prevale in modo chiaro sull’interesse dello
@@ -782,14 +762,13 @@ Art. 95
 2Egli può essere arrestato se esistono a suo carico gravi e concreti indizi di colpabilità per un crimine o un
 delitto ed in presenza di preminenti motivi di interesse pubblico, quali il pericolo di fuga, i bisogni
 dell’istruzione, il pericolo di recidiva.
-3In caso di contravvenzione l’arresto è eccezionalmente possibile solo per pericolo di fuga, se l’accusato
-non presta una cauzione sufficiente per garantire l’esecuzione del presumibile giudizio.
+3 43)
+…
 4La custodia coatta per perizia psichiatrica è equiparata all’arresto.
 II. Misure sostitutive
 Art. 96
 Se lo scopo dell’arresto può essere raggiunto con la prestazione di una cauzione, con il deposito
 dei documenti di legittimazione, con la regolare comparizione davanti a un uﬃcio, con la residenza in un
-
 luogo determinato o con altri provvedimenti idonei, vengono prese singolarmente o cumulativamente queste
 misure.
 III. Autorità competenti
@@ -803,8 +782,11 @@ Corte competente.
 IV. Contenuto dell’ordine di arresto
 1L’arresto avviene in forza di ordine scritto.
 Art. 98
+
 2L’ordine deve indicare l’accusato, il reato e il motivo dell’arresto.
-3All’arrestato si deve intimare l’ordine al momento dell’arresto e, se ciò non è possibile, al più tardi
+3All’arrestato
+
+si deve intimare l’ordine al momento dell’arresto e, se ciò non è possibile, al più tardi
 all’udienza dinanzi al Giudice dell’istruzione e dell’arresto.
 V. Flagranza di reato
 1Chi è sorpreso in ﬂagrante o quasi ﬂagrante reato può essere arrestato da chiunque e deve
@@ -850,26 +832,26 @@ deve essere proporzionato nei modi e nei tempi allo scopo e alle circostanze.
 dell’arresto e per mantenere la disciplina nelle carceri.
 4I colloqui con terze persone sono accordati e disciplinati dal magistrato. La corrispondenza è soggetta a
 censura, salvo contraria decisione del magistrato.
-
 XI. Anticipazione di pena e di collocamento
-1Compatibilmente con i bisogni dell’istruzione e con le circostanze, l’arrestato è posto in
-Art. 105
-anticipata esecuzione di una pena privativa della libertà, a sua richiesta e previa consultazione con il suo
-difensore.
-2Analogamente può chiedere di essere trasferito in una casa di salute o di custodia, in asilo per alcoolizzati
-o tossicodipendenti oppure in casa di educazione al lavoro per accertare l’idoneità al collocamento e per
-eventualmente anticipare il trattamento.
+1
+Art. 10544) Compatibilmente con i bisogni dell’istruzione e con le circostanze, l’arrestato è posto in
+anticipata esecuzione di una pena detentiva, a sua richiesta e previa consultazione con il suo difensore.
+2
+Analogamente può chiedere di essere trasferito in un’istituzione per il trattamento stazionario per accertare
+l’idoneità al collocamento e per eventualmente anticipare il trattamento.
 XII. Revoca dell’arresto
 Art. 106 1L’ordine di arresto deve essere revocato allorché sia tolta la causa che lo ha determinato.
-2Cessa di avere eﬀetto con l’abbandono del procedimento, con la sentenza di assoluzione e con quella di
-condanna a pena privativa della libertà sospesa condizionalmente o a pena pecuniaria.
+2
+Cessa di avere eﬀetto con l’abbandono del procedimento, con la sentenza di assoluzione e con quella di
+condanna a pena detentiva sospesa condizionalmente o a pena pecuniaria.45)
+
 B. Libertà provvisoria
 I. Principio e condizioni
 Art. 107 1L’arrestato può chiedere in ogni tempo di essere messo in libertà provvisoria.
 2Egli deve essere messo in libertà, quando lo scopo dell’arresto può essere raggiunto con altre misure
 sostitutive, atte in particolare a garantire che si presenterà in qualsiasi tempo all’autorità competente per il
 compimento degli atti processuali o per scontare la pena o per l’esecuzione di una misura di sicurezza.
-II. Istanza dell’arrestato36)
+II. Istanza dell’arrestato46)
 1L’istanza è diretta al Procuratore pubblico, il quale l’ammette con immediata esecutività e
 Art. 108
 comunicazione al Giudice dell’istruzione e dell’arresto oppure trasmette entro tre giorni gli atti con il suo
@@ -907,9 +889,7 @@ privativa della libertà.
 2La parte civile ha però il diritto di chiedere che siano anzitutto soddisfatte con la cauzione prestata dal
 condannato le sue pretese di risarcimento civilmente esigibili se è prevedibile che il danno, non coperto da
 nessuna assicurazione, non sarà risarcito dal condannato.
-
 3La decadenza è pronunciata dalla Camera dei ricorsi penali con sentenza deﬁnitiva, sentiti il Procuratore
-
 pubblico e gli interessati.
 4Se l’accusato rispettivamente il condannato si ripresenta o è ricondotto in carcere dopo pronunciata la
 decadenza della cauzione, questa è restituita nella parte eccedente le spese di ricerca, di arresto e
@@ -922,7 +902,9 @@ A. Principi generali
 1Non hanno valore le prove conseguite illecitamente, salvo i casi in cui la ponderazione degli
 Art. 113
 interessi imponga una diversa conclusione.
+
 2Sono ammissibili anche mezzi di prova non espressamente previsti dalla legge, purché non permettano
+
 l’elusione di limitazioni legali per l’assunzione di altri mezzi di prova, e rispettati i principi del cpv. 1.
 B. Verbale
 I. Contenuto e forma
@@ -966,7 +948,6 @@ A. Citazione
 1L’indiziato o accusato a piede libero dev’essere citato per scritto all’interrogatorio, sotto
 Art. 117
 comminatoria della comparizione forzata in caso di disobbedienza. Può ordinarsi la immediata comparizione
-
 forzata quando esistano motivi per un ordine di arresto. Il verbale indica i motivi dell’ordine di comparizione
 forzata. L’ordine dev’essere steso in forma scritta e intimato al momento della sua esecuzione.
 2In casi urgenti, all’indiziato o accusato può esser ordinato di comparire anche su sola citazione verbale.
@@ -980,7 +961,9 @@ nazionalità e domicilio, stato civile, età e professione.
 assistito da un difensore, con nota a verbale.
 3L’interrogante rende quindi noto all’indiziato o accusato il fatto che gli viene addebitato, invitandolo a
 spiegarsi in modo circostanziato e con un’esposizione continuata.
+
 4Ulteriori domande sono dirette a togliere le oscurità e le contraddizioni e poste in modo che l’indiziato o
+
 accusato venga a conoscere gli elementi di prova che stanno contro di lui perché abbia occasione di
 giustificarsi.
 II. Divieto di mezzi coercitivi
@@ -1028,18 +1011,20 @@ a) gli ecclesiastici per tutto ciò che fu loro confidato nell’esercizio del l
 b)
 gli avvocati, i notai, i medici, i farmacisti, i dentisti, come pure gli ausiliari di questi professionisti, le
 levatrici per tutto ciò che fu loro conﬁdato nell’esercizio professionale, salvo che esista un obbligo
-
 legale d’informare l’autorità;
 c) gli operatori menzionati all’art. 15 cpv. 2 della legge federale sugli stupefacenti nei limiti in esso indicati.
 2
 Le persone menzionate alla lett. b), salvo gli avvocati conformemente all’art. 13 Legge federale sulla libera
 circolazione degli avvocati, non possono riﬁutare di deporre allorché la persona interessata li proscioglie per
-scritto dall’obbligo di serbare il segreto. 37)
+scritto dall’obbligo di serbare il segreto. 47)
 II. Parentela
 Art. 125 Non possono essere obbligati a deporre:
-a) il coniuge, ancorché divorziato, e il convivente dell’indiziato o accusato;
+a)
+il coniuge, anche se divorziato, il partner registrato, anche se l’unione domestica registrata è stata
+sciolta, o la persona che convive di fatto con l’indiziato o accusato;48)
 b) gli ascendenti e discendenti dell’indiziato o accusato, i suoi fratelli e sorelle, i suoi cognati, gli zii ed i
 nipoti anche di affinità, i cugini germani, i suoceri, il genero e la nuora.
+
 III. Interesse del testimone
 Art. 126
 Ogni testimone può riﬁutare di deporre sopra domanda la cui risposta potrebbe, per lui stesso o
@@ -1086,7 +1071,6 @@ con la parte lesa o con l’indiziato o accusato quando sia necessario per chiar
 importante.
 2I confronti devono svolgersi davanti al magistrato, a meno che non vi sia il consenso delle parti al loro
 svolgimento davanti ad altre persone incaricate dell’inchiesta.
-
 H. Modalità della deposizione
 I. In generale
 1Il testimone deve essere invitato ad esporre ordinatamente quanto conosce circa l’oggetto del
@@ -1100,6 +1084,7 @@ Art. 135
 Qualora si debba ottenere dal testimone il riconoscimento di persone o di cose, queste gli sono
 presentate in modo conveniente. Il testimone deve prima essere invitato a farne un’esatta descrizione ed a
 indicare i contrassegni distintivi.
+
 III. Interrogatorio di sordi e di muti
 Art. 136 1Se il testimone è sordo si sottopongono le domande per scritto.
 2Se è muto è invitato a rispondere per scritto, con segni o con l’assistenza di un interprete.
@@ -1118,8 +1103,10 @@ domande da porre al testimone.
 4Qualora fosse necessaria la comparsa personale del testimone, vi si provvede in conformità dei trattati.
 VI. Audizione della parte lesa
 Art. 139 1Alla parte lesa sono applicabili le disposizioni concernenti i testimoni.
-2La parte lesa, il coniuge, il convivente, gli ascendenti e discendenti, i fratelli e sorelle della stessa sono
-sentiti senza giuramento o promessa, salvo che ad istanza dell’accusato nell’interesse della sua difesa.
+2
+La parte lesa, il coniuge, il partner registrato, il convivente, gli ascendenti e discendenti, i fratelli e sorelle
+della stessa sono sentiti senza giuramento o promessa, salvo che ad istanza dell’accusato nell’interesse
+della sua difesa.49)
 CAPITOLO IV
 Sopralluoghi e ricostruzioni
 A. Esecuzione dell’ispezione
@@ -1144,7 +1131,6 @@ speciali, sono nominati uno o più periti.
 magistrato.
 3La scelta ed il numero dei periti sono determinati dal magistrato.
 4Le parti possono far assistere alle operazioni peritali periti propri; la domanda dev’essere accolta, sempre
-
 che non comporti ritardi od ostacoli all’opera dei periti giudiziali.
 B. Periti
 I. Obbligo di accettare la nomina
@@ -1155,6 +1141,7 @@ dell’arte o del mestiere per cui l’opera stessa è richiesta.
 II. Esclusione e ricusa
 1Il perito è escluso e può essere ricusato per le stesse cause che determinano la ricusa o la
 Art. 144
+
 esclusione del giudice. Non è però motivo di esclusione la circostanza che il perito fu sentito come
 testimone.
 2Il diritto di ricusa spetta alla parte civile e all’accusato, nonché al Procuratore pubblico quando la nomina è
@@ -1184,11 +1171,13 @@ delle domande.
 4Il perito può chiedere la collaborazione di periti ausiliari per problemi speciali; in tal caso, deve
 preliminarmente chiedere il consenso del magistrato; sono applicabili gli art. 143, 144 e 145.
 D. Perizia psichiatrica
-1L’accusato può essere sottoposto a perizia psichiatrica, con o senza ricovero presso
+1
 Art. 147
-l’Ospedale neuropsichiatrico cantonale, per ordine del magistrato, del presidente della Corte o della Corte.
-2La custodia nell’Ospedale neuropsichiatrico per i bisogni della perizia non può eccedere la durata di
-sessanta giorni.
+L’accusato può essere sottoposto a perizia psichiatrica, con o senza ricovero presso la Clinica
+psichiatrica cantonale, per ordine del magistrato, del presidente della Corte o della Corte.50)
+2
+La custodia nella Clinica psichiatrica cantonale per i bisogni della perizia non può eccedere la durata di
+sessanta giorni.51)
 3Solo eccezionalmente, con l’autorizzazione del magistrato, l’esaminando può essere ricoverato in altro
 stabilimento.
 E. Chiarimenti e nuova perizia
@@ -1205,7 +1194,6 @@ Art. 149
 possono essere interrogati per dare informazioni circa le loro constatazioni.
 2Una persona non indiziata può essere sottoposta, senza il proprio consenso, a esame medico, solo se
 l’esame è indispensabile per costatare le tracce o le conseguenze di un reato.
-
 II. Ispezione del cadavere
 1In caso di omicidio, o di morte per causa ignota o sospetta, si deve procedere prima
 Art. 150
@@ -1216,6 +1204,7 @@ III. Autopsia
 Art. 151
 Deve essere eseguita l’autopsia se dall’ispezione del cadavere e dalle constatazioni del medico
 vi sia il sospetto di reato, a meno che il medico abbia potuto accertare l’esatta causa della morte, la natura
+
 delle lesioni e le tracce del reato. In caso di dubbio si deve sempre procedere all’autopsia.
 2. Neonato
 Art. 152
@@ -1267,7 +1256,6 @@ III. Perquisizione domiciliare
 1. Premesse
 Art. 159
 La perquisizione domiciliare può aver luogo solo per ordine scritto del magistrato, oppure con il
-
 consenso scritto della persona interessata.
 2. Esecuzione
 1Nelle perquisizioni si deve evitare ogni pubblicità, indagine o molestia che non siano
@@ -1278,6 +1266,7 @@ aprirla. In caso di rifiuto o di ritardo è aperta con la forza.
 3La persona la cui abitazione viene perquisita è invitata ad assistervi. Qualora fosse impedita, o se la sua
 presenza non fosse opportuna, essa è invitata a designare una persona che deve assistervi in sua vece. Se
 questo è impossibile, l’invito è diretto ad un membro adulto della famiglia, e, in mancanza, al sindaco o
+
 municipale o funzionario comunale designato dal municipio. Se nella perquisizione nulla si rinviene di
 sospetto ne è data analoga dichiarazione alla parte interessata.
 B. Sequestro
@@ -1289,7 +1278,7 @@ l’istruzione del processo come mezzi di prova oppure che possono essere confis
 a) gli oggetti, il denaro o gli altri valori di cui l’indiziato o accusato è entrato in possesso con il reato o il
 relativo ricavo;
 b) gli oggetti ed i valori presumibilmente soggetti alla conﬁsca o alla devoluzione allo Stato giusta gli art.
-58 e 59 CPS.
+69-72 CPS.52)
 3Possono essere sequestrati oggetti e valori destinati a garantire il pagamento delle spese processuali e
 delle eventuali multe, se ciò sia adeguato alle circostanze.
 4Il sequestro di cose mobili in possesso dell’accusato avviene con il deposito delle stesse presso il Ministero
@@ -1300,16 +1289,16 @@ pubblico.
 stesso, ﬁno ad autorizzazione scritta, al proprietario o al possessore delle cose sequestrate, quando ciò sia
 richiesto da importanti ragioni di inchiesta.
 II. Obbligo di consegna ed eccezione
-allo stesso38)
-Art. 16239) 1Chi ha in custodia oggetti menzionati dall’art. 161 è obbligato a presentarli e consegnarli ogni
+allo stesso53)
+Art. 16254) 1Chi ha in custodia oggetti menzionati dall’art. 161 è obbligato a presentarli e consegnarli ogni
 qualvolta ne sia richiesto.
 2In caso di riﬁuto, vi può essere costretto con le pene applicate ai testimoni che riﬁutano di rendere
 testimonianza.
 3Tali pene non si applicano contro quelle persone che hanno facoltà di rifiutarsi di deporre come testimone.
 4Resta riservata la possibilità di procedere al sequestro mediante perquisizione.
-III. Elenco, custodia e confisca anticipata 40)
+III. Elenco, custodia e confisca anticipata 55)
 1
-Art. 16341) Gli oggetti sequestrati devono essere elencati e custoditi in modo che non ne sia possibile
+Art. 16356) Gli oggetti sequestrati devono essere elencati e custoditi in modo che non ne sia possibile
 l’alterazione o la sottrazione; se essi sono per loro natura soggetti ad alterazione o corruzione, se ne forma
 un’esatta descrizione e vengono sottoposti a perizia.
 2
@@ -1329,7 +1318,6 @@ IV. Sequestro di documenti
 Art. 164 Trattandosi di perquisizione di carte, si ha cura che il loro contenuto non giunga alla conoscenza
 di persone che non ne hanno diritto. Se il detentore o l’avente diritto delle carte non vuole permetterne
 l’esame, esse sono ritirate dall’autorità sotto suggello e si provoca la decisione del Giudice dell’istruzione e
-
 dell’arresto se debbano essere perquisite o restituite. Consentita la perquisizione, devono essere restituite
 tutte le carte estranee al processo.
 V. Decadenza
@@ -1340,6 +1328,7 @@ sentenza definitiva. In mancanza di una tale decisione decade il sequestro.
 2Gli oggetti e i valori sottratti con reato sono restituiti all’avente diritto quando la sentenza è cresciuta in
 giudicato. Gli possono essere restituiti prima con il consenso del Procuratore pubblico e dell’accusato. Se il
 diritto alla restituzione è contestato o dubbio, l’autorità competente ordina il deposito e può rinviare il
+
 richiedente a far valere la sua pretesa davanti al competente giudice civile.
 3Se il diritto della parte lesa è manifesto, gli oggetti e i valori sottratti con reato possono essere restituiti a
 quest’ultima prima della crescita in giudicato della sentenza, anche senza il consenso dell’accusato.
@@ -1349,12 +1338,12 @@ Controlli
 A. Sorveglianza della corrispondenza postale
 e del traffico delle telecomunicazioni
 I. In generale
-Art. 165a42)
+Art. 165a57)
 La sorveglianza della corrispondenza postale e del traﬃco delle telecomunicazioni è
 regolata dalla legislazione federale.
 II. Competenze
 1
-Art. 165b43)
+Art. 165b58)
 Il Procuratore pubblico è competente a ordinare la sorveglianza della corrispondenza
 postale e del traffico delle telecomunicazioni.
 2
@@ -1369,10 +1358,10 @@ professionale; il magistrato cui è attribuita una simile incombenza e il supple
 giudici del Tribunale di appello che non sono membri del Tribunale penale cantonale, della Corte di
 cassazione e di revisione penale e della Camera dei ricorsi penali.
 B. Uso di apparecchi tecnici di sorveglianza
-I. Condizioni44)
+I. Condizioni59)
 1
 Art. 166
-Il Procuratore pubblico può avvalersi di apparecchi tecnici di sorveglianza se: 45)
+Il Procuratore pubblico può avvalersi di apparecchi tecnici di sorveglianza se: 60)
 a)
 il procedimento penale concerne un crimine o un delitto oppure un reato commesso per mezzo del
 telefono, la cui gravità o particolarità giustifica l’intervento, e
@@ -1380,9 +1369,9 @@ b) determinati fatti rendano la persona da sorvegliare sospetta di essere autric
 e
 c) le indagini necessarie sarebbero notevolmente aggravate senza la sorveglianza o altre operazioni di
 inchiesta siano rimaste infruttuose.
-2 46)
+2 61)
 …
-3 47)
+3 62)
 …
 4Le annotazioni non necessarie per l’inchiesta sono conservate separatamente e distrutte a procedura
 ultimata a cura dell’autorità che le ha ordinate.
@@ -1391,14 +1380,13 @@ II. Approvazione
 Art. 167
 Entro ventiquattro ore, il Procuratore pubblico sottopone per approvazione al Giudice
 dell’istruzione e dell’arresto una copia della decisione, corredata degli atti e brevemente motivata, che
-stabilisce l’uso di apparecchi tecnici di sorveglianza.48)
+stabilisce l’uso di apparecchi tecnici di sorveglianza.63)
 2La decisione vige per al massimo sei mesi; il Procuratore pubblico può prorogarla di volta in volta di altri
 sei mesi. La decisione di proroga, corredata degli atti e motivata, dev’essere sottoposta per approvazione al
 Giudice dell’istruzione e dell’arresto dieci giorni prima della scadenza del termine.
 3Il Procuratore pubblico pone ﬁne alla sorveglianza appena essa non sia più necessaria o qualora la sua
 decisione sia revocata.
 III. Esame e decisione
-
 Art. 168 1Il Giudice dell’istruzione e dell’arresto esamina la decisione in base alla motivazione e agli atti.
 2Se concorda con la decisione emette un decreto che l’approva.
 3Se accerta che è stato violato il diritto federale o il diritto cantonale, compreso l’eccesso o l’abuso del
@@ -1407,12 +1395,13 @@ potere d’apprezzamento, revoca la decisione.
 breve termine per giustificare la misura mediante completamento degli atti o discussione orale.
 5Il decreto è motivato sommariamente e notificato al Procuratore pubblico entro cinque giorni dall’inizio della
 sorveglianza o, in caso di proroga, prima dell’inizio di questa data.
+
 IV. Prevenzione
 1
 Art. 169
 Il Procuratore pubblico può avvalersi di apparecchi tecnici di sorveglianza, se determinate
 circostanze facciano presumere che si stia preparando un crimine o un delitto, la cui gravità giustiﬁca
-l’intervento.49)
+l’intervento.64)
 2Gli art. 166 a 168 si applicano per analogia.
 V. Segretezza e comunicazione
 Art. 170 1La procedura è segreta anche nei confronti della persona in causa.
@@ -1425,7 +1414,7 @@ informazione devono essere sottoposti al Giudice dell’istruzione e dell’arre
 e il suo difensore possono fare richiesta di prendere visione della documentazione relativa.
 Art. 171
 
-…50)
+…65)
 
 C. Avviso in caso di pericolo
 Art. 172
@@ -1460,7 +1449,6 @@ accusato e quelle a suo sfavore.
 procedimenti pendenti e senza interruzione. Questa norma è applicabile anche se l’accusato ha chiesto
 d’anticipare l’esecuzione della pena.
 E. Segretezza dell’istruzione
-
 Art. 177 1Il procedimento di istruzione non è pubblico.
 2I magistrati, i funzionari, i periti designati dall’autorità e gli interpreti sono obbligati a mantenere il segreto
 sulle operazioni compiute o alle quali hanno partecipato o assistito o di cui sono venuti a conoscenza
@@ -1470,6 +1458,7 @@ pubblico, tramite un comunicato o altre forme appropriate, se preminenti interes
 4Il Procuratore pubblico e, dietro sua autorizzazione, gli organi di polizia possono fare appello a pubblica
 collaborazione per l’accertamento di un reato.
 CAPITOLO II
+
 Notizia di reato e informazioni preliminari
 A. Notizia al Procuratore pubblico
 1Quando il Procuratore pubblico conosce per denuncia, querela o altro modo esserci sospetto
@@ -1519,9 +1508,8 @@ non fa luogo al procedimento.
 3L’arresto equivale a promozione dell’accusa: con l’intimazione dell’ordine di arresto è dato alle parti avviso
 della promozione dell’accusa.
 G. Non luogo a procedere
-
 I. Forma del decreto
-Art. 18551) 1Il decreto di non luogo a procedere può essere notiﬁcato senza motivazione, menzionando
+Art. 18566) 1Il decreto di non luogo a procedere può essere notiﬁcato senza motivazione, menzionando
 che il denunciato e la parte civile possono richiederla entro dieci giorni; in tal caso, per la parte civile, il
 termine del rimedio di cui all’art. 186 decorre dall’intimazione della motivazione.
 2Se la parte civile non chiede la motivazione, non è dato il rimedio di cui all’art. 186.
@@ -1530,6 +1518,7 @@ II. Istanza di promozione dell’accusa
 Art. 186
 presentare alla Camera dei ricorsi penali istanza motivata di promozione dell’accusa.
 2La Camera dei ricorsi penali decide sull’istanza dopo averla trasmessa al denunciato e al Procuratore
+
 pubblico per le osservazioni da presentare entro dieci giorni.
 3Se l’istanza è accolta, l’istruzione del processo ha luogo per opera di altro Procuratore pubblico.
 4Quando per il chiarimento della decisione sulla promozione dell’accusa occorrono altre prove, la Camera
@@ -1577,7 +1566,6 @@ G. Competenze delegate
 Art. 194
 Il Procuratore pubblico può sotto sua responsabilità incaricare o delegare funzionari del
 Ministero pubblico o funzionari di polizia all’assunzione di prove.
-
 H. Verbale delle operazioni
 Art. 195 Di tutte le operazioni di istruzione formale, il Procuratore pubblico tiene verbale cronologico.
 I.Completazione dell’istruzione formale
@@ -1587,8 +1575,10 @@ alle parti, informandole che possono prendere conoscenza degli atti e formulare 
 ﬁssato, non inferiore a quindici giorni e prorogabile, istanza di complemento di inchiesta, indicando i mezzi
 di prova da assumere.
 2A richiesta gli atti sono consegnati ai patrocinatori, eventualmente in parte, per un tempo determinato.
+
 3Se l’istruzione è ripresa, il Procuratore pubblico può assumere nuove prove.
 4Acquisiti i complementi, si procede come ai precedenti capoversi, limitatamente al loro oggetto ed alle loro
+
 risultanze.
 5Contro le decisioni del Procuratore pubblico è dato reclamo al Giudice dell’istruzione e dell’arresto.
 L. Chiusura dell’istruzione formale
@@ -1635,7 +1625,6 @@ perché presenti un nuovo atto di accusa.
 Art. 203
 Corte d’assise competente, con trasmissione degli atti al suo presidente.
 2Se deve essere emanato un decreto di accusa, gli atti sono trasmessi al Procuratore pubblico per la sua
-
 completazione come all’art. 208 e per nuova intimazione alle parti per eventuale opposizione.
 4. Eccezioni
 Art. 204
@@ -1649,25 +1638,28 @@ La reiezione del ricorso è pronunciata con decreto non motivato e non è defini
 
 IV. Trasmissione
 Art. 206 1L’atto di accusa con l’incarto dell’istruzione formale è trasmesso al giudice competente.
+
 2Analogamente procede la Camera dei ricorsi penali, dopo la decisione del ricorso contro l’atto di accusa,
+
 salvo il caso dell’art. 202.
 C. Decreto di accusa
 I. Principio
-1. In generale52)
+1. In generale67)
 1
-Art. 207
-Il decreto di accusa formalizza il deferimento dell’accusato al giudice della Pretura penale in
+Art. 20768) Il decreto di accusa formalizza il deferimento dell’accusato al giudice della Pretura penale in
 materia di contravvenzioni, come pure per i delitti e i crimini, nei casi di lieve entità, quando il Procuratore
-pubblico ritiene adeguata la pena della detenzione non superiore a tre mesi, dell’arresto o della multa.53)
-2 54)
+pubblico ritiene adeguata la pena detentiva ﬁno a tre mesi, la pena pecuniaria ﬁno a novanta aliquote
+giornaliere o il lavoro di pubblica utilità fino a 360 ore.
+2 69)
 …
-3Con il decreto di accusa possono essere inﬂitte le pene accessorie (art. da 51 a 56 CPS) e pronunciate le
-misure previste dagli art. 58-61 CPS, riservato l’art. 104 cpv. 2 CPS per le contravvenzioni.
-4Non possono essere pronunciate, sotto pena di nullità, pene privative di libertà né revoca della
-sospensione condizionale di una precedente condanna, senza che l’accusato sia stato informato del diritto
-di essere interrogato dal Procuratore pubblico.
+3
+Con il decreto di accusa possono essere pronunciate le misure previste dagli art. 67b-73 CPS.
+4
+Non possono essere pronunciate, sotto pena di nullità, pene detentive né revoche della sospensione
+condizionale delle stesse, senza che l’accusato sia stato informato del diritto di essere interrogato dal
+Procuratore pubblico.
 2. Semplificazione della procedura
-Art. 207a55)
+Art. 207a70)
 Il decreto di accusa può essere formulato a qualsiasi stadio del procedimento, in ispecie:
 a) dopo le informazioni preliminari, senza promuovere l’accusa e senza procedere all’istruzione formale;
 b) prima della chiusura dell’istruzione formale, senza procedere alle formalità degli art. 196 e 197.
@@ -1676,7 +1668,7 @@ Art. 208 1Il decreto di accusa deve indicare oltre a quanto previsto dall’art.
 a) la proposta della pena e della sua eventuale sospensione condizionale;
 b) l’eventuale indennizzo alla parte civile;
 c) l’eventuale proposta di revoca della sospensione condizionale di una precedente condanna;
-d) le eventuali pene accessorie o misure previste dagli art. 51-56 e 58-61 CPS;
+d) le eventuali misure previste dagli art. 67b-73 CPS; 71)
 e)
 l’avvertenza che le proposte del decreto di accusa si riterranno accettate ed acquisteranno forza di
 cosa giudicata se l’accusato o la parte civile non avranno presentato al Procuratore pubblico
@@ -1693,33 +1685,36 @@ Art. 210 1L’opposizione non deve essere motivata.
 3L’opposizione può essere ritirata ﬁnché non sia stata pronunciata la sentenza del giudice di prima istanza.
 Rimane riservata l’attribuzione delle spese dalla stessa cagionate.
 V. Trasmissione
-1Se viene interposta opposizione, il Procuratore pubblico trasmette senza indugio il decreto di
+1
 Art. 211
-accusa con l’incarto dell’istruzione formale al giudice competente.
+Se viene interposta opposizione, il Procuratore pubblico trasmette senza indugio il decreto di
+accusa con l’incarto dell’istruzione formale alla Pretura penale.72)
 2
-Il Procuratore pubblico non è obbligato a presenziare al dibattimento.56)
+Il Procuratore pubblico non è obbligato a presenziare al dibattimento.73)
 3
-Se il Procuratore pubblico non intende presenziare al dibattimento deve notiﬁcarlo al giudice competente
-entro tre giorni dall’ordinanza sulle prove. 57)
-
+Se il Procuratore pubblico non intende presenziare al dibattimento deve notiﬁcarlo alla Pretura penale
+entro tre giorni dall’ordinanza sulle prove.74)
 VI. Ricorso
-1Contro il decreto di accusa è dato il ricorso per i motivi e secondo quanto disposto dagli art.
+1
 Art. 212
-201-205, applicati per analogia, senza contemporanea trasmissione al giudice competente, ritenuto che la
-Camera dei ricorsi penali ritrasmette sempre gli atti al Procuratore pubblico.
+Contro il decreto di accusa è dato il ricorso per i motivi e secondo quanto disposto dagli art.
+201-205, applicati per analogia, senza contemporanea trasmissione alla Pretura penale, ritenuto che la
+Camera dei ricorsi penali ritrasmette sempre gli atti al Procuratore pubblico. 75)
 2Il ricorso sospende la decorrenza dei termini per la presentazione dell’opposizione.
 D. Rinvio a giudizio secondo il diritto
 penale amministrativo
 1Il rinvio a giudizio dell’amministrazione federale in causa tiene luogo di atto o decreto di
 Art. 213
 accusa.
+
 2Sono riservate le disposizioni speciali degli art. 73 e seguenti della legge federale sul diritto penale
+
 amministrativo.
 CAPITOLO II
 Abbandono
 A. Abbandono del procedimento
-I. Contenuto e forma del decreto 58)
-Art. 21459) 1Se, dopo compiuta l’istruzione, il Procuratore pubblico non ritiene di presentare l’atto o il
+I. Contenuto e forma del decreto 76)
+Art. 21477) 1Se, dopo compiuta l’istruzione, il Procuratore pubblico non ritiene di presentare l’atto o il
 decreto di accusa, egli pronuncia l’abbandono del procedimento penale.
 2Il decreto di abbandono può essere notiﬁcato senza motivazione, menzionando che l’accusato e la parte
 civile possono richiederla entro dieci giorni; in tal caso, per la parte civile, il termine del rimedio di cui all’art.
@@ -1754,15 +1749,16 @@ competente, con decreto non motivato.
 2Gli incombenti di accusa sono assunti dal Procuratore pubblico diverso da quello che ha pronunciato
 l’abbandono.
 4. Decreto di accusa
-1Se l’accusa è ammessa e se è adeguata la pena della detenzione non superiore a tre mesi,
+1
 Art. 219
-dell’arresto o della multa, la Camera dei ricorsi penali può trasformare l’atto di accusa in decreto di accusa.
+Se l’accusa è ammessa e se è adeguata la pena detentiva ﬁno a tre mesi, la pena pecuniaria
+ﬁno a novanta aliquote o il lavoro di pubblica utilità ﬁno a 360 ore, la Camera dei ricorsi penali può
+trasformare l’atto di accusa in decreto di accusa.78)
 2In tal caso gli atti sono trasmessi con decreto non motivato al Procuratore pubblico competente secondo
 l’art. 218 cpv. 2, affinché proceda come agli art. 208 e 209.
 IV. Crescita in giudicato
 Art. 220 1Il decreto di abbandono ha forza di cosa giudicata.
 2È riservata la revoca.
-
 B. Revoca del decreto di abbandono
 I. Proposta
 1Quando si scoprono fatti o mezzi di prova rilevanti, non emersi nell’istruzione formale e ﬁnché
@@ -1771,10 +1767,12 @@ l’azione penale non sia prescritta, il Procuratore pubblico e la parte civile 
 ricorsi penali la revoca del decreto di abbandono.
 2Non è ammessa revoca in caso di contravvenzioni.
 II. Osservazioni
+
 1La proposta di revoca è intimata alle parti con il termine di dieci giorni per presentare
 Art. 222
 osservazioni.
 2Se la Camera dei ricorsi penali accerta pericolo di collusione, non si fa luogo a scambio di allegati.
+
 III. Decisione
 1Ammessa la revoca, con decreto non motivato, il procedimento viene riassunto allo stadio
 Art. 223
@@ -1800,7 +1798,8 @@ C. Assessori-giurati
 Art. 226
 all’accusato che nei processi davanti alle Assise correzionali può rinunciarvi, con l’accordo del difensore e
 del Procuratore pubblico.
-2Si procede in seguito a norma di legge organica giudiziaria civile e penale.
+2
+Si procede in seguito a norma della legge sull’organizzazione giudiziaria. 79)
 3La rinuncia può avvenire anche dopo l’estrazione e sino all’apertura del dibattimento.
 D. Notifica di prove
 I. In generale
@@ -1822,7 +1821,6 @@ II. Riserva
 1Prove possono sempre essere chieste o prodotte oltre i termini dell’articolo precedente e sino
 Art. 228
 alla chiusura dell’istruttoria dibattimentale, ritenuto che -salvo rilevanza e novità- la parte proponente non
-
 può prevalersi delle conseguenze della ritardata notifica.
 2Sull’ammissibilità della richiesta formulata al dibattimento decide la Corte, che ha pure la facoltà di
 assumere prove non precedentemente notificate o ammesse.
@@ -1832,6 +1830,7 @@ Art. 229
 presenziare al dibattimento, se sono fatte valere preminenti ragioni.
 2L’istanza deve essere presentata entro dieci giorni dall’intimazione dell’ordinanza di cui all’art. 224 cpv. 1.
 3Può ancora essere presentata sino all’apertura del dibattimento, entro dieci giorni dall’insorgere di nuovi
+
 motivi.
 4L’assenza non può essere autorizzata senza il consenso di tutte le parti, se l’istanza è presentata dopo
 l’intimazione delle citazioni al processo. In tal caso, una decisione negativa non può essere impugnata.
@@ -1882,7 +1881,6 @@ Art. 235
 polizia.
 2Iniziato il dibattimento, il presidente ordina le misure opportune per impedire che l’accusato a piede libero
 si allontani durante le interruzioni.
-
 II. Misure disciplinari nei suoi confronti
 1Se l’accusato si comporta in modo da turbare il regolare svolgimento dell’udienza, e vi persiste
 Art. 236
@@ -1891,7 +1889,9 @@ senza la sua presenza.
 2Il provvedimento può essere revocato ad istanza del difensore.
 E. Rinvio e sospensione del dibattimento
 Art. 237 1Sulla domanda di rinvio o di sospensione del dibattimento decide la Corte.
+
 2Il rinvio e la sospensione possono essere accordati solo per tempo determinato e per uno dei motivi
+
 seguenti:
 a) malattia o grave impedimento dell’accusato o del suo difensore;
 b) malattia od altro grave impedimento a comparire di un testimone o perito o della parte lesa citata come
@@ -1941,16 +1941,15 @@ Art. 243
 periti, nell’ordine stabilito dal presidente, incominciando, di regola, da quelli presentati con l’atto di accusa.
 2I testimoni ed i periti di accusa sono interrogati dapprima dal Procuratore pubblico, poi dalla parte civile,
 infine dal difensore.
-
 3Il difensore ha tuttavia il diritto di interrogarli prima della parte civile.
 4I testimoni ed i periti notiﬁcati dalla parte civile sono sentiti in seguito, interrogati prima da essa, poi dal
-
 Procuratore pubblico e infine dal difensore.
 5Il difensore interroga per primo i testimoni e periti notificati dalla difesa.
 6Il presidente ed i membri della Corte hanno facoltà di rivolgere domande all’accusato, alla parte lesa, ai
 testimoni e ai periti.
 7L’accusato ha la facoltà di rivolgere direttamente delle domande.
 III. Confronto fra testimoni
+
 Art. 244 1Il presidente può ordinare il confronto di testimoni quando le loro deposizioni non concordino su
 circostanze rilevanti.
 2I testimoni e i periti non possono allontanarsi se non quando siano stati licenziati dal presidente.
@@ -2001,7 +2000,6 @@ del dibattimento, perché si faccia luogo alla presentazione di un nuovo atto d�
 pari tempo l’accusato, posto in grado, prima della discussione, di difendersi dalla imputazione più grave,
 rinuncia al rimando.
 4Lo stesso avviene quando, nel corso del dibattimento, l’accusato risulta colpevole di altro reato non
-
 contemplato nell’atto di accusa.
 N. Arringhe e conclusioni delle parti
 1Esaurita l’assunzione delle prove, il Procuratore pubblico fa la sua esposizione intorno
@@ -2012,6 +2010,7 @@ il presidente può autorizzare un difensore a replicare all’arringa di un altr
 3Il Procuratore pubblico prende conclusioni sulla questione della colpevolezza e della pena. La parte civile
 sulla colpevolezza e sul risarcimento dei danni. La difesa su tutti e tre i punti.
 4La parte civile non assistita al dibattimento da un avvocato può chiedere al Procuratore pubblico di prender
+
 conclusioni sul risarcimento dei danni.
 5Se vi sono più accusati e i loro difensori non si accordano sull’ordine della parola, il presidente lo stabilisce
 avendo riguardo alla gravità dell’accusa, per modo che il difensore del più gravemente accusato abbia per
@@ -2061,7 +2060,6 @@ Art. 256
 mezzo del verbale.
 2Il contenuto del verbale può essere impugnato soltanto con denuncia di falso.
 CAPITOLO III
-
 Sentenza
 A. Deliberazione della Corte
 I. Discussione e decisione
@@ -2072,7 +2070,9 @@ diritto, rispondendo ai quesiti.
 questioni della pena e del risarcimento. Tutti i membri della Corte devono votare su quest’ultime questioni,
 qualunque sia stata la loro opinione su quella di fatto. Prima votano gli assessori-giurati in ordine alfabetico,
 poi i giudici a latere. Il presidente vota per ultimo.
+
 3Nessun giudizio di condanna può essere pronunciato da una Corte di assise se non alla maggioranza dei
+
 suoi membri.
 4I dispositivi della sentenza sono redatti dal presidente e letti subito in seduta pubblica, alla presenza della
 Corte al completo, del Procuratore pubblico, dell’accusato e del difensore.
@@ -2111,20 +2111,18 @@ le considerazioni di diritto.
 Nei processi celebrati davanti alle Assise correzionali, la sentenza può essere notiﬁcata senza motivazione
 se l’accusato, il Procuratore pubblico e la parte civile vi rinunciano con notiﬁca scritta entro cinque giorni
 dalla comunicazione orale dei dispositivi; la rinuncia decade con la presentazione della dichiarazione di
-ricorso per cassazione.60)
+ricorso per cassazione.80)
 5
 Nei processi celebrati davanti al giudice della Pretura penale, la sentenza è notiﬁcata senza motivazione,
 riservata la facoltà dell’accusato, del Procuratore pubblico e della parte civile di chiederla con notiﬁca scritta
-entro cinque giorni dalla comunicazione orale dei dispositivi.61)
+entro cinque giorni dalla comunicazione orale dei dispositivi.81)
 II. Sentenza di condanna
 Art. 261 La sentenza di condanna deve precisare:
 a)
 l’azione o l’omissione di cui l’accusato è ritenuto colpevole con la indicazione delle circostanze che
 motivano il titolo del reato e l’applicazione di una determinata sanzione penale;
-b) la pena, le misure di sicurezza, le pene accessorie e la revoca della sospensione condizionale a cui
-l’accusato viene condannato.
+b) la pena, le misure e la revoca della sospensione condizionale a cui l’accusato viene condannato. 82)
 III. Sentenza di assoluzione
-
 Art. 262
 La sentenza di assoluzione deve indicare nel dispositivo solo il proscioglimento dell’accusato
 dall’accusa.
@@ -2134,8 +2132,9 @@ dal presidente e dal segretario ed è intimata all’accusato, al suo difensore,
 parte civile entro venti giorni dalla comunicazione orale dei dispositivi, sotto pena di nullità.
 2
 Il termine di intimazione è di trenta giorni, sotto pena di nullità, per i dibattimenti che si svolgono con il
-concorso di assessori-giurati. 62)
+concorso di assessori-giurati. 83)
 V. Pubblicazione
+
 1Comunicati oralmente i dispositivi della sentenza, il presidente avverte le parti del diritto di
 Art. 264
 presentare per il suo tramite la dichiarazione di ricorso alla Corte di cassazione e revisione penale entro il
@@ -2145,11 +2144,12 @@ termine di cinque giorni.
 4
 Nei processi davanti alle Assise correzionali, il presidente, comunicati oralmente i dispositivi, avverte
 inoltre le parti che, entro il termine di cinque giorni, possono rinunciare ad esigere la motivazione della
-sentenza.63)
+sentenza.84)
 5
 Nei processi davanti al giudice della Pretura penale, quest’ultimo, comunicati oralmente i dispositivi,
 avverte inoltre le parti che, entro il termine di cinque giorni, possono chiedere la motivazione della
-sentenza.64)
+sentenza.85)
+
 CAPITOLO IV
 Pretese civili
 A. Indagini sul danno
@@ -2189,22 +2189,19 @@ La domanda diretta ad ottenere la restituzione degli oggetti sottratti è demand
 nei seguenti casi:
 a) se gli oggetti sono già passati nelle mani di un terzo estraneo al reato;
 b) se più danneggiati se ne contendono la proprietà;
-
-c)
-
-se il danneggiato non può fornire la prova sufficiente del suo diritto.
-
+c) se il danneggiato non può fornire la prova sufficiente del suo diritto.
 F. Assoluzione
 Art. 272 Se l’accusato è assolto, il giudice penale non pronuncia sulle pretese di risarcimento.
-CAPITOLO V65)
+CAPITOLO V86)
 Sentenza del giudice della Pretura penale sulla opposizione al decreto di accusa
 A. Atti preparatori del giudice
-della Pretura penale66)
-Art. 27367) Le disposizioni del titolo VIII, capitoli da I a IV, si applicano per analogia anche al giudice della
+della Pretura penale87)
+Art. 27388) Le disposizioni del titolo VIII, capitoli da I a IV, si applicano per analogia anche al giudice della
+
 Pretura penale, riservate le norme contrarie di legge.
 B. Dibattimento
 1
-Art. 27468) Nel giorno fissato dalla citazione, le parti compaiono per il dibattimento.
+Art. 27489) Nel giorno fissato dalla citazione, le parti compaiono per il dibattimento.
 2
 Se il Procuratore pubblico non intende presenziare al dibattimento, deve notiﬁcarlo al giudice e alle parti
 entro tre giorni dall’intimazione dell’ordinanza sulle prove.
@@ -2216,7 +2213,7 @@ C. Verbale
 Art. 275 1Il verbale dell’udienza è tenuto da un addetto alla cancelleria.
 2Il verbale deve contenere:
 a) il luogo e il giorno del dibattimento;
-b) il nome e il cognome del giudice, del Procuratore pubblico e del difensore; 69)
+b) il nome e il cognome del giudice, del Procuratore pubblico e del difensore; 90)
 c) la data e le conclusioni del decreto d’accusa;
 d) il nome dell’accusato e della parte civile;
 e) i nomi dei testimoni e dei periti assunti e l’elenco delle altre prove esperite;
@@ -2227,11 +2224,11 @@ D. Sentenza
 Art. 276
 Conclusa la discussione, il giudice emana la sentenza che è immediatamente comunicata
 verbalmente nei dispositivi e con esposizione dei motivi essenziali all’accusato, alla parte civile ed al
-Procuratore pubblico.70)
+Procuratore pubblico.91)
 2
 Il giudice avverte le parti del diritto di presentare per il suo tramite dichiarazione di ricorso alla Corte di
 cassazione e revisione penale entro il termine di cinque giorni e del diritto di richiedere, pure entro il termine
-di cinque giorni, la motivazione della sentenza. 71)
+di cinque giorni, la motivazione della sentenza. 92)
 3La sentenza motivata dev’essere intimata, sotto pena di nullità, entro venti giorni dalla comunicazione orale
 
 dei dispositivi, all’accusato, al suo difensore, alla parte civile e al Procuratore pubblico con l’indicazione del
@@ -2239,14 +2236,14 @@ rimedio di diritto e del termine entro il quale può essere proposto.
 4Il giudice pronuncia, secondo il suo libero apprezzamento, in base alle risultanze del dibattimento e degli
 atti.
 5La sentenza decide simultaneamente sulle spese del giudizio e sugli indennizzi alla parte civile.
-6 72)
+6 93)
 …
 E. Giudizio contumaciale
 1
 Art. 277
 Non comparendo l’accusato nel giorno fissato per il dibattimento, il giudice sente il denunciante,
 eventualmente il Procuratore pubblico, e, se presenti, i testimoni, i periti e il difensore, e giudica in
-contumacia in base alle risultanze degli atti.73)
+contumacia in base alle risultanze degli atti.94)
 2Degli atti processuali è tenuto verbale.
 3Il condannato in contumacia può, nel termine di sei mesi dalla emanazione della sentenza, presentare al
 giudice istanza per un nuovo giudizio.
@@ -2254,22 +2251,20 @@ giudice istanza per un nuovo giudizio.
 5Se l’accusato non si presenta nuovamente senza validi motivi o il nuovo dibattimento non può svolgersi
 regolarmente per motivi imputabili alla sua persona, il giudice non entra nel merito dell’istanza di nuovo
 giudizio e dichiara deﬁnitivamente valida la sentenza contumaciale; la citazione deve rendere edotto
-l’accusato sulle conseguenze della mancata comparsa ingiustificata.74)
+l’accusato sulle conseguenze della mancata comparsa ingiustificata.95)
 6
-
-6
-
 Il giudizio contumaciale di condanna diventa deﬁnitivo dopo sei mesi, a condizione che l’accusato abbia
 avuto conoscenza della citazione per il dibattimento; per le spese e per i risarcimenti, il giudizio è
-immediatamente esecutivo.75)
+immediatamente esecutivo.96)
 F. Rimedi di diritto
 1
 Art. 278
 Contro la sentenza del giudice della Pretura penale sono ammessi il ricorso per cassazione e
-la domanda di revisione.76)
+la domanda di revisione.97)
 2Sono applicabili le norme del titolo IX, capitolo III e IV.
 TITOLO IX
 Rimedi di diritto
+
 CAPITOLO I
 Competenze e procedura dinanzi al
 Giudice dell’istruzione e dell’arresto
@@ -2316,21 +2311,21 @@ dibattimento, salvo contraria disposizione di legge.
 3Salvo contraria disposizione speciale sono applicate le norme procedurali che seguono.
 B. Ricorso
 I. Modalità
-
 1Il ricorso è presentato alla Camera dei ricorsi penali entro dieci giorni dalla conoscenza della
 Art. 285
 decisione o del provvedimento rispettivamente ﬁntanto che dura l’omissione impugnata, in tante copie
 quante sono le parti più una per il giudice.
 2Non ha eﬀetto sospensivo, salvo che la legge disponga altrimenti o salvo contraria decisione del
 presidente della Camera dei ricorsi penali.
-
 II. Procedura
 Art. 286 1Il ricorso è intimato al Procuratore pubblico, alle altre parti interessate e —nel caso dell’art. 284
 cpv. 1 lett. c) –al presidente del Tribunale competente con un termine massimo di dieci giorni per
 presentare eventuali osservazioni.
 2Alla procedura ricorsuale è applicabile l’art. 283 cpv. 1.
+
 3All’udienza presenzia il presidente della Camera dei ricorsi penali o un giudice delegato, che la presiede.
 4La Camera dei ricorsi penali decide sollecitamente con sentenza scritta, con libero esame del fatto e del
+
 diritto.
 CAPITOLO III
 Cassazione
@@ -2376,7 +2371,6 @@ IV. Seduta pubblica
 1Entro dieci giorni della notiﬁca delle osservazioni o dalla scadenza infruttuosa del termine per
 Art. 292
 presentarle è facoltà di una parte di chiedere lo svolgimento del dibattimento pubblico davanti alla Corte di
-
 cassazione e revisione penale, che lo deve ordinare.
 2Il dibattimento può anche essere ordinato d’ufficio dalla Corte.
 3In ogni caso la Corte comunica alle parti la data della deliberazione.
@@ -2387,6 +2381,7 @@ alle altre parti per la risposta. Replica e duplica sono concesse soltanto in ca
 2Se sono stati interposti ricorsi per cassazione dal Procuratore pubblico e dalle parti, o da più accusati, il
 presidente decide l’ordine di parola.
 3Se è presente una sola parte, essa ha il diritto di esporre le sue ragioni.
+
 D. Giudizio
 I. In generale
 1Costatata la non comparsa o chiuso il dibattimento, la Corte procede alla deliberazione,
@@ -2396,8 +2391,9 @@ quale le vennero trasmessi il ricorso e gli atti.
 2La decisione è ﬁrmata al protocollo da tutti i membri della Corte e dal segretario. Se un membro è impedito
 di firmare, se ne indica il motivo.
 3La sentenza è redatta dal presidente o da un giudice da lui designato.
-4Il dispositivo della sentenza è comunicato per scritto alle parti entro quarantotto ore e diventa esecutivo da
-questa comunicazione. Se ne dà copia al Dipartimento delle istituzioni.
+4
+Il dispositivo della sentenza è comunicato per scritto alle parti entro quarantotto ore e diventa esecutivo da
+questa comunicazione. Se ne dà copia all’autorità di esecuzione della pena.98)
 5La sentenza completata con i motivi è notiﬁcata successivamente alle parti, al più tardi entro un mese dalla
 decisione.
 6Ogni sentenza della Corte di cassazione viene spedita in copia al presidente della Corte delle assise o al
@@ -2436,7 +2432,6 @@ b) quando dopo la sentenza ne sia stata pronunciata un’altra, inconciliabile c
 c) quando esistano fatti o mezzi di prova rilevanti che non erano noti al giudice penale nel primo processo
 (art. 397 CPS);
 d) quando la Corte europea dei diritti dell’uomo o il Comitato dei Ministri del Consiglio d’Europa ha accolto
-
 un ricorso individuale per violazione della Convenzione del 4 novembre 1950 per la salvaguardia dei
 diritti dell’uomo e delle libertà fondamentali o dei suoi protocolli e la riparazione è possibile soltanto
 mediante una revisione; in tal caso, la domanda di revisione deve essere presentata entro 90 giorni
@@ -2447,8 +2442,12 @@ Art. 300
 della condanna, dal Procuratore pubblico o dal condannato.
 2Veriﬁcandosi uno dei casi previsti dall’art. 299 lett. a), b) e c), il Procuratore pubblico è tenuto a presentare
 la domanda di revisione appena ne abbia avuto la notizia.
-3Dopo la morte del condannato, la domanda può essere presentata dal coniuge, dagli ascendenti e
-discendenti, dai fratelli e sorelle e da chiunque dimostri un interesse legittimo.
+3
+
+3
+
+Dopo la morte del condannato, la domanda può essere presentata dal coniuge, dal partner registrato, dagli
+ascendenti e discendenti, dai fratelli e sorelle e da chiunque dimostri un interesse legittimo.99)
 III. Procedimento per il giudizio della Corte
 1La domanda di revisione con gli atti a cui si appoggia è diretta al presidente della Corte di
 Art. 301
@@ -2464,10 +2463,11 @@ IV. Giudizio sul merito
 1
 Art. 302
 Se la domanda di revisione è accolta, la Corte rimette il giudizio alle Assise competenti
-secondo l’atto di accusa, costituite da altri giudici e giurati, o a un altro giudice della Pretura penale.77)
-2Se viene accolta una domanda di revisione di un decreto di accusa cresciuto in giudicato, la Corte
-trasmette gli atti al Procuratore pubblico competente in via di supplenza secondo l’art. 55 della legge
-organica giudiziaria civile e penale.
+secondo l’atto di accusa, costituite da altri giudici e giurati, o a un altro giudice della Pretura penale.100)
+2
+Se viene accolta una domanda di revisione di un decreto di accusa cresciuto in giudicato, la Corte
+trasmette gli atti al Procuratore pubblico competente in via di supplenza secondo l’art. 66 della legge
+sull’organizzazione giudiziaria.101)
 2. Senza rinvio
 1Se il condannato a favore del quale è stata domandata la revisione è morto, la Corte decide
 Art. 303
@@ -2496,7 +2496,6 @@ II. Riassunzione del procedimento
 Art. 307 1Ammessa la revisione della sentenza di assoluzione, il procedimento viene riassunto allo stadio
 d’istruzione.
 2La domanda di revisione respinta una volta non può essere rinnovata per lo stesso motivo.
-
 TITOLO X
 Procedimenti speciali
 CAPITOLO I
@@ -2507,12 +2506,18 @@ I. Citazione edittale
 Art. 308
 Il presidente della Corte d’assise, ricevuto l’atto di accusa, ordina una pubblicazione che deve
 contenere:
-a) nome, cognome, età, luogo di nascita, condizione e professione dell’accusato;
-b) l’indicazione del reato portato dall’atto di accusa;
+
+a)
+b)
 c)
+d)
+
+nome, cognome, età, luogo di nascita, condizione e professione dell’accusato;
+l’indicazione del reato portato dall’atto di accusa;
 l’intimazione all’accusato di comparire davanti alle Assise entro il termine ﬁssato, non minore di un
 mese e non maggiore di sei mesi;
-d) la comminatoria che, in caso di non comparsa, si procederà al giudizio contumaciale.
+la comminatoria che, in caso di non comparsa, si procederà al giudizio contumaciale.
+
 2. Pubblicazione
 Art. 309
 La citazione viene aﬃssa nel luogo di dimora ultima dell’accusato e pubblicata per due volte nel
@@ -2559,74 +2564,78 @@ revoca della sentenza contumaciale.
 pubblico dibattimento e può prorogare i termini aﬃnché l’accusato abbia il tempo occorrente alla
 preparazione della sua difesa.
 5
-
-5
-
 Se l’accusato non si presenta nuovamente senza validi motivi o il nuovo dibattimento non può svolgersi
 regolarmente per motivi imputabili alla sua persona, la Corte d’assise non entra nel merito dell’istanza di
 nuovo giudizio e dichiara deﬁnitivamente valida la sentenza contumaciale; la citazione deve rendere edotto
-l’accusato sulle conseguenze della mancata comparsa ingiustificata.78)
+l’accusato sulle conseguenze della mancata comparsa ingiustificata.102)
 CAPITOLO II
-Procedura abbreviata79)
+Procedura abbreviata103)
 A. Istanza di procedura abbreviata
+
 1L’accusato può chiedere a qualsiasi stadio del procedimento, prima dell’emanazione
-Art. 316a80)
+Art. 316a104)
 dell’atto di accusa, che si proceda nei suoi confronti con procedura abbreviata; l’istanza deve essere ﬁrmata
 anche dal difensore.
 2Il Procuratore pubblico decide discrezionalmente e senza obbligo di motivazione se respingere o dare
 seguito alla domanda.
+
 B. Informazione alle parti lese
 1Se il Procuratore pubblico ritiene di dare seguito all’istanza, ne informa le parti lese e le
-Art. 316b81)
+Art. 316b105)
 eventuali parti civili, ﬁssando un termine di dieci giorni per presentare le loro domande di risarcimento, con
 l’avvertenza che, in caso di silenzio, verranno demandate al foro civile.
 2Sono riservati i diritti delle vittime di reati che ledono direttamente l’integrità fisica, sessuale o psichica.
 C. Atto di accusa
 I. Principio
 1Se il Procuratore pubblico ritiene opportuna la procedura abbreviata, formula l’atto di
-Art. 316c82)
+Art. 316c106)
 accusa in base alle informazioni raccolte, senza far capo alle formalità previste dagli art. 196 e 197.
 2Ottenuto il consenso delle parti, il Procuratore pubblico - con l’atto di accusa - deferisce formalmente
 l’accusato alla Corte delle Assise correzionali.
 Contenuto
-1L’ atto di accusa deve indicare, oltre a quanto previsto dall’art. 200 cpv. 1:
-Art. 316d83)
-a) una proposta di pena superiore a tre mesi e non superiore a tre anni di detenzione e la sua eventuale
-sospensione condizionale;
-b) l’eventuale multa;
+1
+Art. 316d107)
+L’atto di accusa deve indicare, oltre a quanto previsto dall’art. 200 cpv. 1:
+a)
+una proposta di pena detentiva superiore a tre mesi e non superiore a tre anni, di pena pecuniaria
+superiore a novanta aliquote giornaliere o di lavoro di pubblica utilità superiore a 360 ore e la loro
+eventuale sospensione condizionale;
+b) …
 c) l’eventuale indennizzo alla parte civile;
 d) l’eventuale proposta di revoca della sospensione condizionale di una precedente condanna;
-e) le eventuali proposte di misure di sicurezza, pene accessorie o altre misure.
+e) le eventuali proposte di misure. 108)
 2All’atto di accusa devono essere allegati gli atti del procedimento, come pure le dichiarazioni di consenso
 dell’accusato, del suo difensore e delle parti civili; tali dichiarazioni devono contenere l’avvertenza che esse
 non sono revocabili.
 D. Dibattimento
 I. Atti preparatori
-Art. 316e84)
-Il presidente della Corte competente notifica l’atto di accusa entro tre giorni dalla ricevuta
-all’accusato, al suo difensore e alla parte civile, ﬁssando il dibattimento di regola entro venti giorni da
-quando l’atto di accusa gli è stato trasmesso.
+Art. 316e109)
+Il presidente della Corte competente notiﬁca l’atto di accusa entro tre giorni dalla
+ricevuta all’accusato, al suo difensore e alla parte civile, ﬁssando il dibattimento di regola entro venti giorni
+da quando l’atto di accusa gli è stato trasmesso.
 II. Svolgimento
-Art. 316f85) 1Il dibattimento è diretto dal presidente senza la partecipazione degli assessori-giurati; al
-dibattimento devono essere presenti il Procuratore pubblico, l’accusato e il difensore e, solo se lo
+1Il dibattimento è diretto dal presidente senza la partecipazione degli assessori-giurati;
+Art. 316f110)
+al dibattimento devono essere presenti il Procuratore pubblico, l’accusato e il difensore e, solo se lo
 desiderano, le parti civili e i loro patrocinatori.
 2Il presidente procede all’interrogatorio dell’accusato e all’esame degli atti e decide immediatamente, senza
 assumere altre prove e senza far procedere alle arringhe.
 E. Sentenza
 1Il presidente valuta liberamente la legalità e l’opportunità della procedura abbreviata,
-Art. 316g86)
+Art. 316g111)
 come pure il fondamento e l’adeguatezza di fatto e di diritto dell’atto di accusa e delle proposte di pena.
 2Il presidente comunica il suo giudizio alle parti seduta stante e ne espone verbalmente i motivi essenziali.
 3In caso di conferma dell’atto di accusa, il dispositivo viene intimato alle parti entro dieci giorni.
-4In caso contrario, gli atti vengono rinviati al Procuratore pubblico competente in via di supplenza secondo
-l’art. 55 LOG per la riattivazione del procedimento secondo la procedura ordinaria.
-
+4
+In caso contrario, gli atti vengono rinviati al Procuratore pubblico competente in via di supplenza secondo
+l’art. 66 della legge sull’organizzazione giudiziaria per la riattivazione del procedimento secondo la
+procedura ordinaria.112)
 5Contro la sentenza non è dato il rimedio del ricorso per cassazione.
-
-CAPITOLO III87)
+CAPITOLO III113)
 Indennità
 A. Diritto all’indennità
 I. Dell’accusato
+
 Art. 317
 L’accusato prosciolto ha diritto a un’indennità nella forma della rifusione delle spese di
 patrocinio, del risarcimento dei danni materiali e della riparazione del torto morale.
@@ -2639,16 +2648,14 @@ inferiore a quella subita, il condannato ha diritto a un’indennità ai sensi d
 B. Motivi di riduzione e
 di esclusione del danno
 1
-Art. 319a88)89)
-L’indennità può essere negata o ridotta nel caso di colpa grave esclusiva o concolpa
+Art. 319a114)115) L’indennità può essere negata o ridotta nel caso di colpa grave esclusiva o concolpa
 dell’accusato prosciolto; egli deve fare quanto nelle sue possibilità per contenere il danno.
 2
 La rifusione delle spese di patrocinio è limitata a quelle necessarie e proporzionate.
 C. Procedura
 I. Autorità competente
 1
-Art. 319b90)91)
-L’accusato prosciolto deve promuovere l’azione davanti alla Camera dei ricorsi penali;
+Art. 319b116)117) L’accusato prosciolto deve promuovere l’azione davanti alla Camera dei ricorsi penali;
 l’azione è diretta contro lo Stato, che può farsi rappresentare da propri funzionari.
 2
 La Camera dei ricorsi penali decide sull’ammissibilità e sull’ammontare dell’indennità, applicando a titolo
@@ -2656,7 +2663,7 @@ suppletivo i principi della responsabilità civile.
 3
 Gli accordi tra le parti sul versamento di indennità sono giuridicamente validi solo se ratiﬁcati dalla Camera
 dei ricorsi penali.
-II. Termini92)
+II. Termini118)
 1
 Art. 320
 La domanda d’indennità ai sensi dell’art. 317 deve essere presentata entro un anno
@@ -2667,12 +2674,11 @@ accerta l’illegalità della detenzione.
 3
 La domanda d’indennità ai sensi dell’art. 319 deve essere presentata entro un anno dalla sentenza
 emanata a seguito della revisione.
-4-5 93)
+4-5 119)
 …
 III. Norme procedurali
 1
-Art. 320a94)95)
-La Camera dei ricorsi penali ﬁssa il termine per la presentazione della risposta; la
+Art. 320a120)121) La Camera dei ricorsi penali ﬁssa il termine per la presentazione della risposta; la
 mancata presentazione della risposta e la presentazione di una risposta generica non precludono lo Stato
 dagli ulteriori atti procedurali e non equivalgono all’ammissione dei fatti addotti nella petizione.
 2
@@ -2690,46 +2696,31 @@ Il codice di procedura civile e la legge sulla tariﬀa giudiziaria si applicano
 atti, per l’assunzione delle prove e per le spese e le ripetibili.
 6
 Nell’ambito della procedura va sentito il Procuratore pubblico.
-D. Successione nel diritto 96)
+D. Successione nel diritto 122)
 Art. 321 In caso di morte dell’avente diritto, l’azione passa ai suoi eredi.
-E. Regresso97)
-
+E. Regresso123)
 Art. 322
 Il denunciante, il querelante, la parte civile e il coaccusato possono essere condannati a
 rimborsare in tutto o in parte l’indennità allo Stato, se il procedimento è stato cagionato da loro dolo o
 negligenza grave; il giudizio spetta all’autorità che ha accordato l’indennità.
-F. Indennità alla parte lesa 98)
+F. Indennità alla parte lesa 124)
 1
-Art. 32399) L’assegnazione di un’indennità alla parte lesa in conformità dell’art. 60 CPS è decretata:
+Art. 323125) L’assegnazione di un’indennità alla parte lesa in conformità dell’art. 73 CPS è decretata:
 a)
 dal presidente del Tribunale penale cantonale se il reato è di competenza della Corte delle assise
+
 criminali o della Corte delle assise correzionali;
-b) dal giudice della Pretura penale negli altri casi; 100)
-c) …101)
+b) dal giudice della Pretura penale negli altri casi;
+c) …
 2
-L’istanza è presentata per scritto; è notiﬁcata al Dipartimento delle istituzioni ed al condannato per le loro
-osservazioni da presentare entro il termine di dieci giorni.
-CAPITOLO IV102)
+L’istanza è presentata per scritto; è notiﬁcata all’autorità designata dal Consiglio di Stato ed al condannato
+per le loro osservazioni da presentare entro il termine di dieci giorni.
+CAPITOLO IV126)
 Riabilitazione, grazia e casellario giudiziale
-A. Riabilitazione
-I. Competenza
-Art. 324103) Il giudizio sulla domanda di riabilitazione (art. 77-81 CPS) è di competenza del presidente del
-Tribunale penale cantonale.
-II. Istanza e procedura
-1L’istanza di riabilitazione è presentata al presidente del Tribunale penale cantonale ed è
-Art. 325
-accompagnata dalla sentenza di condanna.
-2La domanda è trasmessa al Procuratore pubblico che presenta il suo avviso.
-3l presidente assume d’ufficio le necessarie informazioni.
-III. Notificazione del giudizio
-1Se il giudice pronuncia la riabilitazione, una copia della decisione è trasmessa al municipio del
-Art. 326
-comune di domicilio del riabilitato.
-2La decisione di riabilitazione è comunicata al riabilitato, il quale può farla pubblicare nel Foglio ufficiale.
-IV. Spese
-Art. 327
-Le spese sono sopportate dal richiedente. Tuttavia il giudice può esonerarlo dal pagamento
-dalle stesse.
+A. …
+Art. 324
+…127)
+Art. 325-327 …128)
 B. Grazia
 Art. 328
 
@@ -2737,224 +2728,224 @@ Il diritto di grazia è esercitato dal Gran Consiglio ed è disciplinato da una 
 
 C. Casellario giudiziale
 1
-Art. 329104) Il Servizio di coordinamento cantonale in materia di casellario giudiziale è aggregato al
-Ministero pubblico.
+Art. 329129) Il Servizio di coordinamento cantonale in materia di casellario giudiziale è aggregato al
+Ministero pubblico e svolge i compiti attribuitigli dal diritto federale.
 2
-Il Servizio di coordinamento cantonale è l’autorità competente per la cancellazione d’uﬃcio (art. 41 cifra 4;
-art. 49 cifra 4, cpv. 2 CPS).
+…
 3Il Consiglio di Stato stabilisce per regolamento le norme di applicazione sul casellario giudiziale.
-CAPITOLO V105)
+CAPITOLO V130)
 Cauzione preventiva
 Competenza
-Art. 330 Il Giudice dell’istruzione e dell’arresto è l’autorità competente per esigere la cauzione preventiva
-da chi ha proferito la minaccia di commettere un crimine o un delitto, quando vi è motivo per temere che la
-minaccia venga attuata o quando una persona già condannata per un crimine o un delitto manifesta
-l’intenzione di ripeterlo (art. 57 CPS).
-CAPITOLO VI106)
+Art. 330131) Il Giudice dell’istruzione e dell’arresto è l’autorità competente per esigere la cauzione
+preventiva da chi ha proferito la minaccia di commettere un crimine o un delitto, quando vi è motivo per
+temere che la minaccia venga attuata o quando una persona già condannata per un crimine o un delitto
+manifesta l’intenzione di ripeterlo (art. 66 CPS).
+CAPITOLO VI132)
 Diritto penale amministrativo
 Autorità competenti
-1Quale agente uﬃciale che deve essere presente alle perquisizioni domiciliari eseguite in
+1
 Art. 331
-
-conformità degli art. 48 e 49 della legge federale sul diritto penale amministrativo è designato il sindaco o un
-membro del municipio del comune dove trovasi l’immobile.
-2Il Procuratore pubblico è l’autorità competente ad emanare l’ordine di arresto in conformità dell’art. 53 della
+Quale agente uﬃciale che deve essere presente alle perquisizioni domiciliari eseguite in conformità
+degli art. 48 e 49 della legge federale sul diritto penale amministrativo è designato il sindaco o un membro del
+municipio del comune dove trovasi l’immobile.
+2
+Il Procuratore pubblico è l’autorità competente ad emanare l’ordine di arresto in conformità dell’art. 53 della
 legge precitata. Sono riservate le competenze del Giudice dell’istruzione e dell’arresto.
 TITOLO XI
 Disposizioni speciali
-A. Designazione del medico specialista
-giusta l’art. 120 CPS
-1Il medico cantonale è competente per designare, in modo generale o caso per caso, i medici
+A. …
 Art. 332
-specialisti autorizzati a rilasciare il parere specialistico in vista dell’interruzione della gravidanza, in
-conformità dell’art. 120 del Codice penale svizzero.
-2Il Consiglio di Stato disciplina la procedura tramite regolamento.
-B. Patronato penale
-I. Organizzazione
-1L’istituto del patronato penale, secondo gli art. 47 e 379 CPS, è assicurato dal Servizio di
-Art. 333
-patronato penale del Cantone Ticino.
-2Il Servizio di patronato dipende direttamente dal Dipartimento delle istituzioni, che ne esercita la
-sorveglianza.
-3Per ogni persona sottoposta al patronato è designato un patrono.
-II. Trasferimento
-Art. 334
-Se la persona aﬃdata al patronato si trasferisce in un altro Cantone, il Servizio di patronato può
-chiedere al nuovo Cantone l’assunzione del mandato di patronato.
-III. Regolamento
-Art. 335 Il Consiglio di Stato stabilisce per regolamento l’organizzazione e le norme di funzionamento del
-Servizio di patronato.
+
+…133)
+
+B. Assistenza riabilitativa134)
+Art. 333135) L’istituto dell’assistenza riabilitativa secondo gli art. 93 e 376 CPS è assicurato dal Consiglio di
+Stato, il quale mediante regolamento ne disciplina l’organizzazione e le norme di funzionamento.
+Art. 334-335
+
+…136)
+
 C. Querela per il reato di trascuranza
 degli obblighi di mantenimento
-Art. 336
-I Dipartimenti cantonali delle istituzioni e delle opere sociali 107)sono le autorità designate a
-presentare querela per il reato di trascuranza degli obblighi di mantenimento previsto dall’art. 217 CPS.
+Art. 336137) Il Consiglio di Stato designa l’autorità competente a presentare querela per il reato di
+trascuranza degli obblighi di mantenimento previsto dall’art. 217 CPS.
 TITOLO XII
 Esecuzione dei giudizi
+
 A. In generale
-1Le sentenze, i decreti e gli ordini delle autorità in materia penale sono esecutivi in tutto il
+1
 Art. 337
+Le sentenze, i decreti e gli ordini delle autorità in materia penale sono esecutivi in tutto il
 Cantone. La loro esecuzione compete, salvo disposizioni diverse, ai magistrati, ai funzionari dell’ordine
 giudiziario e agli agenti di polizia, quando ne siano richiesti.
-2Per l’esecuzione delle pene inﬂitte dalle autorità della Confederazione o dei Cantoni valgono le disposizioni
-degli art. 352 e seguenti del CPS.
-B. Pene privative della libertà
-1Le pene privative della libertà sono scontate secondo le norme del Codice penale e delle leggi
-Art. 338
-speciali.
-2Il Dipartimento delle istituzioni è l’autorità competente per l’esecuzione delle pene e delle misure di cui agli
-art. 42, 43, 44 e 100 bis CPS.
-3Il Dipartimento è pure l’autorità competente per far eseguire per prima la misura o la pena che sembra più
-urgente o più appropriata, se vi è cumulo di misure a tenore degli art. 43, 44 o 100 bis CPS o se
-quest’ultime sono cumulate con un internamento a tenore dell’art. 42 CPS o con pene privative della libertà
-(art. 2 cpv. 8 OCP 1).
-C. Consiglio di vigilanza
-I. Competenze
-Art. 339 1Il Consiglio di vigilanza è l’autorità competente:
-a)
-a concedere e revocare la liberazione condizionale dei condannati; a stabilirne le condizioni; e a
-ricollocarli nello stabilimento (art. 38 CPS);
-b) a ordinare la cessazione dell’internamento, del collocamento in una casa di salute o di custodia e del
-
-trattamento ambulatorio di un condannato, quando non esista più la causa che ha dato luogo alla
-misura; la liberazione a titolo di prova dallo stabilimento o dal trattamento quando la causa della misura
-non sia completamente cessata (art. 43 cifra 4 CPS);
-c)
-a concedere e revocare la liberazione condizionale del condannato che dal giudice è stato internato
-quale delinquente abituale (art. 42 cifra 4 CPS);
-d) a concedere e revocare la liberazione condizionale del condannato collocato dal giudice in una casa di
-educazione al lavoro (art. 100 ter cifra 1 CPS), a decidere se la misura sia da togliere o da continuare,
-se le condizioni per la liberazione condizionale non sono ancora adempiute dopo tre anni di soggiorno
-nello stabilimento (art. 100 ter cifra 2 CPS), a far eseguire la misura in un penitenziario (art. 100 bis
-cifra 4 CPS);
-e) a ordinare la liberazione dei condannati collocati in un asilo per alcolizzati o tossicomani (art. 44 cifra 4
-cpv. 1 CPS) e la cessazione del trattamento ambulatorio, a concedere e revocare la liberazione
-condizionale di questi condannati (art. 44 cifra 4 cpv. 2 CPS, art. 45 cifra 3 CPS), a stabilirne le
-condizioni (art. 45 cifra 2 CPS) e a sottoporli al patronato (art. 44 cifra 4 cpv. 2 CPS);
-f)
-a decidere se e a quali condizioni l’espulsione del condannato liberato condizionalmente debba essere
-sospesa a titolo di prova (art. 55 cpv. 2 CPS) e a pronunciare la revoca di questo beneﬁcio (art. 55 cpv.
-4 CPS).
-2L’istanza di cessazione dell’internamento, del collocamento in una casa di cura o di custodia, in un asilo
-per alcolizzati o tossicomani, in una casa di educazione al lavoro, del trattamento ambulatorio di un
-condannato può essere presentata dall’interessato o dal Dipartimento delle istituzioni.
-3Il Consiglio di vigilanza esamina d’uﬃcio se e quando debba essere ordinata la liberazione condizionale o
-a titolo di prova (art. 45 cifra 1 CPS).
-4La domanda di revoca della liberazione condizionale può essere presentata dal Dipartimento delle
-istituzioni o dal Procuratore pubblico.
-5Per garantire l’espiazione della pena residua derivante dall’eventuale revoca della liberazione
-condizionale, il Consiglio di vigilanza può, se v’è il pericolo di fuga, chiedere alla Camera dei ricorsi penali,
-con istanza motivata, il mantenimento in carcere dell’interessato.108)
-6In caso di mantenimento della carcerazione, l’interessato può chiedere in ogni tempo, mediante istanza
-diretta al Consiglio di vigilanza, di essere messo in libertà provvisoria; la decisione negativa può essere
-impugnata mediante ricorso alla Camera dei ricorsi penali.109)
-II. Procedura
-1Nei procedimenti di fronte al Consiglio di vigilanza il condannato ha il diritto di essere sentito e
-Art. 340
-di esaminare gli atti; quest’ultima facoltà gli può essere negata solamente se vi si oppongono prevalenti
-interessi pubblici o privati.
 2
-Il condannato può valersi dell’assistenza di un difensore: sono applicabili le norme della Legge sul
-patrocinio d’ufficio e sull’assistenza giudiziaria concernenti l’accusato.110)
-3Il Consiglio di vigilanza decide dopo aver raccolto presso la direzione dello stabilimento le necessarie
-informazioni in merito al condannato.
-4All’esclusione e alla ricusa dei membri del Consiglio di vigilanza si applicano per analogia gli art. 40-46, ad
-eccezione dell’art. 40 lett. e); la domanda di ricusa viene trasmessa alla Camera dei ricorsi penali.111)
-5Le ulteriori modalità di funzionamento del Consiglio di vigilanza sono disciplinate dal Consiglio di Stato con
-regolamento.112)
-III. Ricorso
-1Contro le decisioni del Consiglio di vigilanza è ammesso il ricorso alla Camera dei ricorsi
-Art. 341
-penali; il ricorso è presentato in tre copie entro dieci giorni dalla conoscenza del provvedimento impugnato.
-2Il ricorso non ha eﬀetto sospensivo, salvo contraria decisione del presidente della Camera dei ricorsi
-penali.
-3Il ricorso è intimato al Consiglio di vigilanza con un termine massimo di dieci giorni per presentare
-eventuali osservazioni.
-4Per il rimanente è applicabile l’art. 286 cpv. 2, 3 e 4.
-D. Casi particolari
-I. art. 51 e 54 CPS
-1L’incapacità e l’ineleggibilità a membro di un’autorità o a funzionario oppure la interdizione di
-Art. 342
-esercitare una professione, un’industria e un commercio devono essere comunicate al Consiglio di Stato
-(art. 51 e 54 CPS).
-2Il Consiglio di vigilanza è l’autorità competente per decidere se e a quali condizioni il condannato liberato
-condizionalmente può esercitare a titolo di prova la sua professione, la sua industria o il suo commercio (art.
-
-54 cpv. 2 CPS) e per pronunciare la revoca di questo beneficio (art. 54 cpv. 4 CPS).
-II. Art. 53 CPS
-Art. 343
-La privazione dell’autorità parentale e della tutela o curatela deve essere comunicata al
-Dipartimento delle istituzioni, il quale provvede per l’esecuzione (art. 53 CPS).
-III. Art. 56 CPS
-Art. 344
-Il divieto di frequentare osterie deve essere pubblicato nel Foglio uﬃciale cantonale a cura del
-Dipartimento delle istituzioni (art. 56 CPS).
-IV. Pubblicazioni
-Art. 345
-Le pubblicazioni previste dagli art. 59 e 61 CPS sono fatte nel Foglio uﬃciale, salvo ordine
-differente del giudice.
-E. Multe
-Art. 346
-Ogni decisione di condanna a multa ﬁssa il termine di pagamento, il quale non può essere
-inferiore ad un mese, né superiore a tre mesi e decorre dal giorno in cui la decisione è cresciuta in
-giudicato.
-F. Competenze del presidente del Tribunale penale
-cantonale e del giudice della Pretura penale 113)
-Art. 347 1Il presidente del Tribunale penale cantonale è competente:
-a) a decretare la commutazione della multa in arresto;
-b) a concedere al condannato la facoltà di pagare la multa a rate e a fissarne l’importo e le scadenze;
-c) ad ammettere il condannato al riscatto della multa con il lavoro libero eseguito per lo Stato o per un
-comune;
-d)
-a escludere la commutazione della multa in arresto quando l’esclusione è richiesta a sentenza
-pronunciata;
-e) a revocare l’espulsione decretata con sentenza penale;
+Per l’esecuzione delle pene inﬂitte dalle autorità della Confederazione o dei Cantoni valgono le disposizioni
+degli art. 356 e seguenti del CPS.138)
+B. Pene detentive139)
+1
+Art. 338140) Le pene detentive sono scontate secondo le norme del Codice penale e delle leggi speciali.
+2
+Il Consiglio di Stato è l’autorità competente per l’esecuzione delle pene e delle misure di cui agli art. 59, 60,
+61, 63 e 64 CPS.
+3 141)
+…
+C. Giudice dell’applicazione della pena
+I. Competenze142)
+1
+Art. 339143) Il Giudice dell’applicazione della pena è competente:
+a)
+a sospendere, su istanza del condannato, l’esecuzione della pena detentiva sostitutiva della pena
+pecuniaria o della multa e decidere in sua vece sulla proroga del termine di pagamento, sulla riduzione
+dell’importo dell’aliquota giornaliera o della multa o sull’esecuzione di un lavoro di pubblica utilità (art.
+36 cpv. 3 CPS);
+b) a convertire il lavoro di pubblica utilità in una pena pecuniaria o in una pena detentiva (art. 39 cpv. 1
+CPS);
+c) a prolungare le misure terapeutiche stazionarie (art. 59 cpv. 4 e 60 cpv. 4 CPS);
+d) a sopprimere le misure terapeutiche stazionarie e a statuire sulla sorte del condannato (art. 62c cpv. 14 e 6 CPS);
+e)
+a prolungare il periodo di prova o il trattamento ambulatoriale; a sopprimere, a riorganizzare o a
+prolungare l’assistenza riabilitativa; a modiﬁcare le norme di condotta, a revocarle o a imporne di nuove
+(art. 46 cpv. 4 e 62 cpv. 4-6 CPS);
+a revocare la sospensione condizionale e ordinare il ripristino della misura o dell’internamento (art. 46
+cpv. 4, 64a cpv. 3 e 95 cpv. 5 CPS);
 f)
-a prorogare il termine di pagamento, accordare altre agevolazioni o, eventualmente, ridurre l’importo
-del credito dovuto per illecito profitto.
-2Nei casi di cui alle lett. b), c), d), e), il presidente decide su semplice istanza del condannato, sentito il
-preavviso del Procuratore pubblico, e nel caso della lett. f) sentito il preavviso dell’autorità di esecuzione
-delle pene.
+a prolungare il trattamento ambulatoriale e a statuire sull’esecuzione della pena sospesa (art. 63b
+CPS);
+g) ad adottare tutte le altre decisioni relative alla soppressione di una misura terapeutica stazionaria, di
+una misura terapeutica ambulatoriale o dell’internamento, segnatamente quelle previste negli art. 56
+cpv. 6, 57 cpv. 3, 62c cpv. 6 e 63a CPS;
+h) a concedere il primo congedo, sentita l’autorità di esecuzione della pena;
+i) ad adottare tutte le decisioni relative alla liberazione condizionale da una misura terapeutica stazionaria
+(art. 62 e 62d cpv. 1 CPS) o dall’internamento (art. 62d cpv. 2, 64a e il 64b CPS);
+j)
+ad adottare tutte le decisioni relative alla liberazione condizionale da una pena detentiva (art. 86, 87
+cpv. 1, 89 cpv. 2-4 e 95 cpv. 3-5 CPS);
+k)
+ad esercitare tutte le altre attribuzioni che il diritto federale riserva al giudice dopo la crescita in
+giudicato della sentenza penale, esclusi i casi in cui il diritto federale assegna espressamente la
+competenza al Tribunale che ha pronunciato la sentenza o che deve giudicare la nuova infrazione.
+2
+Le decisioni riservate dal diritto federale al giudice che ha statuito anteriormente sono di competenza del
+presidente della Corte qualora questa abbia giudicato con l’intervento degli assessori-giurati.
+II. Procedura
+1
+Art. 340144) Nei procedimenti di fronte al giudice dell’applicazione della pena il condannato ha il diritto di
+essere sentito e di esaminare gli atti; quest’ultima facoltà gli può essere negata solamente se vi si
+oppongono prevalenti interessi pubblici o privati.
+2
+Il condannato può valersi dell’assistenza di un difensore: sono applicabili le norme della legge sul
+patrocinio d’uﬃcio e sull’assistenza giudiziaria concernenti l’accusato; il giudice dell’applicazione della pena
+è competente a decidere sull’istanza di ammissione al patrocinio d’ufficio e al gratuito patrocinio.
 3
-Nei procedimenti dipendenti da decreto di accusa, le competenze previste dal presente articolo spettano al
-giudice della Pretura penale.114)
-G. Misure per gli anormali mentali
-Art. 348
-Nei casi contemplati dall’art. 43 CPS, la decisione di internamento, di collocamento in casa di
-salute o di custodia o di trattamento ambulatorio è di competenza:
+Il giudice dell’applicazione della pena decide su istanza del condannato o dell’autorità di esecuzione della
+pena.
+4
+Il giudice dell’applicazione della pena decide dopo aver raccolto presso la direzione dello stabilimento o
+altri enti le necessarie informazioni in merito al condannato a una pena detentiva, a una misura terapeutica
+stazionaria o all’internamento.
+5
+…
+III. Ricorso
+1
+
+1
+
+Art. 341145) Contro le decisioni del giudice dell’applicazione della pena il condannato e il Ministero
+pubblico possono interporre ricorso:
+a) alla Corte di cassazione e revisione penale nei casi dell’art. 339 cpv. 1 lett. a, b e k;
+b) alla Camera dei ricorsi penali nei casi dell’art. 339 cpv. 1 lett. c-j.
+2
+Il ricorso è presentato in tre copie entro dieci giorni dalla conoscenza del provvedimento impugnato.
+3
+Il ricorso non ha effetto sospensivo, salvo contraria decisione del presidente.
+4
+Il ricorso è intimato al giudice dell’applicazione della pena con un termine massimo di dieci giorni per
+presentare eventuali osservazioni.
+5
+Per il rimanente è applicabile per analogia l’art. 286 cpv. 2 e 3; per la procedura davanti alla Camera dei
+ricorsi penali è inoltre applicabile l’art. 286 cpv. 4; per la procedura davanti alla Corte di cassazione e
+revisione penale è inoltre applicabile l’art. 288.
+D. Competenza per il mantenimento
+della carcerazione146)
+1
+Art. 342147) Per garantire l’espiazione della pena residua derivante dall’eventuale revoca della liberazione
+condizionale, l’autorità di esecuzione della pena può, se v’è il pericolo di fuga, chiedere alla Camera dei
+ricorsi penali, con istanza motivata, il mantenimento in carcere dell’interessato.
+2
+In caso di mantenimento della carcerazione, l’interessato può chiedere in ogni tempo, mediante istanza
+diretta all’autorità di esecuzione della pena, di essere messo in libertà provvisoria; la decisione negativa può
+essere impugnata mediante ricorso alla Camera dei ricorsi penali.
+E. Commissione per l’esame
+dei condannati pericolosi
+I. Composizione e organizzazione148)
+1
+Art. 343149) È istituita la Commissione per l’esame dei condannati pericolosi, che è nominata dal Consiglio
+di Stato per un periodo di quattro anni.
+2
+Essa si compone di un giudice del Tribunale penale cantonale, di un procuratore pubblico, di un
+rappresentante dell’autorità di esecuzione della pena, di un rappresentante del settore della psichiatria e di
+un avvocato iscritto nel registro cantonale; per ogni membro è designato un supplente.
+3
+La Commissione si organizza da sé.
+II. Competenze150)
+1
+Art. 344151) La Commissione riferisce sulla personalità del condannato nei casi previsti dal diritto federale
+(art. 62d cpv. 2, 64b cpv. 2 e 75a cpv. 1 CPS).
+2
+Essa interviene su domanda del giudice dell’applicazione della pena e dell’autorità di esecuzione della
+pena.
+F. Casi particolari
+I. Art. 67 e 67a CPS152)
+1
+Art. 345153) L’interdizione dell’esercizio di una professione, di un’industria o di un commercio deve essere
+comunicata al Consiglio di Stato (art. 67 CPS).
+2
+Il giudice dell’applicazione della pena è l’autorità competente per decidere l’attenuazione e la soppressione
+dell’interdizione (art. 67a cpv. 3-5 CPS).
+II. Art. 67b CPS154)
+Art. 346155) Il divieto di condurre un veicolo a motore deve essere comunicato all’autorità designata dal
+Consiglio di Stato (art. 67b CPS).
+III. Pubblicazioni156)
+Art. 347157) Le pubblicazioni previste dagli art. 60 e 70 CPS sono fatte nel Foglio uﬃciale, salvo ordine
+differente del giudice.
+G. Misure nei casi di incapacità e di
+scemata imputabilità158)
+Art. 348159) Nei casi di incapacità e di scemata imputabilità ai sensi dell’art. 19 CPS, le misure previste
+negli art. 59-61, 63, 64, 67 e 67b CPS sono di competenza:
 a)
 della Corte o del magistrato giudicante in caso di assoluzione per impunibilità dell’agente o di
 condanna di persona di responsabilità scemata;
 b)
 del presidente del Tribunale penale cantonale in caso di decreto di abbandono del Procuratore
+
 pubblico per impunibilità dell’agente.
 H. Revoca della sospensione
 condizionale della pena
-Art. 349 1La revoca del beneficio della sospensione condizionale della pena secondo l’art. 41 cifra 3 CPS
-è pronunciata:
+1
+Art. 349160) La revoca del beneﬁcio della sospensione condizionale della pena secondo l’art. 46 CPS è
+pronunciata:
 a) dalla Corte delle assise o dal magistrato che giudica il crimine o il delitto commesso durante il periodo
 di prova;
-b) negli altri casi dal presidente del Tribunale penale cantonale se la condanna è stata pronunciata dalla
-Corte delle assise criminali o dalla Corte delle assise correzionali; dal giudice della Pretura penale se la
-condanna è stata da lui pronunciata o per decreto di accusa.115)
-2La proposta di revoca è presentata dal Procuratore pubblico nel caso di cui alla lett. a), dal Procuratore
-pubblico o dal Dipartimento delle istituzioni nei casi di cui alla lett. b) del primo capoverso. Il condannato
-deve essere diffidato a presentare le sue giustificazioni.
+b) negli altri casi dal giudice dell’applicazione della pena.
+2
+La proposta di revoca è presentata dal Procuratore pubblico nel caso di cui alla lett. a), dal Procuratore
+pubblico o dall’autorità di esecuzione della pena nei casi di cui alla lett. b) del primo capoverso. Il
+condannato deve essere diffidato a presentare le sue giustificazioni.
 I. Confisca
-Art. 350
-
 1
-
-Nei casi di cui agli art. 58 e 59 CPS, la conﬁsca è ordinata dalla Corte o dal giudice della
-Pretura penale. 116)
-2Quando la conﬁsca sia ordinata al di fuori di un procedimento che si conclude con un giudizio di merito, la
-
+Art. 350
+Nei casi di cui agli art. 69-72 CPS, la conﬁsca è ordinata dalla Corte o dal giudice della Pretura
+penale.161)
+2
+Quando la conﬁsca sia ordinata al di fuori di un procedimento che si conclude con un giudizio di merito, la
 competenza è del presidente del Tribunale penale cantonale; la domanda di conﬁsca è presentata dal
 Procuratore pubblico.
-3Nel caso di cui al cpv. 2, si applicano le norme della procedura civile; il tribunale può sempre assumere
+3
+Nel caso di cui al cpv. 2, si applicano le norme della procedura civile; il tribunale può sempre assumere
 prove d’ufficio.
-4Sono riservati i diritti particolari della parte lesa o di terzi giusta l’art. 59 CPS, da far valere nelle vie civili
-ordinarie.
+4
+Sono riservati i diritti particolari della parte lesa o di terzi giusta l’art. 70 CPS, da far valere nelle vie civili
+ordinarie.162)
 TITOLO XIII
 Disposizione transitoria
 Disposizione transitoria
@@ -2965,7 +2956,7 @@ compiuti.
 Entrata in vigore
 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel Bollettino
 ufficiale delle leggi e degli atti esecutivi.
-Il Consiglio di Stato ne stabilisce l’entrata in vigore. 117)
+Il Consiglio di Stato ne stabilisce l’entrata in vigore. 163)
 
 Pubblicato nel BU 1995, 483.
 
@@ -2992,62 +2983,61 @@ Art. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
 
 6)
 
-Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
+Lett. modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
 
 7)
 
-Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
+Art. abrogati dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
 
 8)
 
 Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
 
 9)
-
-Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
+Cpv. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6; precedente modiﬁca:
+BU 2002, 125.
 
 10)
 
-Cpv. modificato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
+Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
 
 11)
 
-Cpv. modificato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
+Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
 
 12)
 
-Cpv. modificato dalla L 16.9.2002; in vigore dall’8.11.2002 - BU 2002, 374.
+Lett. modificata dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 579.
 
 13)
-Art. abrogato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219; precedente modiﬁca: BU
-2002, 125.
+Cpv. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6; precedente modiﬁca:
+BU 2002, 125.
 14)
-
-Art. abrogati dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
-
+Cpv. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6; precedente modiﬁca:
+BU 2002, 125.
 15)
 
-Art. abrogati dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
+Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
 
 16)
-Art. abrogato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219; precedente modiﬁca: BU
-1997, 279.
+
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
 17)
 
-Art. abrogato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
+Cpv. modificato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
 
 18)
 
-Art. introdotto dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
+Cpv. modificato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
 
 19)
 
-Cpv. modificato dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
-
-20)
-
 Cpv. modificato dalla L 16.9.2002; in vigore dall’8.11.2002 - BU 2002, 374.
 
+20)
+Art. abrogato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219; precedente modiﬁca: BU
+2002, 125.
 21)
 
 Art. abrogato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
@@ -3057,39 +3047,38 @@ Art. abrogato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
 Art. abrogato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
 
 23)
-Art. abrogato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219; precedenti modiﬁche:
-BU 1997, 279; 1998, 424.
+Art. abrogato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219; precedente modiﬁca: BU
+1997, 279.
 24)
 
-Art. introdotto dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
+Art. abrogato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
 
 25)
 
-Cpv. modificato dalla L 2.6.2004; in vigore dal 1.1.2005 - BU 2004, 337.
+Art. introdotto dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
 
 26)
 
-Nota marginale modificata dalla L 2.6.2004; in vigore dal 1.1.2005 - BU 2004, 337.
+Cpv. modificato dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
 
 27)
 
-Art. modificato dalla L 2.6.2004; in vigore dal 1.1.2005 - BU 2004, 337.
+Cpv. modificato dalla L 16.9.2002; in vigore dall’8.11.2002 - BU 2002, 374.
 
 28)
 
-Art. introdotto dalla L 2.6.2004; in vigore dal 1.1.2005 - BU 2004, 337.
+Art. abrogato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
 
 29)
 
-Cpv. modificato dalla L 2.6.2004; in vigore dal 1.1.2005 - BU 2004, 337.
+Art. abrogato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
 
 30)
-
-Cpv. introdotto dalla L 2.6.2004; in vigore dal 1.1.2005 - BU 2004, 337.
-
+Art. abrogato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219; precedenti modiﬁche:
+BU 1997, 279; 1998, 424.
 31)
 
-Cpv. modificato dalla L 2.6.2004; in vigore dal 1.1.2005 - BU 2004, 337.
+Art. introdotto dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
 
 32)
 
@@ -3097,11 +3086,11 @@ Cpv. modificato dalla L 2.6.2004; in vigore dal 1.1.2005 - BU 2004, 337.
 
 33)
 
-Art. introdotto dalla L 2.6.2004; in vigore dal 1.1.2005 - BU 2004, 337.
+Nota marginale modificata dalla L 2.6.2004; in vigore dal 1.1.2005 - BU 2004, 337.
 
 34)
 
-Cpv. modificato dalla L 2.6.2004; in vigore dal 1.1.2005 - BU 2004, 337.
+Art. modificato dalla L 2.6.2004; in vigore dal 1.1.2005 - BU 2004, 337.
 
 35)
 
@@ -3109,322 +3098,496 @@ Art. introdotto dalla L 2.6.2004; in vigore dal 1.1.2005 - BU 2004, 337.
 
 36)
 
-Nota marginale modificata dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 61.
+Cpv. modificato dalla L 2.6.2004; in vigore dal 1.1.2005 - BU 2004, 337.
 
 37)
 
-Cpv. modificato dalla L 16.9.2002; in vigore dall’ 8.11.2002 - BU 2002, 374.
+Cpv. introdotto dalla L 2.6.2004; in vigore dal 1.1.2005 - BU 2004, 337.
 
 38)
 
-Nota marginale modificata dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+Cpv. modificato dalla L 2.6.2004; in vigore dal 1.1.2005 - BU 2004, 337.
 
 39)
 
-Art. modificato dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+Cpv. modificato dalla L 2.6.2004; in vigore dal 1.1.2005 - BU 2004, 337.
 
 40)
 
-Nota marginale modificata dalla L 22.2.2005; in vigore dal 15.4.2005 - BU 2005, 141.
+Art. introdotto dalla L 2.6.2004; in vigore dal 1.1.2005 - BU 2004, 337.
 
 41)
 
-Art. modificato dalla L 22.2.2005; in vigore dal 15.4.2005 - BU 2005, 141.
+Cpv. modificato dalla L 2.6.2004; in vigore dal 1.1.2005 - BU 2004, 337.
 
 42)
 
-Art. introdotto dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 61.
+Art. introdotto dalla L 2.6.2004; in vigore dal 1.1.2005 - BU 2004, 337.
 
 43)
 
-Art. introdotto dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 61.
+Cpv. abrogato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
 
 44)
 
-Nota marginale modificata dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 61.
+Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
 
 45)
 
-Frase modificata dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 61.
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
 
 46)
 
-Cpv. abrogato dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 61.
+Nota marginale modificata dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 61.
 
 47)
 
-Cpv. abrogato dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 61.
+Cpv. modificato dalla L 16.9.2002; in vigore dall’8.11.2002 - BU 2002, 374.
 
 48)
 
-Cpv. modificato dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 61.
+Lett. modificata dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 579.
 
 49)
 
-Cpv. modificato dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 61.
+Cpv. modificato dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 579.
 
 50)
 
-Art. abrogato dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 61.
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
 
 51)
 
-Art. modificato dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
 
 52)
 
-Nota marginale modificata dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+Lett. modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
 
 53)
 
-Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
+Nota marginale modificata dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
 
 54)
 
-Cpv. abrogato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
+Art. modificato dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
 
 55)
 
-Art. introdotto dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+Nota marginale modificata dalla L 22.2.2005; in vigore dal 15.4.2005 - BU 2005, 141.
 
 56)
 
-Cpv. introdotto dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
+Art. modificato dalla L 22.2.2005; in vigore dal 15.4.2005 - BU 2005, 141.
 
 57)
 
-Cpv. introdotto dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
+Art. introdotto dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 61.
 
 58)
 
-Nota marginale modificata dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+Art. introdotto dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 61.
 
 59)
 
-Art. modificato dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+Nota marginale modificata dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 61.
 
 60)
 
-Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
+Frase modificata dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 61.
 
 61)
 
-Cpv. introdotto dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
+Cpv. abrogato dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 61.
 
 62)
 
-Cpv. introdotto dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
+Cpv. abrogato dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 61.
 
 63)
 
-Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
+Cpv. modificato dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 61.
 
 64)
-Cpv. modiﬁcato dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 61; introdotta dalla L
-25.3.2002 - BU 2002, 125.
-65)
-
-Capitolo modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
-
-66)
-
-Nota marginale modificata dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
-
-67)
-
-Art. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
-
-68)
-
-Art. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
-
-69)
-
-Lett. modificata dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
-
-70)
-
-Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
-
-71)
-
-Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
-
-72)
-
-Cpv. abrogato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
-
-73)
 
 Cpv. modificato dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 61.
 
+65)
+
+Art. abrogato dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 61.
+
+66)
+
+Art. modificato dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+
+67)
+
+Nota marginale modificata dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+
+68)
+Art. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6; precedente modiﬁca:
+BU 2002, 125.
+69)
+
+Cpv. abrogato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
+
+70)
+
+Art. introdotto dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+
+71)
+
+Lett. modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+72)
+
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+73)
+
+Cpv. introdotto dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219.
+
 74)
-
-Cpv. modificato dalla L 8.11.2004; in vigore dal 31.12.2004 - BU 2004, 483.
-
+Cpv. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6; precedente modiﬁca:
+BU 2002, 219.
 75)
 
-Cpv. introdotto dalla L 8.11.2004; in vigore dal 31.12.2004 - BU 2004, 483.
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
 
 76)
 
-Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
+Nota marginale modificata dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
 
 77)
 
-Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
+Art. modificato dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
 
 78)
 
-Cpv. introdotto dalla L 8.11.2004; in vigore dal 31.12.2004 - BU 2004, 483.
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
 
 79)
 
-Sottotitolo introdotto dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
 
 80)
 
-Art. introdotto dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
 
 81)
 
-Art. introdotto dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+Cpv. introdotto dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
 
 82)
 
-Art. introdotto dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+Lett. modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
 
 83)
 
-Art. introdotto dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+Cpv. introdotto dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
 
 84)
 
-Art. introdotto dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
 
 85)
-
-Art. introdotto dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
-
+Cpv. modiﬁcato dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 61; introdotta dalla L
+25.3.2002 - BU 2002, 125.
 86)
 
-Art. introdotto dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+Capitolo modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
 
 87)
 
-Numero del capitolo modificato dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+Nota marginale modificata dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
 
 88)
 
-Art. introdotto dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 296.
+Art. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
 
 89)
-Norma transitoria (20 giugno 2006 - BU 2006, 297).
-La presente modificazione è applicabile a tutte le domande di indennità presentate dopo l’entrata in vigore.
-90)
-
-Art. introdotto dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 296.
-
-91)
-Norma transitoria (20 giugno 2006 - BU 2006, 297).
-La presente modificazione è applicabile a tutte le domande di indennità presentate dopo l’entrata in vigore.
-92)
-
-Nota marginale modificata dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 296.
-
-93)
-
-Cpv. abrogati dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 296.
-
-94)
-
-Art. introdotto dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 296.
-
-95)
-Norma transitoria (20 giugno 2006 - BU 2006, 297).
-La presente modificazione è applicabile a tutte le domande di indennità presentate dopo l’entrata in vigore.
-96)
-
-Nota marginale modificata dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 296.
-
-97)
-
-Nota marginale modificata dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 296.
-
-98)
-
-Nota marginale modificata dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 296.
-
-99)
-
-Art. modificato dalla L 26.6.2000; in vigore dal 2.11.2000 - BU 2000, 323.
-
-100)
-
-Lett. modificata dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 61.
-
-101)
-Lett. abrogata dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 61; introdotta dalla L
-25.3.2002 - BU 2002, 125.
-102)
-
-Numero del capitolo modificato dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
-
-103)
-
-Art. modificato dalla L 26.6.2000; in vigore dal 2.11.2000 - BU 2000, 323.
-
-104)
 
 Art. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
 
+90)
+
+Lett. modificata dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
+
+91)
+
+Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
+
+92)
+
+Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
+
+93)
+
+Cpv. abrogato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
+
+94)
+
+Cpv. modificato dalla L 16.12.2003; in vigore dal 13.2.2004 - BU 2004, 61.
+
+95)
+
+Cpv. modificato dalla L 8.11.2004; in vigore dal 31.12.2004 - BU 2004, 483.
+
+96)
+
+Cpv. introdotto dalla L 8.11.2004; in vigore dal 31.12.2004 - BU 2004, 483.
+
+97)
+
+Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
+
+98)
+
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+99)
+
+Cpv. modificato dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 579.
+
+100)
+
+Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
+
+101)
+
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+102)
+
+Cpv. introdotto dalla L 8.11.2004; in vigore dal 31.12.2004 - BU 2004, 483.
+
+103)
+
+Sottotitolo introdotto dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+
+104)
+
+Art. introdotto dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+
 105)
 
-Numero del capitolo modificato dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+Art. introdotto dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
 
 106)
 
-Numero del capitolo modificato dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+Art. introdotto dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
 
 107)
-La denominazione Dipartimento delle opere sociali è modiﬁcata in “Dipartimento della sanità e
-della socialità” DE del 12.3.2002 in vigore dal 15.3.2002 - BU 2002, 76.
+
+Art. introdotto dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+
 108)
 
-Cpv. introdotto dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
 
 109)
 
-Cpv. introdotto dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+Art. introdotto dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
 
 110)
 
-Cpv. modiﬁcato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 219; precedente modiﬁca:
+Art. introdotto dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
 
-BU 1998, 424.
 111)
 
-Cpv. modificato dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+Art. introdotto dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
 
 112)
 
-Cpv. introdotto dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
 
 113)
 
-Nota marginale modificata dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
+Numero del capitolo modificato dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
 
 114)
 
-Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
+Art. introdotto dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 296.
 
 115)
-Lett. modiﬁcata dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125; precedente modiﬁca:
-BU 2000, 323.
+Norma transitoria (20 giugno 2006 - BU 2006, 297).
+La presente modificazione è applicabile a tutte le domande di indennità presentate dopo l’entrata in vigore.
 116)
 
-Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 125.
+Art. introdotto dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 296.
 
 117)
+Norma transitoria (20 giugno 2006 - BU 2006, 297).
+La presente modificazione è applicabile a tutte le domande di indennità presentate dopo l’entrata in vigore.
+118)
+
+Nota marginale modificata dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 296.
+
+119)
+
+Cpv. abrogati dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 296.
+
+120)
+
+Art. introdotto dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 296.
+
+121)
+Norma transitoria (20 giugno 2006 - BU 2006, 297).
+La presente modificazione è applicabile a tutte le domande di indennità presentate dopo l’entrata in vigore.
+122)
+
+Nota marginale modificata dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 296.
+
+123)
+
+Nota marginale modificata dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 296.
+
+124)
+
+Nota marginale modificata dalla L 20.6.2006; in vigore dal 18.8.2006 - BU 2006, 296.
+
+125)
+Art. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6; precedenti modiﬁche:
+BU 2000, 323; BU 2002, 125; BU 2004, 61.
+126)
+
+Numero del capitolo modificato dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+
+127)
+Art. abrogato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6; precedente modiﬁca: BU
+2000, 323.
+128)
+
+Art. abrogati dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+129)
+Art. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6; precedente modiﬁca:
+BU 2002, 125.
+130)
+
+Numero del capitolo modificato dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+
+131)
+
+Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+132)
+
+Numero del capitolo modificato dalla L 8.10.1998; in vigore dal 1.1.1999 - BU 1998, 424.
+
+133)
+
+Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 508.
+
+134)
+
+Nota marginale modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+135)
+
+Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+136)
+
+Art. abrogati dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+137)
+Art. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6; precedente modiﬁca:
+BU 2002, 76.
+138)
+
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+139)
+
+Nota marginale modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+140)
+
+Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+141)
+
+Cpv. abrogato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+142)
+
+Nota marginale modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+143)
+Art. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6; precedente modiﬁca:
+BU 1998, 424.
+144)
+Art. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6; precedenti modiﬁche:
+BU 1998, 424; BU 2002, 219.
+145)
+
+Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+146)
+
+Nota marginale modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+147)
+
+Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+148)
+
+Nota marginale modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+149)
+
+Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+150)
+
+Nota marginale modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+151)
+
+Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+152)
+
+Nota marginale modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+153)
+
+Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+154)
+
+Nota marginale modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+155)
+
+Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+156)
+Nota marginale modiﬁcata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6; precedente
+modifica: BU 2002, 125.
+157)
+Art. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6; precedente modiﬁca:
+BU 2002, 125.
+158)
+
+Nota marginale modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+159)
+
+Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+160)
+Art. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6; precedenti modiﬁche:
+BU 2000, 323; BU 2002, 125.
+161)
+Cpv. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6; precedente modiﬁca:
+BU 2002, 125.
+162)
+
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 6.
+
+163)
 
 Entrata in vigore: 1° gennaio 1996 - BU 1995, 483.
