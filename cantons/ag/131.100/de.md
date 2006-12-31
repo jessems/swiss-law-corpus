@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "131.100"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/3458/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/3459/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1043"
 format: "pdf"
 ---
@@ -293,13 +293,15 @@ Bei Volksinitiativen und fakultativen Referenden teilen die Urheberkomitees ihre
 sie in seinen Abstimmungserläuterungen. Er kann ehrverletzende, wahrheitswidrige oder zu lange Äusserungen ändern oder zurückweisen. 1)
 5
 
+Stimmabgabe
+
 § 17
 Die Stimmberechtigten können ihre Stimme entweder persönlich an der
 Urne oder brieflich abgeben. Die briefliche Stimmabgabe ist ab Erhalt der
 Stimmrechtsausweise zulässig. Die Gemeinde trägt die Portokosten.
 2
-Ehegatten dürfen einander an der Urne bei gleichzeitiger Abgabe der
-beiden Stimmrechtsausweise vertreten.
+Ehegatten und eingetragene Partner dürfen einander an der Urne bei
+gleichzeitiger Abgabe der beiden Stimmrechtsausweise vertreten. 2)
 3
 Stimmrechtsausweise, die nicht persönlich abgegeben werden, müssen
 von den Stimmberechtigten unterzeichnet werden.
@@ -314,26 +316,18 @@ und Gemeinden eingeführt werden.
 Der Regierungsrat kann die Stimmabgabe auf elektronischem Weg ganz
 oder teilweise ermöglichen, sofern die zur Erfassung aller Stimmen sowie
 die zur Wahrung des Stimmgeheimnisses und zur Verhinderung von
-Missbräuchen erforderlichen Bedingungen erfüllt sind. Die näheren Einzelheiten werden in der Verordnung geregelt. 2)
-
-Stimmabgabe
-
+Missbräuchen erforderlichen Bedingungen erfüllt sind. Die näheren Einzelheiten werden in der Verordnung geregelt. 3)
 1
-
-Stimm- und
-Wahlzettel
-
-1
-
-§ 18
-Für die Stimmabgabe müssen die amtlichen Stimm- und Wahlzettel
-benützt werden.
 
 1) Eingefügt durch Gesetz vom 7. März 2000, in Kraft seit 1. Juli 2000 (AGS 2000
 
 S. 84).
-2) Eingefügt durch Gesetz vom 7. März 2000, in Kraft seit 1. Juli 2000 (AGS 2000
+2) Fassung
 
+gemäss Ziffer 1 der Verordnung über den Vollzug des
+Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
+2006 S. 106).
+3) Eingefügt durch Gesetz vom 7. März 2000, in Kraft seit 1. Juli 2000 (AGS 2000
 S. 84).
 
 6
@@ -342,10 +336,14 @@ Gesetz über die politischen Rechte
 
 131.100
 
+§ 18
+1
+Für die Stimmabgabe müssen die amtlichen Stimm- und Wahlzettel Stimm- und
+Wahlzettel
+benützt werden.
+2
 Stimm- und Wahlzettel müssen handschriftlich ausgefüllt bzw. geändert
 werden.
-2
-
 § 19
 1
 Die Stimmabgabe muss ungestört und ohne Beeinflussung der Stimm- Überwachung der
@@ -382,31 +380,30 @@ Wahlzettels sind nur diejenigen einzelnen Stimmen ungültig, die unleserlich ode
 Personen gelten.
 1
 
-§ 22 2)
-1
-Bei der Ermittlung des Ergebnisses einer Wahl oder Abstimmung fallen Ermittlung des
-die leeren und ungültigen Stimmzettel beziehungsweise Stimmen ausser Ergebnisses,
-absolutes Mehr
-Betracht.
 1) Heute: Departement Volkswirtschaft und Inneres
-2) Fassung gemäss Gesetz vom 7. März 2000, in Kraft seit 1. Juli 2000 (AGS 2000
-
-S. 84).
 
 7
 
 131.100
 
-Gesetz über die politischen Rechte
-
-Das absolute Mehr berechnet sich wie folgt: Die Gesamtzahl der gültigen Stimmen wird durch die Anzahl der zu wählenden Behördemitglieder
-geteilt und das Ergebnis halbiert. Die nächsthöhere ganze Zahl ist das
-absolute Mehr.
-2
+Ermittlung des
+Ergebnisses,
+absolutes Mehr
 
 Wahl- und
 Abstimmungsergebnis
 
+Gesetz über die politischen Rechte
+
+§ 22 1)
+1
+Bei der Ermittlung des Ergebnisses einer Wahl oder Abstimmung fallen
+die leeren und ungültigen Stimmzettel beziehungsweise Stimmen ausser
+Betracht.
+2
+Das absolute Mehr berechnet sich wie folgt: Die Gesamtzahl der gültigen Stimmen wird durch die Anzahl der zu wählenden Behördemitglieder
+geteilt und das Ergebnis halbiert. Die nächsthöhere ganze Zahl ist das
+absolute Mehr.
 § 23
 Gewählt ist, wer im ersten Wahlgang das absolute Mehr erreicht oder im
 zweiten Wahlgang die meisten Stimmen auf sich vereinigt (relatives
@@ -422,9 +419,6 @@ Protokoll
 
 Genehmigung
 
-Veröffentlichung
-der Ergebnisse
-
 § 24
 Über jede Wahl und Abstimmung ist vom Wahlbüro ein Protokoll zu
 führen, das vom Präsidenten und vom Aktuar zu unterzeichnen ist.
@@ -432,19 +426,18 @@ führen, das vom Präsidenten und vom Aktuar zu unterzeichnen ist.
 Für die Genehmigung des Protokolls sind zuständig
 a) der Grosse Rat bei Regierungsrats- und Grossratswahlen;
 b) der Regierungsrat bei Ständeratswahlen und kantonalen Abstimmungen;
-c) das Departement des Innern 1) bei den übrigen Wahlen vorbehältlich
+c) das Departement des Innern 2) bei den übrigen Wahlen vorbehältlich
 litera d;
-d) 2) das Bezirksamt bei im Verbandsgebiet eines Gemeindeverbandes
+d) 3) das Bezirksamt bei im Verbandsgebiet eines Gemeindeverbandes
 durchzuführenden Wahlen und Abstimmungen sowie bei der Wahl
 des Gemeinderates, der Schulpflege und der Stimmenzähler, bei
 Kommissionswahlen und Urnenabstimmungen der Gemeinde.
-§ 26
-Die Ergebnisse der eidgenössischen und kantonalen Wahlen und
-Abstimmungen sind durch die Staatskanzlei, die Ergebnisse der Bezirksund Kreiswahlen durch die Bezirksämter im Amtsblatt zu veröffentlichen.
-Die Veröffentlichung der Ergebnisse der Gemeindewahlen und
 
-1) Heute: Departement Volkswirtschaft und Inneres
-2) Fassung gemäss Gesetz vom 7. März 2000, in Kraft seit 1. Juli 2000 (AGS 2000
+1) Fassung gemäss Gesetz vom 7. März 2000, in Kraft seit 1. Juli 2000 (AGS 2000
+
+S. 84).
+2) Heute: Departement Volkswirtschaft und Inneres
+3) Fassung gemäss Gesetz vom 7. März 2000, in Kraft seit 1. Juli 2000 (AGS 2000
 
 S. 84).
 
@@ -454,6 +447,11 @@ Gesetz über die politischen Rechte
 
 131.100
 
+§ 26
+Die Ergebnisse der eidgenössischen und kantonalen Wahlen und Veröffentlichung
+Abstimmungen sind durch die Staatskanzlei, die Ergebnisse der Bezirks- der Ergebnisse
+und Kreiswahlen durch die Bezirksämter im Amtsblatt zu veröffentlichen.
+Die Veröffentlichung der Ergebnisse der Gemeindewahlen und
 -abstimmungen ist von den Wahlbüros im durch die Gemeindeordnung
 bezeichneten Publikationsorgan vorzunehmen.
 
@@ -489,16 +487,7 @@ e) die Abgeordneten der Gemeindeverbände gemäss Gemeindeordnung.
 
 1. Wahlkreise
 
-§ 27a 2)
-1
-Bei gleichzeitiger Wahl mit dem Gemeinderat sind Gemeindeammann Gemeindeammann und
-und Vizeammann auf dem Wahlzettel zusätzlich zu bezeichnen.
-Vizeammann
-
 1) Fassung gemäss Gesetz vom 7. März 2000, in Kraft seit 1. Juli 2000 (AGS 2000
-
-S. 84).
-2) Eingefügt durch Gesetz vom 7. März 2000, in Kraft seit 1. Juli 2000 (AGS 2000
 
 S. 84).
 
@@ -506,12 +495,8 @@ S. 84).
 
 131.100
 
-Gesetz über die politischen Rechte
-
-Gültige Stimmen als Gemeindeammann oder Vizeammann kann nur
-erhalten, wer gleichzeitig als Gemeinderat gewählt wird oder wer bei
-einer Ersatzwahl bereits Mitglied der Behörde ist.
-2
+Gemeindeammann und
+Vizeammann
 
 2. Stille Wahl
 
@@ -525,6 +510,16 @@ a) Wahlvorschläge
 b) Wahl mit
 Urnengang
 
+Gesetz über die politischen Rechte
+
+§ 27a 1)
+1
+Bei gleichzeitiger Wahl mit dem Gemeinderat sind Gemeindeammann
+und Vizeammann auf dem Wahlzettel zusätzlich zu bezeichnen.
+2
+Gültige Stimmen als Gemeindeammann oder Vizeammann kann nur
+erhalten, wer gleichzeitig als Gemeinderat gewählt wird oder wer bei
+einer Ersatzwahl bereits Mitglied der Behörde ist.
 § 28
 Eine stille Wahl ist in jenen Fällen möglich, wo besondere gesetzliche
 Vorschriften dies vorsehen.
@@ -536,7 +531,7 @@ Enthält ein Wahlzettel den Namen des gleichen Kandidaten mehr als
 einmal, so wird dieser nur einmal gezählt.
 1
 
-§ 29a 1)
+§ 29a 2)
 1
 Die Wahlvorschläge sind von 10 Stimmberechtigten des betreffenden
 Wahlkreises zu unterzeichnen und bei Kantons- und Bezirkswahlen bis
@@ -549,17 +544,19 @@ Kommt es zu einer Urnenwahl, sind die Vorgeschlagenen den Stimmberechtigten schr
 4
 Die Bekanntmachung, die Einreichungsstelle sowie der Inhalt und die
 Gestaltung der Wahlvorschläge werden in der Verordnung geregelt.
-§ 30 2)
+§ 30 3)
+1
 Im ersten Wahlgang kann jeder wahlfähige Stimmberechtigte als Kandidat gültige Stimmen erhalten.
 2
 Erreichen zu viele Kandidaten das absolute Mehr, sind jene mit den
 meisten Stimmen gewählt.
-1
-
 1) Eingefügt durch Gesetz vom 7. März 2000, in Kraft seit 1. Juli 2000 (AGS 2000
 
 S. 84).
-2) Fassung gemäss Gesetz vom 7. März 2000, in Kraft seit 1. Juli 2000 (AGS 2000
+2) Eingefügt durch Gesetz vom 7. März 2000, in Kraft seit 1. Juli 2000 (AGS 2000
+
+S. 84).
+3) Fassung gemäss Gesetz vom 7. März 2000, in Kraft seit 1. Juli 2000 (AGS 2000
 
 S. 84).
 
@@ -1201,8 +1198,8 @@ Amtspflichtverletzung
 1
 Mitglieder von Behörden und Beamte, die beim Vollzug dieses Gesetzes
 und der Ausführungserlasse vorsätzlich oder grobfahrlässig Amtspflichten
-verletzen, werden mit Busse oder Haft bestraft. Es kommt das ordentliche
-Verfahren nach der Strafprozessordnung 2) zur Anwendung.
+verletzen, werden mit Busse bestraft. Es kommt das ordentliche Verfahren
+nach der Strafprozessordnung zur Anwendung. 2)
 2
 Die Bestimmungen des Schweizerischen Strafgesetzbuches 3) über
 strafbare Handlungen gegen die Amtspflichten und gegen den Volkswillen bleiben vorbehalten.
@@ -1228,10 +1225,11 @@ Zudem ordnet er das Übergangsrecht.
 Mit dem Inkrafttreten dieses Gesetzes sind alle ihm widersprechenden
 Bestimmungen aufgehoben, insbesondere
 a) Gesetz über die Stellung und Erledigung verfassungsmässiger Volksbegehren vom 27. September 1898 4);
-b) Gesetz über Wahlen und Abstimmungen vom 6. September 1937 1);
-
 1) SAR 271.100
-2) SAR 251.100
+2) Fassung gemäss Ziffer I./1. der Übergangsverordnung über die Umsetzung der
+
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
+November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 314)
 3) SR 311.0
 4) AGS Bd. 1 S. 346
 
@@ -1239,12 +1237,14 @@ b) Gesetz über Wahlen und Abstimmungen vom 6. September 1937 1);
 
 Gesetz über die politischen Rechte
 
+b)
 c)
 
 d)
 
 131.100
 
+Gesetz über Wahlen und Abstimmungen vom 6. September 1937 1);
 Gesetz über die Anpassung der Gesetzgebung über Wahlen und
 Abstimmungen und über die ausserordentliche Gemeindeorganisation
 an das Frauenstimmrecht vom 23. März 1971 2);
@@ -1268,13 +1268,13 @@ geändert: 9)
 3
 
 Text im betreffenden Erlass eingefügt.
-Das Gesetz über den Finanzhaushalt des Kantons Aargau (Finanzhaushaltsgesetz, FHG) vom 3. Juli 1990 10) wird wie folgt geändert: 11)
 4
+Das Gesetz über den Finanzhaushalt des Kantons Aargau (Finanzhaushaltsgesetz, FHG) vom 3. Juli 1990 10) wird wie folgt geändert: 1)
 
 Text im betreffenden Erlass eingefügt.
 5
-Das Gesetz über die National- und Kantonsstrassen und ihre Finanzierung (Strassengesetz, StrG) vom 17. März 1969 12) wird wie folgt
-geändert: 1)
+Das Gesetz über die National- und Kantonsstrassen und ihre Finanzierung (Strassengesetz, StrG) vom 17. März 1969 2) wird wie folgt
+geändert: 3)
 
 1) AGS Bd. 2 S. 613; Bd. 5 S. 79; Bd. 6 S. 473; Bd. 7 S. 683; Bd. 10 S. 200; Bd.
 
@@ -1296,12 +1296,6 @@ S. 84).
 
 (AGS 2002 S. 339).
 10) AGS Bd. 14 S. 397; 1997 S. 348 (SAR 611.100)
-11) Eingefügt durch Gesetz vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
-
-(AGS 2002 S. 339).
-12) AGS Bd. 7 S. 296; Bd. 8 S. 196, 198; Bd. 10 S. 109; Bd. 11 S. 376, 404; Bd. 12
-
-S. 497; Bd. 14 S. 365; 2000 S. 308 (SAR 751.100)
 
 23
 
@@ -1311,8 +1305,8 @@ Gesetz über die politischen Rechte
 
 Text im betreffenden Erlass eingefügt.
 6
-Das Energiegesetz des Kantons Aargau (EnergieG) vom 9. März 1993 2)
-wird wie folgt geändert: 3)
+Das Energiegesetz des Kantons Aargau (EnergieG) vom 9. März 1993 4)
+wird wie folgt geändert: 5)
 
 Text im betreffenden Erlass eingefügt.
 
@@ -1322,17 +1316,23 @@ Inkrafttreten
 § 77
 Dieses Gesetz ist in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
-Inkrafttreten: 1. Januar 1993 4)
+Inkrafttreten: 1. Januar 1993 6)
 Angenommen in der Volksabstimmung vom 17. Mai 1992,
 28. September 1997, 21. Mai 2000.
 
 1) Eingefügt durch Gesetz vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
 
 (AGS 2002 S. 339).
-2) AGS 1995 S. 96; 1999 S. 167 (SAR 773.100)
+2) AGS Bd. 7 S. 296; Bd. 8 S. 196, 198; Bd. 10 S. 109; Bd. 11 S. 376, 404; Bd. 12
+
+S. 497; Bd. 14 S. 365; 2000 S. 308 (SAR 751.100)
 3) Eingefügt durch Gesetz vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
 
 (AGS 2002 S. 339).
-4) RRB vom 25. November 1992 (AGS Bd. 14 S. 190).
+4) AGS 1995 S. 96; 1999 S. 167 (SAR 773.100)
+5) Eingefügt durch Gesetz vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
+
+(AGS 2002 S. 339).
+6) RRB vom 25. November 1992 (AGS Bd. 14 S. 190).
 
 24
