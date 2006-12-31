@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "610.11"
 title: "Ausführungsreglement zum Gesetz über den Finanzhaushalt des Staates"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/21641/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/21643/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4936"
 format: "pdf"
 ---
@@ -50,6 +50,7 @@ Finances de l'Etat – R
 4 Le Secrétariat du Grand Conseil et la Chancellerie d’Etat exercent, en
 
 matière financière, les attributions d’une Direction.
+
 Art. 2
 Application partielle (art. 2 al. 3 LFE)
 L’autorité qui décide de l’octroi d’une aide financière peut en subordonner
@@ -63,15 +64,13 @@ CHAPITRE 2
 Principes de la politique et de la gestion financières
 Art. 3
 Politique financière (art. 3 LFE)
-Le degré d’autofinancement est considéré comme suffisant lorsque
+1 Le degré d’autofinancement est considéré comme suffisant lorsque
 l’excédent de revenus du compte de fonctionnement, avant amortissements
 du patrimoine administratif, couvre au moins 60 % des dépenses nettes
 d’investissements.
 2 Les charges financières de l’Etat consacrées au service de la dette
 (intérêts passifs) ne doivent en principe pas dépasser 10 % des impôts
 cantonaux.
-1
-
 Art. 4
 Légalité (art. 4 LFE)
 1 Les Directions, établissements et services vérifient pour toute dépense
@@ -81,10 +80,10 @@ l’application ;
 a) de la législation fédérale ;
 b) de concordats intercantonaux ou de conventions signées par le Conseil
 d’Etat ;
-c) de lois ou décrets cantonaux de portée générale ;
-d) des arrêtés du Conseil d’Etat lorsque ceux-là ont trait aux moyens en
-personnel, en locaux et en matériel nécessaires à l’activité
-administrative. Un arrêté du Conseil d’Etat n’est pas une base légale
+c) de lois ou d’ordonnances parlementaires ;
+d) des ordonnances ou arrêtés du Conseil d’Etat lorsqu'ils ont trait aux
+moyens en personnel, en locaux et en matériel nécessaires à l’activité
+administrative. Toutefois, ces actes ne constituent pas une base légale
 suffisante pour engager des dépenses destinées à une construction
 nouvelle.
 2
@@ -241,19 +240,14 @@ dépassement du prix, dû au renchérissement, doit faire l’objet d’un créd
 additionnel.
 3 En cas de baisse des prix, l’engagement doit être réduit d’autant.
 Art. 17
-
 Solde disponible
-
 1 Les gains obtenus entre le montant de l’adjudication et le devis indexé ne
-
 peuvent être utilisés à des dépenses nouvelles ou supplémentaires.
-Ce solde est bloqué et mis en réserve sur un compte d’attente (pour les
+2 Ce solde est bloqué et mis en réserve sur un compte d’attente (pour les
 bâtiments, sur le compte N° 585 du code des frais de construction).
 3 Le Conseil d’Etat décide, sur le préavis de la Direction concernée ou, le
 cas échéant, de la commission de bâtisse, de l’utilisation éventuelle de la
 réserve constituée sur le compte d’attente.
-2
-
 CHAPITRE 5
 Crédit budgétaire, budget et compte
 Art. 18
@@ -557,8 +551,8 @@ Services
 1 Le chef de service et son suppléant, ou une autre personne désignée par le
 conseiller d’Etat-Directeur, signent les ordres de paiement égaux ou
 inférieurs à 50 000 francs.
-2 Le chef de service signe les ordres de paiement supérieurs à 50 000 francs
-avec le conseiller d’Etat-Directeur.
+2 Le chef de service signe les ordres de paiement supérieurs à 50 000
+francs avec le conseiller d’Etat-Directeur.
 3 En cas d’empêchement d’un chef de service ou de son suppléant, un
 remplaçant désigné par le conseiller d’Etat-Directeur est autorisé à signer.
 Art. 36
@@ -744,19 +738,28 @@ dépenses sans recours sans recours à la
 à la subdélégation
 subdélégation
 
+Conseil
+d’Etat
+
+Dépenses compte
+d’investissements
+Charges compte
+de fonctionnement
+(y.c. subventions)
+
 >100 000
 
 CE : pas de
 compétences en
 pas d’engagement matière de
 de dépenses (art. signature des
-ordres de
 27 et art. 29)
+ordres de
 paiement
 Directions Dépenses compte 50 001 à 100 000 Conseiller d’EtatDirecteur : ordre
 d’investissements
-de paiement des
 > 50 000
+de paiement des
 Charges compte
 de fonctionnement (art. 28 al. 1 et art. services de plus de
 50 000 francs
@@ -777,8 +780,8 @@ d’établissement et
 ments
 d’investissements
 son suppléant :
-selon limites
 Charges compte
+selon limites
 tous les ordres de
 de fonctionnement fixées par la
 paiement (art. 34
@@ -806,15 +809,6 @@ suppléant
 avec
 • charges classe 29)
 conseiller d’Etat31 « Biens,
-Conseil
-d’Etat
-
-Dépenses compte
-d’investissements
-Charges compte
-de fonctionnement
-(y.c. subventions)
-
 17
 
 Finances de l'Etat – R

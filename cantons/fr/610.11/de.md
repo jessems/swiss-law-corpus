@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "610.11"
 title: "Ausführungsreglement zum Gesetz über den Finanzhaushalt des Staates"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/21641/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/21643/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4936"
 format: "pdf"
 ---
@@ -103,29 +103,25 @@ Ausgabe resultiert aus der Anwendung:
 a) der Bundesgesetzgebung;
 b) interkantonaler Konkordate oder vom Staatsrat unterzeichneter
 Vereinbarungen;
-c) allgemeinverbindlicher kantonaler Gesetze oder Dekrete;
-d) von Staatsratsbeschlüssen, sofern diese in Zusammenhang stehen mit
-den für die Verwaltungstätigkeit erforderlichen personellen und
-räumlichen Mitteln und Materialien. Ein Staatsratsbeschluss ist keine
+c) von Gesetzen oder Parlamentsverordnungen;
+d) von Verordnungen oder Beschlüssen des Staatsrates, sofern diese in
+Zusammenhang stehen mit den für die Verwaltungstätigkeit
+erforderlichen personellen und räumlichen Mitteln und Materialien.
 
 2
 
-610.11
-
 Finanzhaushalt des Staates – R
 
-ausreichende gesetzliche Grundlage für
-Ausgabenverpflichtungen für einen Neubau.
+610.11
 
-das
-
-Eingehen
-
-von
-
+Diese Erlasse bilden keine ausreichende gesetzliche Grundlage für das
+Eingehen von Ausgabenverpflichtungen für einen Neubau.
 Art. 5
+
 Beurteilung der finanziellen Folgen (Art. 8 FHG)
+
 1 Zur Beurteilung der finanziellen Folgen von Gesetzesentwürfen müssen
+
 die wiederkehrenden Ausgaben (insbesondere für Personal, Mieten,
 laufende Ausgaben) für die ersten fünf Jahre des Gesetzesvollzugs
 abgeschätzt werden.
@@ -134,6 +130,7 @@ Geltungsdauer 5 Jahre oder länger ist.
 3. KAPITEL
 Rechnungswesen
 1. Allgemeine Bestimmungen
+
 Art. 6
 Grundsätze (Art. 11 Abs. 2 FHG)
 Das Rechnungswesen ist auf den folgenden allgemeinen Grundsätzen
@@ -414,8 +411,11 @@ werden. Bei Meinungsverschiedenheit entscheidet der Staatsrat.
 4 Kreditübertragungen sind vor Ablauf des Kalenderjahres mit ordentlicher
 Begründung bei der Finanzverwaltung zu beantragen.
 Art. 20
+
 Kreditabtretung
+
 1 Die Kreditabtretung von einer Budgetposition in eine andere ist nicht
+
 zulässig. Ein Voranschlagskredit kann daher grundsätzlich nur für den
 Zweck verwendet werden, für den er gewährt worden ist.
 2 Die
@@ -442,6 +442,7 @@ Finanzhaushalt des Staates – R
 
 für die Abweichung zwischen dem Voranschlag des Berichtsjahres und
 dem Voranschlag des Vorjahres geben.
+
 Art. 22
 b) Unerlässliche Ausgaben (Art. 40 Abs. 3 FHG)
 1 Als für die Verwaltungstätigkeit unerlässliche Ausgaben gelten:
@@ -535,12 +536,10 @@ die zuständige Behörde einem Dritten gegenüber verpflichtet.
 Verpflichtungskredite eingegangen werden.
 Art. 26
 Berechnungskriterien
-Befugnis, Ausgabenverpflichtungen einzugehen, richtet sich nach
+1 Die Befugnis, Ausgabenverpflichtungen einzugehen, richtet sich nach
 dem Gesamtbetrag der Ausgabe für ein Einzelobjekt.
 2 Die Stückelung der Kosten eines Einzelobjekts in der Absicht, im
 Rahmen der Befugnisse zu bleiben, ist nicht gestattet.
-1 Die
-
 Art. 27
 
 Zuständigkeit
@@ -564,7 +563,6 @@ Rahmen der von ihrer Direktion festgesetzten Grenzen zu tätigen.
 Art. 29
 Investitionsausgaben (Art. 44 Abs. 3 und 45 Abs. 3 FHG)
 Eine Investitionsausgabe kann getätigt werden:
-
 11
 
 Finanzhaushalt des Staates – R
@@ -743,7 +741,6 @@ Arbeitsvergebungen und bedeutende Käufe (Art. 51 Abs. 1
 Bst. f FHG)
 Als bedeutend gelten Arbeitsvergebungen sowie Material- und
 Ausrüstungskäufe, wenn sie 200 000 Franken übersteigen.
-
 15
 
 Finanzhaushalt des Staates – R
@@ -944,7 +941,6 @@ Direktionsvorsteher: Zahlungsaufträge
 von über 50 000
 Franken
 (Art. 35 Abs. 1
-
 18
 
 610.11
