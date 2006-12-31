@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/101952/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/101955/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -510,9 +510,9 @@ Besoldungs- und Weiterbildungsaufwendungen
 
 Besoldung des Administrativpersonals der Sozialdienste werden mit Pauschalbeträgen in den
 Lastenausgleich einbezogen.
-2 Die Pauschale beträgt für jede bewilligte Fachpersonalstelle 145'700 Franken. Für das Fachpersonal in
+2 Die Pauschale beträgt für jede bewilligte Fachpersonalstelle 148'700 Franken. Für das Fachpersonal in
 
-berufsbegleitender Ausbildung wird die Pauschale um 20'800 Franken gekürzt. [Fassung vom 21. 9. 2005]
+berufsbegleitender Ausbildung wird die Pauschale um 21'200 Franken gekürzt. [Fassung vom 15. 1. 2007]
 3 Die GEF setzt die Pauschalen jeweils auf Jahresbeginn im Umfang der vom Regierungsrat für das
 
 Kantonspersonal beschlossenen Anpassung der Gehälter neu fest. [Fassung vom 21. 9. 2005]
@@ -745,3 +745,5 @@ bis spätestens 30. Juni 2006 neu fest.
 2010 auf Grund der Bemessungsperiode 2001 bis 2004.
 3. Im Jahr 2006 werden die Burgergutsbeiträge noch nach den gemäss Artikel 22 der bisherigen
 Fassung festgesetzten Ansätzen für die Periode 2002-2005 erhoben.
+15.1.2007 V
+BAG 07–25, in Kraft am 1. 1. 2007
