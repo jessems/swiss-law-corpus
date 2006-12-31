@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.11"
 title: "Ausführungsverordnung zum Gesetz vom 16. November 1965 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, abgeändert durch das Gesetz vom 11. November 1970"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/23669/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/23670/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5362"
 format: "pdf"
 ---
@@ -37,12 +37,12 @@ commerce, de l’artisanat et des affaires sociales,
 Arrête :
 Art. 1
 Exercice du droit à une prestation complémentaire
-1 Peuvent faire valoir un droit à une prestation complémentaire, le
+1 Peuvent faire valoir un droit à une prestation complémentaire le
 bénéficiaire de rente AVS ou AI ou d’allocation pour impotent, son
-représentant légal, son conjoint, ses parents en ligne directe ascendante ou
-descendante, ses frères et sœurs, ainsi qu’un tiers ou une autorité qui
-l’assistent régulièrement ou s’occupent de ses affaires en permanence.
-
+représentant légal, son conjoint ou son partenaire enregistré, ses parents en
+ligne directe ascendante ou descendante, ses frères et sœurs ainsi qu’un
+tiers ou une autorité qui l’assistent régulièrement ou s’occupent de ses
+affaires en permanence.
 1
 
 Prestations complémentaires à l'AVS/AI – A
@@ -53,8 +53,8 @@ Prestations complémentaires à l'AVS/AI – A
 
 Pour exercer son droit, le requérant doit remettre une formule
 d’inscription officielle, dûment remplie et accompagnée des pièces
-justificatives nécessaires, au conseil communal de sa commune de domicile
-civil. Restent réservés les alinéas 3 et 4.
+justificatives nécessaires, au conseil communal de sa commune de
+domicile civil. Restent réservés les alinéas 3 et 4.
 3 Pour les interdits et les mineurs sous tutelle, la requête doit être présentée
 au conseil communal du lieu de résidence ; cependant, s’il s’agit de
 personnes assistées et placées dans un établissement, est compétent le
@@ -70,8 +70,8 @@ manquantes et procède aux enquêtes nécessaires, en application de l’article
 2 Le conseil communal reste néanmoins responsable de l’attestation.
 3 Le conseil communal compétent a l’obligation de signaler spontanément
 et immédiatement à la Caisse cantonale de compensation AVS (ci-après :
-la Caisse AVS) les modifications suivantes concernant l’ayant droit ou les
-membres intéressés de sa famille :
+la Caisse AVS) les modifications suivantes concernant l’ayant droit ou ses
+proches intéressés :
 a) toute modification dans la situation personnelle ;
 b) tout changement important dont il a connaissance dans le revenu ou la
 fortune ;
@@ -127,11 +127,11 @@ suivante :
 a) pour les EMS reconnus au sens de l’article 5 LEMS, les frais de
 pension sont admis jusqu’à concurrence d’une taxe journalière de
 référence s’élevant à :
-– 93 francs pour les personnes indépendantes et celles qui requièrent
+– 94 francs pour les personnes indépendantes et celles qui requièrent
 un niveau de soins A ;
-– 94 francs pour les personnes requérant un niveau de soins B ;
-– 95 francs pour les personnes requérant un niveau de soins C ;
-– 96 francs pour les personnes requérant un niveau de soins D.
+– 95 francs pour les personnes requérant un niveau de soins B ;
+– 96 francs pour les personnes requérant un niveau de soins C ;
+– 97 francs pour les personnes requérant un niveau de soins D.
 
 3
 
@@ -148,7 +148,7 @@ prise en compte la taxe de référence fixée par la Direction de la santé et
 des affaires sociales ;
 c) pour les établissements qui n’entrent pas dans les catégories dont il est
 question sous les lettres a et b ci-dessus, les frais de séjour sont pris en
-considération jusqu’à concurrence de 104 francs par jour. Cette taxe de
+considération jusqu’à concurrence de 105 francs par jour. Cette taxe de
 référence inclut la pension et les soins. Des frais supplémentaires de
 soins facturés pour des pensionnaires bénéficiant d’une allocation pour
 impotents de l’assurance-vieillesse, de l’assurance-invalidité ou de
@@ -188,6 +188,7 @@ Prestations complémentaires à l'AVS/AI – A
 
 d’Etat à l’intention du Grand Conseil et à l’Office fédéral des assurances
 sociales.
+
 Art. 9
 Financement
 1 La part de chaque commune est calculée annuellement, en proportion

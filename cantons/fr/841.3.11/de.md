@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.11"
 title: "Ausführungsverordnung zum Gesetz vom 16. November 1965 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, abgeändert durch das Gesetz vom 11. November 1970"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/23669/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/23670/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5362"
 format: "pdf"
 ---
@@ -49,17 +49,16 @@ Art. 1
 Geltendmachung des Anspruchs auf eine Ergänzungsleistung
 1 Zur Geltendmachung des Anspruchs auf eine Ergänzungsleistung befugt
 ist der Bezüger einer AHV- oder IV-Rente sowie einer
-Hilflosenentschädigung, sein gesetzlicher Vertreter, sein Ehegatte, seine
-Blutsverwandten in direkter auf- oder absteigender Linie, seine
-
+Hilflosenentschädigung, sein gesetzlicher Vertreter, sein Ehegatte oder
+eingetragener Partner, seine Verwandten in direkter auf- oder absteigender
 1
 
 Ergänzungsleistungen zur AHV/IV – V
 
 841.3.11
 
-Geschwister sowie Drittpersonen, die ihn regelmässig unterstützen oder
-ständig betreuen.
+Linie, seine Geschwister sowie Drittpersonen oder Behörden, die ihn
+regelmässig unterstützen oder ständig betreuen.
 2 Zur Geltendmachung seines Anspruchs hat der Leistungsansprecher beim
 Gemeinderat seiner zivilrechtlichen Wohngemeinde ein ordentlich
 ausgefülltes offizielles Gesuchsformular unter Beilage der nötigen
@@ -80,7 +79,7 @@ Erhebungen vor. Er kann mit dieser Aufgabe auch eine Person oder
 Gemeindestelle beauftragen.
 2 Der Gemeinderat ist jedoch für die Bestätigung verantwortlich.
 3 Dem zuständigen Gemeinderat obliegt die Pflicht, der kantonalen AHVAusgleichskasse (die AHV-Kasse) unaufgefordert und unverzüglich
-folgende den Bezüger oder die beteiligten Familienmitglieder betreffenden
+folgende den Bezüger oder die beteiligten Angehörigen betreffenden
 Änderungen zu melden:
 a) jede Änderung in den persönlichen Verhältnissen;
 b) jede wesentliche Änderung des Einkommens oder Vermögens, von der
@@ -95,7 +94,6 @@ zu eröffnen:
 a) dem Gesuchsteller oder seinem gesetzlichen Vertreter;
 b) der Drittperson oder der Behörde, die das Gesuch gestellt hat oder der
 die Leistung ausbezahlt wird;
-
 2
 
 Ergänzungsleistungen zur AHV/IV – V
@@ -138,21 +136,17 @@ Die Kosten für den Heimaufenthalt werden folgendermassen
 berücksichtigt:
 a) In anerkannten Pflegeheimen nach Artikel 5 PflHG sind
 Pensionskosten bis zu den folgenden Referenz-Tagestaxen zulässig:
-– 93 Franken
-für nicht pflegebedürftige Personen und Personen
-auf Pflegebedarfsstufe A;
-– 94 Franken
-für Personen auf Pflegebedarfsstufe B;
+– 94 Franken für nicht pflegebedürftige Personen und Personen auf
+Pflegebedarfsstufe A;
+– 95 Franken für Personen auf Pflegebedarfsstufe B;
 3
 
 Ergänzungsleistungen zur AHV/IV – V
 
 841.3.11
 
-– 95 Franken
-für Personen auf Pflegebedarfsstufe C;
-– 96 Franken
-für Personen auf Pflegebedarfsstufe D.
+– 96 Franken für Personen auf Pflegebedarfsstufe C;
+– 97 Franken für Personen auf Pflegebedarfsstufe D.
 Die Betreuungskosten werden bis zu dem Betrag berücksichtigt, der
 nach den Kriterien in Artikel 22 PflHG festgesetzt wird.
 b) Für Heime, die dem Gesetz vom 20. Mai 1986 über Hilfe an
@@ -160,7 +154,7 @@ Sonderheime für Behinderte oder Schwererziehbare unterstellt sind,
 wird die von der Direktion für Gesundheit und Soziales festgesetzte
 Referenz-Tagestaxe berücksichtigt.
 c) In Heimen, die nicht unter die Kategorien nach den Buchstaben a und b
-fallen, werden Aufenthaltskosten bis zu 104 Franken pro Tag
+fallen, werden Aufenthaltskosten bis zu 105 Franken pro Tag
 berücksichtigt. Diese Referenz-Tagestaxe beinhaltet die Pension und
 die Pflege. Zusätzlich verrechnete Pflegekosten für Pensionäre, die
 eine Hilflosenentschädigung der Alters-, der Invaliden- oder der
