@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "621"
 title: "Loi sur la Banque cantonale neuchâteloise"
 lang: "fr"
-version: "2006-08-23"
-source: "https://www.lexfind.ch/tolv/55734/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/55736/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10500"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 sur la Banque cantonale neuchâteloise (LBCN)1)
 
 Etat au
-23 août 2006
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 12 août 1998,
@@ -483,18 +484,21 @@ Ce dernier saisit le Conseil d'Etat s'il estime qu'il y a un conflit d'intérêt
 potentiel ou avéré.
 Inhabilité
 
-Art. 33 Les membres des organes de la banque ne peuvent assister à une
+Art. 3315) Les membres des organes de la banque ne peuvent assister à une
 discussion ni prendre part à une décision:
 a) qui les concerne directement ou indirectement, à titre personnel, comme
 organe d'une personne morale ou comme membre de l'organe exécutif
 d'une collectivité publique;
-b) qui concerne leur conjoint, même divorcé, l'un de leurs parents ou alliés
-jusqu'au troisième degré inclusivement, ou une personne dont ils sont les
-représentants légaux, les associés ou les mandataires.
+b) qui concerne leur conjoint, même divorcé, leur partenaire enregistré au sens
+de la loi fédérale ou cantonale sur le partenariat, même après dissolution ou
+radiation du partenariat, l’un de leurs parents ou alliés jusqu’au troisième
+degré inclusivement;
+c) qui concerne une personne dont ils sont les représentants légaux, les
+associés ou les mandataires.
 
 Responsabilité
 
-Art. 3415) 1La banque est responsable des actes illicites commis par ses
+Art. 3416) 1La banque est responsable des actes illicites commis par ses
 organes, par ses employés et par ses mandataires dans l'exercice de leurs
 fonctions.
 2
@@ -513,31 +517,30 @@ antérieur
 
 Sont abrogées:
 
-a) la loi sur la Banque cantonale neuchâteloise, du 15 mars 193816);
+a) la loi sur la Banque cantonale neuchâteloise, du 15 mars 193817);
 
 b) la loi portant révision de la loi sur la Banque cantonale neuchâteloise, du 20
-octobre 198017);
-c) la loi portant révision de la loi sur la Banque cantonale neuchâteloise, du 21
-décembre 195918);
-d) la loi déléguant au Conseil d'Etat la compétence d'augmenter le capital de
-dotation de la Banque cantonale neuchâteloise, du 31 janvier 199419).
+octobre 198018);
+
 14)
 
 Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
-Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 16)
-RLN I 685
+Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
 17)
-RLN VII 839
+RLN I 685
 18)
-RLN II 817
-19)
-FO 1994 No 12
+RLN VII 839
 15)
 
 6
 
 621
+c) la loi portant révision de la loi sur la Banque cantonale neuchâteloise, du 21
+décembre 195919);
+d) la loi déléguant au Conseil d'Etat la compétence d'augmenter le capital de
+dotation de la Banque cantonale neuchâteloise, du 31 janvier 199420).
 Promulgation
 
 Art. 36
@@ -553,5 +556,11 @@ fixe la date de son entrée en vigueur.
 
 Loi promulguée le 7 décembre 1998.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1999.
+
+19)
+20)
+
+RLN II 817
+FO 1994 No 12
 
 7
