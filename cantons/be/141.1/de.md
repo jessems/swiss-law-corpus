@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/129090/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/129100/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -1400,7 +1400,7 @@ Unentgeltlichkeit der Amtshandlungen
 1 Für Amtshandlungen, welche die in Artikel 67-73 genannten Behörden sowie der Stimmregisterführer
 
 aufgrund dieses Gesetzes und der Ausführungserlasse vornehmen, werden keine Gebühren erhoben.
-Auslagen tragen der Staat bzw. die Gemeinden.
+Auslagen tragen der Kanton [Fassung vom 14. 12. 2004] bzw. die Gemeinden.
 2 Für die Kosten in Beschwerdesachen gilt Artikel 95.
 
 VII. Rechtspflege und Strafbestimmungen
@@ -1436,9 +1436,11 @@ Organe die Unregelmässigkeiten verschuldet haben.
 Art. 86
 Beschwerdearten
 1. Stimmrechtsbeschwerde
-1 Mit der Stimmrechtsbeschwerde kann geltend gemacht werden, dass Gemeinde- oder Staatsorgane
+1 Mit der Stimmrechtsbeschwerde kann geltend gemacht werden, dass Gemeinde- oder Kantonsorgane
 
-durch ihre Verfügungen das Stimmrecht verletzt haben, insbesondere durch [Fassung vom 18. 1. 1994]
+[Fassung vom 14. 12. 2004] durch ihre Verfügungen das Stimmrecht verletzt haben, insbesondere durch
+[Fassung vom 18. 1. 1994]
+
 a
 
 Eintragung in das Stimmregister,
@@ -1472,15 +1474,17 @@ g
 
 Art. 87
 2. Abstimmungsbeschwerde
-Mit der Abstimmungsbeschwerde kann geltend gemacht werden, dass Gemeinde- oder Staatsorgane bei
-der Vorbereitung oder Durchführung einer Abstimmung oder der Ermittlung der Abstimmungsergebnisse
-gesetzliche Vorschriften verletzt haben.
+Mit der Abstimmungsbeschwerde kann geltend gemacht werden, dass Gemeinde- oder Kantonsorgane
+[Fassung vom 14. 12. 2004] bei der Vorbereitung oder Durchführung einer Abstimmung oder der Ermittlung
+
+der Abstimmungsergebnisse gesetzliche Vorschriften verletzt haben.
 Art. 88
 3. Wahlbeschwerde
-1 Mit der Wahlbeschwerde kann geltend gemacht werden, dass Gemeinde- oder Staatsorgane bei der
+1 Mit der Wahlbeschwerde kann geltend gemacht werden, dass Gemeinde- oder Kantonsorgane [Fassung
 
-Vorbereitung oder Durchführung von Wahlen oder der Ermittlung der Wahlergebnisse gesetzliche
-Vorschriften verletzt haben.
+vom 14. 12. 2004] bei der Vorbereitung oder Durchführung von Wahlen oder der Ermittlung der
+
+Wahlergebnisse gesetzliche Vorschriften verletzt haben.
 2 Mit Wahlbeschwerde kann ebenfalls geltend gemacht werden, dass eine gewählte Person wegen
 
 Unvereinbarkeit ihr Mandat nicht annehmen oder nicht weiter ausüben darf. [Eingefügt am 5. 11. 1990]
@@ -1496,8 +1500,8 @@ Abstimmungs- und Wahlbeschwerde kann jeder Stimmberechtigte führen.
 2 Die Beschwerde ist innert drei Tagen seit der Entdeckung des Beschwerdegrundes, spätestens aber
 
 drei Tage nach der Veröffentlichung der Ergebnisse einer Abstimmung oder Wahl, beim Regierungsrat
-einzureichen. [Fassung vom 5. 11. 1990]
 
+einzureichen. [Fassung vom 5. 11. 1990]
 Art. 90 [Fassung vom 5. 11. 1990]
 Beschwerdeschrift
 In der Beschwerdeschrift ist der Sachverhalt kurz darzustellen. In Abstimmungs- und Wahlbeschwerden
@@ -1568,7 +1572,6 @@ Weitere Verfahrensvorschriften; Kosten
 1 Auf die Verfahren finden vorbehältlich der nachfolgenden Bestimmungen die Vorschriften des Gesetzes
 
 über die Verwaltungsrechtspflege [BSG 155.21] Anwendung. [Fassung vom 18. 1. 1994]
-
 2 Für Verfahren vor dem Regierungsrat gemäss Artikel 92 Absatz 1 Buchstabe bund Artikel 94 gilt
 
 kantonales Recht nur insoweit, als keine bundesrechtlichen Bestimmungen vorgehen (Art. 83 des
@@ -1587,10 +1590,11 @@ Beschwerdeführer überbunden werden. [Entspricht dem bisherigen Absatz 3]
 
 3. Strafbestimmungen
 Art. 96
-1 Staats- und Gemeindebeamte, sowie Mitglieder von Gemeindebehörden und von Stimmausschüssen,
+1 Mitarbeiterinnen und Mitarbeiter von Kanton und Gemeinden sowie Mitglieder von Gemeindebehörden
 
-die vorsätzlich oder grobfahrlässig Amtspflichten verletzen, welche ihnen gemäss diesem Gesetz oder
-gemäss den Ausführungsbestimmungen obliegen, werden mit Busse oder Haft bestraft.
+und von Stimmausschüssen, die vorsätzlich oder grobfahrlässig Amtspflichten verletzen, welche ihnen
+gemäss diesem Gesetz oder gemäss den Ausführungsbestimmungen obliegen, werden mit Busse
+bestraft. [Fassung vom 14. 12. 2004]
 2 Wer sich ohne Ablehnungsgrund weigert, als nichtständiges Mitglied eines Stimmausschusses zu
 
 amten, wird mit Busse bis 500 Franken bestraft. [Fassung vom 16. 3. 1998]
@@ -1621,9 +1625,9 @@ Folgende Erlasse werden aufgehoben:
 1. Gesetz vom 30. Januar 1921 über die Volksabstimmungen und Wahlen,
 2. Gesetz vom 28. Februar 1932 über die Vereinfachung von Beamtenwahlen,
 3. Dekret vom 10. Mai 1921 über das Verfahren bei Volksabstimmungen und Wahlen,
+
 4. Dekret vom 16. Februar 1970 über die verfassungsmässigen Volksbegehren,
 5. Dekret vom 17. Februar 1970 über die briefliche Stimmabgabe,
-
 6. Dekret vom 2. März 1870 betreffend die Begehren für Revision der Staatsverfassung oder für
 ausserordentliche Gesamterneuerung des Grossen Rates,
 7. Verordnung vom 25. Januar 1922 über die Durchführung der Grossratswahlen,
@@ -1669,13 +1673,15 @@ Gemeindegesetz, BAG 98–57 (Art. 140), in Kraft am 1. 1. 1999
 26.11.1998 G
 betreffend die Einführung des Schweizerischen Zivilgesetzbuches, BAG 99–60 (II.), in Kraft am 1. 1. 2000
 6.6.2000 G
+
 BAG 00–121, in Kraft am 1. 1. 2001
 20.11.2002 G
-
 über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 03–42 (II.), in Kraft am 1. 8. 2003
 22.9.2002 G
 BAG 04–10, in Kraft am 1. 1. 2006
 13.9.2004 G
 Sonderstatutsgesetz, BAG 05–43 (Art. 71), in Kraft am 1. 1. 2006
+14.12.2004 G
+über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
 18.4.2005 G
 BAG 05–113, in Kraft am 1. 1. 2006
