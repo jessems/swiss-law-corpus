@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/821_832_752"
 title: "Ordonnance du 17 mai 1972 sur les banques et les caisses d'épargne (Ordonnance sur les banques, OB)"
 short: "OB"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/821_832_752/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-821_832_752-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/821_832_752/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-821_832_752-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les banques et les caisses d’épargne
 952.02
 
 (Ordonnance sur les banques, OB1)2
-du 17 mai 1972 (Etat le 1er novembre 2005)
+du 17 mai 1972 (Etat le 7 novembre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 2, let. b, 4, al. 2, 4bis, al. 2, 6, al. 5, 20, al. 1, 21, al. 1, 23, al. 4,
@@ -123,7 +123,7 @@ Introduit par le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév.
 (RO 1995 253).
 RS 220
 
-Banques et caisses d’épargne - O
+Banques et caisses d’épargne – O
 
 d.
 
@@ -166,11 +166,11 @@ s’élever à 10 millions de francs au moins.12 Lorsque la fondation a lieu par
 en nature, la valeur des actifs apportés et le montant des passifs repris doivent être
 vérifiés par un organe de révision agréé par la Commission des banques; il en sera
 de même en cas de transformation d’une entreprise en banque.
-2 En cas de transformation d’une entreprise en banque, le capital libéré peut être
+2 En cas de transformation d’une entreprise existante en banque, le capital libéré
 
-inférieur à 10 millions de francs si le total des fonds propres de base, selon l’art. 11a,
-atteint au moins ce montant. La Commission des banques décide dans chaque cas
-d’espèce.13
+peut être inférieur à 10 millions de francs si le total des fonds propres de base selon
+l’art. 23 de l’ordonnance du 29 septembre 2006 sur les fonds propres13 atteint au
+moins ce montant. La Commission des banques décide dans chaque cas d’espèce.14
 3 Dans des cas particuliers, la Commission des banques peut autoriser des excep-
 
 tions, notamment:
@@ -180,16 +180,18 @@ a.
 11
 12
 13
+14
 
 lorsque les banques sont affiliées à un organisme central qui garantit leurs
 engagements;
-
 RS 831.40
 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2003 (RO 2003 4077).
 Nouvelle teneur selon le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
 (RO 1995 253).
-Introduit par le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
-(RO 1995 253).
+RS 952.03
+Introduit par le ch. I de l’O du 12 déc. 1994 (RO 1995 253). Nouvelle teneur selon le ch. 1
+de l’annexe 7 à l’O du 29 sept. 2006 sur les fonds propres, en vigueur depuis le
+1er janv. 2007 (RS 952.03).
 
 3
 
@@ -205,7 +207,7 @@ risques sur une base consolidée, et
 
 c.
 
-lorsque la direction de l’organisme central peut donner des instructions obligatoires aux banques affiliées.14
+lorsque la direction de l’organisme central peut donner des instructions obligatoires aux banques affiliées.15
 
 Art. 5
 1 La réciprocité prévue à l’art. 3bis, al. 1, de la loi est assurée en particulier lorsque:
@@ -224,7 +226,7 @@ applicables aux banques étrangères établies en Suisse.
 
 al. 1, de la loi, la réciprocité est assurée lorsque des banques suisses peuvent ouvrir
 dans l’Etat étranger des représentations permanentes assumant des fonctions identiques.
-Art. 615
+Art. 616
 1 Les demandes d’autorisation pour l’ouverture de nouvelles banques doivent conte-
 
 nir des indications sur les personnes chargées d’administrer et de gérer la banque au
@@ -247,8 +249,8 @@ d’éventuelles procédures judiciaires et administratives, pendantes ou termin
 2 Les demandes d’autorisation complémentaires selon l’art. 3ter de la loi et les communications concernant la détention de participations qualifiées, conformément à
 l’art. 3, al. 5 et 6, de la loi, doivent contenir les informations prévues à l’al. 1.
 
-14
 15
+16
 
 4
 
@@ -257,7 +259,7 @@ Introduit par le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév.
 Nouvelle teneur selon le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
 (RO 1995 253).
 
-Banques et caisses d’épargne - O
+Banques et caisses d’épargne – O
 
 952.02
 
@@ -265,7 +267,7 @@ Banques et caisses d’épargne - O
 
 rent la participation pour leur propre compte ou à titre fiduciaire pour le compte de
 tiers et s’ils ont accordé sur celle-ci des options ou autres droits de même nature.
-Art. 6a16
+Art. 6a17
 1 La banque annonce l’état des participations qualifiées à la Commission des ban-
 
 ques dans les 60 jours suivant la date de clôture des comptes annuels.
@@ -276,7 +278,7 @@ actionnaires détenant des participations qualifiées à la date de clôture ain
 3 Les informations prévues à l’art. 6, al. 1 et 3, doivent en outre être fournies en ce
 
 qui concerne les actionnaires qui n’ont pas été annoncés auparavant.
-Art. 6b17
+Art. 6b18
 1 Avant d’être active à l’étranger selon l’art. 3, al. 7, de la loi, la banque communi-
 
 que à la Commission des banques toutes les informations nécessaires à l’appréciation de cette activité, notamment:
@@ -308,13 +310,13 @@ de l’activité ainsi que tout changement de réviseur et d’autorité de surv
 Art. 7
 1 La banque doit définir de façon précise le champ et le rayon géographique de ses
 
-activités dans ses statuts, ses contrats de société ou ses règlements.18
-2 ...19
+activités dans ses statuts, ses contrats de société ou ses règlements.19
+2 ...20
 
-16
 17
 18
 19
+20
 
 Introduit par le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
 (RO 1995 253).
@@ -335,7 +337,7 @@ ressources financières et à l’organisation administrative de la banque.
 4 La direction effective de la banque doit se situer en Suisse. Sont réservées les
 
 directives générales et les décisions relatives à la surveillance du groupe, lorsque la
-banque fait partie d’un groupe exerçant une activité dans le domaine financier soumis à une surveillance des autorités étrangères sur une base consolidée appropriée.20
+banque fait partie d’un groupe exerçant une activité dans le domaine financier soumis à une surveillance des autorités étrangères sur une base consolidée appropriée.21
 Art. 8
 1 Si la nature ou l’ampleur des opérations exige la création d’un organe responsable
 
@@ -347,7 +349,7 @@ lance et du contrôle d’une banque ne peut faire partie de la direction.
 3 Dans des cas spéciaux, la Commission des banques peut accorder une exception en
 
 la subordonnant à certaines conditions.
-Art. 921
+Art. 922
 1 La banque veille sur le plan interne à une séparation efficace des fonctions entre le
 
 négoce, la gestion de fortunes et l’exécution des transactions. La commission des
@@ -368,8 +370,8 @@ banque de l’obligation d’instituer un organe interne de révision.
 Art. 10
 Les banquiers privés sont tenus de consigner dans leur contrat de société ou dans un
 règlement les dispositions afférentes à l’organisation de leur établissement.
-20
 21
+22
 
 6
 
@@ -378,72 +380,81 @@ Introduit par le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév.
 Nouvelle teneur selon l’art. 57 ch. 1 de l’O du 2 déc. 1996 sur les bourses, en vigueur
 depuis le 1er fév. 1997 (RS 954.11).
 
-Banques et caisses d’épargne - O
+Banques et caisses d’épargne – O
 
 952.02
 
-4.22 Fonds propres
-Art. 1123
+4.23 Surveillance des groupes et des conglomérats
+Art. 11
 
-Prise en compte des fonds propres
+Domaine financier
 
-1 Les fonds propres sont constitués par l’addition des fonds propres de base (art. 11a;
-
-«tier 1»), des fonds propres complémentaires (art. 11b; «tier 2») et des fonds propres
-supplémentaires (art. 11c; «tier 3»), diminuée des déductions au sens de l’art. 11d.
-Les fonds propres complémentaires se composent des fonds propres complémentaires supérieurs (art. 11b, al. 1, «upper tier 2») et des fonds propres complémentaires
-inférieurs (art. 11b, al. 2; «lower tier 2»).
-2 Les fonds propres complémentaires et les fonds propres supplémentaires peuvent
-
-être pris en compte globalement au maximum à concurrence de 100 % des fonds
-propres de base selon l’art. 11a. Les fonds propres complémentaires inférieurs ne
-peuvent être pris en compte qu’à concurrence de 50 % des fonds propres de base.
-3 Les fonds propres supplémentaires doivent servir exclusivement à couvrir les ris-
-
-ques de marché selon l’art. 12l, al. 1. Ils sont limités à 250 % des fonds propres de
-base utilisés pour la couverture des risques de marché.
-4 Les fonds propres complémentaires inférieurs selon l’art. 11b, al. 2, let. a, qui ne
-
-peuvent être pris en compte, en raison de la diminution cumulée ou de la limite prévue par l’al. 2, deuxième phrase, peuvent être pris en compte en qualité de fonds
-propres supplémentaires, à concurrence de 250 % des fonds propres de base utilisés
-pour la couverture des risques de marché, dans la mesure où ils remplissent les
-conditions de l’art. 11c.
-Art. 11a
-
-Fonds propres de base
-
-1 Sont considérés comme des fonds propres de base, y compris les parts au capital
-
-d’actionnaires minoritaires dans les filiales consolidées selon la méthode de l’intégration globale dans le cadre du calcul consolidé des fonds propres:
-
-22
-23
+1 Est actif dans le domaine financier, quiconque:
 
 a.
 
-le capital libéré (capital-actions, capital social, capital de dotation ou capitalparticipation, ainsi que le montant de la commandite pour les banquiers privés);
+fournit pour compte propre ou à titre d’intermédiaire des prestations de service financières, en particulier pratique pour lui-même ou pour des tiers les
+opérations de crédit ou de dépôt, le négoce des valeurs mobilières, les opérations de placement de capitaux ou la gestion de fortune, ou
 
 b.
 
-les réserves apparentes (réserves pour risques bancaires généraux, réserve légale générale, réserve pour propres titres de participation, autres réserves);
+détient des participations qualifiées concernant principalement des sociétés
+actives dans le domaine financier (société holding).
+
+2 L’activité en qualité d’entreprise d’assurances (domaine des assurances) est assimi-
+
+lée à une activité dans le domaine financier si la présente ordonnance ou l’ordonnance du 29 septembre 2006 sur les fonds propres24 ne prévoit pas de prescriptions
+dérogatoires.
+Art. 12
+
+Unité économique et devoir de prêter assistance
+
+1 Des entreprises forment une unité économique lorsque l’une de celles-ci détient de
+
+manière directe ou indirecte plus de la moitié des voix ou du capital des autres
+entreprises ou les domine d’une autre manière.
+2 Un devoir de prêter assistance au sens de l’art. 3c, al. 1, let. c, de la loi du
+
+8 novembre 1934 sur les banques peut résulter d’autres circonstances, comme en
+particulier
+a.
+
+des implications personnelles ou financières;
+
+b.
+
+l’utilisation d’une raison sociale commune;
 
 c.
 
-le bénéfice reporté;
+une présence uniforme dans le marché;
 
 d.
 
-le bénéfice de l’exercice en cours, dans la mesure où un bouclement intermédiaire révisé comprenant un compte de résultat complet selon l’art. 25a,
-al. 1, a été établi, la prise en compte étant limitée au montant net après
-déduction de la part prévisible des dividendes;
+des lettres de patronage.
 
-e.
+Art. 13
 
-pour les banquiers privés (raisons individuelles, sociétés en nom collectif et
-en commandite), en outre:
-Nouvelle teneur selon le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
-(RO 1995 253).
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
+Sociétés du groupe
+
+On entend par sociétés du groupe les entreprises liées par une unité économique ou
+un devoir de prêter assistance.
+Art. 14
+
+Etendue de la surveillance consolidée
+
+1 La surveillance d’un groupe par la Commission des banques englobe toutes les
+
+sociétés du groupe financier au sens de l’art. 11, al. 1, qui sont actives dans le
+domaine financier. La surveillance des conglomérats englobe de surcroît les sociétés
+du groupe au sens de l’art. 11, al. 2.
+
+23
+24
+
+Nouvelle teneur selon le ch. 1 de l’annexe 7 à l’O du 29 sept. 2006 sur les fonds propres,
+en vigueur depuis le 1er janv. 2007 (RS 952.03).
+RS 952.03
 
 7
 
@@ -451,1294 +462,85 @@ Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
 
 Crédit
 
-1. les comptes de capital et
-2.24 les avoirs des associés indéfiniment responsables, dans la mesure où il
-ressort d’une déclaration écrite qu’ils prennent irrévocablement rang
-après les créances de tous les autres créanciers en cas de liquidation, de
-faillite ou de procédure d’assainissement et ne peuvent être ni compensés avec des créances de la banque ni garantis par des actifs de la banque.
-2 Les avoirs cités à l’al. 1, let. e, ch. 1 et 2, ne peuvent être pris en compte que dans
+2 La Commission des banques peut, pour des justes motifs, exclure du champ de la
 
-la mesure où il ressort d’une déclaration écrite déposée auprès de l’organe de révision que la banque a pris l’engagement de ne pas réduire sans l’accord préalable de
-l’organe de révision les deux éléments de capital au-dessous de 120 % des fonds
-propres exigibles.
-3 Il faut déduire des fonds propres de base:
+surveillance consolidée des sociétés du groupe, actives dans le domaine financier, ou
+déclarer que cette surveillance ne leur est que partiellement applicable, notamment
+lorsque les sociétés concernées ne sont pas significatives pour la surveillance consolidée.
+3 Elle peut soumettre intégralement ou partiellement à la surveillance consolidée une
+entreprise active dans le domaine financier qui est dominée, conjointement avec des
+tiers, par un groupe financier ou un conglomérat financier qu’elle surveille.
 
-a.25 la position nette longue établie selon l’art. 12h des propres actions et autres
-titres de participation émis par la banque, non compris dans le portefeuille de
-négoce (art. 14, let. e), qu’elle détient directement ou indirectement;
+Art. 14a
+
+Contenu de la surveillance consolidée
+
+1 La surveillance consolidée vise à établir si le groupe:
+
+a.
+
+est organisé de manière appropriée;
+
 b.
 
-la perte reportée et la perte de l’exercice en cours;
+dispose d’un système de contrôle interne approprié;
 
 c.
 
-les correctifs de valeurs et provisions nécessaires non couverts de l’exercice
-en cours;
+détermine, limite et surveille de manière appropriée les risques découlant de
+ses activités;
 
 d.
 
-les différences actives qui résultent de l’élimination des participations et qui
-ne peuvent être attribuées directement à aucun poste de l’actif (goodwill).
-
-Art. 11b
-
-Fonds propres complémentaires
-
-1 Sont considérés comme des fonds propres complémentaires supérieurs:
-
-24
-25
-
-8
-
-a.
-
-Les instruments présentant des caractères de capital propre et de capital
-étranger (instruments hybrides) qui satisfont à toutes les conditions suivantes:
-1. ils sont intégralement libérés, ne sont pas garantis par des valeurs patrimoniales de la banque, ne prévoient aucun terme ferme de remboursement et prennent rang après toutes les créances non subordonnées,
-2. ils ne peuvent être remboursés à l’initiative du détenteur,
-3. le contrat d’émission doit permettre à la banque de différer le paiement
-d’intérêts échus de la dette,
-4. la dette et les intérêts non versés doivent être disponibles pour absorber
-une perte sans que la banque soit contrainte de cesser son activité;
-
-b.
-
-les réserves latentes contenues dans la rubrique correctifs de valeur et provisions, à condition qu’elles soient attribuées à un compte spécial et reconnaissables comme fonds propres. Le rapport de révision devra confirmer que ces
-réserves latentes peuvent être prises en compte comme fonds propres com-
-
-Nouvelle teneur selon le ch. I de l’O du 31 mars 2004, en vigueur depuis le 1er juillet
-2004 (RO 2004 2777).
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-
-Banques et caisses d’épargne - O
-
-952.02
-
-plémentaires. Ces réserves doivent être indiquées spontanément aux autorités fiscales;
-c.26 la réserve pour fluctuations de risques de crédit: le montant pris en compte
-peut atteindre au maximum 1,25 % des positions pondérées en fonction du
-risque selon l’art. 12, al. 2;
-d.27 les réserves latentes de l’actif immobilisé: le montant pris en compte peut
-atteindre au maximum la différence entre la valeur maximale au sens de
-l’art. 665 du code des obligations28 et la valeur comptable, tout en ne pouvant être supérieur à 45 % de la différence entre le prix du marché et la
-valeur comptable. Le rapport de révision devra confirmer que ces réserves
-latentes peuvent être prises en compte comme fonds propres complémentaires. Ces réserves doivent être indiquées spontanément aux autorités fiscales.
-2 Sont considérés comme des fonds propres complémentaires inférieurs:
-
-a.29 les prêts accordés à la banque, y compris les emprunts obligataires d’une
-durée originale de cinq ans au minimum, s’il ressort d’une déclaration écrite
-qu’en cas de liquidation, de faillite ou de procédure d’assainissement, ils
-prennent irrévocablement rang après les créances de tous les autres créanciers et qu’ils ne peuvent être ni compensés avec des créances de la banque
-ni garantis par des actifs de la banque. Dans les cinq dernières années avant
-le remboursement, leur prise en compte est diminuée chaque année d’une
-part cumulée de 20 % de la valeur nominale originale. Lorsque le créancier
-dispose d’une possibilité de résiliation, le prêt est considéré comme prenant
-fin à l’échéance la plus rapprochée pour laquelle il peut être dénoncé;
-b.
-
-pour les banques cantonales: la let. a est applicable par analogie à condition
-que lesdits prêts de rang subordonné accordés à la banque ne soient pas, en
-raison de la renonciation du créancier ou d’une autre manière, couverts par
-une garantie de l’Etat;
-
-c.
-
-pour les sociétés coopératives: 50 % du montant de l’obligation de faire des
-versements supplémentaires portant sur une somme déterminée par associé,
-dans la mesure où il a souscrit un engagement écrit irrévocable conformément à l’art. 840, al. 2, du code des obligations.
-
-3 La banque est tenue d’informer la Commission des banques, en indiquant les
-
-motifs, lorsque ses fonds propres complémentaires inférieurs pris en compte conformément à l’al. 2, let. a et b, dépassent 25 % des fonds propres de base.
-
-26
-27
-28
-29
-
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-Introduite par le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-RS 220
-Nouvelle teneur selon le ch. I de l’O du 31 mars 2004, en vigueur depuis le
-1er juillet 2004 (RO 2004 2777).
-
-9
-
-952.02
-
-Crédit
-
-Art. 11c30
-
-Fonds propres supplémentaires
-
-Sont considérés comme des fonds propres supplémentaires les engagements qui
-remplissent les conditions suivantes:
-a.
-
-ils sont libres de gages, de rang subordonné et intégralement libérés;
-
-b.
-
-ils ont une échéance initiale d’au moins deux ans;
-
-c.
-
-ils ne sont pas remboursables avant la date convenue, sauf consentement de
-la Commission des banques;
-
-d.
-
-ils contiennent une clause de verrouillage prévoyant que ni les intérêts ni le
-principal ne seront payés, même à l’échéance, si le paiement devait avoir
-pour conséquence que les fonds propres de la banque chutent ou demeurent
-sous les exigences minimales.
-
-Art. 11d31
-
-Déductions
-
-Doivent être déduites du total des fonds propres de base, des fonds propres complémentaires et des fonds propres supplémentaires les positions nettes longues établies
-selon l’art. 12h:
-a.
-
-des participations à des entreprises du secteur bancaire et financier qui
-doivent être consolidées et les créances de rang subordonné sur les entreprises concernées;
-
-b.
-
-des participations à des entreprises du secteur bancaire ou financier qui ne
-doivent pas être consolidées et les créances de rang subordonné sur les
-entreprises concernées;
-
-c.
-
-des titres de créance de rang subordonné, émis par la banque, que celle-ci
-détient directement ou indirectement, ailleurs que dans le portefeuille de
-négoce (art. 14, let. e), qui sont pris en compte en qualité de fonds propres
-complémentaires et supplémentaires.
-
-Art. 12
-
-Exigences en matière de fonds propres
-
-1 Les fonds propres pouvant être pris en compte selon les art. 11 à 11d doivent cor-
-
-respondre en permanence au moins à 8 % des positions pondérées en fonction du
-risque selon l’al. 2, additionnées des fonds propres nécessaires à la couverture des
-risques de marché selon l’al. 5, diminuées des déductions prévues à l’art. 13.32
-2 Constituent des positions pondérées en fonction du risque:
-
-30
-31
-32
-
-10
-
-a.
-
-les créances selon l’art. 12a;
-
-b.
-
-les actifs sans contrepartie selon l’art. 12b;
-
-c.
-
-les opérations hors bilan converties en leur équivalent-crédit selon les
-art. 12c à 12f;
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-Introduit par le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-
-Banques et caisses d’épargne - O
-
-952.02
-
-d.
-
-les créances nettes découlant de prêts de titres et d’opérations de mise et de
-prise en pension portant sur des valeurs mobilières, des métaux précieux et
-des matières premières selon l’art. 12g;
+est dirigé par des personnes qui donnent toutes garanties d’une activité irréprochable;
 
 e.
 
-les positions nettes en titres de participation et instruments sur taux d’intérêt
-détenus hors du portefeuille de négoce (art. 14, let. e) selon l’art. 12i;
+respecte la séparation personnelle entre la direction opérationnelle et
+l’organe responsable de la direction supérieure, de la surveillance et du
+contrôle selon l’art. 8;
 
 f.
 
-les positions nettes en titres de participation et instruments sur taux d’intérêt
-détenus dans le portefeuille de négoce (art. 14, let. e) selon l’art. 12l, al. 2, en
-relation avec l’art. 12i;
+respecte les prescriptions en matière de fonds propres et de répartition des
+risques;
 
 g.
 
-les positions nettes en propres titres et participations qualifiées détenus dans
-le portefeuille de négoce (art. 14, let. e) selon l’art. 12k.33
+dispose des liquidités appropriées;
 
-3 Il faut en principe appliquer à une contrepartie le même facteur de pondération en
+h.
 
-fonction du risque, indépendamment du genre de transaction. Ce principe est également valable pour les valeurs de remplacement, les comptes de régularisation de
-l’actif du bilan, les crédits par engagement, les engagements conditionnels et les
-engagements fermes, ainsi que pour les majorations et les facteurs de conversion en
-équivalent-crédit applicables aux contrats à terme et aux options. Lorsqu’une banque
-n’est pas en mesure de fractionner une position en fonction des contreparties, cette
-position doit être pondérée à 100 %.
-4 Les créances résultant de crédits par engagements qui ne figurent pas sous les
+applique de manière correcte les prescriptions en matière d’établissement des
+comptes;
 
-actifs doivent être couvertes comme les créances selon l’art. 12a.34
-5 Les fonds propres nécessaires à la couverture des risques de marché se déterminent
+i.
 
-de la manière suivante:
-a.
+dispose d’une société d’audit reconnue, indépendante et compétente.
 
-pour les instruments sur taux d’intérêt et les titres de participation du portefeuille de négoce (art. 14, let. e), conformément à la méthode standardisée
-selon l’art. 12m, dans la mesure où l’art. 12l, al. 2, n’est pas applicable;
+2 La Commission des banques peut déroger au contenu de l’al. 1 en ce qui concerne
 
-b.
-
-pour les devises, or et matières premières de l’ensemble de la banque, conformément à la méthode standardisée selon l’art. 12n;
-
-c.
-
-pour les instruments sur taux d’intérêt et les titres de participation du portefeuille de négoce (art. 14, let. e) ainsi que pour les devises, or et matières
-premières de l’ensemble de la banque, selon la méthode des modèles conformément à l’art. 12o, dans la mesure où la méthode standardisée selon les
-let. a et b n’a pas été utilisée.35
-
-Art. 12a
-
-Pondération des créances en fonction du risque selon la contrepartie
-
-1 Les positions doivent être pondérées selon la contrepartie de la manière suivante:
-
-1
-
-0%
-
-1.1 les liquidités;
-
-33
-34
-35
-
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-Introduit par le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-
-11
-
-952.02
-
-Crédit
-
-1.2 les créances sur les administrations centrales et les banques centrales des
-pays de l’OCDE;
-1.3 les créances sur les Communautés européennes et l’Institut monétaire européen;
-1.4 les créances garanties par le nantissement ou une autre forme de sûreté de
-qualité au moins équivalente portant sur des dépôts de fonds auprès de la
-banque;
-1.5 les créances garanties par le nantissement ou une autre forme de sûreté de
-qualité au moins équivalente portant sur des obligations de caisse, des
-emprunts obligataires et d’autres titres de créance de rang non subordonné
-émis par la banque;
-2
-
-25 %
-
-2.1 les créances sur la Banque des Règlements Internationaux;
-2.2 les créances sur les banques multilatérales de développement au sens de
-l’art. 14, let. b;
-2.3 les créances sur les autres collectivités de droit public des pays de l’OCDE;
-2.4 les créances d’une durée résiduelle allant jusqu’à un an sur des banques qui
-ont leur siège principal dans un pays de l’OCDE, y compris les soldes créanciers obtenus en application de l’art. 12f, al. 2, let. a;
-2.5 les lettres de gage suisses;
-2.6 les créances sur les établissements créés en commun par les banques et
-reconnus par la Commission des banques;
-2.7 les créances sur les bourses d’options ou de «financial futures», dans la
-mesure où:
-a. les bourses sont soumises à une surveillance adéquate et où
-b. les contrats et les garanties sont soumis à une évaluation quotidienne au
-cours du marché et à un appel de marge quotidien;
-3
-
-50 %
-
-3.1 les créances garanties de manière directe ou indirecte par un gage immobilier
-sur:
-a. des immeubles d’habitation sis dans un pays de l’OCDE, jusqu’aux
-deux tiers de la valeur vénale;
-b. des immeubles agricoles, inscrits en tant que tels au registre foncier
-suisse, jusqu’aux deux tiers de la valeur vénale;
-3.2 les créances d’une durée résiduelle d’un à trois ans sur des banques qui ont
-leur siège principal dans un pays de l’OCDE;
-3.3 les créances d’une durée résiduelle allant jusqu’à un an sur des banques qui
-ont leur siège principal hors des pays de l’OCDE, y compris les soldes
-créanciers obtenus en application de l’art. 12f, al. 2, let. a;
-
-12
-
-Banques et caisses d’épargne - O
-
-952.02
-
-3.4 les créances de rang subordonné sur les collectivités de droit public des pays
-de l’OCDE;
-4
-
-75 %
-
-4.1 les créances garanties de manière directe ou indirecte par un gage immobilier
-sur:
-a. des immeubles d’habitation sis dans un pays de l’OCDE, au-delà des
-deux tiers de la valeur vénale;
-b. des terrains à bâtir, des immeubles commerciaux et des immeubles artisanaux polyvalents sis dans un pays de l’OCDE, jusqu’à la moitié de la
-valeur vénale;
-c. des immeubles à caractère industriel sis dans un pays de l’OCDE, jusqu’à un tiers de la valeur vénale;
-4.2 les créances d’une durée résiduelle de plus de trois ans sur des banques qui
-ont leur siège principal dans un pays de l’OCDE;
-4.3 les crédits lombard qui sont garantis par un portefeuille diversifié composé
-de valeurs patrimoniales mobilières usuelles, négociées auprès d’une bourse
-reconnue ou sur un marché représentatif au sens de l’art. 14, let. d, de dépôts
-de fonds ou de placements fiduciaires, et qui font l’objet d’une évaluation
-hebdomadaire, ou quotidienne si la situation du marché est inhabituelle, dans
-la mesure où les crédits lombard d’un client ne sont pas pondérés en application des al. 2 et 3;
-5
-
-100 %
-
-5.1 les créances sur les collectivités de droit public situées hors des pays de
-l’OCDE;
-5.2 les créances d’une durée résiduelle de plus d’un an sur des banques qui ont
-leur siège principal hors des pays de l’OCDE;
-5.3 les créances sur toutes les autres contreparties;
-5.4 les autres créances garanties de manière directe ou indirecte par un gage
-immobilier;
-6
-
-250 %
-
-6.1 les créances de rang subordonné, à l’exception de celles qui sont indiquées
-au ch. 3.4.
-2 Les facteurs de pondération en fonction du risque applicables selon l’al. 1, ch. 1 à
-
-5, aux créances directes contre des tiers peuvent également être appliqués aux créances garanties par ces tiers, par des titres de créance qu’ils ont émis ou par des placements fiduciaires qu’ils détiennent.
-3 Les titres de créance du portefeuille destiné au négoce qui sont émis par des ban-
-
-ques ayant leur siège principal dans un pays de l’OCDE et négociés auprès d’une
-bourse reconnue sont considérés comme des créances allant jusqu’à un an quelle que
-soit leur durée résiduelle.
-
-13
-
-952.02
-
-Crédit
-
-Art. 12b
-
-Pondération en fonction du risque pour les actifs sans contrepartie
-
-Les actifs sans contrepartie doivent être pondérés de la manière suivante:
-1
-
-0%
-
-1.1 ...36
-1.237 le solde actif du compte de compensation comptabilisé sous autres actifs.
-2
-
-250 %
-
-2.1 les immeubles à l’usage de la banque et les participations à des sociétés
-immobilières détenant de tels immeubles;
-3
-
-375 %
-
-3.1 les autres immeubles et les participations à d’autres sociétés immobilières;
-4
-
-625 %
-
-4.138 les autres immobilisations corporelles et les valeurs immatérielles immobilisées, sans le «goodwill», ainsi que les investissements à amortir comptabilisés sous autres actifs.
-Art. 12c
-
-Opérations hors bilan
-
-Les opérations hors bilan doivent être converties en leur équivalent-crédit et pondérées ensuite aux taux prévus par l’art. 12a en fonction de chaque contrepartie.
-Art. 12d
-
-Engagements conditionnels et engagements irrévocables
-
-1 L’équivalent-crédit des engagements conditionnels et des engagements irrévoca-
-
-bles est obtenu par la multiplication de la valeur nominale ou de la valeur actualisée
-de chaque transaction avec son facteur de conversion en équivalent-crédit.
-2 Les facteurs de conversion en équivalent-crédit suivants sont applicables:
-Facteur de conversion/Instrument
-
-1
-
-0,25
-
-1.1 les engagements résultant d’accréditifs sur marchandises;
-1.2 les engagements par endossement d’effets réescomptés;
-1.3 les garanties pour les défauts de l’ouvrage portant sur l’exécution d’ouvrages
-sis en Suisse;
-2
-
-0,5
-
-2.1 les prestations de garantie telles que les garanties de soumission («bid
-bonds»), les garanties de livraison et d’exécution («performance bonds») y
-compris les garanties pour les défauts de l’ouvrage qui ne sont pas indiquées
-au ch. 1.3;
-36
-37
-38
-
-14
-
-Abrogé par le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-Introduit par le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-
-Banques et caisses d’épargne - O
-
-952.02
-
-2.2 les autres prestations de garantie telles que les engagements par avals, cautionnements et garanties, ainsi que les autres engagements résultant d’accréditifs («standby letters of credit») qui n’assurent pas le risque de recouvrement;
-2.3 les limites de crédits non couvertes et irrévocables, y compris les «note
-issuance facilities», les «revolving underwriting facilities» et les instruments
-semblables avec un engagement ferme d’une durée résiduelle de plus d’un
-an;
-2.4 les garanties de remboursement d’acomptes liées à une prestation;
-3
-
-1
-
-3.1 les engagements par avals, cautionnements et garanties ainsi que les garanties irrévocables résultant d’accréditifs («standby letters of credit») assurant
-le risque de recouvrement;
-4
-
-1,25
-
-4.1 les engagements de libérer les actions et les autres titres de participation qui
-ne sont pas comptabilisés sous participations ou de faire des versements
-supplémentaires pour ces titres;
-5
-
-2,5
-
-5.1 les engagements de libérer les actions et les autres titres de participation lorsqu’il s’agit de participations qui ne doivent pas être consolidées ou de faire
-versements supplémentaires pour ces titres;
-6
-
-6,25
-
-6.1 les engagements de libérer les actions et les autres titres de participation lorsqu’il s’agit de participations qui doivent être consolidées ou de faire des versements supplémentaires pour ces titres.
-3 Les engagements conditionnels pour lesquels la banque a donné des sous-participations peuvent, dans les limites de la sous-participation, être pondérées comme les
-créances directes contre les sous-participants respectifs.
-
-Art. 12e
-
-Contrats à terme et options achetées
-
-1 L’équivalent-crédit des contrats à terme (y compris les opérations au comptant non
-
-exécutées qui ne sont pas portées au bilan) peut être déterminé, au choix, selon la
-méthode d’évaluation au prix du marché ou selon la méthode d’évaluation du risque
-initial. Seule la méthode d’évaluation au prix du marché est applicable aux options
-achetées.
-2 Selon la méthode d’évaluation au prix du marché, l’équivalent-crédit s’obtient par
-
-l’addition de la valeur de remplacement («replacement value») de chaque contrat et
-d’une majoration («add-on») destinée à couvrir le risque de crédit potentiel encouru
-pendant la durée résiduelle du contrat. A concurrence de son montant, une majoration peut être compensée par la valeur de remplacement négative du contrat correspondant.
-
-15
-
-952.02
-
-Crédit
-
-3 Selon la méthode d’évaluation du risque initial, l’équivalent-crédit s’obtient par la
-
-multiplication de la valeur nominale de chaque contrat avec son facteur de conversion en équivalent-crédit.
-4 Pour les contrats à terme et les options achetées, les majorations et les facteurs de
-
-conversion en équivalent-crédit suivants sont applicables en fonction de chaque instrument de base:
-Instrument de base
-
-Taux d’intérêt
-Devises et or
-Actions
-Indices d’actions
-Métaux précieux
-(sauf l’or)
-Autres matières
-premières39
-
-Méthode d’évaluation
-au prix du marché
-(majorations, en pour-cent)
-
-Méthode d’évaluation
-du risque initial
-(facteurs de conversion
-en équivalent-crédit, en pour-cent)
-
-Durée résiduelle
-
-Durée initiale
-
-=<1 an
-
->1–5 ans
-
->5 ans
-
-pour la
-première
-année
-
-pour chaque année
-supplémentaire entamée
-
-0,0
-1,0
-6,0
-4,0
-
-0,5
-5,0
-8,0
-5,0
-
-1,5
-7,5
-10,0
-7,5
-
-1,0
-4,0
-12,0
-8,0
-
-2,0 p.a.
-6,0 p.a.
-9,0 p.a.
-6,0 p.a.
-
-7,0
-
-8,0
-
-10,0
-
-14,0
-
-10,0 p.a.
-
-12,0
-
-13,0
-
-15,0
-
-24,0
-
-18,0 p.a.
-
-5 La durée de l’instrument de base sous-jacent est déterminante pour les contrats sur
-taux d’intérêts et la durée du contrat pour les autres instruments.
-6 Les majorations et les facteurs de conversion en équivalent-crédit sont appliqués en
-
-fonction des données de base suivantes:
-
-39
-
-16
-
-a.
-
-pour les instruments tels les «forward rate agreements», les swaps sur taux
-d’intérêt et autres instruments analogues, en fonction de la valeur nominale
-du contrat ou de la valeur actualisée de la part créancière, composée de la
-valeur nominale et des intérêts;
-
-b.
-
-pour les swaps sur devises, en fonction de la valeur nominale de la part
-créancière, c’est-à-dire de la base de calcul déterminante pour la fixation des
-intérêts à encaisser, ou en fonction de la valeur actualisée de la part créancière, composée de la valeur nominale et des intérêts;
-
-c.
-
-pour les swaps sur indices d’actions, métaux précieux, métaux non ferreux
-ou marchandises, en fonction du montant nominal de la contre-prestation
-convenue ou – à défaut de contre-prestation nominale – de la base de calcul
-«quantité×prix convenu» ou de la valeur de marché de la prétention à la
-livraison ou de la valeur actualisée de la part créancière, composée de la
-valeur nominale et des intérêts;
-
-Nouveau terme selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-
-Banques et caisses d’épargne - O
-
-952.02
-
-d.
-
-pour les autres opérations à terme, en fonction de la valeur de marché de la
-créance en argent ou de la prétention à la livraison;
-
-e.
-
-pour les options, selon les mêmes bases de calcul que pour les autres opérations à terme, mais évaluées au facteur delta correspondant.
-
-7 Il est possible de renoncer à une majoration pour:
-
-a.
-
-les contrats d’une durée initiale de quatorze jours au plus;
-
-b.
-
-les contrats négociés auprès d’une bourse reconnue où ils sont, à l’exception
-des options achetées, soumis à un appel de marge quotidien;
-
-c.
-
-les contrats traités hors bourse qui remplissent toutes les conditions suivantes:
-1. ils sont traités sur un marché représentatif,
-2. les opérations sont effectuées contre remise de garanties; la garantie est
-constituée par des dépôts de fonds ou par le nantissement, ou une autre
-forme de sûreté de qualité au moins équivalente, de valeurs mobilières,
-métaux précieux et marchandises négociables,
-3. les contrats et les garanties sont évalués quotidiennement au cours du
-marché et soumis à un appel de marge quotidien.
-
-Art. 12f
-
-Compensation monétaire de groupe («netting»)
-
-1 Les banques qui appliquent la méthode de l’évaluation au prix du marché peuvent
-
-compenser conformément à l’al. 2 les valeurs de remplacement positives et l’intégralité des majorations, d’une part, et les valeurs de remplacement négatives, d’autre part, résultant de contrats à terme et d’options avec la même contrepartie, à condition qu’un accord ait été conclu avec cette contrepartie, accord dont il est établi
-qu’il est reconnu et peut être exécuté dans les législations suivantes:
-a.
-
-la législation de l’Etat où la contrepartie a son siège et, lorsqu’une succursale
-étrangère d’une entreprise participe à l’opération, en sus, celle de l’Etat du
-siège de la succursale;
-
-b.
-
-la législation qui régit les diverses transactions prises en compte, et
-
-c.
-
-la législation qui régit les accords requis pour effectuer la compensation.
-
-2 La compensation est admise dans les cas suivants:
-
-a.
-
-pour toutes les opérations couvertes par un accord de compensation aux termes duquel, si la contrepartie fait défaut pour cause d’insolvabilité, de faillite, de liquidation ou de circonstances semblables, la banque n’a que le droit
-de recevoir ou l’obligation de payer la différence entre les bénéfices et les
-pertes non réalisés dans le cadre des transactions prises en compte («closeout-netting»);
-
-b.
-
-pour tous les engagements et créances réciproques dans la même monnaie et
-avec la même échéance qui sont rassemblés par un contrat de novation conclu entre la banque et la contrepartie de telle manière qu’il résulte de la
-novation un montant net unique et ainsi un nouveau contrat obligatoire éteignant les contrats antérieurs («netting-by-novation»);
-17
-
-952.02
-c.
-
-Crédit
-
-pour les transactions compensées, à condition qu’un accord de compensation
-de position («payment-netting») ait été conclu, prévoyant qu’au jour de
-l’échéance le solde des engagements réciproques de paiement est déterminé
-pour chaque monnaie et que seul ce solde doit être acquitté.
-
-3 La compensation prévue à l’al. 2 n’est pas autorisée lorsque l’accord contient une
-
-disposition qui permet à la partie non défaillante de n’effectuer que des paiements
-limités, voire aucun paiement, à la partie défaillante, même si cette dernière a un
-solde créancier (clause d’exception d’inexécution; «walk-away-clause»).
-Art. 12g
-
-Prêts de consommation et opérations de mise et de prise en pension
-portant sur des valeurs mobilières, des métaux précieux et
-des matières premières40
-
-Seule la différence entre la garantie et la position sur valeurs mobilières, métaux précieux ou matières premières des prêts de consommation et des opérations de mise et
-de prise en pension portant sur des valeurs mobilières, des métaux précieux et des
-matières premières doit être couverte par des fonds propres afin de couvrir le risque
-de crédit, lorsque toutes les conditions suivantes sont remplies:41
-a.42 la garantie est constituée par le nantissement, ou une autre forme de sûreté
-de qualité au moins équivalente, de dépôts de fonds ou de valeurs mobilières, métaux précieux et matières premières négociées auprès d’une bourse
-reconnue ou sur un marché représentatif;
-b.43 la garantie, de même que la position sur valeurs mobilières, métaux précieux
-ou matières premières, font l’objet d’une évaluation quotidienne au cours du
-marché;
-c.
-
-d’éventuels excès ou insuffisances de couverture par rapport à la position
-initiale sont rectifiés quotidiennement par un appel de marge ou par la modification des garanties déposées. Lorsqu’il n’est pas donné suite à une telle
-demande supplémentaire, les opérations sont liquidées durant la période
-usuelle dans les bourses d’options et de «futures».
-
-Art. 12h44
-
-Calcul de la position nette
-
-1 La position nette est calculée de la manière suivante:
-
-éléments effectivement disponibles
-(plus les prétentions portant sur la restitution des titres prêtés, déduction faite
-des engagements de restituer les titres empruntés)
-+
-
-40
-41
-42
-43
-44
-
-18
-
-achats au comptant et à terme non exécutés
-(y compris les «financial futures» et les «swaps»)
-
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-
-Banques et caisses d’épargne - O
-
-952.02
-
-./.
-
-ventes au comptant et à terme non exécutées
-(y compris les «financial futures» et les «swaps»)
-
-+
-
-engagements fermes de reprise lors d’émissions, déduction faite des sousparticipations accordées et des souscriptions fermes dans la mesure où elles
-éliminent le risque de prix encouru par la banque
-
-+
-
-prétentions à la livraison liées à l’achat de «calls» évalués au facteur delta
-
-./.
-
-engagements de livrer liés à l’émission de «calls» évalués au facteur delta
-
-+
-
-prétentions à la livraison liées à l’émission de «puts» évalués au facteur delta
-
-./.
-
-engagements de livrer liés à l’achat de «puts» évalués au facteur delta.
-
-2 Tout montant éventuel porté au passif du bilan sous correctifs de valeurs et provi-
-
-sions doit être déduit de la position nette.
-3 En ce qui concerne les positions qui ne font pas partie du portefeuille de négoce
-
-(art. 14, let. e), il faut prendre en compte la valeur comptable des éléments effectivement disponibles.
-Art. 12i45
-
-Pondération en fonction du risque des positions nettes hors
-du portefeuille de négoce et du portefeuille de négoce selon
-l’art. 12l, al. 2 (méthode simplifiée)
-
-1 La position nette des instruments sur taux d’intérêt et des titres de participation
-
-hors du portefeuille de négoce (art. 14, let. e) et des instruments sur taux d’intérêt et
-des titres de participation du portefeuille de négoce selon l’art. 12l, al. 2 (méthode
-simplifiée), d’un même émetteur dont la pondération en fonction du risque est identique doit être couverte par des fonds propres.
-2 La position nette des instruments sur taux d’intérêt doit être pondérée pour chaque
-
-émetteur aux taux prévus par l’art. 12a, al. 1. Il est permis de pondérer à concurrence
-de la moitié les instruments sur taux d’intérêt de rang subordonné négociés auprès
-d’une bourse reconnue. Les titres de participation doivent être pondérés de la
-manière suivante pour chaque émetteur:
-1
-
-125 %
-
-1.1 les actions et les autres titres de participation négociés auprès d’une bourse
-reconnue qui ne sont pas comptabilisés sous participations;
-1.2 les parts de fonds de placement suisses et étrangers, qui ont reçu l’autorisation d’être distribués en Suisse et dont le règlement contient un engagement
-de rachat quotidien des parts;
-1.3 les parts de fonds de placement immobiliers qui sont négociés auprès d’une
-bourse reconnue.
-2
-
-250 %
-
-2.1 les actions et les autres titres de participation qui ne sont pas négociés auprès
-d’une bourse reconnue ni comptabilisés sous participations;
-45
-
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-
-19
-
-952.02
-
-Crédit
-
-2.2 les parts de fonds de placement suisses et étrangers qui n’ont pas reçu l’autorisation d’être distribués en Suisse ou dont le règlement ne contient pas d’engagement de rachat quotidien des parts;
-2.3 les parts de fonds de placement immobiliers qui ne sont pas négociés auprès
-d’une bourse reconnue:
-3
-
-500 %
-
-3.1 les participations qui ne doivent pas être consolidées, à l’exception des participations à des entreprises du secteur bancaire et financier;
-3.2 les actions et les autres titres de participation comptabilisés sous immobilisations financières dans la mesure où, pris seuls ou cumulés avec les titres
-comptabilisés sous participations et les titres du portefeuille de négoce
-(art. 14, let. e), ils constituent une participation qualifiée au sens de l’art. 3,
-al. 2, let. cbis, de la loi.
-Art. 12k46
-
-Propres titres et participations qualifiées du portefeuille de négoce
-
-1 Les positions nettes longues suivantes de propres titres doivent être pondérées avec
-
-un facteur de 1250 %:
-a.
-
-les propres actions et les autres titres de participation émis par la banque et
-que celle-ci détient directement ou indirectement dans le portefeuille de
-négoce (art. 14, let. e);
-
-b.
-
-les instruments sur taux d’intérêt de rang subordonné émis par la banque et
-que celle-ci détient, directement ou indirectement, dans le portefeuille de
-négoce (art. 14, let. e).
-
-2 La position nette des actions et autres titres de participation du portefeuille de négoce (art. 14, let. e) doit être pondérée avec un facteur de 250 % dans la mesure où,
-pris seuls ou cumulés avec les titres comptabilisés sous immobilisations financières
-et sous participations, ils constituent une participation qualifiée au sens de l’art. 3,
-al. 2, let. cbis, de la loi;
-
-Art. 12l47
-
-Positions-risque de marché
-
-1 Les fonds propres nécessaires à la couverture des risques de marché pour les ins-
-
-truments sur taux d’intérêt et les titres de participation du portefeuille de négoce
-(art. 14, let. e) ainsi que pour les devises, or et matières premières de l’ensemble de
-la banque sont déterminés, au choix, selon la méthode standardisée ou selon la méthode des modèles.
-2 La banque peut calculer les fonds propres nécessaires pour les instruments sur taux
-
-d’intérêt et les titres de participation du portefeuille de négoce (art. 14, let. e) en
-application des art. 12a à 12k si les valeurs limite fixées dans les directives de la
-Commission des banques ne sont pas dépassées (méthode simplifiée).
-
-46
-47
-
-20
-
-Introduit par le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-Introduit par le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-
-Banques et caisses d’épargne - O
-
-Art. 12m48
-
-952.02
-
-Méthode standardisée de calcul du risque de marché des instruments
-sur taux d’intérêt et des titres de participation du portefeuille
-de négoce
-
-1 Lors de l’application de la méthode standardisée aux instruments sur taux d’intérêt
-
-et aux titres de participation, les fonds propres nécessaires à la couverture du risque
-spécifique et du risque général de marché doivent être calculés séparément.
-2 Les fonds propres nécessaires à la couverture du risque spécifique des instruments
-
-sur taux d’intérêt sont établis en multipliant la position nette de chaque émetteur,
-calculée en application de l’art. 12h, par les facteurs suivants:
-1
-
-0%
-instruments sur taux d’intérêt d’émetteurs énumérés à l’art. 12a, al. 1, ch. 1.2
-et 1.3;
-
-2
-
-2.5 %
-instruments qualifiés sur taux d’intérêt selon l’art. 14, let. f;
-
-3
-
-8%
-autres instruments sur taux d’intérêt;
-
-4
-
-10 %
-instruments sur taux d’intérêt «high yield» selon l’art. 14, let. g.
-
-3 Les fonds propres nécessaires à la couverture du risque général de marché des ins-
-
-truments sur taux d’intérêt correspondent à la valeur établie pour chaque devise en
-application de la méthode des échéances ou de la méthode de la «duration».
-4 Les fonds propres nécessaires à la couverture du risque spécifique des titres de
-
-participation s’élèvent à 8 % de la position nette de chaque émetteur selon l’art. 12h.
-En ce qui concerne les portefeuilles d’actions diversifiés et liquides selon l’art. 14,
-let. h, les exigences se montent à 4 % de la position nette de chaque émetteur selon
-l’art. 12h. Pour les contrats sur indices d’actions, elles sont de 2 %.
-5 Les fonds propres nécessaires à la couverture du risque général de marché des
-
-titres de participation correspondent à 8 % de la position nette de chaque marché
-national ou de chaque zone homogène d’une devise.
-Art. 12n49
-
-Méthode standardisée de calcul du risque de marché des devises,
-de l’or et des matières premières
-
-1 Les fonds propres nécessaires à la couverture des risques de marché des positions
-
-sur devises se montent à 10 % de la valeur la plus élevée des totaux des positions
-nettes longues d’une part et des positions nettes courtes d’autre part.
-2 Les fonds propres nécessaires à la couverture des risques de marché des positions
-
-sur or représentent 10 % de la position nette.
-
-48
-49
-
-Introduit par le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-Introduit par le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-
-21
-
-952.02
-
-Crédit
-
-3 Les fonds propres nécessaires à la couverture des risques de marché des positions
-
-sur matières premières correspondent à l’addition de 20 % de la position nette de
-chaque groupe de matières premières et de 3 % de la position brute de chaque
-groupe de matières premières (total des valeurs absolues des positions longues et
-courtes).
-Art. 12o50
-
-Méthode des modèles pour le calcul du risque de marché
-
-1 La Commission des banques peut, sur demande, accorder à une banque l’auto-
-
-risation de calculer les fonds propres nécessaires à la couverture des risques de marché en application de la méthode des modèles, dans la mesure où cette dernière remplit en permanence les exigences minimales énumérées dans les directives de la
-Commission des banques.
-2 Les fonds propres nécessaires selon la méthode des modèles correspondent au plus
-
-élevé des montants suivants: le montant exposé au risque du jour précédent, d’une
-part, ou la moyenne des montants exposés au risque quotidien des soixante jours de
-négoce précédents multipliée par le facteur de multiplication spécifique à chaque
-établissement, fixé par la Commission des banques, d’autre part. Le facteur de multiplication s’élève à trois au moins et dépend du respect des conditions minimales
-ainsi que de l’exactitude des prévisions du modèle interne.
-Art. 12p51
-
-Directives de la Commission des banques
-
-Lors de la détermination des fonds propres nécessaires à la couverture des risques de
-marché selon la méthode standardisée et la méthode des modèles, ainsi que des exigences en matière de fonds propres sur base consolidée, les directives de la Commission des banques doivent être observées.
-Art. 13
-
-Déductions des fonds propres nécessaires52
-
-Sont déduits du total des fonds propres nécessaires:53
-a.54 pour toutes les banques, 6 % des correctifs de valeurs et des provisions
-comptabilisés sous les passifs en couverture des positions pour lesquelles des
-fonds propres sont exigés, déduction faite des réserves latentes prises en
-compte selon l’art. 11b, al. 1, let. b, et déduction faite des correctifs de
-valeurs comptabilisés au passif qui ont été pris en compte lors du calcul de la
-position nette selon l’art. 12h, al. 2;
-b.
-
-50
-51
-52
-53
-54
-
-22
-
-pour les banques cantonales dont tous les engagements de rang non subordonné sont garantis par le canton, 12,5 % supplémentaires au maximum des
-fonds propres exigibles, dans la mesure où ceux-ci ne sont pas contrebalancés par des engagements de rang subordonné pris en compte selon l’art. 11b,
-al. 2, let. b.
-
-Introduit par le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-Introduit par le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-
-Banques et caisses d’épargne - O
-
-Art. 13a
-
-952.02
-
-Consolidation des fonds propres
-
-1 Lorsqu’une banque forme une unité économique avec une ou plusieurs entreprises
-
-actives dans le domaine financier ou sociétés immobilières, ou qu’il y a lieu de supposer, en raison d’autres circonstances, qu’elle est de droit ou de fait tenue d’apporter son soutien à une telle entreprise, elle doit respecter les dispositions sur les fonds
-propres tant individuellement que sur base consolidée.
-2 Lorsque la banque détient directement ou indirectement plus de la moitié des voix
-
-d’une entreprise active dans le domaine bancaire ou financier ou d’une société
-immobilière qui a son siège en Suisse ou à l’étranger, ou qu’elle la domine d’une
-autre manière, elle a en principe toujours l’obligation de consolider selon l’al. 1.
-3 Lorsque des entreprises du secteur bancaire ou financier, prises individuellement
-
-ou ensemble, exercent une influence insignifiante sur l’application des dispositions
-sur les fonds propres en raison de leur relation avec la banque ou de leur propre taille
-et activité, la banque peut, avec l’accord de l’organe de révision, renoncer à les
-prendre en compte dans la consolidation et, le cas échéant, s’abstenir d’établir un
-calcul consolidé des fonds propres. La Commission des banques peut dispenser des
-sous-groupes de la consolidation des fonds propres lorsque le groupe entier est luimême soumis à une surveillance adéquate sur base consolidée.
-4 Lorsqu’une
-
-banque exerce l’influence dominante conjointement avec d’autres
-actionnaires ou associés qui ne sont pas pris en compte dans la consolidation, elle a
-l’obligation de consolider si sa part au capital avec droit de vote atteint au moins
-20 % et qu’en raison de cette domination, la banque est de droit ou de fait tenue
-d’apporter son soutien à l’entreprise conjointe dans une mesure équivalente à sa part
-au capital.
-
-5 Les sociétés qui doivent être consolidées selon les al. 1 et 2 sont en principe prises
-en compte selon la méthode de l’intégration globale. Les participations minoritaires
-à une entreprise au sens de l’al. 4 sont prises en compte selon la méthode de
-l’intégration proportionnelle. Les participations qui sont détenues à raison de 50 %
-des voix avec un second actionnaire ou associé peuvent être consolidées selon la
-méthode de l’intégration globale ou selon celle de l’intégration proportionnelle.
-6 Les participations qui dépassent 50 % des voix peuvent, avec l’approbation de la
-
-Commission des banques, être consolidées selon la méthode de l’intégration proportionnelle lorsqu’il est établi par contrat:
-a.
-
-que le soutien de la société tenue de consolider se limite à sa propre quotepart, et
-
-b.
-
-que les autres actionnaires ou associés sont tenus, dans la mesure de leur
-quote-part, d’apporter leur soutien et sont légalement et financièrement en
-mesure de le faire.
-
-7 Dans des cas particuliers, la Commission des banques peut déroger à l’al. 1 et dis-
-
-penser des banques en tout ou en partie de respecter les dispositions sur les fonds
-propres sur base individuelle, notamment lorsqu’une organisation centrale remplit
-les conditions de l’art. 4, al. 3.
-
-23
-
-952.02
-
-Crédit
-
-Art. 13b
-
-Etat des fonds propres
-
-1 L’état des fonds propres doit être dressé dans un délai de deux mois selon une for-
-
-mule établie par la Commission des banques, et déposé auprès de la Banque Nationale Suisse:55
-a.
-
-trimestriellement sur base individuelle;
-
-b.
-
-semestriellement sur base consolidée.
-
-2 La banque doit informer immédiatement la Commission des banques lorsqu’elle ne
-
-remplit pas les exigences en matière de fonds propres.
-3 La Commission des banques peut demander aux banques opérant au niveau inter-
-
-national selon l’art. 14, let. c, de lui remettre en sus un calcul des fonds propres pris
-en compte et exigibles sur base consolidée selon les standards minimaux du Comité
-de Bâle sur le contrôle bancaire.56
-Art. 14
-
-Définitions
-
-Aux art. 12 à 13b, on entend par:
-a.57 pays de l’OCDE:
-1. les pays membres à part entière de l’Organisation de coopération et de
-développement économique;
-2. les pays qui ont conclu des accords spéciaux de prêt avec le Fonds
-monétaire international dans le cadre de ses Accords généraux d’emprunt;
-à l’exclusion des pays qui ont rééchelonné leur dette extérieure au cours des
-cinq dernières années et des pays dont la note concernant les engagements à
-long terme en devises étrangères, établie par une agence de notation reconnue par la Commission des banques, est inférieure à «investment grade» ou
-qui ne disposent d’aucune note et dont le rendement à l’échéance et la durée
-résiduelle ne sont pas comparables à ceux d’un engagement à long terme
-disposant d’une note «investment grade».
-b.
-
-55
-56
-57
-
-24
-
-banques multilatérales de développement:
-1. la Banque internationale pour la reconstruction et le développement
-(International Bank for Reconstruction and Development, IBRD),
-2. la Société financière internationale (International Finance Corporation,
-IFC),
-3. la Banque interaméricaine de développement (Inter American Development Bank, IADB),
-4. la Banque asiatique de développement (Asian Development Bank,
-AsDB),
-
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-
-Banques et caisses d’épargne - O
-
-952.02
-
-5.
-
-la Banque africaine de développement (African Development Bank,
-AfDB),
-6. la Banque européenne d’investissement (European Investment Bank,
-EIB),
-7. le Fonds de développement social du Conseil de l’Europe (Council of
-Europe Social Development Fund),
-8. la Banque nordique d’investissement (Nordic Investment Bank),
-9. la Banque de développement des Caraïbes (Caribbean Development
-Bank),
-10. la Banque européenne pour la reconstruction et le développement
-(European Bank for Reconstruction and Development, EBRD);
-c.
-
-banques opérant au niveau international:
-Les banques qui disposent de succursales à l’étranger ou qui y détiennent des
-participations à des entreprises du secteur bancaire ou financier qu’elles
-doivent consolider selon l’art. 13a.
-
-d.
-
-marché représentatif:
-Tout marché organisé comprenant une publication régulière des cours et où
-au moins trois teneurs de marché («market makers») indépendants les uns
-des autres offrent en règle générale quotidiennement des cours.
-
-e.58 portefeuille de négoce
-le portefeuille de négoce se compose des positions qui remplissent l’ensemble des conditions suivantes:
-1. la banque gère les positions de manière active et avec l’intention de
-tirer profit des variations de cours du marché,
-2. la banque a l’intention de conserver à court terme les risques de position,
-3. les risques de position peuvent être négociés auprès d’une bourse reconnue ou sur un marché représentatif,
-4. les positions sont évaluées quotidiennement aux cours du marché;
-f.59 instruments qualifiés sur taux d’intérêt:
-instruments sur taux d’intérêt qui remplissent l’un des critères suivants:
-1. la note «investment grade» ou plus élevée accordée par au moins deux
-agences de notation reconnues par la Commission des banques, ou
-2. la note «investment grade» ou plus élevée accordée par une agence de
-notation reconnue par la Commission des banques, à condition
-qu’aucune autre agence de notation reconnue par la Commission des
-banques n’ait attribué une note inférieure, ou
-3. sans note mais avec un rendement à l’échéance et une durée résiduelle
-comparables à ceux de titres disposant d’une note «investment grade»,
-dans la mesure où l’un des titres de cet émetteur est négocié auprès
-58
-59
-
-Introduite par le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-Introduite par le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-
-25
-
-952.02
-
-Crédit
-
-d’une bourse reconnue ou sur un marché représentatif selon l’art. 14,
-let. d.
-g.60 instruments sur taux d’intérêt «high yield»:
-instruments sur taux d’intérêt qui remplissent l’un des critères suivants:
-1. la note «Caa», «CCC» ou inférieure pour un instrument sur taux d’intérêt à long terme, ou une note équivalente pour un instrument à court
-terme, accordée par une agence de notation reconnue par la Commission des banques;
-2. sans note, mais avec un rendement à l’échéance et une durée résiduelle
-comparables à ceux de titres disposant d’une note «Caa», «CCC» ou
-inférieure pour un instrument sur taux d’intérêt à long terme ou une
-note équivalente pour un instrument à court terme.
-h.61 portefeuille d’actions diversifié et liquide:
-un portefeuille est considéré comme diversifié et liquide lorsque
-1. aucune position de titres d’un émetteur individuel ne dépasse 5 % de
-l’ensemble du portefeuille, et
-2. les actions sont cotées en bourse.
-Art. 14a
-L’art. 4, al. 2bis, de la loi, n’est pas applicable:
-a.62 aux actions ou parts détenues temporairement en vue de l’assainissement ou
-du sauvetage d’une entreprise;
-b.
-
-lors de la prise ferme ou à la commission d’une émission de titres pendant la
-durée normale d’une émission;
-
-c.
-
-lorsque la différence entre la valeur comptable et les limites fixées pour les
-participations est intégralement couverte par des fonds propres disponibles
-susceptibles d’être pris en compte.
+les conglomérats financiers.
 
 5. Liquidités
-Art. 1563
-Art. 1664
+Art. 1525
+Art. 1626
 
 Actifs disponibles
 
 1 Sont réputés actifs disponibles (liquidités) selon l’art. 4 de la loi, pour leur valeur
 
 comptable:
-60
-61
-62
-63
-64
-
+25
 26
 
-Introduite par le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-Introduite par le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
+8
+
 Abrogé par le ch. I de l’O du 24 mars 2004, avec effet au 1er janv. 2005 (RO 2004 2875).
 Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 2875).
 
-Banques et caisses d’épargne - O
+Banques et caisses d’épargne – O
 
 952.02
 
@@ -1751,23 +553,24 @@ b.
 les valeurs admises en pension (opérations «repos») par la Banque nationale
 dans le cadre de la politique monétaire;
 
-c.65 les titres de créance de débiteurs domestiques négociés sur un marché représentatif, à l’exception des propres titres de la banque et des sociétés formant
+c.27 les titres de créance de débiteurs domestiques négociés sur un marché représentatif, à l’exception des propres titres de la banque et des sociétés formant
 avec elle une entité économique;
 d.
 
 les valeurs admises au réescompte, en nantissement (lombard) ou en pension
-(«opérations repos») par la banque centrale étrangère du pays où est implantée une succursale;
+(«opérations repos») par la banque centrale étrangère du pays où est
+implantée une succursale;
 
-e.66 les titres de créance d’Etats étrangers et d’autres collectivités de droit public
+e.28 les titres de créance d’Etats étrangers et d’autres collectivités de droit public
 négociés sur un marché représentatif;
-f.67 les titres de créance et les acceptations de banques étrangères de premier
+f.29 les titres de créance et les acceptations de banques étrangères de premier
 ordre ainsi que d’autres titres équivalents jusqu’à six mois d’échéance;
 g.
 
 les métaux précieux (or, argent, platine, palladium) et les avoirs en métaux
 précieux jusqu’à un mois d’échéance, sous déduction des engagements respectifs correspondants;
 
-h.68 les comptes courants débiteurs et les avances à terme fixe jusqu’à un mois
+h.30 les comptes courants débiteurs et les avances à terme fixe jusqu’à un mois
 d’échéance, garantis par des valeurs selon les let. b et c;
 i.
 
@@ -1784,36 +587,36 @@ assuré.
 rence des engagements existants pour lesquels ils répondent, y compris la marge de
 couverture.
 
-65
-66
-67
-68
-
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 4849).
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 4849).
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 4849).
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 4849).
-
 27
+28
+29
+30
+
+Nouvelle teneur selon le ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 4849).
+Nouvelle teneur selon le ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 4849).
+Nouvelle teneur selon le ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 4849).
+Nouvelle teneur selon le ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 4849).
+
+9
 
 952.02
 
 Crédit
 
-Art. 16a69
+Art. 16a31
 
-Actifs disponibles à compenser70
+Actifs disponibles à compenser32
 
-Les actifs disponibles suivants, jusqu’à un mois d’échéance, doivent être compensés:71
+Les actifs disponibles suivants, jusqu’à un mois d’échéance, doivent être compensés:33
 a.
 
 les avoirs en banque à vue ou à terme;
 
-b.72
+b.34
 
 les titres de créance, dans la mesure où ils ne sont pas pris en compte selon
 l’art. 16;
@@ -1829,24 +632,24 @@ d.
 
 les avoirs figurant sous «autres actifs».
 
-Art. 1773
+Art. 1735
 
-Engagements à court terme devant être couverts74
+Engagements à court terme devant être couverts36
 
-Les engagements à court terme suivants doivent être couverts:75
-a.76 l’excédent des engagements à court terme à compenser (art. 17a) sur les
+Les engagements à court terme suivants doivent être couverts:37
+a.38 l’excédent des engagements à court terme à compenser (art. 17a) sur les
 actifs disponibles à compenser (art. 16a);
 
-69
-70
-71
-72
-73
-74
-75
-76
+31
+32
+33
+34
+35
+36
+37
+38
 
-28
+10
 
 b.
 
@@ -1876,17 +679,17 @@ Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 2875).
 
-Banques et caisses d’épargne - O
+Banques et caisses d’épargne – O
 
-Art. 17a77
+Art. 17a39
 
 952.02
 
-Engagements à court terme à compenser78
+Engagements à court terme à compenser40
 
 1 Les engagements à court terme suivants, jusqu’à un mois d’échéance, doivent être
 
-compensés:79
+compensés:41
 a.
 
 les engagements en banque à vue ou à terme;
@@ -1915,16 +718,16 @@ les engagements figurant sous «autres passifs».
 2 Les dettes contractées contre nantissement d’actifs disponibles (art. 16, al. 3) peu-
 
 vent être déduites au préalable du montant des engagements à court terme et
-n’entrent pas dans cette compensation.80
-Art. 1881
+n’entrent pas dans cette compensation.42
+Art. 1843
 
-Taux de couverture, obligation d’annoncer et consolidation82
+Taux de couverture, obligation d’annoncer et consolidation44
 
 1 Les actifs disponibles (art. 16) doivent constamment représenter au moins 33 %
 
 des engagements à court terme (art. 17). Pour le calcul, il faut tout d’abord compenser les actifs disponibles selon l’art. 16a et les engagements à court terme selon
 l’art. 17a. Le solde correspond à l’excédent au sens de l’art. 16, al. 1, let. i, ou de
-l’art. 17, let. a.83
+l’art. 17, let. a.45
 2 La banque est tenue d’avertir l’organe de révision lorsque ses engagements à vue et
 
 jusqu’à un mois d’échéance envers un client ou une banque excédent 10 % de
@@ -1933,17 +736,14 @@ compensés. On ne prendra en compte les dépôts au sens de l’art. 17, let. c,
 taux prévu à ce même article. Les engagements à l’égard de sociétés juridiquement
 indépendantes et de personnes physiques qui, en raison de leurs liens, concentrent en
 leurs mains plus de 50 % du capital sont considérés comme formant une seule entité.
-3 Les banques sont tenues de veiller à ce que le groupe, au sens de l’art. 13a, dispose
 
-de la liquidité adéquate.84
-77
-78
-79
-80
-81
-82
-83
-84
+39
+40
+41
+42
+43
+44
+45
 
 Introduit par le ch. I de l’O du 25 nov. 1987, en vigueur depuis le 1er janv. 1988
 (RO 1988 106).
@@ -1959,16 +759,18 @@ Introduit par le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er janv. 
 (RO 2004 2875).
 Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 2875).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 2875).
 
-29
+11
 
 952.02
 
 Crédit
 
-Art. 1985
+3 Les banques doivent veiller à disposer d’une liquidité adéquate dans le groupe
+
+financier et dans le conglomérat financier au sens des art. 6 à 12 de l’ordonnance du
+29 septembre 2006 sur les fonds propres46.47
+Art. 1948
 
 Liquidités complémentaires
 
@@ -1987,7 +789,7 @@ pour la fin de chaque exercice;
 b.
 
 des dépôts inscrits au bilan selon la let. a et qui sont privilégiés selon les
-art. 37b de la loi et 23 de l’ordonnance du 30 juin 2005 sur la faillite bancaire86;
+art. 37b de la loi et 23 de l’ordonnance du 30 juin 2005 sur la faillite bancaire49;
 
 c.
 
@@ -2005,7 +807,7 @@ banque.
 
 publie de manière appropriée le montant à annoncer selon l’al. 2, let. b, si cela parait
 nécessaire à la protection des créanciers non privilégiés.
-Art. 2087
+Art. 2050
 
 Etat de liquidité
 
@@ -2016,445 +818,31 @@ pect des dispositions relatives à la liquidité.
 
 banques élabore le formulaire prévu à cet effet.
 
-85
-86
-87
+46
+47
+48
+49
+50
 
-30
+12
 
+RS 952.03
+Nouvelle teneur selon le ch. 1 de l’annexe 7 à l’O du 29 sept. 2006 sur les fonds propres,
+en vigueur depuis le 1er janv. 2007 (RS 952.03).
 Abrogé par le ch. I de l’O du 24 mars 2004 (RO 2004 2875). Nouvelle teneur selon le
 ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4849).
 RS 952.812.32
 Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 2875).
 
-Banques et caisses d’épargne - O
+Banques et caisses d’épargne – O
 
 952.02
 
-6.88 Répartition des risques
-Art. 21
+6.51 ...
+Art. 21 à 22
 
-Annonce des gros risques
-
-1 Lorsqu’une position risque calculée d’après l’art. 21d atteint ou dépasse envers une
-
-contrepartie 10 % des fonds propres disponibles de la banque d’après les art. 11 à
-11d, elle constitue un gros risque.89
-2 La banque est tenue de remettre trimestriellement à son organe préposé à la haute
-
-direction, à la surveillance et au contrôle et, dans le délai d’un mois, à l’organe de
-révision institué par la loi, sur la base d’un formulaire établi par la Commission des
-banques, un relevé de tous les gros risques existant aux échéances choisies. L’organe
-de révision surveille le contrôle interne des gros risques et en apprécie le développement.
-3 Lorsqu’une position risque concerne un membre des organes de la banque ou un
-
-participant qualifié au sens de l’art. 3, al. 2, let. cbis, de la loi, une personne ou une
-société qui leur sont proches, le gros risque doit être signalé dans le relevé sous la
-rubrique générale «affaires avec les organes».
-4 Lorsqu’une position risque concerne des sociétés du groupe qui sont incluses dans
-
-la consolidation des fonds propres et dans celle de la répartition des risques de la
-banque ou d’un groupe bancaire ou financier dont elle fait partie, ou encore une
-société dominée par la banque mais n’ayant pas besoin d’être consolidée, le gros
-risque doit être signalé dans le relevé sous la rubrique générale «affaires du groupe».
-Les parties de la position risque affaires du groupe qui, conformément aux art. 21a,
-al. 2, et 22, al. 2, let. b, sont exclues de la limite maximale, doivent aussi être annoncées.
-5 Les gros risques visés à l’art. 21a, al. 5, doivent être annoncés avant déduction des
-
-fonds propres librement disponibles que la banque prend en compte.
-Art. 21a
-
-Limite maximale applicable aux gros risques
-
-1 Une position risque ne doit pas dépasser 25 % des fonds propres disponibles de la
-
-banque définis aux art. 11 à 11d.90
-2 Lorsque la banque fait partie d’un groupe bancaire ou financier qui est soumis à
-
-une surveillance consolidée considérée comme appropriée, les positions risque des
-sociétés du groupe qui sont incluses dans la consolidation des fonds propres et de la
-répartition des risques et:
-
-88
-89
-90
-
-Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1996 45).
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-
-31
-
-952.02
-
-Crédit
-
-a.
-
-qui sont soumises de leur côté individuellement à une surveillance appropriée; ou
-
-b.
-
-qui n’ont en qualité de contreparties que des sociétés du groupe qui sont soumises de leur côté individuellement à une surveillance appropriée,
-
-sont exclues de la limite maximale au sens de l’al. 1.
-3 Si la banque constate qu’une position risque dépasse la limite maximale, elle doit
-
-en informer immédiatement son organe de révision et91 la Commission des banques.
-4 Si le dépassement est uniquement la conséquence de la réunion de contreparties
-
-jusqu’alors indépendantes l’une de l’autre ou de la réunion de la banque avec
-d’autres entreprises du secteur financier, il doit être supprimé dans le délai de deux
-ans.
-5 La limite maximale peut être dépassée sans notification immédiate au sens de
-
-l’al. 3 à condition de couvrir intégralement le dépassement par des fonds propres
-librement disponibles. Un tel recours à des fonds propres librement disponibles doit
-être mentionné dans l’état des fonds propres visé à l’art. 13b.
-Art. 21b
-
-Limite maximale applicable à la somme des gros risques
-
-1 La somme des gros risques définis à l’art. 21, al. 1, ne doit pas dépasser 800 % des
-
-fonds propres disponibles de la banque définis aux art. 11 à 11d.92
-2 Ne doivent pas être intégrées dans le calcul de l’al. 1 les positions suivantes:
-
-a.
-
-les créances énumérées à l’art. 12a, al. 1, ch. 2.1, 2.2, 2.4, 2.6 et 2.7;
-
-b.
-
-les créances sur les sociétés du groupe bancaire ou financier si elles sont
-exclues de la limite maximale conformément aux art. 21a, al. 2, et 22, al. 2,
-let. b;
-
-c.
-
-les quotes-parts de positions risque intégralement couvertes par des fonds
-propres librement disponibles;
-
-d.
-
-les positions risque qui, après les déductions prévues aux let. a à c, ne constituent plus un gros risque au sens de l’art. 21, al. 1;
-
-e.
-
-les créances sur un consortium, conformément à l’art. 21c, al. 1, let. c, pour
-autant et dans la mesure où elles sont simultanément incluses comme des
-gros risques dans la position risque d’un ou de plusieurs consorts en application de l’art. 21e, al. 4.
-
-3 Les art. 21a, al. 3, 4 et 5, et 22, al. 2, let. a et c, sont applicables par analogie.
-
-Art. 21c
-
-Groupe de contreparties liées
-
-1 Tout ensemble composé d’au moins deux personnes physiques ou morales doit être
-
-considéré comme un groupe de contreparties liées et traité comme une seule entité:
-
-91
-92
-
-32
-
-RO 1996 1023
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-
-Banques et caisses d’épargne - O
-
-952.02
-
-a.
-
-lorsque l’une d’entre elles, directement ou indirectement, détient dans l’autre
-une participation de plus de la moitié des voix ou exerce de toute autre
-manière une influence dominante sur elle; ou
-
-b.
-
-qu’il existe entre elles des liens tels qu’il est probable que, si l’une d’entre
-elles rencontrait des problèmes financiers, les autres connaîtraient des difficultés de paiement; ou
-
-c.
-
-qu’elles forment un consortium; plusieurs consortiums ne sont pas considérés comme des contreparties liées entre elles en cas d’identité d’un ou de
-tous les consorts. De même, les autres créances sur les consorts pris individuellement ne doivent pas être additionnées.
-
-2 Des entreprises juridiquement indépendantes en mains publiques ne sont pas con-
-
-sidérées comme formant entre elles ou avec la collectivité de droit public qui les
-domine des contreparties liées lorsque la collectivité de droit public ne répond pas
-des engagements de l’entreprise ou lorsqu’il s’agit d’une banque ayant son siège
-principal dans un pays de l’OCDE.
-3 La position risque d’un groupe de contreparties liées est constituée par le total des
-
-positions risque pondérées des contreparties individuelles.
-Art. 21d
-
-Position risque
-
-1 La position risque d’une contrepartie comprend les positions suivantes contractées
-
-sur cette contrepartie:
-a.
-
-les créances pondérées en application de l’art. 21e;
-
-b.
-
-les opérations hors bilan converties en leur équivalent-crédit et pondérées en
-application de l’art. 21e;
-
-c.
-
-les positions nettes longues en valeurs mobilières, établies conformément à
-l’art. 21k.
-
-2 Les titres de participation et les titres de créance de rang subordonné qui sont
-
-déduits des fonds propres de base ou du total des fonds propres, ou qui sont pondérés
-à 1250 % (art. 11a, al. 3, let. a, 11d et 12k, al. 1) ne sont pas inclus dans la position
-risque.93
-3 Tout engagement d’une contrepartie envers la banque doit être pris en compte à
-
-concurrence de la limite consentie par l’organe compétent et utilisable sans nouvelle
-décision d’octroi de crédit ou, s’il est plus élevé, du montant effectivement utilisé.
-4 La compensation entre créances et engagements n’est admise qu’aux mêmes con-
-
-ditions et dans la même mesure que celles qui sont prévues par les dispositions
-d’établissement des comptes et les dispositions sur les fonds propres.
-5 Les correctifs de valeur et les provisions spécifiques qui ont été constitués pour des
-
-créances, des opérations hors bilan et des positions nettes longues peuvent être
-déduits, avant la pondération, lors du calcul de la position risque.
-
-93
-
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-
-33
-
-952.02
-
-Crédit
-
-6 Les opérations de négoce (opérations au comptant et à terme, options) pour les-
-
-quelles la propre prestation a été fournie mais dont la contrepartie n’a pas exécuté sa
-prestation à la date valeur convenue doivent être pondérées en fonction du risque à la
-valeur de la contre-prestation.
-7 Les
-
-créances provenant du trafic des paiements et d’opérations de négoce ne
-doivent être incluses dans la position risque qu’à partir du troisième jour ouvrable
-qui suit la date valeur convenue.
-Art. 21e
-
-Pondération en fonction du risque selon la contrepartie ou la garantie
-
-1 On appliquera à toutes les positions d’une contrepartie le facteur de pondération en
-
-fonction du risque prévu par l’art. 12a, al. 1, et correspondant à cette contrepartie ou
-à la garantie reçue. En dérogation à ce principe, on appliquera aux crédits lombards
-visés à l’art. 12a, al. 1, ch. 4.3, un facteur de pondération en fonction du risque de
-50 %.
-2 Lorsqu’une position est couverte ou garantie par des titres de créance de tiers ou
-
-par des placements fiduciaires auprès de tiers, la banque doit intégrer la part garantie
-dans la position risque de la partie dont la solvabilité a été prise en compte lors de la
-décision d’octroi de crédit. En dérogation à ce principe, tous les crédits lombards
-peuvent être imputés à la contrepartie.
-3 Lorsque la solvabilité de la contrepartie et celle du tiers ont été jugées de même
-
-valeur, la banque peut au choix:
-a.
-
-traiter la partie garantie comme une créance directe sur le tiers; ou
-
-b.
-
-intégrer la partie garantie dans la position risque de la contrepartie en faisant
-abstraction de la couverture.
-
-4 Les créances sur un consortium seront imputées aux consorts pris isolément en
-
-fonction de leur quote-part. En cas de solidarité passive, la banque doit porter la
-totalité de la créance au compte de celui des consorts dont la solvabilité a été le
-mieux classée lors de la décision d’octroi de crédit.
-Art. 21f
-
-Opérations hors bilan
-
-Conformément aux art. 21g et 21h, les opérations hors bilan doivent être converties
-en leur équivalent-crédit et pondérées avec les facteurs qui sont applicables selon la
-contrepartie ou la garantie et qui sont énumérés à l’art. 21e.
-Art. 21g
-
-Engagements conditionnels et engagements irrévocables
-
-1 L’équivalent-crédit des engagements conditionnels et des engagements irrévoca-
-
-bles est obtenu par la multiplication de la valeur nominale ou de la valeur actualisée
-de chaque transaction avec son facteur de conversion en équivalent-crédit visé à
-l’art. 12d, al. 2.
-2 Les engagements irrévocables de crédit, couverts et non couverts, seront traités,
-
-indépendamment de leur durée, comme des limites consenties par l’organe compétent et utilisables sans nouvelle décision d’octroi de crédit au sens de l’art. 21d, al. 3.
-34
-
-Banques et caisses d’épargne - O
-
-952.02
-
-3 Les engagements conditionnels et les engagements irrévocables à propos desquels
-
-la banque a cédé des sous-participations seront traités conformément à l’art. 21e,
-al. 2 et 3.
-Art. 21h
-
-Contrats à terme et options achetées
-
-1 Les art. 12e et 12f sont applicables aux contrats à terme et aux options achetées.
-2 Pour les contrats négociés auprès d’une bourse reconnue, la banque est autorisée à
-
-déduire la couverture de marge lorsqu’elle est constituée par le nantissement,94 ou
-une autre forme de sûreté de qualité au moins équivalente, de dépôts de fonds ou de
-valeurs mobilières, de métaux précieux et des marchandises négociés auprès d’une
-bourse reconnue ou sur un marché représentatif et qu’elle fait l’objet d’une évaluation quotidienne au cours de marché.
-3 Lorsqu’une opération n’est pas dénouée à son terme, les banques qui appliquent la
-
-méthode de l’évaluation au prix du marché doivent la traiter comme une opération
-d’une durée résiduelle inférieure à un an jusqu’à son dénouement. Les banques qui
-appliquent la méthode de l’évaluation du risque initial doivent prendre en compte le
-facteur de conversion en équivalent-crédit qui correspond à la durée du contrat
-depuis qu’il a été conclu, augmentée d’une année supplémentaire.
-Art. 21i
-
-Prêts de consommation et opérations de mise et de prise en pension
-portant sur des valeurs mobilières, des métaux précieux et
-des marchandises
-
-Seule la différence entre la garantie et la position titres, métaux précieux ou marchandises des prêts de consommation et des opérations de mise et de prise en pension portant sur des valeurs mobilières, des métaux précieux et des marchandises
-doit être prise en compte lorsque les conditions de l’art. 12g sont remplies.
-Art. 21k
-
-Positions de risque inhérentes à l’émetteur
-
-1 La position nette longue des titres de créance et de participation de chaque émet-
-
-teur individuel comportant la même pondération en fonction du risque et se trouvant
-tant dans le portefeuille de négoce (art. 14, let. e) qu’en dehors, se calcule conformément à l’art. 12h et doit être pondérée en application des art. 12i, al. 2, et 12k,
-al. 2. Pour les participations qui ne doivent pas être consolidées, conformément à
-l’art. 12i, al. 4, ch. 3.1, on appliquera en dérogation à la règle un facteur de pondération en
-fonction du risque de 1662/3 %.95
-2 Lors du calcul de la position nette longue visée à l’art. 12h, les engagements fermes de reprise lors d’émissions, déduction faite des sous-participations accordées et
-des souscriptions fermes, dans la mesure où elles éliminent le risque de prix encouru
-par la banque, peuvent être multipliés par les facteurs de conversion suivants:96
-
-94
-95
-96
-
-RO 1996 1023
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-
-35
-
-952.02
-
-Crédit
-
-a.
-
-0,05 dès et y compris le jour où l’engagement ferme de reprise a été irrévocablement souscrit;
-
-b.
-
-0,1 le jour de la libération de l’émission;
-
-c.
-
-0,25 les deuxième et troisième jours ouvrables après la libération de
-l’émission;
-
-d.
-
-0,5 le quatrième jour ouvrable après la libération de l’émission;
-
-e.
-
-0,75 le cinquième jour ouvrable après la libération de l’émission;
-
-f.
-
-1 dès et y compris le sixième jour ouvrable après la libération de l’émission.
-
-Art. 21l
-
-Risques de marché
-
-Chaque banque est tenue de prévoir une limitation interne appropriée des principaux
-risques de marché de son activité.
-Art. 21m
-
-Consolidation
-
-La banque doit respecter les dispositions de répartition des risques tant individuellement que sur une base consolidée dans la mesure où elle est tenue, en application
-de l’art. 13a, de remplir les exigences en matière de fonds propres sur une base
-consolidée. L’annonce visée à l’art. 21, al. 2, doit intervenir sur une base consolidée
-semestriellement dans un délai de deux mois.
-Art. 22
-
-Allégements et renforcements
-
-1 Dans des cas particuliers, la Commission des banques peut décider que les prescriptions prévues aux art. 21 à 21m seront assouplies ou au contraire renforcées.
-2 La Commission des banques peut notamment:
-
-97
-
-36
-
-a.
-
-imposer une limite maximale de bonus de moins97 de 25 % pour une position risque;
-
-b.
-
-déclarer non applicable l’exception à la limite maximale visée à l’art. 21a,
-al. 2, pour certaines ou pour la totalité des sociétés du groupe, ou l’étendre à
-certaines sociétés du groupe qui ne remplissent pas les conditions posées à
-l’art. 21a, al. 2;
-
-c.
-
-autoriser sur demande préalable des dépassements limités dans le temps de
-la limite maximale;
-
-d.
-
-fixer un délai différent de celui prévu à l’art. 21a, al. 4;
-
-e.
-
-abaisser ou augmenter pour une contrepartie déterminée d’une banque le facteur de pondération en fonction du risque applicable selon l’art. 21e, al. 1;
-
-f.
-
-prescrire des limites maximales pour les immeubles détenus par une banque.
-
-RO 1996 1023
-
-Banques et caisses d’épargne - O
-
-952.02
-
-7.98 Comptes annuels
+7.52 Comptes annuels
 Art. 23
 
 Eléments constitutifs
@@ -2486,6 +874,9 @@ qui occupent moins de 50 personnes sont libérés de l’obligation de dresser d
 comptes consolidés.
 4 Les comptes consolidés doivent néanmoins être établis si:
 
+51
+52
+
 a.
 
 la banque est débitrice d’un propre emprunt par obligations;
@@ -2503,7 +894,17 @@ d.
 
 cela est nécessaire pour donner un aperçu aussi sûr que possible du patrimoine, de la situation financière et des résultats de la banque;
 
+Abrogé par le ch. 1 de l’annexe 7 à l’O du 29 sept. 2006 sur les fonds propres, avec effet
+au 1er janv. 2007 (RS 952.03).
+Nouvelle teneur selon le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
+(RO 1995 253).
+
+13
+
+952.02
 e.
+
+Crédit
 
 la banque domine, par le biais de la majorité des voix ou d’autre manière,
 une ou plusieurs banques, sociétés financières ou immobilières dont le siège
@@ -2515,19 +916,10 @@ consolidés d’une société mère ne doit pas établir de comptes consolidés 
 sous réserve de l’al. 4, let. c:
 a.
 
-98
-
 lorsque les comptes consolidés de la société mère sont établis et vérifiés
 selon les dispositions de la présente ordonnance ou des dispositions étrangères équivalentes; et
-Nouvelle teneur selon le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
-(RO 1995 253).
 
-37
-
-952.02
 b.
-
-Crédit
 
 qu’il publie les comptes consolidés de la société mère comme ses propres
 comptes annuels.
@@ -2555,6 +947,8 @@ Etablissement régulier des comptes
 
 blissement régulier des comptes, de manière à donner un aperçu aussi sûr que possible du patrimoine, de la situation financière et des résultats de la banque.
 2 L’établissement des comptes est régi en particulier par les principes suivants:
+
+14
 
 a.
 
@@ -2597,6 +991,10 @@ k.
 
 l’aspect économique.
 
+Banques et caisses d’épargne – O
+
+952.02
+
 3 Sont considérés comme essentiels (al. 2, let. d) les éléments et montants dont l’in-
 
 cidence sur les comptes annuels est telle qu’elle pourrait influencer les destinataires
@@ -2605,13 +1003,6 @@ des comptes annuels dans leur appréciation et leurs décisions à l’égard de
 
 Lorsque le résultat publié est présenté de façon sensiblement plus favorable que le
 résultat effectivement réalisé, en raison d’une dissolution de réserves latentes, la dissolution doit être indiquée.
-
-38
-
-Banques et caisses d’épargne - O
-
-952.02
-
 5 Les comptes annuels mentionnent les chiffres de l’exercice précédent. Lors du bouclement intermédiaire, le bilan mentionne les chiffres du bouclement annuel précédent et le compte de résultat ceux du bouclement intermédiaire de l’exercice précédent.
 
 Art. 25
@@ -2673,10 +1064,6 @@ Passifs
 2.11
 2.12
 2.13
-2.14
-2.15
-2.16
-2.17
 
 Engagements résultant de papiers monétaires
 Engagements envers les banques
@@ -2691,6 +1078,16 @@ Réserves pour risques bancaires généraux
 Capital social
 Réserve légale générale
 Réserve pour propres titres de participation
+15
+
+952.02
+2.14
+2.15
+2.16
+2.17
+
+Crédit
+
 Réserve de réévaluation
 Autres réserves
 Bénéfice reporté
@@ -2699,19 +1096,12 @@ Bénéfice de l’exercice
 à déduire
 2.18
 2.19
-
-Perte reportée
-Perte de l’exercice
-39
-
-952.02
-
-Crédit
-
 2.20
 2.20.1
 2.20.2
 
+Perte reportée
+Perte de l’exercice
 Total des passifs
 Total des engagements de rang subordonné
 Total des engagements envers les sociétés du groupe et les participants
@@ -2770,29 +1160,15 @@ Produits et charges de l’activité bancaire ordinaire
 
 1.1
 1.1.1
-1.1.2
 
 Résultat des opérations d’intérêts
 Produit des intérêts et des escomptes
-Produit des intérêts et des dividendes des portefeuilles destinés au
-négoce
-Produit des intérêts et des dividendes des immobilisations financières
-Charges d’intérêts
-Sous-total résultat des opérations d’intérêts
-Résultat des opérations de commissions et des prestations de service
-Produit des commissions sur les opérations de crédit
 
-1.1.3
-1.1.4
-1.1.5
-1.2
-1.2.1
+16
 
-40
+Banques et caisses d’épargne – O
 
-Banques et caisses d’épargne - O
-
-1.2.2
+1.1.2
 
 952.02
 
@@ -2810,6 +1186,13 @@ Banques et caisses d’épargne - O
 1.5.3
 1.6
 
+Produit des intérêts et des dividendes des portefeuilles destinés au
+négoce
+Produit des intérêts et des dividendes des immobilisations financières
+Charges d’intérêts
+Sous-total résultat des opérations d’intérêts
+Résultat des opérations de commissions et des prestations de service
+Produit des commissions sur les opérations de crédit
 Produit des commissions sur les opérations de négoce de titres et les
 placements
 Produit des commissions sur les autres prestations de service
@@ -2870,14 +1253,27 @@ Répartition du bénéfice
 – Distributions sur le capital social
 – Autres répartitions du bénéfice
 Perte à couvrir
+
+1.1.3
+1.1.4
+1.1.5
+1.2
+1.2.1
+1.2.2
+1.2.3
+1.2.4
+1.2.5
+
+17
+
+952.02
+
+Crédit
+
 – Prélèvement sur la réserve légale générale
 – Prélèvement sur d’autres réserves
 – Autres modes de couverture de la perte
 Bénéfice/Perte reporté
-
-1.2.3
-1.2.4
-1.2.5
 
 3.5
 
@@ -2885,12 +1281,6 @@ Bénéfice/Perte reporté
 
 dans le compte de résultat ou dans l’annexe. Les rubriques sans solde peuvent être
 omises. Les rubriques insignifiantes peuvent être regroupées de manière adéquate.
-41
-
-952.02
-
-Crédit
-
 3 La constitution de réserves latentes dans le compte de résultat doit être effectuée
 
 par les rubriques amortissements sur l’actif immobilisé au sens de l’al. 1, ch. 2.2,
@@ -2899,7 +1289,8 @@ extraordinaires au sens de l’al. 1, ch. 2.6; la dissolution de réserves laten
 effectuée par la rubrique produits extraordinaires au sens de l’al. 1, ch. 2.5.
 4 La rubrique résultat intermédiaire citée à l’al. 1, ch. 2.4, ne doit être mentionnée
 
-que lorsque le bénéfice ou la perte de l’exercice est influencé dans une mesure essentielle par des produits et des charges extraordinaires.
+que lorsque le bénéfice ou la perte de l’exercice est influencé dans une mesure
+essentielle par des produits et des charges extraordinaires.
 5 La rubrique produit des intérêts et dividendes des portefeuilles destinés au négoce
 
 citée à l’al. 1, ch. 1.1.2, peut être omise lorsque le coût du refinancement des opérations de négoce est compensé sous la rubrique résultat des opérations de négoce
@@ -2939,7 +1330,14 @@ flux de fonds de l’activité bancaire.
 3 Le flux de fonds de l’activité bancaire doit être structuré de manière à présenter le
 
 refinancement.
+
+18
+
+Banques et caisses d’épargne – O
+
 Art. 25c
+
+952.02
 
 Structure de l’annexe
 
@@ -2957,12 +1355,6 @@ Principes comptables et principes d’évaluation des comptes annuels;
 principes de saisie des opérations; commentaires relatifs à la gestion des
 risques, en particulier au traitement du risque de taux, et à l’utilisation
 des instruments financiers dérivés.
-
-42
-
-Banques et caisses d’épargne - O
-
-952.02
 
 3
 
@@ -3032,11 +1424,18 @@ Répartition des correctifs de valeurs et provisions ainsi que des réserves
 pour risques bancaires généraux et aperçu de leurs variations en cours
 d’exercice.
 
+19
+
+952.02
+
+Crédit
+
 3.9.1
 
 Les correctifs de valeurs et provisions doivent être répartis de la manière
 suivante: correctifs de valeurs et provisions pour risques de défaillance
-(risques de recouvrement et risques-pays), pour autres risques d’exploitation, pour immobilisations financières, provisions pour impôts et impôts latents et autres provisions.
+(risques de recouvrement et risques-pays), pour autres risques d’exploitation, pour immobilisations financières, provisions pour impôts et
+impôts latents et autres provisions.
 
 3.9.2
 
@@ -3048,12 +1447,6 @@ ch. 3.9.1.
 
 Les correctifs de valeurs qui ont été directement compensés par les actifs
 doivent être déduits du total des correctifs de valeurs et provisions.
-
-43
-
-952.02
-
-Crédit
 
 3.9.4
 
@@ -3119,6 +1512,12 @@ La banque peut définir elle-même le degré de détail de la répartition.
 Il faut indiquer pour chaque pays ou groupe de pays le montant en valeur
 absolue et la part en pourcentage.
 
+20
+
+Banques et caisses d’épargne – O
+
+952.02
+
 3.16
 
 Répartition des actifs et des passifs selon les monnaies les plus importantes pour la banque, pour autant que la banque présente un total du
@@ -3141,12 +1540,6 @@ irrévocables et en autres engagements conditionnels.
 
 Crédits par engagement répartis en engagements résultant de paiements
 différés, engagements résultant d’acceptations et autres crédits par engagement.
-
-44
-
-Banques et caisses d’épargne - O
-
-952.02
 
 4.3
 
@@ -3192,10 +1585,20 @@ provisions devenus libres.
 5.6
 
 Réévaluations au sein de l’actif immobilisé au plus à concurrence de la
-valeur d’acquisition (art. 665 à 665a CO99); les réévaluations doivent
+valeur d’acquisition (art. 665 à 665a CO53); les réévaluations doivent
 être motivées.
 
+53
+
+RS 220
+
+21
+
+952.02
+
 5.7
+
+Crédit
 
 Répartition des produits et des charges de l’activité bancaire ordinaire au
 sens de l’art. 25a, al. 1, ch. 1, entre la Suisse et l’étranger selon le
@@ -3214,17 +1617,6 @@ Principes des comptes de groupe
 
 financière et des résultats du groupe bancaire. L’établissement régulier des comptes
 est régi en particulier par les principes de l’art. 24, al. 2 et 3.
-
-99
-
-RS 220
-
-45
-
-952.02
-
-Crédit
-
 2 L’art. 24, al. 5, est applicable en ce qui concerne les chiffres de l’exercice précé-
 
 dent.
@@ -3260,7 +1652,14 @@ compte selon la méthode de la mise en équivalence.
 
 non consolidées sont portées au bilan à la valeur d’acquisition, déduction faite des
 amortissements nécessaires à l’exploitation.
+
+22
+
+Banques et caisses d’épargne – O
+
 Art. 25f
+
+952.02
 
 Structure du bilan consolidé
 
@@ -3279,13 +1678,6 @@ rêts minoritaires aux capitaux propres, réserves de nouvelle évaluation et b�
 perte du groupe remplacent les rubriques réserve légale générale, réserve pour propres titres de participation, réserve de réévaluation, autres réserves, bénéfice reporté,
 bénéfice de l’exercice, perte reportée et perte de l’exercice citées à l’art. 25, al. 1,
 ch. 2.12 à 2.19. Les rubriques bénéfice et perte du groupe sont complétées par les
-
-46
-
-Banques et caisses d’épargne - O
-
-952.02
-
 sous-rubriques «dont part des intérêts minoritaires au bénéfice du groupe» et «dont
 part des intérêts minoritaires à la perte du groupe».
 5 L’art. 25, al. 2, 3 et 6, est également applicable.
@@ -3324,6 +1716,13 @@ comptes de groupe doit être établie selon l’art. 25c, al. 1.
 2 Les principes d’établissement des comptes de groupe doivent être indiqués en sus
 
 des indications citées à l’art. 25c, al. 1, ch. 2.
+
+23
+
+952.02
+
+Crédit
+
 3 Les indications sur les participations citées à l’art. 25c, al. 1, ch. 3.3, doivent être
 
 réparties en: participations consolidées selon la méthode de l’intégration globale,
@@ -3340,12 +1739,7 @@ l’art. 25c, al. 1, ch. 3.11, doivent être adaptées au bilan consolidé confo
 l’art. 25f, al. 4.
 6 Les indications citées à l’art. 25c, al. 1, ch. 3.10, sont supprimées.
 
-47
-
-952.02
 Art. 25k
-
-Crédit
 
 Influences des comptes consolidés sur le bouclement individuel
 
@@ -3386,6 +1780,13 @@ Délais de publication
 
 disposition du public en consultation selon l’art. 26, respectivement dans les quatre
 mois et dans les deux mois qui suivent la date de bouclement.
+
+24
+
+Banques et caisses d’épargne – O
+
+952.02
+
 2 Si une banque ne peut pas observer les délais prévus à l’al. 1, elle doit demander en
 
 temps utile une prolongation à la Commission des banques. Celle-ci accorde un délai
@@ -3401,27 +1802,17 @@ observées.
 2 La Commission des banques peut admettre dans ses directives que l’établissement
 
 de comptes s’écarte des dispositions précitées, lorsqu’ils sont dressés selon des normes internationales reconnues qui garantissent une information du public au moins
-équivalente.100
-
-100
-
-48
-
-Introduit par le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-
-Banques et caisses d’épargne - O
-
-952.02
+équivalente.54
 
 8. Taux d’intérêt des obligations de caisse
-Art. 29101
+Art. 2955
 
 9. Dispositions particulières régissant les banques coopératives
 Art. 30
 Les parts dénoncées de banques coopératives peuvent être remboursées avant le
 délai prévu à l’art. 12, al. 1, de la loi, si d’autres parts, d’un montant au moins équivalent, sont souscrites et entièrement libérées au même moment.
 
-10. ...102
+10. ...56
 Art. 31 et 32
 
 11. Contrats de nantissement
@@ -3430,6 +1821,20 @@ Art. 33
 
 mettre en nantissement le gage qu’elle a reçu doit veiller à ce qu’aucun droit, en
 particulier aucun droit de rétention, ne soit constitué au profit de tiers pour un montant dépassant celui dont elle est elle-même créancière à l’égard de son débiteur
+54
+55
+56
+
+Introduit par le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
+Abrogé par le ch. I de l’O du 12 déc. 1994 (RO 1995 253).
+Abrogé par le ch. I de l’O du 30 oct. 1996 (RO 1996 3094).
+
+25
+
+952.02
+
+Crédit
+
 gagiste. Elle est tenue de libérer le gage dès que la somme qui le grève lui a été remboursée en conformité du contrat.
 2 L’autorisation donnée par un débiteur gagiste à la banque d’utiliser le gage pour
 
@@ -3442,20 +1847,8 @@ de sa créance, elle doit veiller, lorsqu’elle donne ces effets en nantissemen
 réescompte, à ce qu’on ne puisse faire valoir contre le débiteur des droits supérieurs
 à ceux qu’elle possède elle-même.
 
-101
-102
-
-Abrogé par le ch. I de l’O du 12 déc. 1994 (RO 1995 253).
-Abrogé par le ch. I de l’O du 30 oct. 1996 (RO 1996 3094).
-
-49
-
-952.02
-
-Crédit
-
 12. Organes de révision et contrôle
-Art. 34103
+Art. 3457
 Art. 35
 1 Peuvent seuls être agréés comme organes de révision au sens de l’art. 20 de la loi:
 
@@ -3463,13 +1856,13 @@ a.
 
 les syndicats de révision groupant au moins douze banques qui disposent de
 fonds propres, qui justifient d’un capital de garantie d’au minimum un million de francs disponible en tout temps et attesté par des titres justificatifs de
-leurs membres au sens de l’art. 870, al. 1, du code des obligations104 ou qui
+leurs membres au sens de l’art. 870, al. 1, du code des obligations58 ou qui
 fournissent une caution d’un million de francs; ces syndicats doivent disposer d’un service d’inspection autonome;
 
 b.
 
 les sociétés fiduciaires et de révision qui sont des personnes morales et qui
-possèdent un capital social libéré d’au moins un million de francs; les sociétés à responsabilité limitée doivent en outre être composées d’au moins quatre associés.105
+possèdent un capital social libéré d’au moins un million de francs; les sociétés à responsabilité limitée doivent en outre être composées d’au moins quatre associés.59
 
 2 Pour être agréé, un organe de révision doit, outre celles qui sont prescrites à
 
@@ -3480,46 +1873,46 @@ son organisation doit garantir l’exécution experte et régulière des mandats
 qui lui sont confiés; elle doit au surplus être réglée en détail dans les statuts
 ou le contrat de société ou dans un règlement;
 
-b.106 les membres de la direction doivent jouir d’une bonne réputation et disposer,
+b.60 les membres de la direction doivent jouir d’une bonne réputation et disposer,
 pour la plupart, de connaissances approfondies de la révision, de la technique bancaire, du domaine financier ou du droit;
-c.107 les réviseurs responsables doivent jouir d’une bonne réputation et être en
+
+57
+58
+59
+60
+
+26
+
+Abrogé par le ch. I de l’O du 12 déc. 1994 (RO 1995 253).
+RS 220
+Nouvelle teneur selon le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
+(RO 1995 253).
+Nouvelle teneur selon le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
+(RO 1995 253).
+
+Banques et caisses d’épargne – O
+
+952.02
+
+c.61 les réviseurs responsables doivent jouir d’une bonne réputation et être en
 possession d’un diplôme fédéral d’expert comptable ou d’un titre étranger
 équivalent, ou justifier d’une autre manière de connaissances approfondies
 de la technique et de la révision bancaire;
 d.
-
-103
-104
-105
 
 l’organe de révision doit prendre l’engagement de ne rendre des services
 qu’à des tiers et de s’abstenir de toute activité commerciale pour son propre
 compte et à ses risques et périls, à moins que cette activité ne soit nécessaire
 à la marche de l’établissement (p. ex. placement des fonds propres);
 
-Abrogé par le ch. I de l’O du 12 déc. 1994 (RO 1995 253).
-RS 220
-Nouvelle teneur selon le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
-(RO 1995 253).
-106 Nouvelle teneur selon le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
-(RO 1995 253).
-107 Nouvelle teneur selon le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
-(RO 1995 253).
-
-50
-
-Banques et caisses d’épargne - O
-
 e.
-
-952.02
 
 l’organe de révision doit apporter la preuve qu’il recevra les mandats de
 révision de cinq banques au minimum totalisant ensemble un bilan d’au
 moins 300 millions de francs. La Commission des banques fixe un délai
 approprié pour la réalisation de cette condition.
 
-f.108 l’organe de révision doit disposer d’une assurance responsabilité professionnelle adaptée à ses activités.
+f.62 l’organe de révision doit disposer d’une assurance responsabilité professionnelle adaptée à ses activités.
 3 La reconnaissance des sociétés fiduciaires étrangères ou en mains étrangères est
 
 laissée à la libre appréciation de la Commission des banques, qui peut subordonner
@@ -3534,8 +1927,8 @@ Art. 36
 
 société fiduciaire et l’inspection d’un syndicat de révision ne doivent avoir aucune
 attache avec la banque dont ils assurent la révision ni avec les sociétés qui lui sont
-liées.109
-2 ...110
+liées.63
+2 ...64
 3 L’organe de révision ne doit pas se charger de travaux d’administration ou de
 
 comptabilité pour la banque dont il assure la révision ni accepter d’autres fonctions
@@ -3543,29 +1936,35 @@ incompatibles avec le mandat qui lui a été confié.
 4 Les honoraires annuels que l’organe de révision touchera en vertu de mandats qui
 
 lui auront été confiés par une banque ou une entreprise liée à cette banque ne doivent
-normalement pas dépasser 10 % de l’ensemble de ses honoraires annuels; la Commission des banques peut autoriser des exceptions à cette règle.111
+normalement pas dépasser 10 % de l’ensemble de ses honoraires annuels; la Commission des banques peut autoriser des exceptions à cette règle.65
+61
+62
+63
+64
+65
+
+Nouvelle teneur selon le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
+(RO 1995 253).
+Introduite par le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
+(RO 1995 253).
+Nouvelle teneur selon le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
+(RO 1995 253).
+Abrogé par le ch. I de l’O du 12 déc. 1994 (RO 1995 253).
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 1976, en vigueur depuis le 1er avril 1976
+(RO 1976 91).
+
+27
+
+952.02
+
+Crédit
+
 Art. 37
 1 La requête écrite présentée par qui demande à être agréé comme organe de révision
 
 doit être accompagnée de toutes les pièces attestant que les conditions prescrites aux
 art. 35 et 36 sont réunies.
 2 L’art. 23quinquies, al. 1, de la loi s’applique par analogie aux organes de révision.
-
-108
-
-Introduite par le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
-(RO 1995 253).
-109 Nouvelle teneur selon le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
-(RO 1995 253).
-110 Abrogé par le ch. I de l’O du 12 déc. 1994 (RO 1995 253).
-111 Nouvelle teneur selon le ch. I de l’O du 14 janv. 1976, en vigueur depuis le 1er avril 1976
-(RO 1976 91).
-
-51
-
-952.02
-
-Crédit
 
 Art. 38
 Les organes de révision agréés par la Commission des banques sont tenus:
@@ -3599,37 +1998,37 @@ agréé chargé de réviser leurs comptes annuels.
 
 pour la première fois un organe de révision ou de faire appel à un nouvel organe de
 révision. La commission refusera son agrément si l’organe prévu ne présente pas
-toute garantie, dans les conditions données, d’une révision selon les règles.112
+toute garantie, dans les conditions données, d’une révision selon les règles.66
 3 La banque qui a l’intention de changer d’organe de révision est tenue d’en commu-
 
-niquer les motifs à la Commission des banques.113
+niquer les motifs à la Commission des banques.67
 4 Si la révision d’une banque n’a pas été faite dans les règles, la Commission des
 
-banques peut obliger l’établissement contrôlé à confier, au début de l’exercice suivant, l’examen de ses comptes annuels à un autre organe de révision.114
-5 La banque qui change d’organe de révision est tenue de présenter le dernier rapport
+banques peut obliger l’établissement contrôlé à confier, au début de l’exercice suivant, l’examen de ses comptes annuels à un autre organe de révision.68
 
-de révision au nouveau mandataire.115
+66
+67
+68
 
-112
+28
 
 Nouvelle teneur selon le ch. I de l’O du 14 janv. 1976, en vigueur depuis le 1er avril 1976
 (RO 1976 91).
-113 Nouvelle teneur selon le ch. I de l’O du 14 janv. 1976, en vigueur depuis le 1er avril 1976
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 1976, en vigueur depuis le 1er avril 1976
 (RO 1976 91).
-114 Introduit par le ch. I de l’O du 14 janv. 1976, en vigueur depuis le 1er avril 1976
-(RO 1976 91).
-115 Introduit par le ch. I de l’O du 14 janv. 1976, en vigueur depuis le 1er avril 1976
+Introduit par le ch. I de l’O du 14 janv. 1976, en vigueur depuis le 1er avril 1976
 (RO 1976 91).
 
-52
-
-Banques et caisses d’épargne - O
+Banques et caisses d’épargne – O
 
 952.02
 
-Art. 40116
+5 La banque qui change d’organe de révision est tenue de présenter le dernier rapport
+
+de révision au nouveau mandataire.69
+Art. 4070
 En cours d’exercice, l’organe externe de révision effectuera à l’improviste des contrôles intermédiaires.
-Art. 40a117
+Art. 40a71
 1 L’organe interne de révision de la banque soumet ses rapports à l’organe externe
 
 de révision et il lui fournit tous les renseignements dont ce dernier a besoin pour
@@ -3658,14 +2057,18 @@ petits établissements hypothécaire et les petites caisses d’épargne à cara
 forfaitaire ou une durée déterminée.
 3 La Commission des banques publiera les tarifs qu’elle a approuvés.
 
-116
+69
+70
+71
 
+Introduit par le ch. I de l’O du 14 janv. 1976, en vigueur depuis le 1er avril 1976
+(RO 1976 91).
 Nouvelle teneur selon l’art. 57 ch. 1 de l’O du 2 déc. 1996 sur les bourses, en vigueur
 depuis le 1er fév. 1997 (RS 954.11).
-117 Introduit par l’art. 57 ch. 1 de l’O du 2 déc. 1996 sur les bourses, en vigueur depuis le
+Introduit par l’art. 57 ch. 1 de l’O du 2 déc. 1996 sur les bourses, en vigueur depuis le
 1er fév. 1997 (RS 954.11).
 
-53
+29
 
 952.02
 
@@ -3695,13 +2098,19 @@ en outre, fixer l’ampleur de la révision et du rapport y afférent, ainsi que
 sur lesquels ils doivent porter.
 Art. 44
 Dans son rapport, l’organe de révision s’exprimera clairement sur chacun des points
-suivants, en donnant au besoin des indications chiffrées:118
+suivants, en donnant au besoin des indications chiffrées:72
 a.
 
 le respect des conditions requises pour l’autorisation;
 
-b.119 L’établissement correct des comptes annuels et des comptes de groupe, tant
+b.73 L’établissement correct des comptes annuels et des comptes de groupe, tant
 du point de vue formel que sur le fond;
+
+72
+73
+
+30
+
 c.
 
 le tableau complet de tous les risques et de toutes les réévaluations d’actifs,
@@ -3721,24 +2130,18 @@ f.
 
 les risques découlant des opérations fermes sur devises;
 
-g.120 l’ampleur et l’exécution correcte des opérations fiduciaires; l’adéquation de
-la protection du fiduciant par rapport au risque de compensation de ses
-avoirs avec des créances du bénéficiaire envers la banque;
-h.121 le respect des dispositions relatives à la répartition des risques;
-118
-119
-
 Nouvelle teneur selon le ch. I de l’O du 4 déc. 1989 (RO 1989 2542).
 Nouvelle teneur selon le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
 (RO 1995 253).
-120 Nouvelle teneur selon le ch. I de l’O du 4 déc. 1989 (RO 1989 2542).
 
-54
-
-Banques et caisses d’épargne - O
+Banques et caisses d’épargne – O
 
 952.02
 
+g.74 l’ampleur et l’exécution correcte des opérations fiduciaires; l’adéquation de
+la protection du fiduciant par rapport au risque de compensation de ses
+avoirs avec des créances du bénéficiaire envers la banque;
+h.75 le respect des dispositions relatives à la répartition des risques;
 i.
 
 les crédits qui ne répondent pas aux prescriptions de l’art. 4ter de la loi;
@@ -3747,9 +2150,12 @@ k.
 
 l’observation de la part minimale des fonds propres dans les engagements;
 
-l.122 l’observation de la liquidité minimale; les engagements qui dépassent le
+l.76
+
+l’observation de la liquidité minimale; les engagements qui dépassent le
 seuil fixé à l’art. 18, al. 2, ainsi que leur adéquation en regard de la répartition des risques en matière d’engagements à court terme; l’adéquation des
 précautions pour assurer la liquidité du groupe (art. 18, al. 3);
+
 m. le respect des dispositions légales et statutaires sur les attributions aux réserves;
 n.
 
@@ -3775,23 +2181,39 @@ de l’art. 17 de la loi et de l’art. 33 de la présente ordonnance;
 
 r.
 
-...123
+...77
 
 s.
 
-...124.
+...78.
 
 Art. 45
 1 Le rapport de révision renseignera également sur les points suivants, en tant qu’ils
 
 permettent d’apprécier la situation financière et la rentabilité de la banque:
-a.125 la couverture des dettes chirographaires de la banque par les actifs disponibles;
+a.79 la couverture des dettes chirographaires de la banque par les actifs disponibles;
+74
+75
+76
+77
+78
+79
 
-121
-122
-123
-124
-125
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 1989 (RO 1989 2542).
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1996 45).
+Nouvelle teneur selon le ch. I de l’O du 25 nov. 1987, en vigueur depuis le 1er janv. 1988
+(RO 1988 106).
+Abrogée par le ch. I de l’O du 24 mars 2004, avec effet au 1er janv. 2005
+(RO 2004 2875).
+Abrogée par le ch. I de l’O du 30 oct. 1996 (RO 1996 3094).
+Nouvelle teneur selon le ch. I de l’O du 1er déc. 1980 (RO 1980 1814).
+
+31
+
+952.02
+
+Crédit
 
 b.
 
@@ -3802,20 +2224,6 @@ c.
 la valeur nominale totale des actions propres de la banque ou de ses parts sur
 lesquelles elle a fait des avances ainsi que les crédits accordés pour l’achat
 de ces actions ou de ces parts;
-Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1996 45).
-Nouvelle teneur selon le ch. I de l’O du 25 nov. 1987, en vigueur depuis le 1er janv. 1988
-(RO 1988 106).
-Abrogée par le ch. I de l’O du 24 mars 2004, avec effet au 1er janv. 2005
-(RO 2004 2875).
-Abrogée par le ch. I de l’O du 30 oct. 1996 (RO 1996 3094).
-Nouvelle teneur selon le ch. I de l’O du 1er déc. 1980 (RO 1980 1814).
-
-55
-
-952.02
-
-Crédit
 
 d.
 
@@ -3858,6 +2266,8 @@ des comptes ou dans un délai plus court si la Commission des banques en fait la
 demande. Quand le rapport ne peut être remis dans le délai prescrit, l’organe de révision en informera la Commission des banques en lui indiquant les raisons du retard.
 2 Le rapport de révision est remis:
 
+32
+
 a.
 
 pour les sociétés anonymes, au président du conseil d’administration;
@@ -3876,7 +2286,11 @@ d.
 pour les sociétés coopératives, au président de l’organe responsable de la
 direction supérieure, de la surveillance et du contrôle;
 
+Banques et caisses d’épargne – O
+
 e.
+
+952.02
 
 pour les sociétés en nom collectif ou en commandite, à l’un des associés
 indéfiniment responsables.
@@ -3884,14 +2298,7 @@ indéfiniment responsables.
 3 Lorsque l’organe de révision se voit amené, en vertu de l’art. 21, al. 3, de la loi, à
 
 en référer à la Commission des banques, il lui adresse son dernier rapport de révision.
-
-56
-
-Banques et caisses d’épargne - O
-
-952.02
-
-Art. 47a126
+Art. 47a80
 1 La Commission des banques demandera que les rapports de révision lui soient
 
 remis selon une périodicité qu’il lui appartient de fixer.
@@ -3902,7 +2309,7 @@ Art. 48
 1 Les banques dotées de la personnalité juridique doivent faire circuler leur rapport
 
 de révision parmi les membres de l’organe responsable de la direction supérieure, de
-la surveillance et du contrôle ainsi que, le cas échéant, parmi les membres de l’organe de contrôle prescrit par le code des obligations127 ou mettre ce rapport à la disposition de ces organes pour consultation. Chaque membre de ces organes est tenu
+la surveillance et du contrôle ainsi que, le cas échéant, parmi les membres de l’organe de contrôle prescrit par le code des obligations81 ou mettre ce rapport à la disposition de ces organes pour consultation. Chaque membre de ces organes est tenu
 d’attester par sa signature qu’il a pris connaissance du rapport. Le rapport de révision doit être discuté au cours d’une séance de l’organe responsable de la direction
 supérieure, de la surveillance et du contrôle; il sera tenu un procès-verbal de la
 séance.
@@ -3910,7 +2317,7 @@ séance.
 
 rale qu’après que les membres de l’organe responsable de la direction supérieure, de
 la surveillance et du contrôle, ainsi que ceux de l’organe de contrôle prévu par le
-code des obligations128 ont pris connaissance, conformément à l’al. 1, du rapport de
+code des obligations82 ont pris connaissance, conformément à l’al. 1, du rapport de
 révision relatif à l’exercice précédent. Si le rapport de révision concernant l’exercice
 qui vient d’être clos est déjà établi, les membres des organes précités doivent en
 prendre également connaissance avant de soumettre les comptes de cet exercice à
@@ -3924,28 +2331,30 @@ Art. 49
 
 doit, en règle générale, être établi par l’organe de révision qui a contrôlé les comptes
 du dernier exercice.
-2 S’il y a lieu, la Commission des banques peut confier elle-même à une institution
-
-reconnue la révision extraordinaire prévue à l’art. 23bis, al. 2, de la loi. Dans ce cas,
-la banque doit, sur demande, faire une avance de frais.
-
-126
+80
+81
+82
 
 Introduit par le ch. I de l’O du 14 janv. 1976, en vigueur depuis le 1er avril 1976
 (RO 1976 91).
-127 RS 220
-128 RS 220
+RS 220
+RS 220
 
-57
+33
 
 952.02
 
 Crédit
 
+2 S’il y a lieu, la Commission des banques peut confier elle-même à une institution
+
+reconnue la révision extraordinaire prévue à l’art. 23bis, al. 2, de la loi. Dans ce cas,
+la banque doit, sur demande, faire une avance de frais.
+
 14. Commission fédérale des banques
 Art. 50
 
-Commissaires129
+Commissaires83
 
 1 La durée du mandat des membres de la Commission fédérale des banques est de
 
@@ -3954,50 +2363,43 @@ quatre ans.
 
 tés qui sont fixées par le Conseil fédéral. Le montant des indemnités tient compte
 des responsabilités et du volume de travail des commissaires. Les commissaires touchent en outre les indemnités journalières et les indemnités de déplacement prévues
-par l’ordonnance y relative.130
-Art. 50a131
+par l’ordonnance y relative.84
+Art. 50a85
 
-Président de la commission132
+Président de la commission86
 
 1 Le président traite les questions d’ordre général que pose la surveillance. A cet
 
 effet, il assure le contact avec les autorités suisses et étrangères, ainsi qu’avec les
 groupements de banques, de fonds de placement, de bourses, de négociants en
-valeurs mobilières et d’organes de révision.133
+valeurs mobilières et d’organes de révision.87
 2 Le président dirige les délibérations de la commission et surveille la gestion du
 
 secrétariat sans s’immiscer, en règle générale, dans l’examen des cas.
 Art. 51
 
-Personnel du secrétariat134
+Personnel du secrétariat88
 
 1 Le Conseil fédéral nomme le directeur et le directeur suppléant du secrétariat après
 
-avoir consulté la Commission des banques.135
+avoir consulté la Commission des banques.89
 2 La Commission des banques engage les autres employés du secrétariat. Elle est
 
-compétente pour établir et résilier les rapports de service des employés. La Commission des banques peut déléguer ses compétences au secrétariat.136
+compétente pour établir et résilier les rapports de service des employés. La Commission des banques peut déléguer ses compétences au secrétariat.90
 3 Les rapports de service du personnel du secrétariat sont régis par la législation
 
 applicable au personnel de la Confédération.
-4 Pour recruter ou retenir du personnel particulièrement qualifié, la Commission des
 
-banques peut, avec l’accord du Département fédéral des finances, s’écarter de la
-classification d’un poste et statuer librement sur la promotion et le salaire initial de
-certaines personnes, pour autant que la situation du marché de l’emploi l’exige. En
-pareil cas, l’ordonnance du 9 décembre 1996 sur les contrats de travail de droit
-public dans l’administration générale de la Confédération137 est applicable.138
-129
-130
-131
-132
-133
-134
-135
-136
-137
+83
+84
+85
+86
+87
+88
+89
+90
 
-58
+34
 
 Tit. introduit par le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
 Nouvelle teneur selon le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
@@ -4009,18 +2411,24 @@ depuis le 1er fév. 1997 (RS 954.11).
 Tit. introduit par le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
 Nouvelle teneur selon le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
 Nouvelle teneur selon le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
-[RO 1997 3. RO 2001 2197 annexe ch. I 9]
 
-Banques et caisses d’épargne - O
+Banques et caisses d’épargne – O
 
 952.02
 
+4 Pour recruter ou retenir du personnel particulièrement qualifié, la Commission des
+
+banques peut, avec l’accord du Département fédéral des finances, s’écarter de la
+classification d’un poste et statuer librement sur la promotion et le salaire initial de
+certaines personnes, pour autant que la situation du marché de l’emploi l’exige. En
+pareil cas, l’ordonnance du 9 décembre 1996 sur les contrats de travail de droit
+public dans l’administration générale de la Confédération91 est applicable.92
 5 Le personnel de la Commission des banques n’est pas soumis au plafonnement de
 
-la rétribution du personnel.139
-Art. 51a140
+la rétribution du personnel.93
+Art. 51a94
 
-Tâches du secrétariat141
+Tâches du secrétariat95
 
 1 Le secrétariat prépare les dossiers de la commission, à laquelle il fait des proposi-
 
@@ -4033,15 +2441,15 @@ décisions relatives aux cas de moindre importance.
 valeurs mobilières, les organes de révision, les directions de fonds, les banques de
 dépôt et les autres personnes intéressées. Il mène toute la procédure administrative.
 Au besoin, il enquête lui-même auprès des personnes soumises à la loi fédérale sur
-les banques et les caisses d’épargne142, à la loi du 24 mars 1995143 sur les bourses ou
-à la loi fédérale du 18 mars 1994144 sur les fonds de placement.145
-Art. 51b146
+les banques et les caisses d’épargne96, à la loi du 24 mars 199597 sur les bourses ou à
+la loi fédérale du 18 mars 199498 sur les fonds de placement.99
+Art. 51b100
 
-Audition de témoins147
+Audition de témoins101
 
 Les fonctionnaires compétents du secrétariat et les membres de la Commission des
 banques sont autorisés à procéder à l’audition de témoins dans le cadre de la procédure administrative.
-Art. 52148
+Art. 52102
 
 Remise de rapport
 
@@ -4049,56 +2457,51 @@ La Commission des banques traite avec le Conseil fédéral par l’intermédiair
 Département fédéral des finances et remet un rapport annuel au Conseil fédéral à
 l’intention de l’Assemblée fédérale. Le Conseil fédéral et le Département fédéral des
 finances peuvent demander des rapports spéciaux complémentaires.
+91
+92
+93
+94
+
+[RO 1997 3. RO 2001 2197 annexe ch. I 9]
+Introduit par le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
+Introduit par le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
+Introduit par le ch. I de l’O du 14 janv. 1976, en vigueur depuis le 1er avril 1976
+(RO 1976 91).
+95
+Tit. introduit par le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
+96
+RS 952.0
+97
+RS 954.1
+98
+RS 951.31
+99
+Nouvelle teneur selon l’art. 57 ch. 1 de l’O du 2 déc. 1996 sur les bourses, en vigueur
+depuis le 1er fév. 1997 (RS 954.11).
+100 Introduit par le ch. I de l’O du 14 janv. 1976, en vigueur depuis le 1er avril 1976
+(RO 1976 91).
+101 Tit. introduit par le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
+102 Nouvelle teneur selon le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
+
+35
+
+952.02
 Art. 53
 
-Comptes149
+Crédit
+
+Comptes103
 
 1 Les comptes de la Commission des banques et de son secrétariat sont soumis aux
 
 dispositions qui régissent les finances de la Confédération.
-
-138
-139
-140
-141
-142
-143
-144
-145
-146
-147
-148
-149
-
-Introduit par le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
-Introduit par le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
-Introduit par le ch. I de l’O du 14 janv. 1976, en vigueur depuis le 1er avril 1976
-(RO 1976 91).
-Tit. introduit par le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
-RS 952.0
-RS 954.1
-RS 951.31
-Nouvelle teneur selon l’art. 57 ch. 1 de l’O du 2 déc. 1996 sur les bourses, en vigueur
-depuis le 1er fév. 1997 (RS 954.11).
-Introduit par le ch. I de l’O du 14 janv. 1976, en vigueur depuis le 1er avril 1976
-(RO 1976 91).
-Tit. introduit par le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
-Nouvelle teneur selon le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
-Tit. introduit par le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
-
-59
-
-952.02
-
-Crédit
-
 2 La Commission des banques peut faire figurer dans son budget un crédit global au
 
-sens de l’art. 25, al. 1, de l’ordonnance du 11 juin 1990 sur les finances de la Confédération150. Elle peut mettre des dépenses de biens et services et de personnel à la
-charge de ce crédit.151
-Art. 54152
+sens de l’art. 25, al. 1, de l’ordonnance du 11 juin 1990 sur les finances de la Confédération104. Elle peut mettre des dépenses de biens et services et de personnel à la
+charge de ce crédit.105
+Art. 54106
 
-Echange de données153
+Echange de données107
 
 1 La Commission des banques et la Banque nationale suisse sont autorisées à échan-
 
@@ -4113,7 +2516,7 @@ banque, d’un négociant en valeurs mobilières ou de la Banque nationale suiss
 est autorisé dans la mesure où il est nécessaire pour surmonter une crise du système
 financier ou d’un établissement particulier.
 
-15.154 Garantie des dépôts
+15.108 Garantie des dépôts
 Art. 55
 
 Devoir de communication
@@ -4122,14 +2525,36 @@ Devoir de communication
 
 prononcé de mesures protectrices au sens de l’art. 26, al. 1, let. e à h, de la loi ou
 l’ouverture de la faillite bancaire au sens de l’art. 33 de la loi et l’informe des dernières données communiquées selon l’art. 19, al. 2, let. b et c.
+
+103
+104
+
+105
+106
+
+107
+108
+
+36
+
+Tit. introduit par le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
+[RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 1999 1167
+annexe ch. 5, 2000 198 art. 32 ch. 1, 2001 267 art. 33 ch. 2, 2003 537, 2004 4471 art. 15.
+RO 2006 1295 art. 76]. Voir actuellement l’O du 5 avril 2006 (RS 611.01).
+Introduit par le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
+Abrogé par l’art. 17 al. 2 de l’O du 4 déc. 1978 instituant des émoluments pour la surveillance des banques et des fonds de placement [RO 1978 1902]. Nouvelle teneur selon
+le ch. I de l’O du 21 oct. 1998, en vigueur depuis le 1er déc. 1998 (RO 1998 2646).
+Tit. introduit par le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
+Abrogé par le ch. I de l’O du 31 mars 2004 (RO 2004 2777). Nouvelle teneur selon le
+ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4849).
+
+Banques et caisses d’épargne – O
+
+952.02
+
 2 Elle peut s’abstenir de cette communication aussi longtemps que, dans le cadre
 
 d’un assainissement:
-
-150
-151
-152
-
 a.
 
 il existe une perspective fondée que les mesures protectrices ordonnées
@@ -4138,24 +2563,9 @@ seront levées, ou
 b.
 
 les créances privilégiées au sens des art. 37b de la loi et 23 de l’ordonnance
-du 30 juin 2005 sur la faillite bancaire155 ne sont pas affectées par les mesures protectrices ordonnées.
-
-RS 611.01
-Introduit par le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
-Abrogé par l’art. 17 al. 2 de l’O du 4 déc. 1978 instituant des émoluments pour la surveillance des banques et des fonds de placement [RO 1978 1902]. Nouvelle teneur selon
-le ch. I de l’O du 21 oct. 1998, en vigueur depuis le 1er déc. 1998 (RO 1998 2646).
-153 Tit. introduit par le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
-154 Abrogé par le ch. I de l’O du 31 mars 2004 (RO 2004 2777). Nouvelle teneur selon le
-ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4849).
-155 RS 952.812.32
-
-60
-
-Banques et caisses d’épargne - O
+du 30 juin 2005 sur la faillite bancaire109 ne sont pas affectées par les mesures protectrices ordonnées.
 
 Art. 56
-
-952.02
 
 Délai
 
@@ -4174,7 +2584,7 @@ Plan de remboursement
 
 nommé par la Commission des banques dresse un plan de remboursement comprenant les créances inscrites dans les livres de la banque qui sont considérées comme
 dépôts privilégiés au sens des art. 37b de la loi et 23 de l’ordonnance du 30 juin
-2005 sur la faillite bancaire156 et ne sont pas remboursées selon l’art. 37a de la loi.
+2005 sur la faillite bancaire110 et ne sont pas remboursées selon l’art. 37a de la loi.
 2 Aucune obligation n’incombe au mandataire de vérifier les créances à inscrire dans
 
 le plan de remboursement sur la base des livres de la banque. Les créances manifestement injustifiées ne sont pas inscrites dans le plan de remboursement.
@@ -4200,23 +2610,22 @@ Droits des déposants
 A l’échéance du délai fixé à l’art. 56, les déposants disposent envers l’organisme de
 garantie des dépôts d’un droit au remboursement de leurs dépôts garantis au sens de
 l’art. 37h de la loi.
-Art. 60 et 61157
-
-156
-157
+109
+110
 
 RS 952.812.32
-Abrogés par le ch. I de l’O du 31 mars 2004, avec effet au 1er juillet 2004
-(RO 2004 2777).
+RS 952.812.32
 
-61
+37
 
 952.02
 
 Crédit
 
-16. Dispositions finales158
-Art. 62159
+Art. 60 et 61111
+
+16. Dispositions finales112
+Art. 62113
 
 Dispositions transitoires de la modification du 30 septembre 2005
 
@@ -4235,27 +2644,28 @@ décider d’un régime spécial pour certaines banques.
 révision des comptes annuels 2007.
 Art. 63
 
-Entrée en vigueur160
+Entrée en vigueur114
 
 1 La présente ordonnance entre en vigueur le 1er juillet 1972.
-2 ... 161
+2 ...115
 
-Dispositions finales de la modification du 1er décembre 1980162
-Dispositions finales de la modification du 23 août 1989163
-Dispositions finales de la modification du 4 décembre 1989164
-Dispositions finales de la modification du 12 décembre 1994165
+Dispositions finales de la modification du 1er décembre 1980116
+Dispositions finales de la modification du 23 août 1989117
+Dispositions finales de la modification du 4 décembre 1989118
 
-158
-159
-160
-161
-162
-163
-164
-165
+111
+112
+113
+114
+115
+116
+117
+118
 
-62
+38
 
+Abrogés par le ch. I de l’O du 31 mars 2004, avec effet au 1er juillet 2004
+(RO 2004 2777).
 Nouvelle teneur selon le ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 4849).
 Nouvelle teneur selon le ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
@@ -4270,51 +2680,52 @@ RO 1989 1772. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1
 (RO 2005 4849).
 RO 1989 2542. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
 (RO 2005 4849).
-RO 1995 253. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
-(RO 2005 4849).
 
-Banques et caisses d’épargne - O
+Banques et caisses d’épargne – O
 
 952.02
 
-Dispositions transitoires de la modification du 29 novembre 1995166
-Dispositions finales de la modification du 8 décembre 1997167
+Dispositions finales de la modification du 12 décembre 1994119
+Dispositions transitoires de la modification du 29 novembre 1995120
+Dispositions finales de la modification du 8 décembre 1997121
 
-166
+119
 
-RO 1996 45. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
+RO 1995 253. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
 (RO 2005 4849).
-167 RO 1998 16. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
+120 RO 1996 45. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
+(RO 2005 4849).
+121 RO 1998 16. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
 (RO 2005 4849).
 
-63
+39
 
 952.02
 
 Crédit
 
-Annexe I168
+Annexe I122
 
-168
+122
 
-64
+40
 
 Abrogée par le ch. II de l’O du 24 mars 2004, avec effet au 1er janv. 2005
 (RO 2004 2875).
 
-Banques et caisses d’épargne - O
+Banques et caisses d’épargne – O
 
 952.02
-Annexe II169
+Annexe II123
 
-169
+123
 
 Abrogée par le ch. I de l’O du 12 déc. 1994 (RO 1995 253).
 
-65
+41
 
 952.02
 
-66
+42
 
 Crédit
