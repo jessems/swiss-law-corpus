@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.600"
 title: "Reglement für die Ausrichtung von Beiträgen aus dem Landeslotteriefonds"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/43486/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/43492/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8120"
 format: "pdf"
 ---
@@ -15,9 +15,11 @@ Gestützt auf die Interkantonale Vereinbarung betreffend die gemeinsame Durchfü
 Graubünden vom 20. März 1988 1
 Von der Regierung erlassen am 17. März 1998
 I.
-Art.
 
 Allgemeine Bestimmungen
+
+Art.
+
 1
 
 Fondsmittel
@@ -26,7 +28,9 @@ Fondsmittel
 
 Fondsvermögen und den übrigen Erträgen den Landeslotteriefonds. Dieser Fonds wird als Spezialfinanzierung im Sinne
 des Finanzhaushaltsgesetzes 2 geführt.
-2 Das Fondsvermögen wird zu dem vom Finanz- und Militärdepartement festgelegten Ansatz verzinst.
+2
+
+3 Das Fondsvermögen wird zu dem vom Departement für Finanzen und Gemeinden festgelegten Ansatz verzinst.
 
 Art.
 
@@ -156,8 +160,8 @@ Natur- und Heimatschutz
 
 Für die Ausrichtung von Beiträgen an Massnahmen des Natur- und Heimatschutzes gelten die besonderen
 Bestimmungen gemäss Artikel 9 und 10 des Gesetzes über die Förderung des Natur- und Heimatschutzes im Kanton
-Graubünden 3 sowie Artikel 2ff. des Reglements für die Ausrichtung von Beiträgen an Massnahmen des Natur- und
-Heimatschutzes vom 19. Februar 1991 4 .
+Graubünden 4 sowie Artikel 2ff. des Reglements für die Ausrichtung von Beiträgen an Massnahmen des Natur- und
+Heimatschutzes vom 19. Februar 1991 5 .
 Art.
 
 11
@@ -180,8 +184,8 @@ Entscheid
 
 Die Zuständigkeit bei der Ausrichtung von Beiträgen an Massnahmen zur Erhaltung und Förderung der Kultur und
 Sprachen richtet sich nach den besonderen Bestimmungen des Gesetzes über die Förderung der Kultur
-(Kulturförderungsgesetz, KFG) vom 28. September 1997 5 sowie der Verordnung zum Gesetz über die Förderung der
-Kultur (Kulturförderungsverordnung, KFV) vom 12. Januar 1998 6 .
+(Kulturförderungsgesetz, KFG) vom 28. September 1997 6 sowie der Verordnung zum Gesetz über die Förderung der
+Kultur (Kulturförderungsverordnung, KFV) vom 12. Januar 1998 7 .
 Art.
 
 13
@@ -191,7 +195,7 @@ Art.
 1 Über die Verwendung der übrigen Mittel aus dem Landeslotteriefonds entscheidet die Regierung auf Antrag des
 
 Departementes.
-2 Das Departement kann im Einzelfall Beiträge bis 5'000.– Franken gewähren.
+2 Das Departement kann im Einzelfall Beiträge bis 5 000.– Franken gewähren.
 
 Art.
 
@@ -216,8 +220,8 @@ Das Reglement tritt rückwirkend auf den 1. Januar 1998 in Kraft.
 Endnoten
 1
 
-Richtig: sowie Art. 14 des Gesetzes über den Finanzhaushalt des Kantons Graubünden vom 18. Juni 2004; BR
-710.100
+Nunmehr Art. 15 des Gesetzes über den Finanzhaushalt und die Finanzaufsicht des Kantons Graubünden vom 30.
+August 2007; BR 710.100
 
 2
 
@@ -225,16 +229,20 @@ BR 710.100
 
 3
 
-BR 496.000
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4299; am 1. Januar 2007 in Kraft getreten
 
 4
 
-BR 496.200
+BR 496.000
 
 5
 
-BR 494.300
+BR 496.200
 
 6
+
+BR 494.300
+
+7
 
 BR 494.310
