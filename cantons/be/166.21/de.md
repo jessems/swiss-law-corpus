@@ -1,86 +1,171 @@
 ---
 jurisdiction: "BE"
 number: "166.21"
-title: "Verordnung über die Entschädigung der Mitglieder der Prüfungskommissionen für Fürsprecher und für Notare"
+title: "Verordnung über die Entschädigung der Mitglieder der Anwalts- und Notariatsprüfungskommission"
 lang: "de"
-version: "1995-03-01"
-source: "https://www.lexfind.ch/tolv/123249/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/123263/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22186"
 format: "pdf"
 ---
 
+1
+
 166.21
-21. Dezember 1994
 
 Verordnung
-über die Entschädigung der Mitglieder der Prüfungskommissionen für
-Fürsprecher und für Notare
+über die Entschädigung der Mitglieder der Anwalts- und
+Notariatsprüfungskommission (EMPV)
+vom 25.10.2006 (Stand 01.01.2007)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 4 des Gesetzes vom 6. Februar 1984 über die Fürsprecher [BSG 168.11] und Artikel 47
-des Notariatsgesetzes vom 28. August 1980 [BSG 169.11] ,
+gestützt auf die Artikel 4 und 5 des Kantonalen Anwaltsgesetzes vom 28. März
+2006 (KAG)1) und auf Artikel 5 des Notariatsgesetzes vom 22. November 2005
+(NG)2),
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
 beschliesst:
 Art. 1
 Grundsatz
-Die Mitglieder und Ersatzmitglieder der Prüfungskommissionen für Fürsprecher und für Notare sowie die
-Beisitzerinnen und Beisitzer im Sinne von Artikel 9 Absatz 2 der Verordnung vom 19. Oktober 1994 über
-die Fürsprecherprüfung [BSG 168.221.1] und Artikel 10 Absatz 2 der Verordnung vom 19. Oktober 1994
-über die Notariatsprüfung [BSG 169.221] haben für ihre Mitwirkung an den Prüfungen Anrecht auf eine
-Entschädigung gemäss den Bestimmungen dieser Verordnung.
+1
+Die Mitglieder der Anwalts- und der Notariatsprüfungskommission sowie die
+Protokollführerinnen und Protokollführer erhalten für ihre Mitwirkung an den
+Prüfungen eine Entschädigung.
 Art. 2
 Bemessung
-1 Die Entschädigungen werden nach Zeitaufwand bemessen.
-2 Bei den mündlichen Prüfungen gilt die verdoppelte Prüfungszeit als massgeblicher Zeitaufwand. Die
+1
+Die Entschädigung wird nach Zeitaufwand bemessen.
+2
 
-Prüfungsvorbereitung ist damit abgegolten.
+Bei den mündlichen Prüfungen wird die Vorbereitung, die Prüfungsabnahme
+und die Protokollführung entschädigt. Die Entschädigung berechnet sich nach
+der verdoppelten Prüfungszeit. Dadurch ist auch die Vorbereitungszeit abgegolten.
+3
+
+Bei den schriftlichen Prüfungen werden die Vorbereitung und die Korrektur
+entschädigt.
 Art. 3
+
 Ansätze
-1. Mitglieder und Ersatzmitglieder
-1 Die Mitglieder und Ersatzmitglieder der Prüfungskommissionen für Fürsprecher und für Notare erhalten
+1. Mitglieder
+1
+Die Mitglieder der Anwalts- und der Notariatsprüfungskommission erhalten
+eine Entschädigung von 150 Franken pro Stunde.
+2
 
-eine Entschädigung von 100 Franken pro Stunde. Für Angehörige des Lehrkörpers der Universität Bern
-gilt ein Stundenansatz von 75 Franken.
-2 Mitglieder und Ersatzmitglieder, die in einem Dienstverhältnis zum Kanton stehen und nicht dem
+Mitglieder, die in einem Arbeitsverhältnis zur Universität stehen, erhalten eine
+Entschädigung von 100 Franken pro Stunde.
+1)
 
-Lehrkörper der Universität Bern angehören, erhalten eine Stundenentschädigung von 50 Franken. Für
-mündliche Prüfungen, die während der Arbeitszeit abgenommen werden, ist in Abweichung von Artikel 2
-Absatz 2 einzig die einfache Prüfungszeit anrechenbar.
+BSG 168.11
+BSG 169.11
+* Änderungstabellen am Schluss des Erlasses
+06-121
+2)
+
+166.21
+
+2
+
+3
+
+Mitglieder, die in einem Arbeitsverhältnis zum Kanton, nicht aber zur Universität stehen, erhalten eine Entschädigung von 100 Franken pro Stunde. Für
+mündliche Prüfungen, die während der Arbeitszeit abgenommen werden, ist in
+Abweichung von Artikel 2 Absatz 2 nur die einfache Prüfungszeit anrechenbar.
 Art. 4
-2. Beisitzerinnen und Beisitzer
-1 Die Beisitzerinnen und Beisitzer erhalten für ihre Mitwirkung bei der Abnahme der mündlichen Prüfungen
+2. Protokollführerinnen und Protokollführer
+1
+Die Protokollführerinnen und Protokollführer erhalten eine Entschädigung von
+80 Franken pro Stunde. Wenn sie in einem Arbeitsverhältnis zur Universität
+stehen, beträgt die Entschädigung 60 Franken pro Stunde.
+2
 
-eine Entschädigung von 60 Franken pro Stunde. Für Angehörige des Lehrkörpers der Universität Bern gilt
-ein Stundansatz von 45 Franken.
-2 In Abweichung von Artikel 2 Absatz 2 ist dabei einzig die einfache Prüfungszeit anrechenbar.
-3 Für Beisitzerinnen und Beisitzer, die in einem Dienstverhältnis zum Kanton stehen und nicht dem
+Protokollführerinnen und Protokollführer, die in einem Arbeitsverhältnis zum
+Kanton, nicht aber zur Universität stehen, erhalten eine Entschädigung von 60
+Franken pro Stunde. Die Entschädigung wird nur ausgerichtet, wenn die Prüfung ausserhalb der Arbeitszeit stattfindet.
+3
 
-Lehrkörper der Universität Bern angehören, beträgt die Stundenentschädigung 30 Franken. Ein Anspruch
-besteht dabei nur für Einsätze, die ausserhalb der Arbeitszeit erfolgen.
+In Abweichung von Artikel 2 Absatz 2 ist nur die einfache Prüfungszeit anrechenbar.
 Art. 5
-3. Präsidium
-1 Die Präsidentinnen und Präsidenten der Prüfungskommissionen erhalten zusätzlich zur individuellen
+3. Präsidentinnen und Präsidenten
+1
+Die Präsidentinnen und Präsidenten der Prüfungskommissionen erhalten zusätzlich zur individuellen Prüfungsentschädigung eine Pauschalentschädigung
+von 1800 Franken pro Jahr.
+2
 
-Prüfungsentschädigung eine jährliche Pauschalentschädigung von 1500 Franken. Für Angehörige des
-Lehrkörpers der Universität Bern beträgt die Entschädigung 1125 Franken.
-2 Sofern die Präsidentin oder der Präsident in einem Dienstverhältnis zum Kanton steht und nicht dem
-
-Lehrkörper der Universität Bern angehört, beträgt die Entschädigung 750 Franken.
+Für Präsidentinnen und Präsidenten, die in einem Arbeitsverhältnis zur Universität oder zum Kanton stehen, beträgt die Pauschalentschädigung 1200
+Franken pro Jahr.
 Art. 6
 Auszahlung
-Die Auszahlung der Entschädigungen erfolgt für die Fürsprecherprüfungen durch das Obergericht, für die
-Notariatsprüfungen durch die Justiz-, Gemeinde- und Kirchendirektion.
+1
+Die Auszahlung der Entschädigungen erfolgt für die Anwaltsprüfungen durch
+das Obergericht, für die Notariatsprüfungen durch die Justiz-, Gemeinde- und
+Kirchendirektion.
 Art. 7
-Angehörige des Lehrkörpers der Universität Bern
-Die Entschädigungen für Angehörige des Lehrkörpers der Universität Bern gehen in den Fonds für
-Drittmittel der Universität Bern gemäss den Bestimmungen des Dekretes vom 10. Dezember 1991 über
-die Dienstleistungen und Drittmittel der Universität [Aufgehoben durch G vom 5. 9. 1996 über die Universität,
-BSG 436.11; BAG 01-95] .
+Entschädigungen als Drittmittel
+1
+Die Entschädigungen an die Mitarbeiterinnen und Mitarbeiter der Universität
+Bern gelten als Drittmittel im Sinne von Artikel 69 des Gesetzes vom 5. Sep tember 1996 über die Universität (UniG)1).
+
+1)
+
+BSG 436.11
+
+3
+
+166.21
+
 Art. 8
+Aufhebung eines Erlasses
+1
+Die Verordnung vom 21. Dezember 1994 über die Entschädigung der Mitglieder der Prüfungskommissionen für Fürsprecher und für Notare (BSG 166.21)
+wird aufgehoben.
+Art. 9
 Inkrafttreten
-Diese Verordnung tritt auf den 1. März 1995 in Kraft.
-Bern, 21. Dezember 1994
+1
+Diese Verordnung tritt zusammen mit dem Kantonalen Anwaltsgesetz in Kraft.
+
+Bern, 25. Oktober 2006
+
 Im Namen des Regierungsrates
-Der Präsident: Annoni
+Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
-Anhang
-21. 12. 1994 V BAG 95–13, in Kraft am 1. 3. 1995
+
+166.21
+
+4
+
+Änderungstabelle - nach Beschluss
+Beschluss
+25.10.2006
+
+Inkrafttreten
+01.01.2007
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+06-121
+
+5
+
+166.21
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+
+Beschluss
+25.10.2006
+
+Inkrafttreten
+01.01.2007
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+06-121
