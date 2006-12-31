@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "212.121"
 title: "Décret sur le service de l'état civil"
 lang: "fr"
-version: "2006-11-01"
-source: "https://www.lexfind.ch/tolv/46833/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46836/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8803"
 format: "pdf"
 ---
@@ -33,13 +33,14 @@ Art. 2 1 Le territoire cantonal forme un seul et unique arrondissement de l'éta
 civil.9)
 2
 
-Pour la préparation du mariage, l'officier de l'état civil se déplace, sur
-demande, à Porrentruy ou à Saignelégier.9)
+Pour la préparation du mariage ou du partenariat enregistré, l'officier de l'état
+civil se déplace, sur demande, à Porrentruy ou à Saignelégier.9)10)
 3
 
-Pour la célébration du mariage, l'officier de l'état civil se déplace dans la
-commune choisie par les futurs époux, pour autant que la salle soit agréée
-par le Service de l'état civil et des habitants.
+Pour la célébration du mariage ou l'enregistrement du partenariat, l'officier
+de l'état civil se déplace dans la commune choisie par les futurs époux ou
+futurs partenaires enregistrés, pour autant que la salle soit agréée par le
+Service de l'état civil et des habitants.10)
 Office de l'état
 civil
 
@@ -96,16 +97,17 @@ Tâches des
 officiers de l'état
 civil
 
-Art. 99) 1 Les officiers de l'état civil enregistrent les données relatives à l'état
-civil dans la banque de données centrale Infostar, selon le droit fédéral. Ils
-reçoivent les déclarations relatives à l'état civil, établissent les
+Art. 99)10) 1 Les officiers de l'état civil enregistrent les données relatives à
+l'état civil dans la banque de données centrale Infostar, selon le droit fédéral.
+Ils reçoivent les déclarations relatives à l'état civil, établissent les
 communications et délivrent les extraits, dirigent la procédure préparatoire du
-mariage et célèbrent les mariages.
+mariage et la procédure préliminaire du partenariat enregistré, célèbrent les
+mariages et enregistrent les partenariats.
 2
 
-Lorsque les faits à enregistrer ou une procédure de mariage ont un lien avec
-un Etat étranger, les actes produits sont soumis à l'examen de l'autorité
-cantonale de surveillance.
+Lorsque les faits à enregistrer ou une procédure de mariage ou
+d'enregistrement du partenariat ont un lien avec un Etat étranger, les actes
+produits sont soumis à l'examen de l'autorité cantonale de surveillance.
 
 Langue officielle
 
@@ -122,9 +124,10 @@ autorités ou aux citoyens de la commune d'Ederswiler sont établis en langue
 allemande.
 Publication
 
-Art. 11 Les naissances, les décès et les célébrations de mariage peuvent
-être publiés dans les journaux locaux ou dans le Journal officiel, sauf en cas
-d'opposition préalable des personnes intéressées.
+Art. 11 Les naissances, les décès, les célébrations de mariage et les
+enregistrements de partenariat peuvent être publiés dans les journaux locaux
+ou dans le Journal officiel si les personnes concernées ont donné leur
+accord.10)
 SECTION 3 : Surveillance
 
 Autorités de
@@ -170,18 +173,26 @@ l'état civil.
 
 212.121
 
-SECTION 4 : Procédure préparatoire et célébration du mariage
+SECTION 4 :
+
+Procédure préparatoire et célébration du mariage,
+procédure préliminaire et enregistrement du partenariat10)
+
 Compétence
 
-Art. 16 Les officiers de l'état civil sont seuls compétents pour exécuter la
-procédure préparatoire du mariage et pour procéder à la célébration des
-mariages.
+Art. 1610) Les officiers de l'état civil sont seuls compétents pour exécuter la
+procédure préparatoire du mariage et la procédure préliminaire du partenariat
+enregistré, ainsi que pour procéder à la célébration des mariages et à
+l'enregistrement des partenariats.
 
 Salle des
-mariages
+mariages et des
+partenariats
+10)
+enregistrés
 
 Art. 17 1 Les communes mettent gratuitement à disposition une salle pour la
-célébration des mariages.
+célébration des mariages et l'enregistrement des partenariats.10)
 2
 
 Plusieurs communes peuvent s'associer pour disposer d'une salle commune.
@@ -243,26 +254,32 @@ Le président : Marcel Hubleur
 Le vice-chancelier : Jean-Claude Montavon
 
 Approuvé par le Département fédéral de justice et police le 29 janvier 2003
+Modifications des 20 septembre 2006 et 22 novembre 2006 approuvées par le
+Département fédéral de justice et police le 19 mars 2007
 
 1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
 
 RS 210
 RS 211.112.1
+3)
 RSJU 211.1
+4)
 RSJU 173.11
+5)
 RSJU 321.1
+6)
 RSJU 172.111
+7)
 Texte inséré dans ledit décret
+8)
 1er janvier 2003
+9)
 Nouvelle teneur selon le ch. l du décret du 20 septembre 2006, en vigueur depuis le
 1er novembre 2006
+10)
+Nouvelle teneur selon le ch. XVll de l'annexe à la loi du 22 novembre 2006 portant
+application de la loi fédérale sur le partenariat enregistré entre personnes du même sexe
+(RSJU 211.2), en vigueur depuis le 1er janvier 2007
+2)
 
 5
