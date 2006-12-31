@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "176.112"
-title: "Décret concernant la perception et mise en compte d’émoluments, amendes et frais par les autorités administratives et judiciaires, ainsi que le versement et la mise en compte d’avances de frais de I’Etat"
+title: "Décret concernant la perception et mise en compte d’émoluments, peines pécuniaires, amendes et frais par les autorités administratives et judiciaires, ainsi que le versement et la mise en compte d’avances de frais de I’Etat"
 lang: "fr"
-version: "1979-01-01"
-source: "https://www.lexfind.ch/tolv/48355/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48358/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9114"
 format: "pdf"
 ---
@@ -13,18 +13,19 @@ format: "pdf"
 
 Décret
 concernant la perception et mise en compte
-d’émoluments, amendes et frais par les autorités
-administratives et judiciaires, ainsi que le versement et la
-mise en compte d’avances de frais de I’Etat1)
+d’émoluments, peines pécuniaires, amendes et frais par
+les autorités administratives et judiciaires, ainsi que le
+versement et la mise en compte d’avances de frais de
+I’Etat1)
 du 6 décembre 1978
 
 L'Assemblée constituante de la République et canton du Jura
-vu l'article 49 du Code pénal suisse2),
+vu l'article 35 du Code pénal suisse2),8)
 vu l'article 3 des dispositions finales et transitoires de la Constitution
 cantonale,
 vu la loi du 9 novembre 1978 sur les émoluments3),
-vu les articles 336 et suivants du Code de procédure pénale du
-9 novembre 19784),
+vu les articles 380 et suivants du Code de procédure pénale du
+13 décembre 19904),8)
 vu l'article 81 du Code de procédure civile du 9 novembre 19785),
 arrête :
 
@@ -83,28 +84,29 @@ Art. 7 Les articles 1 à 6 du présent décret font règle pour la perception
 et mise en compte des émoluments et frais en matière civile, de même
 qu'en matière de poursuite et faillite, par les autorités et offices
 compétents.
-SECTION 3 : Perception et mise en compte d'amendes, frais et
-prestations compensatoires en affaires pénales
-Art. 8 En tant qu'il s'agit de la perception d'amendes, frais et prestations
-compensatoires fiscales, l'exécution des jugements pénaux incombe aux
-Recettes et Administrations de district.
+SECTION 3 : Perception et mise en compte de peines pécuniaires,
+amendes, frais et prestations compensatoires en
+affaires pénales9)
+Art. 89) En tant qu'il s'agit de la perception de peines pécuniaires,
+amendes, frais et prestations compensatoires fiscales, l'exécution des
+jugements pénaux incombe aux Recettes et Administrations de district.
 
 176.112
 
-Art. 9 A cet effet, les autorités de justice répressive dressent pour
-chaque jugement exécutoire un extrait, qu'elles envoient dans un délai
+Art. 99) A cet effet, les autorités de justice répressive dressent, pour
+chaque jugement exécutoire, un extrait qu'elles envoient dans un délai
 convenable à la Recette et Administration de district compétente,
-conformément aux articles 336 et 337 du Code de procédure pénale.
+conformément aux articles 380 et 381 du Code de procédure pénale4).
 Art. 10 1 L'extrait de jugement doit contenir les indications suivantes :
 1. numéro et année de délivrance de l'extrait;
 2. numéro de l'affaire selon le registre de procédure pénale;
 3. état civil et domicile exacts du débiteur;
 4. tribunal ayant statué;
 5. date du jugement;
-6. délit;
+6.9) infraction;
 7. jugement, savoir :
-a) peines principales ou mesures de sûreté;
-b) peines accessoires;
+a)9) peines ou mesures;
+b) …10)
 c) frais de justice;
 d) frais de détention;
 e) prestations compensatoires fiscales.
@@ -119,20 +121,12 @@ aux autorités préposées à l'exécution.
 
 Ladite liste énoncera :
 
-1.
-2.
-3.
-4.
-5.
-6.
-
-le numéro de l'extrait;
-le tribunal ayant statué;
-les nom et prénom du condamné;
-le montant de l'amende;
-le total des frais, y compris ceux de détention;
-le montant de la compensation à recouvrer.
-
+1. le numéro de l'extrait;
+2. le tribunal ayant statué;
+3. les nom et prénom du condamné;
+4.9) le montant de la peine pécuniaire ou de l'amende;
+5. le total des frais, y compris ceux de détention;
+6. le montant de la compensation à recouvrer.
 3
 
 Le numéro de l'extrait de jugement sera mentionné dans le contrôle de
@@ -152,9 +146,9 @@ remis en une seule expédition.
 Art. 13 1 Le Contrôle des finances reporte les jugements pénaux du
 Tribunal cantonal sur la liste du district d'exécution, puis délivre sur la
 Recette et Administration de ce district les mandats de perception pour le
-montant total des amendes, frais et prestations compensatoires, un
-double de l'état des jugements étant envoyé en même temps à la
-Recette et Administration de district.
+montant total des peines pécuniaires, amendes, frais et prestations
+compensatoires, un double de l'état des jugements étant envoyé en
+même temps à la Recette et Administration de district.9)
 2
 
 Cette délivrance des mandats de perception est attestée par le
@@ -164,43 +158,42 @@ jugements avec les extraits reçus des autorités judiciaires à fin
 d'encaissement. Les divergences dont la rectification impliquerait une
 modification des écritures à charge seront signalées à la Trésorerie
 générale.
-1
-Art. 15
-La perception des amendes, frais et prestations
-compensatoires s'effectue conformément aux dispositions en matière
-d'exécution des peines (art. 49 CP, art. 339, ch. 1, Cpp) et de poursuite
-pour dettes.
+Art. 15 1 La perception des peines pécuniaires, des amendes, frais et
+prestations compensatoires s'effectue conformément aux dispositions en
+matière d'exécution des peines (art. 35 CP2), art. 383, al. 1, ch. 1, Cpp4))
+et de poursuite pour dettes.9)
 2
 
-Toute mesure de recouvrement judiciaire sera en règle générale
-précédée d'une sommation de payer.
+…10)
+
 3
 
-Les demandes en rachat d'amendes par du travail libre (art. 49, ch. 1,
-al. 2, CP) seront transmises à la Section des peines.
+…10)
+
 Art. 16 Les écritures à la charge de la Recette et Administration de
 district ne coïncidant pas quant au temps avec l'envoi des extraits de
 jugements, la Recette et Administration de district doit, pour simplifier les
 choses, imputer les rentrées en matière d'exécution des peines, chaque
 mois, sur les mandats de perception les plus anciens en date.
-Art. 17
-Les amendes irrécouvrables devront être portées à la
-connaissance de l'autorité compétente, pour conversion selon les
-dispositions pénales.
-Art. 18 1 Les amendes converties ou prescrites, de même que les frais
-et prestations compensatoires irrécouvrables, sont communiquées
-trimestriellement sous forme d'état à la Trésorerie générale, pour
-élimination.
+Art. 179) Les peines pécuniaires et les amendes irrécouvrables devront
+être portées à la connaissance de l'autorité compétente conformément
+aux articles 36 et 106, alinéa 5, du Code pénal suisse2) et à l'article 23,
+alinéa 2, chiffre 1, de la loi sur l'introduction du Code pénal suisse11).
+Art. 18 1 Les peines pécuniaires et les amendes prescrites ou converties
+en peines privatives de liberté, de même que les frais et prestations
+compensatoires irrécouvrables, sont communiquées trimestriellement
+sous forme d'état à la Trésorerie générale, pour élimination.9)
 2
 
 Cet "état des éliminations" contiendra :
 
 1. le numéro et l'année de délivrance de l'extrait de jugement;
-2. les nom et prénom du débiteur;
-3. les sommes à éliminer (amendes, frais, prestation compensatoire).
+2.
+les nom et prénom du débiteur;
 
 176.112
-
+3.9) les sommes à éliminer (peines pécuniaires, amendes, frais,
+prestation compensatoire).
 3
 
 On y joindra les extraits de jugements et pièces justificatives.
@@ -250,14 +243,14 @@ perception des amendes d'ordre infligées en vertu des articles 18, 41,
 Code de procédure administrative6). Elles perçoivent de même celles qui
 sont infligées dans tous les autres cas, non énumérés ici, en vertu des
 dispositions légales en vigueur.
+
+176.112
+
 2
 
 Les chancelleries des tribunaux signalent à la Trésorerie générale les
 amendes d'ordre infligées; la Trésorerie générale établit les mandats de
 perception à l'intention des Recettes et Administrations de district.
-
-176.112
-
 SECTION 6 : Versement et mise en compte des avances de frais de
 l'Etat en affaires de police et pénales
 Art. 23 Les présidents de la Cour criminelle et de la Cour pénale du
@@ -284,8 +277,8 @@ district avec les décomptes mensuels sont vérifiés par le Département de
 la Justice et de l'Intérieur. Après avoir constaté que les versements
 étaient justifiés en soi et quant au montant - au besoin en compulsant les
 pièces - ce département délivre les mandats de paiement définitifs.
-SECTION 7 : Encaissement des frais de justice par. les greffiers
-des tribunaux
+SECTION 7 : Encaissement des frais de justice par les greffiers des
+tribunaux
 Art. 28 Les greffiers des tribunaux sont autorisés à procéder par voie de
 poursuite pour les créances de frais de justice. Ils sont compétents pour
 représenter l'Etat en procédure de poursuite et faillite, de même qu'en
@@ -305,23 +298,31 @@ Le secrétaire général : Joseph Boinay
 
 1)
 
+Nouvelle teneur du titre selon le ch. V de la loi du 22 novembre 2006 modifiant les
+actes législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er
+janvier 2007
 2)
-3)
-4)
-5)
-6)
-7)
-
-Ordonnance d’exécution du 25 février 1942 concernant la perception et mise en
-compte d'émoluments, amendes et frais par les autorités administratives et
-judiciaires ainsi que le versement et la mise en compte d'avances de frais de l'Etat
-en affaires de police et pénales (RSB 154.61); arrêté du Conseil-exécutif du 28
-janvier 1947 concernant l’encaissement de frais de justice par les greffiers des
-tribunaux (RSB 278.32)
 RS 311.0
+3)
 RSJU 176.11
+4)
 RSJU 321.1
+5)
 RSJU 271.1
+6)
 RSJU 175.1
-er
-1 janvier 1979
+7)
+1er janvier 1979
+8)
+Nouvelle teneur du préambule selon le ch. V de la loi du 22 novembre 2006
+modifiant les actes législatifs liés à la réforme du Code pénal suisse, en vigueur
+depuis le 1er janvier 2007
+9)
+Nouvelle teneur selon le ch. V de la loi du 22 novembre 2006 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier
+2007
+10)
+Abrogé(e) par le ch. V de la loi du 22 novembre 2006 modifiant les actes législatifs
+liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
+11)
+RSJU 311
