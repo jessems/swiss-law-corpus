@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/213"
 title: "Verordnung vom 29. März 2000 zum Bundesgesetz über die Mehrwertsteuer (MWSTGV)"
 short: "MWSTGV"
 lang: "de"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/213/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-213-20060701-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/213/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-213-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Bundesgesetz über die Mehrwertsteuer
 641.201
 
 (MWSTGV)
-vom 29. März 2000 (Stand am 20. Juni 2006)
+vom 29. März 2000 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 2. September 19991 über die Mehrwertsteuer
@@ -1356,6 +1356,33 @@ Allein aufgrund von Formmängeln wird keine Steuernachforderung erhoben, wenn
 erkennbar ist oder die steuerpflichtige Person nachweist, dass durch die Nichteinhaltung einer Formvorschrift des Gesetzes oder dieser Verordnung für die Erstellung
 von Belegen für den Bund kein Steuerausfall entstanden ist.
 
+14b. Abschnitt:30 Beschwerdeverfahren
+Art. 45b
+1 Einspracheentscheide und Sicherstellungsverfügungen der Eidgenössischen Steu-
+
+erverwaltung unterliegen der Beschwerde nach den allgemeinen Bestimmungen über
+die Bundesrechtspflege.
+
+28
+29
+30
+
+SR 220
+Eingefügt durch Ziff. I der V vom 24. Mai 2006, in Kraft seit 1. Juli 2006
+(AS 2006 2353).
+Eingefügt durch Ziff. II 45 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+
+21
+
+641.201
+
+Steuern
+
+2 Zur Beschwerde an das Bundesgericht ist auch die Eidgenössische Steuerverwal-
+
+tung berechtigt.
+
 15. Abschnitt: Schlussbestimmungen
 Art. 46
 
@@ -1364,39 +1391,24 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-28
-29
-30
-
-die Verordnung vom 26. Juni 199530 über die Entlastung von der Mehrwertsteuer für diplomatische Missionen, ständige Missionen, konsularische Posten und internationale Organisationen sowie bestimmte Kategorien von Personen;
-
-SR 220
-Eingefügt durch Ziff. I der V vom 24. Mai 2006, in Kraft seit 1. Juli 2006
-(AS 2006 2353).
-[AS 1995 2888]
-
-21
-
-641.201
-
-Steuern
+die Verordnung vom 26. Juni 199531 über die Entlastung von der Mehrwertsteuer für diplomatische Missionen, ständige Missionen, konsularische Posten und internationale Organisationen sowie bestimmte Kategorien von Personen;
 
 b.
 
-die Verordnung vom 14. Dezember 199431 über die Erstattung der Mehrwertsteuer an Abnehmer mit Wohn- oder Geschäftssitz im Ausland;
+die Verordnung vom 14. Dezember 199432 über die Erstattung der Mehrwertsteuer an Abnehmer mit Wohn- oder Geschäftssitz im Ausland;
 
 c.
 
-die Verordnung vom 14. Dezember 199432 über die Umschreibung der zum
+die Verordnung vom 14. Dezember 199433 über die Umschreibung der zum
 reduzierten Satz besteuerten Gegenstände;
 
 d.
 
-die Verordnung vom 14. Dezember 199433 über die Besteuerung der Umsätze und der Einfuhr von Münz- und Feingold;
+die Verordnung vom 14. Dezember 199434 über die Besteuerung der Umsätze und der Einfuhr von Münz- und Feingold;
 
 e.
 
-die Verordnung vom 14. Dezember 199434 über die Verlagerung der Steuerentrichtung.
+die Verordnung vom 14. Dezember 199435 über die Verlagerung der Steuerentrichtung.
 
 Art. 47
 
@@ -1417,9 +1429,11 @@ Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 32
 33
 34
+35
 
 22
 
+[AS 1995 2888]
 [AS 1994 3162]
 [AS 1994 3164]
 [AS 1994 3166]

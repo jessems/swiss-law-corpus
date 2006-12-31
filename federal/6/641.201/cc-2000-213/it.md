@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/213"
 title: "Ordinanza del 29 marzo 2000 relativa alla legge federale concernente l'imposta sul valore aggiunto (OLIVA)"
 short: "OLIVA"
 lang: "it"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/213/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-213-20060701-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/213/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-213-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ concernente l’imposta sul valore aggiunto
 641.201
 
 (OLIVA)
-del 29 marzo 2000 (Stato 20 giugno 2006)
+del 29 marzo 2000 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 2 settembre 19991 concernente l’imposta sul valore
@@ -1329,12 +1329,40 @@ natura tecnica, organizzativa e procedurale allo scopo di garantire in modo adeg
 la sicurezza e il controllo dei dati e delle informazioni trasmessi e conservati per via
 elettronica o in maniera analoga secondo le prescrizioni della presente sezione.
 
-Sezione 14a:29 Trattamento di lacune formali
+Sezione 14b:29 Procedura di ricorso
+Art. 45b
+1 I ricorsi contro le decisioni su reclamo e le richieste di garanzie dell’Amministra-
+
+zione federale delle contribuzioni sono retti dalle disposizioni generali concernenti
+l’organizzazione giudiziaria.
+2 Anche
+
+l’Amministrazione federale delle contribuzioni ha facoltà di ricorrere
+davanti al Tribunale federale.
+
+Sezione 14a:30 Trattamento di lacune formali
 Art. 45a
 Non vi è alcuna ripresa fiscale sulla base di semplici lacune formali se emerge o il
 contribuente dimostra che la Confederazione non ha subito perdite d’imposta per
 l’inosservanza di una prescrizione di forma prevista dalla legge o dalla presente
 ordinanza in materia di allestimento dei gustificativi.
+
+28
+29
+
+30
+
+20
+
+RS 220
+Introdotta dal n. II 45 dell'O dell'8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore
+dal 1° gen. 2007 (RU 2006 4705).
+Introdotta dal n. I dell’O del 24 mag. 2006, in vigore dal 1° lug. 2006 (RU 2006 2353).
+
+Ordinanza sull’IVA
+
+641.201
 
 Sezione 15: Disposizioni finali
 Art. 46
@@ -1342,49 +1370,28 @@ Art. 46
 Diritto previgente. Abrogazione
 
 Sono abrogate:
-
-28
-29
-30
-31
-32
-33
-
-20
-
 a.
 
-l’ordinanza del 26 giugno 199530 concernente lo sgravio dall’imposta sul
+l’ordinanza del 26 giugno 199531 concernente lo sgravio dall’imposta sul
 valore aggiunto di missioni diplomatiche, missioni permanenti, sedi consolari e organizzazioni internazionali nonché di determinate categorie di persone;
 
 b.
 
-l’ordinanza del 14 dicembre 199431 concernente il rimborso dell’imposta sul
+l’ordinanza del 14 dicembre 199432 concernente il rimborso dell’imposta sul
 valore aggiunto a destinatari aventi domicilio o sede sociale all’estero;
 
 c.
 
-l’ordinanza del 14 dicembre 199432 concernente la definizione dei beni
+l’ordinanza del 14 dicembre 199433 concernente la definizione dei beni
 imponibili all’aliquota ridotta;
 
 d.
 
-l’ordinanza del 14 dicembre 199433 concernente l’imposizione delle operazioni e dell’importazione di monete d’oro e d’oro fino;
-
-RS 220
-Introdotta dal n. I dell’O del 24 mag. 2006, in vigore dal 1° lug. 2006 (RU 2006 2353).
-[RU 1995 2888]
-[RU 1994 3162]
-[RU 1994 3164]
-[RU 1994 3166]
-
-Ordinanza sull’IVA
-
-641.201
-
-l’ordinanza del 14 dicembre 199434 concernente il trasferimento del pagamento dell’imposta.
+l’ordinanza del 14 dicembre 199434 concernente l’imposizione delle operazioni e dell’importazione di monete d’oro e d’oro fino;
 
 e.
+
+l’ordinanza del 14 dicembre 199435 concernente il trasferimento del pagamento dell’imposta.
 
 Art. 47
 
@@ -1401,8 +1408,16 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2001.
 
+31
+32
+33
 34
+35
 
+[RU 1995 2888]
+[RU 1994 3162]
+[RU 1994 3164]
+[RU 1994 3166]
 [RU 1994 3168]
 
 21
