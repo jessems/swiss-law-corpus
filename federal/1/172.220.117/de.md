@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/518"
 title: "Verordnung vom 26. September 2003 über die Arbeitsverhältnisse des Personals des Bundesstrafgerichts, des Bundesverwaltungsgerichts und des Bundespatentgerichts (PVGer)"
 short: "PVGer"
 lang: "de"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/518/20051001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-518-20051001-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/518/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-518-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -167,17 +167,13 @@ Art. 1115
 Begleitausschuss der Sozialpartner
 
 Der Begleitausschuss der Sozialpartner nach Artikel 108 BPV16 ist für das Bundesstrafgericht und das Bundesverwaltungsgericht nicht zuständig.
-Art. 12
-
-Beschwerdeweg
-
-Gegen erstinstanzliche Verfügungen des Bundesstrafgerichts kann bei der Eidgenössischen Personalrekurskommission Beschwerde geführt werden.
+Art. 1217
 Art. 13
 
 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
-Art. 13a17
+Art. 13a18
 
 Übergangsbestimmungen zur Änderung vom 7. September 2005
 
@@ -188,17 +184,21 @@ bisherigen Mitarbeiter und Mitarbeiterinnen der Rekurskommissionen und
 Beschwerdedienste keinen Erfolg zeitigt. Vorbehalten bleiben Stellen, für die es bei
 den Rekurskommissionen und Beschwerdediensten keine vergleichbare Stelle gibt.
 Die bisherigen Mitarbeiter und Mitarbeiterinnen der Rekurskommissionen und
-
+Beschwerdedienste werden direkt kontaktiert und zur Bewerbung aufgefordert; sie
+sind in jedem Fall zu einem Bewerbungsgespräch einzuladen.
 13
 14
 15
 16
 17
+18
 
 Fassung gemäss Ziff. I der V vom 7. Sept. 2005 (AS 2005 4595).
 Fassung gemäss Ziff. I der V vom 7. Sept. 2005 (AS 2005 4595).
 Fassung gemäss Ziff. I der V vom 7. Sept. 2005 (AS 2005 4595).
 SR 172.220.111.3
+Aufgehoben durch Ziff. I der V vom 7. Sept. 2005, mit Wirkung seit 1. Jan. 2007
+(AS 2005 4595).
 Eingefügt durch Ziff. I der V vom 7. Sept. 2005 (AS 2005 4595).
 
 3
@@ -207,15 +207,13 @@ Eingefügt durch Ziff. I der V vom 7. Sept. 2005 (AS 2005 4595).
 
 Bundespersonal
 
-Beschwerdedienste werden direkt kontaktiert und zur Bewerbung aufgefordert; sie
-sind in jedem Fall zu einem Bewerbungsgespräch einzuladen.
 2 Nach einem Übertritt aus einer Rekurskommission oder einem Beschwerdedienst
 
 kann auf die Probezeit verzichtet werden.
 3 Stellt das Bundesverwaltungsgericht einen bisherigen Mitarbeiter oder eine bishe-
 
 rige Mitarbeiterin in einer tiefer bewerteten Funktion an, so finden die Vorschriften
-über die Lohngarantie gemäss Artikel 52a Absatz 1 und 2 BPV18 Anwendung.
+über die Lohngarantie gemäss Artikel 52a Absatz 1 und 2 BPV19 Anwendung.
 Art. 14
 
 Inkrafttreten
@@ -225,7 +223,7 @@ Inkrafttreten
 Kraft.
 2 Die Ziffern 6–8 des Anhangs treten am 1. April 2004 in Kraft.
 
-18
+19
 
 4
 
@@ -242,31 +240,31 @@ Anhang
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Verordnung vom 8. September 199919 zum Bundesgesetz über die
-Archivierung
+1. Verordnung vom 8. September 199920 zum Bundesgesetz
+über die Archivierung
 Art. 7 Abs. 2
 ...
 
-2. Rahmenverordnung vom 20. Dezember 200020 zum
-Bundespersonalgesetz
+2. Rahmenverordnung vom 20. Dezember 200021
+zum Bundespersonalgesetz
 Art. 4 Abs. 6
 ...
 
-3. Verordnung vom 17. Oktober 200121 über die auf Amtsdauer
+3. Verordnung vom 17. Oktober 200122 über die auf Amtsdauer
 gewählten Angestellten
 Art. 1 Abs. 1 Bst. e
 ...
 
-4. Verordnung vom 18. Dezember 200222 über die Versicherung der
+4. Verordnung vom 18. Dezember 200223 über die Versicherung der
 Angestellten der Bundesverwaltung in der Pensionskasse des Bundes
 PUBLICA
 Art. 1 Abs. 2 Bst. b
 ...
 
-19
 20
 21
 22
+23
 
 SR 152.11. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 172.220.11. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
@@ -279,17 +277,17 @@ SR 172.222.020. Die hiernach aufgeführte Änd. ist eingefügt in der genannten 
 
 Bundespersonal
 
-5. Verordnung vom 18. Dezember 200223 über den Unterstützungsfonds
+5. Verordnung vom 18. Dezember 200224 über den Unterstützungsfonds
 für das Bundespersonal
 Art. 3 Bst. c
 ...
 
-6. Verordnung vom 25. November 197424 über Kosten und
+6. Verordnung vom 25. November 197425 über Kosten und
 Entschädigungen im Verwaltungsstrafverfahren
 Art. 1 Abs. 3
 ...
 
-7. Verordnung vom 1. Dezember 199925 über das automatisierte
+7. Verordnung vom 1. Dezember 199926 über das automatisierte
 Strafregister
 Art. 2 Bst. a
 Betrifft nur den französischen und italienischen Text.
@@ -298,15 +296,15 @@ Betrifft nur den französischen und italienischen Text.
 Art. 20 Abs. 1
 Betrifft nur den französischen und italienischen Text.
 
-8. Verordnung vom 24. Februar 198226 über internationale Rechtshilfe
+8. Verordnung vom 24. Februar 198227 über internationale Rechtshilfe
 in Strafsachen
 Art. 4 Abs. 1
 Betrifft nur den französischen und italienischen Text.
 
-23
 24
 25
 26
+27
 
 6
 
