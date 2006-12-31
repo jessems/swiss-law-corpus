@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410"
 title: "Legge federale del 4 ottobre 1991 sul diritto fondiario rurale (LDFR)"
 short: "LDFR"
 lang: "it"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1410_1410_1410-20040701-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1410_1410_1410-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul diritto fondiario rurale
 211.412.11
 
 (LDFR)
-del 4 ottobre 1991 (Stato 1° giugno 2004)
+del 4 ottobre 1991 (Stato 27 dicembre 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 22ter, 31octies e 64 della Costituzione federale1, 2
@@ -72,7 +72,7 @@ FF 1988 III 821
 
 211.412.11
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
 
 Sezione 2: Campo d’applicazione
 Art. 2
@@ -220,7 +220,7 @@ Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 200
 
 211.412.11
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
 
 3 Per valutare se si tratti di un’azienda agricola, devono essere presi in considerazio-
 
@@ -299,6 +299,12 @@ Diritto fondiario rurale
 
 sono imputati nella stima con il valore di reddito risultante dall’utilizzazione non
 agricola.12
+Art. 10a13
+
+Unione domestica registrata
+
+Le disposizioni della presente legge concernenti i coniugi e l’abitazione familiare si
+applicano per analogia ai partner registrati.
 
 Titolo secondo:
 Restrizioni di diritto privato dei rapporti giuridici concernenti
@@ -336,26 +342,29 @@ momento dell’apertura della successione, l’azienda dev’essergli attribuita
 la coltivazione diretta può domandare che la decisione in merito all’attribuzione sia
 differita fino, al più tardi, a un anno prima della scadenza del contratto di affitto.
 
+12
+
+13
+
+Introdotto dal n. II della LF del 20 mar. 1998 (RU 2000 2042; FF 1996 III 457).
+Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4123 4126; FF 2002 4208).
+Introdotto dal n. 9 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
+in vigore dal 1° gen. 2007 (RS 211.231).
+
+5
+
+211.412.11
 Art. 13
+
+Disposizioni di complemento e d’applicazione del CC
 
 Diritto all’attribuzione della quota di comproprietà
 
 Se tra i beni della successione vi è una quota di comproprietà di un’azienda agricola,
 ogni erede può esigere l’attribuzione della quota alle condizioni alle quali potrebbe
 domandare l’attribuzione dell’azienda.
-
-12
-
-Introdotto dal n. II della LF del 20 mar. 1998 (RU 2000 2042; FF 1996 III 457).
-Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4123 4126; FF 2002 4208).
-
-5
-
-211.412.11
 Art. 14
-
-Disposizioni di complemento e d'applicazione del CC
 
 Diritto all’attribuzione in caso di proprietà comune
 
@@ -380,7 +389,7 @@ ecc.).
 
 la, l’erede che fa valere un diritto all’attribuzione può domandare l’attribuzione delle
 due aziende.
-Art. 1613
+Art. 1614
 Art. 17
 
 Imputazione sulla quota ereditaria
@@ -404,12 +413,8 @@ valore venale.
 2 Inoltre, i coeredi possono domandare che il valore d’imputazione sia aumentato in
 
 modo adeguato, se circostanze speciali lo giustificano.
-3 Sono segnatamente circostanze speciali un prezzo d’acquisto elevato dell’azienda o
 
-investimenti importanti effettuati dall’ereditando nei dieci anni precedenti la sua
-morte.
-
-13
+14
 
 6
 
@@ -418,9 +423,13 @@ Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° gen. 2004
 
 Diritto fondiario rurale
 
-Art. 19
-
 211.412.11
+
+3 Sono segnatamente circostanze speciali un prezzo d’acquisto elevato dell’azienda o
+
+investimenti importanti effettuati dall’ereditando nei dieci anni precedenti la sua
+morte.
+Art. 19
 
 Disposizioni dell’ereditando in caso di concorso di eredi
 
@@ -456,7 +465,7 @@ sia ubicato nel raggio d’esercizio dell’azienda secondo l’uso locale.
 2 Le disposizioni relative all’aumento del valore d’imputazione per le aziende agrico-
 
 le e alla restrizione della libertà di disporre si applicano per analogia.
-Art. 2214
+Art. 2215
 Art. 23
 
 Garanzia della coltivazione diretta; divieto d’alienazione
@@ -467,12 +476,21 @@ la coltivazione diretta, questi può alienarla nei dieci anni successivi soltant
 l’accordo dei coeredi.
 2 Tale accordo non è necessario se:
 
-14
-
 a.
+
+15
 
 l’azienda agricola è acquistata da un discendente che intende procedere alla
 coltivazione diretta e ne sembra idoneo;
+
+Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° gen. 2004
+(RU 2003 4123 4126; FF 2002 4208).
+
+7
+
+211.412.11
+
+Disposizioni di complemento e d’applicazione del CC
 
 b.
 
@@ -485,15 +503,7 @@ c.
 l’erede aliena fondi o parti di fondi agricoli con l’approvazione dell’autorità
 competente ad accordare l’autorizzazione (art. 60).
 
-Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° gen. 2004
-(RU 2003 4123 4126; FF 2002 4208).
-
-7
-
-211.412.11
 Art. 24
-
-Disposizioni di complemento e d'applicazione del CC
 
 Garanzia della coltivazione diretta; diritto di compera
 
@@ -545,6 +555,13 @@ Principio
 1 Se tra i beni della successione vi è un’azienda agricola, sulla stessa ha un diritto di
 
 compera, purché sia idoneo a praticare la coltivazione diretta:
+
+8
+
+Diritto fondiario rurale
+
+211.412.11
+
 a.
 
 ogni discendente non erede;
@@ -556,13 +573,7 @@ dell’azienda, potrebbe far valere un diritto di prelazione.
 
 2 L’articolo 11 capoverso 3 si applica per analogia.
 
-8
-
-Diritto fondiario rurale
-
 Art. 26
-
-211.412.11
 
 Concorso con il diritto ereditario all’attribuzione
 
@@ -581,7 +592,7 @@ defunto che intende procedere alla coltivazione diretta e ne sembra idoneo, o
 
 c.
 
-...15
+...16
 
 2 Se il diritto di compera è in concorso con un diritto ereditario all’attribuzione
 
@@ -615,11 +626,8 @@ quota ereditaria.
 2 Ogni coerede può far valere individualmente il proprio diritto. Tale diritto è tra-
 
 smissibile per successione e cedibile.
-3 Il diritto esiste soltanto se l’erede aliena l’azienda o il fondo agricolo entro i
 
-25 anni successivi all’acquisto.
-
-15
+16
 
 Abrogata dal n. I della LF del 20 giu. 2003, con effetto dal 1° gen. 2004
 (RU 2003 4123 4126; FF 2002 4208).
@@ -627,9 +635,13 @@ Abrogata dal n. I della LF del 20 giu. 2003, con effetto dal 1° gen. 2004
 9
 
 211.412.11
-Art. 29
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
+
+3 Il diritto esiste soltanto se l’erede aliena l’azienda o il fondo agricolo entro i
+
+25 anni successivi all’acquisto.
+Art. 29
 
 Alienazione
 
@@ -648,7 +660,7 @@ c.
 
 l’incorporazione in una zona edificabile, eccetto che si tratti di un fondo agricolo che resta assoggettato al diritto fondiario rurale (art. 2 cpv. 2 lett. a);
 
-d.16 il passaggio da un’utilizzazione agricola a un’utilizzazione non agricola
+d.17 il passaggio da un’utilizzazione agricola a un’utilizzazione non agricola
 (cambiamento di destinazione).
 2 Determinanti per il momento dell’alienazione sono:
 
@@ -702,11 +714,7 @@ Utile
 
 L’erede può dedurre, al loro valore attuale, le spese che hanno aumentato il valore
 dell’azienda o del fondo agricolo.
-2 In caso di incorporazione di un fondo agricolo in una zona edificabile, e se il fondo
-
-non viene alienato entro 15 anni, l’utile si calcola sul valore venale presunto.
-
-16
+17
 
 10
 
@@ -717,6 +725,9 @@ Diritto fondiario rurale
 
 211.412.11
 
+2 In caso di incorporazione di un fondo agricolo in una zona edificabile, e se il fondo
+
+non viene alienato entro 15 anni, l’utile si calcola sul valore venale presunto.
 3 In caso di cambiamento di destinazione, l’utile corrisponde al reddito annuale
 
 effettivo o potenziale dell’utilizzazione non agricola, moltiplicato per venti.
@@ -766,16 +777,16 @@ Garanzia del diritto all’utile
 
 mediante costituzione di un pegno immobiliare (ipoteca) sull’azienda o sul fondo
 attribuitogli.
-2 L’avente diritto può in ogni tempo, il più tardi però al momento dell’alienazione
-
-dell’azienda o del fondo, fare annotare nel registro fondiario un’iscrizione provvisoria del diritto di pegno senza indicazione dell’ammontare del pegno. In forza
 
 11
 
 211.412.11
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
 
+2 L’avente diritto può in ogni tempo, il più tardi però al momento dell’alienazione
+
+dell’azienda o del fondo, fare annotare nel registro fondiario un’iscrizione provvisoria del diritto di pegno senza indicazione dell’ammontare del pegno. In forza
 dell’iscrizione, il diritto esplicherà effetti reali, in caso di una sua determinazione
 ulteriore, a partire dal momento dell’annotazione.
 3 Si procede all’annotazione su richiesta unilaterale dell’avente diritto. L’ufficiale del
@@ -784,7 +795,7 @@ registro fondiario avvisa dell’annotazione il proprietario.
 4 L’iscrizione provvisoria decade se il coerede non chiede l’iscrizione definitiva del
 
 diritto di pegno entro tre mesi da quando ha avuto notizia dell’alienazione
-dell’azienda o del fondo. Per altro, si applicano le disposizioni del Codice civile17
+dell’azienda o del fondo. Per altro, si applicano le disposizioni del Codice civile18
 (CC) sul diritto di pegno degli artigiani e degli imprenditori.
 Art. 35
 
@@ -817,7 +828,7 @@ il fondo è ubicato nel raggio d’esercizio dell’azienda secondo l’uso loca
 
 3 A tutela del coniuge rimangono salve le disposizioni degli articoli 242 e 243 del
 
-Codice civile18.
+CC19.
 Art. 37
 
 Valore d’imputazione
@@ -827,8 +838,8 @@ Valore d’imputazione
 valori d’imputazione seguenti:
 a.
 
-17
 18
+19
 
 12
 
@@ -847,15 +858,15 @@ b.
 
 per un fondo agricolo:
 1. per il suolo: il doppio del valore di reddito,
-2. per gli edifici e gli impianti: le spese di costruzione dedotti gli ammortamenti, ma almeno il doppio del valore di reddito.19
+2. per gli edifici e gli impianti: le spese di costruzione dedotti gli ammortamenti, ma almeno il doppio del valore di reddito.20
 
 2 In caso di scioglimento dei rapporti di proprietà comune o di comproprietà tra
 
-coniugi sottoposti al regime della partecipazione agli acquisti rimane salvo l’articolo 213 del Codice civile20 sull’aumento del valore di reddito.
+coniugi sottoposti al regime della partecipazione agli acquisti rimane salvo l’articolo 213 del CC21 sull’aumento del valore di reddito.
 3 In caso di scioglimento della comunione dei beni, il valore d’imputazione può
 
 essere aumentato in maniera adeguata, ove lo giustifichino le circostanze speciali
-previste dall’articolo 213 del Codice civile21.
+previste dall’articolo 213 del Codice civile.
 4 In caso d’alienazione ulteriore, i comproprietari e i proprietari in comune ai quali
 
 l’azienda agricola o il fondo agricolo non è stato attribuito hanno diritto all’utile conformemente alle disposizioni sul diritto dei coeredi all’utile.
@@ -886,9 +897,8 @@ quota di comproprietà sulla stessa soltanto con il consenso del coniuge.
 2 Se non può procurarsi questo consenso, o se il consenso gli è negato senza valido
 
 motivo, può ricorrere al giudice.
-3 Rimane salvo l’articolo 169 del Codice civile22 a tutela dell’abitazione familiare.
+3 Rimane salvo l’articolo 169 del CC22 a tutela dell’abitazione familiare.
 
-19
 20
 21
 22
@@ -897,14 +907,13 @@ Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 200
 (RU 2003 4123 4126; FF 2002 4208).
 RS 210
 RS 210
-RS 210
 
 13
 
 211.412.11
 Art. 41
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
 
 Diritto all’utile e diritto di ricupera convenzionali
 
@@ -1047,7 +1056,7 @@ Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 200
 211.412.11
 Art. 4826
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
 
 Rinuncia al diritto di prelazione
 
@@ -1078,7 +1087,7 @@ un’azienda agricola;
 
 3.
 
-ogni altro comproprietario giusta l’articolo 682 del Codice civile27.
+ogni altro comproprietario giusta l’articolo 682 del CC27.
 
 2 In caso d’alienazione di una quota di comproprietà su un fondo agricolo, hanno,
 
@@ -1183,7 +1192,7 @@ Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° gen. 2004
 
 211.412.11
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
 
 b.
 
@@ -1314,7 +1323,7 @@ allo scopo di correggere i confini (art. 57) o di rettificarli in caso di costru
 
 211.412.11
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
 
 c.
 
@@ -1481,7 +1490,7 @@ RS 221.301
 211.412.11
 Art. 63
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
 
 Motivi di rifiuto
 
@@ -1627,7 +1636,7 @@ Abrogato dal n. I della LF del 26 giu. 1998 (RU 1998 3009; FF 1996 IV 1).
 
 211.412.11
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
 
 Capitolo 3: Conseguenze di diritto civile e di diritto amministrativo
 Art. 70
@@ -1728,9 +1737,9 @@ Eccezioni al limite dell’aggravio
 
 a.
 
-i diritti di pegno immobiliare legali previsti dagli articoli 808 e 810 del
-Codice civile50, come pure le ipoteche legali previste dal diritto pubblico
-cantonale (art. 836 CC);
+i diritti di pegno immobiliare legali previsti dagli articoli 808 e 810 del CC50,
+come pure le ipoteche legali previste dal diritto pubblico cantonale (art. 836
+CC);
 
 b.
 
@@ -1770,7 +1779,7 @@ RS 910.1
 
 211.412.11
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
 
 2 Le iscrizioni provvisorie di ipoteche legali giusta gli articoli 837 e 961 capoverso 1
 numero 1 del Codice civile possono essere annotate nel registro fondiario indipendentemente dal limite dell’aggravio.
@@ -1902,7 +1911,7 @@ applicano per analogia al riconoscimento delle istituzioni cantonali.
 
 211.412.11
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
 
 4 Le società cooperative, fondazioni e istituzioni cantonali riconosciute sono obbli-
 
@@ -2030,7 +2039,7 @@ RS 700
 
 211.412.11
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
 
 1bis L’avente diritto legittimato a domandare la stima del valore di reddito può chiedere che le pertinenze siano stimate al loro valore d’uso.55
 2 Il valore di reddito può anche essere stimato da un perito; una tale stima è vinco-
@@ -2064,7 +2073,7 @@ questo sia stato stimato.56
 Capitolo 2: Protezione giuridica
 Art. 88
 
-Ricorso all’autorità cantonale
+...57
 
 1 Le decisioni prese in virtù della presente legge (art. 80 cpv. 1 e 87) possono essere
 
@@ -2072,17 +2081,15 @@ impugnate entro 30 giorni davanti all’autorità cantonale di ricorso (art. 90 
 2 Le decisioni cantonali d’ultima istanza vanno comunicate al Dipartimento federale
 
 di giustizia e polizia.
-Art. 89
+3 Per il rimanente, la tutela giurisdizionale è retta dalle disposizioni generali sull’am-
 
-Ricorso di diritto amministrativo al Tribunale federale
-
-Le decisioni su ricorso pronunciate dalle autorità cantonali di ultima istanza, come
-pure le decisioni del Dipartimento federale di giustizia e polizia in materia di riconoscimento di società cooperative, fondazioni e istituzioni cantonali secondo le
-disposizioni relative ai limiti dell’aggravio soggiacciono al ricorso di diritto amministrativo conformemente agli articoli 97 e seguenti della legge federale del 16 dicembre 194357 sull’organizzazione giudiziaria.
+ministrazione della giustizia federale.58
 
 55
 56
 57
+
+58
 
 30
 
@@ -2090,11 +2097,19 @@ Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4123 4126; FF 2002 4208).
 Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4123 4126; FF 2002 4208).
-RS 173.110
+Abrogata dal n. I 5 dell'O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle
+disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo
+federale (RU 2006 5599; FF 2006 7109).
+Introdotto dal n. I 5 dell'O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle
+disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo
+federale (RU 2006 5599; FF 2006 7109).
 
 Diritto fondiario rurale
 
 211.412.11
+
+Art. 8959
+...
 
 Titolo 6: Disposizioni finali
 Capitolo 1: Esecuzione
@@ -2131,7 +2146,7 @@ decidere sui ricorsi (autorità di ricorso).
 
 2 Gli atti normativi cantonali fondati sulla presente legge devono essere portati a
 
-conoscenza del Dipartimento federale di giustizia e polizia.58
+conoscenza del Dipartimento federale di giustizia e polizia.60
 Art. 91
 
 Competenza della Confederazione
@@ -2139,35 +2154,37 @@ Competenza della Confederazione
 1 Il Consiglio federale emana le disposizioni d’esecuzione degli articoli 10 capoverso
 
 2 e 86 capoverso 2.
-2 ... 59
+2 ... 61
 3 Il Dipartimento federale di giustizia e polizia decide del riconoscimento delle
 società cooperative e fondazioni di diritto privato come pure delle istituzioni cantonali ai sensi dell’articolo 79.
+
+59
+
+60
+61
+
+Abrogato dal n. I 5 dell'O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle
+disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo
+federale (RU 2006 5599; FF 2006 7109).
+Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4123 4126; FF 2002 4208).
+Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° gen. 2004
+(RU 2003 4123 4126; FF 2002 4208).
+
+31
+
+211.412.11
+
+Disposizioni di complemento e d’applicazione del CC
 
 Capitolo 2: Modificazione e abrogazione del diritto federale
 Art. 92
 
 Modificazioni
 
-1. Il Codice civile60 è modificato come segue:
+1. Il Codice civile62 è modificato come segue:
 Art. 613a
 ...
-
-58
-59
-60
-
-Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4123 4126; FF 2002 4208).
-Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° gen. 2004
-(RU 2003 4123 4126; FF 2002 4208).
-RS 210. Le modificazioni qui appresso sono inserite nel Codice menzionato.
-
-31
-
-211.412.11
-
-Disposizioni di complemento e d'applicazione del CC
-
 Art. 616
 Abrogato
 Art. 617
@@ -2184,27 +2201,29 @@ Art. 798a
 ...
 Art. 848
 ...
-2. Il Codice delle obbligazioni61 è modificato come segue:
+2. Il Codice delle obbligazioni63 è modificato come segue:
 Art. 218
 ...
 Art. 218bis–218quinquies
 Abrogati
 
-61
+62
+63
 
 32
 
-RS 220. Le modificazioni qui appresso sono inserite nel Codice menzionato.
+RS 210. Le modifiche qui appresso sono inserite nel Codice menzionato.
+RS 220. Le modifiche qui appresso sono inserite nel Codice menzionato.
 
 Diritto fondiario rurale
 
 211.412.11
 
-3. La legge federale del 4 ottobre 198562 sull’affitto agricolo è modificata
+3. La legge federale del 4 ottobre 198564 sull’affitto agricolo è modificata
 come segue:
 Art. 51 cpv. 1
 ...
-4. La legge sull’agricoltura63 è modificata come segue:
+4. La legge sull’agricoltura del 3 ottobre 195165 è modificata come segue:
 Art. 81
 Abrogato
 Art. 93
@@ -2214,12 +2233,12 @@ Diritto previgente: abrogazione
 Sono abrogate:
 a.
 
-la legge federale del 12 giugno 195164 sulla conservazione della proprietà
+la legge federale del 12 giugno 195166 sulla conservazione della proprietà
 fondiaria agricola;
 
 b.
 
-la legge federale del 12 dicembre 194065 sullo sdebitamento di poderi agricoli.
+la legge federale del 12 dicembre 194067 sullo sdebitamento di poderi agricoli.
 
 Capitolo 3: Diritto transitorio
 Art. 94
@@ -2240,18 +2259,21 @@ vigore della presente legge, resta valido anche nel nuovo diritto. Salvo convenz
 contraria, scadenza e computo sono tuttavia retti dal diritto in vigore al momento
 dell’alienazione. L’inclusione di un fondo agricolo in una zona edificabile (art. 29
 cpv. 1 lett. c) si ha per alienazione soltanto se la decisione d’azzonamento è posteriore all’entrata in vigore della presente legge.
+4 Il diritto di prelazione su aziende e fondi agricoli è retto dal nuovo diritto, se il caso
 
-62
-63
-
+di prelazione è sopraggiunto dopo l’entrata in vigore della presente legge.
 64
 65
 
-RS 221.213.2. Le modificazioni qui appresso sono inserite nella Legge menzionata.
+66
+67
+
+RS 221.213.2. Le modifiche qui appresso sono inserite nella L menzionata.
 [CS 2 189 disp. fin. trans. tit. X, art. 6 n. 7; RU 1953 1095, 1962 1185 art. 14, 1967 766,
-1968 92, 1974 763, 1975 1088, 1977 2249 n. I 921 942 931, 1979 2060, 1982 1676 allegato n. 6, 1988 640, 1989 504 art. 33 lett. c, 1991 362 n. II 51 857 appendice n. 25 2611,
-1992 1860 art. 75 n.5 1986 art. 36 cpv. 1, 1993 1410 art. 92 n. 4 1571 2080 allegato n. 11,
-1994 28, 1995 1469 art. 59 n. 3 1837 3517 n. I 2, 1996 2588 allegato n. 2,
+1968 92, 1974 763, 1975 1088, 1977 2249 n. I 921 942 931, 1979 2060, 1982 1676
+allegato n. 6, 1988 640, 1989 504 art. 33 lett. c, 1991 362 n. II 51 857 appendice n. 25
+2611, 1992 1860 art. 75 n.5 1986 art. 36 cpv. 1, 1993 1410 art. 92 n. 4 1571 2080 allegato
+n. 11, 1994 28, 1995 1469 art. 59 n. 3 1837 3517 n. I 2, 1996 2588 allegato n. 2,
 1997 1187 1190, 1998 1822 art. 15. RU 1998 3033 allegato lett. c].
 [RU 1952 419, 1973 93 n. I 3, 1986 926 art. 59 n. 2]
 [CS 9 79; RU 1955 711, 1962 1323 art. 54 cpv. 1 n. 4 e cpv. 2, 1979 802]
@@ -2259,13 +2281,9 @@ RS 221.213.2. Le modificazioni qui appresso sono inserite nella Legge menzionata
 33
 
 211.412.11
-
-Disposizioni di complemento e d'applicazione del CC
-
-4 Il diritto di prelazione su aziende e fondi agricoli è retto dal nuovo diritto, se il caso
-
-di prelazione è sopraggiunto dopo l’entrata in vigore della presente legge.
 Art. 95
+
+Disposizioni di complemento e d’applicazione del CC
 
 Altre disposizioni
 
@@ -2277,7 +2295,7 @@ frazionamento, sulla procedura d’autorizzazione e sul limite dell’aggravio s
 vigore della presente legge, sono liquidate secondo il nuovo diritto se, in quel
 momento, l’iscrizione del negozio giuridico non era ancora stata chiesta all’ufficio
 del registro fondiario.
-Art. 95a66
+Art. 95a68
 
 Disposizioni transitorie relative alla modifica del 20 giugno 2003
 
@@ -2289,10 +2307,10 @@ Art. 96
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 199467.
+Data dell’entrata in vigore: 1° gennaio 199469.
 
-66
-67
+68
+69
 
 34
 
