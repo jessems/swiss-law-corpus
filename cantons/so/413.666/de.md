@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.666"
 title: "Verordnung über den Unterricht zur Behandlung von temporären Lernstörungen im schriftsprachlichen und mathematischen Bereich"
 lang: "de"
-version: "2001-08-01"
-source: "https://www.lexfind.ch/tolv/78423/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/78424/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15735"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über den Unterricht zur
 Behandlung von temporären Lernstörungen im schriftsprachlichen und
 mathematischen Bereich
-RRB vom 31. Mai 2000
+RRB vom 31. Mai 2000 (Stand 1. Januar 2007)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 16, 37 und 50 Absatz 1 des Volksschulgesetzes vom
@@ -73,8 +73,8 @@ Unterrichtspensum
 1
 Das Vollpensum beträgt 29 Lektionen zu 45 Minuten. Abklärung und Beratung werden auf das Unterrichtspensum angerechnet, nicht aber Vorbereitungen, Berichte und administrative Arbeiten.
 2
-Das Unterrichtspensum beträgt in der Regel im Minimum 10 Lektionen im
-Rahmen des bewilligten Stellenplans.
+Das Unterrichtspensum beträgt in der Regel im Minimum 10 Lektionen
+im Rahmen des bewilligten Stellenplans.
 3
 Der Kanton legt jeweils auf Grund der Schülerzahlen das Pensum für die
 Dauer eines Schuljahres fest.
@@ -132,8 +132,7 @@ vom Schulischen Heilpädagogen oder der Schulischen Heilpädagogin erteilt werde
 1
 1963 (Lehrerbesoldungsgesetz) )
 2
-Der Schulische Heilpädagog oder die Schulische Heilpädagogin ist zuständig für die Betreuung und Begleitung von Kindern mit Lernbehinderungen
-und Lernstörungen.
+Der Schulische Heilpädagog oder die Schulische Heilpädagogin ist zuständig für die Betreuung und Begleitung von Kindern mit Lernbehinderungen und Lernstörungen.
 § 9.
 
 Zusammenarbeit mit dem Schulpsychologischen Dienst des Kantons
@@ -150,32 +149,38 @@ Die Anmeldung zur Untersuchung beim Schulpsychologischen Dienst erfolgt durch di
 Der Sonderschulinspektor oder die Sonderschulinspektorin entscheidet in
 Absprache mit den hauptamtlichen Inspektoratspersonen über die Zusammenarbeit der Fachlehrkräfte im schriftsprachlichen und mathematischen Bereich mit den regionalen Inspektoratsgruppen.
 
-IV. Kostenbeteiligung der Gemeinden
-§ 11. Aufteilung der Kosten
-1
-Nach den Vorschriften über die Aufteilung der Lehrerbesoldungskosten
-zwischen Kanton und Gemeinden werden nach Abzug der Leistungen der
-Invalidenversicherung die Gesamtkosten für die Besoldungen und Sozialleistungen der Fachlehrkräfte aufgeteilt.
-2
-Der Anteil der Gemeinden berechnet sich nach der Klassifikation der Einwohnergemeinden zur Berechnung des staatlichen Anteils an den Besoldungskosten für die Lehrkräfte an der Volksschule, an Kindergärten und
-an Musikschulen.
+IV. Kosten2)
+3
+
+§ 11. ) Kosten
+Die Kosten werden durch den Kanton getragen.
+
+V. Schluss- und Übergangsbestimmungen
+§ 12. Aufhebung bisheriger Bestimmungen
+Durch diese Verordnung wird Teil III. (§§ 15 bis 20) der Verordnung über
+den Unterricht zur Behandlung von Sprachstörungen und Lese4
+/Rechtschreibschwächen vom 12. März 1990 ) aufgehoben.
 
 ________________
 1
 
 )
+)
+)
+4
+)
+2
+3
 
 BGS 126.515.851.1.
+Titel Fassung vom 26. September 2006.
+§ 11 Fassung vom 26. September 2006.
+BGS 413.665.
 
 3
 
 413.666
-V. Schluss- und Übergangsbestimmungen
-§ 12. Aufhebung bisheriger Bestimmungen
-Durch diese Verordnung wird Teil III. (§§ 15 bis 20) der Verordnung über
-den Unterricht zur Behandlung von Sprachstörungen und Lese1
-/Rechtschreibschwächen vom 12. März 1990 ) aufgehoben.
-2
+1
 
 § 13. Inkrafttreten )
 Diese Verordnung tritt auf den 1. August 2000 in Kraft. Vorbehalten bleibt
@@ -188,12 +193,9 @@ ________________
 1
 
 )
-)
-
-2
 
 4
 
-BGS 413.665.
 Inkrafttreten der Änderungen vom
-- 27. März 2001 am 1. August 2001.
+- 27. März 2001 am 1. August 2001;
+- 26. September 2006 am 1. Januar 2007.
