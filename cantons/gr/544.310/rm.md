@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "544.310"
 title: "Vollziehungsverordnung zum kantonalen Gesetz über Ergänzungsleistungen"
 lang: "rm"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/44741/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/44743/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8314"
 format: "pdf"
 ---
@@ -19,11 +19,11 @@ Art.
 
 Dretg da prestaziuns, custs en chasas, expensas persunalas
 
-1 In dretg da prestaziuns en il senn da l'artitgel 3 da la lescha han persunas, tar las qualas las expensas renconuschidas
+1 In dretg da prestaziuns en il senn da l'artitgel 3 da la lescha han persunas, tar las qualas las expensas
 
-èn pli grondas che las entradas imputablas. La regenza po reducir l'import maximal per ils bains generals necessaris per
-viver ch'è fixà en la legislaziun federala mintg'onn per maximalmain dus pertschient, totalmain dentant per maximalmain
-sis pertschient.
+renconuschidas èn pli grondas che las entradas imputablas. La regenza po reducir l'import maximal per ils bains
+generals necessaris per viver ch'è fixà en la legislaziun federala mintg'onn per maximalmain dus pertschient, totalmain
+dentant per maximalmain sis pertschient.
 2 Ils custs che vegnan chaschunads d'ina dimora en ina chasa da persunas attempadas vegnan resguardads
 
 maximalmain en la dimensiun da l'import per ils bains generals necessaris per viver da persunas che vivan sulettas ch'è
@@ -121,15 +121,12 @@ Giurisdicziun
 
 administrativa entaifer 30 dis. Il medem dretg han las parentas consanguinas ed ils parents consanguins en lingia
 ascendenta e descendenta ed ils fragliuns da la persuna cun dretg da pretensiuns.
-2 La procedura avant la dretgira administrativa sa drizza tenor las disposiziuns da la lescha federala davart l'assicuranza
+2 … 12
+3 … 13
 
-da vegls e survivents 12 e tenor l'ordinaziun da la regenza davart la procedura en dispitas d'assicuranzas socialas 13 .
-3 Cunter las decisiuns da la dretgira administrativa po vegnir recurrì tar il tribunal federal d'assicuranzas. Per quai valan
-
-las disposiziuns da la lescha federala 14 .
 Art.
 
-7a 15
+7a 14
 
 Art.
 
@@ -138,8 +135,8 @@ Art.
 Entrada en vigur
 
 Suenter l'approvaziun tras l'autoritad federala cumpetenta entra questa ordinaziun executiva retroactivamain en vigur per
-il 1. da schaner 1971 16 . Il medem mument vegn abolida l'ordinaziun executiva dals 3 da december 1965 17 , ch'è
-vegnida revedida ils 25 da november 1968 18 .
+il 1. da schaner 1971 15 . Il medem mument vegn abolida l'ordinaziun executiva dals 3 da december 1965 16 , ch'è
+vegnida revedida ils 25 da november 1968 17 .
 annotaziun finala
 1
 
@@ -188,28 +185,26 @@ CS 281.1
 
 12
 
-CS 831.10
+abolì tenor l'ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl grond en connex cun il relasch da la
+lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5019; entrà en vigur il 1. da schaner 2007
 
 13
 
-ussa OCG davart la procedura en dispitas d'assicuranzas socialas, DG 542.300
+abolì tenor l'ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl grond en connex cun il relasch da la
+lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5019; entrà en vigur il 1. da schaner 2007
 
 14
 
-CS 831.30
+abolì tenor CCG dals 24 da november 1998; vesair A tar l'art. 1
 
 15
 
-abolì tenor CCG dals 24 da november 1998; vesair A tar l'art. 1
+approvada dal departament federal da l'intern ils 31 da mars 1971
 
 16
 
-approvada dal departament federal da l'intern ils 31 da mars 1971
-
-17
-
 CUL 1966, 149 e 1967, 363 (art. 7)
 
-18
+17
 
 CUL 1969, 85 (art. 1, 2 e 3)
