@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "5.4.2.2"
 title: "Regolamento per la ripartizione dei proventi dello Sport-toto"
 lang: "it"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/111048/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/111057/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20694"
 format: "pdf"
 ---
@@ -56,37 +56,42 @@ b) istruzione dei quadri, arbitri e giudici;
 c) costruzione di nuovi impianti sportivi e ristrutturazione e miglioramento di impianti sportivi esistenti;
 d) acquisto di attrezzi e materiale sportivo;
 e) organizzazione di manifestazioni sportive a carattere nazionale e internazionale.
-22)
+2
 Le discipline sportive sussidiabili in base al presente Regolamento sono suddivise in tre gruppi.
+
 I gruppo
-II gruppo
-III gruppo
 atletica leggera
-alpinismo/sci escursionismo
-sport equestri
 calcio
-canottaggio
-gioco delle bocce
 disco su ghiaccio
-ciclismo
-hockey su prato
 ginnastica
-judò
-hockey su rotelle
 nuoto
-pallavolo
-scherma
 pallacanestro
-pattinaggio
-sport handicappati
 sci
+
+II gruppo
+alpinismo/sci escursionismo
+canottaggio
+ciclismo
+judò
+pallavolo
+pattinaggio
 scoutismo
-tennis da tavolo
 tennis
-vela
 tiro sportivo
-attività scacchistiche
 unihockey
+
+III gruppo
+sport equestri
+gioco delle bocce
+hockey su prato
+hockey su rotelle
+scherma
+sport handicappati
+tennis da tavolo
+vela
+attività scacchistiche
+curling
+inline hockey2)
 
 3Il Consiglio di Stato può, su richiesta delle rispettive federazioni cantonali, inserire nei gruppi sopra citati
 
@@ -248,8 +253,8 @@ Note:
 Cpv. modiﬁcato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 381; precedente
 modifica: BU 2002, 195.
 2)
-Cpv. modiﬁcato dal R 23.2.2005; in vigore dal 1.1.2005 - BU 2005, 75; precedente modiﬁca: BU
-2001, 127.
+Cpv. modiﬁcato dal R 6.11.2007; in vigore dal 1.1.2007 - BU 2007, 669; precedenti modiﬁche:
+BU 2001, 127; BU 2005, 75..
 3)
 
 Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 381.
