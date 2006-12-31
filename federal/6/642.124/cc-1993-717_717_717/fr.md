@@ -4,8 +4,8 @@ sr: "642.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/717_717_717"
 title: "Ordonnance du DFF du 10 décembre 1992 sur l'échéance et les intérêts en matière d'impôt fédéral direct"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ d’impôt fédéral direct
 
 642.124
 
-du 10 décembre 1992 (Etat le 22 novembre 2005)
+du 10 décembre 1992 (Etat le 28 novembre 2006)
 
 Le Département fédéral des finances,
 vu les art. 161 à 164 et 168 de la loi fédérale du 14 décembre 1990 sur l’impôt
@@ -152,19 +152,21 @@ Intérêt rémunératoire
 sur paiements préalables
 (en %)
 
-2006
-20056
-20047
-20038
-20029
-200110
-200011
-199912
-199813
-199714
-199615
-199516
+2007
+20066
+20057
+20048
+20039
+200210
+200111
+200012
+199913
+199814
+199715
+199616
+199517
 
+3,5
 3,5
 3,5
 3.5
@@ -178,6 +180,7 @@ sur paiements préalables
 5,0
 5,0
 
+1,0
 1.0
 1,0
 1,0
@@ -205,23 +208,25 @@ sur paiements préalables
 14
 15
 16
+17
 
 Introduit par le ch. I de l’O du DFF du 29 nov. 1994 (RO 1994 2786). Nouvelle teneur
-selon le ch. I de l’O du DFF du 21 oct. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5027).
+selon le ch. I de l’O du DFF du 9 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4661).
 Pour mémoire le tableau contient également les taux d’intérêts fixés antérieurement
 et auxquels on a encore souvent recours.
-Modification du 2 nov. 2004 (RO 2004 4621)
-Modification du 19 nov. 2003 (RO 2003 4287
-Modification du 19 nov. 2002 (RO 2002 4055)
-Modification du 28 nov. 2001 (RO 2001 3088)
-Modification du 27 nov. 2000 (RO 2000 2862)
-Modification du 26 nov. 1999 (RO 1999 3136)
-Modification du 3 nov. 1998 (RO 1998 2724)
-Modification du 8 déc. 1997 (RO 1997 3015)
-Modification du 4 déc. 1996 (RO 1996 3430)
-Modification du 7 déc. 1995 (RO 1995 5460)
-Modification du 29 nov. 1994 (RO 1994 2786)
+Mod. du 21 oct. 2005 (RO 2005 5027)
+Mod. du 2 nov. 2004 (RO 2004 4621)
+Mod. du 19 nov. 2003 (RO 2003 4287
+Mod. du 19 nov. 2002 (RO 2002 4055)
+Mod. du 28 nov. 2001 (RO 2001 3088)
+Mod. du 27 nov. 2000 (RO 2000 2862)
+Mod. du 26 nov. 1999 (RO 1999 3136)
+Mod. du 3 nov. 1998 (RO 1998 2724)
+Mod. du 8 déc. 1997 (RO 1997 3015)
+Mod. du 4 déc. 1996 (RO 1996 3430)
+Mod. du 7 déc. 1995 (RO 1995 5460)
+Mod. du 29 nov. 1994 (RO 1994 2786)
 
 3
 
