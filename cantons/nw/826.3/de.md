@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "826.3"
 title: "Gesetz über das Halten von Hunden"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/63743/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/63745/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12171"
 format: "pdf"
 ---
@@ -260,10 +260,9 @@ angefochten werden.
 
 Art. 19
 
-Strafbestimmung
+Strafbestimmung 10
 
-1 Mit Haft oder Busse wird bestraft, wer vorsätzlich:
-
+Mit Busse wird bestraft, wer:
 1.
 
 seiner Meldepflicht gemäss Art. 12 nicht nachkommt;
@@ -299,7 +298,6 @@ eine auf Aggressivität zielende Zucht von Hunden betreibt;
 9.
 
 ohne Bewilligung eine gewerbsmässige Zucht von Hunden betreibt.
-2 Die fahrlässige Begehung wird mit Busse bestraft.
 
 V.
 
@@ -373,3 +371,7 @@ NG 826.1
 9
 
 NG 826.11
+
+10
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
