@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "616.1"
 title: "Subventionsgesetz"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/20090/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/20091/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4623"
 format: "pdf"
 ---
@@ -42,7 +42,6 @@ par l’Etat à un bénéficiaire extérieur à l’administration cantonale, sa
 qu’il y ait une contre-prestation fournie directement à l’Etat. Elle est
 octroyée sous la forme d’aide financière, d’indemnité ou de contribution
 individuelle.
-
 1
 
 Subventions – L
@@ -99,8 +98,7 @@ l’adoption des dispositions légales régissant les subventions, aux principes
 définis dans le présent chapitre.
 Art. 9
 Légalité
-1 Les subventions doivent être instituées par une loi ou par un décret de
-portée générale.
+1 Les subventions doivent être instituées par une loi.
 2 Toutefois, une aide financière unique d’un montant inférieur à
 100 000 francs ou une aide financière périodique d’un montant annuel
 inférieur à 20 000 francs peuvent être instituées par voie réglementaire.
@@ -109,16 +107,21 @@ adoptées que si ces dernières répondent aux principes d’opportunité et de
 subsidiarité.
 Art. 10
 Opportunité
-1 Une subvention est opportune lorsque les conditions suivantes sont
+Une subvention est opportune lorsque les conditions suivantes sont
 remplies :
 a) la tâche pour laquelle elle est prévue correspond à un intérêt public
 suffisant ;
 b) elle s’insère dans le cadre de la politique financière de l’Etat.
 2 Une indemnité est opportune lorsque, en outre, les bénéficiaires n’ont pas
 un intérêt propre prépondérant à l’accomplissement de la tâche.
+1
+
 Art. 11
+
 Subsidiarité
+
 1 Une subvention répond au principe de subsidiarité lorsque les conditions
+
 suivantes sont remplies :
 a) d’autres formes d’action de l’Etat plus appropriées ne peuvent être
 envisagées ;
@@ -157,7 +160,7 @@ fixés aux articles 16 et 17 ;
 h) quand cela est possible, le montant minimal de la subvention ou des
 dépenses subventionnables ;
 i) l’autorité compétente pour l’octroi et pour le suivi des subventions.
-2 Sous réserve de l’article 9 al. 2, les points visés par les lettres a à e cidessus sont fixés dans des lois ou des décrets de portée générale.
+2 Sous réserve de l’article 9 al. 2, les points visés par les lettres a à e cidessus sont fixés dans des lois.
 Art. 14
 Subventions soumises à révision de loi
 Les subventions dont le pourcentage ou le montant sont inscrits dans une
@@ -185,11 +188,13 @@ leur caractère incitatif et de l’intérêt de l’Etat à assurer ou promouvo
 l’accomplissement de la tâche.
 Art. 17
 Mode de calcul des subventions
-1 Les subventions doivent être limitées notamment par la fixation de
+Les subventions doivent être limitées notamment par la fixation de
 forfaits, de montants globaux, de plafonds ou exceptionnellement de taux
 plafonds.
 2 Lorsque la subvention est fixée en pourcentage, le montant maximal des
 dépenses subventionnables doit en principe être défini à l’avance.
+1
+
 Art. 18
 Subventions axées sur les prestations fournies
 1 L’octroi de subventions forfaitaires ou globales axées sur les prestations
@@ -213,17 +218,16 @@ Adaptation aux possibilités financières de l’Etat
 1 Le volume global des subventions de fonctionnement doit être adapté aux
 possibilités financières de l’Etat.
 2 Lorsque le total des subventions nettes de fonctionnement prévues au
-budget atteint le quart du total du produit de la fiscalité cantonale, le
-Conseil d’Etat propose au Grand Conseil des modifications législatives en
-
+budget atteint 22 % du total du produit de la fiscalité cantonale, le Conseil
+d’Etat propose au Grand Conseil des modifications législatives en matière
 5
 
 Subventions – L
 
 616.1
 
-matière de subventionnement. Le Conseil d’Etat fixe les modalités
-d’application de cette disposition.
+de subventionnement. Le Conseil d’Etat fixe les modalités d’application de
+cette disposition.
 CHAPITRE III
 Dispositions directement applicables aux subventions
 1. Principes généraux
@@ -400,8 +404,11 @@ propose au Grand Conseil l’adaptation ou la suppression des subventions
 qui ne répondent pas aux exigences énoncées à l’alinéa 1.
 4. Suivi des subventions
 Art. 36
+
 Vérification de l’affectation et des conditions d’octroi
+
 1 L’autorité compétente veille à ce que les subventions accordées soient
+
 utilisées conformément à l’affectation prévue et dans le respect des
 conditions et des charges auxquelles leur octroi est subordonné.
 2 S’agissant de subventions périodiques, elle vérifie auprès des
@@ -483,6 +490,7 @@ Subventions – L
 3 La poursuite et le jugement des infractions ont lieu conformément au
 
 code de procédure pénale.
+
 CHAPITRE IV
 Dispositions finales
 Art. 42
