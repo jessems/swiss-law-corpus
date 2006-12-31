@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.73.1"
 title: "Gesetz über die Pensionskasse des Staatspersonals"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/24018/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/24020/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5411"
 format: "pdf"
 ---
@@ -65,11 +65,8 @@ pour les institutions externes.
 les établissements d’Etat et les institutions externes.
 4 La responsabilité de l’affiliation des salariés appartient à l’employeur.
 Art. 4
-
 Salariés non assurés
-
 1 Ne sont pas assurés :
-
 a) les salariés dont l’employeur n’est pas soumis à l’obligation de payer
 des cotisations à l’AVS ;
 b) les salariés engagés pour une durée limitée ne dépassant pas trois
@@ -458,6 +455,7 @@ Caisse de prévoyance du personnel de l'Etat – L
 
 Un émolument peut être exigé lors de la demande d’un versement
 anticipé ou d’une mise en gage.
+
 Art. 34
 Compensation
 Le droit aux prestations ne peut être compensé avec des créances cédées
@@ -497,6 +495,12 @@ Caisse de prévoyance du personnel de l'Etat – L
 
 122.73.1
 
+CHAPITRE VIIa
+Partenaires enregistrés
+Art. 38a
+Les partenaires enregistrés conformément aux dispositions de la loi
+fédérale sur le partenariat enregistré entre personnes du même sexe ont le
+même statut que les époux.
 DEUXIÈME PARTIE
 Régime de pensions
 CHAPITRE VIII
@@ -525,6 +529,13 @@ est mis au bénéfice, à sa demande, de la contre-valeur des prestations qu’i
 avait acquises dans ce régime lors de sa précédente affiliation, à condition
 que la prestation de sortie qui lui avait été attribuée, y compris les intérêts
 calculés au taux actuariel d’intérêt, soit restituée à la Caisse.
+
+12
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
 Art. 42
 Rachat obligatoire
 1 L’assuré nouvellement admis dans le régime de pensions doit procéder à
@@ -533,13 +544,6 @@ inférieure à 20 % du salaire assuré.
 2 Le rachat doit couvrir la différence entre la pension de retraite
 représentant 20 % du salaire assuré et la pension sans rachat. Les
 conditions de rachat sont fixées aux articles 55, 56 et 57 al. 4.
-
-12
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 Art. 43
 
 Questionnaire et examen médical d’admission
@@ -561,7 +565,7 @@ Fribourg. Le médecin-conseil peut accorder des dérogations.
 rempli.
 Art. 44
 b) Appréciation de l’état de santé
-Sur la base du questionnaire médical ou de l’examen médical
+1 Sur la base du questionnaire médical ou de l’examen médical
 d’admission, le médecin-conseil apprécie l’état de santé de l’assuré ainsi
 que sa capacité d’exercer l’activité prévue. Il communique son
 appréciation à celui-ci, à l’employeur et à la Caisse.
@@ -569,12 +573,19 @@ appréciation à celui-ci, à l’employeur et à la Caisse.
 lettre recommandée, de l’existence de ce risque et, au besoin, des causes de
 ce dernier. En outre, la Caisse fait part à l’assuré, par lettre recommandée,
 des conséquences du risque accru sur les prestations garanties.
-1
-
 Art. 45
+
 c) Réduction des prestations
+
 1 Si, dans les cinq ans à compter de la date d’admission dans le régime de
+
 pensions, l’assuré devient invalide ou décède à la suite d’un risque accru
+13
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
 constaté par le médecin-conseil, les prestations sont réduites
 proportionnellement à la corrélation entre les causes de l’invalidité ou du
 décès et le risque accru. Les prestations minimales LPP sont cependant
@@ -582,13 +593,6 @@ garanties.
 2 Les prestations-invalidité et décès correspondent aux prestations
 minimales LPP dans les cas suivants :
 a) l’assuré ne s’est pas soumis à l’examen médical d’admission ;
-
-13
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 b) l’assuré a fait des déclarations fausses ou incomplètes dans le certificat
 d’admission.
 3 Les prestations rachetées au moyen de la prestation d’entrée ne peuvent
@@ -619,7 +623,15 @@ compensation d’activités occasionnelles au service de l’Etat, de ses
 100 % de l’activité principale n’est pas comprise dans le salaire
 déterminant. Le Conseil d’Etat fixe dans un arrêté les éléments du salaire
 déterminant AVS qui ne font pas partie du salaire coordonné.
+
+14
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
 3 Le salaire déterminant AVS est pris en compte jusqu’à concurrence du
+
 traitement maximal de l’échelle générale des traitements de l’Etat,
 augmenté du treizième salaire mensuel.
 Art. 48
@@ -628,12 +640,6 @@ b) Montant de coordination
 de vieillesse de l’AVS.
 2 En cas d’activité partielle au service de l’employeur, le montant de
 coordination est multiplié par le taux d’activité égal au rapport entre la
-14
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 durée effective de travail accomplie et la durée hebdomadaire normale de
 travail fixée conformément à la législation sur le statut du personnel de
 l’Etat.
@@ -664,6 +670,12 @@ fin du droit au salaire.
 l’exonération du versement des cotisations dure au maximum pendant une
 année à compter de la fin du droit au salaire. S’il a présenté une demande
 de prestation à l’AI fédérale et que cette dernière prescrive des mesures de
+15
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
 réadaptation, l’exonération du versement des cotisations dure jusqu’à la fin
 de ces mesures, mais au maximum pendant une année à compter de la fin
 du droit au salaire.
@@ -672,15 +684,7 @@ exonérés du versement des cotisations aussi longtemps que dure
 l’invalidité et à proportion de cette dernière, mais au plus tard jusqu’à la
 fin du mois qui précède le versement de la rente de vieillesse de l’AVS
 fédérale ou au cours duquel l’assuré est décédé.
-
-15
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 5 Si l’assuré partiellement invalide ne poursuit pas son activité résiduelle
-
 auprès de l’employeur, il perd sa qualité de membre auprès de la Caisse
 pour ce qui est de cette activité.
 6 La période pendant laquelle l’assuré et l’employeur sont exonérés du
@@ -709,6 +713,13 @@ période.
 3 Si le congé est inférieur à un mois, aucune cotisation n’est perçue;
 l’affiliation se poursuit sur la base de cotisation du mois considéré,
 calculée proportionnellement à la durée réduite d’activité.
+
+16
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
 Art. 53
 b) Versement des cotisations
 1 L’assuré en congé non payé est débiteur de la totalité des cotisations. Si
@@ -721,15 +732,7 @@ prestations-retraite, invalidité et décès et celle qui concerne les seules
 prestations-invalidité et décès. Le choix doit être fait avant le départ en
 congé, sinon la prévoyance est limitée aux prestations-invalidité et décès
 uniquement, aux conditions de l’alinéa 5.
-16
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
-4
-
-Si l’assuré choisit de demeurer couvert pour les prestations-retraite,
+4 Si l’assuré choisit de demeurer couvert pour les prestations-retraite,
 invalidité et décès, la cotisation à sa charge exclusivement équivaut au taux
 global selon l’article 49, appliqué au salaire coordonné défini à l’alinéa 6.
 La cotisation totale encaissée s’ajoute aux cotisations personnelles de
@@ -754,9 +757,17 @@ par une augmentation de la somme des salaires assurés.
 supérieur à 60 % à l’âge de 60 ans révolus.
 3 Le rachat peut être effectué jusqu’au jour où l’assuré est mis au bénéfice
 de la pension de retraite, mais au plus tard jusqu’à l’âge de 65 ans révolus.
+
 Art. 55
 b) Constitution
 1 Le rachat est constitué par l’un ou l’autre des apports suivants :
+
+17
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
 a) la prestation d’entrée provenant de la précédente institution de
 prévoyance auprès de laquelle l’assuré était affilié;
 b) la valeur de rachat d’une police de libre passage ;
@@ -768,15 +779,7 @@ e) le capital de prévoyance provenant d’une forme reconnue de
 prévoyance ;
 f) un ou plusieurs versements effectués par l’assuré ou par un tiers en
 faveur de ce dernier.
-
-17
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 2 Les apports visés aux lettres a, b, c et d doivent être obligatoirement
-
 transférés dans le régime de pensions de la Caisse.
 3 La prestation d’entrée selon l’alinéa 1 let. a est exigible lors de
 l’admission de l’assuré; elle est frappée, à partir de ce moment-là,
@@ -803,20 +806,6 @@ l’état de santé. Au demeurant, l’article 43 al. 3 et 4 est applicable par
 analogie. Les frais de l’examen médical sont à la charge de l’assuré.
 4 Le versement peut être effectué au moment du rachat, en partie ou en
 totalité, ou sous la forme d’un amortissement actuariel par retenue
-supplémentaire sur le salaire aux conditions fixées dans un arrêté du
-Conseil d’Etat. L’amortissement d’un rachat en cours ne peut pas être
-interrompu ; sa durée peut cependant être prolongée ou réduite.
-Art. 58
-e) Rachat transitoire
-Pour autant qu’elles soient en bon état de santé selon les conditions
-fixées à l’article 57 al. 3, les personnes affiliées au régime de pensions au
-moment de l’entrée en vigueur de la présente loi ont la faculté de procéder
-à un rachat transitoire à des conditions spéciales, fixées dans un arrêté du
-Conseil d’Etat.
-2 La décision de rachat doit être communiquée à la Caisse dans les deux
-ans à compter de l’entrée en vigueur de la présente loi. Le rachat ne peut
-augmenter le taux de pension de retraite au-delà de 60 % à l’âge de 60 ans,
-1
 
 18
 
@@ -824,12 +813,28 @@ Caisse de prévoyance du personnel de l'Etat – L
 
 122.73.1
 
+supplémentaire sur le salaire aux conditions fixées dans un arrêté du
+Conseil d’Etat. L’amortissement d’un rachat en cours ne peut pas être
+interrompu ; sa durée peut cependant être prolongée ou réduite.
+Art. 58
+e) Rachat transitoire
+1 Pour autant qu’elles soient en bon état de santé selon les conditions
+fixées à l’article 57 al. 3, les personnes affiliées au régime de pensions au
+moment de l’entrée en vigueur de la présente loi ont la faculté de procéder
+à un rachat transitoire à des conditions spéciales, fixées dans un arrêté du
+Conseil d’Etat.
+2 La décision de rachat doit être communiquée à la Caisse dans les deux
+ans à compter de l’entrée en vigueur de la présente loi. Le rachat ne peut
+augmenter le taux de pension de retraite au-delà de 60 % à l’âge de 60 ans,
 ce taux étant compté à raison de 1,6 % par année et de 0,133 % par mois
 supplémentaire, les suppléments transitoires pour les assurés admis avant
 le 1er juillet 1975 étant réservés.
 Art. 59
+
 f) Capital complémentaire
+
 1 Si le rachat provenant de l’un des apports mentionnés à l’article 55 al. 1
+
 let. a à e dépasse le montant nécessaire au financement de la pension
 maximale de retraite prévue à l’article 54 al. 2, l’assuré doit affecter le
 solde à la constitution d’un capital complémentaire régi par les alinéas 2 et
@@ -849,7 +854,15 @@ dans les douze mois qui suivent la fin du congé.
 2 Le coût du rachat équivaut au produit des salaires coordonnés rachetés
 par le taux global de cotisation selon l’article 49, diminué de 3,4 %.
 3 Aucun examen médical n’est requis pour le rachat de la période de congé.
+
+19
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
 4 L’article 57 al. 4 est applicable au versement du rachat.
+
 CHAPITRE XI
 Retraite
 1. Pension de retraite
@@ -859,12 +872,6 @@ Bénéficiaire
 pour autant qu’il ait été mis fin partiellement ou totalement aux rapports de
 service.
 2 L’âge de la retraite est fixé dans la loi sur le statut du personnel de l’Etat.
-19
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 Art. 61
 Début et fin du droit
 La pension est versée dès le mois qui suit la retraite jusqu’à la fin du mois
@@ -892,7 +899,14 @@ même proportion.
 2 Une pension partielle de retraite peut être successivement attribuée à trois
 reprises au maximum. Aussi longtemps que l’assuré n’a pas pris la retraite
 entière, son affiliation au régime de pensions subsiste exceptionnellement.
+20
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
 3 La pension partielle de retraite est fixée conformément à l’article 62, mais
+
 elle est calculée proportionnellement au degré partiel de retraite, sur la
 base de la somme revalorisée des salaires assurés constituée au moment de
 la retraite partielle. La somme revalorisée restante des salaires assurés qui
@@ -907,12 +921,6 @@ Dès l’entrée en vigueur de la présente loi, la somme des salaires assurés
 comprend :
 a) les salaires sur lesquels les cotisations ont été prélevées ;
 b) les salaires résultant de rachats ;
-20
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 c) les salaires sur lesquels l’assuré en congé a versé des cotisations ;
 d) les salaires pour lesquels les cotisations ont été exonérées en raison
 d’une incapacité de travail par suite de maladie, de maternité ou
@@ -938,6 +946,12 @@ l’adaptation des traitements de l’Etat au renchérissement. La revalorisatio
 est bonifiée à tous les assurés, qu’ils soient actifs, invalides ou en congé.
 2 Le taux de revalorisation est calculé en fonction du rapport entre la
 cotisation moyenne par assuré au moment de la revalorisation et celle qui
+21
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
 est afférente à la revalorisation précédente, compte tenu de l’évolution du
 taux moyen d’activité et, le cas échéant, de l’admission de groupes
 importants d’assurés. En principe, le taux de revalorisation ne peut être
@@ -953,12 +967,6 @@ d’affiliation, années rachetées comprises.
 5 Au moment de l’entrée en vigueur de la présente loi, le treizième salaire
 mensuel n’est pas pris en considération dans le calcul du taux de
 revalorisation.
-21
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 2. Pension d’enfant de retraité
 Art. 67
 Bénéficiaire
@@ -980,6 +988,13 @@ Montant
 La pension annuelle d’enfant de retraité est fixée uniformément, par
 enfant, à 12 % de la rente simple maximale AVS, mais au moins à la rente
 minimale selon la LPP.
+
+22
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
 3. Avance AVS
 Art. 70
 
@@ -996,13 +1011,6 @@ trois mois qui suivent la retraite. Si cette dernière est prise entre 60 et 62
 ans, la demande sera faite au plus tard jusqu’à l’âge de 62 ans et 3 mois. La
 demande est écartée d’office si elle est présentée après l’âge de 64 ans et 6
 mois.
-
-22
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 Art. 71
 b) Début et fin du droit
 1 Le droit à l’avance AVS prend effet le mois qui suit la demande, mais au
@@ -1027,6 +1035,12 @@ la rente AVS fédérale.
 2 La récupération est calculée sur le montant initial de l’avance AVS. Elle
 ne comprend pas l’indexation future et n’est pas remboursable en cas de
 décès du retraité.
+23
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
 Art. 74
 b) auprès des ayants droit
 1 L’autre moitié de l’avance AVS est récupérée auprès des ayants droit,
@@ -1040,13 +1054,6 @@ dans un arrêté du Conseil d’Etat.
 4 La récupération de l’avance en cours au moment de l’entrée en vigueur
 de la présente loi est effectuée aux conditions fixées lors de l’attribution de
 l’avance.
-
-23
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 CHAPITRE XII
 Invalidité
 1. Pension d’invalidité
@@ -1070,6 +1077,13 @@ employeur peut être appelé à fournir d’autres informations.
 2 Lorsqu’il s’agit d’une pension provisoire conformément à l’article 81 ou
 s’il y a de part ou d’autre contestation de la décision de l’AI, la Caisse
 transmet la demande au médecin-conseil qui établira un rapport indiquant :
+
+24
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
 a) la nature de l’affection, notamment si cette dernière résulte d’un
 accident ;
 b) l’existence de l’invalidité et son degré au sens des dispositions sur
@@ -1082,13 +1096,6 @@ nécessaires à l’établissement de son rapport, notamment aux médecins
 traitants, aux institutions ayant soigné ou traité l’assuré ou à ce dernier luimême en le convoquant au besoin. Il peut procéder ou faire procéder, aux
 frais de la Caisse, à des examens complémentaires, dans la mesure où il les
 juge nécessaires. Dans le cas où les informations font défaut, sont
-
-24
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 incomplètes ou erronées, le comité peut fixer la pension d’invalidité au
 montant qui correspond à la rente minimale LPP.
 4 Le médecin-conseil remet son rapport à la Caisse, accompagné de la
@@ -1114,7 +1121,16 @@ le mois au cours duquel l’invalide touche une rente de l’AVS ou dès la
 disparition de l’invalidité, sous réserve de la poursuite du versement de la
 pension en cas d’intégration de l’invalide dans le personnel de l’employeur
 ou de l’Etat, mais durant deux ans au maximum.
-3 Au moment où l’invalide touche une rente de l’AVS, la pension
+
+25
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
+3
+
+Au moment où l’invalide touche une rente de l’AVS, la pension
 d’invalidité est remplacée par une pension de retraite.
 4 ...
 Art. 79
@@ -1128,13 +1144,6 @@ pour les professeurs de l’Université.
 2 Pour la fixation de la pension de retraite, la somme des salaires
 coordonnés depuis l’ouverture du droit à la pension complémentaire
 d’invalidité jusqu’à l’âge déterminant selon l’alinéa 1 est calculé sur le
-
-25
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 dernier salaire coordonné, rapporté à 100 % et multiplié par le taux moyen
 d’activité enregistré au cours de l’année précédente. Toutefois, la somme
 des prestations d’invalidité de la Caisse ne doit pas excéder 60 % dudit
@@ -1159,6 +1168,12 @@ Pension provisoire
 1 Aussi longtemps que l’AI fédérale n’a pas pris de décision de rente,
 l’administration de la Caisse peut attribuer une pension provisoire
 équivalant à la pension présumée d’invalidité, à condition que la demande
+26
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
 de pension ait été présentée conformément à l’article 76 et que le médecinconseil reconnaisse dans son rapport l’existence d’une invalidité.
 2 La pension provisoire est versée au plus tôt dès la fin du droit au salaire
 entier ou à des assurances d’indemnités journalières en cas de maladie ou
@@ -1172,12 +1187,6 @@ Avance de rente AI
 1 Si l’assuré le demande, l’administration de la Caisse peut accorder, en sus
 de la pension provisoire d’invalidité, une avance de rente AI. L’assuré doit
 signer une cession de sa créance envers l’assurance concernée pour le
-26
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 montant avancé qui sera ensuite récupéré auprès de l’AI lors du prononcé
 de sa décision.
 2 Le montant de l’avance équivaut à la rente simple maximale AI. Ce
@@ -1198,7 +1207,15 @@ b) il a atteint l’âge de 40 ans et le mariage a duré au moins trois ans.
 2 Le conjoint qui ne remplit pas l’une ou l’autre des conditions ci-dessus
 touche une allocation unique égale au capital-décès selon l’article 86, mais
 au moins au triple de la pension annuelle de conjoint survivant.
+
+27
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
 3 Le conjoint divorcé est assimilé au conjoint survivant à la condition que
+
 le mariage ait duré au moins dix ans et qu’il ait bénéficié, en vertu du
 jugement de divorce, d’une rente ou d’une indemnité en capital en lieu et
 place d’une rente. Toutefois, le montant dû par la Caisse, ajouté à ceux qui
@@ -1214,12 +1231,6 @@ survivant est décédé ou s’est remarié.
 2 En cas de remariage, le conjoint survivant a droit, pour solde de tout
 compte, à une allocation unique égale au triple de la pension annuelle dont
 il bénéficiait au moment de son remariage.
-27
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 Art. 85
 Montant
 La pension de conjoint survivant s’élève, en cas de décès d’un assuré actif,
@@ -1242,7 +1253,16 @@ versées.
 2 Les bénéficiaires du capital-décès sont :
 – le conjoint survivant s’il n’a pas droit à la pension de conjoint
 survivant ;
-– à défaut, les personnes à l’entretien desquelles l’assuré subvenait dans
+
+28
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
+–
+
+à défaut, les personnes à l’entretien desquelles l’assuré subvenait dans
 une mesure substantielle de son vivant.
 3 A défaut de bénéficiaires au sens de l’alinéa 2, la Caisse verse une
 indemnité pour frais funéraires égale à la moitié de la rente annuelle simple
@@ -1254,13 +1274,6 @@ Au décès d’un assuré actif ou d’un bénéficiaire d’une pension d’inv
 ou de retraite, chacun de ses enfants a droit à une pension d’orphelin. Il en
 est de même des enfants recueillis lorsque le défunt était tenu de pourvoir à
 leur entretien.
-
-28
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 Art. 88
 Début et fin du droit
 1 La pension d’orphelin est versée à partir du mois depuis lequel le salaire,
@@ -1272,11 +1285,8 @@ l’orphelin fait un apprentissage ou des études ou tant que l’orphelin,
 invalide à raison des deux tiers au moins, n’est pas encore capable
 d’exercer une activité lucrative.
 Art. 89
-
 Montant
-
 1 La pension annuelle d’orphelin est fixée uniformément, par orphelin, à
-
 40 % de la rente simple maximale AVS.
 2 La pension est doublée pour les orphelins de père et de mère ainsi que
 pour les enfants dont le père ou la mère, assuré ou bénéficiaire, assumait
@@ -1288,6 +1298,13 @@ prévoyance obligatoire, il n’a droit qu’au complément entre la pension
 assurée par la Caisse et ladite rente.
 3 Les pensions d’orphelins en cours au moment de l’entrée en vigueur de la
 loi sont indexées conformément à l’article 26 al. 1.
+
+29
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
 CHAPITRE XIV
 Démission
 Art. 90
@@ -1303,12 +1320,6 @@ taux fixé à l’article 31.
 service. Cependant, il demeure couvert pour les risques-invalidité et décès
 tant qu’il n’est pas affilié à une nouvelle institution de prévoyance, mais au
 maximum durant un mois après la cessation de ses rapports de service. Au
-29
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 cas où l’un des risques ci-dessus se réaliserait durant cette période, les
 prestations dues par la Caisse sont réduites de la prestation de sortie déjà
 versée, à moins que cette dernière ne soit remboursée à la Caisse.
@@ -1334,7 +1345,15 @@ a) Montant
 1 La prestation de sortie est égale à la valeur actuelle des prestations
 acquises au moment de la sortie. Elle est calculée selon le système de la
 primauté des prestations.
-2 Les prestations acquises sont représentées par la pension annuelle de
+30
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
+2 Les
+
+prestations acquises sont représentées par la pension annuelle de
 retraite dont le montant équivaut à 1,6 % de la somme revalorisée des
 salaires coordonnés jusqu’à la date de sortie, compte tenu des rachats
 effectués.
@@ -1348,13 +1367,6 @@ suivants :
 a) les rachats effectués selon l’article 55 al. 1 et l’article 59a ainsi que le
 capital complémentaire selon l’article 59, y compris les intérêts
 calculés au taux de 4 % l’an ;
-
-30
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 b) les cotisations personnelles retenues à l’assuré pendant la période de
 cotisation, majorées de 4 % par année d’âge suivant la vingtième
 année, jusqu’à 100 % au maximum. L’âge est déterminé par la
@@ -1362,8 +1374,11 @@ différence entre l’année civile en cours et l’année de naissance.
 5 L’avoir de vieillesse LPP est dû s’il est supérieur à la prestation de sortie
 la plus élevée calculée selon les alinéas 3 et 4.
 Art. 92
+
 b) Versement 1. Transfert
+
 1 Si l’assuré entre dans une nouvelle institution de prévoyance, la Caisse
+
 transfère la prestation de sortie à cette nouvelle institution. Si la Caisse a
 l’obligation de verser des prestations-invalidité ou décès après qu’elle a
 transféré la prestation de sortie à la nouvelle institution de prévoyance,
@@ -1380,6 +1395,13 @@ montant dû en vertu de l’article 91 est transféré dans ce dernier régime.
 Art. 93
 2. Paiement en espèces
 1 L’assuré peut exiger le paiement en espèces de la prestation de sortie :
+
+31
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
 a) lorsqu’il quitte définitivement la Suisse ;
 b) lorsqu’il s’établit à son compte et qu’il n’est plus soumis à la
 prévoyance professionnelle obligatoire ;
@@ -1388,20 +1410,15 @@ annuel des cotisations de l’assuré.
 2 Si l’assuré est marié, le paiement en espèces ne peut intervenir qu’avec le
 consentement écrit de son conjoint.
 Art. 94
+
 3. Obligation d’informer
+
 1 En cas de libre passage, la Caisse doit établir à l’assuré un décompte de la
+
 prestation de sortie. Ce décompte doit comprendre les indications sur le
 calcul de la prestation de sortie et mentionner le montant minimal (art. 91
 al. 4) et l’avoir de vieillesse LPP (art. 91 al. 5).
-
-31
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 2 La Caisse établit un questionnaire indiquant à l’assuré toutes les formes
-
 de transfert ou de versement conformément aux articles 92 et 93. L’assuré
 notifie à la Caisse la forme retenue.
 TROISIÈME PARTIE
@@ -1424,6 +1441,12 @@ soit supérieur au salaire limite annuel prévu dans la LPP.
 fonction au service de l’employeur, mais au plus tôt dès le 1er janvier qui
 suit la date à laquelle il a eu 17 ans.
 3 L’affiliation a lieu sans examen médical.
+32
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
 Art. 97
 b) Passage du régime de pensions au régime LPP
 1 L’assuré qui était incorporé dans le régime de pensions est affilié au
@@ -1439,14 +1462,7 @@ Salaire coordonné
 a) Notion
 1 Le salaire coordonné est égal au salaire déterminant AVS, diminué du
 montant de coordination prévu dans la LPP.
-32
-
-122.73.1
-
-Caisse de prévoyance du personnel de l'Etat – L
-2
-
-La prise en compte du salaire déterminant AVS est effectuée selon
+2 La prise en compte du salaire déterminant AVS est effectuée selon
 l’article 47 al. 2.
 3 Si le salaire déterminant AVS est égal ou moins élevé que le salaire
 limite inférieur selon la LPP, le salaire coordonné est nul.
@@ -1456,6 +1472,7 @@ montant de coordination.
 5 Si le salaire déterminant AVS est plus élevé que le triple du salaire limite
 inférieur selon la LPP, le salaire coordonné est fixé au double du montant
 de coordination.
+
 Art. 99
 b) En cas de diminution du salaire
 Si le salaire déterminant AVS diminue temporairement par suite de
@@ -1465,6 +1482,13 @@ légale de l’employeur de verser le salaire. L’assuré peut toutefois
 demander la réduction du salaire coordonné.
 Art. 100 c) Période de calcul
 La période de calcul du salaire coordonné est l’année.
+
+33
+
+122.73.1
+
+Caisse de prévoyance du personnel de l'Etat – L
+
 CHAPITRE XVI
 Contributions
 Art. 101
@@ -1484,28 +1508,22 @@ d’âges
 
 Epargne
 
+%
+
 Risques
 et frais
 
+%
+
 Cotisations
 totales
+
+%
 
 A la charge de :
 l’assuré
 
 l’employeur
-
-33
-
-122.73.1
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-%
-
-%
-
-%
 
 %
 
@@ -1565,6 +1583,13 @@ Femmes
 10,2
 L’âge déterminant le taux applicable à la cotisation d’épargne résulte de la
 différence entre l’année civile en cours et l’année de naissance.
+
+34
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
 Art. 102 b) Durée de versement
 La cotisation est due dès le jour de l’affiliation au régime LPP jusqu’à la
 fin du mois qui précède le versement de la rente de vieillesse ou au cours
@@ -1582,13 +1607,6 @@ activité.
 l’assuré est augmenté de la cotisation d’épargne proportionnelle au degré
 d’invalidité. La cotisation d’épargne est calculée sur le salaire coordonné
 acquis au cours de l’année qui précède l’invalidité.
-
-34
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 Art. 104
 
 Prestation de libre passage
@@ -1610,7 +1628,15 @@ l’article 57 al. 4 est applicable par analogie pour la forme de
 versement.
 2 Les apports visés aux lettres a, b, c et d doivent être obligatoirement
 transférés dans le régime LPP de la Caisse.
+
+35
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
 3 La prestation d’entrée selon l’alinéa 1 est exigible lors de l’admission de
+
 l’assuré; elle est frappée, à partir de ce moment-là, d’intérêts moratoires
 calculés au taux fixé à l’article 31.
 Art. 105 b) Affectation
@@ -1620,13 +1646,6 @@ passage augmente l’avoir de vieillesse LPP de l’assuré.
 constitution d’un capital complémentaire régi par l’article 59 al. 2 et 3 ou à
 une autre forme reconnue de prévoyance ; il fera connaître sa décision dans
 les trente jours.
-
-35
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 CHAPITRE XVII
 Retraite
 1. Rente de vieillesse
@@ -1645,6 +1664,13 @@ l’avoir de vieillesse LPP provenant d’une prévoyance antérieure, le tout
 augmenté des intérêts calculés selon les modalités de la LPP. Le taux
 d’intérêt est fixé par le comité ; il s’élève au moins au taux prévu dans la
 LPP.
+
+36
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
 2. Rente de conjoint survivant
 Art. 109 Conditions et montant
 1 Si, à son décès, le bénéficiaire d’une rente de vieillesse laisse un conjoint
@@ -1655,13 +1681,6 @@ atteint l’âge de 45 ans et que le mariage ait duré au moins cinq ans.
 allocation unique égale à trois rentes annuelles.
 3 L’article 83 al. 3 est applicable par analogie aux droits du conjoint
 divorcé en cas de décès de son ancien conjoint.
-
-36
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 3. Rente d’enfant de retraité
 Art. 110 Bénéficiaire
 Le bénéficiaire d’une rente de vieillesse a droit à une rente complémentaire
@@ -1682,22 +1701,26 @@ Art. 112 Bénéficiaire
 survenue l’incapacité de travail dont la cause est à l’origine de l’invalidité.
 2 La demande de rente d’invalidité est présentée à la Caisse par l’assuré ou
 par son employeur. Elle est accompagnée de la décision de rente AI.
-Art. 113 Début et fin du droit
-1 Le début du droit à la rente d’invalidité est régi par l’article 78 al. 1 qui
-est applicable par analogie.
-2 Le droit à la rente d’invalidité s’éteint au décès du bénéficiaire, dès la
-disparition de l’invalidité ou dès le mois au cours duquel l’invalide touche
-une rente de vieillesse de l’AVS fédérale.
-Art. 114 Montant
-1 La rente entière d’invalidité est égale à la rente présumée de vieillesse
-calculée en application de l’article 108, le salaire coordonné déterminant
-pour la période comprise entre la date de l’invalidité et celle de la retraite
 37
 
 Caisse de prévoyance du personnel de l'Etat – L
 
 122.73.1
 
+Art. 113 Début et fin du droit
+1 Le début du droit à la rente d’invalidité est régi par l’article 78 al. 1 qui
+est applicable par analogie.
+2 Le droit à la rente d’invalidité s’éteint au décès du bénéficiaire, dès la
+disparition de l’invalidité ou dès le mois au cours duquel l’invalide touche
+une rente de vieillesse de l’AVS fédérale.
+Art. 114
+
+Montant
+
+1 La rente entière d’invalidité est égale à la rente présumée de vieillesse
+
+calculée en application de l’article 108, le salaire coordonné déterminant
+pour la période comprise entre la date de l’invalidité et celle de la retraite
 étant celui qui a été acquis au cours de l’année qui précède l’invalidité. La
 rente est cependant limitée à 40 % de ce salaire.
 2 L’assuré a droit à une rente entière d’invalidité s’il est invalide à raison
@@ -1716,6 +1739,13 @@ versement d’une rente d’orphelin par la Caisse durerait.
 3 Le montant de la rente d’enfant d’invalide est équivalent à celui de la
 rente d’orphelin. En cas d’invalidité partielle, la rente est réduite dans la
 même proportion que la rente d’invalidité.
+
+38
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
 CHAPITRE XIX
 Décès
 1. Rente de conjoint survivant
@@ -1729,12 +1759,6 @@ allocation unique égale au capital-décès prévu à l’article 119, mais au
 moins à trois rentes annuelles de conjoint survivant.
 3 L’article 83 al. 3 est applicable par analogie aux droits du conjoint
 divorcé en cas de décès de son ancien conjoint.
-38
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 Art. 118 Montant ; début et fin du droit
 1 La rente de conjoint survivant s’élève, en cas de décès d’un assuré actif, à
 60 % de la rente entière d’invalidité à laquelle aurait pu prétendre l’assuré
@@ -1753,18 +1777,6 @@ sous déduction des prestations déjà versées.
 – le conjoint survivant s’il n’a pas droit à une rente ;
 – à défaut, les personnes à l’entretien desquelles l’assuré subvenait dans
 une mesure substantielle de son vivant.
-3. Rente d’orphelin
-Art. 120 Bénéficiaire
-Au décès d’un assuré actif ou d’un bénéficiaire d’une rente d’invalidité ou
-de vieillesse, chacun de ses enfants a droit à une rente d’orphelin. Il en est
-de même des enfants recueillis lorsque le défunt était tenu de pourvoir à
-leur entretien.
-Art. 121 Montant ; début et fin du droit
-1 Le montant de la rente d’orphelin est égal à 20 % de la rente entière
-d’invalidité ou de la rente de vieillesse.
-2 L’article 88 est applicable par analogie à la fixation du début et de la fin
-du droit à la rente d’orphelin. Il en est de même de l’article 89 al. 2
-concernant la rente double d’orphelin.
 
 39
 
@@ -1772,6 +1784,23 @@ Caisse de prévoyance du personnel de l'Etat – L
 
 122.73.1
 
+3. Rente d’orphelin
+Art. 120 Bénéficiaire
+Au décès d’un assuré actif ou d’un bénéficiaire d’une rente d’invalidité ou
+de vieillesse, chacun de ses enfants a droit à une rente d’orphelin. Il en est
+de même des enfants recueillis lorsque le défunt était tenu de pourvoir à
+leur entretien.
+Art. 121
+
+Montant ; début et fin du droit
+
+1 Le montant de la rente d’orphelin est égal à 20 % de la rente entière
+
+d’invalidité ou de la rente de vieillesse.
+2 L’article 88 est applicable par analogie à la fixation du début et de la fin
+
+du droit à la rente d’orphelin. Il en est de même de l’article 89 al. 2
+concernant la rente double d’orphelin.
 CHAPITRE XX
 Démission
 Art. 122 Démissionnaire
@@ -1790,16 +1819,22 @@ La prestation de sortie équivaut à l’avoir vieillesse LPP acquis au moment
 de la sortie, auquel s’ajoute, le cas échéant, le capital complémentaire au
 sens de l’article 105 al. 2, mais au moins au montant minimal calculé par
 analogie avec l’article 91 al. 4.
-Art. 124
-
-b) Versement
-
+Art. 124 b) Versement
 1 L’article 92 al. 1 et 2 ainsi que les articles 93 et 94 sont applicables par
-
 analogie pour le versement de la prestation de sortie et l’obligation
 d’informer.
-2 En cas de passage du régime LPP au régime de pensions, l’avoir de
+
+40
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
+2 En
+
+cas de passage du régime LPP au régime de pensions, l’avoir de
 vieillesse LPP est transféré dans ce régime, aux fins de rachat.
+
 QUATRIÈME PARTIE
 Dispositions transitoires
 CHAPITRE XXI
@@ -1808,19 +1843,16 @@ Art. 125 Bénéficiaires
 Les pensions en faveur des bénéficiaires au moment de l’entrée en vigueur
 de la présente loi continuent d’être versées à leur montant antérieur. Les
 dispositions de la présente loi sont réservées.
-
-40
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 Art. 126 Personnel du Bureau des autoroutes
 Le personnel du Bureau des autoroutes qui est affilié à une autre institution
 de prévoyance a la faculté d’adhérer à la Caisse dans les six mois qui
 suivent l’entrée en vigueur de la présente loi.
-Art. 127 Assurés de moins de 22 ans et 6 mois
+Art. 127
+
+Assurés de moins de 22 ans et 6 mois
+
 1 Les assurés âgés de moins de 22 ans et 6 mois, affiliés au régime de
+
 pensions avant l’entrée en vigueur de la présente loi, sont maintenus dans
 le régime de pensions, à moins qu’ils ne présentent une demande écrite de
 transfert dans le régime LPP.
@@ -1837,6 +1869,12 @@ garanti pendant la période de remboursement.
 3 Le montant de la créance contre l’Etat représentant 25 % au maximum de
 l’ensemble des placements de la Caisse est rémunéré, jusqu’au 31
 décembre 2001, au taux actuariel prévu à l’article 15. A cette échéance, la
+41
+
+Caisse de prévoyance du personnel de l'Etat – L
+
+122.73.1
+
 Caisse de prévoyance du personnel de l’Etat et l’Etat conviennent des
 nouvelles modalités à fixer, conformément à l’article 19 al. 1.
 CINQUIÈME PARTIE
@@ -1848,12 +1886,6 @@ Art. 128 Abrogations
 du 22 mai 1975 sur la Caisse de prévoyance du personnel de l’Etat ainsi
 que toutes les lois la modifiant, soit les lois du 10 mai 1977, du 14 mai
 1980, du 13 février 1981, du 22 novembre 1984 et du 24 septembre 1987,
-41
-
-Caisse de prévoyance du personnel de l'Etat – L
-
-122.73.1
-
 ainsi que l’article 2 de la loi du 21 septembre 1983 modifiant la loi du 22
 mai 1975 sur le statut du personnel de l’Etat et l’article 55 de la loi du 26
 février 1987 sur les traitements du personnel de l’Etat.
