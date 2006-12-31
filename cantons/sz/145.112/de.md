@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.112"
 title: "Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsfachschulen"
 lang: "de"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/82153/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/82154/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16669"
 format: "pdf-layout"
 ---
@@ -149,6 +149,10 @@ Arbeitsfrei sind die vom Kanton festgesetzten öffentlichen Ruhetage.
 
 Der Ferienanspruch richtet sich nach den Schulferien.
 
+###### § 22a[^4] Mutterschaftsurlaub
+
+Mutterschaftsurlaub, der in die Schulferien fällt, kann nicht zusätzlich bezogen werden.
+
 # IV. Besoldung
 
 ###### § 23 Einreihung und Besoldung
@@ -169,17 +173,17 @@ Der Ferienanspruch richtet sich nach den Schulferien.
 
 Das Dienstaltersgeschenk kann ganz oder teilweise in einen besoldeten Urlaub umgewandelt werden. Ein entsprechendes Gesuch ist dem Rektor einzureichen.
 
-###### § 26[^4]
+###### § 26[^5]
 
 # V. Übergangs- und Schlussbestimmungen
 
 ###### § 27 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieses Reglementes wird das Personal- und Besoldungsreglement für die Lehrkräfte an Mittel- und Berufsschulen vom 7. Juli 1992[^5] aufgehoben.
+Mit Inkrafttreten dieses Reglementes wird das Personal- und Besoldungsreglement für die Lehrkräfte an Mittel- und Berufsschulen vom 7. Juli 1992[^6] aufgehoben.
 
 ###### § 28 Inkrafttreten, Veröffentlichung
 
-<sup>1</sup> Dieses Reglement tritt am 1. August 2000 in Kraft.[^6]
+<sup>1</sup> Dieses Reglement tritt am 1. August 2000 in Kraft.[^7]
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
@@ -233,7 +237,7 @@ Lohnklasse 21
 - − Turnlehrer II mit der Qualifikation zur Erteilung eines zusätzlichen Faches an der Berufsschule,
 - − Sekundarlehrer mit anerkannter Zusatzausbildung für die Sekundarstufe II (Nachdiplomstudium).
 
-Lohnklasse 20[^7]
+Lohnklasse 20[^8]
 
 - – Lehrer ohne die erforderliche Hochschulausbildung und ohne gleichwertige Ausbildung gemäss eidgenössischer Verordnung über die Berufsbildung (BBV), jedoch mit anerkannter pädagogischer und fachlicher Ausbildung,
 - – Turnlehrer II ohne die Qualifikation zur Erteilung eines zusätzlichen Faches an der Berufsschule,
@@ -259,7 +263,7 @@ Lohnklasse 21
 - − Lehrer mit abgeschlossener Hochschul- oder Fachhochschulausbildung und anerkannter pädagogischer Ausbildung,
 - − Turnlehrer II mit der Qualifikation zur Erteilung eines zusätzlichen Faches an der Berufsschule.
 
-Lohnklasse 20[^8]
+Lohnklasse 20[^9]
 
 - – Lehrer ohne SIBP-Diplom und ohne gleichwertige Ausbildung gemäss Art. 30 der Verordnung über Berufsbildung (BBV), jedoch mit anerkannter pädagogischer und fachlicher Ausbildung,
 - – Berufsleute mit Diplom einer höheren Fachprüfung und mehrjähriger Berufserfahrung sowie anerkannter pädagogischer Ausbildung,
@@ -288,7 +292,7 @@ Lohnklasse 20
 - − Lehrpersonen mit abgeschlossener Ausbildung für die Sekundarstufe I,
 - − Turnlehrer II.
 
-Lohnklasse 19[^9]
+Lohnklasse 19[^10]
 
 - – Reallehrer,
 - – Handarbeitslehrerinnen und Hauswirtschaftslehrerinnen,
@@ -310,12 +314,13 @@ Lohnklasse 15
 
 - − Lehrer für den Praxisunterricht an der Landwirtschaftlichen Schule.
 
-[^1]: Abl 2000 993 mit Änderungen vom 22. Januar 2002 (Abl 2002 211) und vom 14. Dezember 2004 (Abl 2004 2103).
+[^1]: GS 19-624 mit Änderungen vom 22. Januar 2002 (GS 20-197), vom 14. Dezember 2004 (GS 20-606) und vom 7. November 2006 (GS 21-94a).
 [^2]: SRSZ 145.110.
 [^3]: SRSZ 622.110.
-[^4]: Aufgehoben am 14. Dezember 2004 (Abl 2004 2103).
-[^5]: GS 18-249.
-[^6]: Änderungen vom 22. Januar 2002 sind am 1. August 2001 (Abl 2002 212) und vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103) in Kraft getreten.
-[^7]: Fassung vom 22. Januar 2002.
+[^4]: Neu eingefügt am 7. November 2006.
+[^5]: Aufgehoben am 14. Dezember 2004.
+[^6]: GS 18-249.
+[^7]: Änderungen vom 22. Januar 2002 sind am 1. August 2001 (Abl 2002 212), vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103) und vom 7. November 2006 am 1. Januar 2007 (Abl 2006 1995) in Kraft getreten.
 [^8]: Fassung vom 22. Januar 2002.
 [^9]: Fassung vom 22. Januar 2002.
+[^10]: Fassung vom 22. Januar 2002.
