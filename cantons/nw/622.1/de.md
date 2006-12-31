@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "622.1"
 title: "Gesetz über den Bau und Unterhalt der Strassen"
 lang: "de"
-version: "2005-04-15"
-source: "https://www.lexfind.ch/tolv/65147/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/65151/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12603"
 format: "pdf"
 ---
@@ -148,8 +148,8 @@ Art. 10
 4. öffentliche Strassen privater Eigentümer
 
 1 Öffentliche Strassen privater Eigentümer sind Strassen im Eigentum öffentlichrechtlicher Körperschaften oder
-Privater, die von jedermann benützt werden können, insbesondere alle Strassen, die schon vor dem Jahre
-1900 öffentlich benützt worden sind.
+Privater, die von jedermann benützt werden können, insbesondere alle Strassen, die schon vor dem Jahre 1900
+öffentlich benützt worden sind.
 2 Die Gemeinden sind berechtigt, Vorschriften über den Unterhalt öffentlicher Strassen privater Eigentümer zu
 erlassen.
 
@@ -394,7 +394,7 @@ Art. 27
 
 Ausarbeitung der Ausführungsprojekte
 
-1 Sobald ein generelles Projekt gemäss Art. 22d-Art. 22f rechtskräftig geworden ist, hat das Strassenbauorgan das
+1 Sobald ein generelles Projekt gemäss Art. 22d - Art. 22f rechtskräftig geworden ist, hat das Strassenbauorgan das
 Ausführungsprojekt auszuarbeiten.
 2 Dieses gibt Aufschluss über Art, Umfang und Lage des Werkes, die Einzelheiten seiner bautechnischen Gestaltung
 und die Baulinien.
@@ -443,9 +443,8 @@ Art. 30
 
 2. Nebenanlagen
 
-1 Für den motorisierten Strassenbenützer bestimmte Verkaufsstellen, wie Tankstellen, Kioske usw. dürfen
-an öffentlichen Strassen nur mit Bewilligung des Regierungsrates beziehungsweise des Gemeinderates errichtet
-werden.
+1 Für den motorisierten Strassenbenützer bestimmte Verkaufsstellen, wie Tankstellen, Kioske usw. dürfen an
+öffentlichen Strassen nur mit Bewilligung des Regierungsrates beziehungsweise des Gemeinderates errichtet werden.
 2 Die Bewilligung darf nur erteilt werden, wenn durch die Anlage die Verkehrssicherheit nicht gefährdet wird.
 3 Die Bewilligung für den Bau oder die Erweiterung solcher Anlagen muss die notwendigen Bedingungen und Auflagen
 enthalten sowie die Verleihungsgebühren festlegen.
@@ -507,8 +506,8 @@ Landerwerb für öffentliche Strassen
 1. Arten
 
 1 Das für den öffentlichen Strassenbau erforderliche Land ist, sofern ein freihändiger Erwerb ausser Betracht fällt, im
-
 Landumlegungs- oder Enteignungsverfahren zu erwerben.
+
 2 Der Landrat erlässt die für die verschiedenen Landerwerbsarten erforderlichen Verfahrensvorschriften.
 
 Art. 36
@@ -574,11 +573,11 @@ Im Rahmen von Art. 75 beschliessen über den Bau neuer und den Ausbau bestehende
 ihrer verfassungsmässigen Finanzkompetenz:
 1.
 
-der Regierungsrat bis zum Betrag von Fr. 400 000.-;
+der Regierungsrat bis zum Betrag von Fr. 400'000.–;
 
 2.
 
-der Landrat bis zum Betrag von Fr. 1 200 000.-.
+der Landrat bis zum Betrag von Fr. 1'200'000.–.
 
 Art. 42
 
@@ -586,7 +585,7 @@ Art. 42
 
 1 Die Gemeindeversammlung beschliesst den Bau neuer und den Ausbau bestehender Gemeindestrassen; sie kann
 diese Befugnis generell oder für ein einzelnes Projekt dem Gemeinderat übertragen.
-2 Für den Beschluss bis zum Betrag von Fr. 50 000.- ist der Gemeinderat zuständig; vorbehalten bleibt dessen
+2 Für den Beschluss bis zum Betrag von Fr. 50'000.– ist der Gemeinderat zuständig; vorbehalten bleibt dessen
 
 weitergehende Finanzkompetenz nach der Gemeindeordnung. 23
 Art. 43
@@ -598,8 +597,8 @@ Privatstrassen
 genehmigten Ausführungsprojektes den Bau neuer oder den Ausbau bestehender Privatstrassen.
 2 Der Gemeinderat beschliesst auf Gesuch interessierter Grundeigentümer und Inhaber von Baurechten oder gestützt
 auf die Raumplanungsgesetzgebung den Bau neuer oder den Ausbau bestehender Privatstrassen, wenn das öffentliche
-
 Interesse es erfordert. Die Kosten sind vom Gemeinderat nach dem Perimeterverfahren zu verteilen. 18
+
 3 Der Beschluss des Gemeinderates ist aufgrund eines Ausführungsprojektes zu fassen und hat die beteiligten
 Grundstücke und deren Belastung festzulegen; bei der Festlegung der Belastung ist auf die Grösse der Grundstücke,
 denen die Privatstrasse dient auf das Ausmass des Gebrauchs sowie auf die bisherigen und künftigen Verhältnisse
@@ -679,9 +678,9 @@ Art. 49
 5. Übergabe an den Verkehr
 
 Die Strassen dürfen dem Verkehr erst übergeben werden, wenn der Stand der Bauarbeiten und die getroffenen
-
 Sicherheitsvorkehren einen gefahrlosen Verkehr gestatten, und wenn die wirtschaftliche Nutzung des umliegenden
 Grundeigentums sichergestellt ist.
+
 Art. 50
 
 Künftige bauliche Massnahmen
@@ -754,9 +753,9 @@ festzusetzen ist.
 3 Sind zum Schutz der öffentlichen Strassen und zur Sicherung des Verkehrs ausserhalb des eigentlichen
 Strassengebiets feste Schutzbauten notwendig, so kann das für diese Anlagen erforderliche Land im
 Enteignungsverfahren erworben werden.
-
 4 Der Träger der Strassenbaulast kann durch die Strassenaufsichtsbehörde zur Anordnung der erforderlichen
 Schutzvorrichtung verpflichtet werden.
+
 5 Die Kosten für Schutzvorrichtungen, die infolge von Veränderungen an benachbarten Grundstücken notwendig
 geworden sind, haben die Eigentümer dieser Grundstücke zu tragen, soweit die Veränderungen nicht auf
 Naturereignisse oder höhere Gewalt zurückzuführen sind.
@@ -766,6 +765,7 @@ Art. 57
 2. Reklameverbot
 
 1 Im Bereich der Strassen sind Reklamen und Ankündigungen nach Massgabe des Bundesgesetzes über den
+
 Strassenverkehr 10 untersagt.
 2 Vorbehalten bleiben kantonale Vorschriften mit weitergehenden Beschränkungen.
 
@@ -803,6 +803,7 @@ Schneeräumung und Glatteisbekämpfung
 
 1 Die Schneeräumung und Glatteisbekämpfung auf Strassen sind Sache des Trägers der Strassenbaulast.
 2 Die Schneeräumung und Glatteisbekämpfung auf Radstreifen entlang von Kantonsstrassen obliegen generell dem
+
 Kanton. 17
 3 Die Schneeräumung und Glatteisbekämpfung auf Radwegen sowie auf Innerortsstrecken von Trottoirs entlang von
 Kantonsstrassen obliegen der Gemeinde; sind Radwege und Ausserortsstrecken von Trottoirs entlang von
@@ -909,8 +910,8 @@ Bewilligungspflicht
 1.
 
 Abgrabungen, Aufschüttungen und ähnliche Veränderungen an Grundstücken, die öffentliche Strassen in ihrer
-
 Sicherheit gefährden können;
+
 2.
 
 den Betrieb von Steinbrüchen und Kiesgruben in Strassennähe;
@@ -952,9 +953,9 @@ oder zum Schutz des Landschaftsbildes wünschbar sind, kann die Strassenaufsicht
 
 dem Eigentümer voll zu ersetzen. 20
 5 Das Lichtraumprofil der Strassen ist beidseitig auf eine Höhe von 2,5 Metern über Trottoirs und 4,5 Metern über der
-Strassenfahrbahn und, wenn die öffentliche Beleuchtung beeinträchtigt wird, bis auf Lampenhöhe von einhängenden
-Ästen freizuhalten; unterlässt der Eigentümer oder Besitzer das rechtzeitige Zurückschneiden, so hat auf dessen Kosten
-das Strassenbauorgan diese Arbeit anzuordnen.
+Strassenfahrbahn und, wenn die öffentliche Beleuchtung beeinträchtigt wird, bis auf Lampenhöhe von
+einhängenden Ästen freizuhalten; unterlässt der Eigentümer oder Besitzer das rechtzeitige Zurückschneiden, so hat auf
+dessen Kosten das Strassenbauorgan diese Arbeit anzuordnen.
 
 Art. 71
 
@@ -991,8 +992,8 @@ werden können;
 
 Flüssigkeiten aller Art in die Strassenentwässerungsanlage einzuleiten. Für die Erteilung einer
 Ausnahmebewilligung bei Kantonsstrassen ist die zuständige Direktion 25 , bei allen übrigen Strassen der
-
 Gemeinderat zuständig.
+
 VI.
 
 FINANZIELLE BESTIMMUNGEN
@@ -1004,7 +1005,7 @@ Kostenverteilung 23
 
 1 Die Erstellungs- und Ausbaukosten der Kantonsstrassen gehen unter Vorbehalt von Art. 78 zulasten des Kantons.
 Die Nettoausgaben des Kantons für Neuanlage und Ausbau von Kantonsstrassen und Gemeindestrassen gemäss Art.
-77 Abs. 3 dürfen die Investitionsrechnung je Kalenderjahr mit höchstens Fr. 1 200 000.- belasten, sofern nicht der
+77 Abs. 3 dürfen die Investitionsrechnung je Kalenderjahr mit höchstens Fr. 1'200'000.– belasten, sofern nicht der
 Landrat unter Vorbehalt des Referendums weitere Kredite beschliesst.
 2 Die Erstellungs- und Ausbaukosten der Gemeindestrassen gehen unter Vorbehalt von Art. 77 Abs. 3 zulasten der
 Gemeinde; diese kann die interessierten Grundeigentümerinnen und Grundeigentümer sowie Inhaberinnen und Inhaber
@@ -1049,6 +1050,7 @@ Kantonsbeiträge an den Strassenaufwand der Gemeinden
 
 1 ... 15
 2 Gemeinden, die entlang von Innerortsstrecken von Kantonsstrassen Trottoirs erstellen, erhalten vom Kanton einen
+
 Beitrag von 20 Prozent der Erstellungskosten. 17
 3 Wird eine Gemeinde durch den Landrat gemäss Art. 20 Abs. 3 zur Erstellung einer Strasse verpflichtet, so trägt der
 Kanton die Hälfte der ausgewiesenen Baukosten.
@@ -1124,7 +1126,7 @@ Art. 84
 Strafbestimmungen
 
 1 Widerhandlungen gegen die Bestimmungen dieses Gesetzes und der sich darauf stützenden Erlasse und
-Verfügungen werden mit Busse oder Haft bestraft.
+Verfügungen werden mit Busse 26 bestraft.
 2 Neben dem Eigentümer, Besitzer, Bauherrn oder Bauleiter sind auch die Bauunternehmer und ihre leitenden Organe
 sowie Bauhandwerker strafbar, wenn sie bei den Widerhandlungen mitgewirkt haben.
 3 Fehlbare sind für Kantonsstrassen durch die zuständige Direktion 25 sowie für alle übrigen Strassen durch den
@@ -1304,4 +1306,8 @@ NG 612.1
 
 25
 
-Der Begriff "Baudirektion" wurde durch "zuständige Direktion" ersetzt; A 2005, 176, 547
+Der Begriff "Baudirektion" wurde durch "zuständige Direktion" ersetzt, A 2005, 176, 547
+
+26
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
