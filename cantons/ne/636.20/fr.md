@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "636.20"
 title: "Loi sur la taxe et la police des chiens"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/60267/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/60269/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11404"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la taxe et la police des chiens
 
 Etat au
 er
-1 janvier 2005
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 14 août 1996,
@@ -255,8 +255,8 @@ Voies de droit
 Dispositions
 pénales
 
-Art. 13 Toute infraction à la présente loi et aux dispositions d'exécution
-édictées par le Conseil d'Etat est passible des arrêts ou de l'amende.
+Art. 134) Toute infraction à la présente loi et aux dispositions d'exécution
+édictées par le Conseil d'Etat est passible de l'amende.
 
 Recours
 
@@ -266,11 +266,11 @@ département désigné par le Conseil d'Etat, puis au Tribunal administratif.
 2
 
 La procédure de recours est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19794).
+administratives (LPJA), du 27 juin 19795).
 
 CHAPITRE 5
 Dispositions finales
-La loi sur la taxe et la police des chiens, du 3 février 19595), est
+La loi sur la taxe et la police des chiens, du 3 février 19596), est
 abrogée.
 
 Abrogation du droit Art. 15
@@ -296,13 +296,14 @@ Loi promulguée par le Conseil d'Etat le 29 octobre 1997.
 L'entrée en vigueur est fixée le 1er janvier 1998.
 
 3)
-
 4)
 5)
+6)
 
 4
 
 Introduit par L du 26 mars 2001 (FO 2001 N° 26) avec entrée en vigueur au 1er septembre
 2001
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 RSN 152.130
 RLN II 754
