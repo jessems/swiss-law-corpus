@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "922.1"
 title: "Verordnung über das Baden in öffentlichen Gewässern"
 lang: "de"
-version: "1976-12-02"
-source: "https://www.lexfind.ch/tolv/63020/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/63025/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11986"
 format: "pdf"
 ---
@@ -28,13 +28,8 @@ Bäder, die ihre Einrichtungen jedermann gegen Entgelt zur Verfügung stellen, g
 Bademeister
 1. Anstellung
 
-1
-
-Jedes öffentliche Strandbad ist der Aufsicht eines Bademeisters zu unterstellen.
-
-2
-
-Für den Fall der Verhinderung des Bademeisters ist ein Stellvertreter zu bezeichnen.
+1 Jedes öffentliche Strandbad ist der Aufsicht eines Bademeisters zu unterstellen.
+2 Für den Fall der Verhinderung des Bademeisters ist ein Stellvertreter zu bezeichnen.
 
 § 3
 
@@ -48,11 +43,10 @@ Lebensrettungsgesellschaft sein.
 
 1 Der Bademeister hat während der ganzen Dauer des Badebetriebes anwesend zu sein und die Badegäste dauernd
 zu beaufsichtigen; er darf keiner Tätigkeit nachgehen, welche die Beaufsichtigung beeinträchtigt.
-2
+2 Bei Unfällen oder Gefahr von Unfällen hat er sofort Hilfe zu leisten und die notwendigen Massnahmen anzuordnen.
 
 § 5
 
-Bei Unfällen oder Gefahr von Unfällen hat er sofort Hilfe zu leisten und die notwendigen Massnahmen anzuordnen.
 Einrichtungen
 1. Nichtschwimmerabteil
 
@@ -112,21 +106,15 @@ ein Wiederbelebungsgerät (Ambugerät).
 
 3. Telefon
 
-1
+1 Jedes öffentliche Strandbad muss über einen Telefonanschluss verfügen.
+2 Beim Telefon ist eine Liste mit den Telefonnummern der in der Umgebung praktizierenden Ärzte, des Kantonsspitals
 
-Jedes öffentliche Strandbad muss über einen Telefonanschluss verfügen.
-
-2
-
-Beim Telefon ist eine Liste mit den Telefonnummern der in der Umgebung praktizierenden Ärzte, des
-
-Kantonsspitals sowie der Kantonspolizei anzubringen.
+sowie der Kantonspolizei anzubringen.
 § 8
-1
 
 4. Sanitätszimmer
-In jedem öffentlichen Strandbad muss ein hinreichend grosses Sanitätszimmer zur Verfügung stehen.
 
+1 In jedem öffentlichen Strandbad muss ein hinreichend grosses Sanitätszimmer zur Verfügung stehen.
 2 Im Sanitätszimmer dürfen ausschliesslich das Sanitätsmaterial und die Einrichtungen für die Erste Hilfe eingelagert
 werden.
 
@@ -160,29 +148,31 @@ Weitere Vorschriften
 Sofern der Umfang des Badebetriebes es rechtfertigt, kann das zuständige Departement die für die öffentlichen
 Strandbäder geltenden Vorschriften ganz oder teilweise auch für einzelne private Strandbäder anwendbar erklären.
 III.
-§ 12
 
 AUSSERHALB VON STRANDBÄDERN
+
+§ 12
+
 Badeverbote
 
 1 Der Regierungsrat kann nach Anhören der Grundeigentümer und des zuständigen Gemeinderates Badeverbote für
 bestimmte Uferabschnitte erlassen.
-2
+2 Solche Verbote sind im Amtsblatt zu veröffentlichen und im Gelände kenntlich zu machen.
 
 IV.
+
+STRAF- UND SCHLUSSBESTIMMUNGEN
+
 § 13
 
-Solche Verbote sind im Amtsblatt zu veröffentlichen und im Gelände kenntlich zu machen.
-STRAF- UND SCHLUSSBESTIMMUNGEN
 Strafbestimmungen
 
-Widerhandlungen gegen diese Verordnung werden vom Strafrichter mit Busse oder Haft bestraft.
+Widerhandlungen gegen diese Verordnung werden vom Strafrichter mit Busse 3 bestraft.
 § 14
-1
 
 Vollzug
-Für den Vollzug sind die Polizeiorgane und die Gemeinderäte verantwortlich.
 
+1 Für den Vollzug sind die Polizeiorgane und die Gemeinderäte verantwortlich.
 2 Sie haben jederzeit das Recht, die Strandbäder zu betreten und die Einrichtungen sowie die Einhaltung der übrigen
 Bestimmungen dieser Verordnung zu kontrollieren.
 
@@ -199,13 +189,20 @@ Verwaltungsgericht weitergezogen werden.
 
 Rechtskraft
 
+1 Diese Verordnung untersteht dem fakultativen Referendum.
+2 Sie tritt gemäss Art. 46 des Organisationsgesetzes 2 in Kraft.
+3 Alle mit ihr im Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Verordnung vom 13. Mai
+1963 betreffend Schutz der öffentlichen Sicherheit und Sittlichkeit beim Badebetrieb.
+
+Endnoten
 1
 
-Diese Verordnung untersteht dem fakultativen Referendum.
+A 1976, 1236; 1977, 1297
 
 2
 
-Sie tritt gemäss Art. 46 des Organisationsgesetzes 2 in Kraft.
+NG 151.1 (heute aufgehoben)
 
-3 Alle mit ihr im Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Verordnung vom 13. Mai
-1963 betreffend Schutz der öffentlichen Sicherheit und Sittlichkeit beim Badebetrieb.
+3
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
