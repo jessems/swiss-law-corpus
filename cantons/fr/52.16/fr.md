@@ -1,20 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "52.16"
-title: "Tarif der Beiträge für den Ersatz und den Einkauf von Schutzplätzen für 2006"
+title: "Tarif der Beiträge für den Ersatz und den Einkauf von Schutzplätzen für 2007"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/21456/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/21460/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4900"
 format: "pdf"
 ---
 
 52.16
 Tarif
-du 14 novembre 2005
+du 14 novembre 2006
 
 des contributions de remplacement et de rachat applicable
-en 2006 pour les abris de la protection civile
+en 2007 pour les abris de la protection civile
 
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi fédérale du 4 octobre 2002 sur la protection de la population et
@@ -29,9 +29,16 @@ Sur la proposition de la Direction de la sécurité et de la justice,
 
 Arrête :
 Art. 1
-Les contributions de remplacement pour les places protégées (contributions
-destinées à la réalisation de places publiques et à leur équipement) sont
-fixées, pour 2006, selon le barème suivant :
+Les contributions de remplacement pour les places protégées
+(contributions destinées à la réalisation de places publiques et à leur
+équipement) sont fixées, pour 2007, selon le barème suivant :
+
+1
+
+52.16
+
+Protection civile, contributions de remplacement pour les abris – T
+
 Places
 
 Fr.
@@ -159,28 +166,6 @@ Fr.
 82
 
 42 650.–
-
-1
-
-52.16
-
-Protection civile, contributions de remplacement pour les abris – T
-
-Places
-
-Fr.
-
-Places
-
-Fr.
-
-Places
-
-Fr.
-
-Places
-
-Fr.
 
 8
 
@@ -472,6 +457,12 @@ Fr.
 
 Plus de 100 places : 450 francs par place.
 
+2
+
+Protection civile, contributions de remplacement pour les abris – T
+
+52.16
+
 Art. 2
 Le barème fixé à l’article 1 s’applique par analogie aux contributions de
 rachat (art. 16 LPCi) destinées à la réalisation d’abris privés communs et à
@@ -483,19 +474,12 @@ LPCi) joignent à leur demande un dossier de plans et un devis en deux
 exemplaires.
 2 Elles peuvent utiliser les contributions de rachat pour l’équipement des
 abris privés communs.
-
-2
-
-Protection civile, contributions de remplacement pour les abris – T
-
-52.16
-
 Art. 4
 Les contributions de remplacement et de rachat ne peuvent être utilisées
 qu’avec l’accord du Service des affaires militaires et de la protection de la
 population (Protection civile).
 Art. 5
-Ce tarif entre en vigueur le 1er janvier 2006 et s’applique à tous les
-dossiers enregistrés à la commune après le 31 décembre 2005.
+Ce tarif entre en vigueur le 1er janvier 2007 et s’applique à tous les
+dossiers enregistrés à la commune après le 31 décembre 2006.
 
 3
