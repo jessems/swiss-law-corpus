@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "750.1"
 title: "Gesetz über die öffentlichen Sachen"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/23435/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/23437/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5327"
 format: "pdf"
 ---
@@ -45,7 +45,6 @@ Art. 3
 2. Eigentum
 Staat – Gemeinde
 1 Der Staat ist Eigentümer der kantonalen öffentlichen Sachen, nämlich:
-
 1
 
 Öffentliche Sachen – G
@@ -326,6 +325,7 @@ Abgabe fest.
 
 Der Bewilligungsberechtigte schuldet eine Benützungsgebühr gemäss
 Tarif. Diese Gebühr kann periodisch sein.
+
 Art. 32
 II. Beitragsleistung an öffentliche Arbeiten
 Das Gemeinwesen kann den Berechtigten anhalten, sich an den Arbeiten,
@@ -358,13 +358,11 @@ V. Dauer und Erneuerung
 werden.
 2 Die Dauer der Bewilligung ist unbestimmt; sie kann bei ihrer Erteilung
 festgelegt werden.
-
 Art. 36
 2. Erneuerung
-Die Erneuerung einer Konzession erfolgt in gleicher Weise wie die
+1 Die Erneuerung einer Konzession erfolgt in gleicher Weise wie die
 Erteilung einer neuen Konzession.
 2 Die Bewilligung kann bei ihrem Erlöschen erneuert werden.
-1
 
 8
 
@@ -573,17 +571,19 @@ Bestimmungen
 dieses
 Gesetzes
 oder
-dessen
-Ausführungsbestimmungen zuwider handelt, wird mit einer Busse von 10
+den
+Ausführungsbestimmungen zuwiderhandelt, wird mit einer Busse von 50
 bis 10 000 Franken bestraft.
 2 Anstifter und Hehler sind ebenfalls strafbar.
-3 Wurde die Widerhandlung durch eine juristische Person, eine Kollektivoder Kommanditgesellschaft begangen, so wird die Busse über jene
-Personen verhängt, die in ihrem Namen gehandelt haben.
+3…
 4 Alle anderen Bestimmungen sowohl des Bundes- wie des kantonalen
 Rechtes bleiben vorbehalten.
 Art. 61
+
 2. Verfahren
+
 1 Die Verfolgung und die Beurteilung der Zuwiderhandlungen richten sich
+
 nach der Strafprozessordnung.
 2 Die Pflicht zur Wiedergutmachung des durch die Zuwiderhandlung
 angerichteten Schadens bleibt ungeachtet der Busse bestehen.
