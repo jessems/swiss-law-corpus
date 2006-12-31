@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "150.100"
 title: "Gesetz über die politischen Rechte im Kanton Graubünden"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/50405/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50407/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9525"
 format: "pdf"
 ---
@@ -833,10 +833,11 @@ Art.
 2. Istruttoria
 
 1 La fattispecie deve essere rilevata d'ufficio.
-2 Vengono applicate per analogia le disposizioni sui mezzi d'istruttoria, sull'obbligo di collaborazione degli interessati, sul
 
-diritto di essere ascoltato e di prendere visione degli atti nella procedura in materia amministrativa, contenute nella legge
-sulla procedura nelle pratiche amministrative e costituzionali 6 .
+6 Vengono applicate per analogia le disposizioni sui mezzi d'istruttoria, sull'obbligo di collaborazione degli interessati,
+sul diritto di essere ascoltato e di prendere visione degli atti, contenute nella legge sulla giustizia amministrativa.
+2
+
 Art.
 
 51
@@ -853,14 +854,15 @@ Art.
 4. Decisione
 
 Le decisioni vanno motivate e comunicate per iscritto agli interessati con un avvertimento circa i mezzi d'impugnazione.
+
 Art.
 
-53
+53 7
 
 5. Rimedi giuridici
 
 Le decisioni del Gran Consiglio concernenti la sospensione e la destituzione possono venire impugnate presso il
-Tribunale amministrativo entro 20 giorni dalla comunicazione.
+Tribunale amministrativo entro 30 giorni dalla comunicazione.
 IV.
 
 Iniziativa
@@ -906,7 +908,7 @@ il nome e l'indirizzo di almeno sette promotori dell'iniziativa aventi diritto d
 f)
 
 l'avvertenza secondo cui è punibile chiunque, senza diritto, firmi una domanda d'iniziativa o alteri il risultato di una
-raccolta di firme per un'iniziativa popolare (art. 282 CP) 7 oppure chiunque si renda colpevole di corruzione attiva
+raccolta di firme per un'iniziativa popolare (art. 282 CP) 8 oppure chiunque si renda colpevole di corruzione attiva
 o passiva nell'ambito della medesima (art. 281 CP);
 
 g)
@@ -1057,6 +1059,7 @@ il nome del comune responsabile.
 3 Il titolo dell'iniziativa non può trarre in inganno, essere ingiurioso o eccessivamente lungo, contenere pubblicità
 
 commerciale o personale e dare adito a confusione.
+
 Art.
 
 64
@@ -1103,7 +1106,7 @@ Ritiro dell'iniziativa
 1 Ogni iniziativa dei comuni può essere ritirata.
 2 Il ritiro dell'iniziativa dei comuni è deciso se la relativa decisione viene ritirata da così tanti comuni da non essere più
 
-soddisfatto il quorum necessario ai sensi dell'articolo 12 capoverso 1 rispettivamente 2 della Costituzione cantonale 8 .
+soddisfatto il quorum necessario ai sensi dell'articolo 12 capoverso 1 rispettivamente 2 della Costituzione cantonale 9 .
 3 Si applica per analogia l'articolo 62 capoversi 2 e 3.
 
 B.
@@ -1156,6 +1159,7 @@ progetto elaborato entro un anno dall'approvazione.
 2 Se il Gran Consiglio approva il progetto senza controprogetto, questo viene considerato come una decisione propria
 
 soggetta a referendum.
+
 3 Se il Gran Consiglio approva il progetto e presenta un controprogetto, si tiene una votazione popolare. Nelle
 
 spiegazioni viene esposto che il Gran Consiglio predilige il controprogetto.
@@ -1256,6 +1260,7 @@ controprogetto. Nel caso in cui il dibattito preliminare spetti al consiglio com
 3 Se la sovrastanza comunale o il consiglio comunale, qualora il dibattito preliminare spetti a quest'ultimo, accetta
 
 l'iniziativa, non si tiene la votazione popolare.
+
 4 Se il Popolo o la sovrastanza comunale rispettivamente il consiglio comunale accetta un'iniziativa, la sovrastanza
 
 comunale elabora un relativo progetto. Questo progetto, unitamente ad una perizia ed eventualmente un controprogetto,
@@ -1313,7 +1318,7 @@ la domanda d'attuazione di una votazione popolare su tale legge o decreto;
 d)
 
 l'avvertenza secondo cui è punibile chiunque, senza diritto, partecipi ad un referendum o alteri il risultato di una
-raccolta di firme per un referendum (art. 282 CP) 9 oppure chiunque si renda colpevole di corruzione attiva o
+raccolta di firme per un referendum (art. 282 CP) 10 oppure chiunque si renda colpevole di corruzione attiva o
 passiva nell'ambito della medesima (art. 281 CP).
 
 Art.
@@ -1352,7 +1357,6 @@ o 81, nonché quelle di firmatari il cui diritto di voto non è stato attestato 
 4 La Cancelleria dello Stato presenta rapporto al Governo sull'esito dell'esame e presenta l'istanza sulla riuscita del
 
 referendum.
-
 5 Il Governo decide sulla riuscita del referendum.
 
 Art.
@@ -1455,7 +1459,6 @@ Votazione popolare
 
 essere pubblicata nel Foglio ufficiale cantonale.
 2 Se la legge dichiarata urgente viene respinta dal Popolo, essa viene subito abrogata.
-
 3 Una legge dichiarata urgente, non approvata in votazione popolare, non può più essere riproposta.
 
 Art.
@@ -1474,7 +1477,7 @@ Petizione
 
 Petizione
 
-1 Le petizioni ai sensi dell'articolo 33 della Costituzione federale 10 devono essere inoltrate per iscritto.
+1 Le petizioni ai sensi dell'articolo 33 della Costituzione federale 11 devono essere inoltrate per iscritto.
 2 Se l'inoltro non presenta irregolarità di forma o di contenuto, l'autorità interpellata decide se dar seguito alla stessa e,
 
 se del caso, in che modo. In caso contrario prende semplicemente atto del relativo inoltro.
@@ -1569,9 +1572,12 @@ Ulteriori prescrizioni procedurali
 1 In caso di procedure di ricorso di diritto di voto, elezione e votazione non sono riscosse né spese procedurali né
 
 assegnate indennità alle parti. Sono esclusi dall'esonero delle spese i ricorsi temerari e sconsiderati.
-2 Per il resto sono applicabili le disposizioni della legge sulla procedura nelle pratiche amministrative e costituzionali,
 
-nella misura in cui ciò sia conciliabile con la natura particolare della procedura di elezione e votazione.
+2
+
+12 Per il resto sono applicabili le disposizioni della legge sulla giustizia amministrativa, nella misura in cui ciò sia
+
+conciliabile con la natura particolare della procedura di elezione e votazione.
 Art.
 
 102
@@ -1582,7 +1588,9 @@ Impugnazione dinanzi al Tribunale amministrativo
 
 autorità delle corporazioni regionali, dei distretti, dei circoli e dei comuni sono soggette al ricorso dinanzi al Tribunale
 amministrativo per violazione dei diritti politici.
-2 La procedura si conforma alla legge sulla giustizia amministrativa nel Cantone dei Grigioni 11 .
+2
+
+13 La procedura si conforma alla legge sulla giustizia amministrativa 14 .
 
 Art.
 
@@ -1593,7 +1601,7 @@ Disposizioni penali
 1 I membri di autorità o uffici elettorali, nonché persone ausiliarie che violano obblighi intenzionalmente o per negligenza
 
 grave, che competono loro in base alla presente legge o alle disposizioni esecutive, vengono puniti con una multa.
-2 Il perseguimento e la valutazione delle infrazioni si conformano alla legge sulla giustizia penale 12 .
+2 Il perseguimento e la valutazione delle infrazioni si conformano alla legge sulla giustizia penale 15 .
 
 VIII.
 
@@ -1645,7 +1653,7 @@ Art.
 Abrogazione del diritto previgente
 
 Al momento dell'entrata in vigore della presente legge viene abrogata la legge sull'esercizio dei diritti politici nel Cantone
-dei Grigioni del 7 ottobre 1962 13 .
+dei Grigioni del 7 ottobre 1962 16 .
 Art.
 
 109
@@ -1661,7 +1669,7 @@ Art.
 Referendum ed entrata in vigore
 
 1 La presente legge è soggetta a referendum facoltativo.
-2 Essa viene posta in vigore 14 dal Governo dopo l'accettazione da parte della Confederazione 15 .
+2 Essa viene posta in vigore 17 dal Governo dopo l'accettazione da parte della Confederazione 18 .
 
 Note finali
 1
@@ -1686,40 +1694,56 @@ RS 161.5
 
 6
 
-CSC 370.500
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3402; entrato in vigore il 1° gen.
+2007
 
 7
 
-RS 311.0
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3402; entrato in vigore il 1° gen.
+2007
 
 8
 
-CSC 110.100
+RS 311.0
 
 9
 
-RS 311.0
+CSC 110.100
 
 10
 
-RS 101
+RS 311.0
 
 11
 
-CSC 370.100
+RS 101
 
 12
 
-CSC 370.500
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3402; entrato in vigore il
+1° gen. 2007
 
 13
 
-AGS 1962, 185 e modifiche secondo indici AGS
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3402; entrato in vigore il
+1° gen. 2007
 
 14
 
-Il termine di referendum è scaduto inutilizzato il 21 set. 2005. Posta in vigore il 1° gen. 2006 con DG del 25 ott. 2005.
+CSC 370.100
 
 15
+
+CSC 350.000
+
+16
+
+AGS 1962, 185 e modifiche secondo indici AGS
+
+17
+
+Il termine di referendum è scaduto inutilizzato il 21 set. 2005. Posta in vigore il 1° gen. 2006 con DG del 25 ott. 2005.
+
+18
 
 Approvata dalla Cancelleria federale il 5 ott. 2005

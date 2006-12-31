@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "150.100"
 title: "Gesetz über die politischen Rechte im Kanton Graubünden"
 lang: "rm"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/50405/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50407/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9525"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ il diever dal dretg d'iniziativa en chaussas cirquitalas e communalas.
 
 d'iniziativa en chaussas federalas po la lescha vegnir applitgada, uschenavant ch'il dretg federal surlascha als chantuns
 da reglar la procedura.
-3 Confurm al senn vegn la lescha applitgada per votaziuns ed elecziuns en chaussas communalas, uschenavant ch'il
+3 Confurm al senn vegn la lescha applitgada per votaziuns e per elecziuns en chaussas communalas, uschenavant ch'il
 
 dretg communal na dispona nagut.
 Art.
@@ -98,7 +98,7 @@ Lieu da diever (domicil politic)
 
 cun dretg da votar abita ed è annunziada. Persunas vagantas voteschan en lur vischnanca burgaisa.
 
-2 La persuna che depona in auter attest (attest d'origin, attest provisori e.u.v.), acquista mo il domicil politic, sch'ella
+2 La persuna che depona in auter attest (attest d'origin, attest provisoric e.u.v.), acquista mo il domicil politic, sch'ella
 
 cumprova ch'ella na saja betg registrada en il register electoral dal lieu, en il qual sa chatta il scrit d'origin.
 3 Las prescripziuns davart ils dretgs politics da las Svizras e dals Svizzers a l'exteriur restan resalvadas.
@@ -112,7 +112,7 @@ Register electoral
 1 Las persunas cun dretg da votar ston vegnir inscrittas al domicil politic en il register electoral che la vischnanca ha da
 
 manar. Inscripziuns ed eliminaziuns ston vegnir fatgas d'uffizi.
-2 Avant in'elecziun u ina votaziun ston inscripziuns u eliminaziuns vegnir fatgas enfin il tschintgavel di avant il di
+2 Avant in'elecziun u avant ina votaziun ston inscripziuns u eliminaziuns vegnir fatgas fin il tschintgavel di avant il di
 
 d'elecziun u da votaziun, sch'igl è segir, che las premissas per la participaziun al di da votaziun èn ademplidas.
 3 Il register electoral stat avert a las votantas respectivamain als votants per prender invista.
@@ -123,8 +123,8 @@ Art.
 
 Secret da votaziun
 
-Tar elecziuns e votaziuns a l'urna sco er tar elecziuns e votaziuns secretas sto il secret da votaziun vegnir garantì senza
-restricziuns, en ils ulteriurs cas tant sco pussaivel.
+Tar elecziuns e tar votaziuns a l'urna sco er tar elecziuns e tar votaziuns secretas sto il secret da votaziun vegnir garantì
+senza restricziuns, en ils ulteriurs cas tant sco pussaivel.
 
 3.
 Art.
@@ -177,11 +177,12 @@ Art.
 
 2. obligaziun d'acceptar in uffizi
 
-1 Mintga persuna cun dretg da votar è obligada d'acceptar e d'ademplir l'uffizi da commembra respectivamain
+1 Mintga persuna cun dretg da votar è obligada d'acceptar e d'ademplir l'uffizi da commembra respectivamain da
 
-commember, da presidenta respectivamain president u d'actuara respectivamain actuar dal biro electoral ubain l'uffizi da
-dumbravuschs, nun che motivs impurtants sco malsogna, vegliadetgna u absenza dal lieu l'impedeschian da far quai.
-2 Tgi che refusescha senza motiv impurtant d'acceptar e d'ademplir l'uffizi po vegnir chastià da la suprastanza
+commember, da presidenta respectivamain da president u d'actuara respectivamain d'actuar dal biro electoral ubain
+l'uffizi da dumbravuschs, nun che motivs impurtants sco malsogna, vegliadetgna u absenza dal lieu l'impedeschian da
+far quai.
+2 Tgi che refusescha senza motiv impurtant d'acceptar e d'ademplir l'uffizi, po vegnir chastià da la suprastanza
 
 communala respectivamain dal cussegl cirquital cun ina multa da 50 a 400 francs.
 Art.
@@ -193,9 +194,9 @@ Art.
 1 Ina candidata respectivamain in candidat na dastga esser ni commembra respectivamain commember dal biro electoral
 
 ni dumbravuschs.
-2 Il medem vala per parentas u parents, per quinadas u quinads en lingia directa, per la conjugala u il conjugal e per
+2 Il medem vala per parentas u per parents, per quinadas u per quinads en lingia directa, per la conjugala u per il
 
-fragliuns d'ina candidata respectivamain d'in candidat.
+conjugal e per fragliuns d'ina candidata respectivamain d'in candidat.
 
 Art.
 
@@ -204,23 +205,23 @@ Art.
 4. incumbensas
 
 Il biro electoral surveglia spezialmain la votaziun, decida davart la valaivladad da cedels da votar e da vuschs, maina la
-dumbraziun da las vuschs, eruescha il resultat da l'elecziun u da la votaziun e transmetta immediatamain il resultat al
-post cumpetent.
+dumbraziun da las vuschs, eruescha il resultat da l'elecziun u da la votaziun e trametta immediatamain il resultat al post
+cumpetent.
 Art.
 
 13
 
 Publicitad
 
-Cun garantir il secret da votaziun èsi permess d'evaluar e publitgar il cumportament da votaziun da la populaziun.
+Cun garantir il secret da votaziun èsi permess d'evaluar e da publitgar il cumportament da votaziun da la populaziun.
 Art.
 
 14
 
 EED
 
-Il chantun utilisescha in program dad EED per endatar ed evaluar las elecziuns e las votaziuns. La regenza po prescriver
-a las vischnancas da duvrar quest program. Ils custs surpiglia il chantun.
+Il chantun utilisescha in program dad EED per endatar e per evaluar las elecziuns e las votaziuns. La regenza po
+prescriver a las vischnancas da duvrar quest program. Ils custs surpiglia il chantun.
 
 2.
 Art.
@@ -255,7 +256,7 @@ d)
 
 da l'organ cumpetent da la corporaziun:
 
-per l'elecziun e l'elecziun cumplementara da las presidentas respectivamain dals presidents da las corporaziuns
+per l'elecziun e per l'elecziun cumplementara da las presidentas respectivamain dals presidents da las corporaziuns
 regiunalas.
 2 L'autoritad ordinanta communitgescha publicamain il termin da l'elecziun u da la votaziun e relascha las directivas
 
@@ -283,7 +284,7 @@ d'uffizi che cumenza il 1. da schaner da l'onn vegnint;
 c)
 
 las elecziuns dal cussegl dals chantuns il medem mument cun las elecziuns dal cussegl naziunal e per la medema
-perioda d'uffizi per regla la segund davosa dumengia d'october;
+perioda d'uffizi per regla la segund ultima dumengia d'october;
 
 d)
 
@@ -296,7 +297,7 @@ Art.
 
 2. elecziuns cumplementaras
 
-1 Sch'i dat ina vacanza avant la fin da la perioda d'uffizi, ordinescha l'autoritad cumpetenta aifer dus mais in'elecziun
+1 Sch'i dat ina vacanza avant la fin da la perioda d'uffizi, ordinescha l'autoritad cumpetenta entaifer dus mais in'elecziun
 
 cumplementara per il rest da la perioda d'uffizi.
 
@@ -304,7 +305,7 @@ cumplementara per il rest da la perioda d'uffizi.
 
 l'elecziun da renovaziun u pli tard.
 3 D'elecziuns cumplementaras en il district po vegnir desistì.
-4 Pliras elecziuns cumplementaras pon vegnir fatgas sco elecziuns cumplessivas, sch'ellas èn necessarias aifer dus
+4 Pliras elecziuns cumplementaras pon vegnir fatgas sco elecziuns cumplessivas, sch'ellas èn necessarias entaifer dus
 
 mais.
 Art.
@@ -333,15 +334,15 @@ Preparaziun
 Ils documents d'elecziun vegnan preparads e tramess ad ura a las vischnancas:
 a)
 
-da la chanzlia chantunala tar elecziuns e votaziuns federalas e chantunalas;
+da la chanzlia chantunala tar elecziuns e tar votaziuns federalas e chantunalas;
 
 b)
 
-da l'uffizi districtual tar elecziuns e votaziuns da la dretgira districtuala;
+da l'uffizi districtual tar elecziuns e tar votaziuns da la dretgira districtuala;
 
 c)
 
-da l'uffizi cirquital tar elecziuns e votaziuns cirquitalas;
+da l'uffizi cirquital tar elecziuns e tar votaziuns cirquitalas;
 
 d)
 
@@ -382,7 +383,7 @@ Art.
 Cuntegn
 
 Las explicaziuns dal cussegl grond cuntegnan ina proposta motivada. En la motivaziun ston vegnir preschentadas
-adequatamain las ponderaziuns d'ina minoritad considerabla dal cussegl grond. Tar iniziativas e referendums ston
+adequatamain las ponderaziuns d'ina minoritad considerabla dal cussegl grond. Tar iniziativas e tar referendums ston
 vegnir resguardadas las opiniuns principalas da las iniziantas respectivamain dals iniziants.
 Art.
 
@@ -391,8 +392,8 @@ Art.
 Lingua
 
 Ils documents da votaziun chantunals vegnan publitgads en lingua tudestga, rumantscha e taliana e vegnan tramess a
-las vischnancas tut tenor lur appartegnientscha linguistica. Las persunas cun dretg da votar pon declerar envers la
-suprastanza communala en tge lingua ch'ellas vulan retschaiver ils documents da votaziun.
+las vischnancas tut tenor lur appartegnientscha linguistica. Las votantas ed ils votants pon declerar envers la
+suprastanza communala, en tge lingua ch'ellas e ch'els vulan survegnir ils documents da votaziun.
 Art.
 
 24
@@ -420,10 +421,10 @@ Furmas
 1 Cun consegnar il certificat dal dretg da votar pon las persunas cun dretg da votar votar ubain persunalmain a l'urna
 
 ubain anticipadamain ad in post inditgà da la vischnanca ubain per correspundenza. La votaziun per correspundenza è
-permessa a partir dal mument ch'ins ha retschet ils documents da votaziun.
-2 Persunas cun dretg da votar che n'èn permanentamain betg ablas, pervi d'invaliditad u per in auter motiv, da far sezzas
+permessa a partir dal mument ch'ins ha survegnì ils documents da votaziun.
+2 Persunas cun dretg da votar che n'èn permanentamain betg ablas, pervia d'invaliditad u per in auter motiv, da far
 
-las acziuns necessarias per la votaziun, pon autorisar per quest intent ina persuna cun dretg da votar tenor atgna
+sezzas las acziuns necessarias per la votaziun, pon autorisar per quest intent ina persuna cun dretg da votar tenor atgna
 schelta.
 3 La regenza po pussibilitar cumplainamain u parzialmain la votaziun sin via electronica, sche las cundiziuns necessarias
 
@@ -499,9 +500,9 @@ Resguardads vegnan cedels electorals e cedels da votar che sa chattan en las urn
 
 En cas excepziunals po vegnir cumenzà – cun ina permissiun da la chanzlia chantunala – gia pli baud cun la
 dumbraziun.
-3 Il diever d'apparats mecanics ed electronics per registrar ed eruir cedels electorals e cedels da votar è permess, sche
+3 Il diever d'apparats mecanics ed electronics per registrar e per eruir cedels electorals e cedels da votar è permess,
 
-questas proceduras èn gist uschè segiras. La regenza po ordinar il diever da quests apparats.
+sche questas proceduras èn gist uschè segiras. La regenza po ordinar il diever da quests apparats.
 
 Art.
 
@@ -509,7 +510,7 @@ Art.
 
 2. valurs che ston vegnir eruidas
 
-I ston vegnir eruidas:
+I ston vegnir eruids:
 a)
 
 il dumber da las persunas cun dretg da votar;
@@ -520,7 +521,7 @@ il dumber da las persunas che han votà (dals cedels electorals u dals cedels da
 
 c)
 
-il dumber dals cedels electorals u cedels da votar vids, nunvalaivels e valaivels;
+il dumber dals cedels electorals u dals cedels da votar vids, nunvalaivels e valaivels;
 
 d)
 
@@ -562,7 +563,7 @@ els cuntegnan remartgas ingiuriusas u caracterisaziuns evidentas;
 
 d)
 
-els èn illegibels u na mussan betg ina clera voluntad da la persuna che vota;
+els èn illegibels u na mussan betg ina clera voluntad da la persuna che votescha;
 
 e)
 
@@ -580,8 +581,8 @@ il certificat dal dretg da votar manca u n'è betg suttascrit;
 
 b)
 
-la cuverta da consegna n'è betg vegnida bittada en la chascha da brevs designada da la vischnanca u arriva
-memia tard;
+la cuverta da consegna n'è betg vegnida messa en la chascha da brevs ch'è vegnida designada da la vischnanca,
+u arriva memia tard;
 
 c)
 
@@ -593,14 +594,14 @@ la cuverta da consegna cuntegna dapli cuvertas cun cedels da votar che certifica
 
 e)
 
-la cuverta da consegna u la cuverta cun cedels da votar cuntegna plirs cedels electorals u cedels da votar d'in
+la cuverta da consegna u la cuverta cun cedels da votar cuntegna plirs cedels electorals u plirs cedels da votar d'in
 cuntegn different per la medema elecziun u votaziun, dentant mo in certificat dal dretg da votar. Sch'els èn
 identics, vala in dad els;
 
 f)
 
 la votaziun per correspundenza en cas da substituziun da persunas impedidas (persunas invalidas) n'è betg
-succedida tras la persuna da confidenza autorisada.
+vegnida fatga da la persuna da confidenza autorisada.
 
 Art.
 
@@ -635,52 +636,52 @@ Communicaziun dals resultats
 
 a)
 
-tar elecziuns e votaziuns federalas e chantunalas a la chanzlia chantunala;
+tar elecziuns e tar votaziuns federalas e chantunalas a la chanzlia chantunala;
 
 b)
 
-tar elecziuns e votaziuns da la dretgira districtuala a l'uffizi districtual;
+tar elecziuns e tar votaziuns da la dretgira districtuala a l'uffizi districtual;
 
 c)
 
-tar elecziuns e votaziuns cirquitalas a l'uffizi cirquital;
+tar elecziuns e tar votaziuns cirquitalas a l'uffizi cirquital;
 
 d)
 
 tar l'elecziun da las presidentas respectivamain dals presidents da las corporaziuns regiunalas a l'autoritad
 cumpetenta da la corporaziun regiunala.
 
-2 Il biro electoral fa ultra da quai in protocol per mintga scrutini cun las indicaziuns tenor l'artitgel 32 e transmetta quels
+2 Il biro electoral fa ultra da quai in protocol per mintga scrutini cun las indicaziuns tenor l'artitgel 32 e trametta quels sco
 
-sco er ils cedels electorals u da votar immediatamain als posts cumpetents.
-3 Ils uffizis cirquitals communitgeschan immediat per telefon ils resultats da las elecziuns cirquitalas a la chanzlia
+er ils cedels electorals u ils cedels da votar immediatamain als posts cumpetents.
+3 Ils uffizis cirquitals communitgeschan immediatamain per telefon ils resultats da las elecziuns cirquitalas a la chanzlia
 
 chantunala il di d'elecziun ed il di suenter er anc per scrit.
 4 Ils uffizis districtuals communitgeschan ils resultats da las elecziuns da la dretgira districtuala en scrit a la chanzlia
 
-chantunala il di suenter quellas elecziuns. Il medem vala per las autoritads cumpetentas da las corporaziuns regiunalas
-tar l'elecziun da las presidentas respectivamain dals presidents da las corporaziuns.
+chantunala il di suenter las elecziuns. Il medem vala per las autoritads cumpetentas da las corporaziuns regiunalas tar
+l'elecziun da las presidentas respectivamain dals presidents da las corporaziuns.
 Art.
 
 37
 
 Resumaziun dals resultats communals
 
-1 Tar elecziuns e votaziuns federalas sco er chantunalas eruescha la chanzlia chantunala il resultat chantunal cun
+1 Tar elecziuns e tar votaziuns federalas sco er chantunalas eruescha la chanzlia chantunala il resultat chantunal cun
 
-summar ils resultats da las vischnancas e fa da quai in protocol.
-2 Tar elecziuns e votaziuns en il district è quai chaussa da l'uffizi districtual, tar elecziuns e votaziuns en il circul da l'uffizi
+summar ils resultats da las vischnancas, e fa da quai in protocol.
+2 Tar elecziuns e tar votaziuns en il district è quai chaussa da l'uffizi districtual, tar elecziuns e tar votaziuns en il circul da
 
-cirquital e tar l'elecziun da la presidenta u dal president da la corporaziun regiunala da l'autoritad cumpetenta da la
+l'uffizi cirquital e tar l'elecziun da la presidenta u dal president da la corporaziun regiunala da l'autoritad cumpetenta da la
 corporaziun regiunala.
 Art.
 
 38
 
-Evaluaziun dals resulats
+Evaluaziun dals resultats
 1. votaziuns sur d'ina chaussa
 
-1 In project da votaziun è acceptà sch'il dumber da las vuschs affirmativas è pli grond ch'il dumber da las vuschs
+1 In project da votaziun è acceptà, sch'il dumber da las vuschs affirmativas è pli grond ch'il dumber da las vuschs
 
 negativas. Vuschs vidas e nunvalaivlas na vegnan betg resguardadas.
 2 Sche la constituziun permetta d'acceptar dus projects da votaziun alternativs e sche domadus survegnan dapli vuschs
@@ -715,7 +716,7 @@ Art.
 
 c. decisiun tras la sort
 
-1 Sche pliras persunas han survegnì il medem dumber da vuschs, decida la sort davart l'elecziun u la successiun
+1 Sche pliras persunas han survegnì il medem dumber da vuschs, decida la sort davart l'elecziun u davart la successiun
 
 d'occupar in post. La sort vegn tratga:
 a)
@@ -746,10 +747,10 @@ FINIZIUN DA LA PROCEDURA
 42
 
 Publicaziun
-1. resultat provisori
+1. resultat provisoric
 
-Ils resultats totals provisoris da las votaziuns ed elecziuns chantunalas vegnan publitgads immediatamain tras la
-chanzlia chantunala, quels da las votaziuns ed elecziuns sin plaun districtual e cirquital tras l'uffizi districtual
+Ils resultats totals provisorics da las votaziuns e da las elecziuns chantunalas vegnan publitgads immediatamain tras la
+chanzlia chantunala, quels da las votaziuns e da las elecziuns sin plaun districtual e cirquital tras l'uffizi districtual
 respectivamain tras l'uffizi cirquital e quels da l'elecziun da la presidenta respectivamain dal president da la corporaziun
 regiunala tras l'autoritad cumpetenta da la corporaziun regiunala.
 Art.
@@ -758,19 +759,19 @@ Art.
 
 2. verificaziun dal scrutini
 
-1 Sche la differenza dal resultat total provisori d'ina elecziun u d'ina votaziun che vegn eruì importa tranter l'ultima
+1 Sche la differenza dal resultat total provisoric d'ina elecziun u d'ina votaziun che vegn eruì importa tranter l'ultima
 
 persuna elegida e l'emprima persuna betg elegida respectivamain tranter las vuschs affirmativas e las vuschs negativas
 main che 0,3 pertschient da las vuschs valaivlas consegnadas, sto succeder d'uffizi ina verificaziun dal scrutini.
-2 Dal rest ordinescha tar elecziuns e votaziuns chantunalas la regenza, tar elecziuns e votaziuns sin plaun districtual e
+2 Dal rest ordinescha tar elecziuns e tar votaziuns chantunalas la regenza, tar elecziuns e tar votaziuns sin plaun
 
-cirquital la cumissiun administrativa respectivamain il cussegl cirquital e tar l'elecziun da la presidenta respectivamain dal
-president da la corporaziun regiunala l'autoritad cumpetenta da la corporaziun regiunala ina verificaziun dal scrutini,
-sch'igl existan indizis concrets per irregularitads.
-3 La verificaziun dal scrutini po succeder en in lieu central, tar elecziuns e votaziuns chantunalas tras la chanzlia
+districtual e cirquital la cumissiun administrativa respectivamain il cussegl cirquital e tar l'elecziun da la presidenta
+respectivamain dal president da la corporaziun regiunala l'autoritad cumpetenta da la corporaziun regiunala ina
+verificaziun dal scrutini, sch'igl existan indizis concrets per irregularitads.
+3 La verificaziun dal scrutini po succeder en in lieu central, tar elecziuns e tar votaziuns chantunalas tras la chanzlia
 
-chantunala, tar elecziuns e votaziuns sin plaun districtual e cirquital tras il cussegl districtual respectivamain il cussegl
-cirquital e tar l'elecziun da la presidenta respectivamain dal president da la corporaziun regiunala tras l'autoritad
+chantunala, tar elecziuns e tar votaziuns sin plaun districtual e cirquital tras il cussegl districtual respectivamain tras il
+cussegl cirquital e tar l'elecziun da la presidenta respectivamain dal president da la corporaziun regiunala tras l'autoritad
 cumpetenta da la corporaziun regiunala u – sin dumonda da quests posts – en las vischnancas.
 Art.
 
@@ -780,9 +781,9 @@ Art.
 
 1 Sa basond sin ils protocols da las vischnancas u sin in'eventuala verificaziun dal scrutini vegnan ils resultats totals
 
-consolidads da las elecziuns e votaziuns chantunalas publitgads da la chanzlia chantunala en il fegl uffizial dal chantun
-cun in renviament al dretg da recurs.
-2 Tar elecziuns e votaziuns sin plaun districtual e cirquital succeda la publicaziun tras l'uffizi districtual respectivamain
+consolidads da las elecziuns e da las votaziuns chantunalas publitgads da la chanzlia chantunala en il fegl uffizial dal
+chantun cun in renviament al dretg da recurs.
+2 Tar elecziuns e tar votaziuns sin plaun districtual e cirquital succeda la publicaziun tras l'uffizi districtual respectivamain
 
 cirquital, tar l'elecziun da la presidenta respectivamain dal president da la corporaziun regiunala tras l'autoritad
 cumpetenta da la corporaziun regiunala, e quai mintgamai en l'organ da publicaziun respectiv.
@@ -801,7 +802,7 @@ Art.
 
 Acceptaziun da l'elecziun
 
-1 La persuna che na refusescha betg in'elecziun aifer otg dis suenter la publicaziun uffiziala dal resultat cun ina
+1 La persuna che na refusescha betg in'elecziun entaifer otg dis suenter la publicaziun uffiziala dal resultat cun ina
 
 communicaziun en scrit a la regenza respectivamain a la cumissiun administrativa, al cussegl cirquital u a l'autoritad
 cumpetenta da la corporaziun regiunala, ha acceptà l'elecziun.
@@ -822,13 +823,13 @@ disposiziuns che valan per las elecziuns cumplementaras.
 III.
 Art.
 
-Suspensiun e liberaziun da l'uffizi
+Suspensiun e destituziun da l'uffizi
 48
 
 Cumpetenza, motivs
 
-Il cussegl grond po – cun ina maioritad da trais quarts da las commembras e dals commembers – liberar da l'uffizi ina
-commembra u in commember dal cussegl grond u da la regenza avant la fin da la perioda d'uffizi, sch'ella u el:
+Il cussegl grond po – cun ina maioritad da trais quarts da las commembras e dals commembers – destituir da l'uffizi ina
+commembra u in commember dal cussegl grond u da la regenza avant la fin da la perioda d'uffizi, sch'ella u sch'el:
 a)
 
 ha violà grevamain las obligaziuns d'uffizi, e quai sapientivamain u per greva negligientscha;
@@ -839,7 +840,7 @@ ha pers per pli ditg la qualificaziun per ademplir ses uffizi; u
 
 c)
 
-è vegnì sentenzià en moda legalmain valaivla pervi d'in crim.
+è vegnì sentenzià en moda legalmain valaivla pervia d'in crim.
 
 Art.
 
@@ -848,9 +849,9 @@ Art.
 Procedura
 1. introducziun, instrucziun
 
-1 Il cussegl grond iniziescha d'uffizi u sin denunzia ina procedura da liberaziun da l'uffizi, sch'el survegn
+1 Il cussegl grond iniziescha d'uffizi u sin denunzia ina procedura da destituziun da l'uffizi, sch'el survegn
 
-enconuschientscha d'in motiv da liberaziun da l'uffizi.
+enconuschientscha d'in motiv da destituziun da l'uffizi.
 2 L'instrucziun dal conclus d'iniziaziun, la realisaziun da l'inquisiziun e l'instrucziun da la decisiun finala èn chaussa da la
 
 cumissiun per giustia e segirezza.
@@ -861,19 +862,21 @@ Art.
 2. inquisiziun
 
 1 Ils fatgs ston vegnir eruids d'uffizi.
-2 Las disposiziuns davart ils meds d'inquisiziun, l'obligaziun da cooperar da las persunas participadas, l'attenziun
+2
 
-giuridica e l'invista da las actas tar la procedura en fatgs administrativs en la lescha davart la procedura en fatgs
-administrativs e constituziunals 6 vegnan applitgadas confurm al senn.
+6 Las disposiziuns davart ils meds d'inquisiziun, davart l'obligaziun da cooperar da las persunas participadas, davart
+
+l'attenziun giuridica e davart l'invista da las actas en la lescha davart la giurisdicziun administrativa vegnan applitgadas
+confurm al senn.
 Art.
 
 51
 
 3. suspensiun da l'uffizi
 
-Sch'igl èn avant maun indizis avunda per in motiv da liberaziun da l'uffizi tenor l'artitgel 48, po il cussegl grond concluder
-cun la maioritad da trais quarts da las commembras e dals commembers preventivamain ina suspensiun da l'uffizi, e
-quai cun u senza reducziun u sistida dal salari.
+Sch'igl èn avant maun indizis avunda per in motiv da destituziun da l'uffizi tenor l'artitgel 48, po il cussegl grond
+concluder cun la maioritad da trais quarts da las commembras e dals commembers preventivamain ina suspensiun da
+l'uffizi, e quai cun u senza reducziun u sistida dal salari.
 Art.
 
 52
@@ -884,12 +887,12 @@ Decisiuns ston vegnir motivadas e communitgadas a las persunas pertutgadas en sc
 indicaziun dals meds legals.
 Art.
 
-53
+53 7
 
 5. meds legals
 
-Decisiuns dal cussegl grond che concernan la suspensiun da l'uffizi e la liberaziun da l'uffizi pon vegnir contestadas aifer
-20 dis dapi la communicaziun tar la dretgira administrativa.
+Decisiuns dal cussegl grond che concernan la suspensiun da l'uffizi e la destituziun da l'uffizi pon vegnir contestadas
+entaifer 30 dis dapi la communicaziun tar la dretgira administrativa.
 IV.
 
 Procedura d'iniziativa
@@ -902,7 +905,10 @@ A.
 
 Inoltraziun e reussida
 
-a. Iniziativa dal pievel
+a.
+
+Iniziativa dal pievel
+
 Art.
 
 54
@@ -935,8 +941,8 @@ ils nums e las adressas d'almain set iniziantas ed iniziants da l'iniziativa cun
 f)
 
 il renviament che quella persuna che sa participescha senza autorisaziun ad ina dumonda d'iniziativa u che
-falsifitgescha il resultat d'ina rimnada da suttascripziuns per ina iniziativa dal pievel (art. 282 CP 7 ) u che
-corrumpa u sa lascha corrumper tar ina rimnada da suttascripziuns (art. 281 CP) sa fetschia punibla;
+falsifitgescha il resultat d'ina rimnada da suttascripziuns per ina iniziativa dal pievel (art. 282 CP 8 ) u che
+corrumpa u sa lascha corrumper tar ina rimnada da suttascripziuns (art. 281 CP) sa fetschia chastiabla;
 
 g)
 
@@ -957,7 +963,7 @@ Examinaziun preliminara
 chanzlia chantunala per l'examinaziun preliminara formala.
 2 Suenter avair tadlà il comité d'iniziativa decretescha la chanzlia chantunala las midadas necessarias, sch'il titel da
 
-l'iniziativa u la furma da la glista da suttascripziun na correspunda betg a las prescripziuns legalas.
+l'iniziativa u sche la furma da la glista da suttascripziun na correspunda betg a las prescripziuns legalas.
 Art.
 
 56
@@ -982,7 +988,7 @@ supplementarmain sia suttascripziun cun agen maun.
 2 Persunas cun dretg da votar che n'èn betg ablas da scriver pon laschar inscriver lur num tras ina persuna cun dretg da
 
 votar tenor atgna schelta. Quella agiunta sia atgna suttascripziun al num da la persuna che n'è betg abla da scriver e
-tascha davart il cuntegn da las instrucziuns retschettas.
+tascha davart il cuntegn da las instrucziuns survegnidas.
 3 La persuna cun dretg da votar sto far tut las ulteriuras indicaziuns ch'èn necessarias per constatar sia identitad, sco il
 
 prenum, la data da naschientscha e l'adressa.
@@ -1047,10 +1053,10 @@ Reussida
 
 deponida, sch'ellas èn vegnidas inoltradas ad ura e sch'ellas correspundan a las prescripziuns formalas.
 2 Ella eruescha il dumber total da las suttascripziuns valaivlas.
-3 Nunvalaivlas èn las suttascripziuns sin glistas che na correspundan betg a las pretensiuns dals artitgels 54, 58 alinea 1
+3 Nunvalaivlas èn las suttascripziuns sin glistas che na correspundan betg a las pretensiuns da l'artitgel 54, da l'artitgel
 
-u 60 sco er suttascripziuns da persunas sutsegnadas, da las qualas il dretg da votar n'è betg vegnì attestà u è vegnì
-attestà nunvalaivlamain u nungiustifitgadamain.
+58 alinea 1 u da l'artitgel 60 sco er suttascripziuns da persunas sutsegnadas, da las qualas il dretg da votar n'è betg
+vegnì attestà u è vegnì attestà nunvalaivlamain u nungiustifitgadamain.
 4 La chanzlia chantunala dat in rapport a la regenza davart il resultat da l'examinaziun e fa ina proposta davart la
 
 reussida da l'iniziativa.
@@ -1070,7 +1076,7 @@ da la maioritad absoluta da las commembras e dals commembers dal comité d'inizi
 quala il cussegl grond approvescha, è la retratga permessa fin tar il conclus d'approvaziun.
 3 La retratga sto vegnir communitgada a la chanzlia chantunala per mauns dal cussegl grond.
 
-b)
+b.
 Art.
 
 Iniziativa da vischnancas
@@ -1078,9 +1084,9 @@ Iniziativa da vischnancas
 
 Cumpetenza, premissas formalas
 
-1 Iniziativas da vischnancas vegnan fatgas, uschenavant ch'il dretg da vischnanca na cuntegna nagina regulaziun
+1 Iniziativas da vischnancas vegnan fatgas, uschenavant ch'il dretg communal na cuntegna naginas regulaziuns
 
-divergenta, cun conclus concordants da las suprastanzas communalas. Quests conclus n'èn betg suttamess al
+divergentas, cun conclus concordants da las suprastanzas communalas. Quests conclus n'èn betg suttamess al
 referendum.
 2 Ils conclus ston cuntegnair las suandantas indicaziuns:
 
@@ -1117,7 +1123,7 @@ Art.
 
 Publicaziun
 
-1 Avant la deliberaziun tras las suprastanzas communalas depona la vischnanca responsabla il titel definitiv ed il text da
+1 Avant la deliberaziun tras las suprastanzas communalas depona la vischnanca responsabla il titel ed il text definitiv da
 
 l'iniziativa tar la chanzlia chantunala.
 2 Il titel ed il text da l'iniziativa sco er il num da la vischnanca responsabla vegnan publitgads da la chanzlia chantunala
@@ -1151,7 +1157,7 @@ Retratga da l'iniziativa
 1 Mintga iniziativa da vischnancas po vegnir retratga.
 2 La retratga d'ina iniziativa da vischnancas vala sco concludida, sch'il conclus correspundent vegn retratg dad uschè
 
-bleras vischnancas ch'il quorum necessari da l'artitgel 12 alinea 1 respectivamain 2 da la constituziun chantunala 8 n'è
+bleras vischnancas ch'il quorum necessari da l'artitgel 12 alinea 1 respectivamain 2 da la constituziun chantunala 9 n'è
 betg pli ademplì.
 3 L'artitgel 62 alineas 2 e 3 èn applitgabels confurm al senn.
 
@@ -1165,7 +1171,8 @@ Art.
 
 Tractament en il cussegl grond
 
-Iniziativas ch'èn reussidas suttametta la regenza al cussegl grond ensemen cun sia missiva aifer in onn dapi l'inoltraziun.
+Iniziativas ch'èn reussidas suttametta la regenza al cussegl grond ensemen cun sia missiva entaifer in onn dapi
+l'inoltraziun.
 Art.
 
 69
@@ -1178,7 +1185,7 @@ suttastat al referendum.
 2 Sch'il cussegl grond accepta l'iniziativa e sch'el concluda ina cuntraproposta, ha lieu ina votaziun dal pievel. En las
 
 explicaziuns vegn declerà ch'il cussegl grond prefereschia la cuntraproposta.
-3 Sch'il cussegl grond refusa l'iniziativa cun u senza cuntraproposta, ha lieu ina votaziun dal pievel.
+3 Sch'il cussegl grond refusescha l'iniziativa cun u senza cuntraproposta, ha lieu ina votaziun dal pievel.
 
 Art.
 
@@ -1187,7 +1194,9 @@ Art.
 Iniziativas d'interess general
 1. votaziun dal pievel
 
-1 Sch'il cussegl grond refusa ina iniziativa d'interess general cun u senza cuntraproposta, ha lieu ina votaziun dal pievel.
+1 Sch'il cussegl grond refusescha ina iniziativa d'interess general cun u senza cuntraproposta, ha lieu ina votaziun dal
+
+pievel.
 2 Sch'il cussegl grond accepta ina iniziativa e sch'el concluda ina cuntraproposta, ha lieu ina votaziun dal pievel. En las
 
 explicaziuns vegn declerà ch'il cussegl grond prefereschia la cuntraproposta.
@@ -1200,14 +1209,14 @@ Art.
 
 2. execuziun
 
-1 Sch'il pievel u il cussegl grond approvescha ina iniziativa d'interess general, suttametta la regenza aifer in onn dapi
+1 Sch'il pievel u sch'il cussegl grond approvescha ina iniziativa d'interess general, suttametta la regenza entaifer in onn
 
-l'approvaziun in sboz elavurà al cussegl grond.
+dapi l'approvaziun in sboz elavurà al cussegl grond.
 2 Sch'il cussegl grond accepta il sboz senza cuntraproposta, vala quel sco in agen conclus che suttastat al referendum.
 3 Sch'il cussegl grond accepta il sboz e sch'el concluda ina cuntraproposta, ha lieu ina votaziun dal pievel. En
 
 l'explicaziun vegn declerà ch'il cussegl grond prefereschia la cuntraproposta.
-4 Sch'il cussegl grond refusa il sboz cun u senza cuntraproposta, ha lieu ina votaziun dal pievel.
+4 Sch'il cussegl grond refusescha il sboz cun u senza cuntraproposta, ha lieu ina votaziun dal pievel.
 
 Art.
 
@@ -1228,16 +1237,17 @@ Vulais Vus acceptar la cuntraproposta dal cussegl grond?
 
 3.
 
-En cas che tant l'iniziativa/il sboz sco er la cuntraproposta vegnan acceptadas/acceptads:
+En cas che tant l'iniziativa/il sboz sco er la cuntraproposta vegnan acceptadas respectivamain acceptads:
 Duai l'iniziativa/il sboz u la cuntraproposta entrar en vigur?
 
 2 La maioritad absoluta vegn eruida separadamain per mintga dumonda. Dumondas betg respundidas na vegnan betg
 
 resguardadas latiers.
-3 Sche tant l'iniziativa/il sboz sco er la cuntraproposta vegnan acceptadas/ acceptads, decida il resultat da la terza
+3 Sche tant l'iniziativa/il sboz sco er la cuntraproposta vegnan acceptadas respectivamain acceptads, decida il resultat da
 
-dumonda. En vigur entra quel project che cuntanscha dapli vuschs tar questa dumonda.
-4 Sche l'iniziativa/il sboz e la cuntraproposta cuntanschan latiers medemamain bleras vuschs, vala quella proposta sco
+la terza dumonda. En vigur entra quel project che cuntanscha dapli vuschs tar questa dumonda.
+
+4 Sche l'iniziativa/il sboz e la cuntraproposta cuntanschan latiers medem bleras vuschs, vala quella proposta sco
 
 acceptada che:
 a)
@@ -1269,7 +1279,7 @@ Art.
 Iniziativa en chaussas cirquitalas
 
 Las disposiziuns per il dretg d'iniziativa en las vischnancas valan confurm al senn per ils circuls. Circuls, en ils quals n'è
-betg cumpetenta la radunanza cirquitala per votaziuns sur d'ina chaussa, han en quel cas il medem status giuridic sco
+betg cumpetenta la radunanza cirquitala per votaziuns sur d'ina chaussa, han en quest cas il medem status giuridic sco
 las vischnancas senza radunanza communala.
 Art.
 
@@ -1277,17 +1287,17 @@ Art.
 
 Iniziativa en vischnancas cun radunanza communala
 
-1 Ina iniziativa en furma d'ina proposta generala po
+1 Ina iniziativa en furma d'ina proposta generala po:
 
 a)
 
-vegnir inoltrada d'almain in quart da las persunas cun dretg da votar sco iniziativa a la suprastanza communala u
+vegnir inoltrada d'almain in quart da las persunas cun dretg da votar sco iniziativa a la suprastanza communala; u
 
 b)
 
 vegnir declerada da la radunanza communala, sin proposta d'ina persuna cun dretg da votar, sco moziun relevanta.
 
-2 La suprastanza communala sto suttametter a la proxima radunanza communala ordinaria, il pli tard aifer in onn, ina
+2 La suprastanza communala sto suttametter a la proxima radunanza communala ordinaria, il pli tard entaifer in onn, ina
 
 proposta elavurada, ina expertisa ed eventualmain ina cuntraproposta davart ina fatschenta che croda en sia
 cumpetenza.
@@ -1297,22 +1307,22 @@ Art.
 
 Iniziativa en vischnancas senza radunanza communala
 
-1 En vischnancas senza radunanza communala po l'iniziativa vegnir inoltrada tar la suprastanza communala d'almain 15
+1 En vischnancas senza radunanza communala po l'iniziativa vegnir inoltrada tar la suprastanza communala tras almain
 
-pertschient da las persunas cun dretg da votar.
+15 pertschient da las persunas cun dretg da votar.
 2 Sche l'iniziativa cuntegna ina proposta generala che croda en la cumpetenza dal pievel, sto la suprastanza communala
 
-la suttametter aifer in onn dapi l'inoltraziun ensemen cun in'expertisa ed eventualmain ina cuntraproposta a la votaziun
-dal pievel. Sche la predeliberaziun da l'iniziativa è l'emprim chaussa dal cussegl communal, importa il termin in onn e
-mez.
-3 Sche la suprastanza communala u il cussegl communal, en cas che la predeliberaziun è sia chaussa, approvescha
+la suttametter entaifer in onn dapi l'inoltraziun ensemen cun in'expertisa ed eventualmain cun ina cuntraproposta a la
+votaziun dal pievel. Sche la predeliberaziun da l'iniziativa è l'emprim chaussa dal cussegl communal, importa il termin in
+onn e mez.
+3 Sche la suprastanza communala u sch'il cussegl communal, en cas che la predeliberaziun è sia chaussa, approvescha
 
 l'iniziativa, na vegn betg fatga la votaziun dal pievel.
-4 Sch'il pievel u la suprastanza communala respectivamain il cussegl communal approvescha ina iniziativa, elavurescha
+4 Sch'il pievel u sche la suprastanza communala respectivamain sch'il cussegl communal approvescha ina iniziativa,
 
-la suprastanza communala – sa basond sin quella dumonda d'iniziativa – ina proposta. Questa proposta sto vegnir
-suttamessa al pievel aifer in onn u, sche la preparaziun è chaussa d'in cussegl communal, aifer in onn e mez dapi
-l'approvaziun cun in'expertisa ed eventualmain cun ina cuntraproposta a la votaziun.
+elavurescha la suprastanza communala – sa basond sin quella dumonda d'iniziativa – ina proposta. Questa proposta sto
+vegnir suttamessa al pievel entaifer in onn u, sche la preparaziun è chaussa d'in cussegl communal, entaifer in onn e
+mez dapi l'approvaziun cun in'expertisa ed eventualmain cun ina cuntraproposta a la votaziun.
 Art.
 
 77
@@ -1338,8 +1348,8 @@ Art.
 Publicaziun
 
 Las leschas ed ils conclus dal cussegl grond ch'èn suttamess al referendum facultativ ston vegnir publitgads en il fegl
-uffizial dal chantun suenter la sessiun dal cussegl grond. La publicaziun renviescha al referendum facultativ sco er a la
 
+uffizial dal chantun suenter la sessiun dal cussegl grond. La publicaziun renviescha al referendum facultativ sco er a la
 scadenza dal termin per il referendum.
 Art.
 
@@ -1366,8 +1376,8 @@ la dumonda per manar tras ina votaziun dal pievel davart questa lescha u quest c
 d)
 
 il renviament che quella persuna che sa participescha senza autorisaziun ad in referendum u che falsifitgescha il
-resultat d'ina rimnada da suttascripziuns per in referendum (artitgel 282 CP 9 ) u che corrumpa u sa lascha
-corrumper tar ina rimnada da suttascripziuns (artitgel 281 CP) sa fetschia punibla.
+resultat d'ina rimnada da suttascripziuns per in referendum (artitgel 282 CP 10 ) u che corrumpa u sa lascha
+corrumper tar ina rimnada da suttascripziuns (artitgel 281 CP) sa fetschia chastiabla.
 
 Art.
 
@@ -1375,15 +1385,15 @@ Art.
 
 Prescripziuns cumplementaras
 
-Las disposiziuns che valan per l'iniziativa dal pievel davart la suttascripziun (art. 57), las attestaziuns dal dretg da votar
-(art. 58) e la refusa da las attestaziuns (art. 59) valan confurm al senn er per il referendum dal pievel.
+Las disposiziuns che valan per l'iniziativa dal pievel davart la suttascripziun (art. 57), davart las attestaziuns dal dretg da
+votar (art. 58) e davart la refusa da las attestaziuns (art. 59) valan confurm al senn er per il referendum dal pievel.
 Art.
 
 81
 
 Inoltraziun, exclusiun, retratga
 
-1 Las glistas da suttascripziun ston vegnir inoltradas tuttas ensemen a la chanzlia chantunala aifer 90 dis suenter la
+1 Las glistas da suttascripziun ston vegnir inoltradas tuttas ensemen a la chanzlia chantunala entaifer 90 dis suenter la
 
 publicaziun da la lescha u dal conclus en il fegl uffizial dal chantun. Cun l'inoltraziun è terminada la rimnada da
 suttascripziuns.
@@ -1425,9 +1435,9 @@ Art.
 
 Nunreussida
 
-Sch'i na vegn betg profità d'in referendum u sch'i vegn profità d'in referendum nunvalaivel per manar tras ina votaziun dal
-pievel, declera la regenza ch'il conclus saja entrà en vigur legala. Questa decisiun sto vegnir publitgada en il fegl uffizial
-dal chantun.
+Sch'i na vegn betg fatg in referendum u sch'i vegn fatg in referendum nunvalaivel per manar tras ina votaziun dal pievel,
+declera la regenza ch'il conclus saja entrà en vigur legala. Questa decisiun sto vegnir publitgada en il fegl uffizial dal
+chantun.
 
 2.
 Art.
@@ -1438,20 +1448,20 @@ REFERENDUM DA VISCHNANCAS
 Publicaziun
 
 Las disposiziuns davart la publicaziun uffiziala da las leschas e dals conclus dal cussegl grond (art. 78) che valan per il
-referendum dal pievel vegnan er applitgadas confurm al senn per il referendum da vischnancas.
 
+referendum dal pievel vegnan applitgadas confurm al senn er per il referendum da vischnancas.
 Art.
 
 86
 
 Cumpetenza, premissas formalas
 
-1 Referendums da vischnancas tenor l'artitgel 17 da la constituziun chantunala vegnan fatgs, uschenavant ch'il dretg da
+1 Referendums da vischnancas tenor l'artitgel 17 da la constituziun chantunala vegnan fatgs, uschenavant ch'il dretg
 
-vischnanca na cuntegna nagina regulaziun divergenta, cun conclus concordants da las suprastanzas communalas.
+communal na cuntegna naginas regulaziuns divergentas, cun conclus concordants da las suprastanzas communalas.
 2 Il conclus da la suprastanza communala sto cuntegnair la lescha u il conclus dal cussegl grond, cunter la quala u cunter
 
-il qual vegn profità dal referendum, sco er la designaziun da la vischnanca responsabla.
+il qual vegn fatg in referendum, sco er la designaziun da la vischnanca responsabla.
 Art.
 
 87
@@ -1460,7 +1470,7 @@ Inoltraziun, retratga
 
 1 Il referendum, ils conclus communals sco er ils extracts correspundents dals protocols ston vegnir inoltrads da la
 
-vischnanca responsabla a la chanzlia chantunala aifer 90 dis suenter la publicaziun da la lescha u dal conclus dal
+vischnanca responsabla a la chanzlia chantunala entaifer 90 dis suenter la publicaziun da la lescha u dal conclus dal
 cussegl grond en il fegl uffizial dal chantun.
 2 In referendum na po betg vegnir retratg.
 
@@ -1482,16 +1492,16 @@ Art.
 
 Votaziun dal pievel
 
-Sch'il referendum è reussì, vegnan las regulaziuns davart l'ordinaziun e la realisaziun da la votaziun dal pievel (art. 83)
-che valan per il referendum dal pievel applitgadas confurm al senn.
+Sch'il referendum è reussì, vegnan las regulaziuns davart l'ordinaziun e davart la realisaziun da la votaziun dal pievel
+(art. 83) che valan per il referendum dal pievel applitgadas confurm al senn.
 Art.
 
 90
 
 Nunreussida
 
-Sch'i na vegn betg profità dal referendum u sch'i vegn profità d'in referendum nunvalaivel, sa drizza l'ulteriura procedura
-tenor las regulaziuns che valan per il referendum dal pievel (art. 84).
+Sch'i na vegn betg fatg in referendum u sch'i vegn fatg in referendum nunvalaivel, sa drizza l'ulteriura procedura tenor
+las regulaziuns che valan per il referendum dal pievel (art. 84).
 
 3.
 Art.
@@ -1503,7 +1513,7 @@ Procedura
 
 La publicaziun uffiziala da las leschas urgentas, las premissas formalas dal referendum sco er l'inoltraziun, l'exclusiun da
 la retratga e la reussida dal referendum sa drizzan tenor las disposiziuns che valan per il referendum dal pievel
-respectivamain da vischnancas (art. 78 – art. 90).
+respectivamain da vischnancas (art. 78 – 90).
 Art.
 
 92
@@ -1523,8 +1533,8 @@ Art.
 
 Nunreussida
 
-Sch'i na vegn betg profità dal referendum u sch'i vegn profità d'in referendum nunvalaivel, resta la lescha ch'è vegnida
-declerada sco urgenta en vigur ed i succeda ina publicaziun uffiziala correspundenta.
+Sch'i na vegn betg fatg in referendum u sch'i vegn fatg in referendum nunvalaivel, resta la lescha ch'è vegnida declerada
+sco urgenta en vigur ed i succeda ina publicaziun uffiziala correspundenta.
 VI.
 Art.
 
@@ -1533,11 +1543,12 @@ Procedura da petiziun
 
 Petiziun
 
-1 Petiziuns tenor l'artitgel 33 da la constituziun federala 10 ston vegnir inoltradas en scrit.
-2 Sche l'inoltraziun n'è betg cuntraria a l'urden tenor la furma ed il cuntegn, prenda l'autoritad dumandada in conclus
+1 Petiziuns tenor l'artitgel 33 da la constituziun federala 11 ston vegnir inoltradas en scrit.
+2 Sche l'inoltraziun n'è betg cuntraria a l'urden tenor la furma e tenor il cuntegn, prenda l'autoritad dumandada in conclus
 
 davart la dumonda, sche ed eventualmain co ch'ella vul dar suatientscha a l'inoltraziun. Cas cuntrari prenda ella
 sulettamain enconuschientscha da l'inoltraziun.
+
 3 Las persunas che han inoltrà ina petiziun ston vegnir orientadas en furma cunvegnenta davart il tractament da
 
 l'inoltraziun.
@@ -1555,25 +1566,25 @@ Recurs
 
 a)
 
-pervi da la violaziun dal dretg da votar tenor ils artitgels 3 e 5 sco er ils artitgels 58, 59 ed 80 (recurs cunter il dretg
-da votar);
+pervia da la violaziun dal dretg da votar tenor ils artitgels 3 e 5 sco er tenor ils artitgels 58, 59 ed 80 (recurs cunter il
+dretg da votar);
 
 b)
 
-pervi dad irregularitads tar la preparaziun u l'execuziun da votaziuns chantunalas e da las elecziuns dal cussegl
-dals chantuns (recurs d'elecziun e da votaziun);
+pervia dad irregularitads tar la preparaziun u tar l'execuziun da votaziuns chantunalas e d'elecziuns dal cussegl dals
+chantuns (recurs d'elecziun e da votaziun);
 
 c)
 
 cunter la decisiun da la chanzlia chantunala concernent la midada dal titel d'ina iniziativa u da la furma da la glista
 da suttascripziun.
 
-2 Tar il cussegl grond po vegnir fatg recurs pervi da la violaziun dal dretg da votar e pervi dad irregularitads tar la
+2 Tar il cussegl grond po vegnir fatg recurs pervia da la violaziun dal dretg da votar e pervia dad irregularitads tar la
 
-preparaziun u l'execuziun da las elecziuns dal cussegl grond.
-3 Tar la cumissiun cumpetenta dal cussegl grond po vegnir fatg recurs pervi da la violaziun dal dretg da votar e pervi dad
+preparaziun u tar l'execuziun da las elecziuns dal cussegl grond.
+3 Tar la cumissiun cumpetenta dal cussegl grond po vegnir fatg recurs pervia da la violaziun dal dretg da votar e pervia
 
-irregularitads tar la preparaziun u l'execuziun da las elecziuns da la regenza.
+dad irregularitads tar la preparaziun u tar l'execuziun da las elecziuns da la regenza.
 Art.
 
 96
@@ -1588,8 +1599,9 @@ Art.
 
 Termin
 
-Ils recurs a las instanzas tenor l'artitgel 95 ston vegnir inoltrads tar la chanzlia chantunala aifer trais dis dapi la scuverta
-dal motiv da recurs, il pli tard però il terz di suenter la publicaziun uffiziala dals resultats d'ina elecziun u d'ina votaziun.
+Ils recurs a las instanzas tenor l'artitgel 95 ston vegnir inoltrads tar la chanzlia chantunala entaifer trais dis dapi la
+scuverta dal motiv da recurs, il pli tard però il terz di suenter la publicaziun uffiziala dals resultats d'ina elecziun u d'ina
+votaziun.
 Art.
 
 98
@@ -1597,8 +1609,9 @@ Art.
 Acta da recurs
 
 1 L'acta da recurs sto cuntegnair ina proposta ed ina curta motivaziun.
-2 L'acta da recurs sto vegnir suttascritta da la persuna recurrenta u da sia represchentanta u da ses represchentant.
+2 L'acta da recurs sto vegnir suttascritta da la persuna recurrenta u da sia represchentanta respectivamain da ses
 
+represchentant.
 Art.
 
 99
@@ -1615,37 +1628,42 @@ Decisiun
 1 Sche l'instanza da recurs constatescha – sin recurs u d'uffizi – irregularitads, prenda ella, sche pussaivel avant la fin da
 
 la procedura d'elecziun u da votaziun, las ordinaziuns necessarias per eliminar quellas irregularitads.
-2 Sch'igl èn avant maun irregularitads ch'èn stadas adattadas – pervi da lur gener u pervi da lur dimensiun – d'influenzar
+2 Sch'igl èn avant maun irregularitads ch'èn stadas adattadas – pervia da lur gener u pervia da lur dimensiun –
 
-decisivamain il resultat, curregia l'instanza da recurs il resultat u annullescha l'elecziun u la votaziun.
-2 L'instanza da recurs refusa recurs senza in'examinaziun pli detagliada, sche las irregularitads crititgadas n'èn betg
+d'influenzar decisivamain il resultat, curregia l'instanza da recurs il resultat u annullescha l'elecziun u la votaziun.
+3 L'instanza da recurs refusescha recurs senza in'examinaziun pli detagliada, sche las irregularitads crititgadas n'èn betg
 
-stadas en cas – ni pervi da lur gener, ni pervi da lur dimensiun – d'influenzar decisivamain il resultat da l'elecziun u da la
-votaziun.
+stadas en cas – ni pervia da lur gener ni pervia da lur dimensiun – d'influenzar decisivamain il resultat da l'elecziun u da
+la votaziun.
 Art.
 
 101
 
 Ulteriuras prescripziuns da procedura
 
-1 Tar proceduras davart recurs cunter il dretg da votar e recurs d'elecziun e da votaziun na vegnan ni incassads custs da
+1 Tar proceduras davart recurs cunter il dretg da votar e davart recurs d'elecziun e da votaziun na vegnan ni incassads
 
-procedura ni concedidas indemnisaziuns a las parts litigiantas. Excepids da la liberaziun dals custs èn recurs fatgs
+custs da procedura ni concedidas indemnisaziuns da partida. Exceptads da la liberaziun dals custs èn recurs fatgs
 aposta u recurs targlinants.
-2 Dal rest èn applitgablas las prescripziuns da la lescha davart la procedura en fatgs administrativs e constituziunals,
+2
 
-uschenavant che quai è cumpatibel cun la natira speziala da la procedura d'elecziun e da votaziun.
+12 Dal rest èn applitgablas las prescripziuns da la lescha davart la giurisdicziun administrativa, uschenavant che quai è
+
+cumpatibel cun la natira speziala da la procedura d'elecziun e da votaziun.
 Art.
 
 102
 
 Recurs tar la dretgira administrativa
 
-1 Cunter decisiuns da la regenza, dal cussegl grond e da la cumissiun dal cussegl grond cumpetenta sco er da las
+1 Cunter decisiuns da la regenza, dal cussegl grond e da la cumissiun cumpetenta dal cussegl grond sco er da las
 
 autoritads da las corporaziuns regiunalas, dals districts, dals circuls e da las vischnancas po vegnir recurrì tar la dretgira
-administrativa pervi da violaziun da dretgs politics.
-2 La procedura sa drizza tenor la lescha davart la giurisdicziun administrativa en il chantun Grischun 11 .
+
+administrativa pervia da violaziun da dretgs politics.
+2
+
+13 La procedura sa drizza tenor la lescha davart la giurisdicziun administrativa 14 .
 
 Art.
 
@@ -1657,7 +1675,7 @@ Disposiziuns penalas
 
 violeschan intenziunadamain u per greva negligientscha obligaziuns ch'èn lur incumbensa tenor questa lescha u tenor
 las disposiziuns executivas, vegnan chastiads cun multa.
-2 La persecuziun ed il giudicament da la cuntravenziun sa drizzan tenor la procedura penala 12 .
+2 La persecuziun ed il giudicament da la cuntravenziun sa drizzan tenor la procedura penala 15 .
 
 VIII.
 
@@ -1670,22 +1688,22 @@ Art.
 Execuziun
 1. regenza
 
-La regenza relascha las disposiziuns executivas necessarias, spezialmain concernent il manar il register electoral,
-l'ordinaziun e la realisaziun (votaziun, dumbraziun da las vuschs, annunzia dals resultats) da las elecziuns e da las
-votaziuns sco er concernent il dretg d'iniziativa e da referendum.
+La regenza relascha las disposiziuns executivas necessarias, spezialmain concernent la gestiun dal register electoral,
+l'ordinaziun e la realisaziun da las elecziuns e da las votaziuns (votaziun, dumbraziun da las vuschs, annunzia dals
+resultats) sco er concernent il dretg d'iniziativa e da referendum.
 Art.
 
 105
 
 2. circuls
 
-1 Ils circuls reglan la procedura per elecziuns e votaziuns en chaussas cirquitalas, uschenavant che questa lescha e la
+1 Ils circuls reglan la procedura per elecziuns e per votaziuns en chaussas cirquitalas, uschenavant che questa lescha e
 
-regenza na disponan nagut.
+la regenza na disponan nagut.
 2 Circuls che cumpiglian mo ina vischnanca pon disponer che las cumpetenzas, che cumpetan tenor questa lescha en la
 
-procedura da la votaziun a l'urna a las autoritads communalas, vegnian exequidas en chaussas cirquitalas dal tut u
-parzialmain da las autoritads cirquitalas.
+procedura da la votaziun a l'urna a las autoritads communalas, vegnian exequidas en chaussas cirquitalas dal tuttafatg u
+per part da las autoritads cirquitalas.
 Art.
 
 106
@@ -1693,7 +1711,7 @@ Art.
 3. vischnancas
 
 Las vischnancas relaschan las disposiziuns cumplementaras necessarias per lur territori davart la procedura per
-elecziuns e votaziuns en chaussas chantunalas ed en chaussas cirquitalas.
+elecziuns e per votaziuns en chaussas chantunalas ed en chaussas cirquitalas.
 Art.
 
 107
@@ -1709,14 +1727,14 @@ Art.
 Aboliziun dal dretg vertent
 
 Cun l'entrada en vigur da questa lescha vegn abolida la lescha davart il diever dals dretgs politics en il chantun Grischun
-dals 7 d'october 1962 13 .
+dals 7 d'october 1962 16 .
 Art.
 
 109
 
-Disposiziuns transitorias
+Disposiziuns transitoricas
 
-Questa lescha vala er per proceduras pendentas. Sche l'autoritad u il post da l'administraziun s'occupa gia d'in cas,
+Questa lescha vala er per proceduras pendentas. Sche l'autoritad u sch'il post da l'administraziun s'occupa gia d'in cas,
 resta sia cumpetenza.
 Art.
 
@@ -1725,7 +1743,7 @@ Art.
 Referendum ed entrada en vigur
 
 1 Questa lescha è suttamessa al referendum facultativ.
-2 Ella vegn messa en vigur da la regenza 14 suenter l'approvaziun tras la confederaziun 15 .
+2 Ella vegn messa en vigur da la regenza 17 suenter l'approvaziun tras la confederaziun 18 .
 
 annotaziun finala
 1
@@ -1750,41 +1768,57 @@ CS 161.5
 
 6
 
-DG 370.500
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3308; entrà en vigur il
+1. da schaner 2007
 
 7
 
-CS 311.0
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3308; entrà en vigur il
+1. da schaner 2007
 
 8
 
-DG 110.100
+CS 311.0
 
 9
 
-CS 311.0
+DG 110.100
 
 10
 
-CS 101
+CS 311.0
 
 11
 
-DG 370.100
+CS 101
 
 12
 
-DG 370.500
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3308; entrà en vigur il
+1. da schaner 2007
 
 13
 
-CUL 1962, 185 e midadas tenor ils registers da la CUL
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3308; entrà en vigur il
+1. da schaner 2007
 
 14
+
+DG 370.100
+
+15
+
+DG 350.000
+
+16
+
+CUL 1962, 185 e midadas tenor ils registers da la CUL
+
+17
 
 il termin da referendum è scadì ils 21 da settember 2005 senza esser vegnì duvrà; messa en vigur cun CR dals 25
 d'october 2005 per il 1. da schaner 2006
 
-15
+18
 
 approvada da la chanzlia federala ils 5 d'october 2005

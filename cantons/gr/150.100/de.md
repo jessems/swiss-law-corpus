@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "150.100"
 title: "Gesetz über die politischen Rechte im Kanton Graubünden"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/50405/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50407/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9525"
 format: "pdf"
 ---
@@ -735,10 +735,10 @@ Art.
 ABSCHLUSS DES VERFAHRENS
 42
 
-Veröffentlichung
-1. Vorläufiges Ergebnis
+Veröffentlichung 1. Vorläufiges Ergebnis
 
 Die vorläufigen Gesamtergebnisse der kantonalen Wahlen und Abstimmungen werden von der Standeskanzlei, jene der
+
 Wahlen und Abstimmungen auf Bezirks- und Kreisebene vom Bezirksamt beziehungsweise Kreisamt, und jene der Wahl
 der Präsidentin beziehungsweise des Präsidenten des Regionalverbandes von der zuständigen Verbandsbehörde
 unverzüglich öffentlich bekanntgegeben.
@@ -852,10 +852,11 @@ Art.
 2. Untersuchung
 
 1 Der Sachverhalt ist von Amtes wegen zu ermitteln.
-2 Die Bestimmungen über die Untersuchungsmittel, die Mitwirkungspflicht der Beteiligten, das rechtliche Gehör und die
 
-Akteneinsicht zum Verfahren in Verwaltungssachen im Gesetz über das Verfahren in Verwaltungs- und
-Verfassungssachen 6 finden sinngemäss Anwendung.
+6 Die Bestimmungen über die Untersuchungsmittel, die Mitwirkungspflicht der Beteiligten, das rechtliche Gehör und die
+Akteneinsicht im Verwaltungsrechtspflegegesetz finden sinngemäss Anwendung.
+2
+
 Art.
 
 51
@@ -874,11 +875,11 @@ Entscheide sind zu begründen und den Betroffenen schriftlich sowie mit einer Re
 eröffnen.
 Art.
 
-53
+53 7
 
 5. Rechtsmittel
 
-Entscheide des Grossen Rates betreffend Amtseinstellung und Amtsenthebung können innert 20 Tagen seit der
+Entscheide des Grossen Rates betreffend Amtseinstellung und Amtsenthebung können innert 30 Tagen seit der
 Mitteilung beim Verwaltungsgericht angefochten werden.
 IV.
 
@@ -928,7 +929,7 @@ die Namen und Adressen von mindestens sieben stimmberechtigten Urhebern der Init
 f)
 
 den Hinweis, dass sich strafbar macht, wer unbefugt an einem Initiativbegehren teilnimmt oder das Ergebnis einer
-Unterschriftensammlung für eine Volksinitiative fälscht (Art. 282 StGB) 7 oder wer bei der Unterschriftensammlung
+Unterschriftensammlung für eine Volksinitiative fälscht (Art. 282 StGB) 8 oder wer bei der Unterschriftensammlung
 besticht oder sich bestechen lässt (Art. 281 StGB),
 
 g)
@@ -950,6 +951,7 @@ formellen Vorprüfung ein.
 2 Nach Anhörung des Initiativkomitees verfügt die Standeskanzlei die nötigen Änderungen, wenn der Titel der Initiative
 
 oder die Form der Unterschriftenliste nicht den gesetzlichen Vorschriften entspricht.
+
 Art.
 
 56
@@ -1041,7 +1043,6 @@ worden ist.
 4 Die Standeskanzlei erstattet der Regierung über das Prüfungsergebnis Bericht und stellt Antrag über das
 
 Zustandekommen der Initiative.
-
 5 Die Regierung entscheidet, ob die Initiative zustande gekommen ist. Der Beschluss ist im Kantonsamtsblatt zu
 
 veröffentlichen.
@@ -1138,7 +1139,7 @@ Rückzug der Initiative
 2 Der Rückzug einer Gemeindeinitiative gilt als beschlossen, wenn der entsprechende Beschluss von so vielen
 
 Gemeinden zurückgezogen wird, dass das erforderliche Quorum von Artikel 12 Absatz 1 beziehungsweise 2 der
-Kantonsverfassung 8 nicht mehr erfüllt ist.
+Kantonsverfassung 9 nicht mehr erfüllt ist.
 3 Artikel 62 Absätze 2 und 3 sind sinngemäss anwendbar.
 
 B.
@@ -1355,7 +1356,7 @@ das Begehren um Durchführung einer Volksabstimmung über dieses Gesetz oder die
 d)
 
 den Hinweis, dass sich strafbar macht, wer unbefugt an einem Referendum teilnimmt oder das Ergebnis einer
-Unterschriftensammlung für ein Referendum fälscht (Art. 282 StGB) 9 oder wer bei der Unterschriftensammlung
+Unterschriftensammlung für ein Referendum fälscht (Art. 282 StGB) 10 oder wer bei der Unterschriftensammlung
 besticht oder sich bestechen lässt (Art. 281 StGB).
 
 Art.
@@ -1519,7 +1520,7 @@ Petitionsverfahren
 
 Petition
 
-1 Petitionen gemäss Artikel 33 der Bundesverfassung 10) sind schriftlich einzureichen.
+1 Petitionen gemäss Artikel 33 der Bundesverfassung 11) sind schriftlich einzureichen.
 2 Ist die Eingabe nach Form und Inhalt nicht ordnungswidrig, so fasst die angegangene Behörde einen Beschluss
 
 darüber, ob und gegebenenfalls wie sie ihr Folge leisten will. Andernfalls nimmt sie lediglich von ihrem Eingang
@@ -1620,9 +1621,11 @@ Weitere Verfahrensvorschriften
 
 noch Parteientschädigungen zugesprochen. Von der Kostenbefreiung ausgenommen sind mutwillige und trölerische
 Beschwerden.
-2 Im Übrigen sind die Vorschriften des Gesetzes über das Verfahren in Verwaltungs- und Verfassungssachen
+2
 
-anwendbar, soweit dies mit der besonderen Natur des Wahl- und Abstimmungsverfahrens vereinbar ist.
+12 Im Übrigen sind die Vorschriften des Verwaltungsrechtspflegegesetzes anwendbar, soweit dies mit der besonderen
+
+Natur des Wahl- und Abstimmungsverfahrens vereinbar ist.
 Art.
 
 102
@@ -1633,7 +1636,9 @@ Weiterzug ans Verwaltungsgericht
 
 der Regionalverbände, Bezirke, Kreise und Gemeinden unterliegen der Beschwerde wegen Verletzung von politischen
 Rechten an das Verwaltungsgericht.
-2 Das Verfahren richtet sich nach dem Gesetz über die Verwaltungsgerichtsbarkeit im Kanton Graubünden 11 .
+2
+
+13 Das Verfahren richtet sich nach dem Verwaltungsrechtspflegegesetz 14 .
 
 Art.
 
@@ -1645,7 +1650,7 @@ Strafbestimmungen
 
 Pflichten verletzen, welche ihnen gemäss diesem Gesetz oder gemäss den Ausführungsbestimmungen obliegen,
 werden mit Busse bestraft.
-2 Die Verfolgung und Beurteilung der Widerhandlungen richten sich nach der Strafprozessordnung 12 .
+2 Die Verfolgung und Beurteilung der Widerhandlungen richten sich nach der Strafprozessordnung 15 .
 
 VIII.
 
@@ -1697,7 +1702,7 @@ Art.
 Aufhebung bisherigen Rechts
 
 Mit In-Kraft-Treten dieses Gesetzes wird das Gesetz über die Ausübung der politischen Rechte im Kanton Graubünden
-vom 7. Oktober 1962 13 aufgehoben.
+vom 7. Oktober 1962 16 aufgehoben.
 Art.
 
 109
@@ -1713,7 +1718,7 @@ Art.
 Referendum und In-Kraft-Treten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Es wird nach der Genehmigung durch den Bund 14 von der Regierung in Kraft 15 gesetzt.
+2 Es wird nach der Genehmigung durch den Bund 17 von der Regierung in Kraft 18 gesetzt.
 
 Endnoten
 1
@@ -1738,41 +1743,57 @@ SR 161.5
 
 6
 
-BR 370.500
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3308, am 1. Januar 2007
+in Kraft getreten.
 
 7
 
-SR 311.0
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3308, am 1. Januar 2007
+in Kraft getreten.
 
 8
 
-BR 110.100
+SR 311.0
 
 9
 
-SR 311.0
+BR 110.100
 
 10
 
-SR 101
+SR 311.0
 
 11
 
-BR 370.100
+SR 101
 
 12
 
-BR 370.500
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3308, am 1. Januar 2007
+in Kraft getreten.
 
 13
 
-AGS 1962, 185 und Änderungen gemäss Registern zur AGS
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3308, am 1. Januar 2007
+in Kraft getreten.
 
 14
 
-Von der Bundeskanzlei am 5. Oktober 2005 genehmigt
+BR 370.100
 
 15
+
+BR 350.000
+
+16
+
+AGS 1962, 185 und Änderungen gemäss Registern zur AGS
+
+17
+
+Von der Bundeskanzlei am 5. Oktober 2005 genehmigt
+
+18
 
 Die Referendumsfrist am 21. September 2005 unbenutzt abgelaufen. Mit RB vom 25. Oktober 2005 auf den 1. Januar
 2006 in Kraft gesetzt.
