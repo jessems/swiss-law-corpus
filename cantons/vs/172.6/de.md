@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.6"
 title: "Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/97087/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/97088/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19105"
 format: "pdf"
 ---
@@ -15,6 +15,7 @@ format: "pdf"
 Gesetz
 über das Verwaltungsverfahren und die Verwaltungsrechtspflege
 vom 6. Oktober 1976
+______________________________________________________________
 
 Der Grosse Rat des Kantons Wallis
 eingesehen den Artikel 65 der Kantonsverfassung;
@@ -193,7 +194,8 @@ endigt die Frist am nächsten Werktag.
 Eingaben, die den Poststempel des letzten Tages der Frist tragen, gelten als
 fristgerecht eingereicht.
 4
-Im übrigen sind die Bestimmungen des Obligationenrechts (Art. 77 ff.) anwendbar.
+Im übrigen sind die Bestimmungen des Obligationenrechts (Art. 77 ff.)
+anwendbar.
 
 172.6
 -5-
@@ -222,7 +224,8 @@ Mitwirkung
 Die Parteien sind verpflichtet, an der Feststellung des Sachverhalts mitzuwirken:
 a) in einem Verfahren, das sie durch ihr Begehren einleiten;
 b) in einem andern Verfahren, soweit sie darin selbständige Begehren stellen;
-c) soweit ihnen nach Gesetz eine weitergehende Auskunfts- oder Offenbarungspflicht obliegt.
+c) soweit ihnen nach Gesetz eine weitergehende Auskunfts- oder
+Offenbarungspflicht obliegt.
 2
 Wenn ein Verfahren nicht im öffentlichen Interesse liegt und die Partei ihre
 Mitarbeit verweigert, teilt ihr die Behörde mit, dass der Entscheid aufgrund der
@@ -243,11 +246,11 @@ Eine förmliche Zeugeneinvernahme ist gegeben, wenn der Zeuge auf das
 Recht der Zeugnisverweigerung aufmerksam gemacht, zur wahrheitsgemässen
 Aussage ermahnt und auf die strafrechtlichen Folgen des falschen Zeugnisses
 gemäss dem Schweizerischen Strafgesetzbuch (Art. 307 und 309 StGB) hingewiesen wurde.
-4
-Das Kantonsgericht verhört die Zeugen nach den Regeln der Zivilprozessordnung.
 
 172.6
--6-
+-64
+
+Das Kantonsgericht verhört die Zeugen nach den Regeln der Zivilprozessordnung.
 
 b) Rechtliches Gehör
 Art. 194
@@ -259,7 +262,6 @@ Grundsatz
 Die Parteien haben Anspruch, von der zuständigen Behörde schriftlich oder
 mündlich angehört zu werden, bevor die Verfügung ergeht.
 2
-
 Kann eine unbestimmte Zahl von Personen durch eine Verfügung berührt
 werden, so kann die Behörde zu ihrer Anhörung vor Verfügungserlass das Gesuch oder den Verfügungsentwurf im Amtsblatt veröffentlichen, mit Angabe
 des Ortes, wo die Akten eingesehen werden können. Die Behörde setzt eine
@@ -267,26 +269,19 @@ angemessene Frist zur Erhebung von Einwendungen unter Hinweis auf die
 Verwirkungsfolgen. Vorbehalten bleibt die Spezialgesetzgebung, welche eine
 öffentliche Vernehmlassung vorschreibt.
 Art. 20
-
 Recht der Parteien
-
 1
-
 Die Parteien sind zu Augenscheinen und Zeugeneinvernahmen zu laden. Sie
 können durch die Behörde Fragen an die Zeugen stellen lassen.
 2
-
 Sofern der Schutz wichtiger öffentlicher oder privater Interessen es verlangt,
 können Zeugen unter Ausschluss der Parteien befragt und kann diesen die Einsichtnahme in die Einvernahmeprotokolle verweigert werden. Artikel 26 ist
 alsdann anwendbar.
 3
-
 Wenn es die Natur der Sache erfordert, kann der Augenschein in Abwesenheit
 der Parteien durchgeführt werden.
 Art. 214
-
 Ausnahme: a) Fakultative Anhörung
-
 Die Behörde braucht die Parteien nicht anzuhören:
 a) wenn sie Vollstreckungsmassnahmen erlässt;
 b) wenn sie Zwischenverfügungen erlässt, die nicht selbständig durch Beschwerde anfechtbar sind;
@@ -300,14 +295,11 @@ b) Dringlichkeit
 
 In dringenden Fällen kann die Behörde von einer Anhörung der Parteien absehen.
 2
-
 Die Anhörung ist nachzuholen, sofern sie im Beschwerdeverfahren verlangt
 wird.
 Art. 23
-1
-
 Anhörung der Gegenpartei und Würdigung der Parteivorbringen
-
+1
 In einer Sache mit widerstreitenden Interessen mehrerer Parteien hört die
 Behörde jede Partei zu den erheblichen Vorbringen einer Gegenpartei an.
 
@@ -486,35 +478,43 @@ Auf das Einspracheverfahren sind im übrigen die allgemeinen Bestimmungen
 (Art. 7 - 31) anwendbar.
 
 b) Im Verwaltungsstrafrecht
-Art. 34h9 Summarisches Verfahren
+Art. 34h9,10
+Sachliche Zuständigkeit
 1
-Strafverfügungen einer nach Massgabe der Artikel 335 und 345 StGB sowie
-der kantonalen und kommunalen Gesetzgebung zuständigen Verwaltungsbehörde können ohne vorherige Anhörung des Beschuldigten in Form eines summarischen begründeten Strafbescheids ergehen, sofern:
-a) der Sachverhalt sich aufgrund der amtlichen Erhebung als zureichend abgeklärt erweist und
-b) eine strafbare Handlung zu beurteilen ist, für welche voraussichtlich eine
-5000 Franken nicht übersteigende Busse angemessen erscheint.
+Die kantonale oder kommunale Gesetzgebung kann eine Verwaltungsbehörde
+mit der Verfolgung und Entscheidung von Übertretungen beauftragen.
+2
+Die zuständige Verwaltungsbehörde erklärt sich zugunsten der Untersuchungsbehörde für unzuständig:
+a) wenn der Beschuldigte an Stelle einer Busse eine gemeinnützige Arbeit fordert;
+b) wenn der Beschuldigte eine Verletzung seiner Rechte im Strafverfahren
+geltend macht.
+Art. 34i 10
+Summarisches Verfahren – a) Grundsatz
+1
+Strafverfügungen können ohne vorherige Anhörung des Beschuldigten in
+Form eines summarisch begründeten Strafentscheids ergehen, sofern:
+a) der Sachverhalt als erwiesen erscheint;
+b) der Verstoss mit einer Busse bis 5'000 Franken geahndet werden kann.
 2
 Der Strafentscheid ist nicht gebührenpflichtig.
-Art. 34i
-Einsprache
+Art. 34k9,10 b) Einsprache – Berufung
 1
-Gegen Strafbescheide kann der Beschuldigte nach Massgabe der Artikel 34a 34g Einsprache erheben.
+Der Beschuldigte kann gegen den Strafentscheid Einsprache gemäss den Bestimmungen von Artikel 34a bis 34g erheben.
 2
-Unterlässt er sie oder zieht er die erhobene Einsprache zurück, so steht der
-Strafbescheid einem vollstreckbaren Urteil gleich.
-Art. 34k9 Berufung
-Einzig der Einspracheentscheid unterliegt der Berufung.
-Art. 34l 9 Ordentliches Verfahren
-Sind die Voraussetzungen für ein summarisches Verfahren (Art. 34h, Abs. 1)
-nicht erfüllt, hat die Behörde nach den allgemeinen Bestimmungen dieses Gesetzes oder der Sondergesetzgebung zu verfahren. Ihr Entscheid unterliegt der
-Berufung.
+Unterlässt er die Einsprache oder zieht er sie zurück, steht der Strafentscheid
+einem vollstreckbaren Urteil gleich.
+3
+Einzig der Einspracheentscheid ist mit Berufung anfechtbar.
+Art. 34l 9,10 Ordentliches Verfahren
+Sind die Voraussetzungen für ein summarisches Verfahren (Art. 34i Abs. 1)
+nicht erfüllt, hat die Behörde nach den allgemeinen Bestimmungen des vorliegenden Gesetzes oder der Sondergesetzgebung zu verfahren. Ihr Entscheid
+unterliegt der Berufung.
 Art. 34m9 Bekanntmachung
 Auf Gesuch hin kann jede sich über ein rechtmässiges Interesse ausweisende
 Person Kenntnis vom Dispositiv des Strafmandats oder des administrativen
-Strafentscheids, gemäss den von der Verwaltungsbehörde festgelegten M odalitäten, erhalten.
 
 172.6
-- 11 -
+- 11 Strafentscheids, gemäss den von der Verwaltungsbehörde festgelegten Modalitäten, erhalten.
 
 2. Feststellungsverfahren
 Art. 35
@@ -564,10 +564,10 @@ d) die Strafverfolgung nach Artikel 292 StGB, soweit wegen Ungehorsams
 keine andere Strafbestimmung zutrifft.
 2
 Bevor die Behörde zu einem Zwangsmittel greift, fordert sie den Verpflichteten zur Erfüllung auf und räumt ihm hierzu eine angemessene Frist ein. Liegt
-Gefahr im Verzug, ist die Verfügung sofort zu vollstrecken.
 
 172.6
-- 12 Art. 39
+- 12 Gefahr im Verzug, ist die Verfügung sofort zu vollstrecken.
+Art. 39
 c) Verhältnismässigkeit
 Die Behörde darf sich keines schärferen Zwangsmittels bedienen, als es die
 Verhältnisse erfordern.
@@ -669,13 +669,11 @@ zu datieren.
 Eine Ausfertigung der angefochtenen Verfügung und die als Beweismittel
 angerufenen Urkunden sind beizulegen, soweit der Beschwerdeführer sie in
 Händen hat.
-Art. 494
-
-Verbesserung
 
 172.6
-- 14 1
-
+- 14 Art. 494
+Verbesserung
+1
 Genügt die Beschwerde diesen Anforderungen nicht oder lassen die Begehren
 oder die Begründung des Beschwerdeführers die nötige Klarheit vermissen und
 stellt sich die Beschwerde nicht als offensichtlich unzulässig heraus, so räumt
@@ -721,10 +719,10 @@ Art. 544
 b) Anhörung der Vorinstanz
 1
 Erweist sich die Beschwerde nicht als offensichtlich unzulässig, so stellt die
-Beschwerdeinstanz sie der Behörde oder Amtsstelle, gegen deren Verfügung sie
 
 172.6
-- 15 sich richtet, zur Vernehmlassung zu mit der Aufforderung, ihre Akten einzusenden. Allfälligen anderen Parteien gibt sie von der Beschwerde Kenntnis und
+- 15 Beschwerdeinstanz sie der Behörde oder Amtsstelle, gegen deren Verfügung sie
+sich richtet, zur Vernehmlassung zu mit der Aufforderung, ihre Akten einzusenden. Allfälligen anderen Parteien gibt sie von der Beschwerde Kenntnis und
 setzt ihnen Frist zur Vernehmlassung.
 2
 Die Vernehmlassungen werden dem Beschwerdeführer zu Kenntnis gebracht.
@@ -777,11 +775,10 @@ Vertreter, das Dispositiv, das Datum und den Ort des Entscheides sowie die
 Unterschrift des Präsidenten. Das Judikatum erwächst 30 Tage nach Zustellung in Rechtskraft, wenn innert dieser Frist keine der Parteien schriftlich einen
 ausgefertigten Entscheid mit Motiven und Erwägungen verlangt; gegebenenfalls
 beginnt die Beschwerdefrist mit Zustellung des ausgefertigten Entscheides zu
-laufen.
 
 172.6
-- 16 3
-
+- 16 laufen.
+3
 Die Behörde richtet sich im übrigen nach den Artikeln 29 und 30 betreffend
 die Begründung und Zustellung.
 Art. 61
@@ -831,11 +828,11 @@ Grundfreiheiten und deren Protokolle gutgeheissen hat und eine Wiedergutmachung 
 Art. 63
 Begehren
 1
-Das Revisionsbegehren ist der Beschwerdeinstanz innert 90 Tagen seit Entdeckung des Revisionsgrundes, spätestens aber innert zehn Jahren seit Eröffnung des Beschwerdeentscheides schriftlich einzureichen.
+Das Revisionsbegehren ist der Beschwerdeinstanz innert 90 Tagen seit Entdeckung des Revisionsgrundes, spätestens aber innert zehn Jahren seit Eröff-
 
 172.6
-- 17 2
-
+- 17 nung des Beschwerdeentscheides schriftlich einzureichen.
+2
 Nach Ablauf von zehn Jahren seit Eröffnung des Beschwerdeentscheides ist
 ein Revisionsbegehren nur aus dem Grunde von Artikel 62, Absatz 1 zulässig.
 3
@@ -1364,9 +1361,13 @@ GS/VS 1998, 161
 
 1.1.1999
 
-Abl. Nr. 28/2000
+GS/VS 2000, 55
 
 1.1.2001
+
+Abl. Nr. 38/2006
+
+1.1.2007
 
 6
 
@@ -1381,4 +1382,7 @@ Abs 3, 92 erster Satz, 94
 9
 G zur Abänderung der StPO vom 27. Juni 2000:
 n.W.: Art. 34h, k, l; n.: Art. 34m
+10
+Änderung vom 14. September 2006: n.W.: Art.
+34h-34l
 a.: aufgehoben; n.: neu; n.W .: neuer Wortlaut
