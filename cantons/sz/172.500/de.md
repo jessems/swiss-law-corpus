@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.500"
 title: "Gesetz über die Erhebung der Handänderungssteuer"
 lang: "de"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/82038/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/82040/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16643"
 format: "pdf-layout"
 ---
@@ -60,7 +60,8 @@ Handänderungen von Grundstücken im Sinne dieses Gesetzes sind:
 - a) Personen, die nach § 61 des Steuergesetzes vom 9. Februar 2000 von der Steuerpflicht befreit sind;
 - b) Handänderungen zwischen Ehegatten sowie zur Abgeltung scheidungsrechtlicher Ansprüche, zwischen Eltern und Nachkommen sowie zwischen Geschwistern;
 - c) Handänderungen an den überlebenden Ehegatten und an Erben in direkter auf- oder absteigender Linie sowie an Geschwister und deren Nachkommen infolge Erbteilung oder Vermächtnis;
-- d) Handänderungen im Zwangsvollstreckungsverfahren, soweit der Erwerber zugleich Pfandgläubiger oder Pfandbürge ist und der Veräusserungserlös seine Forderung nicht deckt.
+- d) Handänderungen im Zwangsvollstreckungsverfahren, soweit der Erwerber zugleich Pfandgläubiger oder Pfandbürge ist und der Veräusserungserlös seine Forderung nicht deckt;
+- e) Handänderungen zwischen eingetragenen Partnerinnen und Partnern im Sinne des eidgenössischen Partnerschaftsgesetzes, Handänderungen zur Abgeltung der Unterhaltsbeiträge und der vermögensrechtlichen Ansprüche bei Auflösung einer eingetragenen Partnerschaft und Handänderungen an den überlebenden eingetragenen Partner bzw. die überlebende eingetragene Partnerin.
 
 <sup>2</sup> Adoptiv- und Pflegekinder gelten als Nachkommen.
 
@@ -143,7 +144,7 @@ Steuerpflichtige, welche die ihnen nach § 12 Abs. 2 und 3 obliegenden Mitwirkun
 
 Der Gemeinderat erlässt die Nachzahlungs- und Strafverfügung.
 
-###### § 17 a[^7] 4. Anwendbarkeit von Bestimmungen des Steuergesetzes
+###### § 17a[^7] 4. Anwendbarkeit von Bestimmungen des Steuergesetzes
 
 Die §§ 175 bis 177, 204 und 208 des Steuergesetzes vom 9. Februar 2000 sind sinngemäss anwendbar.
 
@@ -177,7 +178,7 @@ Gegen die Veranlagungs-, Nachzahlungs- und Strafverfügung kann nach den Vorschr
 
 ###### § 22 1. Anwendung und Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz betreffend die fakultative Handänderungssteuer zugunsten der Gemeinden, vom 4. Dezember 1920[^9], aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz betreffend die fakultative Handänderungssteuer zugunsten der Gemeinden, vom 4. Dezember 1920,[^9] aufgehoben.
 
 <sup>2</sup> Auf Steuertatbestände, die vor dem Inkrafttreten dieses Gesetzes eingetreten sind, ist das bisherige Recht anzuwenden.
 
@@ -191,8 +192,8 @@ Gegen die Veranlagungs-, Nachzahlungs- und Strafverfügung kann nach den Vorschr
 
 [^1]: GS 16-863 mit Änderungen vom 23. März 1994 (GS 18-412), vom 9. Februar 2000 (Steuergesetz, GS 19-492) und vom 23. November 2005 (Steuergesetz, GS 21-40).
 [^2]: Angenommen in der Volksabstimmung vom 4. Dezember 1977 mit 10601 Ja gegen 9416 Nein (AbI 1977 1003).
-[^3]: Abs. 1 Buchstaben a und b in der Fassung vom 9. Februar 2000.
-[^4]: Buchstabe f in der Fassung vom 23. November 2005..
+[^3]: Abs. 1 Bst. a und b in der Fassung vom 9. Februar 2000; Abs. 1 Bst. e neu eingefügt am 23. November 2005.
+[^4]: Bst. f in der Fassung vom 23. November 2005.
 [^5]: Fassung vom 9. Februar 2000.
 [^6]: Fassung vom 9. Februar 2000, Abs. 2 aufgehoben.
 [^7]: Fassung vom 23. November 2005.
