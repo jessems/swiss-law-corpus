@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/221"
 title: "Legge federale del 3 ottobre 2003 sulla Banca nazionale svizzera (Legge sulla Banca nazionale, LBN)"
 short: "LBN"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20050101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla Banca nazionale svizzera
 951.11
 
 (Legge sulla Banca nazionale, LBN)
-del 3 ottobre 2003 (Stato 13 aprile 2004)
+del 3 ottobre 2003 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 99, 100 e 123 della Costituzione federale1;
@@ -242,7 +242,7 @@ Capitolo 3: Competenze in materia di politica monetaria
 Sezione 1: Statistica
 Art. 14
 
-Raccolta di stati statistici
+Raccolta di dati statistici
 
 1 Per svolgere le sue attività legali e osservare l’evoluzione sui mercati finanziari la
 
@@ -459,7 +459,7 @@ altro modo a conoscenza del pubblico, purché questa misura sia stata comminata.
 
 Art. 24
 
-Disposizione penale
+Disposizione penale5
 
 1 È punito con l’arresto o con la multa sino a 200 000 franchi chiunque:
 
@@ -477,7 +477,7 @@ impedisce un controllo effettuato o ordinato dalla Banca nazionale.
 chi.
 3 Le infrazioni sono perseguite e giudicate dal Dipartimento secondo le prescrizioni
 
-della legge federale del 22 marzo 19745 sul diritto penale amministrativo.
+della legge federale del 22 marzo 19746 sul diritto penale amministrativo.
 4 Il perseguimento delle infrazioni si prescrive in cinque anni.
 
 Capitolo 4: Disposizioni inerenti allo statuto di società anonima
@@ -501,22 +501,25 @@ Registro delle azioni, restrizioni di trasmissibilità
 1 La Banca nazionale riconosce come azionista soltanto chi è iscritto come tale nel
 
 registro delle azioni. Il Consiglio di banca disciplina i dettagli dell’iscrizione.
-2 L’iscrizione di un azionista è limitata a un massimo di 100 azioni. Tale limite non
 
-si applica agli enti e stabilimenti svizzeri di diritto pubblico, nonché alle banche cantonali ai sensi dell’articolo 3a della legge federale dell’8 novembre 19346 sulle
-banche.
 5
+
 6
 
 8
 
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
 RS 313.0
-RS 952.0
 
 Legge sulla Banca nazionale
 
 951.11
 
+2 L’iscrizione di un azionista è limitata a un massimo di 100 azioni. Tale limite non
+si applica agli enti e stabilimenti svizzeri di diritto pubblico, nonché alle banche cantonali ai sensi dell’articolo 3a della legge federale dell’8 novembre 19347 sulle
+banche.
 3 L’iscrizione è respinta se, nonostante richiesta della Banca nazionale, l’acquirente
 
 non dichiara espressamente di avere acquistato e di voler detenere le azioni in proprio nome e per proprio conto.
@@ -564,10 +567,9 @@ del capitale azionario.
 
 ripartito in ragione di un terzo alla Confederazione e di due terzi ai Cantoni. Il
 Dipartimento e la Banca nazionale stipulano per un determinato periodo il volume
-della ripartizione annuale dell’utile tra Confederazione e Cantoni per garantirne una
-distribuzione costante a medio termine. I Cantoni ne sono previamente informati.
-3 La quota versata ai Cantoni è ripartita in ragione di 5/8 in funzione della loro popolazione residente e di 3/8 in funzione della loro capacità finanziaria. Il Consiglio
-federale disciplina i dettagli dopo aver sentito i Cantoni.
+7
+
+RS 952.0
 
 9
 
@@ -575,6 +577,12 @@ federale disciplina i dettagli dopo aver sentito i Cantoni.
 
 Credito
 
+della ripartizione annuale dell’utile tra Confederazione e Cantoni per garantirne una
+distribuzione costante a medio termine. I Cantoni ne sono previamente informati.
+3 La quota versata ai Cantoni è ripartita in ragione di 5/8 in funzione della loro popo-
+
+lazione residente e di 3/8 in funzione della loro capacità finanziaria. Il Consiglio
+federale disciplina i dettagli dopo aver sentito i Cantoni.
 Art. 32
 
 Liquidazione
@@ -618,6 +626,13 @@ siglio di banca. Deve inoltre specificare quali punti, con le relative proposte,
 stati inseriti su richiesta degli azionisti; tale richiesta dev’essere firmata da almeno
 venti azionisti ed essere presentata per scritto al presidente del Consiglio di banca,
 tempestivamente prima dell’invio della convocazione.
+
+10
+
+Legge sulla Banca nazionale
+
+951.11
+
 3 Non possono essere prese decisioni su punti che non sono stati annunciati nella
 
 convocazione.
@@ -626,9 +641,6 @@ Art. 36
 Attribuzioni
 
 L’Assemblea generale dispone delle seguenti attribuzioni:
-
-10
-
 a.
 
 nomina cinque membri del Consiglio di banca;
@@ -637,8 +649,6 @@ b.
 
 nomina l’organo di revisione;
 
-Legge sulla Banca nazionale
-
 c.
 
 approva il rapporto annuale di gestione e il consuntivo annuale;
@@ -646,8 +656,6 @@ approva il rapporto annuale di gestione e il consuntivo annuale;
 d.
 
 decide in merito all’utilizzazione dell’utile a bilancio;
-
-951.11
 
 e.
 
@@ -695,7 +703,13 @@ sei membri, l’Assemblea generale cinque.
 4 I membri del Consiglio di banca sono rieleggibili. La durata complessiva del
 
 mandato non può superare dodici anni.
+
+11
+
+951.11
 Art. 40
+
+Credito
 
 Requisiti
 
@@ -707,13 +721,7 @@ Possono anche non essere azionisti della Banca.
 2 Le regioni geografiche e le regioni linguistiche del Paese devono essere rappresen-
 
 tate adeguatamente nel Consiglio di banca.
-
-11
-
-951.11
 Art. 41
-
-Credito
 
 Dimissioni, revoca e nomina sostitutiva
 
@@ -738,13 +746,12 @@ nazionale, segnatamente nell’ottica dell’osservanza della legge, dei regolam
 delle istruzioni.
 2 Il Consiglio di banca ha segnatamente i seguenti compiti:
 
-7
-
 12
 
 a.
 
-stabilisce l’organizzazione interna della Banca nazionale, in particolare emana il regolamento di organizzazione e lo sottopone per approvazione al
+stabilisce l’organizzazione interna della Banca nazionale, in particolare
+emana il regolamento di organizzazione e lo sottopone per approvazione al
 Consiglio federale;
 
 b.
@@ -779,6 +786,10 @@ presenta le proposte di nomina di membri e di supplenti della Direzione
 generale e può presentare proposte di revoca a destinazione del Consiglio
 federale;
 
+Legge sulla Banca nazionale
+
+951.11
+
 i.
 
 nomina i membri della direzione delle sedi, succursali e rappresentanze;
@@ -788,12 +799,7 @@ j.
 
 stabilisce in un regolamento le indennità ai suoi membri e la rimunerazione
 dei membri della Direzione generale; l’articolo 6a capoversi 1–6 della legge
-federale del 24 marzo 20007 sul personale federale è applicabile per analogia;
-RS 172.220.1
-
-Legge sulla Banca nazionale
-
-951.11
+federale del 24 marzo 20008 sul personale federale è applicabile per analogia;
 
 k.
 
@@ -832,7 +838,8 @@ finanziarie. Esse devono inoltre possedere la cittadinanza svizzera ed essere do
 2 I membri della Direzione generale non possono svolgere un’altra attività economi-
 
 ca, né rivestire cariche ufficiali nella Confederazione o in un Cantone. Il Consiglio
-di banca può ammettere eccezioni se l’assunzione del mandato è nell’interesse dell’adempimento dei compiti della Banca nazionale.
+di banca può ammettere eccezioni se l’assunzione del mandato è nell’interesse
+dell’adempimento dei compiti della Banca nazionale.
 3 I requisiti di cui al presente articolo si applicano anche ai supplenti dei membri del-
 
 la Direzione generale.
@@ -844,6 +851,16 @@ Revoca e nomina sostitutiva
 
 funzioni nel corso del mandato i membri della Direzione generale e i loro supplenti
 che non adempiano più i requisiti per l’esercizio del mandato o che abbiano commesso una colpa grave.
+8
+
+RS 172.220.1
+
+13
+
+951.11
+
+Credito
+
 2 In tal caso il Consiglio federale procede a una nomina sostitutiva secondo l’artico-
 
 lo 43. Le nomine sostitutive sono effettuate per la durata residua del mandato.
@@ -855,11 +872,6 @@ Compiti
 
 Direzione generale è l’organo direttivo ed esecutivo supremo della Banca
 nazionale. Essa rappresenta la Banca nazionale nei confronti del pubblico e provvede al resoconto di cui all’articolo 7.
-13
-
-951.11
-
-Credito
 
 2 La Direzione generale ha in particolare i seguenti compiti:
 
@@ -905,7 +917,7 @@ essere composto di una o più persone fisiche o giuridiche. La durata del mandat
 revisori è di un anno. La rielezione è possibile.
 2 I revisori devono possedere le particolari qualifiche professionali di cui all’arti-
 
-colo 727b CO8 ed essere indipendenti dal Consiglio di banca, dalla Direzione generale e dagli azionisti determinanti.
+colo 727b CO9 ed essere indipendenti dal Consiglio di banca, dalla Direzione generale e dagli azionisti determinanti.
 Art. 48
 
 Compiti
@@ -918,7 +930,7 @@ di utilizzazione dell’utile iscritto a bilancio corrispondono alle esigenze le
 tività della Banca nazionale. La Banca deve tenere a sua disposizione tutti i documenti usuali e fornirgli le informazioni necessarie all’esercizio del suo obbligo di
 verifica.
 
-8
+9
 
 14
 
@@ -959,7 +971,7 @@ Responsabilità
 
 1 La responsabilità della Banca nazionale, dei suoi organi e dei suoi impiegati è retta
 
-dalla legge del 14 marzo 19589 sulla responsabilità.
+dalla legge del 14 marzo 195810 sulla responsabilità.
 2 Per gli atti di diritto privato, la Banca nazionale, i suoi organi e i suoi impiegati
 
 rispondono secondo il diritto privato.
@@ -975,36 +987,39 @@ sotto forma di decisioni impugnabili.
 2 Le decisioni passate in giudicato che ordinano il pagamento di somme di denaro
 
 sono assimilate alle decisioni esecutive ai sensi dell’articolo 80 della legge federale
-dell’11 aprile 188910 sulla esecuzione e sul fallimento.
-Art. 53
+dell’11 aprile 188911 sulla esecuzione e sul fallimento.
 
-Giurisdizione amministrativa
-
-1 Il ricorso di diritto amministrativo al Tribunale federale è ammesso:
-
-a.
-
-9
 10
+11
 
-contro le decisioni della Banca nazionale ai sensi dell’articolo 52 capoverso 1;
 RS 170.32
 RS 281.1
 
 15
 
 951.11
-b.
 
 Credito
+
+Art. 5312
+
+Giurisdizione
+
+1 Il ricorso al Tribunale amministrativo federale è ammesso:
+
+a.
+
+contro le decisioni della Banca nazionale ai sensi dell’articolo 52 capoverso 1;
+
+b.
 
 contro le decisioni del Consiglio federale concernenti la revoca di un membro del Consiglio di banca, della Direzione generale oppure di un supplente
 ai sensi degli articoli 41 e 45.
 
-2 L’azione di diritto amministrativo al Tribunale federale è ammessa in caso di
+2 Un’azione al Tribunale federale è ammessa in caso di contestazioni tra la Confede-
 
-contestazioni tra la Confederazione e la Banca nazionale oppure tra la Confederazione e i Cantoni relative alle convezioni sui servizi bancari ai sensi dell’articolo 11
-o relative alla convenzione sulla distribuzione dell’utile secondo l’articolo 31.
+razione e i Cantoni relative alla convezione sulla distribuzione dell’utile secondo
+l’articolo 31.
 Art. 54
 
 Competenza dei tribunali civili
@@ -1029,14 +1044,28 @@ Art. 57
 
 Riduzione del capitale azionario, trasferimento del fondo di riserva
 
-1 Gli articoli 732–735 CO11 non sono applicabili alla riduzione del capitale azionario
+1 Gli articoli 732–735 CO13 non sono applicabili alla riduzione del capitale azionario
 
 della Banca nazionale dagli attuali 50 milioni di franchi a 25 milioni di franchi
 (art. 25).
 2 Il fondo di riserva è trasferito agli accantonamenti conformemente all’articolo 30
 
 capoverso 1.
+
+12
+13
+
+16
+
+Nuovo testo giusta il n. 142 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+RS 220
+
+Legge sulla Banca nazionale
+
 Art. 58
+
+951.11
 
 Crediti iscritti nel libro del debito
 
@@ -1045,17 +1074,6 @@ Crediti iscritti nel libro del debito
 soppressione sono convertiti dalla Banca nazionale in obbligazioni dell’emissione
 corrispondente, conservate gratuitamente dalla Banca per conto dell’ultimo creditore
 iscritto.
-
-11
-
-16
-
-RS 220
-
-Legge sulla Banca nazionale
-
-951.11
-
 2 Il diritto anteriore rimane applicabile all’iscrizione a bilancio dei crediti iscritti nel
 libro del debito convertiti in obbligazioni all’entrata in vigore della presente legge.
 L’ultimo creditore iscritto può iscriverli a bilancio al loro prezzo d’acquisto. Se il
@@ -1068,10 +1086,10 @@ Art. 59
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:12 1° maggio 2004
+Data dell’entrata in vigore:14 1° maggio 2004
 Allegato n. II/5 art. 4: 1° gennaio 2005
 
-12
+14
 
 DCF del 24 mar. 2004 (RU 2004 2002)
 
@@ -1089,41 +1107,36 @@ I
 I seguenti atti legislativi sono abrogati:
 1.
 
-legge federale del 21 settembre 193913 che istituisce un libro del debito della
+legge federale del 21 settembre 193915 che istituisce un libro del debito della
 Confederazione;
 
 2.
 
-legge federale del 23 dicembre 195314 sulla Banca nazionale;
+legge federale del 23 dicembre 195316 sulla Banca nazionale;
 
 3.
 
-decreto federale del 26 giugno 193015 sulla partecipazione della Banca
+decreto federale del 26 giugno 193017 sulla partecipazione della Banca
 nazionale svizzera alla Banca dei pagamenti internazionali;
 
 4.
 
-decreto federale del 28 novembre 199616 concernente il rinnovo del privilegio d’emissione della Banca nazionale svizzera.
+decreto federale del 28 novembre 199618 concernente il rinnovo del privilegio d’emissione della Banca nazionale svizzera.
 
 II
 Gli atti legislativi qui appresso sono modificati come segue:
 
-1. Legge federale del 16 dicembre 194317 sull’organizzazione giudiziaria
+1. Legge federale del 16 dicembre 194319 sull’organizzazione giudiziaria
 Art. 98 lett. abis
 ...
 Art. 116 lett. d
 ...
 
-2. Codice delle obbligazioni18
-Art. 1028 cpv. 2
-...
-
-13
-14
 15
 16
 17
 18
+19
 
 18
 
@@ -1132,25 +1145,37 @@ Art. 1028 cpv. 2
 2000 1144 all. n. 4]
 [CS 6 102]
 [FF 1997 I 755].
-RS 173.110. Le modificazioni qui appresso sono state inserite nella L menzionata.
-RS 220. Le modificazioni qui appresso sono state inserite nella L menzionata.
+[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b
+784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42,
+1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886
+art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1,
+1989 504 art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945
+all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498
+all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118
+all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114
+n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767
+n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 4719
+all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1].
 
 Legge sulla Banca nazionale
 
 951.11
 
+2. Codice delle obbligazioni20
+Art. 1028 cpv. 2
+...
 Art. 1118
 ...
 
-3. Legge federale del 6 ottobre 198919 sulle finanze della Confederazione
+3. Legge federale del 6 ottobre 198921 sulle finanze della Confederazione
 Art. 36 cpv. 3
 ...
 
-4. Legge federale del 18 marzo 199420 sui fondi di investimento
+4. Legge federale del 18 marzo 199422 sui fondi di investimento
 Art. 64 e 70 cpv. 1 lett. d
 Abrogati
 
-5. Legge dell’8 novembre 193421 sulle banche
+5. Legge dell’8 novembre 193423 sulle banche
 Art. 1bis
 ...
 Art. 4
@@ -1159,12 +1184,26 @@ Capo quinto (art. 7–9)
 Abrogato
 Art. 23bis cpv. 3 e 4
 ...
-Art. 46 cpv. 1
-
-19
 20
 21
 
+22
+23
+
+RS 220. Le modifiche qui appresso sono state inserite nel codice menzionato.
+[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
+art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
+2003 535 4265 5191, 2004 1633 n. I 6 2143. RU 2006 1275 art. 64]
+RS 951.31
+RS 952.0. Le modifiche qui appresso sono state inserite nella L menzionata.
+
+19
+
+951.11
+
+Credito
+
+Art. 46 cpv. 1
 h.
 
 abrogata
@@ -1173,28 +1212,19 @@ i.
 
 ...
 
-RS 611.0. La modificazione qui appresso é stata inserita nella L menzionata.
-RS 951.31
-RS 952.0. Le modificazioni qui appresso sono state inserite nella L menzionata.
-
-19
-
-951.11
 Art. 48
 ...
 Art. 49 cpv. 1 lett. e
 ...
 
-6. Legge del 24 marzo 199522 sulle borse
+6. Legge del 24 marzo 199524 sulle borse
 Art. 10bis
 ...
 Art. 34bis
 ...
 
-22
+24
 
 20
 
-RS 954.1. Le modificazioni qui appresso sono state inserite nella L menzionata.
-
-Credito
+RS 954.1. Le modifiche qui appresso sono state inserite nella L menzionata.

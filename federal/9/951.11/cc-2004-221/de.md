@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/221"
 title: "Bundesgesetz vom 3. Oktober 2003 über die Schweizerische Nationalbank (Nationalbankgesetz, NBG)"
 short: "NBG"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20050101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 951.11
 
 (Nationalbankgesetz, NBG)
-vom 3. Oktober 2003 (Stand am 13. April 2004)
+vom 3. Oktober 2003 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 99, 100 und 123 der Bundesverfassung1,
@@ -364,12 +364,11 @@ die Zulassung von Teilnehmern zum System, die Folgen von Erfüllungsschwierigkei
 die zuständige schweizerische Finanzmarktaufsichtsbehörde an.
 
 Art. 21
+1 Die
 
 Zusammenarbeit mit Aufsichts- und Überwachungsbehörden
 
-1 Die Nationalbank arbeitet bei der Überwachung von Zahlungs- und Effektenab-
-
-wicklungssystemen mit der zuständigen schweizerischen Finanzmarktaufsichtsbehörde zusammen. Sie stimmt ihre Tätigkeit mit dieser ab und hört diese an, bevor
+Nationalbank arbeitet bei der Überwachung von Zahlungs- und Effektenabwicklungssystemen mit der zuständigen schweizerischen Finanzmarktaufsichtsbehörde zusammen. Sie stimmt ihre Tätigkeit mit dieser ab und hört diese an, bevor
 sie eine Empfehlung abgibt oder eine Verfügung erlässt.
 
 6
@@ -445,7 +444,7 @@ machen, sofern sie die Massnahme vorher angedroht hat.
 
 Art. 24
 
-Strafbestimmung
+Strafbestimmung5
 
 1 Mit Haft oder Busse bis zu 200 000 Franken wird bestraft, wer:
 
@@ -463,7 +462,7 @@ verhindert.
 2 Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 100 000 Franken.
 3 Die Widerhandlungen werden nach den Vorschriften des Bundesgesetzes vom
 
-22. März 19745 über das Verwaltungsstrafrecht vom Departement verfolgt und
+22. März 19746 über das Verwaltungsstrafrecht vom Departement verfolgt und
 beurteilt.
 4 Die Verfolgung von Widerhandlungen verjährt nach fünf Jahren.
 
@@ -487,22 +486,27 @@ Aktienbuch, Übertragungsbeschränkungen
 1 Die Nationalbank anerkennt als Aktionärinnen und Aktionäre nur, wer im Aktien-
 
 buch eingetragen ist. Der Bankrat regelt die Einzelheiten der Eintragung.
-2 Die Eintragung einer Aktionärin oder eines Aktionärs ist auf höchstens 100 Aktien
-
-beschränkt. Diese Beschränkung gilt nicht für schweizerische Körperschaften und
 
 5
 
+6
+
 8
 
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
 SR 313.0
 
 Nationalbankgesetz
 
 951.11
 
+2 Die Eintragung einer Aktionärin oder eines Aktionärs ist auf höchstens 100 Aktien
+
+beschränkt. Diese Beschränkung gilt nicht für schweizerische Körperschaften und
 Anstalten des öffentlichen Rechts sowie für Kantonalbanken im Sinne von Artikel 3a
-des Bankengesetzes vom 8. November 19346.
+des Bankengesetzes vom 8. November 19347.
 3 Die Eintragung wird verweigert, wenn die Erwerberin oder der Erwerber trotz
 
 Verlangen der Nationalbank nicht ausdrücklich erklärt, die Aktien im eigenen
@@ -550,8 +554,7 @@ tals ausgerichtet.
 
 einem Drittel an den Bund und zu zwei Dritteln an die Kantone. Das Departement
 und die Nationalbank vereinbaren für einen bestimmten Zeitraum die Höhe der
-jährlichen Gewinnausschüttungen an Bund und Kantone mit dem Ziel, diese mittelfristig zu verstetigen. Die Kantone werden vorgängig informiert.
-6
+7
 
 SR 952.0
 
@@ -561,6 +564,7 @@ SR 952.0
 
 Kredit
 
+jährlichen Gewinnausschüttungen an Bund und Kantone mit dem Ziel, diese mittelfristig zu verstetigen. Die Kantone werden vorgängig informiert.
 3 Der den Kantonen zufallende Anteil wird zu 5/8 unter Berücksichtigung ihrer
 Wohnbevölkerung und zu 3/8 unter Berücksichtigung ihrer Finanzkraft verteilt. Der
 Bundesrat regelt die Einzelheiten nach Anhörung der Kantone.
@@ -611,8 +615,6 @@ der Präsidentin oder vom Präsidenten des Bankrats schriftlich einberufen.
 der Einberufung sind die Verhandlungsgegenstände sowie die Anträge des
 Bankrats bekannt zu geben. Bekannt zu geben sind auch Verhandlungsgegenstände
 mit Anträgen von Aktionärinnen und Aktionären; diese müssen von mindestens
-zwanzig Aktionärinnen und Aktionären unterzeichnet sein und der Präsidentin oder
-dem Präsidenten rechtzeitig vor Erlass der Einladung schriftlich eingereicht werden.
 
 10
 
@@ -620,6 +622,8 @@ Nationalbankgesetz
 
 951.11
 
+zwanzig Aktionärinnen und Aktionären unterzeichnet sein und der Präsidentin oder
+dem Präsidenten rechtzeitig vor Erlass der Einladung schriftlich eingereicht werden.
 3 Über Anträge zu Verhandlungsgegenständen, die nicht in der Einberufung ange-
 
 kündigt wurden, können keine Beschlüsse gefasst werden.
@@ -688,16 +692,17 @@ Generalversammlung fünf.
 
 sidentin oder den Vizepräsidenten.
 3 Die Amtsdauer beträgt vier Jahre.
-4 Die Mitglieder des Bankrats sind wieder wählbar. Die gesamte Amtszeit eines
-
-Mitglieds darf zwölf Jahre nicht überschreiten.
 
 11
 
 951.11
-Art. 40
 
 Kredit
+
+4 Die Mitglieder des Bankrats sind wieder wählbar. Die gesamte Amtszeit eines
+
+Mitglieds darf zwölf Jahre nicht überschreiten.
+Art. 40
 
 Voraussetzungen
 
@@ -768,15 +773,15 @@ g.
 
 Er bereitet die Generalversammlung vor und führt ihre Beschlüsse aus.
 
+Nationalbankgesetz
+
+951.11
+
 h.
 
 Er stellt die Wahlvorschläge für die Mitglieder des Direktoriums und deren
 Stellvertreterinnen und Stellvertreter auf und kann Abberufungsanträge
 zuhanden des Bundesrats stellen.
-
-Nationalbankgesetz
-
-951.11
 
 i.
 
@@ -787,7 +792,7 @@ j.
 
 Er legt in einem Reglement die Entschädigungen für seine Mitglieder sowie
 die Entlöhnung der Mitglieder des Direktoriums fest. Artikel 6a Absätze 1–6
-des Bundespersonalgesetzes vom 24. März 20007 gilt sinngemäss.
+des Bundespersonalgesetzes vom 24. März 20008 gilt sinngemäss.
 
 k.
 
@@ -833,7 +838,7 @@ wenn die Übernahme des Mandats im Interesse der Aufgabenerfüllung der National
 
 Stellvertreter der Direktoriumsmitglieder.
 
-7
+8
 
 SR 172.220.1
 
@@ -909,10 +914,10 @@ Wahl und Voraussetzungen
 reren natürlichen oder juristischen Personen bestehen. Die Revisorinnen und Revisoren werden für eine Amtsdauer von einem Jahr gewählt. Wiederwahl ist möglich.
 2 Die Revisorinnen und Revisoren müssen besondere fachliche Voraussetzungen im
 
-Sinne von Artikel 727b OR8 erfüllen und vom Bankrat, vom Direktorium und den
+Sinne von Artikel 727b OR9 erfüllen und vom Bankrat, vom Direktorium und den
 massgeblichen Aktionärinnen und Aktionären unabhängig sein.
 
-8
+9
 
 14
 
@@ -964,13 +969,13 @@ Verantwortlichkeit
 
 1 Die Haftung der Nationalbank, ihrer Organe und Angestellten richtet sich nach
 
-dem Bundesgesetz vom 14. März 19589 über die Verantwortlichkeit des Bundes
+dem Bundesgesetz vom 14. März 195810 über die Verantwortlichkeit des Bundes
 sowie seiner Behördenmitglieder und Beamten.
 2 Soweit die Nationalbank, ihre Organe oder ihre Angestellten privatrechtlich auftre-
 
 ten, haften sie nach Privatrecht.
 
-9
+10
 
 SR 170.32
 
@@ -991,27 +996,26 @@ in Form einer Verfügung.
 2 Auf
 
 Geldzahlung gerichtete rechtskräftige Verfügungen sind vollstreckbaren
-Urteilen im Sinne von Artikel 80 des Bundesgesetzes vom 11. April 188910 über
+Urteilen im Sinne von Artikel 80 des Bundesgesetzes vom 11. April 188911 über
 Schuldbetreibung und Konkurs gleichgestellt.
-Art. 53
+Art. 5312
 
-Verwaltungsrechtspflege
+Rechtspflege
 
-1 Die Verwaltungsgerichtsbeschwerde an das Bundesgericht ist zulässig:
+1 Die Beschwerde an das Bundesverwaltungsgericht ist zulässig gegen:
 
 a.
 
-gegen Verfügungen der Nationalbank im Sinne von Artikel 52 Absatz 1;
+Verfügungen der Nationalbank im Sinne von Artikel 52 Absatz 1;
 
 b.
 
-gegen Entscheide des Bundesrats betreffend Amtsenthebung eines Mitgliedes des Bankrats, des Direktoriums oder einer Stellvertreterin oder eines
-Stellvertreters nach den Artikeln 41 und 45.
+Verfügungen des Bundesrats betreffend Amtsenthebung eines Mitgliedes
+des Bankrats, des Direktoriums oder eines Stellvertreters oder einer Stellvertreterin nach den Artikeln 41 und 45.
 
-2 Die verwaltungsrechtliche Klage an das Bundesgericht ist zulässig bei Streitigkei-
+2 Eine Klage an das Bundesgericht ist zulässig bei Streitigkeiten zwischen Bund und
 
-ten zwischen Bund und Nationalbank oder zwischen Bund und Kantonen betreffend
-die Vereinbarungen über Bankdienstleistungen nach Artikel 11 oder die Vereinbarung über die Gewinnausschüttung nach Artikel 31.
+Kantonen betreffend die Vereinbarung über die Gewinnausschüttung nach Artikel 31.
 Art. 54
 
 Zuständigkeit der Zivilgerichte
@@ -1031,12 +1035,14 @@ Zahlungs- und Effektenabwicklungssysteme
 
 Betreiber von Zahlungssystemen mit hohem Betragsvolumen oder von Effektenabwicklungssystemen haben sich innerhalb von drei Monaten nach Inkrafttreten
 dieses Gesetzes bei der Nationalbank zu melden.
-
-10
+11
+12
 
 16
 
 SR 281.1
+Fassung gemäss Anhang Ziff. 142 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 Nationalbankgesetz
 
@@ -1046,7 +1052,7 @@ Art. 57
 
 Herabsetzung des Aktienkapitals, Übertragung des Reservefonds
 
-1 Die Artikel 732–735 OR11 sind auf die Herabsetzung des Aktienkapitals der Natio-
+1 Die Artikel 732–735 OR13 sind auf die Herabsetzung des Aktienkapitals der Natio-
 
 nalbank von bisher 50 Millionen Franken auf neu 25 Millionen Franken (Art. 25)
 nicht anwendbar.
@@ -1073,12 +1079,12 @@ Art. 59
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:12
+Datum des Inkrafttretens:14
 Anhang Ziff. II 5 Art. 4: 1. Januar 2005
 alle übrigen Bestimmungen: 1. Mai 2004
 
-11
-12
+13
+14
 
 SR 220
 BRB vom 24. März 2004 (AS 2004 2002)
@@ -1097,40 +1103,34 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Bundesgesetz vom 21. September 193913 über das eidgenössische Schuldbuch
+Bundesgesetz vom 21. September 193915 über das eidgenössische Schuldbuch
 
 2.
 
-Nationalbankgesetz vom 23. Dezember 195314
+Nationalbankgesetz vom 23. Dezember 195316
 
 3.
 
-Bundesbeschluss vom 26. Juni 193015 über die Beteiligung der Schweizerischen Nationalbank an der Bank für Internationalen Zahlungsausgleich
+Bundesbeschluss vom 26. Juni 193017 über die Beteiligung der Schweizerischen Nationalbank an der Bank für Internationalen Zahlungsausgleich
 
 4.
 
-Bundesbeschluss vom 28. November 199616 über die Erneuerung des ausschliesslichen Rechts der Schweizerischen Nationalbank zur Ausgabe von
+Bundesbeschluss vom 28. November 199618 über die Erneuerung des ausschliesslichen Rechts der Schweizerischen Nationalbank zur Ausgabe von
 Banknoten
 
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-1. Bundesrechtspflegegesetz vom 16. Dezember 194317
+1. Bundesrechtspflegegesetz vom 16. Dezember 194319
 Art. 98 Bst. abis
 ...
 Art. 116 Bst. d
 ...
-
-2. Obligationenrecht18
-Art. 1028 Abs. 2
-...
-
-13
-14
 15
 16
 17
 18
+19
 
 18
 
@@ -1139,41 +1139,71 @@ Art. 1028 Abs. 2
 Anhang Ziff. 4]
 [BS 6 100]
 [BBl 1997 I 821]
-SR 173.110. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 220. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
+767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
+1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
+Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665
+Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5,
+1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093
+Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2,
+1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang
+Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2
+505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029
+Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1,
+2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1,
+2004 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]
 
 Nationalbankgesetz
 
 951.11
 
+2. Obligationenrecht20
+Art. 1028 Abs. 2
+...
 Art. 1118
 ...
 
-3. Finanzhaushaltgesetz vom 6. Oktober 198919
+3. Finanzhaushaltgesetz vom 6. Oktober 198921
 Art. 36 Abs. 3
 ...
 
-4. Anlagefondsgesetz vom 18. März 199420
+4. Anlagefondsgesetz vom 18. März 199422
 Art. 64
 Aufgehoben
 Art. 70 Abs. 1 Bst. d
 Aufgehoben
 
-5. Bankengesetz vom 8. November 193421
+5. Bankengesetz vom 8. November 193423
 Art. 1bis
 ...
 Art. 4
 ...
+
+20
+21
+
+22
+23
+
+SR 220. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+[AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang
+Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang
+Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535, 3543 Anhang Ziff. II 7 4265 5191,
+2004 1633 Ziff. I 6 2143. AS 2006 1275 Art. 64]
+SR 951.31
+SR 952.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+19
+
+951.11
+
+Kredit
+
 5. Abschnitt (Art. 7–9)
 Aufgehoben
 Art. 23bis Abs. 3 und 4
 ...
 Art. 46 Abs. 1
-
-19
-20
-21
-
 h.
 
 Aufgehoben
@@ -1181,28 +1211,20 @@ Aufgehoben
 i.
 
 ...
-SR 611.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 951.31
-SR 952.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
-19
-
-951.11
 Art. 48
 ...
 Art. 49 Abs. 1 Bst. e
 ...
 
-6. Börsengesetz vom 24. März 199522
+6. Börsengesetz vom 24. März 199524
 Art. 10bis
 ...
 Art. 34bis
 ...
 
-22
+24
 
 20
 
 SR 954.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-Kredit
