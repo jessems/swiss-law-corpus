@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "543.100"
 title: "Gesetz über die berufliche Vorsorge"
 lang: "it"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/44857/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/44859/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8343"
 format: "pdf"
 ---
@@ -43,21 +43,14 @@ Esse ammontano nel singolo caso al massimo a 20'000 franchi, si commisurano al d
 della pratica e sono a carico di chi beneficia della prestazione o di chi è interessato.
 Art.
 
-3
+3 5
 
-Rimedi giuridici
-
-1 Il Tribunale amministrativo giudica quale unica istanza controversie tra istituzioni di previdenza, datori di lavoro e aventi
-
-diritto.
-2 Alla procedura si applicano per analogia gli articoli 10 e 11 dell’ordinanza sulla procedura nelle controversie delle
-
-assicurazioni sociali 5 .
 Art.
 
 4
 
-Referendum, entrata in vigore
+Referendum,
+entrata in vigore
 
 1 La presente legge è soggetta a referendum facoltativo.
 2 Il Governo stabilisce l’entrata in vigore 6 della presente legge.
