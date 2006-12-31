@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "837.100"
 title: "Arbeitslosenhilfegesetz"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/73229/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/73231/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14483"
 format: "pdf"
 ---
@@ -37,6 +37,8 @@ Wohnsitz im Kanton Schaffhausen haben. Die Karenzfrist entfällt gegenüber zuge
 2 Im Regelfall werden Leistungen aufgrund dieses Gesetzes nur im Anschluss an Leistungen der obligatorischen Arbeitslosenversicherung
 
 ausgerichtet. Der Regierungsrat bestimmt die Ausnahmen.
+1/2007
+
 Art. 3
 Individuelle Umschulung, Weiterbildung und Eingliederung
 1 Der Kanton fördert zur Verbesserung der Vermittlungsfähigkeit die Umschulung, Weiterbildung und Eingliederung von Arbeitslosen, deren
@@ -49,7 +51,7 @@ Eingliederung in den Arbeitsprozess gerichtet sind, unterstützen.
 3 Der Regierungsrat regelt Voraussetzungen, Art und Umfang dieser Förderungsmassnahmen sowie das Verfahren.
 
 Art. 4
-Kollektive Beratungs-, Umschulungs-, Weiterbildungs- und Eingliederungsmassnahmen
+Kollektive Beratungs-, Umschulungs-, Weiterbildungs- und Eingliederungs-massnahmen
 1 Der Kanton kann Beiträge an Beratungs-, Umschulungs-, Weiterbildungs- und Eingliederungsmassnahmen von Gemeinden und staatlichen
 
 oder privaten Institutionen und Unternehmen ausrichten. Er kann selbst solche Massnahmen durchführen oder sich an Institutionen oder
@@ -57,7 +59,7 @@ Unternehmen beteiligen, die solche Massnahmen anbieten.
 2 Der Regierungsrat regelt Voraussetzungen, Art und Umfang dieser Massnahmen sowie das Verfahren.
 
 Art. 5
-Anstellungsprogramme für Arbeitslose
+Anstellungs-programme für Arbeitslose
 1 Der Kanton unterstützt Programme zur vorübergehenden Anstellung von Arbeitslosen.
 2 Er kann Beiträge an Anstellungsprogramme von Gemeinden und staatlichen oder gemeinnützigen Institutionen und Unternehmen ausrichten.
 
@@ -67,7 +69,7 @@ beteiligen, die solche Anstellungsprogramme durchführen.
 
 und Umfang dieser Anstellungsprogramme sowie das Verfahren.
 Art. 6
-Anschlusstaggelder
+Anschluss-taggelder
 1 Arbeitslose in wirtschaftlich bescheidenen Verhältnissen, deren Bezugsberechtigung bei der obligatorischen Arbeitslosenversicherung
 
 erschöpft ist, haben Anspruch auf höchstens 150 Anschlusstaggelder.
@@ -85,24 +87,27 @@ beschränken oder aufheben.
 5 Anschlusstaggelder werden nur an Personen ausgerichtet, die bereit sind, an einer zugewiesenen arbeitsmarktlichen Massnahme gemäss Art.
 
 59b AVIG teilzunehmen.
-6 Der Regierungsrat bestimmt die für die Anspruchsberechtigung massgeblichen Einkommens- und Vermögensgrenzen, die Voraussetzungen
+6 Der Regierungsrat bestimmt die für die Anspruchsberechtigung massgeblichen Einkommens- und Vermögensgrenzen, die Voraus-setzungen
 
-für den Bezug, den Zuschlag für Kinder- und Ausbildungszulagen, die Anrechnung von Ersatzeinkommen und Stipendien, den Anspruch bei
-Krankheit, Unfall und Mutterschaft, die Rahmenfristen sowie das Verfahren. Bei der Festlegung der wirtschaftlich bescheidenen Verhältnisse
-werden die Einkommens- und Vermögensverhältnisse der Ehe- oder Lebenspartnerin oder des Ehe- oder Lebenspartners mitberücksichtigt.
+für den Bezug, den Zuschlag für Kinder- und Ausbil-dungszulagen, die Anrechnung von Ersatzeinkommen und Stipen-dien, den Anspruch bei
+Krankheit, Unfall und Mutterschaft, die Rahmenfristen sowie das Verfahren. Bei der Festlegung der wirt-schaftlich bescheidenen Verhältnisse
+werden die Einkommens- und Vermögensverhältnisse der Ehe- oder Lebenspartnerin oder des Ehe- oder Lebenspartners mitberücksichtigt. Dies
+gilt auch bei eingetragener Partnerschaft. 7)
+
 Art. 7
 Härtefälle
 1 Zur Vermeidung von Härtefällen können im begründeten Einzelfall Anschlusstaggelder gemäss Art. 6 gewährt werden, auch wenn kein
 
 Anspruch auf Taggelder der obligatorischen Arbeitslosenversicherung besteht.
 2 Nicht als Härtefall gilt, wenn der Anspruch auf Anschlusstaggelder bereits ausgeschöpft ist.
+1/2007
 
 II.
 
 Organisation und Durchführung
 
 Art. 8
-Kantonale Arbeitslosenkasse
+Kantonale Arbeitslosen-kasse
 1 Der Kanton führt eine Arbeitslosenkasse als öffentlich-rechtliche Anstalt ohne eigene Rechtspersönlichkeit.
 2 Die kantonale Arbeitslosenkasse erfüllt alle Aufgaben, die ihr durch das AVIG sowie weitere Erlasse des Bundes zugewiesen werden. Sie ist
 
@@ -133,7 +138,7 @@ die kantonale Amtsstelle delegieren.
 
 kantonalen Arbeitslosenkasse mitzuwirken.
 Art. 11
-Aufsicht kantonale Arbeitslosenkasse
+Aufsicht kantonale Arbeitslosen-kasse
 1 Kantonale Aufsichtsbehörde ist der Regierungsrat oder das von ihm als zuständig bezeichnete Departement, soweit nicht die
 
 Aufsichtsbehörden des Bundes gemäss Art. 110 AVIG zuständig sind.
@@ -144,26 +149,29 @@ b)
 c)
 d)
 e)
-f)
 
 die Bezeichnung der externen Revisionsstelle;
 die Vereinbarung mit der AHV-Ausgleichskasse über die Deckung der Verwaltungskosten;
 die Genehmigung von Jahresrechnung und Jahresbericht der AHV-Aus-gleichskasse betreffend die Durchführung dieses Gesetzes;
 die Behandlung von Aufsichtsbeschwerden, welche nicht in die Zuständigkeit der Bundesbehörden fallen;
 der Erlass der notwendigen Ausführungsbestimmungen;
+
+f)
+
 die Festlegung des Satzes für die Beiträge der Arbeitgeberinnen und Arbeitgeber sowie der Arbeitnehmerinnen und Arbeitnehmer gemäss
 Art. 17 Abs. 1;
-
 g) die Bestimmung über die Verwendung des Vermögens gemäss Art. 19.
 Art. 12
-Deckung der Verwaltungskosten
+Deckung der Verwaltungs-kosten
 
 Sämtliche Kosten, die der AHV-Ausgleichskasse und der kantonalen Amtsstelle aus der Durchführung dieses Gesetzes entstehen, werden
 vergütet. Es kann ein fester Verwaltungskostenbeitrag vereinbart werden.
 Art. 13
-Zusätzliche Feiertage mit Entschädigungsanspruch
+Zusätzliche Feiertage mit Entschädi-gungsanspruch
 
 Der Regierungsrat bestimmt die weiteren Feiertage im Sinne von Art. 19 AVIG.
+1/2007
+
 Art. 14
 Auskunfts- und Schweigepflicht
 1 Personen, die Leistungen aufgrund dieses Gesetzes erhalten, ihre gesetzlichen Vertretungen und die Arbeitgeberinnen und Arbeitgeber müssen
@@ -239,8 +247,7 @@ e) Zinserträge und allfällige weitere Zuwendungen.
 3 Die Verwaltung des Sozialfonds obliegt der AHV-Ausgleichskasse als übertragene Aufgabe.
 
 Art. 18
-
-Kostenverteiler für Sozialfondsleistungen
+Kostenverteiler für Sozialfonds-leistungen
 1 Kosten, die der Sozialfonds gemäss Art. 16 trägt, werden zur Hälfte von den Arbeitgeberinnen und Arbeitgebern, zu einem Viertel von den
 Arbeitnehmerinnen und Arbeitnehmern und zu je einem Achtel vom Kanton und von den Gemeinden getragen. 4)
 2 Liegt der Beitrag der Arbeitgeberinnen und Arbeitgeber sowie der Arbeitnehmerinnen und Arbeitnehmer über der Höchstgrenze gemäss Art.
@@ -253,6 +260,7 @@ und Abs. 2 des Familien- und Sozialzulagengesetzes werden dabei mitberücksichti
 17 Abs. 2, kann der Grosse Rat den Anspruch auf Anschlusstaggelder gemäss Art. 6 einschränken oder aufheben.
 4 Der auf die Gemeinde entfallende Anteil wird nach der Wohnbevölkerung berechnet.
 5 Der Kanton stellt der AHV-Ausgleichskasse die notwendigen Mittel vorschüssig zur Verfügung.
+1/2007
 
 Art. 19
 Vermögen des Sozialfonds
@@ -272,7 +280,7 @@ Schweizerischen Unfallversicherungsanstalt.
 2 Der Regierungsrat regelt den Bezug der Beiträge und das Verfahren.
 
 Art. 21
-Finanzkompetenzen
+Finanz-kompetenzen
 1 Der Regierungsrat entscheidet über kollektive Beratungs-, Umschulungs-, Weiterbildungs- und Eingliederungsmassnahmen gemäss Art. 4 und
 
 Anstellungsprogramme gemäss Art. 5 bis insgesamt 1 Mio. Franken pro Jahr. Er kann die Kompetenz für den Beschluss solcher Massnahmen
@@ -283,11 +291,11 @@ zur Folge haben. Er kann bestimmte Massnahmen beschliessen oder den Ausgabenrahm
 
 IV. Rechtspflege und Strafbestimmungen
 Art. 22 6)
-Rechtsschutz im Bereich der Arbeitslosenversicherung 6)
+Rechtsschutz im Bereich der Arbeitslosen-versicherung 6)
 
 Kantonale Beschwerdeinstanz im Bereich der eidgenössischen Arbeitslosenversicherung ist das Obergericht (Art. 36a VRG).
 Art. 23
-Rechtsschutz im Bereich der Arbeitslosenhilfe 6)
+Rechtsschutz im Bereich der Arbeitslosen-hilfe 6)
 1 Gegen Verfügungen der kantonalen Arbeitslosenkasse und der kantonalen Amtsstelle aufgrund dieses Gesetzes kann innert 30 Tagen seit der
 
 Zustellung bei der verfügenden Stelle schriftlich und begründet Einsprache erhoben werden.
@@ -295,7 +303,7 @@ Zustellung bei der verfügenden Stelle schriftlich und begründet Einsprache erh
 Obergericht schriftlich und begründet Beschwerde erhoben werden (Art. 36a VRG). 6)
 
 Art. 24
-Strafbestimmungen
+Straf-bestimmungen
 
 Mit Busse wird bestraft, wer:
 a)
@@ -313,7 +321,6 @@ die vorgeschriebenen Formulare nicht oder nicht wahrheitsgetreu ausfüllt oder
 die Schweigepflicht verletzt.
 
 V. Schlussbestimmungen
-
 Art. 25
 Büsingen
 1 Der Regierungsrat kann die Leistungen dieses Gesetzes gesamthaft oder teilweise für Arbeitslose mit Wohnsitz in Büsingen, die bereits
@@ -326,8 +333,9 @@ deutschen Behörden ab.
 bei einem Arbeitgeber im Kanton Schaffhausen angestellt waren.
 Art. 26 5)
 Art. 27
-Übergangsbestimmungen
+1/2007 Übergangs-bestimmungen
 1 Für die Festlegung des Anspruchs und der Höhe von Anschlusstaggeldern gelten die Bestimmungen dieses Gesetzes ab seinem Inkrafttreten.
+
 2 Die Kosten für arbeitsmarktliche Massnahmen, die aufgrund des Gesetzes über die Arbeitslosenversicherung, Arbeitslosenfürsorge und über
 
 Präventivmassnahmen vom 28. November 1983 verfügt, bei Inkrafttreten dieses Gesetzes aber noch nicht abgeschlossen sind, werden im
@@ -361,3 +369,6 @@ vom 21. Juni 1999, in Kraft getreten am 1. Januar 2000 (Amtsblatt 1999, S.
 1413).
 6) Fassung gemäss G vom 20. März 2006, in Kraft getreten am 1. Juli 2006
 (Amtsblatt 2006, S. 395, S. 848).
+7) Fassung gemäss G vom 3. Juli 2006, in Kraft getreten am 1. Januar 2007
+(Amtsblatt 2006, S. 929, S. 1547).
+1/2007
