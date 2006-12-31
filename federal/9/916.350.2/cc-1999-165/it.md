@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/165"
 title: "Ordinanza del 7 dicembre 1998 concernente i supplementi e gli aiuti nel settore lattiero (Ordinanza sul sostegno del prezzo del latte, OSL)"
 short: "OSL"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20060401-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -33,7 +33,7 @@ Art. 2
 
 Supplemento per il latte trasformato in formaggio
 
-1 La Confederazione versa ai produttori un supplemento di 18 centesimi per ogni
+1 La Confederazione versa ai produttori un supplemento di 15 centesimi per ogni
 
 chilogrammo di latte trasformato in formaggio.5
 2 Se in un’azienda di trasformazione il tenore in grasso dell’intera quantità di latte è
@@ -56,8 +56,8 @@ Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 200
 Abrogata dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004
 (RU 2003 5491).
 5
-Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° mag. 2005
-(RU 2004 5481).
+Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° gen. 2007
+(RU 2006 893).
 6
 Nuovo testo giusta il n. I dell’O del 28 ago. 2002, in vigore dal 1° ott. 2002
 (RU 2002 3050).
@@ -84,10 +84,10 @@ Supplemento per il foraggiamento senza insilati
 
 1 Per il latte proveniente da bovini nutriti senza insilati la Confederazione versa ai
 
-produttori un ulteriore supplemento di 4 centesimi per ogni chilogrammo di latte
+produttori un ulteriore supplemento di 3 centesimi per ogni chilogrammo di latte
 trasformato in formaggio qualora il latte sia trasformato in formaggio dei seguenti
-gradi di consistenza, secondo l’articolo 55 capoverso 2 dell’ordinanza del 1° marzo
-19959 sulle derrate alimentari:
+gradi di consistenza, secondo l’articolo 38 capoverso 2 dell’ordinanza del DFI del
+23 novembre 20059 sulle derrate alimentari di origine animale:10
 a.
 
 a pasta extra dura;
@@ -98,12 +98,12 @@ a pasta dura;
 
 c.
 
-a pasta semidura.10
+a pasta semidura.11
 
 1bis Se in un’azienda di trasformazione il tenore in grasso dell’intera quantità di latte
 
 è corretto a un determinato valore mediante centrifugazione prima della caseificazione, il supplemento è moltiplicato in funzione del tenore in grasso per il rispettivo
-coefficiente secondo l’allegato 2.11
+coefficiente secondo l’allegato 2.12
 2 Il supplemento è versato unicamente per il latte trasformato senza additivi confor-
 
 memente alla legislazione sulle derrate alimentari ad eccezione di colture, presame e
@@ -125,13 +125,16 @@ essere presentate al servizio d’amministrazione almeno una volta all’anno.
 9
 10
 11
+12
 
 2
 
 Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004
 (RU 2003 5491).
 Introdotto dal n. I dell’O del 10 gen. 2001, in vigore dal 1° mag. 2001 (RU 2001 842).
-RS 817.02
+RS 817.022.108
+Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° gen. 2007
+(RU 2006 893).
 Nuovo testo giusta il n. I dell’O del 28 ago. 2002, in vigore dal 1° ott. 2002
 (RU 2002 3050).
 Introdotto dal n. I dell’O del 28 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 3050).
@@ -149,7 +152,7 @@ Conteggio e perenzione del diritto ai supplementi
 tardi entro il 15 dicembre.
 
 Sezione 3: Aiuti all’interno del Paese
-Art. 612
+Art. 613
 
 Aiuto per il burro
 
@@ -162,7 +165,7 @@ burro, un aiuto per ogni chilogrammo di grasso di latte. Da tale aiuto va dedott
 l’aiuto già concesso conformemente al capoverso 1.
 3 Il diritto all’aiuto sorge al momento della vendita del burro.
 
-Art. 6a13
+Art. 6a14
 
 Aiuto per il grasso di latte nella fabbricazione di gelato
 
@@ -198,8 +201,8 @@ di succedanei del latte da foraggio.
 
 a.
 
-12
 13
+14
 
 fabbrica, vende o valorizza ulteriormente nella propria azienda concentrati di
 proteine, caseina acida, paracaseina e caseinati;
@@ -239,7 +242,7 @@ Aiuto per il latte scremato somministrato agli animali
 
 La Confederazione versa un aiuto per il latte scremato indigeno prodotto nella
 propria azienda o acquistato, utilizzato allo stato fresco come foraggio.
-Art. 8a14
+Art. 8a15
 
 Aiuto per il latte intero in polvere e per il latte condensato
 
@@ -252,7 +255,7 @@ propria azienda con latte indigeno.
 contenuto in grasso di latte del 26 per cento.
 3 Il latte condensato non zuccherato prodotto con latte indigeno è equiparato al latte
 
-intero in polvere.15
+intero in polvere.16
 Art. 9
 
 Importo
@@ -270,8 +273,8 @@ servizio d’amministrazione.
 
 sentate al servizio d’amministrazione almeno una volta all’anno.
 
-14
 15
+16
 
 4
 
@@ -301,7 +304,7 @@ Versamento
 a.
 
 formaggio delle voci di tariffa 0406.10, 0406.20, 0406.30, ex 0406.40 e
-0406.90 della legge del 9 ottobre 198616 sulla tariffa delle dogane, esportato
+0406.90 della legge del 9 ottobre 198617 sulla tariffa delle dogane, esportato
 in Paesi non aderenti all’UE;
 
 b.
@@ -346,7 +349,7 @@ federale calcola l’aiuto all’esportazione per ogni chilogrammo di
 prodotto e decide se il diritto all’aiuto è dato secondo gli articoli 12 capoverso 1
 lettera b e 3.
 
-16
+17
 
 RS 632.10, Allegato
 
@@ -359,7 +362,7 @@ Commercio
 4 Alla domanda devono essere allegate la decisione dell’Ufficio federale secondo il
 
 capoverso 3 e la dichiarazione d’esportazione delle autorità doganali svizzere.
-5 ...17
+5 ...18
 
 Art. 16
 
@@ -422,10 +425,10 @@ procedura, le condizioni e la retribuzione delle prestazioni richieste sono disc
 in un contratto.
 2 Il mandato di prestazioni è assegnato ai sensi della legge federale del 16 dicembre
 
-199418 sugli acquisti pubblici.
+199419 sugli acquisti pubblici.
 
-17
 18
+19
 
 6
 
@@ -490,12 +493,12 @@ vendute senza essere state trasformate;
 
 c.
 
-trasformate nell’azienda.19
+trasformate nell’azienda.20
 
 2bis Riguardo alla quantità di materie prime trasformate nell’azienda occorre indicare:
 
-19
 20
+21
 
 a.
 
@@ -507,7 +510,7 @@ il genere di prodotti fabbricati;
 
 c.
 
-la quantità di prodotti fabbricati.20
+la quantità di prodotti fabbricati.21
 
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5491).
@@ -522,11 +525,11 @@ Commercio
 
 2ter I dati devono essere notificati conformemente alla struttura data dal servizio
 
-d’amministrazione.21
+d’amministrazione.22
 3 Il valorizzatore è tenuto a conservare per almeno tre anni le registrazioni, i rapporti
 
-e le ricevute inerenti agli aiuti e ai supplementi, necessari ai controlli.22
-Art. 21a23
+e le ricevute inerenti agli aiuti e ai supplementi, necessari ai controlli.23
+Art. 21a24
 
 Nota sull’utilizzazione
 
@@ -548,8 +551,8 @@ Esecuzione
 1 L’Ufficio federale esegue la presente ordinanza.
 2 L’Ufficio federale esegue controlli a campione e apre un’inchiesta se vi è sospetto
 
-di infrazione.24
-3 Emana le misure amministrative ai sensi degli articoli 169–171 LAgr.25
+di infrazione.25
+3 Emana le misure amministrative ai sensi degli articoli 169–171 LAgr.26
 
 Art. 23
 
@@ -558,11 +561,11 @@ Entrata in vigore
 1 La presente ordinanza entra in vigore il 1° maggio 1999.
 2 Essa rimane in vigore fino al 30 aprile 2009.
 
-21
 22
 23
 24
 25
+26
 
 8
 
@@ -578,7 +581,7 @@ Introdotto dal n. I dell’O del 10 giu. 2005 (RU 2005 2545).
 
 Sostegno del prezzo del latte
 
-Allegato 126
+Allegato 127
 (art. 7 cpv. 4)
 
 Requisiti di qualità per il latte scremato in polvere
@@ -594,7 +597,7 @@ pH
 Solubilità
 Controllo filtro
 
-26
+27
 
 Requisito
 
@@ -624,7 +627,7 @@ Originario, Allegato.
 
 Commercio
 
-Allegato 227
+Allegato 228
 (art. 2 cpv. 2)
 
 Coefficienti di conversione per i supplementi a favore del latte
@@ -670,7 +673,7 @@ Coefficiente
 1.003
 1.000
 
-27
+28
 
 10
 
