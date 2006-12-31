@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.920"
 title: "Verordnung zum Psychiatrie-Organisationsgesetz"
 lang: "de"
-version: "2005-12-31"
-source: "https://www.lexfind.ch/tolv/45592/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45593/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8508"
 format: "pdf"
 ---
@@ -22,10 +22,13 @@ Art.
 
 Zuständigkeiten 3
 
-1 Zuständiges Departement ist das Justiz-, Polizei- und Sanitätsdepartement.
+1
+
+4 Zuständiges Departement ist das Departement für Justiz, Sicherheit und Gesundheit.
+
 2
 
-4 Das Gesundheitsamt koordiniert die Wahrnehmung der Aufgaben, die ihm gemäss der Krankenpflegegesetzgebung
+5 Das Gesundheitsamt koordiniert die Wahrnehmung der Aufgaben, die ihm gemäss der Krankenpflegegesetzgebung
 
 und dem Sozialamt gemäss der Behindertengesetzgebung obliegen.
 II.
@@ -39,7 +42,7 @@ Rechnungsführung
 1 Die Psychiatrischen Dienste Graubünden haben für die einzelnen Rechnungskreise (Kliniken inklusive Gutsbetrieb,
 
 Heime) eigene Erfolgsrechnungen gemäss den Vorgaben des Kantons sowie von H+ Die Spitäler der Schweiz (für die
-Kliniken), des Heimverbandes Schweiz 5 und des Bundesamtes für Sozialversicherung (für die Heime) zu führen und auf
+Kliniken), des Heimverbandes Schweiz 6 und des Bundesamtes für Sozialversicherung (für die Heime) zu führen und auf
 Stufe Sachaufwandgruppen der Gesamtrechnung auszuweisen.
 2 Der Aktivenüberschuss bei der Überführung und die transitorischen Guthaben und Verpflichtungen gegenüber dem
 
@@ -84,12 +87,12 @@ Fremdmitteln und der Anlage von Mitteln haben sie die Finanzverwaltung anzuhöre
 Verfügung. Das Darlehen ist nach Marktkonditionen zu verzinsen.
 Art.
 
-6
+6 7
 
 Versicherungen
 
-Die Psychiatrischen Dienste Graubünden haben vor dem Abschluss von Versicherungsverträgen das Finanz- und
-Militärdepartement zu konsultieren.
+Die Psychiatrischen Dienste Graubünden haben vor dem Abschluss von Versicherungsverträgen das Departement für
+Finanzen und Gemeinden zu konsultieren.
 Art.
 
 7
@@ -111,7 +114,7 @@ Folgejahres zuzustellen.
 Betriebsrechnung.
 3
 
-6 Der Jahresbericht und die Jahresrechnung werden dem Grossen Rat in der Junisession des Folgejahres zur Kenntnis
+8 Der Jahresbericht und die Jahresrechnung werden dem Grossen Rat in der Junisession des Folgejahres zur Kenntnis
 
 gebracht. Im Jahresbericht sind die wichtigsten Leistungs- und Finanzdaten sowie Kennzahlen des Beitragscontrollings
 im Sinne des Finanzhaushaltsgesetzes aufzunehmen.
@@ -124,7 +127,7 @@ Budgetverfahren
 
 Budgetvorgaben
 
-7 Das Budget der Psychiatrischen Dienste Graubünden ist nach den Vorgaben des Departements zu erstellen. Die
+9 Das Budget der Psychiatrischen Dienste Graubünden ist nach den Vorgaben des Departements zu erstellen. Die
 
 Budgetunterlagen sind mit sämtlichen Leistungs- und Finanzdaten sowie Kennzahlen zu ergänzen, die den
 Anforderungen an das Beitragscontrolling im Sinne des Finanzhaushaltsgesetzes entsprechen.
@@ -138,7 +141,7 @@ Art.
 
 Budgeteinreichung
 
-8 Die Psychiatrischen Dienste Graubünden haben dem Gesundheitsamt bis am 15. Juni des Vorjahres eine
+10 Die Psychiatrischen Dienste Graubünden haben dem Gesundheitsamt bis am 15. Juni des Vorjahres eine
 
 Hochrechnung, bis am 15. August den Budgetentwurf und bis am 15. Oktober das von der Verwaltungskommission
 verabschiedete Budget für die Psychiatrischen Kliniken und Heime einzureichen.
@@ -154,7 +157,7 @@ Art.
 
 Differenzbereinigung
 
-9 Wird der beantragte Kantonsbeitrag an die Psychiatrischen Dienste Graubünden von der Regierung oder vom
+11 Wird der beantragte Kantonsbeitrag an die Psychiatrischen Dienste Graubünden von der Regierung oder vom
 
 Grossen Rat gegenüber dem Budgetentwurf beziehungsweise dem Budget der Psychiatrischen Dienste Graubünden
 resultierenden Betrag gekürzt, haben die Psychiatrischen Dienste Graubünden ihr Budget – soweit von den
@@ -168,7 +171,7 @@ IV.
 Art.
 
 Festsetzung des Kantonsbeitrages
-12 10
+12 12
 
 Beitragsbemessung
 
@@ -199,7 +202,7 @@ Art.
 
 Beitragsfestsetzung
 
-11 Das Departement legt aufgrund der Berichte des Gesundheitsamtes und des Sozialamtes den Kantonsbeitrag
+13 Das Departement legt aufgrund der Berichte des Gesundheitsamtes und des Sozialamtes den Kantonsbeitrag
 
 gemäss der Krankenpflege- und Behindertengesetzgebung fest.
 2 Die Regierung legt aufgrund der Gesamtrechnung den Beitrag des Kantons in seiner Eigenschaft als Träger der
@@ -221,7 +224,7 @@ Vorschusszahlungen bis zu 100 Prozent des voraussichtlichen Betriebsbeitrages de
 abzustimmen.
 Art.
 
-15a 12
+15a 14
 
 Rückstellungen und Reserven
 
@@ -299,19 +302,19 @@ Fassung gemäss RB vom 13. Dezember 2005; tritt am 31. Dezember 2005 in Kraft
 
 4
 
-Einfügung gemäss RB vom 13. Dezember 2005; tritt am 31. Dezember 2005 in Kraft
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4292; am 1. Januar 2007 in Kraft getreten
 
 5
 
-Nunmehr Verband Heime und Institutionen Schweiz
+Einfügung gemäss RB vom 13. Dezember 2005; tritt am 31. Dezember 2005 in Kraft
 
 6
 
-Fassung gemäss RB vom 13. Dezember 2005; tritt am 31. Dezember 2005 in Kraft
+Nunmehr Verband Heime und Institutionen Schweiz
 
 7
 
-Fassung gemäss RB vom 13. Dezember 2005; tritt am 31. Dezember 2005 in Kraft
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4292; am 1. Januar 2007 in Kraft getreten
 
 8
 
@@ -330,5 +333,13 @@ Fassung gemäss RB vom 13. Dezember 2005; tritt am 31. Dezember 2005 in Kraft
 Fassung gemäss RB vom 13. Dezember 2005; tritt am 31. Dezember 2005 in Kraft
 
 12
+
+Fassung gemäss RB vom 13. Dezember 2005; tritt am 31. Dezember 2005 in Kraft
+
+13
+
+Fassung gemäss RB vom 13. Dezember 2005; tritt am 31. Dezember 2005 in Kraft
+
+14
 
 Einfügung gemäss RB vom 13. Dezember 2005; tritt am 31. Dezember 2005 in Kraft

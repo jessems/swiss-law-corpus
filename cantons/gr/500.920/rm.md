@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.920"
 title: "Verordnung zum Psychiatrie-Organisationsgesetz"
 lang: "rm"
-version: "2005-12-31"
-source: "https://www.lexfind.ch/tolv/45592/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45593/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8508"
 format: "pdf"
 ---
@@ -22,10 +22,13 @@ Art.
 
 Cumpetenzas 3
 
-1 Il departament cumpetent è il departament da giustia, polizia e sanitad.
+1
+
+4 Il departament cumpetent è il departament da giustia, segirezza e sanadad.
+
 2
 
-4 L'uffizi da sanadad coordinescha l'adempliment da las incumbensas ch'èn sia chaussa tenor la legislaziun per
+5 L'uffizi da sanadad coordinescha l'adempliment da las incumbensas ch'èn sia chaussa tenor la legislaziun per
 
 promover la tgira da malsauns e ch'èn chaussa da l'uffizi social tenor la legislaziun davart las persunas impedidas.
 II.
@@ -39,11 +42,11 @@ Contabilitad
 1 Per ils singuls circuls da contabilitad (clinicas inclusiv il bain puril, chasas) ston ils servetschs psichiatrics dal Grischun
 
 manar agens quints economics tenor las directivas dal chantun sco er da "Ils ospitals da la Svizra H+" (per las clinicas),
-da la federaziun da chasas da dimora svizras 5 e da l'uffizi federal da las assicuranzas socialas (per las chasas) e ston
+da la federaziun da chasas da dimora svizras 6 e da l'uffizi federal da las assicuranzas socialas (per las chasas) e ston
 als cumprovar sin il stgalim da las gruppas dals custs reals dal quint total.
-2 En la bilantscha ston vegnir preschentads il surpli da las activas il mument dal transferiment ed ils dabuns transitoris e
+2 En la bilantscha ston vegnir preschentads il surpli da las activas il mument dal transferiment ed ils dabuns transitorics e
 
-las obligaziuns transitorias visavi il chantun.
+las obligaziuns transitoricas visavi il chantun.
 Art.
 
 3
@@ -83,12 +86,12 @@ da terzas persunas ed avant che investir meds ston els consultar l'administraziu
 las activas. L'emprest da daners sto vegnir tschainsì tenor las cundiziuns dal martgà.
 Art.
 
-6
+6 7
 
 Assicuranzas
 
-Ils servetschs psichiatrics dal Grischun ston consultar il departament da finanzas e militar avant che concluder contracts
-d'assicuranza.
+Ils servetschs psichiatrics dal Grischun ston consultar il departament da finanzas e vischnancas avant che concluder
+contracts d'assicuranza.
 Art.
 
 7
@@ -111,7 +114,7 @@ manaschi pli extendì.
 
 3
 
-6 Il rapport annual ed il quint annual vegnan rendids enconuschents al cussegl grond en la sessiun da zercladur da
+8 Il rapport annual ed il quint annual vegnan rendids enconuschents al cussegl grond en la sessiun da zercladur da
 
 l'onn suandant. En il rapport annual ston vegnir integrads tut las datas impurtantas da prestaziun e da finanzas sco er ils
 indicaturs dal controlling da las contribuziuns en il senn da la lescha davart las finanzas dal chantun Grischun.
@@ -124,7 +127,7 @@ Procedura da preventiv
 
 Directivas dal preventiv
 
-7 Il preventiv dals servetschs psichiatrics dal Grischun sto vegnir fatg tenor las directivas dal departament. Ils
+9 Il preventiv dals servetschs psichiatrics dal Grischun sto vegnir fatg tenor las directivas dal departament. Ils
 
 documents dal preventiv ston vegnir cumplettads cun tut las datas da prestaziun e da finanzas sco er cun indicaturs che
 correspundan a las pretensiuns al controlling da las contribuziuns en il senn da la lescha davart las finanzas dal chantun
@@ -139,7 +142,7 @@ Art.
 
 Inoltraziun dal preventiv
 
-8 Ils servetschs psichiatrics dal Grischun ston preschentar a l'uffizi da sanadad fin ils 15 da zercladur da l'onn
+10 Ils servetschs psichiatrics dal Grischun ston preschentar a l'uffizi da sanadad fin ils 15 da zercladur da l'onn
 
 precedent ina calculaziun approximativa, fin ils 15 d'avust in sboz dal preventiv e fin ils 15 d'october il preventiv ch'è
 vegnì deliberà da la cumissiun administrativa, e quai per las clinicas psichiatricas e per las chasas.
@@ -154,7 +157,7 @@ Art.
 
 Eliminaziun da las differenzas
 
-9 Sche la contribuziun chantunala als servetschs psichiatrics dal Grischun ch'è vegnida dumandada vegn scursanida
+11 Sche la contribuziun chantunala als servetschs psichiatrics dal Grischun ch'è vegnida dumandada vegn scursanida
 da la regenza u dal cussegl grond en cumparegliaziun cun il sboz dal preventiv respectivamain cun l'import che resulta
 per il preventiv dals servetschs psichiatrics dal Grischun, ston ils servetschs psichiatrics dal Grischun repassar lur
 preventiv – uschenavant che quai è pussaivel sin basa da las obligaziuns surpigliadas – ed eventualmain mussar en tge
@@ -169,7 +172,7 @@ IV.
 Art.
 
 Fixaziun da la contribuziun chantunala
-12 10
+12 12
 
 Calculaziun da la contribuziun
 
@@ -200,7 +203,7 @@ Art.
 
 Fixaziun da la contribuziun
 
-11 Sin basa dals rapports da l'uffizi da sanadad e da l'uffizi dal servetsch social fixescha il departament la contribuziun
+13 Sin basa dals rapports da l'uffizi da sanadad e da l'uffizi dal servetsch social fixescha il departament la contribuziun
 
 chantunala tenor la legislaziun davart la tgira da malsauns e davart las persunas impedidas.
 2 Sin basa dal quint general fixescha la regenza – en sia funcziun sco purtader dals servetschs psichiatrics dal Grischun
@@ -218,7 +221,7 @@ pertschient da la contribuziun da gestiun probabla per l'onn current (senza ina 
 2 Ils pajaments anticipads ston vegnir accordads – uschenavant che quai è pussaivel – cun il basegn da liquiditad dals
 
 servetschs psichiatrics dal Grischun.
-15a 12
+15a 14
 
 Art.
 
@@ -244,10 +247,10 @@ Registraziun da la contribuziun
 1 En il quint annual dal chantun duai sche pussaivel vegnir cumpigliada l'entira contribuziun da gestiun per l'onn current
 
 respectiv.
-2 Sche pajaments anticipads pli pitschens èn necessaris pervi d'in basegn da liquiditad pli pitschen dals servetschs
+2 Sche pajaments anticipads pli pitschens èn necessaris pervia d'in basegn da liquiditad pli pitschen dals servetschs
 
 psichiatrics dal Grischun fin la fin da l'onn en cumparegliaziun cun l'eventuala contribuziun da gestiun, sto la differenza
-vegnir messa transitoriamain a quint al quint dal chantun en il rom dal credit deliberà. Ils servetschs psichiatrics dal
+vegnir messa transitoricamain a quint al quint dal chantun en il rom dal credit deliberà. Ils servetschs psichiatrics dal
 Grischun ston communitgar fin il pli tard la fin da schaner da l'onn suandant la bilantscha presumptiva.
 VI.
 
@@ -300,19 +303,19 @@ versiun tenor CR dals 13 da december 2005; entra en vigur ils 31 da december 200
 
 4
 
-integraziun tenor CR dals 13 da december 2005; entra en vigur ils 31 da december 2005
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4292; entrà en vigur il 1. da schaner 2007
 
 5
 
-ussa associaziun dals instituts socials e da tgira svizzers
+integraziun tenor CR dals 13 da december 2005; entra en vigur ils 31 da december 2005
 
 6
 
-versiun tenor CR dals 13 da december 2005; entra en vigur ils 31 da december 2005
+ussa associaziun dals instituts socials e da tgira svizzers
 
 7
 
-versiun tenor CR dals 13 da december 2005; entra en vigur ils 31 da december 2005
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4292; entrà en vigur il 1. da schaner 2007
 
 8
 
@@ -331,5 +334,13 @@ versiun tenor CR dals 13 da december 2005; entra en vigur ils 31 da december 200
 versiun tenor CR dals 13 da december 2005; entra en vigur ils 31 da december 2005
 
 12
+
+versiun tenor CR dals 13 da december 2005; entra en vigur ils 31 da december 2005
+
+13
+
+versiun tenor CR dals 13 da december 2005; entra en vigur ils 31 da december 2005
+
+14
 
 integraziun tenor CR dals 13 da december 2005; entra en vigur ils 31 da december 2005
