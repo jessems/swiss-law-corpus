@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.1"
 title: "Steuergesetz"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/129910/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/129915/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23108"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ wenn sie sich hier, ungeachtet vorübergehender Unterbrechung, bei Ausübung ein
 Steuergesetz für weibliche und männliche Personen, ausser wenn sich aus der
 Natur der Sache ergibt, dass ein Begriff ausschliesslich auf Angehörige eines
 bestimmten Geschlechts ausgelegt werden kann.
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 1
 
@@ -134,7 +134,7 @@ welches das unmündige Kind selbstständig besteuert wird.18
 schaften sind als solche nicht steuerpflichtig; ihr Einkommen und Ver- von Personengemeinschaften
 mögen wird den Teilhabern und Kommanditären zugerechnet.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 3
 
@@ -238,7 +238,7 @@ Bruttobetrag:
 a. des in der Schweiz gelegenen unbeweglichen Vermögens und von
 dessen Einkünften,
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 5
 
@@ -323,7 +323,7 @@ Personenunternehmen,
 b. bei der Übertragung eines Betriebs oder eines Teilbetriebs auf eine
 juristische Person,
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 7
 
@@ -402,7 +402,7 @@ steuerbar.
 Wohnrecht belasteten Vermögen werden dem Nutzniesser oder
 Wohnrechtsberechtigten zugerechnet.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 9
 
@@ -497,7 +497,7 @@ statt, kann im Umfang der stillen Reserven eine Rückstellung gebildet
 werden. Diese Rückstellung ist innert angemessener Frist zur Abschreibung auf dem Ersatzobjekt zu verwenden oder zu Gunsten der
 Erfolgsrechnung aufzulösen.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 11
 
@@ -589,7 +589,7 @@ von ihm unterhaltenen Personen, soweit der Steuerpflichtige die abhängige
 Kosten selber trägt und diese 5 Prozent der um die Aufwendun- Abzüge
 gen gemäss §§ 26–31 verminderten steuerbaren Einkünfte übersteigen,
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 13
 
@@ -692,7 +692,7 @@ Fr. 61 000
 13% für Einkommensteile über
 Fr. 234 900
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 V. Steuerberechnung
 1. Steuertarife
@@ -809,7 +809,7 @@ c. Landumlegungen zwecks Güterzusammenlegung, Quartierplanung, Grenzbereinigung
 angesichts drohender Enteignung,
 a.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 17
 
@@ -923,7 +923,7 @@ jede Steuerperiode festgesetzt und erhoben.
 3 Besteht die Steuerpflicht nur während eines Teils der Steuerperiode, wird die Steuer auf den in diesem Zeitraum erzielten Einkünften erhoben. Dabei bestimmt sich der Steuersatz für regelmässig
 fliessende Einkünfte nach dem auf zwölf Monate berechneten Einkommen; nicht regelmässig fliessende Einkünfte werden für die Satzbestimmung nicht umgerechnet. § 37 bleibt vorbehalten.
 4 Für die Abzüge gilt Abs. 3 sinngemäss.
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 19
 
@@ -1019,7 +1019,7 @@ ausscheidung
 2 Bei wirtschaftlicher Zugehörigkeit beschränkt sich die Steuerpflicht auf die Teile des Gewinns und Kapitals, für die gemäss § 56 eine
 Steuerpflicht im Kanton besteht.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 21
 
@@ -1122,7 +1122,7 @@ b.
 c.
 d.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 23
 
@@ -1201,7 +1201,7 @@ b. Verlegung des Sitzes, der Verwaltung, eines Geschäftsbetriebs oder
 einer Betriebsstätte innerhalb der Schweiz, soweit keine Veräusserungen oder buchmässigen Aufwertungen vorgenommen werden,
 c. Kapitalzuwachs aus Erbschaft, Vermächtnis oder Schenkung.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 25
 
@@ -1285,7 +1285,7 @@ Stiftungen und
 gerechnet.
 Anlagefonds
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 27
 
@@ -1374,7 +1374,7 @@ Gesellschaften
 tätigkeit ausüben, entrichten die Gewinnsteuer wie folgt:
 a. Erträge aus Beteiligungen gemäss § 72 sowie Kapital- und Aufwertungsgewinne auf solchen Beteiligungen sind steuerfrei,
 b. die übrigen Einkünfte aus der Schweiz werden ordentlich besteuert,
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 29
 
@@ -1476,7 +1476,7 @@ mille, für alle anderen juristischen Personen 0,75 Promille des steuerbaren Eig
 Personen, einschliesslich der Anlagefonds, unter Fr. 100 000 wird nicht
 besteuert.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 31
 
@@ -1577,7 +1577,7 @@ zubehalten und bei anderen Leistungen (insbesondere Natural- Leistung
 leistungen und Trinkgeldern) die geschuldete Steuer vom Arbeitnehmer einzufordern,
 b. dem Steuerpflichtigen eine Aufstellung oder eine Bestätigung über
 den Steuerabzug auszustellen,
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 33
 
@@ -1661,7 +1661,7 @@ Transporten
 Vergütungen von einem Arbeitgeber mit Sitz oder Betriebsstätte im
 Kanton erhalten, werden für diese Leistungen nach den §§ 88–90 besteuert.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 35
 
@@ -1756,7 +1756,7 @@ c. das Grundpfand liegt.
 in welcher der Schuldner der steuerbaren Leistung bei Fälligkeit Sitz
 oder Betriebsstätte hat.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 37
 
@@ -1847,7 +1847,7 @@ Gegenpartei einen abweichenden Antrag gestellt hat.25
 3 Im Übrigen treffen die Rekurskommissionen ihre Entscheide in
 Dreierbesetzung.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 39
 
@@ -1940,7 +1940,7 @@ an die Ehegatten gemeinsam gerichtet. Zustellungen an Ehegatten, die
 in gerichtlich oder tatsächlich getrennter Ehe leben, erfolgen an jeden
 Ehegatten gesondert.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 41
 
@@ -2039,7 +2039,7 @@ gebenden tatsächlichen und rechtlichen Verhältnisse fest.
 
 Steuerbehörden
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 43
 
@@ -2128,7 +2128,7 @@ nimmt die erforderlichen Untersuchungen vor.
 2 Der Steuerpflichtige ist berechtigt, seine Steuererklärung vor 1. Vorbereitung
 dem kantonalen Steueramt mündlich zu vertreten.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 45
 
@@ -2222,7 +2222,7 @@ zuzustellen. Dem Rekurrenten wird auf Verlangen ein Doppel der
 Rekursantwort zugestellt.
 2 Ausnahmsweise kann ein weiterer Schriftenwechsel oder eine
 mündliche Verhandlung angeordnet werden.
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 47
 
@@ -2288,10 +2288,9 @@ Verwaltungsgericht erheben.
 vor der Rekurskommission sinngemäss.
 § 154. 1 Gegen den Entscheid des Verwaltungsgerichts können III. Verwalder Steuerpflichtige, das kantonale Steueramt, die Gemeinde und die tungsgerichtsEidgenössische Steuerverwaltung Verwaltungsgerichtsbeschwerde beim beschwerde
 an das
-Bundesgericht erheben.
+Bundesgericht erheben.*
 Bundesgericht
 2 Im Verfahren bei Erhebung der Quellensteuer steht das Beschwerderecht auch dem Schuldner der steuerbaren Leistung zu.
-
 G. Änderung rechtskräftiger Entscheide
 § 155. 1 Ein rechtskräftiger Entscheid kann auf Antrag oder von I. Revision
 Amtes wegen zu Gunsten des Steuerpflichtigen revidiert werden,
@@ -2307,10 +2306,9 @@ ordentlichen Verfahren hätte geltend machen können.
 § 156. Das Revisionsbegehren muss innert 90 Tagen nach Ent- 2. Frist
 deckung des Revisionsgrundes, spätestens aber innert zehn Jahren
 nach Mitteilung des Entscheids eingereicht werden.
-§ 157. 1 Das Revisionsbegehren ist schriftlich der Behörde einzu- 3. Revisionsbegehren
-reichen, die den Entscheid getroffen hat.
-
-1. 7. 06 - 53
+* Unter der Verwaltungsgerichtsbeschwerde an das Bundesgericht ist die Beschwerde in öffenlich-rechtlichen Angelegenheiten an das Bundesgericht zu
+verstehen (OS 61, 480).
+1. 1. 07 - 55
 
 49
 
@@ -2318,14 +2316,16 @@ reichen, die den Entscheid getroffen hat.
 
 Steuergesetz
 
-2
+3. Revisionsbegehren
 
-Das Revisionsbegehren muss enthalten:
+§ 157. 1 Das Revisionsbegehren ist schriftlich der Behörde einzureichen, die den Entscheid getroffen hat.
+2 Das Revisionsbegehren muss enthalten:
 a. die genaue Bezeichnung der einzelnen Revisionsgründe,
 b. einen Antrag, in welchem Umfang der frühere Entscheid aufzuheben und wie neu zu entscheiden sei.
 3 Die Beweismittel für die Revisionsgründe sowie für die Behauptung, dass seit Entdeckung der Revisionsgründe noch nicht 90 Tage
 verflossen sind, sollen dem Revisionsbegehren beigelegt oder, sofern
 dies nicht möglich ist, genau bezeichnet werden.
+
 4. Verfahren
 und Entscheid
 
@@ -2359,20 +2359,17 @@ angegeben und haben die Steuerbehörden die Bewertung anerkannt,
 kann keine Nachsteuer erhoben werden, selbst wenn die Bewertung
 ungenügend war.
 
-2. Verwirkung
-
-§ 161. 1 Das Recht, ein Nachsteuerverfahren einzuleiten, erlischt
-zehn Jahre nach Ablauf der Steuerperiode, für die eine Einschätzung
-zu Unrecht unterblieben oder eine rechtskräftige Einschätzung unvollständig ist.
 50
 
 Steuergesetz
 
 631.1
 
+§ 161. 1 Das Recht, ein Nachsteuerverfahren einzuleiten, erlischt 2. Verwirkung
+zehn Jahre nach Ablauf der Steuerperiode, für die eine Einschätzung
+zu Unrecht unterblieben oder eine rechtskräftige Einschätzung unvollständig ist.
 2 Das Recht, die Nachsteuer festzusetzen, erlischt 15 Jahre nach
 Ablauf der Steuerperiode, auf die sie sich bezieht.
-
 § 162. 1 Die Einleitung des Nachsteuerverfahrens wird dem 3. Verfahren
 Steuerpflichtigen unter Angabe des Grundes schriftlich mitgeteilt.
 2 Mit der staatlichen wird gleichzeitig auch die kommunale Nachsteuer ermittelt.
@@ -2397,14 +2394,8 @@ verwalten oder verwahren, dürfen über dieses vor Aufnahme des In- der Inventar
 ventars nur mit Zustimmung der Inventarbehörde verfügen.
 2 Zur Sicherung des Inventars kann die Inventarbehörde die sofortige Siegelung vornehmen. Diese Massnahme kann auch das kantonale
 Steueramt ergreifen.
-§ 166. 1 Die Erben, die gesetzlichen Vertreter von Erben, die Erb- IV. Mitwirkungspflichten
-schaftsverwalter und die Willensvollstrecker sind verpflichtet,
-a. über alle Verhältnisse, die für die Feststellung der Steuerfaktoren
-des Erblassers von Bedeutung sein können, wahrheitsgemäss Auskunft zu erteilen,
-b. alle Bücher, Urkunden, Ausweise und Aufzeichnungen, die über
-den Nachlass Aufschluss verschaffen können, vorzuweisen,
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 51
 
@@ -2412,6 +2403,13 @@ den Nachlass Aufschluss verschaffen können, vorzuweisen,
 
 Steuergesetz
 
+IV. Mitwirkungspflichten
+
+§ 166. 1 Die Erben, die gesetzlichen Vertreter von Erben, die Erbschaftsverwalter und die Willensvollstrecker sind verpflichtet,
+a. über alle Verhältnisse, die für die Feststellung der Steuerfaktoren
+des Erblassers von Bedeutung sein können, wahrheitsgemäss Auskunft zu erteilen,
+b. alle Bücher, Urkunden, Ausweise und Aufzeichnungen, die über
+den Nachlass Aufschluss verschaffen können, vorzuweisen,
 c. alle Räumlichkeiten und Behältnisse zu öffnen, die dem Erblasser
 zur Verfügung gestanden haben.
 2 Erben und gesetzliche Vertreter von Erben, die mit dem Erblasser in einem gemeinsamen Haushalt gelebt oder Vermögensgegenstände des Erblassers verwahrt oder verwaltet haben, müssen auch
@@ -2421,6 +2419,7 @@ Inventars Kenntnis von Gegenständen des Nachlasses, die nicht im
 Inventar verzeichnet sind, muss er diese innert zehn Tagen der Inventarbehörde bekanntgeben.
 4 Der Inventaraufnahme müssen mindestens ein handlungsfähiger
 Erbe und der gesetzliche Vertreter unmündiger oder entmündigter Erben beiwohnen.
+
 V. Auskunftsund Bescheinigungspflicht
 
 § 167. 1 Dritte, die Vermögenswerte des Erblassers verwahrten
@@ -2441,21 +2440,19 @@ VII. Inventarbehörde
 Einschätzungsgemeinde. Hat jedoch der Erblasser im Todesjahr seinen Wohnsitz in eine andere zürcherische Gemeinde verlegt, ist das
 Steueramt dieser Gemeinde zuständig. Das kantonale Steueramt kann
 sich bei der Inventaraufnahme vertreten lassen.
-2 Ordnet die Vormundschaftsbehörde oder der Richter eine Inventaraufnahme an, wird eine Ausfertigung des Inventars der Inventarbehörde zugestellt. Diese kann es übernehmen oder nötigenfalls ergänzen.
 
-I. Verfahren bei Steuerbefreiungen
-I. Gesuch
-
-§ 170. 1 Gesuche um Steuerbefreiung sind beim kantonalen
-Steueramt einzureichen.
 52
 
 Steuergesetz
 
 631.1
 
-2 Das kantonale Steueramt stellt sie der Gemeinde zur Vernehmlassung zu.
+2 Ordnet die Vormundschaftsbehörde oder der Richter eine Inventaraufnahme an, wird eine Ausfertigung des Inventars der Inventarbehörde zugestellt. Diese kann es übernehmen oder nötigenfalls ergänzen.
 
+I. Verfahren bei Steuerbefreiungen
+§ 170. 1 Gesuche um Steuerbefreiung sind beim kantonalen I. Gesuch
+Steueramt einzureichen.
+2 Das kantonale Steueramt stellt sie der Gemeinde zur Vernehmlassung zu.
 § 171. 1 Bei Abweisung eines Gesuchs um Steuerbefreiung kön- II. Verfahren
 nen Kosten auferlegt werden.
 2 Im Übrigen gelten die Bestimmungen über die Verfahrensgrundsätze, das Einschätzungs-, das Rekurs- und Beschwerdeverfahren sinngemäss.
@@ -2478,14 +2475,7 @@ rechnet:
 a. zu Gunsten des Steuerpflichtigen auf sämtlichen Zahlungen, die
 bis zur Schlussrechnung geleistet werden. Anstelle dieser Zinsen
 können auch Skonti gewährt werden,
-b. zu Lasten des Steuerpflichtigen ab einem Verfalltag in der Steuerperiode.
-2 Die Einzelheiten, einschliesslich des Verfalltags in der Steuerperiode, werden durch Verordnung festgelegt.
-§ 175. 1 Die Fälligkeiten und Zahlungsfristen für nicht perio- III. Nicht
-periodische
-dische Steuern werden durch Verordnung festgelegt.
-Steuern
-
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 53
 
@@ -2493,6 +2483,13 @@ Steuern
 
 Steuergesetz
 
+b. zu Lasten des Steuerpflichtigen ab einem Verfalltag in der Steuerperiode.
+2 Die Einzelheiten, einschliesslich des Verfalltags in der Steuerperiode, werden durch Verordnung festgelegt.
+III. Nicht
+periodische
+Steuern
+
+§ 175. 1 Die Fälligkeiten und Zahlungsfristen für nicht periodische Steuern werden durch Verordnung festgelegt.
 2 Für vorzeitige Zahlungen werden in der Regel Vergütungszinsen
 berechnet. Für verspätete Zahlungen werden Verzugszinsen erhoben.
 3 Auf Steuerrückerstattungen werden Vergütungszinsen gewährt.
@@ -2537,17 +2534,20 @@ Ehegatten
 zurückzuerstatten, die noch auf Grund von provisorischen Rechnungen oder Schlussrechnungen zuhanden beider Ehegatten geleistet
 wurden, erfolgt die Rückerstattung je zur Hälfte an jeden der beiden
 Ehegatten.
-2 Solche Steuerrückerstattungen können auch verrechnet werden
+
+54
+
+Steuergesetz
+
+631.1
+
+2
+
+Solche Steuerrückerstattungen können auch verrechnet werden
 a. entweder mit provisorischen Rechnungen oder mit Schlussrechnungen zuhanden beider Ehegatten
 b. oder je zur Hälfte mit provisorischen Rechnungen oder mit Schlussrechnungen zuhanden jedes Ehegatten.
 3 Im Übrigen bleibt vorbehalten, dass die Ehegatten von sich aus
 dem zuständigen Steueramt eine anderweitige Vereinbarung bekanntgegeben haben.
-
-54
-
-631.1
-
-Steuergesetz
 
 B. Steuersicherung
 § 181. 1 Hat der Steuerpflichtige keinen Wohnsitz in der Schweiz I. Sicherstellung
@@ -2570,11 +2570,21 @@ C. Steuererlass
 § 183. Steuerpflichtigen, deren Leistungsfähigkeit durch beson- I. Vorausdere Verhältnisse, wie aussergewöhnliche Belastung durch den Unter- setzungen
 halt der Familie, andauernde Arbeitslosigkeit oder Krankheit, Unglücksfälle, Verarmung, Erwerbsunfähigkeit oder andere Umstände
 beeinträchtigt ist, können Steuern ganz oder teilweise erlassen werden.
+1. 1. 07 - 55
+
+55
+
+631.1
+II. Erlassverfahren
+1. Entscheid
+der Gemeinde
+
 § 184.
 
+Steuergesetz
 1
 
-Der Entscheid über den Steuererlass steht der Gemeinde II. Erlass-
+Der Entscheid über den Steuererlass steht der Gemeinde
 
 zu.
 2
@@ -2584,22 +2594,10 @@ Der Entscheid ist dem Steuerpflichtigen und, wenn Steuererlass
 gewährt wird, dem kantonalen Steueramt mitzuteilen.
 3
 
-verfahren
-1. Entscheid
-der Gemeinde
+2. Rekurs
+des Steuerpflichtigen
 
-§ 185. 1 Gegen den Entscheid der Gemeinde kann der Steuer- 2. Rekurs
-pflichtige innert 30 Tagen nach Zustellung Rekurs bei der Finanz- des Steuerpflichtigen
-direktion erheben.
-
-1. 7. 06 - 53
-
-55
-
-631.1
-
-Steuergesetz
-
+§ 185. 1 Gegen den Entscheid der Gemeinde kann der Steuerpflichtige innert 30 Tagen nach Zustellung Rekurs bei der Finanzdirektion erheben.
 2 Die Bestimmungen über das Rekursverfahren bei Einschätzungen für die Staatssteuern gelten sinngemäss.
 3 Die Finanzdirektion entscheidet als letzte Instanz.
 
@@ -2630,33 +2628,25 @@ ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz Quellensteuern.
 § 188. Die Gemeinden setzen jedes Kalenderjahr den Steuerfuss
 in Prozenten der einfachen Staatssteuer fest.
 
-3. Bestand
-und Umfang
-der Steuerpflicht
-a. Im
-Allgemeinen
-
-§ 189. 1 Die Bestimmungen über die Steuerpflicht für die Staatssteuern gelten unter Vorbehalt der nachfolgenden Bestimmungen
-auch für die Gemeindesteuern.
-2 Die für die Staatssteuern getroffenen Entscheide über Bestand
-und Umfang der Steuerpflicht gelten auch für die Gemeindesteuern.
-
-b. Bei
-Verlegung
-des Wohnsitzes
-oder Sitzes
-
-§ 190. Verlegt ein Steuerpflichtiger seinen steuerrechtlichen
-Wohnsitz oder seinen Sitz in eine andere zürcherische Gemeinde,
-dauert die Steuerhoheit der Wegzugsgemeinde für die laufende
-Steuerperiode unverändert fort.
-
 56
 
 Steuergesetz
 
 631.1
 
+§ 189. 1 Die Bestimmungen über die Steuerpflicht für die Staats- 3. Bestand
+steuern gelten unter Vorbehalt der nachfolgenden Bestimmungen und Umfang
+der Steuerauch für die Gemeindesteuern.
+pflicht
+2 Die für die Staatssteuern getroffenen Entscheide über Bestand
+a. Im
+und Umfang der Steuerpflicht gelten auch für die Gemeindesteuern. Allgemeinen
+§ 190. Verlegt ein Steuerpflichtiger seinen steuerrechtlichen b. Bei
+Wohnsitz oder seinen Sitz in eine andere zürcherische Gemeinde, Verlegung
+Wohnsitzes
+dauert die Steuerhoheit der Wegzugsgemeinde für die laufende des
+oder Sitzes
+Steuerperiode unverändert fort.
 § 191. 1 Ist eine Person in mehreren zürcherischen Gemeinden c. Bei
 steuerpflichtig, wird zwischen den beteiligten Gemeinden eine Steuer- Steuerpflicht
 mehreren
@@ -2668,8 +2658,7 @@ einfachen Staatssteuer zuzuweisen. Die restlichen vier Fünftel sind auf
 die beteiligten Gemeinden im Verhältnis der auf diese Gemeinden entfallenden Anteile am Gesamteinkommen und an den Gesamtaktiven
 zu verlegen.
 § 192. 1 Ist die kommunale Steuerhoheit streitig, entscheidet das II. Verfahren
-Steueramt der betreffenden Gemeinde über die Gemeindesteuer- 1. Steuerhoheit
-pflicht.
+Steueramt der betreffenden Gemeinde über die Gemeindesteuerpflicht. 1. Steuerhoheit
 2 Gegen diesen Entscheid kann Einsprache erhoben werden. Die
 Bestimmungen über das Einspracheverfahren bei Einschätzungen für
 die Staatssteuern gelten sinngemäss.
@@ -2684,24 +2673,31 @@ Staatssteuern gelten sinngemäss.
 § 195. Gegen die Festsetzung der Ausscheidungsgrundlagen kön- c. Einsprache
 nen der Steuerpflichtige und die beteiligten Gemeinden Einsprache
 erheben. Die Bestimmungen über das Einspracheverfahren bei Einschätzungen für die Staatssteuern gelten sinngemäss.
-§ 196. Für die Anfechtung des Einspracheentscheids über Be- 3. Rechtsmittel
-stand und Umfang der Gemeindesteuerpflicht gelten die Bestimmungen über das Rekurs- und Beschwerdeverfahren bei Einschätzungen
-für die Staatssteuern sinngemäss.
-§ 197. 1 Die Bestimmungen über Steuerbezug und Steuererlass III. Steuerbezug
-und Steuererlass
-für die Staatssteuern werden entsprechend angewendet.
-2 Ein für die Staatssteuer bewilligter Steuererlass bewirkt einen 1. Im
-Allgemeinen
-entsprechenden Erlass der Gemeindesteuer.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 57
 
 631.1
-2. Im Ausscheidungsverfahren
 
 Steuergesetz
+
+3. Rechtsmittel
+
+§ 196. Für die Anfechtung des Einspracheentscheids über Bestand und Umfang der Gemeindesteuerpflicht gelten die Bestimmungen über das Rekurs- und Beschwerdeverfahren bei Einschätzungen
+für die Staatssteuern sinngemäss.
+
+III. Steuerbezug
+und Steuererlass
+1. Im
+Allgemeinen
+
+§ 197. 1 Die Bestimmungen über Steuerbezug und Steuererlass
+für die Staatssteuern werden entsprechend angewendet.
+2 Ein für die Staatssteuer bewilligter Steuererlass bewirkt einen
+entsprechenden Erlass der Gemeindesteuer.
+
+2. Im Ausscheidungsverfahren
 
 § 198. Bei Steuerausscheidungen besorgt das Steueramt der Einschätzungsgemeinde den Steuerbezug und rechnet mit dem Steuerpflichtigen und den beteiligten Gemeinden ab.
 
@@ -2746,22 +2742,22 @@ mehrere Kirchgemeinden
 
 § 203. 1 Bestehen im gleichen Gebiet staatlich anerkannte Kirchgemeinden verschiedener Konfessionen, erheben sie die Kirchensteuer von juristischen Personen, soweit diese nicht konfessionelle
 Zwecke verfolgen, anteilmässig.
+
+58
+
+Steuergesetz
+
+631.1
+
 2 Die Anteile berechnen sich nach der Zahl der steuerpflichtigen
 Personen, welche den einzelnen staatlich anerkannten Kirchgemeinden angehören.
 3 Besteht zwischen Kirchgemeinden ein Zweckverband zur Vereinheitlichung des Steuerfusses, erfolgt die Ausscheidung nach dem
 gleichen Grundsatz im Gebiet des Zweckverbandes.
 
-2. Verfahren
-
-§ 204. 1 Die zuständige Kirchenbehörde entscheidet über Bestand und Umfang der Kirchensteuerpflicht.
+§ 204. 1 Die zuständige Kirchenbehörde entscheidet über Be- 2. Verfahren
+stand und Umfang der Kirchensteuerpflicht.
 2 Ihr Entscheid kann gemäss den Bestimmungen weitergezogen
 werden, die für Entscheide über Gemeindesteuern gelten.
-
-58
-
-631.1
-
-Steuergesetz
 
 Zweiter Abschnitt: Grundsteuern
 A. Allgemeine Bestimmungen
@@ -2783,33 +2779,35 @@ lichen Grundstücken ein gesetzliches Pfandrecht zu.
 
 Grundstücken
 
-1
-
-§ 209.
-Die Vorbereitung der Einschätzung obliegt dem Ge- V. Einschätzungsverfahren
+§ 209. 1 Die Vorbereitung der Einschätzung obliegt dem Ge- V. Einschätzungsverfahren
 meindesteueramt.
 2 Die Notariate und Grundbuchämter haben nach den Bestimmun- 1. Vorbereitung
 der
 gen des Gesetzes und der Verordnung an der Vorbereitung und Durch- Einschätzung
 führung der Einschätzung mitzuwirken und aus ihren Akten Auskunft
 zu erteilen.
-§ 210. 1 Die Einschätzung erfolgt durch den Gemeinderat oder 2. Entscheid
-eine von ihm gewählte, unter dem Vorsitz eines seiner Mitglieder amtende Kommission.
-2 Die für die Einschätzung zuständige Behörde entscheidet auch
-über Steuerbefreiungen, Nachsteuern, Bussen sowie über Bestand und
-Umfang des gesetzlichen Pfandrechts für Grundsteuern.
-§ 211. Der Steuerpflichtige kann gegen den Entscheid der Ge- 3. Einsprache
-meindebehörde Einsprache erheben. Die Bestimmungen über das
-Einspracheverfahren bei Einschätzungen für die Staatssteuern gelten
-sinngemäss.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 59
 
 631.1
 
 Steuergesetz
+
+2. Entscheid
+
+§ 210. 1 Die Einschätzung erfolgt durch den Gemeinderat oder
+eine von ihm gewählte, unter dem Vorsitz eines seiner Mitglieder amtende Kommission.
+2 Die für die Einschätzung zuständige Behörde entscheidet auch
+über Steuerbefreiungen, Nachsteuern, Bussen sowie über Bestand und
+Umfang des gesetzlichen Pfandrechts für Grundsteuern.
+
+3. Einsprache
+
+§ 211. Der Steuerpflichtige kann gegen den Entscheid der Gemeindebehörde Einsprache erheben. Die Bestimmungen über das
+Einspracheverfahren bei Einschätzungen für die Staatssteuern gelten
+sinngemäss.
 
 VI. Rechtsmittel
 1. Rekurs
@@ -2832,8 +2830,8 @@ an das
 Bundesgericht
 
 § 214. Das Recht, eine Verwaltungsgerichtsbeschwerde über einen
-Grundstückgewinnsteuerentscheid des Verwaltungsgerichts beim Bundesgericht zu erheben, steht dem Steuerpflichtigen, der Gemeinde, dem
-kantonalen Steueramt und der Eidgenössischen Steuerverwaltung zu.
+Grundstückgewinnsteuerentscheid des Verwaltungsgerichts beim Bundesgericht zu erheben, steht dem Steuerpflichtigen, der Gemeinde,
+dem kantonalen Steueramt und der Eidgenössischen Steuerverwaltung zu.*
 
 VII. Verjährung
 
@@ -2847,8 +2845,20 @@ I. Steuertatbestand
 
 § 216. 1 Die Grundstückgewinnsteuer wird erhoben von den Gewinnen, die sich bei Handänderungen an Grundstücken oder Anteilen
 von solchen ergeben.
-2 Handänderungen an Grundstücken sind gleichgestellt:
-a. Rechtsgeschäfte, die in bezug auf die Verfügungsgewalt über ein
+
+* Unter der Verwaltungsgerichtsbeschwerde an das Bundesgericht ist die Beschwerde in öffenlich-rechtlichen Angelegenheiten an das Bundesgericht zu
+verstehen (OS 61, 480).
+
+60
+
+Steuergesetz
+
+631.1
+
+2
+
+Handänderungen an Grundstücken sind gleichgestellt:
+Rechtsgeschäfte, die in bezug auf die Verfügungsgewalt über ein
 Grundstück wirtschaftlich wie eine Handänderung wirken,
 b. die Belastung eines Grundstücks mit privatrechtlichen Dienstbarkeiten oder öffentlichrechtlichen Eigentumsbeschränkungen,
 wenn diese die unbeschränkte Bewirtschaftung oder den Veräusserungswert des Grundstücks dauernd und wesentlich beeinträchtigen und dafür ein Entgelt entrichtet wird.
@@ -2859,16 +2869,7 @@ Güterrecht sowie zur Abgeltung ausserordentlicher Beiträge
 eines Ehegatten an den Unterhalt der Familie (Art. 165 ZGB5)
 und scheidungsrechtlicher Ansprüche, sofern beide Ehegatten
 einverstanden sind,
-
-60
-
-Steuergesetz
-
-631.1
-
-c.
-
-Landumlegungen zwecks Güterzusammenlegung, Quartierplanung, Grenzbereinigung, Abrundung landwirtschaftlicher Heimwesen sowie bei Landumlegungen im Enteignungsverfahren oder
+c. Landumlegungen zwecks Güterzusammenlegung, Quartierplanung, Grenzbereinigung, Abrundung landwirtschaftlicher Heimwesen sowie bei Landumlegungen im Enteignungsverfahren oder
 angesichts drohender Enteignung,
 d.35 Umstrukturierungen im Sinne der §§ 19 Abs. 1 sowie 67 Abs. 1 und
 3. Vorbehalten bleibt eine nachträgliche Erhebung der Grundstückgewinnsteuer im Nachsteuerverfahren nach den §§ 160–162
@@ -2885,12 +2886,24 @@ Veräusserung einer dauernd und ausschliesslich selbst genutzten
 Wohnliegenschaft (Einfamilienhaus oder Eigentumswohnung),
 soweit der Erlös innert angemessener Frist zum Erwerb oder zum
 Bau einer gleichgenutzten Ersatzliegenschaft im Kanton verwendet wird.
-§ 217. Steuerpflichtig ist der Veräusserer.
+a.
+
+1. 1. 07 - 55
+
+61
+
+631.1
+§ 217.
 
 II. Steuersubjekt
 
-§ 218. Von der Grundstückgewinnsteuer befreit sind nur Ge- III. Steuerbefreiung
-winne bei Handänderungen an Grundstücken:
+Steuergesetz
+
+Steuerpflichtig ist der Veräusserer.
+
+III. Steuerbefreiung
+
+§ 218. Von der Grundstückgewinnsteuer befreit sind nur Gewinne bei Handänderungen an Grundstücken:
 a. des Bundes und seiner Anstalten nach Massgabe des Bundesrechts,
 b. des Kantons und seiner Anstalten, der zürcherischen Gemeinden
 und ihrer Anstalten sowie der Zweckverbände von Gemeinden im
@@ -2898,14 +2911,6 @@ Sinn des Gemeinderechts, sofern die Grundstücke unmittelbar
 öffentlichen oder gemeinnützigen Zwecken oder Kultuszwecken
 gedient haben,
 c. von ausländischen Staaten im Rahmen von § 61 lit. i.
-
-1. 7. 06 - 53
-
-61
-
-631.1
-
-Steuergesetz
 
 IV. Steuerobjekt
 1. Grundstückgewinn
@@ -2928,31 +2933,24 @@ wird mit dieser Gemeinde keine Steuerausscheidung vorgenommen.
 weiteren Leistungen des Erwerbers.
 2 Liegt die massgebende Handänderung mehr als zwanzig Jahre zurück, darf der Steuerpflichtige den Verkehrswert des Grundstücks vor
 zwanzig Jahren in Anrechnung bringen.
-3 Hat der Steuerpflichtige das Grundstück im Zwangsverwertungsverfahren erworben und ist er dabei als Pfandgläubiger oder Pfandbürge zu Verlust gekommen, darf er als Erwerbspreis den Verkehrswert im Zeitpunkt des Erwerbs in Anrechnung bringen.
 
-3. Aufwendungen
-
-a.
-
-b.
-c.
-d.
 62
-
-§ 221. 1 Als Aufwendungen sind anrechenbar:
-Aufwendungen für Bauten, Umbauten, Meliorationen und andere
-dauernde Verbesserungen des Grundstücks, nach Abzug allfälliger
-Versicherungsleistungen und Beiträge von Bund, Kanton oder
-Gemeinde,
-Grundeigentümerbeiträge, wie Strassen-, Trottoir-, Dolen-, Werkleitungs- oder Perimeterbeiträge,
-übliche Mäklerprovisionen und Insertionskosten für Erwerb und
-Veräusserung,
-mit der Handänderung verbundene Abgaben,
-
-631.1
 
 Steuergesetz
 
+631.1
+
+3 Hat der Steuerpflichtige das Grundstück im Zwangsverwertungsverfahren erworben und ist er dabei als Pfandgläubiger oder Pfandbürge zu Verlust gekommen, darf er als Erwerbspreis den Verkehrswert im Zeitpunkt des Erwerbs in Anrechnung bringen.
+
+§ 221. 1 Als Aufwendungen sind anrechenbar:
+3. Aufa. Aufwendungen für Bauten, Umbauten, Meliorationen und andere wendungen
+dauernde Verbesserungen des Grundstücks, nach Abzug allfälliger
+Versicherungsleistungen und Beiträge von Bund, Kanton oder
+Gemeinde,
+b. Grundeigentümerbeiträge, wie Strassen-, Trottoir-, Dolen-, Werkleitungs- oder Perimeterbeiträge,
+c. übliche Mäklerprovisionen und Insertionskosten für Erwerb und
+Veräusserung,
+d. mit der Handänderung verbundene Abgaben,
 e. Baukreditzinsen bei Liegenschaften im Geschäftsvermögen.
 2 Natürliche und juristische Personen, welche mit Liegenschaften
 handeln, können weitere mit der Liegenschaft zusammenhängende
@@ -2969,13 +2967,20 @@ nach dem gesamten Gewinn.
 anzurechnen.
 2 Aufwendungen sind anrechenbar, soweit sie die veräusserte Parzelle betreffen; unausscheidbare Aufwendungen sind anteilmässig anrechenbar.
 3 Verluste aus Teilveräusserungen können nach vollständiger Veräusserung des Grundstücks den Anlagekosten der mit Gewinn veräusserten Parzellen anteilmässig zugerechnet werden.
+
+1. 1. 07 - 55
+
+63
+
+631.1
 § 225.
 
+V. Steuersätze
+
+Steuergesetz
 1
 
 Die Grundstückgewinnsteuer beträgt:
-
-V. Steuersätze
 
 10% für die ersten
 Fr. 4 000
@@ -2995,17 +3000,7 @@ Fr. 100 000
 sich bei einer anrechenbaren Besitzesdauer
 von weniger als 1 Jahr um 50 Prozent,
 von weniger als 2 Jahren um 25 Prozent.
-
-1. 7. 06 - 53
-
-63
-
-631.1
-
-Steuergesetz
-
 3 Die gemäss Abs. 1 berechnete Grundstückgewinnsteuer ermässigt sich bei einer anrechenbaren Besitzesdauer von
-
 vollen 5 Jahren um
 5%
 vollen 6 Jahren um
@@ -3053,6 +3048,13 @@ Kanton
 in einem andern Kanton wird die Grundstückgewinnsteuer in gleicher
 Weise aufgeschoben, wie wenn das Ersatzgrundstück im Kanton liegen
 würde.
+
+64
+
+Steuergesetz
+
+631.1
+
 2 Die aufgeschobene Grundstückgewinnsteuer wird nachveranlagt,
 wenn das ausserkantonale Ersatzgrundstück innert 20 Jahren seit der
 Handänderung am ersten Grundstück veräussert wird.
@@ -3061,12 +3063,6 @@ Jahre nach Ablauf des Jahres, in dem das ausserkantonale Ersatzgrundstück verä
 
 C. Handänderungssteuer
 §§ 227–233.28
-
-64
-
-Steuergesetz
-
-631.1
 
 Dritter Teil: Steuerstrafrecht
 A. Verletzung von Verfahrenspflichten und Steuerhinterziehung
@@ -3088,8 +3084,19 @@ Steuer. Sie kann bei leichtem Verschulden bis auf einen Drittel ermässigt, bei 
 2. Versuchte
 2 Die Busse beträgt zwei Drittel der Busse, die bei vollendeter Steuerhinterziehung
 Steuerhinterziehung festzusetzen wäre.
-§ 237. 1 Wer vorsätzlich zu einer Steuerhinterziehung anstiftet 3. Mitwirkung
+
+1. 1. 07 - 55
+
+65
+
+631.1
+
+Steuergesetz
+
+3. Mitwirkung
 Dritter
+
+§ 237. 1 Wer vorsätzlich zu einer Steuerhinterziehung anstiftet
 oder Hilfe leistet,
 wer vorsätzlich als Vertreter des Steuerpflichtigen eine Steuerhinterziehung bewirkt oder an einer solchen mitwirkt,
 wird ohne Rücksicht auf die Strafbarkeit des Steuerpflichtigen mit
@@ -3097,14 +3104,6 @@ Busse bestraft.
 2 Die Busse beträgt bis zu Fr. 10 000, in schweren Fällen oder im
 Wiederholungsfall bis zu Fr. 50 000.
 3 Der mitwirkende Dritte haftet überdies für die Nachsteuer solidarisch bis zum Betrag der hinterzogenen Steuer.
-
-1. 7. 06 - 53
-
-65
-
-631.1
-
-Steuergesetz
 
 4. Verheimlichung oder
 Beiseiteschaffung
@@ -3145,24 +3144,23 @@ Personen
 anwendbar.
 3 Die Bestrafung der handelnden Organe oder Vertreter nach § 237
 bleibt vorbehalten.
-4 Bei Körperschaften und Anstalten des ausländischen Rechts und
-bei ausländischen Personengesamtheiten ohne juristische Persönlichkeit gelten die Abs. 1–3 sinngemäss.
-
-IV. Verjährung
-der
-Strafverfolgung
-
-§ 242. 1 Die Strafverfolgung verjährt:
-a. bei Verletzung von Verfahrenspflichten zwei Jahre und bei versuchter Steuerhinterziehung vier Jahre nach dem rechtskräftigen
-Abschluss des Verfahrens, in dem die Verfahrenspflichten verletzt
-oder die versuchte Steuerhinterziehung begangen wurden,
 
 66
 
-Steuergesetz
-
 631.1
 
+Steuergesetz
+
+4 Bei Körperschaften und Anstalten des ausländischen Rechts und
+bei ausländischen Personengesamtheiten ohne juristische Persönlichkeit gelten die Abs. 1–3 sinngemäss.
+
+§ 242. 1 Die Strafverfolgung verjährt:
+IV. Verjährung
+a. bei Verletzung von Verfahrenspflichten zwei Jahre und bei ver- der
+Strafverfolgung
+suchter Steuerhinterziehung vier Jahre nach dem rechtskräftigen
+Abschluss des Verfahrens, in dem die Verfahrenspflichten verletzt
+oder die versuchte Steuerhinterziehung begangen wurden,
 b. bei vollendeter Steuerhinterziehung zehn Jahre nach dem Ablauf
 der Steuerperiode, für die der Steuerpflichtige nicht oder unvollständig eingeschätzt wurde oder der Steuerabzug an der Quelle
 nicht gesetzmässig erfolgte, oder zehn Jahre nach Ablauf des
@@ -3185,8 +3183,21 @@ Gemeindebehörde Antrag.
 ziehung wird dem Angeschuldigten unter Angabe des Anfangsver- Verfahrens
 dachts schriftlich eröffnet.
 2 Die Einleitung des Strafverfahrens wegen Verletzung von Verfahrenspflichten kann direkt durch Erlass eines Strafbescheids erfolgen.
-§ 245. 1 Der Angeschuldigte kann jederzeit einen Verteidiger bei- c. Verteidigung
+§ 245.
 ziehen.
+
+1. 1. 07 - 55
+
+1
+
+Der Angeschuldigte kann jederzeit einen Verteidiger bei- c. Verteidigung
+
+67
+
+631.1
+
+Steuergesetz
+
 2 Handelt es sich beim Gegenstand des Strafverfahrens nicht um
 einen Bagatellfall und bietet dieser in tatsächlicher oder rechtlicher
 Hinsicht Schwierigkeiten, denen der Angeschuldigte nicht gewachsen
@@ -3195,13 +3206,6 @@ verfügt.
 3 Über das Begehren um Bestellung eines amtlichen Verteidigers
 entscheidet bis zum Eingang eines allfälligen Begehrens um gerichtliche Beurteilung die Finanzdirektion. Nach Eingang eines solchen
 Begehrens obliegt der Entscheid dem Präsidenten des Verwaltungsgerichts.
-1. 7. 06 - 53
-
-67
-
-631.1
-
-Steuergesetz
 
 d. Dolmetscher
 
@@ -3240,18 +3244,15 @@ der Untersuchung
 2 Vor Erlass eines Strafbescheids wegen Steuerhinterziehung wird
 dem Angeschuldigten Gelegenheit zur Stellungnahme eingeräumt.
 
-i. Strafbescheid
-
-§ 251. 1 Der Strafbescheid wird schriftlich erlassen; er nennt den
-Angeschuldigten, die Tat, die massgebliche Strafbestimmung, die Beweismittel, die Strafe und weist auf das Recht auf gerichtliche Beurteilung hin. Zudem werden Kosten berechnet.
-2 Der Strafbescheid ist kurz zu begründen.
-
 68
 
 Steuergesetz
 
 631.1
 
+§ 251. 1 Der Strafbescheid wird schriftlich erlassen; er nennt den i. StrafAngeschuldigten, die Tat, die massgebliche Strafbestimmung, die Be- bescheid
+weismittel, die Strafe und weist auf das Recht auf gerichtliche Beurteilung hin. Zudem werden Kosten berechnet.
+2 Der Strafbescheid ist kurz zu begründen.
 § 252. 1 Der Angeschuldigte und die Gemeinde können innert 2. Gerichtliche
 30 Tagen seit Zustellung des Strafbescheids beim kantonalen Steuer- Beurteilung
 das
@@ -3285,17 +3286,18 @@ Partei die nötigen Vorkehren zur Ergänzung der Untersuchung.
 § 255. 1 Die Verhandlung ist mündlich und öffentlich. Zur Wah- d. Hauptrung wesentlicher öffentlicher oder privater Interessen kann das Ver- verhandlung
 waltungsgericht von sich aus oder auf Antrag einer Partei die Öffentlichkeit von den Verhandlungen ganz oder teilweise ausschliessen.
 2 Soweit erforderlich führt das Verwaltungsgericht ein Beweisverfahren durch.
-3 Das Verwaltungsgericht würdigt die Beweise frei. Es ist an einen
-Entscheid über die Nachsteuer nicht gebunden.
-4 Die Urteilsverkündung ist öffentlich.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 69
 
 631.1
 
 Steuergesetz
+
+3 Das Verwaltungsgericht würdigt die Beweise frei. Es ist an einen
+Entscheid über die Nachsteuer nicht gebunden.
+4 Die Urteilsverkündung ist öffentlich.
 
 e. Erscheinungspflicht des Angeschuldigten
 
@@ -3320,7 +3322,7 @@ an das
 Bundesgericht
 
 § 258. Gegen den Entscheid des Verwaltungsgerichts können der
-Verurteilte, die Gemeinde, das kantonale Steueramt und die Eidgenössische Steuerverwaltung Verwaltungsgerichtsbeschwerde beim Bundesgericht erheben.
+Verurteilte, die Gemeinde, das kantonale Steueramt und die Eidgenössische Steuerverwaltung Verwaltungsgerichtsbeschwerde beim Bundesgericht erheben.*
 
 4. Anfechtung
 der Kostenauflage
@@ -3337,14 +3339,8 @@ werden durch das Gemeindesteueramt bezogen und kommen der betreffenden Gemeinde 
 2 Alle übrigen Bussen werden durch das kantonale Steueramt bezogen und fallen in die Staatskasse.
 3 Die Bestimmungen über den Steuerbezug gelten sinngemäss.
 
-B. Steuervergehen
-I. Steuerbetrug
-
-§ 261. 1 Wer zum Zweck der Steuerhinterziehung im Sinn von
-§§ 235–237 gefälschte, verfälschte oder inhaltlich unwahre Urkunden
-wie Geschäftsbücher, Bilanzen, Erfolgsrechnungen oder Lohnausweise und andere Bescheinigungen Dritter zur Täuschung gebraucht,
-wird mit Gefängnis oder mit Busse bis zu Fr. 30 000 bestraft.
-2 Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
+* Unter der Verwaltungsgerichtsbeschwerde an das Bundesgericht ist die Beschwerde in öffenlich-rechtlichen Angelegenheiten an das Bundesgericht zu
+verstehen (OS 61, 480).
 
 70
 
@@ -3352,14 +3348,19 @@ Steuergesetz
 
 631.1
 
+B. Steuervergehen
+§ 261. 1 Wer zum Zweck der Steuerhinterziehung im Sinn von I. Steuerbetrug
+§§ 235–237 gefälschte, verfälschte oder inhaltlich unwahre Urkunden
+wie Geschäftsbücher, Bilanzen, Erfolgsrechnungen oder Lohnausweise und andere Bescheinigungen Dritter zur Täuschung gebraucht,
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.39
+2 Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
 § 262. 1 Wer zum Steuerabzug an der Quelle verpflichtet ist und II. Verunabgezogene Steuern zu seinem oder eines andern Nutzen verwendet, treuung von
-Quellensteuern
-wird mit Gefängnis oder mit Busse bis zu Fr. 30 000 bestraft.
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.39 Quellensteuern
 2 Werden Quellensteuern im Geschäftsbereich einer juristischen
 Person, eines Personenunternehmens, einer Körperschaft oder Anstalt
 des öffentlichen Rechts veruntreut, ist Abs. 1 auf die Personen anwendbar, die für sie gehandelt haben oder hätten handeln sollen.
 § 263. 1 Das Verfahren richtet sich nach der Strafprozessordnung. III. Verfahren
-2 Letztinstanzliche Entscheide unterliegen der Nichtigkeitsbeschwerde an das Bundesgericht.
+2 Letztinstanzliche Entscheide unterliegen der Nichtigkeitsbeschwerde an das Bundesgericht.*
 § 264. 1 Die Strafverfolgung der Steuervergehen verjährt nach IV. Verjährung
 Ablauf von zehn Jahren, seitdem der Täter die letzte strafbare Tätig- der Strafverfolgung
 keit ausgeführt hat.
@@ -3377,24 +3378,30 @@ Konkordat zu kündigen.
 Ausschluss
 von Steuerabkommen
 
-§ 267. Ist bei Bundessteuern sowie für Steueranrechnungen und III. Mitwirkung
-für Steuerrückerstattungen im internationalen Verhältnis die Mitwir- kantonaler
-kung kantonaler Behörden vorgesehen, ist der Regierungsrat ermäch- Behörden
-tigt, die zuständigen Behörden zu bezeichnen und im Rahmen des
-Bundesrechts die erforderlichen Ausführungsbestimmungen zu erlassen.
-§ 268. Mit dem Inkrafttreten dieses Gesetzes wird das Steuer- IV. Übergangsgesetz vom 8. Juli 1951 aufgehoben. Vorbehalten bleiben die nach- bestimmungen
-1. Aufhebung
-stehenden Bestimmungen.
-bisherigen
-Rechts
-
-1. 7. 06 - 53
+* Unter der Nichtigkeitsbeschwerde an das Bundesgericht ist die Beschwerde in
+Strafsachen an das Bundesgericht zu verstehen (OS 61, 480).
+1. 1. 07 - 55
 
 71
 
 631.1
 
 Steuergesetz
+
+III. Mitwirkung
+kantonaler
+Behörden
+
+§ 267. Ist bei Bundessteuern sowie für Steueranrechnungen und
+für Steuerrückerstattungen im internationalen Verhältnis die Mitwirkung kantonaler Behörden vorgesehen, ist der Regierungsrat ermächtigt, die zuständigen Behörden zu bezeichnen und im Rahmen des
+Bundesrechts die erforderlichen Ausführungsbestimmungen zu erlassen.
+
+IV. Übergangsbestimmungen
+1. Aufhebung
+bisherigen
+Rechts
+
+§ 268. Mit dem Inkrafttreten dieses Gesetzes wird das Steuergesetz vom 8. Juli 1951 aufgehoben. Vorbehalten bleiben die nachstehenden Bestimmungen.
 
 2. Steuerjahre
 bis und mit 1999
@@ -3436,26 +3443,20 @@ aus obligatorischer Unfallversicherung
 aus eigenen Mitteln erworben worden ist; ist sie teilweise, mindestens
 aber zu 20 Prozent aus eigenen Mitteln erworben worden, wird sie zu
 vier Fünfteln besteuert.
-
-5. Beiträge an
-Einrichtungen
-der beruflichen
-Vorsorge für
-den Einkauf von
-Beitragsjahren
-
-§ 272. Beiträge des Vorsorgenehmers an Einrichtungen der beruflichen Vorsorge für den Einkauf von Beitragsjahren sind nicht von
-den steuerbaren Einkünften abziehbar, wenn das Vorsorgeverhältnis
-am 31. Dezember 1985 bereits bestand und nach Gesetz, Statuten oder
-Reglement der Vorsorgeeinrichtung das reglementarische ordentliche
-Rücktrittsalter vor dem 1. Januar 2002 erreicht wird.
-
 72
 
 Steuergesetz
 
 631.1
 
+§ 272. Beiträge des Vorsorgenehmers an Einrichtungen der be- 5. Beiträge an
+ruflichen Vorsorge für den Einkauf von Beitragsjahren sind nicht von Einrichtungen
+beruflichen
+den steuerbaren Einkünften abziehbar, wenn das Vorsorgeverhältnis der
+Vorsorge für
+am 31. Dezember 1985 bereits bestand und nach Gesetz, Statuten oder den Einkauf von
+Reglement der Vorsorgeeinrichtung das reglementarische ordentliche Beitragsjahren
+Rücktrittsalter vor dem 1. Januar 2002 erreicht wird.
 § 273. Die Einkommens- und Vermögenssteuern für die Steuer- 6. Wechsel
 periode 1999 (Übergangsperiode) werden nur nach neuem Recht er- der zeitlichen
 Bemessung für
@@ -3481,22 +3482,28 @@ wiederkehrende Leistungen, aperiodische Vermögenserträge wie Einkünfte aus de
 Rückstellungen und die Unterlassung geschäftsmässig begründeter
 Abschreibungen und Rückstellungen.
 3 Für den Satz der Jahressteuer ist auf das Gesamteinkommen abzustellen, das sich nach dem alten Steuergesetz in der Ende 1998 massgeblichen Fassung ergibt. Im Übrigen gelten jedoch die neuen Sozialabzüge und Tarife gemäss §§ 34 und 35.
-§ 276. 1 Die Gewinn- und Kapitalsteuern für die im Kalenderjahr 7. Wechsel
-1999 zu Ende gehende Steuerperiode (Übergangsperiode) werden nur der zeitlichen
-Bemessung für
-nach neuem Recht erhoben.
-die juristischen
-2 Soweit die Übergangsperiode in das Steuerjahr 1998 zurückreicht, Personen
-werden die auf diesen Zeitraum entfallenden Steuern des Steuerjahres a. Grundsatz
-1998 an die für den gleichen Zeitraum berechneten Steuern der Übergangsperiode angerechnet; ein Überschuss wird nicht zurückerstattet.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 73
 
 631.1
 
 Steuergesetz
+
+7. Wechsel
+der zeitlichen
+Bemessung für
+die juristischen
+Personen
+a. Grundsatz
+
+§ 276. 1 Die Gewinn- und Kapitalsteuern für die im Kalenderjahr
+1999 zu Ende gehende Steuerperiode (Übergangsperiode) werden nur
+nach neuem Recht erhoben.
+2 Soweit die Übergangsperiode in das Steuerjahr 1998 zurückreicht,
+werden die auf diesen Zeitraum entfallenden Steuern des Steuerjahres
+1998 an die für den gleichen Zeitraum berechneten Steuern der Übergangsperiode angerechnet; ein Überschuss wird nicht zurückerstattet.
 
 b. Provisorische
 Rechnung
@@ -3531,12 +3538,6 @@ Ersatzbeschaffungen auf das Gebiet des anderen Kantons abzuschliessen.
 
 § 280. 1 Am 1. Januar 1999 hängige Einspracheverfahren werden
 in jedem Fall durch das kantonale Steueramt erledigt.
-2 Die Rekurskommissionen übernehmen alle Geschäfte, die am
-1. Januar 1999 vor der Finanzdirektion hängig sind und nach neuem
-Recht in die Zuständigkeit der Rekurskommissionen fallen, und führen sie weiter. Das weitere Verfahren richtet sich nach neuem Recht.
-Vorbehalten bleibt § 282.
-3 Rekurs- und Beschwerdefälle, die am 1. Januar 1999 vor dem Verwaltungsgericht hängig sind, werden von diesem weitergeführt. Das
-Rekurs- oder Beschwerdeverfahren richtet sich nach altem Recht.
 
 74
 
@@ -3544,10 +3545,17 @@ Steuergesetz
 
 631.1
 
+2 Die Rekurskommissionen übernehmen alle Geschäfte, die am
+1. Januar 1999 vor der Finanzdirektion hängig sind und nach neuem
+Recht in die Zuständigkeit der Rekurskommissionen fallen, und führen sie weiter. Das weitere Verfahren richtet sich nach neuem Recht.
+Vorbehalten bleibt § 282.
+3 Rekurs- und Beschwerdefälle, die am 1. Januar 1999 vor dem Verwaltungsgericht hängig sind, werden von diesem weitergeführt. Das
+Rekurs- oder Beschwerdeverfahren richtet sich nach altem Recht.
+
 § 281. Das Verfahren und die Zuständigkeiten für den Steuer- 10. Steuerbezug
 bezug, einschliesslich der Festsetzung der Steuertarife und der Sozialabzüge, in den Steuerjahren bis und mit 1998 richten sich vollumfänglich nach dem alten Recht.
 § 282. Die Verwaltungsgerichtsbeschwerde an das Bundesgericht 11. Verwaltungsist ausgeschlossen gegen Entscheide des Verwaltungsgerichts, denen gerichtsSteuerjahre oder Handänderungen vor dem 1. Januar 1999 zugrunde beschwerde
-liegen.
+liegen.*
 § 282 a.16 Auszahlungen aus rückkaufsfähigen Kapitalversiche- 12. Kapitalrungen mit Einmalprämie werden nach § 20 Abs. 1 lit. a besteuert, versicherungen
 Einmalwenn diese Versicherungen nach dem 31. Dezember 1998 abgeschlos- mit
 prämie
@@ -3565,6 +3573,17 @@ oder Genossenschaft zurückzuführen sind, welche zwischen dem 1. Januar 1997 un
 2 Für Beteiligungen, die vor dem 1. Januar 1997 im Besitz der
 Kapitalgesellschaft oder Genossenschaft waren, gelten die Gewinnsteuerwerte zu Beginn des Geschäftsjahres, das im Kalenderjahr 1997
 endet, als Gestehungskosten.
+
+* Unter der Verwaltungsgerichtsbeschwerde an das Bundesgericht ist die Beschwerde in öffenlich-rechtlichen Angelegenheiten an das Bundesgericht zu
+verstehen (OS 61, 480).
+1. 1. 07 - 55
+
+75
+
+631.1
+
+Steuergesetz
+
 3 Überträgt eine Kapitalgesellschaft oder Genossenschaft eine Beteiligung von mindestens 20 Prozent am Grund- oder Stammkapital
 anderer Gesellschaften, die vor dem 1. Januar 1997 in ihrem Besitz
 war, auf eine ausländische Konzerngesellschaft, wird die Differenz
@@ -3573,21 +3592,14 @@ zum steuerbaren Reingewinn gerechnet. In diesem Fall gehören die
 betreffenden Beteiligungen weiterhin zum Bestand der vor dem 1. Januar 1997 gehaltenen Beteiligungen. Gleichzeitig ist die Kapitalgesellschaft oder Genossenschaft berechtigt, in der Höhe dieser Differenz
 eine unbesteuerte Reserve zu bilden. Diese Reserve ist steuerlich
 wirksam aufzulösen, wenn die übertragene Beteiligung an einen konzernfremden Dritten veräussert wird, die Gesellschaft, deren Beteiligungsrechte übertragen wurden, ihre Aktiven und Passiven im
-wesentlichen Umfang veräussert oder sie liquidiert wird. Die Kapital1. 7. 06 - 53
-
-75
-
-631.1
-
-Steuergesetz
-
-gesellschaft oder Genossenschaft hat jeder Steuererklärung ein Verzeichnis der Beteiligungen beizulegen, für die eine solche unbesteuerte
+wesentlichen Umfang veräussert oder sie liquidiert wird. Die Kapitalgesellschaft oder Genossenschaft hat jeder Steuererklärung ein Verzeichnis der Beteiligungen beizulegen, für die eine solche unbesteuerte
 Reserve besteht. Am 31. Dezember 2006 wird die unbesteuerte Reserve steuerneutral aufgelöst.
 4 Werden Beteiligungen gemäss § 72, die vor dem 1. Januar 1997 zu
 Gewinnsteuerwerten in eine nach den §§ 73 und 74 besteuerte Kapitalgesellschaft oder Genossenschaft gelangt sind, innert zehn Jahren
 veräussert oder aufgewertet, wird eine Jahressteuer von 6 Prozent des
 Kapital- oder Aufwertungsgewinnes erhoben. Auf diesem Gewinn
 werden keine Abzüge gewährt.
+
 V. Ausgleich
 der kalten
 Progression
@@ -3615,14 +3627,6 @@ am 1. Januar 1999 in Kraft.
 OS 54, 193.
 LS 230.
 3 LS 236.1.
-4 LS 671.1.
-5 SR 210.
-6 SR 220.
-7 SR 281.1.
-8 SR 642.14.
-9 SR 642.21.
-10 SR 831.30.
-11 SR 831.40.
 2
 
 76
@@ -3631,10 +3635,18 @@ Steuergesetz
 
 631.1
 
-12
+4
 
-SR 832.20.
-SR 935.52.
+LS 671.1.
+SR 210.
+6 SR 220.
+7 SR 281.1.
+8 SR 642.14.
+9 SR 642.21.
+10 SR 831.30.
+11 SR 831.40.
+12 SR 832.20.
+13 SR 935.52.
 14 SR 951.31.
 15 Text siehe OS 54, 264.
 16 Eingefügt durch G vom 11. September 2000 (OS 56, 415). In Kraft seit 1. Januar 2001.
@@ -3665,7 +3677,18 @@ Kraft seit 1. Januar 2005 (OS 59, 52).
 Kraft seit 1. Januar 2005.
 30 Fassung gemäss G vom 13. Dezember 2004 (OS 60, 137; ABl 2004, 505). In
 Kraft seit 1. Januar 2005.
-31 Fassung gemäss G vom 25. August 2003 (OS 58, 371; ABl 2002, 1404). In Kraft
+5
+
+1. 1. 07 - 55
+
+77
+
+631.1
+31
+
+Steuergesetz
+
+Fassung gemäss G vom 25. August 2003 (OS 58, 371; ABl 2002, 1404). In Kraft
 seit 1. Juli 2005 (OS 59, 289).
 32 Fassung gemäss G vom 25. August 2003 (OS 58, 367; ABl 2001, 1382). In Kraft
 seit 1. Januar 2006 (OS 59, 3).
@@ -3675,22 +3698,14 @@ seit 1. Januar 2006.
 1. Januar 2006.
 35 Fassung gemäss G vom 27. Juni 2005 (OS 60, 349; ABl 2005, 233). In Kraft seit
 1. Januar 2006.
-13
-
-1. 7. 06 - 53
-
-77
-
-631.1
-36
-
-Steuergesetz
-
-Aufgehoben durch G vom 27. Juni 2005 (OS 60, 349; ABl 2005, 233). In Kraft
+36 Aufgehoben durch G vom 27. Juni 2005 (OS 60, 349; ABl 2005, 233). In Kraft
 seit 1. Januar 2006.
 37 Eingefügt durch G vom 25. April 2005 (OS 60, 319; ABl 2004, 810). In Kraft
 seit 1. Juli 2006.
 38 Fassung gemäss G vom 25. April 2005 (OS 60, 319; ABl 2004, 810). In Kraft
 seit 1. Juli 2006.
+39 Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil
+des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
+(OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
 
 78
