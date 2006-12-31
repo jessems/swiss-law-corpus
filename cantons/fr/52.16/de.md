@@ -1,37 +1,44 @@
 ---
 jurisdiction: "FR"
 number: "52.16"
-title: "Tarif der Beiträge für den Ersatz und den Einkauf von Schutzplätzen für 2006"
+title: "Tarif der Beiträge für den Ersatz und den Einkauf von Schutzplätzen für 2007"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/21456/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/21460/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4900"
 format: "pdf"
 ---
 
 52.16
 Tarif
-vom 14. November 2005
+vom 14. November 2006
 
 der Beiträge für den Ersatz und den Einkauf von
-Schutzplätzen für 2006
+Schutzplätzen für 2007
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 4. Oktober 2002 über den
 Bevölkerungsschutz und den Zivilschutz (BZG);
 gestützt auf die Verordnung des Bundes vom 5. Dezember 2003 über den
 Zivilschutz (ZSV);
-gestützt auf die Artikel 16 Abs. 2 und 27 Abs. 3 des Gesetzes vom 23.
-März 2004 über den Zivilschutz (ZSG);
-gestützt auf die Artikel 33 Abs. 1 und 48 Abs. 1 des Reglements vom 23.
-Juni 2004 über den Zivilschutz (ZSR);
+gestützt auf die Artikel 16 Abs. 2 und 27 Abs. 3 des Gesetzes vom
+23. März 2004 über den Zivilschutz (ZSG);
+gestützt auf die Artikel 33 Abs. 1 und 48 Abs. 1 des Reglements vom
+23. Juni 2004 über den Zivilschutz (ZSR);
 auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
 Art. 1
 Die Ersatzbeiträge für Schutzplätze (Beiträge für die Erstellung von
-öffentlichen Schutplätzen und deren Inneneinrichtungen) werden für 2006
+öffentlichen Schutzplätzen und deren Inneneinrichtungen) werden für 2007
 wie folgt festgelegt:
+
+1
+
+52.16
+
+Zivilschutz, Beiträge für den Ersatz von Schutzplätzen – T
+
 Anzahl
 Plätze
 
@@ -147,32 +154,6 @@ Fr.
 81
 
 42 400.–
-
-1
-
-52.16
-
-Zivilschutz, Beiträge für den Ersatz von Schutzplätzen – T
-
-Anzahl
-Plätze
-
-Fr.
-
-Anzahl
-Plätze
-
-Fr.
-
-Anzahl
-Plätze
-
-Fr.
-
-Anzahl
-Plätze
-
-Fr.
 
 7
 
@@ -480,6 +461,12 @@ Fr.
 
 über 100 Plätze: 450 Franken pro Platz.
 
+2
+
+Zivilschutz, Beiträge für den Ersatz von Schutzplätzen – T
+
+52.16
+
 Art. 2
 Die Tabelle nach Artikel 1 gilt sinngemäss auch für die Einkäufe (Art. 16
 ZSG), die für die Erstellung von gemeinsamen privaten Schutzräumen und
@@ -489,22 +476,14 @@ Art. 3
 Unterhalt von öffentlichen Schutzräumen verwenden wollen (Art. 27
 ZSG), legen ihrem Gesuch einen Plan mit Kostenvoranschlag in 2
 Exemplaren bei.
-
-2
-
-Zivilschutz, Beiträge für den Ersatz von Schutzplätzen – T
-
-52.16
-
 2 Sie können die Einkaufsbeiträge für die Ausrüstung von gemeinsamen
-
 privaten Schutzräumen verwenden.
 Art. 4
 Die Einkaufs- und Ersatzbeiträge können nur mit Zustimmung des Amtes
 für Militär und Bevölkerungsschutz (Zivilschutz) verwendet werden.
 Art. 5
-Dieser Tarif tritt am 1. Januar 2006 in Kraft und gilt für alle Dossiers, die
-nach dem 31. Dezember 2005 bei der Gemeindeverwaltung eingereicht
+Dieser Tarif tritt am 1. Januar 2007 in Kraft und gilt für alle Dossiers, die
+nach dem 31. Dezember 2006 bei der Gemeindeverwaltung eingereicht
 werden.
 
 3
