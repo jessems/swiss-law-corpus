@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/78118/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/78124/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15678"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 211.1
 Gesetz über die Einführung des
 Schweizerischen Zivilgesetzbuches
-Vom 4. April 1954 (Stand 1. August 2005)
+Vom 4. April 1954 (Stand 1. Januar 2007)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 52 des Schlusstitels des Schweizerischen Zivilgesetzbu1
@@ -149,12 +149,15 @@ zuständig.
 B. Ausstandsbestimmungen
 Eine Urkundsperson hat sich unter Vorbehalt der bundesrechtlichen Ausstandsbestimmungen in folgenden Fällen in Ausstand zu begeben:
 a) in eigener Sache;
-b) in Sachen der Ehefrau, der Verlobten, der Verwandten und Verschwägerten in auf- und absteigender Linie ohne Beschränkung sowie der
-Verwandten und Verschwägerten in der Seitenlinie bis zum dritten
-Grad römischer Berechnung. Die Trennung der Ehe hebt den Ausstandsgrund der Schwägerschaft nicht auf;
-c) in Sachen von Kollektiv- und Kommanditgesellschaften, an denen sie
+b) in Sachen der Ehefrau, der Verlobten, der eingetragenen Partnerin, der
+mit der Urkundsperson eine faktische Lebensgemeinschaft führenden
+Person, der Verwandten und Verschwägerten in auf- und absteigender
+Linie ohne Beschränkung sowie der Verwandten und Verschwägerten
+3
+in der Seitenlinie bis zum dritten Grad römischer Berechnung; )
+b) in Sachen von Kollektiv- und Kommanditgesellschaften, an denen sie
 beteiligt ist;
-d) in Sachen einer natürlichen oder juristischen Person, deren gesetzlicher
+c) in Sachen einer natürlichen oder juristischen Person, deren gesetzlicher
 Vertreter oder Bevollmächtigter sie allein oder mit Dritten zusammen
 ist.
 2
@@ -186,11 +189,14 @@ ________________
 
 )
 )
+)
 
 2
+3
 
 § 5 Absatz 3 Fassung vom 1. Dezember 1985.
 § 6 Fassung vom 1. Dezember 1985; GS 90, 305.
+§ 8 Absatz 1 Buchstabe b Fassung vom 28. Juni 2006.
 
 3
 
@@ -200,7 +206,6 @@ ________________
 Die Geschäftsführung wird im einzelnen durch eine Verordnung des
 1
 Regierungsrates geordnet. )
-
 § 11. II. Notare
 Die Notare unterstehen der Aufsicht des Regierungsrates. Dieser erlässt die
 notwendige Verordnung.
@@ -277,8 +282,9 @@ Für die Zeugen gelten die Ausstandsgründe nach § 8.
 bis 1
 
 § 14 . ) 4. Stellvertretung
-Die Parteien können sich, sofern die Stellvertretung gesetzlich zulässig ist,
-durch handlungsfähige Dritte vertreten lassen.
+1
+Die Parteien können sich, sofern die Stellvertretung gesetzlich zulässig
+ist, durch handlungsfähige Dritte vertreten lassen.
 2
 Der Vertreter hat eine schriftliche, auf Verlangen der Urkundsperson
 beglaubigte Vollmacht beizubringen.
@@ -437,7 +443,6 @@ Vorbehalten bleiben die besonderen Bestimmungen des Bundesrechtes.
 § 27. B. Ausstand
 Die Beglaubigung ist unzulässig:
 a) in eigener Sache;
-b) in Sachen der Ehefrau, der Verlobten, der Kinder und der Eltern.
 ________________
 1
 
@@ -466,12 +471,16 @@ Fassung vom 29. Januar 1995; GS 93, 462.
 7
 
 211.1
+b) in Sachen der Ehefrau, der Verlobten, der eingetragenen Partnerin, der
+mit dem Beglaubigenden eine faktische Lebensgemeinschaft führen1
+den Person, der Kinder und der Eltern. )
 § 28. C. Verantwortlichkeit
-1
 Der Beglaubigende ist für die Echtheit der Unterschrift und die Richtigkeit der Abschrift oder des Auszuges in gleicher Weise verantwortlich wie
 die Urkundspersonen.
 2
 § 9 Absatz 2 ist sinngemäss anzuwenden.
+1
+
 § 29. D. Voraussetzungen der Beglaubigung
 1
 Eine Unterschrift darf nur dann beglaubigt werden, wenn sie in Gegenwart des Beglaubigenden hingesetzt worden ist, wenn der Aussteller sie
@@ -499,7 +508,14 @@ Das Zivilgesetzbuch als ergänzendes Recht
 § 32. Für zivilrechtliche Verhältnisse, deren Ordnung dem kantonalen
 Recht überlassen bleibt, gilt das Zivilgesetzbuch als ergänzendes Recht.
 
+________________
+1
+
+)
+
 8
+
+§ 27 Buchstabe b Fassung vom 28. Juni 2006.
 
 211.1
 Sechste Abteilung
@@ -509,6 +525,7 @@ Aufsicht
 
 § 33. ) Aufsicht über Rechtsanwälte.
 Die Aufsicht über die Rechtsanwälte richtet sich nach der Spezialgesetzgebung.
+
 Erster Teil
 
 Das Personenrecht
@@ -536,7 +553,6 @@ Für Klagen auf Anfechtung einer Namensänderung ist der Amtsgerichtspräsident 
 Der Amtsgerichtspräsident erlässt die öffentliche Aufforderung, wenn
 6
 nötig verbunden mit dem Erbenruf. )
-
 ________________
 1
 
@@ -926,26 +942,27 @@ Die Ehevoraussetzungen )
 2
 
 § 55. ) Ehefähigkeit, Art. 94 ZGB
+1
 Entmündigte Personen können gegen die Weigerung des gesetzlichen
 Vertreters, der Eheschliessung zuzustimmen, den Gerichtspräsidenten
 anrufen.
+2
+Absatz 1 gilt sinngemäss für die Eingehung einer eingetragenen Partner3
+4
+schaft (Art. 3 Abs. 2 PartG )). )
 Dritter Abschnitt:
 
-3
-
-Vorbereitung der Eheschliessung und Trauung )
-4
-
-§ 56. ... )
 5
 
-§ 57. ... )
+Vorbereitung der Eheschliessung und Trauung )
 6
+
+§§ 56. - 57. ... )
+7
 
 § 58. ) Ausführungsbestimmungen, Art. 103 ZGB
 Der Regierungsrat erlässt die nötigen Ausführungsbestimmungen durch
 Verordnung.
-
 ________________
 1
 
@@ -958,14 +975,17 @@ ________________
 )
 6
 )
+7
+)
 2
 3
 
 Titel Fassung vom 7. September 1999.
 § 55 Fassung vom 7. September 1999.
+SR 211.231.
+§ 55 Absatz 2 angefügt am 28. Juni 2006.
 Titel Fassung vom 7. September 1999.
-§ 56 aufgehobem am 7. September 1999.
-§ 57 aufgehoben am 7. September 1999.
+§§ 56-57 aufgehobem am 7. September 1999.
 § 58 Fassung vom 7. September 1999.
 
 15
@@ -977,7 +997,7 @@ Vierter Abschnitt
 Die Eheungültigkeit )
 2
 
-§ 59. Klage, Art. 106 ZGB )
+§ 59. Klage, Art. 106 ZGB, Art. 9 Abs. 2 PartG )
 1
 Die Klage auf Ungültigerklärung von Amtes wegen ist vom Staatsanwalt
 3
@@ -1003,17 +1023,18 @@ bis 8
 § 60 . ) II. Anweisungen an die Schuldner und Sicherstellung,
 Art. 132 ZGB
 Zuständig ist der Amtsgerichtspräsident im summarischen Verfahren.
+ter 9
+
+§ 60 . ) III. Auflösung der eingetragenen Partnerschaft, Art. 34 PartG
+bis
+§§ 60 und 60 gelten sinngemäss für den Unterhaltsbeitrag nach Auflösung der eingetragenen Partnerschaft.
 Fünfter Titel
 Die Wirkungen der Ehe im allgemeinen
-9
+10
 
-§ 61. ) A. Eheschutzrechtliche Massnahmen,
-Art. 166ff. ZGB
-Der Amtsgerichtspräsident ist in folgenden Fällen zuständig:
-a) Ermächtigung zur ausserordentlichen Vertretung (Art. 166 Abs. 2
-Ziff. 1 ZGB);
-b) Ermächtigung zur Kündigung oder Veräusserung der Familienwohnung (Art. 169 Abs. 2 ZGB);
-
+§ 61. ) A. Eheschutzrechtliche Massnahmen, Art. 166 ff. ZGB, und
+Massnahmen zum Schutz der eingetragenen Partnerschaft,
+Art. 13-17, 22 PartG
 ________________
 1
 
@@ -1032,13 +1053,15 @@ ________________
 )
 9
 )
+10
+)
 2
 3
 
 16
 
 Titel Fassung vom 7. September 1999.
-§ 59 Marginalie Fassung vom 7. September 1999.
+§ 59 Sachüberschrift Fassung vom 28. Juni 2006.
 § 59 Absatz 1 Fassung vom 7. September 1999.
 § 59 Absatz 2 Fassung vom 5. November 2003.
 § 59 Absatz 3 Fassung vom 5. November 2003.
@@ -1046,12 +1069,19 @@ Titel Fassung vom 7. September 1999.
 § 60 Fassung vom 7. September 1999.
 bis
 § 60 eingefügt am 7. September 1999.
-§ 61 Fassung vom 6. Dezember 1987; GS 90, 1069.
+ter
+§ 60 eingefügt am 28. Juni 2006.
+§ 61 Fassung vom 28. Juni 2006.
 
 211.1
+Der Amtsgerichtspräsident ist in folgenden Fällen zuständig:
+a) Ermächtigung zur ausserordentlichen Vertretung (Art. 166 Abs. 2
+Ziff. 1 ZGB, Art. 15 Abs. 2 PartG);
+b) Ermächtigung zur Kündigung oder Veräusserung der Familienwohnung (Art. 169 Abs. 2 ZGB, Art. 14 Abs. 2 PartG);
 c) Verpflichtung zur Auskunftserteilung und Vorlegung von Urkunden
-(Art. 170 Abs. 2 ZGB);
-d) Eheschutzmassnahmen (Art. 172-179 ZGB).
+(Art. 170 Abs. 2 ZGB, Art. 16 Abs. 2 PartG);
+d) Eheschutzmassnahmen und Massnahmen zum Schutz der eingetragenen Partnerschaft (Art. 172-179 ZGB, Art. 13 Abs. 2, 13 Abs. 3, 15
+Abs. 4, 17 Abs. 2, 17 Abs. 4, 22 PartG).
 1
 
 § 62. ) B. Ehe- und Familienberatungsstellen,
@@ -1072,31 +1102,22 @@ bewilligt die dafür erforderlichen Kredite und verteilt die Kosten nach
 Absatz 2. )
 5
 
-§§ 63-66. ... )
+§§ 63. - 66. ... )
 Sechster Titel
 
 Das Güterrecht der Ehegatten
 6
 
 § 67. ) A. Zuständigkeit
-Art. 185 ff., 195 a, 203, 218, 230, 235, 250 ZGB, Art. 11 SchlTZGB
+Art. 185 ff, 195 a, 203, 218, 230, 235, 250 ZGB, Art. 11 SchlTZGB,
+Art. 20, 23, 25 PartG
 Der Amtsgerichtspräsident ist in folgenden Fällen zuständig:
 a) Anordnung und Aufhebung der Gütertrennung (Art. 185, 187 Abs. 2,
-189, 191 Abs. 1 ZGB);
+189, 191 Abs. 1 ZGB) und Aufhebung eines Vermögensvertrages
+(Art. 25 Abs. 4 PartG);
 b) Ansetzung von Zahlungsfristen und Anordnung der Sicherstellung
 (Art. 203 Abs. 2, 218 Abs. 1, 235 Abs. 2, 250 Abs. 2 ZGB, Art. 11
-SchlTZGB);
-c) Zustimmung zur Ausschlagung und Annahme von Erbschaften (Art.
-230 Abs. 2 ZGB);
-d) Durchsetzung des Anspruchs auf Inventaraufnahme (Art. 195 a Abs. 1
-ZGB).
-§ 68.
-
-B. Güterrechtliche Auseinandersetzung,
-Art. 154, 155, 192, 204, 236 ZGB
-1
-Die Gerichtsschreibereien haben alle Gütertrennungs-, Ehescheidungsund Ehetrennungsurteile dem Amtschreiber des Wohnsitzes der Ehegatten
-zu übermitteln. Bei getrennten Wohnsitzen der Ehegatten innerhalb des
+SchlTZGB, Art. 23 PartG);
 ________________
 1
 
@@ -1117,13 +1138,25 @@ Fassung vom 7. Juni 1998.
 § 62 Absatz 2 Fassung vom 7. Juni 1998.
 § 62 Absatz 3 Fassung vom 7. Juni 1998.
 §§ 63-66 aufgehoben am 6. Dezember 1987.
-§ 67 Fassung vom 6. Dezember 1987; GS 90, 1069.
+§ 67 Fassung vom 28. Juni 2006.
 
 17
 
 211.1
-Kantons ist der Amtschreiber am Wohnsitz des klagenden Ehegatten zuständig. Massgebend ist der Wohnsitz im Zeitpunkt der Rechtskraft des
+c) Zustimmung zur Ausschlagung und Annahme von Erbschaften
+(Art. 230 Abs. 2 ZGB);
+d) Durchsetzung des Anspruchs auf Inventaraufnahme (Art. 195 a Abs. 1
+ZGB, Art. 20 Abs. 1 PartG).
+§ 68.
+
+B. Güterrechtliche Auseinandersetzung, Art. 192, 204, 236 ZGB, Art.
 1
+25 PartG )
+1
+Die Gerichtsschreibereien haben alle Gütertrennungs-, Ehescheidungsund Ehetrennungsurteile dem Amtschreiber des Wohnsitzes der Ehegatten
+zu übermitteln. Bei getrennten Wohnsitzen der Ehegatten innerhalb des
+Kantons ist der Amtschreiber am Wohnsitz des klagenden Ehegatten zuständig. Massgebend ist der Wohnsitz im Zeitpunkt der Rechtskraft des
+2
 Urteils. )
 2
 Der Amtschreiber hat, wenn die Ehegatten im Kanton wohnhaft sind, die
@@ -1135,32 +1168,21 @@ sind.
 Wenn nicht beide Ehegatten im Kanton Solothurn Wohnsitz haben, so ist
 die Güterausscheidung nur vorzunehmen, sofern der Ehegatte, der zur
 Zeit des Scheidungsurteils im Kanton Solothurn wohnt, dies ausdrücklich
-2
-verlangt. )
 3
-
-§ 69. ) C. Eheverträge
-Art. 182 ff. ZGB
-Eheverträge werden vom Amtschreiber oder vom Notar verurkundet, auch
-wenn sie Eigentumsverhältnisse an Grundstücken betreffen.
+verlangt. )
 4
-
-§§ 70 und 71. ... )
-Zweite Abteilung
-
-Die Verwandtschaft
+Die Absätze 1-3 gelten sinngemäss bei der Auflösung einer eingetragenen Partnerschaft, wenn die Partner einen Vermögensvertrag abgeschlos4
+sen haben (Art. 25 PartG). )
 5
 
-Siebenter Titel )
-Die Entstehung des Kindesverhältnisses
-Erster Abschnitt
-Allgemeine Bestimmungen
-§ 72.
+§ 69. ) C. Eheverträge, Art. 182 ff. ZGB, und Vermögensverträge, Art. 25
+PartG
+Eheverträge und Vermögensverträge werden vom Amtschreiber oder vom
+Notar verurkundet, auch wenn sie Eigentumsverhältnisse an Grundstücken
+betreffen.
+6
 
-Zuständigkeit und Verfahren
-Art. 253 und 254 ZGB
-Klagen nach Art. 256, 258, 259, 260a, 261, 269 und 269a ZGB
-Die Klage auf Feststellung oder Anfechtung des Kindesverhältnisses beurteilt das Amtsgericht im Untersuchungsverfahren.
+§§ 70. - 71. ... )
 
 ________________
 1
@@ -1172,22 +1194,39 @@ ________________
 )
 5
 )
+6
+)
 2
 3
 
 18
 
+§ 68 Sachüberschrift Fassung vom 28. Juni 2006.
 § 68 Absatz 1 Fassung vom 6. Dezember 1987.
 § 68 Absatz 3 Fassung vom 20. Mai 1979; GS 88, 102.
-§ 69 Fassung vom 20. Mai 1979.
+§ 68 Absatz 4 angefügt am 28. Juni 2006.
+§ 69 Fassung vom 28. Juni 2006.
 §§ 70 und 71 aufgehoben am 6. Dezember 1987.
-Siebenter und achter Titel mit den §§ 72-93 Fassung vom 4. Dezember 1977;
-GS 87, 370;
 
 211.1
+Zweite Abteilung
+
+Die Verwandtschaft
+1
+
+Siebenter Titel )
+Die Entstehung des Kindesverhältnisses
+Erster Abschnitt
+Allgemeine Bestimmungen
+§ 72.
+
+Zuständigkeit und Verfahren
+Art. 253 und 254 ZGB
+Klagen nach Art. 256, 258, 259, 260a, 261, 269 und 269a ZGB
+Die Klage auf Feststellung oder Anfechtung des Kindesverhältnisses beurteilt das Amtsgericht im Untersuchungsverfahren.
 Zweiter Abschnitt
 Die Vaterschaft des Ehemannes
-1
+2
 
 § 73. ) Zuständigkeit für die Anfechtung
 Art. 259 Abs. 2 Ziff. 3 ZGB
@@ -1201,7 +1240,24 @@ Anerkennung, Zuständigkeit
 Art. 260 Abs. 3 ZGB
 Zur Beurkundung von Anerkennungen ist wahlweise zuständig der Zivilstandsbeamte des Wohnsitzes oder des Heimatortes des Anerkennenden
 oder der Mutter oder des Geburtsortes des Kindes.
+
+________________
+1
+
+)
+
 2
+
+)
+
+Siebenter und achter Titel mit den §§ 72-93 Fassung vom 4. Dezember 1977;
+GS 87, 370;
+§§ 73 und 75 Fassung vom 29. Januar 1995; GS 93, 462.
+
+19
+
+211.1
+1
 
 § 75. ) Zuständigkeit für die Anfechtung
 Art. 260 a ZGB
@@ -1220,38 +1276,45 @@ Die Adoption
 
 Zuständigkeit
 Art. 268-269 c ZGB
-3
+2
 Das Departement ) ist zuständig, eine Adoption im Sinne von Artikel 268
 Absatz 1 ZGB auszusprechen und die Aufsicht über die Vermittlung von
 Adoptivkindern im Sinne von Artikel 269 c ZGB auszuüben.
+§ 78. Verfahren
+Die Untersuchung im Sinne von Artikel 268 a ZGB obliegt dem zuständi3
+gen Vorsteher des Oberamtes ).
+2
+4
+Das Departement ) kann von sich aus ergänzende Erhebungen vornehmen.
+1
+
+§ 79. Beschwerderecht
+5
+Gegen die Verfügungen des Departementes ) nach § 77 kann beim Verwaltungsgericht Beschwerde erhoben werden.
+
 ________________
 1
 
 )
 )
 )
-
+4
+)
+5
+)
 2
 3
 
-§§ 73 und 75 Fassung vom 29. Januar 1995; GS 93, 462.
+20
+
 §§ 73 und 75 Fassung vom 29. Januar 1995; GS 93, 462.
 Bezeichnung Fassung vom 12. Juli 2005.
-
-19
+Bezeichnung gemäss § 116 des Gemeindegeseztes vom 16. Februar 1992.
+Bezeichnung Fassung vom 12. Juli 2005.
+Bezeichnung Fassung vom 12. Juli 2005.
 
 211.1
-§ 78. Verfahren
 1
-Die Untersuchung im Sinne von Artikel 268 a ZGB obliegt dem zuständi1
-gen Vorsteher des Oberamtes ).
-2
-2
-Das Departement ) kann von sich aus ergänzende Erhebungen vornehmen.
-§ 79. Beschwerderecht
-3
-Gegen die Verfügungen des Departementes ) nach § 77 kann beim Verwaltungsgericht Beschwerde erhoben werden.
-4
 
 Achter Titel )
 
@@ -1281,30 +1344,9 @@ Art. 287 Abs. 2 und 3 und 288 Abs. 2 Ziff. 1 ZGB
 1
 Die in einem gerichtlichen Verfahren geschlossenen Unterhaltsverträge
 werden vom zuständigen Richter genehmigt.
-
-________________
-1
-
-)
-)
-)
-4
-)
 2
-3
-
-20
-
-Bezeichnung gemäss § 116 des Gemeindegeseztes vom 16. Februar 1992.
-Bezeichnung Fassung vom 12. Juli 2005.
-Bezeichnung Fassung vom 12. Juli 2005.
-Achter Titel Fassung vom 4. Dezember 1977. GS 87, 370.
-
-211.1
-2
-
 Genehmigung nach den Artikeln 287 Absatz 2 und 288 Absatz 2 Ziffer 1
-1
+2
 ZGB erteilt der Vorsteher des Oberamtes ).
 § 83.
 
@@ -1316,6 +1358,21 @@ Das Oberamt hat bei der Vollstreckung des Unterhaltsanspruches auf Gesuch hin un
 Anweisungen an die Schuldner und Sicherstellung
 Art. 291 und 292 ZGB
 Zuständig ist der Amtsgerichtspräsident im summarischen Verfahren.
+
+________________
+1
+
+)
+)
+
+2
+
+Achter Titel Fassung vom 4. Dezember 1977. GS 87, 370.
+Bezeichnung gemäss § 116 des Gemeindegeseztes vom 16. Februar 1992.
+
+21
+
+211.1
 § 85.
 
 Kosten
@@ -1328,7 +1385,7 @@ Ersatzklage der unverheirateten Mutter
 Art. 295 ZGB
 Über die Ersatzklage der unverheirateten Mutter entscheidet das Amtsgericht im Untersuchungsverfahren.
 Dritter Abschnitt
-2
+1
 
 Die elterliche Sorge )
 § 87.
@@ -1346,30 +1403,11 @@ Massnahmen öffentliche oder gemeinnützige Institutionen, geeignete
 Privatpersonen und letztlich die Polizei beiziehen.
 2
 Die Beamten, Angestellten sowie die Behörden des Kantons und der
-Gemeinden, namentlich der Jugendanwalt, die Lehrer, die Gerichts-, Sozi3
+Gemeinden, namentlich der Jugendanwalt, die Lehrer, die Gerichts-, Sozi2
 alhilfe- ) und Gesundheitsbehörden, sind verpflichtet, die Vormundschaftsbehörden zu benachrichtigen, wenn ihnen Missstände zur Kenntnis
 gelangen, die ein Einschreiten zum Zwecke des Kinderschutzes und der
 Jugendfürsorge erheischen.
-
-________________
-1
-
-)
-)
-)
-
-2
-3
-
-Bezeichnung gemäss § 116 des Gemeindegeseztes vom 16. Februar 1992.
-Titel Fassung vom 7. September 1999.
-Fassung vom 29. Januar 1995; GS 93, 462.
-
-21
-
-211.1
 § 89. Aufhebung der elterlichen Obhut, Art. 310 ZGB
-1
 Kinder, die der elterlichen Obhut entzogen werden müssen, sind nach
 Möglichkeit in einer zur Erziehung befähigten Familie unterzubringen. Ist
 ungewiss, ob Familien- oder Heimversorgung für das Kind geeignet ist, so
@@ -1380,13 +1418,32 @@ Bei der Wahl des Versorgungsortes ist auf die Konfession des Kindes
 Rücksicht zu nehmen.
 3
 Die Vormundschaftsbehörde kann die Durchführung dieser Massnahmen
+3
+den Sozialhilfebehörden ), den Jugendfürsorgevereinen oder andern gemeinnützigen und wohltätigen Institutionen übertragen. Die Vormundschaftsbehörde hat die Pflicht, sich selber über die Eignung des Versorgungsortes zu vergewissern, sich über die geistige und körperliche Ent1
+
+________________
 1
-den Sozialhilfebehörden ), den Jugendfürsorgevereinen oder andern gemeinnützigen und wohltätigen Institutionen übertragen. Die Vormundschaftsbehörde hat die Pflicht, sich selber über die Eignung des Versorgungsortes zu vergewissern, sich über die geistige und körperliche Entwicklung des Kindes auf dem laufenden zu halten und sich regelmässig,
+
+)
+)
+)
+
+2
+3
+
+22
+
+Titel Fassung vom 7. September 1999.
+Fassung vom 29. Januar 1995; GS 93, 462.
+Fassung vom 29. Januar 1995; GS 93, 462.
+
+211.1
+wicklung des Kindes auf dem laufenden zu halten und sich regelmässig,
 mindestens einmal jährlich, Bericht erstatten zu lassen.
 4
-2
+1
 ... )
-3
+2
 
 § 90. ) Entziehung der elterlichen Sorge, Art. 311 und 312 ZGB
 Das Departement entzieht nach Art. 311 ZGB die elterliche Sorge.
@@ -1396,27 +1453,26 @@ elterlichen Sorge nach Art. 312 oder andere Kindesschutzmassnahmen
 kann innert 10 Tagen Beschwerde beim Departement erhoben werden.
 1
 
-4
+3
 
 § 91. Verfahren, Art. 314 ZGB )
+1
 Die vormundschaftliche Behörde oder die mit der Anhörung des Kindes
 beauftragte Drittperson hält das Ergebnis der Anhörung schriftlich fest.
-5
+4
 Die Eltern werden vom Ergebnis der Anhörung in Kenntnis gesetzt. )
 2
-6
+5
 ... )
 3
-7
+6
 ... )
-1
-
-bis 8
+bis 7
 
 § 91 . ) Massnahmekosten
 Verfügungen und Entscheide haben sich auch über die Kostentragung der
 Kindesschutzmassnahmen auszusprechen.
-9
+8
 
 § 92. ) Pflegekinderaufsicht, Art. 316 ZGB
 Das Departement bewilligt die Aufnahme von Pflegekindern.
@@ -1424,18 +1480,21 @@ Das Departement bewilligt die Aufnahme von Pflegekindern.
 Der Regierungsrat erlässt die nötigen Vorschriften.
 1
 
+§ 93. Zusammenarbeit in der Jugendhilf, Art. 317 ZGB
+Der Regierungsrat erlässt Vorschriften über die Zusammenarbeit in der
+Jugendhilfe.
+
 ________________
 1
 
 )
-)
 
 2
 
-3
-
 )
 )
+)
+5
 )
 6
 )
@@ -1443,14 +1502,9 @@ ________________
 )
 8
 )
-9
-)
+3
 4
-5
 
-22
-
-Fassung vom 29. Januar 1995; GS 93, 462.
 § 89 Absatz 4 aufgehoben durch § 36 litera b Ziff. 2 EG füF vom 2. Dezember
 1984; GS 89, 613.
 § 90 Fassung vom 16. März 2004.
@@ -1462,10 +1516,9 @@ bis
 § 91 eingefügt durch § 36 litera b Ziff. 4 EG füF vom 2. Dezember 1984.
 § 92 Fassung vom 16. März 2004.
 
+23
+
 211.1
-§ 93. Zusammenarbeit in der Jugendhilf, Art. 317 ZGB
-Der Regierungsrat erlässt Vorschriften über die Zusammenarbeit in der
-Jugendhilfe.
 Neunter Titel
 
 Die Familiengemeinschaft
@@ -1477,7 +1530,7 @@ Die Unterstützungsklage beurteilt das Amtsgericht im Untersuchungsver1
 fahren. )
 2
 
-§§ 95-106. ... )
+§§ 95. - 106. ... )
 § 107. B. Findelkinder, Art. 330 ZGB
 I. Vorsorgliche Massnahmen
 Wird ein Kind unbekannter Abstammung aufgefunden, so trifft der Präsi3
@@ -1510,13 +1563,13 @@ ________________
 2
 3
 
+24
+
 § 94 Fassung vom 4. Dezember 1977; GS 87, 370.
 bis
 §§ 72-106 a. F aufgehoben durch § 368 des G vom 4. Dezember 1977.
 Fassung vom 29. Januar 1995; GS 93, 462.
 § 108 aufgehoben am 6. Juni 1993; GS 92, 780.
-
-23
 
 211.1
 Dritter Abschnitt
@@ -1552,7 +1605,7 @@ a) der Vormundschaftsbehörde der Einwohnergemeinde über alle Einwohner;
 b) der Vormundschaftsbehörde der heimatlichen Einwohnergemeinde
 über diejenigen ihrer Bürger, die sich ausserhalb der Schweiz aufhalten
 
-24
+25
 
 211.1
 und für die das internationale Privatrecht die heimatliche Behörde als
@@ -1633,6 +1686,8 @@ ________________
 2
 3
 
+26
+
 § 113 Absatz 1 Fassung vom 29. Januar 1995; GS 93, 462.
 § 113 Absatz 2 aufgehoben mit Gemeindegesetz vom 16. Februar 1992.
 § 113 Absatz 3 aufgehoben mit Gemeindegesetz vom 16. Februar 1992.
@@ -1642,8 +1697,6 @@ BGS 131.1.
 § 116 Fassung vom 16. März 2004.
 § 117 Fassung vom 16. März 2004.
 § 118 Fassung vom 16. März 2004.
-
-25
 
 211.1
 Zweiter und dritter Abschnitt
@@ -1697,12 +1750,12 @@ ________________
 2
 3
 
-26
-
 Fassung vom 7. September 1999.
 Fassung vom 20. Mai 1979. GS 88, 102.
 § 120 Absatz 2 Fassung vom 29. Januar 1995. GS 93, 462.
 Bezeichnung gemäss § 116 des Gemeindegeseztes vom 16. Februar 1992.
+
+27
 
 211.1
 § 123. b) Auf eigenes Begehren, Art. 372 ZGB
@@ -1757,14 +1810,14 @@ ________________
 2
 3
 
+28
+
 Bezeichnung gemäss § 116 des Gemeindegeseztes vom 16. Februar 1992.
 Bezeichnung gemäss § 116 des Gemeindegeseztes vom 16. Februar 1992.
 § 125 Fassung vom 16. März 2004.
 § 127 Absatz 2 aufgehoben am 16. März 2004.
 bis
 § 127 Fassung vom 16. März 2004.
-
-27
 
 211.1
 Fünfter Abschnitt
@@ -1806,7 +1859,6 @@ Bei Personen, die infolge von Geisteskrankheit, Geistesschwäche, Alkoholismus, 
 Betreuungsbedürftigen Personen können für ihr Verhalten Weisungen
 bis zu einer Dauer von zwei Jahren erteilt werden, insbesondere
 a) sich einer ambulanten ärztlichen Behandlung, Kontrolle oder Untersuchung zu unterziehen;
-b) sich alkoholischer oder anderer Suchtmittel zu enthalten;
 ________________
 1
 
@@ -1818,8 +1870,6 @@ ________________
 2
 3
 
-28
-
 Titel Fassung vom 16. März 2004.
 § 130 Fassung vom 16. März 2004.
 bis
@@ -1827,7 +1877,10 @@ bis
 ter
 § 130 Fassung vom 16. März 2004.
 
+29
+
 211.1
+b) sich alkoholischer oder anderer Suchtmittel zu enthalten;
 c) sich von einer Fürsorgestelle für Suchtkranke betreuen zu lassen;
 d) sich einer Entzugsbehandlung zu unterziehen.
 quater 1
@@ -1886,7 +1939,6 @@ und bei fürsorgerischer Freiheitsentziehung ist das Verwaltungsgericht.
 2
 In Fällen fürsorgerischer Freiheitsentziehung sind die Vorschriften über
 die Gerichtsferien nicht anwendbar.
-
 ________________
 1
 
@@ -1900,6 +1952,8 @@ ________________
 )
 2
 
+30
+
 quater
 
 § 130
@@ -1912,8 +1966,6 @@ bis
 § 131 Fassung vom 16. März 2004.
 ter
 § 131 Fassung vom 16. März 2004.
-
-29
 
 211.1
 quater 1
@@ -1966,8 +2018,6 @@ ________________
 )
 2
 
-30
-
 quater
 
 § 131
@@ -1976,6 +2026,8 @@ BGS 835.221.
 Bezeichnung gemäss § 116 des Gemeindegeseztes vom 16. Februar 1992.
 § 133 Fassung vom 20. Mai 1979: GS 88, 102.
 § 134 aufgehoben am 20. Mai 1979.
+
+31
 
 211.1
 § 136. E. Geschäftsführung des Vormundes
@@ -2033,9 +2085,9 @@ ________________
 
 )
 
-§ 140 Absatz 6 angefügt am 16. März 2004.
+32
 
-31
+§ 140 Absatz 6 angefügt am 16. März 2004.
 
 211.1
 1
@@ -2088,11 +2140,11 @@ ________________
 2
 3
 
-32
-
 § 141 Fassung vom 16. März 2004.
 § 142 Absatz 1 Fassung vom 16. März 2004.
 § 143 Fassung vom 16. März 2004.
+
+33
 
 211.1
 Dritter Abschnitt
@@ -2136,7 +2188,7 @@ Bestehen Anstände über die Rechnung, ist der Zins von dem in Absatz 1
 genannten Zeitpunkt an von der nachher durch den endgültigen Entscheid
 ausgemittelten Summe zu berechnen.
 
-33
+34
 
 211.1
 1
@@ -2160,7 +2212,7 @@ Das zivilrechtliche Verfahren bleibt vorbehalten.
 
 3
 
-§§ 154 - 157. ... )
+§§ 154. - 157. ... )
 4
 
 § 158. ) C. Prüfung der Berichte über Fürsorge und Vertretung
@@ -2186,12 +2238,12 @@ ________________
 2
 3
 
-34
-
 § 152 Fassung vom 16. März 2004.
 § 153 Fassung vom 16. März 2004.
 §§ 154-157 aufgehoben am 16. März 2004.
 § 158 Fassung vom 16. März 2004.
+
+35
 
 211.1
 Zwölfter Titel
@@ -2205,6 +2257,10 @@ und Beistandschaft regelt sich nach den Vorschriften über die Entmündigung, Be
 2
 Das für die Entmündigung und die Bestellung der Beistandschaft und der
 Beiratschaft vorgesehene Verfahren gilt auch für die Aufhebung der Vormundschaft, der Beistandschaft und der Beiratschaft.
+
+36
+
+211.1
 Dritter Teil
 
 Das Erbrecht
@@ -2219,7 +2275,6 @@ Die gesetzlichen Erben
 § 161. ... )
 § 162. Erbberechtigtes Gemeinwesen
 Art. 466 ZGB
-1
 Hinterlässt der Erblasser keine Erben, so fällt die Erbschaft an den Kanton
 2
 und an die nach Absatz 2 zuständige Gemeinde. )
@@ -2229,36 +2284,46 @@ den Kanton und an diejenige Gemeinde, der die vormundschaftlichen
 Massnahmen für den Erblasser zustanden. Die Teilung zwischen Kanton
 und Gemeinde erfolgt nach Abzug aller Kosten für die Liquidation des
 Nachlasses und für die Durchführung eines allfälligen Verschollenheitsverfahrens.
+3
+Der staatliche Anteil an solchen Erbschaften wird zur Finanzierung der
+Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversiche3
+rung verwendet. )
+4
+4
+... )
+1
 
 ________________
 1
 
 )
 )
+)
 
 2
+3
+
+4
+
+)
 
 § 161 aufgehoben am 6. Dezember 1987. GS 90, 1069.
 § 162 Absatz 1 Fassung vom 6. Dezember 1987.
+§ 162 Absatz 3 Fassung vom 12. Dezember 1965; vgl. § 20 Absatz 2 G über
+Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
+und die allgemeine Sozialfürsorge vom 12. Dezember 1965; BGS 831.31.
+§ 162 Absatz 4 aufgehoben am 29. Januar 1995; GS 93, 462.
 
-35
+37
 
 211.1
-3
-
-Der staatliche Anteil an solchen Erbschaften wird zur Finanzierung der
-Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversiche1
-rung verwendet. )
-4
-2
-...)
 Vierzehnter Titel
 
 Die Verfügungen von Todes wegen
 Erster und zweiter Abschnitt
 
 Die Verfügungsfähigkeit, die Verfügungsfreiheit
-3
+1
 
 § 163. ... )
 Dritter Abschnitt
@@ -2276,28 +2341,6 @@ Die Verfügungsformen
 Art. 499ff. ZGB
 Die öffentliche letztwillige Verfügung wird durch den Amtschreiber oder
 Notar beurkundet. Dem Erblasser ist eine Abschrift der Urkunde zu übergeben.
-
-________________
-1
-
-)
-
-2
-
-)
-)
-
-3
-
-36
-
-§ 162 Absatz 3 Fassung vom 12. Dezember 1965; vgl. § 20 Absatz 2 G über
-Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
-und die allgemeine Sozialfürsorge vom 12. Dezember 1965; BGS 831.31.
-§ 162 Absatz 4 aufgehoben am 29. Januar 1995; GS 93, 462.
-§ 163 aufgehoben am 6. Dezember 1987. GS 90, 1069.
-
-211.1
 § 166. B. Aufbewahrung der eigenhändigen Verfügungen
 Art. 504 und 505 Abs. 2 ZGB
 1
@@ -2306,6 +2349,16 @@ letztwilliger Verfügungen können offen oder verschlossen dem Amtschreiber des 
 übergeben werden.
 2
 Der Amtschreiber führt ein Verzeichnis der ihm übergebenen letztwilligen Verfügungen.
+________________
+1
+
+)
+
+38
+
+§ 163 aufgehoben am 6. Dezember 1987. GS 90, 1069.
+
+211.1
 § 167. C. Hinterlegung der mündlichen Verfügungen
 Art. 506-508 ZGB
 Die mündliche letztwillige Verfügung muss durch die Zeugen persönlich
@@ -2335,10 +2388,11 @@ Sicherheitsleistung zu wahren.
 § 170. B. Erbanfall an Verschwundene
 Art. 550 ZGB
 Der einer verschwundenen Person angefallene Erbteil wird von der für sie
-zuständigen Vormundschaftsbehörde verwaltet. Sie hat, sobald die ge37
+zuständigen Vormundschaftsbehörde verwaltet. Sie hat, sobald die gesetzlichen Voraussetzungen zutreffen, die Verschollenerklärung zu verlangen.
+
+39
 
 211.1
-setzlichen Voraussetzungen zutreffen, die Verschollenerklärung zu verlangen.
 Sechzehnter Titel
 
 Die Wirkungen des Erbganges
@@ -2376,6 +2430,9 @@ Art. 552 ZGB
 Der Gemeindepräsident ) hat unverzüglich die Siegelung oder die Verschliessung der Nachlassgegenstände vorzunehmen:
 a) wenn das Erbrecht selbst streitig ist;
 b) wenn die Erben unbekannt sind;
+c) wenn ein Erbe dauernd und ohne Vertretung abwesend ist;
+d) wenn Gefahr besteht, dass Nachlassgegenstände beiseitegeschafft
+werden;
 ________________
 1
 
@@ -2389,7 +2446,7 @@ ________________
 2
 3
 
-38
+40
 
 Fassung vom 29. Januar 1995; GS 93, 462.
 Fassung vom 29. Januar 1995; GS 93, 462.
@@ -2398,9 +2455,6 @@ Fassung vom 29. Januar 1995; GS 93, 462.
 Fassung vom 29. Januar 1995; GS 93, 462.
 
 211.1
-c) wenn ein Erbe dauernd und ohne Vertretung abwesend ist;
-d) wenn Gefahr besteht, dass Nachlassgegenstände beiseitegeschafft
-werden;
 e) wenn es von einem der Erben verlangt wird.
 § 174. b) Von der Siegelung ausgenommene Gegenstände
 1
@@ -2438,7 +2492,11 @@ vollem Umfange mit zu verzeichnen.
 4
 7
 Gleichzeitig mit dem Inventar erstellt der Gemeindepräsident ) ein vorläufiges Erbenverzeichnis.
-
+§ 179. c) Schätzung
+aa) Am Wohnort befindliche Vermögen
+1
+8
+Der Gemeindepräsident ) nimmt eine Schätzung der verzeichneten Gegenstände vor.
 ________________
 1
 
@@ -2457,6 +2515,9 @@ ________________
 7
 
 )
+)
+
+8
 
 Fassung vom 29. Januar 1995; GS 93, 462.
 Fassung vom 29. Januar 1995; GS 93, 462.
@@ -2466,18 +2527,15 @@ Fassung vom 29. Januar 1995; GS 93, 462.
 § 178 Absatz 2 aufgehoben durch § 260 Absatz 2 StG vom 1. Dezember 1985;
 GS 90, 185.
 Fassung vom 29. Januar 1995; GS 93, 462.
+Fassung vom 29. Januar 1995; GS 93, 462.
 
-39
+41
 
 211.1
-§ 179. c) Schätzung
-aa) Am Wohnort befindliche Vermögen
-1
-1
-Der Gemeindepräsident ) nimmt eine Schätzung der verzeichneten Gegenstände vor.
 2
+
 Zur Schätzung können Sachverständige beigezogen werden, wenn ein
-2
+1
 Erbe es verlangt oder der Gemeindepräsident ) es als notwendig erachtet.
 Für landwirtschaftliche Heimwesen bleibt die Sondergesetzgebung vorbehalten.
 3
@@ -2486,30 +2544,31 @@ Als Sachverständige für landwirtschaftliche Grundstücke ist die Kantonale Sch
 Gegenstände, die sich in erheblicher Entfernung vom letzten Wohnsitz des
 Erblassers befinden, werden durch Vermittlung des Amtschreibers von der
 am Orte der gelegenen Sache zuständigen Person oder Behörde geschätzt.
-bis 3
+bis 2
 
 § 180 . ) d) Auskunftspflicht
 Wer über die Vermögensverhältnisse des Erblassers Auskunft geben kann
 oder Vermögen von ihm besitzt oder aufbewahrt, ist verpflichtet, dem
-4
+3
 Gemeindepräsidenten oder dem Amtschreiber alle für die Inventaraufnahme nötigen Angaben zu machen. Dazu verpflichtet sind insbesondere
 die Erben und die Hausgenossen des Erblassers sowie Personen, die Vermögenswerte des Erblassers verwalten oder aufbewahren. Vorbehalten
 bleiben bundesrechtliche Bestimmungen über eine Geheimhaltungspflicht.
 § 181. 6. Protokoll
-5
-Der Gemeindepräsident ) hält die Vorkehren, die er gestützt auf die §§
-173-180 dieses Gesetzes getroffen hat, in einem Protokoll fest.
+4
+Der Gemeindepräsident ) hält die Vorkehren, die er gestützt auf die
+§§ 173-180 dieses Gesetzes getroffen hat, in einem Protokoll fest.
 § 182. 7. Übermittlung an den Amtschreiber
-6
+5
 Der Gemeindepräsident übermittelt das Erbenverzeichnis, das Inventar
 mit Schätzung sowie das nach § 181 aufgenommene Protokoll unverzüglich dem Amtschreiber.
 § 183. 8. Vermögenslosigkeitsbescheinigung
 1
 Hinterlässt der Erblasser kein Vermögen und verlangen auch Gläubiger,
-Bürger oder Erben die Aufnahme eines Inventars nicht, so hat der Ge7
-meindepräsident die Vermögenslosigkeit zu bescheinigen. Die Bescheinigung ist von den anwesenden Erben und gegebenenfalls von der Vormundschaftsbehörde zu unterzeichnen: sie ist der Amtschreiberei einzureichen.
+Bürger oder Erben die Aufnahme eines Inventars nicht, so hat der Ge6
+meindepräsident ) die Vermögenslosigkeit zu bescheinigen. Die Bescheinigung ist von den anwesenden Erben und gegebenenfalls von der Vormundschaftsbehörde zu unterzeichnen: sie ist der Amtschreiberei einzureichen.
 2
 Die Vermögenslosigkeitsbescheinigung begründet keine Ausschlagungsvermutung.
+
 ________________
 1
 
@@ -2522,14 +2581,11 @@ ________________
 )
 6
 )
-7
-)
 2
 3
 
-40
+42
 
-Fassung vom 29. Januar 1995; GS 93, 462.
 Fassung vom 29. Januar 1995; GS 93, 462.
 bis
 § 180 eingefügt am 20. Mai 1979; GS 88, 102.
@@ -2545,7 +2601,7 @@ Fassung vom 29. Januar 1995; GS 93, 462.
 Der Gemeindepräsident ) ist den Beteiligten für die getreue Erfüllung der
 ihm in den §§ 172-183 übertragenen Aufgaben verantwortlich wie die
 2
-Beamten und Angestellten des Staates . . . . )
+Beamten und Angestellten des Staates. ... )
 2
 3
 Der Regierungsrat kann die in §§ 172-183 dem Gemeindepräsidenten )
@@ -2624,7 +2680,7 @@ Fassung vom 29. Januar 1995; GS 93, 462.
 bis
 § 187 Absatz 2 eingefügt am 20. Mai 1979; GS 88, 102.
 
-41
+43
 
 211.1
 3
@@ -2697,7 +2753,7 @@ ________________
 2
 3
 
-42
+44
 
 Fassung vom 29. Januar 1995; GS 93, 462.
 § 188 aufgehoben am 20. Mai 1979.
@@ -2772,16 +2828,16 @@ ________________
 
 bis
 
-§ 192 eingefügt am 20. Mai 1979. Fassung nach § 260 Absatz 2 StG vom 1.
+§ 192 eingefügt am 20. Mai 1979. Fassung nach § 260 Absatz 2 StG vom
 bis
-Dezember 1985; GS 90, 185. Die am 20. Mai 1979 eingefügten §§ 192 und
+1. Dezember 1985; GS 90, 185. Die am 20. Mai 1979 eingefügten §§ 192 und
 quater
 192
 wurden durch § 260 Absatz 2 StG am 1. Dezember 1985 aufgehoben.
 Fassung vom 29. Januar 1995.
 Fassung vom 29. Januar 1995.
 
-43
+45
 
 211.1
 § 198. E. Auslieferung der Erbschaft
@@ -2823,7 +2879,7 @@ die Erklärung mündlich, so ist sie im Inventar einzutragen.
 Art. 576 ZGB
 Für die Fristverlängerung und Ansetzung neuer Fristen ist der Amtschreiber zuständig.
 
-44
+46
 
 211.1
 § 204. F. Auskündung des Erwerbes der Erbschaft
@@ -2872,7 +2928,7 @@ ________________
 
 Fassung vom 20. Mai 1979; GS 88, 102.
 
-45
+47
 
 211.1
 § 209. E. Ergänzendes Recht
@@ -2908,7 +2964,7 @@ Ist die Erbschaft überschuldet und verlangen die Nachlassgläubiger nicht
 von sich aus die konkursamtliche Liquidation, so hat sie der Amtschreiber
 beim Konkursrichter zu beantragen.
 
-46
+48
 
 211.1
 Fünfter Abschnitt
@@ -2943,7 +2999,7 @@ Die Teilungsart
 Im Inventar ist eine Güterausscheidung vorzunehmen, wenn die Teilung
 der Erbschaft es notwendig macht.
 
-47
+49
 
 211.1
 1
@@ -3003,7 +3059,7 @@ ________________
 2
 3
 
-48
+50
 
 § 219 Fassung vom 1. Dezember 1985; GS 90, 305.
 § 220 Fassung vom 20. Mai 1979. GS 88, 102;
@@ -3017,7 +3073,6 @@ geworden ist.
 Für Streitigkeiten nach Artikel 608 Absatz 2 ZGB sowie für solche über
 Zuweisung, Veräusserung oder Teilung von landwirtschaftlichen Gewerben und Nebengewerben im Sinne von Artikel 620ff. ZGB ist das Amtsge1
 richt zuständig ).
-
 Anhang
 Die Aufsicht
 § 224. A. Erbschaftsverwalter, Erbenvertreter und andere Personen
@@ -3046,7 +3101,7 @@ ________________
 
 Fassung vom 20. Mai 1979; GS 88, 102.
 
-49
+51
 
 211.1
 Vierter Teil
@@ -3081,10 +3136,10 @@ und natürlichem Dünger, soweit sie zur Bewirtschaftung notwendig
 sind;
 d) bei einer zum Betrieb einer Fabrik oder eines Gewerbes dienenden
 Liegenschaft die ihr eigens und dauernd dienenden Gegenstände, wie
-insbesondere Transmissionen, Kraft- und Lichtanlagen, soweit diese Sachen nicht Bestandteile sind, sowie Maschinen, Werkzeuge und Gerätschaften;
-50
+insbesondere Transmissionen, Kraft- und Lichtanlagen, soweit diese Sa52
 
 211.1
+chen nicht Bestandteile sind, sowie Maschinen, Werkzeuge und Gerätschaften;
 e) das zum Betrieb der Hotels und der Wirtschaften notwendige Mobiliar
 mit Einschluss des Koch-, Ess- und Tischgeschirres sowie der Wäsche.
 bis 1
@@ -3150,7 +3205,7 @@ eingefügt am 20. Mai 1979.
 §§ 227
 eingefügt am 20. Mai 1979.
 
-51
+53
 
 211.1
 1
@@ -3214,7 +3269,7 @@ ________________
 
 )
 
-52
+54
 
 § 230 Fassung vom 4. Mai 1997.
 Heute das Verwaltungsgericht.
@@ -3284,7 +3339,7 @@ bis
 § 233 eingefügt durch § 159 BauG.
 § 235 Fassung nach § 159 BauG vom 3. Dezember 1978; GS 87, 644.
 
-53
+55
 
 211.1
 4
@@ -3335,7 +3390,7 @@ Veräusserungen, die entgegen seinen Anordnungen getroffen werden,
 sind nichtig.
 5
 
-§§ 241-243 ... )
+§§ 241. - 243. ... )
 
 ________________
 1
@@ -3352,14 +3407,14 @@ ________________
 
 )
 
-54
+56
 
 Heute das Verwaltungsgericht; vgl. § 48 Absatz 1 litera d GO.
 § 237 Fassung nach § 159 BauG vom 3. Dezember 1978; GS 87, 644.
 bis
 § 237 eingefügt durch § 159 BauG.
-§ 238 aufgehoben durch § 93 Absatz 2 litera c VRG vom 15. November 1970; GS
-85, 244.
+§ 238 aufgehoben durch § 93 Absatz 2 litera c VRG vom 15. November 1970;
+GS 85, 244.
 §§ 241-243 aufgehoben durch § 159 BauG vom 3. Dezember 1978;
 
 211.1
@@ -3425,7 +3480,7 @@ bis
 § 244 eingefügt am 4. Mai 1997.
 § 245 Fassung vom 20. Mai 1979; GS 87, 644. GS 88, 102.
 
-55
+57
 
 211.1
 4
@@ -3462,10 +3517,8 @@ Für die Kostenberechnung gelten die vom Eidgenössischen Justiz- und
 Polizeidepartement genehmigten Honorartarife. Die Kosten sind wie folgt
 zu tragen:
 a) die Kosten der Vermarkungsrevision und des Unterhalts der Grenzzeichen tragen die Grundeigentümer;
-b) die nach Abzug der Bundesbeiträge verbleibenden Kosten der
-Parzellarvermessung tragen Kanton und Gemeinden zu gleichen
-Teilen, wobei der Gemeindeanteil bis zu einem Drittel auf die
-Grundeigentümer überwälzt werden kann;
+b) die nach Abzug der Bundesbeiträge verbleibenden Kosten der Parzellarvermessung tragen Kanton und Gemeinden zu gleichen Teilen, wobei der Gemeindeanteil bis zu einem Drittel auf die Grundeigentümer
+überwälzt werden kann;
 c) die Kosten für die Nachführung der Vermessungswerke tragen die
 Verursacher.
 3
@@ -3483,7 +3536,7 @@ ________________
 2
 3
 
-56
+58
 
 § 246 Absatz 4 Fassung vom 11. April 2000.
 § 249 aufgehoben durch § 159 BauG vom 3. Dezember 1978; GS 87, 644.
@@ -3548,7 +3601,7 @@ Waldungen von dem offenen Lande des Nachbarn ein Abstand von wenig______________
 § 250 Absatz 5 eingefügt am 4. Mai 1997.
 § 252 aufgehoben durch § 159 BauG vom 3. Dezember 1978; GS 87, 644.
 
-57
+59
 
 211.1
 stens 5 Metern und, wenn die Anpflanzungen auf der Südseite geschehen,
@@ -3610,7 +3663,7 @@ ________________
 
 4
 
-58
+60
 
 neue Departementsbezeichnung ab 1. August 2000
 § 257 Absatz 1 Fassung vom 20. Mai 1979. Satz 1 mit den Ergänzungen des § 8
@@ -3666,7 +3719,7 @@ ________________
 § 260 Absatz 2 a. F. aufgehoben durch § 159 BauG vom 3. Dezember 1978. Der
 bisherige Absatz 3 wurde dabei neu zu Absatz 2.
 
-59
+61
 
 211.1
 § 264. F. Ausübung von Jagd und Fischerei
@@ -3732,7 +3785,7 @@ Verordnungsweg. Bei den Bodenverbesserungen soll den Grundeigentü______________
 
 )
 
-60
+62
 
 § 264 Absatz 2 aufgehoben durch § 43 des Fischereigesetzes vom 24. September
 1978; GS 87, 613.
@@ -3740,8 +3793,8 @@ Verordnungsweg. Bei den Bodenverbesserungen soll den Grundeigentü______________
 § 267 Fassung vom 20. Mai 1979.
 § 268 Absatz 1 Fassung nach § 159 Änderung des Baugesetzes vom 17. Mai
 1992; GS 92, 475.
-§ 268 Absatz 2 aufgehoben durch § 71 des Landwirtschaftsgesetzes vom 4.
-Dezember 1994; GS 93, 344.
+§ 268 Absatz 2 aufgehoben durch § 71 des Landwirtschaftsgesetzes vom
+4. Dezember 1994; GS 93, 344.
 
 211.1
 mern die Möglichkeit gegeben werden, die entstehenden Kosten weitgehend abzuverdienen.
@@ -3774,7 +3827,6 @@ depräsident ) zuständig.
 Beim Gemeindepräsidenten ) ist auch die Bewilligung zur Versteigerung
 einer gefundenen Sache nachzusuchen.
 § 270. B. Amtlich aufbewahrte Fundgegenstände
-1
 Fundgegenstände, die von der Polizei oder von der Gemeinde zur Aufbewahrung entgegengenommen werden, sind nach Ablauf der in Artikel
 722 ZGB genannten fünfjährigen Frist dem Finder herauszugeben. Ist der
 Fundgegenstand nach Artikel 721 Absatz 2 ZGB vor Ablauf dieser Frist
@@ -3787,6 +3839,8 @@ meindepräsidenten ) zu versteigern.
 Der Regierungsrat regelt das bei der Verwertung amtlich aufbewahrter
 Fundgegenstände einzuhaltende Verfahren und die Verwendung des vom
 Finder nicht beanspruchten Erlöses.
+1
+
 ________________
 1
 
@@ -3808,7 +3862,7 @@ Fassung vom 29. Januar 1995; GS 93, 462.
 Fassung vom 29. Januar 1995; GS 93, 462.
 Fassung vom 29. Januar 1995; GS 93, 462.
 
-61
+63
 
 211.1
 Zweite Abteilung
@@ -3843,7 +3897,7 @@ Nutzniessung und andere Dienstbarkeiten
 Art. 760-762 ZGB
 Über die Sicherstellungsansprüche des Eigentümers gegenüber dem Nutzniesser und über die Anordnung der Beistandschaft entscheidet der Amtsgerichtspräsident.
 
-62
+64
 
 211.1
 § 274. B. Inventaraufnahme bei Nutzniessung
@@ -3880,7 +3934,7 @@ Art. 795 ZGB
 Die Vereinbarung, dass der Schuldner, der mit der Zahlung von Zinsen im
 Rückstand ist, höhere Zinsen entrichten soll, ist nichtig. Vorbehalten bleibt
 die Forderung von Verzugszinsen.
-63
+65
 
 211.1
 1
@@ -3932,7 +3986,7 @@ ________________
 2
 3
 
-64
+66
 
 § 280 Fassung vom 20. Mai 1979; GS 88, 102.
 § 283 Fassung vom 20. Mai 1979; GS 88, 102.
@@ -3993,7 +4047,7 @@ ________________
 § 284 litera c-f Fassung vom 20. Mai 1979; GS 88, 102.
 § 284 litera c-f Fassung vom 20. Mai 1979; GS 88, 102.
 
-65
+67
 
 211.1
 1
@@ -4029,7 +4083,7 @@ ________________
 
 )
 
-66
+68
 
 § 289 Fassung vom 4. Mai 1997.
 
@@ -4064,7 +4118,7 @@ Das Grundbuch
 Art. 951 ZGB
 Für jede Gemeinde besteht ein eigenes Grundbuch.
 
-67
+69
 
 211.1
 § 297. B. Grundbuchkreise und -ämter
@@ -4122,7 +4176,7 @@ ________________
 2
 3
 
-68
+70
 
 § 297 Absatz 3-5 Fassung vom 20. Mai 1979. GS 88, 102.
 § 297 Absatz 4 Fassung vom 1. Dezember 1985; GS 90, 305.
@@ -4143,7 +4197,7 @@ Der Regierungsrat kann bei Änderung der Verhältnisse die Revision der
 Schätzung im einzelnen Falle von Amtes wegen oder auf Verlangen der
 Gemeinde oder des Eigentümers anordnen.
 
-69
+71
 
 211.1
 Fünfter Teil
@@ -4171,7 +4225,7 @@ Art. 107 Abs. 1 OR
 Für die Ansetzung einer Frist zur nachträglichen Erfüllung im Falle des
 Verzuges des Schuldners bei einem zweiseitigen Vertrag ist der Amtsgerichtspräsident zuständig.
 
-70
+72
 
 211.1
 Zweiter Abschnitt
@@ -4213,7 +4267,7 @@ Feststellung des Tatbestandes der Amtsgerichtspräsident, für die Mitwirkung be
 Art. 186 OR
 Forderungen für Wirtszeche und Forderungen aus dem Kleinverkauf geistiger Getränke sind nach Ablauf von 30 Tagen nicht mehr klagbar; ausgenommen sind die Forderungen für Gastmähler und an logierende Durchreisende sowie an Pensionäre.
 
-71
+73
 
 211.1
 1
@@ -4272,7 +4326,7 @@ ________________
 2
 3
 
-72
+74
 
 § 311 aufgehoben durch Art. 227 a-i OR.
 § 312 Absatz 1 zweiter Satz eingefügt am 20. Mai 1979; GS 88, 102.
@@ -4337,7 +4391,7 @@ ________________
 
 § 318 Fassung vom 20. Mai 1979; GS 88, 102.
 
-73
+75
 
 211.1
 § 324. II. Andere Gegenstände
@@ -4376,7 +4430,7 @@ ________________
 
 )
 
-74
+76
 
 bis
 
@@ -4437,12 +4491,12 @@ ________________
 Vgl. BG über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen
 vom 28. September 1956 (SR 221.215.311).
 neue Departementsbezeichnung ab 1. August 2000
-Heute durch das Kantonale Amt für Berufsbildung und Berufsberatung; vgl. §
-33 G über die Berufsbildung vom 1. Dezember 1985 (BGS 416. 111).
+Heute durch das Kantonale Amt für Berufsbildung und Berufsberatung;
+vgl. § 33 G über die Berufsbildung vom 1. Dezember 1985 (BGS 416. 111).
 Bezeichnung nach dem G über die Arbeitsgerichte vom 20. Mai 1973
 (BGS 125.711).
 
-75
+77
 
 211.1
 § 334. G. Stellenvermittlung
@@ -4472,7 +4526,7 @@ Art. 383 Abs. 3 OR
 Die Ansetzung einer Frist an den Verleger zur Herstellung einer neuen
 Auflage geschieht durch den Amtsgerichtspräsidenten.
 
-76
+78
 
 211.1
 bis1
@@ -4529,7 +4583,7 @@ Titel eingefügt am 7. September 1999.
 bis
 § 337 eingefügt am 7. September 1999.
 
-77
+79
 
 211.1
 ständig. In geringfügigen Fällen kann er den Friedensrichter mit der Feststellung des Tatbestandes betrauen.
@@ -4572,7 +4626,7 @@ Die Öffentliche Beurkundung der Erhöhung des Haftungsbetrages und
 der Umwandlung einer einfachen Bürgschaft in eine solidarische erfolgt
 nach den Vorschriften über die Beurkundung der Bürgschaftserklärung.
 
-78
+80
 
 211.1
 3
@@ -4611,7 +4665,8 @@ c) Schuldner;
 d) sämtliche Bürgen, wobei anzugeben ist, wessen Bürgschaftserklärung
 beurkundet wurde;
 e) Schuld- oder Kreditsumme und Höchsthaftung;
-f) Zustimmung des Ehegatten.
+3
+f) Zustimmung des Ehegatten oder des eingetragenen Partners. )
 § 350. b) Führung und Aufbewahrung
 1
 Jede Eintragung im Register der Bürgschaftserklärung ist für sich abzuschliessen und von der Urkundsperson zu unterzeichnen.
@@ -4626,13 +4681,16 @@ ________________
 
 )
 )
+)
 
 2
+3
 
 § 346 Fassung vom 20. Mai 1979; GS 88, 102.
 § 347 Satz 2 aufgehoben am 20. Mai 1979.
+§ 349 Absatz 2 Buchstabe f Fassung vom 28. Juni 2006.
 
-79
+81
 
 211.1
 § 351. B. Richterliche Zuständigkeit
@@ -4670,7 +4728,7 @@ Die Anerkennung einer Pfrundanstalt sowie die Genehmigung der für den
 Verpfründungsvertrag aufgestellten Bedingungen und der Hausordnung
 der Pfrundanstalt spricht der Regierungsrat aus.
 
-80
+82
 
 211.1
 Dritte Abteilung
@@ -4684,9 +4742,8 @@ a) zur vorläufigen Entziehung der Vertretungsbefugnis eines Kollektivgesellscha
 Kommanditgesellschaft (Art. 565 Abs. 2 und 603 OR);
 b) zum Entscheid bei Widerspruch eines Gesellschafters gegen einen von
 den Liquidatoren beschlossenen Verkauf von Grundstücken zu einem
-Gesamtübernahmepreis, gegen die Ablehnung eines solchen oder
-gegen die beschlossene Art der Veräusserung (Art. 585 Abs. 3 und
-619 OR);
+Gesamtübernahmepreis, gegen die Ablehnung eines solchen oder gegen die beschlossene Art der Veräusserung (Art. 585 Abs. 3 und 619
+OR);
 c) zum Erlass der Verfügung über das Kontrollrecht des Aktionärs und
 1
 des Genossenschafters ( Art. 697 Abs. 4 und 857 Abs. 3 OR); )
@@ -4730,7 +4787,7 @@ bis
 Verweisung Fassung vom 21. Oktober 1992.
 § 355 litera i eingefügt am 20. Mai 1979; GS 88, 102.
 
-81
+83
 
 211.1
 § 356. II. Amtsgericht
@@ -4779,7 +4836,7 @@ ________________
 2
 3
 
-82
+84
 
 Verweisung Fassung vom 21. Oktober 1992; GS 92, 636.
 § 356 litera b Fassung vom 21. Oktober 1992.
@@ -4806,7 +4863,7 @@ Gläubigerversammlung als erloschen zu erklären und die Ermächtigung an
 die Anleihensgläubiger zur Einberufung der Gläubigerversammlung zu
 erteilen.
 
-83
+85
 
 211.1
 Sechster Teil
@@ -4850,7 +4907,7 @@ ________________
 
 2
 
-84
+86
 
 § 363 Absatz 3 Fassung vom 20. Mai 1979; GS 88, 102.
 bis
@@ -4879,7 +4936,7 @@ und Substitutionen, die beim Inkrafttreten des ZGB bestanden, gelten
 auch fernerhin die bisherigen Bestimmungen und Übungen.
 2
 
-§ 367. . . . )
+§ 367. ... )
 3
 
 § 368. ) E. Eidgenössisches Grundbuch
@@ -4900,7 +4957,6 @@ bis
 1
 Auf die im Zeitpunkt des Inkrafttretens des neuen Rechtes hängigen
 Verfahren finden die neuen Bestimmungen Anwendung.
-
 ________________
 1
 
@@ -4917,7 +4973,7 @@ ________________
 § 368 Fassung vom 6. Dezember 1987. GS 90, 1069.
 Dritter Abschnitt Fassung vom 4. Dezember 1977. GS 87, 370.
 
-85
+87
 
 211.1
 2
@@ -4986,7 +5042,7 @@ ________________
 2
 3
 
-86
+88
 
 SR 141.0.
 neue Departementsbezeichnung ab 1. August 2000
@@ -5066,7 +5122,7 @@ septies
 eingefügt am 10. Mai 2000 Anwaltsgesetz
 § 369 aufgehoben am 20. Mai 1979; GS 88, 102.
 
-87
+89
 
 211.1
 3 und 4 (Verlust und Beschädigung des Gutes) des Bundesgesetzes über
@@ -5104,6 +5160,9 @@ b) das Gesetz über den Betrieb von Geld- und Betreibungsgeschäften
 c) § 21 des Gesetzes über das Bauwesen vom 10. Juni 1906 );
 d) die Verordnung des Kantonsrates vom 1. Juni 1937 über die Einführung des Bundesgesetzes vom 18. Dezember 1936 über die Revision der
 Titel XXIV bis XXXIII des Obligationenrechtes;
+4
+e) die Verordnung des Regierungsrates vom 30. Juni 1942 ) über die Einführung des revidierten Bürgschaftsrechtes mit Ausnahme der §§ 8 und
+9;
 1
 
 ________________
@@ -5115,33 +5174,32 @@ ________________
 
 )
 )
+)
 
 3
+4
 
-88
+90
 
 Aufgehoben durch BG über den Transport auf Eisenbahnen und Schiffen vom
 11. März 1948 (SR 742.40).
 § 371 Fassung vom 10. Mai 2000 Anwaltsgesetz
 Gänzlich aufgehoben durch das Baugesetz vom 3. Dezember 1978.
+GS 75, 521; die §§ 8 und 9 sind durch den Gebührentarif aufgehoben worden.
 
 211.1
-1
-
-e) die Verordnung des Regierungsrates vom 30. Juni 1942 ) über die Einführung des revidierten Bürgschaftsrechtes mit Ausnahme der §§ 8 und
-9;
 f) § 3 Satz 2 des Gesetzes über den Bezug von Handänderungsgebühren
-2
+1
 beim Eigentumsübergang an Liegenschaften vom 23. Februar 1919. )
 § 374. F. Inkrafttreten
 Dieses Gesetz tritt nach Annahme durch das Volk, nach der Publikation des
 Abstimmungsergebnisses im Amtsblatt und nach Genehmigung durch den
 Bundesrat auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in
 Kraft.
-3
+2
 
 Vom Schweizerischen Bundesrat am 19. Juli 1954 genehmigt. )
-4
+3
 Inkrafttreten am 1. Januar 1955. )
 
 ________________
@@ -5149,16 +5207,13 @@ ________________
 
 )
 )
-)
 
 2
-3
 
-4
+3
 
 )
 
-GS 75, 521; die §§ 8 und 9 sind durch den Gebührentarif aufgehoben worden.
 Vollständig aufgehoben durch § 259 StG vom 1. Dezember 1985; GS 90, 185.
 Genehmigung der Teilrevisionen:
 - Revision vom 4. Dezember 1977 am 22. Dezember 1977.
@@ -5193,6 +5248,7 @@ quater
 - 5. November 2003 am 1. August 2005;
 - 11. Mai 2004 am 1. April 2004;
 - 16. März 2004 am 1. Januar 2005;
-- 12. Juli 2005 am 1. August 2005.
+- 12. Juli 2005 am 1. August 2005;
+- 28. Juni 2006 am 1. Januar 2007.
 
-89
+91
