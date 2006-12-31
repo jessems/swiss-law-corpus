@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "219.200"
 title: "Verordnung über die Pflegekinderaufsicht"
 lang: "it"
-version: "1998-10-27"
-source: "https://www.lexfind.ch/tolv/48785/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48788/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9200"
 format: "pdf"
 ---
@@ -113,10 +113,12 @@ nome, cognome, data di nascita, comune d'origine e indirizzo dell'affiliando, de
 del caso, del rappresentante legale;
 
 b)
-Art.
 
 comprovazione che l'affiliando è convenientemente assicurato contro le malattie, gli infortuni e la responsabilità
 civile.
+
+Art.
+
 8
 
 Vigilanza
@@ -216,16 +218,16 @@ non hanno ancore adempiuto al loro obbligo scolastico e che non abitano con i pr
 famiglia affiliante, hanno l'obbligo di segnalarlo all'ente di vigilanza sull'affiliazione competente in quel luogo; questo vale
 per analogia anche quando una famiglia affiliante trasferisce il proprio domicilio altrove.
 Art.
+1
 
 15
 
 Tasse
 
-1 Per le autorizzazioni, le decisioni e gli atti d'ufficio nell'ambito del controllo di istituti che sottostanno a vigilanza
+4 Per le autorizzazioni, le decisioni e gli atti d'ufficio nell'ambito del controllo di istituti che sottostanno a vigilanza
 
-d'affiliazione viene prelevata una tassa di Stato ai sensi dell'articolo 40 della legge sulla procedura nelle pratiche
+d'affiliazione viene prelevata una tassa di Stato ai sensi dell'articolo 75 della legge sulla giustizia amministrativa 5 .
 
-amministrative e costituzionali. 4
 2 Nel caso di posti di accoglimento in famiglie e a giornata che, a causa di un insignificante superamento del numero di
 
 affiliati, soggiacciono al controllo da parte della vigilanza sugli istituti, la vigilanza avviene in casi motivati pure
@@ -238,7 +240,7 @@ Assicurazione di responsabilità civile
 
 Il Cantone stipula un'assicurazione di responsabilità civile per affiliati che sono collocati in posti d'accoglimento a
 giornata, a settimana o per un periodo duraturo e che sono inclusi nella vigilanza ai sensi della presente ordinanza.
-17 5
+17 6
 
 Art.
 
@@ -256,14 +258,10 @@ Mezzi legali
 all'autorità tutoria rispettivamente all'autorità tutoria di sorveglianza.
 2
 
-6 Le decisioni dell'Ufficio cantonale del servizio sociale sono impugnabili con ricorso amministrativo presso il
+7 Per il resto l'impugnazione si conforma alla legge sulla giustizia amministrativa 8 .
 
-Dipartimento.
-3
+3 … 9
 
-7 Le disposizioni e le decisioni su ricorso del Dipartimento possono essere impugnate con ricorso al Tribunale
-
-amministrativo.
 VI.
 
 Disposizioni finali
@@ -275,14 +273,14 @@ Art.
 Entrata in vigore
 
 L'ordinanza viene messa in vigore il 1o gennaio 1991. A tale data sono abrogate l'ordinanza sui fanciulli collocati del 29
-aprile 1955 8 e l'ordinanza sugli asili infantili del 29 novembre 1954 9 .
+aprile 1955 10 e l'ordinanza sugli asili infantili del 29 novembre 1954 11 .
 Art.
 
 20
 
 Disposizioni transitorie
 
-1 Le autorizzazioni per l'accoglimento in istituti rilasciate in base all'ordinanza sugli asili infantili finora vigente 10 , restano
+1 Le autorizzazioni per l'accoglimento in istituti rilasciate in base all'ordinanza sugli asili infantili finora vigente 12 , restano
 
 valide.
 2 Il titolare dell'autorizzazione deve adempiere, entro due anni, alle premesse necessarie per il rilascio di
@@ -306,11 +304,12 @@ Testo giusta DG del 27 ott. 1998
 
 4
 
-CSC 370.500
+Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge sulla giustizia amministrativa; AGS 2006,
+FUC 2006_5026; entrato in vigore il 1° gen. 2007
 
 5
 
-Testo giusta DG del 27 ott. 1998
+CSC 370.100
 
 6
 
@@ -318,16 +317,26 @@ Testo giusta DG del 27 ott. 1998
 
 7
 
-Aggiunta giusta OG del 13 feb. 1996; vedi nota al cpv. 2
+Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge sulla giustizia amministrativa; AGS 2006,
+FUC 2006_5026; entrato in vigore il 1° gen. 2007
 
 8
 
-PDG 395; RC 1972, 18
+CSC 370.100
 
 9
 
-PDG 896; RC 1970, 186 e RC 1982, 1032
+Abrogazione giusta ordinanza sull'adeguamento di ordinanze governative alla legge sulla giustizia amministrativa; AGS
+2006, FUC 2006_5026; entrata in vigore il 1° gen. 2007
 
 10
+
+PDG 395; RC 1972, 18
+
+11
+
+PDG 896; RC 1970, 186 e RC 1982, 1032
+
+12
 
 PDG 896; RC 1970, 186 e RC 1982, 1032
