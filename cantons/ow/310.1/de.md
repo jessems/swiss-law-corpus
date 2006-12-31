@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "310.1"
 title: "Gesetz über das kantonale Strafrecht"
 lang: "de"
-version: "1981-10-01"
-source: "https://www.lexfind.ch/tolv/67168/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/67169/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13081"
 format: "pdf"
 ---
@@ -21,52 +21,89 @@ gestützt auf Artikel 335 des Schweizerischen Strafgesetzbuches vom
 als Gesetz:
 
 A. Allgemeine Bestimmungen
-Art. 1
+Art. 13
 
 Geltungsbereich
 
 1
-
-Als Übertretung im Sinne dieses Gesetzes wird nur eine solche Handlung
-oder Unterlassung bestraft, die zur Zeit der Tat durch die kantonale
-Gesetzgebung mit Strafe bedroht ist.
-
+Strafbar im Sinne dieses Gesetzes ist nur eine solche Handlung oder
+Unterlassung, die zur Zeit der Tat durch die kantonale Gesetzgebung mit
+Strafe bedroht ist.
 2
 
 Diesem Gesetz ist unterworfen, wer im Gebiet des Kantons Obwalden eine
-Übertretung verübt.
-Art. 2
+strafbare Handlung verübt.
+Art. 24
 
-Verhältnis zum Schweizerischen Strafgesetzbuch3
+Strafbarkeit
 
 1
 
-Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches
-über die Übertretungen finden auf die nach kantonalem, Gemeinde- und
-Korporationsrecht strafbaren Tatbestände Anwendung.
-
+Dieses
+Gesetz
+unterscheidet
+zwischen
+Übertretungen
+und
+Widerhandlungen gegen das kantonale Verwaltungs- und Prozessrecht.
 2
 
-Vorbehalten bleiben die Bestimmungen des Steuerstrafrechts.
+Übertretungen sind Handlungen, die gegen die in Abschnitt B dieses
+Gesetzes statuierten Tatbestände verstossen.
+3
 
-Art. 3
+Widerhandlungen gegen das kantonale Verwaltungs- und Prozessrecht
+sind Handlungen, die gegen strafbare Tatbestände ausserhalb dieses
+Gesetzes verstossen. Darunter fallen auch die von öffentlich-rechtlichen
+Körperschaften wie Gemeinden, Korporationen und Genossenschaften
+aufgestellten Strafbestimmungen zum Schutze ihres Verwaltungsrechts; die
+Strafe kann nur Busse sein.
+Art. 35
 
-Schuld
+Übertretungen
+
+Die Übertretungen dieses Gesetzes werden nach den allgemeinen
+Bestimmungen des Schweizerischen Strafgesetzbuches bestraft (Art. 103 ff.
+StGB)6.
+Art. 47
+
+Widerhandlungen gegen das kantonale
+Verwaltungs- und Prozessrecht
+
+1
+
+Die Widerhandlungen gegen das kantonale Verwaltungs- und Prozessrecht
+werden bestraft mit:
+a. Busse;
+b. gemeinnütziger Arbeit;
+c. Freiheitsstrafe, soweit das kantonale Recht dies ausdrücklich vorsieht.
+2
+
+Busse und Freiheitsstrafe können miteinander verbunden werden. Anstelle
+einer Freiheitsstrafe von weniger als sechs Monaten oder einer Busse kann
+mit Zustimmung des Täters gemeinnützige Arbeit von höchstens 720
+Stunden angeordnet werden.
+
+Gesetz über das kantonale Strafrecht
+
+310.1
+
+3
 
 Es ist nur die vorsätzliche Tat strafbar, sofern nicht ausdrücklich etwas
 anderes bestimmt ist.
-Art. 4
+4
+Subsidiär finden die allgemeinen Bestimmungen des Schweizerischen
+Strafgesetzbuches8 Anwendung.
 
-Strafen
+Art. 4a9
 
-1
+Strafbefugnis
 
-Die Strafen sind Haft oder Busse. Sie können miteinander verbunden
-werden.
-
-2
-
-In leichten Fällen kann der Richter von einer Bestrafung Umgang nehmen.
+Die Befugnis zur Strafverfolgung und Aussprechung von Strafen bei
+Übertretungen wie auch bei Widerhandlungen gegen das kantonale
+Verwaltungs- und Prozessrecht steht ausschliesslich den Strafrechtspflegebehörden gemäss Art. 80 der Kantonsverfassung10 zu, soweit das kantonale
+Recht keine Ausnahme vorsieht.
 
 B. Besondere Bestimmungen
 Nach diesem Gesetz wird bestraft:
@@ -79,16 +116,11 @@ Unterlassen der Nothilfe
 
 Wer es unterlässt, einem Menschen in Lebensgefahr zu helfen, obwohl es
 ihm nach den Umständen zugemutet werden kann.
-
 2
 
 Wer einem anderen solche Hilfeleistungen erschwert oder verunmöglicht.
 
-Gesetz über das kantonale Strafrecht
-
 Art. 6
-
-310.1
 
 Vernachlässigung von Aufsicht und Pflege
 
@@ -96,7 +128,6 @@ Vernachlässigung von Aufsicht und Pflege
 
 Wer einem Menschen, der unter seiner Obhut steht, in pflichtwidriger
 Weise körperlichen oder seelischen Nachteil zufügt.
-
 2
 
 Auch die fahrlässige Begehung ist strafbar.
@@ -132,8 +163,12 @@ Wer jemanden in erhebliche Gefahr bringt.
 
 Eine Bestrafung erfolgt nur auf Antrag.
 
+Gesetz über das kantonale Strafrecht
+
 Art. 10
 1
+
+310.1
 
 Gefährdung durch Tiere
 
@@ -143,12 +178,10 @@ Wer im Umgang mit Tieren jemanden in erhebliche Gefahr bringt.
 
 Wer durch Reizen oder Scheumachen von Tieren jemanden in erhebliche
 Gefahr bringt.
-
 3
 
 Wer ein gefährliches Tier nicht oder nicht genügend verwahrt oder
 beaufsichtigt.
-
 4
 
 Auch die fahrlässige Begehung ist strafbar.
@@ -161,7 +194,6 @@ Gefährdung durch Waffen oder Munition
 
 Wer Waffen oder Munition einem Jugendlichen unter 18 Jahren verkauft
 oder ohne pflichtgemässe Beaufsichtigung überlässt.
-
 2
 
 Wer Waffen oder Munition nicht pflichtgemäss verwahrt.
@@ -171,25 +203,20 @@ Wer Waffen oder Munition nicht pflichtgemäss verwahrt.
 Wer Waffen oder Munition unvorsichtig oder mutwillig, insbesondere an
 allgemein zugänglichen Orten oder an Orten, wo Unbeteiligte oder fremdes
 Eigentum gefährdet werden können, gebraucht.
-
 4
 
 Auch die fahrlässige Begehung ist strafbar.
 
 IV. Übertretungen gegen die öffentliche Ordnung
 Art. 12
-1
 
 Lärm und Unfug
 
+1
+
 Wer durch übermässigen Lärm oder groben Unfug, insbesondere zur
 Nachtruhezeit, jemanden stört oder belästigt.
-
-Gesetz über das kantonale Strafrecht
-
 2
-
-310.1
 
 Die fahrlässige Begehung ist nur auf Antrag strafbar.
 
@@ -204,23 +231,19 @@ Art. 14
 Rauschzustand
 
 1
-
 Wer sich in angetrunkenem oder berauschtem Zustand öffentlich in einer
 Ruhe und Ordnung grob verletzenden Weise aufführt.
-
 2
 
-Erfolgt die Störung wiederholt infolge Trunkenheit, so kann die Strafe mit
-Wirthausverbot bis zu sechs Monaten verbunden werden.
+...11
 
 3
-
 Die Polizei kann einen Berauschten, wenn dieser in seinem Zustand nicht
 sich selbst überlassen werden kann, oder, um weitere Störungen zu
 vermeiden, nach Hause oder in Spitalpflege bringen oder bis zu 18 Stunden
 in Gewahrsam nehmen.
-Art. 15
 
+Art. 15
 1
 
 Bettel
@@ -237,7 +260,12 @@ Falscher Alarm
 
 Wer wider besseres Wissen Organe der öffentlichen oder gemeinnützigen
 Dienste oder Medizinalpersonen alarmiert.
+
+Gesetz über das kantonale Strafrecht
+
 Art. 17
+
+310.1
 
 Störung des Polizeidienstes
 
@@ -246,12 +274,11 @@ Störung des Polizeidienstes
 Wer einem Polizeibeamten oder einem anderen öffentlichen Angestellten
 mit polizeilicher Aufsichtspflicht, sofern er sich gehörig ausweist, die
 Ausübung seines Dienstes erschwert oder verunmöglicht.
-
 2
-
 Wer einer polizeilichen Anordnung nicht nachkommt, insbesondere die
 Nennung seiner Personalien und seiner Adresse verweigert oder hierüber
 falsche Angaben macht.
+
 Art. 18
 
 Verkehr mit Gefangenen
@@ -260,7 +287,6 @@ Verkehr mit Gefangenen
 
 Wer ohne behördliche Erlaubnis mit Gefangenen in Verkehr tritt oder
 solchen etwas zubringt.
-
 2
 
 Die Gehilfenschaft ist strafbar.
@@ -271,19 +297,13 @@ Art. 19
 Unerlaubte Selbsthilfe
 
 1
-
 Wer unter Umgehung des Rechtsweges eigenmächtig Handlungen
 vornimmt, um ein wirkliches oder vermeintliches Recht durchzusetzen.
-
 2
 
 Eine Bestrafung erfolgt nur auf Antrag.
 
-Gesetz über das kantonale Strafrecht
-
 Art. 20
-
-310.1
 
 Missachtung eines Verbots
 
@@ -320,6 +340,11 @@ Produktionen und die Spiele
 
 Die Verordnung betreffend Theater, Konzerte und andere Produktionen und
 die Spiele vom 22. Dezember 1924 (LB VI, 60) wird wie folgt ergänzt:
+
+Gesetz über das kantonale Strafrecht
+
+310.1
+
 «Art. 12
 Wer gegen diesen Erlass oder eine darauf gestützte Verfügung verstösst,
 wird nach den allgemeinen Bestimmungen des kantonalen Strafrecht
@@ -342,40 +367,70 @@ Hypnose, Magnetismus und Somnambulismus
 Die Verordnung betreffend öffentliche Vorführungen über Hypnose,
 Magnetismus und Somnambulismus vom 10. November 1944 (LB VIII, 65)
 wird wie folgt ergänzt:
-
-Gesetz über das kantonale Strafrecht
-
-310.1
-
 «Ziff. 4
 Wer gegen diesen Erlass oder eine darauf gestützte Verfügung verstösst,
 wird nach den allgemeinen Bestimmungen des kantonalen Strafrechts
 bestraft.»
+Art. 25a12
+
+Übergangsbestimmung
+
+Als Übergangsrecht für die durch das Gesetz über die Änderung des
+Strafgesetzbuches und des Jugendstrafrechts geänderten Bestimmungen
+sind die Übergangsbestimmungen des Schweizerischen Strafgesetzbuches13 als kantonales Recht anwendbar.
 Art. 26
 
 Aufhebung bisherigen Rechts
 
 Die diesem Gesetz widersprechenden Vorschriften werden aufgehoben,
 insbesondere:
-a. das Gesetz über das kantonale Strafrecht vom 11. Mai 19584;
+a. das Gesetz über das kantonale Strafrecht vom 11. Mai 195814;
 b. der Regierungsratsbeschluss betreffend den Schutz der öffentlichen
-Sittlichkeit vom 6. Juni 19525.
+Sittlichkeit vom 6. Juni 195215.
 Art. 27
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.6
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.16
 
 1
+
 2
 3
 4
 5
 6
+7
+8
+9
+10
+11
+12
 
-LB XVIII, 47
+LB XVIII, 47; geändert durch das Einführungsgesetz zur Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober
+2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896)
 SR 311.0
+Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 4. a.)
+Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 4. b.)
+Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 4. c.)
+SR 311.0
+Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 4. d.)
+SR 311.0
+Eingefügt durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 4. e.)
+GDB 101
+Aufgehoben durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 4. f.)
+Eingefügt durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 4. g.)
+
+Gesetz über das kantonale Strafrecht
+
+13
+14
+15
+16
+
 SR 311.0
 LB IX, 457
 LB IX, 156
 Vom Regierungsrat auf 1. Oktober 1981 in Kraft gesetzt
+
+310.1
