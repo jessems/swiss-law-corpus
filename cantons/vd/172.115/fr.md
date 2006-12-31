@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.115"
 title: "LOI sur l'organisation du Conseil d'Etat"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/116230/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/116236/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21232"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 LOI
 sur l'organisation du Conseil d'Etat
 (LOCE)
-du 11 février 1970 (état: 01.01.2005)
+du 11 février 1970 (état: 01.01.2007)
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
@@ -74,17 +74,40 @@ Art. 7 15
 
 Art. 8
 
-Incompatibilité de parenté
+Incompatibilité de parenté 16
 
 1
 
-Les époux, les conjoints de frères ou soeurs, les parents et les alliés en ligne directe et, dans la ligne collatérale, les parents et les alliés jusqu'au quatrième degré
-inclusivement, ne peuvent être en même temps membres du Conseil d'Etat.
-Art. 9
+Ne peuvent être en même temps membres du Conseil d'Etat :
+a.
+
+les époux, les partenaires enregistrés et les personnes menant de fait une
+vie de couple;
+
+b.
+
+une personne et le frère ou la soeur de son conjoint, de son partenaire enregistré ou de la personne menant de fait une vie de couple avec elle;
+
+c.
+
+les parents et les alliés en ligne directe et, dans la ligne collatérale, les parents et les alliés jusqu'au quatrième degré inclusivement.
+
+Art. 9 16
 1
-Les époux, les conjoints de frères ou soeurs, les parents et les alliés en ligne directe et, dans la ligne collatérale, les parents et les alliés jusqu'au troisième degré
-inclusivement, ne peuvent siéger en même temps, l'un au Conseil d'Etat, l'autre au
-Tribunal cantonal.
+
+Ne peuvent siéger en même temps, l'un au Conseil d'Etat, l'autre au Tribunal cantonal :
+a.
+
+les époux, les partenaires enregistrés, les personnes menant de fait une
+vie de couple;
+
+b.
+
+une personne et le frère ou la soeur de son conjoint, de son partenaire enregistré ou de la personne menant de fait une vie de couple avec elle;
+
+c.
+
+les parents et les alliés en ligne directe et, dans la ligne collatérale, les parents et les alliés jusqu'au troisième degré inclusivement.
 
 Art. 10
 1
@@ -96,7 +119,6 @@ Art. 11
 Activités accessoires 15
 
 1
-
 Les membres du Conseil d'Etat ne peuvent exercer aucune autre fonction officielle ou privée lucrative.
 2
 
@@ -113,6 +135,11 @@ Un membre du Conseil d'Etat peut être chargé par celui-ci d'une affaire étran
 2
 
 Il peut être autorisé par le Conseil d'Etat à accepter une mission particulière d'intérêt public ne relevant pas de sa charge.
+
+172.115
+
+Gouvernement
+
 Art. 13
 
 Entrée en fonctions du gouvernement
@@ -127,17 +154,12 @@ Le Conseil d'Etat nouvellement élu entre en fonctions dans les quarante-cinq
 jours après la proclamation du résultat de l'élection.
 Art. 14
 
-1
-
 Démission
+
+1
 
 Un membre du Conseil d'Etat peut en tout temps résigner son mandat. En règle
 générale, il reste en charge jusqu'à l'entrée en fonctions du nouveau conseiller
-
-172.115
-
-Gouvernement
-
 d'Etat. Il adresse sa démission au président du Grand Conseil par l'intermédiaire du
 Conseil d'Etat.
 Art. 15
@@ -158,9 +180,9 @@ Art. 16
 Promesse
 
 1
+
 Avant d'entrer en fonctions, les membres du Conseil d'Etat solennisent, devant le
 Grand Conseil ou devant une délégation de ce corps, la promesse suivante:
-
 «Vous promettez d'être fidèle à la Constitution fédérale et à la Constitution du canton de Vaud.
 »Vous promettez de maintenir et défendre, en toute occasion et de tout
 votre pouvoir, les droits, la liberté et l'indépendance de votre pays; de
@@ -179,7 +201,11 @@ sinon en temps et lieu convenables; enfin de n'excéder jamais les attributions 
 
 Les mots «aux principes de la religion et...» sont supprimés pour le membre du
 Conseil d'Etat qui en fait la demande.
+
+172.115
 Art. 17
+
+L. organisation du Conseil d'Etat
 
 Préséance
 
@@ -195,10 +221,6 @@ Art. 18
 Résidence
 
 Les membres du Conseil d'Etat doivent résider dans le canton.
-
-172.115
-
-L. organisation du Conseil d'Etat
 
 Chapitre II
 
@@ -254,13 +276,16 @@ Il dispose d'un compte courant à la BCV. Le montant maximum du découvert est
 arrêté dans le décret du Grand Conseil fixant le plafond des emprunts contractés
 par l'Etat de Vaud; il est compris dans les limites d'endettement global.
 Art. 23
+1
 
 Crédits supplémentaires 7
 
-1
-
 Les autres compétences financières du Conseil d'Etat sont fixées dans la loi sur
 les finances A.
+
+172.115
+
+Gouvernement
 
 Art. 24 7
 
@@ -273,12 +298,8 @@ Successions, legs et donations 11
 1
 
 Le Conseil d'Etat est compétent pour accepter et liquider au nom de l'Etat les successions, les legs et les donations.
-
-172.115
-
-Gouvernement
-
 Art. 26
+
 1
 
 Action en justice
@@ -334,31 +355,29 @@ Il le convoque en séance extraordinaire lorsqu'il le juge nécessaire ou qu'un 
 Art. 30
 1
 
-Direction des débats
-
 Le président dirige les débats du Conseil d'Etat.
 
 Art. 31
-
-Coordination et expédition des affaires
-
 1
+
+Direction des débats
+Coordination et expédition des affaires
 
 Le président veille à ce que le chancelier assure la coordination de l'activité de
 l'Administration et à ce qu'il contrôle la prompte expédition des affaires par les départements.
+
+172.115
 Art. 32
 
-1
+L. organisation du Conseil d'Etat
 
 Signatures
 
+1
+
 Le président signe avec le chancelier les expéditions faites au nom du Conseil
 d'Etat.
-
-172.115
 Art. 33
-
-L. organisation du Conseil d'Etat
 
 Remplacement du président
 
@@ -418,30 +437,30 @@ du Conseil d'Etat.
 
 Il dirige la chancellerie d'Etat, laquelle est rattachée au Département de l'intérieur
 et de la santé publique A.
-Art. 38
-
-1
-2
-
-Secrétariats du Conseil d'Etat et du Grand Conseil 14
-
-Le chancelier assiste aux séances du Conseil d'Etat et tient le procès-verbal.
-
-Le chancelier d'Etat assiste la présidence du Grand Conseil et celle du Conseil
-d'Etat dans la coordination des activités et la transmission des informations.
 
 172.115
 
 Gouvernement
 
+Art. 38
+1
+
+Secrétariats du Conseil d'Etat et du Grand Conseil 14
+
+Le chancelier assiste aux séances du Conseil d'Etat et tient le procès-verbal.
+
+2
+
+Le chancelier d'Etat assiste la présidence du Grand Conseil et celle du Conseil
+d'Etat dans la coordination des activités et la transmission des informations.
 Art. 39
 
 Sceaux
 
 1
+
 Les sceaux et les archives du Conseil d'Etat et du Grand Conseil sont sous la garde
 du chancelier.
-
 Art. 40
 
 Extraits des procès-verbaux
@@ -467,6 +486,7 @@ Quorum
 Le Conseil d'Etat ne peut délibérer s'il ne compte au moins quatre membres présents.
 
 2
+
 Même si le quorum n'est pas réuni, le Conseil d'Etat peut liquider les affaires que
 les membres présents considèrent comme courantes ou urgentes.
 3
@@ -496,22 +516,24 @@ Elles sont prises à la majorité des membres présents. La voix du président e
 Une décision ne peut être rapportée qu'à la majorité de quatre voix au moins.
 
 Art. 45
-
-Récusation
-
 1
 
+Récusation 16
+
 Un membre du Conseil d'Etat ne peut prendre part à une décision qui l'intéresse
-à titre privé ou qui concerne son conjoint, l'un de ses parents ou alliés jusqu'au quatrième degré inclusivement. Le Conseil d'Etat décide de la récusation; si celle-ci
-est admise, le magistrat en cause se retire.
+à titre privé ou qui concerne son conjoint, son partenaire enregistré, la personne
+avec laquelle il mène de fait une vie de couple, l'un de ses parents ou alliés jusqu'au
+
+172.115
+
+L. organisation du Conseil d'Etat
+
+quatrième degré inclusivement. Le Conseil d'Etat décide de la récusation; si celleci est admise, le magistrat en cause se retire.
 2
 
 Il est fait mention de ces circonstances au procès-verbal.
 
-172.115
 Art. 46
-
-L. organisation du Conseil d'Etat
 
 Objets des séances
 
