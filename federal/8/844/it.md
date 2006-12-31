@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176"
 title: "Legge federale del 20 marzo 1970 per il miglioramento delle condizioni d'abitazione nelle regioni di montagna"
 short: "LMAM"
 lang: "it"
-version: "2006-04-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/172_176_176/20060418/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-172_176_176-20060418-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/172_176_176/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-172_176_176-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ nelle regioni di montagna
 
 844
 
-del 20 marzo 1970 (Stato 18 aprile 2006)
+del 20 marzo 1970 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 34sexies capoverso 2 lettera b della Costituzione federale1,2
@@ -140,7 +140,7 @@ Introdotta dal n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991 (RU 19
 FF 1989 III 362).
 [RU 1962 1323, 1966 1334, 1967 806, 1972 2532, 1977 2249, 1987 1069, 1991 362, 1991
 362 857, 1992 288. RU 1998 3033 all. lett. f]. Vedi ora la L del 29 apr. 1998
-sull'agricoltura (RS 910.1).
+sull’agricoltura (RS 910.1).
 
 Miglioramento nelle regioni di montagna – LF
 
@@ -160,8 +160,8 @@ progetti il cui finanziamento è previsto a saggi d’interesse
 superiori a quelli usuali;
 
 f.10 progetti di risanamento di abitazioni per le quali sono stati
-concessi sussidi a favore di nuove costruzioni sostitutive (cpv.
-1 lett. d).
+concessi sussidi a favore di nuove costruzioni sostitutive
+(cpv. 1 lett. d).
 Art. 3a11
 Assegnazione
 di sussidi
@@ -355,7 +355,8 @@ parzialmente o completamente.
 
 di acconti, dopo il pagamento finale), l’oggetto per il quale è stato
 accordato l’aiuto federale è sviato dallo scopo primitivo oppure la proprietà fondiaria è alienata, entro lo stesso termine, con lucro, le prestazioni della Confederazione dovranno essere rimborsate completamente o parzialmente. Il rimborso totale o parziale delle prestazioni
-può parimente essere chiesto se la situazione finanziaria dell’assegnatario si è assestata in modo assai considerevole e presumibilmente duraturo. Non è considerato sviamento dallo scopo il fatto che vani
+può parimente essere chiesto se la situazione finanziaria dell’assegnatario si è assestata in modo assai considerevole e presumibilmente
+duraturo. Non è considerato sviamento dallo scopo il fatto che vani
 inoccupati siano transitoriamente dati in affitto, purché il Cantone
 consenta.18
 3 A domanda dell’autorità cantonale competente, l’obbligo del rim-
@@ -432,26 +433,27 @@ suo rappresentante o al cessionario.
 
 per garantire delle anticipazioni, il committente ha ceduto il
 credito derivante dalla promessa di sussidio pagabile in contanti, il
-cessionario può pure prevalersi del diritto di pegno, semprechè le
-anticipazioni abbiano servito al pagamento di crediti relativi a lavori o
-a forniture sussidiabili per risanamenti o nuove costruzioni.
-
-5 Il diritto di domandare la costituzione d’un’ipoteca legale nel senso
-
-dell’articolo 837 numero 3 del Codice civile svizzero23, non è leso in
-alcun modo dal diritto di pegno previsto nei capoversi 1 a 4 del presente articolo.
 
 21
+
 22
 
-23
-
-RS 173.110
+[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
+1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31
+n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1,
+1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33 let.
+a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3
+4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6
+2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273
+all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029
+art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133
+all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1,
+2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul
+Tribunale federale (RS 173.110).
 Introdotto dal n. I della LF del 9 mar. 1978 (RU 1979 149; FF 1977 III 73). Nuovo testo
 giusta il. n. 23 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni possono essere
 deferite al Tribunale federale e al Tribunale federale delle assicurazioni, in vigore dal
 1° gen. 1994 (RS 173.51).
-RS 210
 
 7
 
@@ -459,6 +461,13 @@ RS 210
 
 Condizioni d'abitazione
 
+cessionario può pure prevalersi del diritto di pegno, semprechè le
+anticipazioni abbiano servito al pagamento di crediti relativi a lavori o
+a forniture sussidiabili per risanamenti o nuove costruzioni.
+5 Il diritto di domandare la costituzione d’un’ipoteca legale nel senso
+
+dell’articolo 837 numero 3 del Codice civile svizzero23, non è leso in
+alcun modo dal diritto di pegno previsto nei capoversi 1 a 4 del presente articolo.
 Art. 16
 b. Graduatoria
 
@@ -490,6 +499,21 @@ commessi dalla Confederazione.
 
 3 L’articolo 292 del Codice penale svizzero25 rimane riservato.
 
+23
+24
+25
+
+8
+
+RS 210
+Nuovo testo giusta il n. 42 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
+(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
+RS 311.0
+
+Miglioramento nelle regioni di montagna – LF
+
+844
+
 Art. 1826
 Sviamento
 
@@ -501,29 +525,7 @@ disposizioni federali concernenti la costruzione di abitazioni sussidiate; gli a
 colpevoli sono esclusi da qualsiasi partecipazione ad altri lavori inerenti a provvedimenti di risanamento o costruzione d’abitazioni.
 2 È fatto salvo il procedimento penale.
 
-24
-25
-26
-
-8
-
-Nuovo testo giusta il n. 42 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
-RS 311.0
-Nuovo testo giusta il n. 23 dell’all. della L del 5 ott. 1990, in vigore dal 1° apr. 1991
-(RS 616.1).
-
-Miglioramento nelle regioni di montagna – LF
-
-844
-
 Art. 18a27
-Protezione
-giuridica
-
-Le decisioni dell’Ufficio federale delle abitazioni sono impugnabili
-dinanzi alla commissione di ricorso DFEP; le decisioni di questa sono
-definitive, in quanto non sia ammissibile il ricorso di diritto amministrativo al Tribunale federale.
 
 V. Finanziamento
 Art. 1928
@@ -542,10 +544,33 @@ Art. 2129
 Termine
 d’assegnazione
 
+26
+27
+
+28
+29
+30
+
 Gli aiuti finanziari previsti dalla presente legge possono essere assegnati fino all’entrata in vigore del decreto federale del 3 ottobre
 200330 concernente la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni.
-Art. 22
 
+Nuovo testo giusta il n. 23 dell’all. della L del 5 ott. 1990, in vigore dal 1° apr. 1991
+(RS 616.1).
+Introdotto dal n. 42 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
+Abrogato dal n. 118 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
+Abrogato dal n. I della LF del 10 ott. 1980 (RU 1981 96; FF 1980 II 221).
+Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 18 apr. 2006
+(RU 2006 1259 1260; FF 2005 4715).
+FF 2003 5745
+
+9
+
+844
+
+Condizioni d'abitazione
+
+Art. 22
 Esecuzione
 
 1 Il Consiglio federale è incaricato dell’esecuzione ed emana le neces-
@@ -555,28 +580,6 @@ sarie disposizioni. Esso può delegare le sue competenze al Dipartimento federal
 
 esecutive. Essi le comunicano al Dipartimento federale dell’economia
 pubblica.31
-27
-28
-29
-30
-31
-
-Introdotto dal n. 42 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
-Abrogato dal n. I della LF del 10 ott. 1980 (RU 1981 96; FF 1980 II 221).
-Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 18 apr. 2006
-(RU 2006 1259 1260; FF 2005 4715).
-FF 2003 5745
-Nuovo testo del per. 2 giusta il n. II 417 della LF del 15 dic. 1989 concernente
-l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal
-1° feb. 1991 (RU 1991 362 369, FF 1988 II 1149).
-
-9
-
-844
-
-Condizioni d'abitazione
-
 3 a 5 ...32
 
 Art. 23
@@ -585,10 +588,15 @@ Entrata in vigore
 Il Consiglio federale stabilisce la data dell’entrata in vigore della presente legge.
 Data dell’entrata in vigore: 1° gennaio 197133
 
+31
+
 32
 33
 
 10
 
+Nuovo testo del per. 2 giusta il n. II 417 della LF del 15 dic. 1989 concernente
+l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal
+1° feb. 1991 (RU 1991 362 369, FF 1988 II 1149).
 Abrogati dal n. I della LF del 9 mar. 1978 (RU 1979 149; FF 1977 III 73).
 DCF del 13 gen. 1971 (RU 1971 185).

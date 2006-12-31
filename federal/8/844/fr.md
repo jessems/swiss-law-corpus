@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176"
 title: "Loi fédérale du 20 mars 1970 concernant l'amélioration du logement dans les régions de montagne"
 short: "LALM"
 lang: "fr"
-version: "2006-04-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/172_176_176/20060418/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-172_176_176-20060418-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/172_176_176/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-172_176_176-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dans les régions de montagne
 
 844
 
-du 20 mars 1970 (Etat le 18 avril 2006)
+du 20 mars 1970 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 34sexies, al. 2, let. b, de la constitution1,2
@@ -129,7 +129,7 @@ b.
 l’amélioration de logements bénéficiant déjà d’une aide financière selon les prescriptions concernant l’octroi de subsides en
 faveur des améliorations foncières et des bâtiments ruraux,
 dans la mesure où cette aide est accordée; sont exceptés les
-crédits d’investissements accordés selon la loi fédérale du 23
+crédits d’investissements accordés selon la loi fédérale du
 
 Nouveaux termes selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er fév. 1991
 (RO 1991 202 204; FF 1989 III 405). Il a été tenu compte de cette modification dans tout
@@ -143,8 +143,7 @@ Amélioration du logement dans les régions de montagne – LF
 
 844
 
-mars 1962 sur les crédits d’investissements dans l’agriculture
-et l’aide aux exploitations paysannes9;
+23 mars 1962 sur les crédits d’investissements dans l’agriculture et l’aide aux exploitations paysannes9;
 c.
 
 les nouvelles constructions où la surface habitable par logement n’est pas suffisante ou dans lesquelles l’aménagement
@@ -158,8 +157,7 @@ e.
 les projets dont le financement est prévu à des taux d’intérêt
 dépassant les taux usuels;
 
-f.11 les projets d’assainissement touchant une habitation qui a
-donné droit à une subvention lors d’une nouvelle construction
+f.11 les projets d’assainissement touchant une habitation qui a donné droit à une subvention lors d’une nouvelle construction
 (al. 1, let. d).
 Art. 3a12
 Octroi de
@@ -172,11 +170,13 @@ Exigences en
 matière de
 construction
 
-La Confédération n’accorde d’aide financière que si les travaux répondent aux exigences de l’aménagement du territoire, de la protection de la nature et du paysage et de la protection de l’environnement.
+La Confédération n’accorde d’aide financière que si les travaux
+répondent aux exigences de l’aménagement du territoire, de la protection de la nature et du paysage et de la protection de l’environnement.
 Art. 5
 
 Montant de la
-subvention fédérale
+subvention
+fédérale
 
 1 L’aide financière est, selon la capacité financière du canton, de 10 à
 
@@ -214,8 +214,7 @@ Nouvelle teneur selon le ch. I de la LF du 10 oct. 1980, en vigueur depuis le 15
 
 Habitat
 
-vaux exécutés par le maître de l’ouvrage et ses fournitures sont
-comptés d’après les tarifs locaux.
+vaux exécutés par le maître de l’ouvrage et ses fournitures sont comptés d’après les tarifs locaux.
 3 L’octroi de l’aide financière peut être subordonné à la preuve que le
 
 financement des frais non couverts par cette aide est assuré, compte
@@ -224,9 +223,11 @@ Art. 615
 Aide financière
 majorée
 
-Selon la capacité financière du canton, l’aide financière peut être majorée de 5 à 15 % des frais pouvant être pris en considération si, malgré les aides financières ordinaires de la Confédération et du canton,
-les travaux d’amélioration du logement imposent au requérant une
-charge excessive.
+Selon la capacité financière du canton, l’aide financière peut être
+majorée de 5 à 15 % des frais pouvant être pris en considération si,
+malgré les aides financières ordinaires de la Confédération et du
+canton, les travaux d’amélioration du logement imposent au requérant
+une charge excessive.
 Art. 716
 
 Prestation
@@ -240,7 +241,8 @@ trouve le logement à améliorer.
 limites de la présente loi.
 Art. 817
 Montant des
-prestations cantonales
+prestations
+cantonales
 
 1 La prestation du canton doit être telle que, ajoutée à l’aide financière,
 
@@ -301,7 +303,8 @@ faites sous forme de prêts à intérêts réduits ou en nature, à la condition
 qu’elles soient équivalentes à une contribution en espèces.
 2 Tous les tiers mentionnés à l’art. 9 peuvent fournir des prestations en
 
-nature au lieu de prestations en espèces; elles doivent être indépendantes de celles auxquelles le maître de l’ouvrage a droit de toute manière.
+nature au lieu de prestations en espèces; elles doivent être indépendantes de celles auxquelles le maître de l’ouvrage a droit de toute
+manière.
 Art. 11
 Compensation et
 cession des
@@ -354,13 +357,15 @@ réduit ou la promesse retirée. Les prestations déjà fournies devront
 être remboursées en tout ou en partie.
 2 Lorsque, dans les vingt ans à compter du versement des subventions
 
-(en cas de paiement par acomptes, à partir du versement final), un objet en faveur duquel une aide financière a été versée est détourné de sa
-destination première ou que l’immeuble est aliéné avec bénéfice, les
-prestations de la Confédération devront être remboursées en tout ou
-partie. Le remboursement total ou partiel des prestations peut également être exigé lorsque la situation financière du bénéficiaire de l’aide
-financière s’est améliorée dans une très forte mesure et à titre probablement durable. Il n’y a pas détournement de la destination première
-lorsque des pièces inoccupées sont temporairement louées avec le
-consentement du canton.19
+(en cas de paiement par acomptes, à partir du versement final), un
+objet en faveur duquel une aide financière a été versée est détourné de
+sa destination première ou que l’immeuble est aliéné avec bénéfice,
+les prestations de la Confédération devront être remboursées en tout
+ou partie. Le remboursement total ou partiel des prestations peut également être exigé lorsque la situation financière du bénéficiaire de
+l’aide financière s’est améliorée dans une très forte mesure et à titre
+probablement durable. Il n’y a pas détournement de la destination
+première lorsque des pièces inoccupées sont temporairement louées
+avec le consentement du canton.19
 3 A la requête de l’autorité cantonale compétente, l’obligation de rem-
 
 bourser sera mentionnée au registre foncier en tant que restriction de
@@ -374,6 +379,10 @@ produit une déclaration écrite de l’autorité cantonale et fédérale compé
 par une hypothèque ou s’il crée à cet effet une hypothèque légale au
 sens de l’art. 836 du code civil suisse21, cette garantie doit s’étendre au
 remboursement auquel la Confédération a droit.
+6 L’autorité fédérale compétente statue sur les contestations relatives à
+
+la restitution de subventions fédérales. Est réservée l’action de droit
+administratif prévue à l’art. 116, let. a, de la loi fédérale d’organisation
 
 19
 20
@@ -391,10 +400,6 @@ Amélioration du logement dans les régions de montagne – LF
 
 844
 
-6 L’autorité fédérale compétente statue sur les contestations relatives à
-
-la restitution de subventions fédérales. Est réservée l’action de droit
-administratif prévue à l’art. 116, let. a, de la loi fédérale d’organisation
 judiciaire, du 16 décembre 194322 pour les contestations opposant la
 Confédération et des cantons.23
 Art. 14
@@ -430,18 +435,24 @@ définitivement par l’autorité cantonale.
 
 promise; il s’éteint lorsqu’elle est payée au maître de l’ouvrage, à son
 représentant ou à un cessionnaire.
-4 Lorsque le maître de l’ouvrage a cédé à titre de garantie sur des
-
-avances de droit à des subventions en espèces né de la promesse d’une
-aide financière, le cessionnaire peut aussi invoquer un droit de gage à
-condition que les avances aient servi à payer des créances nées de
-l’exécution de travaux donnant droit à subvention, ou de la livraison
-de matériaux nécessaires à ces travaux de même qu’à une nouvelle
-construction.
 22
+
 23
 
-RS 173.110
+[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
+1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
+1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
+art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
+ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
+1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
+art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice
+ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2,
+2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4
+894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988
+annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
+2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003
+ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la loi du 17 juin 2005 sur le
+Tribunal fédéral (RS 173.110).
 Introduit par le ch. I de la LF du 9 mars 1978 (RO 1979 149; FF 1977 III 73). Nouvelle
 teneur selon le ch. 23 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les décisions
 peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
@@ -453,6 +464,14 @@ en vigueur depuis le 1er janv. 1994 (RS 173.51).
 
 Habitat
 
+4 Lorsque le maître de l’ouvrage a cédé à titre de garantie sur des
+
+avances de droit à des subventions en espèces né de la promesse d’une
+aide financière, le cessionnaire peut aussi invoquer un droit de gage à
+condition que les avances aient servi à payer des créances nées de
+l’exécution de travaux donnant droit à subvention, ou de la livraison
+de matériaux nécessaires à ces travaux de même qu’à une nouvelle
+construction.
 5 Le droit de requérir l’inscription d’une hypothèque légale au sens de
 
 l’art. 837, ch. 3, du code civil suisse24, n’est affecté en rien par le droit
@@ -485,52 +504,41 @@ ayant participé aux travaux ou à des livraisons de matériaux pourront
 être exclus de toute participation à d’autres travaux ou livraisons bénéficiant de l’aide de la Confédération ou de l’adjudication de commandes.
 3 L’art. 292 du code pénal suisse26 est réservé.
 
+24
+25
+26
+
+8
+
+RS 210
+Nouvelle teneur selon le ch. 42 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
+1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
+RS 311.0
+
+Amélioration du logement dans les régions de montagne – LF
+
+844
+
 Art. 1827
 Faux
 renseignements,
 dissimulation de
 faits
 
-24
-25
-26
-27
-
-8
-
 1 Celui qui aura induit ou tenté d’induire les autorités en erreur par de
 
 faux renseignements ou par la dissimulation de faits sera privé de
 l’aide fédérale prévue par la présente loi ou par d’autres dispositions
 fédérales concernant la construction de logements subventionnés. Les
-
-RS 210
-Nouvelle teneur selon le ch. 42 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
-1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-RS 311.0
-Nouvelle teneur selon le ch. 23 de l’annexe à la loi du 5 oct. 1990 sur les subventions,
-en vigueur depuis le 1er avril 1991 (RS 616.1).
-
-Amélioration du logement dans les régions de montagne – LF
-
-844
-
 artisans, les entrepreneurs, les architectes et les autres personnes qui
 auront induit ou tenté d’induire les autorités en erreur seront exclus de
 toute participation à d’autres travaux exécutés dans le cadre des mesures d’amélioration du logement et de l’encouragement à la construction de logements.
 2 La poursuite pénale est réservée.
 
 Art. 18a28
-Voies de
-recours
-
-Les décisions de l’Office fédéral du logement peuvent être déférées à
-la commission de recours DFE29; les décisions de cette dernière sont
-définitives, dans la mesure où le recours de droit administratif devant
-le Tribunal fédéral n’est pas ouvert.
 
 V. Financement
-Art. 1930
+Art. 1929
 
 VI. Dispositions transitoires et finales
 Art. 20
@@ -539,32 +547,21 @@ Contrôle
 1 Les cantons contrôleront l’exécution des prescriptions fédérales et
 veilleront à ce que les conditions auxquelles est lié l’octroi de l’aide
 financière soient observées.
-2 Le droit de surveillance et de contrôle de la Confédération est ré-
+2 Le droit de surveillance et de contrôle de la Confédération est réser-
 
-servé.
-Art. 2131
-Délai
-d’allocation des
-aides financières
+vé.
 
+27
 28
+
 29
-30
-31
-32
 
-Les aides financières accordées en vertu de la présente loi peuvent être
-allouées jusqu’à l’entrée en vigueur de l’arrêté fédéral du 3 octobre
-2003 concernant la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons32.
-
-Introduit par le ch. 42 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le 1er janv.
-1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
-cette modification dans tout le présent texte.
+Nouvelle teneur selon le ch. 23 de l’annexe à la loi du 5 oct. 1990 sur les subventions,
+en vigueur depuis le 1er avril 1991 (RS 616.1).
+Introduit par le ch. 42 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
+Abrogé par le ch. 118 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 Abrogé par le ch. I de la LF du 10 oct. 1980 (RO 1981 96; FF 1980 II 225).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 18 avril 2006
-(RO 2006 1259 1260; FF 2005 4973).
-FF 2003 6035
 
 9
 
@@ -572,7 +569,16 @@ FF 2003 6035
 
 Habitat
 
+Art. 2130
+Délai
+d’allocation des
+aides financières
+
+Les aides financières accordées en vertu de la présente loi peuvent être
+allouées jusqu’à l’entrée en vigueur de l’arrêté fédéral du 3 octobre
+2003 concernant la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons31.
 Art. 22
+
 Exécution
 
 1 Le Conseil fédéral est chargé de l’exécution et édicte les dispositions
@@ -582,23 +588,28 @@ fédéral de l’économie et aux services subordonnés à ce département.
 2 Les cantons édictent les prescriptions d’application dans les limites
 
 du droit fédéral. Ils les communiquent au Département fédéral de
-l’économie.33
-3 à 5 34
+l’économie.32
+3 à 5 33
 
 Art. 23
 Entrée
 en vigueur
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
-Date de l’entrée en vigueur, 1er janvier 1971.35
+Date de l’entrée en vigueur, 1er janvier 1971.34
+
+30
+31
+32
 
 33
-
 34
-35
 
 10
 
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 18 avril 2006
+(RO 2006 1259 1260; FF 2005 4973).
+FF 2003 6035
 Nouvelle teneur de la 2e phrase selon le ch. II 417 de la LF du 15 déc. 1989 relative à
 l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le
 1er fév. 1991 (RO 1991 362 369; FF 1988 II 1293).
