@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "810.420"
 title: "Ordonnance concernant le statut du personnel de la Résidence les Cerisiers à Miserez-Charmoille"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/50595/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50596/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9563"
 format: "pdf"
 ---
@@ -25,7 +25,9 @@ Article premier 1 Le personnel de la Résidence Les Cerisiers à MiserezCharmoil
 collective de travail des institutions jurassiennes de soins du 7 décembre
 2005, signée entre les institutions de l'AJIPA et la FAS et les syndicats et
 association professionnelle SSP, SYNA et ASI, dans sa teneur au 1er janvier
-2006.
+2006. Le système de rémunération signé entre les partenaires sociaux le 22
+novembre 2006 s'applique également au personnel de la Résidence Les
+Cerisiers.2)
 2
 
 Les litiges opposant le personnel à l'employeur sont soumis au droit public.
@@ -47,8 +49,15 @@ REPUBLIQUE ET CANTON DU JURA
 La présidente : Elisabeth Baume-Schneider
 Le chancelier : Sigismond Jacquod
 
+1
+
+810.420
+
 1)
+2)
 
 JO 1994 346
+Nouvelle teneur selon le ch. l de l'ordonnace du 5 décembre 2006, en vigueur depuis le
+1er janvier 2007
 
-1
+2
