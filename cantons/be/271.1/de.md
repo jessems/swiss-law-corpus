@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "271.1"
 title: "Gesetz über die Zivilprozessordnung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/120208/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/120248/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21761"
 format: "pdf"
 ---
@@ -147,7 +147,10 @@ Ausserdem kann eine Gerichtsperson abgelehnt werden:
 1. wenn sie zu einem der streitenden Teile im Verhältnis eines Ehegatten, eines Verlobten, eines
 Verwandten in der geraden Linie oder bis und mit dem vierten Grade der Seitenlinie oder eines
 Verschwägerten in der geraden Linie oder bis und mit dem dritten Grade der Seitenlinie oder in
-einem altrechtlichen Adoptivverhältnis steht; [Fassung vom 22. 11. 1989]
+einem altrechtlichen Adoptivverhältnis steht oder mit einem der streitenden Teile durch
+eingetragene Partnerschaft oder faktische Lebensgemeinschaft verbunden ist; [Fassung vom 8. 9.
+2005]
+
 2. wenn sie für eine Partei in dem obschwebenden Rechtsstreite als Vormund, Beistand, Anwalt
 oder Bevollmächtigter verhandelt oder in anderer Instanz als Richter geurteilt hat oder als Zeuge
 oder Sachverständiger aufgetreten ist sowie wenn sie in der Streitsache Rat erteilt hat;
@@ -188,10 +191,10 @@ hat.
 
 entscheidet, unter Vorbehalt von Absatz 1, das Gericht selbst unter Austritt der Beteiligten und Zuziehung
 von Ersatzmitgliedern.
+
 3 Über die Ablehnung einer Kammer des Appellationshofes in der Mehrheit oder Gesamtheit ihrer
 
 Mitglieder entscheidet das Plenum des Appellationshofes unter Austritt der Beteiligten und Zuziehung von
-
 Ersatzmitgliedern. Bei Begründetheit der Ablehnung überweist es den Fall einer andern Kammer des
 Appellationshofes.
 4 Über die Ablehnung des Appellationshofes in der Mehrheit oder der Gesamtheit seiner Mitglieder
@@ -244,12 +247,12 @@ Entschuldigungsgründe glaubhaft gemacht werden.
 Titel II: Gerichtsstände
 Art. 20 [Fassung vom 18. 3. 2002]
 Grundsatz
-Der Gerichtsstand in Zivilsachen einschliesslich solchen des kantonalen Privatrechts richtet sich nach dem
-Bundesgesetz vom 24. März 2000 über den Gerichtsstand in Zivilsachen (Gerichtsstandsgesetz; GestG
-[SR 272]). Vorbehalten bleiben Artikel 32 sowie die für internationale Verhältnisse geltenden gesetzlichen
-und staatsvertraglichen Bestimmungen.
-Art. 21
+Der Gerichtsstand in Zivilsachen einschliesslich solchen des kantonalen Privatrechts richtet sich nach
+dem Bundesgesetz vom 24. März 2000 über den Gerichtsstand in Zivilsachen (Gerichtsstandsgesetz;
+GestG [SR 272]). Vorbehalten bleiben Artikel 32 sowie die für internationale Verhältnisse geltenden
+gesetzlichen und staatsvertraglichen Bestimmungen.
 
+Art. 21
 ... [Aufgehoben am 18. 3. 2002]
 Art. 22
 ... [Aufgehoben am 18. 3. 2002]
@@ -300,7 +303,6 @@ Trennung und Verbindung einzelner Klagen [Fassung vom 14. 3. 1995]
 
 Trennung der einzelnen Klagen eintreten zu lassen, wenn sich aus der gemeinschaftlichen Durchführung
 des Prozesses Schwierigkeiten ergeben.
-
 2 Ebenso kann die Verbindung mehrerer beim Gericht anhängiger Klagen derselben oder verschiedener
 
 Parteien zum Zweck der gleichzeitigen Verhandlung und Entscheidung angeordnet werden, wenn die
@@ -355,9 +357,9 @@ Wer ein rechtliches Interesse daran hat, dass ein zwischen zwei Parteien hängig
 der einen Partei entschieden wird, kann dieser Partei als Gehilfe (Intervenient) beitreten.
 Art. 45
 Erklärung
+
 Der Intervenient kann dem Streite in jeder Lage des Verfahrens durch eine dem Richter und den Parteien
 zuzustellende Erklärung beitreten. Diese hat zu enthalten:
-
 1. den Grund der Intervention;
 2. die Bezeichnung der Partei, neben welcher interveniert wird.
 Art. 46
@@ -408,8 +410,8 @@ Angriffs- oder Verteidigungsmittel, welche ihm unbekannt waren, von der Hauptpar
 durch grobes Verschulden nicht geltend gemacht worden sind.
 Titel V: Vertretung des öffentlichen Interesses
 Art. 52
-Klageerhebung von Amtes wegen
 
+Klageerhebung von Amtes wegen
 1 Wo das Gesetz auf Grund des öffentlichen Interesses die Klageerhebung von Amtes wegen vorsieht,
 
 kann sich die zur Klage legitimierte Behörde mit Einwilligung des Regierungsrates durch den Staatsanwalt
@@ -465,15 +467,16 @@ zu verurteilen.
 vermehrt, oder ist in der Hauptsache teilweise auch zugunsten der andern Partei entschieden worden, so
 kann der Richter je nach Umständen eine verhältnismässige Teilung oder Wettschlagung der Kosten
 verfügen.
-3 Diese Befugnis besteht auch bei Streitigkeiten zwischen Ehegatten, Verwandten und Verschwägerten in
+3 Diese Befugnis besteht auch bei Streitigkeiten zwischen Ehegatten, eingetragenen Partnerinnen oder
 
-auf- und absteigender Linie, voll- und halbbürtigen Geschwistern und ihren Ehegatten sowie bei
-Streitigkeiten erbrechtlicher oder familienrechtlicher Natur.
+Partnern, Verwandten und Verschwägerten in auf- und absteigender Linie, voll- und halbbürtigen
+Geschwistern und ihren Ehegatten beziehungsweise eingetragenen Partnerinnen und eingetragenen
+
+Partnern sowie bei Streitigkeiten erbrechtlicher oder familienrechtlicher Natur. [Fassung vom 8. 9. 2005]
 Art. 59
-
 b Bei abgelehntem Vergleichsvorschlag
-Wenn eine Partei durch das Urteil nicht wesentlich mehr erhält, als ihr von der Gegenpartei für den Fall der
-gütlichen Beilegung des Streites angeboten wurde, so kann sie zu allen Kosten verurteilt werden.
+Wenn eine Partei durch das Urteil nicht wesentlich mehr erhält, als ihr von der Gegenpartei für den Fall
+der gütlichen Beilegung des Streites angeboten wurde, so kann sie zu allen Kosten verurteilt werden.
 Art. 60
 c Bei nicht bestrittenem Anspruch
 Hat der Beklagte nicht durch sein Verhalten zur Erhebung der Klage Veranlassung gegeben und
@@ -485,8 +488,8 @@ richterlichen Ermessen vorbehalten, den in der Hauptsache nicht solidarisch haft
 Kosten nach Kopfteilen gleichmässig oder im Verhältnis ihrer Beteiligung am Rechtsstreite aufzuerlegen.
 Art. 62
 Intervenient
-Der Intervenient kann der Gegenpartei gegenüber ebenfalls zu Prozesskosten verurteilt werden. Ob und in
-welchem Umfange dies geschehen soll, entscheidet der Richter nach freiem Ermessen.
+Der Intervenient kann der Gegenpartei gegenüber ebenfalls zu Prozesskosten verurteilt werden. Ob und
+in welchem Umfange dies geschehen soll, entscheidet der Richter nach freiem Ermessen.
 Art. 63
 Klage oder Intervention des Staates
 Der aus Grund der Wahrung des öffentlichen Interesses als Kläger oder Intervenient auftretende Staat
@@ -498,29 +501,35 @@ Kostenbestimmung
 1 Wird eine Partei zur Bezahlung von Prozesskosten verurteilt, so soll ordentlicherweise im Urteil auch der
 
 Betrag der Kostenforderung bestimmt werden. Hiebei ist anzugeben, wieviel von den Gesamtkosten auf
-Gerichtsgebühren, Beweiskosten, Anwaltsgebühren und Parteientschädigung entfällt. [Fassung vom 14. 3.
-1995]
+Gerichtsgebühren, Beweiskosten, Parteikostenersatz [Fassung vom 28. 3. 2006] und Parteientschädigung
+entfällt. [Fassung vom 14. 3. 1995]
 2 Die Kostenfestsetzung kann, soweit das Gesetz nicht anders bestimmt (Art. 298), den Parteien auch
 
 erst mit der schriftlichen Zustellung des Urteils oder, wenn keine solche stattfindet, durch besondere
 Verfügung eröffnet werden.
 3 Die Parteien haben das Recht, die sofortige Festsetzung der Kosten zu verlangen.
 
-Art. 65 [Fassung vom 22. 11. 1989]
+Art. 65
 Kostenverzeichnis
 Die Parteien haben vor dem Urteil für ihre Kostenforderung ein spezifiziertes Verzeichnis einzureichen,
-welches die geleisteten Gerichtskostenvorschüsse, die Auslagen samt vorhandenen Belegen, die
-beanspruchten Anwaltsgebühren und Parteientschädigungen getrennt anführt.
-Art. 66
-Festsetzung der Kosten
-Die Festsetzung der Parteientschädigungen und Anwaltsgebühren erfolgt im Rahmen der Tarifansätze
-unter Berücksichtigung der notwendigen Zeitversäumnisse, der Beschaffenheit der geleisteten Arbeit und
-der Höhe des Wertes oder der Bedeutung des Streitgegenstandes nach freiem richterlichem Ermessen.
+welches die geleisteten Gerichtskostenvorschüsse, die Auslagen samt vorhandenen Belegen, den
+beanspruchten Parteikostenersatz und die beanspruchten Parteientschädigungen getrennt anführt.
+[Fassung vom 28. 3. 2006]
+
+Art. 66 [Fassung vom 28. 3. 2006]
+Bemessung der Kosten
+1 Die Parteikosten umfassen den durch die berufsmässige Parteivertretung anfallenden Aufwand. Für die
+
+Bemessung des Parteikostenersatzes sind die Vorschriften der Anwaltsgesetzgebung massgebend.
+2 Die Parteientschädigung umfasst den einer Partei durch ihre persönliche Teilnahme am Verfahren
+
+entstandenen Aufwand. Die Bemessung der Parteientschädigung erfolgt unter Berücksichtigung des
+notwendigen Zeitaufwandes und der Auslagen.
+
 Art. 67
 ... [Aufgehoben am 22. 11. 1989]
 Art. 68
 Kostenforderung bei Abstand und Vergleich
-
 1 Hat eine Partei infolge von Abstand oder Vergleich an ihren Gegner Prozesskosten zu fordern, so soll
 
 sie das Verzeichnis ihrer Kosten samt Belegen dem Instruktionsrichter zur Festsetzung einreichen. Dieser
@@ -571,6 +580,7 @@ Bestreitet der Kläger nach erfolgter Anhörung die Verpflichtung zur Sicherheit
 der Richter die Höhe der Leistung und eröffnet seine Verfügung den Parteien schriftlich.
 Art. 74
 b Bei Bestreitung
+
 1 Wird dagegen die Verpflichtung bestritten, so entscheidet der Richter und bestimmt gleichzeitig, wenn er
 
 die Verpflichtung bejaht, die Höhe der zu leistenden Sicherheit. Eine vorgängige mündliche
@@ -608,18 +618,18 @@ Staatsverträge bleiben vorbehalten. [Fassung vom 22. 11. 1989]
 
 sie zu entziehen. Der Entzug erfolgt von Amtes wegen oder auf Antrag des Prozessgegners. Vor dem
 Entzug ist der betroffenen Partei Gelegenheit zur Vernehmlassung zu geben.
-5 Inhalt der unentgeltlichen Prozessführung
+5 Die Partei, welcher die unentgeltliche Prozessführung gewährt wird, ist von der Vorschusspflicht für die
 
-Die Partei, welcher die unentgeltliche Prozessführung gewährt wird, ist von der Vorschusspflicht für die
 Gerichtskosten (Art. 57), und von der Pflicht zur Leistung von Prozesskostensicherheit (Art. 70) oder
 Kostenvorschuss an den Prozessgegner (Art. 226) befreit; die ihr anfallenden Auslagen des Gerichts
 werden vom Staat vorgeschossen. [Fassung vom 22. 11. 1989]
 6 Ist zur Prozessführung die Verbeiständung durch einen Anwalt notwendig, so ist der Partei, der die
 
 unentgeltliche Prozessführung gewährt wurde, ein Anwalt aus der Zahl der praktizierenden Anwälte
-beizuordnen. Die Entschädigung des beigeordneten Anwaltes wird durch das Dekret über die Gebühren
-der Anwälte [BSG 168.81] geregelt. Die Bemühungen des Anwaltes für die Erlangung der unentgeltlichen
-Prozessführung werden nach den gleichen Vorschriften entschädigt.
+beizuordnen. Die Entschädigung des beigeordneten Anwaltes wird durch das Kantonale Anwaltsgesetz
+vom 28. März 2006 (KAG [BSG 168.11]) geregelt [Fassung vom 28. 3. 2006] . Die Bemühungen des
+Anwaltes für die Erlangung der unentgeltlichen Prozessführung werden nach den gleichen Vorschriften
+entschädigt.
 Art. 77a
 ... [Eingefügt am 30. 6. 1935; aufgehoben am 22. 11. 1989]
 Art. 78 [Fassung vom 14. 3. 1995]
@@ -627,6 +637,7 @@ Zuständigkeit
 1 Zuständig zur Erteilung des Rechts auf unentgeltliche Prozessführung und zur Beiordnung eines
 
 Anwaltes sind
+
 1. vor Eintritt der Rechtshängigkeit des Prozesses
 a
 
@@ -696,6 +707,7 @@ der Eröffnung an den Appellationshof weitergezogen werden. Die Rekurserklärung
 Gerichtspräsidenten schriftlich einzureichen oder zu seinen Handen beim Richteramt mündlich zu
 Protokoll zu geben. In der Rekurserklärung ist anzugeben, inwieweit der Rekurrent die Abänderung des
 erstinstanzlichen Entscheides verlangt; eine Begründung des Rekurses ist zulässig. [Fassung vom 14. 3.
+
 1995]
 2 Der Gerichtspräsident sendet die Rekurserklärung mit den Akten unverzüglich dem Appellationshof ein.
 
@@ -703,18 +715,21 @@ Der Appellationshof ordnet, wenn nötig, Beweisergänzungen an, entscheidet auf 
 eröffnet seinen Entscheid den Beteiligten durch Vermittlung des Gerichtspräsidenten. [Fassung vom 10. 2.
 1952]
 
-Art. 82 [Fassung vom 10. 2. 1952]
+Art. 82
 Kostenpflicht
 1 Die Prozesskostenpflicht der einen gegen die andere Partei gemäss Artikel 58 bis 63 wird durch die
 
-Erteilung des Rechts auf unentgeltliche Prozessführung nicht verändert.
+Erteilung des Rechts auf unentgeltliche Prozessführung nicht verändert. [Fassung vom 10. 2. 1952]
+2 Wird der Prozessgegner ganz oder teilweise zur Bezahlung der Partei- oder Gerichtskosten der Partei,
 
-2 Wird der Prozessgegner ganz oder teilweise zur Bezahlung der Anwalts- oder Gerichtskosten der Partei,
-
-welcher die unentgeltliche Prozessführung gewährt worden ist, verurteilt, so sind die Anwaltskosten vom
+welcher die unentgeltliche Prozessführung gewährt worden ist, verurteilt, so sind die Parteikosten vom
 beigeordneten Anwalt, die Gerichtskosten nach erfolgloser Mahnung durch die Gerichtskanzlei von der
-Staatskasse einzuziehen. [Fassung vom 14. 3. 1995]
-3 Soweit der Prozessgegner nicht zu den Anwalts- und Gerichtskosten der die unentgeltliche
+Staatskasse einzuziehen. [Fassung vom 28. 3. 2006]
+3 Der beigeordnete Anwalt kann seine Entschädigung (Art. 77 Abs. 6) vom Staat auch dann verlangen,
+
+wenn die von ihm vertretene Partei obsiegt, die Eintreibung der Kostenforderung vom Prozessgegner aber
+erfolglos bleibt oder aussichtslos erscheint. [Fassung vom 28. 3. 2006]
+4 Soweit der Prozessgegner nicht zu den Partei- und Gerichtskosten der die unentgeltliche
 
 Prozessführung geniessenden Partei verurteilt wird, hat sie diese Kosten dem Staate und ihrem Anwalt
 nachzubezahlen, wenn sie innerhalb von zehn Jahren, von der Rechtskraft des Urteils an gerechnet, zu
@@ -723,14 +738,14 @@ geniessende Partei unter dieser Voraussetzung zur Bezahlung dieser Kosten an den
 beziehungsweise ihren Anwalt zu verurteilen. Der Staatskasse des Kreises, wo die örtliche Zuständigkeit
 für die Hauptsache gegeben ist, ist nach Eintritt der Rechtskraft eine Abschrift des Teils des Urteils
 zuzustellen, aus welchem sich die Verurteilung der die unentgeltliche Prozessführung geniessenden Partei
-zur Bezahlung von Kosten an den Staat oder ihren Anwalt ergibt. [Fassung vom 14. 3. 1995]
-4 Über das Vorhandensein hinreichenden Vermögens oder Einkommens entscheidet im Streitfalle der
+zur Bezahlung von Kosten an den Staat oder ihren Anwalt ergibt. [Fassung vom 28. 3. 2006]
+5 Über das Vorhandensein hinreichenden Vermögens oder Einkommens entscheidet im Streitfalle der
 
-Gerichtspräsident des Wohnsitzes der die unentgeltliche Prozessführung geniessenden Partei im
+Gerichtspräsident desjenigen Gerichtskreises, der in der Hauptsache örtlich zuständig war, im
 summarischen Verfahren. Beträgt die Kostenforderung mindestens 8000 Franken, so kann gegen den
 Entscheid des Gerichtspräsidenten nach den für das summarische Verfahren geltenden Vorschriften
 appelliert werden. Tritt der Staat als Partei auf, so wird er durch die Justiz-, Gemeinde- und
-Kirchendirektion [Fassung vom 10. 11. 1993] vertreten. [Fassung vom 14. 3. 1995]
+Kirchendirektion vertreten. [Fassung vom 28. 3. 2006]
 Art. 82a [Eingefügt am 22. 11. 1989]
 Verzicht auf Klageeinreichung
 1 Wird nach Erteilung des Rechts zur unentgeltlichen Prozessführung auf die Klageeinreichung verzichtet,
@@ -757,6 +772,7 @@ Vollmacht
 1 Der Anwalt hat sich bei seiner ersten gerichtlichen Handlung durch eine schriftliche Vollmacht zur
 
 Prozessführung zu legitimieren.
+
 2 Für Vollmachten, welche ausserhalb der Schweiz ausgestellt wurden, kann der Richter eine amtliche
 
 Beglaubigung verlangen. [Fassung vom 22. 11. 1989]
@@ -764,14 +780,13 @@ Beglaubigung verlangen. [Fassung vom 22. 11. 1989]
 
 Art. 85 [Fassung vom 22. 11. 1989]
 Spezialvollmacht
-Zum Abschluss eines Vergleiches oder einer Schiedsabrede, zu Verzicht oder Abstanderklärung bedarf es
-einer ausdrücklichen Vollmacht.
+Zum Abschluss eines Vergleiches oder einer Schiedsabrede, zu Verzicht oder Abstanderklärung bedarf
+es einer ausdrücklichen Vollmacht.
 Art. 86
 Vermutete Vollmacht
 1 Die im Kanton Bern zur Ausübung ihres Berufes berechtigten Anwälte sind vorläufig als Bevollmächtigte
 
 anzuerkennen, wenn sie auf die Streitsache bezügliche Akten in Händen haben.
-
 2 Der Richter hat eine angemessene Frist zu bestimmen, innerhalb welcher der Anwalt eine
 
 ordnungsmässige Vollmacht einzulegen hat. Diese Frist kann im Bedürfnisfalle verlängert werden.
@@ -817,6 +832,7 @@ Art. 91
 2 Wo es die Sittlichkeit oder ein schutzwürdiges Interesse eines Beteiligten gebietet, darf die Öffentlichkeit
 
 durch richterliche Verfügung für die ganze oder für einen Teil der Verhandlung ausgeschlossen werden.
+
 [Fassung vom 22. 11. 1989]
 3 Beim Aussöhnungsversuch in familienrechtlichen Streitigkeiten und in Verfahren im Rahmen der
 
@@ -834,7 +850,6 @@ gestattet, sie bis und mit den Parteivorträgen in der Hauptverhandlung zu ergä
 
 geführt werden, so ist die betreffende Partei, sofern sie ein Verschulden trifft, zu den Kosten des Termins
 zu verurteilen.
-
 Art. 93
 Nachträgliche Anbringen
 1 Nach den Parteivorträgen in der Hauptverhandlung bis zum Endurteil werden neue Angriffs- und
@@ -879,6 +894,7 @@ Art. 97 [Fassung vom 22. 11. 1989]
 Zeitbestimmungen im allgemeinen
 Die Zeitbestimmungen im Prozess erfolgen entweder durch Bezeichnung von Tag und Zeitpunkt des
 Erscheinens vor dem Richter (Termin) oder durch Festsetzung eines Zeitraumes, binnen welchem eine
+
 Handlung vorzunehmen ist (Frist).
 Art. 98
 Fristenlauf
@@ -890,10 +906,9 @@ Verkündung derselben oder kraft besonderer gesetzlicher Bestimmung.
 Obligationenrecht.
 Art. 99 [Fassung vom 22. 11. 1989]
 Einhaltung der Frist [Randtitel Fassung vom 22. 11. 1989]
-Die Frist gilt als eingehalten, wenn ein Schriftsatz oder eine andere schriftliche Eingabe an das Gericht am
-letzten Tage der Frist einer schweizerischen Poststelle oder einer schweizerischen diplomatischen oder
-konsularischen Vertretung im Ausland zur Beförderung übergeben ist.
-
+Die Frist gilt als eingehalten, wenn ein Schriftsatz oder eine andere schriftliche Eingabe an das Gericht
+am letzten Tage der Frist einer schweizerischen Poststelle oder einer schweizerischen diplomatischen
+oder konsularischen Vertretung im Ausland zur Beförderung übergeben ist.
 Art. 100
 Vorladungsinhalt
 Jede Vorladung soll enthalten:
@@ -924,25 +939,25 @@ Die Zustellung hat, wo das Gesetz nichts anderes bestimmt, wenigstens 48 Stunden
 Ladung bezeichneten Termine stattzufinden.
 Art. 105 [Fassung vom 22. 11. 1989]
 Form der Zustellung durch den Betreibunsgehilfen oder die Polizei [Randtitel Fassung vom 22. 11. 1989]
-Der mit einer Zustellung beauftragte Betreibungsgehilfe oder Polizeibeamte hat diese zwischen sieben Uhr
-morgens und acht Uhr abends am Wohn- oder Aufenthaltsort derjenigen Person vorzunehmen, an welche
-die Zustellung zu erfolgen hat. Trifft er diese nicht an, so hat er das Doppel des Aktes (Nebendoppel)
-einem Familienangehörigen oder Hausgenossen abzugeben. Ist niemand im Hause anwesend und kann
-der Beamte die Zustellung trotz sorgfältiger Bemühung und trotz Abklärungen bei der
+Der mit einer Zustellung beauftragte Betreibungsgehilfe oder Polizeibeamte hat diese zwischen sieben
+Uhr morgens und acht Uhr abends am Wohn- oder Aufenthaltsort derjenigen Person vorzunehmen, an
+welche die Zustellung zu erfolgen hat. Trifft er diese nicht an, so hat er das Doppel des Aktes
+(Nebendoppel) einem Familienangehörigen oder Hausgenossen abzugeben. Ist niemand im Hause
+anwesend und kann der Beamte die Zustellung trotz sorgfältiger Bemühung und trotz Abklärungen bei der
 Gemeindeschreiberei oder der Ortspolizeibehörde nicht bewirken, so hat er den Akt dem ersuchenden
+
 Gericht unter Bescheinigung des Grundes der Unzustellbarkeit zurückzusenden.
 Art. 106
 Verrichtungen an Behörden und Korporationen
-Verrichtungen an Behörden und Korporationen oder Gesellschaften sind bei dem Vorsteher oder in dessen
-Abwesenheit bei einem andern Vorgesetzten zu bestellen. Mitteilungen an den Staat werden an den
-Regierungsstatthalter des Bezirkes, wo der Prozess geführt wird, gemacht.
+Verrichtungen an Behörden und Korporationen oder Gesellschaften sind bei dem Vorsteher oder in
+dessen Abwesenheit bei einem andern Vorgesetzten zu bestellen. Mitteilungen an den Staat werden an
+den Regierungsstatthalter des Bezirkes, wo der Prozess geführt wird, gemacht.
 Art. 107 [Fassung vom 22. 11. 1989]
 Zustellungszeugnis [Randtitel Fassung vom 22. 11. 1989]
 Über die erfolgte Zustellung hat der Betreibungsgehilfe oder Polizeibeamte auf dem Hauptdoppel ein
 Zeugnis auszufertigen, in welchem bestimmt angegeben sein soll, wann, wo und an welche Person er sie
 bestellt und welche Antwort er allfällig darauf erhalten hat. Dieses Zeugnis hat den Charakter einer
 öffentlichen Urkunde.
-
 Art. 108
 Zustellung an den Vollmachtträger
 Während der Dauer eines Rechtsstreites kann die Zustellung an die zur Führung des Prozesses
@@ -965,9 +980,10 @@ Bestellung nach geltender Postordnung [SR 783.01], bei der Zustellung durch den 
 oder einen Polizeibeamten durch das Zeugnis der letzteren erbracht.
 Art. 111
 Öffentliche Ladung und Wissenlassung
-Eine öffentliche Ladung oder Wissenlassung ist in den gesetzlich bestimmten und ausserordentlicherweise
-in denjenigen Fällen zulässig, wo man den Aufenthaltsort oder den Namen des Zustellungsempfängers
-nicht kennt oder der Richter seines Wohnortes die Bewilligung der Zustellung verweigert.
+Eine öffentliche Ladung oder Wissenlassung ist in den gesetzlich bestimmten und
+ausserordentlicherweise in denjenigen Fällen zulässig, wo man den Aufenthaltsort oder den Namen des
+Zustellungsempfängers nicht kennt oder der Richter seines Wohnortes die Bewilligung der Zustellung
+verweigert.
 Art. 112
 Form der öffentlichen Ladung und Wissenlassung
 Die öffentliche Ladung oder Wissenlassung soll in das amtliche Blatt eingerückt werden und, wenn es der
@@ -979,21 +995,21 @@ Bei öffentlichen Ladungen ist der Erscheinungstag und bei Fristansetzungen die 
 einen Monat, von der Bekanntmachung durch das amtliche Blatt an zu rechnen, hinauszusetzen, die Fälle
 vorbehalten, für welche das Gesetz etwas anderes bestimmt.
 Art. 114
+
 Bestimmung der Termine und Fristen durch den Richter
 Der Richter bestimmt die Termine und Fristen und macht sie den Parteien bekannt. Die Bekanntmachung
 erfolgt, wenn die Parteien anwesend sind, durch mündliche Eröffnung.
 Art. 115
 Länge der Fristen
-Die Fristen sind in der Regel auf drei Wochen anzusetzen; aus besonderen Ursachen kann der Richter bis
-auf 60 Tage gehen. Bei Gefahr im Verzuge oder in den Verfahren, in denen es auf besondere Raschheit
-ankommt, kann er die Frist auf 24 Stunden herabsetzen.
+Die Fristen sind in der Regel auf drei Wochen anzusetzen; aus besonderen Ursachen kann der Richter
+bis auf 60 Tage gehen. Bei Gefahr im Verzuge oder in den Verfahren, in denen es auf besondere
+Raschheit ankommt, kann er die Frist auf 24 Stunden herabsetzen.
 Art. 116
 Verlängerung der Zeitbestimmung
 1 Der Richter darf die von ihm getroffenen Zeitbestimmungen auf Begehren einer oder beider Parteien nur
 
 verlängern, wenn ihm ein zureichender Grund dafür nachgewiesen ist. Mehr als zweimalige Verlängerung
 ist nur in Ausnahmefällen und nach Anhörung der Gegenpartei gestattet.
-
 2 Die Kosten der Verlängerung trägt die das Gesuch stellende Partei; wenn beide Parteien das Gesuch
 
 gestellt haben, tragen beide die Kosten.
@@ -1034,6 +1050,7 @@ Parteien auf einen Tag festgesetzt werden, an welchem die Verhandlung nach den v
 Bestimmungen unstatthaft wäre. Andernfalls ist die Terminbestimmung nichtig, und der Richter hat von
 Amtes wegen einen neuen Termin zur Verhandlung zu bestimmen und diesen den Parteien anzuzeigen.
 Titel X: Form der gerichtlichen Verhandlungen
+
 Art. 121 [Fassung vom 22. 11. 1989]
 Gerichtssprache
 1 Bei den untern Gerichtsbehörden sollen die Verhandlungen in der Amtssprache ihres Bezirkes (Art. 6
@@ -1050,7 +1067,6 @@ Art. 122
 Beweisurkunden, welche in einer fremden Sprache verfasst sind, sind auf Verlangen des Richters zu
 übersetzen. Der Richter kann verfügen, dass zur Übersetzung ein Sprachkundiger beigezogen wird, der
 als Sachverständiger zu behandeln ist.
-
 Art. 123
 ... [Aufgehoben am 22. 11. 1989]
 Art. 124 [Fassung vom 22. 11. 1989]
@@ -1090,6 +1106,7 @@ Gang des Verfahrens und das Urteil zu enthalten.
 
 ihnen abgegebene Erklärungen wörtlich eingetragen werden. [Eingefügt am 22. 11. 1989]
 Art. 129 [Fassung vom 22. 11. 1989]
+
 d Ergänzung von Schriftsätzen [Randtitel Fassung vom 22. 11. 1989]
 1 Die in Schriftsätzen der Parteien nicht enthaltenen wesentlichen Anbringen sind unter Aufsicht des
 
@@ -1146,6 +1163,7 @@ Nachweis der Rückerstattung zu sichern. [Fassung vom 14. 3. 1995]
 2 Während des Prozesses ist eine Herausgabe nur mit Bewilligung des Richters zulässig.
 
 Art. 136 [Fassung vom 14. 3. 1995]
+
 Bescheinigung der Rechtskraft
 Die Bescheinigung der Rechtskraft eines Urteiles wird vom Gerichtsschreiber oder Sekretär des
 urteilenden Richters ausgestellt.
@@ -1204,12 +1222,13 @@ auf Antrag der Parteien; soweit erforderlich, kann er Sachverständige beiziehen
 
 vermögensrechtlichen Streitigkeiten auch in einer andern Instanz vom Richter nur dann abgelehnt werden,
 wenn sich aus den Akten ergibt, dass der erforderliche Streitwert bereits bei Beginn des Rechtsstreites,
+
 spätestens bei Eintritt des Richters in Verhandlungen über den Anspruch (Art. 195), zweifellos und
 erkennbar nicht vorhanden war [Fassung vom 22. 11. 1989] .
 Art. 143
 Verminderung des Streitwertes
-Die sachliche Zuständigkeit der ersten Instanz wird dadurch nicht verändert, dass sich der Streitwert durch
-Parteierklärung oder in anderer Weise im Laufe des Verfahrens vermindert.
+Die sachliche Zuständigkeit der ersten Instanz wird dadurch nicht verändert, dass sich der Streitwert
+durch Parteierklärung oder in anderer Weise im Laufe des Verfahrens vermindert.
 Besonderer Teil
 I. Abschnitt: Ordentliches Verfahren
 Titel I: Aussöhnungsversuch
@@ -1248,7 +1267,11 @@ e
 
 wenn bereits ein Schlichtungsverfahren gestützt auf das Einführungsgesetz vom 16. November
 1998 zum Bundesgesetz über die Gleichstellung von Frau und Mann (EG GlG [BSG 152.072])
-durchgeführt worden ist. [Eingefügt am 16. l1. 1998]
+durchgeführt worden ist; [Eingefügt am 16. l1. 1998]
+
+f
+
+bei Ehelichkeitsanfechtungen nach Artikel 256 ff. ZGB. [Eingefügt am 8. 9. 2005]
 
 2 Ein Aussöhnungsversuch ist nicht mehr erforderlich, wenn der Instruktionsrichter trotz Fehlens eines
 
@@ -1269,6 +1292,7 @@ befindlichen Urkunden verlangen und ist berechtigt, einen Augenschein vorzunehme
 2 Auf Ersuchen beider Parteien führt er auch weitere Verhandlungen im Aussöhnungsverfahren durch,
 
 wenn eine gütliche Einigung wahrscheinlich erscheint. [Fassung vom 19. 2. 2004]
+
 Art. 149
 Anerkennung des Anspruches
 Bestreitet der Beklagte im Termin den gegen ihn erhobenen Anspruch nicht und kann der Kläger nicht
@@ -1284,7 +1308,6 @@ Ausbleiben des Beklagten
 1 Bleibt der Beklagte aus, so ist dem Kläger die Bewilligung zur Klage zu erteilen, falls er nicht die
 
 Ansetzung eines zweiten Aussöhnungsversuches verlangt.
-
 2 Im zweiten Termin entscheidet der Gerichtspräsident, ob der Beklagte wegen unentschuldigten
 
 Ausbleibens die Kosten des ersten Termins zu bezahlen habe.
@@ -1323,6 +1346,7 @@ Titel II: Schriftenwechsel
 Art. 156
 Klageschrift
 1 Die Klage ist durch Einreichung eines Schriftsatzes beim zuständigen Richter anzuheben.
+
 2 Hievon ausgenommen sind die im Verfahren nach Artikel 294 ff. zu behandelnden Streitsachen.
 
 [Fassung vom 19. 2. 1986]
@@ -1337,7 +1361,6 @@ Die Klageschrift hat zu enthalten:
 Zuständigkeit dient;
 4. die Aufzählung der Tatsachen, welche zur formellen und sachlichen Begründung der Klage
 dienen, in knapper, übersichtlicher Darstellung;
-
 5. für jede Tatsache die genaue Angabe der einzelnen Beweismittel, deren sich der Kläger
 bedienen will;
 6. das Datum und die Unterschrift des Verfassers.
@@ -1377,6 +1400,7 @@ Artikel 157 und 158 entspricht und der Anwalt zu seinem gerichtlichen Auftreten 
 Klägers wesentlich verändert oder veräussert. Über diese Ersatzpflicht kann im Haupturteil entschieden
 werden. Der Kläger ist überdies berechtigt, jede wesentliche Veränderung oder eine Veräusserung des
 Streitgegenstandes durch eine einstweilige Verfügung (Art. 326) zu verhindern. [Fassung vom 22. 11. 1989]
+
 Art. 162 [Fassung vom 14. 3. 1995]
 Mängel der Klage
 1 Der Instruktionsrichter kann den Kläger vor Zustellung der Klage an den Beklagten aufmerksam
@@ -1430,6 +1454,7 @@ Beweismittel;
 Art. 167
 Vorlage der Urkunden des Beklagten
 Auf die Antwort findet Artikel 158 entsprechend Anwendung.
+
 Art. 168
 Beschränkung der Antwort auf Vorfragen
 a Von Amtes wegen
@@ -1440,11 +1465,10 @@ für erforderlich erachtet, ist auf diese Mängel zu beschränken, und die Über
 nach Artikel 182 statt.
 Art. 169
 b Auf Antrag des Beklagten
-Der Beklagte hat während der Antwortfrist das Recht, durch schriftliche Eingabe den Instruktionsrichter auf
-formelle Mängel der Klage aufmerksam zu machen. Erachtet der Instruktionsrichter die geltend gemachten
-Einwände für erheblich, so ist nach Vorschrift des Artikels 168 zu verfahren.
+Der Beklagte hat während der Antwortfrist das Recht, durch schriftliche Eingabe den Instruktionsrichter
+auf formelle Mängel der Klage aufmerksam zu machen. Erachtet der Instruktionsrichter die geltend
+gemachten Einwände für erheblich, so ist nach Vorschrift des Artikels 168 zu verfahren.
 Art. 170
-
 Widerklage
 Die Widerklage bezweckt die Verfolgung von Gegenansprüchen, die dem Beklagten gegen den Kläger
 zustehen. Der Gegenanspruch muss einklagbar sein, mit dem Gegenstand der Vorklage in einem
@@ -1482,6 +1506,7 @@ Ansetzung der Hauptverhandlung
 Der Instruktionsrichter prüft die eingereichten Schriftsätze und setzt, wenn er die Verhandlung des
 Rechtsstreites für genügend vorbereitet erachtet, Termin zur Hauptverhandlung an. Die Parteien werden
 hiezu vorgeladen. Die Ladungsfrist beträgt mindestens zehn Tage. [Fassung vom 22. 11. 1989]
+
 Art. 176
 Vorbereitungsverfahren
 1 Erachtet der Instruktionsrichter die durch die Schriftsätze gegebene Grundlage als nicht genügend, um
@@ -1498,7 +1523,6 @@ Art. 177
 Ausbleiben einer Partei
 Erscheint eine Partei im Vorbereitungsverfahren nicht, so erörtert der Instruktionsrichter den Streitfall mit
 der erschienenen Partei. Die Überweisung an das Gericht erfolgt nach dem Ergebnis dieser einseitigen
-
 Verhandlung.
 Art. 178
 Ausbleiben beider Parteien
@@ -1514,10 +1538,10 @@ Erachtet der Instruktionsrichter die Streitsache für genügend vorbereitet, so 
 Hauptverhandlung angesetzt.
 Art. 181
 Zeugenladungen und andere Massnahmen
-Zur Hauptverhandlung werden die Zeugen vorgeladen, welche zu erheblichen Tatsachen von den Parteien
-angerufen sind, oder deren Vorladung von Amtes wegen als erforderlich erscheint. Überhaupt sind alle
-Massnahmen zu treffen, welche notwendig sind, um den Urteilsspruch am Tage der Verhandlung zu
-ermöglichen.
+Zur Hauptverhandlung werden die Zeugen vorgeladen, welche zu erheblichen Tatsachen von den
+Parteien angerufen sind, oder deren Vorladung von Amtes wegen als erforderlich erscheint. Überhaupt
+sind alle Massnahmen zu treffen, welche notwendig sind, um den Urteilsspruch am Tage der Verhandlung
+zu ermöglichen.
 Art. 182
 Beschränkung des Verfahrens
 Zur Abkürzung des Verfahrens kann der Instruktionsrichter die Verhandlung auf die Entscheidung
@@ -1531,6 +1555,7 @@ Vorschüsse der Parteien
 Der Instruktionsrichter bestimmt die Vorschüsse, welche von den Parteien zur Durchführung seiner
 Verfügungen zu leisten sind.
 Art. 185
+
 Zirkulation der Akten
 In der Regel sollen vor der Hauptverhandlung die Akten bei den Mitgliedern des Gerichts zirkulieren oder
 in der Gerichtsschreiberei aufgelegt werden.
@@ -1544,7 +1569,6 @@ beschränken.
 Titel IV: Hauptverhandlung
 Art. 187
 Eröffnung der Verhandlung
-
 1 Der Vorsitzende stellt die Anwesenheit der Parteien fest, eröffnet die Verhandlung, gibt, falls keine
 
 Zirkulation oder Auflegung der Akten stattgefunden hat, dem Gerichte einen kurzen Überblick über den
@@ -1575,6 +1599,7 @@ Art. 192
 Prozessvoraussetzungen
 Zu den Prozessvoraussetzungen gehören alle Einwände, welche eine Partei gegen die prozessrechtliche
 [Fassung vom 22. 11. 1989] Zulässigkeit der Klageerhebung, der Klageänderung oder der Intervention,
+
 gegen die sachliche oder örtliche Zuständigkeit des Gerichtes, gegen das Verfahren, gegen die
 Prozessfähigkeit der Parteien oder die Legitimation ihrer Vertreter erheben oder welche sie daraus
 ableiten kann, dass die gleiche Streitsache schon rechtshängig oder bereits beurteilt ist.
@@ -1582,11 +1607,12 @@ Art. 193
 Beweisanordnung bei Vorfragen
 Das Gericht ordnet über tatsächliche Verhältnisse, deren Feststellung zur Entscheidung von Vorfragen
 erforderlich ist, Beweis an.
+
 Art. 194
 Entscheid über Vorfragen
-Findet das Gericht, dass eine Prozessvoraussetzung mangelt, so weist es die Klage oder Widerklage ohne
-Prüfung der Begründetheit zurück. Der Entscheid über die Rückweisung der Widerklage kann auch mit
-dem Haupturteile verbunden werden.
+Findet das Gericht, dass eine Prozessvoraussetzung mangelt, so weist es die Klage oder Widerklage
+ohne Prüfung der Begründetheit zurück. Der Entscheid über die Rückweisung der Widerklage kann auch
+mit dem Haupturteile verbunden werden.
 Art. 195
 Verhandlung über den Anspruch
 1 Findet das Gericht, dass die Prozessvoraussetzungen gegeben sind, so tritt es in die Verhandlung über
@@ -1597,7 +1623,6 @@ den Anspruch ein.
 stattgefunden, so weist das Gericht die Sache an den Instruktionsrichter zurück, wenn der
 Schriftenwechsel als notwendig erscheint; andernfalls verfügt es, dass die Parteien Klage und Antwort vor
 ihm mündlich zu begründen haben.
-
 Art. 196
 Beschränkung der Verhandlung
 1 Das Gericht kann auch dann, wenn der Instruktionsrichter keine Verfügung im Sinne von Artikel 182
@@ -1640,6 +1665,7 @@ Art. 200
 Vorträge der Parteien nach der Beweisführung
 Nach Beendigung der Beweisführung haben die Parteien das Recht zu zweimaligem Vortrage.
 Art. 201 [Fassung vom 22. 11. 1989]
+
 Urteilsfällung [Randtitel Fassung vom 22. 11. 1989]
 Hierauf geht das Gericht zur Fällung des Urteils über. Es ist dabei an die von ihm erlassene
 Beweisverfügung nicht gebunden und kann vor Verkündung des Urteils immer noch Ergänzungen der
@@ -1655,7 +1681,6 @@ nicht etwas anderes zusprechen, als was sie verlangt hat.
 
 Parteien enthalten oder in der Verhandlung festgestellt worden sind.
 Art. 203
-
 ... [Aufgehoben am 22. 11. 1989]
 Art. 204 [Fassung vom 22. 11. 1989]
 Begründung, Beratung und Verkündung des Urteils [Randtitel Fassung vom 22.11.1989]
@@ -1690,13 +1715,14 @@ Gegenstandslos gewordener Rechtsstreit [Randtitel Fassung vom 22. 11. 1989]
 
 Gericht die Sache als erledigt, entscheidet nach Anhörung der Parteien ohne weitere Parteiverhandlung
 über die gegenseitige Kostenpflicht und bestimmt die Höhe der Kosten. [Fassung vom 22. 11. 1989]
-Appellation gegen die Kostenverfügung [Randtitel Fassung vom 22. 11. 1989]
+Appellation gegen die Kostenverfügung
 2 Gegen die Kostenverfügung kann appelliert werden, wenn die Hauptsache zur Weiterziehung geeignet
 
 wäre und die ursprüngliche Kostenforderung mindestens 8000 Franken beträgt. Der Appellationshof
 entscheidet ohne Parteiverhandlung und eröffnet seine Verfügung den Parteien. [Fassung vom 14. 3. 1995]
 Art. 207
 Abstand und Vergleich [Randtitel Fassung vom 22. 11. 1989]
+
 1 Der Abstand einer Partei sowie der dem Richter zu Protokoll erklärte oder ihm zu den Akten gegebene
 
 Vergleich der Parteien beenden den Rechtsstreit. [Fassung vom 22. 11. 1989]
@@ -1712,7 +1738,6 @@ Titel VI: Beweis
 Art. 212
 Beweismittel
 Die Richtigkeit einer Tatsache wird dem Richter bewiesen durch:
-
 1. Urkunden;
 2. Zeugen;
 3. Sachverständige;
@@ -1729,8 +1754,9 @@ eigenen Kenntnis der Streitsache als überflüssig erachtet, auch wenn sie zu er
 angerufen sind, abzulehnen.
 Art. 214
 Beweismittelbeiziehung durch den Richter
-Der Richter kann Beweismittel heranziehen, welche von den Parteien nicht angerufen sind. Er entscheidet,
-welche Partei in diesem Falle die für die Durchführung notwendigen Kosten vorzuschiessen hat.
+Der Richter kann Beweismittel heranziehen, welche von den Parteien nicht angerufen sind. Er
+entscheidet, welche Partei in diesem Falle die für die Durchführung notwendigen Kosten vorzuschiessen
+hat.
 Art. 215
 Geständnis
 Beweise und Gegenbeweise werden nur über bestrittene Tatsachen geführt. Als zugestanden gilt auch in
@@ -1750,6 +1776,7 @@ oder Verteidigungsmittel enthält, so wird dadurch seine Wirksamkeit nicht beein
 2 Im übrigen entscheidet der Richter, ob und wieweit die Wirkung des Geständnisses durch Zusätze oder
 
 Einschränkungen beeinträchtigt wird.
+
 Art. 218
 Notorietät
 Tatsachen, welche dem Richter offenkundig sind, bedürfen keines Beweises.
@@ -1761,7 +1788,6 @@ Art. 220
 Vermutungen
 Stellt das Gesetz die Vermutung für das Vorhandensein einer Tatsache auf, so ist der Gegenbeweis
 gestattet, soweit er nicht vom Gesetze ausgeschlossen wird.
-
 Art. 221
 Beweiseinreden
 Einwendungen gegen die Zulässigkeit eines Beweismittels werden vom Richter bei der Ausfällung einer
@@ -1798,6 +1824,7 @@ Art. 226 [Fassung vom 22. 11. 1989]
 Kostenvorschuss
 Auf Begehren der Gegenpartei, das innert der Vernehmlassungsfrist von Artikel 224 oder mündlich bei
 Beginn einer Verhandlung zu stellen ist, hat der Beweisführer jener die Parteikosten auf richterliche
+
 Bestimmung hin vorzuschiessen.
 Art. 227
 Widerspruch der Gegenpartei
@@ -1811,7 +1838,6 @@ Art. 228
 Ordentlicher Beweis
 Die vorsorgliche Beweisführung schliesst die ordentliche Beweisführung nicht aus.
 Titel VIII: Urkundenbeweis
-
 Art. 229
 Beweisführung
 1 Der Urkundenbeweis wird durch Vorlegung der Originale, von Kopien oder beglaubigten Abschriften
@@ -1853,6 +1879,7 @@ Urkunden, die staatlich anerkannten Vermessungswerke und die von den zuständige
 erstellten und beglaubigten Kopien und Auszüge.
 Art. 234
 Ausländische öffentliche Urkunde
+
 Eine im Auslande errichtete Urkunde ist als öffentliche zu betrachten, wenn durch Zeugnis des
 zuständigen schweizerischen Gesandten oder Konsuls dargetan wird, dass die Urkunde im
 Errichtungsstaate als öffentliche gilt und vom zuständigen Organ nach Massgabe der bestehenden
@@ -1865,7 +1892,6 @@ Editionspflicht dritter Personen
 Dritte Personen sind zur Vorlage der in ihren Händen befindlichen Urkunden verpflichtet. Sie sind dieser
 Verpflichtung enthoben, wenn der Inhalt der Urkunden sich auf Tatsachen bezieht, über welche sie als
 Zeugen gemäss Artikel 246 und 247 die Aussage verweigern könnten.
-
 Art. 237
 Folgen der Editionsverweigerung durch die Parteien
 Weigert sich eine Partei, eine in ihren Händen befindliche Urkunde vorzulegen, so kann der Richter die
@@ -1904,6 +1930,7 @@ Titel IX: Zeugenbeweis
 Art. 243
 Zeugenpflicht
 Jeder am Rechtsstreite nicht beteiligte Dritte ist verpflichtet, auf die ihm vor Gericht vorgelegten Fragen
+
 nach bestem Wissen und Gewissen Antwort zu geben.
 Art. 244
 Unzulässige Zeugen
@@ -1915,11 +1942,12 @@ Als Zeugen sollen nicht abgehört werden:
 Art. 245
 Gestattete Verweigerung des Zeugnisses
 a Verwandtschaft oder Schwägerschaft
-Der Ehegatte, der Verlobte, die Adoptiveltern, das Adoptivkind, die Verwandten oder Verschwägerten einer
-
-Partei in der geraden Linie und im zweiten Grade der Seitenlinie können die Beantwortung von Fragen
-über Tatsachen verweigern, über welche die Partei selber nicht auskunftpflichtig ist (Art. 275). Das Recht
-der Zeugnisverweigerung gemäss Artikel 246 und 247 bleibt vorbehalten.
+Der Ehegatte einer Partei, die eingetragene Partnerin, der eingetragene Partner, die mit einer Partei eine
+faktische Lebensgemeinschaft führende Person, der Verlobte, die Adoptiveltern, das Adoptivkind, die
+Verwandten oder Verschwägerten einer Partei in der geraden Linie und im zweiten Grade der Seitenlinie
+können die Beantwortung von Fragen über Tatsachen verweigern, über welche die Partei selber nicht
+auskunftspflichtig ist (Art. 275). Das Recht der Zeugnisverweigerung gemäss Artikel 246 und 247 bleibt
+vorbehalten. [Fassung vom 8. 9. 2005]
 Art. 246
 b Berufsgeheimnis
 1 Ein Zeuge kann die Aussage über Geheimnisse verweigern, welche ihm zufolge seines Amtes, Berufes
@@ -1958,6 +1986,7 @@ Ausbleiben des Zeugen
 1 Zeugen, welche trotz gehöriger Ladung ohne Entschuldigung ausbleiben oder zu spät erscheinen,
 
 können durch den Richter mit einer Ordnungsbusse bis zu 500 Franken belegt werden. [Fassung vom 22.
+
 11. 1989]
 2 Ausserdem kann der Richter gegen einen ausgebliebenen Zeugen einen Vorführungsbefehl erlassen
 
@@ -1966,10 +1995,10 @@ verursacht wird. Der Zeuge haftet den Parteien für allen weitern durch sein Aus
 Schaden.
 Art. 250
 Verweigerung der Aussage
-1 Verweigert der Zeuge unbefugt seine Aussage, so ist er nach fruchtloser Warnung dem Strafrichter zu
+1 Verweigert der Zeuge unbefugt die Aussage, so ist er nach fruchtloser Warnung dem Strafrichter zu
 
-überweisen und, wenn er auf seiner Verweigerung beharrt, mit Haft bis zu 20 Tagen oder Busse bis zu
-1000 Franken zu bestrafen. [Fassung vom 22. 11. 1989]
+überweisen und, wenn er auf seiner Verweigerung beharrt, mit Busse zu bestrafen. [Fassung vom 14. 12.
+2004]
 2 Der widerspenstige Zeuge haftet den Parteien für allen aus seiner Weigerung entstandenen Schaden.
 
 Bei der Ausmittlung des Schadens ist zu vermuten, dass das Zeugnis günstig für den Beweisführer
@@ -2015,21 +2044,21 @@ Art. 256
 Protokollierung
 Jeder Zeuge hat seine Aussage mit seiner Unterschrift oder einem durch den Protokollführer zu
 beglaubigenden Handzeichen zu versehen.
+
 Art. 257
 Abhörung in der Wohnung
 Zeugen, welche durch Alter, Krankheit oder andere in ihrer Person liegende Verhältnisse am Erscheinen
 verhindert sind, werden durch den Richter in ihrer Wohnung abgehört.
 Art. 258
 Rogatorische Abhörung
-Wohnt der Zeuge so entfernt vom Gerichtssitze, dass sein Erscheinen mit grossen Kosten verknüpft ist, so
-kann der Richter rogatorische Einvernahmen verfügen. Den Parteien ist in der Regel Gelegenheit zu
+Wohnt der Zeuge so entfernt vom Gerichtssitze, dass sein Erscheinen mit grossen Kosten verknüpft ist,
+so kann der Richter rogatorische Einvernahmen verfügen. Den Parteien ist in der Regel Gelegenheit zu
 geben, sich über die Formulierung der Fragen zu äussern.
 Art. 259
 Anwesenheit der Parteien
 1 In den Fällen der beiden vorhergehenden Artikel ist den Parteien Gelegenheit zu geben, der Abhörung
 
 beizuwohnen.
-
 2 Die Artikel 253 und 254 sind auf rogatorische Zeugeneinvernahmen anwendbar.
 
 Titel X: Beweis durch Augenschein und Sachverständige
@@ -2083,7 +2112,6 @@ Der Richter bestimmt die Zahl der Sachverständigen, bezeichnet sie und gibt hie
 Kenntnis.
 Art. 266
 Sachverständigenpflicht
-
 1 Jeder Zeugenpflichtige ist, wenn er die erforderlichen Fachkenntnisse besitzt und das sechzigste
 
 Altersjahr nicht überschritten hat, zur Übernahme des richterlichen Auftrages verpflichtet.
@@ -2120,6 +2148,7 @@ Honorar der Sachverständigen
 Der Richter bestimmt die Entschädigung der Sachverständigen nach freiem Ermessen; vorbehalten
 bleiben abweichende Bestimmungen.
 Titel XI: Parteiverhör und Beweisaussage
+
 Art. 273
 Parteiverhör
 Das Parteiverhör besteht in der Abhörung einer oder beider Parteien über bestimmte Tatsachen.
@@ -2132,7 +2161,6 @@ Art. 275
 Ausnahme von der Verpflichtung
 Eine Partei kann die Beantwortung von Fragen über Tatsachen, die ihre Ehre berühren, verweigern.
 Art. 276
-
 Abhörung
 1 Die Abhörung der Parteien erfolgt nach den Regeln über die Zeugenabhörung, ohne dass die nicht
 
@@ -2175,8 +2203,9 @@ falschen Aussage aufmerksam zu machen. [Fassung vom 22. 11. 1989]
 nicht zur Beweisaussage verhalten werden. [Eingefügt am 22. 11. 1989]
 Art. 280
 Ausbleiben der Partei und Verweigerung der Antwort
-Bleibt die zu verhörende Partei ohne Entschuldigung aus oder verweigert sie die Antwort, so ist der Richter
-befugt, eine ihr ungünstige Sachfeststellung anzunehmen.
+Bleibt die zu verhörende Partei ohne Entschuldigung aus oder verweigert sie die Antwort, so ist der
+Richter befugt, eine ihr ungünstige Sachfeststellung anzunehmen.
+
 Art. 281
 Würdigung der Parteiaussage
 Der Richter würdigt den Beweiswert der Aussagen der Parteien nach freiem Ermessen.
@@ -2191,7 +2220,6 @@ Beweisaussage angehalten werden. [Fassung vom 22. 11. 1989]
 Titel XII: Säumnis und Wiedereinsetzung
 Art. 283 [Fassung vom 22. 11. 1989]
 Folgen der Säumnis
-
 Das Ausbleiben oder Nichtverhandeln einer Partei im Termin oder die Nichterfüllung einer ihr obliegenden
 Prozesshandlung hat, wo das Gesetz andere Folgen nicht festsetzt, keinen andern Einfluss, als dass das
 Verfahren seinen Fortgang nimmt und der Richter nur auf Grund der Anträge der nicht säumigen Partei
@@ -2232,6 +2260,7 @@ Nichtbezahlung des Vorschusses [Fassung vom 22. 11. 1989]
 
 Nichtbezahlung der richterlich verfügten Gerichtskostenvorschüsse nach zweimaliger Aufforderung
 Säumnisfolgen nach sich.
+
 2 Die Säumnis wegen Nichtbezahlung des Gerichtskostenvorschusses wird im Termin als
 
 Nichterscheinen ausgelegt. Ferner kann Klage oder Widerklage vor deren Zustellung an die Gegenpartei
@@ -2245,7 +2274,6 @@ Wiedereinsetzungsgründe
 
 Richter anberaumten Frist entstandenen Prozessnachteil wieder in den vorigen Stand einsetzen lassen,
 wenn sie glaubhaft machen kann:
-
 1. dass weder sie noch ihr Bevollmächtigter oder Anwalt von der vom Richter getroffenen
 Zeitbestimmung Kenntnis erhielt, oder die Kenntnisgabe so spät erfolgte, dass die Befolgung der
 Zeitbestimmung unmöglich war;
@@ -2351,6 +2379,7 @@ dem bisherigen Absatz 1]
 Art. 298a
 ... [Aufgehoben am 22. 11. 1989]
 Art. 299 [Fassung vom 22. 11. 1989]
+
 2. Dringliche Streitsachen [Fassung vom 22. 11. 1989]
 1 Dringliche Streitsachen, vor allem solche, die im wachsenden Schaden liegen, sind ausser der Reihe
 
@@ -2364,7 +2393,6 @@ nur zulässig, soweit sie die sachliche Zuständigkeit für die Vorklage nicht v
 Schriftenwechsel findet nur ein einfacher Schriftenwechsel statt.
 Art. 300 [Fassung vom 14. 3. 1995]
 3. Miet- und Pachtsachen [Fassung vom 14. 3. 1995]
-
 1 Will eine Partei in Miet- und Pachtsachen mit Schlichtungsverfahren nach einem Entscheid des
 
 Mietamtes oder nach dessen Feststellung des Nichtzustandekommens einer Einigung den Richter
@@ -2428,7 +2456,6 @@ Art. 302c [Eingefügt am 19. 2. 2004]
 1 Gehen die Bestätigungen ein oder hat sich der Gerichtspräsident in einer zweiten Anhörung
 
 vergewissert, dass die Voraussetzungen für eine Scheidung auf gemeinsames Begehren gegeben sind, so
-
 spricht er die Scheidung aus.
 2 Die genehmigte Vereinbarung über die Scheidungsfolgen ist in das Urteilsdispositiv aufzunehmen (Art.
 
@@ -2476,6 +2503,7 @@ Art. 302g [Eingefügt am 19. 2. 2004]
 Ehegatten oder das Kind bzw. sein Beistand es verlangt. Im letzteren Fall wird das Urteil im Umfang
 begründet, in dem das Kind bzw. sein Beistand zur Rechtsmitteleinlegung befugt ist.
 2 Der Antrag ist innerhalb der Rechtsmittelfrist zu stellen.
+
 3 Das Urteil ist von Amtes wegen schriftlich zu begründen, wenn Kindesschutzmassnahmen angeordnet
 
 werden oder gegen das Urteil ein Rechtsmittel eingelegt worden ist. Legen nur das Kind bzw. sein
@@ -2490,7 +2518,6 @@ Teileinigung
 Die Einleitung des Verfahrens auf Teileinigung (Art. 112 ZGB) richtet sich nach Artikel 302. Das Begehren
 der Ehegatten enthält zusätzlich die Erklärung, dass die Scheidungsfolgen, über die sich die Ehegatten
 nicht einig sind, gerichtlich zu beurteilen sind.
-
 Art. 302i [Eingefügt am 19. 2. 2004]
 2. Anhörung der Ehegatten
 Erachtet der Gerichtspräsident die Eingabe für vollständig, so hört er die Ehegatten persönlich an.
@@ -2529,6 +2556,17 @@ sinngemäss Anwendung.
 Art. 303a [Eingefügt am 19. 2. 2004]
 Auf das Verfahren der Ehetrennung auf gemeinsames Begehren (Art. 117 ZGB) finden die Artikel 302 bis
 302l Anwendung.
+3a. Auflösung der eingetragenen Partnerschaft [Titel eingefügt 8. 9. 2005]
+Art. 303b [Eingefügt am 8. 9. 2005]
+1 Die Bestimmungen der Artikel 302 bis 302l finden sinngemäss Anwendung auf die Auflösung einer
+
+eingetragenen Partnerschaft auf gemeinsames Begehren (Art. 29 des Bundesgesetzes vom 18. Juni 2004
+
+über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (Partnerschaftsgesetz, PartG [SR
+211.231]). Nicht anwendbar sind die Regeln bezüglich der Bedenkzeit und der Kinder.
+2 Die in Artikel 303 genannten Bestimmungen finden sinngemäss Anwendung bei der Klage auf Auflösung
+
+einer eingetragenen Partnerschaft (Art. 30 PartG).
 4. Gemeinsame Bestimmungen [Titel eingefügt am 19. 2. 2004]
 Art. 304 [Fassung vom 19. 2. 2004]
 Aussöhnungsversuch
@@ -2546,7 +2584,6 @@ Schluss des Beweisverfahrens zulässig.
 2 Im oberinstanzlichen Verfahren sind Änderungen der Rechtsbegehren bis und mit den ersten
 
 Parteivorträgen ohne Einschränkung zulässig.
-
 Art. 304c [Eingefügt am 19. 2. 2004]
 Vorbringen neuer Tatsachen oder Beweismittel
 1 Das Vorbringen neuer Tatsachen oder Beweismittel ist in erster Instanz bis zum Schluss des
@@ -2582,6 +2619,7 @@ ist den zum Antrag Befugten mitzuteilen.
 2 Diesen Entscheid können die Ehegatten und das urteilsfähige Kind innert zehn Tagen an den
 
 Appellationshof weiterziehen. Auf das Verfahren findet Artikel 23a des Gesetzes vom 28. Mai 1911
+
 betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB [BSG 211.1]) Anwendung.
 Art. 304g [Eingefügt am 19. 2. 2004]
 Eröffnung des Urteils
@@ -2609,7 +2647,6 @@ Kosten
 
 Gericht die Kosten gemäss Vereinbarung. Vorbehalten bleibt die Anpassung durch das Gericht bei
 sachlich ungerechtfertiger Kostenübernahme durch die das Recht auf unentgeltliche Prozessführung
-
 geniessende Partei.
 2 Haben die Ehegatten keine Vereinbarung über die Kosten getroffen, so werden im Verfahren auf
 
@@ -2628,12 +2665,18 @@ Art. 304k [Eingefügt am 19. 2. 2004]
 3. Kosten der Vertretung des Kindes
 Die Kosten für Abklärungen gemäss Artikel 304d und für die Vertretung des Kindes gemäss Artikel 146
 ZGB werden zu den Prozesskosten geschlagen.
+Art. 304l [Eingefügt am 8. 9. 2005]
+Auflösung der eingetragenen Partnerschaft
+Die Bestimmungen von Artikel 304 bis 304k finden sinngemäss Anwendung auf die Klage zur Auflösung
+einer eingetragenen Partnerschaft (Artikel 30 PartG). Nicht anwendbar sind die Regeln bezüglich der
+Kinder.
 II. Abschnitt: Summarisches Verfahren
 Titel I: Allgemeine Bestimmungen
 Art. 305 [Fassung vom 5. 3. 1972]
 Anwendungsfälle
 Das summarische Verfahren ist anzuwenden in allen Rechtssachen dieses Abschnittes sowie dort, wo
 besondere Gesetzesbestimmungen es ausdrücklich vorschreiben.
+
 Art. 306
 Anwendbarkeit der Vorschriften des ordentlichen Verfahrens
 Die Bestimmungen des allgemeinen Teiles und des ordentlichen Verfahrens finden sinngemässe
@@ -2665,7 +2708,6 @@ bis zum Entscheid sicherzustellen.
 2 Wird der Rechtsstreit durch solche Verfügungen gegenstandslos, ist nach Artikel 206 zu verfahren.
 
 Art. 309 [Fassung vom 14. 3. 1995]
-
 Parteiverhandlung
 Der Richter ist berechtigt, aber nicht verpflichtet, eine mündliche Parteiverhandlung anzuordnen; Artikel
 322 a bleibt vorbehalten.
@@ -2686,6 +2728,7 @@ Unzulässigkeit von Kostenversicherungsbegehren
 Begehren um Sicherheitsleistung für die Prozesskosten sind unzulässig.
 Art. 314
 Rechtsmittel
+
 Gegen Verfügungen und Entscheide im summarischen Verfahren können keine Rechtsmittel ergriffen
 werden mit Ausnahme der Appellation in den im Gesetz ausdrücklich bezeichneten Fällen (Art. 336) und
 der Nichtigkeitsklage gemäss Artikel 360.
@@ -2708,7 +2751,6 @@ Im summarischen Verfahren werden folgende Schuldbetreibungs- und Konkurssachen e
 7. der Entscheid über Einsprachen gegen den Arrestbefehl (Art. 278 SchKG);
 8. die Anordnung der Aufnahme eines Güterverzeichnisses oder vorsorglicher Massnahmen (Art.
 83, 162, 170, 183 SchKG);
-
 9. die Erkennung des Konkurses nach durchgeführter ordentlicher Betreibung (Art. 168 SchKG)
 oder ohne vorgängige Betreibung (Art. 190, 191, 192 und 309 SchKG) sowie im Fall von Art.
 173a SchKG;
@@ -2735,6 +2777,7 @@ verlangte Rechtsöffnung stützt.
 seine Vermögensverhältnisse beim Richter schriftlich darzulegen und mit Urkunden zu belegen. Dem
 Gläubiger und einem allfälligen Dritten ist Gelegenheit zu einer schriftlichen Vernehmlassung zu geben.
 Art. 319 [Fassung vom 19. 3. 1996]
+
 b Ausbleiben der Parteien
 Hat der Richter eine Parteiverhandlung angeordnet, bleiben aber beide Parteien am Verhandlungstermin
 aus, so prüft und beurteilt der Richter das Rechtsöffnungsbegehren beziehungsweise das Vorliegen von
@@ -2758,7 +2801,6 @@ Vollstreckbarerklärung ausserhalb der Betreibung
 1 Beim Rechtsöffnungsrichter kann zudem auch ausserhalb eines Betreibungsverfahrens bloss die
 
 Erklärung der Vollstreckbarkeit beantragt werden.
-
 2 Auf das weitere Verfahren kommen die Artikel 400a, 400b Absatz 1 und 400c sinngemäss zur
 
 Anwendung.
@@ -2782,14 +2824,15 @@ Anlagefonds (Anlagefondsgesetz, AFG [SR 951.31]).
 
 Art. 322a [Eingefügt am 22. 11. 1989]
 Parteiverhandlung in Ehesachen
-In Verfahren nach den Bestimmungen des fünften Titels des ZGB (Art. 159 ff. ZGB) führt der Richter in der
-Regel eine mündliche Parteiverhandlung durch.
+In Verfahren nach den Bestimmungen des fünften Titels des ZGB (Art. 159 ff. ZGB) führt der Richter in
+der Regel eine mündliche Parteiverhandlung durch.
 Art. 323
 Mitteilung des Sachverständigenbefundes
-Sofern die Massnahme in der Anordnung einer Expertise besteht, wird das Befinden der Sachverständigen
-den Beteiligten durch Zustellung einer Abschrift mitgeteilt.
+Sofern die Massnahme in der Anordnung einer Expertise besteht, wird das Befinden der
+Sachverständigen den Beteiligten durch Zustellung einer Abschrift mitgeteilt.
 Art. 324
 Parteikosten
+
 Parteikosten werden in der Regel keine gesprochen.
 Art. 325
 Vorbehalt des Bundesrechtes
@@ -2818,7 +2861,6 @@ Nachteil droht.
 
 Art. 327
 Zuständigkeit
-
 1 Für den Erlass der einstweiligen Verfügung ist das Gericht am Ort, wo die Zuständigkeit für die
 
 Hauptsache gegeben ist, oder das Gericht am Ort, wo die Verfügung vollstreckt werden soll, zuständig.
@@ -2849,6 +2891,7 @@ einstweilige Verfügung dahinfällt.
 
 rechtskräftiges Urteil ergangen ist.
 Art. 331
+
 Abänderung
 Der Richter kann auf Antrag der Parteien die von ihm getroffenen Massnahmen jederzeit aufheben,
 abändern oder beschränken, wenn die Gefahr dahingefallen ist oder die Umstände sich verändert haben.
@@ -2906,6 +2949,7 @@ jedoch nur, sofern der Streitwert mindestens 8000 Franken beträgt. [Fassung vom
 
 45 Absatz 1, 49 Absatz 2, 145, 173, 176, 178, 185, 187 Absatz 2, 230, 282, 283, 292, 604 Absatz 2, 712 c
 Absatz 3, 811, 870, 871, 977 des Zivilgesetzbuches [SR 210], der Artikel 583 Absatz 2, 697 Absatz 4, 697
+
 a bis 697 c, 697g Absatz 1, 727 e Absatz 3, 727 f Absätze 2 und 4, 740 Absätze 3 und 4, 741 Absatz 2,
 971, 972, 977, 981 bis 988, 1072 bis 1080, 1098, 1143 Ziffer 19 des Obligationenrechts [SR 220] sowie
 der Artikel 9, 10, 22, 28 und 54 des Bundesgesetzes vom 1. Juli 1966 über die Anlagefonds [SR 951.31]
@@ -2922,22 +2966,25 @@ Aufschiebende Wirkung und vorsorgliche Massregeln
 1 Im summarischen Verfahren hat die Appellation keine aufschiebende Wirkung, solange diese nicht vom
 
 Präsidenten des Appellationshofes verfügt wird.
-2 Wird in der Hauptsache appelliert, so ist der Präsident des Appellationshofes zuständig [Absatz 2
-
-Fassung vom 14. 3. 1995]
+2 Wird in der Hauptsache appelliert, so ist der Präsident des Appellationshofes zuständig
 
 1. in Ehescheidungs- oder Ehetrennungsverfahren sowie bei Unterhaltsklagen zum Erlass
-vorsorglicher Massregeln nach den Artikeln 145 und 281 bis 283 ZGB;
-2. in Streitsachen aus Miete und nichtlandwirtschaftlicher Pacht von Wohn- und Geschäftsräumen
-zu vorsorglichen Massnahmen nach Artikel 274 f Absatz 2 OR;
-3. in summarischen Verfahren zum Erlass vorläufiger Massnahmen nach Artikel 308 a.
+vorsorglicher Massregeln nach den Artikeln 145 und 281 bis 283 ZGB; [ Fassung vom 14. 3. 1995]
+2. im Verfahren auf Auflösung einer eingetragenen Partnerschaft zum Erlass vorsorglicher
+Massregeln nach den Artikeln 32, 34, 35 PartG und 145 ZGB; [Fassung vom 8. 9. 2005]
+3. in Streitsachen aus Miete und nichtlandwirtschaftlicher Pacht von Wohn- und Geschäftsräumen
+zu vorsorglichen Massnahmen nach Artikel 274 f Absatz 2 OR; [Die Ziffern 3 und 4 entsprechen
+den bisherigen Ziffern 2 und 3]
+
+4. in summarischen Verfahren zum Erlass vorläufiger Massnahmen nach Artikel 308a. [Die Ziffern 3
+und 4 entsprechen den bisherigen Ziffern 2 und 3]
+
 Art. 337
 Verhältnis zu andern Rechtsmitteln
 Solange die Appellation offen steht, ist die Einlegung eines andern Rechtsmittels ausgeschlossen.
-
 Art. 338 [Fassung vom 14. 3. 1995]
 Appellationsfrist
-Die Appellationsfrist, laufend ab schriftlicher Mitteilung des Urteils, beträgt zehn Tage. Artikel 400 c sowie
+Die Appellationsfrist, laufend ab schriftlicher Mitteilung des Urteils, beträgt zehn Tage. Artikel 400c sowie
 abweichende bundesrechtliche Vorschriften bleiben vorbehalten.
 Art. 339
 Appellationserklärung
@@ -2964,6 +3011,7 @@ hat der Gerichtspräsident ihr von der Appellationserklärung schriftlich Mittei
 von der in seiner Gegenwart erklärten Appellation oder von der Mitteilung durch den Richter an erklären,
 dass er sich der Appellation anschliesse. Artikel 339 Absatz 2 ist auf die Anschlussappellation ebenfalls
 anwendbar.
+
 3 Wird die Hauptappellation zurückgezogen oder wegen Verspätung oder wegen mangelnder sachlicher
 
 Zuständigkeit zurückgewiesen, so fällt auch die Anschlussappellation dahin.
@@ -2992,7 +3040,6 @@ Verhandlung der Sache vor dem Appellationshofe an und erlässt amtliche Ladungen
 
 bestimmt ist.
 Art. 345
-
 Akteneinsicht der Parteien
 Den Parteien ist Gelegenheit zu geben, die Akten vor der mündlichen Verhandlung einsehen zu können.
 Auf ihr Verlangen werden die Akten während einer angemessenen Frist auf der Gerichtsschreiberei der
@@ -3019,6 +3066,7 @@ einem Instruktionsrichter übertragen will, oder ob sie auf rogatorischem Wege v
 [Fassung vom 22. 11. 1989]
 
 Art. 349
+
 Oberaugenschein und Oberexpertise
 1 Das Gericht kann jederzeit einen Oberaugenschein oder eine neue Begutachtung durch die
 
@@ -3047,9 +3095,8 @@ Instanz lauten.
 
 Art. 353
 Ausbleiben beider Parteien oder des Appellanten
-Bleiben beide Parteien oder bleibt der Appellant aus, so wird das erstinstanzliche Urteil rechtskräftig. Beim
-Ausbleiben des Appellanten ist dieser auf Antrag des Appellaten zu den Kosten des Verfahrens zu
-
+Bleiben beide Parteien oder bleibt der Appellant aus, so wird das erstinstanzliche Urteil rechtskräftig.
+Beim Ausbleiben des Appellanten ist dieser auf Antrag des Appellaten zu den Kosten des Verfahrens zu
 verurteilen.
 Art. 354
 Ausbleiben des Appellaten
@@ -3079,6 +3126,7 @@ Behandlung gebracht werden. [Entspricht dem bisherigen Absatz 3]
 
 Art. 355a
 ... [Aufgehoben am 22. 11. 1989]
+
 Art. 356 bis 358
 ... [Aufgehoben am 22. 11. 1989]
 Titel II: Nichtigkeitsklage
@@ -3129,14 +3177,15 @@ Nach Ablauf der Beantwortungsfrist leitet der Appellationshof, wenn nötig, ein 
 amtlichem Wege ein. Der Appellationshof entscheidet sodann ohne weitere Parteiverhandlung.
 Art. 364
 Nichtigerklärung
+
 Wird das Urteil nichtig erklärt, so wird der Streit in die gleiche Lage zurückversetzt, in welcher er sich vor
 dem nichtigen Urteile befand. Der Appellationshof bestimmt, ob und welche Teile des Verfahrens von der
 Nichtigkeit mit ergriffen werden.
 Art. 365
 Rückweisung
-Im Falle der Nichtigkeitsklage aus Artikel 360 Ziffer 2 kann der Appellationshof, wenn die Akten vollständig
-sind, an Stelle des aufgehobenen Urteils ein neues Urteil setzen. Weist er die Sache zu neuer Beurteilung
-zurück, so sind die rechtlichen Erwägungen seines Urteils für die untere Instanz massgebend.
+Im Falle der Nichtigkeitsklage aus Artikel 360 Ziffer 2 kann der Appellationshof, wenn die Akten
+vollständig sind, an Stelle des aufgehobenen Urteils ein neues Urteil setzen. Weist er die Sache zu neuer
+Beurteilung zurück, so sind die rechtlichen Erwägungen seines Urteils für die untere Instanz massgebend.
 Art. 366
 Kosten
 1 Die Kosten werden in der Regel der im Nichtigkeitsverfahren unterlegenen Partei auferlegt.
@@ -3152,7 +3201,6 @@ Urteils durch neue Beurteilung der Streitsache nach.
 Art. 368
 Zulässigkeit
 Das Begehren um Neues Recht ist in folgenden Fällen zulässig:
-
 1. wenn der Gesuchsteller Beweismittel, die zur Erwahrung erheblicher Tatsachen dienen, erst seit
 der Ausfällung des Endurteils entdeckt oder zur Hand gebracht hat;
 2. wenn seit der Beurteilung der Sache neue erhebliche Tatsachen dem Gesuchsteller bekannt
@@ -3180,6 +3228,7 @@ angefochtenen Urteils mitgewirkt hat. [Fassung vom 14. 3. 1995]
 2 Der Gesuchsteller hat auf Begehren seines Gegners glaubhaft zu machen, dass er die neuen
 
 Beweismittel und Tatsachen während der Prozessverhandlung nicht gekannt habe oder nicht habe zur
+
 Hand bringen können.
 3 Neue zur Erwahrung erheblicher Tatsachen angerufene Zeugen sind vor dem Entscheide abzuhören.
 4 Der Entscheid ist weiterziehbar, wenn der alte Streit es gewesen ist.
@@ -3204,7 +3253,6 @@ Gegen eine Gerichtsperson kann Beschwerde geführt werden:
 1. wenn sich eine Gerichtsperson weigert, eine ihr nach Gesetz obliegende Amtshandlung
 vorzunehmen oder deren Vornahme unbefugt verzögert;
 2. wegen ungerechtfertigter Einstellung eines Prozesses (Art. 96);
-
 3. wenn eine Gerichtsperson die ihr anvertraute Amtsgewalt zur Vornahme einer ihr nach dem
 Gesetz nicht zustehenden Amtshandlung missbraucht;
 4. wegen ungebührlicher Behandlung der Parteien oder dritter Personen von Seite der
@@ -3224,14 +3272,15 @@ Grossen Rate einzureichen, welcher darüber entscheidet.
 von der Aufsichtskammer des Obergerichts beurteilt. [Fassung vom 14. 3. 1995]
 Art. 377
 Verfahren
-Die zum Entscheide zuständige Behörde holt einen Bericht der angegriffenen Gerichtsstelle ein, sofern die
-Beschwerde nicht von vornherein als unbegründet erscheint. Sie kann auch die Gegenpartei zu
+Die zum Entscheide zuständige Behörde holt einen Bericht der angegriffenen Gerichtsstelle ein, sofern
+die Beschwerde nicht von vornherein als unbegründet erscheint. Sie kann auch die Gegenpartei zu
 Gegenbemerkungen veranlassen, wofür eine Frist von höchstens zehn Tagen zu bestimmen ist.
 Art. 378
 Untersuchung der Beschwerde und Entscheid
 Die Behörde ordnet, soweit Tatsachen bestritten sind, eine amtliche Untersuchung an und entscheidet
 über die Anträge des Beschwerdeführers ohne Parteiverhandlung. Wird die Beschwerde begründet
 befunden, so hebt die Beschwerdeinstanz allfällig gesetzwidrige Amtshandlungen auf; sie ist berechtigt,
+
 der Gerichtsperson, gegen welche sich die Beschwerde richtet, bindende Weisungen zu erteilen. [Fassung
 vom 22. 11. 1989]
 
@@ -3261,7 +3310,6 @@ Gerichtspräsident kompetent. Die Vorschriften über das summarische Verfahren (
 sinngemäss anwendbar.
 Art. 381–396
 ... [Aufgehoben am 5. 2. 1973]
-
 VI. Abschnitt: Zwangsvollstreckung
 Titel I: Allgemeine Bestimmungen
 Art. 397
@@ -3291,6 +3339,7 @@ Massnahmen werden unter Vorbehalt von Sonderbestimmungen dieser Kantone oder des
 bernische Urteile vollstreckt, wenn sie nach dem Recht des betreffenden Kantons oder des Bundes
 vollstreckbar sind. Artikel 397 Absätze 2 bis 4 finden entsprechend Anwendung.
 Art. 399 [Fassung vom 14. 3. 1995]
+
 Geldschulden und Kautionsansprüche [Fassung vom 14. 3. 1995]
 Ist eine Partei zur Bezahlung einer Geldsumme oder zur Kautionsleistung verurteilt, so richtet sich die
 Zwangsvollstreckung nach den Vorschriften des Bundesgesetzes über Schuldbetreibung und Konkurs [SR
@@ -3318,7 +3367,6 @@ c Appellation
 
 Einspruch gemäss Artikel 409 Ziffer 2 vorbringen.
 Art. 400c [Eingefügt am 14. 3. 1995]
-
 d Appellationsfrist
 1 Die Appellationsfrist beträgt einen Monat.
 2 Hat der Appellant seinen Wohnsitz im Ausland, so beträgt die Frist zwei Monate.
@@ -3348,6 +3396,7 @@ Feststellung der Anerkennung
 1 Jede Partei, welche die Anerkennung einer ausländischen Entscheidung geltend macht, kann die
 
 Feststellung der Anerkennung verlangen, wenn sie ein Interesse an der sofortigen Feststellung hat.
+
 2 Über das Gesuch entscheidet der Appellationshof. Bestimmt sich die Anerkennung nach Artikel 26 ff.
 
 des Lugano-Übereinkommens, entscheidet darüber der Gerichtspräsident im Verfahren der Artikel 400 ff.
@@ -3363,12 +3412,12 @@ Vollstreckung sich ergebenden Streitigkeiten und bestimmt die Höhe des gemäss 
 verlangten Schadenersatzes. Eine Appellation ist nur zulässig, wenn gegen die Vollstreckung selbst nach
 Artikel 409 Einspruch erhoben wird und die Hauptsache appellabel war oder wenn der streitige
 Schadenersatz den Betrag von 8000 Franken erreicht.
-Art. 403 [Fassung vom 6. 10. 1940]
+Art. 403
 Unterlassung einer Handlung
-1 Die Widerhandlung gegen ein auf Unterlassung lautendes Urteil wird, auf Antrag der Gegenpartei,
+1 Die Widerhandlung gegen ein auf Unterlassung lautendes Urteil wird auf Antrag der Gegenpartei mit
 
-bestraft mit Busse bis 5000 Franken, womit Haft oder in schweren Fällen Gefängnis bis zu einem Jahre
-verbunden werden kann. Diese Strafen sind im Urteil ausdrücklich anzudrohen.
+Busse bestraft. In schweren Fällen kann damit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe
+verbunden werden. Diese Strafen sind im Urteil ausdrücklich anzudrohen. [Fassung vom 14. 12. 2004]
 2 Bei der Ausfällung des Strafurteils hat der Strafrichter zugleich den Betrag des dem Obsiegenden zu
 
 leistenden Schadenersatzes festzusetzen. [Fassung vom 22. 11. 1989]
@@ -3377,7 +3426,6 @@ Verurteilung zu einem Tun
 1 Das zu einem Tun verurteilende Erkenntnis enthält zugleich die Bestimmung einer Frist, binnen welcher
 
 der Verurteilte seine Verbindlichkeit zu erfüllen hat. Die Nichterfüllung binnen der gesetzten Frist berechtigt
-
 die Obsiegenden, entweder beim Richter die Vornahme der Handlung durch einen Dritten, falls dies
 möglich ist, nebst Schadenersatz oder Schadenersatz allein zu beantragen.
 2 Verfügt der Richter die Vornahme der Handlung durch einen Dritten, so beauftragt er damit eine hiezu
@@ -3410,6 +3458,7 @@ kann dieser, wenn nötig, polizeiliche Hilfe beiziehen. [Fassung vom 22. 11. 198
 
 Art. 407 [Fassung vom 10. 2. 1952]
 Abgabe einer Willenserklärung
+
 Ist der Beklagte zur Abgabe einer Willenserklärung verurteilt, so wird die Erklärung durch das Urteil
 ersetzt. Ist sie von einer Bedingung oder Gegenleistung abhängig, so tritt diese Wirkung mit der
 Feststellung gemäss Artikel 397 Absatz 2 ein.
@@ -3432,7 +3481,6 @@ Beweismittel und unter Beilegung der in Händen des Einsprechers befindlichen Ur
 Art. 411
 Verfahren
 1 Für das weitere Verfahren sind die Bestimmungen über das summarische Verfahren massgebend.
-
 2 Im Falle des Artikels 409 Ziffer 2 sind jedoch als Beweismittel nur Urkundenbeweis und Parteiverhör
 
 zulässig.
@@ -3456,6 +3504,7 @@ Fortdauer alter Gesetzesbestimmungen [Fassung vom 22. 11. 1989]
 Art. 416
 ... [Aufgehoben am 22. 11. 1989]
 Art. 417
+
 ... [Aufgehoben am 22. 11. 1989]
 Art. 418
 ... [Aufgehoben am 22. 11. 1989]
@@ -3492,7 +3541,6 @@ findet auf das Verfahren vor Handelsgericht Anwendung.
 Art. 420
 ... [Aufgehoben am 6. 2. 1984]
 Art. 421
-
 ... [Aufgehoben am 22. 11. 1989]
 Bern, 6. März 1918
 Im Namen des Grossen Rates
@@ -3517,6 +3565,7 @@ betreffend die Einführung des Schweizerischen Strafgesetzbuches, GS V/637 (Art.
 4.5.1969 G
 über die Berufsbildung, GS 1969/134 (Art. 87 Abs. 3 Buchst. e), in Kraft am 1. 1. 1970
 12.9.1971 G
+
 GS 1971/273, in Kraft am 1. 10. 1971
 12.9.1971 G
 über die Verwaltungsrechtspflege, GS 1971/281 (Art. 2 Ziff. 1), in Kraft am 1. 1. 1972
@@ -3542,7 +3591,6 @@ GS 1986/117, in Kraft am 1. 1. 1987
 über das landwirtschaftliche Bodenrecht, GS 1987/6 (Art. 63), in Kraft am 1. 7. 1987
 23.5.1989 G
 über die Verwaltungsrechtspflege (Art. 137 Ziff. 6), in Kraft am 1. 1. 1990
-
 22.11.1989 G
 GS 1990/38, in Kraft am 1. 1. 1991 [RRB Nr. 3269 vom 12. 9. 1990]
 10.11.1993 V
@@ -3580,6 +3628,7 @@ Rechts.
 19.3.1996 EG
 zum BG über Schuldbetreibung und Konkurs, BAG 96–62 (II.), in Kraft am 1. 1. 1997
 Übergangsbestimmungen
+
 Die neuen Vorschriften sind mit ihrem Inkrafttreten auf die hängigen Verfahren anwendbar, soweit sie mit
 ihnen vereinbar sind. Für die Länge von Fristen, die vor dem Inkrafttreten dieser Gesetzesänderung zu
 laufen begonnen haben, gilt das bisherige Recht.
@@ -3594,3 +3643,9 @@ Hängige Appellationen gemäss Artikel 27 Absatz 2, 2. Satz der Verordnung vom 2
 betreffend die Einführung der Änderung des Schweizerischen Zivilgesetzbuches vom 26. Juni 1998
 (Personenstand, Eheschliessung, Scheidung, Kindesrecht, Verwandtenunterstützungspflicht, Heimstätten,
 Vormundschaft, Ehevermittlung) werden nach den bisherigen Bestimmungen erledigt.
+14.12.2004 G
+über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
+8.9.2005 G
+BAG 06–39, in Kraft am 1. 1. 2007
+28.3.2006 G
+Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
