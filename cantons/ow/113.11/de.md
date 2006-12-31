@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "113.11"
 title: "Einwohnerkontrollverordnung"
 lang: "de"
-version: "1997-02-01"
-source: "https://www.lexfind.ch/tolv/66250/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/66251/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12857"
 format: "pdf"
 ---
@@ -53,10 +53,8 @@ Art. 4
 Niederlassungs- und Aufenthaltsausweis
 
 1
-
 Der Niederlassungsausweis bescheinigt, dass die Person in der
 betreffenden Einwohnergemeinde niedergelassen ist, der Aufenthaltsausweis bescheinigt den Aufenthalt.
-
 2
 
 Die Gültigkeit des Aufenthaltsausweises ist zu befristen.
@@ -66,11 +64,9 @@ Art. 5
 Interimsausweis
 
 1
-
 Mit dem Interimsausweis wird Personen, die sich vorübergehend in einer
 andern Gemeinde aufhalten wollen, auf deren Verlangen bestätigt, dass sie
 in der betreffenden Einwohnergemeinde niedergelassen sind.
-
 2
 
 Die Gültigkeit des Interimsausweises ist zu befristen.
@@ -85,7 +81,6 @@ Grundsatz
 Wer in eine Einwohnergemeinde zuzieht, innerhalb dieser Gemeinde
 umzieht oder die Konfession ändert, hat dies innert acht Tagen der
 Einwohnerkontrollstelle zu melden.
-
 2
 3
 
@@ -125,19 +120,16 @@ wurde,
 b. Unmündige, die bei ihren Eltern oder einem Elternteil leben und das
 gleiche Bürgerrecht sowie den gleichen Familiennamen wie diese
 besitzen.
-
 3
-
 Die Einwohnergemeinde bestätigt die Hinterlegung im Niederlassungsausweis.
+
 Art. 9
 
 b. Interimsausweis
 
 1
-
 Aufenthalterinnen und Aufenthalter haben den Interimsausweis zu
 hinterlegen.
-
 2
 
 Die Einwohnergemeinde bestätigt die Hinterlegung im Aufenthaltsausweis.
@@ -161,7 +153,6 @@ d. Rückgabe
 
 Wer aus einer Gemeinde wegzieht, hat Anspruch auf Rückgabe der
 hinterlegten Schriften.
-
 2
 
 Die Schriftensperre im Strafverfahren bleibt vorbehalten.
@@ -218,7 +209,6 @@ f. bisheriger Niederlassungs- oder Aufenthaltsort,
 g. Versicherung für die obligatorische Krankenversicherung,
 h. Grundeigentum,
 i. Wehrpflicht oder Schutzdienstpflicht.
-
 2
 
 Für Familien ist das Familienbüchlein oder ein Familienschein vorzulegen.
@@ -235,7 +225,6 @@ und die Polizei, sind gegenüber den Einwohnerkontrollstellen zur
 unentgeltlichen Rechts- und Amtshilfe verpflichtet. Sie erstatten die
 Meldungen, die zur lückenlosen Führung der Einwohnerkontrolle erforderlich
 sind.
-
 2
 
 Die Daten der Einwohnerkontrolle stehen unentgeltlich für die
@@ -251,12 +240,10 @@ Gebühren
 
 Für Bescheinigungen, Ausweise und andere Verrichtungen der
 Einwohnergemeinden werden Gebühren bis höchstens Fr. 500.– erhoben.
-
 2
 
 Der Regierungsrat erlässt nach Anhören der Einwohnergemeinden einen
 Gebührentarif 5.
-
 Art. 17
 1
 
@@ -264,7 +251,7 @@ Strafbestimmungen
 
 Wer vorsätzlich oder fahrlässig gegen diese Verordnung oder darauf
 gestützte Verfügungen oder Ausführungsbestimmungen verstösst, wird mit
-Haft oder Busse bestraft.
+Busse bestraft.6
 
 Einwohnerkontrollverordnung
 
@@ -284,7 +271,6 @@ Rechtsmittel
 Gegen Verfügungen und Entscheide der Einwohnerkontrolle kann innert
 20 Tagen schriftlich und begründet beim Einwohnergemeinderat
 Beschwerde erhoben werden.
-
 2
 
 Verfügungen und Entscheide des Einwohnergemeinderates können innert
@@ -325,9 +311,7 @@ b. das empfangende Organ glaubhaft macht, dass es die Personendaten
 zur Erfüllung seiner öffentlichen Aufgaben benötigt, oder
 c. die betroffene Person im Einzelfall eingewilligt hat oder die Einwilligung
 nach den Umständen vorausgesetzt werden darf.
-
 2
-
 Unter
 Vorbehalt
 besonderer
@@ -343,16 +327,13 @@ betroffene Person die Einwilligung verweigert, um ihr die Durchsetzung
 von Rechtsansprüchen oder die Wahrnehmung anderer schutzwürdiger
 Interessen zu verwehren; der betroffenen Person ist vorher, nach
 Möglichkeit, Gelegenheit zur Stellungnahme zu geben.
-
 3
 
 Zudem kann die Einwohnerkontrolle einer privaten Person oder
 Organisation im Einzelfall auf Anfrage hin Name, Vorname, Geschlecht,
 Adresse, Beruf, Geburtsdatum sowie die Wohnortsanmeldung und -abmeldung einer Person bekanntgeben, wenn ein berechtigtes Interesse
 glaubhaft gemacht wird.
-
 4
-
 Der Einwohnergemeinderat kann die Bekanntgabe von Personendaten für
 Adressbücher und ähnliche Nachschlagewerke bewilligen.
 
@@ -372,19 +353,20 @@ Aufhebung bisherigen Rechts
 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 a. Art. 1 bis 13, Art. 18 Abs. 1 und 3, Art. 20 Abs. 1 sowie Art. 21 und 22 der
 Verordnung über Einwohnerkontrolle, Niederlassung und Aufenthalt vom
-19. Dezember 19746;
+19. Dezember 19747;
 b. die Vollziehungsverordnung zum Bundesgesetz betreffend die
 zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter vom
-21. April 18927.
+21. April 18928.
 Art. 23
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt nach der Genehmigung durch den Bundesrat8,
-wann diese Verordnung in Kraft tritt.9 Sie unterliegt dem fakultativen
+Der Regierungsrat bestimmt nach der Genehmigung durch den Bundesrat9,
+wann diese Verordnung in Kraft tritt.10 Sie unterliegt dem fakultativen
 Referendum.
 
 1
+
 2
 3
 4
@@ -393,13 +375,17 @@ Referendum.
 7
 8
 9
+10
 
-LB XXIV, 121
-LB XIII, 1
+LB XXIV, 121; geändert durch das Einführungsgesetz zur Änderung des
+Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom
+14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896)
+GDB 101
 Art. 1 Verordnung über den Heimatschein, SR 143.12
 Art. 12 Verordnung über die schweizerische Identitätskarte, SR 143.3
 Ausführungsbestimmungen über die Gebühren für die Einwohnerkontrolle vom
-20. Dezember 1994 (LB XXIII, 303)
+20. Dezember 1994 (GDB 113.123)
+Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 1.)
 LB XV, 120, und XX, 236
 LB III, 32
 Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 25. März 1997
