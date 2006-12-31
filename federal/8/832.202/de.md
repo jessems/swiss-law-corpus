@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/38_38_38"
 title: "Verordnung vom 20. Dezember 1982 über die Unfallversicherung (UVV)"
 short: "UVV"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 832.202
 
 (UVV)
-vom 20. Dezember 1982 (Stand am 6. Dezember 2005)
+vom 20. Dezember 1982 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -172,7 +172,7 @@ Arbeitsverhältnis bleibt und diesem gegenüber einen Lohnanspruch hat. Die Weit
 17
 18
 
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Fassung des zweiten Satzes gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 
@@ -2731,19 +2731,19 @@ Art. 130133
 Art. 131134
 Art. 132135
 
-Verwaltungsgerichtsbeschwerde durch das Bundesamt
+Beschwerde durch das Bundesamt
 
 1 Die
 
 kantonalen Schiedsgerichte nach Artikel 57 des Gesetzes, die kantonalen
-Versicherungsgerichte nach Artikel 57 ATSG und die eidgenössische Rekurskommission für die Unfallversicherung nach Artikel 109 des Gesetzes stellen ihre Entscheide auch dem Bundesamt zu.136
+Versicherungsgerichte nach Artikel 57 ATSG und das Bundesverwaltungsgericht bei
+Beschwerden nach Artikel 109 des Gesetzes stellen ihre Entscheide auch dem Bundesamt zu.
 
-2 Das Bundesamt kann die Entscheide der kantonalen Schiedsgerichte, der kantona-
+2 Das Bundesamt ist berechtigt, gegen Entscheide der kantonalen Schiedsgerichte,
+der kantonalen Versicherungsgerichte und des Bundesverwaltungsgerichts
+Beschwerde beim Bundesgericht zu erheben.
 
-len Versicherungsgerichte und der eidgenössischen Rekurskommission für die
-Unfallversicherung durch Verwaltungsgerichtsbeschwerde an das Eidgenössische
-Versicherungsgericht weiterziehen.
-Art. 133137
+Art. 133136
 
 Neunter Titel: Freiwillige Versicherung
 Art. 134
@@ -2758,7 +2758,8 @@ nehmer tätig ist.
 lige Versicherung neu zu begründen, wenn sie unmittelbar zuvor während eines Jahres obligatorisch versichert waren.
 3 Der Versicherer kann in begründeten Fällen, namentlich bei bestehenden erheb-
 
-lichen und dauernden Gesundheitsschädigungen sowie bei Vorliegen einer besonderen Gefährdung im Sinne von Artikel 78 Absatz 2 der Verordnung vom 19. Dezember 1983138 über die Unfallverhütung, den Abschluss der Versicherung ablehnen.139
+lichen und dauernden Gesundheitsschädigungen sowie bei Vorliegen einer besonderen Gefährdung im Sinne von Artikel 78 Absatz 2 der Verordnung vom 19. Dezember 1983137 über die Unfallverhütung, den Abschluss der Versicherung ablehnen.138
+
 132
 133
 134
@@ -2767,13 +2768,13 @@ lichen und dauernden Gesundheitsschädigungen sowie bei Vorliegen einer besonder
 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3914).
 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3914).
 Aufgehoben durch Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
-Fassung gemäss Ziff. I der V vom 26. Okt. 1994, in Kraft seit 1. Jan. 1995
-(AS 1994 2483).
-136 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3914).
-137 Aufgehoben durch Anhang 3 Ziff. 17 der V vom 3. Febr. 1993 über Organisation und
+Fassung gemäss Ziff. II 97 der V vom 8. Nov. 2006 über die Anpassung von
+Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege,
+in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+136 Aufgehoben durch Anhang 3 Ziff. 17 der V vom 3. Febr. 1993 über Organisation und
 Verfahren eidgenössischer Rekurs- und Schiedskommissionen (SR 173.31).
-138 SR 832.30
+137 SR 832.30
+138 Eingefügt durch Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 
 43
 
@@ -2826,7 +2827,7 @@ keit bis zu drei Monaten fortbesteht.
 
 Vertrag festzusetzenden Kündigungsfrist von höchstens drei Monaten jeweils auf
 das Ende eines Versicherungsjahres kündigen. Die gleiche Möglichkeit steht dem
-Versicherer zu. In diesem Fall ist die Kündigung schriftlich zu begründen.140
+Versicherer zu. In diesem Fall ist die Kündigung schriftlich zu begründen.139
 4 Der Versicherer kann den Versicherten, der trotz schriftlicher Mahnung die Prämie
 
 nicht bezahlt oder bei Abschluss des Vertrages oder über einen Unfall unwahre
@@ -2839,12 +2840,11 @@ Die Prämien und Geldleistungen werden im Rahmen von Artikel 22 Absatz 1 nach
 dem versicherten Verdienst bemessen, der bei Vertragsabschluss vereinbart wird und
 jeweils auf Beginn eines Kalenderjahres angepasst werden kann. Dieser Verdienst
 darf bei Selbständigerwerbenden nicht weniger als die Hälfte und bei Familiengliedern nicht weniger als ein Drittel des Höchstbetrages des versicherten Verdienstes betragen.
+
 139
-140
 
 44
 
-Eingefügt durch Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 
 832.202
@@ -2874,31 +2874,31 @@ Zehnter Titel: Schlussbestimmungen
 Art. 141
 Es werden aufgehoben:
 
+140
 141
 142
 143
 144
-145
 
 a.
 
-die Verordnung I vom 25. März 1916141 über die Unfallversicherung;
+die Verordnung I vom 25. März 1916140 über die Unfallversicherung;
 
 b.
 
-die Verordnung II vom 3. Dezember 1917142 über die Unfallversicherung;
+die Verordnung II vom 3. Dezember 1917141 über die Unfallversicherung;
 
 c.
 
-die Verordnung vom 17. Dezember 1973143 über Berufskrankheiten;
+die Verordnung vom 17. Dezember 1973142 über Berufskrankheiten;
 
 d.
 
-die Verordnung vom 9. März 1954144 über die Versicherung der Betriebsunfälle und die Unfallverhütung in der Landwirtschaft;
+die Verordnung vom 9. März 1954143 über die Versicherung der Betriebsunfälle und die Unfallverhütung in der Landwirtschaft;
 
 e.
 
-die Verordnung vom 23. Dezember 1966145 über die Aufhebung von
+die Verordnung vom 23. Dezember 1966144 über die Aufhebung von
 Beschränkungen der Vertragsfreiheit bei kantonalen obligatorischen Unfallversicherungen.
 
 [BS 8 352; AS 1952 900 Art. 3, 1953 1314, 1957 999, 1960 1660 Art. 29 Abs. 1]
@@ -2914,12 +2914,12 @@ Beschränkungen der Vertragsfreiheit bei kantonalen obligatorischen Unfallversic
 Unfallversicherung
 
 2. Kapitel: Änderung von Verordnungen
-Art. 142146
+Art. 142145
 Art. 143
 
 Verordnung über die Alters- und Hinterlassenenversicherung
 
-Die Verordnung vom 31. Oktober 1947147 über die Alters- und Hinterlassenenversicherung wird wie folgt geändert:
+Die Verordnung vom 31. Oktober 1947146 über die Alters- und Hinterlassenenversicherung wird wie folgt geändert:
 Art. 6 Abs. 2 Bst. f
 ...
 Art. 49 Abs. 1–3
@@ -2937,18 +2937,18 @@ Art. 144
 
 Verordnung über die Invalidenversicherung
 
-Die Verordnung vom 17. Januar 1961148 über die Invalidenversicherung wird wie
+Die Verordnung vom 17. Januar 1961147 über die Invalidenversicherung wird wie
 folgt geändert:
 F. Das Verhältnis zur Unfallversicherung und zur Militärversicherung
 Art. 39bis
 ...
-Art. 66149
+Art. 66148
 ...
 
+145
 146
 147
 148
-149
 
 46
 
@@ -2961,7 +2961,7 @@ Dieser Art. hat heute eine neue Fassung.
 
 Verordnung
 
-Art. 76 Abs. 1 Bst. e150
+Art. 76 Abs. 1 Bst. e149
 ...
 
 3. Kapitel: Übergangsbestimmungen
@@ -2970,7 +2970,7 @@ Art. 145
 Versicherungsleistungen für Berufskrankheiten
 
 Für die in Anhang 1 aufgeführten Krankheiten, die nach der Verordnung vom
-17. Dezember 1973151 über Berufskrankheiten keinen Anspruch begründeten, werden Versicherungsleistungen ab dem Inkrafttreten dieser Verordnung ausgerichtet.
+17. Dezember 1973150 über Berufskrankheiten keinen Anspruch begründeten, werden Versicherungsleistungen ab dem Inkrafttreten dieser Verordnung ausgerichtet.
 Art. 146
 
 Teuerungszulagen
@@ -2998,7 +2998,7 @@ auf das Rücktrittsrecht aufmerksam zu machen.
 Versicherungsverträgen, die neben andern Risiken auch das Unfallrisiko
 decken, kann der Rücktritt gemäss Absatz 2 mit Bezug auf das Unfallrisiko erklärt
 werden, sofern es sich nicht um Lebensversicherungen handelt.
-Art. 147a152
+Art. 147a151
 
 Übergangsbestimmung zur Änderung vom 15. Dezember 1997
 
@@ -3006,9 +3006,9 @@ Versicherungsleistungen für Unfälle, die sich vor Inkrafttreten dieser Änderu
 ereignet haben, und Berufskrankheiten, die vor diesem Zeitpunkt ausgebrochen sind,
 werden nach bisherigem Recht gewährt.
 
+149
 150
 151
-152
 
 Dieser Art. hat heute eine neue Fassung.
 [AS 1974 47]
@@ -3024,18 +3024,18 @@ Unfallversicherung
 Art. 148
 Diese Verordnung tritt am 1. Januar 1984 in Kraft.
 
-Schlussbestimmungen der Änderung vom 9. Dezember 1996153
+Schlussbestimmungen der Änderung vom 9. Dezember 1996152
 1 Für Komplementärrenten im Sinne der Artikel 20 Absatz 2 und 31 Absatz 4 des
 
 Gesetzes, die vor Inkrafttreten der vorliegenden Änderung festgesetzt wurden, gilt
 das bisherige Recht.
 2 Werden laufende Renten der AHV oder der IV nach den Übergangsbestimmungen
 
-der 10. AHV-Revision154 durch Altersrenten oder Invalidenrenten nach neuem
+der 10. AHV-Revision153 durch Altersrenten oder Invalidenrenten nach neuem
 Recht ersetzt, so erfolgt keine Neuberechnung der Komplementärrenten.
 
+152
 153
-154
 
 48
 
@@ -3046,7 +3046,7 @@ SR 831.10
 
 Verordnung
 
-Anhang 1155
+Anhang 1154
 (Art. 14 und 77 Bst. b)
 
 Berufskrankheiten
@@ -3096,7 +3096,7 @@ Cyan und seine Verbindungen
 Diazomethan
 Dimethylformamid
 Dioxan
-155
+154
 
 Epoxidharze
 Essigsäure
@@ -3287,7 +3287,7 @@ tropischen/subtropischen Gebieten
 
 Unfallversicherung
 
-Anhang 2156
+Anhang 2155
 (Art. 25 Abs. 1)
 
 Taggeld-Berechnung
@@ -3394,7 +3394,7 @@ Familienzulagen pro Monat
 13. Monatslohn 8,33 %
 Arbeitszeit: 45 Stunden pro Woche
 
-156
+155
 
 43 800.—
 3 650.—
@@ -3408,7 +3408,7 @@ __________
 
 Verordnung
 
-Anhang 3157
+Anhang 3156
 (Art. 36 Abs. 2)
 
 Bemessung der Integritätsentschädigung
@@ -3494,7 +3494,7 @@ Paraplegie
 
 Tetraplegie
 
-157
+156
 
 40
 50
