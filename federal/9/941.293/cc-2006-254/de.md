@@ -4,8 +4,8 @@ sr: "941.293"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/254"
 title: "Eichstellenverordnung vom 15. Februar 2006"
 lang: "de"
-version: "2006-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/254/20061030/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-254-20061030-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/254/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-254-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ Eichstellenverordnung
 
 941.293
 
-vom 15. Februar 2006 (Stand am 2. Mai 2006)
+vom 15. Februar 2006 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 16 Absatz 2 des Bundesgesetzes vom 9. Juni 19771
@@ -164,8 +164,6 @@ setzungen erfüllt sind, kann sie stillschweigend um jeweils höchstens fünf Ja
 verlängert werden.
 4 Die Ermächtigung kann jederzeit mit einer Frist von einem Jahr gekündigt werden.
 5 Das Bundesamt passt die Ermächtigung den sich ändernden Gegebenheiten an.
-6 Es sistiert oder entzieht die Ermächtigung, wenn die Voraussetzungen nicht mehr
-erfüllt sind oder Vorschriften nicht eingehalten werden.
 
 3
 
@@ -177,6 +175,8 @@ Eichstellenverordnung
 
 941.293
 
+6 Es sistiert oder entzieht die Ermächtigung, wenn die Voraussetzungen nicht mehr
+erfüllt sind oder Vorschriften nicht eingehalten werden.
 7 Die Erteilung und der Entzug der Ermächtigung werden im Bundesblatt veröffent-
 
 licht.
@@ -226,20 +226,20 @@ Grundlagen und technischen Normen kennen.
 2 Der Leiter oder die Leiterin und das Personal der Eichstelle müssen die Aufgaben
 
 zuverlässig und mit der erforderlichen Sachkenntnis durchführen.
+
+3
+
+941.293
 Art. 9
+
+Handel
 
 Berufsgeheimnis
 
 Der Leiter oder die Leiterin und das Personal der Eichstelle sind ausser gegenüber
 dem Bundesamt in Bezug auf alle Informationen, von denen sie bei der Durchführung
 ihrer Aufgaben im Rahmen dieser Verordnung Kenntnis erhalten, an das Berufsgeheimnis gebunden.
-
-3
-
-941.293
 Art. 10
-
-Handel
 
 Auftrag zur Durchführung der nachträglichen Kontrolle
 (Marktüberwachung) und der Nachschau
@@ -276,14 +276,27 @@ Rechtsmittel
 1 Gegen Verfügungen der Eichstellen können Betroffene innert 30 Tagen seit Eröff-
 
 nung bei der Eichstelle Einsprache erheben.
-2 Einspracheentscheide unterliegen der Beschwerde an das Eidgenössische Justiz-
+2 Das Beschwerdeverfahren gegen Einspracheentscheide richtet sich nach den all-
 
-und Polizeidepartement. Die Bestimmungen der Bundesrechtspflege sind anwendbar.
+gemeinen Bestimmungen über die Bundesrechtspflege.4
+
+4
+
+4
+
+Fassung gemäss Ziff. II 107 der V vom 8. Nov. 2006 über die Anpassung von
+Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit
+1. Jan. 2007 (AS 2006 4705).
+
+Eichstellenverordnung
+
 Art. 13
+
+941.293
 
 Aufhebung bisherigen Rechts
 
-Die Eichstellenverordnung vom 25. Juni 19804 wird aufgehoben.
+Die Eichstellenverordnung vom 25. Juni 19805 wird aufgehoben.
 Art. 14
 
 Übergangsbestimmungen
@@ -295,22 +308,15 @@ gültig.
 2 Falls die Voraussetzungen erfüllt sind, kann die Ermächtigung innerhalb der Frist
 
 nach Absatz 1 den vorliegenden Bestimmungen angepasst werden.
-
-4
-
-4
-
-[AS 1980 932, 1983 1055 Art. 4 Bst. f, 1997 2761]
-
-Eichstellenverordnung
-
 Art. 15
-
-941.293
 
 Inkrafttreten
 
 Diese Verordnung tritt am 30. Oktober 2006 in Kraft.
+
+5
+
+[AS 1980 932, 1983 1055 Art. 4 Bst. f, 1997 2761]
 
 5
 
