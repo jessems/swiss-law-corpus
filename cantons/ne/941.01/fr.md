@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.01"
 title: "Loi sur la police du commerce"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/62438/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/62439/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11801"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la police du commerce (LPCom)
 
 Etat au
 er
-1 janvier 2004
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 26 août 1987, et d'une commission
@@ -355,13 +355,17 @@ un établissement public, ou un autre lieu accessible au public;
 j) pour exercer toute autre activité commerciale lorsque des dispositions
 spéciales le prévoient;
 k) pour exercer professionnellement une activité de traiteur.
+1
 
 Conditions
 personnelles
 
 Art. 29
 
-1
+Durée
+
+Art. 30 1L'autorisation est en principe délivrée pour une durée de quatre ans
+commençant au début de la période administrative cantonale.
 
 L'autorisation ne peut être délivrée qu'à une personne physique.
 
@@ -369,10 +373,6 @@ L'autorisation ne peut être délivrée qu'à une personne physique.
 
 Elle est personnelle et incessible.
 
-Durée
-
-Art. 30 1L'autorisation est en principe délivrée pour une durée de quatre ans
-commençant au début de la période administrative cantonale.
 2
 
 L'autorisation délivrée au cours d'une telle période est valable jusqu'à la fin de
@@ -773,8 +773,6 @@ l'autorisation
 
 Art. 58
 
-1
-
 Peuvent être installés et exploités sans autorisation:
 
 a) les distributeurs de timbres-poste et de billets ou autres titres de transport
@@ -782,6 +780,8 @@ public;
 4)
 
 10
+
+1
 
 Teneur selon L du 24 octobre 2000 (FO 2000 N° 84)
 
@@ -1014,7 +1014,6 @@ a) visite des lieux
 
 Art. 83 Dans la mesure nécessaire à l'exécution de la présente loi, les
 représentants de l'autorité compétente ont accès aux locaux affectés à
-
 8)
 9)
 
@@ -1083,12 +1082,6 @@ procédure et les voies de droit sont régies par la loi sur la procédure et la
 juridiction administratives, du 27 juin 197910), et la loi sur l'organisation du
 Conseil d'Etat et de l'administration cantonale, du 22 mars 198311).
 
-CHAPITRE 6
-Dispositions pénales
-Contraventions
-
-Art. 90 1Les infractions à la présente loi et à ses dispositions d'exécution sont
-punies des arrêts ou de l'amende.
 10)
 11)
 
@@ -1098,6 +1091,12 @@ RSN 152.130
 RSN 152.100
 
 941.01
+CHAPITRE 6
+Dispositions pénales
+Contraventions
+
+Art. 9012) 1Les infractions à la présente loi et à ses dispositions d'exécution
+sont punies de l'amende.
 2
 
 Sont passibles des mêmes peines:
@@ -1167,6 +1166,13 @@ communal.
 Si l'administration cantonale ou le Conseil communal en font la demande, le
 dossier doit leur être soumis.
 
+12)
+
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+
+15
+
+941.01
 CHAPITRE 7
 Dispositions transitoires et finales
 Dispositions
@@ -1181,9 +1187,6 @@ exigences.
 
 S'ils n'y satisfont pas, ils ont une année pour s'adapter.
 
-15
-
-941.01
 b) activités
 nouvellement
 réglementées
@@ -1204,21 +1207,21 @@ police du commerce demeurent en vigueur jusqu'à leur remplacement par de
 nouvelles dispositions.
 
 Dispositions
-Art. 98 L'article 53 de la loi sur le cinéma, du 7 juin 196612), est abrogé et
+Art. 98 L'article 53 de la loi sur le cinéma, du 7 juin 196613), est abrogé et
 modifiées
 remplacé par la disposition suivante:
 a) loi sur le cinéma
 
-Art. 5313)
+Art. 5314)
 b) loi sur la
 protection des
 monuments et
 des sites
 
 Art. 99 Les articles 14 et 15 de la loi sur la protection des monuments et des
-sites, du 26 octobre 196414), sont abrogés et remplacés par les dispositions
+sites, du 26 octobre 196415), sont abrogés et remplacés par les dispositions
 suivantes:
-Art. 14 et 1515)
+Art. 14 et 1516)
 
 c) loi
 d'organisation
@@ -1226,66 +1229,59 @@ judiciaire
 neuchâteloise
 
 Art. 100 L'article 9 de la loi d'organisation judiciaire neuchâteloise (OJN), du
-27 juin 197916), est abrogé et remplacé par la disposition suivante:
-Art. 917)
+27 juin 197917), est abrogé et remplacé par la disposition suivante:
+Art. 918)
 
 Abrogation du droit Art. 101
 antérieur
 
 Sont abrogés dès l'entrée en vigueur de la présente loi:
 
-a) la loi sur les prêteurs sur gage et les fripiers, du 15 février 188318);
+a) la loi sur les prêteurs sur gage et les fripiers, du 15 février 188319);
 b) le décret concernant un article additionnel à la loi sur les prêteurs sur gage
-et les fripiers, du 2 novembre 189219);
+et les fripiers, du 2 novembre 189220);
 
-c) l'article 103 de la loi concernant l'introduction du code civil suisse, du 22
-mars 191020);
-d) l'article 26 de la loi pour l'exécution de la loi fédérale sur la poursuite pour
-dettes et la faillite, du 22 mars 191021);
-e) la loi sur l'exercice des professions ambulantes, du 13 avril 193722);
-
-12)
+13)
 
 RLN III 734; actuellement L du 28 janvier 2003 (RSN 933.40)
 Texte inséré dans ladite loi
-14)
-Abrogée; actuellement L du 27 mars 1995 (RSN 461.30)
 15)
-Texte inséré dans ladite loi
+Abrogée; actuellement L du 27 mars 1995 (RSN 461.30)
 16)
-RSN 161.1
-17)
 Texte inséré dans ladite loi
+17)
+RSN 161.1
 18)
-RLN I 58
+Texte inséré dans ladite loi
 19)
-RLN I 66
+RLN I 58
 20)
-RSN 211.1
-21)
-RLN I 196; actuellement L du 12 novembre 1996 (RSN 261.1)
-22)
-RLN I 667
-13)
+RLN I 66
+14)
 
 16
 
 941.01
-f) l'article 62 du code pénal neuchâtelois, du 20 novembre 194023);
+c) l'article 103 de la loi concernant l'introduction du code civil suisse, du 22
+mars 191021);
+d) l'article 26 de la loi pour l'exécution de la loi fédérale sur la poursuite pour
+dettes et la faillite, du 22 mars 191022);
+e) la loi sur l'exercice des professions ambulantes, du 13 avril 193723);
+f) l'article 62 du code pénal neuchâtelois, du 20 novembre 194024);
 g) les articles premier, alinéa 1, chiffres 3 et 4, 2, chiffre 2, 3, 4, alinéa 1,
 chiffre 4, 46, 69 à 73 de la loi sur les établissements publics, les cercles, les
 débits de boissons alcooliques et autres établissements analogues, du 2
-juillet 196224);
+juillet 196225);
 h) le décret concernant les distributeurs et les appareils automatiques, du 17
-juin 196325);
+juin 196326);
 i) la loi sur la fermeture des magasins durant la semaine, du 1er octobre
-196826);
+196827);
 j) la loi concernant la création d'un office de vérification en métrologie, du 19
-octobre 198227);
+octobre 198228);
 k) la loi d'introduction de la loi fédérale sur les substances explosibles, du 15
-octobre 198428);
+octobre 198429);
 l) la loi d'introduction de la loi fédérale contre la concurrence déloyale (LCD),
-du 4 octobre 198829).
+du 4 octobre 198830).
 Référendum
 
 Art. 102 La présente loi est soumise au référendum facultatif.
@@ -1303,21 +1299,27 @@ avec effet au 1er décembre 1992 pour les articles 8 à 27 et 101, lettre i;
 au 1er juillet 1993 pour le reste de la loi, soit les articles 1 à 7, 28 à 100, lettres
 a à h et j à l, 102, et 103.
 
-23)
+21)
 
-RSN 312.0
-RLN III 146; actuellement L du 1er février 1993 (RSN 933.10)
-25)
-RLN III 313
-26)
-RLN IV 95
-27)
-RLN IX 106
-28)
-RLN X 434
-29)
-RLN XIV 26
+RSN 211.1
+RLN I 196; actuellement L du 12 novembre 1996 (RSN 261.1)
+23)
+RLN I 667
 24)
+RSN 312.0
+25)
+RLN III 146; actuellement L du 1er février 1993 (RSN 933.10)
+26)
+RLN III 313
+27)
+RLN IV 95
+28)
+RLN IX 106
+29)
+RLN X 434
+30)
+RLN XIV 26
+22)
 
 17
 
