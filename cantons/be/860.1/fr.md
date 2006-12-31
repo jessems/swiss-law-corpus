@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.1"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/102719/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/102736/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19876"
 format: "pdf"
 ---
@@ -439,9 +439,10 @@ d'une avance sur des prestations de tiers en suspens.
 2 A titre exceptionnel, l'aide peut être allouée sous forme de prestations en nature, de garantie de
 
 participation aux frais ou de remise de bons.
-3 A la demande de l'un des membres du couple, l'aide matérielle peut être partagée et versée séparément
+3 A la demande de l'un des membres du couple ou de l’une des personnes liées par un partenariat
 
-à chacun des conjoints.
+enregistré, l'aide matérielle peut être partagée et versée séparément à chacun des conjoints ou des
+partenaires enregistrés. [Teneur du 8. 9. 2005]
 4 L'avance de contributions d'entretien pour enfants et l'aide au recouvrement sont régies par la législation
 
 spéciale.
@@ -531,11 +532,16 @@ l'aide matérielle dont elles ont bénéficié dès qu'elles sont en mesure de l
 
 5 Les personnes ayant indûment bénéficié de l'aide matérielle sont tenues de la rembourser avec intérêts.
 
-Art. 41
-Conjoints
-L'aide matérielle allouée à l'un des époux doit également être remboursée par son conjoint ou sa
-conjointe conformément aux obligations d'entretien et d'assistance lui incombant en vertu du droit de la
-famille, pour autant que l'une des conditions de remboursement énoncées à l'article 40 soit remplie.
+Art. 41 [Teneur du 8. 9. 2005]
+Mariage et partenariat enregistré [Teneur du 8. 9. 2005]
+1 L'époux, l’épouse ou la personne liée par un partenariat enregistré doit également rembourser l’aide
+
+matérielle allouée à sa conjointe, son conjoint, son ou sa partenaire pour autant que l'une des conditions
+de remboursement énoncées à l'article 40 soit remplie.
+2 La demande de remboursement est examinée en fonction des obligations d'entretien et d'assistance qui
+
+découlent du droit de la famille ou de l’article 13 de la loi fédérale du 18 juin 2004 sur le partenariat
+enregistré entre personnes du même sexe (loi sur le partenariat enregistré, LPart) [RS 211.231].
 Art. 42
 Tierces personnes
 1 Lorsque des héritiers ou d'autres personnes ont tiré profit de la succession ou touché des prestations
@@ -592,6 +598,7 @@ de l'aide matérielle.
 
 5. Compétence
 Art. 46
+
 Commune de domicile et commune de séjour
 1 L'octroi de l'aide sociale aux personnes séjournant dans le canton de Berne incombe à la commune
 
@@ -656,8 +663,8 @@ recours.
 2 Les décisions favorables peuvent être rédigées et notifiées sous une autre forme. Sur demande, le
 
 service social est toutefois tenu de rendre une décision susceptible de recours.
-Art. 52
 
+Art. 52
 Recours
 1 Le préfet ou la préfète connaît des recours formés contre les décisions rendues par un service social.
 2 Les décisions émanant des autorités sociales de la commune bourgeoise de Berne ou de ses abbayes
@@ -712,6 +719,7 @@ IV. Aide sociale institutionnelle
 1. Dispositions générales
 Art. 58
 Prestations
+
 1 L'aide sociale institutionnelle désigne les prestations fournies en mode résidentiel ou ambulatoire,
 
 notamment dans les domaines de la prévention, des conseils et de l'encadrement, des soins et de la
@@ -743,7 +751,7 @@ Art. 61
 Collaboration intercantonale
 1 La Direction de la santé publique et de la prévoyance sociale et les communes peuvent faire appel à
 
-des fournisseurs de pres- tations extracantonaux pour assurer les prestations requises si la couverture des
+des fournisseurs de prestations extracantonaux pour assurer les prestations requises si la couverture des
 besoins l'exige.
 2 En cas de nécessité, le Conseil-exécutif peut conclure avec d'autres cantons des contrats réglant la
 
@@ -775,8 +783,8 @@ nécessaires.
 4 Dans la mesure du possible, ils fixent des objectifs qualitatifs et quantitatifs susceptibles de permettre un
 
 contrôle ultérieur des résultats.
-Art. 64
 
+Art. 64
 Contrôles de résultats
 1 L'efficacité des prestations de l'aide sociale institutionnelle et des prestations fournies fait l'objet de
 
@@ -837,6 +845,7 @@ d'aide et de soins à domicile, les foyers pour personnes âgées, les foyers m�
 malades chroniques et les divisions de soins des hôpitaux.
 Art. 69
 Promotion de la santé et aide aux toxicomanes
+
 1. Prestations
 1 En collaboration avec les communes, la Direction de la santé publique et de la prévoyance sociale
 
@@ -908,8 +917,8 @@ des contributions à des organisations sociales.
 
 sur le développement et la mise en œuvre de nouveaux modèles de prévention et d'insertion, systèmes
 d'incitation et modes de rétribution.
-4. Rétribution des prestations
 
+4. Rétribution des prestations
 Art. 74
 Octroi de contributions
 1 Les prestations des fournisseurs de prestations sont rétribuées par le canton ou les communes sous
@@ -1050,16 +1059,16 @@ d'avances aux communes ou au canton.
 VI. Dispositions transitoires et dispositions finales
 Art. 84
 Dispositions d'exécution
-1 Le Conseil-exécutif édicte les dispositions d'exécution nécessaires.
 
+1 Le Conseil-exécutif édicte les dispositions d'exécution nécessaires.
 2 Il peut déléguer tout ou partie de cette compétence à la Direction de la santé publique et de la
 
 prévoyance sociale.
 Art. 85
 Disposition pénale
 La personne qui a bénéficié de prestations ou de contributions du canton ou des communes en
-fournissant des données erronées ou incomplètes ou en dissimulant des faits est punie de l'amende ou
-des arrêts. Les fautes commises par négligence ne sont pas punissables.
+fournissant des données erronées ou incomplètes ou en dissimulant des faits est punie de l'amende
+[Teneur du 14. 12. 2004] . Les fautes commises par négligence ne sont pas punissables.
 Art. 86
 Dispositions transitoires
 1 Les demandes et les procédures en suspens au moment de l'entrée en vigueur de la présente loi sont
@@ -1108,8 +1117,8 @@ mesures de l'assistance personnelle (LPLA) [RSB 213.316]
 Art. 89
 Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
-1. loi du 3 décembre 1961 sur les œuvres sociales (LOS) (RSB 860.1),
 
+1. loi du 3 décembre 1961 sur les œuvres sociales (LOS) (RSB 860.1),
 2. décret du 17 septembre 1968 concernant les dépenses de l'Etat et des communes pour les
 foyers, hospices et asiles (RSB 862.1),
 3. ordonnance du 29 juin 1962 concernant les prestations de l'Etat et des communes à des
@@ -1134,5 +1143,10 @@ Modifications
 26.6.2003 L
 ROB 03–111 (II.); L sur l'organisation du Conseil-exécutif et de l'administration (Loi d'organisation, LOCA);
 en vigueur dès le 1. 1. 2004
+14.12.2004 L
+ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
 5.6.2005 L
 ROB 05–106 (art. 109); L sur les soins hospitaliers (LSH); en vigueur dès le 1. 1. 2006
+8.9.2005 L
+ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
+personnes du même sexe; en vigueur dès le 1. 1. 2007
