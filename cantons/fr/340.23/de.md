@@ -3,118 +3,122 @@ jurisdiction: "FR"
 number: "340.23"
 title: "Verordnung über die Vollstreckung der gemeinnützigen Arbeit"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/19060/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/19061/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4426"
 format: "pdf"
 ---
 
 340.23
-Reglement
-vom 7. Juni 1993
+Verordnung
+vom 12. Dezember 2006
 
-über den Vollzug von Strafen in der Form der
-gemeinnützigen Arbeit
+über die Vollstreckung der gemeinnützigen Arbeit (GAV)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf den Artikel 397bis Abs. 4 des Schweizerischen
-Strafgesetzbuches;
-gestützt auf den Artikel 3a der Verordnung 3 vom 16. Dezember 1985 zum
-Schweizerischen Strafgesetzbuch;
-gestützt auf den Artikel 64 Ziff. 4 der Strafprozessordnung für den Kanton
-Freiburg vom 11. Mai 1927;
-gestützt auf die Bewilligung des Eidgenössischen Justiz- und
-Polizeidepartements vom 23. Februar 1993;
-auf Antrag der Justiz-, Polizei- und Militärdirektion,
+gestützt auf die Artikel 36 Abs. 5, 37, 38, 107 und 375 des
+Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, mit den
+Änderungen vom 13. Dezember 2002 (StGB);
+gestützt auf die Artikel 11 und 12 der Bundesverordnung vom
+19. September 2006 zum Strafgesetzbuch und zum Militärstrafgesetz (VStGB-MStG);
+gestützt auf die Artikel 2 Bst. a und 15 Abs. 2 des Einführungsgesetzes
+vom 6. Oktober 2006 zum Strafgesetzbuch (EGStGB);
+auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
 1. Allgemeine Bestimmungen
 Art. 1
-Grundsatz
-Kurze Freiheitsstrafen von höchstens drei Monaten können im Rahmen
-dieses Reglements in der Form der gemeinnützigen Arbeit vollzogen
-werden.
+Gegenstand
+Diese Verordnung regelt den Vollzug der von den Gerichtsbehörden in
+Anwendung
+des
+Schweizerischen
+Strafgesetzbuches
+und
+des
+Einführungsgesetzes zum Strafgesetzbuch angeordneten Strafe der
+gemeinnützigen Arbeit (die Arbeit).
 Art. 2
-Begünstigter
-Die gemeinnützige Arbeit wird zugunsten einer privaten Organisation mit
-sozialem Zweck oder mit öffentlichem Nutzen, der öffentlichen
-Verwaltung oder einer unterstützungsbedürftigen Person (der Begünstigte)
-geleistet.
-
-1
-
-Strafvollzug in Form von gemeinnütziger Arbeit – R
-
-340.23
-
-Art. 3
-Erteilen der Bewilligung
-Der Vollzug in der Form der gemeinnützigen Arbeit kann auf Gesuch hin
-bewilligt werden, wenn die verurteilte Person aufgrund ihres Charakters
-und ihres Vorlebens befähigt scheint, eine solche Arbeit zu leisten, und
-wenn die Erfüllung dieser Arbeit die bisherige Berufstätigkeit oder
-Ausbildung nicht gefährdet.
-Art. 4
-Änderung des Vollzugs
-1 Der Vollzug in der Form der gemeinnützigen Arbeit wird widerrufen,
-wenn:
-a) die verurteilte Person auf die Fortführung der gemeinnützigen Arbeit
-verzichtet;
-b) die Arbeit aufgrund des Verschuldens der verurteilten Person
-unterbrochen wird.
-2 Die Reststrafe wird im ordentlichen Vollzug, in der Form der
-Halbgefangenschaft oder des tageweisen Vollzugs verbüsst.
-Art. 5
 Vollzugsorgane
-1 Das Amt für Strafvollzug und das Amt für Bewährungshilfe sind die
-Vollzugsorgane dieses Reglements.
-2 Das Amt für Strafvollzug erteilt, verweigert oder entzieht auf Antrag des
-Amtes für Bewährungshilfe die Bewilligung, eine Strafe in der Form der
-gemeinnützigen Arbeit zu verbüssen.
+1 Das Amt für Straf- und Massnahmenvollzug und das Amt für
+Bewährungshilfe sind die Vollzugsorgane dieser Verordnung.
+2 Das Amt für Straf- und Massnahmenvollzug ordnet die Massnahmen
+nach Artikel 11 und 12 V-StGB-MStG und die Administrativmassnahmen
+nach Artikel 13 an.
 3 Das Amt für Bewährungshilfe hat folgende Befugnisse:
-a) Es bietet die verurteilte Person auf und prüft mit ihr die Bedingungen
-der Strafumwandlung.
-b) Es bestimmt den Begünstigten, den Zeitpunkt des Vollzugs und die zu
-leistende Arbeit.
-c) Es erstellt den Vertrag mit der verurteilten Person und dem
-Begünstigten.
-d) Es kontrolliert den Vollzug der gemeinnützigen Arbeit.
-2. Ausführung der Arbeit
-Art. 6
-Arbeitszeit und Vollstreckungszeitraum
-Vier Stunden gemeinnützige Arbeit entsprechen
-Freiheitsentzug.
+
 1
 
-einem
-
-Tag
-
-2
-
-Strafvollzug in Form von gemeinnütziger Arbeit – R
+Vollstreckung der gemeinnützigen Arbeit – V
 
 340.23
 
+a) Es erstellt die Liste möglicher Begünstigter.
+b) Es informiert die Gerichtsbehörden regelmässig in geeigneter Form
+über die Möglichkeiten im Bereich der gemeinnützigen Arbeit.
+c) Es bietet die verurteilte Person auf und prüft mit ihr die Möglichkeiten
+und Modalitäten des Arbeitseinsatzes.
+d) Es setzt im Rahmen des Bundesrechts die Frist für die Leistung der
+Arbeit fest.
+e) Es schliesst mit den begünstigten Personen die Vereinbarung ab.
+f) Es kontrolliert die Ausführung der Arbeit.
+g) Es schlägt dem Amt für Straf- und Massnahmenvollzug die
+notwendigen Administrativmassnahmen vor.
+2. Arbeitsorganisation
+Art. 3
+Begünstigte Personen
+Die Arbeit wird zu Gunsten einer privaten Organisation mit sozialem oder
+gemeinnützigem Zweck, einer kantonalen, kommunalen oder
+interkommunalen Verwaltungseinheit oder einer unterstützungsbedürftigen
+natürlichen Person (der Begünstigte) geleistet.
+Art. 4
+Wöchentliche Arbeitszeit
+1 Pro Woche muss die verurteilte Person in der Regel mindestens zehn
+Stunden gemeinnützige Arbeit leisten.
+2 Der Arbeitsweg zwischen Wohn- und Arbeitsort sowie die Essenspausen
+werden bei der Dauer der zu leistenden Arbeit nicht angerechnet.
+Art. 5
+Auswahl des Begünstigten
+1 Das Amt für Bewährungshilfe trifft die Auswahl des Begünstigten. Die
+verurteilte Person ist vorgängig anzuhören.
+2 Die verurteilte Person kann zur Leistung einer bestimmten Arbeit
+verpflichtet werden, sofern diese ihren Fähigkeiten entspricht.
+Art. 6
+Vereinbarung
+1 Zwischen dem Begünstigten und dem Amt für Bewährungshilfe wird eine
+Vereinbarung über die Art, die Dauer und die Modalitäten der Arbeit
+abgeschlossen.
+
 2
 
-Pro Woche muss die verurteilte Person in der Regel mindestens 10
-Stunden gemeinnützige Arbeit leisten.
-3 Der Arbeitsweg zwischen Wohn- und Arbeitsort und die Essenspausen
-werden nicht angerechnet.
-4 Die gemeinnützige Arbeit muss während eines von Fall zu Fall
-bestimmten Zeitraumes geleistet werden, der jedoch 12 Monate nicht
-übersteigen darf.
+Vollstreckung der gemeinnützigen Arbeit – V
+
+340.23
+
+2 Sie enthält einen Hinweis auf die Informationspflicht des Begünstigten
+
+(vgl. Art. 7) und auf die Bestimmungen der Artikel 8 – 10.
+
+3 Die verurteilte Person erhält eine Kopie der Vereinbarung.
+
 Art. 7
-Vertrag
-Mit der verurteilten Person und dem Begünstigten wird ein Vertrag
-abgeschlossen. Darin werden die Bedingungen, an die sich die verurteilte
-Person zu halten hat, festgelegt und die für die Gestaltung und
-Überwachung der Arbeit zuständige Person der begünstigten Organisation
-bezeichnet.
+Pflichten des Begünstigten
+1 Der Begünstigte informiert das Amt für Bewährungshilfe unverzüglich,
+wenn die verurteilte Person:
+a) die Bedingungen und Auflagen der Vereinbarung nicht einhält;
+b) eine Arbeit verrichtet, die sich als ihren Fähigkeiten nicht entsprechend
+herausstellt;
+c) aus gesundheitlichen Gründen dauerhaft nicht arbeiten kann;
+d) die Arbeit verweigert;
+e) die Arbeit unwillig verrichtet;
+f) bei ihrer Arbeit nachweislich Schwierigkeiten mit dem Begünstigten
+begegnet.
+2 Der Begünstigte, der seine Pflichten verletzt oder die Bestimmungen der
+Vereinbarung nicht einhält, kann von der Liste der Begünstigten gestrichen
+werden.
 Art. 8
 Entschädigung und Kosten
-1 Die gemeinnützige Arbeit ist unentgeltlich zu leisten.
+1 Die Arbeit wird unentgeltlich geleistet.
 2 Die Kosten für den Arbeitsweg und für die Verpflegung gehen zu Lasten
 der verurteilten Person.
 Art. 9
@@ -130,58 +134,66 @@ anwendbar.
 Absatz 2 nicht gedeckt sind. Hat die den Schaden verursachende Person
 vorsätzlich oder grobfahrlässig gehandelt, so steht dem Staat ein
 Rückgriffsrecht zu.
+
+3
+
+Vollstreckung der gemeinnützigen Arbeit – V
+
+340.23
+
 Art. 10
 Unfallversicherung
 Der Staat übernimmt subsidiär die Kosten der Folgen eines Berufsunfalls
 für die Personen, die gemeinnützige Arbeit leisten.
 Art. 11
-Arbeitsplatzwechsel
-Der verurteilten Person wird eine andere Arbeit zugeteilt, wenn:
-3
-
-Strafvollzug in Form von gemeinnütziger Arbeit – R
-
-340.23
-
-a) der Begünstigte ohne Verschulden der verurteilten Person eine
-Weiterbeschäftigung ablehnt;
-b) feststeht, dass die der verurteilten Person zugewiesene Arbeit nicht
-ihren Fähigkeiten entspricht.
-Art. 12
-Einstellen der gemeinnützigen Arbeit
-1 Hält sich die verurteilte Person nicht an die festgesetzten Bedingungen
-oder erweist sie sich bei der Erfüllung der ihr anvertrauten Aufgabe als
-unwillig, so kann das Amt für Bewährungshilfe den Vollzug der
-gemeinnützigen Arbeit aussetzen.
-2 In diesem Fall verwarnt das Amt für Bewährungshilfe die verurteilte
-Person formell; es kann nach Anhören der betroffenen Person die
-Einstellung der gemeinnützigen Arbeit verfügen.
-3 In schwerwiegenden Fällen kann die Einstellung auch ohne vorgängige
-Verwarnung angeordnet werden.
-Art. 13
 Arbeitsbestätigung
-1 Hat die verurteilte Person die Arbeit korrekt ausgeführt, so bescheinigt
-der Begünstigte dies dem Amt für Bewährungshilfe schriftlich.
-2 Der Begünstigte unterrichtet das Amt unverzüglich über jegliche
-Verletzung des Vertrages und über alle besonderen Vorkommnisse, die die
-verurteilte Person während ihres Arbeitseinsatzes betreffen.
-3. Schlussbestimmungen
+1 Nach Abschluss der Arbeit lässt der Begünstigte dem Amt für
+Bewährungshilfe eine Bestätigung über die Art, die Dauer und die
+Bewertung der verrichteten Arbeit zukommen.
+2 Das Amt für Bewährungshilfe informiert die zuständige Gerichtsbehörde
+darüber.
+3. Massnahmen
+Art. 12
+Arbeitsplatzwechsel
+1 In den Fällen nach Artikel 7 Abs. 1 Bst. b, c und f kann das Amt für
+Bewährungshilfe der verurteilten Person eine andere Arbeit,
+gegebenenfalls bei einem anderen Begünstigten, zuteilen.
+2 Im Übrigen sind die Artikel 5 und 6 anwendbar.
+3 Artikel 13 Abs. 3 bleibt vorbehalten.
+Art. 13
+Administrativmassnahmen und Berichte
+1 In den Fällen nach Artikel 7 Abs. 1 Bst. a, d und e spricht das Amt für
+Straf- und Massnahmenvollzug nach Anhören der verurteilten Person eine
+Verwarnung aus. Dasselbe gilt, wenn die verurteilte Person von vornherein
+die Arbeit verweigert.
+2 Verletzt die verurteilte Person ihre Pflichten ungeachtet der Verwarnung
+weiterhin, so erstattet das Amt für Straf- und Massnahmenvollzug der
+zuständigen Gerichtsbehörde darüber Bericht und beantragt nötigenfalls
+die Umwandlung der Strafe.
+3 Die zuständige Gerichtsbehörde wird auch informiert, wenn die
+verurteilte Person die Arbeit innert der vom Amt für Bewährungshilfe
+festgesetzten Frist nicht oder nicht vollumfänglich leisten kann.
+4. Schlussbestimmungen
 Art. 14
-Übergangsbestimmung
-Dieses Reglement findet ebenfalls Anwendung auf alle kurzen
-Freiheitsstrafen, die vor dessen Inkrafttreten ausgesprochen worden sind
-und mit deren Vollzug noch nicht begonnen worden ist.
-Art. 15
-Inkrafttreten
-1 Dieses Reglement tritt am 1. August 1993 in Kraft.
-2
-Es ist im Amtsblatt zu veröffentlichen, in die Amtliche
-Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
-
+Übergangsbestimmungen
+1 Die bei Inkrafttreten dieser Verordnung noch gültigen Bewilligungen für
+die Leistung von gemeinnütziger Arbeit und Verträge richten sich
 4
 
-Strafvollzug in Form von gemeinnütziger Arbeit – R
+Vollstreckung der gemeinnützigen Arbeit – V
 
 340.23
+
+weiterhin nach dem Reglement vom 7. Juni 1993 über den Vollzug von
+Strafen in der Form der gemeinnützigen Arbeit.
+2 Das bisherige Recht findet ebenfalls auf die vor dem Inkrafttreten dieser
+Verordnung ausgesprochenen Strafen Anwendung.
+Art. 15
+Aufhebung bisherigen Rechts
+Das Reglement vom 7. Juni 1993 über den Vollzug von Strafen in der
+Form der gemeinnützigen Arbeit (SGF 340.23) wird aufgehoben.
+Art. 16
+Inkrafttreten
+Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
 5
