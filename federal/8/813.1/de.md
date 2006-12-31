@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/724"
 title: "Bundesgesetz vom 15. Dezember 2000 über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikaliengesetz, ChemG)"
 short: "ChemG"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-724-20050801-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-724-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Zubereitungen
 813.1
 
 (Chemikaliengesetz, ChemG)
-vom 15. Dezember 2000 (Stand am 30. November 2004)
+vom 15. Dezember 2000 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 Absatz 1, 110 Absatz 1 Buchstabe a und 118 Absatz 2
@@ -53,10 +53,9 @@ b.
 
 den Schutz des Lebens und der Gesundheit von Nutz- und Haustieren.
 
-4 Der
+4 Der Bundesrat sieht Ausnahmen vom Geltungsbereich oder von einzelnen Be-
 
-Bundesrat sieht Ausnahmen vom Geltungsbereich oder von einzelnen
-Bestimmungen dieses Gesetzes vor, wenn:
+stimmungen dieses Gesetzes vor, wenn:
 a.
 
 andere Erlasse des Bundes das Leben und die Gesundheit vor schädlichen
@@ -72,7 +71,7 @@ BBl 2000 687
 
 813.1
 
-Verkehr mit Giften
+Chemikalien
 
 b.
 
@@ -106,8 +105,7 @@ a.
 
 Stoffe: natürliche oder durch ein Produktionsverfahren hergestellte chemische Elemente und deren Verbindungen. Es werden alte Stoffe und neue
 Stoffe unterschieden:
-1. Als alte Stoffe gelten diejenigen, die vom Bundesrat als solche
-bezeichnet werden.
+1. Als alte Stoffe gelten diejenigen, die vom Bundesrat als solche bezeichnet werden.
 2. Als neue gelten alle übrigen Stoffe.
 
 b.
@@ -166,8 +164,7 @@ sowie die Einfuhr zu beruflichen oder gewerblichen Zwecken;
 j.
 
 Umgang: jede Tätigkeit im Zusammenhang mit Stoffen oder Zubereitungen,
-insbesondere das Herstellen, Einführen, Ausführen, Inverkehrbringen,
-Lagern, Aufbewahren, Transportieren, Verwenden oder Entsorgen.
+insbesondere das Herstellen, Einführen, Ausführen, Inverkehrbringen, Lagern, Aufbewahren, Transportieren, Verwenden oder Entsorgen.
 
 2 Der Bundesrat kann die Begriffe nach Absatz 1 sowie weitere in diesem Gesetz
 
@@ -213,14 +210,13 @@ Die Herstellerin darf Stoffe und Zubereitungen nach Vornahme der Selbstkontrolle
 ohne vorgängige Zustimmung durch die Behörden in Verkehr bringen. Es gelten folgende Ausnahmen:
 a.
 
-Das Inverkehrbringen von neuen Stoffen als solchen oder als Bestandteil
-einer Zubereitung bedarf einer Anmeldung (Art. 9).
+Das Inverkehrbringen von neuen Stoffen als solchen oder als Bestandteil einer Zubereitung bedarf einer Anmeldung (Art. 9).
 
 3
 
 813.1
 
-Verkehr mit Giften
+Chemikalien
 
 b.
 
@@ -274,6 +270,9 @@ Zulassung für Biozidprodukte
 1 Die Anmeldestelle überprüft und beurteilt die eingereichten Unterlagen zusammen
 
 mit den Beurteilungsstellen und entscheidet unter Berücksichtigung der Risikobewertung (Art. 16) innerhalb einer vom Bundesrat festgelegten Frist.
+2 Ein Biozidprodukt wird zugelassen, wenn es bei der vorgesehenen Verwendung
+
+insbesondere:
 
 4
 
@@ -281,9 +280,6 @@ Chemikaliengesetz
 
 813.1
 
-2 Ein Biozidprodukt wird zugelassen, wenn es bei der vorgesehenen Verwendung
-
-insbesondere:
 a.
 
 hinreichend wirksam ist;
@@ -343,7 +339,7 @@ die Erstanmelderin im Interesse des Tierschutzes die Nutzung ihrer Anmeldeunterl
 
 813.1
 
-Verkehr mit Giften
+Chemikalien
 
 Art. 14
 
@@ -365,8 +361,7 @@ sowie Unterlagen für alte Stoffe verlangen, die:
 a.
 
 auf Grund der hergestellten oder in Verkehr gebrachten Mengen oder auf
-Grund ihrer Gefährlichkeit ein besonderes Risiko für das Leben oder die
-Gesundheit darstellen können; oder
+Grund ihrer Gefährlichkeit ein besonderes Risiko für das Leben oder die Gesundheit darstellen können; oder
 
 b.
 
@@ -488,8 +483,7 @@ Stoffbezogene Vorschriften
 
 a.
 
-für bestimmte Stoffe und Zubereitungen, welche das Leben oder die
-Gesundheit gefährden können;
+für bestimmte Stoffe und Zubereitungen, welche das Leben oder die Gesundheit gefährden können;
 
 b.
 
@@ -499,7 +493,7 @@ für Gegenstände, welche Stoffe oder Zubereitungen nach Buchstabe a enthalten, 
 
 813.1
 
-Verkehr mit Giften
+Chemikalien
 
 2 Er kann:
 
@@ -628,7 +622,13 @@ und Zubereitungen. Sie führt zu diesem Zweck ein Produkteregister.
 2 Die Beurteilungsstellen sorgen für die zur Wahrnehmung ihrer Aufgaben notwen-
 
 dige Dokumentation.
+Art. 27
 
+Produkteregister
+
+1 Das Produkteregister enthält über Stoffe und Zubereitungen namentlich diejenigen
+
+Angaben, welche:
 3
 4
 
@@ -638,19 +638,12 @@ SR 832.20
 9
 
 813.1
-Art. 27
 
-Verkehr mit Giften
+Chemikalien
 
-Produkteregister
-
-1 Das Produkteregister enthält über Stoffe und Zubereitungen namentlich diejenigen
-
-Angaben, welche:
 a.
 
-die Anmeldestelle und die Beurteilungsstellen im Rahmen von Anmeldeoder Zulassungsverfahren nach dem 2. Kapitel erhoben oder erarbeitet
-haben;
+die Anmeldestelle und die Beurteilungsstellen im Rahmen von Anmeldeoder Zulassungsverfahren nach dem 2. Kapitel erhoben oder erarbeitet haben;
 
 b.
 
@@ -696,15 +689,14 @@ erforderliche Angaben über Stoffe und Zubereitungen zu verlangen.
 4 Der Bundesrat trifft die notwendigen Massnahmen, damit die nach Absatz 3 zur
 
 Verfügung gestellten Daten vertraulich behandelt und Geschäfts- und Fabrikationsgeheimnisse gewahrt werden. Er bestimmt insbesondere, unter welchen Bedingungen und wieweit die Auskunftsstelle zu medizinischen Zwecken präventiver oder
+heilender Art Angaben über die Zusammensetzung und die Eigenschaften von
+Stoffen und Zubereitungen machen darf.
 
 10
 
 Chemikaliengesetz
 
 813.1
-
-heilender Art Angaben über die Zusammensetzung und die Eigenschaften von
-Stoffen und Zubereitungen machen darf.
 
 5. Kapitel: Vollzug
 1. Abschnitt: Kantone
@@ -761,8 +753,7 @@ Vollzugskompetenzen des Bundes
 a.
 
 Artikel 5 Absatz 1 Buchstabe a (Beurteilung und Einstufung von Stoffen und
-Zubereitungen) und die auf Artikel 5 Absatz 2 Buchstabe a gestützten
-Bestimmungen;
+Zubereitungen) und die auf Artikel 5 Absatz 2 Buchstabe a gestützten Bestimmungen;
 
 b.
 
@@ -772,11 +763,6 @@ c.
 
 die Artikel 9–17 (Anmeldung und Zulassung von bestimmten Stoffen und
 Zubereitungen);
-11
-
-813.1
-
-Verkehr mit Giften
 
 d.
 
@@ -785,6 +771,12 @@ Artikel 18 (Meldungen über Stoffe und Zubereitungen);
 e.
 
 Artikel 19 Absatz 2 Buchstabe d (Ausfuhr);
+
+11
+
+813.1
+
+Chemikalien
 
 f.
 
@@ -845,22 +837,20 @@ Ausführungsbestimmungen des Bundesrates
 
 Der Bundesrat erlässt die Ausführungsbestimmungen. Er fasst diese nach Möglichkeit mit den Ausführungsbestimmungen zu anderen Gesetzen zusammen, soweit
 diese Vorschriften über Stoffe und Zubereitungen enthalten.
+Art. 39
+1 Der
+
+Übernahme international harmonisierter Vorschriften und Normen
+
+Bundesrat berücksichtigt beim Erlass seiner Bestimmungen international
+harmonisierte Richtlinien und Empfehlungen sowie international harmonisierte
+technische Vorschriften und Normen.
 
 12
 
 Chemikaliengesetz
 
-Art. 39
-
 813.1
-
-Übernahme international harmonisierter Vorschriften und Normen
-
-1 Der
-
-Bundesrat berücksichtigt beim Erlass seiner Bestimmungen international
-harmonisierte Richtlinien und Empfehlungen sowie international harmonisierte
-technische Vorschriften und Normen.
 
 2 Er kann im Rahmen dieses Gesetzes bestimmte international harmonisierte techni-
 
@@ -904,20 +894,12 @@ Befugnisse der Vollzugsbehörden
 
 mungen dieses Gesetzes Stoffe, Zubereitungen und Gegenstände nach Artikel 19
 Absatz 1 Buchstabe b zu prüfen sowie den Umgang mit diesen zu kontrollieren.
-
-5
-
-SR 946.51
-
-13
-
-813.1
-
-Verkehr mit Giften
-
 2 Sie dürfen zu diesem Zweck von allen Personen, die mit solchen Stoffen, Zuberei-
 
 tungen und Gegenständen umgehen, verlangen, dass sie unentgeltlich:
+
+5
+
 a.
 
 die erforderlichen Auskünfte erteilen;
@@ -925,6 +907,14 @@ die erforderlichen Auskünfte erteilen;
 b.
 
 Abklärungen vornehmen oder deren Vornahme dulden;
+
+SR 946.51
+
+13
+
+813.1
+
+Chemikalien
 
 c.
 
@@ -993,6 +983,7 @@ mit, die sie nach diesem Gesetz erhoben haben.
 richtet werden. Für diesen Fall legt der Bundesrat unter Berücksichtigung der
 schutzwürdigen Interessen der Betroffenen fest, wer Daten abrufen darf und welche
 Daten und zu welchem Zweck die Daten abgerufen werden dürfen.
+
 14
 
 Chemikaliengesetz
@@ -1025,17 +1016,10 @@ Gebühren
 Der Bundesrat setzt die Gebühren für den Vollzug durch die Bundesbehörden fest.
 Er kann Ausnahmen von der Gebührenpflicht vorsehen.
 
-6. Kapitel: Rechtspflege
+6. Kapitel:6 ...
 Art. 48
-1 Gegen Verfügungen der Bundesbehörden, die gestützt auf dieses Gesetz ergehen,
 
-kann bei der Rekurskommission für Chemikalien Beschwerde erhoben werden. Der
-gleiche Rechtsweg gilt für Beschwerden gegenüber Verfügungen Dritter, die Vollzugsaufgaben des Bundes wahrnehmen.
-2 Die am vorinstanzlichen Verfahren beteiligten Beurteilungsstellen werden zum
-
-Schriftenwechsel nach Artikel 57 des Verwaltungsverfahrensgesetzes vom 20. Dezember 19686 eingeladen.
-
-7. Kapitel: Strafbestimmungen
+7. Kapitel: Strafbestimmungen7
 Art. 49
 
 Vergehen
@@ -1045,6 +1029,7 @@ Vergehen
 Herstellerin vorsätzlich:
 
 6
+7
 
 a.
 
@@ -1057,21 +1042,27 @@ Stoffe oder Zubereitungen nicht richtig einstuft, verpackt oder kennzeichnet
 (Art. 5 Abs. 1) oder kein Sicherheitsdatenblatt erstellt oder darin unrichtige
 oder unvollständige Angaben macht (Art. 7);
 
-SR 172.021
-
-15
-
-813.1
-
-Verkehr mit Giften
-
 c.
 
 Stoffe oder Zubereitungen in Verkehr bringt:
 1. ohne sie anzumelden (Art. 6 und Art. 13 Abs. 1),
 2. bevor die Anmeldung akzeptiert oder die festgelegte Frist abgelaufen
 ist (Art. 9 Abs. 2),
-3. ohne dass die Zulassung vorliegt (Art. 6 und Art. 13 Abs. 1);
+Aufgehoben durch Anhang Ziff. 90 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+
+15
+
+813.1
+
+Chemikalien
+
+3.
+
+ohne dass die Zulassung vorliegt (Art. 6 und Art. 13 Abs. 1);
 
 d.
 
@@ -1141,14 +1132,7 @@ wenn durch Vergehen nach Absatz 3 Menschen in schwere Gefahr gebracht werden.
 
 100 000 Franken für Vergehen nach Absatz 1 beziehungsweise mit Gefängnis bis zu
 sechs Monaten oder mit Busse für Vergehen nach Absatz 3 bestraft.
-
-16
-
-Chemikaliengesetz
-
 Art. 50
-
-813.1
 
 Übertretungen
 
@@ -1156,7 +1140,13 @@ Art. 50
 
 a.
 
+16
+
 Vorschriften über die Selbstkontrolle verletzt (Art. 5);
+
+Chemikaliengesetz
+
+813.1
 
 b.
 
@@ -1212,26 +1202,25 @@ Art. 51
 
 Widerhandlungen in Geschäftsbetrieben
 
-Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 19747 über das Verwaltungsstrafrecht gelten für strafbare Handlungen nach diesem Gesetz.
+Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 19748 über das Verwaltungsstrafrecht gelten für strafbare Handlungen nach diesem Gesetz.
+Art. 52
 
-7
+Strafverfolgung und Strafanzeige
+
+1 Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone.
+2 Besteht hinreichender Verdacht, dass im Vollzugsbereich des Bundes eine straf-
+
+bare Handlung begangen worden ist, zeigt das zuständige Bundesamt dies der kantonalen Behörde an. In besonders leichten Fällen kann auf die Strafanzeige verzichtet werden.
+
+8
 
 SR 313.0
 
 17
 
 813.1
-Art. 52
 
-Verkehr mit Giften
-
-Strafverfolgung und Strafanzeige
-
-1 Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone.
-2 Besteht hinreichender Verdacht, dass im Vollzugsbereich des Bundes eine strafbare
-
-Handlung begangen worden ist, zeigt das zuständige Bundesamt dies der kantonalen
-Behörde an. In besonders leichten Fällen kann auf die Strafanzeige verzichtet werden.
+Chemikalien
 
 8. Kapitel: Schlussbestimmungen
 Art. 53
@@ -1245,19 +1234,17 @@ Art. 54
 
 1 Die Daten, die nach bisherigem Recht von der toxikologischen Dokumentations-
 
-stelle (Art. 18 des Giftgesetzes vom 21. März 19698) erhoben worden sind, insbesondere diejenigen der Giftliste (Art. 4 des Giftgesetzes), dürfen in das Produkteregister (Art. 27) übernommen und weiterverwendet werden, soweit sie für den
+stelle (Art. 18 des Giftgesetzes vom 21. März 19699) erhoben worden sind, insbesondere diejenigen der Giftliste (Art. 4 des Giftgesetzes), dürfen in das Produkteregister (Art. 27) übernommen und weiterverwendet werden, soweit sie für den
 Vollzug dieses Gesetzes von Bedeutung sind.
 2 Stoffe und Zubereitungen, die nach bisherigem Recht verpackt und gekennzeichnet
 
 sind, dürfen nach Inkrafttreten dieses Gesetzes von der Herstellerin noch während
 eines Jahres im Inland in Verkehr gebracht und während zwei Jahren an die Endverbraucherin oder den Endverbraucher abgegeben werden. Für diese Stoffe und
 Zubereitungen richtet sich die Bereitstellung und Abgabe von Sicherheitsdatenblättern nach dem bisherigen Recht.
-3 Für
+3 Für anmelde- oder zulassungspflichtige Stoffe und Zubereitungen, die beim In-
 
-anmelde- oder zulassungspflichtige Stoffe und Zubereitungen, die beim
-Inkrafttreten dieses Gesetzes bereits im Verkehr sind, legt der Bundesrat ein erleichtertes Anmelde- oder Zulassungsverfahren fest. Gleichzeitig sieht er für diese Fälle
+krafttreten dieses Gesetzes bereits im Verkehr sind, legt der Bundesrat ein erleichtertes Anmelde- oder Zulassungsverfahren fest. Gleichzeitig sieht er für diese Fälle
 eine angemessene Verlängerung der Fristen nach Absatz 2 vor.
-
 4 Verfahren über die Zulassung von Stoffen und Zubereitungen, die im Zeitpunkt
 
 des Inkrafttretens dieses Gesetzes hängig sind, werden von der nach diesem Gesetz
@@ -1266,205 +1253,106 @@ und abgeschlossen.
 5 Der Bundesrat bestimmt, wie weit und bis zu welchem Zeitpunkt die nach bisherigem Recht erteilten Bewilligungen für den Verkehr mit Giften dazu berechtigen, mit
 gefährlichen Stoffen und Zubereitungen umzugehen.
 
-8
-
-18
-
-SR 813.0
-
-Chemikaliengesetz
-
 Art. 55
-
-813.1
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:9
+Datum des Inkrafttretens: 1. August 200510
 Art. 19 Abs. 2 Bst. a und d, 34 Abs. 1 Bst. e, 38, 49 Abs. 3 Bst. e und Anhang Ziff. II 2
-(Art. 39 Abs. 1bis): 1. Januar 2005
-Das Inkrafttreten der übrigen Bestimmungen wird später festgelegt.
+(Art. 39 Abs. 1bis des Umweltschutzgesetzes): 1. Januar 200511
 
 9
 
-BRB vom 15. Nov. 2004 (AS 2004 4781)
+10
+11
 
-19
+18
+
+[AS 1972 430, 1977 2249 Ziff. I 541, 1982 1676 Anhang Ziff. 10, 1984 1122 Art. 66
+Ziff. 4, 1985 660 Ziff. I 41, 1991 362 Ziff. II 403, 1997 1155 Anhang Ziff. 4,
+1998 3033 Anhang Ziff. 7. AS 2004 4763 Anhang Ziff. I]
+V vom 18. Mai 2005 (AS 2005 2293).
+BRB vom 10. Nov. 2004 (AS 2004 4781).
+
+Chemikaliengesetz
 
 813.1
-
-Verkehr mit Giften
-
 Anhang
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Das Giftgesetz vom 21. März 196910 wird aufgehoben.
+Das Giftgesetz vom 21. März 196912 wird aufgehoben.
 II
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-1. Zollgesetz vom 1. Oktober 192511
+1. Zollgesetz vom 1. Oktober 192513
 Ingress
-gestützt auf die Artikel 28–30 und 34ter der Bundesverfassung12,
 ...
 Art. 109 Abs. 1 Bst. f
-1 Beschwerdeinstanzen sind:
-
-f.
-
-die Rekurskommission für Chemikalien für Verfügungen der Zollämter über
-umweltgefährdende Stoffe nach dem Umweltschutzgesetz vom 7. Oktober
-198313 (Art. 26–29).
+...
 
 2. Umweltschutzgesetz vom 7. Oktober 198314
 Ingress
-gestützt auf die Artikel 24septies und 24novies Absätze 1 und 3 der Bundesverfassung15,
+...
+Art. 7 Abs. 5 und 6ter
+...
+Art. 27 Abs. 2
+...
+Art. 39 Abs. 1bis, Abs. 2 Einleitungssatz und Bst. abis und Abs. 3 erster Satz
 ...
 
-10
-11
 12
+
 13
 14
-15
 
-20
+[AS 1972 430, 1977 2249 Ziff. I 541, 1982 1676 Anhang Ziff. 10, 1984 1122 Art. 66
+Ziff. 4, 1985 660 Ziff. I 41, 1991 362 Ziff. II 403, 1997 1155 Anhang Ziff. 4,
+1998 3033 Anhang Ziff. 7]
+SR 631.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 814.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
-SR 813.0
-SR 631.0
-Diesen Bestimmungen entsprechen die Art. 101 und 133 der Bundesverfassung
-vom 18. April 1999 (SR 101).
-SR 814.01
-SR 814.01
-Diesen Bestimmungen entsprechen die Art. 74 und 120 der Bundesverfassung
-vom 18. April 1999 (SR 101).
-
-Chemikaliengesetz
+19
 
 813.1
 
-Art. 7 Abs. 5 und 6ter
-5 Stoffe sind natürliche oder durch ein Produktionsverfahren hergestellte chemische
+Chemikalien
 
-Elemente und deren Verbindungen. Ihnen gleichgestellt sind Zubereitungen
-(Gemenge, Gemische, Lösungen) und Gegenstände, die solche Stoffe enthalten.
-6ter Als Umgang gilt jede Tätigkeit im Zusammenhang mit Stoffen, Organismen oder
-
-Abfällen, insbesondere das Herstellen, Einführen, Ausführen, Inverkehrbringen,
-Verwenden, Lagern, Transportieren oder Entsorgen.
-Art. 27 Abs. 2
-2 Der Bundesrat erlässt Vorschriften über Art, Inhalt und Umfang der Information
-
-der Abnehmer.
-Art. 39 Abs. 1bis, Abs. 2 Einleitungssatz und Bst. abis und Abs. 3 erster Satz
-1bis ...16
-2 Er kann völkerrechtliche Vereinbarungen abschliessen über:
-
-abis. umweltgefährdende Stoffe (Art. 26–29);
-3 Vor Erlass der Verordnungen und bei der Vorbereitung völkerrechtlicher Verein-
-
-barungen hört er die Kantone und die interessierten Kreise an; für umweltgefährdende Stoffe gelten die allgemeinen Vorschriften über das Vernehmlassungsverfahren.
-...
 Art. 44 Abs. 3
-3 Er bestimmt, welche Angaben, die auf Grund der Chemikalien-, Lebensmittel-,
-
-Heilmittel-, Landwirtschafts-, Epidemien- und Tierseuchengesetzgebung über Stoffe
-und Organismen erhoben werden, dem Bundesamt zur Verfügung zu stellen sind.
+...
 Art. 47 Abs. 4 erster Satz
-4 Vertrauliche Informationen, die beim Vollzug dieses Gesetzes erhoben werden,
-
-dürfen an ausländische Behörden und internationale Organisationen nur dann weitergegeben werden, wenn eine völkerrechtliche Vereinbarung, Beschlüsse internationaler Organisationen oder ein Bundesgesetz dies bestimmen. ...
+...
 Art. 54 Abs. 2 und Abs. 3
-2 Vorbehalten bleiben abweichende Verfahrensvorschriften, die auf Beschwerden
+...
 
-gegen Entscheide nach Artikel 41 Absätze 2 und 3 anwendbar sind. Erstinstanzliche
-Rechtsmittelbehörden hören vor ihrem Entscheid das Bundesamt an.
-3 Gegen Verfügungen des Bundesamtes über umweltgefährdende Stoffe (Art. 26–29)
-kann bei der Rekurskommission für Chemikalien Beschwerde geführt werden.
-
-16
-
-Diese Änd. ist eingefügt im genannten Erlass.
-
-21
-
-813.1
-
-Verkehr mit Giften
-
-3. Epidemiengesetz vom 18. Dezember 197017
+3. Epidemiengesetz vom 18. Dezember 197015
 Ingress
-gestützt auf die Artikel 31bis Absatz 2, 64bis und 69 der Bundesverfassung18,
 ...
 Art. 31
 Aufgehoben
 
-4. Landwirtschaftsgesetz vom 28. April 199819
+4. Landwirtschaftsgesetz vom 29. April 199816
 Ingress
-gestützt auf die Artikel 31bis, 31octies, 32 und 64bis der Bundesverfassung20,
 ...
 Art. 166 Abs. 2bis
-2bis Verfügungen von Bundesbehörden nach Absatz 2, welche die Einfuhr, Ausfuhr
-
-oder das Inverkehrbringen von Pflanzenschutzmitteln betreffen, unterliegen der
-Beschwerde an die Rekurskommission für Chemikalien. Die am vorinstanzlichen
-Verfahren beteiligten Beurteilungsstellen werden zum Schriftenwechsel nach Artikel
-57 des Verwaltungsverfahrensgesetzes vom 20. Dezember 196821 eingeladen.
-
-5. Sprengstoffgesetz vom 25. März 197722
-Ingress
-gestützt auf die Artikel 20 Absatz 1, 31bis Absatz 2, 32 Absatz 3, 34ter, 40bis, 64bis,
-69bis und 85 Ziffer 7 der Bundesverfassung23,
 ...
 
-17
-18
-19
-20
-21
-22
-23
-
-22
-
-SR 818.101
-Diesen Bestimmungen entsprechen die Art. 95, 118 und 123 der Bundesverfassung vom
-18. April 1999 (SR 101).
-SR 910.1
-Diesen Bestimmungen entsprechen die Art. 45, 46 Abs. 1, 102–104, 123 und 147 der
-Bundesverfassung vom 18. April 1999 (SR 101).
-SR 172.021
-SR 941.41
-Diesen Bestimmungen entsprechen die Art. 60 Abs. 1, 95 Abs. 1, 107, 110, 123
-Abs. 1, 118 und 173 Abs. 1 Bst. b der Bundesverfassung vom 18. April 1999 (SR 101).
-
-Chemikaliengesetz
-
-813.1
-
+5. Sprengstoffgesetz vom 25. März 197717
+Ingress
+...
 Art. 1 Abs. 3
-3 Die eidgenössischen Bestimmungen über das Kriegsmaterial und über den Schutz
-
-vor gefährlichen Stoffen und Zubereitungen bleiben vorbehalten, soweit dieses
-Gesetz oder eine Ausführungsverordnung keine besonderen Vorschriften aufstellt.
+...
 Art. 40 Abs. 4
-4 Die Strafbestimmungen dieses Gesetzes gehen den Artikeln 49 und 50 des Chemi-
+...
+15
+16
+17
 
-kaliengesetzes vom 15. Dezember 200024 und den Artikeln 112 und 113 des Unfallversicherungsgesetzes vom 20. März 198125 vor.
+20
 
-24
-25
-
-SR 813.1
-SR 832.20
-
-23
-
-813.1
-
-24
-
-Verkehr mit Giften
+SR 818.101. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 910.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 941.41. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
