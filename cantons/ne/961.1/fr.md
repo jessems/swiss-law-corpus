@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "961.1"
 title: "Loi sur la Caisse cantonale d'assurance populaire"
 lang: "fr"
-version: "1986-01-01"
-source: "https://www.lexfind.ch/tolv/55680/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/55681/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10491"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ avril
 
 Loi
 sur la Caisse cantonale d'assurance populaire
+
+Etat au
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et d'une commission spéciale,
@@ -49,11 +53,18 @@ d'institutions de retraite et de prévoyance et en accepter la réassurance.
 Art. 5 La caisse cantonale st administrée par des délégués désignés par le
 Conseil d'Etat, d'une part, et par les assurés, d'autre part, avec le concours et
 sous la surveillance de l'Etat.
-Art. 6 La caisse cantonale est exonérée de tout impôt dans le canton, à
-l'exception de ceux que les communes sont autorisées à prélever, en vertu de
-la loi, sur la valeur et le revenu des immeubles.
-
+Art. 61) La caisse cantonale est exonérée de tout impôt dans le canton, à
+l'exception des lods selon la loi concernant la perception de droits de mutation
+sur les transferts immobiliers, du 20 novembre 19912), et des impôts fonciers
+perçus par le canton et les communes selon la loi sur les contributions directes
+(LCdir), du 21 mars 20003).
 RLN II 186
+1)
+Teneur selon L du 6 décembre 2006 (FO 2006 N° 95)
+2)
+RSN 635.0
+3)
+RSN 631.0
 
 1
 
@@ -113,7 +124,6 @@ l'autorité communale peuvent demander à l'autorité tutélaire les mesures
 nécessaires pour la conservation du capital ou son emploi judicieux.
 Art. 12 1Les droits et obligations qui découlent de l'assurance sont constatés
 par une police et éventuellement ses avenants.
-
 2
 
 961.1
@@ -131,7 +141,7 @@ d'exécution.
 
 CHAPITRE 3
 Prestations de l'Etat
-Art. 13 à 151)
+Art. 13 à 154)
 
 CHAPITRE 4
 Organisation
@@ -170,13 +180,13 @@ Art. 20 Les membres du conseil d'administration ne peuvent être au service
 d'une entreprise privée d'assurance sur la vie, ni appartenir à l'un des organes
 d'une telle entreprise.
 Art. 21
-1)
+4)
 
 1
 
 Le conseil administre les affaires de la caisse cantonale.
 
-Abrogés par L du 21 novembre 1984 (RLN X 478), avec effet au 1er janvier 1986
+Abrogés par L du 21 novembre 1984 (RLN X 478) avec effet au 1er janvier 1986
 
 3
 
@@ -300,13 +310,13 @@ formalités du référendum, à la promulgation et à l'exécution de la présen
 Loi promulguée par le Conseil d'Etat le 19 juillet 1949, avec effet au 1er juillet
 1949.
 
-Disposition transitoire à la modification du 21 novembre 19842)
+Disposition transitoire à la modification du 21 novembre 19845)
 Pour 1985, les subventions versées à la caisse cantonale d'assurance
-populaire, en application des articles 13 et 14 de la loi du 21 avril 19493), sont
+populaire, en application des articles 13 et 14 de la loi du 21 avril 19496), sont
 réduites de 50%.
 
-2)
-3)
+5)
+6)
 
 6
 
