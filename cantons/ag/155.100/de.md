@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.100"
 title: "Gerichtsorganisationsgesetz"
 lang: "de"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/3334/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/3335/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1015"
 format: "pdf"
 ---
@@ -195,8 +195,6 @@ der Verhandlungen
 B. Presse, Radio,
 Fernsehen
 
-4
-
 § 14
 1
 Die Verhandlungen der Gerichte sind öffentlich. Vorbehalten bleiben die
@@ -206,9 +204,9 @@ Die Beratungen sind geheim.
 3
 Ohne Bewilligung des Gerichtes sind Bild- und Tonaufnahmen im
 Gerichtsgebäude und bei dessen Zugängen untersagt. Widerhandlungen
-können mit Ordnungsbusse bis 500 Franken oder Haft bis zu 3 Tagen
-geahndet werden.
+können mit Ordnungsbussen bis 500 Franken geahndet werden. 1)
 § 15
+1
 Berichterstattungen über Gerichtsverhandlungen durch Presse, Radio
 und Fernsehen müssen sachlich sein und dürfen niemanden unnötig blossstellen.
 2
@@ -218,16 +216,22 @@ zu veröffentlichen.
 3
 Gerichtsberichterstatter, die gegen die für Berichterstattung aufgestellten
 Regeln verstossen, können durch Entscheid des Obergerichtes von den
-öffentlichen Verhandlungen der Gerichte des Kantons ausgeschlossen
-werden.
+
+1) Fassung gemäss Ziffer I./2. der Übergangsverordnung über die Umsetzung der
+
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
+November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 315).
+
 4
-Der Regierungsrat regelt die Gerichtsberichterstattung in einer Verordnung.
-1
 
 Gerichtsorganisationsgesetz
 
 155.100
 
+öffentlichen Verhandlungen der Gerichte des Kantons ausgeschlossen
+werden.
+4
+Der Regierungsrat regelt die Gerichtsberichterstattung in einer Verordnung.
 § 16
 1
 Die Amtssprache der Gerichte ist Deutsch. Das Gericht kann Ausnah- C. Amtssprache
@@ -265,30 +269,31 @@ Bestellung
 I. Ordentliche
 Organisation
 
-§ 21
-Der Grosse Rat kann durch Dekret für einen Kreis die Zahl der Friedens- II. Ausserrichter und Statthalter erhöhen und deren Zuständigkeit auf die Gemein- ordentliche
-Organisation
-den des Kreises aufteilen, wenn es die Geschäftslast erfordert.
-
-§ 22
-1
-Ist der Friedensrichter aus zwingenden Gründen an der Ausübung des B. Vertretung bei
-Verhinderung
-Amtes verhindert, vertritt ihn der Statthalter.
-
 5
 
 155.100
 
 Gerichtsorganisationsgesetz
 
-Ist auch der Statthalter verhindert, bezeichnet der Gerichtspräsident den
-Friedensrichter eines anderen Kreises des Bezirkes als Vertreter.
-2
+II. Ausserordentliche
+Organisation
+
+§ 21
+Der Grosse Rat kann durch Dekret für einen Kreis die Zahl der Friedensrichter und Statthalter erhöhen und deren Zuständigkeit auf die Gemeinden des Kreises aufteilen, wenn es die Geschäftslast erfordert.
+
+B. Vertretung bei
+Verhinderung
 
 C. Vertretung
 zur Entlastung
 
+§ 22
+1
+Ist der Friedensrichter aus zwingenden Gründen an der Ausübung des
+Amtes verhindert, vertritt ihn der Statthalter.
+2
+Ist auch der Statthalter verhindert, bezeichnet der Gerichtspräsident den
+Friedensrichter eines anderen Kreises des Bezirkes als Vertreter.
 § 23
 Eine Vertretung des Friedensrichters durch den Statthalter ist auch zulässig, wenn sie zur Entlastung des Friedensrichters nötig ist.
 
@@ -310,13 +315,6 @@ a) Die Gerichtspräsidenten
 
 A. Anzahl
 
-B. Amtssitz
-
-C. Vertretung bei
-Verhinderung
-I. Ordentliche
-Vertretung
-
 § 26
 1
 Jeder Bezirk hat einen vollamtlichen Gerichtspräsidenten.
@@ -324,13 +322,6 @@ Jeder Bezirk hat einen vollamtlichen Gerichtspräsidenten.
 Der Grosse Rat kann durch Dekret die Zahl der Gerichtspräsidenten
 erhöhen, wenn es die Geschäftslast erfordert. Zusätzliche Stellen sind als
 Voll- oder als Teilamt möglich. 1)
-§ 27
-Amtssitz des Gerichtspräsidenten ist der Hauptort des Bezirkes.
-§ 28
-Ist der Gerichtspräsident aus zwingenden Gründen an der Ausübung des
-Amtes verhindert, vertritt ihn der Vizepräsident. Ist auch dieser verhindert, tritt an seine Stelle ein Bezirksrichter.
-
-1
 
 1) Fassung gemäss Ziff. 1 des Gesetzes über Massnahmen zur Erneuerung der
 
@@ -340,12 +331,23 @@ Justiz vom 19. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 352).
 
 Gerichtsorganisationsgesetz
 
+§ 27
+Amtssitz des Gerichtspräsidenten ist der Hauptort des Bezirkes.
+
 155.100
 
+B. Amtssitz
+
+§ 28
+1
+Ist der Gerichtspräsident aus zwingenden Gründen an der Ausübung des C. Vertretung bei
+Amtes verhindert, vertritt ihn der Vizepräsident. Ist auch dieser verhin- Verhinderung
+I. Ordentliche
+dert, tritt an seine Stelle ein Bezirksrichter.
+Vertretung
 2
 Ist innerhalb des Bezirksgerichtes kein Stellvertreter des Gerichtspräsidenten verfügbar, überträgt das Obergericht die Vertretung dem
 Gerichtspräsidenten eines andern Bezirksgerichtes.
-
 § 29
 1
 Ist bei längerer Verhinderung des Gerichtspräsidenten eine geordnete II. AusserGeschäftserledigung nicht mehr möglich, stellt das Obergericht dem ordentliche
@@ -377,14 +379,17 @@ Zahl der Richter und Ersatzrichter entsprechend erhöhen.
 2
 Das Gericht erlässt für die Geschäftsverteilung ein Reglement, welches
 vom Obergericht zu genehmigen ist.
-§ 33
-Amtssitz des Bezirksgerichtes ist der Hauptort des Bezirkes.
-
-B. Amtssitz
 
 7
 
 155.100
+
+Gerichtsorganisationsgesetz
+
+B. Amtssitz
+
+§ 33
+Amtssitz des Bezirksgerichtes ist der Hauptort des Bezirkes.
 
 C. Sitzungen
 des Gerichtes
@@ -413,8 +418,6 @@ auf ein anderes
 Gericht
 
 8
-
-Gerichtsorganisationsgesetz
 
 § 34
 1
