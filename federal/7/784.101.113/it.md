@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo"
 lang: "it"
-version: "2005-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20051201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20051201-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 dell’Ufficio federale delle comunicazioni sui servizi
 di telecomunicazione e gli elementi d’indirizzo
-del 9 dicembre 1997 (Stato 22 novembre 2005)
+del 9 dicembre 1997 (Stato 12 dicembre 2006)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 28 della legge del 30 aprile 19971 sulle telecomunicazioni;
@@ -39,7 +39,7 @@ RS 784.101.1
 3
 RS 784.104
 4
-Nuovo testo degli ultimi due per. giusta il n. I dell’O dell’UFCOM del 20 nov. 2001,
+Nuovo testo del secondo e terzo per. giusta il n. I dell’O dell’UFCOM del 20 nov. 2001,
 in vigore dal 1° gen. 2002 (RU 2001 3130).
 
 1
@@ -154,7 +154,7 @@ individuali (5a edizione)
 11. Prescrizioni tecniche e amministrative relative alla migrazione dei numeri 01
 verso 044 (4a edizione)
 12. Prescrizioni tecniche e amministrative relative ai numeri brevi dei servizi
-d’informazione sugli elenchi (3a edizione)
+d’informazione sugli elenchi (4a edizione)
 13. Prescrizioni tecniche e amministrative relative all’attribuzione e alla gestione
 di nomi di dominio di secondo livello che dipendono dal dominio «.ch»
 (4a edizione)
@@ -167,9 +167,10 @@ di nomi di dominio di secondo livello che dipendono dal dominio «.ch»
 
 Il testo dei piani nazionali di numerazione e delle prescrizioni tecniche e amministrative
 non è pubblicato né nella RU né nella RS. È ottenibile presso l’Ufficio federale delle
-comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne
-(vedi RU 1999 600 2470 3589, 2000 1056 2066 2229 3009, 2001 1024 2145 3130,
-2002 2673, 2003 276 368 3246, 2004 1031, 2005 673 4625 5033).
+comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne o all’indirizzo Internet
+www.ufcom.admin.ch (vedi RU 1999 600 2470 3589, 2000 1056 2066 2229 3009, 2001
+1024 2145 3130, 2002 2673, 2003 276 368 3246, 2004 1031, 2005 673 4625 5033, 2006
+4907).
 Approvato dalla Commissione federale delle comunicazioni il 20 ago. 2003.
 Approvato dalla Commissione federale delle comunicazioni il 9 dic. 1997.
 Approvato dalla Commissione federale delle comunicazioni il 9 dic. 1997.
