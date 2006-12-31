@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "173.111"
 title: "Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/84341/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/84342/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17075"
 format: "pdf"
 ---
@@ -74,7 +74,7 @@ festgesetzt werden.
 
 Barauslagen und Entschädigungen sind zu den Gebühren hinzuzurechnen,
 ausgenommen Kanzleigebühren, die in der Gebühr enthalten sein können.
-SRSZ 1.2.2005
+SRSZ 1.2.2007
 
 1
 
@@ -204,7 +204,7 @@ Die Zeit für die Hin- und Rückfahrt vom Wohn- und Arbeitsort ist in Anrechnung
 Für Auskünfte von Drittpersonen können die gleichen Entschädigungen wie für
 Zeugen ausgerichtet werden.
 
-SRSZ 1.2.2005
+SRSZ 1.2.2007
 
 3
 
@@ -411,7 +411,7 @@ Bezirksbehörden
 
 Die Gebührenansätze der Gemeinden sind sinngemäss für die Amtshandlungen der Bezirksbehörden anzuwenden.
 
-SRSZ 1.2.2005
+SRSZ 1.2.2007
 
 5
 
@@ -468,7 +468,7 @@ bis
 
 100.100.40.-
 
-bis 7 000.bis 20 000.bis
+bis 20 000.bis 20 000.bis
 500.-
 
 Regierungsrat
@@ -579,7 +579,7 @@ bis
 bis
 bis
 
-50 000.4 000.4 000.900.-
+50 000.4 000.6 000.900.-
 
 60.-
 
@@ -666,7 +666,7 @@ Erläuterung eines Entscheides
 Behandlung einer Haftbeschwerde durch
 Gerichtspräsident
 
-SRSZ 1.2.2005
+SRSZ 1.2.2007
 
 Verfahren bei Übertretungen
 
@@ -724,7 +724,7 @@ Fr.
 bis
 bis
 
-400.4 000.-
+400.6 000.-
 
 100.-
 
@@ -825,8 +825,8 @@ Sie tritt mit der Veröffentlichung in Kraft.
 GS 16-638 mit Änderungen vom 20. August 1979 (GS 17-157), vom 11. Dezember 1984 (GS
 17-518), vom 18. Dezember 1990 (GS 18-75), vom 1. Dezember 1992 (GS 18-288), vom 29.
 November 1994 (GS 18-517), vom 17. Dezember 1996 (GS 19-172), vom 14. Dezember 1999
-(GS 19-478), vom 10. Dezember 2002 (Abl 2002 2133), vom 2. Dezember 2003 (Abl 2003
-1983) und vom 7. Dezember 2004 (Abl 2004 2099).
+(GS 19-478), vom 10. Dezember 2002 (GS 20-347), vom 2. Dezember 2003 (GS 20-468), vom
+7. Dezember 2004 (GSl 20-621) und vom 19. Dezember 2006 (GS 21-107).
 2
 In der Fassung gemäss § 240 ZPO (GS 16-563).
 3
@@ -837,11 +837,12 @@ Abs. 2 neu eingefügt am 18. Dezember 1990. In Kraft getreten am 1. Januar 1991.
 
 Abs. 1 in der Fassung vom 18. Dezember 1990 und Abs. 2 in der Fassung vom 1. Dezember
 1992.
-5
 Abs. 1 und 3 in der Fassung vom 11. Dezember 1984, Abs. 2 in der Fassung vom und Abs. 4
 neu eingefügt am 2. Dezember 2003.
 6
 Fassung vom 14. Dezember 1999.
+5
+
 7
 
 Abs. 2 und 3 in der Fassung vom 11. Dezember 1984.
@@ -860,6 +861,7 @@ Fassung vom 7. Dezember 2004.
 
 Überschrift und Abs. 3 (neu) in der Fassung vom 18. Dezember 1990; Abs. 1 in der Fassung
 vom 2. Dezember 2003.
+
 12
 13
 14
@@ -877,7 +879,7 @@ Nr. 5 in der Fassung vom 14. Dezember 1999, Nrn. 6 bis 14 in der Fassung vom 1. 
 17
 Nr. 17 in der Fassung vom 1. Dezember 1992 und Nr. 16 in der Fassung vom 17. Dezember
 1996.
-SRSZ 1.2.2005
+SRSZ 1.2.2007
 
 9
 
@@ -887,20 +889,21 @@ SRSZ 1.2.2005
 20
 21
 22
-23
 
 Die bisherige Nr. 17 wird neu Nr. 18 (Änderung vom 18. Dezember 1990).
 Die bisherige Nr. 18 wird neu Nr. 19 (Änderung vom 18. Dezember 1990).
 Fassung vom 7. Dezember 2004.
 In der Fassung vom 1. Dezember 1992.
 Nrn. 24 und 25 in der Fassung vom 1. Dezember 1992.
-Nrn. 27 bis 31 in der Fassung vom 1. Dezember 1992.
 
+23
+
+Nrn. 27, 28, 30 und 31 in der Fassung vom 1. Dezember 1992 und Nr. 29 in der Fassung vom
+19. Dezember 2006.
 24
-
-Nrn. 2, 8, 9, 11, 12 und 14 in der Fassung vom 1. Dezember 1992, Nrn. 5, 7 und 13 in der
-Fassung vom 17. Dezember 1996 und Nrn. 1, 3, 4, 6 und 10 in der Fassung vom 7. Dezember
-2004.
+Nrn. 2, 8, 9, 11 und 14 in der Fassung vom 1. Dezember 1992, Nrn. 5, 7 und 13 in der
+Fassung vom 17. Dezember 1996, Nrn. 1, 3, 4, 6 und 10 in der Fassung vom 7. Dezember 2004
+und Nr. 12 in der Fassung vom 19. Dezember 2006.
 25
 Nr. 18 in der Fassung vom 18. Dezember 1990 und Nrn. 15-17 in der Fassung vom 1. Dezember 1992.
 26
@@ -910,27 +913,29 @@ Die bisherigen Nrn. 18 und 19 werden neu zu Nrn. 19 und 20 (Änderung vom 8. Dez
 In der Fassung vom 18. Dezember 1990.
 28
 29
-30
 
 In der Fassung vom 11. Dezember 1984.
 In der Fassung vom 14. Dezember 1999.
-In der Fassung vom 1. Dezember 1992.
 
+30
+
+Nr. 2 in der Fassung vom 1. Dezember 1992 und Nr. 3 in der Fassung vom 19. Dezember
+2006.
 31
-
 Nr. 5 in der Fassung vom 18. Dezember 1990; Nrn. 4 und 6 in der Fassung vom 7. Dezember
 2004.
-Nrn. 7 und 8 in der Fassung vom 7. Dezember 2004.
-
 32
+Nrn. 7 und 8 in der Fassung vom 7. Dezember 2004.
 33
 
 Nrn. 11 und 12 in der Fassung vom 18. Dezember 1990, Nr. 10 in der Fassung vom 1. Dezember 1992 und Nr. 9 in der Fassung vom 17. Dezember 1996.
-34
 In der Fassung vom 11. Dezember 1994.
+
+34
 35
 
-Änderungen vom 10. Dezember 2002 sind am 1. Januar 2003 (Abl 2002 2134), vom 2. Dezember 2003 am 1. Januar 2004 (Abl 2003 1984) und vom 7. Dezember 2004 am 1. Januar
-2005 (Abl 2004 2100) in Kraft getreten.
+Änderungen vom 10. Dezember 2002 sind am 1. Januar 2003 (Abl 2002 2134), vom 2. Dezember 2003 am 1. Januar 2004 (Abl 2003 1984), vom 7. Dezember 2004 am 1. Januar 2005
+(Abl 2004 2100) und vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2006 2312) in Kraft
+getreten.
 
 10
