@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/27"
 title: "Legge sull'energia del 26 giugno 1998 (LEne)"
 short: "LEne"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20050101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sull’energia
 730.0
 
 (LEne)
-del 26 giugno 1998 (Stato 30 novembre 2004)
+del 26 giugno 1998 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 24septies e 24octies della Costituzione federale1;
@@ -60,13 +60,13 @@ l’esecuzione della presente legge con le organizzazioni economiche.
 3 Prima di emanare prescrizioni d’esecuzione, esaminano i provvedimenti volontari
 
 dell’economia. Se è possibile e necessario, riprendono, parzialmente o totalmente,
-convenzioni nel diritto d’esecuzione. Sono fatte salve la legge federale sui cartelli e
-altre limitazioni alla concorrenza3, come pure la legge federale del 6 ottobre 19954
-sugli ostacoli tecnici al commercio.
+convenzioni nel diritto d’esecuzione. Sono fatte salve la legge federale del 6 ottobre
+19953 sui cartelli e altre limitazioni alla concorrenza, come pure la legge federale del
+6 ottobre 19954 sugli ostacoli tecnici al commercio.
 
 RU 1999 197
 1
-RS 101
+[CS 1 3]
 2
 FF 1996 IV 872
 3
@@ -142,10 +142,6 @@ Linee direttrici per l’approvvigionamento energetico
 1 Un approvvigionamento energetico sicuro presuppone una sufficiente disponibilità,
 
 un’offerta differenziata e sistemi di distribuzione tecnicamente sicuri ed efficaci.
-2 Un approvvigionamento energetico economico si basa sulle forze di mercato, la
-
-trasparenza dei costi e la capacità concorrenziale internazionale, come pure su una
-politica energetica coordinata a livello internazionale.
 
 2
 
@@ -153,6 +149,10 @@ politica energetica coordinata a livello internazionale.
 
 Legge
 
+2 Un approvvigionamento energetico economico si basa sulle forze di mercato, la
+
+trasparenza dei costi e la capacità concorrenziale internazionale, come pure su una
+politica energetica coordinata a livello internazionale.
 3 Approvvigionamento
 
 energetico compatibile con le esigenze della protezione
@@ -203,16 +203,10 @@ di energia equivalente da parte di nuovi impianti nazionali di produzione.
 riservata agli impianti la cui potenza non supera 1 MW. L’autorità competente in virtù
 del diritto cantonale può, in singoli casi, ridurre la rimunerazione in modo adeguato se
 vi è una manifesta sproporzione tra il prezzo di ripresa e i costi di produzione.
-5 Le aziende forniscono l’energia ai produttori indipendenti agli stessi prezzi che
-
-richiedono agli altri acquirenti.
-6 Il Cantone designa l’autorità incaricata di fissare, in caso di controversia, le condi-
-
-zioni di raccordo per i produttori indipendenti.
 
 5
 
-Introdotto dal n. II 6 dell'all. alla L del 21 mar. 2003 sull'energia nucleare, in vigore dal
+Introdotto dal n. II 6 dell’all. alla L del 21 mar. 2003 sull’energia nucleare, in vigore dal
 1° gen. 2005 (RS 732.1).
 
 3
@@ -221,7 +215,14 @@ Introdotto dal n. II 6 dell'all. alla L del 21 mar. 2003 sull'energia nucleare, 
 
 Energia
 
+5 Le aziende forniscono l’energia ai produttori indipendenti agli stessi prezzi che
+
+richiedono agli altri acquirenti.
+6 Il Cantone designa l’autorità incaricata di fissare, in caso di controversia, le condi-
+
+zioni di raccordo per i produttori indipendenti.
 7 Le spese supplementari delle imprese di distribuzione dell’elettricità per la ripresa di
+
 energia elettrica da produttori indipendenti sono finanziate dagli esercenti della rete di
 trasmissione con un supplemento sui costi di trasmissione delle reti ad alta tensione.6
 
@@ -263,6 +264,18 @@ lo stato della tecnica e gli sviluppi internazionali.
 
 devono rispettare le prescrizioni della presente legge concernenti la collaborazione
 con l’economia.
+
+6
+
+4
+
+Nuovo testo giusta il n. II 6 dell’all. alla L del 21 mar. 2003 sull’energia nucleare, in vigore
+dal 1° gen. 2005 (RS 732.1).
+
+730.0
+
+Legge
+
 Art. 9
 
 Edifici
@@ -275,17 +288,6 @@ revoli all’impiego parsimonioso e razionale dell’energia e all’impiego di 
 prescrizioni sull’impiego parsimonioso e razionale dell’energia nelle
 nuove costruzioni e negli edifici esistenti. Tengono conto al riguardo del livello della
 tecnica ed evitano ingiustificati ostacoli tecnici al commercio.
-
-6
-
-4
-
-Nuovo testo giusta il n. II 6 dell'all. alla L del 21 mar. 2003 sull'energia nucleare, in vigore
-dal 1° gen. 2005 (RS 732.1).
-
-730.0
-
-Legge
 
 3 Emanano in particolare prescrizioni sul conteggio individuale delle spese di riscal-
 
@@ -335,8 +337,12 @@ b.
 
 esperimenti sul terreno e analisi destinati a provare e valutare tecniche energetiche, la valutazione di provvedimenti di politica energetica o la rilevazione
 dei dati necessari.
+5
 
+730.0
 Art. 13
+
+Energia
 
 Impiego dell’energia e recupero del calore residuo
 
@@ -348,12 +354,6 @@ l’impiego parsimonioso e razionale dell’energia;
 b.
 
 l’impiego di energie rinnovabili;
-
-5
-
-730.0
-
-Energia
 
 c.
 
@@ -399,9 +399,17 @@ Contributi globali
 singoli progetti in questo settore solo in casi eccezionali.
 2 I contributi globali sono versati ai Cantoni che attuano propri programmi promo-
 
-zionali a sostegno di provvedimenti per l’impiego parsimonioso e razionale dell’energia come pure per l’impiego di energie rinnovabili e il recupero del calore
+zionali a sostegno di provvedimenti per l’impiego parsimonioso e razionale
+dell’energia come pure per l’impiego di energie rinnovabili e il recupero del calore
 residuo. Almeno il 50 per cento dell’importo globale versato a un Cantone è riservato
 al promovimento di provvedimenti presi da privati.
+
+6
+
+730.0
+
+Legge
+
 3 I contributi globali non devono superare il credito annuo autorizzato dal Cantone per
 
 la realizzazione del programma. Il loro importo è calcolato secondo l’ammontare di
@@ -410,13 +418,6 @@ tale credito e l’efficacia del programma promozionale del Cantone.
 
 cia e le ripercussioni del programma realizzato come pure l’impiego dei mezzi
 finanziari messi loro a disposizione.
-
-6
-
-730.0
-
-Legge
-
 5 I mezzi finanziari non utilizzati nel corso dell’anno devono essere rimborsati alla
 Confederazione. Invece del rimborso, l’Ufficio federale può autorizzarne il riporto sul
 programma da realizzare nell’anno successivo.
@@ -471,19 +472,18 @@ g.
 
 convenire obiettivi di sviluppo del consumo energetico dei grandi consumatori.
 
-2 La Confederazione e, nel quadro delle loro competenze, i Cantoni possono favorire
-
-la conclusione di convenzioni indicando obiettivi e termini.
-3 Le organizzazioni collaborano nell’adempimento dei loro compiti con le autorità
-
-federali e cantonali competenti come pure con le altre organizzazioni interessate.
-
 7
 
 730.0
 
 Energia
 
+2 La Confederazione e, nel quadro delle loro competenze, i Cantoni possono favorire
+
+la conclusione di convenzioni indicando obiettivi e termini.
+3 Le organizzazioni collaborano nell’adempimento dei loro compiti con le autorità
+
+federali e cantonali competenti come pure con le altre organizzazioni interessate.
 Art. 18
 
 Mandati di prestazione e vigilanza degli enti pubblici
@@ -542,6 +542,13 @@ Obbligo di informare
 chi che consumano energia è tenuto a fornire alle autorità federali le informazioni
 indispensabili per la preparazione e la realizzazione dei provvedimenti, come pure per
 la verifica della loro efficacia.
+
+8
+
+730.0
+
+Legge
+
 2 Gli interessati forniscono i documenti necessari alle autorità e garantiscono loro
 l’accesso agli impianti durante il normale orario di lavoro.
 
@@ -554,12 +561,6 @@ Trattamento di dati personali
 compresi quelli degni di particolare protezione concernenti azioni e sanzioni penali
 (art. 28 cpv. 3).
 2 Può conservare questi dati su un supporto elettronico.
-
-8
-
-730.0
-
-Legge
 
 Art. 23
 
@@ -588,10 +589,9 @@ Art. 25
 
 Protezione giuridica
 
-1 La procedura e la protezione giuridica sono disciplinate dalla legge federale del
+1 La procedura di ricorso e la protezione giuridica sono rette dalle disposizioni gene-
 
-20 dicembre 1968 7 sulla procedura amministrativa e dalla legge federale del
-16 dicembre 19438 sull’organizzazione giudiziaria.
+rali sull’amministrazione della giustizia federale.7
 2 Le controversie in materia di conteggio delle spese di riscaldamento e di acqua calda
 
 (art. 9 cpv. 3) sottostanno alla giurisdizione civile. In caso di rapporti di locazione, si
@@ -603,7 +603,18 @@ Ricorso delle autorità
 L’Ufficio federale è legittimato ad avvalersi dei rimedi giuridici previsti dal diritto
 federale contro le decisioni delle autorità cantonali prese in virtù della presente legge e
 delle sue disposizioni d’applicazione.
+
+7
+
+Nuovo testo giusta il n. 69 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+
+9
+
+730.0
 Art. 27
+
+Energia
 
 Espropriazione
 
@@ -613,12 +624,7 @@ della geotermia o degli idrocarburi o al recupero del calore residuo, i Cantoni 
 procedere a espropriazioni o delegare questo diritto a terzi.
 2 Nelle loro disposizioni, i Cantoni possono dichiarare applicabile la legge federale
 
-del 20 giugno 19309 sull’espropriazione. Essi prevedono che:
-
-7
-8
-9
-
+del 20 giugno 19308 sull’espropriazione. Essi prevedono che:
 a.
 
 il Governo cantonale decide in merito a opposizioni rimaste controverse;
@@ -628,21 +634,11 @@ b.
 il presidente della Commissione federale di stima può autorizzare la procedura abbreviata se è possibile determinare esattamente chi è interessato
 dall’espropriazione.
 
-RS 172.021
-RS 173.110
-RS 711
-
-9
-
-730.0
-
-Energia
-
 3 Per gli impianti conformemente al capoverso 1 che si estendono sul territorio di più
 
 Cantoni è applicabile la legislazione federale in materia di espropriazione.
 
-Capitolo 7: Disposizione penale
+Capitolo 7:9 Disposizione penale
 Art. 28
 1 Chiunque, intenzionalmente:
 
@@ -650,7 +646,8 @@ a.
 
 viola le prescrizioni su impianti, veicoli e apparecchi prodotti in serie (art. 8);
 
-abis.10viola le prescrizioni concernenti la caratterizzazione dell’elettricità (art. 5bis);
+abis. 10 viola le prescrizioni concernenti la caratterizzazione dell’elettricità (art.
+5bis);
 b.
 
 rifiuta di fornire le informazioni richieste dall’autorità competente o fornisce a
@@ -665,8 +662,28 @@ dichiarata punibile oppure contravviene a una decisione che gli è stata notific
 2 L’infrazione colposa è punita con una multa sino a 10 000 franchi.
 3 Le infrazioni contro la presente legge sono perseguite e giudicate conformemente
 
-alla legge federale sul diritto penale amministrativo 11 . L’autorità competente è
-l’Ufficio federale.
+alla legge federale del 22 marzo 197411 sul diritto penale amministrativo. L’autorità
+competente è l’Ufficio federale.
+
+8
+9
+
+10
+11
+
+10
+
+RS 711
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la
+chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della
+LF del 13. dic. 2002 (RU 2006 3459).
+Introdotta dal n. II 6 dell’all. alla L del 21 mar. 2003 sull’energia nucleare, in vigore dal
+1° gen. 2005 (RS 732.1).
+RS 313.0
+
+730.0
+
+Legge
 
 Capitolo 8: Disposizioni finali
 Art. 29
@@ -685,15 +702,16 @@ Referendum ed entrata in vigore
 Data dell’entrata in vigore:13 1° gennaio 1999
 L’articolo 15 entra in vigore il 1° gennaio 2000.
 
-10
-11
 12
 13
 
-10
-
-Introdotta dal n. II 6 dell'all. alla L del 21 mar. 2003 sull'energia nucleare, in vigore dal
-1° gen. 2005 (RS 732.1).
-RS 313.0
 [RU 1991 1018]
 DCF del 7 dic. 1998 (RU 1999 206).
+
+11
+
+730.0
+
+12
+
+Energia
