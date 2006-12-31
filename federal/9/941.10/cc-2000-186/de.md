@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/186"
 title: "Bundesgesetz vom 22. Dezember 1999 über die Währung und die Zahlungsmittel (WZG)"
 short: "WZG"
 lang: "de"
-version: "2000-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/186/20000501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-186-20000501-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/186/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-186-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 941.10
 
 (WZG)
-vom 22. Dezember 1999 (Stand am 2. Mai 2000)
+vom 22. Dezember 1999 (Stand am 1. Januar 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 99, 122 Absatz 1 und 123 Absatz 1 der Bundesverfassung1,
@@ -55,20 +55,19 @@ Annahmepflicht
 nehmen. Umlauf-, Gedenk- und Anlagemünzen werden von der Schweizerischen
 Nationalbank und den öffentlichen Kassen des Bundes unbeschränkt zum Nennwert
 angenommen.
-2 Schweizerische Banknoten müssen von jeder Person unbeschränkt an Zahlung ge-
+2 Schweizerische Banknoten müssen von jeder Person unbeschränkt an Zahlung
 
-nommen werden.
+genommen werden.
 3 Auf Franken lautende Sichtguthaben bei der Schweizerischen Nationalbank müs-
 
 sen von jeder Person, die dort über ein Konto verfügt, unbeschränkt an Zahlung
 genommen werden.
 
 AS 2000 1144
-SR 101
-BBl 1999 7258
-
 1
+SR 101
 2
+BBl 1999 7258
 
 1
 
@@ -89,6 +88,7 @@ aus.
 
 gen oder ausser Kurs zu setzen sind.
 4 Der Bundesrat bestimmt die Bilder und Eigenschaften der Umlaufmünzen. Er legt
+
 deren Nennwert im Einvernehmen mit der Schweizerischen Nationalbank fest.
 5 Er ordnet den Münzwechsel durch öffentliche Kassen des Bundes und die Aus-
 
@@ -129,7 +129,6 @@ aus. Sie bestimmt deren Nennwerte und Gestaltung.
 2 Sie nimmt die nicht benötigten Noten unbeschränkt gegen Vergütung des Nenn-
 
 werts zurück.
-3 Die Nationalbank zieht abgenützte und beschädigte Noten aus dem Umlauf zurück.
 
 3
 
@@ -141,6 +140,7 @@ Währung und die Zahlungsmittel
 
 941.10
 
+3 Die Nationalbank zieht abgenützte und beschädigte Noten aus dem Umlauf zurück.
 4 Die Nationalbank kann zur Gewährleistung der Bargeldversorgung Vorschriften
 
 über die Art und Weise, den Ort und die Zeit von Noteneinlieferungen und Notenbezügen erlassen.
@@ -158,15 +158,15 @@ Art. 9
 
 Rückruf
 
-1 Die Nationalbank kann Notenabschnitte, Notentypen und Notenserien zurückru-
-
-fen.
+1 Die Nationalbank kann Notenabschnitte, Notentypen und Notenserien zurückrufen.
 2 Die öffentlichen Kassen des Bundes nehmen die zurückgerufenen Noten während
 
 sechs Monaten, von der ersten Bekanntmachung des Rückrufes an gerechnet, zum
 Nennwert als Zahlung an.
 3 Die Nationalbank ist während 20 Jahren, von der ersten Bekanntmachung des
-Rückrufes an gerechnet, verpflichtet, die zurückgerufenen Noten zum Nennwert umzutauschen.
+
+Rückrufes an gerechnet, verpflichtet, die zurückgerufenen Noten zum Nennwert
+umzutauschen.
 4 Der Gegenwert der innert dieser Frist nicht zum Umtausch eingereichten Noten
 
 fällt an den Schweizerischen Fonds für Hilfe bei nicht versicherbaren Elementarschäden.
@@ -177,23 +177,24 @@ Die Nationalbank legt die Bedingungen, unter denen Träger des Zahlungsverkehrs
 bei ihr auf Franken lautende Sichtguthaben unterhalten können, gestützt auf das
 Nationalbankgesetz vom 23. Dezember 19534 fest.
 
-5. Abschnitt: Strafbestimmung
-Art. 11
-1 Wer entgegen den Vorschriften von Artikel 99 der Bundesverfassung5 und dieses
-
-Gesetzes auf Schweizerfranken lautende Münzen oder Banknoten ausgibt oder in
-Umlauf setzt, wird mit Gefängnis oder Busse bestraft.
-
 4
-5
 
-SR 951.11
-SR 101
+[AS 1954 599, 1979 983, 1993 399, 1997 2252, 1998 2847 Anhang Ziff. 7, 2000 1144
+Anhang Ziff. 4, 2004 297 Ziff. I 6. AS 2004 1985 Anhang Ziff. I 2]. Siehe heute das BG
+vom 3. Okt. 2003 (SR 951.11).
 
 3
 
 941.10
 
+Handel
+
+5. Abschnitt: Strafbestimmung
+Art. 11
+1 Wer entgegen den Vorschriften von Artikel 99 der Bundesverfassung und dieses
+
+Gesetzes auf Schweizerfranken lautende Münzen oder Banknoten ausgibt oder in
+Umlauf setzt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.5
 2 Die Widerhandlungen unterliegen der Bundesgerichtsbarkeit.
 
 6. Abschnitt: Referendum und Inkrafttreten
@@ -201,28 +202,29 @@ Art. 12
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Mai 2000 6
+Datum des Inkrafttretens: 1. Mai 20006
 
+5
 6
 
 4
 
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
 BRB vom 12. April 2000 (AS 2000 1147)
-
-Handel
-
-941.10
 
 Währung und die Zahlungsmittel
 
+941.10
 Anhang
 
 Aufhebung und Änderung bisherigen Rechts
-1. Das Bundesgesetz vom 18. Dezember 19707 über das Münzwesen wird
-aufgehoben.
+1. Das Bundesgesetz vom 18. Dezember 19707 über das Münzwesen
+wird aufgehoben.
 2. Das Obligationenrecht8 wird wie folgt geändert:
 Art. 84
 ...
+
 3. Das Strafgesetzbuch9 wird wie folgt geändert:
 Ingress
 ...
@@ -234,30 +236,34 @@ Art. 249
 ...
 Art. 327
 Aufgehoben
-4. Das Nationalbankgesetz vom 23. Dezember 195310 wird wie folgt geändert:
+
+7
+8
+9
+
+[AS 1971 360, 1997 2755]
+SR 220. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 311.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+5
+
+941.10
+
+4. Das Nationalbankgesetz vom 23. Dezember 195310
+wird wie folgt geändert:
 Ingress
 ...
 III. Kapitel (Art. 17–24)
 Aufgehoben
 Art. 63 Ziff. 2 Bst. d–f
 Aufgehoben
-7
-8
-9
-10
-
-[AS 1971 360, 1997 2755]
-SR 220. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 311.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 951.11. Die hiernach aufgeführten Änd. sind ausgeführt im genannten Erlass.
-
-5
-
-941.10
-
 Art. 64 und 65
 Aufgehoben
 
+10
+
 6
+
+SR 951.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Handel
