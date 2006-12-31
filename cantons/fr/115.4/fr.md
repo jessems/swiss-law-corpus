@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.4"
 title: "Dekret über die Anwendung neuer Techniken zur Resultatermittlung bei Volksabstimmungen"
 lang: "fr"
-version: "2004-11-01"
-source: "https://www.lexfind.ch/tolv/20360/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/20362/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4678"
 format: "pdf"
 ---
@@ -108,7 +108,7 @@ chaque prise de contact avec l’extérieur.
 Art. 7
 Entrée en vigueur et expiration
 Ce décret entre en vigueur le 1er novembre 2004 et expire le 31 décembre
-2006.
+2009.
 
 Approbation
 Ce décret a été approuvé par la Chancellerie fédérale le 21.9.2004.
