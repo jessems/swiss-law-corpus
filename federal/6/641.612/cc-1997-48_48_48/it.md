@@ -4,8 +4,8 @@ sr: "641.612"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/48_48_48"
 title: "Ordinanza del DFF del 28 novembre 1996 sulle agevolazioni fiscali e l'interesse di mora per l'imposta sugli oli minerali"
 lang: "it"
-version: "2002-10-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/48_48_48/20021026/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-48_48_48-20021026-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/48_48_48/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-48_48_48-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,13 +13,12 @@ format: "pdf"
 Ordinanza del DFF
 sulle agevolazioni fiscali e l’interesse di mora per l’imposta
 sugli oli minerali1
-del 28 novembre 1996 (Stato 26 novembre 2002)
+del 28 novembre 1996 (Stato 3 ottobre 2006)
 
 Il Dipartimento federale delle finanze,
 vista la legge federale del 21 giugno 19962 sull’imposizione degli oli minerali
 (LIOm);
-vista l’ordinanza del 20 novembre 19963 sull’imposizione degli oli minerali
-(OIOm),
+vista l’ordinanza del 20 novembre 19963 sull’imposizione degli oli minerali (OIOm),
 ordina:
 
 Sezione 1: Tariffa e interesse di mora
@@ -39,9 +38,9 @@ buti non sospendono l’inizio dell’assoggettamento all’interesse.
 
 Sezione 1a:4 Esenzione dall’imposta di carburanti per aeromobili
 Art. 2a
-1 Il petrolio per il rifornimento di aeromobili impiegati nel traffico di linea o nel ri-
+1 Il petrolio per il rifornimento di aeromobili impiegati nel traffico di linea o nel
 
-manente traffico aereo commerciale, utilizzato per voli esonerati o non esonerati
+rimanente traffico aereo commerciale, utilizzato per voli esonerati o non esonerati
 dall’imposta, può essere acquistato in esenzione da imposta, sempre che:
 a.
 
@@ -74,10 +73,11 @@ al consumo medio dell’aeromobile e alla quantità di minuti di volo.
 3 Per il rifornimento in esenzione da imposta occorre un’autorizzazione della Dire-
 
 zione generale delle dogane.
+4 L’esenzione dall’imposta di carburanti per aeromobili può essere accordata anche
 
-4 L’esenzione dall’imposta di carburanti per aeromobili può essere accordata anche nella procedura di restituzione.Sezione 2: Restituzione
-dell’imposta per gli idrocarburi gassosi
+nella procedura di restituzione.
 
+Sezione 2: Restituzione dell’imposta per gli idrocarburi gassosi
 Art. 3
 L’imposta è restituita su:
 a.
@@ -86,13 +86,11 @@ l’1,2 per mille del volume imponibile all’atto del trasbordo nelle autociste
 
 b.
 
-lo 0,9 per mille del volume imponibile all’atto del trasbordo nei carri cisterna.
+lo 0,9 per mille del volume imponibile all’atto del trasbordo nei carri
+cisterna.
 
 Sezione 3: Restituzione dell’imposta all’agricoltura
 Art. 4
-
-Principio
-
 1 Il consumo secondo norma di un’azienda agricola è calcolato come segue:
 
 a.
@@ -104,49 +102,14 @@ b.
 consumo secondo norma per l’olio diesel: (cifra di superficie + 0,5) × 100 litri.
 
 2 Se la cifra di superficie è 12 o meno, il consumo secondo norma è desumibile
+
 dall’allegato 2.
-3 Le quantità di carburante esenti da imposta provenienti da materie prime rinnovabili o da biomassa sono dedotte dal consumo secondo norma.
-4 Alle aziende che utilizzano, in proprio o in coproprietà, almeno un veicolo a mo-
+3 Le quantità di carburante esenti da imposta provenienti da materie prime rinnova-
 
-tore a due assi è restituita l’imposta corrispondente al consumo integrale secondo
-norma; alle altre aziende è restituita la metà dell’imposta al consumo secondo norma.
-Art. 5
+bili o da biomassa sono dedotte dal consumo secondo norma.
+4 ...5
 
-Veicoli e macchine
-
-1 La restituzione integrale è accordata per i seguenti veicoli a motore a due assi:
-
-2
-
-a.
-
-trattori;
-
-b.
-
-portattrezzi;
-
-c.
-
-carri con motore;
-
-641.612
-
-Agevolazioni fiscali e interesse di mora per l’imposta sugli oli minerali
-
-d.
-
-veicoli agricoli combinati giusta l’articolo 161 capoverso 3 dell’ordinanza
-del 19 giugno 19955 concernente le esigenze tecniche per i veicoli stradali;
-
-e.
-
-veicoli per terreno vario usualmente impiegati nell’agricoltura.
-
-2 La mezza restituzione è accordata per trattori monoassi, le motofalciatrici, gli spia-
-
-natoi a motore, gli erpici a motore e le motosarchiatrici, le macchine semoventi per
-raccogliere l’erba o il fieno.
+Art. 56
 Art. 6
 
 Superfici determinanti
@@ -154,6 +117,20 @@ Superfici determinanti
 1 Per determinare le cifre di superficie si tiene conto delle superfici e colture se-
 
 guenti:
+5
+6
+
+2
+
+Abrogato dal n. I dell’O del DFF dell’11 set. 2006, con effetto dal 1° gen. 2007
+(RU 2006 3929).
+Abrogato dal n. I dell’O del DFF dell’11 set. 2006, con effetto dal 1° gen. 2007
+(RU 2006 3929).
+
+641.612
+
+Agevolazioni fiscali e interesse di mora per l'imposta sugli oli minerali
+
 a.
 
 terreno prativo (naturale o artificiale), ossia le superfici foraggere sulle quali
@@ -184,11 +161,13 @@ vivai di alberi da frutta e forestali;
 g.
 
 colture orticole, ossia le colture di legumi e di erbe condimentarie, eccettuati
-i legumi ottenuti come coltura sussidiaria nelle piantagioni di alberi da frutta, vigne ecc.;
+i legumi ottenuti come coltura sussidiaria nelle piantagioni di alberi da frutta,
+vigne ecc.;
 
 h.
 
-superficie da strame sulla quale è stata effettuata almeno una falciatura foraggera con un apparecchio a motore durante il periodo di restituzione;
+superficie da strame sulla quale è stata effettuata almeno una falciatura
+foraggera con un apparecchio a motore durante il periodo di restituzione;
 
 i.
 
@@ -207,13 +186,20 @@ colture di fiori da recidere.
 superfici in ettari per i coefficienti qui appresso:
 Coefficiente
 
-a.
+a.7
 
-5
+terreno prativo:
+–
 
-terreno prativo
+sfruttato in modo estensivo
 
-1
+0,7
+
+–
+
+altri
+
+1,0
 
 b.
 
@@ -226,16 +212,6 @@ c.
 terreni coltivi
 
 1,7
-
-RS 741.41
-
-3
-
-641.612
-
-Imposte
-
-Coefficiente
 
 d.
 
@@ -253,13 +229,25 @@ f.
 
 vivai di alberi da frutta e forestali
 
+g.8 colture orticole
+7
+8
+
 1,5
+4,5
 
-g.
-
-colture orticole
+Nuovo testo giusta il n. I dell’O del DFF dell’11 set. 2006, in vigore dal 1° gen. 2007
+(RU 2006 3929).
+Nuovo testo giusta il n. I dell’O del DFF dell’11 set. 2006, in vigore dal 1° gen. 2007
+(RU 2006 3929).
 
 3
+
+641.612
+
+Imposte
+
+Coefficiente
 
 h.
 
@@ -289,40 +277,41 @@ Art. 7
 
 Computo delle superfici di terreni prativi nelle regioni di montagna
 
-1 Per le aziende il cui fondo principale è situato in regione di montagna la superficie
+1 Per le aziende la cui parte principale della superficie agricola utile si trova in
 
-di terreni prativi è calcolata secondo l’effettivo del bestiame.
+regione di montagna, la superficie di terreni prativi è calcolata secondo l’effettivo
+del bestiame.9
 2 Il numero di animali è moltiplicato per i coefficienti qui appresso:
 
 Coefficiente
 
 a.
 
-cavalli di meno di 4 anni
+cavalli di meno di 3 anni
 
 0,25
 
 b.
 
-cavalli di 4 anni e più
+cavalli di 3 anni e più
 
 0,50
 
 c.
 
-asini, muli e bardotti sino a 1 anno
+pony e cavalli piccoli
 
 0,25
 
 d.
 
-asini, muli e bardotti di più di 1 anno
+asini, muli e bardotti
 
 0,35
 
 e.
 
-bestiame giovane, di 6 a 12 mesi
+bestiame giovane, da 4 a 12 mesi
 
 0,20
 
@@ -346,12 +335,11 @@ tori e buoi
 
 i.
 
-pecore e capre, eccettuati i greggi transumanti, cervi
+pecore e capre, eccettuati i greggi transumanti, cervi, struzzi
 
-00,5
+0,0510
 
 3 La somma dei risultati delle singole moltiplicazioni è considerata superficie terreni
-
 prativi in ettari.
 4 L’effettivo del bestiame è quello accertato all’atto della stima primaverile per l’as-
 
@@ -359,59 +347,36 @@ sicurazione del bestiame; se il bestiame non è assicurato fa stato il giorno di
 animali dati in estivazione.
 5 Le corporazioni alpestri non hanno diritto alla restituzione dell’imposta.
 
+9
+10
+
+4
+
+Nuovo testo giusta il n. I dell’O del DFF dell’11 set. 2006, in vigore dal 1° gen. 2007
+(RU 2006 3929).
+Nuovo testo giusta il n. I dell’O del DFF dell’11 set. 2006, in vigore dal 1° gen. 2007
+(RU 2006 3929).
+
+Agevolazioni fiscali e interesse di mora per l'imposta sugli oli minerali
+
 Art. 8
+
+641.612
 
 Diversi generi di carburanti
 
 1 Il consumo secondo norma giusta l’articolo 4 è ripartito come segue per genere di
 
-carburante:
-
-4
-
-Agevolazioni fiscali e interesse di mora per l’imposta sugli oli minerali
-
-a.
-
-solo veicoli azionati con motore a benzina:
-
-100% benzina;
-
-b.
-
-solo veicoli azionati con motore diesel:
-
-12% benzina,
-88% olio diesel;
-
-c.
-
-veicoli azionati con motore a benzina e diesel:
-
-35% benzina,
-65% olio diesel.
-
-641.612
-
+carburante: 16 % benzina, 84 % olio diesel.11
 2 Il petrolio, il white spirit e i carburanti ottenuti da materie prime rinnovabili sono
-
 parificati all’olio diesel.
-Art. 9
 
-Indennità agli uffici comunali della campicoltura
-
-L’indennità della Confederazione ammonta a 7 franchi:
-a.
-
-per l’esame di ogni singola domanda ed eventuali chiarimenti;
-
-b.
-
-per ogni quarto d’ora iniziato, per la collaborazione a controlli aziendali.
+Art. 912
 
 Sezione 4: Restituzione dell’imposta alla silvicoltura
 Art. 10
 1 La restituzione è accordata per le macchine, i veicoli, i lavori e i trasporti di cui
+
 all’allegato 3; essa è calcolata in base alle aliquote secondo norma ivi menzionate.
 2 Se sono utilizzati diversi generi di carburanti, il consumo secondo norma per i vari
 
@@ -432,13 +397,22 @@ benzina o di motore diesel.
 
 persone che sfruttano una foresta a proprio rischio e pericolo.
 
-Sezione 4a:6 Altre restituzioni dell’imposta
+Sezione 4a:13 Altre restituzioni dell’imposta
 Art. 10a
 1 Le merci la cui utilizzazione non è nota al momento in cui sorge il credito fiscale
 vanno assoggettate all’aliquota d’imposta più elevata.
+2 Se è comprovato l’uso conforme all’agevolazione doganale, è rimborsata la diffe-
 
-6
+renza tra l’aliquota più elevata e quella inferiore.
 
+11
+12
+13
+
+Nuovo testo giusta il n. I dell’O del DFF dell’11 set. 2006, in vigore dal 1° gen. 2007
+(RU 2006 3929).
+Abrogato dal n. I dell’O del DFF dell’11 set. 2006, con effetto dal 1° gen. 2007
+(RU 2006 3929).
 Introdotta dal n. I dell’O del DFF del 15 ott. 2002 (RU 2002 3647).
 
 5
@@ -446,8 +420,6 @@ Introdotta dal n. I dell’O del DFF del 15 ott. 2002 (RU 2002 3647).
 641.612
 
 Imposte
-
-2 Se è comprovato l’uso conforme all’agevolazione doganale, è rimborsata la differenza tra l’aliquota più elevata e quella inferiore.
 
 Sezione 5: Disposizioni finali
 Art. 11
@@ -457,19 +429,18 @@ Abrogazione e modifica del diritto vigente
 1. Sono abrogate:
 a.
 
-l’ordinanza del 28 maggio 19757 concernente la restituzione del dazio sui
+l’ordinanza del 28 maggio 197514 concernente la restituzione del dazio sui
 carburanti;
 
 b.
 
-l’ordinanza del 15 agosto 19728 che regola la restituzione dei tributi doganali riscossi sui carburanti impiegati per scopi agricoli e forestali.
+l’ordinanza del 15 agosto 197215 che regola la restituzione dei tributi doganali riscossi sui carburanti impiegati per scopi agricoli e forestali.
 
-2. L’ordinanza del DFF del 5 novembre 19879 sulle merci reversali è modificata
+2. L’ordinanza del DFF del 5 novembre 198716 sulle merci reversali è modificata
 come segue:
 Allegato, parte II
 Abrogato
-
-3. L’ordinanza del DFF del 15 giugno 199010 sulle competenze penali dell’Amministrazione delle dogane è modificata come segue:
+3. L’ordinanza del DFF del 15 giugno 199017 sulle competenze penali dell’Amministrazione delle dogane è modificata come segue:
 Preambolo
 ...
 Art. 2 lett. a
@@ -480,11 +451,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1997.
 
-7
-8
-9
+14
+15
+16
 
-10
+17
 
 6
 
@@ -495,17 +466,17 @@ all. 1 n. II 1]
 808 1429 1750, 1995 3526 3692 4794 4855, 1996 580 650 1409 2415 2553 2757, 1997
 48 art. 11 n. 2 205 880 958 1631 2235, 1998 103 885 1462 1474 1835 2723, 1999 1063
 1381 1448 2201. RU 1999 2474 art. 3 lett. a]
-RS 631.31. Le modificazioni qui appresso sono inserite nel testo menzionato.
+[RU 1990 1036. RU 1999 746 art. 5]
 
 641.612
 
-Agevolazioni fiscali e interesse di mora per l’imposta sugli oli minerali
+Agevolazioni fiscali e interesse di mora per l'imposta sugli oli minerali
 
-Allegato 111
+Allegato 118
 (art. 1)
 
 Agevolazioni fiscali
-Voce di tariffa12 Designazione della merce
+Voce di tariffa19 Designazione della merce
 
 Aliquota di favore
 Imposta
@@ -521,6 +492,7 @@ fr.
 
 Gruppo 1: Trasporti pubblici
 2707.
+
 1010
 2010
 3010
@@ -529,8 +501,24 @@ Gruppo 1: Trasporti pubblici
 6010
 9110
 9910
+
 2709.
+2710.
+
 0010
+1111
+1112
+1119
+1911
+1912
+1919
+
+2711.
+1110
+1210
+1310
+1410
+1910
 
 benzolo
 toluolo
@@ -612,20 +600,6 @@ esente
 esente
 esente
 
-2710.
-1111
-1112
-1119
-1911
-1912
-1919
-2711.
-1110
-1210
-1310
-1410
-1910
-
 Le seguenti corse
 di imprese pubbliche
 di trasporto effettuate
@@ -635,12 +609,14 @@ Dipartimento federale
 dell’ambiente, dei
 trasporti, dell’energia
 e delle telecomunicazioni:
-– con veicoli su rotaia;
+– con veicoli su
+rotaia;
 – con natanti;
 – su strada
 Sono incluse le corse
 sostitutive o di rinforzo nonché le corse
-con veicoli vuoti eseguite per necessità
+con veicoli vuoti
+eseguite per necessità
 dell’esercizio.
 
 per
@@ -650,8 +626,8 @@ fr.
 2110
 2910
 
-11
-12
+18
+19
 
 – gassosi:
 – – gas di petrolio
@@ -665,7 +641,7 @@ esente
 
 Nuovo testo giusta il n. I dell’O del DFF del 23 nov. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3383).
-RS 632.10 allegato
+RS 632.10, Allegato
 
 7
 
@@ -691,7 +667,9 @@ fr.
 
 2901.
 
-Idrocarburi aciclici, gassosi
+2905.
+3824.
+
 1011
 2110
 2210
@@ -699,6 +677,8 @@ Idrocarburi aciclici, gassosi
 2411
 2911
 
+Idrocarburi aciclici, gassosi
+
 91.80
 91.80
 91.80
@@ -713,7 +693,6 @@ esente
 esente
 esente
 
-2905.
 1110
 
 metanolo
@@ -730,10 +709,9 @@ estere metilico di colza
 
 esente
 
-3824.
-
 Gruppo 2: Agricoltura, silvicoltura, pesca professionale
 2710.
+
 1111
 1912
 
@@ -750,8 +728,15 @@ Per l’agricoltura,
 la silvicoltura e la
 pesca professionale
 
-Gruppo 3: Carburanti per determinate utilizzazioni stazionarie13
+Gruppo 3: Carburanti per determinate utilizzazioni stazionarie20
 2707.
+
+1010
+2010
+3010
+4010
+5010
+
 8.80
 8.80
 8.80
@@ -817,42 +802,40 @@ esente
 esente
 esente
 
-1010
-2010
-3010
-4010
-5010
 6010
 9110
 9910
 2709.
 2710.
 
-13
+20
 
-14
+21
 
 8
 
 – Propulsione di
-motori per impianti di cogenerazione
-– Impianti fissi per
-la produzione di
+motori per impianti
+di cogenerazione
+– Impianti fissi per la
+produzione di
 energia elettrica
 (propulsione di
-generatori)14
+generatori)21
 – Prova al banco
 di motori nuovi di
 costruzione propria
 
-I motori a combustione interna fissi nonché le turbine a gas possono essere azionati soltanto con combustibili e carburanti secondo l’allegato 5 dell’ordinanza contro
+I motori a combustione interna fissi nonché le turbine a gas possono essere azionati
+soltanto con combustibili e carburanti secondo l’allegato 5 dell’O del 16 dic. 1985 contro
 l’inquinamento atmosferico (RS 814.318.142.1).
-Sono reputati impianti fissi per la produzione d’energia elettrica anche gli impianti trasportabili, ma funzionanti sul posto, non però i generatori appartenenti a macchine
+Sono reputati impianti fissi per la produzione d’energia elettrica anche gli impianti
+trasportabili, ma funzionanti sul posto, non però i generatori appartenenti a macchine
 e veicoli diesel-elettrici.
 
 641.612
 
-Agevolazioni fiscali e interesse di mora per l’imposta sugli oli minerali
+Agevolazioni fiscali e interesse di mora per l'imposta sugli oli minerali
 
 Voce di tariffa
 
@@ -862,13 +845,84 @@ Aliquota di favore
 Imposta
 
 2901.
+
+2902.
+
+2905.
+
+2909.
+
+3811.
+
+3814.
+
+3817.
+
 1091
 2421
 2991
-2902.
+1110
+1910
+2010
+3010
+4110
+4210
+4310
+4410
+6010
+7010
+9010
+1110
+1210
+1410
+1510
+1610
+1910
+2210
+2910
+1910
+2010
+3010
+4210
+4310
+4410
+4910
+5010
+6010
+9010
+
+0010
+
+0010
 
 Idrocarburi aciclici,
 diversi da quelli gassosi
+Idrocarburi ciclici
+
+Alcoli aciclici
+e loro derivati alogenati,
+solfonati, nitrati o nitrosi
+
+Eteri, eteri-alcoli, eteri-fenoli,
+eteri-alcoli-fenoli, perossidi di
+alcoli, perossidi di eteri, perossidi di
+chetoni (di costituzione chimica
+definita o no), e loro derivati alogenati, solfonati, nitrati o nitrosi
+
+Inibitori di ossidazione, additivi
+peptizzanti, preparazioni per
+migliorare la viscosità, additivi
+contro la corrosione e altri additivi
+preparati, per oli minerali o per
+altri liquidi adoperati per gli stessi
+scopi degli oli minerali, diversi
+dagli additivi per gli oli lubrificanti
+Solventi e diluenti organici
+compositi, non nominati né
+compresi altrove; preparazioni
+per togliere pitture e vernici
+Alchilbenzeni e alchilnaftaleni
+in miscele
 
 Impiego
 
@@ -957,71 +1011,6 @@ esente
 
 esente
 
-Idrocarburi ciclici
-1110
-1910
-2010
-3010
-4110
-4210
-4310
-4410
-6010
-7010
-9010
-
-2905.
-1110
-1210
-1410
-1510
-1610
-1910
-2210
-2910
-2909.
-1910
-2010
-3010
-4210
-4310
-4410
-4910
-5010
-6010
-3811.
-9010
-
-3814.
-0010
-3817.
-0010
-
-Alcoli aciclici
-e loro derivati alogenati,
-solfonati, nitrati o nitrosi
-
-Eteri, eteri-alcoli, eteri-fenoli,
-eteri-alcoli-fenoli, perossidi di
-alcoli, perossidi di eteri, perossidi di
-chetoni (di costituzione chimica
-definita o no), e loro derivati alogenati, solfonati, nitrati o nitrosi
-
-Inibitori di ossidazione, additivi
-peptizzanti, preparazioni per
-migliorare la viscosità, additivi
-contro la corrosione e altri additivi
-preparati, per oli minerali o per
-altri liquidi adoperati per gli stessi
-scopi degli oli minerali, diversi
-dagli additivi per gli oli lubrificanti
-Solventi e diluenti organici
-compositi, non nominati né
-compresi altrove; preparazioni
-per togliere pitture e vernici
-Alchilbenzeni e alchilnaftaleni
-in miscele
-
 9
 
 641.612
@@ -1036,10 +1025,12 @@ Aliquota di favore
 Imposta
 
 3824.
+
 9030
 
 ...
 2710.
+
 1992
 
 Prodotti chimici e preparazioni delle
@@ -1080,11 +1071,10 @@ fiscale
 esente
 
 – Propulsione di motori per impianti di
-cogenerazione15
+cogenerazione22
 – Impianti fissi per la
-produzione di
-energia elettrica
-(propulsione di generatori)15 16
+produzione di energia elettrica
+(propulsione di generatori) 23
 
 per 1000 l
 a 15°C
@@ -1097,6 +1087,9 @@ fr.
 1410
 1910
 
+2110
+2910
+
 Gas di petrolio
 e altri idrocarburi gassosi:
 – liquefatti:
@@ -1105,6 +1098,10 @@ e altri idrocarburi gassosi:
 – – butani
 – – etilene, propilene,
 butilene e butadiene
+– – altri
+
+– allo stato gassoso:
+– – gas naturale
 – – altri
 
 –.90
@@ -1125,13 +1122,6 @@ per
 1000 kg
 fr.
 
-2110
-2910
-
-– allo stato gassoso:
-– – gas naturale
-– – altri
-
 2.10
 2.10
 
@@ -1141,13 +1131,12 @@ esente
 – Propulsione di
 turbine a gas per
 comprimere il gas
-di petrolio trasportato in gasdotti
-di
+di petrolio trasportato in gasdotti di
 transito, ecc.
 – Propulsione di
 turbine a gas di
-impianti fissi per
-la produzione di
+impianti fissi per la
+produzione di
 energia elettrica e
 di impianti di
 cogenerazione
@@ -1162,24 +1151,28 @@ fr.
 
 2901.
 
-Idrocarburi aciclici, gassosi
+22
+23
+
+10
+
 1011
 2110
 2210
 2310
 2411
+2911
 
-15
-16
-
-10
+Idrocarburi aciclici, gassosi
 
 1.10
 1.10
 1.10
 1.10
 1.10
+1.10
 
+esente
 esente
 esente
 esente
@@ -1188,19 +1181,21 @@ esente
 
 – Propulsione di
 turbine a gas di
-impianti fissi per
-la produzione di
+impianti fissi per la
+produzione di
 energia elettrica e
 di impianti di
+cogenerazione
 
 L’olio da riscaldamento per il riscaldamento può essere utilizzato solo se il consumatore
 ha depositato un impegno di garanzia presso la Direzione generale delle dogane.
-Sono reputati impianti fissi per la produzione d’energia elettrica anche gli impianti trasportabili, ma funzionanti sul posto, non però i generatori appartenenti a macchine
+Sono reputati impianti fissi per la produzione d’energia elettrica anche gli impianti
+trasportabili, ma funzionanti sul posto, non però i generatori appartenenti a macchine
 e veicoli diesel-elettrici.
 
 641.612
 
-Agevolazioni fiscali e interesse di mora per l’imposta sugli oli minerali
+Agevolazioni fiscali e interesse di mora per l'imposta sugli oli minerali
 
 Voce di tariffa
 
@@ -1209,24 +1204,24 @@ Designazione della merce
 Aliquota di favore
 Imposta
 
-2911
-
 Impiego
 
 Supplemento
 fiscale
 
-1.10
-
-esente
-
-cogenerazione
 – Prova al banco di
 motori e di turbine
 a gas nuovi, di costruzione propria
-
 Gruppo 4: Altri
 2710.
+2710.
+2710.
+
+2710.
+2710.
+2905.
+3824.
+
 1191
 
 benzina e sue frazioni
@@ -1283,22 +1278,17 @@ estere metilico di colza
 
 esente
 
-2710.
-2710.
-
-2710.
-2710.
-2905.
-3824.
-
 Per la trasformazione
 petrolchimica
 Per il riscaldamento
 industriale
 Rifornimento di
 aeromobili esteri in
-correlazione con lavori di manutenzione, di
-riparazione e di trasformazione in officine svizzere indi involo a destinazione
+correlazione con
+lavori di manutenzione, di
+riparazione e di trasformazione in officine
+svizzere indi involo a
+destinazione
 dell’estero
 Test di reattori sul
 banco di prova
@@ -1324,20 +1314,18 @@ Consumo secondo norma (agricoltura)
 Cifra
 di superficie
 
+Consumo secondo le norme in litri
+
+Benzina
+
+Olio diesel
+
 1
 2
 3
 4
 5
 6
-
-12
-
-Consumo secondo le norme in litri
-
-Benzina
-
-Olio diesel
 
 242
 397
@@ -1353,8 +1341,16 @@ Olio diesel
 638
 741
 
+12
+
 Cifra
 di superficie
+
+Consumo secondo le norme in litri
+
+Benzina
+
+Olio diesel
 
 7
 8
@@ -1362,12 +1358,6 @@ di superficie
 10
 11
 12
-
-Consumo secondo le norme in litri
-
-Benzina
-
-Olio diesel
 
 1092
 1216
@@ -1385,7 +1375,7 @@ Olio diesel
 
 641.612
 
-Agevolazioni fiscali e interesse di mora per l’imposta sugli oli minerali
+Agevolazioni fiscali e interesse di mora per l'imposta sugli oli minerali
 
 Allegato 3
 (art. 10 cpv. 1)
@@ -1397,7 +1387,8 @@ in litri
 1. Trasporti, nelle foreste, sino al posto di lavoro, di operai, materiale e macchine con trattori, carri con motore, automezzi di trasporto con dispositivo di caricamento a griffa e veicoli per terreno vario propri:
 – sino a 500 ettari di bosco, per ettaro
 – di più di 500 ettari di bosco, per ettaro
-2. Lavori di piantagione e di cura delle piante con macchine proprie o appartenenti a terzi:
+2. Lavori di piantagione e di cura delle piante con macchine proprie
+o appartenenti a terzi:
 a. Aziende che gestiscono vivai e arboreti:
 – macchine per la lavorazione del suolo, per ettaro di superficie lavorata
 – polverizzatori a motore, per ettaro di superficie polverizzata
