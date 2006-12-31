@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "935.221"
 title: "Ordonnance concernant l’enseignement du ski dans le canton du Jura"
 lang: "fr"
-version: "1979-01-01"
-source: "https://www.lexfind.ch/tolv/48671/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48672/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9188"
 format: "pdf"
 ---
@@ -202,9 +202,9 @@ Assurance
 Art. 13 1 Les moniteurs de ski et les moniteurs assistants sont tenus de
 contracter, pour la durée de l'exercice de leur profession, une assurance
 comportant au minimum les montants suivants :
-− cas de décès
-− invalidité
-− frais de guérison
+cas de décès
+invalidité
+frais de guérison
 
 30 000 francs;
 60 000 francs;
@@ -493,9 +493,9 @@ Tâches
 Art. 39 La commission a les attributions suivantes :
 1. elle fait rapport et présente des propositions au Département
 concernant :
-− la formation des moniteurs de ski et la délivrance des patentes;
-− l'établissement des tarifs et des règlements;
-− les autres questions relatives aux moniteurs de ski, moniteursassistants et écoles de ski;
+la formation des moniteurs de ski et la délivrance des patentes;
+l'établissement des tarifs et des règlements;
+les autres questions relatives aux moniteurs de ski, moniteursassistants et écoles de ski;
 2. elle organise les cours de moniteurs de ski, les cours de répétition et
 les examens;
 3. elle présente des propositions au Département concernant l'ouverture
@@ -556,8 +556,7 @@ pénales
 
 Art. 44 1 Celui qui, sans être au bénéfice de la patente prévue dans la
 présente ordonnance, exerce la profession de moniteur de ski dans le
-canton du Jura ou se fait passer pour tel est passible de l'amende ou des
-arrêts.
+canton du Jura ou se fait passer pour tel est passible d'une amende.6)
 2
 
 Les infractions aux autres prescriptions de la présente ordonnance et
@@ -582,13 +581,16 @@ Le secrétaire général : Joseph Boinay
 3)
 4)
 5)
+6)
 
 Ordonnance du 27 novembre 1973 concernant l'enseignement du ski dans le canton
 de Berne (RSB 935.222)
 RSJU 930.1
 Voir le décret fixant les émoluments de l'administration cantonale (RSJU 176.21)
 RSJU 172.356
-er
-1 janvier 1979
+1er janvier 1979
+Nouvelle teneur selon le ch. XlV de l'ordonnance du 6 mars 2007 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier
+2007
 
 10
