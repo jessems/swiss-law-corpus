@@ -1,67 +1,63 @@
 ---
 jurisdiction: "BL"
 number: "192.111"
-title: "Vereinbarung zwischen der Evangelisch-reformierten, der Römisch-katholischen und der Christkatholischen Landeskirche des Kantons Basel-Landschaft betreffend die Erhebung der Kirchensteuern bei konfessionell gemischten Familien"
+title: "Vereinbarung zwischen der Evangelisch-reformierten, der Römisch-katholischen und der Christkatholischen Landeskirche des Kantons Basel-Landschaft betreffend die Erhebung der Kirchensteuern bei konfessionell gemischten Familien und eingetragenen Partnerschaften"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/11118/de"
+version: "2007-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/192.111/versions/602/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2932"
-format: "pdf"
+format: "lexwork"
 ---
 
 192.111
 
-1
+Vereinbarung zwischen der Evangelisch-reformierten, der Römisch-katholischen und der Christkatholischen Landeskirche des Kantons Basel-Landschaft betreffend die Erhebung der Kirchensteuern bei konfessionell gemischten Familien und eingetragenen Partnerschaften \*
 
-Vereinbarung
-zwischen der Evangelisch-reformierten, der Röm isch-katholischen
-und der Christkatholischen Landeskirche des Kantons
-Basel-Landschaft betreffend die Erhebung der Kirchensteuern bei
-konfessionell gemischten Fam ilien
+Vom 23.05.2000 (Stand 01.01.2007)
 
-192.111
+Gestützt auf § 8 a Absatz 3 des Kirchengesetzes vom 3. April 1950[^1] treffen die drei anerkannten Landeskirchen folgende Vereinbarung über die Erhebung der Kirchensteuern bei konfessionell gemischten Familien bzw. eingetragenen Partnerschaften[^2]: \*
 
-2
+###### § 1
 
-§3
-Diese Vereinbarung ersetzt jene zwischen der Evangelisch-reformierten, der
-Römisch-katholischen und der Christkatholischen Landeskirche des Kantons
-Basel-Landschaft vom 30. August 1972 1 .
-2
-Sie tritt am 1. Januar 2001 in Kraft.
-1
+<sup>1</sup> Gehören nicht alle Glieder einer Familie bzw. einer eingetragenen Partnerschaft der gleichen Konfession (einschliesslich Konfessionslosigkeit) an, so betragen die Kirchensteueranteile der drei Landeskirchen und weiterer Religionsgemeinschaften, welche gemäss § 1 d Kirchengesetz[^3] zur Steuererhebung berechtigt sind, \*
 
-Vom 8./17./23. Mai 2000
+- a. für die beiden in tatsächlich und rechtlich ungetrennter Ehe lebenden Ehegatten, bzw. Partner eingetragener Partnerschaften, welche keine ihrer elterlichen Sorge anvertrauten Kinder haben, je die Hälfte der gesamten Steuer,
+- b. für die beiden in tatsächlich und rechtlich ungetrennter Ehe lebenden Ehegatten bzw. Partner eingetragener Partnerschaften und die Gesamtheit der ihrer elterlichen Sorge anvertrauten Kinder: je einen Drittel der gesamten Steuer,
+- c. für den ledigen, geschiedenen oder verwitweten Elternteil resp. den in tatsächlich oder rechtlich getrennter Ehe lebenden Ehegatten bzw. Partner eingetragener Partnerschaften und die Gesamtheit der ihrer elterlichen Sorge anvertrauten Kinder: je die Hälfte der gesamten Steuer.
+
+<sup>2</sup> Gehören nicht alle Kinder der gleichen Konfession an, so bemessen sich die Kirchensteueranteile innerhalb des Kinderanteils nach der Zahl der den einzelnen Konfessionen angehörenden Kinder.
+
+###### § 2
+
+<sup>1</sup> Für die Berechnung der Steueranteile sind die Vorschriften derjenigen Landeskirche oder der weiteren zur Steuererhebung berechtigten Religionsgemeinschaften, die anteilsmässig besteuert, massgebend.
+
+###### § 3
+
+<sup>1</sup> Diese Vereinbarung ersetzt jene zwischen der Evangelisch-reformierten, der Römisch-katholischen und der Christkatholischen Landeskirche des Kantons Basel-Landschaft vom 30. August 1972[^4].
+
+<sup>2</sup> Sie tritt am 1. Januar 2001 in Kraft.
+
 GS 33.1497
 
-Gestützt auf § 8 a Absatz 3 des Kirchengesetzes vom 3. April 1950 1 treffen die
-drei anerkannten Landeskirchen folgende Vereinbarung über die Erhebung der
-Kirchensteuern bei konfessionell gemischten Familien:
-§1
-1
-Gehören nicht alle Glieder einer Familie der gleichen Konfession (einschliesslich Konfessionslosigkeit) an, so betragen die Kirchensteueranteile der drei Landeskirchen und weiterer Religionsgemeinschaften, welche gemäss § 1 d des
-Kirchengesetzes vom 3. April 1950 2 zur Steuererhebung berechtigt sind,
-a. für die beiden in tatsächlich und rechtlich ungetrennter Ehe lebenden Ehegatten, welche keine ihrer elterlichen Sorge anvertrauten Kinder haben, je die
-Hälfte der gesamten Steuer
-b. für die beiden in tatsächlich und rechtlich ungetrennter Ehe lebenden Ehegatten und die Gesamtheit der ihrer elterlichen Sorge anvertrauten Kinder: je
-einen Drittel der gesamten Steuer
-c. für den ledigen, geschiedenen oder verwitweten Elternteil resp. den in tatsächlich oder rechtlich getrennter Ehe lebenden Ehegatten und die Gesamtheit der ihrer elterlichen Sorge anvertrauten Kinder: je die Hälfte der gesamten Steuer
-2
+# Änderungstabelle - Nach Beschlussdatum
 
-Gehören nicht alle Kinder der gleichen Konfession an, so bemessen sich die
-Kirchensteueranteile innerhalb des Kinderanteils nach der Zahl der den einzelnen
-Konfessionen angehörenden Kinder.
-§2
-Für die Berechnung der Steueranteile sind die Vorschriften derjenigen Landeskirche oder der weiteren zur Steuererhebung berechtigten Religionsgemeinschaften, die anteilsmässig besteuert, massgebend.
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 23.05.2000 | 01.01.2001 | Erlass | Erstfassung | GS 33.1497 |
+| 04.12.2006 | 01.01.2007 | Erlasstitel | geändert | GS 36.24 |
+| 04.12.2006 | 01.01.2007 | Ingress | geändert | GS 36.24 |
+| 04.12.2006 | 01.01.2007 | § 1 Abs. 1 | geändert | GS 36.24 |
 
-1
-2
+# Änderungstabelle - Nach Paragraf
 
-GS 20.131, SGS 191
-GS 20.131, SGS 191
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 23.05.2000 | 01.01.2001 | Erstfassung | GS 33.1497 |
+| Erlasstitel | 04.12.2006 | 01.01.2007 | geändert | GS 36.24 |
+| Ingress | 04.12.2006 | 01.01.2007 | geändert | GS 36.24 |
+| § 1 Abs. 1 | 04.12.2006 | 01.01.2007 | geändert | GS 36.24 |
 
-66 - 1.1.2001
-
-1
-
-GS -, SGS 192.111
+[^1]: GS 20.131, SGS 191
+[^2]: Beschlossen am 8./17./23. Mai 2000
+[^3]: GS 20.131, SGS 191
+[^4]: GS -, SGS 192.111
