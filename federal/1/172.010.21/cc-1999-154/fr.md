@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/154"
 title: "Ordonnance du 14 décembre 1998 concernant la gestion de l'immobilier et la logistique de la Confédération (OILC)"
 short: "OILC"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/154/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-154-20050201-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/154/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-154-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ la logistique de la Confédération
 172.010.21
 
 (OILC)
-du 14 décembre 1998 (Etat le 1er février 2005)
+du 14 décembre 1998 (Etat le 27 décembre 2006)
 
 Le Conseil fédéral suisse,
-vu les art. 43, al. 2 et 3, et 47 al. 2, de la loi fédérale du 21 mars 1997 sur
-l’organisation du gouvernement et de l’administration (LOGA)1,
+vu les art. 43, al. 2 et 3, et 47 al. 2, de la loi fédérale du 21 mars 1997
+sur l’organisation du gouvernement et de l’administration (LOGA)1,
 arrête:
 
 Chapitre 1
@@ -40,7 +40,8 @@ l’administration2 (OLOGA), dans le domaine de la gestion de l’immobilier;
 
 b.
 
-de l’Office fédéral des constructions et de la logistique (OFCL), dans le domaine de la logistique.
+de l’Office fédéral des constructions et de la logistique (OFCL), dans le
+domaine de la logistique.
 
 Art. 23
 Objectifs stratégiques
@@ -137,11 +138,11 @@ des EPF). 7
 constructions et les installations qui sont la propriété de la Confédération, ou qui se
 trouvent en sa possession, en particulier en vertu d’un contrat de bail à loyer, de bail
 à ferme ou de crédit-bail (leasing).8
-3 Sont réputés immeubles civils tous les immeubles qui ne servent ni à des buts mi-
+3 Sont réputés immeubles civils tous les immeubles qui ne servent ni à des buts
 
-litaires, ni à l’accomplissement de tâches dans le domaine des EPF. Font également
-partie des immeubles civils les immeubles destinés à l’accomplissement de tâches
-des tribunaux fédéraux, de la Confédération à l’étranger et des commissions extraparlementaires visées à l’art. 57, al. 2, LOGA.9
+militaires, ni à l’accomplissement de tâches dans le domaine des EPF. Font également partie des immeubles civils les immeubles destinés à l’accomplissement de
+tâches des tribunaux fédéraux, de la Confédération à l’étranger et des commissions
+extraparlementaires visées à l’art. 57, al. 2, LOGA.9
 
 5
 6
@@ -237,7 +238,7 @@ Organisation de l'administration fédérale
 une entente ne peut pas être trouvée, les départements concernés règlent la question
 entre eux. S’ils n’arrivent pas à trouver une solution, le chef du Département fédéral
 des finances (DFF) tranche.13
-4 ... 14
+4 ...14
 
 Art. 715
 
@@ -273,7 +274,8 @@ d’immeubles, maître d’ouvrage, gestionnaire et exploitant d’immeubles;
 e.
 
 planification pluriannuelle et fixation d’objectifs: élaborer, dans le cadre
-d’une planification continue, des objectifs stratégiques et définir chaque année des objectifs opérationnels en fonction de ceux-ci.
+d’une planification continue, des objectifs stratégiques et définir chaque
+année des objectifs opérationnels en fonction de ceux-ci.
 
 3 Dans le domaine du pilotage tactique des projets, ils assument en particulier les
 
@@ -325,7 +327,8 @@ tous les projets et processus de la gestion de l’immobilier.
 les tâches suivantes:
 a.
 
-fourniture d’immeubles, désinvestissement et gestion commerciale des ouvrages, comprenant notamment l’acquisition, la gestion des locaux et des
+fourniture d’immeubles, désinvestissement et gestion commerciale des
+ouvrages, comprenant notamment l’acquisition, la gestion des locaux et des
 surfaces, la comptabilité des ouvrages et la gestion des contrats;
 
 b.
@@ -361,8 +364,9 @@ SCI peuvent traiter eux-mêmes les affaires relevant de leur domaine de compéte
 Il s’agit en particulier:
 a.
 
-de l’achat et de la vente d’immeubles, ainsi que de la constitution, de la modification, de l’exercice et de la radiation de droits de préemption, d’emption
-et de rachat sur des immeubles;
+de l’achat et de la vente d’immeubles, ainsi que de la constitution, de la
+modification, de l’exercice et de la radiation de droits de préemption,
+d’emption et de rachat sur des immeubles;
 
 b.
 
@@ -530,7 +534,8 @@ d’autres institutions de la branche de la construction et de l’immobilier;
 
 c.
 
-représenter ses membres de façon uniforme envers d’autres institutions publiques et de la branche de la construction;
+représenter ses membres de façon uniforme envers d’autres institutions
+publiques et de la branche de la construction;
 
 d.
 
@@ -693,7 +698,7 @@ Art. 1733
 32
 33
 
-Nouvelle teneur selon le ch. I de l'O du 19 janv. 2005 (RO 2005 481).
+Nouvelle teneur selon le ch. I de l’O du 19 janv. 2005 (RO 2005 481).
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2002 (RO 2002 2047).
 Abrogé par le ch. I de l’O du 14 juin 2002 (RO 2002 2047).
 
@@ -701,85 +706,22 @@ Abrogé par le ch. I de l’O du 14 juin 2002 (RO 2002 2047).
 
 172.010.21
 
-Organisation de l'administration fédérale
-
 Chapitre 3
+
+Organisation de l'administration fédérale
 
 Logistique
 
 Art. 1834
-
-Services demandeurs
-
-1 L’OFCL couvre de manière centralisée les besoins des services demandeurs sui-
-
-vants en biens et en services liés à des biens:
-a.
-
-les unités de l’administration fédérale, énumérées dans l’annexe de
-l’OLOGA35, à l’exception des unités qui disposent à la fois de la personnalité juridique et de leur propre comptabilité;
-
-b.
-
-les tribunaux fédéraux;
-
-c.
-
-les commissions extra-parlementaires visées à l’art. 57, al. 2, LOGA.
-
-2 Les services demandeurs sont tenus de couvrir par l’intermédiaire de l’OFCL leurs
-
-besoins en biens et en services liés à des biens visés à l’art. 19.
-Art. 1936
+Art. 1935
 
 Tâches de l’OFCL
 
-1 L’OFCL applique une politique d’achats moderne, fondée sur des critères de renta-
-
-bilité. Il définit, en tenant compte des besoins des services demandeurs, des normes
-pour les biens à acquérir et tient des assortiments. Pour les normes des moyens informatiques, il observe les directives de l’organe de normalisation compétent.
-2 L’OFCL acquiert des biens et des prestations dans les domaines suivants: mobilier,
-articles de ménage, publications, imprimés, fournitures de bureau et bureautique,
-ainsi qu’informatique et télécommunication.
-3 L’OFCL
-
-peut, sur proposition d’un service demandeur du DDPS, lui confier
-l’acquisition de biens et de prestations dans les domaines de l’informatique pour
-l’administration et de la télécommunication pour le DDPS à condition:
-a.
-
-qu’il s’agisse d’un achat, pour lequel il n’y a pas plusieurs unités administratives qui, potentiellement, en ont besoin (achat spécial);
-
-b.
-
-que le service demandeur dispose de la compétence nécessaire à l’achat;
-
-c.
-
-que l’organe compétent en matière de fixation des normes fédérales approuve cette manière de procéder.
-
-4 La portée et la durée de l’accord sur la délégation des achats peuvent être limitées.
-5 Les tâches et les obligations en matière d’acquisition de biens et de prestations
-pour l’informatique de l’armée sont réglées dans un accord conclu entre le DFF et le
-DDPS.
+1 à 5 ...36
 6 L’OFCL édite, diffuse et gère des publications et des imprimés de façon centrali-
 
 sée. Il détermine leur conception et leur tirage compte tenu de principes économiques et écologiques. Il assure la transparence des coûts en mettant en évidence les
 coûts effectifs.
-34
-35
-36
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2002 (RO 2002 2047).
-RS 172.010.1
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2002 (RO 2002 2047).
-
-Gestion de l'immobilier et logistique de la Confédération
-
-172.010.21
-
 7 L’OFCL:
 
 a.
@@ -803,79 +745,49 @@ d.
 assure les envois en grandes quantités, les transports et le service de courrier
 sur la place de Berne.
 
-Art. 20
+Art. 2037
 
-Compétences
-
-1 Pour tous les projets de l’OFCL visés aux les art. 18 et 19, à l’exception du do-
-
-maine des EPF, le DFF demande les crédits d’engagement et les crédits de paiement
-nécessaires.
-2 L’OFCL peut exécuter toutes les tâches visées aux art. 18 et 19 de manière auto-
-
-nome.37 Il s’agit en particulier:
-a.
-
-de l’adjudication de marchés de fournitures et de services;
-
-b.
-
-de la gestion des crédits d’engagement et des crédits de paiement ainsi que
-de la répartition des montants de ces crédits entre les utilisateurs.
-
-3 Il peut déléguer des tâches aux services demandeurs dans le cadre de conven-
-
-tions.38
-4 Dans certains domaines, il peut, sur une base contractuelle et à des prix couvrant
-
-les coûts, satisfaire les besoins des organes suivants en biens et en services visés à
-l’art. 19: 39
-
+34
+35
+36
 37
-38
-39
-40
 
-a.
+10
 
-les unités de l’administration fédérale décentralisée, énumérées dans
-l’annexe de l’OLOGA40, qui disposent de la personnalité juridique et de leur
-propre comptabilité;
-
-b.
-
-les autres administrations publiques et les institutions proches de la Confédération qui poursuivent un but d’intérêt public.
-
+Abrogé par l'art. 30 al. 2 ch. 2 de l'O du 22 nov. 2006 sur l'organisation des marchés
+publics de la Confédération, avec effet au 1er janv. 2007 (RS 172.056.15).
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2002 (RO 2002 2047).
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2002 (RO 2002 2047).
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2002 (RO 2002 2047).
-RS 172.010.1
+Abrogés par l'art. 30 al. 2 ch. 2 de l'O du 22 nov. 2006 sur l'organisation des marchés
+publics de la Confédération, avec effet au 1er janv. 2007 (RS 172.056.15).
+Abrogé par l'art. 30 al. 2 ch. 2 de l'O du 22 nov. 2006 sur l'organisation des marchés
+publics de la Confédération, avec effet au 1er janv. 2007 (RS 172.056.15).
 
-11
-
-172.010.21
+Gestion de l'immobilier et logistique de la Confédération
 
 Chapitre 4
 
-Organisation de l'administration fédérale
+172.010.21
 
-Tâches particulières de l’OFCL41
+Tâches particulières de l’OFCL38
 
 Art. 21
 1 L’OFCL expertise les constructions subventionnées par la Confédération ou au
 
 financement desquelles elle participe, et calcule les coûts des installations qui en
-font partie.42
+font partie.39
 2 Dans le cadre des tâches définies à l’al. 1, il conseille les autorités qui accordent les
 
 subventions.
 3 Pour les projets d’art dans la construction des bâtiments civils, l’OFCL se charge
 
 des études, de la coordination avec les autres projets de construction, de la gestion
-des crédits nécessaires, de l’organisation des concours et des mandats directs. Il accompagne la réalisation de ces projets sur le plan des questions techniques de construction et exécute les tâches administratives qui en découlent. Il règle sa collaboration avec l’Office fédéral de la culture et avec la Commission fédérale des beauxarts par le biais de conventions.43
+des crédits nécessaires, de l’organisation des concours et des mandats directs. Il
+accompagne la réalisation de ces projets sur le plan des questions techniques de
+construction et exécute les tâches administratives qui en découlent. Il règle sa collaboration avec l’Office fédéral de la culture et avec la Commission fédérale des
+beaux-arts par le biais de conventions.40
 4 Il fournit des membres aux organes statutaires de la FIPOI (Fondation des immeu-
 
-bles pour les organisations internationales) à Genève.44
+bles pour les organisations internationales) à Genève.41
 
 Chapitre 5
 
@@ -883,29 +795,27 @@ Dispositions finales
 
 Art. 22
 
-Dispositions d’exécution45
+Dispositions d’exécution42
 
-1 Les SCI édictent pour leurs domaines de compétence respectifs les instructions re-
+1 Les SCI édictent pour leurs domaines de compétence respectifs les instructions
 
-latives à l’exécution de la présente ordonnance dans le domaine de la gestion de
+relatives à l’exécution de la présente ordonnance dans le domaine de la gestion de
 l’immobilier. Les art. 6 et 14 sont réservés.
-2 L’OFCL édicte des instructions pour le domaine de la logistique.46 Sont réservées
+2 L’OFCL édicte des instructions pour le domaine de la logistique.43 Sont réservées
 
-les dispositions de l’ordonnance du 23 février 2000 sur l’informatique dans l’administration fédérale47 (OIAF).48
-3 La CSFC définit l’organisation de détail pour son domaine de compétence.49
+les dispositions de l’ordonnance du 23 février 2000 sur l’informatique dans l’administration fédérale44 (OIAF).45
+3 La CSFC définit l’organisation de détail pour son domaine de compétence.46
 
+38
+39
+40
 41
 42
 43
 44
 45
+
 46
-47
-48
-
-49
-
-12
 
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2002 (RO 2002 2047).
 Nouvelle teneur selon le ch. II 1 de l’annexe à l’O du 19 nov. 2003 sur la formation
@@ -921,17 +831,18 @@ l’informatique dans l’administration fédérale, en vigueur depuis le 1er av
 [RO 2000 1227].
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2002 (RO 2002 2047).
 
-Gestion de l'immobilier et logistique de la Confédération
-
-Art. 23
+11
 
 172.010.21
+Art. 23
+
+Organisation de l'administration fédérale
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-13
+12
 
 Approbation finale
 Décision, resp. niveau de décision
@@ -941,9 +852,9 @@ C
 i
 K
 
-14
+13
 
-50
+47
 
 A
 
@@ -1030,12 +941,12 @@ E
 Légende:
 
 172.010.21
-Annexe 150
+Annexe 147
 (art. 6, al. 1, let. b)
 
 Responsabilités en matière de gestion de l’immobilier dans le domaine des EPF (diagramme fonctionnel)
 
-Organisation de l'administration fédérale
+Gestion de l'immobilier et logistique de la Confédération
 
 D2
 i
@@ -1043,7 +954,7 @@ D2
 
 D3
 
-15
+14
 
 D
 
@@ -1118,14 +1029,14 @@ Parlament
 
 172.010.21
 
-Gestion de l'immobilier et logistique de la Confédération
+Organisation de l'administration fédérale
 
 i
 
 Gestion des infrastructures des bâtiments
 Coûts, saisie des prestations, chiffres clés
 
-16
+15
 
 i
 
@@ -1208,47 +1119,51 @@ Parlament
 
 172.010.21
 
-Organisation de l'administration fédérale
-
 Gestion de l'immobilier et logistique de la Confédération
 
 172.010.21
-Annexe 251
+
+Organisation de l'administration fédérale
+
+Annexe 248
 
 Abrogation et modification du droit en vigueur
 1. Sont abrogées:
 a.
 
-l’ordonnance du 18 décembre 1991 sur les constructions fédérales52;
+l’ordonnance du 18 décembre 1991 sur les constructions fédérales49;
 
 b.
 
 l’ordonnance du 21 décembre 1994 sur l’Office central fédéral des imprimés
-et du matériel53.
+et du matériel50.
 
-2. Ordonnance du 11 décembre 1995 sur les marchés publics54 est modifiée comme
-suit:
+2. Ordonnance du 11 décembre 1995 sur les marchés publics51
+est modifiée comme suit:
 Art. 61, al. 3
 ...
 Art. 65
 ...
-3. Ordonnance du 13 janvier 1993 sur le domaine des EPF55 est modifiée comme
-suit:
+
+3. Ordonnance du 13 janvier 1993 sur le domaine des EPF52
+est modifiée comme suit:
 Art. 1, al. 1, let. d à f et 2
 ...
 Art. 10, al. 2
 Abrogé
-4. Ordonnance du 18 octobre 1995 sur l’organisation militaire56 est modifiée comme
-suit:
+
+4. Ordonnance du 18 octobre 1995 sur l’organisation militaire53
+est modifiée comme suit:
 Art. 13, let. b
 ...
-
+48
+49
+50
 51
 52
 53
-54
-55
-56
+
+16
 
 Anciennement annexe.
 [RO 1992 366, 1997 2779 ch. II 6]
@@ -1258,21 +1173,27 @@ ordonnance.
 [RO 1993 820, 1997 2495, 1999 704 ch. II 10 1167 annexe ch. 3. RO 2000 198 art. 31]
 [RO 1995 5275, 1999 1167 annexe ch. 4. RO 2000 330 art. 18 al. 1 let. a]
 
+Gestion de l'immobilier et logistique de la Confédération
+
+172.010.21
+
+Art. 43, let. b
+...
+
+5. Ordonnance du 11 juin 1990 sur les finances de la Confédération54
+est modifiée comme suit:
+Art. 30, al. 1, deuxième phrase
+...
+
+54
+
+[RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 2000 198
+art. 32 ch. 1, 2001 267 art. 33 ch. 2, 2003 537, 2004 4471 art. 15. RO 2006 1295 art. 76]
+
 17
 
 172.010.21
 
-Organisation de l'administration fédérale
-
-Art. 43, let. b
-...
-5. Ordonnance du 11 juin 1990 sur les finances de la Confédération57 est modifiée
-comme suit:
-Art. 30, al. 1, deuxième phrase
-...
-
-57
-
 18
 
-RS 611.01. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+Organisation de l'administration fédérale
