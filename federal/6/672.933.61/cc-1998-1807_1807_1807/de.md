@@ -4,8 +4,8 @@ sr: "672.933.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1807_1807_1807"
 title: "Verordnung vom 15. Juni 1998 zum schweizerisch-amerikanischen Doppelbesteuerungsabkommen vom 2. Oktober 1996"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1807_1807_1807/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1807_1807_1807-20050101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1807_1807_1807/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1807_1807_1807-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 zum schweizerisch-amerikanischen
 Doppelbesteuerungsabkommen vom 2. Oktober 1996
-vom 15. Juni 1998 (Stand am 11. Januar 2005)
+vom 15. Juni 1998 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf den Bundesbeschluss vom 22. Juni 19511 über die Durchführung von
@@ -197,43 +197,15 @@ Eingefügt durch Ziff. I der V vom 22. Dez. 2004 (AS 2005 23).
 3
 
 672.933.61
-Art. 5
+Art. 56
 
 Doppelbesteuerung
 
 Rechtsmittel
 
-1 Entscheide der Eidgenössischen Steuerverwaltung im Sinne der Artikel 3 Absatz 4
-
-und 4 Absatz 4 können innert 30 Tagen nach der Eröffnung mit Einsprache angefochten werden.6
-2 Die Einsprache ist schriftlich in einer der schweizerischen Landessprachen oder in
-
-englischer Sprache bei der Eidgenössischen Steuerverwaltung einzureichen; sie hat
-die Begehren, deren Begründung mit Angabe der Beweismittel sowie die Unterschrift des Einsprechers oder seines Vertreters zu enthalten. Der Vertreter hat sich
-durch schriftliche Vollmacht auszuweisen. Die Beweismittel sollen in der Einspracheschrift bezeichnet und ihr beigelegt werden.
-3 Ist gültig Einsprache erhoben worden, so überprüft die Eidgenössische Steuerver-
-
-waltung den Entscheid ohne Bindung an die gestellten Anträge.
-4 Der Einspracheentscheid wird mit Begründung und Rechtsmittelbelehrung eröff-
-
-net.
-5 Einspracheentscheide der Eidgenössischen Steuerverwaltung können nach den Ar-
-
-tikeln 44ff. des Verwaltungsverfahrensgesetzes vom 20. Dezember 19687 innert 30
-Tagen nach Eröffnung mit Beschwerde bei der Eidgenössischen Steuerrekurskommission angefochten werden.
-6 Beschwerdeentscheide der Eidgenössischen Steuerrekurskommission können nach
-
-den Artikeln 97ff. des Bundesrechtspflegegesetzes vom 16. Dezember 19438 (OG)
-innert 30 Tagen nach Eröffnung mit Verwaltungsgerichtsbeschwerde beim Schweizerischen Bundesgericht angefochten werden. Zur Verwaltungsgerichtsbeschwerde
-ist auch die Eidgenössische Steuerverwaltung berechtigt (Art. 103 Bst. b OG).
-7 Die in den Absätzen 1, 5 und 6 genannten Fristen gelten als eingehalten, wenn die
-
-Rechtsmittelschrift vor Ablauf der Frist bei der zuständigen Stelle eintrifft oder zu
-deren Handen der schweizerischen Post oder einer schweizerischen diplomatischen
-oder konsularischen Vertretung im Ausland übergeben wird.
-8 Beschwerden an die Eidgenössische Steuerrekurskommission und Verwaltungsge-
-
-richtsbeschwerden an das Schweizerische Bundesgericht sind in einer der schweizerischen Landessprachen abzufassen oder von einer Übersetzung in eine dieser Sprachen zu begleiten.
+Entscheide der Eidgenössischen Steuerverwaltung im Sinne der Artikel 3 Absatz 4
+und 4 Absatz 4 unterliegen der Beschwerde nach den allgemeinen Bestimmungen
+über die Bundesrechtspflege.
 Art. 6
 
 Steuereinzug durch die Vereinigten Staaten
@@ -242,20 +214,6 @@ Stellt sich heraus, dass eine Rückerstattung der an der Quelle erhobenen schwei
 Unrecht gewährt wurde oder dass der Betrag der zurückerstatteten Steuer denjenigen
 übersteigt, auf den sie nach den Bestimmungen des Abkommens Anspruch hat, so
 wird die nach Artikel 3 Absatz 1 Buchstabe f (ii) des Abkommens zuständige Behörde der Vereinigten Staaten aus eigenem Antrieb oder auf Ersuchen der Eidgenössischen Steuerverwaltung den wieder einzuzahlenden Betrag nach Artikel 26
-6
-7
-8
-
-4
-
-Fassung gemäss Ziff. I der V vom 22. Dez. 2004 (AS 2005 23).
-SR 172.021
-SR 173.110
-
-Schweizerisch-amerikanisches Abk.
-
-672.933.61
-
 Absatz 2 des Abkommens einfordern und an die Eidgenössische Steuerverwaltung
 überweisen.
 
@@ -266,9 +224,16 @@ Art. 7
 Steuererhebung
 
 Die nach den Artikeln 91–93 und 95–97 des Bundesgesetzes vom 14. Dezember
-19909 über die direkte Bundessteuer (DBG) an der Quelle zu erhebenden Steuern
+19907 über die direkte Bundessteuer (DBG) an der Quelle zu erhebenden Steuern
 auf Erwerbseinkünften und Vorsorgeleistungen werden auch dann erhoben, wenn
 die Empfängerin oder der Empfänger Wohnsitz in den Vereinigten Staaten hat. Ausgenommen sind:
+
+6
+
+7
+
+4
+
 a.
 
 Entschädigungen für Referentinnen und Referenten, denen für die Ausübung
@@ -288,45 +253,33 @@ d.
 Rentenzahlungen aufgrund eines früheren öffentlich-rechtlichen Arbeitsverhältnisses, sofern die Empfängerin oder der Empfänger die amerikanische
 Staatsbürgerschaft besitzt.
 
+Fassung gemäss Ziff. II 53 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+SR 642.11
+
+Schweizerisch-amerikanisches Abk.
+
 Art. 8
+
+672.933.61
 
 Steuerrückerstattung
 
 1 Ist die Empfängerin oder der Empfänger nach Artikel 4 des Abkommens in den
 
 Vereinigten Staaten ansässig, so hat sie oder er Anspruch auf Rückerstattung der
-erhobenen Quellensteuern:10
+erhobenen Quellensteuern:8
 a.
 
 für Steuern, die auf Einkünften aus Tätigkeiten als Künstler oder Sportler
-nach Artikel 92 DBG11 abgezogen wurden, sofern sie oder er nachweist,
-dass die Bruttoeinnahmen für das betreffende Steuerjahr insgesamt 10 000
-US-Dollar oder den Gegenwert in Schweizerfranken nicht überstiegen;
+nach Artikel 92 DBG9 abgezogen wurden, sofern sie oder er nachweist, dass
+die Bruttoeinnahmen für das betreffende Steuerjahr insgesamt 10 000 USDollar oder den Gegenwert in Schweizerfranken nicht überstiegen;
 
-b.12 für Steuern, die von Kapitalleistungen privatrechtlicher Einrichtungen der
+b.10 für Steuern, die von Kapitalleistungen privatrechtlicher Einrichtungen der
 beruflichen Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge (Art. 96 DBG) abgezogen wurden, sofern sie oder er nachweist,
-
-9
-10
-11
-12
-
-SR 642.11
-Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2998).
-SR 642.11
-Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2998).
-
-5
-
-672.933.61
-
-Doppelbesteuerung
-
 dass die Kapitalleistung den zuständigen Steuerbehörden der Vereinigten
 Staaten bekannt ist;
-c.13 für Steuern, die von Kapitalleistungen öffentlich-rechtlicher Einrichtungen
+c.11 für Steuern, die von Kapitalleistungen öffentlich-rechtlicher Einrichtungen
 der beruflichen Vorsorge (Art. 95 DBG) abgezogen wurden, sofern sie oder
 er die amerikanische Staatsbürgerschaft besitzt und nachweist, dass die Kapitalleistung den zuständigen Steuerbehörden der Vereinigten Staaten bekannt ist.
 2 Die
@@ -338,7 +291,7 @@ Frist nicht eingehalten, so ist der Anspruch verwirkt.
 3 Die Rückerstattung der auf Einkünften nach Absatz 1 Buchstaben b und c erhobe-
 
 nen Quellensteuern muss innert drei Jahren seit Fälligkeit der Einkünfte bei der
-Steuerverwaltung des Kantons, der die Quellensteuern erhoben hat, beantragt werden. Wird die Frist nicht eingehalten, so ist der Anspruch verwirkt.14
+Steuerverwaltung des Kantons, der die Quellensteuern erhoben hat, beantragt werden. Wird die Frist nicht eingehalten, so ist der Anspruch verwirkt.12
 4 Für die Berechnung der in den Absätzen 2 und 3 genannten Fristen gilt Artikel 3
 
 Absatz 2 sinngemäss.
@@ -346,9 +299,31 @@ Absatz 2 sinngemäss.
 
 erhoben hat.
 
+8
+9
+10
+11
+12
+
+Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2998).
+SR 642.11
+Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2998).
+Eingefügt durch Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2998).
+Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2998).
+
+5
+
+672.933.61
+
+Doppelbesteuerung
+
 3. Abschnitt:
 An der Quelle erhobene Steuern der Vereinigten Staaten
-Art. 915
+Art. 913
 
 Entlastung auf Grund des Abkommens bei direktem Bezug
 von Einkünften
@@ -357,13 +332,6 @@ von Einkünften
 
 Artikel 22 des Abkommens abkommensberechtigt ist, hat beim direkten Bezug von
 aus den Vereinigten Staaten stammenden Einkünften Anspruch auf folgende Entlastungen von der an der Quelle erhobenen amerikanischen Steuer:
-
-13
-14
-15
-
-6
-
 a.
 
 30 Prozent des Bruttobetrags von Dividenden, wenn die Empfängerin eine
@@ -372,19 +340,8 @@ anerkannte Pensionseinrichtung ist, welche die dividendenzahlende Gesellschaft n
 b.
 
 25 Prozent des Bruttobetrags von Dividenden einer amerikanischen Gesellschaft, die der nach Artikel 3 Absatz 1 Buchstabe f (ii) des Abkommens zuständigen Behörde der Vereinigten Staaten nachweist, dass die in Artikel 10
-
-Eingefügt durch Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2998).
-Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2998).
-Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2998).
-
-Schweizerisch-amerikanisches Abk.
-
-672.933.61
-
 Absatz 2 Buchstabe a des Abkommens umschriebenen Voraussetzungen erfüllt sind;
+
 c.
 
 15 Prozent des Bruttobetrags von Dividenden, die von einem amerikanischen Real Estate Investment Trust gezahlt werden, sofern die Empfängerin oder der Empfänger eine natürliche Person ist, die an diesem Real
@@ -410,6 +367,11 @@ g.
 2 Eine natürliche Person, die nach Artikel 4 des Abkommens in der Schweiz ansäs-
 
 sig ist, hat Anspruch auf:
+
+13
+
+6
+
 a.
 
 volle Entlastung von der an der Quelle erhobenen amerikanischen Steuer auf
@@ -426,6 +388,13 @@ c.
 
 eine Herabsetzung der an der Quelle erhobenen amerikanischen Steuer auf
 15 Prozent des Bruttobetrags von Leistungen der amerikanischen Sozialversicherung im Sinne von Artikel 19 Absatz 4 des Abkommens.
+
+Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2998).
+
+Schweizerisch-amerikanisches Abk.
+
+672.933.61
 
 3 Personen, die ihren Anspruch auf die in Absatz 1 oder 2 Buchstabe a oder b ge-
 
@@ -448,13 +417,7 @@ einzufordern, Anweisungen zu erteilen und Entscheide zu treffen, die hierzu erfo
 3 Für Einsprachen und Beschwerden gegen diese Entscheide gilt Artikel 5 sinnge-
 
 mäss.
-
-7
-
-672.933.61
-Art. 1116
-
-Doppelbesteuerung
+Art. 1114
 
 Zusätzlicher Steuerrückbehalt beim Bezug von amerikanischen
 Dividenden und Zinsen über schweizerische Zwischenstellen
@@ -474,6 +437,18 @@ des Abkommens von dem nach dem internen Recht der Vereinigten Staaten zu erheben
 oder zwecks Vergütung in deren Auftrag an eine im Ausland ansässige Person
 empfangenen Betrag 30 Prozent des Bruttozinses zurückbehalten und bis 30 Tage
 nach Ende des Quartals, in dem die Gutschrift erfolgt ist, in Schweizerfranken unter
+
+14
+
+Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2998).
+
+7
+
+672.933.61
+
+Doppelbesteuerung
+
 gleichzeitiger Anzeige auf Formular 182 an die Eidgenössische Steuerverwaltung
 (Konto 30-4120-3) abführen.
 3 Ein «Qualified Intermediary», der einen Steuerrückbehalt nach den Absätzen 1 und
@@ -495,22 +470,11 @@ Schweiz. Vergütet die zum Abzug des zusätzlichen Steuerrückbehalts verpflicht
 Person die amerikanischen Dividenden oder Zinsen der nutzungsberechtigten Empfängerin oder dem nutzungsberechtigten Empfänger vor diesem Zeitpunkt, so gilt für
 die Umrechnung das Mittel des Geld- und Briefkurses am letzten Werktag vor dem
 Eingang der amerikanischen Dividende oder des amerikanischen Zinses.
-16
-
-8
-
-Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2998).
-
-Schweizerisch-amerikanisches Abk.
-
-672.933.61
-
 6 Auf Steuerbeträgen, die nach Ablauf der Fälligkeitstermine nach den Absätzen 1
 
 und 2 ausstehen, ist ohne Mahnung ein Verzugszins geschuldet. Der Zinssatz ist
 identisch mit demjenigen für die Verrechnungssteuer.
-Art. 1217
+Art. 1215
 
 Abrechnung des zusätzlichen Steuerrückbehalts
 
@@ -518,6 +482,11 @@ Abrechnung des zusätzlichen Steuerrückbehalts
 
 oder dem Empfänger des gekürzten Dividenden- oder Zinsbetreffnisses eine datierte
 Abrechnung ausstellen, die folgende Angaben enthält:
+
+15
+
+8
+
 a.
 
 die Namen der ausstellenden Person und der Empfängerin oder des Empfängers der Abrechnung;
@@ -541,8 +510,14 @@ den Betrag des Steuerrückbehalts in Schweizerfranken, unter Umrechnung
 zum Kurs, welcher der Vergütung der Dividende oder des Zinses zugrunde
 gelegt wird; erfolgt die Vergütung an die Empfängerin oder den Empfänger
 in US-Dollar, so ist für die Umrechnung des Steuerrückbehalts das Mittel
-des Geld- und Briefkurses am letzten Werktag vor dem Eingang der amerikanischen Dividende oder des amerikanischen Zinses massgebend;
+Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2998).
 
+Schweizerisch-amerikanisches Abk.
+
+672.933.61
+
+des Geld- und Briefkurses am letzten Werktag vor dem Eingang der amerikanischen Dividende oder des amerikanischen Zinses massgebend;
 f.
 
 den Vermerk, dass die Abrechnung der Geltendmachung von Verrechnungsund Rückforderungsansprüchen (Art. 15) dient.
@@ -566,21 +541,8 @@ mäss.
 
 Pflicht nach Artikel 11 Absatz 3 auf eine andere Person übertragen hat, muss dafür
 sorgen, dass seine externe Revisionsstelle jährlich der Eidgenössischen Steuerverwaltung Bericht über die Einhaltung der Vorschriften dieser Verordnung über die
-Abrechnung und Ablieferung des zusätzlichen Steuerrückbehalts erstattet.18
-17
-18
-
-Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2998).
-Eingefügt durch Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2998).
-
-9
-
-672.933.61
+Abrechnung und Ablieferung des zusätzlichen Steuerrückbehalts erstattet.16
 Art. 14
-
-Doppelbesteuerung
 
 Rückerstattung oder Verrechnung des zusätzlichen
 Steuerrückbehalts
@@ -601,11 +563,29 @@ im Zeitpunkt der Fälligkeit des besteuerten Ertrages nach Artikel 4 des Abkomme
 c.
 
 nachweist, dass sie nach Artikel 22 des Abkommens abkommensberechtigt
-ist.19
+ist.17
 
 1bis Die Rückerstattung des in Abzug gebrachten zusätzlichen Steuerrückbehalts in
 Schweizerfranken (Art. 12 Abs. 1 Bst. e) kann auch von im Ausland ansässigen Personen verlangt werden, wenn ihnen Einkünfte fälschlicherweise um den zusätzlichen
-Steuerrückbehalt gekürzt worden sind.20
+Steuerrückbehalt gekürzt worden sind.18
+
+16
+17
+18
+
+Eingefügt durch Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2998).
+Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2998).
+Eingefügt durch Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2998).
+
+9
+
+672.933.61
+
+Doppelbesteuerung
+
 2 Keinen Rückerstattungs- oder Verrechnungsanspruch im Sinne des Abkommens
 
 und dieser Verordnung haben:
@@ -627,28 +607,11 @@ die nach Artikel 11 um den zusätzlichen Steuerrückbehalt gekürzten amerikanis
 
 b.
 
-die nach Artikel 11 um den zusätzlichen Steuerrückbehalt gekürzten amerikanischen Dividenden oder Zinsen nicht ordnungsgemäss als Ertrag verbucht (juristische Personen, Handelsgesellschaften ohne juristische Persönlichkeit und ausländische Unternehmen mit inländischer Betriebstätte).21
+die nach Artikel 11 um den zusätzlichen Steuerrückbehalt gekürzten amerikanischen Dividenden oder Zinsen nicht ordnungsgemäss als Ertrag verbucht (juristische Personen, Handelsgesellschaften ohne juristische Persönlichkeit und ausländische Unternehmen mit inländischer Betriebstätte).19
 
 3 Auf zurückerstatteten oder verrechneten Beträgen wird kein Zins ausgerichtet.
 
-19
-20
-21
-
-10
-
-Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2998).
-Eingefügt durch Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2998).
-Eingefügt durch Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2998).
-
-Schweizerisch-amerikanisches Abk.
-
-Art. 1522
-
-672.933.61
+Art. 1520
 
 Geltendmachung des zusätzlichen Steuerrückbehalts
 
@@ -676,7 +639,21 @@ einzelnen Abrechnungen nach Artikel 12 Absatz 1 verzichtet werden.
 behalts erlischt, wenn er nicht innert drei Jahren nach Ablauf des Kalenderjahres
 geltend gemacht wird, in dem die amerikanischen Dividenden oder Zinsen fällig
 geworden sind.
+19
+20
+
+10
+
+Eingefügt durch Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2998).
+Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2998).
+
+Schweizerisch-amerikanisches Abk.
+
 Art. 16
+
+672.933.61
 
 Zu Unrecht beanspruchte Rückerstattung oder Verrechnung
 des zusätzlichen Steuerrückbehalts
@@ -684,7 +661,7 @@ des zusätzlichen Steuerrückbehalts
 1 Stellt sich heraus, dass ein nach Artikel 11 abgezogener zusätzlicher Steuerrückbe-
 
 halt zu Unrecht zurückerstattet oder verrechnet worden ist, so ist er wieder an die
-Eidgenössische Steuerverwaltung (Konto 30-4120-3) einzuzahlen.23
+Eidgenössische Steuerverwaltung (Konto 30-4120-3) einzuzahlen.21
 2 Der Wiedereinzug ist Sache der Stelle, welche die ungerechtfertigte Rückerstattung
 
 oder Verrechnung angeordnet hat.
@@ -692,42 +669,22 @@ Art. 17
 
 Anwendbares Recht
 
-Der zweite und der dritte Abschnitt des VStG24 sind sinngemäss anwendbar, ausgenommen die Artikel 23, 24 Absätze 3 und 4, 25, 27 und 28.
-Art. 1825
+Der zweite und der dritte Abschnitt des VStG22 sind sinngemäss anwendbar, ausgenommen die Artikel 23, 24 Absätze 3 und 4, 25, 27 und 28.
+Art. 1823
 
 Abrechnung zwischen Bund und Kantonen
 
 1 Der Anteil der Kantone am jährlichen Reinertrag des zusätzlichen Steuerrückbe-
 
 halts beträgt 10 Prozent.
-
-22
-23
-24
-25
-
-Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2998).
-Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2998).
-SR 642.21
-Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2998).
-
-11
-
-672.933.61
-
-Doppelbesteuerung
-
 2 Die Verteilung des den Kantonen zustehenden Anteils unter den einzelnen Kanto-
 
-nen richtet sich nach Artikel 2 Absatz 2 VStG26.
+nen richtet sich nach Artikel 2 Absatz 2 VStG24.
 3 Die Aufteilung zwischen dem Kanton und den Gemeinden ist Sache des betreffen-
 
 den Kantons.
 
-4. Abschnitt:27
+4. Abschnitt:25
 Allgemeiner Informationsaustausch
 Art. 19
 
@@ -736,11 +693,36 @@ Meldungen der Vereinigten Staaten
 Die Eidgenössische Steuerverwaltung wertet die ihr von der zuständigen amerikanischen Behörde erstatteten Meldungen über die an schweizerische Empfängerinnen
 und Empfänger ausgerichteten amerikanischen Dividenden, Zinsen, Lizenzerträge,
 privaten Pensionen und Leibrenten zuhanden der Steuerbehörden der Kantone aus.
-Art. 2028
+Art. 2026
 
 Rückerstattungsanträge und Meldungen von Dividenden
 
-Die Eidgenössische Steuerverwaltung kann der zuständigen amerikanischen Behörde Doppel der Formulare 108 sowie der Anträge auf Rückerstattung der Verrechnungssteuer übermitteln, die von amerikanischen Empfängern schweizerischer
+Die Eidgenössische Steuerverwaltung kann der zuständigen amerikanischen Behörde Doppel der Formulare 108 sowie der Anträge auf Rückerstattung der Verrech-
+
+21
+22
+23
+24
+25
+26
+
+Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2998).
+SR 642.21
+Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2998).
+SR 642.21
+Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2998).
+Fassung gemäss Ziff. I der V vom 22. Dez. 2004 (AS 2005 23).
+
+11
+
+672.933.61
+
+Doppelbesteuerung
+
+nungssteuer übermitteln, die von amerikanischen Empfängern schweizerischer
 Dividenden und Zinsen eingereicht wurden.
 Art. 20a
 
@@ -769,22 +751,8 @@ erlässt die Eidgenössische Steuerverwaltung eine Verfügung.
 3 Die Rechtsmittel gegen Entscheide und Verfügungen der Eidgenössischen Steuer-
 
 verwaltung richten sich nach Artikel 5.
-26
-27
-28
 
-12
-
-SR 642.21
-Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2998).
-Fassung gemäss Ziff. I der V vom 22. Dez. 2004 (AS 2005 23).
-
-Schweizerisch-amerikanisches Abk.
-
-672.933.61
-
-4a. Abschnitt:29
+4a. Abschnitt:27
 Informationsaustausch bei Verdacht auf Abgabebetrug
 Art. 20c
 
@@ -804,6 +772,17 @@ in Verbindung mit Ziffer 10 des Protokolls glaubhaft gemacht sind, so informiert
 Eidgenössische Steuerverwaltung diejenige Person, die in der Schweiz über die einschlägigen Informationen verfügt (Informationsinhaber), über den Eingang des
 Ersuchens und über die darin verlangten Informationen. Der übrige Inhalt des Ersuchens darf dem Informationsinhaber nicht mitgeteilt werden (Art. 26 Abs. 1 dritter
 Satz des Abkommens).
+27
+
+12
+
+Eingefügt durch Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2998).
+
+Schweizerisch-amerikanisches Abk.
+
+672.933.61
+
 4 Die Eidgenössische Steuerverwaltung ersucht den Informationsinhaber gleichzei-
 
 tig, ihr die Informationen zuzustellen und die betroffene Person aufzufordern, in der
@@ -833,17 +812,6 @@ gerichtete Verfügung sowie eine Kopie des Ersuchens der zuständigen amerikanis
 Geheimhaltung verlangt wird.
 
 1
-
-29
-
-Eingefügt durch Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2998).
-
-13
-
-672.933.61
-
-Doppelbesteuerung
 
 2 Hat die betroffene Person keinen Zustellungsbevollmächtigten bezeichnet, so ist
 
@@ -876,6 +844,12 @@ Zwangsmassnahmen
 
 Frist der Eidgenössischen Steuerverwaltung übergeben, so können Massnahmen
 unter Anwendung von Zwang durchgeführt werden. Dabei können Gegenstände,
+13
+
+672.933.61
+
+Doppelbesteuerung
+
 Dokumente und Unterlagen in Schriftform oder auf Bild- oder Datenträgern beschlagnahmt sowie Hausdurchsuchungen vorgenommen werden.
 Zwangsmassnahmen sind vom Direktor der Eidgenössischen Steuerverwaltung
 oder von dessen Stellvertreter anzuordnen. Sie sind von besonders ausgebildeten
@@ -900,18 +874,8 @@ die im Zusammenhang mit dem Ersuchen um Informationsaustausch stehenden
 Gegenstände, Dokumente oder Unterlagen befinden.
 2 Die Durchführung richtet sich nach Artikel 49 des Bundesgesetzes vom 22. März
 
-197430 über das Verwaltungsstrafrecht.
-30
-
-14
-
-SR 313.0
-
-Schweizerisch-amerikanisches Abk.
-
+197428 über das Verwaltungsstrafrecht.
 Art. 20h
-
-672.933.61
 
 Beschlagnahme von Gegenständen, Dokumenten und Unterlagen
 
@@ -937,6 +901,17 @@ darüber schriftlich informieren. Die Zustimmung ist unwiderruflich.
 
 schliesst das Verfahren durch Übermittlung der Informationen an die zuständige
 amerikanische Behörde.
+
+28
+
+14
+
+SR 313.0
+
+Schweizerisch-amerikanisches Abk.
+
+672.933.61
+
 3 Betrifft die Zustimmung nur einen Teil der Informationen, so werden die restlichen
 
 Gegenstände, Dokumente und Unterlagen nach den Artikeln 20d ff. beschafft und
@@ -966,18 +941,11 @@ Rechtsmittel
 
 1 Die Schlussverfügung der Eidgenössischen Steuerverwaltung über die Übermitt-
 
-lung von Informationen unterliegt der Verwaltungsgerichtsbeschwerde an das Bundesgericht.
+lung von Informationen unterliegt der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.29
 2 Zur Beschwerde ist auch der Informationsinhaber befugt, soweit er eigene Interes-
 
 sen geltend macht.
-3 Die Verwaltungsgerichtsbeschwerde hat aufschiebende Wirkung.
-
-15
-
-672.933.61
-
-Doppelbesteuerung
-
+3 ...30
 4Jede der Schlussverfügung vorangehende Verfügung, einschliesslich einer Verfü-
 
 gung über Zwangsmassnahmen, ist sofort vollstreckbar und kann nur zusammen mit
@@ -989,6 +957,24 @@ Art. 21
 1 Nach Artikel 61 des VStG31 wird bestraft, wer vorsätzlich oder fahrlässig, zum
 
 eigenen Vorteil oder zum Vorteil einer anderen Person:
+29
+
+30
+
+31
+
+Fassung gemäss Ziff. II 53 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+Aufgehoben durch Ziff. II 53 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan.
+2007 (AS 2006 4705).
+SR 642.21
+
+15
+
+672.933.61
+
+Doppelbesteuerung
+
 a.
 
 der Pflicht zum Abzug eines Steuerrückbehaltes nicht nachkommt;
@@ -1025,7 +1011,7 @@ als zum Steuerrückbehalt verpflichtete Person oder als antragstellende Person u
 
 e.
 
-in bezug auf Steuerrückbehalte Rückerstattungs- oder Verrechnungsansprüche geltend macht, die ihm nicht zustehen oder für die er bereits befriedigt
+in Bezug auf Steuerrückbehalte Rückerstattungs- oder Verrechnungsansprüche geltend macht, die ihm nicht zustehen oder für die er bereits befriedigt
 worden ist;
 
 f.
@@ -1042,16 +1028,6 @@ den Anforderungen über die Einzahlung oder Wiedereinzahlung von Abzugssteuern o
 
 3 Im übrigen sind die Artikel 64 und 67 des VStG sinngemäss anwendbar.
 
-31
-
-16
-
-SR 642.21
-
-Schweizerisch-amerikanisches Abk.
-
-672.933.61
-
 6. Abschnitt:
 Schlussbestimmungen
 Art. 22
@@ -1059,7 +1035,18 @@ Art. 22
 Aufhebung bisherigen Rechts
 
 Die Verordnung vom 2. November 195132 zum schweizerisch-amerikanischen Doppelbesteuerungsabkommen wird aufgehoben.
+
+32
+
+16
+
+[AS 1951 1031, 1962 1622 Art. 8, 1967 83, 1974 1962, 1975 2266]
+
+Schweizerisch-amerikanisches Abk.
+
 Art. 23
+
+672.933.61
 
 Übergangsbestimmungen
 
@@ -1075,10 +1062,6 @@ Art. 24
 Inkrafttreten
 
 Diese Verordnung tritt rückwirkend auf den 1. Februar 1998 in Kraft.
-
-32
-
-[AS 1951 1031, 1962 1622 Art. 8, 1967 83, 1974 1962, 1975 2266]
 
 17
 
