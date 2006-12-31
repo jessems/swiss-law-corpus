@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "853.110"
 title: "Regolamento della legge sull’assicurazione obbligatoria contro le malattie"
 lang: "it"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/113341/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/113343/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20948"
 format: "pdf"
 ---
@@ -210,32 +210,38 @@ Diritto al sussidio e calcolo
 A. In generale
 Art. 50
 Posto il diritto al sussidio, l’importo dello stesso è calcolato sulla base dei dati fiscali dell’istante.
-B. Persone sole con reddito imponibile nullo o reddito lordo
-inferiore ai fr. 6’000.-I. in generale
-Art. 51
-Le persone sole con reddito imponibile nullo o reddito lordo annuo inferiore a fr. 6’000.--, desunto
-dalla tassazione ordinaria o intermedia del biennio determinante, che ritengono di aver diritto al sussidio
-devono indicare il reddito di riferimento.
-II. persone che hanno un’entrata lorda non inferiore al limite di
-reddito ai sensi della legge federale sulle prestazioni
-complementari AVS/AI
-1Le persone sole con reddito imponibile nullo o reddito lordo annuo inferiore a fr. 6’000.--,
-Art. 52
-secondo il biennio fiscale determinante, sono esentate dallo specificare il nucleo primario di riferimento se al
+B. Persone sole con reddito imponibile
+nullo o totale dei redditi registrati nella
+tassazione applicabile inferiore a fr. 6’000.-I. in generale15)
+Art. 5116)
+Le persone sole con reddito imponibile nullo o totale dei redditi registrati nella tassazione
+applicabile inferiore a fr. 6’000.--, che ritengono di aver diritto alla riduzione dei premi, devono indicare il
+reddito di riferimento.
+II. persone che hanno un’entrata lorda
+non inferiore al limite di reddito ai
+sensi della legge federale sulle
+prestazioni complementari AVS/AI
+1
+Art. 5217)
+Le persone sole con reddito imponibile nullo o totale dei redditi registrati nella tassazione
+applicabile inferiore a fr. 6’000.--, sono esentate dallo speciﬁcare il nucleo primario di riferimento se al
 momento dell’istanza hanno un’entrata lorda propria non inferiore al limite massimo per persone sole ai
 sensi della legge federale sulle prestazioni complementari AVS/AI, su base mensile.
-2Il diritto al sussidio e il calcolo dello stesso sono deﬁniti tramite la trasformazione delle entrate lorde in
-reddito determinante a partire dalle tabelle ufficiali di conversione.
-III. persone che al momento dell’istanza hanno un età non
-inferiore ai 35 anni
-1Le persone sole con reddito imponibile nullo o reddito lordo annuo inferiore a fr. 6’000.--,
-Art. 53
-secondo il biennio ﬁscale determinante, sono esentate dallo speciﬁcare il nucleo primario di riferimento se,
-al momento dell’istanza, cumulativamente:
+2
+Il diritto alla riduzione di premio e il calcolo della stessa sono deﬁniti tramite la trasformazione delle entrate
+lorde in reddito determinante a partire dalle tabelle ufficiali di conversione.
+III. persone che al momento dell’istanza
+hanno un età non inferiore ai 35 anni
+1
+Art. 5318)
+Le persone sole con reddito imponibile nullo o totale dei redditi registrati nella tassazione
+applicabile inferiore a fr. 6’000.--, sono esentate dallo speciﬁcare il nucleo primario di riferimento se, al
+momento dell’istanza, cumulativamente:
 a) conducono un’esistenza autonoma;
 b) hanno un’età non inferiore a 35 anni, ma non superiore all’età AVS.
-2Il diritto al sussidio e il calcolo dello stesso sono deﬁniti a partire dai dati ﬁscali dell’istante desunti dal
-biennio stabilito dal Consiglio di Stato.
+2
+Il diritto alla riduzione di premio e il calcolo della stessa sono deﬁniti a partire dai dati dell’istante desunti
+dal periodo fiscale stabilito dal Consiglio di Stato.
 C. Casi particolari
 1Casi particolari e documentati per i quali, a giudizio dell’Istituto delle assicurazioni sociali, il
 Art. 54
@@ -250,24 +256,22 @@ non superiori al limite di reddito massimo per persone sole ai sensi della legge
 complementari AVS/AI, su base mensile, devono indicare il reddito di riferimento.
 Art. 56
 
-...15)
+...19)
 
-F. Persone soggette all’imposta cantonale solo per una parte
-del loro reddito e della loro sostanza
-
+F. Persone soggette all’imposta cantonale
+solo per una parte del loro reddito
+e della loro sostanza
 Art. 57
 Per i contribuenti tassati nel Cantone soltanto per una parte del loro reddito o della loro sostanza,
 vengono considerati la somma dei fattori di reddito che è servita di base per l’applicazione dell’aliquota di
 imposta, così come il valore della sostanza.
 G. Reddito determinante
-Art. 58
-Il reddito determinante è desunto dalla tassazione ordinaria o intermedia del biennio stabilito dal
-Consiglio di Stato.
+Art. 5820) Il reddito determinante è desunto dal periodo fiscale stabilito dal Consiglio di Stato.
 H. Reddito di riferimento
-Art. 59
-Per reddito di riferimento di cui agli art. 51 e segg., si intende reddito determinante della persona
-o della famiglia da cui gli assicurati indicati dipendono per il proprio sostentamento, desunto dalla
-tassazione ordinaria o intermedia del biennio determinante.
+Art. 5921)
+Per reddito di riferimento di cui agli art. 51 e segg., si intende reddito determinante della
+persona o della famiglia da cui gli assicurati indicati dipendono per il proprio sostentamento, desunto dal
+periodo fiscale determinante.
 I. Comunicazione del reddito determinante
 Art. 60
 In collaborazione con l’Amministrazione delle contribuzioni e il Centro d’informatica, l’Istituto delle
@@ -277,20 +281,24 @@ SEZIONE III:
 Restituzione di sussidi indebitamente percepiti e condono
 Art. 61
 
-...16)
+...22)
 SEZIONE IV:
 Conteggio dei sussidi
 
-Art. 62
-
-...17)
-
+A. Acconti agli assicuratori malattie
+Art. 6223)
+L’Istituto delle assicurazioni sociali versa agli assicuratori malattie acconti mensili anticipati
+sull’importo globale presumibile di riduzione di premio.
 B. Documentazione
-1...18)
+1
 Art. 63
-2L’Istituto delle assicurazioni sociali allestisce un modulo uﬃciale per la segnalazione dei dati da parte delle
-Casse malati convenzionate.
-3Oltre alle informazioni contenute nel modulo uﬃciale di cui al cpv. 2, l’Istituto delle assicurazioni sociali ha
+Entro il 28 febbraio dell’anno successivo a quello di corresponsione, gli assicuratori malattie
+presentano il conteggio di dettaglio relativo all’applicazione della riduzione di premio.24)
+2
+L’Istituto delle assicurazioni sociali allestisce un modulo uﬃciale per la segnalazione dei dati da parte degli
+assicuratori malattie.25)
+3
+Oltre alle informazioni contenute nel modulo uﬃciale di cui al cpv. 2, l’Istituto delle assicurazioni sociali ha
 facoltà di chiedere la produzione di altra documentazione.
 C. Conguaglio
 1L’Istituto delle assicurazioni sociali, dopo aver esaminato la documentazione prodotta, stabilisce
@@ -302,29 +310,31 @@ D. Misure d’ordine
 Art. 65
 Se, nonostante diﬃda scritta, una Cassa malati convenzionata non rispetta le disposizioni di cui
 all’art. 63, il Consiglio di Stato sospende totalmente o in parte il versamento dei sussidi.
-E. Quota determinante
 Art. 66
-...19)
+
+...26)
 CAPITOLO VII
 Accertamento del reddito determinante al di fuori,
 o in assenza, della tassazione fiscale applicabile
-A. Accertamento del reddito da parte dell’Istituto delle
-assicurazioni sociali
-Art. 6720)
+
+A. Accertamento del reddito da parte
+dell’Istituto delle assicurazioni sociali
+Art. 6727)
 L’Istituto delle assicurazioni sociali procede autonomamente all’accertamento del reddito
 determinante al di fuori, o in assenza, della tassazione fiscale applicabile, in particolare, nei seguenti casi:
 a) persone soggette all’imposta alla fonte;
-b) decesso del coniuge;
+
+b)
 c)
+
+decesso del coniuge;
 matrimonio, divorzio o separazione per sentenza giudiziaria o di fatto, nel caso di assenza di
 tassazione applicabile;
 d)
 persone sole che esercitano un’attività lucrativa o conducono esistenza autonoma, con reddito
-imponibile nullo o reddito lordo annuo inferiore a fr. 6000.-- secondo il biennio fiscale determinante;
-
-e)
-
-persone domiciliate che al momento dell’istanza non dispongono di alcuna tassazione ﬁscale e per le
+imponibile nullo o totale dei redditi registrati nella tassazione applicabile inferiore a fr. 6’000.--, secondo
+il periodo fiscale determinante;28)
+e) persone domiciliate che al momento dell’istanza non dispongono di alcuna tassazione ﬁscale e per le
 quali non sarà emessa una tassazione relativa al periodo fiscale determinante;
 f)
 persone al beneﬁcio di misure ai sensi della legge sull’assicurazione contro la disoccupazione, dopo
@@ -335,11 +345,11 @@ competente Ufficio;
 h) cessazione definitiva dell’attività lucrativa a causa di pensionamento o di invalidità;
 i) cessazione temporanea di attività lucrativa per riqualificazione o perfezionamento professionale;
 l) cessazione dell’attività lucrativa a seguito di maternità;
-m) diminuzione importante del reddito lordo rispetto al medesimo dato desumibile dai parametri ﬁscali
-applicabili.
+m) diminuzione importante del reddito netto da attività dipendente o indipendente, oppure del reddito da
+pensioni, rendite e assegni, rispetto al medesimo dato desumibile dai parametri fiscali applicabili.29)
 B. Norme di controllo
 Art. 68
-L’Istituto delle assicurazioni sociali verifica l’ attendibilità delle dichiarazioni dell’ assicurato.
+L’Istituto delle assicurazioni sociali verifica l’attendibilità delle dichiarazioni dell’assicurato.
 C. Salariati
 1La persona che esercita un’attività lucrativa salariata è tenuta a presentare all’Istituto delle
 Art. 69
@@ -347,8 +357,9 @@ assicurazioni sociali:
 a) il certificato di salario rilasciato dal suo datore di lavoro;
 b) una dichiarazione che attesti eventuali altre entrate (reddito accessorio, reddito del coniuge, sostanza,
 reddito netto della sostanza, rendite, pensioni o altro).
-2L’Istituto delle assicurazioni sociali allestisce un modulo uﬃciale per l’accertamento del reddito al di fuori
-della tassazione fiscale del biennio stabilito dal Consiglio di Stato.
+2
+L’Istituto delle assicurazioni sociali allestisce un modulo uﬃciale per l’accertamento del reddito al di fuori
+della tassazione fiscale del periodo stabilito dal Consiglio di Stato.30)
 3Le “Direttive di applicazione dell’imposta alla fonte a carico dei lavoratori dipendenti non domiciliati”,
 emanate dall’Amministrazione delle contribuzioni, sono applicabili per analogia.
 D. Indipendenti
@@ -363,7 +374,7 @@ assicurazioni sociali una dichiarazione che attesti l’esistenza di eventuali f
 pensioni, indennità giornaliere ed altri elementi indicati all’art. 69.
 F. Conversione del reddito lordo in imponibile
 1
-Art. 7221)
+Art. 7231)
 L’Istituto delle assicurazioni sociali, in collaborazione con l’Amministrazione delle
 contribuzioni, allestisce le tabelle per la conversione del reddito lordo accertato in reddito imponibile.
 2
@@ -372,7 +383,7 @@ reddito aziendale la deduzione relativa al reddito d’attività lucrativa dei c
 analogia con i disposti del diritto tributario.
 CAPITOLO VIII
 Contributo di solidarietà
-Art. 73-75 ...22)
+Art. 73-75 ...32)
 CAPITOLO IX
 Controllo delle Casse malati convenzionate e ispezioni
 A. Controllo cantonale.
@@ -380,6 +391,7 @@ I. in generale
 Art. 76
 L’Istituto delle assicurazioni sociali procede annualmente ad un controllo delle Casse malati
 convenzionate.
+
 II. scopo del controllo
 Art. 77
 Il controllo accerta:
@@ -388,7 +400,6 @@ b) il corretto esercizio del diritto ai sussidi.
 III. norme procedurali
 1La Cassa malati convenzionata mette a disposizione dei revisori tutta la documentazione
 Art. 78
-
 richiesta.
 2Il controllo è eseguito:
 a) presso la sede della Cassa o presso una sua sezione nel Cantone, oppure
@@ -398,7 +409,7 @@ IV. errori di applicazione
 Art. 79
 nell’applicazione dei sussidi, il Consiglio di Stato può procedere a una riduzione lineare dei sussidi
 assegnati nell’anno in rassegna pari alla percentuale d’errore accertata.
-2...23)
+2...33)
 B. Ispezione
 I. in generale
 1L’Istituto delle assicurazioni sociali può procedere in ogni tempo a
@@ -412,13 +423,13 @@ L’ispezione deve accertare:
 a) la corretta applicazione del diritto cantonale;
 b) il corretto esercizio del diritto ai sussidi.
 Capitolo X
-Esazioni e procedure esecutive24)
-Sezione I25)
+Esazioni e procedure esecutive34)
+Sezione I35)
 Norme di procedura per gli assicuratori malattie
-A. Attestato deﬁnitivo di carenza di beni o dichiarazione di
-insolvenza26)
+A. Attestato definitivo di carenza
+di beni o dichiarazione di insolvenza36)
 1
-Art. 8227)
+Art. 8237)
 L’assicuratore malattie (di seguito: assicuratore) che a seguito della procedura esecutiva di cui
 alla LCAMal ottiene un attestato di carenza di beni deﬁnitivo o una dichiarazione di insolvenza, può
 chiedere all’Istituto delle assicurazioni sociali il pagamento dei crediti irrecuperabili, incluse le spese
@@ -430,23 +441,26 @@ essere inoltrata tempestivamente.
 Alla richiesta devono essere allegati i documenti giustificativi nella forma originale.
 4
 L’Istituto delle assicurazioni sociali emana le direttive di procedura.
-Art. 82a-82b …28)
-B. Termini29)
+Art. 82a-82b …38)
+B. Termini39)
 1
-Art. 8330)
+Art. 8340)
 L’assicuratore è tenuto a dare inizio alla procedura esecutiva, o a richiedere la dichiarazione di
 insolvenza, entro 6 mesi dalla scadenza del primo credito vantato.
 2
 Se lascia scadere infruttuosamente il termine di cui al cpv. 1, non può imporre conseguenze agli assicurati
 interessati.
-C. Validità temporale degli atti 31)
-Art. 8432)
+C. Validità temporale degli atti 41)
+Art. 8442)
 Ai ﬁni dei ricuperi praticati dall’Istituto delle assicurazioni sociali nei confronti degli assicurati
 morosi, l’attestato di carenza di beni e la dichiarazione di insolvenza hanno il medesimo valore e la
 medesima validità temporale.
-D. Procedure esecutive improprie33)
+D. Procedure esecutive improprie43)
 1
-Art. 8534)
+
+1
+
+Art. 8544)
 Una nuova procedura esecutiva non è necessaria ove siano stati rilasciati due attestati di
 carenza di beni definitivi in un periodo di 24 mesi precedenti la richiesta.
 2
@@ -454,12 +468,11 @@ Se l’assicuratore non si attiene a quanto disposto al cpv. 1, l’Istituto del
 riconosce le spese esecutive e gli interessi di mora per i periodi impropri.
 3
 In caso di inosservanza del cpv. 1, l’assicuratore non può imporre conseguenze agli assicurati interessati.
-
-Sezione II35)
+Sezione II45)
 Pagamento dei crediti irricuperabili: limitazioni
 A. Durata
 1
-Art. 85a36) Di regola la durata massima del pagamento dei crediti irrecuperabili per singolo assicurato è di
+Art. 85a46) Di regola la durata massima del pagamento dei crediti irrecuperabili per singolo assicurato è di
 5 anni.
 2
 A richiesta dell’assicurato, la durata massima di cui al cpv. 1 può essere prorogata ﬁno ad un ulteriore
@@ -472,15 +485,15 @@ irricuperabili nei confronti dell’assicuratore interessato.
 I pagamenti possono parimenti essere sospesi anche prima della scadenza di cui ai cpv. 1 e 2, se
 l’assicurato non ottempera alle richieste di spiegazioni provenienti dall’Istituto delle assicurazioni sociali.
 B. Assicurati minorenni
-Art. 85b37) Le limitazioni di cui all’art. 85a non si applicano nei confronti di assicurati minorenni.
+Art. 85b47) Le limitazioni di cui all’art. 85a non si applicano nei confronti di assicurati minorenni.
 C. Prestazioni sociali concomitanti
-Art. 85c38) Il pagamento dei crediti irricuperabili è escluso, anche prima dei termini di cui all’art. 85a, nei
+Art. 85c48) Il pagamento dei crediti irricuperabili è escluso, anche prima dei termini di cui all’art. 85a, nei
 casi in cui l’assicurato in mora riceve direttamente una prestazione sociale che già comprende gli importi
 per il pagamento dei premi e delle partecipazioni LAMal.
 D. Compiti particolari dell’Istituto
 delle assicurazioni sociali
 1
-Art. 85d39) L’Istituto delle assicurazioni sociali avverte preventivamente, in forma scritta, l’assicurato in
+Art. 85d49) L’Istituto delle assicurazioni sociali avverte preventivamente, in forma scritta, l’assicurato in
 mora da lungo tempo delle conseguenze di una prolungata morosità; e in particolare:
 a) della data di sospensione del pagamento dei crediti irricuperabili nei confronti dell’assicuratore;
 b)
@@ -499,12 +512,12 @@ della rimunerazione delle prestazioni.
 L’Istituto delle assicurazioni sociali tiene un registro degli assicurati a cui è sospeso il pagamento dei crediti
 irricuperabili all’assicuratore presso cui sono iscritti.
 E. Limitazioni verso gli assicuratori
-Art. 85e40) L’assicuratore può applicare la sospensione della rimunerazione delle prestazioni nei confronti
+Art. 85e50) L’assicuratore può applicare la sospensione della rimunerazione delle prestazioni nei confronti
 di un determinato assicurato in mora solo dopo aver ricevuto la conferma scritta dell’Istituto delle
 assicurazioni sociali di sospensione del pagamento dei crediti irrecuperabili.
 F. Compiti particolari degli assicuratori
 1
-Art. 85f41) In caso di comunicazione da parte dell’Istituto delle assicurazioni sociali ai sensi dell’art. 85d
+Art. 85f51) In caso di comunicazione da parte dell’Istituto delle assicurazioni sociali ai sensi dell’art. 85d
 cpv. 3, l’assicuratore avverte tempestivamente i fornitori di prestazioni conosciuti a cui si rivolge in via
 ordinaria l’assicurato moroso.
 2
@@ -514,9 +527,10 @@ saldato i crediti scoperti posteriori alla data di cui all’art. 85d cpv. 3.
 In caso di cambiamento d’assicuratore di un assicurato a cui è stata comunicata la sospensione del
 pagamento dei crediti irricuperabili, il precedente assicuratore avverte il nuovo di contattare l’Istituto delle
 assicurazioni sociali.
+
 Capitolo XI
 Convenzioni
-Art. 86-93 ...42)
+Art. 86-93 ...52)
 
 Pubblicato nel BU 1994, 429.
 
@@ -547,11 +561,11 @@ Art. abrogati dal DL 18.12.1995; in vigore dal 1.1.1996 - BU 1996, 28.
 
 7)
 
-Art. abrogati dal DL 18.12.1995; in vigore dal 1.1.1996 - BU 1996, 28.
+Art. abrogato dal DL 18.12.1995; in vigore dal 1.1.1996 - BU 1996, 28.
 
 8)
 
-Art. abrogati dal DL 18.12.1995; in vigore dal 1.1.1996 - BU 1996, 28.
+Art. abrogato dal DL 18.12.1995; in vigore dal 1.1.1996 - BU 1996, 28.
 
 9)
 
@@ -579,104 +593,141 @@ Art. abrogato dal R 16.4.1999; in vigore dal 1.1.1999 - BU 1999, 129.
 
 15)
 
-Art. abrogato dalla L 26.6.1997; in vigore dal 1.1.1996 - BU 1997, 393.
+Nota marginale modificata dal R 13.3.2007; in vigore dal 1.1.2007 - BU 2007, 100.
 
 16)
 
-Art. abrogato dalla L 26.6.1997; in vigore dal 1.1.1996 - BU 1997, 393.
+Art. modificato dal R 13.3.2007; in vigore dal 1.1.2007 - BU 2007, 100.
 
 17)
 
-Art. abrogato dalla L 26.6.1997; in vigore dal 1.1.1996 - BU 1997, 393.
+Art. modificato dal R 13.3.2007; in vigore dal 1.1.2007 - BU 2007, 100.
 
 18)
 
-Cpv. abrogato dalla L 26.6.1997; in vigore dal 1.1.1996 - BU 1997, 393.
+Art. modificato dal R 13.3.2007; in vigore dal 1.1.2007 - BU 2007, 100.
 
 19)
 
-Art. abrogati dal DL 18.12.1995; in vigore dal 1.1.1996 - BU 1996, 28.
+Art. abrogato dalla L 26.6.1997; in vigore dal 1.1.1996 - BU 1997, 393.
 
 20)
-Art. modiﬁcato dal DE 27.10.1999; in vigore dal 1.1.2000 - BU 1999, 244; precedenti modiﬁche:
-BU 1995, 393; BU 1996, 349.
+
+Art. modificato dal R 13.3.2007; in vigore dal 1.1.2007 - BU 2007, 100.
+
 21)
 
-Art. modificato dal DE 27.10.1999; in vigore dal 1.1.2000 - BU 1999, 244.
+Art. modificato dal R 13.3.2007; in vigore dal 1.1.2007 - BU 2007, 100.
 
 22)
 
-Art. abrogati dal DL 18.12.1995; in vigore dal 1.1.1996 - BU 1996, 28.
+Art. abrogato dalla L 26.6.1997; in vigore dal 1.1.1996 - BU 1997, 393.
 
 23)
+Art. reintrodotto dal R 13.3.2007; in vigore dal 1.1.2007 - BU 2007, 100; precedente
+abrogazione: BU 1997, 393.
+24)
+Cpv. reintrodotto dal R 13.3.2007; in vigore dal 1.1.2007 - BU 2007, 100; precedente
+abrogazione: BU 1997, 393.
+25)
+
+Cpv. modificato dal R 13.3.2007; in vigore dal 1.1.2007 - BU 2007, 100.
+
+26)
+
+Art. abrogato dal DL 18.12.1995; in vigore dal 1.1.1996 - BU 1996, 28.
+
+27)
+Art. modiﬁcato dal DE 27.10.1999; in vigore dal 1.1.2000 - BU 1999, 244; precedenti modiﬁche:
+BU 1995, 393; BU 1996, 349.
+28)
+
+Lett. modificata dal R 13.3.2007; in vigore dal 1.1.2007 - BU 2007, 100.
+
+29)
+
+Lett. modificata dal R 13.3.2007; in vigore dal 1.1.2007 - BU 2007, 100.
+
+30)
+
+Cpv. modificato dal R 13.3.2007; in vigore dal 1.1.2007 - BU 2007, 100.
+
+31)
+
+Art. modificato dal DE 27.10.1999; in vigore dal 1.1.2000 - BU 1999, 244.
+
+32)
+
+Art. abrogati dal DL 18.12.1995; in vigore dal 1.1.1996 - BU 1996, 28.
+
+33)
 
 Cpv. abrogato dal DE 17.7.1995; in vigore dal 1.7.1995 - BU 1995, 393.
 
-24)
+34)
 
 Titolo del Capitolo modificato dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466.
 
-25)
-
-Sezione introdotta dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466.
-
-26)
-Nota marginale modiﬁcata dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466; precedente
-modifica: BU 2000, 310.
-27)
-Art. modiﬁcato dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466; precedente modiﬁca:
-BU 2000, 310.
-28)
-Art. abrogati dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466; introdotti dal R 30.8.2000
-- BU 2000, 310.
-
-29)
-Nota marginale modiﬁcata dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466; precedente
-modifica: BU 2000, 310.
-30)
-Art. modiﬁcato dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466; precedente modiﬁca:
-BU 2000, 310.
-31)
-Nota marginale modiﬁcata dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466; precedente
-modifica: BU 2000, 310.
-32)
-Art. modiﬁcato dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466; precedente modiﬁca:
-BU 2000, 310.
-33)
-
-Nota marginale modificata dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466.
-
-34)
-Art. modiﬁcato dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466; precedente modiﬁca:
-BU 2000, 310.
 35)
 
 Sezione introdotta dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466.
 
 36)
-
-Art. introdotto dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466.
-
+Nota marginale modiﬁcata dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466; precedente
+modifica: BU 2000, 310.
 37)
-
-Art. introdotto dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466.
-
+Art. modiﬁcato dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466; precedente modiﬁca:
+BU 2000, 310.
 38)
-
-Art. introdotto dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466.
-
+Art. abrogati dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466; introdotti dal R 30.8.2000
+- BU 2000, 310.
 39)
-
-Art. introdotto dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466.
-
+Nota marginale modiﬁcata dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466; precedente
+modifica: BU 2000, 310.
 40)
-
-Art. introdotto dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466.
-
+Art. modiﬁcato dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466; precedente modiﬁca:
+BU 2000, 310.
 41)
+Nota marginale modiﬁcata dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466; precedente
+modifica: BU 2000, 310.
+42)
+Art. modiﬁcato dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466; precedente modiﬁca:
+BU 2000, 310.
+43)
+
+Nota marginale modificata dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466.
+
+44)
+Art. modiﬁcato dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466; precedente modiﬁca:
+BU 2000, 310.
+45)
+
+Sezione introdotta dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466.
+
+46)
 
 Art. introdotto dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466.
 
-42)
+47)
+
+Art. introdotto dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466.
+
+48)
+
+Art. introdotto dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466.
+
+49)
+
+Art. introdotto dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466.
+
+50)
+
+Art. introdotto dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466.
+
+51)
+
+Art. introdotto dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 466.
+
+52)
 
 Art. abrogati dal DL 18.12.1995; in vigore dal 1.1.1996 - BU 1996, 28.
