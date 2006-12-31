@@ -5,207 +5,100 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/113"
 title: "Legge federale del 18 giugno 1999 sulla meteorologia e la climatologia (LMet)"
 short: "LMet"
 lang: "it"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/113/20000401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-113-20000401-it-pdf-a.pdf"
-format: "pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/113/20070101/it/xml/fedlex-data-admin-ch-eli-cc-2000-113-20070101-it-xml-5.xml"
+format: "akn"
 ---
 
-Legge federale
-sulla meteorologia e la climatologia
-
 429.1
+
+Legge federale<br>sulla meteorologia e la climatologia
 
 (LMet)
-del 18 giugno 1999 (Stato 21 marzo 2000)
+
+del 18 giugno 1999 (Stato 1° gennaio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 24bis capoverso 2, 24quinquies capoverso 2, 24septies, 27sexies, 37ter e 85
-numero 1 della Costituzione federale1,
-visto il messaggio del Consiglio federale del 22 aprile 19982,
+
+visti gli articoli 24<sup>bis</sup> capoverso 2, 24<sup>quinquies</sup> capoverso 2, 24<sup>septies</sup>, 27<sup>sexies</sup>, 37<sup>ter</sup> e 85 numero 1 della Costituzione federale[^1], <br>visto il messaggio del Consiglio federale del 22 aprile 1998[^2],
+
 decreta:
 
-Art. 1
+###### Art. 1 Compiti federali
 
-Compiti federali
+Nei settori della meteorologia e della climatologia la Confederazione adempie i compiti seguenti:
 
-Nei settori della meteorologia e della climatologia la Confederazione adempie i
-compiti seguenti:
-a.
+- a. rileva permanentemente dati meteorologici e climatologici su tutto il territorio svizzero;
+- b. partecipa al rilevamento, allo scambio e alla valorizzazione di dati meteorologici e climatologici internazionali;
+- c. mette in guardia contro pericoli meteorologici;
+- d. appronta informazioni meteorologiche per il servizio e la sicurezza aerei sul territorio svizzero;
+- e. provvede all’approntamento di informazioni climatologiche e all’attuazione di misure che contribuiscano a garantire a lungo termine un ambiente sano;
+- f. assicura la sorveglianza della radioattività nell’atmosfera e fornisce basi meteorologiche per il calcolo del grado di diffusione di inquinanti atmosferici;
+- g. promuove la meteorologia e la climatologia teoriche ed esegue progetti di ricerca e di sviluppo orientati verso la pratica;
+- h. fornisce altre prestazioni meteorologiche e climatologiche per i bisogni della collettività.
 
-rileva permanentemente dati meteorologici e climatologici su tutto il
-territorio svizzero;
+###### Art. 2 Unità amministrative competenti
 
-b.
+<sup>1</sup> Il Consiglio federale designa le unità amministrative che svolgono i compiti di cui all’articolo 1. Designa in particolare l’ufficio federale che funge da servizio meteorologico e climatologico nazionale (Ufficio federale); tale ufficio rappresenta la Confederazione Svizzera presso l’Organizzazione meteorologica mondiale.
 
-partecipa al rilevamento, allo scambio e alla valorizzazione di dati
-meteorologici e climatologici internazionali;
+<sup>2</sup> Nell’adempiere i loro compiti, le autorità amministrative competenti tengono conto dei bisogni delle diverse parti e regioni linguistiche del Paese.
 
-c.
+###### Art. 3 Offerta di base in materia di prestazioni
 
-mette in guardia contro pericoli meteorologici;
+<sup>1</sup> Nell’ambito dei compiti della Confederazione di cui all’articolo 1, il Consiglio federale stabilisce un’offerta di base di prestazioni meteorologiche e climatologiche adeguata ai bisogni degli utilizzatori. Ne definisce inoltre le condizioni di utilizzazione.
 
-d.
+<sup>2</sup> L’Ufficio federale provvede a stabilire l’offerta di base, mette a disposizione di terzi i dati e le informazioni raccolti nell’ambito dei compiti della Confederazione e fornisce informazioni e consulenza.
 
-appronta informazioni meteorologiche per il servizio e la sicurezza aerei sul
-territorio svizzero;
+<sup>3</sup> L’Ufficio federale riscuote emolumenti per queste prestazioni. Gli emolumenti possono essere graduati in funzione del genere di utilizzazione. Nel calcolo degli emolumenti si devono tenere adeguatamente in considerazione l’utilità generale delle informazioni meteorologiche e climatologiche nonché i bisogni dei Cantoni e della scienza.
 
-e.
+###### Art. 4 Prestazioni supplementari
 
-provvede all’approntamento di informazioni climatologiche e all’attuazione
-di misure che contribuiscano a garantire a lungo termine un ambiente sano;
+<sup>1</sup> L’Ufficio federale può trattare dati meteorologici e climatologici, risultati o altre informazioni per soddisfare desideri particolari di clienti e utilizzarli commercialmente.
 
-f.
+<sup>2</sup> L’offerta di prestazioni supplementari dev’essere strettamente connessa con quella di base e non deve pregiudicarla.
 
-assicura la sorveglianza della radioattività nell’atmosfera e fornisce basi meteorologiche per il calcolo del grado di diffusione di inquinanti atmosferici;
+<sup>3</sup> L’Ufficio federale offre le prestazioni supplementari in base al diritto privato. Ne fissa i prezzi secondo le condizioni di mercato e rende note le tariffe. Il prezzo delle prestazioni supplementari non può essere inferiore al costo di produzione né essere ridotto grazie ai proventi derivanti dall’offerta di base.
 
-g.
+###### Art. 5 Collaborazione e partecipazioni
 
-promuove la meteorologia e la climatologia teoriche ed esegue progetti di
-ricerca e di sviluppo orientati verso la pratica;
+<sup>1</sup> Per adempiere i suoi compiti, l’Ufficio federale può collaborare con organizzazioni svizzere, estere o internazionali di diritto pubblico o privato. Può dichiarare che la Confederazione Svizzera vi aderisce o vi partecipa.
 
-h.
+<sup>2</sup> Il Consiglio federale ha la facoltà di concludere trattati internazionali in materia. Può delegare questa competenza all’Ufficio federale qualora detti trattati contengano esclusivamente disposizioni tecniche.
 
-fornisce altre prestazioni meteorologiche e climatologiche per i bisogni della
-collettività.
+###### Art. 5a[^3] Contributi per la partecipazione a programmi internazionali
 
-Art. 2
+<sup>1</sup> Entro i limiti dei crediti stanziati, la Confederazione può accordare contributi per la partecipazione della Svizzera a programmi di organizzazioni e istituzioni internazionali nel campo della meteorologia e climatologia a livello internazionale.
 
-Unità amministrative competenti
+<sup>2</sup> Il Consiglio federale fissa l’importo dei contributi e disciplina la procedura.
 
-1 Il Consiglio federale designa le unità amministrative che svolgono i compiti di cui
+<sup>3</sup> In merito alle prestazioni, il Consiglio federale può stipulare con terzi appositi accordi; vi stabilisce il genere della partecipazione e l’entità delle prestazioni.
 
-all’articolo 1. Designa in particolare l’ufficio federale che funge da servizio
-meteorologico e climatologico nazionale (Ufficio federale); tale ufficio rappresenta
-la Confederazione Svizzera presso l’Organizzazione meteorologica mondiale.
-RU 2000 664
-[CS 1 3; RU 1957 1065, 1971 905, 1973 1049, 1976 715]. Vedi ora gli art. 64, 74, 76,
-87, 118 e 173 della Cost. federale del 18 apr. 1999 (RS 101).
-2
-FF 1998 3243
-1
+###### Art. 6 Esecuzione di compiti da parte di terzi
 
-1
+Il Consiglio federale può, mediante contratto, trasferire interamente o in parte a terzi determinati compiti previsti nella presente legge.
 
-429.1
-
-Scienza e ricerca
-
-2 Nell’adempiere i loro compiti, le autorità amministrative competenti tengono conto
-dei bisogni delle diverse parti e regioni linguistiche del Paese.
-
-Art. 3
-
-Offerta di base in materia di prestazioni
-
-1 Nell’ambito dei compiti della Confederazione di cui all’articolo 1, il Consiglio
-
-federale stabilisce un’offerta di base di prestazioni meteorologiche e climatologiche
-adeguata ai bisogni degli utilizzatori. Ne definisce inoltre le condizioni di
-utilizzazione.
-2 L’Ufficio federale provvede a stabilire l’offerta di base, mette a disposizione di
-terzi i dati e le informazioni raccolti nell’ambito dei compiti della Confederazione e
-fornisce informazioni e consulenza.
-3 L’Ufficio federale riscuote emolumenti per queste prestazioni. Gli emolumenti
-possono essere graduati in funzione del genere di utilizzazione. Nel calcolo degli
-emolumenti si devono tenere adeguatamente in considerazione l’utilità generale
-delle informazioni meteorologiche e climatologiche nonché i bisogni dei Cantoni e
-della scienza.
-
-Art. 4
-
-Prestazioni supplementari
-
-1 L’Ufficio federale può trattare dati meteorologici e climatologici, risultati o altre
-
-informazioni per
-commercialmente.
-
-soddisfare
-
-desideri
-
-particolari
-
-di
-
-clienti
-
-e
-
-utilizzarli
-
-2 L’offerta di prestazioni supplementari dev’essere strettamente connessa con quella
-di base e non deve pregiudicarla.
-3 L’Ufficio federale offre le prestazioni supplementari in base al diritto privato. Ne
-fissa i prezzi secondo le condizioni di mercato e rende note le tariffe. Il prezzo delle
-prestazioni supplementari non può essere inferiore al costo di produzione né essere
-ridotto grazie ai proventi derivanti dall’offerta di base.
-
-Art. 5
-
-Collaborazione e partecipazioni
-
-1 Per adempiere i suoi compiti, l’Ufficio federale può collaborare con organizzazioni
-
-svizzere, estere o internazionali di diritto pubblico o privato. Può dichiarare che la
-Confederazione Svizzera vi aderisce o vi partecipa.
-2 Il Consiglio federale ha la facoltà di concludere trattati internazionali in materia.
-Può delegare questa competenza all’Ufficio federale qualora detti trattati contengano
-esclusivamente disposizioni tecniche.
-
-Art. 6
-
-Esecuzione di compiti da parte di terzi
-
-Il Consiglio federale può, mediante contratto, trasferire interamente o in parte a terzi
-determinati compiti previsti nella presente legge.
-Art. 7
-
-Esecuzione
+###### Art. 7 Esecuzione
 
 Il Consiglio federale è incaricato dell’esecuzione della presente legge.
-2
 
-Meteorologia e climatologia - LF
-
-Art. 8
-
-429.1
-
-Diritto previgente: abrogazione
+###### Art. 8 Diritto previgente: abrogazione
 
 Sono abrogati:
-a.
 
-la legge federale del 27 giugno 19013 concernente la Stazione centrale
-svizzera di meteorologia;
+- a. la legge federale del 27 giugno 1901[^4] concernente la Stazione centrale svizzera di meteorologia;
+- b. il decreto federale del 9 dicembre 1921[^5] concernente l’ingrandimento del Servizio della Stazione centrale svizzera di meteorologia a Zurigo.
 
-b.
+###### Art. 9 Referendum ed entrata in vigore
 
-il decreto federale del 9 dicembre 19214 concernente l’ingrandimento del
-Servizio della Stazione centrale svizzera di meteorologia a Zurigo.
+<sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-Art. 9
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Referendum ed entrata in vigore
+Data dell’entrata in vigore: 1° aprile 2000[^6]
 
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell'entrata in vigore: 1° aprile 20005
-
-3
-4
-5
-
-[CS 4 276; RU 1957 283 art. 3]
-[CS 4 278]
-DCF del 23 feb. 2000 (RU 2000 666).
-
-3
-
-429.1
-
-4
-
-Scienza e ricerca
+[^1]: [CS 1 3; RU 1957 1065, 1971 905, 1973 1049, 1976 715]. Vedi ora gli art. 64, 74, 76, 87, 118 e 173 della Cost. federale del 18 apr. 1999 (RS 101).
+[^2]: FF 1998 3243
+[^3]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 4881 4882, FF 2005 4837).
+[^4]: [CS 4 276; RU 1957 283 art. 3]
+[^5]: [CS 4 278]
+[^6]: DCF del 23 feb. 2000.
