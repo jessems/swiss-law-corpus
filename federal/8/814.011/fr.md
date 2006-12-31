@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931"
 title: "Ordonnance du 19 octobre 1988 relative à l'étude de l'impact sur l'environnement (OEIE)"
 short: "OEIE"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20050201-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à l’étude de l’impact sur l’environnement
 814.011
 
 (OEIE)
-du 19 octobre 1988 (Etat le 1er février 2005)
+du 19 octobre 1988 (Etat le 9 janvier 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 9, 39, al. 1, et 46 de la loi du 7 octobre 1983 sur la protection de
@@ -172,12 +172,18 @@ avant de faire part au requérant de ses observations.
 dispose le service spécialisé de la protection de l’environnement pour évaluer le cahier des charges.3
 6 Si l’EIE est effectuée par une autorité fédérale ou si l’annexe prévoit que l’Office
 
-fédéral de l’environnement, des forêts et du paysage (office fédéral) doit être consulté, celui-ci dispose de deux mois pour évaluer le cahier des charges.4
+fédéral de l’environnement4 (office fédéral) doit être consulté, celui-ci dispose de
+deux mois pour évaluer le cahier des charges.5
 
 3
 4
 
+5
+
 Introduit par le ch. I de l’O du 5 sept. 1995 (RO 1995 4261).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
+cette modification dans tout le présent texte.
 Introduit par le ch. I de l’O du 5 sept. 1995 (RO 1995 4261).
 
 3
@@ -207,7 +213,7 @@ de l’environnement
 
 1 Le rapport d’impact est établi conformément aux directives de l’office fédéral lors-
 
-que:5
+que:6
 a.
 
 l’EIE est effectuée par une autorité fédérale;
@@ -240,12 +246,12 @@ Compétence
 1 Si l’EIE est effectuée par une autorité cantonale, c’est le service spécialisé de la
 
 protection de l’environnement du canton qui évalue le rapport d’impact. Le droit
-cantonal fixe le délai dont il dispose pour cette évaluation.6
+cantonal fixe le délai dont il dispose pour cette évaluation.7
 2 Si l’EIE est effectuée par une autorité fédérale, c’est l’office fédéral qui évalue le
 rapport d’impact. Il dispose de cinq mois pour cette évaluation. Après réception de
 
-5
 6
+7
 
 4
 
@@ -259,9 +265,9 @@ Etude de l'impact sur l'environnement
 l’avis de l’autorité cantonale (art. 14, al. 2), il dispose de deux mois au moins pour
 procéder à cette évaluation. Si l’autorité compétente est en désaccord avec
 l’évaluation de l’office fédéral, l’art. 62b de la loi fédérale du 21 mars 1997 sur
-l’organisation du gouvernement et de l’administration7 est applicable à l’élimination
-des divergences.8 9
-3 ...10
+l’organisation du gouvernement et de l’administration8 est applicable à l’élimination
+des divergences.9 10
+3 ...11
 
 Art. 13
 
@@ -278,7 +284,7 @@ des experts.
 3 Il détermine si l’installation projetée est conforme aux prescriptions sur la protec-
 
 tion de l’environnement (art. 3). Il communique ses conclusions à l’autorité compétente et, si nécessaire, lui demande d’imposer des charges au requérant ou de soumettre la réalisation du projet à certaines conditions.
-Art. 13a11
+Art. 13a12
 
 Consultation de l’office fédéral
 
@@ -306,11 +312,11 @@ Coordination
 toires, notamment de ceux que doit effectuer le requérant avec ceux qui incombent
 au service spécialisé de la protection de l’environnement.
 
-7
 8
 9
 10
 11
+12
 
 RS 172.010
 Phrase introduite par le ch. II 7 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
@@ -331,7 +337,7 @@ tienne le rapport d’impact ainsi que toutes les autres pièces nécessaires po
 bien la procédure décisive dont il a besoin pour évaluer l’impact que l’installation
 prévue aurait sur l’environnement si elle était réalisée. Si l’EIE est effectuée par une
 autorité fédérale, ces pièces comprennent les avis émis par les cantons dans le cadre
-de la procédure décisive.12
+de la procédure décisive.13
 3 Les cantons ont la possibilité de confier les tâches mentionnées aux al. 1 et 2 du
 
 présent article à une autorité autre que l’autorité compétente.
@@ -380,7 +386,7 @@ rapport d’impact soient gardées secrètes.
 secrètes, l’autorité compétente lui communique sa décision avant que ce dernier ne
 soit rendu public.
 
-12
+13
 
 6
 
@@ -404,7 +410,7 @@ a.
 
 rapport d’impact présenté par le requérant;
 
-b.13
+b.14
 
 avis des autorités compétentes pour délivrer une autorisation au sens de l’art.
 21 ou pour accorder une subvention au sens de l’art. 22;
@@ -452,13 +458,13 @@ Consultation de la décision
 
 luation du service spécialisé de la protection de l’environnement, les résultats d’une
 éventuelle consultation de l’office fédéral, ainsi que le texte de la décision finale
-(pour autant qu’elle soit fondée sur les conclusions de l’EIE).14 Sont réservés les dispositions légales concernant l’obligation de garder le secret ainsi que le droit de consulter les pièces du dossier dont bénéficient ceux qui sont habilités à recourir au sens
+(pour autant qu’elle soit fondée sur les conclusions de l’EIE).15 Sont réservés les dispositions légales concernant l’obligation de garder le secret ainsi que le droit de consulter les pièces du dossier dont bénéficient ceux qui sont habilités à recourir au sens
 de l’art. 55 LPE.
 2 Les pièces mentionnées à l’al. 1 peuvent être consultées pendant 30 jours, sauf dis-
 
 positions spéciales prévues dans la loi régissant la procédure décisive.
-13
 14
+15
 
 Nouvelle teneur selon le ch. I de l’O du 5 sept. 1995 (RO 1995 4261).
 Nouvelle teneur selon le ch. I de l’O du 5 sept. 1995 (RO 1995 4261).
@@ -480,33 +486,32 @@ pour la réalisation d’un projet
 1 Si la réalisation d’un projet est soumise à l’une des autorisations ci-dessous, l’auto-
 
 rité compétente communique à l’autorité concernée toutes les pièces utiles, lui demande de se prononcer et transmet son avis au service spécialisé de la protection de
-l’environnement:15
-a.16 autorisation de défricher (base légale: loi du 4 oct. 1991 sur les forêts17);
+l’environnement:16
+a.17 autorisation de défricher (base légale: loi du 4 oct. 1991 sur les forêts18);
 b.
 
 autorisation relative au débroussaillement des rives (base légale: LF du
-1er juillet 1966 sur la protection de la nature et du paysage18);
+1er juillet 1966 sur la protection de la nature et du paysage19);
 
-c.19 autorisation relative aux interventions techniques dans les cours d’eau (base
-légale: LF du 21 juin 1991 sur la pêche20);
-d.21 autorisations diverses relevant de la protection des eaux (base légale: LF du
-24 janv. 1991 sur la protection des eaux22);
+c.20 autorisation relative aux interventions techniques dans les cours d’eau (base
+légale: LF du 21 juin 1991 sur la pêche21);
+d.22 autorisations diverses relevant de la protection des eaux (base légale: LF du
+24 janv. 1991 sur la protection des eaux23);
 e.
 
 autorisations relatives à l’aménagement et à l’exploitation des décharges
-(base légale: LF du 7 oct. 1983 sur la protection de l’environnement23).
+(base légale: LF du 7 oct. 1983 sur la protection de l’environnement24).
 
 2 En ce qui concerne les projets soumis à l’EIE, les autorités compétentes pour déli-
 
 vrer une autorisation au sens de l’al. 1 ne prennent leur décision qu’une fois l’EIE
-achevée (art. 18).24
+achevée (art. 18).25
 3 Dès l’instant où l’autorité compétente pour délivrer une autorisation mentionnée à
 
 l’al. 1 a communiqué son avis à l’autorité cantonale compétente, elle doit s’y tenir,
 sauf si des éléments nouveaux viennent modifier les données sur lesquelles elle s’est
-fondée pour rendre son avis.25
+fondée pour rendre son avis.26
 
-15
 16
 17
 18
@@ -517,6 +522,7 @@ fondée pour rendre son avis.25
 23
 24
 25
+26
 
 8
 
@@ -534,7 +540,7 @@ Nouvelle teneur selon le ch. I de l’O du 5 sept. 1995 (RO 1995 4261).
 
 Etude de l'impact sur l'environnement
 
-Art. 2226
+Art. 2227
 
 814.011
 
@@ -563,7 +569,7 @@ Art. 23
 
 Modification du droit en vigueur
 
-L’ordonnance du 14 novembre 1973 sur la navigation aérienne27 est modifiée
+L’ordonnance du 14 novembre 1973 sur la navigation aérienne28 est modifiée
 comme il suit:
 Art. 37, al. 2, let. c
 Abrogée
@@ -580,8 +586,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1989.
 
-26
 27
+28
 
 Nouvelle teneur selon le ch. I de l’O du 5 sept. 1995 (RO 1995 4261).
 RS 748.01. Actuellement "O sur l’aviation".
@@ -592,7 +598,7 @@ RS 748.01. Actuellement "O sur l’aviation".
 
 Protection de l'équilibre écologique
 
-Annexe28
+Annexe29
 (art. 1, 2, 5, 10 et 13a)
 
 Installations soumises à l’EIE et procédures décisives
@@ -616,7 +622,7 @@ Routes nationales
 
 * Routes principales qui ont été construites avec l’aide de la Confédération
 (art. 12 LF du 22 mars 1985 concernant
-l’utilisation du produit des droits d’entrée sur les carburants30)
+l’utilisation du produit des droits d’entrée sur les carburants31)
 Autres routes à grand débit et autres
 routes principales (RGD et RP)
 Parcs de stationnement (terrain ou bâtiment) pour plus de 300 voitures
@@ -626,14 +632,14 @@ EIE par étapes
 le Conseil fédéral demande aux Chambres d’approuver le tracé général et le
 type de route nationale à construire
 (art. 11 LF du 8 mars 1960 sur les
-routes nationales29)
+routes nationales30)
 2e étape:
 le Conseil fédéral approuve le projet
 général (art. 20 LF du 8 mars 1960 sur
 les routes nationales)
 3e étape:
-approbation des plans par le département fédéral de l'environnement, des
-transports, de l'énergie et de la communication (art. 26, al. 1, LF du 8 mars
+approbation des plans par le département fédéral de l’environnement, des
+transports, de l’énergie et de la communication (art. 26, al. 1, LF du 8 mars
 1960 sur les routes nationales)
 A déterminer par le droit cantonal
 
@@ -647,10 +653,10 @@ a Lorsque le projet concerne un type d’installation marqué d’un astérisque
 
 devra être consulté dans le cadre de la procédure décisive (art. 13a).
 
-28
-
 29
+
 30
+31
 
 10
 
@@ -660,9 +666,10 @@ Mise à jour selon l’art. 47 ch. 3 de l’O du 10 déc. 1990 sur le traitement
 25 sept. 1995 concernant les permis de construire militaires [RO 1995 4784], le ch. II 28
 de l’O du 25 nov. 1998 (RO 1999 704), le ch. 1 de l’annexe 5 à l’O du 25 août 1999 sur
 l’utilisation confinée (RS 814.912), le ch. II 7 de l’O 2 fév. 2000 relative à la loi fédérale
-sur la coordination et la simplification des procédures de décision (RO 2000 703) et le
-ch. 2 de l'annexe 7 à l'O du 10 déc. 2004 sur l’énergie nucléaire, en vigueur depuis le
-1er fév. 2005 (RS 732.11).
+sur la coordination et la simplification des procédures de décision (RO 2000 703), le
+ch. 2 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire (RS 732.11)
+et l'art. 71 ch. 2 de l'O du 21 déc. 2006 sur les installations à câbles, en vigueur depuis le
+1er janv. 2007 (RS 743.011).
 RS 725.11
 RS 725.116.2
 
@@ -684,9 +691,9 @@ Procédure décisive
 
 Nouvelles lignes de chemin de fer
 (art. 4 LF du 20 mars 1998 sur les
-Chemins de fer fédéraux31 et art. 5 et 6
+Chemins de fer fédéraux32 et art. 5 et 6
 LF du 20 déc. 1957 sur les chemins de
-fer32)
+fer33)
 
 12.2
 
@@ -701,7 +708,7 @@ ou
 des types d’installation mentionnés
 dans la présente annexe
 Voies de raccordement (art. 2 LF du
-5 oct. 1990 sur les voies de raccordement ferroviaire34) lorsque le devis
+5 oct. 1990 sur les voies de raccordement ferroviaire35) lorsque le devis
 excède 40 millions de francs (sauf
 installations de sécurité)
 
@@ -720,7 +727,7 @@ LF du 20 déc. 1957 sur les
 chemins de fer)
 2e étape:
 approbation des plans par l’autorité
-d’approbation33 (art. 18, al. 1, LF du
+d’approbation34 (art. 18, al. 1, LF du
 20 déc. 1957 sur les chemins de fer)
 Approbation des plans par l’autorité
 d’approbation (art. 18, al. 1, LF du
@@ -728,18 +735,18 @@ d’approbation (art. 18, al. 1, LF du
 
 12.3
 
-31
 32
 33
-
 34
+
 35
+36
 
 Procédure d’approbation du plan d’affectation ou d’autorisation de construire
 (art. 5 et 19 LF du 5 oct. 1990 sur les
 voies de raccordement ferroviaire;
 art. 5, 8 et 9 de l’O du 26 fév. 1992 sur
-les voies de raccordement35)
+les voies de raccordement36)
 
 RS 742.31
 RS 742.101
@@ -781,7 +788,7 @@ Voies navigables
 
 Procédure d’approbation des plans par
 l’Office fédéral des transports (art. 8,
-al. 1, LF du 3 oct. 1975 sur la navigation intérieure36)
+al. 1, LF du 3 oct. 1975 sur la navigation intérieure37)
 A déterminer par le droit cantonal
 
 14
@@ -820,7 +827,7 @@ Héliports avec plus de 1000 mouvementsb par an
 
 Procédure d’approbation des plans
 (art. 37, al. 1, LF du 21 déc. 1948 sur
-l’aviation, LA37) et approbation du
+l’aviation, LA38) et approbation du
 règlement d’exploitation (art. 36c, al. 1,
 et 36d, al. 1, LAa)
 Procédure d’approbation des plans
@@ -839,8 +846,8 @@ de même pour l’EIE.
 b Pour la définition de la notion de «mouvements», voir l’O du 15 déc. 1986 sur la protection
 contre le bruit (OPB), annexe 5, ch. 31, al. 3 (RS 814.41).
 
-36
 37
+38
 
 12
 
@@ -884,7 +891,7 @@ EIE par étapes
 1re étape:
 procédure d’autorisation générale
 (art. 12 ss. loi du 21 mars 2003 sur
-l’énergie nucléaire38)
+l’énergie nucléaire39)
 2e étape:
 procédure d’autorisation de construire
 (art. 15 ss. loi du 21 mars 2003 sur
@@ -910,7 +917,7 @@ pétrole, du gaz naturel ou du charbon
 EIE par étapes
 1re étape:
 procédure d’octroi de la concessiona
-(art. 38 LF du 22 déc. 1916 sur l’utilisation des forces hydrauliques, LFH39)
+(art. 38 LF du 22 déc. 1916 sur l’utilisation des forces hydrauliques, LFH40)
 2e étape:
 à déterminer par le droit cantonala
 A déterminer par le droit cantonal
@@ -923,8 +930,8 @@ a
 Pour les installations touchant les eaux internationales: procédure fédérale en une seule
 étape (art. 62, al. 1, LFH).
 
-38
 39
+40
 
 RS 732.1
 RS 721.80
@@ -951,7 +958,7 @@ Conduites au sens de l’art. 1 de la LF du
 4 oct. 1963 sur les installations de
 transport par conduites de combustibles
 ou carburants liquides ou gazeux
-(LITC)40 pour lesquelles une approbation des plans est nécessaire
+(LITC)41 pour lesquelles une approbation des plans est nécessaire
 Lignes aériennes à haute tension et
 câbles à haute tension enterrés,
 dimensionnés pour 220 kV ou plus
@@ -976,7 +983,7 @@ Entrepôts à charbon d’une capacité supérieure à 50 000 m3
 Approbation des plans par l’autorité
 d’approbation (art. 16, al. 1, loi du
 24 juin 1902 sur les installations
-électriques41)
+électriques42)
 A déterminer par le droit cantonal
 
 A déterminer par le droit cantonal
@@ -1012,8 +1019,8 @@ A déterminer par le droit cantonal
 30.3
 30.4
 
-40
 41
+42
 
 14
 
@@ -1132,7 +1139,7 @@ Approbation par le Département fédéral
 de la défense, de la protection de la
 population et des sports (art. 126, al. 1,
 LF du 3 fév. 1995 sur l’armée et
-l’administration militaire42)
+l’administration militaire43)
 "
 
 50.3
@@ -1140,7 +1147,7 @@ l’administration militaire42)
 
 50.5
 
-42
+43
 
 16
 
@@ -1163,12 +1170,14 @@ N°
 
 Type d’installation
 
+Procédure décisive
+
 60.1
 
-Téléphériques et téléskis
-– pour la mise en valeur touristique de nouveaux domaines
-skiables ou de nouvelles zones
-situées dans des domaines skiables déjà existants
+Installations à câbles:
+– pour la mise en valeur touristique de
+nouveaux domaines skiables ou de
+nouvelles zones situées dans des domaines skiables déjà existants
 – pour relier entre eux différents
 domaines skiables
 
@@ -1187,6 +1196,16 @@ Parcs d’attractions d’une superficie supérieure à 75 000 m2 ou d’une cap
 de plus de 4000 visiteurs par jour
 Terrains de golf de neuf trous et plus
 
+a. Installations à câbles soumises à
+concession fédérale
+Approbation des plans par l’office
+fédéral (art. 3, al. 1, de la loi du 23 juin
+2006 sur les installations à câbles44)
+b. Installations à câbles soumises à
+autorisation cantonale
+A déterminer par le droit cantonal
+A déterminer par le droit cantonal
+
 60.3
 
 60.4
@@ -1194,26 +1213,8 @@ Terrains de golf de neuf trous et plus
 60.6
 60.7
 
-43
 44
 
-Procédure décisive
-
-a.
-
-Téléphériques
-Procédure d’octroi de la
-concession (art. 2 de l’O du
-8 nov. 1978 sur l’octroi de
-concessions aux téléphériques43)
-b. Téléskis
-Procédure d’autorisation
-(art. 17 de l’O du 22 mars 1972
-sur les téléphériques servant au
-transport de personnes sans
-concession fédérale et sur les
-téléskis44)
-A déterminer par le droit cantonal
 A déterminer par le droit cantonal
 
 A déterminer par le droit cantonal
@@ -1221,8 +1222,7 @@ A déterminer par le droit cantonal
 A déterminer par le droit cantonal
 A déterminer par le droit cantonal
 
-RS 743.11
-RS 743.21
+RS 743.01
 
 17
 
