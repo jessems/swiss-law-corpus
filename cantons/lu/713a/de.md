@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "713a"
 title: "Verordnung zum Schutz der Weiherlandschaft im Uffikoner-Buchser Moos"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/60715/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/60717/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11492"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ I. Allgemeine Bestimmungen
 Zweck
 
 Die Verordnung bezweckt den Schutz und Unterhalt der Torfstichgebiete im Uffikoner-Buchser Moos und
-seiner Umgebung in den Gemeinden Buchs, Dagmersellen und Uffikon.
+seiner Umgebung in der Gemeinde Dagmersellen 1a .
 1
 
 2
@@ -44,8 +44,8 @@ Die Zonen sind in einem Plan 1:5000 vom 2. Mai 1995 eingezeichnet. Der Plan ist 
 Verordnung.
 2
 
-Der Plan liegt auf den Gemeindekanzleien von Buchs, Dagmersellen und Uffikon sowie auf der Dienststelle
-Umwelt und Energie 2 zur Einsicht auf.
+Der Plan liegt auf der Gemeindekanzlei von Dagmersellen 1b sowie auf der Dienststelle Umwelt und
+Energie 2 zur Einsicht auf.
 3
 
 §3
@@ -65,6 +65,7 @@ c. Terrainveränderungen, Aufschüttungen, Abgrabungen, Ablagerungen aller Art, 
 Entwässerungen und Eindolungen von Bachläufen und ähnliches.
 
 II. Schutzbestimmungen
+
 1. Naturschutz- und Pufferzone
 
 §4
@@ -285,9 +286,9 @@ IV. Widerhandlungen
 Strafbestimmungen
 
 Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss §
-53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz 15 mit Gefängnis bis zu einem Jahr oder
-mit Busse bis zu 100 000 Franken bestraft. In leichten Fällen, oder wenn der Täter fahrlässig handelt, ist die
-Strafe Haft oder Busse bis 40 000 Franken.
+53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz 15 mit Freiheitsstrafe bis zu einem Jahr
+oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter fahrlässig handelt, ist die Strafe Busse bis
+40 000 Franken. 15a
 1
 
 Wer die Vorschriften der §§ 4, 5, 6 Absätze 2 und 3, 7, 8, 9 Absatz 2, 10 Absatz 2 sowie 11 verletzt, wird
@@ -314,3 +315,94 @@ Im Namen des Regierungsrates
 Der Schultheiss: Fässler
 
 Der Staatsschreiber: Baumeler
+
+* G 1995 141
+1 SRL Nr. 709a
+1a Gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501), wurden die Bezeichnungen «Buchs» und
+«Uffikon» gestrichen.
+1b Gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501), wurden die Bezeichnungen «Buchs» und
+«Uffikon» gestrichen.
+2 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde in den §§ 2, 5, 6, 11 und 13 die Bezeichnung
+«Amt für Natur- und Landschaftsschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+3 SRL Nr. 709a
+4 SR 922.0
+5 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+6 SRL Nr. 717
+7 SR 101
+8 SR 700
+9 SRL Nr. 735
+10 Fassung gemäss Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar 2002 (G 2001 385).
+11 SR 700
+12 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Raumplanungsamt»
+durch «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» ersetzt.
+13 SRL Nr. 736
+14 Fassung gemäss Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar 2002 (G 2001 385).
+15 SRL Nr. 709a
+15a Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
+16 V XVIII 174 (SRL Nr. 713a)
+
+Tabelle der Änderungen der Verordnung zum Schutz der Weiherlandschaft im Uffikoner-Buchser
+Moos vom 2. Mai 1995 (G 1995 141)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Planungs- und
+Bauverordnung
+Änderung
+Änderung
+Änderung
+
+27. 11. 01
+
+—
+
+G 2001 385
+
+§§ 12, 13
+
+geändert
+
+23. 3. 04
+13. 12. 05
+12. 12. 06
+
+—
+—
+—
+
+G 2004 176
+G 2005 501
+G 2006 451
+
+§8
+§§ 1, 2
+§ 14
+
+geändert
+geändert
+geändert
+
+2.
+3.
+4.
+
+1
