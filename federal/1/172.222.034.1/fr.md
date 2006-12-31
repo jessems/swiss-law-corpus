@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/340"
 title: "Ordonnance du 25 avril 2001 relative à l'assurance dans le plan de base de la Caisse fédérale de pensions (OCFP 1)"
 short: "OCFP 1"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/340/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-340-20050101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/340/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-340-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la Caisse fédérale de pensions
 172.222.034.1
 
 (OCFP 1)
-du 25 avril 2001 (Etat le 21 décembre 2004)
+du 25 avril 2001 (Etat le 27 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 20 de la loi fédérale du 23 juin 2000 régissant la Caisse fédérale
@@ -159,9 +159,9 @@ Protection des données et sécurité des informations
 
 œuvre de la prévoyance professionnelle sont soumises aux dispositions de la loi
 fédérale du 19 juin 1992 sur la protection des données13.
-2 PUBLICA annonce ses fichiers au préposé fédéral à la protection des données en
+2 PUBLICA annonce ses fichiers au Préposé fédéral à la protection des données et à
 
-vue de leur enregistrement.
+la transparence14 en vue de leur enregistrement.
 Art. 6
 
 Plans de prévoyance
@@ -191,6 +191,17 @@ définis par les plans.
 
 3 Les dispositions ci-après sont applicables au plan de base.
 
+Art. 6a15
+
+Partenariat enregistré
+
+1 Le partenariat enregistré visé dans la loi du 18 juin 2004 sur le partenariat (LPart)16
+
+la LPart est assimilé au mariage.
+2 Les effets de la dissolution judiciaire du partenariat enregistré visé dans la LPart
+
+sont assimilés à ceux du divorce.
+
 Chapitre 2
 
 Cercle des personnes assurées
@@ -204,6 +215,24 @@ Conditions de l’assurance
 salariés sont obligatoirement assurés dans le cadre du plan de base de
 PUBLICA au plus tôt le 1er janvier de l’année qui suit celle où ils ont eu 17 ans
 révolus;
+
+13
+14
+15
+16
+
+RS 235.1
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Introduit par le ch. I de l'O du 15 déc. 2006 (RO 2006 5631).
+RS 211.231
+
+3
+
+172.222.034.1
+
+Personnel fédéral
+
 a.
 
 si leur salaire annuel, calculé sur un horaire complet, dépasse le salaire minimum prévu à l’art. 8 de la LPP; et
@@ -219,16 +248,7 @@ de décès et d’invalidité. Dès le 1er du mois suivant la 22e année révolu
 3 Les personnes assurées à PUBLICA ne peuvent faire assurer auprès de cette der-
 
 nière les revenus provenant d’autres employeurs ou d’une activité indépendante.
-13
-
-RS 235.1
-
-3
-
-172.222.034.1
 Art. 8
-
-Personnel fédéral
 
 Personnes non assurées
 
@@ -276,7 +296,15 @@ d’invalidité ou de survivants.
 et d’invalidité pendant les 30 jours qui suivent la résiliation des rapports de service.
 Si l’affiliation à une nouvelle institution de prévoyance survient avant ce délai, c’est
 la nouvelle institution qui devient compétente.
-Art. 1014
+Art. 1017
+
+17
+
+4
+
+Abrogé par le ch. I de l’O du 24 nov. 2004, avec effet au 1er janv. 2005 (RO 2004 5011).
+
+Assurance dans le plan de base de la Caisse fédérale de pensions
 
 Chapitre 3
 
@@ -286,6 +314,8 @@ Art. 11
 
 Salaire annuel déterminant
 
+172.222.034.1
+
 1 Les employeurs annoncent à PUBLICA le salaire annuel déterminant pour l’assu-
 
 rance de la personne à assurer.
@@ -293,17 +323,6 @@ rance de la personne à assurer.
 
 chaque catégorie de personnes assurées selon des critères unifiés tenant compte des
 dispositions de la LPP et de ses dispositions d’exécution.
-
-14
-
-4
-
-Abrogé par le ch. I de l’O du 24 nov. 2004, avec effet au 1er janv. 2005 (RO 2004 5011).
-
-Assurance dans le plan de base de la Caisse fédérale de pensions
-
-172.222.034.1
-
 3 En cas de plan social le salaire peut être maintenu aux fins de prévoyance profes-
 
 sionnelle à hauteur de l’ancien salaire annuel déterminant. Il incombe à l’employeur
@@ -333,40 +352,38 @@ Gain assuré
 
 gain assuré correspond au salaire annuel déterminant, défalcation faite du
 montant de coordination. Ce dernier s’élève à 25 320 francs. Le montant de coordination correspond au montant-limite inférieur au sens de l’art. 8, al. 1, LPP, lorsque
-ce dernier dépasse 25 320 francs.15
+ce dernier dépasse 25 320 francs.18
 
 1bis Les éléments de salaire soumis à l’AVS qui sont versés en compensation partielle ou totale du renchérissement, mais qui ne sont octroyés qu’occasionnellement
 et seulement sous forme d’une indemnité unique, ne sont pas additionnés au salaire
-annuel déterminant.16
+annuel déterminant.19
 2 Le gain assuré correspond pour le maximum au double du montant-limite supérieur
 
 et pour le minimum à un huitième du montant-limite inférieur stipulé par l’art. 8,
 al. 1, de la LPP.
-3 La diminution du salaire annuel entraîne un cas de libre passage dans la mesure où
-
-le taux d’occupation reste inchangé.17 Dans ce cas, la prestation de sortie libérée sera
-placée sur le compte d’épargne spécial.
-4 Le gain assuré ne subit pas de diminution si la réduction est imputable à une aug-
-
-mentation du montant de coordination seulement. Le montant correspondant sera
-toutefois compensé lors d’une augmentation ultérieure du gain assuré.
-
-15
-16
-17
+18
+19
 
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 5011).
 Introduit par le ch. I de l’O du 24 nov. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 5011).
-Nouvelle teneur selon le ch. I de l’O du 14 mai 2003 (RO 2003 1290).
 
 5
 
 172.222.034.1
-Art. 14
 
 Personnel fédéral
+
+3 La diminution du salaire annuel entraîne un cas de libre passage dans la mesure où
+
+le taux d’occupation reste inchangé.20 Dans ce cas, la prestation de sortie libérée sera
+placée sur le compte d’épargne spécial.
+4 Le gain assuré ne subit pas de diminution si la réduction est imputable à une aug-
+
+mentation du montant de coordination seulement. Le montant correspondant sera
+toutefois compensé lors d’une augmentation ultérieure du gain assuré.
+Art. 14
 
 Activité à temps partiel; taux d’occupation moyen
 
@@ -391,7 +408,7 @@ prévoyance figurant sur le certificat d’assurance. Il est calculé sur la bas
 d’occupation moyen pour les années d’assurance accomplies et du taux d’occupation
 en cours pour les années d’assurance futures. Comptent comme années d’assurance
 futures les années d’assurance manquantes par rapport à la durée d’assurance complète de 40 ans; elles ne peuvent toutefois excéder les années d’assurance pouvant
-être accomplies jusqu’à l’âge de 65 ans.18
+être accomplies jusqu’à l’âge de 65 ans.21
 Art. 15
 
 Années d’assurance
@@ -408,7 +425,20 @@ conjoint divorcé, entraînent une réduction des années d’assurance.
 culées jusqu’à 65 ans révolus.
 3 Les mois incomplets sont arrondis en mois complets.
 
+20
+21
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 14 mai 2003 (RO 2003 1290).
+Nouvelle teneur selon le ch. I de l’O du 26 juin 2002, en vigueur depuis le 1er août 2002
+(RO 2002 2667).
+
+Assurance dans le plan de base de la Caisse fédérale de pensions
+
 Art. 16
+
+172.222.034.1
 
 Congé
 
@@ -421,22 +451,10 @@ premiers mois.
 assurée s’acquitte des cotisations de l’employeur. Si elle ne désire pas payer ces
 cotisations, un décompte de sortie est établi. Le montant calculé est déposé jusqu’à
 la fin de la période de congé sur le compte d’épargne spécial portant intérêts.
-
-18
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du 26 juin 2002, en vigueur depuis le 1er août 2002
-(RO 2002 2667).
-
-Assurance dans le plan de base de la Caisse fédérale de pensions
-
-172.222.034.1
-
 3 La personne assurée peut demander la couverture des risques de décès et invalidité
 
 durant la période de congé. Elle paiera la prime de risque inhérente à la fin de sa
-période de congé.19
+période de congé.22
 4 Les mois incomplets sont arrondis en mois complets.
 
 Chapitre 4
@@ -471,15 +489,26 @@ du gain assuré:
 
 sens de l’art. 7, al. 1) à 22 ans révolus, se monte à 1 % du gain assuré. Elle est payée
 à part égale par la personne assurée et par l’employeur.
-3 ...20
+3 ...23
 
+22
+23
+
+Nouvelle teneur de la phrase selon le ch. I de l’O du 14 mai 2003 (RO 2003 1290).
+Abrogé par le ch. I de l’O du 24 nov. 2004, avec effet au 1er janv. 2005 (RO 2004 5011).
+
+7
+
+172.222.034.1
 Art. 18
+
+Personnel fédéral
 
 Cotisations pour augmentation du gain
 
 1 A chaque augmentation du gain assuré survenant après le 1er du mois suivant l’âge
 
-de 22 ans révolus, la personne assurée acquitte une cotisation unique pour augmentation de gain, dans la mesure où son taux d’occupation reste inchangé.21 Le montant
+de 22 ans révolus, la personne assurée acquitte une cotisation unique pour augmentation de gain, dans la mesure où son taux d’occupation reste inchangé.24 Le montant
 de cette cotisation pour augmentation du gain assuré est calculé sur la base d’un taux
 défini en fonction de l’âge au moment de l’augmentation:
 Age de la personne assurée
@@ -497,20 +526,6 @@ l’augmentation du gain assuré
 50
 70
 85
-
-19
-20
-21
-
-Nouvelle teneur de la phrase selon le ch. I de l’O du 14 mai 2003 (RO 2003 1290).
-Abrogé par le ch. I de l’O du 24 nov. 2004, avec effet au 1er janv. 2005 (RO 2004 5011).
-Nouvelle teneur selon le ch. I de l’O du 14 mai 2003 (RO 2003 1290).
-
-7
-
-172.222.034.1
-
-Personnel fédéral
 
 2 Le passage dans une classe de cotisations supérieure s’effectue le 1er du mois suivant l’anniversaire correspondant.
 3 Pour toute augmentation du gain assuré, l’employeur prend à sa charge la diffé-
@@ -547,6 +562,16 @@ Rachat à la Caisse de pensions
 
 rées à PUBLICA. Elles sont utilisées pour le rachat d’années d’assurance. Une offre
 de rachat est transmise à la personne assurée lors de son admission à PUBLICA.
+24
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 14 mai 2003 (RO 2003 1290).
+
+Assurance dans le plan de base de la Caisse fédérale de pensions
+
+172.222.034.1
+
 2 La somme de rachat est définitivement fixée sur la base du gain assuré et de l’âge
 
 au moment du versement du montant. Elle s’élève par année d’assurance à 1,5 % du
@@ -564,12 +589,6 @@ de PUBLICA. Sur demande, la personne assurée peut également utiliser le montan
 restant pour maintenir la prévoyance sous une autre forme admise par la loi sur le
 libre passage. La prestation de sortie de même que les apports personnels doivent
 obligatoirement être utilisés en priorité pour le rachat dans le plan de base.
-8
-
-Assurance dans le plan de base de la Caisse fédérale de pensions
-
-172.222.034.1
-
 5 Si aucune prestation de sortie n’est versée à PUBLICA, ou si la prestation transfé-
 
 rée par l’ancienne institution de prévoyance est insuffisante pour couvrir l’ensemble
@@ -602,6 +621,13 @@ Compte d’épargne spécial
 actuariels de la personne assurée survenus lors du rachat, d’un transfert ou d’une
 baisse du gain assuré sans réduction du taux d’occupation. Ils peuvent servir à diminuer la réduction en cas de retraite anticipée ou à financer la rente transitoire ou
 encore à financer les cotisations pour augmentation de gain de la personne assurée.
+
+9
+
+172.222.034.1
+
+Personnel fédéral
+
 Lors de l’entrée en vigueur d’un droit à des prestations par suite de vieillesse, de
 décès, d’invalidité ou en cas de sortie, l’avoir disponible sur le compte d’épargne
 spécial est alors restitué sous forme de capital supplémentaire.
@@ -621,13 +647,7 @@ Forme des prestations de prévoyance
 Les prestations de vieillesse, de survivants et d’invalidité sont versées sous forme de
 rentes. Les dispositions relatives au versement sous forme de capital au sens des
 art. 35, 42, et 51, demeurent réservées.
-
-9
-
-172.222.034.1
 Art. 24
-
-Personnel fédéral
 
 Paiement des prestations de PUBLICA
 
@@ -655,9 +675,20 @@ leurs rentiers. Les employeurs, conformément à l’art. 3, let. a à c, de la 
 CFP, garantissent à leur personnel la compensation au renchérissement à concurrence de 50 %. PUBLICA réserve à cet effet une partie des fonds provenant des
 excédents d’intérêts. Si les réserves créées ne sont pas suffisantes, la différence est à
 la charge des employeurs.
-3 ...22
+3 ...25
+
+25
+
+10
+
+Introduit par le ch. I de l’O du 14 mai 2003 (RO 2003 1290). Abrogé par le ch. I de l’O
+du 24 nov. 2004, avec effet au 1er janv. 2005 (RO 2004 5011).
+
+Assurance dans le plan de base de la Caisse fédérale de pensions
 
 Art. 26
+
+172.222.034.1
 
 Prestations de PUBLICA par rapport aux prestations légales
 
@@ -682,18 +713,7 @@ PUBLICA réduit ses prestations dans une même proportion.
 2 Dans des cas particuliers et dûment motivés on pourra renoncer en tout ou partie à
 
 la réduction des prestations; La Commission de la caisse en décide.
-22
-
-10
-
-Introduit par le ch. I de l’O du 14 mai 2003 (RO 2003 1290). Abrogé par le ch. I de l’O
-du 24 nov. 2004, avec effet au 1er janv. 2005 (RO 2004 5011).
-
-Assurance dans le plan de base de la Caisse fédérale de pensions
-
 Art. 29
-
-172.222.034.1
 
 Surindemnisation
 
@@ -721,6 +741,12 @@ surindemnisation.
 5 Si une partie de la prestation de sortie est prélevée sous forme de versement anti-
 
 cipé dans le cadre de l’encouragement à la propriété du logement, ce sont les prestations que la personne assurée aurait reçues s’il n’y avait pas eu de versement anticipé qui sont prises en compte.
+11
+
+172.222.034.1
+
+Personnel fédéral
+
 6 Si l’une des institutions mentionnées à l’al. 1 verse un capital, ce dernier est con-
 
 verti en rentes selon les bases actuarielles de la Caisse, et pris en compte dans
@@ -740,13 +766,7 @@ Prestations pour cas particulièrement pénibles
 Dans des cas particulièrement pénibles et sur demande motivée, la Commission de la
 caisse est en droit d’allouer des prestations qui ne sont pas prévues par la présente
 ordonnance mais qui correspondent aux fins de prévoyance de la Caisse de pensions.
-
-11
-
-172.222.034.1
 Art. 31
-
-Personnel fédéral
 
 Prestations en cas de licenciement sans faute de la personne assurée
 
@@ -784,9 +804,16 @@ vieillesse acquise au moment de la retraite. L’al. 4 demeure réservé.
 4 En cas de retraite avant 62 ans révolus, la rente de vieillesse selon l’al. 3 est réduite
 
 de 0,2 % pour chaque mois qui sépare de l’âge de 62 ans.
+
+12
+
+Assurance dans le plan de base de la Caisse fédérale de pensions
+
+172.222.034.1
+
 5 PUBLICA réserve à la personne assurée le droit de racheter tout ou partiellement
 
-la réduction selon l’al. 4 par des versements uniques.23
+la réduction selon l’al. 4 par des versements uniques.26
 6 Si la personne assurée travaille auprès du même employeur au-delà de l’âge de
 
 65 ans, elle peut, sur demande écrite surseoir, à son droit à la rente. Au moment de
@@ -800,17 +827,7 @@ Rente d’enfants
 enfant qui, à son décès, aurait droit à une rente d’orphelin (art. 40).
 2 La rente d’enfant s’élève à une sixième de la rente de vieillesse.
 
-23
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du 14 mai 2003 (RO 2003 1290).
-
-Assurance dans le plan de base de la Caisse fédérale de pensions
-
 Art. 35
-
-172.222.034.1
 
 Versement en capital
 
@@ -845,11 +862,22 @@ révolus, la rente transitoire est réduite d’un quarantième par année d’a
 AVS, la moitié du coût de la rente transitoire est remboursée sous forme d’une
 déduction à vie appliquée à la rente de vieillesse et des prestations qui en découlent.
 Cette déduction est fixée sur la base des tableaux de l’annexe 3.
+
+26
+
+Nouvelle teneur selon le ch. I de l’O du 14 mai 2003 (RO 2003 1290).
+
+13
+
+172.222.034.1
+
+Personnel fédéral
+
 4 L’employeur peut financer tout ou une partie de la rente transitoire par un versement unique.
 5 Le droit à la rente transitoire ne peut être octroyé que sur une seule rente, ceci
 
 même si une personne assurée dispose de plusieurs plans d’assurance.
-Art. 36a24
+Art. 36a27
 
 Réengagement
 
@@ -858,18 +886,6 @@ Réengagement
 sionnelle auprès d’un employeur selon l’art. 3, let. a, c ou d, de la loi sur la CFP, ils
 sont à nouveau assurés à PUBLICA pour autant qu’ils répondent aux conditions de
 l’art. 7, al. 1. Dans ce cas, leur droit à la rente est suspendu.
-
-24
-
-Introduit par le ch. I de l’O du 24 nov. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 5011).
-
-13
-
-172.222.034.1
-
-Personnel fédéral
-
 2 La réserve mathématique disponible au moment du réengagement est créditée,
 
 selon les principes actuariels, sous forme d’une prestation d’entrée au sens de
@@ -917,6 +933,18 @@ dernière sera déduite de la rente de viduité.
 
 dès le lendemain du jour où cesse le droit de la personne assurée défunte au revenu
 découlant de son activité ou à sa rente de vieillesse ou d’invalidité.
+
+27
+
+14
+
+Introduit par le ch. I de l’O du 24 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5011).
+
+Assurance dans le plan de base de la Caisse fédérale de pensions
+
+172.222.034.1
+
 4 Le conjoint survivant qui se remarie a droit à une indemnité en capital égale à trois
 
 rentes annuelles. Son droit à la rente s’éteint.
@@ -932,18 +960,12 @@ Montant de la rente de viduité
 
 a.
 
-14
-
 lors du décès d’une personne assurée active:
 aux deux tiers de la rente de vieillesse annuelle que le conjoint défunt aurait
 touchée le 1er du mois suivant son 65e anniversaire en restant aux mêmes
 conditions de travail et de salaire assuré;
 
-Assurance dans le plan de base de la Caisse fédérale de pensions
-
 b.
-
-172.222.034.1
 
 lors du décès d’une personne assurée au bénéfice d’une rente de vieillesse ou
 d’invalidité:
@@ -962,7 +984,7 @@ Rente de partenaire
 
 ment du même sexe, sans lien de parenté mènent une vie de couple comparable au
 mariage. Cette union donne droit, en cas de décès de la personne assurée, à une rente
-de partenaire en faveur du partenaire survivant:25
+de partenaire en faveur du partenaire survivant:28
 a.
 
 lorsqu’il, ou elle, a vécu notoirement et de manière ininterrompue, en
@@ -985,6 +1007,17 @@ lorsque aucun des partenaires n’était marié au moment de l’événement.
 
 que la personne assurée défunte assumait au moins la moitié des dépenses du
 ménage commun.
+
+28
+
+Nouvelle teneur selon le ch. I de l’O du 14 mai 2003 (RO 2003 1290).
+
+15
+
+172.222.034.1
+
+Personnel fédéral
+
 3 L’union libre doit être portée à la connaissance de PUBLICA sous la forme d’un
 
 contrat d’assistance rédigé par la Caisse de pensions. Ce contrat devra avoir été
@@ -999,17 +1032,7 @@ existe un contrat d’assistance correspondant.
 6 La durée et le montant de la rente de partenaire sont régis par les dispositions rela-
 
 tives à la rente de viduité.
-
-25
-
-Nouvelle teneur selon le ch. I de l’O du 14 mai 2003 (RO 2003 1290).
-
-15
-
-172.222.034.1
 Art. 40
-
-Personnel fédéral
 
 Rente d’orphelin; durée du droit
 
@@ -1044,9 +1067,9 @@ lors du décès d’une personne assurée touchant une rente de vieillesse ou
 d’invalidité:
 à un sixième de la rente de vieillesse ou d’invalidité en cours.
 
-2 Les orphelins de père et de mère, de même que les orphelins dont le parent survi-
+2 Les orphelins de père et de mère, de même que les orphelins dont le parent sur-
 
-vant n’a pas droit à une rente de viduité ou à une rente de partenaire, touchent la
+vivant n’a pas droit à une rente de viduité ou à une rente de partenaire, touchent la
 double rente d’orphelin.
 Art. 42
 
@@ -1056,7 +1079,13 @@ En lieu et place d’une rente, PUBLICA peut verser une indemnité en capital si
 rente de viduité est inférieure à 6 % ou si la rente d’orphelin est inférieure à 2 % du
 montant minimum de la rente de vieillesse au sens de l’art. 34 de la LAVS. Le
 montant est calculé sur la base des principes actuariels de la Caisse de pensions.
+16
+
+Assurance dans le plan de base de la Caisse fédérale de pensions
+
 Art. 43
+
+172.222.034.1
 
 Capital-décès; droit
 
@@ -1066,9 +1095,6 @@ Capital-décès; droit
 2 Indépendamment du droit successoral, les ayants droit au sens de l’al. 1 sont selon
 
 l’ordre ci-après:
-
-16
-
 a.
 
 les personnes à l’entretien desquelles la personne assurée défunte contribuait
@@ -1081,10 +1107,6 @@ les enfants de la personne assurée défunte; à défaut
 c.
 
 les parents (père et mère).
-
-Assurance dans le plan de base de la Caisse fédérale de pensions
-
-172.222.034.1
 
 3 Au sein d’un groupe de bénéficiaires, le capital-décès est en principe réparti par
 
@@ -1131,6 +1153,12 @@ Si le droit à la rente de l’AI s’éteint et par voie de conséquence le dro
 d’invalidité de PUBLICA, une prestation de sortie est calculée sur la base de l’âge
 de la personne assurée au moment de la cessation du droit à la rente ainsi que du
 gain assuré au moment de la naissance du droit à la rente d’invalidité. Ce gain assuré
+17
+
+172.222.034.1
+
+Personnel fédéral
+
 est préalablement adapté en fonction des compensations au renchérissement
 octroyées durant la période d’invalidité. Cette procédure est applicable par analogie
 en cas d’invalidité partielle. Demeurent réservés les cas d’invalidité professionnelle
@@ -1141,15 +1169,8 @@ Montant de la rente d’invalidité
 
 1 La rente annuelle d’invalidité entière de PUBLICA correspond à la rente de vieil-
 
-lesse annuelle que la personne assurée aurait touchée le 1er du mois suivant son 65e
-anniversaire en restant aux mêmes conditions de travail et de gain assuré.
-
-17
-
-172.222.034.1
-
-Personnel fédéral
-
+lesse annuelle que la personne assurée aurait touchée le 1er du mois suivant son
+65e anniversaire en restant aux mêmes conditions de travail et de gain assuré.
 2 La personne assurée a droit:
 
 a.
@@ -1201,6 +1222,12 @@ le bénéficiaire touchera cette rente de substitution AI au plus jusqu’à la 
 droit à une rente entière de l’AI ou à une rente de vieillesse de l’AVS. Cette rente de
 substitution ne doit pas être remboursée par la personne assurée, l’art. 36 n’est pas
 applicable à la rente de substitution AI.
+18
+
+Assurance dans le plan de base de la Caisse fédérale de pensions
+
+172.222.034.1
+
 6 Le droit à une rente d’invalidité professionnelle et à une rente de substitution AI
 
 s’éteint dès que la personne assurée a droit à une rente entière de l’AI ou à une rente
@@ -1209,14 +1236,7 @@ professionnelle n’existe plus. Si l’AI venait à verser des rentes rétroact
 7 L’employeur assume le coût des prestations en cas d’invalidité professionnelle par
 
 le versement de la réserve mathématique correspondante à PUBLICA.
-
-18
-
-Assurance dans le plan de base de la Caisse fédérale de pensions
-
 Art. 49
-
-172.222.034.1
 
 Montant de la rente d’invalidité professionnelle et
 de la rente de substitution AI
@@ -1256,6 +1276,13 @@ verse la réserve mathématique correspondante.
 2 Le montant de la rente d’enfant correspond à un sixième de la rente d’invalidité et
 
 de la rente pour invalidité professionnelle, sans la rente de substitution AI.
+
+19
+
+172.222.034.1
+
+Personnel fédéral
+
 3 Le droit à la rente d’enfant prend naissance au moment du droit à une rente
 
 d’invalidité ou à une rente d’invalidité professionnelle. Il s’éteint lors de la suppression de la rente d’invalidité ou de la rente d’invalidité professionnelle, ou encore si
@@ -1268,11 +1295,6 @@ En lieu et place de rentes, PUBLICA peut allouer une indemnité en capital si la
 d’invalidité ou la rente d’invalidité professionnelle est inférieure à 10 %, ou si la
 rente d’enfant est inférieure à 2 % du montant minimum de la rente de vieillesse au
 sens de l’art. 34 de la LAVS. Le montant est calculé sur la base des principes actuariels de la Caisse de pensions.
-19
-
-172.222.034.1
-
-Personnel fédéral
 
 Chapitre 6
 
@@ -1319,34 +1341,28 @@ facteur de valeur actualisée correspondant de l’annexe 1. Ce facteur est déf
 l’âge de la personne assurée au moment de la sortie. La prestation de sortie équivaut
 à la valeur actualisée des prestations acquises, le cas échéant elle est augmentée du
 solde d’un éventuel compte d’épargne spécial.
-2 La
-
-personne assurée a droit au minimum à une prestation correspondant aux
-indemnités d’entrée acquittées, avec les intérêts, et aux cotisations qu’elle a payées
-durant la période de cotisations, y compris un supplément de 4 % par année d’âge à
-compter de la 20e année, mais au plus de 100 %.26 Les cotisations de risque payées
-par la personne assurée avant l’âge de 22 ans ne sont pas prises en compte.
-
-2bis En cas de versement anticipé au sens de l’art. 56, ou en cas de transfert d’une
-partie de la prestation de sortie suite à un divorce au sens de l’art. 60, le versement
-anticipé ou le montant transféré y compris les intérêts, est déduit de la prestation de
-sortie calculée conformément à l’al. 2.27
-3 Si la personne assurée ne s’est pas acquittée de la totalité de la somme de rachat, la
-
-valeur actualisée des montants encore dus est déduite de la prestation de sortie calculée selon al. 1.
-
-26
-27
 
 20
-
-Nouvelle teneur selon le ch. I de l’O du 14 mai 2003 (RO 2003 1290).
-Introduit par le ch. I de l’O du 14 mai 2003 (RO 2003 1290).
 
 Assurance dans le plan de base de la Caisse fédérale de pensions
 
 172.222.034.1
 
+2 La
+
+personne assurée a droit au minimum à une prestation correspondant aux
+indemnités d’entrée acquittées, avec les intérêts, et aux cotisations qu’elle a payées
+durant la période de cotisations, y compris un supplément de 4 % par année d’âge à
+compter de la 20e année, mais au plus de 100 %.29 Les cotisations de risque payées
+par la personne assurée avant l’âge de 22 ans ne sont pas prises en compte.
+
+2bis En cas de versement anticipé au sens de l’art. 56, ou en cas de transfert d’une
+partie de la prestation de sortie suite à un divorce au sens de l’art. 60, le versement
+anticipé ou le montant transféré y compris les intérêts, est déduit de la prestation de
+sortie calculée conformément à l’al. 2.30
+3 Si la personne assurée ne s’est pas acquittée de la totalité de la somme de rachat, la
+
+valeur actualisée des montants encore dus est déduite de la prestation de sortie calculée selon al. 1.
 4 Si l’employeur a pris à sa charge une somme de rachat au sens de l’art. 21, le
 
 montant correspondant est déduit de la prestation de sortie obtenue selon l’al. 1. La
@@ -1385,6 +1401,19 @@ d’habitation ou d’autres formes similaires de participation.
 3 Un versement anticipé peut être sollicité tous les cinq ans, le dernier au plus tard
 trois ans avant la naissance d’un droit à des prestations de vieillesse anticipées
 (art. 33, al. 1).
+
+29
+30
+
+Nouvelle teneur selon le ch. I de l’O du 14 mai 2003 (RO 2003 1290).
+Introduit par le ch. I de l’O du 14 mai 2003 (RO 2003 1290).
+
+21
+
+172.222.034.1
+
+Personnel fédéral
+
 4 Jusqu’à l’âge de 50 ans, la personne assurée peut solliciter une somme pouvant
 
 atteindre au maximum la totalité de la prestation de sortie acquise. Au-delà de cette
@@ -1401,13 +1430,7 @@ indispensable.
 
 ment à la propriété du logement au moyen de la prévoyance professionnelle restent
 déterminantes.
-
-21
-
-172.222.034.1
 Art. 56
-
-Personnel fédéral
 
 Calcul du droit aux prestations restant
 
@@ -1415,7 +1438,7 @@ Calcul du droit aux prestations restant
 
 portion de la différence entre le montant versé et la valeur actuelle des prestations
 acquises avant le versement.
-2 ...28
+2 ...31
 3 Afin d’éviter une diminution de la protection sociale par une réduction des presta-
 
 tions en cas de décès ou d’invalidité, PUBLICA informe la personne assurée des
@@ -1441,6 +1464,16 @@ pouvant faire l’objet d’un versement anticipé. Si la prestation de sortie e
 gage et que le gage doit être réalisé, les conséquences sont les mêmes que lors d’un
 prélèvement anticipé.
 
+31
+
+22
+
+Abrogé par le ch. I de l’O du 14 mai 2003 (RO 2003 1290).
+
+Assurance dans le plan de base de la Caisse fédérale de pensions
+
+172.222.034.1
+
 Chapitre 8
 
 Divorce
@@ -1462,20 +1495,7 @@ Calcul du droit aux prestations restant, rachat
 sortie transférée au conjoint divorcé. Le nombre d’années d’assurance est diminué
 de sorte que la valeur actuelle des prestations acquises est réduite en fonction du
 montant transféré.
-2 ...29
-
-28
-29
-
-22
-
-Abrogé par le ch. I de l’O du 14 mai 2003 (RO 2003 1290).
-Abrogé par le ch. I de l’O du 14 mai 2003 (RO 2003 1290).
-
-Assurance dans le plan de base de la Caisse fédérale de pensions
-
-172.222.034.1
-
+2 ...32
 3 La personne assurée peut racheter tout ou partiellement les prestations qui ont fait
 
 l’objet d’une réduction selon les al. 1 et 2, soit par un versement unique, soit par
@@ -1504,6 +1524,9 @@ d’invalidité.
 2 Les personnes assurées qui font valoir des prestations auprès de PUBLICA sont
 
 tenues:
+
+32
+
 a.
 
 de transmettre au SM tous les renseignements requis;
@@ -1516,6 +1539,14 @@ leur assureur à fournir au SM les renseignements complémentaires nécessaires 
 c.
 
 de se soumettre à un contrôle médical si PUBLICA le juge nécessaire.
+
+Abrogé par le ch. I de l’O du 14 mai 2003 (RO 2003 1290).
+
+23
+
+172.222.034.1
+
+Personnel fédéral
 
 3 Les frais causés à PUBLICA en raison de l’inobservation intentionnelle ou de la
 
@@ -1536,13 +1567,7 @@ Interdiction de cession et de mise en gage
 Le droit aux prestations de PUBLICA ne peut ni être mis en gage, ni cédé avant son
 échéance. Les seules exceptions sont le versement anticipé et la mise en gage dans le
 cadre de l’encouragement à la propriété du logement (art. 54 ss).
-
-23
-
-172.222.034.1
 Art. 63
-
-Personnel fédéral
 
 Compensation et imputation
 
@@ -1581,12 +1606,17 @@ Voies de droit
 
 de statuer sur les plaintes suite à des litiges entre PUBLICA et les employeurs, les
 personnes assurées ou les bénéficiaires de rentes.
+
+24
+
+Assurance dans le plan de base de la Caisse fédérale de pensions
+
+172.222.034.1
+
 2 Le for est au siège ou au domicile suisse du défendeur ou au lieu d’implantation de
 
 l’entreprise où la personne assurée est employée.
-3 Les décisions rendues par les autorités cantonales en dernière instance peuvent
-
-faire l’objet d’un recours de droit administratif devant le Tribunal fédéral des assurances.
+3 ...33
 
 Chapitre 10 Dispositions finales
 Section 1
@@ -1602,13 +1632,7 @@ de cette ordonnance sont applicables dès la date du transfert.
 
 constat d’invalidité après le transfert à PUBLICA, ce sont les dispositions de cette
 ordonnance qui sont applicables si le droit à des prestations d’invalidité prend naissance après la mise en vigueur de cette ordonnance.
-24
-
-Assurance dans le plan de base de la Caisse fédérale de pensions
-
 Art. 67
-
-172.222.034.1
 
 Transfert de la CFP à PUBLICA
 
@@ -1627,7 +1651,19 @@ Congés non payés au moment du transfert
 
 Les personnes assurées en congé non payé au moment du transfert sont soumises
 aux nouvelles dispositions dès la date de transfert.
+
+33
+
+Abrogé par le ch. II 13 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
+Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+(RO 2006 4705).
+
+25
+
+172.222.034.1
 Art. 69
+
+Personnel fédéral
 
 Années d’assurance selon l’ancien droit
 
@@ -1650,7 +1686,7 @@ qu’elles n’aient pas résilié leur assurance six mois avant cette date.
 2 Les dispositions de l’art. 66 en relation avec celles de l’art. 10 s’appliquent égale-
 
 ment aux personnes assurées volontaires transférées à PUBLICA.
-Art. 7130
+Art. 7134
 
 Gain assuré antérieur
 
@@ -1661,21 +1697,8 @@ dans le cadre du plan de base.
 2 Les personnes assurées qui ont conservé leur gain assuré antérieur, au sens de
 
 l’art. 25, al. 2 et 3, de l’ordonnance du 24 août 1994 régissant la Caisse fédérale de
-pensions (statuts de la CFP)31 ne sont accueillies dans le plan de base de PUBLICA
+pensions (statuts de la CFP)35 ne sont accueillies dans le plan de base de PUBLICA
 que pour la part actuelle de gain assuré.
-30
-31
-
-Nouvelle teneur selon le ch. I de l’O du 26 juin 2002, en vigueur depuis le 1er août 2002
-(RO 2002 2667).
-[RO 1995 533 3705, 1999 2451. RO 2004 301 art. 1]
-
-25
-
-172.222.034.1
-
-Personnel fédéral
-
 3 La part non reprise du gain assuré est assurée dans le cadre du plan complémen-
 
 taire. Si la personne assurée n’est pas d’accord, elle en informe PUBLICA avant le
@@ -1686,14 +1709,29 @@ en proportion de la part de gain assuré non reprise.
 de l’al. 3, le mode de paiement des cotisations est le suivant:
 a.
 
+34
+35
+36
+
+26
+
 si, avant le transfert à PUBLICA, la personne assurée acquittait également
 les cotisations de l’employeur au sens de l’art. 25, al. 2, des statuts de la
 CFP, elle doit, en plus de ses propres cotisations, acquitter celles de
 l’employeur selon l’annexe 1 de l’ordonnance du 25 avril 2001 relative à
 l’assurance dans le plan complémentaire de la Caisse fédérale de pensions
-(OCFP 2)32.
+(OCFP 2)36.
+
+Nouvelle teneur selon le ch. I de l’O du 26 juin 2002, en vigueur depuis le 1er août 2002
+(RO 2002 2667).
+[RO 1995 533 3705, 1999 2451. RO 2004 301 art. 1]
+RS 172.222.034.2
+
+Assurance dans le plan de base de la Caisse fédérale de pensions
 
 b.
+
+172.222.034.1
 
 si, avant le transfert à PUBLICA de la personne assurée, l’employeur contribuait aux frais au sens de l’art. 25, al. 3, des statuts de la CFP, le paiement
 des cotisations se répartit conformément à l’annexe 1 de l’OCFP 2. L’application des dérogations concernant l’obligation de cotiser convenues entre
@@ -1711,39 +1749,22 @@ actuarielle équivalente. Les amortissements effectués à ce jour sont pris en 
 leur valeur actualisée au sens de l’art. 67.
 2 Les années d’assurance précédant l’âge de 22 ans, au sens de l’art. 27, al. 2, des
 
-statuts de la CFP33 sont remboursées à la valeur actualisée selon l’art. 67, al. 1. Il
+statuts de la CFP37 sont remboursées à la valeur actualisée selon l’art. 67, al. 1. Il
 sera tenu compte des cotisations payées par la personne assurée entre 20 et 22 ans
 pour le calcul de la prestation de sortie minimale au sens de l’art. 53, al. 2.
 3 Les offres de rachat en suspens au moment du transfert à PUBLICA sont soumises
 
 aux conditions définies par cette ordonnance. La validité des offres est de six mois
 au maximum.
-Art. 7334
+Art. 7338
 
 Rentes selon l’ancien droit
 
 1 Les rentes de vieillesses qui ont pris naissance sous l’ancien droit et les rentes
 
 octroyées en cas de résiliation administrative des rapports de service, au sens de
-l’art. 43 des statuts de la CFP35, sont transférées à PUBLICA à hauteur du même
+l’art. 43 des statuts de la CFP39, sont transférées à PUBLICA à hauteur du même
 montant.
-
-32
-33
-34
-35
-
-26
-
-RS 172.222.034.2
-[RO 1995 533 3705, 1999 2451. RO 2004 301 art. 1]
-Nouvelle teneur selon le ch. I de l’O du 14 mai 2003 (RO 2003 1290).
-[RO 1995 533 3705, 1999 2451. RO 2004 301 art. 1]
-
-Assurance dans le plan de base de la Caisse fédérale de pensions
-
-172.222.034.1
-
 2 Les dispositions de la présente ordonnance sont applicables:
 
 a.
@@ -1765,6 +1786,21 @@ s’agissant d’une surindemnisation ou d’une rente transitoire:
 3 En plus des cas mentionnés à l’al. 2, let. b et c, les dispositions de la présente
 ordonnance sont applicables en cas de divorce du bénéficiaire d’une rente qui touche
 un supplément au sens de l’art. 40, al. 1, let. b, ch. 3, des statuts de la CFP.
+
+37
+38
+39
+
+[RO 1995 533 3705, 1999 2451. RO 2004 301 art. 1]
+Nouvelle teneur selon le ch. I de l’O du 14 mai 2003 (RO 2003 1290).
+[RO 1995 533 3705, 1999 2451. RO 2004 301 art. 1]
+
+27
+
+172.222.034.1
+
+Personnel fédéral
+
 4 Les
 
 dispositions de la présente ordonnance ne sont applicables aux rentes
@@ -1800,22 +1836,31 @@ la présente ordonnance.
 transfert à partir d’une date antérieure au transfert sont assimilées aux rentes
 d’invalidité fondées sur l’ancien droit à la date du transfert. L’employeur rembourse
 à PUBLICA la réserve mathématique manquante.
-
-27
-
-172.222.034.1
 Art. 74
-
-Personnel fédéral
 
 Génération d’entrée selon l’ancien droit
 
 Les droits accordés aux femmes de la génération d’entrée au sens de l’art. 71, al. 1,
-des statuts de la CFP36 restent garantis. Dès l’entrée en vigueur de la présente ordonnance le supplément fixe est remplacé par la rente transitoire calculée selon cette
+des statuts de la CFP40 restent garantis. Dès l’entrée en vigueur de la présente ordonnance le supplément fixe est remplacé par la rente transitoire calculée selon cette
 ordonnance. Elle n’est pas remboursable. Au moment de la retraite effective,
 l’employeur et, pour les personnes assurées volontaires, la Confédération remboursent à PUBLICA la réserve mathématique manquante pour le financement de ces
-prestations.37 Ils peuvent utiliser leurs réserves de cotisations à cet effet.38
-Art. 74a39
+prestations.41 Ils peuvent utiliser leurs réserves de cotisations à cet effet.42
+
+40
+41
+42
+
+28
+
+[RO 1995 533 3705, 1999 2451. RO 2004 301 art. 1]
+Phrase introduite par le ch. I de l’O du 14 mai 2003 (RO 2003 1290).
+Phrase introduite par le ch. I de l’O du 14 mai 2003 (RO 2003 1290).
+
+Assurance dans le plan de base de la Caisse fédérale de pensions
+
+Art. 74a43
+
+172.222.034.1
 
 Dispositions transitoires relatives aux modifications
 du 24 novembre 2004
@@ -1845,29 +1890,23 @@ Entrée en vigueur
 Art. 75
 La présente ordonnance entre en vigueur le 1er janvier 2002
 
-36
-37
-38
-39
+43
 
-28
-
-[RO 1995 533 3705, 1999 2451. RO 2004 301 art. 1]
-Phrase introduite par le ch. I de l’O du 14 mai 2003 (RO 2003 1290).
-Phrase introduite par le ch. I de l’O du 14 mai 2003 (RO 2003 1290).
 Introduit par le ch. I de l’O du 24 nov. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 5011).
 
+29
+
 172.222.034.1
 
-Assurance dans le plan de base de la Caisse fédérale de pensions
+Personnel fédéral
 
 Annexe 1
 (art. 20, al. 2)
 
 Barème pour le calcul du rachat d’années d’assurance,
 et de la valeur actualisée de la rente de vieillesse et
-des prestations qui y sont liées40
+des prestations qui y sont liées44
 Age
 
 facteur
@@ -1968,16 +2007,16 @@ facteur
 14.425
 14.558
 
-40
+44
+
+30
 
 Les valeurs mentionnées dans ce barème ont été calculées sur la base des chiffres de la
 CFA 2000.
 
-29
+31
 
-30
-
-41
+45
 
 22
 23
@@ -2143,9 +2182,9 @@ Les valeurs mentionnées dans ce barème ont été calculées sur la base des ch
 
 mois
 
-Amortissements jusqu’à l’âge de 60 ans41
+Amortissements jusqu’à l’âge de 60 ans45
 
-Personnel fédéral
+Assurance dans le plan de base de la Caisse fédérale de pensions
 
 7
 
@@ -2252,7 +2291,7 @@ Annexe 2
 
 172.222.034.1
 
-31
+32
 
 39
 40
@@ -2303,6 +2342,8 @@ Age
 0
 
 mois
+
+Personnel fédéral
 
 0.6094
 0.6295
@@ -2375,8 +2416,6 @@ mois
 11.4666
 
 3
-
-Assurance dans le plan de base de la Caisse fédérale de pensions
 
 0.6143
 0.6350
@@ -2572,16 +2611,14 @@ Assurance dans le plan de base de la Caisse fédérale de pensions
 
 172.222.034.1
 
+Assurance dans le plan de base de la Caisse fédérale de pensions
+
 172.222.034.1
-
-Personnel fédéral
-
 Annexe 3
 (art. 36, al. 3)
 
-Barème pour le remboursement de la rente transitoire42
-Réduction mensuelle de la rente de vieillesse par millier de francs de rente
-transitoire perçue
+Barème pour le remboursement de la rente transitoire46
+Réduction mensuelle de la rente de vieillesse par millier de francs de rente transitoire perçue
 Age au début
 du versement
 
@@ -2615,9 +2652,15 @@ Rente transitoire: 1200 francs, payée de 62 à 65 ans
 Réduction mensuelle de la rente de vieillesse dès l’âge de 65 ans:
 Fr. 134.30 = 1200/1000 x 111.90
 
-42
-
-32
+46
 
 Les valeurs mentionnées dans ce barème ont été calculées sur la base des chiffres de la
 CFA 2000.
+
+33
+
+172.222.034.1
+
+34
+
+Personnel fédéral
