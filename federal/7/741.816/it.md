@@ -4,320 +4,158 @@ sr: "741.816"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/2204_2204_2204"
 title: "Regolamento del 5 dicembre 1989 concernente l'impiego dei mezzi del Fondo di sicurezza stradale"
 lang: "it"
-version: "2004-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2204_2204_2204/20041201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2204_2204_2204-20041201-it-pdf-a.pdf"
-format: "pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2204_2204_2204/20070101/it/xml/fedlex-data-admin-ch-eli-cc-1991-2204_2204_2204-20070101-it-xml-8.xml"
+format: "akn"
 ---
-
-Regolamento
-concernente l’impiego dei mezzi del Fondo
-di sicurezza stradale
 
 741.816
 
-del 5 dicembre 1989 (Stato 23 novembre 2004)
+Regolamento<br>concernente l’impiego dei mezzi del Fondo di sicurezza stradale
+
+del 5 dicembre 1989 (Stato 1° gennaio 2007)
+
 Approvato dal Consiglio federale il 18 luglio 1990
 
 La Commissione amministrativa del Fondo di sicurezza stradale,
-visto l’articolo 6 capoverso 2 della legge del 25 giugno 19761 concernente
-un contributo alla prevenzione degli infortuni nella circolazione stradale (LCPI),
+
+visto l’articolo 6 capoverso 2 della legge del 25 giugno 1976[^1] concernente<br>un contributo alla prevenzione degli infortuni nella circolazione stradale (LCPI),
+
 ordina:
-Art. 1
 
-In generale
+###### Art. 1 In generale
 
-1 La Commissione amministrativa del Fondo di sicurezza stradale (commissione
+<sup>1</sup> La Commissione amministrativa del Fondo di sicurezza stradale (commissione amministrativa) dispone dei mezzi del Fondo. Incoraggia, coordina o prende provvedimenti per diminuire gli infortuni e le rispettive conseguenze.
 
-amministrativa) dispone dei mezzi del Fondo. Incoraggia, coordina o prende provvedimenti per diminuire gli infortuni e le rispettive conseguenze.
-2 I mezzi derivanti dai contributi alla prevenzione degli infortuni sono utilizzati come
+<sup>2</sup>
 
-segue:
-a.
+I mezzi derivanti dai contributi alla prevenzione degli infortuni sono utilizzati come segue:
 
-in primo luogo, per i temi prioritari fissati dal Fondo e per i progetti da esso
-commissionati;
+- a. in primo luogo, per i temi prioritari fissati dal Fondo e per i progetti da esso commissionati;
+- b. in secondo luogo, per i progetti che non rientrano in una delle categorie tematiche prioritarie; l’ordine di priorità delle domande è stabilito in base al presunto effetto del progetto.[^2]
 
-b.
+<sup>3</sup> Non sono sussidiati i progetti attinenti alla sicurezza del traffico stradale che rientrano nei compiti legali dell’ente pubblico.
 
-in secondo luogo, per i progetti che non rientrano in una delle categorie
-tematiche prioritarie; l’ordine di priorità delle domande è stabilito in base al
-presunto effetto del progetto.2
+<sup>4</sup> Non sono erogati contributi strutturali a organizzazioni e associazioni.[^3]
 
-3 Non sono sussidiati i progetti attinenti alla sicurezza del traffico stradale che rien-
+###### Art. 2 Presentazione delle domande
 
-trano nei compiti legali dell’ente pubblico.
-4 Non sono erogati contributi strutturali a organizzazioni e associazioni.3
+<sup>1</sup>
 
-Art. 2
+Le domande d’aiuto finanziario dirette al Fondo devono comprovare la necessità del progetto presentato e giustificarne l’efficacia in materia di prevenzione d’infortuni. La Commissione amministrativa accoglie le domande relative a uno dei temi/programmi prioritari se:
 
-Presentazione delle domande
+- a. rientrano in una delle categorie stabilite; o
+- b. diversi richiedenti raggruppano le loro attività per potenziare l’effetto dei programmi prioritari.[^4]
 
-1 Le domande d’aiuto finanziario dirette al Fondo devono comprovare la necessità del
+<sup>2</sup> Le domande devono essere presentate unicamente per mezzo dell’apposito modulo del Fondo di sicurezza stradale. Il documento può essere scaricato dal sito Internet[^5] oppure richiesto presso il Segretariato.[^6]
 
-progetto presentato e giustificarne l’efficacia in materia di prevenzione d’infortuni. La
-Commissione amministrativa accoglie le domande relative a uno dei temi/programmi
-prioritari se:
+<sup>3</sup> Le domande incomplete o poco chiare sono rinviate al richiedente affinché le <br>completi o le precisi.
 
-RU 1991 2204
-1
-RS 741.81
-2
-Nuovo testo giusta il n. I del R della Commissione amministrativa del Fondo di sicurezza
-stradale del 9 giu. 2004, approvato dal Consiglio federale il 1° ott. 2004 ed in vigore dal
-1° dic. 2004 (RU 2004 4627).
-3
-Nuovo testo giusta il n. I del R della Commissione amministrativa del Fondo di sicurezza
-stradale del 9 giu. 2004, approvato dal Consiglio federale il 1° ott. 2004 ed in vigore dal
-1° dic. 2004 (RU 2004 4627).
+<sup>4</sup> I richiedenti che presentano regolarmente domande devono inviare i documenti entro il 31 marzo dell’anno per il quale è presentata la domanda.
 
-1
+<sup>5</sup> Le domande e gli eventuali allegati vanno indirizzati, in 20 esemplari, alla Commissione amministrativa.
 
-741.816
+###### Art. 3 Concessione degli aiuti finanziari
 
-Circolazione stradale
+La Commissione amministrativa emana una decisione in merito alle domande d’aiuto finanziario. All’occorrenza, può concludere contratti in base al diritto privato.
 
-a.
+###### Art. 4 Versamento degli aiuti finanziari
 
-rientrano in una delle categorie stabilite; o
+<sup>1</sup> L’aiuto finanziario è versato al richiedente su presentazione di una domanda motivata, al massimo però in ragione dell’80 per cento della somma accordata.
 
-b.
+<sup>2</sup> Il saldo è pagato entro 30 giorni dall’approvazione del conteggio e del rapporto finale.
 
-diversi richiedenti raggruppano le loro attività per potenziare l’effetto dei
-programmi prioritari.4
+###### Art. 5 Conteggio e rapporto
 
-2 Le domande devono essere presentate unicamente per mezzo dell’apposito modulo
+<sup>1</sup>
 
-del Fondo di sicurezza stradale. Il documento può essere scaricato dal sito Internet5
-oppure richiesto presso il Segretariato.6
-3 Le domande incomplete o poco chiare sono rinviate al richiedente affinchè le
+Se i progetti sono pluriennali, i beneficiari devono presentare annualmente i seguenti documenti:[^7]
 
-completi o le precisi.
-4 I richiedenti che presentano regolarmente domande devono inviare i documenti entro
+- a. un rapporto intermedio sullo stato dei lavori;
+- b. un rapporto sull’impiego dell’aiuto finanziario concesso dal Fondo.
 
-il 31 marzo dell’anno per il quale è presentata la domanda.
-5 Le domande e gli eventuali allegati vanno indirizzati, in 20 esemplari, alla Com-
+<sup>2</sup>
 
-missione amministrativa.
-Art. 3
+I richiedenti sottopongono alla Commissione amministrativa, per approvazione, alla fine dei lavori oppure entro il 31 marzo se presentano regolarmente domande, i seguenti documenti:
 
-Concessione degli aiuti finanziari
+- a. un rapporto finale sui lavori eseguiti e i risultati ottenuti;
+- b. un conteggio dettagliato delle spese, presentato per voci secondo il preventivo; tutte le spese che superano quelle preventivate devono essere giustificate; se il richiedente desidera ottenere un aiuto finanziario addizionale deve presentare una nuova domanda;
+- c. le pubblicazioni realizzate nel quadro del progetto;
+- d. su richiesta della Commissione amministrativa, tutti gli altri «prodotti» dei lavori intesi alla prevenzione degli infortuni.
 
-La Commissione amministrativa emana una decisione in merito alle domande d’aiuto
-finanziario. All’occorrenza, può concludere contratti in base al diritto privato.
-Art. 4
+<sup>3</sup>
 
-Versamento degli aiuti finanziari
+Il Segretariato del Fondo di sicurezza stradale deve in ogni caso ricevere, appena possibile, ma al più tardi con il conteggio, un esemplare giustificativo di:[^8]
 
-1 L’aiuto finanziario è versato al richiedente su presentazione di una domanda moti-
+- a. stampati, supporti di suoni ed immagini;
+- b. tutto il materiale presentato o distribuito durante le azioni di prevenzione.
 
-vata, al massimo però in ragione dell’80 per cento della somma accordata.
-2 Il saldo è pagato entro 30 giorni dall’approvazione del conteggio e del rapporto
+<sup>4</sup> Devono essere inoltrati 20 esemplari di ogni documento la cui approvazione compete alla Commissione amministrativa. Nel caso di documenti giustificativi basta un esemplare; il Segretariato può esigere altri esemplari a destinazione della Commissione amministrativa.[^9]
 
-finale.
-Art. 5
+###### Art. 6[^10] Controllo
 
-Conteggio e rapporto
+<sup>1</sup> Il Segretariato è incaricato di seguire i progetti.
 
-1 Se i progetti sono pluriennali, i beneficiari devono presentare annualmente i seguenti
+<sup>2</sup> La Commissione amministrativa o il suo presidente può ordinare la verifica particolareggiata dei conti in base ai giustificativi.
 
-documenti:7
-a.
+###### Art. 7 Modificazione dei progetti
 
-un rapporto intermedio sullo stato dei lavori;
+Il beneficiario di aiuti finanziari può procedere a modificazioni del progetto soltanto con l’approvazione della Commissione amministrativa.
 
-b.
+###### Art. 8 Pubblicazione
 
-un rapporto sull’impiego dell’aiuto finanziario concesso dal Fondo.
+<sup>1</sup> I lavori finanziati dal Fondo (rapporti finali, libri, ecc.) possono essere pubblicati soltanto previo consenso della Commissione amministrativa.
 
-2 I richiedenti sottopongono alla Commissione amministrativa, per approvazione, alla
-fine dei lavori oppure entro il 31 marzo se presentano regolarmente domande, i
-seguenti documenti:
+<sup>2</sup> La Commissione può vincolare a taluni oneri la forma e la presentazione dei rapporti di ricerca.
 
-a.
-4
+<sup>3</sup> Tutti i rapporti di ricerca pubblicati devono recare un compendio nelle lingue ufficiali e, all’occorrenza, in inglese.
 
-5
-6
+###### Art. 9 Riferimento all’aiuto finanziario del Fondo
 
-7
+<sup>1</sup> In caso di azioni o provvedimenti pubblici o di pubblicazione di rapporti di ricerca, il beneficiario di aiuti finanziari deve fare riferimento all’aiuto ottenuto dal Fondo. Pellicole cinematografiche, video, diapositive, spot, stampati, ecc., devono recare luogo e sigla del Fondo; per le trasmissioni televisive fanno stato le condizioni di diffusione della Società svizzera di radiotelevisione (SSR).
 
-2
+<sup>2</sup> Se sono distribuiti senza indicazione dell’organizzatore oggetti come autocollanti, segnalatori di distanza, portachiavi, ecc., è sufficiente che sia menzionato il Fondo all’atto della consegna (esposizioni, spedizioni, conferenze stampa, ecc.).
 
-un rapporto finale sui lavori eseguiti e i risultati ottenuti;
-Nuovo testo giusta il n. I del R della Commissione amministrativa del Fondo di sicurezza
-stradale del 9 giu. 2004, approvato dal Consiglio federale il 1° ott. 2004 ed in vigore dal
-1° dic. 2004 (RU 2004 4627).
-www.verkehrssicherheitfonds.ch
-Nuovo testo giusta il n. I del R della Commissione amministrativa del Fondo di sicurezza
-stradale del 9 giu. 2004, approvato dal Consiglio federale il 1° ott. 2004 ed in vigore dal
-1° dic. 2004 (RU 2004 4627).
-Nuovo testo giusta il n. I del R della Commissione amministrativa del Fondo di sicurezza
-stradale del 9 giu. 2004, approvato dal Consiglio federale il 1° ott. 2004 ed in vigore dal
-1° dic. 2004 (RU 2004 4627).
+###### Art. 10 Diritto d’autore
 
-Mezzi del Fondo di sicurezza stradale
+Il beneficiario di aiuti finanziati serba il diritto d’autore sul risultato finale delle proprie attività nell’ambito del presente regolamento.
 
-b.
+###### Art. 11 Interruzione, inadempienza o adempienza viziata del compito
 
-741.816
+<sup>1</sup> Qualora dovesse interrompere momentaneamente il proprio lavoro il beneficiario di aiuti finanziari deve informare senza indugio la Commissione amministrativa; nel caso d’interruzione definitiva dei lavori deve rifondere gli aiuti già riscossi.
 
-un conteggio dettagliato delle spese, presentato per voci secondo il preventivo;
-tutte le spese che superano quelle preventivate devono essere giustificate; se il
-richiedente desidera ottenere un aiuto finanziario addizionale deve presentare
-una nuova domanda;
+<sup>2</sup> Se, nonostante diffida, il compito non è stato debitamente o affatto eseguito, non sono stati ottemperati modalità od oneri oppure sono state omesse rettifiche chieste dalla Commissione amministrativa, il Fondo non versa l’aiuto finanziario o ne esige la restituzione gravata dell’interesse annuo del 5 per cento a contare dal momento del pagamento. In casi di esigua gravità, la Commissione amministrativa può ridimensionare l’aiuto o rinunciare parzialmente o totalmente alla restituzione.
 
-c.
+###### Art. 12 Prescrizione
 
-le pubblicazioni realizzate nel quadro del progetto;
+<sup>1</sup> I crediti concernenti gli aiuti finanziari si prescrivono in cinque anni.
 
-d.
+<sup>2</sup> Il diritto alla restituzione di aiuti finanziari si prescrive un anno dopo il giorno in cui la Commissione amministrativa ha avuto conoscenza del motivo della pretesa, in ogni caso però dieci anni dopo il suo insorgere.
 
-su richiesta della Commissione amministrativa, tutti gli altri «prodotti» dei
-lavori intesi alla prevenzione degli infortuni.
+<sup>3</sup> La prescrizione è interrotta con la diffida scritta di pagamento. È sospesa sin quando il debitore non possa essere escusso in Svizzera.
 
-3 Il Segretariato del Fondo di sicurezza stradale deve in ogni caso ricevere, appena
+###### Art. 13 Composizione di controversie
 
-possibile, ma al più tardi con il conteggio, un esemplare giustificativo di:8
-a.
+Le controversie riguardanti aiuti finanziari assegnati per via di decisione sono <br>composte mediante la medesima procedura.
 
-stampati, supporti di suoni ed immagini;
+###### Art. 14[^11]
 
-b.
-
-tutto il materiale presentato o distribuito durante le azioni di prevenzione.
-
-4 Devono essere inoltrati 20 esemplari di ogni documento la cui approvazione com-
-
-pete alla Commissione amministrativa. Nel caso di documenti giustificativi basta un
-esemplare; il Segretariato può esigere altri esemplari a destinazione della Commissione amministrativa.9
-Art. 610
-
-Controllo
-
-1 Il Segretariato è incaricato di seguire i progetti.
-2 La Commissione amministrativa o il suo presidente può ordinare la verifica parti-
-
-colareggiata dei conti in base ai giustificativi.
-Art. 7
-
-Modificazione dei progetti
-
-Il beneficiario di aiuti finanziari può procedere a modificazioni del progetto soltanto
-con l’approvazione della Commissione amministrativa.
-Art. 8
-
-Pubblicazione
-
-1 I lavori finanziati dal Fondo (rapporti finali, libri, ecc.) possono essere pubblicati
-
-soltanto previo consenso della Commissione amministrativa.
-2 La Commissione può vincolare a taluni oneri la forma e la presentazione dei rapporti
-
-di ricerca.
-3 Tutti i rapporti di ricerca pubblicati devono recare un compendio nelle lingue
-
-ufficiali e, all’occorrenza, in inglese.
-8
-
-9
-
-10
-
-Nuovo testo giusta il n. I del R della Commissione amministrativa del Fondo di sicurezza
-stradale del 9 giu. 2004, approvato dal Consiglio federale il 1° ott. 2004 ed in vigore dal
-1° dic. 2004 (RU 2004 4627).
-Nuovo testo del per. giusta il n. I del R della Commissione amministrativa del Fondo di
-sicurezza stradale del 9 giu. 2004, approvato dal Consiglio federale il 1° ott. 2004 ed in
-vigore dal 1° dic. 2004 (RU 2004 4627).
-Nuovo testo giusta il n. I del R della Commissione amministrativa del Fondo di sicurezza
-stradale del 9 giu. 2004, approvato dal Consiglio federale il 1° ott. 2004 ed in vigore dal
-1° dic. 2004 (RU 2004 4627).
-
-3
-
-741.816
-Art. 9
-
-Circolazione stradale
-
-Riferimento all’aiuto finanziario del Fondo
-
-1 In caso di azioni o provvedimenti pubblici o di pubblicazione di rapporti di ricerca, il
-
-beneficiario di aiuti finanziari deve fare riferimento all’aiuto ottenuto dal Fondo.
-Pellicole cinematografiche, video, diapositive, spot, stampati, ecc., devono recare
-luogo e sigla del Fondo; per le trasmissioni televisive fanno stato le condizioni di
-diffusione della Società svizzera di radiotelevisione (SSR).
-2 Se sono distribuiti senza indicazione dell’organizzatore oggetti come autocollanti,
-
-segnalatori di distanza, portachiavi, ecc., è sufficiente che sia menzionato il Fondo
-all’atto della consegna (esposizioni, spedizioni, conferenze stampa, ecc.).
-Art. 10
-
-Diritto d’autore
-
-Il beneficiario di aiuti finanziati serba il diritto d’autore sul risultato finale delle
-proprie attività nell’ambito del presente regolamento.
-Art. 11
-
-Interruzione, inadempienza o adempienza viziata del compito
-
-1 Qualora dovesse interrompere momentaneamente il proprio lavoro il beneficiario di
-
-aiuti finanziari deve informare senza indugio la Commissione amministrativa; nel
-caso d’interruzione definitiva dei lavori deve rifondere gli aiuti già riscossi.
-2 Se, nonostante diffida, il compito non è stato debitamente o affatto eseguito, non
-
-sono stati ottemperati modalità od oneri oppure sono state omesse rettifiche chieste
-dalla Commissione amministrativa, il Fondo non versa l’aiuto finanziario o ne esige la
-restituzione gravata dell’interesse annuo del 5 per cento a contare dal momento del
-pagamento. In casi di esigua gravità, la Commissione amministrativa può ridimensionare l’aiuto o rinunciare parzialmente o totalmente alla restituzione.
-Art. 12
-
-Prescrizione
-
-1 I crediti concernenti gli aiuti finanziari si prescrivono in cinque anni.
-2 Il diritto alla restituzione di aiuti finanziari si prescrive un anno dopo il giorno in cui
-
-la Commissione amministrativa ha avuto conoscenza del motivo della pretesa, in ogni
-caso però dieci anni dopo il suo insorgere.
-3 La prescrizione è interrotta con la diffida scritta di pagamento. È sospesa sin quando il
-debitore non possa essere escusso in Svizzera.
-
-Art. 13
-
-Composizione di controversie
-
-Le controversie riguardanti aiuti finanziari assegnati per via di decisione sono
-composte mediante la medesima procedura.
-Art. 14
-
-Rimedi giuridici
-
-Contro le decisioni della Commissione amministrativa è ammesso il ricorso al
-Consiglio federale giusta le disposizioni generali della procedura amministrativa
-federale.
-4
-
-Mezzi del Fondo di sicurezza stradale
-
-Art. 15
-
-741.816
-
-Modificazioni del presente regolamento
+###### Art. 15 Modificazioni del presente regolamento
 
 Qualsiasi modificazione del presente regolamento deve essere approvata dalla maggioranza dei membri della Commissione amministrativa e dal Consiglio federale.
-Art. 16
 
-Entrata in vigore
+###### Art. 16 Entrata in vigore
 
 Il presente regolamento entra in vigore all’atto dell’approvazione da parte del Consiglio federale.
 
-5
-
-741.816
-
-6
-
-Circolazione stradale
+[^1]: RS 741.81
+[^2]: Nuovo testo giusta il n. I del R della Commissione amministrativa del Fondo di sicurezza stradale del 9 giu. 2004, approvato dal Consiglio federale il 1° ott. 2004 ed in vigore dal 1° dic. 2004 (RU 2004 4627).
+[^3]: Nuovo testo giusta il n. I del R della Commissione amministrativa del Fondo di sicurezza stradale del 9 giu. 2004, approvato dal Consiglio federale il 1° ott. 2004 ed in vigore dal 1° dic. 2004 (RU 2004 4627).
+[^4]: Nuovo testo giusta il n. I del R della Commissione amministrativa del Fondo di sicurezza stradale del 9 giu. 2004, approvato dal Consiglio federale il 1° ott. 2004 ed in vigore dal 1° dic. 2004 (RU 2004 4627).
+[^5]: www.verkehrssicherheitfonds.ch
+[^6]: Nuovo testo giusta il n. I del R della Commissione amministrativa del Fondo di sicurezza stradale del 9 giu. 2004, approvato dal Consiglio federale il 1° ott. 2004 ed in vigore dal 1° dic. 2004 (RU 2004 4627).
+[^7]: Nuovo testo giusta il n. I del R della Commissione amministrativa del Fondo di sicurezza stradale del 9 giu. 2004, approvato dal Consiglio federale il 1° ott. 2004 ed in vigore dal 1° dic. 2004 (RU 2004 4627).
+[^8]: Nuovo testo giusta il n. I del R della Commissione amministrativa del Fondo di sicurezza stradale del 9 giu. 2004, approvato dal Consiglio federale il 1° ott. 2004 ed in vigore dal 1° dic. 2004 (RU 2004 4627).
+[^9]: Nuovo testo del per. giusta il n. I del R della Commissione amministrativa del Fondo di sicurezza stradale del 9 giu. 2004, approvato dal Consiglio federale il 1° ott. 2004 ed in vigore dal 1° dic. 2004 (RU 2004 4627).
+[^10]: Nuovo testo giusta il n. I del R della Commissione amministrativa del Fondo di sicurezza stradale del 9 giu. 2004, approvato dal Consiglio federale il 1° ott. 2004 ed in vigore dal 1° dic. 2004 (RU 2004 4627).
+[^11]: Abrogato dal n. I del R della Commissione amministrativa del Fondo di sicurezza stradale del 7 giu. 2006, approvata dal CF l’8 nov. 2006 ed in vigore dal 1° gen. 2007 (RU 2006 4799).
