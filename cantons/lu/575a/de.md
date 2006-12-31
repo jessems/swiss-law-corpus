@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "575a"
 title: "Verordnung zum Stipendiengesetz"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/52254/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/52255/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9843"
 format: "pdf"
 ---
@@ -111,14 +111,19 @@ d.
 
 minderjährige Personen
 volljährige Personen
-verheiratete Personen
-verheiratete Personen, wenn beide Ehegatten
-Ausbildungsbeiträge beziehen
+verheiratete oder in eingetragener Partnerschaft
+lebende Personen
+verheiratete oder in eingetragener Partnerschaft
+lebende Personen, wenn beide Ehegatten oder
+Partner Ausbildungsbeiträge beziehen
 
 Fr. 10 000.–
 Fr. 13 000.–
 Fr. 18 000.–
+1a
+
 Fr. 13 000.–
+1a
 
 Die jährlichen Höchstansätze erhöhen sich bei gesuchstellenden Personen, die gegenüber Kindern
 unterhaltspflichtig sind, um 3000 Franken pro Kind.
@@ -128,17 +133,20 @@ unterhaltspflichtig sind, um 3000 Franken pro Kind.
 
 Die Höchstansätze für Stipendien können erhöht werden bei
 a.
-b.
-c.
 
 besonders hohen Schulgeldern
 um höchstens
+
+Fr. 5 000.–
+
+b.
+c.
+
 einem Studium im Ausland
 um höchstens
 Weiterbildungen sowie Umschulungen
 um höchstens
 
-Fr. 5 000.–
 Fr. 5 000.–
 Fr. 8 000.–
 
@@ -179,12 +187,14 @@ III. Bemessung der Ausbildungsbeiträge
 §8
 1
 
-Anerkannte Ausbildungskosten
-
 Pro Jahr werden als Ausbildungskosten anerkannt
 a.
 b.
 c.
+
+2
+
+Anerkannte Ausbildungskosten
 
 die effektiven Schulgelder und Gebühren
 Fr. 9 000.–
@@ -199,11 +209,11 @@ Benützung eines öffentlichen Verkehrsmittels
 zwischen Wohn- und Ausbildungsort.
 
 Bei freiwilligem Besuch einer ausserkantonalen oder privaten Ausbildungsstätte werden höchstens die
+
 Ausbildungskosten anerkannt, die an einer gleichwertigen innerkantonalen oder öffentlichen
 Ausbildungsstätte gewährt würden. Die Regelung gilt nicht für Universitäten, Fachhochschulen und höhere
 Fachschulen, die aufgrund von interkantonalen Vereinbarungen Studierende aus dem Kanton Luzern
 aufnehmen.
-2
 
 Bei Ausbildungen im Ausland werden die Ausbildungskosten angerechnet, die bei einer Ausbildung im
 Kanton Luzern oder in der Schweiz erwachsen würden, sofern diese nicht höher sind. Höhere
@@ -247,7 +257,7 @@ Taschengeld
 den Unterhalt jedes Kindes, für das die
 gesuchstellende Person unterhaltspflichtig ist
 den Unterhalt des nicht gesuchstellenden
-Ehegatten
+Ehegatten oder eingetragenen Partners
 den alleinerziehenden Elternteil, solange die
 ordentliche Unterstützungspflicht andauert
 
@@ -266,6 +276,8 @@ Fr.
 Fr. 1 200.–
 Fr. 6 200.–
 Fr. 8 300.–
+2a
+
 Fr. 7 000.–
 
 Lebt die gesuchstellende Person bei einem alleinerziehenden Elternteil, wird der Betrag gemäss Absatz 1a
@@ -284,11 +296,10 @@ die effektiv geleisteten Alimente, höchstens jedoch 6200 Franken pro Kind anerk
 
 Bei freiwilligem Besuch einer ausserkantonalen oder privaten Ausbildungsstätte werden höchstens die
 Lebenshaltungskosten anerkannt, die an einer gleichwertigen innerkantonalen oder öffentlichen
-5
-
 Ausbildungsstätte gewährt würden. Die Regelung gilt nicht für Universitäten, Fachhochschulen und höhere
 Fachschulen, die aufgrund von interkantonalen Vereinbarungen Studierende aus dem Kanton Luzern
 aufnehmen.
+5
 
 Bei Ausbildungen im Ausland werden die Lebenshaltungskosten angerechnet, die bei einer Ausbildung im
 Kanton Luzern oder in der Schweiz erwachsen würden, sofern diese nicht höher sind. Höhere
@@ -307,9 +318,9 @@ Verkehrsmittel (Haltestelle zu Haltestelle) in der Regel nicht innerhalb von 45 
 kann,
 b. die gesuchstellende Person nach Abschluss der ersten Ausbildung während mindestens zwei Jahren durch
 eigene Erwerbstätigkeit finanziell elternunabhängig war,
-c.
+die gesuchstellende Person verheiratet ist oder in eingetragener Partnerschaft lebt, 2b
 
-die gesuchstellende Person verheiratet ist,
+c.
 
 d. gesundheitliche oder familiäre Gründe die Unterkunft bei den Eltern unzumutbar machen,
 e.
@@ -342,15 +353,17 @@ folgenden jährlichen Eigenerwerb anrechnen lassen:
 4
 
 a.
-b.
 
 während der ersten Ausbildung auf der
 Sekundarstufe II
-während der übrigen Ausbildungen
 
 Fr.
 
 600.–
+
+b.
+
+während der übrigen Ausbildungen
 
 Fr. 3 500.–
 
@@ -426,17 +439,17 @@ Die steuerrechtlich bedingten Vorteile beim Vermögen, die sich für Eigentümer
 dauernd selbst bewohnten Liegenschaften ergeben, werden ausgeglichen. Als massgebender Vermögenswert
 gilt bei Liegenschaften im Kanton der Katasterwert, bei Liegenschaften ausserhalb des Kantons der für die
 interkantonale Steuerausscheidung massgebende Repartitionswert.
-§ 15
+§ 15 2c
 
-Anrechenbarer Ehegattenbeitrag
+Anrechenbarer Ehegatten- oder Partnerbeitrag
 
-Ist die gesuchstellende Person verheiratet, werden 50 Prozent des Erwerbs- oder Ersatzeinkommens des
-Ehegatten als Ehegattenbeitrag angerechnet.
+Ist die gesuchstellende Person verheiratet oder lebt sie in eingetragener Partnerschaft, werden 50 Prozent
+des Erwerbs- oder Ersatzeinkommens des Ehegatten oder des Partners als Ehegattenbeitrag angerechnet.
 1
 
-Geht der Ehegatte keiner oder ungenügender Erwerbstätigkeit nach, wird als Ehegattenbeitrag ein
-theoretisch erzielbares Einkommen berechnet, ausser die Erwerbstätigkeit sei wegen Kinderbetreuung oder
-aus andern wichtigen Gründen unzumutbar.
+Geht der Ehegatte oder der eingetragene Partner keiner oder ungenügender Erwerbstätigkeit nach, wird als
+Ehegattenbeitrag ein theoretisch erzielbares Einkommen berechnet, ausser die Erwerbstätigkeit sei wegen
+Kinderbetreuung oder aus andern wichtigen Gründen unzumutbar.
 2
 
 IV. Verfahren
@@ -473,7 +486,6 @@ Ausbildungsbeiträge gewährt.
 3
 
 V. Schlussbestimmungen
-
 § 18
 
 Aufhebung von Erlassen
@@ -495,3 +507,806 @@ Luzern, 25. März 2003
 Im Namen des Regierungsrates
 Schultheiss: Margrit Fischer-Willimann
 Staatsschreiber: Viktor Baumeler
+
+* G 2003 46
+1 G 2002 501 (SRL Nr. 575)
+1a Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+2 SRL Nr. 575
+2a Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+2b Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+2c Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+3 G 1992 285 (SRL Nr. 575a)
+4 G 1994 217 (SRL Nr. 575b)
+
+Anhang
+
+Tabelle für Elternbeiträge gemäss § 13 Absatz 1
+Anrechenbares
+Einkommen
+und Vermögen
+
+30 000
+32 000
+34 000
+36 000
+38 000
+40 000
+42 000
+44 000
+46 000
+48 000
+50 000
+52 000
+54 000
+56 000
+58 000
+60 000
+62 000
+64 000
+66 000
+68 000
+70 000
+72 000
+74 000
+76 000
+78 000
+80 000
+82 000
+84 000
+86 000
+88 000
+90 000
+92 000
+94 000
+96 000
+98 000
+100 000
+102 000
+104 000
+106 000
+108 000
+110 000
+112 000
+114 000
+116 000
+118 000
+120 000
+122 000
+124 000
+126 000
+128 000
+130 000
+132 000
+134 000
+136 000
+138 000
+140 000
+142 000
+144 000
+146 000
+148 000
+150 000
+
+Anzahl Kinder in Ausbildung nach Erfüllen der obligatorischen Schulpflicht
+Anrechenbarer Elternbeitrag insgesamt bei:
+1 Kind
+2 Kinder
+3 Kinder
+4 Kinder
+5 Kinder
+6 Kinder
+
+400
+800
+1 200
+1 700
+2 200
+2 700
+3 200
+4 000
+4 800
+5 600
+6 400
+7 200
+8 000
+9 000
+10 000
+11 000
+12 000
+13 000
+14 000
+15 000
+16 000
+17 000
+18 200
+19 400
+20 600
+21 800
+23 000
+24 200
+25 400
+26 600
+27 800
+29 000
+30 400
+31 800
+33 200
+34 600
+36 000
+37 400
+38 800
+40 200
+41 600
+43 000
+44 600
+46 200
+47 800
+49 400
+51 000
+52 600
+54 200
+55 800
+57 800
+59 800
+61 800
+63 800
+65 800
+67 800
+69 800
+71 800
+73 800
+75 800
+77 800
+
+400
+800
+1 200
+1 700
+2 200
+2 700
+3 200
+4 000
+4 800
+5 600
+6 400
+7 200
+8 000
+9 000
+10 000
+11 000
+12 000
+13 000
+14 000
+15 000
+16 000
+17 000
+18 200
+19 400
+20 600
+21 800
+23 000
+24 200
+25 400
+26 600
+27 800
+29 000
+30 400
+31 800
+33 200
+34 600
+36 000
+37 400
+38 800
+40 200
+41 600
+43 000
+44 600
+46 200
+47 800
+49 400
+51 000
+52 600
+54 200
+55 800
+57 800
+59 800
+61 800
+63 800
+65 800
+67 800
+69 800
+71 800
+73 800
+
+400
+800
+1 200
+1 700
+2 200
+2 700
+3 200
+4 000
+4 800
+5 600
+6 400
+7 200
+8 000
+9 000
+10 000
+11 000
+12 000
+13 000
+14 000
+15 000
+16 000
+17 000
+18 200
+19 400
+20 600
+21 800
+23 000
+24 200
+25 400
+26 600
+27 800
+29 000
+30 400
+31 800
+33 200
+34 600
+36 000
+37 400
+38 800
+40 200
+41 600
+43 000
+44 600
+46 200
+47 800
+49 400
+51 000
+52 600
+54 200
+55 800
+57 800
+59 800
+61 800
+63 800
+65 800
+67 800
+
+400
+800
+1 200
+1 700
+2 200
+2 700
+3 200
+4 000
+4 800
+5 600
+6 400
+7 200
+8 000
+9 000
+10 000
+11 000
+12 000
+13 000
+14 000
+15 000
+16 000
+17 000
+18 200
+19 400
+20 600
+21 800
+23 000
+24 200
+25400
+26 600
+27 800
+29 000
+30 400
+31 800
+33 200
+34 600
+36 000
+37 400
+38 800
+40 200
+41 600
+43 000
+44 600
+46 200
+47 800
+49 400
+51 000
+52 600
+54 200
+55 800
+57 800
+59 800
+61 800
+
+400
+800
+1 200
+1 700
+2 200
+2 700
+3 200
+4 000
+4 800
+5 600
+6 400
+7 200
+8 000
+9 000
+10 000
+11 000
+12 000
+13 000
+14 000
+15 000
+16 000
+17 000
+18 200
+19 400
+20 600
+21 800
+23 000
+24 200
+25 400
+26 600
+27 800
+29 000
+30 400
+31 800
+33 200
+34 600
+36 000
+37 400
+38 800
+40 200
+41 600
+43 000
+44 600
+46 200
+47 800
+49 400
+51 000
+52 600
+54 200
+55 800
+
+1
+
+400
+800
+1 200
+1 700
+2 200
+2 700
+3 200
+4 000
+4 800
+5 600
+6 400
+7 200
+8 000
+9 000
+10 000
+11 000
+12 000
+13 000
+14 000
+15 000
+16 000
+17 000
+18 200
+19 400
+20 600
+21 800
+23 000
+24 200
+25 400
+26 600
+27 800
+29 000
+30 400
+31 800
+33 200
+34 600
+36 000
+37 400
+38 800
+40 200
+41 600
+43 000
+44 600
+46 200
+47 800
+49 400
+51 000
+
+7 Kinder
+
+8 Kinder
+
+400
+800
+1 200
+1 700
+2 200
+2 700
+3 200
+4 000
+4 800
+5 600
+6 400
+7 200
+8 000
+9 000
+10 000
+11 000
+12 000
+13 000
+14 000
+15 000
+16 000
+17 000
+18 200
+19 400
+20 600
+21 800
+23 000
+24 200
+25 400
+26 600
+27 800
+29 000
+30 400
+31 800
+33 200
+34 600
+36 000
+37 400
+38 800
+40 200
+41 600
+43 000
+44 600
+46 200
+
+400
+800
+1 200
+1 700
+2 200
+2 700
+3 200
+4 000
+4 800
+5 600
+6 400
+7 200
+8 000
+9 000
+10 000
+11 000
+12 000
+13 000
+14 000
+15 000
+16 000
+17 000
+18 200
+19 400
+20 600
+21 800
+23 000
+24 200
+25 400
+26 600
+27 800
+29 000
+30 400
+31 800
+33 200
+34 600
+36 000
+37 400
+38 800
+40 200
+41 600
+
+Anrechenbares
+Einkommen
+und Vermögen
+
+152 000
+154 000
+156 000
+158 000
+160 000
+162 000
+164 000
+166 000
+168 000
+170 000
+172 000
+174 000
+176 000
+178 000
+180 000
+182 000
+184 000
+186 000
+188 000
+190 000
+192 000
+194 000
+196 000
+198 000
+200 000
+
+Anzahl Kinder in Ausbildung nach Erfüllen der obligatorischen Schulpflicht
+Anrechenbarer Elternbeitrag insgesamt bei:
+1 Kind
+2 Kinder
+3 Kinder
+4 Kinder
+5 Kinder
+6 Kinder
+
+7 Kinder
+
+8 Kinder
+
+79 800
+81 800
+83 800
+85 800
+87 800
+89 800
+91 800
+93 800
+95 800
+97 800
+99 800
+101 800
+103 800
+105 800
+107 800
+109 800
+111 800
+113 800
+115 800
+117 800
+119 800
+121 800
+123 800
+125 800
+127 800
+
+47 800
+49 400
+51 000
+52 600
+54 200
+55 800
+57 800
+59 800
+61 800
+63 800
+65 800
+67 800
+69 800
+71 800
+73 800
+75 800
+77 800
+79 800
+81 800
+83 800
+85 800
+87 800
+89 800
+91 800
+93 800
+
+43 000
+44 600
+46 200
+47 800
+49 400
+51 000
+52 600
+54 200
+55 800
+57 800
+59 800
+61 800
+63 800
+65 800
+67 800
+69 800
+71 800
+73 800
+75 800
+77 800
+79 800
+81 800
+83 800
+85 800
+87 800
+
+75 800
+77 800
+79 800
+81 800
+83 800
+85 800
+87 800
+89 800
+91 800
+93 800
+95 800
+97 800
+99 800
+101 800
+103 800
+105 800
+107 800
+109 800
+111 800
+113 800
+115 800
+117 800
+119 800
+121 800
+123 800
+
+69 800
+71 800
+73 800
+75 800
+77 800
+79 800
+81 800
+83 800
+85 800
+87 800
+89 800
+91 800
+93 800
+95 800
+97 800
+99 800
+101 800
+103 800
+105 800
+107 800
+109 800
+111 800
+113 800
+115 800
+117 800
+
+63 800
+65 800
+67 800
+69 800
+71 800
+73 800
+75 800
+77 800
+79 800
+81 800
+83 800
+85 800
+87 800
+89 800
+91 800
+93 800
+95 800
+97 800
+99 800
+101 800
+103 800
+105 800
+107 800
+109 800
+111 800
+
+57 800
+59 800
+61 800
+63 800
+65 800
+67 800
+69 800
+71 800
+73 800
+75 800
+77 800
+79 800
+81 800
+83 800
+85 800
+87 800
+89 800
+91 800
+93 800
+95 800
+97 800
+99 800
+101 800
+103 800
+105 800
+
+2
+
+52 600
+54 600
+55 800
+57 800
+59 800
+61 800
+63 800
+65 800
+67 800
+69 800
+71 800
+73 800
+75 800
+77 800
+79 800
+81 800
+83 800
+85 800
+87 800
+89 800
+91 800
+93 800
+95 800
+97 800
+99 800
+
+Tabelle der Änderungen der Verordnung zum Stipendiengesetz vom 25. März 2003 (G 2003 46)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+1. 12. 06
+
+—
+
+G 2006 377
+
+§§ 6, 9, 10, 15
+
+geändert
+
+1
