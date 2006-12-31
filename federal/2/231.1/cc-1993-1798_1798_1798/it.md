@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798"
 title: "Legge federale del 9 ottobre 1992 sul diritto d'autore e sui diritti di protezione affini (Legge sul diritto d'autore, LDA)"
 short: "LDA"
 lang: "it"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20040401-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul diritto d’autore e sui diritti di protezione affini
 231.1
 
 (Legge sul diritto d’autore, LDA)
-del 9 ottobre 1992 (Stato 23 marzo 2004)
+del 9 ottobre 1992 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis capoverso 2, 64 e 64bis della Costituzione federale1;2
@@ -114,9 +114,9 @@ Opere di seconda mano
 
 utilizzando una o più opere preesistenti in modo tale che resti riconoscibile il loro
 carattere originale.
-2 Sono in particolare opere di seconda mano le traduzioni, gli adattamenti audiovi-
+2 Sono in particolare opere di seconda mano le traduzioni, gli adattamenti audio-
 
-sivi e gli altri adattamenti.
+visivi e gli altri adattamenti.
 3 Le opere di seconda mano sono protette in quanto tali.
 4 È salva la protezione delle opere utilizzate.
 
@@ -871,7 +871,8 @@ c.
 
 sono accessibili a tutti i titolari di tali diritti;
 
-Nuova demominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta modificazione è stato tenuto conto in tutto il presente testo.
+Nuova demominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta modifica è
+stato tenuto conto in tutto il presente testo.
 
 Diritto d'autore – LF
 
@@ -1058,8 +1059,8 @@ affini (Commissione arbitrale) è competente per l’approvazione delle tariffe 
 società di gestione (art. 46).
 2 Il Consiglio federale ne nomina i membri. Disciplina l’organizzazione e la proce-
 
-dura della Commissione arbitrale nell’ambito della legge federale sulla procedura
-amministrativa12.
+dura della Commissione arbitrale nell’ambito della legge federale del 20 dicembre
+196812 sulla procedura amministrativa.
 
 12
 
@@ -1131,7 +1132,8 @@ Principio dell’adeguatezza
 
 a.
 
-le entrate conseguite dall’utente per mezzo dell’utilizzazione dell’opera, della prestazione, dei supporti audio o audiovisivi o dell’emissione oppure, a titolo sussidiario, le spese relative all’utilizzazione;
+le entrate conseguite dall’utente per mezzo dell’utilizzazione dell’opera, della prestazione, dei supporti audio o audiovisivi o dell’emissione oppure, a
+titolo sussidiario, le spese relative all’utilizzazione;
 
 b.
 
@@ -1236,7 +1238,7 @@ Pubblicazione della sentenza
 
 Su richiesta della parte vincente, il giudice può ordinare la pubblicazione della sentenza a spese della parte soccombente. Esso fissa modo ed estensione della pubblicazione.
 
-Capitolo 2: Disposizioni penali
+Capitolo 2:18 Disposizioni penali
 Art. 67
 
 Violazione del diritto d’autore
@@ -1249,6 +1251,7 @@ chiunque intenzionalmente e illecitamente:
 15
 16
 17
+18
 
 18
 
@@ -1268,19 +1271,22 @@ d.
 
 utilizza un’opera per creare un’opera di seconda mano;
 
-e.
-
-allestisce esemplari di un’opera mediante un procedimento qualsiasi;
-
 Nuovo testo giusta il n. 9 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal
 1° gen. 2001 (RS 272).
 Abrogati dal n. 9 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
 Abrogato dal n. 9 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
 RS 210
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
 
 Diritto d'autore – LF
 
 231.1
+
+e.
+
+allestisce esemplari di un’opera mediante un procedimento qualsiasi;
 
 f.
 
@@ -1392,14 +1398,14 @@ Art. 71
 
 Infrazioni commesse nell’azienda
 
-Gli articoli 6 e 7 della legge federale sul diritto penale amministrativo18 si applicano
+Gli articoli 6 e 7 della legge federale sul diritto penale amministrativo19 si applicano
 alle infrazioni commesse nell’azienda, da mandatari e simili.
 Art. 72
 
 Confisca nella procedura penale
 
 Le opere architettoniche realizzate non possono essere confiscate giusta l’articolo 58
-del Codice penale19.
+del Codice penale20.
 Art. 73
 
 Perseguimento penale
@@ -1408,38 +1414,37 @@ Perseguimento penale
 2 Le infrazioni ai sensi dell’articolo 70 sono perseguite e giudicate dall’Istituto fede-
 
 rale della proprietà intellettuale conformemente alla legge federale sul diritto penale
-amministrativo20.
+amministrativo21.
 
-Capitolo 3: Commissione di ricorso e ricorso di diritto amministrativo
+Capitolo 3:22 Ricorso al Tribunale amministrativo federale
 Art. 74
+1 Contro le decisioni dell’autorità di sorveglianza e della Commissione arbitrale è
 
-Mezzi d’impugnazione
+ammissibile il ricorso al Tribunale amministrativo federale.
+2 I ricorsi contro le decisioni della Commissione arbitrale hanno effetto sospensivo
 
-1 Le decisioni dell’autorità di sorveglianza possono essere impugnate con ricorso
+soltanto se il giudice dell’istruzione del Tribunale amministrativo federale lo decide,
+d’ufficio o ad istanza di parte.
 
-alla Commissione di ricorso per la proprietà intellettuale.
-2 Contro le decisioni su ricorso della Commissione di ricorso per la proprietà intel-
-
-lettuale come pure contro le decisioni della Commissione arbitrale è dato il ricorso
-di diritto amministrativo al Tribunale federale.
-3 Sono applicabili le disposizioni della procedura amministrativa federale.
-
-18
 19
 20
+21
+22
 
 20
 
 RS 313.0
-RS 311.0
+RS 311.0. Ora: art. 69.
 RS 313.0
+Nuovo testo giusta il n. 19 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 Diritto d'autore – LF
 
 231.1
 
 Capitolo 4: Intervento dell’Amministrazione delle dogane
-Art. 7521
+Art. 7523
 
 Denuncia di invii sospetti
 
@@ -1455,7 +1460,7 @@ Domanda d’intervento
 
 ritenere imminente l’importazione o l’esportazione di prodotti la cui messa in circolazione viola la legislazione in vigore in Svizzera in materia di diritto d’autore o
 diritti di protezione affini può chiedere per scritto all’Amministrazione delle dogane
-di rifiutare lo svincolo di tali prodotti.22
+di rifiutare lo svincolo di tali prodotti.24
 2 Il richiedente fornisce all’Amministrazione delle dogane le indicazioni necessarie
 
 per decidere in merito alla richiesta. Egli le rimette in particolare una descrizione
@@ -1471,19 +1476,18 @@ delle dogane
 1 Se in seguito a una domanda d’intervento ai sensi dell’articolo 76 l’Amministra-
 
 zione delle dogane ha ragioni fondate di sospettare che l’importazione o l’esportazione di un prodotto viola la legislazione in vigore in Svizzera in materia di diritto
-d’autore o diritti di protezione affini, ne informa il richiedente.23
+d’autore o diritti di protezione affini, ne informa il richiedente.25
 2 L’Amministrazione delle dogane trattiene i prodotti in questione al massimo durante dieci giorni feriali dal momento della comunicazione al richiedente secondo il
-capoverso 1, per consentire a quest’ultimo di chiedere provvedimenti cautelari.24
+capoverso 1, per consentire a quest’ultimo di chiedere provvedimenti cautelari.26
 2bis In casi motivati l’Amministrazione delle dogane può trattenere i prodotti in que-
 
-stione durante altri dieci giorni feriali al massimo.25 2ter L’Amministrazione delle
-dogane può vincolare la ritenzione alla prestazione di un’adeguata cauzione da parte
+stione durante altri dieci giorni feriali al massimo.27
 
-21
-22
 23
 24
 25
+26
+27
 
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
 (RU 1995 1776 1777; FF 1994 IV 923).
@@ -1502,7 +1506,9 @@ Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
 
 Proprietà intellettuale
 
-del richiedente, nella misura in cui si debba temere un danno dovuto alla ritenzione.26
+2ter L’Amministrazione delle dogane può vincolare la ritenzione alla prestazione di
+un’adeguata cauzione da parte del richiedente, nella misura in cui si debba temere un
+danno dovuto alla ritenzione.28
 3 Il richiedente deve riparare il danno causato dalla ritenzione se i provvedimenti
 cautelari non sono stati ordinati oppure si sono rivelati infondati.
 
@@ -1520,12 +1526,12 @@ Abrogazione di leggi federali
 Sono abrogate:
 a.
 
-la legge federale del 7 dicembre 192227 concernente il diritto d’autore sulle
+la legge federale del 7 dicembre 192229 concernente il diritto d’autore sulle
 opere letterarie e artistiche;
 
 b.
 
-la legge federale del 25 settembre 194028 concernente la riscossione dei diritti d’autore.
+la legge federale del 25 settembre 194030 concernente la riscossione dei diritti d’autore.
 
 Capitolo 2: Disposizioni transitorie
 Art. 80
@@ -1547,12 +1553,10 @@ Contratti esistenti
 1 I contratti relativi ai diritti d’autore e ai diritti di protezione affini, conclusi prima
 
 dell’entrata in vigore della presente legge, come pure gli atti di disposizione effettuati in virtù di tali contratti, rimangono efficaci secondo le norme del diritto previgente.
-2 Salvo patto contrario, questi contratti non sono applicabili ai diritti introdotti dalla
 
-presente legge.
-26
-27
 28
+29
+30
 
 22
 
@@ -1563,14 +1567,17 @@ Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
 
 Diritto d'autore – LF
 
-Art. 82
-
 231.1
+
+2 Salvo patto contrario, questi contratti non sono applicabili ai diritti introdotti dalla
+
+presente legge.
+Art. 82
 
 Autorizzazioni per la gestione di diritti d’autore
 
 Le società di gestione di diritti d’autore ammesse ad esercitare la propria attività in
-virtù della legge federale del 25 settembre 194029 concernente la riscossione dei
+virtù della legge federale del 25 settembre 194031 concernente la riscossione dei
 diritti d’autore devono chiedere una nuova autorizzazione (art. 41) entro sei mesi
 dall’entrata in vigore della presente legge.
 Art. 83
@@ -1590,12 +1597,12 @@ Art. 84
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 199330
-Art. 74 cpv. 1: 1° gennaio 199431
+Data dell’entrata in vigore: 1° luglio 199332
+Art. 74 cpv. 1: 1° gennaio 199433
 
-29
-30
 31
+32
+33
 
 [CS 2 818]
 DCF del 26 apr. 1993 (RU 1993 1819)
