@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.4"
 title: "Jugendgesetz"
 lang: "fr"
-version: "2001-06-01"
-source: "https://www.lexfind.ch/tolv/95440/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/95442/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18878"
 format: "pdf"
 ---
@@ -15,16 +15,17 @@ format: "pdf"
 Loi
 en faveur de la jeunesse
 du 11 mai 2000
+______________________________________________________________
 
 Le Grand Conseil du canton du Valais,
 vu les articles 11 et 67 de la Constitution fédérale;
 vu l’article 18 de la Constitution cantonale;
 vu la Convention des Nations Unies relative aux droits de l’enfant
 du 20 novembre 1989;
-vu les dispositions en la matière du Code civil suisse et du Code pénal suisse;
+vu les dispositions en la matière du Code civil suisse et de la loi fédérale régissant la condition pénale des mineurs du 20 juin 2003;1
 vu la loi fédérale concernant l’encouragement des activités de jeunesse extrascolaires du 6 octobre 1989;
 vu l’ordonnance fédérale réglant le placement d’enfants du 19 octobre 1977;
-vu les articles 35 et 39 de la loi sur l’organisation des Conseils et les rapports
+vu les articles 35 et 39 de la loi sur l’organisation des Conseils et les rapport s
 entre les pouvoirs du 28 mars 1996;
 sur proposition du Conseil d’Etat,
 ordonne:
@@ -46,7 +47,7 @@ l’enfant incombe en premier lieu à ses parents.
 2
 Toute décision prise en vertu de la présente loi doit l’être dans l’intérêt supérieur de l’enfant, dans le respect des droits fondamentaux de toutes les personnes concernées et du principe de subsidiarité.
 3
-L’enfant a le droit d’exprimer librement son opinion sur toute question le
+L’enfant a le droit d’exp rimer librement son opinion sur toute question le
 concernant; son avis est pris en considération en tenant compte de son âge et
 de son degré de maturité.
 
@@ -256,11 +257,11 @@ b) saisir les autorités tutélaires des cas nécessitant leur intervention;
 c) procéder à l’audition de l’enfant.
 2
 Demeurent réservées les dispositions spéciales de droit fédéral et cantonal.
-Art. 20
+Art. 201
 Collaboration avec les autorités judiciaires
-L’office compétent collabore avec les tribunaux dans l’application des dispositions relatives aux enfants et peut être appelé à:
-a) collaborer avec le Tribunal des mineurs dans l’application des dispositions
-pénales (art. 82 à 99 CPS);
+L’office compétent collabore avec les tribunaux dans l’application des disp ositions relatives aux enfants et peut être appelé à:
+a) collaborer avec le Tribunal des mineurs dans l'application des dispositions
+pénales de la loi fédérale régissant la condition pénale des mineurs;
 
 850.4
 -6b) évaluer dans le cadre de procédure de mesures protectrices de l’union
@@ -715,6 +716,21 @@ Le Conseil d’Etat fixe la date de son entrée en vigueur.1
 Ainsi adopté en deuxième lecture au Grand Conseil, à Sion, le 11 mai 2000.
 Le président du Grand Conseil: Yves-Gérard Rebord
 Les secrétaires: Madeleine Mayor, Hans-Peter Constantin
-1
+Intitulé et modifi cations
 
-Entrée en vigueur le 1er juin 2001.
+Publication
+
+L en faveur de la jeunesse du 11 mai 2000
+1
+Modification du 14 septembre 2006: n. t.: préambule; art. 20
+a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+
+RO/VS 2000, 1
+
+Entrée en
+vigueur
+1.6.2001
+
+BO No 38/2006
+
+1.1.2007
