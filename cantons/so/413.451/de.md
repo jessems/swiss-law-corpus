@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.451"
 title: "Reglement über die Aufnahme in die Oberstufe der Volksschule"
 lang: "de"
-version: "1995-08-01"
-source: "https://www.lexfind.ch/tolv/79975/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/79978/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16146"
 format: "pdf"
 ---
@@ -12,10 +12,12 @@ format: "pdf"
 413.451
 Reglement über die Aufnahme in die
 Oberstufe der Volksschule
-Vf des Erziehungs-Departementes vom 21. Juni 1983
+Vf des Erziehungs-Departementes vom 21. Juni 1983 (Stand 1. Januar 2007)
 
-Das Erziehungs-Departement des Kantons Solothurn
-gestützt auf § 25 Absatz 1 und 3 des Volksschulgesetzes vom 14. Septem1
+1
+
+Das Erziehungs-Departement ) des Kantons Solothurn
+gestützt auf § 25 Absatz 1 und 3 des Volksschulgesetzes vom 14. Septem2
 ber 1969 )
 verfügt:
 
@@ -32,37 +34,44 @@ a) Verfahren mit Prüfung durch die aufnehmenden Schulen;
 b) Verfahren mit Prüfung durch die bisherigen Schulen.
 2
 Für den Übertritt nach der 2. Klasse der Oberschule und nach der 2. Klasse der Sekundarschule bleibt § 25 vorbehalten.
-§ 3.
-Gleiches Übertrittsverfahren
-Innerhalb eines Bezirksschulkreises gilt für alle Schularten der Oberstufe
-das gleiche Übertrittsverfahren. Dieses wird spätestens ein Jahr vor dem
-Übertritt von der Aufsichtsbehörde der Bezirksschule nach Anhörung der
-übrigen Aufsichtsbehörden im Schulkreis festgesetzt. Der Beschluss ist dem
+3
+
+§ 3. ) Gleiches Übertrittsverfahren
+1
+Innerhalb eines Bezirkschulkreises gilt für alle Schularten der Oberstufe
+das gleiche Übertrittsverfahren.
 2
-Departement für Bildung und Kultur ) zu melden.
+Dieses wird spätestens ein Jahr vor dem Übertritt von der Schulleitungskonferenz (alle Schulleitungen des Bezirkschulkreises) festgesetzt. Der
+Schulleitungskonferenz sitzt der zuständige Schulleiter der Bezirkschule
+bzw. der Gesamtschulleiter vor.
+3
+Der Beschluss ist der kantonalen Aufsichtsbehörde zu melden.
 § 4.
 Orientierung der Eltern
 In Sprechstunden orientiert der bisherige Lehrer die Eltern über Leistung
 und Persönlichkeitsmerkmale ihres Kindes und über die voraussichtliche
 Empfehlung für die zu besuchende Schulart der Oberstufe.
-§ 5.
-Anmeldung
-Im Anschluss an die Orientierung melden die Eltern innerhalb der gesetzten Frist das Kind für eine Schulart der Oberstufe an, ebenso geben die
 
 ________________
 1
 
 )
 )
+)
 
 2
+3
 
+heute Departement für Bildung und Kultur.
 BGS 413.111.
-neue Departementsbezeichnung ab 1. August 2000.
+§ 3 Fassung vom 13. November 2006.
 
 1
 
 413.451
+§ 5.
+Anmeldung
+Im Anschluss an die Orientierung melden die Eltern innerhalb der gesetzten Frist das Kind für eine Schulart der Oberstufe an, ebenso geben die
 Eltern eine Mitteilung ab, die einen Wechsel innerhalb der Oberstufe
 wünschen. Die Anmeldung kann über den bisherigen Lehrer erfolgen.
 § 6.
@@ -73,61 +82,70 @@ Die Zuteilung zu einer Schulart der Oberstufe der Volksschule richtet sich:
 a) nach dem Ergebnis der Prüfungen;
 b) nach der Jahresleistung des Schülers beim bisherigen Lehrer;
 c) nach der Beurteilung der Persönlichkeit des Schülers durch den bisherigen Lehrer.
-§ 7.
-b) Zuständigkeit
+1
+
+§ 7. ) b) Zuständigkeiten
 1
 Der Entscheid über die provisorische und über die definitive Aufnahme in
-eine der Schularten der Oberstufe obliegt der Aufsichtsbehörde der aufnehmenden Schule.
+eine der Schularten der Oberstufe obliegt der Schulleitungskonferenz des
+Bezirksschulkreises.
 2
-Die Behörde stützt sich dabei auf die Anträge der bisherigen Lehrer und
-1
-der Lehrer der aufnehmenden Schule. ) Stimmen die Anträge nicht überein, so lädt der Präsident der Aufsichtsbehörde der aufnehmenden Schule
-zu einer Bereinigungskonferenz ein.
+Die Schulleitungskonferenz stützt sich dabei auf die Anträge der bisherigen Lehrer und der Lehrer der aufnehmenden Schule.
 3
+Stimmen die Anträge nicht überein, so lädt die zuständige Schulleitung
+der Bezirkschule zu einer Bereinigungskonferenz ein.
+4
 In begründeten Ausnahmefällen kann sie empfohlene Schüler aufnehmen, auch wenn die Übertrittsbedingungen nicht erfüllt sind.
-§ 8.
-Auflage der Arbeiten
-Möglichst bald, nachdem die zuständige Aufsichtsbehörde die Zuteilung
+2
+
+§ 8. ) Auflage der Arbeiten
+1
+Innert Wochenfrist, nachdem die Schulleitungskonferenz die Zuteilung
 beschlossen hat, sind die massgeblichen Arbeiten der abgewiesenen Schüler während einer angemessenen Zeit zur Einsichtnahme durch die Eltern
-aufzulegen. Während der Zeit der Einsichtnahme sind zugegen:
-a) bei Verfahren mit Prüfung durch die aufnehmenden Schulen die Präsidenten der aufnehmenden Behörden und eine Delegation der prüfenden Lehrer;
+aufzulegen.
+2
+Während der Zeit der Einsichtnahme sind zugegen:
+a) bei Verfahren mit Prüfung durch die aufnehmenden Schulen die zuständige Schulleitung der Bezirkschule und eine Delegation der prüfenden Lehrer;
 b) bei Verfahren mit Prüfung durch die bisherigen Schulen die prüfenden
-Lehrer und die Präsidenten der für sie zuständigen Aufsichtsbehörden.
+Lehrer und die für sie zuständige Schulleitung der Primarschule.
 § 9.
 Zeitpunkt
 Das Übertrittsverfahren (Nachprüfungen vorbehalten) muss fünf Wochen
 vor Ende des Schuljahres abgeschlossen sein.
-§ 10. Verhältnis zur Schulschlussprüfung
-Für Primarschüler gilt das Übertrittsverfahren gleichzeitig als schriftliche
-Prüfung am Schluss des Schuljahres im Sinn von § 25 Absatz 1 des Volks2
-schulgesetzes vom 14. September 1969 ).
+3
+
+§ 10. ... )
 
 ________________
 1
 
 )
 )
+)
+
+2
+3
 
 2
 
-2
-
-§ 7 Abs. 2 Satz 1 Fassung vom 10. Januar 1995; GS 93, 456.
-BGS 413.111.
+§ 7 Fassung vom 13. November 2006.
+§ 8 Fassung vom 13. November 2006.
+§ 10 aufgehoben am 13. November 2006.
 
 413.451
 2. Übertritt in die erste Klasse der Oberstufe
 mit Prüfung durch die aufnehmenden Schulen
 § 11. Mindestpunktzahl und Grenzzone
 1
-Die Aufsichtsbehörden setzen fest:
+1
+Die Schulleitungskonferenz des Bezirkschulkreises setzt fest: )
 a) die Mindestpunktzahl, mit der die Prüfung bestanden und der Schüler
 aufgenommen wird;
 b) die Grenzzone, innerhalb der ein Schüler, der die Prüfung zwar nicht
 bestanden hat, aufgenommen wird, weil ihn der bisherige Lehrer für
 die entsprechende Schulart empfiehlt.
 2
-Die prüfenden Lehrer stellen Antrag über Mindestpunktzahl und Grenz1
+Die prüfenden Lehrer stellen Antrag über Mindestpunktzahl und Grenz2
 zone. )
 § 12.
 
@@ -135,29 +153,45 @@ Empfehlung
 a) Grundsatz
 Die Primarlehrer arbeiten für jeden Schüler eine Empfehlung über die
 Zuteilung in die einzelnen Schularten der Oberstufe aus.
-§ 13. b) Junglehrer
-Junglehrer legen die Empfehlung in Zusammenarbeit mit ihrem Betreuer
-fest.
+3
+
+§ 13. ) b) Junglehrer
+Lehrer in der Berufseinführungsphase legen die Empfehlung in Zusammenarbeit mit erfahrenen Lehrern des Bezirksschulkreises fest.
 § 14. c) Wortlaut
 Die Empfehlung lautet wahlweise:
 a) für die Bezirksschule geeignet;
 b) für die Sekundarschule geeignet;
 c) für die Oberschule geeignet.
-§ 15. d) Übergabe
-Der Lehrer übergibt die Liste mit den Empfehlungen vor Beginn der Aufnahmeprüfung verschlossen dem Präsidenten der für ihn zuständigen
-Aufsichtsbehörde. Dieser leitet sie, sobald die Aufnahmeprüfung durchgeführt ist und die Korrektur und Bewertung abgeschlossen sind, an den
-Vorsitzenden der an der Aufnahmeprüfung beteiligten Lehrer weiter.
+4
+
+§ 15. ) d) Übergabe
+Der Lehrer übergibt die Liste mit den Empfehlungen vor Beginn der Aufnahmeprüfung verschlossen der zuständigen Schulleitung der Bezirkschule
+bzw. dem Gesamtleiter.
+2
+Dieser leitet sie, sobald die Aufnahmeprüfung durchgeführt ist und die
+Korrektur und Bewertung abgeschlossen sind, an den Vorsitzenden der an
+der Aufnahmeprüfung beteiligten Lehrer weiter.
+1
+
 § 16. Mindestanforderungen für bestimmte Schülerkategorien
 Schüler der Oberschule und der Sekundarschule müssen die Mindestpunktzahl erreichen.
 § 17. Prüfungsanforderungen
 Die Prüfungsanforderungen richten sich nach dem Bildungsplan der letzten vorangehenden Klasse der Primarschule.
-
 ________________
 1
 
 )
+)
+)
+4
+)
+2
+3
 
+§ 11 Absatz 1 Ingress Fassung vom 13. November 2006.
 § 11 Abs. 2 Fassung vom 10. Januar 1995; GS 93, 456.
+§ 13 Fassung vom 13. November 2006.
+§ 15 Fassung vom 13. November 2006.
 
 3
 
@@ -196,11 +230,13 @@ mit Prüfung durch die bisherigen Schulen
 Erarbeitung der Anträge
 a) durch Primarlehrer
 Die Primarlehrer innerhalb eines Bezirksschulkreises erarbeiten ihre Anträge unter anderem gestützt auf klassenübergreifende Prüfungen.
-§ 23. b) durch Junglehrer
-Junglehrer legen ihren Antrag überdies in Zusammenarbeit mit dem Betreuer fest.
+2
+
+§ 23. ) b) durch Junglehrer
+Lehrer in der Berufseinführungsphase legen die Empfehlung in Zusammenarbeit mit erfahrenen Lehrern des Bezirkschulkreises fest.
 § 24. c) durch Lehrer der Oberschule und der Sekundarschule
 Die Lehrer der Oberschule und der Sekundarschule stellen Antrag gestützt
-auf die Jahresleistung des Schülers und auf die Beurteilung der Persönlich2
+auf die Jahresleistung des Schülers und auf die Beurteilung der Persönlich3
 keit des Schülers. )
 
 ________________
@@ -208,12 +244,15 @@ ________________
 
 )
 )
+)
 
 2
+3
 
 4
 
 § 18 Fassung vom 10. Januar 1995; GS 93, 456.
+§ 23 Fassung vom 13. November 2006.
 § 24 Fassung vom 10. Januar 1995.
 
 413.451
@@ -227,7 +266,8 @@ nach der zweiten Klasse der Oberschule in die zweite Klasse der Sekundarschule, 
 zweite Klasse der Bezirksschule übertreten.
 2
 Fehlt die entsprechende Empfehlung, so ist vor einer Aufnahme in die
-höhere Schulart eine Prüfung in den Fächern Deutsch, Französisch, Arithmetik und Geometrie zu bestehen.
+höhere Schulart eine Prüfung in den Fächern Deutsche Sprache, Fremd1
+sprachen und Mathematik zu bestehen. )
 
 5. Form der Aufnahme
 a) Provisorische Aufnahme
@@ -236,13 +276,15 @@ a) Provisorische Aufnahme
 Die Aufnahmen in die Bezirksschule und in die Sekundarschule erfolgen
 provisorisch für ein Semester.
 2
-In Ausnahmefällen kann die Aufsichtsbehörde die Probezeit bis zum Ende
-des Schuljahres verlängern.
-§ 27. Nachträgliche Umteilung
-Der Lehrer kann im Einverständnis mit den Eltern der zuständigen Aufsichtsbehörde Schüler, die offensichtlich falsch zugeteilt worden sind, bis
-zum Ende des ersten Quartals zur Umteilung in eine andere Schulart der
-1
-Oberstufe empfehlen. )
+In Ausnahmefällen kann die zuständige Schulleitung die Probezeit bis
+2
+zum Ende des Schuljahres verlängern. )
+3
+
+§ 27. ) Nachträgliche Umteilung
+Der Lehrer kann im Einverständnis mit den Eltern der zuständigen Schulleitung Schüler, die offensichtlich falsch zugeteilt worden sind, bis zum Ende
+des ersten Quartals zur Umteilung in eine andere Schulart der Oberstufe
+empfehlen.
 
 b) Definitive Aufnahme
 § 28.
@@ -254,20 +296,29 @@ In die Bezirksschule wird nach Ablauf der Probezeit definitiv aufgenommen, wer d
 1
 Bezirksschüler, die nach Ablauf der Probezeit nicht definitiv aufgenommen werden können, treten in die Sekundarschule über. Die Aufnahme
 erfolgt definitiv.
-2
-In Härtefällen (wie Schulwechsel, Krankheit, schwierige familiäre Verhältnisse, Fremdsprachigkeit) kann die Aufsichtsbehörde zugunsten des
 ________________
 1
 
 )
+)
+)
 
-§ 27 Fassung vom 10. Januar 1995; GS 93, 456.
+2
+3
+
+§ 25 Absatz 2 Fassung vom 13. November 2006.
+§ 26 Absatz 2 Fassung vom 13. November 2006.
+§ 27 Fassung vom 13. November 2006.
 
 5
 
 413.451
-Schülers abweichende Regelungen treffen. Insbesondere kann sie die
-Probezeit um ein Semester verlängern.
+2
+
+In Härtefällen (wie Schulwechsel, Krankheit, schwierige familiäre Verhältnisse, Fremdsprachigkeit) kann die zuständige Schulleitung der Bezirksschule zugunsten des Schülers abweichende Regelungen treffen,
+1
+insbesondere die Probezeit um ein Semester verlängern. )
+
 § 30.
 
 Sekundarschule
@@ -277,28 +328,30 @@ In die Sekundarschule wird nach Ablauf der Probezeit definitiv aufgenommen, wer 
 1
 Sekundarschüler, die nach Ablauf der Probezeit nicht definitiv aufgenommen werden können, treten in die Oberschule über.
 2
-In Härtefällen (wie Schulwechsel, Krankheit, schwierige familiäre Verhältnisse, Fremdsprachigkeit) kann die Aufsichtsbehörde zugunsten des
-Schülers abweichende Regelungen treffen. Insbesondere kann sie die
-Probezeit um ein Semester verlängern.
-1
+In Härtefällen (wie Schulwechsel, Krankheit, schwierige familiäre Verhältnisse, Fremdsprachigkeit) kann die zuständige Schulleitung der Sekundarschule zugunsten des Schülers abweichende Regelungen treffen, insbe2
+sondere die Probezeit um ein Semester verlängern. )
+3
 
-§ 32. ) Benachrichtigung von Inspektor und Aufsichtsbehörde
+§ 32. ) Benachrichtigung der Schulleitung
 1
-Der Lehrer teilt der für ihn zuständigen Aufsichtsbehörde mit, bei welchen Schülern die definitive Aufnahme fraglich erscheint.
+Der Lehrer teilt der für ihn zuständigen Schulleitung mit, bei welchen
+Schülern die definitive Aufnahme fraglich erscheint.
 2
-Diese Meldung hat so frühzeitig zu erfolgen, dass sich die Aufsichtsbehörde über die betreffenden Schüler ein Urteil bilden kann.
+Diese Meldung hat so frühzeitig zu erfolgen, dass sich die Schulleitung
+über die betreffenden Schüler ein Urteil bilden kann.
 
 6. Mitteilung des Entscheides und Rechtsmittel
 1
 
-§ 33. Die Aufsichtsbehörde hat ihren Entscheid den Eltern schriftlich
-mitzuteilen.
+§ 33.
+Die Schulleitungskonferenz des Bezirkschulkreises hat ihren Ent4
+scheid den Eltern schriftlich mitzuteilen. )
 2
 Bei Abweisung hat die Mitteilung auch die Rechtsmittelbelehrung und,
 sofern die aufnehmende Schule eine Prüfung durchgeführt hat, die erreichte Punktzahl und die erforderliche Mindestpunktzahl zu enthalten.
 § 34. Rechtsmittel
 Gegen Verfügungen auf Grund dieses Reglementes kann innert 10 Tagen
-2
+5
 schriftlich und begründet beim Departement für Bildung und Kultur )
 Beschwerde eingereicht werden.
 
@@ -307,12 +360,20 @@ ________________
 
 )
 )
-
+)
+4
+)
+5
+)
 2
+3
 
 6
 
-§ 32 Fassung vom 10. Januar 1995; GS 93, 456.
+§ 29 Absatz 2 Fassung vom 13. November 2006.
+§ 31 Absatz 2 Fassung vom 13. November 2006.
+§ 32 Fassung vom 13. November 2006.
+§ 33 Absatz 1 Fassung vom 13. November 2006.
 neue Departementsbezeichnung ab 1. August 2000.
 
 413.451
@@ -335,6 +396,7 @@ ________________
 
 GS 85, 978.
 Inkrafttreten der Änderungen vom:
-- 10. Januar 1995 am 1. August 1995.
+- 10. Januar 1995 am 1. August 1995;
+- 13. November 2006 am 1. Januar 2007.
 
 7
