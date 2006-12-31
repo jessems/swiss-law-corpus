@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "631.131"
-title: "Verordnung über den Bezug der Steuerforderungen für das Jahr 2006"
+title: "Verordnung über den Bezug der Steuerforderungen für das Jahr 2007"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/27259/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/27261/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5892"
 format: "pdf"
 ---
 
 631.131
 Verordnung
-vom 15. Dezember 2005
+vom 15. Dezember 2006
 
-über den Bezug der Steuerforderungen für das Jahr 2006
+über den Bezug der Steuerforderungen für das Jahr 2007
 
 Die Finanzdirektion
 gestützt auf die Artikel 201 ff. des Gesetzes vom 6. Juni 2000 über die
@@ -30,7 +30,7 @@ Bedingungen, unter denen auf die Berechnung eines Zinses aus
 Billigkeitsgründen oder zur Vermeidung unnötiger Umtriebe verzichtet
 wird.
 Demzufolge sind diese Zinssätze und Bedingungen für das Kalenderjahr
-2006 festzusetzen.
+2007 festzusetzen.
 
 verordnet:
 Art. 1
@@ -45,7 +45,7 @@ mittleren Verfalltage angewandt.
 
 1
 
-Bezug der Steuerforderungen für das Jahr 2006 – V
+Bezug der Steuerforderungen für das Jahr 2007 – V
 
 631.131
 
@@ -56,13 +56,14 @@ voraussichtliche Vergütungszins, der der steuerpflichtigen Person bei
 Bezahlung des Gesamtbetrages der Akontozahlungen in einer einzigen
 Überweisung angeboten wird, mit einem provisorischen Satz berechnet.
 Die Berichtigung erfolgt bei der Schlussabrechnung.
+
 Art. 3
 Vergütungszins für zu viel bezahlte Beträge
 Der Zinssatz des Vergütungszinses, der für zu viel bezahlte Beträge
 gutgeschrieben wird, beträgt 3,5 %.
 Art. 4
 Ausgleichszins
-Der Zinssatz des Ausgleichzinses beträgt 2,0 %.
+Der Zinssatz des Ausgleichszinses beträgt 2,0 %.
 Art. 5
 Zeitliche Begrenzung
 1 Wenn der mittlere Verfalltag für die Entrichtung der Akontozahlungen
@@ -80,8 +81,8 @@ erfolgt.
 Art. 6
 Betragsmässige Begrenzung
 1 Die Zinsen auf den nicht periodischen Steuern werden nicht verbucht,
-wenn die Verzugs- und Vergütungszinsen insgesamt nicht mehr als 10
-Franken betragen.
+wenn die Verzugs- und Vergütungszinsen insgesamt nicht mehr als
+10 Franken betragen.
 2 Die Vergütungszinsen auf den Akontozahlungen der Steuern des
 Steuerjahres, die im Voraus bezahlt werden, werden berücksichtigt, wenn
 sie mehr als 10 Franken betragen oder mindestens dem bei der
@@ -92,12 +93,12 @@ Verfalltages der Fakturierung der Akontozahlungen verbucht.
 verbucht wurden, werden alle Zinsen auf den Steuern des Steuerjahres
 2
 
-Bezug der Steuerforderungen für das Jahr 2006 – V
+Bezug der Steuerforderungen für das Jahr 2007 – V
 
 631.131
 
-zusammengezogen. Übersteigt der kumulierte Betrag den Wert von 10
-Franken, so werden diese Zinsen auf das Eröffnungsdatum der
+zusammengezogen. Übersteigt der kumulierte Betrag den Wert von
+10 Franken, so werden diese Zinsen auf das Eröffnungsdatum der
 Abrechnung verbucht.
 4 Beträgt nach Anrechnung eines möglichen Verzugs-, Vergütungs- oder
 Ausgleichszinses der Saldo zugunsten des Kantons oder der
@@ -105,6 +106,6 @@ steuerpflichtigen Person nicht mehr als 10 Franken, so erfolgt weder ein
 Bezug noch eine Rückerstattung dieses Betrages.
 Art. 7
 Schlussbestimmung
-Diese Verordnung gilt für das Kalenderjahr 2006.
+Diese Verordnung gilt für das Kalenderjahr 2007.
 
 3
