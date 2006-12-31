@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/468"
 title: "Verordnung vom 31. Oktober 2001 über die Überwachung des Post- und Fernmeldeverkehrs (VÜPF)"
 short: "VÜPF"
 lang: "de"
-version: "2004-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/468/20040801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-468-20040801-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/468/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-468-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Post- und Fernmeldeverkehrs
 780.11
 
 (VÜPF)
-vom 31. Oktober 2001 (Stand am 13. Juli 2004)
+vom 31. Oktober 2001 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 17 des Bundesgesetzes vom 6. Oktober 20001 betreffend die
@@ -392,8 +392,7 @@ den Zustellungsstand der Postsendungen;
 
 c.
 
-die Lieferung folgender Verkehrs- und Rechnungsdaten (rückwirkende
-Überwachung):
+die Lieferung folgender Verkehrs- und Rechnungsdaten (rückwirkende Überwachung):
 1. für Postsendungen mit Zustellnachweis: die Empfängerin oder den
 Empfänger, die Absenderin oder den Absender und die Art der Postsendung sowie, wenn die Information verfügbar ist, den Zustellungsstand
 der Postsendung,
@@ -1049,12 +1048,13 @@ Rechnung für die gesamten erbrachten Dienstleistungen.
 2 Die Anbieterinnen von Post- oder Fernmeldediensten übermitteln dem Dienst ihre
 
 Abrechnungen spätestens zwei Monate nach Abschluss der Überwachung.
-Art. 32
+Art. 329
 
 Rechtsschutz
 
-Verfügungen des Dienstes über den Vollzug dieser Verordnung können mit
-Beschwerde bei der Rekurskommission UVEK angefochten werden.
+Gegen Verfügungen des Dienstes über den Vollzug dieser Verordnung kann nach
+den allgemeinen Bestimmungen über die Bundesrechtspflege Beschwerde geführt
+werden.
 
 9. Abschnitt: Schlussbestimmungen
 Art. 33
@@ -1083,37 +1083,42 @@ Absatz 2 erwähnt sind;
 
 e.
 
-...9
+...10
 
-1bis Der Dienst regelt durch Richtlinien die technischen und administrativen Einzelheiten der einzelnen Überwachungstypen.10
+1bis Der Dienst regelt durch Richtlinien die technischen und administrativen Einzel-
+
+heiten der einzelnen Überwachungstypen.11
 2 Er legt Form und Inhalt folgender Formulare fest:
 
 9
+
 10
+11
 
 16
 
 a.
 
-die durch die anordnende Behörde zu verwendenden Formulare, um die
-Überwachungsanordnung beim Dienst einzureichen;
+die durch die anordnende Behörde zu verwendenden Formulare, um die Überwachungsanordnung beim Dienst einzureichen;
 
 b.
 
 die durch den Dienst zu verwendenden Formulare, um die Anbieterinnen
 von Post- oder Fernmeldediensten mit der Durchführung der Überwachungsanordnung zu beauftragen;
 
-c.
-
-die durch die Behörden nach Artikel 14 Absatz 2 BÜPF zu verwendenden
-Formulare, um vom Dienst die Auskünfte nach den Artikeln 22 und 27 einzuholen.
-
+Fassung gemäss Ziff. II 77 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
 Aufgehoben durch Ziff. I der V vom 12. März 2004 (AS 2004 1431).
 Eingefügt durch Ziff. I der V vom 12. März 2004 (AS 2004 1431).
 
 Post- und Fernmeldeverkehr - V
 
+c.
+
 780.11
+
+die durch die Behörden nach Artikel 14 Absatz 2 BÜPF zu verwendenden
+Formulare, um vom Dienst die Auskünfte nach den Artikeln 22 und 27 einzuholen.
 
 3 Das Departement räumt den Anbieterinnen von Post- und Fernmeldediensten beim
 
@@ -1122,13 +1127,13 @@ Art. 34
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 1. Dezember 199711 über den Dienst für die Überwachung des
+Die Verordnung vom 1. Dezember 199712 über den Dienst für die Überwachung des
 Post- und Fernmeldeverkehrs wird aufgehoben.
 Art. 35
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 6. Oktober 199712 über Fernmeldedienste wird wie folgt
+Die Verordnung vom 6. Oktober 199713 über Fernmeldedienste wird wie folgt
 geändert:
 Art. 50 Abs. 1
 ...
@@ -1158,15 +1163,11 @@ von Anbieterinnen, die diese Daten schon zwischen dem 1. April 2003 und dem
 1. April 2004 nach den neuen Anforderungen übertragen, angemessen erhöhen; die
 Mehrkosten werden nicht auf die anordnenden Behörden überwälzt. Es kann mit
 einer Anbieterin einen späteren Beginn der Datenübertragung vereinbaren. Dieser
-richtet sich nach den technischen Möglichkeiten der Anbieterin und kann spätestens
-auf den Zeitpunkt der Aufhebung der regionalen Dienststellen festgelegt werden.13
-11
 12
 13
 
 [AS 1997 3022]
 [AS 1997 2833, 2000 1044. AS 2001 2759 Art. 83]
-Fassung gemäss Ziff. I der V vom 12. März 2004 (AS 2004 1431).
 
 17
 
@@ -1174,13 +1175,15 @@ Fassung gemäss Ziff. I der V vom 12. März 2004 (AS 2004 1431).
 
 Überwachung
 
+richtet sich nach den technischen Möglichkeiten der Anbieterin und kann spätestens
+auf den Zeitpunkt der Aufhebung der regionalen Dienststellen festgelegt werden.14
 5 Die Internet-Anbieterinnen übertragen vom 1. April 2003 an die Daten aus jeder
 
 Überwachung dem Dienst. Vorher müssen sie die Auskünfte nach Artikel 14 BÜPF
 erteilen und vorhandene Verkehrsdaten des E-Mail-Verkehrs übermitteln.
-6 ...14
+6 ...15
 
-Art. 36a15
+Art. 36a16
 
 Übergangsbestimmung zur Änderung vom 23. Juni 2004
 
@@ -1196,9 +1199,11 @@ Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
 14
 15
+16
 
 18
 
+Fassung gemäss Ziff. I der V vom 12. März 2004 (AS 2004 1431).
 Aufgehoben durch Art. 7 der V vom 7. April 2004 über die Gebühren und
 Entschädigungen für die Überwachung des Post- und Fernmeldeverkehrs (SR 780.115.1).
 Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
@@ -1207,9 +1212,9 @@ Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
 Post- und Fernmeldeverkehr - V
 
 780.11
-Anhang16
+Anhang17
 
-16
+17
 
 Aufgehoben durch Art. 7 der V vom 7. April 2004 über die Gebühren und
 Entschädigungen für die Überwachung des Post- und Fernmeldeverkehrs (SR 780.115.1).
