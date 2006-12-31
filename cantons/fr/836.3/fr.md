@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "836.3"
 title: "Gesetz über die Mutterschaftsbeiträge"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/24054/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/24055/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5414"
 format: "pdf"
 ---
@@ -74,8 +74,8 @@ la limite de revenu applicable et le revenu déterminant.
 Art. 7
 Exercice du droit
 1 Peuvent exercer le droit à l’allocation de maternité l’ayant droit ou son
-représentant légal, son conjoint ainsi que le tiers ou l’autorité désignés à
-l’article 10.
+représentant légal, son conjoint ou sa partenaire enregistrée ainsi que le
+tiers ou l’autorité désignés à l’article 10.
 2 Pour faire valoir ce droit, le requérant doit remettre une formule de
 demande dûment remplie à l’organe d’application désigné à l’article 13.
 Art. 8
@@ -93,6 +93,7 @@ Allocations de maternité – L
 
 Il est tenu de communiquer immédiatement à cet organe toute
 modification de nature à influencer le droit aux prestations.
+
 Art. 9
 Versement de l’allocation
 L’allocation de maternité est versée, en général, à l’ayant droit à la fin de
