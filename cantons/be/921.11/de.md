@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "921.11"
 title: "Kantonales Waldgesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/100614/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/100642/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19623"
 format: "pdf"
 ---
@@ -618,8 +618,8 @@ Betriebsberatung, Ausbildung, Versuchstätigkeit, Öffentlichkeitsarbeit und Abs
 
 7. Strafbestimmungen
 Art. 46
-Haft und Busse
-1 Mit Haft oder Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich
+Busse [Fassung vom 14. 12. 2004]
+1 Mit Busse [Fassung vom 14. 12. 2004] bis zu 20 000 Franken wird bestraft, wer vorsätzlich
 
 a
 
@@ -772,7 +772,9 @@ einen neuen Betriebsplan ersetzt werden.
 Art. 56
 Änderung eines Erlasses
 Das Gesetz vom 4. März 1973 über den Strassenverkehr und die Besteuerung der Strassenfahrzeuge
-wird wie folgt geändert: [BSG 761.11]
+wird wie folgt geändert: [ [Aufgehoben durch Kantonales Strassenverkehrsgesetz vom 27. 3. 2006, BSG
+761.11]]
+
 Art. 57
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
@@ -795,7 +797,9 @@ Vom Eidgenössischen Departement des Innern genehmigt am 8. Oktober 1997
 Anhang
 5.5.1997 G
 BAG 97–134, in Kraft am 1. 1. 1998
-Änderung
+Änderungen
+14.12.2004 G
+über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
 14.6.2005 G
 über die Berufsbildung, die Weiterbildung und die Berufsberatung, BAG 05–142 (Art. 61), in Kraft am 1. 1.
 2006
