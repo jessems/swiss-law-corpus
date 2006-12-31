@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/44"
 title: "Verordnung vom 7. Dezember 1998 über Flächen- und Verarbeitungsbeiträge im Ackerbau (Ackerbaubeitragsverordnung, ABBV)"
 short: "ABBV"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20060401-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über Flächen- und Verarbeitungsbeiträge im Ackerbau
 (Ackerbaubeitragsverordnung, ABBV)
-vom 7. Dezember 1998 (Stand am 21. März 2006)
+vom 7. Dezember 1998 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 177 Absatz 1 und 180 Absatz 3 des Landwirtschaftsgesetzes
@@ -476,7 +476,8 @@ Gesuche
 
 1 Gesuche um Anerkennung als Pilot- oder Demonstrationsanlage müssen spätestens
 
-vier Monate vor Beginn der Geltendmachung des Beitrages beim Bundesamt eingereicht werden.
+bis zum 1. Februar des Jahres, in dem die Beiträge geltend gemacht werden, beim
+Bundesamt eingereicht werden.31
 2 Gesuche um Beiträge nach Artikel 9 Absatz 1 und Artikel 10 Absatz 4 müssen bis
 
 spätestens vier Monate nach der Verarbeitung der Ölsaaten bei der beauftragten
@@ -489,9 +490,32 @@ werden.
 4 Ist ein Gesuch unvollständig oder nicht korrekt ausgefüllt, so räumt die zuständige
 
 Behörde eine Nachfrist von drei Arbeitstagen zur Verbesserung ein.
-5 Mit Telefax übermittelte Gesuche sind zulässig, sofern das Original am darauffol-
+5 Per Telefax oder Internet übermittelte Gesuche sind zulässig, sofern das Original
 
-genden Werktag nachgereicht wird. Massgebend ist der Poststempel oder der Eingangsvermerk bei persönlicher Übergabe.
+am der Einreichungsfrist folgenden Werktag nachgereicht wird. Als Zeitpunkt des
+Eingangs der Telefax- oder der Internet-Eingabe gilt der Aufdruck der Übermittlungszeit auf dem Fax bzw. die Eingangszeit der Interneteingabe. Massgebend für
+die Nachreichung ist der Poststempel oder der Eingangsvermerk bei persönlicher
+Übergabe.32
+
+29
+30
+31
+32
+
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Juli 2005
+(AS 2004 5471).
+Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2507).
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4829).
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4829).
+
+7
+
+910.17
+
+Landwirtschaft
 
 3. Kapitel: Verwaltungssanktionen und Eröffnung von Verfügungen
 Art. 14
@@ -502,21 +526,8 @@ Kürzung und Verweigerung der Beiträge
 
 Gesuchstellerin:
 a.
-29
-30
 
 vorsätzlich oder fahrlässig falsche Angaben macht;
-
-Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Juli 2005
-(AS 2004 5471).
-Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2507).
-
-7
-
-910.17
-
-Landwirtschaft
 
 b.
 
@@ -539,7 +550,7 @@ festgestellt werden.
 2 Bei vorsätzlicher oder wiederholter Verletzung von Vorschriften können die Kan-
 
 tone die Gewährung von Beiträgen für zwei bis höchstens fünf Jahre verweigern.
-Art. 1531
+Art. 1533
 
 Eröffnung von Verfügungen
 
@@ -547,7 +558,7 @@ Eröffnung von Verfügungen
 2 Die Kantone eröffnen dem Bundesamt die Beschwerdeentscheide.
 
 4. Kapitel: Schlussbestimmungen
-Art. 1632
+Art. 1634
 
 Vollzug
 
@@ -557,16 +568,15 @@ beauftragte Organisation zuständig sind.
 2 Das Bundesamt beaufsichtigt den Vollzug durch die Kantone und die beauftragte
 
 Organisation.
-Art. 1733
+Art. 1735
 Art. 18
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
-
-31
-32
 33
+34
+35
 
 8
 
