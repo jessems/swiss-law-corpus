@@ -3,161 +3,212 @@ jurisdiction: "SG"
 number: "871.15"
 title: "Verordnung über die Entschädigungen für Feuerwehrdienst im regionalen Stützpunkt"
 lang: "de"
-version: "1992-01-01"
-source: "https://www.lexfind.ch/tolv/75523/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/185153/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15046"
 format: "pdf"
 ---
+
+Gesetzessammlung des Kantons St.Gallen
 
 871.15
 
 Verordnung
 über die Entschädigungen für Feuerwehrdienst im regionalen
 Stützpunkt
-vom 19. November 1991 1
-Landammann und Regierungsrat des Kantons St.Gallen
-erlassen
-in Ausführung von Art. 33bis des Gesetzes über den Feuerschutz vom 18. Juni
-19692 und Art. 57h der Vollzugsverordnung zum Gesetz über den
-Feuerschutz vom 9. Dezember 19693
-als Verordnung:
+vom 21. November 2006 (Stand 1. Januar 2007)
+
+Die Regierung des Kantons St.Gallen
+erlässt
+gestützt auf Art. 33bis des Gesetzes über den Feuerschutz vom 18. Juni 19681
+als Verordnung:2
+Art. 1
 
 Geltungsbereich
-Art. 1.
-1 Diese Verordnung regelt die Entschädigungen für Feuerwehrdienst im
-regionalen Stützpunkt an:
-a) Kader;
-b) Spezialisten;
-c) Mannschaft.
+
+Diese Verordnung regelt die Entschädigungen an Kader, Spezialisten und Angehörige der Feuerwehr für Feuerwehrdienst im von der Regierung bezeichneten regionalen Stützpunkt.
+1
+
+Art. 2
+
 Entschädigung
 a) Anspruch
-Art. 2.
-1 Anspruch auf Entschädigung hat, wer in eine Gemeinde- oder
-Betriebsfeuerwehr der Stützpunktregion eingeteilt ist und dem regionalen
-Stützpunkt angehört.
-2 Entschädigungen werden ausgerichtet für:
+
+Anspruch auf Entschädigung hat, wer in eine Orts- oder Betriebsfeuerwehr der
+Stützpunktregion eingeteilt ist und dem regionalen Stützpunkt angehört.
+1
+
+Entschädigungen werden ausgerichtet für:
 a) Teilnahme an Einsätzen und Übungen;
-b) Pikettdienst;
-c) Teilnahme an Aus- und Weiterbildungskursen.
+b) Teilnahme an Aus- und Weiterbildungskursen.
+2
+
+Art. 3
+
 b) Festlegung
-Art. 3.
-1 Die Stützpunktgemeinde legt die Entschädigungen unter Berücksichtigung
-der Höchstansätze dieser Verordnung fest.
+
+Die Stützpunktgemeinde legt die Entschädigungen unter Berücksichtigung der
+Höchstansätze nach diesem Erlass fest.
+1
+
+1
+2
+
+sGS 871.1.
+In Vollzug ab 1. Januar 2007.
+
+nGS 42–26
+
+871.15
+Art. 4
+
 Höchstansätze
 a) Sold
-Art. 4.
-1
-Die Höchstansätze des Soldes betragen ungeachtet von Grad und Funktion
-für:
-Fr.
 
+Die Höchstansätze des Soldes betragen ungeachtet von Grad und Funktion für:
 a) Übung:
-1.
-je Stunde
-2.
-je Halbtag
-b) Einsatz, je Stunde
-c) Retablierung, je Stunde
-d) Pikettdienst an einzelnen Tagen, je Pikettag
-e) Pikettdienst am Wochenende, pauschal
+1. je Stunde: Fr. 30.–
+2. je Halbtag: Fr. 120.–
+b) Einsatz, je Stunde: Fr. 30.–
+c) Retablierung, je Stunde: Fr. 30.–
+1
 
-30.-60.-30.-30.-60.-120.--
+Art. 5
 
-Taggeld
-Art. 5.
-1 Der Höchstansatz des Taggeldes für Mannschaftskurse sowie Kurse für
-Kader und Spezialisten der Stützpunkte4 beträgt Fr. 180.- je Kurstag.
+b) Taggeld
+
+Der Höchstansatz des Taggeldes an Ausbildungskursen für Stützpunktangehörige beträgt Fr. 240.– je Kurstag.
+1
+
+Art. 6
+
 c) Jahresentschädigung
-Art. 6.
-1 Die Höchstansätze der Jahresentschädigung betragen für:
-Fr.
 
-a)
-b)
+Die Höchstansätze der Jahresentschädigung betragen für:
+a) Kommandant des Stützpunktes: Fr. 3000.–
+b) Offiziere mit Spezialauftrag (höchstens 2 je Stützpunkt): je Fr. 2000.–
+1
 
-Kommandant des Stützpunktes
-Offiziere mit Spezialauftrag
+Mit der Jahresentschädigung sind Aufgaben, die mit der Funktion zusammenhängen, wie Vorbereitung und Rekognoszierung, abgegolten.
+2
 
-3000.-2000.--
-
-2 Mit der Jahresentschädigung sind Aufgaben, die mit der Funktion
-
-zusammenhängen, wie Vorbereitung und Rekognoszierung, abgegolten.
+Art. 7
 
 d) Spesenvergütung
-Art. 7.
-1 Die Höchstansätze der Spesenvergütung betragen für:
-Fr.
 
-a)
-b)
-c)
+Die Höchstansätze der Spesenvergütung betragen für:
+a) Morgenessen: Fr. 10.–
+b) Mittagessen und Nachtessen, je Mahlzeit: Fr. 20.–
+c) Dienstfahrten mit dem eigenen Auto, je km: Fr. –.60
+1
 
-Morgenessen
-Mittagessen und Nachtessen, je Mahlzeit
-Dienstfahrten mit dem eigenen Auto, je km
-
-7.-20.--.60
-
+Für Dienstfahrten mit öffentlichen Verkehrsmitteln werden die Kosten der Fahrkarte, höchstens jedoch der Fahrpreis 2. Klasse vergütet.
 2
 
-Für Dienstfahrten mit öffentlichen Verkehrsmitteln werden die Kosten der
-Fahrkarte, höchstens jedoch der Fahrpreis 2. Klasse vergütet.
-3 Fallen aus besonderen Gründen Übernachtungskosten oder andere Auslagen
-an, so werden die Höchstansätze nach der Verordnung über die
-Spesenvergütungen an das Staatspersonal5 sachgemäss angewendet.
+Art. 8
 
 e) Erwerbsausfallentschädigung
-Art. 8.
-1 Ist bei Einsätzen des Stützpunktes eine Erwerbsausfallentschädigung zu
-bezahlen, so beträgt der Höchstansatz Fr. 180.-.
+
+Ist bei Einsätzen des Stützpunktes eine Erwerbsausfallentschädigung zu bezahlen,
+beträgt der Höchstansatz Fr. 240.–.
+1
+
+Einnahmen aus den in Rechnung gestellten Personalkosten 3 werden anteilmässig
+angerechnet.
 2
-Einnahmen aus den in Rechnung gestellten Personalkosten 6 werden
-anteilmässig angerechnet.
+
+3
+
+2
+
+Art. 1 Abs. 1 Bst. a des T über die Kosten der Schadenbekämpfung, sGS 871.16.
+
+871.15
+Art. 9
+
 Finanzierung
-Art. 9.
-1
+
 Die Entschädigungen werden erbracht:
-a) vom Staat, soweit es sich um Kosten für Aus- und Weiterbildung der
-Kader und der Fachberater handelt;7
+a) vom Kanton, soweit es sich um Kosten für Aus- und Weiterbildung der Kader
+und der Fachberater handelt;
 b) von den politischen Gemeinden in den übrigen Fällen.
+1
+
+Art. 10
+1
+
 Auszahlung
-Art. 10.
-1
+
 Die Stützpunktgemeinde richtet die Entschädigungen aus.
+
+Der Kanton vergütet der Stützpunktgemeinde seinen Kostenanteil. Der Kostenanteil des Kantons wird mit den Einnahmen der Stützpunktgemeinden aus den
+einverlangten Grundgebühren4 für Einsätze des Stützpunktes verrechnet.
 2
-Der Staat vergütet der Stützpunktgemeinde seinen Kostenanteil. Der
-Kostenanteil des Staates wird mit den Einnahmen der Stützpunktgemeinden
-aus den einverlangten Grundgebühren 8 für Einsätze des Stützpunktes
-verrechnet.
-3 Die Stützpunktgemeinde stellt den Kostenanteil des Staates jährlich mit der
-Abrechnung der ausbezahlten Entschädigungen in Rechnung.
+
+Die Stützpunktgemeinde stellt den Kostenanteil des Kantons jährlich mit der Abrechnung der ausbezahlten Entschädigungen in Rechnung.
+3
+
+Art. 11
+
 Abrechnung
-Art. 11.
+
+Entschädigungen, die von der Stützpunktgemeinde erbracht werden, gelten als
+Betriebskosten des Stützpunktes.
 1
-Entschädigungen, die von der Stützpunktgemeinde erbracht werden, gelten
-als Betriebskosten des Stützpunktes.
+
+Sie können in der Höhe der tatsächlichen Auslagen, höchstens jedoch bis zu den
+in diesem Erlass festgelegten Höchstansätzen, als Betriebskosten in Rechnung gestellt werden.
 2
-Sie können in der Höhe der tatsächlichen Auslagen, höchstens jedoch bis zu
-den in dieser Verordnung festgelegten Höchstansätzen, als Betriebskosten in
-Rechnung gestellt werden.
+
+Art. 12
+
+Aufhebung bisherigen Rechts
+
+Die Verordnung über die Entschädigungen für Feuerwehrdienst im regionalen
+Stützpunkt vom 19. November 19915 wird aufgehoben.
+1
+
+Art. 13
+1
+
+4
+5
+
 Vollzugsbeginn
-Art. 12.
-1 Diese Verordnung wird ab 1. Januar 1992 angewendet.
-Der Landammann:
-lic. iur. Karl Mätzler
-Im Namen des Regierungsrates,
-Der Staatsschreiber:
-Dr. Dieter J. Niedermann
 
-1 In Vollzug ab 1. Januar 1992.
-2 sGS 871.1.
-3 sGS 871.11.
-4 Art. 84 Abs. 1 lit. e VV zum FSG, sGS 871.11.
-5 sGS 143.6.
-6 Art. 1 Abs. 1 lit. a des T über die Kosten der Schadenbekämpfung, sGS
-871.16.
+Dieser Erlass wird ab 1. Januar 2007 angewendet.
 
-7 Vgl. Art. 16 Abs. 1 GRuSA, sGS 672.53.
-8 Art. 1 Abs. 1 lit. b des T über die Kosten der Schadenbekämpfung, sGS
-871.16.
+Art. 1 Abs. 1 Bst. b des T über die Kosten der Schadenbekämpfung, sGS 871.16.
+nGS 26–151 (sGS 871.15).
+
+3
+
+871.15
+
+* Änderungstabelle - Nach Bestimmung
+Bestimmung
+Erlass
+
+Änderungstyp
+Grunderlass
+
+nGS-Fundstelle
+42–26
+
+Erlassdatum Vollzugsbeginn
+21.11.2006
+01.01.2007
+
+* Änderungstabelle - Nach Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
+21.11.2006
+01.01.2007
+Erlass
+
+4
+
+Änderungstyp
+Grunderlass
+
+nGS-Fundstelle
+42–26
