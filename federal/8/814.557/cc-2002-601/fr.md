@@ -4,8 +4,8 @@ sr: "814.557"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/601"
 title: "Ordonnance du 3 septembre 2002 sur les déchets radioactifs soumis à l'obligation de livraison"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/601/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-601-20030101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/601/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-601-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ de livraison
 
 814.557
 
-du 3 septembre 2002 (Etat le 10 décembre 2002)
+du 3 septembre 2002 (Etat le 25 juillet 2006)
 
 Le Département fédéral de l’intérieur,
-vu l’art. 87, al. 3, de l’ordonnance du 22 juin 1994 sur la radioprotection (ORaP)1,
+vu l’art. 87, al. 4, de l’ordonnance du 22 juin 1994 sur la radioprotection (ORaP)1,2
 arrête:
 
 Section 1
@@ -35,8 +35,9 @@ l’obligation de livraison;
 
 b.
 
-emballages: les fûts ou autres récipients dans lesquels sont déposés des emballages intérieurs contenant des déchets radioactifs soumis à l’obligation de
-livraison;
+emballages: les fûts ou autres récipients dans lesquels sont déposés des
+emballages intérieurs contenant des déchets radioactifs soumis à l’obligation
+de livraison;
 
 c.
 
@@ -53,10 +54,23 @@ Séparation et ramassage
 
 1 Les déchets radioactifs bruts doivent être séparés des déchets inactifs.
 2 Ils doivent être déposés, séparés par sorte et par classe selon l’annexe, dans des
+
 emballages intérieurs appropriés qui ne sont utilisés à aucune autre fin.
 3 Le traitement et l’emballage sont à convenir avec l’IPS.
 
+RO 2002 3898
+1
+RS 814.501
+2
+Nouvelle teneur selon le ch. I de l’O du DFI du 20 juin 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 2947).
+
+1
+
+814.557
 Art. 3
+
+Protection de l'équilibre écologique
 
 Déchets réactifs et déchets toxiques
 
@@ -64,22 +78,12 @@ Déchets réactifs et déchets toxiques
 
 lors du ramassage, de l’emballage, de l’expédition et des autres manipulations effectuées à l’IPS, des mesures appropriées doivent être prises, en accord avec l’IPS,
 avant la mise en emballages.
-RO 2002 3898
-1
-RS 814.501
-
-1
-
-814.557
-
-Protection de l'équilibre écologique
-
 2 Les déchets chimiquement toxiques, qui ne peuvent être transformés en substances
 
-non toxiques et qui présentent un danger correspondant à la classe de toxicité 1, 2
-ou 3 selon l’art. 4 de la loi fédérale du 21 mars 1969 sur le commerce des toxiques2,
-et les déchets infectieux ou putrescibles doivent, en accord avec l’IPS, être traités
-dans les entreprises et livrés séparément des autres déchets.
+non toxiques et qui sont réputés particulièrement dangereux selon l’art. 76 de
+l’ordonnance du 18 mai 2005 sur les produits chimiques3, et les déchets infectieux
+ou putrescible doivent, en accord avec l’IPS, être traités dans les entreprises et livrés
+séparément des autres déchets.4
 
 Section 3
 
@@ -102,9 +106,10 @@ Carte d’accompagnement
 1 Il convient de remplir une carte d’accompagnement pour chaque emballage et pour
 
 chaque emballage intérieur.
-2 Il convient d’utiliser les cartes d’accompagnement prévues par l’OFSP et l’IPS.
-Dans les cas justifiés et après entente avec l’OFSP et l’IPS, il est possible d’utiliser
-d’autres cartes d’accompagnement.
+2 Il convient d’utiliser les cartes d’accompagnement prévues par l’Office fédéral de
+
+la santé publique (OFSP) et l’IPS. Dans les cas justifiés et après entente avec l’OFSP
+et l’IPS, il est possible d’utiliser d’autres cartes d’accompagnement.
 3 L’IPS peut en outre exiger une description détaillée des déchets.
 
 Art. 6
@@ -114,38 +119,43 @@ Marquage
 1 Chaque emballage et chaque emballage intérieur doit porter une marque.
 2 Il convient d’utiliser les marques prévues par l’OFSP et l’IPS.
 
+3
+4
+
+2
+
+RS 813.11
+Nouvelle teneur selon le ch. I de l’O du DFI du 20 juin 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 2947).
+
+Déchets radioactifs soumis à l'obligation de livraison
+
 Section 4
+
+814.557
 
 Campagne de ramassage
 
 Art. 7
-1 En accord avec l’IPS, l’Office fédéral de la santé publique (OFSP) organise, en
+1 En accord avec l’IPS, l’OFSP organise, en règle générale chaque année, une cam-
 
-règle générale chaque année, une campagne de ramassage des déchets radioactifs à
-livrer.
-2 Dans les cas justifiés et après entente avec l’OFSP et l’IPS, certains déchets peuvent être livrés hors de la campagne de ramassage.
+pagne de ramassage des déchets radioactifs à livrer.
+2 Dans les cas justifiés et après entente avec l’OFSP et l’IPS, certains déchets peu-
+
+vent être livrés hors de la campagne de ramassage.
 3 En règle générale, les déchets radioactifs doivent être livrés dans les trois ans qui
 
 suivent leur production.
 
-2
-
-2
-
-RS 813.0
-
-Déchets radioactifs soumis à l'obligation de livraison
-
 Section 5
-
-814.557
 
 Emoluments
 
-Art. 8
+Art. 85
 Pour la prise en charge des déchets radioactifs soumis à l’obligation de livraison,
-l’OFSP perçoit des émoluments qui couvrent les frais occasionnés conformément à
-l’ordonnance du 24 mars 1999 sur les émoluments dans le domaine de la radioprotection3.
+l’IPS perçoit des émoluments qui couvrent les frais occasionnés conformément à
+l’ordonnance du 5 juillet 2006 sur les émoluments perçus dans le domaine de la
+radioprotection6.
 
 Section 6
 
@@ -155,17 +165,20 @@ Art. 9
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 8 juillet 1996 sur les déchets radioactifs soumis à l'obligation de
-livraison4 est abrogée.
+L’ordonnance du 8 juillet 1996 sur les déchets radioactifs soumis à l’obligation de
+livraison7 est abrogée.
 Art. 10
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2003.
 
-3
-4
+5
+6
+7
 
+Nouvelle teneur selon le ch. I de l’O du DFI du 20 juin 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 2947).
 RS 814.56
 [RO 1996 2451]
 
