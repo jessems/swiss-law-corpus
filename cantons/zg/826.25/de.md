@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "826.25"
 title: "Gesetz über die Ausrichtung kantonaler Mutterschaftsbeiträge"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/110108/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/110111/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20615"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ BGS 111.1
 Fassung gemäss § 9 EG EntsendeG vom 26. Juni 2003 (GS 27, 811); in Kraft rückwirkend am 1. Juni 2002.
 
 1
-2. A. – 1. 4. 2007 – 1
+2. A. – 1. 8. 2007 – 2
 
 826.25
 2. Abschnitt
@@ -57,11 +57,11 @@ Höhe und Dauer der Beiträge
 Der Beitrag entspricht dem Differenzbetrag zwischen dem Lebensbedarf
 und dem anrechenbaren Einkommen, berechnet auf einen Monat. Der Beitrag
 für eine alleinstehende Mutter, die zusammen mit dem Vater des Kindes in
-einer Wohn-, Wirtschafts- und Lebensgemeinschaft lebt, wird gleich berechnet wie bei Ehepaaren.1)
+einer Wohn-, Wirtschafts- und Lebensgemeinschaft oder mit ihrer eingetragenen Partnerin1) lebt, wird gleich berechnet wie bei Ehepaaren.2)
 2
 Er wird in der Regel während eines Jahres ausgerichtet.
 3
-Der Differenzbetrag wird auf die nächsten 50 Franken aufgerundet.1)
+Der Differenzbetrag wird auf die nächsten 50 Franken aufgerundet.2)
 4
 Verändern sich die Einkommensverhältnisse während der Bezugszeit, ist
 der Beitrag entsprechend anzupassen.
@@ -70,16 +70,16 @@ Lebensbedarf
 1
 Der Lebensbedarf wird wie folgt ermittelt:
 a) Der Grundbetrag für eine alleinstehende Frau beträgt pro Monat Fr. 1512.–
-sowie für ein Ehepaar pro Monat Fr. 2267.–.2)
+sowie für ein Ehepaar pro Monat Fr. 2267.–.3)
 b) Für jedes im gleichen Haushalt lebende Kind wird ein Zuschlag von
-Fr. 322.– berechnet.2)
+Fr. 322.– berechnet.3)
 2
 Zusätzlich werden folgende ausgewiesene Kosten im Zeitpunkt der Antragstellung aufgerechnet:
 a) die Miete inkl. Nebenkosten gemäss Mietvertrag, soweit sie angemessen
 erscheint. Die Situation auf dem Wohnungsmarkt ist gebührend zu berücksichtigen.
 b) Prämien für Kranken- und Unfallversicherungen, höchstens jedoch
 Fr. 254.– pro Monat für eine erwachsene Person, für junge Erwachsene
-Fr. 202.– und Fr. 63.– pro Monat und Kind;2)
+Fr. 202.– und Fr. 63.– pro Monat und Kind;3)
 c) ambulante Krankheits- und Hilfsmittelkosten während der Bezugszeit der
 Beiträge.
 §6
@@ -88,13 +88,14 @@ Anrechenbares Einkommen
 Einkommen aus Erwerb (Bar- und Naturalleistungen), Kinder- und Familienzulagen, Kapitalerträge, Alimente, Leistungen von Versicherungen und
 alle übrigen Einkommensteile, die in die Beitragszeit fallen, werden bei der
 Ermittlung des anrechenbaren Einkommens vollumfänglich berücksichtigt.
+Fassung gemäss Ziff. XIII. PartG vom 29. März 2007 (GS 29, 203); in Kraft am 1. Jan. 2007.
+Fassung gemäss Änderung vom 17. Febr. 1998 (GS 26, 9); in Kraft am 1. März 1998.
+3)
+Fassung gemäss Änderung vom 27. Nov. 2006 (GS 29, 9); in Kraft am 1. Jan. 2007.
 1)
 2)
 
 2
-
-Fassung gemäss Änderung vom 17. Febr. 1998 (GS 26, 9); in Kraft am 1. März 1998.
-Fassung gemäss Änderung vom 27. Nov. 2006 (GS 29, 9); in Kraft am 1. Jan. 2007.
 
 826.25
 2
@@ -102,18 +103,17 @@ Bei alleinstehenden Müttern in Wohn-, Wirtschafts- und Lebensgemeinschaften wer
 3
 Als Einkommen wird 1⁄15 des nach Abzug der Schulden verbleibenden
 Vermögens angerechnet, soweit dieses bei Alleinstehenden Fr. 20 000.– und
-bei Ehepaaren Fr. 30 000.– übersteigt.
+bei Ehepaaren oder eingetragenen Partnerschaften Fr. 30 000.– übersteigt.1)
 
 §7
 Vermögensgrenze
 Bei einem Vermögen von mehr als Fr. 82 246.– besteht kein Anspruch auf
-Mutterschaftsbeiträge.1)
+Mutterschaftsbeiträge.2)
 §8
 Anpassung an die Preisentwicklung
-Die Volkswirtschaftsdirektion2) passt die in den §§ 4, 5 und 7 festgesetzten Beiträge in der Regel alle zwei Jahre analog der vom Bundesrat vorgenommenen Anpassung der Renten an die Preisentwicklung im Gesetz über
+Die Volkswirtschaftsdirektion3) passt die in den §§ 4, 5 und 7 festgesetzten Beiträge in der Regel alle zwei Jahre analog der vom Bundesrat vorgenommenen Anpassung der Renten an die Preisentwicklung im Gesetz über
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
-(AHVG)3) an.4)
-
+(AHVG)4) an.5)
 3. Abschnitt
 Organisation und Verfahren
 §9
@@ -126,17 +126,19 @@ Das Antragsformular kann bei der Volkswirtschaftsdirektion, bei den
 Gemeindekanzleien und bei weiteren, von der Volkswirtschaftsdirektion bezeichneten Stellen bezogen werden.
 3
 Einkommensänderungen während der Bezugsdauer sind der Volkswirtschaftsdirektion unverzüglich zu melden.
+Fassung gemäss Ziff. XIII. PartG vom 29. März 2007 (GS 29, 203); in Kraft am 1. Jan. 2007.
 Fassung gemäss Änderung vom 27. Nov. 2006 (GS 29, 9); in Kraft am 1. Jan. 2007.
-Fassung gemäss § 6 Bst. a DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
 3)
-SR 831.10
+Fassung gemäss § 6 Bst. a DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
 4)
+SR 831.10
+5)
 Fassung gemäss Änderung vom 19. Dez. 1996 (GS 25, 525); in Kraft am 1. April 1997.
 1)
 2)
 
 3
-2. A. – 1. 4. 2007 – 1
+2. A. – 1. 8. 2007 – 2
 
 826.25
 § 10
