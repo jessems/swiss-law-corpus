@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Ordonnance du 12 novembre 1997 sur la taxe d'incitation sur les composés organiques volatils (OCOV)"
 short: "OCOV"
 lang: "fr"
-version: "2002-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20021201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20021201-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la taxe d’incitation sur les composés organiques volatils
 (OCOV)
-du 12 novembre 1997 (Etat le 8 octobre 2002)
+du 12 novembre 1997 (Etat le 2 août 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 35a et 35c de la loi fédérale du 7 octobre 19831 sur la protection
@@ -22,9 +22,10 @@ de l’environnement (LPE),
 arrête:
 
 Section 1
-Art. 1
 
 Dispositions générales
+
+Art. 1
 
 Définition
 
@@ -43,7 +44,7 @@ les COV mentionnés dans la liste positive des substances (annexe 1);
 
 b.
 
-les COV visés à la lettre a qui sont contenus dans les mélanges et les objets
+les COV visés à la let. a qui sont contenus dans les mélanges et les objets
 mentionnés dans la liste positive des produits (annexe 2).
 
 Art. 3
@@ -52,6 +53,16 @@ Application de la législation sur les douanes
 
 La législation sur les douanes est applicable par analogie à la perception et à la restitution de la taxe ainsi qu’au déroulement de la procédure, pour autant qu’il y ait
 importation ou exportation.
+
+RO 1997 2972
+1
+RS 814.01
+
+1
+
+814.018
+
+Protection de l’équilibre écologique
 
 Section 2
 
@@ -66,35 +77,26 @@ Autorités d’exécution
 fédérale des douanes exécute la présente ordonnance, à
 l’exception des dispositions concernant la répartition du produit de la taxe. Elle fait
 appel, dans le cadre de cette exécution, à l’aide des cantons, dans la mesure où
-RO 1997 2972
-1
-RS 814.01
-
-1
-
-814.018
-
-Protection de l’équilibre écologique
-
 l’obligation d’acquitter la taxe ne concerne pas la Confédération. Les cantons vérifient en particulier les bilans de COV (art. 10).
-2 L’Office fédéral de l’environnement, des forêts et du paysage (office) exécute les
 
-dispositions concernant la répartition du produit de la taxe. Il examine l’effet de la
-taxe sur la qualité de l’air et publie régulièrement les résultats obtenus.
-L’Administration fédérale des douanes met à la disposition de l’office les documents
-nécessaires à cet effet, notamment les bilans de COV.
+2 L’Office fédéral de l’environnement2 (office) exécute les dispositions concernant
+la répartition du produit de la taxe. Il examine l’effet de la taxe sur la qualité de l’air
+et publie régulièrement les résultats obtenus. L’Administration fédérale des douanes
+met à la disposition de l’office les documents nécessaires à cet effet, notamment les
+bilans de COV.
 3 En accord avec le Département fédéral des finances (DFF), le Département fédéral
+
 de l’environnement, des transports, de l’énergie et de la communication (DETEC)
 édicte des prescriptions concernant l’indemnisation des cantons pour leur contribution à l’exécution de l’ordonnance.
-
 Art. 5
 
 Commission d’experts pour la taxe d’incitation sur les COV
 
 1 En accord avec le DFF, le DETEC désigne une commission d’experts composée de
 
-représentants de la Confédération, des cantons et des milieux intéressés. Cette commission comporte douze membres au maximum.2
+représentants de la Confédération, des cantons et des milieux intéressés. Cette commission comporte douze membres au maximum.3
 2 La commission d’experts conseille la Confédération et les cantons pour toutes les
+
 questions ayant trait à la taxe d’incitation sur les COV, notamment en ce qui concerne les modifications à apporter aux annexes et l’exécution de l’art. 9.
 3 Le DETEC règle l’organisation et les tâches de la commission d’experts.
 
@@ -111,18 +113,27 @@ d’établir un bilan de COV ou qui soumettent une demande de remboursement.
 ordonnance doivent être fournis aux autorités d’exécution lorsqu’elles en font la
 demande.
 
-Section 33
+2
+
+3
+
+2
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette modification dans tout le présent texte.
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 3049).
+
+814.018
+
+Taxe d’incitation sur les composés organiques volatils
+
+Section 34
 
 Taux de la taxe
 
 Art. 7
 Le taux de la taxe est fixé à 3 francs par kilogramme de COV. Il est introduit progressivement comme suit:
-
-2
-3
-
-2
-
 a.
 
 du 1er janvier 2000 au 31 décembre 2002:
@@ -134,13 +145,6 @@ b.
 à partir du 1er janvier 2003:
 
 3 francs.
-
-Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 3049).
-Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
-
-Taxe d’incitation sur les composés organiques volatils
-
-814.018
 
 Section 4
 
@@ -175,9 +179,12 @@ Exonération de la taxe liée à des mesures prises pour réduire
 les émissions
 
 1 Les COV utilisés dans des installations stationnaires au sens de l’art. 2, al. 2, et de
-
-l’annexe 1, ch. 32, de l’ordonnance du 16 décembre 19854 sur la protection de l’air
+l’annexe 1, ch. 32, de l’ordonnance du 16 décembre 19855 sur la protection de l’air
 (OPair), sont exonérés de la taxe:
+
+4
+5
+
 a.
 
 jusqu’au 31 décembre 2003 si, grâce aux mesures prises, la quantité annuelle
@@ -192,9 +199,18 @@ des émissions de COV provenant de ces installations est inférieure d’au
 moins 50 % à la quantité maximale d’émissions admise pour un même
 volume de production en vertu de la limitation préventive des émissions prévue aux art. 3 et 4 OPair.
 
-2 Les COV ne sont exonérés de la taxe que si les émissions sont captées et évacuées
-conformément à l’art. 6 OPair.
+Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
+RS 814.318.142.1
 
+3
+
+814.018
+
+Protection de l’équilibre écologique
+
+2 Les COV ne sont exonérés de la taxe que si les émissions sont captées et évacuées
+
+conformément à l’art. 6 OPair.
 Art. 10
 
 Bilan de COV
@@ -203,20 +219,7 @@ Bilan de COV
 
 al. 3, let. c, ou al. 4 LPE, ou d’une autorisation d’acquérir des COV temporairement
 non soumis à la taxe (art. 21) doit tenir une comptabilité des COV et établir un bilan
-de COV.5
-
-4
-5
-
-RS 814.318.142.1
-Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
-
-3
-
-814.018
-
-Protection de l’équilibre écologique
-
+de COV.6
 2 Le bilan de COV comprend:
 
 a.
@@ -263,6 +266,11 @@ Art. 12
 Naissance de la créance fiscale
 
 La créance fiscale naît:
+
+6
+
+4
+
 a.
 
 pour les COV produits en Suisse, au moment où ils quittent l’entreprise productrice ou au moment où ils y sont utilisés;
@@ -273,36 +281,33 @@ pour les COV dont la taxe doit être payée ultérieurement selon l’art. 22,
 al. 2, au moment où le bénéficiaire utilise lui-même les COV ou les remet à
 des tiers.
 
+Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
+
+Taxe d’incitation sur les composés organiques volatils
+
 Art. 13
+
+814.018
 
 Déclaration de taxe
 
 1 Les producteurs qui mettent dans le commerce ou utilisent eux-mêmes des COV,
 
-ainsi que les personnes qui pratiquent le commerce de gros de COV et qui sont autorisées à acquérir des COV temporairement non soumis à la taxe (art. 21, al. 2)
-doivent remettre une déclaration de taxe à la Direction générale des douanes jusqu’au 15 du mois suivant le jour où naît la créance fiscale.6
+ainsi que les personnes qui pratiquent le commerce de gros de COV et qui sont autorisées à acquérir des COV temporairement non soumis à la taxe (art. 21, al. 2) doivent remettre une déclaration de taxe à la Direction générale des douanes jusqu’au
+15 du mois suivant le jour où naît la créance fiscale.7
 2 Les personnes qui sont astreintes à s’acquitter ultérieurement de la taxe selon
 
 l’art. 22, al. 2, doivent remettre une déclaration de taxe à l’autorité cantonale compétente dans les six mois qui suivent la clôture de l’exercice.
-
-6
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
-
-Taxe d’incitation sur les composés organiques volatils
-
-814.018
-
 3 La déclaration de taxe contient des indications concernant la nature et les quantités
+
 de COV utilisés ou mis dans le commerce. Elle est établie sur un formulaire officiel.
 La Direction générale des douanes est habilitée à accepter d’autres formes.
 4 La déclaration de taxe sert de base à la détermination de la taxe. La vérification par
+
 les autorités compétentes est réservée.
 5 Quiconque remet une déclaration de taxe incomplète ou dépasse le délai imparti
 
-doit acquitter la taxe due majorée d’un intérêt moratoire.7
+doit acquitter la taxe due majorée d’un intérêt moratoire.8
 Art. 14
 
 Détermination de la taxe
@@ -332,6 +337,19 @@ Prescription de la créance fiscale
 1 La créance fiscale se prescrit par dix ans dès l’expiration de l’année civile où elle a
 
 pris naissance.
+
+7
+8
+
+Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
+Introduit par le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
+
+5
+
+814.018
+
+Protection de l’équilibre écologique
+
 2 La prescription est interrompue:
 
 a.
@@ -346,16 +364,6 @@ par tout acte par lequel les autorités compétentes font valoir la créance fis
 4 La créance fiscale se prescrit dans tous les cas par quinze ans dès l’expiration de
 
 l’année civile où elle a pris naissance.
-
-7
-
-Introduit par le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
-
-5
-
-814.018
-
-Protection de l’équilibre écologique
 
 Section 6
 
@@ -408,13 +416,16 @@ de la Direction générale des douanes, s’il s’agit de COV exportés.
 2 En ce qui concerne les COV exportés, la demande de remboursement doit com-
 
 porter:
+a.
 
 6
 
-a.
-
 la quantité de COV exportée pendant une période maximale de douze mois,
 telle qu’elle est déclarée sur les documents d’exportation;
+
+Taxe d’incitation sur les composés organiques volatils
+
+814.018
 
 b.
 
@@ -426,14 +437,10 @@ c.
 les autres renseignements demandés par la Direction générale des douanes
 pour le calcul du montant du remboursement.
 
-Taxe d’incitation sur les composés organiques volatils
-
-814.018
-
 Section 7
 Acquisition de COV temporairement non soumis à la taxe
-(procédure d’engagement formel)8
-Art. 219
+(procédure d’engagement formel)9
+Art. 2110
 
 Autorisation
 
@@ -448,12 +455,11 @@ l’environnement; ou
 
 b.
 
-à les exporter.10
+à les exporter.11
 
-1a Elle
+1a Elle peut aussi accorder cette autorisation à des personnes utilisant pour l’essentiel
 
-peut aussi accorder cette autorisation à des personnes utilisant pour
-l’essentiel uniquement:
+uniquement:
 a.
 
 du styrène, lorsqu’elles attestent qu’elles utilisent au moins une tonne de
@@ -464,10 +470,15 @@ b.
 une autre substance selon l’annexe 1 de la présente ordonnance, lorsqu’elles
 attestent qu’elles utilisent au moins une tonne de cette substance par an et
 que celle-ci ne peut pénétrer dans l’environnement à la suite de la transformation chimique due aux procédés d’utilisation qu’à raison de 2 % au plus
-en moyenne.11
+en moyenne.12
+
 2 L’autorisation peut aussi être accordée aux personnes qui pratiquent le commerce
+
 de gros de COV et qui attestent qu’elles possèdent un stock moyen d’au moins 50 t
-de COV.12
+de COV.13
+3 La déclaration d’engagement ou l’attestation doit être déposée auprès de la Direc-
+
+tion générale des douanes.
 Art. 22
 
 Décompte
@@ -475,17 +486,6 @@ Décompte
 1 Quiconque est bénéficiaire d’une autorisation selon l’art. 21 doit remettre le bilan
 
 de COV à l’autorité cantonale au plus tard six mois après la clôture de l’exercice.
-2 Pour les COV utilisés de telle façon qu’ils ne sont pas exonérés de la taxe, la taxe
-
-doit être acquittée ultérieurement.
-3 Quiconque ne remet pas un bilan de COV complet ou dépasse les délais impartis
-
-doit acquitter la taxe, majorée d’un intérêt moratoire, sur tous les COV qui avaient
-été temporairement exonérés.
-4 Les documents relatifs à la procédure d’acquisition de COV temporairement non
-soumis à la taxe doivent être conservés durant les cinq ans qui suivent la remise du
-bilan de COV.13
-8
 9
 10
 11
@@ -499,22 +499,32 @@ Nouvelle teneur selon le ch. I de l’O du 26 juin 2002, en vigueur depuis le 1e
 Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2000 3049).
 Nouvelle teneur selon le ch. I de l’O du 26 juin 2002, en vigueur depuis le 1er déc. 2002
 (RO 2002 3117).
-Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
 
 7
 
 814.018
 
-Section 8
-
 Protection de l’équilibre écologique
+
+2 Pour les COV utilisés de telle façon qu’ils ne sont pas exonérés de la taxe, la taxe
+
+doit être acquittée ultérieurement.
+3 Quiconque ne remet pas un bilan de COV complet ou dépasse les délais impartis
+
+doit acquitter la taxe, majorée d’un intérêt moratoire, sur tous les COV qui avaient
+été temporairement exonérés.
+4 Les documents relatifs à la procédure d’acquisition de COV temporairement non
+
+soumis à la taxe doivent être conservés durant les cinq ans qui suivent la remise du
+bilan de COV.14
+
+Section 8
 
 Répartition du produit de la taxe
 
-Art. 2314
+Art. 2315
 1 Les assureurs pratiquant l’assurance-maladie obligatoire selon la loi fédérale du
-
-18 mars 1994 sur l’assurance-maladie (LAMal)15 redistribuent le produit de la taxe à
+18 mars 1994 sur l’assurance-maladie (LAMal)16 redistribuent le produit de la taxe à
 la population sur mandat et sous surveillance de l’office. Le produit de la taxe est
 redistribué chaque année comme produit annuel correspondant aux recettes au
 31 décembre, intérêts compris. La redistribution a lieu deux ans après (année de
@@ -527,12 +537,27 @@ a.
 sont tenues de s’assurer conformément à la LAMal, et
 
 b. sont domiciliées ou résident habituellement en Suisse.
-3 Les assureurs informent l’Office fédéral des assurances sociales du nombre de personnes remplissant les conditions fixées à l’al. 2, avant le 20 mars de l’année de
+3 Les assureurs informent l’Office fédéral de la santé publique17 du nombre de personnes remplissant les conditions fixées à l’al. 2, avant le 20 mars de l’année de
 redistribution.
 4 Le produit de la taxe est versé aux assureurs de manière proportionnelle, avant le
-30 avril de l’année de redistribution. Les assureurs sont indemnisés pour leurs
-dépenses par les intérêts dont ils bénéficient du fait du versement anticipé de leur
-part du produit de la taxe.
+30 avril de l’année de redistribution. Les assureurs sont indemnisés pour leurs dépenses par les intérêts dont ils bénéficient du fait du versement anticipé de leur part
+du produit de la taxe.
+
+14
+15
+16
+17
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
+Nouvelle teneur selon le ch. I de l’O du 26 juin 2002, en vigueur depuis le 1er déc. 2002
+(RO 2002 3117).
+RS 832.10
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+
+Taxe d’incitation sur les composés organiques volatils
 
 Section 9
 
@@ -542,6 +567,8 @@ Art. 24
 
 Disposition transitoire
 
+814.018
+
 Les personnes qui produisent des COV doivent se faire enregistrer à la Direction
 générale des douanes dans un délai de trois mois à compter de l’entrée en vigueur de
 la présente ordonnance.
@@ -550,42 +577,37 @@ Art. 25
 Entrée en vigueur et première perception de la taxe d’incitation
 
 1 La présente ordonnance entre en vigueur le 1er janvier 1998.
-2 La taxe d’incitation est perçue pour la première fois le 1er janvier 2000.16
+2 La taxe d’incitation est perçue pour la première fois le 1er janvier 2000.18
 
-14
-15
-16
+18
 
-8
-
-Nouvelle teneur selon le ch. I de l’O du 26 juin 2002, en vigueur depuis le 1er déc. 2002
-(RO 2002 3117).
-RS 832.10
 Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
 
-Taxe d’incitation sur les composés organiques volatils
+9
 
 814.018
 
-Annexe 117
+Protection de l’équilibre écologique
+
+Annexe 119
 (art. 2, let. a)
 
 Liste positive des substances (composés organiques volatils
 [COV], soumis à la taxe)
-No du tarif18
+No du tarif20
 
 COV
 
 2915.2100
-ex 2915.3990
+ex 2915.3980
 2915.3100
-2915.3400
-ex 2915.3990
-ex 2915.3990
-ex 2915.3990
-ex 2915.3990
+2915.3980
+ex 2915.3980
+ex 2915.3980
+ex 2915.3980
+ex 2915.3980
 2915.3300
-ex 2915.3990
+ex 2915.3980
 2914.1100
 2915.2400
 2707.1090 + 2902.2090
@@ -597,65 +619,35 @@ ex 2909.4390
 ex 2909.4390
 
 acide acétique
-64-19-7
 acétate de 2-n-butoxyéthyle
-112-07-2
 acétate d’éthyle
-141-78-6
 acétate d’isobutyle
-110-19-0
 acétate d’isopropyle
-108-21-4
 acétate de 1-méthoxy-2-propyle
-108-65-6
 acétate de 2-méthoxyéthyle
-110-49-6
 acétate de méthyle
-79-20-9
 acétate de n-butyle
-123-86-4
 acétate de n-propyle
-109-60-4
 acétone
-67-64-1
 anhydride acétique
-108-24-7
 benzène
-71-43-2
 n-butane
-106-97-8
 butane-1-ol (alcool butylique)
-71-36-3
 butane-2-ol (alcool sec-butylique)
-78-92-2
 butanone (méthyléthylcétone)
-78-93-3
 2-n-butoxyéthanol
-111-76-2
-2-(2-n-butoxyéthoxy)éthanol (éther monobu112-34-5
-tylique de diéthylèneglycol)
+2-(2-n-butoxyéthoxy)éthanol (éther monobutylique de diéthylèneglycol)
 1-n-butoxypropane-2-ol
-5131-66-8
 1-tert-butoxypropane-2-ol
-57018-52-7
 butoxypropanols (mélanges d’isomères)
-divers
 4-butyrolactone
-96-48-0
 cumène (isopropylbenzène)
-98-82-8
 cyclohexane
-110-82-7
 p-cymène
-99-87-6
 dichlorométhane (dichlorure de méthylène,
-75-09-2
 chlorure de méthylène)
 1,2-diéthoxyéthane (éther diéthylique
-629-14-1
 d’éthylèneglycol)
-1,2-diméthoxyéthane
-110-71-4
 
 ex
 ex
@@ -670,33 +662,65 @@ ex
 2902.1190
 ex 2902.9099 + ex 3805.9000
 2903.1200
-
 ex 2909.1999
-ex 2909.1999
-17
 
-18
+19
+
+20
+
+10
 
 No-CAS
 
-Nouvelle version adaptée par l’Office fédéral de l’environnement, des forêts et du
-paysage à la nomenclature internationale du Conseil de coopération douanière, en vigueur
-depuis le 1er janv. 2002 (RO 2001 2834).
+64-19-7
+112-07-2
+141-78-6
+110-19-0
+108-21-4
+108-65-6
+110-49-6
+79-20-9
+123-86-4
+109-60-4
+67-64-1
+108-24-7
+71-43-2
+106-97-8
+71-36-3
+78-92-2
+78-93-3
+111-76-2
+112-34-5
+5131-66-8
+57018-52-7
+divers
+96-48-0
+98-82-8
+110-82-7
+99-87-6
+75-09-2
+629-14-1
+
+Nouvelle version adaptée par l’Office fédéral de l’environnement à la nomenclature
+internationale du Conseil de coopération douanière (RO 2001 2834). Mise à jour selon
+le ch. II 10 de l’annexe 4 à l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 2995).
 RS 632.10 annexe
 
-9
+Taxe d’incitation sur les composés organiques volatils
 
 814.018
 
-Protection de l’équilibre écologique
-
-No du tarif18
+No du tarif
 
 COV
 
+ex 2909.1999
 ex 2932.9980
 2710.1191
 
+1,2-diméthoxyéthane
+110-71-4
 1,4-dioxanne (dioxyde de diéthylène)
 123-91-1
 essence et ses fractions (mélanges
@@ -779,7 +803,7 @@ ex
 2909.1999
 2909.4999
 
-ex 2909.4490
+ex 2909.4480
 
 ex
 ex
@@ -794,7 +818,7 @@ ex
 2915.1300
 2901.1099
 2901.1099
-2905.1990
+2905.1980
 2902.1999 + ex 3301.9090
 
 ex 2902.1999 + ex 3805.9000
@@ -807,7 +831,7 @@ ex
 ex
 ex
 
-2909.4290
+2909.4480
 2901.1099
 2902.1999
 2901.1099
@@ -816,15 +840,15 @@ ex 2905.1490
 
 *
 
-10
+No-CAS
 
 fractions dont le point d’ébullition ne dépasse pas 240°C
 
-No-CAS
+11
 
-Taxe d’incitation sur les composés organiques volatils
+814.018
 
-No du tarif18
+No du tarif
 
 2711.1390 + ex 2901.1019
 ex 2933.7900
@@ -834,15 +858,15 @@ ex
 ex
 
 2901.1099
-2905.1590
-2905.1590
+2905.1980
+2905.1980
 2905.1590
 2710.1991
 
 2711.1290 + ex 2711.2990
 ex 2905.1290
 ex 2905.1290
-ex 2909.4490
+ex 2909.4480
 2902.5000
 2903.2300
 2707.2090 + 2902.3090
@@ -857,73 +881,76 @@ ex 2902.9099
 
 *
 
-COV
+12
 
-814.018
+Protection de l’équilibre écologique
+
+COV
 
 No-CAS
 
 2-méthylpropane (alcool isobutylique,
-75-28-5
 isobutane)
-N-méthyl-2-pyrrolidone (1-méthyl-2-pyrroli872-50-4
-done,1-méthyl-2-pyrroli-dinone)
+N-méthyl-2-pyrrolidone (1-méthyl-2-pyrrolidone,1-méthyl-2-pyrroli-dinone)
 pentane
-109-66-0
 pentane-1-ol (alcool pentylique)
-71-41-0
 pentane-2-ol (méthylpropylcarbinol)
-6032-29-7
 pentanols (mélanges d’isomères)
-divers
-pétrole (mélanges d’hydro-carbures essentielledivers
-ment non aromatiques)*
+pétrole (mélanges d’hydro-carbures essentiellement non aromatiques)*
 propane
-74-98-6
 propane-1-ol (alcool propylique)
-71-23-8
 propane-2-ol (alcool isopropylique)
-67-63-0
 2-propoxyéthanol
-2807-30-9
 styrène
-100-42-5
 tetrachloroéthylène (perchloroéthylène)
-127-18-4
 toluène
-108-88-3
 trichloroéthylène
-79-01-6
 tétrahydrofuranne (oxolanne)
-109-99-9
-triméthylbenzènes (1,2,3-,1,2,4- et 1,3,5526-73-8
-triméthylbenzène)
-95-63-6
-108-67-8
+triméthylbenzènes (1,2,3-,1,2,4- et 1,3,5triméthylbenzène)
+
+75-28-5
+
 white-spirits (mélanges d’hydro-carbures
-divers
 essentiellement non-aromatiques)*
 o-xylène
-95-47-6
 m-xylène
-108-38-3
 p-xylène
-106-42-3
 xylènes (mélanges d’isomères)
-divers
 
 fractions dont le point d’ébullition ne dépasse pas 240°C
 
-11
+872-50-4
+109-66-0
+71-41-0
+6032-29-7
+divers
+divers
+74-98-6
+71-23-8
+67-63-0
+2807-30-9
+100-42-5
+127-18-4
+108-88-3
+79-01-6
+109-99-9
+526-73-8
+95-63-6
+108-67-8
+divers
+95-47-6
+108-38-3
+106-42-3
+divers
+
+Taxe d’incitation sur les composés organiques volatils
 
 814.018
-
-Protection de l’équilibre écologique
-
-Annexe 219
+Annexe 221
 (art. 2, let. b)
 
-Liste positive des produits (mélanges et objets importés contenant des COV soumis à la taxe)
+Liste positive des produits (mélanges et objets importés
+contenant des COV soumis à la taxe)
 No du tarif
 
 Produit(s)/Groupe(s) de produits
@@ -995,20 +1022,20 @@ ex 2208.
 
 00 10
 00 90
+21
 
-19
+Nouvelle version adaptée par l’Office fédéral de l’environnement à la nomenclature
+internationale du Conseil de coopération douanière (RO 2001 2834). Mise à jour selon
+le ch. II 10 de l’annexe 4 à l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 2995).
 
-12
-
-Nouvelle version adaptée par l’Office fédéral de l’environnement, des forêts et du
-paysage à la nomenclature internationale du Conseil de coopération douanière, en vigueur
-depuis le 1er janv. 2002 (RO 2001 2834).
-
-Taxe d’incitation sur les composés organiques volatils
-
-No du tarif
+13
 
 814.018
+
+Protection de l’équilibre écologique
+
+No du tarif
 
 Produit(s)/Groupe(s) de produits
 
@@ -1034,10 +1061,8 @@ Produit(s)/Groupe(s) de produits
 11 00
 19 00
 20 00
-30 00
 41 00
 42 00
-43 00
 49 00
 50 00
 3207.
@@ -1045,12 +1070,14 @@ Produit(s)/Groupe(s) de produits
 10 00
 20 00
 30 00
+40 00
+
+14
 
 Matières colorantes organiques synthétiques, même de constitution
-chimique définie; préparations visées à la Note 3 du présent Chapitre, à
-base de matières colorantes organiques synthétiques; produits organiques
-synthétiques des types utilisés comme agents d’avivage fluorescents ou
-comme luminophores, même de constitution chimique définie:
+chimique définie; préparations visées à la Note 3 du présent Chapitre,
+à base de matières colorantes organiques synthétiques; produits organiques synthétiques des types utilisés comme agents d’avivage fluorescents
+ou comme luminophores, même de constitution chimique définie:
 – matières colorantes organiques synthétiques et préparations visées à la
 Note 3 du présent Chapitre, à base de ces matières colorantes:
 – – colorants dispersés et préparations à base de ces colorants
@@ -1086,12 +1113,9 @@ constitution chimique définie:
 matière sèche
 – – autres
 – pigments et préparations à base de composés du chrome
-– pigments et préparations à base de composés du cadmium
-–– autres matières colorantes et autres préparations:
+– autres matières colorantes et autres préparations:
 – – outremer et ses préparations
 – – lithopone, autres pigments et préparations à base de sulfure de zinc
-– – pigments et préparations à base d’hexacyanoferrates (ferrocyanures
-ou ferricyanures)
 – – autres
 – produits inorganiques des types utilisés comme luminophores
 Pigments, opacifiants et couleurs préparés, compositions vitrifiables,
@@ -1101,18 +1125,15 @@ sous forme de poudre, de grenailles, de lamelles ou de flocons:
 – pigments, opacifiants et couleurs préparés et préparations similaires
 – compositions vitrifiables, engobes et préparations similaires
 – lustres liquides et préparations similaires
+– frittes et autres verres, sous forme de poudre, de grenailles, de lamelles
+ou de flocons
 
-13
-
-814.018
-
-Protection de l’équilibre écologique
+Taxe d’incitation sur les composés organiques volatils
 
 No du tarif
 
 Produit(s)/Groupe(s) de produits
 
-40 00
 3208.
 10 00
 20 00
@@ -1134,20 +1155,21 @@ Produit(s)/Groupe(s) de produits
 10 00
 90 00
 3215.
+
+3301.
+
+814.018
+
 11 00
 19 00
 90 00
-3301.
 
 9090
 3302.
 
 90 00
+3303. 00 00
 
-14
-
-– frittes et autres verres, sous forme de poudre, de grenailles, de lamelles
-ou de flocons
 Peintures et vernis à base de polymères synthétiques ou de polymères
 naturels modifiés, dispersés ou dissous dans un milieu non aqueux;
 solutions définies à la Note 4 du présent Chapitre:
@@ -1187,9 +1209,11 @@ concentrées ou sous forme solides:
 – autres
 Huiles essentielles (déterpénées ou non), y compris celles dites
 «concrètes» ou «absolues»; résinoïdes; oléorésines d’extraction; solutions
-concentrées d’huiles essentielles dans les graisses, les huiles fixes, les
-cires ou matières analogues, obtenues par enfleurage ou macération; sousproduits terpéniques résiduaires de la déterpénation des huiles essentielles;
-eaux distillées aromatiques et solutions aqueuses d’huiles essentielles:
+concentrées d’huiles essentielles dans les graisses, les huiles fixes,
+les cires ou matières analogues, obtenues par enfleurage ou macération;
+sous-produits terpéniques résiduaires de la déterpénation des huiles
+essentielles; eaux distillées aromatiques et solutions aqueuses d’huiles
+essentielles:
 – autres
 – – autres
 Mélanges de substances odoriférantes et mélanges (y compris les solutions
@@ -1198,14 +1222,18 @@ comme matières de base pour l’industrie; autres préparations à base de
 substances odoriférantes, des types utilisés pour la fabrication de
 boissons:
 – autres
+Parfums et eaux de toilette
 
-Taxe d’incitation sur les composés organiques volatils
+15
+
+814.018
+
+Protection de l’équilibre écologique
 
 No du tarif
 
 Produit(s)/Groupe(s) de produits
 
-3303. 00 00
 3304.
 
 10 00
@@ -1214,10 +1242,12 @@ Produit(s)/Groupe(s) de produits
 91 00
 99 00
 3305.
+
 10 00
 20 00
 30 00
 90 00
+
 3306.
 
 10 00
@@ -1231,16 +1261,17 @@ Produit(s)/Groupe(s) de produits
 30 00
 41 00
 49 00
+
+ex 3401.
+
 90 10
 90 90
-ex 3401.
 
 30 00
 ex 3402.
 
-814.018
+16
 
-Parfums et eaux de toilette
 Produits de beauté ou de maquillage préparés et préparations pour
 l’entretien ou les soins de la peau, autres que les médicaments, y compris
 les préparations antisolaires et les préparations pour bronzer; préparations
@@ -1267,15 +1298,15 @@ particuliers:
 – – autres
 Préparations pour le prérasage, le rasage ou l’après-rasage, désodorisants
 corporels, préparations pour bains, dépilatoires, autres produits de
-parfumerie ou de toilette préparés et autres préparations cosmétiques, non
-dénommés ni compris ailleurs; désodorisants de locaux, préparés, même
-non parfumés, ayant ou non des propriétés désinfectantes:
+parfumerie ou de toilette préparés et autres préparations cosmétiques,
+non dénommés ni compris ailleurs; désodorisants de locaux, préparés,
+même non parfumés, ayant ou non des propriétés désinfectantes:
 – préparations pour le prérasage, le rasage ou l’après-rasage
 – désodorisants corporels et antisudoraux
 – sels parfumés et autres préparations pour bains
 – préparations pour parfumer ou pour désodoriser les locaux, y compris
 les préparations odoriférantes pour cérémonies religieuses:
-– – «agarbatti» et autres préparations odoriférantes agissant par
+– – agarbatti» et autres préparations odoriférantes agissant par
 combustion
 – – autres
 – autres:
@@ -1291,16 +1322,17 @@ vente au détail, même contenant du savon
 Agents de surface organiques (autres que les savons); préparations
 tensio-actives, préparations pour lessives (y compris les préparations
 auxiliaires de lavage) et préparations de nettoyage, même contenant du
-savon, autres que celles du no 3401; à l’exception des lessives prêtes à
-l’emploi portant les numéros de tarif 3402.2000/9000.
+savon, autres que celles du no 3401; à l’exception des lessives prêtes
+à l’emploi portant les numéros de tarif 3402.2000/9000.
+– agents de surface organiques, même conditionnés pour la vente au
+détail:
+– – anioniques:
 
-15
-
-814.018
-
-Protection de l’équilibre écologique
+Taxe d’incitation sur les composés organiques volatils
 
 No du tarif
+
+814.018
 
 Produit(s)/Groupe(s) de produits
 
@@ -1333,12 +1365,9 @@ Produit(s)/Groupe(s) de produits
 91 10
 91 20
 91 90
+99 10
+99 90
 
-16
-
-– agents de surface organiques, même conditionnés pour la vente au
-détail:
-– – anioniques:
 – – – sulfoléates
 – – – autres
 – – cationiques:
@@ -1365,10 +1394,11 @@ des pelleteries ou d’autres matières
 – – préparations pour le traitement des matières textiles, du cuir,
 des pelleteries ou d’autres matières
 – – autres
-Cirages et crèmes pour chaussures, encaustiques, brillants pour carrosseries, verre ou métaux, pâtes et poudres à récurer et préparations similaires,
-(même sous forme de papier, ouates, feutres, nontissés, matière plastique
-ou caoutchouc alvéolaires, imprégnés, enduits ou recouverts de ces
-préparations), à l’exclusion des cires du no 3404:
+Cirages et crèmes pour chaussures, encaustiques, brillants pour
+carrosseries, verre ou métaux, pâtes et poudres à récurer et préparations
+similaires, (même sous forme de papier, ouates, feutres, nontissés, matière
+plastique ou caoutchouc alvéolaires, imprégnés, enduits ou recouverts de
+ces préparations), à l’exclusion des cires du no 3404:
 – cirages, crèmes et préparations similaires pour chaussures ou pour cuir
 – encaustiques et préparations similaires pour l’entretien des meubles en
 bois, des parquets ou d’autres boiseries
@@ -1390,15 +1420,19 @@ les résines artificielles):
 – – – dans l’eau
 – – – autres
 – – autres:
+– – – pour l’alimentation des animaux
+– – – autres
 
-Taxe d’incitation sur les composés organiques volatils
+17
+
+814.018
+
+Protection de l’équilibre écologique
 
 No du tarif
 
 Produit(s)/Groupe(s) de produits
 
-99 10
-99 90
 3707.
 
 10 00
@@ -1406,19 +1440,20 @@ Produit(s)/Groupe(s) de produits
 3805.
 
 10 00
-20 00
 90 00
 3808.
 
-10 10
-10 90
-20 10
-20 90
-30 10
-30 90
-40 10
-40 90
-90 00
+5010
+5090
+9110
+9190
+9210
+9290
+9310
+9390
+9410
+9490
+9900
 3809.
 
 10 10
@@ -1426,12 +1461,9 @@ Produit(s)/Groupe(s) de produits
 91 00
 92 00
 93 00
-3810.
 
-814.018
+18
 
-– – – pour l’alimentation des animaux
-– – – autres
 Préparations chimiques pour usages photographiques, autres que les
 vernis, colles adhésifs et préparations similaires; produits non mélangés,
 soit dosés en vue d’usages photographiques, soit conditionnés pour la
@@ -1441,29 +1473,34 @@ vente au détail pour ces même usages et prêts à l’emploi:
 Essences de térébenthine, de bois de pin ou de papeterie au sulfate et
 autres essences terpéniques provenant de la distillation ou d’autres
 traitements des bois de conifères; dipentène brut; essence de papeterie au
-bisulfite et autres paracymènes bruts; huile de pin contenant l’alphaterpinéol comme constituant principal:
+bisulfite et autres paracymènes bruts; huile de pin contenant
+l’alphaterpinéol comme constituant principal:
 – essences de térébenthine, de bois de pin ou de papeterie au sulfate
-– huile de pin
 – autres
 Insecticides, antirongeurs, fongicides, herbicides, inhibiteurs de
 germination et régulateurs de croissance pour plantes, désinfectants et
 produits similaires, présentés dans des formes ou emballages de vente au
 détail ou à l’état de préparations ou sous forme d’articles tels que rubans,
 mèches et bougies soufrés et papier tue-mouches:
-– insecticides:
+– marchandises mentionnées dans la Note 1 de sous-positions du présent
+Chapitre:
 – – à base de soufre ou de composés cupriques
 – – autres
-– fongicides:
-– – à base de soufre ou de composés cupriques
-– – autres
-– herbicides, inhibiteurs de germination et régulateurs de croissance
+– autres:
+– – insecticides:
+– – – à base de soufre ou de composés cupriques
+– – – autres
+– – fongicides:
+– – – à base de soufre ou de composés cupriques
+– – – autres
+– – herbicides, inhibiteurs de germination et régulateurs de croissance
 pour plantes:
-– – à base de soufre ou de composés cupriques
+– – – à base de soufre ou de composés cupriques
+– – – autres
+– – désinfectants:
+– – – produits selon listes dans la Partie 1b
+– – – autres
 – – autres
-– désinfectants:
-– – produits selon listes dans la Partie 1b
-– – autres
-– autres
 Agents d’apprêt ou de finissage, accélérateurs de teinture ou de fixation de
 matières colorantes et autres produits et préparations (parements préparés
 et préparations pour le mordançage, par exemple), des types utilisés dans
@@ -1479,21 +1516,16 @@ similaires
 similaires
 – – des types utilisés dans l’industrie du cuir ou dans les industries
 similaires
-Préparations pour le décapage des métaux; flux à souder ou à braser et
-autres préparations auxiliaires pour le soudage ou le brasage des métaux;
-pâtes et poudres à souder ou à braser composées de métal et d’autres
-produits; préparations des types utilisés pour l’enrobage ou le fourrage des
-électrodes ou des baguettes de soudage:
 
-17
-
-814.018
-
-Protection de l’équilibre écologique
+Taxe d’incitation sur les composés organiques volatils
 
 No du tarif
 
+814.018
+
 Produit(s)/Groupe(s) de produits
+
+3810.
 
 10 00
 90 00
@@ -1506,33 +1538,29 @@ Produit(s)/Groupe(s) de produits
 
 10 10
 10 90
-20 00
 30 00
 40 00
 50 00
 60 00
-71 00
-79 00
+7100
+7200
+7300
+7400
+7500
+7600
+7700
+7800
+7900
 
-90 11
-90 19
-90 91
-90 98
-3825.
+8100
+8200
+8300
 
-10 00
-20 00
-30 00
-41 00
-49 00
-50 00
-61 00
-69 00
-90 10
-90 90
-
-18
-
+Préparations pour le décapage des métaux; flux à souder ou à braser et
+autres préparations auxiliaires pour le soudage ou le brasage des métaux;
+pâtes et poudres à souder ou à braser composées de métal et d’autres
+produits; préparations des types utilisés pour l’enrobage ou le fourrage des
+électrodes ou des baguettes de soudage:
 – préparations pour le décapage des métaux; pâtes et poudres à souder
 ou à braser composées de métal et d’autres produits
 – autres
@@ -1550,17 +1578,94 @@ ailleurs:
 – liants préparés pour moules ou noyaux de fonderie:
 – – pour l’alimentation des animaux
 – – autres
-– acides naphténiques, leurs sels insolubles dans l’eau et leurs esters
 – carbures métalliques non agglomérés mélangés entre eux ou avec des
 liants métalliques
 – additifs préparés pour ciments, mortiers ou bétons
 – mortiers et bétons, non réfractaires
 – sorbitol autre que celui du no 2905.44
-– mélanges contenant des dérivés perhalogénés d’hydrocarbures
-acycliques contenant au moins deux halogènes différents:
-– – contenant des hydrocarbures acycliques perhalogénés uniquement
-avec du fluor et du chlore
+– mélanges contenant des dérivés halogénés du méthane, de l’éthane ou
+du propane:
+– – contenant des chlorofluorocarbures (CFC), même contenant des
+hydrochlorofluorocarbures (HCFC), des perfluorocarbures (PFC) ou
+des hydrofluorocarbures (HFC)
+– – contenant du bromochlorodifluorométhane, du bromotrifluorométhane ou des dibromotétrafluoroéthanes
+– – contenant des hydrobromofluorocarbures (HBFC)
+– – contenant des hydrochlorofluorocarbures (HCFC), même contenant
+des perfluorocarbures (PFC) ou des hydrofluorocarbures (HFC), mais
+ne contenant pas de chlorofluorocarbures (CFC)
+– – contenant du tétrachlorure de carbone
+– – contenant du trichloroéthane-1,1,1 (méthylchloroforme)
+– – contenant du bromométhane (bromure de méthyle) ou du bromochlorométhane
+– – contenant des perfluorocarbures (PFC) ou des hydrofluorocarbures
+(HFC), mais ne contenant pas de chlorofluorocarbures (CFC) ou
+d’hydrochlorofluorocarbures (HCFC)
 – – autres
+– mélanges et préparations contenant de l’oxiranne (oxyde d’éthylène),
+des polybromobiphényles (PBB), des polychlorobiphényles (PCB), des
+polychloroterphényles (PCT) ou du phosphate de tris(2,3-dibromopropyle):
+– – contenant de l’oxiranne (oxyde d’éthylène)
+– – contenant des polybromobiphényles (PBB), des polychloroterphényles (PCT) ou des polychlorobiphényles (PCB)
+– – contenant du phosphate de tris(2,3-dibromopropyle)
+
+19
+
+814.018
+
+Protection de l’équilibre écologique
+
+No du tarif
+
+Produit(s)/Groupe(s) de produits
+
+90 11
+90 19
+
+3825.
+
+90 91
+90 98
+
+10 00
+20 00
+30 00
+41 00
+49 00
+50 00
+61 00
+69 00
+90 10
+90 90
+3901.
+
+10 00
+20 00
+30 00
+90 10
+90 90
+
+3902.
+
+10 00
+20 00
+30 00
+90 10
+90 90
+
+3903.
+11 00
+19 00
+20 00
+30 00
+90 00
+3904.
+10 00
+21 00
+22 00
+30 00
+40 00
+
+20
+
 – autres:
 – – préparations à usages pharmaceutiques, préparations pour les
 industries alimentaires:
@@ -1588,57 +1693,6 @@ hydrauliques de liquides pour freins et de liquides antigel
 – autres:
 – – pour l’alimentation des animaux
 – – autres
-
-Taxe d’incitation sur les composés organiques volatils
-
-No du tarif
-
-814.018
-
-Produit(s)/Groupe(s) de produits
-
-3901.
-10 00
-20 00
-30 00
-90 10
-90 90
-3902.
-10 00
-20 00
-30 00
-90 10
-90 90
-3903.
-11 00
-19 00
-20 00
-30 00
-90 00
-3904.
-10 00
-21 00
-22 00
-30 00
-40 00
-50 00
-61 00
-69 00
-90 00
-3905.
-12 00
-19 00
-21 00
-29 00
-30 00
-91 00
-99 10
-99 90
-3906.
-10 00
-90 10
-90 90
-
 Polymères de l’éthylène, sous formes primaires:
 – polyéthylène d’une densité inférieure à 0,94
 – polyéthylène d’une densité égale ou supérieure à 0,94
@@ -1665,10 +1719,62 @@ formes primaires:
 – poly(chlorure de vinyle), non mélangé à d’autres substances
 – autre poly(chlorure de vinyle):
 – – non plastifié
-– –
-plastifié
+– – plastifié
 – copolymères du chlorure de vinyle et d’acétate de vinyle
 – autres copolymères du chlorure de vinyle
+
+Taxe d’incitation sur les composés organiques volatils
+
+No du tarif
+
+Produit(s)/Groupe(s) de produits
+
+50 00
+61 00
+69 00
+90 00
+3905.
+12 00
+19 00
+21 00
+29 00
+30 00
+91 00
+99 10
+99 90
+3906.
+
+10 00
+90 10
+90 90
+
+3907.
+
+10 10
+10 90
+20 10
+20 90
+30 10
+30 90
+40 00
+50 00
+60 00
+70 00
+91 00
+99 10
+99 80
+3908.
+
+814.018
+
+10 00
+90 00
+
+3909.
+10 10
+10 90
+20 00
+
 – polymères du chlorure de vinylidène
 – polymères fluorés:
 – – polytétrafluoroéthylène
@@ -1694,8 +1800,38 @@ Polymères acryliques sous formes primaires:
 – autres:
 – – produits selon listes dans la Partie 1b
 – – autres
+Polyacétals, autres polyéthers et résines époxydes, sous formes primaires;
+polycarbonates, résines alkydes, polyesters allyliques et autres polyesters,
+sous formes primaires:
+– polyacétals:
+– – produits selon listes dans la Partie 1b
+– – autres:
+– autres polyéthers
+– – produits selon listes dans la Partie 1b
+– – autres
+– résines époxydes:
+– – produits selon listes dans la Partie 1b
+– – autres
+– polycarbonates
+– résines alkydes
+– poly(éthylène téréphtalate)
+– poly(acide lactique)
+– autres polyesters:
+– – non saturés
+– – autres:
+– – – produits selon listes dans la Partie 1b
+– – – autres
+Polyamides sous formes primaires:
+– polyamide-6, -11, -12, -6,6, -6,9, -6,10 ou -6,12
+– autres
+Résines aminiques, résines phénoliques et polyuréthannes , sous formes
+primaires:
+– résines uréiques; résines de thiourée:
+– – produits selon listes dans la Partie 1b
+– – autres
+– résines mélaminiques
 
-19
+21
 
 814.018
 
@@ -1705,27 +1841,6 @@ No du tarif
 
 Produit(s)/Groupe(s) de produits
 
-3907.
-
-10 10
-10 90
-20 10
-20 90
-30 10
-30 90
-40 00
-50 00
-60 00
-91 00
-99 10
-99 90
-3908.
-10 00
-90 00
-3909.
-10 10
-10 90
-20 00
 30 00
 40 10
 40 90
@@ -1742,45 +1857,29 @@ Produit(s)/Groupe(s) de produits
 12 00
 20 00
 31 10
+31 90
+39 10
+39 90
+90 10
+90 90
+3913.
+10 00
+90 10
+90 90
+3914.
+00 10
+00 90
 
-20
+22
 
-Polyacétals, autres polyéthers et résines époxydes, sous formes primaires;
-polycarbonates, résines alkydes, polyesters allyliques et autres polyesters,
-sous formes primaires:
-– polyacétals:
-– – produits selon listes dans la Partie 1b
-– – autres
-– autres polyéthers
-– – produits selon listes dans la Partie 1b
-– – autres
-– résines époxydes:
-– – produits selon listes dans la Partie 1b
-– – autres
-– polycarbonates
-– résines alkydes
-– poly(éthylène téréphtalate)
-– autres polyesters:
-– – non saturés
-– – autres:
-– – – produits selon listes dans la Partie 1b
-– – – autres
-Polyamides sous formes primaires:
-– polyamide-6, -11, -12, -6,6, -6,9, -6,10 ou -6,12
-– autres
-Résines aminiques, résines phénoliques et polyuréthannes , sous formes
-primaires:
-– résines uréiques; résines de thiourée:
-– – produits selon listes dans la Partie 1b
-–– – autres
-– résines mélaminiques
 – autres résines aminiques
 – résines phénoliques:
 – – produits selon listes dans la Partie 1b
 – – autres
 – polyuréthannes
 Silicones sous formes primaires
-Résines de pétrole, résines de coumarone-indène, polyterpènes, polysulfures, polysulfones et autres produits mentionnés dans la Note 3 du
+Résines de pétrole, résines de coumarone-indène, polyterpènes,
+polysulfures, polysulfones et autres produits mentionnés dans la Note 3 du
 présent Chapitre, non dénommés ni compris ailleurs, sous formes
 primaires:
 – résines de pétrole, résines de coumarone, résines d’indène, résines de
@@ -1799,28 +1898,6 @@ sous formes primaires:
 – éthers de cellulose:
 – – carboxyméthylcellulose et ses sels:
 – – – produits selon listes dans la Partie 1b
-
-Taxe d’incitation sur les composés organiques volatils
-
-No du tarif
-
-814.018
-
-Produit(s)/Groupe(s) de produits
-
-31 90
-39 10
-39 90
-90 10
-90 90
-3913.
-10 00
-90 10
-90 90
-3914.
-00 10
-00 90
-
 – – – autres
 – – autres:
 – – – produits selon listes dans la Partie 1b
@@ -1839,11 +1916,3 @@ Echangeurs d’ions à base de polymères des nos 3901 à 3913, sous formes
 primaires:
 – produits selon listes dans la Partie 1b
 – autres
-
-21
-
-814.018
-
-22
-
-Protection de l’équilibre écologique
