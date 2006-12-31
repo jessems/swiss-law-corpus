@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.520"
 title: "Lotterieverordnung"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/99534/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/99546/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19471"
 format: "pdf"
 ---
@@ -420,7 +420,7 @@ Art. 29
 
 indiqué dans l’autorisation, l’Office de la population et des migrations en ordonne, par voie de décision,
 l’affectation conforme ou, si cette solution semble inopportune, la restitution au Fonds de loterie.
-2 L’article 58 du Code pénal suisse du 21 décembre 1937 (CP) [RS 311.0] est réservé.
+2 Les articles 70 et 71 du Code pénal suisse (CP) [RS 311.0] sont réservés. [Teneur du 26. 4. 2006]
 
 2. Affectation des bénéfices des loteries attribués au canton (recettes de loterie)
 2.1 Dispositions générales
@@ -539,6 +539,28 @@ Art. 40
 Corapport de la Direction de la police et des affaires militaires
 Les projets d’arrêtés prévoyant le prélèvement de subventions sur le Fonds pour les actions culturelles
 sont soumis au corapport de la Direction de la police et des affaires militaires.
+2.3 Subventions périodiques [Introduit le 2. 11. 2005]
+Art. 40a [Introduit le 2. 11. 2005]
+1 Des subventions périodiques prélevées sur le Fonds de loterie peuvent être accordées conformément à
+
+l'article 48a de la loi du 4 mai 1993 sur les loteries [RSB 935.52] si les conditions suivantes sont réunies:
+a
+
+l'organisation bénéficiaire a exclusivement un caractère d'utilité publique et ne s'acquitte pas
+d'obligations de droit public;
+
+b
+
+elle vise principalement la protection et la conservation d'un monument historique relevé dans
+l'inventaire suisse des biens culturels d'importance nationale; et
+
+c
+
+l'accès du public est garanti.
+
+2 Les subventions portent sur les frais de conservation et d'entretien des monuments historiques, dans la
+
+mesure où la nécessité de les financer est attestée.
 3. Dispositions transitoires et dispositions finales
 Art. 41
 Demandes pendantes
@@ -550,6 +572,7 @@ L’ordonnance du 26 janvier 1994 sur les loteries (OL; RSB 935.520) est abrogé
 Art. 43
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2005.
+
 Berne, le 20 octobre 2004
 Au nom du Conseil-exécutif,
 la présidente: Egger-Jenzer
@@ -557,8 +580,11 @@ le chancelier: Nuspliger
 Appendice
 20.10.2004 O
 ROB 04–83; en vigueur dès le 1. 1. 2005
-Modification
+Modifications
 2.11.2005 O
 ROB 05–130 (art. 23); O sur le statut particulier du Jura bernois et sur la minorité francophone du district
-
 bilingue de Bienne (O sur le statut particulier, OStP); en vigueur dès le 1. 1. 2006
+2.11.2005 O
+ROB 06–9; en vigueur dès le 1. 1. 2007
+26.4.2006 O
+ROB 06–54; en vigueur dès le 1. 1. 2007

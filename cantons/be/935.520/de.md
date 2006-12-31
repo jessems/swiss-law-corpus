@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.520"
 title: "Lotterieverordnung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/99534/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/99546/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19471"
 format: "pdf"
 ---
@@ -416,9 +416,10 @@ Art. 29
 der Bewilligung angegebenen Zweck eingesetzt, so verfügt das Amt für Migration und Personenstand
 deren bewilligungsgemässe Verwendung oder, wenn dies nicht zweckmässig erscheint, deren Zuführung
 an den Lotteriefonds.
-2 Artikel 58 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937 (StGB) [SR 311.0] bleibt
+2 Artikel 70 und 71 des Schweizerischen Strafgesetzbuchs (StGB [SR 311.0]) bleiben vorbehalten.
 
-vorbehalten.
+[Fassung vom 26. 4. 2006]
+
 2. Verwendung der dem Kanton zufliessenden Erträge aus Lotterien (Lotteriegelder)
 2.1 Allgemeine Bestimmungen
 Art. 30
@@ -534,6 +535,27 @@ Art. 40
 Mitwirkung der Polizei- und Militärdirektion bei Beiträgen aus dem Fonds für kulturelle Aktionen
 Die Beschlussentwürfe für Beiträge aus dem Fonds für kulturelle Aktionen sind der Polizei- und
 Militärdirektion zum Mitbericht zu unterbreiten.
+2.3 Wiederkehrende Beiträge [Eingefügt am 2. 11. 2005]
+Art. 40a [Eingefügt am 2. 11. 2005]
+1 Wiederkehrende Beiträge aus dem Lotteriefonds gemäss Artikel 48a des Lotteriegesetzes vom 4. Mai
+
+1993 [BSG 935.52] können ausgerichtet werden, wenn folgende Kriterien alle erfüllt sind:
+a
+
+Die Organisation hat ausschliesslich gemeinnützigen Charakter und erfüllt keine öffentlichrechtlichen Verpflichtungen.
+
+b
+
+Der Hauptzweck der Organisation ist der Schutz und die Erhaltung eines Baudenkmals, welches
+im Schweizerischen Inventar der Kulturgüter als von nationaler Bedeutung eingestuft ist.
+
+c
+
+Der Zugang der Öffentlichkeit zu den Anlagen muss gewährleistet sein.
+
+2 Beiträge werden gewährt an die Kosten der Erhaltung und Pflege der Baudenkmäler, soweit die
+
+finanzielle Notwendigkeit ausgewiesen ist.
 3. Schluss- und Übergangsbestimmungen
 Art. 41
 Hängige Gesuche
@@ -549,9 +571,14 @@ Bern, 20. Oktober 2004
 Im Namen des Regierungsrates
 Die Präsidentin: Egger-Jenzer
 Der Staatsschreiber: Nuspliger
+
 Anhang
 20.10.2004 V
 BAG 04–83, in Kraft am 1. 1. 2005
 Änderungen
 2.11.2005 V
 Sonderstatutsverordnung, BAG 05–130 (Art. 23), in Kraft am 1. 1. 2006
+2.11.2005 V
+BAG 06–9, in Kraft am 1. 1. 2007
+26.4.2006 V
+BAG 06–54, in Kraft am 1. 1. 2007
