@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "821.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Landwirtschaft"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/63906/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/63908/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12212"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Landwirtschaftsgesetz)
 vom 24. Oktober 2001 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 29. April 1998 über die
-Landwirtschaft (Landwirtschafts-gesetz, LwG) 2 ,
+Landwirtschaft (Landwirtschaftsgesetz, LwG) 2 ,
 beschliesst:
 I.
 
@@ -182,7 +182,7 @@ Art. 12
 
 Betriebshilfe
 
-Der Kanton gewährt Betriebshilfe in Form von zinslosen Darlehen ge-mäss den bundesrechtlichen Bestimmungen.
+Der Kanton gewährt Betriebshilfe in Form von zinslosen Darlehen gemäss den bundesrechtlichen Bestimmungen.
 Art. 13
 
 Umschulung
@@ -358,7 +358,7 @@ Art. 27
 
 Landwirtschaftsamt
 
-Das Landwirtschaftsamt vollzieht alle dem Kanton gemäss der Landwirt-schaftsgesetzgebung zufallenden Aufgaben,
+Das Landwirtschaftsamt vollzieht alle dem Kanton gemäss der Landwirtschaftsgesetzgebung zufallenden Aufgaben,
 soweit diese nicht einer andern Instanz übertragen sind.
 Art. 28
 
@@ -401,8 +401,8 @@ Art. 32
 
 Strafbestimmung
 
-Widerhandlungen gegen Vorschriften dieses Gesetzes sowie darauf gestützte Erlasse und Verfügungen werden mit Haft
-oder Busse bestraft; vorbehalten bleiben die Strafbestimmungen der Bundesgesetzgebung.
+Widerhandlungen gegen Vorschriften dieses Gesetzes sowie darauf gestützte Erlasse und Verfügungen werden mit
+Busse 20 bestraft; vorbehalten bleiben die Strafbestimmungen der Bundesgesetzgebung.
 IX.
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
@@ -566,3 +566,7 @@ A 1983, 944; A 1984, 1
 19
 
 Datum des Inkrafttretens: 1. Januar 2002; vom Bund genehmigt am 28. Januar 2002
+
+20
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
