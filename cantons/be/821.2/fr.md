@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "821.2"
 title: "Verordnung über die Gewässerschutzmassnahmen bei Verlust von Mineralöl und andern gefährlichen Flüssigkeiten"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/104537/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/104554/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20052"
 format: "pdf"
 ---
@@ -17,10 +17,10 @@ sur les mesures de protection des eaux à prendre lors d'écoulements
 d'huile minérale et d'autres liquides dangereux (Ordonnance sur la
 lutte contre les accidents d'hydrocarbures)
 Le Conseil-exécutif du canton de Berne,
-vu l'article 5 de la loi du 6 octobre 1940 portant introduction du Code pénal suisse [RSB 311.1] , les articles
-10 et 33 de la loi cantonale sur la protection des eaux du 11 novembre 1996 (LCPE) [RSB 821.0] , l'article
+vu l'article 5 de la loi du 6 octobre 1940 portant introduction du Code pénal suisse [RSB 311.1], les articles
+10 et 33 de la loi cantonale sur la protection des eaux du 11 novembre 1996 (LCPE) [RSB 821.0], l'article
 44, alinéas 3 et 4, ainsi que l'article 46 de la loi sur la protection contre le feu et sur les sapeurs-pompiers
-du 20 janvier 1994 (LPFSP) [RSB 871.11] , [Teneur du 18. 9. 2002]
+du 20 janvier 1994 (LPFSP) [RSB 871.11], [Teneur du 18. 9. 2002]
 sur proposition de la Direction des travaux publics, des transports et de l'énergie [Teneur du 24. 3. 1993] ,
 arrête:
 I. But et organisation des mesures de protection
@@ -46,18 +46,22 @@ selon l'alinéa 1 ainsi que leur paiement. [Teneur du 18. 9. 2002]
 4 La lutte contre les accidents dus aux hydrocarbures est menée par [Introduit le 20. 9. 2000]
 
 a
-b
-c
 
 les services communaux de lutte contre les accidents dus aux hydrocarbures,
+
+b
+
 les centres d'intervention spéciaux cantonaux,
+
+c
+
 les postes d'intervention d'entreprises.
 
 Art. 3
 Organisation au sein des communes
 1 Le corps des sapeurs-pompiers de la commune, sous la direction de son commandant [Teneur du 18. 9.
 
-2002] , est chargé, sur plan communal, de la lutte contre les accidents d'hydrocarbures. Avec l'accord de
+2002], est chargé, sur plan communal, de la lutte contre les accidents d'hydrocarbures. Avec l'accord de
 l'AIB [Teneur du 18. 9. 2002] , une commune peut exceptionnellement confier cette tâche à une autre
 
 organisation.
@@ -69,10 +73,10 @@ accidents d'hydrocarbures.
 
 peuvent convenir d'agir en commun ou de créer un service commun de lutte contre les dégâts dus aux
 hydrocarbures.
+
 4 Les dispositions légales et réglementaires sur la défense contre le feu s'appliquent par analogie aux
 
 services communaux de lutte contre les accidents d'hydrocarbures.
-
 5 La surveillance directe des services communaux de lutte contre les accidents d'hydrocarbures est
 
 exercée, d'entente avec le commandant du centre d'intervention cantonal, par les organes compétents en
@@ -90,18 +94,28 @@ b Attributions du commandant
 
 suivantes:
 –
-–
-–
-–
-–
-–
 
 la création d'un plan d'intervention pour la région qui lui est assignée;
+
+–
+
 l'incorporation et l'instruction de l'équipe, ainsi que l'organisation d'un exercice au moins par an;
+
+–
+
 l'organisation d'un service de piquet;
+
+–
+
 l'organisation et la surveillance des travaux d'assainissement et de débarrassage après un
 accident;
+
+–
+
 la surveillance de l'entretien et le complètement du matériel;
+
+–
+
 l'élaboration, à l'intention de l'AIB [Teneur du 18. 9. 2002] , d'un rapport et d'un décompte après
 chaque intervention.
 
@@ -117,13 +131,13 @@ les équipes d'autres centres d'intervention cantonaux.
 
 de construction, de forage, de réduction de produits pétroliers, de même qu'avec des tuileries, fabriques
 de ciment, dépôts, etc., afin d'assurer leur intervention. Ces accords sont conclus par l'AIB [Teneur du 18.
-9. 2002] .
+9. 2002].
 Art. 6
 Cas spéciaux; intervention des entreprises
-1 L'AIB [Teneur du 18. 9. 2002] peut, d'entente avec les directions compétentes des entreprises (autoroutes,
+1 L'AIB [Teneur du 18. 9. 2002] peut, d'entente avec les directions compétentes des entreprises
 
-places d'aviation, chemins de fer, fabriques, etc.) ou avec les autorités en cause (service des autoroutes,
-etc.) prévoir des réglementations spéciales en vue de lutter contre les suites des accidents
+(autoroutes, places d'aviation, chemins de fer, fabriques, etc.) ou avec les autorités en cause (service des
+autoroutes, etc.) prévoir des réglementations spéciales en vue de lutter contre les suites des accidents
 d'hydrocarbures et conclure les accords voulus.
 2 Les entreprises et exploitations qui, par suite du stockage, du traitement, du transbordement ou du
 
@@ -138,11 +152,11 @@ des déchets (OPED). [Teneur du 18. 9. 2002]
 4 Demeurent réservées les prescriptions fédérales dérogeant à la présente réglementation.
 
 Art. 7
+
 Police des lacs
 L'intervention de la police des lacs sera réglée, d'entente avec l'AIB et l'OPED [Teneur du 18. 9. 2002] , par
 ordonnance de la Direction cantonale de la police.
 Art. 8
-
 Entraide intercantonale
 1 Dans le cadre des conventions à conclure par l'ECO, d'entente avec la TTE, [Teneur du 18. 9. 2002] avec
 
@@ -154,11 +168,11 @@ question des frais.
 II. Mesures à entreprendre lors des accidents
 Art. 9
 Mesures de protection à entreprendre par le responsable
-1 Celui qui, par des hydrocarbures ou autres liquides dangereux, met en danger des eaux superficielles ou
+1 Celui qui, par des hydrocarbures ou autres liquides dangereux, met en danger des eaux superficielles
 
-souterraines ou leur cause des dommages, de même que celui qui répond des suites d'un pareil danger
-ou dommage, doit entreprendre toutes les mesures servant à éliminer les dommages ou à les empêcher
-de se produire.
+ou souterraines ou leur cause des dommages, de même que celui qui répond des suites d'un pareil
+danger ou dommage, doit entreprendre toutes les mesures servant à éliminer les dommages ou à les
+empêcher de se produire.
 2 S'il omet d'entreprendre ces mesures, l'autorité compétente peut les faire exécuter à ses frais après
 
 expiration d'un délai resté inutilisé et après commination des suites légales du défaut.
@@ -203,10 +217,11 @@ commandant local responsable doit faire appel au centre d'intervention compéten
 2 Les communes prêteront main-forte au centre d'intervention cantonal par leurs services auxiliaires
 
 (service communal de lutte contre les accidents d'hydrocarbures, organes des alimentations en eau
-menacées, sapeurs-pompiers, protection civile, cantonniers, etc.).
-3 La direction des opérations est assumée par le commandant du centre d'intervention cantonal ou par son
 
-suppléant.
+menacées, sapeurs-pompiers, protection civile, cantonniers, etc.).
+3 La direction des opérations est assumée par le commandant du centre d'intervention cantonal ou par
+
+son suppléant.
 4 Les centres d'intervention cantonaux se prêteront main-forte mutuellement en cas de nécessité.
 
 Art. 13
@@ -238,7 +253,7 @@ locale.
 2 ... [Abrogé le 20. 9. 2000]
 3 Il est loisible aux communes de se procurer à leurs propres frais, d'entente avec l'AIB [Teneur du 18. 9.
 
-2002] , du matériel supplémentaire de lutte contre les accidents d'hydrocarbures.
+2002], du matériel supplémentaire de lutte contre les accidents d'hydrocarbures.
 
 Art. 17
 Equipement des centres d'intervention cantonaux
@@ -251,15 +266,15 @@ Equipement des centres d'intervention cantonaux
 3 L'entretien ordinaire du matériel est à la charge de la commune du centre d'intervention spécial. Les
 
 réparations extraordinaires, comme celles d'une certaine importance, sont à la charge du canton, pour
-autant qu'elles ne soient pas imputables à une négligence dans l'utilisation de ce matériel. [Teneur du 20. 9.
-2000]
+autant qu'elles ne soient pas imputables à une négligence dans l'utilisation de ce matériel. [Teneur du 20.
+9. 2000]
 4 ... [Abrogé le 20. 9. 2000]
 
 Art. 18
 Formation des commandants
-1 L'AIB [Teneur du 18. 9. 2002] s'occupe, d'entente avec l'OPED [Teneur du 20. 9. 2000] , de la formation des
+1 L'AIB [Teneur du 18. 9. 2002] s'occupe, d'entente avec l'OPED [Teneur du 20. 9. 2000] , de la formation
 
-commandants des centres d'intervention et des commandants des services communaux, ainsi que de
+des commandants des centres d'intervention et des commandants des services communaux, ainsi que de
 leurs remplaçants.
 2 Cette Assurance [Teneur du 20. 9. 2000] organise, selon les besoins, un cours de répétition central pour
 
@@ -272,15 +287,16 @@ chargées de tâches particulières sont supportés par le canton. [Teneur du 20
 
 supportés par les communes; les honoraires des instructeurs et rapporteurs, pour autant qu'il ne s'agit pas
 de fonctionnaires de l'Etat, sont mis à la charge du canton.
-
 Art. 18a [Introduit le 20. 9. 2000]
 Indemnités
 Le canton verse chaque année des indemnités appropriées aux centres d'intervention spéciaux pour
 a
-b
 
 la mise à disposition de conseillers et conseillères techniques en cas d'accidents dus à des
 produits chimiques;
+
+b
+
 les activités de l'expert ou de l'experte du canton en matière de protection contre les radiations.
 
 Art. 19
@@ -304,7 +320,7 @@ d'intervention cantonaux de lutte contre les accidents d'hydrocarbures seront co
 IV. Responsabilité, frais et droit récursoire
 Art. 21 [Teneur du 12. 1. 1983]
 Responsabilité
-1 Conformément à l'article 8 de la loi fédérale sur la protection des eaux [RS 814.20] , il existe un droit
+1 Conformément à l'article 8 de la loi fédérale sur la protection des eaux [RS 814.20], il existe un droit
 
 récursoire pour les frais des mesures nécessaires permettant d'éviter, de déterminer ou d'éliminer toute
 atteinte dommageable aux eaux souterraines ou superficielles.
@@ -318,31 +334,44 @@ Frais déterminants
 tous les frais de la lutte contre les accidents d'hydrocarbures, des interventions et des autres mesures,
 notamment les frais
 –
-–
-–
-–
-–
-–
-–
-–
 
 du matériel de consommation;
+
+–
+
 de remplacement du matériel devenu inutilisable;
+
+–
+
 des interventions et de la remise en état du matériel;
+
+–
+
 d'une quote-part convenable de l'entretien et de l'amortissement du matériel et des autres
 installations nécessaires à la lutte contre les accidents d'hydrocarbures;
+
+–
+
 de l'intervention de l'équipe, y compris une quote-part convenable des frais de formation et de la
 mise de piquet, ainsi que de l'assurance;
+
+–
+
 de l'intervention des fonctionnaires de l'Etat;
+
+–
+
 des prétentions à indemnité découlant de l'atteinte à la propriété des tiers commise à l'occasion
 de l'exécution des mesures de protection;
+
+–
+
 des services auxiliaires dont l'aide a été demandée.
 
 2 L'AIB [Teneur du 18. 9. 2002] édicte un tarif sur les frais à compenser. [Teneur du 20. 9. 2000]
 
 Art. 23
 Perception des frais
-
 1 Si le service communal de lutte contre les accidents d'hydrocarbures est seul à être intervenu, c'est la
 
 commune qui encaisse les frais y relatifs auprès de la personne responsable. Si celle-ci refuse, le conseil
@@ -384,34 +413,42 @@ Art. 24
 Dispositions pénales
 1 Celui qui omet d'annoncer un accident selon l'article 10 de la présente ordonnance sera puni d'une
 
-amende allant jusqu'à 2000 francs, si c'est lui qui a provoqué l'accident ou s'il est responsable des suites
-qui en découlent. Dans des cas graves, il peut être prononcé une peine d'arrêts allant jusqu'à trois mois.
+amende, si c'est lui qui a provoqué l'accident ou s'il répond de ses conséquences. [Teneur du 26. 4. 2006]
 2 L'application des dispositions pénales de la législation fédérale demeure réservée.
 
 Art. 25
 Disposition transistoire
-A partir du 1 er janvier 1970, la Direction des travaux publics, des transports et de l'énergie [Teneur du 24.
+A partir du 1er janvier 1970, la Direction des travaux publics, des transports et de l'énergie [Teneur du 24.
 3. 1993] sera chargée de la comptabilité, de l'inventaire, ainsi que du paiement des frais d'intervention et
 de matériel de l'organisme cantonal de lutte contre les accidents d'hydrocarbures; la Direction de la police
 est libérée de ces obligations, dans la mesure où celles-ci lui incombaient avant cette date.
+
 Art. 26
 Entrée en vigueur
 1 La présente ordonnance entrera en vigueur dès sa publication dans la Feuille officielle.
-2 Toutes prescriptions contraires, en particulier l'arrêté du Conseil-exécutif N o 1483 du 25 février 1966,
+2 Toutes prescriptions contraires, en particulier l'arrêté du Conseil-exécutif No 1483 du 25 février 1966,
 
 sont abrogées.
-
 Berne, 30 décembre 1969
 Au nom du Conseil-exécutif,
 le président: Moser
 le chancelier: Stucki
 Appendice
-30. 12. 1969 O BL 1969/337, en vigueur dès le 1. 1. 1970
+30.12.1969 O
+BL 1969/337, en vigueur dès le 1. 1. 1970
 Modifications
-27. 9. 1972 O BL 1972/358; O sur la protection des eaux (Art. 117); en vigueur dès le 1. 10. 1972
-26. 9. 1979 O BL 1979/146; en vigueur dès le 1. 11. 1979
-12. 1. 1983 O BL 1983/15; O cantonale sur la protection des eaux (art. 114); en vigueur dès le 1. 4. 1983
-24. 3. 1993 O BL 1993; en vigueur dès le 1. 1. 1993
-20. 9. 2000 O ROB 00–83; en vigueur dès le 1. 1. 2001
-18. 9. 2002 O ROB 02–64 (II.); O sur la protection contre le feu et sur les sapeurs-pompiers (OPFSP); en
-vigueur dès le 1. 1. 2003
+27.9.1972 O
+BL 1972/358; O sur la protection des eaux (Art. 117); en vigueur dès le 1. 10. 1972
+26.9.1979 O
+BL 1979/146; en vigueur dès le 1. 11. 1979
+12.1.1983 O
+BL 1983/15; O cantonale sur la protection des eaux (art. 114); en vigueur dès le 1. 4. 1983
+24.3.1993 O
+BL 1993; en vigueur dès le 1. 1. 1993
+20.9.2000 O
+ROB 00–83; en vigueur dès le 1. 1. 2001
+18.9.2002 O
+ROB 02–64 (II.); O sur la protection contre le feu et sur les sapeurs-pompiers (OPFSP); en vigueur dès le
+1. 1. 2003
+26.4.2006 O
+ROB 06–55; en vigueur dès le 1. 1. 2007
