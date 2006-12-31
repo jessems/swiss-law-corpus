@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "260a"
 title: "Gesetz über die Zivilprozessordnung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/55600/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/55601/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10478"
 format: "pdf"
 ---
@@ -69,10 +69,10 @@ Bundesrechts und der Staatsverträge beansprucht und gewährt.
 2
 
 II. Zuständigkeiten und Streitwert
+
 1. Sachliche Zuständigkeit
 
 a. Friedensrichter
-
 §5
 Der Friedensrichter führt vor Prozessbeginn den Aussöhnungsversuch durch, soweit dieses Gesetz keine
 Ausnahmen vorsieht oder nicht andere Instanzen nach den §§ 6, 10 und 16 Absatz 3 zuständig sind.
@@ -81,7 +81,6 @@ Ausnahmen vorsieht oder nicht andere Instanzen nach den §§ 6, 10 und 16 Absatz
 Absatz 2 3
 
 b. Schlichtungsbehörde für Miete und Pacht
-
 §6
 Die Schlichtungsbehörde führt bei Streitigkeiten aus Miete und nichtlandwirtschaftlicher Pacht von Wohnund Geschäftsräumen den Einigungsversuch durch, fällt die ihr nach Bundesrecht zugewiesenen Entscheide
 und amtet auf Verlangen der Parteien als Schiedsgericht.
@@ -92,7 +91,6 @@ und amtet auf Verlangen der Parteien als Schiedsgericht.
 Das Nähere regelt das Gesetz über die Schlichtungsbehörde für Miete und Pacht vom 27. Juni 1994 4 .
 
 c. Amtsgerichtspräsident
-
 §7
 1
 
@@ -112,24 +110,25 @@ Der Amtsgerichtspräsident kann einzelne Streitigkeiten einem Amtsrichter zur En
 
 § 7a 5
 
-Scheidungsprozesse
+Scheidungsprozesse und Auflösung eingetragener Partnerschaften
 
 Der Amtsgerichtspräsident führt bei Klagen auf Scheidung der Ehe (Art. 114 und 115 des Schweizerischen
-Zivilgesetzbuches 6 , ZGB) den Aussöhnungsversuch durch.
+Zivilgesetzbuches 6 , ZGB) und auf Auflösung der eingetragenen Partnerschaft (Art. 30 des Bundesgesetzes
+über die eingetragene Partnerschaft vom 18. Juni 2004 6a , PartG) den Aussöhnungsversuch durch.
 1
 
 2
 
 Er ist zuständig für
 
-a.
-
-gemeinsame Scheidungsbegehren mit umfassender Einigung (Art. 111 ZGB),
-
+a. gemeinsame Scheidungsbegehren oder gemeinsame Begehren auf Auflösung der eingetragenen
+Partnerschaft mit je umfassender Einigung (Art. 111 ZGB und Art. 29 Abs. 1 und 2 PartG),
 b. gemeinsame Scheidungsbegehren mit Teileinigung (Art. 112 ZGB) sowie Klagen auf Scheidung der Ehe
-
-(Art. 114 und 115 ZGB) bis feststeht, dass das Verfahren nicht einer Erledigung nach Artikel 111 ZGB
-zugeführt werden kann.
+(Art. 114 und 115 ZGB), bis feststeht, dass das Verfahren nicht einer Erledigung nach Artikel 111 ZGB
+zugeführt werden kann,
+c. gemeinsame Begehren auf Auflösung der eingetragenen Partnerschaft mit Teileinigung (Art. 29 Abs. 3
+PartG) sowie Klagen auf Auflösung der eingetragenen Partnerschaft (Art. 30 PartG), bis feststeht, dass das
+Verfahren nicht einer Erledigung nach Artikel 29 Absätze 1 und 2 PartG zugeführt werden kann.
 
 3
 
@@ -140,9 +139,10 @@ a.
 Sicherheitsleistungen,
 
 b. die Bewilligung der unentgeltlichen Rechtspflege,
-c. vorsorgliche Massnahmen nach § 227 und nach Bundesrecht, wenn der Scheidungsprozess rechtshängig
-ist,
-d. vorsorgliche Beweisabnahmen nach § 228, wenn der Scheidungsprozess rechtshängig ist.
+c. vorsorgliche Massnahmen nach § 227 und nach Bundesrecht, wenn der Scheidungsprozess oder der
+Prozess betreffend die Auflösung der eingetragenen Partnerschaft rechtshängig ist,
+d. vorsorgliche Beweisabnahmen nach § 228, wenn der Scheidungsprozess oder der Prozess betreffend die
+Auflösung der eingetragenen Partnerschaft rechtshängig ist.
 
 Er kann die Durchführung des Aussöhnungsversuchs oder einzelner Verfahren einem Amtsrichter
 übertragen.
@@ -165,7 +165,6 @@ Amt zu vollziehen und nicht das Obergericht zuständig ist.
 Er kann den Vollzug der Amtshandlung einem Amtsrichter übertragen.
 
 d. Amtsgericht
-
 §9
 Soweit das Gesetz nichts anderes bestimmt, entscheidet das Amtsgericht
 a. Streitigkeiten, deren Streitwert 8000 Franken übersteigt oder nach der Natur der Sache nicht geschätzt
@@ -173,7 +172,6 @@ werden kann,
 b. Streitigkeiten, für die kein anderer Richter zuständig ist.
 
 e. Arbeitsgericht
-
 § 10
 Das Arbeitsgericht ist ausschliesslich zuständig für Streitigkeiten aus dem Arbeitsverhältnis bis zu einem
 Streitwert von 30000 Franken. 7
@@ -184,7 +182,6 @@ Streitwert von 30000 Franken. 7
 Das Nähere regelt das Gesetz über das Arbeitsgericht vom 8. März 1977 8 .
 
 f. Obergericht
-
 § 11
 
 Einzige kantonale Instanz
@@ -227,12 +224,10 @@ Das Obergericht erledigt Rechtshilfegesuche, soweit Konkordate oder Staatsvertr�
 erklären.
 
 g. Besondere Zuständigkeiten
-
 § 15
+1
 
 Präsident des zuständigen Gerichts
-
-1
 
 Der Präsident des in der Hauptsache zuständigen Gerichts leitet den Prozess.
 
@@ -267,7 +262,7 @@ Er leitet mit Ausnahme der Hauptverhandlung den Prozess und führt Instruktionsv
 
 3
 
-Er führt in familienrechtlichen Streitigkeiten den Aussöhnungsversuch durch.
+Er führt in familien- und partnerschaftsrechtlichen Streitigkeiten den Aussöhnungsversuch durch. 10a
 
 4
 
@@ -317,8 +312,6 @@ Bei Haupt- und Widerklage ist der höhere Streitwert massgebend.
 § 20
 1
 
-2
-
 Wiederkehrende Leistungen
 
 Als Streitwert wiederkehrender Leistungen oder Nutzungen gilt der Kapitalwert.
@@ -352,21 +345,26 @@ wird.
 3. Örtliche Zuständigkeit
 
 Zwischentitel 11
-§ 23 12 Grundsatz
+§ 23 12
+
+Grundsatz
+
 Die örtliche Zuständigkeit für bundesrechtliche und kantonalrechtliche Zivilsachen richtet sich nach dem
 Bundesgesetz über den Gerichtsstand in Zivilsachen (Gerichtsstandsgesetz, GestG) vom 24. März 2000 13 .
 Zwischentitel 14
 §§ 24 und 25 15
-§ 26 16 Kanton und kantonale Anstalten
+§ 26 16
+
+Kanton und kantonale Anstalten
+
 Sieht das Bundesgesetz über den Gerichtsstand in Zivilsachen nichts anderes vor, sind Klagen gegen den
+
 Kanton Luzern und seine selbständigen Anstalten in Luzern zu erheben.
 Zwischentitel 17
 §§ 27–31 18
 Zwischentitel 19
 §§ 32–34 20
 Zwischentitel 21
-22
-
 §§ 35 und 36 22
 Zwischentitel 23
 § 37
@@ -400,13 +398,16 @@ a.
 er Partei ist oder an der Sache sonstwie ein eigenes Interesse hat,
 
 b. eine der folgenden Personen Partei ist:
-1. Ehegatte oder -gattin, Verlobter oder Verlobte beziehungsweise mit ihm in eheähnlicher Gemeinschaft
-lebende Person,
-2. Verwandte in der geraden Linie, Stiefeltern oder Stiefkinder, Schwiegereltern, Schwiegersöhne oder
-Schwiegertöchter,
+1. Ehegatte oder -gattin, eingetragener Partner oder eingetragene Partnerin, Verlobter oder Verlobte
+beziehungsweise mit ihm in eheähnlicher Gemeinschaft lebende Person,
+2. Verwandte in der geraden Linie, Stiefeltern oder Stiefkinder sowie eingetragene Partner der Eltern
+oder Kinder des eingetragenen Partners; Schwiegereltern oder Eltern des eingetragenen Partners,
+Schwiegersöhne oder Schwiegertöchter,
 3. Verwandte oder Verschwägerte in der Seitenlinie bis zum Grad der Geschwisterkinder,
-4. Ehegatten von Geschwistern des eigenen Ehegatten oder der eigenen Ehegattin,
-5. Pflegeeltern oder Pflegekinder,
+4. Ehegatten oder eingetragene Partner von Geschwistern des eigenen Ehegatten oder des eigenen
+eingetragenen Partners,
+
+5. Pflegeeltern oder Pflegekinder, 24a
 c.
 
 er Vertreter, Beauftragter, Angestellter oder Organ einer Partei ist,
@@ -418,20 +419,20 @@ seinen Ausstand verlangt,
 f.
 
 eine der folgenden Personen Parteivertreter ist:
+1. Ehegatte oder -gattin, eingetragener Partner oder eingetragene Partnerin, Verlobter oder Verlobte
+beziehungsweise mit ihm in eheähnlicher Gemeinschaft lebende Person,
+2. Verwandte in der geraden Linie, Stiefeltern oder Stiefkinder sowie eingetragene Partner der Eltern
+oder Kinder des eingetragenen Partners; Schwiegereltern oder Eltern des eingetragenen Partners,
+Schwiegersöhne und Schwiegertöchter,
+3. Geschwister, 24a
 
-1. Ehegatte oder -gattin, Verlobter oder Verlobte beziehungsweise mit ihm in eheähnlicher Gemeinschaft
-lebende Person,
-2. Verwandte in der geraden Linie, Stiefeltern oder Stiefkinder, Schwiegereltern, Schwiegersöhne oder
-Schwiegertöchter,
-
-3. Geschwister,
 g.
-
-2
 
 er aus einem andern Grund als befangen erscheint.
 
-Die auf einer Ehe beruhenden Ausstandsgründe bleiben auch nach Auflösung der Ehe bestehen.
+Die auf einer Ehe oder einer eingetragenen Partnerschaft beruhenden Ausstandsgründe bleiben auch nach
+deren Auflösung bestehen. 24a
+2
 
 § 40
 
@@ -491,15 +492,13 @@ Ausstandsgrund.
 
 2
 
-2
-
 Es entscheidet der in der Sache selber zuständige Richter.
 
 IV. Parteien
+
 1. Prozessfähigkeit und Vertretung
 
 a. Prozessfähigkeit
-
 § 44
 
 Grundsatz
@@ -525,7 +524,6 @@ davon Kenntnis. Nötigenfalls ernennt er einen vorläufigen Vertreter.
 2
 
 b. Vertretung
-
 § 46
 1
 
@@ -615,7 +613,6 @@ einstellen oder die Verfahren vereinigen.
 2
 
 § 52
-1
 
 Nebenintervention
 
@@ -753,8 +750,6 @@ Die Öffentlichkeit kann von Amtes wegen oder auf Antrag einer Partei ausgeschlo
 
 3
 
-3
-
 Nichtamtliche Bild- und Tonaufnahmen sind unzulässig.
 
 § 63
@@ -781,7 +776,6 @@ befassten Instanz vorzutragen oder sie auf andere Weise zu beeinflussen.
 2. Akten
 
 a. Gerichtsakten
-
 § 65
 
 Aktensammlung und Archivierung
@@ -815,8 +809,6 @@ Verhandlungsprotokoll
 das einleitend Ort und Zeit der Verhandlung sowie die Namen der Mitwirkenden angibt und am Schluss vom
 Protokollführer zu unterzeichnen ist.
 1
-
-2
 
 2
 
@@ -854,19 +846,19 @@ Verhandlungsprotokoll geführt; die Ergebnisse der Anhörung sind schriftlich fe
 4
 
 § 68
+1
 
 Beweiskraft und Berichtigung des Verhandlungsprotokolls
 
 Das Verhandlungsprotokoll beweist die richtige Wiedergabe der festgehaltenen Aussagen und
+
 Wahrnehmungen.
-1
 
 2
 
 Begehren um Berichtigung des Protokolls sind dem prozessleitenden Richter zu unterbreiten.
 
 b. Eingaben und Rechtsschriften
-
 § 69
 
 Anzahl und Form der Eingaben
@@ -888,8 +880,6 @@ Beigelegte Beweismittel sind in sinnvoller Reihenfolge nummeriert mit einem Verz
 1
 
 Inhalt von Rechtsschriften
-
-1
 
 Rechtsschriften (§§ 199, 202, 205 usw.) haben zu enthalten:
 
@@ -953,7 +943,6 @@ eingereicht.
 4. Zustellungen und Vorladungen
 
 a. Zustellungen
-
 § 74
 
 Grundsätze
@@ -992,7 +981,6 @@ Urkunden auf der Gerichtskanzlei abzuholen. Kommt er der Aufforderung innert ges
 gilt die Zustellung als am letzten Tag der Frist vollzogen.
 
 b. Vorladungen
-
 § 77
 1
 
@@ -1030,7 +1018,6 @@ Parteivertreter mit einer Kopie orientiert.
 5. Fristen, Gerichtsferien und Säumnis
 
 a. Fristen
-
 § 79
 
 Gesetzliche Fristen
@@ -1062,6 +1049,7 @@ Ermessen des Richters
 Der Richter berücksichtigt bei der Festsetzung und Erstreckung von Fristen und bei der Ansetzung von
 Verhandlungsterminen den Zweck des Verfahrens, die Vorschriften über dessen Dauer, die Schwierigkeit der
 Sache sowie schutzwürdige Interessen der Beteiligten.
+
 § 82
 
 Fristenlauf
@@ -1093,7 +1081,6 @@ eingereicht, gilt die Frist als eingehalten.
 2
 
 b. Gerichtsferien
-
 § 84
 
 Dauer
@@ -1139,7 +1126,6 @@ c.
 in dringlichen Fällen, für die der Richter die Aufhebung der Ferienbestimmungen verfügt.
 
 c. Sistierung
-
 § 87
 1
 
@@ -1161,7 +1147,6 @@ andere wichtige Gründe vorliegen.
 Während der Sistierung stehen gesetzliche und richterliche Fristen still.
 
 d. Säumnis
-
 § 88
 
 Allgemein
@@ -1169,8 +1154,6 @@ Allgemein
 Eine Partei gilt als säumig, wenn sie ohne genügende Entschuldigung eine Frist versäumt oder einer
 Vorladung nicht folgt.
 1
-
-2
 
 2
 
@@ -1189,7 +1172,6 @@ b. aufgrund der Akten und der mündlichen Vorbringen des Klägers entschieden wi
 säumig ist; vorbehalten bleiben Streitigkeiten, bei denen der Richter von Amtes wegen zu handeln hat.
 
 e. Wiederherstellung
-
 § 90
 
 Voraussetzungen und Fristen
@@ -1297,17 +1279,14 @@ b. der gleiche Richter zuständig sowie die gleiche Verfahrensart vorgesehen ist
 Eine Klageänderung vor zweiter Instanz ist ausgeschlossen.
 
 Vorbehalten bleiben die nachträgliche Bezifferung der Höhe der Forderung nach § 92 Absatz 2, neue
-Rechtsbegehren im Scheidungs- oder Trennungsprozess nach § 251a und die jederzeit mögliche
-Einschränkung der Rechtsbegehren. 27
+Rechtsbegehren im Scheidungs- oder Trennungsprozess oder bei der Auflösung einer eingetragenen
+Partnerschaft nach § 251a und die jederzeit mögliche Einschränkung der Rechtsbegehren. 27
 3
 
 7. Entscheidung
 
 a. Rechtsanwendung
-
 § 99
-1
-
 1
 
 Der Richter wendet das Recht von Amtes wegen an.
@@ -1317,7 +1296,6 @@ Privatrecht 28 vor.
 2
 
 b. Zulässigkeit des Prozesses
-
 § 100
 
 Prozessvoraussetzungen
@@ -1375,8 +1353,6 @@ Im Fall der örtlichen Unzuständigkeit gilt Artikel 34 Absatz 2 des Bundesgeset
 Zivilsachen.
 2
 
-3
-
 In den übrigen Fällen überweist der Richter den Prozess dem vom Kläger neu bezeichneten Richter, sofern
 dieser nicht offensichtlich unzuständig ist. Dem Kläger ist vor der Fällung des Erledigungsentscheids Frist
 anzusetzen, damit er die Prozessüberweisung beantragen kann.
@@ -1387,7 +1363,6 @@ Rechtshängigkeit.
 4
 
 c. Beendigung des Prozesses
-
 § 104
 
 Urteil und Erledigungsentscheid
@@ -1444,7 +1419,6 @@ Die Mehrheit der Stimmen entscheidet. Jeder Richter hat seine Stimme abzugeben.
 Die Richter können beschliessen, in den Erwägungen auch den Standpunkt einer Minderheit darzulegen.
 
 d. Eröffnung von Urteilen und Entscheiden
-
 § 108
 1
 
@@ -1508,8 +1482,6 @@ Ausfertigung mit Erwägungen verlangt,
 c. bei schriftlicher Eröffnung eines obergerichtlichen Rechtsspruchs beide Parteien innert zehn Tagen eine
 schriftliche Verzichtserklärung einreichen.
 
-3
-
 Vorbehalten bleiben die amtliche Veröffentlichung von Erwägungen mit grundsätzlicher Bedeutung sowie
 die besonderen Vorschriften über die an das Bundesgericht weiterziehbaren und die nach Bundesrecht der
 Abänderung unterliegenden Entscheide.
@@ -1528,11 +1500,11 @@ hingewiesen.
 2
 
 e. Rechtskraft
-
 § 112
-1
 
 Formelle Rechtskraft
+
+1
 
 Urteile und Entscheide erwachsen in formelle Rechtskraft
 
@@ -1571,8 +1543,6 @@ Vergleich, nicht aber auf einem Klagerückzug, beruhen.
 § 114
 1
 
-2
-
 Rechtskraftbescheinigung
 
 Auf Gesuch hin bescheinigt das Obergericht die Rechtskraft eines Urteils oder Entscheids.
@@ -1582,7 +1552,6 @@ des Rechtsspruchs umfasst.
 2
 
 f. Wirkung von Rückweisungen
-
 § 115
 Bei Rückweisungen ist die untere Instanz an die Rechtsauffassung gebunden, welche dem
 Rückweisungsentscheid zugrunde liegt.
@@ -1628,8 +1597,8 @@ Vermittlerkosten nach § 196 Absatz 2.
 
 Hinweis auf Gerichtskostengesetz und Kostenverordnung
 
-Das Gesetz über die Kosten im Verfahren vor Gerichtsbehörden (Gerichtskostengesetz) vom 8. März 1966
-31 und die Verordnung über die Kosten in den Zivil- und Strafverfahren (Kostenverordnung) vom 10. Juni
+Das Gesetz über die Kosten im Verfahren vor Gerichtsbehörden (Gerichtskostengesetz) vom 8. März 1966 31
+und die Verordnung über die Kosten in den Zivil- und Strafverfahren (Kostenverordnung) vom 10. Juni
 1991 32 regeln das Nähere zu Gerichts- und Parteikosten, insbesondere die Höhe der Gebühren und
 Anwaltshonorare.
 § 118
@@ -1640,7 +1609,6 @@ Der Richter bestimmt in der Regel erst im Endentscheid, wer welche Prozesskosten
 Kostenvergütung zu leisten hat.
 
 b. Kostentragung
-
 § 119
 1
 
@@ -1661,9 +1629,11 @@ aufzukommen. Unnötig sind insbesondere Prozesskosten, die durch versäumte, ver
 Prozesshandlungen entstehen.
 1
 
-Dritte haben Prozesskosten zu tragen, die sie im Prozess durch grobes Verschulden verursachen. Sie sind
-vor dem Entscheid anzuhören.
 2
+
+Dritte haben Prozesskosten zu tragen, die sie im Prozess durch grobes Verschulden verursachen. Sie sind
+
+vor dem Entscheid anzuhören.
 
 3
 
@@ -1689,7 +1659,7 @@ b. eine Partei durch das Urteil nicht wesentlich mehr erhält, als ihr von der G
 Beilegung des Streits vor Klageeinreichung angeboten wurde,
 c.
 
-es sich um eine personen-, familien- oder erbrechtliche Streitigkeit handelt,
+es sich um personen-, familien-, partnerschafts- oder erbrechtliche Streitigkeiten handelt, 32a
 
 d. die Art der Streitigkeit eine Kostenauferlegung als unverhältnismässig erscheinen lässt.
 § 122
@@ -1709,7 +1679,6 @@ eingetretene und die ausgetretene Partei nach Ermessen.
 3
 
 c. Vorschüsse und Sicherheitsleistung
-
 § 123
 
 Vorschusspflicht
@@ -1768,7 +1737,7 @@ a.
 
 in Prozessen, die nach Bundesrecht kostenlos sind,
 
-b. in familienrechtlichen Prozessen, soweit die Offizialmaxime gilt,
+b. in familien- oder partnerschaftsrechtlichen Prozessen, soweit die Offizialmaxime gilt, 32b
 c.
 
 in summarischen Verfahren, mit Ausnahme von Rechtsöffnungsverfahren.
@@ -1809,7 +1778,6 @@ Leistet der Kläger, Widerkläger oder Rechtsmitteleinleger die ihm auferlegte S
 beendet der Richter das Verfahren durch Erledigungsentscheid.
 
 d. Unentgeltliche Rechtspflege
-
 § 130
 
 Voraussetzungen
@@ -1895,14 +1863,13 @@ Bewilligung rekurrieren, wenn der Gesuchsteller von der Pflicht zur Sicherheitsl
 3
 
 § 135
-1
 
 Unentgeltlicher Rechtsbeistand
 
-Benötigt der Gesuchsteller einen Rechtsbeistand, weist ihm der Richter einen nach dem Anwaltsgesetz
-zur Parteivertretung zugelassenen Anwalt zu. Dieser ist verpflichtet, den Prozess zu führen. 34b
+1
 
-34a
+Benötigt der Gesuchsteller einen Rechtsbeistand, weist ihm der Richter einen nach dem Anwaltsgesetz 34a
+zur Parteivertretung zugelassenen Anwalt zu. Dieser ist verpflichtet, den Prozess zu führen. 34b
 
 2
 
@@ -1922,8 +1889,6 @@ zuzusprechen.
 
 2
 
-2
-
 Der Rechtsbeistand wird durch den Staat entschädigt, wenn
 
 a.
@@ -1937,8 +1902,9 @@ die kostenpflichtige Gegenpartei voraussichtlich nicht mit Erfolg belangt werden
 
 Die staatliche Entschädigung umfasst 85 Prozent des im Kostenentscheid oder auf Gesuch hin festgesetzten
 Honorars und die Auslagen des Rechtsbeistands. Mit der Zahlung geht der Anspruch gegen die
-kostenpflichtige Gegenpartei auf den Staat über.
 3
+
+kostenpflichtige Gegenpartei auf den Staat über.
 
 4
 
@@ -1972,6 +1938,7 @@ Die Vorschriften des summarischen Verfahrens nach den §§ 230 ff. sind sinngem�
 Gegen Entscheide unterer Instanzen über die Nachzahlung ist der Rekurs gegeben.
 
 VI. Beweis
+
 1. Allgemeine Bestimmungen
 
 § 139
@@ -1997,10 +1964,11 @@ Soweit der Sachverhalt nicht von Amtes wegen festzustellen ist, wird nur über s
 erhoben.
 1
 
-Ob eine weder ausdrücklich bestrittene noch ausdrücklich zugestandene Tatsache als streitig anzusehen ist,
-beurteilt der Richter unter Berücksichtigung der gesamten Vorbringen der Parteien und ihres Verhaltens.
 2
 
+Ob eine weder ausdrücklich bestrittene noch ausdrücklich zugestandene Tatsache als streitig anzusehen ist,
+
+beurteilt der Richter unter Berücksichtigung der gesamten Vorbringen der Parteien und ihres Verhaltens.
 § 141
 
 Beweiserhebung
@@ -2057,15 +2025,18 @@ unter den Voraussetzungen des § 207 gestellt werden.
 3
 
 § 145
-1
 
 Beweisabnahme
 
+1
+
 Der Richter trifft für die Beweisabnahme die erforderlichen Vorkehren.
 
-Die Parteien können vor Parteibefragungen, Zeugeneinvernahmen, Augenscheinen und Begutachtungen
-Beweiseinreden erheben.
 2
+
+Die Parteien können vor Parteibefragungen, Zeugeneinvernahmen, Augenscheinen und Begutachtungen
+
+Beweiseinreden erheben.
 
 3
 
@@ -2114,7 +2085,6 @@ Beweisabnahmen anordnen.
 3. Beweismittel
 
 a. Urkunden
-
 § 149
 
 Begriff
@@ -2187,12 +2157,9 @@ der Offenbarung überwiegt.
 
 2
 
-2
-
 Über die Vorlegung herausverlangter Urkunden entscheidet die Verwaltungsbehörde.
 
 b. Parteibefragung
-
 § 156
 1
 
@@ -2259,7 +2226,6 @@ Recht zur Aussageverweigerung
 Die Partei kann die Aussage verweigern, soweit sie auch als Zeuge dazu berechtigt wäre (§ 164).
 
 c. Zeugen
-
 § 161
 1
 
@@ -2286,7 +2252,7 @@ a.
 die Verwandten und Verschwägerten einer Partei in gerader Linie und die Geschwister,
 
 b. die Ehegatten sowie die geschiedenen Ehegatten der Parteien, letztere aber nur, sofern sich das Zeugnis
-auf die Zeit vor der Scheidung bezieht,
+auf die Zeit vor der Scheidung bezieht; sinngemäss gilt dies auch für eingetragene Partner der Parteien, 35a
 c.
 
 die Person, welche mit der Partei verlobt ist oder seit längerem in einer eheähnlichen Gemeinschaft lebt,
@@ -2318,16 +2284,14 @@ Offenbarung überwiegt. Sinngemäss gilt dies auch für die Wahrung von Geschäf
 2
 
 Anwälte können die Antwort gestützt auf Artikel 13 des Bundesgesetzes über die Freizügigkeit der
-Anwältinnen und Anwälte vom 23. Juni 2000 35a verweigern, selbst wenn sie vom Berufsgeheimnis befreit
-sind. 35b
+Anwältinnen und Anwälte vom 23. Juni 2000 35b verweigern, selbst wenn sie vom Berufsgeheimnis befreit
+sind. 35c
 3
 
 § 165
 1
 
 Vorladung
-
-1
 
 Der Richter kann den Gegenstand der Einvernahme in der Zeugenvorladung kurz umschreiben.
 
@@ -2408,6 +2372,7 @@ a.
 über seine Personalien,
 
 b. über seine persönlichen Beziehungen zu den Parteien und über andere Umstände, die seine
+
 Glaubwürdigkeit beeinflussen können,
 c.
 
@@ -2437,7 +2402,6 @@ Beweismittel bedürfen.
 2
 
 d. Augenschein
-
 § 175
 
 Voraussetzung und Durchführung
@@ -2462,8 +2426,6 @@ Die Parteien haben den Augenschein an ihrer Person und an den in ihrem Gewahrsam
 dulden. Ihre Weigerung würdigt der Richter nach § 143.
 1
 
-2
-
 Ein Dritter hat den Augenschein an seiner Person und an den in seinem Gewahrsam stehenden Sachen zu
 dulden, sofern er nicht bei sinngemässer Anwendung der Bestimmungen über das
 Zeugnisverweigerungsrecht (§§ 163 und 164) zur Weigerung berechtigt ist. Bei unbefugter Weigerung wird
@@ -2481,7 +2443,6 @@ Entschädigung
 Vom Augenschein betroffene Dritte haben den gleichen Anspruch auf Entschädigung wie Zeugen.
 
 e. Sachverständige
-
 § 178
 
 Voraussetzungen
@@ -2582,17 +2543,16 @@ der Entschädigung nach Ermessen.
 Von der Untersuchung betroffene Dritte sind wie Zeugen zu entschädigen.
 
 VII. Verfahrensarten
+
 1. Vermittlungsverfahren
 
 a. Allgemeine Bestimmungen
-
 § 185
 
 Aussöhnungsversuch
 
 Jedem Prozess hat ein Aussöhnungsversuch beim Vermittler voranzugehen, soweit das Gesetz nicht etwas
 anderes bestimmt.
-
 § 186
 1
 
@@ -2605,7 +2565,10 @@ a.
 wenn der Richter eine Klagefrist angesetzt hat,
 
 b. wenn das summarische Verfahren anzuwenden ist,
-c. bei erbrechtlichen Streitigkeiten gemäss dem Bundesgesetz vom 4. Oktober 1991 über das bäuerliche
+c.
+
+bei erbrechtlichen Streitigkeiten gemäss dem Bundesgesetz vom 4. Oktober 1991 über das bäuerliche
+
 Bodenrecht (BGBB) 36 , soweit die Kommission für bäuerliches Erbrecht zuständig ist,
 d. bei den nach dem Bundesgesetz über Schuldbetreibung und Konkurs (SchKG) 37 im beschleunigten
 Verfahren zu führenden Prozessen,
@@ -2683,8 +2646,8 @@ sie nicht im Kanton Luzern Wohnsitz hat,
 
 b. sie durch Krankheit oder aus einem andern wichtigen Grund verhindert ist.
 
-In ehe- und kindesrechtlichen Streitigkeiten bedarf die Verbeiständung oder Vertretung der Bewilligung des
-Vermittlers.
+In ehe-, partnerschafts- oder kindesrechtlichen Streitigkeiten bedarf die Verbeiständung oder Vertretung der
+Bewilligung des Vermittlers. 38a
 3
 
 Zur Verbeiständung oder Vertretung vor dem Vermittler ist jedermann berechtigt. Die Kosten für
@@ -2728,7 +2691,6 @@ a.
 die Daten der Einreichung des Aussöhnungsgesuchs und der Verhandlung,
 
 b. die Bezeichnung der Parteien und die Namen der erschienenen Personen,
-
 c.
 
 die Rechtsbegehren des Klägers und des allfälligen Widerklägers,
@@ -2788,7 +2750,6 @@ nachfolgenden Prozess als Parteikosten geltend machen.
 2
 
 b. Rechtshängigkeit
-
 § 197
 Die Streitigkeit wird durch Einreichung des Aussöhnungsgesuchs beim Vermittler rechtshängig. Wo kein
 Aussöhnungsversuch vorgesehen ist oder dieser erst nach Einreichung der Klage anbegehrt wird, tritt die
@@ -2797,14 +2758,13 @@ Rechtshängigkeit mit der Einreichung der Klage beim Richter ein.
 2. Der ordentliche Prozess
 
 a. Geltungsbereich
-
 § 198
+
 Die Vorschriften über den ordentlichen Prozess gelten für Streitigkeiten vor Amtsgericht sowie vor
 Obergericht als einziger kantonaler Instanz, soweit nicht die Vorschriften über den einfachen Prozess nach
 den §§ 220 ff. zur Anwendung gelangen.
 
 b. Schriftenwechsel
-
 § 199
 
 Klage
@@ -2859,7 +2819,6 @@ sofern es der Richter von Amtes wegen oder auf Antrag des Beklagten anordnet.
 Der Richter gibt dem Kläger von der Klageantwort Kenntnis.
 
 § 203
-1
 
 Widerklage
 
@@ -2867,10 +2826,11 @@ Widerklage
 
 Eine Widerklage ist mit der Klageantwort einzureichen.
 
-Soweit das Gesetz nichts anderes vorsieht, sind auf die Widerklage die Bestimmungen über die Klage
-sinngemäss anzuwenden.
 2
 
+Soweit das Gesetz nichts anderes vorsieht, sind auf die Widerklage die Bestimmungen über die Klage
+
+sinngemäss anzuwenden.
 § 204
 
 Ausbleiben der Antwort
@@ -2928,7 +2888,6 @@ c.
 die Verspätung trotz Anwendung der gebotenen Sorgfalt unvermeidbar war.
 
 c. Instruktionsverhandlung
-
 § 208
 
 Zweck
@@ -2974,7 +2933,6 @@ Der Instruktionsrichter bestimmt den Ablauf der Verhandlung, zu der er weitere R
 nach freiem Ermessen. Er teilt den Parteien den voraussichtlichen Verhandlungsablauf in der Vorladung mit.
 
 d. Hauptverhandlung
-
 § 211
 
 Zweck
@@ -3000,7 +2958,6 @@ Ausbleiben einer Partei
 Bleibt eine Partei an der Hauptverhandlung ohne genügende Entschuldigung aus, wird sie zu einer neuen
 Verhandlung unter Androhung der Säumnisfolgen des § 89 vorgeladen.
 § 214
-1
 
 Verhandlungsablauf
 
@@ -3021,7 +2978,6 @@ werden.
 4
 
 e. Sondervorschriften für Offizialsachen
-
 § 215
 
 Geltungsbereich
@@ -3056,17 +3012,14 @@ der Richter nicht aus wichtigen Gründen davon befreit.
 3. Der einfache Prozess
 
 Allgemeine Vorschriften
-
 § 220
 
 Geltungsbereich
 
 Die Vorschriften über den einfachen Prozess gelten für Streitigkeiten
-a.
-
-vor Amtsgericht, wenn das Bundesrecht ein einfaches und rasches oder ein beschleunigtes Verfahren
-
+a. vor Amtsgericht, wenn das Bundesrecht ein einfaches und rasches oder ein beschleunigtes Verfahren
 vorschreibt,
+
 b. vor dem Amtsgerichtspräsidenten, soweit nicht das summarische Verfahren vorgesehen ist.
 § 221
 
@@ -3114,7 +3067,6 @@ anzuwenden.
 4. Das summarische Verfahren
 
 a. Geltungsbereich
-
 § 225
 
 Besondere Streitsachen nach Bundesrecht
@@ -3166,7 +3118,6 @@ Verfahren. Der Gesuchsteller hat sein dingliches Recht nachzuweisen und ein sch�
 glaubhaft zu machen.
 
 b. Allgemeine Verfahrensvorschriften
-
 § 230
 
 Einleitung des Verfahrens
@@ -3196,7 +3147,6 @@ einem Rechtsmittel angefochten werden.
 2
 
 § 232
-1
 
 Anhören des Gesuchsgegners
 
@@ -3225,8 +3175,8 @@ der Regel von einer Verhandlung abgesehen.
 Beweis
 
 Der Richter erhebt Beweis, soweit der Verfahrenszweck es erfordert und zulässt. Als Beweismittel sind in
-der Regel nur Urkunden, schriftliche Auskünfte und der Augenschein zugelassen, in familienrechtlichen
-Streitigkeiten auch die Parteibefragung.
+der Regel nur Urkunden, schriftliche Auskünfte und der Augenschein zugelassen, in familien- und
+partnerschaftsrechtlichen Streitigkeiten auch die Parteibefragung. 40a
 1
 
 2
@@ -3267,12 +3217,10 @@ Der Richter erlässt den Entscheid ohne Verzug.
 
 Entscheide im Befehlsverfahren oder vorsorgliche Massnahmen können insbesondere enthalten
 
-a.
-
-einen Befehl zur Vornahme, Unterlassung oder Duldung bestimmter Handlungen unter Androhung von
-
+a. einen Befehl zur Vornahme, Unterlassung oder Duldung bestimmter Handlungen unter Androhung von
 Massnahmen gemäss den §§ 294–296,
 b. eine Hinderung der Verfügungsfreiheit, namentlich durch Beschlagnahme von Gegenständen oder
+
 Sperrung öffentlicher Register.
 § 237
 
@@ -3308,14 +3256,13 @@ Im übrigen gelten für das summarische Verfahren sinngemäss die Teile I–VI d
 besondere Vorschriften entgegenstehen oder sich etwas anderes aus der Natur der Streitigkeit ergibt.
 
 c. Sondervorschriften
-
 § 240
 
 Mündliche Begehren
 
-In besonders dringlichen Fällen und in familienrechtlichen Streitigkeiten kann der Richter anstelle
-schriftlicher Eingaben mündliche Begehren entgegennehmen, soweit die Umstände es rechtfertigen. Der
-Richter geht nach § 217 Absatz 2 vor.
+In besonders dringlichen Fällen und in familien- oder partnerschaftsrechtlichen Streitigkeiten kann der
+Richter anstelle schriftlicher Eingaben mündliche Begehren entgegennehmen, soweit die Umstände es
+rechtfertigen. Der Richter geht nach § 217 Absatz 2 vor. 40b
 1
 
 2
@@ -3323,13 +3270,12 @@ Richter geht nach § 217 Absatz 2 vor.
 Er kann dem Gesuchsteller Frist ansetzen zur Nachreichung einer schriftlichen Begründung.
 
 § 241
+
+Persönliches Erscheinen in familien- und partnerschaftsrechtlichen Streitigkeiten 40c
+
+In familien- und partnerschaftsrechtlichen Streitigkeiten haben die Parteien persönlich vor dem Richter zu
+erscheinen, sofern er sie nicht aus wichtigen Gründen davon befreit. 40c
 1
-
-Persönliches Erscheinen in familienrechtlichen Streitigkeiten
-
-In familienrechtlichen Streitigkeiten haben die Parteien persönlich vor dem Richter zu erscheinen, sofern er
-
-sie nicht aus wichtigen Gründen davon befreit.
 
 Leistet der Gesuchsteller der Vorladung keine Folge, wird das Verfahren durch Erledigungsentscheid
 beendet.
@@ -3376,44 +3322,53 @@ Das Verbot bleibt in Kraft, bis der Berechtigte oder sein Rechtsnachfolger darau
 es auf Gesuch eines Interessierten aufhebt, längstens aber 30 Jahre seit Erlass. Es kann erneuert werden.
 2
 
-Der Richter kann den Berechtigten oder dessen Rechtsnachfolger unter Androhung von Haft oder Busse
-nach Artikel 292 StGB verhalten, die Bekanntmachung eines aufgehobenen oder dahingefallenen Verbots an
-Ort und Stelle zu beseitigen.
+Der Richter kann den Berechtigten oder dessen Rechtsnachfolger unter Androhung von Busse 40d nach
+Artikel 292 StGB verhalten, die Bekanntmachung eines aufgehobenen oder dahingefallenen Verbots an Ort
+und Stelle zu beseitigen.
 3
 
-5. Sondervorschriften für den Scheidungsprozess 41
+5. Sondervorschriften für den Scheidungsprozess und für die Auflösung der eingetragenen Partnerschaft 41
 
 § 244a 42
 
 Geltungsbereich
 
-Die Sondervorschriften gelten für alle Scheidungsprozesse. Sie sind bei Trennungs- und
-Urteilsabänderungsprozessen sinngemäss anwendbar.
+Die Sondervorschriften gelten für alle Scheidungsprozesse und für alle Prozesse betreffend die Auflösung
+eingetragener Partnerschaften. Sie sind bei Trennungs- und Urteilsabänderungsprozessen sinngemäss
+anwendbar.
 § 244b 43
 
-Anhörung der Ehegatten
+Anhörung der Ehegatten oder der eingetragenen Partner
 
-Die getrennte Anhörung der Ehegatten geschieht in der Regel ohne Beisein der Parteivertreter.
+Die getrennte Anhörung der Ehegatten oder der eingetragenen Partner geschieht in der Regel ohne Beisein
+der Parteivertreter.
+
 § 244c 44
 
-Scheidung auf gemeinsames Begehren
+Scheidung oder Auflösung der eingetragenen Partnerschaft auf gemeinsames Begehren
 
-Verlangen die Ehegatten gemeinsam die Scheidung, gelten die Vorschriften des ordentlichen (§§ 198 ff.)
+Verlangen die Ehegatten gemeinsam die Scheidung oder die eingetragenen Partner gemeinsam die
+Auflösung der eingetragenen Partnerschaft, gelten die Vorschriften des ordentlichen (§§ 198 ff.)
 beziehungsweise des einfachen Prozesses (§§ 220 ff.) unter Vorbehalt der nachstehenden Abweichungen:
-a. Bei gemeinsamen Scheidungsbegehren mit umfassender Einigung (Art. 111 ZGB) erfolgt ein
-Schriftenwechsel nur auf richterliche Anordnung hin. Eine Hauptverhandlung findet nicht statt.
-b. Bei gemeinsamen Scheidungsbegehren mit Teileinigung (Art. 112 ZGB) sind vorerst nur das
-gemeinsame Scheidungsbegehren und die Teilvereinbarung einzureichen. Bestätigen beide Ehegatten nach
-einer zweimonatigen Bedenkzeit seit der Anhörung schriftlich ihren Scheidungswillen und ihre
-Teilvereinbarung, führt der Richter anschliessend über die strittigen Punkte einen Schriftenwechsel durch.
+a. Bei gemeinsamen Scheidungsbegehren mit umfassender Einigung (Art. 111 ZGB) oder bei
+gemeinsamen Begehren um Auflösung der eingetragenen Partnerschaft (Art. 129 Abs. 1 und 2 PartG) erfolgt
+ein Schriftenwechsel nur auf richterliche Anordnung hin. Eine Hauptverhandlung findet nicht statt.
+b. Bei gemeinsamen Scheidungsbegehren mit Teileinigung (Art. 112 ZGB) oder gemeinsamen Begehren
+um Auflösung der eingetragenen Partnerschaft mit Teileinigung (Art. 129 Abs. 3 PartG) sind vorerst nur das
+gemeinsame Scheidungs- oder Auflösungsbegehren und die Teilvereinbarung einzureichen. Bestätigen beide
+Ehegatten oder beide eingetragenen Partner nach einer zweimonatigen Bedenkzeit seit der Anhörung
+schriftlich ihren Scheidungs- oder Auflösungswillen und ihre Teilvereinbarung, führt der Richter
+anschliessend über die strittigen Punkte einen Schriftenwechsel durch.
 § 244d 45
 
-Scheidung auf Klage
+Scheidung oder Auflösung der eingetragenen Partnerschaft auf Klage
 
-Verlangt ein Ehegatte die Scheidung, gelten die Vorschriften des ordentlichen Prozesses (§§ 198 ff.) unter
-Vorbehalt der nachstehenden Abweichungen:
+Verlangt ein Ehegatte die Scheidung oder ein eingetragener Partner die Auflösung der eingetragenen
+Partnerschaft, gelten die Vorschriften des ordentlichen Prozesses (§§ 198 ff.) unter Vorbehalt der
+nachstehenden Abweichungen:
 a. Der Schriftenwechsel ist mit Einreichung der Klageantwort abgeschlossen, selbst wenn der beklagte
-Ehegatte widerklageweise die Scheidung der Ehe verlangt.
+Ehegatte oder der beklagte eingetragene Partner widerklageweise die Scheidung der Ehe beziehungsweise
+die Auflösung der eingetragenen Partnerschaft verlangt.
 b. Vorbehalten bleibt die Anordnung eines weiteren Schriftenwechsels nach § 205, insbesondere wenn
 komplexe güterrechtliche Ansprüche eingeklagt worden sind.
 § 244e 46
@@ -3456,6 +3411,7 @@ b. die Vormundschaftsbehörde, die einen Antrag auf Vertretung des Kindes im Pro
 Beistand gestellt hat.
 
 VIII. Rechtsmittel
+
 1. Appellation
 
 § 245
@@ -3482,8 +3438,8 @@ ausgenommen sind prozessleitende Entscheide, gegen die der Rekurs zulässig war.
 
 Die Appellation hemmt die Rechtskraft und Vollstreckbarkeit des Urteils, soweit es angefochten ist.
 
-Vorbehalten bleibt im Scheidungs- oder Trennungsprozess die Regelung über die Teilrechtskraft gemäss
-Artikel 148 Absatz 1 ZGB. 48
+Vorbehalten bleibt im Scheidungs- oder Trennungsprozess sowie im Prozess über die Auflösung der
+eingetragenen Partnerschaft die Regelung über die Teilrechtskraft gemäss Artikel 148 Absatz 1 ZGB. 48
 3
 
 § 247
@@ -3558,9 +3514,9 @@ wird.
 
 Neue Rechtsbegehren
 
-Im Scheidungs- oder Trennungsprozess sind neue Rechtsbegehren, die durch neue Tatsachen oder
-Beweismittel veranlasst worden sind (Art. 138 Abs. 1 ZGB), mit der Appellations- oder der
-Anschlussappellationserklärung vorzubringen.
+Im Scheidungs- oder Trennungsprozess oder im Prozess betreffend die Auflösung einer eingetragenen
+Partnerschaft sind neue Rechtsbegehren, die durch neue Tatsachen oder Beweismittel veranlasst worden sind
+(Art. 138 Abs. 1 ZGB), mit der Appellations- oder der Anschlussappellationserklärung vorzubringen.
 § 252
 
 Neue Vorbringen
@@ -3578,14 +3534,15 @@ a. von einer Partei stammen, die sich vor erster Instanz nicht geäussert hat, u
 von Amtes wegen zu beachten hat,
 b. der Erhebung neuer Verrechnungseinwendungen dienen.
 
+Absatz 2 gilt nicht im Scheidungs- oder Trennungsverfahren und auch nicht im Verfahren betreffend die
+Auflösung der eingetragenen Partnerschaft (Art. 138 Abs. 1 ZGB). 50
 3
 
-Absatz 2 gilt im Scheidungs- oder Trennungsprozess nicht (Art. 138 Abs. 1 ZGB). 50
-
 § 253
-1
 
 Instruktionsverhandlung
+
+1
 
 Das Obergericht kann die Parteien jederzeit zu einer Instruktionsverhandlung nach § 208 vorladen.
 
@@ -3649,12 +3606,13 @@ b. gegen Endentscheide unterer Instanzen im summarischen Verfahren; ausgenommen 
 Rechtsöffnungsentscheide, deren Streitwert 8000 Franken nicht übersteigt, und Arrestbewilligungsentscheide
 nach Artikel 272 SchKG.
 § 259
+1
 
 Aufschiebende Wirkung
 
 Der Rekurs hemmt die Rechtskraft und Vollstreckbarkeit des Entscheids im Umfang der Rekursanträge,
+
 soweit das Bundesrecht nicht etwas anderes bestimmt.
-1
 
 2
 
@@ -3732,11 +3690,10 @@ Die Nichtigkeitsbeschwerde hemmt Rechtskraft und Vollstreckbarkeit von Urteilen 
 Umfang der Anfechtung.
 1
 
+Richtet sich die Nichtigkeitsbeschwerde gegen Entscheide, kommt ihr keine aufschiebende Wirkung zu; das
+Obergericht kann aber den Aufschub der Vollstreckbarkeit anordnen.
 2
 
-Richtet sich die Nichtigkeitsbeschwerde gegen Entscheide, kommt ihr keine aufschiebende Wirkung zu; das
-
-Obergericht kann aber den Aufschub der Vollstreckbarkeit anordnen.
 § 268
 
 Frist und Form
@@ -3803,10 +3760,7 @@ Das Revisionsgesuch ist beim Richter zu stellen, der in der Sache selbst als let
 Revisionsgründe
 
 Der Gesuchsteller kann als Revisionsgründe geltend machen, dass
-a.
-
-er nachträglich neue erhebliche Tatsachen oder Beweismittel entdeckt hat, die zur Zeit des früheren
-
+a. er nachträglich neue erhebliche Tatsachen oder Beweismittel entdeckt hat, die zur Zeit des früheren
 Verfahrens schon bestanden, trotz Anwendung zumutbarer Sorgfalt aber nicht rechtzeitig beigebracht werden
 konnten,
 b. der angefochtene Entscheid, soweit er aufgrund einer Klageanerkennung, eines Klageverzichts oder eines
@@ -3898,7 +3852,6 @@ Der Richter bestimmt, in welchem Umfang das frühere Verfahren zu wiederholen od
 5. Erläuterung und Berichtigung
 
 a. Erläuterung
-
 § 282
 
 Zulässigkeit
@@ -3934,9 +3887,7 @@ beizufügen.
 Im übrigen ist gegen die Erledigung von Erläuterungsgesuchen nur die Aufsichtsbeschwerde zulässig.
 
 b. Berichtigung
-
 § 285
-
 Offenkundige Versehen wie Schreibfehler, Rechnungsirrtümer oder irrige Bezeichnung der Parteien lässt der
 Richter ohne weiteres berichtigen. Er teilt die Berichtigung den Parteien mit.
 
@@ -4007,8 +3958,6 @@ d. Versetzung in den Ausstand.
 
 Kosten
 
-1
-
 Die Kosten sind entsprechend dem Ausgang des Verfahrens zu verlegen.
 
 Wird die Beschwerde gutgeheissen, trägt der Staat die Gerichtskosten und die Parteikosten des
@@ -4017,6 +3966,7 @@ Beschwerdegegner auferlegt werden.
 2
 
 IX. Vollstreckung
+
 1. Allgemeine Bestimmungen
 
 § 291
@@ -4133,8 +4083,6 @@ Richter die Massnahmen unverzüglich an.
 § 302
 1
 
-2
-
 Kosten
 
 Die unterliegende Partei hat die Kosten des Vollstreckungsentscheids zu tragen.
@@ -4183,6 +4131,7 @@ bei der Vollstreckbarkeitserklärung sein Bewenden. 56
 Absatz 3 56
 
 X. Schlussbestimmungen
+
 1. Allgemeine Bestimmungen
 
 § 306
@@ -4201,9 +4150,7 @@ das Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 
 
 d. das Dekret betreffend die Einführung des schweizerischen Obligationenrechts vom 29. November 1937
 61
-
-61 ,
-
+,
 e. das Gesetz über die Kosten im Verfahren vor Gerichtsbehörden (Gerichtskosten-gesetz) vom 8. März
 1966 62 ,
 f.
@@ -4220,8 +4167,9 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a. die Grossratsbeschlüsse über die Organisation des Amtsgerichtes Luzern-Stadt vom 26. Januar 1993 66 ,
 des Amtsgerichtes Luzern-Land vom 26. Januar 1993 67 , des Amtsgerichtes Hochdorf vom 27. Januar 1981
-68 , des Amtsgerichtes Sursee vom 29. Januar 1985 69 und des Amtsgerichtes Willisau vom 26. Januar 1993
-70 ,
+68
+, des Amtsgerichtes Sursee vom 29. Januar 1985 69 und des Amtsgerichtes Willisau vom 26. Januar 1993 70
+,
 b. das Dekret über den Kündigungsschutz im Miet- und Pachtrecht vom 7. Dezember 1970 71 .
 § 308
 
@@ -4266,7 +4214,6 @@ angefochtene Entscheid vor dem Inkrafttreten gefällt worden ist.
 Neue Vorbringen
 
 Neue Tatsachen oder Beweisanträge, die nach bisherigem Recht zulässig und nach diesem Gesetz unzulässig
-
 sind, können durch schriftliche Eingabe oder an einer Verhandlung während 30 Tagen nach Inkrafttreten des
 Gesetzes vorgebracht werden.
 § 313
@@ -4308,3 +4255,211 @@ Luzern, 27. Juni 1994
 Im Namen des Grossen Rates
 Der Präsident: Anton F. Steffen
 Der Staatsschreiber: Viktor Baumeler
+
+* K 1994 2001 und G 1994 229; Abkürzung ZPO
+1 GR 1992 752
+2 SRL Nr. 260
+3 Aufgehoben durch Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002
+(G 2001 1)
+4 SRL Nr. 263
+5 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+6 SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+6a SR 211.231. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+7 Fassung gemäss Änderung vom 19. November 2001, in Kraft seit dem 1. Februar 2002 (G 2002 25).
+8 SRL Nr. 275
+9 SRL Nr. 260d
+10 SR 291
+10a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+11 Der Zwischentitel «a. Geltungsbereich» wurde durch Änderung vom 19. November 2001, in Kraft seit dem 1. Februar 2002 (G 2002
+25), aufgehoben.
+12 Fassung gemäss Änderung vom 19. November 2001, in Kraft seit dem 1. Februar 2002 (G 2002 25).
+13 SR 272. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+14 Der Zwischentitel «b. Allgemeiner Gerichtsstand» wurde durch Änderung vom 19. November 2001, in Kraft seit dem 1. Februar 2002
+(G 2002 25), aufgehoben.
+15 Aufgehoben durch Änderung vom 19. November 2001, in Kraft seit dem 1. Februar 2002 (G 2002 25).
+16 Fassung gemäss Änderung vom 19. November 2001, in Kraft seit dem 1. Februar 2002 (G 2002 25).
+17 Der Zwischentitel «c. Besondere Gerichtsstände» wurde durch Änderung vom 19. November 2001, in Kraft seit dem 1. Februar 2002 (G
+2002 25), aufgehoben.
+18 Aufgehoben durch Änderung vom 19. November 2001, in Kraft seit dem 1. Februar 2002 (G 2002 25).
+19 Der Zwischentitel «d. Sachzusammenhang» wurde durch Änderung vom 19. November 2001, in Kraft seit dem 1. Februar 2002 (G 2002
+25), aufgehoben.
+20 Aufgehoben durch Änderung vom 19. November 2001, in Kraft seit dem 1. Februar 2002 (G 2002 25).
+21 Der Zwischentitel «e. Gewählter Gerichtsstand» wurde durch Änderung vom 19. November 2001, in Kraft seit dem 1. Februar 2002 (G
+2002 25), aufgehoben.
+22 Aufgehoben durch Änderung vom 19. November 2001, in Kraft seit dem 1. Februar 2002 (G 2002 25).
+23 Der Zwischentitel «f. Massgeblicher Zeitpunkt» wurde durch Änderung vom 19. November 2001, in Kraft seit dem 1. Februar 2002 (G
+
+2002 25), aufgehoben.
+24 Fassung der Sachüberschrift gemäss Änderung vom 19. November 2001, in Kraft seit dem 1. Februar 2002 (G 2002 25).
+24a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+25 SRL Nr. 280
+25a Fassung gemäss Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129).
+25b Aufgehoben durch Gesetz über das Archivwesen (Archivgesetz) vom 16. Juni 2003, in Kraft seit dem 1. Januar 2004 (G 2003 275).
+26 Eingefügt durch Änderung vom 19. November 2001, in Kraft seit dem 1. Februar 2002 (G 2002 25).
+27 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+28 SR 291
+29 Fassung gemäss Änderung vom 19. November 2001, in Kraft seit dem 1. Februar 2002 (G 2002 25).
+30 Fassung gemäss Änderung vom 19. November 2001, in Kraft seit dem 1. Februar 2002 (G 2002 25).
+31 SRL Nr. 264
+32 SRL Nr. 265. An Stelle der Kostenverordnung vom 10. Juni 1991 trat am 1. Januar 2004 die Kostenverordnung vom 6. November 2003.
+32a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+32b Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+33 Eingefügt durch Änderung vom 19. November 2001, in Kraft seit dem 1. Februar 2002 (G 2002 25).
+34 Fassung gemäss Änderung vom 19. November 2001, in Kraft seit dem 1. Februar 2002 (G 2002 25).
+34a SRL Nr. 280
+34b Fassung gemäss Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129).
+35 SR 311. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+35a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+35b SR 935.61
+35c Eingefügt durch Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129).
+36 SR 211.412.11
+37 SR 281.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+38 SRL Nr. 263
+38a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+39 Aufgehoben durch Änderung vom 19. November 2001, in Kraft seit dem 1. Februar 2002 (G 2002 25).
+40 SRL Nr. 300
+
+40a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+40b Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+40c Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+40d Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277),
+wird der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
+41 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+42 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+43 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+44 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+45 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+46 Eingefügt durch Änderung vom 19. November 2001, in Kraft seit dem 1. Februar 2002 (G 2002 25).
+47 Eingefügt durch Änderung vom 19. November 2001, in Kraft seit dem 1. Februar 2002 (G 2002 25).
+48 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+49 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+50 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+51 SR 0.10
+52 SR 291
+53 Fassung gemäss Änderung vom 19. November 2001, in Kraft seit dem 1. Februar 2002 (G 2002 25).
+54 SR 0.275.11
+55 SR 0.275.11
+56 Gemäss Änderung vom 19. November 2001, in Kraft seit dem 1. Februar 2002 (G 2002 25), wurde Absatz 2 neu gefasst und Absatz 3
+aufgehoben.
+57 Die Gesetzesänderungen, die der Grosse Rat am 27. Juni 1994 zusammen mit dem Gesetz über die Zivilprozessordnung (ZPO)
+beschlossen hat, bilden gemäss § 306 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 23. Juli 1994
+im Luzerner Kantonsblatt (S. 2076–2097) und in der Gesetzessammlung des Kantons Luzern 1994 (G 1994 304–325) veröffentlicht wurde.
+Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Gesetzesänderungen verzichtet.
+58 SRL Nr. 260
+59 SRL Nr. 275
+60 SRL Nr. 200
+61 SRL Nr. 250
+62 SRL Nr. 264
+
+63 SRL Nr. 280
+64 SRL Nr. 290
+65 SRL Nr. 305
+66 G 1993 139 (SRL Nr. 267)
+67 G 1993 141 (SRL Nr. 268)
+68 G 1981 18 (SRL Nr. 268a)
+69 G 1985 9 (SRL Nr. 268b)
+70 G 1993 143 (SRL Nr. 268c)
+71 G XVII 795 (SRL Nr. 899)
+72 SRL Nr. 260d, angenommen von der Konferenz kantonaler Justizdirektoren am 27. März 1969, vom Bundesrat genehmigt am 27.
+August 1969. Das Konkordat, dem der Grosse Rat mit Beschluss der ZPO vom 27. Juni 1994 und ihres § 308 beigetreten ist, bildet einen
+Bestandteil dieses Gesetzes. Es wurde in einem Anhang wiedergegeben, der am 23. Juli 1994 im Luzerner Kantonsblatt (S. 2098–2110) und
+in der Gesetzessammlung des Kantons Luzern 1994 (G 1994 326–338) veröffentlicht wurde. Bei der vorliegenden Ausgabe wird auf die
+Wiedergabe dieses Anhangs verzichtet.
+73 Die Referendumsfrist lief am 23. September 1994 unbenützt ab (K 1994 2746).
+
+Tabelle der Änderungen des Gesetzes über die Zivilprozessordnung vom 27. Juni 1994 (G 1994
+229)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+2.
+
+EGZGB
+Änderung
+
+20. 11. 00
+19. 11. 01
+
+K 2000 2916
+K 2001 2963
+
+G 2001 1
+G 2002 25
+
+§5
+Titel vor den §§ 23 und 24;
+§§ 24, 25; Titel vor § 27;
+§§ 27–31; Titel vor § 32;
+§§ 32–34; Titel vor § 35;
+§§ 35, 36; Titel vor § 37;
+§ 218
+§§ 10, 23, 26, 37, 67, 98,
+103, 116, 132, 134, 246,
+252, 298, 305
+§ 7a; Titel nach § 244;
+§§ 244a–f, 251a
+§§ 46, 135, 164
+§ 65
+§ 244
+
+geändert
+aufgehoben
+
+3.
+4.
+5.
+6.
+
+Anwaltsgesetz
+4. 3. 02
+Archivgesetz
+16. 6. 03
+Gesetz über die
+11. 9. 06
+Strafprozessordnung, Änderung
+Änderung
+11. 9. 06
+
+K 2002 567
+K 2003 1636
+K 2006 2147
+
+G 2002 129
+G 2003 275
+G 2006 277
+
+K 2006 2196
+
+G 2006 316
+
+1
+
+geändert
+
+eingefügt
+geändert
+geändert
+geändert
+
+§§ 7a, 16, 39, 98, 121, 126, geändert
+163, 190, 234, 240, 241;
+Titel vor § 244a; §§ 244a–
+244d, 246, 251a, 252
