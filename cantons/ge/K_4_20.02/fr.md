@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 4 20.02"
 title: "Règlement relatif à l'application de la loi fédérale sur les stupéfiants et les substances psychotropes, à l'ordonnance sur les stupéfiants et les substances psychotropes et à l'ordonnance sur les précurseurs et autres produits chimiques utilisés pour la fabrication de stupéfiants et de substances psychotropes"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/176882/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/176883/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31550"
 format: "pdf"
 ---
@@ -43,9 +43,9 @@ pour le commerce des précurseurs prévues à l'article 6 de la même ordonnance
 3 Le médecin cantonal, respectivement le pharmacien cantonal, peuvent prendre toute mesure utile selon l'article 68, alinéa 6, de l'OStup.
 Art. 4 Autorisations pour stupéfiants – Emoluments
 1 Pour l'octroi des autorisations citées à l'article 2, les taxes suivantes sont perçues :
-a) pour une première autorisation, une taxe de 250 F; (1)
-b) pour son renouvellement, une taxe de 150 F; (1)
-c) pour toute modification, une taxe de 75 F. (1)
+a) pour une première autorisation, une taxe de 300 F;
+b) pour son renouvellement, une taxe de 175 F;
+c) pour toute modification, une taxe de 85 F. (4)
 2 L'autorisation est accordée gratuitement aux établissements publics médicaux et aux instituts scientifiques dépendant de l'université.
 Art. 5 Autorisations pour précurseurs – Emoluments
 1 Pour l'octroi des autorisations citées à l'article 3, les taxes suivantes sont perçues :
@@ -85,8 +85,8 @@ Intitulé
 
 K 4 20.02
 
-R relatif à l'application de la loi fédérale sur les stupéfiants et les substances psychotropes, à l'ordonnance sur
-les stupéfiants et les substances psychotropes et à l'ordonnance sur les précurseurs et autres produits
+R relatif à l’application de la loi fédérale sur les stupéfiants et les substances psychotropes, à l’ordonnance sur
+les stupéfiants et les substances psychotropes et à l’ordonnance sur les précurseurs et autres produits
 chimiques utilisés pour la fabrication de stupéfiants et de substances psychotropes
 
 Date
@@ -98,7 +98,11 @@ Modifications :
 1. n.t. : 4/1a-c, 5/1a-c
 2. n.t. : rectification selon 7C/1, B 2 05 (1)
 3. n.t. : 1/2
+4. n.t. : 4/1
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
 
 28.07.1999 01.09.1999
 28.02.2006 28.02.2006
 22.08.2006 01.09.2006
+13.12.2006 01.01.2007
