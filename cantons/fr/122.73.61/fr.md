@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.73.61"
 title: "Reglement über den Sozialfonds"
 lang: "fr"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/20718/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/20720/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4746"
 format: "pdf"
 ---
@@ -37,22 +37,23 @@ budgétaires.
 finances.
 Art. 3
 But
-La fondation a pour but de venir matériellement en aide au collaborateur
+1 La fondation a pour but de venir matériellement en aide au collaborateur
 qui est dans l’incapacité financière temporaire de faire face aux dépenses
 nécessaires à son entretien et à celui de sa famille.
-Art. 4
+2 Les partenaires enregistrés sont assimilés aux conjoints.
 
-Comité de gestion
-a) Composition
-1 L’unique organe de la fondation est le Comité de gestion.
 1
 
 Fonds d'entraide sociale – R
 
 122.73.61
 
-2 Le Comité de gestion est composé de trois membres, dont le conseiller
+Art. 4
 
+Comité de gestion
+a) Composition
+1 L’unique organe de la fondation est le Comité de gestion.
+2 Le Comité de gestion est composé de trois membres, dont le conseiller
 d’Etat-Directeur des finances qui le préside, le chef du Service du
 personnel et d’organisation et un représentant du personnel.
 3 Les membres du Comité sont nommés pour la durée de la période
@@ -80,23 +81,25 @@ cas, ils sont remboursables avec un intérêt de 3 %, pour la somme
 dépassant 6000 francs.
 4 Lorsque les circonstances le justifient, le comité peut exiger du débiteur
 des garanties d’usage (caution, police d’assurances, etc.).
+
 Art. 7
 b) Remboursement
 1 Le remboursement s’effectue en principe par retenue mensuelle sur le
 salaire du collaborateur.
 2 Le délai de remboursement est fixé lors de l’octroi du prêt. Il ne peut en
 principe pas dépasser quatre ans.
-Art. 8
-c) Dons
-Lorsque le collaborateur se trouve, sans faute de sa part, dans une situation
-financière précaire et que le prêt a déjà été remboursé à raison de 50 % au
-moins, il peut être exceptionnellement renoncé au remboursement du solde.
+
 2
 
 Fonds d'entraide sociale – R
 
 122.73.61
 
+Art. 8
+c) Dons
+Lorsque le collaborateur se trouve, sans faute de sa part, dans une situation
+financière précaire et que le prêt a déjà été remboursé à raison de 50 % au
+moins, il peut être exceptionnellement renoncé au remboursement du solde.
 Art. 9
 Ayants droit
 1 Peuvent bénéficier de l’aide de la fondation les collaborateurs soumis à la
@@ -135,17 +138,16 @@ c) Forme de la décision
 1 La décision est communiquée à l’intéressé sous la forme écrite.
 2 En cas de refus, la décision est brièvement motivée.
 3…
-Art. 13
-Abrogation
-Le règlement d’exécution du 13 juin 1947 concernant le Fonds d’entraide
-sociale est abrogé.
-
 3
 
 Fonds d'entraide sociale – R
 
 122.73.61
 
+Art. 13
+Abrogation
+Le règlement d’exécution du 13 juin 1947 concernant le Fonds d’entraide
+sociale est abrogé.
 Art. 14
 Entrée en vigueur et publication
 1 Le présent règlement entre en vigueur le 1er janvier 1989.
