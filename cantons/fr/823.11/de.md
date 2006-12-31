@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "823.11"
 title: "Reglement über die Hilfe und Pflege zu Hause"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/28248/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/28250/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6017"
 format: "pdf"
 ---
@@ -55,12 +55,10 @@ Kleiderpflege beraten
 4. Wohnung
 – die
 Wohnung
-unterhalten
-(mit
-Ausnahme
-grosser
+unterhalten (mit Ausnahme grosser
 Reinigungsarbeiten, für die der Dienst in Absprache mit der
-Familie Dritte zuziehen kann)
+Familie oder der eingetragenen Partnerin bzw. dem
+eingetragenen Partner Dritte zuziehen kann)
 – die Person ermuntern, ihre Wohnung sauber und
 gesundheitsverträglich zu halten
 5. Kinderbetreuung
@@ -91,16 +89,18 @@ Pflege erfolgt durch eine Pflegefachperson und wird von der
 verantwortlichen Person des Dienstes validiert. Sie umfasst die Beurteilung
 des Allgemeinzustands der Patientin oder des Patienten, die Beurteilung
 des Umfelds und der benötigten Pflege und Hilfe.
-2 Die ärztlich verschriebenen Ergotherapie-Leistungen werden von
-Ergotherapeutinnen oder Ergotherapeuten erteilt.
+
 2
 
 Hilfe und Pflege zu Hause – R
 
 823.11
 
-3 Leistungen, die ausschliesslich als Hilfe zu Hause gelten, werden vom
+2
 
+Die ärztlich verschriebenen Ergotherapie-Leistungen werden von
+Ergotherapeutinnen oder Ergotherapeuten erteilt.
+3 Leistungen, die ausschliesslich als Hilfe zu Hause gelten, werden vom
 Hilfspersonal je nach dessen Ausbildung und Kompetenzen entsprechend
 der Beurteilung ausgeführt; die Beurteilung erfolgt durch eine
 Hauspflegerin oder einen Hauspfleger und wird von der verantwortlichen
@@ -141,6 +141,7 @@ sowie die wirtschaftliche und geografische Deckung des Bedarfs zum Ziel.
 Gesundheitswesens und den Sozialdiensten insbesondere die Information
 der Bevölkerung und die Versorgung der Leistungsempfängerinnen und
 -empfänger in rationellster und wirtschaftlichster Weise.
+
 Art. 4
 b) Zusammensetzung und Organisation
 1 Die Bezirkskommission besteht aus mindestens sieben Mitgliedern, die
@@ -148,27 +149,22 @@ vom Gemeindeverband bezeichnet werden. Dieser sorgt dafür, dass
 Berufspersonen vertreten sind, die auf dem Gebiet der Versorgung zu
 Hause zuständig sind.
 2 Die Kommission organisiert sich selbst.
-Art. 5
-Rahmenbedingungen
-1 Die Rahmenbedingungen für den Betrieb der Dienste und weiteren
-Institutionen des Gesundheitswesens umfassen insbesondere:
+
 3
 
 Hilfe und Pflege zu Hause – R
 
 823.11
 
-a)
-b)
-c)
-d)
-e)
-
-die Einsatzzeiten der Dienste;
-die Modalitäten der Zusammenarbeit und der Koordination;
-die anerkannten Qualitätsnormen;
-die qualitativen und quantitativen Normen für die Personaldotierung;
-den Kontenplan und den Statistikkatalog für die Leistungen.
+Art. 5
+Rahmenbedingungen
+1 Die Rahmenbedingungen für den Betrieb der Dienste und weiteren
+Institutionen des Gesundheitswesens umfassen insbesondere:
+a) die Einsatzzeiten der Dienste;
+b) die Modalitäten der Zusammenarbeit und der Koordination;
+c) die anerkannten Qualitätsnormen;
+d) die qualitativen und quantitativen Normen für die Personaldotierung;
+e) den Kontenplan und den Statistikkatalog für die Leistungen.
 2 Die Berufs- und Dachorganisationen sowie die Bezirkskommissionen
 werden für die Aufstellung der anerkannten Qualitätsnormen angehört.
 Diese
@@ -205,10 +201,6 @@ obligatorischen Krankenpflegeversicherung.
 Das Gesetz über das Staatspersonal (StPG) und dessen
 Ausführungsreglement (StPR) gelten sinngemäss für die Arbeits- und die
 Feriendauer sowie für die subventionierten Gehälter.
-Art. 7
-b) Weitere Massnahmen
-1 Die Direktion subventioniert die Leistungsverträge, die sie nach dem
-Gesetz erteilt.
 
 4
 
@@ -216,8 +208,11 @@ Hilfe und Pflege zu Hause – R
 
 823.11
 
+Art. 7
+b) Weitere Massnahmen
+1 Die Direktion subventioniert die Leistungsverträge, die sie nach dem
+Gesetz erteilt.
 2 Die Subvention wird in Form eines Pauschalbetrags gewährt; dieser ist
-
 abhängig von den Kosten, die für die Ausführung des Auftrags anfallen.
 Vorbehalten bleiben die Bestimmungen des Subventionsgesetzes.
 3 Die Institutionen des Gesundheitswesens, die weitere Massnahmen für
