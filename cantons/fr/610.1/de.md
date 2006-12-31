@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "610.1"
 title: "Gesetz über den Finanzhaushalt des Staates"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/25526/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/25531/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5643"
 format: "pdf"
 ---
@@ -163,8 +163,11 @@ Eventualverpflichtungen
 Bürgschaften und sonstige Garantien sowie Pfandbestellungen zugunsten
 Dritter sind in einem Anhang zur Bilanz auszuweisen.
 Art. 18
+
 Bewertungsgrundsätze
+
 1 Die Aktiven werden zu ihrem Beschaffungs- oder Herstellungswert unter
+
 Berücksichtigung der den Umständen angemessenen Wertberichtigungen
 bilanziert.
 2 Die Passiven werden zu ihrem Nominal- und Rückzahlungswert
@@ -188,6 +191,7 @@ das Finanzvermögen zu übertragen.
 6 Die Veräusserung von Vermögenswerten an Dritte erfolgt zum
 Verkehrswert, ausser wenn dem ein öffentliches Interesse entgegensteht.
 3. Verwaltungsrechnung
+
 Art. 19
 Begriff
 1 Die Verwaltungsrechnung enthält die der Erfüllung öffentlicher
@@ -322,10 +326,9 @@ Finanzhaushalt des Staates – G
 
 610.1
 
-4
+4 Verpflichtungskredite werden mit einem Dekret als Objekt-, Rahmen-
 
-Verpflichtungskredite werden mit einem nicht allgemeinverbindlichen
-Dekret als Objekt-, Rahmen- oder Zusatzkredit bewilligt.
+oder Zusatzkredit bewilligt.
 
 Art. 30
 Gegenstand
@@ -360,11 +363,8 @@ gesprochen.
 zuständige Organ für die Aufteilung des Kredits auf die einzelnen
 Vorhaben des Programms bezeichnet.
 Art. 33
-
 c) Zusatzkredit
-
 1 Erweist sich ein Verpflichtungskredit als nicht ausreichend, so muss ein
-
 Zusatzkredit eingeholt werden, bevor neue Verpflichtungen eingegangen
 werden.
 
@@ -404,8 +404,8 @@ handelt.
 2 Der Nachtragskredit ist durch eine entsprechende Ausgabenkürzung zu
 kompensieren.
 2bis Kann der Nachtragskredit nicht nach Absatz 2 kompensiert werden, so
-kann er auch durch eine Einnahmenerhöhung kompensiert werden, wenn er
-gebundene Ausgaben betrifft, die sich aus der Bundesgesetzgebung oder
+kann er auch durch eine Einnahmenerhöhung kompensiert werden, wenn
+er gebundene Ausgaben betrifft, die sich aus der Bundesgesetzgebung oder
 aus interkantonalen Konkordaten ergeben.
 2ter Die diesen gebundenen Ausgaben entsprechenden Rubriken des
 Kontenplans werden im Ausführungsreglement festgelegt.
@@ -454,12 +454,10 @@ a) Begriff
 Einnahmen für ein Rechnungsjahr auf.
 2 Er ist gemäss dem organisatorischen Aufbau der Verwaltung und nach
 dem Kontenrahmen für die Verwaltungsrechnung gegliedert.
+
 Art. 40
-
 b) Genehmigung
-
 1 Der Staatsrat genehmigt den Voranschlagsentwurf jeweils bis zum 15.
-
 September, wobei er sich auf den Finanzplan stützt. Er überweist ihn dem
 Grossen Rat für die Novembersession.
 2 Der Voranschlag wird durch eine Botschaft und einen Dekretsentwurf
@@ -809,8 +807,11 @@ vermeidbaren Ausgaben aufmerksam.
 3 Das Finanzinspektorat wirkt mit bei der Ausarbeitung von Vorschriften
 über die interne Kontrolle, die Revision, die Buchführung, den Zahlungsund Inkassodienst sowie die Führung der Inventare.
 Art. 52
+
 Auskunfts- und Informationspflicht
+
 1 Die der Aufsicht des Finanzinspektorats unterstellten Organe erteilen ihm
+
 ungeachtet der Pflicht zur Geheimhaltung die zur Ausführung seiner
 Aufgabe erforderlichen Auskünfte und legen ihm die notwendigen
 Unterlagen vor.
