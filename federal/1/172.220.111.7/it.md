@@ -4,8 +4,8 @@ sr: "172.220.111.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/486"
 title: "Ordinanza del 30 novembre 2001 sul personale addetto alle pulizie di manutenzione"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/486/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-486-20020101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/486/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-486-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,24 +14,23 @@ sul personale dei servizi di pulizia
 
 172.220.111.7
 
-del 30 novembre 2001 (Stato 28 dicembre 2001)
+del 30 novembre 2001 (Stato 27 settembre 2005)
 
 Il Consiglio federale svizzero,
 visto l’articolo 37 capoverso 1 della legge del 24 marzo 20001 sul personale federale
 (LPers),
 ordina:
-
 Art. 1
 
 Campo d’applicazione
 
 1 La presente ordinanza è applicabile al personale addetto alla pulizia delle unità
 
-dell’Amministrazione federale e delle Commissioni federali arbitrali e di ricorso, secondo l’articolo 1 capoverso 1 dell’ordinanza sul personale federale del 3 luglio
-20012 (OPers).
+dell’Amministrazione federale secondo l’articolo 1 capoverso 1 dell’ordinanza del
+3 luglio 20012 sul personale federale (OPers).3
 2 Per quanto la presente ordinanza non preveda disciplinamenti speciali, sono appli-
 
-cabili le disposizioni dell’OPers e dell’ordinanza del 3 luglio 20013 sulla protezione
+cabili le disposizioni dell’OPers e dell’ordinanza del 3 luglio 20014 sulla protezione
 dei dati personali nell’Amministrazione federale.
 Art. 2
 
@@ -44,17 +43,18 @@ Art. 3
 
 Valutazione del personale
 
-Il Dipartimento federale delle finanze (DFF) elabora un sistema semplificato di valutazione del personale dei servizi di pulizia. Può derogare ai livelli di valutazione
-secondo l’articolo 17 OPers4.
+Il Dipartimento federale delle finanze (DFF) elabora un sistema semplificato di
+valutazione del personale dei servizi di pulizia. Può derogare ai livelli di valutazione
+secondo l’articolo 17 OPers5.
 Art. 4
 
 Stipendio
 
 1 Lo stipendio è fissato secondo le classi di stipendio che figurano nell’articolo 36
 
-OPers5. Il DFF può fissare uno stipendio massimo inferiore all’ammontare massimo
+OPers6. Il DFF può fissare uno stipendio massimo inferiore all’ammontare massimo
 del livello di valutazione A della classe di stipendio 1. È fatto salvo l’articolo 7
-dell’ordinanza quadro del 20 dicembre 20006 relativa alla legge sul personale della
+dell’ordinanza quadro del 20 dicembre 20007 relativa alla legge sul personale della
 Confederazione.
 RU 2001 3256
 1
@@ -62,12 +62,15 @@ RS 172.220.1
 2
 RS 172.220.111.3
 3
-RS 172.220.111.4
+Nuovo testo giusta il n. 4 dell’all. all’O del 7 set. 2005, in vigore dal 1° gen. 2007
+(RU 2005 4595).
 4
-RS 172.220.111.3
+RS 172.220.111.4
 5
 RS 172.220.111.3
 6
+RS 172.220.111.3
+7
 RS 172.220.11
 
 1
@@ -76,13 +79,13 @@ RS 172.220.11
 
 Personale federale
 
-2 I premi e le indennità definiti negli articoli 46, 48, 49 e 50 OPers non sono versati
+2 I premi e le indennità definiti negli articoli 46, 48, 49 e 50 OPers non sono versati al
 
-al personale addetto alla pulizia.
-3 Il DFF emana le disposizioni concernenti l’evoluzione dello stipendio del perso-
+personale addetto alla pulizia.
+3 Il DFF emana le disposizioni concernenti l’evoluzione dello stipendio del personale
 
-nale addetto alla pulizia. Può derogare all’articolo 39 OPers e prevedere che
-l’evoluzione avvenga in base ad importi fissi.
+addetto alla pulizia. Può derogare all’articolo 39 OPers e prevedere che l’evoluzione
+avvenga in base ad importi fissi.
 Art. 5
 
 Entrata in vigore
