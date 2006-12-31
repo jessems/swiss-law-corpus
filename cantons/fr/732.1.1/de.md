@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "732.1.1"
 title: "Gesetz über die Versicherung der Gebäude gegen Brand und andere Schäden"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/22684/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/22686/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5170"
 format: "pdf"
 ---
@@ -153,6 +153,7 @@ Gebäudeversicherung – G
 Die Ausführungsverordnung setzt das Verfahren fest, dem eine
 Aufforderung an den Eigentümer und Mitteilungen an die
 Grundpfandgläubiger vorauszugehen haben.
+
 Art. 7
 Ausschluss von der Neuwertversicherung
 Abgesehen von den in Artikel 6 Bst. a und b angeführten Gebäuden, kann
@@ -246,6 +247,7 @@ Amtes wegen Mitglied und führt den Vorsitz.
 Sekretär.
 3 Der Direktor nimmt mit beratender Stimme an den Sitzungen des
 Verwaltungsrates teil.
+
 Art. 14
 b) Befugnisse
 1 Der Verwaltungsrat ist das oberste Organ der Gebäudeversicherung.
@@ -487,6 +489,7 @@ Gebäudeversicherung – G
 
 abbruchreifen Gebäude entspricht dem Wert des noch brauchbaren
 Materials. Dieser Wert wird nicht indexiert.
+
 B. Die verschiedenen Arten der Einschätzung
 Art. 31
 Pflicht des Eigentümers
@@ -655,7 +658,6 @@ automatische und anerkannte Alarm- und Löschvorrichtungen anbringt.
 Erweiterungsarbeiten berechnet sich auf dem Differenzbetrag zwischen der
 alten und der neuen Schätzung; sie beträgt 60 % derjenigen, die geschuldet
 wäre für eine der Dauer der Arbeiten entsprechende Zeitspanne.
-
 14
 
 Gebäudeversicherung – G
@@ -829,17 +831,14 @@ b) durch die Bezirksschätzungskommission bei grösseren Schäden.
 4 Die Gebäudeversicherung kann sich beim Einschätzungsverfahren
 vertreten lassen.
 Art. 60
-
 Ermittlungsfaktoren
-
 1 Der Schaden wird festgesetzt:
-
 a) bei vollständiger Zerstörung des Gebäudes gemäss der im Zeitpunkt
 des Schadenfalles gültigen Versicherungssumme;
 b) bei teilweiser Zerstörung gemäss einem bestimmten Prozentsatz der
-Versicherungssumme entsprechend dem Verhältnis zwischen dem Wert
-des zerstörten oder beschädigten Gebäudeteiles und demjenigen des
-gesamten Gebäudes.
+Versicherungssumme entsprechend dem Verhältnis zwischen dem
+Wert des zerstörten oder beschädigten Gebäudeteiles und demjenigen
+des gesamten Gebäudes.
 
 18
 
@@ -937,8 +936,11 @@ die
 Gebäudeversicherung ermächtigen, die Entschädigung in der Weise
 auszurichten, als würde der Bau an der bisherigen Stelle errichtet.
 Art. 68
+
 Mitteilung an Dritte
+
 1 Von jeder bedeutenderen oder vollständigen Zerstörung eines Gebäudes
+
 gibt die Gebäudeversicherung den interessierten Dritten Kenntnis. Sie
 meldet ihnen ebenfalls, wie die Versicherungsleistung ausbezahlt wird.
 
@@ -953,6 +955,7 @@ Gebäudeversicherung – G
 im Genusse eines im Grundbuch eingetragenen Pfandrechtes, einer
 Dienstbarkeit, einer Grundlast, einer Nutzniessung, eines Wohnrechtes
 oder einer Veräusserungsbeschränkung sind.
+
 VIII. KAPITEL
 Herabsetzung oder Aufhebung der Entschädigung
 Art. 69
@@ -1061,8 +1064,7 @@ Entscheid
 ist
 durch
 eingeschriebene
-Anzeige
-mit
+Anzeige mit
 Empfangsbestätigung des Empfängers dem Eigentümer und den beteiligten
 Dritten in den in Artikel 77 erwähnten Fällen zu eröffnen.
 3…
@@ -1203,6 +1205,7 @@ Gebäudeversicherung – G
 2 Jedermann, der zur Entdeckung eines Brandstifters beigetragen hat, kann
 
 ebenfalls belohnt werden.
+
 Art. 87
 Beiträge der Versicherungsgesellschaften
 1 Die Versicherungsgesellschaften, die im Kanton die Mobiliar- oder die
@@ -1341,11 +1344,8 @@ Staatsrat.
 XII. KAPITEL
 Strafbestimmungen
 Art. 92
-
 Übertretungen
-
-1 Mit einer Busse von 20 bis 1000 Franken wird bestraft:
-
+1 Mit einer Busse von 50 bis 1000 Franken wird bestraft:
 a) wer die durch die Gebäudeversicherung gedeckten Schäden andernorts
 versichert;
 b) wer die in Artikel 31 vorgesehenen Mitteilungen unterlässt;
@@ -1362,11 +1362,8 @@ Ausführungsverordnung zuwiderhandelt.
 2 Bei Rückfall kann das Bussenmaximum auf 2000 Franken erhöht werden.
 3 Die Widerhandlungen sind strafbar, selbst wenn sie aus Fahrlässigkeit
 begangen wurden.
-4 Die Bestimmungen des ordentlichen Strafrechtes über die Umwandlung
-der Busse in Haft sind anwendbar.
-5 Ist die strafbare Handlung durch eine juristische Person, eine Kollektivoder Kommanditgesellschaft begangen worden, so finden die
-Strafbestimmungen auf diejenigen Personen Anwendung, die gehandelt
-haben oder die für diese hätten handeln sollen.
+4…
+5…
 Art. 93
 Vollzugsbehörde
 Die Busse wird durch den Oberamtmann in den Formen der
