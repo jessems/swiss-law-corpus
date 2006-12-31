@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "222.4.3"
 title: "Ausführungsgesetz zum Bundesgesetz über die landwirtschaftliche Pacht"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/28463/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/28465/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6050"
 format: "pdf"
 ---
@@ -67,10 +67,12 @@ a) en général
 ont un droit de préaffermage s’ils veulent exploiter eux-mêmes et en sont
 capables.
 2 Pour apprécier l’aptitude du titulaire du droit de préaffermage, on prend
-en compte également l’aptitude de son conjoint.
+en compte également l’aptitude de son conjoint ou de son partenaire
+enregistré.
 3 Le droit de préaffermage devient caduc si le rapport contractuel de bail
 avec le descendant est insupportable pour le bailleur du fait de
 circonstances graves.
+
 Art. 5
 b) à l’égard des tiers
 1 Le droit de préaffermage n’est opposable aux tiers que s’il est mentionné
@@ -81,8 +83,10 @@ apporté la preuve de son identité et de son âge.
 droit sans le consentement de son représentant légal.
 Art. 6
 Exercice
-1 Le bailleur est tenu d’informer sans délai ses descendants de la
+Le bailleur est tenu d’informer sans délai ses descendants de la
 conclusion du bail avec un tiers et du contenu du contrat.
+
+1
 
 2
 

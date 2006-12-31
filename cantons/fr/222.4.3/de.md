@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "222.4.3"
 title: "Ausführungsgesetz zum Bundesgesetz über die landwirtschaftliche Pacht"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/28463/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/28465/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6050"
 format: "pdf"
 ---
@@ -73,9 +73,11 @@ a) im Allgemeinen
 Nachkommen des Verpächters ein Vorpachtrecht, wenn sie das Gewerbe
 selber bewirtschaften wollen und dafür geeignet sind.
 2 Bei der Beurteilung der Eignung des Vorpachtberechtigten ist auch der
-Eignung seines Ehegatten Rechnung zu tragen.
+Eignung seines Ehegatten oder seines eingetragenen Partners Rechnung zu
+tragen.
 3 Das Vorpachtrecht fällt dahin, wenn das Pachtverhältnis mit dem
 Nachkommen für den Verpächter aus wichtigen Gründen unzumutbar ist.
+
 Art. 5
 b) gegenüber Dritten
 1 Das Vorpachtrecht kann einem Dritten nur dann entgegengehalten
@@ -86,7 +88,6 @@ hat, vorgenommen.
 3 Hat der Nachkomme das 18. Altersjahr vollendet, so kann er auch ohne
 Zustimmung seines gesetzlichen Vertreters verlangen, dass sein
 Vorpachtrecht angemerkt wird.
-
 2
 
 Landwirtschaftliche Pacht – G
@@ -208,6 +209,7 @@ Kenntnis von diesem Vertragsabschluss erhalten hat, beim Richter sein
 Recht zum Eintritt in den Pachtvertrag feststellen lassen (Art. 19).
 2 In jedem Fall erlischt das Recht zur Klageerhebung mit Ablauf einer
 sechzigtägigen Frist nach Pachtantritt.
+
 Art. 18
 b) Folgen im Falle der Gutheissung
 Wird die Feststellungsklage gutgeheissen, so muss der Dritte, sofern er die
