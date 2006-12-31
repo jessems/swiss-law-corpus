@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "556.1"
 title: "Dekret betreffend das Begräbniswesen"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/111446/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/111457/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20739"
 format: "pdf"
 ---
@@ -190,10 +190,9 @@ Anverwandten des Verstorbenen zu bezahlen.
 Brachmonat 1875 über die Kosten der Verpflegung erkrankter und der Beerdigung verstorbener armer
 Angehöriger anderer Kantone massgebend.
 IV. Strafbestimmung
-Art. 21
-Übertretungen dieses Dekretes werden, wenn nicht ein schweres Vergehen vorliegt, durch den
-Polizeirichter mit einer Busse bis auf 100 Franken bestraft, welche Strafe beim Rückfalle zu verdoppeln
-und unter erschwerenden Umständen mit Amtsentsetzung zu verschärfen ist.
+Art. 21 [Fassung vom 14. 12. 2004]
+Übertretungen dieses Dekretes werden, wenn nicht eine mit einer schwereren Strafe bedrohte Tat
+vorliegt, mit Busse bis zu 1000 Franken bestraft.
 V. Schlussbestimmungen
 Art. 22
 ... [Aufgehoben am 14. 4. 2003]
@@ -221,3 +220,12 @@ GS 1953/67, in Kraft am 7. 5. 1963
 GS 1992/332, in Kraft am 15. 12. 1992
 14.4.2003 D
 BAG 03–122, in Kraft am 1. 1. 2004
+14.12.2004 D
+betreffend die Gebühren in Strafsachen, BAG 06–81, in Kraft am 1. 1. 2007
+RRB Nr. 1671 vom 6. September 2006 (BAG 06–89):
+3.
+Die weiteren vom Grossen Rat am 14. Dezember 2004 beschlossenen Änderungen des Dekretes vom 7.
+November 1996 betreffend die Gebühren in Strafsachen mit indirekten Änderungen des Dekretes vom 25.
+November 1876 betreffend das Begräbniswesen, des Dekretes vom 10. Februar 1970 über das
+Normalbaureglement sowie des Dekretes vom 22. März 1994 über das Baubewilligungsverfahren
+(Baubewilligungsdekret, BewD) treten am 1. Januar 2007 in Kraft.

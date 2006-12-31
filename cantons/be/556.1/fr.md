@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "556.1"
 title: "Dekret betreffend das Begräbniswesen"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/111446/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/111457/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20739"
 format: "pdf"
 ---
@@ -192,10 +192,9 @@ supportés par l'Etat, et dans le cas prévu à la lettre c,par les parents du d
 d'entretien et de sépulture de ressortissants pauvres d'autres cantons, sont applicables aux étrangers au
 canton.
 IV. Disposition pénale
-Art. 21
-Les contraventions au présent décret seront punies par le juge de police s'il n'existe pas de délit plus
-grave, d'une amende pouvant s'élever à 100 francs, laquelle sera doublée en cas de récidive et aggravée,
-en cas de circonstances aggravantes, par la destitution.
+Art. 21 [Teneur du 14. 12. 2004]
+Les contraventions au présent décret, en l’absence d’autre infraction passible d’une peine plus sévère,
+seront punies d’une amende pouvant s’élever à 1000 francs au plus.
 V. Dispositions finales
 Art. 22
 ... [Abrogé le 14. 4. 2003]
@@ -227,3 +226,13 @@ BL 1992/346; en vigueur dès le 15. 12. 1992
 ROB 03–122; D sur la mise en œuvre des mesures découlant de l'Examen stratégique des prestations
 publiques dans les domaines de compétence de la Direction de la police et des affaires militaires; en
 vigueur dès le 1. 1. 2004
+14.12.2004 D
+ROB 06–81 (II.); D fixant les émoluments en matière pénale (DEmoPén); en vigueur dès le 1. 1. 2007
+ACE no 1671 du 6 septembre 2006 (ROB 06–89):
+
+3. Les autres modifications du décret du 7 novembre 1996 fixant les émoluments en matière pénale
+adoptées par le Grand Conseil le 14 décembre 2004 qui comportent des modifications indirectes
+du décret du 25 novembre 1876 concernant les inhumations, du décret du 10 février 1970
+concernant le règlement-norme sur les constructions ainsi que du décret du 22 mars 1994
+concernant la procédure d’octroi du permis de construire (DPC) entrent en vigueur le 1er janvier
+2007
