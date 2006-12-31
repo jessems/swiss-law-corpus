@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "862.51"
 title: "Verordnung über die Betreuung und Pflege von Personen in Heimen und privaten Haushalten"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/101886/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/101897/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19810"
 format: "pdf"
 ---
@@ -531,9 +531,9 @@ Art. 44
 Die Verfügungen der zuständigen Behörden unterliegen der Beschwerde gemäss den Vorschriften des
 Gesetzes über die Verwaltungsrechtspflege.
 V. Strafbestimmungen
-Art. 45 [Fassung vom 24. 10. 2001]
+Art. 45 [Fassung vom 26. 4. 2006]
 Wer den Vorschriften dieser Verordnung oder den Auflagen einer Bewilligung zuwiderhandelt, wird mit
-Busse, in schweren Fällen mit Haft bestraft.
+Busse bestraft. In schweren Fällen kann auf Busse bis zu 50 000 Franken erkannt werden.
 VI. Übergangs- und Schlussbestimmungen
 Art. 46
 Dauer und Erneuerung altrechtlicher Bewilligungen
@@ -610,3 +610,5 @@ nach Ablauf von zehn Jahren müssen diese Heime über eine definitive Bewilligun
 BAG 04–79, in Kraft am 1. 1. 2005
 26.10.2005 V
 BAG 05–122, in Kraft am 1. 1. 2006
+26.4.2006 V
+BAG 06–56, in Kraft am 1. 1. 2007
