@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.223"
 title: "Verordnung des Regierungsrates zur Besoldungsverordnung"
 lang: "de"
-version: "2006-12-01"
-source: "https://www.lexfind.ch/tolv/90940/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/90941/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18323"
 format: "pdf"
 ---
@@ -47,6 +47,8 @@ Zuordnung
 
 1) Fassung gemäss RRV vom 5. Dezember 2000.
 2) Fassung gemäss RRV vom 25. Mai 2004.
+
+1/2007
 
 1
 
@@ -104,6 +106,8 @@ Die Umschreibungen der Richtpositionen befinden sich im Anhang.
 
 2
 
+1/2007
+
 Besoldungsverordnung - RRV
 
 § 5
@@ -157,6 +161,8 @@ Verfahren
 Lohnerhöhungen
 
 1) 177.22
+
+1/2007
 
 3
 
@@ -213,6 +219,8 @@ Verwaltungsgericht in der Regel innert 20 Tagen.
 
 4
 
+1/2007
+
 Besoldungsverordnung - RRV
 
 § 11
@@ -262,6 +270,8 @@ Verfahren
 Leistungsprämien
 
 1) Fassung gemäss RRV vom 25. Mai 2004.
+
+1/2007
 
 5
 
@@ -320,6 +330,8 @@ Das Gesuch kann abgelehnt werden, wenn dienstliche Gründe entgegenstehen.
 2) 177.22
 
 6
+
+1/2007
 
 Besoldungsverordnung - RRV
 
@@ -380,6 +392,8 @@ Sozialzulagen
 
 2006.
 
+1/2007
+
 7
 
 177.223
@@ -396,8 +410,6 @@ Ausbildung
 
 Alleinerziehende
 
-Familienzulage
-
 § 20
 Ist das in Ausbildung befindliche Kind innerhalb eines Jahres insgesamt
 während mehr als drei Monaten erwerbstätig oder wird die Ausbildung für
@@ -413,42 +425,41 @@ werden können und die Mitarbeiterin oder der Mitarbeiter ein Teilpensum
 von mindestens einem Fünftel eines vollen Arbeitspensums inne hat.
 2
 Es werden maximal Zulagen in der Höhe der Bruttobesoldung ausgerichtet.
-§ 22
-1
-Bei Bestehen eines gemeinsamen Sorgerechtes im Sinne von Artikel
-298a des Schweizerischen Zivilgesetzbuches 2) wird die Familienzulage
-auch dann ausgerichtet, wenn die Kinder nur teilweise im gleichen Haushalt leben.
-2
-Auf Familienzulage besteht auch Anspruch, wenn ein Kind vorübergehend, insbesondere zu Ausbildungszwecken, nicht im gemeinsamen
-Haushalt lebt.
+§ 22 2)
 
-1) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. Januar
-
-2006.
-
-2) SR 210
-
-8
-
-Besoldungsverordnung - RRV
+Soziale Härtefälle
 
 § 23
 1
 Bei sozialen Härtefällen im Sinne von § 16 der Besoldungsverordnung
-des Grossen Rates 1) werden die Sozialzulagen, vorbehältlich einer abweichenden Regelung durch die Wahl- oder Anstellungsinstanz, entsprechend
+des Grossen Rates 3) werden die Sozialzulagen, vorbehältlich einer abweichenden Regelung durch die Wahl- oder Anstellungsinstanz, entsprechend
 dem Beschäftigungsgrad ausgerichtet.
 2
 Besoldungsreduktionen infolge verminderter Leistungsfähigkeit und
 infolge Anrechnung von Sozialversicherungs- oder anderen Leistungen
 werden für die Berechnung der Sozialzulagen nicht berücksichtigt.
 
-177.223
+1) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. Januar
 
-Soziale Härtefälle
+2006.
+
+2) Fassung
+
+gemäss RRV vom 28. November 2006, in Kraft gesetzt auf den
+1. Januar 2007.
+3) 177.22
+
+8
+
+1/2007
+
+Besoldungsverordnung - RRV
+
+177.223
 
 5. Funktionszulagen
 § 24
-2)1 Für Zusatzfunktionen kann eine Funktionszulage zugesprochen werden.
+1)1 Für Zusatzfunktionen kann eine Funktionszulage zugesprochen werden.
 2
 Das Personalamt nimmt vorgängig Stellung.
 
@@ -466,11 +477,23 @@ Die Ausgestaltung des Anspruches in den zulagenberechtigten Verwaltungseinheiten
 1
 Für angeordnete Arbeit während der Nacht sowie an Samstagen und
 öffentlichen Ruhetagen wird dem anspruchsberechtigten Personal eine
-Zulage von Fr. 6.– pro Stunde 3) ausbezahlt oder eine Zeitgutschrift von
+Zulage von Fr. 6.– pro Stunde 2) ausbezahlt oder eine Zeitgutschrift von
 16 2/3 % gutgeschrieben. Aus betrieblichen Gründen kann eine bestimmte
 Art des Bezugs angeordnet werden.
 2
 Der Nachtdienst ist von 20.00 Uhr bis 06.00 Uhr anzurechnen.
+3
+Die Zulage für Nacht-, Samstags- und Ruhetagsdienst wird für das
+Strassenpersonal mit 50 % der auf eine Stunde umgerechneten Besoldung
+bemessen.
+§ 27
+1
+Für angeordneten Bereitschaftsdienst werden folgende Entschädigungen
+ausbezahlt oder gleichwertige Zeitgutschriften gutgeschrieben:
+1. für Präsenzdienst (Bereitschaftsdienst in unmittelbarer Nähe des
+Arbeitsplatzes): Fr. 3.60 pro Stunde 2);
+2. für Pikettdienst (Bereitschaftsdienst in der eigenen Wohnung):
+Fr. 2.40 pro Stunde 2).
 
 Anspruchsberechtigung
 
@@ -478,9 +501,12 @@ Nacht-,
 Samstags-,
 Ruhetagsdienst
 
-1) 177.22
-2) Fassung gemäss RRV vom 5. Dezember 2000.
-3) Indexstand 101.8 Punkte (Basis: 1993)
+Bereitschaftsdienst
+
+1) Fassung gemäss RRV vom 5. Dezember 2000.
+2) Indexstand 101.8 Punkte (Basis: 1993)
+
+1/2007
 
 9
 
@@ -488,24 +514,6 @@ Ruhetagsdienst
 
 Besoldungsverordnung - RRV
 
-3
-Die Zulage für Nacht-, Samstags- und Ruhetagsdienst wird für das
-Strassenpersonal mit 50 % der auf eine Stunde umgerechneten Besoldung
-bemessen.
-
-Bereitschaftsdienst
-
-Inkonvenienzzulagen Polizei
-
-§ 27
-1
-Für angeordneten Bereitschaftsdienst werden folgende Entschädigungen
-ausbezahlt oder gleichwertige Zeitgutschriften gutgeschrieben:
-1. für Präsenzdienst (Bereitschaftsdienst in unmittelbarer Nähe des
-Arbeitsplatzes): Fr. 3.60 pro Stunde 1);
-2. für Pikettdienst (Bereitschaftsdienst in der eigenen Wohnung):
-Fr. 2.40 pro Stunde 1).
-2
 Zusätzlich zu den Ansätzen gemäss Absatz 1 wird für Bereitschaftsdienst
 an arbeitsfreien Tagen eine Grundpauschale von Fr. 33.95 pro Halbtag
 beziehungsweise Fr. 67.85 pro Tag 1) ausgerichtet.
@@ -519,6 +527,10 @@ pauschale Entschädigungen festgelegt werden.
 5
 Für das Zeughauspersonal gelten bezüglich des vom Bund angeordneten
 Bereitschaftsdienstes dessen Vorschriften.
+2
+
+Inkonvenienzzulagen Polizei
+
 § 28
 1
 Für die Abgeltung von Erreichbarkeit, Verfügbarkeit und Dienstleistungen ausserhalb der ordentlichen Arbeitszeiten, für Überzeitdienstleistungen, für Dienstleistungen, die mit besonderen Gefährdungen oder
@@ -534,20 +546,25 @@ Zusammensetzung dieser Entschädigung fest.
 Das Polizeikommando ordnet die Anteile den Stellen und Personen zu
 und überprüft diese Anordnung jährlich.
 
-1) Indexstand 101.8 Punkte (Basis: 1993)
-
-10
-
-Besoldungsverordnung - RRV
-
-177.223
-
 7. Überstunden
+
+Anspruch
+
 § 29
 1
 Anspruch auf Zulagen für Überstunden besteht nur für die vom
 Regierungsrat bestimmten Verwaltungseinheiten oder Personalkategorien.
-1)2 Die Ausgestaltung des Anspruches in den zulagenberechtigten Verwaltungseinheiten ist durch deren Leitung zu regeln.
+2)2 Die Ausgestaltung des Anspruches in den zulagenberechtigten Verwaltungseinheiten ist durch deren Leitung zu regeln.
+
+1) Indexstand 101.8 Punkte (Basis: 1993)
+2) Fassung gemäss RRV vom 5. Dezember 2000.
+
+10
+
+1/2007
+
+Besoldungsverordnung - RRV
+
 § 30
 1
 Die Zulage für Überstunden beträgt 25 % der auf eine Stunde umgerechneten Besoldung.
@@ -555,7 +572,7 @@ Die Zulage für Überstunden beträgt 25 % der auf eine Stunde umgerechneten Bes
 Für Überstunden während der Nacht sowie an Samstagen und öffentlichen Ruhetagen wird nur die Zulage oder der Zeitzuschlag gemäss § 26
 ausgerichtet.
 
-Anspruch
+177.223
 
 Höhe
 
@@ -572,32 +589,12 @@ Beschäftigungsgrad ermitteln, ist sie nach dem durchschnittlichen oder
 dem Beschäftigungsgrad in der gleichen Beschäftigungsperiode des Vorjahres zu berechnen.
 3
 Bei sozialen Härtefällen im Sinne von § 16 der Besoldungsverordnung
-des Grossen Rates 2) kann die Wahl- oder Anstellungsinstanz die
+des Grossen Rates 1) kann die Wahl- oder Anstellungsinstanz die
 Besoldung, welche im Zusammenhang mit der verminderten Leistungsfähigkeit zugesprochen wurde, weiter ausrichten oder angemessen kürzen.
 
 Anspruchsberechnung
 
-1) Fassung gemäss RRV vom 5. Dezember 2000.
-2) 177.22
-
-11
-
-177.223
-
-Besoldungsverordnung - RRV
-
 2. Krankheit oder Unfall
-
-Anspruch im
-zweiten Jahr
-
-Arztzeugnis,
-Vertrauensarzt
-
-Meldepflichten
-bei Krankheit
-oder Unfall
-
 § 32
 1
 Für vor Beginn der Arbeitsunfähigkeit in ungekündigtem Dienstverhältnis stehende Mitarbeiterinnen und Mitarbeiter sowie bei Berufsunfall
@@ -608,13 +605,39 @@ Dauert die Dienstaussetzung wegen Krankheit oder Unfall länger als
 zwölf Monate, ist der Grad der Arbeitsunfähigkeit der anspruchsberechtigten Person monatlich dem Lohnbüro zu melden; die aufgrund einer
 teilweisen Arbeitsfähigkeit auszubezahlende Besoldung, welche 80 % der
 bisherigen Besoldung übersteigt, wird im Folgemonat ausbezahlt.
-3
+
+Anspruch im
+zweiten Jahr
+
+1) 177.22
+
+1/2007
+
+11
+
+177.223
+
+Besoldungsverordnung - RRV
+
 Die im zweiten Jahr zu leistenden Pensionskassenbeiträge werden durch
 das Reglement der Pensionskasse geregelt.
 4
 Die Kürzung gemäss § 21 Absatz 1 der Besoldungsverordnung des
 Grossen Rates 1) berücksichtigt die im zweiten Jahr erfolgende Reduktion
 der Leistungen auf 80 % der bisherigen Besoldung.
+3
+
+Arztzeugnis,
+Vertrauensarzt
+
+Meldepflichten
+bei Krankheit
+oder Unfall
+
+Auskunftspflicht
+bei Subrogation
+durch den Kanton
+
 § 33
 Bei einer Abwesenheit infolge von Krankheit oder Unfall, welche fünf
 Tage übersteigt, ist in der Regel ein Arztzeugnis vorzulegen. Die Leitung
@@ -632,30 +655,29 @@ Monate und ist der Zeitpunkt der Arbeitsaufnahme ungewiss, ist ein ärztlicher B
 Die vorgesetzte Stelle meldet Beginn und Ende jeder länger als einen
 Monat dauernden Abwesenheit infolge von Krankheit oder Unfall dem
 zuständigen Lohnbüro.
-
-1) 177.22
-
-12
-
-Besoldungsverordnung - RRV
-
-177.223
-
+2
 Dauert eine Arbeitsunfähigkeit wegen Krankheit oder Unfall länger als
 sechs Monate und ist der Zeitpunkt der Arbeitsaufnahme ungewiss, ist die
 Mitarbeiterin oder der Mitarbeiter durch die Leitung der Verwaltungseinheit auf die IV-Anmeldung aufmerksam zu machen und der Pensionskasse Meldung zu erstatten.
-
-2
-
-§ 35 1)
+§ 35 2)
 Tritt der Kanton gemäss § 21 der Besoldungsverordnung des Grossen
 Rates 1) in die Schadenersatzansprüche gegenüber einem Dritten ein, hat
 die Mitarbeiterin oder der Mitarbeiter dem Kanton alle nötigen Auskünfte
 zu erteilen und Unterlagen zur Verfügung zu stellen.
-§ 36 2)
+
+1) 177.22
+2) Fassung gemäss RRV vom 25. Mai 2004.
+
+12
+
+1/2007
+
+Besoldungsverordnung - RRV
+
+§ 36 1)
 1
 Der Anspruch auf Lohnfortzahlung im ungekündigten Dienstverhältnis
-bei Krankheit oder Unfall richtet sich nach § 20 der Besoldungsverordnung des Grossen Rates 3). Bei teilweiser Arbeitsunfähigkeit erfolgt
+bei Krankheit oder Unfall richtet sich nach § 20 der Besoldungsverordnung des Grossen Rates 2). Bei teilweiser Arbeitsunfähigkeit erfolgt
 keine anteilsmässige Verlängerung des Anspruchs auf Lohnfortzahlung.
 2
 Die Wiederherstellung des Anspruchs erfolgt ausschliesslich unter
@@ -670,31 +692,6 @@ berechnet und das entsprechende Jahr wird um die Dauer der Wiederherstellung bis
 3
 Der Regierungsrat beschliesst über eine ausnahmsweise Weiterausrichtung gemäss § 20 Absatz 3 Ziffer 4 der Besoldungsverordnung des
 Grossen Rates.
-
-Auskunftspflicht
-bei Subrogation
-durch den Kanton
-
-Wiederherstellung,
-Härtefälle
-
-1) Fassung gemäss RRV vom 25. Mai 2004.
-2) Fassung gemäss RRV vom 28. Juni 2005.
-3) 177.22
-
-13
-
-177.223
-
-Berufskrankheit
-oder -unfall
-
-Besoldungskürzung bei
-Krankheit
-oder Unfall
-
-Besoldungsverordnung - RRV
-
 § 37
 Im Zusammenhang mit einer Berufskrankheit oder einem Berufsunfall,
 welche im Dienste des Kantons erlitten wurde, besteht ein durch eine
@@ -710,12 +707,40 @@ gestundet werden, sofern sie eine grosse Härte bedeuten. Zuständig für
 den Stundungs- oder Erlassentscheid ist das Departement für Finanzen
 und Soziales.
 
+177.223
+
+Wiederherstellung,
+Härtefälle
+
+Berufskrankheit
+oder -unfall
+
+Besoldungskürzung bei
+Krankheit
+oder Unfall
+
+1) Fassung gemäss RRV vom 28. Juni 2005.
+2) 177.22
+
+1/2007
+
+13
+
+177.223
+
+Besoldungsverordnung - RRV
+
 3. Schwangerschaft und Niederkunft
 
 Meldepflicht,
 Urlaubsbeginn,
 ausserterminliche
 Niederkunft
+
+Absenzen,
+Unterbrechung
+des bezahlten
+Urlaubs
 
 § 39 1)
 1
@@ -736,27 +761,31 @@ nichts.
 Bei Niederkunft nach dem errechneten Termin oder bei Vorverschiebung
 des Urlaubs besteht gleichwohl Anspruch auf 14 Wochen Mutterschaftsurlaub ab der Niederkunft, doch wird die Dauer, die den
 16 wöchigen, bezahlten Urlaub übersteigt, unbezahlter Urlaub gewährt.
-
-1) Fassung gemäss RRV vom 28. Juni 2005.
-
-14
-
-Besoldungsverordnung - RRV
-
 § 39a 1)
 1
 Bis zum Beginn des Schwangerschaftsurlaubs werden bei ärztlich
 bescheinigter, schwangerschaftsbedingter Arbeitsunfähigkeit Leistungen
-gestützt auf § 20 der Besoldungsverordnung des Grossen Rates 1) ausgerichtet.
+gestützt auf § 20 der Besoldungsverordnung des Grossen Rates 2) ausgerichtet.
 2
 Ausfälle zufolge Krankheit oder Unfall, Urlaube sowie Feier- und
 öffentliche Ruhetage führen nicht zu einer Unterbrechung des Schwangerschafts- und Mutterschaftsurlaubs und geben keinen Anspruch auf Abgeltung oder Nachgewährung.
 3
 Schiebt die Mitarbeiterin den Anspruch auf die Mutterschaftsentschädigung gemäss dem Bundesgesetz über die Erwerbsersatzordnung
-für Dienstleistende in Armee, Zivildienst und Zivilschutz (Erwerbsersatzgesetz) 2) wegen längeren Spitalaufenthalts des Neugeborenen auf,
+für Dienstleistende in Armee, Zivildienst und Zivilschutz (Erwerbsersatzgesetz) 3) wegen längeren Spitalaufenthalts des Neugeborenen auf,
 wird der bezahlte Urlaub unterbrochen und es wird für diese Zeit
 unbezahlter Urlaub gewährt.
-§ 40 3)
+
+1) Fassung gemäss RRV vom 28. Juni 2005.
+2) 177.22
+3) SR 834.1
+
+14
+
+1/2007
+
+Besoldungsverordnung - RRV
+
+§ 40 1)
 1
 Der Anspruch auf bezahlten Schwangerschafts- und Mutterschaftsurlaub
 erlischt am Tag, an dem das Dienstverhältnis endigt und bei teilweiser
@@ -766,14 +795,9 @@ Erlaubt der Zustand des Neugeborenen eine Wiederaufnahme der
 Erwerbstätigkeit nach Beendigung des Mutterschaftsurlaubs nicht, besteht
 Anspruch auf unbezahlten Urlaub bis zu drei Monaten.
 3
-Betreffend der Anrechnung und Abtretung der Mutterschaftsentschädigung gemäss dem Erwerbsersatzgesetz 4) gilt § 21 der Besoldungsverordnung des Grossen Rates 5) analog.
+Betreffend der Anrechnung und Abtretung der Mutterschaftsentschädigung gemäss dem Erwerbsersatzgesetz 2) gilt § 21 der Besoldungsverordnung des Grossen Rates 3) analog.
 
 177.223
-
-Absenzen,
-Unterbrechung
-des bezahlten
-Urlaubs
 
 Beendigung des
 Urlaubs, unbezahlter Urlaub,
@@ -784,21 +808,7 @@ Mutterschaftsentschädigung
 1
 Als obligatorischer Militärdienst gilt jede Dienstleistung, zu welcher die
 Mitarbeiterin oder der Mitarbeiter aufgrund des Bundesrechtes verpflichtet werden kann, einschliesslich Kaderschulen und Beförderungsdienste.
-
-Kürzung
-
-1) 177.22
-2) SR 834.1
-3) Fassung gemäss RRV vom 28. Juni 2005.
-4) SR 834.1
-5) 177.22
-
-15
-
-177.223
-
-Besoldungsverordnung - RRV
-
+2
 Die Besoldung, ausgenommen die Sozialzulagen, wird von dem Zeitpunkt an gekürzt, in dem die gesamte während des Dienstverhältnisses im
 Militärdienst verbrachte Zeit einen Viertel der bisherigen Dauer des
 Dienstverhältnisses, die Ausbildung eingeschlossen, überschreitet.
@@ -807,17 +817,29 @@ Die Kürzung beträgt für Personen mit Anspruch auf Familienzulage
 15 %, für alle anderen 30 %. Bei Fortsetzung des Dienstverhältnisses nach
 Ablauf des Militärdienstes wird der Kürzungsbetrag in Monatsraten
 nachbezahlt.
-2
+
+Kürzung
 
 5. Besoldungsnachgenuss
-
-Anspruch nach
-Kündigung
-
 § 42
 Stirbt eine Mitarbeiterin oder ein Mitarbeiter nach der Kündigung des
 Dienstverhältnisses, erlischt der Anspruch auf den Besoldungsnachgenuss
 mit dem Tag der vorgesehenen Auflösung des Dienstverhältnisses.
+
+Anspruch nach
+Kündigung
+
+1) Fassung gemäss RRV vom 28. Juni 2005.
+2) SR 834.1
+3) 177.22
+
+1/2007
+
+15
+
+177.223
+
+Besoldungsverordnung - RRV
 
 6. Personalhilfsfonds
 
@@ -843,15 +865,7 @@ entscheidet das Departement für Finanzen und Soziales auf ihren Antrag.
 Aktiven oder ehemaligen Mitarbeiterinnen und Mitarbeitern, welche eine
 Rente der Pensionskasse beziehen, können zinslose Darlehen gewährt
 oder Geldleistungen ausgerichtet werden.
-
-1) Fassung gemäss RRV vom 25. Mai 2004.
-
-16
-
-Besoldungsverordnung - RRV
-
-177.223
-
+2
 Art und Höhe der Leistungen richten sich insbesondere nach dem Grund
 des Gesuchs, der wirtschaftlichen Lage der gesuchstellenden Person, den
 persönlichen Umständen, der bisherigen Dauer des Dienstverhältnisses
@@ -859,15 +873,26 @@ und den zukünftigen Erwerbsmöglichkeiten.
 3
 Im übrigen ist die Ausrichtung von Leistungen vom Stand des Fonds
 abhängig.
-2
 
 IV. Besoldungsadministration
+Besoldungsanspruch
+
 § 45
 1
 Der Anspruch auf Besoldung beginnt am ersten Tag des Dienstverhältnisses und endet mit dem Tag der Auflösung des Dienstverhältnisses.
 2
 Der 13. Monatslohn ist in sämtlichen Jahresgrundbesoldungen inbegriffen.
+
+1) Fassung gemäss RRV vom 25. Mai 2004.
+
+16
+
+1/2007
+
+Besoldungsverordnung - RRV
+
 § 46
+1
 Der Stundenlohn wird basierend auf der Grundbesoldung pro Jahr
 berechnet; darin eingeschlossen sind der 13. Monatslohn und der Anteil
 für Ferien und Feiertage.
@@ -876,8 +901,6 @@ Die geleisteten Arbeitsstunden werden pro Kalendermonat erfasst und im
 darauffolgenden Monat entschädigt.
 3
 Für den ersten Monat kann eine Akontozahlung in der Höhe des monatlichen Besoldungsanspruches ausbezahlt werden.
-1
-
 § 47
 Ausgehend von einer Normalarbeitszeit von 42 Stunden pro Woche
 betragen die Sollstunden zu 100 % beziehungsweise der Stundenteiler:
@@ -891,15 +914,34 @@ betragen die Sollstunden zu 100 % beziehungsweise der Stundenteiler:
 oder eines positiven Arbeitszeitsaldos ist bei Personen mit einem Beschäftigungsgrad ab 100 % der Teiler von 2184 zu berücksichtigen
 1
 
-Besoldungsanspruch
+177.223
 
 Stundenlohn
 
 Stundenteiler
 
+V. Spezielle Besoldungen
+1. Kommissionsmitglieder, Expertinnen oder Experten und
+Inhaberinnen oder Inhaber einzelner Nebenämter
+§ 48
+1
+Die Vorschriften der Besoldungsverordnung des Grossen Rates 2) gelten
+auch für die Kommissionsmitglieder, Expertinnen, Experten, Inhaberinnen und Inhaber einzelner Nebenämter, soweit die folgenden Bestimmungen keine Abweichungen vorsehen.
+2
+Es besteht kein Anspruch auf Sozialzulagen, Dienstaltersgeschenke
+sowie Besoldung bei Arbeitsverhinderung infolge von Krankheit, Nichtberufsunfällen, Schwangerschaft und Niederkunft, Erfüllung gesetzlicher
+Pflichten oder Ausübung eines öffentlichen Amtes.
+
+Geltung der
+Besoldungsverordnung
+
 1) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. Januar
 
 2006.
+
+2) 177.22
+
+1/2007
 
 17
 
@@ -907,32 +949,20 @@ Stundenteiler
 
 Besoldungsverordnung - RRV
 
-V. Spezielle Besoldungen
-1. Kommissionsmitglieder, Expertinnen oder Experten und
-Inhaberinnen oder Inhaber einzelner Nebenämter
-
-Geltung der
-Besoldungsverordnung
-
-Besoldung
-
-Stundenansätze
-
-§ 48
-1
-Die Vorschriften der Besoldungsverordnung des Grossen Rates 1) gelten
-auch für die Kommissionsmitglieder, Expertinnen, Experten, Inhaberinnen und Inhaber einzelner Nebenämter, soweit die folgenden Bestimmungen keine Abweichungen vorsehen.
-2
-Es besteht kein Anspruch auf Sozialzulagen, Dienstaltersgeschenke
-sowie Besoldung bei Arbeitsverhinderung infolge von Krankheit, Nichtberufsunfällen, Schwangerschaft und Niederkunft, Erfüllung gesetzlicher
-Pflichten oder Ausübung eines öffentlichen Amtes.
-3
 Die voll- oder hauptamtlich vom Kanton beschäftigten Magistratspersonen, Mitarbeiterinnen und Mitarbeiter haben keinen Anspruch auf
 zusätzliche Entschädigung für derartige Einsätze. Soweit ihr Einsatz zu
 Überstunden führt, können diese durch Freizeit kompensiert werden.
 4
 Das Personalamt führt eine Liste der Kommissionen, Expertinnen,
 Experten, Inhaber und Inhaberinnen einzelner Nebenämter.
+3
+
+Besoldung
+
+Stundenansätze
+
+Sektionschefinnen und -chefs
+
 § 49
 1
 Kommissionsmitglieder, Expertinnen, Experten, Inhaberinnen und
@@ -950,36 +980,37 @@ Entschädigung.
 § 50
 1
 Kommissionsmitglieder, Expertinnen, Experten, Inhaberinnen und Inhaber einzelner Nebenämter werden in der Regel pro Stunde entschädigt.
-
-1) 177.22
-
-18
-
-Besoldungsverordnung - RRV
-
-177.223
-
 1)2 Die Berechnung der Stundenansätze erfolgt aufgrund eines einheitlichen Teilers von 1936 Stunden.
 3
 Im Falle von Kommissionen ist für gleiche Arbeiten der Mitglieder ein
 einheitlicher Zeitaufwand in Rechnung zu stellen.
-
 § 51
+1
 Die Entschädigung der Sektionschefinnen und -chefs richtet sich nach
 dem Beschäftigungsgrad.
 2
 Dieser bestimmt sich nach der Zahl der Wehr- und Ersatzpflichtigen,
 welche an Hand des Stammkontroll- beziehungsweise Wehrpflichtersatzregisters am Ende des Vorjahres ermittelt und für das folgende Kalenderjahr als Grundlage genommen wird.
-2)3 Die Entschädigung beträgt für die ersten 480 Wehrpflichtigen je
+
+1) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. Januar
+
+2006.
+
+18
+
+1/2007
+
+Besoldungsverordnung - RRV
+
+177.223
+
+1)3 Die Entschädigung beträgt für die ersten 480 Wehrpflichtigen je
 0,03 % und für jeden weiteren Wehrpflichtigen 0,01 % sowie für die
 ersten 400 Ersatzpflichtigen 0,05 % und jeden weiteren Ersatzpflichtigen
 0,04 % von 106 % der Besoldungsklasse 17.
 4
 Dienstaltersgeschenke und die Besoldung unter besonderen Umständen
 werden gemäss den Vorschriften für das übrige Staatspersonal ausgerichtet.
-1
-
-Sektionschefinnen und -chefs
 
 2. Betriebspersonal der Staatsforstverwaltung
 § 52
@@ -988,26 +1019,8 @@ Personalamt festgelegt. Massgebend sind die Grundlöhne und die Vorgabezeiten.
 
 Akkordlohn
 
-1) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. Januar
-
-2006.
-
-2) Fassung gemäss RRV vom 9. November 1999.
-
-19
-
-177.223
-
-Besoldungsverordnung - RRV
-
-3. Befristet angestellte Mitarbeiterinnen und Mitarbeiter 1)
-
-Besoldung
-
-Besoldung bei
-Arbeitsverhinderung
-
-§ 53 2)
+3. Befristet angestellte Mitarbeiterinnen und Mitarbeiter 2)
+§ 53 3)
 1
 Befristet angestellte Mitarbeiterinnen und Mitarbeiter, die für einfache
 Tätigkeiten herangezogen werden, können im Einvernehmen mit dem
@@ -1015,14 +1028,34 @@ Personalamt aufgrund einheitlicher Besoldungsansätze entschädigt werden.
 2
 Für anspruchsvollere Tätigkeiten erfolgt eine Besoldungseinweisung
 gemäss den Vorgaben für unbefristet Angestellte.
-§ 54 1)
-2)1 Werden befristet angestellte Mitarbeiterinnen oder Mitarbeiter wegen
+§ 54 2)
+3)1 Werden befristet angestellte Mitarbeiterinnen oder Mitarbeiter wegen
 Krankheit, Unfall oder obligatorischen Militär-, Schutz- oder Zivildienstes
 an der Arbeitsleistung verhindert, haben sie Anspruch auf Besoldung
 während längstens drei Wochen, wenn das Dienstverhältnis für mindestens drei Monate eingegangen worden ist oder wenn der Endzeitpunkt der
 Anstellung nicht im Voraus festgelegt werden kann..
 2
 Der Besoldungsanspruch verlängert sich für jeden zusätzlichen, tatsächlich geleisteten Dienstmonat um eine Woche.
+
+Besoldung
+
+Besoldung bei
+Arbeitsverhinderung
+
+1) Fassung gemäss RRV vom 9. November 1999.
+2) Fassung gemäss RRV vom 25. Mai 2004.
+3) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. Januar
+
+2006.
+
+1/2007
+
+19
+
+177.223
+
+Besoldungsverordnung - RRV
+
 3
 Er richtet sich unter Vorbehalt von Absatz 4 nach den Bestimmungen für
 die unbefristet angestellten Mitarbeiterinnen und Mitarbeiter, wenn das
@@ -1030,7 +1063,7 @@ Dienstverhältnis ohne Unterbruch über ein Jahr gedauert hat.
 4
 Der Anspruch auf Lohnfortzahlung für befristet angestellte Mitarbeiterinnen und Mitarbeiter nach der Vollendung des 63. Altersjahres beträgt
 höchstens drei Wochen.
-3)5 Der Anspruch auf Schwangerschafts- und Mutterschaftsurlaub richtet
+1)5 Der Anspruch auf Schwangerschafts- und Mutterschaftsurlaub richtet
 sich bei befristet angestellten Mitarbeiterinnen nach dem Anspruch für
 unbefristet angestellte Mitarbeiterinnen.
 
@@ -1039,31 +1072,22 @@ unbefristet angestellte Mitarbeiterinnen.
 Praktikantinnen
 und Praktikanten
 
+Anfangsbesoldung
+
+Polizeiaspirantinnen
+und -aspiranten
+
 § 55
 1
 Massgebend für die Besoldung ist die Funktion, welche die Praktikantin
 oder der Praktikant ausübt. Sie werden in die entsprechende Besoldungsklassen eingewiesen.
-1) Fassung gemäss RRV vom 25. Mai 2004.
-2) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. Januar
-
-2006.
-
-3) Fassung gemäss RRV vom 28. Juni 2005.
-
-20
-
-Besoldungsverordnung - RRV
-
-177.223
-
+2
 Der Regierungsrat kann für bestimmte Gruppen von Praktikantinnen und
 Praktikanten Spezialregelungen vorsehen.
 3
 Die Besoldungsentwicklung während der Ausbildungszeit wird entsprechend Einsatz und Leistung festgelegt.
 4
 Die Besoldung bei Arbeitsverhinderung richtet sich nach § 54.
-2
-
 § 56
 Die Anfangsbesoldung richtet sich nach dem Minimum der Besoldungsklasse. Sie wird in der Regel im Sinne eines Anlaufsanteils reduziert,
 höchstens aber auf einen Minimalsatz von
@@ -1074,32 +1098,25 @@ Funktion und ohne Berufserfahrung,
 § 57
 Die Besoldung der Polizeiaspirantinnen und -aspiranten wird vom Departement für Justiz und Sicherheit im Rahmen der Besoldungsklasse 12
 festgelegt.
+1) Fassung gemäss RRV vom 28. Juni 2005.
+
+20
+
+1/2007
+
+Besoldungsverordnung - RRV
+
 § 58 1)
 Die Besoldungen der Auszubildenden orientieren sich an den Ansätzen
 oder Empfehlungen der massgebenden Berufsverbände oder entsprechenden Vereinbarungen.
 
-Anfangsbesoldung
-
-Polizeiaspirantinnen
-und -aspiranten
+177.223
 
 Auszubildende
 
 VI. Auslagen zu dienstlichen Zwecken
 § 59
 2)1 Die im Rahmen der dienstlichen Tätigkeit entstandenen Auslagen werden ersetzt.
-
-Spesen
-
-1) Fassung gemäss RRV vom 25. Mai 2004.
-2) Fassung gemäss RRV vom 28. November 2006.
-
-21
-
-177.223
-
-Besoldungsverordnung - RRV
-
 2
 Sind mit dienstlichen Tätigkeiten notwendigerweise andere Auslagen als
 solche für Verpflegung oder Fahrt verbunden, wie Übernachtung, Kurs-,
@@ -1111,16 +1128,6 @@ Die Spesenrechnungen sind von der vorgesetzten Stelle zu genehmigen.
 4
 Der Regierungsrat kann für einzelne Bereiche oder Personalkategorien
 von den nachstehenden Bestimmungen abweichende Entschädigungsansätze oder pauschale Spesenentschädigungen vorsehen.
-
-Berufsauslagen
-
-Verpflegung
-
-Fahrtkosten
-
-Öffentliche
-Verkehrsmittel
-
 § 59a 2)
 Der Regierungsrat kann Entschädigungsregelungen vorsehen, gemäss
 welchen Auslagen, die vor oder nach der eigentlichen Arbeitstätigkeit
@@ -1129,27 +1136,45 @@ anfallen, ersetzt werden.
 Für eine Hauptmahlzeit werden Fr. 20.– vergütet, wenn wegen einer
 dienstlichen Abwesenheit die auswärtige Einnahme dieser Mahlzeit notwendig ist; höhere Auslagen müssen belegt werden.
 § 61
-1
 Die Vergütung der Fahrtkosten wird grundsätzlich vom Dienstort aus
 berechnet. Dienstfahrten am Dienstort geben ebenfalls Anspruch auf Entschädigung.
+1
+
+Spesen
+
+Berufsauslagen
+
+Verpflegung
+
+Fahrtkosten
+
+1) Fassung gemäss RRV vom 25. Mai 2004.
+2) Fassung gemäss RRV vom 28. November 2006.
+
+1/2007
+
+21
+
+177.223
+
+Besoldungsverordnung - RRV
+
 1)2 Mitarbeiterinnen und Mitarbeiter können an Tagen, an welchen sie
 ausserhalb des gewöhnlichen Dienstortes tätig sind, grundsätzlich die
 Fahrtkosten für die effektive Distanz vom Wohnort bis zum Einsatzort,
 jedoch maximal die Distanz vom gewöhnlichen Dienstort bis zum
 Einsatzort beanspruchen.
+
+Öffentliche
+Verkehrsmittel
+
+Fahrzeuge
+
 § 62
 1
 Für Dienstfahrten mit öffentlichen Verkehrsmitteln werden die Billettkosten 2. Klasse vergütet. Beträgt die einfache Reisedistanz mehr als 75
 Kilometer, besteht Anspruch auf Vergütung des Fahrpreises 1. Klasse.
-
-1) Fassung gemäss RRV vom 28. November 2006.
-
-22
-
-Besoldungsverordnung - RRV
-
-177.223
-
+2
 Dem Staatspersonal ab Besoldungsklasse 20 werden unabhängig von der
 Reisedistanz die Billettkosten 1. Klasse vergütet. Befindet sich eine
 Person, die grundsätzlich Anspruch auf die Entschädigung nach dem
@@ -1159,8 +1184,6 @@ Reisedistanzen der Fahrpreis 1. Klasse vergütet.
 3
 Von den Vergünstigungsangeboten der öffentlichen Verkehrsbetriebe ist
 in sinnvoller Weise Gebrauch zu machen.
-2
-
 § 63
 1
 Für Dienstfahrten, die ohne erhebliche Beeinträchtigung der Arbeit und
@@ -1174,6 +1197,15 @@ Wenn ausnahmsweise auf Ersuchen der Verwaltungseinheit das private
 Fahrzeug für eine dienstliche Fahrt zur Verfügung gestellt wird, besteht
 auch Anspruch auf eine Kilometerentschädigung vom Wohnort bis zum
 Dienstort.
+
+1) Fassung gemäss RRV vom 28. November 2006.
+
+22
+
+1/2007
+
+Besoldungsverordnung - RRV
+
 § 64 1)
 Sämtliche Kosten der Benützung privater Fahrzeuge für Dienstfahrten
 werden mit einer pauschalen Kilometerentschädigung nach folgenden Ansätzen abgegolten:
@@ -1184,35 +1216,7 @@ anschliessend 60 Rp./km;
 50 Rp./km;
 3. Kleinmotorrad
 30 Rp./km.
-
-Fahrzeuge
-
-Kilometerentschädigung
-
-1) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. Januar
-
-2006.
-
-23
-
-177.223
-
-Schäden an
-Privatfahrzeugen
-bei Dienstfahrten
-
-Arbeitskleider
-und Spezialausrüstungen
-
-Büroentschädigung,
-Arbeitseinrichtungen
-
-Dienstwohnungen
-
-Besoldungsverordnung - RRV
-
-§ 65 1)
-1
+§ 65 2)
 Schäden an eigenen Fahrzeugen der Mitarbeiterinnen und Mitarbeiter
 sind im Rahmen der vom Kanton abgeschlossenen Motorfahrzeug-Kaskoversicherung gedeckt, sofern die Fahrten mit dem Privatfahrzeug im
 Auftrag und Interesse des Kantons erfolgt sind und sofern dafür eine
@@ -1227,6 +1231,8 @@ der Unfallrapport einzureichen.
 4
 Bei grobfahrlässigem Selbstverschulden oder bei Vorsatz entsteht kein
 Entschädigungsanspruch.
+1
+
 § 66
 1
 Wird eine Arbeitskleidung vorgeschrieben, wird diese vom Kanton
@@ -1236,32 +1242,59 @@ ausgerichtet.
 Für besonders beschwerliche und schmutzige Arbeiten können Spezialausrüstungen zur Verfügung gestellt oder Beiträge zu deren Beschaffung
 abgegeben werden.
 § 67
-1
 Mitarbeiterinnen und Mitarbeitern werden in der Regel der notwendige
 Büroraum und die Arbeitseinrichtungen zur Verfügung gestellt.
+
+1
+
+177.223
+
+Kilometerentschädigung
+
+Schäden an
+Privatfahrzeugen
+bei Dienstfahrten
+
+Arbeitskleider
+und Spezialausrüstungen
+
+Büroentschädigung,
+Arbeitseinrichtungen
+
+1) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. Januar
+
+2006.
+
+2) Fassung gemäss RRV vom 25. Mai 2004.
+
+1/2007
+
+23
+
+177.223
+
+Besoldungsverordnung - RRV
+
 2
 Müssen Büroraum und Arbeitseinrichtungen selbst zur Verfügung
 gestellt werden, besteht Anspruch auf eine vom Regierungsrat festzusetzende Entschädigung.
 3
 Für die private Nutzung des vom Kanton zur Verfügung gestellten Büroraumes und der Arbeitseinrichtungen ist eine angemessene Entschädigung
 zu entrichten. Der Regierungsrat erlässt entsprechende Weisungen.
+
+Dienstwohnungen
+
 § 68
 Für Dienstwohnungen ist der ortsübliche Mietwert vergleichbarer
 Wohnungen massgebend. Der Regierungsrat legt die Entschädigung auf
 Antrag des Departementes für Finanzen und Soziales fest.
-
-1) Fassung gemäss RRV vom 25. Mai 2004.
-
-24
-
-Besoldungsverordnung - RRV
-
-177.223
-
 § 69 1)
 
 2. Teil: Zentrale Justizinstanzen, Rekurskommissionen, Bezirksbehörden und Kreisämter
 I. Allgemeine Bestimmungen
+Geschäftslast,
+Stundenansätze
+
 § 70
 1
 Die Besoldungen der Amtspersonen werden auf der Basis der entsprechenden Besoldungsklasse nach Massgabe der Geschäftslast oder
@@ -1272,6 +1305,17 @@ Geschäfte der vier unmittelbar vorausgehenden Kalenderjahre.
 3)3 Lässt sich die Besoldung nicht auf der Basis der Geschäftslast berechnen, wird sie, wie auch die Besoldung der stellvertretenden Personen,
 nach dem Stundenaufwand gemäss dem altersabhängigen Stundenteiler
 festgelegt.
+
+1) Fassung gemäss RRV vom 6. Dezember 2005.
+2) Fassung gemäss RRV vom 10. Dezember 2002.
+3) Fassung gemäss RRV vom 5. Dezember 2000.
+
+24
+
+1/2007
+
+Besoldungsverordnung - RRV
+
 § 71
 1
 Weiteres Personal wird im Rahmen des ordentlichen Budgetverfahrens
@@ -1285,9 +1329,16 @@ Die persönliche Besoldung gewählter Kreisbeamtinnen und -beamter,
 die vor ihrem Amtsantritt auf einem Kreisamt eingeführt werden, wird
 vom Departement für Justiz und Sicherheit festgesetzt. Sie darf 94 % des
 Minimums der für das Amt massgebenden Besoldungsklasse nicht überschreiten.
+2
+Erfolgt die Einführung nach dem Amtsantritt nicht auf dem eigenen
+Kreisamt der Amtsinhaberin oder des -inhabers, besteht nur Anspruch auf
+die Besoldung gemäss Absatz 1.
+§ 73
+Bei Kombinationsämtern darf die Summe der Besoldungsteile aus den
+einzelnen Ämtern die höchstmögliche Besoldung eines Einzelamtes nicht
+überschreiten.
 
-Geschäftslast,
-Stundenansätze
+177.223
 
 Weiteres Personal
 
@@ -1296,35 +1347,9 @@ während der
 Einführung
 in das Amt
 
-1) Fassung gemäss RRV vom 6. Dezember 2005.
-2) Fassung gemäss RRV vom 10. Dezember 2002.
-3) Fassung gemäss RRV vom 5. Dezember 2000.
-
-25
-
-177.223
-
-Besoldungsverordnung - RRV
-
-2
-Erfolgt die Einführung nach dem Amtsantritt nicht auf dem eigenen
-Kreisamt der Amtsinhaberin oder des -inhabers, besteht nur Anspruch auf
-die Besoldung gemäss Absatz 1.
-
 Kombinationsämter
 
-§ 73
-Bei Kombinationsämtern darf die Summe der Besoldungsteile aus den
-einzelnen Ämtern die höchstmögliche Besoldung eines Einzelamtes nicht
-überschreiten.
-
 II. Bezirksgerichte
-Geschäftslast,
-Beschäftigungsgrad
-
-Besoldung,
-Geschäftslastzulage
-
 § 74
 1)1 Die Geschäftslast der Bezirksgerichtspräsidien wird unter Berücksichtigung der Anzahl Einschreibungen und der betrieblichen Situation
 nach Anhören des Obergerichtes auf Antrag des Departementes für Justiz
@@ -1338,6 +1363,25 @@ Obergericht genehmigten Beschlusses des betroffenen Bezirksgerichtes
 zwischen Präsidium und Vizepräsidium beziehungsweise zwischen
 Gerichtsschreiberin oder -schreiber und Gerichtssekretärin oder -sekretär
 aufgeteilt.
+
+Geschäftslast,
+Beschäftigungsgrad
+
+1) Fassung gemäss RRV vom 10. Dezember 2002.
+
+1/2007
+
+25
+
+177.223
+
+Besoldung,
+Geschäftslastzulage
+
+Stundenaufwand
+
+Besoldungsverordnung - RRV
+
 § 75
 1
 Bei einer Geschäftslast von weniger als 100 % wird die Besoldung der
@@ -1349,29 +1393,26 @@ massgebenden Besoldungsklasse errechnet.
 -schreiber eine Geschäftslastzulage ausgerichtet. Diese beträgt das
 Anderthalbfache des 100 % übersteigenden Teils der Geschäftslast und
 wird mit 145 % der Besoldungsklasse 12 berechnet.
-
-1) Fassung gemäss RRV vom 10. Dezember 2002.
-
-26
-
-Besoldungsverordnung - RRV
-
-177.223
-
+3
 Bei erweiterter Organisation wird die persönliche Besoldung der Präsidentin oder des Präsidenten und der Vizepräsidentin oder des -präsidenten
-beziehungsweise der Gerichtsschreiberin oder des -schreibers und Gerichtssekretärin oder des -sekretärs aufgrund des nach Aufteilung der
+beziehungsweise der Gerichtsschreiberin oder des -schreibers und
+Gerichtssekretärin oder des -sekretärs aufgrund des nach Aufteilung der
 Geschäftslast errechneten Beschäftigungsgrades nach der für sie massgebenden Besoldungsklasse festgesetzt; bei Anteilen über 100 % gilt
 Absatz 2 sinngemäss.
-
-3
-
 § 76
 Der Stundenaufwand der Bezirksrichterinnen und -richter für Aktenstudium und Sitzung wird vom Vorsitz nach Rücksprache mit den
 betroffenen Richterinnen und Richtern festgesetzt.
 
-Stundenaufwand
-
 III. Bezirksämter
+Geschäftslastermittlung
+
+Zusätzlicher
+Anspruch
+
+Stellvertretung
+
+26
+
 § 77
 Die Geschäftslast der Bezirksämter wird aufgrund der durch Strafverfügung oder Überweisung erledigten Strafuntersuchungen errechnet.
 § 78
@@ -1383,31 +1424,22 @@ Geschäftslast, beträgt aber in jedem Fall mindestens 20 %.
 Vizestatthalterinnen und -halter, welche nicht vollamtlich im Dienste des
 Bezirksamtes stehen, werden für die Stellvertretung der Statthalterin oder
 des Statthalters und für Einsätze während des Pikettdienstes der tatsächlichen Beanspruchung entsprechend besoldet.
-2
+
+1/2007
+
+Besoldungsverordnung - RRV
+
+177.223
+
 Vizestatthalterinnen und -halter, welche in Kombination mit einer
 anderen Aufgabe vollamtlich im Dienste des Bezirksamtes stehen,
 beziehen für die in Absatz 1 genannten Tätigkeiten einen zusätzlichen
 Besoldungsanteil, welcher vom Departement für Justiz und Sicherheit
 festgesetzt wird.
 
-Geschäftslastermittlung
-
-Zusätzlicher
-Anspruch
-
-Stellvertretung
-
-27
-
-177.223
-
-Besoldungsverordnung - RRV
+2
 
 IV. Grundbuchämter und Notariate
-Zuordnung
-
-Personal
-
 § 80
 Grundbuchverwalterinnen und -verwalter, Notarinnen und Notare werden
 vom Departement für Justiz und Sicherheit im Rahmen der Richtpositionskette «Abteilungsleiter» eingereiht.
@@ -1421,13 +1453,11 @@ Die Besoldungsanpassungen gemäss § 12 der Besoldungsverordnung des
 Grossen Rates 1) werden auf Vorschlag der leitenden Amtspersonen der
 Grundbuchämter und Notariate vom Inspektorat vorgenommen.
 
+Zuordnung
+
+Personal
+
 V. Friedensrichter- und Betreibungsämter
-Zuordnung
-Betreibungsamt
-
-Zuordnung
-Friedensrichteramt
-
 § 82
 1
 Betreibungsbeamtinnen und -beamte werden vom Departement für Justiz
@@ -1438,6 +1468,31 @@ Bis zum Abschluss der Neubildung der Friedensrichter- und Betreibungskreise im S
 Zivilrechtspflege sowie des Betreibungs- und Konkurswesens 2) regelt das
 Departement für Justiz und Sicherheit die Besoldungshöhe der Betreibungsbeamtinnen und -beamten, die gleichzeitig als Friedensrichterinnen
 oder -richter tätig sind, soweit die Arbeitsbelastung keinen Beschäftigungsgrad von 100 % rechtfertigt.
+
+Zuordnung
+Betreibungsamt
+
+1) 177.22
+2) 173.11
+
+1/2007
+
+27
+
+177.223
+
+Zuordnung
+Friedensrichteramt
+
+Konkursentschädigung
+
+Gebühren
+und Auslagen
+
+Personal
+
+Besoldungsverordnung - RRV
+
 § 83
 1
 Die Besoldung der Friedensrichterinnen und -richter erfolgt nach der
@@ -1445,22 +1500,10 @@ Anzahl der eingegangenen Vorstandsbegehren.
 2
 Die Grundbesoldung beträgt jährlich Fr. 2500.– und umfasst die Erledigung von 20 Begehren. Für jedes weitere erledigte Begehren wird ein
 Betrag von Fr. 120.– ausgerichtet.
-
-1) 177.22
-2) 173.11
-
-28
-
-Besoldungsverordnung - RRV
-
-177.223
-
+3
 Die Grundbesoldung wird jeweils Ende Januar oder am Ende des auf den
 Stellenantritt folgenden Monats ausbezahlt. Die Auszahlung der von den
 weiteren Vorstandsbegehren abhängigen Besoldung erfolgt nach Abrechnung im Folgemonat 1).
-
-3
-
 § 84
 Die Konkursarbeiten der Betreibungsbeamtinnen und -beamten werden
 entsprechend dem zeitlichen Aufwand im Stundenlohn nach dem Ansatz
@@ -1487,17 +1530,12 @@ Die Besoldungsanpassungen gemäss § 12 der Besoldungsverordnung des
 Grossen Rates 2) werden auf Vorschlag der leitenden Amtspersonen der
 Betreibungsämter vom Konkursamt vorgenommen.
 
-Konkursentschädigung
-
-Gebühren
-und Auslagen
-
-Personal
-
 1) Fassung gemäss RRV vom 5. Dezember 2000.
 2) 177.22
 
-29
+28
+
+1/2007
 
 177.223
 
@@ -1505,17 +1543,6 @@ Besoldungsverordnung - RRV
 
 3. Teil: Übergangs- und Schlussbestimmungen
 §§ 87 – 88 1)
-
-Aufhebung
-bisherigen
-Rechtes
-
-Übergangsrecht
-
-Übergangsrecht
-
-Inkrafttreten
-
 § 89
 Die Verordnung des Regierungsrates zur Besoldungsverordnung vom
 4. Dezember 1990 wird aufgehoben.
@@ -1530,6 +1557,16 @@ während der ganzen Dauer des Urlaubes nach bisherigem Recht.
 § 91
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
+Aufhebung
+bisherigen
+Rechtes
+
+Übergangsrecht
+
+Übergangsrecht
+
+Inkrafttreten
+
 Anhang
 (Umschreibung der Richtpositionen: ABl. 2004, Seiten 1269-1284)
 
@@ -1540,4 +1577,6 @@ Seite 2025 f., ABl. 2005, Seite
 1377 f.; wieder eingefügt durch RRV vom 28. November 2006.
 3) Fassung gemäss RRV vom 28. Juni 2005.
 
-30
+1/2007
+
+29
