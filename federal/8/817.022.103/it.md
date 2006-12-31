@@ -4,8 +4,8 @@ sr: "817.022.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/796"
 title: "Ordinanza del DFI del 23 novembre 2005 sulle minestre, le spezie e l'aceto"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/796/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-796-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/796/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-796-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulle minestre, le spezie e l’aceto
 
 817.022.103
 
-del 23 novembre 2005 (Stato 27 dicembre 2005)
+del 23 novembre 2005 (Stato 12 dicembre 2006)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 4 capoverso 2, 26 capoversi 2 e 5 e 27 capoverso 3 dell’ordinanza
@@ -501,7 +501,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2006.
 
 Minestre, spezie e aceto
 
-Allegato 1
+Allegato 14
 (art. 2 cpv. 3, 3 cpv. 3, 6 cpv. 3 a 5, 9 cpv. 3 e 10)
 
 Requisiti per estratto di carne, condimento, brodo, salsa di soia
@@ -524,9 +524,9 @@ a. Densità
 
 almeno 1220 kg/m3 (20 °C)
 
-b. Tenore di azoto di aminoacidi
+b. Tenore di azoto di aminoacidi5
 
-almeno 2 per cento in massa (riferito alla
+almeno 1,3 per cento in massa (riferito alla
 sostanza secca)
 
 c. Tenore totale di azoto
@@ -563,8 +563,17 @@ prescrizioni, almeno 52,5 mg di creatinina
 
 b. Sale commestibile
 
+4
+5
+
 al massimo 12,5 g per litro di prodotto finale,
 preparato secondo le prescrizioni
+
+Aggiornato dal n. I dell’O dell’UFSP del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4917).
+Questo condimento potrà continuare ad essere importato, fabbricato e caratterizzato
+secondo il diritto anteriore fino al 31 dic. 2007. Potrà essere consegnato ai consumatori
+fino all’esaurimento delle scorte (RU 2006 4917).
 
 9
 

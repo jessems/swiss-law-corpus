@@ -4,8 +4,8 @@ sr: "817.022.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/796"
 title: "Verordnung des EDI vom 23. November 2005 über Suppen, Gewürze und Essig"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/796/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-796-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/796/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-796-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 
 817.022.103
 
-vom 23. November 2005 (Stand am 27. Dezember 2005)
+vom 23. November 2005 (Stand am 12. Dezember 2006)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 4 Absatz 2, 26 Absätze 2 und 5 und 27 Absatz 3
@@ -508,7 +508,7 @@ Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
 Suppen, Gewürze und Essig
 
-Anhang 1
+Anhang 14
 (Art. 2 Abs. 3, 3 Abs. 3, 6 Abs. 3–5, 9 Abs. 3 und 10)
 
 Anforderungen an Fleischextrakt, Würze, Bouillon,
@@ -528,9 +528,10 @@ a. Dichte
 
 mindestens 1220 kg/m3 (20 °C)
 
-b. Aminosäure-Stickstoff
+b. Aminosäure-Stickstoff5
 
-mindestens 2 Massenprozent (bezogen auf Trockenmasse)
+mindestens 1,3 Massenprozent (bezogen auf
+Trockenmasse)
 
 c. Gesamtstickstoff
 
@@ -569,19 +570,27 @@ zubereiteten Endproduktes für Fleischconsommée
 5. Geflügelbouillon
 a. Gesamtstickstoff
 
+4
+5
+
 mindestens 100 mg pro Liter des nach Vorschrift
 zubereiteten Endproduktes
 
-b. Speisesalz
-
-höchstens 12,5 g pro Liter des nach Vorschrift
-zubereiteten Endproduktes
+Bereinigt gemäss Ziff. I der V des BAG vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4917).
+Diese Würze darf noch bis zum 31. Dez. 2007 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der Bestände an
+Konsumentinnen und Konsumenten abgegeben werden (AS 2006 4917 Ziff. II).
 
 9
 
 817.022.103
 
+b. Speisesalz
+
 Lebensmittel und Gebrauchsgegenstände
+
+höchstens 12,5 g pro Liter des nach Vorschrift
+zubereiteten Endproduktes
 
 6. Sojasauce
 a. Aminosäure-Stickstoff
