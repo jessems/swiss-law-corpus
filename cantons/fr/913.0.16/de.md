@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "913.0.16"
 title: "Beschluss über die Unterstützung des Nutz- und Schlachtviehabsatzes"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/26661/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/26663/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5807"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ vom 29. November 1994
 
 über die Unterstützung des Nutz- und
 Schlachtviehabsatzes 1)
-1) Verlängert bis zum 31.12.2006 gemäss Verordnung vom 16.12.2003.
+1) Verlängert bis zum 28.2.2007 gemäss Verordnung vom 12.12.2006.
 
 Der Staatsrat der Kantons Freiburg
 gestützt auf das Gesetz vom 16. Mai 1961 über die Verbesserung der
