@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.370"
 title: "Verordnung über die Notariatsgebühren"
 lang: "it"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/49101/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49103/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9270"
 format: "pdf"
 ---
@@ -33,19 +33,18 @@ attestata pubblicamente.
 
 Art.
 
-2
+2 5
 
-Gravame, moderazione
+Ricorso, moderazione
 
-1 Contro la disposizione delle tasse emanata dal notaio ciascun debitore d'imposta può inoltrare gravame presso la
+1 Contro la disposizione delle tasse emanata dal notaio ciascun debitore d'imposta può inoltrare ricorso presso la
 
-Commissione notarile entro 20 giorni dal ricevimento della decisione.
+Commissione notarile entro 30 giorni dal ricevimento della decisione.
 2 Su richiesta del notaio e del debitore d'imposta, la tassa viene fissata in via definitiva dal Presidente della Commissione
 
 notarile.
-3 Per la procedura giusta i capoversi 1 e 2 si applica per analogia la legge sulla procedura nelle pratiche amministrative e
+3 Per la procedura giusta i capoversi 1 e 2 si applica per analogia la legge sulla giustizia amministrativa 6 .
 
-costituzionali 5 .
 Art.
 
 3
@@ -144,12 +143,13 @@ oltre alla soprattassa di
 per ogni ulteriore firma (o croce) sullo stesso atto.
 b)
 
+c)
+
+d)
+
 Autenticazione dell'identità di una copia o di un estratto
 (estratto di libro, di verbale ecc.) o di altra riproduzione
 (fotocopia ecc.) con un documento
-
-c)
-
 per la prima pagina
 
 20.–
@@ -159,12 +159,9 @@ per ogni ulteriore pagina
 5.–
 
 autenticazione di una traduzione
-
-d)
-
 per ogni pagina
 
-da 0.– a 100.–
+da 30.– a 100.–
 
 autenticazione della certezza di una data
 
@@ -174,19 +171,20 @@ Nei casi di autenticazione di documenti in lingua straniera, se si devono convoc
 rispettare una forma particolare, la tassa può essere aumentata fino al doppio.
 Art.
 
-11
-
 a)
+
+11
 
 Documentazioni
 1. Diritto delle persone
+
 Costituzione di fondazioni tra membri
 
 da 500.– a 1 000.–
 
-per un valore (della fondazione) superiore a 200 000
-franchi per il valore in più oltre i 200 000 franchi
-supplemento di
+per un valore (della fondazione) superiore a
+200 000 franchi per il valore in più oltre i
+200 000 franchi supplemento di
 
 1‰
 
@@ -209,19 +207,19 @@ a)
 da 500.– a 1 000.–
 
 2. Diritto di famiglia
+
 Conclusione, modifica o scioglimento di una
 convenzione matrimoniale
 
 500.–
 
-per una sostanza dei coniugi inserita nella
-convenzione che supera i 200 000 franchi per il valore
-in più oltre i 200 000 franchi supplemento di
+per una sostanza dei coniugi inserita nella convenzione
+che supera i
+200 000 franchi per il valore in più oltre i
+200 000 franchi supplemento di
 1‰
 
 b)
-
-c)
 
 fino ad un massimo di
 
@@ -232,11 +230,16 @@ averi dei coniugi
 
 300.–
 
-per un valore d'inventario superiore a 200 000 franchi
-per il valore in più oltre i 200 000 franchi supplemento
-di
+per un valore d'inventario superiore a 200 000
+franchi per il valore in più oltre i 200 000
+franchi supplemento di
 
 1‰
+
+c)
+
+Art.
+a)
 
 fino ad un massimo di
 
@@ -246,29 +249,29 @@ Stipulazione o modifica di un contratto di indivisione
 
 500.–
 
-per un valore contrattuale superiore ai 200 000 franchi
-per il valore in più oltre i 200 000 franchi supplemento
+per un valore contrattuale superiore ai
+200 000 franchi per il valore in più oltre i
+200 000 franchi supplemento di
+
 1‰
-di
+
 fino ad un massimo di
-Art.
-
-13
-
-a)
 
 15 000.–
 
+13
+
 3. Diritto successorio
+
 Stesura o revoca di un testamento in forma pubblica
 
 300.–
 
-per un valore superiore ai 200 000 franchi per il valore
-in più oltre i 200 000 franchi supplemento di
-1‰
+per un valore superiore ai
+200 000 franchi per il valore in più oltre i
+200 000 franchi supplemento di
 
-b)
+1‰
 
 fino ad un massimo di
 
@@ -278,9 +281,12 @@ Confezione o revoca di un contratto successorio
 
 500.–
 
-per un valore superiore ai 200 000 franchi per il valore
-in più oltre i 200 000 franchi supplemento di
+per un valore superiore ai
+200 000 franchi per il valore in più oltre i
+200 000 franchi supplemento di
+
 1‰
+
 fino ad un massimo di
 
 15 000.–
@@ -298,15 +304,17 @@ garanzia per ora lavorativa
 
 da 100.– a 200.–
 
-Per un valore dell'eredità superiore a 100 000 franchi
-oltre all'onorario può essere calcolato a seconda del
-tempo impiegato un supplemento di
+b)
 
+Per un valore dell'eredità superiore a
+100 000 franchi oltre all'onorario può essere calcolato a
+seconda del tempo impiegato un supplemento di
 1‰
+sul valore eccedente i
+100 000, ma fino ad un massimo di
 
-sul valore eccedente i 100 000, ma fino ad un massimo
-di
 15 000.–
+
 e)
 
 Confezione e attestazione pubblica di un inventario
@@ -318,15 +326,19 @@ Confezione di un contratto di vitalizio
 
 500.–
 
-per un valore superiore ai 200 000 franchi per il valore
-in più oltre i 200 000 franchi supplemento di
+per un valore superiore ai
+200 000 franchi per il valore in più oltre i
+200 000 franchi supplemento di
+
 1‰
+
 fino ad un massimo di
+
+15 000.–
+
 Art.
 
 14
-
-15 000.–
 
 4. Diritti reali
 a) Base di calcolo
@@ -349,17 +361,17 @@ b) Costituzione di un atto
 
 Per la costituzione di un atto vengono riscosse le stesse tasse che per l'attestazione giusta l'articolo 16 della presente
 ordinanza.
+
 Art.
 a)
 
 16
 
 c) Attestazione
-Trasmissione di proprietà (per quanto qui di seguito
-non siano fissate deroghe)
 
+Trasmissione di proprietà (per quanto qui di seguito non
+siano fissate deroghe)
 1‰
-
 Minimo
 
 100.–
@@ -391,7 +403,10 @@ Massimo
 
 Costituzione di proprietà per piani in immobili e diritti di
 superficie autonomi e permanenti (valore del terreno e
-spese di edificazione o valore degli immobili esistenti) 1 ‰
+spese di edificazione o valore degli immobili esistenti)
+
+1‰
+
 Minimo
 
 100.–
@@ -497,7 +512,9 @@ Massimo
 
 Conversione di un'ipoteca massimale in un'ipoteca sul
 capitale e viceversa
+
 0.5 ‰
+
 Minimo
 
 100.–
@@ -529,7 +546,9 @@ l)
 Permuta di pegno
 – in caso di permuta dell'intero pegno sulla somma del
 pegno
+
 0.5 ‰
+
 Minimo
 
 100.–
@@ -597,14 +616,8 @@ stessa tassa come alla lettera a.
 o)
 
 p)
+
 q)
-
-r)
-
-Art.
-a)
-
-17
 
 Diritti di prelazione, di compera e di ricupera
 
@@ -618,14 +631,19 @@ Massimo
 
 15 000.–
 
-Annullamento e modifica di un diritto di prelazione
-statuito per legge
+Annullamento e modifica di un diritto di
+prelazione statuito per legge
 
 da 100.– a 1 000.–
 
 Contratto preliminare
 
 1‰
+
+r)
+
+Art.
+a)
 
 Minimo
 
@@ -640,75 +658,84 @@ l'acquista di fondi da parte di persone all'estero
 
 da 100.– a 5 000.–
 
+17
+
 5. Diritto azionario
-Atto pubblico sulla costituzione di una società
-anonima (anche società in accomandita per azioni)
+
+Atto pubblico sulla costituzione di una società anonima
+(anche società in accomandita per azioni)
 
 1 000.–
 
-con un capitale azionario superiore a 200 000 franchi
-per il valore in più supplemento di
-
-1‰
-
+con un capitale azionario superiore a 200 000
+franchi per il valore in più supplemento di
 b)
 
 Confezione e attestazione di un contratto per
-conferimento in natura stessa tassa come all'articolo
-15 e 16 lettera a della presente ordinanza
+conferimento in natura stessa tassa come all'articolo 15
+e 16 lettera a della presente ordinanza
 
 c)
 
 Atti pubblici sulle deliberazioni dell'assemblea generale
-e del consiglio d'amministrazione sull'aumento del
-capitale sociale di società anonime di
-500.–
-per ogni aumento superiore a 200 000 franchi per il
-valore in più supplemento di
+e del consiglio d'amministrazione
+sull'aumento del capitale sociale di società anonime di
 
+1‰
+
+500.–
+
+per ogni aumento superiore a 200 000 franchi
+per il valore in più supplemento di
 d)
 
 1‰
 
 Atti pubblici sulla riduzione del capitale sociale di
-società anonime stessa tassa come per le
-deliberazioni ai sensi della lettera c.
+società anonime stessa tassa come per le deliberazioni
+ai sensi della lettera c.
 In caso di riduzione e contemporaneo rinnovato
 aumento del capitale azionario la tassa è calcolata una
 volta sola, eventualmente sull'importo maggiore.
 
 e)
+f)
 
 Atti di accertamento sulla procedura eseguita in merito
-alla notifica ai creditori in caso di riduzione del capitale da 500.– a 2 000.–
+alla notifica ai creditori in caso di riduzione del capitale
 
-f)
+da 500.– a 2 000.–
 
 Atto pubblico su deliberazioni di una società anonima
 (revisione statutaria, liberazione posteriore d'azioni,
 scioglimento ecc.), se non si applicano le lettere a, e, d
 oppure h
+
 da 500.– a 2 000.–
+
 Attestazione pubblica di un contratto di fusione ai sensi
 della lettera b.
-
 h)
 
 Art.
+a)
 
-Atto pubblico sul rilevamento di una società anonima
-da parte di un'altra società anonima odi una società in
+Atto pubblico sul rilevamento di una società anonima da
+parte di un'altra società anonima odi una società in
 accomandita per azioni, tassa ai sensi della lettera a.
 18
 
-a)
-
 6. Diritto S. a g. l.
+
 Atto pubblico sulla creazione di una società a garanzia
 limitata
+
 500.–
-con un capitale azionario superiore ai 100 000 franchi,
-sul valore superiore ai 100 000 franchi
+
+con un capitale azionario superiore ai
+100 000 franchi, sul valore superiore ai
+100 000 franchi
+
 1‰
 
 b)
@@ -728,6 +755,7 @@ d)
 Atti di accertamento sulla procedura eseguita in merito
 all'ingiunzione ai creditori in caso di riduzione del
 capitale
+
 da 500.– a 1 000.–
 
 e)
@@ -747,11 +775,16 @@ da 500.– a 1 000.–
 
 dal valore nominale delle quote sociali a partire da
 100 000 franchi risp. dal corrispettivo, se quest'ultimo è
-maggiore, un ulteriore
-1‰
+maggiore,
+un ulteriore
 g)
 
 Art.
+a)
+b)
+c)
+
+1‰
 
 Atto pubblico sulla trasformazione di una società
 anonima in una società a garanzia limitata tassa ai
@@ -760,33 +793,24 @@ sensi della lettera a.
 
 7. Ulteriore diritto obbligazionario
 
-Art.
-
-19
-
-a)
-
-7. Ulteriore diritto obbligazionario
 Attestazione della sostituzione di una firma secondo
 l'articolo 15 dei Codice delle obbligazioni
 
 da 100.– a 300.–
 
-b)
-
 Attestazione di una dichiarazione secondo l'articolo 90
 del Codice delle obbligazioni
-da 100.– a 300.–
 
-c)
+da 100.– a 300.–
 
 Attestazioni di fideiussioni, di procure per costituire una
 fideiussione, dell'aumento della somma garantita, di
 trasformazione di una fideiussione semplice in una
 solidale
 100.–
-per una somma garantita superiore a 50 000 franchi
-per il valore in più oltre i 50 000 franchi un ulteriore
+per una somma garantita superiore a
+50 000 franchi per il valore in più oltre i
+50 000 franchi un ulteriore
 
 1‰
 
@@ -798,10 +822,13 @@ Se il medesimo notaio deve attestare singolarmente le
 fideiussioni presentate separatamente di due o più
 garanti per lo stesso debito, potrà chiedere una
 soprattassa del 10 percento della tassa per la seconda
-e ogni successiva attestazione come minimo
-100.–
+e ogni successiva attestazione
 
 d)
+
+come minimo
+
+100.–
 
 al massimo
 
@@ -811,19 +838,26 @@ Confezione di un contratto di vitalizio
 
 500.–
 
-per un valore superiore ai 200 000 franchi per il valore
-in più oltre i 200 000 franchi un ulteriore
-1‰
-al massimo
+per un valore superiore ai 200 000 franchi
+per il valore in più oltre i 200 000 franchi
+
 e)
+
+un ulteriore
+
+1‰
+
+al massimo
 
 15 000.–
 
 Protesto della cambiale o dell'assegno bancario per la
 redazione dell'atto
+
 200.–
-per un valore della cambiale o dell'assegno superiore
-ai 100 000 franchi un ulteriore
+
+per un valore della cambiale o dell'assegno
+superiore ai 100 000 franchi un ulteriore
 
 1‰
 
@@ -833,14 +867,12 @@ al massimo
 
 per la presentazione della cambiale o dell'assegno
 senza redazione del protesto
-
 100.–
-
-Se la cambiale deve essere presentata a più persone
-la tassa è pari al 50 percento delle precedenti aliquote
-per ogni successiva persona abitante nella stessa
-località. Se la cambiale o l'assegno devono essere
-presentati fuori dalla località, possono essere calcolate
+Se la cambiale deve essere presentata a più persone la
+tassa è pari al 50 percento delle precedenti aliquote per
+ogni successiva persona abitante nella stessa località.
+Se la cambiale o l'assegno devono essere presentati
+fuori dalla località, possono essere calcolate
 un'indennità di viaggio di cinque franchi al chilometro
 oppure le spese per il tassì.
 f)
@@ -865,7 +897,7 @@ Art.
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore il 1o gennaio 2001 6 . A tal data è abrogata l'ordinanza sulle tasse notarili dell'8
+La presente ordinanza entra in vigore il 1o gennaio 2001 7 . A tal data è abrogata l'ordinanza sulle tasse notarili dell'8
 febbraio 1982.
 Note finali
 1
@@ -886,8 +918,13 @@ CSC 210.300
 
 5
 
-CSC 370.500
+Testo giusta ordinanza sull'adeguamento di ordinanze governative alla legge sulla giustizia amministrativa; AGS 2006,
+FUC 2006_5025; entrato in vigore il 1° gen. 2007
 
 6
+
+CSC 370.100
+
+7
 
 Pubblicata sul FU del 14 dicembre 2000
