@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "400"
 title: "Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/9106/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/9108/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2515"
 format: "pdf"
 ---
@@ -107,7 +107,7 @@ Bundesgesetzes über die Raumplanung und achtet insbesondere darauf, dass:
 In der Volksabstimmung vom 15. März 1998 angenommen.
 GS 29.276, SGS 100
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 §7
 Information und Mitwirkung der Bevölkerung
@@ -172,7 +172,7 @@ Verfahren
 1
 Der Regierungsrat sorgt für die Ausarbeitung des kantonalen Konzepts der
 räumlichen Entwicklung, des kantonalen Richtplans sowie der kantonalen Spezialrichtpläne.
-77 - 1.9.2006
+78 - 1.1.2007
 
 400
 
@@ -342,7 +342,7 @@ Rahmennutzungsplanung
 GS 29.677, SGS 175
 Fassung vom 10. Juni 2004 (GS 35.302), in Kraft seit 1. Januar 2005.
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 Zonenpläne und Zonenreglemente (Zonenvorschriften)
 
@@ -442,7 +442,7 @@ e. Gewerbezonen,
 
 Richtlinie des Instituts für Orts-, Regional- und Landesplanung der ETH Zürich.
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 § 23
 Gewerbezonen und Industriezonen
@@ -535,7 +535,7 @@ b. Familiengartenzonen;
 c. Gärtnereizonen;
 d. Bauernhofzonen innerhalb des Siedlungsraumes;
 e. Abbauzonen zur Gewinnung von Steinen, Kies, Lehm, Sand usw.;
-77 - 1.9.2006
+78 - 1.1.2007
 
 3
 Schützenswerte Einzelobjekte werden in den Zonenvorschriften bezeichnet und
@@ -665,7 +665,7 @@ Sondernutzungsplanung (Quartierplanung)
 GS 29.677, SGS 175
 Fassung vom 10. Juni 2004 (GS 35.302), in Kraft seit 1. Januar 2005.
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 § 37
 Zweck
@@ -720,7 +720,7 @@ b. Quartierpläne ausserhalb von Zonen mit Quartierplanpflicht.
 § 42
 Vereinfachtes Verfahren
 1
-Der Gemeinderat erlässt den Quartierplan, sofern die Zonenvorschriften Be77 - 1.9.2006
+Der Gemeinderat erlässt den Quartierplan, sofern die Zonenvorschriften Be78 - 1.1.2007
 
 14
 
@@ -836,7 +836,7 @@ Musterreglemente
 Der Regierungsrat erstellt Musterreglemente für die Nutzungs- und Erschliessungsplanung, wobei u.a. Darstellungen, Definitionen und Berechnungsweisen
 in der Verordnung festgelegt werden.
 
-Spezielle Bestim m ungen
+Spezielle Bestimmungen
 D.
 
 § 48
@@ -857,7 +857,7 @@ Das Verfahren richtet sich nach den Bestimmungen über den Erlass der Zonenvorsc
 
 Ausnahmeüberbauung nach einheitlichem Plan
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 Vorsorgliche Massnahmen zur Sicherung der Raumplanung
 
@@ -981,7 +981,7 @@ anstossende Grundstücke ausserhalb der Bauzone zur Arrondierung und Entflechtun
 
 Vom Bund genehmigt am 22. Juni 1998.
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 § 59
 Umlegungsperimeter
@@ -1052,7 +1052,7 @@ GS 29.677, SGS 175
 Fassung vom 10. Juni 2004 (GS 35.302), in Kraft seit 1. Januar 2005.
 Vom Bund genehmigt am 22. Juni 1998.
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 20
 
@@ -1163,7 +1163,7 @@ Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni
 GS 29.677, SGS 175
 Fassung vom 10. Juni 2004 (GS 35.302), in Kraft seit 1. Januar 2005.
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 400
 
@@ -1324,7 +1324,7 @@ des Beschlusses der Eigentumsbeschränkung. Diese Frist kann nur durch
 
 1
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 400
 
@@ -1390,7 +1390,7 @@ Vierter Teil: Allgemeine Bauvorschriften
 
 Vom Bund genehmigt am 22. Juni 1998.
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 § 83
 Baureife
@@ -1584,7 +1584,7 @@ Der Grenzabstand ist die kürzeste Entfernung zwischen Fassadenaussenfläche
 und Grundstücksgrenze.
 2
 Fassaden mit oder ohne Öffnung müssen entsprechend ihrer Länge und Geschosszahl folgende Grenzabstände gegenüber Nachbargrundstücken einhalten:
-77 - 1.9.2006
+78 - 1.1.2007
 
 § 93
 Abgrabungen und Aufschüttungen
@@ -1691,7 +1691,7 @@ f. entlang von Schutzzonen;
 g. entlang von Friedhöfen.
 2
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 400
 
@@ -1751,7 +1751,7 @@ Verordnung
 
 Fassung vom 5. Februar 2004 (GS 35.170), in Kraft seit 1. Juli 2004.
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 400
 
@@ -1845,7 +1845,7 @@ E.
 
 Ausstattung der Bauten und Anlagen
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 34
 
@@ -1988,7 +1988,7 @@ ist.
 Vorbehalten bleiben die Ausnahmeregelungen im Rahmen der kantonalen und
 kommunalen Nutzungsplanung.
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 Die Baubewilligungsbehörde kann Ausnahmen von den Abstandsvorschriften
 für Stützmauern, Einfriedigungen, Abgrabungen und Aufschüttungen gestatten:
@@ -2077,7 +2077,7 @@ Vom Bund genehmigt am 22. Juni 1998.
 Fassung vom 8. Juni 2006 (GS 35.954), in Kraft seit 1. September 2006.
 Aufgehoben am 8. Juni 2006 (GS 35.954), mit Wirkung ab 1. September 2006.
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 A.
 
@@ -2214,7 +2214,7 @@ Gesuche sind auf dem amtlichen Formular mit allen für die Prüfung erforderlich
 Der Regierungsrat bestimmt in der Verordnung:
 a. von wem das Gesuch und die Unterlagen zu unterschreiben sind;
 b. welche Unterlagen dem Baugesuch beizulegen sind;
-77 - 1.9.2006
+78 - 1.1.2007
 
 § 127
 Einsprachen
@@ -2286,7 +2286,7 @@ Amtsblatt während dreissig Tagen öffentlich aufgelegt.
 
 Beginn der Bauarbeiten
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 400
 
@@ -2387,29 +2387,6 @@ werden.3
 
 E.
 
-Gebühren, Strafen und Verwaltungsm assnahm en
-
-§ 135
-Gebühren
-Für die Bewilligung von Bauten und Anlagen sowie für Zweckänderungen wird
-eine Gebühr bis 100'000 Fr. erhoben. Der Regierungsrat erlässt eine Gebührenordnung.
-2
-Die Gebühr richtet sich nach Art und Umfang des Bauobjektes und den Prüfungskosten. Sie wird auch für Vorabklärungen erhoben. In besonders aufwendigen Verfahren oder bei Verfahren, welche eine Umweltverträglichkeitsprüfung
-
-1
-
-1
-2
-3
-
-Aufgehoben am 10. Juni 2004 (GS 35.302), mit Wirkung ab 1. Januar 2004.
-Ergänzung vom 22. Februar 2001 (GS 34.208), in Kraft seit 1. April 2002.
-Ergänzung vom 22. Februar 2001 (GS 34.208), in Kraft seit 1. April 2002.
-
-77 - 1.9.2006
-
-44
-
 400
 
 erfordern, kann die Gebühr angemessen erhöht werden.
@@ -2430,10 +2407,9 @@ Gemeinden sowie des Kirchen- und Schulgutes erhoben.
 Strafen
 Wer vorsätzlich oder fahrlässig gegen dieses Gesetz oder die sich darauf
 stützenden Erlasse und vollstreckbaren Verfügungen des Kantons und der
-Gemeinden verstösst, wird mit Busse bis zu 50'000 Fr. bestraft.
+Gemeinden verstösst, wird mit Busse bestraft.1
 2
-In schweren Fällen kann die Busse auf 100'000 Fr. erhöht und überdies auf Haft
-erkannt werden.
+In schweren Fällen kann die Busse auf 100'000 Fr. erhöht werden.2
 3
 Widerrechtliche Gewinne werden nach den Bestimmungen des Schweizerischen Strafgesetzbuches eingezogen.
 1
@@ -2449,6 +2425,27 @@ Falls eine nachträgliche Baubewilligung nicht erteilt werden kann, ordnet die
 Baubewilligungsbehörde unter Ansetzung einer angemessenen Frist die Wiederherstellung des rechtmässigen Zustandes an.
 1
 
+Gebühren, Strafen und Verwaltungsm assnahm en
+
+§ 135
+Gebühren
+1
+Für die Bewilligung von Bauten und Anlagen sowie für Zweckänderungen wird
+eine Gebühr bis 100'000 Fr. erhoben. Der Regierungsrat erlässt eine Gebührenordnung.
+2
+Die Gebühr richtet sich nach Art und Umfang des Bauobjektes und den Prüfungskosten. Sie wird auch für Vorabklärungen erhoben. In besonders aufwendigen Verfahren oder bei Verfahren, welche eine Umweltverträglichkeitsprüfung
+1
+2
+3
+
+44
+
+Aufgehoben am 10. Juni 2004 (GS 35.302), mit Wirkung ab 1. Januar 2004.
+Ergänzung vom 22. Februar 2001 (GS 34.208), in Kraft seit 1. April 2002.
+Ergänzung vom 22. Februar 2001 (GS 34.208), in Kraft seit 1. April 2002.
+
+78 - 1.1.2007
+
 § 138
 Beseitigung und Ersatzvornahme
 1
@@ -2461,13 +2458,18 @@ Anlagen, wenn dadurch Gefahren für Mensch und Tier ausgehen.
 3
 Sofern dieser Anordnung nicht innert der angesetzten Frist Folge geleistet wird,
 ordnet die Baubewilligungsbehörde eine Ersatzvornahme auf Kosten der Unterhaltspflichtigen an.
-4
-Für die entstehenden Kosten steht dem Kanton bzw. der Gemeinde ohne
+1
+2
+
+Fassung vom 21. April 2005 (GS 35.1089), in Kraft seit 1. Januar 2007.
+Fassung vom 21. April 2005 (GS 35.1089), in Kraft seit 1. Januar 2007.
 
 400
 
 45
+4
 
+Für die entstehenden Kosten steht dem Kanton bzw. der Gemeinde ohne
 Eintragung im Grundbuch ein gesetzliches Pfandrecht an der Liegenschaft zu,
 das allen anderen Pfandrechten vorgeht.
 
@@ -2486,26 +2488,6 @@ Die bei Inkrafttreten dieses Gesetzes hängigen Baugesuche werden nach dem
 neuen Recht, die hängigen Beschwerden nach dem alten Recht beurteilt.
 
 1
-
-B.
-
-Änderung bisherigen Rechts
-
-§ 140
-Änderung des Verwaltungsverfahrensgesetzes
-Das Verwaltungsverfahrensgesetz vom 13. Juni 1988 1 wird wie folgt geändert: ...2
-§ 141
-
-Änderung des Gesetzes über die Verfassungs- und
-Verwaltungsprozessordnung
-Das Gesetz vom 16. Dezember 19933 über die Verfassungs- und Verwaltungsprozessordnung wird wie folgt geändert: ...4
-§ 142
-Änderung des Gesetzes über die Enteignung
-Das Gesetz vom 19. Juni 1950 über die Enteignung wird wie folgt geändert: ...5
-Änderung des Gesetzes über die Einführung des
-Zivilgesetzbuches (EG ZGB)
-Das Gesetz vom 30. Mai 19116 über die Einführung des Zivilgesetzbuches (EG
-ZGB) wird wie folgt geändert: ...7
 
 400
 
@@ -2529,6 +2511,19 @@ Das Umweltschutzgesetz Basel-Landschaft vom 27. Februar 1991 5 wird wie folgt
 geändert: ...6
 § 147
 
+B.
+
+Änderung bisherigen Rechts
+
+§ 140
+Änderung des Verwaltungsverfahrensgesetzes
+Das Verwaltungsverfahrensgesetz vom 13. Juni 1988 1 wird wie folgt geändert: ...2
+§ 141
+
+Änderung des Gesetzes über die Verfassungs- und
+Verwaltungsprozessordnung
+Das Gesetz vom 16. Dezember 1993 3 über die Verfassungs- und Verwaltungsprozessordnung wird wie folgt geändert: ...4
+
 Änderung des Gesetzes über die Erbschafts- und
 Schenkungssteuer
 Das Gesetz vom 7. Januar 1980 7 über die Erbschafts- und Schenkungssteuer
@@ -2539,7 +2534,10 @@ wird wie folgt geändert: ...8
 (ZPO)
 Das Gesetz vom 21. September 19619 betreffend die Zivilprozessordnung (ZPO)
 wird wie folgt geändert: ...10
-§ 149
+
+§ 142
+Änderung des Gesetzes über die Enteignung
+Das Gesetz vom 19. Juni 1950 über die Enteignung wird wie folgt geändert: ...5
 
 Änderung des Gesetzes über die Organisation und die
 Verwaltung der Gemeinden (Gemeindegesetz)
@@ -2548,6 +2546,12 @@ Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...12
 
 § 143
 
+§ 150
+
+Änderung des Gesetzes über die Einführung des
+Zivilgesetzbuches (EG ZGB)
+Das Gesetz vom 30. Mai 1911 6 über die Einführung des Zivilgesetzbuches (EG
+ZGB) wird wie folgt geändert: ...7
 1
 2
 3
@@ -2564,9 +2568,9 @@ GS 33.333
 GS 16.104, SGS 211
 GS 33.333
 
-77 - 1.9.2006
+78 - 1.1.2007
 
-§ 150
+§ 149
 
 Änderung des Strassengesetzes
 
@@ -2626,4 +2630,4 @@ GS 25.791, SGS 403
 GS 29.612, SGS 400.12
 Vom Regierungsrat am 27. Oktober 1998 auf den 1. Januar 1999 in Kraft gesetzt.
 
-77 - 1.9.2006
+78 - 1.1.2007
