@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.60"
 title: "Loi concernant l'élimination des véhicules automobiles"
 lang: "fr"
-version: "1979-12-18"
-source: "https://www.lexfind.ch/tolv/53249/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/53251/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10015"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ octobre
 
 Loi
 concernant l'élimination des véhicules automobiles1)
+
+Etat au
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat,
@@ -96,10 +100,10 @@ Le Conseil d'Etat peut autoriser des dérogations cette règle.
 
 Art. 73)
 Art. 84)
-Art. 9 Quiconque contrevient aux dispositions de la présente loi sera passible
-des arrêts ou de l'amende.
+Art. 95) Quiconque contrevient aux dispositions de la présente loi sera
+passible de l'amende.
 Art. 10 L'article 16 de la loi sur la protection des monuments et des sites, du
-26 octobre 1964, est abrogé5).
+26 octobre 1964, est abrogé6).
 Art. 11 Le Conseil d'Etat est chargé de pourvoir, s'il y a lieu, à la
 promulgation et à l'exécution de la présente loi qui sera soumise au vote du
 peuple.
@@ -110,10 +114,12 @@ immédiat.
 3)
 4)
 5)
+6)
 
 2
 
 Teneur selon L du 18 décembre 1979 (RLN VII 497)
 Abrogé par L du 18 décembre 1979 (RLN VII 497)
 Abrogé par L du 11 octobre 1978 (RLN VII 139)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 Abrogée; actuellement L du 27 mars 1995 (RSN 461.30)
