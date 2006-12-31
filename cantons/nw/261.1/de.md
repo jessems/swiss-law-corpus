@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "261.1"
 title: "Gesetz über die Organisation und das Verfahren der Gerichte"
 lang: "de"
-version: "2004-12-01"
-source: "https://www.lexfind.ch/tolv/67079/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/67082/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13058"
 format: "pdf"
 ---
@@ -328,45 +328,74 @@ Zuständigkeit und Verfahren für Schuldbetreibung und Konkurs werden durch die 
 Bundesgesetz über Schuldbetreibung und Konkurs 3 geregelt.
 Art. 19
 
-Strafgerichtsbarkeit 12
+Strafgerichtsbarkeit 21
 1. ordentliches Strafverfahren
-a) Strafbefehl des Verhörrichters
+a) Verhörrichterin, Verhörrichter
 
-1 Der Verhörrichter ist zuständig, einen Strafbefehl zu erlassen, wenn er für angemessen hält:
+1 Die Verhörrichterin oder der Verhörrichter ist zuständig, einen Strafbefehl zu erlassen, wenn sie oder er für
+angemessen hält:
 
 1.
 
-eine Freiheitsstrafe von höchstens sechs Monaten;
+eine Freiheitsstrafe von weniger als sechs Monaten gemäss Art. 41 StGB 4 ;
 
 2.
 
-eine Busse von höchstens Fr. 10‘000.–;
+eine Geldstrafe von höchstens 180 Tagessätzen gemäss Art. 34 StGB;
 
 3.
 
-eine Massnahme nach Art. 55-61 des Schweizerischen Strafgesetzbuches (StGB) 4 .
-2 Strafen und Massnahmen gemäss Abs. 1 können miteinander verbunden werden.
+gemeinnützige Arbeit;
+
+4.
+
+eine Busse von höchstens Fr. 500'000.–;
+
+5.
+
+eine ambulante Massnahme;
+
+6.
+
+andere Massnahmen nach Art. 66 und 67b–73 StGB;
+
+7.
+
+Nebenstrafen nach den Vorschriften des eidgenössischen oder kantonalen Verwaltungsrechts.
+2 Strafen, Massnahmen und Nebenstrafen können miteinander verbunden werden.
 
 Art. 20
 
-b) Kantonsgericht 12
+b) Kantonsgericht 21
 
-1 Die Kleine Kammer des Kantonsgerichts ist zuständig zur erstinstanzlichen Beurteilung jener Straftatbestände, für die
-sie angemessen hält:
+1 Die Kleine Kammer des Kantonsgerichts beurteilt unter Vorbehalt von Art. 19 erstinstanzlich jene Straftatbestände,
+für die sie angemessen hält:
 
 1.
 
-eine Freiheitsstrafe von höchstens 18 Monaten;
+eine Freiheitsstrafe von höchstens 24 Monaten;
 
 2.
 
-eine Busse;
+eine Geldstrafe;
 
 3.
 
-eine Massnahme gemäss dem Schweizerischen Strafgesetzbuch mit Ausnahme von Art. 42 StGB 4 .
-2 Strafen und Massnahmen gemäss Abs. 1 können miteinander verbunden werden.
-3 Die Grosse Kammer des Kantonsgerichts beurteilt erstinstanzlich alle übrigen Straftatbestände.
+gemeinnützige Arbeit;
+
+4.
+
+eine Busse;
+
+5.
+
+eine Massnahme nach dem Schweizerischen Strafgesetzbuch mit Ausnahme von Art. 64 StGB 4 ;
+
+6.
+
+Nebenstrafen nach den Vorschriften des eidgenössischen oder kantonalen Verwaltungsrechts.
+2 Die Grosse Kammer des Kantonsgerichts beurteilt erstinstanzlich alle übrigen Straftatbestände.
+3 Strafen, Massnahmen und Nebenstrafen können miteinander verbunden werden.
 
 Art. 21
 
@@ -383,52 +412,30 @@ Art. 22
 
 Art. 23
 
-2. Jugendgerichtsbarkeit 11
-a) Strafbefehl des Jugendanwalts
+2. Jugendgerichtsbarkeit 21
 
-1 Der Jugendanwalt ist zuständig, gegen ein Kind einen Strafbefehl zu erlassen, wenn er für angemessen hält:
-
-1.
-
-eine Erziehungshilfe nach Art. 84 StGB 4 ;
-
-2.
-
-eine besondere Behandlung nach Art. 85 StGB 4 ;
-
-3.
-
-eine Disziplinarstrafe nach Art. 87 StGB 4 .
-2 Er ist zuständig, gegen einen Jugendlichen einen Strafbefehl zu erlassen, wenn er für angemessen hält:
+a) Jugendanwältin, Jugendanwalt
+1 Die Jugendanwältin oder der Jugendanwalt ist zuständig, gegen Jugendliche einen Strafbefehl zu erlassen, wenn sie
+oder er für angemessen hält:
 
 1.
 
-eine Erziehungshilfe nach Art. 91 StGB 4 ;
+eine Schutzmassnahme nach Art. 12–14 JStG 22 ;
 
 2.
 
-eine besondere Behandlung nach Art. 92 StGB 4 ;
+eine Strafe nach Art. 22–24 JStG 22 ;
 
 3.
 
-eine Einschliessung von höchstens 30 Tagen;
-
-4.
-
-eine Busse von höchstens Fr. 1000.-;
-
-5.
-
-eine Arbeitsleistung oder einen Verweis.
-
-3 Strafen und Massnahmen gemäss Abs. 2 Ziff. 1, 3 und 4 können nach Massgabe des StGB 4 miteinander
-verbunden werden.
+einen Freiheitsentzug von höchstens drei Monaten.
+2 Strafen und Massnahmen können miteinander verbunden werden.
 
 Art. 24
 
-b) Jugendgericht 12
+b) Jugendgericht 21
 
-Das Jugendgericht ist zuständig zur erstinstanzlichen Beurteilung aller Straftatbestände von Kindern und Jugendlichen.
+Das Jugendgericht beurteilt unter Vorbehalt von Art. 23 erstinstanzlich alle Straftatbestände von Jugendlichen.
 Art. 25
 
 c) Kleine Kammer des Obergerichts 12
@@ -489,11 +496,14 @@ Kompetenzkonflikte zwischen kantonalen Instanzen, sofern das Verfassungsgericht 
 
 Streitigkeiten über die Selbständigkeit der Gemeinden, Korporationen und öffentlichrechtlich anerkannten Kirchen;
 
-5.
+5. 21
 
-Rekurse gegen Entscheide des Landrates oder des administrativen Rates über die verfassungsmässige
-Zulässigkeit der Anträge an die Landsgemeinde gemäss Art. 61 Ziff. 4 der Kantonsverfassung oder an die
-Gemeindeversammlung gemäss Art. 83 Ziff. 5 der Kantonsverfassung;
+Beschwerden gegen Entscheide des Landrates über die verfassungsmässige Zulässigkeit der Anträge und
+Gegenvorschläge gemäss Art. 54 und 54a der Kantonsverfassung;
+
+5a. 21
+Beschwerden gegen Entscheide des administrativen Rates über die verfassungsmässige Zulässigkeit der
+Anträge an die Gemeindeversammlung gemäss Art. 78 Abs. 4 der Kantonsverfassung;
 
 6.
 
@@ -501,13 +511,38 @@ die weitern durch Gesetz dem Verfassungsgericht zugewiesenen Angelegenheiten.
 
 Art. 32
 
-Organisation und Geschäftsführung der Gerichte 12
+Organisation und Geschäftsführung der Gerichte 21
 
-1 Das Obergericht, das Kantonsgericht und das Verwaltungsgericht haben als Gesamtgericht über alle Fragen der
-
+Das Obergericht, das Kantonsgericht und das Verwaltungsgericht haben als Gesamtgericht über alle Fragen der
 Organisation und der Geschäftsführung im Rahmen der Gesetzgebung selbst zu befinden.
-2 Die Rechnungsführung sämtlicher Gerichtsbehörden obliegt einer Gerichtskasse; das Obergericht regelt die
-Einzelheiten in einem Reglement. 10
+Art. 32a
+
+Gerichtskasse 21
+
+1 Die Gerichtskasse ist in Verfahren vor den kantonalen Gerichtsbehörden insbesondere zuständig für:
+
+1.
+
+das Inkasso der amtlichen Kosten;
+
+2.
+
+die Auszahlung und das Inkasso der Leistungen im Rahmen der unentgeltlichen Rechtspflege gemäss Art. 51 ff.
+Gerichtsgesetz;
+
+3.
+
+die Aufbewahrung von Sicherheitsleistungen und Hinterlegungen.
+2 Sie kann amtliche Kosten auf Gesuch hin im Einzelfall stunden, wenn:
+
+1.
+
+die kostenpflichtige Person sich in einer Notlage befindet oder die termingerechte Zahlung für sie eine besondere
+Härte bedeuten würde;
+
+2.
+
+andere wichtige Gründe vorliegen.
 
 III.
 
@@ -556,6 +591,7 @@ Regierungsrates dürfen zudem weder als Friedensrichterin oder Friedensrichter n
 tätig sein.
 2 Die Mitglieder einer höheren Gerichtsinstanz dürfen nicht gleichzeitig einer ihr untergeordneten angehören.
 3 Die Friedensrichterinnen oder Friedensrichter sowie die Gerichts- und Justizbeamten dürfen mit Ausnahme des
+
 Verwaltungsgerichts, der Einzelrichterin oder des Einzelrichters in Schuldbetreibung und Konkurs sowie der
 Rekursbehörden gemäss Art. 28 Abs. 2 keinem Gericht angehören.
 4 Die vollamtlichen Gerichtspräsidentinnen oder Gerichtspräsidenten dürfen keine andere Beamtung bekleiden noch
@@ -684,12 +720,12 @@ Staatsanwalts;
 3.
 
 der in der Sache zuständigen Gerichtsabteilung, die in Abwesenheit der betroffenen Mitglieder, jedoch unter
-
 Berücksichtigung von Art. 45 über den Ausstand eines Richters oder des Gerichtsschreibers beschliesst. 10
 2 Geht das Ausstandsbegehren von einer Partei aus, ist die betroffene Person anzuhören.
-3 Der Entscheid kann, sofern er nicht durch eine Abteilung des Obergerichts gefällt wurde, binnen 20 Tagen an die
 
+3 Der Entscheid kann, sofern er nicht durch eine Abteilung des Obergerichts gefällt wurde, binnen 20 Tagen an die
 Kassationsabteilung des Obergerichts weitergezogen werden. 10
+
 Art. 44
 
 4. Verletzung der Ausstandsbestimmungen
@@ -752,6 +788,7 @@ Art. 48
 Ausserordentliche Stellvertretung
 
 1 Wenn zufolge Ausstandes oder Verhinderung die gesetzlich vorgesehene Stellvertretung im Einzelfall nicht ausreicht
+
 und durch Beschluss des Gesamtgerichts nicht ein ausserordentlicher Ersatzrichter aus einer andern Abteilung
 desselben Gerichts beigezogen werden kann, muss ein ausserordentlicher Stellvertreter bezeichnet werden.
 2 Die Bezeichnung des ausserordentlichen Stellvertreters obliegt:
@@ -776,6 +813,14 @@ für den Gerichtsschreiber der zuständigen Gerichtsabteilung;
 5. 10
 
 für den Verhörrichter, den Jugendanwalt und den Staatsanwalt der Strafabteilung des Obergerichts.
+
+Art. 48a
+
+Gerichtssprache 21
+
+1 Die Gerichtssprache ist deutsch.
+2 Bei Eingaben in einer anderen Sprache kann eine Nachfrist zur Beibringung einer deutschen Übersetzung angesetzt
+werden, verbunden mit der Androhung, im Säumnisfalle auf die Eingabe nicht einzutreten.
 
 Art. 49
 
@@ -834,6 +879,7 @@ Familie die Prozesskosten aufzubringen, kann um die unentgeltliche Rechtspflege 
 2 Ausserhalb des Kantons Wohnende und Ausländer können um die unentgeltliche Rechtspflege nur nachsuchen,
 wenn ihnen dieses Recht durch die Bundesgesetzgebung, durch Staatsverträge oder durch Gegenrechtserklärungen
 eingeräumt wird.
+
 3 Dem Gesuch ist zu entsprechen, wenn die Voraussetzungen von Abs. 1 und Abs. 2 erfüllt sind und der Prozess nicht
 als offenbar aussichtslos oder mutwillig erscheint.
 
@@ -843,6 +889,7 @@ b) Verfahren
 
 1 Das Gesuch um die Bewilligung der unentgeltlichen Rechtspflege ist beim zuständigen Gericht einzureichen. 10
 2 Der Vorsitzende des zuständigen Gerichts entscheidet über die Bewilligung; der abweisende Entscheid kann binnen
+
 20 Tagen an die Kassationsabteilung des Obergerichts weitergezogen werden. 10
 3 Wird der Rechtsstreit an eine höhere Instanz gezogen, muss das Gesuch um Bewilligung der unentgeltlichen
 Rechtspflege neu gestellt und geprüft werden.
@@ -883,11 +930,17 @@ Angaben erteilt wurde.
 
 Art. 56
 
-4. Rückvergütung
+4. Rückvergütung 21
 
-Gelangt eine Partei, welcher die unentgeltliche Rechtspflege bewilligt worden ist, durch den Prozess oder auf andere
-Weise binnen fünf Jahren seit dem Eintritt der Rechtskraft des Urteils zu den nötigen Mitteln, ist sie verpflichtet, dem
-Kanton die durch Gewährung der unentgeltlichen Rechtspflege übernommenen Prozesskosten zu ersetzen.
+1 Gelangt eine Partei, welcher die unentgeltliche Rechtspflege bewilligt worden ist, durch den Prozess oder auf andere
+Weise binnen fünf Jahren seit dem Eintritt der Rechtskraft des Urteils zu den nötigen Mitteln, ist sie verpflichtet, die vom
+Kanton übernommenen Prozesskosten ganz oder teilweise zu ersetzen.
+2 Kommt sie der Aufforderung der Gerichtskasse zur Rückvergütung nicht nach, entscheidet auf deren Antrag die oder
+der Vorsitzende derjenigen Instanz, welche die unentgeltliche Rechtspflege masslich festgesetzt hat; wurde sie im
+gleichen Verfahren von mehreren Instanzen gewährt, entscheidet das Präsidium der letzten Instanz.
+3 Gegen diesen Entscheid kann binnen 20 Tagen nach erfolgter Zustellung Nichtigkeitsbeschwerde bei der
+Kassationsabteilung des Obergerichtes erhoben werden.
+
 Art. 57
 
 Zustellungen
@@ -904,6 +957,7 @@ Fristen
 1 Gesetzliche Fristen laufen von dem Zeitpunkt an, in welchem die Tatsache, woran sie geknüpft sind, eingetreten ist;
 richterliche Fristen laufen vom Empfang der Mitteilung an, sofern die Richterin oder der Richter nicht etwas anderes
 bestimmt. 13
+
 2 Bei der Berechnung der Frist wird der Tag, an welchem die den Fristenlauf auslösende Tatsache eintritt, nicht
 mitgezählt.
 3 Fällt der letzte Tag der Frist auf einen Samstag, einen öffentlichen Ruhetag oder einen arbeitsfreien Tag, endigt sie
@@ -920,7 +974,6 @@ Art. 59
 Gerichtsferien
 
 1 Die Zeit vom 15. Juli bis 31. August und vom 22. Dezember bis 6. Januar sowie sieben Tage vor und nach Ostern
-
 gelten für alle Gerichte als Gerichtsferien. 10
 2 Während den Gerichtsferien werden keine Gerichtssitzungen mit Parteiverhandlungen abgehalten, mit Ausnahme:
 
@@ -969,12 +1022,12 @@ oder es sind die zu beanstandenden Stellen zu streichen.
 
 Art. 62
 
-2. Ordnungsstrafen
+2. Ordnungsstrafen 21
 
-1 Bei schwerwiegendem ordnungswidrigem Verhalten kann der in der Sache zuständige Richter eine Ordnungsstrafe
-ausfällen.
-2 Ordnungsstrafen sind für das Verfahren vor dem Friedensrichter Verweis oder Busse bis Fr. 20.-, für die übrigen
-Verfahren Verweis, Busse bis Fr. 200.- oder Haft bis zu fünf Tagen.
+1 Bei schwerwiegend ordnungswidrigem Verhalten kann die in der Sache zuständige richterliche Instanz eine
+Ordnungsstrafe ausfällen.
+2 Ordnungsstrafen sind für das Verfahren vor dem Friedensrichteramt Verweis oder Busse bis Fr. 100.–, für die übrigen
+Verfahren Verweis oder Busse bis Fr. 1'000.–.
 
 Art. 63
 
@@ -982,6 +1035,7 @@ Beeinflussung 10
 
 Den Parteien, ihren Vertretern oder Drittpersonen ist bei Androhung von Ordnungsstrafen gemäss Art. 62 untersagt, den
 Richtern, den Gerichts- oder Justizbeamten ausserhalb des Prozessverfahrens den Rechtsstreit vorzutragen.
+
 Art. 64
 
 Aufsicht
@@ -996,31 +1050,29 @@ entscheiden hat. 12
 3 Der Obergerichtspräsident sowie das Obergericht unterstehen hinsichtlich der Amtsführung der Aufsicht des
 Landrates, der die Geschäftskontrollen zu prüfen hat.
 
-Art. 65
-
 2. Rechenschaftsbericht 18
+
+Art. 65
 
 1 Sämtliche Gerichte haben über ihre Tätigkeit dem Obergericht jährlich bis zum 1. März Bericht zu erstatten; die
 Berichterstattungspflicht für die Friedensrichterinnen und Friedensrichter obliegt dem Kantonsgerichtspräsidium.
 2 Das Obergericht als Gesamtgericht reicht dem Landrat jährlich bis zum 30. April die Rechenschaftsberichte ein.
 
-Art. 66
-
 Verfahren 16
+
+Art. 66
 
 Das Verfahren, die Prozesskosten 5 sowie die weitere Organisation 6 der Gerichte werden in der Spezialgesetzgebung
 geregelt.
 IV.
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
+Anpassung von Art. 4 Abs. 3 und 4 10
 
 Art. 67
 
-Anpassung von Art. 4 Abs. 3 und 4 10
-
 Der Landrat ist befugt, Art. 4 Abs. 3 und 4 abzuändern oder aufzuheben, sobald der Kantonsgerichtspräsident II gestützt
 auf einen Landratsbeschluss vollamtlich tätig ist.
-
 Art. 68
 
 Zivilgerichtsbarkeit
@@ -1145,3 +1197,11 @@ Fassung gemäss Landratsbeschluss vom 4. Februar 2004, A 2004, 245, 2035; in Kra
 20
 
 NG 267.1
+
+21
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+22
+
+SR 311.1
