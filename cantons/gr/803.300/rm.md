@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "803.300"
 title: "Submissionsgesetz"
 lang: "rm"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/41960/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/41961/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7961"
 format: "pdf"
 ---
@@ -13,8 +13,9 @@ format: "pdf"
 dals 10 da favrer 2004
 Il cussegl grond dal chantun Grischun,
 sa basond sin ils art. 5, 9 ed 11 da la lescha federala davart il martgà intern (LMI) dals 6 d'october 1995 1 e sin l'art. 13
-da la cunvegna interchantunala davart las acquisiziuns publicas dals 4 da november 2003(CIAP) 2 ,
-suenter avair gì invista da la missiva da la regenza dals 4 da november 2003 3
+da la cunvegna interchantunala davart las acquisiziuns publicas dals 15 da mars 2001 (CIAP) 2 , suenter avair invista da
+la missiva da la regenza dals 4 da november 2003(CIAP) ) suenter avair gì invista da la missiva da la regenza dals 4 da
+november 2003 3
 concluda 4 :
 I.
 Art.
@@ -27,19 +28,19 @@ Intent
 1 Questa lescha regla l'execuziun da la lescha federala davart il martgà intern en il sectur da las acquisiziuns publicas
 
 sco er da las cunvegnas internaziunalas ed interchantunalas davart las acquisiziuns publicas.
-2 L'intent da questa lescha è oravant tut:
+2 Questa lescha ha spezialmain l'intent da:
 
 a)
 
-da promover ina concurrenza efficazia tranter ils offerents;
+promover ina concurrenza efficazia tranter ils offerents;
 
 b)
 
-da tractar a moda eguala tut ils offerents sco er da garantir ina surdada imparziala;
+garantir il tractament egual da tut las offerentas e da tut ils offerents sco er ina surdada imparziala;
 
 c)
 
-da promover il diever economic dals meds publics;
+promover l'impundaziun economic dals meds publics;
 
 d)
 
@@ -51,14 +52,12 @@ Art.
 
 Egualitad da las schlattainas
 
-Las indicaziuns davart las persunas, las professiuns e las funcziuns en questa lescha sa refereschan a domaduas
-schlattainas uschenavant ch'i na resulta nagut auter or dal senn da questa lescha.
+Las indicaziuns davart las persunas e davart las funcziuns en questa lescha sa refereschan a domaduas schlattainas
+uschenavant ch'i na resulta nagut auter or dal senn da questa lescha.
 II.
-
-Champ d'applicaziun
-
 Art.
 
+Champ d'applicaziun
 3
 
 Sectur da contracts internaziunals
@@ -82,7 +81,7 @@ Art.
 
 5
 
-2. interpresas sectorialas
+2. interpresas secturialas
 
 1 Questa lescha vegn ultra da quai applitgada per instituziuns publicas sco er per interpresas privatas ch'èn dotadas cun
 
@@ -192,9 +191,11 @@ n'haja fatg naginas cunvegnientschas u autras mesiras che pregiuditgeschan la co
 e)
 
 na sa chatta ni en ina procedura da concurs u da relasch ni ch'i saja vegnì exequì tar el ina sequestraziun en ils
-davos dudesch mais.2 Sin dumonda ha mintga offerent da cumprovar la correctadad da las indicaziuns fatgas e
-d'autorisar l'incumbensader da controllar quai.
+davos dudesch mais.
 
+2 Sin dumonda ha mintga offerent da cumprovar la correctadad da las indicaziuns fatgas e d'autorisar l'incumbensader
+
+da controllar quai.
 3 Avant che conceder l'agiudicaziun po l'incumbensader pretender d'in offerent che sa chatta en ina procedura
 
 d'accumodament ina segirezza commensurada.
@@ -221,11 +222,10 @@ Art.
 
 Recusaziun ed occupaziun preliminara
 
-1 In commember da l'autoritad da surdada ha da prender recusaziun, sch'el sez, ses consort u persunas ch'èn
+1 In commember da l'autoritad da surdada ha da prender recusaziun, sch'el sez u persunas ch'èn parentadas u quinadas
 
-parentadas u quinadas cun el fin al terz grad, han in interess direct al resultat d'ina procedura da surdada u sche autras
-
-circumstanzas al laschan supponer implitgà.
+cun el fin al terz grad, han in interess direct al resultat d'ina procedura da surdada u sche autras circumstanzas al
+laschan supponer implitgà.
 2 Persunas u interpresas na sa dastgan betg participar sco offerents a la procedura, sch'ellas:
 
 a)
@@ -248,7 +248,7 @@ Art.
 
 Tips da procedura
 
-1 I vegnan distinguids ils sequents tips da procedura:
+1 I vegnan differenziads ils suandants tips da procedura:
 
 a)
 
@@ -307,7 +307,7 @@ d'incaricas da furniziun sur 150 000 francs;
 
 d)
 
-d'incaricas da prestaziuns da servetsch sur 250 000 francs.
+d'incaricas da prestaziuns da servetsch sur 250 000 francs;
 
 La procedura d'invit per surdadas:
 a)
@@ -341,10 +341,9 @@ d'incaricas da furniziun sut 50 000 francs;
 
 d)
 
-d'incaricas da prestaziuns da servetsch sut 100 000 francs.
+d'incaricas da prestaziuns da servetsch sut 100 000 francs;
 
 2 Observond il dretg surordinà po la regenza decider, d'adattar las valurs minimalas.
-
 3 La regenza regla ils detagls, numnadamain las excepziuns e la calculaziun da la valur d'incarica.
 
 Art.
@@ -366,7 +365,7 @@ Art.
 
 16
 
-Untervergaben
+Subsurdadas
 
 1 La subsurdada d'incaricas dastga succeder per regla mo cun il consentiment da l'incumbensader e mo per prestaziuns
 
@@ -387,7 +386,7 @@ cumprova da la qualificaziun da questas interpresas.
 
 V.
 
-Einreichung und Behandlung der Angebote
+Inoltraziun e tractament da las purschidas
 
 Art.
 
@@ -412,7 +411,7 @@ Obligaziun
 1 Las offertas pon mo vegnir retratgas durant il termin d'inoltraziun tras in avis en scrit.
 2 Na cuntegnan ils documents da publicaziun nagina disposiziun davart la durada da l‘obligaziun da las offertas, alura
 
-restan quellas obligatorias durant sis mais, quintà a partir dal termin d'inoltraziun.
+restan quellas obligatoricas durant sis mais, quintà a partir dal termin d'inoltraziun.
 Art.
 
 19
@@ -435,7 +434,7 @@ Criteris da qualificaziun
 criteris objectivs.
 2 Ils criteris da qualificaziun pertutgan oravant tut la capacitad professiunala, finanziala, economica, tecnica ed
 
-organisatoria dals offerents.
+organisatorica dals offerents.
 3 L'incumbensader resguarda cun fixar ils criteris da qualificaziun e las cumprovas che ston vegnir procuradas il tip e la
 
 dimensiun da l'incarica.
@@ -443,14 +442,14 @@ Art.
 
 21
 
-Criteris d'agiudicaziun
+Criteris d'adgiudicaziun
 
 1 L'offerta economicamain la pli favuraivla survegn l'agiudicaziun.
 2 Resguardads pon vegnir spezialmain criteris sco la qualitad, il pretsch, l'experientscha, l'opportunitad, ils termins, la
 
 valur tecnica, l'estetica, ils custs da gestiun, la persistenza, la creativitad, il servetsch al client, l'infrastructura e la
-scolaziun d'emprendists.
 
+scolaziun d'emprendists.
 3 L'incumbensader communitgescha en la publicaziun u en ils documents da publicaziun ils criteris d'agiudicaziun che
 
 vegnan applitgads cun lur valur u en successiun tenor lur impurtanza.
@@ -493,12 +492,12 @@ n'ha betg pajà las taglias u las contribuziuns socialas;
 
 g)
 
-n'ademplescha betg las cundiziuns decisivas davart la protecziun da lavur e las cundiziuns da lavur u che na
-resguarda betg la prescripziun da tractar a moda eguala um e dunna;
+n'ademplescha betg las cundiziuns decisivas davart la protecziun da lavur e davart las cundiziuns da lavur u na
+resguarda betg la prescripziun da tractar um e dunna a moda eguala;
 
 h)
 
-ha fatg cunvegnas che elimineschan u fan considerablamian donn a la concurrenza efficazia;
+ha fatg cunvegnas che elimineschan u che fan considerablamian donn a la concurrenza efficazia;
 
 i)
 
@@ -506,12 +505,12 @@ n'observa betg las prescripziuns da la protecziun da l'ambient;
 
 j)
 
-n'ha betg exequì a moda professiunala u confurma al termin autras incaricas respectivmain sch'el dat vinavant motiv
-a reclamaziuns;
+n'ha betg exequì a moda professiunala u confurma al termin autras incaricas, respectivmain sch'el dat vinavant
+motiv a reclamaziuns;
 
 k)
 
-sa chatta en ina procedura da concurs u ch'igl è vegnì exequì tar el ina sequestraziun en ils davos dudesch mais;
+sa chatta en ina procedura da concurs u sch'igl è vegnì exequì tar el ina sequestraziun en ils davos dudesch mais;
 
 l)
 
@@ -545,7 +544,7 @@ l'object e la dimensiun da l'incarica;
 
 c)
 
-il num e l'adressa da l'incumbensader;
+num ed adressa da l'incumbensader:
 
 d)
 
@@ -553,7 +552,7 @@ data da l'agiudicaziun;
 
 e)
 
-num ed adressa da l'offerent resguardà;
+num ed adressa da l'offerent resguardà;;
 
 f)
 
@@ -567,6 +566,7 @@ Revocaziun, interrupziun e repetiziun
 
 1 L'agiudicaziun po vegnir revocada per motivs impurtants, spezialmain sut las premissas da l'artitgel 22.
 2 L'incumbensader po interrumper la procedura per motivs impurtants.
+
 3 La procedura po vegnir repetida, numnadamain sche:
 
 a)
@@ -576,11 +576,11 @@ publicaziun;
 
 b)
 
-pervi da cundiziuns da basa midadas ins po spetgar offertas pli bunmartgadas;
+pervia da cundiziuns da basa midadas ins po spetgar offertas pli bunmartgadas;
 
 c)
 
-las offertas inoltradas na garanteschan nagina concurrenza efficazia;
+as offertas inoltradas na garanteschan nagina concurrenza efficazia;
 
 d)
 
@@ -599,7 +599,7 @@ Art.
 Protecziun giuridica
 25
 
-protesta
+Recurs
 
 1 Cunter la disposiziun da l'incumbensader po vegnir fatg recurs tar la dretgira administrativa.
 2 Sco disposiziuns contestablas independentamain tras recurs valan:
@@ -649,7 +649,7 @@ violaziuns da dretg, inclusiv il surpassament u l'abus dal parairi;
 
 b)
 
-la constataziun nuncorrecta u incumpletta dals fatgs giuridicamain relevants.
+constataziun faussa u incumpletta dals fatgs ch'èn giuridicamain relevants.
 
 2 La reprimanda da l'inadequatezza è exclusa.
 
@@ -666,8 +666,8 @@ suffizientamain e sche nagins interess predominants publics u privats na s'oppon
 3 Sche l'effect suspensiv vegn ordinà sin dumonda dal recurrent e sch'el po chaschunar in dischavantatg impurtant, alura
 
 po il recurrent vegnir obligà, a temp util, da pajar garanzias per ils custs da procedura e per eventualas indemnisaziuns
-da las partidas. Sche la garanzia na vegn betg pajada entaifer il termin fixà, alura daventa la decisiun davart l'effect
-suspensiv nunvalaivla.
+da las partidas. Sche la garanzia na vegn betg pajada entaifer il termin fixà, daventa la decisiun davart l'effect suspensiv
+obsoleta.
 4 Il recurrent è obligà d'indemnisar il donn ch'è vegnì chaschunà da ses agir a moda intenziunada u per greva
 
 negligientscha sco resultat da l'effect suspensiv.
@@ -679,8 +679,7 @@ Decisiun da recurs
 
 1 Sch'il contract n'è betg anc concludì, alura po la dretgira administrativa concluder l'annullaziun da la disposiziun e
 
-decider sezza en chaussa u rinviar quella a l'incumbensader cun u senza instrucziuns obligatorias.
-
+decider sezza en chaussa u rinviar quella a l'incumbensader cun u senza instrucziuns obligatoricas.
 2 Sch'il contract è gia concludì e sch'il recurs è motivà, alura constatescha la dretgira administrativa che la disposiziun è
 
 illegala.
@@ -692,7 +691,7 @@ Indemnisaziun da donns
 
 1 L'incumbensader stat bun per il donn ch'el ha chaschunà tras ina decisiun, da la quala l'illegalitad è vegnida constatada
 
-da la dretgira administrativa
+da la dretgira administrativa.
 2 Sch'ina conclusiun anticipada dal contract è permessa, alura sa restrenscha il star bun ad expensas che l'offerent ha gì
 
 en connex cun la procedura da surdada e da meds legals.
@@ -710,19 +709,19 @@ Art.
 Violaziun da las disposiziuns per dretg da lavur
 
 1 La regenza e las autoritads ch'èn inditgadas en ils decrets spezials èn cumpetentas da prender encunter atgisas da
-
-vart dals lavurants, da cumissiuns pariteticas e d'auters organs da controlla.
-2 En cas da grevas cuntravenziuns cunter las disposiziuns per la protecziun da lavur e las cundiziuns da lavur sco er
-
+vart dals lavurants, da cumissiuns pariteticas e davart auters organs da controlla.
+En cas da grevas cuntravenziuns cunter las disposiziuns per la protecziun da lavur e las cundiziuns da lavur sco er
 cunter il princip dal tractament egual d'um e dunna po la regenza u l'autoritad ch'è inditgada en ils decrets spezials
 avertir l'offerent fallibel u excluder el da surdadas futuras per ina durada da fin tschintg onns.
-3 Uschenavant ch'i na dat naginas autras regulaziuns a basa d'ina lescha speziala, po questa decisiun vegnir contestada
+3
 
-cun in recurs entaifer 20 tar la dretgira administrativa.
+7 Uschenavant ch'i na dat naginas autras regulaziuns a basa d'ina lescha speziala, po questa decisiun vegnir
+
+contestada cun in recurs entaifer 30 tar la dretgira administrativa.
 4 Il departament maina ina glista dals offerents ch'èn exclus da las acquisiziuns publicas. Questa glista è accessibla als
 
 incumbensaders sco er als organs da controlla ed infurmescha davart la durada da l'exclusiun.
-5 Autras autoritads che pronunzian sancziuns dal dretg da surdada cunter ina interpresa pervi da la violaziun da la
+5 Autras autoritads che pronunzian sancziuns dal dretg da surdada cunter ina interpresa pervia da la violaziun da la
 
 protecziun da lavur u da las cundiziuns da lavur consegnan ina copia da la decisiun correspundenta al departament ch'è
 incaricà cun l'execuziun da las prescripziuns da submissiun.
@@ -741,8 +740,8 @@ la privaziun da l'incarica surdada e l'annullaziun anticipada dal contract;
 
 b)
 
-imponer in chasti convenziunal ch'è previs en ils documents da publicaziun u en in contract da fin a 10 pertschient
-da la summa d'offerta verifitgada;
+imponer in chasti convenziunal ch'è previs en ils documents da publicaziun u en in contract da fin a 10 % da la
+summa d'offerta verifitgada;
 
 c)
 
@@ -774,18 +773,19 @@ departament ch'è responsabel per l'execuziun da questa lescha.
 2 En il sectur betg cumpiglià da contracts internaziunals ston tut las incaricas che vegnan surdadas en la procedura
 
 directa e selectiva sco er en la procedura d'invit vegnir communitgadas al departament ch'è responsabel per l'execuziun.
-Medemamain ston vegnir communitgadas tut las incaricas ch'èn vegnidas surdadas cun la procedura directa, da las
-qualas la summa da surdada surpassa 50 000 francs u las qualas èn vegnidas surdadas pervi d'ina regulaziun
+Medemamain ston vegnir annunziadas tut las incumbensas ch'èn vegnidas surdadas en la procedura directa, da las
+qualas la summa da surdada surpassa 50'000 francs u las qualas èn vegnidas surdadas pervia d'ina regulaziun
 excepziunala.
+
 3 Questa statistica cuntegna almain las sequentas indicaziuns:
 
 a)
 
-il num e l'adressa da l'incumbensader;
+num ed adressa da l'incumbensader:
 
 b)
 
-l'object e la dimensiun da l'incarica;
+object e la dimensiun da l'incarica;
 
 c)
 
@@ -797,7 +797,7 @@ tip da procedura tschernì;
 
 e)
 
-il num, l'adressa e l'origin da l'offerent resguardà;
+num, adressa ed origin da l'offerent resguardà;
 
 f)
 
@@ -829,25 +829,25 @@ Art.
 
 Aboliziun dal dretg vertent
 
-1 Abolidas vegnan:
+1 Abolids vegnan:
 
 a)
 
-la lescha da submissiun dals 7 da zercladur 1998 7 ;
+la lescha da submissiun dals 7 da zercladur 1998 8 ;
 
 b)
 
 las cifras 2 fin 5 dal conclus da participaziun dal chantun Grischun a la cunvegna interchantunala davart las
-acquisiziuns publicas dals 25 da november 1994 8 .
+acquisiziuns publicas dals 25 da november 1994 9 .
 
-2 Sche decrets vertents rinvieschan a disposiziuns che stattan en cuntradicziun cun questa lescha u cun las disposiziuns
+2 Sche decrets vertents renvieschan a disposiziuns che stattan en cuntradicziun cun questa lescha u cun las
 
-executivas correspundentas, vegnan applitgadas las disposiziuns da questa lescha.
+disposiziuns executivas correspundentas, vegnan applitgadas las disposiziuns da questa lescha.
 Art.
 
 37
 
-Dretg transitori
+Dretg transitoric
 
 Tut las incaricas ch'èn gia vegnidas publitgadas u ch'èn gia vegnidas suttamessas als offerents per far offertas il mument
 da l'entrada en vigur da questa lescha vegnan tractadas tenor il dretg d'enfin uss.
@@ -858,7 +858,7 @@ Art.
 Referendum ed entrada en vigur
 
 1 Questa lescha è suttamessa al referendum facultativ.
-2 La regenza fixescha il termin da l'entrada en vigur da questa lescha 9 .
+2 La regenza fixescha il termin da l'entrada en vigur 10 da questa lescha.
 
 annotaziun finala
 1
@@ -887,13 +887,18 @@ DG 320.000
 
 7
 
-CUL 1998, 4081
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3324; entrà en vigur il
+1. da schaner 2007
 
 8
 
-DG 803.400
+CUL 1998, 4081
 
 9
 
-Il termin da referendum è scadì ils 19 da matg senza ch'i saja vegnì profità da quel. Messa en vigur cun CR dals 25 da
+DG 804.400
+
+10
+
+il termin da referendum è scadì ils 7 da december 2005 senza esser vegnì duvrà; Messa en vigur cun CR dals 25 da
 matg 2004 per il 1. da fanadur 2004.
