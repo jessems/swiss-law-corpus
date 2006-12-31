@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "215.313"
 title: "Verordnung über die Führung des Grundbuchs mit elektronischer Datenverarbeitung"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/111164/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/111166/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20703"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ BGS 211.1
 2)
 
 1
-1. 1. 1999 - 9
+2. A. – 1. 1. 2007 – 0
 
 215.313
 §2
@@ -66,51 +66,61 @@ Die Personendaten, die in jedem Fall mindestens in den Anmeldungsbelegen enthalt
 §4
 Datenbezug
 1
-Das Grundbuchamt kann auf dem Weg der elektronischen Übermittlung
-Daten von andern Informationssystemen beziehen.
+Das Grundbuch- und Vermessungsamt1) kann auf dem Weg der elektronischen Übermittlung Daten von andern Informationssystemen beziehen.
 2
 Der Datenbezug darf nur in dem von der Grundbuchverordnung vorgesehenen Rahmen und unter Berücksichtigung der Bestimmungen der Datenschutzgesetzgebung erfolgen.
 §5
 Datenzugriff
 1
-Das Grundbuchamt gewährt der amtlichen Vermessung direkten Zugriff
-auf Daten des EDV-Grundbuchs in dem von der Grundbuchverordnung vorgesehenen Rahmen.
+Das Grundbuch- und Vermessungsamt1) gewährt der amtlichen Vermessung direkten Zugriff auf Daten des EDV-Grundbuchs in dem von der Grundbuchverordnung vorgesehenen Rahmen.
 2
-Der Regierungsrat entscheidet unter Vorbehalt der Genehmigung durch
-den Bund über weitere direkte oder indirekte Zugriffe auf Daten des EDVGrundbuchs nach Anhörung des Grundbuchamts und unter Berücksichtigung
-der Bestimmungen der Datenschutzgesetzgebung.
+Das Grundbuch- und Vermessungsamt bewilligt im Einzelfall den
+Zugriff auf Grundbuchdaten im Abrufverfahren nach Art. 111m GBV und
+regelt die Einzelheiten nach den Vorgaben des eidgenössischen Amtes für
+Grundbuch- und Bodenrecht.
+
+1)
+2)
+
+2
+
+Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 771); in Kraft am 1. Jan. 2007.
+Fassung gemäss Änderung vom 19. Dez. 2006 (GS 28, 951); in Kraft am 23. Dez. 2006.
+
+215.313
 §6
 Datensicherheit und Datenschutz
 1
 Für die Datensicherheit und den Datenschutz sind die vom Regierungsrat genehmigten Konzepte massgebend.
 2
-Im übrigen gelten die Bestimmungen der Datenschutzgesetzgebung.
-2
-
-215.313
+Im Übrigen gelten die Bestimmungen der Datenschutzgesetzgebung.
 §7
 Systemänderungen
-Das Grundbuchamt meldet wesentliche Änderungen des EDV-Grundbuch-Systems dem eidgenössischen Amt für Grundbuch- und Bodenrecht.
+Das Grundbuch- und Vermessungsamt1) meldet wesentliche Änderungen
+des EDV-Grundbuch-Systems dem eidgenössischen Amt für Grundbuch- und
+Bodenrecht.
 §8
 Übertragung der Verifikationspflicht
-Die Direktion des Innern1) kann die Pflicht des Grundbuchverwalters oder
-der Grundbuchverwalterin zur Verifikation der Grundbucheintragungen geeigneten Mitarbeitern oder Mitarbeiterinnen des Grundbuchamts übertragen.
+Die Direktion des Innern2) kann die Pflicht des Grundbuchverwalters oder
+der Grundbuchverwalterin zur Verifikation der Grundbucheintragungen geeigneten Mitarbeitern oder Mitarbeiterinnen des Grundbuch- und Vermessungsamtes1) übertragen.
 §9
 Inkrafttreten
 1
-Diese Verordnung tritt nach ihrer Genehmigung durch den Bund2) auf
-den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft3).
+Diese Verordnung tritt nach ihrer Genehmigung durch den Bund3) auf
+den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft4).
 2
 Das EDV-Grundbuch wird mit Inkrafttreten dieser Verordnung eingeführt.
 3
 Die ab 1. Januar 1995 zur Eintragung angemeldeten Grundbuchgeschäfte können im EDV-Grundbuch vollzogen werden.
 
-Fassung gemäss Änderung vom 22. Dezember 1998 (GS 26, 191)
-Vom Bund genehmigt am 11. Dezember 1995
+Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 771); in Kraft am 1. Jan. 2007.
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191)
 3)
-Inkrafttreten gemäss RRB vom 19. Dezember 1995 am 1. Januar 1996
+Vom Bund genehmigt am 11. Dez. 1995
+4)
+Inkrafttreten gemäss RRB vom 19. Dez. 1995 am 1. Jan. 1996
 1)
 2)
 
 3
-1. 1. 1999 - 9
+2. A. – 1. 1. 2007 – 0
