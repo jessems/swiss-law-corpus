@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "I 4 35.04"
 title: "Règlement concernant l'encouragement à la construction de logements à caractère social"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/174616/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/174619/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31346"
 format: "pdf"
 ---
 
 Règlement concernant l'encouragement à la
 construction de logements à caractère social
+(RECL)
 
 I 4 35.04
 
@@ -29,12 +30,12 @@ Les baux conclus avec un chef de famille nombreuse prennent fin de plein droit l
 l'AF et de l'OE.
 Art. 2 Déclaration annuelle pour famille nombreuse
 1 Les preneurs de baux chefs de famille nombreuse doivent, avant le 1 er décembre de chaque année, indiquer par écrit au département des constructions et des technologies de
-l'information (ci-après : département), les noms, prénoms, âge et nationalité de toutes les personnes qui ont composé pendant l'année en cours et composent, au moment de la
+l'information(3) (ci-après : département), les noms, prénoms, âge et nationalité de toutes les personnes qui ont composé pendant l'année en cours et composent, au moment de la
 déclaration, le groupe familial.
 2 Le groupe familial des preneurs, qui ne se conforment pas à l'alinéa 1, n'est plus réputé nombreux au sens de l'AF et de l'OE.
 Art. 3 Etat du revenu et de la fortune des locataires
 Les preneurs de baux doivent, avant le 1 er décembre de chaque année :
-a) indiquer par écrit au département le montant de leur revenu brut, ainsi que celui de leur épouse et de chacun de leurs enfants;
+a) indiquer par écrit au département le montant de leur revenu brut, ainsi que celui de leur conjoint ou partenaire enregistré et de chacun de leurs enfants; (4)
 b) remettre au département une déclaration autorisant ce dernier à recueillir tous renseignements utiles et à prendre connaissance de tous documents nécessaires auprès du
 département des finances(2) (contributions cantonales et impôt de défense nationale).
 
@@ -96,9 +97,9 @@ Art. 11 Baux
 Est érigée en restriction de la propriété fondée sur le droit public au sens des articles 6 de la loi du 14 janvier 1961 et 962 du code civil, la défense faite au propriétaire du bâtiment de
 donner à bail des logements assujettis à l'AF et à l'OE :
 a) à des personnes ne remplissant pas les conditions énoncées dans l'AF et l'OE;
+
 b) à des conditions contraires à l'AF et à l'OE.
 Art. 12 Entretien
-
 Est également érigée en restriction de droit public, au sens des articles 6 de la loi du 14 janvier 1961 et 962 du code civil, l'obligation faite au propriétaire de maintenir l'immeuble admis
 au bénéfice de l'AF et de l'OE en parfait état d'entretien.
 Art. 13 Durée
@@ -170,7 +171,7 @@ Intitulé
 
 I 4 35.04
 
-R concernant l'encouragement à la construction de logements à caractère social
+R concernant l’encouragement à la construction de logements à caractère social
 
 Date d'adoption
 
@@ -182,12 +183,18 @@ Entrée en vigueur
 
 27.02.1974
 22.12.1993
+28.02.2006
+01.11.2006
 
 07.03.1974
 01.01.1994
+28.02.2006
+01.01.2007
 
 a. approuvé par le Conseil fédéral
 le 02.06.1961
 Modifications :
 1. n.t. : dénomination du département (2/1)
 2. n.t. : dénomination du département (3/b, 10)
+3. n.t. : rectification selon 7C/1, B 2 05 (2)
+4. n.t. : 3/a
