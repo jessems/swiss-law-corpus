@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "120.100"
 title: "Gesetz über die Wahlen und Abstimmungen"
 lang: "de"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/83392/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/83393/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16883"
 format: "pdf"
 ---
@@ -1001,21 +1001,22 @@ Die Hinderung und Störung von Wahlen und Abstimmungen und andere Vergehen gegen
 geahndet.
 § 56
 
+58
+
 2. Kantonales Strafrecht
 
 Das planmässige Einsammeln, Ausfüllen oder Abändern von Wahlzetteln und
-das Verteilen so ausgefüllter oder abgeänderter Wahlzettel wird mit Haft oder
-Busse bestraft.
+das Verteilen so ausgefüllter oder abgeänderter Wahlzettel wird mit Busse bestraft.
 
 10. Schlussbestimmungen
 § 57
 
-58
+59
 
 1. Abänderung bisherigen Rechts
 
 Das Gesetz vom 29. Oktober 1969 über die Organisation der Gemeinden und
-59
+60
 Bezirke wird wie folgt geändert:
 
 § 18
@@ -1056,10 +1057,10 @@ sechs Monate vor den allgemeinen Erneuerungswahlen eintritt.
 2. Aufhebung früheren Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse aufgehoben, namentlich:
-a) die Abstimmungsverordnung vom 27. Juni 1922 mit allen seitherigen Ab60
+a) die Abstimmungsverordnung vom 27. Juni 1922 mit allen seitherigen Ab61
 änderungen,
 b) der Regierungsratsbeschluss vom 17. März 1934 betreffend den Ausschluss
-61
+62
 vom Stimmrecht gemäss § 70 Buchstabe h der Kantonsverfassung.
 § 59
 
@@ -1068,7 +1069,7 @@ vom Stimmrecht gemäss § 70 Buchstabe h der Kantonsverfassung.
 1
 
 Dieses Gesetz wird der Volksabstimmung unterbreitet.
-Es wird im Amtsblatt veröffentlicht und nach dem vom Regierungsrat verfüg62
+Es wird im Amtsblatt veröffentlicht und nach dem vom Regierungsrat verfüg63
 ten Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat erlässt die zum Vollzug erforderlichen Vorschriften.
@@ -1077,7 +1078,7 @@ Der Regierungsrat erlässt die zum Vollzug erforderlichen Vorschriften.
 1
 
 GS 15-797 mit Änderungen vom 6. Juni 1974 (GS 16-472), vom 27. Januar 1993 (GS 18335), vom 16. September 1998 (GS 19-323), vom 10. Februar 1999 (GS 19-358), vom 25. Mai
-2005 (GS 21-25) und vom 23. November 2005 (GS 21-39).
+2005 (GS 21-25), vom 23. November 2005 (GS 21-39) und vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61i).
 2
 Angenommen in der Volksabstimmung vom 6. Juni 1971 mit 7 152 Ja gegen 3 973 Nein (Abl
 1971 526). Änderungen vom 27. Januar 1993 angenommen in der Volksabstimmung vom 6. Juni
@@ -1092,17 +1093,19 @@ Aufgehoben am 10. Februar 1999.
 5
 6
 7
-8
 
 Fassung vom 27 Januar 1993.
 Fassung vom 10. Februar 1999.
 Fassung vom 10. Februar 1999.
 Fassung vom 10. Februar 1999.
-Aufgehoben am 27. Januar 1993.
 
 16
 
 120.100
+8
+
+Aufgehoben am 27. Januar 1993.
+
 9
 
 Abs. 1 Fassung vom 10. Februar 1999; Abs. 3 Fassung vom 27 Januar 1993 und Abs. 4 Fassung vom 23. November 2005.
@@ -1148,12 +1151,11 @@ Abs. 1 Fassung vom 27. Januar 1993.
 
 Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 23. November 2005; bisheriger Abs. 3
 wird zu Abs. 2.
+29
 Abs. 1 Fassung vom 27. Januar 1993; Abs 2 Fassung vom und Abs. 3 aufgehoben am 10.
 Februar 1999.
 30
 Abs. 1, 2 und 3 Fassung vom 10. Februar 1999. Abs. 4 neu eingefügt am 23. November 2006.
-29
-
 31
 
 Fassung vom 10. Februar 1999.
@@ -1190,7 +1192,6 @@ Neu eingefügt am 10. Februar 1999.
 47
 48
 49
-50
 
 Fassung vom 10. Februar 1999.
 Abs. 2 Fassung vom 10. Februar 1999.
@@ -1202,13 +1203,13 @@ Neu eingefügt am 23. November 2005.
 Fassung vom 10. Februar 1999.
 Überschrift Fassung vom 27. Januar 1993 und Abs. 1 Fassung vom 10. Februar 1999.
 Neu eingefügt am 27. Januar 1993.
-Fassung vom 27. Januar 1993.
 
 SRSZ 1.2.2007
 
 17
 
 120.100
+50
 51
 52
 53
@@ -1220,7 +1221,9 @@ SRSZ 1.2.2007
 59
 60
 61
+62
 
+Fassung vom 27. Januar 1993.
 Bst. d am 27. Januar 1993 aufgehoben; Abs. 2 neu eingefügt am 10. Februar 1999.
 Neu eingefügt am 25. Mai 2005.
 Neu eingefügt am 25. Mai 2005.
@@ -1228,15 +1231,17 @@ Fassung vom 6. Juni 1974.
 Abs. 1 und 4 Fassung vom 6. Juni 1974; Abs. 2 und 3 Fassung vom 23. November 2005.
 Abs. 1 Fassung vom 6. Juni 1974 und Abs. 2 Fassung vom 16. September 1998.
 Neu eingefügt am 27. Januar 1993.
+Fassung vom 15. Februar 2006.
 Fassung vom 10. Februar 1999.
 SRSZ 152.100.
 GS 10-30.
 GS 11-241.
 
-62
+63
 
 1. Juli 1971 (GS 15-807); Änderungen vom 10. Februar 1999 am 1. Januar 2000 (Abl 1999
-1580), vom 25. Mai 2005 am 1. Januar 2006 (Abl 2005 2075) und vom 23. November 2005 am
-1. April 2006 (Abl 2006 466) in Kraft gesetzt.
+1580), vom 25. Mai 2005 am 1. Januar 2006 (Abl 2005 2075), vom 23. November 2005 am 1.
+April 2006 (Abl 2006 466) und vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090) in
+Kraft gesetzt.
 
 18
