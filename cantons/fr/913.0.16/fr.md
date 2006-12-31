@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "913.0.16"
 title: "Beschluss über die Unterstützung des Nutz- und Schlachtviehabsatzes"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/26661/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/26663/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5807"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ du 29 novembre 1994
 
 relatif au soutien à l’écoulement du bétail de rente et de
 boucherie 1)
-1) Prorogé jusqu’au 31.12.2006 par ordonnance du 16.12.2003.
+1) Prorogé jusqu’au 28.2.2007 par ordonnance du 12.12.2006.
 
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 16 mai 1961 sur l’amélioration des espèces bovine, chevaline
