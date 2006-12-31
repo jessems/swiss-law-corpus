@@ -4,8 +4,8 @@ sr: "172.220.111.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/424"
 title: "Ordonnance du DDPS du 21 juin 2005 régissant l'évaluation des fonctions particulières du DDPS (Ordonnance sur l'évaluation des fonctions du DDPS)"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/424/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-424-20050701-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/424/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-424-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ particulières du DDPS
 172.220.111.343.1
 
 (Ordonnance sur l’évaluation des fonctions du DDPS)
-du 21 juin 2005 (Etat le 28 juin 2005)
+du 21 juin 2005 (Etat le 19 décembre 2006)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports (DDPS),
@@ -31,7 +31,7 @@ Objet
 1 La présente ordonnance règle l’affectation des fonctions particulières du DDPS à
 
 une classe de salaire (cs) selon l’art. 36 OPers.
-2 L’évaluation des fonctions figure dans les annexes 1 à 10.
+2 L’évaluation des fonctions figure dans les annexes 1 à 11.2
 
 Art. 2
 
@@ -65,6 +65,8 @@ condition est réputée remplie dès lors que la formation ou la formation conti
 RO 2005 2481
 1
 RS 172.220.111.3
+2
+Nouvelle teneur selon le ch. I de l'O du DDPS du 13 déc. 2006 (RO 2006 5275).
 
 1
 
@@ -82,14 +84,14 @@ Art. 3
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 14 novembre 2001 régissant l’évaluation des fonctions particulières du DDPS2 est abrogée.
+L’ordonnance du 14 novembre 2001 régissant l’évaluation des fonctions particulières du DDPS3 est abrogée.
 Art. 4
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2005.
 
-2
+3
 
 2
 
@@ -167,7 +169,7 @@ particulièrement difficiles.
 Evaluation des fonctions du DDPS
 
 172.220.111.343.1
-Annexe 3
+Annexe 34
 (art. 1)
 
 Militaire de carrière
@@ -185,7 +187,10 @@ Officier de carrière
 
 Les candidats officiers de carrière titulaires d’une maturité fédérale
 ou cantonale durant les études sanctionnées par un diplôme de
-bachelor de l’Académie militaire à l’EPF de Zurich (ACAMIL).
+bachelor de l’Académie militaire à l’EPF de Zurich (ACAMIL),
+ou titulaires d’un certificat de fin d’apprentissage d’une durée de
+trois ans au moins, pour la durée de la formation de base d’officier
+de carrière à l’Ecole militaire 1.
 2
 
 Officier de carrière
@@ -197,29 +202,19 @@ durant le stage sanctionné par un diplôme de l’Académie militaire à
 l’EPF de Zurich (ACAMIL).
 3
 
-Officier de carrière (officier-instructeur/trice)
-
-22
-
-Les officiers de carrière titulaires d’une formation de base
-complète en tant qu’officier-instructeur qui sont engagés en qualité
-de commandant de compagnie (cdt cp), d’officier de carrière d’unité
-(of carr U) ou d’instructeur spécialiste.
-(groupe d’engagement 1)
-4
-
 Officier de carrière
 
 22
 
 Les officiers de carrière titulaires d’une formation de base
 complète à l’ACAMIL (études sanctionnées par un diplôme
-de bachelor, stage sanctionné par un diplôme) qui sont engagés en
-qualité d’officier de carrière d’unité (of carr U) dans les écoles et
-les cours, de chef de classe dans des écoles de cadres et des écoles
-spécialisées ou d’officier de carrière de la musique.
+de bachelor, stage sanctionné par un diplôme), ou titulaires d’un
+diplôme d’une Ecole militaire 1 qui sont engagés en qualité
+d’officier de carrière d’unité (of carr U) dans les écoles et les cours,
+de chef de classe dans des écoles de cadres et des écoles spécialisées
+ou d’officier de carrière de la musique.
 (groupe d’engagement 1)
-5
+4
 
 Officier de carrière
 
@@ -227,20 +222,7 @@ Officier de carrière
 
 Les officiers de carrière de la musique qui sont engagés en qualité
 de chef des engagements/de l’instruction de la musique militaire.
-
 5
-
-172.220.111.343.1
-
-Personnel de la Confédération
-
-Chiffre
-
-Fonction, critères d’évaluation
-
-cs
-
-6
 
 Officier de carrière
 
@@ -248,14 +230,31 @@ Officier de carrière
 
 Les officiers de carrière titulaires d’une formation de base complète
 à l’ACAMIL (études sanctionnées par un diplôme de bachelor, stage
-sanctionné par un diplôme) qui sont engagés en qualité d’of carr U
-dans les écoles et les cours, d’of carr dans des états-majors d’essai ou
-de chef de classe dans des écoles de cadres et des écoles spécialisées
-ou dans des fonctions d’état-major dans des domaines militaires
-centraux, de telle sorte qu’il soit fait recours de manière large et
-diversifiée à toute l’étendue de leur formation.
+sanctionné par un diplôme), ou titulaires d’un diplôme d’une Ecole
+militaire 2 qui sont engagés en qualité d’of carr U dans les écoles et
+
+4
+
+Nouvelle teneur selon le ch. II de l'O du DDPS du 13 déc. 2006 (RO 2006 5275).
+
+5
+
+172.220.111.343.1
+
+Chiffre
+
+Personnel de la Confédération
+
+Fonction, critères d’évaluation
+
+cs
+
+les cours ou de chef de classe dans des écoles de cadres et des écoles
+spécialisées ou dans des fonctions équivalentes, de telle sorte qu’il
+soit fait recours de manière large et diversifiée à toute l’étendue de
+leur formation.
 (groupe d’engagement 2)
-7
+6
 
 Officier de carrière
 
@@ -263,34 +262,50 @@ Officier de carrière
 
 Les officiers de carrière titulaires d’une formation de base complète
 à l’ACAMIL (études sanctionnées par un diplôme de bachelor, stage
-sanctionné par un diplôme) qui ont achevé avec succès le stage
-d’instruction complémentaire I (stage instr compl I) et qui sont
-engagés en qualité de commandant d’école remplaçant (cdt d’école
-rempl), de cdt rempl du Centre de recrutement, ou de chef de classe
-dans le commandement pour la Formation supérieure des cadres de
-l’armée (FSCA), ou qui exercent une fonction équivalente au sein
-d’états-majors.
+sanctionné par un diplôme), ou titulaires d’un diplôme d’une Ecole
+militaire 2, qui ont achevé avec succès le stage d’instruction complémentaire I (stage instr compl I) et qui sont engagés en qualité de
+commandant d’école remplaçant (cdt d’école rempl) ou de chef de
+classe dans le commandement pour la Formation supérieure des
+cadres de l’armée (FSCA), ou qui exercent une fonction équivalente.
 (groupe d’engagement 3)
+7
+
+Officier de carrière
+
+28
+
+Les officiers de carrière généralement titulaires d’une formation de
+base à l’ACAMIL (études sanctionnées par un diplôme de bachelor,
+stage sanctionné par un diplôme) qui ont achevé avec succès le
+stage d’instruction complémentaire II (stage instr compl II) et qui
+sont engagés en qualité de commandant d’école dans une petite
+école ou qui exercent une fonction équivalente.
+(groupe d’engagement 3+)
 8
 
 Officier de carrière
-Les officiers de carrière titulaires d’une formation de base complète
-à l’ACAMIL (études sanctionnées par un diplôme de bachelor, stage
-sanctionné par un diplôme) qui ont achevé avec succès le stage
-d’instruction complémentaire II et qui sont engagés en qualité de
-commandant rempl ESCA, de commandant d’école dans une petite
-école, de cdt du Centre de compétences de la musique militaire
-(CC mus mil), de cdt de l’organe de coordination rég ter 2, de cdt du
-Centre d’instruction des troupes mécanisées (CIM), de cdt de la
-place d’armes de Berne, de cdt du Centre d’instruction de l’artillerie
-est (CIA) ou de cdt du Centre de compétences de l’instruction à la
-conduite de l’armée (ICA), ou qui exercent une fonction équivalente
-au sein d’états-majors.
-(groupe d’engagement 3+)
+
+29
+
+Les officiers de carrière généralement titulaires d’une formation de
+base à l’ACAMIL (études sanctionnées par un diplôme de bachelor,
+stage sanctionné par un diplôme) qui ont achevé avec succès le
+stage instr compl II et qui sont engagés en qualité de cdt d’école ou
+d’attachés de défense ou qui exercent une fonction équivalente.
+(groupe d’engagement 4)
+9
+
+Officier de carrière
+Les officiers de carrière généralement titulaires d’une formation de
+base à l’ACAMIL (études sanctionnées par un diplôme de bachelor,
+stage sanctionné par un diplôme) qui ont achevé avec succès le stage
+instr compl II et qui sont engagés en qualité de cdt rempl de stage de
+formation d’application (FOAP) ou qui exercent une fonction équivalente.
+(groupe d’engagement 5)
 
 6
 
-28
+30
 
 Evaluation des fonctions du DDPS
 
@@ -302,56 +317,19 @@ Fonction, critères d’évaluation
 
 cs
 
-9
-
-Officier de carrière
-
-29
-
-Les officiers de carrière titulaires d’une formation de base complète
-à l’ACAMIL (études sanctionnées par un diplôme de bachelor, stage
-sanctionné par un diplôme) qui ont achevé avec succès le stage
-d’instruction complémentaire II et qui sont engagés en qualité de cdt
-d’école, de cdt d’un Centre de recrutement, de cdt de stage de
-formation pour les sous-officiers supérieurs, de cdt du Centre de
-compétences du service vétérinaire de l’armée, de cdt de stages de
-formation à l’ACAMIL, de cdt de stages de formation de troupes,
-d’état-major ou techniques, de cdt de simulateur de commandement,
-de cdt de l’organe de coordination rég ter (1, 3 et 4), de cdt CIA
-ouest/cdt de place d’armes, de cdt de la place d’armes de Thoune
-attaché de défense, ou qui exercent une fonction équivalente au sein
-d’états-majors.
-(groupe d’engagement 4)
 10
-
-Officier de carrière
-
-30
-
-Les officiers de carrière titulaires d’une formation de base complète
-à l’ACAMIL (études sanctionnées par un diplôme de bachelor, stage
-sanctionné par un diplôme) qui ont achevé avec succès le stage
-d’instruction complémentaire II et qui sont engagés en qualité de cdt
-rempl de stage de formation d’application (FOAP), de cdt du Centre
-d’instruction des Forces terrestres, de cdt du CC du service alpin de
-l’armée de cdt du cdmt des grenadiers, ou qui exercent une fonction
-équivalente au sein d’états-majors.
-(groupe d’engagement 5)
-11
 
 Officier de carrière
 
 31
 
-Les officiers de carrière titulaires d’une formation de base complète
-à l’ACAMIL (études sanctionnées par un diplôme de bachelor, stage
-sanctionné par un diplôme) qui ont achevé avec succès le stage
-d’instruction complémentaire II et qui sont engagés en qualité de cdt
-rempl d’instruction/d’état-major, de cdt de Centres de compétences
-SWISSINT et ABC, ou de cdt de l’Ecole des sous-officiers de
-carrière, ou qui exercent une fonction équivalente au sein d’étatsmajors.
+Les officiers de carrière généralement titulaires d’une formation de
+base complète à l’ACAMIL (études sanctionnées par un diplôme de
+bachelor, stage sanctionné par un diplôme) qui ont achevé avec
+succès le stage instr compl II et qui sont engagés en qualité de directeur adjoint à l’ACAMIL, de cdt des Centres de compétences
+SWISSINT et ABC ou de cdt de l’Ecole des sous-officiers de carrière, ou qui exercent une fonction équivalente.
 (groupe d’engagement 5)
-12
+11
 
 Sous-officier de carrière
 
@@ -359,8 +337,43 @@ Sous-officier de carrière
 
 Les candidats sous-officiers de carrière titulaires d’un certificat de
 fin d’apprentissage d’une durée de trois ans au moins ou d’une
-formation équivalente, qui revêtent le grade d’un sous-officier supérieur pour la durée de la formation de base de sous-officier de
-carrière.
+formation équivalente qui revêtent le grade d’un sous-officier pour
+la durée de la formation de base de sous-officier de carrière.
+12
+
+Sous-officier de carrière
+
+15
+
+Les sous-officiers de carrière titulaires d’une formation de base
+complète à l’Ecole des sous-officiers de carrière de l’armée qui sont
+engagés en qualité d’instructeur spécialiste dans les écoles, les stages
+ou les cours, ou qui exercent une fonction équivalente.
+(groupe d’engagement 1)
+13
+
+Sous-officier de carrière
+
+19
+
+Les sous-officiers de carrière titulaires d’une formation de base
+complète qui sont engagés de telle sorte qu’il est fait recours de
+manière large et diversifiée à toute l’étendue de leur formation, en
+qualité d’instructeur spécialiste, de maître de conduite de l’armée,
+de chef des services/CT ou de directeur SF Organisation FSCA, ou
+qui exercent une fonction équivalente.
+(groupe d’engagement 2)
+14
+
+Sous-officier de carrière
+
+20
+
+Les sous-officiers de carrière titulaires d’une formation de base
+complète qui exercent une fonction comprenant une responsabilité
+importante sur le plan de la spécialisation et de l’instruction.
+(groupe d’engagement 2+)
+
 7
 
 172.220.111.343.1
@@ -373,95 +386,45 @@ Fonction, critères d’évaluation
 
 cs
 
-13
-
-Sous-officier de carrière
-
 15
-
-Les sous-officiers de carrière titulaires d’une formation de base
-complète à l’Ecole des sous-officiers de carrière de l’armée qui
-sont engagés en qualité d’instructeur spécialiste dans les écoles,
-les stages ou les cours, ou qui exercent une fonction équivalente
-au sein d’états-majors.
-(groupe d’engagement 1).
-14
-
-Sous-officier de carrière
-
-19
-
-Les sous-officiers de carrière qui sont engagés de telle sorte qu’il est
-fait recours de manière large et diversifiée à toute l’étendue de leur
-formation, en qualité d’instructeur spécialiste ou d’instructeur
-d’appui, d’administrateur d’école, de maître de conduite de l’armée,
-de chef des services/CT/moniteur de sport militaire dans les écoles,
-les cours et les stages, de directeur SF Organisation ISC ou de sousofficier de carrière de place d’armes.
-(groupe d’engagement 2)
-15
-
-Sous-officier de carrière
-
-20
-
-Les sous-officiers de carrière qui exercent une fonction comprenant
-une responsabilité importante sur le plan de la spécialisation et de
-l’instruction.
-(groupe d’engagement 2+)
-16
 
 Sous-officier de carrière
 
 21
 
 Les sous-officiers de carrière qui ont achevé avec succès le stage
-d’instruction complémentaire I (stage instr compl I) et qui sont
-engagés en qualité de chef d’un domaine spécialisé, de chef de classe
-dans des écoles de cadres ou de moniteur de sport militaire/sport
-d’élite, ou qui exercent une fonction équivalente au sein d’étatsmajors.
-(groupe d’engagement 3).
+instr compl I et qui sont engagés en qualité de chef d’un domaine
+spécialisé ou de chef de classe dans des écoles de cadres, ou qui
+exercent une fonction équivalente.
+(groupe d’engagement 3)
+16
+
+Sous-officier de carrière
+
+22
+
+Les sous-officiers de carrière qui ont achevé avec succès le stage
+instr compl II et qui sont engagés en qualité de chef de classe dans
+l’Ecole de sous-officiers de carrière de l’armée (ESCA), d’aide de
+cdmt de cdt d’école ou de chef d’instruction spécialisée, ou qui
+exercent une fonction équivalente.
+(groupe d’engagement 4)
 17
 
 Sous-officier de carrière
 Les sous-officiers de carrière qui ont achevé avec succès le stage
-d’instruction complémentaire II et qui sont engagés en qualité de
-chef de classe dans l’Ecole de sous-officiers de carrière de l’armée
-(ESCA), d’aide de cdmt de cdt d’école ou de directeur de stage ICA.
-(groupe d’engagement 4)
+instr compl II et qui sont engagés en qualité d’aide de cdmt niveau
+D, composantes de l’armée, BLA, FSCA, de chef de l’instruction,
+de cdt FOAP ou de directeur de stage à l’ESCA.
+(groupe d’engagement 5)
 
 8
 
-22
+23
 
 Evaluation des fonctions du DDPS
 
 172.220.111.343.1
-
-Chiffre
-
-Fonction, critères d’évaluation
-
-cs
-
-18
-
-Sous-officier de carrière
-
-23
-
-Les sous-officiers de carrière qui ont achevé avec succès le stage
-d’instruction complémentaire II et qui sont engagés en qualité d’aide
-de cdmt niveau D, composantes de l’armée, BLA, instruction
-supérieure des cadres, de chef de l’instruction, de cdt FOAP ou de
-directeur de stage à l’ESCA.
-(groupe d’engagement 5)
-
-9
-
-172.220.111.343.1
-
-Personnel de la Confédération
-
 Annexe 4
 (art. 1)
 
@@ -530,16 +493,17 @@ U qui sont engagés en qualité d’officier dans des états-majors.
 7
 
 Officier contractuel
-Les officiers contractuels titulaires d’une formation complète
-de cdt U qui sont engagés dans cette fonction.
-
-10
 
 16
 
-Evaluation des fonctions du DDPS
+Les officiers contractuels titulaires d’une formation complète
+de cdt U qui sont engagés dans cette fonction.
+
+9
 
 172.220.111.343.1
+
+Personnel de la Confédération
 
 Chiffre
 
@@ -559,13 +523,12 @@ la juridiction militaire, en particulier dans le domaine du code pénal
 militaire, de la loi fédérale sur la circulation routière et en cas de
 violation du droit international humanitaire.
 
-11
+10
+
+Evaluation des fonctions du DDPS
 
 172.220.111.343.1
-
-Personnel de la Confédération
-
-Annexe 5
+Annexe 55
 (art. 1)
 
 Personnel volant des Forces aériennes
@@ -581,41 +544,90 @@ Pilote militaire de carrière
 
 15
 
-Les candidats pilotes durant l’instruction à l’Ecole de pilotes
-des Forces aériennes.
+Les candidats pilotes militaires de carrière durant l’instruction
+de base en qualité de pilote militaire de carrière.
 2
-
-Pilote militaire de carrière
-
-17
-
-Les pilotes militaires de carrière durant l’instruction à l’Ecole
-de pilotes militaires de carrière.
-3
 
 Pilote militaire de carrière
 
 24
 
-Les pilotes militaires de carrière titulaires d’une formation de base
-complète qui sont engagés en qualité de pilote militaire de carrière.
-4
+Les pilotes militaires de carrière qui sont engagés en qualité de pilote
+ou de moniteur de vol, ou qui exercent une fonction équivalente.
+3
 
-Commandant d’escadrille
+Pilote militaire de carrière
 
 25
 
-Les pilotes militaires de carrière qui commandent une escadrille.
+Les pilotes militaires de carrière ayant des responsabilités de commandement accrues qui sont engagés en qualité de commandant
+d’escadrille ou qui exercent une fonction équivalente.
+4
+
+Pilote militaire de carrière
+
+26
+
+Les pilotes militaires de carrière ayant des responsabilités de commandement supérieures ou des responsabilités techniques autonomes
+qui sont engagés en qualité de commandant d’escadre ou de chef
+d’un service spécialisé, ou qui exercent une fonction équivalente.
 5
+
+Pilote militaire de carrière
+
+27
+
+Les pilotes militaires de carrière ayant des responsabilités de commandement supérieures et des compétences étendues qui sont engagés en qualité de commandant de stage de formation pour le choix
+des pilotes/instruction de base aéronautique ou de cdt du service de
+transport aérien de la Confédération, ou qui exercent une fonction
+équivalente.
+6
+
+Pilote militaire de carrière
+
+28
+
+Les pilotes militaires de carrière ayant des responsabilités de commandement et des responsabilités techniques supérieures, ainsi que
+des compétences étendues, qui sont engagés en qualité de chef du
+corps de l’aviation de carrière des Forces aériennes, de chef de la
+défense aérienne, de chef de la reconnaissance aérienne ou de chef
+du transport aérien, ou qui exercent une fonction équivalente.
+
+5
+
+Nouvelle teneur selon le ch. II de l'O du DDPS du 13 déc. 2006 (RO 2006 5275).
+
+11
+
+172.220.111.343.1
+
+Personnel de la Confédération
+
+Chiffre
+
+Fonction, critères d’évaluation
+
+cs
+
+7
+
+Pilote militaire de carrière
+
+29
+
+Les pilotes militaires de carrière ayant des responsabilités de commandement et des responsabilités techniques supérieures ainsi que
+des compétences étendues, et ayant un nombre important de personnes directement subordonnées, qui sont engagés en qualité de commandant de l’Ecole de pilotes des Forces aériennes, de chef ATM
+ou de chef PPE, ou qui exercent une fonction équivalente.
+8
 
 Opérateur/opératrice de bord de carrière
 
 19
 
-Les officiers de carrière qui sont engagés en qualité d’opérateur de
-bord de carrière, les opérateurs FLIR de carrière ou les photographes
-de bord de carrière.
-6
+Les opérateurs de bord de carrière qui sont engagés en qualité
+d’opérateur de bord de carrière, d’opérateur FLIR de carrière ou
+de photographe de bord de carrière.
+9
 
 Opérateur/opératrice de bord de carrière
 
@@ -624,7 +636,7 @@ Opérateur/opératrice de bord de carrière
 Les opérateurs de bord de carrière, les opérateurs FLIR de carrière
 ou les photographes de bord de carrière dont les tâches requièrent
 des exigences particulièrement élevées.
-7
+10
 
 Opérateur/opératrice de bord de carrière
 
@@ -634,23 +646,15 @@ Les opérateurs de bord de carrière, les opérateurs FLIR de carrière
 ou les photographes de bord de carrière qui exécutent de manière
 indépendante des tâches particulièrement difficiles dans le cadre
 des Forces aériennes.
-8
+11
 
-Chef spécialiste
-
-26
-
-Les pilotes militaires de carrière auxquels est confiée la direction
-d’un service spécialisé.
-9
-
-Chef de ressort
-Les pilotes militaires de carrière auxquels est confiée la direction
-d’un ressort.
+Opérateur/opératrice de bord de carrière
+Les opérateurs de bord de carrière ayant des responsabilités techniques accrues qui sont engagés en qualité de chef d’un service
+spécialisé ou qui exercent une fonction équivalente.
 
 12
 
-28
+26
 
 Evaluation des fonctions du DDPS
 
@@ -980,3 +984,275 @@ des connaissances liées aux domaines techniques à l’intérieur et à
 l’extérieur de la protection de la population.
 
 18
+
+Evaluation des fonctions du DDPS
+
+172.220.111.343.1
+Annexe 116
+(art. 1)
+
+Officier spécialiste de carrière, sous-officier spécialiste
+de carrière, soldat de carrière
+Chiffre
+
+Fonction, critères d’évaluation
+
+cs
+
+1
+
+Officier spécialiste de carrière
+
+10
+
+Les candidats officiers spécialistes de carrière titulaires d’un certificat de fin d’apprentissage d’une durée de trois ans au moins qui,
+pendant la formation de base, sont membres des formations d’exploration et de grenadiers de l’armée ainsi que de la police militaire.
+2
+
+Officier spécialiste de carrière
+
+17
+
+Les officiers spécialistes de carrière titulaires d’une formation de
+base complète des formations d’exploration et de grenadiers de
+l’armée qui sont engagés en qualité de chef sct dans ces formations.
+3
+
+Officier spécialiste de carrière
+
+18
+
+Les officiers spécialistes de carrière titulaires d’un certificat de fin
+d’apprentissage d’une durée de trois ans au moins et d’une formation
+à la sécurité qui sont engagés en qualité de chef sct mob PM.
+4
+
+Officier spécialiste de carrière
+
+19
+
+Les officiers spécialistes de carrière titulaires d’un certificat de fin
+d’apprentissage d’une durée de trois ans au moins, d’une formation à
+la sécurité et d’une formation complémentaire dans le domaine de la
+protection des personnes qui sont engagés en qualité de chef sct dét
+prot PM.
+5
+
+Officier spécialiste de carrière
+
+20
+
+Les officiers spécialistes de carrière titulaires d’un certificat de fin
+d’apprentissage d’une durée de trois ans au moins, d’une formation
+à la sécurité, ainsi que de connaissances étendues dans les domaines
+de la sécurité, de la police ou de l’élimination de munitions non
+explosées, qui sont engagés en qualité de cdt rempl cp mob, d’of
+d’eng PM/de chef d’engagement rempl, de chef sct dét «tâches
+spéciales» PM ou de chef dét DEMUNEX.
+
+6
+
+Introduite par le ch. II de l'O du DDPS du 13 déc. 2006 (RO 2006 5275).
+
+19
+
+172.220.111.343.1
+
+Personnel de la Confédération
+
+Chiffre
+
+Fonction, critères d’évaluation
+
+cs
+
+6
+
+Officier spécialiste de carrière
+
+21
+
+Les officiers spécialistes de carrière titulaires d’un certificat de fin
+d’apprentissage d’une durée de trois ans au moins, d’une formation
+à la sécurité, ainsi que de connaissances étendues, qui sont engagés
+en qualité d’of d’eng ou qui exercent une fonction équivalente.
+7
+
+Officier spécialiste de carrière
+
+22
+
+Les officiers spécialistes de carrière titulaires d’un certificat de fin
+d’apprentissage d’une durée de trois ans au moins, d’une formation
+à la sécurité, ainsi que de connaissances étendues, qui sont engagés
+en qualité de cdt rempl/chef d’engagement, d’of SSPM, ou d’of
+d’eng EOD/PSO, ou qui exercent une fonction équivalente.
+8
+
+Officier spécialiste de carrière
+
+23
+
+Les officiers spécialistes de carrière titulaires d’un certificat de fin
+d’apprentissage d’une durée de trois ans au moins, d’une formation à
+la sécurité, ainsi que de connaissances étendues, qui sont engagés en
+qualité de chef de formation EMUNEX ou de chef de la planification
+de l’engagement du personnel et du personnel de la troupe.
+9
+
+Officier spécialiste de carrière
+
+24
+
+Les officiers spécialistes de carrière titulaires d’un certificat de fin
+d’apprentissage d’une durée de trois ans au moins, d’une formation
+de policier ou d’une formation spéciale dans le domaine du déminage, EOD ou PSO qui sont engagés en qualité de cdt cp, de chef
+de la police criminelle militaire, de cdt sct dét prot PM, de cdt dét
+ou de chef EOD/PSO.
+10
+
+Sous-officier spécialiste de carrière
+
+10
+
+Les candidats sous-officier spécialiste de carrière titulaires d’un
+certificat de fin d’apprentissage d’une durée de trois ans au moins
+qui, pendant la formation de base, sont membres des formations
+d’exploration et de grenadiers de l’armée, ainsi que de la police
+militaire.
+11
+
+Sous-officier spécialiste de carrière
+Les sous-officiers spécialistes de carrière titulaires d’un certificat de
+fin d’apprentissage d’une durée de trois ans au moins et d’une formation à la sécurité qui sont engagés en qualité de cdt trp mob PM.
+
+20
+
+13
+
+Evaluation des fonctions du DDPS
+
+172.220.111.343.1
+
+Chiffre
+
+Fonction, critères d’évaluation
+
+cs
+
+12
+
+Sous-officier spécialiste de carrière
+
+14
+
+Les sous-officiers spécialistes de carrière titulaires d’un certificat de
+fin d’apprentissage d’une durée de trois ans au moins et d’une formation à la sécurité, ou d’une formation de base complète en qualité
+de membre des formations d’exploration et de grenadiers de l’armée,
+qui sont engagés en qualité de chef rempl gr mob PM, d’aide à la
+formation dans les formations d’application ou de chef gr des formations d’exploration et de grenadiers de l’armée, ou qui exercent une
+fonction équivalente.
+13
+
+Sous-officier spécialiste de carrière
+
+15
+
+Les sous-officiers spécialistes de carrière titulaires d’un certificat de
+fin d’apprentissage d’une durée de trois ans au moins et d’une formation de policier qui sont engagés en qualité de sof PM ou de
+spécialiste sct dét prot PM, ou qui exercent une fonction équivalente.
+14
+
+Sous-officier spécialiste de carrière
+
+16
+
+Les sous-officiers spécialistes de carrière titulaires d’un certificat de
+fin d’apprentissage d’une durée de trois ans au moins et d’une formation à la sécurité, d’une formation de policier ou d’une formation
+spéciale qui sont engagés en qualité de chef po rempl PM, de chef gr
+mob PM ou de spécialiste dét «tâches spéciales» PM, ou qui exercent une fonction équivalente.
+15
+
+Sous-officier spécialiste de carrière
+
+17
+
+Les sous-officiers spécialistes de carrière titulaires d’un certificat de
+fin d’apprentissage d’une durée de trois ans au moins et d’une formation à la sécurité, d’une formation de policier ou d’une formation
+spéciale (protection des personnes, EMUNEX), ainsi que de connaissances étendues, qui sont engagés en qualité de chef rempl sct mob
+PM, de chef gr dét prot PM, de spécialiste EMUNEX ou d’aide à la
+formation dans les formations d’application (FSEA 1), ou qui exercent une fonction équivalente.
+16
+
+Sous-officier spécialiste de carrière
+
+18
+
+Les sous-officiers spécialistes de carrière titulaires d’un certificat de
+fin d’apprentissage d’une durée de trois ans au moins et d’une formation à la sécurité, d’une formation de policier ou d’une formation
+spéciale (intervention, EMUNEX), ainsi que de connaissances
+étendues, qui sont engagés en qualité de sof d’engagement, de chef
+de poste PM, de chef gr dét «tâches spéciales» PM ou d’expert
+EMUNEX, ou qui exercent une fonction équivalente.
+
+21
+
+172.220.111.343.1
+
+Personnel de la Confédération
+
+Chiffre
+
+Fonction, critères d’évaluation
+
+cs
+
+17
+
+Sous-officier spécialiste de carrière
+
+19
+
+Les sous-officiers spécialistes de carrière titulaires d’un certificat de
+fin d’apprentissage d’une durée de trois ans au moins et d’une formation à la sécurité, d’une formation de policier ou d’une formation
+spéciale qui sont engagés en qualité de chef d’un domaine spécialisé
+ou de chef de formation de direction des sous-cadres de milice/cdt
+aide de cdmt, ou qui exercent une fonction équivalente.
+18
+
+Sous-officier spécialiste de carrière
+
+21
+
+Les sous-officiers spécialistes de carrière titulaires d’un certificat de
+fin d’apprentissage d’une durée de trois ans au moins et d’une formation de policier, ainsi que de connaissances en matière de police
+criminelle, qui sont engagés en qualité de sof de la police criminelle
+militaire.
+19
+
+Soldat de carrière
+
+10
+
+Les candidats soldats de carrière titulaires d’un certificat de fin
+d’apprentissage d’une durée de trois ans au moins qui, pendant la
+formation de base, sont membres des formations d’exploration et
+de grenadiers de l’armée ainsi que de la police militaire.
+20
+
+Soldat de carrière
+
+12
+
+Les soldats de carrière titulaires d’un certificat de fin d’apprentissage d’une durée de trois ans au moins et d’une formation
+à la sécurité qui sont engagés en qualité de sdt mob PM.
+21
+
+Soldat de carrière
+Les soldats de carrière titulaires d’un certificat de fin d’apprentissage d’une durée de trois ans au moins et ayant des connaissances
+étendues qui sont engagés en qualité de spécialiste en matériel ou
+en munitions.
+
+22
+
+13
