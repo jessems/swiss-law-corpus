@@ -5,17 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/354"
 title: "Bundesgesetz vom 26. Juni 1998 über die Archivierung (Archivierungsgesetz, BGA)"
 short: "BGA"
 lang: "de"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/354/20030801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-354-20030801-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/354/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-354-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-152.1
-
 Bundesgesetz
 über die Archivierung
+
+152.1
+
 (Archivierungsgesetz, BGA)
-vom 26. Juni 1998 (Stand am 22. Juli 2003)
+vom 26. Juni 1998 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 85 Ziffer 1 der Bundesverfassung1,
@@ -43,7 +44,7 @@ c.
 der schweizerischen diplomatischen und konsularischen Vertretungen im
 Ausland;
 
-d.4 des Bundesstrafgerichts sowie der eidgenössischen Rekurs- und Schiedskommissionen;
+d.4 des Bundesstrafgerichts und des Bundesverwaltungsgerichts;
 e.
 
 der autonomen Anstalten des Bundes;
@@ -59,16 +60,13 @@ der ausserparlamentarischen Kommissionen;
 h.
 
 weiterer Personen des öffentlichen oder privaten Rechts, soweit sie ihnen
-übertragene Vollzugsaufgaben des Bundes erfüllen, mit Ausnahme der
-Kantone;
+übertragene Vollzugsaufgaben des Bundes erfüllen, mit Ausnahme der Kantone;
 
 i.
 
 aufgelöster Bundesstellen.
 
-2 Dieses Gesetz gilt ferner für die Benutzung von Archivgut
-
-des Bundes durch
+2 Dieses Gesetz gilt ferner für die Benutzung von Archivgut des Bundes durch
 
 Organe des Bundes und durch Dritte.
 
@@ -80,8 +78,8 @@ BBl 1997 II 941
 3
 SR 172.010
 4
-Fassung gemäss Anhang Ziff. 2 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
-1. Aug. 2003 (SR 173.71).
+Fassung gemäss Anhang Ziff. 6 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 1
 
@@ -102,9 +100,9 @@ Grundsatz
 politisch, wirtschaftlich, historisch, sozial oder kulturell wertvolle
 Unterlagen des Bundes werden archiviert.
 
-2 Die Archivierung leistet einen Beitrag zur Rechtssicherheit sowie zur kontinuierli-
+2 Die Archivierung leistet einen Beitrag zur Rechtssicherheit sowie zur kontinuier-
 
-chen und rationellen Verwaltungsführung. Sie schafft insbesondere Voraussetzungen für die historische und sozialwissenschaftliche Forschung.
+lichen und rationellen Verwaltungsführung. Sie schafft insbesondere Voraussetzungen für die historische und sozialwissenschaftliche Forschung.
 Art. 3
 
 Begriffe
@@ -116,9 +114,7 @@ unabhängig vom Informationsträger, welche bei der Erfüllung öffentlicher Auf
 des Bundes empfangen oder erstellt worden sind, sowie alle Hilfsmittel und ergänzenden Daten, die für das Verständnis dieser Informationen und deren Nutzung
 notwendig sind.
 
-2 Als Archivgut gelten Unterlagen, die vom Bundesarchiv zur Aufbewahrung über-
-
-nommen worden sind oder von anderen Stellen nach den Grundsätzen dieses Gesetzes selbständig archiviert werden.
+2 Als Archivgut gelten Unterlagen, die vom Bundesarchiv zur Aufbewahrung übernommen worden sind oder von anderen Stellen nach den Grundsätzen dieses Gesetzes selbständig archiviert werden.
 3 Archivwürdig sind Unterlagen, die von juristischer oder administrativer Bedeutung
 
 sind oder einen grossen Informationswert haben.
@@ -133,26 +129,27 @@ Zuständigkeiten für die Archivierung
 
 aufgaben entstehen, liegt in der Zuständigkeit der Kantone, soweit ein Bundesgesetz
 nichts anderes vorschreibt.
-3 Die Schweizerische Nationalbank sowie die vom Bundesrat bezeichneten autonomen Anstalten sorgen selber für eine Archivierung ihrer Unterlagen nach den
-Grundsätzen dieses Gesetzes.
-4 Das Bundesstrafgericht und die eidgenössischen Rekurs- und Schiedskommissionen bieten ihre Unterlagen dem Bundesarchiv zur Übernahme an, sofern sie nicht
-selbstständig nach den Grundsätzen dieses Gesetzes für die Archivierung sorgen
-können.5
+3 Die Schweizerische Nationalbank sowie die vom Bundesrat bezeichneten autono-
 
+men Anstalten sorgen selber für eine Archivierung ihrer Unterlagen nach den
+Grundsätzen dieses Gesetzes.
+4 Das Bundesstrafgericht und das Bundesverwaltungsgericht bieten ihre Unterlagen
+
+dem Bundesarchiv zur Übernahme an, sofern sie nicht selbständig nach den Grundsätzen dieses Gesetzes für die Archivierung sorgen können.5
+5 Weitere Personen des öffentlichen oder privaten Rechts sorgen, soweit sie ihnen
+
+übertragene Vollzugsaufgaben des Bundes erfüllen, selbständig für die Archivierung
 5
 
 2
 
-Fassung gemäss Anhang Ziff. 2 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
-1. Aug. 2003 (SR 173.71).
+Fassung gemäss Anhang Ziff. 6 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 Archivierungsgesetz
 
 152.1
 
-5 Weitere Personen des öffentlichen oder privaten Rechts sorgen, soweit sie ihnen
-
-übertragene Vollzugsaufgaben des Bundes erfüllen, selbständig für die Archivierung
 ihrer diesbezüglichen Unterlagen nach den Grundsätzen dieses Gesetzes oder bieten
 diese dem Bundesarchiv zur Übernahme an. Der Bundesrat erlässt eine entsprechende Verordnung.
 Art. 5
@@ -163,9 +160,7 @@ Informationsverwaltung und Aktenführung
 
 waltung, Aufbewahrung und Ablieferung ihrer Unterlagen. Es kann diese Dienste
 auch anderen Stellen anbieten.
-2 Es ist befugt, Registraturen oder Informationsverwaltungsstellen der anbietepflich-
-
-tigen Stellen zu besichtigen und Erhebungen über den Zustand der dort verwahrten
+2 Es ist befugt, Registraturen oder Informationsverwaltungsstellen der anbietepflichtigen Stellen zu besichtigen und Erhebungen über den Zustand der dort verwahrten
 Unterlagen zu machen.
 3 Es erlässt gegenüber den anbietepflichtigen Stellen Weisungen über:
 
@@ -195,8 +190,8 @@ Stellen fest, ob Unterlagen archivwürdig sind.
 gen Stellen dem Bundesarchiv abzuliefern. Nicht anbietepflichtige Stellen sorgen
 selbst für die Archivierung.
 3 Das Bundesarchiv kann Unterlagen, die als nichtarchivwürdig bezeichnet werden,
-vorübergehend aufbewahren, wenn diese Aufbewahrung vom Bundesrecht vorgeschrieben wird.
 
+vorübergehend aufbewahren, wenn diese Aufbewahrung vom Bundesrecht vorgeschrieben wird.
 Art. 8
 
 Vernichtung von Unterlagen
@@ -283,7 +278,9 @@ Archivierungsgesetz
 
 152.1
 
-2 Solche Bewilligungen gelten unter gleichen Bedingungen für alle Gesuchstellerinnen und Gesuchsteller.
+2 Solche Bewilligungen gelten unter gleichen Bedingungen für alle Gesuchstellerin-
+
+nen und Gesuchsteller.
 3 In der Bewilligung wird der Umfang der Einsichtnahme bestimmt. Die Einsicht-
 
 nahme kann mit Auflagen und Bedingungen verknüpft werden; insbesondere kann
@@ -329,7 +326,9 @@ Auskunft an betroffene Personen; Bestreitungsvermerk
 
 sich nach den Bestimmungen des Bundesgesetzes vom 19. Juni 19926 über den
 Datenschutz. Auskunftverweigerungen werden durch die abliefernden Stellen verfügt.
-2 Das Bundesarchiv kann zudem die Auskunfterteilung aufschieben oder einschränken, wenn sie mit einer rationellen Verwaltungsführung nicht vereinbar ist.
+2 Das Bundesarchiv kann zudem die Auskunfterteilung aufschieben oder einschrän-
+
+ken, wenn sie mit einer rationellen Verwaltungsführung nicht vereinbar ist.
 3 Die betroffenen Personen können keine Vernichtung oder Berichtigung von Daten
 
 verlangen, sondern lediglich deren strittigen oder unrichtigen Charakter vermerken
@@ -379,7 +378,8 @@ Besondere Dienstleistungen
 1 Der
 
 Bundesrat kann das Bundesarchiv im Rahmen eines Leistungsauftrages
-ermächtigen, in seinem Aufgabenbereich einzelne besondere Dienstleistungen, insbesondere Restaurierungs- und Konservierungsarbeiten sowie Beratungen im
+ermächtigen, in seinem Aufgabenbereich einzelne besondere Dienstleistungen,
+insbesondere Restaurierungs- und Konservierungsarbeiten sowie Beratungen im
 Bereich der Informationsverwaltung an Dritte zu erbringen. Diese Dienstleistungen
 werden privatrechtlich vereinbart.
 
@@ -412,7 +412,6 @@ Benutzungsordnung; administrative Massnahmen
 
 Das Bundesarchiv erlässt eine Benutzungsordnung. Darin kann es insbesondere vorsehen, dass Personen, die in schwerwiegender Weise gegen die Bestimmungen dieses Gesetzes oder gegen die Benutzungsordnung verstossen haben, der Zugang zum
 Bundesarchiv verweigert wird.
-
 6
 
 Archivierungsgesetz
@@ -430,7 +429,7 @@ Bundesarchivs beruhen, ist diesem unentgeltlich ein Belegexemplar abzugeben.
 Art. 23
 Wer Informationen aus Archivgut offenbart, das der Schutzfrist unterliegt oder auf
 andere Weise ausdrücklich der Veröffentlichung entzogen ist, wird mit Haft oder
-Busse bestraft, sofern nicht ein schwererer Straftatbestand erfüllt ist.
+Busse bestraft, sofern nicht ein schwererer Straftatbestand erfüllt ist.7
 
 6. Abschnitt: Schlussbestimmungen
 Art. 24
@@ -445,31 +444,36 @@ Art. 25
 
 Änderung bisherigen Rechts
 
-Das Bundesgesetz vom 19. Juni 19927 über den Datenschutz wird wie folgt geändert:
+Das Bundesgesetz vom 19. Juni 19928 über den Datenschutz wird wie folgt
+geändert:
 Art. 36 Abs. 2
 Aufgehoben
 Art. 26
 
 Übergangsbestimmung
 
-1 Nach Ablauf der Geltungsdauer
+1 Nach Ablauf der Geltungsdauer des Bundesbeschlusses vom 9. Oktober 19929 über
 
-des Bundesbeschlusses vom 9. Oktober 19928
-über die Einsicht in Akten der Bundesanwaltschaft finden für dessen Geltungsbereich die Bestimmungen dieses Gesetzes Anwendung.
+die Einsicht in Akten der Bundesanwaltschaft finden für dessen Geltungsbereich die
+Bestimmungen dieses Gesetzes Anwendung.
 2 Die Unterlagen gemäss dem Bundesbeschluss bleiben während 50 Jahren ab dem
 
 Datum des jüngsten Dokuments eines Geschäftes oder eines Dossiers für die Einsichtnahme durch die Verwaltung gesperrt.
 
 7
-8
 
+8
+9
+
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
 SR 235.1
-[AS 1993 375]
+[AS 1993 375, 1995 4093 Anhang Ziff. 3. AS 2001 189 Art. 1]
 
 7
 
 152.1
-
 Art. 27
 
 Grundrechte
@@ -479,9 +483,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 19999
+Datum des Inkrafttretens: 1. Oktober 199910
 
-9
+10
 
 8
 
