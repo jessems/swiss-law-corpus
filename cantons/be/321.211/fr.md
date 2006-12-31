@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "321.211"
 title: "Verordnung über die Ausnahmen von der Pflicht zur Vernichtung polizeilicher Daten"
 lang: "fr"
-version: "1998-11-01"
-source: "https://www.lexfind.ch/tolv/119739/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/119748/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21698"
 format: "pdf"
 ---
@@ -16,13 +16,13 @@ Ordonnance
 sur les exceptions à l'obligation de détruire les données de la police
 (Ordonnance sur la destruction des données, ODestD)
 Le Conseil-exécutif du canton de Berne,
-vu l'article 218, 4 e alinéa du Code de procédure pénale du 15 mars 1995 (CPP [RSB 321.1] ),
+vu l'article 218, 4e alinéa du Code de procédure pénale du 15 mars 1995 (CPP [RSB 321.1]),
 sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
 Article premier
 Objet
 La présente ordonnance réglemente les exceptions à l'obligation générale de détruire les données de la
-police conformément à l'article 218 du Code de procédure pénale [RSB 321.1] , en particulier les données
+police conformément à l'article 218 du Code de procédure pénale [RSB 321.1], en particulier les données
 concernant des victimes, des personnes disparues, des personnes dangereuses ou des personnes
 irresponsables.
 Art. 2
@@ -41,7 +41,7 @@ Personnes disparues
 de l'année du centième anniversaire de ces dernières.
 2 Les données doivent être détruites au plus tard cinq ans après qu'une personne disparue a été
 
-retrouvée. S'il y a eu crime, le délai selon l'article 2, 2 e alinéa est applicable.
+retrouvée. S'il y a eu crime, le délai selon l'article 2, 2e alinéa est applicable.
 Art. 4
 Personnes dangereuses
 1 Les données de la police concernant des personnes dangereuses sont détruites d'office à la fin de
@@ -60,20 +60,25 @@ Personnes irresponsables
 1 La police peut rejeter la demande de destruction de données présentée par une personne qui a été
 
 acquittée parce qu'elle était irresponsable lorsque la poursuite pénale ou l'intérêt public exige que les
-données ne soient pas détruites conformément à l'article 218, 1 er alinéa CPP [RSB 321.1] .
+données ne soient pas détruites conformément à l'article 218, 1er alinéa CPP [RSB 321.1].
 2 L'article 4 s'applique aux personnes dangereuses.
 
 Art. 6
 
 Crimes imprescriptibles
-Les données de la police concernant des crimes imprescriptibles (art. 75 bis CPS [RS 311.0] ) ne sont pas
-détruites.
+Les données de la police concernant des crimes imprescriptibles (art. 101 CPS [RS 311.0]) [Teneur du 26.
+4. 2006] ne sont pas détruites.
+
 Art. 7
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1 er novembre 1998.
+La présente ordonnance entre en vigueur le 1er novembre 1998.
 Berne, 5 août 1998
 Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
 Appendice
-5. 8. 1998 O ROB 98-53; en vigueur dès le 1. 11. 1998
+5.8.1998 O
+ROB 98–53; en vigueur dès le 1. 11. 1998
+Modification
+26.4.2006 O
+ROB 06–52; en vigueur dès le 1. 1. 2007
