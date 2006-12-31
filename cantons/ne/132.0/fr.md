@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "132.0"
 title: "Loi sur le contrôle des habitants"
 lang: "fr"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/53984/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/53986/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10153"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ février
 
 Loi
 sur le contrôle des habitants (LCdH)
+
+Etat au
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 45, alinéa 1, de la Constitution fédérale1);
@@ -36,6 +40,8 @@ d'application
 
 Art. 2
 
+Domicile
+
 1
 
 La loi s'applique aux Suisses et aux étrangers.
@@ -44,8 +50,6 @@ La loi s'applique aux Suisses et aux étrangers.
 
 Les dispositions spéciales concernant le séjour et l'établissement des
 étrangers demeurent réservées.
-Domicile
-
 Art. 3
 
 1
@@ -74,10 +78,7 @@ Conseil d'Etat
 
 Art. 5 1Le Conseil d'Etat exerce la haute surveillance en matière de contrôle
 des habitants.
-2
 
-Il arrête les dispositions d'exécution nécessaires à l'application de la présente
-loi.
 FO 1998 No 12
 1)
 RS 101
@@ -85,6 +86,10 @@ RS 101
 1
 
 132.0
+2
+
+Il arrête les dispositions d'exécution nécessaires à l'application de la présente
+loi.
 3
 
 Il désigne le département compétent en matière de contrôle des habitants et
@@ -157,11 +162,11 @@ d) il statue sur les contestations portant sur le domicile ou le séjour, après
 avoir entendu la personne intéressée;
 e) il conserve les actes d'origine, ainsi que les déclarations de domicile, et les
 restitue en cas de départ (art. 24);
-f) il veille à la conservation des archives du contrôle des habitants;
 
 2
 
 132.0
+f) il veille à la conservation des archives du contrôle des habitants;
 g) il veille à ce que toutes les personnes concernées remplissent les
 obligations que leur impose la présente loi et procède aux contrôles et
 enquêtes nécessaires; au besoin, il peut requérir le concours de la police
@@ -208,7 +213,7 @@ soignées;
 b) celles qui séjournent dans une maison d'éducation au travail ou un
 pénitencier.
 
-Lieu et forme de la Art. 14
+Lieu et forme de la Art. 142)
 déclaration
 
 1
@@ -222,9 +227,17 @@ déclarer leur arrivée, à moins d'en avoir été dispensées pour de justes mo
 par le préposé.
 3
 
-La déclaration du conjoint et du titulaire de l'autorité parentale vaut pour
-l'autre conjoint, pour les enfants mineurs et pour toute autre personne, aussi
-longtemps que ces personnes font ménage commun avec lui.
+La déclaration du conjoint, du partenaire enregistré au sens de la loi fédérale
+sur le partenariat et du titulaire de l'autorité parentale vaut pour l'autre conjoint
+ou partenaire enregistré, pour les enfants mineurs et pour toute autre
+personne, aussi longtemps que ces personnes font ménage commun avec lui.
+2)
+
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+
+3
+
+132.0
 4
 
 La déclaration d'arrivée incombe:
@@ -232,9 +245,6 @@ La déclaration d'arrivée incombe:
 a) au représentant légal, pour les mineurs vivant hors du ménage de leurs
 parents et les interdits ou, s'ils séjournent dans un établissement, à la
 direction de ce dernier;
-3
-
-132.0
 b) à la direction, pour le séjour des pensionnaires dans un home pour
 personnes âgées;
 c) à l'administration, pour le séjour des requérants d'asile logés dans un centre
@@ -250,9 +260,9 @@ Dépôt et
 présentation de
 documents
 
-Art. 16 1En déclarant son arrivée dans une commune, tout suisse est tenu de
-déposer un acte d'origine à jour ou une pièce officielle attestant le dépôt de ce
-document dans une autre commune (déclaration de domicile).
+Art. 163) 1En déclarant son arrivée dans une commune, tout suisse est tenu
+de déposer un acte d'origine à jour ou une pièce officielle attestant le dépôt de
+ce document dans une autre commune (déclaration de domicile).
 2
 
 L'étranger doit produire une pièce de légitimation reconnue selon le droit
@@ -260,9 +270,10 @@ fédéral; s'il est déjà titulaire d'une autorisation temporaire, de séjour,
 d'établissement ou autre, il la présentera également.
 3
 
-La présentation du livret de famille ou d'un acte de famille peut être requise
-lorsque le conjoint fait également la déclaration pour l'autre conjoint ou les
-enfants mineurs.
+La présentation du certificat de famille, d'un acte de famille ou de tout autre
+document d’état civil probant peut être requise lorsque le conjoint ou le
+partenaire enregistré au sens de la loi fédérale sur le partenariat fait également
+la déclaration pour l'autre conjoint, l’autre partenaire ou les enfants mineurs.
 4
 
 La commune conserve les documents qui y sont déposés.
@@ -300,6 +311,13 @@ Les propriétaires ou gérants d’immeubles sont tenus d’informer leurs
 locataires de leur obligation de déclarer leur arrivée et leur départ au contrôle
 des habitants.
 
+3)
+
+4
+
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+
+132.0
 Devoirs du logeur
 
 Art. 21 1Celui qui loge des tiers, dont le séjour excède trois mois, est tenu de
@@ -310,10 +328,6 @@ contrôle des habitants.
 Il en va de même pour les établissements publics au bénéfice d'une patente
 permettant de loger des hôtes; est réservé le contrôle de ces derniers,
 conformément à la législation en la matière.
-
-4
-
-132.0
 Changement de
 situation
 
@@ -375,6 +389,10 @@ dans le registre des habitants.
 La mise à jour du registre des habitants peut également se faire sur la base
 d'informations provenant d'autres registres administratifs ou d'autres enquêtes
 officielles.
+
+5
+
+132.0
 Droit de regard et
 de correction
 
@@ -385,9 +403,6 @@ dans le registre des habitants.
 
 Elle peut exiger la correction des renseignements erronés.
 
-5
-
-132.0
 CHAPITRE 5
 Protection des données
 Transmission et
@@ -474,12 +489,12 @@ Recours
 Art. 37 Les décisions des préposés et des services compétents sont
 susceptibles d'un recours au département compétent, celles du département
 au Tribunal administratif, conformément à la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19792).
+administratives (LPJA), du 27 juin 19794).
 
 Contraventions
 
-Art. 38 1Les infractions à la présente loi et à ses dispositions d'exécution sont
-punies des arrêts ou d'une amende d'un montant maximal de 5000 francs.
+Art. 385) 1Les infractions à la présente loi et à ses dispositions d'exécution
+sont punies de l'amende.
 2
 
 La tentative et la complicité sont punissables.
@@ -533,9 +548,11 @@ dernière, l'oblige à une nouvelle annonce.
 Art. 41a Le remplacement du terme "police des habitants" par "contrôle des
 habitants" est effectué par les communes dans un délai de dix ans.
 
-2)
+4)
+5)
 
 RSN 152.130
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 
 7
 
@@ -543,7 +560,7 @@ RSN 152.130
 Abrogation du droit Art. 42
 antérieur
 
-La loi sur la police des habitants, du 17 mai 19333), est abrogée.
+La loi sur la police des habitants, du 17 mai 19336), est abrogée.
 
 Promulgation
 
@@ -564,7 +581,7 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 23 décembre 1998.
 L'entrée en vigueur est fixée pour le 1er janvier 1999.
 
-3)
+6)
 
 8
 
@@ -613,7 +630,6 @@ CHAPITRE 3
 22
 23
 24
-
 25
 26
 27
