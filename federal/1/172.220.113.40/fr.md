@@ -4,8 +4,8 @@ sr: "172.220.113.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/747"
 title: "Ordonnance du Conseil des EPF du 18 septembre 2003 concernant les professeurs des écoles polytechniques fédérales (Ordonnance concernant les professeurs des EPF)"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des écoles polytechniques fédérales
 172.220.113.40
 
 (Ordonnance sur le corps professoral des EPF)
-du 18 septembre 2003 (Etat le 1er novembre 2005)
+du 18 septembre 2003 (Etat le 27 février 2007)
 Approuvée par le Conseil fédéral le 26 novembre 2003
 
 Le Conseil des EPF,
@@ -177,13 +177,12 @@ de travail avec l’EPF, notamment en qualité d’experts, pour autant que cela
 pas au détriment des obligations découlent de leurs rapports de travail.
 2 Ils doivent obtenir l’autorisation du président de l’EPF pour exercer une activité
 
-extérieure à l’EPF exigeant au total plus d’une journée hebdomadaire pour un
-emploi à plein temps.
+extérieure à l’EPF exigeant au total plus d’une journée hebdomadaire pour un emploi à plein temps.
 3 Ils doivent obtenir l’autorisation du président de l’EPF pour siéger dans un conseil
 
 d’administration ou à la direction d’une entreprise. L’autorisation leur est accordée
 lors qu’aucun intérêt de l’EPF ne s’y oppose.
-4 Si les professeurs recourent à des ressources de l’EPF, telles qu du matériel de
+4 Si les professeurs recourent à des ressources de l’EPF, telles que du matériel de
 
 laboratoire ou le secrétariat, pour une activité rémunérée extérieure à l’EPF, ils doivent dédommager l’EPF. Les deux EPF édictent les dispositions nécessaires.
 
@@ -284,12 +283,10 @@ Art. 13
 
 Résiliation des rapports de travail par le Conseil des EPF
 
-1 Le
+1 Le Conseil des EPF peut résilier les rapports de travail d’un professeur sur de-
 
-Conseil des EPF peut résilier les rapports de travail d’un professeur sur
-demande du président de l’EPF conformément à l’art. 12, al. 6, LPers, moyennant un
+mande du président de l’EPF conformément à l’art. 12, al. 6, LPers, moyennant un
 préavis de six mois.
-
 2 Avant de présenter sa demande, le président de l’EPF constitue une commission
 
 qui se prononce sur l’opportunité de la résiliation et émet une recommandation. La
@@ -388,19 +385,19 @@ Corps professoral des EPF
 
 172.220.113.40
 
-2 Les salaires minimums et maximums sont (état 2005):
+2 Les salaires minimums et maximums sont (état 2007):
 
 a.
 
-de 187 937 francs et 247 284 francs pour les professeurs ordinaires;
+de 190 192 francs et 250 251 francs pour les professeurs ordinaires;
 
 b.
 
-de 160 746 francs et 220 093 francs pour les professeurs associés;
+de 162 675 francs et 222 734 francs pour les professeurs associés;
 
 c.
 
-de 133 523 francs et 192 870 francs pour les professeurs assistants.
+de 135 125 francs et 195 184 francs pour les professeurs assistants.10
 
 3 Le salaire initial convenu tient dûment compte de l’expérience professionnelle de
 
@@ -409,7 +406,7 @@ la personne, de ses prestations antérieures et de l’état du marché de l’e
 
 Conseil des EPF peut, dans des cas individuels, augmenter le salaire à 115 % du
 salaire maximal au plus.
-Art. 1710
+Art. 1711
 
 Progression du salaire
 
@@ -434,11 +431,11 @@ particulièrement compétents.
 5 Le salaire des professeurs assistants augmente chaque année d’un douzième de
 
 l’écart entre les salaires maximum et minimum fixés à l’art. 16, al. 2, let. c.
-Art. 1811
+Art. 1812
 
 Adaptation de l’échelle des salaires
 
-L’art. 28 de l’ordonnance du 15 mars 2001 sur le personnel des EPF12 s’applique par
+L’art. 28 de l’ordonnance du 15 mars 2001 sur le personnel des EPF13 s’applique par
 analogie à l’adaptation de l’échelle des salaires.
 Art. 19
 
@@ -448,11 +445,16 @@ Indemnités de fonction
 
 fonctions assorties d’un pouvoir de décision au sein de la direction de l’EPF. Ces
 indemnités ne peuvent excéder 15 % du montant maximum selon l’art. 16, al. 2.
-
 10
+
 11
 12
+13
 
+Nouvelle teneur selon l'art. 6 ch. 2 de l’O du Conseil des EPF du 14 déc. 2006 concernant
+le versement d’une allocation en 2007 au personnel du domaine des EPF, approuvée par
+le Conseil fédéral le 14 fév. 2007 et en vigueur jusqu'au 31 déc. 2007 (RS
+172.220.111.82).
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée par
 le Conseil fédéral le 23 sept. 2005 et en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée par
@@ -468,7 +470,7 @@ Personnel fédéral
 2 Le président de l’EPF peut accorder des indemnités aux professeurs chargés de
 
 tâches supplémentaires, comme la direction d’unités d’enseignement et de recherche
-la direction de grands projets ou la présidence de commissions importantes.13 Ces
+la direction de grands projets ou la présidence de commissions importantes.14 Ces
 indemnités ne peuvent excéder le montant de l’indemnité de fonction attachée à la
 vice-présidence de l’EPF.
 3 La compensation du renchérissement ne s’applique pas aux indemnités de fonction.
@@ -487,7 +489,7 @@ Remboursement des frais
 1 Les professeurs ont droit au remboursement des frais encourus au titre de leur acti-
 
 vité professionnelle. Les dispositions de l’ordonnance du 11 avril 2002 concernant le
-remboursement des frais dans le domaine des EPF14 s’appliquent.
+remboursement des frais dans le domaine des EPF15 s’appliquent.
 2 L’EPF peut rembourser aux professeurs nouvellement nommés les frais de trans-
 
 port de leurs effets personnels si le déménagement est motivé par des impératifs professionnels.
@@ -511,8 +513,8 @@ si le professeur n’a pas agi intentionnellement ou par négligence grave.
 
 sion soit entrée en force.
 
-13
 14
+15
 
 8
 
@@ -618,7 +620,7 @@ décès;
 b.
 
 à la part correspondant au degré d’invalidité conformément à la loi fédérale
-du 20 mars 1981 sur l’assurance-accidents (LAA)15 en cas d’incapacité de
+du 20 mars 1981 sur l’assurance-accidents (LAA)16 en cas d’incapacité de
 gain partielle, jusqu’au décès.
 
 2 Les prestations de l’assurance obligatoire sont imputées.
@@ -636,18 +638,18 @@ Allocations d’entretien
 1 Les
 
 professeurs ont droit aux allocations d’entretien prévues à l’art. 41 de
-l’ordonnance du 15 mars 2001 sur le personnel du domaine des EPF16 pour chacun
+l’ordonnance du 15 mars 2001 sur le personnel du domaine des EPF17 pour chacun
 des enfants dont ils ont la garde et avec lequel une filiation est établie au sens de
-l’art. 252 du code civil17. Ces enfants disposent des mêmes droits que les enfants
+l’art. 252 du code civil18. Ces enfants disposent des mêmes droits que les enfants
 d’un autre lit ou placés chez des parents nourriciers, qui dépendent du professeur.
 2 Les allocations sont versées jusqu’à ce que l’enfant ait atteint l’âge de dix-huit ans.
 
 Pour les enfants en formation, le versement peut être prolongé jusqu’à l’âge de
 vingt-cinq ans au maximum.
 
-15
 16
 17
+18
 
 10
 
@@ -690,7 +692,7 @@ Prévoyance professionnelle
 
 1 Les professeurs sont obligatoirement assurés auprès de la Caisse fédérale de pen-
 
-sions conformément aux dispositions de la loi sur la CFP18.
+sions conformément aux dispositions de la loi sur la CFP19.
 2 Ils doivent communiquer:
 
 a.
@@ -699,12 +701,12 @@ leurs prestations de sortie;
 
 b.
 
-les versements anticipés selon l’ordonnance du 3 octobre 1994 sur l’encouragement à la propriété du logement au moyen de la prévoyance professionnelle19;
+les versements anticipés selon l’ordonnance du 3 octobre 1994 sur l’encouragement à la propriété du logement au moyen de la prévoyance professionnelle20;
 
 c.
 
 la prestation de sortie en cas de divorce (art. 22c de la loi du 17 déc. 1993
-sur le libre passage20);
+sur le libre passage21);
 
 d.
 
@@ -716,9 +718,9 @@ les droits acquis notamment auprès d’organismes de prévoyance vieillesse
 CFP correspond aux éléments du salaire visés aux art. 16 à 19.
 4 Pour le reste, les dispositions de la Caisse fédérale de pensions sont applicables.
 
-18
 19
 20
+21
 
 RS 172.222.0
 RS 831.411
@@ -734,7 +736,7 @@ Section 8
 Protection des données relatives aux personnes et à leur santé
 Art. 33
 Les art. 59 à 61 de l’ordonnance du 15 mars 2001 sur le personnel du domaine des
-EPF21 sont applicables à la protection des données relatives aux personnes et à leur
+EPF22 sont applicables à la protection des données relatives aux personnes et à leur
 santé.
 
 Section 9
@@ -746,7 +748,7 @@ Art. 34
 Prescription
 
 Les délais de prescription des droits découlant des rapports de travail se fondent sur
-les art. 127 et 128 du code des obligations22.
+les art. 127 et 128 du code des obligations23.
 Art. 35
 
 Recours internes
@@ -760,12 +762,12 @@ contre les décisions du Conseil des EPF et de la Commission de recours des EPF
 pour les affaires concernant le personnel.
 3 La procédure de recours se fonde sur la loi fédérale du 20 décembre 1968 sur la
 
-procédure administrative23.
-Art. 3624
+procédure administrative24.
+Art. 3625
 
 Manquements aux obligations professionnelles
 
-Les art. 58 à 58b de l’ordonnance du 15 mars 2001 sur le domaine des EPF25
+Les art. 58 à 58b de l’ordonnance du 15 mars 2001 sur le domaine des EPF26
 s’appliquent en cas de manquement aux obligations professionnelles.
 
 Section 10
@@ -780,11 +782,11 @@ Passage au nouveau droit
 
 més ainsi que des professeurs assistants prend fin le 31 décembre 2003; tous les rapports de travail sont soumis au nouveau droit à compter du 1er janvier 2004.
 L’art. 38 est réservé.
-21
 22
 23
 24
 25
+26
 
 12
 
@@ -810,7 +812,7 @@ de signature de deux mois au moins.
 ordonnance n’a été conclu au 30 juin 2004 au plus tard, le Conseil des EPF résilie
 les rapports de travail avant le 31 décembre 2004, avec effet au 30 juin 2005 au plus
 tard, par un contrat écrit de résiliation ou par une décision. L’art. 13 ne s’applique
-pas.26
+pas.27
 Art. 38
 
 Maintien du droit en vigueur
@@ -841,7 +843,7 @@ Prise en compte de la durée de service antérieure des professeurs assistants
 
 La durée des rapports de service antérieurs des professeurs assistants est prise en
 compte dans le calcul de la durée maximale autorisée de leur emploi.
-Art. 40a27
+Art. 40a28
 
 Dispositions transitoires concernant la modification du 29 juin 2005
 
@@ -851,8 +853,8 @@ date limite est le 1er janvier 2008.
 2 Jusqu’à l’application des art. 4a et 17, le salaire des professeurs augmente annuellement de 2 % du montant maximum fixé à l’art. 16, al 2, let. a, jusqu’à concurrence
 du salaire maximum déterminant de la catégorie du professeur concerné.
 
-26
 27
+28
 
 RO 2004 725
 Introduit par le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée par le Conseil
