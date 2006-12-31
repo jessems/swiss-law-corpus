@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772"
 title: "Verordnung vom 30. September 1996 über das Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum (IGE-PersV)"
 short: "IGE-PersV"
 lang: "de"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772/20021001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2772_2772_2772-20021001-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2772_2772_2772-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über das Statut des Personals des
 Eidgenössischen Instituts für Geistiges Eigentum
 (IGE-PersV)
-vom 30. September 1996 (Stand am 23. Juli 2002)
+vom 30. September 1996 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 8 Absatz 1 des Bundesgesetzes vom 24. März 19951 über Statut
@@ -94,6 +94,7 @@ Kündigungsmodalitäten.
 
 ausnahmsweise abgewichen werden.
 3 Soweit der Anstellungsvertrag und diese Verordnung keine Regelung enthalten,
+
 gilt das Obligationenrecht2 als öffentliches Recht des Bundes.
 
 2. Abschnitt: Lohngestaltung
@@ -137,13 +138,7 @@ entsprechenden Funktion.
 2 Die Direktion bestimmt die Basiskomponente nach Anhörung der jeweiligen Vor-
 
 gesetzten. Sie sorgt für die Gleichbewertung von gleichwertigen Funktionen.
-Art. 6
 
-Qualifikationskomponente
-
-1 Die Qualifikationskomponente bestimmt sich nach der persönlichen Qualifikation
-
-der Angestellten für die betreffende Funktion; massgebend sind insbesondere Ausbildung, Eignung und Erfahrung.
 2
 3
 
@@ -155,10 +150,16 @@ Fassung gemäss Ziff. I der V vom 29. Mai 2002, in Kraft seit 1. Okt. 2002
 
 Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum
 
+Art. 6
+
 172.010.321
 
-2 Die Direktion bestimmt, wer im Einzelfall die Qualifikationskomponente festlegt.
+Qualifikationskomponente
 
+1 Die Qualifikationskomponente bestimmt sich nach der persönlichen Qualifikation
+
+der Angestellten für die betreffende Funktion; massgebend sind insbesondere Ausbildung, Eignung und Erfahrung.
+2 Die Direktion bestimmt, wer im Einzelfall die Qualifikationskomponente festlegt.
 Sie sorgt für die Gleichbewertung von gleichwertigen Qualifikationen.
 3 Die Qualifikationskomponente beträgt maximal 40 Prozent der Basiskomponente.
 
@@ -171,6 +172,7 @@ Leistungskomponente
 stellten oder der betreffenden Organisationseinheit oder nach beidem. Sie wird im
 ersten Quartal nach Abschluss des Geschäftsjahres ausbezahlt.4
 2 Die Direktion bestimmt, wer im Einzelfall die Leistungskomponente festlegt. Sie
+
 sorgt für die Gleichbehandlung von gleichwertigen Leistungen und für eine angemessene Berücksichtigung aller Stufen.
 3 Die Leistungskomponente beträgt:
 
@@ -181,7 +183,8 @@ Direktionsmitglieder;
 
 b.
 
-maximal 15 Prozent der Basiskomponente für das weitere Kader und für Angestellte, an die höhere Anforderungen gestellt werden;
+maximal 15 Prozent der Basiskomponente für das weitere Kader und für
+Angestellte, an die höhere Anforderungen gestellt werden;
 
 c.
 
@@ -211,19 +214,8 @@ Neubewertungen
 1 In den Verträgen sind für die einzelnen Lohnkomponenten wie folgt Neubewer-
 
 tungen vorzubehalten:
-
 4
 5
-
-a.
-
-Basis- und Qualifikationskomponente wenigstens zweijährlich, in jedem Fall
-aber bei einem Funktionswechsel;
-
-b.
-
-Leistungskomponente jährlich gestützt auf die Leistungsbeurteilung
-(Art. 25).
 
 Fassung gemäss Ziff. I der V vom 29. Mai 2002, in Kraft seit 1. Okt. 2002
 (AS 2002 1889).
@@ -236,6 +228,16 @@ Fassung gemäss Ziff. I der V vom 29. Mai 2002, in Kraft seit 1. Okt. 2002
 
 Organisation der Bundesverwaltung
 
+a.
+
+Basis- und Qualifikationskomponente wenigstens zweijährlich, in jedem Fall
+aber bei einem Funktionswechsel;
+
+b.
+
+Leistungskomponente jährlich gestützt auf die Leistungsbeurteilung
+(Art. 25).
+
 2 Die Basiskomponente wird zusätzlich der jährlichen Teuerung angemessen ange-
 
 passt.
@@ -244,6 +246,7 @@ passt.
 Art. 10
 1 Die Angestellten des Instituts sind bei der Pensionskasse des Bundes versichert.
 2 Sofern es die unternehmerischen Rahmenbedingungen des Instituts erfordern, kann
+
 die Direktion mit Zustimmung des Bundesrates und der Mehrheit von zwei Dritteln
 der im schriftlichen Verfahren abgegebenen Stimmen des Personals beschliessen,
 das Institut einer anderen Pensionskasse anzuschliessen.
@@ -283,7 +286,13 @@ ab dem 6. Anstellungsjahr drei Monate.
 
 3 Das gekündigte Anstellungsverhältnis endet am Ende eines Kalendermonats.
 
+4
+
+Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum
+
 Art. 13
+
+172.010.321
 
 Ausserordentliche Kündigung
 
@@ -295,16 +304,10 @@ unzumutbar machen.
 
 a.
 
-4
-
 das kündigende Institut den Lohn, der bis zur ordentlichen Vertragsbeendigung geschuldet wäre; vorbehalten bleiben Einkünfte, die betroffene
-
-Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum
-
-172.010.321
-
 Angestellte anderweitig erzielt oder absichtlich zu erzielen unterlassen
 haben;
+
 b.
 
 kündigende Angestellte vollen Ersatz des durch die Kündigung entstandenen, vom Institut bewiesenen Schadens.
@@ -312,8 +315,8 @@ kündigende Angestellte vollen Ersatz des durch die Kündigung entstandenen, vom
 3 Bei ungerechtfertigter Entlassung können Angestellte zudem auf dem Rechtsweg
 
 eine Entschädigung verlangen. Deren Höhe beträgt höchstens den für die laufende
-Berechnungsperiode geschuldeten Jahreslohn. Die Wiedereinstellung in einer
-andern Verwaltungseinheit des Bundes bleibt vorbehalten.
+Berechnungsperiode geschuldeten Jahreslohn. Die Wiedereinstellung in einer andern
+Verwaltungseinheit des Bundes bleibt vorbehalten.
 4 Schadenersatzansprüche aus andern Rechtstiteln bleiben vorbehalten.
 
 Art. 14
@@ -358,9 +361,15 @@ c.
 
 ab dem 4. Anstellungsjahr für zwölf Monate.
 
-2 Unverschuldete Gründe sind
+5
 
-insbesondere Krankheit, Unfall, Erfüllung gesetzlicher Pflichten, freiwilliger schweizerischer Militär- oder Zivilschutzdienst, Rotkreuzdienst oder Ausübung eines öffentlichen Amtes. Die Dauer für mehrere Verhinderungsgründe pro Anstellungsjahr wird zusammengezählt; ausgenommen ist die
+172.010.321
+
+Organisation der Bundesverwaltung
+
+2 Unverschuldete
+
+Gründe sind insbesondere Krankheit, Unfall, Erfüllung gesetzlicher Pflichten, freiwilliger schweizerischer Militär- oder Zivilschutzdienst, Rotkreuzdienst oder Ausübung eines öffentlichen Amtes. Die Dauer für mehrere Verhinderungsgründe pro Anstellungsjahr wird zusammengezählt; ausgenommen ist die
 Erfüllung schweizerischen Militärdienstes.
 
 3 Der
@@ -368,14 +377,7 @@ Erfüllung schweizerischen Militärdienstes.
 während der unverschuldeten Arbeitsverhinderung zu bezahlende Lohn
 umfasst die Basis- und Qualifikationskomponente; die Leistungskomponente wird
 grundsätzlich nach Massgabe der bisherigen Leistungen bezahlt.
-
-5
-
-172.010.321
-
 Art. 16
-
-Organisation der Bundesverwaltung
 
 Ausnahme
 
@@ -396,8 +398,8 @@ Art. 18
 
 nete Überstunden werden mit dem Faktor 1,25 multipliziert.
 2 Ausnahmsweise kann im Einzelfall eine finanzielle Abgeltung von Überstunden
-vereinbart werden.
 
+vereinbart werden.
 Art. 19
 
 Nacht- und Sonntagsarbeit
@@ -413,10 +415,17 @@ Ferien
 
 1 Bei Normalarbeitszeit beträgt der Ferienanspruch vier Wochen pro Kalenderjahr.
 2 Bis und mit dem Kalenderjahr, in dem das 20. Altersjahr vollendet wird, und ab
-dem Kalenderjahr, in dem das 50. Altersjahr vollendet wird, beträgt der Ferienanspruch fünf Wochen; ab dem Kalenderjahr, in dem das 60. Altersjahr vollendet wird,
-beträgt er sechs Wochen pro Kalenderjahr.
+
+dem Kalenderjahr, in dem das 50. Altersjahr vollendet wird, beträgt der Ferienanspruch fünf Wochen; ab dem Kalenderjahr, in dem das 60. Altersjahr vollendet
+wird, beträgt er sechs Wochen pro Kalenderjahr.
+
+6
+
+Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum
 
 Art. 21
+
+172.010.321
 
 Mutterschaftsurlaub
 
@@ -431,12 +440,6 @@ Missbräuchliche Kündigung
 1 Wird der Vertrag missbräuchlich gekündigt, so muss die Gegenpartei bis zum
 
 Ablauf der Kündigungsfrist bei der kündigenden Partei schriftlich Einsprache erheben.
-6
-
-Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum
-
-172.010.321
-
 2 Die Kündigung ist namentlich missbräuchlich, wenn sei ausgesprochen wird:
 
 a.
@@ -448,8 +451,7 @@ Anstellungsverhältnis nicht wesentlich beeinträchtigen;
 b.
 
 weil die angestellte Person verfassungsmässige Rechte ausübt, soweit sie
-dadurch ihre Pflichten nicht verletzt und die Zusammenarbeit nicht
-wesentlich beeinträchtigt;
+dadurch ihre Pflichten nicht verletzt und die Zusammenarbeit nicht wesentlich beeinträchtigt;
 
 c.
 
@@ -481,9 +483,15 @@ die Parteien keine Einigung, so kann die gekündigte Partei auf dem
 Rechtsweg eine Entschädigung verlangen. Deren Höhe beträgt höchstens den für die
 laufende Berechnungsperiode geschuldeten Jahreslohn. Die Wiedereinstellung in
 einer andern Verwaltungseinheit des Bundes bleibt vorbehalten.
+
 4 Schadenersatzansprüche aus andern Rechtstiteln bleiben vorbehalten.
 
+7
+
+172.010.321
 Art. 23
+
+Organisation der Bundesverwaltung
 
 Kündigung zur Unzeit
 
@@ -514,12 +522,6 @@ d.
 
 bei vom Institut bewilligten Hilfsaktionen im Ausland: während der Dauer
 der Arbeitsverhinderung.
-
-7
-
-172.010.321
-
-Organisation der Bundesverwaltung
 
 4. Abschnitt: Personalförderung
 Art. 24
@@ -560,6 +562,12 @@ festgehalten.
 2 Das Verfahren für die Leistungsbeurteilung wird durch die Direktion bestimmt.
 3 Bei Differenzen haben die Angestellten ein Weiterzugsrecht an die Direktion.
 
+8
+
+Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum
+
+172.010.321
+
 4. Kapitel:
 Verhältnis zum Bund und zu Dritten; Personalvertretung
 1. Abschnitt:
@@ -576,22 +584,10 @@ Haftung und strafrechtliche Verfolgung
 
 1 Die Haftung und die strafrechtliche Verfolgung richten sich nach dem Verant-
 
-wortlichkeitsgesetz7.
+wortlichkeitsgesetz vom 14. März 19587.
 2 Soweit das Institut zum Strafantrag verpflichtet ist, holt es vom Eidgenössischen
 
 Justiz- und Polizeidepartement die erforderliche Ermächtigung ein.
-
-6
-7
-
-8
-
-SR 172.221.10
-SR 170.32
-
-Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum
-
-172.010.321
 
 2. Abschnitt: Berichterstattung des Instituts
 Art. 28
@@ -614,17 +610,31 @@ seiner Mitte den Vorsitz übernimmt.
 
 nung vom 3. September 19758 über die Personalausschüsse in der allgemeinen Bundesverwaltung; bis zum Inkrafttreten eines revidierten Reglements gilt das jeweils
 vorhergehende Reglement.
+
+6
+7
+8
+
+SR 172.221.10. Diese Art. sind heute aufgehoben. Siehe das Bundespersonalgesetz vom
+24. März 2000 (SR 172.220.1).
+SR 170.32
+[AS 1975 1695, 1984 334, 1993 2772. AS 2001 2197 Anhang Ziff. I 25]
+
+9
+
+172.010.321
 Art. 30
+
+Organisation der Bundesverwaltung
 
 Personalverbände
 
 1 Die Personalverbände vertreten die grundlegenden Anliegen des Personals gegen-
 
-über dem Institut; zu diesem Zweck kann das Institut ein geeignetes Gremium
-schaffen.
-2 In individuellen Personalangelegenheiten sind die Personalverbände zur Vertre-
+über dem Institut; zu diesem Zweck kann das Institut ein geeignetes Gremium schaffen.
+2 In individuellen Personalangelegenheiten sind die Personalverbände zur Vertretung
 
-tung ihrer Mitglieder berechtigt.
+ihrer Mitglieder berechtigt.
 3 Die Formularverträge nach Artikel 3 Absatz 2 werden den Personalverbänden zur
 
 Stellungnahme unterbreitet.
@@ -637,23 +647,9 @@ Art. 31
 1 Einigen sich die Parteien im Streitfall nicht, so erlässt das Institut eine Verfügung.
 
 Zuständig ist die Direktion, für die Direktionsmitglieder der Institutsrat.
+2 Die Verfügung unterliegt der Beschwerde nach den allgemeinen Bestimmungen
 
-8
-
-[AS 1975 1695, 1984 334, 1993 2772. AS 2001 2197 Anhang Ziff. I 25]
-
-9
-
-172.010.321
-
-Organisation der Bundesverwaltung
-
-2 Die Verfügung unterliegt der Beschwerde; Beschwerdeinstanzen sind, soweit die
-
-Verwaltungsgerichtsbeschwerde zulässig ist, die Personalrekurskommission und das
-Bundesgericht, andernfalls das Eidgenössische Justiz- und Polizeidepartement.
-Zuständigkeit und Verfahren richten sich nach den Artikeln 58 und 59 Absatz 1 des
-Beamtengesetzes9 sowie nach den allgemeinen Bestimmungen der Verwaltungsrechtspflege.
+über die Bundesrechtspflege.9
 
 6. Kapitel: Schlussbestimmungen
 Art. 32
@@ -662,23 +658,39 @@ Art. 32
 
 1 Die Unterstellung der bestehenden Anstellungsverhältnisse unter diese Verordnung
 
-im Sinne von Artikel 18 Absatz 3 IGEG berüht die unter altem Recht erworbenen
+im Sinne von Artikel 18 Absatz 3 IGEG berührt die unter altem Recht erworbenen
 Ansprüche nicht.
 2 Liegt bei Angestellten, welche bereits vor dem Inkrafttreten dieser Verordnung
+
 beim Institut beschäftigt waren, die Summe der Lohnkomponenten nach den Artikeln 5–7 unter dem Nominallohn des Jahres 1996, so wird die Differenz bis zum
 Abschluss des vierten vollen Geschäftsjahres seit Inkrafttreten dieser Verordnung
 ausgeglichen. Der Vergleichszeitraum beträgt nach Möglichkeit jeweils zwölf
 Monate; Änderungen im Beschäftigungsgrad werden berücksichtigt.
-3 Die Lohngarantie nach Absatz 2 entfällt bei einem Funktionswechsel nach Inkrafttreten dieser Verordnung.
+3 Die Lohngarantie nach Absatz 2 entfällt bei einem Funktionswechsel nach Inkraft-
 
-Art. 33
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 1997 in Kraft.
+treten dieser Verordnung.
 
 9
 
 10
 
-SR 172.221.10
+Fassung gemäss Ziff. II 9 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+
+Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum
+
+Art. 33
+
+172.010.321
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 1997 in Kraft.
+
+11
+
+172.010.321
+
+12
+
+Organisation der Bundesverwaltung
