@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "320.000"
 title: "Zivilprozessordnung des Kantons Graubünden"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/48486/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48488/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9145"
 format: "pdf"
 ---
@@ -634,7 +634,7 @@ Rechtspflege zu bewilligen.2 Bei offensichtlich mutwilliger oder aussichtsloser 
 abzuweisen.
 Art.
 
-43 14
+43 14)
 
 Zuständigkeit und Verfahren
 
@@ -1616,7 +1616,7 @@ der Zusammensetzung des Gerichtes.
 2 Der Gerichtspräsident kann die Parteien zu persönlichem Erscheinen verpflichten. Bei Klagen auf Trennung, Scheidung
 
 oder Ungültigkeit einer Ehe haben die Parteien persönlich vor Gericht zu erscheinen. Über Ausnahmen entscheidet der
-Gerichtspräsident. Ausbleibende Parteien können vom Gericht in eine Busse bis zum Betrage von Fr. 500.- verfällt
+Gerichtspräsident. Ausbleibende Parteien können vom Gericht in eine Busse bis zum Betrage von Fr. 500.– verfällt
 werden.
 3 Zur Hauptverhandlung werden auch die Sachverständigen vorgeladen, falls sie ihr Gutachten mündlich abgeben sollen.
 
@@ -1659,7 +1659,7 @@ Mündlichkeit und Öffentlichkeit
 
 1 Die Verhandlungen vor Gericht sind mündlich und grundsätzlich öffentlich. Nicht öffentlich sind die Verhandlungen in
 
-Ehe, Verwandschafts- und Statussachen.
+Ehe-, Verwandschafts- und Statussachen.
 2 Die Öffentlichkeit kann durch Gerichtsbeschluss auch in anderen Fällen ausgeschlossen werden, wenn
 
 wichtige öffentliche oder private Interessen es erfordern.
@@ -2748,10 +2748,12 @@ Ausnahmen
 1 Urkunden öffentlicher Verwaltungen über von diesen abgeschlossene Privatrechtsgeschäfte unterliegen der
 
 Editionspflicht.
-2 Die Edition anderer Urkunden öffentlicher Verwaltungen kann nur verweigert werden, wenn ein höheres Interesse dies
+2
 
-verlangt. Im Streitfall entscheidet, unter Vorbehalt abweichender Bestimmungen des Bundes oder des Kantons, die
-Regierung.
+74 Die Edition anderer Urkunden öffentlicher Verwaltungen kann nur verweigert werden, wenn ein höheres Interesse
+
+dies verlangt. Im Streitfall entscheidet, unter Vorbehalt abweichender Bestimmungen des Bundes oder des Kantons, die
+Regierung endgültig.
 3 Über die Herausgabe von Gerichtsakten jeder Art entscheidet im Streitfalle der Kantonsgerichtspräsident.
 4 Drittpersonen sind nicht zur Herausgabe verpflichtet, wenn sie bei sinngemässer Anwendung von Artikel 174 und 175
 
@@ -2766,7 +2768,7 @@ Verweigerung der Edition
 
 entsprechenden Aufforderung nicht nach, würdigt das Gericht dieses Verhalten bei der Beweiswürdigung nach freier
 Überzeugung. Es kann die durch die Edition nachzuweisende Parteibehauptung als erwiesen betrachten.
-2 Dritte werden unter Hinweis auf die Straffolgen des Artikels 292 des Strafgesetzbuches 74 zur Edition aufgefordert und
+2 Dritte werden unter Hinweis auf die Straffolgen des Artikels 292 des Strafgesetzbuches 75 zur Edition aufgefordert und
 
 können dem Strafrichter überwiesen werden, wenn sie die Herausgabe verweigern.
 3 Editionsverfügungen gegen Parteien und Drittpersonen können nötigenfalls polizeilich vollstreckt werden.
@@ -2873,7 +2875,7 @@ das Interesse an der Wahrheitsfindung im Prozess ab.
 
 3.
 
-Aussagen über Tatsachen, welche dem Zeugen in einer in Artikel 321 des Strafgesetzbuches 75 genannten
+Aussagen über Tatsachen, welche dem Zeugen in einer in Artikel 321 des Strafgesetzbuches 76 genannten
 Stellung anvertraut worden sind oder die er in deren Ausübung wahrgenommen hat. Wird der Zeuge von der
 Pflicht zur Geheimhaltung befreit, ist er zur Aussage verpflichtet, wenn nicht gemäss seiner gewissenhaften
 Erklärung ein höheres Interesse trotz der Befreiung die Geheimhaltung gebietet. Die Erklärung ist vor dem
@@ -2907,7 +2909,7 @@ Vorladung der Zeugen
 
 1 Die Vorladung der Zeugen erfolgt unter ausdrücklicher Androhung der Straffolge von Artikel 292 des
 
-Strafgesetzbuches. 76 Fahrlässiges Ausbleiben eines Zeugen kann mit einer Ordnungsbusse bis zum Betrage von 500
+Strafgesetzbuches. 77 Fahrlässiges Ausbleiben eines Zeugen kann mit einer Ordnungsbusse bis zum Betrage von 500
 Franken belegt werden.
 
 2 Zeugen, die wiederholt nicht erscheinen, können durch Polizeigewalt vorgeführt werden.
@@ -2933,14 +2935,14 @@ Art.
 
 Ermahnung zu wahrheitsgetreuer Aussage
 
-1 Die Zeugen werden zunächst durch Hinweis auf Artikel 307 des Strafgesetzbuches 77 auf die strafrechtlichen Folgen
+1 Die Zeugen werden zunächst durch Hinweis auf Artikel 307 des Strafgesetzbuches 78 auf die strafrechtlichen Folgen
 
 des falschen Zeugnisses und gegebenenfalls auf das Recht der Zeugnisverweigerung gemäss Artikel 174 ff. dieses
 Gesetzes aufmerksam gemacht. Vor ihrer Einvernahme werden sie zu wahrheitsgetreuer Aussage aufgefordert und
 darauf ins Handgelübde genommen.
 2 Verweigert der Zeuge ohne gesetzlichen Grund die Aussage, wird er auf die Straffolgen nach Artikel 292 des
 
-Strafgesetzbuches 78 aufmerksam gemacht und bei weiterer Weigerung dem Strafrichter überwiesen.
+Strafgesetzbuches 79 aufmerksam gemacht und bei weiterer Weigerung dem Strafrichter überwiesen.
 Art.
 
 181
@@ -2955,7 +2957,7 @@ Einfluss sein können.
 
 von der Sache aus eigener Wahrnehmung weiss. Verfängliche und suggestive Fragen sind untersagt.
 3 Geraten Zeugen über rechtlich erhebliche Tatsachen miteinander in Widerspruch, können sie konfrontiert werden.
-4 79 Bei Fällen geringerer Bedeutung kann der Gerichtspräsident die Einvernahme von Zeugen dem Gerichtsschreiber
+4 80 Bei Fällen geringerer Bedeutung kann der Gerichtspräsident die Einvernahme von Zeugen dem Gerichtsschreiber
 
 übertragen.
 Art.
@@ -3053,7 +3055,7 @@ Eigenschaften und Pflichten des Sachverständigen
 
 1 Sachverständige müssen ausser den erforderlichen Fachkenntnissen die Eigenschaften besitzen, die für die Richter
 
-gemäss Artikel 17 und 18 des Gerichtsverfassungsgesetzes 80 vorgesehen sind.
+gemäss Artikel 17 und 18 des Gerichtsverfassungsgesetzes 81 vorgesehen sind.
 2 Abgesehen von besonderer amtlicher Stellung ist niemand verpflichtet, einen Auftrag als Sachverständiger zu
 
 übernehmen. Wer jedoch einen solchen Auftrag angenommen hat, ist gehalten, ihn zu erfüllen.
@@ -3061,7 +3063,7 @@ gemäss Artikel 17 und 18 des Gerichtsverfassungsgesetzes 80 vorgesehen sind.
 
 falschen Gutachtens auf die Pflicht aufmerksam gemacht, sein Gutachten nach bestem Wissen und Gewissen
 abzugeben.
-4 Für die Abgabe des Gutachtens kann unter Androhung der Straffolge von Artikel 292 des Strafgesetzbuches 81 eine
+4 Für die Abgabe des Gutachtens kann unter Androhung der Straffolge von Artikel 292 des Strafgesetzbuches 82 eine
 
 bestimmte Frist angesetzt werden.
 Art.
@@ -3147,7 +3149,7 @@ Weigerung würdigt der Richter nach Artikel 158.
 2 Dritte sind verpflichtet, an den in ihrem Gewahrsam stehenden Sachen den Augenschein zu dulden, soweit ihnen nicht
 
 in sinngemässer Anwendung ein Zeugnisverweigerungsrecht zusteht. Bei unbefugter Weigerung können sie nach
-ergangenem Hinweis auf die Straffolgen des Artikels 292 des Strafgesetzbuches 82 dem Strafrichter überwiesen
+ergangenem Hinweis auf die Straffolgen des Artikels 292 des Strafgesetzbuches 83 dem Strafrichter überwiesen
 werden. Der Einlass in Liegenschaften zur Besichtigung kann überdies polizeilich erzwungen werden.
 3 Am Augenschein ist es den Parteien lediglich gestattet, den Richter auf die durch dieses Beweismittel zu ermittelnden
 
@@ -3185,7 +3187,7 @@ wenn dies nach dem Ergebnis der formfreien Befragung und des übrigen Beweisverf
 befragende Person unverdächtig erscheint.
 2 Vor der Beweisaussage wird die Partei zur Wahrheit ermahnt und auf die Straffolgen des Artikels 306 des
 
-Strafgesetzbuches 83 aufmerksam gemacht.
+Strafgesetzbuches 84 aufmerksam gemacht.
 Art.
 
 202
@@ -3296,7 +3298,7 @@ Beschwerde
 1 Verfügungen über Anordnung und Vollzug von Beweissicherungen unterliegen in anhängigen Fällen der Beschwerde
 
 gemäss Artikel 237.
-2 84 In nicht anhängigen Fällen kann innert 20 Tagen beim Kantonsgerichtspräsidenten Beschwerde geführt werden. Sie
+2 85 In nicht anhängigen Fällen kann innert 20 Tagen beim Kantonsgerichtspräsidenten Beschwerde geführt werden. Sie
 
 hat nur auf Anordnung des zuständigen Richters aufschiebende Wirkung.
 Art.
@@ -3579,7 +3581,7 @@ Selbständige Kostenentscheide, namentlich gemäss Artikel 76, 77, 83, 178;
 
 8.
 
-85 Entscheide betreffend unentgeltliche Rechtspflege (Art. 47a).
+86 Entscheide betreffend unentgeltliche Rechtspflege (Art. 47a).
 
 Art.
 
@@ -3636,7 +3638,7 @@ Art.
 
 Verfahren
 
-1 86 Entscheide des Bezirksgerichtspräsidenten in Rechtsöffnungssachen können innert zehn Tagen seit der schriftlichen
+1 87 Entscheide des Bezirksgerichtspräsidenten in Rechtsöffnungssachen können innert zehn Tagen seit der schriftlichen
 
 Mitteilung an den Kantonsgerichtsausschuss weitergezogen werden.
 2 Auf verspätete oder offensichtlich unbegründete Beschwerden tritt der Kantonsgerichtspräsident nicht ein oder er weist
@@ -3858,7 +3860,7 @@ Vollstreckbarkeit
 der Rechtskraft sofort zum Vollzug geeignet.
 2
 
-87 Das gleiche gilt mit Bezug auf gerichtliche Vergleiche, Anerkennung der Klage sowie vollstreckbare Schiedssprüche
+88 Das gleiche gilt mit Bezug auf gerichtliche Vergleiche, Anerkennung der Klage sowie vollstreckbare Schiedssprüche
 
 gemäss Konkordat über die Schiedsgerichtsbarkeit.
 Art.
@@ -3868,7 +3870,7 @@ Art.
 Urteile auf Geldleistung
 
 Lautet das Urteil auf eine Geldzahlung oder eine Sicherheitsleistung, kann es gemäss dem Bundesgesetz über
-Schuldbetreibung und Konkurs 88 vollzogen werden.
+Schuldbetreibung und Konkurs 89 vollzogen werden.
 Art.
 
 254
@@ -3894,7 +3896,7 @@ Aufforderung zum Vollzug
 
 Sofern das Urteil nicht einen späteren Zeitpunkt für den Vollzug festsetzt, fordert das angerufene Kreisamt den Verfällten
 durch Erlass eines Amtsbefehls unter Androhung des Vollzuges mittels Polizeigewalt und der Straffolge von Artikel 292
-des Strafgesetzbuches 89 auf, dem Urteil innert einer möglichst kurz anzusetzenden peremptorischen Frist Genüge zu
+des Strafgesetzbuches 90 auf, dem Urteil innert einer möglichst kurz anzusetzenden peremptorischen Frist Genüge zu
 leisten.
 Art.
 
@@ -3956,7 +3958,7 @@ Art.
 Kostentragung, Folgen der Renitenz
 
 In allen in Artikel 258 und 259 dieses Gesetzes genannten Fällen wird der Renitente von der Vollziehungsbehörde in die
-gerichtlichen und aussergerichtlichen Kosten verfällt und auf Grund von Artikel 292 des Strafgesetzbuches 90 dem
+gerichtlichen und aussergerichtlichen Kosten verfällt und auf Grund von Artikel 292 des Strafgesetzbuches 91 dem
 Strafrichter überwiesen.
 Art.
 
@@ -3972,7 +3974,7 @@ ausserkantonale Behörde die Rechtskraft und Vollstreckbarkeit des Urteils besch
 nicht richtig vorgeladen worden oder nicht gesetzlich vertreten gewesen.
 Art.
 
-262 91
+262 92
 
 Ausländische Urteile
 
@@ -3982,7 +3984,7 @@ Ausländische Urteile
 Befehlsverfahren.
 Art.
 
-263 92
+263 93
 
 Rechtsmittel
 
@@ -4000,10 +4002,10 @@ Art.
 Kostentarif und Bestimmungen über das Rechnungswesen
 
 Der Grosse Rat ist für den Erlass eines Kostentarifs zu diesem Gesetz und von Bestimmungen über das
-Rechnungswesen 93 zuständig.
+Rechnungswesen 94 zuständig.
 Art.
 
-265 94
+265 95
 
 Art.
 
@@ -4011,10 +4013,10 @@ Art.
 
 Inkraftsetzung, Aufhebung bisherigen Rechts
 
-1 Nach der Annahme dieses Gesetzes durch das Volk bestimmt die Regierung das Datum der Inkraftsetzung. 95
+1 Nach der Annahme dieses Gesetzes durch das Volk bestimmt die Regierung das Datum der Inkraftsetzung. 96
 2 Auf diesen Zeitpunkt sind diesem Gesetz widersprechende Erlasse, insbesondere die Zivilprozessordnung vom 20.
 
-Juni 1954, 96 aufgehoben.
+Juni 1954, 97 aufgehoben.
 3 Verweisen geltende Erlasse auf Bestimmungen, welche durch dieses Gesetz oder seine Anpassungs- und
 
 Ausführungserlasse aufgehoben werden, finden die entsprechenden Bestimmungen dieses Gesetzes und der mit ihm
@@ -4059,7 +4061,7 @@ Art.
 Mit dem Inkrafttreten dieses Gesetzes werden Erlasse wie folgt abgeändert:
 1.
 
-Gesetz über die Verwaltungsgerichtsbarkeit im Kanton Graubünden (VGG) vom 9. April 1967 97
+Gesetz über die Verwaltungsgerichtsbarkeit im Kanton Graubünden (VGG) vom 9. April 1967 98
 Art. 19 Abs. 1: Vom siebten Tage vor Ostern bis und mit dem siebten Tage nach Ostern, vom 15. Juli bis und mit dem
 15. August und vom 18. Dezember bis und mit dem 2. Januar herrschen Gerichtsferien. Während dieser Zeit
 stehen die Fristen still und dürfen keine richterlichen Prozesshandlungen vorgenommen werden.
@@ -4068,17 +4070,17 @@ Art. 49: mit Busse bis zu 5000 Franken.
 
 2.
 
-Gesetz über die Strafrechtspflege (StPO) vom 8. Juni 1958 98
+Gesetz über die Strafrechtspflege (StPO) vom 8. Juni 1958 99
 Art. 167 Abs. 4, letzter Satz: Für Unbemittelte finden die Bestimmungen der Zivilprozessordnung über die
 unentgeltliche Rechtspflege Anwendung.
 
 3.
 
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 5. März 1944 99
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 5. März 1944 100
 Art. 4 Abs. 3: Im übrigen gelten sinngemäss die Vorschriften der Zivilprozessordnung über das summarische
 Verfahren.
-Art. 7: Für die Besitzesklage (Art. 927, 928) 100 und die Gesuche um Erlass von Verboten betreffend Wald und
-Weide, welche nicht der Territorialgemeinde gehören (Art. 699), 101 gelten die Vorschriften der
+Art. 7: Für die Besitzesklage (Art. 927, 928) 101 und die Gesuche um Erlass von Verboten betreffend Wald und
+Weide, welche nicht der Territorialgemeinde gehören (Art. 699), 102 gelten die Vorschriften der
 Zivilprozessordnung über das Befehlsverfahren.
 Art. 13: Gestrichen.
 Art. 103 Abs. 3: Gegen Anordnung der Schätzung und Ernennung der Sachverständigen ist der Weiterzug gemäss
@@ -4087,10 +4089,7 @@ Art. 137 Abs. 4: Der Weiterzug gemäss Artikel 5 dieses Gesetzes ist gegeben.
 
 Anhang
 Konkordanz-Tabelle
-neue Fassung
-
-alte Fassung
-
+neue Fassung / alte Fassung
 1
 
 =
@@ -5332,8 +5331,8 @@ alte Fassung
 =
 
 231/232
-/234
 
+/234
 208
 
 =
@@ -5997,7 +5996,8 @@ SR 311.0
 
 74
 
-SR 311.0
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3313, am 1. Januar 2007
+in Kraft getreten.
 
 75
 
@@ -6017,15 +6017,15 @@ SR 311.0
 
 79
 
-Einfügung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+SR 311.0
 
 80
 
-BR 310.000
+Einfügung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
 
 81
 
-SR 311.0
+BR 310.000
 
 82
 
@@ -6037,15 +6037,15 @@ SR 311.0
 
 84
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+SR 311.0
 
 85
 
-Einfügung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
 
 86
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+Einfügung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
 
 87
 
@@ -6053,11 +6053,11 @@ Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
 
 88
 
-SR 281.1
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
 
 89
 
-SR 311.0
+SR 281.1
 
 90
 
@@ -6065,7 +6065,7 @@ SR 311.0
 
 91
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+SR 311.0
 
 92
 
@@ -6073,36 +6073,40 @@ Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
 
 93
 
-BR 320.070
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
 
 94
 
-Aufgehoben gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
+BR 320.070
 
 95
 
-Mit RB vom 9. Dezember 1985 auf den 1. Januar 1986 in Kraft gesetzt
+Aufgehoben gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1a
 
 96
 
-aRB 505
+Mit RB vom 9. Dezember 1985 auf den 1. Januar 1986 in Kraft gesetzt
 
 97
 
-BR 370.100
+aRB 505
 
 98
 
-BR 350.000
+BR 370.100
 
 99
 
-BR 210.100
+BR 350.000
 
 100
 
-SR 210
+BR 210.100
 
 101
+
+SR 210
+
+102
 
 SR 210
