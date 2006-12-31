@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.421.35"
 title: "Règlement relatif aux émoluments en matière de lutte contre les épizooties et d’élimination des cadavres d’animaux"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/62979/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/62981/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11978"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ juin
 Règlement
 relatif aux émoluments en matière de lutte contre les
 épizooties et d’élimination des cadavres d’animaux
+
+Etat au
+1er janvier 2007
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur les épizooties (LFE), du 1er juillet 19661);
@@ -37,12 +40,12 @@ l'élimination des cadavres d'animaux.
 
 Organisation
 
-Art. 2 1Le service vétérinaire est chargé de l'application du présent
-règlement.
+Art. 24) 1Le service de la consommation et des affaires vétérinaires (ci-après:
+SCAV) est chargé de l'application du présent règlement.
 2
 
-Le service de l'économie agricole, par son office des paiements directs,
-apporte son soutien au service vétérinaire.
+Le service de l'agriculture, par son office des paiements directs, apporte son
+soutien au SCAV.
 
 CHAPITRE 2
 Champ d'application
@@ -63,6 +66,8 @@ RS 916.40
 RS 916.441.22
 3)
 RSN 916.510
+4)
+Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1er janvier 2007
 
 1
 
@@ -72,15 +77,14 @@ soumis
 1. Exonération
 totale
 
-Art. 4 Ne sont pas soumis à la perception d'émoluments au sens du présent
+Art. 45) Ne sont pas soumis à la perception d'émoluments au sens du présent
 règlement:
 a) les détenteurs d'animaux de compagnie, à l'exclusion des détenteurs
 d'équins;
-b) les détenteurs des espèces mentionnées à l'article 7 lorsque l'ensemble de
-leur cheptel ne dépasse pas une unité de gros bétail (UGB) selon la
-définition de l'ordonnance fédérale sur la terminologie agricole, du 7
-décembre 19984);
-c) les apiculteurs lorsqu'ils possèdent moins de cinq colonies d'abeilles.
+b) les détenteurs des espèces mentionnées à l'article 7, à l'exclusion des
+détenteurs d'abeilles, lorsque l'ensemble de leur cheptel ne dépasse pas
+une unité de gros bétail (UGB) selon la définition de l'ordonnance fédérale
+sur la terminologie agricole, du 7 décembre 19986).
 
 2. Exonération
 partielle
@@ -108,40 +112,45 @@ abeilles, poissons d'élevage.
 
 Nombre
 
-Art. 8 1Pour les exploitations agricoles au bénéfice de paiements directs,
+Art. 87) 1Pour les exploitations agricoles au bénéfice de paiements directs,
 l'effectif soumis à émolument est celui qui a été retenu pour le calcul des
 paiements directs.
 2
 
 Pour les exploitations agricoles ne bénéficiant pas de paiements directs, il est
-tenu compte de l'effectif retenu par le service de l'économie agricole.
+tenu compte de l'effectif retenu par le service de l'agriculture.
 3
 
-Pour les apiculteurs, le nombre de colonies d'abeilles retenu est relevé par les
-inspecteurs des ruchers, conformément au règlement concernant la police
-sanitaire des abeilles, du 13 novembre 19705).
+Pour les apiculteurs, un émolument forfaitaire fixé annuellement par le Conseil
+d'Etat est perçu pour chaque rucher, indépendamment du nombre de colonies.
 4
 
 Pour les autres détenteurs d'animaux soumis au paiement d'émoluments au
 sens du présent règlement, la détermination du nombre d'animaux soumis est
-effectuée par le service vétérinaire.
+effectuée par le SCAV.
 Date
 
-Art. 9 Il est tenu compte de l'effectif des animaux suivant:
+Art. 98) Il est tenu compte de l'effectif des animaux suivant:
 a) pour les exploitations au bénéfice de paiements directs: effectifs de
 référence retenus pour les paiements directs;
 b) pour les exploitations ne bénéficiant pas de paiements directs: effectifs au
 jour de référence défini par l'office des paiements directs;
-c) pour les apiculteurs: effectifs relevés en novembre de l'année précédente;
-4)
+
 5)
+6)
+7)
+8)
 
 2
 
+Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1er janvier 2007
 RS 910.91
-RSN 916.423
+Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1er janvier 2007
+Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1er janvier 2007
 
 916.421.35
+c) pour les apiculteurs: nombre de ruchers relevé en novembre de l'année
+précédente;
 d) pour les autres détenteurs: effectifs des animaux au premier janvier de
 chaque année.
 
@@ -151,9 +160,9 @@ Frais externes
 1. Lutte contre les
 épizooties
 
-Art. 10 Les frais externes de la lutte contre les épizooties sont:
+Art. 109) Les frais externes de la lutte contre les épizooties sont:
 a) les interventions et les prélèvements d'échantillons effectués par des
-vétérinaires externes au service vétérinaire;
+vétérinaires externes au SCAV;
 b) les frais d'analyse d'échantillons, à l'exclusion des analyses effectuées par
 le laboratoire vétérinaire cantonal;
 c) les mandats donnés à des services sanitaires pour animaux;
@@ -195,27 +204,40 @@ spéciaux.
 Calcul de
 l'émolument
 
-Art. 13 Le montant global des émoluments est réparti entre les détenteurs de
-la manière suivante:
-a) pour les apiculteurs et les détenteurs pour lesquels le nombre d'animaux
-pris en considération est déterminé par le service vétérinaire conformément
-à l'article 8, alinéas 3 et 4, les émoluments sont calculés en application de
-l'arrêté annuel du Conseil d'Etat fixant le montant des émoluments (art. 16);
+Art. 1310) Le montant global des émoluments est réparti entre les détenteurs
+de la manière suivante:
+9)
+10)
+
+Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1er janvier 2007
+Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1er janvier 2007
 
 3
 
 916.421.35
-b) le solde après déduction des émoluments prélevés conformément à la lettre
-a est réparti entre les exploitations agricoles mentionnées à l'article 8,
-alinéas 1 et 2, proportionnellement au nombre d'UGB qu'elles détiennent.
+a) les frais liés à la prévention et à la lutte contre les maladies des abeilles
+sont répartis entre les apiculteurs au prorata du nombre de ruchers que
+chacun possède;
+b) pour les détenteurs pour lesquels le nombre d'animaux pris en
+considération est déterminé par le SCAV conformément à l'article 8,
+alinéa 4, les émoluments sont calculés en application de l'arrêté annuel du
+Conseil d'Etat fixant le montant des émoluments (art. 16);
+c) le solde après déduction des émoluments prélevés conformément aux
+lettres a et b est réparti entre les exploitations agricoles mentionnées à
+l'article 8, alinéas 1 et 2, proportionnellement au nombre d'UGB qu'elles
+détiennent.
 Taxe de base
 
-Art. 14 1Une taxe de base est perçue par détenteur afin de couvrir les frais
+Art. 1411) 1Une taxe de base est perçue par détenteur afin de couvrir les frais
 administratifs liés à l'encaissement des émoluments.
 2
 
 La taxe de base est réduite lorsque l'encaissement des émoluments est
 effectué par réduction des paiements directs versés.
+3
+
+Pour les apiculteurs, la taxe de base est comprise dans la taxe forfaitaire
+perçue par rucher.
 Cas particulier
 
 Art. 15 Les équins non agricoles, pour lesquels leurs détenteurs ne touchent
@@ -225,10 +247,9 @@ leur livraison au centre collecteur de sous-produits animaux.
 Arrêté du Conseil
 d'Etat
 
-Art. 16 Le Conseil d'Etat fixe chaque année par voie d'arrêté les frais
+Art. 1612) Le Conseil d'Etat fixe chaque année par voie d'arrêté les frais
 externes déterminants pour le calcul des émoluments, le nombre d'UGB
-retenu, soit le nombre de l'année précédente, le montant de la taxe de base et
-le montant des émoluments.
+retenu, le montant de la taxe de base et le montant des émoluments.
 
 CHAPITRE 4
 Procédure
@@ -248,35 +269,41 @@ l'émolument et de la taxe de base dans son décompte.
 2. Autres
 détenteurs
 
-Art. 18 Le service vétérinaire établit une facture relative au paiement de
-l'émolument et de la taxe de base à l'attention des autres détenteurs (art. 8, al.
-2 à 4).
+Art. 1813) Le SCAV établit une facture relative au paiement de l'émolument et
+de la taxe de base à l'attention des autres détenteurs (art. 8, al. 2 à 4).
 
 Voies de droit
 
-Art. 19 1Les décisions peuvent faire l'objet d'une réclamation motivée dans
+Art. 1914) 1Les décisions peuvent faire l'objet d'une réclamation motivée dans
 les vingt jours à compter de leur notification.
 2
 
-La réclamation est adressée au service vétérinaire. Elle doit exposer
-clairement l'objet de la contestation, ainsi que les faits et les preuves à l'appui.
+La réclamation est adressée au SCAV. Elle doit exposer clairement l'objet de
+la contestation, ainsi que les faits et les preuves à l'appui.
+
+11)
+
+Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1er janvier 2007
+Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1er janvier 2007
+13)
+Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1er janvier 2007
+14)
+Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1er janvier 2007
+12)
+
+4
+
+916.421.35
 3
 
-Le service vétérinaire rend une décision sur réclamation qui peut faire l'objet
-d'un recours dans un délai de vingt jours auprès du Département de
-l'économie, puis, dans un même délai, auprès du Tribunal administratif.
+Le SCAV rend une décision sur réclamation qui peut faire l'objet d'un recours
+dans un délai de vingt jours auprès du Département de l'économie, puis, dans
+un même délai, auprès du Tribunal administratif.
 4
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19796), est applicable.
+197915), est applicable.
 
-6)
-
-4
-
-RSN 152.130
-
-916.421.35
 CHAPITRE 5
 Dispositions finales
 Modification du
@@ -285,44 +312,46 @@ droit en vigueur
 des animaux
 
 Art. 20 Le règlement concernant la police sanitaire des animaux, du 31 mars
-19997), est modifié comme suit:
-Article 448)
-Article 459)
-Article 4710)
-Article 4811)
+199916), est modifié comme suit:
+Article 4417)
+Article 4518)
+Article 4719)
+Article 4820)
 
 2. élimination des
 déchets
 animaux
 
 Art. 21 L'arrêté d'exécution de la loi concernant l'élimination des déchets
-animaux, du 24 janvier 199612), est modifié comme suit:
-Article 1313)
+animaux, du 24 janvier 199621), est modifié comme suit:
+Article 1322)
 
 Entrée en vigueur
 et publication
 
-Art. 22 1Le présent règlement entre en vigueur avec effet rétroactif au 1er
-janvier 2006.
+Art. 22 1Le présent règlement entre en vigueur avec effet rétroactif au
+1er janvier 2006.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise
 
-7)
+15)
 
+RSN 152.130
 RSN 916.421
+17)
 Texte inséré dans ledit R
-9)
+18)
 Texte inséré dans ledit R
-10)
+19)
 Texte inséré dans ledit R
-11)
+20)
 Texte inséré dans ledit R
-12)
+21)
 RSN 916.510.1
-13)
+22)
 Texte inséré dans ledit R
-8)
+16)
 
 5
