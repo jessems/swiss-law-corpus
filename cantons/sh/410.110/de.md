@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.110"
 title: "Schuldekret"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/72400/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/72403/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14328"
 format: "pdf"
 ---
@@ -346,38 +346,18 @@ Dauer
 
 Der Unterricht an der Diplommittelschule umfasst drei Schuljahre.
 
-Die Pädagogische Hochschule 23)
-
 E.
+
+Die Pädagogische Hochschule 23)
 
 § 29 23)
 Zweck
 
 Die Pädagogische Hochschule dient der Aus- und Weiterbildung der Lehrkräfte auf der Stufe Primarschule und Kindergarten.
-§ 30 23)
+§ 30 36)
 Eintritt
-1 Voraussetzungen für den Eintritt zukünftiger Lehrkräfte der Vorschulstufe sind:
 
-a) Besitz eines eidgenössisch anerkannten gymnasialen Maturitätsausweises oder
-b) Besitz eines anerkannten Diploms einer dreijährigen Diplommittelschule oder
-c) Ausweis über eine als gleichwertig anerkannte Vorbildung oder
-d)
-
-eine eidgenössisch anerkannte Berufsmaturität, ein anerkanntes Diplom einer dreijährigen Handelsdiplommittelschule oder ein Abschluss
-einer mindestens dreijährigen anerkannten Berufsausbildung mit einer mehrjährigen Berufserfahrung. Mängel in der Allgemeinbildung
-müssen im Verlaufe des Studiums behoben werden.
-
-2 Voraussetzungen für den Eintritt zukünftiger Lehrkräfte der Primarschule sind:
-
-a) Besitz eines eidgenössisch anerkannten gymnasialen Maturitätsausweises oder
-b) Ausweis über eine als gleichwertig anerkannte Vorbildung oder
-c) ein bestandenes Aufnahmeverfahren, das eine Allgemeinbildung auf Maturitätsniveau gewährleistet; dabei sind vorhandene Qualifikationen
-wie eine eidgenössisch anerkannte Berufsmaturität, ein anerkanntes Diplom einer dreijährigen Diplom- oder Handelsdiplommittelschule
-oder ein Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit einer mehrjährigen Berufserfahrung angemessen zu
-berücksichtigen.
-Das Erziehungsdepartement kann die Kantonsschule beauftragen, Kurse anzubieten, die auf das Aufnahmeverfahren vorbereiten.
-3 Das Aufnahmeverfahren wird durch Verordnung des Erziehungsrates geregelt.
-
+Das Aufnahmeverfahren wird durch Verordnung des Erziehungsrates geregelt.
 § 31 23)
 Dauer und Inhalte
 1 Die Ausbildung an der Pädagogischen Hochschule dauert drei Jahre (sechs Semester) und schliesst mit den Prüfungen für das Lehrdiplom ab.
@@ -498,7 +478,6 @@ Verpflichtung für die Durchführung von Lagern
 
 Die Schulbehörde kann Lehrer verpflichten, Klassen-, Sport- und Ferienlager oder andere Veranstaltungen für öffentliche Schulen während der
 Schul- oder Ferienzeit zu leiten.
-
 § 46 3)
 Dauer der Unterrichtslektionen
 
@@ -537,6 +516,7 @@ Pädagogische Hochschule 24)
 Altersentlastung
 1 Lehrer, die das 57. Altersjahr vollendet haben, werden in ihrer wöchentlichen Unterrichtsverpflichtung um zwei, solche, die das 60. Altersjahr
 erreicht haben, um drei Lektionen entlastet. Entlastete Lehrer dürfen keine Überstunden erteilen. 26)
+
 2 Lehrer, die auf die Altersentlastung verzichten, haben ein entsprechendes Gesuch an die Schulbehörde zu richten.
 
 § 48
@@ -610,6 +590,7 @@ Schulbehörden
 1 Die Schulbehörde ist gegenüber den Lehrern, den Schülern und deren Eltern im Rahmen der gesetzlichen Bestimmungen über die Befugnisse
 
 der Schulbehörden weisungsberechtigt.
+
 2 Die Schulbehörde hat im wesentlichen folgende Aufgaben und Befugnisse:
 
 a) sie beaufsichtigt die allgemeine Schulführung sowie das Schulverhalten der Schüler;
@@ -679,6 +660,7 @@ Schullasten
 Beitragsleistung des Kantons
 
 Der Anteil des Kantons an den Ausgaben für die Kindergärten, die Primar- und die Orientierungsschulen, deren Träger die Gemeinden sind,
+
 beträgt 43,5 Prozent der Aufwendungen für die Lehrerbesoldungen gemäss kantonalen Ansätzen 32) , eingeschlossen die Arbeitgeberbeiträge für
 Sozialversicherungen.
 § 62
@@ -728,7 +710,6 @@ Amtsblatt 1981, S. 853; Rechtsbuch 1964, Nr. 5
 4) Fassung gemäss D des GR vom 24. März 1986, in Kraft getreten ab Schuljahr
 1990/91 (Amtsblatt 1986, S. 303).
 5) Fassung gemäss GRB vom 6. März 1995, in Kraft getreten am 1. August 1995
-
 (Amtsblatt 1995, S. 362).
 6) SHR 411.102.
 7) Fassung gemäss GRB vom 4. November 1996, in Kraft getreten am 1. August
@@ -745,10 +726,11 @@ August 1997 (Amtsblatt 1996, S. 1609).
 1998 (Amtsblatt 1998, S. 669).
 13) SHR 410.302, 413.105.
 14) SHR 413.102.
+
 15) SHR 410.303.
 17) SHR 180.110.
 18) SHR 410.100.
-19) SHR 46.111.
+19) SHR 410.111.
 20) Amtsblatt 1981, S. 853.
 21) Fassung gemäss GRB vom 20. September 1999, in Kraft getreten am 1.
 Januar 2001 (Amtsblatt 1999, S. 1349).
@@ -775,8 +757,9 @@ Abteilungsstunden führen.
 (Amtsblatt 2004, S. 883).
 30) Eingefügt durch KRB vom 19. Januar 2004, in Kraft getreten am 1. Januar
 2005 (Amtsblatt 2004, S. 1332).
-31) Aufgehoben durch G vom 3. Mai 2004, in Kraft getreten am 1. Januar 2005
+Aufgehoben durch G vom 3. Mai 2004, in Kraft getreten am 1. Januar 2005
 (Amtsblatt 2004, S. 1825, S. 1875).
+31)
 32) Fassung gemäss G vom 3. Mai 2004, in Kraft getreten am 1. Januar 2005
 (Amtsblatt 2004, S. 1825, S. 1875).
 33) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004
@@ -789,3 +772,5 @@ Kindergarten Modell K 1 gemäss Vorlage des Regierungsrates vom 30.
 November 2004 und für die Primarschule Modell P2+ gemäss Vorlage der
 Spezialkommission vom 24. Februar 2005 zur Einführung von umfassenden
 Blockzeiten am Kindergarten und an der Primarschule.
+36) Fassung gemäss KRB vom 8. Mai 2006, in Kraft getreten am 1. Januar 2007
+(Amtsblatt 2006, S. 1157).
