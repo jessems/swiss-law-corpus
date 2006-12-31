@@ -4,8 +4,8 @@ sr: "172.220.111.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/424"
 title: "Ordinanza del DDPS del 21 giugno 2005 sulla valutazione delle funzioni particolari nel DDPS (Ordinanza sulla valutazione delle funzioni nel DDPS)"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/424/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-424-20050701-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/424/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-424-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DDPS
 sulla valutazione delle funzioni particolari nel DDPS
 (Ordinanza sulla valutazione delle funzioni nel DDPS)
-del 21 giugno 2005 (Stato 28 giugno 2005)
+del 21 giugno 2005 (Stato 19 dicembre 2006)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport (DDPS);
@@ -28,7 +28,7 @@ Oggetto
 1 La presente ordinanza disciplina l’assegnazione delle funzioni particolari del DDPS
 
 a una classe di stipendio secondo l’articolo 36 OPers.
-2 Le valutazioni delle funzioni figurano negli allegati 1 a 10.
+2 Le valutazioni delle funzioni figurano negli allegati 1–11.2
 
 Art. 2
 
@@ -61,6 +61,8 @@ all’articolo 53 lettere a e b OPers. Le classificazioni di singoli posti nelle
 RU 2005 2481
 1
 RS 172.220.111.3
+2
+Nuovo testo giusta il n. I dell’O del DDPS del 13 dic. 2006 (RU 2006 5275).
 
 1
 
@@ -75,7 +77,7 @@ Art. 3
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DDPS del 14 novembre 2001 2 sulla valutazione delle funzioni
+L’ordinanza del DDPS del 14 novembre 2001 3 sulla valutazione delle funzioni
 particolari nel DDPS è abrogata.
 Art. 4
 
@@ -83,7 +85,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2005.
 
-2
+3
 
 2
 
@@ -162,7 +164,7 @@ Cartografi che eseguono lavori cartografici particolarmente difficili.
 Valutazione delle funzioni nel DDPS
 
 172.220.111.343.1
-Allegato 3
+Allegato 34
 (art. 1)
 
 Militari di professione
@@ -180,174 +182,151 @@ Ufficiale di professione
 15
 
 Aspiranti ufficiali di professione in possesso di una maturità federale
-o cantonale durante il ciclo di studi di bachelor all’Accademia
-militare del Politecnico federale di Zurigo (ACMIL).
+o cantonale, durante il ciclo di studi di bachelor all’Accademia
+militare del Politecnico federale di Zurigo (ACMIL), o che hanno
+concluso un tirocinio della durata di almeno tre anni, durante la
+formazione di base di ufficiale di professione alla Scuola militare 1.
 2
 
 Ufficiale di professione
 
 18
 
-Aspiranti ufficiali di professione in possesso di un diploma universitario o di un diploma di una scuola universitaria professionale
-durante il corso di diploma all’ACMIL.
+Aspiranti ufficiali di professione in possesso di un diploma
+universitario o di un diploma di una scuola universitaria
+professionale, durante il corso di diploma all’ACMIL.
 3
 
-Ufficiale di professione (ufficiale d’istruzione)
+Ufficiale di professione
 
 22
 
-Ufficiali di professione che hanno concluso con successo il corso di
-formazione di base per ufficiali d’istruzione e che sono impiegati in
-qualità di comandanti di compagnia (cdt cp)/ufficiali di professione
-d’unità o in qualità di insegnanti specialisti.
+Ufficiali di professione che hanno concluso con successo la formazione di base all’ACMIL (ciclo di studi di bachelor, corso di diploma)
+o la Scuola militare 1 e che sono impiegati in qualità di ufficiali di
+professione d’unità in scuole e corsi, in qualità di capiclasse in scuole
+per i quadri e scuole specializzate oppure in qualità di ufficiali di
+professione della musica militare.
 (Gruppo d’impiego 1)
 4
 
 Ufficiale di professione
 
-22
-
-Ufficiali di professione che hanno concluso con successo la
-formazione di base all’ACMIL (ciclo di studi di bachelor, corso di
-diploma) e che sono impiegati in qualità di ufficiali di professione
-d’unità in scuole e corsi, in qualità di capiclasse in scuole per i quadri
-e scuole specializzate oppure in qualità di ufficiali di
-professione della musica militare.
-(Gruppo d’impiego 1)
-5
-
-Ufficiale di professione
-
 24
 
-Ufficiali di professione della musica militare impiegati in qualità di
-capi dell’esercizio/dell’istruzione della musica militare.
-6
+Ufficiali di professione della musica militare impiegati in qualità
+di capi dell’esercizio/dell’istruzione della musica militare.
+5
 
 Ufficiale di professione
 
 26
 
-Ufficiali di professione che hanno concluso con successo la
-formazione di base all’ACMIL (ciclo di studi di bachelor, corso di
-diploma) e che sono impiegati – in maniera versatile, in settori militari
-centrali e nell’intera gamma della loro istruzione – in qualità di
-ufficiali di professione d’unità in scuole e corsi, in qualità di ufficiali
-di professione in stati maggiori incaricati delle prove, in qualità di
+Ufficiali di professione che hanno concluso con successo la formazione di base all’ACMIL (ciclo di studi di bachelor, corso di diploma)
+o la Scuola militare 2 e che sono impiegati – in maniera versatile e
+nell’intera gamma della loro istruzione – in qualità di ufficiali di
+professione d’unità in scuole e corsi, in qualità di capiclasse in scuole
+per i quadri e scuole specializzate oppure in funzioni
+equipollenti.
+(Gruppo d’impiego 2)
+
+4
+
+Nuovo testo giusta il n. II dell’O del DDPS del 13 dic. 2006 (RU 2006 5275).
+
 5
 
 172.220.111.343.1
 
-Numero
-
 Personale federale
+
+Numero
 
 Funzione, criteri di valutazione
 
 Classe di
 stipendio
 
-capiclasse in scuole per i quadri e scuole specializzate oppure in
-funzioni di stato maggiore.
-(Gruppo d’impiego 2)
-7
+6
 
 Ufficiale di professione
 
 27
 
-Ufficiali di professione che hanno concluso con successo la
-formazione di base all’ACMIL (ciclo di studi di bachelor, corso di
-diploma) e il corso di formazione supplementare I (Cfo suppl I) e che
-sono impiegati in qualità di sostituti del comandante di scuola (sost
-cdt scuola), in qualità di sost cdt cen recl, in qualità di capiclasse nel
-comando dell’Istruzione superiore dei quadri dell’esercito (ISQ)
-oppure in funzioni equipollenti in seno a stati maggiori.
+Ufficiali di professione che hanno concluso con successo la formazione di base all’ACMIL (ciclo di studi di bachelor, corso di diploma)
+o la Scuola militare 2 nonché il corso di formazione supplementare I
+(Cfo suppl I) e che sono impiegati in qualità di sostituti del comandante di scuola (sost cdt scuola), di capiclasse nel comando
+dell’Istruzione superiore dei quadri dell’esercito (ISQ) oppure in
+funzioni equipollenti.
 (Gruppo d’impiego 3)
-8
+7
 
 Ufficiale di professione
 
 28
 
-Ufficiali di professione che hanno concluso con successo la
+Ufficiali di professione che di regola hanno concluso con successo la
 formazione di base all’ACMIL (ciclo di studi di bachelor, corso di
-diploma) e il Cfo suppl II e che sono impiegati in qualità di sost cdt
-della Scuola per sottufficiali di professione dell’esercito (SSPE), cdt
-di scuola in piccole scuole, cdt del Centro di competenza (CC) musica
-militare, cdt ufficio coord reg ter 2, cdt del Centro d’istruzione delle
-truppe meccanizzate (CIM), cdt della piazza d’armi di Berna, cdt
-Centro d’istruzione dell’artiglieria (CIA) Est, cdt CC formazione di
-guida dell’esercito (CC FGEs) oppure in funzioni equipollenti in seno
-a stati maggiori.
+diploma) e il corso di formazione supplementare II (Cfo suppl II) e
+che sono impiegati in qualità di cdt di scuola in piccole scuole
+oppure in funzioni equipollenti.
 (Gruppo d’impiego 3+)
-9
+8
 
 Ufficiale di professione
 
 29
 
-Ufficiali di professione che hanno concluso con successo la
-formazione di base all’ACMIL (ciclo di studi di bachelor, corso di
-diploma) e il Cfo suppl II e che sono impiegati in qualità di cdt scuola,
-cdt cen recl, cdt Cfo sottufficiali superiori, cdt CC servizio veterinario
-dell’esercito, cdt corsi di formazione ACMIL, cdt di corsi di formazione della truppa, di corsi di formazione di stato maggiore e di corsi
-di formazione tecnica, cdt del simulatore di condotta, cdt ufficio coord
-reg ter (1, 3 e 4), cdt CIA Ovest/cdt pz armi, cdt della piazza d’armi di
-Thun, addetti alla difesa oppure in funzioni
-equipollenti in seno a stati maggiori.
+Ufficiali di professione che di regola hanno concluso con successo
+la formazione di base all’ACMIL (ciclo di studi di bachelor, corso
+di diploma) e il Cfo suppl II e che sono impiegati in qualità di cdt
+scuola, addetti alla difesa oppure in funzioni equipollenti.
 (Gruppo d’impiego 4)
-10
+9
 
 Ufficiale di professione
-Ufficiali di professione che hanno concluso con successo la
-formazione di base all’ACMIL (ciclo di studi di bachelor, corso di
-diploma) e il Cfo suppl II e che sono impiegati in qualità di sost cdt di
-
-6
 
 30
 
+Ufficiali di professione che di regola hanno concluso con successo la
+formazione di base all’ACMIL (ciclo di studi di bachelor, corso di
+diploma) e il Cfo suppl II e che sono impiegati in qualità di sost cdt di
+una formazione d’addestramento (FOA) oppure in funzioni equipollenti.
+(Gruppo d’impiego 5)
+10
+
+Ufficiale di professione
+Ufficiali di professione che di regola hanno concluso con successo la
+formazione di base all’ACMIL (ciclo di studi di bachelor, corso di
+diploma) e il Cfo suppl II e che sono impiegati in qualità di vicedirettore dell’ACMIL, cdt dei CC SWISSINT e NBC, cdt della SSPE
+oppure in funzioni equipollenti.
+(Gruppo d’impiego 5)
+
+6
+
+31
+
 Valutazione delle funzioni nel DDPS
 
-Numero
-
 172.220.111.343.1
+
+Numero
 
 Funzione, criteri di valutazione
 
 Classe di
 stipendio
 
-una formazione d’addestramento (FOA), cdt del Centro d’istruzione
-delle Forze terrestri, cdt CC servizio alpino dell’esercito, cdt cdo gran
-oppure in funzioni equipollenti in seno a stati maggiori.
-(Gruppo d’impiego 5)
 11
-
-Ufficiale di professione
-
-31
-
-Ufficiali di professione che hanno concluso con successo la
-formazione di base all’ACMIL (ciclo di studi di bachelor, corso di
-diploma) e il Cfo suppl II e che sono impiegati in qualità di sost capi
-dell’istruzione/capi di stato maggiore, cdt dei CC SWISSINT e ABC,
-cdt della SSPE oppure in funzioni equipollenti in seno a stati
-maggiori.
-(Gruppo d’impiego 5)
-12
 
 Sottufficiale di professione
 
 13
 
-Aspiranti sottufficiali di professione che hanno concluso con
-successo un tirocinio della durata di almeno tre anni o una
-formazione equipollente e che rivestono il grado di sottufficiale
-superiore, durante la formazione di base di sottufficiale di
-professione.
-13
+Aspiranti sottufficiali di professione che hanno concluso un tirocinio
+della durata di almeno tre anni o una formazione equipollente e che
+rivestono il grado di sottufficiale, durante la formazione di base di
+sottufficiale di professione.
+12
 
 Sottufficiale di professione
 
@@ -356,30 +335,50 @@ Sottufficiale di professione
 Sottufficiali di professione che hanno concluso con successo la
 formazione di base presso la SSPE e che sono impiegati in qualità di
 insegnanti specialisti in scuole, corsi di formazione e corsi oppure in
-funzioni equipollenti in seno a stati maggiori.
+funzioni equipollenti.
 (Gruppo d’impiego 1)
-14
+13
 
 Sottufficiale di professione
 
 19
 
-Sottufficiali di professione impiegati in maniera versatile, nell’intera
-gamma della loro istruzione, come insegnanti specialisti o come appo
-istr, amministratori di scuola, maestri di guida dell’esercito, capi
-servizi/circol e trsp/monitori sportivi militari in scuole, corsi e corsi di
-formazione, capi Organizzazione Cfo ISQ oppure
-sottufficiali di professione pz armi.
+Sottufficiali di professione che hanno concluso con successo la
+formazione di base e che sono impiegati in maniera versatile,
+nell’intera gamma della loro istruzione, come insegnanti specialisti o
+come maestri di guida dell’esercito, capi servizi/circol e trsp, capi
+Organizzazione Cfo ISQ oppure in funzioni equipollenti.
 (Gruppo d’impiego 2)
-15
+14
 
 Sottufficiale di professione
 
 20
 
-Sottufficiali di professione che esercitano una funzione con elevate
-responsabilità a livello tecnico e d’istruzione.
+Sottufficiali di professione che hanno concluso con successo la
+formazione di base e che esercitano una funzione con elevate responsabilità a livello tecnico e d’istruzione.
 (Gruppo d’impiego 2+)
+15
+
+Sottufficiale di professione
+
+21
+
+Sottufficiali di professione che hanno concluso con successo il Cfo
+suppl I e che sono impiegati in qualità di capi dei settori specialistici,
+capiclasse in scuole per i quadri oppure in funzioni equipollenti.
+(Gruppo d’impiego 3)
+16
+
+Sottufficiale di professione
+
+22
+
+Sottufficiali di professione che hanno concluso con successo il Cfo
+suppl II e che sono impiegati in qualità di capiclasse presso la SSPE,
+di aiuti di comando di cdt scuola, di capi dell’istruzione specialistica
+oppure in funzioni equipollenti.
+(Gruppo d’impiego 4)
 
 7
 
@@ -394,38 +393,18 @@ Funzione, criteri di valutazione
 Classe di
 stipendio
 
-16
-
-Sottufficiale di professione
-
-21
-
-Sottufficiali di professione che hanno concluso con successo il Cfo
-suppl I e che sono impiegati in qualità di capi settore specialistico,
-capiclasse in scuole per i quadri, monitori sportivi militari/di sport di
-punta oppure in funzioni equipollenti in seno a stati maggiori.
-(Gruppo d’impiego 3)
 17
 
 Sottufficiale di professione
 
-22
+23
 
-Sottufficiali di professione che hanno concluso con successo il Cfo
-suppl II e che sono impiegati in qualità di capiclasse presso la SSPE,
-di aiuti di comando di cdt scuola o di responsabili Cfo FGEs.
-(Gruppo d’impiego 4)
-18
-
-Sottufficiale di professione
 Sottufficiali di professione che hanno concluso con successo il Cfo
 suppl II e che sono impiegati in qualità di aiuti cdo livello D, FT e FA,
 BLEs, ISQ, capi dell’istruzione, cdt FOA oppure in qualità di capicorso presso la SSPE.
 (Gruppo d’impiego 5)
 
 8
-
-23
 
 Valutazione delle funzioni nel DDPS
 
@@ -536,7 +515,7 @@ violazioni del diritto internazionale umanitario.
 Valutazione delle funzioni nel DDPS
 
 172.220.111.343.1
-Allegato 5
+Allegato 55
 (art. 1)
 
 Personale aeronavigante delle Forze aeree
@@ -553,68 +532,61 @@ Pilota militare di professione
 
 15
 
-Aspiranti piloti durante la formazione presso la scuola per piloti delle
-Forze aeree.
+Aspiranti piloti militari di professione durante l’istruzione di base
+di pilota militare di professione.
 2
-
-Pilota militare di professione
-
-17
-
-Piloti militari di professione durante la formazione presso la scuola
-per piloti militari di professione.
-3
 
 Pilota militare di professione
 
 24
 
-Piloti militari di professione che hanno concluso con successo la
-formazione di base e che sono impiegati in qualità di piloti militari di
-professione.
-4
+Piloti militari di professione che sono impiegati in qualità di piloti
+o di istruttori di volo oppure in funzioni equipollenti.
+3
 
-Comandante di squadriglia
+Pilota militare di professione
 
 25
 
-Piloti militari di professione che comandano una squadriglia
-d’aviazione.
-5
+Piloti militari di professione con elevate responsabilità a livello di
+condotta e che sono impiegati in qualità di cdt di squadriglia oppure in
+funzioni equipollenti.
+4
 
-Operatori di bordo di professione
-
-19
-
-Ufficiali di professione impiegati in qualità di operatori di bordo di
-professione, operatori FLIR di professione o fotografi di bordo di
-professione.
-6
-
-Operatori di bordo di professione
-
-20
-
-Operatori di bordo di professione, operatori FLIR di professione o
-fotografi di bordo di professione i cui compiti presentano esigenze
-particolarmente elevate.
-7
-
-Operatori di bordo di professione
-
-22
-
-Operatori di bordo di professione, operatori FLIR di professione o
-fotografi di bordo di professione che nell’ambito delle Forze aeree
-svolgono autonomamente attività particolarmente difficili.
-8
-
-Capo specialista
+Pilota militare di professione
 
 26
 
-Piloti militari di professione ai quali è affidata la direzione di un
-servizio specializzato.
+Piloti militari di professione con elevate responsabilità a livello di
+condotta o con responsabilità specialistiche autonome e che sono
+impiegati in qualità di cdt di squadra, di capi di servizi specialistici
+oppure in funzioni equipollenti.
+5
+
+Pilota militare di professione
+
+27
+
+Piloti militari di professione con elevate responsabilità a livello di
+condotta e con competenze ampliate e che sono impiegati in qualità di
+cdt del corso di selezione dei piloti/istruzione aeronautica di base, cdt
+del Servizio di trasporto aereo della Confederazione oppure in funzioni equipollenti.
+6
+
+Pilota militare di professione
+
+28
+
+Piloti militari di professione con elevate responsabilità a livello di
+condotta, elevate responsabilità specialistiche e competenze ampliate
+e che sono impiegati in qualità di capo del Corpo degli aviatori di
+professione delle Forze aeree, capo della difesa aerea, capo della
+ricognizione aerea, capo del trasporto aereo oppure in funzioni
+equipollenti.
+
+5
+
+Nuovo testo giusta il n. II dell’O del DDPS del 13 dic. 2006 (RU 2006 5275).
 
 11
 
@@ -629,16 +601,53 @@ Funzione, criteri di valutazione
 Classe di
 stipendio
 
+7
+
+Pilota militare di professione
+
+29
+
+Piloti militari di professione con elevate responsabilità a livello di
+condotta, elevate responsabilità specialistiche, competenze ampliate e
+un ampio settore di condotta e che sono impiegati in qualità di cdt
+della Scuola per piloti delle Forze aeree, capo ATM, capo PPP oppure
+in funzioni equipollenti.
+8
+
+Operatore di bordo di professione
+
+19
+
+Operatori di bordo di professione impiegati in qualità di operatori di
+bordo di professione, operatori FLIR di professione o fotografi di
+bordo di professione.
 9
 
-Caposettore
+Operatore di bordo di professione
 
-28
+20
 
-Piloti militari di professione ai quali è affidata la direzione di un
-settore.
+Operatori di bordo di professione, operatori FLIR di professione o
+fotografi di bordo di professione i cui obblighi comportano esigenze
+particolarmente elevate.
+10
+
+Operatore di bordo di professione
+
+22
+
+Operatori di bordo di professione, operatori FLIR di professione o
+fotografi di bordo di professione che svolgono autonomamente
+attività particolarmente difficili nel settore delle Forze aeree.
+11
+
+Operatore di bordo di professione
+Operatori di bordo di professione con elevate responsabilità specialistiche e che sono impiegati in qualità di capi di servizi specialistici
+oppure in funzioni equipollenti.
 
 12
+
+26
 
 Valutazione delle funzioni nel DDPS
 
@@ -967,3 +976,286 @@ provvedono a raccogliere e a mettere a disposizione tutte le informazioni concer
 esterni alla protezione della popolazione.
 
 18
+
+Valutazione delle funzioni nel DDPS
+
+172.220.111.343.1
+Allegato 116
+(art. 1)
+
+Ufficiale di professione specialista, sottufficiale di professione
+specialista, soldato di professione
+Numero
+
+Funzione, criteri di valutazione
+
+Classe di
+stipendio
+
+1
+
+Ufficiale di professione specialista
+
+10
+
+Aspiranti ufficiali di professione specialisti che hanno concluso un
+tirocinio della durata di almeno tre anni durante l’istruzione di base di
+membro della formazione di esploratori e di granatieri dell’esercito
+nonché della polizia militare.
+2
+
+Ufficiale di professione specialista
+
+17
+
+Ufficiali di professione specialisti che hanno concluso con successo
+l’istruzione di base della formazione di esploratori e di granatieri
+dell’esercito e che sono impiegati in qualità di capi sez nella formazione di esploratori e di granatieri dell’esercito.
+3
+
+Ufficiale di professione specialista
+
+18
+
+Ufficiali di professione specialisti che hanno concluso un tirocinio
+della durata di almeno tre anni e un’istruzione in materia di sicurezza e
+che sono impiegati in qualità di capi sez PM mob.
+4
+
+Ufficiale di professione specialista
+
+19
+
+Ufficiali di professione specialisti che hanno concluso un tirocinio
+della durata di almeno tre anni, un’istruzione in materia di sicurezza e
+un’istruzione supplementare nel settore della protezione delle persone
+e che sono impiegati in qualità di capi sez DPPM.
+5
+
+Ufficiale di professione specialista
+
+20
+
+Ufficiali di professione specialisti che hanno concluso un tirocinio
+della durata di almeno tre anni e un’istruzione in materia di sicurezza,
+che hanno conoscenze ampliate nei settori della sicurezza o della
+polizia oppure dell’eliminazione di munizioni inesplose e che sono
+impiegati in qualità di sost cdt cp mob, uff impiego PM/sost capo
+impg, capo sez DSPM o capo dist KAMIBES.
+
+6
+
+Introdotto dal n. II dell’O del DDPS del 13 dic. 2006 (RU 2006 5275).
+
+19
+
+172.220.111.343.1
+
+Personale federale
+
+Numero
+
+Funzione, criteri di valutazione
+
+Classe di
+stipendio
+
+6
+
+Ufficiale di professione specialista
+
+21
+
+Ufficiali di professione specialisti che hanno concluso un tirocinio
+della durata di almeno tre anni e un’istruzione in materia di sicurezza,
+che hanno conoscenze ampliate e che sono impiegati in qualità di uff
+impg o in funzioni equipollenti.
+7
+
+Ufficiale di professione specialista
+
+22
+
+Ufficiali di professione specialisti che hanno concluso un tirocinio
+della durata di almeno tre anni e un’istruzione in materia di sicurezza,
+che hanno conoscenze ampliate e che sono impiegati in qualità di sost
+cdt/capi impg, uff SSPM, uff impg EOD/PSO o in funzioni equipollenti.
+8
+
+Ufficiale di professione specialista
+
+23
+
+Ufficiali di professione specialisti che hanno concluso un tirocinio
+della durata di almeno tre anni e un’istruzione in materia di sicurezza,
+che hanno conoscenze ampliate e che sono impiegati in qualità di capi
+dell’istruzione KAMIR o di capi Pianificazione dell’impiego del
+personale e personale della truppa o in funzioni equipollenti.
+9
+
+Ufficiale di professione specialista
+
+24
+
+Ufficiali di professione specialisti che hanno concluso un tirocinio
+della durata di almeno tre anni e un’istruzione di polizia o
+un’istruzione speciale nei settori dello sminamento, «EOD» o «PSO»
+e che sono impiegati in qualità di cdt cp, capi pol crim mil, cdt DPPM,
+cdt dist o capi EOD/PSO.
+10
+
+Sottufficiale di professione specialista
+
+10
+
+Aspiranti sottufficiali di professione specialisti che hanno concluso un
+tirocinio della durata di almeno tre anni durante l’istruzione di base di
+membro della formazione di esploratori e di granatieri dell’esercito
+nonché della polizia militare.
+11
+
+Sottufficiale di professione specialista
+
+13
+
+Sottufficiali di professione specialisti che hanno concluso un tirocinio
+della durata di almeno tre anni e un’istruzione in materia di sicurezza e
+che sono impiegati in qualità di capi nuclei PM mob.
+
+20
+
+Valutazione delle funzioni nel DDPS
+
+172.220.111.343.1
+
+Numero
+
+Funzione, criteri di valutazione
+
+Classe di
+stipendio
+
+12
+
+Sottufficiale di professione specialista
+
+14
+
+Sottufficiali di professione specialisti che hanno concluso un tirocinio
+della durata di almeno tre anni nonché un’istruzione in materia
+di sicurezza o, con successo, l’istruzione di base di membro della
+formazione di esploratori e di granatieri dell’esercito e che sono
+impiegati in qualità di sost capigruppo PM mob, di incaricati
+dell’appoggio all’istruzione nelle formazioni d’addestramento, di
+capigruppo in seno alla formazione di esploratori e di granatieri
+dell’esercito o in funzioni equipollenti.
+13
+
+Sottufficiale di professione specialista
+
+15
+
+Sottufficiali di professione specialisti che hanno concluso un tirocinio
+della durata di almeno tre anni e un’istruzione di polizia e che sono
+impiegati in qualità di suff PM, spec DPPM o in funzioni equipollenti.
+14
+
+Sottufficiale di professione specialista
+
+16
+
+Sottufficiali di professione specialisti che hanno concluso un tirocinio
+della durata di almeno tre anni nonché un’istruzione in materia di
+sicurezza o un’istruzione di polizia oppure un’istruzione speciale e
+che sono impiegati in qualità di sost capiposto PM, capigruppo PM
+mob, spec DSPM o in funzioni equipollenti.
+15
+
+Sottufficiale di professione specialista
+
+17
+
+Sottufficiali di professione specialisti che hanno concluso un tirocinio
+della durata di almeno tre anni nonché un’istruzione in materia
+di sicurezza o un’istruzione di polizia oppure un’istruzione speciale
+(protezione delle persone, KAMIBES), che hanno conoscenze
+ampliate e che sono impiegati in qualità di sost capi sez PM mob, di
+capigruppo DPPM, di spec KAMIBES, di incaricati dell’appoggio
+all’istruzione nelle formazioni d’addestramento (FSEA 1) o in funzioni equipollenti.
+16
+
+Sottufficiale di professione specialista
+
+18
+
+Sottufficiali di professione specialisti che hanno concluso un tirocinio
+della durata di almeno tre anni nonché un’istruzione in materia
+di sicurezza o un’istruzione di polizia oppure un’istruzione speciale
+(pronto intervento, KAMIBES), che hanno conoscenze ampliate e che
+sono impiegati in qualità di suff impg, capiposto PM, capigruppo
+DSPM, esperti KAMIBES o in funzioni equipollenti.
+
+21
+
+172.220.111.343.1
+
+Numero
+
+17
+
+Personale federale
+
+Funzione, criteri di valutazione
+
+Classe di
+stipendio
+
+Sottufficiale di professione specialista
+
+19
+
+Sottufficiali di professione specialisti che hanno concluso un tirocinio
+della durata di almeno tre anni nonché un’istruzione in materia di
+sicurezza o un’istruzione di polizia oppure un’istruzione speciale e
+che sono impiegati in qualità di capi dei settori specialistici, capi
+FUM/aiuti cdo dei cdt o in funzioni equipollenti.
+18
+
+Sottufficiale di professione specialista
+
+21
+
+Sottufficiali di professione specialisti che hanno concluso un tirocinio
+della durata di almeno tre anni e un’istruzione di polizia, che
+hanno conoscenze in materia di polizia criminale e che sono impiegati
+in qualità di suff pol crim mil.
+19
+
+Soldato di professione
+
+10
+
+Aspiranti soldati di professione che hanno concluso un tirocinio della
+durata di almeno tre anni durante l’istruzione di base di membro della
+formazione di esploratori e di granatieri dell’esercito nonché della
+polizia militare.
+20
+
+Soldato di professione
+
+12
+
+Soldati di professione che hanno concluso un tirocinio della durata
+di almeno tre anni e un’istruzione in materia di sicurezza e che sono
+impiegati in qualità di sdt PM mob.
+21
+
+Soldato di professione
+Soldati di professione che hanno concluso un tirocinio della durata
+di almeno tre anni, che hanno conoscenze ampliate e che sono
+impiegati in qualità di specialisti nel campo del materiale e/o
+delle munizioni.
+
+22
+
+13
