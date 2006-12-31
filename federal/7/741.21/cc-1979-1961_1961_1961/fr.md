@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961"
 title: "Ordonnance du 5 septembre 1979 sur la signalisation routière (OSR)"
 short: "OSR"
 lang: "fr"
-version: "2006-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20060301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20060301-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance sur la signalisation routière
 741.21
 
 (OSR)
-du 5 septembre 1979 (Etat le 13 septembre 2005)
+du 5 septembre 1979 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 2, 6, 32, 57, 103, al. 1 et 106, al. 1, de la loi fédérale du 19 décembre 1958
@@ -2994,8 +2994,8 @@ Nouvelle teneur selon le ch. I de l’O du 1er avril 1998, en vigueur depuis le 
 (RO 1998 1440).
 183 Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006
 (RO 2005 4495).
-184 Introduit par le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989
-438).
+184 Introduit par le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
+(RO 1989 438).
 
 46
 
@@ -3699,7 +3699,7 @@ semi-autoroute».
 désigne les prochains centres de destination de première importance, le cas échéant,
 d’autres centres de destination de seconde importance qui se trouvent sur les deux
 branches. Ce panneau peut être remplacé, au besoin, par le «Panneau de présélection
-au-dessus d’une voie de circulation sur autoroute ou semi-autoroute». 230
+au-dessus d’une voie de circulation sur autoroute ou semi-autoroute».230
 5 Si
 
 le nombre des voies n’augmente pas avant une ramification, la distance à
@@ -4359,7 +4359,7 @@ Art. 106264
 
 741.21
 
-Requête et recours
+Requête265
 
 1 Peuvent faire l’objet d’une requête:
 
@@ -4370,15 +4370,14 @@ notamment lorsque des signaux ou des marques non prévus sont utilisés,
 lorsque des signaux ou des marques ont été placés alors qu’ils n’étaient pas
 nécessaires ou lorsqu’ils font défaut à un endroit où ils sont nécessaires;
 
-b.265 les signaux qui, selon l’art. 107, al. 1, 3 et 4, ne doivent faire l’objet ni d’une
+b.266 les signaux qui, selon l’art. 107, al. 1, 3 et 4, ne doivent faire l’objet ni d’une
 décision ni d’une publication, ainsi que les marques, dans la mesure où le
 requérant dénonce une infraction aux exigences légales posées pour leur
 mise en place. Est exclue toute requête contre des signaux et des marques
 dont la mise en place a été ordonnée ou admise par la Confédération
-(art. 104, al. 3 et 4; art. 13, al. 2, SDR266 en relation avec l’art. 19, al. 1,
+(art. 104, al. 3 et 4; art. 13, al. 2, SDR267 en relation avec l’art. 19, al. 1,
 let. g et h).
-2 Les décisions cantonales de dernière instance peuvent être attaquées par voie de
-recours, conformément aux dispositions générales relatives à l’organisation judiciaire.267
+2 ...268
 
 Chapitre 15 Réglementations et restrictions du trafic
 Art. 107
@@ -4389,28 +4388,34 @@ Principes
 
 voies de droit, les réglementations locales du trafic (art. 3, al. 3 et 4, LCR) qui sont
 indiquées par des signaux de prescription ou de priorité ou par d’autres signaux
-ayant un caractère de prescription.268 Ces signaux ne peuvent être mis en place que
-lorsque la décision est exécutoire. Les al. 2, 3 et 4 sont réservés.269
+ayant un caractère de prescription.269 Ces signaux ne peuvent être mis en place que
+lorsque la décision est exécutoire. Les al. 2, 3 et 4 sont réservés.270
 2 Lorsque la sécurité routière l’exige, l’autorité ou l’office fédéral peuvent mettre en
 place des signaux indiquant des réglementations locales du trafic au sens de l’al. 1
 avant que la décision n’ait été publiée; ils ne peuvent toutefois le faire que pour
-60 jours au plus.270
+60 jours au plus.271
 
 264
 265
+
 266
 267
 268
+
 269
 270
+271
 
 Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
 (RO 1989 438).
+Nouvelle teneur selon le ch. II 63 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
+du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
 Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006
 (RO 2005 4495).
 RS 741.621
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3213).
+Abrogé par le ch. II 63 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+(RO 2006 4705).
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3213).
 Nouvelle teneur selon le ch. I de l’O du 12 fév. 1992, en vigueur depuis le 15 mars 1992
@@ -4425,11 +4430,11 @@ Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 
 Circulation routière
 
 2bis Les réglementations locales du trafic introduites à titre expérimental ne seront
-pas ordonnées pour une durée supérieure à une année.271
+pas ordonnées pour une durée supérieure à une année.272
 3 Aucune décision formelle ni aucune publication n’est nécessaire pour la mise en
 
 place des marques ainsi que des signaux suivants:
-a.272 «Circulation interdite aux véhicules transportant des marchandises dangereuses» (2.10.1);
+a.273 «Circulation interdite aux véhicules transportant des marchandises dangereuses» (2.10.1);
 b.
 
 «Circulation interdite aux véhicules dont le chargement peut altérer les
@@ -4471,30 +4476,30 @@ k.
 m. signaux lumineux;
 l.
 
-...273
+...274
 
 n.
 
 signaux non mentionnés à l’al. 1;
 
-o.274 «Largeur maximale» (2.18) sur les routes principales énumérées à l’annexe
-2, let. C, de l’ordonnance du 6 juin 1983 concernant les routes de grand transit275.276
+o.275 «Largeur maximale» (2.18) sur les routes principales énumérées à l’annexe
+2, let. C, de l’ordonnance du 6 juin 1983 concernant les routes de grand transit276.277
 4 Lorsqu’elles doivent être appliquées pendant plus de huit jours, les mesures tempo-
 
 raires prises par la police (art. 3, al. 6, LCR) doivent faire l’objet d’une décision et
-d’une publication de l’autorité ou de l’office fédéral, selon la procédure ordinaire.277
+d’une publication de l’autorité ou de l’office fédéral, selon la procédure ordinaire.278
 5 S’il est nécessaire d’ordonner une réglementation locale du trafic, on optera pour la
 
 mesure qui atteint son but en restreignant le moins possible la circulation. Lorsque
 
-271
 272
-
 273
+
 274
 275
 276
 277
+278
 
 68
 
@@ -4538,7 +4543,7 @@ Dérogations aux limitations générales de vitesse
 
 réduire les atteintes excessives à l’environnement ou pour améliorer la fluidité du
 trafic, l’autorité ou l’office fédéral peuvent ordonner des dérogations aux limitations
-générales de vitesse (art. 4a OCR278) sur certains tronçons de route.279
+générales de vitesse (art. 4a OCR279) sur certains tronçons de route.280
 2 Les limitations générales de vitesse peuvent être abaissées lorsque:
 
 a.
@@ -4546,28 +4551,28 @@ a.
 un danger n’est perceptible que difficilement ou n’est pas perceptible à
 temps et ne peut pas être écarté autrement;
 
-b.280 certains usagers de la route ont besoin d’une protection spéciale qui ne peut
+b.281 certains usagers de la route ont besoin d’une protection spéciale qui ne peut
 être obtenue d’une autre manière;
 c.
 
 cela permet d’améliorer la fluidité du trafic sur des tronçons très fréquentés;
 
-d.281 de ce fait, il est possible de réduire les atteintes excessives à l’environnement
-(bruit, polluants) au sens de la législation sur la protection de l’environnement. Il s’agira ce faisant de respecter le principe de la proportionnalité.282
+d.282 de ce fait, il est possible de réduire les atteintes excessives à l’environnement
+(bruit, polluants) au sens de la législation sur la protection de l’environnement. Il s’agira ce faisant de respecter le principe de la proportionnalité.283
 3 La limitation générale de vitesse peut être relevée, dans les localités, sur les routes
 
 prioritaires bien aménagées, si cette mesure permet d’améliorer la fluidité du trafic
-sans porter préjudice à la sécurité et à l’environnement.283
+sans porter préjudice à la sécurité et à l’environnement.284
 4 Avant de fixer une dérogation à une limitation générale de vitesse, on procédera à
 
 une expertise (art. 32, al. 3, LCR) afin de savoir si cette mesure est nécessaire (al. 2),
 opportune et si elle respecte le principe de la proportionnalité, ou s’il convient de
-278
 279
 280
 281
 282
 283
+284
 
 RS 741.11
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er janv. 2003
@@ -4588,25 +4593,25 @@ fin. de cette modification, avant l’annexe 1.
 Circulation routière
 
 donner la préférence à d’autres mesures. On examinera notamment s’il est possible
-de limiter la mesure aux heures de pointe.284
+de limiter la mesure aux heures de pointe.285
 5 Les dérogations suivantes aux limitations générales de vitesse sont autorisées:
 
-a.285 sur les autoroutes des vitesses inférieures à 120 km/h, jusqu’à 60 km/h, la
+a.286 sur les autoroutes des vitesses inférieures à 120 km/h, jusqu’à 60 km/h, la
 gradation étant fixée à 10 km/h; dans le périmètre des jonctions et des intersections, d’autres réductions selon le degré d’aménagement, la gradation
 étant fixée à 10 km/h;
-b.286 sur les semi-autoroutes: des vitesses inférieures à 100 km/h, jusqu’à
+b.287 sur les semi-autoroutes: des vitesses inférieures à 100 km/h, jusqu’à
 60 km/h, la gradation étant fixée à 10 km/h; dans le périmètre des jonctions
 et des intersections, d’autres réductions selon le degré d’aménagement, la
 gradation étant fixée à 10 km/h;
-c.287 sur les routes hors des localités, à l’exception des semi-autoroutes et des
+c.288 sur les routes hors des localités, à l’exception des semi-autoroutes et des
 autoroutes: des vitesses inférieures à 80 km/h, la gradation étant fixée à
 10 km/h;
-d.288 sur les routes à l’intérieur des localités: 80/70/60 km/h; pour des vitesses
+d.289 sur les routes à l’intérieur des localités: 80/70/60 km/h; pour des vitesses
 inférieures à 50 km/h, la gradation est fixée à 10 km/h;
-e.289 à l’intérieur des localités, sur les routes désignées au moyen d’une signalisation par zones, 30 km/h selon l’art. 22a ou 20 km/h selon l’art. 22b.
+e.290 à l’intérieur des localités, sur les routes désignées au moyen d’une signalisation par zones, 30 km/h selon l’art. 22a ou 20 km/h selon l’art. 22b.
 6 Le DETEC règle les détails quant à la manière de fixer les dérogations aux limita-
 
-tions de vitesse. Il fixe les exigences requises concernant l’aménagement, la signalisation et le marquage des zones 30 et des zones de rencontre.290
+tions de vitesse. Il fixe les exigences requises concernant l’aménagement, la signalisation et le marquage des zones 30 et des zones de rencontre.291
 Art. 109
 
 Désignation des routes principales; réglementation de la priorité
@@ -4619,13 +4624,13 @@ l’art. 56.
 2 L’autorité détermine le tracé de la route principale dans les localités situées sur le
 réseau des routes principales selon l’ordonnance citée au premier alinéa; avec l’assentiment de l’office fédéral, elle peut, dans les localités d’une certaine importance,
 désigner d’autres routes principales ou en supprimer. La mise en place du signal
-284
 285
 286
 287
 288
 289
 290
+291
 
 70
 
@@ -4649,12 +4654,12 @@ Signalisation routière – O
 741.21
 
 «Route principale» (3.03) ne doit ni faire l’objet d’une décision formelle ni être
-publiée (art. 107, al. 3).291
+publiée (art. 107, al. 3).292
 3 Lorsque deux ou plusieurs routes principales se rencontrent, l’autorité supprimera,
 
 au profit d’une route, la priorité des autres routes en plaçant le signal «Stop» (3.01)
 ou le signal «Cédez le passage» (3.02) ou ordonnera, dans des cas spéciaux, la priorité de droite prévue par la loi en plaçant le signal «Fin de la route principale»
-(3.04).292
+(3.04).293
 4 Lorsque des routes secondaires se rencontrent, l’autorité peut, si les conditions de
 
 la route ou de la circulation l’exigent, déroger à la règle de la priorité de droite prévue par la loi en plaçant le signal «Stop» ou «Cédez le passage», notamment là où se
@@ -4677,7 +4682,7 @@ routes et semi-autoroutes ainsi que les routes principales.
 l’art. 3, al. 4, LCR pour les routes nationales de 1re et de 2e classe (art. 2, al. 3bis,
 LCR). Les cantons peuvent prendre de telles mesures pour autant qu’elles soient
 liées à des travaux de construction ou d’entretien et que leur durée n’excède pas une
-année.293
+année.294
 3 Sur requête, le Conseil fédéral peut faire examiner le bien-fondé des réglementa-
 
 tions locales du trafic en vigueur sur les routes de grand transit et, le cas échéant, les
@@ -4685,15 +4690,15 @@ supprimer.
 4 Les cantons détermineront quels sont les poids et dimensions admissibles pour les
 
 véhicules spéciaux et les transports exceptionnels sur les routes de grand transit
-(art. 78 à 85 OCR294).
-5 ...295
+(art. 78 à 85 OCR295).
+5 ...296
 
-291
 292
-
 293
+
 294
 295
+296
 
 Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
 (RO 1989 438).
@@ -4714,16 +4719,16 @@ Circulation routière
 
 Routes postales de montagne; routes appartenant à la Confédération
 
-1 ...296
+1 ...297
 2 Les décisions restreignant ou interdisant la circulation publique sur les routes et
 
 biens-fonds qui appartiennent à la Confédération (art. 2, al. 5, LCR) seront prises par
 le département fédéral auquel est subordonné l’office ou l’organisme chargé de
 l’administration de la route ou des biens-fonds. La Poste Suisse et le Conseil des
-EPF sont compétents pour leurs bien-fonds.297
+EPF sont compétents pour leurs bien-fonds.298
 3 Les décisions seront publiées dans la Feuille fédérale et indiqueront la possibilité
 
-de recourir auprès du Conseil fédéral conformément à la loi sur la procédure administrative.
+de recourir conformément aux dispositions générales de la procédure fédérale.299
 Art. 112
 
 Biens-fonds appartenant aux chemins de fer
@@ -4736,7 +4741,7 @@ Aires de circulation en propriété privée
 
 1 Sur les aires de circulation publique appartenant à des particuliers, l’autorité peut,
 
-après avoir entendu le propriétaire, arrêter des réglementations et restrictions du trafic.298
+après avoir entendu le propriétaire, arrêter des réglementations et restrictions du trafic.300
 2 Pour assurer la sécurité de la circulation sur les routes publiques, l’autorité peut
 
 aussi, au débouché de routes ou de chemins ne servant qu’à l’usage privé, ordonner
@@ -4750,13 +4755,16 @@ selon les directives de l’autorité.
 
 telle manière qu’ils ne semblent pas s’adresser aux usagers des routes publiques.
 
-296
 297
+298
 
 Abrogé par le ch. I de l’O du 12 fév. 1992 (RO 1992 514).
 Nouvelle teneur selon le ch. II 21 de l’O du 25 nov. 1998, en vigueur depuis
 le 1er janv. 1999 (RO 1999 704).
-298 Nouvelle teneur selon le ch. I de l’O du 12 fév. 1992, en vigueur depuis le 15 mars 1992
+299 Nouvelle teneur selon le ch. II 63 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
+du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
+300 Nouvelle teneur selon le ch. I de l’O du 12 fév. 1992, en vigueur depuis le 15 mars 1992
 (RO 1992 514).
 
 72
@@ -4766,9 +4774,9 @@ Signalisation routière – O
 741.21
 
 Chapitre 16 Dispositions pénales et finales
-Art. 114299
+Art. 114301
 
-Dispositions pénales
+Dispositions pénales302
 
 1 Sera puni des arrêts ou de l’amende:
 
@@ -4776,7 +4784,7 @@ a.
 
 celui qui aura placé des réclames routières de manière contraire aux prescriptions;
 
-b.300 celui qui aura réglé la circulation sans l’autorisation requise (art. 67, al. 3);
+b.303 celui qui aura réglé la circulation sans l’autorisation requise (art. 67, al. 3);
 c.
 
 celui qui aura fabriqué, remis ou utilisé des disques de stationnement non
@@ -4786,7 +4794,7 @@ autorisés.
 
 aura violé les dispositions de la présente ordonnance concernant la signalisation des
 chantiers sera punie des arrêts ou de l’amende.
-Art. 115301
+Art. 115304
 
 Application de l’ordonnance, exceptions
 
@@ -4804,13 +4812,16 @@ des chemins réservés au tourisme pédestre, etc.
 organisations le soin d’indiquer par des panneaux le nom des cours d’eau, des chemins réservés au tourisme pédestre, des places de camping, des stations téléphoniques, etc. Ces panneaux ne peuvent être placés que conformément aux directives de
 l’autorité.
 
-299
+301
 
 Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
 (RO 1989 438).
-300 Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006
+302 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
+303 Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006
 (RO 2005 4495).
-301 Nouvelle teneur selon le ch. 8 de l’annexe à l’O du 6 déc. 1999 sur l’organisation du
+304 Nouvelle teneur selon le ch. 8 de l’annexe à l’O du 6 déc. 1999 sur l’organisation du
 Département fédéral de l’environnement, des transports, de l’énergie et de la
 communication (RS 172.217.1).
 
@@ -4823,9 +4834,9 @@ Circulation routière
 
 Abrogation et modification du droit antérieur
 
-1. L’ordonnance du 31 mai 1963 sur la signalisation routière302 est abrogée.
+1. L’ordonnance du 31 mai 1963 sur la signalisation routière305 est abrogée.
 2. L’arrêté du Conseil fédéral du 2 septembre 1970 concernant les routes de grand
-transit303 est modifié comme il suit:
+transit306 est modifié comme il suit:
 Art. 1
 ...
 Art. 3, al. 1
@@ -4837,7 +4848,7 @@ Annexe II, note au bas de la page*)
 Annexe II, C, note au bas de la page*)
 ...
 3. L’ordonnance du 24 mai 1972 relative au transport des marchandises
-dangereuses par route304 est modifiée comme il suit:
+dangereuses par route307 est modifiée comme il suit:
 Art. 16, al. 2, let. c
 ...
 Art. 24, al. 2 et 3
@@ -4857,9 +4868,9 @@ nance seront supprimées ou adaptées dès que possible, mais au plus tard jusqu
 1er janvier 1983. Les lignes de balisage tracées selon l’ancien droit en tant que marques durables, qui délimitent la chaussée des aires contiguës de circulation, seront
 remplacées jusqu’au 1er janvier 1985 au plus tard par des lignes de guidage selon
 l’art. 76, al. 2, let. c.
-302
-303
-304
+305
+306
+307
 
 74
 
@@ -4878,17 +4889,17 @@ Signalisation routière – O
 ordonnance seront supprimées ou adaptées dès que possible; les réclames pour des
 tiers le seront jusqu’au 1er janvier 1983 au plus tard, les réclames pour compte propre et les enseignes d’entreprise jusqu’au 1er janvier 1985 au plus tard. Les réclames
 fixées au support des indicateurs lumineux de direction selon le droit antérieur
-seront enlevées jusqu’au 1er janvier 1993305 au plus tard.
+seront enlevées jusqu’au 1er janvier 1993308 au plus tard.
 4 Les anciens disques de stationnement qui ne répondent pas aux exigences de la
 
 présente ordonnance peuvent encore être utilisés jusqu’au 1er janvier 1982.
-Art. 117a306
+Art. 117a309
 
 Disposition transitoire de la modification du 19 juin 1995
 
 Les signaux qui ne répondent pas aux exigences de la présente modification doivent
 être remplacés dès que possible, mais d’ici au 31 décembre 1998 au plus tard.
-Art. 117b307
+Art. 117b310
 
 Disposition transitoire de la modification du 3 juillet 2003
 
@@ -4900,7 +4911,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1980.
 
-Dispositions finales de la modification du 25 janvier 1989308
+Dispositions finales de la modification du 25 janvier 1989311
 1 Sous réserve des al. 2 à 4, les signaux et marques non conformes à la présente
 
 modification doivent être remplacés dès que possible, mais au plus tard d’ici au
@@ -4908,21 +4919,21 @@ modification doivent être remplacés dès que possible, mais au plus tard d’i
 2 La signalisation actuelle destinée aux cyclistes doit être remplacée d’ici au 31 dé-
 
 cembre 1998 au plus tard par des indicateurs de direction conformes à l’art. 54, al.
-5309.
+5312.
 3 Les marques destinées aux conducteurs de deux-roues, qui ne sont pas conformes à
 
 la présente modification, doivent être remplacées d’ici au 31 décembre 1990 au plus
 tard par les marques prévues à l’art. 74, al. 5 à 7.
 4 Les croix interdisant le parcage (6.24) doivent être enlevées d’ici au 30 juin 1989
 
-au plus tard (art. 79, al. 5310).
-305
-306
-
-307
+au plus tard (art. 79, al. 5313).
 308
 309
+
 310
+311
+312
+313
 
 RO 1980 316
 Introduit par le ch. II 5 de l’annexe 1 à l’O du 19 juin 1995 concernant les exigences
@@ -4940,12 +4951,12 @@ Cet alinéa est abrogé.
 
 Circulation routière
 
-Disposition finale de la modification du 20 décembre 1989311
+Disposition finale de la modification du 20 décembre 1989314
 Les signaux limitant la vitesse à 120 km/h sur les autoroutes et à 80 km/h et plus sur
 les routes hors des localités (à l’exception des semi-autoroutes), qui avaient été masqués du 1er janv. 1985 jusqu’à l’entrée en vigueur de la présente ordonnance, seront
 enlevés d’ici au 1er juin 1990.
 
-Disposition finale de la modification du 7 mars 1994312
+Disposition finale de la modification du 7 mars 1994315
 1 Les signaux et marques qui ne correspondent pas à la présente modification doi-
 
 vent être remplacés le plus tôt possible, sous réserve de l’al. 2, mais au plus tard
@@ -4955,7 +4966,7 @@ jusqu’au 31 décembre 1998.
 numérotées pour autoroutes et semi-autoroutes» (4.58) doivent être mises en place
 au plus tard jusqu’au 31 décembre 1996.
 
-Dispositions finales de la modification du 1er avril 1998313
+Dispositions finales de la modification du 1er avril 1998316
 1 Les signaux et marques qui ne correspondent pas à la présente modification seront
 
 remplacés jusqu’au 31 décembre 2002.
@@ -4963,7 +4974,7 @@ remplacés jusqu’au 31 décembre 2002.
 
 utilisés dans les zones bleues et rouges jusqu’au 31 décembre 2002.
 
-Dispositions finales de la modification du 28 septembre 2001314
+Dispositions finales de la modification du 28 septembre 2001317
 1 La «Plaque numérotée pour jonctions» (4.59) et la «Plaque numérotée pour ramifi-
 
 cations» (4.59.1) doivent être mises en place au plus tard jusqu’au 31 décembre
@@ -4976,10 +4987,10 @@ cations» (4.59.1) doivent être mises en place au plus tard jusqu’au 31 déce
 «Zone de rencontre» (2.59.5) et «Fin de la zone de rencontre» (2.59.6) doivent être
 mis en place jusqu’au 31 décembre 2003 au plus tard.
 
-311
-312
-313
 314
+315
+316
+317
 
 76
 
@@ -4992,7 +5003,7 @@ Signalisation routière – O
 
 741.21
 
-Dispositions finales de la modification du 17 août 2005315
+Dispositions finales de la modification du 17 août 2005318
 1 Les éléments de construction non autorisés selon l’art. 72, al. 1bis doivent être enle-
 
 vés d’ici fin 2010.
@@ -5017,7 +5028,7 @@ remplacées d’ici fin 2012 par la nouvelle «Plaque de confirmation» (4.51.3)
 peuvent être utilisées jusqu’à l’échéance de leur validité, mais jusqu’à fin 2007 au
 plus tard.
 
-315
+318
 
 RO 2005 4495
 
@@ -5027,7 +5038,7 @@ RO 2005 4495
 
 Circulation routière
 
-Annexe 1316
+Annexe 1319
 
 Dimensions des signaux et des marques
 (art. 102, al. 1)
@@ -5111,11 +5122,11 @@ Hauteur des caractères «Limite générale» 7 cm
 2.59.3 et 2.59.5
 – Largeur
 50 cm ou
-70 cm317
+70 cm320
 – Hauteur
 70 cm ou
-50 cm318
-316
+50 cm321
+319
 
 Mise à jour selon le ch. II des O du 19 oct. 1983 (RO 1983 1651), du 25 janv. 1989
 (RO 1989 438), du 12 fév. 1992 (RO 1992 514), le ch. I de l’O du 7 mars 1994
@@ -5123,7 +5134,7 @@ Mise à jour selon le ch. II des O du 19 oct. 1983 (RO 1983 1651), du 25 janv. 1
 (RO 2001 2719) et le ch. II al. 1 de l’O du 17 août 2005, en vigueur depuis le
 1er mars 2006 (RO 2005 4495). Voir aussi les disp. fin. de cette modification,
 avant l’annexe 1.
-317 Dans des cas particuliers, il est possible de placer le signal de format 70/100 cm ou
+320 Dans des cas particuliers, il est possible de placer le signal de format 70/100 cm ou
 100/70.
 
 78
@@ -5258,7 +5269,7 @@ a. Signal «Etat de la route» (4.75)
 2 cm
 blanche
 
-318
+321
 
 70 cm
 1,5 cm
@@ -5457,7 +5468,7 @@ pour le petit format
 La dimension varie
 suivant l’inscription;
 la hauteur des caractères est de 17,5 cm,
-21 cm ou 28 cm319
+21 cm ou 28 cm322
 
 La hauteur sera de
 25 cm sur les routes
@@ -5498,7 +5509,7 @@ une restriction» (4.55)
 60 cm
 6. Plaques numérotées
 a. Plaques numérotées pour routes
-principales (4.57)320
+principales (4.57)323
 – Hauteur
 29 cm
 29 cm
@@ -5512,8 +5523,8 @@ signaux placés audessus de la chaussée
 signaux placés audessus de la chaussée
 21 cm
 
-319
-320
+322
+323
 
 Par hauteur des caractères, il faut entendre la hauteur des lettres majuscules.
 Pour les indicateurs de direction et les indicateurs de direction avancés, on n’utilisera pas
@@ -5562,7 +5573,7 @@ les semi-autoroutes
 1. En général
 La dimension varie suivant l’inscription; la
 hauteur des caractères est de 28, 35 ou 42 cm
-sur les autoroutes et les semi-autoroutes321
+sur les autoroutes et les semi-autoroutes324
 2. Cas spéciaux
 a. Panneau indicateur de sortie
 (4.63)
@@ -5599,7 +5610,7 @@ V. Plaques complémentaires
 – Longueur du côté
 5.14
 – Longueur du côté
-321
+324
 
 82
 
@@ -5666,7 +5677,7 @@ ajoutées; leur hauteur à env. 1/3 de la largeur.
 
 VI. Balises (6.30, 6.31)
 
-Les instruction du DETEC s’appliquent en
+Les instructions du DETEC s’appliquent en
 ce qui concerne l’aspect et les dimensions
 
 VII. Marques (6.01 à 6.26)
@@ -5680,7 +5691,7 @@ ce qui concerne l’aspect et les dimensions
 
 Circulation routière
 
-Annexe 2322
+Annexe 2325
 
 Représentation des signaux et des marques
 (art. 1, al. 3)
@@ -5702,7 +5713,7 @@ le premier à droite
 le premier à gauche
 (art. 4)
 
-322
+325
 
 84
 
@@ -6658,7 +6669,7 @@ Signalisation routière – O
 de circulation annonçant
 des restrictions
 (exemple)
-(art. 59)323
+(art. 59)326
 
 4.79 Place de camping
 (art. 62)
@@ -6669,7 +6680,7 @@ des restrictions
 4.82 Premiers secours
 (art. 62)
 
-323
+326
 
 4.81 Téléphone
 (art. 62)
@@ -6990,7 +7001,7 @@ Signalisation routière – O
 changeant de direction
 (art. 76)
 
-6.16.3 324 Ligne de guidage sur route
+6.16.3 327 Ligne de guidage sur route
 principale changeant de direction
 (art. 76)
 
@@ -7013,7 +7024,7 @@ principale changeant de direction
 6.23 Case interdite au parcage
 (art. 79)
 
-324
+327
 
 RO 1980 449
 
@@ -7041,13 +7052,13 @@ droite
 gauche
 (art. 82)
 
-Annexe 3325
+Annexe 3328
 
 741.21
 
 121
 
-325
+328
 
 19.00
 09.00

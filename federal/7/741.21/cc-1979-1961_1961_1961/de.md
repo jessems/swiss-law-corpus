@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961"
 title: "Signalisationsverordnung vom 5. September 1979 (SSV)"
 short: "SSV"
 lang: "de"
-version: "2006-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20060301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20060301-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Signalisationsverordnung
 741.21
 
 (SSV)1
-vom 5. September 1979 (Stand am 13. September 2005)
+vom 5. September 1979 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2, 6, 32, 57, 103 Absatz 1 und 106 Absatz 1 des Strassenverkehrsgesetzes vom 19. Dezember 19582sowie Artikel 53 des Bundesgesetzes
@@ -37,8 +37,7 @@ a.
 
 UVEK4
 
-für das Eidgenössische Departement für Umwelt,Verkehr,
-Energie und Kommunikation5;
+für das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation5;
 
 b.
 
@@ -50,7 +49,7 @@ c.
 
 Behörde
 
-für die Behörde, die nach kantonalem Recht für dieAnordnung, Anbringung und Entfernung von Signalen und
+für die Behörde, die nach kantonalem Recht für die Anordnung, Anbringung und Entfernung von Signalen und
 Markierungen zuständig ist;
 
 d.
@@ -64,13 +63,6 @@ e.
 SVG
 
 für das Strassenverkehrsgesetz vom 19. Dezember 19588;
-
-f.
-
-VRV
-
-für die Verkehrsregelnverordnung vom 13. November
-19629;
 
 AS 1979 1961
 1
@@ -98,15 +90,19 @@ SR 741.01
 
 741.21
 
+f.
+
 Strassenverkehr
 
+VRV
+
 g.10 VTS
-
-für die Verordnung vom 19. Juni 199511 über dietechnischen Anforderungen an Strassenfahrzeuge;
-
 h.12 SDR
 
-für die Verordnung vom 29. November 200213 überdie
+für die Verkehrsregelnverordnung vom 13. November
+19629;
+für die Verordnung vom 19. Juni 199511 über die technischen Anforderungen an Strassenfahrzeuge;
+für die Verordnung vom 29. November 200213 über die
 Beförderung gefährlicher Güter auf der Strasse.
 
 3 Die Ziffern in Klammern nach Bezeichnungen von Signalen und Markierungen
@@ -134,12 +130,8 @@ und auf denen die allgemeinen Verkehrsregeln gelten (z. B. Rechtsvortritt nach
 Art. 36 Abs. 2 SVG).
 9 Für die Begriffe «Motorfahrzeug», «Motorwagen», «Motorrad», «Motorfahrrad»,
 
-«Fahrrad», «Gesellschaftswagen», «Lastwagen», «Sattelmotorfahrzeug»
-«Anhänger» gelten die Definitionen in den Artikeln 9–24 VTS.14
-
-und
-
-10 Im übrigen werden die in Artikel 1 VRV aufgeführten Begriffe verwendet.
+«Fahrrad», «Gesellschaftswagen», «Lastwagen», «Sattelmotorfahrzeug» und «Anhänger» gelten die Definitionen in den Artikeln 9–24 VTS.14
+10 Im Übrigen werden die in Artikel 1 VRV aufgeführten Begriffe verwendet.
 
 Art. 2
 
@@ -409,13 +401,7 @@ Tiere
 
 1 Das Signal «Wildwechsel» (1.24) zeigt an, dass mit Wild auf der Fahrbahn zu
 
-rechnen ist. Die Länge der Gefahrenstrecke wird in der Regel auf beigefügter
-Zusatztafel «Streckenlänge» (5.03) angegeben.
-2 Das Signal «Tiere» (1.25) warnt vor unbeaufsichtigten Tieren auf der Fahrbahn;
-
-das Tiersymbol zeigt die Tierart, um die es sich hauptsächlich handelt. Das Signal
-steht in Weidegebieten, die von Rechts wegen nicht abgeschrankt sein müssen, ferner bei Alpaufzug oder Alpentladung, solange sich Herden auf der Fahrbahn bewegen. Es wird nötigenfalls auch auf Hauptstrassen mit häufigem Viehtrieb aufgestellt.
-3 Das Bundesamt24 kann nach Artikel 115 Absatz 2 weitere Tiersymbole bewilligen.
+rechnen ist. Die Länge der Gefahrenstrecke wird in der Regel auf beigefügter Zusatztafel «Streckenlänge» (5.03) angegeben.
 
 20
 21
@@ -435,9 +421,15 @@ Eingefügt durch Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006
 
 Signalisationsverordnung
 
-Art. 13
-
 741.21
+
+2 Das Signal «Tiere» (1.25) warnt vor unbeaufsichtigten Tieren auf der Fahrbahn;
+
+das Tiersymbol zeigt die Tierart, um die es sich hauptsächlich handelt. Das Signal
+steht in Weidegebieten, die von Rechts wegen nicht abgeschrankt sein müssen, ferner bei Alpaufzug oder Alpentladung, solange sich Herden auf der Fahrbahn bewegen. Es wird nötigenfalls auch auf Hauptstrassen mit häufigem Viehtrieb aufgestellt.
+3 Das Bundesamt24 kann nach Artikel 115 Absatz 2 weitere Tiersymbole bewilligen.
+
+Art. 13
 
 Gegenverkehr
 
@@ -483,7 +475,6 @@ des Windes anzeigt.
 
 kolonnen. Es darf nur dauernd aufgestellt werden, wo häufig mit Stau zu rechnen
 ist.28
-
 24
 
 25
@@ -529,7 +520,7 @@ Grundsätze
 
 1 Vorschriftssignale zeigen ein Gebot oder Verbot an; sie sind in der Regel rund.
 
-Verbotssignale haben im allgemeinen einen roten Rand und ein schwarzes Symbol
+Verbotssignale haben im Allgemeinen einen roten Rand und ein schwarzes Symbol
 auf weissem Grund; bei Matrixsignalen können der Grund schwarz und das Symbol
 weiss sein. Gebotssignale haben eine schmale weisse Umrandung und ein weisses
 Symbol auf blauem Grund. Bei kurzfristiger Signalisation können Vorschriftssignale
@@ -694,14 +685,12 @@ Signalisationsverordnung
 
 741.21
 
-fbis.42Das «Verbot für Anhänger mit Ausnahme von Sattel- und Einachsanhänger» (2.09.1) gilt für alle Motorfahrzeuge mit Anhänger, ausgenommen Sattel- und Einachsanhänger. Gewichtsangaben auf beigefügter Zusatztafel
-bedeuten, dass Anhänger, deren Gesamtgewicht nach Fahrzeugausweis das
+fbis.42Das «Verbot für Anhänger mit Ausnahme von Sattel- und Einachsanhänger» (2.09.1) gilt für alle Motorfahrzeuge mit Anhänger, ausgenommen Sattel- und Einachsanhänger. Gewichtsangaben auf beigefügter Zusatztafel bedeuten, dass Anhänger, deren Gesamtgewicht nach Fahrzeugausweis das
 angegebene Gewicht nicht übersteigt, vom Verbot ausgenommen sind.
 g.43 Das «Verbot für Fahrzeuge mit gefährlicher Ladung» (2.10.1) gilt für alle
 Fahrzeuge, die entsprechend gekennzeichnet sein müssen. Das Verbot gilt
 nach Anhang 2 SDR44 gleichermassen für den Transport gefährlicher Güter
-mit nicht gekennzeichneten Fahrzeugen, wenn dies auf einer Zusatztafel
-angezeigt wird.45
+mit nicht gekennzeichneten Fahrzeugen, wenn dies auf einer Zusatztafel angezeigt wird.45
 h.46 Das «Verbot für Fahrzeuge mit wassergefährdender Ladung» (2.11) gilt für
 alle Fahrzeuge, die gefährliche Güter nach Anhang 2 Abschnitt 1.9.6 SDR47
 befördern.
@@ -723,8 +712,13 @@ Die Signale sind am Ende der winterlichen Verhältnisse zu entfernen.49
 5 Das Signal «Verbot für fahrzeugähnliche Geräte» (2.15.3) untersagt das Benützen
 
 von fahrzeugähnlichen Geräten.50
+Art. 20
 
-42
+Höchstgewicht, Achsdruck
+
+1 Das Signal «Höchstgewicht» (2.16) schliesst Fahrzeuge und Fahrzeugkombinatio-
+
+nen aus, deren Betriebsgewicht den angegebenen Wert übersteigt. Das Betriebs42
 43
 44
 45
@@ -754,15 +748,10 @@ Eingefügt durch Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002
 11
 
 741.21
-Art. 20
 
 Strassenverkehr
 
-Höchstgewicht, Achsdruck
-
-1 Das Signal «Höchstgewicht» (2.16) schliesst Fahrzeuge und Fahrzeugkombinatio-
-
-nen aus, deren Betriebsgewicht den angegebenen Wert übersteigt. Das Betriebsgewicht ist das jeweilige tatsächliche Gewicht des Fahrzeugs oder der Fahrzeugkombination samt Führer, Mitfahrer und Ladung (Art. 7 Abs. 2 VTS51).52
+gewicht ist das jeweilige tatsächliche Gewicht des Fahrzeugs oder der Fahrzeugkombination samt Führer, Mitfahrer und Ladung (Art. 7 Abs. 2 VTS51).52
 2 Wird für Fahrzeugkombinationen auf beigefügter Zusatztafel zum Signal «Höchst-
 
 gewicht» ein höheres Gewicht erlaubt, dürfen die einzelnen Fahrzeuge der Kombination den im Signal angegebenen Wert nicht übersteigen.
@@ -790,6 +779,18 @@ weder verfügen noch veröffentlichen (Art. 107 Abs. 31).
 
 aus, welche mit der Ladung die angegebene Länge übersteigen.
 
+3. Abschnitt: Fahranordnungen, Parkierungsbeschränkungen
+Art. 22
+
+Höchstgeschwindigkeit
+
+1 Die
+
+Signale «Höchstgeschwindigkeit» (2.30) und «Höchstgeschwindigkeit 50
+generell» (2.30.1) nennen die Geschwindigkeit in Stundenkilometern (km/h), welche
+die Fahrzeuge auch bei günstigen Strassen-, Verkehrs- und Sichtverhältnissen nicht
+überschreiten dürfen. Die signalisierte Höchstgeschwindigkeit wird mit dem Signal
+
 51
 52
 53
@@ -812,30 +813,17 @@ Signalisationsverordnung
 
 741.21
 
-3. Abschnitt: Fahranordnungen, Parkierungsbeschränkungen
-Art. 22
-
-Höchstgeschwindigkeit
-
-1 Die
-
-Signale «Höchstgeschwindigkeit» (2.30) und «Höchstgeschwindigkeit 50
-generell» (2.30.1) nennen die Geschwindigkeit in Stundenkilometern (km/h), welche
-die Fahrzeuge auch bei günstigen Strassen-, Verkehrs- und Sichtverhältnissen nicht
-überschreiten dürfen. Die signalisierte Höchstgeschwindigkeit wird mit dem Signal
 «Ende der Höchstgeschwindigkeit» (2.53) oder «Ende der Höchstgeschwindigkeit
 50 generell» (2.53.1) aufgehoben.56
-
 2 Drängt sich auf Strassen mit schnellem Verkehr eine erhebliche Geschwindigkeits-
 
 herabsetzung auf (Art. 108), wird die Höchstgeschwindigkeit stufenweise gesenkt.
 3 Der Beginn der allgemeinen Höchstgeschwindigkeit von 50 km/h (Art. 4a Abs. 1
 
 Bst. a VRV57) wird mit dem Signal «Höchstgeschwindigkeit 50 generell» (2.30.1)
-dort angezeigt, wo die dichte Überbauung auf einer der beiden Strassenseiten
-beginnt. Das Ende der allgemeinen Höchstgeschwindigkeit von 50 km/h wird mit
-dem Signal «Ende der Höchstgeschwindigkeit 50 generell» (2.53.1) angezeigt; es
-steht dort, wo keine der beiden Strassenseiten mehr dicht bebaut ist.58
+dort angezeigt, wo die dichte Überbauung auf einer der beiden Strassenseiten beginnt. Das Ende der allgemeinen Höchstgeschwindigkeit von 50 km/h wird mit dem
+Signal «Ende der Höchstgeschwindigkeit 50 generell» (2.53.1) angezeigt; es steht
+dort, wo keine der beiden Strassenseiten mehr dicht bebaut ist.58
 4 Die Signale, die Beginn und Ende der allgemeinen Höchstgeschwindigkeit von
 
 50 km/h anzeigen, können auf unbedeutenden Nebenstrassen fehlen (wie Strassen,
@@ -850,6 +838,17 @@ Tempo-30-Zone
 Das Signal «Tempo-30-Zone» (2.59.1) kennzeichnet Strassen in Quartieren oder
 Siedlungsbereichen, auf denen besonders vorsichtig und rücksichtsvoll gefahren
 werden muss. Die Höchstgeschwindigkeit beträgt 30 km/h.
+Art. 22b62
+
+Begegnungszone
+
+1 Das
+
+Signal «Begegnungszone» (2.59.5) kennzeichnet Strassen in Wohn- oder
+Geschäftsbereichen, auf denen die Fussgänger und Benützer von fahrzeugähnlichen
+Geräten die ganze Verkehrsfläche benützen dürfen. Sie sind gegenüber den Fahrzeugführern vortrittsberechtigt, dürfen jedoch die Fahrzeuge nicht unnötig behindern.63
+
+2 Die Höchstgeschwindigkeit beträgt 20 km/h.
 
 56
 57
@@ -857,6 +856,8 @@ werden muss. Die Höchstgeschwindigkeit beträgt 30 km/h.
 59
 60
 61
+62
+63
 
 Fassung gemäss Ziff. II der V vom 19. Okt. 1983, in Kraft seit 1. Jan. 1984
 (AS 1983 1651).
@@ -869,6 +870,10 @@ Eingefügt durch Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
 (AS 1989 438).
 Eingefügt durch Ziff. I der V vom 28. Sept. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 2719).
+Eingefügt durch Ziff. I der V vom 28. Sept. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2719).
+Fassung gemäss Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002
+(AS 2002 1935).
 
 13
 
@@ -876,17 +881,6 @@ Eingefügt durch Ziff. I der V vom 28. Sept. 2001, in Kraft seit 1. Jan. 2002
 
 Strassenverkehr
 
-Art. 22b62
-
-Begegnungszone
-
-1 Das
-
-Signal «Begegnungszone» (2.59.5) kennzeichnet Strassen in Wohn- oder
-Geschäftsbereichen, auf denen die Fussgänger und Benützer von fahrzeugähnlichen
-Geräten die ganze Verkehrsfläche benützen dürfen. Sie sind gegenüber den Fahrzeugführern vortrittsberechtigt, dürfen jedoch die Fahrzeuge nicht unnötig behindern.63
-
-2 Die Höchstgeschwindigkeit beträgt 20 km/h.
 3 Das Parkieren ist nur an den durch Signale oder Markierungen gekennzeichneten
 
 Stellen erlaubt. Für das Abstellen von Fahrrädern gelten die allgemeinen Vorschriften über das Parkieren.
@@ -923,29 +917,8 @@ Vorgeschriebene Fahrtrichtung
 Signale verwendet:
 a.
 
-62
-63
-64
-65
-
-14
-
-«Fahrtrichtung rechts» (12.32), «Fahrtrichtung links» (2.33):
-Führer muss vor dem Signal nach rechts bzw. links abbiegen;
-Eingefügt durch Ziff. I der V vom 28. Sept. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2719).
-Fassung gemäss Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002
-(AS 2002 1935).
-Eingefügt durch Ziff. I der V vom 28. Sept. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2719).
-Fassung gemäss Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002
-(AS 2002 1935).
-
-Der
-
-741.21
-
-Signalisationsverordnung
+«Fahrtrichtung rechts» (12.32), «Fahrtrichtung links» (2.33): Der Führer
+muss vor dem Signal nach rechts bzw. links abbiegen;
 
 b.
 
@@ -964,6 +937,23 @@ Der Führer darf weder nach rechts noch nach
 
 Führer, an der betreffenden Stelle rechts bzw. links abzubiegen, auf Autobahnen in
 der angezeigten Richtung auf die Gegenfahrbahn zu wechseln.66
+64
+65
+66
+
+14
+
+Eingefügt durch Ziff. I der V vom 28. Sept. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2719).
+Fassung gemäss Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002
+(AS 2002 1935).
+Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
+(AS 1989 438).
+
+Signalisationsverordnung
+
+741.21
+
 3 Die Signale «Rechts- oder Linksabbiegen» (2.39), «Geradeaus oder Rechtsabbiegen» (2.40) sowie «Geradeaus oder Linksabbiegen» (2.41) verpflichten den Führer,
 an der betreffenden Stelle in einer der angezeigten Richtungen zu fahren.67
 4 Das
@@ -998,33 +988,35 @@ Motorwagen und Sattelmotorfahrzeugen, deren Gesamtgewicht nach Fahrzeugausweis 3
 überholen; vom Verbot ausgenommen sind Gesellschaftswagen.
 3 Bei beiden Signalen dürfen die Führer, sofern gefahrlos möglich, Motorfahrzeuge
 
-überholen, die nicht schneller als 30 km/h fahren können (Motoreinachser, Motor66
+überholen, die nicht schneller als 30 km/h fahren können (Motoreinachser, Motorhandwagen, Motorkarren, Arbeitskarren, landwirtschaftliche Motorfahrzeuge;
+Art. 11 Abs. 2 Bst. g, 13 Abs. 3 Bst. b, 17 und 161–166 VTS70).71 An fahrenden
+Strassenbahnen darf rechts vorbeigefahren werden.
+4 Die signalisierten Überholverbote werden mit den Signalen «Ende des Überhol-
+
+verbotes» (2.55) und «Ende des Überholverbotes für Lastwagen» (2.56) aufgehoben.
+
 67
 68
 69
+70
+71
 
-Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
-(AS 1989 438).
 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
 (AS 1989 438).
 Eingefügt durch Ziff. I der V vom 25. Jan. 1989 (AS 1989 438). Fassung gemäss
 Ziff. II 2 der V vom 7. März 1994 (AS 1994 816).
 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
 (AS 1989 438).
+SR 741.41
+Fassung gemäss Anhang 1 Ziff. II 5 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
 
 15
 
 741.21
+Art. 27
 
 Strassenverkehr
-
-handwagen, Motorkarren, Arbeitskarren, landwirtschaftliche Motorfahrzeuge;
-Art. 11 Abs. 2 Bst. g, 13 Abs. 3 Bst. b, 17 und 161–166 VTS70).71 An fahrenden
-Strassenbahnen darf rechts vorbeigefahren werden.
-4 Die signalisierten Überholverbote werden mit den Signalen «Ende des Überhol-
-
-verbotes» (2.55) und «Ende des Überholverbotes für Lastwagen» (2.56) aufgehoben.
-Art. 27
 
 Wenden verboten
 
@@ -1053,11 +1045,9 @@ Schneeketten obligatorisch
 
 1 Das Signal «Schneeketten obligatorisch» (2.48) bedeutet, dass mehrspurige Motor-
 
-fahrzeuge die betreffende Strecke nur befahren dürfen, wenn wenigstens zwei
-Antriebsräder der gleichen Achse, bei Doppelrädern je ein Antriebsrad auf jeder
-Seite, mit Schneeketten aus Metall versehen sind; dies gilt sinngemäss auch für
-dreirädrige Motorfahrzeuge. Zulässig sind auch ähnliche, vom Bundesamt bewilligte
-Vorrichtungen aus anderem Material.72
+fahrzeuge die betreffende Strecke nur befahren dürfen, wenn wenigstens zwei Antriebsräder der gleichen Achse, bei Doppelrädern je ein Antriebsrad auf jeder Seite,
+mit Schneeketten aus Metall versehen sind; dies gilt sinngemäss auch für dreirädrige
+Motorfahrzeuge. Zulässig sind auch ähnliche, vom Bundesamt bewilligte Vorrichtungen aus anderem Material.72
 2 Das Signal wird entfernt, sobald für das Befahren der Strecke gute Reifen genügen.
 3 Die signalisierte Vorschrift wird mit dem Signal «Ende des Schneeketten-Obliga-
 
@@ -1069,22 +1059,6 @@ Halte- und Parkierungsverbote
 1 Das Signal «Halten verboten» (2.49) untersagt das freiwillige Halten, das Signal
 
 «Parkieren verboten» (2.50) das Parkieren von Fahrzeugen auf der signalisierten Fahrbahnseite. Parkieren ist das Abstellen von Fahrzeugen, das nicht bloss dem Ein- und
-70
-71
-72
-
-16
-
-SR 741.41
-Fassung gemäss Anhang 1 Ziff. II 5 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Fassung gemäss Anhang 1 Ziff. II 5 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-
-Signalisationsverordnung
-
-741.21
-
 Aussteigenlassen von Personen oder dem Güterumschlag dient (Art. 19 Abs. 1
 VRV73).
 2 Steht das Signal «Halten verboten» (2.49) im Bereich des Fahrbahnrandes, gilt es
@@ -1092,7 +1066,23 @@ VRV73).
 auch für das angrenzende Trottoir.74
 3 Anfang, Wiederholung und Ende des Verbotes werden durch die «Anfangstafel»
 
-(5.05), «Wiederholungstafel» (5.04) und «Endetafel» (5.06) bezeichnet. Der Geltungsbereich des Verbotes kann je nach den örtlichen Verhältnissen auch durch die
+(5.05), «Wiederholungstafel» (5.04) und «Endetafel» (5.06) bezeichnet. Der Gel72
+73
+74
+
+16
+
+Fassung gemäss Anhang 1 Ziff. II 5 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+SR 741.11
+Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
+(AS 1989 438).
+
+Signalisationsverordnung
+
+741.21
+
+tungsbereich des Verbotes kann je nach den örtlichen Verhältnissen auch durch die
 «Richtungstafel» (5.07) angezeigt werden.
 4 Zeitweilige Ausnahmen vom Halteverbot werden mit der Zusatztafel «Ausnahmen
 
@@ -1124,41 +1114,39 @@ Signale «Ende der Höchstgeschwindigkeit» (2.53), «Ende der Höchstgeschwindi
 «Ende des Überholverbotes» (2.55) und «Ende des Überholverbotes für Lastwagen»
 (2.56) zeigen an, dass das zuvor signalisierte Verbot aufgehoben ist.75
 
-2 Das
+2 Das Signal «Freie Fahrt» (2.58) zeigt an, dass mehrere zuvor signalisierte Be-
 
-Signal «Freie Fahrt» (2.58) zeigt an, dass mehrere zuvor signalisierte
-Beschränkungen für den fahrenden Verkehr enden und wieder die allgemeinen Verkehrsregeln gelten. Das Ende einer Baustelle auf Autobahnen wird mit diesem
+schränkungen für den fahrenden Verkehr enden und wieder die allgemeinen Verkehrsregeln gelten. Das Ende einer Baustelle auf Autobahnen wird mit diesem
 Signal angezeigt, sofern keine signalisierte Beschränkung bestehen bleibt oder neu
 beginnt. Weiterhin gültige Beschränkungen sind zu wiederholen.76
-
 3 Das Signal «Ende des Schneeketten-Obligatoriums» (2.57) zeigt an, dass Schnee-
 
 ketten nicht mehr vorgeschrieben sind.
+4 Teilfahrverbote
 
-73
-74
+auf einzelnen Fahrstreifen werden durch entsprechende EndeSignale (2.56.1) aufgehoben.77
+
+5 ...78
+
 75
 76
+77
+78
 
-SR 741.11
-Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
-(AS 1989 438).
 Fassung gemäss Ziff. II der V vom 19. Okt. 1983, in Kraft seit 1. Jan. 1984
 (AS 1983 1651).
 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
 (AS 1989 438).
+Eingefügt durch Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
+(AS 1989 438).
+Eingefügt durch Ziff. I der V vom 25. Jan. 1989 (AS 1989 438). Aufgehoben durch
+Ziff. I der V vom 28. Sept. 2001 (AS 2001 2719).
 
 17
 
 741.21
 
 Strassenverkehr
-
-4 Teilfahrverbote
-
-auf einzelnen Fahrstreifen werden durch entsprechende EndeSignale (2.56.1) aufgehoben.77
-
-5 ...78
 
 4. Abschnitt: Besondere Wege, Busfahrbahnen, Bus-Streifen
 Art. 33
@@ -1184,12 +1172,18 @@ zu verweisen, wird das entsprechende Signal mit einer nach jener Strassenseite w
 ger/Reiter) bestimmt, und wird dort jeder der beiden Benützerkategorien mittels
 unterbrochener oder ununterbrochener Linie (Art. 74 Abs. 6) eine eigene Verkehrsfläche zugeordnet, werden die entsprechenden Symbole durch einen senkrechten
 Strich getrennt in einem Signal dargestellt (z.B. «Rad- und Fussweg mit getrennten
-Verkehrsflächen»; 2.63); jede Kategorie hat den ihr durch das entsprechende Symbol zugewiesenen Teil der Verkehrsfläche zu benützen. Ist ein Weg für zwei Kategorien ohne Trennung durch eine Markierung zur gemeinsamen Benützung
-bestimmt, werden die entsprechenden Symbole auf einem Signal dargestellt (z. B.
+Verkehrsflächen»; 2.63); jede Kategorie hat den ihr durch das entsprechende Symbol zugewiesenen Teil der Verkehrsfläche zu benützen. Ist ein Weg für zwei Kategorien ohne Trennung durch eine Markierung zur gemeinsamen Benützung bestimmt, werden die entsprechenden Symbole auf einem Signal dargestellt (z. B.
 «Gemeinsamer Rad- und Fussweg»; 2.63.1). Rad- und Motorfahrradfahrer sowie
 Reiter haben auf Fussgänger Rücksicht zu nehmen und, wo die Sicherheit es erfordert, diese zu warnen sowie nötigenfalls anzuhalten.82
-77
-78
+Art. 34
+
+Busfahrbahn, Bus-Streifen
+
+1 Das Signal «Busfahrbahn» (2.64) zeigt eine Fahrbahn an, die für Busse im öffent-
+
+lichen Linienverkehr bestimmt ist und die andere Fahrzeuge nicht benützen dürfen;
+auf Zusatztafeln vermerkte Ausnahmen bleiben vorbehalten.
+
 79
 80
 81
@@ -1197,10 +1191,6 @@ Reiter haben auf Fussgänger Rücksicht zu nehmen und, wo die Sicherheit es erfo
 
 18
 
-Eingefügt durch Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
-(AS 1989 438).
-Eingefügt durch Ziff. I der V vom 25. Jan. 1989 (AS 1989 438). Aufgehoben durch
-Ziff. I der V vom 28. Sept. 2001 (AS 2001 2719).
 SR 741.11
 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
 (AS 1989 438).
@@ -1211,16 +1201,8 @@ Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
 
 Signalisationsverordnung
 
-Art. 34
-
 741.21
 
-Busfahrbahn, Bus-Streifen
-
-1 Das Signal «Busfahrbahn» (2.64) zeigt eine Fahrbahn an, die für Busse im öffent-
-
-lichen Linienverkehr bestimmt ist und die andere Fahrzeuge nicht benützen dürfen;
-auf Zusatztafeln vermerkte Ausnahmen bleiben vorbehalten.
 2 Ist für Busse im öffentlichen Linienverkehr ein bestimmter Fahrstreifen markiert
 
 (Art. 74 Abs. 4), können, soweit die gelbe Markierung auf der Fahrbahn allein nicht
@@ -1233,7 +1215,7 @@ oder
 b.
 
 am Fahrbahnrand das Signal «Anzeige von Fahrstreifen mit Beschränkungen» (4.77.1) in der entsprechenden Ausgestaltung nach Artikel 59; dabei
-wird das Signal «Busfahrbahn» in der Mitte des Pfeiles abgebildet, der den
+wird das Signal «Busfahrbahn» in der Mitte des Pfeils abgebildet, der den
 Bus-Streifen darstellt.
 
 4. Kapitel: Vortrittssignale
@@ -1270,12 +1252,19 @@ Regel links wiederholt.84
 
 der «Distanztafel» (5.01) vermerkt. Für die Aufstellung des Signals «Kein Vortritt»
 auf Einfahrten zu Autobahnen und Autostrassen gilt Artikel 88 Absatz 1.
+6 Die Signale können von der Behörde auf Feldwegen, Radwegen, auf Fabrik-, Hof-
+
+oder Garageausfahrten, Ausfahrten von Parkplätzen, Tankstellen und dergleichen
+angebracht werden, wenn dies zur Verdeutlichung der Vortrittsverhältnisse (Art. 15
+Abs. 3 VRV85) geboten ist.
 83
 84
+85
 
 Fassung gemäss Anhang 1 Ziff. II 5 der V vom 19. Juni 1995 über die technischen
 Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 1103).
+SR 741.11
 
 19
 
@@ -1283,11 +1272,6 @@ Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 1103).
 
 Strassenverkehr
 
-6 Die Signale können von der Behörde auf Feldwegen, Radwegen, auf Fabrik-, Hof-
-
-oder Garageausfahrten, Ausfahrten von Parkplätzen, Tankstellen und dergleichen
-angebracht werden, wenn dies zur Verdeutlichung der Vortrittsverhältnisse (Art. 15
-Abs. 3 VRV85) geboten ist.
 7 Das Signal «Stop» darf nur an Stellen angebracht werden, wo infolge fehlender
 
 Sicht ein Halt unerlässlich ist. Bei Bahnübergängen ist die Bewilligung des Bundesamtes erforderlich.
@@ -1327,8 +1311,14 @@ SVG) gilt.
 
 Fahrstreifen in der gleichen Richtung in der Regel am rechten und linken Fahrbahnrand kurz vor der Verzweigung. Es wird zusätzlich als Vorsignal mit «Distanztafel»
 (5.01) aufgestellt, ausserorts 150–250 m, innerorts etwa 50 m vor der Verzweigung.89
+Art. 39
 
-85
+Verzweigung mit Strasse ohne Vortritt
+
+1 Das Signal «Verzweigung mit Strasse ohne Vortritt» (3.05) zeigt dem Führer auf
+
+Nebenstrassen an, dass er bei der nächsten Verzweigung vortrittsberechtigt ist. Folgen sich mehrere Verzweigungen in kurzen Abständen, kann die Länge der Strecke,
+
 86
 87
 88
@@ -1336,7 +1326,6 @@ Fahrstreifen in der gleichen Richtung in der Regel am rechten und linken Fahrbah
 
 20
 
-SR 741.11
 Fassung des zweiten und dritten Satzes gemäss Ziff. I der V vom 7. März 1994
 (AS 1994 1103).
 SR 741.11
@@ -1345,15 +1334,8 @@ Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 1103).
 
 Signalisationsverordnung
 
-Art. 39
-
 741.21
 
-Verzweigung mit Strasse ohne Vortritt
-
-1 Das Signal «Verzweigung mit Strasse ohne Vortritt» (3.05) zeigt dem Führer auf
-
-Nebenstrassen an, dass er bei der nächsten Verzweigung vortrittsberechtigt ist. Folgen sich mehrere Verzweigungen in kurzen Abständen, kann die Länge der Strecke,
 auf der der Führer vortrittsberechtigt ist, auf beigefügter Zusatztafel «Streckenlänge» (5.03) angegeben werden.
 Innerorts kann das Signal «Verzweigung mit Strasse ohne Vortritt» fehlen, wo der
 Führer rechtzeitig erkennen kann, dass den von rechts einmündenden Fahrzeugen
@@ -1401,18 +1383,20 @@ zulässt. Am andern Ende der Verengung steht das Signal «Vortritt vor dem Gegen
 weissen Pfeils fahrenden Führer bei Fahrbahnverengungen an, dass er weiterfahren
 darf und entgegenkommende mehrspurige Fahrzeuge wartepflichtig sind. Befinden
 sich diese bereits in der Verengung, muss er warten.
+Art. 4391
+
 90
+91
 
 Fassung gemäss Anhang 1 Ziff. II 5 der V vom 19. Juni 1995 über die technischen
 Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Aufgehoben durch Ziff. I der V vom 28. Sept. 2001 (AS 2001 2719).
 
 21
 
 741.21
 
 Strassenverkehr
-
-Art. 4391
 
 5. Kapitel: Hinweissignale
 1. Abschnitt: Verhaltenshinweise
@@ -1449,15 +1433,13 @@ Art. 45
 
 Kennzeichnung besonderer Strassen
 
-1 Die
+1 Die Signale «Autobahn» (4.01) und «Autostrasse» (4.03) kennzeichnen dem Mo-
 
-Signale «Autobahn» (4.01) und «Autostrasse» (4.03) kennzeichnen dem
-Motorfahrzeugverkehr vorbehaltene Strassen (Art. 1 Abs. 3 VRV92), auf denen die
+torfahrzeugverkehr vorbehaltene Strassen (Art. 1 Abs. 3 VRV92), auf denen die
 besonderen Regeln für den Verkehr auf Autobahnen und Autostrassen gelten
 (Art. 35 und 36 VRV); die Signale heben alle zuvor signalisierten Beschränkungen
 auf. Die Signale «Ende der Autobahn» (4.02) und «Ende der Autostrasse» (4.04)
 zeigen an, dass wiederum die allgemeinen Verkehrsregeln gelten. Für die Aufstellung der Signale gilt Artikel 85.
-
 2 Das Signal «Bergpoststrasse» (4.05) kennzeichnet Strassen, auf denen der Führer
 
 bei schwierigem Kreuzen und Überholen die Zeichen und Weisungen der Führer von
@@ -1467,26 +1449,27 @@ diese Pflicht aufhört, steht das Signal «Ende der Bergpoststrasse» (4.06) ...
 
 Strecke, auf der die besonderen Regeln für den Verkehr in Tunneln gelten (Art. 39
 VRV und Art. 13 Abs. 3 SDR94). Das Signal steht am Eingang des Tunnels sowie
+zusätzlich als Vorsignal (Art. 44 Abs. 3). Auf Autobahnen und Autostrassen wird
+beim Signal am Tunneleingang der Name des Tunnels angegeben.95
 
-91
 92
 93
 94
+95
 
 22
 
-Aufgehoben durch Ziff. I der V vom 28. Sept. 2001 (AS 2001 2719).
 SR 741.11
 Letzter Satz aufgehoben durch Ziff. I der V vom 12. Febr. 1992 (AS 1992 514).
 SR 741.621
+Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006
+(AS 2005 4495).
 
 Signalisationsverordnung
 
-741.21
-
-zusätzlich als Vorsignal (Art. 44 Abs. 3). Auf Autobahnen und Autostrassen wird
-beim Signal am Tunneleingang der Name des Tunnels angegeben.95
 Art. 46
+
+741.21
 
 Einbahnstrasse, Sackgasse, Wasserschutzgebiet
 
@@ -1528,13 +1511,16 @@ das Signal nicht bei der Unter- oder Überführung, werden darauf Richtung und E
 
 heim oder eine ähnliche Anstalt befindet. Der Führer muss besonders rücksichtsvoll
 fahren.
-95
+4 Das Signal «Ausstellplatz» (4.15) kennzeichnet Plätze, auf die langsame Fahrzeuge
 
-Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006
-(AS 2005 4495).
-96
-SR 741.11
+ausweichen müssen, um schnelleren Fahrzeugen das Überholen zu erleichtern
+(Art. 10 Abs. 3 VRV); das freiwillige Halten und Parkieren ist untersagt.
+5 Das Signal «Abstellplatz für Pannenfahrzeuge» (4.16) kennzeichnet für Nothalte
+
+(Art. 36 Abs. 3 VRV) bestimmte Plätze an Autobahnen und Autostrassen ohne Pan96
 97
+
+SR 741.11
 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
 (AS 1989 438).
 98
@@ -1550,13 +1536,7 @@ Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 1103).
 
 Strassenverkehr
 
-4 Das Signal «Ausstellplatz» (4.15) kennzeichnet Plätze, auf die langsame Fahrzeuge
-
-ausweichen müssen, um schnelleren Fahrzeugen das Überholen zu erleichtern
-(Art. 10 Abs. 3 VRV); das freiwillige Halten und Parkieren ist untersagt.
-5 Das Signal «Abstellplatz für Pannenfahrzeuge» (4.16) kennzeichnet für Nothalte
-
-(Art. 36 Abs. 3 VRV) bestimmte Plätze an Autobahnen und Autostrassen ohne Pannenstreifen; das freiwillige Halten und Parkieren ist untersagt. Das Signal steht beim
+nenstreifen; das freiwillige Halten und Parkieren ist untersagt. Das Signal steht beim
 Abstellplatz sowie zusätzlich als Vorsignal (Art. 44 Abs. 3).
 6 Das Signal «Notfallspur» (4.24) weist auf einen rot-weiss markierten Fahrstreifen
 
@@ -1567,9 +1547,8 @@ Parkieren
 
 1 Das
 
-Signal «Parkieren gestattet» (4.17) kennzeichnet Parkierungsflächen.
-Beschränkungen der Parkzeit und der Parkberechtigung sowie die Parkordnung
-können auf einer Zusatztafel stehen.102
+Signal «Parkieren gestattet» (4.17) kennzeichnet Parkierungsflächen. Beschränkungen der Parkzeit und der Parkberechtigung sowie die Parkordnung können
+auf einer Zusatztafel stehen.102
 
 2 Die Signale «Parkieren mit Parkscheibe» (4.18) und «Ende des Parkierens mit
 
@@ -1578,8 +1557,7 @@ denen die Führer von Motorwagen beim Parkieren eine Parkscheibe nach Anhang 3
 Ziffer 1 verwenden müssen. Das Signal «Parkieren mit Parkscheibe» hat folgende
 Bedeutung:103
 a.104 Ohne zusätzliche Anzeige einer zeitlichen Beschränkung (Blaue Zone): An
-Werktagen gilt für Fahrzeuge zwischen 08.00 und 19.00 Uhr eine
-beschränkte Parkzeit. Gilt die Beschränkung auch an Sonn- und Feiertagen,
+Werktagen gilt für Fahrzeuge zwischen 08.00 und 19.00 Uhr eine beschränkte Parkzeit. Gilt die Beschränkung auch an Sonn- und Feiertagen,
 wird dies auf einer Zusatztafel angegeben. Die Parkscheibe nach Anhang 3
 Ziffer 1 regelt die Parkzeiten.
 b.
@@ -1593,7 +1571,10 @@ die beschränkte Parkzeit muss mindestens eine halbe Stunde betragen.105
 
 einen Motorwagen auf einer nach Absatz 2 signalisierten Verkehrsfläche
 parkiert, muss auf der Parkscheibe den Pfeil auf den der tatsächlichen Ankunftszeit
-nachfolgenden Strich einstellen und die Parkscheibe gut sichtbar hinter der Front-
+nachfolgenden Strich einstellen und die Parkscheibe gut sichtbar hinter der Frontscheibe anbringen. Die Einstellung der Parkscheibe darf bis zur Wegfahrt nicht
+verändert werden.107
+
+5 ...108
 
 101
 102
@@ -1601,6 +1582,8 @@ nachfolgenden Strich einstellen und die Parkscheibe gut sichtbar hinter der Fron
 104
 105
 106
+107
+108
 
 24
 
@@ -1615,14 +1598,14 @@ Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006
 Fassung gemäss Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998
 (AS 1998 1440).
 Aufgehoben durch Ziff. I der V vom 1. April 1998 (AS 1998 1440).
+Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006
+(AS 2005 4495).
+Aufgehoben durch Ziff. I der V vom 1. April 1998 (AS 1998 1440).
 
 Signalisationsverordnung
 
 741.21
 
-scheibe anbringen. Die Einstellung der Parkscheibe darf bis zur Wegfahrt nicht
-verändert werden.107
-5 ...108
 6 Das Signal «Parkieren gegen Gebühr» (4.20) kennzeichnet Parkplätze, auf denen
 
 Motorwagen nur gegen Gebühr und gemäss den an der Parkuhr vermerkten Bestimmungen abgestellt werden dürfen.109
@@ -1641,9 +1624,8 @@ Bestimmungen zulässig ist. Ein blosses Verschieben des Motorwagens auf ein ande
 
 Signal «Parkhaus» (4.21) kennzeichnet gedeckte Parkierungsflächen. Die
 Symbole der Signale «Parkieren mit Parkscheibe» (4.18), «Parkieren gegen Gebühr»
-(4.20), «Entfernung und Richtung eines Parkplatzes» (4.22), «Parkplatz mit
-Anschluss an öffentliches Verkehrsmittel» (4.25) sowie des Wegweisers «Parkplatz
-mit Anschluss an öffentliches Verkehrsmittel» (4.46.1) können mit einem stilisierten
+(4.20), «Entfernung und Richtung eines Parkplatzes» (4.22), «Parkplatz mit Anschluss an öffentliches Verkehrsmittel» (4.25) sowie des Wegweisers «Parkplatz mit
+Anschluss an öffentliches Verkehrsmittel» (4.46.1) können mit einem stilisierten
 Dach entsprechend dem Signal «Parkhaus» ergänzt werden, wenn die Parkierungsflächen gedeckt sind.110
 
 10 Anstelle von Motorwagen können auf nach den Absätzen 2 und 6 signalisierten
@@ -1653,17 +1635,13 @@ und weitere Fahrzeuge mit ähnlichen Ausmassen parkiert werden, sofern die Parks
 12 Das Signal «Parkplatz mit Anschluss an öffentliches Verkehrsmittel» (4.25) kennzeichnet Parkplätze, welche insbesondere für Fahrzeuglenker bestimmt sind, die ein
 öffentliches Verkehrsmittel benutzen wollen. Die Art des Verkehrsmittels kann in
 Worten oder in Symbolen angezeigt werden.113
-107
-108
+
 109
 110
 111
 112
 113
 
-Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006
-(AS 2005 4495).
-Aufgehoben durch Ziff. I der V vom 1. April 1998 (AS 1998 1440).
 Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006
 (AS 2005 4495).
 Fassung des zweiten Satzes gemäss Ziff. I der V vom 7. März 1994 (AS 1994 1103).
@@ -1812,9 +1790,7 @@ bahnen nach der Verzweigung entsprechen. Vor Kreisverkehrsplätzen kann der
 «Vorwegweiser bei Kreisverkehrsplatz» (4.54) verwendet werden.119
 5 «Vorwegweiser mit Fahrstreifenaufteilung auf Hauptstrassen» (4.38) oder «Vor-
 
-wegweiser mit Fahrstreifenaufteilung auf Nebenstrassen» (4.39) können beim
-Beginn einer Einspurstrecke verwendet werden. Für jeden Fahrstreifen wird ein
-selbständiger Pfeil aufgeführt; für Farbe und Anordnung der Felder gilt Absatz 1.
+wegweiser mit Fahrstreifenaufteilung auf Nebenstrassen» (4.39) können beim Beginn einer Einspurstrecke verwendet werden. Für jeden Fahrstreifen wird ein selbständiger Pfeil aufgeführt; für Farbe und Anordnung der Felder gilt Absatz 1.
 6 Auf Vorwegweisern können Verkehrsbeschränkungen, die für eine der aufgeführ-
 
 ten Strecken gelten (z.B. Beschränkungen der Breite oder des Gewichts), durch die
@@ -1858,8 +1834,7 @@ Besondere Wegweiser und Vorwegweiser
 
 1 Der «Wegweiser für bestimmte Fahrzeugarten» (4.45) zeigt in die Richtung, wel-
 
-che die mittels Symbolen dargestellten Fahrzeuge einschlagen sollen (z. B. Wegweiser für Lastwagen). Als Vorsignal wird nötigenfalls der «Vorwegweiser für
-bestimmte Fahrzeugarten» (4.23) angebracht.122
+che die mittels Symbolen dargestellten Fahrzeuge einschlagen sollen (z. B. Wegweiser für Lastwagen). Als Vorsignal wird nötigenfalls der «Vorwegweiser für bestimmte Fahrzeugarten» (4.23) angebracht.122
 2 Der Wegweiser «Parkplatz» (4.46) zeigt in die Richtung einer Parkierungsfläche;
 
 dient sie nur für bestimmte Fahrzeugarten, wird deren Symbol auf dem Wegweiser
@@ -1949,11 +1924,9 @@ Art. 55127
 
 Wegweisung für Umleitungen
 
-1 Zur
+1 Zur Anzeige von Verkehrsumleitungen dienen Vorwegweiser, auf denen die ge-
 
-Anzeige von Verkehrsumleitungen dienen Vorwegweiser, auf denen die
-gesperrte Strecke und die wichtigsten Ortsangaben auf der Umleitungsstrecke dargestellt werden («Vorwegweiser für Umleitungen»; 4.53).
-
+sperrte Strecke und die wichtigsten Ortsangaben auf der Umleitungsstrecke dargestellt werden («Vorwegweiser für Umleitungen»; 4.53).
 2 Auf den Umleitungsstrecken werden «Wegweiser bei Umleitungen» (4.34) mit
 
 orangem Grund verwendet; bei kleineren Umleitungen kann auf die Angabe des
@@ -2093,7 +2066,7 @@ Anzeige der Fahrstreifen
 falls die Verminderung oder Vermehrung der Fahrstreifen an. Die Pfeile zeigen die
 Fahrstreifen und sind schwarz; der Grund der Tafel ist weiss. Bei kurzfristiger Signalisation kann das Symbol des Signals 4.77 auf weissem dreieckigem Faltsignal
 dargestellt werden.133
-2 Gilt eine Vorschrift oder die Ankündigung einer Gefahr nur für bestimmte Fahrstreifen, wird das zutreffende Signal in der Mitte des Pfeiles abgebildet, der den entsprechenden Fahrstreifen darstellt («Anzeige von Fahrstreifen mit Beschränkungen»; 4.77.1). Zeigt das Signal Vorschriften an, werden sie nach Artikel 107 Absatz
+2 Gilt eine Vorschrift oder die Ankündigung einer Gefahr nur für bestimmte Fahrstreifen, wird das zutreffende Signal in der Mitte des Pfeils abgebildet, der den entsprechenden Fahrstreifen darstellt («Anzeige von Fahrstreifen mit Beschränkungen»; 4.77.1). Zeigt das Signal Vorschriften an, werden sie nach Artikel 107 Absatz
 1 verfügt und veröffentlicht.
 3 Für die Aufstellung des Signals «Anzeige der Fahrstreifen» auf Autobahnen und
 
@@ -2203,8 +2176,7 @@ angezeigt.
 Hinweis zu beachten ist, wird mit der Zusatztafel «Streckenlänge» (5.03) angegeben.
 3 Wiederholungssignale werden mit der «Wiederholungstafel» (5.04) gekennzeich-
 
-net. Bei Signalen für den ruhenden Verkehr werden Beginn und Ende mit der
-«Anfangstafel» (5.05) und der «Endetafel» (5.06) angezeigt.
+net. Bei Signalen für den ruhenden Verkehr werden Beginn und Ende mit der «Anfangstafel» (5.05) und der «Endetafel» (5.06) angezeigt.
 4 Die «Richtungstafel» (5.07) mit Pfeil nach links oder rechts weist auf die Stelle,
 
 wo eine Gefahr besteht, eine Vorschrift gilt oder ein Hinweis zu beachten ist. Sie
@@ -2236,10 +2208,9 @@ Symbol oder einer Aufschrift bedeutet, dass das Signal, dem die Tafel beigefügt
 6 Die Angabe «Radfahrer» auf einer Zusatztafel umfasst Führer von Fahrrädern und
 
 Motorfahrrädern mit abgestelltem Motor.
-7 Die
+7 Die auf Zusatztafeln verwendbaren Symbole und ihre Bedeutung werden in An-
 
-auf Zusatztafeln verwendbaren Symbole und ihre Bedeutung werden in
-Anhang 2 Ziffer 5 aufgeführt.142
+hang 2 Ziffer 5 aufgeführt.142
 
 140
 141
@@ -2357,7 +2328,7 @@ vorn;
 
 d.
 
-Heranwinken:Freie Fahrt in der entsprechenden Richtung;
+Heranwinken:
 
 e.
 
@@ -2365,6 +2336,7 @@ Auf- und Abbewegen des Armes:
 
 Halt für den Verkehr von hinten und
 
+Freie Fahrt in der entsprechenden Richtung;
 Verlangsamen der Fahrt.
 
 2 Vorbehalten bleiben besondere Handzeichen für Fussgänger und Fahrzeuge im
@@ -2401,7 +2373,7 @@ Signalisationsverordnung
 wenn die Witterung es erfordert mit einer Stablampe oder Kelle mit rotem Licht
 angezeigt; die Weisung zur Weiterfahrt kann mit den gleichen Hilfsmitteln gegeben
 werden. Die Kelle kann die Aufschrift «Polizei» tragen.152
-5 Das Gebot zum Halten wird im weiteren gegeben:
+5 Das Gebot zum Halten wird im Weiteren gegeben:
 
 a.153 durch Schüler-, Werk- und Kadetten-Verkehrsdienste bei der Verkehrsregelung mit einer reflektierenden Kelle in Form und Ausgestaltung des Signals «Allgemeines Fahrverbot in beiden Richtungen» (2.01), nachts oder
 wenn die Witterung es erfordert, mit einer Stablampe oder Kelle mit rotem
@@ -2415,8 +2387,7 @@ c.
 
 durch das Personal bei Strassenbaustellen mit einer reflektierenden Kelle in
 Form und Ausgestaltung der Signale «Einfahrt verboten» (2.02) oder «Allgemeines Fahrverbot in beiden Richtungen» (2.01) oder mit einer roten oder
-rot-weissen Flagge.154 Für Drehkellen bei Baustellen gilt Artikel 80
-Absatz 4.
+rot-weissen Flagge.154 Für Drehkellen bei Baustellen gilt Artikel 80 Absatz 4.
 
 Art. 67
 
@@ -2437,10 +2408,14 @@ d.
 
 des Personals bei Strassenbaustellen;
 
-e.156 der
+e.156 der Zollorgane bei Zollämtern und, für Zollkontrollen, im grenznahen Gebiet;
 
-Zollorgane bei Zollämtern und, für Zollkontrollen, im grenznahen
-Gebiet;
+152
+153
+154
+155
+156
+157
 
 f.
 
@@ -2449,14 +2424,6 @@ des Betriebspersonals bei Schienenübergängen;
 g.
 
 der Führer von Fahrzeugen im öffentlichen Linienverkehr auf Bergpoststrassen (Art. 38 Abs. 3 VRV157);
-
-h.158 der bei Veranstaltungen eingesetzten, gekennzeichneten Angehörigen privater Verkehrsdienste.
-152
-153
-154
-155
-156
-157
 
 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
 (AS 1989 438).
@@ -2474,14 +2441,14 @@ SR 741.11
 
 Strassenverkehr
 
+h.158 der bei Veranstaltungen eingesetzten, gekennzeichneten Angehörigen privater Verkehrsdienste.
 2 Die Zeichen und Weisungen anderer Personen sind zu befolgen, wenn sie zur
 
 Abwendung einer Gefahr oder zur Regelung einer schwierigen Verkehrslage gegeben werden.
 3 Die
 
 Verkehrsregelung durch Schüler-, Werk- und Kadetten-Verkehrsdienste
-(Abs. 1 Bst. c) sowie durch private Verkehrsdienste (Abs. 1 Bst. h) bedarf der
-Bewilligung der kantonalen Polizeibehörde. Diese trifft die erforderlichen Anordnungen; sie kann ihre Befugnisse an die örtliche Polizeibehörde delegieren.159
+(Abs. 1 Bst. c) sowie durch private Verkehrsdienste (Abs. 1 Bst. h) bedarf der Bewilligung der kantonalen Polizeibehörde. Diese trifft die erforderlichen Anordnungen; sie kann ihre Befugnisse an die örtliche Polizeibehörde delegieren.159
 
 8. Kapitel: Lichtsignale
 Art. 68
@@ -2506,18 +2473,6 @@ gleichzeitig ein gelbes Licht, müssen abbiegende Fahrzeuge dem Gegenverkehr
 Geräten auf der Querstrasse den Vortritt lassen (Art. 6 Abs. 2 VRV).164
 4 Gelbes Licht bedeutet:
 
-a.
-
-wenn es auf das grüne Licht folgt: Halt für Fahrzeuge, die noch vor der Verzweigung halten können;
-
-b.
-
-wenn es zusammen mit rotem Licht erscheint: Sich für die Weiterfahrt
-bereithalten und die Freigabe des Verkehrs durch das grüne Licht abwarten.
-
-5 Erscheint im gelben Licht ein schwarzer Konturpfeil, gilt es nur für die angezeigte
-
-Richtung.
 158
 159
 160
@@ -2527,6 +2482,14 @@ Richtung.
 164
 
 38
+
+a.
+
+wenn es auf das grüne Licht folgt: Halt für Fahrzeuge, die noch vor der Verzweigung halten können;
+
+b.
+
+wenn es zusammen mit rotem Licht erscheint: Sich für die Weiterfahrt bereithalten und die Freigabe des Verkehrs durch das grüne Licht abwarten.
 
 Eingefügt durch Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006
 (AS 2005 4495).
@@ -2546,11 +2509,13 @@ Signalisationsverordnung
 
 741.21
 
+5 Erscheint im gelben Licht ein schwarzer Konturpfeil, gilt es nur für die angezeigte
+
+Richtung.
 6 Gelbes Blinklicht (Art. 70 Abs. 1) mahnt den Führer zu besonderer Vorsicht.
 7 Lichter mit Fussgängersymbol richten sich an Fussgänger; diese dürfen die Fahr-
 
-bahn oder den Gleisbereich nur betreten, wenn das Symbol grün aufleuchtet.
-Beginnt es zu blinken oder erscheint ein gelbes Zwischenlicht oder sofort das rote
+bahn oder den Gleisbereich nur betreten, wenn das Symbol grün aufleuchtet. Beginnt es zu blinken oder erscheint ein gelbes Zwischenlicht oder sofort das rote
 Licht, müssen die Fussgänger die Fahrbahn oder den Gleisbereich ohne Verzug
 verlassen.165
 8 Lichter mit Fahrradsymbol richten sich an Führer von Fahrrädern und Motorfahr-
@@ -2591,13 +2556,7 @@ einem Fahrstreifen weiterfahren, auf dem grüne Pfeile den Verkehr gestatten.
 4 Zur Vorankündigung des «Lichtsignal-Systems für die zeitweilige Sperrung von
 
 Fahrstreifen» kann das Signal «Lichtsignale» (1.27) verwendet werden.
-Art. 70
 
-Ausgestaltung und Verwendung der Lichtsignale
-
-1 Gelbes Blinklicht zur Warnung der Strassenbenützer (Art. 68 Abs. 6) ist nur zuläs-
-
-sig:
 165
 
 Fassung gemäss Anhang Ziff. II 1 der V vom 12. Nov. 2003, in Kraft seit 14. Dez. 2003
@@ -2609,9 +2568,17 @@ Fassung gemäss Anhang Ziff. II 1 der V vom 12. Nov. 2003, in Kraft seit 14. Dez
 39
 
 741.21
-a.
 
 Strassenverkehr
+
+Art. 70
+
+Ausgestaltung und Verwendung der Lichtsignale
+
+1 Gelbes Blinklicht zur Warnung der Strassenbenützer (Art. 68 Abs. 6) ist nur zuläs-
+
+sig:
+a.
 
 in Verbindung mit einem grünen Pfeil (Art. 68 Abs. 3);
 
@@ -2655,15 +2622,12 @@ Mitte. Die Lichter sind rund.
 7 Lichter, die sich an Fussgänger richten, enthalten ein Fussgängersymbol (Art. 68
 
 Abs. 7); sie dürfen rechteckig sein. Lichter, die sich an Führer von Fahrrädern und
-Motorfahrrädern richten, enthalten ein Fahrradsymbol (Art. 68 Abs. 8), wenn sie
-auch für andere Führer sichtbar sind; in Kombination mit Lichtern, die sich an Fussgänger richten, dürfen sie rechteckig sein.174
 168
 169
 170
 171
 172
 173
-174
 
 40
 
@@ -2678,12 +2642,13 @@ Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006
 (AS 2005 4495).
 Eingefügt durch Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006
 (AS 2005 4495).
-Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 1103).
 
 Signalisationsverordnung
 
 741.21
 
+Motorfahrrädern richten, enthalten ein Fahrradsymbol (Art. 68 Abs. 8), wenn sie
+auch für andere Führer sichtbar sind; in Kombination mit Lichtern, die sich an Fussgänger richten, dürfen sie rechteckig sein.174
 8 Als Sondersignale für Fahrzeuge im öffentlichen Linienverkehr dürfen nur weisse
 
 Lichter in besonderer Anordnung (Art. 69 Abs. 2) verwendet werden.
@@ -2698,8 +2663,7 @@ Standort und technische Anforderungen
 
 a.
 
-über den entsprechenden Fahrstreifen, auf der linken Seite oder auf der
-andern Seite der Verzweigung wiederholt werden;
+über den entsprechenden Fahrstreifen, auf der linken Seite oder auf der andern Seite der Verzweigung wiederholt werden;
 
 b.
 
@@ -2745,16 +2709,14 @@ sen werden, wenn beiden nach der Verzweigung ein eigener Fahrstreifen zur Verfü
 
 gleichzeitig Gelb – Grün; vorbehalten bleiben die Artikel 68 Absatz 7, 69 Absatz 3,
 70 Absätze 4 und 4bis. Rotes und grünes Licht dürfen nicht zusammen leuchten. Das
-rote Licht und das gleichzeitig leuchtende, gelbe Licht dürfen erst erlöschen, wenn
-das grüne aufleuchtet.177
+174
 175
 
+Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 1103).
 Fassung gemäss Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998
 (AS 1998 1440).
 176 Fassung gemäss Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998
 (AS 1998 1440).
-177 Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006
-(AS 2005 4495).
 
 41
 
@@ -2762,6 +2724,8 @@ Fassung gemäss Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998
 
 Strassenverkehr
 
+rote Licht und das gleichzeitig leuchtende, gelbe Licht dürfen erst erlöschen, wenn
+das grüne aufleuchtet.177
 6 Lichtsignalanlagen können mit Zusatzeinrichtungen für besondere Verkehrsteil-
 
 nehmer (z.B. Anmeldeknöpfe für Fussgänger oder Radfahrer, akustische und/oder
@@ -2780,7 +2744,7 @@ Anforderungen an eine Markierung entsprechen. Markierungen dürfen nicht stören
 über die Fahrbahn vorstehen und müssen möglichst gleitsicher sein. Wo nötig,
 werden sie reflektierend ausgestaltet. Markierungslinien können mit Rückstrahlern
 versehen sein.179
-1bis Bauliche Elemente, die Markierungen ähnlich sind, mit ihnen verwechselt werden, ihre Wirkung beeinträchtigen oder sonstwie den Eindruck einer strassenverkehrsrechtlichen Bedeutung erwecken können, sind unzulässig.180
+1bis Bauliche Elemente, die Markierungen ähnlich sind, mit ihnen verwechselt werden, ihre Wirkung beeinträchtigen oder sonst wie den Eindruck einer strassenverkehrsrechtlichen Bedeutung erwecken können, sind unzulässig.180
 2 Müssen Markierungen vorübergehend in ihrer örtlichen Lage verändert werden
 
 (z. B. bei Baustellen, Umleitungen), werden gelb-orange Markierungsknöpfe mit
@@ -2795,24 +2759,17 @@ Hinweis auf besondere örtliche Gegebenheiten.182
 4 Für Markierungen auf Autobahnen und Autostrassen gilt im übrigen Artikel 90.
 5 Das UVEK erlässt Weisungen über die Markierungen.
 
-Art. 72a183
-
-Taktil-visuelle Markierungen
-
-1 Taktil-visuelle
-
-Markierungen können auf den für die Fussgänger bestimmten
-Verkehrsflächen (einschliesslich Fussgängerstreifen) verwendet werden, um die
-
+177
 178
 179
 180
 181
 182
-183
 
 42
 
+Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006
+(AS 2005 4495).
 Eingefügt durch Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
 (AS 1989 438).
 Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006
@@ -2822,20 +2779,26 @@ Eingefügt durch Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006
 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 1103).
 Fassung gemäss Ziff. I der V vom 28. Sept. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 2719).
-Eingefügt durch Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006
-(AS 2005 4495).
 
 Signalisationsverordnung
 
+Art. 72a183
+
 741.21
 
+Taktil-visuelle Markierungen
+
+1 Taktil-visuelle
+
+Markierungen können auf den für die Fussgänger bestimmten
+Verkehrsflächen (einschliesslich Fussgängerstreifen) verwendet werden, um die
 Sicherheit für blinde und sehbehinderte Personen zu erhöhen sowie deren Orientierung zu erleichtern.
+
 2 Zulässig
 
 sind Leitlinien zur Führung, Sicherheitslinien zur Abgrenzung eines
-Gefahrenbereichs, Abzweigungsfelder bei möglichen Richtungsänderungen,
-Abschlussfelder am Ende einer Leitlinie sowie Aufmerksamkeitsfelder namentlich
-bei Gefahrenstellen.
+Gefahrenbereichs, Abzweigungsfelder bei möglichen Richtungsänderungen, Abschlussfelder am Ende einer Leitlinie sowie Aufmerksamkeitsfelder namentlich bei
+Gefahrenstellen.
 
 3 Die Markierung ist weiss, auf der Fahrbahn gelb.
 
@@ -2869,8 +2832,7 @@ erfordern.
 
 a.
 
-Sicherheitslinien und doppelte Sicherheitslinien dürfen von Fahrzeugen
-weder überfahren noch überquert werden;
+Sicherheitslinien und doppelte Sicherheitslinien dürfen von Fahrzeugen weder überfahren noch überquert werden;
 
 b.
 
@@ -2881,9 +2843,11 @@ c.
 
 Doppellinien dürfen von Fahrzeugen, die sich auf der Seite der Sicherheitslinie befinden, weder überfahren noch überquert werden.
 
-184
+183
 
-Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006
+Eingefügt durch Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006
+(AS 2005 4495).
+184 Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006
 (AS 2005 4495).
 185 Fassung gemäss Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998
 (AS 1998 1440).
@@ -3191,11 +3155,13 @@ Art. 81
 
 Vorkehren der Bauunternehmer
 
-1 Die Behörde erteilt de erwacht die Ausführung.
-2 Bauunternehmer n Bauunternehmern Weisungen für die Signalisation der Baustel-
+1 Die Behörde erteilt den Bauunternehmern Weisungen für die Signalisation der
 
-len und üb dürfen bei Baustellen Verkehrsanordnungen (z. B. Fahrverbote, Höchstgeschwindigkeiten, Umleitungen) nur signalisieren, wenn sie die Behörde dazu
-ermächtigt hat und die erforderliche Verfügung vorliegt (Art. 107 Abs. 1).
+Baustellen und überwacht die Ausführung.
+2 Bauunternehmer dürfen bei Baustellen Verkehrsanordnungen (z. B. Fahrverbote,
+
+Höchstgeschwindigkeiten, Umleitungen) nur signalisieren, wenn sie die Behörde
+dazu ermächtigt hat und die erforderliche Verfügung vorliegt (Art. 107 Abs. 1).
 3 Für die Anzeige von Umleitungen gilt Artikel 54 Absatz 7210.
 4 Bei Baustellen, auf denen längere Zeit nicht gearbeitet wird, werden die Signale
 
@@ -3334,7 +3300,7 @@ Wegweisung im Bereich von Anschlüssen
 
 1 Anschlüsse sind das Zusammentreffen von Ein- und Ausfahrten mit den Fahr-
 
-bahnen von Autobahnen und Autostrassen. Sie werden nach einer nahegelegenen
+bahnen von Autobahnen und Autostrassen. Sie werden nach einer nahe gelegenen
 Ortschaft benannt, bei Städten nötigenfalls mit zusätzlicher Angabe des Stadtteils.
 Es darf nur eine Ortschaft vermerkt werden.
 
@@ -3353,8 +3319,7 @@ Signalisationsverordnung
 
 a.
 
-die Tafel «Ankündigung des nächsten Anschlusses» (4.60) 1000 m vor
-Beginn des Verzögerungsstreifens (Art. 90 Abs. 2);
+die Tafel «Ankündigung des nächsten Anschlusses» (4.60) 1000 m vor Beginn des Verzögerungsstreifens (Art. 90 Abs. 2);
 
 b.
 
@@ -3585,8 +3550,7 @@ durch eine Randlinie (Art. 76 Abs. 1) getrennt.
 2 Bei
 
 Anschlüssen sowie bei Zu- und Wegfahrten von Nebenanlagen werden
-Beschleunigungs- bzw. Verzögerungsstreifen markiert, welche von den durchgehenden Fahrstreifen namentlich durch eine Doppellinie abgegrenzt werden.
-Beschleunigungsstreifen sind Fahrstreifen, die das Einordnen in den durchgehenden
+Beschleunigungs- bzw. Verzögerungsstreifen markiert, welche von den durchgehenden Fahrstreifen namentlich durch eine Doppellinie abgegrenzt werden. Beschleunigungsstreifen sind Fahrstreifen, die das Einordnen in den durchgehenden
 Verkehr auf Autobahnen und Autostrassen erleichtern; Verzögerungsstreifen sind
 Fahrstreifen, die dem Einspuren beim Verlassen von Autobahnen und Autostrassen
 dienen.
@@ -3793,8 +3757,7 @@ eine Firmenanschrift pro Firma je Fahrtrichtung;
 
 b.
 
-Ankündigungen mit verkehrserzieherischem, unfallverhütendem oder verkehrslenkendem Charakter; allfällige Hinweise auf die Trägerschaft der
-Ankündigung dürfen höchstens einen Zehntel der Tafelfläche einnehmen.
+Ankündigungen mit verkehrserzieherischem, unfallverhütendem oder verkehrslenkendem Charakter; allfällige Hinweise auf die Trägerschaft der Ankündigung dürfen höchstens einen Zehntel der Tafelfläche einnehmen.
 
 3 Das UVEK regelt das Anbringen von Strassenreklamen bei Nebenanlagen und
 
@@ -3917,11 +3880,7 @@ Ausgestaltung der Signale
 1 Die Grösse der Signale richtet sich nach Anhang 1.
 2 Auf Autobahnen steht das Grossformat, auf Autostrassen und ähnlich ausgebauten
 
-Strassen das Gross- oder Zwischenformat, auf Haupt- und Nebenstrassen das
-Normalformat. Auf Feldwegen, Ausfahrten und dergleichen sowie innerhalb von
-Tempo-30- und Begegnungszonen kann das Kleinformat verwendet werden. Auf
-schmalen Strassen innerorts kann das Signal «Ende der Hauptstrasse» (3.04) im
-Kleinformat angebracht werden. Auf Verkehrsflächen, die den Fussgängern oder
+Strassen das Gross- oder Zwischenformat, auf Haupt- und Nebenstrassen das Normalformat. Auf Feldwegen, Ausfahrten und dergleichen sowie innerhalb von Tempo-30- und Begegnungszonen kann das Kleinformat verwendet werden. Auf schmalen Strassen innerorts kann das Signal «Ende der Hauptstrasse» (3.04) im Kleinformat angebracht werden. Auf Verkehrsflächen, die den Fussgängern oder
 Radfahrern vorbehalten sind, können in besonderen Fällen die Gefahrensignale
 sowie die dreieckigen Vortrittssignale in einem um einen Drittel reduzierten Kleinformat verwendet werden.244
 3 Wo der Platz für die vorgesehenen Signalgrössen nicht ausreicht (z. B. in Tun-
@@ -3947,10 +3906,9 @@ der Fahrzeuge getroffen werden.
 Autostrassen wenigstens 1,50 m, bei Signalen über der Fahrbahn mindestens 4,50 m
 über der Ebene des Strassenscheitels liegen. Für kurzfristige Signalisationen und in
 Notfällen darf die Unterkante der Signale tiefer liegen.
-4 Signale
+4 Signale dürfen nicht in das Lichtraumprofil der Fahrbahn hineinragen. Der Ab-
 
-dürfen nicht in das Lichtraumprofil der Fahrbahn hineinragen. Der
-Abstand zwischen dem Fahrbahnrand und der nächsten Signalkante beträgt innerorts
+stand zwischen dem Fahrbahnrand und der nächsten Signalkante beträgt innerorts
 0.30–2.00 m, ausserorts 0.50–2.00 m, in besonderen Fällen maximal 3.50 m; auf
 Autobahnen und Autostrassen soll die plangemässe Seitenfreiheit nicht unterschritten werden.247
 
@@ -4049,7 +4007,7 @@ wurden, werden auf Kosten des Pflichtigen entfernt.
 
 Art. 106255
 
-Einsprache und Beschwerden
+Einsprache256
 
 1 Die Einsprache ist zulässig:
 
@@ -4058,14 +4016,12 @@ a.
 gegen Signalisationen und Markierungen, die den Vorschriften nicht entsprechen, namentlich wenn nicht vorgesehene Signale oder Markierungen
 verwendet werden, wenn Signale oder Markierungen unnötigerweise angebracht werden oder fehlen, wo sie notwendig sind;
 
-b.256 gegen Signale, die nach Artikel 107 Absätze 1, 3 und 4 weder verfügt noch
+b.257 gegen Signale, die nach Artikel 107 Absätze 1, 3 und 4 weder verfügt noch
 veröffentlicht werden müssen, sowie gegen Markierungen, soweit die Verletzung der rechtlichen Voraussetzungen für ihre Anbringung gerügt wird.
 Die Einsprache ist ausgeschlossen gegen Signale und Markierungen, deren
 Anbringung vom Bund angeordnet oder bewilligt wird (Art. 104 Abs. 3 und
-4; Art. 13 Abs. 2 SDR257 in Verbindung mit Art. 19 Abs. 1 Bst. g und h).
-2 Gegen letztinstanzliche kantonale Entscheide kann nach Massgabe der allgemeinen
-
-Bestimmungen über die Bundesrechtspflege Beschwerde geführt werden.258
+4; Art. 13 Abs. 2 SDR258 in Verbindung mit Art. 19 Abs. 1 Bst. g und h).
+2 ...259
 
 15. Kapitel: Verkehrsanordnungen und Verkehrsbeschränkungen
 Art. 107
@@ -4075,33 +4031,34 @@ Grundsätze
 1 Örtliche Verkehrsanordnungen (Art. 3 Abs. 3 und 4 SVG), die durch Vorschrifts-
 
 oder Vortrittssignale oder durch andere Signale mit Vorschriftscharakter angezeigt
-werden, sind von der Behörde oder dem Bundesamt zu verfügen und mit Rechtsmittelbelehrung zu veröffentlichen.259 Diese Signale dürfen erst angebracht werden,
-wenn die Verfügung vollstreckbar ist. Die Absätze 2, 3 und 4 sind vorbehalten.260
-2 Die Behörde oder das Bundesamt kann Signale für örtliche Verkehrsanordnungen
-nach Absatz 1 vor der Veröffentlichung der Verfügung während höchstens 60 Tagen
-anbringen, wenn die Verkehrssicherheit dies erfordert.261
+werden, sind von der Behörde oder dem Bundesamt zu verfügen und mit Rechtsmittelbelehrung zu veröffentlichen.260 Diese Signale dürfen erst angebracht werden,
+wenn die Verfügung vollstreckbar ist. Die Absätze 2, 3 und 4 sind vorbehalten.261
 
 254
 255
 256
+
 257
 258
 259
+
 260
 261
 
 Aufgehoben durch Ziff. I der V vom 12. Febr. 1992 (AS 1992 514).
 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
 (AS 1989 438).
+Fassung gemäss Ziff. II 63 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
 Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006
 (AS 2005 4495).
 SR 741.621
-Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3213).
+Aufgehoben durch Ziff. II 63 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan.
+2007 (AS 2006 4705).
 Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3213).
 Fassung gemäss Ziff. I der V vom 12. Febr. 1992, in Kraft seit 15. März 1992
 (AS 1992 514).
-Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3213).
 
 61
 
@@ -4109,12 +4066,15 @@ Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Jan. 2003 (AS 2
 
 Strassenverkehr
 
+2 Die Behörde oder das Bundesamt kann Signale für örtliche Verkehrsanordnungen
+nach Absatz 1 vor der Veröffentlichung der Verfügung während höchstens 60 Tagen
+anbringen, wenn die Verkehrssicherheit dies erfordert.262
 2bis Versuche mit Verkehrsmassnahmen dürfen höchstens für ein Jahr angeordnet
-werden.262
+werden.263
 3 Die Anbringung der Markierungen und folgender Signale muss weder verfügt noch
 
 veröffentlicht werden:
-a.263 «Verbot für Fahrzeuge mit gefährlicher Ladung» (2.10.1);
+a.264 «Verbot für Fahrzeuge mit gefährlicher Ladung» (2.10.1);
 b.
 
 «Verbot für Fahrzeuge mit wassergefährdender Ladung» (2.11);
@@ -4154,34 +4114,33 @@ k.
 
 l.
 
-...264;
+...265;
 
 m. Lichtsignale;
 n.
 
 In Absatz 1 nicht genannte Signale;
 
-o.265 «Höchstbreite» (2.18) auf Hauptstrassen nach Anhang 2 Buchstabe C der
-Verordnung vom 6. Juni 1983266 über die Durchgangsstrassen.267
+o.266 «Höchstbreite» (2.18) auf Hauptstrassen nach Anhang 2 Buchstabe C der
+Verordnung vom 6. Juni 1983267 über die Durchgangsstrassen.268
 4 Vorübergehende Anordnungen der Polizei (Art. 3 Abs. 6 SVG), die länger als acht
 
 Tage gelten sollen, müssen im ordentlichen Verfahren von der Behörde oder vom
-Bundesamt verfügt und veröffentlicht werden.268
+Bundesamt verfügt und veröffentlicht werden.269
 5 Sind auf bestimmten Strassenstrecken örtliche Verkehrsanordnungen nötig, wird
 
-die Massnahme gewählt, die den Zweck mit den geringsten Einschränkungen
-erreicht. Ändern sich die Voraussetzungen, muss die Behörde die örtliche Verkehrsanordnung überprüfen und gegebenenfalls aufheben.
-
-262
+die Massnahme gewählt, die den Zweck mit den geringsten Einschränkungen er262
 263
 264
 265
 266
 267
 268
+269
 
 62
 
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3213).
 Eingefügt durch Ziff. I der V vom 12. Febr. 1992, in Kraft seit 15. März 1992
 (AS 1992 514).
 Fassung gemäss Anhang 1 Ziff. II 5 der V vom 19. Juni 1995 über die technischen
@@ -4199,6 +4158,7 @@ Signalisationsverordnung
 
 741.21
 
+reicht. Ändern sich die Voraussetzungen, muss die Behörde die örtliche Verkehrsanordnung überprüfen und gegebenenfalls aufheben.
 6 Die Behörde sowie die kantonale Verkehrspolizei werden bei der Planung ange-
 
 hört, wenn Neubau oder Ausbau von Strassen den Erlass von Verkehrsanordnungen,
@@ -4216,8 +4176,8 @@ Abweichungen von den allgemeinen Höchstgeschwindigkeiten
 1 Zur Vermeidung oder Verminderung besonderer Gefahren im Strassenverkehr, zur
 
 Reduktion einer übermässigen Umweltbelastung oder zur Verbesserung des Verkehrsablaufs kann die Behörde oder das Bundesamt für bestimmte Strassenstrecken
-Abweichungen von den allgemeinen Höchstgeschwindigkeiten (Art. 4a VRV269)
-anordnen.270
+Abweichungen von den allgemeinen Höchstgeschwindigkeiten (Art. 4a VRV270)
+anordnen.271
 2 Die allgemeinen Höchstgeschwindigkeiten können herabgesetzt werden, wenn:
 
 a.
@@ -4225,40 +4185,38 @@ a.
 eine Gefahr nur schwer oder nicht rechtzeitig erkennbar und anders nicht zu
 beheben ist;
 
-b.271 bestimmte Strassenbenützer eines besonderen, nicht anders zu erreichenden
+b.272 bestimmte Strassenbenützer eines besonderen, nicht anders zu erreichenden
 Schutzes bedürfen;
 c.
 
 auf Strecken mit grosser Verkehrsbelastung der Verkehrsablauf verbessert
 werden kann;
 
-d.272 dadurch eine im Sinne der Umweltschutzgesetzgebung übermässige
-Umweltbelastung (Lärm, Schadstoffe) vermindert werden kann. Dabei ist
-der Grundsatz der Verhältnismässigkeit zu wahren.273
+d.273 dadurch eine im Sinne der Umweltschutzgesetzgebung übermässige Umweltbelastung (Lärm, Schadstoffe) vermindert werden kann. Dabei ist der
+Grundsatz der Verhältnismässigkeit zu wahren.274
 3 Die
 
 allgemeine Höchstgeschwindigkeit kann auf gut ausgebauten Strassen mit
 Vortrittsrecht innerorts hinaufgesetzt werden, wenn dadurch der Verkehrsablauf
-ohne Nachteile für Sicherheit und Umwelt verbessert werden kann.274
+ohne Nachteile für Sicherheit und Umwelt verbessert werden kann.275
 
 4 Vor der Festlegung von abweichenden Höchstgeschwindigkeiten wird durch ein
 
 Gutachten (Art. 32 Abs. 3 SVG) abgeklärt, ob die Massnahme nötig (Abs. 2),
 zweck- und verhältnismässig ist oder ob andere Massnahmen vorzuziehen sind.
-
-269
 270
 271
+272
 
 SR 741.11
 Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3213).
 Fassung gemäss Ziff. II der V vom 20. Dez. 1989 (AS 1990 66). Siehe auch die SchlB
 dieser Änd. vor Anhang 1.
-272 Fassung gemäss Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998
+273 Fassung gemäss Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998
 (AS 1998 1440).
-273 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
+274 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
 (AS 1989 438).
-274 Fassung gemäss Ziff. II der V vom 20. Dez. 1989 (AS 1990 66). Siehe auch die SchlB
+275 Fassung gemäss Ziff. II der V vom 20. Dez. 1989 (AS 1990 66). Siehe auch die SchlB
 dieser Änd. vor Anhang 1.
 
 63
@@ -4268,25 +4226,25 @@ dieser Änd. vor Anhang 1.
 Strassenverkehr
 
 Dabei ist insbesondere zu prüfen, ob die Massnahme auf die Hauptverkehrszeiten
-beschränkt werden kann.275
+beschränkt werden kann.276
 5 Es sind folgende abweichende Höchstgeschwindigkeiten zulässig:
 
-a.276 auf Autobahnen: tiefere Höchstgeschwindigkeiten als 120 km/h bis 60 km /h
+a.277 auf Autobahnen: tiefere Höchstgeschwindigkeiten als 120 km/h bis 60 km /h
 in Abstufungen von je 10 km/h; weitere Reduktionen in Abstufungen von je
 10 km/h im Bereich von Anschlüssen und Verzweigungen gemäss Ausbaugrad;
-b.277 auf Autostrassen: tiefere Höchstgeschwindigkeiten als 100 km/h bis 60 km/h
+b.278 auf Autostrassen: tiefere Höchstgeschwindigkeiten als 100 km/h bis 60 km/h
 in Abstufungen von je 10 km/h; weitere Reduktionen in Abstufungen von je
 10 km/h im Bereich von Anschlüssen und Verzweigungen gemäss Ausbaugrad;
-c.278 auf Strassen ausserorts, ausgenommen Autostrassen und Autobahnen: tiefere
+c.279 auf Strassen ausserorts, ausgenommen Autostrassen und Autobahnen: tiefere
 Höchstgeschwindigkeiten als 80 km/h in Abstufungen von je 10 km/h;
-d.279 auf Strassen innerorts: 80/70/60 km/h, tiefere Höchstgeschwindigkeiten als
+d.280 auf Strassen innerorts: 80/70/60 km/h, tiefere Höchstgeschwindigkeiten als
 50 km/h in Abstufungen von je 10 km/h;
-e.280 innerorts mit Zonensignalisation 30 km/h nach Artikel 22a bzw. 20 km/h
+e.281 innerorts mit Zonensignalisation 30 km/h nach Artikel 22a bzw. 20 km/h
 nach Artikel 22b.
 6 Das UVEK regelt die Einzelheiten für die Festlegung abweichender Höchstge-
 
 schwindigkeiten. Es legt für Tempo-30-Zonen und Begegnungszonen bezüglich
-Ausgestaltung, Signalisation und Markierung die Anforderungen fest.281
+Ausgestaltung, Signalisation und Markierung die Anforderungen fest.282
 Art. 109
 
 Bestimmung der Hauptstrassen; Regelung des Vortritts
@@ -4300,13 +4258,13 @@ werden nur auf den wichtigsten Hauptstrassenzügen nach Artikel 56 angebracht.
 am Hauptstrassennetz nach der in Absatz 1 genannten Verordnung liegen; sie kann
 mit Zustimmung des Bundesamt in grösseren Ortschaften zusätzliche Hauptstrassen
 
-275
 276
 277
 278
 279
 280
 281
+282
 
 64
 
@@ -4330,9 +4288,9 @@ Signalisationsverordnung
 741.21
 
 bestimmen oder aufheben. Die Aufstellung des Signals «Hauptstrasse» (3.03) muss
-weder verfügt noch veröffentlicht werden (Art. 107 Abs. 3).282
+weder verfügt noch veröffentlicht werden (Art. 107 Abs. 3).283
 3 Treffen zwei oder mehr Hauptstrassen zusammen, hebt die Behörde mit den Signalen «Stop» (3.01) oder «Kein Vortritt» (3.02) den Vortritt der einen Strasse zugunsten der andern auf oder ordnet in besonderen Fällen mit dem Signal «Ende der
-Hauptstrasse» (3.04) den gesetzlichen Rechtsvortritt an.283
+Hauptstrasse» (3.04) den gesetzlichen Rechtsvortritt an.284
 4 Treffen Nebenstrassen zusammen, kann die Behörde mit den Signalen «Stop» oder
 
 «Kein Vortritt» eine vom gesetzlichen Rechtsvortritt abweichende Regelung verfügen, sofern die Strassen- und Verkehrsverhältnisse dies erfordern, namentlich wo
@@ -4356,30 +4314,30 @@ Autostrassen und Hauptstrassen.
 
 Absatz 4 SVG auf Nationalstrassen 1. und 2. Klasse (Art. 2 Abs. 3bis SVG). Die
 Kantone können solche Massnahmen treffen, soweit diese im Zusammenhang mit
-dem Bau oder Unterhalt stehen und nicht länger als ein Jahr dauern.284
+dem Bau oder Unterhalt stehen und nicht länger als ein Jahr dauern.285
 3 Der Bundesrat kann auf Gesuch hin örtliche Verkehrsanordnungen auf Durch-
 
 gangsstrassen überprüfen lassen und gegebenenfalls aufheben.
 4 Die
 
 Kantone ermitteln die für Ausnahmefahrzeuge und Ausnahmetransporte
-(Art. 78–85 VRV285) auf Durchgangsstrassen höchstzulässigen Masse und Gewichte
+(Art. 78–85 VRV286) auf Durchgangsstrassen höchstzulässigen Masse und Gewichte
 der Fahrzeuge.
-5 ...286
+5 ...287
 
 Art. 111
 
 Bergpoststrassen; Strassen im Eigentum des Bundes
 
-1 ...287
+1 ...288
 2 Verfügungen, durch die der öffentliche Verkehr auf Strassen und Grundstücken
 
-des Bundes beschränkt oder ausgeschlossen wird (Art. 2 Abs. 5 SVG), trifft das eid282
-283
+des Bundes beschränkt oder ausgeschlossen wird (Art. 2 Abs. 5 SVG), trifft das eid283
 284
 285
 286
 287
+288
 
 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
 (AS 1989 438).
@@ -4397,10 +4355,10 @@ Aufgehoben durch Ziff. I der V vom 12. Febr. 1992 (AS 1992 514).
 Strassenverkehr
 
 genössische Departement, dem die mit der Verwaltung der Strasse und des Grundstückes betraute Amtsstelle oder Anstalt untersteht. Die Schweizerische Post und der
-ETH-Rat sind für ihre Grundstücke zuständig.288
-3 Die Verfügungen werden im Bundesblatt unter Hinweis auf die Beschwerdemög-
+ETH-Rat sind für ihre Grundstücke zuständig.289
+3 Die Verfügungen werden im Bundesblatt veröffentlicht, unter Hinweis auf die
 
-lichkeit an den Bundesrat nach dem Verwaltungsverfahrensgesetz veröffentlicht.
+Beschwerdemöglichkeit nach den allgemeinen Bestimmungen über die Bundesrechtspflege.290
 Art. 112
 
 Bahngebiet
@@ -4414,7 +4372,7 @@ Verkehrsflächen in privatem Eigentum
 1 Auf
 
 öffentlichen Verkehrsflächen privater Eigentümer kann die Behörde nach
-Anhören der Eigentümer Verkehrsanordnungen und Verkehrsbeschränkungen verfügen.289
+Anhören der Eigentümer Verkehrsanordnungen und Verkehrsbeschränkungen verfügen.291
 
 2 Zur Sicherung des Verkehrs auf öffentlichen Strassen können auch auf Einmün-
 
@@ -4429,42 +4387,48 @@ Wegen oder Plätzen ein Verbot oder eine Beschränkung erwirkt, kann er das zutr
 sie sich nicht an die Benützer öffentlicher Strassen richten.
 
 16. Kapitel: Straf- und Schlussbestimmungen
-Art. 114290
+Art. 114292
 
-Strafbestimmungen
+Strafbestimmungen293
 
 1 Mit Haft oder Busse wird bestraft, wer:
 
 a.
+289
+290
 
-Strassenreklamen vorschriftswidrig anbringt;
-
-b.291 ohne die erforderliche Bewilligung den Verkehr regelt (Art. 67 Abs. 3);
-c.
-
-288
-
-unzulässige Parkscheiben herstellt, abgibt oder verwendet.
-
-Fassung gemäss Ziff. II 21 der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
-(AS 1999 704).
-289 Fassung gemäss Ziff. I der V vom 12. Febr. 1992, in Kraft seit 15. März 1992
-(AS 1992 514).
-290 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
-(AS 1989 438).
-291 Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006
-(AS 2005 4495).
+291
+292
+293
 
 66
+
+Strassenreklamen vorschriftswidrig anbringt;
+Fassung gemäss Ziff. II 21 der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
+(AS 1999 704).
+Fassung gemäss Ziff. II 63 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+Fassung gemäss Ziff. I der V vom 12. Febr. 1992, in Kraft seit 15. März 1992
+(AS 1992 514).
+Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
+(AS 1989 438).
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
 
 Signalisationsverordnung
 
 741.21
 
+b.294 ohne die erforderliche Bewilligung den Verkehr regelt (Art. 67 Abs. 3);
+c.
+
+unzulässige Parkscheiben herstellt, abgibt oder verwendet.
+
 2 Der Bauunternehmer oder der für die Baustellensignalisation Verantwortliche, der
 
 die Bestimmungen dieser Verordnung über die Kennzeichnung von Baustellen verletzt, wird mit Haft oder Busse bestraft.
-Art. 115292
+Art. 115295
 
 Anwendung der Verordnung, Ausnahmen
 
@@ -4485,8 +4449,8 @@ Art. 116
 
 Aufhebung und Änderung bisherigen Rechts
 
-1. Die Verordnung vom 31. Mai 1963293 über die Strassensignalisation wird aufgehoben.
-2. Der Bundesratsbeschluss vom 2. September 1970294 über die Durchgangsstrassen
+1. Die Verordnung vom 31. Mai 1963296 über die Strassensignalisation wird aufgehoben.
+2. Der Bundesratsbeschluss vom 2. September 1970297 über die Durchgangsstrassen
 wird wie folgt geändert:
 Art. 1
 ...
@@ -4496,17 +4460,16 @@ Anhang II, Haupttitel
 ...
 Anhang II, A, Fussnote*
 ...
-Anhang II, C, Fussnote*
-...
+294
 
-292
-
-Fassung gemäss Anhang Ziff. 8 der Organisationsverordnung vom 6. Dez. 1999 für das
+Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006
+(AS 2005 4495).
+295 Fassung gemäss Anhang Ziff. 8 der Organisationsverordnung vom 6. Dez. 1999 für das
 Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
 (SR 172.217.1).
-293 [AS 1963 541, 1967 261 Art. 23 Abs. 2 Bst. c, 1969 793 Art. 36 Ziff. 3, 1971 1876,
+296 [AS 1963 541, 1967 261 Art. 23 Abs. 2 Bst. c, 1969 793 Art. 36 Ziff. 3, 1971 1876,
 1975 1216]
-294 [AS 1970 1095, 1978 1701. AS 1983 678 Art. 7]
+297 [AS 1970 1095, 1978 1701. AS 1983 678 Art. 7]
 
 67
 
@@ -4514,7 +4477,9 @@ Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
 
 Strassenverkehr
 
-3. Die Verordnung vom 24. Mai 1972295 über die Beförderung gefährlicher Güter
+Anhang II, C, Fussnote*
+...
+3. Die Verordnung vom 24. Mai 1972298 über die Beförderung gefährlicher Güter
 auf der Strasse wird wie folgt geändert:
 Art. 16 Abs. 2 Bst. c
 ...
@@ -4541,79 +4506,76 @@ Reklamen am Ständer von Leuchtwegweisern nach bisherigem Recht werden späteste
 4 Parkscheiben des bisherigen Rechts, die dieser Verordnung nicht entsprechen, dür-
 
 fen noch bis 1. Januar 1982 verwendet werden.
-Art. 117a296
+Art. 117a299
 
 Übergangsbestimmung zur Änderung vom 19. Juni 1995
 
 Signale, die dieser Änderung nicht entsprechen, sind möglichst bald, spätestens aber
 bis zum 31. Dezember 1998, zu ersetzen.
-Art. 117b297
+
+298
+
+[AS 1972 1893, 1973 1279, 1974 799, 1975 1553 Ziff. I, II Abs. 2, 1976 2163,
+1979 1429, 1980 452 1132, 1981 150 476, 1982 206 1224 1640, 1983 478 1363.
+AS 1985 620 Art. 36 Abs. 2]
+299 Eingefügt durch Anhang 1 Ziff. II 5 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+
+68
+
+Signalisationsverordnung
+
+Art. 117b300
+
+741.21
 
 Übergangsbestimmung zur Änderung vom 3. Juli 2002
 
 Das Beschwerdeverfahren gegen einen letztinstanzlichen kantonalen Entscheid über
 Massnahmen der örtlichen Verkehrsregelung richtet sich nach dem bisherigen
 Recht, wenn der angefochtene Entscheid vor dem 1. Januar 2003 ergangen ist.
-
-295
-
-[AS 1972 1893, 1973 1279, 1974 799, 1975 1553 Ziff. I, II Abs. 2, 1976 2163,
-1979 1429, 1980 452 1132, 1981 150 476, 1982 206 1224 1640, 1983 478 1363.
-AS 1985 620 Art. 36 Abs. 2]
-296 Eingefügt durch Anhang 1 Ziff. II 5 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-297 Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3213).
-
-68
-
-Signalisationsverordnung
-
 Art. 118
-
-741.21
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1980 in Kraft.
 
-Schlussbestimmungen der Änderung vom 25. Januar 1989298
+Schlussbestimmungen der Änderung vom 25. Januar 1989301
 1 Signale und Markierungen, die dieser Änderung nicht entsprechen, sind möglichst
 
 bald, unter Vorbehalt der Absätze 2–4, spätestens aber bis zum 31. Dezember 1993
 zu ersetzen.
 2 Die bisherige Wegweisung für Radfahrer ist spätestens bis zum 31. Dezember
 
-1998 durch Wegweiser nach Artikel 54 Absatz 5299 zu ersetzen.
+1998 durch Wegweiser nach Artikel 54 Absatz 5302 zu ersetzen.
 3 Die Markierungen für Zweiradfahrer, die dieser Änderung nicht entsprechen, sind
 
 spätestens bis zum 31. Dezember 1990 durch Markierungen nach Artikel 74 Absätze 5–7 zu ersetzen.
 4 Die Parkverbotskreuze (6.24) sind spätestens bis zum 30. Juni 1989 zu entfernen
 
-(Art. 79 Abs. 5300).
+(Art. 79 Abs. 5303).
 
-Schlussbestimmungen der Änderung vom 20. Dezember 1989301
+Schlussbestimmungen der Änderung vom 20. Dezember 1989304
 Höchstgeschwindigkeitssignale von 120 km/h auf Autobahnen und von 80 km/h und
 mehr auf Strassen ausserorts (ausgenommen Autostrassen), die vom 1. Januar 1985
 bis zum Inkrafttreten dieser Verordnung abgedeckt wurden, sind bis zum 1. Juni
 1990 zu entfernen.
 
-Schlussbestimmungen der Änderung vom 7. März 1994302
+Schlussbestimmungen der Änderung vom 7. März 1994305
 1 Signale und Markierungen, die dieser Änderung nicht entsprechen, sind möglichst
 
 bald, unter Vorbehalt von Absatz 2, spätestens aber bis zum 31. Dezember 1998 zu
 ersetzen.
-2 Die «Nummerntafeln für Europastrassen» (4.56) sowie die «Nummerntafeln für
 
-Autobahnen und Autostrassen» (4.58) sind spätestens bis zum 31. Dezember 1996
-anzubringen.
-
-298
-299
 300
 301
 302
+303
+304
+305
 
+Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3213).
 AS 1989 438
 Dieser Absatz ist aufgehoben.
 Dieser Absatz ist aufgehoben.
@@ -4626,7 +4588,12 @@ AS 1994 1103
 
 Strassenverkehr
 
-Schlussbestimmungen der Änderung vom 1. April 1998303
+2 Die «Nummerntafeln für Europastrassen» (4.56) sowie die «Nummerntafeln für
+
+Autobahnen und Autostrassen» (4.58) sind spätestens bis zum 31. Dezember 1996
+anzubringen.
+
+Schlussbestimmungen der Änderung vom 1. April 1998306
 1 Signale und Markierungen, die dieser Änderung nicht entsprechen, sind bis zum
 
 31. Dezember 2002 zu ersetzen.
@@ -4634,7 +4601,7 @@ Schlussbestimmungen der Änderung vom 1. April 1998303
 
 und roten Zonen verwendet werden.
 
-Schlussbestimmungen der Änderung vom 28. September 2001304
+Schlussbestimmungen der Änderung vom 28. September 2001307
 1 Die «Nummerntafel für Anschlüsse» (4.59) und die «Nummerntafel für Verzwei-
 
 gungen» (4.59.1) sind spätestens bis zum 31. Dezember 2003 anzubringen.
@@ -4646,7 +4613,7 @@ gungen» (4.59.1) sind spätestens bis zum 31. Dezember 2003 anzubringen.
 zum 31. Dezember 2003 die Signale «Begegnungszone» (2.59.5) und «Ende der
 Begegnungszone» (2.59.6) aufzustellen.
 
-Schlussbestimmung der Änderung vom 17. August 2005305
+Schlussbestimmung der Änderung vom 17. August 2005308
 1 Nach Artikel 72 Absatz 1bis unzulässige bauliche Elemente sind bis Ende 2010 zu
 entfernen.
 2 Nach bisherigem Recht aufgestellte Signale im Kleinformat sind, soweit sie Arti-
@@ -4667,12 +4634,10 @@ sind bis Ende 2012 zu entfernen.
 
 durch die neue «Bestätigungstafel» (4.51.3) zu ersetzen.
 7 Parkscheiben nach bisherigem Recht dürfen weiterhin verwendet werden.
-8 Nach bisherigem Recht ausgestellte Bewilligungskarten für gehbehinderte Personen dürfen bis zum Ablauf ihrer Gültigkeit, höchstens aber bis Ende 2007 verwendet
-werden.
 
-303
-304
-305
+306
+307
+308
 
 70
 
@@ -4680,11 +4645,20 @@ AS 1998 1440
 AS 2001 2719
 AS 2005 4495
 
-741.21
-
 Signalisationsverordnung
 
-Anhang 1306
+741.21
+
+8 Nach bisherigem Recht ausgestellte Bewilligungskarten für gehbehinderte Personen dürfen bis zum Ablauf ihrer Gültigkeit, höchstens aber bis Ende 2007 verwendet
+werden.
+
+71
+
+741.21
+
+Strassenverkehr
+
+Anhang 1309
 
 Grösse der Signale und Markierungen
 (Art. 102 Abs. 1)
@@ -4700,7 +4674,7 @@ Grossformat
 
 Zwischenformat
 
-Normal-for- Klein-format
+Normalfor- Kleinformat
 mat
 
 150 cm
@@ -4731,11 +4705,11 @@ II. Vorschriftssignale
 15 cm
 10 cm
 6,6 cm
-– Besondere Fälle: «Abbiegen nach rechtsverbo- 12 cm
 9 cm
 6 cm
 4 cm
-ten» (2.42), «Abbiegen nach linksverboten»
+– Besondere Fälle: «Abbiegen nach rechts ver- 12 cm
+boten» (2.42), «Abbiegen nach links verboten»
 (2.43), «Wenden verboten» (2.46)
 3. Breite der Balken bei den Signalen 2.13, 2.42,
 10 cm
@@ -4762,19 +4736,26 @@ Weisungen des UVEK.
 3 In besonderen Fällen kann das Signal im
 Format 70/100 cm bzw. 100/70 cm
 aufgestellt werden.
-
 III. Vortrittssignale
 1. Dreieckige Signale(3.02, 3.05–3.08)
 – Seitenlänge
-306
+– Randbreite
+
+309
+
+72
 
 150 cm
+11 cm
 
 120 cm
+9 cm
 
 90 cm
+7 cm
 
 60 cm
+5 cm
 
 Bereinigt gemäss Ziff. II der V vom 19. Okt. 1983 (AS 1983 1651), 25. Jan. 1989
 (AS 1989 438), 12. Febr. 1992 (AS 1992 514), I der V vom 7. März 1994
@@ -4782,24 +4763,17 @@ Bereinigt gemäss Ziff. II der V vom 19. Okt. 1983 (AS 1983 1651), 25. Jan. 1989
 (AS 2001 2719) und Ziff. II Abs. 1 der V vom 17. Aug. 2005, in Kraft seit 1. März 2006
 (AS 2005 4495). Siehe auch die SchlB dieser Änd. vor Anhang 1.
 
-71
-
 741.21
 
-Strassenverkehr
+Signalisationsverordnung
 
 Grossformat
 
 Zwischenformat
 
-Normal-for- Klein-format
+Normalfor- Kleinformat
 mat
 
-– Randbreite
-11 cm
-9 cm
-7 cm
-5 cm
 2. Signal «Stop» (3.01)
 – Durchmesser, über parallele Seiten gemessen –
 90 cm
@@ -4820,7 +4794,7 @@ mat
 3,5 cm
 2,5 cm 2 cm
 3.03 und 3.04
-– Breite des weissen Randesbeim Signal 3.10
+– Breite des weissen Randes beim Signal 3.10
 2 cm
 1,5 cm
 1 cm
@@ -4896,19 +4870,17 @@ b. Signal «Vororientierung über den Strassenzustand» (4.76)
 – Höhe (bei 4 Angabenfeldern)
 190 cm –
 140 cm –
+– Breite des weissen Randes
 2 cm –
 1,5 cm –
-– Breite des weissen Randes
 c. Signale «Anzeige der Fahrstreifen» (4.77) und Für Masse und Ausgestaltung gelten die
-«Anzeige von Fahrstreifen mitBeschränkun- Weisungen des UVEK.
+«Anzeige von Fahrstreifen mit Beschränkun- Weisungen des UVEK.
 gen» (4.77.1)
 d. Signal «Gottesdienst» (4.91)
 – Breite
 – Höhe
 e. Signal «Notfallspur» (4.24)
-f. Signal «Anzeige der allgemeinenHöchstgeschwindigkeiten» (4.93)
-
-72
+f. Signal «Anzeige der allgemeinen Höchstgeschwindigkeiten» (4.93)
 
 –
 –
@@ -4920,18 +4892,20 @@ Breite, Höhe und Ausgestaltung wird im
 Einzelfall durch die UVEK festgelegt.
 175×275 cm
 
+73
+
 741.21
 
-Signalisationsverordnung
+Strassenverkehr
 
 Grossformat
 
 Zwischenformat
 
-Normal-for- Klein-format
+Normalfor- Kleinformat
 mat
 
-g. Signale «Richtung und Entfernungzum nächs- Für Masse und Ausgestaltung gelten die
+g. Signale «Richtung und Entfernung zum nächs- Für Masse und Ausgestaltung gelten die
 ten Notausgang» (4.94) und«Notausgang»
 Weisungen des UVEK.
 (4.95)
@@ -4943,9 +4917,10 @@ B. Wegweisung auf Haupt- und Nebenstrassen
 Die Breite der Tafel richtet sich
 nach der Schrift; sie beträgt jedoch mindestens 70 cm und
 höchstens 150 cm; die Höhe
-beträgt 50–80 cm. Auf vorwiegend von Radfahrernbenutzten Nebenstrassenkönnen
-Tafeln von 50 cm Breite und
-35 cm Höhe verwendet werden.
+beträgt 50–80 cm. Auf vorwiegend von Radfahrern benutzten
+Nebenstrassen können Tafeln
+von 50 cm Breite und 35 cm
+Höhe verwendet werden.
 
 2. Wegweiser (4.31–4.34, 4.45–4.48), «Wegweiser
 in Tabellenform» (4.35)
@@ -4974,129 +4949,28 @@ Kleinformat 14 cm betragen.
 –
 Die Grösse richtet
 sich nach der
-Schrift; die Schrifthöhe beträgt17,5 cm,
-21 cm oder 28
-cm.307
-
+Schrift; die Schrifthöhe beträgt 17,5
+cm, 21 cm oder 28
+cm.310
 5. Besondere Fälle
 a. Betriebswegweiser (4.49)
-
-307
-
 –
-
 –
-
 Die Höhe beträgt auf
-Hauptstrassen25 cm,
-auf Nebenstrassen
-und innerorts 20
-cm.Die Länge richtet
-sich nach der Schrift.
-
-Als Schrifthöhe gilt die Höhe des grossen Buchstabens.
-
-73
-
-741.21
-
-Strassenverkehr
-
-Grossformat
-
-Zwischenformat
-
-Normal-for- Klein-format
-mat
-
+Hauptstrassen 25
+cm, auf Nebenstrassen und innerorts 20
+cm. Die Länge
+richtet sich nach der
+Schrift.
 b. Wegweiser für Fahrräder, Mountainbikesund Für Masse und Ausgestaltung gelten die
 fahrzeugähnliche Geräte(4.50.1, 4.50.3–4.50.6, Weisungen des UVEK.
 4.51.1–4.51.4)
 c. ...
-d. Verkehrsführung (4.52)
-Für Masse und Ausgestaltung gelten
-dieWeisungen des UVEK.
-e. Wegweiser für Umleitungen ohne Zielangabe
-(4.34.1)
-– Länge
-130 cm –
-130 cm 100 cm
-– Höhe
-45 cm –
-35 cm
-25 cm
-f. Tafel «Abzweigende Strasse mit Gefahrenstelle oder Verkehrsbeschränkung» (4.55)
-– Länge
-–
-–
-120 cm
-80 cm
-– Höhe
-–
-–
-90 cm
-60 cm
-6. Nummerntafeln
-a. Nummerntafeln für Hauptstrassen (4.57)308
-– Höhe
-29 cm
-29 cm 21 cm, auf Signalen
-über der Fahrbahn
-29 cm
-– Schrifthöhe
-21 cm
-21 cm 14 cm, auf Signalen
-über der Fahrbahn
-21 cm
-– Breite
-– bei einstelliger Zahl und
-der
-17 cm, auf Signalen
-Nummer 11
-über der Fahrbahn
-23 cm
-– bei zweistelliger Zahl
-25 cm, auf Signalen
-über der Fahrbahn
-35 cm
-b. Nummerntafeln für Europastrassen
-Für Masse und Ausgestaltung gelten die
-(4.56)Nummerntafeln für Autobahnen und
-Weisungen des UVEK.
-Autostrassen (4.58)Nummerntafeln für Anschlüsse (4.59)Nummerntafel für Verzweigungen (4.59.1)
-
-C. Wegweisung auf Autobahnen undAutostrassen
-1. Allgemeines
-
-2. Besondere Fälle
-a. Ausfahrtstafel (4.63)
-– Breite
-– Höhe
-b. Verzweigungstafel (4.66)
-308
-
-Die Grösse der Tafel richtet sich nach der
-Schrift; die Schrifthöhe beträgt auf
-Autobahnen und Autostrassen 28 cm, 35
-cm oder 42 cm.309
-200 cm
-200 cm
-
-200 cm
-200 cm
-
-–
-–
-
-–
-–
-
-Auf Wegweisern und Vorwegweisern wird für die Strassennummer keine grössere Schrift
-gewählt als für die übrigen Angaben; die Umrandung der Nummer ist gegebenenfalls
-entsprechend zu verkleinern.
-309 Als Schrifthöhe gilt die Höhe des grossen Buchstabens.
+310
 
 74
+
+Als Schrifthöhe gilt die Höhe des grossen Buchstabens.
 
 741.21
 
@@ -5104,10 +4978,135 @@ Signalisationsverordnung
 
 Grossformat
 
+d. Verkehrsführung (4.52)
+
+– Schrifthöhe
+
+21 cm
+
+der
+
+– bei zweistelliger Zahl
+b. Nummerntafeln für Europastrassen
+(4.56)Nummerntafeln für Autobahnen und
+Autostrassen (4.58)Nummerntafeln für Anschlüsse (4.59)Nummerntafel für Verzweigungen (4.59.1)
+C. Wegweisung auf Autobahnen und Autostrassen
+1. Allgemeines
+
+2. Besondere Fälle
+a. Ausfahrtstafel (4.63)
+– Breite
+– Höhe
+b. Verzweigungstafel (4.66)
 – Breite
 – Höhe
 c. Kilometertafel (4.72)
 d. Hektometertafel (4.73)
+
+Normalfor- Kleinformat
+mat
+
+Für Masse und Ausgestaltung gelten die
+Weisungen des UVEK.
+
+e. Wegweiser für Umleitungen ohne Zielangabe
+(4.34.1)
+– Länge
+130 cm
+– Höhe
+45 cm
+f. Tafel «Abzweigende Strasse mit Gefahrenstelle oder Verkehrsbeschränkung» (4.55)
+– Länge
+–
+– Höhe
+–
+6. Nummerntafeln
+a. Nummerntafeln für Hauptstrassen (4.57)311
+– Höhe
+29 cm
+
+– Breite
+– bei einstelliger Zahl und
+Nummer 11
+
+Zwischenformat
+
+–
+–
+
+130 cm
+35 cm
+
+100 cm
+25 cm
+
+–
+–
+
+120 cm
+90 cm
+
+80 cm
+60 cm
+
+29 cm
+
+21 cm, auf Signalen
+über der Fahrbahn
+29 cm
+14 cm, auf Signalen
+über der Fahrbahn
+21 cm
+
+21 cm
+
+17 cm, auf Signalen
+über der Fahrbahn
+23 cm
+25 cm, auf Signalen
+über der Fahrbahn
+35 cm
+Für Masse und Ausgestaltung gelten die
+Weisungen des UVEK.
+
+Die Grösse der Tafel richtet sich nach der
+Schrift; die Schrifthöhe beträgt auf
+Autobahnen und Autostrassen 28 cm, 35
+cm oder 42 cm.312
+200 cm
+200 cm
+
+200 cm
+200 cm
+
+–
+–
+
+–
+–
+
+250 cm 250 cm –
+–
+275 cm 275 cm –
+–
+Für Masse und Ausgestaltung gelten die
+Weisungen des UVEK.
+
+311
+
+Auf Wegweisern und Vorwegweisern wird für die Strassennummer keine grössere Schrift
+gewählt als für die übrigen Angaben; die Umrandung der Nummer ist gegebenenfalls
+entsprechend zu verkleinern.
+312 Als Schrifthöhe gilt die Höhe des grossen Buchstabens.
+
+75
+
+741.21
+
+Strassenverkehr
+
+Grossformat
+
 V. Zusatztafeln
 5.01, 5.03, 5.07, 5.11, 5.12, 5.15, 5.17
 5.02, 5.10
@@ -5121,22 +5120,17 @@ V. Zusatztafeln
 
 Zwischenformat
 
-Normal-for- Klein-format
+Normalfor- Kleinformat
 mat
 
-250 cm 250 cm –
-–
-275 cm 275 cm –
-–
-Für Masse und Ausgestaltung gelten die
-Weisungen des UVEK.
 Breite gleich der Breite des Signals, dem
 sie beigefügt sind; Höhe rund 1/3 der
 Breite.
 Breite gleich der Breite des Signals, dem
 sie beigefügt sind; Höhe rund 2/3 der
 Breite.
-Die Höhe beträgt 3/5 der Breite desSignals, dem sie beigefügt sind; die Breite
+Die Höhe beträgt 3/5 der Breite des
+Signals, dem sie beigefügt sind; die Breite
 beträgt 1/3 der Höhe.
 100 cm
 
@@ -5179,19 +5173,19 @@ VII. Markierungen (6.01–6.26)
 Für Masse und Ausgestaltung gelten die
 Weisungen des UVEK.
 
+76
+
 80 cm
 
 60 cm
 
 40 cm
 
-75
-
 741.21
 
-Strassenverkehr
+Signalisationsverordnung
 
-Anhang 2310
+Anhang 2313
 
 Abbildungen der Signale und Markierungen
 (Art. 1 Abs. 3)
@@ -5213,9 +5207,7 @@ rechts beginnend
 nach links beginnend
 (Art. 4)
 
-310
-
-76
+313
 
 Bereinigt gemäss Ziff. II der V vom 19. Okt. 1983 (AS 1983 1651), 25. Jan. 1989
 (AS 1989 438), 12. Febr. 1992 (AS 1992 514) und II 2 der V vom 7. März 1994
@@ -5227,9 +5219,11 @@ vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge
 Abs. 1 der V vom 17. Aug. 2005, in Kraft seit 1. März 2006 (AS 2005 4495). Siehe auch
 die SchlB dieser Änd. vor Anhang 1.
 
+77
+
 741.21
 
-Signalisationsverordnung
+Strassenverkehr
 
 1.05 Schleudergefahr
 (Art. 5)
@@ -5249,30 +5243,6 @@ Signalisationsverordnung
 1.10 Gefährliches Gefälle
 (Art. 8)
 
-77
-
-741.21
-
-Strassenverkehr
-
-1.11 Starke Steigung
-(Art. 8)
-
-1.12 Rollsplitt
-(Art. 8)
-
-1.13 Steinschlag
-(Art. 8)
-
-1.14 Baustelle
-(Art. 9)
-
-1.15 Schranken
-(Art. 10)
-
-1.16 Bahnübergang ohne Schranken
-(Art. 10)
-
 78
 
 741.21
@@ -5280,23 +5250,18 @@ Strassenverkehr
 Signalisationsverordnung
 
 1.11 Starke Steigung
-
 (Art. 8)
 
 1.12 Rollsplitt
-
 (Art. 8)
 
-(Art. 9)
-
 1.13 Steinschlag
-
 (Art. 8)
 
 1.14 Baustelle
+(Art. 9)
 
 1.15 Schranken
-
 (Art. 10)
 
 1.16 Bahnübergang ohne Schranken
@@ -5400,8 +5365,7 @@ Anhänger
 (Art. 19)
 
 2.09.1 Verbot für Anhänger mit 2.10 ...
-Ausnahme von
-Sattel- und Einachsanhänger
+Ausnahme von Sattelund Einachsanhänger
 (Art. 19)
 
 2.10.1 Verbot für Fahrzeuge
@@ -5458,21 +5422,20 @@ fahrräder (Beispiel)
 2.20 Höchstlänge
 (Art. 21)
 
+b. Fahranordnungen, Parkierungsbeschränkungen (Art. 2a und 22–32)
+
 84
 
 741.21
 
 Signalisationsverordnung
 
-b. Fahranordnungen, Parkierungsbeschränkungen (Art. 2a und 22–32)
-
 2.30 Höchstgeschwindigkeit
 (Art. 22)
 
-2.30.1 Höchstgeschwindigkeit 50 generell
+2.30.1 Höchstgeschwindigkeit 2.31 Mindestgeschwindig50 generell
+keit
 (Art. 22)
-
-2.31 Mindestgeschwindigkeit
 (Art. 23)
 
 2.32 Fahrtrichtung rechts
@@ -5573,10 +5536,9 @@ Signalisationsverordnung
 2.56 Ende des Überholverbotes für Lastwagen
 (Art. 32)
 
-2.56.1 Ende des Teilfahrverbotes (Beispiel)
+2.56.1 Ende des Teilfahrverbo- 2.57 Ende des Schneekettentes (Beispiel)
+Obligatoriums
 (Art. 32)
-
-2.57 Ende des SchneekettenObligatoriums
 (Art. 32)
 
 2.58 Freie Fahrt
@@ -6056,6 +6018,7 @@ Anschlusses
 (Art. 86
 
 4.64 Trennungstafel
+(Art. 86 und 87)
 
 100
 
@@ -6068,8 +6031,6 @@ Anschlusses
 741.21
 
 Signalisationsverordnung
-
-(Art. 86 und 87)
 
 4.65 Entfernungstafel
 (Art. 86 und 87)
@@ -6130,7 +6091,7 @@ Signalisationsverordnung
 Fahrstreifen mit
 Beschränkungen
 (Beispiel)
-(Art. 59)311
+(Art. 59)314
 
 4.78 ...
 
@@ -6146,7 +6107,7 @@ Beschränkungen
 4.82 Erste Hilfe
 (Art. 62)
 
-311
+314
 
 AS 1980 449
 
@@ -6487,11 +6448,13 @@ rechts
 links
 (Art. 82)
 
-Anhang 3312
+Anhang 3315
 
 741.21
 
-312
+113
+
+315
 
 12.30
 14.30
@@ -6534,8 +6497,6 @@ Abfahrtszeit
 
 Tatsächliche Ankunftszeit A Einzustellende Ankunftszeit
 
-113
-
 mindestens 11 cm breit und 15 cm hoch
 Vorderseite: Grund blau; Schriftzeichen, Pfeil und Umrandung des «P» weiss; Zahlen sowie Stunden- und Halbstundenmarkierungen schwarz auf weissem Grund
 Rückseite: Auf der nebst dem untenerwähnten Text verbleibenden Fläche sind Zusätze, auch solche zum Zwecke der Werbung, zulässig.
@@ -6550,7 +6511,7 @@ wie folgt abgestellt werden:
 
 Signalisationsverordnung
 
-Strassenverkehr
+741.21
 
 114
 
@@ -6564,4 +6525,4 @@ Die Parkkarte ist 14,8 cm breit und 10,6 cm hoch. Der Grund der Karte ist hellbl
 
 2 Parkkarte für behinderte Personen
 
-741.21
+Strassenverkehr
