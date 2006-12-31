@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "623.110"
 title: "Verordnung über die Mittelschulen"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/84911/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/84912/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17209"
 format: "pdf"
 ---
@@ -75,7 +75,9 @@ d) Handelsmittelschule
 1
 
 Die Handelsmittelschule vermittelt berufliches Wissen und Können, verbunden
-mit einer guten Allgemeinbildung. Sie hat den Anforderungen des Bundesgesetzes über die Berufsbildung zu entsprechen.
+mit einer guten Allgemeinbildung. Sie hat den Anforderungen der Berufsbildungsgesetzgebung zu entsprechen, sofern eine berufliche Grundbildung oder
+eine Berufsmaturität angeboten werden. In diesen Fällen beaufsichtigt das für
+die Berufsbildung zuständige Amt die Ausbildung.
 2
 Der Eintritt in die Handelsmittelschule erfolgt aus der Sekundarstufe I.
 SRSZ 1.2.2007
@@ -204,7 +206,6 @@ oder das Tagesinternat eine Hausordnung.
 Jede kantonale Mittelschule führt im Rahmen der Vorschriften über den Finanzhaushalt des Kantons eine eigene Rechnung.
 2
 Voranschlag und Rechnung sind mit dem Staatsvoranschlag bzw. der Staatsrechnung dem Kantonsrat zu unterbreiten.
-
 II. Private Mittelschulen
 § 19
 
@@ -499,7 +500,7 @@ Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.
 
 GS 16-275 mit Änderungen vom 30. November 1983 (GS 17-462), vom 25. April 1985 (GS 17542), vom 27. Januar 1993 (GS 18-327), vom 17. März 1999 (GS 19-389), vom 9. Februar
 2000 (GS 19-491), vom 12. September 2001 (PHZ-Verordnung, GS 20-169), vom 6. Februar
-2002 (GS 20-209) und vom 16. Oktober 2002 (GesV, GS 20-378).
+2002 (GS 209), vom 16. Oktober 2002 (GesV, GS 20-378) und vom 17. Mai 2006 (Berufsbildungsverordnung, GS 21-66c).
 2
 SRSZ 623.100.
 3
@@ -524,7 +525,7 @@ SRSZ 1.2.2007
 
 Abs. 1 Fassung vom 6. Februar 2002 und Abs. 2 Fassung vom 17. März 1999.
 Abs. 1 und 3 Fassung vom 17. März 1999; Abs. 2 Fassung vom 6. Februar 2002.
-Abs. 1 Fassung vom 27. Januar 1993 und Abs. 2 Fassung vom 6. Februar 2002.
+Abs. 1 Fassung vom 17. Mai 2006 und Abs. 2 Fassung vom 6. Februar 2002.
 Aufgehoben am 12. September 2001.
 Neu eingefügt am 6. Februar 2002.
 
@@ -607,6 +608,7 @@ GS 11-213, 13-505, 14-65 und 150.
 März 1999 am 1. Januar 1999 und übrige Änderungen vom 17. März 1999 am 1. August 1999
 (Abl 1999 746), vom 9. Februar 2000 am 1. April 2000 (Abl 2000 469), vom 12. September
 2001 am 1. August 2006 (Abl 2001 1908), vom 6. Februar 2002 am 1. August 2002 (Abl 2002
-594) und vom 16. Oktober 2002 am 1. Januar 2004 (Abl 2003 1514).
+594), vom 16. Oktober 2002 am 1. Januar 2004 (Abl 2003 1514) und vom 17. Mai 2006 am 1.
+Januar 2007 (Abl 2006 1942).
 
 8
