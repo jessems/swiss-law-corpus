@@ -1,82 +1,181 @@
 ---
 jurisdiction: "FR"
 number: "340.12"
-title: "Verordnung über den Strafvollzug"
+title: "Verordnung über den Vollzug der strafrechtlichen Sanktionen"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/19870/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/19871/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4588"
 format: "pdf"
 ---
 
 340.12
 Verordnung
-vom 9. Dezember 2002
+vom 12. Dezember 2006
 
-über den Strafvollzug
+über den Vollzug der strafrechtlichen Sanktionen
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf Artikel 24 des Einführungsgesetzes vom 9. Mai 1974 zum
-Strafgesetzbuch;
-gestützt auf die Artikel 247 und 248 der Strafprozessordnung vom 14.
-November 1996;
-auf Antrag der Justiz-, Polizei- und Militärdirektion,
+gestützt auf das Schweizerische Strafgesetzbuch vom 21. Dezember 1937,
+mit den Änderungen vom 13. Dezember 2002 und vom 24. März 2006
+(StGB);
+gestützt auf die Artikel 2, 3 und 16 des Einführungsgesetzes vom
+6. Oktober 2006 zum Strafgesetzbuch (EGStGB);
+gestützt auf das Konkordat vom 10. April 2006 über den Vollzug der
+Freiheitsstrafen und Massnahmen an Erwachsenen und jungen
+Erwachsenen in den Kantonen der lateinischen Schweiz (Konkordat über
+den strafrechtlichen Freiheitsentzug an Erwachsenen) und seine
+Vollzugsbestimmungen;
+auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
 Art. 1
-Das Amt für Strafvollzug (das Amt) sorgt für den Vollzug der
-Freiheitsstrafen und der sichernden Massnahmen, die von den zuständigen
-Strafbehörden ausgesprochen werden. Es stützt sich dabei auf die
-Bestimmungen des kantonalen Rechts und des Bundesrechts sowie des
-Konkordates vom 22. Oktober 1984 über den Straf- und
-Massnahmenvollzug an Erwachsenen und jungen Erwachsenen in den
-westschweizerischen Kantonen und im Kanton Tessin (das Konkordat).
+Gegenstand
+Diese Verordnung regelt die Befugnisse der im Bereich des Vollzugs der
+Strafen und Massnahmen zuständigen Behörden sowie die
+Strafvollstreckungsbefehle.
 Art. 2
-1 Als Einweisungsbehörde ist das Amt zuständig für:
-a) die Festlegung des Datums, ab welchem eine rechtskräftige Strafe oder
-sichernde Massnahme vollzogen wird;
-b) die Einweisung und, falls nötig, den Transfer der verurteilten Personen
-in ein Gefängnis, ein Zuchthaus oder eine Anstalt;
-c) den Entscheid über den Strafaufschub sowie über die Unterbrechung
-der Strafe;
-d) den Entscheid über die Modalitäten der Schlussphase der
-Strafverbüssung, über die Rückversetzung und über Urlaubsgesuche.
-
+Amt für Straf- und Massnahmenvollzug
+1 Das Amt für Straf- und Massnahmenvollzug (das Amt) ist zuständig für
+den Vollzug der Strafen und Massnahmen, die von den zuständigen
+Strafbehörden in Anwendung des Bundesrechts und des Konkordats über
+den strafrechtlichen Freiheitsentzug an Erwachsenen angeordnet werden.
+2 Es übt in dieser Eigenschaft namentlich folgende Aufgaben und
+Befugnisse aus:
+a) Es erstellt die Planung für den ordentlichen oder vorzeitigen Vollzug
+der strafrechtlichen Sanktionen.
 1
 
+Vollzug der strafrechtlichen Sanktionen – V
+
 340.12
-2 Es entscheidet gemäss den Bestimmungen der Spezialgesetzgebung über
 
-den erleichterten Strafvollzug und über den Vollzug der Strafen in der
-Form der gemeinnützigen Arbeit.
-3 Es ist im Bereich des Straf- und Massnahmenvollzugs zuständig für alle
-Aufgaben, die nicht von der kantonalen oder interkantonalen
-Gesetzgebung einer anderen Behörde zugewiesen werden.
+b) Es erteilt seine Zustimmung zum Vollzugsplan, der von der Direktion
+der Strafanstalt für den ordentlichen oder vorzeitigen Vollzug der
+strafrechtlichen Sanktionen erstellt wird.
+c) Es bestimmt den Beginn der Vollstreckung der Strafen und
+Massnahmen und ordnet die Einweisung der verurteilten Personen in
+eine
+Strafoder
+Massnahmenvollzugseinrichtung
+an
+(Strafvollstreckungsbefehl).
+d) Es erteilt die Ausgangsbewilligungen (Urlaub, Ausgang, Geleit).
+e) Es entscheidet über die Überstellung der verurteilten Personen.
+f) Es entscheidet über abweichende Vollzugsformen.
+g) Es entscheidet über die Unterbrechung des Straf- und
+Massnahmenvollzugs.
+h) Es entscheidet über die Beteiligung an den Vollzugskosten im Bereich
+der Halbgefangenschaft (Vorschüsse, Ermässigungen).
+i) Es erteilt seine Zustimmung zu einer beruflichen Ausbildung oder
+Weiterbildung, wenn diese ausserhalb der Anstalt erfolgen muss, und
+entzieht die Bewilligungen für solche Ausbildungen.
+j) Es reicht in den im Strafrecht vorgesehenen Fällen bei den Richtern die
+Gesuche und Berichte ein.
+k) Es entscheidet über die bedingte Entlassung oder die Aufhebung
+therapeutischer Massnahmen oder ambulanter Behandlungen und
+ordnet alle Begleitmassnahmen (Bewährungshilfe, Weisungen) an.
+3 Es entscheidet gemäss den Bestimmungen der Spezialgesetzgebung im
+Bereich der gemeinnützigen Arbeit, der Halbgefangenschaft und des
+tageweisen Strafvollzugs.
+4 Es übt gemäss der Bundesgesetzgebung über das Strafregister die
+Aufgaben der Koordinationsstelle für die Bearbeitung der im Strafregister
+enthaltenen Daten aus.
 Art. 3
-Das Amt arbeitet mit den anderen kantonalen Ämtern, insbesondere mit
-dem Amt für Bewährungshilfe, und mit den Einweisungsbehörden der
-anderen Kantone zusammen.
+Amt für Bewährungshilfe
+Das Amt für Bewährungshilfe übt die Aufgaben aus, die ihm durch die
+Spezialgesetzgebung und das Konkordatsrecht übertragen werden.
 Art. 4
-1 Die Gerichtsschreibereien überweisen dem Amt:
-a) zwei Auszüge des rechtskräftigen Urteils;
-b) eine Kopie der rechtskräftigen Urteile mit Strafen und Massnahmen
-von drei Monaten und mehr;
-c) eine Kopie der ärztlichen Gutachten.
-2 Das Amt kann verlangen, dass ihm die Strafakten zur Verfügung gestellt
-werden.
-Art. 5
-Der
-Beschluss
-vom
-26.
-August
-1975
-betreffend
-Strafvollzugsorganisation (SGF 340.12) wird aufgehoben.
+Strafvollstreckungsbefehl
+1
+Die
+Anordnung
+der
+Vollstreckung
+der
+(Strafvollstreckungsbefehl)
+wird
+der
+verurteilten
+eingeschriebener Sendung zugestellt.
 
-die
-
-Art. 6
-Diese Verordnung tritt am 1. Januar 2003 in Kraft.
+Verurteilung
+Person
+mit
 
 2
+
+Vollzug der strafrechtlichen Sanktionen – V
+
+340.12
+
+2
+
+Die verurteilte Person kann bei Vorliegen schwer wiegender Gründe
+innert zwanzig Tagen bei der für den Vollzug der strafrechtlichen
+Sanktionen zuständigen Behörde die Verschiebung des Strafantritts oder
+den Vollzug in Form von Halbgefangenschaft oder den tageweisen
+Vollzug beantragen. Der Entscheid hierüber kann gemäss den
+Bestimmungen des Gesetzes über die Verwaltungsrechtspflege
+angefochten werden.
+3 Wenn nötig können die Strafvollstreckungsbefehle mit Haftbefehlen
+vollstreckt werden, die von der Kantonspolizei ausgeführt werden.
+Art. 5
+Übergangsrecht
+Bis zum Inkrafttreten des Konkordates der lateinischen Kantone vom
+10. April 2006 über den strafrechtlichen Freiheitsentzug an Erwachsenen
+und seiner Ausführungsbestimmungen finden die von der Westschweizer
+Konferenz der in Straf- und Massnahmenvollzugsfragen zuständigen
+kantonalen Behörden am 27. Oktober 2006 erlassenen Empfehlungen
+Anwendung.
+Art. 6
+
+Änderung bisherigen Rechts
+a) Zuständigkeitsbereiche der Direktionen
+Die Verordnung vom 12. März 2002 über die Zuständigkeitsbereiche der
+Direktionen des Staatsrats und der Staatskanzlei (ZDirV; SGF 122.0.12)
+wird wie folgt geändert:
+…
+Art. 7
+b) Bezeichnung der Verwaltungseinheiten
+Die Verordnung vom 9. Juli 2002 zur Bezeichnung der
+Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei
+(SGF 122.0.13) wird wie folgt geändert:
+…
+Art. 8
+
+c) Einführung des Schweizerischen Zivilgesetzbuches –
+Internationale Rechtshilfe in Strafsachen
+Gemäss Artikel 24 des Gesetzes vom 16. Oktober 2001 über die
+Veröffentlichung der Erlasse ersetzen die Vollzugsorgane für die
+amtlichen Publikationen die Bezeichnung «Amt für Strafvollzug» durch
+die Bezeichnung «Amt für Straf- und Massnahmenvollzug»:
+a) in den Artikeln 109 und 140 des Einführungsgesetzes vom
+22. November 1911 zum Schweizerischen Zivilgesetzbuch für den
+Kanton Freiburg (SGF 210.1);
+3
+
+Vollzug der strafrechtlichen Sanktionen – V
+
+340.12
+
+b) in den Artikeln 4, 6, 7, 10 Abs. 1 und 11 des Gesetzes vom
+10. November 1983 zur Ausführung der Bundesgesetzgebung über
+internationale Rechtshilfe in Strafsachen (SGF 35.2).
+Art. 9
+Aufhebung bisherigen Rechts
+Es werden aufgehoben:
+a) der Beschluss vom 9. Januar 1968 betreffend Änderung der in
+verschiedenen Beschlüssen und Reglementen vorgeschriebenen
+Bussentarife, sowie Verwendung des Bussenertrages (SGF 31.61);
+b) die Verordnung vom 11. November 2002 über das automatisierte
+Strafregister (SGF 33.11);
+c) die Verordnung vom 9. Dezember 2002 über den Strafvollzug (SGF
+340.12);
+d) der Beschluss vom 11. Juli 1972 betreffend den Einzug von Bussen
+(SGF 340.61).
+Art. 10
+Inkrafttreten
+Diese Verordnung tritt am 1. Januar 2007 in Kraft.
+
+4
