@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2006-08-21"
-source: "https://zh.odat.ch/cc/230-054.html"
+version: "2007-01-01"
+source: "https://zh.odat.ch/cc/230-055.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22160"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -459,9 +459,9 @@ Das Inventar ist, sofern Liegenschaften vorhanden sind, dem Grundbuchamt zur Rev
 
 ###### § 95
 
-<sup>1</sup> Wenn von der zu bevormundenden Person nach der Einleitung des vormundschaftlichen Verfahrens oder von dem Vögtling Vermögensstücke beseitigt oder bei der Inventarisation des Vermögens verheimlicht oder unredlicherweise Schulden vorgespiegelt werden, so ist der Fehlbare mit Ordnungsbusse, in schweren Fällen wegen Übertretung der Vorschriften betreffend das vormundschaftliche Inventar mit Busse bis auf Fr. 1000 oder mit Haft zu bestrafen.
+<sup>1</sup> Wenn von der zu bevormundenden Person nach der Einleitung des vormundschaftlichen Verfahrens oder von dem Vögtling Vermögensstücke beseitigt oder bei der Inventarisation des Vermögens verheimlicht oder unredlicherweise Schulden vorgespiegelt werden, so ist der Fehlbare mit Ordnungsbusse, in schweren Fällen wegen Übertretung der Vorschriften betreffend das vormundschaftliche Inventar mit Busse bis zu Fr. 1000 zu bestrafen.[^18]
 
-<sup>2</sup> Den nämlichen Strafen unterliegen auch Dritte, welche sich solcher Handlungen schuldig machen oder sich daran beteiligen. Vorbehalten bleiben die Bestimmungen des Strafgesetzbuches[^18].
+<sup>2</sup> Den nämlichen Strafen unterliegen auch Dritte, welche sich solcher Handlungen schuldig machen oder sich daran beteiligen. Vorbehalten bleiben die Bestimmungen des Strafgesetzbuches[^19].
 
 ###### § 96
 
@@ -493,7 +493,7 @@ Die Aufnahme eines öffentlichen Inventars im Sinne des Art. 398 Abs. 3 ZGB[^2] 
 
 <sup>2</sup> Die Vormundschaftsbehörde kann mit Genehmigung des Bezirksrates anordnen, dass das Mündelvermögen der Zürcher Kantonalbank und der Schweizerischen Nationalbank zu geschlossener oder offener Aufbewahrung übergeben werde.
 
-<sup>3</sup> Der Regierungsrat erlässt die näheren Vorschriften[^19]. Er kann auch andern Banken gegen Leistung von Sicherheit die Annahme von Mündelgeldern zur Aufbewahrung gestatten.
+<sup>3</sup> Der Regierungsrat erlässt die näheren Vorschriften[^20]. Er kann auch andern Banken gegen Leistung von Sicherheit die Annahme von Mündelgeldern zur Aufbewahrung gestatten.
 
 ##### b. Schirmlade
 
@@ -549,11 +549,11 @@ Wenn der Vormund länger als sechs Wochen mit der Berichterstattung oder der Ein
 
 ###### § 112
 
-Nach fruchtlosem Ablauf dieser Frist ist der säumige Vormund mit einer Ordnungsbusse[^20] zu belegen. Die Vormundschaftsbehörde sorgt von sich aus dafür, dass auf Kosten des Säumigen die Rechnung durch einen Sachkundigen hergestellt werde.
+Nach fruchtlosem Ablauf dieser Frist ist der säumige Vormund mit einer Ordnungsbusse[^21] zu belegen. Die Vormundschaftsbehörde sorgt von sich aus dafür, dass auf Kosten des Säumigen die Rechnung durch einen Sachkundigen hergestellt werde.
 
 ###### § 113
 
-Wenn ein Vormund sich in einem solchen Falle weigert, dem Rechnungssteller die nötigen Schriften einzuhändigen und Aufschlüsse zu geben, so wird er nach vorausgegangener Androhung wegen Ungehorsams (Art. 292 StGB[^18]) dem zuständigen Gericht zur Bestrafung überwiesen.
+Wenn ein Vormund sich in einem solchen Falle weigert, dem Rechnungssteller die nötigen Schriften einzuhändigen und Aufschlüsse zu geben, so wird er nach vorausgegangener Androhung wegen Ungehorsams (Art. 292 StGB[^19]) dem zuständigen Gericht zur Bestrafung überwiesen.
 
 ###### § 114
 
@@ -575,7 +575,7 @@ Für den Beistand gelten, soweit keine besonderen Vorschriften aufgestellt sind,
 
 #### VI. Fürsorgerische Freiheitsentziehung
 
-###### § 117a[^21]
+###### § 117a[^22]
 
 <sup>1</sup> Die Vormundschaftsbehörde entscheidet über die Einweisung einer Person in eine Anstalt (Art. 397a Abs. 1 ZGB[^2]).
 
@@ -583,7 +583,7 @@ Für den Beistand gelten, soweit keine besonderen Vorschriften aufgestellt sind,
 
 <sup>3</sup> Ist die Person psychisch krank oder droht Gefahr, ist für die Einweisung auch der Arzt zuständig (Art. 397 b Abs. 2, Art. 405 a Abs. 2 und Art. 314 a Abs. 3 ZGB[^2]).
 
-###### § 117b[^22]
+###### § 117b[^23]
 
 <sup>1</sup> Das Verfahren der Vormundschaftsbehörde richtet sich nach dem Verwaltungsrechtspflegegesetz, soweit das ZGB oder dieses Gesetz keine Regelung enthält.
 
@@ -593,15 +593,15 @@ Für den Beistand gelten, soweit keine besonderen Vorschriften aufgestellt sind,
 
 <sup>4</sup> Die Verfügungen der Vormundschaftsbehörde können notfalls mit Hilfe der Polizei vollzogen werden.
 
-###### § 117c[^21]
+###### § 117c[^22]
 
 Über die Einweisung eines psychisch Kranken entscheidet die Vormundschaftsbehörde nur unter Beizug eines in der Schweiz praxisberechtigten Arztes mit eidgenössischem oder gleichwertigem Diplom.
 
-###### § 117d[^21]
+###### § 117d[^22]
 
 Zur ärztlichen Einweisung sind die in der Schweiz praxisberechtigten Ärzte mit eidgenössischem oder gleichwertigem Diplom zuständig. Der einweisende Arzt darf nicht Arzt des aufnehmenden Krankenhauses sein. Er muss die betroffene Person persönlich untersuchen, anhören und ihr den Entscheid mit der Rechtsmittelbelehrung schriftlich eröffnen und kurz begründen.
 
-###### § 117e[^21]
+###### § 117e[^22]
 
 <sup>1</sup> Hat eine vormundschaftliche Behörde die Unterbringung oder Zurückbehaltung angeordnet, so befindet die Vormundschaftsbehörde über die Entlassung. Sie zieht dazu einen Bericht der Anstaltsleitung bei.
 
@@ -611,35 +611,35 @@ Zur ärztlichen Einweisung sind die in der Schweiz praxisberechtigten Ärzte mit
 
 <sup>4</sup> Die Anstaltsleitung hat der Vormundschaftsbehörde die Entlassung einer durch eine vormundschaftliche Behörde untergebrachten oder zurückbehaltenen Person zu beantragen, sobald deren Zustand es erlaubt.
 
-###### § 117f[^21]
+###### § 117f[^22]
 
 <sup>1</sup> Ist die Person durch den Arzt eingewiesen worden, so verfügt die Anstaltsleitung die Entlassung, sobald der Zustand der betroffenen Person es erlaubt (Art. 397 b Abs. 3 ZGB[^2]).
 
 <sup>2</sup> Bei einem Krankenhaus ist unter der Anstaltsleitung immer der ärztliche Leiter zu verstehen.
 
-###### § 117g[^21]
+###### § 117g[^22]
 
 Eine freiwillig eingetretene, psychisch kranke Person kann durch den ärztlichen Leiter der Anstalt gegen ihren Willen zurückbehalten werden, wenn ihr die nötige persönliche Fürsorge nicht anders erwiesen werden kann.
 
-###### § 117h[^21]
+###### § 117h[^22]
 
 <sup>1</sup> Zur Verlegung einer betroffenen Person von einer Anstalt in eine andere ist kein neues Einweisungsverfahren erforderlich.
 
 <sup>2</sup> Dies gilt auch für die Wiederaufnahme einer betroffenen Person, die entwichen oder beurlaubt worden ist, sofern sie innert drei Monaten erfolgt und die Voraussetzungen von Art. 397 a ZGB[^2] erfüllt sind.
 
-###### § 117i[^21]
+###### § 117i[^22]
 
 <sup>1</sup> Bei Einweisung, Ablehnung des Entlassungsgesuchs, Zurückbehaltung oder Rückversetzung nach §§ 117a, 117d, 117e, 117 f und 117 g kann die betroffene oder eine ihr nahestehende Person innert zehn Tagen nach Mitteilung des Entscheids beim Einzelrichter gerichtliche Beurteilung verlangen.
 
 <sup>2</sup> Die Anstaltsleitung stellt sicher, dass Entlassungsgesuche, die nach mehr als zehn Tagen, von der Einweisung an gerechnet, gestellt werden, unmittelbar an sie oder an die einweisende Vormundschaftsbehörde und nicht an das Gericht gerichtet werden.
 
-###### § 117k[^21]
+###### § 117k[^22]
 
 <sup>1</sup> Jede in eine Anstalt eingewiesene oder freiwillig eingetretene Person hat das Recht, eine Vertrauensperson oder einen Beistand beizuziehen. Sie ist sofort nach dem Eintritt in geeigneter Form auf dieses Recht aufmerksam zu machen.
 
 <sup>2</sup> Die Anstalt muss jede eingewiesene oder freiwillig eingetretene Person zudem sofort nach Eintritt in geeigneter Form darauf hinweisen, dass sie jederzeit ein Entlassungsgesuch stellen kann.
 
-###### § 117l[^21]
+###### § 117l[^22]
 
 <sup>1</sup> Sind seit der Einweisung oder der letzten Überprüfung der Freiheitsentziehung sechs Monate verstrichen, ist die Anstalt verpflichtet, ihrer Aufsichtsbehörde die betroffene Person schriftlich zu melden.
 
@@ -647,7 +647,7 @@ Eine freiwillig eingetretene, psychisch kranke Person kann durch den ärztlichen
 
 <sup>3</sup> Gegen den ablehnenden Entscheid kann die betroffene oder eine ihr nahestehende Person innert zehn Tagen beim Einzelrichter gerichtliche Beurteilung verlangen.
 
-###### § 117m[^22]
+###### § 117m[^23]
 
 Die unentgeltliche Rechtsvertretung richtet sich nach den Bestimmungen der Zivilprozessordnung.
 
@@ -707,7 +707,7 @@ Fällt eine Erbschaft auf Grund des Art. 466 ZGB[^2] an den Staat, so hat er, we
 - 2. wenn ein Erbe dauernd und ohne Vertretung abwesend ist (Art. 553 Ziff. 2 ZGB[^2]),
 - 3. wenn wahrscheinlich ist, dass der Erblasser keine erbberechtigten Personen hinterlässt (Art. 466 ZGB[^2]).
 
-<sup>2</sup> In schwierigen Fällen kann sie die Aufnahme des Inventars und die Siegelung beim Einzelrichter beantragen.[^23]
+<sup>2</sup> In schwierigen Fällen kann sie die Aufnahme des Inventars und die Siegelung beim Einzelrichter beantragen.[^24]
 
 <sup>3</sup> Die Vormundschaftsbehörde beantragt auch andere zur Sicherung des Erbganges nötige Massnahmen (Art. 551 ZGB[^2]).
 
@@ -743,9 +743,9 @@ Der Rechnungsruf ist im Amtsblatt zu veröffentlichen und am Wohnsitz und in der
 
 ###### § 132
 
-Fällt eine Erbschaft an das Gemeinwesen, so beauftragt der Einzelrichter[^24] den Notar mit der Vornahme eines Rechnungsrufes und trifft die weiter erforderlichen Anordnungen (Art. 592 ZGB[^2]).
+Fällt eine Erbschaft an das Gemeinwesen, so beauftragt der Einzelrichter[^25] den Notar mit der Vornahme eines Rechnungsrufes und trifft die weiter erforderlichen Anordnungen (Art. 592 ZGB[^2]).
 
-### D. Teilung der Erbschaft[^25]
+### D. Teilung der Erbschaft[^26]
 
 ###### § 133
 
@@ -803,7 +803,7 @@ bei einer zum Betrieb eines Gewerbes oder einer Fabrik dienenden Liegenschaft (F
 
 ###### § 137
 
-Für die über den Gemeingebrauch hinausgehende Benützung öffentlicher Gewässer sind die Vorschriften des Gesetzes über die Gewässer und den Gewässerschutz (Wassergesetz[^26]) massgebend.
+Für die über den Gemeingebrauch hinausgehende Benützung öffentlicher Gewässer sind die Vorschriften des Gesetzes über die Gewässer und den Gewässerschutz (Wassergesetz[^27]) massgebend.
 
 §§ 137<sup>bis</sup>
 
@@ -841,7 +841,7 @@ Gegen Verbesserungen der Schifffahrt, Erstellung öffentlicher Badeanstalten ode
 
 <sup>1</sup> Der Grundeigentümer hat Anspruch auf Ersatz allen Schadens.
 
-<sup>2</sup> Die Festsetzung der Entschädigung erfolgt nach den Grundsätzen des Expropriationsrechts[^27].
+<sup>2</sup> Die Festsetzung der Entschädigung erfolgt nach den Grundsätzen des Expropriationsrechts[^28].
 
 ### C. Inhalt und Beschränkungen des Grundeigentums
 
@@ -877,9 +877,9 @@ Besteht das angrenzende Land aus Waldboden, so dürfen Sträucher und Bäume jed
 
 <sup>2</sup> Der Grenze des Kulturlandes entlang darf die Nachzucht von Wald nicht näher als auf 2 m Abstand von der Grenze erfolgen, Flurwegen entlang nicht näher als auf 1 m.
 
-<sup>3</sup> Wird Kulturland in Wald umgewandelt, so ist von benachbartem Kulturland ein Abstand von 8 m, von einer Bauzone ein Abstand von 15 m zu beachten.[^28]
+<sup>3</sup> Wird Kulturland in Wald umgewandelt, so ist von benachbartem Kulturland ein Abstand von 8 m, von einer Bauzone ein Abstand von 15 m zu beachten.[^29]
 
-###### § 173[^28]
+###### § 173[^29]
 
 Die Klage auf Beseitigung von Bäumen und Sträuchern, welche näher an der Grenze stehen, als nach den vorstehenden Bestimmungen gestattet ist, steht nur dem Eigentümer des benachbarten Landes zu; sie verjährt
 
@@ -924,9 +924,9 @@ Für das Zuschneiden der Grünhecken und die Reparatur von Grenzmauern darf der 
 
 ###### § 180
 
-Es bleiben vorbehalten die Bestimmungen über die Flur- und Feldwege, das Planungs- und Baugesetz[^29], das Strassengesetz[^30], das Wassergesetz[^26], das Forstgesetz[^31] und die Bestimmungen zur Förderung der Landwirtschaft[^32].
+Es bleiben vorbehalten die Bestimmungen über die Flur- und Feldwege, das Planungs- und Baugesetz[^30], das Strassengesetz[^31], das Wassergesetz[^27], das Forstgesetz[^32] und die Bestimmungen zur Förderung der Landwirtschaft[^33].
 
-###### § 181[^33]
+###### § 181[^34]
 
 ###### § 182
 
@@ -952,7 +952,7 @@ Es bleiben vorbehalten die Bestimmungen über die Flur- und Feldwege, das Planun
 
 <sup>1</sup> Der Betroffene hat seine Ansprüche innert zehn Jahren seit dem Inkrafttreten der Eigentumsbeschränkung dem Gemeinwesen schriftlich anzumelden.
 
-<sup>2</sup> Werden die Ansprüche ganz oder teilweise bestritten, so hat das Gemeinwesen das in den §§ 32 ff. des Gesetzes über die Abtretung von Privatrechten[^27] vorgesehene Verfahren einzuleiten.
+<sup>2</sup> Werden die Ansprüche ganz oder teilweise bestritten, so hat das Gemeinwesen das in den §§ 32 ff. des Gesetzes über die Abtretung von Privatrechten[^28] vorgesehene Verfahren einzuleiten.
 
 <sup>3</sup> Das Gemeinwesen ist jederzeit berechtigt, das Nichtbestehen einer Entschädigungspflicht oder die Höhe der Entschädigung von sich aus feststellen zu lassen.
 
@@ -964,7 +964,7 @@ Es bleiben vorbehalten die Bestimmungen über die Flur- und Feldwege, das Planun
 
 <sup>3</sup> Das Gemeinwesen hat die Pflicht zur Rückerstattung der Entschädigung im Grundbuch anmerken zu lassen.
 
-<sup>4</sup> Bei Streitigkeiten über die Rückerstattung oder die Herabsetzung finden ebenfalls die §§ 32 ff. des Gesetzes über die Abtretung von Privatrechten[^27] Anwendung.
+<sup>4</sup> Bei Streitigkeiten über die Rückerstattung oder die Herabsetzung finden ebenfalls die §§ 32 ff. des Gesetzes über die Abtretung von Privatrechten[^28] Anwendung.
 
 ### D. Inhalt der einzelnen Dienstbarkeiten
 
@@ -1000,7 +1000,7 @@ Erstreckt sich das Weiderecht über mehrere verbundene Grundstücke, die verschi
 
 <sup>1</sup> Ebenso sind Holzungsrechte von seiten des belasteten Waldeigentümers ablösbar.
 
-<sup>2</sup> Die forstgesetzlichen Bestimmungen[^34] bleiben vorbehalten.
+<sup>2</sup> Die forstgesetzlichen Bestimmungen[^35] bleiben vorbehalten.
 
 ###### § 192
 
@@ -1016,13 +1016,13 @@ Bei solchen Auseinandersetzungen ist der Wert des Eigentums, abgesehen von den d
 
 Von Gesetzes wegen bestehen folgende Pfandrechte:
 
-- a. zu Gunsten der Gebäudeversicherungsanstalt für die Versicherungsprämien (§ 46 Abs. 3 des Gesetzes über die Gebäudeversicherung[^35]),
+- a. zu Gunsten der Gebäudeversicherungsanstalt für die Versicherungsprämien (§ 46 Abs. 3 des Gesetzes über die Gebäudeversicherung[^36]),
 - b. für Forderungen der Gemeinde aus den im Interesse der Feuerpolizei getroffenen baulichen Massnahmen gemäss § 4 Abs. 2 des genannten Gesetzes,
-- c. [^36] zu Gunsten des Staates oder der Gemeinden für Forderungen, die ihnen aus Hochwasserschutzmassnahmen und Konzessionen gegen einzelne Grundeigentümer erwachsen (Wasserwirtschaftsgesetz[^26]), d. e.[^37] zu Gunsten der Gemeinden für die Grundsteuern (§ 208 Steuergesetz[^38]),
-- f. [^36] zu Gunsten des Staates, der Gemeinden und der Werkträger für Beiträge und Anschlussgebühren für öffentliche Unternehmungen und Erschliessungsanlagen, für Beiträge an die Kosten der Erstellung von Privatstrassen, für Ersatzabgaben aus der Befreiung von der Pflicht zur Erstellung von Fahrzeugabstellplätzen (§ 246 Planungs- und Baugesetz[^29]) und für Ersatzabgaben für Grundwasseranreicherungsanlagen (§ 71 Wasserwirtschaftsgesetz[^26]),
-- g. zu Gunsten der öffentlichrechtlichen Genossenschaften und der vertraglich zusammengeschlossenen Grundeigentümer, welche gemeinschaftlich eine Verbesserungsmassnahme im Sinne der §§ 45 bis 140 des Landwirtschaftsgesetzes[^32] durchführen oder ein geschaffenes Werk unterhalten oder betreiben, für die Ansprüche gegen die Beteiligten.
+- c. [^37] zu Gunsten des Staates oder der Gemeinden für Forderungen, die ihnen aus Hochwasserschutzmassnahmen und Konzessionen gegen einzelne Grundeigentümer erwachsen (Wasserwirtschaftsgesetz[^27]), d. e.[^38] zu Gunsten der Gemeinden für die Grundsteuern (§ 208 Steuergesetz[^39]),
+- f. [^37] zu Gunsten des Staates, der Gemeinden und der Werkträger für Beiträge und Anschlussgebühren für öffentliche Unternehmungen und Erschliessungsanlagen, für Beiträge an die Kosten der Erstellung von Privatstrassen, für Ersatzabgaben aus der Befreiung von der Pflicht zur Erstellung von Fahrzeugabstellplätzen (§ 246 Planungs- und Baugesetz[^30]) und für Ersatzabgaben für Grundwasseranreicherungsanlagen (§ 71 Wasserwirtschaftsgesetz[^27]),
+- g. zu Gunsten der öffentlichrechtlichen Genossenschaften und der vertraglich zusammengeschlossenen Grundeigentümer, welche gemeinschaftlich eine Verbesserungsmassnahme im Sinne der §§ 45 bis 140 des Landwirtschaftsgesetzes[^33] durchführen oder ein geschaffenes Werk unterhalten oder betreiben, für die Ansprüche gegen die Beteiligten.
 
-###### § 195[^37]
+###### § 195[^38]
 
 Die gesetzlichen Pfandrechte bedürfen zu ihrer Entstehung keiner Eintragung. Die in § 194 lit. c und f genannten erlöschen jedoch, wenn sie nicht innerhalb von sechs Monaten nach der Fälligkeit der Forderung eingetragen werden, diejenigen nach § 194 lit. e, wenn sie nicht eingetragen werden innerhalb von drei Jahren nach der Handänderung oder bei einer solchen, die keine Eintragung im Grundbuch voraussetzt, seit der Wahrnehmung durch die für die Einschätzung zuständige Steuerbehörde. Die Pfandrechte gemäss § 194 lit. g erlöschen, wenn sie nicht innerhalb von zwei Jahren nach der Fälligkeit des Anspruchs eingetragen werden.
 
@@ -1037,11 +1037,11 @@ Einen gesetzlichen Anspruch auf Errichtung eines Grundpfandrechts haben:
 - a. und b.
 - c. die Gemeinden für die Kosten des Vollzugs und der Ausführung von Quartierplänen sowie von Vollstreckungsmassnahmen, soweit sie Grundstücke betreffen,
 - d. Staat, Gemeinden und andere Träger öffentlicher Werke für Gebühren aus der Inanspruchnahme öffentlichen Grundes.
-- e. [^39] der Staat für Staatsbeiträge an Investitionen, soweit nicht von Gesetzes wegen Pfandrechte gemäss § 194 lit. c und f bestehen und die Staatsbeiträge nicht Gemeinden oder Gemeindeverbindungen ausgerichtet werden.
+- e. [^40] der Staat für Staatsbeiträge an Investitionen, soweit nicht von Gesetzes wegen Pfandrechte gemäss § 194 lit. c und f bestehen und die Staatsbeiträge nicht Gemeinden oder Gemeindeverbindungen ausgerichtet werden.
 
 ###### § 198
 
-Auf Grundstücke, die zur Erfüllung der gemäss der Gesetzgebung unerlässlichen öffentlichen Aufgaben der Gemeinde bestimmt sind, darf ohne Zustimmung des Regierungsrates ein Grundpfand nicht errichtet werden.[^40]
+Auf Grundstücke, die zur Erfüllung der gemäss der Gesetzgebung unerlässlichen öffentlichen Aufgaben der Gemeinde bestimmt sind, darf ohne Zustimmung des Regierungsrates ein Grundpfand nicht errichtet werden.[^41]
 
 ###### § 199
 
@@ -1055,7 +1055,7 @@ Als übliche Zinstage gelten der erste Mai und der erste November (Art. 844 Abs.
 
 Die Kündbarkeit der Schuldbriefe kann nicht weiter beschränkt werden als so, dass der Schuldner nicht vor Ablauf von sechs Jahren, der Gläubiger nicht vor Ablauf von 24 Jahren auf die gesetzlich zulässige Zeit künden darf (Art. 844 Abs. 2 ZGB[^2]).
 
-### F. Vorschriften über das Pfandleihgewerbe, die Feilträger und die Kreditgeber und -vermittler[^41]
+### F. Vorschriften über das Pfandleihgewerbe, die Feilträger und die Kreditgeber und -vermittler[^42]
 
 ###### § 202
 
@@ -1105,35 +1105,35 @@ Ist der Anspruch des Verpfänders auf den Überschuss des Pfanderlöses durch Ve
 
 ###### § 211
 
-Zur Betreibung des Gewerbes eines Feilträgers bedarf es einer Bewilligung der zuständigen Direktion des Regierungsrates[^42]. Sie darf nur vertrauenswürdigen Personen erteilt werden.
+Zur Betreibung des Gewerbes eines Feilträgers bedarf es einer Bewilligung der zuständigen Direktion des Regierungsrates[^43]. Sie darf nur vertrauenswürdigen Personen erteilt werden.
 
-###### § 212[^43]
+###### § 212[^44]
 
 <sup>1</sup> Pfandleiher und Feilträger sind zu ordnungsgemässer Führung von Geschäftsbüchern nach den Grundsätzen einer kaufmännischen Buchführung und zur Aufbewahrung der Geschäftspapiere verpflichtet.
 
-<sup>2</sup> Die Verordnung[^44] regelt die Einzelheiten über die Geschäftsführung und deren Kontrolle.
+<sup>2</sup> Die Verordnung[^45] regelt die Einzelheiten über die Geschäftsführung und deren Kontrolle.
 
-###### § 213[^43]
+###### § 213[^44]
 
 Sind die für die Erteilung der Bewilligung als Pfandleiher oder Feilträger notwendigen Voraussetzungen nicht mehr vorhanden oder wird den §§ 204 bis 211 dieses Gesetzes oder den gestützt darauf erlassenen Verordnungen wiederholt oder in grober Weise zuwidergehandelt, kann die Bewilligung entzogen werden.
 
-###### § 214[^43]
+###### § 214[^44]
 
-Konsumkreditgeber und Konsumkreditvermittler benötigen eine Bewilligung der zuständigen Direktion des Regierungsrates, soweit das Bundesgesetz über den Konsumkredit[^45] sie der Bewilligungspflicht unterstellt.
+Konsumkreditgeber und Konsumkreditvermittler benötigen eine Bewilligung der zuständigen Direktion des Regierungsrates, soweit das Bundesgesetz über den Konsumkredit[^46] sie der Bewilligungspflicht unterstellt.
 
-###### § 215[^46]
+###### § 215[^47]
 
 <sup>1</sup> Bei Kreditgeschäften, die nicht dem Bundesgesetz über den Konsumkredit unterstehen, dürfen die jährlichen Kreditkosten höchstens 18 Prozent betragen. Als Kreditkosten gelten die Beträge, die der Kreditnehmer zusätzlich zum beanspruchten Kredit schuldet. Bei Teilzahlungskrediten und Krediten mit periodisch sinkender Beanspruchungsgrenze sind die Kreditkosten in analoger Anwendung von Anhang 1 des Bundesgesetzes über den Konsumkredit in Jahresprozenten zu berechnen.
 
 <sup>2</sup> Diese Kreditgeschäfte dürfen nicht vom Eingehen weiterer Verpflichtungen wie der Übernahme von Geschäftsanteilen, Obligationen oder Waren oder der Entrichtung von Jahresbeiträgen abhängig gemacht werden.
 
-###### § 216[^46]
+###### § 216
 
-<sup>1</sup> Wer als Bewilligungspflichtiger das Gewerbe des Pfandleihers, Feilträgers, Kreditgebers oder Kreditvermittlers ohne Bewilligung ausübt, oder wer als Pfandleiher oder Feilträger die Vorschriften über die Geschäftsführung verletzt, wird mit Busse von 200 bis 100 000 Franken, in schweren Fällen mit Haft bestraft. Die beiden Strafen können verbunden werden. Die Strafverfolgung ist Sache der Statthalterämter.
+<sup>1</sup> Wer als Bewilligungspflichtiger das Gewerbe des Pfandleihers, Feilträgers, Kreditgebers oder Kreditvermittlers ohne Bewilligung ausübt, oder wer als Pfandleiher oder Feilträger die Vorschriften über die Geschäftsführung verletzt, wird mit Busse von 200 bis 100 000 Franken bestraft. Die Strafverfolgung ist Sache der Statthalterämter.[^18]
 
 <sup>2</sup> Gesellschaften haften solidarisch für Bussen und Kosten, die den an ihrer Geschäftsführung beteiligten Personen auferlegt werden.
 
-### G. Grundbuchwesen[^43]
+### G. Grundbuchwesen[^44]
 
 ###### § 217
 
@@ -1147,11 +1147,11 @@ Die neben den Vorschriften des Bundes für die Grundbuchführung, insbesondere m
 
 Durch Beschluss des Kantonsrates kann angeordnet werden, dass an Stelle der Belege für die Grundbucheintragung ein Urkundenprotokoll treten soll, dessen Einschreibungen die öffentliche Beurkundung herstellen (Art. 948 ZGB[^2]).
 
-###### § 220[^47]
+###### § 220[^48]
 
 <sup>1</sup> Schuldbrief und Gült werden durch den Grundbuchverwalter unterzeichnet (Art. 857 ZGB[^2]).
 
-<sup>2</sup> Das Obergericht erlässt die näheren Vorschriften über die Art der Ausstellung, Prüfung und Unterzeichnung der Pfandtitel[^48]. Es kann für die Kontrolle weitere Bestimmungen aufstellen.
+<sup>2</sup> Das Obergericht erlässt die näheren Vorschriften über die Art der Ausstellung, Prüfung und Unterzeichnung der Pfandtitel[^49]. Es kann für die Kontrolle weitere Bestimmungen aufstellen.
 
 ###### § 221[^15]
 
@@ -1159,7 +1159,7 @@ Die Einteilung des Kantons in Grundbuchkreise, die Organisation der Grundbuchäm
 
 ###### § 222
 
-Über die Nachführung der Vermessungswerke erlässt der Regierungsrat eine Verordnung[^49], durch welche die Wahl, die Obliegenheiten und die Besoldungen der Nachführungsgeometer sowie die Beaufsichtigung der Nachführungsarbeiten und die Nachführungskosten geregelt werden.
+Über die Nachführung der Vermessungswerke erlässt der Regierungsrat eine Verordnung[^50], durch welche die Wahl, die Obliegenheiten und die Besoldungen der Nachführungsgeometer sowie die Beaufsichtigung der Nachführungsarbeiten und die Nachführungskosten geregelt werden.
 
 ## Fünfter Abschnitt: Obligationenrecht
 
@@ -1181,9 +1181,9 @@ Freiwillige öffentliche Versteigerungen bedürfen der Mitwirkung des Gemeindeam
 
 <sup>2</sup> Der Lehrmeister hat dem Lehrling bis zum vollendeten 20. Altersjahr in jedem Lehrjahr wenigstens vier Wochen Ferien zu gewähren.
 
-### B <sup>ter</sup> . Miete und Pacht[^41]
+### B <sup>ter</sup> . Miete und Pacht[^42]
 
-###### § 229b[^50]
+###### § 229b[^51]
 
 ###### § 229c[^3]
 
@@ -1231,9 +1231,9 @@ Vorbehalten bleiben die besonderen Bestimmungen über die Öffentlichkeit der im
 
 - 235 <sup>quater</sup>.
 
-### D.[^51]
+### D.[^52]
 
-###### § 235a[^51]
+###### § 235a[^52]
 
 ## Sechster Abschnitt: Beurkundung und Beglaubigung
 
@@ -1285,17 +1285,17 @@ Die schriftliche Form genügt für den Vertrag, der zwischen dem Enteigner und d
 
 ###### § 245
 
-Das Obergericht erlässt durch Verordnung[^52] nähere Bestimmungen über das Beurkundungsverfahren, insbesondere bei Parteien, die nicht unterzeichnen können, sowie über die Form der Beurkundung und die Aufbewahrung der Urkunden. Es kann für bestimmte Beurkundungsgeschäfte abweichende Vorschriften aufstellen.
+Das Obergericht erlässt durch Verordnung[^53] nähere Bestimmungen über das Beurkundungsverfahren, insbesondere bei Parteien, die nicht unterzeichnen können, sowie über die Form der Beurkundung und die Aufbewahrung der Urkunden. Es kann für bestimmte Beurkundungsgeschäfte abweichende Vorschriften aufstellen.
 
 ### B. Beglaubigungen
 
 ###### § 246
 
-<sup>1</sup> Jeder Gemeindeammann[^53] und jeder Notar des Kantons ist zur Vornahme von Beglaubigungen ermächtigt.
+<sup>1</sup> Jeder Gemeindeammann[^54] und jeder Notar des Kantons ist zur Vornahme von Beglaubigungen ermächtigt.
 
 <sup>2</sup> Die Beglaubigungsbefugnis, welche durch besondere Gesetze andern Stellen übertragen ist, bleibt vorbehalten.
 
-<sup>3</sup> Auf Verlangen beglaubigt die vom Regierungsrat bezeichnete Stelle die Unterschriften der in Abs. 1 und 2 aufgeführten Personen und bezeugt deren Befugnis, Beglaubigungen vorzunehmen.[^47]
+<sup>3</sup> Auf Verlangen beglaubigt die vom Regierungsrat bezeichnete Stelle die Unterschriften der in Abs. 1 und 2 aufgeführten Personen und bezeugt deren Befugnis, Beglaubigungen vorzunehmen.[^48]
 
 ###### § 247
 
@@ -1384,7 +1384,7 @@ Ist der Erlös aus dem Grundstück eines Geschreiten ganz oder teilweise zur Bef
 
 <sup>1</sup> Das Grundbuch wird auf Grund einer amtlichen Vermessung eingeführt. Ausnahmsweise kann das Obergericht da, wo ein Vermessungswerk noch nicht besteht, die Anlegung des Grundbuches gestützt auf Liegenschaftsverzeichnisse bewilligen (Art. 40 Schlusstitel ZGB[^2]).
 
-<sup>2</sup> Der Zeitpunkt der Einführung für die einzelnen Gemeinden oder Gemeindeteile (§ 217) wird durch das Obergericht bestimmt[^54]; es entscheidet über den Umfang der Bereinigung der bestehenden dinglichen Rechte (Art. 43 Schlusstitel ZGB[^2]) und trifft die erforderlichen Anordnungen.
+<sup>2</sup> Der Zeitpunkt der Einführung für die einzelnen Gemeinden oder Gemeindeteile (§ 217) wird durch das Obergericht bestimmt[^55]; es entscheidet über den Umfang der Bereinigung der bestehenden dinglichen Rechte (Art. 43 Schlusstitel ZGB[^2]) und trifft die erforderlichen Anordnungen.
 
 <sup>3</sup> Der Zeitpunkt der Durchführung der Vermessung für die einzelnen Gemeinden wird durch den Regierungsrat nach Anhörung des Obergerichtes bestimmt.
 
@@ -1412,15 +1412,15 @@ Ist die Anlegung des Grundbuches für einen Grundbuchkreis vollendet, so wird di
 
 <sup>1</sup> Streitigkeiten, welche sich bei der Anlegung des Grundbuches über die Eintragung dinglicher Rechte ergeben, werden vom Grundbuchverwalter, wenn ein von ihm anzustellender Sühnversuch erfolglos bleibt, ungeachtet des Streitwerts an den Einzelrichter im ordentlichen Verfahren gewiesen.
 
-<sup>2</sup> Der Richter hat vom rechtskräftigen Entscheid dem Grundbuchverwalter Mitteilung zu machen.[^55]
+<sup>2</sup> Der Richter hat vom rechtskräftigen Entscheid dem Grundbuchverwalter Mitteilung zu machen.[^56]
 
 ###### § 272
 
-Der Regierungsrat erlässt Vorschriften über die Kostentragung für die Vermarkung und Vermessung der Grundstücke sowie für die Einführung des Grundbuches[^49]. Diese Vorschriften unterliegen der Genehmigung des Kantonsrates.
+Der Regierungsrat erlässt Vorschriften über die Kostentragung für die Vermarkung und Vermessung der Grundstücke sowie für die Einführung des Grundbuches[^50]. Diese Vorschriften unterliegen der Genehmigung des Kantonsrates.
 
 ###### § 273
 
-Die nähern Vorschriften über die Einführung des Grundbuches, insbesondere auch über die Eintragung der Flurwege, werden, soweit deren Erlass Sache des Kantons ist, durch eine Verordnung des Obergerichts[^48] festgestellt.
+Die nähern Vorschriften über die Einführung des Grundbuches, insbesondere auch über die Eintragung der Flurwege, werden, soweit deren Erlass Sache des Kantons ist, durch eine Verordnung des Obergerichts[^49] festgestellt.
 
 ###### § 274
 
@@ -1428,7 +1428,7 @@ Die nähern Vorschriften über die Einführung des Grundbuches, insbesondere auc
 
 <sup>2</sup> Die Eintragung in das Grundprotokoll entspricht der Eintragung in das Hauptbuch des eidgenössischen Grundbuches; das bisherige Journal gilt als Tagebuch des neuen Rechts.
 
-<sup>3</sup> Das Obergericht kann weitere Einrichtungen bezeichnen oder schaffen, denen an Stelle oder neben dem bisherigen Grundprotokoll die in Art. 48 Abs. 2 Schlusstitel ZGB[^2] vorgesehene Wirkung zukommen soll[^56].
+<sup>3</sup> Das Obergericht kann weitere Einrichtungen bezeichnen oder schaffen, denen an Stelle oder neben dem bisherigen Grundprotokoll die in Art. 48 Abs. 2 Schlusstitel ZGB[^2] vorgesehene Wirkung zukommen soll[^57].
 
 ## VII. Schlussbestimmungen
 
@@ -1474,56 +1474,57 @@ Dieses Gesetz tritt gleichzeitig mit dem Schweizerischen Zivilgesetzbuch[^2] (1.
 [^15]: Fassung gemäss Notariatsgesetz vom 9. Juni 1985 (OS 49, 423). In Kraft seit 1. Januar 1989 (OS 50, 530).
 [^16]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 21. August 2006 (OS 61, 219).
 [^17]: Vgl. § 121 des Steuergesetzes vom 8. Juni 1997 (LS 631.1).
-[^18]: SR 311.0.
-[^19]: LS 232.2.
-[^20]: Vgl. G betreffend die Ordnungsstrafen vom 30. Oktober 1866 (LS 312) und § 328 der Strafprozessordnung vom 4. Mai 1919 (LS 321).
-[^21]: Fassung gemäss G vom 12. März 1995 (OS 53, 167). In Kraft seit 1. Januar 1996 (OS 53, 170).
-[^22]: Eingefügt durch G vom 12. März 1995 (OS 53, 167). In Kraft seit 1. Januar 1996 (OS 53, 170).
-[^23]: Vgl. § 215 Ziff. 18 der Zivilprozessordnung vom 13. Juni 1976 (LS 271).
-[^24]: Vgl. § 215 Ziff. 2 und § 217 der Zivilprozessordnung vom 13. Juni 1976 (LS 271).
-[^25]: Vgl. Art. 102 des Landwirtschaftsgesetzes vom 29. April 1998 (SR 910.1).
-[^26]: LS 724.11.
-[^27]: LS 781.
-[^28]: Fassung gemäss G vom 7. Juni 1998 (OS 54, 658). In Kraft seit 1. April 1999 (OS 55, 160).
-[^29]: LS 700.1.
-[^30]: LS 722.1.
-[^31]: LS 921.1.
-[^32]: LS 910.1.
-[^33]: Aufgehoben durch Strassengesetz vom 27. September 1981 (OS 48, 273). In Kraft seit 1. Januar 1983 (OS 48, 618).
-[^34]: SR 921.0; 921.01.
-[^35]: LS 862.1.
-[^36]: Fassung gemäss Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In Kraft seit 1. Januar 1993 (OS 52, 255).
-[^37]: Fassung gemäss G vom 8. Juni 1997 (OS 54, 193). In Kraft seit 1. Januar 1999.
-[^38]: LS 631.1.
-[^39]: Eingefügt durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
-[^40]: Vgl. Art. 7–10 des BG über die Schuldbetreibung gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen Rechts vom 4. Dezember 1947 (SR 282.11).
-[^41]: Eingefügt durch G vom 20. Februar 1994 (OS 52, 817). In Kraft seit 1. November 1994 (OS 52, 819).
-[^42]: Sicherheitsdirektion (LS 954.3).
-[^43]: Fassung gemäss G vom 26. April 2004 (OS 59, 236; ABl 2003, 2254). In Kraft seit 1. Juni 2005 (OS 60, 159).
-[^44]: LS 954.2.
-[^45]: SR 221.214.1.
-[^46]: Eingefügt durch G vom 26. April 2004 (OS 59, 236; ABl 2003, 2254). In Kraft seit 1. Juni 2005 (OS 60, 159).
-[^47]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
-[^48]: LS 252.
-[^49]: LS 254.
-[^50]: Aufgehoben durch G vom 29. April 2002 (OS 58, 95; ABl 2001, 1838). In Kraft seit 1. Januar 2004 (OS 58, 259).
-[^51]: Aufgehoben durch G vom 24. September 1995 (OS 53, 271). In Kraft seit 1. Januar 1996 (OS 53, 301).
-[^52]: LS 242.2.
-[^53]: Vgl. V über die Beglaubigungen durch die Gemeindeammänner (LS 131.3).
-[^54]: Vgl. Kantonale Grundbuchverordnung (LS 252).
-[^55]: Ursprünglich Absatz 3.
-[^56]: Vgl. § 44 der Kantonalen Grundbuchverordnung vom 26. März 1958 (LS 252).
-[^57]: LS 231.1.
-[^58]: Volkswirtschaftsdirektion (LS 954.2).
-[^59]: Vgl. RRB über die Geschäftsverteilung unter den Direktionen (LS 172.11).
-[^60]: Vgl. § 196 a der Zivilprozessordnung vom 13. Juni 1976 (LS 271).
-[^61]: § 57 gegenstandslos durch das IPRG vom 18. Dezember 1987. In Kraft seit 1. Januar 1989 (SR 291).
-[^62]: Eingefügt durch RRB vom 9. September 1987 (OS 50, 210). In Kraft seit 1. Januar 1988.
-[^63]: Aufgehoben durch V Personen- und Familienrecht vom 17. März 1993 (OS 52, 410).
-[^64]: Eingefügt durch V Personen- und Familienrecht vom 17. März 1993 (OS 52, 410).
-[^65]: Fassung gemäss V Personen- und Familienrecht vom 17. März 1993 (OS 52, 410).
-[^66]: Fassung gemäss G vom 8. Dezember 1991 (OS 52, 53). In Kraft seit 1. November 1993 (OS 52, 477).
-[^67]: Eingefügt durch G über das Sozialversicherungsgericht vom 7. März 1993 (OS 52, 420). In Kraft seit 1. November 1993 (OS 52, 554).
-[^68]: Fassung gemäss G über das Sozialversicherungsgericht vom 7. März 1993 (OS 52, 420). In Kraft seit 1. November 1993 (OS 52, 554).
-[^69]: Heute 30 Tage gemäss Verwaltungsrechtspflegegesetz in der Fassung vom 8. Juni 1997 (OS 54, 268).
-[^70]: Fassung gemäss G vom 15. März 1998 (OS 54, 517). In Kraft seit 1. August 1998 (OS 54, 624).
+[^18]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^19]: SR 311.0.
+[^20]: LS 232.2.
+[^21]: Vgl. G betreffend die Ordnungsstrafen vom 30. Oktober 1866 (LS 312) und § 328 der Strafprozessordnung vom 4. Mai 1919 (LS 321).
+[^22]: Fassung gemäss G vom 12. März 1995 (OS 53, 167). In Kraft seit 1. Januar 1996 (OS 53, 170).
+[^23]: Eingefügt durch G vom 12. März 1995 (OS 53, 167). In Kraft seit 1. Januar 1996 (OS 53, 170).
+[^24]: Vgl. § 215 Ziff. 18 der Zivilprozessordnung vom 13. Juni 1976 (LS 271).
+[^25]: Vgl. § 215 Ziff. 2 und § 217 der Zivilprozessordnung vom 13. Juni 1976 (LS 271).
+[^26]: Vgl. Art. 102 des Landwirtschaftsgesetzes vom 29. April 1998 (SR 910.1).
+[^27]: LS 724.11.
+[^28]: LS 781.
+[^29]: Fassung gemäss G vom 7. Juni 1998 (OS 54, 658). In Kraft seit 1. April 1999 (OS 55, 160).
+[^30]: LS 700.1.
+[^31]: LS 722.1.
+[^32]: LS 921.1.
+[^33]: LS 910.1.
+[^34]: Aufgehoben durch Strassengesetz vom 27. September 1981 (OS 48, 273). In Kraft seit 1. Januar 1983 (OS 48, 618).
+[^35]: SR 921.0; 921.01.
+[^36]: LS 862.1.
+[^37]: Fassung gemäss Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In Kraft seit 1. Januar 1993 (OS 52, 255).
+[^38]: Fassung gemäss G vom 8. Juni 1997 (OS 54, 193). In Kraft seit 1. Januar 1999.
+[^39]: LS 631.1.
+[^40]: Eingefügt durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
+[^41]: Vgl. Art. 7–10 des BG über die Schuldbetreibung gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen Rechts vom 4. Dezember 1947 (SR 282.11).
+[^42]: Eingefügt durch G vom 20. Februar 1994 (OS 52, 817). In Kraft seit 1. November 1994 (OS 52, 819).
+[^43]: Sicherheitsdirektion (LS 954.3).
+[^44]: Fassung gemäss G vom 26. April 2004 (OS 59, 236; ABl 2003, 2254). In Kraft seit 1. Juni 2005 (OS 60, 159).
+[^45]: LS 954.2.
+[^46]: SR 221.214.1.
+[^47]: Eingefügt durch G vom 26. April 2004 (OS 59, 236; ABl 2003, 2254). In Kraft seit 1. Juni 2005 (OS 60, 159).
+[^48]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
+[^49]: LS 252.
+[^50]: LS 254.
+[^51]: Aufgehoben durch G vom 29. April 2002 (OS 58, 95; ABl 2001, 1838). In Kraft seit 1. Januar 2004 (OS 58, 259).
+[^52]: Aufgehoben durch G vom 24. September 1995 (OS 53, 271). In Kraft seit 1. Januar 1996 (OS 53, 301).
+[^53]: LS 242.2.
+[^54]: Vgl. V über die Beglaubigungen durch die Gemeindeammänner (LS 131.3).
+[^55]: Vgl. Kantonale Grundbuchverordnung (LS 252).
+[^56]: Ursprünglich Absatz 3.
+[^57]: Vgl. § 44 der Kantonalen Grundbuchverordnung vom 26. März 1958 (LS 252).
+[^58]: LS 231.1.
+[^59]: Volkswirtschaftsdirektion (LS 954.2).
+[^60]: Vgl. RRB über die Geschäftsverteilung unter den Direktionen (LS 172.11).
+[^61]: Vgl. § 196 a der Zivilprozessordnung vom 13. Juni 1976 (LS 271).
+[^62]: § 57 gegenstandslos durch das IPRG vom 18. Dezember 1987. In Kraft seit 1. Januar 1989 (SR 291).
+[^63]: Eingefügt durch RRB vom 9. September 1987 (OS 50, 210). In Kraft seit 1. Januar 1988.
+[^64]: Aufgehoben durch V Personen- und Familienrecht vom 17. März 1993 (OS 52, 410).
+[^65]: Eingefügt durch V Personen- und Familienrecht vom 17. März 1993 (OS 52, 410).
+[^66]: Fassung gemäss V Personen- und Familienrecht vom 17. März 1993 (OS 52, 410).
+[^67]: Fassung gemäss G vom 8. Dezember 1991 (OS 52, 53). In Kraft seit 1. November 1993 (OS 52, 477).
+[^68]: Eingefügt durch G über das Sozialversicherungsgericht vom 7. März 1993 (OS 52, 420). In Kraft seit 1. November 1993 (OS 52, 554).
+[^69]: Fassung gemäss G über das Sozialversicherungsgericht vom 7. März 1993 (OS 52, 420). In Kraft seit 1. November 1993 (OS 52, 554).
+[^70]: Heute 30 Tage gemäss Verwaltungsrechtspflegegesetz in der Fassung vom 8. Juni 1997 (OS 54, 268).
+[^71]: Fassung gemäss G vom 15. März 1998 (OS 54, 517). In Kraft seit 1. August 1998 (OS 54, 624).
