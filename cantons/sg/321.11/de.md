@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "321.11"
 title: "Verordnung über die medizinische und betriebliche Organisation der kantonalen Spitäler, psychiatrischen Kliniken und des Zentrums für Labormedizin"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/70148/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/70150/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13846"
 format: "pdf"
 ---
@@ -594,10 +594,12 @@ Art. 77.
 Ein probeweise entlassener Patient kann innert Monatsfrist ohne
 Formalitäten wieder aufgenommen werden.
 Obduktion und Verpflanzung von Organen Verstorbener
-Art. 78.
-1 Als nächste Angehörige des Patienten im Sinn von Art. 34 und 35 des
-Gesundheitsgesetzes48 gelten:
-a) sein Ehegatte, der im gleichen Haushalt lebte;
+Art. 78.48
+1
+Als nächste Angehörige des Patienten im Sinn von Art. 34 und 35 des
+Gesundheitsgesetzes gelten:
+a) sein Ehegatte, der im gleichen Haushalt lebte. Eingetragene Partnerinnen
+und Partner 49 sind Ehegatten gleichgestellt;
 b) die urteilsfähigen, wenigstens 18 Jahre alten Nachkommen, die mit ihm in
 einem Haushalt lebten.
 2 Sind keine der in Abs. 1 genannten Angehörigen vorhanden, so gelten als
@@ -609,38 +611,39 @@ nächste Angehörige:
 IV. Personal
 Anstellungsbedingungen
 Art. 79.
-1 Die Anstellungsbedingungen richten sich nach der Gesetzgebung über den
-Staatsdienst49, 50soweit diese Verordnung nichts anderes bestimmt.
+1
+Die Anstellungsbedingungen richten sich nach der Gesetzgebung über den
+Staatsdienst50, 51soweit diese Verordnung nichts anderes bestimmt.
 Besondere Vorschriften
 a) für Chefärzte, Institutsleiter, Co-Chefärzte, leitende Ärzte und médecins
 adjoints
 aa) Anstellungsbedingungen
 Art. 80.
-1
-Die Anstellungsbedingungen der Chefärzte, der Institutsleiter, der CoChefärzte, der leitenden Ärzte und der médecins adjoints werden ergänzend
-zur Gesetzgebung über den Staatsdienst51, 52 vertraglich geregelt.
+1 Die Anstellungsbedingungen der Chefärzte, der Institutsleiter, der CoChefärzte, der leitenden Ärzte und der médecins adjoints werden ergänzend
+zur Gesetzgebung über den Staatsdienst52, 53 vertraglich geregelt.
 2 Der Anstellungsvertrag regelt insbesondere Aufgaben und Zuständigkeiten
 sowie die Besoldung und das Honorarrecht.
-3
-Die Chefärzte, die Institutsleiter, die Co-Chefärzte und die leitenden Ärzte
+3 Die Chefärzte, die Institutsleiter, die Co-Chefärzte und die leitenden Ärzte
 gelten für ihre Tätigkeit im Spital, in der psychiatrischen Klinik oder im
-Institut als öffentlich-rechtlich Angestellte53. Ausgenommen bleibt die private
+Institut als öffentlich-rechtlich Angestellte54. Ausgenommen bleibt die private
 Sprechstunden- oder Gutachtertätigkeit.
 bb) private Sprechstunden- oder Gutachtertätigkeit der Chefärzte, der CoChefärzte und der leitenden Ärzte
 Art. 81.
-1 Die vollamtlich angestellten Chefärzte, Co-Chefärzte und leitenden Ärzte
+1
+Die vollamtlich angestellten Chefärzte, Co-Chefärzte und leitenden Ärzte
 sind berechtigt, am Spital oder an der Klinik eine private Sprechstunden- oder
 Gutachtertätigkeit auszuüben.
-2 Sie haben das Spital oder die Klinik für die Inanspruchnahme von
+2
+Sie haben das Spital oder die Klinik für die Inanspruchnahme von
 Räumlichkeiten, Einrichtungen und Personal sowie für verbrauchtes Material
 mit 36 Prozent der Einnahmen zu entschädigen. Nichtärztliche
 Aufwendungen des Spitals, die durch bestehende Tarifpositionen abgegolten
 werden, wie Röntgenbilder und Laboruntersuchungen, sind vollumfänglich
-vom Spital zu vereinnahmen.54
+vom Spital zu vereinnahmen.55
 3 Sie sind verpflichtet, über den Ablauf der Sprechstunden, die erbrachten
-Leistungen und den Aufwand Buch zu führen. Die Abrechnung erfolgt über
 
-die Verwaltung. 55
+Leistungen und den Aufwand Buch zu führen. Die Abrechnung erfolgt über
+die Verwaltung. 56
 4 Anstellungsverträge und Weisungen der Aufsichtsbehörden enthalten die
 näheren Vorschriften, insbesondere über den Umfang der Sprechstunden- oder
 Gutachtertätigkeit.
@@ -659,7 +662,8 @@ Oberarzt- und Assistenzarzttätigkeit sollen zusammen längstens zehn Jahre
 dauern. Der Regierungsrat kann abweichende Regelungen treffen.
 e) für wissenschaftliche Mitarbeiter und Praktikanten
 Art. 84.
-1 Der Chefarzt oder der Institutsleiter kann wissenschaftliche Mitarbeiter oder
+1
+Der Chefarzt oder der Institutsleiter kann wissenschaftliche Mitarbeiter oder
 Praktikanten anstellen, soweit der Betrieb es erlaubt. An- und Abmeldung
 erfolgen über die Verwaltung.
 2 Den wissenschaftlichen Mitarbeitern und den Praktikanten stehen keine
@@ -669,8 +673,7 @@ Institut zu.
 Gesundheitsdepartementes.
 Auswärtige Verpflichtungen
 Art. 85.
-1
-Einer Bewilligung des Gesundheitsdepartementes bedürfen:
+1 Einer Bewilligung des Gesundheitsdepartementes bedürfen:
 a) Auslandaufenthalte sowie die Teilnahme an Kongressen und Tagungen im
 Inland während der Arbeitszeit, wenn die Abwesenheit mehr als 72
 Stunden beträgt;
@@ -678,49 +681,51 @@ b) die regelmässige konsiliarische Tätigkeit an anderen Spitälern, Kliniken
 und Instituten;
 c) Lehrverpflichtungen an ausserkantonalen und ausländischen Universitäten
 oder Schulen.
-2
-Das Gesundheitsdepartement kann die Zuständigkeit zur Bewilligung von
+2 Das Gesundheitsdepartement kann die Zuständigkeit zur Bewilligung von
 Auslandaufenthalten sowie der Teilnahme an Kongressen und Tagungen im
 Inland teilweise der Spital- oder der Klinikleitung übertragen.
-3
-Die leitenden Organe holen die Bewilligungen für das ihnen unterstellte
+3 Die leitenden Organe holen die Bewilligungen für das ihnen unterstellte
 Personal ein.
-4 Abweichende Bestimmungen in den Anstellungsverträgen von Chefärzten,
+4
+Abweichende Bestimmungen in den Anstellungsverträgen von Chefärzten,
 Institutsleitern, Co-Chefärzten und leitenden Ärzten bleiben vorbehalten.
 Klinikpools
-Art. 85bis.56
-1 Zur Regelung der Inkonvenienzen, der Fortbildung, der wissenschaftlichen
+Art. 85bis.57
+1
+Zur Regelung der Inkonvenienzen, der Fortbildung, der wissenschaftlichen
 Tätigkeit und der Finanzierung klinikinterner Veranstaltungen werden
 Klinikpools geführt.
-2 In die Klinikpools fliessen 34 Prozent der Einnahmen aus der ärztlichen
-Behandlung ambulanter Patienten57 sowie 58 Prozent der Einnahmen aus der
+2
+In die Klinikpools fliessen 34 Prozent der Einnahmen aus der ärztlichen
+Behandlung ambulanter Patienten58 sowie 58 Prozent der Einnahmen aus der
 Erstattung von Zeugnissen , Berichten und Gutachten. Ausgenommen sind
-die Einnahmen aus privater Sprechstunden- und Gutachtertätigkeit58.
+die Einnahmen aus privater Sprechstunden- und Gutachtertätigkeit59.
 
 V. Schlussbestimmungen
 Änderung bisherigen Rechts
 Art. 86.
 Die Vollzugsverordnung zur Gesetzgebung über den Verkehr mit
-Lebensmitteln und Gebrauchsgegenständen vom 8. November 195559 wird
+Lebensmitteln und Gebrauchsgegenständen vom 8. November 195560 wird
 wie folgt geändert:
 
 Art. 2 Abs. 2 und 3 werden aufgehoben.
 Art. 12 Abs. 2 zweiter Satz.
 1 Die Ernennung von Oberexperten und die Anerkennung eines
-vom Einsprecher vorgeschlagenen Oberexperten stehen dem
 
+vom Einsprecher vorgeschlagenen Oberexperten stehen dem
 Gesundheitsdepartement zu.
 
 Aufhebung bisherigen Rechts
 Art. 87.
-1 Es werden aufgehoben:
+1
+Es werden aufgehoben:
 a) die Verordnung über die Organisation der kantonalen Krankenanstalten
-und Psychiatrischen Kliniken vom 29. August 195560;
+und Psychiatrischen Kliniken vom 29. August 195561;
 b) der Regierungsratsbeschluss über die Umbenennung des
 Bakteriologischen Instituts in Institut für medizinische Mikrobiologie vom
-14. November 1972 61;
+14. November 1972 62;
 c) der Regierungsratsbeschluss über die Umbenennung der staatlichen Heilund Pflegeanstalten St.Pirminsberg und Wil in kantonale Psychiatrische
-Kliniken vom 13. September 196662.
+Kliniken vom 13. September 196663.
 Vollzugsbeginn
 Art. 88.
 1 Diese Verordnung wird ab 1. September 1980 angewendet.
@@ -734,11 +739,14 @@ Nachtrag vom 29. Mai 1996, nGS 31-118; III. Nachtrag vom 2. Dezember
 1996, nGS 32-7; IV. Nachtrag vom 23. Juni 1998, nGS 33-69; Nachtrag zur
 V über den Betrieb privater Einrichtungen der Gesundheitspflege vom 2.
 März 1999, nGS 34-27 (sGS 325.11); V. Nachtrag vom 22. Dezember 1998,
-nGS 34-47; VI. Nachtrag vom 17. Dezember 2002, nGS 38-7. Hinweis: Die
-Spitalorganisationsverordnung gilt im Rahmen des Modellversuchs mit dem
-Globalkreditsystem für das Kantonsspital St.Gallen sowie die kantonalen
-Spitäler Rorschach und Walenstadt nur insoweit, als nicht der RRB zum GRB
-über das Globalkreditsystem im Spitalbereich besondere Regelungen trifft.
+nGS 34-47; VI. Nachtrag vom 17. Dezember 2002, nGS 38-7; Abschnitt II
+des XIII. Nachtrags zur V zum EG zur Bundesgesetzgebung über die
+Krankenversicherung vom 12. Dezember 2006, nGS 42-11 (sGS 331.111).
+Hinweis: Die Spitalorganisationsverordnung gilt im Rahmen des
+Modellversuchs mit dem Globalkreditsystem für das Kantonsspital St.Gallen
+sowie die kantonalen Spitäler Rorschach und Walenstadt nur insoweit, als
+nicht der RRB zum GRB über das Globalkreditsystem im Spitalbereich
+besondere Regelungen trifft.
 2 sGS 311.1.
 3 Fassung gemäss VI. Nachtrag.
 4 G über die Spitalverbunde, sGS 320.2.
@@ -773,11 +781,11 @@ Gemeindespitäler.
 32 Aufgehoben durch VI. Nachtrag.
 33 Aufgehoben durch VI. Nachtrag.
 34 Aufgehoben durch VI. Nachtrag.
+
 35 Aufgehoben durch VI. Nachtrag.
 36 Aufgehoben durch VI. Nachtrag.
 37 Abs. 2 aufgehoben durch III. Nachtrag.
 38 Fassung gemäss III. Nachtrag.
-
 39 Fassung gemäss Nachtrag.
 40 sGS 311.1.
 41 Vereinbarung über die Aufnahme von Patienten aus dem Fürstentum
@@ -794,18 +802,20 @@ Pflegeanstalten St.Pirminsberg und Wil, sGS 322.51.
 SR 311.0.
 47 Art. 397a ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
 1907, SR 210.
-48 sGS 311.1.
-49 StVG, sGS 140.1; BesV, sGS 143.2; VStD, sGS 143.20.
-50 Fassung gemäss V. Nachtrag.
-51 StVG, sGS 140.1; BesV, sGS 143.2; VStD, sGS 143.20.
-52 Fassung gemäss V. Nachtrag.
+48 Geändert durch XIII. Nachtrag zur V zum EG zur Bundesgesetzgebung
+über die Krankenversicherung.
+49 Eidg Partnerschaftsgesetz vom 18. Juni 2004, SR 211.231.
+50 StVG, sGS 140.1; BesV, sGS 143.2; VStD, sGS 143.20.
+51 Fassung gemäss V. Nachtrag.
+52 StVG, sGS 140.1; BesV, sGS 143.2; VStD, sGS 143.20.
 53 Fassung gemäss V. Nachtrag.
 54 Fassung gemäss V. Nachtrag.
 55 Fassung gemäss V. Nachtrag.
-56 Eingefügt durch V. Nachtrag.
-57 Art. 7 Abs. 2 der TaxO, sGS 321.61.
-58 Art. 81 dieser V.
-59 sGS 315.1.
-60 bGS 2, 119; nGS 2, 372 (sGS 321.11).
-61 nGS 8, 260 (sGS 321.111).
-62 nGS 4, 277 (sGS 322.111).
+56 Fassung gemäss V. Nachtrag.
+57 Eingefügt durch V. Nachtrag.
+58 Art. 7 Abs. 2 der TaxO, sGS 321.61.
+59 Art. 81 dieser V.
+60 sGS 315.1.
+61 bGS 2, 119; nGS 2, 372 (sGS 321.11).
+62 nGS 8, 260 (sGS 321.111).
+63 nGS 4, 277 (sGS 322.111).
