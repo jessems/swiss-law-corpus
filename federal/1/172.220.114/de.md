@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/487"
 title: "Personalverordnung des Bundesgerichts vom 27. August 2001 (PVBger)"
 short: "PVBger"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-487-20040701-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-487-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Personalverordnung des Bundesgerichts
 172.220.114
 
 (PVBger)
-vom 27. August 2001 (Stand am 29. Juni 2004)
+vom 27. August 2001 (Stand am 27. Dezember 2006)
 
 Das Schweizerische Bundesgericht,
 gestützt auf Artikel 37 Absatz 2 des Bundespersonalgesetzes vom
@@ -24,25 +24,20 @@ verordnet:
 
 1. Abschnitt: Allgemeines
 Art. 1
-
 (Art. 2 BPG)
-
-1 Diese Verordnung regelt die Arbeitsverhältnisse des Personals2 des Bundesgerichts
-
-und der Verwaltungseinheiten, für die das Bundesgericht administrativ zuständig ist.
-Sie wird durch Weisungen und Richtlinien ergänzt.
-2 Die Bundespersonalverordnung vom 3. Juli 20013 (Bundespersonalverordnung)
+1 Diese Verordnung regelt die Arbeitsverhältnisse des Personals2 des Bundesgerichts. Sie wird durch Weisungen und Richtlinien ergänzt.3
+2 Die Bundespersonalverordnung vom 3. Juli 20014 (Bundespersonalverordnung)
 findet Anwendung, soweit auf sie verwiesen wird.
 3 Diese Verordnung gilt nicht für:
 
 a.
 
-das dem Obligationenrecht4 (OR) unterstellte Personal (Art. 6 Abs. 5 und 6
+das dem Obligationenrecht5 (OR) unterstellte Personal (Art. 6 Abs. 5 und 6
 BPG);
 
 b.
 
-die Lehrlinge, die dem Bundesgesetz vom 19. April 19785 über die Berufsausbildung unterstehen.
+die Lehrlinge, die dem Bundesgesetz vom 19. April 19786 über die Berufsausbildung unterstehen.
 
 2. Abschnitt: Personalpolitik
 Art. 2
@@ -53,22 +48,24 @@ Personalförderung und Ausbildung
 1 Die Personal- und Kaderförderung zielt darauf ab, die Kompetenzen aller Ange-
 
 stellten zu erweitern und zu vertiefen und die berufliche Mobilität sicherzustellen.
-Die Angestellten sollen befähigt werden, die notwendigen Veränderungen mitzugestalten und mitzutragen.
 AS 2001 3258
 1
 SR 172.220.1
 2
-Die in dieser V verwendeten Amtsbezeichnungen gelten gleichermassen für Personen
-weiblichen und männlichen Geschlechts.
+Die in dieser Verordnung verwendeten Amtsbezeichnungen gelten gleichermassen für
+Personen weiblichen und männlichen Geschlechts.
 3
-SR 172.220.111.3
+Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
 4
-SR 220
+SR 172.220.111.3
 5
+SR 220
+6
 [AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
 1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Anhang Ziff. 1 und Art. 25
-Abs. 2, 1998 1822 Art. 2, 1999 2374 Ziff. I 2. AS 2003 4557 Anhang Ziff. I 1]. Siehe
-heute: das BG vom 13. Dez. 2002 (SR 412.10).
+Abs. 2, 1998 1822 Art. 2, 1999 2374 Ziff. I 2. AS 2003 4557 Anhang Ziff. I 1].
+Siehe heute: das BG vom 13. Dez. 2002 (SR 412.10).
 
 1
 
@@ -76,6 +73,7 @@ heute: das BG vom 13. Dez. 2002 (SR 412.10).
 
 Bundespersonal
 
+Die Angestellten sollen befähigt werden, die notwendigen Veränderungen mitzugestalten und mitzutragen.
 2 Die Angestellten sind verpflichtet, sich ihren Fähigkeiten und den Anforderungen
 
 entsprechend auszubilden und sich auf Veränderungen einzustellen.
@@ -86,11 +84,11 @@ durch den Arbeitgeber getragen.
 
 ganz oder teilweise zu tragen und die hiefür benötigte Zeit ganz oder teilweise zu
 übernehmen, wenn die Ausbildung in ihrem Interesse erfolgt.
-5 Vom Arbeitgeber getragene Ausbildungskosten können von den Angestellten zu-
+5 Vom
 
-rückgefordert werden, wenn das Arbeitsverhältnis durch die Angestellten innerhalb
-von vier Jahren seit Abschluss der Ausbildung aufgelöst und kein Arbeitsverhältnis
-beim Bund weitergeführt wird.
+Arbeitgeber getragene Ausbildungskosten können von den Angestellten
+zurückgefordert werden, wenn das Arbeitsverhältnis durch die Angestellten innerhalb von vier Jahren seit Abschluss der Ausbildung aufgelöst und kein Arbeitsverhältnis beim Bund weitergeführt wird.
+
 6 Das Generalsekretariat bietet Ausbildungsveranstaltungen an. Für die Gerichts-
 
 schreiber wird unter deren Mitwirkung ein besonderes Weiterbildungsprogramm
@@ -103,12 +101,12 @@ Gleichstellung von Frau und Mann, Schutz der Persönlichkeit
 1 Die Angestellten dürfen auf Grund ihres Geschlechts oder ihrer Lebensform weder
 
 bevorzugt noch benachteiligt werden.
-2 Die Vorgesetzten schützen die Würde von Frau und Mann am Arbeitsplatz und er-
+2 Die Vorgesetzten schützen die Würde von Frau und Mann am Arbeitsplatz und
 
-greifen alle notwendigen Massnahmen gegen sexuelle oder andere persönlichkeitsverletzende Belästigungen.
+ergreifen alle notwendigen Massnahmen gegen sexuelle oder andere persönlichkeitsverletzende Belästigungen.
 3 Der Personaldienst sorgt für die angemessene Information des Personals über das
 
-Gleichstellungsgesetz vom 24. März 19956. Anlaufstelle für Gleichstellungsprobleme ist der Personaldienst.
+Gleichstellungsgesetz vom 24. März 19957. Anlaufstelle für Gleichstellungsprobleme ist der Personaldienst.
 Art. 4
 
 Ärztlicher Dienst
@@ -127,7 +125,7 @@ gestaltet werden, dass das Personal Verantwortung in Familie und Gesellschaft
 wahrnehmen kann.
 2 Das Bundesgericht bietet Teilzeit-Arbeitsstellen an.
 
-6
+7
 
 2
 
@@ -157,7 +155,8 @@ Zweck
 
 1 Das Mitarbeitergespräch dient der Personalförderung, der Vermittlung von Aner-
 
-kennung und Kritik und der Überprüfung der Arbeitssituation. Die Vorgesetzten erhalten in diesem Gespräch von den Mitarbeitenden Rückmeldungen über das Führungsverhalten.
+kennung und Kritik und der Überprüfung der Arbeitssituation. Die Vorgesetzten
+erhalten in diesem Gespräch von den Mitarbeitenden Rückmeldungen über das Führungsverhalten.
 2 Die Personalbeurteilung bildet die Grundlage für die Lohnentwicklung auf Grund
 
 der vereinbarten Ziele bezüglich Leistung und Verhalten.
@@ -174,27 +173,34 @@ nalbeurteilung mit ihren Mitarbeitenden vor.
 Mitarbeitergespräch, die Personalbeurteilung und die Entlöhnung massgebend sind.
 3 Das Generalsekretariat entwickelt die entsprechenden Instrumente.
 
-Art. 9
+Art. 98
 
 Beurteilungsstufen
 (Art. 4 Abs. 3 BPG)
 
-Die Personalbeurteilung enthält die folgenden vier Beurteilungsstufen:
+Die Leistungen des Personals werden mit folgenden fünf Stufen beurteilt:
+A++:
 A+:
-
-Hervorragend.
-
 A:
-
-Gut.
-
 B:
-
-Genügend.
-
 C:
 
-Ungenügend.
+8
+
+Hervorragend:
+Sehr gut:
+Gut:
+Genügend:
+Ungenügend:
+
+Übertrifft die Anforderungen in hohem Masse;
+Übertrifft die Anforderungen deutlich;
+Entspricht den Anforderungen voll und ganz;
+Entspricht den Anforderungen;
+Entspricht den Anforderungen nicht.
+
+Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
 
 3
 
@@ -295,7 +301,8 @@ Pikettdienst.
 
 3 Änderungen des Arbeitsbereichs und Arbeitsorts können durch den Arbeitgeber
 
-ohne Kündigung des Arbeitsvertrages vorgenommen werden, wenn sie dienstlich erforderlich und zumutbar sind. Der Arbeitsvertrag muss ebenfalls nicht gekündigt
+ohne Kündigung des Arbeitsvertrages vorgenommen werden, wenn sie dienstlich
+erforderlich und zumutbar sind. Der Arbeitsvertrag muss ebenfalls nicht gekündigt
 werden, wenn im Zusammenhang mit einer Reorganisation die organisatorische Eingliederung ändert.
 Art. 14
 
@@ -338,13 +345,14 @@ bisherigen Arbeitsvertrag beim Bundesgericht kündigen.
 gelten die Kündigungsfristen nach Artikel 12 Absätze 2 und 3 BPG.
 3 Folgt auf den bisherigen Arbeitsvertrag unterbruchslos ein neuer Arbeitsvertrag, so
 
-finden die Schutzbestimmungen nach Artikel 336c OR7 auch während der Dauer der
+finden die Schutzbestimmungen nach Artikel 336c OR9 auch während der Dauer der
 vereinbarten Probezeit Anwendung.
 4 Für die Dauer eines befristeten Übertritts in eine Verwaltungseinheit des Bundes
 
-muss der Arbeitsvertrag nicht gekündigt werden. Die Beteiligten vereinbaren gemeinsam die Bedingungen des befristeten Übertritts.
+muss der Arbeitsvertrag nicht gekündigt werden. Die Beteiligten vereinbaren
+gemeinsam die Bedingungen des befristeten Übertritts.
 
-7
+9
 
 SR 220
 
@@ -451,7 +459,7 @@ Art. 22
 Lohnklassen
 (Art. 15 BPG)
 
-Der Lohn wird im Rahmen der Lohnklassen gemäss Artikel 36 Bundespersonalverordnung vom 3. Juli 20018 (Beurteilungsstufe A) festgesetzt.
+Der Lohn wird im Rahmen der Lohnklassen gemäss Artikel 36 Bundespersonalverordnung vom 3. Juli 200110 (Beurteilungsstufe A) festgesetzt.
 Art. 23
 
 Anfangslohn
@@ -474,18 +482,20 @@ die Zulagen dem Beschäftigungsgrad.
 2 Bei unregelmässigem Einsatz können mit den Angestellten Tages-, Durchschnitts-
 
 oder Stundenlöhne vereinbart werden.
-Art. 25
+Art. 2511
 
 Lohnentwicklung
 (Art. 15 BPG)
 
-1 Berechnungsgrundlage für die Lohnentwicklung auf Grund von Leistung und Er-
+1 Berechnungsgrundlage für die Lohnentwicklung aufgrund von Leistung und Erfah-
 
-fahrung ist der Höchstbetrag der Lohnklasse.
-
-8
+rung ist der Höchstbetrag der Lohnklasse.
+10
+11
 
 SR 172.220.111.3
+Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
 
 7
 
@@ -493,16 +503,70 @@ SR 172.220.111.3
 
 Bundespersonal
 
-2 Bei Leistungen der Beurteilungsstufe A+ wird der Lohn jährlich um 4 % bis 6 %
+2 Bis
 
-erhöht, bis der Höchstbetrag der Lohnklasse erreicht ist.
-3 Bei Leistungen der Beurteilungsstufe A wird der Lohn jährlich um 2 % bis 4 % er-
+zum Maximalbetrag der Lohnklasse 26 wird der Lohn jährlich wie folgt
+erhöht:
+a.
 
-höht, bis der Höchstbetrag der Lohnklasse erreicht ist.
-4 Bei Leistungen der Beurteilungsstufe B wird der Lohn jährlich um 0 % bis 2 % er-
+ein halbes Prozent bei genügenden Leistungen;
 
-höht, bis der Höchstbetrag der Lohnklasse erreicht ist.
-5 Bei Leistungen der Beurteilungsstufe C wird keine Lohnerhöhung gewährt.
+b.
+
+drei Prozent bei guten Leistungen;
+
+c.
+
+vier Prozent bei sehr guten Leistungen;
+
+d.
+
+sechs Prozent bei hervorragenden Leistungen.
+
+3 Über dem Maximum der Lohnklasse 26 wird der Lohn jährlich bis zum Maximal-
+
+betrag der Lohnklasse 29 wie folgt erhöht:
+a.
+
+zweieinhalb Prozent bei guten Leistungen;
+
+b.
+
+drei Prozent bei sehr guten Leistungen;
+
+c.
+
+vier Prozent bei hervorragenden Leistungen.
+
+4 Über dem Maximum der Lohnklasse 29 wird der Lohn jährlich bis zum Maximal-
+
+betrag der Lohnklasse 31 wie folgt erhöht:
+a.
+
+eineinhalb Prozent bei guten Leistungen;
+
+b.
+
+zwei Prozent bei sehr guten Leistungen;
+
+c.
+
+drei Prozent bei hervorragenden Leistungen.
+
+5 Über dem Maximum der Lohnklasse 31 wird der Lohn jährlich wie folgt erhöht:
+
+a.
+
+ein Prozent bei guten Leistungen;
+
+b.
+
+zwei Prozent bei sehr guten Leistungen;
+
+c.
+
+drei Prozent bei hervorragenden Leistungen.
+
 6 Reichen die bewilligten Mittel nicht aus, so werden die vorgesehenen Lohnerhö-
 
 hungen entsprechend gekürzt.
@@ -523,7 +587,14 @@ Höchstbetrag der Lohnklasse nicht mehr übersteigt, die auf Grund der Funktions
 3 Liegt der Lohn im Vergleich zu den anderen Löhnen zu tief, kann er angehoben
 
 werden. Dabei darf der Höchstbetrag der massgeblichen Lohnklasse nicht überschritten werden.
+
+8
+
+Personalverordnung des Bundesgerichts
+
 Art. 27
+
+172.220.114
 
 Auszahlung
 (Art. 15 BPG)
@@ -546,19 +617,13 @@ für das Personal der allgemeinen Bundesverwaltung beschliesst.
 2 Bei Ausrichtung eines Teuerungsausgleichs werden der Lohn, der Ortszuschlag
 
 und die Betreuungszulagen entsprechend angepasst.
-
-8
-
-Personalverordnung des Bundesgerichts
-
 Art. 30
-
-172.220.114
 
 Vergütungen
 (Art. 15 BPG)
 
-Vergütungen können ausgerichtet werden für:
+1 Vergütungen können ausgerichtet werden für:
+
 a.
 
 angeordnete Sonntags- und Nachtarbeit;
@@ -566,6 +631,8 @@ angeordnete Sonntags- und Nachtarbeit;
 b.
 
 Pikettdienst.
+
+2 Die Grundsätze des EFD werden sinngemäss angewendet.12
 
 Art. 31
 
@@ -577,9 +644,30 @@ Besondere Massnahmen
 nahmen getroffen, eine weniger anforderungsreiche Stelle zugewiesen oder andere
 geeignete Massnahmen ergriffen. Sozialen Härtefällen ist angemessen Rechnung zu
 tragen.
-2 Führen die Massnahmen nicht zu besseren Leistungen, wird das Arbeitsverhältnis
+2 Wenn die Gesamtbeurteilung ungenügend ist, wird der Lohn in den Lohnklassen
 
-gekündigt.
+29 und höher gekürzt. Die Kürzung beträgt im ersten Jahr ein Prozent und ab dem
+zweiten Jahr zwei Prozent.13
+3 Führen die Massnahmen nicht zu besseren Leistungen, wird das Arbeitsverhältnis
+
+gekündigt.14
+
+12
+13
+14
+
+Eingefügt durch Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+Eingefügt durch Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+
+9
+
+172.220.114
+
+Bundespersonal
 
 7. Abschnitt: Besondere Lohnbestandteile
 Art. 32
@@ -593,7 +681,8 @@ dauerhafte Höhereinreihung rechtfertigen, kann eine Funktionszulage ausgerichte
 werden.
 2 Die Funktionszulage entspricht höchstens dem Unterschied zwischen dem Höchst-
 
-betrag gemäss Arbeitsvertrag und dem Höchstbetrag der Lohnklasse der höher bewerteten Funktion.
+betrag gemäss Arbeitsvertrag und dem Höchstbetrag der Lohnklasse der höher
+bewerteten Funktion.
 3 Die Berechnungsgrundsätze des EFD werden sinngemäss angewendet.
 
 Art. 33
@@ -604,38 +693,57 @@ Einsatzprämie
 1 Besondere Einsätze können mit einmaligen Einsatzprämien von bis zu 6 % des
 
 Höchstbetrags der Lohnklasse abgegolten werden.
-2 Die Einsatzprämie kann auch an Gruppen von Angestellten ausgerichtet werden.
-3 Die Grundsätze des EFD werden sinngemäss angewendet.
+2 Zur spontanen Auszeichnung besonderer Einsätze können kleinere Naturalprämien
+
+ausgerichtet werden.15
+3 Die Einsatzprämie kann auch an Gruppen von Angestellten ausgerichtet werden.16
+4 Die Grundsätze des EFD werden sinngemäss angewendet.17
 
 Art. 34
 
 Anerkennungsprämie
 (Art. 15 BPG)
 
-1 Hat die Lohnentwicklung den Höchstbetrag der Lohnklasse erreicht, kann zusätz-
+1 Hat die Lohnentwicklung den Höchstbetrag der Lohnklasse erreicht, kann eine
 
-lich eine Anerkennungsprämie ausgerichtet werden, wenn die Leistungen der Beurteilungsstufe A+ entsprechen.
+Anerkennungsprämie ausgerichtet werden, wenn die Leistungen der Beurteilungsstufe A+ oder A++ entsprechen.18
 2 Der Anerkennungsprämie beträgt bis zu 6 % des Höchstbetrages der Lohnklasse.
+3 Auf
 
-9
+die Anerkennungsprämie besteht kein Anspruch. Sie wird jährlich neu
+beschlossen.
 
-172.220.114
-
-Bundespersonal
-
-3 Auf die Anerkennungsprämie besteht kein Anspruch. Sie wird jährlich neu be-
-
-schlossen.
 4 Anerkennungsprämien
 
 können höchstens an 18% der Gerichtsschreiber sowie
 18 % der übrigen Angestellten ausgerichtet werden.
+
+15
+16
+17
+18
+
+10
+
+Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+Eingefügt durch Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+
+Personalverordnung des Bundesgerichts
+
 Art. 35
+
+172.220.114
 
 Arbeitsmarktzulage
 (Art. 15 BPG)
 
-Zur Gewinnung und Erhaltung ausgewiesener Personen kann eine Arbeitsmarktzulage von bis zu 20% des Höchstbetrages der Lohnklasse gewährt werden.
+Zur Gewinnung und Erhaltung ausgewiesener Personen kann eine Arbeitsmarktzulage von bis zu 20 % des Höchstbetrages der Lohnklasse gewährt werden.
 Art. 36
 
 Betreuungszulage
@@ -643,15 +751,16 @@ Betreuungszulage
 
 1 Für jedes Kind, das in der Obhut der angestellten Person steht und zu dem ein Kin-
 
-desverhältnis nach Artikel 252 des Zivilgesetzbuches9 besteht, wird eine Betreuungszulage ausgerichtet. Diesen Kindern sind Stief- und Pflegekinder gleichgestellt,
+desverhältnis nach Artikel 252 des Zivilgesetzbuches19 besteht, wird eine Betreuungszulage ausgerichtet. Diesen Kindern sind Stief- und Pflegekinder gleichgestellt,
 die von der angestellten Person finanziell abhängig sind.
 2 Die Zulage wird bis zum vollendeten 18. Altersjahr des Kindes ausgerichtet. Für in
 
 Ausbildung stehende Kinder wird sie längstens bis zu deren vollendeten 25. Altersjahr ausgerichtet, auch wenn sie sich nicht in der Obhut der angestellten Person
 befinden.
 3 Befindet sich ein Kind nicht in der Obhut der angestellten Person, so richtet das
-Gericht eine Betreuungszulage aus, wenn die angestellte Person gestützt auf eine gesetzliche Unterhalts- oder Unterstützungspflicht Beiträge leistet, die mindestens dem
-Doppelten der Betreuungszulage nach Absatz 4 entsprechen.
+Gericht eine Betreuungszulage aus, wenn die angestellte Person gestützt auf eine
+gesetzliche Unterhalts- oder Unterstützungspflicht Beiträge leistet, die mindestens
+dem Doppelten der Betreuungszulage nach Absatz 4 entsprechen.
 4 Die Höhe der Zulage entspricht der Regelung für die allgemeine Bundesverwal-
 
 tung. Sie richtet sich nach dem Beschäftigungsgrad der die Zulage beanspruchenden
@@ -675,16 +784,18 @@ ganze Zulage ausgerichtet werden.
 7 Kann die arbeitnehmende Person anderswo einen Anspruch auf Kinder-, Familien-
 
 oder Betreuungszulage geltend machen, so wird die Zulage nur soweit ausgerichtet,
-als diese zusammen mit der anderswo einforderbaren Zulage den Betrag nach Absatz 4 nicht übersteigt.
-9
+als diese zusammen mit der anderswo einforderbaren Zulage den Betrag nach
+Absatz 4 nicht übersteigt.
 
-10
+19
 
 SR 210
 
-Personalverordnung des Bundesgerichts
+11
 
 172.220.114
+
+Bundespersonal
 
 8. Abschnitt: Funktionsbewertung
 Art. 37
@@ -696,9 +807,9 @@ Funktionsbewertung
 2 Massgebend für die Bewertung sind die erforderliche Vorbildung, der Umfang des
 
 Aufgabenkreises sowie das Mass der betrieblichen Anforderungen, Verantwortlichkeiten und Gefährdungen.
-3 Der Personalchef erstattet das Gutachten. Er wendet die Richtlinien des Finanzde-
+3 Der Personalchef erstattet das Gutachten. Er wendet die Richtlinien des Finanz-
 
-partements sinngemäss an und kann die Meinung des Personalamtes einholen.
+departements sinngemäss an und kann die Meinung des Personalamtes einholen.
 
 9. Abschnitt: Arbeitszeit, Ferien, Urlaub
 Art. 38
@@ -720,7 +831,8 @@ Arbeitszeit.
 3 Der Arbeitgeber bietet den Angestellten mit Arbeitszeiterfassung Wochenarbeits-
 
 zeiten zwischen 40 und 44 Arbeitsstunden gegen Ausgleich in Ferientagen oder
-Lohn an. Den Gerichtsschreibern werden die entsprechenden Arbeitsmodelle mit zusätzlichen Ferientagen gegen Lohnreduktion angeboten.
+Lohn an. Den Gerichtsschreibern werden die entsprechenden Arbeitsmodelle mit
+zusätzlichen Ferientagen gegen Lohnreduktion angeboten.
 4 Die Gerichtsschreiber und das übrige wissenschaftliche Personal geniessen in der
 
 Regel das System der Vertrauensarbeitszeit.
@@ -729,9 +841,11 @@ Art. 39
 Mehrarbeit und Überzeit
 (Art. 17 BPG)
 
-1 Bei ausserordentlicher Geschäftslast oder wegen dringender Arbeit kann auf An-
+1 Bei
 
-trag des Vorgesetzten vorübergehend Mehrarbeit und Überzeit angeordnet werden.
+ausserordentlicher Geschäftslast oder wegen dringender Arbeit kann auf
+Antrag des Vorgesetzten vorübergehend Mehrarbeit und Überzeit angeordnet werden.
+
 2 Mehrarbeit und Überzeit sind in der Regel durch Freizeit von gleicher Dauer aus-
 
 zugleichen.
@@ -739,18 +853,18 @@ zugleichen.
 
 nächste Kalenderjahr übertragen oder in begründeten Fällen Barvergütungen ausgerichtet werden.
 
-11
+12
+
+Personalverordnung des Bundesgerichts
 
 172.220.114
-
-Bundespersonal
 
 4 Die Barvergütungen betragen:
 
 a.
 
-für Mehrarbeit bis zur wöchentlichen Höchstarbeitszeit von 45 Stunden 100
-Prozent des auf die Stunde umgerechneten Lohnes;
+für Mehrarbeit bis zur wöchentlichen Höchstarbeitszeit von 45 Stunden
+100 Prozent des auf die Stunde umgerechneten Lohnes;
 
 b.
 
@@ -781,10 +895,17 @@ b.
 
 mehr als 63 Sonn- und Feiertage, so verringert sich der Ferienanspruch entsprechend.
 
-2 Als Feiertage gelten Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt,
+2 In Lausanne gelten als Feiertage Neujahr, Berchtoldstag, Karfreitag, Ostermontag,
 
-Pfingstmontag, Bundesfeiertag, Bettagmontag, Weihnachten und der Stephanstag.
-Die Nachmittage von Heiligabend und Sylvester sind ebenfalls arbeitsfrei.
+Auffahrt, Pfingstmontag, Bundesfeiertag, Bettagmontag, Weihnachten und der
+Stephanstag. Die Nachmittage von Heiligabend und Sylvester sind ebenfalls arbeitsfrei.20
+3 In Luzern gelten als Feiertage Neujahr, Berchtoldstag, Karfreitag, Ostermontag,
+
+Auffahrt, Pfingstmontag, Fronleichnam, Bundesfeiertag, Mariä Himmelfahrt, Leodegar, Allerheiligen, Mariä Empfängnis, Weihnachten und der Stephanstag. Ebenfalls arbeitsfrei sind je ein halber Arbeitstag am Schmutzigen Donnerstag und
+Güdismontag sowie die Nachmittage von Heiligabend und Sylvester.21
+4 Für Angestellte des Bundesgerichts an anderen Arbeitsorten gelten die am jeweili-
+
+gen Standort massgeblichen Bundesvorschriften.22
 Art. 41
 
 Ferien
@@ -794,7 +915,23 @@ Ferien
 
 a.
 
+20
+21
+22
+
 6 Wochen bis und mit dem Kalenderjahr, in dem sie das 20. Altersjahr vollenden;
+Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+Eingefügt durch Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+Eingefügt durch Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+
+13
+
+172.220.114
+
+Bundespersonal
 
 b.
 
@@ -814,17 +951,11 @@ vollenden.
 2 Ferien sind so anzusetzen, dass der Ablauf der Arbeiten nicht beeinträchtigt und
 
 die Erholung gewährleistet wird.
-3 Ferien sind grundsätzlich in dem Kalenderjahr zu beziehen, in welchem der An-
+3 Ferien
 
-spruch entsteht. Ist dies nicht möglich, so sind sie im Folgejahr zu beziehen.
-
-12
-
-Personalverordnung des Bundesgerichts
-
+sind grundsätzlich in dem Kalenderjahr zu beziehen, in welchem der
+Anspruch entsteht. Ist dies nicht möglich, so sind sie im Folgejahr zu beziehen.
 Art. 42
-
-172.220.114
 
 Urlaub
 (Art. 17 BPG)
@@ -846,9 +977,9 @@ Arbeitsgeräte, Material
 1 Die Angestellten werden mit den nötigen Arbeitsgeräten und dem nötigen Material
 
 ausgerüstet.
-2 Verwenden Angestellte im Einvernehmen mit dem Arbeitgeber eigene Arbeitsge-
+2 Verwenden Angestellte im Einvernehmen mit dem Arbeitgeber eigene Arbeits-
 
-räte, kann eine Vergütung ausgerichtet werden.
+geräte, kann eine Vergütung ausgerichtet werden.
 Art. 44
 
 Dienstkleidung
@@ -867,8 +998,11 @@ Einsätze entstehen.
 2 Die Ansätze des EFD werden sinngemäss angewendet für:
 
 a.
+14
 
 Mahlzeiten, Unterkunft und Reise;
+
+Personalverordnung des Bundesgerichts
 
 b.
 
@@ -889,18 +1023,13 @@ Repräsentationsauslagen.
 Art. 46
 
 Treueprämie
-(Art. 32 Bst. b BPG)
-
-1 Nach Vollendung des 5. Anstellungsjahres, für die Gerichtsschreiber erstmals nach
-
-Vollendung des 10. Anstellungsjahres sowie nach je fünf weiteren Anstellungsjahren kann eine Treueprämie ausgerichtet werden.
-
-13
 
 172.220.114
 
-Bundespersonal
+(Art. 32 Bst. b BPG)
+1 Nach Vollendung des 5. Anstellungsjahres, für die Gerichtsschreiber erstmals nach
 
+Vollendung des 10. Anstellungsjahres sowie nach je fünf weiteren Anstellungsjahren kann eine Treueprämie ausgerichtet werden.
 2 Die Treueprämie entspricht:
 
 a.
@@ -912,9 +1041,11 @@ b.
 nach dem 20. Anstellungsjahr und nach je fünf weiteren Anstellungsjahren
 einem Monat bezahlten Urlaub.
 
-3 Die Treueprämie kann bis zur Hälfte als Barbetrag ausgerichtet werden. Aus be-
+3 Die
 
-sonderen Gründen kann ausnahmsweise mehr als die Hälfte als Barbetrag ausgerichtet werden.
+Treueprämie kann bis zur Hälfte als Barbetrag ausgerichtet werden. Aus
+besonderen Gründen kann ausnahmsweise mehr als die Hälfte als Barbetrag ausgerichtet werden.
+
 4 Angestellten, deren Leistungen oder Verhalten nur teilweise genügen, kann die
 
 Treueprämie ganz oder teilweise verweigert werden.
@@ -949,6 +1080,12 @@ b.
 
 der Betrieb von Personalrestaurants, Erfrischungsräumen und anderen leistungserhaltenden und -fördernden Einrichtungen.
 
+15
+
+172.220.114
+
+Bundespersonal
+
 2 Für vorteilhaftere Konditionen auf Sparkapitalien bei der Sparkasse des Bundes-
 
 personals und Hypothekardarlehen oder Zinsvergünstigungen für solche Darlehen
@@ -961,16 +1098,9 @@ Art. 49
 Verfahrens- und Parteikosten
 (Art. 18 Abs. 2 BPG)
 
-1 Der Arbeitgeber vergütet den Angestellten, die infolge Ausübung ihrer dienstli-
+1 Der Arbeitgeber vergütet den Angestellten, die infolge Ausübung ihrer dienst-
 
-chen Tätigkeit in ein Zivil- oder Strafverfahren verwickelt werden, die Verfahrensund Parteikosten zurück, wenn:
-
-14
-
-Personalverordnung des Bundesgerichts
-
-172.220.114
-
+lichen Tätigkeit in ein Zivil- oder Strafverfahren verwickelt werden, die Verfahrensund Parteikosten zurück, wenn:
 a.
 
 das Verfahren mit der dienstlichen Tätigkeit zusammenhängt;
@@ -997,8 +1127,7 @@ ein Verschulden trifft, so wird unter Vorbehalt von Absatz 4 eine Entschädigung
 ausgerichtet:
 a.
 
-Angestellten, die eine sehr spezialisierte Funktion ausüben, für die keine
-oder nur eine schwache Nachfrage besteht;
+Angestellten, die eine sehr spezialisierte Funktion ausüben, für die keine oder nur eine schwache Nachfrage besteht;
 
 b.
 
@@ -1025,6 +1154,8 @@ den unter den Sozialplan fallenden Angestellten.
 
 4 Keine Entschädigung wird ausgerichtet, wenn
 
+16
+
 a.
 
 eine Weiterbeschäftigung bei einem Arbeitgeber nach Artikel 3 BPG erfolgt;
@@ -1036,6 +1167,10 @@ die betroffene Person eine Invaliden- oder Altersrente der PKB bezieht;
 c.
 
 das Arbeitsverhältnis aus eigenem Verschulden (Art. 18) aufgelöst wird.
+
+Personalverordnung des Bundesgerichts
+
+172.220.114
 
 5 Wird die Person innerhalb von zwei Jahren nach der Auflösung des Arbeitsver-
 
@@ -1053,17 +1188,10 @@ einem Monatslohn und höchstens zwei Jahreslöhnen.
 2 Wird die Kündigung nach Artikel 19 Absätze 3 und 4 BPG aufgehoben, so beträgt
 
 die Entschädigung:
-
-15
-
-172.220.114
-
-Bundespersonal
-
 a.
 
 bei Kündigung zur Unzeit nach Artikel 14 Absatz 1 Buchstabe c BPG den
-während des Kündigungsschutzes nach Artikel 336c OR10 geschuldeten
+während des Kündigungsschutzes nach Artikel 336c OR23 geschuldeten
 Lohn;
 
 b.
@@ -1085,7 +1213,8 @@ von bis zu fünf Jahren Dauer;
 b.
 
 Übernahme von ausserordentlichen Kosten, die mit dem Einsatz der Angestellten bei internationalen Organisationen zusammenhängen, soweit diese
-nicht durch entsprechende Leistungen der internationalen Organisation abgegolten werden.
+nicht durch entsprechende Leistungen der internationalen Organisation
+abgegolten werden.
 
 11. Abschnitt: Übrige Pflichten des Personals
 Art. 53
@@ -1104,20 +1233,25 @@ Dienstwohnung
 
 Die Grundsätze des EFD betreffend die Nutzung von Dienstwohnungen und die
 Entschädigungen werden sinngemäss angewendet.
+23
+
+SR 220
+
+17
+
+172.220.114
 Art. 55
+
+Bundespersonal
 
 Nebenbeschäftigung
 (Art. 23 BPG)
 
-1 Öffentliche Ämter und andere Tätigkeiten, die Angestellte ausserhalb ihres Ar-
+1 Öffentliche
 
-beitsverhältnisses mit dem Bundesgericht ausüben, bedürfen einer Bewilligung,
+Ämter und andere Tätigkeiten, die Angestellte ausserhalb ihres
+Arbeitsverhältnisses mit dem Bundesgericht ausüben, bedürfen einer Bewilligung,
 wenn sie:
-
-10
-
-16
-
 a.
 
 gegen Entgelt ausgeübt werden oder
@@ -1127,13 +1261,7 @@ b.
 die Angestellten in einem Umfang beanspruchen, der ihre Leistungsfähigkeit
 im Arbeitsverhältnis mit dem Bundesgericht vermindern kann, oder
 
-SR 220
-
-Personalverordnung des Bundesgerichts
-
 c.
-
-172.220.114
 
 auf Grund ihrer Art die Gefahr eines Konfliktes mit den dienstlichen Interessen mit sich bringen.
 
@@ -1142,9 +1270,9 @@ Urlaub bis zu maximal 15 Tagen gewährt werden.
 3 Teilzeitbeschäftigte bedürfen einer Bewilligung nur nach Massgabe von Absatz 1
 
 Buchstabe b und c.
-4 Die Angestellten informieren das zuständige Organ über Tatsachen, welche die Be-
+4 Die Angestellten informieren das zuständige Organ über Tatsachen, welche die
 
-willigungspflicht begründen können.
+Bewilligungspflicht begründen können.
 Art. 56
 
 Ablieferungspflicht
@@ -1173,40 +1301,31 @@ Art. 58
 Berufs- und Amtsgeheimnis
 (Art. 22 BPG)
 
-1 Die Angestellten sind zur Verschwiegenheit über berufliche und gerichtliche An-
+1 Die
 
-gelegenheiten verpflichtet, die nach ihrer Natur oder gemäss spezialgesetzlicher
+Angestellten sind zur Verschwiegenheit über berufliche und gerichtliche
+Angelegenheiten verpflichtet, die nach ihrer Natur oder gemäss spezialgesetzlicher
 Vorschrift geheim zu halten sind.
-2 Die Pflicht zur Wahrung des Amts- und Berufsgeheimnisses bleibt auch nach Be-
 
-endigung des Arbeitsverhältnisses bestehen.
+2 Die Pflicht zur Wahrung des Amts- und Berufsgeheimnisses bleibt auch nach
+
+Beendigung des Arbeitsverhältnisses bestehen.
+
+18
+
+Personalverordnung des Bundesgerichts
+
+172.220.114
+
 3 Die Angestellten dürfen sich als Partei, Zeuge oder gerichtliche Sachverständige
 
 über Wahrnehmungen, die sie auf Grund ihrer Aufgaben oder in Ausübung ihrer
 Funktion gemacht haben und die sich auf ihre dienstlichen Aufgaben beziehen, nur
 äussern, wenn sie der Arbeitgeber schriftlich dazu ermächtigt hat.
-4 Vorbehalten
+4 Vorbehalten bleiben Artikel 150−156 in Verbindung mit Artikel 162 Absatz 1
 
-bleibt Artikel 47bis des Geschäftsverkehrsgesetzes vom 23. März
-
-196211.
-
-11
-
-SR 171.11
-
-17
-
-172.220.114
-Art. 59
-
-Bundespersonal
-
-Aufhebung des Streikrechts
-(Art. 24 Abs. 1 BPG)
-
-Die Ausübung des Streikrechts ist den Eidgenössischen Untersuchungsrichtern und
-ihrem Personal untersagt.
+Buchstabe c des Parlamentsgesetzes vom 13. Dezember 200224.25
+Art. 5926
 
 12. Abschnitt: Verletzung der arbeitsrechtlichen Pflichten
 Art. 60
@@ -1224,7 +1343,7 @@ im betreffenden Aufgabenbereich tätig sind. Mit der Untersuchung können ausser
 4 Das
 
 Verfahren richtet sich sinngemäss nach dem Verwaltungsverfahrensgesetz
-vom 20. Dezember 196812.
+vom 20. Dezember 196827.
 
 Art. 61
 
@@ -1233,16 +1352,38 @@ Disziplinarische Untersuchungen
 
 1 Bei der Eröffung der Disziplinaruntersuchung wird die Person bezeichnet, die mit
 
-der Untersuchung beauftragt wird. Mit der Untersuchung können ausserhalb des Gerichts stehende Personen betraut werden.
+der Untersuchung beauftragt wird. Mit der Untersuchung können ausserhalb des
+Gerichts stehende Personen betraut werden.
 2 Das erstinstanzliche Disziplinarverfahren richtet sich nach dem Verwaltungsver-
 
-fahrensgesetz vom 20. Dezember 196813.
+fahrensgesetz vom 20. Dezember 196828.
 3 Endet das Arbeitsverhältnis, so fällt das Disziplinarverfahren dahin.
 4 Führt die Verletzung arbeitsrechtlicher Pflichten gleichzeitig zu einer Disziplinar-
 
 untersuchung und zu einem strafrechtlichen Verfahren, so wird der Entscheid über
 die disziplinarische Massnahme bis zur Beendigung des strafrechtlichen Verfahrens
 aufgeschoben. Aus wichtigen Gründen kann ausnahmsweise vor Beendigung des
+
+24
+25
+26
+27
+28
+
+SR 171.10
+Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+Aufgehoben durch Ziff. I der V des BGer vom 20. Nov. 2006, mit Wirkung seit 1. Jan.
+2007 (AS 2006 5627).
+SR 172.021
+SR 172.021
+
+19
+
+172.220.114
+
+Bundespersonal
+
 strafrechtlichen Verfahrens über die disziplinarische Massnahme entschieden werden.
 Art. 62
 
@@ -1252,19 +1393,6 @@ Disziplinarmassnahmen
 1 Disziplinarmassnahmen können nur nach einer Untersuchung ausgesprochen wer-
 
 den.
-
-12
-13
-
-18
-
-SR 172.021
-SR 172.021
-
-Personalverordnung des Bundesgerichts
-
-172.220.114
-
 2 Gegen Angestellte, die ihre arbeitsrechtlichen Pflichten schuldhaft verletzen, kön-
 
 nen folgende Disziplinarmassnahmen ergriffen werden:
@@ -1285,16 +1413,13 @@ c.
 lässig verletzen, können zudem folgende Disziplinarmassnahmen ergriffen werden:
 a.
 
-Lohnkürzung von höchstens 10% während längstens eines Jahres;
+Lohnkürzung von höchstens 10 % während längstens eines Jahres;
 
 b.
 
 Busse bis zu einem Fünftel eines monatlichen Bruttolohnes;
 
-c.
-
-Änderung der Arbeitszeit oder des Arbeitsortes.
-
+c.29 Änderung der Arbeitszeit.
 Art. 63
 
 Verjährung
@@ -1313,8 +1438,9 @@ Art. 64
 Haftung der Angestellten
 (Art. 25 BPG)
 
-Die Haftung der Angestellten für Schaden, den sie dem Bund oder einem Dritten zufügen, sowie das Verfahren zur Geltendmachung dieses Schadens richten sich nach
-dem Verantwortlichkeitsgesetz vom 14. März 195814.
+Die Haftung der Angestellten für Schaden, den sie dem Bund oder einem Dritten
+zufügen, sowie das Verfahren zur Geltendmachung dieses Schadens richten sich
+nach dem Verantwortlichkeitsgesetz vom 14. März 195830.
 Art. 65
 
 Strafrechtliche Verantwortlichkeit
@@ -1322,23 +1448,25 @@ Strafrechtliche Verantwortlichkeit
 
 1 Wenn bei einer Verletzung der arbeitsrechtlichen Pflichten zugleich der Tatbestand
 einer strafbaren Handlung nach einem eidgenössischen oder kantonalen Strafgesetz
+
+29
+30
+
+20
+
+Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+SR 170.32
+
+Personalverordnung des Bundesgerichts
+
+172.220.114
+
 in Betracht kommt, so sind die Akten mit den Einvernahmeprotokollen der Bundesanwaltschaft zu überweisen.
 2 Ist gegen eine angestellte Person ein Strafverfahren einzuleiten, richtet sich das
 
-Verfahren nach Artikel 7 der Verordnung vom 30. Dezember 195815 zum Verantwortlichkeitsgesetz.
-
-14
-15
-
-SR 170.32
-SR 170.321
-
-19
-
-172.220.114
+Verfahren nach Artikel 7 der Verordnung vom 30. Dezember 195831 zum Verantwortlichkeitsgesetz.
 Art. 66
-
-Bundespersonal
 
 Freistellung vom Dienst
 (Art. 26 BPG)
@@ -1374,7 +1502,8 @@ Lohnanspruch bei Krankheit und Unfall
 Ablauf dieser Frist bezahlt der Arbeitgeber für die gleiche Dauer noch
 90 Prozent des Lohnes. Die Summe des gekürzten Lohnes darf nicht geringer sein
 als die Leistungen der obligatorischen Unfallversicherung oder als die Leistungen
-der Pensionskasse des Bundes (PKB), auf die der Angestellte bei Invalidität Anspruch hätte.
+der Pensionskasse des Bundes (PKB), auf die der Angestellte bei Invalidität
+Anspruch hätte.
 
 3 Die Lohnfortzahlung nach Absatz 2 kann in begründeten Ausnahmefällen bis zum
 
@@ -1385,11 +1514,22 @@ längstens aber um weitere 12 Monate weiter geführt werden.
 beigebracht wird und die Anordnungen des Arztes befolgt werden. Die zuständige
 Stelle kann eine Untersuchung durch einen Vertrauensarzt oder den Ärztlichen
 Dienst veranlassen.
-5 Nach Ablauf der Frist nach den Absätzen 1–3 besteht unabhängig vom Weiterbe-
+5 Nach Ablauf der Frist nach den Absätzen 1–3 besteht unabhängig vom Weiter-
 
-stehen des Arbeitsverhältnisses kein Anspruch auf Lohn mehr. Eine wenigstens
+bestehen des Arbeitsverhältnisses kein Anspruch auf Lohn mehr. Eine wenigstens
 hälftige Wiederaufnahme der Arbeit während mindestens drei Monaten unterbricht
 die Arbeitsaussetzung.
+
+31
+
+SR 170.321
+
+21
+
+172.220.114
+
+Bundespersonal
+
 6 Für die Lohnfortzahlung bei befristeten Arbeitsverhältnissen wird die Regelung
 
 des EFD sinngemäss angewendet.
@@ -1398,18 +1538,14 @@ Art. 68
 Kürzung des Lohnanspruchs
 (Art. 29 BPG)
 
-1 Die Sozialzulagen werden auch während der Lohnfortzahlung nach Artikel 67 Ab-
+1 Die
 
-sätze 2 und 3 ungekürzt ausgerichtet; danach entfällt der Anspruch.
+Sozialzulagen werden auch während der Lohnfortzahlung nach Artikel 67
+Absätze 2 und 3 ungekürzt ausgerichtet; danach entfällt der Anspruch.
+
 2 Die Kürzung nach Artikel 67 unterbleibt, wenn die Arbeit infolge eines Berufsun-
 
 falles oder einer gleichzusetzenden Berufskrankheit ausgesetzt werden muss.
-20
-
-Personalverordnung des Bundesgerichts
-
-172.220.114
-
 3 Der Lohnanspruch ist zu kürzen oder zu entziehen, wenn eine Krankheit oder ein
 
 Unfall absichtlich oder grobfahrlässig herbeigeführt oder bewusst eine aussergewöhnliche Gefahr oder ein Wagnis eingegangen worden ist.
@@ -1424,7 +1560,8 @@ versicherung, der Schweizerischen Unfallversicherungsanstalt (SUVA) oder einer
 andern obligatorischen Unfallversicherung angerechnet. Die Renten und Taggelder
 der Invalidenversicherung werden soweit angerechnet, als diese zusammen mit dem
 Lohn, einschliesslich der angerechneten Leistungen der Militärversicherung, der
-SUVA oder einer andern obligatorischen Unfallversicherung den ungekürzten Anspruch übersteigen.
+SUVA oder einer andern obligatorischen Unfallversicherung den ungekürzten
+Anspruch übersteigen.
 2 Der Anspruch ist nach den Grundsätzen des jeweiligen Versicherungsträgers zu
 
 kürzen, wenn sich die Person auf Kosten der Militärversicherung, der SUVA oder
@@ -1442,16 +1579,23 @@ den Arbeitgeber.
 2 Wird während der Dienstleistung eine Soldzulage bezogen, wird der Lohn um den
 
 entsprechenden Betrag gekürzt.
-3 Für die Dauer der Grundausbildung kann der Lohn, soweit er die Höhe der Er-
+3 Für
 
-werbsausfallentschädigung übersteigt, zurückgefordert werden, wenn die Anstellung
-weniger als vier Jahre gedauert hat.
+die Dauer der Grundausbildung kann der Lohn, soweit er die Höhe der
+Erwerbsausfallentschädigung übersteigt, zurückgefordert werden, wenn die Anstellung weniger als vier Jahre gedauert hat.
+
 4 Bei freiwilliger Dienstleistung kann der Lohn während höchstens 10 Arbeitstagen
 
 pro Jahr ausgerichtet werden.
 5 Die Sozialzulagen werden ungekürzt ausgerichtet.
 
+22
+
+Personalverordnung des Bundesgerichts
+
 Art. 71
+
+172.220.114
 
 Lohnfortzahlung bei Mutterschaft
 (Art. 29 Abs. 1 BPG)
@@ -1465,12 +1609,7 @@ kunft ausgesetzt werden.
 3 Im Einvernehmen mit dem zuständigen Dienst kann die Mitarbeiterin die Hälfte
 
 des Mutterschaftsurlaubs in Form einer Reduktion des vereinbarten Beschäftigungsgrades beziehen. Arbeitet der Vater des Kindes ebenfalls beim Bundesgericht, können die Eltern diese Arbeitszeitreduktion unter sich aufteilen.
-21
-
-172.220.114
 Art. 72
-
-Bundespersonal
 
 Lohnfortzahlung bei Adoption
 (Art. 29 Abs. 1 BPG)
@@ -1483,7 +1622,8 @@ hung zwecks späterer Adoption wird der Lohn während zwei Monaten ausgerichtet.
 dem Ablauf des Vertrages.
 3 Arbeiten beide Adoptiveltern beim Bundesgericht, besteht der Anspruch nur für
 
-einen Elternteil. Sie können die zweimonatige Arbeitsaussetzung nach eigenem Ermessen aufteilen.
+einen Elternteil. Sie können die zweimonatige Arbeitsaussetzung nach eigenem
+Ermessen aufteilen.
 Art. 73
 
 Lohnfortzahlung im Todesfall
@@ -1499,7 +1639,7 @@ Art. 74
 Leistungen bei Berufsunfall
 (Art. 29 Abs. 1 BPG)
 
-Die Leistungen bei Berufsunfall richten sich sinngemäss nach Artikel 63 Bundespersonalverordnung vom 3. Juli 200116.
+Die Leistungen bei Berufsunfall richten sich sinngemäss nach Artikel 63 Bundespersonalverordnung vom 3. Juli 200132.
 Art. 75
 
 Ersatz von Schäden
@@ -1511,25 +1651,22 @@ ohne Verschulden eine Vermögenseinbusse erlitten hat, kann eine Entschädigung
 gewährt werden.
 2 Die Entschädigung wird im Einvernehmen mit dem EFD geregelt.
 
+32
+
+SR 172.220.111.3
+
+23
+
+172.220.114
 Art. 76
+
+Bundespersonal
 
 Verjährung
 (Art. 34 BPG)
 
 Die Verjährungsfristen für Ansprüche aus dem Arbeitsverhältnis richten sich nach
-den Artikeln 127 und 128 OR17.
-
-16
-17
-
-22
-
-SR 172.220.111.3
-SR 220
-
-Personalverordnung des Bundesgerichts
-
-172.220.114
+den Artikeln 127 und 128 OR33.
 
 14. Abschnitt: Umstrukturierungen
 Art. 77
@@ -1559,14 +1696,16 @@ d.
 
 die vorzeitige Pensionierung.
 
-3 ...18
-4 Die Angestellten unterstützen die Bemühungen des Arbeitgebers. Sie arbeiten ak-
+3 ...34
+4 Die
 
-tiv an den eingeleiteten Massnahmen mit und entwickeln Eigeninitiative, insbesondere bei der Suche nach einer neuen Anstellung.
+Angestellten unterstützen die Bemühungen des Arbeitgebers. Sie arbeiten
+aktiv an den eingeleiteten Massnahmen mit und entwickeln Eigeninitiative, insbesondere bei der Suche nach einer neuen Anstellung.
+
 5 Zuständig
 
 für die Ausarbeitung und Unterzeichnung des Sozialplanes mit den
-Sozialpartnern ist die Verwaltungskommission.19
+Sozialpartnern ist die Verwaltungskommission.35
 
 Art. 78
 
@@ -1576,6 +1715,14 @@ Leistungen bei vorzeitiger Pensionierung
 1 Im Rahmen von Umstrukturierungen können Angestellte frühestens ab dem voll-
 
 endeten 55. Altersjahr vorzeitig pensioniert werden, sofern diese nicht eine zumutbare andere Stelle abgelehnt haben:
+
+33
+34
+
+35
+
+24
+
 a.
 
 wenn ihre Stelle aufgehoben wird;
@@ -1588,35 +1735,28 @@ c.
 
 im Rahmen einer Solidaritätsaktion mit jüngeren Angestellten, deren Stelle
 aufgehoben wird.
+SR 220
+Aufgehoben durch Ziff. I der V des BGer vom 24. Mai 2004, mit Wirkung seit
+1. Juli 2004
+(AS 2004 2995).
+Fassung gemäss Ziff. I der V des BGer vom 24. Mai 2004, in Kraft seit 1. Juli 2004
+(AS 2004 2995).
+
+Personalverordnung des Bundesgerichts
+
+172.220.114
 
 2 Der angestellten Person werden eine Rente der PKB und eine nichtrückzahlbare
 
 Überbrückungsrente ausgerichtet. Der Berechnung der Leistungen wird die Versicherungsdauer zu Grunde gelegt, die die angestellte Person bis zur Vollendung des
 65. Altersjahres erreicht hätte.
-3 Das Gericht erstattet der PKB den nicht finanzierten Teil der Leistungen nach Ab-
+3 Das Gericht erstattet der PKB den nicht finanzierten Teil der Leistungen nach
 
-satz 2 im Zeitpunkt des vorzeitigen Ausscheidens der Angestellten zurück.
-
-18
-
-19
-
-Aufgehoben durch Ziff. I der V des BGer vom 24. Mai 2004, mit Wirkung seit 1. Juli
-2004
-(AS 2004 2995).
-Fassung gemäss Ziff. I der V des BGer vom 24. Mai 2004, in Kraft seit 1. Juli 2004
-(AS 2004 2995).
-
-23
-
-172.220.114
-
-Bundespersonal
-
+Absatz 2 im Zeitpunkt des vorzeitigen Ausscheidens der Angestellten zurück.
 4 In Härtefällen können weitere Leistungen erbracht werden.
 
 15. Abschnitt: Mitwirkung und Sozialpartnerschaft
-Art. 7920
+Art. 7936
 
 Sozialpartnerschaft
 (Art. 33 BPG)
@@ -1641,10 +1781,13 @@ Personaldelegation
 (Art. 33 Abs. 4 BPG)
 
 1 Um die Zusammenarbeit zu fördern, wird eine Personaldelegation gewählt.
-2 Die Tätigkeit der Personaldelegation ist grundsätzlich beratender Natur. Die Be-
+2 Die Tätigkeit der Personaldelegation ist grundsätzlich beratender Natur. Die Bera-
 
-ratung erfolgt zuhanden der zuständigen Verwaltungsorgane. Die Personaldelegation
+tung erfolgt zuhanden der zuständigen Verwaltungsorgane. Die Personaldelegation
 äussert sich zu:
+
+36
+
 a.
 
 Personalfragen im Allgemeinen und betreffend bestimmte Personalkategorien;
@@ -1657,6 +1800,32 @@ c.
 
 Gesundheits- und Ausbildungsfragen.
 
+Fassung gemäss Ziff. I der V des BGer vom 24. Mai 2004, in Kraft seit 1. Juli 2004
+(AS 2004 2995).
+
+25
+
+172.220.114
+Art. 80a37
+
+Bundespersonal
+
+Schlichtungskommission gemäss Gleichstellungsgesetz
+
+1 Die Schlichtungskommission gemäss dem Bundesgesetz vom 24. März 199538
+
+über die Gleichstellung von Mann und Frau besteht aus vier Mitgliedern. Sie zählt
+gleich viele Frauen wie Männer.
+2 Der Arbeitgeber wird durch zwei wissenschaftliche Mitarbeiter des Generalsekre-
+
+tariates unterschiedlichen Geschlechts vertreten. Die Personaldelegation bezeichnet
+zwei Mitglieder, davon mindestens eines aus ihrer Mitte und mindestens einen
+Gerichtsschreiber. Der Vorsitz wird vom Personalchef ausgeübt.
+3 Für das Verfahren sind die Bestimmungen der Verordnung vom 10. Dezember
+
+200439 über die Schlichtungskommission gemäss Gleichstellungsgesetz sinngemäss
+anwendbar.
+
 16. Abschnitt: Rechtsschutz
 Art. 81
 
@@ -1666,54 +1835,50 @@ Interne Beschwerde
 1 Gegen Verfügungen der Verwaltungskommission und des Generalsekretärs steht
 
 die Beschwerde an die Rekurskommission des Bundesgerichts offen.
-20
-
-24
-
-Fassung gemäss Ziff. I der V des BGer vom 24. Mai 2004, in Kraft seit 1. Juli 2004
-(AS 2004 2995).
-
-Personalverordnung des Bundesgerichts
-
-172.220.114
-
 2 Die
 
 Beschwerde ist ausgeschlossen bei nichtdisziplinarischen Versetzungsentscheiden und anderen dienstlichen Anweisungen.
 
 3 Das Verfahren richtet sich nach den Bestimmungen des Bundesgesetzes über das
 
-Verwaltungsverfahren vom 20. Dezember 196821.
+Verwaltungsverfahren vom 20. Dezember 196840.
 
 17. Abschnitt: Kompetenzordnung
-Art. 82
+Art. 8241
 
 Gesamtgericht
 
 Das Gesamtgericht ist zuständig für die Begründung, Änderung und Beendigung des
-Arbeitsverhältnisses
-a.
+Arbeitsverhältnisses des Generalsekretärs und seines Stellvertreters.
 
-des Generalsekretärs und seines Stellvertreters;
+37
+38
+39
+40
+41
 
-b.
+26
 
-der Eidgenössischen Untersuchungsrichter.
+Eingefügt durch Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+SR 151.1
+SR 172.327.1
+SR 172.021
+Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
 
-Art. 83
+Personalverordnung des Bundesgerichts
 
-Präsidentenkonferenz und Verwaltungskommission
+172.220.114
 
-Die Präsidentenkonferenz entscheidet zusammen mit der Verwaltungskommission
-über Beförderungen zum Gerichtsschreiber III (wissenschaftlicher Berater).
+Art. 8342
 Art. 84
 
 Verwaltungskommission
 
 1 Die Verwaltungskommission ist zuständig zur Behandlung der Personalangelegen-
 
-heiten der Gerichtsschreiber und der Leiter der Dienste. Sie entscheidet insbesondere
-über:
+heiten der Gerichtsschreiber und der dem Generalsekretär direkt unterstellten wissenschaftlichen Mitarbeiter.43 Sie entscheidet insbesondere über:
 a.
 
 die Anstellung (Art. 13);
@@ -1762,16 +1927,7 @@ die Überweisung der Akten an die Bundesanwaltschaft (Art. 65).
 2 Die Verwaltungskommission kann Zuständigkeiten an den Generalsekretär dele-
 
 gieren.
-21
-
-SR 172.021
-
-25
-
-172.220.114
 Art. 85
-
-Bundespersonal
 
 Generalsekretär
 
@@ -1782,6 +1938,11 @@ Antragsrecht
 
 1 In Personalangelegenheiten steht ein Antragsrecht zu:
 
+42
+
+43
+44
+
 a.
 
 der Verwaltungskommission für die Wahl des Generalsekretärs und seines
@@ -1789,42 +1950,49 @@ Stellvertreters;
 
 b.
 
-der Anklagekammer für die Wahl der Eidgenössischen Untersuchungsrichter;
+... 44
 
-c.
+Aufgehoben durch Ziff. I der V des BGer vom 20. Nov. 2006, mit Wirkung seit 1. Jan.
+2007
+(AS 2006 5627).
+Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+Aufgehoben durch Ziff. I der V des BGer vom 20. Nov. 2006, mit Wirkung seit 1. Jan.
+2007
+(AS 2006 5627).
 
-den Abteilungen für den Funktionswechsel der Gerichtsschreiber zu Gerichtsschreibern II und III sowie für die Einsatzprämien, Anerkennungsprämien und weiteren Lohnmassnahmen der Gerichtsschreiber;
+27
 
+172.220.114
+
+Bundespersonal
+
+c.45 jeder Abteilung für die Anstellung und die Zuteilung ihrer Gerichtsschreiber;
 d.
 
 den Abteilungspräsidenten für ihre Mitarbeiter;
 
 e.
 
-den Gerichtsmitgliedern für die Anstellung und Zuteilung der persönlichen
-Mitarbeiter;
+... 46
 
 f.
 
 den Leitern der Dienste für ihre Mitarbeiter.
 
-2 Die Anträge sind insoweit verbindlich, als sie nur angenommen oder abgelehnt,
+2 ...47
 
-nicht aber ersetzt werden können.
 Art. 87
 
 Ausführungsvorschriften
 
-1 Das Plenum erlässt die Richtlinien betreffend Anstellungsvoraussetzungen, An-
+1 Die Verwaltungskommission erlässt die Richtlinien betreffend Anstellungsvoraus-
 
-fangslohn und Laufbahn der Gerichtsschreiber (Art. 21 und 23).
+setzungen, Anfangslohn und Laufbahn der Gerichtsschreiber (Art. 21 und 23).48
 2 Verwaltungskommission
 
 und Generalsekretär erlassen je die Weisungen und
 Richtlinien zu dieser Verordnung, namentlich betreffend:
-
-26
-
 a.
 
 Weiterbildung der Gerichtsschreiber (Art. 2 Abs. 6);
@@ -1865,17 +2033,34 @@ j.
 
 Personaldelegation (Art. 80).
 
-Personalverordnung des Bundesgerichts
-
-172.220.114
-
 18. Abschnitt: Schlussbestimmungen
 Art. 88
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-1. Reglement vom 14. Dezember 197822 für das Schweizerische Bundesgericht
+
+45
+46
+47
+48
+
+28
+
+Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+Aufgehoben durch Ziff. I der V des BGer vom 20. Nov. 2006, mit Wirkung seit 1. Jan.
+2007 (AS 2006 5627).
+Aufgehoben durch Ziff. I der V des BGer vom 20. Nov. 2006, mit Wirkung seit 1. Jan.
+2007 (AS 2006 5627).
+Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+
+Personalverordnung des Bundesgerichts
+
+172.220.114
+
+1. Reglement vom 14. Dezember 197849 für das Schweizerische Bundesgericht
 Art. 3 Ziff. 1 zweites Lemma
 ...
 Art. 10
@@ -1895,20 +2080,21 @@ Art. 33
 ...
 Art. 34
 ...
+Art. 35
+...
 
-22
+49
 
-SR 173.111.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten R.
+[AS 1979 46, 1991 378, 1993 3165, 1994 294, 2000 2191, 2001 3258 Art. 88 Ziff. 1,
+2004 2343, 2005 483, 2006 2343. AS 2006 5635 Art. 65 Ziff. 1]
 
-27
+29
 
 172.220.114
 
 Bundespersonal
 
-Art. 35
-...
-2. Richtlinien vom 24. August 199423 betreffend die Gerichtsberichterstattung
+2. Richtlinien vom 24. August 199450 betreffend die Gerichtsberichterstattung
 am Bundesgericht
 Art. 19
 ...
@@ -1918,7 +2104,7 @@ Art. 89
 
 1 Die bisherigen Dienstverhältnisse werden sinngemäss nach der Überführungsver-
 
-ordnung BtG-BPG vom 3. Juli 200124 mit Wirkung auf den 1. Januar 2002 in ein
+ordnung BtG-BPG vom 3. Juli 200151 mit Wirkung auf den 1. Januar 2002 in ein
 Arbeitsverhältnis nach neuem Recht überführt.
 2 Vorbehalten bleibt die Amtsdauer der auf Amtsdauer gewählten Gerichtsschreiber
 
@@ -1938,11 +2124,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-23
-24
+50
+51
 
-28
+30
 
-SR 173.111.18. Die hiernach aufgeführte Änd. ist eingefügt in den genannten
-Richtlinien.
+[AS 1994 2152, 2001 3258 Art. 88 Ziff. 2. AS 2006 5663 Art. 16]
 SR 172.220.111.1
