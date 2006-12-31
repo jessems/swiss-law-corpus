@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.361"
 title: "Verordnung über die Gebühren und Entschädigungen der Vormundschaftsbehörden"
 lang: "fr"
-version: "1996-04-01"
-source: "https://www.lexfind.ch/tolv/121492/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/121503/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21961"
 format: "pdf"
 ---
@@ -13,18 +13,21 @@ format: "pdf"
 17 janvier 1996
 
 Ordonnance
-sur les émoluments et la rémunération des autorités tutélaires
+sur les émoluments et la rémunération dans le domaine des tutelles
+(OERT) [Teneur du 25. 4. 2007]
 Le Conseil-exécutif du canton de Berne,
-vu les articles 416, 417 et 425 du Code civil suisse [RS 210] (CCS),
+vu l’article 53a de la loi du 28 mai 1911 sur l’introduction du Code civil suisse (LiCCS) [RSB 211.1],
+[Teneur du 25. 4. 2007]
+
 sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
 I. Dispositions générales
-Article premier
+Art. 1
 Champ d'application
-1 La présente ordonnance s'applique à la perception d'émoluments et au versement d'une rémunération
+1 La présente ordonnance s'applique à la perception d’émoluments, au versement d’une rémunération et
 
-et de débours par l'autorité tutélaire dans tous les domaines juridiques pour lesquels la législation
-l'autorise à rendre des décisions ou l'oblige à collaborer.
+au remboursement de débours [Teneur du 25. 4. 2007] par l'autorité tutélaire dans tous les domaines
+juridiques pour lesquels la législation l'autorise à rendre des décisions ou l'oblige à collaborer.
 2 Les dispositions en matière d'émoluments de la législation spéciale sont réservées.
 
 1. Emolument
@@ -36,6 +39,9 @@ encadrée.
 2 Est appelée «personne encadrée» toute personne concernée par une décision rendue par l'autorité
 
 tutélaire.
+3 En cas de mesures de protection de l’enfant, les parents ou la personne détentrice de l’autorité
+
+parentale sont considérés comme la personne concernée. [Introduit le 25. 4. 2007]
 Art. 3
 Réserve du droit cantonal
 1 Les opérations de l'autorité tutélaire soumises à des émoluments sont réglées de façon exhaustive par
@@ -47,30 +53,21 @@ ceux fixés dans la présente ordonnance.
 de l'administration cantonale sont réservés.
 Art. 4
 Calcul, moment de la perception
-1 L'émolument se calcule en fonction des dépenses consacrées par la commune aux rémunérations et
+1 L’émolument se calcule en fonction des charges de l’autorité et de l’importance de l’affaire. Lors du
 
-débours fixés dans les dispositions générales ci-après et aux opérations particulières mentionnées dans la
-présente ordonnance.
+calcul, il convient de prendre en compte la capacité économique de la personne devant s’acquitter
+d’émoluments. [Teneur du 25. 4. 2007]
 2 L'émolument est en règle générale prélevé de façon forfaitaire. Les prestations spéciales fournies pour
 
 le compte de la personne encadrée, telles que les expertises et les enquêtes menés par des tiers et
 autres, sont réservées.
-3 L'émolument est en règle générale perçu à l'expiration d'une période de fonctions du ou de la
+3 ... [Abrogé le 25. 4. 2007]
 
-responsable tutélaire.
-Art. 5
+Art. 5 [Teneur du 25. 4. 2007]
 Principes de calcul
-1 Si la fortune à gérer consiste en un droit à des rendements, à des jouissances ou autres revenus
 
-périodiques, la valeur comptée correspond, dans les cas où il y a lieu de se baser sur la fortune nette, à un
-montant égal à 25 fois le rendement annuel moyen.
-
-2 S'agissant des gérances de salaire, le calcul est basé sur le revenu brut annuel sans les prestations en
-
-nature.
-3 Lorsque les fortunes de plusieurs personnes encadrées sont gérées en commun et qu'il est rendu
-
-compte pour toutes à la fois, les émoluments sont calculés sur le montant de chaque fortune.
+Même si les fortunes de plusieurs personnes encadrées sont gérées en commun et qu’il est rendu compte
+pour toutes à la fois, les émoluments sont calculés sur le montant de la fortune de chacune d’entre elles.
 Art. 6
 Système de points
 1 Les émoluments de la présente ordonnance sont exprimés en nombre de points. La valeur du point est
@@ -91,74 +88,104 @@ Définition
 1 Par rémunération est entendue la rétribution versée pour l'exécution de mandats par des responsables
 
 tutélaires ainsi que pour la collaboration des membres ou mandataires de l'autorité tutélaire à
-l'établissement d'un inventaire en vertu de l'article 398 CCS [RS 210] et à l'apurement des comptes selon
-l'article 50 de la loi du 28 mai 1911 sur l'introduction du Code civil suisse [RSB 211.1] (LiCCS).
+l'établissement d'un inventaire en vertu de l'article 398 CCS [RS 210]. [Teneur du 25. 4. 2007]
 2 Sont considérées comme responsables tutélaires les personnes désignées comme tuteur, curateur ou
 
 conseil légal dans le Code civil suisse.
 Art. 9
-Compétence, calcul
+Compétence, forme, moment de la fixation [Teneur du 25. 4. 2007]
 1 La rémunération due aux responsables tutélaires en vertu des articles 416 et 417 CCS [RS 210] ainsi
 
 qu'aux membres ou mandataires de l'autorité tutélaire pour l'établissement d'un inventaire selon l'article
 398 CCS [RS 210] est fixée par l'autorité tutélaire.
-2 Lorsque la rémunération est fixée selon un barème-cadre dans la présente ordonnance, elle est calculée
+2 Le montant de la rémunération est fixé en même temps que l’approbation du rapport, dans une décision
 
-selon le temps requis, le travail fourni, l'importance de l'acte officiel accompli ou de l'acte juridique, l'intérêt
-à y procéder ainsi que la situation économique de la personne encadrée.
+rendue en règle générale à l’expiration d’une période de fonction, sous réserve des dispositions
+particulières concernant l’établissement de l’inventaire selon l’article 398 du Code civil suisse (CCS) [RS
+210]. [Teneur du 25. 4. 2007]
 3 Si la conduite ordinaire du mandat exige le concours de tiers, le montant de la rémunération est diminué
 
 proportionnellement au gain de temps ainsi réalisé par le ou la responsable tutélaire.
-Art. 10
-Forme, moment de la fixation
-Le montant de la rémunération est fixé en même temps que celui de l'émolument, dans une décision
-rendue en règle générale à l'expiration d'une période de fonctions, sous réserve des dispositions
-particulières concernant l'établissement de l'inventaire selon l'article 398 CCS [RS 210].
+Art. 10 [Teneur du 25. 4. 2007]
+Calcul [Teneur du 25. 4. 2007]
+1 Le ou la responsable tutélaire se voit accorder pour une période de fonction de deux ans une
+
+rémunération d’un pour cent de la fortune administrée, sans les immeubles. Une rémunération de trois à
+cinq pour cent du rendement brut est versée pour l’administration des immeubles.
+2 Si la rémunération calculée selon l’alinéa 1 est inférieure aux valeurs indicatives suivantes, le ou la
+
+responsable tutélaire reçoit normalement pour la période de fonction de deux ans les rémunérations
+minimales suivantes:
+a
+
+2000 à 3000 points pour une activité d’encadrement personnel soutenue, accompagnée de la
+tenue des comptes,
+
+b
+
+1000 à 2000 points pour une activité d’encadrement personnel, accompagnée de la tenue des
+comptes,
+
+c
+
+500 à 1000 points pour une activité d’encadrement personnel sans mouvements de capitaux
+notables ou pour une tenue des comptes sans activité d’encadrement personnel notable,
+
+d
+
+jusqu’à 500 points en cas de travail minime qui ne s’accompagne pas d’une tenue des comptes.
+
+3 Si la période de fonction est inférieure à deux ans, la rémunération est diminuée de manière
+
+proportionnelle.
+4 Dans des cas particuliers, il est possible de s’écarter des taux et des valeurs indicatives prévues aux
+
+alinéas 1 et 2. Il convient de motiver ces écarts dans les considérants et de les signaler par une mention
+spéciale dans les comptes.
 Art. 11
 Financement
 1 Pour les adultes encadrés, la rémunération est en principe prélevée sur leur fortune, pour autant que
 
-celle-ci s'élève au moins à 10 000 points.
+celle-ci s'élève au moins à 15 000 francs [Teneur du 25. 4. 2007] .
 2 Pour les mineurs encadrés, la rémunération est mise à la charge des parents titulaires du pouvoir de
 
 représentation légale, pour autant que cela puisse être exigé d'eux.
-Art. 12
+3 La rémunération du curateur ou de la curatrice chargée de la surveillance des relations personnelles au
 
-Remboursement a posteriori
-1 En cas de décès de l'adulte encadré, de levée pour d'autres motifs ou de transfert de la mesure
+sens de l’article 308, alinéa 2 CCS incombe aux parents qui, en règle générale, en assument chacun la
+moitié. [Introduit le 25. 4. 2007]
+Art. 12 [Teneur du 25. 4. 2007]
+Avance et financement par la commune [Teneur du 25. 4. 2007]
+1 Si les conditions ne sont pas remplies pour que le versement de la rémunération soit prélevé sur la
 
-assumée par l'autorité tutélaire, le remboursement des rémunérations versées peut être prélevé a
-posteriori sur la fortune de la personne encadrée, à condition
+fortune de la personne encadrée, la commune se charge de l’avancer.
+2 Si les conditions économiques de la personne encadrée s’améliorent a posteriori, le remboursement des
+
+avances versées pour des rémunérations durant les dix années précédentes est exigé, moyennant le
+respect de la limite de la fortune prévue à l’article 11, alinéa 1. Si les conditions d’un remboursement a
+posteriori ne sont pas remplies, la commune assume les frais de la rémunération.
+3 Les prétentions en remboursement envers d’autres collectivités qui déchargent la commune de ses frais
+
+de rémunération sont réservées.
+Art. 13 [Teneur du 25. 4. 2007]
+Remboursement en cas de décès de la personne encadrée [Teneur du 25. 4. 2007]
+1 En cas de décès de l’adulte encadré, l’autorité tutélaire peut demander que le remboursement des
+
+rémunérations versées à titre d’avance soit prélevé a posteriori sur sa fortune, à condition
 a
 
-que le versement de la rémunération n'ait pas eu lieu plus de dix ans avant le prononcé de la
-décision de remboursement;
+que le versement de la rémunération ne date pas de plus de dix ans,
 
 b
 
-que sa fortune s'élève au moins à 10 000 points après déduction de la créance de
-remboursement des frais de rémunération;
+qu’il ne s’agisse pas d’un cas de rigueur,
 
 c
 
-qu'il ne s'agisse pas d'un cas de rigueur;
+que le compte final n’ait pas encore été approuvé par l’autorité de surveillance.
 
-d
+2 Aucun droit au remboursement ne s’applique à l’encadrement de personnes mineures.
 
-que le compte final n'ait pas encore été approuvé par l'autorité de surveillance ou que la décision
-de reprise de la nouvelle autorité tutélaire n'ait pas encore été rendue.
-
-2 Tant qu'elles sont mineures, les personnes encadrées ne sont pas soumises à l'obligation de
-
-remboursement a posteriori.
-Art. 13
-Financement par la commune
-1 Si les conditions ne sont pas remplies pour que le financement ou le remboursement a posteriori soient
-
-assumés par la personne encadrée, la rémunération est supportée par la commune.
-2 Les prétentions en remboursement envers d'autres collectivités qui déchargent la commune de ses frais
-
-de rémunération sont réservées.
 3. Débours
 Art. 14
 Définition
@@ -166,27 +193,22 @@ Définition
 
 occasionnés au ou à la responsable tutélaire dans le cadre du mandat qu'il ou elle assume pour la
 personne encadrée, ainsi que ceux consécutifs à la collaboration des délégués de l'autorité tutélaire à
-l'établissement d'un inventaire selon l'article 398 CCS [RS 210] ou à l'apurement des comptes selon
-l'article 50 LiCCS [RSB 211.1].
+l'établissement d'un inventaire selon l'article 398 CCS [RS 210] et à la gestion par l’autorité tutélaire à la
+place d’un ou d’une responsable tutélaire [Teneur du 25. 4. 2007] .
 2 Les dispositions spéciales de la présente ordonnance sont réservées.
 
 Art. 15
 Compétence, calcul
-1 Le remboursement des débours du ou de la responsable tutélaire, ainsi que de ceux des délégués de
+1 L’autorité tutélaire fixe le remboursement des débours. [Teneur du 25. 4. 2007]
+2 Cette compétence peut être transmise par un règlement communal à un autre organe, qui collabore
 
-l'autorité tutélaire pour l'établissement de l'inventaire selon l'article 398 CCS [RS 210] ou l'apurement des
-comptes selon l'article 50 LiCCS [RSB 211.1] est fixé par l'organe de la commune compétent en vertu du
-règlement communal.
-2 L'organe communal compétent pour fixer le remboursement des débours observe les dispositions de la
+avec l’autorité tutélaire. [Teneur du 25. 4. 2007]
+3 ... [Abrogé le 25. 4. 2007]
 
-présente ordonnance et est tenu de collaborer avec l'autorité tutélaire.
-3 Si le règlement communal ne désigne pas l'organe compétent, le remboursement des débours est fixé
-
-par l'autorité tutélaire.
 Art. 16
 Forme, moment de la fixation
-Le montant du remboursement des débours est fixé en même temps que celui de l'émolument et de la
-rémunération, dans une décision rendue en règle générale à l'expiration d'une période de fonctions, sous
+Le montant du remboursement des débours est fixé en même temps que celui de la rémunération [Teneur
+du 25. 4. 2007], dans une décision rendue en règle générale à l'expiration d'une période de fonctions, sous
 réserve des dispositions particulières concernant l'établissement de l'inventaire selon l'article 398 CCS
 [RS 210].
 Art. 17
@@ -194,89 +216,83 @@ Débours spéciaux
 a Activité spécifique
 Si l'application de la mesure tutélaire requiert des connaissances spécialisées, le temps consacré par le
 ou la responsable tutélaire à cette activité spécifique peut être facturé comme débours sur présentation
-
 d'une note d'honoraires détaillée établie d'après les taux inférieurs des tarifs fixés par l'association
 professionnelle concernée.
 Art. 18
 b Activité de l'autorité tutélaire
-1 Les frais relatifs aux opérations et les débours de l'autorité tutélaire ne sont mis à la charge de la
+1 Les frais relatifs aux opérations et les débours de l’autorité tutélaire ne sont mis à la charge de la
 
-personne encadrée que si cette autorité prend des mesures provisoires à la place du ou de la responsable
-tutélaire au sens de l'article 386 CCS [RS 210].
+personne encadrée que si cette autorité prend des mesures à la place du ou de la responsable tutélaire.
+[Teneur du 25. 4. 2007]
 2 Les dispositions spéciales dérogatoires de la présente ordonnance sont réservées.
 
 Art. 19
 Financement
 1 Pour les adultes encadrés, le remboursement des débours est en principe prélevé sur leur fortune, pour
 
-autant que celle-ci s'élève au moins à 10 000 points après déduction des frais de rémunération.
+autant que celle-ci s'élève au moins à 4000 francs [Teneur du 25. 4. 2007] après déduction des frais de
+rémunération.
 2 Pour les mineurs encadrés, le remboursement des débours est mis à la charge des parents titulaires du
 
 pouvoir de représentation légale, pour autant que cela puisse être exigé d'eux.
-Art. 20
-Remboursement a posteriori
-1 En cas de décès de l'adulte encadré, de levée pour d'autres motifs ou de transfert de la mesure
+Art. 20 [Teneur du 25. 4. 2007]
+Avance et financement par la commune [Teneur du 25. 4. 2007]
+1 Si les conditions ne sont pas remplies pour que le montant nécessaire au remboursement des débours
 
-assumée par l'autorité tutélaire, le remboursement des débours peut être prélevé a posteriori sur la fortune
-de la personne encadrée, à condition
+soit prélevé sur la fortune de la personne encadrée, la commune se charge de l’avancer.
+2 Si les conditions économiques de la personne encadrée s’améliorent a posteriori, la restitution des
+
+avances versées pour le remboursement des débours durant les dix années précédentes est exigée,
+moyennant le respect de la limite de la fortune prévue à l’article 19, alinéa 1. Si les conditions d’une
+restitution a posteriori ne sont pas remplies, la commune assume le remboursement des débours.
+3 Les prétentions en restitution envers d’autres collectivités pour le remboursement des débours sont
+
+réservées.
+Art. 21 [Teneur du 25. 4. 2007]
+Restitution en cas de décès de la personne encadrée [Teneur du 25. 4. 2007]
+1 En cas de décès de l’adulte encadré, il est possible de demander que la restitution des remboursements
+
+de débours versés à titre d’avance soit prélevée sur sa fortune, à condition
 a
 
-que le versement des débours n'ait pas eu lieu plus de dix ans avant le prononcé de la décision
-de remboursement;
+que le versement au titre du remboursement de débours ne date pas de plus de dix ans,
 
 b
 
-que sa fortune s'élève au moins à 10 000 points après déduction de tous les frais de
-rémunération et de la créance de remboursement des débours;
+qu’il ne s’agisse pas d’un cas de rigueur,
 
 c
 
-qu'il ne s'agisse pas d'un cas de rigueur;
+que le compte final n’ait pas encore été approuvé par l’autorité de surveillance.
 
-d
+2 Aucun droit à la restitution ne s’applique à l’encadrement de personnes mineures.
 
-que le compte final n'ait pas encore été approuvé par l'autorité de surveillance ou que la décision
-de reprise de la nouvelle autorité tutélaire n'ait pas encore été rendue.
-
-2 Tant qu'elles sont mineures, les personnes encadrées ne sont pas soumises à l'obligation de
-
-remboursement a posteriori.
-Art. 21
-Financement par la commune
-1 Si les conditions ne sont pas remplies pour que le financement ou le remboursement a posteriori soient
-
-assumés par la personne encadrée, le remboursement des débours est supporté par la commune.
-2 Les prétentions en remboursement envers d'autres collectivités qui déchargent la commune du
-
-remboursement des débours sont réservées.
 II. Dispositions spéciales
 1. Etablissement de l'inventaire
 Art. 22
+
 Forme
 1 L'inventaire selon l'article 398 CCS [RS 210] doit être établi sur papier de format A4.
 2 Tous les émoluments, rémunérations et débours figureront séparément dans l'inventaire sous une
 
 rubrique spéciale.
 Art. 23
-Rémunération spéciale
+Rémunération pour l’établissement d’un inventaire [Teneur du 25. 4. 2007]
 1 Pour dresser un inventaire ou collaborer à son établissement selon l'article 398 CCS [RS 210], le ou la
 
 responsable tutélaire, le représentant ou la représentante de l'autorité tutélaire et le ou la secrétaire qui lui
-aura éventuellement été adjoint(e) peuvent porter en compte de 35 à 150 points par demi-journée au titre
-
-de rémunération.
+aura éventuellement été adjoint(e) peuvent porter en compte de 100 à 250 points [Teneur du 25. 4. 2007]
+par demi-journée au titre de rémunération.
 2 Il peut être fait appel à un ou une notaire pour l'établissement d'un inventaire selon l'article 398 CCS
 
-[RS 210] lorsque des conditions spéciales de fortune justifient pareille mesure. Le décret concernant les
-émoluments des notaires [Abrogé par L du 22. 11. 2005 sur le notariat (LN); RSB 169.11] est applicable au
-calcul de la rémunération.
+[RS 210] lorsque des conditions spéciales de fortune justifient pareille mesure. [Teneur du 25. 4. 2007]
 3 La rémunération est fixée et versée aussitôt après que l'inventaire a été dressé.
 
 Art. 24
-Emolument dû pour l'établissement d'un inventaire
-Les émoluments dus pour l'établissement d'un inventaire complet peuvent être facturés à la personne
-encadrée immédiatement ou à l'expiration de la première période de fonctions du ou de la responsable
-tutélaire.
+Emolument dû pour l’établissement d'un inventaire, remboursement de débours [Teneur du 25. 4. 2007]
+Les frais occasionnés par [Teneur du 25. 4. 2007] l'établissement d'un inventaire complet peuvent être
+facturés à la personne encadrée immédiatement ou à l'expiration de la première période de fonctions du
+ou de la responsable tutélaire.
 2. Comptes et rapports
 Art. 25
 Forme
@@ -285,7 +301,7 @@ Forme
 
 rubrique spéciale.
 Art. 26
-Rémunération, débours
+Rémunération, remboursement de débours [Teneur du 25. 4. 2007]
 1 La rémunération et les débours dus pour l'établissement des comptes et des rapports par le ou la
 
 responsable tutélaire sont fixés de façon forfaitaire d'après les dispositions générales.
@@ -298,48 +314,49 @@ Art. 27
 Emoluments spéciaux de l'autorité tutélaire
 1 Pour l'examen d'un compte ou d'un rapport au sens des articles 423 CCS [RS 210] et 49 LiCCS [RSB
 
-211.1], il peut être exigé un émolument spécial de 20 points de toute personne encadrée exerçant une
+211.1], il peut être exigé un émolument spécial de 25 [Teneur du 25. 4. 2007] points de toute personne
 
-activité lucrative.
+encadrée exerçant une activité lucrative.
 2 En outre, chaque personne encadrée paiera une surtaxe en fonction du montant de sa fortune nette
 
-selon le tableau suivant:
-un supplément de points
+selon le tableau suivant: [Alinéa 2 selon teneur du 25. 4. 2007]
+Pour chaque tranche équivalant à 1 000 000 francs supplémentaire, 250 points de plus, toutefois pas audelà de 2500 points, toute fraction de 500 000 francs de plus étant comptée pour un million.
+Supplément de points
 de plus de
 
-10 000 à 20 000 points
+CHF 15 000 à CHF 50 000
 
-15
-
-de plus de
-
-20 000 à 30 000 points
-
-30
+50
 
 de plus de
 
-30 000 à 50 000 points
+CH 50 000 à CHF 100 000
 
-40
-
-de plus de
-
-50 000 à 100 000 points
-
-80
+100
 
 de plus de
 
-100 000 à 200 000 points
+CH 100 000 à CHF 250 000
 
-140
+150
 
 de plus de
 
-200 000 à 300 000 points
+CH 250 000 à CHF 500 000
 
-160
+200
+
+de plus de
+
+CH 500 000 à CHF 750 000
+
+450
+
+de plus de
+
+CH 750 000 à CHF 1 000 000
+
+500
 
 de plus de
 
@@ -383,75 +400,93 @@ de plus de
 
 540
 
-Pour chaque tranche équivalant à 1 000 000 de points supplémentaires, 150 points de plus, toutefois pas
-au-delà de 1500 points, toute fraction de plus de 500 000 points étant comptée pour un million.
 Art. 28
-Rémunération en cas d'apurement
-1 Pour la collaboration du délégué ou de la déléguée de l'autorité tutélaire à l'examen des comptes et des
-
-rapports par le préfet ou la préfète (art. 50 LiCCS [RSB 211.1]), il peut être porté en compte 35 à 150
-points au titre de rémunération.
-2 Si les délégués de l'autorité tutélaire collaborent le même jour à l'examen de différents comptes et
-
-rapports, la rémunération doit être fixée séparément pour chaque compte.
-3 La rémunération versée au délégué ou à la déléguée de l'autorité tutélaire n'excédera pas au total 150
-
-points par demi-journée.
+... [Abrogé le 25. 4. 2007]
 4. Autres opérations de l'autorité tutélaire soumises à des émoluments
-Art. 29
+Art. 29 [Teneur du 25. 4. 2007]
 Opérations spéciales soumises à des émoluments
 Les émoluments suivants peuvent être perçus pour les opérations mentionnées ci-après:
 a
 
-pour la garde et la gérance de titres, objets de valeurs et autres, au maximum cinq pour mille par
-an de la valeur nominale, cette valeur étant arrondie aux 1000 francs supérieurs;
-pour la garde et la gérance de biens de fortune dont la valeur n'est pas déterminable, ainsi que
-de documents importants, 5 à 40 points par an;
+pour la garde d’objets de valeur, de titres et autres, au maximum cinq pour mille par an de la
+valeur au cours du jour, cette valeur étant arrondie aux 1000 francs supérieurs, les émoluments
+déjà versés concernant les dépôts bancaires devant être déduits;
 
 b
 
-pour la prise de mesures provisoires (art. 386 CCS [RS 210] et 31 LiCCS [RSB 211.1]), 20 à 120
-points, auxquels s'ajoutent les débours pour la publication des mesures;
+pour la garde de biens de fortune dont la valeur n’est pas déterminable, ainsi que de documents
+importants, 10 à 50 points par an;
 
 c
 
-pour l'institution d'une curatelle sur un adulte ou une personne morale et pour la demande de
-limitation (conseil légal) ou de retrait de l'exercice des droits civils (interdiction), ainsi que pour la
-levée d'une mesure, y compris les démarches que cela implique et la représentation en justice,
-25 à 300 points;
+pour la prise de mesures provisoires (art. 386 CCS et art. 31 LiCCS), 50 à 250 points auxquels
+s’ajoutent les débours pour la publication des mesures;
 
 d
 
-pour la nomination d'un ou d'une autre responsable tutélaire reprenant l'exécution d'une mesure
-déjà en cours, 20 à 260 points; aucun émolument n'est perçu en cas de reconduction incontestée
-dans ses fonctions du ou de la responsable tutélaire à la fin de sa période de fonctions;
+pour l’institution d’une curatelle sur un adulte ou une personne morale et pour la demande de
+limitation (conseil légal) ou de retrait de l’exercice des droits civils (interdiction), ainsi que pour la
+levée d’une mesure, y compris les démarches que cela implique et la représentation en justice,
+50 à 500 points;
 
 e
 
-pour l'examen et le jugement de recours formés contre le ou la responsable tutélaire (art. 420
-CCS [RS 210]), 50 à 500 points;
+pour la nomination d’un ou d’une autre responsable tutélaire reprenant l’exécution d’une mesure
+déjà en cours, 50 à 300 points; aucun émolument n’est perçu en cas de reconduction incontestée
+dans ses fonctions du ou de la responsable tutélaire à la fin de sa période de fonction;
 
 f
 
-pour les mesures prises et les ordonnances rendues en droit de l'adoption et de la filiation (art.
-264 à 327 CCS), dans la mesure où les circonstances le justifient à titre exceptionnel, 20 à 260
-points;
+pour l’examen et le jugement de recours formés contre le ou la responsable tutélaire (art. 420
+CCS), 50 à 500 points;
 
 g
 
-pour les consentements relatifs aux actes juridiques mentionnés aux chiffres 1 à 9 et 11 de
-l'article 421 CCS, 30 à 500 points;
+pour les mesures prises et les ordonnances rendues en droit de l’adoption et de la filiation (art.
+264 à 327 CCS), dans la mesure où les circonstances le justifient à titre exceptionnel, 50 à 500
+points;
 
 h
 
-pour les décisions rendues conformément aux articles 404 et 422 CCS, 15 à 115 points;
+pour les rapports concernant l’attribution des enfants dans les procédures de divorce et de
+protection de l’union conjugale, 250 à 1000 points;
 
 i
 
-pour les mesures prises et les ordonnances rendues conformément aux articles 551 à 555 CCS,
-les déclarations fiscales de successions et les demandes de remboursement de l'impôt anticipé
-en cas de succession, pour autant que la commune n'ait édicté aucune autre réglementation, 30
-à 500 points.
+pour la représentation en justice de l’enfant au sens de l’article 146 CCS, 75 à 150 points par
+heure;
+
+k
+
+pour l’inventaire de la fortune de l’enfant et l’autorisation de prélèvements sur les biens de
+l’enfant, 50 à 500 points;
+
+l
+
+pour l’attribution de l’autorité parentale conjointe (art. 298a CCS), élaboration et approbation de
+la convention incluses, 50 à 750 points;
+
+m pour l’établissement de la paternité et la détermination des contributions d’entretien, 50 à 750
+points;
+n
+
+pour la réglementation des relations personnelles, 50 à 750 points;
+
+o
+
+pour la modification de jugements relevant du droit du mariage (art. 134 CCS), 50 à 750 points;
+
+p
+
+pour les consentements relatifs aux actes juridiques mentionnés aux chiffres 1 à 9 et 11 de
+l’article 421 CCS, 50 à 500 points;
+
+q
+
+pour les mesures prises et les ordonnances rendues conformément aux articles 490 et 551 à 555
+CCS, les déclarations fiscales de successions et les demandes de remboursement de l’impôt
+anticipé en cas de succession, pour autant que la commune n’ait édicté aucune autre
+réglementation, 50 à 750 points.
 
 Art. 30
 Extraits et copies
@@ -460,7 +495,6 @@ de l'ordonnance du 22 février 1995 fixant les émoluments de l'administration c
 applicables, pour autant que la commune n'ait édicté aucune autre réglementation.
 III. Voies de droit
 Art. 31
-
 1 Conformément à la loi du 23 mai 1989 sur la procédure et la juridiction administratives [RSB 155.21] , la
 
 fixation des émoluments, des rémunérations ou des débours peut faire l'objet d'un recours administratif
@@ -487,3 +521,9 @@ le chancelier: Nuspliger
 Appendice
 17.1.1996 O
 ROB 96–20; en vigueur dès le 1. 4. 1996
+Modifications
+25.10.2006 O
+ROB 06–122; O sur l'adaptation d'ordonnances aux nouvelles législations sur les avocats et les avocates;
+en vigueur dàs le 1. 1. 2007
+25.4.2007 O
+ROB 07–47; en vigueur dès le. 1. 7. 2007
