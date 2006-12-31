@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "217.650"
 title: "Verordnung über den Fähigkeitsausweis der Grundbuchverwalter"
 lang: "it"
-version: "1996-04-01"
-source: "https://www.lexfind.ch/tolv/48827/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48828/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9209"
 format: "pdf"
 ---
@@ -29,9 +29,9 @@ Art.
 
 Commissione d'esame
 
-2 Il Dipartimento dell'interno e dell'economia pubblica nomina il presidente, due membri e tre supplenti della
+2 Il Dipartimento dell'economia pubblica e socialità nomina il presidente, due membri e tre supplenti della commissione
 
-commissione d'esame. Almeno un membro deve essere ufficiale del registro fondiario in carica.
+d'esame. Almeno un membro deve essere ufficiale del registro fondiario in carica.
 2
 
 3 Il Dipartimento può nominare in più un segretario della commissione d'esame.
@@ -147,10 +147,9 @@ CSC 217.100
 
 2
 
-Testo giusta art. 1 cif. 3 dell'ordinanza sullo sgravio del Governo del 12 mar. 1996, entrata in vigore il 1o apr. 1996 (non
-tradotta), vedi AGS 1996, 3567
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4282; entrato in vigore il 1° gen. 2007
 
 3
 
-Testo giusta art. 1 cif. 3 dell'ordinanza sullo sgravio del Governo del 12 mar. 1996, entrata in vigore il 1o apr. 1996 (non
+Testo giusta art. 1 n. 3 dell'ordinanza sullo sgravio del Governo del 12 mar. 1996, entrata in vigore il 1o apr. 1996 (non
 tradotta), vedi AGS 1996, 3567

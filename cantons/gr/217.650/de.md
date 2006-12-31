@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "217.650"
 title: "Verordnung über den Fähigkeitsausweis der Grundbuchverwalter"
 lang: "de"
-version: "1996-04-01"
-source: "https://www.lexfind.ch/tolv/48827/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48828/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9209"
 format: "pdf"
 ---
@@ -29,9 +29,9 @@ Art.
 
 Prüfungskommission
 
-2 Das Departement des Innern und der Volkswirtschaft wählt den Präsidenten, zwei Mitglieder und drei Stellvertreter
+2 Das Departement für Volkswirtschaft und Soziales wählt den Präsidenten, zwei Mitglieder und drei Stellvertreter der
 
-der Prüfungskommission. Mindestens ein Mitglied muss amtierender Grundbuchverwalter sein.
+Prüfungskommission. Mindestens ein Mitglied muss amtierender Grundbuchverwalter sein.
 2
 
 3 Das Departement kann zusätzlich einen Sekretär der Prüfungskommission wählen.
@@ -150,8 +150,7 @@ BR 217.100
 
 2
 
-Fassung gemäss Revision durch Art. 1 Ziff. 3 der Verordnung über die Entlastung der Regierung vom 12. März 1996;
-AGS 1996, 3567; auf den 1. April 1996 in Kraft getreten
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4282; am 1. Januar 2007 in Kraft getreten
 
 3
 
