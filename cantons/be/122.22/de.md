@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.22"
 title: "Verordnung über die Meldung wegziehender Ausländer"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/129346/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/129358/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23029"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 25 Absatz 1 des Bundesgesetzes vom 26. März 1931 über Aufenthalt und
 Niederlassung der Ausländer [SR 142.20], des Bundesratsbeschlusses vom 20. Januar 1971 über die
 Meldung wegziehender Ausländer [SR 142.212] und Artikel 69 Absatz 1 des Einführungsgesetzes zum
-Schweizerischen Strafgesetzbuch vom 6. Oktober 1940 [BSG 311],
+Schweizerischen Strafgesetzbuch vom 6. Oktober 1940 [BSG 311.1],
 beschliesst:
 Art. 1
 Meldepflicht des Arbeitsgebers
@@ -75,8 +75,8 @@ der Städte Bern, Biel und Thun für den Verkehr unter sich und mit den kantonal
 Art. 6
 Strafbestimmungen
 Zuwiderhandlungen gegen die vorliegende Verordnung und die gestützt darauf erlassenen Verfügungen
-werden gemäss Artikel 23, Absatz 3 des Bundesgesetzes vom 26. März 1931 über Aufenthalt und
-Niederlassung der Ausländer mit Busse bis zu 2000 Franken bestraft.
+werden gemäss Artikel 23, Absatz 6 [Fassung vom 26. 4. 2006] des Bundesgesetzes vom 26. März 1931
+über Aufenthalt und Niederlassung der Ausländer mit Busse bis zu 2000 Franken bestraft.
 Art. 7
 Vollzug
 Die Polizei- und Militärdirektion wird mit dem Vollzug dieser Verordnung beauftragt.
@@ -91,8 +91,10 @@ Der Staatsschreiber i.V.: Kehrli
 Anhang
 3.3.1971 V
 GS 1971/112, in Kraft am 27. 3. 1971
-Änderung
+Änderungen
 31.3.1993 V
 GS 1993/268, in Kraft am 1. 4. 1993
 20.12.2000 V
 BAG 01–9, in Kraft am 1. 1. 2001
+26.4.2006 V
+BAG 06–49, in Kraft am 1. 1. 2007
