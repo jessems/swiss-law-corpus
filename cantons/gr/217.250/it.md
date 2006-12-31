@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "217.250"
 title: "Verordnung über die amtliche Vermessung im Kanton Graubünden"
 lang: "it"
-version: "1994-09-01"
-source: "https://www.lexfind.ch/tolv/48890/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48899/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9226"
 format: "pdf"
 ---
@@ -74,7 +74,8 @@ Autorità e uffici competenti
 
 Governo
 
-Al Governo spettano segnatamente le seguenti competenze:
+1 Al Governo spettano segnatamente le seguenti competenze:
+
 a)
 
 emanare le necessarie disposizioni di attuazione, regolamenti, istruzioni e tariffe;
@@ -133,13 +134,17 @@ n)
 
 fissare i confini comunali, se i comuni non ottemperano a questo obbligo.
 
+2
+
+5 Le decisioni del Governo sulla base delle lettere da e) a n) sono definitive.
+
 Art.
 
 5
 
 Dipartimento
 
-1 Al Dipartimento dell'interno e dell'economia pubblica spetta:
+1 Al Dipartimento dell'interno e dell'economia pubblica 6 spetta:
 
 a)
 
@@ -147,9 +152,9 @@ l'alta sorveglianza cantonale sulla misurazione ufficiale;
 
 b)
 
-giudicare gravami contro la trascuranza di doveri e la violazione dei doveri d'ufficio da parte delle persone
-cooperanti alla terminazione e alla misurazione ufficiale nonché contro le decisioni contabili emanate dal comune;
+7 giudicare ricorsi contro la trascuranza di doveri e la violazione dei doveri d'ufficio da parte delle persone
 
+cooperanti alla terminazione e alla misurazione ufficiale nonché contro le decisioni contabili emanate dal comune;
 c)
 
 l'evasione delle opposizioni ai sensi dell'articolo 20.
@@ -163,7 +168,7 @@ Art.
 
 Ufficio della bonifica e misurazione fondiaria
 
-All'Ufficio della bonifica e misurazione fondiaria spetta:
+All'Ufficio della bonifica e misurazione fondiaria 8 spetta:
 a)
 
 l'osservanza e l'imposizione del programma di misurazione stabilito dal Governo;
@@ -343,23 +348,28 @@ pubblicamente gli schizzi di terminazione.
 
 passa in giudicato.
 Art.
+1
 
 14
 
 Mezzi legali
 
-1 Entro 20 giorni dalla pubblicazione chiunque comprova un interesse legale tutelabile può presentare opposizione scritta
+9 Entro 30 giorni dalla pubblicazione chiunque comprova un interesse legale tutelabile può presentare opposizione
 
-alla commissione di terminazione. L'opposizione deve contenere un petito, la fattispecie e una motivazione. Ad essa
-deve essere allegato uno schizzo. Per la procedura dinanzi alla commissione di terminazione fanno stato a titolo
-sussidiario le disposizioni della legge sulla procedura nelle pratiche amministrative e costituzionali 5 .
+scritta alla commissione di terminazione. L'opposizione deve contenere un petito, la fattispecie e una motivazione. Ad
+essa deve essere allegato uno schizzo. Per la procedura dinanzi alla commissione di terminazione fanno stato a titolo
+sussidiario le disposizioni della legge sulla giustizia amministrativa 10 per la procedura dinanzi ad autorità
+amministrative.
 2 La commissione di terminazione cerca con l'aiuto dell'ingegnere geometra di mettere d'accordo i proprietari fondiari
 
-interessati. Se necessario essa richiede la presa di posizione dell'Ufficio della bonifica e misurazione fondiaria. Se un
+interessati. Se necessario essa richiede la presa di posizione dell'Ufficio della bonifica e misurazione fondiaria 11 . Se un
 accordo non è possibile, essa prende subito una decisione scritta.
-3 Nella decisione relativa all'opposizione la commissione di terminazione fissa alle parti un termine di 20 giorni per
 
-promuovere un'eventuale azione civile di accertamento dei confini (art. 669 CC) 6 .
+3
+
+12 Nella decisione relativa all'opposizione la commissione di terminazione fissa alle parti un termine di 30 giorni per
+
+promuovere un'eventuale azione civile di accertamento dei confini (art. 669 CC) 13 .
 Art.
 
 15
@@ -425,14 +435,18 @@ commissione di terminazione. L'opposizione deve contenere un petito, la fattispe
 2 Ciò che è già stato deciso nella procedura secondo l'articolo 14 capoversi 2 e 3 non può più essere oggetto
 
 dell'opposizione.
-3 La commissione di terminazione cerca con l'aiuto dell'ingegnere geometra di mettere d'accordo il più presto possibile i
+3
 
-proprietari fondiari interessati. Se un accordo non è possibile, essa trasmette l'opposizione al dipartimento competente
-per la decisione. Questa decisione può essere impugnata entro 20 giorni mediante ricorso presso il Tribunale
-amministrativo con riserva del capoverso 4.
-4 Quando si tratta di controversie su confini o proprietà che non siano già state decise nella procedura di terminazione, il
+14 La commissione di terminazione cerca con l'aiuto dell'ingegnere geometra di mettere d'accordo il più presto possibile
 
-dipartimento fissa all'opponente un termine di 20 giorni per promuovere un'eventuale azione civile.
+i proprietari fondiari interessati. Se un accordo non è possibile, essa trasmette l'opposizione al dipartimento competente
+per la decisione. Questa decisione può essere impugnata entro 30 giorni mediante ricorso presso il Tribunale
+amministrativo, con riserva del capoverso 4.
+4
+
+15 Quando si tratta di controversie su confini o proprietà che non siano già state decise nella procedura di
+
+terminazione, il dipartimento fissa all'opponente un termine di 30 giorni per promuovere un'eventuale azione civile.
 Art.
 
 21
@@ -471,16 +485,18 @@ d)
 i punti fissi di livellazione;
 
 e)
-Art.
 
 gli idrometri.
+
+Art.
+
 23
 
 2. Protezione
 
 1 Le azioni e i provvedimenti che pregiudicano la sicurezza dei segni di misurazione sono vietati. Restano riservate le
 
-norme del codice penale svizzero 7 (art. 145, 256, 257, 268, 286 CP).
+norme del codice penale svizzero 16 (art. 145, 256, 257, 268, 286 CP).
 2 I comuni sono tenuti a far controllare periodicamente dall'ingegnere geometra l'assicurazione dei punti fissi planimetrici
 
 e altimetrici, se necessario, a farli ricostruire. E' loro compito ispezionare periodicamente i confini comunali. La rimozione
@@ -503,9 +519,9 @@ Consultazione e diffusione
 
 richiesta vanno rilasciati estratti e analisi. Restano riservate le disposizioni sulla tutela dei dati e il carattere pubblico del
 registro fondiario.
-2 I geometri revisori e l'Ufficio della bonifica e misurazione fondiaria sono competenti per la diffusione di copie dei piani o
+2 I geometri revisori e l'Ufficio della bonifica e misurazione fondiaria 17 sono competenti per la diffusione di copie dei
 
-di estratti dalle parti integranti della misurazione ufficiale.
+piani o di estratti dalle parti integranti della misurazione ufficiale.
 Art.
 
 26
@@ -521,7 +537,7 @@ Art.
 
 Consegna di parti integranti della misurazione ufficiale
 
-1 Il geometra revisore è tenuto a rimettere gratuitamente su richiesta all'Ufficio della bonifica e misurazione fondiaria le
+1 Il geometra revisore è tenuto a rimettere gratuitamente su richiesta all'Ufficio della bonifica e misurazione fondiaria 18 le
 
 parti integranti della misurazione ufficiale destinate alla sicurezza, tenuta a giorno e verifica.
 2 Le parti integranti della misurazione ufficiale, conservate presso l'Ufficio della bonifica e misurazione fondiaria, vengono
@@ -574,7 +590,6 @@ Art.
 Anticipi sulle spese
 
 A copertura delle spese della tenuta a giorno i comuni possono esigere anticipi dagli interessati indicati nell'articolo 37.
-
 VII. Ripartizione delle spese
 Art.
 
@@ -753,7 +768,7 @@ Art.
 
 Entrata in vigore
 
-Il Governo fissa la data dell'entrata in vigore della presente ordinanza 8 .
+Il Governo fissa la data dell'entrata in vigore della presente ordinanza 19 .
 Note finali
 1
 
@@ -761,7 +776,8 @@ M dell‘8 feb. 1994, 8; PGC 1994/95, 104
 
 2
 
-CSC 110.100
+La nuova Costituzione non contiene una corrispondente norma di delega (cfr. art. 103 cpv. 1 e 2 Cost. cant.); CSC
+110.100
 
 3
 
@@ -773,16 +789,66 @@ RS 210
 
 5
 
-CSC 370.500
+Introduzione giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5016; entrata in vigore il 1° gen. 2007
 
 6
 
-RS 210
+Ora Dipartimento dell'economia pubblica e socialità
 
 7
 
-RS 311.0
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa del 31 ago. 2006; entrato in vigore il 1° gen. 2007
 
 8
+
+Ora Ufficio per l'agricoltura e la geoinformazione
+
+9
+
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5016; entrato in vigore il 1° gen. 2007
+10
+
+CSC 370.100
+
+11
+
+Ora Ufficio per l'agricoltura e la geoinformazione
+
+12
+
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5016; entrato in vigore il 1° gen. 2007
+
+13
+
+RS 210
+
+14
+
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5016; entrato in vigore il 1° gen. 2007
+
+15
+
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5016; entrato in vigore il 1° gen. 2007
+
+16
+
+RS 311.0
+
+17
+
+Ora Ufficio per l'agricoltura e la geoinformazione
+
+18
+
+Ora Ufficio per l'agricoltura e la geoinformazione
+
+19
 
 Dichiarata in vigore per il 1o set. 1994 con DG del 27 giu. 1994
