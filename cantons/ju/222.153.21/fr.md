@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "222.153.21"
-title: "Contrat-type de travail pour les travailleurs agricoles et le service de maison dans l'agriculture"
+title: "Contrat-type de travail pour le personnel d'exploitation et de maison dans l'agriculture"
 lang: "fr"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/49401/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49402/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9319"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 222.153.21
 
 Contrat-type de travail
-pour les travailleurs agricoles et le service de maison dans
-l'agriculture
+pour le personnel d'exploitation et de maison dans
+l'agriculture7)
 du 20 décembre 1995
 
 Le Gouvernement de la République et Canton du Jura,
@@ -67,6 +67,7 @@ CO).
 Le travailleur doit se conformer à l'ordre de la maison, qui doit être établi de
 manière à tenir équitablement compte des intérêts personnels du travailleur
 (art. 332 du Code civil suisse (CC)4)).
+
 Réparation des
 dommages
 
@@ -76,6 +77,7 @@ intentionnellement ou par négligence (art. 321e, al. 1, CO).
 
 Il est tenu de signaler immédiatement à l'employeur les dommages qu'il
 constate.
+
 3
 
 Dans la mesure où la réparation du dommage incombe au travailleur,
@@ -98,6 +100,7 @@ commandées par l'expérience, applicables en l'état de la technique, et
 adaptées aux conditions de l'exploitation ou du ménage, dans la mesure où
 les rapports de travail et la nature du travail permettent équitablement de
 l'exiger de lui (art. 328, al. 2, CO).
+
 4
 
 L'employeur peut louer ou prêter les services d'un travailleur à titre
@@ -105,6 +108,16 @@ temporaire à une autre entreprise agricole; dans ces cas, le travailleur reste
 lié à l'employeur par le présent contrat-type et il n'existe pas de relation
 contractuelle entre le travailleur et l'entreprise agricole qui a recours à ses
 services.
+
+5
+
+Demeurent réservées les législations fédérales et cantonales sur la main
+d'œuvre étrangère.8)
+
+2
+
+222.153.21
+
 Durée du travail
 
 Art. 5 1 La durée hebdomadaire du travail est de 55 heures en moyenne
@@ -114,9 +127,11 @@ annuelle, elle ne peut toutefois dépasser 60 heures par semaine.
 La durée quotidienne du travail ne doit pas dépasser, en règle générale,
 11 heures durant les mois de mai à septembre et 10 heures pendant les
 autres mois.
-2
+3
 
-222.153.21
+En fixant l'horaire de travail, l'employeur doit tenir compte des intérêts du
+travailleur, en particulier de ses obligations familiales, dans une mesure
+compatible avec ceux de l'entreprise.8)
 Heures de travail
 supplémentaires
 
@@ -160,26 +175,27 @@ avec un dimanche.
 3
 
 Le travailleur a congé, en outre, les jours fériés suivants : Nouvel-An,
-Vendredi-Saint, Ascension, Fête-Dieu, 1er Août, Assomption, Toussaint et
-Noël.
+Vendredi-Saint, Ascension, Fête-Dieu, 23 juin, 1er Août, Assomption,
+Toussaint et Noël.9)
+3
+
+222.153.21
 4
 
 L'employeur peut exceptionnellement grouper les jours de congé auxquels le
 travailleur peut prétendre ou accorder deux demi-jours au lieu d'un jour
 complet, si des conditions particulières le justifient et si le travailleur y consent
 (art. 329, al. 2, CO).
+
 5
 
 Les parties tiennent équitablement compte de leurs intérêts réciproques pour
 fixer les heures et jours de congé (art. 329, al. 4, CO).
+
 6
 
 Si la nourriture fait partie du salaire en nature, le travailleur est autorisé à
 prendre ses repas chez l'employeur aussi pendant ses jours de congé.
-
-3
-
-222.153.21
 
 Congés
 extraordinaires
@@ -199,6 +215,7 @@ d'une sœur, d'un des beaux-parents, d'un beau-frère ou d'une belle-sœur.
 Lorsque le contrat est résilié, l'employeur doit laisser au travailleur le temps
 libre nécessaire, mais au maximum deux fois deux heures par semaine, pour
 chercher un nouvel emploi.
+
 Devoirs religieux,
 cours et
 conférences
@@ -212,6 +229,7 @@ bonne marche de l'entreprise, l'accès aux cours et conférences ayant un
 caractère instructif. Si ces manifestations n'ont pas un caractère
 professionnel, les heures de travail perdues peuvent être remplacées en
 dehors de l'horaire normal de travail.
+
 Vacances
 
 Art. 11 1 L'employeur accorde au travailleur, chaque année de service,
@@ -219,9 +237,12 @@ quatre semaines de vacances au moins et cinq semaines au moins au
 travailleur jusqu'à l'âge de 20 ans révolus (art. 329a, al. 1, CO).
 2
 
-L'employeur accorde cinq semaines de vacances au travailleur qui est resté
-vingt ans à son service ou à celui qui a 50 ans et qui est resté au moins cinq
-ans à son service.
+L'employeur accorde cinq semaines de vacances au travailleur dès le début
+de l'année au cours de laquelle il atteint l'âge de 50 ans.9)
+
+4
+
+222.153.21
 3
 
 Les vacances sont fixées proportionnellement à la durée des rapports de
@@ -238,67 +259,31 @@ dans la mesure où il ne prend pas ses repas chez l'employeur.
 2
 
 L'indemnité de pension se règle d'après les taux fixés par l'assurancevieillesse et survivants (AVS).
-
-4
-
-222.153.21
 3
 
 D'un commun accord, l'indemnité de pension peut aussi consister en
 prestations en nature.
 Salaire
 
-Art. 13 1 Le travailleur a droit à un salaire en espèces et, dans la mesure où
-le contrat le prévoit, à des prestations en nature (logement, nourriture,
-blanchissage).
+Art. 139) 1 Le salaire brut contractuel minimum de référence est fixé à 3 090
+francs par mois, 13ème salaire inclus.12)
 2
 
-Le salaire net en espèces ne doit pas être inférieur à 1 800 francs par mois
-pour le travailleur au bénéfice du certificat fédéral de capacité d'agriculteur et
-à 1 280 francs par mois pour les travailleurs non qualifiés.
+Il comprend une part de salaire en espèces ainsi que, cas échéant, des
+prestations en nature (nourriture, logement, entretien du linge).
 3
 
-Lorsque les prestations en nature ne sont pas fournies, ou qu'elles le sont
-partiellement, il y a lieu d'augmenter équitablement la rétribution en espèces.
+Il est modulé à la hausse ou à la baisse, en fonction des critères suivants :
+
+a) âge de l'employé;
+b) durée de l'engagement;
+c) formation professionnelle;
+d) expérience professionnelle.
 4
 
-Le salaire en espèces, y compris les prestations sociales et le supplément
-éventuel pour heures supplémentaires, doit être payé au plus tard le dernier
-jour du mois, pendant les heures de travail. Si le dernier jour du mois tombe
-un dimanche ou un jour férié officiel, le paiement du salaire a lieu le jour
-ouvrable précédent.
-5
+Les détails sont réglés en annexe.
 
-Un décompte détaillé mentionnant les retenues faites sur le salaire brut doit
-être remis chaque mois au travailleur (AVS, assurances, impôt à la source,
-divers).
-6
-
-Sauf dispositions contraires, les allocations familiales sont versées
-intégralement au travailleur, en plus du salaire convenu.
-Gratification
-
-Art. 14 1 Le travailleur a doit à une gratification à la fin de chaque année
-correspondant :
-a) à un quart du salaire mensuel net à la fin de la première année de service;
-b) à la moitié du salaire mensuel net à la fin de la deuxième année de service
-consécutive;
-c) aux trois quarts du salaire mensuel net à la fin de la troisième année de
-service consécutive;
-d) à un salaire mensuel net dès la fin de la quatrième année de service
-consécutive.
-2
-
-Si les rapports de travail sont saisonniers, la gratification peut être réduite au
-prorata temporis.
-3
-
-Les contrats saisonniers consécutifs donnent droit à la gratification
-conformément à l'alinéa 2.
-
-5
-
-222.153.21
+Art. 1410)
 Nourriture
 
 Art. 15 Le travailleur a droit à une nourriture saine et suffisante.
@@ -317,16 +302,21 @@ chambre de famille ou dans un autre local habitable et chauffé en hiver.
 
 L'employeur mettra à la disposition du travailleur marié un logement sain,
 rationnel et adapté aux conditions familiales.
+5
+
+222.153.21
 4
 
 Des sous-locataires ne pourront habiter dans les locaux mis à disposition
 qu'avec l'assentiment de l'employeur.
+
 5
 
 Si l'employeur met à la disposition du travailleur un logement, la résiliation
 des rapports de travail signifiera aussi l'extinction du droit d'utilisation du
 logement. Les dispositions obligatoires du droit fédéral concernant la
 protection des locataires sont réservées.
+
 Collaboration
 des proches du
 travailleur
@@ -338,6 +328,7 @@ pension à la table de l'employeur.
 
 La pension peut être remplacée par des prestations en nature ou par une
 indemnité correspondante.
+
 3
 
 L'épouse du travailleur disposera du temps nécessaire à l'entretien de son
@@ -352,20 +343,10 @@ sans qu'il y ait faute de sa part et pour des raisons inhérentes à sa personne
 telles que maladie, accident, grossesse, accouchement, exercice d'une
 fonction publique ou accomplissement d'une obligation légale autre que le
 service militaire, a droit au salaire intégral (en espèces et en nature) suivant :
-−
-−
-−
-−
-
 pendant un mois au cours des 1ère et 2ème années de service;
 pendant deux mois dès la 3ème et jusqu'à la 5ème année de service;
 pendant trois mois dès la 6ème et jusqu'à la 10ème année de service;
 pendant quatre mois dès la 11ème année de service.
-
-6
-
-222.153.21
-
 2
 
 Lorsque le travailleur vit dans le ménage de l'employeur, celui-ci accorde au
@@ -373,11 +354,17 @@ travailleur empêché de travailler sans sa faute pour cause de maladie,
 d'accident, de grossesse ou d'accouchement, les soins et secours médicaux
 pour un temps limité, correspondant à celui de l'alinéa 1 (art. 328a, al. 2 et 3,
 CO).
+
 3
 
 En cas de maladie ou d'accident du travailleur, l'indemnité journalière versée
 par la caisse-maladie ou par l'assurance-accidents peut être déduite du
 salaire dans la mesure où elle est versée au travailleur.
+
+6
+
+222.153.21
+
 Versement de
 salaire en cas de
 service militaire
@@ -400,17 +387,21 @@ desquelles il remplissait une obligation d'entretien (art. 338, al. 2, CO).
 
 Assurancemaladie
 
-Art. 21 1 L'employeur rend le travailleur attentif à son obligation de s'assurer
-contre la maladie.
+Art. 219) 1 L'employeur rend le travailleur attentif à son obligation de s'assurer
+contre la maladie (assurance de base), conformément à la LAMal11) et à ses
+dispositions d'exécution.
 2
 
-L'employeur affilie le travailleur à une assurance d'indemnité journalière ou
-veille à ce que cette assurance soit ajoutée à l'assurance-maladie.
+L'employeur affilie le travailleur engagé pour une durée contractuelle d'au
+moins trois mois à une assurance d'indemnité journalière ou veille à ce que
+cette assurance soit ajoutée à l'assurance-maladie. L'indemnité journalière
+sera au moins égale à 80 % du salaire, durant au moins 720 jours dans une
+période de 900 jours consécutifs, avec un délai d'attente de 30 jours.
 3
 
-L'employeur paie 50 % des primes de l'assurance-maladie et d'indemnité
-journalière.
 Assuranceaccidents
+
+L'employeur paie 50 % des primes de l'assurance d'indemnité journalière.
 
 Art. 22 1 L'employeur est tenu d'assurer le travailleur contre les accidents et
 maladies professionnels et contre les accidents non professionnels
@@ -421,24 +412,24 @@ législation d'exécution.
 Les primes de l'assurance contre les accidents et maladies professionnels
 sont à la charge de l'employeur, celle de l'assurance contre les accidents non
 professionnels à la charge du travailleur.
-
-7
-
-222.153.21
-
 AVS, AI, APG,
 AC et allocations
 familiales
 
 Art. 23 1 L'employeur et le travailleur versent les cotisations légales à
 l'assurance-vieillesse et survivants, à l'assurance-invalidité, au régime des
-allocations pour perte de gain en faveur des personnes servant dans l'armée
-ou dans la protection civile et à l'assurance-chômage.
+allocations pour perte de gain en cas de service et de maternité et à
+l'assurance-chômage.9)
 2
 
 L'employeur verse en outre au régime fédéral des allocations familiales les
 contributions légales dues sur les salaires en espèces ou en nature payés
 dans son exploitation.
+
+7
+
+222.153.21
+
 Prévoyance
 professionnelle
 
@@ -453,6 +444,7 @@ L'employeur paie la moitié des primes au moins.
 Les dispositions de la loi du 25 juin 1982 sur la prévoyance professionnelle
 vieillesse, survivants et invalidité (LPP)6) et des textes d'exécution s'y
 rapportant sont réservées.
+
 Résiliation
 pendant le temps
 d'essai
@@ -467,6 +459,7 @@ Lorsque, pendant le temps d'essai, le travail est interrompu par suite de
 maladie, d'accidents ou d'accomplissement d'une obligation légale incombant
 au travailleur sans qu'il ait demandé de l'assumer, le temps d'essai est
 prolongé d'autant.
+
 Résiliation après
 le temps d'essai
 
@@ -478,6 +471,7 @@ deuxième à la cinquième année de service, de trois mois ultérieurement.
 Les dispositions particulières du Code des obligations concernant la
 résiliation du contrat de travail en temps inopportun (grossesse, maladie,
 accident, service militaire, etc.) sont réservées (art. 336c et 336d CO).
+
 Motivation du
 congé et
 résiliation
@@ -491,9 +485,7 @@ En cas de résiliation abusive au sens de l'article 336 du Code des
 obligations, la partie qui reçoit le congé et entend demander une indemnité
 doit faire opposition au congé par écrit auprès de l'autre partie, au plus tard
 jusqu'à la fin du délai de congé (art. 336b CO).
-8
 
-222.153.21
 Résiliation
 immédiate pour
 justes motifs
@@ -502,6 +494,10 @@ Art. 28 L'employeur et le travailleur peuvent résilier immédiatement le contra
 en tout temps pour de justes motifs; la partie qui résilie immédiatement le
 contrat doit motiver sa décision par écrit si l'autre partie le demande (art. 337
 CO).
+
+8
+
+222.153.21
 
 Certificat
 
@@ -554,20 +550,21 @@ travail
 Art. 32 L'employeur remet un exemplaire du présent contrat-type de travail
 au travailleur.
 
-9
-
-222.153.21
-
 Dispositions
 supplétives
 
 Art. 33 1 Les dispositions du Code des obligations concernant le contrat de
 travail sont applicables à toutes les questions qui ne sont pas réglées par le
 contrat-type.
+
+9
+
+222.153.21
 2
 
 Demeurent réservées, lors de l'entrée en vigueur du présent contrat-type,
 les situations acquises plus favorables aux travailleurs.
+
 Dispositions
 auxquelles il ne
 peut être dérogé
@@ -622,6 +619,67 @@ Le chancelier : Sigismond Jacquod
 
 222.153.21
 
+Annexe8)
+Calcul du salaire minimal (art. 13)
+Fr.
+Salaire brut de référence, 13ème salaire inclus, versé 12 fois par
+année :
+Déductions pour prestations en nature :
+a) logement et nourriture :
+b) entretien du linge :
+Salaire brut de référence en espèces :
+
+3 090.-12)
+- 990.-12)
+- 60.2 040.-
+
+Modulation du salaire brut de référence en espèces (art. 13, al. 3)
+a) le salaire brut de référence en espèces est modulé à la baisse
+lorsque l'employé n'a pas encore atteint l'âge de 25 ans et à la
+hausse lorsqu'il est âgé de 50 ans au moins :
+moins de 19 ans :
+de 19 à 24 ans :
+dès 50 ans :
+
+- 408.- 204.+ 204.-
+
+b) le salaire brut de référence en espèces est modulé à la baisse
+lorsque la durée de l'engagement est inférieure à 10 mois :
+moins de 6 mois :
+de 6 à 9 mois :
+
+- 408.- 204.-
+
+c) le salaire brut de référence en espèces vaut lorsque l'employé a
+terminé avec succès un apprentissage ou lorsqu'il dispose d'un
+diplôme délivré par une école spécialisée; il est modulé à la
+baisse lorsque le niveau de formation est inférieur et à la hausse
+lorsqu'il est supérieur :
+pas de qualification :
+pas de qualification, mais conduite du tracteur :
+CFC en agriculture :
+brevet fédéral d'agriculteur ou d'agricultrice, brevet fédéral de
+paysanne :
+maîtrise fédérale d'agriculteur ou d'agricultrice, diplôme
+supérieur de paysanne :
+
++ 1 020.-
+
+d) le salaire brut de référence en espèces est modulé à la hausse
+lorsque l'employé peut se prévaloir d'une expérience
+professionnelle d'une année au moins :
+1 an d'expérience au moins :
+3 ans d'expérience au moins :
+5 ans d'expérience au moins :
+
++ 102.+ 204.+ 306.-
+
+- 204.- 102.+ 204.+ 612.-
+
+11
+
+222.153.21
+
 1)
 
 RS 220
@@ -634,6 +692,23 @@ RS 210
 RS 832.20
 6)
 RS 831.40
+7)
+Nouvelle teneur du titre selon le ch. l du contrat-type de travail du 20 juin 2006, en vigueur
+depuis le 1er janvier 2007
+8)
+Introduit(e) par le ch. l du contrat-type de travail du 20 juin 2006, en vigueur depuis le
+1er janvier 2007
+9)
+Nouvelle teneur selon le ch. l du contrat-type de travail du 20 juin 2006, en vigueur depuis
+le 1er janvier 2007
+10)
+Abrogé par le ch. l du contrat-type de travail du 20 juin 2006, en vigueur depuis le
+1er janvier 2007
+11)
+RS 832.10
+12)
+Nouvelle teneur selon le ch. l du contrat-type de travail du 5 décembre 2006, en vigueur
+depuis le 1er janvier 2007
 2)
 
-11
+12
