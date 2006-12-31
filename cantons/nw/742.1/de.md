@@ -3,42 +3,45 @@ jurisdiction: "NW"
 number: "742.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/64195/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/64197/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12283"
 format: "pdf"
 ---
 
 742.1 Einführungsgesetz zum Bundesgesetz über die Krankenversicherung
 (Krankenversicherungsgesetz)
-vom 28. April 1996 1
-Die Aktivbürger von Nidwalden,
-gestützt auf Art. 28 und 50 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 18. März 1994 über die
+vom 25. Oktober 2006 1
+Der Landrat von Nidwalden,
+gestützt auf Art. 28 und 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 18. März 1994 über die
 Krankenversicherung (KVG) 2 ,
-beschliessen:
+beschliesst:
 I.
 
 ALLGEMEINE BESTIMMUNGEN
 
 Art. 1
 
-Inhalt
+Gegenstand
 
-Dieses Gesetz beinhaltet Ausführungsbestimmungen zum Bundesgesetz über die Krankenversicherung (KVG).
+Dieses Gesetz regelt den Vollzug des Bundesgesetzes über die Krankenversicherung (KVG) und die kantonale
+Prämienverbilligung.
 Art. 2
 
 Mitwirkung
-1. allgemein
 
-Wer Leistungen nach dem KVG und nach diesem Gesetz in Anspruch nehmen will, hat über seine persönlichen und
-wirtschaftlichen Verhältnisse wahrheitsgetreu Auskunft zu geben.
+1 Wer Leistungen nach diesem Gesetz in Anspruch nehmen will, hat über seine persönlichen und wirtschaftlichen
+Verhältnisse wahrheitsgetreu Auskunft zu geben.
+2 Die Versicherer, die Rechtspflegeorgane sowie die Verwaltungsorgane von Kanton und Gemeinden, insbesondere
+die Vollzugsorgane für direkte Steuern sind verpflichtet, den für den Vollzug zuständigen Instanzen die erforderlichen
+Auskünfte zu erteilen und Akteneinsicht zu gewähren.
+
 Art. 3
 
-2. der zuständigen Organe und der Versicherer
+Subsidiäres Recht
 
-Die Verwaltungs- und Rechtspflegeorgane, insbesondere die Vollzugsbehörden für direkte Steuern sowie die Versicherer
-sind verpflichtet, den für den Vollzug zuständigen Behörden und Amtsstellen die erforderlichen Auskünfte zu erteilen und
-Akteneinsicht zu gewähren.
+Soweit dieses Gesetz keine Regelung enthält, finden die Vorschriften des Bundesgesetzes über den Allgemeinen Teil
+des Sozialversicherungsrechts (ATSG) 3 sinngemäss Anwendung.
 II.
 
 ORGANISATION UND ZUSTÄNDIGKEITEN
@@ -50,16 +53,12 @@ Landrat
 Der Landrat ist zuständig für:
 1.
 
-die Festlegung der zusätzlichen Mittel im Rahmen des Staatsvoranschlages für die Finanzierung der
-Prämienverbilligung gemäss Art. 18;
+die Festlegung der zusätzlichen Mittel im Rahmen des Voranschlags für die Finanzierung der Prämienverbilligung
+(Art. 33);
 
 2.
 
-die Festsetzung von Gesamtbeträgen für die Finanzierung des Spitals sowie der Pflegeheime im Sinne von Art. 22;
-
-3.
-
-den Erlass der Vollziehungsverordnung.
+die Festsetzung von Gesamtbeiträgen für die Finanzierung der Spitäler und Pflegeheime (Art. 36).
 
 Art. 5
 
@@ -68,11 +67,37 @@ Regierungsrat
 Der Regierungsrat ist zuständig für:
 1.
 
-die Festsetzung der Richtprämien gemäss Art.13;
+die Festsetzung der Richtprämien (Art. 18);
 
 2.
 
-die Bestimmung der Selbstbehalte betreffend die Prämienverbilligung gemäss Art. 14;
+die Festlegung der bedarfsgerechten Spitalversorgung (Art. 39 Abs. 1 lit. d KVG);
+
+3.
+
+die Festlegung der Liste der Spitäler und der anderen Einrichtungen (Art. 39 KVG);
+
+4.
+
+die Festlegung der Tarife und die Sicherstellung der Behandlung der Versicherten (Art. 45 ff. KVG);
+
+5.
+
+die Genehmigung der Tarifverträge zwischen den Leistungserbringern und den Versicherern (Art. 46 KVG).
+
+Art. 6
+
+Direktion
+
+Die Direktion ist zuständig für:
+1.
+
+die Koordination der Erstellung der Statistiken (Art. 23 KVG);
+
+2.
+
+die Entgegennahme der Meldung eines Leistungserbringers, dass er seine Leistungen nicht gemäss dem KVG
+erbringt (Art. 44 Abs. 2 KVG);
 
 3.
 
@@ -81,34 +106,23 @@ Krankheiten (Art. 19 Abs. 2 KVG);
 
 4.
 
-die Festlegung der bedarfsgerechten Spitalversorgung (Art. 39 Abs. 1 Buchstabe d KVG);
+alle weiteren Aufgaben, die gemäss KVG in die Zuständigkeit der Kantone fallen und die nicht durch die
 
-5.
+Gesetzgebung einer anderen Instanz übertragen sind.
+Art. 7
 
-die Festlegung der Liste der Spitäler und der anderen Einrichtungen (Art. 39 KVG);
+Ausgleichskasse Nidwalden
 
-6.
+1 Die Ausgleichskasse Nidwalden (Ausgleichskasse) ist zuständig für:
 
-die Festlegung der Tarife und die Sicherstellung der Behandlung der Versicherten im Rahmen des Bundesgesetzes
-über die Krankenversicherung (Art. 45 und folgende KVG);
-
-7.
-
-die Genehmigung der Tarifverträge zwischen den Leistungserbringern und den Versicherern (Art. 46 KVG).
-
-Art. 6
-
-Direktion
-
-Die zuständige Direktion hat folgende Aufgaben:
 1.
 
-die Koordination der Erstellung der Statistiken (Art. 23 KVG);
+die Kontrolle der Einhaltung der Versicherungspflicht sowie die Zuweisung von versicherungspflichtigen Personen
+an einen Versicherer (Art. 6 und 6a KVG);
 
 2.
 
-die Entgegennahme von Meldungen der Leistungserbringer, dass sie die Leistungen nach dem KVG nicht erbringen
-(Art. 44 Abs. 2 KVG);
+die Bewilligung von Ausnahmen von der Versicherungspflicht (Art. 3 Abs. 2 KVG);
 
 3.
 
@@ -116,38 +130,13 @@ die Geltendmachung des Rückgriffsrechts auf Dritte (Art. 41 in Verbindung mit A
 
 4.
 
-alle weiteren Aufgaben, die gemäss KVG in die Zuständigkeit der Kantone fallen und die nicht durch die
-Gesetzgebung einer anderen Instanz übertragen wurden.
-
-Art. 7
-
-Amt
-
-1 Das zuständige Amt hat insbesondere folgende Aufgaben:
-
-1.
-
-die Kontrolle der Einhaltung der Versicherungspflicht (Art. 6 Abs. 1 KVG);
-
-2.
-
-die Zuweisung von versicherungspflichtigen Personen an einen Versicherer;
-
-3.
-
-die Bewilligung von Ausnahmen von der Versicherungspflicht (Art. 3 Abs. 2 KVG);
-
-4.
-
-die Durchführung der Prämienverbilligung (Art. 65 und folgende KVG);
+den Vollzug der Prämienverbilligung (Art. 65 ff. KVG);
 
 5.
 
-die Information der Bevölkerung über die Versicherungspflicht und die Möglichkeit der Prämienverbilligung in der
+die Information der Bevölkerung über die Versicherungspflicht und die Prämienverbilligung in der
 Krankenversicherung.
-
-2 Der Landrat erlässt die Ausführungsbestimmungen in der Vollziehungsverordnung; er kann diese Aufgaben einem
-bestehenden Amt oder der Ausgleichskasse Nidwalden und den AHV-Zweigstellen übertragen.
+2 Die Ausgleichskasse kann zur Erfüllung dieser Aufgaben die AHV-Zweigstellen beiziehen.
 
 III.
 
@@ -155,34 +144,93 @@ OBLIGATORISCHE KRANKENPFLEGEVERSICHERUNG
 
 Art. 8
 
-Überwachung
+Kontrolle, Vereinbarungen mit Versicherern
 
-1 Das zuständige Amt und die Gemeinden sorgen für die Einhaltung der Versicherungspflicht.
-2 Der Landrat erlässt die zum Vollzug erforderliche Verordnung.
+1 Die Ausgleichskasse sorgt in Zusammenarbeit mit den Einwohnerämtern für die Einhaltung der Versicherungspflicht.
+2 Sie kann mit den Versicherern Vereinbarungen treffen, um eine rationelle Kontrolle zu gewährleisten.
 
 Art. 9
 
-Zuweisung an Versicherer
+Zuweisung
 
-1 Personen, die der bundesrechtlichen Versicherungspflicht nicht nachkommen, werden einem Krankenversicherer
+1 Personen, die der Versicherungspflicht nicht nachkommen, werden durch die Ausgleichskasse einem Versicherer
 zugewiesen.
-2 Der Landrat regelt das Verfahren in der Vollziehungsverordnung.
+2 Vor dem Erlass der Verfügung ist der betroffenen Person eine angemessene Frist für die Erfüllung der
+Versicherungspflicht einzuräumen.
 
 IV.
 
 PRÄMIENVERBILLIGUNG
 
+A.
+
+Anspruch
+
 Art. 10
 
 Zweck
 
-Die Prämienverbilligung soll bei den in wirtschaftlich bescheidenen Verhältnissen lebenden Personen die Belastung
-durch die Prämien der obligatorischen Krankenpflegeversicherung vermindern.
+Die Prämienverbilligung soll bei in wirtschaftlich bescheidenen Verhältnissen lebenden Personen sowie bei Kindern und
+jungen Erwachsenen in Ausbildung die Belastung durch die Prämien der obligatorischen Krankenpflegeversicherung
+vermindern.
 Art. 11
+
+Grundsatz
+
+1 Die Berechnung der Prämienverbilligung erfolgt gestützt auf das Verhältnis zwischen den wirtschaftlichen
+Verhältnissen und der Belastung durch die Prämien der obligatorischen Krankenpflegeversicherung.
+2 Als Grundlage für die Bemessung der wirtschaftlichen Verhältnisse dienen die Steuerwerte.
+
+Art. 12
+
+Allgemeine Prämienverbilligung
+
+Die Prämien werden im Rahmen der Richtprämien verbilligt, soweit sie acht Prozent (Selbstbehalt) der Summe aus dem
+gesamten Reineinkommen und drei Prozent des gesamten Reinvermögens übersteigen.
+Art. 13
+
+Besondere Prämienverbilligung
+1. Personen mit Hilfe für den Lebensunterhalt oder Ergänzungsleistungen
+
+Die Prämien werden im Rahmen der Richtprämien vollumfänglich vergütet für Personen:
+1.
+
+die Ergänzungsleistungen zu AHV/IV beziehen;
+
+2.
+
+die Hilfe für den Lebensunterhalt erhalten, insbesondere gemäss dem Sozialhilfegesetz 4 ;
+
+3.
+
+die ohne Prämienverbilligung Anspruch auf Leistungen für den Lebensunterhalt gemäss dem Sozialhilfegesetz 4
+hätten.
+
+Art. 14
+
+2. Kinder
+
+1 Die Prämien werden im Rahmen der Richtprämien für Kinder zur Hälfte vergütet, sofern die Steuerwerte der Eltern
+Fr. 150'000.– nicht übersteigen.
+2 Besteht nach Berücksichtigung der besonderen Prämienverbilligung weiterhin ein Anspruch auf allgemeine
+Prämienverbilligung für die Kinder, wird diese zusätzlich ausgerichtet.
+
+Art. 15
+
+3. junge Erwachsene in Ausbildung
+
+1 Die Prämien werden im Rahmen der Richtprämien für junge Erwachsene in Ausbildung zur Hälfte vergütet.
+2 Besteht gestützt auf die allgemeinen Bestimmungen ein höherer Anspruch auf allgemeine Prämienverbilligung, wird
+dieser Betrag ausgerichtet.
+3 Die Anerkennung der Ausbildungen richtet sich nach den Bestimmungen des kantonalen Gesetzes über die
+
+Familienzulagen 5 . Übersteigt das Reineinkommen gemäss Art. 12 den Höchstbetrag der vollen AHV-Altersrente,
+entfällt die Berechtigung.
+Art. 16
 
 Anspruchsberechtigte Personen
 
-1 Anspruch auf Prämienverbilligung haben Personen mit steuerrechtlichem Wohnsitz im Kanton Nidwalden, wenn
+1 Anspruch auf Prämienverbilligung haben Personen mit steuerrechtlichem Wohnsitz im Kanton, wenn:
 
 1.
 
@@ -194,153 +242,241 @@ einem vom Bund anerkannten Krankenversicherer angeschlossen sind.
 
 2 Gemeinsam besteuerte Personen haben einen Gesamtanspruch, der bei getrennter Auszahlung nach Massgabe der
 berechtigten Einzelpersonen aufgeteilt wird.
-3 Der Landrat erlässt weitere Bestimmungen in der Vollziehungsverordnung, insbesondere über den Anspruch der an
-der Quelle besteuerten Personen.
 
-Art. 12
+Art. 17
 
-Massgebende wirtschaftliche Verhältnisse
+Stichtag für persönliche und familiäre Verhältnisse
 
-1 Als Grundlage für die Bemessung der massgebenden wirtschaftlichen Verhältnisse dienen die Steuerfaktoren.
-2 Der Landrat bezeichnet die massgebenden Steuerfaktoren und den Stichtag.
-3 Für besondere Fälle kann der Landrat andere Grundlagen als massgebende Werte und einen anderen Stichtag
-festlegen.
-4 Der Landrat erlässt die für den Vollzug erforderlichen Vorschriften in der Vollziehungsverordnung.
+1 Massgebend sind die persönlichen und familiären Verhältnisse am 1. Januar des Jahres, für das Prämienverbilligung
+beansprucht wird.
+2 Geburten und Todesfälle werden bis Ende Kalenderjahr berücksichtigt.
+3 Für aus dem Ausland zuziehende Personen gelten die persönlichen und familiären Verhältnisse am Tag der
+Gesuchseinreichung.
 
-Art. 13
+Art. 18
 
 Richtprämien
 
 1 Für die Berechnung des Anspruches auf Prämienverbilligung sind die vom Regierungsrat jährlich festzusetzenden
 Richtprämien massgebend.
-2 Der Regierungsrat orientiert sich an den Prämien für die obligatorische Krankenpflegeversicherung.
+2 Der Regierungsrat orientiert sich an den tatsächlichen Prämien für die obligatorische Krankenpflegeversicherung.
 
-Art. 14
+Art. 19
 
-Berechnung der Prämienverbilligung; Selbstbehalte
+Wirtschaftliche Verhältnisse
+1. massgebende Steuerwerte
 
-1 Die Berechnung der Prämienverbilligung erfolgt gestützt auf das Verhältnis zwischen den wirtschaftlichen
-Verhältnissen und der Belastung durch die Prämien der obligatorischen Krankenpflegeversicherung.
-2 Der Regierungsrat kann Selbstbehalte festlegen.
-3 Der Landrat erlässt die erforderlichen Vorschriften in der Vollziehungsverordnung.
+1 Massgebend sind die Steuerwerte der Steuerveranlagung gemäss kantonalem Steuergesetz 6 .
+2 Der Regierungsrat legt die massgebende Steuerperiode fest. Ist diese nicht rechtskräftig veranlagt, werden die
+Steuerwerte der letzten rechtskräftigen Steuerveranlagung herangezogen.
+3 Liegt die Steuerveranlagung mehr als drei Jahre zurück, wird das Verfahren in der Regel sistiert. Liegen genügend
+andere zuverlässige Grundlagen vor, kann gestützt darauf und ohne rechtskräftige Veranlagung die Prämienverbilligung
+definitiv festgelegt werden.
+4 Entsprechen die Steuerwerte offensichtlich nicht der wirtschaftlichen Leistungsfähigkeit, ist auf diese abzustellen.
+
+Art. 20
+
+2. Quellenbesteuerte
+
+Bei Personen, die an der Quelle besteuert werden, gilt ein vom Regierungsrat festgelegter Prozentsatz des der
+Quellensteuer zugrundeliegenden Einkommens als massgebender Steuerwert.
+B.
+
+Verfahren
+
+Art. 21
+
+Information
+
+1 Die Ausgleichskasse informiert die Bevölkerung über die Prämienverbilligung und stellt denjenigen Personen eine
+Meldung zu, die aufgrund der Vorjahreswerte mutmasslich einen Anspruch auf Prämienverbilligung haben.
+
+2 Aus der Zustellung oder der Unterlassung der Meldung entstehen keine Rechtsansprüche.
+3 Die Ausgleichskasse kann die Einwohnerämter der Gemeinden und das für Ausländerinnen und Ausländer
+zuständige kantonale Amt anhalten, Informationsmaterial zur Prämienverbilligung abzugeben.
+
+Art. 22
+
+Gesuch, Frist, Wirkung
+
+1 Das Gesuch ist bis zum Ende des Kalenderjahres, für das Prämienverbilligung beansprucht wird, bei der
+Ausgleichskasse einzureichen.
+2 Aus dem Ausland zuziehende Personen haben das Gesuch binnen dreier Monaten seit der Einreise einzureichen.
+3 Der Anspruch auf Prämienverbilligung verwirkt, wenn das Gesuch nicht rechtzeitig eingereicht wird.
+4 Die Ausgleichskasse kann aus wichtigen Gründen die Einreichung eines Gesuchs bis zu 120 Tage über das Ende
+des Kalenderjahres beziehungsweise die Frist gemäss Absatz 2 hinaus bewilligen. In der schriftlichen Fristverlängerung
+ist darauf hinzuweisen, dass der Anspruch verwirkt, wenn das Gesuch nach Ablauf der Nachfrist eingereicht wird.
+5 Die Ausgleichskasse kann die Ausrichtung der Prämienverbilligung für die dem laufenden Kalenderjahr
+vorangegangenen drei Jahre gestützt auf ein begründetes Gesuch der Sozialbehörde bewilligen, wenn die Bedürftigkeit
+im Sinne der Sozialhilfegesetzgebung für die versicherte Person in den betreffenden Jahren ausgewiesen ist.
+
+Art. 23
+
+Prüfung der Gesuche
+
+1 Die Ausgleichskasse prüft die Gesuche auf Vollständigkeit, kontrolliert die Personalien und veranlasst die
+notwendigen Ergänzungen und Abklärungen.
+2 Sie hat durch Verfügung eine angemessene Frist für die Bekanntgabe der zusätzlichen Angaben oder die
+Einreichung zusätzlicher Unterlagen anzusetzen.
+3 In der Verfügung ist darauf hinzuweisen, dass bei unbenutztem Ablauf der Frist der Anspruch auf Prämienverbilligung
+verwirkt.
+
+Art. 24
+
+Verfügung
+
+1 Die Ausgleichskasse eröffnet ihren Entscheid in Form einer Verfügung.
+2 Sie informiert Institutionen oder Personen, die eine Drittauszahlung beanspruchen.
+
+Art. 25
+
+Auszahlung
+
+1 Die Auszahlung der rechtskräftig verfügten Prämienverbilligung erfolgt in der Regel im Verlaufe des
+Bestimmungsjahres bargeldlos und in einem Betrag an die Gesuchstellerin oder den Gesuchsteller.
+2 Auf die Leistung von Prämienverbilligung sind weder Vergütungs- noch Verzugszinsen geschuldet.
+3 Der Regierungsrat kann die Auszahlung geringfügiger Beträge ausschliessen.
+
+Art. 26
+
+Drittauszahlungen
+
+1 Zur Sicherstellung der zweckbestimmten Verwendung der Prämienverbilligungen kann im Einzelfall bei der
+Ausgleichskasse die Drittauszahlung beantragt werden durch:
+
+1.
+
+Behörden, Amtsstellen, Sozialdienste, Angehörige oder Dritte, welche die Prämien von Versicherten bevorschussen
+oder bevorschussen müssten, an sich oder an den Versicherer;
+
+2.
+
+Versicherer, bei denen fällige Prämien von Versicherten ausstehen.
+2 Die Drittauszahlung kann nur im Betrage der glaubhaft gemachten Vorschüsse oder ausstehenden Prämien erfolgen.
+
+3 Die Drittauszahlung auf Wunsch von Versicherten kann erfolgen, wenn dies ohne Mehraufwendungen möglich ist
+und der zweckmässigen Verwendung der Mittel dient.
+
+Art. 27
+
+Verrechnung
+
+Die Ausgleichskasse kann Leistungen nach diesem Gesetz mit ausstehenden Beiträgen an eidgenössische oder
+kantonale Sozialversicherungen verrechnen.
+Art. 28
+
+Rückerstattungspflicht
+
+1 Zu Unrecht ausgerichtete Leistungen sind von der Ausgleichskasse bei den Personen, Behörden oder Institutionen,
+
+welche sie bezogen haben, zurückzufordern.
+2 Der Rückforderungsanspruch verjährt binnen eines Jahres nach dem Zeitpunkt, in dem die Ausgleichskasse vom
+Sachverhalt Kenntnis erhielt.
+3 Der Rückforderungsanspruch verwirkt fünf Jahre nach der Auszahlung.
 
 V.
 
 RECHTSSCHUTZ UND SCHIEDSGERICHT
 
-Art. 15
+Art. 29
 
-Beschwerde an das Versicherungsgericht
+Einsprache
 
-1 Gegen folgende Entscheide kann binnen 30 Tagen nach erfolgter Zustellung beim Versicherungsgericht Beschwerde
-erhoben werden:
+1 Gegen Verfügungen kann binnen 30 Tagen nach erfolgter Zustellung bei der verfügenden Stelle Einsprache erhoben
+werden.
+2 Das Einspracheverfahren ist kostenlos. Parteientschädigungen werden in der Regel nicht ausgerichtet.
 
-1.
+Art. 30
 
-Einspracheentscheide der Versicherer gemäss Art. 85 KVG;
+Beschwerde
 
-2.
-
-Verfügungen des zuständigen Amtes.
-
+1 Einspracheentscheide können binnen 30 Tagen nach erfolgter Zustellung mit Beschwerde beim Versicherungsgericht
+angefochten werden.
 2 Das Verfahren richtet sich unter Vorbehalt der bundesrechtlichen Vorschriften nach der Verordnung über die
-Sozialversicherungsrechtspflege 3 .
+Sozialversicherungsrechtspflege 7 .
 
-Art. 16
+Art. 31
 
 Schiedsgericht
-1. Zuständigkeit
+1. Zusammensetzung
 
-1 Das Schiedsgericht gemäss Art. 89 Abs. 4 KVG setzt sich zusammen aus dem Präsidenten des
-Versicherungsgerichtes als Vorsitzender sowie je einer Vertreterin oder einem Vertreter der Beteiligten.
-2 Die Vertreterinnen oder Vertreter werden auf Vorschlag der Beteiligten durch den Präsidenten des
-Versicherungsgerichtes bezeichnet.
+1 Das Schiedsgericht gemäss Art. 89 Abs. 4 KVG setzt sich zusammen aus der oder dem Vorsitzenden des
+Versicherungsgerichts sowie je einer Vertreterin oder einem Vertreter der Beteiligten.
+2 Die oder der Vorsitzende des Versicherungsgerichts hat den Vorsitz und bezeichnet auf Vorschlag der Beteiligten
+deren Vertreterinnen oder Vertreter.
 
-Art. 17
+Art. 32
 
 2. Verfahren
 
-1 Das Verfahren richtet sich unter Vorbehalt von Absatz 2 und 3 nach den Vorschriften der Verordnung über die
-Sozialversicherungsrechtspflege 3 .
+1 Das Verfahren richtet sich nach den Vorschriften der Verordnung über die Sozialversicherungsrechtspflege 7 .
 2 Es findet kein Vermittlungsverfahren statt.
-3 Die Entschädigung der Vertreterinnen und der Vertreter der Beteiligten richtet sich nach den Bestimmungen der
-Behördenverordnung 4 über die Entschädigung der Mitglieder eines Gerichtes.
+3 Die Entschädigung der Vertreterinnen und der Vertreter der Beteiligten richtet sich nach den Bestimmungen des
 
+Entschädigungsgesetzes 8 über die Entschädigung der Mitglieder eines Gerichtes.
 VI.
 
 FINANZIELLE BESTIMMUNGEN
 
-Art. 18
+Art. 33
 
 Finanzierung
 1. Prämienverbilligung
-a) Beiträge
 
-Die Prämienverbilligungen werden finanziert durch:
-1.
-
-die Beiträge des Bundes;
-
-2.
-
-50% des vom Bundesrat gemäss Artikel 66 Absatz 4 KVG für den Kanton festgelegten Beitrages;
-
-3.
-
-allfällige durch den Landrat zusätzlich zur Verfügung gestellte Mittel.
-
-Art. 19
-
-b) Finanzkompetenz des Landrates
-
-Bei der Festlegung der zusätzlichen Mittel gemäss Art. 18 Ziffer 3 ist der Landrat nicht an die verfassungsmässige
-Finanzkompetenz gebunden. Der zusätzliche Kantonsbeitrag darf jedoch höchstens 50% des vom Bundesrat gemäss
-Artikel 66 Abs. 4 KVG für den Kanton festgelegten Beitrages entsprechen.
-Art. 20
+Die Prämienverbilligung wird finanziert durch Beiträge des Bundes und des Kantons.
+Art. 34
 
 2. Spitalkosten ausserkantonaler Spitäler
 
 Die Differenz zwischen den durch ausserkantonale Spitäler gemäss Art. 41 Abs. 3 KVG in Rechnung gestellten Kosten
 und den Tarifen des betreffenden Spitals für Einwohnerinnen und Einwohner des Kantons gehen zu Lasten des Kantons.
-
-Art. 21
+Art. 35
 
 3. Verwaltungskosten
 
-1 Die Verwaltungskosten des zuständigen Amtes gehen zu Lasten des Kantons.
+1 Die Verwaltungskosten der Ausgleichskasse für den Vollzug dieses Gesetzes gehen zu Lasten des Kantons.
 2 Die Kosten für die Mitwirkung der Gemeinden tragen die politischen Gemeinden.
 
-Art. 22
+Art. 36
 
 Globalbudget für Pflegeheime und Spitäler
 
-Der Landrat kann Gesamtbeträge für die Finanzierung der Spitäler und Pflegeheime festsetzen (Art. 51 und 54 KVG).
+Der Landrat kann Gesamtbeiträge für die Finanzierung der Spitäler und Pflegeheime festsetzen (Art. 51 und 54 KVG).
 VII.
 
 SCHLUSSBESTIMMUNGEN
 
-Art. 23
+Art. 37
 
 Vollzug
 
-1 Der Landrat erlässt die erforderlichen Ausführungsbestimmungen in einer Vollziehungsverordnung.
-2 Er regelt insbesondere das Verfahren der Prämienverbilligung sowie die Rückerstattung zu unrecht bezogener
-Leistungen.
+Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
+Art. 38
 
-Art. 24
+Aufhebung bisherigen Rechts
 
-Rechtskraft
+Folgende Erlasse werden aufgehoben:
+1.
 
-1 Dieses Gesetz tritt nach erfolgter Annahme durch die Aktivbürger des Kantons Nidwalden zusammen mit der
-dazugehörenden Vollziehungsverordnung rückwirkend auf den 1. Januar 1996 in Kraft.
-2 Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
-3 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 28. April
+das Einführungsgesetz vom 28. April 1996 zum Bundesgesetz über die Krankenversicherung
+(Krankenversicherungsgesetz) 9 ;
 
-1991 über Prämienzuschüsse für die Krankenversicherung 5 .
+2.
+
+die Vollziehungsverordnung vom 24. April 1996 zum Einführungsgesetz zum Bundesgesetz über die
+Krankenversicherung (Krankenversicherungsverordnung) 10 .
+
+Art. 39
+
+Inkrafttreten
+
+1 Dieses Gesetz untersteht dem fakultativen Referendum.
+2 Es tritt auf den 1. Januar 2007 in Kraft.
+
 Endnoten
 1
 
-A 1996, 557; in Kraft seit 1. Januar 1996
+A 2006, 1761, A 2007, 5
 
 2
 
@@ -348,12 +484,32 @@ SR 832.10
 
 3
 
-NG 264.1
+SR 830.1
 
 4
 
-NG 161.11 (heute Entschädigungsgesetz, NG 161.3)
+NG 761.1
 
 5
 
-A 1991, 733
+NG 762.1
+
+6
+
+NG 521.1
+
+7
+
+NG 264.1
+
+8
+
+NG 161.3
+
+9
+
+A 1996, 557
+
+10
+
+A 1996, 903, 1516
