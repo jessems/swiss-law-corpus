@@ -3,145 +3,142 @@ jurisdiction: "AG"
 number: "121.111"
 title: "Verordnung über Einbürgerungen und Bürgerrechtsentlassungen"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/475/de"
+version: "2007-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/121.111/versions/681/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/103"
-format: "pdf"
+format: "lexwork"
 ---
 
 121.111
 
-Verordnung
-über Einbürgerungen und
-Bürgerrechtsentlassungen
-Vom 8. Dezember 1993
+Verordnung<br>über Einbürgerungen und Bürgerrechtsentlassungen
+
+Vom 08.12.1993 (Stand 01.01.2007)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 20 Abs. 1 des Gesetzes über das Kantons- und Gemeindebürgerrecht (KBüG) vom 22. Dezember 1992 1),
+
+gestützt auf § 20 Abs. 1 des Gesetzes über das Kantons- und Gemeindebürgerrecht (KBüG) vom 22. Dezember 1992[^1],
+
 beschliesst:
-§ 1
-1
-Gesuche an den Gemeinderat um Einbürgerung oder Bürgerrechtsent- Gesuchsformulare
-lassung sind mittels Formular einzureichen.
-2
-Das Departement Volkswirtschaft und Inneres stellt den Gemeinden die
-Gesuchsformulare zur Verfügung. 2)
-§ 2
-Nach Einreichung des Gesuches eingetretene Änderungen im Personen- Meldepflicht
-und Familienstand, im Namen, im Bürgerrecht und in der Adresse sowie
-Geburten und Todesfälle in der Familie sind dem Gemeinderat unverzüglich zu melden.
-§ 3
-1
-Die Ausweise und Bescheinigungen gemäss §§ 4–7 dieser Verordnung Ausweise und
-sind dem Gesuch im Original oder in amtlich beglaubigter Kopie beizu- Bescheinigungen
-legen.
-2
-Gesuchsbeilagen, die nicht in deutscher Sprache abgefasst sind, müssen
-mit einer amtlich beglaubigten Übersetzung ergänzt werden.
 
-1) SAR 121.100
-2) Fassung
+###### § 1 Gesuchsformulare
 
-gemäss Ziff. 1 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 347).
+<sup>1</sup> Gesuche an den Gemeinderat um Einbürgerung oder Bürgerrechtsentlassung sind mittels Formular einzureichen.
 
-1
+<sup>2</sup> Das Departement Volkswirtschaft und Inneres stellt den Gemeinden die Gesuchsformulare zur Verfügung. \*
 
-121.111
+###### § 2 Meldepflicht
 
-Beilagen zum
-Einbürgerungsgesuch
-a) Allgemein
+<sup>1</sup> Nach Einreichung des Gesuches eingetretene Änderungen im Personen- und Familienstand, im Namen, im Bürgerrecht und in der Adresse sowie Geburten und Todesfälle in der Familie sind dem Gemeinderat unverzüglich zu melden.
 
-b) Zum
-Gesuch gemäss
-§ 5 KBüG
+###### § 3 Ausweise und Bescheinigungen
 
-c) Zum
-Gesuch gemäss
-§ 6 KBüG
+<sup>1</sup> Die Ausweise und Bescheinigungen gemäss §§ 4–7 dieser Verordnung sind dem Gesuch im Original oder in amtlich beglaubigter Kopie beizulegen.
 
-2
+<sup>2</sup> Gesuchsbeilagen, die nicht in deutscher Sprache abgefasst sind, müssen mit einer amtlich beglaubigten Übersetzung ergänzt werden.
 
-V Einbürgerungen und Bürgerrechtsentlassungen
+###### § 4 Beilagen zum Einbürgerungsgesuch a) Allgemein
 
-§ 4
-Dem Einbürgerungsgesuch sind beizulegen:
-1. Bescheinigungen, die belegen, dass die Wohnsitzvoraussetzungen
-gemäss § 5 bzw. § 6 KBüG erfüllt sind;
-2. Bescheinigung über den aktuellen Wohnsitz der Familienmitglieder;
-3. aktueller Steuerregisterauszug;
-4. Bescheinigung der Finanzverwaltung der Wohngemeinde über die
-Bezahlung der fälligen Steuern;
-5. Auszug aus dem Zentralstrafregister für jede vom Gesuch betroffene
-über 15-jährige Person;
-6. Erklärung aller vom Gesuch betroffenen über 15-jährigen Personen
-bezüglich hängige Strafverfahren;
-7. Familienbüchlein.
-§ 5
-Dem Gesuch gemäss § 5 KBüG sind zusätzlich beizulegen:
-A. unabhängig vom Zivilstand:
-1. Fotokopie des Ausländerausweises der vom Gesuch betroffenen
-Personen;
-2. Auszug aus dem Betreibungsregister über die letzten zehn Jahre
-für Personen, die bei Gesuchseinreichung mündig sind;
-3. Aufstellung über die Aufenthalts- und Schulorte sowie Arbeitsstellen in der Schweiz;
-4. Geburtsschein mit Angabe der Eltern;
-5. Geburtsscheine der einbezogenen Kinder mit Angabe der Eltern.
-B. nach Verheiratung ausserdem:
-6. Eheschein der aktuellen Ehe;
-7. Geburtsscheine der nicht in das Gesuch einbezogenen mündigen
-Familienmitglieder mit Angabe der Eltern.
-C. nach Auflösung der Vorehe überdies:
-8. Urkunde über die Auflösung der Vorehe durch Tod oder
-Gerichtsurteil;
-9. Eheschein der Vorehe.
-§ 6
-Dem Gesuch gemäss § 6 KBüG sind zusätzlich beizulegen:
-1. Auszug aus dem Betreibungsregister über die letzten drei Jahre für
-Personen, die bei Gesuchseinreichung mündig sind;
-2. Nachweis betreffend Mehrfachbürgerrecht;
-3. Familienschein.
+<sup>1</sup> Dem Einbürgerungsgesuch sind beizulegen:
 
-V Einbürgerungen und Bürgerrechtsentlassungen
+- 1. Bescheinigungen, die belegen, dass die Wohnsitzvoraussetzungen gemäss § 5 bzw. § 6 KBüG erfüllt sind;
+- 2. Bescheinigung über den aktuellen Wohnsitz der Familienmitglieder;
+- 3. aktueller Steuerregisterauszug;
+- 4. Bescheinigung der Finanzverwaltung der Wohngemeinde über die Bezahlung der fälligen Steuern;
+- 5. Auszug aus dem Zentralstrafregister für jede vom Gesuch betroffene über 15-jährige Person;
+- 6. Erklärung aller vom Gesuch betroffenen über 15-jährigen Personen bezüglich hängige Strafverfahren;
+- 7. Familienbüchlein.
 
-§ 7
-Dem Gesuch um Bürgerrechtsentlassung sind beizulegen:
-1. Bescheinigung über den aktuellen Wohnsitz aller Familienmitglieder;
-2. Familienschein;
-3. Familienbüchlein.
+###### § 5 b) Zum Gesuch gemäss § 5 KBüG
 
-121.111
+<sup>1</sup> Dem Gesuch gemäss § 5 KBüG sind zusätzlich beizulegen:
 
-Beilagen zum
-Entlassungsgesuch
+- a) unabhängig vom Zivilstand:
+  -  Fotokopie des Ausländerausweises der vom Gesuch betroffenen Personen;
+  -  Auszug aus dem Betreibungsregister über die letzten zehn Jahre für Personen, die bei Gesuchseinreichung mündig sind;
+  -  Aufstellung über die Aufenthalts- und Schulorte sowie Arbeitsstellen in der Schweiz;
+  -  Geburtsschein mit Angabe der Eltern;
+  -  Geburtsscheine der einbezogenen Kinder mit Angabe der Eltern.
+- b) nach Verheiratung ausserdem:
+  -  Eheschein der aktuellen Ehe;
+  -  Geburtsscheine der nicht in das Gesuch einbezogenen mündigen Familienmitglieder mit Angabe der Eltern.
+- c) nach Auflösung der Vorehe überdies:
+  -  Urkunde über die Auflösung der Vorehe durch Tod oder Gerichtsurteil;
+  -  Eheschein der Vorehe.
+- d) \* nach Begründung einer eingetragenen Partnerschaft ausserdem:
+  -  Ausweis über den registrierten Familienstand oder Partnerschaftsurkunde.
+- e) \* nach Auflösung einer eingetragenen Partnerschaft überdies:
+  -  Ausweis über den registrierten Familienstand oder
+  -  Urkunde über die Auflösung der eingetragenen Partnerschaft durch Tod oder Gerichtsurteil sowie Partnerschaftsurkunde.
 
-§ 8
-1
-Der Gemeinderat erstellt einen Bericht über die gemäss § 11 Abs. 2 Berichterstattung
-KBüG getroffenen Erhebungen.
-2
-Das Departement Volkswirtschaft und Inneres legt die Berichtspunkte
-fest. 1)
-§ 9 2)
-Der Gemeinderat kann Gesuche, an deren Zulässigkeit er zweifelt, dem Vorprüfung
-Departement Volkswirtschaft und Inneres zur Vorprüfung unterbreiten.
-§ 10
-1
-Publikation,
-Diese Verordnung ist in der Gesetzessammlung zu publizieren.
-Inkrafttreten
-2
-Sie tritt zusammen mit dem Gesetz über das Kantons- und Gemeindebürgerrecht (KBüG) vom 22. Dezember 1992 am 1. Januar 1994 in Kraft.
+###### § 6 c) Zum Gesuch gemäss § 6 KBüG
 
-1) Fassung
+<sup>1</sup> Dem Gesuch gemäss § 6 KBüG sind zusätzlich beizulegen:
 
-gemäss Ziff. 1 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 347).
-2) Fassung gemäss Ziff. 1 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 347).
+- 1. Auszug aus dem Betreibungsregister über die letzten drei Jahre für Personen, die bei Gesuchseinreichung mündig sind;
+- 2. Nachweis betreffend Mehrfachbürgerrecht;
+- 3. \* Ausweis über den registrierten Familienstand.
 
-3
+###### § 7 Beilagen zum Entlassungsgesuch
+
+<sup>1</sup> Dem Gesuch um Bürgerrechtsentlassung sind beizulegen:
+
+- 1. Bescheinigung über den aktuellen Wohnsitz aller Familienmitglieder;
+- 2. Familienschein;
+- 3. Familienbüchlein.
+
+###### § 8 Berichterstattung
+
+<sup>1</sup> Der Gemeinderat erstellt einen Bericht über die gemäss § 11 Abs. 2 KBüG getroffenen Erhebungen.
+
+<sup>2</sup> Das Departement Volkswirtschaft und Inneres legt die Berichtspunkte fest. \*
+
+###### § 9 \* Vorprüfung
+
+<sup>1</sup> Der Gemeinderat kann Gesuche, an deren Zulässigkeit er zweifelt, dem Departement Volkswirtschaft und Inneres zur Vorprüfung unterbreiten.
+
+###### § 10 Publikation, Inkrafttreten
+
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren.
+
+<sup>2</sup> Sie tritt zusammen mit dem Gesetz über das Kantons- und Gemeindebürgerrecht (KBüG) vom 22. Dezember 1992 am 1. Januar 1994 in Kraft.
+
+Aarau, den 8. Dezember 1993
+
+Regierungsrat Aargau
+
+Landammann
+
+Siegrist
+
+Staatsschreiber
+
+Gut
+
+Bd. 14 S. 511
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 08.12.1993 | 01.01.1994 | Erlass | Erstfassung | Bd. 14 S. 511 |
+| 10.08.2005 | 01.09.2005 | § 1 Abs. 2 | geändert | 2005 S. 347 |
+| 10.08.2005 | 01.09.2005 | § 8 Abs. 2 | geändert | 2005 S. 347 |
+| 10.08.2005 | 01.09.2005 | § 9 | totalrevidiert | 2005 S. 347 |
+| 13.09.2006 | 01.01.2007 | § 5 Abs. 1, lit. d) | eingefügt | 2006 S. 177 |
+| 13.09.2006 | 01.01.2007 | § 5 Abs. 1, lit. e) | eingefügt | 2006 S. 177 |
+| 13.09.2006 | 01.01.2007 | § 6 Abs. 1, lit. 3. | geändert | 2006 S. 177 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 08.12.1993 | 01.01.1994 | Erstfassung | Bd. 14 S. 511 |
+| § 1 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 347 |
+| § 5 Abs. 1, lit. d) | 13.09.2006 | 01.01.2007 | eingefügt | 2006 S. 177 |
+| § 5 Abs. 1, lit. e) | 13.09.2006 | 01.01.2007 | eingefügt | 2006 S. 177 |
+| § 6 Abs. 1, lit. 3. | 13.09.2006 | 01.01.2007 | geändert | 2006 S. 177 |
+| § 8 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 347 |
+| § 9 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 347 |
+
+[^1]: SAR 121.100
