@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "933.21"
 title: "Gesetz über die Fischerei"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/101885/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/101888/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19811"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ BGS 111.1
 2)
 
 1
-1. 1. 1999 - 9
+2. A. – 1. 1. 2007 – 0
 
 933.21
 2. Abschnitt
@@ -117,7 +117,7 @@ mit Tageskarte sowie die Fischerei in privaten Fischgewässern mit einer Nutzfl�
 Die Markierung von Fischen und Krebsen bedarf einer Bewilligung des
 Amtes für Fischerei und Jagd. Der Fang markierter Tiere ist dem Amt umgehend zu melden.
 3
-1. 1. 1999 - 9
+2. A. – 1. 1. 2007 – 0
 
 933.21
 § 10
@@ -156,8 +156,8 @@ welche die Fischerei berufsmässig ausüben und über einen entsprechenden
 Fähigkeitsausweis verfügen.
 2
 Keine Berechtigung erhält, wer:
-a) gestützt auf Artikel 19 des Bundesgesetzes gerichtlich von der Ausübung
-der Fischerei ausgeschlossen worden ist;
+a) gestützt auf Art. 19 des Bundesgesetzes gerichtlich von der Ausübung der
+Fischerei ausgeschlossen worden ist;
 b) vorsätzlich oder wiederholt fahrlässig gegen die eidgenössischen oder
 kantonalen Fischereivorschriften verstossen hat.
 4
@@ -175,7 +175,7 @@ Patente für die Berufs- und die Angelfischerei
 1
 Der Regierungsrat legt den Inhalt der Patente und die Gebühren fest. Bei
 der Gebührenfestlegung berücksichtigt er die Patentart, die Ertragsfähigkeit
-des Gewässers und die Aufwendungen des Kantons für die Bewirtschaftung
+des Gewässers und die Aufwändungen des Kantons für die Bewirtschaftung
 der Patentgewässer.
 2
 Der Regierungsrat kann die Zahl der Patente im Interesse der natürlichen
@@ -203,10 +203,10 @@ Eingefriedete oder bebaute Grundstücke dürfen jedoch nur mit Einwilligung der 
 
 1)
 
-Fassung gemäss Änderung vom 22. Dezember 1998 (GS 26, 191)
+Fassung gemäss Änderung vom 22. Dez.1998 (GS 26, 191).
 
 5
-1. 1. 1999 - 9
+2. A. – 1. 1. 2007 – 0
 
 933.21
 3
@@ -236,7 +236,7 @@ Fischbrut- und Aufzuchtanlagen
 1
 Der Kanton kann eigene Fischbrut- und Aufzuchtanlagen betreiben.
 2
-Die Eigentümer privater Fischereirechte an einem vom Kanton bewirtschafteten Gewässer haben sich nach Massgabe der Nutzfläche an den Betriebsaufwendungen der kantonalen Fischbrut- und Aufzuchtanlagen zu beteiligen. Eigene Vorleistungen sind angemessen zu berücksichtigen.
+Die Eigentümer privater Fischereirechte an einem vom Kanton bewirtschafteten Gewässer haben sich nach Massgabe der Nutzfläche an den Betriebsaufwändungen der kantonalen Fischbrut- und Aufzuchtanlagen zu beteiligen. Eigene Vorleistungen sind angemessen zu berücksichtigen.
 3
 Private Fischbrut- und Aufzuchtanlagen werden vom Amt für Fischerei
 und Jagd beaufsichtigt.
@@ -244,7 +244,7 @@ und Jagd beaufsichtigt.
 
 6
 
-Fassung gemäss Änderung vom 22. Dezember 1998 (GS 26, 191)
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
 933.21
 5. Abschnitt
@@ -257,8 +257,8 @@ a) Massnahmen zur Erhaltung der Lebensräume von Fischen, Krebsen und
 Fischnährtieren;
 b) Massnahmen zur Verbesserung der Lebensbedingungen der Wassertiere
 sowie zur lokalen Wiederherstellung zerstörter Lebensräume;
-c) die Bewilligung technischer Eingriffe im Sinne von Artikel 8 des Bundesgesetzes sowie die Anordnung von Massnahmen für technische Anlagen
-im Sinne der Artikel 9 und 10 des Bundesgesetzes;
+c) die Bewilligung technischer Eingriffe im Sinne von Art. 8 des Bundesgesetzes sowie die Anordnung von Massnahmen für technische Anlagen im
+Sinne der Art. 9 und 10 des Bundesgesetzes;
 d) die Information der Bevölkerung über die Pflanzen- und Tierwelt in Gewässern.
 2
 Das Amt für Fischerei und Jagd vollzieht die weitere Fischereigesetzgebung, sofern die Zuständigkeit nicht ausdrücklich einer anderen Behörde
@@ -269,8 +269,8 @@ Fischereikommission
 Die Direktion des Innern2) wählt eine Fischereikommission, welche die
 Vollzugsbehörden in fachlichen Fragen berät.
 2
-Der Fischereikommission gehören fünf Mitglieder an. Den interessierten Kreisen steht ein Vorschlagsrecht zu. Der Vorsther oder die Vorsteherin
-der Direktion des Inneren1) führt von Amtes wegen den Vorsitz.
+Der Fischereikommission gehören fünf Mitglieder an. Den interessierten Kreisen steht ein Vorschlagsrecht zu. Der Vorsteher oder die Vorsteherin
+der Direktion des Innern1) führt von Amtes wegen den Vorsitz.
 § 20
 Fischereiaufsicht
 1
@@ -285,11 +285,11 @@ Fische.
 1)
 2)
 
-Fassung gemäss Änderung vom 22. Dezember 1998 (GS 26, 191)
-Fassung gemäss § 12 Abs. 1 Bst. d) DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+Fassung gemäss § 12 Abs. 1 Bst. d DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
 
 7
-1. 1. 2000 - 12
+2. A. – 1. 1. 2007 – 0
 
 933.21
 § 21
@@ -309,7 +309,7 @@ c) durch unrichtige oder unvollständige Angaben eine Fischereiberechtigung, ein
 d) zum Zwecke des Fisch-, Krebs- oder Fischnährtierfangs verbotene Fangmittel verwendet oder sich verbotener Fangmethoden bedient,
 e) ohne Bewilligung Fische oder Krebse markiert,
 f) die Melde- oder Auskunftspflicht verletzt,
-wird mit Haft oder Busse bestraft.
+wird mit Busse bestraft.1)
 2
 Versuch und Gehilfenschaft sind strafbar.
 3
@@ -321,14 +321,15 @@ Schlussbestimmungen
 § 23
 Änderung bisherigen Rechts
 Das Gesetz über die Organisation der Staatsverwaltung vom 10. April
-19671) wird wie folgt geändert:
-§ 14 Ziffer 3
-3. das Amt für Fischerei und Jagd.
+19672) wird wie folgt geändert:
+
 1)
+2)
 
 8
 
-GS 19, 331 (BGS 153.1)
+Fassung gemäss Änderung vom 22. Dez. 2006 (GS 28, 635); in Kraft am 1. Jan. 2007.
+Das Gesetz vom 10. April 1957 ist aufgehoben.
 
 933.21
 § 24
@@ -340,11 +341,11 @@ Dieses Gesetz tritt unter dem Vorbehalt des Referendums gemäss § 34
 der Kantonsverfassung und der Genehmigung durch den Bund am 1. Januar
 1995 in Kraft.
 
-Vom Bund genehmigt am: 14. März 1995
+Vom Bund genehmigt am 14. März 1995
 
 1)
 
 GS 18, 223
 
 9
-1. 1. 1999 - 9
+2. A. – 1. 1. 2007 – 0
