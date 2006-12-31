@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/274_274_274"
 title: "Loi fédérale du 28 août 1992 sur la protection des marques et des indications de provenance (Loi sur la protection des marques, LPM)"
 short: "LPM"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20050101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ de provenance
 232.11
 
 (Loi sur la protection des marques, LPM)
-du 28 août 1992 (Etat le 21 décembre 2004)
+du 28 août 1992 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 64 et 64bis de la constitution1;2
+vu les art. 64 et 64bis de la constitution1,2
 vu le message du Conseil fédéral du 21 novembre 19903,
 arrête:
 
@@ -289,7 +289,8 @@ d’apposer le signe concerné sur des produits ou des emballages;
 
 b.
 
-de l’utiliser pour offrir des produits, les mettre dans le commerce ou les détenir à cette fin;
+de l’utiliser pour offrir des produits, les mettre dans le commerce ou les
+détenir à cette fin;
 
 c.
 
@@ -437,7 +438,9 @@ mode de fabrication ou d’autres caractéristiques communes de produits ou de s
 
 titulaire de la marque ou d’une entreprise qui est étroitement liée à celui-ci sur le
 plan économique.
-3 Moyennant une rémunération adéquate, le titulaire doit autoriser l’usage de la marque de garantie pour les produits ou les services qui présentent les caractéristiques
+3 Moyennant une rémunération adéquate, le titulaire doit autoriser l’usage de la mar-
+
+que de garantie pour les produits ou les services qui présentent les caractéristiques
 communes garanties par le règlement de la marque.
 
 6
@@ -463,6 +466,7 @@ l’institut13 un règlement concernant l’usage de la marque.
 
 duits ou des services que celle-ci doit garantir; il prévoit également un contrôle efficace de l’usage de la marque et des sanctions adéquates.
 3 Le règlement de la marque collective désigne le cercle des entreprises habilitées à
+
 utiliser celle-ci.
 4 Le règlement ne doit pas contrevenir à l’ordre public, aux bonnes mœurs ou au
 
@@ -645,31 +649,26 @@ c.
 
 l’enregistrement est déclaré nul par un jugement entré en force.
 
-Section 4
+Section 416
 
-Recours
+...
 
 Art. 36
-1 Les décisions de l’institut en matière de marques peuvent faire l’objet d’un recours
 
-devant la commission de recours en matière de propriété intellectuelle.
-2 Les mêmes voies de recours sont ouvertes contre les décisions de l’Office fédéral
+16
 
-du registre du commerce relatives à l’inadmissibilité d’une raison de commerce et du
-nom d’une association ou d’une fondation.
+Abrogée par le ch. 21 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+
 9
 
 232.11
 
 Propriété industrielle
 
-3 Dans le cadre de la procédure d’opposition (art. 31 et s.), la commission de recours
-
-statue définitivement.
-
 Section 5
 Registre, publications et communication électronique avec les
-autorités16
+autorités17
 Art. 37
 
 Tenue du registre
@@ -698,7 +697,7 @@ d.
 la radiation de l’enregistrement (art. 35).
 
 2 Le Conseil fédéral fixe les autres inscriptions au registre qui doivent être publiées.
-3 L’institut détermine l’organe de publication.17
+3 L’institut détermine l’organe de publication.18
 
 Art. 39
 
@@ -709,9 +708,9 @@ Publicité du registre et consultation des pièces
 en obtenir des extraits.
 2 Chacun dispose en outre du droit de consulter le dossier des marques enregistrées.
 3 Le Conseil fédéral détermine les cas dans lesquels le dossier peut être consulté
-avant l’enregistrement de la marque.
 
-Art. 4018
+avant l’enregistrement de la marque.
+Art. 4019
 
 Communication électronique avec les autorités
 
@@ -720,28 +719,29 @@ Communication électronique avec les autorités
 voie électronique dans le cadre des dispositions générales de la procédure fédérale.
 2 Les dossiers peuvent être tenus et conservés sous forme électronique.
 3 Le registre des marques peut être tenu sous forme électronique.
+4 L’institut peut rendre ses données accessibles aux tiers, notamment en ligne; il peut
 
-16
+exiger une rémunération pour ce service.
+
 17
 18
+19
 
 10
 
-Nouvelle teneur selon le ch. 4 de l'annexe à la loi du 19 déc. 2003 sur la signature
+Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 19 déc. 2003 sur la signature
 électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
 Nouvelle teneur selon le ch. II 3 de l’annexe à la loi du 5 oct. 2001 sur les designs,
 en vigueur depuis le 1er juillet 2002 (RS 232.12).
 Abrogé par le ch. 2 de l’annexe à la LF du 24 mars 1995 sur le statut et les tâches de
 l’Institut fédéral de la Propriété intellectuelle (RS 172.010.31). Nouvelle teneur selon le
-ch. 4 de l'annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis
+ch. 4 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique, en vigueur depuis
 le 1er janv. 2005 (RS 943.03).
 
 Protection des marques et des indications de provenance – LF
 
 232.11
 
-4 L’institut peut rendre ses données accessibles aux tiers, notamment en ligne; il peut
-exiger une rémunération pour ce service.
 5 Les publications de l’institut peuvent être présentées sous forme électronique; la
 
 version électronique ne fait cependant foi que si les données sont publiées exclusivement sous forme électronique.
@@ -753,15 +753,17 @@ Poursuite de la procédure
 Art. 41
 1 Lorsque l’institut rejette une demande en matière de marques parce qu’un délai n’a
 
-pas été respecté, le demandeur peut requérir par écrit la poursuite de la procédure.
-L’art. 24, al. 1, de la loi fédérale du 20 décembre 1968 sur la procédure administrative19 est réservé.
+pas été respecté, le demandeur peut requérir la poursuite de la procédure.20 L’art.
+24, al. 1, de la loi fédérale du 20 décembre 1968 sur la procédure administrative21
+est réservé.
 2 La requête doit être présentée dans les deux mois à compter du moment où le
 
 requérant a eu connaissance de l’expiration du délai, mais au plus tard dans les six
 mois suivant l’expiration du délai non observé; dans le même délai, le requérant doit
 accomplir intégralement l’acte omis et s’acquitter des taxes prévues à cet effet par
-l’ordonnance.20
+l’ordonnance.22
 3 L’acceptation de la requête a pour effet de rétablir la situation qui eût résulté de
+
 l’accomplissement de l’acte en temps utile.
 4 La poursuite de la procédure est exclue en cas d’inobservation:
 
@@ -788,9 +790,12 @@ présente loi et qui n’a en Suisse ni domicile ni siège doit désigner un man
 établi en Suisse.
 2 Les dispositions réglant l’exercice de la profession d’avocat sont réservées.
 
-19
 20
+21
+22
 
+Nouvelle teneur selon le ch. 21 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 RS 172.021
 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 24 mars 1995 sur le statut et les
 tâches de l’Institut fédéral de la Propriété intellectuelle, en vigueur depuis le
@@ -808,29 +813,28 @@ Taxes
 
 Art. 43
 1 Outre les taxes prévues par la présente loi, des taxes doivent être acquittées pour
-
 les prestations de l’institut à la suite de requêtes particulières.
-2 ...21
+2 ...23
 
 Chapitre 4
 
 Enregistrement international des marques
 
-Art. 4422
+Art. 4424
 
 Droit applicable
 
 1 Le présent chapitre s’applique aux enregistrements internationaux au sens de l’Ar-
 
-rangement de Madrid du 14 juillet 196723 concernant l’enregistrement international
+rangement de Madrid du 14 juillet 196725 concernant l’enregistrement international
 des marques (Arrangement de Madrid) et du Protocole à l’Arrangement de Madrid
-concernant l’enregistrement international des marques du 27 juin 198924 (Protocole
+concernant l’enregistrement international des marques du 27 juin 198926 (Protocole
 de Madrid) effectués par l’intermédiaire de l’institut ou ayant effet en Suisse.
 2 Les autres dispositions de la présente loi sont applicables à moins que l’Arrange-
 
 ment de Madrid ou le Protocole de Madrid et le présent chapitre n’en disposent
 autrement.
-Art. 4525
+Art. 4527
 
 Demandes d’enregistrement au registre international
 
@@ -839,8 +843,8 @@ Demandes d’enregistrement au registre international
 a.
 
 l’enregistrement international d’une marque lorsque la Suisse est le pays
-d’origine au sens de l’art. 1, al. 3, de l’Arrangement de Madrid26 ou de
-l’art. 2, al. 1, du Protocole de Madrid27 ;
+d’origine au sens de l’art. 1, al. 3, de l’Arrangement de Madrid28 ou de
+l’art. 2, al. 1, du Protocole de Madrid29 ;
 
 b.
 
@@ -857,13 +861,13 @@ d’origine au sens de l’art. 2, al. 1, du Protocole de Madrid.
 
 la modification d’un enregistrement international donnent lieu au paiement des taxes
 prescrites par l’Arrangement de Madrid, le Protocole de Madrid et l’ordonnance.
-21
-22
 23
 24
 25
 26
 27
+28
+29
 
 12
 
@@ -880,22 +884,22 @@ RS 0.232.112.4
 
 Protection des marques et des indications de provenance – LF
 
+Art. 46
+
 232.11
 
 Effet de l’enregistrement international en Suisse
-
-Art. 46
 
 1 L’enregistrement
 
 international prévoyant une protection en Suisse déploie les
 mêmes effets que le dépôt effectué auprès de l’institut et l’inscription au registre
-suisse.28
+suisse.30
 
 2 Lorsque la protection pour la Suisse est refusée à la marque ayant fait l’objet d’un
 
 enregistrement international, celui-ci est réputé n’avoir jamais eu effet.
-Art. 46a29
+Art. 46a31
 
 Transformation d’un enregistrement international en demande
 d’enregistrement national
@@ -944,8 +948,8 @@ géographiques qui ne sont pas considérés par les milieux intéressés comme u
 référence à la provenance des produits ou services.
 3 Est interdit l’usage:
 
-28
-29
+30
+31
 
 a.
 
@@ -983,9 +987,8 @@ venance des matières de base et des composants utilisés.
 2 Des conditions supplémentaires peuvent être requises, telle l’observation de princi-
 
 pes de fabrication ou d’exigences de qualité usuels ou prescrits au lieu de fabrication.
-3 Dans chaque cas d’espèce, les critères doivent être définis en fonction de l’in-
+3 Dans chaque cas d’espèce, les critères doivent être définis en fonction de l’influence qu’ils exercent sur la renommée des produits; lorsqu’une indication de provenance correspond aux usages, elle est présumée correcte.
 
-fluence qu’ils exercent sur la renommée des produits; lorsqu’une indication de provenance correspond aux usages, elle est présumée correcte.
 Art. 49
 
 Provenance des services
@@ -1009,9 +1012,8 @@ commerciale et de la direction.
 2 Des conditions supplémentaires peuvent être requises, telle l’observation des prin-
 
 cipes usuels ou prescrits pour les prestations de services considérées ou le lien traditionnel du prestataire de services avec le pays de provenance.
-3 Dans chaque cas d’espèce, les critères doivent être définis en fonction de l’in-
+3 Dans chaque cas d’espèce, les critères doivent être définis en fonction de l’influence qu’ils exercent sur la renommée des services; lorsqu’une indication de provenance correspond aux usages, elle est présumée correcte.
 
-fluence qu’ils exercent sur la renommée des services; lorsqu’une indication de provenance correspond aux usages, elle est présumée correcte.
 Art. 50
 
 Dispositions particulières
@@ -1052,9 +1054,9 @@ Action en cession du droit à la marque
 1 Au lieu de faire constater la nullité de l’enregistrement, le demandeur peut intenter
 
 une action en cession du droit à la marque que le défendeur a usurpée.
-2 L’action se périme par deux ans à compter de la publication de l’enregistrement ou,
+2 L’action se périme par deux ans à compter de la publication de l’enregistrement
 
-dans les cas visés à l’art. 4, à compter du moment où le titulaire a révoqué son
+ou, dans les cas visés à l’art. 4, à compter du moment où le titulaire a révoqué son
 consentement.
 Art. 54
 
@@ -1082,15 +1084,13 @@ c.
 d’exiger de l’autre partie qu’elle indique la provenance des objets sur lesquels la marque ou l’indication de provenance ont été illicitement apposées
 et qui se trouvent en sa possession.
 
-2 Sont réservées les actions intentées en vertu du code des obligations30 qui tendent
-
+2 Sont réservées les actions intentées en vertu du code des obligations32 qui tendent
 au paiement de dommages-intérêts, à la réparation du tort moral ainsi qu’à la remise
 du gain en vertu des dispositions sur la gestion d’affaires.
 3 L’emploi d’une marque de garantie ou d’une marque collective en violation du
-
 règlement constitue aussi une atteinte au droit à la marque.
 
-30
+32
 
 RS 220
 
@@ -1133,9 +1133,9 @@ naissables ou si les objets doivent être mis hors d’usage, détruits ou utili
 façon particulière.
 Art. 58
 
-Instance cantonale unique31
+Instance cantonale unique33
 
-1 et 2 ...32
+1 et 2 ...34
 3 Chaque canton désigne pour l’ensemble de son territoire un tribunal unique chargé
 
 de connaître des actions civiles.
@@ -1151,13 +1151,13 @@ de lui causer un préjudice difficilement réparable peut requérir des mesures 
 
 conservation des preuves, pour rechercher la provenance des objets portant illicitement la marque ou l’indication de provenance, pour sauvegarder l’état de fait ou
 pour assurer à titre provisoire l’exercice des prétentions en prévention ou en cessation du trouble.
-3 ...33
-4 Au demeurant, les art. 28c à 28f du code civil34 sont applicables par analogie.
+3 ...35
+4 Au demeurant, les art. 28c à 28f du code civil36 sont applicables par analogie.
 
-31
-32
 33
 34
+35
+36
 
 16
 
@@ -1180,7 +1180,7 @@ publication.
 
 Chapitre 2
 
-Dispositions pénales
+Dispositions pénales37
 
 Art. 61
 
@@ -1228,22 +1228,25 @@ l’emprisonnement jusqu’à cinq ans et l’amende jusqu’à 100 000 francs.
 
 seraient illicitement offerts ou mis en circulation, dans un but de tromperie, sera, sur
 plainte du lésé, puni des arrêts ou de l’amende jusqu’à 20 000 francs.
+
+37
+
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
+
+17
+
+232.11
 Art. 63
+
+Propriété industrielle
 
 Usage d’une marque de garantie ou d’une marque collective
 contraire au règlement
 
 1 Sur plainte du lésé, sera puni de l’emprisonnement pour un an au plus ou de
-
-l’amende jusqu’à 100 000 francs celui qui, intentionnellement, aura utilisé une mar-
-
-17
-
-232.11
-
-Propriété industrielle
-
-que de garantie ou une marque collective de manière à contrevenir aux dispositions
+l’amende jusqu’à 100 000 francs celui qui, intentionnellement, aura utilisé une marque de garantie ou une marque collective de manière à contrevenir aux dispositions
 du règlement.
 2 Sera puni de la même peine, sur plainte du lésé, celui qui aura refusé d’indiquer la
 
@@ -1296,29 +1299,24 @@ registrement dans une procédure civile.
 pénale, le juge peut lui impartir un délai convenable pour intenter l’action en nullité.
 3 La prescription est suspendue pendant la suspension de la procédure.
 
-Art. 67
-
-Infractions commises dans la gestion d’une entreprise
-
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif35
-s’appliquent aux infractions commises dans la gestion d’une entreprise, par un
-subordonné, un mandataire ou un représentant.
-
-35
-
 18
-
-RS 313.0
 
 Protection des marques et des indications de provenance – LF
 
-Art. 68
+Art. 67
 
 232.11
 
+Infractions commises dans la gestion d’une entreprise
+
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif38
+s’appliquent aux infractions commises dans la gestion d’une entreprise, par un
+subordonné, un mandataire ou un représentant.
+Art. 68
+
 Confiscation lors de la procédure pénale
 
-L’art. 58 du code pénal36 est applicable; nonobstant l’al. 2 de cette disposition, le
+L’art. 58 du code pénal39 est applicable; nonobstant l’al. 2 de cette disposition, le
 juge peut ordonner la confiscation de tout l’objet sur lequel une marque ou une indication de provenance a été illicitement apposée.
 Art. 69
 
@@ -1346,17 +1344,27 @@ Demande d’intervention
 
 1 Lorsque le titulaire d’une marque, l’ayant droit à une indication de provenance ou
 
-une association professionnelle ou économique ayant qualité pour intenter une action
-en vertu de l’art. 56 a des indices sérieux permettant de soupçonner l’importation ou
-l’exportation imminente de produits sur lesquels la marque ou l’indication de provenance a été illicitement apposée, il peut demander par écrit à l’Administration des
-douanes de refuser la mainlevée de ces produits.
+une association professionnelle ou économique ayant qualité pour intenter une
+action en vertu de l’art. 56 a des indices sérieux permettant de soupçonner l’importation ou l’exportation imminente de produits sur lesquels la marque ou l’indication
+de provenance a été illicitement apposée, il peut demander par écrit à l’Administration des douanes de refuser la mainlevée de ces produits.
 2 Le requérant fournira à l’Administration des douanes toutes les indications dont il
 
 dispose et dont celle-ci a besoin pour statuer sur sa demande; il lui remettra notamment une description précise des produits.
 3 L’administration statue définitivement. Elle peut percevoir un émolument pour
-
 couvrir les frais administratifs.
+
+38
+39
+
+RS 313.0
+RS 311.0. Actuellement "l'art. 69".
+
+19
+
+232.11
 Art. 72
+
+Propriété industrielle
 
 Rétention
 
@@ -1367,22 +1375,12 @@ illicitement apposée, elle en informe le requérant.
 2 Afin de permettre au requérant d’obtenir des mesures provisionnelles, l’Admini-
 
 stration des douanes retient les produits en cause durant dix jours ouvrables au plus à
-compter de la communication selon l’al. 1.37
-36
-
-RS 311.0
-
-19
-
-232.11
-
-Propriété industrielle
-
+compter de la communication selon l’al. 1.40
 2bis Si les circonstances le justifient, l’Administration des douanes peut retenir les
-produits en cause durant un délai supplémentaire de dix jours ouvrables au plus.38
+produits en cause durant un délai supplémentaire de dix jours ouvrables au plus.41
 2ter Si la rétention des produits risque d’occasionner un dommage, l’Administration
 
-des douanes peut exiger du requérant qu’il fournisse des sûretés adéquates.39
+des douanes peut exiger du requérant qu’il fournisse des sûretés adéquates.42
 3 Le requérant est tenu de réparer le préjudice causé par la rétention lorsque des
 
 mesures provisionnelles n’ont pas été ordonnées ou qu’elles se sont révélées infondées.
@@ -1404,23 +1402,13 @@ Art. 74
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 26 septembre 189040 concernant la protection des marques de
-fabrique et de commerce, des indications de provenance et des mentions de récompenses industrielles est abrogée. Cependant, l’art. 16bis, al. 2, reste applicable jusqu’à
-l’entrée en vigueur de l’art. 36 de la présente loi.
-Art. 75
+La loi fédérale du 26 septembre 189043 concernant la protection des marques de
+fabrique et de commerce, des indications de provenance et des mentions de récompenses industrielles est abrogée. Cependant, l’art. 16bis, al. 2, reste applicable jusqu’à l’entrée en vigueur de l’art. 36 de la présente loi.
 
-Modification du droit en vigueur
-
-1. La loi fédérale d’organisation judiciaire du 16 décembre 194341
-est modifiée comme il suit:
-Art. 100, phrase introductive et let. w
-...
-
-37
-38
-39
 40
 41
+42
+43
 
 20
 
@@ -1431,14 +1419,21 @@ Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juill
 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juillet 1995
 (RO 1995 1781 1782; FF 1994 IV 995).
 [RS 2 837; RO 1951 906 art. 1er, 1971 1617, 1988 1776 annexe ch. I let. e].
-RS 173.110. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
 Protection des marques et des indications de provenance – LF
 
+Art. 75
+
 232.11
 
-2. La loi fédérale du 20 juin 193342 sur le contrôle du commerce des métaux
-précieux et des ouvrages en métaux précieux est modifiée comme il suit:
+Modification du droit en vigueur
+
+1. La loi fédérale d’organisation judiciaire du 16 décembre 194344
+est modifiée comme il suit:
+Art. 100, phrase introductive et let. w
+...
+2. La loi fédérale du 20 juin 1933 sur le contrôle du commerce des métaux précieux
+et des ouvrages en métaux précieux45 est modifiée comme il suit:
 Titre
 ...
 Art. 10
@@ -1453,9 +1448,35 @@ Art. 47
 ...
 Art. 44 à 46 et 48 à 50
 Tous les montants d’amendes en francs doivent être biffés.
+
+44
+
+45
+
+[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
+1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
+1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
+art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
+ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 1945 annexe ch. 1,
+1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750 art. 17 1445
+annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice ch. 5, 1998 2847
+annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273
+annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40
+ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1,
+2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985
+annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003 ch. III.
+RO 2006 1205 art. 131 al. 1].
+RS 941.31. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+
+21
+
+232.11
+
+Propriété industrielle
+
 3. Dans tous les actes législatifs, l’expression «marque de fabrique et de commerce»
-est remplacée par l’expression «marque», à l’exception des art. 1 et 2 de la loi fédérale du 5 juin 193143 pour la protection des armoiries publiques et autres signes
-publics. Les actes législatifs concernés seront adaptés à la prochaine occasion.
+est remplacée par l’expression «marque», à l’exception des art. 1 et 2 de la loi fédérale du 5 juin 1931 pour la protection des armoiries publiques et autres signes
+publics46. Les actes législatifs concernés seront adaptés à la prochaine occasion.
 
 Chapitre 3
 
@@ -1468,19 +1489,6 @@ Marques déposées ou enregistrées
 1 Les marques déjà déposées et les marques encore enregistrées au jour de l’entrée
 
 en vigueur de la présente loi sont régies dès cette date par le nouveau droit.
-
-42
-43
-
-RS 941.31. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 232.21
-
-21
-
-232.11
-
-Propriété industrielle
-
 2 Les dispositions suivantes dérogent à l’al. 1:
 
 a.
@@ -1528,7 +1536,17 @@ la marque a été utilisée.
 
 vables.
 
+46
+
+22
+
+RS 232.21
+
+Protection des marques et des indications de provenance – LF
+
 Chapitre 4
+
+232.11
 
 Référendum et entrée en vigueur
 
@@ -1536,13 +1554,19 @@ Art. 79
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er avril 199344
-Art. 36: 1er janvier 199445
+Date de l’entrée en vigueur: 1er avril 199347
+Art. 36: 1er janvier 199448
 
-44
-45
-
-22
+47
+48
 
 ACF du 23 déc. 1992 (RO 1993 294)
 O du 26 avril 1993 (RS 232.110)
+
+23
+
+232.11
+
+24
+
+Propriété industrielle
