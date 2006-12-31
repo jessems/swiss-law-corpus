@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "32.1"
 title: "Strafprozessordnung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/23550/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/23553/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5344"
 format: "pdf"
 ---
@@ -32,8 +32,8 @@ fest.
 2 Vorbehalten bleiben die Bestimmungen des internationalen, des
 eidgenössischen und des interkantonalen Rechts sowie die
 Spezialbestimmungen des kantonalen Rechts.
-3 Diese Prozessordnung gilt für Kinder und Jugendliche insoweit, als die
-Gesetzgebung über die Jugendstrafrechtspflege es vorsieht.
+3 Diese Prozessordnung gilt für Jugendliche insoweit, als die Gesetzgebung
+über die Jugendstrafrechtspflege es vorsieht.
 2. Grundsätze
 Art. 2
 Gesetzmässigkeit
@@ -79,7 +79,6 @@ Behörden und Befugnisse
 Art. 6
 Verfolgung
 Die Verfolgung der Straftaten ist Aufgabe:
-
 2
 
 Strafprozessordnung
@@ -175,23 +174,20 @@ Art. 12
 b) Strafbefehl
 Der Untersuchungsrichter kann durch Strafbefehl alle Strafen,
 Massnahmen und nachträglichen Anordnungen (Art. 195) aussprechen, für
-die sonst ein Polizeirichter zuständig wäre, ausser die Nebenstrafe der
-Landesverweisung (Art. 55 des Schweizerischen Strafgesetzbuches).
+die sonst ein Polizeirichter zuständig wäre.
 Art. 13
 Strafkammer
 1 Die Strafkammer übt die Aufsicht über die Strafverfolgungsbehörden aus
 und kann ihnen Weisungen erteilen. Sie kann rechtswidrige
 Strafverfolgungshandlungen von Amtes wegen aufheben.
-
+2 Sie entscheidet zudem über die Fälle, die das Gesetz in ihre Zuständigkeit
+legt, insbesondere über:
 4
 
 Strafprozessordnung
 
 32.1
 
-2 Sie entscheidet zudem über die Fälle, die das Gesetz in ihre Zuständigkeit
-
-legt, insbesondere über:
 a) Beschwerden gegen die Anordnung der Untersuchungshaft oder der
 Freilassung;
 b) Beschwerden nach Artikel 202;
@@ -207,17 +203,18 @@ sind, die Aufgabe eines Vermittlers wahr.
 Art. 15
 Polizeirichter
 1 Der Polizeirichter beurteilt die Angelegenheiten, bei denen eine Busse,
-eine Freiheitsstrafe von höchstens drei Monaten oder eine Massnahme zu
-erwarten ist; ausgenommen sind die Massnahmen nach den Artikeln 42–44
-und 100bis des Schweizerischen Strafgesetzbuches.
+eine Geldstrafe von höchstens 180 Tagessätzen, eine Freiheitsstrafe von
+höchstens sechs Monaten oder eine Massnahme zu erwarten ist;
+ausgenommen sind die Massnahmen nach den Artikeln 59–61, 63 und 64
+des Schweizerischen Strafgesetzbuches.
 2 Der Polizeirichter kann keine höhere Strafe oder Massnahme als die in
 Absatz 1 genannten aussprechen.
 Art. 16
 Bezirksstrafgericht
 Das Bezirksstrafgericht beurteilt die Angelegenheiten, bei denen eine
-Freiheitsstrafe von mehr als drei Monaten oder eine Massnahme nach den
-Artikeln 42–44 und 100bis des Schweizerischen Strafgesetzbuches zu
-erwarten ist.
+Geldstrafe von mehr als 180 Tagessätzen, eine Freiheitsstrafe von mehr als
+sechs Monaten oder eine Massnahme, die nicht in die Zuständigkeit des
+Polizeirichters fällt, zu erwarten ist.
 Art. 17
 Wirtschaftsstrafgericht
 Das Wirtschaftsstrafgericht beurteilt die Angelegenheiten, die
@@ -256,8 +253,8 @@ Streitwert.
 2 Die Abteilungen des Kantonsgerichts entscheiden in allen Fällen
 endgültig.
 3 Der Strafappellationshof beurteilt in allen Fällen die Berufungen gegen
-das Urteil des Strafrichters über die Zivilklage; die Bestimmungen über das
-Zivilverfahren und die Gerichtsorganisation gelten sinngemäss.
+das Urteil des Strafrichters über die Zivilklage; die Bestimmungen über
+das Zivilverfahren und die Gerichtsorganisation gelten sinngemäss.
 4 Der Vergleich zwischen den Parteien, die Anerkennung der Klage durch
 den Beklagten oder deren Rückzug durch den Zivilkläger bei einem
 Verfahrensvorgang vor dem Untersuchungsrichter oder dem Oberamtmann
@@ -311,12 +308,13 @@ Verbindung aufnehmen.
 Unzuständigkeitsgründe unverzüglich melden.
 3 Die Bestimmungen über die Prüfung der Zuständigkeit bei der
 Überweisung an eine urteilende Behörde (Art. 27) bleiben vorbehalten.
+
 Art. 25
 b) Provisorische Zuständigkeit
 Die mit der Sache befasste Behörde trifft die unaufschiebbaren
 Massnahmen, ohne dadurch der endgültigen Lösung vorzugreifen. Wenn
-nötig bezeichnet der Präsident der Strafkammer die vorläufig mit der Sache
-betraute Behörde.
+nötig bezeichnet der Präsident der Strafkammer die vorläufig mit der
+Sache betraute Behörde.
 7
 
 Strafprozessordnung
@@ -339,10 +337,7 @@ worden ist, kann vor den freiburgischen Behörden nicht mehr in Frage
 gestellt werden.
 Art. 27
 d) Bei Überweisung an eine urteilende Behörde
-1 Die Parteien können die Zuständigkeit der urteilenden Behörden nur in
-dem Rahmen bestreiten, der für die Beschwerde gegen die
-Überweisungsverfügung (Art. 166) festgesetzt ist, ausser wenn sich der
-Unzuständigkeitsgrund erst später herausstellt.
+1…
 2 Erachtet die urteilende Behörde sich nicht als zuständig, so gelangt sie
 sofort an die Strafkammer. Sie ist jedoch an die Überweisung gebunden,
 wenn die Frage schon von der Strafkammer oder von deren Präsident
@@ -398,9 +393,10 @@ antragsberechtigt ist, sowie das Opfer im Sinne von Artikel 2 des
 Bundesgesetzes über die Hilfe an Opfer von Straftaten.
 3 Stirbt der Geschädigte, ohne ausdrücklich auf seine Rechte verzichtet zu
 haben, so gehen diese auf jeden seiner Angehörigen im Sinne von Artikel
-110 Ziff. 2 des Schweizerischen Strafgesetzbuches über.
+110 Abs. 2 des Schweizerischen Strafgesetzbuches über.
 4 Der Geschädigte, der sich am Verfahren beteiligen will, muss als
 Strafkläger oder als Zivilkläger dem Verfahren beitreten.
+
 Art. 32
 b) Als Strafkläger
 1 Der Geschädigte tritt dem Verfahren als Strafkläger bei, indem er
@@ -454,17 +450,20 @@ Strafprozessordnung
 
 32.1
 
-c) wenn ihm eine bedingt oder unbedingt vollziehbare Strafe von
-mindestens sechs Monaten oder eine freiheitsentziehende Massnahme
-droht;
+c) wenn ihm eine bedingt oder unbedingt vollziehbare Geldstrafe von
+mindestens 180 Tagessätzen oder eine Freiheitsstrafe von mindestens
+sechs Monaten oder eine freiheitsentziehende Massnahme droht;
 d) in den übrigen Fällen, in denen die Staatsanwaltschaft an den
 Verfahrensvorgängen teilnimmt;
-e) ...
+e) …
 2 Der Richter macht den Beschuldigten auf dieses Recht aufmerksam,
 wenn ihm eine dieser Voraussetzungen erfüllt scheint.
 Art. 37
+
 d) Bezeichnung von Amtes wegen
+
 1 Der Präsident der Strafkammer weist demjenigen Beschuldigten einen
+
 amtlichen Verteidiger zu, der in einem Fall der notwendigen Verteidigung
 keinen Verteidiger bestellt hat oder der mittellos ist und darauf Anspruch
 hat.
@@ -479,11 +478,8 @@ Das Recht, Strafverteidigungen zu übernehmen, ist den Personen
 vorbehalten, die nach der Gesetzgebung über den Anwaltsberuf berechtigt
 sind, diesen Beruf im Kanton Freiburg auszuüben.
 Art. 39
-
 f) Mehrere Verteidiger oder Beschuldigte
-
 1 Ein Beschuldigter kann mehrere frei gewählte Verteidiger haben. Die
-
 Rechte der Verteidigung gelten als gewahrt, wenn einer der Verteidiger in
 die Lage versetzt wurde, sie auszuüben.
 2 Mehrere Beschuldigte können denselben frei gewählten oder amtlichen
@@ -491,10 +487,11 @@ Verteidiger haben, sofern das mit ihrer Verteidigung und mit dem
 geordneten Verfahrensablauf vereinbar ist.
 Art. 40
 Verteidiger des Geschädigten
-1 Die Vorschriften über den gewählten Verteidiger des Beschuldigten
+Die Vorschriften über den gewählten Verteidiger des Beschuldigten
 gelten für den Verteidiger des Geschädigten sinngemäss.
 2 Der Geschädigte kann um Gewährung der unentgeltlichen Rechtspflege
 ersuchen. Den Entscheid darüber trifft der Präsident der Strafkammer oder,
+1
 
 11
 
@@ -530,8 +527,11 @@ beizuwohnen;
 d) zu beantragen, dass bestimmte Beweismittel erhoben und Zusatzfragen
 gestellt werden.
 Art. 43
+
 Beschränkungen
+
 1 Der Anspruch auf rechtliches Gehör kann beschränkt oder aufgehoben
+
 werden, wenn das erforderlich ist für:
 a) die Sicherheit einer Person;
 b) die Wahrung eines öffentlichen oder privaten Geheimnisses;
@@ -551,6 +551,7 @@ Bestimmungen (Art. 202 ff.). Die Beschwerde ist jedoch uneingeschränkt
 zulässig gegen Entscheide des Untersuchungsrichters über die
 Akteneinsicht oder die Teilnahme der Verteidiger oder der
 Staatsanwaltschaft an der Beweisaufnahme.
+
 Art. 44
 Akteneinsicht
 1 Die Einsichtnahme in die Akten erfolgt unter Aufsicht in der Kanzlei der
@@ -638,6 +639,7 @@ Strafprozessordnung
 3 Für den Übersetzer oder Dolmetscher gelten sinngemäss die Vorschriften
 
 über den Sachverständigen.
+
 Art. 51
 b) Anspruch des Beschuldigten
 Der Beschuldigte kann verlangen, in einer Sprache, die er versteht,
@@ -812,13 +814,7 @@ Obligationenrechts.
 
 sinngemäss
 
-die
-
-Artikel 76
-
-und
-
-77 des
+die Artikel 76 und 77 des
 
 Art. 65
 Einhaltung
@@ -869,6 +865,7 @@ Die Vorschriften der vorstehenden Absätze gelten sinngemäss, wenn
 jemand wegen eines versäumten Termins einen erheblichen Rechtsverlust
 erleidet. Die Vorschriften über die Aufhebung eines Abwesenheitsurteils
 bleiben vorbehalten.
+
 7. Geheimhaltungspflicht
 Art. 68
 Grundsatz
@@ -926,6 +923,7 @@ und 3 gilt sinngemäss.
 2 Die Voraussetzungen und Modalitäten von Absatz 1 gelten auch für die
 Einsichtnahme durch die Parteien oder Dritte in die Akten eines
 abgeschlossenen Verfahrens.
+3 Artikel 247 bleibt vorbehalten.
 8. Information der Öffentlichkeit
 Art. 72
 1 Soweit das öffentliche Interesse es gebietet, sorgt der Verfahrensleiter für
@@ -945,7 +943,6 @@ Freie Beweisführung
 1 Es kann mit jedem Mittel Beweis geführt werden, das die menschliche
 Würde und die Grundprinzipien des Rechts achtet und hinreichende
 Beweiskraft hat.
-
 21
 
 Strafprozessordnung
@@ -957,6 +954,7 @@ Strafprozessordnung
 Sind die Voraussetzungen nach Absatz 1 nicht erfüllt, so gilt die
 Prozesshandlung als nichtig, und jede Spur davon muss aus den Akten
 entfernt werden.
+
 1. Feststellungen der Behörde
 Art. 74
 Grundsatz
@@ -985,8 +983,11 @@ angemessen Rücksicht zu nehmen.
 geeignete Weise aktenkundig zu machen.
 2. Zeugenbeweis
 Art. 77
+
 Pflichten
+
 1 Jede als Zeuge vorgeladene Person ist zum Erscheinen verpflichtet, selbst
+
 wenn sie sich auf einen Zeugnisverweigerungsgrund berufen kann.
 2 Sie ist verpflichtet, alle ihr bekannten Tatumstände anzugeben und die ihr
 gestellten Fragen zu beantworten, sofern kein Zeugnisverweigerungsgrund
@@ -1003,14 +1004,16 @@ Art. 78
 
 Zeugnisverweigerungsrecht
 a) Persönliche Beziehungen
-Das Zeugnis kann verweigern, wer dem Beschuldigten nahesteht als:
-a) Ehegatte, selbst nach einer Scheidung, oder Verlobter;
+Das Zeugnis kann verweigern, wer dem Beschuldigten nahe steht als:
+a) Ehegatte, selbst nach einer Scheidung, eingetragener Partner, selbst
+nach einer Auflösung der Partnerschaft, oder Verlobter;
 b) Person, die mit ihm gemeinsame Kinder hat oder seit mehr als einem
 Jahr eheähnlich mit ihm zusammenlebt;
 c) Verwandter oder Verschwägerter in gerader Linie;
-d) Schwester oder Bruder oder Ehegatte eines der Geschwister;
-e) Schwester oder Bruder des Ehegatten oder Ehegatte eines von dessen
-Geschwistern;
+d) Schwester oder Bruder oder Ehegatte oder eingetragener Partner eines
+der Geschwister;
+e) Schwester oder Bruder des Ehegatten oder des eingetragenen Partners
+oder Ehegatte oder eingetragener Partner eines der Geschwister;
 f) Vormund, Beistand oder Beirat.
 Art. 79
 b) Amts- und Berufsgeheimnis
@@ -1146,7 +1149,7 @@ ausreichend erscheinen.
 4. Gutachten
 Art. 91
 Grundsätze
-1 Der Richter lässt ein Gutachten erstellen, wenn die Abklärung des
+Der Richter lässt ein Gutachten erstellen, wenn die Abklärung des
 Sachverhalts besondere Kenntnisse erfordert oder wenn dies gesetzlich
 vorgeschrieben ist.
 2 Das Gutachten ist in der Regel in Form eines schriftlichen Berichts zu
@@ -1154,6 +1157,8 @@ erstatten. Der Sachverständige kann aufgefordert werden, sich mündlich zu
 äussern, insbesondere um den Inhalt seines Berichts darzulegen oder um
 Zusatzfragen zu beantworten.
 3 Der Sachverständige hat Anspruch auf eine angemessene Entschädigung.
+1
+
 Art. 92
 Annahmepflicht und Ausstand
 1 Jede zeugnispflichtige Person, die im Kanton Wohnsitz hat und über die
@@ -1200,12 +1205,22 @@ Prozesszweck dem nicht entgegensteht.
 2 Die Ablieferung des Gutachtens wird den Parteien mitgeteilt, und es wird
 ihnen eine angemessene Frist zur Vernehmlassung und gegebenenfalls zur
 Beantragung einer Ergänzung oder eines Gegengutachtens gesetzt.
-5. Amtliche Akten
+5. Amtliche Akten und Personendaten
 Art. 96
 Akten anderer behördlicher Verfahren und Auszüge aus öffentlichen
 Registern sind beizuziehen, soweit sie zum Beweis einer Tatsache oder zur
 Abklärung der persönlichen Verhältnisse notwendig und dafür geeignet
 sind.
+2 Die Gerichtsbehörden können im Abrufverfahren auf die Daten des für
+die direkten Steuern zuständigen kantonalen Amtes 1) sowie der
+Betreibungsämter zugreifen, sofern diese Daten für die Festlegung des
+Bussenbetrages oder des Tagessatzes aufgrund der wirtschaftlichen
+Situation des Täters notwendig sind. Der Staatsrat legt die Modalitäten in
+einem Reglement fest.
+1
+
+1) Heute: Kantonale Steuerverwaltung.
+
 8. KAPITEL
 Zwangsmassnahmen
 1. Zuständigkeit
@@ -1213,6 +1228,13 @@ Art. 97
 Grundsatz
 Sofern nichts anderes bestimmt ist, kann nur der Richter eine
 Zwangsmassnahme anordnen oder aufheben.
+
+27
+
+Strafprozessordnung
+
+32.1
+
 Art. 98
 Zuständiger Richter
 Der zuständige Richter ist:
@@ -1220,12 +1242,6 @@ a) der Untersuchungsrichter bis zur Überweisung an eine urteilende
 Behörde;
 b) der Gerichtspräsident oder der Polizeirichter von der Überweisung bis
 zum Ablauf der Berufungsfristen;
-27
-
-Strafprozessordnung
-
-32.1
-
 c) der Strafappellationshof nach Ablauf der Berufungsfristen in den
 Strafsachen, mit denen er befasst ist;
 d) die Strafkammer von Amtes wegen oder auf Beschwerde hin, ausser in
@@ -1253,7 +1269,15 @@ Vorladung zu befragen.
 weist die Behörde in der Vorladung darauf hin.
 Art. 101 Folgen
 1 Jedermann ist verpflichtet, einer Vorladung Folge zu leisten.
+
+28
+
+Strafprozessordnung
+
+32.1
+
 2 Wer hierzu nicht in der Lage ist, muss dies unter Angabe der Gründe und
+
 gegebenenfalls durch Vorlage von Belegen sofort mitteilen.
 3 Wer einer Vorladung ohne hinreichenden Grund nicht Folge leistet, kann
 vorgeführt werden. Zudem sind die bei Ungehorsam vorgesehenen
@@ -1261,12 +1285,6 @@ Massnahmen (Art. 143) anwendbar.
 4 Die Bestimmungen der vorstehenden Absätze und diejenigen von Artikel
 143 müssen dem Adressaten zusammen mit der Vorladung mitgeteilt
 werden.
-28
-
-Strafprozessordnung
-
-32.1
-
 3. Vorführung
 Art. 102 Voraussetzungen
 1 Der Richter oder, in den Angelegenheiten, für die er zuständig ist, der
@@ -1292,6 +1310,13 @@ Art. 103 Unverzügliche Einvernahme
 angeordnet hat, sofort einvernommen werden.
 2 Nach der Einvernahme darf sie nur festgehalten werden, wenn
 Untersuchungshaft angeordnet wird.
+
+29
+
+Strafprozessordnung
+
+32.1
+
 4. Vorläufige Festnahme
 Art. 104 Durch Privatpersonen
 1 Jedermann ist berechtigt, eine Person festzunehmen, die bei einem
@@ -1300,23 +1325,19 @@ steckbrieflich gesucht wird, sofern polizeiliche Hilfe nicht rechtzeitig
 angefordert werden kann. Dieses Recht steht auch Personen zu, die durch
 eine eben begangene Übertretung unmittelbar geschädigt worden sind.
 2 Der Festgenommene muss unverzüglich der Polizei übergeben werden.
-
-29
-
-Strafprozessordnung
-
-32.1
-
 3 Als bei einem Verbrechen oder einem Vergehen auf frischer Tat ertappt
-
 gilt eine Person:
 a) die bei der Begehung einer solchen Tat oder unmittelbar danach
 überrascht wird;
 b) die unmittelbar nach Begehung einer solchen Tat versucht, sich der
 Strafverfolgung zu entziehen, oder die Spuren oder Gegenstände, die
 von der Tat herrühren, auf sich trägt.
-Art. 105 Durch die Polizei
+Art. 105
+
+Durch die Polizei
+
 1 Die Polizei kann eine Person festnehmen:
+
 a) in den Fällen nach Artikel 104;
 b) oder wenn sie dringend eines Verbrechens oder eines Vergehens
 verdächtigt wird, sofern Gefahr im Verzug ist.
@@ -1333,16 +1354,7 @@ angeordnet.
 2bis Die Person, die sich in Polizeigewahrsam befindet, kann verlangen,
 von einem Untersuchungsrichter angehört zu werden. Sie wird über dieses
 Recht informiert.
-3
-Die Polizei verständigt den Untersuchungsrichter von jedem
-Polizeigewahrsam; das Kantonsgericht legt die Formen und Fristen für
-diese Mitteilungen fest.
 1
-
-Art. 107 Dauer
-1 Der Polizeigewahrsam endet, wenn:
-a) die Frist von 24 Stunden nach Beginn des Polizeigewahrsams
-abgelaufen ist;
 
 30
 
@@ -1350,6 +1362,16 @@ Strafprozessordnung
 
 32.1
 
+3
+
+Die Polizei verständigt den Untersuchungsrichter von jedem
+Polizeigewahrsam; das Kantonsgericht legt die Formen und Fristen für
+diese Mitteilungen fest.
+
+Art. 107 Dauer
+1 Der Polizeigewahrsam endet, wenn:
+a) die Frist von 24 Stunden nach Beginn des Polizeigewahrsams
+abgelaufen ist;
 b) die übrigen Voraussetzungen, die zu seiner Anordnung führten, nicht
 mehr gegeben sind;
 c) oder Untersuchungshaft angeordnet wird.
@@ -1381,14 +1403,6 @@ hinausgeschoben
 werden,
 wenn
 Verdunkelungsgefahr besteht.
-6. Untersuchungshaft
-Art. 110 Voraussetzungen
-Untersuchungshaft kann angeordnet werden, wenn der Beschuldigte
-eines Verbrechens oder Vergehens dringend verdächtig ist und nach den
-Umständen ernstlich zu befürchten ist, er würde:
-a) sich durch Flucht dem Verfahren oder einer zu erwartenden Sanktion
-entziehen;
-1
 
 31
 
@@ -1396,6 +1410,13 @@ Strafprozessordnung
 
 32.1
 
+6. Untersuchungshaft
+Art. 110 Voraussetzungen
+1 Untersuchungshaft kann angeordnet werden, wenn der Beschuldigte
+eines Verbrechens oder Vergehens dringend verdächtig ist und nach den
+Umständen ernstlich zu befürchten ist, er würde:
+a) sich durch Flucht dem Verfahren oder einer zu erwartenden Sanktion
+entziehen;
 b) durch Beeinflussung von Personen oder durch Einwirkung auf Spuren
 oder Beweismittel das Verfahren erschweren;
 c) oder weitere schwere Straftaten begehen.
@@ -1423,6 +1444,13 @@ Ausländer auch das zuständige Konsulat.
 2 Benötigen Personen, für die der Verhaftete zu sorgen hat, wegen der Haft
 voraussichtlich Sozialhilfe, so sorgt der Untersuchungsrichter für die
 Benachrichtigung der zuständigen Sozialdienste.
+
+32
+
+Strafprozessordnung
+
+32.1
+
 Art. 113
 
 Haftentlassung
@@ -1434,12 +1462,6 @@ eine Ersatzmassnahme an.
 sofern nicht ausserordentliche Umstände vorliegen, hat der Richter innert
 fünf Tagen zu entscheiden.
 3 Die Befugnisse der Strafkammer bleiben vorbehalten.
-32
-
-Strafprozessordnung
-
-32.1
-
 Art. 114 b) Entschluss der Staatsanwaltschaft
 1 Der Richter, der eine Haftentlassungsverfügung erlässt, orientiert
 unverzüglich die Staatsanwaltschaft. Diese muss innert 24 Stunden
@@ -1464,9 +1486,20 @@ verbieten, vor Ablauf einer bestimmten, höchstens dreissigtägigen Frist ein
 neues Haftentlassungsgesuch zu stellen, wenn nicht erhebliche neue
 Tatsachen eingetreten sind. Diese Bestimmung gilt auch für Beschwerden
 gegen Ersatzmassnahmen.
-Art. 116 Aufsicht
+Art. 116
+
+Aufsicht
+
 1 Damit die Strafkammer ihre Aufsicht ausüben kann, übermittelt ihr der
+
 Richter:
+
+33
+
+Strafprozessordnung
+
+32.1
+
 a) bei der Anordnung der Haft und der Entlassung eine Kopie der
 entsprechenden Verfügung;
 b) einen periodischen Bericht, erstmals innert 14 Tagen nach der
@@ -1475,13 +1508,6 @@ andere Zeitspanne festlegt.
 2 Die Überprüfung durch die Strafkammer wird im Bericht vermerkt.
 3 Die Strafkammer kann von Amtes wegen die Entlassung des
 Beschuldigten aus der Haft anordnen oder widerrufen.
-
-33
-
-Strafprozessordnung
-
-32.1
-
 Art. 117
 
 Vollzug der Haft
@@ -1492,6 +1518,7 @@ als der Zweck der Haft oder die Ordnung im Gefängnis es gebietet.
 so ist er in ein Spital oder eine andere geeignete Anstalt einzuweisen. Der
 Anstaltsleitung sind die zur Wahrung des Haftzwecks nötigen Weisungen
 zu erteilen.
+
 Art. 118 b) Verkehr mit der Aussenwelt
 1 Untersuchungsgefangene dürfen nur mit Bewilligung des Richters
 besucht werden. Gespräche bei einem Besuch erfolgen unter Aufsicht,
@@ -1505,12 +1532,19 @@ beschränkt werden, wenn konkreter Verdacht eines Missbrauchs besteht.
 Diese Beschränkungen sind dem Beschuldigten und seinem Verteidiger
 vorher mitzuteilen.
 Art. 119 c) Vorzeitiger Strafantritt
-1 Mit Zustimmung der Strafvollzugsbehörde kann der Richter einen
-Beschuldigten, der dies verlangt, zum vorzeitigen Antritt einer Strafe oder
-ausnahmsweise einer Massnahme in eine Vollzugsanstalt einweisen lassen.
+1 Mit Zustimmung der für den Vollzug der Strafsanktionen zuständige
+Behörde kann der Richter einen Beschuldigten, der dies verlangt, zum
+vorzeitigen Antritt einer Strafe oder ausnahmsweise einer Massnahme in
+eine Vollzugsanstalt einweisen lassen.
 2 Bei vorzeitigem Antritt einer Strafe oder Massnahme gelten die
 Bestimmungen über den Vollzug, soweit der Zweck der Untersuchungshaft
 dies zulässt.
+34
+
+Strafprozessordnung
+
+32.1
+
 Art. 120 Sicherheitsleistung
 1 Die Höhe der Sicherheit, die als Ersatz für die Untersuchungshaft zu
 leisten ist, bemisst sich nach den persönlichen Verhältnissen des
@@ -1518,16 +1552,10 @@ Beschuldigten und nach der Schwere der ihm vorgeworfenen Tat.
 2 Verletzt der Beschuldigte seine Pflichten in schwerwiegender Weise, so
 verfällt die Sicherheitsleistung dem Staat.
 3 Die dem Staat verfallene Sicherheitsleistung dient zunächst zur
-Bezahlung der Busse, sodann zur Bezahlung der Verfahrenskosten und
-schliesslich zur Deckung des Schadens, den der Geschädigte erlitten hat;
-34
-
-Strafprozessordnung
-
-32.1
-
-ein allfälliger Überschuss fällt in die Staatskasse. Artikel 60 des
-Schweizerischen Strafgesetzbuches bleibt vorbehalten.
+Bezahlung der Geldstrafe oder der Busse, sodann zur Bezahlung der
+Verfahrenskosten und schliesslich zur Deckung des Schadens, den der
+Geschädigte erlitten hat; ein allfälliger Überschuss fällt in die Staatskasse.
+Artikel 73 des Schweizerischen Strafgesetzbuches bleibt vorbehalten.
 4 Die Entscheide über die Sicherheitsleistung fallen in die Zuständigkeit
 des Richters, vor dem die Strafsache hängig ist oder es zuletzt war.
 Art. 121 Freies Geleit
@@ -1554,6 +1582,13 @@ Vermögenswerte
 vorläufig
 zu
 beschlagnahmen. Der Richter ist sofort zu verständigen.
+
+35
+
+Strafprozessordnung
+
+32.1
+
 Art. 123 Aufforderung
 1 Steht der Zweck der Massnahme dem nicht entgegen, so wird der Inhaber
 von Gegenständen oder Vermögenswerten, deren Beschlagnahme in Frage
@@ -1563,13 +1598,6 @@ halten.
 weggenommen. Es können zudem die bei Ungehorsam vorgesehenen
 Sanktionen (Art. 143) verhängt werden.
 3 In der Aufforderung ist auf diese Folgen hinzuweisen.
-
-35
-
-Strafprozessordnung
-
-32.1
-
 Art. 124 Durchführung
 1 Beschlagnahmte Gegenstände oder Vermögenswerte werden dem Inhaber
 weggenommen und verwahrt oder auf andere Weise einer unbefugten
@@ -1581,6 +1609,28 @@ erhält.
 4 Widersetzt sich der Inhaber von Schriftstücken der Beschlagnahme, so
 werden sie versiegelt; das weitere Vorgehen richtet sich nach den
 Vorschriften über die Durchsuchung von Schriftstücken.
+Art. 124a Vernichtung oder Verwertung während des
+Untersuchungsverfahrens
+1 Der Richter kann bereits während des Untersuchungsverfahrens die
+Vernichtung oder die freihändige Verwertung von beschlagnahmten
+Gegenständen oder Vermögenswerten anordnen, wenn diese einer
+schnellen Wertminderung ausgesetzt sind oder einen kostspieligen
+Unterhalt erfordern oder wenn eine missbräuchliche Verwendung zu
+befürchten ist.
+2 Wer durch die ungerechtfertigte Vernichtung oder Verwertung von
+beschlagnahmten Gütern einen Schaden erleidet, erhält auf Antrag
+Schadenersatz, soweit der Schaden nicht durch eigenes Verhalten
+verursacht oder vergrössert wurde. Das Gesuch ist mit einer kurzen
+Begründung innert dreissig Tagen nach Eintritt der Rechtskraft des Urteils
+oder des Entscheides, in dem die Unzulässigkeit der Vernichtung oder der
+Verwertung festgestellt wurde, an die Strafkammer zu richten.
+
+36
+
+Strafprozessordnung
+
+32.1
+
 Art. 125 Rückgabe
 1 Nach der Aufhebung der Beschlagnahme werden die Gegenstände oder
 Vermögenswerte dem Berechtigten ausgehändigt. Ist dieser nicht bekannt,
@@ -1605,27 +1655,23 @@ eingezogenen Vermögenswerten bleiben vorbehalten.
 Art. 126 Voraussetzungen
 Wohnungen und andere Räume dürfen ohne Einwilligung des Berechtigten
 durchsucht werden, wenn es wahrscheinlich ist:
+a) dass sich eine gesuchte Person darin aufhält;
+b) dass der Beschlagnahme unterliegende Gegenstände darin vorhanden
+sind oder sich Spuren der Straftat oder der Täterschaft darin vorfinden;
+c) oder dass darin strafbare Handlungen verübt werden.
+Art. 127 Zuständigkeit
+1 Der Richter entscheidet, ob er die Hausdurchsuchung selbst leitet oder
+durch die Polizei vornehmen lässt.
+2 Erträgt die Massnahme keinen Aufschub, so kann auch ein Offizier der
+Gerichtspolizei eine Durchsuchung anordnen. Der Richter ist sofort zu
+verständigen.
 
-36
+37
 
 Strafprozessordnung
 
 32.1
 
-a) dass sich eine gesuchte Person darin aufhält;
-b) dass der Beschlagnahme unterliegende Gegenstände darin vorhanden
-sind oder sich Spuren der Straftat oder der Täterschaft darin vorfinden;
-c) oder dass darin strafbare Handlungen verübt werden.
-Art. 127
-
-Zuständigkeit
-
-1 Der Richter entscheidet, ob er die Hausdurchsuchung selbst leitet oder
-
-durch die Polizei vornehmen lässt.
-2 Erträgt die Massnahme keinen Aufschub, so kann auch ein Offizier der
-Gerichtspolizei eine Durchsuchung anordnen. Der Richter ist sofort zu
-verständigen.
 Art. 128 Durchführung
 1 Wenn es nicht notwendig ist, darf eine Hausdurchsuchung nicht zwischen
 22 Uhr und 6 Uhr und nicht an einem Sonn- oder Feiertag begonnen oder
@@ -1647,16 +1693,11 @@ Bestimmungen des Gesetzes über die Kantonspolizei.
 Körperpartien anordnen. Diese Massnahme darf nur von medizinischem
 Personal, auf Verlangen der durchsuchten Person wenn möglich gleichen
 Geschlechts wie diese, oder von einem Arzt vorgenommen werden.
+
 Art. 130 b) von Dokumenten
-1 Dokumente (Schriftstücke oder andere Informationsträger wie Filme,
+Dokumente (Schriftstücke oder andere Informationsträger wie Filme,
 Disketten und Kassetten) dürfen nur durchsucht werden, wenn dies für die
 Abklärung des Sachverhalts unerlässlich ist. Soweit möglich, wird der
-37
-
-Strafprozessordnung
-
-32.1
-
 Inhaber der Dokumente vor der Durchsuchung aufgefordert, sich zu ihrem
 Inhalt zu äussern.
 2 Bei der Bearbeitung von Dokumenten sind Amts- und Berufsgeheimnis
@@ -1669,7 +1710,16 @@ a) davon entbunden worden ist;
 b) selbst Beschuldigter ist;
 c) oder Inhaber von Gegenständen ist, die nicht für ihn bestimmt sind
 oder die ihm zur Sicherstellung anvertraut worden sind.
+1
+
+38
+
+Strafprozessordnung
+
+32.1
+
 4 Die Ausscheidung und nötigenfalls die Prüfung von Dokumenten mit
+
 geschützten Geheimnissen sind von einer fachkundigen Vertrauensperson
 durchzuführen, die wie ein Sachverständiger zu behandeln ist.
 5 Die Korrespondenz zwischen dem Beschuldigten und seinem Verteidiger
@@ -1689,22 +1739,13 @@ b) um abzuklären, ob der Beschuldigte zurechnungsfähig ist, imstande ist,
 den Verfahrensvorgängen beizuwohnen, oder hafterstehungsfähig ist;
 c) oder um anderen Anforderungen des Bundesrechts zu entsprechen,
 insbesondere um abzuklären, ob eine Massnahme im Sinne der Artikel
-42–44 und 100 des Schweizerischen Strafgesetzbuches nötig ist.
+59–61, 63 und 64 des Schweizerischen Strafgesetzbuches nötig ist.
 2 Die Untersuchung einer nicht beschuldigten Person darf nur angeordnet
 werden, wenn wichtige Tatsachen nicht auf andere Weise festgestellt
 werden können. Selbst in diesem Fall darf jemand, der zur
 Zeugnisverweigerung berechtigt ist, nicht gegen seinen Willen untersucht
 werden.
-
-38
-
-Strafprozessordnung
-
-32.1
-
-3
-
-Untersuchungen, die einen Eingriff in die körperliche Integrität
+3 Untersuchungen, die einen Eingriff in die körperliche Integrität
 erfordern, dürfen nur insoweit vorgenommen werden, als ärztlich
 bescheinigt ist, dass sie weder ausserordentlich schmerzhaft noch für die
 Gesundheit des Betroffenen gefährlich sind.
@@ -1716,6 +1757,12 @@ Art. 133 c) Durchführung
 fachkundigen Person vorgenommen werden.
 2 Der Beschuldigte kann zur Beobachtung in eine geeignete Anstalt
 eingewiesen werden, wenn das für seine Untersuchung notwendig ist.
+39
+
+Strafprozessordnung
+
+32.1
+
 Art. 133a d) Strassenverkehr
 Die Massnahmen zur Feststellung der Fahrunfähigkeit werden durch die
 Strassenverkehrsgesetzgebung geregelt.
@@ -1734,15 +1781,7 @@ der Überwachung; die Verfügung muss dem Präsidenten der Strafkammer
 zur Genehmigung unterbreitet werden.
 3 Die Strafkammer ist zuständig, um über die Rechtmässigkeit und
 Verhältnismässigkeit der Überwachung zu befinden.
-
-39
-
-Strafprozessordnung
-
-32.1
-
 4 Die Bestimmungen der Absätze 1–3 gelten sinngemäss für die Benützung
-
 von technischen Überwachungsgeräten.
 Art. 135–138
 …
@@ -1752,6 +1791,13 @@ Die Behörde (Richter, Oberamtmann oder Polizei) kann von jedermann
 verlangen, zu Vergleichszwecken Schriftproben vorzulegen oder sich
 Schrifttests zu unterziehen, sofern das für das Verfahren zweckdienlich
 erscheint.
+
+40
+
+Strafprozessordnung
+
+32.1
+
 Art. 140 Massnahmen bei Todesfällen
 1 Bei verdächtigen Todesfällen, gewaltsamem Tod und Todesfällen im
 öffentlichen Bereich trifft die Polizei die geeigneten Massnahmen zur
@@ -1772,13 +1818,6 @@ Art. 142 Wegführung von Störern
 Personen, die Verfahrensvorgänge stören oder sich ihnen ohne triftigen
 Grund widersetzen, können für deren Dauer, wenn nötig gewaltsam,
 weggeführt werden.
-
-40
-
-Strafprozessordnung
-
-32.1
-
 12. Ungehorsam
 Art. 143
 1 Wer:
@@ -1790,12 +1829,19 @@ dieser Prozessordnung auferlegt;
 c) oder eine Straftat nicht anzeigt, obwohl er aufgrund dieser
 Prozessordnung dazu verpflichtet war,
 wird mit einer Busse von höchstens 2000 Franken und in den Fällen der
-Buchstaben b und c mit Haft bis zu zehn Tagen bestraft. Fällt die ihm zur
-Last gelegte Tat unter die Artikel 285 ff. des Schweizerischen
-Strafgesetzbuches, so sind jedoch nur diese anwendbar.
+Buchstaben b und c mit einer Busse von höchstens 10 000 Franken
+bestraft. Fällt die ihm zur Last gelegte Tat unter die Artikel 285 ff. des
+Schweizerischen Strafgesetzbuches, so sind jedoch nur diese anwendbar.
+41
+
+Strafprozessordnung
+
+32.1
+
 2 Die Auferlegung der unnötig verursachten Kosten bleibt vorbehalten.
 3 Die Strafe wird vom Verfahrensleiter in der Form des Strafbefehls
 ausgesprochen.
+
 II. TITEL
 Ablauf des Verfahrens
 9. KAPITEL
@@ -1812,12 +1858,6 @@ Hauptsache erfüllt sind. Vorbehalten bleiben die Fälle, bei denen eine
 Nichtweiterverfolgung oder eine Einstellung zulässig ist.
 3 Kann eine Strafverfolgung nur auf Antrag oder aufgrund einer
 Ermächtigung durchgeführt werden, so darf das Verfahren erst eingeleitet
-41
-
-Strafprozessordnung
-
-32.1
-
 werden, wenn die erforderliche Erklärung vorliegt. Die notwendigen
 vorsorglichen Massnahmen werden jedoch schon vorher ergriffen.
 Art. 145 Form des Entscheids
@@ -1832,6 +1872,13 @@ den Parteien eröffnet, ausser wenn dies zur Gewährleistung des geordneten
 Ablaufs des Verfahrens aufgeschoben werden muss. Der Richter ist in
 diesem Fall berechtigt, die Staatsanwaltschaft über die Einleitung des
 Verfahrens zu benachrichtigen.
+
+42
+
+Strafprozessordnung
+
+32.1
+
 2. Strafantrag und Strafanzeige
 Art. 146 Strafantrag und Anzeigerecht
 1 Wer durch eine Straftat, die auf Antrag verfolgt wird, verletzt worden ist,
@@ -1854,20 +1901,9 @@ von der Anzeigepflicht befreit.
 erstatten.
 4 Die Verletzung der Anzeigepflicht zieht die bei Ungehorsam
 vorgesehenen Sanktionen (Art. 143) nach sich.
-42
-
-32.1
-
-Strafprozessordnung
 5
-
-Vorbehalten bleiben besondere Anzeigepflichten,
+Vorbehalten bleiben besondere Anzeigepflichten, welche die
 Spezialgesetzgebung anderen Amtsträgern auferlegt.
-
-welche
-
-die
-
 Art. 148 Adressat und Form
 1 Strafanträge oder -anzeigen sind an den Untersuchungsrichter oder, in
 den Fällen, für die er zuständig ist, an den Oberamtmann zu richten. Die
@@ -1875,18 +1911,30 @@ Staatsanwaltschaft oder die Polizei kann sie ebenfalls entgegennehmen.
 2 Ein mündlich gestellter Strafantrag muss zu Protokoll genommen und
 vom Antragsteller gegengezeichnet werden. Diese Vorschrift ist wenn
 möglich auch bei der Strafanzeige anzuwenden.
-Art. 149 Vermittlungsversuch
+Art. 149
+
+Vermittlungsversuch
+
 1 Bei Antragsdelikten werden die Akten dem Oberamtmann überwiesen;
+
 dieser versucht, zwischen dem Antragsteller und dem Beschuldigten zu
 vermitteln.
+43
+
+Strafprozessordnung
+
+32.1
+
 2 Umfasst eine Angelegenheit daneben auch Delikte, die von Amtes wegen
+
 verfolgt werden, so führt jedoch der Untersuchungsrichter den
 Vermittlungsversuch selbst durch.
 3 Das Ergebnis des Vermittlungsversuchs wird in einem Protokoll
 festgehalten. Die Behörde entscheidet gegebenenfalls über die Verfahrensund Parteikosten.
 3. Erste Erhebungen der Polizei
+
 Art. 150 Zuständigkeit und Gegenstand
-Die Polizei führt die ersten Erhebungen vor der Einleitung der
+1 Die Polizei führt die ersten Erhebungen vor der Einleitung der
 Strafverfolgung durch und stellt die ersten Angaben für die Akten
 zusammen. Sie hat im Rahmen ihrer Befugnisse insbesondere folgende
 Aufgaben:
@@ -1897,16 +1945,7 @@ c) Sie vernimmt die Beteiligten ein.
 d) Sie führt unaufschiebbare Massnahmen durch.
 e) Sie erfüllt die Aufgaben, die ihr auf dem Gebiet der Opferhilfe
 zufallen.
-1
-
-43
-
-Strafprozessordnung
-
-32.1
-
 2 Steht einer Person ein Zeugnis- oder Auskunftsverweigerungsrecht zu, so
-
 muss sie auf ihre Stellung als Zeuge oder Auskunftsperson und besonders
 auf ihr Verweigerungsrecht hingewiesen werden.
 Art. 151 Berichterstattung und sofortige Benachrichtigung
@@ -1918,6 +1957,13 @@ insbesondere wenn ein Fall für eine qualifizierte Untersuchung (Art. 153)
 vorzuliegen scheint.
 3 Solange kein Untersuchungsrichter mit der Sache befasst ist, wendet sich
 die Gerichtspolizei an den Präsidenten des Untersuchungsrichteramtes.
+
+44
+
+Strafprozessordnung
+
+32.1
+
 10. KAPITEL
 Untersuchung
 Art. 152 Zweck und Gegenstand
@@ -1944,13 +1990,6 @@ das
 Kantonsgericht
 in
 Ausführungsbestimmungen bezeichnet.
-
-44
-
-Strafprozessordnung
-
-32.1
-
 Art. 154 Durchführung
 1 Der Untersuchungsrichter führt die Untersuchungshandlungen persönlich
 durch. Mit dem Einverständnis der Parteien kann er Einvernahmen an den
@@ -1961,9 +2000,18 @@ Der Beschuldigte kann jedoch verlangen, dass der Richter, ausser bei
 erwiesener Verhinderung, die Einvernahme oder die Konfrontationen mit
 Belastungszeugen selbst durchführt.
 Art. 155 Teilnahme der Parteien
-1 Die Parteien haben im Umfang ihres Anspruchs auf rechtliches Gehör das
-Recht, den Untersuchungshandlungen beizuwohnen.
-2 Kann eine Partei nicht rechtzeitig erreicht werden oder zum
+1 Die Parteien haben im Umfang ihres Anspruchs auf rechtliches Gehör
+das Recht, den Untersuchungshandlungen beizuwohnen.
+
+45
+
+Strafprozessordnung
+
+32.1
+
+2
+
+Kann eine Partei nicht rechtzeitig erreicht werden oder zum
 vorgesehenen Zeitpunkt nicht anwesend sein, so erfordert dies jedoch nicht
 die Verschiebung der Untersuchungshandlung.
 3 Artikel 67 bleibt vorbehalten.
@@ -1984,20 +2032,14 @@ Absatz 1 gilt auch, wenn die Polizei im Auftrag des
 Untersuchungsrichters die erste Einvernahme durchführt. Die Polizei weist
 den Beschuldigten zudem auf sein Recht hin, nach Artikel 154 Abs. 2 eine
 Einvernahme durch den Untersuchungsrichter zu verlangen.
+
 Art. 157 b) Gegenstand
 1 Im Verlauf der Untersuchung wird der Beschuldigte aufgefordert, sich
 über alle Tatsachen, die ihm zur Last gelegt werden, sowie über die
 Tatumstände auszusprechen.
 2 Er wird über sein Vorleben und seine persönlichen Verhältnisse befragt,
 soweit dies für das Verfahren von Bedeutung ist.
-45
-
-Strafprozessordnung
-
-32.1
-
 3 Er wird aufgefordert, sich zu den erhobenen Beweisen zu äussern.
-
 Art. 158 Schlusseinvernahme
 1 Bei umfangreichen und komplexen Untersuchungen werden dem
 Beschuldigten die wesentlichen Ergebnisse in einer Schlusseinvernahme
@@ -2008,8 +2050,17 @@ Art. 159 Ergänzung der Untersuchung
 1 Sobald der Richter die Untersuchung als abgeschlossen erachtet, teilt er
 dies den Parteien mit und fordert sie auf anzugeben, ob sie eine Ergänzung
 der Untersuchung verlangen.
-2 Diese Vorschrift gilt nicht, wenn der Richter beabsichtigt, einen
+46
+
+Strafprozessordnung
+
+32.1
+
+2
+
+Diese Vorschrift gilt nicht, wenn der Richter beabsichtigt, einen
 Strafbefehl zu erlassen.
+
 11. KAPITEL
 Entscheid über die Fortsetzung des Verfahrens
 1. Grundsatz
@@ -2033,24 +2084,25 @@ zuständig ist, der Oberamtmann kann die Nichtweiterverfolgung der
 Angelegenheit verfügen, wenn:
 a) die belastenden Tatsachen nicht ausreichen, um den Beschuldigten an
 eine urteilende Behörde zu überweisen;
-1
-
-46
-
-Strafprozessordnung
-
-32.1
-
 b) die Täterschaft nicht ermittelt werden konnte;
 c) wenn die Adresse des Beschuldigten nicht ermittelt werden kann;
 d) in den in der Gesetzgebung über die Hilfe an Opfer von Straftaten
 vorgesehenen Fällen.
 2 Die Nichtweiterverfolgung hat keine Rechtskraft. Die Strafverfolgung
 kann wiederaufgenommen werden, wenn die Umstände sich ändern.
+1
+
 Art. 162 Einstellung
 1 Der Untersuchungsrichter oder, in den Angelegenheiten, für die er
 zuständig ist, der Oberamtmann stellt das Verfahren ein, wenn:
 a) er zur Überzeugung gelangt, dass kein strafbares Verhalten vorliegt;
+
+47
+
+Strafprozessordnung
+
+32.1
+
 b) die übrigen gesetzlichen Voraussetzungen der Strafverfolgung nicht
 oder nicht mehr erfüllt sind;
 c) oder er zur Überzeugung gelangt, dass die Umstände die Fortsetzung
@@ -2061,33 +2113,34 @@ Tat stehen würde (Bagatellfälle);
 2. im Fall der Verurteilung voraussichtlich von einer Bestrafung
 abzusehen wäre;
 3. die Tat für die Strafe oder Massnahme oder die Zusatzstrafe nach
-Artikel 68 Ziff. 2 des Schweizerischen Strafgesetzbuches
+Artikel 49 Abs. 2 des Schweizerischen Strafgesetzbuches
 voraussichtlich kaum ins Gewicht fallen würde.
 2 Bei einer qualifizierten Untersuchung (Art. 153) ist die Strafkammer für
 den Einstellungsentscheid zuständig.
 Art. 163 Sonderfälle
 1 Ein teilweiser Verzicht ist möglich. Der Verzicht steht der Fortsetzung
 des Verfahrens insbesondere dann nicht entgegen, wenn Massnahmen nach
-den Artikeln 58–60 des Schweizerischen Strafgesetzbuches geboten
+den Artikeln 69–73 des Schweizerischen Strafgesetzbuches geboten
 erscheinen oder wenn bei Unzurechnungsfähigkeit des Täters eine
-sichernde Massnahme zu beantragen ist.
+Massnahme im Sinne der Artikel 59–61, 63 oder 64 des Schweizerischen
+Strafgesetzbuches zu beantragen ist.
 2 Die Fälle, bei denen das Bundesrecht den Verzicht auf die
 Strafverfolgung vorsieht, bleiben vorbehalten.
 Art. 164 Eröffnung
 1 Der Entscheid, auf die Strafverfolgung zu verzichten, muss der
 Staatsanwaltschaft in jedem Fall eröffnet werden.
-47
+2 Die Nichtweiterverfolgung der Angelegenheit nach Artikel 161 Abs. 1
+Bst. a braucht den Parteien nicht eröffnet zu werden, wenn ihnen die
+Einleitung des Verfahrens nicht zur Kenntnis gebracht worden war.
+3 Die Strafkammer muss über jede Einstellung nach Artikel 162 Abs. 1
+Bst. c unterrichtet werden.
+
+48
 
 Strafprozessordnung
 
 32.1
 
-2 Die Nichtweiterverfolgung der Angelegenheit nach Artikel 161 Abs. 1
-
-Bst. a braucht den Parteien nicht eröffnet zu werden, wenn ihnen die
-Einleitung des Verfahrens nicht zur Kenntnis gebracht worden war.
-3 Die Strafkammer muss über jede Einstellung nach Artikel 162 Abs. 1
-Bst. c unterrichtet werden.
 3. Überweisung an eine urteilende Behörde
 Art. 165 Entscheid
 Der Entscheid, den Beschuldigten an eine urteilende Behörde zu
@@ -2117,17 +2170,17 @@ ohne nennenswerte Unterbrechung zu Ende geführt.
 Art. 168 Aufteilung
 1 Der Richter kann das Verfahren von Amtes wegen oder auf Antrag
 zunächst auf die Schuldfrage beschränken. Der Entscheid über das
+Verschulden kann nur angefochten werden, wenn es sich um einen
+Endentscheid handelt.
+2 Der Richter kann vorerst nur im Strafpunkt urteilen und die
+Zivilansprüche später behandeln.
 
-48
+49
 
 Strafprozessordnung
 
 32.1
 
-Verschulden kann nur angefochten werden, wenn es sich um einen
-Endentscheid handelt.
-2 Der Richter kann vorerst nur im Strafpunkt urteilen und die
-Zivilansprüche später behandeln.
 Art. 169 Beweisaufnahme
 1 Der Richter stützt seinen Entscheid auf die Beweise, die in der
 Verhandlung erbracht werden oder auf diejenigen, die in den Akten
@@ -2159,17 +2212,17 @@ Voraussetzungen der Strafverfolgung. Er kann die Wiedereröffnung
 der Untersuchung anordnen, wenn weitere Abklärungen geboten
 erscheinen, die im Rahmen der Hauptverhandlung nicht durchgeführt
 werden können.
-49
-
-Strafprozessordnung
-
-32.1
-
 b) Er bestimmt die Zusammensetzung des Gerichts sowie Zeit, Ort und
 Gegenstand der Hauptverhandlung, insbesondere die dort zu
 erhebenden Beweise.
 c) Er lädt die Parteien vor und setzt ihnen eine Frist von mindestens zehn
 Tagen für weitere Beweisanträge, deren Gegenstand genau anzugeben
+50
+
+Strafprozessordnung
+
+32.1
+
 ist. Zugleich weist er die Parteien darauf hin, dass sie ihm die
 Vorfragen, die sie aufzuwerfen gedenken, innert derselben Frist
 mitteilen müssen, um ihr Fragerecht nicht zu verwirken.
@@ -2195,6 +2248,7 @@ Vorladung mitteilen, dass ihre Anwesenheit an der Hauptverhandlung
 nicht unbedingt nötig ist. Diese Mitteilung gilt als Befreiung.
 4 Die Partei, die von der Pflicht zum Erscheinen befreit ist, kann sich durch
 ihren Verteidiger vertreten lassen.
+
 Art. 174 b) Fernbleiben
 1 Erscheint eine ordnungsgemäss vorgeladene Partei nicht, so kann der
 Richter verfügen, die Hauptverhandlung zu vertagen, das Verfahren
@@ -2203,19 +2257,19 @@ die Anwesenheit dieser Partei sicherzustellen.
 2 Verfügt der Richter die Fortsetzung des Verfahrens, so wird die
 Beweisaufnahme in den üblichen Formen durchgeführt, und der
 Verteidiger hat das Recht, dabei mitzuwirken.
-50
+3 Erscheint der Verteidiger einer Partei nicht, so kann diese die Aussetzung
+oder die Vertagung der Hauptverhandlung verlangen, um ihrem
+Verteidiger die Teilnahme zu ermöglichen. Handelt es sich um einen
+Pflichtverteidiger, so trifft der Richter von Amtes wegen die geeigneten
+Anordnungen.
+51
 
 Strafprozessordnung
 
 32.1
 
-3 Erscheint der Verteidiger einer Partei nicht, so kann diese die Aussetzung
-
-oder die Vertagung der Hauptverhandlung verlangen, um ihrem
-Verteidiger die Teilnahme zu ermöglichen. Handelt es sich um einen
-Pflichtverteidiger, so trifft der Richter von Amtes wegen die geeigneten
-Anordnungen.
 4 Erscheint der Geschädigte, der als Strafkläger am Verfahren beteiligt ist,
+
 ungerechtfertigterweise nicht zur Hauptverhandlung und ist er dort auch
 nicht vertreten, so kann er das Urteil nicht mehr in dieser Eigenschaft
 anfechten. Auf diese Rechtsfolge ist in der Vorladung hinzuweisen.
@@ -2246,21 +2300,24 @@ Vorbereitung der Hauptverhandlung.
 2 Sodann prüft es die allfälligen Vorfragen.
 Art. 177 Vorfragen
 1 Zu den Vorfragen gehören insbesondere:
-51
-
-Strafprozessordnung
-
-32.1
-
 a) Fragen, die zum Abschluss des Verfahrens führen können, wie die
 Einrede der Verjährung oder des Verbots der Doppelverfolgung;
 b) Anträge in bezug auf die Zusammensetzung des Gerichts, die
 Aufteilung der Verhandlung, das Beweisverfahren oder den Ausschluss
 der Öffentlichkeit.
-2 Die Parteien sind verpflichtet, die Vorfragen bei Verhandlungsbeginn
+52
+
+Strafprozessordnung
+
+32.1
+
+2
+
+Die Parteien sind verpflichtet, die Vorfragen bei Verhandlungsbeginn
 oder sobald sie auftauchen, vorzubringen, sonst verlieren sie das Recht
 dazu. Die Verwirkung dieses Rechts wegen Nichteinhaltung der
 Obliegenheit nach Artikel 171 Abs. 2 Bst. c bleibt vorbehalten.
+
 Art. 178 Anklageänderung
 1 Stellt sich im Verlauf der Hauptverhandlung heraus, dass der Angeklagte
 wahrscheinlich eine Straftat begangen hat, wegen der er nicht an die
@@ -2286,38 +2343,35 @@ Beratung und Abstimmung des Gerichts finden unter Ausschluss der
 2 Die Entscheide werden mit der Mehrheit der Stimmen gefällt.
 3 Jeder Richter muss sich äussern und seine Stimme abgeben; der Präsident
 spricht und stimmt zuletzt. Der Gerichtsschreiber hat beratende Stimme.
+4 Das Gericht kann zur Ergänzung oder Ausdehnung der Beweisaufnahme
+die Wiedereröffnung der Hauptverhandlung beschliessen.
 1
 
-52
+53
 
 Strafprozessordnung
 
 32.1
 
-4 Das Gericht kann zur Ergänzung oder Ausdehnung der Beweisaufnahme
-
-die Wiedereröffnung der Hauptverhandlung beschliessen.
 Art. 181 Eröffnung
 1 Am Schluss der Beratung beschliesst das Gericht das Urteilsdispositiv,
 das im Sitzungsprotokoll festgehalten wird. Der Präsident verliest es in
 öffentlicher Sitzung und legt dessen Begründung kurz dar.
 2 Der Gerichtspräsident entscheidet gegebenenfalls über die Fortdauer,
 Aufhebung oder Anordnung der Haft oder einer Ersatzmassnahme.
-Art. 182
-
-Urteilsdispositiv
-
+Art. 182 Urteilsdispositiv
 1 Das Urteilsdispositiv enthält neben den Angaben nach Artikel 59:
-
 a) die Feststellung der Schuld oder Nichtschuld des Angeklagten oder den
 Entscheid, der Anklage nicht stattzugeben;
 b) die Angabe der ausgesprochenen Strafe oder Massnahme sowie den
 Entscheid über die Anrechnung der Untersuchungshaft;
 c) den Entscheid über die Zivilansprüche, die Massnahmen nach den
-Artikeln 57–61 des Schweizerischen Strafgesetzbuches und die
+Artikeln 66–73 des Schweizerischen Strafgesetzbuches und die
 Auferlegung der Verfahrens- und Parteikosten;
 d) die Bezeichnung der erfüllten Straftatbestände und der angewandten
-gesetzlichen Bestimmungen.
+gesetzlichen Bestimmungen;
+e) gegebenenfalls die Begründung, weshalb eine kurze unbedingte
+Freiheitsstrafe ausgesprochen wird.
 2 Das schriftliche Urteilsdispositiv wird den Parteien und den Dritten, die
 in ihren rechtlich geschützten Interessen unmittelbar betroffen sind,
 unverzüglich zugestellt.
@@ -2331,7 +2385,7 @@ zugestellt.
 fallen können, so gelten für das Abfassen des Urteils jedoch die
 Vorschriften von Artikel 186.
 
-53
+54
 
 Strafprozessordnung
 
@@ -2355,6 +2409,8 @@ anschliessend in öffentlicher Sitzung.
 Parteien und den Dritten, die in ihren rechtlich geschützten Interessen
 unmittelbar betroffen sind, unverzüglich zugestellt. Wird keine
 vollständige Ausfertigung verlangt, so treten sie an die Stelle des Urteils.
+2bis Spricht der Polizeirichter eine kurze unbedingte Freiheitsstrafe aus, so
+hat er diese Strafform näher zu begründen.
 3 Das Urteil wird nur dann vollständig schriftlich begründet, wenn eine
 Partei dies innert zehn Tagen nach der Zustellung des Dispositivs verlangt.
 4 Die Urteilserwägungen sind grundsätzlich innert zwanzig Tagen nach
@@ -2362,6 +2418,13 @@ Eingang des Gesuchs um Begründung abzufassen.
 5 Wer Berufung einlegen will, muss eine vollständige Ausfertigung des
 Urteils verlangen. Vorbehalten bleibt der Fall der Berufung im Anschluss
 an die Ablehnung, ein Abwesenheitsurteil aufzuheben.
+
+55
+
+Strafprozessordnung
+
+32.1
+
 13. KAPITEL
 Besondere Verfahren
 1. Strafbefehl
@@ -2369,23 +2432,19 @@ Art. 187 Grundsatz und Inhalt
 1 Ein Strafbefehl kann aufgrund der Akten oder nach einer Untersuchung
 erlassen werden.
 2 Der Strafbefehl enthält neben den Angaben nach Artikel 59:
-54
-
-Strafprozessordnung
-
-32.1
-
 a) eine knappe Beschreibung der Tatsachen, die dem Verurteilten zur Last
 gelegt werden, und, soweit es für das Verständnis des Strafbefehls
 unerlässlich ist, eine kurze Begründung;
 b) den Schuldspruch, die angeordnete Strafe und den Entscheid über die
 Auferlegung der Verfahrenskosten und gegebenenfalls über die
-Massnahmen nach den Artikeln 57–61 des Schweizerischen
+Massnahmen nach den Artikeln 66–73 des Schweizerischen
 Strafgesetzbuches;
 c) die Bezeichnung der erfüllten Straftatbestände und der angewandten
 gesetzlichen Bestimmungen;
 d) die Belehrung über das Einspracherecht und über die Regelung in
 bezug auf die Rechtskraft.
+3 Im Falle einer Verurteilung zu einer kurzen Freiheitsstrafe enthält der
+Strafbefehl eine Begründung für die Wahl dieser Strafform.
 Art. 188 Einsprache
 1 Der Verurteilte und die Staatsanwaltschaft können innert dreissig Tagen
 nach der Zustellung des Strafbefehls beim Untersuchungsrichter schriftlich
@@ -2400,6 +2459,13 @@ dem Verurteilten zu seiner Information eine Kopie.
 Behörde nachträglich, ihn tatsächlich zuzustellen, so beginnt die
 Einsprachefrist für den Verurteilten mit der persönlichen Zustellung neu zu
 laufen.
+
+56
+
+Strafprozessordnung
+
+32.1
+
 Art. 189
 
 Fortsetzung des Verfahrens
@@ -2412,16 +2478,7 @@ Art. 190 b) Übrige Fälle
 1 Rechtfertigen es die in der Einsprache vorgebrachten Gründe, so eröffnet
 oder ergänzt der Untersuchungsrichter die Untersuchung oder verzichtet
 auf die Strafverfolgung.
-
-55
-
-Strafprozessordnung
-
-32.1
-
-2
-
-Es gelten die Vorschriften für das ordentliche Verfahren; der
+2 Es gelten die Vorschriften für das ordentliche Verfahren; der
 Untersuchungsrichter kann in derselben Sache keinen Strafbefehl mehr
 erlassen.
 Art. 191 Rückzug der Einsprache
@@ -2445,6 +2502,12 @@ Untersuchungsrichter.
 besondere Schwierigkeiten bereitet, oder scheint eine Zwangsmassnahme
 nötig, so erklärt sich der Oberamtmann für unzuständig und überweist die
 Akten dem Untersuchungsrichter. Die Spezialbestimmungen, insbesondere
+57
+
+Strafprozessordnung
+
+32.1
+
 diejenigen über die Ausstellung von Vorladungen (Art. 99 ff.) oder
 Vorführungsbefehlen (Art. 102 f.), bleiben vorbehalten.
 3 Sanktionen und nachträgliche Anordnungen (Art. 195), für die der
@@ -2455,14 +2518,7 @@ Oberamtmanns unter Vorbehalt der folgenden Bestimmungen.
 2 Die Einsprache ist direkt an den Oberamtmann zu richten, der zuständig
 ist, die Sache der urteilenden Behörde zu überweisen oder auf die
 Strafverfolgung zu verzichten.
-56
-
-Strafprozessordnung
-
-32.1
-
 3
-
 Erfordern die in der Einsprache vorgebrachten Gründe
 Untersuchungshandlungen, so erklärt sich der Oberamtmann für
 unzuständig und übermittelt die Akten dem Untersuchungsrichter. Artikel
@@ -2472,17 +2528,24 @@ Art. 195
 1 Soweit nichts anderes bestimmt ist, trifft der Richter, der das Urteil
 gefällt hat, bei einem Urteil eines Gerichts aber dessen Präsident, die
 nachträglichen Anordnungen, für die das Gesetz die Zuständigkeit des
-Richters vorsieht (z. B. Widerruf des bedingten Strafvollzugs oder
-Umwandlung von Bussen in Haft).
+Richters vorsieht.
 2 Er stellt die nötigen Erhebungen an und gibt den Betroffenen
-Gelegenheit, sich zu äussern. Die Vollzugsbehörden und die
-Staatsanwaltschaft können Antrag stellen.
+Gelegenheit, sich zu äussern. Die für den Vollzug der strafrechtlichen
+Sanktionen zuständigen Behörden und die Staatsanwaltschaft können
+Antrag stellen.
 3 Der Entscheid wird in der Regel ohne Verhandlung getroffen und dem
 Verurteilten sowie der Staatsanwaltschaft schriftlich mit einer kurzen
 Begründung und einer Rechtsmittelbelehrung mitgeteilt.
 4 Bei den Angelegenheiten, für die der Oberamtmann oder der
 Untersuchungsrichter zuständig ist, bleibt das Strafbefehlsverfahren
 vorbehalten.
+
+58
+
+Strafprozessordnung
+
+32.1
+
 14. KAPITEL
 Rechtsmittel
 1. Gemeinsame Bestimmungen
@@ -2498,12 +2561,6 @@ d) ein Dritter, soweit er in seinen rechtlich geschützten Interessen
 unmittelbar betroffen ist;
 e) eine andere Person oder Behörde, soweit das Gesetz ihr diese
 Eigenschaft verleiht.
-57
-
-Strafprozessordnung
-
-32.1
-
 Art. 197 b) Einschränkungen für den Geschädigten
 1 Der Geschädigte kann bei der Strafkammer Beschwerde führen gegen:
 a) die Ablehnung, die Strafverfolgung einzuleiten, oder den Verzicht auf
@@ -2522,9 +2579,16 @@ weil er der erstinstanzlichen Hauptverhandlung fernblieb (Art. 174
 Abs. 4).
 Art. 198 c) Nach dem Tod des Verurteilten
 1 Stirbt der Verurteilte, so kann einer seiner Angehörigen im Sinne von
-Artikel 110 Ziff. 2 des Schweizerischen Strafgesetzbuches ein Rechtsmittel
-einlegen, um die Änderung eines Urteils zu erreichen, welches das
-Andenken an den Verstorbenen schwer beeinträchtigt.
+Artikel 110 Abs. 2 des Schweizerischen Strafgesetzbuches ein
+
+59
+
+Strafprozessordnung
+
+32.1
+
+Rechtsmittel einlegen, um die Änderung eines Urteils zu erreichen,
+welches das Andenken an den Verstorbenen schwer beeinträchtigt.
 2 Die Rechte, die der Verurteilte im Zeitpunkt seines Ablebens hatte, gehen
 auf den Angehörigen über. Ist die Berufungsfrist zu diesem Zeitpunkt noch
 nicht abgelaufen, so beginnt sie mit dem Tag, an dem der Angehörige vom
@@ -2540,12 +2604,6 @@ Urkunden versehen sein und von der Partei oder ihrem Verteidiger
 unterzeichnet sein.
 3 Die zusätzlichen Erfordernisse für die Berufung nach Artikel 214 Abs. 2
 bleiben vorbehalten.
-
-58
-
-Strafprozessordnung
-
-32.1
 
 Art. 200 b) Auswirkungen von Mängeln
 1 Enthält die Rechtsmittelschrift keine Anträge oder keine Begründung, so
@@ -2565,6 +2623,13 @@ Handlungen kann, sofern sie sich auf das Strafverfahren auswirken, beim
 zuständigen Verfahrensleiter Einsprache erhoben werden.
 2 Es gelten sinngemäss die Vorschriften über die Beschwerde an die
 Strafkammer.
+
+60
+
+Strafprozessordnung
+
+32.1
+
 3. Beschwerde an die Strafkammer
 Art. 202 Gegenstand
 1 Sofern kein anderes Rechtsmittel zulässig ist und das Gesetz die
@@ -2583,13 +2648,6 @@ b) Entscheide und Anordnungen, die während des Hauptverfahrens
 getroffen werden, ausser wenn sie Zwangsmassnahmen betreffen oder
 sich gegen Drittpersonen richten;
 c) Urteile des Strafappellationshofs;
-
-59
-
-Strafprozessordnung
-
-32.1
-
 d) Vorladungen;
 e) Überweisungsverfügungen.
 Art. 203 Frist
@@ -2609,6 +2667,12 @@ der Beschwerde der Vorinstanz und je nach Fall der Staatsanwaltschaft,
 dem Beschuldigten und, soweit die Beschwerde sie in ihren rechtlich
 geschützten Interessen betrifft, den übrigen Parteien. Er setzt ihnen eine
 kurze Frist zur Vernehmlassung.
+61
+
+Strafprozessordnung
+
+32.1
+
 Art. 206 Kognition und Verfahren
 1 Die Strafkammer ist nicht an die Anträge des Beschwerdeführers
 gebunden.
@@ -2620,16 +2684,7 @@ Art. 207 Gesuch
 seiner Sache im ordentlichen Verfahren, ausser wenn feststeht, dass er sich
 absichtlich der gerichtlichen Verfolgung entzog. Ist die Strafe verjährt, so
 besteht jedoch nur die Möglichkeit der Revision.
-
-60
-
-Strafprozessordnung
-
-32.1
-
-2
-
-Das Gesuch ist innert zehn Tagen seit dem Zeitpunkt, in dem der
+2 Das Gesuch ist innert zehn Tagen seit dem Zeitpunkt, in dem der
 Verurteilte vom Abwesenheitsurteil tatsächlich Kenntnis erhalten hat, beim
 Richter, der dieses gefällt hat, einzureichen.
 3 Das Gesuch muss darlegen, aus welchen Gründen der Verurteilte am
@@ -2642,9 +2697,12 @@ Wirkungen
 1 Das Gesuch hemmt den Vollzug des Urteils nur dann, wenn der Richter
 
 dies verfügt.
+
 2 Wird der Verurteilte in Freiheit gelassen, so muss er angeben, an welche
+
 Adresse die Vorladung im Fall der Wiederaufnahme des Verfahrens zu
 richten ist.
+
 Art. 209 Entscheid
 1 Zuständig für den Entscheid über das Wiederaufnahmegesuch ist der
 Richter, der das Abwesenheitsurteil gefällt hat; bei einer Kollegialbehörde
@@ -2655,6 +2713,13 @@ Verhandlung anberaumen.
 Der Entscheid über das Gesuch ist endgültig. Wird das
 Wiederaufnahmegesuch abgewiesen, so bleibt das Recht des Verurteilten,
 gegen das Abwesenheitsurteil Berufung einzulegen, gewahrt.
+
+62
+
+Strafprozessordnung
+
+32.1
+
 Art. 210 Neue Hauptverhandlung
 1
 Ist dem Gesuch stattgegeben worden, so wird eine neue
@@ -2666,13 +2731,6 @@ dahin. Der Richter kann aber auf Beweise, die im Abwesenheitsverfahren
 erhoben wurden, insoweit abstellen, als der Angeklagte sie nicht bestreitet.
 3 Ein erneutes unentschuldigtes Fernbleiben gilt als Rückzug des
 Wiederaufnahmegesuchs. In der Vorladung ist darauf hinzuweisen.
-
-61
-
-Strafprozessordnung
-
-32.1
-
 5. Berufung
 Art. 211 Gegenstand
 1 Die Berufung ist zulässig gegen Urteile und nachträgliche Anordnungen
@@ -2681,24 +2739,36 @@ Wirtschaftsstrafgerichts.
 2 Die Berufung kann auf Teile des Urteils beschränkt werden, sofern sie
 selbständig beurteilt werden können.
 3 Der in Abwesenheit Verurteilte kann nur Berufung einlegen, wenn sein
-Wiederaufnahmegesuch abgewiesen wurde. In diesem Fall ist die Berufung
-auch dann zulässig, wenn das Urteil des Polizeirichters nicht vollständig
-begründet worden war.
+Wiederaufnahmegesuch abgewiesen wurde. In diesem Fall ist die
+Berufung auch dann zulässig, wenn das Urteil des Polizeirichters nicht
+vollständig begründet worden war.
 Art. 212 Gründe
 1 Mit der Berufung können alle Mängel des Verfahrens und des Urteils
 angefochten werden.
 2 Mit der Berufung gegen eine Verurteilung zu einer Busse von weniger als
-3000 Franken und/oder einer Freiheitsstrafe von weniger als zehn Tagen
-oder gegen ein Urteil des Wirtschaftsstrafgerichts kann jedoch nur geltend
-gemacht werden:
+3000 Franken, zu einer Geldstrafe von weniger als 10 Tagessätzen, zu
+einer gemeinnützigen Arbeit von weniger als 40 Stunden oder zu einer
+Freiheitsstrafe von weniger als 10 Tagen oder gegen ein Urteil des
+Wirtschaftsstrafgerichts kann jedoch nur geltend gemacht werden:
 a) eine Verletzung materiellen Rechts;
 b) eine Verletzung einer wesentlichen Verfahrensbestimmung während
 der Hauptverhandlung;
 c) eine ungenügende oder willkürliche Begründung erheblicher
 tatsächlicher Feststellungen.
+
+63
+
+Strafprozessordnung
+
+32.1
+
 3 Die Einschränkungen des vorstehenden Absatzes gelten für die Berufung
-eines in Abwesenheit Verurteilten, dessen Wiederaufnahmegesuch
+
+eines in Abwesenheit Verurteilten, dessen
 abgewiesen wurde, unabhängig vom Strafmass.
+
+Wiederaufnahmegesuch
+
 Art. 213 Neue Vorbringen
 Neue Vorbringen und Beweismittel sind zulässig; vorbehalten bleibt die
 Auferlegung der Verfahrens- und Parteikosten, die aus einer verschuldeten
@@ -2707,14 +2777,7 @@ Art. 214 Frist und Form
 1 Die Berufung ist innert dreissig Tagen seit der Zustellung des
 begründeten Urteils oder des Entscheides, der das Wiederaufnahmegesuch
 abweist, beim Kantonsgericht einzureichen.
-62
-
-Strafprozessordnung
-
-32.1
-
 2 Die Berufungsschrift enthält:
-
 a) die Bezeichnung des angefochtenen Urteils;
 b) die Anträge, insbesondere die genaue Angabe, welche Punkte des
 Urteils angefochten und welche Abänderungen verlangt werden;
@@ -2736,30 +2799,40 @@ betrifft. Sie verfügen über eine Vernehmlassungsfrist von dreissig Tagen.
 3 Erscheint die Berufung unzulässig oder offensichtlich unbegründet, so
 unterbreitet der Präsident die Akten jedoch direkt dem Appellationshof,
 der ohne Verhandlung entscheidet.
-4 Die Kantonsgerichtsschreiberei sorgt in allen Fällen dafür, dass den
-Parteien, denen das Dispositiv des erstinstanzlichen Urteils zugestellt
-wurde, mitgeteilt wird, ob eine Berufung eingereicht wurde und wie
-darüber entschieden wurde.
-Art. 217 Schriftliches Verfahren
-Der Strafappellationshof kann auf die Durchführung einer Verhandlung
-verzichten, wenn sich die Berufung:
-a) ausschliesslich auf Rechtsfragen bezieht;
-b) gegen eine Verurteilung zu einer Busse von weniger als 3000 Franken
-und/oder einer Freiheitsstrafe von weniger als zehn Tagen richtet;
-c) ausschliesslich auf die Auferlegung der Verfahrens- und Parteikosten
-oder auf Massnahmen nach den Artikeln 57–61 des Schweizerischen
-Strafgesetzbuches bezieht;
-63
+
+64
 
 Strafprozessordnung
 
 32.1
 
+4
+
+Die Kantonsgerichtsschreiberei sorgt in allen Fällen dafür, dass den
+Parteien, denen das Dispositiv des erstinstanzlichen Urteils zugestellt
+wurde, mitgeteilt wird, ob eine Berufung eingereicht wurde und wie
+darüber entschieden wurde.
+
+Art. 217 Schriftliches Verfahren
+Der Strafappellationshof kann auf die Durchführung einer Verhandlung
+verzichten, wenn sich die Berufung:
+a) ausschliesslich auf Rechtsfragen bezieht;
+b) gegen eine Verurteilung zu einer Busse von weniger als 3000 Franken,
+zu einer Geldstrafe von weniger als 10 Tagessätzen, zu einer
+gemeinnützigen Arbeit von weniger als 40 Tagen oder zu einer
+Freiheitsstrafe von weniger als 10 Tagen richtet;
+c) ausschliesslich auf die Auferlegung der Verfahrens- und Parteikosten
+oder auf Massnahmen nach den Artikeln 66–73 des Schweizerischen
+Strafgesetzbuches richtet;
 d) gegen eine nachträgliche richterliche Anordnung (Art. 195) richtet;
 e) gegen ein Abwesenheitsurteil richtet, dessen Aufhebung verweigert
 wurde.
-Art. 218 Erscheinen
+Art. 218
+
+Erscheinen
+
 1 Bleibt der Berufungsführer der Verhandlung ohne triftigen Grund fern,
+
 so gilt die Berufung eine Stunde nach dem Verhandlungstermin als
 verwirkt. Auf diese Folge ist in der Vorladung hinzuweisen.
 2 Erscheint der Berufungsgegner nicht, so wird in seiner Abwesenheit über
@@ -2768,6 +2841,7 @@ das Abwesenheitsurteil und die Wiederaufnahme.
 3 Die Staatsanwaltschaft muss an der Verhandlung teilnehmen, wenn sie
 selbst Berufung eingelegt hat oder an der erstinstanzlichen
 Hauptverhandlung teilnahm.
+
 Art. 219 Beweisaufnahme
 1 Der Strafappellationshof kann das Beweisverfahren ergänzen oder
 wiederholen, soweit dies zur Beurteilung des Falles erforderlich erscheint.
@@ -2776,6 +2850,12 @@ Beweiswürdigung im angefochtenen Urteil, darf der Appellationshof von
 dem durch die erste Instanz festgestellten Sachverhalt in wesentlichen
 Punkten nicht abweichen, ohne zuvor die entsprechenden Beweise
 nochmals zu erheben.
+65
+
+Strafprozessordnung
+
+32.1
+
 Art. 220 Kognition und Urteil
 1 Der Strafappellationshof ist ausser im Zivilpunkt nicht an die Anträge der
 Parteien gebunden. Artikel 221 bleibt vorbehalten.
@@ -2790,12 +2870,6 @@ abgeändert werden, wenn allein zu dessen Gunsten Berufung eingelegt
 wurde.
 2 Diese Vorschrift gilt auch für das neue Urteil, das nach der Rückweisung
 der Angelegenheit an einen erstinstanzlichen Richter gefällt wird.
-64
-
-Strafprozessordnung
-
-32.1
-
 Art. 222 Eröffnung und Mitteilung des Urteils
 1 Die Eröffnung des Urteils und die Zustellung des Dispositivs erfolgt nach
 den Vorschriften, die für das Urteil eines Bezirksstrafgerichts gelten.
@@ -2815,6 +2889,13 @@ a) erhebliche Tatsachen oder Beweismittel erst nach dem Erlass des
 Urteils zutage getreten sind;
 b) das Urteil durch ein Verbrechen oder ein Vergehen, insbesondere ein
 falsches Zeugnis oder eine Bestechung, beeinflusst wurde;
+
+66
+
+Strafprozessordnung
+
+32.1
+
 c) über denselben Sachverhalt zwei sich widersprechende Urteile gefällt
 wurden;
 d) ein in derselben Angelegenheit ergangener Entscheid einer
@@ -2827,13 +2908,6 @@ Das Revisionsgesuch ist bei der Strafkammer einzureichen.
 Art. 225 Wirkung des Gesuchs
 Das Revisionsgesuch hemmt den Vollzug des Urteils nur, wenn der
 Präsident der Strafkammer dies anordnet.
-
-65
-
-Strafprozessordnung
-
-32.1
-
 Art. 226 Verfahren
 1 Das Revisionsgesuch ist den übrigen Parteien zur Vernehmlassung
 zuzustellen.
@@ -2849,6 +2923,13 @@ auf und weist die Sache zur Neubeurteilung zurück. Sie kann auch selbst
 ein neues Urteil fällen.
 3 Ist der Beschuldigte verstorben, so schliesst sie das Verfahren nach
 Aufhebung des früheren Urteils ab.
+
+67
+
+Strafprozessordnung
+
+32.1
+
 15. KAPITEL
 Verfahrenskosten, Parteikosten und Entschädigung
 1. Verfahrenskosten
@@ -2869,13 +2950,6 @@ oder das Verfahren ohne sein Zutun ungerechtfertigterweise ausgedehnt
 oder erschwert worden ist.
 2 Wird der Beschuldigte freigesprochen oder wird auf die Strafverfolgung
 verzichtet, so hat er die Kosten nur zu tragen, wenn er durch einen
-
-66
-
-Strafprozessordnung
-
-32.1
-
 Verstoss gegen die Rechtsordnung das Verfahren veranlasst oder erschwert
 hat.
 3 Ein urteilsunfähiger Beschuldigter kann zur Kostentragung verpflichtet
@@ -2889,6 +2963,13 @@ haften nur im Verhältnis zu ihrer Erbberechtigung und höchstens im
 Umfang ihrer Bereicherung.
 2 Die Vorschriften über die nachträglichen richterlichen Anordnungen
 (Art. 195) gelten sinngemäss.
+
+68
+
+32.1
+
+Strafprozessordnung
+
 Art. 231 c) Andere Verfahrensbeteiligte
 1 Wer durch leichtfertiges, verwerfliches oder unkorrektes Verhalten das
 Verfahren veranlasst oder erschwert hat, kann ganz oder teilweise zur
@@ -2903,20 +2984,17 @@ Art. 232 d) Mehrere Verurteilte
 Die Behörde bestimmt den Kostenanteil, den jeder Verurteilte zu tragen
 hat, und entscheidet, ob und in welchem Umfang sie solidarisch für die
 Kosten haften.
-Art. 233 e) Sonderfall
+Art. 233
+
+e) Sonderfall
+
 1 Dem Arbeitgeber des Verurteilten oder einer Gesellschaft, von der dieser
+
 ein Organ war, können die Kosten ganz oder teilweise auferlegt werden,
 wenn dies angemessen erscheint, insbesondere wenn er oder sie aus der
 Straftat Nutzen gezogen hat.
 2 Die Behörde entscheidet, ob dieser Kostenpflichtige solidarisch mit dem
 Verurteilten haftet oder nicht. Im übrigen gelten sinngemäss die
-
-67
-
-32.1
-
-Strafprozessordnung
-
 Vorschriften über die nachträglichen richterlichen Anordnungen (Art.
 195).
 Art. 234 Unnötige Kosten
@@ -2937,10 +3015,17 @@ der Zivilansprüche nötig sind, kann verpflichtet werden, die
 entsprechenden Kosten vorzuschiessen oder dafür Sicherheit zu leisten,
 sofern ihr nicht die unentgeltliche Rechtspflege gewährt worden ist. Die
 Behörde setzt ihr eine angemessene Frist dafür.
-Art. 236 Sicherheiten für Busse und Kosten
+
+69
+
+Strafprozessordnung
+
+32.1
+
+Art. 236 Sicherheiten für Busse, Geldstrafe und Kosten
 1 Die Behörde darf Vermögensstücke des Beschuldigten beschlagnahmen,
-soweit dies zur Deckung der Verfahrenskosten und einer allfälligen Busse
-erforderlich ist, wenn:
+soweit dies zur Deckung der Verfahrenskosten und einer zu erwartenden
+Busse oder Geldstrafe erforderlich ist, wenn:
 a) ernstlich zu befürchten ist, dass der Beschuldigte die Flucht ergreift
 oder Vermögensgegenstände beiseite schafft;
 b) der Beschuldigte keinen festen Wohnsitz hat;
@@ -2959,15 +3044,7 @@ Art. 238 Rechtsmittel
 1 Gegen den Entscheid über die Auferlegung der Verfahrenskosten sind
 dieselben Rechtsmittel zulässig wie gegen den Entscheid in der
 Hauptsache.
-
-68
-
-Strafprozessordnung
-
-32.1
-
 2 Gegen den Entscheid über die Kostenfestsetzung kann bei der Behörde,
-
 die ihn getroffen hat, innert dreissig Tagen seit der Zustellung Einsprache
 erhoben werden. Der Einspracheentscheid kann beim Moderationshof des
 Kantonsgerichts mit Beschwerde angefochten werden.
@@ -2977,6 +3054,13 @@ Gerichtspräsidenten oder, in den Fällen, für die sie zuständig sind, vom
 Oberamtmann oder vom Untersuchungsrichter unterzeichnet ist, gilt als
 vollstreckbares Urteil im Sinne von Artikel 80 des Bundesgesetzes über
 Schuldbetreibung und Konkurs.
+
+70
+
+Strafprozessordnung
+
+32.1
+
 2. Parteikosten und Parteientschädigung
 Art. 240 Parteikosten
 Parteikosten werden nur im Rahmen der Beurteilung der Zivilansprüche
@@ -2997,13 +3081,6 @@ der Entscheid getroffen ist. Die Behörde setzt die Entschädigung im
 Rahmen des vom Staatsrat erlassenen Tarifs nach freiem Ermessen fest.
 4 Die Parteientschädigung wird vom Staat geschuldet. Dieser kann nach
 Artikel 245 sein allfälliges Rückgriffsrecht ausüben.
-
-69
-
-Strafprozessordnung
-
-32.1
-
 3. Entschädigung
 Art. 242 Grundsätze
 1 Wer durch eine ungerechtfertigte Inhaftierung oder Untersuchungshaft
@@ -3016,6 +3093,13 @@ wenn und soweit dies angemessen erscheint.
 3 Bei einer Freilassung, einer Einstellung oder einem Freispruch weist die
 Behörde den Beschuldigten, der keinen Verteidiger hat, auf die
 Bestimmungen der Artikel 242–244 hin.
+
+71
+
+Strafprozessordnung
+
+32.1
+
 Art. 243 Gesuch
 1 Das Gesuch ist kurz zu begründen und innert dreissig Tagen zu stellen;
 die Frist beginnt mit der Zustellung des Entscheides über den Verzicht auf
@@ -3030,12 +3114,8 @@ Dem Gesuchsteller steht es frei, den Teil des Schadens, der ihm allenfalls
 aufgrund dieser Prozessordnung nicht ersetzt worden ist, unter den
 Voraussetzungen und in den Formen des Gesetzes über die Haftung der
 Gemeinwesen und ihrer Amtsträger einzuklagen.
-Art. 245
-
-Rückgriff
-
+Art. 245 Rückgriff
 1 Der Staat kann von dem, der den Schaden durch grobes Verschulden
-
 verursacht oder vergrössert hat, verlangen, dass er ihm die Entschädigung
 ganz oder teilweise vergütet. Im Streitfall ist der Anspruch durch die
 verwaltungsrechtliche
@@ -3048,24 +3128,23 @@ die
 Verwaltungsrechtspflege geltend zu machen.
 2 Der Anspruch des Staates erlischt mit Ablauf eines Jahres, nachdem er
 sich zum Ersatz des Schadens verpflichtete oder rechtskräftig dazu
-
-70
-
-Strafprozessordnung
-
-32.1
-
 verurteilt wurde, in jedem Fall aber mit Ablauf von zehn Jahren nach der
 Handlung oder Unterlassung der belangten Person.
 3 Vorbehalten bleibt der Rückgriff des Staates auf Personen, die dem
 Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger unterstellt
 sind.
 16. KAPITEL
-Rechtskraft und Vollstreckung
+Rechtskraft, Vollzug und Vollstreckung
 1. Rechtskraft
 Art. 246
 1 Urteile und andere mit Berufung anfechtbare Entscheide werden
 rechtskräftig, sobald:
+72
+
+Strafprozessordnung
+
+32.1
+
 a) die Berufungsfrist unbenutzt verstrichen ist;
 b) das Berufungsverfahren anders als durch die Gutheissung der Berufung
 abgeschlossen wurde, insbesondere durch deren Rückzug oder durch
@@ -3079,66 +3158,37 @@ Mitteilung ihres Dispositivs rechtskräftig.
 den Tag zurück, an dem das Dispositiv öffentlich eröffnet worden oder,
 wenn das nicht zutrifft, an dem es zugestellt worden ist.
 5 Der Eintritt der Rechtskraft der Urteile wird in den Akten vermerkt und
-gegebenenfalls den Strafvollzugsorganen sowie den Parteien, die von der
-Einreichung eines Rechtsmittels verständigt wurden, umgehend mitgeteilt.
-2. Vollstreckung
+gegebenenfalls den für den Vollzug der strafrechtlichen Sanktionen
+zuständigen Organen sowie den Parteien, die von der Einreichung eines
+Rechtsmittels verständigt wurden, umgehend mitgeteilt.
+2. Vollzug und Vollstreckung der strafrechtlichen Sanktionen
 Art. 247
+1
+Die Gerichtsbehörden übermitteln der für den Vollzug der
+strafrechtlichen Sanktionen zuständigen Behörde folgende Unterlagen:
+a) eine Kopie des schriftlichen Urteilsdispositivs nach Eintritt der
+Rechtskraft, wenn das Urteil auf Freiheitsstrafe, eine Massnahme oder
+gemeinnützige Arbeit lautet;
+b) eine Kopie der entsprechenden ausgefertigten Urteile oder der
+Strafbefehle;
+c) eine Kopie der ärztlichen Gutachten.
+2 Die für den Vollzug der strafrechtlichen Sanktionen zuständige Behörde
+kann verlangen, dass ihr das Gerichtsdossier zur Verfügung gestellt wird.
+Sie kann mit einem Abrufverfahren Zugriff auf die Daten erhalten, die zur
+Identifizierung der verurteilten Personen dienen oder die sich auf die
+ausgesprochenen strafrechtlichen Sanktionen oder den Bezug der Bussen
+und Geldstrafen beziehen.
+3 Der Vollzug und die Vollstreckung der strafrechtlichen Sanktionen
+werden im Übrigen im Einführungsgesetz zum Strafgesetzbuch geregelt.
 
-Freiheitsstrafen und sichernde Massnahmen
-a) Zuständigkeit und Verfahren
-1 Soweit nichts anderes bestimmt ist, fällt der Vollzug der Freiheitsstrafen
-und sichernden Massnahmen in die Zuständigkeit der für den Strafvollzug
-und die Haftanstalten zuständigen Direktion 1).
-71
-
-Strafprozessordnung
-
-32.1
-
-2 Diese verfügt über das Amt für Strafvollzug.
-3 Gegen Entscheide dieser Behörden kann nach dem Gesetz über die
-Verwaltungsrechtspflege Beschwerde geführt werden.
-1) Heute: Sicherheits- und Justizdirektion.
-
-Art. 248 b) Beginn
-Das Amt für Strafvollzug bestimmt den Beginn des Vollzugs der
-rechtskräftigen Freiheitsstrafen und sichernden Massnahmen, sofern nicht
-der zuständige Richter den sofortigen Vollzug angeordnet hat oder der
-Verurteilte sich auf eigenes Verlangen bereits im Straf- oder
-Massnahmenvollzug befindet.
-Art. 249 c) Kosten
-Unter Vorbehalt einer abweichenden bundesrechtlichen Vorschrift trägt
-der Verurteilte einen Teil der Vollzugskosten, insbesondere die
-Pensionskosten und gegebenenfalls die Arzt-, Arzneimittel- und
-Zahnarztkosten.
-Art. 250 Übrige Punkte des Dispositivs
-1 Für die Vollstreckung der Punkte des Dispositivs, die nicht die
-freiheitsentziehenden Strafen oder Massnahmen betreffen, insbesondere
-für das Einziehen der Bussen und der Verfahrenskosten sowie für die
-damit verbundenen Massnahmen, ist die Behörde, die den Entscheid
-getroffen hat, zuständig. Sie kann diese Befugnis auf ihren
-Gerichtsschreiber übertragen.
-2 Diese Behörde veranlasst gegebenenfalls das Verfahren zur Umwandlung
-uneinbringlicher Bussen in Haft.
-3 Die Kostenforderungen des Staates verjähren nach zehn Jahren; die
-Bestimmungen des Obligationenrechts gelten sinngemäss. Diese
-Forderungen sind verzinslich.
-Art. 251 Erlass der Verfahrenskosten
-Die für die Beziehungen zu den Gerichtsbehörden zuständige Direktion 1)
-kann auferlegte Verfahrenskosten ganz oder teilweise erlassen, wenn sie
-den Kostenpflichtigen übermässig belasten würden. Beim Erlass kann
-vorbehalten werden, dass der Betrag eingefordert wird, wenn der Pflichtige
-später zu hinreichenden Mitteln gelangt.
-1) Heute: Sicherheits- und Justizdirektion.
-
-72
+73
 
 Strafprozessordnung
 
 32.1
 
-Art. 252 Ergänzendes Recht
-Im Übrigen regelt der Staatsrat die Vollstreckung richterlicher Entscheide.
+Art. 248–252
+…
 III. TITEL
 Schluss- und Übergangsbestimmungen
 Art. 253 Befugnis zum Erlass von Ausführungsrecht
@@ -3169,7 +3219,7 @@ Anpassungsgesetz und einen Anpassungsbeschluss vorgenommen.
 Art. 257 Übergangsrecht
 Das erforderliche Übergangsrecht wird im Anpassungsgesetz geregelt.
 
-73
+74
 
 Strafprozessordnung
 
@@ -3181,4 +3231,4 @@ Diese tritt gleichzeitig mit dem Anpassungsgesetz und dem
 Anpassungsbeschluss in Kraft. 1)
 1) Datum des Inkrafttretens: 1. Dezember 1998 (StRB 8.4.1997).
 
-74
+75
