@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/102481/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/102495/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -662,7 +662,7 @@ Verpflegung festgesetzt.
 Art. 51
 Normkosten
 1. Betreuung
-1 Die Normkosten für die Betreuung je Kind und Stunde betragen
+1 Die Normkosten für die Betreuung je Kind und Stunde betragen für [Absatz 1 Fassung vom 22. 3. 2007]
 
 CHF
 a
@@ -671,7 +671,7 @@ Kindertagesstätten, für maximal
 neun Stunden pro Tag und 240
 Tage pro Jahr
 
-10.35
+10.55
 
 b
 
@@ -679,7 +679,7 @@ Tagesschulen und Tageshorte,
 für maximal sieben Stunden pro
 Tag und 195 Tage pro Jahr
 
-10.45
+10.65
 
 c
 
@@ -687,7 +687,7 @@ Nachmittagshorte, für maximal
 vier Stunden pro Tag und 195
 Tage pro Jahr
 
-5.–
+5.10
 
 d
 
@@ -695,13 +695,13 @@ Mittagstische, für maximal zwei
 Stunden pro Tag und 195 Tage
 pro Jahr
 
-4.–
+4.10
 
 e
 
 die Betreuung bei Tageseltern
 
-8.–
+8.15
 
 2 Die vollen Normkosten können nur geltend gemacht werden, sofern die Öffnungszeit des Angebots bei
 
@@ -905,6 +905,8 @@ Der Staatsschreiber: Nuspliger
 Anhang
 4.5.2005 V
 BAG 05–54, in Kraft am 1. 8. 2005
-Änderung
+Änderungen
 24.8.2005 V
 BAG 05–103, in Kraft am 1. 8. 2005
+22.3.2007 V
+BAG 07–42, in Kraft am 1. 1. 2007
