@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/125"
 title: "Ordinanza del 2 febbraio 2000 sugli impianti di trasporto in condotta (OITC)"
 short: "OITC"
 lang: "it"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/125/20000301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-125-20000301-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/125/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-125-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sugli impianti di trasporto in condotta
 746.11
 
 (OITC)
-del 2 febbraio 2000 (Stato 28 marzo 2000)
+del 2 febbraio 2000 (Stato 12 dicembre 2006)
 
 Il Consiglio federale svizzero,
-visto l’articolo 52 capoverso 2 della legge federale del 4 ottobre 19631 sugli
-impianti di trasporto in condotta (legge),
+visto l’articolo 52 capoverso 2 della legge federale del 4 ottobre 19631 sugli impianti
+di trasporto in condotta (legge),
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -56,9 +56,8 @@ cui al capoverso 1 e da altre che non le soddisfano, alle norme che disciplinano
 sue parti più importanti.
 
 RU 2000 746
-RS 746.1
-
 1
+RS 746.1
 
 1
 
@@ -82,9 +81,9 @@ le condotte che collegano le stazioni di distribuzione di gas dell’impresa ai
 consumatori e non superino i 100 m di lunghezza.
 
 2 Inizio e fine dell’impianto di trasporto in condotta sottoposto alla legge sono fissati
+
 dall’Ufficio federale in occasione dell’approvazione dei piani e devono situarsi
 presso le serrande o presso altri impianti adeguati della condotta.
-
 Art. 4
 
 Vigilanza tecnica
@@ -126,8 +125,8 @@ elabora i documenti da allegare alla domanda.
 
 supplementare.
 4 Il richiedente deve tener pronta la documentazione di base dei documenti inviati e,
-su richiesta, esibirla.
 
+su richiesta, esibirla.
 Art. 6
 
 Rapporto tecnico
@@ -155,8 +154,8 @@ Ordinanza
 d.
 
 una descrizione generale del progetto con indicazione dei dati relativi ai
-componenti dell’impianto, una descrizione del tracciato nonché
-informazioni su costruzioni speciali e impianti accessori;
+componenti dell’impianto, una descrizione del tracciato nonché informazioni
+su costruzioni speciali e impianti accessori;
 
 e.
 
@@ -187,12 +186,15 @@ un rapporto relativo all’impatto dell’impianto sull’ambiente secondo l’o
 
 b.
 
-una valutazione dell’entità dei danni che un incidente rilevante ai sensi dell’ordinanza del 27 febbraio 19914 sulla protezione contro gli incidenti rilevanti può provocare alla popolazione o all’ambiente;
+una valutazione dell’entità dei danni che un incidente rilevante ai sensi
+dell’ordinanza del 27 febbraio 19914 sulla protezione contro gli incidenti rilevanti può provocare alla popolazione o all’ambiente;
 
 c.
 
 se necessario in base ai risultati della valutazione di cui all’articolo 6
-dell’ordinanza sulla protezione contro gli incidenti rilevanti un’analisi dei rischi ai sensi dell’allegato 4.1 dell’ordinanza sulla protezione contro gli incidenti rilevanti;
+dell’ordinanza sulla protezione contro gli incidenti rilevanti un’analisi dei
+rischi ai sensi dell’allegato 4.1 dell’ordinanza sulla protezione contro gli
+incidenti rilevanti;
 
 d.
 
@@ -219,7 +221,8 @@ I piani del progetto comprendono:
 
 a.
 
-piante d’insieme del tracciato della condotta in scala 1:10 000, 1:25 000 oppure 1:50 000 (carta nazionale originale o riproduzione a colori);
+piante d’insieme del tracciato della condotta in scala 1:10 000, 1:25 000
+oppure 1:50 000 (carta nazionale originale o riproduzione a colori);
 
 b.
 
@@ -264,10 +267,12 @@ Contenuto dei piani d’insieme
 1 Le parti d’impianto visibili sul terreno devono essere contrassegnate come tali.
 2 Nei piani d’insieme devono figurare i rinvii ai piani di situazione corrispondenti.
 3 I confini cantonali e comunali, le vie di comunicazione, i corsi d’acqua e i confini
-
 delle zone forestali devono essere contrassegnati come tali.
-4 Nei piani d’insieme, inoltre, devono essere evidenziati anche le captazioni di sorgenti e di acque artesiane, le zone di costruzione e agricole, le zone protette, i monumenti e i siti sottoposti alla protezione della collettività nonché i progetti di costruzione con incidenza territoriale, quali le vie di comunicazione stradali e ferroviarie.
+4 Nei piani d’insieme, inoltre, devono essere evidenziati anche le captazioni di sor-
 
+genti e di acque artesiane, le zone di costruzione e agricole, le zone protette, i
+monumenti e i siti sottoposti alla protezione della collettività nonché i progetti di
+costruzione con incidenza territoriale, quali le vie di comunicazione stradali e ferroviarie.
 Art. 10
 
 Contenuto dei piani di situazione
@@ -281,17 +286,19 @@ I piani di situazione comprendono:
 
 a.
 
-la posizione e la copertura in scala esatta della condotta e degli impianti accessori comprese le costruzioni sopraelevate, i terrapieni ecc. in rapporto
+la posizione e la copertura in scala esatta della condotta e degli impianti
+accessori comprese le costruzioni sopraelevate, i terrapieni ecc. in rapporto
 agli altri oggetti situati entro un territorio di 100 m d’ambo i lati della condotta; devono parimenti essere indicati gli altri oggetti più lontani aventi
 un’importanza particolare per l’approvazione dei piani;
 
 b.
 
-i confini e il numero delle parcelle, la loro appartenenza al Cantone o al Comune, il nome e l’indirizzo del proprietario;
+i confini e il numero delle parcelle, la loro appartenenza al Cantone o al
+Comune, il nome e l’indirizzo del proprietario;
 
 c.
 
-le zone protette e l’indicazione delle distanze di sicurezza secondo gli articoli 10-19 dell’ordinanza del 20 aprile 19837 sulle prescrizioni di sicurezza
+le zone protette e l’indicazione delle distanze di sicurezza secondo gli articoli 10–19 dell’ordinanza del 20 aprile 19837 sulle prescrizioni di sicurezza
 degli impianti di trasporto in condotta;
 
 d.
@@ -300,7 +307,8 @@ i rinvii ai piani corrispondenti;
 
 e.
 
-i dati tecnici dei tubi e degli elementi di montaggio come il materiale da costruzione dei tubi, le dimensioni e le guaine protettive di questi ultimi;
+i dati tecnici dei tubi e degli elementi di montaggio come il materiale da
+costruzione dei tubi, le dimensioni e le guaine protettive di questi ultimi;
 
 f.
 
@@ -350,8 +358,7 @@ Documentazione tecnica sulle condotte
 I seguenti documenti devono essere inviati direttamente all’Ispettorato:
 a.
 
-documenti sulle dimensioni e l’esecuzione dei tubi, dei pezzi sagomati e
-delle armature;
+documenti sulle dimensioni e l’esecuzione dei tubi, dei pezzi sagomati e delle armature;
 
 b.
 
@@ -382,7 +389,8 @@ Picchettamento
 scrizioni:
 a.
 
-l’asse della condotta è contrassegnato in modo ben visibile con picchetti color arancione;
+l’asse della condotta è contrassegnato in modo ben visibile con picchetti
+color arancione;
 
 b.
 
@@ -399,12 +407,13 @@ d.
 i lati esterni degli edifici appartenenti alla condotta sono contrassegnati con
 profili.
 
-2 Il picchettamento dev’essere mantenuto per tutto il periodo di deposito del progetto.
+2 Il picchettamento dev’essere mantenuto per tutto il periodo di deposito del pro-
+
+getto.
 
 5
 
 746.11
-
 Art. 13
 
 Impianti di trasporto in condotta
@@ -443,20 +452,23 @@ d.
 le prescrizioni relative all’esecuzione dei lavori.
 
 2 L’Ufficio federale può rilasciare concessioni parziali per segmenti di una condotta
-
 incontestati a condizione che il tracciato della condotta non venga pregiudicato nel
 settore contestato.
 3 La decisione di approvazione dei piani statuisce in merito alle richieste presentate
-nel corso della procedura di approvazione e alle opposizioni. Se la procedura lo giustifica, dette richieste possono essere trattate con decisione separata.
-4 La decisione di approvazione dei piani dev’essere notificata al richiedente, ai
-Cantoni e ai Comuni interessati dall’impianto, alle autorità federali interessate e agli
-opponenti, sempreché la loro opposizione non sia stata oggetto di una decisione separata.
 
+nel corso della procedura di approvazione e alle opposizioni. Se la procedura lo giustifica, dette richieste possono essere trattate con decisione separata.
+4 La
+
+decisione di approvazione dei piani dev’essere notificata al richiedente, ai
+Cantoni e ai Comuni interessati dall’impianto, alle autorità federali interessate e agli
+opponenti, sempreché la loro opposizione non sia stata oggetto di una decisione
+separata.
 Art. 16
 
 Termini di trattazione
 
-Per la trattazione di una domanda di approvazione dei piani, l’Ufficio federale applica di regola i seguenti termini:
+Per la trattazione di una domanda di approvazione dei piani, l’Ufficio federale
+applica di regola i seguenti termini:
 
 6
 
@@ -481,25 +493,27 @@ Piani di costruzione
 1 Dopo la decisione di approvazione ed in esecuzione della stessa, l’impresa sotto-
 
 pone i piani di costruzione all’Ufficio federale.
-2 L’Ufficio federale verifica che i piani di costruzione concordino con la decisione
-di approvazione.
+2 L’Ufficio federale verifica che i piani di costruzione concordino con la decisione di
 
+approvazione.
 Art. 18
 
 Vigilanza sulla costruzione
 
-1 L’Ispettorato
+1 L’Ispettorato vigila sulla corretta esecuzione dei lavori di costruzione. Può eseguire
 
-vigila sulla corretta esecuzione dei lavori di costruzione. Può
-eseguire controlli o delegarli a terzi.
+controlli o delegarli a terzi.
 2 Impone le misure richieste da altri Uffici federali o cantonali, in particolare nel-
 
 l’ambito della protezione dei lavoratori e della salute.
-3 L’impresa deve informare l’Ispettorato in anticipo e in tempo utile circa l’organizzazione del cantiere, le specifiche tecniche concernenti l’esecuzione dei lavori e il
-calendario d’esecuzione del progetto e comunica immediatamente eventuali avvenimenti particolari.
-4 Redige verbali sui lavori e i controlli effettuati e li sottopone, su richiesta, al-
+3 L’impresa deve informare l’Ispettorato in anticipo e in tempo utile circa l’organiz-
 
-l’Ispettorato. Quest’ultimo fissa la durata di conservazione dei singoli documenti.
+zazione del cantiere, le specifiche tecniche concernenti l’esecuzione dei lavori e il
+calendario d’esecuzione del progetto e comunica immediatamente eventuali avvenimenti particolari.
+4 Redige
+
+verbali sui lavori e i controlli effettuati e li sottopone, su richiesta,
+all’Ispettorato. Quest’ultimo fissa la durata di conservazione dei singoli documenti.
 
 Sezione 4: Esercizio
 Art. 19
@@ -533,9 +547,7 @@ comprende in particolare:
 a.
 
 la verifica che l’impianto corrisponda alla decisione di approvazione dei
-piani, incluse le misure predisposte per la protezione dell’ambiente, e ai
-piani di costruzione controllati;
-
+piani, incluse le misure predisposte per la protezione dell’ambiente, e ai piani di costruzione controllati;
 7
 
 746.11
@@ -589,9 +601,10 @@ Art. 22
 
 Tenore del regolamento d’esercizio
 
-1 Il regolamento d’esercizio comprende in particolare le seguenti informazioni sul-
+1 Il
 
-l’impresa:
+regolamento d’esercizio comprende in particolare le seguenti informazioni
+sull’impresa:
 a.
 
 organigramma;
@@ -608,7 +621,9 @@ d.
 
 rapporti dell’impresa verso terzi per i quali l’impianto di trasporto in condotta viene esercitato o che esercitano l’impianto o parti di esso per l’impresa.
 
-2 Per quanto concerne l’esercizio dell’impianto, il regolamento d’esercizio deve fornire le seguenti informazioni:
+2 Per quanto concerne l’esercizio dell’impianto, il regolamento d’esercizio deve for-
+
+nire le seguenti informazioni:
 
 8
 
@@ -636,13 +651,13 @@ f.
 
 piano per contenere al minimo i danni;
 
-g.
-
-esercizi d’intervento;
-
 746.11
 
 Ordinanza
+
+g.
+
+esercizi d’intervento;
 
 h.
 
@@ -678,7 +693,8 @@ lista dei piani in vigore;
 
 d.
 
-prescrizioni relative a controllo e manutenzione di condotte, tracciati e impianti accessori;
+prescrizioni relative a controllo e manutenzione di condotte, tracciati e
+impianti accessori;
 
 e.
 
@@ -746,7 +762,6 @@ controlli delle stazioni;
 f.
 
 il controllo dell’anticorrosivo catodico;
-
 9
 
 746.11
@@ -764,12 +779,17 @@ controlli di tenuta.
 2 L’Ispettorato ordina la rimozione di eventuali difetti e impartisce un termine per
 
 effettuarla.
-3 L’impresa informa immediatamente l’Ispettorato se si verificano avvenimenti
+3 L’impresa
+
+informa immediatamente l’Ispettorato se si verificano avvenimenti
 straordinari. In caso di danni o fuoriuscite della merce trasportabile deve informare
 anche l’Ufficio federale.
-4 Ogni anno l’impresa trasmette all’Ufficio federale rapporto di gestione, conto annuale e bilancio. L’Ufficio federale può esigere ulteriori informazioni necessarie per
-l’esercizio della vigilanza o a fini statistici.
 
+4 Ogni
+
+anno l’impresa trasmette all’Ufficio federale rapporto di gestione, conto
+annuale e bilancio. L’Ufficio federale può esigere ulteriori informazioni necessarie
+per l’esercizio della vigilanza o a fini statistici.
 Art. 25
 
 Sospensione dell’esercizio
@@ -778,8 +798,11 @@ Sospensione dell’esercizio
 
 sospensione temporanea o definitiva dell’esercizio.
 2 Impianti, messi temporaneamente fuori esercizio, sono considerati alla stregua di
+
 quelli in esercizio per quanto riguarda manutenzione e controllo.
-3 Se un impianto viene messo definitivamente fuori esercizio, l’Ufficio federale dispone i provvedimenti necessari e ne sorveglia l’esecuzione.
+3 Se un impianto viene messo definitivamente fuori esercizio, l’Ufficio federale
+
+dispone i provvedimenti necessari e ne sorveglia l’esecuzione.
 
 Sezione 5: Nuove opere di terzi
 Art. 26
@@ -795,7 +818,8 @@ dei lavori.
 a.
 
 lavori di scavo (ivi compresi le arature in profondità e la rimozione del terreno), riporti di terreno, scavi sotterranei nonché modifiche importanti della
-destinazione del suolo all’interno di una striscia di terreno larga 10 metri misurata orizzontalmente da entrambi i lati della condotta o, all’interno della
+destinazione del suolo all’interno di una striscia di terreno larga 10 metri
+misurata orizzontalmente da entrambi i lati della condotta o, all’interno della
 zona di protezione, dagli impianti accessori e dal portale delle gallerie;
 
 b.
@@ -806,10 +830,11 @@ possono nuocere alla sicurezza o all’esercizio dell’impianto di trasporto in
 condotta.
 
 3 L’obbligo di chiedere il consenso dell’Ufficio federale sorge al momento in cui la
-decisione di approvazione dei piani diventa definitiva.
-4 Ai proprietari di fondi tenuti a chiedere un consenso secondo il capoverso 1 l’impresa ricorda per scritto l’obbligo di chiedere, almeno una volta ogni 4 anni, il con-
 
-10
+decisione di approvazione dei piani diventa definitiva.
+4 Ai proprietari di fondi tenuti a chiedere un consenso secondo il capoverso 1 l’im-
+
+presa ricorda per scritto l’obbligo di chiedere, almeno una volta ogni 4 anni, il con10
 
 746.11
 
@@ -825,95 +850,27 @@ Procedura e condizioni per ottenere il consenso
 
 piani, descrizioni, programmi di costruzione e, per quanto possibile, il preavviso
 dell’impresa interessata, dev’essere inoltrata all’Ispettorato.
-2 L’Ufficio federale rilascia il suo consenso se si dimostra che un rifiuto arrecherebbe inconvenienti maggiori al terzo oppure all’impresa e se non vi si oppongono
+2 L’Ufficio federale rilascia il suo consenso se si dimostra che un rifiuto arreche-
+
+rebbe inconvenienti maggiori al terzo oppure all’impresa e se non vi si oppongono
 motivi preponderanti di sicurezza.
 3 Può far dipendere il consenso da condizioni o oneri imposti a terzi o all’impresa.
 
 Sezione 6: Impianti sottoposti alla vigilanza dei Cantoni
 Art. 28
 1 I Cantoni regolano la procedura per la costruzione, l’esercizio e il controllo degli
+
 impianti di trasporto in condotta sottoposti alla loro vigilanza ed informano l’Ufficio
 federale.
 2 Se progetti di costruzione di terzi sono situati all’interno della distanza secondo
 
 l’articolo 26 capoverso 2 lettera a da un impianto di trasporto in condotta che ha una
-pressione d’esercizio superiore a 500 000 Pa (5 bar), è necessario il consenso dell’ufficio cantonale competente. Le condizioni da soddisfare sono regolate dall’articolo 27.
+pressione d’esercizio superiore a 500 000 Pa (5 bar), è necessario il consenso
+dell’ufficio cantonale competente. Le condizioni da soddisfare sono regolate
+dall’articolo 27.
 
-Sezione 7: Emolumenti e spese
-Art. 29
-
-Obbligo fiscale
-
-1 È tenuto a pagare un emolumento chi svolge un’attività ai sensi degli articoli 30
-
-e 31.
-2 Spese causate da consultazioni peritali e di laboratori di prova e da perizie sono
-
-calcolate a parte.
-Art. 30
-
-Emolumenti riscossi dall’Ufficio federale
-
-1 Gli emolumenti sono calcolati come segue:
-
-a.
-
-per l’approvazione di un progetto di costruzione un emolumento di base di
-8000 e un supplemento di 800 franchi per chilometro di condotta;
-
-b.
-
-per la vigilanza sull’esercizio e i servizi un emolumento di base di 800 e un
-supplemento di 80 franchi per chilometro di condotta;
-
-11
-
-746.11
-
-c.
-
-Impianti di trasporto in condotta
-
-per disposizioni e decisioni che non possono essere conteggiate secondo le
-lettere a o b, 3000 franchi al massimo; sono determinanti i costi effettivi
-dell’Ufficio federale sulla base dei costi del personale e dei posti di lavoro
-nell’Amministrazione generale della Confederazione.
-
-2 Se, a seguito di procedure di opposizione particolarmente complesse, un gran numero di opposizioni o altre circostanze insolite, una richiesta di approvazione dei
-piani causa una spesa supplementare notevole, l’Ufficio può esigere un supplemento
-del 100 per cento al massimo sull’emolumento secondo il capoverso 1 lettera a.
-3 Per progetti rifiutati, ritirati o sospesi oppure in casi particolarmente semplici,
-l’Ufficio può fatturare solo una parte dell’emolumento secondo il capoverso 1 lettera a, a seconda della spesa affrontata.
-
-Art. 31
-
-Emolumenti riscossi dall’Ispettorato
-
-1 Gli emolumenti riscossi dall’Ispettorato per esaminare la documentazione tecnica
-
-relativa alle condotte e la vigilanza tecnica sono calcolati in funzione del tempo impiegato.
-2 Fungono da base di calcolo le tariffe correnti applicate nell’industria privata per
-lavori equivalenti.
-3 L’Ispettorato rilascia fattura direttamente all’impresa. In caso di controversie, decide l’Ufficio federale.
-
-Art. 32
-
-Scadenza
-
-1 Emolumenti e spese devono essere saldati entro 30 giorni dal passaggio in giudi-
-
-cato della decisione, salvo disposizione contraria. In caso di ritardo si applica un interesse del 5 per cento.
-2 L’emolumento per la vigilanza sull’esercizio secondo l’articolo 30 capoverso 1
-lettera b dev’essere versato entro il 30 giugno dell’anno in corso.
-
-Art. 33
-
-Prescrizione
-
-1 Il credito inerente agli emolumenti si prescrive in cinque anni dall’esigibilità.
-2 La prescrizione è interrotta da ogni atto amministrativo mediante il quale è fatto
-
-valere il credito nei confronti del debitore.
+Sezione 7:8 ...
+Art. 29 a 33
 
 Sezione 8: Organizzazione
 Art. 34
@@ -923,14 +880,18 @@ Ispettorato
 1 L’Ispettorato è un servizio speciale dell’Associazione svizzera ispezioni tecniche
 
 (ASIT) e ha una contabilità propria. I dettagli sono regolati in un contratto tra l’Ufficio federale e l’ASIT.
+2 L’Ispettorato tratta direttamente con imprese, autorità e terzi. In caso di controversie decide l’Ufficio federale.
 
-12
+8
+
+Abrogata dal n. 4 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti e sulle tasse di
+vigilanza dell’Ufficio federale dell’energia, con effetto dal 1° gen. 2007 (RS 730.05).
+
+11
 
 746.11
 
-Ordinanza
-
-2 L’Ispettorato tratta direttamente con imprese, autorità e terzi. In caso di controversie decide l’Ufficio federale.
+Impianti di trasporto in condotta
 
 Art. 35
 
@@ -973,9 +934,7 @@ non fornisce le informazioni richieste all’articolo 24 capoverso 4 o le fornis
 
 c.
 
-senza il consenso dell’autorità di vigilanza avvia lavori di costruzione ai
-sensi dell’articolo 26 capoverso 1 o non rispetta le condizioni e gli oneri
-vincolati al consenso;
+senza il consenso dell’autorità di vigilanza avvia lavori di costruzione ai sensi dell’articolo 26 capoverso 1 o non rispetta le condizioni e gli oneri vincolati al consenso;
 
 d.
 
@@ -984,18 +943,18 @@ dell’articolo 26 capoverso 4
 
 è punibile giusta l’articolo 45 della legge.
 
-13
+12
 
 746.11
 
-Impianti di trasporto in condotta
+Ordinanza
 
 Sezione 10: Disposizioni finali
 Art. 37
 
 Abrogazione del diritto vigente
 
-L’ordinanza dell’11 settembre 19688 sugli impianti di trasporto in condotta è abrogata.
+L’ordinanza dell’11 settembre 19689 sugli impianti di trasporto in condotta è abrogata.
 Art. 38
 
 Disposizioni transitorie
@@ -1014,9 +973,15 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2000.
 
-8
+9
+
+[RU 1968 1079, 1970 969, 1972 532, 1976 789, 1983 600, 1986 1436,
+1991 748 art. 24 n. 2, 1993 879 all. 3 n. 15 2609, 1996 2418]
+
+13
+
+746.11
 
 14
 
-[RU 1968 1079, 1970 969, 1972 532, 1976 789, 1983 600, 1986 1436, 1991 748 art. 24
-n. 2, 1993 879 all. 3 n. 15 2609, 1996 2418]
+Impianti di trasporto in condotta
