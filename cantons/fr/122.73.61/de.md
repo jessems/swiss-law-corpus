@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.73.61"
 title: "Reglement über den Sozialfonds"
 lang: "de"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/20718/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/20720/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4746"
 format: "pdf"
 ---
@@ -38,10 +38,11 @@ Budgets geäufnet.
 hinterlegt.
 Art. 3
 Zweck
-Die Stiftung bezweckt, einem Mitarbeiter, der sich vorübergehend in
+1 Die Stiftung bezweckt, einem Mitarbeiter, der sich vorübergehend in
 finanziellen Schwierigkeiten befindet, materielle Hilfe zu gewähren, die es
 ihm ermöglicht, für seinen notwendigen Unterhalt und den Unterhalt seiner
 Familie aufzukommen.
+2 Eingetragene Partner sind Ehegatten gleichgestellt.
 
 1
 
@@ -82,6 +83,7 @@ zurückzuzahlen.
 4 Wenn die Umstände es rechtfertigen, kann der Vorstand vom
 Darlehensnehmer die üblichen Sicherheitsgarantien verlangen (Bürgschaft,
 Versicherungspolice usw.).
+
 Art. 7
 b) Rückzahlung
 1 Die Rückzahlung erfolgt in der Regel durch monatliche Rückbehalte auf
@@ -120,6 +122,7 @@ für Personal und Organisation.
 2 Das Gesuch muss begründet sein und alle für die Beschlussfassung
 notwendigen Belege enthalten: die zu deckende Ausgabe, den Betrag des
 gewünschten Darlehens, allfällige Sicherheiten.
+
 Art. 11
 b) Prüfung und Stellungnahme
 1 Für die Prüfung der Anträge kann der Vorstand eine spezialisierte
