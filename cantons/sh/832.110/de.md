@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "832.110"
 title: "Dekret über den Vollzug des Krankenversicherungsgesetzes"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/71622/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/71625/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14173"
 format: "pdf"
 ---
@@ -141,8 +141,9 @@ Richtprämien massgebend. 7)
 Anrechenbares Einkommen
 1 Als anrechenbares Einkommen gilt das Reineinkommen nach kantonalem Steuerrecht, korrigiert um die nachfolgenden Elemente:
 
-a) Grund-Abzug Fr. 7’500.-- bei gemeinsam besteuerten Ehepaaren bzw. Fr. 6'000.-- bei den übrigen Haushalten;
-b) Kinderabzug Fr. 4'800.-- pro Kind bis zum vollendeten 20. Altersjahr, das mit den Eltern einen gemeinschaftlichen Anspruch hat;
+a) Grund-Abzug Fr. 11'000.- bei Haushalten mit Kindern bis zum vollendeten 20. Altersjahr, die mit den Eltern einen gemeinschaftlichen
+Anspruch haben, bzw. Fr. 7'500.- bei den übrigen Haushalten; 11)
+b) Kinderabzug Fr. 4'000.-- pro Kind bis zum vollendeten 20. Altersjahr, das mit den Eltern einen gemeinschaftlichen Anspruch hat; 11)
 c) Entlastungsabzug gemäss Art. 37 Abs. 1 Bst. d des kantonalen Steuergesetzes 4) (einheitliche Anwendung der Ansätze gemäss Ziffer 1 auch
 für Nicht-Rentner);
 d) Zuschlag von 10 % des nach kantonalem Recht steuerpflichtigen Vermögens;
@@ -313,3 +314,5 @@ Amtsblatt 1996, S. 797
 (Amtsblatt 2004, S. 707, S. 1263).
 10) Fassung gemäss D vom 20. März 2006, in Kraft getreten am 1. Juli 2006
 (Amtsblatt 2006, S. 849).
+11) Fassung gemäss D vom 27. November 2006, in Kraft getreten am 1. Januar
+2007 (Amtsblatt 2006, S. 1643).
