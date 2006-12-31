@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.015"
 title: "Ausführungsbestimmungen zum Steuergesetz für den Kanton Graubünden"
 lang: "rm"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/43087/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/43092/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8081"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ Adattaziun a la lescha d'armonisaziun da taglia (LATD) 6
 
 1.
 
-... 7
+…7
 
 Art.
 
@@ -35,7 +35,7 @@ Art.
 
 2.
 
-... 10
+… 10
 
 Art.
 
@@ -67,19 +67,15 @@ Art.
 
 3.
 Art.
-
 4.
 Art.
-
 5.
 Art.
 
-... 18
+… 18
 10 19
-
-... 20
+… 20
 10a 21
-
 DISPOSIZIUNS PENALAS 22
 10b 23
 
@@ -91,14 +87,12 @@ l'armonisaziun da la taglia directa dals chantuns e da las vischnancas 25 .
 2 Las multas tenor l'artitgel 178 da la lescha na pon betg pli vegnir incassadas e na pon betg pli vegnir pretendidas da las
 
 autoritads tras scuntraziun 26 .
-3 Inscripziuns correspundentas en il register da scussiun vegnan annulladas sin proposta da la persuna pertutgada 27 .
+3 Inscripziuns correspundentas en il register da scussiun vegnan annulladas sin proposta da la persuna pertutgada27 .
 
 II.
-
-Tgira genituriala communabla (art. 10 al. 6 LT)
-
 Art.
 
+Tgira genituriala communabla (art. 10 al. 6 LT)
 11
 
 Tgira genituriala communabla: pajataglias imponids separadamain
@@ -111,18 +105,20 @@ uffants tenor l'artitgel 38 litera d da la lescha.
 
 da la deducziun per uffants tenor l'artitgel 38 litera d da la lescha.
 III.
-Art.
 
 Deducziun per sututilisaziun (art. 22 al. 2 LT)
+
+Art.
+
 12
 
 Noziun
 
-1 Il fit per l'atgna utilisaziun d'ina immobiglia evidentamain sututilisada vegn reducì proporziunalmain.
+1 Il fit per l'atgna utilisaziun d'ina immobiglia evidentamain sut utilisada vegn reducì proporziunalmain.
 2 La deducziun per sututilisaziun po vegnir concedida mo per l'immobiglia abitada permanentamain dal pajataglia a ses
 
 lieu da domicil.
-3 Ina immobiglia è mo alura evidentamain sututilisada, sch'ina u pliras stanzas na vegnan utilisadas durant l'entir onn ni
+3 Ina immobiglia è mo alura evidentamain sut utilisada, sch'ina u pliras stanzas na vegnan utilisadas durant l'entir onn ni
 
 sco stanzas da durmir, da lavur, da zambregiar, ni sco stanzas da visitas u en in'autra moda.
 4 Cun la deducziun per sututilisaziun vegni tegnì quint sulettamain d'ina sututilisaziun spaziala, betg dentant d'ina
@@ -184,12 +180,14 @@ Chargia da cumprova
 
 sututilisaziun betg vegnir concedida.
 IV.
-17 28
+Art.
 
 Custs per realisar il gudogn: indemnisaziuns da sesidas (art. 31 al. 2 LT)
+17 28
+
 Daners da sesidas
 
-Per activitads accessorias en favur da la publicitad vala a partir da la perioda fiscala 2006 la suandanta regulaziun:
+Per activitads accessoricas en favur da la publicitad vala a partir da la perioda fiscala 2006 la suandanta regulaziun:
 a)
 
 Daners da sesidas ed entradas sumegliantas da totalmain 700 francs per onn chalendar èn libers da taglia.
@@ -240,7 +238,7 @@ Administraziun d'immobiglias (art. 35 al. 2 LT)
 
 Deducziun pauschala
 
-Per deducir ils custs d'administraziun e da mantegniment d'immobliglias privatas surbajegiadas munta la deducziun
+Per deducir ils custs d'administraziun e da mantegniment d'immobiglias privatas surbajegiadas munta la deducziun
 pauschala
 a)
 
@@ -301,7 +299,6 @@ Activitad da gudogn independenta
 1 En cas d'ina obligaziun da pajar taglia durant l'entir onn sto vegnir consultà, per fixar la tariffa, il resultat da la bilantscha
 
 senza conversiun. En cas d'ina obligaziun da pajar taglia durant ina part da l'onn ed en cas d'in onn da gestiun durant
-
 ina part da l'onn vegnan ils gudogns regulars convertids, per fixar la tariffa, sin dudesch mais; la conversiun succeda a
 basa da la durada da l'obligaziun da pajar taglia. Ma sche la durada da l'onn da gestiun durant ina part da l'onn surpassa
 quella da l'obligaziun da pajar taglia durant ina part da l'onn, pon ils gudogns regulars vegnir convertids, per fixar la
@@ -318,7 +315,7 @@ Art.
 Il mument da la bilantscha na dastga betg vegnir spustà en emprima lingia per motivs fiscals.
 IX.
 
-Taglias a la funtauna (art. 98 – 105e LT) 33
+Taglias a la funtauna (art. 98 – 105e LT) 33)
 
 1.
 
@@ -400,8 +397,8 @@ Tariffa per in gudogn accessori
 a)
 
 per activitads en uffizi accessori, sch'il temp da lavur per emna munta a damain che 15 uras e las entradas bruttas
-
 per mais a damain che 2 000 francs per l'activitad respectiva;
+
 b)
 
 per prestaziuns che l'assicurader na paja betg a norma dal gudogn assicurà u che entran sper eventualas entradas
@@ -493,13 +490,12 @@ Art.
 
 Rentas
 
-1 Sch'i n'exista betg ina regulaziun divergenta sin basa d'in contract internaziunal, èn – tenor l'artitgel 103 LT – las rentas
+1 Sch'i n'exista betg ina regulaziun divergenta sin basa d'in contract internaziunal, èn - tenor l'artitgel 103 LT - las rentas
 
 suttamessas a la taglia a la funtauna.
 2 Sche la taglia a la funtauna na vegn betg incassada, perquai che la taxaziun è chaussa da l'auter stadi contrahent, ha il
 
 debitur da la prestaziun imponibla da laschar confermar en scrit il domicil a l'exteriur dal retschavider e da controllar quel
-
 periodicamain.
 Art.
 
@@ -514,6 +510,7 @@ l'assegn, la bunificaziun u la scuntrada da la prestaziun imponibla.
 2 La taglia a la funtauna incassada vegn restituida da l'administraziun chantunala da taglia, sch'il retschavider da la
 
 prestaziun da chapital:
+
 a)
 
 fa ina dumonda correspundenta entaifer trais onns dapi sia scadenza e
@@ -612,7 +609,6 @@ Art.
 
 Sch'il pajataglia u il debitur da la prestaziun imponibla na van betg d'accord cun la deducziun fiscala, pon els pretender
 da l'administraziun chantunala da taglia fin la fin da matg da l'onn chalendar successiv a la scadenza da la prestaziun ina
-
 disposiziun davart l'inventari e la dimensiun da l'obligaziun da pajar taglia. Dal rest vegn applitgà l'artitgel 133 LT.
 Art.
 
@@ -627,9 +623,10 @@ el obligà ad in pajament supplementar cumprais il tschains. Il regress dal debi
 
 deducziun fiscala avess stuì succeder. La procedura vegn fatga da l'administraziun chantunala da taglia. Dal rest èn ils
 artitgels 145 - 147 LT applitgabels confurm al senn.
+
 3 Sch'il debitur da la prestaziun imponibla ha fatg ina deducziun fiscala memia auta, sto el pajar enavos la differenza al
 
-pajataglia. Sch'el ha gia fatg giu quint cun l'instanza d'incassament cumpententa, po quella restituir la differenza
+pajataglia. Sch'el ha gia fatg giu quint cun l'instanza d'incassament cumpetenta, po quella restituir la differenza
 directamain al pajataglia.
 4 Dal rest sa drizza l'obligaziun da restituziun tenor l'artitgel 157 LT.
 
@@ -664,7 +661,7 @@ las vischnancas.
 X.
 Art.
 
-Termins da pajament (art. 153 LT) 34
+Termins da pajament (art. 153 LT) 34)
 48
 
 Prelevaziun da taglia
@@ -690,7 +687,7 @@ Premissas
 
 1 Per retschaviders da rentas en il senn da l'artitgel 3 da la lescha davart prestaziuns supplementaras chantunalas tar
 
-l'assicuranza da vegls, survivents ed invalids 37) cun prestaziuns supplementaras mensilas sco er per retschaviders da
+l'assicuranza da vegls, survivents ed invalids 37 ) cun prestaziuns supplementaras mensilas sco er per retschaviders da
 prestaziuns da sustegniment mensilas en il senn da l'artitgel 1 da la lescha chantunala davart il sustegn da basegnus 38
 po vegnir concedida – sin dumonda – ina taxaziun nulla, sche la facultad decisiva importa damain che 25 000 francs
 (persunas che vivan sulettas) respectivamain 40 000 francs (conjugals).
@@ -701,7 +698,7 @@ valur commerziala tenor l'ultima stimaziun uffiziala.
 
 XII.
 
-Indemnisaziun da las vischnancas (art. 169 - 171 LT) 39
+Indemnisaziun da las vischnancas (art. 169 - 171 LT) 39)
 
 Art.
 
@@ -711,11 +708,10 @@ Controlla d'entrada
 
 1 Sche l'archivaziun electronica vegn prescritta, succeda la controlla d'entrada ensemen cun l'archivaziun.
 
+40 La vischnanca survegn per la controlla d'entrada ina indemnisaziun da 7 francs per cas al register, almain dentant
+1 000 francs.
 2
 
-40 La vischnanca survegn per la controlla d'entrada ina indemnisaziun da 7 francs per cas al register, almain dentant
-
-1 000 francs.
 3 Per l'archivaziun electronica survegn la vischnanca supplementarmain 2 francs per cas al register.
 
 Art.
@@ -728,10 +724,11 @@ Registrar preliminarmain
 
 taglia che entran. Vischnancas che na taxeschan betg er pon surprender la registraziun preliminara, sch'ellas èn
 colliadas cun il sistem electronic da taxaziun (EVA).
+
 2 Per la registraziun manuala survegn la vischnanca 7 francs per cas. L'indemnisaziun na vegn betg pajada
 
 supplementarmain a l'indemnisaziun da taxaziun.
-3 La registraziun preliminara cun agid d'in barcode u scanner na vegn betg indemnisada.
+3 La registraziun preliminara cun agid d'in bar code u scanner na vegn betg indemnisada.
 
 Art.
 
@@ -805,7 +802,7 @@ pretendidas indemnisaziuns da las vischnancas.
 
 XIII.
 
-Reservas per procurar lavur (art. 45 e 46 OECGtLT) 42
+Reservas per procurar lavur (art. 45 e 46 OECGtLT) 42)
 
 Art.
 
@@ -822,11 +819,10 @@ Art.
 Cumpetenza da la regenza
 
 La regenza è cumpetenta per
-
 a)
 
 posiziuns sin fundament da l'artitgel 8 alinea 1 sco er da l'artitgel 12 alinea 1 da la lescha federala davart la
-consituziun da reservas da crisas che benefizieschan da facilitaziuns fiscalas (LCRC) 43 ,
+constituziun da reservas da crisas che benefizieschan da facilitaziuns fiscalas (LCRC) 43 ,
 
 b)
 
@@ -841,9 +837,10 @@ Cumpetenza dal departament da l'intern
 
 Il departement da l'intern e da l'economia publica è cumpetent per l'acceptaziun da dumondas da las interpresas a la
 confederaziun da dar liber la facultad da las reservas existenta a basa da l'artitgel 9 alinea 1 LCRC 44 .
+
 XIV.
 
-Fixaziun pauschala da taglia 45
+Fixaziun pauschala da taglia 45)
 
 Art.
 
@@ -862,15 +859,16 @@ Restituziun
 Ils imports imputabels vegnan pajads en daner blut al petent. Sche relaziuns spezialas giustifitgeschan quai, è l'autoritad
 cumpetenta autorisada da scuntrar l'import cun la taglia chantunala u communala currenta u scadida pli baud.
 Art.
+1
 
 60
 
 Grevezza dal chantun e da las vischnancas
 
-1 L'import parzial da la fixaziun pauschala da taglia che tenor l'artitgel 20 dal conclus dal cussegl federal 46 na duai betg
+46 L'import parzial da la fixaziun pauschala da taglia che – tenor l'artitgel 20 dal conclus dal cussegl federal 47 – na
 
-vegnir mess a quint a la confederaziun vegn repartì en parts egualas tranter il chantun e la vischnanca da domicil dal
-petent. Il departament da finanzas e militar dastga ordinar ina repartiziun divergenta en il cas singul.
+duai betg vegnir mess a quint a la confederaziun vegn repartì en parts egualas tranter il chantun e tranter la vischnanca
+da domicil dal petent. Il departament da finanzas e vischnancas dastga ordinar ina repartiziun divergenta en il cas singul.
 2 Las vischnancas han d'assegnar las parts da la restituziun che van sin lur donn e cust aifer il termin d'in mais dapi la
 
 facturaziun a l'administraziun da finanzas dal chantun Grischun. En cas da negligientscha è il departament da finanzas
@@ -886,10 +884,10 @@ Organisaziun e procedura
 taglia anticipada per persunas natiralas, revisurat da taglia per persunas giuridicas).
 2 Dal rest èn applitgablas confurm al senn per l'organisaziun e la procedura las disposiziuns da l'ordinaziun executiva dal
 
-cussegl grond dals 30 da mars 1999 tar la lescha federala davart la taglia anticipada 47 .
+cussegl grond dals 30 da mars 1999 tar la lescha federala davart la taglia anticipada 48 .
 XV.
 
-Restituziun e scuntrada da la retenziun supplementara da taglia USA 48
+Restituziun e scuntrada da la retenziun supplementara da taglia USA 49)
 
 Art.
 
@@ -907,7 +905,7 @@ Restituziun u scuntrada
 
 La retenziun supplementara da taglia USA vegn restituida a las persunas cun dretg ubain en daner blut ubain scuntrada
 a norma da l'artitgel 7 da l'ordinaziun executiva dal cussegl grond dals 30 da mars 1999 tar la lescha federala davart la
-taglia anticipada 49 cun la taglia chantunala u communala debitada.
+taglia anticipada 50 cun la taglia chantunala u communala debitada.
 Art.
 
 64
@@ -923,10 +921,10 @@ Art.
 Organisaziun
 
 Per l'organisaziun e la procedura vegnan dal rest applitgadas analogamain las disposiziuns da l'ordinaziun executiva dal
-cussegl grond dals 30 da mars 1999 tar la lescha federala davart la taglia anticipada 50 .
+cussegl grond dals 30 da mars 1999 tar la lescha federala davart la taglia anticipada 51 .
 XVI.
 
-Disposiziuns finalas 51
+Disposiziuns finalas 52)
 
 Art.
 
@@ -935,44 +933,43 @@ Art.
 Aboliziun dal dretg vertent
 
 Cun l'entrada en vigur da questas disposiziuns executivas vegnan abolidas:
-
 a)
 
-l'ordinaziun davart la deducziun da sututilisaziun dals 22 d'october 1996 52 ;
+l'ordinaziun davart la deducziun da sututilisaziun dals 22 d'october 1996 53 ;
 
 b)
 
-il conclus da la regenza concernent daners da sesida e sumegliantas entradas dals 3 da settember 1996 53 ;
+il conclus da la regenza concernent daners da sesida e sumegliantas entradas dals 3 da settember 1996 54 ;
 
 c)
 
-l'ordinaziun davart las reservas per custs futurs da perscrutaziun e da svilup dals 12 da november 1996 54 ;
+l'ordinaziun davart las reservas per custs futurs da perscrutaziun e da svilup dals 12 da november 1996 55 ;
 
 d)
 
 il conclus da la regenza concernent ina pauschala per ils custs d'administraziun e da mantegniment dals bains
-immobigliars surbajegiads dals 22 d'october 1996 55 ;
+immobigliars surbajegiads dals 22 d'october 1996 56 ;
 
 e)
 
-l'ordinaziun executiva davart la taglia a la funtauna dals 3 da december 1996 56 ;
+l'ordinaziun executiva davart la taglia a la funtauna dals 3 da december 1996 57 ;
 
 f)
 
-il conclus da la regenza concernent ils termins da pajament dals 2 da december 1997 57 ;
+il conclus da la regenza concernent ils termins da pajament dals 2 da december 1997 58 ;
 
 g)
 
-las disposiziuns executivas davart la furmaziun da reservas per procurar lavur ch'èn favurisadas fiscalmain 58 ;
+las disposiziuns executivas davart la furmaziun da reservas per procurar lavur ch'èn favurisadas fiscalmain 59 ;
 
 h)
 
-l'ordinaziun executiva da la fixaziun pauschala da taglia dals 4 da mars 1968 59 ;
+l'ordinaziun executiva da la fixaziun pauschala da taglia dals 4 da mars 1968 60 ;
 
 i)
 
 l'ordinaziun davart la restituziun e scuntrada da la retenziun supplementara da taglia USA dals 15 da december
-1952 60 .
+1952 61 .
 
 Art.
 
@@ -983,7 +980,7 @@ Entrada en vigur
 1 Questas disposiziuns executivas entran en vigur cun resalva da l'alinea 2 retroactivamain sin il 1. da schaner 2001.
 2 Ils artitgels 3 fin 9 entran en vigur cun la lescha federala davart la coordinaziun e la simplificaziun da la procedura da
 
-taxaziun da las taglias directas en las relaziuns interchantunalas 61 .
+taxaziun da las taglias directas en las relaziuns interchantunalas 62 .
 annotaziun finala
 1
 
@@ -1168,19 +1165,19 @@ numeraziun tenor CR dals 6 da december 2004; entrà en vigur il 1. da schaner 20
 
 46
 
-CS 672.201
+versiun tenor l'agiunta 2 OORA; CUL 2006, FUC 4299; entrà en vigur il 1. da schaner 2007
 
 47
 
-DG 720.430
+CS 672.201
 
 48
 
-numeraziun tenor CR dals 6 da december 2004; entrà en vigur il 1. da schaner 2005
+DG 720.430
 
 49
 
-DG 720.430
+numeraziun tenor CR dals 6 da december 2004; entrà en vigur il 1. da schaner 2005
 
 50
 
@@ -1188,44 +1185,49 @@ DG 720.430
 
 51
 
-numeraziun tenor CR dals 6 da december 2004; entrà en vigur il 1. da schaner 2005
+DG 720.430
 
 52
 
-CUL 1996, 3738
+numeraziun tenor CR dals 6 da december 2004; entrà en vigur il 1. da schaner 2005
 
 53
 
-CR protocol nr. 2016
+CUL 1996, 3738
 
 54
 
-CUL 1996, 3746
+CR protocol nr. 2016
 
 55
 
-CR protocol nr. 2340
+CUL 1996, 3746
 
 56
 
-CUL 1996, 3756
+CR protocol nr. 2340
 
 57
 
-CR protocol nr. 2380
+CUL 1996, 3756
 
 58
 
-CUL 1988, 2091
+CR protocol nr. 2380
 
 59
 
-CUL 1968, 33, CUL 1975, 927 e CUL 1989, 2120
+CUL 1988, 2091
 
 60
 
-vDG 1229
+CUL 1968, 33, CUL 1975, 927 e CUL 1989, 2120
 
 61
 
-Entra en vigur suenter la scadenza dal termin da referendum (7 d'avrigl 2001) retroactivamain sin il 1. da schaner 2001.
+vDG 1229
+
+62
+
+Entra en vigur suenter la scadenza dal termin da referendum (7 d'avrigl 2001) retroactivamain sin il 1. da schaner
+2001.
