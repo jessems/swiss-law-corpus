@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.1"
 title: "Gesetz über die Gerichtsbehörden"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/97249/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/97251/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19125"
 format: "pdf"
 ---
@@ -15,15 +15,16 @@ format: "pdf"
 Gesetz
 über die Gerichtsbehörden
 vom 27. Juni 2000
+______________________________________________________________
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 122, Absatz 2 und 123, Absatz 2 der Bundesverfassung;
 eingesehen die Artikel 31, Absatz 1, Ziffer 1 und 42, Absatz 1 und 60 und
 folgende der Kantonsverfassung;
 auf Vorschlag des Staatsrates,
-verordnet :
+verordnet:
 
-1. Kapitel : Gerichtsbehörden
+1. Kapitel: Gerichtsbehörden
 Art. 1
 Zivilgerichtsbarkeit
 1
@@ -64,8 +65,14 @@ Gleichstellung von Mann und Frau
 Jede im vorliegenden Gesetz benutzte Bezeichnung einer Person, eines Status,
 einer Funktion oder eines Berufes wird für Frau und Mann im gleichen Sinne
 verwendet.
+Art. 4bis1 Rechtsanwendung
+1
+Die Gerichtsbehörden wenden das massgebende Recht von Amtes wegen an.
+2
+Sie können die Mitwirkung der Parteien verlangen, um das ausländische
+Recht zu ermitteln.
 
-2. Kapitel : Gerichte
+2. Kapitel: Gerichte
 Art. 5
 Gemeinderichter
 1
@@ -106,13 +113,13 @@ Art. 7
 Gerichte und Bezirksrichter
 1
 Die Zahl der Bezirksgerichte wird auf neun festgesetzt. Es gibt in jedem
-Gericht einen oder mehrere Bezirksrichter. Der Grosse Rat setzt auf Vorschlag des Staatsrates und auf Antrag des Kantonsgerichtes die Zahl der Bezirksrichter fest.
+
+173.1
+-3Gericht einen oder mehrere Bezirksrichter. Der Grosse Rat setzt auf Vorschlag des Staatsrates und auf Antrag des Kantonsgerichtes die Zahl der Bezirksrichter fest.
 2
 Der Sitz der Bezirksgerichte wird wie folgt bestimmt:
 a) Brig für die Bezirke Goms, Östlich-Raron und Brig;
-
-173.1
--3b) Visp für den Bezirk Visp;
+b) Visp für den Bezirk Visp;
 c) Leuk-Stadt für die Bezirke Leuk und Westlich-Raron;
 d) Siders für den Bezirk Siders;
 e) Sitten für die Bezirke Ering und Gundis;
@@ -138,7 +145,7 @@ dem Verordnungsweg; namentlich zum Zweck der Arbeitsorganisation oder
 der Berücksichtigung der Amtssprachen kann es einen oder mehrere Bezirksrichter an mehrere Gerichte desselben Kreises oder auch ausserhalb desselben
 zuweisen.
 6
-Bei momentaner Arbeitsüberlastung einer Gerichtsbehörde kann der Präsident des Kantonsgerichtes :
+Bei momentaner Arbeitsüberlastung einer Gerichtsbehörde kann der Präsident des Kantonsgerichtes:
 a) Fälle aus einem Gericht einem an einem anderen Gericht tätigen Bezirksrichter überweisen;
 b) die Untersuchung von Straffällen an einen der Bezirksrichter eines Gerichtes, an welchem mehrere Richter tätig sind, übertragen; in diesem Fall
 kann der beauftragte Richter in denselben Angelegenheiten jedoch nicht
@@ -152,14 +159,15 @@ vom Kantonsgericht für die Legislaturperiode ernannt und vereidigt.
 Jeder Bezirksrichter hat einen oder mehrere Gerichtsschreiber. Der, oder wo
 mehrere sind, wirkt einer von ihnen auch als Schreiber des Kreisgerichtes,
 wenn dieses vom Bezirksrichter, den er verbeiständet, oder von dessen Stellvertreter präsidiert wird.
-3
+
+173.1
+-43
+
 Das Kreisgericht oder der Bezirksrichter kann gültig ohne Beizug eines Gerichtsschreibers tagen; diesfalls wird das Urteil vom Gerichtsschreiber nicht
 unterzeichnet.
 4
 Der Gerichtsschreiber kann den Bezirksrichter, den er verbeiständet, ersetzen. Ein Reglement des Kantonsgerichtes regelt die Anwendungsfälle und das
-
-173.1
--4Verfahren. Der Gerichtsschreiber, der den Richter ersetzt, hat die Streitsache
+Verfahren. Der Gerichtsschreiber, der den Richter ersetzt, hat die Streitsache
 in jedem Fall zu Ende zu führen.
 5
 Wenn der oder die Gerichtsschreiber eines Bezirksrichters verhindert oder
@@ -174,7 +182,7 @@ Kantonsgericht zu erlassenden Reglement verwendet werden.
 Art. 9
 Kreisgerichte
 1
-Für die Strafgerichtsbarkeit bestehen drei Kreisgerichte :
+Für die Strafgerichtsbarkeit bestehen drei Kreisgerichte:
 a) der Gerichtshof des ersten Kreises für die Bezirke des Oberwallis: Goms,
 Östlich- und Westlich-Raron, Brig, Visp und Leuk;
 b) der Gerichtshof des zweiten Kreises für die Bezirke des Mittelwallis: Siders, Sitten, Ering und Gundis;
@@ -201,21 +209,20 @@ Der kantonale Untersuchungsrichter wird für die Dauer der Legislaturperiode
 vom Grossen Rat gewählt und vereidigt.
 4
 Die Untersuchungsrichter werden vom Kantonsgericht ernannt und vereidigt.
-Art. 11
+
+173.1
+-5Art. 11
 Kantonaler Untersuchungsrichter und Aufgabenbereich
 1
 Es besteht für das gesamte Kantonsgebiet ein zentrales Amt des kantonalen
 Untersuchungsrichters, welches aus einem kantonalen Untersuchungsrichter
 und zwei Untersuchungsrichtern zusammengesetzt ist; die beiden Amtssprachen sind vertreten.
-
-173.1
--52
-
+2
 Der kantonale Untersuchungsrichter oder, auf Delegation hin, ein anderer
-Richter des zentralen Amtes übt folgende Aufgaben aus :
+Richter des zentralen Amtes übt folgende Aufgaben aus:
 a) Er untersucht Fälle von schwerer Wirtschafts- und Drogenkriminalität sowie des organisierten Verbrechens;
 b) Er behandelt Zuständigkeitsfragen der Strafgerichtsbarkeit im interkantonalen Bereich;
-c) Im Bereich der Rechtshilfe :
+c) Im Bereich der Rechtshilfe:
 – Er erhält und vollzieht oder lässt Rechtshilfehandlungen im interkantonalen und internationalen Bereich vollziehen;
 – Er ist zuständig beim Bundesamt für Polizeiwesen internationale
 Rechtshilfegesuche zu stellen, insbesondere die Auslieferung;
@@ -224,7 +231,7 @@ Rechtshilfegesuche zu stellen, insbesondere die Auslieferung;
 d) Er ist die zuständige Behörde im Sinne von Artikel 23 des Bundesgesetzes
 betreffend die Bekämpfung der Geldwäscherei im finanziellen Sektor;
 3
-Der kantonale Untersuchungsrichter ist im Übrigen zuständig :
+Der kantonale Untersuchungsrichter ist im Übrigen zuständig:
 a) für die Überwachung des guten Ganges der regionalen Ämter und eine
 gleichmässige Verteilung der Arbeitslast; er überwacht und leitet nötigenfalls die von den Untersuchungsrichtern untersuchten Verfahren, indem er
 sich namentlich über die Einhaltung des Beschleunigungsgrundsatzes vergewissert; zu diesem Zweck ist er ermächtigt, Weisungen zu erteilen;
@@ -234,11 +241,24 @@ c) bei Vernehmlassungsverfahren Stellung zu nehmen;
 d) einen Untersuchungsrichter mit der Untersuchung eines Falles zu befassen;
 e) einem Untersuchungsrichter einen Fall zu entziehen, um diesen selber zu
 untersuchen oder einen anderen Richter desselben Amtes oder eines anderen Amtes zu beauftragen.
-Art. 12
+Art. 11bis2 Straf- und Massnahmenvollzugsrichter
+1
+Es besteht für das Oberwallis und das Unterwallis je ein Straf- und Massnahmenvollzugsrichteramt, welches einem Bezirksgericht oder einem Untersuchungsrichteramt angegliedert ist. Das Kantonsgericht bestimmt die interne
+Organisation in einem Reglement; vorübergehend kann dies durch eine Weisung erfolgen.
+2
+Die unter den erstinstanzlichen Richtern und Gerichtsschreibern bestimmten
+Straf- und Massnahmenvollzugsrichter werden vom Kantonsgericht für die
+Dauer der Legislaturperiode ernannt und vereidigt .
+3
+Die Aufgaben des Straf- und Massnahmenvollzugsrichters werden durch das
+Einführungsgesetz zum Schweizerischen Strafgesetzbuch festgesetzt.
+Art. 123
 Jugendgericht
 1
 Die Jugendgerichtsbarkeit setzt sich aus zwei Richtern zusammen, einen für
-das Oberwallis und einen für das Unterwallis; ferner aus zwei Stellvertretern
+
+173.1
+-6das Oberwallis und einen für das Unterwallis; ferner aus zwei Stellvertretern
 und aus 13 Beisitzern.
 2
 Der Grosse Rat kann mittels Beschluss die Anzahl der Jugendrichter oder der
@@ -251,21 +271,16 @@ Das Kantonsgericht übt die Aufsicht über die Jugendgerichtsbarkeit aus,
 bestimmt seinen Verwaltungssitz und ernennt seinen Obmann.
 5
 Die Gründe und das Verfahren des Ausstandes eines Jugendrichters oder
-eines Beisitzers entsprechen denjenigen der Artikel 33 bis 36 der Strafprozessordnung. Allerdings hat der Jugendrichter, der im Verlaufe der Untersuchung die Inhaftierung angeordnet hat, auf Gesuch hin, beim Urteil in den
-Ausstand zu treten. Bei Verhinderung, Ausstand oder Überlastung ersetzen
-die Stellvertreter den Jugendrichter. Das Kantonsgericht entscheidet, ob die
-letztgenannte Bedingung erfüllt ist und bestimmt in einem Reglement die
-Aufgaben der Richter-Stellvertreter.
-
-173.1
--6Art. 13
+eines Beisitzers entsprechen denjenigen der Artikel 33 bis 36 und 156bis der
+Strafprozessordnung.
+Art. 13
 Kantonsgericht
 1
 Das Kantonsgericht besteht aus zehn Richtern und zehn Stellvertretern. Der
 Grosse Rat kann auf dem Beschlussweg die Zahl der Richter und jene der
 Stellvertreter auf höchstens 13 erhöhen, wenn es sich als notwendig erweist.
 Drei Richter und drei Stellvertreter müssen deutscher Muttersprache sein.
-Wird die Zahl der Kantonsrichter auf 13 erhöht, müssen mindestens vier deutscher Muttersprache sein.
+Wird die Zahl der Kantonsrichter auf 13 erhöht, müssen mindes tens vier deutscher Muttersprache sein.
 2
 Die Mitglieder des Kantonsgerichtes werden vom Grossen Rat für die Legislaturperiode gewählt und vereidigt.
 3
@@ -285,9 +300,12 @@ Zur Ausübung der Rechtspflege besteht das Kantonsgericht entweder aus
 fünf oder aus drei Richtern.
 Ein Gerichtshof des Kantonsgerichtes bildet das Versicherungsgericht, welches über Beschwerden im Bereich der Sozialversicherungen entscheidet. Ein
 vom Grossen Rat genehmigtes Reglement des Kantonsgerichtes regelt das
-Verfahren in Ergänzung der durch das Bundesrecht vorgesehenen Bestimmungen.
+Verfahren in Ergänzung der durch das Bundesrecht vorgesehenen Bestimmun-
+
+173.1
+-7gen.
 6
-Ein Gerichtshof kann ohne Verhandlung und auf dem Zirkulationsweg entscheiden :
+Ein Gerichtshof kann ohne Verhandlung und auf dem Zirkulationsweg entscheiden:
 a) auf eine offensichtlich unzulässige Klage oder Beschwerde nicht einzutreten;
 b) eine offensichtlich unbegründete Klage oder Beschwerde abzuweisen;
 c) eine offensichtlich begründete Klage oder Beschwerde gutzuheissen.
@@ -295,10 +313,7 @@ c) eine offensichtlich begründete Klage oder Beschwerde gutzuheissen.
 Das Kantonsgericht entscheidet über die Zuweisung der Fälle an jeden Gerichtshof. Die gesetzlichen Bestimmungen, welche Abteilungen und Kammern einsetzen, bleiben vorbehalten.
 Wenn ein Gerichtshof des Gerichtes von der durch einen anderen Gerichtshof
 oder das Gericht in Plenarsitzung gefolgten Rechtsprechung abweichen will,
-kann er dies nur mit der Zustimmung des anderen Gerichtshofes oder des Ge-
-
-173.1
--7richtes tun. Dieser Entscheid wird ohne Verhandlungen und unter Ausschluss
+kann er dies nur mit der Zustimmung des anderen Gerichtshofes oder des Gerichtes tun. Dieser Entscheid wird ohne Verhandlungen und unter Ausschluss
 der Öffentlichkeit getroffen; er bindet den Gerichtshof, welcher über den Fall
 zu entscheiden hat.
 Art. 14
@@ -332,7 +347,10 @@ die in der Zuständigkeit der regionalen Untersuchungsrichterämter liegen.
 6
 Der Grosse Rat kann mittels Beschluss und wenn es unumgänglich erscheint,
 die Anzahl der Vertreter der Staatsanwaltschaft ändern.
-7
+
+173.1
+-87
+
 Wenn alle Vertreter der Staatsanwaltschaft im Ausstand, verhindert oder
 zeitweise überlastet sind, bezeichnet der Staatsrat einen ausserordentlichen
 Staatsanwalt.
@@ -349,13 +367,10 @@ Der Generalstaatsanwalt organisiert und leitet die Tätigkeit der Staatsanwaltsc
 Er wacht über den guten Gang der regionalen Ämter der Staatsanwaltschaft
 und leitet nötigenfalls die ihnen anvertrauten Verfahren, indem er namentlich
 auf die Einhaltung des Beschleunigungsgrundsatzes achtet.
-
-173.1
--83
-
+3
 Er kontrolliert die laufenden Verfahren und sorgt für eine gerechte Arbeitsverteilung zwischen den Vertretern der Staatsanwaltschaft.
 4
-Er ist zuständig für :
+Er ist zuständig für:
 a) die Erhaltung einer einheitlichen Staatsanwaltschaft;
 b) die Instruktion und den Erlass von Weisungen für die Staatsanwälte in
 jenen Bereichen, die die Staatsanwaltschaft berühren;
@@ -363,7 +378,7 @@ c) die Stellungnahme in Vernehmlassungsverfahren;
 d) die Übertragung eines Falles an einen Staatsanwalt;
 e) den Entzug eines Falles bei einem Staatsanwalt, um diesen selber zu behandeln oder einem anderen Staatsanwalt zu übertragen.
 
-4. Kapitel : Bestimmungen über die Ausübung der Gerichtsämter
+4. Kapitel: Bestimmungen über die Ausübung der Gerichtsämter
 Art. 17
 Wählbarkeit
 1
@@ -388,25 +403,24 @@ Art. 20
 Vereidigung - Feierliches Versprechen
 1
 Die Gerichtsmagistraten und die Schreiber müssen schwören oder feierlich
-versprechen, ihr Amt nach bestem Gewissen auszuüben.
+
+173.1
+-9versprechen, ihr Amt nach bestem Gewissen auszuüben.
 2
 Der Magistrat oder Schreiber, der vereidigt werden will, leistet folgenden
 Eid : „Ich schwöre, das mir übertragene Amt nach bestem Gewissen auszuüben. Ich schwöre es beim Namen Gottes, so wie ich wünsche, dass er mir in
 meinem letzten Augenblick beistehe.“
 3
 Der Magistrat oder Schreiber, der das feierliche Versprechen abgeben will,
-verwendet folgenden Wortlaut : „Ich verspreche feierlich, die mir übertragenen Ämter nach bestem Gewissen auszuüben.“
+verwendet folgenden Wortlaut: „Ich verspreche feierlich, die mir übertragenen
+Ämter nach bestem Gewissen auszuüben.“
 Art. 21
 Aufsicht
 1
 Das Kantonsgericht übt die Aufsicht aus über die Bezirksrichter, die Untersuchungsrichter, die Jugendrichter, ihre Suppleanten, die Gerichtsschreiber
 und das Kanzleipersonal.
-
-173.1
--92
-
+2
 Es ist zuständig, disziplinarische Massnahmen auszusprechen.
-
 Art. 22
 Disziplinarverfahren
 1
@@ -430,11 +444,8 @@ Das Recht, eine Disziplinarklage einzureichen, verjährt innert Jahresfrist seit
 Kenntnis des Sachverhalts. In jedem Fall muss die Massnahme innert 5 Jahren
 seit der Dienstpflichtverletzung ausgesprochen werden.
 Art. 23
-
 Beendigung der richterlichen Tätigkeit
-
 1
-
 Die Richter, die Suppleanten und die Staatsanwälte können ihren Rücktritt
 jederzeit unter Einhaltung einer Kündigungsfrist von sechs Monaten bei der
 Wahl- oder Ernennungsbehörde einreichen; die Kündigungsfrist kann mit
@@ -443,11 +454,11 @@ Zustimmung der zuständigen Behörde verkürzt werden.
 Die Bestimmungen über das Dienstverhältnis der Beamten sind sinngemäss
 auf die Kündigung der Gerichtsschreiber anwendbar.
 Art. 24
-
 Leistungen der Gemeinden
-
 Der Staatsrat setzt die Leistungen fest, die von den Gemeinden, in denen Gerichtsbehörden und die Staatsanwaltschaft ihren Sitz haben, und allenfalls von
-den übrigen Gemeinden der betreffenden Bezirke zu erbringen sind.
+
+173.1
+- 10 den übrigen Gemeinden der betreffenden Bezirke zu erbringen sind.
 Art. 25
 Rechnungswesen
 1
@@ -458,10 +469,7 @@ zweiter Instanz.
 Das Rechnungswesen der Gerichtsschreibämter untersteht der Kontrolle des
 Finanzinspektorates, soweit es die Oberaufsicht des Grossen Rates verlangt.
 
-173.1
-- 10 -
-
-5. Kapitel: Verschiedene Bestimmungen, Schluss- und Übergangsbestimmungen
+5. Kapitel: Verschiedene Bestimmungen, Schluss- und Über gangsbestimmungen
 Art. 26
 Kanzleipersonal
 Das Kanzleipersonal der Gerichte wird vom Kantonsgericht ernannt; es untersteht dem Reglement betreffend das Dienstverhältnis der Staatsbeamten. Die
@@ -495,7 +503,10 @@ Reglemente des Kantonsgerichtes
 Das Kantonsgericht unterbreitet dem Grossen Rat ein Reglement zur Genehmigung, worin die Bestimmungen über seine interne Organisation, jene
 der Bezirksgerichte, der Untersuchungsrichterämter und des Jugendgerichtes
 enthalten sind.
-2
+
+173.1
+- 11 2
+
 Die vom Kantonsgericht unter Anwendung des vorliegenden Gesetzes erlassenen Reglemente werden dem Grossen Rat zusammen mit einer Botschaft,
 einem Bericht des Staatsrates und einer Vormeinung der Justizkommission
 zur Genehmigung unterbreitet.
@@ -504,11 +515,9 @@ Fristenlauf
 Hinsichtlich der gesetzlichen Fristen des kantonalen Rechts und der Kraft
 kantonalen Rechts von Behörden angesetzten Fristen wird der Samstag einem
 anerkannten Feiertag gleichgestellt, ebenso wie der 2. Januar, der Ostermontag, der Pfingstmontag und der 26. Dezember.
-
-173.1
-- 11 Art. 33
+Art. 33
 Aufhebungen
-Sämtliche mit dem vorliegenden Gesetz im Widerspruch stehenden Bestimmungen sind aufgehoben, namentlich :
+Sämtliche mit dem vorliegenden Gesetz im Widerspruch stehenden Bestimmungen sind aufgehoben, namentlich:
 a) das Gesetz über die Gerichtsbehörden vom 13. Mai 1960;
 b) das Gesetz widerrufend verschiedene besondere Prozessverfahren vom 22.
 November 1927;
@@ -524,7 +533,7 @@ g) das Dekret betreffend die Anwendung der Artikel 25 und 30bis des Bundesgesetz
 Art. 34
 Abänderung des geltenden Rechts
 1. Das Gesetz vom 28. Mai 1980 betreffend das Gehalt der Gerichtsbehörden
-wird wie folgt geändert :
+wird wie folgt geändert:
 Art. 2 Kantonsrichter und kantonaler Untersuchungsrichter
 1
 Das Jahresgehalt der Kantonsrichter beträgt Fr. 162'263.--.
@@ -541,7 +550,9 @@ Fr. 145'543.--.
 2
 Diese Richter erhalten als Repräsentationsentschädigung Fr. 1'000.-- im
 Jahr.
-Art. 6 Staatsanwaltschaft
+
+173.1
+- 12 Art. 6 Staatsanwaltschaft
 1
 Das Jahresgehalt des Generalstaatsanwaltes beträgt Fr. 151'116.--.
 2
@@ -550,16 +561,14 @@ Das Jahresgehalt der Staatsanwälte beträgt Fr. 145'543.--.
 Der Generalstaatsanwalt bezieht als Repräsentationsentschädigung
 Fr. 1'200.--, die Staatsanwälte Fr. 1'000.-- im Jahr.
 2. Das Gesetz über die Organisation der Räte und die Beziehungen zwischen
-den Gewalten vom 28. März 1996 wird wie folgt abgeändert :
-
-173.1
-- 12 Art. 129 Internes Reglement
+den Gewalten vom 28. März 1996 wird wie folgt abgeändert:
+Art. 129 Internes Reglement
 Das von einer Botschaft begleitete interne Organisationsreglement des
 Kantonsgerichts wird vom Grossen Rat mit einem Bericht des Staatsrates
 und der Vormeinung der Justizkommission zur Genehmigung unterbreitet.
 3. Das Beitrittsgesetz vom 11. November 1993 betreffend den Beitritt des
 Kantons Wallis zum Konkordat vom 5. November 1992 über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen wird wie folgt
-geändert :
+geändert:
 Art. 4
 Zuständige Gerichtsbehörde
 Aufgehoben.
@@ -576,6 +585,28 @@ Der Staatsrat ist mit dem Vollzug des vorliegenden Gesetzes beauftragt und
 bestimmt das Datum seines Inkrafttretens.
 So angenommen in zweiter Lesung im Grossen Rat zu Sitten, den 27. Juni
 2000.
-Der Präsident des Grossen Rates : Yves-Gérard Rebord
-Die Sekretäre : Hans-Peter Constantin, Madeleine Mayor
-Inkrafttreten am 1. Januar 2001.
+Der Präsident des Grossen Rates: Yves-Gérard Rebord
+Die Sekretäre: Hans-Peter Constantin, Madeleine Mayor
+Titel und Änderungen
+G über die Gerichtsbehörden vom 27. Juni 2000.
+1
+Änderung vom 11. Oktober 2006: n.: Art. 4bis
+2
+Änderung vom 14. September 2006: n.: Art. 11bis
+3
+Änderung vom 14. September 2006: n.W.: Art. 12
+a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+
+Publikation
+
+In Kraft
+
+GS/VS 2000, 43
+Abl. Nr. 43/2006
+Abl. Nr. 38/2006
+Abl. Nr. 38/2006
+
+1.1.2001
+1.1.2007
+1.1.2007
+1.1.2007
