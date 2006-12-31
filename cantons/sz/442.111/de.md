@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "442.111"
 title: "Vollzugsverordnung zur Strassenverordnung"
 lang: "de"
-version: "2005-11-29"
-source: "https://www.lexfind.ch/tolv/82245/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/82247/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16686"
 format: "pdf"
 ---
@@ -79,7 +79,7 @@ durch die Anfangs- und Endpunkte der Strecke rechtsverbindlich bestimmt.
 Der Regierungsrat kann nach Anhören des Strassenträgers von Amtes wegen
 oder auf Gesuch hin Änderungen des Netzes beschliessen. Änderungen treten
 jeweils auf den ersten Januar des folgenden Jahres in Kraft.
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 1
 
@@ -209,7 +209,7 @@ Koordinationsverfahren einzureichen, sobald das definitive Projekt feststeht.
 Das Amt für Raumplanung erteilt die Zustimmung nach § 14 der Strassenverordnung.
 3
 Das Koordinationsverfahren richtet sich im Übrigen nach §§ 40 ff. der Vollzugsverordnung zum Planungs- und Baugesetz.
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 3
 
@@ -335,7 +335,7 @@ untersagt.
 3
 Bei anderen Strassen entscheidet der Gemeinderat nach Anhören der Kantonspolizei. Die Anhörung kann schriftlich oder mündlich erfolgen.
 
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 5
 
@@ -465,7 +465,7 @@ Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 2
 
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 7
 
@@ -663,32 +663,13 @@ Gemeindegrenze Steinen
 
 Bezirksgrenze Einsiedeln
 Hauptstrasse Nr. 386
-(Unteriberg)
 
-Sihlbrücke Studen (exklusiv)
+Sihlbrücke Studen (inklusive)
 Weglosen
 
-61
+85
 4449
-
-12
-
-Bisisthalerstrasse
-
-Gemeinde Steinen
-Rossbergstrasse
-
-Gemeinde Sattel
-Steinerstrasse
-
-Gemeinde Unteriberg
-Studenstrasse
-Waagtalstrasse
-
-4510
-
-Gemeinde Morschach
-Morschacherstrasse
+4534
 
 Katastergrenze Bezirksstrasse
 
@@ -746,6 +727,26 @@ Gemeindegrenze Freienbach
 222
 152
 
+12
+
+Bisisthalerstrasse
+
+Gemeinde Steinen
+Rossbergstrasse
+
+Gemeinde Sattel
+Steinerstrasse
+
+Gemeinde Unteriberg
+
+13
+
+Studenstrasse
+Waagtalstrasse
+
+Gemeinde Morschach
+Morschacherstrasse
+
 Gemeinde Alpthal
 Alpthalerstrasse
 
@@ -766,7 +767,8 @@ Verenastrasse
 Wilenstrasse
 
 3981
-SRSZ 1.2.2006
+
+SRSZ 1.2.2007
 
 9
 
@@ -788,9 +790,7 @@ Kirche Feusisberg
 
 1735
 
-Sihlbrücke in Studen
-
-24
+Sihlbrücke (exklusiv)
 
 Dorfeingang Studen
 
@@ -800,25 +800,24 @@ Gemeinde Feusisberg
 Brandstrasse
 
 Oberallmeindkorporation
-13
+14
 Schwyz
 
 Genossame Muotathal
 
-14
+15
 
 Elektrizitätswerk des
-15
+16
 Bezirkes Schwyz
 
 Etzelwerk AG, Altendorf
-Studenstrasse
+
+17
 
 Strassenkonsortium
 Studen-Ochsenboden
 Studenstrasse
-
-Sihlbrücke (exklusiv)
 
 Schweizerische Südostbahn, Wädenswil
 SOB-Übergang Radschuh
@@ -844,12 +843,11 @@ Total Länge
 
 90 847
 
-GS 19-482 mit Änderungen vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196) und vom 29. November 2005 (GS 21-43).
-2
-SRSZ 442.110.
+GS 19-482 mit Änderungen vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 29. November 2005 (GS 21-43) und vom 24. Oktober 2006 (GS 2190).
 10
 
 442.111
+2
 3
 4
 5
@@ -858,6 +856,7 @@ SRSZ 442.110.
 8
 9
 
+SRSZ 442.110.
 SRSZ 400.100.
 Fassung vom 7. Januar 2002.
 SRSZ 400.111.
@@ -872,18 +871,23 @@ SRSZ 711.114.
 
 11
 
-Änderung vom 7. Januar 2002 ist am 1. Januar 2002 (Abl 2002 54); vom 29. November 2005
-am 29. November 2005 (Abl 2005 1971) in Kraft getreten.
+Änderungen vom 7. Januar 2002 sind am 1. Januar 2002 (Abl 2002 54); vom 29. November
+2005 am 29. November 2005 (Abl 2005 1971); vom 24. Oktober 2006 am 1. Januar 2007 (Abl
+2006 1902) in Kraft getreten.
 12
 Fassung vom 29. November 2005.
 13
 14
 15
+16
+17
 
+Fassung vom 24. Oktober 2006.
 Aufgehoben am 29. November 2005.
 Aufgehoben am 29. November 2005.
 Aufgehoben am 29. November 2005.
+Aufgehoben am 24. Oktober 2006.
 
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 11
