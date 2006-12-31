@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/268"
 title: "Ordinanza del 15 giugno 2001 sugli addetti alla sicurezza per il trasporto di merci pericolose su strada, per ferrovia e per via navigabile (Ordinanza sugli addetti alla sicurezza, OSAS)"
 short: "OSAS"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/268/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-268-20050701-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/268/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-268-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sugli addetti alla sicurezza per il trasporto di merci
 pericolose su strada, per ferrovia e per via navigabile
 (Ordinanza sugli addetti alla sicurezza, OSAS)
-del 15 giugno 2001 (Stato 28 giugno 2005)
+del 15 giugno 2001 (Stato 19 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 30 capoverso 4, 103 capoverso 1 e 106 capoverso 1 della legge
@@ -53,9 +53,9 @@ RS 741.01
 2
 RS 742.40
 3
-Nuovo testo giusta il n. I dell'O del 10 giu. 2005 (RU 2005 2513).
+Nuovo testo giusta il n. I dell’O del 10 giu. 2005 (RU 2005 2513).
 4
-Introdotto dal n. I dell'O del 10 giu. 2005 (RU 2005 2513).
+Introdotto dal n. I dell’O del 10 giu. 2005 (RU 2005 2513).
 
 1
 
@@ -127,11 +127,11 @@ sono titolari di un documento comprovante l’istruzione.
 
 2
 
-Nuovo testo giusta il n. I dell'O del 10 giu. 2005 (RU 2005 2513).
+Nuovo testo giusta il n. I dell’O del 10 giu. 2005 (RU 2005 2513).
 RS 741.621
 RS 742.401.6
-Nuovo testo giusta il n. I dell'O del 10 giu. 2005 (RU 2005 2513).
-Introdotto dal n. I dell'O del 10 giu. 2005 (RU 2005 2513).
+Nuovo testo giusta il n. I dell’O del 10 giu. 2005 (RU 2005 2513).
+Introdotto dal n. I dell’O del 10 giu. 2005 (RU 2005 2513).
 
 Addetti alla sicurezza per il trasporto di merci pericolose
 
@@ -268,9 +268,31 @@ prescrizioni;
 l.
 
 se sono introdotte procedure per verificare il rispetto delle prescrizioni per le
-operazioni di carico e scarico.
+operazioni di carico e scarico;
+
+m.10 se è disponibile il piano di sicurezza secondo il numero 1.10.3.2 dell’Accordo
+europeo del 30 settembre 195711 relativo al trasporto internazionale su strada
+delle merci pericolose (ADR) e secondo il numero 1.10.3.2 del Regolamento
+concernente il trasporto internazionale per ferrovia delle merci pericolose
+(RID)12.
+
+10
+11
+12
+
+4
+
+Introdotta dal n. I dell’O dell’8 dic. 2006 (RU 2006 5365).
+RS 0.741.621
+Il RID (All. I al CIM – RS 0.742.403.1) non è pubblicato né nella RU né nella RS. Lo
+stampato è ottenibile presso l’Ufficio federale delle costruzioni e della logistica (UFCL),
+Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch.
+
+Addetti alla sicurezza per il trasporto di merci pericolose
 
 Art. 12
+
+741.622
 
 Rapporto di incidente
 
@@ -278,9 +300,6 @@ Rapporto di incidente
 
 rapporto di incidente a destinazione della direzione dell’impresa, se durante le operazioni di imballaggio, riempimento, spedizione, carico, trasporto o scarico di merci
 pericolose:
-
-4
-
 a.
 
 sono liberate quantità superiori a quelle per le quali non occorre designare
@@ -291,10 +310,6 @@ b.
 sono uccise o ferite gravemente persone; è considerato ferimento grave il caso
 di una persona il cui trattamento necessita di una degenza ospedaliera di oltre
 24 ore.
-
-Addetti alla sicurezza per il trasporto di merci pericolose
-
-741.622
 
 2 Il rapporto descrive le circostanze, lo svolgimento, le conseguenze dell’incidente e
 le misure che sono state adottate al fine di evitare altri incidenti analoghi.
@@ -315,12 +330,15 @@ Estensione della formazione
 
 merci pericolose e sulle attività connesse, sulle prescrizioni vigenti a tale proposito e
 sui compiti di cui agli articoli 11 e 12.
-2 Essa può limitarsi a uno o due mezzi di trasporto e a uno o più dei seguenti settori,
+2 Essa può limitarsi a uno o due mezzi di trasporto e a uno o più dei seguenti settori
 
-composti delle classi definite nell’Accordo europeo del 30 settembre 195710 relativo
-al trasporto internazionale su strada delle merci pericolose (ADR) e nel Regolamento
-concernente il trasporto internazionale per ferrovia delle merci pericolose (RID)11,
-come segue:
+composti delle classi definite nell’ADR13 e nel RID14, come segue:15
+
+13
+14
+
+15
+
 a.
 
 classe 1;
@@ -341,7 +359,18 @@ e.
 
 classe 3 numeri ONU 1202, 1203, 1223 (prodotti di oli minerali).
 
+RS 0.741.621
+Il RID (All. I al CIM – RS 0.742.403.1) non è pubblicato né nella RU né nella RS. Lo
+stampato è ottenibile presso l’Ufficio federale delle costruzioni e della logistica (UFCL),
+Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch.
+Nuovo testo giusta il n. I dell’O dell’8 dic. 2006 (RU 2006 5365).
+
+5
+
+741.622
 Art. 15
+
+Circolazione stradale
 
 Svolgimento della formazione
 
@@ -359,20 +388,6 @@ Durata della formazione
 
 per tutti gli addetti alla sicurezza, e per la parte speciale per un mezzo di trasporto
 comprende 24 unità didattiche.
-
-10
-11
-
-RS 0.741.621
-Il RID (Allegato I al CIM; RS 0.742.403.1) non è pubblicato né nella RU né nella RS.
-Lo stampato è ottenibile l'UFCL, Vendita di pubblicazioni federali, 3003 Berna..
-
-5
-
-741.622
-
-Circolazione stradale
-
 2 Per ogni ulteriore mezzo di trasporto essa comprende 4 unità didattiche.
 3 Un’unità didattica dura almeno 45 minuti.
 
@@ -417,46 +432,43 @@ Art. 18
 Presupposti per l’esame
 
 1 Chi dispone di un attestato di formazione valido può sostenere un esame.
-2 Un permesso secondo gli articoli 51 e 52 dell’ordinanza del 27 novembre 200012
+2 Un permesso secondo gli articoli 51 e 52 dell’ordinanza del 27 novembre 200016
 
 sugli esplosivi vale quale attestato di formazione per la classe 1 (art. 14 cpv. 2).
 3 Un certificato della categoria professionale 11.2 della tabella 3 B di cui all’allegato 3
 
-dell’ordinanza del 15 settembre 1998 13 concernente le formazioni e le attività
+dell’ordinanza del 15 settembre 1998 17 concernente le formazioni e le attività
 permesse in materia di radioprotezione vale quale attestato di formazione per la classe
 7 (art. 14 cpv. 2).
 4 Per sostenere l’esame volto a prolungare il documento comprovante l’istruzione non
 
 è necessario un attestato di formazione.
-Art. 19
-
-Esame
-
-1 L’esame può riguardare soltanto i campi menzionati nella formazione.
-1bis Per il trasporto di merci pericolose della classe 7 deve essere sostenuto un esame
-speciale.14
-2 Al momento dell’esame i candidati devono provare di possedere le conoscenze
-
-necessarie in merito alle misure generali concernenti la prevenzione dei rischi e alle
-misure di sicurezza, nonché alle disposizioni concernenti i mezzi di trasporto contenute in atti normativi nazionali e internazionali.
-
-12
-13
-14
+16
+17
 
 6
 
 RS 941.411
 RS 814.501.261
-Introdotto dal n. I dell'O del 10 giu. 2005 (RU 2005 2513).
 
 Addetti alla sicurezza per il trasporto di merci pericolose
 
+Art. 19
+
 741.622
 
-3 Le materie d’esame sono definite conformemente al numero 1.8.3.11 ADR15 e al
+Esame
 
-numero 1.8.3.11 RID16.
+1 L’esame può riguardare soltanto i campi menzionati nella formazione.
+1bis Per il trasporto di merci pericolose della classe 7 deve essere sostenuto un esame
+speciale.18
+2 Al momento dell’esame i candidati devono provare di possedere le conoscenze
+
+necessarie in merito alle misure generali concernenti la prevenzione dei rischi e alle
+misure di sicurezza, nonché alle disposizioni concernenti i mezzi di trasporto contenute in atti normativi nazionali e internazionali.
+3 Le materie d’esame sono definite conformemente al numero 1.8.3.11 ADR19 e al
+
+numero 1.8.3.11 RID20.
 4 All’inizio di ogni anno, gli organi preposti agli esami comunicano alle autorità
 
 d’esecuzione le date degli stessi.
@@ -494,6 +506,8 @@ f.
 
 poter eseguire l’esame in italiano, francese e tedesco.
 
+3 L’organo preposto agli esami non può essere un organizzatore di formazioni.21
+
 Art. 21
 
 Documento comprovante l’istruzione
@@ -504,51 +518,62 @@ documento comprovante l’istruzione.
 2 Il documento comprovante l’istruzione è valido cinque anni.
 3 Esso è prolungato di volta in volta di cinque anni se, durante l’anno che precede la
 sua scadenza, il titolare supera nuovamente l’esame.
+
+18
+19
+20
+
+21
+
+Introdotto dal n. I dell’O del 10 giu. 2005 (RU 2005 2513).
+RS 0.741.621
+Il RID (All. I al CIM - RS 0.742.403.1) non è pubblicato né nella RU, né nella RS.
+Lo stampato è ottenibile presso l’Ufficio federale delle costruzioni e della logistica
+(UFCL), Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch
+Introdotto dal n. I dell’O dell’8 dic. 2006, in vigore dal 1° lug. 2007 (RU 2006 5365).
+
+7
+
+741.622
+
+Circolazione stradale
+
 4 Contenuto e forma del documento comprovante l’istruzione devono corrispondere al
 
-modello di cui al numero 1.8.3.11 ADR 17 oppure al numero 1.8.3.11 RID18 ; nel
+modello di cui al numero 1.8.3.11 ADR 22 oppure al numero 1.8.3.11 RID23 ; nel
 documento comprovante l’istruzione dev’essere inoltre indicato il settore di validità
 secondo l’articolo 14 capoverso 2.
 5 Gli
 
 organi preposti agli esami tengono un elenco dei documenti comprovanti
 l’istruzione rilasciati e prolungati. Tale elenco può essere consultato da chiunque.
-
-15
-16
-
-17
-18
-
-RS 0.741.621
-Il RID (All. I al CIM - RS 0.742.403.1) non è pubblicato né nella RU, né nella RS.
-Lo stampato è ottenibile presso l’Ufficio federale delle costruzioni e della logistica
-(UFCL), Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch
-RS 0.741.621
-Il RID (All. I al CIM - RS 0.742.403.1) non è pubblicato né nella RU, né nella RS.
-Lo stampato è ottenibile presso l’Ufficio federale delle costruzioni e della logistica
-(UFCL), Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch
-
-7
-
-741.622
 Art. 22
-
-Circolazione stradale
 
 Documenti esteri comprovanti l’istruzione
 
-Sono riconosciuti come equivalenti i documenti esteri comprovanti l’istruzione rilasciati in applicazione della direttiva 96/35/CE del Consiglio, del 3 giugno 199619,
+Sono riconosciuti come equivalenti i documenti esteri comprovanti l’istruzione rilasciati in applicazione della direttiva 96/35/CE del Consiglio, del 3 giugno 199624,
 relativa alla designazione e alla qualificazione professionale dei consulenti per la
 sicurezza dei trasporti su strada, per ferrovia o per via navigabile di merci pericolose,
-del numero 1.8.3 ADR20 o del numero 1.8.3 RID21.
+del numero 1.8.3 ADR25 o del numero 1.8.3 RID26.
 
 Sezione 5: Disposizioni penali per il settore delle strade
 Art. 23
 
 Dirigenti di imprese
 
-È punito con l’arresto o con la multa chi, in qualità di dirigente di impresa:
+È punito con la multa chi, in qualità di dirigente di impresa:27
+
+22
+23
+
+24
+25
+26
+
+27
+
+8
+
 a.
 
 non designa alcun addetto alla sicurezza;
@@ -576,12 +601,24 @@ f.
 
 induce addetti alla sicurezza a commettere un atto punibile ai sensi della presente ordinanza o non lo impedisce per quanto possibile.
 
-Art. 24
+RS 0.741.621
+Il RID (All. I al CIM - RS 0.742.403.1) non è pubblicato né nella RU, né nella RS.
+Lo stampato è ottenibile presso l’Ufficio federale delle costruzioni e della logistica
+(UFCL), Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch
+GU L 145 del 19 giu. 1996, p. 10.
+RS 0.741.621
+Il RID (All. I al CIM - RS 0.742.403.1) non è pubblicato né nella RU, né nella RS.
+Lo stampato è ottenibile presso l’Ufficio federale delle costruzioni e della logistica
+(UFCL), Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch
+Nuovo testo giusta il n. I dell’O dell’8 dic. 2006 (RU 2006 5365).
 
-Addetti alla sicurezza
+Addetti alla sicurezza per il trasporto di merci pericolose
 
-È punito con l’arresto o con la multa chi, in qualità di addetto alla sicurezza, non
-adempie i compiti di cui agli articoli 11 e 12.
+741.622
+
+Art. 2428
+È punito con la multa chi, in qualità di addetto alla sicurezza, non adempie i compiti di
+cui agli articoli 11 e 12.
 
 Sezione 6: Disposizioni finali
 Art. 25
@@ -594,22 +631,6 @@ necessarie e designano le autorità competenti.
 2 L’Ufficio federale dei trasporti esegue la presente ordinanza nel settore del trasporto
 
 pubblico.
-
-19
-20
-21
-
-8
-
-GU L 145 del 19 giu. 1996, p. 10.
-RS 0.741.621
-Il RID (All. I al CIM; RS 0.742.403.1) non è pubblicato né nella RU né nella RS.
-Lo stampato è ottenibile presso l’UCFSM, 3003 Berna.
-
-Addetti alla sicurezza per il trasporto di merci pericolose
-
-741.622
-
 3 Il Dipartimento federale della difesa, della protezione della popolazione e dello sport
 
 esegue la presente ordinanza nel settore dei trasporti militari.
@@ -637,40 +658,47 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2001.
 
+28
+
+Nuovo testo giusta il n. I dell’O dell’8 dic. 2006 (RU 2006 5365).
+
 9
 
 741.622
 
 Circolazione stradale
 
-Allegato22
+Allegato29
 (art. 5 cpv. 1)
 
 Deroghe
 Sono esenti dall’obbligo di designare addetti alla sicurezza:
 
-22
-23
-24
+29
+30
+31
 
-25
+32
 
 10
 
 1.
 
-le imprese, le cui attività non superino le quantità limitate per unità di trasporto, stabilite dai valori limite di cui al numero 1.1.3.6, al capoverso 2.2.7.1.2 e ai capitoli 3.3 e 3.4 ADR23/RID24;
+le imprese, le cui attività non superano le quantità limitate per unità di trasporto o vagone, stabilite dai valori limite di cui al capoverso 2.2.7.1.2,
+ai capitoli 3.3 e 3.4 oppure, per i trasporti in colli, al numero 1.1.3.6
+ADR30/RID31.
 
 2.
 
 le imprese, le cui attività si limitano a:
-a. contenitori-cisterna di cantiere secondo il numero 1.1.3.6.3.b SDR25;
+a. contenitori-cisterna di cantiere secondo il numero 1.1.3.6.3.b SDR32;
 b. 2 unità di irradiazione n. ONU 2916 con un’attività al massimo 10 volte
 superiore al valore A2 (o al valore A1 in caso di particolari fonti radioattive) o 2 sonde isotopiche n. ONU 3332 per unità di trasporto.
 
-Nuovo testo giusta il n. II dell'O del 10 giu. 2005 (RU 2005 2513).
+Nuovo testo giusta il n. II dell’O del 10 giu. 2005 (RU 2005 2513). Aggiornato dal n. II
+dell’O dell’8 dic. 2006 (RU 2006 5365).
 RS 0.741.621
-Il RID (All. I al CIM - RS 0.742.403.1) non è pubblicato né nella RU, né nella RS.
-Lo stampato è ottenibile presso l’Ufficio federale delle costruzioni e della logistica
-(UFCL), Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch
+Il RID (All. I al CIM – RS 0.742.403.1) non è pubblicato né nella RU né nella RS. Lo
+stampato è ottenibile presso l’Ufficio federale delle costruzioni e della logistica (UFCL),
+Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch.
 RS 741.621
