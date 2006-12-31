@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/569"
 title: "Verordnung vom 11. September 2002 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSV)"
 short: "ATSV"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-569-20030101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-569-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,17 +17,18 @@ des Sozialversicherungsrechts
 830.11
 
 (ATSV)
-vom 11. September 2002 (Stand am 3. Dezember 2002)
+vom 11. September 2002 (Stand am 17. Oktober 2006)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001 über den
-Allgemeinen Teil des Sozialversicherungsrechts (ATSG),
+gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
+über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG),
 verordnet:
 
 1. Kapitel: Bestimmungen zu den Leistungen
 1. Abschnitt: Gewährleistung zweckgemässer Verwendung
 Art. 1
 1 Werden Geldleistungen zur Gewährleistung der zweckgemässen Verwendung nach
+
 Artikel 20 ATSG oder den Bestimmungen der Einzelgesetze nicht an die bezugsberechtigte Person ausbezahlt und ist diese bevormundet, so werden die Geldleistungen dem Vormund, der Vormundin oder einer von diesem oder dieser
 bezeichneten Person ausbezahlt.
 2 Werden Geldleistungen zur Gewährleistung der zweckgemässen Verwendung nach
@@ -71,8 +72,8 @@ und seine oder ihre Erben;
 b.
 
 Dritte oder Behörden, mit Ausnahme des Vormundes oder der Vormundin,
-denen Geldleistungen zur Gewährleistung zweckgemässer Verwendung nach
-Artikel 20 ATSG oder den Bestimmungen der Einzelgesetze ausbezahlt
+denen Geldleistungen zur Gewährleistung zweckgemässer Verwendung
+nach Artikel 20 ATSG oder den Bestimmungen der Einzelgesetze ausbezahlt
 wurden;
 
 c.
@@ -85,11 +86,9 @@ an welche die unrechtmässig gewährte Leistung nachbezahlt wurde.
 diesem selber ausbezahlt und besteht auch keine Rückerstattungspflicht nach
 Absatz 1 Buchstabe b oder c, sind die Personen rückerstattungspflichtig, welche im
 Zeitpunkt der Ausrichtung der Leistungen die elterliche Sorge innehatten.
-3 Der Anspruch des Versicherers auf Rückerstattung richtet sich im Umfang, in wel-
+3 Der Anspruch des Versicherers auf Rückerstattung richtet sich im Umfang, in
 
-chem die unrechtmässig gewährten Leistungen gemäss der Regelung der einzelnen
-Sozialversicherungen mit Nachzahlungen anderer Sozialversicherungen verrechnet
-werden können, gegen den nachzahlungspflichtigen Versicherer.
+welchem die unrechtmässig gewährten Leistungen gemäss der Regelung der einzelnen Sozialversicherungen mit Nachzahlungen anderer Sozialversicherungen verrechnet werden können, gegen den nachzahlungspflichtigen Versicherer.
 Art. 3
 
 Rückforderungsverfügung
@@ -133,29 +132,30 @@ Art. 5
 
 Grosse Härte
 
-1 Eine grosse Härte im Sinne von Artikel 25 Absatz 1 ATSG liegt vor, wenn die vom
+1 Eine grosse Härte im Sinne von Artikel 25 Absatz 1 ATSG liegt vor, wenn die
 
-Bundesgesetz vom 19. März 19652 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) anerkannten Ausgaben und die zusätzlichen Ausgaben nach Absatz 4 die nach ELG anrechenbaren Einnahmen übersteigen.
+vom Bundesgesetz vom 19. März 19652 über Ergänzungsleistungen zur Alters-,
+Hinterlassenen- und Invalidenversicherung (ELG) anerkannten Ausgaben und die
+zusätzlichen Ausgaben nach Absatz 4 die nach ELG anrechenbaren Einnahmen
+übersteigen.
 2 Bei der Berechnung der anerkannten Ausgaben nach Absatz 1 werden angerechnet:
 
 a.
 
-als Betrag für den allgemeinen Lebensbedarf: der jeweilige Höchstbetrag
-nach Artikel 3b Absatz 1 Buchstabe a ELG;
+bei zu Hause wohnenden Personen:
+1. als Betrag für den allgemeinen Lebensbedarf: der jeweilige Höchstbetrag nach Artikel 3b Absatz 1 Buchstabe a ELG,
+2. als Mietzins: der jeweilige Höchstbetrag nach Artikel 5 Absatz 1 Buchstabe b ELG;
 
 b.
 
-als Mietzins: der jeweilige Höchstbetrag nach Artikel 5 Absatz 1 Buchstabe b ELG;
+bei in Heimen wohnenden Personen: 4800 Franken pro Jahr als Betrag für
+persönliche Auslagen;
 
 c.
 
-als Betrag für persönliche Auslagen: 4800 Franken pro Jahr;
-
-d.
-
-als Pauschalbetrag für die obligatorische Krankenpflegeversicherung: die
-höchste Prämie für die jeweilige Personenkategorie nach der jeweils gültigen
-Verordnung über die kantonalen Durchschnittsprämien der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen3.
+bei allen Personen: als Pauschalbetrag für die obligatorische Krankenpflegeversicherung die höchste Prämie für die jeweilige Personenkategorie nach
+der jeweils gültigen Verordnung des EDI über die kantonalen Durchschnittsprämien der Krankenpflegeversicherung für die Berechnung der
+Ergänzungsleistungen3.4
 
 3 Der Freibetrag für Liegenschaften nach Artikel 3c Absatz 1 Buchstabe c ELG
 
@@ -166,6 +166,7 @@ allfällige kantonale Begrenzung der Heimkosten wird nicht berücksichtigt.
 
 2
 3
+4
 
 a.
 
@@ -182,6 +183,8 @@ IV begründen, ein Betrag von 4000 Franken pro Kind.
 
 SR 831.30
 SR 831.309.1
+Fassung gemäss Ziff. I der V vom 22. Sept. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4139).
 
 3
 
@@ -213,10 +216,13 @@ Zinssatz und Berechnung
 
 1 Der Satz für den Verzugszins beträgt 5 Prozent im Jahr.
 2 Der Verzugszins wird monatlich auf dem bis Ende des Vormonats aufgelaufenen
+
 Leistungsanspruch berechnet. Die Zinspflicht beginnt am ersten Tag des Monats, in
 welchem der Anspruch auf Verzugszinsen entstanden ist, und endet am Ende des
 Monats, in welchem der Zahlungsauftrag erteilt wird.
-3 Ist die Leistung nur teilweise nach Artikel 6 verzugszinspflichtig, so ist der Verzugszins im Zeitpunkt der Nachzahlung auf der gesamten Leistung zu berechnen
+3 Ist die Leistung nur teilweise nach Artikel 6 verzugszinspflichtig, so ist der Ver-
+
+zugszins im Zeitpunkt der Nachzahlung auf der gesamten Leistung zu berechnen
 und entsprechend dem Anteil der verzugszinspflichtigen Leistung an der gesamten
 Nachzahlung auszurichten.
 
@@ -231,10 +237,12 @@ Form
 1 Der Versicherer kann die Gewährung der Akteneinsicht von einem schriftlichen
 
 Gesuch abhängig machen.
-2 Die Akteneinsicht wird grundsätzlich am Sitz des Versicherers oder seiner Durchführungsorgane gewährt. Auf Wunsch der gesuchstellenden Person kann der Versicherer Kopien der Akten zustellen. Vorbehalten bleiben Artikel 47 Absatz 2 ATSG
-und Artikel 8 Absatz 5 des Bundesgesetzes vom 19. Juni 19924 über den Datenschutz.
+2 Die Akteneinsicht wird grundsätzlich am Sitz des Versicherers oder seiner Durch-
 
-4
+führungsorgane gewährt. Auf Wunsch der gesuchstellenden Person kann der Versicherer Kopien der Akten zustellen. Vorbehalten bleiben Artikel 47 Absatz 2 ATSG
+und Artikel 8 Absatz 5 des Bundesgesetzes vom 19. Juni 19925 über den Datenschutz.
+
+5
 
 4
 
@@ -253,17 +261,17 @@ Behörden;
 b.
 
 den anderen Versicherern sowie den Personen, die nach Artikel 2 des
-Anwaltsgesetzes vom 23. Juni 20005 Parteien vor Gerichtsbehörden vertreten können.
+Anwaltsgesetzes vom 23. Juni 20006 Parteien vor Gerichtsbehörden vertreten können.
 
 Art. 9
 
 Kosten
 
 1 Die Akteneinsicht ist grundsätzlich unentgeltlich.
-2 Eine Gebühr nach der Verordnung vom 10. September 19696 über Kosten und
+2 Eine Gebühr nach der Verordnung vom 10. September 19697 über Kosten und
 
 Entschädigungen im Verwaltungsverfahren kann verlangt werden, wenn die Gewährung der Akteneinsicht mit einem besonders grossen Arbeitsaufwand verbunden ist.
-Vorbehalten bleibt Artikel 2 der Verordnung vom 14. Juni 19937 zum Bundesgesetz
+Vorbehalten bleibt Artikel 2 der Verordnung vom 14. Juni 19938 zum Bundesgesetz
 über den Datenschutz.
 
 2. Abschnitt: Einspracheverfahren
@@ -279,12 +287,12 @@ Grundsatz
 a.
 
 der Einsprache nach Artikel 52 ATSG unterliegt und eine Leistung nach
-dem Bundesgesetz vom 25. Juni 19828 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung oder deren Rückforderung
+dem Bundesgesetz vom 25. Juni 19829 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung oder deren Rückforderung
 zum Gegenstand hat;
 
 b.
 
-von einem Durchführungsorgan der Arbeitssicherheit im Sinne der Artikel 47–51 der Verordnung vom 19. Dezember 19839 über die Verhütung
+von einem Durchführungsorgan der Arbeitssicherheit im Sinne der Artikel 47–51 der Verordnung vom 19. Dezember 198310 über die Verhütung
 von Unfällen und Berufskrankheiten erlassen wurde.
 
 3 In allen übrigen Fällen kann die Einsprache wahlweise schriftlich oder bei persön-
@@ -296,11 +304,11 @@ den Person oder ihres Rechtsbeistands enthalten. Bei einer mündlich erhobenen
 Einsprache hält der Versicherer die Einsprache in einem Protokoll fest; die Person,
 welche die Einsprache führt, oder ihr Rechtsbeistand muss das Protokoll unterzeichnen.
 
-5
 6
 7
 8
 9
+10
 
 SR 935.61
 SR 172.041.0
@@ -314,9 +322,8 @@ SR 832.30
 
 Sozialversicherung
 
-5 Genügt die Einsprache den Anforderungen nach Absatz 1 nicht
+5 Genügt die Einsprache den Anforderungen nach Absatz 1 nicht oder fehlt die
 
-oder fehlt die
 Unterschrift, so setzt der Versicherer eine angemessene Frist zur Behebung der
 Mängel an und verbindet damit die Androhung, dass sonst auf die Einsprache nicht
 eingetreten wird.
@@ -373,23 +380,24 @@ Geltendmachung für die AHV/IV
 macht das Bundesamt für Sozialversicherung (Bundesamt) unter Mitwirkung der
 Ausgleichskassen und der IV-Stellen die Rückgriffsansprüche geltend. Das Bundesamt kann diese Aufgabe den kantonalen Ausgleichskassen, der Schweizerischen
 Ausgleichskasse oder den IV-Stellen übertragen.
-2 Üben die Schweizerische Unfallversicherungsanstalt oder die Militärversicherung
 
-das Rückgriffsrecht aus, machen sie auch die Rückgriffsansprüche der Alters- und
-Hinterlassenenversicherung sowie der Invalidenversicherung geltend. Das Bundesamt trifft hiefür mit den beiden Sozialversicherern die nötigen Vereinbarungen.
 6
 
 Allgemeiner Teil des Sozialversicherungsrechts. V
 
-Art. 15
-
 830.11
+
+2 Üben die Schweizerische Unfallversicherungsanstalt oder die Militärversicherung
+
+das Rückgriffsrecht aus, machen sie auch die Rückgriffsansprüche der Alters- und
+Hinterlassenenversicherung sowie der Invalidenversicherung geltend. Das Bundesamt trifft hiefür mit den beiden Sozialversicherern die nötigen Vereinbarungen.
+Art. 15
 
 Geltendmachung für die Arbeitslosenversicherung
 
 Für die Arbeitslosenversicherung macht die gemäss dem Bundesgesetz vom 25. Juni
-198210 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung zuständige Durchführungsstelle der Arbeitslosenversicherung die Rückgriffsansprüche geltend. Die Geltendmachung von Rückgriffsansprüchen kann auch
-durch das seco erfolgen.
+198211 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung zuständige Durchführungsstelle der Arbeitslosenversicherung die Rückgriffsansprüche geltend. Die Geltendmachung von Rückgriffsansprüchen kann auch
+durch das Staatssekretariat für Wirtschaft erfolgen.
 Art. 16
 
 Verhältnis mehrerer Sozialversicherungen untereinander
@@ -439,8 +447,7 @@ Art. 19
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
-
-10
+11
 
 SR 837.0
 
