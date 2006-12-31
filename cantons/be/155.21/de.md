@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "155.21"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/124138/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/124172/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22313"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Art. 2
 
 a
 
-Organe des Staates, seiner Anstalten und seiner Körperschaften,
+Organe des Kantons [Fassung vom 28. 3. 2006] , seiner Anstalten und seiner Körperschaften,
 
 b
 
@@ -125,9 +125,10 @@ am Vorentscheid mitgewirkt hat;
 
 c
 
-mit einer Partei in gerader Linie oder in der Seitenlinie bis zum dritten Grade verwandt oder
-verschwägert oder durch Ehe oder Kindesannahme verbunden ist; die Auflösung der Ehe hebt
-den Ausstandsgrund nicht auf;
+mit einer Partei in gerader Linie oder in der Seitenlinie bis dem dritten Grade verwandt oder
+verschwägert oder durch Ehe, Kindesannahme, eingetragene Partnerschaft oder faktische
+Lebensgemeinschaft verbunden ist, wobei die Auflösung der Ehe oder der eingetragenen
+Partnerschaft den Ausstandsgrund nicht aufhebt; [Fassung vom 8. 9. 2005]
 
 d
 
@@ -223,16 +224,18 @@ ist, aufgrund schriftlicher Vollmacht vertreten lassen.
 
 Eingaben beteiligt, so kann ihnen die instruierende Behörde Frist zur Bezeichnung eines gemeinsamen
 Zustellungsdomizils setzen. Bei Säumigkeit setzt sie dieses fest.
-3 Bei Anwältinnen und Anwälten, welche die Bewilligung zur Berufsausübung im Kanton Bern besitzen,
+3 Bei Anwältinnen und Anwälten, die nach der Anwaltsgesetzgebung zur Parteivertretung im Kanton Bern
 
-wird die Vollmacht vermutet; diese ist jedoch innert nützlicher Frist nachzureichen.
+berechtigt sind, wird die Vollmacht vermutet; diese ist jedoch innert nützlicher Frist nachzureichen.
+[Fassung vom 28. 3. 2006]
 4 Ausser auf dem Gebiet des Sozialversicherungsrechts und vorbehältlich anderslautender Gesetzgebung
 
 sind vor den Verwaltungsjustizbehörden zur Prozessvertretung nur Anwältinnen und Anwälte zugelassen.
-Sie müssen die Bewilligung zur Berufsausübung im Kanton Bern besitzen.
-5 Staat und Gemeinden können ihre Parteirechte auch durch dazu ermächtigte Beamtinnen oder Beamte
+Sie müssen nach der Anwaltsgesetzgebung zur Parteivertretung im Kanton Bern berechtigt sein. [Fassung
+vom 28. 3. 2006]
+5 Kanton [Fassung vom 28. 3. 2006] und Gemeinden können ihre Parteirechte auch durch dazu
 
-ausüben.
+ermächtigte Beamtinnen oder Beamte ausüben.
 6 Parteien, die im Ausland wohnen, haben in der Schweiz ein Zustellungsdomizil zu verzeigen.
 
 Zustellungen an Parteien, die kein Zustellungsdomizil verzeigen, können unterbleiben oder durch
@@ -840,7 +843,7 @@ Behörde, sofern nichts anderes bestimmt ist.
 Art. 64
 Regierungsrat
 Der Regierungsrat beurteilt Verwaltungsbeschwerden gegen Verfügungen oder Beschwerdeentscheide
-seiner Direktionen und der Regierungsstatthalterämter, und, wenn es die Gesetzgebung vorsieht, gegen
+seiner Direktionen und der Regierungsstatthalterämter und, wenn es die Gesetzgebung vorsieht, gegen
 Verfügungen von Verwaltungseinheiten der Direktionen oder von Gemeinden, sofern nicht
 a
 
@@ -1095,7 +1098,8 @@ l
 den Erlass oder die Stundung geschuldeter Abgaben sowie die Einräumung von
 Abgabeerleichterungen und Abgabevergünstigungen,
 
-m das Ergebnis von Berufs-, Fach- oder anderen Fähigkeitsprüfungen,
+m das Ergebnis von Berufs-, Fach- oder anderen Fähigkeitsprüfungen, ausgenommen auf dem
+Gebiet des Anwaltsrechts, [Fassung vom 28. 3. 2006]
 n
 
 andere Gegenstände, wofür das Bundesrecht die eidgenössische
@@ -1104,10 +1108,10 @@ wenn die kantonale Gesetzgebung nicht etwas anderes vorsieht.
 
 2 Hingegen ist die Verwaltungsgerichtsbeschwerde zulässig gegen Verfügungen und Entscheide über den
 
-Widerruf und die Aufhebung begünstigender Verfügungen im Sinne von Absatz 1 Buchstabe g, iund k.
+Widerruf und die Aufhebung begünstigender Verfügungen im Sinne von Absatz 1 Buchstabe g, i und k.
 Art. 78
-2.4 nach Sach- und Rechtsgebieten
 
+2.4 nach Sach- und Rechtsgebieten
 Die Verwaltungsgerichtsbeschwerde ist unzulässig gegen Verfügungen und Entscheide aus folgenden
 Sach- und Rechtsgebieten:
 a
@@ -1121,8 +1125,8 @@ b
 c
 
 Disziplinarwesen; zulässig bleibt die Verwaltungsgerichtsbeschwerde gegen
-Disziplinarmassnahmen nach der Gesetzgebung über die Notare und Fürsprecher, [Fassung vom
-16. 9. 2004]
+Disziplinarmassnahmen nach der Anwalts- und Notariatsgesetzgebung, [Fassung vom 28. 3.
+2006]
 
 d
 
@@ -1162,8 +1166,7 @@ zum Zivilgesetzbuch [BSG 211.1],
 
 k
 
-Festsetzung von Gebühren, Honoraren und Auslagen aus anwaltlicher Tätigkeit, [Fassung vom
-26. 11. 1997]
+... [Aufgehoben am 28. 3. 2006]
 
 l
 
@@ -1461,8 +1464,10 @@ worden ist.
 
 Art. 104
 Parteikosten
-1 Die Parteikosten umfassen den durch die berufsmässige Parteivertretung anfallenden Aufwand.
+1 Die Parteikosten umfassen den durch die berufsmässige Parteivertretung anfallenden Aufwand. Die
 
+Bemessung des Parteikostenersatzes richtet sich nach den Vorschriften der Anwaltsgesetzgebung.
+[Fassung vom 28. 3. 2006]
 2 Bei aufwendigen Verfahren kann die Verwaltungsjustizbehörde Privaten, die ihren Prozess selber
 
 geführt haben, eine angemessene Parteientschädigung und Auslagenersatz zuerkennen.
@@ -1523,7 +1528,6 @@ Art. 109
 
 vermehrt, so kann je nach den Umständen auf eine verhältnismässige Teilung der Verfahrens- und
 Parteikosten erkannt werden.
-
 Art. 110
 4. bei Rückzug, Abstand oder Gegenstandslosigkeit
 1 Wer ein Gesuch, eine Klage oder ein Rechtsmittel zurückzieht, den Abstand erklärt oder auf andere
@@ -1557,11 +1561,14 @@ Verfahren und Rechtsmittel
 1 Für den Entscheid über das Gesuch um unentgeltliche Prozessführung werden keine Verfahrenskosten
 
 erhoben; die Anwältin oder der Anwalt wird bei amtlicher Beiordnung nach den besonderen Bestimmungen
-des Dekrets über die Anwaltsgebühren entschädigt. Der obsiegenden Gegenpartei im Gesuchsverfahren
-steht kein Parteikostenersatz zu.
+der Anwaltsgesetzgebung [Fassung vom 28. 3. 2006] entschädigt. Der obsiegenden Gegenpartei im
+Gesuchsverfahren steht kein Parteikostenersatz zu.
 2 Wird das Recht zur unentgeltlichen Prozessführung verweigert oder entzogen, so unterliegt dieser
 
 Entscheid dem gleichen Rechtsmittel wie die Sache selber. Absatz 1 ist sinngemäss anwendbar.
+3 Der Entscheid über die Höhe der Entschädigung unterliegt der Beschwerde nach den Vorschriften der
+
+Anwaltsgesetzgebung. [Eingefügt am 28. 3. 2006]
 Art. 113
 Kostenbezug und Nachzahlung
 Der Kostenbezug und die Pflicht zur Nachzahlung durch die Partei richten sich nach den Vorschriften der
@@ -1580,11 +1587,11 @@ Sinne des Bundesgesetzes über Schuldbetreibung und Konkurs [SR 281.1] gleichges
 3 Ein vor einer Verwaltungsjustizbehörde abgeschlossener oder von ihr genehmigter Vergleich sowie ein
 
 von ihr genehmigter Rückzug oder Abstand sind vollstreckbar wie ein rechtskräftiges Urteil.
+
 Art. 115
 Zuständigkeit
 Die Regierungsstatthalterin oder der Regierungsstatthalter ist für die Vollstreckung zuständig, soweit
 diese nicht durch die verfügende Behörde durchgeführt wird oder die Gesetzgebung nicht etwas anderes
-
 vorsieht.
 Art. 116
 Vorgehen
@@ -1648,13 +1655,13 @@ die Abteilung für französischsprachige Geschäfte.
 
 Richterstellen. Zusätzlich gehören dem Gericht zwei Ersatzrichterinnen oder Ersatzrichter sowie
 Vertreterinnen und Vertreter der durch das Bundesrecht vorgegebenen Versicherer und
+
 Leistungserbringer im Schiedsgericht in Sozialversicherungsstreitigkeiten an.
 4 Auf die verwaltungsrechtliche Abteilung entfallen fünf bis acht Richterstellen, auf die
 
 sozialversicherungsrechtliche Abteilung sechs bis zehn Richterstellen und auf die Abteilung für
 französischsprachige Geschäfte höchstens zwei Richterstellen [Fassung vom 17. 9. 2003] und zwei
 Ersatzrichterinnen oder Ersatzrichter.
-
 Art. 120 [Fassung vom 14. 3. 1995]
 Wahlen
 1 Der Grosse Rat wählt für eine Amtsdauer von sechs Jahren
@@ -1698,23 +1705,19 @@ Art. 121
 Wählbarkeit
 1 Die Mitglieder des Verwaltungsgerichts müssen über eine abgeschlossene juristische Ausbildung
 
-verfügen, die zur Erteilung der Berufsausübungsbewilligung als Anwältin oder als Anwalt oder zur
-Eintragung in das Notariatsregister des Kantons Bern berechtigt, und beide Landessprachen kennen. Die
-Mitglieder der Abteilung für französischsprachige Geschäfte müssen französischer Muttersprache sein.
-[Fassung vom 22. 11. 2005]
+verfügen, die zur Eintragung in ein kantonales Anwaltsregister oder in das Notariatsregister des Kantons
+Bern berechtigt, und beide Landessprachen kennen. Die Mitglieder der Abteilung für französischsprachige
+Geschäfte müssen französischer Muttersprache sein. [Fassung vom 28. 3. 2006]
 2 Die Vertreterinnen und Vertreter der Versicherer und Leistungserbringer im Schiedsgericht in
 
 Sozialversicherungsstreitigkeiten müssen beide Landessprachen kennen, jedoch nicht über eine
 abgeschlossene juristische Ausbildung verfügen. [Fassung vom 6. 6. 2000]
-3 Sie dürfen nicht dem Grossen Rat angehören. [Die Absätze 3 und 4 entsprechen den bisherigen Absätzen 2
+3 Sie dürfen nicht dem Grossen Rat angehören. [Der Absatz 3 entspricht dem bisherigen Absatz 2.]
+4 Verwandte und Verschwägerte in gerader Linie und bis und mit dem dritten Grad in der Seitenlinie,
 
-und 3.]
-4 Verwandte und Verschwägerte in gerader Linie und bis und mit dem dritten Grade in der Seitenlinie oder
-
-durch Ehe miteinander verbundene Personen dürfen nicht gleichzeitig Mitglieder oder Protokollführerin
-beziehungsweise Protokollführer des Verwaltungsgerichts sein. [Die Absätze 3 und 4 entsprechen den
-bisherigen Absätzen 2 und 3.]
-
+durch Ehe, eingetragene Partnerschaft oder faktische Lebensgemeinschaft verbundene Personen dürfen
+nicht gleichzeitig Mitglieder beziehungsweise Protokollführerin oder Protokollführer des
+Verwaltungsgerichts sein. [Fassung vom 8. 9. 2005]
 Art. 122
 Vertretung
 1 Die Richterinnen und Richter vertreten einander innerhalb der Abteilung gegenseitig.
@@ -1723,11 +1726,11 @@ Vertretung
 französischsprachige Geschäfte können sie auch in einer anderen Abteilung und im Schiedsgericht in
 Sozialversicherungsstreitigkeiten mitwirken. [Fassung vom 6. 6. 2000]
 Art. 123
+
 Gerichts- und Kammerschreiber
 1 Zur rechtsgültigen Besetzung der Spruchbehörden gehört die Anwesenheit einer Protokollführerin oder
 
 eines Protokollführers; diese Aufgabe obliegt der Gerichtsschreiberin oder dem Gerichtsschreiber
-
 beziehungsweise den Kammerschreiberinnen oder Kammerschreibern.
 2 Dem Verwaltungsgericht steht eine Gerichtsschreiberinnen- oder Gerichtsschreiberstelle zur Verfügung.
 
@@ -1735,8 +1738,8 @@ Die Anzahl der Kammerschreiberinnen- und Kammerschreiberstellen wird durch ein D
 Rates bestimmt. [Fassung vom 6. 6. 2000]
 3 Die Protokollführerinnen und Protokollführer sollen in der Regel über eine abgeschlossene juristische
 
-Ausbildung verfügen, die zur Erteilung der Berufsausübungsbewilligung als Anwältin oder Anwalt oder zur
-Eintragung in das Notariatsregister des Kantons Bern berechtigt. [Fassung vom 22. 11. 2005]
+Ausbildung verfügen, die zur Eintragung in ein kantonales Anwaltsregister oder in das Notariatsregister
+des Kantons Bern berechtigt. [Fassung vom 28. 3. 2006]
 2. Spruchbehörden und Spruchkompetenzen
 Art. 124 [Fassung vom 16. 9. 2004]
 Zuständigkeit des Plenums
@@ -1791,10 +1794,10 @@ Abteilungspräsidium [Fassung vom 17. 9. 2003]
 
 Abteilungspräsidenten. [Fassung vom 17. 9. 2003]
 2 Die Abteilungspräsidentin oder der Abteilungspräsident bezeichnet die mitwirkenden Richter.
+
 3 Die Abteilungspräsidentin oder der Abteilungspräsident überwacht die ordnungsgemässe Erledigung der
 
 Geschäfte.
-
 Art. 128
 Einzelrichterliche Zuständigkeit
 1 Die Mitglieder des Verwaltungsgerichts behandeln als Einzelrichterin oder Einzelrichter Beschwerden
@@ -1884,7 +1887,6 @@ wenn die Summe der Stellenprozente dadurch nicht erhöht wird. [Eingefügt am 6.
 3 Damit das Plenum gültig verhandeln und beschliessen kann, müssen wenigstens zwei Drittel der
 
 Mitglieder anwesend sein. Zirkulationsbeschlüsse sind zulässig.
-
 4 Das Plenum fasst seine Beschlüsse mit der absoluten Mehrheit der gültig abgegebenen Stimmen. Die
 
 teilzeitlich tätigen Richterinnen und Richter haben volles Stimmrecht. Bei Stimmengleichheit gibt die
@@ -1934,12 +1936,12 @@ Art. 133
 Der Grosse Rat wählt das Verwaltungsgericht erstmals im Herbst 1989 nach den Vorschriften dieses
 Gesetzes.
 2. Anwendbares Verfahrensrecht nach dem Inkrafttreten dieses Gesetzes
+
 Art. 134
 1 Hängige Verwaltungsverfahren werden von der nach bisherigem Recht zuständigen Behörde erledigt.
 2 In diesen Fällen werden Verwaltungsbeschwerden ebenfalls von der nach bisherigem Recht
 
 zuständigen Justizbehörde beurteilt.
-
 3 Die Zulässigkeit eines an eine verwaltungsunabhängige Justizbehörde gerichteten Rechtsmittels
 
 beurteilt sich in jedem Fall nach neuem Recht.
@@ -1989,12 +1991,12 @@ Wassernutzungsgesetz vom 23. 11. 1997; BSG 752.41].
 841.21].
 
 6. Aufhebung bisherigen Rechts
+
 Art. 138
 Allgemeiner Art
 1 Vorschriften des bisherigen Rechts, die für die Beurteilung von Streitigkeiten auf den Klageweg
 
 verweisen, werden aufgehoben, es sei denn,
-
 a
 
 dieses Gesetz bestimme etwas anderes oder
@@ -2081,12 +2083,12 @@ in Gesetzen und Dekreten mit diesem Gesetz in Übereinstimmung.
 2 Entsprechend bereinigt der Regierungsrat auf den gleichen Zeitpunkt hin die Verordnungen.
 
 8. Inkrafttreten
+
 Art. 142
 1 Die Vorschriften über die Wahl des Verwaltungsgerichts treten auf den 1. Oktober 1989 in Kraft.
 2 Im übrigen tritt dieses Gesetz am 1. Januar 1990 in Kraft.
 
 Bern, 23. Mai 1989
-
 Im Namen des Grossen Rates
 Der Präsident: Schmidlin
 Der Staatsschreiber: Nuspliger
@@ -2122,5 +2124,9 @@ Personalgesetz, BAG 05–45 (Art. 117), in Kraft am 1. 7. 2005
 Baugesetz, BAG 05–49 (II.), in Kraft am 1. 8. 2005
 5.6.2005 G
 Spitalversorgungsgesetz, BAG 05–106 (Art. 109), in Kraft am 1. 1. 2006
+8.9.2005 G
+BAG 06–39, in Kraft am 1. 1. 2007
 22.11.2005 G
 Notariatsgesetz, BAG 06–40 (Art. 63), in Kraft am 1. 7. 2006
+28.3.2006 G
+Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
