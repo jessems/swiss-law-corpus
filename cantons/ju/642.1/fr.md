@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "642.1"
-title: "Loi sur la taxe des successions et donations"
+title: "Loi sur l'impôt de succession et de donation"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/49305/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49310/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9305"
 format: "pdf"
 ---
@@ -12,896 +12,762 @@ format: "pdf"
 642.1
 
 Loi
-sur la taxe des successions et donations
-du 26 octobre 1978
+sur l'impôt de succession et de donation (LISD)
+du 13 décembre 2006
 
-L'Assemblée constituante de la République et Canton du Jura,
-vu l'article 3 des dispositions finales et transitoires de la Constitution
-cantonale1),
-vu les articles 121 et 122 de la Constitution cantonale1),
+Le Parlement de la République et Canton du Jura,
+vu l'article 121 de la Constitution cantonale1),
 arrête :
 
-SECTION 1 : Objet de la taxe des successions et donations
-1. Taxe des
-successions
+CHAPITRE PREMIER : Dispositions générales
+Champ
+d'application
 
-Article premier 1 L'acquisition de biens pour cause de mort (succession
-légale, conventionnelle et testamentaire, substitution fidéicommissaire, legs et
-donation en cas de mort au sens du Code civil suisse (CC)2)) est soumise à la
-taxe des successions selon les dispositions de la présente loi.
+Article premier
+lorsque :
+
+1
+
+L'Etat prélève un impôt de succession et de donation
+
+a) le défunt avait son domicile ou son lieu de séjour dans le Canton ou
+lorsque la succession a été ouverte dans le Canton;
+b) le donateur a son domicile, son lieu de séjour ou son siège dans le Canton
+au moment de la libéralité;
+c) des immeubles sis dans le Canton ou des droits portant sur ceux-ci sont
+transmis pour cause de mort ou de donation.
 2
 
-Lorsque cette acquisition porte sur des immeubles, elle est passible de la
-taxe quand les immeubles sont situés dans le Canton.
+La souveraineté fiscale jurassienne est limitée par le droit fédéral et les
+conventions internationales en matière de double imposition.
+Impôt de
+succession
+
+Art. 2 1 La dévolution de biens par succession est soumise à l'impôt de
+succession.
+2
+
+Les dévolutions imposables comprennent notamment celles qui sont faites
+par succession légale ou par disposition pour cause de mort au sens du Code
+civil suisse2), en particulier l'institution d'héritier, le legs, la donation ou la
+création d'une fondation pour cause de mort et la substitution
+fidéicommissaire.
 3
 
-Lorsqu'elle porte sur des biens mobiliers, elle est passible de la taxe quel
-que soit l'endroit où se trouvent ces biens, si à son décès le défunt avait
-domicile dans le Canton.
-
-4
-
-A l'acquisition pour cause de mort est assimilée celle par libéralité en
-avancement d'hoirie (art. 626 CC).
-
-2. Taxe des
-donations
-a) Principe
-
-Art. 2 1 A la taxe des donations selon les dispositions de la présente loi est
-soumise toute acquisition d'immeubles situés dans le Canton, faite du chef de
-donation.
-2
-
-Dans le cas de pareille acquisition portant sur des biens mobiliers, cette taxe
-est de même due lorsqu'au moment de la donation le donateur avait domicile
-dans le Canton.
+A l'acquisition pour cause de mort est assimilée celle par libéralité à titre
+d’avancement d'hoirie (art. 626 CCS).
 
 1
 
 642.1
 
-b) Définition de
-la donation
+Impôt de
+donation
 
-Art. 3 1 Est réputée donation, au sens de la présente loi, toute libéralité
-volontaire et gratuite en espèces, choses ou droits de quelque genre que ce
-soit, y compris les renonciations à succession (art. 495 CC) et les fondations
-(art. 80 et suivants CC), ainsi que tout affranchissement d'obligations fait à
-titre gracieux.
+Art. 3 1 Est imposable à titre de donation toute libéralité de patrimoine
+volontaire et gratuite, y compris les renonciations à succession (art. 495
+CCS), la constitution d'une fondation (art. 80 ss CCS), la remise de dettes
+faite à titre gratuit, ainsi que les prestations d'assurances susceptibles de
+rachat qui sont échues du vivant du donateur.
 2
 
-Les actes juridiques à titre onéreux, dans lesquels la prestation de l'une des
-parties est en disproportion manifeste avec celle de l'autre partie, sont
-assimilés à une donation pour la différence de valeur entre les deux
-prestations.
+Un acte juridique à titre onéreux est une donation mixte lorsque la prestation
+de l'une des parties est en disproportion manifeste et volontaire avec celle de
+l'autre partie. La donation mixte est soumise à l'impôt pour la différence de
+valeur existant entre la prestation et la contre-prestation.
 
 3
 
-Les motifs et intentions dont la donation procède n'ont aucun effet quant à
-l'applicabilité de la taxe.
-3. Dispositions
-communes
-a) Définition de
-l'immeuble
+Naissance de la
+créance fiscale
 
-Art. 4 1 Sont réputés immeubles, au sens des articles 1er et 2 de la présente
-loi, les biens spécifiés en l'article 655 du Code civil suisse.
+Les motifs de la donation n’ont aucun effet sur l’imposition.
+
+Art. 4 La créance d'impôt naît :
+a) au moment de l'ouverture de la succession, lorsque les biens sont dévolus
+pour cause de mort;
+b) au moment de l'ouverture de la substitution fidéicommissaire, lorsque les
+biens sont dévolus à l'appelé;
+c) au moment de l'exécution de la libéralité, lorsque les biens sont dévolus
+par donation;
+d) lorsque les héritiers présumés ont obtenu l'envoi en possession des biens
+de l'absent (art. 546 CCS) en cas d'absence;
+e) au moment où la condition se réalise, lorsque la dévolution est soumise à
+une condition suspensive;
+f) au moment de l’acquisition des biens dans tous les cas.
+
+Terminologie
+
+Art. 5 Les termes de la présente loi désignant des personnes s'appliquent
+indifféremment aux femmes et aux hommes.
+
+Dispositions
+communes
+a) Définition des
+immeubles
+
+Art. 6 1 Sont réputés immeubles au sens de la présente loi les biens définis à
+l'article 655 du Code civil suisse2).
 
 b) Définition du
 domicile
 
 2
 
-Le domicile visé auxdits articles est déterminé par les prescriptions sur la
-matière du même Code (art. 23 à 26).
+Le domicile et le séjour se déterminent conformément à l’article 7 de la loi
+d'impôt3).
 3
 
-Dans le cas de succession d'une personne déclarée absente par l'autorité
+Dans le cas de succession d'une personne déclarée absente par l’autorité
 jurassienne, est réputé dernier domicile de cette personne le siège de
-l'autorité tutélaire qui administre ses biens.
-SECTION 2 : Obligation d'acquitter la taxe
-1. Principe
-
-Art. 5 1 La taxe est due par celui qui acquiert des biens à teneur des articles
-1er et 2 de la présente loi.
-2
-
-Le domicile et la citoyenneté de l'acquéreur n'ont aucun effet sur cette
-obligation.
-2. Exemptions
-
-Art. 6 1 Sont exemptés de la taxe des successions et donations :
-1. l'Etat;
-2. les communes municipales, y compris les communes mixtes, et leurs
-sections;
-3. les Eglises reconnues et les paroisses;
-4. les communes bourgeoises exerçant l'aide sociale de leurs ressortissants,
-pour les biens échéant à leur fonds des pauvres;
+l’autorité tutélaire qui administre ses biens.
 
 2
 
 642.1
-5. les établissements et fondations publics et d'utilité générale, de
-bienfaisance ou religieux du Canton, en particulier les hôpitaux,
-établissements psychiatriques, homes pour personnes âgées, homes pour
-enfants, écoles et institutions d'instruction, maisons d'éducation, caisses
-d'invalidité, de maladie et de retraite, théâtres, bibliothèques et musées; si
-une institution ou fondation privée, ou une association ou société ayant
-son siège dans le canton du Jura, établit au moyen de ses statuts et
-comptes qu'elle cherche à atteindre un but analogue à celui des
-institutions susmentionnées, elle a également droit à exemption de la taxe.
+
+CHAPITRE ll : Assujettissement à l'impôt
+I. Principe
+
+Art. 7 1 Est assujettie à l'impôt la personne qui acquiert des biens au sens
+des articles qui précèdent, à savoir l'héritier légal, institué, grevé ou appelé, le
+légataire, le donataire ou tout autre ayant droit.
 2
 
-La décision y relative est de la compétence du Département des Finances3)
-(dénommé ci-après : "Département"). Celui-ci peut de même, sur production
-des preuves nécessaires, exonérer entièrement ou partiellement de la taxe
-des assujettis du genre spécifié au présent article qui sont établis hors du
-Canton, si et dans la mesure où le canton ou l'Etat dont il s'agit use de
-réciprocité.
-3
+Si elle décède, ses héritiers lui succèdent dans ses droits et ses obligations.
 
-Quant à la Confédération et aux établissements, fondations et fonds en
-relevant, c'est la législation fédérale qui fait règle.
+II. Epoux,
+partenaires
+enregistrés et
+personnes sous
+autorité
+parentale ou
+sous tutelle
 
-3. Pluralité
-d'assujettis
-a) Taxe des
-donations
+Art. 8 1 Chacun des époux ou des partenaires enregistrés est assujetti
+personnellement à l'impôt.
 
-Art. 7 1 Lorsqu'une donation est faite à plusieurs personnes en commun,
-chacune d'elles ne doit la taxe que pour la part lui revenant.
-2
-
-Les conventions particulières entre donataires, ainsi que les dispositions
-prises par le donateur, n'ont aucun effet sur l'obligation de payer la taxe en
-soi, ni sur l'étendue et la répartition de cette dernière.
-
-b) Taxe des
-successions
-
-Art. 8 1 La taxe des successions grève l'héritage comme tel, et, s'il y a
-plusieurs héritiers, ils sont tous tenus solidairement de sa totalité jusqu'à
-concurrence de leur propre part.
-2
-
-L'héritier doit la taxe également pour les légataires et les donataires pour
-cause de mort, aux taux applicables à ces personnes. Il a toutefois un recours
-légal sur elles de ce chef et il lui est loisible de déduire les taxes payées pour
-elles du montant des legs ou des donations, soit de retenir les choses léguées
-ou données jusqu'à remboursement des taxes. Les légataires ou donataires,
-lorsqu'ils sont plusieurs, ne sont toutefois pas tenus solidairement de ce
-remboursement envers lui.
-3
-
-Lorsqu'il n'y a pas d'héritier assujetti à la taxe, les légataires et les
-donataires pour cause de mort acquittent celle-ci.
-
-3
-
-642.1
-
-c) Substitution
+III. Substitution
 fidéicommissaire
 
-Art. 9 1 Lorsque l'héritier doit rendre la succession à un appelé, il peut
-déduire des biens à remettre de ce chef toute la taxe par lui acquittée pour sa
-propre personne, et cela aussi lorsque l'appelé ne serait personnellement
-assujetti à aucune taxe ou seulement à une taxe moindre que le grevé.
+Art. 9 1 Lorsque l’héritier grevé doit rendre la succession à un héritier appelé,
+il peut prélever sur les biens à remettre un montant équivalent à l’impôt de
+succession qu’il a acquitté.
+
 2
 
-Si d'autre part l'appelé est soumis personnellement à une taxe plus forte que
-le grevé, il est tenu d'acquitter la différence à l'entrée en possession de
-l'héritage.
-SECTION 3 : Taux de la taxe
-1. Taxe de base
+La personne sous autorité parentale ou sous tutelle qui participe à une
+succession ou à une donation est assujettie personnellement à l'impôt.
 
-Art. 10 1 La taxe des successions et donations est la suivante :
-1. pour les descendants du défunt ou du donateur, le 1 % des biens acquis;
-2. pour le conjoint, le 1 % dans le cas où il existe des descendants issus du
-mariage avec le défunt ou le donateur, et le 2½ % lorsque tel n'est pas le
-cas;
-3. pour les père et mère, ainsi que pour les enfants du conjoint, le 5 %;
-4. pour les frères et sœurs du même lit, ou consanguins et utérins, ainsi que
-pour les grands-parents, le 7½ %;
-5. pour les arrière-grands-parents, les gendres et brus, les beaux-parents, le
-conjoint du père ou de la mère ("parâtre" ou "marâtre"), les petits-enfants
-du conjoint, les enfants qui étaient placés chez le défunt et les employés
-de maison ayant au moins quinze ans de service dans la famille dont il
-s'agit, le 10 %;
-6. pour l'oncle et la tante, le neveu et la nièce, le 12½ %;
-7. pour le grand-oncle et la grand-tante, le petit-neveu et la petite-nièce, les
-cousins et cousines, le 15 %;
-8. pour les autres parents et les personnes sans parenté avec le défunt ou le
-donateur, le 20 %.
 2
 
-La parenté naturelle est, du côté maternel, assimilée dans tous les cas à la
-parenté légitime; du côté paternel, en revanche, seulement s'il y a eu
-reconnaissance conformément aux dispositions du Code civil suisse.
+Si l’héritier grevé est soumis à un impôt plus élevé que l’héritier appelé, ce
+dernier n’est soumis à aucun impôt.
 3
 
-Les liens de parenté fondés sur l'adoption sont assimilés à la parenté
-légitime à tous les degrés.
+Si l’héritier appelé est soumis à un impôt plus élevé que l’héritier grevé, il est
+tenu d’acquitter la différence au moment du transfert du patrimoine en sa
+faveur.
 4
 
-Le taux prévu pour les enfants placés est applicable lorsque les parents
-nourriciers ont pourvu pendant au moins cinq ans à l'entretien et à l'éducation
-de l'enfant comme s'il s'était agi de leur descendant.
+IV. Exonérations
+A. Personnes
+physiques
+
+Les montants d’impôt acquittés par l’héritier grevé ne portent pas intérêt.
+
+Art. 10 Sont exonérés de l'impôt de succession et de donation pour les biens
+acquis :
+a) le conjoint et le partenaire enregistré du défunt ou du donateur;
+b) les descendants du défunt ou du donateur, l'article 22, alinéa 3, étant
+réservé.
+
+B. Collectivités
+publiques et
+personnes
+morales
+a) En général
+
+Art. 11 1 Sont exonérées de l'impôt de succession et de donation les
+collectivités publiques et les personnes morales qui, lors de l'acquisition de
+biens, remplissent les conditions d'exonération prévues à l'article 69, alinéas 1
+et 2, de la loi d'impôt3).
+
+3
+
+642.1
+
+2
+
+Les collectivités publiques et les personnes morales sises hors du Canton
+peuvent, sur production des preuves nécessaires, être exonérées entièrement
+ou partiellement de l'impôt, lorsque le canton ou l’Etat concerné use de
+réciprocité par convention.
+
+3
+
+Les décisions au sens du présent article sont de la compétence du Service
+des contributions. La compétence du Gouvernement au sens de l'article 69,
+alinéa 2, de la loi d'impôt3) est réservée.
+b) Sur décision
+du
+Gouvernement
+
+Art. 12 1 Le Gouvernement peut, sur demande, accorder un privilège fiscal à
+tout repreneur d’une entreprise ou d’une partie de celle-ci, lorsque :
+a) l'entreprise sert l’intérêt de l’économie jurassienne;
+b) il s'agit de faciliter le transfert en vue d’une transformation, d’une
+modification des structures, d’une fusion ou d’une scission d'entreprises
+dans l'intérêt de l'économie jurassienne.
+2
+
+Le privilège consiste en une exonération totale ou partielle de l’impôt de
+succession ou de donation.
+3
+
+Si les conditions auxquelles le privilège est subordonné ne sont pas
+respectées, celui-ci est révocable avec effet rétroactif à la date de l'octroi.
+
+CHAPITRE III : Estimation des biens
+I. Principes
+
+Art. 13 1 Les biens sont estimés à la valeur vénale au moment de la
+naissance de la créance fiscale (art. 4). Les articles 14 à 18 sont réservés.
+2
+
+II. Règles
+particulières
+A. Immeubles
+
+Il incombe au bénéficiaire d'établir la valeur des biens acquis.
+
+Art. 14 1 Les immeubles et les forces hydrauliques sont estimés à la valeur
+officielle.
+2
+
+Toutefois, les immeubles agricoles et sylvicoles sont estimés à la valeur de
+rendement.
+
+B. Titres,
+créances et
+droits
+
+Art. 15 1 Les titres cotés en bourse sont estimés au cours du jour de leur
+acquisition à titre de succession ou de donation ou du dernier cours connu.
 
 4
 
 642.1
 
-2. Taxe
-additionnelle
-
-Art. 11 1 Outre la taxe ordinaire selon l'article 10 qui précède, il est perçu une
-taxe additionnelle, savoir :
-1. pour les descendants du défunt ou donateur, ainsi que pour son conjoint,
-quand des descendants sont issus du mariage :
-lorsque les biens acquis font plus de 50 000 francs et jusqu'à 100 000
-francs, le 25 % de la taxe ordinaire;
-lorsqu'ils font plus de 100 000 francs et
-jusqu'à 150 000 francs, le 50 %;
-lorsqu'ils font plus de 150 000 francs et
-jusqu'à 200 000 francs, le 75 %;
-lorsqu'ils font plus de 200 000 francs et
-jusqu'à 300 000 francs, le 100 %;
-lorsqu'ils font plus de 300 000 francs et
-jusqu'à 400 000 francs, le 125 %;
-lorsqu'ils font plus de 400 000 francs et
-jusqu'à 600 000 francs, le 150 %;
-lorsqu'ils font plus de 600 000 francs et
-jusqu'à 800 000 francs, le 175 %;
-lorsqu'ils font plus de 800 000 francs, le 200%;
-2. pour tous les autres bénéficiaires :
-lorsque les biens acquis font plus de 25 000 francs et jusqu'à 50 000 francs,
-le 25 % de la taxe ordinaire;
-lorsqu'ils font plus de 50 000 francs et jusqu'à 75 000 francs, le 50 %;
-lorsqu'ils font plus de 75 000 francs et jusqu'à 100 000 francs, le 75 %;
-lorsqu'ils font plus de 100 000 francs, le 100 %.
 2
 
-Pour la détermination de la taxe additionnelle, les montants des diverses
-donations faites par le donateur à un même donataire seront additionnés, s'il
-ne s'est pas écoulé plus de cinq ans entre elles. Dans les mêmes conditions,
-les biens acquis pour cause de mort seront additionnés à ceux reçus par
-donations antérieures du défunt.
+Les titres non cotés en bourse au cours de l'année fiscale de leur acquisition
+à titre de succession ou de donation, sont évalués conformément à l'article
+45, alinéa 1bis, de la loi d'impôt3).
+3
 
-3. Condition par
-rapport aux
-droits de
-mutation
+Si la valeur des titres au sens de l'alinéa 2 a varié de plus ou moins 25 % au
+vu de la valeur fiscale de l'entreprise au moment du décès ou de la donation,
+les titres sont estimés en tenant compte de cette seconde valeur.
+4
 
-Art. 12 1 En tant que l'objet de l'acquisition pour cause de mort ou de la
-donation est constitué par des immeubles, la taxe des successions ou
-donations n'est à payer que dans la mesure où elle excède les droits de
-mutation dus pour le transfert immédiat de propriété du défunt ou donateur
-aux héritiers, légataires ou donataires. Lorsque des immeubles constituant
-une succession passent d'abord à une communauté héréditaire, les droits de
-mutation dus par cette dernière elle-même peuvent seuls être imputés sur la
-taxe.
+Les créances et les droits sont évalués par analogie à l'article 45, alinéa 3,
+de la loi d'impôt3).
+C. Prestations
+d'assurances
+
+Art. 16 Les prestations découlant de contrats d’assurance sont estimées à la
+somme d’assurance versée, à défaut à la valeur de rachat.
+
+D. Prestations
+périodiques
+
+Art. 17 Lorsqu’il y a constitution, transfert ou renonciation à un droit
+d'usufruit, à un droit d'habitation ou à une autre prestation périodique,
+l’évaluation est effectuée selon la valeur capitalisée.
+
+E. Majoration de
+l'impôt
+
+Art. 18 Si le paiement de l'impôt est mis par le défunt à la charge de la
+succession ou si le donateur le prend à sa charge, les dévolutions et les
+libéralités concernées sont majorées du montant de l'impôt correspondant.
+
+III. Déductions
+
+Art. 19 1 Sont déduits des biens acquis :
+a) les dettes du défunt et les dettes mises à la charge du bénéficiaire d’une
+libéralité entre vifs;
+b) les dettes de la succession;
+c) les legs ou les donations imposés par le défunt.
+2
+
+Lorsque, dans les autres cas d'acquisition de biens soumis à l'impôt, la
+valeur des biens se trouve diminuée du fait d’une prestation imposée par le
+défunt ou le donateur, la somme y relative peut être déduite.
+3
+
+La déduction n'a lieu que dans la mesure où les dettes au sens des alinéas 1
+et 2 réduisent effectivement la valeur des biens acquis par le bénéficiaire.
+4
+
+Il incombe au bénéficiaire d'établir les montants des déductions.
 
 5
 
 642.1
 
+5
+
+Les engagements pris par le défunt, pour le compte de tiers notamment, à
+titre de caution, les hypothèques consenties et les gages constitués sur des
+biens de la succession en garantie de dettes dues par des tiers ne donnent
+lieu à aucune déduction.
+
+CHAPITRE IV : Calcul de l’impôt
+Principe
+
+Art. 20 Le montant de l'impôt est déterminé en multipliant la valeur des biens
+acquis (art. 13 à 17), moins les déductions (art. 19), par le taux d'imposition
+de la catégorie de bénéficiaires concernée (art. 22).
+
+Seuil
+d'imposition
+
+Art. 21 1 L'acquisition de biens de moins de 10 000 francs n'est pas
+imposable.
 2
 
-Dans le cas où des immeubles passent à plusieurs héritiers, légataires ou
-donataires, chacun de ceux-ci peut exiger que le montant des droits de
-mutation payés soit déduit proportionnellement à sa part d'immeubles de la
-taxe des successions ou donations par lui due, et cela sans égard à la
-question de savoir si et dans quelle mesure il a acquitté personnellement ces
-droits. Les contestations entre héritiers au sujet de la quote à déduire seront
-vidées par le juge administratif du district sur le territoire duquel est situé
-l'immeuble.
+Toutefois, les biens que le bénéficiaire a acquis de la même personne durant
+les cinq années précédant celle du décès ou de la dernière donation sont
+cumulés. Si le montant cumulé dépasse 10 000 francs, l'ensemble est soumis
+à l'impôt.
+
+Taux
+d'imposition
+
+Art. 22 1 Le taux d'imposition des successions et donations est le suivant :
+1. 7 %, pour les ascendants, les enfants du conjoint, de l’ex-conjoint, du
+partenaire enregistré, de l’ex-partenaire enregistré, ainsi que leurs
+descendants, les enfants placés ou confiés;
+2. 14 %, pour les frères et sœurs, le conjoint des ascendants, le concubin qui
+fait ménage commun depuis plus de dix ans avec le défunt ou le donateur,
+ainsi que pour ses descendants et ceux de l'ex-concubin qui a fait ménage
+commun durant plus de 10 ans;
+3. 21 %, pour les oncles et les tantes, les neveux et les nièces, les cousins et
+les cousines, les beaux-frères et les belles-soeurs;
+4. 35 %, pour les autres parents et les personnes sans parenté avec le
+défunt ou le donateur.
+2
+
+Sont des enfants placés ou confiés au sens de l'alinéa 1, chiffre 1,
+respectivement des descendants de l'ex-concubin au sens de l'alinéa 1,
+chiffre 2, ceux dont le défunt ou le donateur a pourvu pendant au moins cinq
+ans à leur entretien et à leur éducation comme s'il s'était agi de leurs
+descendants.
+
 3
 
-Les droits de mutation ne sont pas imputables sur la taxe des successions et
-donations lorsque le transfert de propriété des immeubles au registre foncier a
-lieu plus de deux ans après le paiement de cette taxe.
-SECTION 4 : Détermination de la taxe
-1. Principe
-
-Art. 13 1 La taxe due est calculée sur la base des biens acquis par l'assujetti,
-sous réserve des défalcations prévues aux articles qui suivent. Les
-acquisitions de biens de moins de 1 000 francs sont exonérées.
-2
-
-C'est à l'assujetti d'établir la valeur des biens acquis ainsi que les montants
-qu'il entend défalquer.
-2. Défalcations
-a) ordinaires
-
-Art. 14 1 L'héritier a le droit de défalquer des biens acquis les dettes qui les
-grèvent ainsi que les legs et donations à lui imposés par le défunt. Demeure
-réservé, au surplus, le recours prévu en l'article 8, alinéa 2, de la présente loi.
-2
-
-Lorsque, dans les autres cas d'acquisition de biens soumis à la taxe, la
-valeur des biens se trouve diminuée effectivement du fait d'une prestation
-imposée par le défunt ou le donateur, la somme y relative peut de même être
-défalquée. Les défalcations de cette espèce se calculent conformément aux
-articles 18 et 19 de la présente loi.
-3
-
-b) extraordinaires
-
-Le cas de substitution fidéicommissaire est régi par l'article 9 ci-dessus.
-
-Art. 15 1 Des biens nets déterminés conformément à l'article 13, il peut être
-déduit :
-1. une somme de 500 francs, lorsque l'acquisition totale de biens ne fait pas
-plus de 2 000 francs;
+Le taux de l'alinéa 1, chiffre 1, est réduit de moitié pour les descendants du
+défunt ou du donateur imposé d’après la dépense au sens de l’article 54 de la
+loi d'impôt3).
 
 6
 
 642.1
-2. la valeur des donations faites volontairement par l'acquéreur, sur sa part
-de biens, à une corporation, un établissement, une fondation, une
-association ou une société selon l'article 6 de la présente loi, et
-effectivement exécutées avant remise de la déclaration prescrite en
-l'article 20 ci-après;
-3. une somme de 2 000 francs, dans le cas de donation à des descendants,
-lorsque la valeur totale de la libéralité ne dépasse pas 5 000 francs;
-4. une somme de 5 000 francs pour chaque souche d'enfants, dans le cas
-d'acquisition pour cause de mort par des descendants, lorsque la part
-revenant à chacune ne dépasse pas 20 000 francs;
-5. une somme de 5 000 francs, dans le cas d'acquisition pour cause de mort
-par le conjoint, lorsque la valeur totale des biens soumis à la taxe ne
-dépasse pas 20 000 francs;
-6. dans le cas d'acquisition pour cause de mort par le conjoint, les
-descendants, père et mère, frères et sœurs, qui vivaient en commun
-ménage avec le défunt, le mobilier passé à ces personnes;
-7. une somme de 3 000 francs dans le cas de donations et legs faits sous la
-condition expresse qu'ils serviront à l'éducation ou à l'instruction
-professionnelle du bénéficiaire.
+
+CHAPITRE V : Droits et obligations
+Droits du
+contribuable
+
+Art. 23 Les articles 133 à 137 de la loi d'impôt3) sont applicables par
+analogie.
+
+Obligation de
+collaborer
+
+Art. 24 1 La personne qui est assujettie à l’impôt (art. 7 ss) a l’obligation de
+remettre au Service des contributions une déclaration exacte, complète et
+signée par le bénéficiaire ou un représentant et d'y joindre toutes les pièces
+utiles.
 2
 
-Pour la détermination de la part échue à un bénéficiaire au sens du présent
-article, les montants des diverses donations reçues du même donateur seront
-additionnés, s'il ne s'est pas écoulé plus de cinq ans entre elles. Dans les
-mêmes conditions, les biens acquis pour cause de mort seront additionnés
-avec ceux reçus par donations antérieures du défunt. Les donations de
-l'espèce sous chiffre 7 ci-dessus qui se renouvellent périodiquement ne
-peuvent cependant être additionnées.
-3. Estimation des
-biens
-a) Principe
+Pour le surplus, les articles 138 alinéas 2, 3 et 5, et 139 de la loi d'impôt3)
+sont applicables par analogie.
+Taxation d'office
 
-Art. 16 Pour la détermination de la taxe, les biens, titres, créances et droits
-reçus en donation ou pour cause de mort seront, sous réserve des
-dispositions qui suivent, estimés à leur valeur vénale au moment de
-l'acquisition.
+Art. 25 1 Le contribuable est taxé d’office si, malgré sommation, il n’a pas
+satisfait à ses obligations (art. 24) ou si ses éléments imposables ne peuvent
+être déterminés avec toute la précision voulue faute de données suffisantes.
+2
 
-b) Immeubles
+Dans ce cas, l'autorité procède par une appréciation équitable des pièces au
+dossier et des circonstances.
+Obligation de
+signaler
 
-Art. 17 Lorsqu'il s'agit d'immeubles ou de forces hydrauliques, la valeur
-officielle est applicable.
+Art. 26 1 Toutes les autorités et tous les fonctionnaires du Canton et des
+communes, ainsi que les notaires qui pratiquent dans le Canton, sont tenus
+de signaler au Service des contributions, par le Bureau des personnes
+morales et des autres impôts, dans les 30 jours, les cas soumis à l'impôt dont
+ils ont connaissance dans l’exercice de leur fonction.
+2
 
-c) Titres
+Le Service de l’état civil et des habitants remet régulièrement au Service des
+contributions un extrait de son registre des décès.
+CHAPITRE VI : Procédure et voies de droit
+Déclaration
+d’impôt
 
-Art. 18 En ce qui concerne les titres régulièrement cotés en bourse, c'est le
-cours de la cote qui fait règle.
+Art. 27 1 En cas de succession, la Recette et administration de district envoie
+une déclaration de succession à la personne assujettie.
+2
+
+En cas de donation, la personne assujettie requiert du Service des
+contributions, par le Bureau des personnes morales et des autres impôts,
+l'envoi d'une déclaration de donation, dans les 30 jours après acquisition du
+bien.
 
 7
 
 642.1
 
-d) Prestations
-périodiques
-
-Art. 19 Lorsque l'acquisition de biens porte sur une rente viagère ou une
-autre prestation périodique (usufruit, droit d'habitation ou d'usage, etc.), ou
-qu'il s'agit d'un contrat constitutif de rente alimentaire, la taxe est calculée sur
-la somme qu'exigerait un bon établissement financier pour servir une rente
-viagère équivalente à la valeur de la prestation.
-SECTION 5 : Taxation
-
-1. Principe
-
-Art. 20 1 La taxation a lieu sur la base d'une déclaration de succession ou de
-donation à faire par l'assujetti. Pour les mineurs ainsi que les interdits, c'est le
-détenteur de l'autorité parentale, ou le tuteur, qui est tenu de présenter cette
-déclaration et, pour les absents pourvus d'un curateur, ce dernier.
-2
-
-L'assujetti, ou son représentant, est tenu de fournir au Service des
-contributions, sur demande, les preuves nécessaires concernant la
-provenance, la nature et la valeur des biens acquis, en produisant tous les
-documents et pièces y relatifs.
 3
 
-Les pièces d'un inventaire officiel ou d'une liquidation officielle de succession
-seront soumises audit service, sur demande, par les organes préposés à
-l'inventaire ou à la liquidation.
+La déclaration d’impôt, accompagnée de tous les documents utiles, doit être
+déposée auprès du Service des contributions, par le Bureau des personnes
+morales et des autres impôts, dans les 30 jours suivant la réception de la
+déclaration. Une prolongation de délai peut être demandée à la Recette et
+Administration de district compétente en cas de succession et au Bureau des
+personnes morales et des autres impôts en cas de donation.
 
-2. Déclaration
-a) Forme et
-contenu
+4
 
-Art. 21 1 La déclaration sera présentée par écrit et énoncera :
-1. les nom, prénom, lieu d'origine et domicile du défunt ou donateur;
-2. dans le cas d'acquisition de biens pour cause de mort, les jour et lieu du
-décès;
-3. les nom, prénom et domicile de l'assujetti;
-4. la parenté existant entre celui-ci et le défunt ou le donateur;
-5. dans le cas d'acquisition de biens par legs ou par donation pour cause de
-mort, ainsi que dans celui de pacte de renonciation à succession et dans
-celui de reddition de la succession à un appelé, les nom, prénom et
-domicile de l'héritier ou du grevé;
-6. les biens acquis, avec indication de leur valeur brute et nette (fortune,
-dettes et charges);
-7. la date de l'acquisition des biens, savoir dans le cas d'acquisition pour
-cause de mort par des héritiers ou des appelés, le jour de l'adition
-d'hérédité, dans le cas de legs ou donation pour cause de mort le jour de
-l'échéance de la libéralité, lorsque le défunt l'a expressément réglée (art.
-562 et 567 à 569 CC), et dans le cas de donation entre vifs le jour de
-l'exécution ou de l'échéance.
+Lorsqu’une succession échoit à plusieurs héritiers, ceux-ci peuvent déposer
+une déclaration commune, chacun répondant du dépôt régulier et ponctuel de
+celle-ci.
+
+Prescription du
+droit de taxer
+
+Art. 28 1 Le droit de procéder à la taxation se prescrit par cinq ans à compter
+du moment où le contribuable déclare le cas d'imposition à l'autorité (art. 24,
+al. 1, et 27, al. 3).
+2
+
+Pour le surplus, la prescription du droit de taxer est régie par l'article 151,
+alinéas 2 à 4, de la loi d'impôt3).
+
+Voies de droit
+
+Art. 29 Les articles 157 à 175 de la loi d'impôt3) relatifs à la réclamation, aux
+recours, à la révision, aux erreurs de calcul et de transcription et au rappel
+d'impôt, ainsi que la législation d'application de ceux-ci, s'appliquent par
+analogie aux voies de droit contre les décisions rendues en application de la
+présente loi.
+CHAPITRE VII : Perception
+
+Echéance
+
+Art. 30 L’impôt est échu au moment de la notification de la décision de
+taxation.
+
+Délai de
+paiement et
+intérêt moratoire
+
+Art. 31 1 L’impôt, l'amende et les frais doivent être acquittés dans les 30 jours
+dès leur échéance.
+2
+
+Ils portent intérêt s'ils n'ont pas été acquittés dans le délai de paiement.
+
+3
+
+Le Gouvernement fixe pour chaque année fiscale le taux d'intérêt moratoire
+conformément à l'article 181a de la loi d'impôt3).
 
 8
 
 642.1
 
+Dation en
+paiement
+
+Art. 32 1 Moyennant l’accord du contribuable et de l’Etat, l'impôt peut être
+acquitté au moyen de biens culturels.
 2
 
-La déclaration doit être faite également lorsque l'acquéreur des biens est
-d'avis que ceux-ci n'atteignent pas le montant passible de la taxe.
+Solidarité
 
+Le Parlement fixe par voie de décret les modalités de la dation en paiement.
+
+Art. 33 1 Si une succession ou une donation comporte plusieurs bénéficiaires,
+ceux-ci sont solidairement responsables du paiement de l’impôt jusqu'à
+concurrence de leur propre part.
+2
+
+Si le paiement de l'impôt ne peut pas être obtenu du donataire, le donateur
+en répond subsidiairement de manière solidaire.
 3
 
-Les pièces concernant la cause de l'acquisition de biens, telles que
-testaments et extraits d'iceux, pactes successoraux, actes de donation et
-autres analogues, seront jointes à la déclaration en original ou en copie
-vidimée. Est réservée l'exigence d'autres preuves prévue en l'article 20, alinéa
-2, ci-dessus.
-4
+Les conventions entre donataires ou toutes dispositions prises par le défunt
+ou le donateur contraires aux alinéas 1 et 2 n'ont aucun effet sur l'obligation
+de payer l'impôt, ni sur l'étendue et la répartition de celui-ci.
+Prescription du
+droit de percevoir
 
-b) Lieu où elle
-doit être faite
+Art. 34 L'article 182 de la loi d'impôt3) s'applique par analogie à la
+prescription du droit de percevoir l'impôt auprès du bénéficiaire et du donateur
+(art. 33, al. 2).
 
-La déclaration doit être signée de l'assujetti ou de son représentant.
+Remise d’impôt
 
-Art. 22 1 La déclaration sera présentée à la Recette et Administration du
-district où le défunt ou le donateur avait son domicile à l'époque de sa mort ou
-de la donation.
+Art. 35 Les articles 185 et suivants de la loi d’impôt3) et la législation
+d'exécution de ceux-ci s'appliquent par analogie en matière de remise de
+l’impôt de succession ou de donation.
+
+Restitution de
+l'impôt
+
+Art. 36 L'article 188 de la loi d'impôt3) s'applique à la restitution de l'impôt de
+succession ou de donation.
+
+Part des
+communes
+
+Art. 37 1 La commune municipale ou mixte dans laquelle était domicilié le
+défunt ou le donateur au moment de la naissance de la créance fiscale (art. 4)
+reçoit le 20 % du produit de l’impôt de succession et de donation.
 2
 
-Dans le cas d'immeubles hérités ou reçus d'une personne domiciliée hors du
-Canton, la déclaration sera faite à la Recette et Administration du district dans
-lequel se trouvent les immeubles, ou la partie en ayant le plus de valeur selon
-l'estimation cadastrale.
-c) Délai de
-présentation
+Si le défunt ou le donateur était sous tutelle, ou absent et pourvu d’un
+curateur, ladite part revient à la commune du siège de l’autorité tutélaire
+compétente.
+3
 
-Art. 23 1 Doivent présenter la déclaration :
-1. l'héritier, dans les trente jours qui suivent l'expiration du délai pour répudier
-la succession (art. 567 à 569 CC);
-2. le légataire ainsi que le donataire pour cause de mort, dans les trente jours
-qui suivent celui dès lequel action en délivrance du legs ou de la donation
-peut être intentée aux héritiers (art. 562 CC);
-3. le renonçant à succession, dans les trente jours de la conclusion du pacte
-de renonciation;
-4. l'appelé, dans les trente jours du transfert de la succession;
-5. le donataire, dans les trente jours de l'exécution ou de l'échéance de la
-donation;
-6. l'héritier d'un absent, dans les trente jours de la signification du jugement
-prononçant l'absence.
-2
-
-Lorsqu'une succession échoit à plusieurs personnes (héritiers, grevés,
-légataires et donataires pour cause de mort), il peut être présenté une
-déclaration collective dans le délai prévu sous chiffre 1 ci-dessus. Tous les
-intéressés répondent, à cet égard, de la présentation régulière et faite en
-temps utile de la déclaration.
+Dans le cas de l'article premier, lettre c, lorsque le domicile du défunt ou du
+donateur se trouve hors du Canton ou hors de Suisse, la part revient à la
+commune municipale ou mixte du lieu de situation de l’immeuble soumis à
+l’impôt.
 
 9
 
 642.1
 
-3. Taxation
-officielle
-a) Préliminaires
+CHAPITRE VIII : Garantie de la créance fiscale
+Hypothèque
+légale
 
-Art. 24 1 Le chef de la Recette et Administration de district envoie
-immédiatement la déclaration reçue, avec toutes les pièces l'accompagnant,
-au Service des contributions.
+Art. 38 1 Les immeubles et les forces hydrauliques imposables sont grevés
+d'une hypothèque légale au profit de l'Etat et de la commune.
 2
 
-Celui-ci l'examine et pourvoit aux vérifications nécessaires concernant son
-exactitude. L'assujetti, ou son représentant, ainsi que toutes autorités et tous
-fonctionnaires de l'Etat et des communes sont tenus de fournir gratuitement
-les renseignements requis et de produire les pièces demandées.
-b) Audition de
-l'assujetti
+L'hypothèque légale existe sans inscription et prime tous les autres droits de
+gage. L'Etat précède la commune.
 
-Art. 25 1 Si le Service des contributions trouve insuffisante la déclaration ou
-doute de l'exactitude des indications qui y sont données, il entendra l'assujetti
-ou son représentant légal.
-2
-
-Cette audition aura lieu en règle générale par écrit, des questions
-déterminées étant posées à l'intéressé et un délai d'au moins quatorze jours
-lui étant fixé pour répondre. Il pourra aussi être posé à l'intéressé, sous
-fixation d'un même délai, les questions nécessaires pour éclaircir le cas.
 3
 
-Il est loisible à l'assujetti de demander, pendant le délai de réponse, une
-audition verbale, pour laquelle il sera cité à comparaître. Cette audition sera
-effectuée par le chef du Service des contributions ou encore par un
-fonctionnaire que désigne celui-ci. Il en sera dressé un procès-verbal, à signer
-par toutes les personnes participant à l'audition.
-4
+Elle garantit l'impôt de succession et de donation afférent aux immeubles et
+aux forces hydrauliques dès la naissance de la créance fiscale.
 
-L'audition par écrit, les questions posées à titre de renseignement et la
-citation à fin d'audition verbale feront l'objet d'une lettre recommandée.
+Sûretés,
+séquestre et
+radiation du
+Registre du
+commerce
 
-c) Effets du refus
-de renseigner
-
-Art. 26 1 Lorsque l'assujetti refuse de s'expliquer dans l'audition verbale ou
-écrite, ou de répondre aux questions qui lui sont posées à titre de
-renseignement, de même lorsqu'il laisse passer les délais à lui impartis ou
-qu'il fait défaut sans excuse à l'audience à lui fixée, procès-verbal en est
-dressé.
+Art. 39 1 Aux conditions de l'article 191 de la loi d'impôt3), le Service des
+contributions peut exiger des sûretés du contribuable afin de garantir la
+créance fiscale au sens de la présente loi.
 2
 
-Le contribuable qui a été taxé d'office peut déposer une opposition ou un
-recours contre cette décision uniquement pour le motif qu'elle est
-manifestement inexacte.10)
-3
+Les articles 191a et 191b de la loi d'impôt3) s'appliquent par analogie.
 
-…11)
+CHAPITRE IX : Dispositions pénales
+a) Infractions de
+droit administratif
+Violation des
+obligations de
+procédure
 
-10
-
-642.1
-
-d) Taxation et
-notification
-
-Art. 27 1 Une fois effectuées les recherches nécessaires et l'audition de
-l'assujetti, s'il y a lieu, ou une fois expirés sans résultat les délais fixés à celuici pour s'expliquer ou comparaître, le Service des contributions arrête d'office
-le montant de la taxe due, sur le vu des pièces. Lorsque l'assujetti n'a pas
-fourni les éclaircissements requis, ladite autorité procède à la taxation en
-appréciant équitablement les circonstances, réserve faite du cas de fraude
-prévu à l'article 38 de la présente loi.
+Art. 40 1 Est puni de l’amende celui qui, malgré sommation et de manière
+fautive, ne se conforme pas à une obligation qui lui incombe en vertu de la
+présente loi ou de ses mesures d’application.
 2
 
-Recours
+L’amende s’élève à 1 000 francs au plus, et à 10 000 francs au plus dans les
+cas graves ou de récidive.
 
-La taxation officielle est signifiée à l'assujetti par lettre chargée.
+Soustraction
+d'impôt et
+tentative
 
-Art. 28 1 Dans les trente jours dès la notification, l'assujetti peut recourir
-auprès de la Cour administrative contre la taxation officielle ou contre la
-décision concernant les frais.10)
+Art. 41 1 Est puni de l'amende le contribuable qui, intentionnellement ou par
+négligence, agit de manière qu'une taxation n’ait indûment pu se faire, ou
+qu'une taxation entrée en force soit incomplète, ou obtient une remise ou une
+restitution injustifiée d'impôt, ou encore celui qui tente intentionnellement de
+commettre une soustraction d'impôt.
 2
 
-La procédure est réglée d'après les dispositions du Code de procédure
-administrative4). Il n'y a pas de tentative de conciliation. Les émoluments
-judiciaires sont réglés par le tarif des émoluments de la Cour administrative.
-3
-
-La Cour administrative fixe le montant de la taxe en dernier ressort sur le vu
-du résultat de son enquête, sans être liée par les conclusions des parties ou
-par les évaluations faites en procédure de taxation.
-SECTION 6 : Perception de la taxe
-1. Paiement de
-la taxe
-
-Art. 29 1 L'assujetti est tenu de payer la taxe, sans autre sommation, entre
-les mains de la Recette et Administration de district à laquelle il a présenté la
-déclaration prescrite (art. 22 de la présente loi), et cela dans les trente jours
-de la signification de la taxation officielle, soit de la signification du jugement
-s'il avait recouru contre la taxation.
-2
-
-S'il ne s'acquitte pas dans ce délai, il doit un intérêt moratoire, dont le
-Département fixe le montant.
-2. Paiement au
-moyen de biens
-culturels
-
-Art. 29a5) 1 Moyennant l'accord de l'assujetti et de l'Etat, la taxe peut être
-acquittée au moyen de biens culturels.
-2
-
-Un décret en fixe les modalités.
-
-11
-
-642.1
-
-3. Recouvrement
-par voie de
-poursuites
-
-Art. 30 1 Dès que la taxation a passé en force de chose jugée, soit que le
-délai de recours ait expiré sans avoir été mis à profit par l'assujetti, soit que le
-jugement rendu sur recours ait été modifié, le Service des contributions en
-informe le chef de la Recette et Administration de district compétente pour la
-perception.
-2
-
-La taxation officielle selon l'article 27 ci-dessus demeurée inattaquée vaut
-jugement exécutoire au sens de l'article 80, alinéa 2, de la loi fédérale sur la
-poursuite pour dettes et la faillite6).
-4. Garantie de la
-taxe
-
-Art. 31 La taxe due est garantie par une hypothèque légale grevant les
-immeubles acquis par l'assujetti en donation ou pour cause de mort. Cette
-hypothèque prend rang après toutes celles dont les immeubles se trouvent
-déjà grevés au moment de l'acquisition et s'éteint dans les deux ans de la
-remise de la déclaration prescrite, si pendant ce délai il n'est pas procédé à la
-taxation officielle selon l'article 24 de la présente loi.
-
-5. Répétition de
-l'indu et
-perception
-complémentaire
-
-Art. 32 1 Si, par suite de la découverte ultérieure de dettes ou de charges
-réelles grevant les biens acquis et en diminuant effectivement la valeur, on
-constate que la taxe payée était trop élevée, l'assujetti a le droit de répéter
-l'indu.
-2
-
-Si, au contraire, par suite de la disparition ultérieure de dettes ou de charges
-réelles qui grevaient les biens acquis, on constate que la taxe payée était trop
-faible, il est loisible au Service des contributions de réclamer la différence.
-L'assujetti est tenu de déclarer dans les trente jours la disparition de dettes ou
-charges.
-3
-
-La répétition de l'indu se fera conformément aux dispositions du Code de
-procédure administrative.
-4
-
-La perception complémentaire peut, dans les cinq ans dès le paiement de la
-taxe, être portée par voie d'action devant la Cour administrative.
-
-5
-
-Il n'est dû aucun intérêt pour la taxe à restituer ou à acquitter
-complémentairement.
-
-12
-
-642.1
-
-6. Remboursement
-
-Art. 33 La taxe correspondante de succession ou donation doit être
-remboursée lorsque sont soumis à l'impôt sur le revenu selon la loi du
-26 octobre 1978 sur les impôts directs de l'Etat et des communes7) :
-a) des revalorisations de biens commerciaux ou des bénéfices, en
-application de l'article 33, alinéa 1, chiffre 2, lettre b, ou alinéa 2, de la loi
-sur les impôts directs de l'Etat et des communes et
-b) les distributions au sens de l'article 28, alinéa 1, lettre c, de la loi sur les
-impôts directs de l'Etat et des communes.
-SECTION 7 : Amende disciplinaire, procédure en cas de défaut et taxe
-répressive
-
-1. Amende
-disciplinaire
-
-Art. 34 1 L'assujetti qui n'observe pas les délais fixés aux articles 23 et 32 de
-la présente loi pour faire les déclarations prescrites est passible d'une
-amende disciplinaire de 5 à 100 francs.
-2
-
-Cette amende est prononcée par le Département, sur la proposition du
-Service des contributions et en ayant égard à l'importance du retard ainsi
-qu'aux autres circonstances entrant en ligne de compte. Elle est notifiée à
-l'intéressé par lettre recommandée.
-3
-
-Dans le cas où l'assujetti se soumet expressément ou tacitement à
-l'amende, la décision prononçant celle-ci est exécutoire comme un jugement
-administratif passé en force de chose jugée. Si au contraire l'assujetti entend
-faire opposition, il doit le déclarer par lettre recommandée au Service des
-contributions dans les dix jours dès la notification de l'amende, sur quoi
-l'affaire est déférée au juge pénal.
-2. Procédure en
-cas de défaut
-a) Principe
-
-Art. 35 1 Lorsque le Service des contributions a connaissance d'un cas de
-taxe après expiration du délai fixé pour faire la déclaration de succession ou
-de donation, ou celle selon l'article 32, alinéa 2, ci-dessus, sans que pareille
-déclaration ait été présentée, il saisit le Département aux fins d'infliger
-l'amende disciplinaire. En même temps il fixe à l'assujetti, par lettre
-recommandée, un délai de dix jours pour faire la déclaration.
-2
-
-Si l'assujetti obtempère à temps à cette sommation, l'affaire est vidée selon
-le mode ordinaire des articles 24 à 28 ci-dessus.
-3
-
-Si l'assujetti laisse passer le délai, il est passible de la taxe répressive
-prévue en l'article 38 de la présente loi.
-
-13
-
-642.1
-
-b) Obligation de
-signaler les cas
-de taxe
-
-Art. 36 1 Toutes autorités et tous fonctionnaires de l'Etat et des communes,
-ainsi que les notaires qui pratiquent dans le Canton, sont tenus de signaler au
-Service des contributions, dans les dix jours, les cas de taxe des successions
-et donations dont ils ont connaissance dans l'exercice de leur charge ou de
-leur ministère.
-2
-
-Les fonctionnaires de l'Etat et notaires qui ne satisfont pas à cette obligation,
-ou à celle de fournir des renseignements statuée en l'article 24, alinéa 2, cidessus, seront déférés à leur autorité de surveillance, pour être punis
-disciplinairement. Les autorités et fonctionnaires des communes seront
-passibles d'une amende disciplinaire de 2 à 50 francs, qui sera prononcée
-conformément à l'article 34 de la présente loi.
-c) Extraits des
-registres de l'état
-civil
-
-Art. 37 1 Les officiers de l'état civil remettront chaque mois à la Recette et
-Administration de leur district, sur formule fournie par le Service des
-contributions, un extrait de leurs registres des décès.
-2
-
-En outre, à chaque déclaration de décès, ils remettront à son auteur, à
-l'intention des héritiers que le défunt pourrait avoir, une formule pour déclarer
-la succession.
-3. Taxe
-répressive
-a) Principe
-
-Art. 3810) 1 Le contribuable qui, intentionnellement ou par négligence, fait en
-sorte qu'une taxation ne soit pas effectuée alors qu'elle devrait l'être, ou
-qu'une taxation entrée en force soit incomplète, ou celui qui tente
-intentionnellement de commettre une fraude de la taxe, est puni d'une
-amende.
-2
-
-L'amende est en règle générale fixée au montant simple de la taxe fraudée.
+En règle générale, l'amende est fixée au montant simple de l'impôt soustrait.
 Elle peut être réduite jusqu'au tiers en cas de faute légère ou élevée jusqu'au
 triple en cas de faute grave.
 
 3
 
 Lorsque le contribuable dénonce lui-même l'infraction avant qu'il ait pu
-prévoir l'ouverture d'une procédure pour fraude de la taxe, l'amende est
-réduite au cinquième de la taxe fraudée.
+prévoir l'ouverture d'une procédure pour soustraction, l'amende est réduite au
+cinquième de l'impôt soustrait.
+
+10
+
+642.1
 4
 
-En cas de tentative de fraude de la taxe, l'amende est fixée aux deux tiers
-de celle qui aurait été infligée en cas de fraude consommée.
-5
+En cas de tentative de soustraction d'impôt, l'amende est fixée aux deux
+tiers de celle qui aurait été infligée en cas de soustraction consommée.
+Instigation et
+complicité
 
-Pour la procédure, les dispositions de la loi d'impôt8) s'appliquent par
-analogie (art. 205 et 206).
+Art. 42 1 Celui qui incite à une soustraction d’impôt, y prête assistance, la
+commet intentionnellement en qualité de représentant du contribuable ou y
+participe est puni d’une amende fixée indépendamment de la peine encourue
+par le contribuable.
+2
 
-14
+L’amende est de 10 000 francs au plus, et de 50 000 francs au plus dans les
+cas graves ou de récidive. En outre, l’autorité fiscale peut exiger de
+l’instigateur ou du complice le paiement solidaire de l’impôt soustrait.
+Dissimulation ou
+distraction de
+biens
+successoraux
+
+Art. 43 1 Celui qui, en qualité d’héritier, de représentant des héritiers,
+d’exécuteur testamentaire ou de tiers, dissimule ou distrait des biens
+successoraux dont il est tenu d’annoncer l’existence dans la procédure
+d’apposition des scellés ou d’inventaire, ainsi que dans la procédure
+d’imposition de la succession, est puni d’une amende de 10 000 francs au
+plus, et de 50 000 au plus dans les cas graves ou de récidive.
+2
+
+Prescription de la
+poursuite pénale
+
+Les articles 41 et 42 s’appliquent par analogie.
+
+Art. 44 1 La poursuite pénale se prescrit :
+a) en cas de violation des obligations de procédure, par deux ans et, en cas
+de tentative de soustraction d’impôt, par quatre ans à compter de la
+clôture définitive de la procédure au cours de laquelle l’infraction a été
+commise;
+b) en cas de soustraction consommée, par dix ans à compter de la fin de
+l’année civile au cours de laquelle les libéralités imposables auraient dû
+être ou ont été déclarées ou au cours de laquelle une remise ou une
+restitution d’impôt injustifiée a été obtenue;
+c) en cas de dissimulation ou de distraction de biens successoraux au sens
+de l’article 43, par dix ans après la clôture de l’inventaire, de la procédure
+de mise sous scellés ou dans les dix ans dès l’entrée en force de la
+taxation.
+2
+
+Tout acte de procédure tendant à la poursuite de l’infraction interrompt la
+prescription; l’interruption de la prescription vaut à l’égard de l’ensemble des
+participants. Cependant, aucune sanction ne peut plus être prononcée après
+l’écoulement d’une durée égale au délai de prescription initial augmenté de la
+moitié.
+3
+
+L'article 46 est réservé.
+
+11
 
 642.1
 
-b) Mode de
-procéder
+b) Délit
+Escroquerie
 
-Art. 39 1 Lorsque le Service des contributions a connaissance d'un cas de
-fraude de la taxe, il ordonne d'office l'enquête nécessaire et entend l'assujetti
-verbalement ou par écrit. Il arrête ensuite le montant de la taxe répressive et
-le notifie à l'assujetti par lettre recommandée. Le mode de procéder est régi
-par l'article 27 de la présente loi.
+Art. 45 1 Celui qui, dans le but de commettre une soustraction, fait usage de
+documents faux, falsifiés ou inexacts quant à leur contenu, tels que les
+testaments, pactes successoraux, actes de donation ou les livres comptables,
+bilans, comptes de résultats, certificats de salaire et autres attestations de
+tiers, dans le dessein de tromper l’autorité fiscale, est puni d'une peine
+privative de liberté de 3 ans au plus ou d'une peine pécuniaire.
 2
 
-Il est loisible à l'assujetti de recourir contre la décision du Service des
-contributions par-devant la Cour administrative dans les trente jours dès la
-signification. L'article 28 de la présente loi est alors applicable par analogie.
-Art. 40 1 …11)
-c) Prescription
+Prescription en
+matière
+d'escroquerie
 
+La répression de la soustraction est réservée.
+
+Art. 46 1 La poursuite pénale de l’escroquerie à l’impôt se prescrit par dix ans
+à compter du jour où le délinquant a exercé son activité coupable.
 2
 
-Le droit de l'Etat de percevoir l'amende se prescrit dans tous les cas par dix
-ans. La prescription court du dernier jour des délais fixés en l'article 23 de la
-présente loi pour faire la déclaration; elle est interrompue par tout acte
-d'enquête du Service des contributions ainsi que par la notification de
-l'amende. Pour le surplus font règle par analogie les dispositions de la loi
-d'impôt8).10)
+La prescription est interrompue par tout acte de procédure tendant à la
+poursuite du délit. L’interruption de la prescription vaut à l’égard de l’ensemble
+des participants. Aucune peine ne peut cependant plus être prononcée après
+quinze ans.
+c) Renvoi
 
-SECTION 8 : Part des communes au produit de la taxe
-Principe
+Art. 47 Pour le surplus, les articles 205, 206 et 212 de la loi d'impôt3)
+s'appliquent par analogie.
+CHAPITRE X : Dispositions d'exécution, transitoires et finales
 
-Art. 41 1 Le 20 % du produit de la taxe des successions et donations, y
-compris les taxes répressives, revient à la commune municipale dans laquelle
-le défunt était domicilié à son décès ou le donateur au moment de la donation.
-Si le défunt ou le donateur était sous tutelle, ou absent et pourvu d'un
-curateur, ladite part revient à la commune où l'autorité tutélaire compétente a
-son siège. Si toutefois il était sous la tutelle d'une commune bourgeoise, c'est
-à la commune de résidence effective que revient la part, à moins que le
-défunt ou le donateur n'ait été hospitalisé.
+Dispositions
+d'exécution
+
+Art. 48 1 Le Gouvernement règle par voie d'ordonnance l'exécution de la
+présente loi.
 2
 
-Lorsque le domicile du défunt ou du donateur se trouve hors du Canton
-(art. 1er, al. 2, et art. 2, al. 1, de la présente loi), la part revient à la commune
-municipale dans laquelle sont situés les immeubles soumis à la taxe.
-3
+Il peut conclure des conventions de réciprocité avec d'autres cantons ou
+Etats.
+Dispositions
+transitoires
 
-L'emploi de ladite part est déterminé par le règlement communal.
+Art. 49 1 Les dispositions de la présente loi s'appliquent aux créances
+fiscales nées (art. 4) après son entrée en vigueur.
+2
 
-SECTION 9 : Dispositions finales et transitoires
-Exécution
+Les créances fiscales nées avant l'entrée en vigueur de la présente loi sont
+régies par l'ancien droit.
 
-Art. 42 1 Le Gouvernement est chargé d'appliquer la présente loi.
+Abrogation
 
-15
+Art. 50 La loi du 26 octobre 1978 sur la taxe des successions et donations
+est abrogée.
+
+Référendum
+facultatif
+
+Art. 51 La présente loi est soumise au référendum facultatif.
+
+12
 
 642.1
-2
-
-Il rendra les ordonnances nécessaires à cet effet.
-
-3
-
-Il est de même autorisé à échanger des déclarations de réciprocité avec
-d'autres cantons ou Etats.
-4
-
-Dans le cas où les citoyens suisses seraient soumis à un régime inéquitable
-en matière de taxe des successions et donations dans un Etat étranger, le
-Gouvernement aura également la faculté, sauf prescriptions fédérales, de
-prendre les mesures de rétorsion appropriées.
-
-Régime
-transitoire
-Evaluation
-d'immeubles
-
-Art. 43 Pour l'évaluation d'immeubles et de forces hydrauliques acquis avant
-le 1er janvier 1965, l'ancien droit est applicable.
 
 Entrée en
 vigueur
 
-Art. 44 Le Gouvernement fixe la date de l'entrée en vigueur9) de la présente
-loi.
-Delémont, le 26 octobre 1978
+Art. 52 Le Gouvernement fixe l’entrée en vigueur4) de la présente loi.
+Delémont, le 13 décembre 2006
 
-AU NOM DE L'ASSEMBLEE CONSTITUANTE
-DE LA REPUBLIQUE ET CANTON DU JURA
-Le président : François Lachat
-Le secrétaire général : Joseph Boinay
+AU NOM DU PARLEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+Le président : Charles Juillard
+Le vice-chancelier : Jean-Claude Montavon
 
 1)
+2)
+3)
+4)
 
 RSJU 101
 RS 210
-3)
-Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
-l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991 (RSJU
-172.111)
-4)
-RSJU 175.1
-5)
-Introduit par le ch. I de la loi du 30 novembre 1994, en vigueur depuis le 1er mars 1995
-6)
-RS 281.1
-7)
-Actuellement : Loi d'impôt du 26 mai 1988 (RSJU 641.11)
-8)
 RSJU 641.11
-9)
-1er janvier 1979
-10)
-Nouvelle teneur selon le ch. l de la loi du 18 février 2004, en vigueur depuis le 1er janvier
-2004
-11)
-Abrogé par le ch. l de la loi du 18 février 2004, en vigueur depuis le 1er janvier 2004
-2)
+1er janvier 2007
 
-16
+13
