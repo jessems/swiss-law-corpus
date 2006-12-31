@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "705"
 title: "Verordnung über die Gebühren im Bereich des Umweltschutzes und des Gewässerschutzes"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/60992/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/60995/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11541"
 format: "pdf"
 ---
 
 Verordnung
 über die Gebühren im Bereich des Umweltschutzes und des Gewässerschutzes
-vom 6. Juli 1999*
+vom 6. Juli 1999 *
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 48 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983 1 , Artikel 45 des
@@ -35,7 +35,7 @@ Einrichtungen im Bereich des Umweltschutzes und des Gewässerschutzes Gebühren.
 
 Gebührenpflicht
 
-Verpflichtet zur Bezahlung der Gebühren ist unter Vorbehalt besonderer Regelungen (z . B. Beratungen und
+Verpflichtet zur Bezahlung der Gebühren ist unter Vorbehalt besonderer Regelungen (z.B. Beratungen und
 Empfehlungen im Sinn von Artikel 6 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983
 [USG] 8 und von Artikel 50 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991
 [GSchG] 9 ), wer in seinem eigenen Interesse oder durch sein Verhalten eine Amtshandlung oder die
@@ -53,15 +53,18 @@ Gebühr zu bezahlen, der das Recht verletzt hat.
 Die kantonalen Instanzen belasten den Kanton und seine Behörden nicht mit Gebühren.
 
 §3
-1
 
 Bemessung
 
+1
+
 Die Gebühren bemessen sich nach festen Ansätzen, nach Zeitaufwand oder nach einem Gebührenrahmen.
 
-Wird die Gebühr nach Zeitaufwand berechnet, ist von einem Stundenansatz von 50 bis 180 Franken
-auszugehen.
 2
+
+Wird die Gebühr nach Zeitaufwand berechnet, ist von einem Stundenansatz von 50 bis 180 Franken
+
+auszugehen.
 
 Soweit in dieser Verordnung nichts anderes festgelegt ist, werden die Amtshandlungen oder die
 Inanspruchnahme öffentlicher Einrichtungen nach Zeitaufwand in Rechnung gestellt.
@@ -111,7 +114,7 @@ Aufwendungen für die Amtsberichte und Stellungnahmen den Gebührenpflichtigen u
 Gemeindebehörde direkt in Rechnung.
 3
 
-§ 8 13a
+§ 8 14
 
 Rechtsverweise
 
@@ -122,12 +125,12 @@ die Staatsverwaltung.
 1
 
 Im Übrigen richten sich die Gebührenerhebung und der Rechtsschutz nach den Bestimmungen des
-Gebührengesetzes, soweit nicht das Gesetz über die Verwaltungsrechtspflege 14 Anwendung findet.
+Gebührengesetzes, soweit nicht das Gesetz über die Verwaltungsrechtspflege 15 Anwendung findet.
 2
 
 II. Gebühren für Auskünfte und für die Abgabe von Grundlagen
 §9
-Für Auskünfte im Sinn der Informationspflicht der Artikel 47 US G 15 und 50 GSchG 16 wird, wenn sie mit
+Für Auskünfte im Sinn der Informationspflicht der Artikel 47 USG 16 und 50 GSchG 17 wird, wenn sie mit
 besonderem Aufwand verbunden sind, von der zuständigen Behörde eine Gebühr nach Aufwand erhoben.
 1
 
@@ -191,11 +194,11 @@ Feuerungswärmeleistung, Grundgebühr
 Fr. 70.–
 
 Holzfeuerungen bis l MW Feuerungswärmeleistung, Grundgebühr
+Messzeit (Vorbereitung, Messung, Abbrechen,
+Reisezeit) nach Aufwand
 
 Fr. 115.–
 
-Messzeit (Vorbereitung, Messung, Abbrechen,
-Reisezeit) nach Aufwand
 pro Stunde
 
 Fr. 75.–
@@ -241,30 +244,32 @@ inbegriffen.
 
 Die Festlegung der Entschädigung der Kontrolleurinnen und Kontrolleure ist Sache der Gemeinden.
 
-Für die Anordnung von Massnahmen gemäss § 10 Absatz 2 EGUS G 17 wird von der zuständigen Behörde
+Für die Anordnung von Massnahmen gemäss § 10 Absatz 2 EGUSG 18 wird von der zuständigen Behörde
 eine Gebühr nach Zeitaufwand erhoben.
 6
 
-§ 11
+§ 11 19
 
 Gebühr nach Aufwand und Vignette
 
-Die von der Betreiberin oder dem Betreiber der Feuerungsanlage beauftragte Kontrollperson stellt für die
-Kontrolle gemäss Aufwand Rechnung und verrechnet pro kontrollierte Anlage eine Vignette.
+Kontrollpersonen, die durch den Betreiber oder die Betreiberin beauftragt werden, stellen für Messung und
+Kontrolle von Öl- und Gasfeuerungsanlagen bis 350 kW und von Holzfeuerungsanlagen für ausschliesslich
+naturbelassenes Holz bis 70 kW nach Aufwand Rechnung.
 1
 
-Die Gebühr pro Vignette beträgt 40 Franken (Mehrwertsteuer inkl.). In diesem Betrag sind 20 Franken für
-allgemeinen administrativen Aufwand der Gemeinde und 20 Franken für Verbrauchsmaterial,
-Qualitätssicherung, Weiterbildung und Dienstleistungen des Amtes für Umweltschutz enthalten.
+Sie verrechnen bei Öl- oder Gasfeuerungsanlagen pro kontrollierte Anlage und bei Holzfeuerungsanlagen
+pro kontrollierten Haushalt zusätzlich eine Vignette. Die Vignettengebühr beträgt 35 Franken, zuzüglich
+Mehrwertsteuer. In diesem Betrag sind 18 Franken für allgemeinen administrativen Aufwand der Gemeinde
+und 17 Franken für Verbrauchsmaterial, Qualitätssicherung, Weiterbildung und Dienstleistungen der
+Dienststelle Umwelt und Energie enthalten.
 2
 
 IV. Gebühren für Publikumsveranstaltungen mit Schall und Laser
-§ 12 18
+§ 12 20
 
 Bewilligung von Erleichterungen
 
 Die Gebühr für die Bewilligung von Erleichterungen wird nach Aufwand erhoben.
-
 § 13
 
 Kontrolle von Einrichtungen und Veranstaltungen
@@ -272,8 +277,8 @@ Kontrolle von Einrichtungen und Veranstaltungen
 Die Gebühr der zuständigen Behörde für die Begrenzung und Überprüfung von Schalleinwirkungen und für
 die Überprüfung von Lasereinrichtungen wird nach Aufwand erhoben. Dies gilt bei deren Beizug auch für
 den Aufwand der Kantonspolizei. Die Rechnung wird durch die zuständige Behörde gestellt.
-Zwischentitel 19
-§§ 14–16 19
+Zwischentitel 21
+§§ 14–16 21
 
 VI. Gebühren im Zusammenhang mit Anlagen für wassergefährdende Flüssigkeiten
 § 17
@@ -323,8 +328,6 @@ b. Treibstoff-, Chemikalien- und erdverlegte Tanks:
 2000 l (Kleintanks)
 jeder zusätzliche Kleintank
 
-c.
-
 Fr. 210.–
 Fr.
 
@@ -350,6 +353,10 @@ Fr. 800.–
 
 Fr. 1040.–
 
+c.
+
+2
+
 Gebindelager:
 1– 10000 l
 
@@ -358,8 +365,6 @@ Fr. 210.–
 10001– 25000 l
 
 Fr. 500.–
-
-2
 
 25001– 50000 l
 
@@ -419,19 +424,22 @@ Für die Wiederholung von Abnahmen und für besondere Umtriebe, die mit einer Ab
 wird eine Gebühr nach Aufwand erhoben.
 2
 
-§ 20a 20 Bearbeitung von Revisions- und Kontrollrapporten
+§ 20a 22
+
+Bearbeitung von Revisions- und Kontrollrapporten
+
 Für die Bearbeitung von Revisions- und Kontrollrapporten stellt das durchführende Unternehmen je nach
 Aufwand eine Gebühr von 3–30 Franken in Rechnung. Die vereinnahmten Gebühren sind periodisch dem
 Kanton beziehungsweise der mit der Verarbeitung beauftragten Organisation zu überweisen.
 
 VII. Gebühren für die Überwachung von Kleinkläranlagen
+
 § 21
 Für die periodische Kontrolle der Reinigungswirkung von Kleinkläranlagen durch die Dienststelle Umwelt
-und Energie 20a werden pro Kontrolle eine Grundgebühr von 60 Franken und zusätzlich pro
+und Energie 23 werden pro Kontrolle eine Grundgebühr von 60 Franken und zusätzlich pro
 Einwohnergleichwert der Anlage 10 Franken erhoben. Die Gesamtgebühr darf 600 Franken nicht
-1
-
 übersteigen.
+1
 
 2
 
@@ -500,13 +508,13 @@ Fr. 1.50 pro ha
 Für die Genehmigung der Änderung eines genehmigten GEP wird eine Gebühr nach Aufwand erhoben.
 
 IX. Gebühren im Zusammenhang mit Materialentnahmen und Auffüllungen
-§ 23 21
+§ 23 24
 
 Materialentnahmen
 
 Die Gebühr für die Bewilligung zur Entnahme von Kies, Sand und anderem Material wird nach Aufwand
 erhoben.
-§ 24 22
+§ 24 25
 
 Deponien, Auffüllungen
 
@@ -514,6 +522,7 @@ Die Gebühr für die Erteilung einer Bewilligung zum Betreiben einer Deponie ode
 Materialentnahmestelle sowie die entsprechenden Kontrollen wird nach Aufwand erhoben.
 
 X. Gebühren im Zusammenhang mit dem Katastrophenschutz
+
 1. Schädigungen durch ausserordentliche Ereignisse
 
 § 25
@@ -545,7 +554,7 @@ pro Person
 
 Fr. 80.–
 
-Fr. 50.– 23
+Fr. 50.– 26
 
 b. Fahrzeugen, Booten und Geräten (ohne Bedienungspersonal)
 der Ölwehr
@@ -606,13 +615,14 @@ Personenwagen, pro Kilometer
 Fr. –.70
 
 Werden Fahrzeuge und Geräte eingesetzt, die in Absatz 1 nicht aufgeführt sind, setzt die Dienststelle
-Umwelt und Energie angemessene Gebühren fest. 24
+Umwelt und Energie angemessene Gebühren fest. 27
 2
 
-Die Ortsfeuerwehren stellen nach dem effektiven Aufwand eines Ölwehreinsatzes gemäss ihrem eigenen
-Reglement Rechnung.
 3
 
+Die Ortsfeuerwehren stellen nach dem effektiven Aufwand eines Ölwehreinsatzes gemäss ihrem eigenen
+
+Reglement Rechnung.
 § 27
 1
 
@@ -632,7 +642,7 @@ Fr. 120.–
 
 aufgebotenen, nicht eingesetzten Wehrleuten pro Person
 
-Fr. 50.– 25
+Fr. 50.– 28
 
 b. Fahrzeugen und Ausrüstungsgegenständen
 (ohne Bedienungspersonal):
@@ -685,7 +695,7 @@ Wärmebildkamera, pauschal
 Fr. 50.–
 
 Werden Fahrzeuge und Geräte eingesetzt, die in Absatz 1 nicht aufgeführt sind, setzt die Dienststelle
-Umwelt und Energie angemessene Gebühren fest. 25a
+Umwelt und Energie angemessene Gebühren fest. 29
 2
 
 Die Ortsfeuerwehren stellen nach dem effektiven Aufwand eines Chemie- und Strahlenwehreinsatzes
@@ -709,12 +719,14 @@ zusätzlich zu § 4 dieser Verordnung 20 Franken Ausbildungskosten,
 b. die finanziellen Aufwendungen für Verbrauchsmaterial, wie Bindemittel, Chemikalien, Absperrmaterial,
 Universalfilter, Neutralisationsmittel, Havariefässer usw.; dazu kommt ein Zuschlag von 20 Prozent zur
 Abgeltung der Unkosten für die Beschaffung, Lagerung und ständige Kontrolle des Verbrauchsmaterials,
-c. die finanziellen Aufwendungen für Materialersatz infolge Beschädigung (chemische oder mechanische
+c.
+
+die finanziellen Aufwendungen für Materialersatz infolge Beschädigung (chemische oder mechanische
+
 Einwirkungen während des Einsatzes auf Vollschutzanzüge, Leichtschutzanzüge, Atemschutzanzüge,
 Pumpen und Schläuche usw.),
 d. die Vergütung für den Einsatz von Personal, Fahrzeugen, Material und Geräten Dritter; die
 Entschädigung für Personenwagen Dritter beträgt Fr. –.70/km,
-
 e. die finanziellen Aufwendungen für eine angemessene Verpflegung der eingesetzten Öl-, Chemie- und
 Strahlenwehrleute gemäss Anordnung des Einsatzleiters oder der Einsatzleiterin.
 § 30
@@ -733,7 +745,7 @@ Sie vergütet den Stützpunkten der Öl-, Chemie- und Strahlenwehr, den Fachbera
 sowie Dritten die Aufwendungen.
 3
 
-§ 31 25b
+§ 31 30
 
 Kostenerlass
 
@@ -754,12 +766,12 @@ anwendbar.
 Aufhebung bisherigen Rechts
 
 Die Verordnung über die Gebühren im Bereich des Umweltschutzes und des Gewässerschutzes vom 16. Juni
-1998 26 wird aufgehoben.
+1998 31 wird aufgehoben.
 § 34
 
 Änderung der Energieverordnung
 
-Die Energieverordnung vom 11. Dezember 1990 27 wird wie folgt geändert:
+Die Energieverordnung vom 11. Dezember 1990 32 wird wie folgt geändert:
 
 § 29 Absätze 2 und 3
 Bei der Nutzung der Wärme von Grund- und Oberflächengewässern mittels Wärmepumpen wird für
@@ -779,3 +791,114 @@ Luzern, 6. Juli 1999
 Im Namen des Regierungsrates
 Der Schultheiss: Kurt Meyer
 Der Staatsschreiber: Viktor Baumeler
+
+* G 1999 232
+1 SR 814.01
+2 SR 814.20
+3 SRL Nr. 700
+4 SRL Nr. 702
+5 SRL Nr. 680
+6 SRL Nr. 40
+7 Fassung des Ingresses gemäss Wassernutzungs- und Wasserversorgungsverordnung vom 10. Juni 2003, in Kraft seit dem 1. Juli 2003 (G
+2003 231).
+8 SR 814.01
+9 SR 814.20
+10 SRL Nr. 681. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+11 SRL Nr. 680. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+12 SRL Nr. 700
+13 SRL Nr. 702
+14 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+15 SRL Nr. 40
+16 SR 814.01
+17 SR 814.20
+18 SRL Nr. 700
+19 Fassung gemäss Änderung vom 8. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 242).
+20 Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 437).
+21 Der Zwischentitel «V. Gebühren im Zusammenhang mit der Wasser- und Energienutzung» und die §§ 14–16 wurden durch die
+Wassernutzungs- und Wasserversorgungsverordnung vom 10. Juni 2003, in Kraft seit dem 1. Juli 2003 (G 2003 231), aufgehoben.
+22 Eingefügt durch Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 437).
+23 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 21 und 30 die Bezeichnung
+«Amt für Umweltschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+24 Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 437).
+25 Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 437).
+
+26 Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 437).
+27 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+28 Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 437).
+29 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+30 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+31 G 1998 157 (SRL Nr. 705)
+32 SRL Nr. 774
+
+Tabelle der Änderungen der Verordnung über die Gebühren im Bereich des Umweltschutzes und
+des Gewässerschutzes vom 6. Juli 1999 (G 1999 232)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+1.
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+—
+
+G 2003 231
+
+Titel vor § 14, §§ 14–16
+Ingress
+
+aufgehoben
+geändert
+
+2.
+
+Wassernutzungs- 10. 6. 03
+und Wasserversorgungsverordnung
+Änderung
+16. 12. 03
+
+—
+
+G 2003 437
+
+3.
+4.
+
+Änderung
+Änderung
+
+—
+—
+
+G 2004 166
+G 2006 242
+
+§§ 12, 23, 24, 26, 27
+§ 20a
+§§ 8, 26, 27, 31
+§ 11
+
+geändert
+eingefügt
+geändert
+geändert
+
+23. 3. 04
+8. 9. 06
+
+1
