@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.920"
 title: "Verordnung zum Psychiatrie-Organisationsgesetz"
 lang: "it"
-version: "2005-12-31"
-source: "https://www.lexfind.ch/tolv/45592/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45593/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8508"
 format: "pdf"
 ---
@@ -22,10 +22,13 @@ Art.
 
 Competenze 3
 
-1 Il Dipartimento competente è il Dipartimento di giustizia, polizia e sanità.
+1
+
+4 Il Dipartimento competente è il Dipartimento di giustizia, sicurezza e sanità.
+
 2
 
-4 L'Ufficio dell'igiene pubblica coordina l'adempimento dei compiti che gli competono conformemente alla legislazione
+5 L'Ufficio dell'igiene pubblica coordina l'adempimento dei compiti che gli competono conformemente alla legislazione
 
 sulla cura degli ammalati e che competono all'Ufficio del servizio sociale conformemente alla legislazione sugli
 andicappati.
@@ -40,7 +43,7 @@ Contabilità
 1 I Servizi psichiatrici dei Grigioni devono tenere conti economici propri per le singole contabilità indipendenti (cliniche,
 
 inclusa l'azienda agricola, case di cura), giusta le direttive cantonali, nonché di H+ Gli Ospedali Svizzeri (per le cliniche),
-di Heimverband Schweiz 5 e dell’Ufficio federale delle assicurazioni sociali (per i pensionati) e indicarli a livello dei gruppi
+di Heimverband Schweiz 6 e dell’Ufficio federale delle assicurazioni sociali (per i pensionati) e indicarli a livello dei gruppi
 dei costi operativi del conto globale.
 2 L’eccedenza attiva al momento della ripresa ed i transitori attivi e passivi nei confronti del Cantone devono essere
 
@@ -85,12 +88,12 @@ investire fondi devono consultare l’Amministrazione delle finanze.
 devono essere pagati interessi secondo le condizioni di mercato.
 Art.
 
-6
+6 7
 
 Assicurazioni
 
 Prima di stipulare contratti di assicurazione, i Servizi psichiatrici dei Grigioni devono consultare il Dipartimento delle
-finanze e militare.
+finanze e dei comuni.
 Art.
 
 7
@@ -113,7 +116,7 @@ maggio dell’anno seguente.
 quello in senso esteso.
 3
 
-6 Il rapporto annuale ed il conto annuale vengono portati a conoscenza del Gran Consiglio nella sessione di giugno
+8 Il rapporto annuale ed il conto annuale vengono portati a conoscenza del Gran Consiglio nella sessione di giugno
 
 dell’anno seguente. Nel rapporto annuale devono essere indicati i principali dati relativi alle prestazioni e alle finanze,
 nonché gli indicatori del controllo dei sussidi ai sensi della legge sulla gestione finanziaria.
@@ -126,7 +129,7 @@ Procedura di allestimento del bilancio preventivo
 
 Direttive per l’allestimento del preventivo
 
-7 Il preventivo dei Servizi psichiatrici dei Grigioni deve essere allestito secondo le direttive del Dipartimento. La
+9 Il preventivo dei Servizi psichiatrici dei Grigioni deve essere allestito secondo le direttive del Dipartimento. La
 
 documentazione relativa al preventivo deve essere completata con tutti i dati relativi alle prestazioni e alle finanze,
 nonché con gli indicatori, che soddisfino i requisiti posti al controllo dei sussidi ai sensi della legge sulla gestione
@@ -141,10 +144,10 @@ Art.
 
 Inoltro del preventivo
 
-8 I Servizi psichiatrici dei Grigioni devono inoltrare all'Ufficio dell'igiene pubblica entro il 15 giugno dell’anno precedente
+10 I Servizi psichiatrici dei Grigioni devono inoltrare all'Ufficio dell'igiene pubblica entro il 15 giugno dell’anno
 
-una stima, entro il 15 agosto il progetto di preventivo ed entro il 15 ottobre il preventivo per le cliniche psichiatriche ed i
-pensionati, approvato dalla Commissione amministrativa.
+precedente una stima, entro il 15 agosto il progetto di preventivo ed entro il 15 ottobre il preventivo per le cliniche
+psichiatriche ed i pensionati, approvato dalla Commissione amministrativa.
 2 Il Dipartimento chiede il credito di preventivo per il sussidio del Cantone ai Servizi psichiatrici dei Grigioni sulla base
 
 della stima inoltrata, nonché tenendo conto delle indennità per le prestazioni da essi fornite, dei sussidi federali, nonché
@@ -156,7 +159,7 @@ Art.
 
 Eliminazione delle differenze
 
-9 Qualora il Governo o il Gran Consiglio riducano il richiesto sussidio cantonale ai Servizi psichiatrici dei Grigioni
+11 Qualora il Governo o il Gran Consiglio riducano il richiesto sussidio cantonale ai Servizi psichiatrici dei Grigioni
 
 rispetto all’importo risultante dalla progetto di preventivo rispettivamente dal preventivo dei Servizi psichiatrici dei
 Grigioni, questi ultimi devono rielaborare il loro preventivo, per quanto sia possibile in base agli impegni assunti,
@@ -169,7 +172,7 @@ IV.
 Art.
 
 Determinazione del sussidio cantonale
-12 10
+12 12
 
 Calcolo del sussidio
 
@@ -200,7 +203,7 @@ Art.
 
 Determinazione del sussidio
 
-11 In base ai rapporti dell'Ufficio dell'igiene pubblica e dell'Ufficio del servizio sociale, il Dipartimento determina il
+13 In base ai rapporti dell'Ufficio dell'igiene pubblica e dell'Ufficio del servizio sociale, il Dipartimento determina il
 
 sussidio cantonale ai sensi della legislazione sulla cura degli ammalati e sugli andicappati.
 2 Il Governo stabilisce il sussidio del Cantone quale ente responsabile dei Servizi psichiatrici dei Grigioni sulla base del
@@ -218,7 +221,7 @@ Anticipi
 presumibile sussidio d’esercizio del Cantone per l’anno in corso (senza sussidio ai costi d’affitto).
 2 Gli anticipi devono essere adeguati per quanto possibile alle necessità di liquidità dei Servizi psichiatrici dei Grigioni.
 
-15a 12)
+15a 14)
 
 Art.
 
@@ -251,9 +254,7 @@ VI.
 
 Gestione mobiliare ed immobiliare
 
-Art.
-
-17
+Art. 17
 
 Competenze
 
@@ -296,19 +297,19 @@ Testo giusta DG del 13 dic. 2005; entra in vigore il 31 dic. 2005
 
 4
 
-Introduzione giusta DG del 13 dic. 2005; entra in vigore il 31 dic. 2005
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4292; entrato in vigore il 1° gen. 2007
 
 5
 
-Ora Associazione degli istituti sociali e di cura svizzeri
+Introduzione giusta DG del 13 dic. 2005; entra in vigore il 31 dic. 2005
 
 6
 
-Testo giusta DG del 13 dic. 2005; entra in vigore il 31 dic. 2005
+Ora Associazione degli istituti sociali e di cura svizzeri
 
 7
 
-Testo giusta DG del 13 dic. 2005; entra in vigore il 31 dic. 2005
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4292; entrato in vigore il 1° gen. 2007
 
 8
 
@@ -327,5 +328,13 @@ Testo giusta DG del 13 dic. 2005; entra in vigore il 31 dic. 2005
 Testo giusta DG del 13 dic. 2005; entra in vigore il 31 dic. 2005
 
 12
+
+Testo giusta DG del 13 dic. 2005; entra in vigore il 31 dic. 2005
+
+13
+
+Testo giusta DG del 13 dic. 2005; entra in vigore il 31 dic. 2005
+
+14
 
 Introduzione giusta DG del 13 dic. 2005; entra in vigore il 31 dic. 2005
