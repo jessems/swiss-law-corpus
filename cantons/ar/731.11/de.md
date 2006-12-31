@@ -3,51 +3,39 @@ jurisdiction: "AR"
 number: "731.11"
 title: "Gesetz über die Staatsstrassen"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/187024/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/187029/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2018"
 format: "pdf"
 ---
 
-888
+948
 
 Ausserrhodische Gesetzessammlung
 
 731.11
 
+Ausserrhodische Gesetzessammlung
+
 Gesetz
 über die Staatsstrassen
-Änderung vom 13. September 20041)
-Der Kantonsrat des Kantons Appenzell A.Rh.
+Änderung vom 26. Juni 20061)
+Der Kantonsrat von Appenzell Ausserrhoden
 beschliesst:
 I.
 Das Gesetz vom 30. April 1972 über die Staatsstrassen wird wie folgt geändert:
-Art. 24
-Der Bau, die Erhaltung, der Unterhalt und der Betrieb des Staatsstrassennetzes ist Sache des Kantons.
+Art. 121
+(Abs. 1 unverändert)
+2)
 
-1
-
-Abs. 2, aufgehoben
-Neubau- und Erhaltungsprojekte sind dem Gemeinderat zur Vernehmlassung
-zuzustellen.
-
-3
-
-(Abs. 4 unverändert)
-Art. 25
-
-Staatsstrassenrechnung
-a) Allgemeines
-
-Die Bau-, Erhaltungs-, Unterhalts- und Betriebskosten gehen, soweit sie vom
-Kanton zu tragen sind, zu Lasten der Staatsstrassenrechnung.
-
-1
-
-Abs. 2 und 3, aufgehoben
+In besonders schweren Fällen und beim Rückfall kann auf Busse bis zu
+Fr. 20 000.– erkannt werden.
+(Abs. 3–5 unverändert)
 
 II.
-Die Änderung tritt am 1. Januar 2005 in Kraft.
+Diese Änderung tritt am 1. Januar 2007 in Kraft.
+
 1)
 
-Vgl. lf. Nr. 887
+Änderung aufgrund von Art. 31 lit. j des Gesetzes über das kantonale Strafrecht
+(bGS 311)
