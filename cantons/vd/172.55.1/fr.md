@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2006-12-01"
-source: "https://www.lexfind.ch/tolv/103645/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/103650/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 RÈGLEMENT
 fixant les émoluments en matière administrative
 (RE-Adm)
-du 8 janvier 2001 (état: 01.12.2006)
+du 8 janvier 2001 (état: 01.01.2007)
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
@@ -28,7 +28,7 @@ Chapitre I
 
 Département de la sécurité et de l'environnement
 
-Art. 1 5, 8, 13, 16
+Art. 1 5, 8, 13, 16, 24
 1
 
 Le Département de la sécurité et de l'environnement perçoit les émoluments suivants :
@@ -245,6 +245,11 @@ Fr. 45.-
 
 à Fr. 2'000.-
 
+14h. Emolument pour l’établissement d’une autorisation de manifestation (selon l’importance)
+Fr. 40.-
+
+à Fr. 2000.-
+
 15.
 
 Frais d'intervention en cas d'accident
@@ -266,21 +271,21 @@ Fr. 10.-
 
 à Fr. 60.-
 
-c) installation d'une puissance supérieure à 1000 kW
-
-à Fr. 70.-
-
 1. Installations à mazout extra léger et à
 combustibles gazeux
 a) maison familiale (1 ménage)
-
-Fr. 30.-
 
 172.55.1
 
 17.
 
 R. émoluments en matière administrative
+
+c) installation d'une puissance supérieure à 1000 kW
+
+Fr. 30.-
+
+à Fr. 70.-
 
 d) supplément pour brûleur à 2 flammes
 
@@ -392,12 +397,6 @@ par jour
 
 Fr. 40.-
 
-d) idem avec analyse statistique
-
-par jour
-
-Fr. 45.-
-
 mesure de paramètres météorologiques
 
 Mesures de niveaux sonores
@@ -409,6 +408,12 @@ Administration : procédure et émoluments
 21.
 
 22.
+
+d) idem avec analyse statistique
+
+par jour
+
+Fr. 45.-
 
 e) mesure de paramètres météorologiques
 
@@ -512,17 +517,15 @@ de piscines et de plages
 
 Fr. 120.- par heure et fraction d'heure
 
+172.55.1
+
+R. émoluments en matière administrative
+
 25.
 
 Octroi d'un acte de concession
 
 Fr.
-
-40.- à Fr. 250.-
-
-172.55.1
-
-R. émoluments en matière administrative
 
 26.
 
@@ -558,6 +561,8 @@ avec ou sans plan d'extraction antérieur
 Fr. 0,10/m³ /permis
 
 Fr.
+
+40.- à Fr. 250.-
 
 Fr. 60.-
 
