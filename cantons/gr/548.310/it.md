@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "548.310"
 title: "Ausführungsbestimmungen zum Gesetz über die Förderung der familienergänzenden Kinderbetreuung im Kanton Graubünden"
 lang: "it"
-version: "2003-11-15"
-source: "https://www.lexfind.ch/tolv/44136/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/44139/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8200"
 format: "pdf"
 ---
@@ -28,11 +28,11 @@ Concetti
 riconosciuti esterni alla scuola.
 Art.
 
-2
+2 2
 
 Dipartimento competente
 
-Il Dipartimento competente è il Dipartimento di giustizia, polizia e sanità.
+Il Dipartimento competente è il Dipartimento dell'economia pubblica e socialità.
 II.
 
 Compiti
@@ -284,3 +284,7 @@ Note finali
 1
 
 CSC 548.300
+
+2
+
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4298; entrato in vigore il 1° gen. 2007
