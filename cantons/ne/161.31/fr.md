@@ -1,196 +1,188 @@
 ---
 jurisdiction: "NE"
 number: "161.31"
-title: "Règlement d'exécution de la loi sur l'assistance judiciaire et administrative"
+title: "Règlement d'exécution de la loi sur l'assistance pénale, civile et administrative"
 lang: "fr"
-version: "2006-09-04"
-source: "https://www.lexfind.ch/tolv/56936/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/56938/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10779"
 format: "pdf"
 ---
 
 161.31
-1er
+20
 décembre
-1999
+2006
 
-Règlement d'exécution
-de la loi sur l'assistance judiciaire et administrative
-(RELAJA)
+Règlement d’exécution
+de la loi sur l’assistance pénale, civile et administrative
+(RELAPCA)
 
-Etat au
-4 septembre 2006
-
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'assistance judiciaire et administrative (LAJA), du 2 février 19991);
-sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
-de la santé et de la sécurité,
+Le Conseil d’Etat de la République et Canton de Neuchâtel,
+vu la loi sur l'assistance pénale, civile et administrative (LAPCA), du 27 juin
+20061);
+sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
+sécurité et des finances,
 arrête:
 
-Organisation
-a) autorité
-compétente
+Autorités
+compétentes
+1. Département
 
-Article premier2) 1Le Département de la justice, de la sécurité et des
-finances (ci-après: le département) est chargé de l'application de la loi sur
-l'assistance judiciaire et administrative (LAJA), du 2 février 1999.
-2
+Article premier Le Département de la justice, de la sécurité et des finances
+(ci-après: le département) est chargé de l'application de la loi sur l'assistance
+pénale, civile et administrative (LAPCA), du 27 juin 2006.
 
-Il a notamment pour tâche:
+2. Services
 
-a) de verser la rémunération due aux avocats d'office (art. 17 à 20 LAJA);
-b) de procéder à l'encaissement des frais auxquels l'adverse partie du
-bénéficiaire a été condamnée (art. 23, al. 1, LAJA), ainsi que des dépens
-alloués au bénéficiaire, à concurrence de la rémunération accordée à
-l'avocat d'office (art. 23, al. 2, LAJA);
-c) de réclamer au bénéficiaire le remboursement des prestations de l'Etat, si le
-bénéficiaire revient à meilleure fortune (art. 25, al. 1, LAJA), ou si
-l'assistance a été accordée ou maintenue à tort (art. 25, al. 2, LAJA).
-3
+Art. 2 Le service de la justice et le service financier sont les organes
+d'exécution du département.
 
-Il a qualité pour recourir contre toute décision relative à l'assistance judiciaire
-et administrative, pour autant qu'elle puisse faire l'objet d'un recours au
-Tribunal administratif (art. 29 et 30 LAJA), et pour intenter l'action en
-constatation du retour à meilleure fortune (art. 26 LAJA).
-b) organe
-d'exécution
+a) Service de la
+justice
 
-Art. 2
+Art. 3 Le service de la justice a notamment pour tâche:
+a) de veiller à une application uniforme de la loi (art. 3 LAPCA), en particulier
+en ce qui concerne les conditions d'octroi de l'assistance (indigence,
+chances de succès, nécessité d'un avocat) et la rémunération des avocats
+chargés des mandats d'assistance;
+b) de verser la rémunération due aux avocats (art. 31 ss LAPCA);
+c) d'exercer le droit de recours du département (art. 42 LAPCA).
 
-1
+b) Service
+financier
 
-Le service de la justice est l'organe d'exécution du département.
-
-2
-
-Il accomplit les tâches qui lui sont confiées en collaboration avec l'office du
-contentieux général.
-
-b) communcations Art. 3
-
-Sont communiqués d'office au département:
-
-a) les extraits du dispositif des jugements ou décisions rendus dans des
-causes impliquant des personnes au bénéfice de l'assistance judiciaire ou
-administrative (art. 21, al. 2, LAJA);
-b) les décisions fixant la rémunération des avocats d'office (art. 16 LAJA);
-c) les autres décisions relatives à l'assistance judiciaire ou administrative.
-
-FO 1999 No 95
+Art. 4 Le service financier a notamment pour tâche:
+a) de procéder à l'encaissement des frais auxquels l'adverse partie du
+bénéficiaire a été condamnée, ainsi que des dépens alloués au bénéficiaire,
+à concurrence de la rémunération accordée à l'avocat chargé du mandat
+d'assistance (art. 29 LAPCA);
+b) de réclamer au bénéficiaire le remboursement des prestations de l'Etat, si
+l'assistance a été accordée ou maintenue à tort (art. 38, al. 3, LAPCA);
+c) de convenir avec le bénéficiaire des modalités de paiement des frais mis à
+sa charge et du remboursement des prestations accordées par l'Etat au titre
+de l'assistance, et de suivre le respect des conventions ainsi passées
+(art. 37 et 38, al. 1, LAPCA);
+d) de recouvrer les sommes dues à l'Etat par voie d'exécution forcée, à défaut
+d'entente avec le bénéficiaire ou lorsque celui-ci ne se tient pas à
+l'arrangement convenu (art. 39 LAPCA).
+FO 2006 No 98
 1)
 RSN 161.3
-2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 1
 
 161.31
-Situation
-financière du
-requérant
-a) contenu de la
-requête
+Communication
 
-Art. 4 1La requête d'assistance judiciaire ou administrative doit contenir tous
-les éléments propres à établir la situation financière du requérant.
+Art. 5 Les autorités saisies communiquent d'office au service de la justice:
+a) les décisions sur les requêtes d'assistance et en matière de désignation
+d'un avocat (art. 14 et 18 LAPCA);
+b) les décisions relatives au retrait de l'assistance (art. 20 et 21 LAPCA);
+c) les dispositifs de jugements ou de décisions relatifs aux frais et dépens,
+lorsqu'une partie à la procédure est au bénéfice de l'assistance (art. 27
+LAPCA);
+d) les décisions relatives à la rémunération de l'avocat (art. 34 LAPCA);
+e) les décisions en matière de versement d'acomptes à l'avocat (art. 36
+LAPCA).
+
+Transmission du
+dossier
+
+Art. 6 Les autorités saisies transmettent sur requête le dossier de la cause au
+service de la justice et au service financier pour consultation.
+
+Obligation de
+collaborer
+1. Situation
+financière
+
+Art. 7 1Dans le cadre de la procédure d'octroi, le requérant est tenu de fournir
+tous les éléments propres à établir sa situation financière.
 2
 
-Elle est accompagnée des justificatifs nécessaires.
+Il dépose les justificatifs nécessaires.
 
-b) renseignements Art. 5 1Le requérant est tenu de fournir sur demande les renseignements et
-complémenles justificatifs complémentaires requis.
-taires
+3
+
+Il est invité à délier des services de l'Etat ou des tiers du secret fiscal, du
+secret de fonction ou du secret professionnel, en tant qu'ils sont à même de
+fournir des renseignements sur sa situation financière.
+2. Chances de
+succès
+
+Art. 8 1Lorsque l'octroi de l'assistance dépend des chances de succès, le
+requérant est tenu de fournir à l'autorité saisie tous les éléments permettant à
+cette dernière de constater, après un examen sommaire, que la cause
+n'apparaît pas d'emblée dénuée de chances de succès.
 2
 
-Il peut être invité à délier des organes de l'Etat ou des tiers du secret de
-fonction ou du secret professionnel.
-Chance de succès
+A cet effet, le requérant indique notamment ses conclusions et moyens de
+preuve.
+3
 
-Art. 6 1En matière civile, y compris l'action civile devant le juge pénal, et en
-matière administrative, ainsi qu'en procédure de recours, la requête doit en
-outre permettre à l'autorité saisie de constater, après un examen sommaire,
-que la cause n'est pas dénuée de chance de succès.
-2
+Il dépose les justificatifs nécessaires.
 
-A cet effet, elle doit notamment:
+3. Formulaire
 
-a) indiquer les conclusions du requérant;
-b) contenir les renseignements utiles sur les faits de la cause;
-c) être accompagnée des justificatifs nécessaires.
-Formule ad hoc
-
-Art. 7 La requête peut être présentée au moyen de la formule ad hoc
-préparée par le département.
+Art. 9 Le requérant est invité à faire usage du formulaire établi par le
+département.
 
 Rémunération de
-l'avocat d'office
-a) principes
+l'avocat
+1. Principe
 
-Art. 8 1La rémunération de l'avocat d'office tient compte de la nature, de
-l'importance et de la difficulté de la cause, ainsi que du temps que l'avocat y a
-consacré et de la responsabilité qu'il a assumée.
-2
+Art. 10 La rémunération de l'avocat est limitée à l'activité nécessaire à la
+défense des intérêts qui lui ont été confiés, en tenant compte de la nature, de
+l'importance et de la difficulté de la cause ainsi que de la responsabilité qu'il a
+été appelé à assumer.
 
-Elle est limitée à l'activité nécessaire à la défense des intérêts confiés.
+2. Tarif horaire
 
-b) tarif horaire
-
-Art. 93) L'indemnité versée à l'avocat d'office est en principe calculée selon le
-tarif horaire suivant:
-a) pour l'activité d'un avocat indépendant ....................................... Fr.
-b) pour l'activité d'un collaborateur titulaire du brevet d'avocat ....... Fr.
-c) pour l'activité d'un avocat-stagiaire ............................................. Fr.
-
-170.–
-125.–
-75.–
-
+Art. 11 La rémunération de l'avocat est calculée selon le tarif horaire suivant:
+a) pour l'activité d'un avocat indépendant ....................................... 170 francs
+b) pour l'activité d'un collaborateur titulaire du brevet d'avocat ....... 125 francs
+c) pour l'activité d'un avocat-stagiaire ............................................. 75 francs
 taxe sur la valeur ajoutée (TVA) non comprise.
-c) frais de
+
+3. Frais de
 déplacement
 
-Art. 10 S'il est appelé à exercer son activité hors de la commune où il a son
-étude, l'avocat d'office a droit au remboursement de ses frais de déplacement,
+2
+
+Art. 12 S'il est appelé à exercer son activité hors de la commune où il a son
+étude, l'avocat a droit au remboursement de ses frais de déplacement,
+
+161.31
 conformément à la réglementation applicable aux titulaires de fonctions
 publiques.
+4. Autres débours
 
-d) autres débours
-
-Art. 11 Le montant des autres débours dus à l'avocat d'office est fixé selon le
-principe du coût effectif dans la mesure où ils sont justifiés et en rapport avec
-les besoins de la cause.
+Art. 13 Le montant des autres débours est fixé selon le principe du coût
+effectif et dans la mesure où ils sont justifiés et nécessaires à la défense des
+intérêts qui ont été confiés à l'avocat.
 
 Abrogation
 
-Art. 12 L'arrêté d'exécution de la loi sur
-administrative, du 9 juillet 19804), est abrogé.
+Art. 14 Le règlement d'exécution de la loi sur l'assistance judiciaire et
+administrative (RELAJA), du 1er décembre 19992), est abrogé.
 
-3)
-4)
-
-2
-
-Teneur selon A du 4 septembre 2006 (FO 2006 N° 68)
-RLN VII 736
-
-l'assistance
-
-judiciaire
-
-et
-
-161.31
 Entrée en vigueur
+et publication
 
-Art. 13
+Art. 15
 
 1
 
-Le présent règlement entre en vigueur le 1er janvier 2000.
+Le présent règlement entre en vigueur le 1er janvier 2007.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+2)
+
+FO 1999 N° 95
 
 3
