@@ -4,8 +4,8 @@ sr: "191.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/342"
 title: "Verordnung vom 3. Juli 2002 über die finanzielle Hilfe an vorübergehend im Ausland weilende Schweizer Staatsangehörige"
 lang: "de"
-version: "2002-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/342/20020901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-342-20020901-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/342/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-342-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,12 +13,11 @@ format: "pdf"
 Verordnung
 über die finanzielle Hilfe an vorübergehend im Ausland
 weilende Schweizer Staatsangehörige
-vom 3. Juli 2002 (Stand am 13. August 2002)
+vom 3. Juli 2002 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
 verordnet:
-
 Art. 1
 
 Gegenstand
@@ -30,7 +29,8 @@ Art. 2
 Persönlicher Geltungsbereich
 
 Vorschüsse gemäss dieser Verordnung werden nur Schweizer Staatsangehörigen
-gewährt, die sich seit weniger als drei Monaten im Ausland aufhalten und dort keinen Wohnsitz haben.
+gewährt, die sich seit weniger als drei Monaten im Ausland aufhalten und dort
+keinen Wohnsitz haben.
 Art. 3
 
 Ausrichtung eines Vorschusses
@@ -72,7 +72,6 @@ SR 101
 1
 
 191.2
-
 Art. 5
 
 Diplomatische und konsularische Beziehungen
@@ -130,14 +129,27 @@ b.
 schweizerische öffentliche Interessen in schwerwiegender Weise geschädigt
 hat.
 
-Art. 9
+Art. 92
 
 Beschwerde
 
 Verfügungen schweizerischer Vertretungen unterliegen der Beschwerde an das
-Bundesamt für Justiz, Verfügungen des Bundesamtes für Justiz der Beschwerde an
-das Eidgenössische Justiz- und Polizeidepartement.
+Bundesamt für Justiz. Im Übrigen gelten die allgemeinen Bestimmungen über die
+Bundesrechtspflege.
+
+2
+
+2
+
+Fassung gemäss Ziff. II 16 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+
+Finanzielle Hilfe an vorübergehend im Ausland
+weilende Schweizer Staatsangehörige
+
 Art. 10
+
+191.2
 
 Inkasso
 
@@ -147,14 +159,7 @@ auch monatliche Ratenzahlungen vereinbart werden.
 2 Sind die Inkassobemühungen der Sektion gescheitert, so beauftragt sie die Zentrale
 
 Inkassostelle des Bundes.
-2
-
-Finanzielle Hilfe an vorübergehend im Ausland
-weilende Schweizer Staatsangehörige
-
 Art. 11
-
-191.2
 
 Vollzug
 
@@ -163,7 +168,7 @@ Art. 12
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 26. November 19732 über die Hilfe an vorübergehend im
+Die Verordnung vom 26. November 19733 über die Hilfe an vorübergehend im
 Ausland weilende Schweizer Bürger wird aufgehoben.
 Art. 13
 
@@ -172,7 +177,7 @@ Inkrafttreten und Geltungsdauer
 Diese Verordnung tritt am 1. September 2002 in Kraft und gilt bis zum 31. August
 2007.
 
-2
+3
 
 In der AS nicht publiziert.
 

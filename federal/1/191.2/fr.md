@@ -4,8 +4,8 @@ sr: "191.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/342"
 title: "Ordonnance du 3 juillet 2002 sur l'aide financière aux ressortissants suisses séjournant temporairement à l'étranger"
 lang: "fr"
-version: "2002-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/342/20020901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-342-20020901-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/342/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-342-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,12 +13,11 @@ format: "pdf"
 Ordonnance
 sur l’aide financière aux ressortissants suisses séjournant
 temporairement à l’étranger
-du 3 juillet 2002 (Etat le 13 août 2002)
+du 3 juillet 2002 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
 arrête:
-
 Art. 1
 
 Objet
@@ -73,7 +72,6 @@ RS 101
 1
 
 191.2
-
 Art. 5
 
 Relations diplomatiques et consulaires
@@ -98,11 +96,11 @@ c.
 le requérant ait remboursé les avances qui lui ont été accordées antérieurement.
 
 2 Dans tous les autres cas, la compétence de statuer sur la demande appartient à la
-section aide sociale aux Suisses de l’étranger, près l’Office fédéral de la justice
-(section).
-3 Dans les cas visés à l’al. 2, le requérant qui dispose de cautions peut être tenu
-d’indiquer leur nom.
 
+section aide sociale aux Suisses de l’étranger, près l’Office fédéral de la justice (section).
+3 Dans les cas visés à l’al. 2, le requérant qui dispose de cautions peut être tenu
+
+d’indiquer leur nom.
 Art. 6
 
 Versement
@@ -128,12 +126,26 @@ b.
 
 a gravement lésé les intérêts publics suisses.
 
-Art. 9
+Art. 92
 
-Recours
+Voies de droit
 
-Les décisions des représentations suisses sont sujettes à recours devant l’Office fédéral de la justice et celles de l’Office fédéral de la justice devant le Département fédéral de justice et police.
+Les décisions des représentations suisses sont sujettes à recours à l’Office fédéral de
+la justice. Au surplus, les dispositions générales de la procédure fédérale sont applicables.
+
+2
+
+2
+
+Nouvelle teneur selon le ch. II 16 de l’O du 8 nov. 2006 portant adaptation
+d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur
+depuis le 1er janv. 2007 (RO 2006 4705).
+
+Aide financière aux ressortissants suisses séjournant temporairement à l'étranger
+
 Art. 10
+
+191.2
 
 Recouvrement
 
@@ -143,14 +155,7 @@ suelles peut être convenu avec les bénéficiaires.
 2 Si les mesures d’encaissement de la section n’ont pas abouti, elle charge le Service
 
 central d’encaissement de la Confédération du recouvrement.
-
-2
-
-Aide financière aux ressortissants suisses séjournant temporairement à l'étranger
-
 Art. 11
-
-191.2
 
 Exécution
 
