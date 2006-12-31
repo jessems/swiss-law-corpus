@@ -1,19 +1,19 @@
 ---
 jurisdiction: "GR"
 number: "500.100"
-title: "Verordnung über die Gebühren des Justiz-, Polizei- und Sanitätsdepartementes für den Sanitätsbereich"
+title: "Verordnung über die Gebühren im Gesundheitsbereich"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/45749/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45751/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8541"
 format: "pdf"
 ---
 
-500.100 Verordnung über die Gebühren des Justiz-, Polizei- und Sanitätsdepartementes für den Sanitätsbereich
+500.100 Verordnung über die Gebühren im Gesundheitsbereich 1
 Von der Regierung erlassen am 1. Dezember 1998
 Art.
 
-1 1
+1 2
 
 Medizinalberufe
 
@@ -22,29 +22,30 @@ Für die Erteilung von Bewilligungen an Medizinalpersonen werden folgende Gebüh
 
 Bewilligung zur fachlich selbständigen Berufsausübung
 1.1.
-
-Medizinalpersonen mit eidgenössischem oder gleichwertigem Diplom
-
 1.2.
 
-Medizinalpersonen mit Fakultätsdiplom
-
-Verlängerung
 1.3.
 
 2.
 
+Medizinalpersonen mit eidgenössischem oder
+gleichwertigem Diplom
+
 Fr. 800.–
+
+Medizinalpersonen mit Fakultätsdiplom
+
+Fr. 800.–
+
+Verlängerung
 
 Fr. 400.–
 
 Medizinalpersonen mit ausländischem Diplom
 
-Verlängerung
-
-Fr. 800.–
-
 Fr. 1 600.–
+
+Verlängerung
 
 Fr. 400.–
 
@@ -68,9 +69,11 @@ Fr. 250.–
 
 Verlängerung
 
-Fr. 70.–
+Fr.
 
-2 2
+2 3
+
+70.–
 
 Nichtmedizinalberufe
 
@@ -78,7 +81,7 @@ Für die Erteilung von Bewilligungen zur fachlich selbständigen Berufsausübung
 Gesundheitswesens wird eine Gebühr von 450 Franken erhoben.
 Art.
 
-3 3
+3 4
 
 Private Spitäler, Laboratorien, Institute und Ausbildungsstätten
 
@@ -87,6 +90,8 @@ folgende Gebühren erhoben:
 1.
 
 Betrieb privater Spitäler und Kliniken
+
+Fr. 1 300.– bis Fr. 7 200.–
 
 2.
 
@@ -102,9 +107,7 @@ Fr. 250.– bis Fr. 1 500.–
 
 Art.
 
-3a 4
-
-Fr. 1 300.– bis Fr. 7 200.–
+3a 5
 
 Angebote zur Pflege und Betreuung von betagten und pflegebedürftigen Personen
 
@@ -117,7 +120,7 @@ Art.
 
 Heilmittelverkehr
 
-5 Für die Erteilung von Bewilligungen gemäss der Heilmittelverordnung werden folgende Gebühren erhoben:
+6 Für die Erteilung von Bewilligungen gemäss der Heilmittelverordnung werden folgende Gebühren erhoben:
 
 1.
 
@@ -133,11 +136,16 @@ Fr. 200.–
 
 3.
 
-Führung einer Privatapotheke in Spitälern, Kliniken, Sanatorien und Pflegeheimen
+Führung einer Privatapotheke in Spitälern, Kliniken,
+Sanatorien und Pflegeheimen
+
+Fr. 250.–
 
 4.
 
 Führung einer Privatapotheke in Arztpraxen
+
+Fr. 250.–
 
 5.
 
@@ -165,42 +173,40 @@ Fr. 2 000.–
 
 9.
 
-Lagerung und Inverkehrbringen von Blut und labilen Blutprodukten
-
-Fr. 250.–
+Lagerung und Inverkehrbringen von Blut und labilen
+Blutprodukten
 
 Fr. 200.–
-
-Fr. 250.–
 
 10.
 
 Versandhandel von Medikamenten
 
+Fr. 1 000.–
+
 11.
 
 Erneuerung einer Bewilligung
 
+Fr. 200.–
+
 12.
 
-Abgabe nicht registrierter pharmazeutischer Spezialitäten (Orphan Drugs)
+Abgabe nicht registrierter pharmazeutischer Spezialitäten
+(Orphan Drugs)
 
-2
-
-Fr. 1 000.–
-
-Fr. 200.–
 Fr. 250.–
 
-6 Zusätzlich zur Gebühr für die Erteilung und die Erneuerung einer Bewilligung für den Betrieb einer Apotheke oder
-
+7 Zusätzlich zur Gebühr für die Erteilung und die Erneuerung einer Bewilligung für den Betrieb einer Apotheke oder
 Drogerie, die Herstellung von Arzneimitteln, den Grosshandel von Arzneimitteln, die Führung einer Privatapotheke und
 die Führung einer Heilmittelablage wird eine Inspektionsgebühr nach Zeitaufwand von 200 Franken pro Stunde erhoben.
-3 … 7
+2
+
+3 … 8
 
 Art.
 
-5 8
+5 9
 
 Betäubungsmittel
 
@@ -209,34 +215,36 @@ Für die Erteilung von Bewilligungen gemäss der Betäubungsmittelgesetzgebung w
 
 Herstellung und Handel von Betäubungsmitteln
 
+Fr. 700.–
+
 2.
 
 Verkehr mit Betäubungsmitteln
 
+Fr. 200.–
+
 3.
 
-Bezug, Lagerung und Verwendung von Betäubungsmitteln in Spitälern, Kliniken, Pflegeheimen und medizinischen
-Instituten Fr. 200.–
+Bezug, Lagerung und Verwendung von Betäubungsmitteln in
+Spitälern, Kliniken, Pflegeheimen und medizinischen
+Instituten
+Fr. 200.–
 
 4.
 
-Behandlung betäubungsmittelabhängiger Personen mit Betäubungsmitteln
+Behandlung betäubungsmittelabhängiger Personen mit
+Betäubungsmitteln
 
-5.
+Fr. 200.–
 
 Erneuerung einer Bewilligung
 
+Fr. 100.–
+
+5.
 Art.
 
 6
-
-Fr. 700.–
-
-Fr. 200.–
-
-Fr. 200.–
-
-Fr. 100.–
 
 Klinische Versuche
 
@@ -249,7 +257,7 @@ Interesse der Patienten und Patientinnen liegen und von keinem Sponsor unterstü
 herabgesetzt oder ganz erlassen werden.
 Art.
 
-7 9
+7 10
 
 Transport von Patienten
 
@@ -258,23 +266,24 @@ Für die Erteilung von Bewilligungen für den gewerbemässigen Patiententranspor
 
 Betriebsbewilligung
 
+Fr. 250.– bis Fr. 1 000.–
+
 2.
 
 Erneuerung der Betriebsbewilligung
 
+Fr. 100.– bis Fr. 500.–
+
 Art.
 
-8 10
-
-Fr. 250.– bis Fr. 1 000.–
-Fr. 100.– bis Fr. 500.–
+8 11
 
 Bestattungswesen
 
 Für die Erteilung von Bewilligungen zur Exhumierung von Leichen wird eine Gebühr von 300 Franken erhoben.
 Art.
 
-9 11
+9 12
 
 Kantonales Labor und Lebensmittelkontrolle
 
@@ -285,33 +294,35 @@ erhoben:
 
 pro erhobene Probe
 
+Fr. 30.– bis Fr. 200.–
+
 2.
 
 pro Inspektion
+
+Fr. 20.– bis Fr. 1 000.–
 
 3.
 
 pro untersuchte Probe
 
-Fr. 30.– bis Fr. 200.–
-
-Fr. 20.– bis Fr. 1 000.–
 Fr. 50.– bis Fr. 6 000.–
 
 2 Der Aufwand der Probenerhebungen und der Probenuntersuchungen bestimmt sich anhand der im Gebührentarif für
 
 die amtliche Lebensmittelkontrolle des Verbandes der Kantonschemiker der Schweiz festgelegten Aufwandpunkte. Bei
+
 Inspektionen wird die erste Beanstandung mit 5 Aufwandpunkten und jede weitere Beanstandung mit 10
 Aufwandpunkten belegt. Pro Aufwandpunkt werden 4 Franken verrechnet. Die Aufwändungen für Ausfertigungen und
 Mitteilungen sind in den Gebühren nicht enthalten und werden zusätzlich in Rechnung gestellt.
 3
 
-12 Besondere Dienstleistungen und Kontrollen, die nicht von Amtes wegen durchgeführt werden, werden nach dem
+13 Besondere Dienstleistungen und Kontrollen, die nicht von Amtes wegen durchgeführt werden, werden nach dem
 
 effektiven Aufwand in Rechnung gestellt.
 Art.
 
-10 13
+10 14
 
 Badeanstalten
 
@@ -334,7 +345,8 @@ Analyse; pro Bad (Becken)
 
 Fr. 190.–
 
-(ab 5 Becken im gleichen Betrieb wird eine Ermässigung von 10 Prozent gewährt)
+(ab 5 Becken im gleichen Betrieb wird eine
+Ermässigung von 10 Prozent gewährt)
 Art.
 
 11
@@ -344,11 +356,15 @@ Verkehr mit Giften
 Für den Verkehr mit Giften werden folgende Gebühren erhoben:
 1.
 
-14 Bewilligung A, B, C, D
+15 Bewilligung A, B, C, D
+
+Fr. 500.–
 
 2.
 
 Bewilligung E
+
+Fr. 100.–
 
 3.
 
@@ -360,27 +376,25 @@ Fr. 100.–
 
 Ausstellen eines Giftscheines
 
-Fr. 5.–
+Fr.
 
 5.
 
-15 Mutation/Verlängerung
-
-6.
-
-16 Kontrollen
-
-Art.
-
-12 17
-
-Fr. 500.–
-
-Fr. 100.–
+16 Mutation/Verlängerung
 
 Fr. 90.–
 
+6.
+
+17 Kontrollen
+
 Fr. 200.– bis Fr. 600.–
+
+Art.
+
+12 18
+
+5.–
 
 Verwendung von Holzschutzmittel
 
@@ -388,7 +402,7 @@ Für die Erteilung der Fachbewilligung Holzschutz gemäss der Verordnung über u
 (Stoffverordnung) wird eine Gebühr von 70 Franken erhoben.
 Art.
 
-13 18
+13 19
 
 Mutationen
 
@@ -396,7 +410,7 @@ Für die Mutation von Bewilligungen, ausgenommen die Verlängerung und die Erneu
 wird eine Gebühr von 70 Franken erhoben.
 Art.
 
-14 19
+14 20
 
 Beglaubigungen
 
@@ -424,14 +438,15 @@ Art.
 
 Generalklausel
 
-1 Für in den Artikel 1 bis 12 nicht namentlich aufgeführte Bewilligungen, für Verfügungen, Kontrollen sowie für andere
+21 Für in den Artikeln 1 bis 12 nicht namentlich aufgeführte Bewilligungen, für Verfügungen, Kontrollen sowie für
+andere Verrichtungen wie Bewilligungsentzüge und Verwarnungen richten sich die Verfahrenskosten nach der
+Verwaltungsrechtspflegegesetzgebung.
+1
 
-Verrichtungen wie Bewilligungsentzüge und Verwarnungen wird eine Staatsgebühr von 10 bis 20 000 Franken sowie
-eine Gebühr für die Ausfertigung und die Mitteilung gemäss der Verordnung über Verfahrenskosten in Verwaltungs- und
-Verfassungssachen erhoben.
 2 Die Staatsgebühr ist innerhalb des Gebührenrahmens nach dem Zeit- und Arbeitsaufwand, nach der Bedeutung der
 
 Angelegenheit, nach dem Interesse an der Verrichtung sowie nach der wirtschaftlichen Leistungsfähigkeit der
+
 Gebührenpflichtigen festzulegen.
 Art.
 
@@ -440,14 +455,13 @@ Art.
 Inkrafttreten
 
 1 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
-2 Die Verordnung über die Gebühren des Justiz-, Polizei- und Sanitätsdepartementes vom 15. Dezember 1992 20 wird
+2 Die Verordnung über die Gebühren des Justiz-, Polizei- und Sanitätsdepartementes vom 15. Dezember 1992 22 wird
 
 damit aufgehoben.
 Endnoten
-
 1
 
-Fassung gemäss RB vom 8. Dezember 2003; tritt am 1. Januar 2004 in Kraft
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4292; am 1. Januar 2007 in Kraft getreten
 
 2
 
@@ -471,11 +485,11 @@ Fassung gemäss RB vom 8. Dezember 2003; tritt am 1. Januar 2004 in Kraft
 
 7
 
-Aufgehoben gemäss RB vom 8. Dezember 2003; tritt am 1. Januar 2004 in Kraft
+Fassung gemäss RB vom 8. Dezember 2003; tritt am 1. Januar 2004 in Kraft
 
 8
 
-Fassung gemäss RB vom 8. Dezember 2003; tritt am 1. Januar 2004 in Kraft
+Aufgehoben gemäss RB vom 8. Dezember 2003; tritt am 1. Januar 2004 in Kraft
 
 9
 
@@ -491,11 +505,11 @@ Fassung gemäss RB vom 8. Dezember 2003; tritt am 1. Januar 2004 in Kraft
 
 12
 
-Einfügung gemäss RB vom 8. Dezember 2003; tritt am 1. Januar 2004 in Kraft
+Fassung gemäss RB vom 8. Dezember 2003; tritt am 1. Januar 2004 in Kraft
 
 13
 
-Fassung gemäss RB vom 8. Dezember 2003; tritt am 1. Januar 2004 in Kraft
+Einfügung gemäss RB vom 8. Dezember 2003; tritt am 1. Januar 2004 in Kraft
 
 14
 
@@ -522,5 +536,14 @@ Fassung gemäss RB vom 8. Dezember 2003; tritt am 1. Januar 2004 in Kraft
 Fassung gemäss RB vom 8. Dezember 2003; tritt am 1. Januar 2004 in Kraft
 
 20
+
+Fassung gemäss RB vom 8. Dezember 2003; tritt am 1. Januar 2004 in Kraft
+
+21
+
+Fassung gemäss Art. 18, Ziff. 4 der Verordnung über die Kosten in Verwaltungsverfahren vom 12. Dezember 2006; am
+1. Januar 2007 in Kraft getreten.
+
+22
 
 AGS 1992, 2715
