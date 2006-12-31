@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "171.100"
 title: "Gesetz über die Einwohnergemeinden"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/2418/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/2420/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/816"
 format: "pdf"
 ---
@@ -406,10 +406,6 @@ c) Vorsitz
 
 d) Ausstand
 
-e) Öffentlichkeit
-
-8
-
 § 24
 Der Gemeindeammann hat den Vorsitz und leitet die Verhandlungen. Er
 sorgt für die Aufrechterhaltung von Ruhe und Ordnung.
@@ -422,25 +418,31 @@ zu enthalten haben.
 Hat bei einem Verhandlungsgegenstand ein Stimmberechtigter ein
 unmittelbares und persönliches Interesse, weil er für ihn direkte und
 genau bestimmte, insbesondere finanzielle Folgen bewirkt, so haben er
-und sein Ehegatte, seine Eltern sowie seine Kinder mit ihren Ehegatten
-vor der Abstimmung das Versammlungslokal zu verlassen.
+und sein Ehegatte bzw. eingetragener Partner, seine Eltern sowie seine
+Kinder mit ihren Ehegatten bzw. eingetragenen Partnern vor der
+Abstimmung das Versammlungslokal zu verlassen. 1)
 2
 Für die Mitglieder der Verwaltung und die Direktoren von Gesellschaften mit juristischer Persönlichkeit sowie für Mitglieder von Personengesellschaften gilt die gleiche Ausstandspflicht, wenn ein Verhandlungsgegenstand die Interessen der von ihnen vertretenen Gesellschaft unmittelbar berührt.
-§ 26
-Die Gemeindeversammlung ist öffentlich. Der Vorsitzende kann aus
-wichtigen Gründen die Teilnahme nicht stimmberechtigter Personen
-untersagen. Die Presse hat in jedem Falle Zutritt.
 
-1
+1) Fassung
+
+gemäss Ziffer 4 der Verordnung über den Vollzug des
+Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
+2006 S. 107).
+
+8
 
 Gemeindegesetz
 
 171.100
 
-Alle Beschlüsse der Gemeindeversammlung sind ohne Verzug zu veröffentlichen.
-
+§ 26
+1
+Die Gemeindeversammlung ist öffentlich. Der Vorsitzende kann aus e) Öffentlichkeit
+wichtigen Gründen die Teilnahme nicht stimmberechtigter Personen
+untersagen. Die Presse hat in jedem Falle Zutritt.
 2
-
+Alle Beschlüsse der Gemeindeversammlung sind ohne Verzug zu veröffentlichen.
 § 27
 Jeder Stimmberechtigte hat das Recht, zu den in der Traktandenliste auf- f) Anträge,
 geführten Sachgeschäften Anträge zur Geschäftsordnung und zur Sache Abstimmungen
@@ -473,13 +475,16 @@ Positive und negative Beschlüsse der Gemeindeversammlung sind der 6. Fakultativ
 Urnenabstimmung zu unterstellen, wenn dies von einem Zehntel der Referendum
 Stimmberechtigten innert 30 Tagen, gerechnet ab Veröffentlichung,
 schriftlich verlangt wird.
-2
-Die Gemeindeordnung kann die Zahl der erforderlichen Unterschriften
-auf höchstens einen Viertel der Stimmberechtigten erhöhen.
 
 9
 
 171.100
+
+Gemeindegesetz
+
+Die Gemeindeordnung kann die Zahl der erforderlichen Unterschriften
+auf höchstens einen Viertel der Stimmberechtigten erhöhen.
+2
 
 7. Rechtsgültigkeit von
 Beschlüssen
@@ -500,8 +505,6 @@ Gemeinderat
 
 2. Wählbarkeit
 usw.
-
-Gemeindegesetz
 
 § 32
 1
@@ -534,9 +537,6 @@ Inpflichtnahme erfolgt durch den Bezirksamtmann. 2)
 Mit der Wahlannahme verpflichten sich jedes Mitglied des Gemeinderates, der Gemeindeammann und der Vizeammann zur Ausübung des
 Amtes während der ganzen Amtsdauer. Ein vorzeitiger Rücktritt ist nur
 aus wichtigen Gründen zulässig und bedarf der Zustimmung des Departementes des Innern 3).
-3
-Scheidet ein Mitglied des Gemeinderates, der Gemeindeammann oder
-der Vizeammann vor Ende der Amtsdauer aus, so ist eine Ersatzwahl vorzunehmen.
 
 1) Heute: Gesetz über die politischen Rechte vom (GPR) 10. März 1992 (SAR
 
@@ -551,6 +551,10 @@ Kraft seit 1. Juli 1984 (AGS Bd. 11 S. 216).
 Gemeindegesetz
 
 171.100
+
+Scheidet ein Mitglied des Gemeinderates, der Gemeindeammann oder
+der Vizeammann vor Ende der Amtsdauer aus, so ist eine Ersatzwahl vorzunehmen.
+3
 
 § 36
 1
@@ -577,19 +581,20 @@ Rechenschaftsberichtes über die Gemeindeverwaltung;
 d) die Aufnahme von Darlehen, Anleihen und Krediten, die der Finanzierung bereits beschlossener Aufgaben oder der Rückzahlung schon
 bestehender Schulden dienen;
 e) die Vertretung der Gemeinde in allen Rechtsstreitigkeiten, mit Einschluss notwendiger Enteignungsverfahren;
-f) die Sorge für die öffentliche Ruhe, Ordnung, Sicherheit und Sittlichkeit sowie der Erlass eines entsprechenden Reglementes;
+f) 1) die Sorge für die lokale Sicherheit gemäss Gesetz über die
+Gewährleistung der öffentlichen Sicherheit (Polizeigesetz, PolG)
+vom 6. Dezember 2005 2) sowie der Erlass eines entsprechenden
+Reglementes;
 g) die ihm durch Spezialerlasse übertragenen Aufgaben;
 h) die Begründung und Aufhebung von Dienstbarkeiten (ausgenommen
 Baurechte und Kiesausbeutungsrechte), von Grundlasten und Grundpfandrechten zu Gunsten und zu Lasten der Gemeinde mit den entsprechenden grundbuchlichen Eintragungen und Löschungen;
 i) die Veranlassung von Vormerkungen und Anmerkungen im Grundbuch in den gesetzlich vorgesehenen Fällen;
-k) 1) die Einbürgerung von Schweizer Bürgern und die Bürgerrechtsentlassung, unter Vorbehalt der Entlassung aus dem Schweizer Bürgerrecht;
-l) die Vergebung öffentlicher Arbeiten und Lieferungen;
-m) alle weiteren, ihm durch Vorschriften des Kantons und der Gemeinde, namentlich der Gemeindeordnung, sowie durch Beschluss
-übergeordneter Organe übertragenen Aufgaben;
-1) Fassung gemäss § 19 Abs. 1 des Gesetzes über das Kantons- und Gemeinde-
+1) Fassung
 
-bürgerrecht vom 22. Dezember 1992, in Kraft seit 1. Januar 1994 (AGS Bd. 14
-S. 508).
+gemäss § 64 Abs. 1 des Gesetzes über die Gewährleistung der
+öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005, in Kraft
+seit 1. Januar 2007 (AGS 2006 S. 97).
+2) SAR 531.200
 
 11
 
@@ -597,52 +602,49 @@ S. 508).
 
 Gemeindegesetz
 
-n)
-
-die Wahl von Kommissionen, soweit sie nicht einem anderen Organ
+k) 1) die Einbürgerung von Schweizer Bürgern und die Bürgerrechtsentlassung, unter Vorbehalt der Entlassung aus dem Schweizer Bürgerrecht;
+l) die Vergebung öffentlicher Arbeiten und Lieferungen;
+m) alle weiteren, ihm durch Vorschriften des Kantons und der Gemeinde, namentlich der Gemeindeordnung, sowie durch Beschluss
+übergeordneter Organe übertragenen Aufgaben;
+n) die Wahl von Kommissionen, soweit sie nicht einem anderen Organ
 zusteht;
-o) 1) die Wahl oder Anstellung des Gemeindepersonals;
-p) 2) die Wahl oder Anstellung der weiteren, nach den einschlägigen Vorschriften vom Gemeinderat zu ernennenden Funktionäre.
+o) 2) die Wahl oder Anstellung des Gemeindepersonals;
+p) 3) die Wahl oder Anstellung der weiteren, nach den einschlägigen Vorschriften vom Gemeinderat zu ernennenden Funktionäre.
 
 4. Strafkompetenzen
 
 5. Übertragung
 von
-Befugnissen 4)
+Befugnissen 5)
 
 § 38
 Der Gemeinderat kann gemäss Polizeireglement Geldbussen bis zu
-Fr. 500.– aussprechen. Vorbehalten bleiben die Strafbestimmungen anderer Erlasse. 3)
+Fr. 500.– aussprechen. Vorbehalten bleiben die Strafbestimmungen anderer Erlasse. 4)
 2
 Der Gemeinderat spricht Geldbussen durch Strafbefehl aus. Das Verfahren ist in § 112 geregelt.
 1
 
 § 39
 1
-Der Gemeinderat kann Entscheidungsbefugnisse an eines seiner Mitglieder, an Kommissionen oder an Mitarbeitende der mit der entsprechenden Aufgabe betrauten Verwaltungsstelle übertragen. 5)
+Der Gemeinderat kann Entscheidungsbefugnisse an eines seiner Mitglieder, an Kommissionen oder an Mitarbeitende der mit der entsprechenden Aufgabe betrauten Verwaltungsstelle übertragen. 6)
 2
 Erklären Betroffene, dass sie mit der Verfügung dieser Stelle nicht
 einverstanden sind, entscheidet der Gemeinderat selber. Die Erklärung ist
-innert 10 Tagen nach Zustellung der Verfügung schriftlich beim Gemeinderat einzureichen. 6)
-3
-Die Einzelheiten der Delegation sind vom Gemeinderat in einem Reglement festzulegen. 7)
 
-1) Fassung gemäss § 50 Abs. 4 des Gesetzes über die Grundzüge des Personal-
+1) Fassung gemäss § 19 Abs. 1 des Gesetzes über das Kantons- und Gemeinde-
 
-rechts (Personalgesetz, PersG) vom 16. Mai 2000, in Kraft seit 1. April 2001
-(AGS 2000 S. 245).
+bürgerrecht vom 22. Dezember 1992, in Kraft seit 1. Januar 1994 (AGS Bd. 14
+S. 508).
 2) Fassung gemäss § 50 Abs. 4 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000, in Kraft seit 1. April 2001
 (AGS 2000 S. 245).
-3) Fassung gemäss § 3 Ziff. 2 des Gesetzes I zur Aufgabenteilung zwischen
+3) Fassung gemäss § 50 Abs. 4 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000, in Kraft seit 1. April 2001
+(AGS 2000 S. 245).
+4) Fassung gemäss § 3 Ziff. 2 des Gesetzes I zur Aufgabenteilung zwischen
 Kanton und Gemeinden (GAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003
 (AGS 2002 S. 384).
-4) Fassung gemäss Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS
-2003 S. 300).
 5) Fassung gemäss Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS
 2003 S. 300).
 6) Fassung gemäss Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS
-2003 S. 300).
-7) Eingefügt durch Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS
 2003 S. 300).
 
 12
@@ -651,17 +653,21 @@ Gemeindegesetz
 
 171.100
 
+innert 10 Tagen nach Zustellung der Verfügung schriftlich beim Gemeinderat einzureichen. 1)
+3
+Die Einzelheiten der Delegation sind vom Gemeinderat in einem Reglement festzulegen. 2)
 § 40
-1
 Der Gemeindeschreiber und dessen Stellvertreter werden vom Gemein- 6. Gemeindederat auf Amtsdauer gewählt beziehungsweise durch öffentlich-rechtli- schreiber
 chen Vertrag oder durch Verfügung auf unbefristete oder befristete Dauer
-angestellt. 1)
+angestellt. 3)
 2
-... 2)
+... 4)
 3
 Der Gemeindeschreiber oder dessen Stellvertreter nimmt an den Sitzungen des Gemeinderates mit beratender Stimme teil und amtet als Protokollführer der Gemeindeversammlung, des Einwohnerrates und des
 Gemeinderates.
-§ 41 3)
+1
+
+§ 41 5)
 § 42
 1
 Für die Verhandlungsfähigkeit des Gemeinderates bedarf es der absolu- 8. Verhandlungen
@@ -676,19 +682,21 @@ Die Sitzungen des Gemeinderates sind nicht öffentlich.
 1
 Der Gemeindeammann leitet die Sitzungen und gibt bei Wahlen und b) Vorsitz
 Abstimmungen den Stichentscheid.
-2
-Für die Verhandlungen gelten die Bestimmungen des Gesetzes über die
-Verwaltungsrechtspflege 4).
 
-1) Fassung gemäss § 50 Abs. 4 des Gesetzes über die Grundzüge des Personal-
+1) Fassung gemäss Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS
+
+2003 S. 300).
+2) Eingefügt durch Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS
+
+2003 S. 300).
+3) Fassung gemäss § 50 Abs. 4 des Gesetzes über die Grundzüge des Personal-
 
 rechts (Personalgesetz, PersG) vom 16. Mai 2000, in Kraft seit 1. April 2001
 (AGS 2000 S. 245).
-2) Aufgehoben durch § 50 Abs. 4 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000, in Kraft seit 1. April 2001
+4) Aufgehoben durch § 50 Abs. 4 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000, in Kraft seit 1. April 2001
 (AGS 2000 S. 245).
-3) Aufgehoben durch § 9 lit. i des Unvereinbarkeitsgesetzes vom 29. November
+5) Aufgehoben durch § 9 lit. i des Unvereinbarkeitsgesetzes vom 29. November
 1983, in Kraft seit 1. Juli 1984 (AGS Bd. 11 S. 216).
-4) SAR 271.100
 
 13
 
@@ -696,7 +704,12 @@ rechts (Personalgesetz, PersG) vom 16. Mai 2000, in Kraft seit 1. April 2001
 
 Gemeindegesetz
 
-§ 44 1)
+Für die Verhandlungen gelten die Bestimmungen des Gesetzes über die
+Verwaltungsrechtspflege 1).
+
+2
+
+§ 44 2)
 
 IV. Der
 Gemeindeammann
@@ -733,16 +746,17 @@ In jeder Gemeinde besteht eine Finanzkommission. Sie konstituiert sich
 selbst. Der Finanzkommission obliegen die Stellungnahme zum Voranschlag, die Prüfung der Gemeinderechnungen sowie die Behandlung weiterer, von der Gemeindeordnung bezeichneter Geschäfte, sofern diese
 nicht die Wahl einer Geschäftsprüfungskommission vorsieht.
 2
-… 2)
+… 3)
 § 48
 Der Geschäftsprüfungskommission obliegen die Prüfung des Rechenschaftsberichtes und die Behandlung allfälliger weiterer, von der Gemeindeordnung zu bezeichnender Geschäfte. Die Bestimmungen über die
 Finanzkommission finden sinngemäss Anwendung.
 
-1) Aufgehoben durch § 3 Ziff. 2 des Gesetzes I zur Aufgabenteilung zwischen
+1) SAR 271.100
+2) Aufgehoben durch § 3 Ziff. 2 des Gesetzes I zur Aufgabenteilung zwischen
 
 Kanton und Gemeinden (GAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003
 (AGS 2002 S. 384).
-2) Aufgehoben durch § 9 lit. i des Unvereinbarkeitsgesetzes vom 29. November
+3) Aufgehoben durch § 9 lit. i des Unvereinbarkeitsgesetzes vom 29. November
 1983, in Kraft seit 1. Juli 1984 (AGS Bd. 11 S. 216).
 
 14
@@ -1755,27 +1769,26 @@ Gesetzmässigkeit unterbreitet werden.
 Gegen einen Strafbefehl kann der Gebüsste beim Gemeinderat unter VI. Rechtsmittel
 Strafsachen;
 Ausschluss der Verwaltungsbeschwerde innert 20 Tagen schriftliche in
-BussenEinsprache erheben. Dadurch wird der Strafbefehl aufgehoben.
-umwandlung
+ErsatzfreiheitsEinsprache erheben. Dadurch wird der Strafbefehl aufgehoben.
+strafe 1)
 2
 Der Einsprecher ist zu einer Verhandlung vor den Gemeinderat oder ein
 von ihm bestimmtes Mitglied vorzuladen. Der Gemeinderat fällt einen
 begründeten Entscheid.
 3
 Der Strafentscheid kann innert 20 Tagen nach Eröffnung mit
-schriftlicher Beschwerde an den Bezirksgerichtspräsidenten als Einzelrichter weitergezogen werden. Dieser entscheidet endgültig. 1)
+schriftlicher Beschwerde an den Bezirksgerichtspräsidenten als Einzelrichter weitergezogen werden. Dieser entscheidet endgültig. 2)
 4
-Schuldhaft unbezahlt gebliebene Bussen werden in Haft umgewandelt.
-Es gelten die Vorschriften des Schweizerischen Strafgesetzbuches 2) und
-der aargauischen Strafprozessordnung 3).
+Es gelten die Vorschriften des Schweizerischen Strafgesetzbuches und
+der aargauischen Strafprozessordnung. 1)
 
-1) Fassung
+1) Fassung gemäss Ziffer I./3. der Übergangsverordnung über die Umsetzung der
 
-gemäss Ziff. III des Gesetzes über die Strafrechtspflege
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
+November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 315).
+2) Fassung gemäss Ziff. III des Gesetzes über die Strafrechtspflege
 (Strafprozessordnung, StPO) vom 2. Juli 2002, in Kraft seit 1. Januar 2003
 (AGS 2002 S. 379).
-2) SR 311.0
-3) SAR 251.100
 
 33
 
@@ -1806,30 +1819,32 @@ mit Einwohnerrat hat innert 2 Jahren zu erfolgen.
 § 114
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse und Bestimmungen aufgehoben, insbesondere:
 a) das Gesetz über die Organisation der Gemeinden und Gemeinderäte
-vom 26. November 1841 1), unter Vorbehalt seiner teilweisen Weitergeltung für die Ortsbürgergemeinden nach Massgabe von Absatz
+vom 26. November 1841 2), unter Vorbehalt seiner teilweisen Weitergeltung für die Ortsbürgergemeinden nach Massgabe von Absatz
 2;
 b) das Gesetz über die ausserordentliche Gemeindeorganisation vom
-15. Mai 1962 2);
+15. Mai 1962 3);
 c) das Gesetz über die Verwendung der Gemeindegüter vom
-30. November 1866 3);
+30. November 1866 4);
 d) § 25 des Gesetzes über die Einrichtung der Bezirksämter vom
-16. März 1854 4);
+16. März 1854 5);
 e) § 10 Abs. 1 lit. b Ziff. 1–4 und Abs. 2, § 18 Abs. 2, § 35 (Fassung
 gemäss Abänderungsgesetz vom 25. Oktober 1966), § 36 Abs. 1 des
-Gesetzes über Wahlen und Abstimmungen vom 6. September 1937 5);
+Gesetzes über Wahlen und Abstimmungen vom 6. September 1937 6);
 f) § 2 des Gesetzes über die Anpassung der Gesetzgebung über Wahlen
-und Abstimmungen und über die ausserordentliche Gemeindeorganisation an das Frauenstimmrecht vom 23. März 1971 6);
-g) § 11 Abs. 3 und 4 des Gesetzes über das öffentliche Gesundheitswesen vom 28. November 1919 7) sowie § 16 der Vollziehungsverordnung vom 26. Februar 1946 zu genanntem Gesetz 8);
+und Abstimmungen und über die ausserordentliche Gemeindeorganisation an das Frauenstimmrecht vom 23. März 1971 7);
+g) § 11 Abs. 3 und 4 des Gesetzes über das öffentliche Gesundheitswesen vom 28. November 1919 1) sowie § 16 der Vollziehungsverordnung vom 26. Februar 1946 zu genanntem Gesetz 2);
 1
 
-1) AGS Bd. 1 S. 57
-2) AGS Bd. 5 S. 359
-3) AGS Bd. 1 S. 232
-4) AGS Bd. 1 S. 126; aufgehoben (AGS Bd. 11 S. 575)
-5) AGS Bd. 2 S. 613; Bd. 6 S. 473; aufgehoben (AGS Bd. 14 S. 189)
-6) AGS Bd. 7 S. 683; aufgehoben (AGS Bd. 14 S. 189)
-7) AGS Bd. 2 S. 206; aufgehoben (AGS Bd. 12 S. 576)
-8) AGS Bd. 3 S. 437; aufgehoben (AGS Bd. 12 S. 576)
+1) Fassung gemäss Ziffer I./3. der Übergangsverordnung über die Umsetzung der
+
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
+November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 315).
+2) AGS Bd. 1 S. 57
+3) AGS Bd. 5 S. 359
+4) AGS Bd. 1 S. 232
+5) AGS Bd. 1 S. 126; aufgehoben (AGS Bd. 11 S. 575)
+6) AGS Bd. 2 S. 613; Bd. 6 S. 473; aufgehoben (AGS Bd. 14 S. 189)
+7) AGS Bd. 7 S. 683; aufgehoben (AGS Bd. 14 S. 189)
 
 34
 
@@ -1839,11 +1854,11 @@ Gemeindegesetz
 
 h)
 
-§ 29 Abs. 2, § 70 Ziff. 1 lit. a und e, Ziff. 2–4 sowie § 71 des Gesetzes über die Armenfürsorge vom 12. März 1936 1);
+§ 29 Abs. 2, § 70 Ziff. 1 lit. a und e, Ziff. 2–4 sowie § 71 des Gesetzes über die Armenfürsorge vom 12. März 1936 3);
 i) die Vollziehungsverordnung vom 10. September 1964 zum Gesetz
-über die ausserordentliche Gemeindeorganisation 2);
+über die ausserordentliche Gemeindeorganisation 4);
 k) die Vollziehungsverordnung vom 22. Dezember 1966 zu § 35 des
-Gesetzes über Wahlen und Abstimmungen 3).
+Gesetzes über Wahlen und Abstimmungen 5).
 2
 Wird ein mit diesem Gesetz der Volksabstimmung unterbreitetes Gesetz III. Vorschriften
 Ortsbürgerüber die Ortsbürgergemeinden nicht angenommen, so gelten die §§ 22 für
@@ -1851,41 +1866,43 @@ gemeinden
 und 26–36 des Gesetzes über die Organisation der Gemeinden und
 Gemeinderäte vom 26. November 1841 für die Ortsbürgergemeinden
 weiter, sinngemäss auch die Vorschriften des vorliegenden Gesetzes über
-die Gemeinderäte den Finanzhaushalt und die Aufsicht. 4)
+die Gemeinderäte den Finanzhaushalt und die Aufsicht. 6)
 § 115
 Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom IV. Änderung
 bisherigen Rechts
-27. März 1911 5) wird wie folgt geändert:
+27. März 1911 7) wird wie folgt geändert:
 1. EinführungsText im betreffenden Erlass eingefügt.
 
 gesetz zum
 Zivilgesetzbuch
 
 § 116
-Das Gesetz über das Bürgerrecht vom 29. Oktober 1940 6) wird wie folgt 2. Bürgerrechtsgesetz
+Das Gesetz über das Bürgerrecht vom 29. Oktober 1940 8) wird wie folgt 2. Bürgerrechtsgesetz
 geändert:
 § 117
 Die Bestimmungen dieses Gesetzes über das gemeinderätliche Strafver- 3. Bestimmungen
 gemeindefahren gelten für alle dem Gemeinderat zur Erledigung zugewiesenen über
 rätliche StrafStraftatbestände. Anders lautende Bestimmungen anderer Gesetze sind verfahren
 aufgehoben.
-§ 117a 7)
-Das Finanzausgleichsgesetz vom 29. Juni 1983 8) wird wie folgt geändert:
+§ 117a 9)
+Das Finanzausgleichsgesetz vom 29. Juni 1983 10) wird wie folgt geändert: 4. Finanz-
 
-4. Finanzausgleichsgesetz
+ausgleichsgesetz
 
-1) AGS Bd. 2 S. 560; aufgehoben (AGS Bd. 11 S. 26)
-2) AGS Bd. 6 S. 139
-3) AGS Bd. 6 S. 475
-4) Dahingefallen; siehe § 17 Abs. 1 des Gesetzes über die Ortsbürgergemeinden
+1) AGS Bd. 2 S. 206; aufgehoben (AGS Bd. 12 S. 576)
+2) AGS Bd. 3 S. 437; aufgehoben (AGS Bd. 12 S. 576)
+3) AGS Bd. 2 S. 560; aufgehoben (AGS Bd. 11 S. 26)
+4) AGS Bd. 6 S. 139
+5) AGS Bd. 6 S. 475
+6) Dahingefallen; siehe § 17 Abs. 1 des Gesetzes über die Ortsbürgergemeinden
 
 vom 19. Dezember 1978 (SAR 171.200).
-5) SAR 210.100
-6) AGS Bd. 3 S. 40; aufgehoben (AGS Bd. 14 S. 508 und 515).
-7) Eingefügt durch Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS
+7) SAR 210.100
+8) AGS Bd. 3 S. 40; aufgehoben (AGS Bd. 14 S. 508 und 515).
+9) Eingefügt durch Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS
 
 2003 S. 300).
-8) AGS Bd. 11 S. 81; Bd. 14 S. 712; 1999 S. 335; 2000 S. 295 (SAR 615.100)
+10) AGS Bd. 11 S. 81; Bd. 14 S. 712; 1999 S. 335; 2000 S. 295 (SAR 615.100)
 
 35
 
