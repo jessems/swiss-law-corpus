@@ -4,282 +4,137 @@ sr: "672.959.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/662"
 title: "Verordnung vom 19. Oktober 2005 zum schweizerisch-norwegischen Doppelbesteuerungsabkommen"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/662/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-662-20060101-de-pdf-a.pdf"
-format: "pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/662/20070101/de/xml/fedlex-data-admin-ch-eli-cc-2005-662-20070101-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-zum schweizerisch-norwegischen
-Doppelbesteuerungsabkommen
-
 672.959.81
 
-vom 19. Oktober 2005 (Stand am 8. November 2005)
+Verordnung<br>zum schweizerisch-norwegischen<br>Doppelbesteuerungsabkommen
+
+vom 19. Oktober 2005 (Stand am 1. Januar 2007)
 
 Der Schweizerische Bundesrat,
-gestützt auf den Bundesbeschluss vom 22. Juni 19511 über die Durchführung
-von zwischenstaatlichen Abkommen des Bundes zur Vermeidung
-der Doppelbesteuerung,
-in Ausführung des Abkommens vom 7. September 19872
-zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Norwegen
-zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern
-vom Einkommen und vom Vermögen (Abkommen),
+
+gestützt auf den Bundesbeschluss vom 22. Juni 1951[^1] über die Durchführung<br>von zwischenstaatlichen Abkommen des Bundes zur Vermeidung <br>der Doppelbesteuerung,<br>in Ausführung des Abkommens vom 7. September 1987[^2]<br>zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Norwegen<br>zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern<br>vom Einkommen und vom Vermögen (Abkommen),
+
 verordnet:
 
-1. Abschnitt: Allgemeiner Informationsaustausch
-Art. 1
-1 Für die Erteilung der in Artikel 26 Absatz 1 Buchstaben a und b des Abkommens
-vorgesehenen Auskünfte an die norwegischen Behörden ist auf schweizerischer
-Seite die Eidgenössische Steuerverwaltung zuständig. Norwegische Auskunftsbegehren, die bei anderen Behörden eingehen, sind an die Eidgenössische Steuerverwaltung weiterzuleiten.
-2 Über Anstände, die sich wegen der Erteilung solcher Auskünfte ergeben, entschei-
+# 1. Abschnitt: Allgemeiner Informationsaustausch
 
-det die Eidgenössische Steuerverwaltung.
-3 Gegen den Entscheid der Eidgenössischen Steuerverwaltung kann innert 30 Tagen
+###### Art. 1
 
-nach der Eröffnung Einsprache erhoben werden. Der Einspracheentscheid der Eidgenössischen Steuerverwaltung kann innert 30 Tagen nach der Eröffnung mit
-Beschwerde bei der Eidgenössischen Steuerrekurskommission angefochten werden.
-Gegen den Beschwerdeentscheid der Eidgenössischen Steuerrekurskommission
-kann innert 30 Tagen nach der Eröffnung Verwaltungsgerichtsbeschwerde beim
-Schweizerischen Bundesgericht erhoben werden.
+<sup>1</sup> Für die Erteilung der in Artikel 26 Absatz 1 Buchstaben a und b des Abkommens vorgesehenen Auskünfte an die norwegischen Behörden ist auf schweizerischer Seite die Eidgenössische Steuerverwaltung zuständig. Norwegische Auskunftsbegehren, die bei anderen Behörden eingehen, sind an die Eidgenössische Steuerverwaltung weiterzuleiten.
 
-AS 2005 4915
-1
-SR 672.2
-2
-SR 0.672.959.81
+<sup>2</sup> Über Anstände, die sich wegen der Erteilung solcher Auskünfte ergeben, entscheidet die Eidgenössische Steuerverwaltung.
 
-1
+<sup>3</sup> Der Entscheid der Eidgenössischen Steuerverwaltung unterliegt der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^3]
 
-672.959.81
+# 2. Abschnitt: Informationsaustausch bei Steuerbetrug
 
-Doppelbesteuerung
+###### Art. 2 Vorprüfung norwegischer Ersuchen
 
-2. Abschnitt: Informationsaustausch bei Steuerbetrug
-Art. 2
+<sup>1</sup> Ersuchen der zuständigen norwegischen Behörden um Informationsaustausch bei Steuerbetrug nach Artikel 26 Absatz 1 Buchstabe c des Abkommens werden von der Eidgenössischen Steuerverwaltung vorgeprüft.
 
-Vorprüfung norwegischer Ersuchen
+<sup>2</sup> Kann einem Ersuchen nicht entsprochen werden, so teilt die Eidgenössische Steuerverwaltung dies der zuständigen norwegischen Behörde mit. Diese kann ihr Ersuchen ergänzen.
 
-1 Ersuchen der zuständigen norwegischen Behörden um Informationsaustausch bei
+<sup>3</sup> Zeigt die Vorprüfung, dass die Voraussetzungen nach Artikel 26 Absatz 1 Buchstabe c des Abkommens und nach Ziffer 5 des Protokolls erfüllt sind, so informiert die Eidgenössische Steuerverwaltung diejenige Person, die in der Schweiz über die einschlägigen Informationen verfügt (Informationsinhaber), über den Eingang des Ersuchens und über die darin verlangten Informationen. Der übrige Inhalt des Ersuchens darf dem Informationsinhaber nicht mitgeteilt werden.
 
-Steuerbetrug nach Artikel 26 Absatz 1 Buchstabe c des Abkommens werden von der
-Eidgenössischen Steuerverwaltung vorgeprüft.
-2 Kann
+<sup>4</sup> Die Eidgenössische Steuerverwaltung ersucht den Informationsinhaber gleichzeitig, ihr die Informationen zuzustellen und die betroffene Person aufzufordern, in der Schweiz einen Zustellungsbevollmächtigten zu bezeichnen.
 
-einem Ersuchen nicht entsprochen werden, so teilt die Eidgenössische
-Steuerverwaltung dies der zuständigen norwegischen Behörde mit. Diese kann ihr
-Ersuchen ergänzen.
+###### Art. 3 Beschaffung der Informationen
 
-3 Zeigt die Vorprüfung, dass die Voraussetzungen nach Artikel 26 Absatz 1 Buch-
+<sup>1</sup> Übergibt der Informationsinhaber die verlangten Informationen der Eidgenössischen Steuerverwaltung, so prüft diese die Informationen.
 
-stabe c des Abkommens und nach Ziffer 5 des Protokolls erfüllt sind, so informiert
-die Eidgenössische Steuerverwaltung diejenige Person, die in der Schweiz über die
-einschlägigen Informationen verfügt (Informationsinhaber), über den Eingang des
-Ersuchens und über die darin verlangten Informationen. Der übrige Inhalt des Ersuchens darf dem Informationsinhaber nicht mitgeteilt werden.
-4 Die Eidgenössische Steuerverwaltung ersucht den Informationsinhaber gleichzei-
+<sup>2</sup> Stimmt der Informationsinhaber oder die betroffene Person oder ihr Zustellungsbevollmächtigter der Übergabe der verlangten Informationen nicht zu, so erlässt die Eidgenössische Steuerverwaltung gegenüber dem Informationsinhaber eine Verfügung, mit der sie die Herausgabe der im norwegischen Ersuchen bezeichneten Informationen verlangt.
 
-tig, ihr die Informationen zuzustellen und die betroffene Person aufzufordern, in der
-Schweiz einen Zustellungsbevollmächtigten zu bezeichnen.
-Art. 3
+###### Art. 4 Rechte der betroffenen Person
 
-Beschaffung der Informationen
+<sup>1</sup> Die Eidgenössische Steuerverwaltung eröffnet die an den Informationsinhaber gerichtete Verfügung und eine Kopie des Ersuchens der zuständigen norwegischen Behörde auch der betroffenen Person, soweit im Ersuchen nicht ausdrücklich die Geheimhaltung verlangt wird.
 
-1 Übergibt der Informationsinhaber die verlangten Informationen der Eidgenössi-
+<sup>2</sup> Hat die betroffene Person keinen Zustellungsbevollmächtigten bezeichnet, so ist die Eröffnung von der zuständigen norwegischen Behörde nach norwegischem Recht vorzunehmen. Gleichzeitig setzt die Eidgenössische Steuerverwaltung der Person eine Frist, während der diese dem Informationsaustausch zustimmen oder einen Zustellungsbevollmächtigten bezeichnen kann.
 
-schen Steuerverwaltung, so prüft diese die Informationen.
-2 Stimmt der Informationsinhaber oder die betroffene Person oder ihr Zustellungs-
+<sup>3</sup> Die betroffene Person kann sich am Verfahren beteiligen und Einsicht in die Akten nehmen. Die Akteneinsicht darf nur verweigert werden für Aktenstücke und Verfahrenshandlungen, für die Geheimhaltungsgründe bestehen, oder wenn Artikel 26 des Abkommens dies erfordert.
 
-bevollmächtigter der Übergabe der verlangten Informationen nicht zu, so erlässt die
-Eidgenössische Steuerverwaltung gegenüber dem Informationsinhaber eine Verfügung, mit der sie die Herausgabe der im norwegischen Ersuchen bezeichneten
-Informationen verlangt.
-Art. 4
+<sup>4</sup> Gegenstände, Dokumente und Unterlagen, die der Eidgenössischen Steuerverwaltung ausgehändigt oder von ihr beschafft wurden, dürfen für die Anwendung der schweizerischen Steuergesetzgebung erst nach Rechtskraft der Schlussverfügung verwendet werden. Artikel 9 Absatz 4 bleibt vorbehalten.
 
-Rechte der betroffenen Person
+###### Art. 5 Zwangsmassnahmen
 
-1 Die
+<sup>1</sup> Werden die in der Verfügung verlangten Informationen nicht innert der verfügten Frist der Eidgenössischen Steuerverwaltung übergeben, so können Massnahmen unter Anwendung von Zwang durchgeführt werden. Dabei können Gegenstände, Dokumente und Unterlagen in Schriftform oder auf elektronischen Datenträgern beschlagnahmt sowie Hausdurchsuchungen vorgenommen werden.
 
-Eidgenössische Steuerverwaltung eröffnet die an den Informationsinhaber
-gerichtete Verfügung und eine Kopie des Ersuchens der zuständigen norwegischen
-Behörde auch der betroffenen Person, soweit im Ersuchen nicht ausdrücklich die
-Geheimhaltung verlangt wird.
+<sup>2</sup> Zwangsmassnahmen sind vom Direktor der Eidgenössischen Steuerverwaltung oder von dessen Stellvertreter anzuordnen. Sie sind von besonders ausgebildeten Amtspersonen durchzuführen und es dürfen nur Gegenstände, Dokumente und Unterlagen beschlagnahmt werden, die im Zusammenhang mit den verlangten Auskünften von Bedeutung sein könnten.
 
-2 Hat die betroffene Person keinen Zustellungsbevollmächtigten bezeichnet, so ist
+<sup>3</sup> Ist Gefahr im Verzug und kann eine Massnahme nicht rechtzeitig angeordnet werden, so darf eine besonders ausgebildete Amtsperson von sich aus eine Zwangsmassnahme durchführen. Diese Massnahme ist innert drei Tagen vom Direktor der Eidgenössischen Steuerverwaltung oder von seinem Stellvertreter zu genehmigen.
 
-die Eröffnung von der zuständigen norwegischen Behörde nach norwegischem
-Recht vorzunehmen. Gleichzeitig setzt die Eidgenössische Steuerverwaltung der
-Person eine Frist, während der diese dem Informationsaustausch zustimmen oder
-einen Zustellungsbevollmächtigten bezeichnen kann.
-3 Die betroffene Person kann sich am Verfahren beteiligen und Einsicht in die Akten
+<sup>4</sup> Die Polizeibehörden der Kantone und Gemeinden unterstützen die Eidgenössische Steuerverwaltung bei der Durchführung der Zwangsmassnahmen.
 
-nehmen. Die Akteneinsicht darf nur verweigert werden für Aktenstücke und Verfahrenshandlungen, für die Geheimhaltungsgründe bestehen, oder wenn Artikel 26 des
-Abkommens dies erfordert.
+###### Art. 6 Durchsuchung von Räumen
 
-2
+<sup>1</sup> Räume dürfen nur durchsucht werden, wenn es wahrscheinlich ist, dass sich darin die im Zusammenhang mit dem Ersuchen um Austausch von Auskünften stehenden Gegenstände, Dokumente oder Unterlagen befinden.
 
-V zum schweizerisch-norwegischen Abk.
+<sup>2</sup> Die Durchführung richtet sich nach Artikel 49 des Bundesgesetzes vom 22. März 1974[^4] über das Verwaltungsstrafrecht.
 
-672.959.81
+###### Art. 7 Beschlagnahme von Gegenständen, Dokumenten und Unterlagen
 
-4 Gegenstände, Dokumente und Unterlagen, die der Eidgenössischen Steuerverwal-
+<sup>1</sup> Gegenstände, Dokumente und Unterlagen sind mit grösster Schonung der Privatsphäre zu durchsuchen.
 
-tung ausgehändigt oder von ihr beschafft wurden, dürfen für die Anwendung der
-schweizerischen Steuergesetzgebung erst nach Rechtskraft der Schlussverfügung
-verwendet werden. Artikel 9 Absatz 4 bleibt vorbehalten.
-Art. 5
+<sup>2</sup> Dem Inhaber der Gegenstände, Dokumente und Unterlagen oder dem Informationsinhaber ist Gelegenheit zu geben, sich vor der Durchführung über den Inhalt der Durchsuchung auszusprechen. Der Informationsinhaber muss bei der Lokalisierung und Identifizierung der Gegenstände, Dokumente und Unterlagen mitwirken.
 
-Zwangsmassnahmen
+<sup>3</sup> Kosten, die dem Inhaber oder dem Informationsinhaber aus den Zwangsmassnahmen entstehen, sind von diesem selber zu tragen.
 
-1 Werden die in der Verfügung verlangten Informationen nicht innert der verfügten
+###### Art. 8 Vereinfachte Ausführung
 
-Frist der Eidgenössischen Steuerverwaltung übergeben, so können Massnahmen
-unter Anwendung von Zwang durchgeführt werden. Dabei können Gegenstände,
-Dokumente und Unterlagen in Schriftform oder auf elektronischen Datenträgern
-beschlagnahmt sowie Hausdurchsuchungen vorgenommen werden.
-2 Zwangsmassnahmen
+<sup>1</sup> Stimmt die betroffene Person der Aushändigung der Informationen an die norwegische Behörde zu, so informiert sie die Eidgenössische Steuerverwaltung schriftlich darüber. Die Zustimmung ist unwiderruflich.
 
-sind vom Direktor der Eidgenössischen Steuerverwaltung
-oder von dessen Stellvertreter anzuordnen. Sie sind von besonders ausgebildeten
-Amtspersonen durchzuführen und es dürfen nur Gegenstände, Dokumente und
-Unterlagen beschlagnahmt werden, die im Zusammenhang mit den verlangten Auskünften von Bedeutung sein könnten.
+<sup>2</sup> Die Eidgenössische Steuerverwaltung hält die Zustimmung schriftlich fest und schliesst das Verfahren durch Übermittlung der Informationen an die zuständige norwegische Behörde.
 
-3 Ist
+<sup>3</sup> Betrifft die Zustimmung nur einen Teil der Informationen, so werden die restlichen Gegenstände, Dokumente oder Unterlagen nach den Artikeln 5–7 beschafft und mittels Schlussverfügung übermittelt.
 
-Gefahr im Verzug und kann eine Massnahme nicht rechtzeitig angeordnet
-werden, so darf eine besonders ausgebildete Amtsperson von sich aus eine Zwangsmassnahme durchführen. Diese Massnahme ist innert drei Tagen vom Direktor der
-Eidgenössischen Steuerverwaltung oder von seinem Stellvertreter zu genehmigen.
+###### Art. 9 Abschluss des Verfahrens
 
-4 Die Polizeibehörden der Kantone und Gemeinden unterstützen die Eidgenössische
+<sup>1</sup> Die Eidgenössische Steuerverwaltung erlässt eine begründete Schlussverfügung. Darin äussert sie sich zur Frage, ob ein Steuerbetrug vorliegt, und entscheidet über die Übermittlung von Gegenständen, Dokumenten und Unterlagen an die zuständige norwegische Behörde.
 
-Steuerverwaltung bei der Durchführung der Zwangsmassnahmen.
-Art. 6
+<sup>2</sup> Die Verfügung wird der betroffenen Person über den Zustellungsbevollmächtigten eröffnet.
 
-Durchsuchung von Räumen
+<sup>3</sup> Ist kein Zustellungsbevollmächtigter bezeichnet worden, so erfolgt die Eröffnung durch Publikation im Bundesblatt.
 
-1 Räume dürfen nur durchsucht werden, wenn es wahrscheinlich ist, dass sich darin
+<sup>4</sup> Nach Eintritt der Rechtskraft der Schlussverfügung können die der zuständigen norwegischen Behörde übermittelten Informationen von der Eidgenössischen Steuerverwaltung verwendet werden.
 
-die im Zusammenhang mit dem Ersuchen um Austausch von Auskünften stehenden
-Gegenstände, Dokumente oder Unterlagen befinden.
-2 Die Durchführung richtet sich nach Artikel 49 des Bundesgesetzes vom 22. März
+###### Art. 10 Rechtsmittel
 
-19743 über das Verwaltungsstrafrecht.
-Art. 7
+<sup>1</sup> Die Schlussverfügung der Eidgenössischen Steuerverwaltung über die Übermittlung von Informationen unterliegt der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-Beschlagnahme von Gegenständen, Dokumenten und Unterlagen
+<sup>2</sup> Zur Beschwerde ist auch der Informationsinhaber befugt, soweit er eigene Interessen geltend macht.
 
-1 Gegenstände, Dokumente und Unterlagen sind mit grösster Schonung der Privat-
+<sup>3</sup> Jede der Schlussverfügung vorangehende Verfügung, einschliesslich einer Verfügung über Zwangsmassnahmen, ist sofort vollstreckbar und kann nur zusammen mit der Schlussverfügung angefochten werden.
 
-sphäre zu durchsuchen.
-2 Dem Inhaber der Gegenstände, Dokumente und Unterlagen oder dem Informa-
+<sup>4</sup> ...
 
-tionsinhaber ist Gelegenheit zu geben, sich vor der Durchführung über den Inhalt der
-Durchsuchung auszusprechen. Der Informationsinhaber muss bei der Lokalisierung
-und Identifizierung der Gegenstände, Dokumente und Unterlagen mitwirken.
-3 Kosten, die dem Inhaber oder dem Informationsinhaber aus den Zwangsmassnah-
+# 3. Abschnitt: Schlussbestimmungen
 
-men entstehen, sind von diesem selber zu tragen.
+###### Art. 11 Koordination mit dem Verwaltungsgerichtsgesetz
 
-3
+Ab Inkrafttreten des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^5] lauten die Artikel 1 Absatz 3 und 10 Absätze 1, 3 und 4 wie folgt:
 
-SR 313.0
+### Art. 1 Abs. 3[^6]
 
-3
+...
 
-672.959.81
-Art. 8
+### Art. 10 Abs. 1, 3 und 4
 
-Doppelbesteuerung
+... [^7]
 
-Vereinfachte Ausführung
+<sup>4</sup> *Aufgehoben*
 
-1 Stimmt die betroffene Person der Aushändigung der Informationen an die norwe-
-
-gische Behörde zu, so informiert sie die Eidgenössische Steuerverwaltung schriftlich
-darüber. Die Zustimmung ist unwiderruflich.
-2 Die Eidgenössische Steuerverwaltung hält die Zustimmung schriftlich fest und
-
-schliesst das Verfahren durch Übermittlung der Informationen an die zuständige
-norwegische Behörde.
-3 Betrifft die Zustimmung nur einen Teil der Informationen, so werden die restlichen
-Gegenstände, Dokumente oder Unterlagen nach den Artikeln 5–7 beschafft und
-mittels Schlussverfügung übermittelt.
-
-Art. 9
-
-Abschluss des Verfahrens
-
-1 Die Eidgenössische Steuerverwaltung erlässt eine begründete Schlussverfügung.
-
-Darin äussert sie sich zur Frage, ob ein Steuerbetrug vorliegt, und entscheidet über
-die Übermittlung von Gegenständen, Dokumenten und Unterlagen an die zuständige
-norwegische Behörde.
-2 Die Verfügung wird der betroffenen Person über den Zustellungsbevollmächtigten
-
-eröffnet.
-3 Ist kein Zustellungsbevollmächtigter bezeichnet worden, so erfolgt die Eröffnung
-
-durch Publikation im Bundesblatt.
-4 Nach Eintritt der Rechtskraft der Schlussverfügung können die der zuständigen
-
-norwegischen Behörde übermittelten Informationen von der Eidgenössischen
-Steuerverwaltung verwendet werden.
-Art. 10
-
-Rechtsmittel
-
-1 Die Schlussverfügung der Eidgenössischen Steuerverwaltung über die Übermitt-
-
-lung von Informationen unterliegt der Verwaltungsgerichtsbeschwerde an das Bundesgericht.
-2 Zur Beschwerde ist auch der Informationsinhaber befugt, soweit er eigene Interes-
-
-sen geltend macht.
-3 Die Beschwerde hat aufschiebende Wirkung.
-4 Jede der Schlussverfügung vorangehende Verfügung, einschliesslich einer Verfü-
-
-gung über Zwangsmassnahmen, ist sofort vollstreckbar und kann nur zusammen mit
-der Schlussverfügung angefochten werden.
-
-4
-
-V zum schweizerisch-norwegischen Abk.
-
-672.959.81
-
-3. Abschnitt: Schlussbestimmungen
-Art. 11
-
-Koordination mit dem Verwaltungsgerichtsgesetz
-
-Ab Inkrafttreten des Verwaltungsgerichtsgesetzes vom 17. Juni 20054 lauten die
-Artikel 1 Absatz 3 und 10 Absätze 1, 3 und 4 wie folgt:
-Art. 1 Abs. 3
-3 Gegen den Entscheid der Eidgenössischen Steuerverwaltung kann innert 30 Tagen
-
-nach der Eröffnung Einsprache erhoben werden. Der Einspracheentscheid der Eidgenössischen Steuerverwaltung unterliegt der Beschwerde nach den allgemeinen
-Bestimmungen über die Bundesrechtspflege.
-Art. 10 Abs. 1, 3 und 4
-1 Die Schlussverfügung der Eidgenössischen Steuerverwaltung über die Übermitt-
-
-lung von Informationen unterliegt der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
-3 Jede der Schlussverfügung vorangehende Verfügung, einschliesslich einer Verfü-
-
-gung über Zwangsmassnahmen, ist sofort vollstreckbar und kann nur zusammen mit
-der Schlussverfügung angefochten werden.
-4 Aufgehoben
-
-Art. 12
-
-Inkrafttreten
+###### Art. 12 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-4
-
-SR 173.32; BBl 2005 4093
-
-5
-
-672.959.81
-
-6
-
-Doppelbesteuerung
+[^1]: SR 672.2
+[^2]: SR 0.672.959.81
+[^3]: Fassung gemäss Ziff. II 55 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^4]: SR 313.0
+[^5]: SR 173.32. In Kraft seit 1. Jan. 2007.
+[^6]: Diese Bestimmung hat heute eine neue Fassung.
+[^7]: Die hiernach aufgeführten Änd. sind eingefügt in der vorliegenden V.
