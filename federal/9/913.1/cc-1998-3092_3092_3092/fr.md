@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3092_3092_3092"
 title: "Ordonnance du 7 décembre 1998 sur les améliorations structurelles dans l'agriculture (Ordonnance sur les améliorations structurelles, OAS)"
 short: "OAS"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3092_3092_3092/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3092_3092_3092-20040101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3092_3092_3092/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3092_3092_3092-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les améliorations structurelles dans l’agriculture
 913.1
 
 (Ordonnance sur les améliorations structurelles, OAS)
-du 7 décembre 1998 (Etat le 30 décembre 2003)
+du 7 décembre 1998 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 89, al. 2, 93, al. 4, 95, al. 2, 96, al. 3, 97, al. 6, 104, al. 3, 105, al. 3,
@@ -194,7 +194,7 @@ lieu, la structure des entreprises voisines ainsi que leur situation en matière
 formes de collaboration interentreprises envisageables.
 3 Le requérant doit prouver qu’après l’investissement, il sera à même de fournir les
 
-prestations écologiques requises selon le titre 1, chapitre 3, de l’ordonnance du
+prestations écologiques requises selon le tit. 1, chap. 3, de l’ordonnance du
 7 décembre 199814 sur les paiements directs (OPD).
 Art. 715
 
@@ -203,9 +203,6 @@ Revenu et fortune
 1 Si le revenu déterminant du requérant dépasse 120 000 francs, il n’est pas accordé
 
 d’aide à l’investissement.
-2 Si le revenu déterminant est supérieur à 80 000 francs, l’aide à l’investissement est
-
-réduite de 10 % par tranche supplémentaire de 5000 francs. Lorsque le montant ré-
 
 12
 13
@@ -225,7 +222,9 @@ Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1e
 
 Agriculture
 
-sultant de cette réduction est inférieur à 20 % de l’aide avant déduction, il n’est pas
+2 Si le revenu déterminant est supérieur à 80 000 francs, l’aide à l’investissement est
+
+réduite de 10 % par tranche supplémentaire de 5000 francs. Lorsque le montant résultant de cette réduction est inférieur à 20 % de l’aide avant déduction, il n’est pas
 versé.
 3 Est considéré comme revenu déterminant le revenu imposable calculé selon la loi
 
@@ -262,6 +261,11 @@ nancé et que la charge en résultant est supportable.
 2 L’investissement prévu est considéré comme supportable, si le requérant est à
 
 même:
+
+16
+
+4
+
 a.
 
 de couvrir les dépenses courantes de l’exploitation et de sa famille;
@@ -282,26 +286,19 @@ e.
 
 de rester solvable.
 
+RS 642.11
+
+Améliorations structurelles
+
 Art. 917
+
+913.1
 
 Exploitations affermées
 
 1 Les fermiers d’exploitations appartenant à des personnes physiques hors de la fa-
 
 mille, dont le revenu et la fortune ne dépassent pas les limites fixées à l’art. 7 peuvent toucher:
-16
-17
-
-4
-
-RS 642.11
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-
-Améliorations structurelles
-
-913.1
-
 a.
 
 une aide à l’investissement, à condition qu’un droit de superficie soit établi
@@ -349,21 +346,40 @@ cela est utile et économique.
 envergure s’il prouve que l’ensemble des investissements peut être financé et que la
 charge en résultant est supportable.
 
-Section 3
+17
 
-Mesures collectives
-
-Art. 11
-1 Par mesures collectives, on entend les améliorations foncières qui concernent de
-
-près au moins deux exploitations agricoles et les améliorations structurelles réalisées
-dans une exploitation d’estivage comptant au moins 50 pâquiers normaux.
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
 
 5
 
 913.1
 
 Agriculture
+
+Section 3
+
+Mesures collectives
+
+Art. 11
+
+Définition18
+
+1 Par mesures collectives, on entend:
+
+a.
+
+les améliorations foncières qui concernent de près au moins deux exploitations agricoles;
+
+b.
+
+les améliorations structurelles réalisées dans une exploitation d’estivage
+comptant au moins 50 pâquiers normaux;
+
+c.
+
+les projets de développement régional et de promotion de produits indigènes
+et régionaux au sens de l’art. 93, al. 1, let. c, LAgr (projets de développement régional).19
 
 2 Par mesures collectives d’envergure au sens de l’art. 88 LAgr, on entend les amé-
 
@@ -372,8 +388,63 @@ a.
 
 les remaniements parcellaires accompagnés d’un aménagement de l’infrastructure (améliorations intégrales);
 
-b.18 les réseaux de chemins d’envergure (réseaux intégraux de chemins de
+b.20 les réseaux de chemins d’envergure (réseaux intégraux de chemins de
 desserte) portant sur un périmètre de plus de 400 hectares.
+Art. 11a21
+
+Projets de développement régional
+
+1 Les projets de développement régional comprennent des mesures destinées:
+
+a.
+
+à créer de la valeur ajoutée dans l’agriculture, ou
+
+b.
+
+à renforcer la collaboration entre l’agriculture et les branches connexes,
+notamment l’artisanat, le tourisme, l’économie du bois et l’économie forestière.
+
+2 En plus des mesures mentionnées à l’al. 1, ils peuvent également porter sur des
+
+mesures visant à répondre à des préoccupations d’intérêt public avec des aspects
+écologiques, sociaux ou culturels.
+3 Les mesures prises dans le cadre d’un projet doivent être axées sur une approche
+
+intégrée quant au fond et coordonnées avec le développement régional et l’aménagement du territoire.
+4 L’agriculture participe à titre prépondérant à un projet lorsque:
+
+a.
+
+18
+19
+20
+21
+
+6
+
+la moitié au moins de l’offre provient de la région et est d’origine agricole;
+
+Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4839).
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4839).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4839).
+
+Améliorations structurelles
+
+913.1
+
+b.
+
+la moitié au moins des prestations de travail nécessaires à l’offre sont fournies par des exploitants ou leurs familles, ou
+
+c.
+
+les membres de l’organisation responsable sont majoritairement des exploitants et qu’ils détiennent la majorité des voix.
 
 Section 4
 Exclusion de l’aide à l’investissement, interdiction de concurrencer les
@@ -400,16 +471,16 @@ duelles destinées à des entreprises:
 a.
 
 appartenant à des personnes morales. Cette disposition ne s’applique pas aux
-sociétés de capitaux au sens de l’art. 2, al. 3, OPD19;
+sociétés de capitaux au sens de l’art. 2, al. 3, OPD22;
 
 b.
 
 exploitées en premier lieu à des fins non agricoles;
 
-c.20
+c.23
 
 dont l’exploitant ne remplit pas, après l’investissement, les dispositions
-générales du titre 1 de l’OPD.
+générales du tit. 1 de l’OPD.
 
 Art. 13
 
@@ -417,29 +488,30 @@ Interdiction de concurrencer les entreprises artisanales
 
 1 Une aide à l’investissement pour des bâtiments communautaires selon les art. 94,
 
-al. 2, let. c, et 107, al. 1, let. b, LAgr ainsi que pour des mesures de diversification
-selon l’art. 106, al. 1, let. c, et 2, let. d, LAgr n’est octroyée que si, dans la zone, aucune entreprise artisanale n’accomplit la tâche prévue de manière équivalente ou
-fournit une prestation de service équivalente.21
+al. 2, let. c, et 107, al. 1, let. b, LAgr, pour des mesures de diversification selon
+l’art. 106, al. 1, let. c et al. 2, let. d, LAgr, ainsi que pour les projets de développement régional selon l’art. 93, al. 1, let. c, LAgr, n’est octroyée que si, dans la zone,
+aucune entreprise artisanale n’accomplit la tâche prévue de manière équivalente ou
+fournit une prestation de service équivalente.24
 2 Avant de décider de l’octroi d’une aide à l’investissement, le canton consulte les
 
 entreprises artisanales directement concernées ainsi que leurs organisations locales
 ou cantonales.
-18
-19
-20
-21
 
-6
+22
+23
+24
 
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
 RS 910.13
 Introduite par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5369).
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4839).
 
-Améliorations structurelles
+7
+
+913.1
+
+Agriculture
 
 Chapitre 2
 Section 1
@@ -450,8 +522,6 @@ Octroi des contributions
 Art. 14
 
 Améliorations foncières
-
-913.1
 
 1 Des contributions sont allouées pour:
 
@@ -476,9 +546,9 @@ de terres cultivées;
 e.
 
 les mesures de réfection et de remplacement au sens de l’art. 18, al. 1ter, de la
-loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage22;
+loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage25;
 
-f.23 d’autres mesures visant à revaloriser la nature et le paysage ou à remplir
+f.26 d’autres mesures visant à revaloriser la nature et le paysage ou à remplir
 d’autres exigences posées dans la législation sur la protection de l’environnement, en rapport avec les mesures mentionnées aux let. a à d, notamment
 la promotion de la compensation écologique, la construction et la reconstruction de murs de pierres sèches et la mise en réseau de biotopes;
 g.
@@ -495,9 +565,11 @@ et les lactoducs ne sont allouées que dans la région de montagne et des collin
 que dans la région d’estivage.
 3 Des contributions à la remise en état périodique sont allouées pour:
 
-22
-23
-24
+25
+26
+27
+
+8
 
 a.
 
@@ -515,7 +587,7 @@ les adductions d’eau visées à l’al. 2;
 d.
 
 les murs de pierres sèches de terrasses affectées à l’exploitation agricole
-visés à l’al. 1, let. f.24
+visés à l’al. 1, let. f.27
 
 RS 451
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
@@ -523,18 +595,17 @@ Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1e
 Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5369).
 
-7
+Améliorations structurelles
 
-913.1
 Art. 15
 
-Agriculture
+913.1
 
 Frais imputables aux améliorations foncières
 
 1 Pour les améliorations foncières visées à l’art. 14, al. 1 et 2, sont imputables les
 
-frais suivants:25
+frais suivants:28
 a.
 
 les frais de construction, y compris, le cas échéant, les prestations personnelles et les livraisons de matériaux;
@@ -571,9 +642,7 @@ d’offres régi par le droit cantonal. Les frais imputables sont fixés en fonc
 l’offre la plus avantageuse économiquement.
 3 Ne sont pas imputables notamment:
 
-25
-
-8
+28
 
 a.
 
@@ -610,11 +679,13 @@ les frais d’exploitation et d’entretien.
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5369).
 
-Améliorations structurelles
-
-Art. 15a26
+9
 
 913.1
+
+Agriculture
+
+Art. 15a29
 
 Travaux donnant droit aux contributions au titre de remise en état
 périodique
@@ -666,7 +737,9 @@ Taux des contributions allouées pour les améliorations foncières
 
 fixés comme suit:
 
-26
+29
+
+10
 
 a.
 
@@ -703,11 +776,9 @@ en %
 Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5369).
 
-9
-
 913.1
 
-Agriculture
+Améliorations structurelles
 
 2.
 3.
@@ -735,7 +806,7 @@ charge pour le maître d’ouvrage.
 
 3 Elles peuvent être allouées à forfait. Le forfait est fixé selon les al. 1 et 2.
 
-Art. 16a27
+Art. 16a30
 
 Coûts donnant droit aux contributions et taux des contributions pour
 la remise en état périodique
@@ -793,29 +864,28 @@ selon l’art. 17.
 contributions dépendant des frais de construction se calculent d’après l’art. 16. Il
 n’est pas accordé de supplément selon l’art. 17.
 
-27
-
-10
+30
 
 Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5369).
 
-Améliorations structurelles
-
-Art. 17
+11
 
 913.1
+Art. 17
+
+Agriculture
 
 Suppléments alloués pour les améliorations foncières
 
 1 Les taux de contribution fixés à l’art. 16 peuvent être relevés de 6 points au plus
 
-s’il s’agit d’améliorations foncières englobant des mesures écologiques particulières.28
+s’il s’agit d’améliorations foncières englobant des mesures écologiques particulières.31
 2 Lorsque le financement d’améliorations foncières réalisées dans la région de mon-
 
 tagne ou dans celle d’estivage représente une charge extraordinaire, les taux de
 contribution fixés à l’art. 16 peuvent être relevés de 10 points au plus. Cette majoration est également possible dans la région de plaine pour les mesures visées à
-l’art. 14, al. 1, let. d.29
+l’art. 14, al. 1, let. d.32
 3 Les taux de contribution ne doivent pas dépasser 40 % dans la région de plaine et
 50 % dans la région de montagne et dans celle d’estivage. L’octroi de contributions
 supplémentaires d’après l’art. 95, al. 3, LAgr, demeure réservé.
@@ -846,7 +916,7 @@ lieu d’une mesure de construction.
 2 Dans la région de montagne et dans la région d’estivage, des contributions sont
 
 allouées pour la construction en commun de bâtiments et d’équipements destinés à la
-transformation, au stockage et à la commercialisation de produits agricoles régionaux, tels que les installations d’économie laitière, les bâtiments destinés à la commercialisation d’animaux de rente et de bétail de boucherie, les installations de séchage, ainsi que les locaux de réfrigération et de stockage.30
+transformation, au stockage et à la commercialisation de produits agricoles régionaux, tels que les installations d’économie laitière, les bâtiments destinés à la commercialisation d’animaux de rente et de bétail de boucherie, les installations de séchage, ainsi que les locaux de réfrigération et de stockage.33
 Art. 19
 
 Montant des contributions allouées pour les constructions rurales
@@ -855,9 +925,11 @@ Montant des contributions allouées pour les constructions rurales
 
 octroyées à forfait. Elles sont fixées sur la base d’un programme déterminant de répartition des volumes, par élément, partie de bâtiment ou unité.
 
-28
-29
-30
+31
+32
+33
+
+12
 
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5369).
@@ -865,12 +937,10 @@ Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1e
 (RO 2003 5369).
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5369).
-
-11
 
 913.1
 
-Agriculture
+Améliorations structurelles
 
 2 Le forfait de base, fixé en fonction de la capacité financière du canton, ne doit pas
 
@@ -894,10 +964,10 @@ de bâtiments alpestres
 3 Les bâtiments d’exploitation visés à l’al. 2, let. a, qui remplissent les conditions
 
 relatives aux systèmes de stabulation particulièrement respectueux des animaux,
-fixées à l’art. 60 OPD31, donnent droit à un supplément de 20 % pour l’élément «étable».
+fixées à l’art. 60 OPD34, donnent droit à un supplément de 20 % pour l’élément «étable».
 4 L’Office fixe par voie d’ordonnance l’échelonnement des contributions par élé-
 
-ment, partie de bâtiment ou unité.32
+ment, partie de bâtiment ou unité.35
 5 Les contributions forfaitaires sont réduites de manière équitable, lorsqu’il s’agit
 d’une transformation ou de la réutilisation de substance bâtie.
 6 Un supplément est octroyé en considération de difficultés particulières, telles que
@@ -912,30 +982,148 @@ contribution allouée pour la construction en commun de bâtiments et
 d’équipements servant à la transformation, au stockage et à la commercialisation de
 produits agricoles régionaux est calculée au taux de 19 à 22 % des frais imputables,
 selon la capacité financière du canton. Il est possible de fixer un montant forfaitaire
-par unité, par exemple par kilo de lait transformé.33
+par unité, par exemple par kilo de lait transformé.36
 
-Art. 2034
+Art. 19a37
 
-Prestation cantonale
+Contributions à des projets de développement régional
 
-1 L’octroi d’une contribution est subordonné au versement d’une aide financière can-
+1 Les contributions forfaitaires à des projets de développement régional au sens de
 
-tonale, qui doit atteindre entre 70 et 100 % de la contribution, selon la capacité financière du canton.
+l’art. 11a sont fixées dans une convention conclue avec le canton selon l’art. 28a.
+2 La contribution forfaitaire est calculée en fonction des coûts donnant droit aux
 
-31
-32
-33
+contributions conformément à l’art. 19b et selon les taux indiqués à l’art. 19c.
+
 34
-
-12
+35
+36
+37
 
 RS 910.13
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5369).
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5369).
+Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4839).
+
+13
+
+913.1
+
+Agriculture
+
+Art. 19b38
+
+Coûts donnant droit aux contributions à des projets
+de développement régional
+
+1 Les coûts donnant droit aux contributions à des projets de développement régional
+
+selon l’art.11a sont convenus spécifiquement pour chaque mesure prise dans le cadre
+du projet. La documentation nécessaire à l’élaboration de projets donne droit aux
+contributions.
+2 Les coûts donnant droit aux contributions sont appréciés selon:
+
+a.
+
+l’intérêt de l’agriculture, y compris les secteurs connexes intégrés directement dans le projet;
+
+b.
+
+d’autres intérêts publics.
+
+Art. 19c39
+
+Taux des contributions à des projets de développement régional
+
+1 Les taux applicables aux projets de développement régional sont les suivants:
+Pour-cent
+
+a.
+
+dans la région de plaine sans la zone des collines
+
+34
+
+b.
+
+dans la zone des collines et la zone de montagne I
+
+37
+
+c.
+
+dans les zones de montagne II à IV et dans la région d’estivage
+
+40
+
+2 Les taux fixés à l’al. 1 peuvent être majorés du pourcentage maximum ci-après
+
+pour les prestations supplémentaires suivantes:
+Pour-cent
+
+a.
+
+facilitation de l’exploitation agricole
+
+3
+
+b.
+
+revalorisation de petits cours d’eau dans la zone agricole
+
+3
+
+c.
+
+mesures de protection du sol
+
+3
+
+d.
+
+autres mesures écologiques particulières
+
+3
+
+e.
+
+préservation de bâtiments et de paysages à caractère culturel
+
+3
+
+f.
+
+réalisation d’objectifs régionaux d’ordre supérieur
+
+3
+
+Art. 2040
+
+Prestation cantonale
+
+1 L’octroi d’une contribution est subordonné au versement d’une aide financière
+
+cantonale, qui doit atteindre de 70 à 100 % de la contribution, selon la capacité
+financière du canton. Il n’est pas requis d’aide financière cantonale pour les contributions octroyées en vertu des art. 17 et 19c, al. 2.41
+
+38
+39
+40
+41
+
+14
+
+Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4839).
+Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4839).
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5369).
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4839).
 
 Améliorations structurelles
 
@@ -985,12 +1173,13 @@ Avis de l’office
 de contributions. L’art. 24 demeure réservé.
 2 L’office donne son avis sous la forme:
 
-35
+42
 
 a.
 
-d’un renseignement, s’il ne dispose que d’une étude préliminaire et d’une estimation sommaire des frais ou si le calendrier de l’exécution des travaux ne
-peut être déterminé;
+d’un renseignement, s’il ne dispose que d’une étude préliminaire et d’une
+estimation sommaire des frais ou si le calendrier de l’exécution des travaux
+ne peut être déterminé;
 
 b.
 
@@ -1000,21 +1189,22 @@ d’un avant-projet et d’une estimation des frais;
 c.
 
 d’un co-rapport contraignant, conformément à l’art. 22 de l’ordonnance du
-19 octobre 1988 relative à l’étude de l’impact sur l’environnement35, lorsqu’une telle étude est effectuée.
+19 octobre 1988 relative à l’étude de l’impact sur l’environnement42, lorsqu’une telle étude est effectuée.
 
 RS 814.011
 
-13
+15
 
 913.1
-Art. 24
 
 Agriculture
+
+Art. 24
 
 Projets ne requérant pas l’avis préalable de l’office
 
 L’avis de l’office n’est pas requis lorsque:
-a.36 la contribution allouée pour le projet ne dépassera vraisemblablement pas
+a.43 la contribution allouée pour le projet ne dépassera vraisemblablement pas
 100 000 francs ou, en cas d’aide combinée, la contribution, additionnée au
 crédit d’investissement consenti pour le projet (y compris le solde de crédits
 d’investissements et de prêts au titre de l’aide aux exploitations paysannes
@@ -1035,7 +1225,7 @@ forfaitaire.
 
 Art. 25
 
-Dossier de la demande
+Dossier de la demande de contribution44
 
 1 Dans sa demande de contribution, le canton doit renseigner sur les circonstances
 
@@ -1049,7 +1239,7 @@ l’aide financière du canton;
 
 b.
 
-la preuve que le projet a été publié dans la feuille officielle du canton, conformément aux art. 12 et 12a de la loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage37;
+la preuve que le projet a été publié dans la feuille officielle du canton, conformément aux art. 12 et 12a de la loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage45;
 
 c.
 
@@ -1068,6 +1258,56 @@ les indications concernant les conditions et les charges fixées par le canton.
 
 3 L’office désigne les documents techniques supplémentaires à joindre à la demande.
 
+Art. 25a46
+
+Dossier de la convention
+
+1 Dans le dossier de la convention au sens de l’art. 28a, le canton doit fournir les
+
+documents suivants:
+43
+44
+45
+46
+
+16
+
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4839).
+RS 451
+Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4839).
+
+Améliorations structurelles
+
+913.1
+
+a.
+
+l’approbation du projet par l’autorité cantonale compétente;
+
+b.
+
+la preuve que le projet a été publié dans la feuille officielle du canton,
+conformément aux art. 12 et 12a de la loi fédérale du 1er juillet 1966 sur la
+protection de la nature et du paysage47. Si cette preuve ne peut encore être
+apportée au moment de la signature de la convention, la publication doit être
+réglée dans ladite convention;
+
+c.
+
+les conditions et les charges fixées par le canton;
+
+d.
+
+les documents techniques.
+
+2 Concernant les projets de développement régional au sens de l’art. 11a, il y a lieu
+
+de mettre en évidence, en plus des documents fournis en vertu de l’al. 1, le potentiel
+de création de valeur ajoutée, l’intérêt public, la rentabilité des mesures et la coordination avec le développement régional, les parcs d’importance nationale et l’aménagement du territoire.
 Art. 26
 
 Examen du projet par l’office
@@ -1075,38 +1315,22 @@ Examen du projet par l’office
 L’office vérifie si le projet est conforme à la législation fédérale et s’il remplit les
 conditions et les charges fixées dans son avis et s’assure qu’il est approprié du point
 de vue de l’agriculture et au plan technique et conceptuel.
+Art. 2748
 
-36
-37
+Octroi de la contribution
 
-14
+L’office accorde la contribution au canton par voie de décision ou par le biais d’une
+convention. Dans le cas de l’aide combinée, il approuve par la même occasion le
+crédit d’investissement s’il dépasse le montant limite visé à l’art. 55, al. 2.
+Art. 27a49
 
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-RS 451
+Décision d’octroi
 
-Améliorations structurelles
-
-Art. 27
-
-913.1
-
-Octroi de la contribution38
-
-1 L’office alloue la contribution à un projet individuel ou aux étapes d’un projet
-
-d’envergure sous la forme d’une décision adressée au canton. Dans le cas de l’aide
-combinée, il approuve par la même occasion le crédit d’investissement s’il dépasse
-le montant limite visé à l’art. 55, al. 2.
-2 L’office détermine les conditions et les charges nécessaires au moment de prendre
+1 L’office détermine les conditions et les charges nécessaires au moment de prendre
 
 la décision relative à l’octroi de la contribution.
-3 Il fixe des délais pour la réalisation du projet et la présentation du décompte.
-4 Pour les remises en état périodiques visées à l’art. 14, al. 3, l’office peut allouer la
+2 Il fixe des délais pour la réalisation du projet et la présentation du décompte.
 
-contribution sous la forme d’un contrat de droit public, sur la base d’une convention
-de programme passée avec le canton. Ce contrat doit aussi régler les modalités de
-contrôle des travaux réalisés et le versement de la contribution.39
 Art. 28
 
 Décision de principe
@@ -1126,12 +1350,83 @@ c.
 s’il s’agit d’un projet réalisé par étapes.
 
 2 La décision alloue une contribution sous réserve.
+
+47
+48
+49
+
+RS 451
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4839).
+Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4839).
+
+17
+
+913.1
+
+Agriculture
+
 3 Les décisions de principe portant sur une contribution de plus de 3 millions de
 
 francs sont prises d’un commun accord avec l’Administration fédérale des finances.
 4 La décision de principe se fonde sur un avant-projet, une estimation des frais et un
 
 programme d’exécution indiquant les crédits annuels qui seront probablement nécessaires.
+Art. 28a50
+
+Convention
+
+1 La convention est conclue entre la Confédération et le canton sous la forme d’un
+
+contrat de droit public. Elle porte sur la réalisation d’un ou de plusieurs projets.
+2 Elle règle notamment:
+
+a.
+
+les objectifs du projet;
+
+b.
+
+les mesures permettant de réaliser l’approche intégrée;
+
+c.
+
+les contributions;
+
+d.
+
+les contrôles;
+
+e.
+
+le versement des contributions;
+
+f.
+
+la préservation des ouvrages ayant bénéficié d’un soutien;
+
+g.
+
+les charges et les conditions exigées par la Confédération;
+
+h.
+
+la publication du projet dans la feuille officielle du canton, conformément
+aux art. 12 et 12a de la loi fédérale du 1er juillet 1966 sur la protection de la
+nature et du paysage51;
+
+i.
+
+les dispositions à prendre si les objectifs ne sont pas atteints;
+
+j.
+
+les délais et la résiliation de la convention.
+
+3 Après l’achèvement du projet, il convient de vérifier comment les objectifs ont été
+
+atteints et s’il faut prendre des dispositions parce qu’ils ne sont pas atteints.
 Art. 29
 
 Contrôle exercé par l’office
@@ -1150,19 +1445,16 @@ francs.
 2 Les acomptes n’excéderont pas 80 % de la contribution allouée.
 3 Le solde de la contribution est versé pour chaque projet, à la demande du canton.
 
-38
-39
+50
+51
 
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
+18
 
-15
+Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4839).
+RS 451
 
-913.1
-
-Agriculture
+Améliorations structurelles
 
 Section 3
 
@@ -1172,6 +1464,8 @@ Art. 31
 
 Mise en chantier et acquisitions
 
+913.1
+
 1 Il est interdit de mettre en chantier les travaux et de faire des acquisitions avant que
 
 la décision relative à l’octroi de l’aide à l’investissement soit exécutoire et que
@@ -1179,13 +1473,13 @@ l’autorité cantonale compétente ait accordé l’autorisation requise.
 2 L’autorité cantonale compétente peut accorder une autorisation de mise en chantier
 
 ou d’acquisition anticipées si l’attente de l’entrée en force de la décision comporte
-de graves inconvénients. Cette autorisation ne donne toutefois pas le droit de prétendre à une aide à l’investissement.40
+de graves inconvénients. Cette autorisation ne donne toutefois pas le droit de prétendre à une aide à l’investissement.52
 3 L’autorité
 
 cantonale ne peut accorder l’autorisation de mise en chantier ou
 d’acquisition anticipée qu’avec l’approbation de l’office pour les projets bénéficiant
 d’un crédit d’investissement supérieur au montant limite mentionné à l’art. 55, al. 2,
-ou d’une contribution.41
+ou d’une contribution.53
 
 4 Il
 
@@ -1214,18 +1508,6 @@ le plan fédéral.
 
 devis approuvé sont soumis à l’approbation de l’office si une contribution est demandée.
 
-40
-41
-
-16
-
-Nouvelle teneur de la phrase selon le ch. I de l’O du 12 janv. 2000, en vigueur depuis le
-1er mars 2000 (RO 2000 382).
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-
-Améliorations structurelles
-
 Section 4
 
 Préservation des ouvrages
@@ -1234,16 +1516,28 @@ Art. 33
 
 Surveillance
 
-913.1
-
 1 Les cantons informent l’office des prescriptions qu’ils édictent et de l’organisation
 
 des contrôles concernant l’interdiction de désaffecter et de morceler (art. 102 LAgr)
 ainsi que la surveillance de l’entretien et de l’exploitation (art. 103 LAgr).
+52
+53
+
+Nouvelle teneur de la phrase selon le ch. I de l’O du 12 janv. 2000, en vigueur depuis le
+1er mars 2000 (RO 2000 382).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+
+19
+
+913.1
+
+Agriculture
+
 2 Ils font rapport à l’office tous les trois ans sur le nombre de contrôles, les résultats
 
 et, le cas échéant, sur les mesures et dispositions qu’ils ont prises.
-Art. 3442
+Art. 3454
 
 Haute surveillance
 
@@ -1286,22 +1580,17 @@ celle de morceler au moment de la prise de possession des nouveaux immeubles.
 5 L’interdiction de désaffecter et l’obligation de restituer les contributions prennent
 
 fin 20 ans après le versement du solde de la contribution fédérale.
-
-42
-
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-
-17
-
-913.1
 Art. 36
-
-Agriculture
 
 Dérogations à l’interdiction de désaffecter et de morceler
 
 Sont notamment considérés comme motifs importants justifiant l’autorisation de désaffecter et de morceler:
+
+54
+55
+
+20
+
 a.
 
 l’assignation exécutoire à une zone à bâtir, une zone de protection ou une autre zone d’affectation non agricole;
@@ -1309,7 +1598,15 @@ l’assignation exécutoire à une zone à bâtir, une zone de protection ou une
 b.
 
 une autorisation de construire exécutoire délivrée en vertu de l’art. 24 de la
-loi du 22 juin 1979 sur l’aménagement du territoire43;
+loi du 22 juin 1979 sur l’aménagement du territoire55;
+
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+RS 700
+
+Améliorations structurelles
+
+913.1
 
 c.
 
@@ -1334,7 +1631,7 @@ nément de la restitution des contributions.
 remboursement que s’il renonce entièrement ou en partie à ce dernier.
 2bis Il peut renoncer à exiger la restitution de montants inférieurs à 500 francs ainsi
 
-que celle des contributions visées à l’art. 14, al. 3.44
+que celle des contributions visées à l’art. 14, al. 3.56
 3 Lorsque le canton accorde une autorisation en vertu de l’art. 36, let. d, le remboursement des contributions n’est pas requis.
 4 Si le canton n’a pas autorisé la désaffectation ou le morcellement, les contributions
 
@@ -1352,15 +1649,9 @@ de l’importance de l’utilisation non agricole, et
 c.
 
 du rapport entre la durée d’utilisation effective et celle qui avait été prévue
-(art. 29, al. 1, de la loi du 5 oct. 1990 sur les subventions45).
+(art. 29, al. 1, de la loi du 5 oct. 1990 sur les subventions57).
 
 6 La durée d’affectation prévue est la suivante:
-
-43
-44
-45
-
-18
 
 a.
 
@@ -1381,26 +1672,33 @@ et installations mécaniques telles que téléphériques
 
 20 ans.
 
-RS 700
-Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-RS 616.1
-
-Améliorations structurelles
-
 Art. 38
-
-913.1
 
 Obligation d’entretien et d’exploitation
 
 1 Les surfaces de compensation écologique délimitées dans le cadre d’une mesure
 
-collective d’envergure doivent être exploitées conformément au titre 3, chapitre 1,
-OPD46.
+collective d’envergure doivent être exploitées conformément au tit. 3, chap. 1,
+OPD58.
 2 L’entretien des biotopes doit être conforme aux dispositions de protection applica-
 
 bles à l’objet concerné. Si celles-ci font défaut, le canton édicte les instructions pertinentes.
+
+56
+57
+58
+
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+RS 616.1
+RS 910.13
+
+21
+
+913.1
+
+Agriculture
+
 3 Les surfaces agricoles utiles ayant fait l’objet d’une amélioration structurelle sont
 
 assujetties à l’obligation de tolérer l’exploitation des terres en friche inscrite à l’art.
@@ -1437,19 +1735,14 @@ si des modifications contraires aux conditions liées à l’octroi de l’aide 
 de l’ouvrage ou de l’immeuble compromettent de manière significative
 l’effet de l’amélioration pour laquelle l’aide a été allouée;
 
-e.47 en cas d’aliénation avec profit, ce dernier étant calculé selon les art. 31, al. 1,
-32 et 33 de la loi fédérale du 4 octobre 1991 sur le droit foncier rural48;
+e.59 en cas d’aliénation avec profit, ce dernier étant calculé selon les art. 31, al. 1,
+32 et 33 de la loi fédérale du 4 octobre 1991 sur le droit foncier rural60;
 l’office fixe les valeurs d’imputation.
 2 La contribution à restituer est calculée:
 
-46
-47
-48
-49
-
 a.
 
-d’après les art. 28 et 30 de la loi du 5 octobre 1990 sur les subventions49 en
+d’après les art. 28 et 30 de la loi du 5 octobre 1990 sur les subventions61 en
 ce qui concerne les let. a à d de l’al. 1;
 
 b.
@@ -1457,24 +1750,29 @@ b.
 d’après l’art. 37, al. 5, de la présente ordonnance en ce qui concerne la let. e
 de l’al. 1.
 
-RS 910.13
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-RS 211.412.11
-RS 616.1
-
-19
-
-913.1
 Art. 40
-
-Agriculture
 
 Ordre de restituer les contributions
 
 1 Le canton ordonne aux propriétaires d’ouvrages ou d’immeubles de restituer les
 
 contributions. Dans une entreprise collective, les propriétaires répondent en proportion de leur participation.
+
+59
+60
+61
+
+22
+
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+RS 211.412.11
+RS 616.1
+
+Améliorations structurelles
+
+913.1
+
 2 Si dans le cadre de la haute surveillance, l’office constate des désaffectations ou
 
 des morcellements non autorisés, une négligence grave dans l’entretien ou dans
@@ -1520,36 +1818,39 @@ c.
 pour les améliorations foncières non liées à la surface (p. ex. adduction d’eau
 ou raccordement au réseau électrique);
 
-d.50 pour les remises en état périodiques.
+d.62 pour les remises en état périodiques.
 2 Dans les cas visés à l’al. 1, let. a à c, la mention au registre foncier est remplacée
 
 par une déclaration du propriétaire de l’ouvrage, par laquelle il s’engage à respecter
 l’interdiction de désaffecter et les obligations concernant l’entretien, l’exploitation et
 le remboursement des contributions, ainsi que, le cas échéant, d’autres conditions et
-charges.51
+charges.63
+3 L’attestation de la mention au registre foncier ou la déclaration doit être présentée
 
-50
-51
+à l’office au plus tard avec la demande de versement du solde des contributions,
+dans le cas d’entreprises subventionnées par étapes, avec la première demande de
+versement du solde des contributions.64
 
-20
+62
+63
+64
 
 Introduite par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5369).
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5369).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+
+23
 
 913.1
 
-Améliorations structurelles
+Agriculture
 
-3 L’attestation de la mention au registre foncier ou la déclaration doit être présentée
-
-à l’office au plus tard avec la demande de versement du solde des contributions,
-dans le cas d’entreprises subventionnées par étapes, avec la première demande de
-versement du solde des contributions.52
 4 Le canton notifie à l’office du registre foncier la date à laquelle prennent fin
 
-l’interdiction de désaffecter et l’obligation de restituer les contributions.53 L’office
+l’interdiction de désaffecter et l’obligation de restituer les contributions.65 L’office
 du registre foncier ajoute cette date à la mention.
 5 L’office du registre foncier radie d’office la mention relative à l’interdiction de dé-
 
@@ -1600,21 +1901,25 @@ catégorie 4:
 
 ≥ 2,80
 
-UMOS54
+UMOS66
 
 4 Le crédit d’investissement maximal pouvant être accordé au titre de l’aide initiale
 
-est fixé à 200 000 francs.55
-5 L’office fixe le montant de l’aide initiale par catégorie.56
+est fixé à 200 000 francs.67
+5 L’office fixe le montant de l’aide initiale par catégorie.68
+6 Les pêcheurs et les pisciculteurs exerçant leur profession à titre principal touchent
 
-52
-53
-54
-55
-56
+une aide initiale unique de 50 000 francs lorsqu’ils reprennent une exploitation en
+propriété ou en affermage.69
 
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
+65
+66
+67
+68
+69
+
+24
+
 RO 1999 1726
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5369).
@@ -1622,18 +1927,14 @@ Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1e
 (RO 2003 5369).
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5369).
+Introduit par le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1er mars 2000 (RO
+2000 382).
 
-21
+Améliorations structurelles
+
+Art. 44
 
 913.1
-
-Agriculture
-
-6 Les pêcheurs et les pisciculteurs exerçant leur profession à titre principal touchent
-
-une aide initiale unique de 50 000 francs lorsqu’ils reprennent une exploitation en
-propriété ou en affermage.57
-Art. 44
 
 Mesures de construction
 
@@ -1654,14 +1955,14 @@ c.
 
 l’acquisition de bâtiments d’habitation, de bâtiments d’exploitation et de bâtiments alpestres de tiers, au lieu d’une mesure de construction;
 
-d.58 des mesures de construction et des installations destinées à une diversification des activités dans le secteur agricole et dans les branches connexes.
+d.70 des mesures de construction et des installations destinées à une diversification des activités dans le secteur agricole et dans les branches connexes.
 2 Le volume des nouvelles maisons d’habitation destinées à deux générations au
 
 moins (logements du chef d’exploitation et des parents [Stöckli]) est limité à
 1200 m3 SIA.
 3 Les fermiers peuvent obtenir un crédit d’investissement pour:
 
-a.59 les mesures prévues à l’al. 1, let. a, b et d, si les conditions fixées à l’art. 9
+a.71 les mesures prévues à l’al. 1, let. a, b et d, si les conditions fixées à l’art. 9
 sont remplies;
 b.
 
@@ -1676,25 +1977,7 @@ pour l’aménagement de locaux servant à la transformation et à la vente de p
 2 Le soutien n’est accordé que pour les locaux servant à la pêche de poissons du pays
 
 et à la production suisse.
-
-57
-58
-59
-
-22
-
-Introduit par le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1er mars 2000 (RO
-2000 382).
-Introduite par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-
-Améliorations structurelles
-
 Art. 46
-
-913.1
 
 Forfaits pour les mesures de construction
 
@@ -1703,11 +1986,25 @@ Forfaits pour les mesures de construction
 l’art. 44 sont fixés comme suit pour:
 a.
 
+70
+71
+
 les bâtiments d’exploitation et les bâtiments alpestres, par élément, partie de
 bâtiment ou unité, sur la base d’un programme déterminant de répartition des
 volumes;
 
-b.60 les maisons d’habitation d’après l’appartement du chef d’exploitation et le
+Introduite par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+
+25
+
+913.1
+
+Agriculture
+
+b.72 les maisons d’habitation d’après l’appartement du chef d’exploitation et le
 logement des parents, les taux forfaitaires étant réduits de 25 % dans le cas
 des exploitations présentant un besoin en travail inférieur à 1,2 UMOS et
 situées dans une région visée à l’art. 3a, al. 1.
@@ -1744,16 +2041,16 @@ d.
 
 maisons d’habitation
 
-200 00061
+200 00073
 
 3 Si le requérant renonce librement aux contributions visées à l’art. 19, al. 2, let. a et
 
 b, il bénéficie des taux forfaitaires fixés pour la région de plaine en ce qui concerne
 les bâtiments d’exploitation et du double taux fixé pour les crédits d’investissements
-en ce qui concerne les bâtiments alpestres.62
+en ce qui concerne les bâtiments alpestres.74
 4 Les bâtiments d’exploitation visés à l’al. 2, let. a et b, qui remplissent les condi-
 
-tions relatives aux systèmes de stabulation particulièrement respectueux des animaux, fixées à l’art. 60 OPD63, donnent droit à un supplément de 20 % pour
+tions relatives aux systèmes de stabulation particulièrement respectueux des animaux, fixées à l’art. 60 OPD75, donnent droit à un supplément de 20 % pour
 l’élément «étable».
 5 L’office fixe par voie d’ordonnance l’échelonnement des crédits d’investissements
 
@@ -1761,11 +2058,26 @@ par élément, partie de bâtiment ou unité.
 6 Les crédits d’investissements forfaitaires sont réduits de manière équitable, lors-
 
 qu’il s’agit d’une transformation ou de la réutilisation de substance bâtie.
+7 Le
 
-60
-61
-62
-63
+forfait ne doit pas dépasser 40 % de l’investissement ni 40 % des frais
+d’installation d’une construction nouvelle, s’agissant:
+
+72
+73
+74
+75
+76
+
+26
+
+a.
+
+de bâtiments d’exploitation destinés à la production végétale ainsi qu’au traitement et au perfectionnement de produits végétaux;
+
+b.
+
+des mesures visées aux art. 44, al. 1, let. d, 3, let. b, et 45.76
 
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5369).
@@ -1774,30 +2086,18 @@ Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5369).
 RS 910.13
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
 
-23
+Améliorations structurelles
 
 913.1
-
-Agriculture
-
-7 Le
-
-forfait ne doit pas dépasser 40 % de l’investissement ni 40 % des frais
-d’installation d’une construction nouvelle, s’agissant:
-a.
-
-de bâtiments d’exploitation destinés à la production végétale ainsi qu’au traitement et au perfectionnement de produits végétaux;
-
-b.
-
-des mesures visées aux art. 44, al. 1, let. d, 3, let. b, et 45.64
 
 8 Le forfait applicable aux mesures de construction et aux installations destinées à
 
 une diversification des activités dans le secteur agricole et dans les branches
-connexes s’élève à 200 000 francs au plus.65
-Art. 4766
+connexes s’élève à 200 000 francs au plus.77
+Art. 4778
 
 Crédit d’investissement maximum et minimum
 
@@ -1835,36 +2135,22 @@ b.
 12 à 20 ans en ce qui concerne l’achat, la construction, la transformation et
 la rénovation de maisons d’habitation et de bâtiments d’exploitation;
 
-c.67 8 à 15 ans en ce qui concerne les bâtiments d’exploitation destinés aux
+c.79 8 à 15 ans en ce qui concerne les bâtiments d’exploitation destinés aux
 porcs, à la volaille, à la production végétale, au traitement et au perfectionnement de produits végétaux et aux mesures visées aux art. 44, al. 1, let. d, et
 45;
 d.
 
-64
-65
-66
-67
-
-24
-
 indépendamment des délais mentionnés aux let. a à c, le remboursement annuel minimal est fixé à 4000 francs.
-
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-
-Améliorations structurelles
-
-913.1
 
 2 Dans les limites des délais maximums mentionnés à l’al. 1, let. a à c, le canton
 
 peut:
+
+77
+78
+79
+80
+
 a.
 
 ajourner de deux ans au plus le remboursement;
@@ -1872,7 +2158,22 @@ ajourner de deux ans au plus le remboursement;
 b.
 
 accorder un sursis d’un an si les conditions économiques de l’emprunteur se
-détériorent pour des raisons dont il n’est pas responsable.68
+détériorent pour des raisons dont il n’est pas responsable.80
+
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+
+27
+
+913.1
+
+Agriculture
 
 Section 2
 Crédits d’investissements accordés pour des mesures collectives
@@ -1885,7 +2186,7 @@ a.
 
 les améliorations foncières visées à l’art. 11;
 
-b.69
+b.81
 
 la construction en commun de bâtiments et d’équipements destinés à la
 transformation, au stockage et à la commercialisation de produits agricoles
@@ -1893,8 +2194,8 @@ régionaux, tels que les installations d’économie laitière, les bâtiments d
 installations de séchage, les locaux de réfrigération et de stockage, ainsi que
 l’achat de machines et de véhicules;
 
-c.70 la création d’organisations d’entraide paysannes dans les domaines de la production conforme au marché et de la gestion d’entreprise.
-Art. 49a71
+c.82 la création d’organisations d’entraide paysannes dans les domaines de la production conforme au marché et de la gestion d’entreprise.
+Art. 49a83
 
 Aide initiale pour les organisations d’entraide paysannes
 
@@ -1903,11 +2204,6 @@ Aide initiale pour les organisations d’entraide paysannes
 création de l’organisation, l’acquisition de mobilier et de moyens auxiliaires, ainsi
 que pour les frais salariaux de la première année d’activité.
 2 Elles peuvent bénéficier d’un soutien à condition:
-
-68
-69
-70
-71
 
 a.
 
@@ -1921,21 +2217,6 @@ c.
 
 que la rentabilité soit prouvée.
 
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-Introduite par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-
-25
-
-913.1
-
-Agriculture
-
 Art. 50
 
 Fonds propres
@@ -1943,10 +2224,30 @@ Fonds propres
 1 Des crédits d’investissements pour des mesures communes sont octroyés si le re-
 
 quérant finance par ses propres moyens au moins 15 % des frais résiduels (frais
-d’investissements, déduction faite des contributions allouées par les pouvoirs publics) et s’il est prouvé que l’entreprise est financièrement supportable.72
+d’investissements, déduction faite des contributions allouées par les pouvoirs publics) et s’il est prouvé que l’entreprise est financièrement supportable.84
 2 Les prestations de tiers sont imputables aux fonds propres.
 
-Art. 5173
+81
+82
+83
+84
+
+28
+
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+Introduite par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+
+Améliorations structurelles
+
+Art. 5185
+
+913.1
 
 Montant des crédits d’investissements
 
@@ -1958,9 +2259,9 @@ publics.
 
 ceux dont le financement est à peine supportable, mais dont la réalisation est absolument nécessaire. L’office définit les conditions d’octroi des taux majorés.
 3 Le canton peut renoncer à accorder des crédits inférieurs à 30 000 francs.
-4 Des crédits de construction selon l’art. 107, al. 2, LAgr peuvent être accordés jus-
+4 Des crédits de construction selon l’art. 107, al. 2, LAgr peuvent être accordés
 
-qu’à concurrence de la somme des contributions des pouvoirs publics.
+jusqu’à concurrence de la somme des contributions des pouvoirs publics.
 Art. 52
 
 Délais de remboursement
@@ -1968,7 +2269,7 @@ Délais de remboursement
 1 Les crédits d’investissements doivent être remboursés dans les délais maximaux
 
 suivants:
-a.74 dix ans pour les machines et installations ainsi que pour la création
+a.86 dix ans pour les machines et installations ainsi que pour la création
 d’organisations d’entraide paysannes;
 b.
 
@@ -1986,21 +2287,6 @@ indépendamment des délais mentionnés aux let. a à c, le remboursement annuel
 
 remboursement des crédits d’investissements mentionnés à l’al. 1, let. b.
 
-72
-73
-74
-
-26
-
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-
-Améliorations structurelles
-
 Section 3
 
 Procédure
@@ -2008,8 +2294,6 @@ Procédure
 Art. 53
 
 Demandes, examen des demandes et décision
-
-913.1
 
 1 Les demandes de crédits d’investissements doivent être adressées au canton.
 2 Le canton examine la demande, évalue l’utilité des mesures prévues, décide de
@@ -2023,6 +2307,20 @@ Il notifie sa décision à l’office sur demande uniquement.
 
 transmet sa décision à l’office, en y joignant les pièces utiles. La décision est notifiée
 au requérant après que l’office l’a approuvée.
+85
+86
+
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+
+29
+
+913.1
+
+Agriculture
+
 Art. 54
 
 Coordination des contributions et des crédits d’investissements
@@ -2053,7 +2351,7 @@ b.
 c.
 
 300 000 francs pour l’aide combinée, la somme du crédit d’investissement et
-de la contribution étant déterminante.75
+de la contribution étant déterminante.87
 
 3 Le solde de crédits d’investissements et de prêts au titre de l’aide aux exploitations
 
@@ -2062,17 +2360,6 @@ a et c.
 4 Si l’office statue lui-même sur l’affaire, il fixe les conditions et les charges cas par
 
 cas.
-
-75
-
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-
-27
-
-913.1
-
-Agriculture
 
 Section 4
 
@@ -2087,7 +2374,8 @@ Art. 57
 
 Exécution des projets de construction
 
-L’art. 32, al. 1 et 2, let. a, s’applique par analogie à la réalisation des projets de construction.
+L’art. 32, al. 1 et 2, let. a, s’applique par analogie à la réalisation des projets de
+construction.
 
 Section 5
 Garanties, révocation et restitution de crédits d’investissements
@@ -2096,6 +2384,18 @@ Art. 58
 Garanties
 
 1 Les crédits d’investissements sont si possible consentis contre des garanties réelles.
+
+87
+
+30
+
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+
+Améliorations structurelles
+
+913.1
+
 2 Si l’emprunteur n’est pas en mesure de transférer un gage immobilier au canton, ce
 
 dernier est habilité à ordonner l’établissement d’une hypothèque lors de la décision
@@ -2109,11 +2409,6 @@ Révocation de crédits d’investissements
 
 Sont considérés comme motifs importants justifiant la révocation d’un crédit
 d’investissement notamment:
-
-76
-
-28
-
 a.
 
 l’aliénation d’une exploitation ou d’installations achetées ou construites à la
@@ -2126,7 +2421,7 @@ la construction de bâtiments ou l’utilisation du sol à des fins non agricole
 c.
 
 la cessation de l’exploitation à titre personnel selon l’art. 9 de la loi fédérale
-du 4 octobre 1991 sur le droit foncier rural76, sauf s’il s’agit d’affermage à
+du 4 octobre 1991 sur le droit foncier rural88, sauf s’il s’agit d’affermage à
 un descendant;
 
 d.
@@ -2142,12 +2437,6 @@ f.
 
 la renonciation à utiliser des installations et des objets au sens de l’art. 107,
 al. 1, let. b, LAgr;
-
-RS 211.412.11
-
-Améliorations structurelles
-
-913.1
 
 g.
 
@@ -2172,10 +2461,24 @@ traîne l’obligation de restituer les crédits d’investissements et de payer
 au terme du délai de remboursement convenu.
 2 Le profit est calculé selon les art. 31, al. 1, 32 et 33 de la loi fédérale du 4 octobre
 
-1991 sur le droit foncier rural77. L’office fixe les valeurs d’imputation.78
+1991 sur le droit foncier rural89. L’office fixe les valeurs d’imputation.90
 3 Additionné au montant de la contribution à rembourser, l’intérêt ne doit pas dépas-
 
 ser le gain.
+88
+89
+90
+
+RS 211.412.11
+RS 211.412.11
+Phrase introduite par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+
+31
+
+913.1
+
+Agriculture
 
 Section 6
 
@@ -2199,10 +2502,6 @@ Restitution et réallocation de fonds fédéraux
 1 Après avoir consulté le canton, l’office peut demander la restitution de fonds non
 
 utilisés qui excèdent durant deux ans le double des avoirs minimaux en caisse et:
-
-77
-78
-
 a.
 
 les allouer à un autre canton, ou
@@ -2210,16 +2509,6 @@ les allouer à un autre canton, ou
 b.
 
 les transférer à l’aide aux exploitations si le besoin en est prouvé et à condition que la prestation cantonale soit fournie.
-
-RS 211.412.11
-Phrase introduite par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-
-29
-
-913.1
-
-Agriculture
 
 2 Les avoirs minimaux en caisse doivent atteindre les montants mentionnés ci-après,
 
@@ -2258,9 +2547,9 @@ Dispositions transitoires
 1 En ce qui concerne les projets réalisés par étapes, les taux de contribution fixés
 
 dans l’ancien droit, soit dans l’ordonnance du 14 juin 1971 sur les améliorations
-foncières79, sont applicables si une décision de principe a été prise avant l’entrée en
+foncières91, sont applicables si une décision de principe a été prise avant l’entrée en
 vigueur de la présente ordonnance.
-2 ...80
+2 ...92
 
 Art. 64
 
@@ -2268,11 +2557,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-79
+91
 
-80
+92
 
-30
+32
 
 [RO 1971 997, 1974 146 art. 5 ch. 13, 1975 1089, 1977 338 ch. I 21 2273 ch. I 13.1, 1985
 685 ch. I 1, 1987 916, 1993 879 annexe 3 ch. 22, 1994 10 ch. I 2, 1997 2779 ch. II 60. RO
