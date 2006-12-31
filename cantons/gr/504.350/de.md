@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "504.350"
 title: "Verordnung über den Verkehr mit Giften"
 lang: "de"
-version: "1998-10-27"
-source: "https://www.lexfind.ch/tolv/45491/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45493/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8481"
 format: "pdf"
 ---
@@ -21,18 +21,18 @@ vom Bundesrat genehmigt am 28. November 1973
 Art.
 
 Zuständigkeit
-a) Kantonales Laboratorium
+a) Amt für Lebensmittelsicherheit und Tiergesundheit
 
-Das kantonale Laboratorium vollzieht die eidgenössischen Vorschriften über den Verkehr mit Giften.
+Das Amt für Lebensmittelsicherheit und Tiergesundheit vollzieht die eidgenössischen Vorschriften über den Verkehr mit
+Giften.
+2 5
+
 Art.
 
-2
+b) Amt für Industrie, Ge¬werbe und Arbeit
 
-b) Kantonales Industrie-, Gewerbe- und Arbeitsamt
-
-Das kantonale Industrie-, Gewerbe- und Arbeitsamt vollzieht die in der Bundesgesetzgebung vorgesehenen
-Massnahmen zum Schutze der Arbeitnehmer in den dem eidgenössischen Arbeitsgesetz unterstellten Betrieben und
-deren Umgebung.
+Das Amt für Industrie, Gewerbe und Arbeit vollzieht die in der Bundesgesetzgebung vorgesehenen Massnahmen zum
+Schutze der Arbeitnehmer in den dem eidgenössischen Arbeitsgesetz unterstellten Betrieben und deren Umgebung.
 Art.
 1
 
@@ -40,11 +40,11 @@ Art.
 
 Allgemeine Bewilligungen, Giftbücher, Giftscheine
 
-5 Das kantonale Laboratorium erteilt die Bewilligungen zum Verkehr mit Giften.
+6 Das Amt für Lebensmittelsicherheit und Tiergesundheit erteilt die Bewilligungen zum Verkehr mit Giften.
 
 2 ...
 
-6
+7
 
 3 Giftscheine für Gifte der Klasse 2 werden in der Regel auch von den Gemeinden oder den von ihnen bezeichneten
 
@@ -53,22 +53,22 @@ Stellen ausgestellt.
 
 Art.
 
-7
+8
 
-4 8
+4 9
 
 Unschädlichmachung
 
-Das kantonale Laboratorium nimmt Kleinmengen an Giften entgegen, die der Besitzer selbst nicht fachgerecht entsorgen
-kann.
+Das Amt für Lebensmittelsicherheit und Tiergesundheit nimmt Kleinmengen an Giften entgegen, die der Besitzer selbst
+nicht fachgerecht entsorgen kann.
 Art.
 
-5
+5 10
 
 Gebühren
 
-Das kantonale Laboratorium und die Gemeinden erheben für ihre Tätigkeit Gebühren im Rahmen der eidgenössischen
-Vorschriften. 9
+Das Amt für Lebensmittelsicherheit und Tiergesundheit und die Gemeinden erheben für ihre Tätigkeit Gebühren im
+Rahmen der eidgenössischen Vorschriften. 11
 Art.
 
 6
@@ -89,7 +89,7 @@ Departement die Akten der Staatsanwaltschaft zur Einleitung des richterlichen Ve
 
 Art.
 
-8 10
+8 12
 
 Verwaltungsstrafverfahren
 
@@ -104,19 +104,23 @@ Einziehung und Beschlagnahme
 
 Giften und dazugehörigen Behältern, soweit sie zur Begehung einer Widerhandlung gedient haben oder bestimmt waren
 oder durch eine solche Widerhandlung hervorgebracht worden sind.
-2 Die Organe des kantonalen Laboratoriums sind zur Beschlagnahme als vorsorglicher Massnahme befugt.
+2
 
+13 Die Organe des Amtes für Lebensmittelsicherheit und Tiergesundheit sind zur Beschlagnahme als vorsorglicher
+
+Massnahme befugt.
 Art.
 
 10
 
 Inkrafttreten und Aufhebung bisherigen Rechtes
 
-1 Diese Verordnung tritt mit der Genehmigung durch den Bundesrat in Kraft. 11
-2 Die kantonale Verordnung über den Verkehr mit Giften vom 19. Februar 1954 samt Anhang (Giftliste) 12 und die
+1 Diese Verordnung tritt mit der Genehmigung durch den Bundesrat in Kraft. 14
+
+2 Die kantonale Verordnung über den Verkehr mit Giften vom 19. Februar 1954 samt Anhang (Giftliste) 15 und die
 
 Verfügung des Sanitätsdepartementes vom 22. Januar 1969 betreffend das Inverkehrbringen von chlorierten
-persistenten Kohlenwasserstoffen 13 werden aufgehoben.
+persistenten Kohlenwasserstoffen 16 werden aufgehoben.
 Endnoten
 1
 
@@ -132,15 +136,15 @@ BR 500.000
 
 4
 
-Fassung gemäss RB vom 27. Oktober 1998
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4293; am 1. Januar 2007 in Kraft getreten
 
 5
 
-Fassung gemäss RB vom 27. Oktober 1998
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4293; am 1. Januar 2007 in Kraft getreten
 
 6
 
-Aufgehoben gemäss RB vom 27. Oktober 1998
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4294; am 1. Januar 2007 in Kraft getreten
 
 7
 
@@ -148,26 +152,38 @@ Aufgehoben gemäss RB vom 27. Oktober 1998
 
 8
 
-Fassung gemäss RB vom 27. Oktober 1998
+Aufgehoben gemäss RB vom 27. Oktober 1998
 
 9
 
-Siehe dazu Gebührenreglement des Eidg. Departementes des Innern, SR 814.861
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4294; am 1. Januar 2007 in Kraft getreten
 
 10
+
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4294; am 1. Januar 2007 in Kraft getreten
+
+11
+
+Siehe dazu Gebührenreglement des Eidg. Departementes des Innern, SR 814.861
+
+12
 
 Fassung gemäss Revision durch Art.1 Ziff. 5 der Verordnung über die Anpassung regierungsrätlicher Erlasse an Art. 6
 Ziff. 1 EMRK und Art. 98a OG vom 13. Fe-bruar 1996; AGS 1996, 3563; rückwirkend auf den 1. Januar 1996 in Kraft
 getreten; im KA vom 23. Februar 1996 publiziert
 
-11
+13
+
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4294; am 1. Januar 2007 in Kraft getreten
+
+14
 
 Vom Bundesrat genehmigt am 28. November 1973
 
-12
+15
 
 aRB 864, mit Änderungen gemäss Register zur AGS
 
-13
+16
 
 AGS 1970, 192

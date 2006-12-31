@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "504.350"
 title: "Verordnung über den Verkehr mit Giften"
 lang: "it"
-version: "1998-10-27"
-source: "https://www.lexfind.ch/tolv/45491/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45493/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8481"
 format: "pdf"
 ---
@@ -16,45 +16,51 @@ per l'applicazione della legge federale sul commercio dei veleni del 21 marzo 19
 federali d'esecuzione 2 e ai sensi dell'art. 5 della legge sull'igiene pubblica del 2 dicembre 1984 3
 Art.
 
-1
+1 4
 
 Competenze
-a) Laboratorio cantonale
+a) Ufficio per la sicurezza delle derrate alimentari e la salute degli animali
 
-Il Laboratorio cantonale esegue le norme federali sul commercio dei veleni.
+L'Ufficio per la sicurezza delle derrate alimentari e la salute degli animali esegue le norme federali sul commercio dei
+veleni.
 Art.
 
-2
+2 5
 
-b) Ufficio cantonale dell'industria, delle arti e mestieri e del lavoro
+b) Ufficio per l'industria, arti e mestieri e lavoro
 
-L'Ufficio cantonale dell'industria, delle arti e mestieri e del lavoro eseguisce le misure previste nella legislazione federale
-per la protezione dei lavoratori nelle imprese soggette alla legge federale sul lavoro e nei dintorni.
+L'Ufficio per l'industria, arti e mestieri e lavoro esegue le misure previste nella legislazione federale per la protezione dei
+lavoratori nelle imprese soggette alla legge federale sul lavoro e nei dintorni.
 Art.
+1
 
 3
 
 Autorizzazioni generali, libretti e cedole per veleni
 
-1 Il Laboratorio cantonale rilascia le autorizzazioni per il commercio dei veleni.
-2 ... 4
+6 L'Ufficio per la sicurezza delle derrate alimentari e la salute degli animali rilascia le autorizzazioni per il commercio dei
+
+veleni.
+2 ... 7
 3 Le cedole per veleni della classe 2 vengono di regola rilasciate anche dai comuni o dagli organi da essi designati.
-4 ... 5
+4 ... 8
 
 Art.
 
-4
+4 9
 
 Obbligo di rendere innocui i veleni
 
-Se il possessore non è in grado di smaltire a regola d'arte dei veleni, il Laboratorio cantonale deve accettarli.
+Se il possessore non è in grado di smaltire a regola d'arte dei veleni, l'Ufficio per la sicurezza delle derrate alimentari e la
+salute degli animali deve accettarli.
 Art.
 
-5
+5 10
 
 Tasse
 
-Per il loro lavoro il Laboratorio cantonale ed i comuni riscuotono tasse nell'ambito delle norme federali. 6
+Per il loro lavoro l'Ufficio per la sicurezza delle derrate alimentari e la salute degli animali ed i comuni riscuotono tasse
+nell'ambito delle norme federali. 11
 Art.
 
 6
@@ -79,7 +85,7 @@ Art.
 
 Procedura dei mandati penali
 
-7 Le contravvenzioni alle disposizioni della presente ordinanza vengono giudicate dal Dipartimento.
+12 Le contravvenzioni alle disposizioni della presente ordinanza vengono giudicate dal Dipartimento.
 
 Art.
 
@@ -91,7 +97,9 @@ Confisca e sequestro
 
 veleni e dei relativi recipienti che hanno servito o avrebbero dovuto servire a commettere un'infrazione o che sono il
 risultato di tale infrazione.
-2 Gli organi del Laboratorio cantonale sono competenti al sequestro come misura precauzionale.
+13 Gli organi dell'Ufficio per la sicurezza delle derrate alimentari e la salute degli animali sono competenti al sequestro
+come misura precauzionale.
+2
 
 Art.
 
@@ -99,11 +107,12 @@ Art.
 
 Entrata in vigore, abrogazioni
 
-1 La presente ordinanza entra in vigore non appena approvata dal Consiglio Federale. 8
+1 La presente ordinanza entra in vigore non appena approvata dal Consiglio Federale. 14
+
 2 Sono abrogate l'ordinanza cantonale concernente il traffico con veleni del 19 febbraio 1954 con il relativo annesso
 
-(elenco dei veleni) 9 e la disposizione del Dipartimento d'igiene in data 22 gennaio 1969 concernente la messa in
-commercio di idrocarburi clorati persistenti. 10
+(elenco dei veleni) 15 e la disposizione del Dipartimento d'igiene in data 22 gennaio 1969 concernente la messa in
+commercio di idrocarburi clorati persistenti. 16
 Note finali
 1
 
@@ -119,28 +128,52 @@ CSC 500.000
 
 4
 
-Abrogazione giusta DG del 27 ott. 1998
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4293; entrato in vigore il 1° gen. 2007
 
 5
 
-Abrogazione giusta DG del 27 ott. 1998
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4293; entrato in vigore il 1° gen. 2007
 
 6
 
-Vedi il regolamento delle tasse emanato dal Dipartimento federale dell'interno, RS 814.861
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4294; entrato in vigore il 1° gen. 2007
 
 7
 
-Testo giusta DG del 27 ott. 1998
+Abrogazione giusta DG del 27 ott. 1998
 
 8
 
-Approvata dal Consiglio Federale il 28 nov. 1973
+Abrogazione giusta DG del 27 ott. 1998
 
 9
 
-PDG, 293, con modifiche secondo l'indice cronologico della RC 1968-70
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4294; entrato in vigore il 1° gen. 2007
 
 10
+
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4294; entrato in vigore il 1° gen. 2007
+
+11
+
+Vedi il regolamento delle tasse emanato dal Dipartimento federale dell'interno, RS 814.861
+
+12
+
+Testo giusta DG del 27 ott. 1998
+
+13
+
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4294; entrato in vigore il 1° gen. 2007
+
+14
+
+Approvata dal Consiglio Federale il 28 nov. 1973
+
+15
+
+PDG, 293, con modifiche secondo l'indice cronologico della RC 1968-70
+
+16
 
 RC 1970, 192
