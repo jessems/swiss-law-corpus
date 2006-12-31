@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "rm"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/44429/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/44430/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -75,74 +75,66 @@ pauschala per mais
 
 1 persuna
 
-fr.
-
-960.–
+fr. 960.–
 
 2 persunas
 
-fr.
-
-1 469.–
+fr. 1 469.–
 
 3 persunas
 
-fr.
-
-1 786.–
+fr. 1 786.–
 
 per mintga ulteriura persuna
 
-fr.
-
-269.–
+fr. 269.–
 
 Art.
+1
 
 4
 
 Import d'entrada liber da taglia
 
-1 Sch'i vegn cumenzada u pratitgada in'activitad da gudogn u sche la dimensiun da l'activitad da gudogn vegn
+3 Sch'i vegn cumenzada u pratitgada in'activitad da gudogn u sche la dimensiun da l'activitad da gudogn vegn
 
 engrondida durant il sustegn, na sto l'entrada obtegnida or da l'activitad da gudogn betg vegnir quintada, e quai sco
 suonda:
+10% – 19%
+
+prestaziun da lavur
+
+fr. 100.–
+
 20% – 39%
 
 prestaziun da lavur
 
-fr.
-
-200.–
+fr. 200.–
 
 40% – 59%
 
 prestaziun da lavur
 
-fr.
-
-300.–
+fr. 300.–
 
 60% – 79%
 
 prestaziun da lavur
 
-fr.
+fr. 400.–
 
 80%
 
-e dapli prestaziun da
-lavur
+e dapli prestaziun da lavur
 
-fr.
-
-400.–
-500.–
+fr. 500.–
 
 2 Per calcular il basegn da sustegn da las entradas da gudogn sto l'import d'entrada liber da taglia vegnir deducì vinavant
 
 anc sis mais suenter che la persuna sustegnida po atgnamain procurar suffizientamain ord agens meds per sia
 existenza e per quella da ses confamigliars.
+
 Art.
 
 5
@@ -154,27 +146,19 @@ Import da facultad liber da taglia
 sustegn sco tal:
 Persunas singulas
 
-fr.
-
-4 000.–
+fr. 4 000.–
 
 conjugals
 
-fr.
-
-8 000.–
+fr. 8 000.–
 
 uffants minorens
 
-fr.
-
-2 000.–
+fr. 2 000.–
 
 maximalmain per famiglia
 
-fr.
-
-10 000.–
+fr. 10 000.–
 
 2 Il mobigliar ed ils effects persunals na ston betg vegnir integrads en la calculaziun da la facultad.
 
@@ -188,10 +172,8 @@ Supplement d'integraziun
 
 a)
 
-b)
-
 sch'ellas sa participeschan ad in program d'occupaziun, d'engaschament u da scolaziun, da perfecziunament e da
-furmaziun supplementara renconuschì da la vischnanca
+furmaziun supplementara renconuschì da la vischnanca:
 –
 
 150 francs per mais tar ina dimensiun da tschintg mezs dis per emna;
@@ -200,27 +182,32 @@ furmaziun supplementara renconuschì da la vischnanca
 
 300 francs per mais tar ina dimensiun da tschintg dis per emna;
 
-sch'ellas exequeschan cumprovadamain ina lavur d'utilitad publica attribuida u renconuschida da la vischnanca
+4 sch'ellas exequeschan cumprovadamain ina lavur d'utilitad publica attribuida u renconuschida da la vischnanca
+
+b)
+
 cumpetenta:
 –
 
-100 francs en cas d'ina activitad da 20 fin 35 uras per mais;
+100 francs en cas d'ina activitad da 20 fin 40 uras per mais;
 
 –
 
-200 francs en cas d'ina activitad da 36 fin 50 uras per mais;
+200 francs en cas d'ina activitad da 41 fin 70 uras per mais;
 
 –
 
-300 francs en cas d'ina activitad da passa 50 uras per mais.
+300 francs en cas d'ina activitad da passa 70 uras per mais.
 
 2 A persunas, a las qualas la vischnanca cumpetenta na po betg offrir ina purschida d'integraziun che correspunda a lur
 
 capacitads fisicas e psichicas, malgrà ch'ellas fissan cumprovadamain prontas da prestar il servetsch, sto vegnir pajà in
 supplement d'integraziun da 100 francs per mais.
-3 La tgira d'agens uffants tras ina persuna ch'educhescha suletta na motivescha atgnamain betg in dretg d'in supplement
+3
 
-d'integraziun.
+5 A persunas ch'educheschan sulettas sto vegnir pajada ina contribuziun d'integraziun da 200 francs per mais, e quai
+
+fin che l'uffant il pli giuven ha accumplì ses terz onn da vegliadetgna.
 Art.
 
 7
@@ -265,6 +252,28 @@ tariffas per ina chasada da duas persunas convertidas sin ina persuna singula.
 3 La vischnanca cumpetenta po anticipar las prestaziuns dals geniturs e da parents cun obligaziun da mantegniment che
 
 refuseschan d'ademplir lur obligaziuns.
+Art.
+
+10a 6
+
+Persunas dal sectur d'asil
+
+A persunas che sa chattan en ina procedura d'asil u da las qualas la dumonda d'asil è vegnida refusada sco er a
+persunas admessas provisoricamain paja l'uffizi da fatgs da polizia e da dretg civil las prestaziuns da sustegniment ch'èn
+necessarias. I vegn concedida maximalmain la pauschala d'agid social che la confederaziun paja als chantuns.
+Art.
+
+10b 7
+
+Persunas cun ina decisiun da betg entrar en chaussa che ha vigur legala
+
+1 A persunas cun ina decisiun da betg entrar en chaussa che ha vigur legala paja l'uffizi da fatgs da polizia e da dretg
+
+civil mo l'agid d'urgenza minimal tenor l'artitgel 12 da la constituziun federala.
+2 L'agid d'urgenza vegn pajà en il rom da la structura d'agid d'urgenza che vegn messa a disposiziun dal chantun e
+
+cumpiglia in tetg, il nutriment, il provediment medicinal urgent, sche quel è necessari, ed il sustegn persunal elementar.
+3 Sur quai ora n'exista nagin dretg sin prestaziuns da sustegn tenor questas disposiziuns executivas.
 
 Art.
 
@@ -274,10 +283,13 @@ Reducziun da prestaziuns da sustegn
 
 Il basegn fundamental per l'existenza sto vegnir reducì da la vischnanca cumpetenta durant maximalmain dudesch mais,
 e quai per tschintg fin 15 pertschient:
+8 en cas da stentas d'integraziun insuffizientas, en spezial, sch'ina persuna n'è betg pronta da prestar ina lavur ch'è
+
 a)
 
-en cas da stentas d'integraziun insuffizientas;
-
+vegnida attribuida ad ella da la vischnanca e che correspunda a sias capacitads fisicas e psichicas u sch'ella n'è
+betg pronta da sa participar ad in program d'occupaziun, d'engaschament u ad in program da scolaziun, da
+perfecziunament e da furmaziun supplementara ch'è vegnì ordinà da la vischnanca;
 b)
 
 en cas da greva violaziun da las obligaziuns;
@@ -311,3 +323,27 @@ DG 110.100
 2
 
 DG 546.250
+
+3
+
+versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+
+4
+
+versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+
+5
+
+versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+
+6
+
+integraziun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+
+7
+
+integraziun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+
+8
+
+versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
