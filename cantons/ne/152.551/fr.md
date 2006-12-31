@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.551"
 title: "Loi concernant la Caisse de pensions de l'Etat de Neuchâtel"
 lang: "fr"
-version: "2006-02-01"
-source: "https://www.lexfind.ch/tolv/54493/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/54495/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10240"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ de l'Etat de Neuchâtel (LCP)
 
 Etat au
 er
-1 février 2006
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu le préavis du Conseil d'administration de la Caisse de pensions de l'Etat de
@@ -386,10 +386,12 @@ a) pensions ou capitaux de retraite;
 b) suppléments temporaires;
 c) pensions d'invalidité;
 d) pensions de conjoint survivant;
-e) pensions d'enfants et d'orphelins;
-f) capital-décès;
-g) prestation de libre passage;
-h) prestations du fonds de secours.
+e) pensions du partenaire enregistré survivant au sens de la loi fédérale sur le
+partenariat;
+f) pensions d'enfants et d'orphelins;
+g) capital-décès;
+h) prestation de libre passage;
+i) prestations du fonds de secours.
 
 Cumul de
 prestations
@@ -399,6 +401,17 @@ Art. 2311) 1Les prestations de la Caisse de pensions sont réduites si,
 augmentées des prestations de tiers, elles conduisent à des ressources
 globales qui excèdent le traitement brut maximal de la fonction qu'occupait
 l'assuré.
+10)
+
+Teneur selon L du 2 novembre 2005 (FO 2005 N° 87) et L du 31 octobre 2006 (FO 2006 N°
+85)
+11)
+Teneur selon L du 2 novembre 2005 (FO 2005 N° 87) et L du 31 octobre 2006 (FO 2006 N°
+85)
+
+5
+
+152.551
 2
 
 Est considéré comme traitement brut maximal l'ensemble des prestations, en
@@ -410,15 +423,6 @@ personnes à charge, à l'exclusion de prestations de nature occasionnelle.
 
 Sont considérées comme prestations de tiers et pour autant qu'elles portent
 sur des atteintes à la capacité de gain ou des pertes de soutien:
-10)
-11)
-
-Teneur selon L du 2 novembre 2005 (FO 2005 N° 87)
-Teneur selon L du 2 novembre 2005 (FO 2005 N° 87)
-
-5
-
-152.551
 a) les prestations de l'AVS et de l'assurance-invalidité fédérales (AI);
 b) les prestations servies en application de la loi fédérale sur l'assuranceaccidents;
 c) les prestations de l'assurance-militaire;
@@ -434,11 +438,12 @@ En cas d'invalidité partielle, le présent article est applicable par analogie 
 part du traitement perdu.
 5
 
-Si des années d'assurance ont été perdues à la suite du transfert d'une partie
-de la prestation de libre passage en cas de divorce ou d'un versement anticipé
-pour la propriété d'un logement, les prestations de la Caisse de pensions
-prises en compte sont celles qui auraient été dues si l'assuré n'avait pas perdu
-d'années d'assurance.
+Si des années d’assurance ont été perdues à la suite du transfert d’une partie
+de la prestation de libre passage en cas de divorce, en cas de dissolution
+judiciaire du partenariat enregistré fédéral, ou d’un versement anticipé pour la
+propriété d’un logement, les prestations de la Caisse de pensions prises en
+compte sont celles qui auraient été dues si l’assuré n’avait pas perdu d’années
+d’assurance.
 b) calcul
 
 Art. 24
@@ -472,11 +477,14 @@ ou aurait pu prétendre.
 Réduction de la
 rente
 
+6
+
 Art. 26 Lorsque l'AVS/AI réduit, retire ou refuse ses prestations parce que le
 décès ou l'invalidité de l'assuré a été provoqué par une faute grave de l'ayant
 droit ou que l'assuré s'oppose à une mesure de réadaptation de l'AI, la Caisse
 de pensions réduit ses prestations dans la même proportion.
 
+152.551
 Droit contre le tiers Art. 2712) 1Celui qui demande des prestations de survivant ou d'invalidité est
 responsable
 tenu de céder ses droits envers le tiers responsable du dommage jusqu’à
@@ -486,13 +494,6 @@ concurrence du montant des prestations dues par la Caisse de pensions, ceci
 dans la mesure où la Caisse de pensions n’est pas subrogée en vertu de
 l’article 34b LPP.
 
-12)
-
-6
-
-Teneur selon L du 2 novembre 2005 (FO 2005 N° 87)
-
-152.551
 2
 
 La Caisse de pensions refuse ses prestations tant et aussi longtemps que la
@@ -512,9 +513,10 @@ Transformation de
 la pension en
 capital
 
-Art. 2913) 1Si le montant de la pension de retraite ou d'invalidité, de la pension
-de conjoint et de la pension d'enfant n'atteint pas le montant minimal fixé par le
-Conseil d'Etat dans un arrêté d'exécution, la Caisse de pensions verse un
+Art. 2913) 1Si le montant de la pension de retraite ou d’invalidité, de la pension
+de conjoint ou de partenaire enregistré au sens de la loi fédérale sur le
+partenariat, et de la pension d’enfant n’atteint pas le montant minimal fixé par
+le Conseil d’Etat dans un arrêté d’exécution, la Caisse de pensions verse un
 capital.
 2
 
@@ -551,6 +553,20 @@ Art. 31 L'assuré qui quitte son emploi dans les deux années qui précèdent le
 mois suivant son 62e anniversaire est mis au bénéfice d'une pension de
 retraite anticipée.
 
+12)
+
+Teneur selon L du 2 novembre 2005 (FO 2005 N° 87)
+Teneur selon L du 24 octobre 1995 (FO 1995 No 84) et L du 31 octobre 2006 (FO 2006 N°
+85)
+14)
+Introduit par L du 2 novembre 2005 (FO 2005 No 87)
+15)
+RS 830.1
+13)
+
+7
+
+152.551
 c) retraite
 ordinaire ou
 anticipée en
@@ -570,18 +586,6 @@ du Conseil d'Etat.
 
 La fixation de l'âge de la retraite au-delà de 62 ans est assimilée à un
 ajournement de l'âge de la retraite.
-
-13)
-
-Teneur selon L du 24 octobre 1995 (FO 1995 No 84)
-Introduit par L du 2 novembre 2005 (FO 2005 No 87)
-15)
-RS 830.1
-14)
-
-7
-
-152.551
 Montant de la
 pension
 a) retraite
@@ -647,13 +651,21 @@ augmentation du montant de la pension égale à 0,2%.
 Versement en
 capital
 
-Art. 38a16) L'assuré peut demander le paiement en capital de 25% au
-maximum du montant de sa prestation de libre passage, à condition qu'il fasse
-connaître sa volonté un an au moins à l'avance. Dans ce cas, la pension de
-retraite qui sera versée est réduite en conséquence. Le paiement en espèces
-ne peut intervenir qu'avec le consentement écrit de son conjoint ou de l'autre
-bénéficiaire au sens de l’article 58a de la présente loi.
+Art. 38a16) L’assuré peut demander le paiement en capital de 25% au
+maximum du montant de sa prestation de libre passage, à condition qu’il fasse
+16)
 
+8
+
+Introduit par L du 2 novembre 2005 (FO 2005 No 87) et modifié par L du 31 octobre 2006 (FO
+2006 N° 85)
+
+152.551
+connaître sa volonté un an au moins à l’avance. Dans ce cas, la pension de
+retraite qui sera versée est réduite en conséquence. Le paiement en espèces
+ne peut intervenir qu’avec le consentement écrit de son conjoint, du partenaire
+enregistré au sens de la loi fédérale sur le partenariat ou de l’autre bénéficiaire
+au sens de l’article 58a de la présente loi.
 Supplément
 temporaire
 a) principe
@@ -666,13 +678,6 @@ supplément temporaire.
 Le bénéficiaire fixe lui-même la date dès laquelle le supplément temporaire
 sera dû; il ne pourra plus la modifier après que le premier versement aura été
 effectué.
-16)
-
-8
-
-Introduit par L du 2 novembre 2005 (FO 2005 No 87)
-
-152.551
 3
 
 Le supplément temporaire consiste en une avance de la Caisse de pensions,
@@ -722,6 +727,15 @@ reconnu par la Caisse de pensions.
 Toutefois, l'assuré a droit à une pension d'invalidité complète si le degré
 d'invalidité atteint 70% ou plus et qu'il était assuré auprès de la Caisse de
 pensions lorsque est survenue l'incapacité de travail dont la cause est à
+17)
+18)
+
+Teneur selon L du 2 novembre 2005 (FO 2005 N° 87)
+Teneur selon L du 2 novembre 2005 (FO 2005 N° 87)
+
+9
+
+152.551
 l'origine de l'invalidité au sens de l'article 8 de la loi fédérale sur la partie
 générale du droit des assurances sociales (LPGA), du 6 octobre 2000.
 3
@@ -741,15 +755,6 @@ fonction
 
 pension d'invalidité partielle.
 
-17)
-18)
-
-Teneur selon L du 2 novembre 2005 (FO 2005 N° 87)
-Teneur selon L du 2 novembre 2005 (FO 2005 N° 87)
-
-9
-
-152.551
 Montant de la
 Art. 45
 pension d'invalidité
@@ -821,6 +826,14 @@ l'assurance
 invalidité fédérale à l'octroi d'une rente d'invalidité, pour autant que le taux d'invalidité soit
 
 suffisant au regard des exigences de ces assurances.
+
+19)
+
+10
+
+Teneur selon L du 2 novembre 2005 (FO 2005 N° 87)
+
+152.551
 2
 
 L'assuré est tenu de communiquer à la Caisse de pensions les éventuels
@@ -836,13 +849,6 @@ Droit
 
 Art. 52 1Si un assuré, un invalide ou un retraité décède, son conjoint a droit à
 une pension.
-19)
-
-10
-
-Teneur selon L du 2 novembre 2005 (FO 2005 N° 87)
-
-152.551
 2
 
 Le droit à la pension prend naissance dès que le droit au traitement, à la
@@ -901,6 +907,9 @@ pension
 Art. 58 Le conjoint survivant d'un retraité dont le mariage n'a pas duré cinq
 ans ne peut prétendre qu'aux prestations minimales de la LPP.
 
+11
+
+152.551
 Autres
 bénéficiaires
 
@@ -911,20 +920,20 @@ ou de plusieurs enfants communs, est traitée de la même manière que le sont
 les personnes mariées pour ce qui concerne la pension du conjoint survivant
 prévue aux articles 52 à 57.
 
+Partenaires
+enregistrés selon
+LPart
+
+Art. 58b21) Les partenaires enregistrés au sens de la loi fédérale sur le
+partenariat sont traités de la même manière que le sont les personnes mariées
+pour ce qui concerne la pension de survivant prévue aux articles 52 à 58 de la
+présente loi.
+
 Pension d'enfant
 Bénéficiaire
 
 Art. 59 1Lorsqu'un assuré est mis au bénéfice d'une pension de retraite ou
 d'invalidité, il a droit à une pension d'enfant pour les enfants dont il a la charge.
-
-20)
-
-Introduit par L du 27 janvier 2004 (FO 2004 N° 10) avec effet au 1er juillet 2004 et modifié par
-L du 2 novembre 2005 (FO 2005 N° 87)
-
-11
-
-152.551
 2
 
 Lorsqu'un assuré, un invalide ou un retraité décède, chacun des enfants dont
@@ -947,7 +956,7 @@ de retraite ou d'invalidité a pris fin.
 
 b) fin
 
-Art. 62 1La pension d'enfant est due jusqu'à la fin du mois au cours duquel
+Art. 6222) 1La pension d'enfant est due jusqu'à la fin du mois au cours duquel
 l'enfant atteint l'âge de 18 ans.
 2
 
@@ -957,9 +966,10 @@ au plus tard jusqu'à la fin du mois au cours duquel ils atteignent l'âge de 25
 ans.
 3
 
-Les enfants invalides ont droit à la pension d'enfant aussi longtemps qu'ils
-sont à la charge, entièrement ou pour une part prépondérante, de l'invalide, du
-retraité, de son conjoint survivant ou d'un proche.
+Les enfants invalides ont droit à la pension d’enfant aussi longtemps qu’ils
+sont à la charge, entièrement ou pour une partie prépondérante, de l’invalide,
+du retraité, de son conjoint survivant, de son partenaire enregistré au sens de
+la loi fédérale sur le partenariat ou d’un proche.
 4
 
 Lorsqu'un enfant bénéficiaire de pension décède, le droit à la pension cesse à
@@ -969,12 +979,24 @@ pension
 
 Art. 63 1Le montant annuel de la pension d'enfant est égal à 20% de la
 pension de retraite ordinaire assurée ou servie.
+20)
+
+Introduit par L du 27 janvier 2004 (FO 2004 N° 10) avec effet au 1er juillet 2004 et modifié par
+L du 2 novembre 2005 (FO 2005 N° 87)
+21)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+22)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+
+12
+
+152.551
 2
 
 Son montant est doublé pour les enfants dont les deux parents sont décédés.
 
 Adaptation au renchérissement
-Art. 6421) 1Le Conseil d'Etat est compétent pour décider l'adaptation du
+Art. 6423) 1Le Conseil d'Etat est compétent pour décider l'adaptation du
 montant des prestations, autres que les suppléments temporaires, servies par
 la Caisse de pensions, compte tenu de l'évolution de l'indice suisse des prix à
 la consommation établi par le Département fédéral de l'économie publique.
@@ -994,22 +1016,15 @@ Le montant dont les prestations servies par la Caisse de pensions sont
 adaptées fait l'objet d'une allocation de renchérissement, qui s'ajoute aux
 prestations initiales de la Caisse de pensions. Le taux d'adaptation fixé par le
 Conseil d'Etat porte sur la totalité de la prestation (prestation initiale et
-21)
-
-12
-
-Teneur selon L du 26 juin 1995 (FO 1995 No 51) avec effet au 1er janvier 1996 et L du 7
-décembre 2004 (FO 2004 N° 96) avec effet au 1er janvier 2005
-
-152.551
 allocation de renchérissement) servie pour le mois précédant sa décision; le
 montant correspondant s'ajoute à l'allocation de renchérissement antérieure.
 
 Capital-décès
-Art. 6522) 1Lorsqu'un assuré en activité décède, sans ouvrir de droit à une
-rente de conjoint (art. 52 à 58a de la présente loi), un capital-décès est attribué
-aux ayants droit du défunt. Il en va de même lors du décès d'un assuré en
-activité, divorcé, pour autant qu'une pension ne soit pas due à l'ex-conjoint.
+Art. 6524) 1Lorsqu’un assuré en activité décède, sans ouvrir de droit à une
+rente de conjoint ou de partenaire enregistré (art. 52 à 58b de la présente loi),
+un capital-décès est attribué aux ayants droits du défunt. Il en va de même lors
+du décès d’un assuré en activité, lorsque le mariage ou le partenariat
+enregistré a été dissous, pour autant qu’une pension ne soit pas due à l’exconjoint ou ex-partenaire.
 2
 
 Le capital-décès est versé aux ayants droit suivants:
@@ -1030,6 +1045,17 @@ a) il peut inverser les ayants droits des lettres a et b ci-devant ou ceux des
 lettres c et d;
 b) il peut prévoir, en lieu et place de l'attribution par parts égales, une autre
 répartition du capital-décès en faveur des personnes mentionnées à
+23)
+
+Teneur selon L du 26 juin 1995 (FO 1995 No 51) avec effet au 1er janvier 1996 et L du 7
+décembre 2004 (FO 2004 N° 96) avec effet au 1er janvier 2005
+24)
+Teneur selon L du 2 novembre 2005 (FO 2005 No 87) et L du 31 octobre 2006 (FO 2006 No
+85)
+
+13
+
+152.551
 l'intérieur d'une des catégories prévues sous lettres a et suivantes cidevant.
 4
 
@@ -1047,27 +1073,15 @@ effectués par l’assuré.
 Prestations
 bénévoles
 
-Art. 6623)
+Art. 6625)
 
 Prestation de libre passage
 Principe
 
-Art. 6724) 1L'assuré dont les rapports de service prennent fin avant le jour de
+Art. 6726) 1L'assuré dont les rapports de service prennent fin avant le jour de
 l'ouverture du droit à une pension de retraite, mais après le 1er janvier qui suit
 le 24e anniversaire, pour un autre motif que l'invalidité ou le décès, acquiert
 une prestation de libre passage.
-
-22)
-
-Teneur selon L du 2 novembre 2005 (FO 2005 No 87)
-Abrogé par L du 2 novembre 2005 (FO 2005 No 87)
-24)
-Teneur selon L du 24 octobre 1995 (FO 1995 No 84)
-23)
-
-13
-
-152.551
 2
 
 Si le personnel du nouvel employeur est assuré auprès de la Caisse de
@@ -1080,7 +1094,7 @@ passage
 a) en règle
 générale
 
-Art. 6825) 1Sous réserve de l'article 68a, le montant de la prestation de libre
+Art. 6827) 1Sous réserve de l'article 68a, le montant de la prestation de libre
 passage est égal à la valeur actuelle de la pension de retraite et des pensions
 de conjoint, d'invalidité, d'enfant et d'orphelin qui lui sont liées, acquises au
 jour de la fin des rapports de service, compte tenu d'un éventuel transfert d'une
@@ -1106,9 +1120,20 @@ pension de retraite assurée
 
 x
 
+25)
+
 années d'assurance révolues
 années d'assurance possibles
 
+Abrogé par L du 2 novembre 2005 (FO 2005 No 87)
+Teneur selon L du 24 octobre 1995 (FO 1995 No 84)
+27)
+Teneur selon L du 24 octobre 1995 (FO 1995 No 84)
+26)
+
+14
+
+152.551
 3
 
 La valeur actuelle s'obtient en multipliant le montant de la pension de retraite
@@ -1130,7 +1155,7 @@ s'acquitter du solde de sa dette est déduit de la prestation de libre passage.
 b) montant
 minimum
 
-Art. 68a26) 1Lorsqu'il cesse d'être affilié à la Caisse de pensions, l'assuré a
+Art. 68a28) 1Lorsqu'il cesse d'être affilié à la Caisse de pensions, l'assuré a
 droit au moins aux prestations de libre passage qu'il a apportées, ainsi qu'aux
 montants qu'il a affectés au rachat d'années d'assurance, y compris les
 intérêts au taux minimal LPP.
@@ -1140,17 +1165,6 @@ A ce montant s'ajoutent les cotisations que l'assuré a versées pendant la
 période de cotisations, sans intérêts, majorées de 4% par année d'âge suivant
 la 20e année, jusqu'à 100% maximum; l'âge est déterminé par la différence
 entre l'année civile en cours et l'année de naissance.
-
-25)
-26)
-
-14
-
-Teneur selon L du 24 octobre 1995 (FO 1995 No 84)
-Introduit par L du 24 octobre 1995 (FO 1995 No 84) et teneur selon L du 2 novembre 2005
-(FO 2005 N° 87)
-
-152.551
 3
 
 La période de cotisations débute au plus tôt le 1er janvier qui suit l'année au
@@ -1173,7 +1187,7 @@ prestations de libre passage apportées auxquelles s'ajoutent les intérêts au
 taux minimal LPP.
 Exigibilité
 
-Art. 68b27) 1La prestation de libre passage est exigible lorsque l'assuré cesse
+Art. 68b29) 1La prestation de libre passage est exigible lorsque l'assuré cesse
 d'être affilié à la Caisse de pensions.
 2
 
@@ -1182,7 +1196,7 @@ dès la date de la fin de l'affiliation. Si la Caisse de pensions ne transfère 
 prestation échue dans les 30 jours après avoir reçu toutes les informations
 nécessaires, un intérêt moratoire au taux prévu par la LPP est dû à partir de ce
 moment-là.
-Passage dans une Art. 6928)
+Passage dans une Art. 6930)
 autre institution
 
 1
@@ -1190,6 +1204,19 @@ autre institution
 La prestation de libre passage est transférée à l'institution de
 prévoyance du nouvel employeur.
 
+28)
+
+Introduit par L du 24 octobre 1995 (FO 1995 No 84) et teneur selon L du 2 novembre 2005
+(FO 2005 N° 87)
+29)
+Introduit par L du 24 octobre 1995 (FO 1995 No 84) et teneur selon L du 2 novembre 2005
+(FO 2005 N° 87)
+30)
+Teneur selon L du 24 octobre 1995 (FO 1995 No 84)
+
+15
+
+152.551
 2
 
 Si la Caisse de pensions a l'obligation de verser des pensions pour survivants
@@ -1205,7 +1232,7 @@ Maintien de la
 prévoyance sous
 une autre forme
 
-Art. 69a29) 1Si l'assuré n'entre pas dans une autre institution de prévoyance, il
+Art. 69a31) 1Si l'assuré n'entre pas dans une autre institution de prévoyance, il
 doit notifier à la Caisse de pensions sous quelle forme admise par la législation
 fédérale il entend maintenir sa prévoyance.
 2
@@ -1218,28 +1245,15 @@ A défaut d'avis écrit, la Caisse de pensions verse, au plus tôt six mois et a
 plus tard deux ans après la survenance du cas de libre passage, la prestation
 de libre passage, y compris les intérêts, à l'institution supplétive (art. 60 LPP).
 Transfert d'une
-Art. 69b30) 1Lors du divorce d'un assuré, le tribunal peut décider que la
+Art. 69b32) 1Lors du divorce d'un assuré, le tribunal peut décider que la
 prestation de libre
 Caisse de pensions verse une partie de la prestation de libre passage acquise
 passage en cas de
-divorce
-27)
-
-Introduit par L du 24 octobre 1995 (FO 1995 No 84) et teneur selon L du 2 novembre 2005
-(FO 2005 N° 87)
-28)
-Teneur selon L du 24 octobre 1995 (FO 1995 No 84)
-29)
-Introduit par L du 24 octobre 1995 (FO 1995 No 84) et teneur selon L du 2 novembre 2005
-(FO 2005 N° 87)
-30)
-Introduit par L du 24 octobre 1995 (FO 1995 No 84)
-
-15
-
-152.551
 pendant la durée du mariage de l'assuré à l'institution de prévoyance de l'autre
+divorce
+
 conjoint ou l'affecte à une autre forme de prévoyance en faveur de ce dernier.
+
 2
 
 Le cas échéant, le nombre d'années d'assurance révolues lors du divorce est
@@ -1257,7 +1271,7 @@ prestation de libre passage restant à l'assuré.
 Paiement en
 espèce
 
-Art. 7031) 1L'assuré peut exiger le paiement en espèce de la prestation de
+Art. 7033) 1L'assuré peut exiger le paiement en espèce de la prestation de
 libre passage:
 a) lorsqu'il quitte définitivement la Suisse pour un pays autre que la
 Principauté du Liechtenstein, sous réserve d’accords internationaux, qui ne
@@ -1271,13 +1285,34 @@ montant annuel des cotisations de l'assuré.
 
 Le paiement en espèces ne peut intervenir qu'avec le consentement écrit du
 conjoint ou de l'autre bénéficiaire au sens de l'article 58a de la présente loi.
+
+31)
+
+Introduit par L du 24 octobre 1995 (FO 1995 No 84) et teneur selon L du 2 novembre 2005
+(FO 2005 N° 87)
+32)
+Introduit par L du 24 octobre 1995 (FO 1995 No 84)
+33)
+Teneur selon L du 24 octobre 1995 (FO 1995 No 84) et L du 2 novembre 2005 (FO 2005 N°
+87)
+
+16
+
+152.551
 3
 
 S'il n'est pas possible de recueillir ce consentement ou si le conjoint le refuse
 sans motif légitime, l'assuré peut en appeler au tribunal.
-Art. 7132)
+Art. 7134)
+Dissolution
+judiciaire du
+partenariat
+enregistré selon
+LPart
 
-Fonds de secours
+Art. 71a35) En ce qui concerne le libre passage prévu aux articles 67 à 70, la
+dissolution judiciaire du partenariat enregistré fédéral est assimilée au divorce.
+
 But
 
 Art. 72 La Caisse de pensions dispose d'un fonds de secours et peut allouer
@@ -1286,6 +1321,8 @@ des prestations supplémentaires dans des cas de rigueur.
 Financement
 
 Art. 73
+
+Fonds de secours
 
 1
 
@@ -1298,24 +1335,11 @@ Sa fortune ne peut pas dépasser 100.000 francs.
 IVa. Encouragement à la propriété du logement
 Généralités
 
-Art. 73a33) 1Un assuré actif peut utiliser tout ou partie de sa prestation de libre
+Art. 73a 1Un assuré actif peut utiliser tout ou partie de sa prestation de libre
 passage acquise pour la propriété d'un logement servant à ses propres
 besoins, dans les limites et aux conditions prévues dans les dispositions
 suivantes et celles de la législation fédérale sur l'encouragement à la propriété
 du logement au moyen de la prévoyance professionnelle.
-
-31)
-
-Teneur selon L du 24 octobre 1995 (FO 1995 No 84) et L du 2 novembre 2005 (FO 2005 N°
-87)
-32)
-Abrogé par L du 24 octobre 1995 (FO 1995 No 84)
-33)
-Introduit par L du 24 octobre 1995 (FO 1995 No 84)
-
-16
-
-152.551
 2
 
 L'acquisition de parts d'une société coopérative de construction et
@@ -1333,21 +1357,39 @@ Versement
 anticipé
 a) droit
 
-Art. 73b34) 1L'assuré peut exiger un versement anticipé au plus tard trois ans
+Art. 73b36) 1L'assuré peut exiger un versement anticipé au plus tard trois ans
 avant la naissance du droit à la pension de retraite.
 2
 
 Lorsque l'assuré est marié, le versement n'est autorisé que si le conjoint
 donne son consentement par écrit. S'il n'est pas possible de recueillir ce
 consentement ou s'il est refusé, l'assuré peut en appeler au tribunal.
+3
+
+L’alinéa 2 s’applique par analogie à l’assuré lié par un partenariat enregistré
+fédéral.
 b) montant
 
-Art. 73c35) 1Le montant du versement anticipé ne peut pas être inférieur au
+Art. 73c37) 1Le montant du versement anticipé ne peut pas être inférieur au
 montant minimal fixé par le Conseil d'Etat dans un arrêté d'exécution.
 2
 
 Il ne peut être supérieur:
 
+34)
+
+Abrogé par L du 24 octobre 1995 (FO 1995 No 84)
+Introduit par L du 31 octobre 2006 (FO 2006 No 85)
+36)
+Introduit par L du 24 octobre 1995 (FO 1995 No 84) et modifié par L du 31 octobre 2006 (FO
+2006 N° 85)
+37)
+Introduit par L du 24 octobre 1995 (FO 1995 No 84)
+35)
+
+17
+
+152.551
 a) s'il est exigé jusqu'au 31 décembre de l'année au cours de laquelle l'assuré
 atteint l'âge de 50 ans, à la prestation de libre passage calculée au jour du
 versement anticipé, conformément aux articles 68 et 68a;
@@ -1358,7 +1400,7 @@ règlement de l'institution de prévoyance applicable à cette époque, ou bien
 anticipé conformément aux articles 68 et 68a.
 c) effet
 
-Art. 73d36) 1Le versement anticipé a pour effet de réduire le montant des
+Art. 73d38) 1Le versement anticipé a pour effet de réduire le montant des
 prestations assurées par suppression d'un nombre d'années d'assurance.
 2
 
@@ -1381,19 +1423,7 @@ même date.
 Afin d'éviter que la couverture ne soit restreinte par la diminution des
 prestations en cas de décès ou d'invalidité, l'assuré a la possibilité de conclure
 une police d'assurance complémentaire auprès d'un tiers.
-
-34)
-
-Introduit par L du 24 octobre 1995 (FO 1995 No 84)
-Introduit par L du 24 octobre 1995 (FO 1995 No 84)
-36)
-Introduit par L du 24 octobre 1995 (FO 1995 No 84)
-35)
-
-17
-
-152.551
-d) remboursement Art. 73e37)
+d) remboursement Art. 73e39)
 aa) facultatif
 
 L'assuré peut rembourser à la Caisse de pensions le versement
@@ -1404,7 +1434,7 @@ c) au versement en espèce de sa prestation de libre passage.
 
 bb) obligatoire
 
-Art. 73f38) 1L'assuré doit rembourser à la Caisse de pensions le versement
+Art. 73f40) 1L'assuré doit rembourser à la Caisse de pensions le versement
 anticipé si:
 a) le logement en propriété est vendu;
 b) des droits équivalant économiquement à une aliénation sont concédés sur
@@ -1420,13 +1450,25 @@ légales supportées par le vendeur.
 Si l'assuré décède et qu'aucune prestation d'assurance ne soit exigible, les
 héritiers du défunt sont tenus de rembourser le versement anticipé encore
 ouvert au jour du décès; le remboursement est acquis à la Caisse de pensions.
+
+38)
+
+Introduit par L du 24 octobre 1995 (FO 1995 No 84)
+Introduit par L du 24 octobre 1995 (FO 1995 No 84)
+40)
+Introduit par L du 24 octobre 1995 (FO 1995 No 84)
+39)
+
+18
+
+152.551
 4
 
 L'obligation de rembourser subsiste aussi longtemps qu'une des conditions
 prévues à l'article 73e n'est pas réalisée.
 cc) exceptions
 
-Art. 73g39) 1Si, dans les deux ans qui suivent la vente, l'assuré entend investir
+Art. 73g41) 1Si, dans les deux ans qui suivent la vente, l'assuré entend investir
 dans la propriété d'un nouveau logement le produit de la vente équivalant au
 versement anticipé, il peut le transférer à une institution de libre passage.
 2
@@ -1437,7 +1479,7 @@ aux mêmes restrictions du droit d'aliéner que l'assuré.
 dd) mention au
 registre foncier
 
-Art. 73h40)
+Art. 73h42)
 foncier.
 
 1
@@ -1461,23 +1503,8 @@ institution de libre passage.
 Mise en gage
 a) principe
 
-Art. 73i41) 1L'assuré peut mettre en gage, au plus tard trois ans avant la
+Art. 73i43) 1L'assuré peut mettre en gage, au plus tard trois ans avant la
 naissance du droit à la pension de retraite, un montant à concurrence de sa
-37)
-
-Introduit par L du 24 octobre 1995 (FO 1995 No 84)
-Introduit par L du 24 octobre 1995 (FO 1995 No 84)
-39)
-Introduit par L du 24 octobre 1995 (FO 1995 No 84)
-40)
-Introduit par L du 24 octobre 1995 (FO 1995 No 84)
-41)
-Introduit par L du 24 octobre 1995 (FO 1995 No 84)
-38)
-
-18
-
-152.551
 prestation de libre passage aux conditions fixées à l'article 73c, alinéa 2; le
 montant mis en gage peut être adapté en tout temps.
 2
@@ -1490,7 +1517,7 @@ La mise en gage n'est valable que si la Caisse de pensions en a été informée
 par écrit.
 b) effet
 
-Art. 73j42) 1Si le gage doit être réalisé, en tout ou partie, le nombre d'années
+Art. 73j44) 1Si le gage doit être réalisé, en tout ou partie, le nombre d'années
 d'assurance déterminant pour le calcul du montant des prestations dues par la
 Caisse de pensions lors de la survenance d'un cas de prévoyance est réduit
 dans la proportion existant entre le montant exigé par le créancier gagiste et la
@@ -1504,9 +1531,25 @@ de l'encouragement à la
 propriété du
 logement
 
-Art. 73k43) 1Le versement anticipé et le produit obtenu lors de la réalisation du
+Art. 73k45) 1Le versement anticipé et le produit obtenu lors de la réalisation du
 gage grevant l'avoir de prévoyance sont assujettis à l'impôt en tant que
 prestation en capital provenant de la prévoyance.
+
+41)
+
+Introduit par L du 24 octobre 1995 (FO 1995 No 84)
+Introduit par L du 24 octobre 1995 (FO 1995 No 84)
+43)
+Introduit par L du 24 octobre 1995 (FO 1995 No 84)
+44)
+Introduit par L du 24 octobre 1995 (FO 1995 No 84)
+45)
+Introduit par L du 24 octobre 1995 (FO 1995 No 84)
+42)
+
+19
+
+152.551
 2
 
 En cas de remboursement du versement anticipé ou du produit obtenu lors de
@@ -1530,7 +1573,7 @@ cantons et des communes.
 Dispositions
 d'exécution
 
-Art. 73 l44) Le Conseil d'Etat détermine dans un arrêté d'exécution et dans les
+Art. 73 l46) Le Conseil d'Etat détermine dans un arrêté d'exécution et dans les
 limites fixées par le droit fédéral:
 a) les buts pour lesquels l'utilisation du versement anticipé ou la mise en gage
 sont autorisés, ainsi que la notion de "propriété d'un logement pour ses
@@ -1542,17 +1585,6 @@ c) le montant minimal du versement anticipé;
 d) les modalités de la mise en gage, du versement anticipé, du
 remboursement et de la garantie du but de la prévoyance.
 
-42)
-
-Introduit par L du 24 octobre 1995 (FO 1995 No 84)
-Introduit par L du 24 octobre 1995 (FO 1995 No 84)
-44)
-Introduit par L du 24 octobre 1995 (FO 1995 No 84)
-43)
-
-19
-
-152.551
 V. Ressources de la Caisse de pensions
 Généralités
 
@@ -1567,20 +1599,30 @@ Cotisation
 ordinaire
 a) de l'assuré
 
-Art. 7545) Le montant annuel de la cotisation ordinaire de l'assuré s'élève à:
+Art. 7547) Le montant annuel de la cotisation ordinaire de l'assuré s'élève à:
 a) 1% du traitement assuré jusqu'au 31 décembre de l'année du 24e
 anniversaire;
 b) 8,5% du traitement assuré dès le 1er janvier qui suit le 24e anniversaire.
 
 b) de l'employeur
 
-Art. 7646) Le montant annuel de la cotisation ordinaire de l'employeur s'élève
+Art. 7648) Le montant annuel de la cotisation ordinaire de l'employeur s'élève
 à:
 a) 1% de la somme des traitements assurés jusqu'au 31 décembre de l'année
 du 24e anniversaire des employés;
+46)
+
+Introduit par L du 24 octobre 1995 (FO 1995 No 84)
+Teneur selon L du 7 décembre 2004 (FO 2004 N° 96) avec effet au 21 janvier 2005
+48)
+Teneur selon L du 7 décembre 2004 (FO 2004 N° 96) avec effet au 21 janvier 2005
+47)
+
+20
+
+152.551
 b) 10,5% de la somme des traitements assurés dès le 1er janvier qui suit le 24e
 anniversaire des employés.
-
 c) fin de
 l'obligation
 
@@ -1601,7 +1643,7 @@ Cotisation
 extraordinaire
 a) de l'assuré
 
-Art. 7947) 1En cas d'augmentation individuelle du traitement ou d'adoption
+Art. 7949) 1En cas d'augmentation individuelle du traitement ou d'adoption
 d'une nouvelle échelle de traitement, l'assuré verse une cotisation
 extraordinaire unique égale au 50% de la différence entre l'ancien et le
 nouveau traitement assuré.
@@ -1619,17 +1661,7 @@ b) de l'employeur
 Art. 80 Si l'assuré est tenu au paiement d'une cotisation extraordinaire,
 l'employeur de son côté verse une cotisation extraordinaire unique d'un même
 montant.
-45)
 
-Teneur selon L du 7 décembre 2004 (FO 2004 N° 96) avec effet au 21 janvier 2005
-Teneur selon L du 7 décembre 2004 (FO 2004 N° 96) avec effet au 21 janvier 2005
-47)
-Teneur selon L du 24 octobre 1995 (FO 1995 No 84)
-46)
-
-20
-
-152.551
 Contribution
 unique en cas
 d'augmentation de
@@ -1650,7 +1682,7 @@ rachat d'années
 d'assurance
 a) calcul
 
-Art. 8248) 1Lors d'une affiliation après le 1er janvier qui suit l'année du 24e
+Art. 8250) 1Lors d'une affiliation après le 1er janvier qui suit l'année du 24e
 anniversaire, la Caisse de pensions permet à l'assuré de racheter tout ou
 partie des années d'assurance pour la période s'écoulant jusqu'à la date de
 l'affiliation.
@@ -1667,13 +1699,22 @@ est calculée sur la base du traitement assuré au jour de la décision de racha
 de l'âge de l'assuré et du facteur déterminant la valeur actuelle des prestations
 acquises à ce jour; elle est affectée d'intérêts moratoires dès le 31e jour à
 compter de la décision du rachat.
+49)
+50)
+
+Teneur selon L du 24 octobre 1995 (FO 1995 No 84)
+Teneur selon L du 24 octobre 1995 (FO 1995 No 84)
+
+21
+
+152.551
 4
 
 Le facteur correspondant à la valeur actuelle des prestations acquises figure
 sous la forme d'un tableau dans un arrêté d'exécution du Conseil d'Etat.
 b) paiement
 
-Art. 8349) 1Le rachat s'effectue en premier lieu par la prestation de libre
+Art. 8351) 1Le rachat s'effectue en premier lieu par la prestation de libre
 passage provenant du rapport de prévoyance antérieure, à défaut par des
 moyens privés.
 2
@@ -1686,7 +1727,7 @@ Le rachat doit être pris en considération lors du calcul des prestations de la
 Caisse de pensions, même s'il n'a pas été acquitté ou s'il ne l'a été que
 partiellement; la partie impayée, y compris les intérêts moratoires, est
 cependant déduite des prestations de la Caisse de pensions.
-c) solde disponible Art. 8450)
+c) solde disponible Art. 8452)
 
 Lorsque le montant de la prestation de libre passage provenant d'un
 rapport de prévoyance antérieur dépasse celui de la contribution de rachat, le
@@ -1697,23 +1738,10 @@ Droit d'exiger la
 prestation de libre
 passage
 
-Art. 84a51) La Caisse de pensions doit réclamer la prestation de libre passage
+Art. 84a53) La Caisse de pensions doit réclamer la prestation de libre passage
 provenant du rapport de prévoyance antérieure et l'utiliser conformément à
 l'article 83, alinéa 1.
 
-48)
-
-Teneur selon L du 24 octobre 1995 (FO 1995 No 84)
-Teneur selon L du 24 octobre 1995 (FO 1995 No 84)
-50)
-Teneur selon L du 24 octobre 1995 (FO 1995 No 84)
-51)
-Introduit par L du 24 octobre 1995 (FO 1995 No 84)
-49)
-
-21
-
-152.551
 VI. Administration
 Conseil d'Etat
 
@@ -1749,8 +1777,22 @@ associations du personnel proportionnellement à leur effectif d'assurés actifs
 4
 
 La répartition des mandats s'effectue par le Conseil d'Etat selon les règles
-prévues par la loi sur les droits politiques, du 17 octobre 198452), pour la
+prévues par la loi sur les droits politiques, du 17 octobre 198454), pour la
 répartition des sièges des députés au Grand Conseil.
+
+51)
+
+Teneur selon L du 24 octobre 1995 (FO 1995 No 84)
+Teneur selon L du 24 octobre 1995 (FO 1995 No 84)
+53)
+Introduit par L du 24 octobre 1995 (FO 1995 No 84)
+54)
+RSN 141
+52)
+
+22
+
+152.551
 5
 
 Les représentants des employés désignent le vice-président du conseil
@@ -1786,18 +1828,9 @@ Le conseil d'administration:
 a) surveille la gérance de la Caisse de pensions;
 b) donne son préavis sur toute modification de la législation concernant la
 Caisse de pensions;
-c) 53)
+c) 55)
 d) adopte chaque année les comptes de la Caisse de pensions et adresse à la
 même époque au Conseil d'Etat et aux organes désignés conformément à
-52)
-53)
-
-22
-
-RSN 141
-Abrogé par L du 24 octobre 1995 (FO 1995 No 84)
-
-152.551
 la LPP un exemplaire de ses comptes, ainsi qu'un rapport sur sa propre
 activité et sur la situation de la Caisse de pensions;
 e) désigne l'organe de contrôle, ainsi que l'expert agréé en matière de
@@ -1809,7 +1842,7 @@ désigné par le Conseil d'Etat et à requérir l'avis de tiers pour les questio
 importantes concernant la Caisse de pensions.
 d) formation
 
-Art. 88a54) La Caisse de pensions doit garantir la formation initiale et continue
+Art. 88a56) La Caisse de pensions doit garantir la formation initiale et continue
 des membres du Conseil d'administration de façon qu’ils puissent assumer
 pleinement leurs tâches.
 
@@ -1836,6 +1869,15 @@ Le président du conseil d'administration préside le comité.
 
 Le Conseil d'Etat choisit les 2 autres membres représentant les employeurs.
 
+55)
+56)
+
+Abrogé par L du 24 octobre 1995 (FO 1995 No 84)
+Introduit par L du 2 novembre 2005 (FO 2005 N° 87)
+
+23
+
+152.551
 3
 
 Les 14 membres du conseil d'administration représentant les employés
@@ -1872,14 +1914,6 @@ Direction
 Art. 92 1Le département de l'administration cantonale désigné par le Conseil
 d'Etat est chargé de diriger la Caisse de pensions en collaboration avec le
 conseil d'administration et son comité.
-
-54)
-
-Introduit par L du 2 novembre 2005 (FO 2005 N° 87)
-
-23
-
-152.551
 2
 
 Il fixe notamment le montant des prestations de la Caisse de pensions
@@ -1913,6 +1947,9 @@ sont conformes aux prescriptions légales.
 L'expert dresse un rapport sur ses conclusions à l'intention du comité du
 conseil d'administration et de l'autorité cantonale de surveillance.
 
+24
+
+152.551
 VII. Gestion financière
 Système de
 financement;
@@ -1953,17 +1990,9 @@ VIII. Mesures d'exécution
 Obligation de
 renseigner
 
-Art. 9955) 1La Caisse de pensions, les employeurs, les assurés, les
+Art. 9957) 1La Caisse de pensions, les employeurs, les assurés, les
 pensionnés et leurs ayants droit sont tenus de fournir les renseignements et
 les documents nécessaires à l'application de la présente loi.
-
-55)
-
-24
-
-Teneur selon L du 24 octobre 1995 (FO 1995 No 84)
-
-152.551
 2
 
 Le Conseil d'Etat fixe les détails dans un arrêté d'exécution conformément à la
@@ -2004,6 +2033,14 @@ Les prestations de la Caisse de pensions sont payables:
 
 a) mensuellement à la fin de chaque mois, si elles sont périodiques;
 b) sinon dans les trente jours qui suivent leur échéance.
+
+57)
+
+Teneur selon L du 24 octobre 1995 (FO 1995 No 84)
+
+25
+
+152.551
 2
 
 Les prestations sont versées sur un compte de chèques postaux ou un
@@ -2019,7 +2056,7 @@ sont à sa charge.
 
 Taux d'intérêt
 
-Art. 10556) 1Le taux d'intérêt technique est celui adopté pour l'établissement
+Art. 10558) 1Le taux d'intérêt technique est celui adopté pour l'établissement
 du bilan actuariel de la Caisse de pensions dans les limites autorisées par le
 Conseil fédéral.
 2
@@ -2043,20 +2080,9 @@ Cession mise en
 gage et
 compensation
 
-Art. 10757) 1Le droit aux prestations ne peut être ni cédé, ni mis en gage aussi
+Art. 10759) 1Le droit aux prestations ne peut être ni cédé, ni mis en gage aussi
 longtemps que celles-ci ne sont pas exigibles; les dispositions concernant
 l'encouragement à la propriété du logement sont réservées.
-
-56)
-
-Teneur selon L du 24 octobre 1995 (FO 1995 No 84) et L du 2 novembre 2005 (FO 2005 N°
-87)
-57)
-Teneur selon L du 24 octobre 1995 (FO 1995 No 84)
-
-25
-
-152.551
 2
 
 Le droit aux prestations ne peut être compensé avec des créances cédées à
@@ -2079,10 +2105,10 @@ des
 2
 
 La procédure est régie par la loi sur la procédure et la juridiction
-administratives, du 27 juin 197958).
+administratives, du 27 juin 197960).
 Prescription
 
-Art. 10959) 1Les créances se prescrivent par 5 ans dès leur échéance quand
+Art. 10961) 1Les créances se prescrivent par 5 ans dès leur échéance quand
 elles portent sur des cotisations ou des prestations périodiques; par 10 ans
 dans les autres cas.
 2
@@ -2090,6 +2116,20 @@ dans les autres cas.
 Les articles 41 LPP et 129 à 142 du code des obligations sont applicables par
 analogie.
 
+58)
+
+Teneur selon L du 24 octobre 1995 (FO 1995 No 84) et L du 2 novembre 2005 (FO 2005 N°
+87)
+59)
+Teneur selon L du 24 octobre 1995 (FO 1995 No 84)
+60)
+RSN 152.130
+61)
+Teneur selon L du 2 novembre 2005 (FO 2005 N° 87)
+
+26
+
+152.551
 IX. Dispositions modifiées, transitoires et finales
 Dispositions modifiées
 Loi sur
@@ -2097,22 +2137,22 @@ l'organisation
 scolaire, du 28
 mars 1984
 
-Art. 110 L'article 48 de la loi sur l'organisation scolaire, du 28 mars 198460),
+Art. 110 L'article 48 de la loi sur l'organisation scolaire, du 28 mars 198462),
 est abrogé et remplacé par la disposition suivante:
-Art. 4861)
+Art. 4863)
 
 Loi sur la
 Art. 111 Les articles 58 et 60 de la loi sur la procédure et la juridiction
 procédure et la
-administratives, du 27 juin 197962), sont abrogés et remplacés par les
+administratives, du 27 juin 197964), sont abrogés et remplacés par les
 juridiction
 administratives, du dispositions suivantes:
 27 juin 1979
-63)
+65)
 
 Art. 58
 
-Art. 6064)
+Art. 6066)
 
 Dispositions transitoires
 Administration
@@ -2128,25 +2168,7 @@ Art. 113 Sous réserve des dispositions transitoires des articles 114 à 124, le
 droits et les obligations des assurés qui ont été affiliés à la Caisse de pensions
 avant l'entrée en vigueur de la présente loi sont déterminés par cette dernière
 dès le jour de son entrée en vigueur.
-58)
 
-RSN 152.130
-Teneur selon L du 2 novembre 2005 (FO 2005 N° 87)
-60)
-RSN 410.10
-61)
-Texte inséré dans ladite loi
-62)
-RSN 152.130
-63)
-Texte inséré dans ladite loi
-64)
-Texte inséré dans ladite loi
-59)
-
-26
-
-152.551
 Mise à la retraite
 
 Art. 114 1Tant que les employeurs dont le personnel est affilié à la Caisse de
@@ -2176,6 +2198,22 @@ Les femmes assurées pour lesquelles le droit à la pension de retraite était f
 1990 conservent leur droit à une pension de retraite de même taux dès l'âge
 de 60 ans, pour autant qu'elles atteignent cet âge jusqu'au 31 décembre 2005
 et dès l'âge de 62 ans pour les autres.
+
+62)
+
+RSN 410.10
+Texte inséré dans ladite loi
+64)
+RSN 152.130
+65)
+Texte inséré dans ladite loi
+66)
+Texte inséré dans ladite loi
+63)
+
+27
+
+152.551
 Pension de retraite Art. 116
 anticipée
 
@@ -2208,7 +2246,7 @@ au 31 décembre 1990.
 Supplément
 temporaire
 
-Art. 11865) Les assurés mentionnés à l'article 115, alinéa 2 ou 3, reçoivent le
+Art. 11867) Les assurés mentionnés à l'article 115, alinéa 2 ou 3, reçoivent le
 supplément temporaire prévu par les dispositions légales en vigueur au 31
 décembre 1990, pour autant qu'ils atteignent l'âge de la retraite jusqu'au 31
 décembre 2006.
@@ -2220,14 +2258,6 @@ Art. 119 1Le montant de la pension de conjoint survivant est égal à 35% du
 traitement assuré au jour du décès pour tous les assurés et pensionnés qui, au
 31 décembre 1990, n'étaient pas soumis au régime spécial prévu par les
 dispositions légales en vigueur à cette date.
-
-65)
-
-Teneur selon L du 7 décembre 2005 (FO 2005 N° 96)
-
-27
-
-152.551
 2
 
 La pension de conjoint survivant ne sera toutefois en aucun cas supérieure à
@@ -2260,6 +2290,13 @@ soumis à la présente loi.
 
 Ils ont droit à une bonification égale à celle qui leur serait attribuée s'ils
 quittaient le service de leur employeur le 31 décembre 1990. Elle est mise en
+67)
+
+28
+
+Teneur selon L du 7 décembre 2005 (FO 2005 N° 96)
+
+152.551
 compte par la Caisse de pensions et affectée au financement des cotisations
 extraordinaires futures, en application de l'article 79.
 3
@@ -2279,7 +2316,7 @@ bénéficiaire.
 Les prestations pour lesquelles une allocation de renchérissement est versée
 sont adaptées conformément à la présente loi.
 Prestations en
-Art. 123a66) 1L'allocation de renchérissement mentionnée à l'article 64, due
+Art. 123a68) 1L'allocation de renchérissement mentionnée à l'article 64, due
 cours au
 jusqu'au 31 décembre 1998, est ajoutée à la prestation initiale.
 31 décembre 1998
@@ -2302,16 +2339,9 @@ Si l'assuré ne se prononce pas, les polices de libre passage sont transférées
 auprès d'une institution d'assurance autorisée et les comptes de libre passage
 à la Banque cantonale neuchâteloise.
 
-66)
-
-28
-
-Introduit par L du 29 septembre 1998 (FO 1998 N° 80)
-
-152.551
 Dispositions finales
 Retrait global du
-Art. 12567) 1L'employeur peut décider en tout temps, d'entente avec son
+Art. 12569) 1L'employeur peut décider en tout temps, d'entente avec son
 personnel d'une
 personnel, ou, si elle existe, avec la représentation de celui-ci, de ne plus
 commune ou d'une
@@ -2331,12 +2361,24 @@ pourra être convenu lors de la cessation de l'affiliation du personnel.
 Abrogation
 
 Art. 126 La loi concernant la Caisse de pensions de l'Etat de Neuchâtel, du
-21 octobre 198068), est abrogée.
+21 octobre 198070), est abrogée.
 
 Entrée en vigueur
 
 Art. 127 La présente loi entrera en vigueur le 1er janvier 1991.
 
+68)
+
+Introduit par L du 29 septembre 1998 (FO 1998 N° 80)
+Teneur selon L du 24 octobre 1995 (FO 1995 No 84) et L du 2 novembre 2005 (FO 2005 N°
+87)
+70)
+RLN VII 857
+69)
+
+29
+
+152.551
 Reférendum,
 promulgation et
 exécution
@@ -2356,14 +2398,7 @@ oui contre 11.483 non.
 Loi promulguée par le Conseil d'Etat le 17 octobre 1990.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1991.
 
-67)
-
-Teneur selon L du 24 octobre 1995 (FO 1995 No 84) et L du 2 novembre 2005 (FO 2005 N°
-87)
-68)
-RLN VII 857
-
-29
+30
 
 152.551
 TABLE DES MATIERES
@@ -2457,13 +2492,13 @@ b) retraite anticipée .........................................................
 c) retraite ordinaire ou anticipée en vertu d'une autre disposition
 légale ou d'une décision ...............................................................
 Montant de la pension .......................................................................
-30
 
 30
 30
 31
 32
 33
+31
 
 152.551
 a) retraite ordinaire ............................................................................
@@ -2526,6 +2561,7 @@ Droit à la pension en cas de divorce ..........................................
 Concours entre conjoints survivants et divorcés ...............................
 Exclusion d'une pension ....................................................................
 Autres bénéficiaires ............................................................................
+Partenaires enregistrés selon LPart ..................................................
 
 52
 53
@@ -2535,6 +2571,7 @@ Autres bénéficiaires .........................................................
 57
 58
 58a
+58b
 
 Pension d'enfant
 Bénéficiaire ........................................................................................
@@ -2570,28 +2607,29 @@ Principe .......................................................................
 Calcul de la prestation de libre passage ...........................................
 a) en règle générale ..........................................................................
 b) montant minimum .........................................................................
-Exigibilité ...........................................................................................
+32
 
 67
 68
 68
 68a
-68b
-
-31
 
 152.551
+Exigibilité ...........................................................................................
 Passage dans une autre institution ...................................................
 Maintien de la prévoyance sous une autre forme ..............................
 Transfert d'une prestation de libre passage en cas de divorce .........
 Paiement en espèce ..........................................................................
 Abrogé ...............................................................................................
+Dissolution judiciaire du partenariat enregistré selon LPart ..............
 
+68b
 69
 69a
 69b
 70
 71
+71a
 
 Fonds de secours
 But .....................................................................................................
@@ -2675,10 +2713,6 @@ b) organisation ................................................................
 c) attributions ....................................................................................
 d) formation .......................................................................................
 Comité du conseil d'administration ....................................................
-a) composition ...................................................................................
-b) organisation ..................................................................................
-
-32
 
 85
 86
@@ -2687,15 +2721,18 @@ b) organisation ................................................................
 88
 88a
 89
-89
-90
+33
 
 152.551
+a) composition ...................................................................................
+b) organisation ..................................................................................
 c) attribution ......................................................................................
 Direction ............................................................................................
 Contrôle .............................................................................................
 Expert agréé en matière de prévoyance professionnelle ..................
 
+89
+90
 91
 92
 93
@@ -2783,9 +2820,9 @@ Abrogation .....................................................................
 Entrée en vigueur ..............................................................................
 Référendum, promulgation et exécution ............................................
 
+34
+
 125
 126
 127
 128
-
-33
