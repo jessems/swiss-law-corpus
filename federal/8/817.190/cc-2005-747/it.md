@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/747"
 title: "Ordinanza del 23 novembre 2005 concernente la macellazione e il controllo delle carni (OMCC)"
 short: "OMCC"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/747/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-747-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/747/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-747-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la macellazione e il controllo delle carni
 817.190
 
 (OMCC)
-del 23 novembre 2005 (Stato 13 dicembre 2005)
+del 23 novembre 2005 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 37 e 46 della legge del 9 ottobre 19921 sulle derrate alimentari,
@@ -559,26 +559,33 @@ i conigli domestici e a 3° C per i prodotti della macellazione.
 2 Durante le operazioni di refrigerazione, un’adeguata aerazione deve garantire che
 
 sulle carni non si formi acqua di condensazione.
-3 Il giorno della macellazione, le carcasse e i prodotti della macellazione possono
+3 Le carcasse a temperatura di macellazione possono essere trasportate non refrige-
 
-essere trasportati non refrigerati per al massimo due ore.
+rate dal macello al luogo in cui saranno trasformate a condizione che il trasporto non
+duri più di due ore.11
+
+10
+11
+
+8
+
+RS 916.441.22
+Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4807).
+
+Macellazione e controllo delle carni
+
 Art. 19
+
+817.190
 
 Trattamenti chimici e fisici
 
 Gli animali, le carcasse e i prodotti della macellazione non possono subire un trattamento chimico o fisico prima del controllo delle carni. Sono ammessi:
 a.
-10
-
-8
 
 i metodi di stordimento conformi alla legislazione sulla protezione degli
 animali;
-RS 916.441.22
-
-Macellazione e controllo delle carni
-
-817.190
 
 b.
 
@@ -587,30 +594,67 @@ l’elettrostimolazione delle carcasse;
 c.
 
 l’impiego di coadiuvanti tecnologici secondo l’articolo 16 dell’ordinanza del
-23 novembre 200511 sulle derrate alimentari e gli oggetti d’uso per la scottatura dei suini e la spiumatura dei volatili.
+23 novembre 200512 sulle derrate alimentari e gli oggetti d’uso per la scottatura dei suini e la spiumatura dei volatili.
 
 Art. 20
 
 Autocontrollo
 
-L’azienda deve assicurare una sorveglianza sistematica dell’igiene. La sorveglianza
-comprende segnatamente:
-a.
+1 L’azienda deve assicurare una sorveglianza sistematica dell’igiene. La sorveglian-
 
-controlli igienici effettuati quotidianamente, completati da analisi microbiologiche periodiche;
-
+za comprende segnatamente:
+a.13 controlli igienici effettuati quotidianamente, completati da analisi microbiologiche periodiche delle carcasse, delle superfici, delle apparecchiature e
+delle istallazioni;
 b.
 
 la rilevazione ininterrotta della temperatura nei locali con un volume superiore a 200 m3 nei quali è conservata la carne refrigerata o congelata.
 
-2 L’Ufficio federale emana direttive sull’esecuzione delle analisi microbiologiche.
+2 La
+
+procedura di riferimento per il prelievo di campioni si fonda sulle norme
+ISO 1760414 e 1859315; il regolamento (CE) n. 2073/200516 disciplina i criteri
+microbiologici.17
+
 3 L’azienda deve registrare per scritto i risultati dei controlli d’igiene, nonché con-
 
 servare la documentazione di cui al capoverso 1 per tre anni e presentarla su richiesta agli organi ufficiali di controllo.
 4 Per il resto si applicano le disposizioni degli articoli 49–55 dell’ordinanza del
-23 novembre 200512 sulle derrate alimentari e gli oggetti d’uso.
+23 novembre 200518 sulle derrate alimentari e gli oggetti d’uso.
 
+12
+13
+14
+
+15
+
+16
+17
+18
+
+RS 817.02
+Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4807).
+ISO 17604 (edizione 2003): Microbiologia degli alimenti e mangimi – Campionamento
+delle carcasse per esami microbiologici. Il testo della norma è ottenibile presso il Centro
+svizzero d’informazioni sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur;
+(www.snv.ch); telefono: 052 224 54 54, fax: 052 224 54 74; e-mail: verkauf@snv.ch.
+ISO 18593 (edizione 2004): Microbiologie des aliments – Méthodes horizontales pour les
+techniques de prélèvement sur des surfaces, au moyen de boîtes de contact et
+d’écouvillons. Il testo della norma è ottenibile presso il Centro svizzero d’informazioni
+sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur; (www.snv.ch);
+telefono: 052 224 54 54, fax: 052 224 54 74; e-mail: verkauf@snv.ch.
+Regolamento (CE) n. 2073/2005 della Commissione, del 15 nov. 2005, sui criteri
+microbiologici applicabili ai prodotti alimentari (GU L 338 del 22.12.2005, pag. 1).
+Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4807).
+RS 817.02
+
+9
+
+817.190
 Art. 21
+
+Alimenti e oggetti d'uso e consumo
 
 Autocontrollo della selvaggina
 
@@ -641,17 +685,6 @@ abbattuta.
 
 organizzazioni venatorie cantonali. Il veterinario cantonale controlla in via preliminare i programmi dei corsi e il loro svolgimento e rilascia i corrispondenti attestati di
 frequenza.
-11
-12
-
-RS 817.02
-RS 817.02
-
-9
-
-817.190
-
-Alimenti e oggetti d'uso e consumo
 
 Sezione 5: Notifica per la macellazione e controllo delle entrate
 Art. 22
@@ -662,6 +695,11 @@ Informazioni sulla catena alimentare
 
 d’allevamento biungulata e ratiti destinati alla macellazione devono disporre delle
 informazioni riguardanti la catena alimentare. Esse comprendono:
+
+19
+
+10
+
 a.
 
 l’identità degli animali da macellare (specie, età, sesso, identificazione);
@@ -677,7 +715,7 @@ lo stato di salute;
 d.
 
 i medicamenti somministrati e le registrazioni necessarie conformemente
-agli articoli 26 e 28 dell’ordinanza del 18 agosto 200413 sui medicamenti per
+agli articoli 26 e 28 dell’ordinanza del 18 agosto 200419 sui medicamenti per
 uso veterinario e gli altri trattamenti
 
 e.
@@ -689,6 +727,11 @@ f.
 i risultati dei controlli sugli animali e delle analisi dei prodotti di origine
 animale e di altri materiali importanti ai fini della sicurezza alimentare, in
 particolare riguardo a zoonosi e residui;
+RS 812.212.27
+
+Macellazione e controllo delle carni
+
+817.190
 
 g.
 
@@ -709,16 +752,10 @@ Notifica degli animali al macello
 
 1 I detentori degli animali destinati alla macellazione devono notificare gli animali al
 
-macello almeno 24 ore prima del termine previsto per la macellazione. In alcuni
-casi, il DFE può prevedere termini di notifica più brevi.
+macello.20
 2 La notifica degli animali al macello deve riportare almeno le seguenti informa-
 
 zioni:
-
-13
-
-10
-
 a.
 
 la data e l’ora dell’invio della notifica;
@@ -731,22 +768,10 @@ c.
 
 il numero di animali che si prevede di far macellare;
 
-d.
-
-la provenienza (nome e indirizzo del detentore);
-
-e.
-
-la data e l’ora prevista per la macellazione;
-
+d. ed e. ...21
 f.
 
 le dichiarazioni sanitarie obbligatorie.
-RS 812.212.27
-
-Macellazione e controllo delle carni
-
-817.190
 
 3 L’Ufficio
 
@@ -784,9 +809,23 @@ possono produrre residui nella carne in concentrazioni inammissibili.
 2 In caso contrario, occorre indicare le malattie o l’infortunio, i medicamenti e il
 
 termine d’attesa o la sostanza attiva.
+
+20
+21
+
+Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4807).
+Abrogate dal n. I dell’O del 15 nov. 2006, con effetto al 1° gen. 2007 (RU 2006 4807).
+
+11
+
+817.190
+
+Alimenti e oggetti d'uso e consumo
+
 3 Se è prescritto un certificato d’accompagnamento secondo l’articolo 12 dell’ordi-
 
-nanza del 27 giugno 199514 sulle epizoozie, la dichiarazione sanitaria deve figurare
+nanza del 27 giugno 199522 sulle epizoozie, la dichiarazione sanitaria deve figurare
 su tale documento; per i cavalli è inserita nel passaporto equino se disponibile.
 Art. 25
 
@@ -796,8 +835,6 @@ Controllo delle entrate
 
 degli animali.
 2 La persona responsabile:
-
-14
 
 a.
 
@@ -816,14 +853,7 @@ indizi di inadempienze,
 3. le malattie e le ferite riscontrate sugli animali,
 4. le infrazioni alla legislazione sulla protezione degli animali;
 
-RS 916.401
-
-11
-
-817.190
 c.
-
-Alimenti e oggetti d'uso e consumo
 
 trasmette al controllore delle carni i certificati d’accompagnamento o le
 dichiarazioni sanitarie.
@@ -844,6 +874,16 @@ al macello, la carcassa e i prodotti della macellazione sono dichiarati non idon
 consumo.
 5 Se non è ancora stato macellato, l’animale deve essere ucciso al più tardi 24 ore
 dopo il suo arrivo nel macello ed eliminato quale sottoprodotto di origine animale.
+
+22
+
+12
+
+RS 916.401
+
+Macellazione e controllo delle carni
+
+817.190
 
 Capitolo 4: Controllo degli animali da macello e controllo delle carni
 Sezione 1: Controllo degli animali da macello
@@ -886,8 +926,6 @@ occasionale, il controllo è effettuato per campionatura.
 24 ore prima della loro macellazione.
 4 Il DFE fissa:
 
-12
-
 a.
 
 le modalità del controllo;
@@ -896,11 +934,7 @@ b.
 
 le misure da adottare in base ai risultati del controllo.
 
-Macellazione e controllo delle carni
-
 Art. 28
-
-817.190
 
 Controllo degli animali da macello nell’effettivo di provenienza
 
@@ -911,16 +945,30 @@ nell’effettivo di provenienza.
 2 Il controllo degli animali da macello nell’effettivo di provenienza deve essere
 
 eseguito da un veterinario ufficiale conformemente all’articolo 302 dell’ordinanza
-del 27 giugno 199515 sulle epizoozie o da un controllore delle carni con titolo di
+del 27 giugno 199523 sulle epizoozie o da un controllore delle carni con titolo di
 veterinario, il quale conferma tale controllo con un certificato di sanità.
-3 Gli animali vanno portati al macello immediatamente dopo il controllo e non
+3 Dopo il controllo gli animali vanno portati al macello seguendo l’itinerario più
 
-devono entrare in contatto con altri animali. La macellazione deve avvenire entro tre
-giorni. Nel macello, prima della macellazione, il controllore delle carni procede
-unicamente alla verifica dell’identità degli animali e a un controllo globale.
+diretto, senza entrare in contatto con altri animali non controllati né durante il trasporto né al macello.24 La macellazione deve avvenire entro tre giorni. Nel macello,
+prima della macellazione, il controllore delle carni procede unicamente alla verifica
+dell’identità degli animali e a un controllo globale.
 4 Se gli animali non sono macellati entro tre giorni dal rilascio del certificato di
 
 sanità, occorre procedere ad un nuovo esame e al rilascio di un nuovo certificato di
+
+23
+24
+
+RS 916.401
+Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4807).
+
+13
+
+817.190
+
+Alimenti e oggetti d'uso e consumo
+
 sanità. Se hanno già lasciato l’effettivo di provenienza, occorre effettuare nel macello un controllo degli animali da macello.
 
 Sezione 2: Controllo delle carni
@@ -955,17 +1003,8 @@ Controllo
 le quali è prescritto il controllo, al fine di accertare:
 a.
 
-15
-
 alterazioni che possono mettere in pericolo la vita umana o conferiscono alla
 carne un aspetto ripugnante;
-RS 916.401
-
-13
-
-817.190
-
-Alimenti e oggetti d'uso e consumo
 
 b.
 
@@ -987,14 +1026,15 @@ f.
 
 insudiciamenti.
 
-2 Il DFE disciplina l’esecuzione del controllo delle carni e le modalità di certifica-
+2 Il DFE disciplina l’esecuzione del controllo delle carni e le modalità di certificazione dell’idoneità al consumo.
 
-zione dell’idoneità al consumo.
 Art. 31
 
 Analisi di laboratorio
 
 1 I campioni per le analisi di laboratorio sono prelevati:
+
+14
 
 a.
 
@@ -1005,6 +1045,8 @@ b.
 qualora si sospetti la presenza di sostanze vietate o di sostanze che superano
 i valori limite o i valori di tolleranza prescritti;
 
+Macellazione e controllo delle carni
+
 c.
 
 per accertare la presenza di epizoozie e zoonosi;
@@ -1012,6 +1054,8 @@ per accertare la presenza di epizoozie e zoonosi;
 d.
 
 nell’ambito di controlli generali per campionatura.
+
+817.190
 
 2 Vanno prelevati campioni ai fini dell’esame trichinoscopico da tutte le carcasse dei
 
@@ -1039,6 +1083,17 @@ nutrie.
 3 L’Ufficio federale emana direttive tecniche sul prelievo di campioni, sull’esame
 
 trichinoscopico e sul controllo microbiologico delle carni.
+4 Su richiesta dell’azienda, il veterinario dirigente può autorizzare il controllore delle
+
+carni a non effettuare l’esame trichinoscopico sui suini domestici.25
+5 Questa autorizzazione può essere rilasciata al controllore delle carni solo nel caso
+
+di aziende con un’esigua capacità produttiva ed è valida fino a revoca.26
+6 L’azienda è tenuta a informare i destinatari della carne suina da essa prodotta che
+
+la carne, i preparati e i prodotti a base di carne provenienti dal suo macello sono
+destinati soltanto al mercato nazionale. L’azienda deve tenere un registro in cui
+annota regolarmente i destinatari della carne suina da essa prodotta.27
 Art. 32
 
 Decisione
@@ -1047,9 +1102,6 @@ Decisione
 
 consumo la carcassa e i prodotti della macellazione che risultano adatti per essere
 utilizzati senza restrizioni come derrate alimentari e che:
-
-14
-
 a.
 
 provengono da un animale che:
@@ -1062,14 +1114,24 @@ b.
 
 soddisfano le altre disposizioni della legislazione sulle derrate alimentari.
 
-Macellazione e controllo delle carni
-
-817.190
-
 2 Le carcasse sono in ogni caso non idonee al consumo se costituiscono un rischio
 
 per la salute dell’uomo e dell’animale.
+
+25
+26
+27
+
+Introdotto dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4807).
+Introdotto dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4807).
+Introdotto dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4807).
+
+15
+
+817.190
 Art. 33
+
+Alimenti e oggetti d'uso e consumo
 
 Sequestro
 
@@ -1128,12 +1190,13 @@ per i prodotti della macellazione, una comunicazione scritta è necessaria solo 
 richiesta immediatamente dal rappresentante dell’azienda di macellazione.
 3 Anche l’ultimo detentore dell’animale può richiedere una comunicazione scritta.
 
-15
+16
 
-817.190
+Macellazione e controllo delle carni
+
 Art. 36
 
-Alimenti e oggetti d'uso e consumo
+817.190
 
 Rinuncia all’opposizione
 
@@ -1179,7 +1242,7 @@ supplementari.
 4 Qualora le prescrizioni sulla registrazione, l’identificazione e il traffico di animali
 
 ad unghia fessa siano disattese, si applica l’articolo 15 dell’ordinanza del 27 giugno
-199516 sulle epizoozie.
+199528 sulle epizoozie.
 Art. 39
 
 Obblighi dell’azienda di macellazione
@@ -1187,24 +1250,22 @@ Obblighi dell’azienda di macellazione
 1 L’azienda di macellazione deve attenersi alle istruzioni del controllore delle carni e
 
 garantire che il controllo degli animali da macello e il controllo delle carni avvengano in condizioni adeguate.
+2
 
-16
+In particolare deve:
 
-16
+28
 
 RS 916.401
 
-Macellazione e controllo delle carni
-
-2
+17
 
 817.190
 
-In particolare deve:
-a.
+Alimenti e oggetti d'uso e consumo
 
-comunicare settimanalmente il programma al controllore delle carni, indicando gli orari di macellazione previsti e il numero di animali attesi;
-
+a.29 comunicare settimanalmente il programma al controllore delle carni indicando gli orari di macellazione e il numero di animali attesi e segnalare
+modifiche sostanziali al programma almeno il giorno precedente;
 b.
 
 fornire al controllore delle carni i certificati d’accompagnamento e altre
@@ -1266,11 +1327,16 @@ Moduli e timbri
 
 Il DFE stabilisce l’allestimento dei moduli e dei timbri.
 
-17
+29
+
+18
+
+Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4807).
+
+Macellazione e controllo delle carni
 
 817.190
-
-Alimenti e oggetti d'uso e consumo
 
 Capitolo 5: Controllo di animali diversi dai mammiferi e dagli uccelli
 Art. 42
@@ -1295,7 +1361,7 @@ Competenze, accreditamento
 carni e dei controllori delle carni.
 2 Le
 
-disposizioni dell’articolo 62 dell’ordinanza del 23 novembre 200517 sulle
+disposizioni dell’articolo 62 dell’ordinanza del 23 novembre 200530 sulle
 derrate alimentari e gli oggetti d’uso non si applicano agli organi esecutivi di cui al
 capoverso 1.
 Art. 45
@@ -1304,7 +1370,7 @@ Ricusa dell’ufficio
 
 Gli organi di controllo devono essere indipendenti dalle aziende da essi controllate.
 Essi devono ricusarsi nei casi previsti dall’articolo 10 della legge federale del
-20 dicembre 196818 sulla procedura amministrativa.
+20 dicembre 196831 sulla procedura amministrativa.
 Art. 46
 
 Controlli da parte del personale dell’azienda
@@ -1315,22 +1381,20 @@ personale dell’azienda ad assumere parte dei compiti dei controllori delle car
 titolo di veterinario (art. 57), a condizione che:
 a.
 
-17
-18
-
-18
+30
+31
 
 l’azienda abbia applicato con successo per almeno 12 mesi una corretta prassi igienica e le procedure del sistema HACCP (Hazard Analysis and Critical
 Control Point);
-
 RS 817.02
 RS 172.021
 
-Macellazione e controllo delle carni
-
-b.
+19
 
 817.190
+b.
+
+Alimenti e oggetti d'uso e consumo
 
 il personale dell’azienda interessato abbia assolto con successo la formazione per controllore delle carni senza titolo di veterinario;
 
@@ -1376,10 +1440,10 @@ trollo degli animali da macello e del controllo delle carni.
 
 devono essere gestiti, valutati ed accreditati secondo la norma europea EN ISO/IEC
 17025 «Criteri generali per la competenza dei laboratori ad eseguire prove e/o
-tarature»19.
+tarature»32.
 3 L’accreditamento e la valutazione dei laboratori di prova sono retti dall’ordinanza
 
-del 17 giugno 199620 sull’accreditamento e la designazione.
+del 17 giugno 199633 sull’accreditamento e la designazione.
 
 Sezione 2: Compiti dell’Ufficio federale
 Art. 50
@@ -1388,7 +1452,9 @@ Piano di controllo nazionale pluriennale
 
 L’Ufficio federale allestisce un piano di controllo nazionale pluriennale congiuntamente all’Ufficio federale della sanità pubblica e all’Ufficio federale dell’agricoltura, dopo aver sentito le autorità cantonali di esecuzione.
 
-19
+32
+
+33
 
 20
 
@@ -1397,12 +1463,11 @@ regole tecniche (switec), Bürglistrasse 29, 8400 Winterthur (www.snv.ch),
 telefono: 052 224 54 54, fax: 052 224 54 74; e-mail: verkauf@snv.ch
 RS 946.512
 
-19
+Macellazione e controllo delle carni
 
-817.190
 Art. 51
 
-Alimenti e oggetti d'uso e consumo
+817.190
 
 Piani di emergenza
 
@@ -1450,9 +1515,6 @@ Art. 54
 1 Il Cantone nomina un numero sufficiente di ispettori delle carni e di supplenti
 
 incaricati di:
-
-20
-
 a.
 
 offrire consulenza ai controllori delle carni e sorvegliare la loro attività;
@@ -1462,9 +1524,11 @@ b.
 ispezionare i macelli e, all’occorrenza, le aziende per il sezionamento, la
 lavorazione, la refrigerazione e l’immagazzinamento;
 
-Macellazione e controllo delle carni
+21
 
 817.190
+
+Alimenti e oggetti d'uso e consumo
 
 c.
 
@@ -1545,12 +1609,13 @@ dei tempi di presenza che vanno osservati durante le macellazioni.
 Essi lavorano attenendosi alle istruzioni dei controllori delle carni con titolo di
 veterinario.
 
-21
+22
 
-817.190
+Macellazione e controllo delle carni
+
 Art. 56
 
-Alimenti e oggetti d'uso e consumo
+817.190
 
 Controllori delle carni con titolo di veterinario
 
@@ -1611,8 +1676,6 @@ Controllori delle carni senza titolo di veterinario
 
 1 I controllori delle carni senza titolo di veterinario possono:
 
-22
-
 a.
 
 verificare nei singoli macelli l’applicazione di una corretta prassi igienica e
@@ -1634,9 +1697,11 @@ d.
 effettuare il controllo delle carni se il controllo degli animali da macello non
 ha dato luogo a importanti contestazioni.
 
-Macellazione e controllo delle carni
+23
 
 817.190
+
+Alimenti e oggetti d'uso e consumo
 
 2 La decisione finale riguardo al controllo delle carni può essere pronunciata dai
 
@@ -1690,6 +1755,9 @@ Controllo dell’igiene della macellazione
 1 Il controllore delle carni verifica regolarmente e in funzione dei rischi che il
 
 macello:
+
+24
+
 a.
 
 applichi sistematicamente e in conformità con la corretta prassi igienica le
@@ -1712,11 +1780,9 @@ HACCP garantendo, nella misura del possibile, che le carni:
 3. non superino i valori limite o i valori di tolleranza per gli insudiciamenti causati dal macello,
 4. non presentino pericoli fisici quali corpi estranei.
 
-23
+Macellazione e controllo delle carni
 
 817.190
-
-Alimenti e oggetti d'uso e consumo
 
 2I
 
@@ -1771,20 +1837,21 @@ all’indirizzo del veterinario dirigente.
 2 I risultati del controllo degli animali da macello e del controllo delle carni devono
 
 essere trasmessi in forma elettronica alla banca dati sul traffico di animali (O del
-18 ago. 199921 concernente la banca dati sul traffico di animali) con l’indicazione
+18 ago. 199934 concernente la banca dati sul traffico di animali) con l’indicazione
 del numero d’identificazione dell’azienda. L’Ufficio federale emana una direttiva
 tecnica concernente i dati richiesti, le modalità e la frequenza di trasmissione.
 3 La documentazione di cui al capoverso 1 deve essere conservata per tre anni civili.
 
-21
+34
 
-24
+[RU 1999 2622, 2001 1349 art. 7, 2002 4321]. Vedi ora l’O del 23 nov. 2005
+concernente la banca dati sul traffico di animali (RS 916.404).
 
-RS 916.404
-
-Macellazione e controllo delle carni
+25
 
 817.190
+
+Alimenti e oggetti d'uso e consumo
 
 Sezione 6: Notifiche
 Art. 61
@@ -1866,11 +1933,11 @@ Emolumenti per il controllo degli animali da macello e delle carni
 
 delle carni. Questi sono calcolati in funzione del lavoro necessario per il controllo.
 
-25
+26
 
 817.190
 
-Alimenti e oggetti d'uso e consumo
+Macellazione e controllo delle carni
 
 2 Per ogni animale da macello l’emolumento ammonta a:
 Franchi
@@ -1994,17 +2061,16 @@ Abrogazione e modifica del diritto vigente
 
 L’abrogazione e la modifica del diritto vigente sono disciplinate nell’allegato.
 
-26
-
-Macellazione e controllo delle carni
-
-Art. 66
+27
 
 817.190
+Art. 66
+
+Alimenti e oggetti d'uso e consumo
 
 Disposizione transitoria
 
-Le autorizzazioni d’esercizio rilasciate in virtù dell’ordinanza del 1° marzo 199522
+Le autorizzazioni d’esercizio rilasciate in virtù dell’ordinanza del 1° marzo 199535
 sull’igiene delle carni devono essere verificate e adeguate entro il 30 giugno 2006
 conformemente alle disposizioni della presente ordinanza.
 Art. 67
@@ -2016,29 +2082,31 @@ Entrata in vigore
 1° gennaio 2006.
 2 Gli articoli 21–23, 27 capoverso 1 lettere c–f e capoverso 2, 29 capoversi 2 e 3, 31
 
-capoverso 2 lettere a e b, 49 e 56 capoverso 2 entrano in vigore in un secondo tempo.
+capoverso 2 lettere a e b, 49 e 56 capoverso 2 entrano in vigore in un secondo tempo.36
 
-22
+35
+36
+
+28
 
 [RU 1995 1666, 1998 1575 all. n. 1, 1999 1523 all. n.1, 2003 4955 art. 5,
 2004 3079 art. 43 cpv. 2 n.1 4057 all. 3 n. 2]
-
-27
+Entrata in vigore: 1° gen. 2007 giusta l'O del 15 nov. 2006 (RU 2006 4809).
 
 817.190
 
-Alimenti e oggetti d'uso e consumo
+Macellazione e controllo delle carni
 
 Allegato
 (art. 65)
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 1° marzo 199523 sull’igiene delle carni è abrogata.
+L’ordinanza del 1° marzo 199537 sull’igiene delle carni è abrogata.
 II
 Le ordinanze qui appresso sono modificate come segue:
 
-1. Ordinanza del 1° marzo 199524 sulla formazione degli organi di
+1. Ordinanza del 1° marzo 199538 sulla formazione degli organi di
 controllo dell’igiene delle carni
 Art. 8
 ...
@@ -2051,47 +2119,41 @@ Art. 15 cpv. 2
 Art. 24
 ...
 
-23
-24
-
-28
+37
+38
 
 [[RU 1995 1666, 1998 1575 all. n. 1, 1999 1523 all. n.1, 2003 4955 art. 5,
 2004 3079 art. 43 cpv. 2 n.1 4057 all. 3 n. 2]
-RS 817.191.54. Le modificazioni qui appresso sono state inserite nell’O menzionata.
+RS 817.191.54. Le modifiche qui appresso sono state inserite nell’O menzionata.
 
-Macellazione e controllo delle carni
+29
 
 817.190
 
-2. Ordinanza dell’8 dicembre 199725 sul controllo delle derrate
+Alimenti e oggetti d'uso e consumo
+
+2. Ordinanza dell’8 dicembre 199739 sul controllo delle derrate
 alimentari nell’esercito
 Art. 2 cpv. 2 e 4
 Abrogati
 
-3. Ordinanza del 27 giugno 199526 sulle epizoozie
+3. Ordinanza del 27 giugno 199540 sulle epizoozie
 Art. 38 cpv. 1
 ...
 
-4. Ordinanza del 20 aprile 198827 concernente l’importazione, il transito
+4. Ordinanza del 20 aprile 198841 concernente l’importazione, il transito
 e l’esportazione di animali e prodotti animali
 Art. 2 lett. c
 ...
 Art. 31 cpv. 2
 ...
 
-25
-26
-27
-
-RS 817.45
-RS 916.401. La modificazione qui appresso é stata inserita nell’O menzionata.
-RS 916.443.11. Le modificazioni qui appresso sono state inserite nell’O menzionata.
-
-29
-
-817.190
+39
+40
+41
 
 30
 
-Alimenti e oggetti d'uso e consumo
+RS 817.45
+RS 916.401. La modifica qui appresso é stata inserita nell’O menzionata.
+RS 916.443.11. Le modifiche qui appresso sono state inserite nell’O menzionata.
