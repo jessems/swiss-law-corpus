@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.000"
 title: "Gesetz über das Gesundheitswesen des Kantons Graubünden"
 lang: "rm"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/45880/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45888/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8571"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ Art.
 
 1
 
-Champ d'applicaziun ed intent
+Champ d'applicaziun
+ed intent
 
 Questa lescha regla ils fatgs da sanadad publics ed ha l'intent da proteger, mantegnair e promover la sanadad da la
 populaziun.
@@ -29,8 +30,8 @@ Art.
 
 Egualitad da las schlattainas
 
-Las indicaziuns davart las persunas, las funcziuns e las professiuns en questa lescha sa refereschan a domaduas
-schlattainas, uschenavant ch'i na resulta nagut auter or dal senn da questa lescha.
+Las indicaziuns davart las persunas, davart las funcziuns e davart las professiuns en questa lescha sa refereschan ad
+omaduas schlattainas, uschenavant ch'i na resulta nagut auter or dal senn da questa lescha.
 Art.
 
 2
@@ -44,8 +45,8 @@ Art.
 
 Princips da tractament
 
-Visita medicala e tractament da pazients ston sa drizzar tenor ils princips renconuschids da la scienza, da l'etica e da la
-rentabilitad.
+La visita medicinala ed il tractament da pazients ston sa drizzar tenor ils princips renconuschids da la scienza, da l'etica
+e da la rentabilitad.
 II.
 
 Organisaziun e cumpetenza
@@ -111,31 +112,35 @@ e)
 
 maina las proceduras penalas da la polizia sanitara.
 
+f)
+
+8 po communitgar las datas ch'èn necessarias per proteger la sanadad publica als posts ch'èn incumbensads da
+
+manar ils registers naziunals davart las persunas che pratitgeschan ina professiun en il sectur da la sanadad.
 Art.
 
-7 8
+7 9
 
 4. cumissiuns
 
 1 Per tractar dumondas dals fatgs da sanadad po la regenza numnar cumissiuns.
 2 ...
-
 3 ...
 
 Art.
 
-8 9
+8 10
 
 Art.
 
 9
 
-5. medis districtuals 10
+5. medis districtuals 11
 
 1 Ils medis districtuals e lur substituts vegnan elegids da la regenza per quatter onns en uffizi secundar. Els èn ils organs
 
 da surveglianza e d'execuziun dal departament concernent la polizia sanitara ed adempleschan las incumbensas
-medical-giudizialas ed autras incumbensas dal medi uffizial.
+medicinal-giudizialas ed autras incumbensas dal medi uffizial.
 2 Mintga medi che pratitgescha en il chantun po vegnir obligà da surpigliar incumbensas uffizialas, sche
 
 enconuschientschas spezialas fan da basegn u sch'il medi districtual respectivamain ses substitut ha prendì recusaziun
@@ -144,15 +149,15 @@ u na stat betg a disposiziun.
 
 Art.
 
-10 11
+10 12
 
 Art.
 
-11 12
+11 13
 
 Art.
 
-12 13
+12 14
 
 Vischnancas e lur incumbensas
 
@@ -161,11 +166,11 @@ Vischnancas e lur incumbensas
 che vegnan delegadas ad ellas tras leschas federalas e chantunalas.
 2
 
-14 Ellas surveglian spezialmain l'igiena da l'ambient e d'abitar, prendan mesiras cunter facturs che pericliteschan e
+15 Ellas surveglian spezialmain l'igiena da l'ambient e d'abitar, prendan mesiras cunter facturs che pericliteschan e
 
 donnegeschan en general la sanadad, procuran per ils fatgs da santeri e da sepultura e procuran per purschidas
 staziunaras per la tgira e l'assistenza da pazientas e pazients stabels e da persunas attempadas, la tgira ed assistenza a
-chasa, la cussegliaziun per mammas e babs, la tgira d'uffants pitschens, il servetsch medical e dentistic da scola.
+chasa, la cussegliaziun per mammas e babs, la tgira d'uffants pitschens, il servetsch medicinal e dentistic da scola.
 3 Las vischnancas pon delegar questas incumbensas er ad instituziuns adattadas publicas u privatas sco er a persunas
 
 privatas u las schliar en il rom da corporaziuns da vischnancas.
@@ -173,13 +178,13 @@ III.
 Art.
 1
 
-Promoziun da la sanadad e prevenziun 15
+Promoziun da la sanadad e prevenziun 16
 13
 
 Cumpetenza
 1. chantun
 
-16 En il sectur da la promoziun da la sanadad e da la prevenziun è il chantun cumpetent per:
+17 En il sectur da la promoziun da la sanadad e da la prevenziun è il chantun cumpetent per:
 
 a)
 
@@ -195,11 +200,11 @@ coordinar las activitads da las vischnancas.
 
 2
 
-17 El po surdar singulas incumbensas a terzas persunas.
+18 El po surdar singulas incumbensas a terzas persunas.
 
 3
 
-18 Il chantun po conceder contribuziuns:
+19 Il chantun po conceder contribuziuns:
 
 a)
 
@@ -211,12 +216,12 @@ per la retschertga da la basa concernent il stadi da sanadad da la populaziun;
 
 c)
 
-19 ad instituziuns che prestan ina contribuziun impurtanta a la promoziun da la sanadad ed a la prevenziun da la
+20 ad instituziuns che prestan ina contribuziun impurtanta a la promoziun da la sanadad ed a la prevenziun da la
 
 populaziun.
 Art.
 
-14 20
+14 21
 
 2. vischnancas
 
@@ -227,18 +232,18 @@ la promoziun da la sanadad e la prevenziun da lur populaziun;
 
 b)
 
-l'infurmaziun da la populaziun davart modas da viver e davart cundiziuns da viver che promovan lur sanadad.
+l'infurmaziunda la populaziun davart modas da viver e davart cundiziuns da viver che promovan lur sanadad.
 
 Art.
+1
 
 15
 
 Alcohol e tubac
 
-21 Igl è scumandà da far reclama per products d'alcohol cun in volumen d'alcohol da passa 20 pertschient sco er per
-tubac e per products da tubac:
-1
+22 Igl è scumandà da far reclama per products d'alcohol cun in volumen d'alcohol da passa 20 pertschient sco er per
 
+tubac e per products da tubac:
 a)
 
 sin, sur u per lung da vias e da plazzas publicas;
@@ -253,7 +258,7 @@ tar u en edifizis publics ch'èn en possess da corporaziuns da dretg public u d'
 
 2
 
-22 Tubac e products da tubac na dastgan betg:
+23 Tubac e products da tubac na dastgan betg:
 
 a)
 
@@ -269,7 +274,7 @@ vegnir vendids tras automats ch'èn accessibels a mintgin.
 
 3
 
-23 Las vischnancas procuran che las restricziuns da far reclama per alcohol e per products da tubac sco er las
+24 Las vischnancas procuran che las restricziuns da far reclama per alcohol e per products da tubac sco er las
 
 restricziuns da dar e da vender tubac e products da tubac vegnian observadas.
 IV.
@@ -285,7 +290,7 @@ Ospitals, clinicas e bogns da cura
 1 Sco ospitals, clinicas e bogns da cura valan tut las instituziuns che stattan sut la direcziun d'in medi e che servan a
 
 recepir, visitar, tractar e tgirar persunas malsaunas u blessadas u a gidar tar pagliolancas.
-2 ... 24
+2 ... 25
 
 Art.
 
@@ -313,7 +318,7 @@ Clinicas ed ospitals publics èn obligads d'acceptar da tut temp persunas malsau
 tras il medi.
 Art.
 
-19bis 25
+19bis 26
 
 Art.
 
@@ -321,7 +326,7 @@ Art.
 
 Dretgs dals pazients
 
-1 Ils pazients han il dretg da tractament medical e da tgira. Il dretg da protecziun da lur persunalitad è garantì.
+1 Ils pazients han il dretg da tractament medicinal e da tgira. Il dretg da protecziun da lur persunalitad è garantì.
 2 Els han il dretg da vegnir infurmads en moda adattada ed adequata dal medi che als tracta davart il stadi da lur
 
 malsogna, davart l'impurtanza terapeutica da las mesiras previsas e davart las perspectivas da guariziun.
@@ -336,7 +341,7 @@ Obducziun
 sch'il pazient u a sia plazza ils confamigliars ils pli stretgs han protestà encunter quai.
 2 Resalvadas restan las ordinaziuns spezialas dal departament e dal medi chantunal en cas da suspect d'ina malsogna
 
-transmissibla sco er l'obducziun tenor las prescripziuns da la procedura penala 26 e da sias disposiziuns accessorias.
+transmissibla sco er l'obducziun tenor las prescripziuns da la procedura penala 27 e da sias disposiziuns accessoricas.
 Art.
 
 22
@@ -349,6 +354,7 @@ organs d'ina persuna morta.
 2 Ina prelevaziun d'organs na dastga betg vegnir fatga, sch'il pazient u a sia plazza ils confamigliars ils pli stretgs han
 
 protestà encunter quai.
+
 3 A la prelevaziun u a la transplantaziun d'organs dastgan per regla sa participar mo medis che n'han betg tractà il
 
 pazient e che n'han betg collavurà tar la constataziun da la mort.
@@ -369,7 +375,7 @@ b) enviament u retenziun cunter la veglia da la persuna pertutgada
 1 Encunter lur veglia dastgan vegnir enviadas e retegnidas persunas cun ina malsogna psichica mo tenor las
 
 disposiziuns davart la retratga da la libertad per motivs da provediment.
-2 Resalvadas restan las prescripziuns dal cudesch penal 27 e la procedura penala sco er lur disposiziuns accessorias.
+2 Resalvadas restan las prescripziuns dal cudesch penal 28 e la procedura penala sco er lur disposiziuns accessoricas.
 
 Art.
 1
@@ -379,7 +385,7 @@ Art.
 Ospitals privats
 1. obligaziun da dumandar ina permissiun
 
-28 Il manaschi d'ospitals privats e da clinicas privatas basegna ina permissiun.
+29 Il manaschi d'ospitals privats e da clinicas privatas basegna ina permissiun.
 
 2 La permissiun vegn concedida, sche la direcziun ed ils collavuraturs pon prestar ils mussaments necessaris da lur
 
@@ -391,7 +397,7 @@ Art.
 
 26
 
-2. obligaziun da prestar agid 29
+2. obligaziun da prestar agid 30
 
 Clinicas privatas ed ospitals privats èn obligads da prestar agid medicinal a mintgin en cas urgents.
 Art.
@@ -401,7 +407,7 @@ Art.
 
 Laboratoris publics
 
-30 En cas da basegn po il chantun installar e manar laboratoris.
+31 En cas da basegn po il chantun installar e manar laboratoris.
 
 2 El po sa participar a tals instituts u sustegnair l'institut ed il manaschi cun contribuziuns.
 
@@ -412,7 +418,7 @@ Art.
 
 Instituts privats
 
-31 L'indriz ed il manaschi da laboratoris privats sco er d'instituts medicinals basegnan ina permissiun.
+32 L'indriz ed il manaschi da laboratoris privats sco er d'instituts medicinals basegnan ina permissiun.
 
 2 La permissiun vegn concedida, sche la direcziun ed ils collavuraturs pon prestar ils mussaments necessaris da lur
 
@@ -420,10 +426,10 @@ qualificaziun, sch'ils indrizs necessaris èn avant maun e sch'in manaschi irrep
 3 Sche questas premissas n'èn betg pli ademplidas, vegn la permissiun retratga suenter ch'in avertiment è vegnì fatg.
 
 V. Purschidas per la tgira staziunara e l'assistenza da pazients stabels e da persunas attempadas sco er per la
-tgira e l'assistenza a chasa 32
+tgira e l'assistenza a chasa 33
 Art.
 
-28a 33
+28a 34
 
 Obligaziun da dumandar ina permissiun
 
@@ -431,7 +437,7 @@ Purschidas per la tgira ed assistenza da persunas attempadas e da persunas che b
 permissiun. La regenza po fixar excepziuns.
 Art.
 
-28b 34
+28b 35
 
 Premissas per conceder permissiuns, retratga da la permissiun
 
@@ -460,19 +466,20 @@ las relaziuns finanzialas vegnan cumprovadas e controlladas d'in post da revisiu
 
 2 La permissiun sto vegnir limitada.
 3 La permissiun vegn retratga, sche las premissas n'èn betg pli ademplidas u sche las tariffas maximalas fixadas dal
+
 chantun vegnan surpassadas tar purschidas staziunaras.
 4 L'instanza da permissiun po controllar da tut temp che las premissas per la permissiun sajan ademplidas.
 
 Art.
 
-28c 35
+28c 36
 
 Renovar la permissiun
 
 La renovaziun da la permissiun po vegnir fatga dependenta da cundiziuns.
 Art.
 
-28d 36
+28d 37
 
 Registraziuns
 
@@ -481,15 +488,15 @@ davart la tgira ed assistenza, e quai da mintga persuna che dovra tgira. Las reg
 almain 10 onns.
 VI.
 
-Professiuns dals fatgs da sanadad 37
+Professiuns dals fatgs da sanadad 38
 
 1.
 
-EN GENERAL 38
+EN GENERAL 39
 
 Art.
 
-29 39
+29 40
 
 Obligaziun da dumandar ina permissiun
 
@@ -565,11 +572,11 @@ psicoterapeuta.
 
 3 Per proteger la sanadad publica po la regenza suttametter a l'obligaziun da dumandar ina permissiun ulteriuras
 
-activitads da la medisichina classica u autras professiuns dals fatgs da sanadad cun activitads circumscrittas cleramain e
+activitads da la medischina classica u autras professiuns dals fatgs da sanadad cun activitads circumscrittas cleramain e
 cun in agen profil professiunal.
 Art.
 
-29a 40
+29a 41
 
 Activitads medicinalas alternativas
 
@@ -593,7 +600,7 @@ che han acquirì in diplom renconuschì da la confederaziun.
 
 Art.
 
-29b 41
+29b 42
 
 Substituziun
 
@@ -605,7 +612,7 @@ basegna ina permissiun.
 alinea 1. La permissiun po vegnir limitada.
 Art.
 
-30 42
+30 43
 
 Premissas per la permissiun
 
@@ -638,7 +645,7 @@ equivalent u cun in auter attest da qualificaziun equivalent per pratitgar la pr
 tenor la legislaziun federala. Las admissiuns pon vegnir limitadas sco er cumbinadas cun cundiziuns e cun pretensiuns.
 Art.
 
-30a 43
+30a 44
 
 Scadenza da la permissiun
 
@@ -670,7 +677,7 @@ Refusa, retratga
 
 a)
 
-44 ina violaziun d'in causal penal ch'è relevant per pratitgar la professiun è vegnida constatada giudizialmain;
+45 ina violaziun d'in causal penal ch'è relevant per pratitgar la professiun è vegnida constatada giudizialmain;
 
 b)
 
@@ -688,18 +695,19 @@ professiun.
 2 La retratga po succeder per l'entira activitad professiunala u per ina part da tala e per in temp limità u illimità.
 3
 
-45 Sch'igl exista in suspect motivà ch'i saja avant maun in motiv per retrair la permissiun per pratitgar la professiun
+46 Sch'igl exista in suspect motivà ch'i saja avant maun in motiv per retrair la permissiun per pratitgar la professiun
 
 tenor l'alinea 1, po la permissiun vegnir retratga preventivamain per proteger il corp e la vita.
 Art.
 
-32 46
+32 47
 
 Restricziuns da las activitads che na basegnan nagina permissiun
 
 1 A persunas che pratitgeschan in'activitad che n'è betg suttamessa a l'obligaziun da dumandar ina permissiun èsi
 
 scumandà:
+
 a)
 
 da prelevar sang e da far injecziuns u d'applitgar autras praticas che pon avair per consequenza blessuras
@@ -753,8 +761,8 @@ che na basegna nagina permissiun tenor questa lescha.
 2.
 Art.
 
-CUMPETENZAS ED OBLIGAZIUNS 47
-33 48
+CUMPETENZAS ED OBLIGAZIUNS 48
+33 49
 
 Obligaziuns professiunalas
 
@@ -792,7 +800,7 @@ pratica.
 dependenta, ston garantir ch'els na vegnian betg impedids en lur decisiun davart dumondas professiunalas.
 Art.
 
-33a 49
+33a 50
 
 Delegar activitads a persunas ch'èn suttamessas en quai che reguarda la professiun
 
@@ -805,17 +813,18 @@ qualas ellas na ston betg pratitgar persunalmain.
 pratitgar quellas activitads delegadas.
 Art.
 
-34 50
+34 51
 
 Agid professiunal, servetsch d'urgenza
 
 1 Tut ils medis, apotechers e dentists che lavuran en il chantun èn obligads da prestar agid professiunal en cas urgents.
+
 2 Els èn obligads da sa participar ad in servetsch d'urgenza regiunal e da procurar per ina substituziun correspundenta
 
 en cas d'ina absenza pli lunga.
-Art.
+35 52
 
-35 51
+Art.
 
 Secret professiunal
 
@@ -827,7 +836,7 @@ ch'ellas han observà cun pratitgar tala.
 
 da tractament u sch'ellas communitgeschan a las autoritads cumpetentas observaziuns che permettan da concluder ch'i
 sa tractia d'in crim u d'in delict cunter il corp e la vita, cunter la sanadad publica u cunter l'integritad sexuala u d'ina
-mesira d'avugadia en il senn da l'art. 369 u 370 CCS.
+mesira d'avugadia en il senn da l'artitgel 369 u 370 CCS.
 3 L'uffizi è cumpetent per la liberaziun dal secret professiunal, uschenavant ch'il pazient n'ha betg dà sez la liberaziun dal
 
 secret professiunal.
@@ -854,7 +863,7 @@ garantir in emprim provediment
 Art.
 
 MEDIS
-37 52
+37 53
 
 Reclama
 
@@ -868,7 +877,7 @@ esser importuna. Latiers dastgan vegnir duvrads mo las designaziuns da las profe
 las leschas respectivas.
 Art.
 
-38 53
+38 54
 
 Registraziuns
 
@@ -880,7 +889,7 @@ essenzialas concernent la durada ed il gener dal tractament.
 
 Art.
 
-39 54
+39 55
 
 Tractament da pazients che basegnan sustegn
 
@@ -895,13 +904,15 @@ DENTISTS
 
 Art.
 
-40 55
+40 56
 
 5.
-Art.
 
 APOTECHERS
-41 56
+
+Art.
+
+41 57
 
 Apotecas
 
@@ -910,11 +921,11 @@ Apotecas
 
 Art.
 
-42 57
+42 58
 
 Art.
 
-43 58
+43 59
 
 Art.
 
@@ -924,39 +935,41 @@ Servetsch d'urgenza
 
 En vischnancas senza medis che dispenseschan sezs èn las apotecas publicas obligadas da mantegnair di e notg in
 servetsch permanent d'urgenza per garantir in provediment farmaceutic da la populaziun.
-VII. 59
+VII. 60
 Art.
 
-45 60
-
-Art.
-
-46 61
+45 61
 
 Art.
 
-47 62
+46 62
 
 Art.
 
-48 63
+47 63
 
-VII. 64
 Art.
 
-Giurisdicziun e taxas 65
-49 66
+48 64
+
+VII. 65
+Art.
+
+Giurisdicziun e taxas 66
+49 67
+
+Disposiziuns penalas
 
 1 Cuntravenziuns fatgas intenziunadamain u per negligientscha cunter questa lescha u cunter ils relaschs e las
 
 disposiziuns che sa basan sin ella vegnan chastiadas – uschenavant che disposiziuns penalas spezialas n'èn betg
 applitgablas – cun ina multa da fin a 20 000 francs.
-2 Persunas che ageschan da professiun u repetidamain vegnan chastiadas cun ina multa da fin a 100 000 francs.
+2 Persunas che ageschan da professiun u repetidamain vegnan chastiadas cun ina multa da fin 100 000 francs.
 3 En cas levs po vegnir pronunzià in avertiment.
 
 Art.
 
-50 67
+50 68
 
 Confiscaziun, serrada d'in manaschi
 
@@ -974,21 +987,28 @@ quint cun in privel permanent, vegn disponida la liquidaziun da la pratica respe
 da l'utilisaziun u da la liquidaziun.
 Art.
 
-51 68
+51 69
 
 Meds legals
 
 1 Cunter disposiziuns da l'uffizi po la persuna pertutgada far recurs tar il departament superiur.
-2 Cunter decisiuns dal departament po la persuna pertutgada far recurs tar la dretgira administrativa, sch'i sa tracta da
+2
+
+70 Cunter decisiuns dal departament po la persuna pertutgada far recurs tar la dretgira administrativa, sch'i sa tracta da
 
 fatgs administrativs, ed appellar a la giunta da la dretgira chantunala, sch'i sa tracta da fatgs penals.
+3
+
+71 Tar confiscaziuns ed en cas che manaschis vegnan serrads tenor l'artitgel 50 importa il termin per meds legals 10
+
+dis.
 Art.
 
-52 69
+52 72
 
 VIII.
 
-Disposiziuns finalas 70
+Disposiziuns finalas 73
 
 Art.
 
@@ -996,26 +1016,26 @@ Art.
 
 Entrada en vigur
 
-1 La regenza fixescha il termin da l'entrada en vigur 71 .
-2 ... 72
+1 La regenza fixescha il termin da l'entrada en vigur 74 .
+
+2 ... 75
 
 Art.
 
 54
 
-Disposiziun transitoria
+Disposiziuns transitoricas
 
-1 Las permissiuns concedidas sin basa da la lescha davart l'organisaziun da l'igiena dals 6 da settember 1953 73 avant
+1 Las permissiuns concedidas sin basa da la lescha davart l'organisaziun da l'igiena dals 6 da settember 1953 76 avant
 
 che questa lescha è entrada en vigur restan valaivlas.
-2 ... 74
-
-3 ... 75
-4 ... 76
+2 ... 77
+3 ... 78
+4 ... 79
 
 Art.
 
-55 77
+55 80
 
 annotaziun finala
 1
@@ -1030,9 +1050,9 @@ per il 1. d'avrigl 2006
 
 3
 
-abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da referendum
-è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il 1.
-d'avrigl 2006
+abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
+per il 1. d'avrigl 2006
 
 4
 
@@ -1042,9 +1062,9 @@ per il 1. d'avrigl 2006
 
 5
 
-abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da referendum
-è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il 1.
-d'avrigl 2006
+abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
+per il 1. d'avrigl 2006
 
 6
 
@@ -1060,47 +1080,47 @@ per il 1. d'avrigl 2006
 
 8
 
+versiun tenor l'art. 1 da la lescha davart l'adattaziun da relaschs a la cunvegna interchantunala davart la
+renconuschientscha da certificats da scolaziun dals 25 d'avrigl 2006; CUL 2006, FUC 2006_1799; entrà en vigur il 1. da
+schaner 2007
+
+9
+
 versiun sco er aboliziun dals alineas 2 e 3 tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da
 zercladur 2005, 789; il termin da referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur
 cun CR dals 14 da mars 2006 per il 1. d'avrigl 2006
 
-9
-
-abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da referendum
-è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il 1.
-d'avrigl 2006
-
 10
 
-versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
 referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
 per il 1. d'avrigl 2006
 
 11
 
-abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da referendum
-è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il 1.
-d'avrigl 2006
-
-12
-
-abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da referendum
-è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il 1.
-d'avrigl 2006
-
-13
-
-versiun tenor DG 506.000
-
-14
-
-versiun tenor l'art. 47 da la lescha per promover la tgira da malsauns; DG 506.000
-
-15
-
 versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
 referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
 per il 1. d'avrigl 2006
+
+12
+
+abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
+per il 1. d'avrigl 2006
+
+13
+
+abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
+per il 1. d'avrigl 2006
+
+14
+
+versiun tenor DG 506.000
+
+15
+
+versiun tenor l'art. 47 da la lescha per promover la tgira da malsauns; DG 506.000
 
 16
 
@@ -1110,7 +1130,7 @@ per il 1. d'avrigl 2006
 
 17
 
-integraziun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
 referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
 per il 1. d'avrigl 2006
 
@@ -1122,57 +1142,57 @@ per il 1. d'avrigl 2006
 
 19
 
-versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+integraziun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
 referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
-retroactivamain per il 1. da schaner 2006
+per il 1. d'avrigl 2006
 
 20
 
 versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
 referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
+retroactivamain per il 1. da schaner 2006
 
-per il 1. d'avrigl 2006
 21
+
+versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
+per il 1. d'avrigl 2006
+
+22
 
 versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
 referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
 per il 1. da fanadur 2006
 
-22
+23
 
 versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
 referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; lit. a e b messas en vigur cun CR dals 14 da
 mars 2006 per il 1. d'avrigl 2006 e lit. c per il 1. da schaner 2008
 
-23
+24
 
 integraziun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
 referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
 per il 1. d'avrigl 2006
 
-24
-
-abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da referendum
-è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il 1.
-d'avrigl 2006
-
 25
 
-abolì tenor l'art. 47 da la lescha per promover la tgira da malsauns; DG 506.000
+abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
+per il 1. d'avrigl 2006
 
 26
 
-DG 350.000
+abolì tenor l'art. 47 da la lescha per promover la tgira da malsauns; DG 506.000
 
 27
 
-CS 311.0
+DG 350.000
 
 28
 
-versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
-referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
-per il 1. d'avrigl 2006
+CS 311.0
 
 29
 
@@ -1182,27 +1202,29 @@ per il 1. d'avrigl 2006
 
 30
 
-versiun tenor l'art. 25 cifra 1 da la lescha davart lieus da scolaziun en ils fatgs da la sanadad e socials; DG432.000
+versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
+per il 1. d'avrigl 2006
 
 31
 
-versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
-referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
-per il 1. d'avrigl 2006
+versiun tenor l'art. 25 cifra 1 da la lescha davart lieus da scolaziun en ils fatgs da la sanadad e socials; DG432.000
 
 32
 
-integraziun tenor l'art. 47 da la lescha per promover la tgira da malsauns; DG 506.000
-
-33
-
 versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
 referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
 per il 1. d'avrigl 2006
 
-34
+33
 
 integraziun tenor l'art. 47 da la lescha per promover la tgira da malsauns; DG 506.000
+
+34
+
+versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
+per il 1. d'avrigl 2006
 
 35
 
@@ -1214,25 +1236,23 @@ integraziun tenor l'art. 47 da la lescha per promover la tgira da malsauns; DG 5
 
 37
 
-versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
-referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
-per il 1. d'avrigl 2006
+integraziun tenor l'art. 47 da la lescha per promover la tgira da malsauns; DG 506.000
 
 38
 
-integraziun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
 referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
 per il 1. d'avrigl 2006
 
 39
 
-versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+integraziun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
 referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
 per il 1. d'avrigl 2006
 
 40
 
-integraziun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
 referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
 per il 1. d'avrigl 2006
 
@@ -1244,75 +1264,75 @@ per il 1. d'avrigl 2006
 
 42
 
-versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+integraziun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
 referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
-per il 1. d'avrigl 2006
 
+per il 1. d'avrigl 2006
 43
 
-integraziun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
 referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
 per il 1. d'avrigl 2006
 
 44
 
-versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+integraziun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
 referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
 per il 1. d'avrigl 2006
 
 45
 
-integraziun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
 referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
 per il 1. d'avrigl 2006
 
 46
 
-versiun sco er integraziun da l'alinea 3 tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur
-2005, 789; il termin da referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR
-dals 14 da mars 2006 per il 1. d'avrigl 2006
+integraziun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
+per il 1. d'avrigl 2006
 
 47
 
+versiun sco er integraziun da l'alinea 3 tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur
+2005, 789; il termin da referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR
+dals 14 da mars 2006 per il 1. d'avrigl 2006
+
+48
+
 integraziun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
 referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
 per il 1. d'avrigl 2006
 
-48
+49
 
 versiun sco er integraziun da l'alinea 3 tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur
 2005, 789; il termin da referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR
 dals 14 da mars 2006 per il 1. d'avrigl 2006
 
-49
+50
 
 integraziun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
 referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
 per il 1. d'avrigl 2006
 
-50
+51
 
 versiun da l'alinea 3 tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin
 da referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars
 2006 per il 1. d'avrigl 2006
 
-51
+52
 
 versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
 referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
 per il 1. d'avrigl 2006
 
-52
+53
 
 versiun sco er integraziun da l'alinea 2 tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur
 2005, 789; il termin da referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR
 dals 14 da mars 2006 per il 1. d'avrigl 2006
-
-53
-
-versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
-referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
-per il 1. d'avrigl 2006
 
 54
 
@@ -1322,79 +1342,79 @@ per il 1. d'avrigl 2006
 
 55
 
-abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da referendum
-è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il 1.
-d'avrigl 2006
+versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
+per il 1. d'avrigl 2006
 
 56
+
+abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
+per il 1. d'avrigl 2006
+
+57
 
 versiun sco er integraziun da l'alinea 2 tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur
 2005, 789; il termin da referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR
 dals 14 da mars 2006 per il 1. d'avrigl 2006
 
-57
-
-abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da referendum
-è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il 1.
-d'avrigl 2006
-
 58
 
-abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da referendum
-è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il 1.
-d'avrigl 2006
+abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
+per il 1. d'avrigl 2006
 
 59
 
-abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da referendum
-è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il 1.
-d'avrigl 2006
+abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
+per il 1. d'avrigl 2006
 
 60
 
-abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da referendum
-è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il 1.
-d'avrigl 2006
+abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
+per il 1. d'avrigl 2006
 
 61
 
-abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da referendum
-è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il 1.
-d'avrigl 2006
+abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
+per il 1. d'avrigl 2006
 
 62
 
-abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da referendum
-è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il 1.
-d'avrigl 2006
+abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
+per il 1. d'avrigl 2006
 
 63
 
-abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da referendum
-è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il 1.
-d'avrigl 2006
+abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
+per il 1. d'avrigl 2006
 
 64
 
-nova numeraziun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
 referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
 per il 1. d'avrigl 2006
 
 65
 
-versiun tenor l'art. 47 da la lescha per promover la tgira da malsauns; DG 506.000
+nova numeraziun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
+per il 1. d'avrigl 2006
 
 66
+
+versiun tenor l'art. 47 da la lescha per promover la tgira da malsauns; DG 506.000
+
+67
 
 versiun sco er integraziun da l'alinea 3 tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur
 2005, 789; il termin da referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR
 dals 14 da mars 2006 per il 1. d'avrigl 2006
-
-67
-
-versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
-referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
-per il 1. d'avrigl 2006
 
 68
 
@@ -1404,51 +1424,67 @@ per il 1. d'avrigl 2006
 
 69
 
-abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da referendum
-è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il 1.
-d'avrigl 2006
+versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
+per il 1. d'avrigl 2006
 
 70
+
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3317; entrà en vigur il
+1. da schaner 2007
+
+71
+
+integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3317; entrà en
+vigur il 1. da schaner 2007
+
+72
+
+abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
+per il 1. d'avrigl 2006
+
+73
 
 versiun tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
 referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
 per il 1. d'avrigl 2006
 
-71
+74
 
 la regenza ha mess en vigur la lescha – cun excepziun da la part VI «Autras professiuns dals fatgs da sanadad» – per
 il 1. da schaner 1985; questa part è vegnida messa en vigur il 1. da fanadur 1986
 
-72
-
-abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da referendum
-è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il 1.
-d'avrigl 2006
-
-73
-
-vDG 787
-
-74
-
-abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da referendum
-è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il 1.
-d'avrigl 2006
-
 75
 
-abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da referendum
-è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il 1.
-d'avrigl 2006
+abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
+per il 1. d'avrigl 2006
 
 76
 
-abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da referendum
-è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il 1.
-d'avrigl 2006
+vDG 787
 
 77
 
-abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da referendum
-è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006 per il 1.
-d'avrigl 2006
+abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
+per il 1. d'avrigl 2006
+
+78
+
+abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
+per il 1. d'avrigl 2006
+
+79
+
+abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
+per il 1. d'avrigl 2006
+
+80
+
+abolì tenor CCG dals 19 d'october 2005; PCG 2005/2006, 551; M dals 28 da zercladur 2005, 789; il termin da
+referendum è scadì ils 25 da schaner 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 14 da mars 2006
+per il 1. d'avrigl 2006
