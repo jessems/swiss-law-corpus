@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.370"
 title: "Verordnung über die Notariatsgebühren"
 lang: "de"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/49101/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49103/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9270"
 format: "pdf"
 ---
@@ -33,19 +33,19 @@ notwendigen Auslagen und der Mehrwertsteuer, die offen auszuweisen ist, beanspru
 
 Art.
 
-2
+2 5
 
 Beschwerde, Moderation
 
-1 Gegen die Gebührenverfügung der Notariatsperson kann jede zahlungspflichtige Partei innert 20 Tagen seit Erhalt der
+1 Gegen die Gebührenverfügung der Notariatsperson kann jede zahlungspflichtige Partei innert 30 Tagen seit Erhalt der
 
 Verfügung bei der Notariatskommission Beschwerde führen.
 2 Auf Verlangen der Notariatsperson und der zahlungspflichtigen Partei setzt der Präsident der Notariatskommission die
 
 Gebühr abschliessend fest.
-3 Für die Verfahren gemäss Absatz 1 und 2 ist das Gesetz über das Verfahren in Verwaltungs- und
+3 Für die Verfahren gemäss Absatz 1 und 2 ist das Gesetz über das Verwaltungsrechtspflegegesetz 6 sinngemäss
 
-Verfassungssachen 5 sinngemäss anwendbar.
+anwendbar.
 Art.
 
 3
@@ -175,12 +175,13 @@ Fr. 30.–
 oder ist eine besondere Form zu beachten, kann die Gebühr bis auf den doppelten Betrag erhöht werden.
 Art.
 
-11
-
 a)
+
+11
 
 Beurkundungen
 1. Personenrecht
+
 Errichtung von Stiftungen unter Lebenden
 
 Fr. 500.– bis 1 000.–
@@ -193,8 +194,8 @@ Mehrwert über 200 000 Franken zusätzlich
 b)
 
 Wird das Stiftungskapital durch periodische Leistungen
-geäufnet, ist der Stiftungswert der zwanzigfache
-Betrag der Jahresleistung.
+geäufnet, ist der Stiftungswert der zwanzigfache Betrag
+der Jahresleistung.
 
 c)
 
@@ -226,24 +227,22 @@ höchstens
 
 Fr. 15 000.–
 
-Aufnahme eines Inventars mit oder ohne Schätzung
-der Vermögenswerte der Ehegatten
-
+Aufnahme eines Inventars mit oder ohne Schätzung der
+Vermögenswerte der Ehegatten
 Fr. 300.–
-
 bei einem Inventarwert über 200 000 Franken vom
 Mehrwert über 200 000 Franken zusätzlich
 
 1‰
 
-höchstens
-
-Fr. 15 000.–
-
 c)
 
 Art.
 a)
+
+höchstens
+
+Fr. 15 000.–
 
 Abschluss oder Abänderung eines
 Gemeinderschaftsvertrages
@@ -265,7 +264,9 @@ Fr. 15 000.–
 
 Errichtung oder Widerruf einer öffentlichen letztwilligen
 Verfügung
+
 Fr. 300.–
+
 bei einem Verfügungswert über 200 000 Franken vom
 Mehrwert über 200 000 Franken zusätzlich
 
@@ -317,8 +318,7 @@ berechnet werden.
 e)
 
 Aufnahme und öffentliche Beurkundung
-eines öffentlichen Inventars gleiche Gebühr wie Litera
-d.
+eines öffentlichen Inventars gleiche Gebühr wie Litera d.
 
 f)
 
@@ -363,13 +363,13 @@ b) Errichten einer Urkunde
 
 Für das Errichten der Urkunden werden die gleichen Gebühren wie für die Beurkundung gemäss Artikel 16 dieser
 Verordnung erhoben.
+
 Art.
+a)
 
 16
 
 c) Beurkundung
-
-a)
 
 Eigentumsübertragung (soweit nachstehend keine
 Abweichungen festgelegt werden)
@@ -398,11 +398,6 @@ e)
 
 f)
 
-g)
-h)
-
-i)
-
 Vertragsübernahme oder Vertragseintritt
 
 1‰
@@ -415,13 +410,11 @@ Maximum
 
 Fr. 15 000.–
 
-Begründung von Stockwerkeigentum an
-Liegenschaften und selbständigen und dauernden
-Baurechten (Bodenwert und Baukosten oder Wert
-bestehender Bauten)
-
+Begründung von Stockwerkeigentum an Liegenschaften
+und selbständigen und dauernden Baurechten
+(Bodenwert und Baukosten oder Wert bestehender
+Bauten)
 1‰
-
 Minimum
 
 Fr. 100.–
@@ -442,8 +435,8 @@ Maximum
 Fr. 5 000.–
 
 Änderung des Eigentumsverhältnisses durch
-Realteilung von Grundstücken, die im Miteigentum
-oder Gesamteigentum mehrerer Personen stehen (vom
+Realteilung von Grundstücken, die im Miteigentum oder
+Gesamteigentum mehrerer Personen stehen (vom
 gesamten Grundstückswert)
 1‰
 Minimum
@@ -457,7 +450,9 @@ Fr. 15 000.–
 Änderung des Eigentumsverhältnisses durch
 Umwandlung von Miteigentum in Gesamteigentum und
 umgekehrt (vom gesamten Grundstückswert)
+
 1‰
+
 Minimum
 
 Fr. 100.–
@@ -466,16 +461,20 @@ Maximum
 
 Fr. 15 000.–
 
-Änderung des Aufhebungsanspruchs der
-Miteigentümer
+g)
 
-Fr. 50.–
+Änderung des Aufhebungsanspruchs der Miteigentümer Fr. 50.–
+
+h)
 
 Vereinbarungen über den Anrechnungswert und die
 Aufhebung oder die Abänderung des
 Zuweisungsanspruches bei gemeinschaftlichem
 Eigentum an landwirtschaftlichen Gewerben und
 Grundstücken
+
+i)
+
 Minimum
 
 Fr. 100.–
@@ -613,12 +612,9 @@ Fr. 100.– bis 1000.–
 
 Sofern sich aus dem Vertrag ein bestimmter
 Vertragswert ergibt – bei Baurechten, Nutzniessungsund Wohnrechten sowie Grundlasten gilt als
-Vertragswert der zwanzigfache Wert der
-Jahresnutzung – gleiche Gebühr wie Litera a.
+Vertragswert der zwanzigfache Wert der Jahresnutzung
+– gleiche Gebühr wie Litera a.
 o)
-
-p)
-q)
 
 Vorkaufs-, Kaufs- und Rückkaufsrechte
 
@@ -629,11 +625,19 @@ Minimum
 Fr. 100.–
 
 Maximum
+p)
 
-Fr. 15 000.–
+q)
+
+r)
+
+Art.
+a)
 
 Aufhebung und Änderung eines gesetzlichen
 Vorkaufsrechts
+
+Fr. 15 000.–
 
 Fr. 100.– bis 1 000.–
 
@@ -644,11 +648,6 @@ Vorvertrag
 Minimum
 
 Fr. 100.–
-
-r)
-
-Art.
-a)
 
 Maximum
 
@@ -664,7 +663,10 @@ Fr. 100.– bis 5 000.–
 5. Aktienrecht
 
 Öffentliche Urkunde über die Errichtung einer
-Aktiengesellschaft (auch Kommanditaktiengesellschaft) Fr. 1 000.–
+Aktiengesellschaft (auch Kommanditaktiengesellschaft)
+
+Fr. 1 000.–
+
 bei einem Aktienkapital über 200 000 Franken vom
 Mehrwert über 200 000 Franken zusätzlich
 
@@ -673,8 +675,8 @@ Mehrwert über 200 000 Franken zusätzlich
 b)
 
 Errichtung und Beurkundung eines
-Sacheinlagevertrages gleiche Gebühr wie Artikel 15
-und 16 Litera a dieser Verordnung
+Sacheinlagevertrages gleiche Gebühr wie Artikel 15 und
+16 Litera a dieser Verordnung
 
 c)
 
@@ -701,9 +703,9 @@ vom höheren Betrag, zu berechnen.
 
 e)
 
-Feststellungsurkunde über das durchgeführte
-Verfahren betreffend die Aufforderung an die Gläubiger
-bei Kapitalherabsetzung
+Feststellungsurkunde über das durchgeführte Verfahren
+betreffend die Aufforderung an die Gläubiger bei
+Kapitalherabsetzung
 Fr. 500.– bis2 000.–
 
 f)
@@ -721,9 +723,9 @@ Gebühr gemäss Litera b.
 h)
 
 Öffentliche Urkunde betreffend Übernahme einer
-Aktiengesellschaft durch eine andere
-Aktiengesellschaft oder durch eine
-Kommanditaktiengesellschaft Gebühr gemäss Litera a.
+Aktiengesellschaft durch eine andere Aktiengesellschaft
+oder durch eine Kommanditaktiengesellschaft Gebühr
+gemäss Litera a.
 
 Art.
 a)
@@ -753,24 +755,25 @@ und 16 Litera a dieser Verordnung
 c)
 
 Öffentliche Urkunde über die Erhöhung oder
-Herabsetzung des Stammkapitals einer Gesellschaft
-mit beschränkter Haftung Gebühr gemäss Litera a.
+Herabsetzung des Stammkapitals einer Gesellschaft mit
+beschränkter Haftung Gebühr gemäss Litera a.
 
 d)
 
-Feststellungsurkunde über das durchgeführte
-Verfahren betreffend die Aufforderung an die Gläubiger
-bei Kapitalherabsetzung
+Feststellungsurkunde über das durchgeführte Verfahren
+betreffend die Aufforderung an die Gläubiger bei
+Kapitalherabsetzung
 Fr. 500.– bis 1 000.–
 
 e)
 
-f)
+Öffentliche Urkunde über Beschlüsse einer Gesellschaft
+mit beschränkter Haftung (Statutenrevision, Auflösung
+usw.), sofern nicht Litera a, c oder g zur Anwendung
+kommen
+Fr. 500.– bis 1 000.–
 
-Öffentliche Urkunde über Beschlüsse einer
-Gesellschaft mit beschränkter Haftung
-(Statutenrevision, Auflösung usw.), sofern nicht Litera
-a, c oder g zur Anwendung kommen
+f)
 
 Öffentliche Urkunde über die Abtretung eines Anteils
 oder Teilanteils der Gesellschaft mit beschränkter
@@ -788,13 +791,11 @@ a)
 b)
 c)
 
-Fr. 500.– bis 1 000.–
-
 1‰
 
 Öffentliche Urkunde über die Umwandlung einer
-Aktiengesellschaft in eine Gesellschaft mit
-beschränkter Haftung Gebühr gemäss Litera a.
+Aktiengesellschaft in eine Gesellschaft mit beschränkter
+Haftung Gebühr gemäss Litera a.
 19
 
 7. übriges Obligationenrecht
@@ -810,10 +811,12 @@ Obligationenrecht
 Fr. 100.– bis 300.–
 
 Beurkundung von Bürgschaftserklärungen, Vollmacht
-zur Eingehung einer Bürgschaft , Erhöhung der
+zur Eingehung einer Bürgschaft, Erhöhung der
 Haftungssumme, Umwandlung einer einfachen in eine
 Solidarbürgschaft
+
 Fr. 100.–
+
 bei einem Haftungsbetrag über 50 000 Franken vom
 Mehrwert über 50 000 Franken zusätzlich
 
@@ -904,8 +907,8 @@ Art.
 
 In-Kraft-Treten
 
-Diese Verordnung tritt am 1. Januar 2001 in Kraft 6 . Auf diesen Zeitpunkt wird die Verordnung über die
-Notariatsgebühren vom 8. Februar 1982 7 aufgehoben.
+Diese Verordnung tritt am 1. Januar 2001 in Kraft 7 . Auf diesen Zeitpunkt wird die Verordnung über die
+Notariatsgebühren vom 8. Februar 1982 8 aufgehoben.
 Endnoten
 1
 
@@ -925,12 +928,17 @@ BR 210.300
 
 5
 
-BR 370.500
+Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen an das
+Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5025; am 1. Januar 2007 in Kraft getreten.
 
 6
 
-Im KA vom 14. Dezember 2000 publiziert
+BR 370.100
 
 7
+
+Im KA vom 14. Dezember 2000 publiziert
+
+8
 
 AGS 1982, 953 und AGS 1994, 3106
