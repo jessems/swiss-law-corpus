@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "914.000"
 title: "Veterinärgesetz"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/40393/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40401/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7814"
 format: "pdf"
 ---
@@ -340,10 +340,10 @@ Art.
 
 3. Gebühren und Entschädigungen
 
-1 Die Erhebung von Kosten und Gebühren richtet sich nach den Bestimmungen des Gesetzes über das Verfahren in
+5 Die Erhebung von Kosten richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes 6 und der
+gestützt darauf erlassenen Verordnung.
+1
 
-Verwaltungs- und Verfassungssachen 5 und der gestützt darauf erlassenen Verordnung über Verfahrenskosten in
-Verwaltungs- und Verfassungssachen 6 .
 2 Der Grosse Rat ist befugt, spezielle Gebührenbestimmungen für die Tätigkeiten aller Behörden und Funktionäre
 
 festzulegen, die mit dem Vollzug dieses Gesetzes sowie der entsprechenden Vollziehungs- und
@@ -358,20 +358,26 @@ Art.
 Rechtsschutz und Strafbestimmungen
 
 RECHTSSCHUTZ
-22
+22 7
 
 Rechtsmittel
 
 1 Ist eine nachgeordnete Amtsstelle, eine juristische Person des öffentlichen Rechts oder eine private, mit hoheitlichen
 
-Befugnissen ausgestattete Organisation zuständig, ist die Verwaltungsbeschwerde an das zuständige Departement nach
-dem kantonalen Gesetz über das Verfahren in Verwaltungs- und Verfassungssachen 7 zulässig, sofern nicht besondere
-Rechtsmittelinstanzen und Verfahren in diesem Gesetz oder in der grossrätlichen Vollziehungsverordnung 8 festgelegt
-sind.
-2 Gegen Entscheide und Verfügungen der Departemente ist in jedem Fall der Rekurs an das Verwaltungsgericht nach
+Befugnissen ausgestattete Organisation zuständig, ist die Verwaltungsbeschwerde an das zuständige Departement
+zulässig.
+2 Gegen Entscheide und Verfügungen des Departements ist die Beschwerde an das Verwaltungsgericht zulässig.
+3 Bestimmungen des Bundes- und des kantonalen Rechts über besondere Rechtsmittel und Verfahren bleiben
 
-dem kantonalen Gesetz über die Verwaltungsgerichtsbarkeit 9 zulässig.
-3 Besondere Rechtsmittel und entsprechende Instanzen und Verfahren gemäss Bundesrecht bleiben vorbehalten.
+vorbehalten.
+Art.
+
+22a 8
+
+Beitragswesen
+
+Entscheide des Departements über Beiträge, auf die kein gesetzlicher Anspruch besteht, können mittels Beschwerde an
+die Regierung weitergezogen werden. Diese entscheidet endgültig.
 
 2.
 Art.
@@ -384,7 +390,7 @@ a) Verletzung der Bewilligungspflicht
 
 1 Wer ohne Bewilligung einen der bewilligungspflichtigen Berufe dieses Gesetzes oder der darauf beruhenden Erlasse
 
-ausübt oder sich hiefür empfiehlt, wird mit Haft oder Busse bestraft.
+ausübt oder sich hiefür empfiehlt, wird mit Haft oder Busse bestraft. 9
 2 Einrichtungen, Geräte und Stoffe, die einer verbotenen Berufsausübung dienen, werden entschädigungslos
 
 eingezogen.
@@ -395,7 +401,7 @@ Art.
 b) Weitere Widerhandlungen
 
 Wer vorsätzlich oder fahrlässig dieses Gesetz oder darauf beruhende Erlasse und Verfügungen des Kantons oder der
-Gemeinde verletzt, wird mit Haft oder mit Busse bestraft.
+Gemeinde verletzt, wird mit Haft oder mit Busse bestraft. 10
 Art.
 
 25
@@ -403,7 +409,6 @@ Art.
 c) Vorbehalt weiterer Strafbestimmungen
 
 Die Straftatbestände des eidgenössischen und kantonalen Rechts bleiben vorbehalten.
-
 Art.
 
 26
@@ -435,7 +440,7 @@ Art.
 Widerhandlungen gegen solche der Gemeinde von dieser beurteilt.
 2 Die Zuständigkeit und das Verfahren im einzelnen richten sich nach den Bestimmungen des Gesetzes über die
 
-Strafrechtspflege 10 betreffend das Strafverfahren vor Verwaltungsbehörden.
+Strafrechtspflege 11 betreffend das Strafverfahren vor Verwaltungsbehörden.
 IX.
 Art.
 
@@ -455,7 +460,7 @@ Art.
 1 Die Regierung erlässt die Ausführungsbestimmungen.
 2 Im übrigen obliegt der Regierung der Vollzug dieses Gesetzes, soweit nicht in diesem Gesetz oder der
 
-Vollziehungsverordnung 11 anderweitige Vollzugskompetenzen festgelegt sind. Der Grosse Rat und die Regierung
+Vollziehungsverordnung 12 anderweitige Vollzugskompetenzen festgelegt sind. Der Grosse Rat und die Regierung
 können Vollzugskompetenzen für einzelne Sachgebiete den Departementen oder diesen nachgeordneten Amtsstellen
 übertragen.
 Art.
@@ -476,7 +481,7 @@ Art.
 1 Der Grosse Rat und die Regierung können bestimmte Aufgaben und Befugnisse privaten Organisationen übertragen.
 2 Soweit private Organisationen mit amtlichen Aufgaben betraut werden, liegt die Zuständigkeit bei diesen. Diesbezüglich
 
-ist das Verantwortlichkeitsgesetz 12 auf sie und auf die für sie handelnden Personen sinngemäss anwendbar.
+ist das Verantwortlichkeitsgesetz 13 auf sie und auf die für sie handelnden Personen sinngemäss anwendbar.
 Art.
 
 33
@@ -487,7 +492,7 @@ Art.
 
 interkantonalen Übereinkommen beitreten.
 2 Er leistet die mit der Mitgliedschaft verbundenen Beiträge.
-3 Über den Beitritt befinden die Behörden gemäss Artikel 33 der Kantonsverfassung 13 . Ist der Beitritt vom Volk
+3 Über den Beitritt befinden die Behörden gemäss Artikel 33 der Kantonsverfassung 14 . Ist der Beitritt vom Volk
 
 beschlossen worden, entscheidet der Grosse Rat über spätere Änderungen.
 X.
@@ -500,13 +505,15 @@ Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden alle diesem Gesetz widersprechenden kantonalen Erlasse und
 Vorschriften aufgehoben, insbesondere:
+
 a)
 
-Gesetz über den kantonalen Tierseuchenfonds vom 20. Oktober 1968 14 ;
-
-Gesetz über die Tierkörperbeseitigung vom 28. Januar 1973 15 .
+Gesetz über den kantonalen Tierseuchenfonds vom 20. Oktober 1968 15 ;
 
 b)
+
+Gesetz über die Tierkörperbeseitigung vom 28. Januar 1973 16 .
+
 Art.
 
 35
@@ -520,7 +527,7 @@ Art.
 
 Inkraftsetzung
 
-Dieses Gesetz wird nach seiner Annahme durch das Volk von der Regierung in Kraft 16 gesetzt.
+Dieses Gesetz wird nach seiner Annahme durch das Volk von der Regierung in Kraft 17 gesetzt.
 Endnoten
 1
 
@@ -540,48 +547,55 @@ BR 914.050
 
 5
 
-BR 370.500
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3328, am 1. Januar 2007
+in Kraft getreten.
 
 6
 
-BR 370.600
+BR 370.100
 
 7
 
-BR 370.500
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3328, am 1. Januar 2007
+in Kraft getreten.
 
 8
 
-BR 914.050
+Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3328, am 1. Januar
+2007 in Kraft getreten.
 
 9
 
-BR 370.100
+Zulässige Strafe richtet sich nach Art. 4 Abs. 1 StPO, BR 350.000, (nur noch Busse)
 
 10
 
-BR 350.000
+Zulässige Strafe richtet sich nach Art. 4 Abs. 1 StPO, BR 350.000, (nur noch Busse)
 
 11
 
-BR 914.050
+BR 350.000
 
 12
 
-BR 170.050
+BR 914.050
 
 13
 
-BR 110.100
+BR 170.050
 
 14
 
-AGS 1969, 67 und AGS 1981, 803
+BR 110.100
 
 15
 
-AGS 1973, 302
+AGS 1969, 67 und AGS 1981, 803
 
 16
+
+AGS 1973, 302
+
+17
 
 Mit RB vom 6. Dezember 1994 auf den 1. Januar 1995 in Kraft gesetzt; im KA vom 16. Dezember 1994 publiziert.
