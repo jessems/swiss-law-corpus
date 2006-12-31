@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.411"
 title: "Gesetz über die Berner Fachhochschule"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/114506/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/114515/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21062"
 format: "pdf"
 ---
@@ -578,7 +578,7 @@ genehmigt das Reglement der Fachhochschulleitung.
 2 Er erfüllt die weiteren Aufgaben, die ihm durch die Fachhochschulgesetzgebung übertragen sind.
 
 Art. 34
-Aussschüsse
+Ausschüsse
 1 Der Schulrat kann Ausschüsse bilden.
 2 Das Statut regelt deren Einsetzung und Aufgaben.
 
@@ -903,7 +903,7 @@ ihrer Mitglieder.
 Art. 61
 Strafbestimmung
 Wer ein kantonales Diplom nach Artikel 3 führt, ohne die erforderlichen Prüfungen bestanden zu haben,
-wird mit Haft oder Busse bestraft.
+wird mit Busse [Fassung vom 14. 12. 2004] bestraft.
 Art. 61a [Eingefügt am 8. 9. 2004]
 Disziplinarrecht
 1 Zur Gewährleistung eines geordneten Hochschulbetriebs regelt das Statut das Disziplinarrecht der
@@ -956,9 +956,7 @@ aufgeschobenen Unterhalts.
 
 soweit er sie für den Schulbetrieb benötigt. Die Miete berechnet sich nach den Grundsätzen des Absatzes
 2.
-4 Über den Umfangs des Übernahmeangebots des Kantons entscheidet abschliessend der
-
-Regierungsrat.
+4 Über den Umfang des Übernahmeangebots des Kantons entscheidet abschliessend der Regierungsrat.
 5 Bis zum allfälligen Erwerb der Liegenschaften durch den Kanton bzw. zum allfälligen Abschluss eines
 
 Mietvertrages stellen die bisherigen Trägerschaften ihre Liegenschaften im bisherigen Umfang, zu den
@@ -988,6 +986,7 @@ sind den überführten Mitarbeiterinnen und Mitarbeitern gleichgestellt.
 5 Im Zusammenhang mit der Neustrukturierung der Berner Fachhochschule stehende unverschuldete
 
 Stellenverluste werden mit sozialen Massnahmen abgefedert.
+
 Art. 67
 BEJUNE
 1 Bis zum Entscheid über den Beitritt des Kantons Bern zu der in Ausarbeitung begriffenen
@@ -1026,6 +1025,8 @@ Inkraftsetzung auf den 1. Januar 2004
 Anhang
 19.6.2003 G
 BAG 03–114; in Kraft am 1. 1. 2004
-Änderung
+Änderungen
 8.9.2004 G
 über die deutschsprachige Pädagogische Hochschule, BAG 05–65 (Art. 81), in Kraft am 1. 9. 2005
+14.12.2004 G
+über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
