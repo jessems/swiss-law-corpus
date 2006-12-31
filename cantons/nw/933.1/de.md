@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "933.1"
 title: "Gesetz über das Geldspiel in öffentlichen Lokalen"
 lang: "de"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/62938/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/62941/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11965"
 format: "pdf"
 ---
@@ -80,13 +80,14 @@ zugänglich sind.
 2 Bewilligungen können mit Auflagen und Bedingungen verbunden werden.
 3 Der gleichen Veranstalterin oder dem gleichen Veranstalter darf in einer Gemeinde je Jahr nur eine Bewilligung für
 die Durchführung eines Lottomatchs erteilt werden.
-4 Die Durchführung und die Bewilligung von Lottomatchs sind nicht übertragbar. 9
+4 Die Durchführung und die Bewilligung von Lottomatchs sind nicht
 
+übertragbar. 9
 Art. 7
 
 Abgaben
 
-1 Für Lottomatchs ist eine Abgabe von fünf Prozent der Bruttoeinnahmen, mindestens jedoch von Fr. 100.–, zu
+1 Für Lottomatchs ist eine Abgabe von fünf Prozent der Bruttoeinnahmen, mindestens jedoch von Fr. 100.-, zu
 bezahlen.
 2 Einzelheiten regelt der Regierungsrat in einer Verordnung. 6
 
@@ -94,9 +95,8 @@ Art. 7a
 
 Lottospielähnliche Veranstaltungen 9
 
-1 Die Bestimmungen betreffend die Lottomatchs gelten auch für lottospielähnliche Veranstaltungen wie Glücksrad und
+Die Bestimmungen betreffend die Lottomatchs gelten auch für lottospielähnliche Veranstaltungen wie Glücksrad und
 dergleichen.
-
 III.
 
 GELDSPIELAUTOMATEN
@@ -126,7 +126,7 @@ Art. 11
 
 Höchsteinsatz
 
-1 Es dürfen nur Geldspielautomaten mit einem Höchsteinsatz bis Fr. 2.– aufgestellt und betrieben werden.
+1 Es dürfen nur Geldspielautomaten mit einem Höchsteinsatz bis Fr. 2.- aufgestellt und betrieben werden.
 2 ... 6
 
 Art. 12
@@ -137,20 +137,29 @@ Abgaben
 
 1.
 
-bis Fr. 1.– Höchsteinsatz
+bis Fr.
 
-Fr. 1700.–
+1.-
+
+Höchsteinsatz
+
+Fr.
+
+1700.-
 
 2.
 
-bis Fr. 2.– Höchsteinsatz
+bis Fr.
 
-Fr. 2800.–
+2.-
 
-3.-5.
+Höchsteinsatz
 
-... 6
+Fr.
 
+2800.-
+
+3.-5. ... 6
 2 Die Abgaben sind jährlich zum voraus auf den 1. Januar zu entrichten.
 3 Für Bewilligungen, die nicht für das ganze Kalenderjahr gültig sind, wird die Abgabe anteilsmässig erhoben.
 4 Erlischt die Bewilligung vor Ablauf des Kalenderjahres, ist die Abgabe anteilsmässig rückzuerstatten. Bei einem
@@ -191,8 +200,8 @@ Voraussetzungen
 
 1 Die Bewilligung wird nur Personen erteilt, die mündig und gut beleumundet sind.
 2 Die verantwortliche Stellvertretung der Bewilligungsinhaberin beziehungsweise des Bewilligungsinhabers hat
-
 dieselben persönlichen Voraussetzungen zu erfüllen.
+
 3 Juristische Personen und Handelsgesellschaften haben ihren Betrieb durch eine persönlich verantwortliche
 Bewilligungsinhaberin oder einen Bewilligungsinhaber führen zu lassen.
 
@@ -240,7 +249,7 @@ Art. 21
 
 Abgaben
 
-1 Je Kalenderjahr ist eine Abgabe von Fr. 2000.– zu entrichten.
+1 Je Kalenderjahr ist eine Abgabe von Fr. 2000.- zu entrichten.
 2 Die Abgaben für die einzelnen Geldspielautomaten sind zusätzlich zu bezahlen.
 3 Die weiteren Bestimmungen von Art. 12 gelten sinngemäss.
 
@@ -329,7 +338,7 @@ Art. 38
 Strafbarkeit
 
 Widerhandlungen gegen Bestimmungen dieses Gesetzes und der sich darauf stützenden Erlasse und Verfügungen
-werden mit Haft oder Busse bestraft.
+werden mit Busse 10 bestraft.
 VIII.
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
@@ -395,3 +404,7 @@ NG 265.5
 9
 
 Fassung gemäss Landratsbeschluss vom 7. Juni 2006, A 2006, 951, 1356; in Kraft seit 1. September 2006
+
+10
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
