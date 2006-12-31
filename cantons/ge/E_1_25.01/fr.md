@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "E 1 25.01"
 title: "Règlement d'application de la loi sur l'avance et le recouvrement des pensions alimentaires"
 lang: "fr"
-version: "1993-01-01"
-source: "https://www.lexfind.ch/tolv/175314/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/175317/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31409"
 format: "pdf"
 ---
 
 Règlement d'application de la loi sur l'avance et
 le recouvrement des pensions alimentaires
+(RARPA)
 
 E 1 25.01
 
@@ -21,28 +22,36 @@ du 2 juin 1986
 Le CONSEIL D'ETAT de la République et canton de Genève,
 vu la loi sur l'avance et le recouvrement des pensions alimentaires, du 22 avril 1977 (ci-après : loi),
 arrête :
-Art. 1 Organisation
-Le service cantonal d'avance et de recouvrement des pensions alimentaires (ci-après : service) est chargé de l'application de la loi; il est rattaché au département de l'instruction
-publique. Sa direction est confiée au tuteur général.
+Art. 1 (8) Organisation
+Le département de la solidarité et de l'emploi, soit pour lui le service cantonal d'avance et de recouvrement des pensions alimentaires (ci-après : le service) est chargé de l'application
+de la loi.
 Art. 2 Conditions de domicile
 1 Pour obtenir l'intervention du service, le créancier doit être domicilié ou résider de façon permanente dans le canton.
 2 Le service peut également intervenir, à l'exclusion de versements d'avances, dans le cas où le débiteur est domicilié ou réside de façon permanente dans le canton.
 Art. 3 Titre de la créance
 Le requérant doit fournir soit une convention approuvée par l'autorité tutélaire, soit une décision judiciaire exécutoire.
-Art. 4 Avances
-Enfant
-
-1 Le montant des avances en faveur d'un enfant correspond à celui de la pension fixée par le jugement ou la convention, mais au maximum à 673 F par mois. (5)
-2 Le service peut avancer en plus le montant légal de l'allocation familiale.
-Art. 5 Conjoint ou ex-conjoint
-1 Le montant de l'avance en faveur du conjoint correspond à celui de la pension fixée par le jugement ou la convention mais au maximum à 833 F par mois. (5)
-2 L'avance n'est accordée que si :
-a) le revenu annuel déterminant du bénéficiaire ne dépasse pas 33 062 F, ce montant étant augmenté de 3 061 F par personne à charge; le montant des pensions ou avances
-dues et versées au conjoint n'est pas inclus dans le revenu déterminant pour autant que ce montant ne dépasse pas le minimum fixé à l'alinéa 1.
-b) la fortune imposable ne dépasse pas 50 205 F.
-Par revenu déterminant on entend le revenu net au sens de la loi générale sur les contributions publiques, du 9 novembre 1887. (5)
-3 Le bénéficiaire doit fournir toutes pièces utiles relatives à sa situation, notamment une attestation de salaire récente, une copie de sa déclaration fiscale et de son bordereau d'impôts.
-Art. 6 (6)
+Art. 4 (8) Avances en faveur des enfants (7)
+1 Le montant des avances en faveur d'un enfant correspond à celui de la pension fixée par le jugement ou la convention, mais au maximum à 673 F par mois et par enfant.
+2 Le créancier d'une contribution d'entretien en faveur de son enfant peut bénéficier d'une avance du service si :
+a) son revenu annuel déterminant ne dépasse pas 110 000 F;
+b) sa fortune imposable ne dépasse pas 180 000 F.
+3 Les pensions ou avances versées pour l'entretien d'un enfant sont déduites du revenu annuel déterminant au maximum à concurrence du montant de 673 F par mois fixé à l'alinéa 1,
+soit 8 076 F par an et par enfant. Les montants supérieurs à cette somme restent inclus dans le revenu annuel déterminant.
+4 Chaque année, dès réception des documents pertinents, le créancier d'une contribution d'entretien en faveur de son enfant fournit au service une copie de son avis de taxation et de
+son bordereau d'impôt, voire de son attestation-quittance ou de toutes autres pièces utiles relatives à sa situation financière.
+Art. 5 (8) Avances en faveur du conjoint ou du partenaire enregistré (2)
+1 Le montant de l'avance en faveur du conjoint, de l'ex-conjoint, du partenaire ou de l'ex-partenaire enregistré correspond à celui de la pension fixée par le jugement ou la convention
+mais au maximum à 833 F par mois.
+2 L'avance est accordée pour autant que :
+a) le revenu annuel déterminant du bénéficiaire ne dépasse pas 33 062 F, ce montant étant augmenté de 3 061 F par personne à charge;
+b) la fortune imposable du bénéficiaire ne dépasse pas 50 205 F.
+3 Les pensions ou avances versées au conjoint, à l'ex-conjoint, au partenaire enregistré ou à l'ex-partenaire enregistré sont déduites du revenu annuel déterminant au maximum à
+concurrence du montant de 833 F par mois fixé à l'alinéa 1, soit 9 996 F par an. Les montants supérieurs à cette somme restent inclus dans le revenu annuel déterminant.
+4 Chaque année, dès réception des documents pertinents, le bénéficiaire fournit au service une copie de son avis de taxation et de son bordereau d'impôt, voire de son attestationquittance ou de toutes autres pièces utiles relatives à sa situation financière.
+Art. 5A (8) Revenu annuel déterminant
+Par revenu annuel déterminant, on entend le revenu annuel net au sens des lois sur l'imposition des personnes physiques (LIPP-IV et LIPP-V), du 22 septembre 2000.
+Art. 6 (8) Fortune imposable
+Par fortune imposable, on entend la fortune nette après déductions sociales au sens de la loi sur l'imposition des personnes physiques (LIPP III), du 22 septembre 2000.
 Art. 7 Récupération
 Le service entreprend les démarches en vue de récupérer les pensions dès qu'il a versé la première avance.
 Art. 8 Remboursement des frais
@@ -54,6 +63,13 @@ Art. 10 Clause abrogatoire
 Le règlement d'application de la loi sur l'avance et le recouvrement des pensions alimentaires, du 6 juin 1977, est abrogé.
 Art. 11 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er juillet 1986.
+Art. 12(8) Dispositions transitoires
+Modifications du 20 décembre 2006
+
+1 Dès son entrée en vigueur, la modification du 20 décembre 2006 s'applique aux demandes d'avances présentées au service dès le 1 er janvier 2007, ainsi qu'aux demandes d'avances
+en suspens, à savoir celles présentées au service antérieurement sur lesquelles il n'a pas rendu de décision.
+2 Pour les parents créanciers bénéficiant, au 1 er janvier 2007, du versement d'avances en faveur de leurs enfants par le service, la limitation de l'article 4 alinéa 2, s'applique dès le 1 er
+juillet 2007.
 
 RSG
 
@@ -61,7 +77,7 @@ Intitulé
 
 E 1 25.01
 
-R d'application de la loi sur l'avance et le recouvrement des pensions alimentaires
+R d’application de la loi sur l’avance et le recouvrement des pensions alimentaires
 
 Date d'adoption
 
@@ -77,6 +93,8 @@ Entrée en vigueur
 19.12.1990
 02.12.1991
 23.12.1992
+01.11.2006
+20.12.2006
 
 01.01.1988
 01.01.1989
@@ -84,6 +102,8 @@ Entrée en vigueur
 01.01.1991
 01.01.1992
 01.01.1993
+01.01.2007
+01.01.2007
 
 Modifications :
 1. n.t. : 4/1, 5/1-2
@@ -92,5 +112,5 @@ Modifications :
 4. n.t. : 4/1, 5/1-2
 5. n.t. : 4/1, 5/1-2
 6. a. : 6
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+7. n.t. : 4, 5/1-2
+8. n. : 5A, 6, 12; n.t. : 1, 4, 5
