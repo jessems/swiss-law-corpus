@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/562_562_562"
 title: "Legge federale del 9 marzo 1978 sulla protezione degli animali (LPDA)"
 short: "LPDA"
 lang: "it"
-version: "2006-05-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/562_562_562/20060502/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-562_562_562-20060502-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/562_562_562/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-562_562_562-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione degli animali
 455
 
 (LPDA)
-del 9 marzo 1978 (Stato 2 maggio 2006)
+del 9 marzo 1978 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 25bis, 27sexies e 64bis della Costituzione federale1;2
@@ -68,8 +68,8 @@ sulla caccia e la protezione dei mammiferi e degli uccelli selvatici» (RS 922.0
 6
 RS 451
 7
-[RU 1975 2345, 1985 660 n. I 81, 1992 1860 art. 75 n 1. RU 1991 2259 art. 27 n. 1]. Ora:
-«la LF del 21 giu. 1991» (RS 923.0).
+[RU 1975 2345, 1985 660 n. I 81, 1992 1860 art. 75 n 1. RU 1991 2259 art. 27 n. 1].
+Ora: «la LF del 21 giu. 1991» (RS 923.0).
 8
 RS 916.40
 
@@ -79,9 +79,9 @@ RS 916.40
 
 Protezione della natura e del paesaggio
 
-3 È vietato infliggere ingiustificatamente ad animali dolori, sofferenze, lesioni o
+3 È vietato infliggere ingiustificatamente ad animali dolori, sofferenze, lesioni o spa-
 
-spavento.
+vento.
 
 Sezione 2: Custodia degli animali9
 Art. 3
@@ -114,8 +114,7 @@ Sistemi e impianti di stabulazione
 
 1 I sistemi e gli impianti di stabulazione, fabbricati in serie, per la custodia di animali
 
-da reddito possono essere offerti e venduti soltanto se vi è l’autorizzazione di un
-servizio designato dal Consiglio federale. L’autorizzazione è rilasciata soltanto se i
+da reddito possono essere offerti e venduti soltanto se vi è l’autorizzazione di un servizio designato dal Consiglio federale. L’autorizzazione è rilasciata soltanto se i
 sistemi e impianti sono soddisfacenti alle esigenze per una corretta custodia degli
 animali. I costi della procedura d’autorizzazione sono a carico del richiedente.
 2 Il Consiglio federale stabilisce un periodo transitorio adeguato per i sistemi e gli
@@ -135,8 +134,8 @@ torità cantonale.
 2
 
 Poichè non si integra correttamente nella sistematica della LF del 9 mar. 1978, vedi alla
-fine del presente testo il tenore del nuovo art. 6 cpv. 3, già in vigore, della LF del 16 dic.
-2005 sulla protezione degli animali.
+fine del presente testo il tenore del nuovo art. 6 cpv. 3, già in vigore, della LF del
+16 dic. 2005 sulla protezione degli animali.
 
 Protezione degli animali – LF
 
@@ -150,8 +149,7 @@ Art. 7
 
 Professione di guardiano d’animali
 
-Il Consiglio federale può esigere un certificato di capacità per l’esercizio della
-professione di guardiano d’animali e stabilirne le condizioni per il rilascio, ove ciò
+Il Consiglio federale può esigere un certificato di capacità per l’esercizio della professione di guardiano d’animali e stabilirne le condizioni per il rilascio, ove ciò
 risulti indicato per la tutela della vita e del benessere degli animali. La disposizione
 non s’applica all’agricoltura.
 
@@ -195,9 +193,9 @@ produzione o l’allevamento non provoca negli animali dolori, sofferenze, lesio
 
 11
 
-Introdotta dal n. 3 dell'all. alla L del 21 mar. 2003 sull'ingegneria genetica, in vigore dal 2
-mag. 2006, ad eccezione dell'art. 7b che entra in vigore più tardi (RS 814.91; RU 2006
-1425).
+Introdotta dal n. 3 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal
+2 mag. 2006, ad eccezione dell’art. 7b che entra in vigore più tardi (RS 814.91;
+RU 2006 1425).
 RS 814.91
 
 3
@@ -232,15 +230,13 @@ Commercio internazionale
 
 1 Il Consiglio federale può, a scopo di protezione degli animali, vietare, limitare o
 
-condizionare l’importazione, l’esportazione ed il transito di animali, nonché di
-prodotti animali. È fatta salva l’importazione di carne koscher e di carne halal al fine
-di assicurare un approvvigionamento sufficiente di tale carne alle comunità ebraica e
+condizionare l’importazione, l’esportazione ed il transito di animali, nonché di prodotti animali. È fatta salva l’importazione di carne koscher e di carne halal al fine di
+assicurare un approvvigionamento sufficiente di tale carne alle comunità ebraica e
 musulmana. Il diritto di importare e il diritto di acquistare la carne koscher e la carne
 halal spettano unicamente ai membri di queste comunità, nonché alle persone giuridiche e società di persone appartenenti ad esse.12
 2 Esso disciplina o vieta l’importazione, l’esportazione ed il transito di animali, per
 
-motivi di protezione delle specie, e può comprendere nei provvedimenti anche i
-prodotti che ne derivano.
+motivi di protezione delle specie, e può comprendere nei provvedimenti anche i prodotti che ne derivano.
 
 Sezione 4: Trasporto d’animali
 Art. 10
@@ -276,11 +272,8 @@ Art. 12
 
 Definizione
 
-Per esperimento sugli animali s’intende ogni procedimento in cui sono impiegati
-animali vivi con lo scopo di verificare un’ipotesi scientifica, ottenere informazioni,
-ricavare o controllare una sostanza oppure accertare gli effetti sull’animale di
-determinati provvedimenti, nonché qualsiasi utilizzazione di animali per la ricerca
-sperimentale sul comportamento.
+Per esperimento sugli animali s’intende ogni procedimento in cui sono impiegati animali vivi con lo scopo di verificare un’ipotesi scientifica, ottenere informazioni,
+ricavare o controllare una sostanza oppure accertare gli effetti sull’animale di determinati provvedimenti, nonché qualsiasi utilizzazione di animali per la ricerca sperimentale sul comportamento.
 Art. 1313
 
 Limitazione all’indispensabile
@@ -372,8 +365,7 @@ inevitabile per lo scopo prefisso.
 2 Se l’esperimento provoca dolori manifestamente non insignificanti, va praticata
 
 l’anestesia locale o totale, a meno che lo scopo dell’esperimento la escluda. In tal
-caso l’esperimento va eseguito in presenza dello specialista sperimentato giusta
-l’articolo 15 capoverso 2.
+caso l’esperimento va eseguito in presenza dello specialista sperimentato giusta l’articolo 15 capoverso 2.
 3 Gli esperimenti su animali superiori, come ad esempio i mammiferi, possono essere
 eseguiti soltanto se su animali inferiori non è possibile raggiungere lo scopo.
 3bis Gli animali devono essere accuratamente assuefatti alle condizioni sperimentali e
@@ -421,12 +413,11 @@ Cantoni possono istituire una commissione comune.
 3 La commissione esamina le domande e sottopone le sue proposte all’autorità che
 
 rilascia le autorizzazioni. Dev’essere chiamata a collaborare alla sorveglianza della
-custodia degli animali da laboratorio e dell’esecuzione degli esperimenti sugli
-animali. I Cantoni possono affidarle altri compiti.
-4 Gli
+custodia degli animali da laboratorio e dell’esecuzione degli esperimenti sugli animali. I Cantoni possono affidarle altri compiti.
+4 Gli istituti e i laboratori che eseguono esperimenti sugli animali e i centri di custo-
 
-istituti e i laboratori che eseguono esperimenti sugli animali e i centri di
-custodia degli animali da laboratorio devono tenere un registro dettagliato dell’effettivo degli animali.
+dia degli animali da laboratorio devono tenere un registro dettagliato dell’effettivo
+degli animali.
 Art. 1919
 
 Commissione federale
@@ -443,9 +434,7 @@ federale di veterinaria gestisce un centro di documentazione per gli
 esperimenti sugli animali ed i metodi alternativi.
 2 Il centro di documentazione raccoglie ed elabora informazioni per promuovere
 
-l’applicazione di metodi atti a sostituire, ridurre e affinare gli esperimenti sugli
-animali e per agevolare il giudizio circa l’indispensabilità degli esperimenti sugli
-animali.
+l’applicazione di metodi atti a sostituire, ridurre e affinare gli esperimenti sugli animali e per agevolare il giudizio circa l’indispensabilità degli esperimenti sugli animali.
 3 L’Ufficio federale di veterinaria pubblica annualmente una statistica di tutti gli
 esperimenti sugli animali. Essa contiene le indicazioni occorrenti onde valutare
 l’applicazione della legislazione sulla protezione degli animali.
@@ -535,8 +524,7 @@ essi;
 
 f.
 
-liberare o abbandonare un animale allevato in casa o nell’azienda, per
-sbarazzarsene;
+liberare o abbandonare un animale allevato in casa o nell’azienda, per sbarazzarsene;
 Introdotto dal n. I della LF del 22 mar. 1991, in vigore dal 1° dic. 1991
 (RU 1991 2345 2348; FF 1990 III 1037).
 
@@ -565,8 +553,8 @@ Art. 2323
 protezione degli animali.
 2 In collaborazione con le università e l’industria, essa promuove e sostiene in parti-
 
-colare lo sviluppo e l’applicazione di metodi sostitutivi degli esperimenti sugli
-animali o comportanti un minor numero di animali da laboratorio e minori costrizioni per gli stessi.
+colare lo sviluppo e l’applicazione di metodi sostitutivi degli esperimenti sugli animali o comportanti un minor numero di animali da laboratorio e minori costrizioni
+per gli stessi.
 
 Sezione 10: Provvedimenti amministrativi e rimedi giuridici
 Art. 24
@@ -592,8 +580,7 @@ Intervento dell’autorità
 1 L’autorità interviene immediatamente se è accertato che animali sono gravemente
 
 trascurati o del tutto maltenuti. Essa può sequestrare cautelativamente gli animali e
-ricoverarli adeguatamente a spese del detentore; se necessario essa può anche
-venderli o farli mattare. Essa può avvalersi all’uopo degli organi di polizia.
+ricoverarli adeguatamente a spese del detentore; se necessario essa può anche venderli o farli mattare. Essa può avvalersi all’uopo degli organi di polizia.
 22
 23
 
@@ -611,19 +598,8 @@ Protezione della natura e del paesaggio
 2 Il ricavo della realizzazione dell’animale, dedotte le spese della procedura, spetta al
 
 proprietario.
-Art. 26
-
-Rimedi giuridici
-
-1 Le
-
-decisioni dell’Ufficio federale di veterinaria sono impugnabili dinanzi alla
-commissione di ricorso DFE24.25
-
-2 Del rimanente, sono applicabili le disposizioni generali sull’amministrazione della
-
-giustizia federale.
-Art. 26a26
+Art. 2624
+Art. 26a25
 
 Ricorso delle autorità
 
@@ -635,7 +611,7 @@ previsti dal diritto cantonale e federale.
 
 rale di veterinaria.
 
-Sezione 11: Disposizioni penali
+Sezione 11:26 Disposizioni penali
 Art. 27
 
 Maltrattamento di animali
@@ -677,11 +653,13 @@ franchi.
 
 10
 
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-Nuovo testo giusta il n. 19 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RU 1993 877 art. 2 cpv. 1; FF 1991 II 413).
+Abrogato dal n. 45 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
 Introdotto dal n. I della LF del 22 mar. 1991, in vigore dal 1° dic. 1991
 (RU 1991 2345 2348; FF 1990 III 1037).
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
 
 Protezione degli animali – LF
 
@@ -710,7 +688,7 @@ a.
 
 trasgredisce le prescrizioni sulla custodia di animali (art. 3 e 4);
 
-abis. 29 alleva o produce animali in violazione delle prescrizioni (art. 7a);
+abis.29 alleva o produce animali in violazione delle prescrizioni (art. 7a);
 ater.30 in violazione delle prescrizioni produce, alleva, custodisce, commercia o
 utilizza animali geneticamente modificati (art. 7b);
 aquater.31 in violazione delle prescrizioni, produce, alleva, detiene, commercia o
@@ -731,16 +709,16 @@ viola le prescrizioni concernenti la mattazione di animali (art. 20 e 21);
 
 e.
 
-intraprende pratiche vietate di cui nell’articolo 22 capoverso 2 lettere d–h, è
-punito con l’arresto o la multa fino a 20000 franchi, sempreché non sia
-applicabile l’articolo 27. Il tentativo e la complicità sono punibili.
+intraprende pratiche vietate di cui nell’articolo 22 capoverso 2 lettere d–h,
 
+è punito con l’arresto o la multa fino a 20000 franchi, sempreché non sia applicabile
+l’articolo 27.
+Il tentativo e la complicità sono punibili.
 Se l’autore ha agito per negligenza la pena è della multa.
 2. Chiunque intenzionalmente o per negligenza contravviene altrimenti alla presente
 legge o alle prescrizioni emanate in virtù della stessa oppure a una singola decisione
 notificatagli richiamando la pena comminata dal presente articolo è punito con la
 multa.
-
 27
 28
 29
@@ -749,11 +727,11 @@ multa.
 
 RS 0.453
 RU 1981 1064
-Introdotta dal n. 3 dell'all. alla L del 21 mar. 2003 sull'ingegneria genetica, in vigore dal
+Introdotta dal n. 3 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal
 2 mag. 2006 (RS 814.91; RU 2006 1425).
-Introdotta dal n. 3 dell'all. alla L del 21 mar. 2003 sull'ingegneria genetica, non ancora in
+Introdotta dal n. 3 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica, non ancora in
 vigore (RS 814.91; RU 2006 1425).
-Introdotta dal n. 3 dell'all. alla L del 21 mar. 2003 sull'ingegneria genetica, in vigore dal
+Introdotta dal n. 3 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal
 2 mag. 2006 (RS 814.91; RU 2006 1425).
 
 11
@@ -766,8 +744,7 @@ Art. 30
 
 Prescrizione
 
-La contravvenzione si prescrive in due anni, la pena per una contravvenzione in
-cinque anni.
+La contravvenzione si prescrive in due anni, la pena per una contravvenzione in cinque anni.
 Art. 31
 
 Persone giuridiche e società commerciali
@@ -810,7 +787,7 @@ la pena può essere aumentata adeguatamente.41
 RS 313.0
 Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento
 delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici
-(non pubblicato). Di tale modificazione è tenuto conto in tutto il presente testo.
+(non pubblicato). Di tale modifica è tenuto conto in tutto il presente testo.
 RS 312.0
 RS 631.0
 Nuovo testo giusta l’art. 59 n. 1 della LF del 9 ott. 1992 sulle derrate alimentari, in vigore
@@ -818,8 +795,8 @@ dal 1° lug. 1995 (RS 817.0).
 RS 817.0
 RS 916.40
 RS 922.0
-[RU 1975 2345, 1985 660 n. I 81, 1992 1860 art. 75 n. 1. RU 1991 2259 art. 27 n. 1]. Vedi
-ora: «la LF del 21 giu. 1991» (RS 923.0).
+[RU 1975 2345, 1985 660 n. I 81, 1992 1860 art. 75 n. 1. RU 1991 2259 art. 27 n. 1].
+Vedi ora: «la LF del 21 giu. 1991» (RS 923.0).
 Introdotto dall’art. 59 n. 1 della LF del 9 ott. 1992 sulle derrate alimentari, in vigore dal
 1° lug. 1995 (RS 817.0).
 
@@ -846,7 +823,7 @@ Protezione degli investimenti
 
 Gli edifici e le attrezzature destinati agli animali da reddito e autorizzati secondo la
 presente legge possono essere utilizzati almeno per la durata ordinaria d’ammortamento.
-Art. 34 43
+Art. 3443
 
 Poteri degli organi di controllo
 
@@ -869,7 +846,7 @@ Disposizioni cantonali
 Cantoni sono tenuti ad allestirle.
 2 Le disposizioni cantonali d’esecuzione richiedono per la loro validità l’approva-
 
-zione della Confederazione 45.
+zione della Confederazione45.
 
 42
 43
@@ -896,7 +873,7 @@ Art. 37
 
 Abrogazione
 
-È abrogato l’articolo 264 del Codice penale svizzero 46.
+È abrogato l’articolo 264 del Codice penale svizzero46.
 Art. 38
 
 Referendum ed entrata in vigore
@@ -906,12 +883,12 @@ Referendum ed entrata in vigore
 
 Data dell’entrata in vigore: 1° luglio 198147
 
-Articolo 6 capoverso 3 della legge del 16 dicembre 2005 sulla protezione
-degli animali in vigore dal 2 maggio 200648
-3 Il Consiglio federale può altresì stabilire i requisiti in materia di formazione
+Articolo 6 capoverso 3 della legge del 16 dicembre 2005
+sulla protezione degli animali in vigore dal 2 maggio 200648
+3 Il Consiglio federale può altresì stabilire i requisiti in materia di formazione e
 
-e perfezionamento professionali dei detentori di animali e delle persone che
-addestrano animali.
+perfezionamento professionali dei detentori di animali e delle persone che addestrano
+animali.
 
 46
 47
@@ -919,6 +896,6 @@ addestrano animali.
 
 14
 
-RS 311.0
+RS 311.0. Questo art. ha ora un nuovo testo.
 DCF del 27 mag. 1981 (RU 1981 571)
 RU 2006 1423; FF 2006 315
