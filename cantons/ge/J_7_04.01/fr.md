@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 04.01"
 title: "Règlement d'exécution de la loi relative à l'office cantonal des assurances sociales"
 lang: "fr"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/171079/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/171080/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31005"
 format: "pdf"
 ---
@@ -61,12 +61,12 @@ adjoints.
 chèques.
 Art. 10 Taux de contribution aux frais d'administration
 1 Les taux des contributions aux frais d'administration de la caisse, fixés par le conseil d'administration conformément à l'article 6, lettre f, de la loi, sont les suivants :
-a) 2,40o/oo de la somme des salaires sur lesquels un employeur est tenu de verser des cotisations;
-b) 2,80% des cotisations dues par une personne de condition indépendante ou par une personne sans activité lucrative.
+a) 2,70‰ de la somme des salaires sur lesquels un employeur est tenu de verser des cotisations;
+b) 2,80% des cotisations dues par une personne de condition indépendante ou par une personne sans activité lucrative. (1)
 2 La caisse est autorisée à réduire le taux des contributions dues par les employeurs :
-a) à 2,05o/oo si la somme des salaires est supérieure à 2 800 000 F par année, sans que la contribution puisse être inférieure à 6 720 F;
-b) à 1,55o/oo si la somme des salaires est supérieure à 14 200 000 F par année, sans que la contribution puisse être inférieure à 29 100 F;
-c) à 1,30o/oo si la somme des salaires est supérieure à 113 000 000 F par année, sans que la contribution puisse être inférieure à 175 150 F.
+a) à 2,30‰ si la somme des salaires est supérieure à 2 800 000 F par année, sans que la contribution puisse être inférieure à 7 560 F;
+b) à 1,74‰ si la somme des salaires est supérieure à 14 200 000 F par année, sans que la contribution puisse être inférieure à 32 660 F;
+c) à 1,46‰ si la somme des salaires est supérieure à 113 000 000 F par année, sans que la contribution puisse être inférieure à 196 620 F. (1)
 3 Le taux réduit est fixé d'après la somme des salaires de l'année courante; celle de l'année précédente peut servir de référence provisoire.
 Art. 11 Autorité chargée de préaviser en cas de remise
 L'autorité appelée à préaviser quant aux remises de cotisations prévues à l'article 11, alinéa 2, LAVS, est le maire ou le conseil administratif de la commune de domicile du requérant.
@@ -130,10 +130,19 @@ J 7 04.01
 
 R d'exécution de la loi relative à l'office cantonal des assurances sociales
 
-Modification : néant
-
 Date d'adoption
-23.03.2005
 
 Entrée en vigueur
+
+23.03.2005
+
 01.04.2005
+
+04.10.2006
+
+01.01.2007
+
+Modifications :
+1. n.t.: 10/1-2
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
