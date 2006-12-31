@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.2"
 title: "Gesetz betreffend das Dienstverhältnis der Beamten und Angestellten des Staates Wallis"
 lang: "fr"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/96082/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/96083/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18969"
 format: "pdf"
 ---
@@ -13,11 +13,10 @@ format: "pdf"
 -1-
 
 Loi
-fixant le statut des fonctionnaires
-et employés de l’Etat du Valais
-(loi sur le statut des fonctionnaires)
+fixant le statut des fonctionnaires et employés de
+l’Etat du Valais (loi sur le statut des fonctionnaires)
 du 11 mai 1983
-
+______________________________________________________________
 Le Grand Conseil du Canton du Valais
 vu les articles 22, 30 chiffre 3, 44 chiffres 2, 6 et 12, et 53 de la Constitution
 cantonale;
@@ -167,7 +166,7 @@ d’Etat.
 Art. 13
 Subvention de tiers
 1
-Toutes subventions ou participations aux traitements accordées par la Confédération ou des tiers restent acquises à l’Etat. Il en est de même des indemnités versées pour des travaux spéciaux et des émoluments encaissés par l’Etat.
+Toutes subventions ou participat ions aux traitements accordées par la Confédération ou des tiers restent acquises à l’Etat. Il en est de même des indemnités versées pour des travaux spéciaux et des émoluments encaissés par l’Etat.
 2
 Les inventions faites par le fonctionnaire dans l’exercice de ses fonctions
 appartiennent à l’Etat. Pour une invention ayant une réelle importance économique, le fonctionnaire a droit à une indemnité équitable fixée par le Conseil
@@ -311,18 +310,14 @@ Droit d’association
 Le droit d’association est garanti au fonctionnaire sous réserve des dispositions de droit public.
 
 Chapitre 6 : Institutions de prévoyance
-Art. 29
+Art. 293
 Affiliation à la caisse de prévoyance - caisse maladie
 1
-Le fonctionnaire a l’obligation d’être membre de la caisse de prévoyance du
-personnel de l’Etat pour autant qu’il remplisse les conditions statuaires.
+Le fonctionnaire est assuré contre les conséquences économiques de la vieillesse, de l'invalidité et du décès auprès de la caisse de prévoyance du personnel de l'Etat du Valais (CPPEV), sous réserve de dispositions légales spéciales.
 2
-Le fonctionnaire faisant valoir son droit à la retraite et qui est membre de la
-caisse de prévoyance du personnel de l’Etat du Valais a droit à une rente,
-conformément aux dispositions statuaires de cette caisse.
+Abrogé
 3
-Le fonctionnaire a la possibilité d’entrer dans la caisse-maladie du personnel
-de l’Etat.
+Abrogé
 
 172.2
 -7-
@@ -342,16 +337,15 @@ jours pour la fin d’un mois.
 2
 Dans le cas d’un transfert, le fonctionnaire a le droit de donner sa démission
 dans les délais réglementaires.
-Art. 32
-Retraite pour raisons d’âge ou de santé
+Art. 323
+Fin des rapports de service pour raison d'âge ou de santé
 1
-Le Conseil d’Etat fixe l’âge de la retrait en tenant compte des dispositions
-des statuts de la caisse de prévoyance du personnel de l’Etat.
+L'âge ordinaire de la retraite est fixé par la loi régissant les institutions de
+prévoyance du canton du Valais. Demeure réservée la fixation par le Conseil
+d'Etat de l'âge limite.
 2
-Le fonctionnaire devenu incapable de remplir ses devoirs de service pour des
-raisons de santé peut être mis d’office à la retraite par le Conseil d’Etat. Il doit
-préalablement se soumettre à l’examen d’un médecin désigné par la caisse de
-prévoyance.
+Le Conseil d'Etat peut résilier les rapports de service d'un fonctionnaire atteint d'une incapacité durable d'exercer sa fonction. Demeurent réservées les
+dispositions régissant la caisse de prévoyance du personnel de l'Etat du Valais.
 Art. 33
 Fin des rapports de service en cas de nomination définitive
 1
@@ -440,12 +434,16 @@ de l’Etat du Valais du 11 mai 1983
 modification du 20 juin 1995: n.t.: art. 9, 23 al. 2
 2
 modification du 15 décembre 2004: n.t.: art. 3
+3
+modification du 12 octobre 2006: n.t.: art. 29, 32
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 RO/VS 1984, 1
 RO/VS 1995, 34
-BO No 2/2005
+RO/VS 2005, 43
+BO No 43/2006
 
 1.8.1984
 1.1.1996
 1.5.2005
+1.1.2007
