@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "150.30"
 title: "Loi cantonale sur la protection de la personnalité"
 lang: "fr"
-version: "1992-07-01"
-source: "https://www.lexfind.ch/tolv/55759/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/55761/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10504"
 format: "pdf"
 ---
@@ -17,8 +17,9 @@ décembre
 Loi
 cantonale sur la protection de la personnalité (LCPP)
 
-Etat en
-juillet 1992
+Etat au
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 3 novembre 1982,
@@ -586,8 +587,8 @@ CHAPITRE 6
 Conséquences en cas de violation de la loi
 Pénalité
 
-Art. 35 1Les auteurs de violation des dispositions de la présente loi sont
-passibles des peines d'arrêts ou d'amende.
+Art. 3527) 1Les auteurs de violation des dispositions de la présente loi sont
+passibles de l'amende.
 2
 
 Le droit pénal et disciplinaire est réservé.
@@ -606,17 +607,19 @@ acte illicite des pouvoirs publics ou de ses agents, le juge peut statuer en
 
 Le juge peut également ordonner la publication de tout ou partie de son
 jugement, aux frais de l'exploitant.
-
 26)
+27)
 
 8
 
-Teneur selon L du 30 septembre 1991 (RLN XVI 72), avec effet au 1er avril 1992.
+Teneur selon L du 30 septembre 1991 (RLN XVI 72) avec effet au 1er avril 1992.
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 
 150.30
+
 Interdiction
 
-Art. 3727) 1Le Conseil d'Etat peut, avec préavis de l'autorité de
+Art. 3728) 1Le Conseil d'Etat peut, avec préavis de l'autorité de
 surveillance, interdire le traitement de données lorsque l'exploitant ne
 respecte pas les dispositions de la présente loi ou de son règlement
 d'exécution.
@@ -647,8 +650,8 @@ percevoir.
 Registre d'impôt
 
 Art. 39 L'article 117 de la loi sur les contributions directes, du 9 juin
-196428), est modifié comme il suit:
-Art. 11729)
+196429), est modifié comme il suit:
+Art. 11730)
 
 Entrée en vigueur
 
@@ -656,13 +659,13 @@ Art. 40 Le Conseil d'Etat est chargé de pourvoir, s'il y a lieu, après les
 formalités du référendum, à la promulgation de la présente loi et fixe la date
 de son entrée en vigueur.
 
-27)
+28)
 
 RLN III 407; actuellement loi du 21 mars 2000 (RSN 631.0)
 RLN III 407; actuellement loi du 21 mars 2000 (RSN 631.0)
-29)
+30)
 Texte inséré dans ladite loi
-28)
+29)
 
 9
 
