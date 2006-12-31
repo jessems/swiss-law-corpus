@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1949/228_232_233"
 title: "Ordinanza d'esecuzione del 1° marzo 1949 della legge federale concernente la dimora e il domicilio degli stranieri (ODDS)"
 short: "ODDS"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/228_232_233/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1949-228_232_233-20060401-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/228_232_233/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1949-228_232_233-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ il domicilio degli stranieri (ODDS)1
 
 142.201
 
-del 1° marzo 1949 (Stato 28 marzo 2006)
+del 1° marzo 1949 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 25 della legge federale del 26 marzo 19312 concernente la dimora
@@ -114,12 +114,11 @@ l’articolo 6 dell’ordinanza del 21 maggio 20035 sui lavoratori distaccati in
 vengano più volte nella Svizzera per soggiorni inferiori a tre mesi,
 devono in ogni caso notificarsi non appena la durata complessiva dei
 loro soggiorni in un periodo di dodici mesi supera sei mesi.
-8I
+8 I viaggiatori grossisti di cui all’articolo 30 capoverso 2 dell’ordi-
 
-viaggiatori grossisti di cui all’articolo 30 capoverso 2
-dell’ordinanza del 4 settembre 20027 sul commercio ambulante di ditte
-stabilite all’estero, alloggiati esclusivamente in alberghi o pensioni e
-che non sono giunti in Svizzera con l’intenzione di stabilirvisi, sono
+nanza del 4 settembre 20027 sul commercio ambulante di ditte stabilite
+all’estero, alloggiati esclusivamente in alberghi o pensioni e che non
+sono giunti in Svizzera con l’intenzione di stabilirvisi, sono soggetti al
 4
 5
 6
@@ -129,16 +128,16 @@ che non sono giunti in Svizzera con l’intenzione di stabilirvisi, sono
 
 RS 943.1
 RS 823.201
-Nuovo testo giusta il n. 2 dell'all. all'O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU
-2006 965).
+Nuovo testo giusta il n. 2 dell’all. all’O del 9 dic. 2005, in vigore dal 1° apr. 2006
+(RU 2006 965).
 RS 943.11
 
 Dimora e domicilio degli stranieri – OE
 
 142.201
 
-soggetti al termine di notificazione di tre mesi, purché tra la Svizzera e
-il loro paese di attinenza sia stato concluso un trattato di commercio.8
+termine di notificazione di tre mesi, purché tra la Svizzera e il loro
+paese di attinenza sia stato concluso un trattato di commercio.8
 9 Gli
 
 stranieri sprovvisti di documenti di legittimazione nazionali
@@ -187,13 +186,13 @@ invece che il muratore, il carpentiere invece che lo stipettaio (ebani8
 
 12
 
-Nuovo testo giusta il n. 2 dell'all. all'O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU
-2006 965).
+Nuovo testo giusta il n. 2 dell’all. all’O del 9 dic. 2005, in vigore dal 1° apr. 2006
+(RU 2006 965).
 Abrogati dall’art. 57 cpv. 2 dell’O del 6 ott. 1986 che limita l’effettivo degli stranieri, nel
 testo del 6 ott. 1986 (RU 1986 1791).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta
-modificazione è stato tenuto conto in tutto il presente testo.
+modifica è stato tenuto conto in tutto il presente testo.
 Nuovo testo della prima parte del periodo giusta il n. I 31 dell’O del 26 giu. 1996 sulla
 nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore
 dal 1° ago. 1996 (RU 1996 2243).
@@ -566,8 +565,8 @@ Art. 14
 Validità
 territo-riale dei
 permessi.
-Cambiamen
-to di Cantone
+Cambiamento
+di Cantone
 
 1 Lo straniero non può avere contemporaneamente in più Cantoni il
 
@@ -580,7 +579,7 @@ che potrebbero essere prese eccezionalmente in caso di dimora, ma
 18
 19
 
-[RU 63, 145. RU 1949 I 225 art. 3]
+[RU 63 145. RU 1949 I 225 art. 3]
 Abrogato dall’art. 57 cpv. 2 dell’O del 6 ott. 1986 che limita l’effettivo degli stranieri, nel
 testo del 18 ott. 1989 (RS 823.11).
 Abrogato dall’art. 57 cpv. 2 dell’O del 6 ott. 1986 che limita l’effettivo degli stranieri, nel
@@ -696,7 +695,7 @@ di decisione scritta e motivata che preciserà quanto le autorità si attendono 
 antichi rifugiati, a soggiornare durevolmente nella Svizzera conformemente all’articolo 1 del decreto del Consiglio federale del 7 marzo
 194720 che modifica le prescrizioni sulla polizia degli stranieri (decre20
 
-[RU 63 145, RU 1949 I 225 art. 3]
+[RU 63 145. RU 1949 I 225 art. 3]
 
 11
 
@@ -911,13 +910,11 @@ forma
 
 messo (art. 8 cpv. 2 della legge) e di revoca (art. 9 cpv. 2 lett. a e b e
 cpv. 4 della legge) devono essere diffusamente motivate.
-2 I ricorsi devono essere presentati in duplo al Dipartimento federale di
-
-giustizia e polizia.
+2 ...28
 3 Le decisioni delle autorità federali saranno stese nella lingua di cui si
 
 è servita l’autorità cantonale.
-Art. 2128
+Art. 2129
 Art. 22
 Calcolo dei
 termini
@@ -929,14 +926,17 @@ Però, il termine di cui all’articolo 2, della presente ordinanza si calcola
 comprendendovi ogni volta il giorno dell’entrata nella Svizzera.
 2 Se l’ultimo giorno del termine è una domenica o un’altra festa rico-
 
-nosciuta dallo Stato, il termine scade il giorno feriale seguente.29 Questa norma non si applica ai termini assegnati da un’autorità; di essi
+nosciuta dallo Stato, il termine scade il giorno feriale seguente.30 Questa norma non si applica ai termini assegnati da un’autorità; di essi
 s’indicherà, possibilmente, il giorno di scadenza.
-3 Le istanze scritte devono essere consegnate all’autorità o alla posta al
 
-più tardi l’ultimo giorno del termine.
 28
-29
 
+29
+30
+
+Abrogato dal n. II 2 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
 Abrogato dall’art. 16 dell’O del 12 nov. 1980 sull’asilo [RU 1980 1730].
 Vedi nondimeno, nella procedura federale, l’art. 20 cpv. 3 PA (RS 172.021) e, in quella
 cantonale, la LF del 21 giu. 1963 sulla decorrenza dei termini nei giorni di sabato
@@ -948,46 +948,46 @@ cantonale, la LF del 21 giu. 1963 sulla decorrenza dei termini nei giorni di sab
 
 Cittadinanza. Domicilio. Dimora
 
+3 Le istanze scritte devono essere consegnate all’autorità o alla posta al
+
+più tardi l’ultimo giorno del termine.
 Art. 23
 Vigilanza
 
 1 Il
 
 Dipartimento federale di giustizia e polizia vigila l’esecuzione
-della legge e della presente ordinanza.30
+della legge e della presente ordinanza.31
 
 1bis L’Ufficio federale della migrazione emana le necessarie istruzioni
-nonché quelle concernenti i dati statistici che i Cantoni devono fornire.31
+nonché quelle concernenti i dati statistici che i Cantoni devono fornire.32
 2 D’intesa col Dipartimento federale degli affari esteri, il Dipartimento
 
-federale di giustizia e polizia stabilisce32 lo statuto da applicare in
+federale di giustizia e polizia stabilisce33 lo statuto da applicare in
 materia di polizia degli stranieri ai rappresentanti degli Stati esteri, agli
 altri funzionari stranieri che hanno il loro centro d’attività nella Svizzera, nonché ai membri degli organismi internazionali.
 Art. 24
 Disposizioni
 transitorie
 
-1 e 2 ...33
+1 e 2 ...34
 3 Le domande in base all’articolo 1 del decreto del Consiglio federale
 
-del 7 marzo 194734 che modifica le prescrizioni sulla polizia degli
+del 7 marzo 194735 che modifica le prescrizioni sulla polizia degli
 stranieri (decreto abrogato), devono essere rivolte ad una autorità cantonale o federale al più tardi entro il 30 giugno 1949.
 4 Continuano ad essere valevoli e sono considerate come espulsioni
 
 pronunciate conformemente all’articolo 10 della legge riveduta, quelle
-decretate in virtù dell’articolo 10 dell’antica legge35 completato
-dall’articolo 5 del decreto del Consiglio federale del 17 ottobre 193936
-che modifica le prescrizioni sulla polizia degli stranieri e dell’articolo 7 del decreto del Consiglio federale del 7 marzo 194737 che modifica le prescrizioni sulla polizia degli stranieri.
+decretate in virtù dell’articolo 10 dell’antica legge36 completato
+dall’articolo 5 del decreto del Consiglio federale del 17 ottobre 193937
+che modifica le prescrizioni sulla polizia degli stranieri e dell’articolo 7 del decreto del Consiglio federale del 7 marzo 194738 che modifica le prescrizioni sulla polizia degli stranieri.
 5 La presente ordinanza abroga quella d’esecuzione della legge federa-
 
-le del 5 maggio 193338 concernente la dimora e il domicilio degli stranieri, il decreto del Consiglio federale del 17 ottobre 194739 che completa detta ordinanza, il decreto del Consiglio federale del 7 aprile
+le del 5 maggio 193339 concernente la dimora e il domicilio degli stra31
 
-30
-
-31
 32
-
 33
+
 34
 35
 36
@@ -1012,14 +1012,14 @@ testo del 18 ott. 1989 (RS 823.21).
 [RU 55 1122. RU 63 147 art. 11 cpv. 2 lett. a]
 [RU 63 145. RU 1949 I 225 art. 3]
 [RU 49 304, 631 127; CS 1 128 art. 14 cpv. 2 lett. a; RU 63 1127]
-[RU 63 1127]
 
 Dimora e domicilio degli stranieri – OE
 
 142.201
 
-198340 concernente il trattamento dei profughi politici e il decreto del
-Consiglio federale del 20 gennaio 194841 concernente la collaborazione delle autorità di polizia degli stranieri con gli uffici del lavoro.
+nieri, il decreto del Consiglio federale del 17 ottobre 194740 che completa detta ordinanza, il decreto del Consiglio federale del 7 aprile
+198341 concernente il trattamento dei profughi politici e il decreto del
+Consiglio federale del 20 gennaio 194842 concernente la collaborazione delle autorità di polizia degli stranieri con gli uffici del lavoro.
 6 La presente ordinanza entra in vigore il 21 marzo 1949, contempo-
 
 raneamente alla legge riveduta sulla dimora e il domicilio degli stranieri (legge federale dell’8 ottobre 1948 che modifica e completa la
@@ -1027,7 +1027,9 @@ legge federale concernente la dimora e il domicilio degli stranieri).
 
 40
 41
+42
 
+[RU 63 1127]
 [RU 49 180]
 [RU 1948 35]
 
