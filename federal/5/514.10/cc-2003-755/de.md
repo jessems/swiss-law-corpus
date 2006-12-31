@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/755"
 title: "Verordnung vom 5. Dezember 2003 über die persönliche Ausrüstung der Armeeangehörigen (VPAA)"
 short: "VPAA"
 lang: "de"
-version: "2005-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/755/20050401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-755-20050401-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/755/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-755-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ format: "pdf"
 Verordnung
 über die persönliche Ausrüstung der Armeeangehörigen
 (VPAA)
-vom 5. Dezember 2003 (Stand am 22. März 2005)
+vom 5. Dezember 2003 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 110 Absatz 3, 113, 114 Absätze 2 und 3 sowie 150 Absatz 1
-des Militärgesetzes vom 3. Februar 19951 (MG),
+gestützt auf die Artikel 110 Absatz 3, 113, 114 Absatz 3 sowie 150 Absatz 1
+des Militärgesetzes vom 3. Februar 19951 (MG),2
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -65,10 +65,12 @@ Ausrüstung für das Einrücken
 
 und einsatztauglicher Ausrüstung sowie mit privater Leibwäsche und den für den
 Sport und die Körperpflege erforderlichen Gegenständen einrücken.
-
 AS 2003 5137
 1
 SR 510.10
+2
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4791).
 
 1
 
@@ -86,13 +88,12 @@ b.
 
 fehlende oder beschädigte Ausrüstungsgegenstände ersetzen oder instandstellen lassen;
 
-c.
+c.3 nicht mehr passende Uniformstücke ändern oder austauschen lassen.
+3 Die
 
-nicht mehr passende Uniformstücke dem nächstgelegenen Retablierungszeughaus zur Änderung oder zum Austausch vorweisen.
+aufbietenden Stellen können weitere Gegenstände bezeichnen, die in den
+Militärdienst mitzunehmen sind.4
 
-3 Das Heer und die Luftwaffe bezeichnen die Gegenstände, welche in die Rekruten-
-
-schule mitzunehmen sind.
 Art. 3
 
 Anpassung
@@ -101,8 +102,9 @@ Anpassung
 
 tung, Berufsformation oder zu einem anderen Dienstzweig oder in eine andere
 Funktion versetzt, neu eingeteilt oder befördert werden, ist anzupassen.
-2 Die Anpassung wird grundsätzlich durch das Zeughaus im Militärdienst vorgenommen. Gradabzeichen sind sofort auszutauschen.
+2 Die Anpassung wird grundsätzlich durch die Logistikbasis der Armee (LBA) im
 
+Militärdienst vorgenommen.5 Gradabzeichen sind sofort auszutauschen.
 Art. 4
 
 Instandhaltung
@@ -117,23 +119,45 @@ Verschulden der Angehörigen der Armee zurückzuführen sind (Art. 139 MG), wird
 dem Angehörigen der Armee deren Zeitwert in Rechnung gestellt. Davon werden
 Abzüge nach geleisteten Diensttagen gewährt.
 
-3 Angehörige der Armee, die dem Zeughaus Ausrüstungsgegenstände in unsauberem
+3 Angehörige
 
-Zustand zurückgeben, bezahlen die Reinigungskosten.
+der Armee, die Ausrüstungsgegenstände in unsauberem Zustand
+zurückgeben, bezahlen die Reinigungskosten.6
+
 Art. 5
 
 Aufbewahrung
 
 Die Angehörigen der Armee müssen die Ausrüstung in der Regel an ihrem Wohnsitz
 aufbewahren. Vorbehalten bleibt Artikel 6.
+
+3
+4
+5
+6
+
+2
+
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4791).
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4791).
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4791).
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4791).
+
+Persönliche Ausrüstung der Armeeangehörigen – V
+
 Art. 6
+
+514.10
 
 Hinterlegung von Ausrüstungsgegenständen
 
 1 Angehörige der Armee können ihre Ausrüstung oder Teile davon ausnahmsweise
 
-ausserhalb des Wohnsitzes oder gegen Entrichtung einer Gebühr in einem Zeughaus
-hinterlegen:
+ausserhalb des Wohnsitzes oder gegen Entrichtung einer Gebühr bei der LBA hinterlegen:7
 a.
 
 während eines Auslandaufenthaltes;
@@ -148,37 +172,31 @@ bei Wohnsitz im grenznahen Ausland.
 
 2 Die Reise- und Transportkosten sind durch den Angehörigen der Armee zu tragen.
 
-2
-
-Persönliche Ausrüstung der Armeeangehörigen - V
-
-Art. 7
-
-514.10
+Art. 78
 
 Vorsorgliche Abnahme der persönlichen Waffe
 
 1 Bestehen konkrete Anzeichen oder Hinweise, dass ein Angehöriger der Armee sich
 
-selbst oder Dritte mit der Waffe gefährden könnte oder bestehen andere Anzeichen
+selbst oder Dritte mit der Waffe gefährden könnte, oder bestehen andere Anzeichen
 oder Hinweise eines drohenden Missbrauchs der persönlichen Waffe, so kann diese
 durch das zuständige Kreiskommando vorsorglich abgenommen oder durch den
-Angehörigen der Armee oder durch Dritte beim nächstgelegenen Zeughaus hinterlegt werden.
+Angehörigen der Armee oder durch Dritte bei der LBA hinterlegt werden.
 2 Der Führungsstab der Armee entscheidet innert zwölf Monaten, ob die Waffe
 
-durch das Zeughaus definitiv zurückgenommen oder dem Angehörigen der Armee
-wieder ausgehändigt wird.
+definitiv zurückgenommen oder dem Angehörigen der Armee wieder ausgehändigt
+wird.
 Art. 8
 
 Abnahme der Ausrüstung bei Vernachlässigung oder Missbrauch
 
 1 Angehörige der Armee, die ihre Ausrüstung oder Teile davon vernachlässigen oder
 
-missbrauchen, sind durch das Zeughaus dem für den Wohnort der fehlbaren Person
-zuständigen Kreiskommando zu melden.
+missbrauchen, sind durch die LBA dem für den Wohnort der fehlbaren Person
+zuständigen Kreiskommando zu melden.9
 2 Dieses überprüft den Sachverhalt und ordnet gegebenenfalls die Abnahme der
 
-Ausrüstung und deren Hinterlegung im Zeughaus an.
+Ausrüstung und deren Hinterlegung an.10
 3 Wurde
 
 die persönliche Waffe missbraucht, entscheidet der Führungsstab der
@@ -193,6 +211,26 @@ werden im Militärdienst durch den Kommandanten mit
 truppeneigenen Mitteln durchgeführt.
 
 2 Das VBS kann weitere Kontrollen im Dienst vorsehen.
+
+7
+8
+9
+10
+
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4791).
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4791).
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4791).
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4791).
+
+3
+
+514.10
+
+Ausrüstung
 
 3. Abschnitt: Überlassung zu Eigentum
 Art. 10
@@ -212,14 +250,7 @@ Armee über die Überlassung der Ausrüstungsgegenstände zu Eigentum.
 3 Das VBS legt fest, welche weiteren Gegenstände von der Überlassung zu Eigen-
 
 tum ausgenommen werden können.
-
-3
-
-514.10
-
-Ausrüstung
-
-Art. 112
+Art. 1111
 
 Überlassung des Sturmgewehrs
 
@@ -238,11 +269,8 @@ c.
 
 keine medizinischen Dienstuntauglichkeitsgründe vorliegen, die der Überlassung des Sturmgewehrs entgegenstehen. Das VBS bezeichnet die entsprechenden Dienstuntauglichkeitsgründe;
 
-d.
-
-keine Hinderungsgründe nach Artikel 8 Absatz 2 des Waffengesetzes vom
-20. Juni 19973 vorliegen.
-
+d.12 sie schriftlich bestätigen, dass keine Hinderungsgründe nach Artikel 8
+Absatz 2 des Waffengesetzes vom 20. Juni 199713 vorliegen.
 2 Wer die Voraussetzungen nach Absatz 1 erfüllt, erhält das Sturmgewehr, mit dem
 
 er in der Rekrutenschule ausgerüstet wurde, gegen eine Entschädigung zu Eigentum.
@@ -255,10 +283,32 @@ b.
 
 für das Sturmgewehr 90: 100 Franken.
 
-3 Vor der Überlassung wird das Sturmgewehr durch die Logistikbasis der Armee
+3 Vor der Überlassung wird das Sturmgewehr durch die LBA zu einer halbauto-
 
-(LBA) zu einer halbautomatischen Einzelfeuerwaffe abgeändert.
+matischen Einzelfeuerwaffe abgeändert.14
+4 Die Angaben der Angehörigen der Armee können überprüft werden.15
+11
+12
+13
+14
+15
+
+4
+
+Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1413).
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4791).
+SR 514.54
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4791).
+Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4791).
+
+Persönliche Ausrüstung der Armeeangehörigen – V
+
 Art. 12
+
+514.10
 
 Überlassung der Pistole
 
@@ -269,59 +319,21 @@ a.
 
 sie Anrecht auf die Ausrüstung oder auf Teile davon haben (Art. 10);
 
-b.4
+b.16
 
 keine medizinischen Dienstuntauglichkeitsgründe vorliegen, die der Überlassung der Pistole entgegenstehen. Das VBS bezeichnet die entsprechenden
 Dienstuntauglichkeitsgründe;
 
-c.
-
-keine Hinderungsgründe nach Artikel 8 Absatz 2 des Waffengesetzes vom
-20. Juni 19975 vorliegen.
-
+c.17 sie schriftlich bestätigen, dass keine Hinderungsgründe nach Artikel 8
+Absatz 2 des Waffengesetzes vom 20. Juni 199718 vorliegen.
 2 Die
 
 Pistole wird den Angehörigen der Armee gegen eine Entschädigung von
-30 Franken überlassen.6
+30 Franken überlassen.19
 
-2
-3
-4
-5
-6
+3 Die Angaben der Angehörigen der Armee können überprüft werden.20
 
-4
-
-Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1413).
-SR 514.54
-Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1413).
-SR 514.54
-Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1413).
-
-Persönliche Ausrüstung der Armeeangehörigen - V
-
-Art. 13
-
-514.10
-
-Angehörige des Grenzwachtkorps (GWK)
-
-Angehörige des GWK erhalten beim Aussscheiden aus dem GWK wahlweise eine
-Pistole 75 oder ein Stgw 57 ohne Schiessnachweis zu Eigentum, wenn:
-a.
-
-sie nicht wieder in die Armee eingeteilt werden;
-
-b.
-
-keine medizinischen Dienstuntauglichkeitsgründe vorliegen, die der Überlassung der persönlichen Waffen entgegenstehen. Das VBS bezeichnet die
-entsprechenden Dienstuntauglichkeitsgründe;
-
-c.
-
-keine Hinderungsgründe nach Artikel 8 Absatz 2 des Waffengesetzes vom
-20. Juni 19977 vorliegen.
-
+Art. 1321
 Art. 14
 
 Registrierung
@@ -360,15 +372,35 @@ Anwendbares Recht
 Mit der Überlassung der persönlichen Waffe zu Eigentum werden die Bestimmungen der Waffengesetzgebung anwendbar. Die Angehörigen der Armee sind durch
 die LBA darüber zu informieren.
 
+16
+17
+18
+19
+20
+21
+
+Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1413).
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4791).
+SR 514.54
+Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1413).
+Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4791).
+Aufgehoben durch Ziff. I der V vom 8. Nov. 2006, mit Wirkung seit 1. Jan. 2007
+(AS 2006 4791).
+
+5
+
+514.10
+
+Ausrüstung
+
 4. Abschnitt: Schlussbestimmungen
 Art. 16
 
 Vollzug
 
 Das VBS erlässt ergänzende und ausführende Vorschriften, insbesondere über:
-
-7
-
 a.
 
 Umfang und Beschaffenheit sowie Abgabe und Rücknahme der persönlichen Ausrüstung;
@@ -380,14 +412,6 @@ die Reparatur von Ordonnanz-Feuerwaffen und von Militärschuhen;
 c.
 
 die Hinterlegung der Ausrüstung;
-
-SR 514.54
-
-5
-
-514.10
-
-Ausrüstung
 
 d.
 
@@ -402,7 +426,7 @@ Art. 17
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 25. Oktober 19958 über die persönliche Ausrüstung (VPAus)
+Die Verordnung vom 25. Oktober 199522 über die persönliche Ausrüstung (VPAus)
 wird aufgehoben.
 Art. 18
 
@@ -410,7 +434,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-8
+22
 
 6
 
