@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "427.500"
 title: "Gesetz über die Hochschule für Technik und Wirtschaft"
 lang: "de"
-version: "2004-12-08"
-source: "https://www.lexfind.ch/tolv/46877/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46889/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8811"
 format: "pdf"
 ---
@@ -168,13 +168,30 @@ Art.
 
 Angehörige der Hochschule
 1. Personal
+a) Anstellung 4
 
 1 Die Anstellungsverhältnisse richten sich nach der Verordnung über das Arbeitsverhältnis der Mitarbeitenden des
 
-Kantons Graubünden.
+Kantons Graubünden 5 .
 2 Deren Bestimmungen gelten für die Hochschule in gleicher Weise wie für das Bildungszentrum für Gesundheit und
 
 Soziales.
+Art.
+
+12a 6
+
+b) Entzug der Unterrichtsberechtigung
+
+1 Das Departement kann die Unterrichtsberechtigung entziehen und den Entzug im Lehrdiplom vermerken, wenn die
+
+Eignung für die Lehrtätigkeit fehlt. Bei wesentlicher Änderung der Verhältnisse kann das Departement den Entzug
+widerrufen und der betroffenen Person ein Lehrdiplom ohne Vermerk ausstellen.
+2 Das Departement kann den Entzug und die Wiedereinräumung der Unterrichtsberechtigung den innerkantonalen
+
+schulischen Anstellungsbehörden bekannt geben und meldet diese der mit der Führung einer gesamtschweizerischen
+Liste über Lehrpersonen ohne Unterrichtsberechtigung betrauten Stelle.
+3 ... 7
+
 Art.
 
 13
@@ -218,7 +235,6 @@ Kantonsbeitrag, Rückstellungen und Rücklagen
 1 Der Kanton leistet der Hochschule einen Beitrag an das Betriebsdefizit. Er kann den Beitrag im Rahmen eines
 
 Globalbudgets oder in Form von leistungsbezogenen Pauschalen ausrichten.
-
 2 Beiträge für Nicht-Fachhochschul-Leistungen und Investitionsbeiträge richten sich nach den Bestimmungen der
 
 Berufsbildungsgesetzgebung.
@@ -245,27 +261,35 @@ Haftung
 
 Die Haftung der Hochschule richtet sich nach der kantonalen Verantwortlichkeitsgesetzgebung.
 IV.
-
-Rechtspflege
-
 Art.
 
-18
+Rechtspflege
+18 8
 
 Rechtsweg
 
-1 Entscheide der Schulleitung können innert 14 Tagen an den Hochschulrat weitergezogen werden. Dieser entscheidet
+1 Entscheide der Schulleitung können an den Hochschulrat und dessen Entscheide an das Departement weitergezogen
 
-endgültig.
-2 Entscheide betreffend Nichtzulassung zum Studium sowie betreffend Nichtbestehen der Abschlussprüfung können
+werden.
+2 Die Rechtsmittelfrist beträgt:
 
-innert 14 Tagen an das Departement weitergezogen werden. Dieses entscheidet endgültig.
+a)
+
+zehn Tage bei Entscheiden betreffend Nichtzulassung zum Studium sowie betreffend Nichtbestehen der
+Abschlussprüfung;
+
+b)
+
+30 Tage in den übrigen Fällen.
+
+3
+
+9 Bei Beschwerden gemäss Absatz 2 Litera a entscheidet das Departement endgültig.
+
 V.
-
-Schlussbestimmungen
-
 Art.
 
+Schlussbestimmungen
 19
 
 Vollzug
@@ -315,7 +339,7 @@ Art.
 Referendum und In-Kraft-Treten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens dieses Gesetzes.
+2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 10 dieses Gesetzes.
 
 Endnoten
 1
@@ -329,3 +353,39 @@ BR 110.100
 3
 
 Seite 1115
+
+4
+
+Fassung gemäss Art. 1 des Gesetzes über die Anpassung von Erlassen an die Interkantonale Vereinbarung über die
+Anerkennung von Ausbildungsabschlüssen vom 25. April 2006; AGS 2006, KA 2006_1798; am 1. Januar 2007 in Kraft
+getreten.
+
+5
+
+Nunmehr Personalgesetz, BR 170.400, und Anschlussgesetzgebung
+
+6
+
+Einfügung gemäss Art. 1 des Gesetzes über die Anpassung von Erlassen an die Interkantonale Vereinbarung über die
+Anerkennung von Ausbildungsabschlüssen vom 25. April 2006; AGS 2006, KA 2006_1798; am 1. Januar 2007 in Kraft
+getreten.
+
+7
+
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3316, am 1. Januar 2007
+in Kraft getreten.
+
+8
+
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3316, am 1. Januar 2007
+in Kraft getreten.
+
+9
+
+Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3316, am 1. Januar
+2007 in Kraft getreten.
+
+10
+
+Die Referendumsfrist am 23. März 2005 unbenutzt abgelaufen. Mit RB vom 1. November 2005 mit Ausnahme von
+Artikel 20 auf den 1. Januar 2006 in Kraft gesetzt. Artikel 20 tritt am 1. November 2005 in Kraft.
