@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.3.21"
 title: "Ausführungsbeschluss zum Gesetz über den Viehhandel, teilweise abgeändert durch die Gesetze vom 11. März 1921 und 17. November 1923"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/22561/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/22563/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5146"
 format: "pdf"
 ---
@@ -38,9 +38,9 @@ b) celui qui, sans être courtier et qui sans acheter, vendre ou échanger du
 bétail pour son propre compte, fait professionnellement office
 d’indicateur ou d’intermédiaire (rabatteur) ;
 c) le boucher ou le charcutier pour le bétail étranger qu’ils importent.
-2 Les employés et les membres de la famille d’un marchand travaillant
-pour son compte doivent être titulaires d’une patente de courtier.
-
+2 Les employés et les membres de la famille, ainsi que le partenaire
+enregistré, d’un marchand travaillant pour son compte doivent être
+titulaires d’une patente de courtier.
 1
 
 Commerce de bétail – A
@@ -50,11 +50,14 @@ Commerce de bétail – A
 3 N’est pas tenu de prendre la patente, celui qui vend, achète ou échange
 
 du bétail dans les limites des besoins de son exploitation agricole.
+
 4 Les acheteurs et les commissions étrangères délégués en Suisse par des
+
 autorités ou des associations d’éleveurs n’ont pas à se pourvoir d’une
 patente pour acheter des sujets d’élevage. L’achat de tels animaux fait par
 des fédérations d’élevage du pays en vue de l’exportation ne tombe pas
 non plus sous le coup des dispositions du présent arrêté.
+
 Art. 3
 1 Quiconque veut obtenir la patente pour le commerce du bétail doit
 s’adresser à la Direction des institutions, de l’agriculture et des forêts (ciaprès : la Direction) et accompagner sa demande écrite sur formulaire

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.3.21"
 title: "Ausführungsbeschluss zum Gesetz über den Viehhandel, teilweise abgeändert durch die Gesetze vom 11. März 1921 und 17. November 1923"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/22561/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/22563/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5146"
 format: "pdf"
 ---
@@ -37,9 +37,9 @@ a) wer zum Zwecke des Viehhandels Vieh ankauft, verkauft oder tauscht;
 b) der sogenannte Auftreiber, welcher beruflich für Drittpersonen Kaufsoder Verkaufsgelegenheiten aufsucht;
 c) der Metzger und der Schweinemetzger für das Vieh, welches sie aus
 dem Ausland einführen.
-2 Angestellte und Familienmitglieder eines Viehhändlers, welche für
-diesen Viehhandel treiben, müssen ebenfalls im Besitze eines Patentes
-sein.
+2 Angestellte und Familienmitglieder sowie der eingetragene Partner eines
+Viehhändlers, welche für diesen Viehhandel treiben, müssen ebenfalls im
+Besitze eines Patentes sein.
 1
 
 Viehhandel – B
@@ -135,9 +135,13 @@ zieht alle nötigen Erkundigungen ein, bevor sie die Patenttaxe festsetzt.
 3…
 Art. 13
 1 Die Patenterneuerungsgesuche sind jeweils mit dem abgelaufenen Patent
+
 und Kontrollbüchlein vor dem 31. Dezember der Direktion einzusenden.
+
 2 Die nach dem 31. Dezember einlaufenden Erneuerungsgesuche sind einer
+
 Verspätungsbusse von 10 Franken unterworfen.
+
 Art. 14
 …
 Art. 15
