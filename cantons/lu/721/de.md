@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "721"
 title: "Fischereiverordnung"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/60488/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/60489/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11447"
 format: "pdf"
 ---
@@ -125,6 +125,7 @@ für die Sportfischerei. 12
 2
 
 IV. Ausübung der Fischerei
+
 1. Ausweise
 
 §8
@@ -198,13 +199,11 @@ Fr. 90.– / Fr.
 Fr. 40.–
 Fr. 30.–
 
-–
-–
-
-Tagespatent
-
+– Tagespatent
 Jahrespatent für die
 Schleppfischerei/Inhaberkarte
+
+–
 
 Fr. 25.–
 Fr. 150.– / Fr.
@@ -670,7 +669,7 @@ IX. Strafbestimmung
 Übertretungen
 
 Vorsätzliche und fahrlässige Widerhandlungen gegen die §§ 12 Absatz 1, 13 Absatz 1, 14, 15 Absatz 1, 16,
-20, 21 Absatz 2, 23, 24, 25 und 26 dieser Verordnung werden mit Haft oder Busse bestraft.
+20, 21 Absatz 2, 23, 24, 25 und 26 dieser Verordnung werden mit Busse 31a bestraft.
 
 X. Schlussbestimmungen
 § 36
@@ -690,3 +689,95 @@ Luzern, 21. November 1997
 Im Namen des Regierungsrates
 Schultheiss: Brigitte Mürner
 Staatsschreiber: Viktor Baumeler
+
+* G 1997 423
+1 SRL Nr. 720
+2 Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+3 SRL Nr. 720. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+4 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+5 SRL Nrn. 722, 723, 724 und 724a
+6 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+7 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+8 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+9 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+10 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+11 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+12 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+13 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+14 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+15 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+16 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+17 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+18 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+19 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+20 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+21 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+22 SRL Nrn. 722, 723, 724 und 724a
+23 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+24 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+25 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+26 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+27 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+28 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+29 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+30 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+31 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+31a Gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451), wurde der Ausdruck «Haft oder Busse»
+durch «Busse» ersetzt.
+32 G 1980 2 (SRL Nr. 721)
+33 Vom Bund am 22. Januar 1998 genehmigt.
+
+Tabelle der Änderungen der Fischereiverordnung vom 21. November 1997 (G 1997 423)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+23. 3. 04
+
+—
+
+G 2004 202
+
+Ingress, §§ 1–10, 12–14,
+17, 18, 20, 24, 25, 27–30,
+32–34
+§ 1a
+§ 35
+
+geändert
+
+2.
+
+Änderung
+
+12. 12. 06
+
+—
+
+G 2006 451
+
+1
+
+eingefügt
+geändert
