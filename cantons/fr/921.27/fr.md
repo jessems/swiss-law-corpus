@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.27"
 title: "Reglement über die besonderen Entschädigungen für das Personal des Amts für Wald, Wild und Fischerei"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/18264/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/18265/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4269"
 format: "pdf"
 ---
@@ -67,21 +67,24 @@ c) les forestiers et forestières ;
 d) les chef-fe-s d’équipe mandatés pour le transport de personnes et/ou de
 matériel.
 Art. 4
+
 Montant et versement
+
 1 L’indemnité est égale à 1379 francs par année pour les ayants droit de
+
 l’article 3 let. a, b et c et à 80 centimes par kilomètre pour les ayants droit
 de l’article 3 let. d.
 2 L’indemnité est versée comme il suit :
 a) à la fin de l’année et en proportion du temps d’activité déployée pour
 les ayants droit de l’article 3 let. a, b et c ;
 b) à la fin de chaque mois pour les ayants droit de l’article 3 let. d.
-3. Indemnité de subsistance
+3. Indemnité de repas au lieu de travail
 Art. 5
 Ayants droit
 1 Les forestiers et forestières, les forestiers-bûcherons et forestièresbûcheronnes, les travailleurs et travailleuses de forêt ainsi que les apprentis
 forestiers-bûcherons et apprenties forestières-bûcheronnes qui ne peuvent
-pas prendre leur repas de midi à leur domicile en raison du fait qu’ils
-travaillent en montagne ou dans un endroit trop éloigné de leur domicile
+pas prendre leur repas de midi à domicile en raison du fait qu’ils travaillent
+à une distance impliquant un déplacement de plus de vingt minutes
 
 2
 
@@ -89,15 +92,16 @@ Personnel forestier, indemnités spéciales – R
 
 921.27
 
-bénéficient d’une indemnité pour chaque jour nécessitant la prise du repas
-de midi à l’extérieur de leur domicile.
-2 L’ingénieur forestier ou l’ingénieure forestière d’arrondissement
-détermine les ayants droit à l’indemnité.
+(quarante minutes pour l’aller et le retour jusqu’au domicile) bénéficient
+d’une indemnité de repas.
+2 La pause consacrée à la prise du repas ne compte pas comme temps de
+travail.
 Art. 6
 Montant
-1 Le montant de l’indemnité est de 13 fr. 80 par jour. L’ingénieur forestier
-ou l’ingénieure forestière d’arrondissement fixe les montants revenant aux
-ayants droit et vise les décomptes établis à ce sujet.
+1 Le montant de l’indemnité de repas est de 20 francs par jour. L’ingénieur
+forestier ou l’ingénieure forestière d’arrondissement détermine les ayants
+droit sur le préavis du forestier ou de la forestière et vise les décomptes
+établis à ce sujet.
 2 L’indemnité est payée à la fin de chaque mois.
 4. Indemnité pour l’équipement individuel de sécurité
 Art. 7
@@ -145,12 +149,8 @@ Montant et versement
 2 L’indemnité est versée chaque année en décembre, la première fois en
 décembre 1991.
 5a. Indemnité pour l’utilisation de matériel informatique personnel
-Art. 10a
-
-Ayants droit
-
+Art. 10a Ayants droit
 1 Les forestiers et forestières qui utilisent dans le cadre de leurs fonctions
-
 leur matériel informatique personnel pour exercer leur activité (travail de
 bureau) bénéficient d’une indemnité.
 2 L’ingénieur forestier ou l’ingénieure forestière d’arrondissement
@@ -177,9 +177,11 @@ Art. 11
 réel de l’équipement selon la SUVA. Elle est adaptée chaque année par
 rapport au montant figurant dans la brochure «Equipement de protection
 individuel du personnel forestier» éditée annuellement par la SUVA.
-2 Les montants des autres indemnités fixés dans le présent règlement
-correspondent à l’indice des prix à la consommation de novembre 1996. Ils
-sont adaptés conformément à l’article 132 RPers, applicable par analogie.
+2 Le montant de l’indemnité fixé à l’article 6 correspond à l’indice des prix
+à la consommation de novembre 2006. Les montants des autres indemnités
+fixés dans le présent règlement correspondent à l’indice des prix à la
+consommation de novembre 1996. Tous ces montants sont adaptés
+conformément à l’article 132 RPers, applicable par analogie.
 6a. Surveillance de la faune, de la flore, de la chasse et de la pêche
 Art. 11a Gardes-faune
 1 Les gardes-faune qui ne peuvent pas prendre un repas principal à leur
@@ -204,14 +206,13 @@ règlement.
 5 Les gardes-faune qui utilisent leur véhicule privé pour effectuer les
 déplacements nécessaires à l’accomplissement de leur travail touchent une
 indemnité kilométrique calculée selon le barème figurant dans l’annexe 2
-du RPers, augmentée de 10 centimes. Pour les transports lourds (p. ex.
-
 5
 
 Personnel forestier, indemnités spéciales – R
 
 921.27
 
+du RPers, augmentée de 10 centimes. Pour les transports lourds (p. ex.
 appareils de pêche électrique, bacs à poissons) ou lorsque le véhicule tracte
 une remorque, l’indemnité kilométrique est de 80 centimes.
 Art. 11b Gardes auxiliaires
