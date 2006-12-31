@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.010"
 title: "Gesetz über die Unvereinbarkeit von Ämtern im Kanton Graubünden"
 lang: "it"
-version: "2000-03-12"
-source: "https://www.lexfind.ch/tolv/50399/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50401/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9524"
 format: "pdf"
 ---
@@ -23,16 +23,11 @@ Art.
 
 1a 3
 
-Autorità
-a) Governo
-
-Gli uffici pubblici in comuni, circoli e distretti e l'appartenenza al Gran Consiglio sono incompatibili con le funzioni di
-consigliere di Stato. Valgono del resto le norme sull'incompatibilità contenute nella Costituzione cantonale. 4
-25
-
 Art
 
-b) Autorità giudiziarie
+24
+
+Autorità giudiziarie
 
 1 Per tutti i membri dei tribunali cantonali e distrettuali in servizio completo nonché per i presidenti di circolo in servizio
 
@@ -48,27 +43,12 @@ nonché con la carica di presidente di circolo e di suo supplente.
 
 Art.
 
-3
+3 5
 
-Funzionari e impiegati cantonali
-a) Incompatibilità politica
-
-Coloro che hanno con il Cantone o con un suo istituto dotato di personalità giuridica propria un rapporto di servizio
-completo di diritto pubblico o privato non possono far parte contemporaneamente dell'Assemblea Federale, del Gran
-Consiglio, del Governo, del Tribunale cantonale, del Tribunale amministrativo, del Consiglio della Banca cantonale
-grigione, della Commissione dell'educazione e della Commissione d'igiene.
 Art.
 
-4
+4 6
 
-b) Incompatibilità amministrativa
-
-1 Il Gran Consiglio regola mediante ordinanza 6 l'incompatibilità con altri uffici pubblici e con occupazioni accessorie che
-
-prendono molto tempo.
-2 Se a un funzionario o a un impiegato in servizio completo del Cantone viene negato dall'autorità competente il
-
-permesso di accettare un altro ufficio pubblico, egli non deve per questo subire sanzioni di diritto pubblico.
 Art.
 
 5
@@ -84,25 +64,24 @@ M del 9 ott. 1967, 149; PGC 1967, 248; cfr. l'art. 45 Cost., CSC 110.100
 
 2
 
-Introduzione giusta decreto popolare del 12 mar. 2000; M del 23 geb. 1999, 57; PGC 1999/2000, 179 (la lettura), 417 (2a
+Introduzione giusta decreto popolare del 12 mar. 2000; M del 23 feb. 1999, 57; PGC 1999/2000, 179 (la lettura), 417 (2a
 lettura)
 
 3
 
-Numerazione degli articoli giusta decreto popolare del 12 mar. 2000; vedi nota all‘art. 1
+Abrogazione giusta art. 25 n. 1 LCOGA, CSC 170.300; entrata in vigore il 1° gen. 2007
 
 4
 
-Ai sensi dell'art. 25 cpv. 3 Cost., CSC 110.100, i membri del Governo non possono essere membri dell'Assemblea
-Federale
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1
 
 5
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all‘art. 1
+Abrogazione giusta art. 71 n. 3 della legge sul personale, CSC 170.400; entrata in vigore il 1° gen. 2007
 
 6
 
-Cfr. gli art. 17.17c OP, CSC 170.400
+Abrogazione giusta art. 71 n. 3 della legge sul personale, CSC 170.400; entrata in vigore il 1° gen. 2007
 
 7
 

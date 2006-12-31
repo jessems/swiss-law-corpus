@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.010"
 title: "Gesetz über die Unvereinbarkeit von Ämtern im Kanton Graubünden"
 lang: "de"
-version: "2000-03-12"
-source: "https://www.lexfind.ch/tolv/50399/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50401/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9524"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Vom Volke angenommen am 3. März 1968 1
 Art.
 
-12
+1 2
 
 Gleichstellung der Geschlechter
 
@@ -23,16 +23,11 @@ Art.
 
 1a 3
 
-Behörden
-a) Regierung
-
-Gemeinde-, Kreis- und Bezirksämter sowie die Mitgliedschaft im Grossen Rat sind mit dem Amte eines Regierungsrates
-unvereinbar. Im übrigen gelten die Unvereinbarkeitsbestimmungen der Kantonsverfassung. 4
 Art.
 
-25
+2 4
 
-b)Gerichtsbehörden
+Gerichtsbehörden
 
 1 Für die vollamtlichen Mitglieder der kantonalen und der Bezirksgerichte sowie für die vollamtlichen Kreispräsidenten
 
@@ -48,27 +43,12 @@ Kreispräsidenten und seines Stellvertreters unvereinbar.
 
 Art.
 
-3
+3 5
 
-Kantonale Beamte und Angestellte
-a) staatsrechtliche Unvereinbarkeit
-
-Wer zum Kanton oder zu seinen Anstalten mit eigener Rechtspersönlichkeit in einem vollamtlichen öffentlich-rechtlichen
-oder privatrechtlichen Dienstverhältnis steht, kann nicht gleichzeitig Mitglied der Bundesversammlung, des Grossen
-Rates, der Regierung, des Kantonsgerichtes, des Verwaltungsgerichtes, des Bankrates, der Erziehungskommission und
-der Sanitätskommission sein.
 Art.
 
-4
+4 6
 
-b) personalrechtliche Unvereinbarkeit
-
-1 Die Unvereinbarkeit mit anderen Nebenämtern und mit zeitraubenden Nebenbeschäftigungen regelt der Grosse Rat
-
-auf dem Verordnungswege. 6
-2 Ein vollamtlicher Beamter oder Angestellter darf nicht mit öffentlich-rechtlichen Nachteilen belastet werden, wenn ihm
-
-von der Bewilligungsbehörde die Annahme eines öffentlichen Nebenamtes verweigert wird.
 Art.
 
 5
@@ -89,19 +69,19 @@ Einfügung gemäss Volksbeschluss vom 12. März 2000; B vom 23. Februar 1999, 57
 
 3
 
-Artikelnummerierung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1
+Aufgehoben gemäss Art. 25, Ziff. 1 RVOG, BR 170.300; am 1. Januar 2007 in Kraft getreten
 
 4
 
-Gemäss Art. 25 Abs. 3 KV, BR 110.100, dürfen Mitglieder der Regierung nicht der Bundesversammlung angehören
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1
 
 5
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 1
+Aufgehoben gemäss Art. 71, Ziff. 3 Personalgesetz; BR 170.400; am 1. Januar 2007 in Kraft getreten.
 
 6
 
-Vgl. Art. 17–Art. 17 c PV, BR 170.400
+Aufgehoben gemäss Art. 71, Ziff. 3 Personalgesetz; BR 170.400; am 1. Januar 2007 in Kraft getreten.
 
 7
 
