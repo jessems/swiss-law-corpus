@@ -1,28 +1,28 @@
 ---
 jurisdiction: "GE"
 number: "D 3 05.30"
-title: "Arrêté approuvant le nombre des centimes additionnels à percevoir pour l'année 2006 par les communes du canton de Genève à l'exception de la commune de Carouge"
+title: "Arrêté approuvant le nombre des centimes additionnels à percevoir pour l'année 2007 par les communes du canton de Genève à l'exception de la commune de Carouge"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/171288/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/171289/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31022"
 format: "pdf"
 ---
 
-Arrêté approuvant le nombre des centimes
-additionnels à percevoir pour l'année 2006 par les
+Arrêté approuvant le nombre de centimes
+additionnels à percevoir pour l'année 2007 par les
 communes du canton de Genève
 
 D 3 05.30
 
 Tableau historique
-du 18 janvier 2006
-(Entrée en vigueur : 1 er janvier 2006)
+du 17 janvier 2007
+(Entrée en vigueur : 1 er janvier 2007)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
 vu l'article 74 de la loi sur l'administration des communes, du 13 avril 1984,
 arrête :
-Les délibérations des conseils municipaux des communes du canton de Genève indiquées ci-dessous, fixant comme suit le taux des centimes additionnels pour l'année 2006, sont
+Les délibérations des conseils municipaux des communes du canton de Genève indiquées ci-dessous, fixant comme suit le taux des centimes additionnels pour l'année 2007, sont
 approuvées :
 Communes
 
@@ -78,7 +78,7 @@ Chancy
 
 Chêne-Bougeries
 
-34
+34(1)
 
 Chêne-Bourg
 
@@ -86,7 +86,7 @@ Chêne-Bourg
 
 Choulex
 
-46
+44
 
 Collex-Bossy
 
@@ -103,7 +103,7 @@ Confignon
 
 Corsier
 
-36
+35
 
 Dardagny
 
@@ -123,11 +123,11 @@ Gy
 
 Hermance
 
-44
+42
 
 Jussy
 
-46
+44
 
 Laconnex
 
@@ -151,7 +151,7 @@ Onex
 
 Perly-Certoux
 
-43
+43(1)
 
 Plan-les-Ouates
 
@@ -188,7 +188,7 @@ Troinex
 
 Vandœuvres
 
-32
+31
 
 Vernier
 
@@ -210,18 +210,19 @@ Date d'adoption Entrée en vigueur
 
 D 3 05.30
 
-ACE approuvant le nombre des centimes additionnels à percevoir pour l'année 2006 par les
-communes du canton de Genève
+ACE approuvant le nombre de centimes additionnels à percevoir pour l’année 2007 par les communes
+du canton de Genève
 
-18.01.200651
+17.01.200755
 
-01.01.2006
+01.01.2007
 
-08.02.2006
+07.02.2007
 
-01.01.2006
+01.01.2007
 
-Modification et arrêté ultérieur :
-1. Ville de Genève
+Modifications et arrêté ultérieur :
+1. Ville de Genève, Chêne-Bougeries,
+Perly-Certoux
 
 Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
