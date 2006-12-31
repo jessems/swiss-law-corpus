@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/692"
 title: "Ordinanza sulle poste del 26 novembre 2003 (OPO)"
 short: "OPO"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/692/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-692-20060401-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/692/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-692-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle poste
 783.01
 
 (OPO)
-del 26 novembre 2003 (Stato 10 gennaio 2006)
+del 26 novembre 2003 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 3, 4 capoverso 2, 5 capoverso 1, 6 capoversi 1 e 5,
@@ -67,7 +67,7 @@ RU 2003 4753
 1
 RS 783.0
 2
-Nuovo testo giusta il n. I dell'O del 16 nov. 2005, in vigore dal 1° apr. 2006 (RU 2006 3).
+Nuovo testo giusta il n. I dell’O del 16 nov. 2005, in vigore dal 1° apr. 2006 (RU 2006 3).
 
 1
 
@@ -144,8 +144,8 @@ tiene conto delle esigenze della popolazione e dell’economia.
 
 2
 
-Nuovo testo giusta il n. I dell'O del 16 nov. 2005, in vigore dal 1° apr. 2006 (RU 2006 3).
-Nuovo testo giusta il n. I dell'O del 16 nov. 2005, in vigore dal 1° apr. 2006 (RU 2006 3).
+Nuovo testo giusta il n. I dell’O del 16 nov. 2005, in vigore dal 1° apr. 2006 (RU 2006 3).
+Nuovo testo giusta il n. I dell’O del 16 nov. 2005, in vigore dal 1° apr. 2006 (RU 2006 3).
 
 783.01
 
@@ -624,17 +624,12 @@ controllare la correttezza dei dati forniti dai concessionari.
 
 Posta
 
-Art. 36
+Art. 366
 
 Rimedi giuridici
 
-1 Le decisioni del Dipartimento e dell’autorità di regolazione emanate sulla scorta
-
-delle disposizioni contenute nella presente sezione possono essere impugnate presso
-la Commissione di ricorso del Dipartimento.
-2 Alla procedura si applicano le disposizioni in materia di procedura amministrativa
-
-federale.
+Le decisioni del Dipartimento e dell’autorità di regolazione emanate sulla scorta
+delle disposizioni contenute nella presente sezione possono essere impugnate davanti al Tribunale amministrativo federale.
 
 Sezione 8: Segni di valore
 Art. 37
@@ -675,7 +670,13 @@ Per consentire a terzi di aggiornare le rispettive banche dati, la Posta può me
 loro disposizione gli indirizzi dei clienti, a meno che questi ultimi non ne abbiano
 espressamente proibito il trattamento.
 
+6
+
 10
+
+Nuovo testo giusta il n. II 78 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 
 783.01
 
@@ -829,9 +830,9 @@ Art. 45
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 29 ottobre 19976 sulle poste è abrogata.
+L’ordinanza del 29 ottobre 19977 sulle poste è abrogata.
 
-6
+7
 
 12
 
@@ -845,7 +846,7 @@ Art. 46
 
 Modifica del diritto vigente
 
-L’ordinanza del 6 dicembre 19997 sull’organizzazione del Dipartimento federale
+L’ordinanza del 6 dicembre 19998 sull’organizzazione del Dipartimento federale
 dell’ambiente, dei trasporti, dell’energia e delle comunicazioni è modificata come
 segue:
 Art. 13a
@@ -863,9 +864,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-7
+8
 
-RS 172.217.1. La modificazione qui appresso é stata inserita nell’O menzionata.
+RS 172.217.1. La modifica qui appresso é inserita nell’O menzionata.
 
 13
 

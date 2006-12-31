@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/692"
 title: "Postverordnung vom 26. November 2003 (VPG)"
 short: "VPG"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/692/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-692-20060401-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/692/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-692-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Postverordnung
 783.01
 
 (VPG)
-vom 26. November 2003 (Stand am 10. Januar 2006)
+vom 26. November 2003 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 3, 4 Absatz 2, 5 Absatz 1, 6 Absätze 1 und 5,
@@ -41,9 +41,8 @@ Post in Konkurrenz mit anderen Anbieterinnen erbringt und zu deren Erbringung di
 
 d.
 
-Poststellen: Publikumseinrichtungen, in denen Dienstleistungen der Post
-angeboten werden; als Poststellen gelten sowohl die von der Post als auch
-die von Dritten betriebenen Einrichtungen;
+Poststellen: Publikumseinrichtungen, in denen Dienstleistungen der Post angeboten werden; als Poststellen gelten sowohl die von der Post als auch die
+von Dritten betriebenen Einrichtungen;
 
 e.
 
@@ -66,8 +65,7 @@ Gewichts- und Formatstufe bezahlt wird;
 i.
 
 Paketpost-Schnellsendungen: Pakete, für deren Beförderung das Zweifache
-des Grundpreises der Post für die Beförderung eines Paketes der ersten
-Gewichtsstufe bezahlt wird;
+des Grundpreises der Post für die Beförderung eines Paketes der ersten Gewichtsstufe bezahlt wird;
 
 AS 2003 4753
 1
@@ -492,8 +490,7 @@ die Deklaration der Einhaltung des anwendbaren Rechts, der Konzessionsbestimmung
 
 b.
 
-den gemäss
-Umsatz;
+den gemäss Konzessionsumfang erzielten mehrwertsteuerpflichtigen Umsatz;
 
 c.
 
@@ -514,12 +511,6 @@ die Liste der Angebote;
 g.
 
 die Grundsätze der Preisgestaltung und die Standardpreise der Angebote.
-
-Konzessionsumfang
-
-erzielten
-
-mehrwertsteuerpflichtigen
 
 3 Sie erstellen nach den Vorschriften der Regulationsbehörde jährlich weitere statis-
 
@@ -637,16 +628,13 @@ Externes Kontrollsystem
 
 Die Regulationsbehörde kann ein externes Kontrollsystem vorsehen, um die von den
 Konzessionärinnen gelieferten Daten auf ihre Richtigkeit zu überprüfen.
-Art. 36
+Art. 366
 
 Rechtsschutz
 
-1 Verfügungen des Departements und der Regulationsbehörde, die gestützt auf die
-
-Bestimmungen dieses Abschnitts erlassen werden, können bei der Rekurskommission des Departements angefochten werden.
-2 Für
-
-das Verfahren sind die Bestimmungen über die Bundesverwaltungsrechtspflege anwendbar.
+Gegen Verfügungen des Departements und der Regulationsbehörde, die gestützt auf
+die Bestimmungen dieses Abschnitts erlassen werden, kann Beschwerde an das
+Bundesverwaltungsgericht geführt werden.
 
 8. Abschnitt: Wertzeichen
 Art. 37
@@ -662,6 +650,8 @@ Vorzugspreise für die Beförderung von Zeitungen und Zeitschriften
 Art. 38
 Der Vorzugspreis nach Artikel 15 PG wird für die Beförderung von Zeitungen und
 Zeitschriften gewährt, die:
+
+6
 
 10
 
@@ -684,6 +674,9 @@ nicht überwiegend Geschäfts- und Reklamezwecken dienen;
 e.
 
 in jeder Ausgabe einen redaktionellen Anteil von wenigstens 15 Prozent aufweisen.
+
+Fassung gemäss Ziff. II 78 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
 
 783.01
 
@@ -719,8 +712,7 @@ Dienstleistungen des Universaldienstes und des Zugangs zu diesem sicher;
 
 b.
 
-stellt sie die unabhängige Prüfung der Einhaltung der Grundsätze der Kosten- und Leistungsrechnung sowie des Quersubventionierungsverbotes
-sicher;
+stellt sie die unabhängige Prüfung der Einhaltung der Grundsätze der Kosten- und Leistungsrechnung sowie des Quersubventionierungsverbotes sicher;
 
 c.
 
@@ -788,9 +780,7 @@ nicht reservierten Dienste und der Wettbewerbsdienste;
 
 h.
 
-Kosten und Erlöse, getrennt nach den in der Liste nach Buchstabe g
-umschriebenen Diensten und Bereichen, sowie die dabei angewendeten
-Transferpreise und Umlagen;
+Kosten und Erlöse, getrennt nach den in der Liste nach Buchstabe g umschriebenen Diensten und Bereichen, sowie die dabei angewendeten Transferpreise und Umlagen;
 
 i.
 
@@ -799,8 +789,7 @@ und der Kundenzufriedenheit;
 
 j.
 
-die Absichten zur Weiterentwicklung des Universaldienstes und des
-Zugangs zu diesem;
+die Absichten zur Weiterentwicklung des Universaldienstes und des Zugangs zu diesem;
 
 k.
 
@@ -842,12 +831,12 @@ Art. 45
 
 Aufhebung bisherigen Rechts
 
-Die Postverordnung vom 29. Oktober 19976 wird aufgehoben.
+Die Postverordnung vom 29. Oktober 19977 wird aufgehoben.
 Art. 46
 
 Änderung bisherigen Rechts
 
-Die Organisationsverordnung vom 6. Dezember 19997 für das Eidgenössische
+Die Organisationsverordnung vom 6. Dezember 19998 für das Eidgenössische
 Departement für Umwelt, Verkehr, Energie und Kommunikation wird wie folgt
 geändert:
 Art. 13a
@@ -865,8 +854,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-6
 7
+8
 
 [AS 1997 2461, 2000 1662]
 SR 172.217.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
