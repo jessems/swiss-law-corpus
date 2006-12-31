@@ -1,244 +1,214 @@
 ---
 jurisdiction: "SZ"
 number: "614.111"
-title: "Weisungen über die Gesundheitspflege an den Volksschulen"
+title: "Weisungen über die Gesundheitspflege"
 lang: "de"
-version: "1991-10-30"
-source: "https://www.lexfind.ch/tolv/84717/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/84724/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17177"
 format: "pdf"
 ---
 
 614.111
-Weisungen über die Gesundheitspflege an den Volksschulen
+Weisungen über die Gesundheitspflege
 
 1
 
-(Vom 2. Februar 1984)
+(Vom 23. November 2006)
 
 Der Erziehungsrat des Kantons Schwyz,
-gestützt auf § 10 des Volksschul-Statuts vom 18. Februar 1974,
-nehmen mit dem Departement des Innern,
-
-2
-
-im Einver-
+gestützt auf § 55 Abs. 2 des Volksschulgesetzes vom 19. Oktober 2005, 2
 
 beschliesst:
-I. Organisation
+
+I. Schulärztlicher Dienst
 §1
 
-Zweck und Geltungsbereich
+Bezeichnung und Unterstellung
 
+Der Schulrat bezeichnet für seine Schulen eine Ärztin bzw. einen Arzt oder
+mehrere Ärztinnen bzw. Ärzte mit Berufsausübungsbewilligung im Kanton
+Schwyz als Schulärztinnen bzw. Schulärzte.
+2
+Die Schulärztin oder der Schularzt ist für die Amtstätigkeit administrativ dem
+zuständigen Schulrat und fachlich dem Kantonsärztlichen Dienst unterstellt.
 1
 
-Die Schulgesundheitspflege befasst sich mit allen Fragen des schulärztlichen
-und des schulzahnärztlichen Dienstes.
-2
-Diese Weisungen gelten für alle Arten der Volksschule. Vorbehalten bleiben
-besondere Weisungen für die Spezialdienste.
 §2
 
-Unterstellung
+Aufgaben und Pflichten
 
-Die Schulgesundheitspflege untersteht administrativ dem Erziehungsdepartement und fachlich dem Departement des Innern.
+Die Schulärztin oder der Schularzt erfüllen folgende Aufgaben:
+a) Beratung von Schulbehörden und Lehrpersonen in allen schulärztlichen
+Fragen;
+b) Überwachung des Gesundheitszustandes der Schulkinder durch periodische
+Untersuchungen in Zusammenarbeit mit dem Schulgesundheitsdienst;
+c) Orientierung der Erziehungsberechtigten bei Feststellung eines krankhaften
+Befundes mit dem Hinweis, eine Ärztin oder einen Arzt freier Wahl aufzusuchen;
+d) Durchführung der notwendigen Impfungen nach Anweisung des Kantonsärztlichen Dienstes;
+e) bei Bedarf Überwachung und Kontrolle des Gesundheitszustandes der Lehrpersonen und des Schulpersonals sowie Treffen der notwendigen Anordnungen nach Weisung des Kantonsärztlichen Dienstes.
+2
+Im Einzelnen werden die Aufgaben und Pflichten der Schulärztin oder des
+Schularztes durch ein Reglement des Kantonsärztlichen Dienstes festgelegt.
+1
+
 §3
 
-Schulgesundheitsschwester
+Schüleruntersuchungen
 
-1
-
-Für die Schulgesundheitspflege wird eine Gesundheitsschwester eingesetzt.
-Aufgaben und Pflichten der Gesundheitsschwester werden vom Kantonsarzt
-mit Genehmigung der zuständigen Departemente in einem Pflichtenheft näher
-umschrieben.
-
+Die Schüleruntersuchungen werden nach den Vorgaben des Kantonsärztlichen
+Dienstes durchgeführt.
 2
-
-II. Schulärztlicher Dienst
-§4
-
-Bezeichnung und Unterstellung des Schularztes
-
+Die schulärztlichen Befunde werden angemessen dokumentiert. Diese Dokumentationen und weitere verwendete Formulare sind amtliche Dokumente. Sie
+dienen nur schulärztlichen Zwecken. Ihr Inhalt untersteht dem Amts- und Berufsgeheimnis.
 1
 
-Der Schulträger bezeichnet für seine Schulorte auf Antrag des Schulrates einen
-oder mehrere Ärzte mit BerufsausübungsbewiIIigung im Kanton Schwyz als
-Schulärzte.
-2
-Der Schularzt ist für seine Amtstätigkeit administrativ dem zuständigen Schulrat und fachlich dem Kantonsarzt unterstellt.
-§5
-
-Aufgaben und Pflichten des Schularztes
-
-1
-
-Er ist Berater von Schulbehörde und Lehrerschaft in allen schulärztlichen
-Fragen. Er wirkt bei der Einschulung und bei der Zuweisung von Schülern in die
-Hilfs- und Sonderschulen mit.
-
-SRSZ 31.1.2000
+SRSZ 1.1.2015
 
 1
 
 614.111
-2
-
-Er überwacht in Zusammenarbeit mit der Gesundheitsschwester den Gesundheitszustand der Schüler durch periodische Untersuchungen.
-3
-Bei Feststellung eines krankhaften Befundes orientiert er die Inhaber der
-eIterlichen Gewalt mit dem Vorschlag, den Arzt ihrer freien Wahl aufzusuchen.
-4
-Er führt nach Anweisungen des Kantonsarztes oder des Bezirksarztes die notwendigen Impfungen durch.
-5
-Er überwacht und kontrolliert periodisch den Gesundheitszustand der Lehrerschaft und des Schulpersonals und trifft die notwendigen Anordnungen gemäss
-den Weisungen des Kantonsarztes.
-6
-Im einzelnen werden die Aufgaben und Pflichten des Schularztes durch ein
-Reglement des Kantonsarztes, welches von den zuständigen Departementen zu
-genehmigen ist, festgelegt.
-§6
-
-Schüleruntersuchungen
-
-1
-
-Die schulärztlichen Befunde werden in einer einheitlichen Schülerkarte eingetragen.
-2
-Der Schulrat gewährleistet die zentrale und sichere Aufbewahrung der Schülerkarten bis mindestens fünf Jahre nach Schulabschluss; darnach sind sie zu
-vernichten. Bei Schulortswechsel ist die ärztliche Schülerkarte zusammen mit
-dem Schulzeugnis in verschlossenem Umschlag dem Schulrat des neuen Schulortes zuzustellen.
-3
-Die ärztliche Schülerkarte und weitere im Rahmen des schulärztlichen Dienstes verwendete Formulare sind amtliche Dokumente; sie dienen nur schulärztlichen Zwecken. Ihr Inhalt untersteht dem Amts- und Berufsgeheimnis.
-§7
+§4
 
 Entschädigung
 
 Die Entschädigung für die schulärztliche Tätigkeit regelt der Regierungsrat.
-III. Schulzahnärztlicher Dienst
-§8
+
+II. Schulzahnärztlicher Dienst
+§5
 
 Zahnärztliche Untersuchung
 
+Zu Beginn des Schuljahres erhalten alle Schülerinnen und Schüler der öffentlichen Volksschule einen Gutschein, der zu einer kostenlosen zahnärztlichen
+Untersuchung (exklusive Röntgen) mit Behandlungskosten-Voranschlag während
+des Schuljahres berechtigt.
+2
+Die Erziehungsberechtigten sind in der Wahl der Zahnärztin oder des Zahnarztes frei.
+3
+Die zahnärztliche Untersuchung findet in der Praxis der Zahnärztin oder des
+Zahnarztes statt.
+4
+Für Schulorte ohne Zahnarztpraxis kann der Schulrat eine Zahnärztin oder
+einen Zahnarzt aus der Umgebung zur Durchführung von Reihenuntersuchungen
+der Schulklassen bestimmen.
 1
 
-Zu Beginn eines neuen Schuljahres erhalten alle Schüler der Volksschule einen
-Gutschein, der zu einer kostenlosen zahnärztlichen Untersuchung (exklusive
-Röntgen) mit Behandlungskosten-Voranschlag während dieses Schuljahres berechtigt.
+§6
+
+Aufgaben der Zahnärztin bzw. des Zahnarztes
+
+Die Zahnärztin oder der Zahnarzt nehmen für den Gutschein eine vollständige
+zahnärztliche Untersuchung vor und erstellen einen schriftlichen Kostenvoranschlag nach dem Schulzahnpflegetarif der Schweizerischen Zahnärztegesellschaft.
+§7
+
+Beratung
+
+Der Schulrat kann für die Schulen eine Zahnärztin oder einen Zahnarzt für
+beratende Funktionen im Bereich schulzahnärztliche Prophylaxe und Aufklärung
+bestimmen. Je nach Bedarf berät die Ärztin oder der Arzt den Schulrat, die
+Prophylaxe-Helferinnen, die Lehrerschaft und die Erziehungsberechtigten.
 2
-Die Eltern sind in der Wahl des Zahnarztes frei.
-3
-Die zahnärztliche Untersuchung findet in der Praxis des Zahnarztes statt.
-4
-Für Schulorte ohne freipraktizierenden Zahnarzt kann der zuständige Schulrat
-einen Zahnarzt aus einer Nachbargemeinde zur Durchführung von Reihenuntersuchungen der Schulklassen bestimmen.
-§9
+Die beratende Zahnärztin, der beratende Zahnarzt sind für diese Amtstätigkeit
+administrativ dem zuständigen Schulrat und fachlich dem Kantonszahnärztlichen Dienst unterstellt.
+1
 
-Aufgaben der Zahnärzte
+§8
 
-Die Zahnärzte nehmen für den Gutschein eine vollständige zahnärztliche Untersuchung vor und erstellen einen schriftlichen Kostenvoranschlag nach dem
-Schulzahnpflegetarif der Schweizerischen Zahnärztegesellschaft.
+Prophylaxe-Helferinnen
+
+Der Schulrat kann für die Schulen eine oder mehrere Prophylaxe-Helferinnen
+bezeichnen.
+2
+Die Prophylaxe-Helferinnen sind für ihre Tätigkeit administrativ dem Departement des Innern und fachlich dem Kantonszahnärztlichen Dienst oder der beratenden Zahnärztin bzw. dem beratenden Zahnarzt gemäss § 7 unterstellt.
+1
+
 2
 
 614.111
-§ 10
-
-Beratender Zahnarzt
-
-1
-
-Der Schulträger kann für seine Schulorte einen Zahnarzt für beratende Funktionen im Bereich der schulzahnärztlichen Prophylaxe und Aufklärung bestimmen. Je nach Bedarf berät dieser dabei den Schulrat, die ProphylaxeHelferinnen, die Lehrerschaft und die Eltern.
-2
-Der beratende Zahnarzt ist für diese Amtstätigkeiten administrativ dem zuständigen Schulrat und fachlich dem Kantonszahnarzt unterstellt.
-§ 11
-
-Bezeichnung. Aufgaben und Unterstellung der ProphylaxeHelferinnen
-
-1
-
-Der Schulrat kann für seine Schulorte eine oder mehrere geeignete ProphylaxeHelferinnen bezeichnen.
-2
-Die Prophylaxe-Helferinnen sind für ihre Tätigkeit administrativ dem Departement des Innern und fachlich dem Kantonszahnarzt oder dem beratenden Zahnarzt gemäss § 10 unterstellt.
-§ 12
+§9
 
 Entschädigung
 
-Die Entschädigung für die Untersuchungen durch die Zahnärzte und die Prophylaxe-Helferinnen regelt der Regierungsrat.
+Die Entschädigung für die Untersuchungen durch die Zahnärztinnen und Zahnärzte sowie die Prophylaxe-Helferinnen regelt der Regierungsrat.
+§ 10
 
-IV. Allgemeine Bestimmungen und Finanzierung
-§ 13
+Private Volksschulen
+
+Schülerinnen und Schüler, die eine private Volksschule besuchen, erhalten den
+Gutschein für die zahnärztliche Untersuchung, sofern sie Wohnsitz oder Aufenthalt im Kanton Schwyz haben und schulpflichtig sind.
+III. Allgemeine Bestimmungen und Finanzierung
+§ 11
 
 Anordnung einer Behandlung
 
-Die Anordnung einer Behandlung ist Sache des gesetzlichen Vertreters des
-Kindes.
-§ 14
+Die Anordnung einer Behandlung eines Kindes ist Sache der Erziehungsberechtigten.
+§ 12
 
 Berichterstattung
 
-Die Schulärzte erstatten dem zuständigen Schulrat jährlich einen Kurzbericht
-mit Kopie an den Kantonsarzt. Der Kantonsarzt und der Kantonszahnarzt unterbreiten dem Erziehungsdepartement und dem Departement des Innern einen
-Jahresbericht.
-§ 15
+Die Schulärztinnen und Schulärzte erstatten dem zuständigen Schulrat und
+dem Kantonsärztlichen Dienst jährlich einen Kurzbericht.
+2
+Der Kantonsärztliche und der Kantonszahnärztliche Dienst unterbreiten dem
+Departement des Innern und dem Erziehungsdepartement einen Jahresbericht.
+1
+
+§ 13
 
 Finanzierung
 a) Schulärztlicher Dienst
 
+Der Schulträger entschädigt die Schulärztinnen und Schulärzte.
+Die Kosten der Impfstoffe nach § 2 Abs. 1 Bst. d, Testmaterialien und Hilfsmittel übernimmt der Kanton. Bezugsstelle ist das Departement des Innern, das
+auch Abrechnungsstelle gegenüber Lieferanten und dem Bundesamt für Gesundheitsweisen ist.
 1
-
-Der Schulträger entschädigt die Schulärzte.
-Die Kosten der Impfstoffe nach § 5 Abs. 4 dieser Weisung, Testmaterialien und
-Hilfsmittel übernimmt der Kanton. Bezugsstelle ist das Departement des Innern,
-das auch Abrechnungsstelle gegenüber den Lieferanten und dem Bundesamt für
-Gesundheitswesen ist.
 2
 
-SRSZ 31.1.2000
-
-3
-
-614.111
-§ 16
-
-3
+§ 14
 
 b) Schulzahnärztlicher Dienst
 
-1
-
-Die Entschädigung der Zahnärzte und der Prophylaxe-Helferinnen übernimmt
-der Schulträger. Werden Schulzahnpflege-Gutscheine bei ausserkantonalen
-Zahnärzten eingelöst, so sind auch diese tarifentsprechend zu entschädigen.
+Die Entschädigung der Zahnärztinnen und Zahnärzte sowie der ProphylaxeHelferinnen übernimmt der Schulträger. Werden Schulzahnpflege-Gutscheine
+bei ausserkantonalen Zahnärztinnen oder Zahnärzten eingelöst, so sind auch
+diese tarifentsprechend zu entschädigen.
 2
 Auslieferungsstelle für Fluorgelée und zugleich kantonale Abrechnungsstelle
 für die Schulträger ist das Departement des Innern.
-§ 17
+1
+
+§ 15
 
 Drucksachen
 
 Die Drucksachen für den schulärztlichen und schulzahnärztlichen Dienst stellt
 der Kanton den Schulträgern unentgeltlich zur Verfügung.
-§ 18
+SRSZ 1.1.2015
 
-Inkraftsetzung
-
-1
-
-Diese Weisungen treten am 15. April 1984 in Kraft. Sie werden im Amtsblatt
-veröffentlicht und in die Gesetzsammlung aufgenommen.
-2
-Die Weisungen über die Schulgesundheitspflege an den Volksschulen vom 18.
-4
-Februar 1976 werden aufgehoben.
-
-1
-
-GS 17-483, mit Änderung vom 30. Oktober 1991 (GS 18-140).
-SRSZ 611.211.
 3
-Abs. 3 am 30. Oktober 1991 aufgehoben.
+
+614.111
+IV. Schlussbestimmung
+§ 16
+
+Inkrafttreten
+
+Diese Weisungen treten auf 1. Januar 2007 in Kraft. 3
+Mit ihrem Inkrafttreten werden die Weisungen über die Gesundheitspflege an
+den Volksschulen vom 2. Februar 1984 4 aufgehoben.
+3
+Die Weisungen werden im Amtsblatt veröffentlicht und in die Gesetzsammlung
+aufgenommen.
+1
+2
+
+1
+
+GS 21-101.
+SRSZ 611.210.
+3
+Abl 2006 2127.
 4
-GS 16-757.
+GS 17-483.
 2
 
 4
