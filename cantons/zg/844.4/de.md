@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "844.4"
 title: "Gesetz über die Kinderzulagen"
 lang: "de"
-version: "2004-10-01"
-source: "https://www.lexfind.ch/tolv/114240/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/114243/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21040"
 format: "pdf"
 ---
@@ -33,7 +33,6 @@ Wohn- und Geschäftssitz im Kanton Zug.
 Ausnahmen von der Unterstellung
 Nicht unter das Gesetz fallen:
 a) die eidgenössischen Verwaltungen, Betriebe und Anstalten;
-b) die Arbeitgeber mit Bezug auf den mitarbeitenden Ehegatten;
 1)
 2)
 
@@ -41,11 +40,13 @@ GS 22, 353
 BGS 111.1
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 844.4
+b) die Arbeitgeber mit Bezug auf den mitarbeitenden Ehegatten oder die mitarbeitende eingetragene Partnerin oder den mitarbeitenden eingetragenen
+Partner1);
 c) die landwirtschaftlichen Arbeitgeber im Sinne des Bundesgesetzes über
-die Familienzulagen in der Landwirtschaft1).
+die Familienzulagen in der Landwirtschaft2).
 §4
 Befreiung von der Unterstellung
 1
@@ -58,7 +59,6 @@ Die Ausnahmebewilligung ist zu widerrufen, wenn die Bedingungen gemäss Abs. 1 n
 3
 Mit dem Beitritt zu einer anerkannten privaten oder zur kantonalen Familienausgleichskasse erlischt die erteilte Ausnahmebewilligung; sie kann
 später nicht mehr erneuert werden.
-
 2. Abschnitt
 Bezugsberechtigung und Leistungen
 §5
@@ -70,13 +70,15 @@ unterstellt sind, haben Anspruch auf Kinderzulagen für jeden vollen Arbeitsmona
 Teilzeitbeschäftigte Arbeitnehmer haben Anspruch auf eine der Arbeitszeit entsprechende Teilzulage. Der Regierungsrat kann eine abweichende
 Regelung vorsehen, wenn bei Anspruchskonkurrenz für das gleiche Kind
 mehrere Teilansprüche oder ein voller und ein Teilanspruch geltend gemacht
-werden können; ebenso kann er bei Alleinerziehenden von der Regel abweichen.1)
+werden können; ebenso kann er bei Alleinerziehenden von der Regel abweichen.2)
 3
-Bei Teilarbeitslosigkeit (Kurzarbeit) besteht Anspruch auf die volle Kinderzulage.1)
+Bei Teilarbeitslosigkeit (Kurzarbeit) besteht Anspruch auf die volle Kinderzulage.2)
 1)
+2)
 
 2
 
+Fassung gemäss Ziff. XV. PartG vom 29. März 2007 (GS 29, 203); in Kraft am 1. Jan. 2007.
 Fassung gemäss Änderung vom 1. Sept. 1988 (GS 23, 177).
 
 844.4
@@ -84,26 +86,28 @@ Fassung gemäss Änderung vom 1. Sept. 1988 (GS 23, 177).
 Selbstständigerwerbende des Kleingewerbes
 1
 Hauptberuflich Selbstständigerwerbende aus nichtlandwirtschaftlichen
-Berufen (im Folgenden «Gewerbetreibende» genannt) mit Wohn- und Geschäftssitz im Kanton Zug haben Anspruch auf Kinderzulagen, wenn ihr gesamtes reines Einkommen unter Einschluss aller Einkünfte der Ehefrau
-34 000 Franken im Jahr nicht übersteigt.
+Berufen (im Folgenden «Gewerbetreibende» genannt) mit Wohn- und Geschäftssitz im Kanton Zug haben Anspruch auf Kinderzulagen, wenn ihr gesamtes reines Einkommen unter Einschluss aller Einkünfte der Ehefrau oder
+der eingetragenen Partnerin oder des eingetragenen Partners1) 34 000 Franken
+im Jahr nicht übersteigt.
 2
 Diese Einkommensgrenze erhöht sich um 2500 Franken pro Jahr für jedes zulageberechtigte Kind.
 3
 Als hauptberuflich selbstständigerwerbend gilt, wer im Verlaufe des Jahres vorwiegend auf eigene Rechnung arbeitet und aus dem Ertrag dieser
 selbstständigen Erwerbstätigkeit in überwiegendem Mass für den Lebensunterhalt für sich und seine Familie aufkommt. Nähere Vorschriften über die
 Bewertung und Ermittlung des Einkommens werden in der Vollziehungsverordnung erlassen.
-§ 71)
+§ 72)
 Zulageberechtigte Kinder
 1
 Zulageberechtigt sind Kinder verheirateter und unverheirateter Eltern
 sowie Pflegekinder.
 2
-Zulageberechtigt sind ausserdem die Kinder des Ehegatten, sofern sie
-sich in der Obhut derjenigen Person befinden, welche die Zulagen beantragt.2)
+Zulageberechtigt sind ausserdem die Kinder des Ehegatten sowie der
+eingetragenen Partnerin oder des eingetragenen Partners1), sofern sie sich in
+der Obhut derjenigen Person befinden, welche die Zulagen beantragt.3)
 3
 Der Regierungsrat kann einschränkende Vorschriften für im Ausland
 wohnende Kinder erlassen.
-§ 83)
+§ 84)
 Anspruchskonkurrenz
 1
 Für dasselbe Kind darf nur eine Kinderzulage ausgerichtet werden.
@@ -113,27 +117,30 @@ gleiche Kind geltend machen, so steht er der Reihe nach zu:
 a) der Person, unter deren Obhut das Kind steht;
 b) dem Inhaber der elterlichen Sorge;
 c) der Person, die in überwiegendem Mass für den Unterhalt des Kindes aufkommt.
-3
-Sind die Arbeitgeber der Personen, welche einen Anspruch für das Kind
-geltend machen können, nicht alle diesem Gesetz unterstellt, so bestimmt sich
-der Anspruch wie folgt:
+Fassung gemäss Ziff. XV. PartG vom 29. März 2007 (GS 29, 203); in Kraft am 1. Jan. 2007.
 Fassung gernäss Änderung vom 1. Sept. 1988 (GS 23, 177).
-Fassung gemäss Änderung vom 30. Jan. 2003 (GS 27, 697); in Kraft am 1. April 2003.
 3)
+Fassung gemäss Änderung vom 30. Jan. 2003 (GS 27, 697); in Kraft am 1. April 2003.
+4)
 Fassung gemäss Änderung vom 1. Juli 2004 (GS 28, 179); in Kraft am 1. Okt. 2004.
 1)
 2)
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 844.4
+3
+Sind die Arbeitgeber der Personen, welche einen Anspruch für das Kind
+geltend machen können, nicht alle diesem Gesetz unterstellt, so bestimmt sich
+der Anspruch wie folgt:
 a) Hat das zulageberechtigte Kind Wohnsitz im Kanton Zug, so richtet die
 Familienausgleichskasse Zug die Zulagen nach diesem Gesetz aus.
 b) Kann in einem anderen Kanton, in welchem das zulageberechtigte Kind
 Wohnsitz hat, ein Anspruch geltend gemacht werden, so richtet die Familienausgleichskasse Zug die Differenz zwischen jener Zulage und der Zulage nach § 10 dieses Gesetzes aus, höchstens jedoch den Betrag, der nach
 diesem Gesetz geschuldet ist.
 c) In den übrigen Fällen gelten die Abs. 2 und Abs. 3 Bst. b sinngemäss.
+
 §9
 Verhältnis zum zivilrechtlichen Unterhaltsbeitrag
 Arbeitnehmer und Selbstständigerwerbende, die gerichtlich oder vertraglich festgelegte Unterhaltsbeiträge leisten müssen, haben diese Unterhaltsbeiträge durch die allfällige Kinderzulage zu ergänzen, sofern nichts anderes
@@ -157,7 +164,6 @@ sind die Kinderzulagen auch nach Erlöschen des Lohnanspruches noch
 für den laufenden und den folgenden Kalendermonat voll auszurichten.
 b) mit der Aufnahme oder der Aufgabe der hauptberuflichen selbstständigen
 Erwerbstätigkeit.
-
 1)
 
 4
@@ -205,7 +211,7 @@ Fassung gemäss Änderung vom 29. Aug. 2002 (GS 27, 607); in Kraft am 21. Dez. 2
 2)
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 844.4
 § 17
@@ -232,8 +238,7 @@ werden rein umlagemässig finanziert durch:
 a) jährliche Beiträge der Bezüger von ihrem reinen Einkommen aus selbstständiger Erwerbstätigkeit, höchstens aber von einem Einkommensbetrag
 von Fr. 34 000.– pro Jahr. Als Beitragsansatz gilt derjenige der kantonalen
 Familienausgleichskasse für die ihr angeschlossenen Arbeitgeber. Die
-Beitragspflicht besteht auch für die Zeit nach Erlöschen der Bezugsberechtigung weiter bis zum AHV-Rentenalter, längstens jedoch bis zur
-endgültigen Aufgabe der selbstständigen Erwerbstätigkeit.
+Beitragspflicht besteht auch für die Zeit nach Erlöschen der Bezugsberechtigung weiter bis zum AHV-Rentenalter, längstens jedoch bis zur endgültigen Aufgabe der selbstständigen Erwerbstätigkeit.
 b) Beiträge der gemäss § 20 anerkannten privaten Familienausgleichskassen,
 der gemäss § 4 befreiten Arbeitgeber und der kantonalen Familienausgleichskasse. Die Beiträge werden in Prozenten der gemäss § 18 beitragspflichtigen Lohnsumme vom Regierungsrat festgelegt zur Finanzierung
 des durch die Beiträge gemäss Bst. a nicht gedeckten Aufwandes.
@@ -277,7 +282,7 @@ Ergeben sich bei der kantonalen Familienausgleichskasse aus den
 laufenden Einnahmen Überschüsse, ist der Regierungsrat ermächtigt, die
 Kinderzulage im Rahmen der zu erwartenden Einnahmen zu erhöhen. Die
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 844.4
 Kinderzulage für das dritte Kind und die weiteren zulageberechtigten Kinder
@@ -358,7 +363,7 @@ GS 20, 475
 2)
 
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 844.4
 § 30
