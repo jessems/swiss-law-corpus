@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "803.210"
 title: "Richtlinien für die von der Regierung gewählten Perimeterkommissionen"
 lang: "de"
-version: "1981-01-01"
-source: "https://www.lexfind.ch/tolv/41994/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/41996/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7965"
 format: "pdf"
 ---
@@ -42,12 +42,11 @@ agrarwirtschaftlichen Kenntnissen oder mit besonderen Erfahrungen im Perimeterwe
 Perimetergebiet besitzen, zu wählen.
 Art.
 
-4
+4 2
 
 Ausschluss- und Ausstandsgründe
 
-Für Ausschluss und Ausstand sind die Artikel 17–23 des Gerichtsverfassungsgesetzes vom 24. September 1978 2
-sinngemäss anwendbar.
+Für Ausschluss und Ausstand sind die Bestimmungen des Gerichtsorganisationsgesetzes 3 sinngemäss anwendbar.
 Art.
 
 5
@@ -85,7 +84,7 @@ Entschädigungen
 a) Grundsatz
 
 Der Präsident, die Mitglieder der Perimeterkommissionen und allfällige Protokollführer beziehen in der Regel die
-gleichen Arbeits- und Spesenentschädigungen wie die Enteignungskommissionen. 3
+gleichen Arbeits- und Spesenentschädigungen wie die Enteignungskommissionen. 4
 Art.
 
 9
@@ -114,21 +113,21 @@ Gehweg
 
 kantonale Strassen
 
-70 – 100 %
+70–100%
 
-50 – 100 %
+50–100%
 
 Sammelstrassen
 
-40 – 60 %
+40–60%
 
-40 – 60 %
+40–60%
 
 öffentliche Quartierstrassen
 
-10 – 40 %
+10–40%
 
-10 – 40 %
+10–40%
 
 private Quartierstrassen
 
@@ -183,7 +182,7 @@ Art.
 
 Aufhebung bisherigen Rechts
 
-Die Wegleitung für die Perimeterkommissionen vom 18. Dezember 1953 4 wird für alle Fälle aufgehoben, die unter
+Die Wegleitung für die Perimeterkommissionen vom 18. Dezember 1953 5 wird für alle Fälle aufgehoben, die unter
 Artikel 16 fallen.
 Art.
 
@@ -199,7 +198,7 @@ Art.
 
 Übergangsbestimmungen
 
-Diese Richtlinien treten mit dem kantonalen Perimetergesetz in Kraft. 5
+Diese Richtlinien treten mit dem kantonalen Perimetergesetz in Kraft. 6
 Endnoten
 1
 
@@ -207,12 +206,17 @@ BR 803.200
 
 2
 
-BR 310.000
+Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
+Gerichtsorganisationsgesetz Art. 1, Ziff. 10, AGS 2007, KA 1054; am 1. Januar 2007 in Kraft getreten.
 
 3
 
+BR 173.000
+
+4
+
 Verordnung über die Entschädigungen der nichtständigen kantonalen Funktionäre vom 22. Dezember 1975; BR 170.420
 
-5
+6
 
 Vgl. FN zu Art. 22 des Perimetergesetzes (BR 803.200)
