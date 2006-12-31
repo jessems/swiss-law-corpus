@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324"
 title: "Ordonnance du DFF du 19 octobre 1993 sur l'imposition à la source dans le cadre de l'impôt fédéral direct (Ordonnance sur l'imposition à la source, OIS)"
 short: "OIS"
 lang: "fr"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20020601-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de l’impôt fédéral direct
 642.118.2
 
 (Ordonnance sur l’imposition à la source, OIS)
-du 19 octobre 1993 (Etat le 9 juillet 2002)
+du 19 octobre 1993 (Etat le 7 novembre 2006)
 
 Le Département fédéral des finances,
 vu les art. 88, al. 4, 90, al. 2, 92, al. 5, 100, al. 3, et 161, al. 1,
@@ -75,7 +75,6 @@ Abrogé par le ch. I de l’O du DFF du 23 mars 2001 (RO 2001 1055).
 1
 
 642.118.2
-
 Art. 2
 
 Impôts
@@ -114,7 +113,8 @@ Revenus acquis en compensation
 
 1 Sont soumis à l’impôt à la source selon l’art. 84, al. 2, LIFD, tous les revenus ac-
 
-quis en compensation du revenu de l’activité lucrative résultant du rapport de travail, ainsi que ceux provenant de l’assurance-maladie, de l’assurance-accidents, de
+quis en compensation du revenu de l’activité lucrative résultant du rapport de travail,
+ainsi que ceux provenant de l’assurance-maladie, de l’assurance-accidents, de
 l’assurance-invalidité et de l’assurance-chômage. En font partie notamment les allocations journalières, les indemnités, les rentes partielles et les prestations en capital
 en tenant lieu.
 2 Sont ainsi imposés à la source sur la base du barème correspondant en vertu de
@@ -122,8 +122,7 @@ en tenant lieu.
 l’art. 1, al. 1:
 a.
 
-les indemnités en capital remplaçant des prestations périodiques, compte
-tenu des revenus de l’activité lucrative, au taux qui serait applicable si une
+les indemnités en capital remplaçant des prestations périodiques, compte tenu des revenus de l’activité lucrative, au taux qui serait applicable si une
 rente annuelle était versée au lieu de la prestation unique;
 
 b.
@@ -138,25 +137,26 @@ les allocations journalières et les autres revenus acquis en compensation vers�
 
 versés par l’assureur et ne sont pas calculés sur la base du salaire assuré ou qui peuvent être attribués en supplément d’un éventuel revenu de l’activité lucrative sont
 imposés à la source au taux établi selon le ch. 1 de l’appendice.
+
+2
+
+Imposition à la source
+
 Art. 4
+
+642.118.2
 
 Taxation ordinaire ultérieure
 
 1 Si le revenu brut soumis à l’impôt à la source excède par année civile le montant
 
-figurant au ch. 2 de l’appendice, une taxation ordinaire selon l’art. 90, al. 2, LIFD
-est faite ultérieurement pour cette année et les années suivantes jusqu’à la fin de
-2
-
-Imposition à la source
-
-642.118.2
-
+figurant au ch. 2 de l’appendice, une taxation ordinaire selon l’art. 90, al. 2, LIFD est
+faite ultérieurement pour cette année et les années suivantes jusqu’à la fin de
 l’assujettissement à l’impôt à la source, avec imputation sans intérêt des impôts perçus à la source. Cette règle reste applicable même lorsque la limite précitée n’est
 plus atteinte temporairement ou durablement.
 2 La taxation ordinaire ultérieure est réglée selon le système d’imposition en vigueur
-dans le canton de domicile. L’art. 218 LIFD n’est pas applicable à la taxation ordinaire ultérieure.
 
+dans le canton de domicile. L’art. 218 LIFD n’est pas applicable à la taxation ordinaire ultérieure.
 Art. 54
 
 Passage de l’imposition à la source à la taxation ordinaire
@@ -172,12 +172,14 @@ b.
 dès le début du mois suivant son mariage avec une personne de nationalité
 suisse ou titulaire d’un permis d’établissement.
 
-2 Le travailleur de nationalité étrangère qui n’est pas titulaire d’un permis d’établissement est soumis à l’impôt à la source dès le début du mois suivant sa séparation de fait ou de corps ou son divorce d’un conjoint de nationalité suisse ou titulaire
+2 Le travailleur de nationalité étrangère qui n’est pas titulaire d’un permis d’éta-
+
+blissement est soumis à l’impôt à la source dès le début du mois suivant sa séparation de fait ou de corps ou son divorce d’un conjoint de nationalité suisse ou titulaire
 d’un permis d’établissement.
 3 Si, au cours de la même période fiscale, un revenu est d’abord imposé à la source
+
 puis imposé selon la procédure ordinaire, ou vice-versa, le passage d’une imposition
 à l’autre a, en ce qui concerne ce revenu, les mêmes effets qu’un transfert à l’étranger du domicile du contribuable ou qu’une élection de domicile en Suisse.
-
 Art. 6
 
 Taxation ordinaire en cas de rémunération de l’étranger
@@ -197,10 +199,6 @@ Artistes, sportifs et conférenciers
 
 déduction faite des frais d’acquisition du revenu directement liés à la manifestation
 (al. 3), divisés par le nombre de jours de représentations et de répétitions.
-2 Pour les groupes, on calcule la recette journalière moyenne par personne pour fixer
-
-le taux de l’impôt si la part de chaque membre n’est pas connue ou difficile à déterminer.
-
 4
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 23 mars 2001, en vigueur depuis
@@ -212,6 +210,9 @@ le 1er janv. 2001 (RO 2001 1055).
 
 Impôts
 
+2 Pour les groupes, on calcule la recette journalière moyenne par personne pour fixer
+
+le taux de l’impôt si la part de chaque membre n’est pas connue ou difficile à déterminer.
 3 Pour la déduction des frais d’acquisition du revenu, un montant forfaitaire de
 
 20 pour cent des revenus bruts est admis. La justification de frais plus élevés demeure réservée.
@@ -252,7 +253,10 @@ l’art. 96 LIFD de même que les prestations en capital découlant d’une acti
 par le droit public au sens de l’art. 95 LIFD sont toujours soumises à l’impôt à la
 source, conformément au ch. 3 de l’appendice.
 2 L’impôt à la source prélevé sera remboursé sans intérêt lorsque le bénéficiaire de la
+
 prestation en capital:
+
+4
 
 a.
 
@@ -263,21 +267,17 @@ b.
 joint à sa demande une attestation de l’autorité fiscale compétente de l’autre
 Etat contractant, certifiant qu’elle a connaissance du versement de ce capital.
 
+Imposition à la source
+
+642.118.2
+
 Section 3: Dispositions générales
 Art. 12
 
 Perception minimale
 
-L’impôt à la source n’est pas prélevé lorsque les revenus bruts soumis à l’impôt
-n’atteignent pas les montants fixés au ch. 4 de l’appendice.
-
-4
-
-Imposition à la source
-
+L’impôt à la source n’est pas prélevé lorsque les revenus bruts soumis à l’impôt n’atteignent pas les montants fixés au ch. 4 de l’appendice.
 Art. 13
-
-642.118.2
 
 Commission de perception
 
@@ -321,7 +321,16 @@ Restitution
 
 Si le débiteur de la prestation imposable a procédé à une retenue d’impôt trop élevée
 (art. 138, al. 2, LIFD) et a déjà effectué le décompte avec l’autorité fiscale compétente, celle-ci peut restituer le surplus directement au contribuable.
+5
+
+Introduit par le ch. I de l’O du DFF du 13 mai 2002 (RO 2002 1621).
+
+5
+
+642.118.2
 Art. 17
+
+Impôts
 
 Décompte entre la Confédération et les cantons
 
@@ -331,17 +340,8 @@ nécessite des travaux disproportionnés, le décompte se fait sur une base forf
 2 L’Administration fédérale des contributions fixe cette part forfaitaire d’entente
 
 avec le canton et sur la base de critères de calcul uniformes.
-5
-
-Introduit par le ch. I de l’O du DFF du 13 mai 2002 (RO 2002 1621).
-
-5
-
-642.118.2
-
-Impôts
-
 3 Conformément à l’art. 196 LIFD, les cantons ont jusqu’à la fin du mois suivant
+
 pour verser à la Confédération la part qui lui revient des montants qu’ils ont encaissés dans le courant d’un mois.
 
 Section 4: Dispositions finales
@@ -366,7 +366,6 @@ La présente ordonnance entre en vigueur le 1er janvier 1995.
 Imposition à la source
 
 Appendice6
-
 1.
 
 L’impôt à la source sur les revenus acquis en compensation selon l’art. 3,
@@ -382,28 +381,35 @@ lorsque le revenu brut dépasse 120 000 francs au cours d’une année civile.
 L’impôt à la source sur le montant brut des prestations en capital selon
 l’art. 11, al. 1, OIS, est calculé selon le barème suivant compte tenu des
 art. 36, 38 et 204 LIFD:
-– sur les premiers
-– sur les
-– sur les
-– sur les
-– sur les
-– sur les
+–
+–
+–
+–
+–
+–
+
+sur les premiers
+sur les
+sur les
+sur les
+sur les
+sur les
 
 25 000 francs
 25 000 francs suivants
 25 000 francs suivants
 25 000 francs suivants
 25 000 francs suivants
-600 000 francs suivants
+650 000 francs suivants
 
 0,00 %
 0,25 %
-0,75 %
-1,20 %
-2,15 %
-2,60 %.
+0,65 %
+1,10 %
+1,70 %
+2,60 %
 
-L’impôt à la source sur les prestations en capital supérieures à 725 000
+L’impôt à la source sur les prestations en capital supérieures à 775 000
 francs s’élève uniformément à 2,30 % du montant brut.
 4.
 
@@ -435,9 +441,9 @@ par année civile;
 1000 fr.
 par année civile.
 
-Introduit par le ch. I du l’O du DFF du 2 aoùt 1994 (RO 1994 1788). Mis à jour selon le
-ch. I de l’O du DFF du 6 juillet 2001, en vigueur depuis le 1er janv. 2002 (RO 2001
-2132).
+Introduit par le ch. I du l’O du DFF du 2 aoùt 1994 (RO 1994 1788). Mis à jour selon
+le ch. I de l'O du DFF du 10 juillet 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4277).
 
 7
 

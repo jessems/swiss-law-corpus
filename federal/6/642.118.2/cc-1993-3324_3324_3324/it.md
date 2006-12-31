@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324"
 title: "Ordinanza del DFF del 19 ottobre 1993 sull'imposta alla fonte nel quadro dell'imposta federale diretta (Ordinanza sull'imposta alla fonte, OIFo)"
 short: "OIFo"
 lang: "it"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20020601-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dell’imposta federale diretta
 642.118.2
 
 (Ordinanza sull’imposta alla fonte, OIFo1)
-del 19 ottobre 1993 (Stato 9 luglio 2002)
+del 19 ottobre 1993 (Stato 7 novembre 2006)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 88 capoverso 4, 90 capoverso 2, 92 capoverso 5,
@@ -74,7 +74,6 @@ Abrogato dal n. I dell’O del DFF del 23 mar. 2001 (RU 2001 1055).
 1
 
 642.118.2
-
 Art. 2
 
 Imposte
@@ -119,14 +118,13 @@ tutti i proventi sostitutivi del reddito da attività lucrativa derivanti da un 
 lavoro nonché dalle assicurazioni contro le malattie, gli infortuni, per l’invalidità e
 contro la disoccupazione. Ne fanno in particolare parte le indennità giornaliere, le
 indennità, le rendite parziali e le prestazioni in capitale versate in loro vece.
-2 Sono assoggettate all’imposta alla fonte sulla base della relativa tariffa conforme-
+2 Sono assoggettate all’imposta alla fonte sulla base della relativa tariffa conformemente all’articolo 1 capoverso 1:
 
-mente all’articolo 1 capoverso 1:
 a.
 
-le liquidazioni in capitale sostitutive delle prestazioni periodiche, tenuto
-conto dei redditi da attività lucrativa, all’aliquota che sarebbe applicabile se
-in luogo della prestazione unica venisse pagata una corrispondente prestazione annuale;
+le liquidazioni in capitale sostitutive delle prestazioni periodiche, tenuto conto dei redditi da attività lucrativa, all’aliquota che sarebbe applicabile se in
+luogo della prestazione unica venisse pagata una corrispondente prestazione
+annuale;
 
 b.
 
@@ -141,19 +139,20 @@ le indennità giornaliere e gli altri proventi compensativi versati dall’assic
 
 che non sono proporzionali al salario assicurato o possono aggiungersi ad un eventuale reddito da attività lucrativa, sono assoggettati all’imposta alla fonte all’aliquota
 stabilita secondo il numero 1 dell’appendice.
+
+2
+
+Imposta alla fonte
+
 Art. 4
+
+642.118.2
 
 Tassazione ordinaria ulteriore
 
 1 Se nel corso di un anno civile i proventi lordi superano l’ammontare stabilito nel
 
-numero 2 dell’appendice vengono effettuate, per lo stesso anno e per gli anni se2
-
-Imposta alla fonte
-
-642.118.2
-
-guenti fino al termine dell’assoggettamento all’imposta alla fonte, tassazioni ulteriori, secondo la procedura ordinaria conformemente all’articolo 90 capoverso 2
+numero 2 dell’appendice vengono effettuate, per lo stesso anno e per gli anni seguenti fino al termine dell’assoggettamento all’imposta alla fonte, tassazioni ulteriori, secondo la procedura ordinaria conformemente all’articolo 90 capoverso 2
 LIFD. Le imposte riscosse alla fonte vengono computate senza interessi. La tassazione ordinaria è mantenuta anche quando detto limite diminuisce temporaneamente
 o durevolmente.
 2 La tassazione ordinaria ulteriore è disciplinata dal sistema d’imposizione in vigore
@@ -179,12 +178,11 @@ di cittadinanza svizzera o titolare di un permesso di domicilio.
 2 Per il lavoratore straniero o la lavoratrice straniera sprovvisti di permesso di domi-
 
 cilio, il divorzio nonché la separazione di fatto o giudiziale da un coniuge di cittadinanza svizzera o titolare di un permesso di domicilio comportano il ritorno all’imposizione alla fonte a contare dall’inizio del mese successivo.
-3 Se nel corso dello stesso periodo fiscale un reddito è dapprima assoggettato all’im-
-
-posta alla fonte e in seguito tassato secondo la procedura ordinaria, o viceversa, il
+3 Se nel corso dello stesso periodo fiscale un reddito è dapprima assoggettato all’imposta alla fonte e in seguito tassato secondo la procedura ordinaria, o viceversa, il
 passaggio da un’imposizione all’altra per quanto concerne tale reddito produce i
 medesimi effetti di un trasferimento all’estero del domicilio del contribuente o della
 costituzione del domicilio in Svizzera.
+
 Art. 6
 
 Tassazione ordinaria in caso di prestazioni dall’estero
@@ -192,16 +190,6 @@ Tassazione ordinaria in caso di prestazioni dall’estero
 Se riceve prestazioni da un debitore all’estero e queste non sono prese a carico da
 uno stabilimento d’impresa o da una sede fissa in Svizzera, il contribuente è tassato
 secondo la procedura ordinaria.
-
-Sezione 2:
-Persone fisiche e giuridiche senza domicilio o dimora fiscale in svizzera
-Art. 7
-
-Artisti, sportivi e conferenzieri
-
-1 Sono considerati introiti giornalieri (art. 92 cpv. 2 e 3 LIFD) le entrate lorde, de-
-
-dotti i costi di conseguimento causati direttamente dalla manifestazione (cpv. 3), divise per il numero dei giorni di rappresentazione e di prova.
 
 5
 
@@ -214,6 +202,16 @@ Nuovo testo giusta il n. I dell’O del DFF del 23 mar. 2001, in vigore dal 1° 
 
 Imposte
 
+Sezione 2:
+Persone fisiche e giuridiche senza domicilio o dimora fiscale in svizzera
+Art. 7
+
+Artisti, sportivi e conferenzieri
+
+1 Sono considerati introiti giornalieri (art. 92 cpv. 2 e 3 LIFD) le entrate lorde,
+
+dedotti i costi di conseguimento causati direttamente dalla manifestazione (cpv. 3),
+divise per il numero dei giorni di rappresentazione e di prova.
 2 Per i gruppi dove la quota di ogni membro non è nota o è difficile da stabilire, ai
 
 fini della determinazione dell’aliquota d’imposta è calcolato il reddito medio pro capite giornaliero.
@@ -222,8 +220,8 @@ fini della determinazione dell’aliquota d’imposta è calcolato il reddito me
 20 per cento delle entrate lorde. È fatta salva la possibilità di documentare spese più
 elevate.
 4 Le prestazioni in natura vengono di regola valutate secondo le tariffe vigenti per
-l’assicurazione federale per la vecchiaia e per i superstiti.
 
+l’assicurazione federale per la vecchiaia e per i superstiti.
 Art. 8
 
 Amministratori
@@ -260,18 +258,18 @@ prestazione in capitale:
 
 4
 
+Imposta alla fonte
+
+642.118.2
+
 a.
 
 presenta la relativa istanza entro tre anni dalla scadenza della prestazione; e
 
 b.
 
-allega all’istanza una lettera di conferma dell’autorità fiscale competente dell’altro Stato contraente avente diritto secondo cui essa è a conoscenza della
-prestazione in capitale.
-
-Imposta alla fonte
-
-642.118.2
+allega all’istanza una lettera di conferma dell’autorità fiscale competente
+dell’altro Stato contraente avente diritto secondo cui essa è a conoscenza della prestazione in capitale.
 
 Sezione 3: Disposizioni comuni
 Art. 12
@@ -292,7 +290,9 @@ Art. 13a6
 Obbligo di annunciare dei datori di lavoro
 
 I datori di lavoro che impiegano cittadini degli Stati membri della Comunità europea
-(CE) e dell’Associazione europea di libero scambio (AELS) hanno l’obbligo di annunciarli all’autorità fiscale competente, entro otto giorni dall’inizio della loro attività, tramite il modulo previsto.
+(CE) e dell’Associazione europea di libero scambio (AELS) hanno l’obbligo di
+annunciarli all’autorità fiscale competente, entro otto giorni dall’inizio della loro
+attività, tramite il modulo previsto.
 Art. 14
 
 Competenza territoriale
@@ -309,14 +309,9 @@ Art. 15
 
 Scadenza dell’imposta
 
-L’imposta riscossa alla fonte scade al momento del pagamento, del versamento, dell’accreditamento o della compensazione della prestazione imponibile. La trattenuta
-va effettuata senza tener conto di eventuali contestazioni (art. 137 LIFD) o pignoramenti di salario.
-Art. 16
+L’imposta riscossa alla fonte scade al momento del pagamento, del versamento,
+dell’accreditamento o della compensazione della prestazione imponibile. La tratte-
 
-Restituzione
-
-Se il debitore della prestazione imponibile ha operato una trattenuta troppo elevata
-(art. 138 cpv. 2 LIFD) e ha già consegnato i conteggi alla competente autorità fiscale, questa può restituire la somma eccedente direttamente al contribuente.
 6
 
 Introdotto dal n. I dell’O del DFF del 13 mag. 2002 (RU 2002 1621).
@@ -325,9 +320,16 @@ Introdotto dal n. I dell’O del DFF del 13 mag. 2002 (RU 2002 1621).
 
 642.118.2
 
-Art. 17
-
 Imposte
+
+nuta va effettuata senza tener conto di eventuali contestazioni (art. 137 LIFD) o pignoramenti di salario.
+Art. 16
+
+Restituzione
+
+Se il debitore della prestazione imponibile ha operato una trattenuta troppo elevata
+(art. 138 cpv. 2 LIFD) e ha già consegnato i conteggi alla competente autorità fiscale, questa può restituire la somma eccedente direttamente al contribuente.
+Art. 17
 
 Ripartizione tra la Confederazione e i Cantoni
 
@@ -336,8 +338,10 @@ Ripartizione tra la Confederazione e i Cantoni
 alla fonte trattenute dal Cantone richiede un dispendio sproporzionato, il conteggio
 va compilato su base forfettaria.
 2 L’Amministrazione federale delle contribuzioni stabilisce questa quota forfettaria
+
 d’intesa con il Cantone, fondandosi su criteri di calcolo uniformi.
 3 Conformemente all’articolo 196 LIFD, i Cantoni versano la quota federale delle
+
 somme riscosse nel corso di un mese entro la fine del mese successivo.
 
 Sezione 4: Disposizioni finali
@@ -373,30 +377,38 @@ La tassazione ordinaria ulteriore di cui all’articolo 4 capoverso 1 OIFo è ef
 
 3.
 
-L’imposta alla fonte riscossa sull’ammontare lordo delle prestazioni in capitale secondo l’articolo 11 capoverso 1 OIFo è fissata, tenuto conto degli
+L’imposta alla fonte riscossa sull’ammontare lordo delle prestazioni in
+capitale secondo l’articolo 11 capoverso 1 OIFo è fissata, tenuto conto degli
 articoli 36, 38 e 204 LIFD, come segue:
-– sui primi
-– sui seguenti
-– sui seguenti
-– sui seguenti
-– sui seguenti
-– sui seguenti
+–
+–
+–
+–
+–
+–
+
+sui primi
+sui seguenti
+sui seguenti
+sui seguenti
+sui seguenti
+sui seguenti
 
 25 000 franchi
 25 000 franchi
 25 000 franchi
 25 000 franchi
 25 000 franchi
-600 000 franchi
+650 000 franchi
 
 0,00 %
 0,25 %
-0,75 %
-1,20 %
-2,15 %
-2,60 %.
+0,65 %
+1,10 %
+1,70 %
+2,60 %
 
-Sulle prestazioni in capitale superiori a 725 000 franchi l’imposta alla fonte
+Sulle prestazioni in capitale superiori a 775 000 franchi l’imposta alla fonte
 ammonta uniformemente al 2,30 per cento dell’ammontare lordo.
 4.
 
@@ -426,8 +438,8 @@ fr. 1000.—
 per anno civile.
 
 Introdotta dal n. I dell’O del DFF del 2 ago. 1994, in vigore dal 1° gen. 1995
-(RU 1994 1788). Aggiornato giusta il n. I dell’O del DFF del 6 lug. 2001, in vigore
-dal 1° gen. 2002 (RU 2001 2132).
+(RU 1994 1788). Aggiornata dal n. I dell’O del DFF del 10 lug. 2006,
+in vigore dal 1° gen. 2007 (RU 2006 4277).
 
 7
 
