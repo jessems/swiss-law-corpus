@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.100"
 title: "Polizeiverordnung"
 lang: "it"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/44052/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/44054/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8189"
 format: "pdf"
 ---
@@ -17,12 +17,13 @@ I.
 Condotta e organizzazione
 
 Art.
+1
 
 1
 
 Subordinazione, direzione e composizione
 
-1 La Polizia cantonale è subordinata al Dipartimento di giustizia, polizia e sanità. Essa si trova sotto la direzione del
+2 La Polizia cantonale è subordinata al Dipartimento di giustizia, sicurezza e sanità. Essa si trova sotto la direzione del
 
 comandante di polizia.
 2 La Polizia cantonale si compone di membri del corpo (agenti), di assistenti alla sicurezza e di impiegati civili.
@@ -109,12 +110,12 @@ aiutante sottufficiale (aiut suff), sergente maggiore (sgtm)
 c)
 
 Quadro inferiore
-sergente con compiti particolari (sgt ccp), sergente (sgt)
+sergente con mansioni speciali (sgt cms), sergente (sgt)
 
 d)
 
 Truppa
-sergente (sgt), caporale con compiti particolari (cpl ccp), caporale (cpl), appuntato (app), agente (ag)
+sergente (sgt), caporale con mansioni speciali (cpl cms), caporale (cpl), appuntato (app), agente (ag)
 
 5 I gradi di truppa ad eccezione del sergente (sgt) non vengono classificati nella struttura gerarchica.
 
@@ -144,7 +145,7 @@ Caporale
 
 d)
 
-Caporale con compiti particolari
+Caporale con mansioni speciali
 8 anni di servizio
 
 e)
@@ -285,7 +286,8 @@ Obbligo di rimborso
 costi di formazione.
 2 L’obbligo di rimborso ammonta in caso di partenza:
 
-durante la scuola di polizia fino alla conclusione del servizio pratico a
+durante la scuola di polizia fino alla conclusione del servizio
+pratico a
 
 fr. 5'000.–
 
@@ -310,7 +312,6 @@ nel 4° anno di servizio a
 fr. 10'000.–
 
 3 Con il completamento del 4° anno di servizio si estingue l’obbligo di rimborso.
-
 4 Il Dipartimento può autorizzare eccezioni all’obbligo di rimborso, dopo aver udito l’Ufficio del personale e
 
 dell'organizzazione.
@@ -402,24 +403,25 @@ Art.
 Sostegno di polizia
 
 Il comandante di polizia decide sul sostegno di polizia di al massimo 250 giorni-uomo ai sensi dell'articolo 4 capoversi 2
-e 3 della legge sulla polizia 2 .
+e 3 della legge sulla polizia 3 .
 Art.
 
 31
 
 Sostegno da parte di forze di polizia esterne
 
-Se agenti di polizia prestano sostegno conformemente all'articolo 4 della legge sulla polizia 3 , devono sottostare al
+Se agenti di polizia prestano sostegno conformemente all'articolo 4 della legge sulla polizia 4 , devono sottostare al
 comando di polizia solo nell'ambito di questo sostegno sul territorio cantonale. In questo caso dispongono delle stesse
 competenze e degli stessi doveri dei collaboratori della Polizia cantonale. Dal profilo del diritto del personale e da quello
 assicurativo rimangono sottoposti al loro corpo originario.
+
 Art.
 
 32
 
 Collaborazione di polizia con i comuni
 
-1 Il comandante di polizia decide sul sostegno reciproco ai sensi dell'articolo 5 capoversi 1 e 2 della legge sulla polizia 4 .
+1 Il comandante di polizia decide sul sostegno reciproco ai sensi dell'articolo 5 capoversi 1 e 2 della legge sulla polizia 5 .
 2 Un rimborso delle spese secondo l'articolo 5 capoverso 1 della legge sulla polizia è escluso se esiste un trasferimento
 
 permanente di compiti di polizia convenuto contrattualmente.
@@ -432,7 +434,7 @@ Misure di polizia
 L'ufficiale di picchetto decide in merito alle seguenti misure di polizia:
 a)
 
-fermo conformemente all'articolo 9 capoverso 4 della legge sulla polizia 5 ,
+fermo conformemente all'articolo 9 capoverso 4 della legge sulla polizia 6 ,
 
 b)
 
@@ -456,7 +458,7 @@ Art.
 
 Rimborso delle spese
 
-Le tasse per le prestazioni della Polizia cantonale vengono disciplinate in un'ordinanza sulle tasse separata 6 .
+Le tasse per le prestazioni della Polizia cantonale vengono disciplinate in un'ordinanza sulle tasse separata 7 .
 VI.
 Art.
 
@@ -470,7 +472,7 @@ Formazione adeguata
 disciplinari presso la Polizia cantonale, nonché un corso sulla segnalazione manuale del traffico presso un corpo di
 polizia comunale più grande.
 2 Se il servizio si svolge armato, ciò richiede la formazione di agente di polizia con attestato professionale federale.
-3 Fanno stato le stesse disposizioni transitorie valide per l'introduzione dell'esame federale di professione. 7
+3 Fanno stato le stesse disposizioni transitorie valide per l'introduzione dell'esame federale di professione. 8
 
 Art.
 
@@ -493,7 +495,7 @@ Campo d'applicazione
 1 Le disposizioni di questa sezione valgono per l'elaborazione da parte della Polizia cantonale di dati personali, riferiti a
 
 un caso o a un tema, nel caso in cui essa non sia attiva in veste di polizia giudiziaria.
-2 L'elaborazione di dati di polizia giudiziaria è soggetta alla legge sulla giustizia penale 8 . Ciò riguarda tutti i dati che
+2 L'elaborazione di dati di polizia giudiziaria è soggetta alla legge sulla giustizia penale 9 . Ciò riguarda tutti i dati che
 
 vengono rilevati per chiarire un reato.
 3 Per i dati che vengono elaborati in sistemi della Confederazione, fanno stato le disposizioni del diritto federale.
@@ -519,7 +521,7 @@ Art.
 
 Dati riguardo a persone pronte all’uso della violenza
 
-1 I dati riguardo a persone pronte all'uso della violenza secondo l'articolo 28 della legge sulla polizia 9 vengono elaborati
+1 I dati riguardo a persone pronte all'uso della violenza secondo l'articolo 28 della legge sulla polizia 10 vengono elaborati
 
 se esiste il sospetto di un reato.
 2 L'esame della predisposizione alla violenza avviene secondo le vie di polizia giudiziaria.
@@ -551,7 +553,7 @@ Diritto di presa in visione
 
 1 Chiunque può prendere visione presso la Polizia cantonale dei dati che concernono la propria persona. Le restrizioni si
 
-conformano alla legge cantonale sulla protezione dei dati 10 .
+conformano alla legge cantonale sulla protezione dei dati 11 .
 2 Se sono salvati dati errati, la persona interessata può esigerne la correzione.
 3 La persona interessata può chiedere la cancellazione dei dati che la riguardano, se può fornire i motivi per i quali la
 
@@ -583,8 +585,8 @@ Art.
 Entrata in vigore, abrogazione del diritto previgente
 
 La presente ordinanza entra in vigore il 1° luglio 2005. Al contempo vengono abrogati il regolamento di servizio e
-d'organizzazione della Polizia cantonale del 24 agosto 1987 11 e il regolamento sul reclutamento e sulle promozioni
-della Polizia cantonale dei Grigioni del 27 ottobre 1998 12 .
+d'organizzazione della Polizia cantonale del 24 agosto 1987 12 e il regolamento sul reclutamento e sulle promozioni
+della Polizia cantonale dei Grigioni del 27 ottobre 1998 13 .
 Note finali
 1
 
@@ -592,7 +594,7 @@ CSC 613.000
 
 2
 
-CSC 613.000
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4299; entrato in vigore il 1° gen. 2007
 
 3
 
@@ -608,28 +610,32 @@ CSC 613.000
 
 6
 
-CSC 613.140
+CSC 613.000
 
 7
 
-Art. 30 del regolamento dell'ISP sull'esame professionale per agenti di polizia, approvato dal DFE
+CSC 613.140
 
 8
 
-CSC 350.000
+Art. 30 del regolamento dell'ISP sull'esame professionale per agenti di polizia, approvato dal DFE
 
 9
 
-CSC 613.000
+CSC 350.000
 
 10
 
-CSC 171.100
+CSC 613.000
 
 11
 
-AGS 1987, 1827 e modifiche secondo indice AGS
+CSC 171.100
 
 12
+
+AGS 1987, 1827 e modifiche secondo indice AGS
+
+13
 
 AGS 1998, 4270 e AGS 2000, 4582
