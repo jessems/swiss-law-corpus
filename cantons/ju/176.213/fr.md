@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "176.213"
 title: "Décret fixant les taxes perçues en matière de police des étrangers"
 lang: "fr"
-version: "1985-01-01"
-source: "https://www.lexfind.ch/tolv/45899/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45900/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8575"
 format: "pdf"
 ---
@@ -40,12 +40,13 @@ paient la demi-taxe.
 2
 
 Une taxe de famille est perçue lorsque sont traitées simultanément les
-demandes des conjoints et de leurs enfants célibataires de moins de 18 ans
-(y compris les enfants du conjoint, les enfants adoptifs ou hébergés dans la
-famille) qui font ménage commun. Elle comprend la taxe individuelle
-augmentée d'un quart correspondant à la surtaxe pour famille. Si plus d'un
-des membres de la famille exercent une activité lucrative, ils doivent payer
-chacun la taxe individuelle.
+demandes des conjoints, respectivement des partenaires enregistrés, et de
+leurs enfants célibataires de moins de 18 ans (y compris les enfants du
+conjoint, respectivement les enfants du partenaire enregistré, les enfants
+adoptifs ou hébergés dans la famille) qui font ménage commun. Elle
+comprend la taxe individuelle augmentée d'un quart correspondant à la
+surtaxe pour famille. Si plus d'un des membres de la famille exercent une
+activité lucrative, ils doivent payer chacun la taxe individuelle.8)
 3
 
 Les personnes ayant présenté une demande en faveur d'un étranger
@@ -77,16 +78,16 @@ Fr.
 2.
 
 Assurance d’une autorisation
-- pour l’octroi d’une assurance ..........
-- pour le traitement des demandes
+-..pour l’octroi d’une assurance...........
+-..pour le traitement des demandes
 d’autorisation d’entrée, lorsque
 l’assurance ou l’autorisation d’entrée
 doit être établie par l’Office fédéral des
-étrangers...........................................
+étrangers ..........................................
 Permis de séjour et de tolérance :
 jusqu’à 3 mois ......................................
 jusqu’à 6 mois ......................................
-au-delà de 6 mois .................................
+au-delà de 6 mois.................................
 Pour la prolongation d’un délai de
 départ, sont applicables les taxes
 valables pour l’autorisation de séjour :
@@ -94,7 +95,7 @@ valables pour l’autorisation de séjour :
 fixées par une autorisation de séjour
 ou de tolérance (par exemple prise
 d’emploi, changement d’emploi ou de
-profession) ........................................
+profession)........................................
 
 Etat
 Fr.
@@ -141,20 +142,20 @@ Permis d'établissement
 a) si l'étranger n'en possède pas
 encore en Suisse .......................
 b) si l'étranger change de canton ...
-c) pour la prolongation du délai de
+c) . pour la prolongation du délai de
 contrôle ........................................
-d) pour la prolongation du délai
+d) . pour la prolongation du délai
 pendant lequel le permis
 d'établissement d'un étranger
 séjournant hors de Suisse reste
-valable..........................................
-e) si l'étranger reçoit un nouveau
+valable .........................................
+e) . si l'étranger reçoit un nouveau
 permis d'établissement en vertu de
-l'art. 9, al. 3, lettre d, LSEE...........
+l'art. 9, al. 3, lettre d, LSEE ..........
 Taxes spéciales
 a) pour l'octroi d'un permis de travail
 dans le petit trafic frontalier, pour
-six mois ....................................
+six mois....................................
 b) pour l'assentiment donné
 conformément à l'art. 8, al. 2,
 LSEE........................................
@@ -165,22 +166,22 @@ casier judiciaire ........................
 e) pour la menace d'une expulsion
 f) pour l'annulation ou la suspension
 d'un arrêté d'expulsion .............
-g) pour la menace d'une décision de
-renvoi selon l'art. 12 LSEE ...........
+g) . pour la menace d'une décision de
+renvoi selon l'art. 12 LSEE...........
 h) taxe pour la gérance d'un dépôt de
 garantie :
-1/2 % de la caution versée, au
+. 1/2 % de la caution versée, au
 maximum .................................
 i) décompte final du dépôt de
 garantie :
 1/2 % du montant de la caution, au
 maximum .................................
-j) pour l'inscription de l'annonce
+j) .. pour l'inscription de l'annonce
 d'arrivée et de la déclaration de
 départ, de même que pour les
 changements d'adresse ...............
-k) pour l'inscription d'une modification
-de l'état civil..................................
+k) . pour l'inscription d'une modification
+de l'état civil .................................
 
 Etat
 Fr.
@@ -281,7 +282,7 @@ au plus
 Taxe globale
 Fr.
 
-l) pour l'avertissement ou le refus
+l) .. pour l'avertissement ou le refus
 d'une autorisation à un employeur
 au sens de l'art. 24, al. 2, de
 l'ordonnance fédérale du 26
@@ -306,7 +307,7 @@ Fr.
 au plus au plus
 
 m) pour la délivrance du certificat
-d’hébergement ...........................
+d’hébergement...........................
 n) supplément pour le règlement d’un
 cas urgent ..................................
 
@@ -314,13 +315,11 @@ cas urgent ..................................
 
 15.-
 
---
-
 10.-
 
 10.-
 
---
+---
 
 SECTION 3 : Dispositions finales
 Art. 7 Le décret du 6 décembre 1978 fixant les taxes perçues en matière
@@ -341,6 +340,7 @@ Le secretaire : Jean-Claude Montavon
 5)
 6)
 7)
+8)
 
 Conformément à l’art. 23, al. 3, de la loi sur les émoluments, les montants des
 émoluments sont sujets à indexation; voir arrêtés du Gouvernement (RSJU 176.210.1;
@@ -350,7 +350,9 @@ RS 142.241
 RSJU 176.11
 RSJU 142.21
 RS 823.21
-er
-1 janvier 1985
+1er janvier 1985
+Nouvelle teneur selon le ch. X de l'annexe à la loi du 22 novembre 2006 portant
+application de la loi fédérale sur le partenariat enregistré entre personnes du même sexe
+(RSJU 211.2), en vigueur depuis le 1er janvier 2007
 
 4
