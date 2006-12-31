@@ -4,202 +4,119 @@ sr: "371"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/633"
 title: "Bundesgesetz vom 20. Juni 2003 über die Aufhebung von Strafurteilen gegen Flüchtlingshelfer zur Zeit des Nationalsozialismus"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/633/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-633-20040101-de-pdf-a.pdf"
-format: "pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/633/20070101/de/xml/fedlex-data-admin-ch-eli-cc-2003-633-20070101-de-xml-7.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die Aufhebung von Strafurteilen gegen
-Flüchtlingshelfer zur Zeit des Nationalsozialismus
-
 371
+
+Bundesgesetz *<br>*über die Aufhebung von Strafurteilen gegen <br>Flüchtlingshelfer zur Zeit des Nationalsozialismus
 
 vom 20. Juni 2003 (Stand am 1. Januar 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 60 Absatz 1 und 121 Absatz 1 der Bundesverfassung1,
-nach Einsicht in den Bericht der Kommission für Rechtsfragen des Nationalrates
-vom 29. Oktober 20022
-und in die Stellungnahme des Bundesrates vom 9. Dezember 20023,
+
+gestützt auf die Artikel 60 Absatz 1 und 121 Absatz 1 der Bundesverfassung[^1], <br>nach Einsicht in den Bericht der Kommission für Rechtsfragen des Nationalrates vom 29. Oktober 2002[^2] <br>und in die Stellungnahme des Bundesrates vom 9. Dezember 2002[^3],
+
 beschliesst:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand und Zweck
+###### Art. 1 Gegenstand und Zweck
 
-1 Dieses Gesetz regelt die Aufhebung von Strafurteilen gegen Personen, die zur Zeit
+<sup>1</sup> Dieses Gesetz regelt die Aufhebung von Strafurteilen gegen Personen, die zur Zeit des Nationalsozialismus verfolgten Menschen zur Flucht verholfen haben (Flüchtlingshelferinnen und Flüchtlingshelfer), sowie die Rehabilitierung dieser Personen.
 
-des Nationalsozialismus verfolgten Menschen zur Flucht verholfen haben (Flüchtlingshelferinnen und Flüchtlingshelfer), sowie die Rehabilitierung dieser Personen.
-2 Es bezweckt, Strafurteile aufzuheben, deren Verhängung heute als schwerwie-
+<sup>2</sup> Es bezweckt, Strafurteile aufzuheben, deren Verhängung heute als schwerwiegende Verletzung der Gerechtigkeit empfunden wird.
 
-gende Verletzung der Gerechtigkeit empfunden wird.
-Art. 2
+###### Art. 2 Begriff
 
-Begriff
+<sup>1</sup> Flüchtlingshelferinnen und -helfer im Sinne dieses Gesetzes sind Personen, welche verurteilt worden sind, weil sie verfolgten Menschen zur Zeit des Nationalsozialismus zur Flucht verhalfen oder Flüchtlinge beherbergten, ohne sie den Behörden zu melden.
 
-1 Flüchtlingshelferinnen und -helfer im Sinne dieses Gesetzes sind Personen, welche
+<sup>2</sup> Nicht als Flüchtlingshelferinnen und -helfer gelten Personen, welche verfolgte Menschen anlässlich der Fluchthilfe ausgenützt, im Stiche gelassen oder danach denunziert haben.
 
-verurteilt worden sind, weil sie verfolgten Menschen zur Zeit des Nationalsozialismus zur Flucht verhalfen oder Flüchtlinge beherbergten, ohne sie den Behörden zu
-melden.
-2 Nicht
+# 2. Abschnitt: Aufhebung der Strafurteile und Rehabilitierung
 
-als Flüchtlingshelferinnen und -helfer gelten Personen, welche verfolgte
-Menschen anlässlich der Fluchthilfe ausgenützt, im Stiche gelassen oder danach
-denunziert haben.
+###### Art. 3 Aufhebung der Strafurteile
 
-AS 2003 4261
-1
-SR 101
-2
-BBl 2002 7781
-3
-BBl 2003 490
+Sämtliche rechtskräftigen Urteile der Militärjustiz sowie ziviler Strafgerichte des Bundes und der Kantone gegen Flüchtlingshelferinnen und ‑helfer im Sinne der Artikel 1 und 2 sind aufgehoben.
 
-1
+###### Art. 4 Rehabilitierung
 
-371
+Alle Flüchtlingshelferinnen und ‑helfer im Sinne der Artikel 1 und 2 sind vollständig rehabilitiert.
 
-Flüchtlingshelfer zur Zeit des Nationalsozialismus
+###### Art. 5 Tateinheit mit anderen Straftaten
 
-2. Abschnitt: Aufhebung der Strafurteile und Rehabilitierung
-Art. 3
+Erfolgte die Verurteilung gleichzeitig wegen anderer Straftaten, so erfasst die Aufhebung auch diese, sofern sie auf Grund einer Gesamtwürdigung als untergeordnet erscheinen.
 
-Aufhebung der Strafurteile
+# 3. Abschnitt: Rehabilitierungskommission
 
-Sämtliche rechtskräftigen Urteile der Militärjustiz sowie ziviler Strafgerichte des
-Bundes und der Kantone gegen Flüchtlingshelferinnen und -helfer im Sinne der
-Artikel 1 und 2 sind aufgehoben.
-Art. 4
+###### Art. 6 Begnadigungskommission[^4] als Rehabilitierungskommission
 
-Rehabilitierung
+<sup>1</sup> Als Rehabilitierungskommission prüft und entscheidet die Begnadigungskommission der Bundesversammlung[^5] (Kommission) auf Gesuch hin oder von Amtes wegen, ob ein konkretes Strafurteil unter die Artikel 1 und 2 fällt.
 
-Alle Flüchtlingshelferinnen und -helfer im Sinne der Artikel 1 und 2 sind vollständig
-rehabilitiert.
-Art. 5
+<sup>2</sup> Soweit notwendig, kann die Kommission weitere Einzelheiten des Verfahrens regeln.
 
-Tateinheit mit anderen Straftaten
+###### Art. 7 Gesuch
 
-Erfolgte die Verurteilung gleichzeitig wegen anderer Straftaten, so erfasst die Aufhebung auch diese, sofern sie auf Grund einer Gesamtwürdigung als untergeordnet
-erscheinen.
+<sup>1</sup> Gesuche um Feststellung der Aufhebung eines konkreten Strafurteils sind an die Kommission zu richten.
 
-3. Abschnitt: Rehabilitierungskommission
-Art. 6
+<sup>2</sup>
 
-Begnadigungskommission4 als Rehabilitierungskommission
+Gesuche können gestellt werden:
 
-1 Als Rehabilitierungskommission prüft und entscheidet die Begnadigungskommis-
+- a. von der verurteilten Person beziehungsweise nach deren Tod von einer oder einem Angehörigen (Art. 110 Ziff. 1[^6] StGB[^7]);
+- b. von einer Organisation, die ihren Sitz in der Schweiz hat, schweizerisch beherrscht ist und sich dem Schutz der Menschenrechte oder der Aufarbeitung der schweizerischen Geschichte zur Zeit des Nationalsozialismus widmet.
 
-sion der Bundesversammlung5 (Kommission) auf Gesuch hin oder von Amtes
-wegen, ob ein konkretes Strafurteil unter die Artikel 1 und 2 fällt.
-2 Soweit
+<sup>3</sup> Die Organisation ist nicht berechtigt, ein Gesuch gegen den Willen der verurteilten Person oder, nach deren Tod, gegen den Willen einer oder eines Angehörigen zu stellen.
 
-notwendig, kann die Kommission weitere Einzelheiten des Verfahrens
+###### Art. 8 Frist
 
-regeln.
-Art. 7
+<sup>1</sup> Gesuche sind innerhalb einer Frist von fünf Jahren nach Inkrafttreten dieses Gesetzes einzureichen.
 
-Gesuch
+<sup>2</sup> Auf verspätet, jedoch spätestens innerhalb einer Frist von acht Jahren nach Inkrafttreten dieses Gesetzes eingereichte Gesuche kann die Kommission eintreten, wenn die Gründe für die Verspätung entschuldbar sind.
 
-1 Gesuche um Feststellung der Aufhebung eines konkreten Strafurteils sind an die
-
-Kommission zu richten.
-2 Gesuche können gestellt werden:
-
-4
-5
-6
-7
-
-2
-
-a.
-
-von der verurteilten Person beziehungsweise nach deren Tod von einer oder
-einem Angehörigen (Art. 110 Ziff. 16 StGB7);
-
-b.
-
-von einer Organisation, die ihren Sitz in der Schweiz hat, schweizerisch beherrscht ist und sich dem Schutz der Menschenrechte oder der Aufarbeitung
-der schweizerischen Geschichte zur Zeit des Nationalsozialismus widmet.
-
-Heute: Kommission für Begnadigungen und Zuständigkeitskonflikte.
-Heute: Kommission für Begnadigungen und Zuständigkeitskonflikte.
-Fassung gemäss Art. 334 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-SR 311.0
-
-Aufhebung von Strafurteilen
-
-371
-
-3 Die Organisation ist nicht berechtigt, ein Gesuch gegen den Willen der verurteilten
-
-Person oder, nach deren Tod, gegen den Willen einer oder eines Angehörigen zu
-stellen.
-Art. 8
-
-Frist
-
-1 Gesuche sind innerhalb einer Frist von fünf Jahren nach Inkrafttreten dieses Geset-
-
-zes einzureichen.
-2 Auf verspätet, jedoch spätestens innerhalb einer Frist von acht Jahren nach Inkraft-
-
-treten dieses Gesetzes eingereichte Gesuche kann die Kommission eintreten, wenn
-die Gründe für die Verspätung entschuldbar sind.
-Art. 9
-
-Nichteintreten
+###### Art. 9 Nichteintreten
 
 Auf ein Gesuch wird nicht eingetreten, wenn das entsprechende Urteil mit angemessenem Aufwand nicht mehr aufzufinden ist.
-Art. 10
 
-Feststellung des Sachverhalts
+###### Art. 10 Feststellung des Sachverhalts
 
-Die Kommission wirkt soweit erforderlich bei der Feststellung des Sachverhaltes
-mit.
-Art. 11
+Die Kommission wirkt soweit erforderlich bei der Feststellung des Sachverhaltes mit.
 
-Entscheid
+###### Art. 11 Entscheid
 
-1 Die Kommission trifft ihren Entscheid nach Recht und Billigkeit und in Würdi-
+<sup>1</sup> Die Kommission trifft ihren Entscheid nach Recht und Billigkeit und in Würdigung der besonderen Umstände des Einzelfalles.
 
-gung der besonderen Umstände des Einzelfalles.
-2 Stellt sie fest, dass ein konkretes Strafurteil unter die Artikel 1 und 2 fällt, so macht
+<sup>2</sup> Stellt sie fest, dass ein konkretes Strafurteil unter die Artikel 1 und 2 fällt, so macht sie das Dispositiv des Entscheids in geeigneter Weise bekannt. Die Bekanntmachung darf nicht ohne Zustimmung der Gesuchstellerin oder des Gesuchstellers erfolgen.
 
-sie das Dispositiv des Entscheids in geeigneter Weise bekannt. Die Bekanntmachung
-darf nicht ohne Zustimmung der Gesuchstellerin oder des Gesuchstellers erfolgen.
-3 Die Entscheide der Kommission sind letztinstanzlich.
+<sup>3</sup> Die Entscheide der Kommission sind letztinstanzlich.
 
-Art. 12
-
-Verfahrenskosten
+###### Art. 12 Verfahrenskosten
 
 Das Verfahren vor der Kommission ist kostenlos.
 
-4. Abschnitt: Rechtswirkungen der Aufhebung
-Art. 13
-Der Feststellungsentscheid über die Aufhebung von Strafurteilen begründet weder
-im Hinblick auf die ausgesprochenen Strafen noch auf allfällige Nebenstrafen oder
-indirekte Folgen der Strafurteile einen Anspruch auf Schadenersatz oder Genugtuung.
+# 4. Abschnitt: Rechtswirkungen der Aufhebung
 
-3
+###### Art. 13
 
-371
+Der Feststellungsentscheid über die Aufhebung von Strafurteilen begründet weder im Hinblick auf die ausgesprochenen Strafen noch auf allfällige Nebenstrafen oder indirekte Folgen der Strafurteile einen Anspruch auf Schadenersatz oder Genugtuung.
 
-Flüchtlingshelfer zur Zeit des Nationalsozialismus
+# 5. Abschnitt: Referendum und Inkrafttreten
 
-5. Abschnitt: Referendum und Inkrafttreten
-Art. 14
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
+###### Art. 14
 
-Datum des Inkrafttretens: 1. Januar 20048
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-8
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-4
+Datum des Inkrafttretens: 1. Januar 2004[^8]
 
-BRB vom 25. Nov. 2003 (AS 2003 4264)
+[^1]: SR 101
+[^2]: BBl 2002 7781
+[^3]: BBl 2003 490
+[^4]: Heute: Kommission für Begnadigungen und Zuständigkeitskonflikte.
+[^5]: Heute: Kommission für Begnadigungen und Zuständigkeitskonflikte.
+[^6]: Fassung gemäss Art. 334 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+[^7]: SR 311.0
+[^8]: BRB vom 25. Nov. 2003 (AS 2003 4264)
