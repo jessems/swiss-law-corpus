@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "713.11"
 title: "Verordnung zum Einführungsgesetz zum eidgenössischen Eisenbahngesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/80796/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/80797/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16357"
 format: "pdf"
 ---
@@ -238,11 +238,6 @@ Vollzugsbeginn
 Art. 20.
 1
 Diese Verordnung wird ab 1. Januar 1997 angewendet.
-Der Präsident der Regierung:
-lic. iur. Hans Ulrich Stöckling,
-Landammann
-Der Staatssekretär:
-Dr. Dieter J. Niedermann
 
 Anhang 121
 Abgeltungsberechtigte Linien
@@ -254,16 +249,14 @@ Linie Nr.
 
 Linie/Strecke
 
-850.75
-880.12
-880.16
-VBSG 7
+860.135
+860.151
+860.203
 VBSG 11
 
-Gossau-Mettendorf-Bruggen SG-St.Gallen HB
-St.Gallen-Engelburg
+St.Gallen-Abtwil (Linie 7)
+Gossau-Mettendorf-Bruggen-St.Gallen
 St.Gallen-Kronbühl-Wittenbach
-St.Gallen HB-Abtwil-St.Josefen
 St.Gallen HB-Mörschwil
 
 2.Agglomeration Rorschach-Arbon
@@ -272,17 +265,17 @@ Linie Nr.
 
 Linie/Strecke
 
-880.19
-880.35
-880.40
-880.45
-880.46
+860.244
+860.245
+860.246
+860.247
+860.248/249
 
-Arbon-Obersteinach
+Rorschach-Tübach-Horn-Steinach-Arbon
+Arbon-Obersteinach-Arbon
+Rorschach-Altenrhein-Rheineck
+Rorschach-Thal-Rheineck
 Rorschach-Rorschacherberg-Rorschach
-Rorschach-Tübach-Horn-Arbon
-Rheineck-Thal-Rorschach
-Rheineck-Altenrhein-Rorschach
 
 3.Agglomeration Heerbrugg-Altstätten
 
@@ -290,13 +283,13 @@ Linie Nr.
 
 Linie/Strecke
 
-880.50
-880.51
-880.55
+860.301
+860.302
+860.304
 
-Heerbrugg-St.Margrethen
-Heerbrugg-Berneck
 Heerbrugg-Marbach-Altstätten
+Heerbrugg-Berneck
+Heerbrugg-St.Margrethen
 
 4.Agglomeration Rüti-Jona-Rapperswil
 
@@ -304,16 +297,8 @@ Linie Nr.
 
 Linie/Strecke
 
-RA 1
-RA 2
-RA 3
-800.885
 800.887
 
-Rapperswil-Jona Kreuz-Busskirch-Rapperswil
-Rapperswil-Busskirch-Jonaport-Rapperswil
-Rapperswil-Hanfländer-Jona Rank
-Rüti ZH-Rapperswil
 Eschenbach-Rüti ZH
 
 5.Agglomeration Wil
@@ -322,13 +307,13 @@ Linie Nr.
 
 Linie/Strecke
 
-850.45
-850.57
-SBW 4a
+860.702
+SBW 707
+860.733
 
+Wil-Wilen b. Wil
+Wil-Bildfeld-Im Mösli
 Wil-Littenheid
-Wil-Wilen
-Wil-Bildfeld
 
 B.Linien des Regionalverkehrs
 1.Bahnlinien
@@ -343,22 +328,9 @@ Linie/Strecke
 735
 740
 754
-830
+830/835
 841
-
-Rapperswil-Pfäffikon SZ-(Einsiedeln)-Arth-Goldau
-Zürich-Pfäffikon SZ-Rapperswil
-Zürich-Meilen-Rapperswil
-Rapperswil-Ziegelbrücke
-Zürich-Uster-Rapperswil-Pfäffikon SZ
-Winterthur-Bauma-Rüti ZH-Rapperswil-Pfäffikon SZ
-Kreuzlingen-Weinfelden-Wil
-Frauenfeld-Wil
-
 845
-
-Romanshorn-Rorschach
-
 850
 852
 853
@@ -369,21 +341,34 @@ Romanshorn-Rorschach
 858
 859
 870
-880
-900
 
-Winterthur-Wil-St.Gallen
+Rapperswil-Pfäffikon SZ-(Einsiedeln)-Arth-Goldau
+Zürich-Pfäffikon SZ-Rapperswil
+Zürich-Meilen-Rapperswil
+Rapperswil-Ziegelbrücke
+Zürich-Uster-Wetzikon-Rapperswil-Pfäffikon SZ
+Winterthur-Bauma-Rüti ZH-Rapperswil-Pfäffikon SZ
+(Konstanz)-Kreuzlingen-Weinfelden-Wil
+Frauenfeld-Wil
+Romanshorn-Rorschach
+(Zürich)-Winterthur-Wil-St.Gallen
 Weinfelden-St.Gallen
-Wil-Wattwil-Nesslau-Neu St.Johann
+Wil-Nesslau-Neu St.Johann
 Gossau-Herisau-Appenzell-Wasserauen
 St.Gallen-Gais-Appenzell
-Altstätten Stadt-Gais
+Gais-Altstätten Stadt
 Rorschach-Heiden
 Rheineck-Walzenhausen
 St.Gallen-Speicher-Trogen
-Rapperswil-Wattwil-St.Gallen-Romanshorn
+Romanshorn-St.Gallen-Wattwil-Rapperswil
+
+880
+
 St.Gallen-Rorschach-Buchs-Sargans-Chur
-Ziegelbrücke-Sargans-Chur
+
+900
+
+(Zürich)-Ziegelbrücke-Sargans-Chur
 
 2.Strassentransportdienste
 
@@ -391,143 +376,151 @@ Linie Nr.
 
 Linie/Strecke
 
-735.10
-735.16
-735.20
-735.21
-735.25
-735.30
-735.35
-800.890
-840.75
-850.25
-850.26
-850.35
-850.36
-850.40
-850.50
-850.55
-850.60
-850.65
-850.70
-850.72
-850.73
-850.80
-850.85
-850.90
-853.30
-853.40
-853.50
-853.55
-853.60
-853.65
-853.70
-854.20
-857.10
-857.20
-857.30
-857.40
-857.60
-857.70
-870.30
-870.35
-870.40
-870.45
-870.60
-870.65
-870.70
-880.10
-880.15
-880.20
-880.24
-880.25
-880.52
+800.885
+860.120
+860.132/133
+860.152
+860.153
+860.154
+860.156
+860.180
+860.182
+860.183
+860.184
+860.185
+860.200-202
+860.205
+860.210/211
+860.221
+860.222
+860.223
+860.224/225
+860.226
+860.227
+860.240/241
+860.242/243
+860.300
+860.303
+860.331
+860.332
+860.333
+860.400
+860.410
+860.411
+860.430
+860.431
+860.432
+860.434
+860.441
+860.442
+860.450
+860.451
+860.452
+860.622
+860.630
+860.631
+860.632
+860.633
+860.634
+860.635
+860.636
+860.650
+860.720
+860.722
+860.724/725
+860.726
+860.730
+860.732
+860.734
+860.735
+860.740
+860.741
+860.751
+860.765/766
+860.767
 
+Rapperswil-Rüti ZH-Wald ZH-Eglingen
+Heiden-Eggersriet-St.Gallen-Engelburg
+St.Gallen-Engelburg-Hohfirst/Bernhardzell-Waldkirch
+Gossau-Herisau
+Gossau-Niederwil-Oberbüren
+Gossau-Arnegg-Niederbüren
+Gossau-Waldkirch
+Herisau-Hundwil-Stein-St.Gallen
+Brunnadern-Schönengrund-Waldstatt-Herisau
+St.Peterzell-Schönengrund-Schwellbrunn-Herisau
+Degersheim-Dicken-St.Peterzell
+St.Peterzell-Hemberg
+St.Gallen-Arbon-Steinach
+Häggenschwil-Winden-Lömmenschwil-Wittenbach
+St.Gallen-Mörschwil-Tübach-Steinach-Horn
+Heiden-Rehetobel-St.Gallen
+Heiden-Rheineck
+Heiden-Walzenhausen-Rheineck
+Heiden-Zelg/ Lachen-Walzenhausen-St.Margrethen
+Heiden-Heerbrugg
+Heiden-Altstätten
+Rorschach/ Rorschacherberg-Goldach-St.Gallen
+Rorschach-Goldach-Untereggen-St.Gallen
+Altstätten-Buchs
+Heerbrugg-Diepoldsau-Hohenems (A)
+Altstätten-Eichberg-Oberriet
+Altstätten-Kriessern-Montlingen-Oberriet
+Altstätten-St.Anton-Trogen
+Buchs-Sevelen-Sargans
+Buchs-Gams
+Gams-Sennwald
+Sargans-Wangs-Vilters
+Sargans-Mels-Riet
+Sargans-Mels-Weisstannen
+Sargans-Mels-Vermol
+Flums-Flumserberg Tannenbodenalp (Winterbetrieb)
+Walenstadt-Flums-Walenstadt
+Bad Ragaz-Fläsch-Maienfeld-Jenins-Landquart
+Bad Ragaz-Vättis-Gigerwald
+Bad Ragaz-Valens-Vasön
 Rapperswil-Eschenbach-Wattwil
-Uznach-Eschenbach-Goldingen
+Uznach-Eschenbach-Goldingen-Atzmännig
+Uznach-Neuhaus
 Uznach-Gommiswald-Ricken
 Uznach-Ernetschwil-Rieden
 Gommiswald-Gebertingen-(Ricken)
 Uznach-Benken-Reichenburg
 Uznach-Schänis-Ziegelbrücke
-Wald-Goldingen-Atzmännig
-Amriswil-Muolen
-Wil-Dussnang-Fischingen
-Wil-Eschlikon-Bichelsee-Dussnang-(Fischingen)
+Ziegelbrücke-Weesen-Amden
+Wil-Bronschhofen-Braunau
 Wil-Rossrüti-Wuppenau-Hosenruck
-Wil-Maugwil-Bronschhofen-Braunau
-Bischofszell-Uzwil-Zuckenriet-Zuzwil-Wil
-Wil-Rickenbach-Kirchberg-Gähwil
+Wil-Zuzwil-Niederhelfenschwil-Bischofszell/Uzwil
+Wil-Zuzwil-Henau-Uzwil
 Wil-Jonschwil-Uzwil
+Wil-Kirchberg-Gähwil
+Wil-Sirnach-Dussnang-Fischingen
+Wil-Sirnach-Eschlikon-Dussnang
 Uzwil-Oberbüren-Niederbüren-Bischofszell
-Uzwil-Henau-Zuzwil-Wil
-Niederuzwil-Uzwil-Oberbüren-Bichwil
-Flawil-Rindal
-Gossau-Waldkirch
-Gossau-Rietwies-Herisau
-Gossau-Niederwil-Oberbüren
-Gossau-Arnegg-Niederbüren
-Bütschwil-Mosnang-Mühlrüti/Libingen
-Bütschwil-Ganterschwil-Lütisburg-Bazenheid
-Lichtensteig-Krinau
-Lichtensteig-Dietfurt-Oberhelfenschwil-Brunnadern-Neckertal
+Niederuzwil-Uzwil-Oberuzwil-Bichwil
+Degersheim-Flawil
+Bütschwil-Mosnang-Libingen/ Mühlrüti
+Bütschwil-Ganterschwil-Lütisburg-Rindal-Flawil
+
+860.770
+
 Lichtensteig-Wattwil-Ebnat-Kappel
+
+860.771
+860.772
+860.780
+860.790
+860.791
+860.942
+860.950
+
+Lichtensteig-Dietfurt-Oberhelfenschwil-Brunnadern
+Lichtensteig-Krinau
 Wattwil-Hemberg
 Nesslau-Wildhaus-Buchs
-Nesslau-Ennetbühl-Schwägalp-(Urnäsch)
-Heiden-Eggersriet-St.Gallen
-Heiden-Rehetobel-St.Gallen
-Heiden-Rheineck
-Heiden-Walzenhausen-St.Margrethen
-Heiden-Heerbrugg
-Heiden-Altstätten
-Brunnadern-Neckertal-Schönengrund-Herisau
-St.Peterzell-Hemberg
-Degersheim-Flawil
-Degersheim-Dicken-St.Peterzell
-Herisau-Hundwil-Stein-St.Gallen
-(St.Pelagiberg)-Bernhardzell-Wittenbach
-Häggenschwil-Winden-Lömmenschwil-Wittenbach
-St.Gallen-Engelburg-Waldkirch
-St.Gallen-Arbon-Steinach
-St.Gallen-Mörschwil-Tübach-Steinach-Horn
-Rorschach/Rorschacherberg-Goldach-St.Gallen
-Rorschach-Goldach-Untereggen-St.Gallen
-Heerbrugg-Diepoldsau-Hohenems (A)
-
-880.60
-
-Altstätten-Trogen
-
-880.65
-880.70
-880.75
-880.77
-880.78
-900.20
-900.42
-900.50
-900.52
-900.54
-900.55
-900.60
-900.62
-900.65
-
-Altstätten-Eichberg-Oberriet
-Altstätten-Kriessern-Oberriet
-Heerbrugg-Altstätten-Buchs-Sargans
-Gams-Sennwald
-Buchs-Gams
-Ziegelbrücke-Weesen-Amden
-Flums-Flumserberg Tannenbodenalp (Winterbetrieb)
-Sargans-Mels-Weisstannen
-Sargans-Mels-Vermol
-Sargans-Mels-Riet
-Sargans-Wangs-Vilters
-Bad Ragaz-Valens-Vasön
-Bad Ragaz-Vättis-(Gigerwald)
-Bad Ragaz-Maienfeld-Landquart
+(Urnäsch)-Schwägalp-Nesslau
+Amriswil-Muolen
+Bischofszell-St.Pelagiberg-Bernhardzell-Wittenbach
 
 C.Linien des Ortsverkehrs mit regionaler Bedeutung
 1.Strassentransportdienste
@@ -536,27 +529,29 @@ Linie Nr.
 
 Linie/Strecke
 
-850.95
-880.57
-880.85
-880.99
-900.35
-900.40
-900.42
-900.61
-900.63
+800.994
+860.155
+860.330
+860.412
+860.420
+860.440
+860.441
+860.443
+860.453
+860.454
 
-Gossau-Hofegg-Walter Zoo
+Rapperswil-Kempraten-Wohnheim Balm-Jona
+Gossau-Walter Zoo
 Altstätten Bhf.-Altstätten Stadt
-Grabs-Grabserberg-(Voralp)
+Grabs-Grabserberg/ Voralp
 Trübbach-Oberschan-(Gonzen Palfris)
-Walenstadt-Walenstadtberg
-Flums-Flumserberg Saxli-Flums
+Flums-Flumserberg Portels-Flums
 Flums-Flumserberg Tannenbodenalp (Sommerbetrieb)
+Walenstadt-Walenstadtberg
 Bad Ragaz-Altes Bad Pfäfers
 Pfäfers-St.Margrethenberg22
 
-SBW 3a
+SBW 706
 VBSG 1
 VBSG 3
 VBSG 5
@@ -566,7 +561,7 @@ Wil-Wilerwald
 Stephanshorn-Bahnhof-Winkeln
 Bahnhof-Heiligkreuz
 Riethüsli-Bahnhof-Rotmonten
-HB Nord-Uni-Neudorf
+HB Nord-Rotmonten-Neudorf
 
 2.Schiffsverkehr
 
@@ -621,13 +616,13 @@ d) Normalspurbahnen
 
 Für die Zuordnung ist das Verkehrsmittel mit der höchsten Zahl
 Kurskilometer je Tag massgebend.
-
 3.Ausnahmen
 
 Die Bergbahn Rheineck-Walzenhausen, die Linie Altstätten-Gais, die
 Luftseilbahn Unterterzen-Tannenbodenalp AG und die Schiffsbetrieb
 Walensee AG werden den Motorwagen mit einem Gesamtgewicht26 über
 5000 kg bzw. mit über 20 Sitzplätzen (ausgenommen Führersitz)
+
 gleichgestellt.
 
 B.Verkehrszeit
@@ -720,8 +715,10 @@ der Kurse je Verkehrszeit wird mit der Richtzahl der entsprechenden
 Angebotskategorie multipliziert. Anschliessend wird die Summe dieser drei
 Produkte mit dem Verkehrsmittelfaktor multipliziert.
 
-1 In Vollzug ab 1. Januar 1997. Geändert durch Nachtrag vom 23. Oktober
-2001, nGS 36-88; II. Nachtrag vom 14. Dezember 2004, nGS 40-15.
+1 nGS 32-103. In Vollzug ab 1. Januar 1997. Geändert durch Nachtrag vom
+23. Oktober 2001, nGS 36-88; II. Nachtrag vom 14. Dezember 2004, nGS 40-
+
+15; III. Nachtrag vom 14. November 2006, nGS 42-21.
 2 sGS 713.1.
 3 Art. 26 Abs. 3 der eidgV über Abgeltungen, Darlehen und Finanzhilfen
 nach Eisenbahngesetz (Abgeltungsverordnung) vom 18. Dezember 1995, SR
@@ -751,7 +748,7 @@ die Durchführung von statistischen Erhebungen des Bundes vom 30. Juni
 18 nGS 25-68 (sGS 710.55).
 19 Art. 13 lit. c des GöV, sGS 710.5.
 20 nGS 25-58 (sGS 710.503).
-21 Fassung gemäss II. Nachtrag.
+21 Fassung gemäss III. Nachtrag.
 22 Ortsverkehr mit regionaler Bedeutung, solange die Linie vom Bundesamt
 für Verkehr als abgeltungsberechtigte Regionalverkehrslinie anerkannt wird.
 23 Fassung gemäss II. Nachtrag.
