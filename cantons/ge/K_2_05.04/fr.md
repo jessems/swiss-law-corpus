@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "K 2 05.04"
 title: "Règlement concernant l'admission des malades dans les établissements publics médicaux"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/177185/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/177188/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31578"
 format: "pdf"
 ---
 
 Règlement concernant l'admission des malades
 dans les établissements publics médicaux
+(RAMEPM)
 
 K 2 05.04
 
@@ -25,7 +26,7 @@ Art. 1 Admission des malades
 1 Conformément au but assigné à chacun d'eux par la loi, les établissements publics médicaux (ci-après : établissements) accueillent les ressortissants du canton et les personnes qui
 y sont domiciliées en tenant compte de l'affection dont ils sont atteints.
 2 Les établissements collaborent entre eux pour organiser l'admission ou le transfert des malades.
-3 Le chef du département de l'économie et de la santé arbitre les différends éventuels entre les établissements.
+3 Le chef du département de l'économie et de la santé (2) arbitre les différends éventuels entre les établissements.
 Art. 2 Urgence
 1 Est considéré comme cas d'urgence, au sens de l'article 15, alinéa 1, de la loi, la situation d'une personne non domiciliée dans le canton, victime lors de son passage dans celui-ci
 d'une maladie grave ou d'un accident rendant nécessaire une hospitalisation immédiate.
@@ -35,7 +36,8 @@ Conformément à l'article 15, alinéa 2, de la loi, les personnes non domicili�
 a) lorsqu'elles sont au bénéfice de conventions passées entre les établissements et la Fédération genevoise des caisses-maladie, la Caisse nationale suisse d'assurance en cas
 d'accidents, l'assurance-invalidité et l'assurance militaire fédérale;
 b) lorsqu'une convention intercantonale ou internationale à laquelle est partie l'Etat de Genève ou l'établissement le prévoit;
-c) les frontaliers régulièrement imposés à la source dans le canton, ainsi que leurs conjoints et leurs enfants mineurs;
+c) les frontaliers régulièrement imposés à la source dans le canton, ainsi que leurs enfants mineurs, leur conjoint ou leur partenaire enregistré (au sens de la loi fédérale sur le
+partenariat enregistré entre personnes du même sexe du 18 juin 2004);(3)
 d) les malades domiciliés dans un canton ne comportant pas d'hôpital universitaire, pour autant qu'ils ne puissent pas y trouver des services de soins spécialisés appropriés.
 Art. 4 Admission en chambre privée à l'hôpital cantonal universitaire
 1 L'admission des malades en chambre privée est liée aux possibilités d'accueil et à l'état du patient; elle est soumise à l'accord préalable du chef de service ou du directeur général.
@@ -49,7 +51,7 @@ Intitulé
 
 K 2 05.04
 
-R concernant l'admission des malades dans les établissements publics médicaux
+R concernant l’admission des malades dans les établissements publics médicaux
 
 Date d'adoption
 
@@ -60,8 +62,14 @@ Entrée en vigueur
 01.01.1985
 
 22.12.1993
+28.02.2006
+01.11.2006
 
 01.01.1994
+28.02.2006
+01.01.2007
 
-Modification :
+Modifications :
 1. n.t. : dénomination du département (1/3)
+2. n.t. : rectification selon 7C/1, B 2 05 (1)
+3. n.t. : 3/c
