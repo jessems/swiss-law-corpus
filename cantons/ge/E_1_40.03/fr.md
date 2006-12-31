@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "E 1 40.03"
 title: "Règlement concernant les objets trouvés"
 lang: "fr"
-version: "1999-03-27"
-source: "https://www.lexfind.ch/tolv/170146/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/170149/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30915"
 format: "pdf"
 ---
 
 Règlement concernant les objets trouvés
+(RObjT)
 
 E 1 40.03
 
@@ -21,7 +22,7 @@ Le CONSEIL D'ETAT de la République et canton de Genève,
 vu l'article 11, alinéa 2, lettre b, et 3, de la loi d'application du code civil et du code des obligations, du 7 mai 1981,
 arrête :
 Art. 1 Autorité compétente
-Le département des institutions (ci-après : département) est compétent pour toutes les mesures à prendre concernant les choses trouvées.
+Le département des institutions (10) (ci-après : département) est compétent pour toutes les mesures à prendre concernant les choses trouvées.
 Art. 2 Publicité et recherches
 1 Celui qui trouve une chose perdue est tenu soit d'informer le propriétaire s'il le connaît, soit de la déposer auprès de la police ou du service cantonal des objets trouvés, lorsque sa
 valeur excède manifestement 10 F.(3)
@@ -40,55 +41,83 @@ l'échéance précitée, sous peine de forclusion, pour autant que le propriéta
 6 Les objets nominatifs et personnels ne peuvent pas faire l'objet d'une restitution à l'inventeur. (8)
 Art. 4 (3) Emoluments
 1 Le département est autorisé à percevoir un émolument lors de la restitution des objets perdus, à titre de participation aux frais de garde et de dossier.
-2 Cet émolument est de 5% de la valeur estimée de l'objet, mais au minimum de 8 F et au maximum de 2 000 F. (9)
+2 Cet émolument est de 5% de la valeur estimée de l'objet, mais au minimum de 10 F et au maximum de 4 000 F. (11)
 3 Les frais de convocations sont de 5 F et ceux de port de 1 F pour les personnes résidant en Suisse et de 2 F pour celles résidant à l'étranger, sous réserve du barème postal en
 vigueur. (6)
-4 Les frais pour l'envoi de récompense par bulletin postal sont facturés 5 F, port en sus. (6)
-5 Le paiement des frais effectué au moyen d'un chèque est facturé 20 F. (6)
+4 Les frais pour l'envoi de récompense par bulletin postal sont facturés 20 F, port en sus. (11)
+5 Le paiement des frais effectués au moyen d'un mandat ou virement international est facturé 20 F. (11)
 6 La participation pour prise en charge et expédition, port en sus, est facturée comme suit :
-a)
+a) à destination de la Suisse
 
-à destination de la Suisse
+30 F
 
-20 F
+b) à destination de l'étranger
 
-b)
+40 F(11)
 
-à destination de l'étranger
-
-40 F(6)
-
-7 Toute demande écrite de recherche est facturée 20 F. Elle fait l'objet d'une ouverture de dossier valable un mois suivie d'une réponse. (6)
+7 Toute demande écrite de recherche est facturée 40 F. Elle fait l'objet d'une ouverture de dossier valable 1 mois suivie d'une réponse. (11)
 8 Les recherches et convocations par téléphone, télécopie ou correspondance en vue de déterminer le domicile du propriétaire ou de l'inventeur sont facturées 10 F pour la Suisse et
 20 F pour les autres pays.(9)
 9 Toute demande de livraison d'objet à domicile (possible uniquement en ville de Genève, ainsi que dans la zone aéroportuaire, et sous réserve de la disponibilité du service compétent)
-est facturée 50 F, en plus des autres frais.(9)
-Art. 5 (3) Frais d'expertise et d'estimation
+est facturée 70 F, en plus des autres frais.(11)
+Art. 5 (11) Frais d'expertise et d'estimation
 Le département est autorisé à percevoir un émolument destiné à amortir les frais occasionnés pour les travaux d'estimation et d'expertise lors de la restitution de bijoux, d'ouvrages en
 métaux précieux ou autres objets de valeur, selon le barème suivant :
-Pour un objet
+Pour un objet d'une valeur de :
 
 Taxe à percevoir :
 
-d'une valeur de :
-1 F à 50 F 8 F par pièce
-51 F à 100 F 10 F par pièce
-101 F à 200 F 12 F par pièce
-201 F à 300 F 14 F par pièce
-301 F à 400 F 16 F par pièce
-401 F à 500 F 18 F par pièce
-501 F à 600 F 20 F par pièce
-601 F à 700 F 22 F par pièce
-701 F à 800 F 24 F par pièce
-801 F à 900 F 26 F par pièce
-901 F à 1000 F 28 F par pièce
-Plus de 1000 F 3% de la valeur estimée de l'objet
+1 F à 50 F
+
+10 F par pièce
+
+51 F à 100 F
+
+12 F par pièce
+
+101 F à 200 F
+
+14 F par pièce
+
+201 F à 300 F
+
+16 F par pièce
+
+301 F à 400 F
+
+18 F par pièce
+
+401 F à 500 F
+
+20 F par pièce
+
+501 F à 600 F
+
+22 F par pièce
+
+601 F à 700 F
+
+24 F par pièce
+
+701 F à 800 F
+
+26 F par pièce
+
+801 F à 900 F
+
+28 F par pièce
+
+901 F à 1 000 F
+
+30 F par pièce
+
+Plus de 1 000 F 4% de la valeur estimée de l'objet
 
 Art. 6 Récompense
 Il est perçu, à l'intention de l'inventeur, une récompense évaluée à 10% de la valeur globale de l'objet.
-Art. 6A (4) Taxes
-1 Il est perçu une taxe de 20 F pour toute attestation délivrée au guichet du service cantonal des objets trouvés. (7)
-2 L'attestation écrite, envoyée par poste, est délivrée moyennant une taxe de 25 F pour la Suisse et de 30 F pour l'étranger. (6)
+Art. 6A (11) Taxes
+1 Il est perçu une taxe de 30 F pour toute attestation délivrée au guichet du service cantonal des objets trouvés.
+2 L'attestation écrite, envoyée par poste, est délivrée moyennant une taxe de 40 F pour la Suisse et de 50 F pour l'étranger.
 Art. 7 Clause abrogatoire
 Le règlement concernant les frais de garde, les taxes administratives et postales ainsi que la récompense pour les objets trouvés, du 14 octobre 1987, est abrogé.
 
@@ -117,6 +146,8 @@ Entrée en vigueur
 26.07.1995
 10.01.1996
 23.03.1999
+28.02.2006
+13.12.2006
 
 04.10.1990
 05.01.1990
@@ -127,6 +158,8 @@ Entrée en vigueur
 05.08.1995
 18.01.1996
 27.03.1999
+28.02.2006
+01.01.2007
 
 Modifications :
 1. n. : 6A
@@ -138,3 +171,5 @@ Modifications :
 7. n.t. : 6A/1
 8. n. : 3/6; n.t. : 3/5
 9. n. : 4/9; n.t. : 4/2, 4/8
+10. n.t. : rectification selon 7C/1, B 2 05 (1)
+11. n.t. : 4/2, 4/4, 4/5, 4/6, 4/7, 4/9, 5, 6A
