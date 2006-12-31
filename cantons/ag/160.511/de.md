@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "160.511"
 title: "Verordnung über die Allgemeinen Versicherungsbedingungen Unfall und Haftpflicht der Kantonalen Unfallversicherungskasse"
 lang: "de"
-version: "1997-11-28"
-source: "https://www.lexfind.ch/tolv/2680/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/2682/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/874"
 format: "pdf"
 ---
@@ -333,8 +333,6 @@ f)
 
 Todesfall
 
-8
-
 benden körperlichen oder geistigen Beeinträchtigung unter Berücksichtigung der Arbeitsunfähigkeit der versicherten Person festgelegt.
 Bei einer Invalidität von mehr als 25 % erhöht sich das gemäss Police
 versicherte Kapital wie folgt:
@@ -523,12 +521,19 @@ auf
 § 11
 Führt der Unfall innerhalb von 2 Jahren zum Tod, bezahlt die KUK das
 auf der Police aufgeführte Kapital an
-a) den Ehegatten bzw. die Eltern;
+a) 1) den Ehegatten, den eingetragenen Partner bzw. die Eltern;
 b) bei deren Fehlen an die Kinder bzw. die Geschwister.
 2
 Fehlen Bezugsberechtigte, werden die Bestattungskosten bis zu einem
 Betrag von Fr. 5'000.– übernommen.
 1
+
+1) Fassung gemäss Ziffer 4 der Verordnung über die Anpassungen der kantonalen
+
+Verordnungen an das Partnerschaftsgesetz vom 13. September 2006, in Kraft
+seit 1. Januar 2007 (AGS 2006 S. 179).
+
+8
 
 V AVB KUK
 
