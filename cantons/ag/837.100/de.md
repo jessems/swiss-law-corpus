@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "837.100"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/1944/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/1947/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/726"
 format: "pdf"
 ---
@@ -179,8 +179,7 @@ die persönlichen und familiären Verhältnisse im Zeitpunkt der Gesuchstellung 
 
 § 15
 1
-Übersteigen die Richtprämien für die obligatorische Krankenpflegeversicherung der Versicherten zuzüglich der Richtprämien für ihren in
-1) Eingefügt durch Gesetz vom 31. August 1999, in Kraft seit 1. Januar 2000
+Übersteigen die Richtprämien für die obligatorische Krankenpflegeversicherung der Versicherten zuzüglich der Richtprämien für ihren in unge1) Eingefügt durch Gesetz vom 31. August 1999, in Kraft seit 1. Januar 2000
 
 (AGS 1999 S. 391).
 2) Eingefügt durch Gesetz vom 31. August 1999, in Kraft seit 1. Januar 2000
@@ -199,11 +198,11 @@ EG Krankenversicherung (EG KVG)
 
 837.100
 
-ungetrennter Ehe lebenden Ehegatten und die Kinder, für deren Unterhalt
-die Versicherten zur Hauptsache aufkommen, den vom Grossen Rat
-gemäss § 13 festgesetzten Prozentsatz, so übernimmt der Kanton den
-Differenzbetrag, sofern dieser einen vom Regierungsrat festgesetzten
-Mindestbetrag übersteigt.
+trennter Ehe lebenden Ehegatten und die Kinder, für deren Unterhalt die
+Versicherten zur Hauptsache aufkommen, den vom Grossen Rat gemäss
+§ 13 festgesetzten Prozentsatz, so übernimmt der Kanton den Differenzbetrag, sofern dieser einen vom Regierungsrat festgesetzten
+Mindestbetrag übersteigt. Die gleiche Regelung gilt bei eingetragenen
+Partnerschaften. 1)
 2
 Die Prämienverbilligung darf die effektiven Prämien für die obligatorische Krankenversicherung nicht übersteigen.
 3
@@ -215,7 +214,7 @@ Einkommen,
 und einem Fünftel des steuerbaren Vermögens.
 Bemessung
 2
-Basis für die Berechnung bildet die letzte definitive Steuerveranlagung. 1)
+Basis für die Berechnung bildet die letzte definitive Steuerveranlagung. 2)
 3
 Wurde vor dem in § 17 Abs. 1 festgesetzten Stichtag eine Zwischenveranlagung vorgenommen, ist auf diese abzustellen. Liegt erst eine
 provisorische Zwischenveranlagung vor, gilt diese.
@@ -223,7 +222,7 @@ provisorische Zwischenveranlagung vor, gilt diese.
 Weicht das in einem späteren Zeitpunkt rechtskräftig festgesetzte steuerbare Einkommen oder Vermögen wesentlich von dem der Mitteilung oder
 Verfügung gemäss § 20 zu Grunde liegenden steuerbaren Einkommen
 oder Vermögen ab, kann ein Antrag auf Nachvergütung gestellt werden.
-§ 17 2)
+§ 17 3)
 1
 Der Anspruch ist bis zum 31. Mai des Vorjahres, bezogen auf das Jahr Geltendmachung
 der Prämienverbilligung, bei der für die Wohngemeinde zuständigen des Anspruchs
@@ -234,14 +233,14 @@ Dem Gesuch sind die massgebende Steuerveranlagung oder Bescheinigung des Steuera
 3
 Quellenbesteuerte Personen, die nicht der ordentlichen Besteuerung
 unterliegen, haben über ihr steuerbares Einkommen eine Bescheinigung
-des Kantonalen Steueramtes sowie über allfälliges steuerbares Vermögen
-die Steuerveranlagung gemäss § 16 Abs. 1 einzureichen.
-4
-Bei nachweisbarer Veränderung des Erwerbseinkommens um mindestens 20 % auf eine Dauer von mindestens 6 Monaten durch einkom1) Fassung gemäss Gesetz vom 31. August 1999, in Kraft seit 1. Januar 2000
+1) Fassung
 
-(AGS 1999 S. 391).
+gemäss Ziffer 10 der Verordnung über den Vollzug des
+Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
+2006 S. 117).
 2) Fassung gemäss Gesetz vom 31. August 1999, in Kraft seit 1. Januar 2000
-
+(AGS 1999 S. 391).
+3) Fassung gemäss Gesetz vom 31. August 1999, in Kraft seit 1. Januar 2000
 (AGS 1999 S. 391).
 
 5
@@ -250,7 +249,10 @@ Bei nachweisbarer Veränderung des Erwerbseinkommens um mindestens 20 % auf eine
 
 EG Krankenversicherung (EG KVG)
 
-mensmindernde Ereignisse oder bei Änderung der Zahl der Bezugsberechtigten kann ein Antrag auf Prämienverbilligung oder, sofern bereits
+des Kantonalen Steueramtes sowie über allfälliges steuerbares Vermögen
+die Steuerveranlagung gemäss § 16 Abs. 1 einzureichen.
+4
+Bei nachweisbarer Veränderung des Erwerbseinkommens um mindestens 20 % auf eine Dauer von mindestens 6 Monaten durch einkommensmindernde Ereignisse oder bei Änderung der Zahl der Bezugsberechtigten kann ein Antrag auf Prämienverbilligung oder, sofern bereits
 ein Anspruch besteht, auf Nachvergütung gestellt werden. Der Anspruch
 besteht ab dem Monat des Eintritts der Veränderung.
 5
@@ -275,8 +277,6 @@ Berechnung,
 Mitteilung
 und Anzeige
 
-Vergütung
-
 6
 
 § 18
@@ -298,18 +298,19 @@ beigebracht, so ist der Anspruch auf die Prämienverbilligung verwirkt.
 § 20
 Die ASVA berechnet die Prämienverbilligung und teilt sie den
 anspruchsberechtigten Personen und deren Versicherern mit.
-§ 21
-Die Versicherer bringen die Prämienverbilligung gemäss § 20 im
-Folgejahr von den Prämien in Abzug.
-2
-Versicherten, deren Versicherer im Sinne von Art. 65 Abs. 3 KVG die
-Mitwirkung gemäss Absatz 1 verweigern, zahlt die ASVA die Prämienverbilligung jährlich aus.
-1
 
 EG Krankenversicherung (EG KVG)
 
 837.100
 
+§ 21
+1
+Die Versicherer bringen die Prämienverbilligung gemäss § 20 im Vergütung
+Folgejahr von den Prämien in Abzug.
+2
+Versicherten, deren Versicherer im Sinne von Art. 65 Abs. 3 KVG die
+Mitwirkung gemäss Absatz 1 verweigern, zahlt die ASVA die Prämienverbilligung jährlich aus.
+3
 Bei Zuzügern und Zuzügerinnen aus einem anderen Kanton oder aus
 dem Ausland kann die Prämienverbilligung im ersten Auszahlungsjahr
 durch die ASVA direkt ausbezahlt werden, soweit die Fristen nach § 17
@@ -317,8 +318,6 @@ nicht eingehalten werden können. Der Regierungsrat regelt die Einzelheiten.
 4
 Prämienverbilligungen im Rahmen von § 13 Abs. 3 und 4 sowie § 17
 Abs. 4 können direkt ausbezahlt werden. 1)
-3
-
 § 22
 1
 Zur Gewährleistung der zweckmässigen Verwendung der Prämien- Drittauszahlung
@@ -346,11 +345,6 @@ spätestens fünf Jahre nach deren Auszahlung.
 Wird die Rückforderung aus einer strafbaren Handlung hergeleitet, für
 welche das Strafrecht eine längere Verjährung festsetzt, so ist diese Frist
 auch für die Rückforderung massgebend.
-§ 24
-1
-Der Vollzug der Prämienverbilligung wird im Rahmen eines Leistungs- Organisation
-auftrages des Regierungsrates der ASVA und mit Vertrag den Versicherern übertragen.
-
 1) Eingefügt durch Gesetz vom 31. August 1999, in Kraft seit 1. Januar 2000
 
 (AGS 1999 S. 391).
@@ -359,11 +353,7 @@ auftrages des Regierungsrates der ASVA und mit Vertrag den Versicherern übertra
 
 837.100
 
-EG Krankenversicherung (EG KVG)
-
-2
-Das Gesundheitsdepartement 1) schliesst die entsprechenden Verträge mit
-der ASVA und den Versicherern ab und überwacht deren Vollzug.
+Organisation
 
 Information
 
@@ -375,8 +365,14 @@ Bund und Kanton
 
 Rückvergütung
 
-Verwaltungsentschädigung
+EG Krankenversicherung (EG KVG)
 
+§ 24
+1
+Der Vollzug der Prämienverbilligung wird im Rahmen eines Leistungsauftrages des Regierungsrates der ASVA und mit Vertrag den Versicherern übertragen.
+2
+Das Gesundheitsdepartement 1) schliesst die entsprechenden Verträge mit
+der ASVA und den Versicherern ab und überwacht deren Vollzug.
 § 25
 Die ASVA und deren Zweigstellen sorgen zusammen mit den Versicherern für eine angemessene Information der Bevölkerung über die Möglichkeiten der Prämienverbilligung.
 § 26
@@ -406,10 +402,6 @@ Der Kanton vergütet den Versicherern periodisch die Beiträge auf Grund
 der abgerechneten Prämienverbilligungen.
 2
 Es können vierteljährliche Akontozahlungen geleistet werden.
-§ 29
-1
-Der Kanton richtet der ASVA eine kostendeckende Verwaltungsentschädigung aus. Diese wird vom Regierungsrat jeweils mit der
-Jahresschlussrechnung nach Anhörung der ASVA festgesetzt.
 
 1) Heute: Departement Gesundheit und Soziales
 2) Heute: Departement Gesundheit und Soziales
@@ -420,6 +412,10 @@ EG Krankenversicherung (EG KVG)
 
 837.100
 
+§ 29
+1
+Der Kanton richtet der ASVA eine kostendeckende Verwaltungs- Verwaltungsentschädigung aus. Diese wird vom Regierungsrat jeweils mit der entschädigung
+Jahresschlussrechnung nach Anhörung der ASVA festgesetzt.
 2
 Der Kanton richtet den Versicherern eine Verwaltungsentschädigung
 aus. Deren Höhe richtet sich nach dem ausgewiesenen zusätzlichen Aufwand.
@@ -451,11 +447,6 @@ Beschwerde erhoben werden. 3)
 4
 Im Übrigen gelten, insbesondere bezüglich Verfahren und Kosten, die
 Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968 4). 5)
-§ 32
-Das Kantonale Versicherungsgericht ist im Rahmen des KVG für die Weitere
-Entscheidung von Streitigkeiten der Versicherer unter sich, mit Versi- Rechtsstreitigkeiten
-cherten oder mit Dritten zuständig.
-1
 
 1) Heute: Departement Gesundheit und Soziales
 2) Heute: Departement Gesundheit und Soziales
@@ -471,57 +462,62 @@ cherten oder mit Dritten zuständig.
 
 837.100
 
+Weitere
+Rechtsstreitigkeiten
+
 EG Krankenversicherung (EG KVG)
 
+§ 32
+1
+Das Kantonale Versicherungsgericht ist im Rahmen des KVG für die
+Entscheidung von Streitigkeiten der Versicherer unter sich, mit Versicherten oder mit Dritten zuständig.
+2
 Es ist auch für die Entscheidung von Streitigkeiten aus Zusatzversicherungen zur obligatorischen Krankenpflegeversicherung zuständig.
 3
 Der Grosse Rat regelt das Verfahren.
-2
 
 I. Strafbestimmung
-
+§ 33
 Strafbestimmung
 
-§ 33
-1
-Mit Haft oder Busse bis Fr. 20'000.– wird bestraft,
+Mit Busse bis Fr. 20'000.– wird bestraft 1),
 a) wer durch unwahre oder unvollständige Angaben oder in anderer
 Weise für sich oder andere Leistungen nach diesem Gesetz erwirkt;
 b) wer, mit der Durchführung dieses Gesetzes betraut, die Schweigepflicht verletzt.
 2
 Gehilfenschaft und Versuch sind strafbar.
 3
-Im Übrigen gelten die Vorschriften des Schweizerischen Strafgesetzbuches 1) betreffend Übertretungen.
+Im Übrigen gelten die Vorschriften des Schweizerischen Strafgesetzbuches 2) betreffend Übertretungen.
+1
 
 K. Übergangs- und Schlussbestimmungen
 
 Auszahlung
 im Jahr 1996
 
-Änderung und
-Aufhebung
-bisherigen Rechts
-
 § 34
 Für das Jahr 1996 wird den Versicherten die Prämienverbilligung auf
 Grund der Gesuche für das Jahr 1997 ausbezahlt. Sie entspricht der
 Prämienverbilligung für das Jahr 1997.
+
+Änderung und
+Aufhebung
+bisherigen Rechts
+
 § 35
 1
 Mit dem Inkrafttreten dieses Gesetzes sind aufgehoben:
 a) § 11 des Gesetzes über den Bau, Ausbau und Betrieb sowie die
 Finanzierung der Spitäler und Krankenheime (Spitalgesetz) vom
-19. Oktober 1971 2);
-b) die Verordnung des Grossen Rates über den Vollzug des Bundesgesetzes über die Kranken- und Unfallversicherung vom 10. März
-1947 3);
-c) § 4a des Spitalgesetzes 4) und § 56 Abs. 1 des Gesundheitsgesetzes
-vom 10. November 1987 5), soweit sie den Anspruch der «Heilbäder»
+19. Oktober 1971 3);
 
-1) SR 311.0
-2) AGS Bd. 7 S. 719; Bd. 12 S. 575; 1995 S. 143 (SAR 331.100)
-3) AGS Bd. 3 S. 531; Bd. 6 S. 265 (SAR 837.110)
-4) AGS Bd. 7 S. 719; Bd. 12 S. 575; 1995 S. 143 (SAR 331.100)
-5) AGS Bd. 12 S. 553; 1995 S. 146 (SAR 301.100)
+1) Fassung des Einleitungssatzes gemäss Ziffer I./17. der Übergangsverordnung
+
+über die Umsetzung der neuen Bundesgesetzgebung im Strafrecht und
+Strafprozessrecht vom 22. November 2006, in Kraft seit 1. Januar 2007 (AGS
+2006 S. 332).
+2) SR 311.0
+3) AGS Bd. 7 S. 719; Bd. 12 S. 575; 1995 S. 143 (SAR 331.100)
 
 10
 
@@ -529,10 +525,16 @@ EG Krankenversicherung (EG KVG)
 
 837.100
 
+b)
+
+die Verordnung des Grossen Rates über den Vollzug des Bundesgesetzes über die Kranken- und Unfallversicherung vom 10. März
+1947 1);
+c) § 4a des Spitalgesetzes 2) und § 56 Abs. 1 des Gesundheitsgesetzes
+vom 10. November 1987 3), soweit sie den Anspruch der «Heilbäder»
 auf Betriebsbeiträge betreffen und Art. 49 Abs. 1 und 2 KVG auch
 auf Rheumakliniken Anwendung finden.
 2
-Das Gesundheitsgesetz vom 10. November 1987 1) wird wie folgt geändert:
+Das Gesundheitsgesetz vom 10. November 1987 4) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 36
 Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat Inkrafttreten
@@ -540,9 +542,12 @@ in Kraft gesetzt und ist in der Gesetzessammlung zu publizieren.
 
 Angenommen in der Volksabstimmung vom 26. November 1995,
 28. November 1999.
-Inkrafttreten: 1. Februar 1996 2)
+Inkrafttreten: 1. Februar 1996 5)
 
-1) AGS Bd. 12 S. 553; 1995 S. 146 (SAR 301.100)
-2) RRB vom 15. Januar 1996 (AGS 1996 S. 45).
+1) AGS Bd. 3 S. 531; Bd. 6 S. 265 (SAR 837.110)
+2) AGS Bd. 7 S. 719; Bd. 12 S. 575; 1995 S. 143 (SAR 331.100)
+3) AGS Bd. 12 S. 553; 1995 S. 146 (SAR 301.100)
+4) AGS Bd. 12 S. 553; 1995 S. 146 (SAR 301.100)
+5) RRB vom 15. Januar 1996 (AGS 1996 S. 45).
 
 11
