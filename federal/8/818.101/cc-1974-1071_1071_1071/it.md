@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071"
 title: "Legge federale del 18 dicembre 1970 per la lotta contro le malattie trasmissibili dell'uomo (Legge sulle epidemie)"
 short: "LEp"
 lang: "it"
-version: "2006-10-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071/20061007/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1071_1071_1071-20061007-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1071_1071_1071-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dell’uomo
 818.101
 
 (Legge sulle epidemie)
-del 18 dicembre 1970 (Stato 17 ottobre 2006)
+del 18 dicembre 1970 (Stato 1° gennaio 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 capoverso 1, 118 capoverso 2, 119, 120 e 123
@@ -121,7 +121,7 @@ Introdotto dal n. 5 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug.
 (RU 1997 1155 1176; FF 1993 II 1213).
 Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento
 delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici
-(non pubblicato). Di tale modificazione è tenuto conto in tutto il presente testo.
+(non pubblicato). Di tale modifica è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. 5 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
 (RU 1997 1155 1176; FF 1993 II 1213).
 
@@ -177,11 +177,11 @@ le malattie trasmissibili, sempre che non lo possa garantire con i provvedimenti
 
 Introdotto dall’all. al DF del 22 mar. 1996 concernente il controllo del sangue, dei suoi
 derivati e degli espianti, in vigore dal 1° ago. 1996 e al massimo fino al 31 dic. 2005
-(RS 818.111). Nuovo testo giusta il n. II 6 dell’all. alla LF del 15 dic. 2000 sugli agenti
-terapeutici, in vigore dal 1° gen. 2002 (RS 812.21).
+[RU 1996 2296]. Nuovo testo giusta il n. II 6 dell’all. alla LF del 15 dic. 2000 sugli
+agenti terapeutici, in vigore dal 1° gen. 2002 (RS 812.21).
 Introdotto dall’all. al DF del 22 mar. 1996 concernente il controllo del sangue, dei suoi
 derivati e degli espianti, in vigore dal 1° ago. 1996 e al massimo fino al 31 dic. 2005
-(RS 818.111). Nuovo testo giusta il n. II 6 dell’all. alla LF del 15 dic. 2000 sugli agenti
+[RU 1996 2296]. Nuovo testo giusta il n. II 6 dell’all. alla LF del 15 dic. 2000 sugli agenti
 terapeutici, in vigore dal 1° gen. 2002 (RS 812.21).
 Nuovo testo giusta il n. II 6 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici,
 in vigore dal 1° gen. 2002 (RS 812.21).
@@ -251,8 +251,8 @@ specializzato
 
 1 Ogni Cantone deve affidare la direzione dei provvedimenti contro le
 
-malattie trasmissibili a un medico idoneo (medico cantonale).
-A quest’ultimo devono essere dati la formazione speciale e il perfezionamento necessari alla sua attività.
+malattie trasmissibili a un medico idoneo (medico cantonale). A quest’ultimo devono essere dati la formazione speciale e il perfezionamento
+necessari alla sua attività.
 2 I Cantoni possono convenire di assumere in comune personale spe-
 
 cializzato.
@@ -459,7 +459,6 @@ persone contagiate o malate.
 2 L’Ufficio federale della sanità pubblica è autorizzato, nell’ambito del
 
 capoverso 1, a comunicare dati personali ai medici incaricati di curare
-malattie trasmissibili, ai medici cantonali e ad altre autorità incaricate di
 19
 
 Nuovo testo giusta il n. III 2 della LF del 24 mar. 2000 concernente l’istituzione e
@@ -472,6 +471,7 @@ l’adeguamento di basi legali per il trattamento di dati personali, in vigore d
 
 Lotta contro le malattie
 
+malattie trasmissibili, ai medici cantonali e ad altre autorità incaricate di
 svolgere compiti sanitari, nonché a istituzioni svizzere ed estere del
 settore sanitario.
 3 Prende i provvedimenti tecnici e organizzativi necessari per garantire
@@ -558,9 +558,9 @@ confinamento
 1 Chi
 
 utilizza agenti patogeni che non ha diritto né di immettere
-nell’ambiente a titolo sperimentale, né di mettere in commercio (art.
-29a), deve adottare tutte le necessarie misure di confinamento, tenuto
-conto della pericolosità di questi agenti patogeni.
+nell’ambiente a titolo sperimentale, né di mettere in commercio
+(art. 29a), deve adottare tutte le necessarie misure di confinamento,
+tenuto conto della pericolosità di questi agenti patogeni.
 
 2 Il Consiglio federale subordina a notifica o autorizzazione l’utilizza-
 
@@ -672,8 +672,8 @@ RS 814.91
 Abrogato dal n. II 6 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici (RS 812.21).
 Introdotto dall’all. al DF del 22 mar. 1996 concernente il controllo del sangue, dei suoi
 derivati e degli espianti, in vigore dal 1° ago. 1996 e al massimo fino al 31 dic. 2005
-(RS 818.111). Abrogato dal n. II 6 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici
-(RS 812.21).
+[RU 1996 2296]. Abrogato dal n. II 6 dell’all. alla LF del 15 dic. 2000 sugli agenti
+terapeutici (RS 812.21).
 Abrogato dal n. II 3 dell’all. alla L del 15 dic. 2000 sui prodotti chimici, con effetto dal
 1° ago. 2005 (RS 813.1; RU 2005 2293).
 Abrogato dal n. I 2 della LF del 5 ott. 1984 che abolisce i sussidi di poco conto in materia di
@@ -692,11 +692,12 @@ nella legge federale del 20 marzo 198134 sull’assicurazione contro gli infortu
 
 c.
 
-nella legge federale del 19 giugno 199235 sull’assicurazione militare.
+nella legge federale del 19 giugno 199235 sull’assicurazione
+militare.
 
-3 Se le condizioni di cui al capoverso 2 non sono soddisfatte, le spese per
+3 Se le condizioni di cui al capoverso 2 non sono soddisfatte, le spese
 
-gli agenti terapeutici sono a carico della Confederazione.
+per gli agenti terapeutici sono a carico della Confederazione.
 Art. 32b36
 Promozione
 della fabbricazione di agenti
@@ -735,8 +736,9 @@ danni
 te di un agente terapeutico secondo l’articolo 6 subisce in seguito a un
 impiego da essa raccomandato o disposto se, in circostanze straordinarie, l’approvvigionamento sufficiente della popolazione non può essere
 garantito altrimenti.
-2 L’entità e le modalità della copertura del danno sono stabilite in un accordo tra la Confederazione e il fabbricante.
+2 L’entità e le modalità della copertura del danno sono stabilite in un
 
+accordo tra la Confederazione e il fabbricante.
 Art. 33
 Spese addossate
 alla
@@ -763,17 +765,8 @@ agenti terapeutici), in vigore sino al 31 dic. 2012 (RU 2006 4137; FF 2006 5135)
 
 Lotta contro le malattie
 
-VII. Giurisdizione amministrativa
-Art. 34
-Ricorsi
-
-1 Contro le decisioni dell’Ufficio federale è ammissibile il ricorso al
-
-Dipartimento federale dell’interno.
-2 A tale ricorso, come anche ai ricorsi contro il Dipartimento federale
-
-dell’interno, i decreti cantonali e le decisioni cantonali di ultima istanza,
-sono applicabili le disposizioni generali sulla giurisdizione amministrativa federale.
+VII. ...
+Art. 3438
 
 VIII. Disposizioni penali
 Art. 35
@@ -781,7 +774,8 @@ Infrazioni
 
 1 Sempreché non si tratti di un reato più grave secondo il Codice penale
 
-svizzero, è punito con la detenzione o con la multa chiunque, intenzionalmente o per negligenza:
+svizzero39, è punito con una pena detentiva sino a tre anni o con una
+pena pecuniaria chiunque, intenzionalmente o per negligenza:40
 a.
 
 trasporta illegalmente cadaveri costituenti un pericolo di contagio (art. 8);
@@ -819,33 +813,42 @@ mette in commercio agenti patogeni senza comunicare all’acquirente le informaz
 utilizzandoli, non metta in pericolo l’ambiente o indirettamente
 l’uomo (art. 29b cpv. 1);
 
-i.38 ...
-k.39 ...
+i.41 ...
+k.42 ...
+l.
 
 38
 39
+40
+41
+42
+43
 
 12
 
+senza autorizzazione, designa o offre come mezzi di disinfezione o disinfestazione nella lotta contro le malattie trasmissibili
+prodotti e apparecchi (art. 31).43
+
+Abrogato dal n. 95 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
+RS 311.0
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
 Abrogata dal n. 7 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica, con effetto dal
 1° gen. 2004 (RS 814.91).
 Abrogato dal n. II 6 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici (RS 812.21).
-
-818.101
+Nuovo testo giusta il n. 5 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
+(RU 1997 1155 1176; FF 1993 II 1213).
 
 Epidemie – LF
 
-l.
+818.101
 
-senza autorizzazione, designa o offre come mezzi di disinfezione o disinfestazione nella lotta contro le malattie trasmissibili
-prodotti e apparecchi (art. 31).40
-
-2 È punito con l’arresto o con la multa chiunque, intenzionalmente o per
-
-negligenza, contravviene alle disposizioni degli articoli 5 capoversi 1bis
-e 1ter, 7 capoverso 1, 10, 11, 21 capoversi 1 e 2, 23 capoverso 2, 24, 27,
-28, 29 e 29d o a provvedimenti e a disposizioni di esecuzione emanati
-in virtù degli stessi sotto comminatoria della pena prevista.41
+2 È punito con la multa chiunque, intenzionalmente o per negligenza,44
+contravviene alle disposizioni degli articoli 5 capoversi 1bis e 1ter, 7
+capoverso 1, 10, 11, 21 capoversi 1 e 2, 23 capoverso 2, 24, 27, 28, 29 e
+29d o a provvedimenti e a disposizioni di esecuzione emanati in virtù
+degli stessi sotto comminatoria della pena prevista.45
 3 Il perseguimento penale spetta ai Cantoni.
 
 Art. 36
@@ -865,7 +868,7 @@ Modificazione
 della legge sulla
 tubercolosi
 
-La legge federale del 13 giugno 192842 per la lotta contro la tubercolosi
+La legge federale del 13 giugno 192846 per la lotta contro la tubercolosi
 (detta qui di seguito «legge sulla tubercolosi») è modificata come segue:
 Art. 2 a 5
 Abrogati
@@ -875,17 +878,19 @@ Art. 13
 Abrogato
 Art. 14 cpv. 1 lett. a
 Abrogata
+Art. 16
+...
+Art. 17
+...
 
-40
-41
+44
+45
+46
 
-42
-
-Nuovo testo giusta il n. 5 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
-(RU 1997 1155 1176; FF 1993 II 1213).
-Abrogato dall’all. al DF del 22 mar. 1996 concernente il controllo del sangue, dei suoi
-derivati e degli espianti (RS 818.111). Nuovo testo giusta il n. II 6 dell’all. alla LF del
-15 dic. 2000 sugli agenti terapeutici, in vigore dal 1° gen. 2002 (RS 812.21).
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta il n. II 6 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici,
+in vigore dal 1° gen. 2002 (RS 812.21).
 RS 818.102. Le modifiche qui appresso sono inserite nella L menzionata.
 
 13
@@ -894,10 +899,6 @@ RS 818.102. Le modifiche qui appresso sono inserite nella L menzionata.
 
 Lotta contro le malattie
 
-Art. 16
-...
-Art. 17
-...
 Art. 20
 Abrogato
 Art. 38
@@ -909,8 +910,8 @@ d’esecuzione
 dopo aver sentito i Cantoni e le cerchie specializzate competenti.
 2 I Cantoni emanano le disposizioni d’esecuzione per il loro territorio:
 
-...43
-Art. 38a44
+...47
+Art. 38a48
 Art. 39
 Entrata in vigore, 1 Il Consiglio federale stabilisce la data dell’entrata in vigore della preabrogazione del
 sente legge.
@@ -918,14 +919,14 @@ diritto anteriore
 2 Alla stessa data sono abrogate le disposizioni federali e cantonali con-
 
 trarie alla presente legge e segnatamente la legge federale del 2 luglio
-188645 sulle misure da prendersi contro le epidemie di pericolo generale.
-Data dell’entrata in vigore: 1° luglio 197446
+188649 sulle misure da prendersi contro le epidemie di pericolo generale.
+Data dell’entrata in vigore: 1° luglio 197450
 
-43
-44
+47
+48
 
-45
-46
+49
+50
 
 14
 
@@ -933,7 +934,7 @@ Per. 2 abrogato dal n. II 405 della LF del 15 dic. 1989 concernente l’approvaz
 legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149).
 Introdotto dall’all. al DF del 22 mar. 1996 concernente il controllo del sangue, dei suoi
 derivati e degli espianti, in vigore dal 1° ago. 1996 e al massimo fino al 31 dic. 2005
-(RS 818.111). Abrogato dal n. II 6 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici
-(RS 812.21).
+[RU 1996 2296]. Abrogato dal n. II 6 dell’all. alla LF del 15 dic. 2000 sugli agenti
+terapeutici (RS 812.21).
 [CS 4 349; RU 1959 953 art. 11 lett. a]
 Cpv. 2 del DCF del 17 giu. 1974 (RU 1974 1081).

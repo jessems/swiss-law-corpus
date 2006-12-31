@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071"
 title: "Bundesgesetz vom 18. Dezember 1970 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz)"
 short: "EpG"
 lang: "de"
-version: "2006-10-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071/20061007/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1071_1071_1071-20061007-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1071_1071_1071-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Menschen
 818.101
 
 (Epidemiengesetz)
-vom 18. Dezember 1970 (Stand am 17. Oktober 2006)
+vom 18. Dezember 1970 (Stand am 1. Januar 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 Absatz 1, 118 Absatz 2, 119, 120 und 123 der
@@ -31,10 +31,8 @@ Grundsatz
 
 1 Bund und Kantone treffen auf Grund dieses Gesetzes die nötigen
 
-Massnahmen, um übertragbare Krankheiten des Menschen zu
-bekämpfen. Die mit der Durchführung des Gesetzes beauftragten
-Behörden können bestimmte amtliche Aufgaben und Befugnisse
-privaten gemeinnützigen Organisationen übertragen.
+Massnahmen, um übertragbare Krankheiten des Menschen zu bekämpfen. Die mit der Durchführung des Gesetzes beauftragten Behörden können bestimmte amtliche Aufgaben und Befugnisse privaten
+gemeinnützigen Organisationen übertragen.
 2 Das gemäss Artikel 37 dieses Gesetzes geänderte Bundesgesetz vom
 
 13. Juni 19284 betreffend Massnahmen gegen die Tuberkulose wird
@@ -42,10 +40,9 @@ ergänzend angewendet.
 3 Bund und Kantone treffen im Weiteren die nötigen Massnahmen, um
 
 den Menschen vor Erregern zu schützen.5
-4 Soweit
+4 Soweit Erreger gentechnisch veränderte Organismen sind, gilt zu-
 
-Erreger gentechnisch veränderte Organismen sind, gilt
-zusätzlich das Gentechnikgesetz vom 21. März 20036.7
+sätzlich das Gentechnikgesetz vom 21. März 20036.7
 
 AS 1974 1071
 1
@@ -96,9 +93,7 @@ II. Massnahmen des Bundes
 Art. 3
 Information
 
-1 Das Bundesamt für Gesundheitswesen12 veröffentlicht wöchentliche,
-
-monatliche und jährliche Zusammenstellungen auf Grund der gemäss
+1 Das Bundesamt für Gesundheit12 veröffentlicht wöchentliche, monatliche und jährliche Zusammenstellungen auf Grund der gemäss
 Artikel 27 erstatteten Meldungen.
 2 Bei Bedarf unterrichtet es die Behörden, die Ärzteschaft und die
 
@@ -117,7 +112,6 @@ des Fachpersonals
 10
 11
 12
-
 13
 
 2
@@ -134,9 +128,8 @@ Eingefügt durch Anhang Ziff. 5 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 
 (AS 1997 1155 1174; BBl 1993 II 1445).
 Eingefügt durch Anhang Ziff. 5 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155 1174; BBl 1993 II 1445).
-Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die
-Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der
-Departemente und Ämter. Diese Änderung ist im ganzen Erlass berücksichtigt.
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
+ganzen Erlass berücksichtigt.
 Fassung gemäss Anhang Ziff. 5 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155 1174; BBl 1993 II 1445).
 
@@ -147,13 +140,10 @@ Epidemiengesetz
 Art. 5
 Laboratorien
 
-1 Das
+1 Das Bundesamt für Gesundheit anerkennt unter den vom Bundesrat
 
-Bundesamt für Gesundheitswesen anerkennt unter den vom
-Bundesrat festzulegenden Bedingungen und auf Vorschlag des
-zuständigen Kantons Laboratorien, die mikrobiologische oder serologische Untersuchungen zur Erkennung übertragbarer Krankheiten
-durchführen.
-
+festzulegenden Bedingungen und auf Vorschlag des zuständigen
+Kantons Laboratorien, die mikrobiologische oder serologische Untersuchungen zur Erkennung übertragbarer Krankheiten durchführen.
 1bis Laboratorien, die solche Untersuchungen an Blut, Blutprodukten
 oder Transplantaten im Hinblick auf eine Transfusion, Transplantation
 oder Verarbeitung durchführen, benötigen eine Bewilligung des
@@ -162,12 +152,9 @@ Schweizerischen Heilmittelinstituts.14
 
 das Verfahren für die Erteilung der Bewilligung und umschreibt die
 Pflichten des Inhabers oder der Inhaberin der Bewilligung.15
-2 Das
+2 Das Schweizerische Heilmittelinstitut überprüft periodisch die Be-
 
-Schweizerische Heilmittelinstitut überprüft periodisch die
-Bewilligungsvoraussetzungen und das Bundesamt für Gesundheit
-zusammen mit den Kantonen die Anerkennungsberechtigung.16
-
+willigungsvoraussetzungen und das Bundesamt für Gesundheit zusammen mit den Kantonen die Anerkennungsberechtigung.16
 3 Es kann einzelne Laboratorien als nationale Zentren für besondere
 
 Aufgaben bezeichnen.
@@ -241,7 +228,8 @@ Koordination
 Der Bund übt die Oberaufsicht über die Durchführung des Gesetzes
 aus und koordiniert wenn nötig die Massnahmen der Kantone.
 
-Ausserordentliche Umstände
+Ausserordentliche
+Umstände
 
 1 Wenn ausserordentliche Umstände es erfordern, kann der Bundesrat
 
@@ -270,7 +258,9 @@ Dieser ist für seine Tätigkeit fachlich aus- und weiterzubilden.
 
 vereinbaren.
 Art. 13
-Mikrobiologische und serologische Untersuchungen
+Mikrobiologische und
+serologische
+Untersuchungen
 
 1 Die Kantone sorgen dafür, dass die Ärzte mikrobiologische und sero-
 
@@ -367,7 +357,7 @@ verbieten, bestimmte Tätigkeiten oder Berufe auszuüben. Von einem
 derartigen Verbot betroffene Personen sind zu verpflichten, einen
 Wechsel der Beschäftigung oder des Wohnsitzes der zuständigen
 Behörde unverzüglich anzuzeigen. Die Kantone melden ihren Wegzug
-aus dem Kantonsgebiet dem Bundesamt für Gesundheitswesen.
+aus dem Kantonsgebiet dem Bundesamt für Gesundheit.
 Art. 20
 Übernahme
 der Kosten
@@ -382,10 +372,12 @@ Massnahmen
 gegenüber der
 Allgemeinheit
 
-1 Die Kantone können Massnahmen gegenüber der Allgemeinheit an-
+1 Die
 
 Art. 21
-ordnen, um zu verhüten, dass sich übertragbare Krankheiten weiterverbreiten.
+Kantone können Massnahmen gegenüber der Allgemeinheit
+anordnen, um zu verhüten, dass sich übertragbare Krankheiten weiterverbreiten.
+
 2 Sie können insbesondere
 
 a.
@@ -398,8 +390,7 @@ Schulen oder andere öffentliche Anstalten und private Unternehmen schliessen;
 
 c.
 
-das Betreten oder Verlassen bestimmter Gebäude und das
-Baden an bestimmten Orten verbieten.
+das Betreten oder Verlassen bestimmter Gebäude und das Baden an bestimmten Orten verbieten.
 
 3 Die Absperrung ganzer Ortschaften oder Landesteile ist unzulässig.
 
@@ -423,8 +414,7 @@ Krankheiten. Es steht den Kantonen frei, der Bevölkerung im Ein-
 
 Epidemiengesetz
 
-vernehmen mit dem Bundesamt für Gesundheitswesen die kostenlose
-Impfung gegen weitere Krankheiten anzubieten.
+vernehmen mit dem Bundesamt für Gesundheit die kostenlose Impfung gegen weitere Krankheiten anzubieten.
 2 Die Kantone bestimmen, ob diese Impfungen freiwillig oder obliga-
 
 torisch sind.
@@ -630,9 +620,10 @@ Fachkommission
 für biologische
 Sicherheit
 
-Die Eidgenössische Fachkommission für biologische Sicherheit nach dem
-Gentechnikgesetz vom 21. März 200327 berät den Bundesrat beim Erlass
-von Vorschriften und die Behörden beim Vollzug des Epidemiengesetzes.
+Die Eidgenössische Fachkommission für biologische Sicherheit nach
+dem Gentechnikgesetz vom 21. März 200327 berät den Bundesrat
+beim Erlass von Vorschriften und die Behörden beim Vollzug des
+Epidemiengesetzes.
 Art. 3028
 Art. 30a29
 Art. 3130
@@ -777,34 +768,24 @@ Der Bund trägt die Kosten für die von seinen Organen angeordnete
 Untersuchung, Überwachung, Absonderung, Impfung und Behandlung
 von Reisenden im internationalen Verkehr.
 
-VII. Verwaltungsrechtspflege
-Art. 34
-Beschwerden
-
-1 Gegen Verfügungen des Bundesamtes für Gesundheitswesen kann
-
-an das Eidgenössische Departement des Innern Beschwerde geführt
-werden.
-2 Auf diese Beschwerde sowie auf die Beschwerden gegen das Eidge-
-
-nössische Departement des Innern, gegen kantonale Erlasse und gegen
-Verfügungen der letzten kantonalen Instanz finden die allgemeinen
-Bestimmungen über die Bundesverwaltungsrechtspflege Anwendung.
+VII. ...
+Art. 3438
 
 VIII. Strafbestimmungen
 Art. 35
 Widerhandlungen
 
 38
+39
+40
+41
 
 12
 
-SR 311.0
-
 1 Sofern keine schwerere strafbare Handlung nach dem Schweizeri-
 
-schen Strafgesetzbuch38 vorliegt, wird mit Gefängnis oder Busse
-bestraft, wer vorsätzlich oder fahrlässig:
+schen Strafgesetzbuch39 vorliegt, wird mit Freiheitsstrafe bis zu drei
+Jahren oder Geldstrafe bestraft, wer vorsätzlich oder fahrlässig:40
 a.
 
 ansteckungsgefährliche Leichen vorschriftswidrig transportiert
@@ -825,8 +806,7 @@ angeordnete Untersuchungen oder Entnahmen von Untersuchungsmaterial verweigert (
 
 e.
 
-den epidemienrechtlichen Vorschriften über die Ausübung
-bestimmter Tätigkeiten oder Berufe zuwiderhandelt (Art. 19);
+den epidemienrechtlichen Vorschriften über die Ausübung bestimmter Tätigkeiten oder Berufe zuwiderhandelt (Art. 19);
 
 f.
 
@@ -841,29 +821,37 @@ h.
 
 Erreger in Verkehr bringt, ohne den Abnehmer so zu informieren und anzuweisen, dass dieser beim Umgang mit den Erregern den Menschen nicht gefährdet (Art. 29b Abs. 1);
 
+i.
+
+...41
+
+Aufgehoben durch Anhang Ziff. 95 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+SR 311.0
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+Aufgehoben durch Anhang Ziff. 7 des Gentechnikgesetzes vom 21. März 2003,
+mit Wirkung seit 1. Jan. 2004 (SR 814.91).
+
 818.101
 
 Epidemiengesetz
 
-i.
-
-...39
-
 k.
 
-...40
+...42
 
 l.
 
 Mittel und Apparate ohne Bewilligung als Desinfektions- oder
 Entwesungsmittel zur Bekämpfung übertragbarer Krankheiten
-bezeichnet oder anpreist (Art. 31).41
+bezeichnet oder anpreist (Art. 31).43
 
-2 Mit Haft oder Busse wird bestraft, wer vorsätzlich oder fahrlässig
+2 Mit Busse wird bestraft,44 wer vorsätzlich oder fahrlässig den Be-
 
-den Bestimmungen der Artikel 5 Absätze 1bis und 1ter, 7 Absatz 1, 10,
-11, 21 Absätze 1 und 2, 23 Absatz 2, 24, 27, 28, 29 und 29d oder den
-auf diese Bestimmungen abgestützten und mit entsprechender Strafdrohung versehenen Massnahmen oder Ausführungserlassen zuwiderhandelt.42
+stimmungen der Artikel 5 Absätze 1bis und 1ter, 7 Absatz 1, 10, 11, 21
+Absätze 1 und 2, 23 Absatz 2, 24, 27, 28, 29 und 29d oder den auf
+diese Bestimmungen abgestützten und mit entsprechender Strafdrohung versehenen Massnahmen oder Ausführungserlassen zuwiderhandelt.45
 3 Die Strafverfolgung ist Sache der Kantone.
 
 Art. 36
@@ -880,29 +868,31 @@ Art. 37
 Änderung
 des Tuberkulosegesetzes
 
-Das Bundesgesetz vom 13. Juni 192843 betreffend Massnahmen gegen
+Das Bundesgesetz vom 13. Juni 192846 betreffend Massnahmen gegen
 die Tuberkulose wird wie folgt geändert:
 Art. 2–5
 Aufgehoben
 Art. 8
 Aufgehoben
+Art. 13
+Aufgehoben
+Art. 14 Abs. 1 Bst. a
+Aufgehoben
 
-39
-40
-41
 42
-
 43
+44
+45
+46
 
-Aufgehoben durch Anhang Ziff. 7 des Gentechnikgesetzes vom 21. März 2003,
-mit Wirkung seit 1. Jan. 2004 (SR 814.91).
 Aufgehoben durch Anhang Ziff. II 6 des Heilmittelgesetzes vom 15. Dez. 2000
 (SR 812.21).
 Fassung gemäss Anhang Ziff. 5 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155 1174; BBl 1993 II 1445).
-Aufgehoben durch Anhang des BB vom 22. März 1996 über die Kontrolle von Blut,
-Blutprodukten und Transplantaten (SR 818.111). Fassung gemäss Anhang Ziff. II 6 des
-Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit 1. Jan. 2002 (SR 812.21).
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+Fassung gemäss Anhang Ziff. II 6 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit
+1. Jan. 2002 (SR 812.21).
 SR 818.102. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 13
@@ -911,10 +901,6 @@ SR 818.102. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 Krankheitsbekämpfung
 
-Art. 13
-Aufgehoben
-Art. 14 Abs. 1 Bst. a
-Aufgehoben
 Art. 16
 ...
 Art. 17
@@ -929,8 +915,8 @@ Ausführungsbestimmungen
 nach Anhören der Kantone und der zuständigen Fachkreise.
 2 Die Kantone erlassen die Ausführungsbestimmungen für ihr Gebiet;
 
-...44.
-Art. 38a45
+...47.
+Art. 38a48
 Art. 39
 Inkrafttreten,
 Aufhebung bisherigen Rechts
@@ -942,15 +928,15 @@ Gesetzes.
 
 2 Auf diesen Zeitpunkt werden die mit dem Gesetz in Widerspruch
 
-stehenden eidgenössischen und kantonalen Bestimmungen, insbesondere das Bundesgesetz vom 2. Juli 188646 betreffend Massnahmen
+stehenden eidgenössischen und kantonalen Bestimmungen, insbesondere das Bundesgesetz vom 2. Juli 188649 betreffend Massnahmen
 gegen gemeingefährliche Epidemien, aufgehoben.
-Datum des Inkrafttretens: 1. Juli 197447
+Datum des Inkrafttretens: 1. Juli 197450
 
-44
-45
-
-46
 47
+48
+
+49
+50
 
 14
 
