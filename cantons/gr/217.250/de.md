@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "217.250"
 title: "Verordnung über die amtliche Vermessung im Kanton Graubünden"
 lang: "de"
-version: "1994-09-01"
-source: "https://www.lexfind.ch/tolv/48890/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48899/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9226"
 format: "pdf"
 ---
@@ -74,7 +74,8 @@ Zuständige Behörden und Amtsstellen
 
 Regierung
 
-Der Regierung obliegen insbesondere folgende Befugnisse:
+1 Der Regierung obliegen insbesondere folgende Befugnisse:
+
 a)
 
 sie erlässt die notwendigen Ausführungsbestimmungen, Reglemente, Instruktionen und Gebührenordnungen;
@@ -134,13 +135,17 @@ n)
 
 sie setzt die Gemeindegrenzen fest, falls die Gemeinden dieser Verpflichtung nicht nachkommen.
 
+2
+
+5 Die Entscheide der Regierung gestützt auf die Buchstaben e bis n sind endgültig.
+
 Art.
 
 5
 
 Departement
 
-1 Dem Departement des Innern und der Volkswirtschaft obliegen;
+1 Dem Departement des Innern und der Volkswirtschaft 6 obliegen:
 
 a)
 
@@ -165,7 +170,7 @@ Art.
 
 Meliorations- und Vermessungsamt
 
-Dem Meliorations- und Vermessungsamt obliegen:
+Dem Meliorations- und Vermessungsamt 7 obliegen:
 a)
 
 die Einhaltung und Durchsetzung des von der Regierung festgelegten Vermessungsprogrammes;
@@ -255,7 +260,7 @@ k)
 
 der Erlass eines Reglementes für den Aufbau und Betrieb von kommunalen Landinformationssystemen;
 
-l)
+1)
 
 die Bezeichnung und die Abgrenzung der Rutschgebiete;
 
@@ -352,18 +357,22 @@ Art.
 
 Rechtsmittel
 
-1 Innert 20 Tagen nach der Publikation kann, wer ein rechtlich geschütztes Interesse nachweist, schriftlich bei der
-
+8 Innert 30 Tagen nach der Publikation kann, wer ein rechtlich geschütztes Interesse nachweist, schriftlich bei der
 Markkommission Einsprache einreichen. Die Einsprache muss ein Rechtsbegehren, den Sachverhalt und eine
 Begründung enthalten. Der Einsprache ist eine Skizze beizulegen. Subsidiär gelten für das Verfahren vor der
-Markkommission die Bestimmungen des Gesetzes über das Verfahren in Verwaltungs- und Verfassungssachen. 5
+Markkommission die Bestimmungen des Verwaltungsrechtspflegegesetzes 9 für das Verfahren vor
+Verwaltungsbehörden.
+1
+
 2 Die Markkommission strebt unter Beizug des Ingenieur-Geometers eine Verständigung zwischen den beteiligten
 
-Grundeigentümern an. Sie holt nötigenfalls die Stellungnahme des Meliorations- und Vermessungssamtes ein. Ist eine
-Verständigung nicht möglich, so fällt sie ohne Verzug einen schriftlichen Entscheid.
-3 Im Einspracheentscheid setzt die Markkommission den Beteiligten eine Frist von 20 Tagen an, um eine allfällige Klage
+Grundeigentümern an. Sie holt nötigenfalls die Stellungnahme des Meliorations- und Vermessungssamtes 10 ein. Ist
+eine Verständigung nicht möglich, so fällt sie ohne Verzug einen schriftlichen Entscheid.
+3
 
-auf Feststellung der Grenzen (Art. 669 ZGB) 6 auf dem Zivilweg anhängig zu machen.
+11 Im Einspracheentscheid setzt die Markkommission den Beteiligten eine Frist von 30 Tagen an, um eine allfällige
+
+Klage auf Feststellung der Grenzen (Art. 669 ZGB) 12 auf dem Zivilweg anhängig zu machen.
 Art.
 
 15
@@ -410,8 +419,8 @@ Art.
 
 1 Nach Prüfung des Vermessungswerkes durch das Meliorations- und Vermessungsamt und nach Behebung allfälliger
 
-Mängel durch den Ingenieur-Geometer legt die Gemeinde Bestandteile der amtlichen Vermessung während 30
-Tagen öffentlich auf. Sie gibt die Auflage im Kantonsamtsblatt und in den ortsüblichen Publikationsmitteln bekannt.
+Mängel durch den Ingenieur-Geometer legt die Gemeinde Bestandteile der amtlichen Vermessung während 30 Tagen
+öffentlich auf. Sie gibt die Auflage im Kantonsamtsblatt und in den ortsüblichen Publikationsmitteln bekannt.
 2 Die Grundeigentümer sind mit eingeschriebenem Brief über die Auflage mit Angaben der betroffenen Parzellennummer
 
 und deren Flächen zu informieren.
@@ -427,14 +436,18 @@ Einsprache erheben. Die Einsprache hat ein Rechtsbegehren, den Sachverhalt und e
 2 Was bereits im Verfahren nach Artikel 14 Absatz 2 und 3 entschieden wurde, kann nicht mehr Gegenstand der
 
 Einsprache bilden.
-3 Die Markkommission strebt unter Beizug des Ingenieur-Geometers so rasch wie möglich eine Verständigung zwischen
+3
 
-den beteiligten Grundeigentümern an. Ist eine Verständigung unmöglich, so überweist sie die Einsprache dem
-zuständigen Departement zum Entscheid. Dieser Entscheid kann unter Vorbehalt von Absatz 4 innert 20 Tagen mit
-Rekurs beim Verwaltungsgericht angefochten werden.
-4 Handelt es sich um Grenz- oder Eigentumsstreitigkeiten, die nicht schon im Vermarkungsverfahren entschieden
+13 Die Markkommission strebt unter Beizug des Ingenieur-Geometers so rasch wie möglich eine Verständigung
 
-wurden, setzt das Departement dem Einsprecher eine Frist von 20 Tagen zur Einreichung einer allfälligen Klage auf dem
+zwischen den beteiligten Grundeigentümern an. Ist eine Verständigung unmöglich, so überweist sie die Einsprache dem
+zuständigen Departement zum Entscheid. Dieser Entscheid kann unter Vorbehalt von Absatz 4 innert 30 Tagen mit
+Beschwerde beim Verwaltungsgericht angefochten werden.
+4
+
+14 Handelt es sich um Grenz- oder Eigentumsstreitigkeiten, die nicht schon im Vermarkungsverfahren entschieden
+
+wurden, setzt das Departement dem Einsprecher eine Frist von 30 Tagen zur Einreichung einer allfälligen Klage auf dem
 Zivilwege an.
 Art.
 
@@ -455,6 +468,7 @@ Vermessungszeichen
 1. Begriff
 
 Als Vermessungszeichen gelten;
+
 a)
 
 Fixpunkte mittels Steinen, Bolzen in Betonsockeln oder auf Lagersteinen und Felsen samt ihren
@@ -463,8 +477,8 @@ Rückversicherungen, Schächten, aufgestellten Stangen, Pyramiden und dergleiche
 b)
 
 Marksteine zur Bezeichnung der Landes-, Kantons-, Gemeinde- und Eigentumsgrenzen, mit Einschluss aller
-
 anderen zulässigen Zeichen, wie Kreuze, Bolzen, Kunststoffmarken, Pfähle usw.;
+
 c)
 
 Pfähle zur vorläufigen Bezeichnung von Vermessungspunkten;
@@ -485,7 +499,7 @@ Art.
 
 1 Handlungen und Vorkehren, welche die Sicherheit von Vermessungszeichen beeinträchtigen, sind verboten.
 
-Vorbehalten bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches 7 (Art. 145, 256, 257, 268, 286 StGB).
+Vorbehalten bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches 15 (Art. 145, 256, 257, 268, 286 StGB).
 2 Die Gemeinden sind verpflichtet, die Versicherung der Lage- und Höhenfixpunkte periodisch vom Ingenieur-Geometer
 
 überprüfen und nötigenfalls rekonstruieren zu lassen. Ihnen obliegt die periodische Begehung ihrer Gemeindegrenzen.
@@ -511,7 +525,7 @@ Verlangen sind Auszüge und Auswertungen abzugeben. Vorbehalten bleiben die Best
 und die Öffentlichkeit des Grundbuches.
 2 Für die Abgabe von Plankopien oder Auszügen aus den Bestandteilen der amtlichen Vermessung sind die
 
-Nachführungsgeometer und das Meliorations- und Vermessungsamt zuständig.
+Nachführungsgeometer und das Meliorations- und Vermessungsamt 16 zuständig.
 Art.
 
 26
@@ -527,9 +541,10 @@ Art.
 
 Aushändigung von Bestandteilen der amtlichen Vermessung
 
-1 Der Nachführungsgeometer ist verpflichtet, dem Meliorations- und Vermessungsamt auf dessen Verlangen die für die
+1 Der Nachführungsgeometer ist verpflichtet, dem Meliorations- und Vermessungsamt 17 auf dessen Verlangen die für
 
-Sicherung, Nachführung und Verifikation bestimmten Bestandteile der amtlichen Vermessung kostenlos auszuhändigen.
+die Sicherung, Nachführung und Verifikation bestimmten Bestandteile der amtlichen Vermessung kostenlos
+auszuhändigen.
 2 Die beim Meliorations- und Vermessungsamt aufbewahrten Bestandteile der amtlichen Vermessung werden dem
 
 Ingenieur-Geometer zum Zwecke der Ersterhebung, Erneuerung und Nachführung kostenlos zur Verfügung gestellt.
@@ -568,7 +583,6 @@ Laufende Nachführung
 
 Die Baubewilligungsbehörden haben laufend bewilligungspflichtige Bauten, Neuanlagen von Strassen und Wegen und
 den Abbruch von Bauten dem Nachführungsgeometer zu melden.
-
 Art.
 
 31
@@ -645,8 +659,7 @@ Art.
 
 37
 
-Gemeinden und Privatinteressenz
-1. Vermarkung und Vermessung
+Gemeinden und Privatinteressenz 1. Vermarkung und Vermessung
 
 1 Die Gemeinden tragen die Restkosten der Vermarkung und Vermessung, die nach Abzug der Bundes- und
 
@@ -753,7 +766,7 @@ Art.
 Aufhebung bisherigen Rechts
 
 Diese Verordnung ersetzt die Verordnung über die Grundbuchvermessung und Vermarkung im Kanton Graubünden,
-vom Grossen Rat erlassen am 20. Februar 1974. 8
+vom Grossen Rat erlassen am 20. Februar 1974. 18
 Art.
 
 42
@@ -769,11 +782,11 @@ Art.
 
 Inkrafttreten
 
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 9 dieser Verordnung.
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 19 dieser Verordnung.
 Endnoten
 1
 
-BR 110.100
+Die neue Verfassung enthält keine entsprechende Delegationsnorm (vgl. Art. 103 Abs. 1 und 2 KV); BR 110.100
 
 2
 
@@ -789,20 +802,65 @@ SR 210
 
 5
 
-BR 370.500
+Einfügung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang
+mit dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5016; am 1. Januar 2007 in Kraft getreten.
 
 6
 
-SR 210
+Nunmehr Departement für Volkswirt¬schaft und Soziales
 
 7
 
-SR 311.0
+Nunmehr Amt für Landwirtschaft und Geoinformation
 
 8
 
-AGS 1975, 862
+Fassung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang mit
+dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5016; am 1. Januar 2007 in Kraft getreten.
 
 9
+
+BR 370.100
+
+10
+
+Nunmehr Amt für Landwirtschaft und Geoinformation
+
+11
+
+Fassung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang mit
+dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5016; am 1. Januar 2007 in Kraft getreten.
+
+12
+
+SR 210
+
+13
+
+Fassung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang mit
+dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5016; am 1. Januar 2007 in Kraft getreten.
+
+14
+
+Fassung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang mit
+dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5016; am 1. Januar 2007 in Kraft getreten.
+
+15
+
+SR 311.0
+
+16
+
+Nunmehr Amt für Landwirtschaft und Geoinformation
+
+17
+
+Nunmehr Amt für Landwirtschaft und Geoinformation
+
+18
+
+AGS 1975, 862
+
+19
 
 Mit RB vom 27. Juni 1994 auf 1. September 1994 in Kraft gesetzt

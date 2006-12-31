@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "217.250"
 title: "Verordnung über die amtliche Vermessung im Kanton Graubünden"
 lang: "rm"
-version: "1994-09-01"
-source: "https://www.lexfind.ch/tolv/48890/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48899/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9226"
 format: "pdf"
 ---
@@ -64,7 +64,7 @@ Art.
 
 Egualitad da las schlattainas
 
-Las indicaziuns davart las persunas, las funcziuns e las professiuns en questa ordinaziun sa refereschan a domaduas
+Las indicaziuns davart las persunas, las funcziuns e las professiuns en questa ordinaziun sa refereschan ad omaduas
 schlattainas, uschenavant ch'i na resulta nagut auter or dal senn da questa ordinaziun.
 II.
 Art.
@@ -74,7 +74,8 @@ Autoritads ed uffizis cumpetents
 
 Regenza
 
-La regenza ha spezialmain las suandantas cumpetenzas:
+1 La regenza ha spezialmain las suandantas cumpetenzas:
+
 a)
 
 ella relascha las disposiziuns executivas, ils reglaments, las instrucziuns ed ils urdens da taxas necessaris;
@@ -118,7 +119,7 @@ ella declera las cumponentas da la mesiraziun uffiziala sco legalmain valaivlas;
 
 k)
 
-en enclegientscha cun ils uffizis federals interessads prenda ella las mesiras preparatorias necessarias en cas da
+en enclegientscha cun ils uffizis federals interessads prenda ella las mesiras preparatoricas necessarias en cas da
 
 guerra u en autras situaziuns da catastrofas ed ordinescha l'evacuaziun da las cumponentas da la mesiraziun
 uffiziala;
@@ -134,13 +135,17 @@ n)
 
 ella fixescha ils cunfins communals, sche las vischnancas n'adempleschan betg questa obligaziun.
 
+2
+
+5 Las decisiuns da la regenza che sa basan sin las literas e fin n èn definitivas.
+
 Art.
 
 5
 
 Departament
 
-1 Il departement da l'intern e da l'economia publica è cumpetent per:
+1 Il departament da l'intern e da l'economia publica 6 è cumpetent per:
 
 a)
 
@@ -148,7 +153,7 @@ la surveglianza chantunala suprema sur da la mesiraziun uffiziala;
 
 b)
 
-giuditgar recurs pervi da negligientscha da las obligaziuns e pervi da violaziun da l'obligaziun d'uffizi tras las
+giuditgar recurs pervia da negligientscha da las obligaziuns e pervia da violaziun da l'obligaziun d'uffizi tras las
 persunas ch'èn participadas a la mesiraziun uffiziala sco er cunter disposiziuns da quints che derivan da la
 vischnanca;
 
@@ -165,7 +170,7 @@ Art.
 
 Uffizi da meglieraziun e mesiraziun
 
-L'uffizi da meglieraziun e mesiraziun è cumpetent per:
+L'uffizi da meglieraziun e mesiraziun 7 è cumpetent per:
 a)
 
 observar ed exequir il program da mesiraziun fixà da la regenza;
@@ -353,19 +358,22 @@ Art.
 
 Meds legals
 
-1 Tgi che cumprova in interess legitim po protestar en scrit tar la cumissiun da termaziun entaifer 20 dis suenter la
-
+8 Tgi che cumprova in interess legitim po protestar en scrit tar la cumissiun da termaziun entaifer 30 dis suenter la
 publicaziun. La protesta sto cuntegnair ina pretensiun da dretg, ils fatgs ed ina motivaziun. A la protesta sto vegnir
 agiuntada ina skizza. Per la procedura davant la cumissiun da termaziun valan subsidiarmain las disposiziuns da la
-lescha davart la procedura en fatgs administrativs e constituziunals 5 .
+lescha davart la giurisdicziun administrativa 9 per la procedura davant autoritads administrativas.
+1
+
 2 Cun l'agid da l'inschigner geometer tschertga la cumissiun da termaziun da chattar in'enclegientscha tranter ils
 
 proprietaris da bains immobigliars participads. En cas da basegn procura ella per la posiziun da l'uffizi da meglieraziun e
-mesiraziun. Sch'ina enclegientscha n'è betg pussaivla, prenda ella senza retard ina decisiun en scrit.
 
-3 En la decisiun da protesta fixescha la cumissiun da termaziun in termin da 20 dis, per che las persunas participadas
+mesiraziun 10 . Sch'ina enclegientscha n'è betg pussaivla, prenda ella senza retard ina decisiun en scrit.
+3
 
-possian instradar sin via civila in eventual plant sin fixaziun dals cunfins (art. 669 CCS 6 ).
+11 En la decisiun da protesta fixescha la cumissiun da termaziun in termin da 30 dis, per che las persunas participadas
+
+possian instradar sin via civila in eventual plant sin fixaziun dals cunfins (art. 669 CCS 12 ).
 Art.
 
 15
@@ -429,14 +437,18 @@ Meds legals
 
 l'exposiziun. La protesta sto cuntegnair ina pretensiun da dretg, ils fatgs ed ina motivaziun.
 2 Quai ch'è gia vegnì concludì en la procedura tenor l'artitgel 14 alinea 2 e 3 na po betg pli esser cuntegn da la protesta.
-3 Cun l'agid da l'inschigner geometer tschertga la cumissiun da termaziun da chattar uschespert sco pussaivel
+3
+
+13 Cun l'agid da l'inschigner geometer tschertga la cumissiun da termaziun da chattar uschespert sco pussaivel
 
 in'enclegientscha tranter ils proprietaris da bains immobigliars participads. Sch'ina enclegientscha n'è betg pussaivla,
-trametta ella la protesta al departament cumpetent per laschar decider. Cun resalva da l'alinea 4 po vegnir recurrì cunter
-questa decisiun entaifer 20 dis tar la dretgira administrativa.
-4 Sch'i sa tracta da dispitas da cunfins u da proprietad che n'èn betg gia vegnidas decididas en la procedura da
+trametta ella la protesta al departament cumpetent per laschar decider. Cun resalva da l'alinea 4 po vegnir fatg recurs
+cunter questa decisiun entaifer 30 dis tar la dretgira administrativa.
+4
 
-termaziun, fixescha il departament in termin da 20 dis per il protestader per inoltrar in eventual plant sin via civila.
+14 Sch'i sa tracta da dispitas da cunfins u da proprietad che n'èn betg gia vegnidas decididas en la procedura da
+
+termaziun, fixescha il departament in termin da 30 dis per il protestader per inoltrar in eventual plant sin via civila.
 Art.
 
 21
@@ -456,6 +468,7 @@ Segns da mesiraziun;
 1. noziun
 
 Sco segns da mesiraziun valan:
+
 a)
 
 puncts fixs cun agid da craps, da statgettas en sochels da betun u sin craps fixs e sin grips inclusiv lur segiranzas
@@ -468,7 +481,7 @@ segns admissibels sco cruschs, statgettas, terms da material sintetic, pitgas e.
 
 c)
 
-pitgas per designar provisoriamain ils puncts da mesiraziun;
+pitgas per designar provisoricamain ils puncts da mesiraziun;
 
 d)
 
@@ -486,7 +499,7 @@ Art.
 
 1 Acziuns e mesiras che restrenschan la segirezza da segns da mesiraziun èn scumandadas. Resalvadas restan las
 
-disposiziuns dal cudesch penal svizzer 7 (art. 145, 256, 257, 268, 286 CP).
+disposiziuns dal cudesch penal svizzer 15 (art. 145, 256, 257, 268, 286 CP).
 2 Las vischnancas èn obligadas da laschar examinar periodicamain las segiranzas dals puncts fixs planimetrics ed
 
 altimetrics da l'inschigner geometer e da laschar reconstruir quels en cas da basegn. Ellas èn er obligadas d'inspectar
@@ -513,7 +526,7 @@ dumonda ston vegnir consegnads extracts ed evaluaziuns. Resalvadas restan las di
 datas e davart la publicaziun dal register funsil.
 2 Per consegnar copias da plans u extracts or da las cumponentas da la mesiraziun uffiziala èn cumpetents ils
 
-geometers-revisurs e l'uffizi da meglieraziun e mesiraziun.
+geometers-revisurs e l'uffizi da meglieraziun e mesiraziun 16 .
 Art.
 
 26
@@ -529,9 +542,9 @@ Art.
 
 Consegna da cumponentas da la mesiraziun uffiziala
 
-1 Sin dumonda da l'uffizi da meglieraziun e mesiraziun è il geometer-revisur obligà da consegnar gratuitamain a quel las
+1 Sin dumonda da l'uffizi da meglieraziun e mesiraziun 17 è il geometer-revisur obligà da consegnar gratuitamain a quel
 
-cumponentas da la mesiraziun uffiziala ch'èn destinadas per la segiranza, per l'actualisaziun e per la verificaziun.
+las cumponentas da la mesiraziun uffiziala ch'èn destinadas per la segiranza, per l'actualisaziun e per la verificaziun.
 2 Las cumponentas da la mesiraziun uffiziala che vegnan conservadas tar l'uffizi da meglieraziun e mesiraziun vegnan
 
 messas a disposiziun gratuitamain a l'inschigner geometer per far l'emprima registraziun, la renovaziun e l'actualisaziun.
@@ -569,7 +582,6 @@ Art.
 Actualisaziun cuntinuada
 
 Las autoritads che concedan las permissiuns da construcziun ston annunziar cuntinuadamain al geometer-revisur
-
 edifizis che basegnan ina permissiun, novas vias e sendas ed edifizis che vegnan demolids.
 Art.
 
@@ -657,16 +669,16 @@ contribuziuns federalas e chantunalas.
 
 da construcziun independents ed a terzas persunas che tiran in profit direct u indirect or da la mesiraziun. Tar la
 repartiziun dals custs pon er vegnir resguardadas expensas da la vischnanca per la termaziun e per la mesiraziun che
-n'han nagin dretg da contribuziun. Ils custs per lavurs ch'èn vegnidas chaschunadas pervi d'ina termaziun manglusa u
-pervi da dispitas da cunfin vegnan surpigliads dal chaschunader.
+n'han nagin dretg da contribuziun. Ils custs per lavurs ch'èn vegnidas chaschunadas pervia d'ina termaziun manglusa u
+pervia da dispitas da cunfin vegnan surpigliads dal chaschunader.
 3 L'obligaziun da surpigliar ils custs ha mintgamai quel proprietari ch'è inscrit en il register funsil il mument che la
 
 mesiraziun uffiziala entra en vigur.
+
 4 Terzas persunas che pajan contribuziuns d'almain 15 pertschient dals custs restants da la mesiraziun suenter la
 
 deducziun da las contribuziuns federalas e chantunalas, valan sco utilisaders permanents. Ils dretgs e las obligaziuns
 dals utilisaders permanents ston per regla vegnir reglads contractualmain tras il chantun.
-
 Art.
 
 38
@@ -683,7 +695,8 @@ Art.
 
 39
 
-3. repartiziun dals custs
+3. repartiziun
+dals custs
 
 1 La repartiziun dals custs sin l'interessenza tenor l'artitgel 37 alineas 1 e 2 e tenor l'artitgel 38 alinea 1 succeda:
 
@@ -757,12 +770,12 @@ Art.
 Aboliziun dal dretg vertent
 
 Questa ordinaziun remplazza l'ordinaziun davart la mesiraziun funsila e la termaziun en il chantun Grischun, relaschada
-dal cussegl grond ils 20 da favrer 1974 8 .
+dal cussegl grond ils 20 da favrer 1974 18 .
 Art.
 
 42
 
-Disposiziuns transitorias
+Disposiziuns transitoricas
 
 Ils plans da survista ed ils plans per eruir las surfatschas utilisadas da l'agricultura en las vischnancas betg mesiradas
 vegnan actualisads uschè ditg, fin che las datas da l'unitad da las datas da basa – ch'èn necessarias per als remplazzar
@@ -773,11 +786,11 @@ Art.
 
 Entrada en vigur
 
-La regenza fixescha il termin da l'entrada en vigur da questa ordinaziun 9 .
+La regenza fixescha il termin da l'entrada en vigur da questa ordinaziun 19 .
 annotaziun finala
 1
 
-DG 110.100
+la nova constituziun na cuntegna naginas normas da delegaziun correspundentas (cf. art. 103 al. 1 e 2 CC); DG 110.100
 
 2
 
@@ -793,20 +806,65 @@ CS 210
 
 5
 
-DG 370.500
+integraziun tenor l'ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl grond en connex cun il relasch da
+la lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5016; entrà en vigur il 1. da schaner 2007
 
 6
 
-CS 210
+ussa departament d'economia publica e fatgs socials
 
 7
 
-CS 311.0
+ussa uffizi d'agricultura e da geoinfurmaziun
 
 8
 
-CUL 1975, 862
+versiun tenor l'ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl grond en connex cun il relasch da la
+lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5016; entrà en vigur il 1. da schaner 2007
 
 9
+
+DG 370.100
+
+10
+
+ussa uffizi d'agricultura e da geoinfurmaziun
+
+11
+
+versiun tenor l'ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl grond en connex cun il relasch da la
+lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5016; entrà en vigur il 1. da schaner 2007
+
+12
+
+CS 210
+
+13
+
+versiun tenor l'ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl grond en connex cun il relasch da la
+lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5016; entrà en vigur il 1. da schaner 2007
+
+14
+
+versiun tenor l'ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl grond en connex cun il relasch da la
+lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5016; entrà en vigur il 1. da schaner 2007
+
+15
+
+CS 311.0
+
+16
+
+ussa uffizi d'agricultura e da geoinfurmaziun
+
+17
+
+ussa uffizi d'agricultura e da geoinfurmaziun
+
+18
+
+CUL 1975, 862
+
+19
 
 messa en vigur cun CR dals 27 da zercladur 1994 per il 1. da settember 1994
