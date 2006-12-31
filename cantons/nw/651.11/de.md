@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "651.11"
 title: "Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/64867/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/64870/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12525"
 format: "pdf"
 ---
@@ -527,8 +527,7 @@ SIGNALE UND MARKIERUNGEN
 
 § 27
 
-Verfahren bei Anordnungen über die
-Strassensignalisation
+Verfahren bei Anordnungen über die Strassensignalisation
 
 1 Das Verfahren bei der Beschlussfassung über die Anbringung der Ortschaftstafeln richtet sich nach den Vorschriften
 der Strassenverordnung 14 .
@@ -635,8 +634,9 @@ Steueransatz berechnet.
 8. Steueransätze
 
 1 Die Höhe der Verkehrssteuer richtet sich nach dem im Anhang 1 enthaltenen Tarif.
+
 2 Der sich ergebende Steuerbetrag wird auf den nächsten ganzen Franken aufgerundet.
-3 Die Jahressteuer beträgt für alle Fahrzeugarten, ausgenommen Motorfahrräder, mindestens Fr. 40.-. 23
+3 Die Jahressteuer beträgt für alle Fahrzeugarten, ausgenommen Motorfahrräder, mindestens Fr. 40.–. 23
 
 § 38
 
@@ -713,10 +713,9 @@ Betrag für die letzten fünf Jahre zurückzubezahlen.
 
 Wer die Meldepflicht gemäss § 30 Abs. 3 unterlässt, schuldet eine Steuerbusse. Sie beträgt das Doppelte der
 nachgeforderten Steuer, mindestens aber ein Steuerbetreffnis für 90 Tage.
+§ 48
 
 Motorfahrräder 22
-
-§ 48
 
 1 Für Motorfahrräder, die mit Standort im Kanton auf öffentlichen Strassen im Verkehr stehen, hat der Halter jährlich
 eine Verkehrssteuer zu entrichten.
@@ -751,8 +750,8 @@ sich nach dem im Anhang 2 enthaltenen Ansatz richtet.
 
 2. übriges Dauerparkieren
 
-1 Der Gemeinderat kann durch Verordnung gemäss Art. 82 Ziff. 1 der Kantonsverfassung das Dauerparkieren
-auf öffentlichem Grund gebührenpflichtig erklären.
+1 Der Gemeinderat kann durch Verordnung gemäss Art. 82 Ziff. 1 der Kantonsverfassung das Dauerparkieren auf
+öffentlichem Grund gebührenpflichtig erklären.
 2 Abgabepflichtig können erklärt werden:
 
 1.
@@ -799,9 +798,9 @@ der Halter mit der Entrichtung von Verkehrssteuern oder Gebühren im Rückstand 
 Vollstreckbarkeit
 
 Die rechtskräftigen Verfügungen und Entscheide der zuständigen Instanzen über die in dieser Verordnung begründeten
-
 Steuer- und Gebührenforderungen mit Einschluss der Strafsteuern sind vollstreckbaren Urteilen im Sinne von Art. 80 des
 Bundesgesetzes über Schuldbetreibung und Konkurs 15 gleichgestellt.
+
 VI.
 
 ÜBERGANGS-, STRAF- UND SCHLUSSBESTIMMUNGEN
@@ -813,9 +812,7 @@ Steuerbezug
 1 Halter von Motorfahrzeugen oder Motorfahrzeuganhängern, die vor dem 1. Januar 1968 ihre Verkehrssteuer nach
 dem bisherigen Steuertarif bezahlt haben, müssen für die Zeit ab 1. Januar 1968 bis zum Ende ihrer Steuerperiode die
 sich aufgrund des neuen Steuertarifs ergebende Nachzahlung leisten.
-2 Das Strassenverkehrsamt
-
-hat für die Steuernachzahlung Rechnung zu stellen.
+2 Das Strassenverkehrsamt hat für die Steuernachzahlung Rechnung zu stellen.
 
 Umbenennung 21
 
@@ -835,7 +832,7 @@ Strassenverkehrsamt
 
 Strafbestimmung
 
-Widerhandlungen gegen die Vorschriften dieser Verordnung werden mit Haft oder Busse bestraft.
+Widerhandlungen gegen die Vorschriften dieser Verordnung werden mit Busse 27 bestraft.
 § 59
 
 Rechtskraft
@@ -974,3 +971,7 @@ Fassung gemäss Landratsbeschluss vom 12. März 1997, A 1997, 426, 859
 26
 
 Fassung gemäss Landratsbeschluss vom 23. Oktober 2002, A 2002, 1739; A 2003, 22; in Kraft seit 1. Januar 2003
+
+27
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
