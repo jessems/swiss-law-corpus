@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.21"
 title: "Verordnung über Aufenthalt und Niederlassung der Ausländer"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/129410/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/129414/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23037"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ Verordnung
 über Aufenthalt und Niederlassung der Ausländer
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 25 Absatz 3 des Bundesgesetzes vom 26. März 1931/8. Oktober 1948 über Aufenthalt
-und Niederlassung der Ausländer [SR 142.20] , Artikel 69 Absatz 1 des Einführungsgesetzes zum
-Schweizerischen Strafgesetzbuch vom 6. Oktober 1940 [BSG 311] , Bundesratsbeschluss vom 20. Januar
+und Niederlassung der Ausländer [SR 142.20], Artikel 69 Absatz 1 des Einführungsgesetzes zum
+Schweizerischen Strafgesetzbuch vom 6. Oktober 1940 [BSG 311], Bundesratsbeschluss vom 20. Januar
 1971 über die Meldung wegziehender Ausländer [SR 142.212] und Artikel 12 des Dekretes vom 3. Februar
-1971 über die Organisation der Polizeidirektion [Aufgehoben, jetzt G vom 20. 6.1995 über die Organisation des
-Regierungsrates und der Verwaltung; BSG 152.01] ,
+1971 über die Organisation der Polizeidirektion [Aufgehoben, jetzt G vom 20. 6.1995 über die Organisation
+des Regierungsrates und der Verwaltung; BSG 152.01],
 auf Antrag der Polizeidirektion,
 beschliesst:
 I. Behördenorganisation und Zuständigkeit
@@ -32,12 +32,8 @@ Obliegenheiten, eingeschlossen die Ausweisungen, zuständig. [Fassung vom 29. 10
 2 Es übt die Aufsicht über die Fremdenkontrollen der Gemeinden aus.
 3 Es erlässt die notwendigen Weisungen.
 
-Art. 1a [Eingefügt am 24. 1. 1996]
-Regierungsstatthalterin oder Regierungsstatthalter
-Die Regierungsstatthalterin oder der Regierungsstatthalter kann im Vollstreckungsverfahren der
-strafrechtlichen Landesverweisung, die Vorbereitungs- oder Ausschaffungshaft gemäss Art. 13a bzw. 13b
-des Bundesgesetzes vom 26. März 1931 über Aufenthalt und Niederlassung der Ausländer [SR 142.20]
-anordnen.
+Art. 1a
+... [Aufgehoben am 26. 4. 2006]
 Art. 2 [Fassung vom 10. 6. 1992]
 Kompetenzdelegation
 1 Die zuständigen Fremdenpolizeibehörden der Städte Bern, Biel und Thun entscheiden selbständig über
@@ -50,10 +46,10 @@ Gemeinden auch ermächtigen, ausländischen Arbeitskräften die erste Aufenthalt
 sofern eine von ihr ausgestellte Zusicherung der Aufenthaltsbewilligung vorliegt.
 Art. 3 [Fassung vom 10. 6. 1992]
 Vernehmlassungs- und Antragsrecht der Gemeinden
-Bevor das Amt für Migration und Personenstand [Fassung vom 20. 12. 2000] in einem Bewilligungsverfahren
-eine Verfügung erlässt, hat sie die Vernehmlassung der Aufenthaltsgemeinde des Gesuchstellers
-einzuholen. Dieser steht das Recht auf einen Antrag zu, der das Amt für Migration und Personenstand
-[Fassung vom 20. 12. 2000] jedoch nicht bindet.
+Bevor das Amt für Migration und Personenstand [Fassung vom 20. 12. 2000] in einem
+Bewilligungsverfahren eine Verfügung erlässt, hat sie die Vernehmlassung der Aufenthaltsgemeinde des
+Gesuchstellers einzuholen. Dieser steht das Recht auf einen Antrag zu, der das Amt für Migration und
+Personenstand [Fassung vom 20. 12. 2000] jedoch nicht bindet.
 Art. 4
 Zusammenarbeit mit den Arbeitsämtern
 1 Die Prüfung der Lage des Arbeitsmarktes und der wirtschaftlichen Interessen im Zusammenhang mit
@@ -65,18 +61,22 @@ nicht andere als wirtschaftliche Erwägungen einen davon abweichenden Entscheid 
 
 Art. 5
 Aufgaben der Gemeinden
+
 1 Die Gemeinden haben folgende Aufgaben:
 
 a
 
-b
-c
-
 Sie unterstützen das Amt für Migration und Personenstand [Fassung vom 20. 12. 2000] in ihren
 Aufgaben und befolgen deren Anordnungen. Ihnen obliegt die Durchführung der
 Ausländerkontrolle auf ihrem Gebiet.
+
+b
+
 Sie bezeichnen hierfür eine Amtsstelle (Fremdenkontrolle) mit einem verantwortlichen Leiter und
 dessen Stellvertreter.
+
+c
+
 Sie wachen darüber, dass jeder in der Gemeinde wohnhafte Ausländer über eine in jeder
 Hinsicht einwandfreie Unterkunft verfügt. Massgebend sind einerseits die Bauverordnung vom 6.
 März 1985 [BSG 721.1] und andererseits das Kreisschreiben des Regierungsrates vom 25.
@@ -86,36 +86,49 @@ Unterkunftsverhältnisse der ausländischen Arbeitskräfte. [Fassung vom 10. 6. 
 2 Die Fremdenkontrolle
 
 –
-–
-–
-–
-–
-–
-
-–
-–
 
 überwacht die An- und Abmeldung der Ausländer,
+
+–
+
 überprüft die Meldepflicht der Logisgeber,
+
+–
+
 überwacht das rechtzeitige Einreichen der Verlängerungsgesuche durch die Ausländer,
+
+–
+
 ... [Aufgehoben am 10. 6. 1992]
+
+–
+
 führt ein Verzeichnis der sich auf ihrem Gebiet aufhaltenden Ausländer, die einer
 fremdenpolizeilichen Bewilligung bedürfen,
+
+–
+
 meldet jede Änderung der Verhältnisse bei einem Ausländer und jede Mutation im
 Ausländerbestand (z. B. Heirat, Geburt eines Kindes, Scheidung, Tod) unverzüglich dem Amt für
 Migration und Personenstand [Fassung vom 20. 12. 2000] ,
+
+–
+
 überwacht die Befolgung der Anordnungen und Verfügungen des Amtes für Migration und
 Personenstand [Fassung vom 20. 12. 2000] ,
+
+–
+
 überweist dem Amt für Migration und Personenstand [Fassung vom 20. 12. 2000] raschmöglichst
 alle bei ihr eingehenden Gesuche, unter gleichzeitiger Schilderung aller Umstände, die für den
 Entscheid massgebend sein können.
 
 Art. 6
 Haftung
-Die Gemeinden sind für alle aus einer nachlässigen Kontrollführung entstehenden Schäden verantwortlich,
-insbesondere auch für den Verlust oder die Beschädigung der heimatlichen Ausweisschriften der
-Ausländer. Im Falle von Unregelmässigkeiten bei den Gemeinden gelangen die Bestimmungen des
-Gesetzes über das Gemeindewesen [BSG 170.11] zur Anwendung.
+Die Gemeinden sind für alle aus einer nachlässigen Kontrollführung entstehenden Schäden
+verantwortlich, insbesondere auch für den Verlust oder die Beschädigung der heimatlichen
+Ausweisschriften der Ausländer. Im Falle von Unregelmässigkeiten bei den Gemeinden gelangen die
+Bestimmungen des Gesetzes über das Gemeindewesen [BSG 170.11] zur Anwendung.
 Art. 7
 Dienstweg
 1 Der Verkehr zwischen dem Amt für Migration und Personenstand [Fassung vom 20. 12. 2000] und den
@@ -125,28 +138,29 @@ Ausländern erfolgt in der Regel über die zuständigen Gemeindestellen.
 
 Art. 8
 Behördliche Mitteilungspflicht
-1 Die Gemeindebehörden sind verpflichtet, dem Amt für Migration und Personenstand [Fassung vom 20. 12.
+1 Die Gemeindebehörden sind verpflichtet, dem Amt für Migration und Personenstand [Fassung vom 20.
 
-2000] von Tatsachen Kenntnis zu geben, welche die Anwesenheit eines Ausländers als unerwünscht oder
+12. 2000] von Tatsachen Kenntnis zu geben, welche die Anwesenheit eines Ausländers als unerwünscht
 
-den fremdenpolizeilichen Vorschriften zuwiderlaufend erscheinen lassen.
+oder den fremdenpolizeilichen Vorschriften zuwiderlaufend erscheinen lassen.
 2 Die Strafgerichte melden dem Amt für Migration und Personenstand [Fassung vom 20. 12. 2000] :
 
 –
-–
 
 alle Strafurteile und Massnahmen, die ausländische Staatsangehörige betreffen;
+
+–
+
 Strafurteile gegen Schweizer Bürger wegen Zuwiderhandlungen gegen fremdenpolizeiliche
 Vorschriften und Verfügungen.
 
-3 Die Administrativbehörden melden dem Amt für Migration und Personenstand [Fassung vom 20. 12. 2000]
+3 Die Administrativbehörden melden dem Amt für Migration und Personenstand [Fassung vom 20. 12.
 
-alle gegenüber Ausländern auf Grund der Bestimmungen über die fürsorgerische Freiheitsentziehung oder
-gestützt auf andere Bestimmungen des Zivilgesetzbuches [SR 210] oder gestützt auf das Strafgesetzbuch
+2000] alle gegenüber Ausländern auf Grund der Bestimmungen über die fürsorgerische
 
-[SR 311.0] erlassenen Massnahmen sowie auch bedingte Entlassungen, Stellung unter Schutzaufsicht
-usw. [Fassung vom 10. 6. 1992]
-
+Freiheitsentziehung oder gestützt auf andere Bestimmungen des Zivilgesetzbuches [SR 210] oder gestützt
+auf das Strafgesetzbuch [SR 311.0] erlassenen Massnahmen sowie auch bedingte Entlassungen, Stellung
+unter Schutzaufsicht usw. [Fassung vom 10. 6. 1992]
 Art. 9
 Die Zivilstandsämter sind gehalten, der Fremdenkontrolle der Gemeinde innerhalb acht Tagen sämtliche
 Zivilstandsänderungen eines Ausländers zu melden.
@@ -168,18 +182,16 @@ Anmeldung
 
 Zuzug aus einem anderen Kanton hat der Ausländer den Pass und den Ausländerausweis vorzulegen.
 [Fassung vom 10. 6. 1992]
+3 Der Ausländer hat sich vor Ablauf des dritten Monats seiner Anwesenheit in der Schweiz anzumelden.
 
-Fristen
-3 Der Ausländer hat sich vor Ablauf des dritten Monats seiner Anwesenheit in der Schweiz anzumelden. Ist
-
-er zur Ausübung einer Erwerbstätigkeit oder zur Übersiedlung eingereist, hat er diese Anmeldung binnen
-acht Tagen, auf jeden Fall vor Antritt einer Stelle, vorzunehmen.
+Ist er zur Ausübung einer Erwerbstätigkeit oder zur Übersiedlung eingereist, hat er diese Anmeldung
+binnen acht Tagen, auf jeden Fall vor Antritt einer Stelle, vorzunehmen.
 4 Bei Wohnortswechsel innerhalb des Kantons hat die Anmeldung innert acht Tagen zu erfolgen. Für den
 
 Domizilwechsel innerhalb der gleichen Gemeinde gelten die Gemeindevorschriften.
-5 Das Amt für Migration und Personenstand [Fassung vom 20. 12. 2000] kann einen Ausländer veranlassen,
+5 Das Amt für Migration und Personenstand [Fassung vom 20. 12. 2000] kann einen Ausländer
 
-sich vor Ablauf der massgebenden Frist anzumelden.
+veranlassen, sich vor Ablauf der massgebenden Frist anzumelden.
 Art. 12 [Fassung vom 10. 6. 1992]
 Abmeldung
 Der Ausländer hat sich spätestens am Tage des Wegzuges bei der örtlichen Fremdenkontrolle
@@ -193,7 +205,7 @@ Meldepflicht für Arbeit- und Logisgeber
 Die Arbeit- und Logisgeber sind verpflichtet, die Beendigung des Anstellungsverhältnisses mit einer
 ausländischen Arbeitskraft, bzw. den Wegzug eines Ausländers, der Fremdenkontrolle der Gemeinde zu
 melden. Es wird diesbezüglich auf die kantonale Verordnung vom 3. März 1971 über die Meldung
-wegziehender Ausländer verwiesen [BSG 122.22] .
+wegziehender Ausländer verwiesen [BSG 122.22].
 Art. 14a [Eingefügt am 16. 12. 1998]
 Elektronische Abrufverfahren der Kantonspolizei
 Für den Zugriff der Kantonspolizei mit elektronischen Abrufverfahren auf Daten der Einwohnerkontrollen
@@ -244,7 +256,7 @@ Rechtsbeistand beizuziehen.
 Art. 18b [Fassung vom 27. 5. 1998]
 b zuständige richterliche Behörde
 Zuständige richterliche Behörde gemäss Artikel 13b Absatz 2 und 13c Absätze 2, 3 und 4 des
-Bundesgesetzes vom 26. März 1931 über Aufenthalt und Niederlassung [SR 142.20] (ANAG) ist das
+Bundesgesetzes vom 26. März 1931 über Aufenthalt und Niederlassung [SR 142.20](ANAG) ist das
 Haftgericht der Untersuchungsregion Bern-Mittelland. Das Haftgericht entscheidet endgültig.
 Art. 18 c [Eingefügt am 21. 12. 1994]
 2. Eingrenzung und Ausgrenzung, Beschwerdeinstanz
@@ -253,7 +265,7 @@ Art. 18 c [Eingefügt am 21. 12. 1994]
 Verwaltungsgericht des Kantons Bern.
 2 Für das Verfahren gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege [BSG
 
-155.21] .
+155.21].
 
 Art. 18 d [Fassung vom 23. 10. 1996]
 3. Durchsuchung von Wohnungen und anderer Räume
@@ -296,14 +308,14 @@ Art. 23
 Art. 23 a
 ... [Aufgehoben am 21. 12. 1994]
 V. Strafbestimmungen
-Art. 24
+Art. 24 [Fassung vom 26. 4. 2006]
 Strafverfolgung
 Zuwiderhandlungen gegen die vorliegende Verordnung und die gestützt darauf erlassenen Verfügungen
-werden gemäss Artikel 23 Absatz 3 des Bundesgesetzes über Aufenthalt und Niederlassung der
+werden gemäss Artikel 23 Absatz 6 des Bundesgesetzes über Aufenthalt und Niederlassung der
 Ausländer mit Busse bis zu 2000 Franken bestraft. Vorbehalten bleibt die strafrechtliche Verfolgung der
-fremdenpolizeilichen Vergehen gemäss Artikel 23 Absatz des genannten Gesetzes sowie des
+fremdenpolizeilichen Vergehen gemäss Artikel 23 Absätze 1 bis 5 des genannten Gesetzes sowie des
 Ungehorsams gegen amtliche Verfügungen gemäss Artikel 292 des Schweizerischen Strafgesetzbuches
-[SR 311.0] .
+[SR 311.0].
 Art. 25
 Verzeigung
 
@@ -314,7 +326,7 @@ auf deren Verzeigung verzichtet werden.
 VI. Schlussbestimmungen
 Art. 26
 Diese Verordnung ersetzt diejenige vom 12. Mai 1959 und tritt nach Genehmigung durch den Bundesrat
-mit ihrer Veröffentlichung im Amtsblatt in Kraft [6. 9. 1972] . Die Polizei- und Militärdirektion wird mit dem
+mit ihrer Veröffentlichung im Amtsblatt in Kraft [6. 9. 1972]. Die Polizei- und Militärdirektion wird mit dem
 Vollzug beauftragt.
 Bern, 19. Juli 1972
 Im Namen des Regierungsrates
@@ -322,10 +334,13 @@ Der Präsident: Kohler
 Der Staatsschreiber: Josi
 Vom Bundesrat genehmigt am 3. August 1972
 Anhang
-19. 7. 1972 V GS 1972/252, in Kraft am 6. 9. 1972
+19.7.1972 V
+GS 1972/252, in Kraft am 6. 9. 1972
 Änderungen
-6. 4. 1988 V GS 1988/77, in Kraft am 4. 6. 1988
-10. 6. 1992 V GS 1992/159, in Kraft am 5. 9. 1992
+6.4.1988 V
+GS 1988/77, in Kraft am 4. 6. 1988
+10.6.1992 V
+GS 1992/159, in Kraft am 5. 9. 1992
 Übergangsbestimmungen (Ziff. II):
 1. Für Beschwerdeentscheide der Polizeidirektion, die vor dem Inkrafttreten der vorliegenden
 Teilrevision eröffnet worden sind, gilt der bisherige Rechtsmittelweg.
@@ -333,16 +348,30 @@ Teilrevision eröffnet worden sind, gilt der bisherige Rechtsmittelweg.
 sind, werden nach bisherigem Recht erledigt.
 3. Diese Verordnungsänderung tritt nach ihrer Genehmigung durch den Bundesrat mit der
 Veröffentlichung im Amtsblatt in Kraft.
-31. 3. 1993 V GS 1993/268, in Kraft am 1. 4. 1993
-21. 12. 1994 V BAG 95–12, in Kraft am 1. 2. 1995
-12. 4. 1995 V BAG 95–27, in Kraft am 12. 4. 1995
-24. 1. 1996 V BAG 96–22, in Kraft am 1. 4. 1996
-23. 10. 1996 V BAG 96–105, in Kraft am 1. 1. 1997
-29. 10. 1997 V BAG 97–97, in Kraft am 1. 1. 1998
-27. 5. 1998 V BAG 98–37, in Kraft am 1. 8. 1998
-4. 11. 1998 V BAG 98–79, in Kraft am 1. 1. 1999
-16. 12. 1998 V BAG 99–6, in Kraft am 1. 1. 1999
-16. 12. 1998 V Gemeindeverordnung, BAG 99–7 (Art. 50), in Kraft am 1. 1. 1999
-27. 10. 1999 EV zum BG über die eidgenössische Volkszählung, BAG 99–93 (Art. 4), in Kraft am 1. 1.
-2000
-20. 12. 2000 V BAG 01–9, in Kraft am 1. 1. 2001
+31.3.1993 V
+GS 1993/268, in Kraft am 1. 4. 1993
+21.12.1994 V
+BAG 95–12, in Kraft am 1. 2. 1995
+12.4.1995 V
+BAG 95–27, in Kraft am 12. 4. 1995
+24.1.1996 V
+BAG 96–22, in Kraft am 1. 4. 1996
+23.10.1996 V
+BAG 96–105, in Kraft am 1. 1. 1997
+29.10.1997 V
+BAG 97–97, in Kraft am 1. 1. 1998
+27.5.1998 V
+BAG 98–37, in Kraft am 1. 8. 1998
+4.11.1998 V
+BAG 98–79, in Kraft am 1. 1. 1999
+16.12.1998 V
+BAG 99–6, in Kraft am 1. 1. 1999
+16.12.1998 V
+
+Gemeindeverordnung, BAG 99–7 (Art. 50), in Kraft am 1. 1. 1999
+27.10.1999 EV
+zum BG über die eidgenössische Volkszählung, BAG 99–93 (Art. 4), in Kraft am 1. 1. 2000
+20.12.2000 V
+BAG 01–9, in Kraft am 1. 1. 2001
+26.4.2006 V
+BAG 06–48, in Kraft am 1. 1. 2007
