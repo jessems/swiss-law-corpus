@@ -1,157 +1,325 @@
 ---
 jurisdiction: "FR"
 number: "342.16"
-title: "Reglement über die Gewährung von Ausgangsbewilligungen für erstmalige und rückfällige erwachsene Häftlinge"
+title: "Empfehlung über das Arbeitsexternat und das Arbeits- und Wohnexternat"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/28549/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/28550/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6061"
 format: "pdf"
 ---
 
 342.16
-Règlement
-du 27 octobre 2003
+Recommandation
+du 27 octobre 2006
 
-concernant l’octroi d’autorisations de sortie aux personnes
-condamnées adultes, primaires et récidivistes
+concernant le travail externe ainsi que le travail et le
+logement externes
 
-La Conférence des autorités cantonales compétentes
-en matière pénitentiaire (la Conférence)
-Vu le concordat du 22 octobre 1984 sur l’exécution des peines et mesures
-concernant les adultes et les jeunes adultes dans les cantons romands et du
-Tessin (le concordat) ;
-Sur la proposition du 16 septembre 2003 de la Commission concordataire,
-
-Adopte ce qui suit :
-Art. 1
-Principes
-1 Les autorisations de sortie s’entendent :
-a) d’une conduite, qui est une autorisation de sortie accompagnée,
-accordée en raison d’un motif spécial ;
-b) d’une permission, qui est une autorisation de sortie accordée à la
-personne détenue pour s’occuper d’affaires personnelles,
-professionnelles ou judiciaires qui ne peuvent être différées et pour
-lesquelles sa présence hors de l’établissement est indispensable ;
-c) du congé, qui est un des moyens dont dispose l’autorité compétente
-pour permettre à la personne détenue d’entretenir des relations avec le
-monde extérieur et de préparer sa libération.
-2 L’autorisation de sortie ne constitue pas un droit.
-3 Elle ne doit ni enlever à la condamnation ses caractères de prévention
-générale et spéciale, ni nuire à la sécurité ou mettre en danger la
-collectivité publique.
-Art. 2
-Conditions d’obtention d’une autorisation de sortie
-1 L’obtention d’une autorisation de sortie dépend des conditions
-cumulatives suivantes :
+La Conférence romande des autorités cantonales compétentes
+en matière pénitentiaire
+Vu les articles 59 à 61, 64, 77a, 75a, 90 al. 2bis et 379 al. 1 du code pénal
+suisse modifié le 13 décembre 2002 (CPS) ;
+Vu l’ordonnance du 29 septembre 2006 relative au code pénal suisse et au
+code pénal militaire (O-CP-CPM) ;
+Vu l’article 4 du concordat du 22 octobre 1984 sur l’exécution des peines
+et mesures concernant les adultes et les jeunes adultes dans les cantons
+romands et du Tessin ;
+Vu la décision du 21 septembre 2006 de la Conférence romande des
+autorités cantonales compétentes en matière pénitentiaire ;
+Considérant :
+Le nouveau droit des sanctions pénales qui entre en vigueur le 1er janvier
+2007 confirme l’actuel régime du travail à l’extérieur de l’établissement au
+profit d’un employeur à partir de la mi-peine (cf. art. 37 ch. 3 al. 2 CP et
+règlement R-2/1 du 27 octobre 2003 concernant le régime progressif de
+l’exécution des peines et de l’internement des délinquants d’habitude). Il
+en modifie néanmoins certaines conditions et son application (cf. art. 77a
+CPS), par exemple pour le logement externe qui pourra être autorisé
+également pour l’exécution des peines et qui s’applique déjà pour
+l’exécution de certaines mesures (par ex. art. 44 et 100bis CP – cf. R-6 du
+24 avril 1989 concernant le régime progressif applicable aux jeunes adultes
+placés dans une maison d’éducation au travail).
+A l’avenir, il s’agira pour la personne détenue qui devra avoir accompli
+une partie de la sanction pénale en régime ordinaire (pour les peines, en
+général la moitié) d’exercer une activité lucrative et, en principe, un
+contrat de travail devra avoir été conclu. En effet, le législateur a voulu que
+le travail ménager, un travail familial, des soins ou la garde d’enfants ou
 1
 
-Autorisations de sortie aux condamnés adultes – R intercantonal
+Travail et logement externes des détenus – Recommandation
 
 342.16
 
-a) la personne détenue demande expressément une autorisation de sortie,
-au plus tôt après un séjour de deux mois dans l’établissement si la
-personne est détenue primaire et au plus tôt après un séjour de trois
-mois dans l’établissement si elle est une personne détenue récidiviste ;
-b) elle établit que l’octroi d’une autorisation de sortie est compatible avec
-le besoin de protection de la collectivité ;
-c) elle justifie qu’elle a pris une part active aux efforts de resocialisation
-mise en œuvre ;
-d) elle démontre que son attitude en cours de détention la rend digne de la
-confiance accrue qu’elle sollicite ;
-e) elle dispose d’une somme suffisante sur son compte de pécule.
-2 En outre, selon les circonstances, l’autorité compétente peut exiger :
-a) la preuve que les papiers d’identité de la personne détenue sont
-déposés auprès d’une autorité suisse ;
-b) des garanties quant aux circonstances de nature à favoriser le bon
-déroulement de l’autorisation de sortie.
-3 La Conférence arrête, par voie de décision publiée, les conditions
-d’octroi d’une première autorisation de sortie.
-Art. 3
-Cadence et durée d’une autorisation de sortie
-1 La personne détenue primaire peut obtenir au plus un congé tous les deux
-mois.
-2 La personne détenue récidiviste peut obtenir au plus un congé tous les
-trois mois.
-3 Pour des raisons particulières, l’autorité compétente peut déroger à la
-cadence par l’octroi de congés fractionnés.
-4 La durée du congé est fixée selon les circonstances ; en règle générale, 24
-heures à l’extérieur de l’établissement. Cette durée peut aller
-progressivement jusqu’à 54 heures.
-Art. 4
-Autorité compétente
-1 Sous réserve de l’alinéa 2, l’autorité compétente désignée par le canton
-de jugement statue sur la demande d’autorisation de sortie.
-2 La direction de l’établissement statue :
-a) sur une permission ou une conduite présentée postérieurement à un
-premier congé réussi, pour autant que l’autorité compétente l’ait
-décidée.
+toute autre activité structurée agréée par l’autorité compétente puissent
+aussi être considérés comme du travail externe. Cette phase du régime
+d’exécution ne concerne pas les personnes détenues en régime ordinaire
+qui travaillent à l’extérieur auprès d’un employeur privé ou qui dispose
+d’ateliers internes exploités en régie par des employeurs privés (art. 81 al.
+2 CPS).
+En plus, ce régime pourra également s’appliquer à l’exécution des mesures
+prévues aux articles 59 à 61 et 64 CPS (art. 90 al. 2bis CPS). Enfin, les
+exigences nouvelles relatives à l’appréciation par une commission spéciale
+du caractère dangereux de la personne détenue (art. 75a et 90 al. 2bis et 4bis
+CPS) devront également être respectées.
+Les présentes recommandations seront adaptées, pour autant que
+nécessaire et compte tenu de la pratique et des expériences faites, dès
+l’entrée en vigueur du concordat latin du 10 avril 2006.
+Sur les propositions de la Commission concordataire et de la Commission
+romande des patronages du 13 octobre 2006,
+
+Recommande :
+Art. 1
+Principes
+1 Le travail externe ainsi que le travail et le logement externes constituent
+une étape importante vers la libération. En règle générale et sauf exception,
+ils débuteront à partir de la mi-peine. Ils servent à la réinsertion
+progressive de la personne détenue et font partie du plan d’exécution de la
+sanction pénale.
+2 Les dispositions des articles 75a et 90 al. 4bis CPS sont réservées.
+3 La personne détenue travaille hors de l’établissement et passe son temps
+libre et les nuits dans l’établissement.
+4 Si la personne détenue passe la phase du travail externe avec succès, elle
+peut ensuite loger hors de l’établissement.
+5 En général, cette phase est précédée de l’exécution de la sanction
+privative de liberté dans un établissement ouvert ou dans une section
+ouverte d’un établissement fermé.
+6 Le travail externe ainsi que le travail et le logement externes sont limités
+dans le temps et n’excèdent en principe pas douze mois. Sont réservées la
+situation des personnes détenues condamnées à de longues peines et/ou à
+des mesures et la situation des jeunes adultes.
 2
 
-Autorisations de sortie aux condamnés adultes – R intercantonal
+Travail et logement externes des détenus – Recommandation
 
 342.16
 
-b) sur une demande de congé présentée par une personne détenue en
-section ouverte ou en semi-liberté.
-3 En fixant les conditions d’autorisation de sortie, l’autorité compétente
-tient compte en particulier des intérêts des victimes et des circonstances de
-l’infraction commise.
-Art. 5
-Préavis de la direction de l’établissement
-1 La direction de l’établissement préavise toute demande d’autorisation de
-sortie décidée par l’autorité compétente du canton de jugement.
-2 Si la personne détenue souhaite se rendre dans sa famille ou chez des
-tiers, l’autorité compétente peut préalablement demander l’accord des
-intéressés.
-Art. 6
+7 La personne détenue peut être occupée pendant l’exécution, seule ou en
 
-Feuille d’autorisation de sortie
+groupes, auprès d’un employeur privé ou public hors de l’établissement ou
+exercer une activité occupationnelle en relation avec une problématique
+d’ordre psychosocial dûment identifiée.
+8 Elle reçoit une rémunération adaptée au travail et à la qualité des
+prestations fournies, en principe, conformément à un contrat de travail. La
+personne détenue doit consentir à l’occupation externe.
+9 Pendant l’occupation hors de l’établissement, la personne détenue reste
+soumise au régime d’exécution des sanctions pénales et au pouvoir
+disciplinaire de l’établissement.
+Art. 2
+Compétences
+1 Les autorités compétentes désignées par le canton de jugement (cf.
+également art. 75a et 90 al. 4bis CPS) décident de l’octroi et de la
+révocation du travail externe ainsi que du travail et du logement externes.
+2 Elles fixent le lieu de détention et approuvent, le cas échéant, le lieu du
+logement externe.
+3 Elles peuvent déléguer les compétences citées à l’alinéa 1 ci-avant à la
+direction de l’établissement. Les dispositions des articles 75a et 90 al. 4bis
+CPS sont réservées.
+4 La direction de l’établissement décide de l’occupation externe d’une
+personne détenue auprès d’un employeur privé ou public. Elle en informe
+préalablement les autorités compétentes qui ont accordé le travail externe
+ainsi que le travail et le logement externes.
+5 L’octroi du travail externe ainsi que du travail et du logement externes et
+de l’occupation au sens de l'article 1 al. 7 ci-avant peut être lié à des
+conditions particulières, notamment à l’obligation de respecter des
+engagements financiers.
+Art. 3
 
-1 Toute personne détenue bénéficiant d’une autorisation de sortie doit être
+Conditions d’octroi
 
-en possession d’un sauf-conduit (feuille d’autorisation de sortie)
-comprenant obligatoirement les indications suivantes :
-a) la date de sortie ;
-b) l’heure du départ et l’heure du retour ;
-c) la ou les localités où se rend la personne détenue ;
-d) le montant de l’argent remis à la personne détenue ;
-e) l’obligation d’un comportement correct ;
-f) l’interdiction de quitter le territoire suisse.
-2 Une copie du sauf-conduit est envoyée préalablement :
-a) à l’autorité de placement ;
-b) à la police du canton de situation de l’établissement, du canton de
-jugement et du ou des cantons où se rend la personne détenue ;
-c) au tuteur ou à la tutrice ;
-d) à la famille ou au tiers chez qui la personne détenue se rend (art. 5
-al. 2).
-Art. 7
-Personne détenue en régime de fin de peine
-1 La personne détenue placée en régime de section ouverte ou en régime de
-transition peut bénéficier de congés selon un barème progressif arrêté par
-la Conférence.
-2 Celle qui est placée en régime de semi-liberté peut bénéficier de congés
-selon les modalités établies par le canton où l’établissement a son siège.
+a) En général
+1 Le travail externe ainsi que le travail et le logement externes et
+l’occupation au sens de l'article 1 al. 7 ci-avant peuvent être octroyés à
+condition que la personne détenue :
+– ne présente pas de risque de fuite ou de commission d’autres
+infractions ;
+– ne mette pas en danger le maintien de la sécurité et de l’ordre publics ;
+– ait respecté le plan d’exécution de la sanction ;
 3
 
-Autorisations de sortie aux condamnés adultes – R intercantonal
+Travail et logement externes des détenus – Recommandation
 
 342.16
 
-Art. 8
-Personne détenue objet d’une enquête pénale
-L’autorité compétente ne peut octroyer une autorisation de sortie à une
-personne détenue contre laquelle une enquête pénale est ouverte qu’avec
-l’accord de l’autorité judiciaire compétente.
-Art. 9
-Abrogation et entrée en vigueur
-1 Le présent règlement abroge le règlement du 24 avril 1989 concernant
-l’octroi de congés aux condamnés adultes primaires et récidivistes
-incarcérés dans les établissements concordataires, R-5.
-2 Il entre en vigueur après avoir été adopté et publié par les cantons
-concordataires selon les règles qui leur sont propres.
+–
+–
+–
 
-Adoption par ordonnance du 9.12.2003
+ait participé activement aux efforts de réinsertion ;
+se soit montrée capable de respecter ses engagements ;
+soit capable de respecter les obligations fixées par l’employeur ou
+prévues sur le lieu du travail, celles qui sont fixées par l’établissement
+ou encore pour le logement externe.
+2 Les conditions du marché du travail et les possibilités de placement
+doivent permettre l’octroi de ces régimes.
+b) Travail externe
+La personne détenue peut être placée en travail externe si :
+a) elle a exécuté au moins la moitié de la peine ;
+b) en règle générale, elle a donné satisfaction pendant au moins six mois
+en régime ouvert et si elle a réussi plusieurs congés ;
+c) une place est disponible dans une institution reconnue pour l’exécution
+du travail externe ;
+d) un travail approprié hors de l’établissement est garanti. En règle
+générale, un travail à plein temps est demandé ; dans des cas
+exceptionnels, le taux d’occupation peut être diminué jusqu’à 50 %, si
+le rendement de la personne détenue est réduit ou si l’employeur
+externe le désire, à la condition que l’établissement garantisse une
+structure et une prise en charge suffisantes pendant le temps libre.
+c) Logement externe
+1 La personne détenue peut être placée en logement externe si :
+a) en règle générale, elle a donné satisfaction pendant au moins les deux
+tiers de la durée prévisible du travail externe (en fonction de la
+libération conditionnelle et/ou définitive) ;
+b) le fait d’habiter dans un logement indépendant contribue favorablement
+à sa réinsertion et à une évolution positive de la personne dans la
+perspective de valoriser les objectifs prévus dans le plan d’exécution
+de la sanction pénale ;
+c) elle dispose d’une chambre ou d’un appartement convenables ;
+d) elle est en mesure de payer tous les frais y relatifs.
+2 Sont réservées les dispositions cantonales actuelles concernant les arrêts
+domiciliaires (EM).
 
 4
+
+Travail et logement externes des détenus – Recommandation
+
+Art. 4
+
+342.16
+
+Etablissements
+
+a) En général
+1 Le régime de travail externe est effectué dans un établissement public ou
+privé. Ce dernier doit aussi être reconnu par les autorités compétentes.
+2 L’institution doit garantir de :
+a) disposer d’une organisation définie, d’un concept d’exécution et d’un
+règlement de maison approuvé ;
+b) assurer une prise en charge de la personne détenue et une permanence
+24 heures/24.
+3 Des institutions situées en dehors du concordat sont considérées comme
+reconnues, si elles le sont par le concordat dans lequel elles sont situées.
+b) Tâches spécifiques
+1 L’établissement veille à ce que le plan d’exécution de la sanction pénale,
+le règlement de maison et d’éventuelles autres directives soient respectés.
+Il définit, en fonction des heures de travail et de l’organisation de la
+maison, les heures pendant lesquelles la personne détenue peut quitter
+l’établissement. Il contrôle en particulier si la personne détenue travaille
+régulièrement et fait face à ses obligations.
+2 Le salaire de la personne détenue est versé au compte de l’établissement.
+Ce dernier élabore avec la personne détenue un budget et décide, en tenant
+compte des capacités de la personne détenue et des dates d’exécution, du
+montant dont elle peut disposer ; le budget tient notamment compte des
+charges de la personne détenue, des obligations financières vis-à-vis de la
+famille et de l’assainissement des dettes qui devrait être mis en place.
+3 L’établissement veille à ce que les autorités compétentes reçoivent à
+temps une demande de libération conditionnelle et un rapport circonstancié
+y relatif.
+c) Relations avec le monde extérieur
+1 Les autorités compétentes du canton de jugement octroient des
+autorisations de sortie à la personne détenue, dans le cadre du plan
+d’exécution de la sanction pénale. Le nombre des autorisations de sortie
+peut être augmenté progressivement selon le barème suivant :
+– Pendant le premier mois, si le placement intervient :
+• entre le 1er et le 8 du mois : 50 heures au maximum ;
+• entre le 9 et le 15 du mois : 36 heures au maximum ;
+• entre le 16 et le 31 du mois : 12 heures au maximum.
+5
+
+Travail et logement externes des détenus – Recommandation
+
+342.16
+
+–
+
+Dès le deuxième mois, la durée maximale des congés du mois est de 72
+heures.
+– Dès le troisième mois, la durée maximale des congés du mois est de 86
+heures.
+– Dès le quatrième mois, la durée maximale des congés du mois est de
+124 heures.
+– Dès le cinquième mois, la durée maximale des congés du mois est de
+159 heures.
+– Dès le sixième mois, des congés d’une durée maximale de 54 heures
+peuvent être obtenus chaque fin de semaine.
+2 En règle générale, le congé dure du vendredi soir (fin du travail) au
+dimanche soir. Des conditions particulières (éventuelles mesures
+techniques) peuvent être posées à la personne détenue.
+3 Les autorités compétentes peuvent autoriser les directions des
+établissements à octroyer des congés spéciaux. En cas de ponts à
+l’occasion de jours fériés, deux congés peuvent être combinés ; la durée
+maximale d’un congé est de 96 heures dans ces cas-là.
+4 La fermeture annuelle d’une entreprise et des jours fériés ou chômés ne
+donnent en principe pas droit à des autorisations de sortie supplémentaires.
+Durant ces périodes, la personne détenue est occupée dans l’établissement.
+d) Logement externe
+1 Pendant la période du logement externe, la personne détenue loge hors de
+
+l’établissement (par ex. dans une chambre ou un appartement).
+L’autorité compétente s’assure du respect des obligations posées à la
+personne détenue.
+3 Elle peut déléguer cette tâche notamment aux services de probation.
+2
+
+e) Mesures disciplinaires
+Le service mandaté prend toutes les mesures utiles pour le maintien de
+l’ordre et il informe les autorités compétentes pour le placement de toutes
+les irrégularités, notamment si la personne détenue manque sans raison le
+travail ou qu’elle ne respecte pas le plan d’exécution de la sanction pénale,
+le règlement de maison ou d’autres dispositions de la direction de
+l’établissement.
+
+6
+
+Travail et logement externes des détenus – Recommandation
+
+342.16
+
+Art. 5
+
+Révocation du travail externe ainsi que du travail et du
+logement externes
+Si la personne détenue au bénéfice d’une telle autorisation n’en remplit
+plus les conditions et que les autorités compétentes ne puissent pas encore
+se prononcer, le service mandaté peut suspendre provisoirement ce
+placement pour des motifs graves ou à titre de mesure conservatoire. Il en
+informe sans délai les autorités compétentes. Jusqu’à décision de l’autorité
+saisie, la personne détenue doit réintégrer un établissement.
+Art. 6
+Participation aux frais d’exécution
+1 L’établissement encaisse la participation aux frais d’exécution de la
+personne détenue au bénéfice du travail externe.
+2 Le montant est fixé par la Conférence. Au 1er janvier 2007, il est de
+21 francs par jour.
+3 La personne détenue qui suit une formation reconnue ou assume une
+obligation légale d’entretien ou n’a qu’une activité structurée et encadrée
+paie un montant inférieur, mais au moins 10 francs par jour.
+4 Pour les cas de rigueur dûment démontrés, l’autorité compétente peut
+diminuer la participation aux frais d’exécution. La personne détenue doit
+faire une demande motivée au début d’un mois.
+Art. 7
+Dispositions finales
+1 La présente recommandation abroge :
+– la décision E-6 du 26 octobre 1988 concernant la durée des congés
+accordés aux condamnés adultes placés en régime de section ouverte ;
+– le règlement R-6 du 24 avril 1989 concernant le régime progressif
+applicable aux jeunes adultes placés dans une maison d’éducation au
+travail ;
+– le règlement R-2/1 du 27 octobre 2003 concernant le régime progressif
+de l’exécution des peines et de l’internement des délinquants
+d’habitude.
+2 La Conférence édictera de nouvelles règles dès l’entrée en vigueur du
+concordat latin du 10 avril 2006 sur la détention pénale des adultes.
+3 La Conférence invite dès lors les Gouvernements des cantons de la Suisse
+latine à adapter leurs réglementations cantonales relatives au régime de fin
+de peine, au travail externe ainsi qu'au travail et au logement externes.
+4 La présente recommandation entre en vigueur le 1er janvier 2007.
+
+7
+
+Travail et logement externes des détenus – Recommandation
+
+342.16
+
+Adoption par ordonnance du 19.12.2006
+
+8
