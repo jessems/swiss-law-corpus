@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.4"
 title: "Dekret über die Errichtung einer Sanitätsnotruf-Zentrale 144"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/20698/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/20700/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4740"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ du 12 février 1998
 
 relatif à la création d’une centrale 144 d’appels d’urgence
 sanitaire 1)
-1) Prorogé jusqu’au 31.12.2006 par ordonnance du 3.5.2004.
+1) Prorogé jusqu’au 31.12.2008 par ordonnance du 12.12.2006.
 
 Le Grand Conseil du canton de Fribourg
 Vu la loi du 6 mai 1943 sur la police de santé ;
@@ -83,9 +83,9 @@ d) elle présente toute proposition nécessaire dans le sens ci-dessus au
 Conseil d’Etat.
 Art. 10
 b) médico-technique
-La Commission médico-technique est composée de cinq membres, nommés
-par le Conseil d’Etat après consultation des milieux concernés par la
-médecine d’urgence préhospitalière.
+La Commission médico-technique est composée de cinq membres,
+nommés par le Conseil d’Etat après consultation des milieux concernés par
+la médecine d’urgence préhospitalière.
 
 2
 
@@ -116,11 +116,11 @@ Art. 13
 
 Dispositions finales
 
-1 Le présent décret déploie ses effets jusqu’au 31 décembre 2003. 1)
-2 Le
+1 Le présent décret déploie ses effets jusqu’au 31 décembre 2003.
+2 Le Conseil d’Etat est chargé de l’exécution du présent décret 1). Il est
 
-Conseil d’Etat est chargé de l’exécution du présent décret. Il est
 autorisé à en prolonger la durée de cinq ans.
+
 1) Date d’entrée en vigueur : 3 juin 1998 (ACE 3.6.1998).
 
 3
