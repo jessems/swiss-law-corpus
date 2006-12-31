@@ -4,272 +4,137 @@ sr: "672.959.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/662"
 title: "Ordinanza del 19 ottobre 2005 concernente la convenzione svizzero-norvegese di doppia imposizione"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/662/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-662-20060101-it-pdf-a.pdf"
-format: "pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/662/20070101/it/xml/fedlex-data-admin-ch-eli-cc-2005-662-20070101-it-xml-1.xml"
+format: "akn"
 ---
 
-Ordinanza
-concernente la convenzione svizzero-norvegese
-di doppia imposizione
-
 672.959.81
 
-del 19 ottobre 2005 (Stato 8 novembre 2005)
+Ordinanza<br>concernente la convenzione svizzero-norvegese<br>di doppia imposizione
+
+del 19 ottobre 2005 (Stato 1° gennaio 2007)
 
 Il Consiglio federale svizzero
-visto il decreto federale 22 giugno 19511 concernente l’esecuzione delle convenzioni
-internazionali conchiuse dalla Confederazione per evitare i casi di doppia
-imposizione;
-in esecuzione della Convenzione del 7 settembre 19872 tra la Confederazione
-Svizzera e il Regno di Norvegia intesa a evitare le doppie imposizioni in materia di
-imposte sul reddito e sul patrimonio (Convenzione),
+
+visto il decretofederale 22 giugno 1951[^1] concernente l’esecuzione delle convenzioni internazionali conchiuse dalla Confederazione per evitare i casi di doppia<br>imposizione;<br>in esecuzione della Convenzione del 7 settembre 1987[^2] tra la Confederazione<br>Svizzera e il Regno di Norvegia intesa a evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio (Convenzione),
+
 ordina:
 
-Sezione 1: Scambio di informazioni generale
-Art. 1
-1 Per la trasmissione alle autorità norvegesi delle informazioni previste nell’artico-
+# Sezione 1: Scambio di informazioni generale
 
-lo 26 paragrafo 1 lettere a e b della Convenzione, per quanto concerne la Svizzera è
-competente l’Amministrazione federale delle contribuzioni. Richieste di informazioni della Norvegia pervenute ad altre autorità devono essere trasmesse all’Amministrazione federale delle contribuzioni.
-2 L’Amministrazione
+###### Art. 1
 
-federale delle contribuzioni decide sulle contestazioni che
-dovessero sorgere a causa della trasmissione di tali informazioni.
+<sup>1</sup> Per la trasmissione alle autorità norvegesi delle informazioni previste nell’articolo 26 paragrafo 1 lettere a e b della Convenzione, per quanto concerne la Svizzera è competente l’Amministrazione federale delle contribuzioni. Richieste di informazioni della Norvegia pervenute ad altre autorità devono essere trasmesse all’Amministrazione federale delle contribuzioni.
 
-3 Contro la decisione dell’Amministrazione federale delle contribuzioni è possibile
+<sup>2</sup> L’Amministrazione federale delle contribuzioni decide sulle contestazioni che dovessero sorgere a causa della trasmissione di tali informazioni.
 
-presentare reclamo nei 30 giorni successivi alla notificazione. La decisione su
-reclamo dell’Amministrazione federale delle contribuzioni può essere impugnata,
-nei 30 giorni successivi alla notificazione, mediante ricorso alla commissione di
-ricorso in materia di contribuzioni. La decisione su ricorso può essere impugnata nei
-30 giorni successivi alla notificazione mediante ricorso di diritto amministrativo al
-Tribunale federale svizzero.
+<sup>3</sup> Il ricorso contro la decisione dell’Amministrazione federale delle contribuzioni è retto dalle disposizioni generali concernenti l’organizzazione giudiziaria.[^3]
 
-RU 2005 4915
-1
-RS 672.2
-2
-RS 0.672.959.81
+# Sezione 2: Scambio di informazioni in caso di frode fiscale
 
-1
+###### Art. 2 Esame preliminare di una richiesta norvegese
 
-672.959.81
+<sup>1</sup> La richiesta dell’autorità competente norvegese concernente lo scambio di informazioni in caso di frode fiscale ai sensi dell’articolo 26 paragrafo 1 lettera c della Convenzione è esaminata in via preliminare dall’Amministrazione federale delle contribuzioni.
 
-Doppia imposizione
+<sup>2</sup> Se una richiesta non può essere soddisfatta, l’Amministrazione federale delle contribuzioni ne informa la competente autorità norvegese. Quest’ultima può completare la sua richiesta.
 
-Sezione 2: Scambio di informazioni in caso di frode fiscale
-Art. 2
+<sup>3</sup> Se dall’esame preliminare risulta che le condizioni di cui all’articolo 26 paragrafo 1 lettera c della Convenzione e al numero 5 del Protocollo sono adempiute, l’Amministrazione federale delle contribuzioni informa della presentazione della richiesta e delle informazioni richieste la persona che in Svizzera dispone delle relative informazioni (detentore delle informazioni). Il rimanente contenuto della richiesta non è comunicato al detentore delle informazioni.
 
-Esame preliminare di una richiesta norvegese
+<sup>4</sup> L’Amministrazione federale delle contribuzioni chiede contestualmente al detentore delle informazioni di trasmetterle le informazioni e di invitare la persona interessata a designare in Svizzera un mandatario autorizzato a ricevere le notificazioni.
 
-1 La richiesta dell’autorità competente norvegese concernente lo scambio di infor-
+###### Art. 3 Ottenimento delle informazioni
 
-mazioni in caso di frode fiscale ai sensi dell’articolo 26 paragrafo 1 lettera c della
-Convenzione è esaminata in via preliminare dall’Amministrazione federale delle
-contribuzioni.
-2 Se
+<sup>1</sup> Se il detentore delle informazioni trasmette le informazioni richieste all’Amministrazione federale delle contribuzioni, questa le esamina.
 
-una richiesta non può essere soddisfatta, l’Amministrazione federale delle
-contribuzioni ne informa la competente autorità norvegese. Quest’ultima può completare la sua richiesta.
+<sup>2</sup> Se il detentore delle informazioni o la persona interessata oppure il mandatario autorizzato a ricevere le notificazioni, non acconsente a fornire le informazioni richieste, l’Amministrazione federale delle contribuzioni emette nei confronti del detentore delle informazioni una decisione con la quale esige la consegna delle informazioni indicate nella richiesta norvegese.
 
-3 Se dall’esame preliminare risulta che le condizioni di cui all’articolo 26 paragra-
+###### Art. 4 Diritti della persona interessata
 
-fo 1 lettera c della Convenzione e al numero 5 del Protocollo sono adempiute,
-l’Amministrazione federale delle contribuzioni informa della presentazione della
-richiesta e delle informazioni richieste la persona che in Svizzera dispone delle
-relative informazioni (detentore delle informazioni). Il rimanente contenuto della
-richiesta non è comunicato al detentore delle informazioni.
-4 L’Amministrazione federale delle contribuzioni chiede contestualmente al detento-
+<sup>1</sup> L’Amministrazione federale delle contribuzioni notifica parimenti alla persona interessata la decisione indirizzata al detentore delle informazioni nonché copia della richiesta della competente autorità norvegese, a meno che non venga espressamente chiesta la segretezza.
 
-re delle informazioni di trasmetterle le informazioni e di invitare la persona interessata a designare in Svizzera un mandatario autorizzato a ricevere le notificazioni.
-Art. 3
+<sup>2</sup> Se la persona interessata non ha designato un mandatario autorizzato a ricevere le notificazioni, la notificazione deve essere eseguita dalla competente autorità norvegese secondo il diritto norvegese. Contemporaneamente, l’Amministrazione federale delle contribuzioni fissa alla persona un termine per acconsentire allo scambio di informazioni o per designare un mandatario autorizzato a ricevere le notificazioni.
 
-Ottenimento delle informazioni
+<sup>3</sup> La persona interessata può partecipare alla procedura e consultare gli atti. La consultazione degli atti può essere negata soltanto per documenti e atti procedurali per i quali esistono motivi di segretezza oppure se lo esige l’articolo 26 della Convenzione.
 
-1 Se il detentore delle informazioni trasmette le informazioni richieste all’Ammini-
+<sup>4</sup> Oggetti, documenti e atti che sono stati consegnati all’AFC o che quest’ultima si è procurata possono essere utilizzati ai fini dell’applicazione del diritto fiscale svizzero solo dopo che la decisione finale sia passata in giudicato. È fatto salvo l’articolo 9 paragrafo 4.
 
-strazione federale delle contribuzioni, questa le esamina.
-2 Se il detentore delle informazioni o la persona interessata oppure il mandatario
+###### Art. 5 Misure coercitive
 
-autorizzato a ricevere le notificazioni, non acconsente a fornire le informazioni
-richieste, l’Amministrazione federale delle contribuzioni emette nei confronti del
-detentore delle informazioni una decisione con la quale esige la consegna delle
-informazioni indicate nella richiesta norvegese.
-Art. 4
+<sup>1</sup> Se le informazioni richieste nella decisione non sono fornite all’Amministrazione federale delle contribuzioni entro il termine fissato, possono essere prese misure coercitive. Al riguardo si può procedere al sequestro di oggetti, documenti e atti in forma scritta o su supporti elettronici di dati nonché alla perquisizione domiciliare.
 
-Diritti della persona interessata
+<sup>2</sup> Le misure coercitive devono essere ordinate dal direttore dell’Amministrazione federale delle contribuzioni o dal suo sostituto. Devono essere eseguite da impiegati dell’Ufficio particolarmente istruiti a tale scopo e possono essere sequestrati soltanto oggetti, documenti e atti che potrebbero essere importanti in relazione con le informazioni richieste.
 
-1 L’Amministrazione
+<sup>3</sup> Se vi è pericolo nel ritardo e se una misura non può essere ordinata tempestivamente, una persona dell’Ufficio appositamente istruita può di sua iniziativa eseguire una misura coercitiva. La misura deve essere approvata entro tre giorni dal direttore dell’Amministrazione federale delle contribuzioni o dal suo sostituto.
 
-federale delle contribuzioni notifica parimenti alla persona
-interessata la decisione indirizzata al detentore delle informazioni nonché copia della
-richiesta della competente autorità norvegese, a meno che non venga espressamente
-chiesta la segretezza.
+<sup>4</sup> Le autorità di polizia dei Cantoni e dei Comuni sostengono l’Amministrazione federale delle contribuzioni nell’esecuzione delle misure coercitive.
 
-2 Se la persona interessata non ha designato un mandatario autorizzato a ricevere le
+###### Art. 6 Perquisizione di locali
 
-notificazioni, la notificazione deve essere eseguita dalla competente autorità norvegese secondo il diritto norvegese. Contemporaneamente, l’Amministrazione federale
-delle contribuzioni fissa alla persona un termine per acconsentire allo scambio di
-informazioni o per designare un mandatario autorizzato a ricevere le notificazioni.
-3 La persona interessata può partecipare alla procedura e consultare gli atti. La
+<sup>1</sup> Si può procedere alla perquisizione di locali soltanto se è probabile che in essi si trovino gli oggetti, i documenti e gli atti che sono in relazione con la richiesta di scambio di informazioni.
 
-consultazione degli atti può essere negata soltanto per documenti e atti procedurali
-per i quali esistono motivi di segretezza oppure se lo esige l’articolo 26 della Convenzione.
-2
+<sup>2</sup> L’esecuzione della perquisizione è disciplinata dall’articolo 49 della legge federale del 22 marzo 1974[^4] sul diritto penale amministrativo.
 
-O relativa alla Conv. svizzero-norvegese
+###### Art. 7 Sequestro di oggetti, documenti e atti
 
-672.959.81
+<sup>1</sup> La perquisizione di oggetti, documenti e atti deve essere effettuata con il massimo riguardo per la sfera privata.
 
-4 Oggetti, documenti e atti che sono stati consegnati all’AFC o che quest’ultima si è
+<sup>2</sup> Prima della perquisizione, al possessore degli oggetti, dei documenti e degli atti o al detentore delle informazioni deve essere data l’occasione di esprimersi sul loro contenuto. Il detentore delle informazioni deve collaborare alle operazioni di localizzazione e identificazione degli oggetti, dei documenti e degli atti.
 
-procurata possono essere utilizzati ai fini dell’applicazione del diritto fiscale svizzero solo dopo che la decisione finale sia passata in giudicato. È fatto salvo l’articolo 9
-paragrafo 4.
-Art. 5
+<sup>3</sup> Il possessore o il detentore delle informazioni deve assumersi le spese che risultano dalle misure coercitive.
 
-Misure coercitive
+###### Art. 8 Esecuzione semplificata
 
-1 Se le informazioni richieste nella decisione non sono fornite all’Amministrazione
+<sup>1</sup> Se la persona interessata acconsente a fornire le informazioni all’autorità norvegese, essa ne informa per scritto l’Amministrazione federale delle contribuzioni. Questo consenso è irrevocabile.
 
-federale delle contribuzioni entro il termine fissato, possono essere prese misure
-coercitive. Al riguardo si può procedere al sequestro di oggetti, documenti e atti in
-forma scritta o su supporti elettronici di dati nonché alla perquisizione domiciliare.
-2 Le misure coercitive devono essere ordinate dal direttore dell’Amministrazione
+<sup>2</sup> L’Amministrazione federale delle contribuzioni constata per scritto il consenso e chiude la procedura con la trasmissione delle informazioni alla competente autorità norvegese.
 
-federale delle contribuzioni o dal suo sostituto. Devono essere eseguite da impiegati
-dell’Ufficio particolarmente istruiti a tale scopo e possono essere sequestrati soltanto
-oggetti, documenti e atti che potrebbero essere importanti in relazione con le informazioni richieste.
-3 Se vi è pericolo nel ritardo e se una misura non può essere ordinata tempestivamente, una persona dell’Ufficio appositamente istruita può di sua iniziativa eseguire
-una misura coercitiva. La misura deve essere approvata entro tre giorni dal direttore
-dell’Amministrazione federale delle contribuzioni o dal suo sostituto.
-4 Le autorità di polizia dei Cantoni e dei Comuni sostengono l’Amministrazione
-federale delle contribuzioni nell’esecuzione delle misure coercitive.
+<sup>3</sup> Se il consenso riguarda solo una parte delle informazioni, i rimanenti oggetti, documenti e atti vengono procurati conformemente agli articoli 5–7 e trasmessi con decisione finale.
 
-Art. 6
+###### Art. 9 Chiusura della procedura
 
-Perquisizione di locali
+<sup>1</sup> L’Amministrazione federale delle contribuzioni emette una decisione finale motivata. Vi si pronuncia sull’esistenza di una frode fiscale e decide in merito alla trasmissione di oggetti, documenti e atti alla competente autorità norvegese.
 
-1 Si può procedere alla perquisizione di locali soltanto se è probabile che in essi si
+<sup>2</sup> La decisione è notificata alla persona interessata per il tramite del suo mandatario autorizzato a ricevere le notificazioni.
 
-trovino gli oggetti, i documenti e gli atti che sono in relazione con la richiesta di
-scambio di informazioni.
-2 L’esecuzione della perquisizione è disciplinata dall’articolo 49 della legge federale
+<sup>3</sup> Se non è stato designato alcun mandatario autorizzato a ricevere le notificazioni, la notificazione avviene con pubblicazione nel Foglio federale.
 
-del 22 marzo 19743 sul diritto penale amministrativo.
-Art. 7
+<sup>4</sup> Una volta che la decisione finale è passata in giudicato, le informazioni trasmesse alla competente autorità norvegese possono essere utilizzate dall’Amministrazione federale delle contribuzioni.
 
-Sequestro di oggetti, documenti e atti
+###### Art. 10 Rimedi giuridici
 
-1 La perquisizione di oggetti, documenti e atti deve essere effettuata con il massimo
+<sup>1</sup> La decisione finale dell’Amministrazione federale delle contribuzioni relativa alla trasmissione delle informazioni può essere impugnata con ricorso conformemente alle disposizioni generali della procedura federale.
 
-riguardo per la sfera privata.
-2 Prima della perquisizione, al possessore degli oggetti, dei documenti e degli atti o
+<sup>2</sup> Anche il detentore delle informazioni è autorizzato al ricorso, per quanto faccia valere interessi propri.
 
-al detentore delle informazioni deve essere data l’occasione di esprimersi sul loro
-contenuto. Il detentore delle informazioni deve collaborare alle operazioni di localizzazione e identificazione degli oggetti, dei documenti e degli atti.
-3 Il possessore o il detentore delle informazioni deve assumersi le spese che risultano
+<sup>3</sup> Ogni decisione anteriore alla decisione finale, compresa quella relativa a misure coercitive, è immediatamente esecutoria e può essere impugnata solo congiuntamente alla decisione finale.
 
-dalle misure coercitive.
+<sup>4</sup> ...
 
-3
+# Sezione 3: Disposizioni finali
 
-RS 313.0
+###### Art. 11 Coordinazione con la legge sul Tribunale amministrativo federale
 
-3
+A partire dall’entrata in vigore della legge del 17 giugno 2005[^5] sul Tribunale amministrativo federale gli articoli 1 capoverso 3 e 10 capoversi 1, 3 e 4 hanno il tenore seguente:
 
-672.959.81
-Art. 8
+### Art. 1cpv 3[^6]
 
-Doppia imposizione
+...
 
-Esecuzione semplificata
+### Art. 10 cpv. 1, 3 e 4
 
-1 Se la persona interessata acconsente a fornire le informazioni all’autorità norve-
+...[^7]
 
-gese, essa ne informa per scritto l’Amministrazione federale delle contribuzioni.
-Questo consenso è irrevocabile.
-2 L’Amministrazione federale delle contribuzioni constata per scritto il consenso e
+<sup>4</sup> *Abrogato*
 
-chiude la procedura con la trasmissione delle informazioni alla competente autorità
-norvegese.
-3 Se il consenso riguarda solo una parte delle informazioni, i rimanenti oggetti,
-
-documenti e atti vengono procurati conformemente agli articoli 5–7 e trasmessi con
-decisione finale.
-Art. 9
-
-Chiusura della procedura
-
-1 L’Amministrazione federale delle contribuzioni emette una decisione finale moti-
-
-vata. Vi si pronuncia sull’esistenza di una frode fiscale e decide in merito alla trasmissione di oggetti, documenti e atti alla competente autorità norvegese.
-2 La decisione è notificata alla persona interessata per il tramite del suo mandatario
-
-autorizzato a ricevere le notificazioni.
-3 Se non è stato designato alcun mandatario autorizzato a ricevere le notificazioni, la
-
-notificazione avviene con pubblicazione nel Foglio federale.
-4 Una volta che la decisione finale è passata in giudicato, le informazioni trasmesse
-
-alla competente autorità norvegese possono essere utilizzate dall’Amministrazione
-federale delle contribuzioni.
-Art. 10
-
-Rimedi giuridici
-
-1 La decisione finale dell’Amministrazione federale delle contribuzioni relativa alla
-
-trasmissione delle informazioni può essere impugnata con ricorso di diritto amministrativo al Tribunale federale svizzero.
-2 Anche il detentore delle informazioni è autorizzato al ricorso, per quanto faccia
-
-valere interessi propri.
-3 Il ricorso di diritto amministrativo ha effetto sospensivo.
-4 Ogni decisione anteriore alla decisione finale, compresa quella relativa a misure
-coercitive, è immediatamente esecutoria e può essere impugnata solo congiuntamente alla decisione finale.
-
-4
-
-O relativa alla Conv. svizzero-norvegese
-
-672.959.81
-
-Sezione 3: Disposizioni finali
-Art. 11
-
-Coordinazione con la legge sul Tribunale amministrativo federale
-
-Dall’entrata in vigore della legge del 17 giugno 20054 sul Tribunale amministrativo
-federale gli articoli 1 capoverso 3 e 10 capoversi 1, 3 e 4 hanno il seguente tenore:
-Art. 1 cpv. 3
-3 Contro la decisione dell’Amministrazione federale delle contribuzioni è possibile
-
-presentare reclamo nei 30 giorni successivi alla notificazione. La decisione su
-reclamo dell’Amministrazione federale delle contribuzioni può essere impugnata
-conformemente alle disposizioni generali della procedura federale.
-Art. 10 cpv. 1, 3 e 4
-1 La decisione finale dell’Amministrazione federale delle contribuzioni relativa alla
-
-trasmissione delle informazioni può essere impugnata con ricorso conformemente
-alle disposizioni generali della procedura federale.
-3 Ogni decisione anteriore alla decisione finale, compresa quella relativa a misure
-coercitive, è immediatamente esecutoria e può essere impugnata solo congiuntamente alla decisione finale.
-4 Abrogato
-
-Art. 12
-
-Entrata in vigore
+###### Art. 12 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-4
-
-RS 173.32
-
-5
-
-672.959.81
-
-6
-
-Doppia imposizione
+[^1]: RS 672.2
+[^2]: RS 0.672.959.81
+[^3]: Nuovo testo giusta il n. II 55 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^4]: RS 313.0
+[^5]: RS 173.32. In vigore dal 1° gen. 2007.
+[^6]: Questa disposizione ha attualmente un nuovo tenore.
+[^7]: Testo inserito nell’art. menzionato.
