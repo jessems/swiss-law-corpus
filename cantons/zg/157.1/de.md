@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "157.1"
 title: "Datenschutzgesetz"
 lang: "de"
-version: "2006-04-08"
-source: "https://www.lexfind.ch/tolv/104566/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/104568/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20055"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ BGS 111.1
 2)
 
 1
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 157.1
 c) Das Bearbeiten von Daten ist jeder Umgang mit Daten, namentlich solche
@@ -115,7 +115,7 @@ a) die Auftraggeberin oder der Auftraggeber dafür sorgt, dass die Daten nur
 so bearbeitet werden, wie sie oder er es selbst tun dürfte und
 b) keine gesetzliche oder vertragliche Geheimhaltungspflicht es verbietet.
 3
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 157.1
 2
@@ -196,7 +196,7 @@ Der Kanton und die Gemeinden führen über ihre Datensammlungen je
 öffentliche Register. Sie veröffentlichen diese alle zwei Jahre in geeigneter
 Form.
 5
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 157.1
 Nicht in das Register aufgenommen werden Datensammlungen, die
@@ -285,7 +285,7 @@ Sie ist fachlich unabhängig. Administrativ ist sie der Staatskanzlei zugeordnet
 BGS 641.1
 
 7
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 157.1
 3
@@ -337,7 +337,6 @@ Der Entscheid wird der betroffenen Person und der Datenschutzstelle mitgeteilt.
 Unterstützung durch die Organe
 Die Organe unterstützen die Datenschutzstelle bei der Erfüllung ihrer
 Aufgaben.
-
 V.
 Rechtspflege und Strafbestimmung
 § 22
@@ -350,28 +349,28 @@ Gegen Entscheide der Organe kann Einsprache erhoben werden.
 § 24
 Strafbestimmung
 Wer als beauftragte Person für das Bearbeiten von Daten ohne anderslautende ausdrückliche Ermächtigung des auftraggebenden Organs Daten für
-sich oder andere verwendet oder anderen bekannt gibt, wird mit Haft oder
-Busse bestraft.
+sich oder andere verwendet oder anderen bekannt gibt, wird mit Busse bestraft.2)
 § 25
 Verfahren bei Haftungsansprüchen
 1
 Wird die betroffene Person durch eine natürliche oder juristische Person
 geschädigt, die Datenbearbeitung im Auftrag eines Organs ausführt, so haftet
-das auftragserteilende Organ aufgrund des Verantwortlichkeitsgesetzes2).
+das auftragserteilende Organ aufgrund des Verantwortlichkeitsgesetzes3).
 2
 Im Verfahren um Feststellung der Widerrechtlichkeit des Bearbeitens
 von Daten ist gleichzeitig über die geltend gemachten Schadenersatz- und
 Genugtuungsansprüche zu entscheiden.
 3
-Im Übrigen kommt das Verantwortlichkeitsgesetz2) zur Anwendung.
+Im Übrigen kommt das Verantwortlichkeitsgesetz3) zur Anwendung.
+BGS 162.1
+Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
+3)
+BGS 154.11
 1)
 2)
 
-BGS 162.1
-BGS 154.11
-
 9
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 157.1
 VI.
