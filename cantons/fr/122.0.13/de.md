@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/29454/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/29456/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ c) das Amt für Militär und Bevölkerungsschutz (MBSA);
 d) das Amt für Bevölkerung und Migration (BMA);
 e) das Amt für Gewerbepolizei (GePoA);
 f) das Amt für Justiz (AJ);
-g) das Amt für Strafvollzug (StrVA);
+g) das Amt für Straf- und Massnahmenvollzug (StrMVA);
 gbis)das Amt für Bewährungshilfe (BHA);
 h) das Amt für Gefängnisse (GefA);
 i) das Amt für die Aufsicht über die Stiftungen und die berufliche

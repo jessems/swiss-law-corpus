@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/29454/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/29456/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -70,7 +70,7 @@ c) le Service des affaires militaires et de la protection de la population
 d) le Service de la population et des migrants (SPoMi) ;
 e) le Service de la police du commerce (SPoCo) ;
 f) le Service de la justice (SJ) ;
-g) le Service de l’exécution des peines (SEP) ;
+g) le Service de l’application des sanctions pénales (SASP) ;
 gbis) le Service de probation (SProb) ;
 h) le Service des prisons (SPri) ;
 i) le Service de la surveillance des fondations et de la prévoyance
