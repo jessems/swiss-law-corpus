@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/615_623_547"
 title: "Ordinanza del 26 gennaio 1972 sul lavoro nelle imprese di trasporti pubblici (Ordinanza concernente la legge sulla durata del lavoro, OLDL)"
 short: "OLDL"
 lang: "it"
-version: "2005-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20051201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20051201-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul lavoro nelle imprese di trasporti pubblici
 822.211
 
 (Ordinanza concernente la legge sulla durata del lavoro, OLDL)1
-del 26 gennaio 1972 (Stato 22 novembre 2005)
+del 26 gennaio 1972 (Stato 21 novembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 21 e 23 della legge federale dell’8 ottobre 19712
@@ -219,46 +219,40 @@ Tutela dei lavoratori
 –
 
 40 per cento invece del 30 per cento, dall’inizio dell’anno civile nel corso
-del quale il lavoratore compie il 55° anno di età.9
+del quale il lavoratore compie il 55° anno di età;
 
+d.9 in centri di intervento per l’impiego di treni di spegnimento e di salvataggio, i
+periodi di presenza senza prestazione lavorativa se a tal fine è stato concluso
+un accordo scritto tra l’impresa e i lavoratori o i loro rappresentanti.
+L’accordo deve contenere un’indicazione in merito all’entità del periodo di
+presenza senza prestazione lavorativa computabile come lavoro.10
 2bis L’impresa conviene con i lavoratori o i loro rappresentanti i mezzi che permettano
 di compensare la durata del lavoro risultante dal supplemento di tempo secondo il
-capoverso 2 lettera c.10
+capoverso 2 lettera c.11
 3 Nella presente ordinanza, i giorni di congedo da accordare al lavoratore, giusta le
 
 disposizioni sulla durata del lavoro, sono designati giorni di compensazione. Di
 norma, i giorni di compensazione devono essere assegnati insieme con i giorni di
 riposo. Il giorno di compensazione consta almeno di 24 ore consecutive. Possono
-essere convenute deroghe tra l’impresa e i lavoratori o i loro rappresentanti.11
+essere convenute deroghe tra l’impresa e i lavoratori o i loro rappresentanti.12
 4 Sempreché le condizioni d’esercizio lo consentano, la settimana di cinque giorni
 
 dev’essere osservata. Negli altri casi, i giorni di compensazione devono possibilmente
 essere assegnati in modo da ottenere una soluzione equivalente alla settimana di
-cinque giorni.12
+cinque giorni.13
 5 La durata massima del lavoro secondo l’articolo 4 capoverso 3 della legge può, in
 
 casi eccezionali e se il servizio lo esige, essere prolungata del tempo di viaggio senza
-prestazione lavorativa, ma al massimo di 40 minuti.13
+prestazione lavorativa, ma al massimo di 40 minuti.14
 6 Se la durata massima del lavoro è superata in quanto viene computato il tempo di
 
-viaggio senza prestazione lavorativa, la compensazione è determinata secondo l’articolo 5 capoverso 2 della legge.14
+viaggio senza prestazione lavorativa, la compensazione è determinata secondo l’articolo 5 capoverso 2 della legge.15
 7 Per far fronte al traffico stagionale estivo dal 1° maggio al 31 ottobre, le imprese di
 navigazione e i rappresentanti dei lavoratori possono concludere accordi scritti
 secondo i quali è consentito eccedere la durata del lavoro di cui all’articolo 4 capoverso 3 della legge di 3 ore al massimo in un singolo turno di servizio. Nell’arco di
 7 giorni di lavoro consecutivi la durata massima del lavoro non deve tuttavia superare
-le 72 ore.15
+le 72 ore.16
 
-Art. 7
-
-Durata giornaliera media del lavoro
-
-1 La durata giornaliera media del lavoro, giusta l’articolo 4 capoversi 1 e 2 della legge
-
-s’ottiene addizionando la durata del lavoro compiuto in una serie di 28 giorni o in una
-rotazione completa di turni di servizio e dividendola per il numero dei giorni di lavoro.
-Ove, per raggiungere la media prescritta, risulti necessaria l’assegnazione di giorni di
-compensazione, quest’ultimi non sono considerati giorni di riposo, ma giorni di
-lavoro.
 9
 10
 11
@@ -266,9 +260,11 @@ lavoro.
 13
 14
 15
+16
 
 4
 
+Introdotta dal n. I dell’O del 1° nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4545).
 Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 1987
 (RU 1987 738).
 Introdotto dal n. I dell’O del 27 ott. 1993, in vigore dal 1° gen. 1994 (RU 1993 2918).
@@ -285,6 +281,21 @@ Durata del lavoro – OLDL
 
 822.211
 
+8 In centri di intervento per l’impiego di treni di spegnimento e di salvataggio la durata
+
+massima del lavoro di cui all’articolo 4 capoverso 3 della legge può essere superata
+dei periodi computabili come lavoro a norma del capoverso 2 lettera d.17
+Art. 7
+
+Durata giornaliera media del lavoro
+
+1 La durata giornaliera media del lavoro, giusta l’articolo 4 capoversi 1 e 2 della legge
+
+s’ottiene addizionando la durata del lavoro compiuto in una serie di 28 giorni o in una
+rotazione completa di turni di servizio e dividendola per il numero dei giorni di lavoro.
+Ove, per raggiungere la media prescritta, risulti necessaria l’assegnazione di giorni di
+compensazione, quest’ultimi non sono considerati giorni di riposo, ma giorni di
+lavoro.
 2 Nelle imprese aventi un rilevante traffico stagionale, la durata giornaliera media del
 
 lavoro, secondo l’articolo 4 capoversi 1 e 2 della legge, può essere prolungata di
@@ -292,25 +303,25 @@ un’ora per al massimo 6 mesi all’anno, purché venga osservata nella media a
 3 La durata giornaliera media del lavoro per le imprese con orario di lavoro annuale
 
 regolato mediante un contratto collettivo di lavoro e per le imprese di navigazione può
-ammontare, nella media annuale, a 7 ore.16
+ammontare, nella media annuale, a 7 ore.18
 4 La durata giornaliera del lavoro degli ausiliari privati dei buralisti postali, dei titolari
 
 d’agenzie postali e dei distributori di espressi e di telegrammi può essere prolungata,
 nella media di 28 giorni, sino a 8 ore, sempreché, nella media annuale, non ecceda 7
-ore.17 Ove si diano circostanze particolari, si può ricorrere inoltre alla prolungazione
+ore.19 Ove si diano circostanze particolari, si può ricorrere inoltre alla prolungazione
 della durata del lavoro prevista nel capoverso 2.
 5 La durata giornaliera del lavoro dei conducenti di veicoli a motore, occupati in
 
 imprese d’autoservizi in concessione con corse regolari di linea (esclusi i servizi di
 trasporto locali e suburbani) o in un’impresa secondo l’articolo 1 capoverso 1 lettera f
 della legge, può essere prolungata, nella media di 28 giorni, fino a 8 ore, sempreché,
-nella media annuale, non ecceda 7 ore.18
+nella media annuale, non ecceda 7 ore.20
 6 La durata giornaliera del lavoro dei lavoratori di ferrovie a dentiera spiccatamente
 
 turistiche, di funicolari, teleferiche e sciovie può essere prolungata, nella media di
 28 giorni, fino a 8 ore, sempre che, nella media annuale, non ecceda 7 ore. Ove si
 diano circostanze particolari, si può ricorrere inoltre alla prolungazione della durata
-del lavoro prevista nel capoverso 2.19
+del lavoro prevista nel capoverso 2.21
 Art. 8
 
 Tempo di presenza
@@ -318,31 +329,20 @@ Tempo di presenza
 1 È tempo di presenza quello trascorso dal lavoratore, nel posto di lavoro assegnatogli,
 
 senza fornire prestazioni.
-2 È tenuto conto soltanto dei tempi di presenza consecutivi di almeno 30 minuti e, nel
 
-servizio di guardabarriere, di almeno 20 minuti.
-3 Se il tempo di presenza e quello di viaggio, giusta l’articolo 6 capoverso 2 lettera a,
-
-cadono in uno stesso turno di servizio, la durata giornaliera media del lavoro può
-essere complessivamente prolungata di 40 minuti al massimo.20
-4 L’assegnazione di una durata prolungata del lavoro, conformemente all’articolo 4
-
-capoverso 2 della legge, è autorizzata nei servizi seguenti:
-
-16
 17
 18
 19
 20
+21
 
+Introdotto dal n. I dell’O del 1° nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4545).
 Nuovo testo giusta il n. I dell’O del 2 nov. 2005 (RU 2005 5039).
 Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 1987
 (RU 1987 738).
 Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 1987
 (RU 1987 738).
 Nuovo testo giusta il n. I dell’O del 2 nov. 2005 (RU 2005 5039).
-Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 1987
-(RU 1987 738).
 
 5
 
@@ -350,6 +350,16 @@ Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 198
 
 Tutela dei lavoratori
 
+2 È tenuto conto soltanto dei tempi di presenza consecutivi di almeno 30 minuti e, nel
+
+servizio di guardabarriere, di almeno 20 minuti.
+3 Se il tempo di presenza e quello di viaggio, giusta l’articolo 6 capoverso 2 lettera a,
+
+cadono in uno stesso turno di servizio, la durata giornaliera media del lavoro può
+essere complessivamente prolungata di 40 minuti al massimo.22
+4 L’assegnazione di una durata prolungata del lavoro, conformemente all’articolo 4
+
+capoverso 2 della legge, è autorizzata nei servizi seguenti:
 a.
 
 per le ferrovie
@@ -374,7 +384,7 @@ d.
 per le imprese d’autoservizi
 nel servizio del movimento;
 
-e.21 per le aziende accessorie
+e.23 per le aziende accessorie
 nel servizio delle carrozze ristorante,
 nei servizi ambulanti di ristoro nei treni,
 per le sciovie, in tutti i servizi.
@@ -387,7 +397,7 @@ Lavoro straordinario
 congedi della stessa durata. L’impresa e il lavoratore convengono il momento della
 compensazione; se necessario, possono prolungare il termine prescritto. Qualora la
 compensazione non possa avvenire entro il termine suddetto, occorre provvedere al
-risarcimento in contanti.22
+risarcimento in contanti.24
 2 Il lavoro straordinario compiuto entro un periodo di 28 giorni va addizionato e
 
 compensato secondo il capoverso 1. Nel caso di un lieve superamento della durata del
@@ -396,7 +406,25 @@ o i loro rappresentanti, un’altra forma di compensazione.
 3 L’indennità in contanti è calcolata sulla base del salario orario, più un supplemento
 
 di almeno il 25 per cento.
-4 Il salario orario è calcolato sulla base di 300 giorni di lavoro di 7 ore.23
+
+22
+23
+24
+
+6
+
+Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 1987
+(RU 1987 738).
+Nuovo testo giusta il n. I dell’O del 27 ott. 1993, in vigore dal 1° gen. 1994
+(RU 1993 2918).
+Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 1987
+(RU 1987 738).
+
+Durata del lavoro – OLDL
+
+822.211
+
+4 Il salario orario è calcolato sulla base di 300 giorni di lavoro di 7 ore.25
 5 Agli ausiliari privati dei buralisti postali, dei titolari d’agenzie postali e dei distri-
 
 butori di espressi e di telegrammi, l’indennità può essere pagata per un massimo di
@@ -406,24 +434,7 @@ butori di espressi e di telegrammi, l’indennità può essere pagata per un mas
 corse regolari di linea (esclusi i servizi di trasporto locali e suburbani) o di un’impresa
 secondo l’articolo 1 capoverso 1 lettera f della legge, l’indennità può essere pagata
 per un massimo di 300 ore di lavoro straordinario durante un anno civile.
-21
-22
-23
-
-6
-
-Nuovo testo giusta il n. I dell’O del 27 ott. 1993, in vigore dal 1° gen. 1994
-(RU 1993 2918).
-Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 1987
-(RU 1987 738).
-Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 1987
-(RU 1987 738).
-
-Durata del lavoro – OLDL
-
 Art. 10
-
-822.211
 
 Turno di servizio
 
@@ -432,7 +443,7 @@ Turno di servizio
 prescritta, non devono essere contati nel calcolo del turno di servizio medio.
 2 Con l’assenso dei lavoratori interessati o dei loro rappresentanti, il turno di servizio
 
-può essere eccezionalmente prolungato fino a 15 ore:24
+può essere eccezionalmente prolungato fino a 15 ore:26
 a.
 
 nel caso di mancanza di personale dovuta a servizio militare, servizio di protezione civile, malattie o infortuni;
@@ -443,15 +454,23 @@ per svolgere compiti straordinari o passeggeri;
 
 c.
 
-...25
+...27
 
 2bis Se necessario per far fronte al traffico stagionale estivo dal 1° maggio al 31 ottobre
+
 e se a tal fine è stato concluso un accordo scritto tra l’impresa e i rappresentanti dei
 lavoratori, nelle imprese di navigazione il turno di servizio può essere prolungato fino
-a 15 ore.26
+a 15 ore.28
 3 Nei casi seguenti, il turno di servizio non deve superare 13 ore nella media di
 
 28 giorni, né eccedere 14 ore in singoli giorni:
+
+25
+26
+27
+28
+29
+
 a.
 
 su singole linee d’imprese, la cui durata giornaliera d’esercizio è superiore a
@@ -471,10 +490,22 @@ d.
 
 per i lavoratori occupati negli uffici postali o nelle agenzie postali o presso i
 distributori di espressi e di telegrammi, al fine di assicurare, con lo stesso
-personale, l’afflusso degli oggetti27 postali al mattino e la loro spedizione alla
+personale, l’afflusso degli oggetti29 postali al mattino e la loro spedizione alla
 sera, purché l’esiga la struttura dell’orario;
 
+Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 1987
+(RU 1987 738).
+Nuovo testo giusta il n. I dell’O del 2 nov. 2005 (RU 2005 5039).
+Abrogata dal n. I dell’O del 2 nov. 2005 (RU 2005 5039).
+Introdotto dal n. I dell’O del 2 nov. 2005 (RU 2005 5039).
+RU 1973 1756
+
+7
+
+822.211
 e.
+
+Tutela dei lavoratori
 
 con l’assenso dei lavoratori interessati o dei loro rappresentanti.
 
@@ -482,6 +513,9 @@ con l’assenso dei lavoratori interessati o dei loro rappresentanti.
 
 lavoratori, un’adeguata rotazione dei turni. Questa disposizione non è applicabile ai
 lavoratori assunti esclusivamente per il servizio notturno.
+5 I periodi computabili come lavoro di cui all’articolo 6 capoverso 2 lettere b, c e d
+
+non devono essere contati nel calcolo del turno di servizio.30
 Art. 11
 
 Pause
@@ -493,22 +527,6 @@ di un’ora le pause di cui all’articolo 7 capoverso 1 della legge.
 
 A domanda dei lavoratori o dei loro rappresentanti, le pause di mezzogiorno prese nel
 luogo di domicilio devono, se possibile, avere una durata superiore ad un’ora.
-24
-25
-26
-27
-
-Nuovo testo giusta il n. I dell’O del 2 nov. 2005 (RU 2005 5039).
-Abrogata dal n. I dell’O del 2 nov. 2005 (RU 2005 5039).
-Introdotto dal n. I dell’O del 2 nov. 2005 (RU 2005 5039).
-RU 1973 1756
-
-7
-
-822.211
-
-Tutela dei lavoratori
-
 3 Fra le 23 e le 5 non può essere fissata alcuna pausa senza il consenso dei lavoratori o
 
 dei loro rappresentanti, ad eccezione della pausa secondo l’articolo 7 capoverso 1
@@ -546,7 +564,17 @@ servizio, d’intesa con i lavoratori o i loro rappresentanti.
 8 Semprechè siano adempiuti i presupposti dell’articolo 7 capoverso 4 della legge,
 
 può essere stabilita, a domanda dei lavoratori o dei loro rappresentanti, un’interruzione del lavoro superiore a 20 minuti, per prendere un pasto intermedio. Di tale
-interruzione, almeno 20 minuti vanno considerati tempo di lavoro. Questa disposizione è pure applicabile se occorre prevedere, per motivi di servizio, interruzioni del
+interruzione, almeno 20 minuti vanno considerati tempo di lavoro. Questa disposi30
+
+8
+
+Introdotto dal n. I dell’O del 1° nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4545).
+
+Durata del lavoro – OLDL
+
+822.211
+
+zione è pure applicabile se occorre prevedere, per motivi di servizio, interruzioni del
 lavoro superiori a 20 minuti, purché la pausa sia inferiore ad un’ora.
 Art. 12
 
@@ -557,12 +585,7 @@ Turno di riposo
 prescritta, non devono essere computati nel calcolo del turno di riposo medio.
 2 Con l’assenso dei lavoratori interessati o dei loro rappresentanti, il turno di riposo
 
-può essere eccezionalmente ridotto fino a 9 ore nei casi seguenti:28
-
-28
-
-8
-
+può essere eccezionalmente ridotto fino a 9 ore nei casi seguenti:31
 a.
 
 una volta la settimana, al passaggio dal servizio serale o notturno a quello
@@ -576,9 +599,6 @@ c.
 
 nel caso di mancanza di personale dovuta a servizio militare, servizio della
 protezione civile, malattie o infortuni;
-Nuovo testo giusta il n. I dell’O del 2 nov. 2005 (RU 2005 5039).
-
-Durata del lavoro – OLDL
 
 d.
 
@@ -586,22 +606,19 @@ per svolgere compiti straordinari o passeggeri;
 
 e.
 
-...29
-
-822.211
+...32
 
 2bis Se necessario per far fronte al traffico stagionale estivo dal 1° maggio al 31 ottobre
-
 e se a tal fine è stato concluso un accordo scritto tra l’impresa e i rappresentanti dei
 lavoratori, nelle imprese di navigazione il turno di riposo può essere ridotto, in singoli
 giorni, fino a 9 ore. Il turno di riposo deve però ammontare ad almeno 12 ore nella
-media di 5 giorni di lavoro consecutivi.30
+media di 5 giorni di lavoro consecutivi.33
 3 Se il turno di servizio è prolungato conformemente all’articolo 10 capoverso 3, il
 turno di riposo può ammontare a 11 ore nella media di 28 giorni e può essere ridotto a
 10 ore in singoli giorni.
 4 Nel servizio del movimento delle imprese di trasporto locale e suburbano, il turno di
 
-riposo può essere ridotto a 9 ore, conformemente al capoverso 2, ancorchè debba
+riposo può essere ridotto a 9 ore, conformemente al capoverso 2, ancorché debba
 ammontare ad almeno 12 ore nella media di 5 giorni di lavoro consecutivi.
 5 Se, per motivi imperativi, come forza maggiore o perturbazioni dell’esercizio,
 occorre ridurre di più di 10 minuti il turno di riposo minimo previsto nell’articolo 8
@@ -615,7 +632,23 @@ Lavoro notturno
 Per i lavori di costruzione e di manutenzione delle costruzioni che, a cagione di
 esigenze dell’esercizio, possono essere eseguiti soltanto di notte, il lavoratore può
 eccezionalmente essere tenuto a svolgere lavoro notturno durante 4 settimane consecutive al massimo, tenendo conto che settimanalmente devono essergli concessi un
-giorno di riposo e un giorno di compensazione consecutivi.31 I lavoratori devono
+giorno di riposo e un giorno di compensazione consecutivi.34 I lavoratori devono
+31
+32
+33
+34
+
+Nuovo testo giusta il n. I dell’O del 2 nov. 2005 (RU 2005 5039).
+Abrogata dal n. I dell’O del 2 nov. 2005 (RU 2005 5039).
+Introdotto dal n. I dell’O del 2 nov. 2005 (RU 2005 5039).
+Nuovo testo giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4175).
+
+9
+
+822.211
+
+Tutela dei lavoratori
+
 essere informati, almeno 3 settimane innanzi il primo turno di servizio notturno, su
 l’inizio e la fine presumibile del lavoro notturno prolungato. Il lavoratore, che ha
 eseguito 2 o più settimane consecutive di lavoro notturno, non dev’essere tenuto a
@@ -635,21 +668,6 @@ d’intesa con i lavoratori o i loro rappresentanti.
 3 Le domeniche ed i giorni festivi che cadono nelle vacanze non sono considerati
 
 giorni di riposo domenicali giusta l’articolo 10 capoversi 1 e 2 della legge.
-
-29
-30
-31
-
-Abrogata dal n. I dell’O del 2 nov. 2005 (RU 2005 5039).
-Introdotto dal n. I dell’O del 2 nov. 2005 (RU 2005 5039).
-Nuovo testo giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4175).
-
-9
-
-822.211
-
-Tutela dei lavoratori
-
 4 Se il lavoro notturno s’inoltra nella domenica o in un giorno festivo, questo giorno
 
 non può essere considerato un giorno di riposo domenicale.
@@ -660,8 +678,8 @@ colpa.
 6 In caso d’assenza del lavoratore per malattia, infortunio, servizio militare, servizio
 
 civile, servizio di protezione civile, congedo non pagato o sospensione dal servizio, il
-diritto ai giorni di riposo è ridotto come segue:32
-a.33 7 giorni d’assenza contano per un giorno di riposo e ogni periodo di 72 giorni
+diritto ai giorni di riposo è ridotto come segue:35
+a.36 7 giorni d’assenza contano per un giorno di riposo e ogni periodo di 72 giorni
 d’assenza per anno civile conta per 2 giorni di riposo suppletivi, oppure
 b.
 
@@ -683,8 +701,22 @@ domenicale.
 21 giorni fra quelli di riposo domenicali. Con l’assenso dei lavoratori o dei loro
 rappresentanti le imprese urbane di trasporto e le ferrovie a carattere turistico tra cui
 anche le ferrovie senza cremagliera possono stabilire, invece dell’intervallo di
+
+35
+36
+
+10
+
+Nuovo testo giusta il n. 6 dell’appendice 3 all’O dell’11 set. 1996 sul servizio civile (RS 824.01).
+Nuovo testo giusta il n. I dell’O del 12 ago. 1981, in vigore dal 1° gen. 1981
+(RU 1981 1122).
+
+Durata del lavoro – OLDL
+
+822.211
+
 21 giorni tra quelli di riposo domenicali, almeno 2 giorni di riposo domenicali in un
-periodo di 42 giorni.34
+periodo di 42 giorni.37
 3 Nella ripartizione dei servizi, i giorni di riposo devono essere stabiliti in anticipo.
 4 Ai coniugi, che lavorano nella medesima impresa e ne fanno domanda, i giorni di
 riposo domenicali e, se possibile, pure gli altri giorni di riposo devono essere accordati
@@ -697,25 +729,7 @@ di linea (esclusi i servizi di trasporto locali e suburbani) possono eccezionalm
 raggiungere il numero minimo di giorni di riposo stabilito nel capoverso 1; nondimeno, per ogni mese civile, devono essere assegnati almeno 3 giorni di riposo. Nei
 periodi d’intenso traffico stagionale queste imprese e le imprese di navigazione
 possono inoltre prolungare eccezionalmente di 7 giorni gli intervalli prescritti nel
-capoverso 2.35
-
-32
-33
-34
-35
-
-10
-
-Nuovo testo giusta il n. 6 dell’appendice 3 all’O dell’11 set. 1996 sul servizio civile (RS 824.01).
-Nuovo testo giusta il n. I dell’O del 12 ago. 1981, in vigore dal 1° gen. 1981
-(RU 1981 1122).
-Nuovo testo del per. giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004
-(RU 2004 4175).
-Nuovo testo giusta il n. I dell’O del 2 nov. 2005 (RU 2005 5039).
-
-Durata del lavoro – OLDL
-
-822.211
+capoverso 2.38
 
 6 Nelle imprese ferroviarie, il prolungamento di 7 giorni dell’intervallo tra i giorni di
 
@@ -745,6 +759,10 @@ Giorni di riposo in caso di mutamento dei rapporti di servizio
 1 Per i lavoratori che iniziano o lasciano il servizio nel corso dell’anno civile, il diritto
 
 ai giorni di riposo è disciplinato come segue:
+
+37
+38
+
 a.
 
 il numero dei giorni di riposo è ridotto proporzionatamente al periodo di servizio, oppure
@@ -754,9 +772,19 @@ b.
 il numero dei giorni di riposo corrisponde a quello delle domeniche e dei
 giorni festivi, parificati alle domeniche giusta l’articolo 10 capoverso 1 della
 legge, che cadono nel periodo di servizio.
+
+Nuovo testo del per. giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004
+(RU 2004 4175).
+Nuovo testo giusta il n. I dell’O del 2 nov. 2005 (RU 2005 5039).
+
+11
+
+822.211
+
+Tutela dei lavoratori
+
 Il diritto ai giorni di riposo, secondo le lettere a o b, dev’essere convenuto tra
 l’impresa e i lavoratori o i loro rappresentanti.
-
 2 Se, al momento in cui lascia il servizio secondo il capoverso 1, il lavoratore ha
 
 goduto giorni di riposo in più, il suo salario non può essere diminuito.
@@ -775,14 +803,7 @@ della legge, la durata giornaliera media del lavoro di 8 ore, determinante in vi
 legislazione federale sulla durata del lavoro e del riposo dei conducenti professionali
 di veicoli a motore, deve essere ridotta di 10 minuti per ogni ora intera o iniziata
 d’attività nel servizio delle corse regolari di linea, ma non deve risultare inferiore alla
-
-11
-
-822.211
-
-Tutela dei lavoratori
-
-durata del lavoro secondo l’articolo 4 capoverso 1 della legge.36 L’articolo 4 capoverso 2 della legge è unicamente applicabile al servizio delle corse regolari di linea e
+durata del lavoro secondo l’articolo 4 capoverso 1 della legge.39 L’articolo 4 capoverso 2 della legge è unicamente applicabile al servizio delle corse regolari di linea e
 soltanto nel quadro della durata massima del lavoro dei conducenti professionali di
 veicoli a motore.
 Art. 19
@@ -817,10 +838,22 @@ d.
 se possibile, il servizio da svolgere.
 
 3 Qualora, per motivi di servizio, non sia possibile una ripartizione annuale secondo il
+
 capoverso 2, può essere compilata una ripartizione giusta l’allegato C (ripartizione
 mensile). In tal caso, si provvederà ad indicare a ciascun lavoratore, prima dell’inizio
 dell’anno civile, la data delle vacanze, il numero dei giorni di riposo e dei giorni di
 riposo domenicali per tutto l’anno.
+39
+
+12
+
+Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 1987
+(RU 1987 738).
+
+Durata del lavoro – OLDL
+
+822.211
+
 4 La data delle vacanze dev’essere possibilmente comunicata al lavoratore prima del
 
 termine previsto nei capoversi 2 e 3, ma al più tardi 3 mesi innanzi l’inizio delle
@@ -836,22 +869,8 @@ Durata del lavoro e del riposo nei servizi amministrativi
 1 All’ordinamento della durata del lavoro e del riposo dei lavoratori del servizio
 
 amministrativo sono applicabili, per analogia, le prescrizioni degli articoli 9 a 22 della
-legge federale del 13 marzo 196437 sul lavoro, come anche le corrispondenti disposizioni esecutive. Se, in virtù di dette prescrizioni, occorrono autorizzazioni,
+legge federale del 13 marzo 196440 sul lavoro, come anche le corrispondenti disposizioni esecutive. Se, in virtù di dette prescrizioni, occorrono autorizzazioni,
 quest’ultime sono concesse dalle autorità di vigilanza di cui all’articolo 27.
-
-36
-37
-
-12
-
-Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 1987
-(RU 1987 738).
-RS 822.11
-
-Durata del lavoro – OLDL
-
-822.211
-
 2 La durata del lavoro e il lavoro straordinario sono disciplinati secondo le prescri-
 
 zioni degli articoli 4 e 5 della legge e giusta le corrispondenti disposizioni della presente ordinanza.
@@ -879,7 +898,7 @@ di età;
 c.
 
 6 settimane a contare dall’inizio dell’anno civile in cui compie il 60.mo anno
-di età.38
+di età.41
 
 Art. 22
 
@@ -891,6 +910,20 @@ stagioni. Il lavoratore dev’essere consultato prima dell’assegnazione delle 
 possibilmente, dev’essere tenuto conto dei suoi desideri. Durante i periodi di traffico
 intenso, egli può però far valere il diritto alle vacanze soltanto nella misura in cui il
 servizio lo consente.
+
+40
+41
+
+RS 822.11
+Nuovo testo giusta il n. I dell’O del 24 set. 1984, in vigore dal 1° lug. 1984
+(RU 1984 1045).
+
+13
+
+822.211
+
+Tutela dei lavoratori
+
 2 Se possibile, le vacanze vanno prese in una sola volta. Di norma, non possono essere
 
 ripartite in più di 2 periodi. A domanda del lavoratore, una settimana di vacanze può
@@ -909,19 +942,7 @@ Riduzione delle vacanze
 
 Le vacanze sono ridotte proporzionatamente alla durata delle assenze se il lavoratore,
 in un anno civile, manca dal servizio complessivamente più di:
-
-38
-
-Nuovo testo giusta il n. I dell’O del 24 set. 1984, in vigore dal 1° lug. 1984
-(RU 1984 1045).
-
-13
-
-822.211
-
-Tutela dei lavoratori
-
-a.39 90 giorni per malattia, infortunio, servizio militare, servizio civile o di protezione civile; nel calcolo della riduzione, non è tenuto conto dei primi 90 giorni
+a.42 90 giorni per malattia, infortunio, servizio militare, servizio civile o di protezione civile; nel calcolo della riduzione, non è tenuto conto dei primi 90 giorni
 di assenza;
 b.
 
@@ -935,16 +956,40 @@ Igiene, prevenzione degli infortuni e delle malattie professionali
 1 Alle imprese e ai lavoratori sottoposti alla legge sono applicabili, con riserva del
 
 capoverso 2:
-a.40 la legge federale del 20 marzo 198141 concernente l’assicurazione contro gli
+a.43 la legge federale del 20 marzo 198144 concernente l’assicurazione contro gli
 infortuni, segnatamente gli articoli 81–87, come anche le ordinanze in materia
 di prevenzione degli infortuni e malattie professionali, emanate in virtù della
 presente legge;
-b.42 per analogia, l’articolo 6 della legge federale del 13 marzo 196443 sul lavoro e
-l’ordinanza 3 del 18 agosto 199344 concernente la legge sul lavoro.
+b.45 per analogia, l’articolo 6 della legge federale del 13 marzo 196446 sul lavoro e
+l’ordinanza 3 del 18 agosto 199347 concernente la legge sul lavoro.
 2 Restano riservate:
 
-a.45 la legislazione federale in materia di trasporti pubblici, segnatamente le prescrizioni sulla garanzia della sicurezza e le prescrizioni in materia d’igiene;
+a.48 la legislazione federale in materia di trasporti pubblici, segnatamente le prescrizioni sulla garanzia della sicurezza e le prescrizioni in materia d’igiene;
+
+42
+43
+44
+45
+46
+47
+48
+
+14
+
+Nuovo testo giusta il n. 6 dell’appendice 3 all’O dell’11 set. 1996 sul servizio civile (RS 824.01).
+Nuovo testo giusta l’art. 106 cpv. 2 dell’O del 19 dic. 1983 sulla prevenzione degli
+infortuni (RS 832.30).
+RS 832.20
+Nuovo testo giusta il n. I dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4228).
+RS 822.11
+RS 822.113
+Nuovo testo giusta il n. I dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4228).
+
+Durata del lavoro – OLDL
+
 b.
+
+822.211
 
 le altre prescrizioni federali applicabili alle imprese di trasporti pubblici,
 segnatamente quelle su gli impianti elettrici a corrente debole e forte, l’uso
@@ -961,40 +1006,14 @@ confort adeguato.
 prescrizioni della Confederazione su l’igiene e la prevenzione degli infortuni e delle
 malattie professionali.
 5 L’esecuzione delle prescrizioni di cui al capoverso 1 lettera a spetta all’Istituto
-nazionale svizzero di assicurazione contro gli infortuni.46
-
-39
-40
-41
-42
-43
-44
-45
-46
-
-14
-
-Nuovo testo giusta il n. 6 dell’appendice 3 all’O dell’11 set. 1996 sul servizio civile (RS 824.01).
-Nuovo testo giusta l’art. 106 cpv. 2 dell’O del 19 dic. 1983 sulla prevenzione degli
-infortuni (RS 832.30).
-RS 832.20
-Nuovo testo giusta il n. I dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4228).
-RS 822.11
-RS 822.113
-Nuovo testo giusta il n. I dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4228).
-Nuovo testo giusta il n. I dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4228).
-
-Durata del lavoro – OLDL
-
-822.211
-
+nazionale svizzero di assicurazione contro gli infortuni.49
 6 Dopo aver udito le imprese interessate ed i lavoratori o i loro rappresentanti, il
 
-Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni47 può emanare le disposizioni esecutive di questo articolo in collaborazione con
+Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni50 può emanare le disposizioni esecutive di questo articolo in collaborazione con
 l’Istituto nazionale svizzero di assicurazione contro gli infortuni e d’intesa con il
-Dipartimento federale dell’interno e il Dipartimento federale dell’economia48.
+Dipartimento federale dell’interno e il Dipartimento federale dell’economia51.
 
-V. Protezione speciale49
+V. Protezione speciale52
 Art. 25
 
 Protezione speciale dei giovani
@@ -1008,10 +1027,29 @@ licenziamento dei treni, soltanto dopo i 17 anni compiuti.
 3 Nel servizio di manovra e in quello di scorta dei treni, i giovani possono essere
 
 occupati, in modo autonomo, soltanto dopo i 18 anni compiuti.
-Art. 2650
+Art. 2653
+
+49
+50
+51
+52
+53
+
+Nuovo testo giusta il n. I dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4228).
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 1987
+(RU 1987 738).
+Abrogato dal n. I dell’O del 1° set. 2004, con effetto dal 1° ott. 2004 (RU 2004 4175).
+
+15
+
+822.211
+
+Tutela dei lavoratori
 
 VI. Esecuzione della legge
-Art. 2751
+Art. 2754
 
 Vigilanza
 
@@ -1033,27 +1071,9 @@ Deroga alle prescrizioni legali
 
 Le imprese devono informare i lavoratori circa le deroghe alle prescrizioni legali,
 autorizzate dalle autorità di vigilanza.
-47
-48
-49
-50
-51
-
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 1987
-(RU 1987 738).
-Abrogato dal n. I dell’O del 1° set. 2004, con effetto dal 1° ott. 2004 (RU 2004 4175).
-Nuovo testo giusta il n. I dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4228).
-
-15
-
-822.211
-
-Tutela dei lavoratori
 
 VII. Eccezioni
-Art. 2952
+Art. 2955
 Art. 30
 
 Funivie
@@ -1062,7 +1082,7 @@ Per i lavoratori di funicolari e teleferiche, onde tener conto di circostanze st
 lavoro nella media di 7 giorni di lavoro consecutivi (art. 4 cpv. 3), come anche alle disposizioni della presente ordinanza sull’assegnazione dei giorni di riposo domenicali
 (art. 15 cpv. 1 e 5). Per tali eccezioni occorre l’assenso dei lavoratori interessati o dei
 loro rappresentanti; esse vanno previamente approvate dall’autorità di vigilanza.
-Art. 3153
+Art. 3156
 
 Imprese di navigazione
 
@@ -1071,7 +1091,22 @@ servizio, turni di riposo e ripartizione dei giorni di riposo domenicali al mass
 8 giorni di lavoro all’anno. Per tali eccezioni occorre l’assenso dei rappresentanti dei
 lavoratori; esse vanno previamente approvate dall’autorità di vigilanza. In nessun
 caso la durata massima del lavoro può eccedere le 15 ore al giorno.
+
+54
+55
+56
+
+16
+
+Nuovo testo giusta il n. I dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4228).
+Abrogato dal n. I dell’O del 6 nov. 2002 (RU 2002 4228).
+Nuovo testo giusta il n. I dell’O del 2 nov. 2005 (RU 2005 5039).
+
+Durata del lavoro – OLDL
+
 Art. 32
+
+822.211
 
 Imprese di carrozze letti
 
@@ -1092,33 +1127,20 @@ di compensazione.
 5 Con l’assenso dei lavoratori interessati, può essere derogato, in casi eccezionali
 
 (malattia, infortunio, traffico turistico intenso, ecc.) alla disposizione del capoverso 4.
-
-52
-53
-
-16
-
-Abrogato dal n. I dell’O del 6 nov. 2002 (RU 2002 4228).
-Nuovo testo giusta il n. I dell’O del 2 nov. 2005 (RU 2005 5039).
-
-Durata del lavoro – OLDL
-
 Art. 33
-
-822.211
 
 Imprese di carrozze ristorante e servizi ambulanti di ristoro nei treni
 
 1 Per il personale viaggiante (cuochi, camerieri e personale ausiliario), la durata
 
 giornaliera massima del lavoro può essere aumentata a 13 ore, purché la durata
-giornaliera media secondo l’articolo 4 della legge sia osservata nella media annuale.54
+giornaliera media secondo l’articolo 4 della legge sia osservata nella media annuale.57
 2 Per il personale viaggiante, il turno di servizio può essere aumentato fino a 17 ore,
 
 purché non superi 12 ore nella media annuale. È applicabile l’articolo 10 capoverso 1.
 
 VIII. Commissione della legge sulla durata del lavoro
-Art. 3455
+Art. 3458
 
 Commissione della legge sulla durata del lavoro
 
@@ -1129,43 +1151,20 @@ svizzere, da quattro rappresentanti delle altre imprese sottoposte alla legge, n
 sei rappresentanti dei lavoratori.
 2 Il presidente e i 12 membri sono nominati dal Consiglio federale. Quest’ultimo
 
-nomina nel contempo un supplente per ogni membro. La durata del periodo amministrativo è fissata conformemente all’articolo 14 dell’ordinanza del 3 giugno 199656
+nomina nel contempo un supplente per ogni membro. La durata del periodo amministrativo è fissata conformemente all’articolo 14 dell’ordinanza del 3 giugno 199659
 sulle commissioni.
 3 La Commissione della legge sulla durata del lavoro è convocata dal presidente
 
 quando le circostanze lo esigono. Essa va convocata quando almeno 3 membri lo
 domandano. La presentazione d’una siffatta domanda dev’essere comunicata ai
-membri. L’Ufficio federale dei trasporti presenta un rapporto scritto alla Commissione quando le autorità federali esigono una perizia su un determinato oggetto.57
-4 La Commissione della legge sulla durata del lavoro emana un regolamento ammi-
-
-nistrativo concernente la sua gestione.58
-
-IX. Disposizioni finali e transitorie
-Art. 3559
-Art. 36
-
-Abrogazione di disposizioni anteriori
-
-1 Con l’entrata in vigore della presente ordinanza, sono abrogate tutte le disposizioni
-
-ad essa contrarie, segnatamente le ordinanze I60 e II61 del 12 agosto 1921 per l’ese54
-55
-56
 57
 58
 59
-60
-61
 
 Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 1987
 (RU 1987 738).
 Nuovo testo giusta il n. I dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4228).
 RS 172.31
-Introdotto dal n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4175).
-Introdotto dal n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4175).
-Abrogato dal n. I dell’O del 27 ott. 1993 (RU 1993 2918).
-[CS 8 155; RU 1951 1075, 1956 1351, 1957 182]
-[CS 8 175; RU 1951 1077, 1956 1353]
 
 17
 
@@ -1173,26 +1172,49 @@ Abrogato dal n. I dell’O del 27 ott. 1993 (RU 1993 2918).
 
 Tutela dei lavoratori
 
-cuzione della legge federale sulla durata del lavoro nell’esercizio delle strade ferrate
+membri. L’Ufficio federale dei trasporti presenta un rapporto scritto alla Commissione quando le autorità federali esigono una perizia su un determinato oggetto.60
+4 La Commissione della legge sulla durata del lavoro emana un regolamento ammi-
+
+nistrativo concernente la sua gestione.61
+
+IX. Disposizioni finali e transitorie
+Art. 3562
+Art. 36
+
+Abrogazione di disposizioni anteriori
+
+1 Con l’entrata in vigore della presente ordinanza, sono abrogate tutte le disposizioni
+
+ad essa contrarie, segnatamente le ordinanze I63 e II64 del 12 agosto 1921 per l’esecuzione della legge federale sulla durata del lavoro nell’esercizio delle strade ferrate
 ed altre imprese di trasporto e di comunicazione, come anche l’ordinanza del 5 luglio
-192362 concernente l’impiego di adolescenti nelle imprese di trasporto.
+192365 concernente l’impiego di adolescenti nelle imprese di trasporto.
 2 Con l’entrata in vigore della presente ordinanza è abrogato, per le imprese sottoposte
 
-alla legge, l’articolo 13 dell’ordinanza II del 3 dicembre 191763 sull’assicurazione
+alla legge, l’articolo 13 dell’ordinanza II del 3 dicembre 191766 sull’assicurazione
 contro gli infortuni.
 Art. 37
 
 Entrata in vigore
 
 1 La presente ordinanza entra in vigore il 28 maggio 1972.
-2 e 3 ...64
+2 e 3 ...67
 
+60
+61
 62
 63
 64
+65
+66
+67
 
 18
 
+Introdotto dal n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4175).
+Introdotto dal n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4175).
+Abrogato dal n. I dell’O del 27 ott. 1993 (RU 1993 2918).
+[CS 8 155; RU 1951 1075, 1956 1351, 1957 182]
+[CS 8 175; RU 1951 1077, 1956 1353]
 [CS 8 207]
 [CS 8 356; RU 1974 273, 1975 1456. RU 1983 38 art. 141 lett. b]
 Abrogati dal n. I dell’O del 12 ago. 1981 (RU 1981 1122).
