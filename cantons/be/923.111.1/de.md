@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "923.111.1"
 title: "Direktionsverordnung über die Fischerei"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/100113/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/100117/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19550"
 format: "pdf"
 ---
@@ -33,3 +33,5 @@ BAG 02–60, in Kraft am 1. 1. 2003
 BAG 03–93, in Kraft am 1. 1. 2004
 8.6.2005 DV
 BAG 05–70, in Kraft am 1. 1. 2006
+20.10.2006 DV
+BAG 06–112, in Kraft am 1. 1. 2007
