@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772"
 title: "Ordonnance du 30 septembre 1996 sur le statut du personnel de l'Institut Fédéral de la Propriété Intellectuelle (OPer-IPI)"
 short: "Oper-IPI"
 lang: "fr"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772/20021001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2772_2772_2772-20021001-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2772_2772_2772-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,14 +17,17 @@ de la Propriété intellectuelle
 172.010.321
 
 (OPer-IPI)
-du 30 septembre 1996 (Etat le 23 juillet 2002)
+du 30 septembre 1996 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 8, al. 1, de la loi fédérale du 24 mars 19951 sur le statut et les tâches de
 l’Institut fédéral de la Propriété intellectuelle (LIPI),
 arrête:
 
-Chapitre premier: Engagement
+Chapitre 1
+
+Engagement
+
 Art. 1
 
 Forme des rapports de service
@@ -40,8 +43,12 @@ Compétence d’engager le personnel
 de l’Institut désignés par elle.
 2 L’engagement des membres de la direction est du ressort du Conseil de l’Institut.
 
-Chapitre 2: Contenu des rapports de service
-Section 1: Domaines régis par le contrat d’engagement
+Chapitre 2
+Section 1
+
+Contenu des rapports de service
+Domaines régis par le contrat d’engagement
+
 Art. 3
 1 Le contrat d’engagement règle au moins les points suivants:
 
@@ -72,7 +79,6 @@ RS 172.010.31
 1
 
 172.010.321
-
 f.
 
 Organisation de l’administration fédérale
@@ -99,7 +105,10 @@ des cas exceptionnels.
 
 ordonnance, le code des obligations2 est réputé droit public de la Confédération.
 
-Section 2: Structure du salaire
+Section 2
+
+Structure du salaire
+
 Art. 4
 
 Eléments du salaire
@@ -124,6 +133,7 @@ un élément lié à la fonction.
 (état: janvier 2002). Ce montant est adapté au renchérissement retenu par l’Institut
 en vertu de l’art. 9, al. 2.3
 3 Le salaire de l’apprenti est fixé sur la base des recommandations des organisations
+
 professionnelles concernées et de la pratique régionale. L’Institut peut y déroger en
 faveur de l’apprenti.
 4 En ce qui concerne les allocations familiales, les dispositions de la Confédération
@@ -223,7 +233,6 @@ Nouvelle teneur selon le ch. I de l’O du 29 mai 2002, en vigueur depuis le 1er
 3
 
 172.010.321
-
 Art. 9
 
 Organisation de l’administration fédérale
@@ -244,14 +253,21 @@ l’élément lié à la prestation, chaque année sur la base de l’appréciat
 prestations (art. 25).
 
 2 De plus, l’élément de base est adapté de manière adéquate au renchérissement
+
 annuel.
 
-Section 3: Assurances sociales
+Section 3
+
+Assurances sociales
+
 Art. 10
 1 Le personnel de l’Institut est assuré auprès de la Caisse fédérale de pensions.
 2 Si les conditions d’activité de l’Institut l’exigent, la direction peut, avec l’approbation du Conseil fédéral et de la majorité des deux tiers des voix du personnel exprimées par scrutin écrit, rattacher l’Institut à une autre caisse de pension.
 
-Section 4: Fin des rapports de service
+Section 4
+
+Fin des rapports de service
+
 Art. 11
 
 Principe
@@ -313,6 +329,7 @@ b.
 l’employé, s’il a donné le congé, est tenu de réparer intégralement le dommage dûment prouvé par l’Institut et résultant de la résiliation.
 
 3 En cas de licenciement injustifié, l’employé peut en outre exiger une indemnité par
+
 voie de droit. Son montant ne peut excéder le salaire annuel dû pour la période de
 décompte en cours. Le réengagement dans une autre unité administrative de la Confédération est réservé.
 4 Sont réservés les dommages-intérêts dus à un autre titre.
@@ -334,10 +351,15 @@ conformément aux dispositions du droit pénal, si la prétention découle d’u
 infraction pour laquelle un délai de prescription plus long est prévu.
 
 2 Les prétentions découlant des art. 13, al. 3, et 22, al. 3, sont périmées si l’ayant
+
 droit ne les a pas fait valoir dans les six mois suivant la fin des rapports de service.
 
-Chapitre 3: Protection minimale
-Section 1: Maintien du paiement du salaire
+Chapitre 3
+Section 1
+
+Protection minimale
+Maintien du paiement du salaire
+
 Art. 15
 
 Principe
@@ -361,7 +383,6 @@ douze mois dès la quatrième année de service.
 
 dent, l’accomplissement d’une obligation légale, le service militaire facultatif dans
 l’armée suisse, le service facultatif dans la protection civile ou le service pour la
-
 5
 
 172.010.321
@@ -372,16 +393,19 @@ Croix-Rouge, ou l’exercice d’une fonction publique. Les durées d’empêche
 cours d’une année civile sont additionnées, à l’exception de l’accomplissement du
 service militaire suisse.
 3 Le salaire versé à l’employé durant l’empêchement sans faute de sa part comprend
+
 l’élément de base et l’élément lié à la qualification; en principe l’élément lié à la
 prestation est versé en fonction des prestations précédentes.
-
 Art. 16
 
 Exception
 
 Les prestations légales obligatoires d’assurance sont imputées au salaire versé conformément à l’art. 15.
 
-Section 2: Durée du travail et congés; vacances; congé de maternité
+Section 2
+
+Durée du travail et congés; vacances; congé de maternité
+
 Art. 17
 
 Durée normale de travail
@@ -414,10 +438,10 @@ Vacances
 
 année civile.
 2 Jusqu’à et y compris l’année civile au cours de laquelle l’employé accomplit sa
+
 20e année et dès l’année civile où il accomplit sa 50e année, le droit aux vacances est
 de cinq semaines; dès l’année civile où il accomplit sa 60e année, ce droit est de six
 semaines par année civile.
-
 Art. 21
 
 Congé de maternité
@@ -430,23 +454,26 @@ peut débuter qu’un mois au plus avant l’accouchement.
 
 Statut du personnel de l’Institut fédéral de la Propriété intellectuelle
 
-172.010.321
+Section 3
 
-Section 3: Protection contre la résiliation
+Protection contre la résiliation
+
 Art. 22
 
 Résiliation abusive
 
-1 En cas de résiliation abusive, la partie adverse peut faire opposition par écrit
+172.010.321
 
-auprès de celle qui a donné le congé, jusqu’à l’expiration du délai de résiliation.
+1 En cas de résiliation abusive, la partie adverse peut faire opposition par écrit auprès
+
+de celle qui a donné le congé, jusqu’à l’expiration du délai de résiliation.
 2 La résiliation est abusive notamment lorsqu’elle intervient:
 
 a.
 
 pour des raisons inhérentes à la personnalité de l’employé, pour autant que
-ces raisons n’aient aucun lien avec les rapports de service et ne portent
-aucun préjudice essentiel à ces derniers;
+ces raisons n’aient aucun lien avec les rapports de service et ne portent aucun
+préjudice essentiel à ces derniers;
 
 b.
 
@@ -482,6 +509,7 @@ parce que l’autre partie fait valoir de bonne foi des prétentions résultant 
 rapports de service.
 
 3 A défaut d’accord entre les parties, celle qui a reçu le congé peut exiger une
+
 indemnité par voie de droit. Son montant ne peut dépasser le salaire annuel dû pour
 la période de décompte en cours. Le réengagement dans une autre unité administrative de la Confédération est réservé.
 4 Sont réservés les dommages-intérêts dus à un autre titre.
@@ -526,7 +554,10 @@ d.
 en cas de participation à un service d’aide à l’étranger avec l’accord de
 l’Institut, la durée de l’empêchement de travailler.
 
-Section 4: Avancement du personnel
+Section 4
+
+Avancement du personnel
+
 Art. 24
 
 Personnalité de l’employé
@@ -564,10 +595,16 @@ année.
 2 La direction détermine la procédure.
 3 En cas de divergences, l’employé peut saisir la direction.
 
-Chapitre 4:
+8
+
+Statut du personnel de l’Institut fédéral de la Propriété intellectuelle
+
+172.010.321
+
+Chapitre 4
 Rapports vis-à-vis de la Confédération et des tiers;
 représentation du personnel
-Section 1:
+Section 1
 Rapports des employés vis-à-vis de la Confédération et des tiers
 Art. 26
 
@@ -576,32 +613,28 @@ Obligation de garder le secret et devoir de fidélité
 En vertu de son contrat d’engagement, l’employé est tenu de servir fidèlement la
 Confédération et de garder le secret professionnel, conformément aux art. 22 et 25 à
 28 du statut des fonctionnaires6.
-6
-
-8
-
-RS 172.221.10
-
-Statut du personnel de l’Institut fédéral de la Propriété intellectuelle
-
 Art. 27
-
-172.010.321
 
 Responsabilité civile et poursuite pénale
 
-1 La responsabilité civile et la poursuite pénale sont réglées par la loi sur la respon-
+1 La responsabilité civile et la poursuite pénale sont réglées par la loi du 14 mars
 
-sabilité7.
+1958 sur la responsabilité7.
 2 Lorsque l’Institut est tenu de déposer une plainte pénale, il doit requérir l’autorisa-
 
 tion nécessaire auprès du Département fédéral de justice et police.
 
-Section 2: Rapport annuel de l’Institut
+Section 2
+
+Rapport annuel de l’Institut
+
 Art. 28
 Le Rapport annuel prescrit à l’art. 5, al. 2, LIPI, contient un chapitre spécial consacré au personnel.
 
-Section 3: Représentation du personnel
+Section 3
+
+Représentation du personnel
+
 Art. 29
 
 Commission du personnel
@@ -618,7 +651,21 @@ choisit un président en son sein.
 l’ordonnance du 3 septembre 19758 concernant les commissions du personnel dans
 l’administration générale de la Confédération; le règlement en vigueur est applicable
 jusqu’à l’entrée en vigueur d’un règlement révisé.
+6
+7
+8
+
+RS 172.221.10. Ces articles sont abrogés. Voir actuellement la loi du 24 mars 2000 sur le
+personnel de la Confédération (RS 172.220.1).
+RS 170.32
+[RO 1975 1695, 1984 334, 1993 2772. RO 2001 2197 annexe ch. I 25]
+
+9
+
+172.010.321
 Art. 30
+
+Organisation de l’administration fédérale
 
 Organisations du personnel
 
@@ -628,38 +675,30 @@ vis-à-vis de l’Institut; ce dernier peut créer un organisme dans ce but.
 2 Les organisations du personnel sont habilitées à représenter leurs membres pour la
 
 défense des intérêts individuels.
-3 Les
+3 Les contrats-cadres au sens de l’art. 3, al. 2, sont soumis pour avis aux organisati-
 
-contrats-cadres au sens de l’art. 3, al. 2, sont soumis pour avis aux
-organisations du personnel.
+ons du personnel.
 4 Les organisations du personnel doivent être consultées si, en raison de la marche
 
 des affaires ou pour d’autres raisons, l’élément de base ne peut être adapté au renchérissement.
 
-7
-8
+Chapitre 5
 
-RS 170.32
-[RO 1975 1695, 1984 334, 1993 2772. RO 2001 2197 annexe ch. I 25]
+Voies de droit et procédure
 
-9
-
-172.010.321
-
-Organisation de l’administration fédérale
-
-Chapitre 5: Voies de droit et procédure
 Art. 31
 1 Lorsque les parties ne parviennent pas à s’entendre en cas de litige, l’Institut rend
+
 une décision. La direction est compétente pour le personnel, le Conseil de l’Institut
 pour les membres de la direction.
-2 La décision est sujette à recours. Lorsque le recours de droit administratif est
-admissible, les autorités de recours sont la commission de recours du personnel et le
-Tribunal fédéral; dans les autres cas, le Département fédéral de justice et police. La
-compétence et la procédure sont réglées par les art. 58 et 59, al. 1, du statut des
-fonctionnaires9, ainsi que par les dispositions générales du droit administratif.
+2 La décision est sujette à recours conformément aux dispositions générales de la
 
-Chapitre 6: Dispositions finales
+procédure fédérale.9
+
+Chapitre 6
+
+Dispositions finales
+
 Art. 32
 
 Dispositions transitoires
@@ -669,21 +708,37 @@ Dispositions transitoires
 rapports de service existants à la présente ordonnance, conformément à l’art. 18,
 al. 3, LIPI.
 2 Si la somme des éléments de salaire, au sens des art. 5 à 7, de l’employé qui était
+
 occupé par l’Institut avant l’entrée en vigueur de la présente ordonnance est inférieure au salaire nominal de l’année 1996, la différence est compensée jusqu’à la
 quatrième année complète suivant l’entrée en vigueur de la présente ordonnance. La
 période de comparaison s’étend autant que possible sur douze mois; il est tenu
 compte des modifications affectant le degré d’occupation.
 3 La garantie de salaire au sens de l’al. 2 devient caduque en cas de changement de
+
 fonction après l’entrée en vigueur de la présente ordonnance.
-
-Art. 33
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 1997.
 
 9
 
 10
 
-RS 172.221.10
+Nouvelle teneur selon le ch. II 9 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
+du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
+
+Statut du personnel de l’Institut fédéral de la Propriété intellectuelle
+
+Art. 33
+
+172.010.321
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 1997.
+
+11
+
+172.010.321
+
+12
+
+Organisation de l’administration fédérale

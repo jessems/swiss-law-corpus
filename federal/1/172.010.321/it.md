@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772"
 title: "Ordinanza del 30 settembre 1996 sullo statuto del personale dell'Istituto federale della proprietà intellettuale (OPer-IPI)"
 short: "OPer-IPI"
 lang: "it"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772/20021001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2772_2772_2772-20021001-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2772_2772_2772-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sullo statuto del personale
 dell’Istituto federale della proprietà intellettuale
 (OPer-IPI)
-del 30 settembre 1996 (Stato 23 luglio 2002)
+del 30 settembre 1996 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 8 capoverso 1 della legge federale del 24 marzo 19951
@@ -33,10 +33,11 @@ Art. 2
 
 Competenza per l’assunzione
 
-1 L’assunzione del
+1 L’assunzione
 
-personale è di competenza della direzione o degli impiegati
+del personale è di competenza della direzione o degli impiegati
 dell’Istituto da questa designati.
+
 2 L’assunzione dei membri della direzione è di competenza del Consiglio dell’isti-
 
 tuto.
@@ -124,13 +125,13 @@ indennità di funzione.
 
 massimo (stato gen. 2002). L’importo si adegua al rincaro preso in considerazione
 dall’Istituto in virtù dell’articolo 9 capoverso 2.3
-3 Il
+3 Il salario degli apprendisti tiene conto delle raccomandazioni delle rispettive orga-
 
-salario degli apprendisti tiene conto delle raccomandazioni delle rispettive
-organizzazioni professionali, nonché della prassi regionale. L’Istituto può derogarvi
-in favore degli apprendisti.
-4 Agli assegni per i figli si applicano per analogia le disposizioni della Confederazione. L’Istituto può anche pagare importi superiori.
+nizzazioni professionali, nonché della prassi regionale. L’Istituto può derogarvi in
+favore degli apprendisti.
+4 Agli assegni per i figli si applicano per analogia le disposizioni della Confedera-
 
+zione. L’Istituto può anche pagare importi superiori.
 Art. 5
 
 Componente di base
@@ -138,7 +139,9 @@ Componente di base
 1 La componente di base è commisurata al profilo oggettivo dei requisiti propri della
 
 funzione che entra in linea di conto.
-2 La direzione fissa la componente di base previa consultazione dei rispettivi superiori. Essa provvede alla parità di trattamento nella valutazione di funzioni equivalenti.
+2 La direzione fissa la componente di base previa consultazione dei rispettivi supe-
+
+riori. Essa provvede alla parità di trattamento nella valutazione di funzioni equivalenti.
 
 2
 3
@@ -149,7 +152,7 @@ RS 220
 Nuovo testo giusta il n. I dell’O del 29 mag. 2002, in vigore dal 1° ott. 2002
 (RU 2002 1889).
 
-Statuto del personale dell'Istituto federale della proprietà intellettuale
+Statuto del personale dell’Istituto federale della proprietà intellettuale
 
 Art. 6
 
@@ -164,8 +167,9 @@ sonale degli impiegati rispetto alla funzione in questione; sono determinanti se
 
 della qualificazione. Essa provvede alla parità di trattamento nella valutazione di
 qualificazioni equivalenti.
-3 La componente della qualificazione non può eccedere il 40 per cento della componente di base.
+3 La componente della qualificazione non può eccedere il 40 per cento della compo-
 
+nente di base.
 Art. 7
 
 Componente delle prestazioni
@@ -193,24 +197,25 @@ c.
 
 al 10 per cento della componente di base per tutti gli altri impiegati.
 
-4 L’importo globale annuo delle componenti delle prestazioni varia tra il 5 e il 10
+4 L’importo globale annuo delle componenti delle prestazioni varia tra il 5 e il 10 per
 
-per cento dell’importo globale delle componenti di base. Il Consiglio dell’istituto
-fissa ogni anno tale tasso percentuale in funzione dell’andamento degli affari
-dell’Istituto.
+cento dell’importo globale delle componenti di base. Il Consiglio dell’istituto fissa
+ogni anno tale tasso percentuale in funzione dell’andamento degli affari dell’Istituto.
 Art. 8
 
 Indennità di funzione
 
-1 Un’indennità
+1 Un’indennità di funzione si può convenire e corrispondere all’impiegato che assu-
 
-di funzione si può convenire e corrispondere all’impiegato che
-assume temporaneamente compiti suppletivi.5
-2 L’ammontare dell’indennità è determinato a norma del profilo oggettivo dei requisiti nonché delle qualificazioni personali degli impiegati chiamati alla funzione suppletiva.
+me temporaneamente compiti suppletivi.5
+2 L’ammontare dell’indennità è determinato a norma del profilo oggettivo dei requi-
+
+siti nonché delle qualificazioni personali degli impiegati chiamati alla funzione suppletiva.
 3 La direzione designa la persona abilitata a fissare nei singoli casi l’indennità di
 
 funzione. Essa provvede alla parità di trattamento nella valutazione di funzioni e
 qualificazioni equivalenti.
+
 4
 5
 
@@ -222,7 +227,6 @@ Nuovo testo giusta il n. I dell’O del 29 mag. 2002, in vigore dal 1° ott. 200
 3
 
 172.010.321
-
 Art. 9
 
 Organizzazione dell’Amministrazione federale
@@ -234,8 +238,8 @@ Nuove valutazioni
 componenti salariali:
 a.
 
-componente di base e componente della qualificazione, per lo meno ogni
-due anni, ma in ogni caso in occasione del cambiamento di funzione;
+componente di base e componente della qualificazione, per lo meno ogni due
+anni, ma in ogni caso in occasione del cambiamento di funzione;
 
 b.
 
@@ -246,7 +250,9 @@ delle prestazioni (art. 25).
 
 Sezione 3: Assicurazioni sociali
 Art. 10
-1 Gli impiegati dell’Istituto sono assicurati presso la Cassa pensioni della Confederazione.
+1 Gli impiegati dell’Istituto sono assicurati presso la Cassa pensioni della Confede-
+
+razione.
 2 Se le condizioni quadro aziendali dell’Istituto lo richiedono, la direzione, previa
 
 approvazione del Consiglio federale e della maggioranza dei due terzi dei voti del
@@ -288,7 +294,7 @@ tre mesi dal 6° anno d’impiego in poi.
 
 4
 
-Statuto del personale dell'Istituto federale della proprietà intellettuale
+Statuto del personale dell’Istituto federale della proprietà intellettuale
 
 Art. 13
 
@@ -312,9 +318,7 @@ b.
 
 l’impiegato che ha dato la disdetta deve pieno risarcimento del danno comprovato dall’Istituto e cagionato dalla disdetta.
 
-3 Nel caso di licenziamento ingiustificato gli impiegati hanno inoltre facoltà di chie-
-
-dere per via giudiziaria il versamento di un’indennità. L’ammontare di quest’ultima
+3 Nel caso di licenziamento ingiustificato gli impiegati hanno inoltre facoltà di chiedere per via giudiziaria il versamento di un’indennità. L’ammontare di quest’ultima
 non può eccedere l’equivalente del salario annuo dovuto per il periodo di calcolo in
 corso. È fatta salva la riassunzione in seno ad altra unità amministrativa della Confederazione.
 4 Sono fatte salve le pretese di risarcimento dei danni derivanti da altri titoli giuri-
@@ -333,8 +337,8 @@ in generale, decorsi cinque anni dall’esigibilità della pretesa;
 
 b.
 
-secondo le disposizioni del diritto penale, in quanto la pretesa si fondi su
-una fattispecie penale per la quale è prevista una prescrizione più lunga.
+secondo le disposizioni del diritto penale, in quanto la pretesa si fondi su una
+fattispecie penale per la quale è prevista una prescrizione più lunga.
 
 2 Le pretese di cui agli articoli 13 capoverso 3 e 22 capoverso 3 decadono se non
 
@@ -363,8 +367,8 @@ c.
 dodici mesi a contare dal 4° anno d’impiego.
 
 2 Per impedimenti non imputabili all’impiegato s’intendono segnatamente malattia,
-infortunio, adempimento di obblighi legali, servizio militare volontario nell’esercito
 
+infortunio, adempimento di obblighi legali, servizio militare volontario nell’esercito
 5
 
 172.010.321
@@ -376,8 +380,8 @@ adempimento di una funzione pubblica. Le durate di più impedimenti al lavoro ne
 corso di un anno d’impiego vanno sommate, eccettuata quella dell’adempimento del
 servizio militare svizzero.
 3 Il salario da versare nel periodo d’impedimento al lavoro intervenuto senza colpa
-dell’impiegato comprende la componente di base e la componente della qualificazione; di regola la componente delle prestazioni è versata in funzione delle prestazioni sino ad allora fornite.
 
+dell’impiegato comprende la componente di base e la componente della qualificazione; di regola la componente delle prestazioni è versata in funzione delle prestazioni sino ad allora fornite.
 Art. 16
 
 Eccezione
@@ -395,11 +399,13 @@ Art. 18
 
 Ore supplementari
 
-1 Le ore supplementari devono, di regola, essere compensate con un periodo di tem-
+1 Le ore supplementari devono, di regola, essere compensate con un periodo di
 
-po libero di durata equivalente; le ore supplementari ordinate per scritto sono moltiplicate per il fattore 1,25.
-2 In via straordinaria e in casi singoli, per le ore supplementari le parti possono convenire il versamento di un’indennità in contanti.
+tempo libero di durata equivalente; le ore supplementari ordinate per scritto sono
+moltiplicate per il fattore 1,25.
+2 In via straordinaria e in casi singoli, per le ore supplementari le parti possono con-
 
+venire il versamento di un’indennità in contanti.
 Art. 19
 
 Lavoro domenicale e notturno
@@ -417,12 +423,13 @@ Vacanze
 
 vacanza per anno civile.
 2 Sino alla fine e compreso l’anno civile in cui l’impiegato compie 20 anni nonché a
+
 contare dall’inizio dell’anno civile in cui ne compie 50, il diritto alle vacanze è di
 cinque settimane; nell’anno civile in cui compie 60 anni, tale diritto sale a sei settimane per anno civile.
 
 6
 
-Statuto del personale dell'Istituto federale della proprietà intellettuale
+Statuto del personale dell’Istituto federale della proprietà intellettuale
 
 Art. 21
 
@@ -467,8 +474,8 @@ personale o per legittimo esercizio di un’attività sindacale;
 
 e.
 
-senza motivo giustificato durante il periodo nel quale l’impiegato è nominato rappresentante di un organo aziendale o di un’istituzione legata
-all’Istituto;
+senza motivo giustificato durante il periodo nel quale l’impiegato è nominato
+rappresentante di un organo aziendale o di un’istituzione legata all’Istituto;
 
 f.
 
@@ -480,19 +487,14 @@ g.
 perché la controparte fa valere in buona fede pretese derivanti dal rapporto
 d’impiego.
 
-3 Se le parti non si accordano, il destinatario della disdetta può richiedere in via giudiziaria il versamento di un’indennità. L’ammontare di quest’ultima non può eccedere l’equivalente del salario annuo dovuto per il periodo di calcolo in corso. È fatta
+3 Se le parti non si accordano, il destinatario della disdetta può richiedere in via giu-
+
+diziaria il versamento di un’indennità. L’ammontare di quest’ultima non può eccedere l’equivalente del salario annuo dovuto per il periodo di calcolo in corso. È fatta
 salva la riassunzione in seno ad altra unità amministrativa della Confederazione.
 4 Sono fatte salve altre pretese di risarcimento dei danni derivanti da altri titoli giuri-
 
 dici.
-
-7
-
-172.010.321
-
 Art. 23
-
-Organizzazione dell’Amministrazione federale
 
 Disdetta in tempo inopportuno
 
@@ -500,6 +502,12 @@ Disdetta in tempo inopportuno
 
 il termine è sospeso durante il periodo di divieto e si protrae sino alla fine del mese
 nel quale giunge a scadenza.
+7
+
+172.010.321
+
+Organizzazione dell’Amministrazione federale
+
 2 Periodi di divieto di disdetta sussistono:
 
 a.
@@ -564,7 +572,7 @@ valutazione.
 
 8
 
-Statuto del personale dell'Istituto federale della proprietà intellettuale
+Statuto del personale dell’Istituto federale della proprietà intellettuale
 
 172.010.321
 
@@ -577,15 +585,18 @@ Art. 26
 
 Obbligo del segreto e di fedeltà
 
-In virtù dei contratti d’assunzione, gli impiegati sono tenuti nei confronti della Confederazione al segreto e alla fedeltà secondo gli articoli 22 e 25 a 28 dell’ordinamento dei funzionari6.
+In virtù dei contratti d’assunzione, gli impiegati sono tenuti nei confronti della Confederazione al segreto e alla fedeltà secondo gli articoli 22 e 25 a 28 dell’ordinamento dei funzionari del 30 giugno 19276.
 Art. 27
 
 Responsabilità civile e perseguimento penale
 
-1 Responsabilità civile e perseguimento penale sono disciplinati dalla legge sulla
+1 Responsabilità
 
-responsabilità7.
+civile e perseguimento penale sono disciplinati dalla legge del
+14 marzo 19587 sulla responsabilità.
+
 2 Occorre un’autorizzazione del Dipartimento federale di giustizia e polizia qualora
+
 l’Istituto fosse obbligato a sporgere denuncia penale.
 
 Sezione 2: Rapporto annuale dell’Istituto
@@ -607,21 +618,21 @@ degli aventi diritti di voto. Il consiglio si compone di tre rappresentanti nomi
 personale e di tre rappresentanti nominati dalla direzione; il consiglio elegge nel suo
 seno un presidente.
 3 Sino all’entrata in vigore del regolamento, per la commissione del personale fa
+
 stato l’ordinanza del 3 settembre 19758 concernente le commissioni del personale
 nell’Amministrazione generale della Confederazione; il regolamento permane applicabile sino all’entrata in vigore di un nuovo regolamento riveduto.
-
 6
 7
 8
 
-RS 172.221.10
+RS 172.221.10. Questi art. sono abrogati. Vedi ora la L del 24 mar. 2000 sul personale
+federale (RS 172.220.1).
 RS 170.32
 [RU 1975 1695, 1984 334, 1993 2772. RU 2001 2197 all. n. I 25]
 
 9
 
 172.010.321
-
 Art. 30
 
 Organizzazione dell’Amministrazione federale
@@ -637,7 +648,9 @@ quanto attiene alla difesa degli interessi individuali.
 3 I contratti quadro secondo l’articolo 3 capoverso 2 sono sottoposti per parere alle
 
 associazioni del personale.
-4 Se la componente di base non può adeguarsi al rincaro annuale a ragione dell’andamento degli affari o per altri motivi, le associazioni del personale vanno consultate.
+4 Se la componente di base non può adeguarsi al rincaro annuale a ragione dell’an-
+
+damento degli affari o per altri motivi, le associazioni del personale vanno consultate.
 
 Capitolo 5: Protezione giuridica e procedura
 Art. 31
@@ -645,11 +658,9 @@ Art. 31
 
 zione è competente per il personale; il Consiglio dell’istituto, per i membri della
 direzione.
-2 La decisione soggiace a ricorso; le istanze ricorsuali, ove sia ammissibile il ricorso
-di diritto amministrativo, sono la commissione di ricorso in materia di personale e il
-Tribunale federale; negli altri casi, il Dipartimento federale di giustizia e polizia.
-Competenza e procedura sono disciplinate dagli articoli 58 e 59 capoverso 1
-dell’ordinamento dei funzionari9, nonché dalle disposizioni generali della giurisdizione amministrativa.
+2 La decisione soggiace a ricorso secondo le disposizioni generali sull’organizzazio-
+
+ne giudiziaria.9
 
 Capitolo 6: Disposizioni finali
 Art. 32
@@ -662,24 +673,27 @@ alla presente ordinanza, secondo l’articolo 18 capoverso 3 LIPI, dei rapporti 
 2 Se per gli impiegati già assunti dall’Istituto prima dell’entrata in vigore della presente ordinanza la somma delle componenti salariali, secondo gli articoli 5 a 7, fosse
 inferiore al salario nominale del 1996, la differenza sarà compensata sino
 
-alla scadenza del quarto anno d’esercizio completo, calcolato a decorrere dall’entrata in vigore della presente ordinanza. Il periodo di confronto è nel limite del
-possibile di dodici mesi ogni volta; sarà tenuto conto delle modifiche subentrate nel
-grado d’occupazione.
+alla scadenza del quarto anno d’esercizio completo, calcolato a decorrere dall’entrata
+in vigore della presente ordinanza. Il periodo di confronto è nel limite del possibile
+di dodici mesi ogni volta; sarà tenuto conto delle modifiche subentrate nel grado
+d’occupazione.
+3 La garanzia del salario secondo il capoverso 2 decade in caso di cambiamento di
+
+funzione dopo l’entrata in vigore della presente ordinanza.
 
 9
 
 10
 
-RS 172.221.10
+Nuovo testo giusta il n. II 9 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 
-Statuto del personale dell'Istituto federale della proprietà intellettuale
+Statuto del personale dell’Istituto federale della proprietà intellettuale
+
+Art. 33
 
 172.010.321
-
-3 La garanzia del salario secondo il capoverso 2 decade in caso di cambiamento di
-
-funzione dopo l’entrata in vigore della presente ordinanza.
-Art. 33
 
 Entrata in vigore
 
