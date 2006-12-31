@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.36"
 title: "LOI sur le recouvrement et les avances sur pensions alimentaires"
 lang: "fr"
-version: "2006-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e23b5b70-4a48-47e3-83b7-ee72b87efee3/html"
+version: "2007-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/283f8448-6ca6-4e03-9f72-ba734cb53392/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18944"
 format: "portal-html"
 ---
@@ -29,7 +29,7 @@ décrète
 
 ###### Art. 1 But[^1]
 
-<sup>1</sup> La présente loi règle l'action de l'Etat en matière d'aide au recouvrement des pensions alimentaires découlant du droit de la famille et d'avances sur celles-ci.
+<sup>1</sup> La présente loi règle l'action de l'Etat en matière d'aide au recouvrement des pensions alimentaires découlant du droit de la famille et d'avances sur celles-ci. Elle s'applique par analogie en cas de partenariat enregistré.
 
 ###### Art. 2 Autorité compétente[^2]
 
@@ -97,7 +97,11 @@ décrète
 
 ###### Art. 11 Poursuites pénales[^11]
 
-<sup>1</sup> Dans le cadre des articles 8 et 9, le service peut déposer contre le débiteur d'aliments une plainte pénale pour violation d'une obligation d'entretien (art. 8 de la loi d'application du Code pénal suisse)[^12] .
+<sup>1</sup> Les autorités ayant qualité pour porter plainte pour violation d'une obligation d'entretien en vertu de l'article 217 du Code pénal[^12] sont :
+
+- a. le service en charge de la prévoyance et de l'aide sociale ;
+- b. les autorités de tutelle et le tuteur général ;
+- c. le service en charge de la protection de la jeunesse.
 
 ###### Art. 12 Obligation de renseigner[^13]
 
