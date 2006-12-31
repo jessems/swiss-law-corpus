@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "28a"
 title: "Statistikgesetz"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/55194/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/55195/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10393"
 format: "pdf"
 ---
@@ -478,13 +478,10 @@ Verletzung der Auskunftspflicht
 Wer bei einer aufgrund dieses Gesetzes angeordneten Erhebung vorsätzlich falsche Angaben macht oder
 trotz mündlicher und schriftlicher Mahnung unter Hinweis auf die Straffolgen der Auskunftspflicht
 vorsätzlich nicht oder nicht richtig nachkommt, wird mit Busse bis zu 5000 Franken bestraft.
-§ 26
-
-Verletzung des Statistikgeheimnisses
-
+§ 26 4a Verletzung des Statistikgeheimnisses
 Wer vorsätzlich oder fahrlässig die Bestimmungen von § 22 dieses Gesetzes verletzt, indem er geheim zu
 haltende Daten Dritten zugänglich macht, weitergibt oder zu andern als statistischen Zwecken verwendet,
-wird mit Gefängnis oder Busse bestraft.
+wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
 
 VII. Schlussbestimmungen
 § 27
@@ -507,3 +504,49 @@ Luzern, 13. Februar 2006
 Im Namen des Grossen Rates
 Der Präsident: Guido Müller
 Der Staatsschreiber: Viktor Baumeler
+
+* K 2006 343 und G 2006 66
+1 GR 2006 65
+2 SRL Nr. 29
+3 SRL Nr. 20
+4 SRL Nr. 38. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+4a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G
+2006 277).
+5 SRL Nr. 7a
+6 Die Referendumsfrist lief am 19. April 2006 unbenützt ab (K 2006 915).
+
+Tabelle der Änderungen des Statistikgesetzes vom 13. Februar 2006 (G 2006 66)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+1.
+
+Strafprozess11. 9. 06
+ordnung, Änderung
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+K 2006 2147
+
+G 2006 277
+
+§ 26
+
+geändert
+
+1
