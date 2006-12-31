@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "131.1"
 title: "Einführungsverordnung zum Bundesgesetz über die politischen Rechte"
 lang: "de"
-version: "2002-06-12"
-source: "https://www.lexfind.ch/tolv/68294/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/68295/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13323"
 format: "pdf"
 ---
@@ -595,7 +595,7 @@ STRAF- UND SCHLUSSBESTIMMUNGEN
 Strafbestimmung
 
 Widerhandlungen gegen Vorschriften dieser Verordnung werden unter Vorbehalt der Bestimmungen des
-Schweizerischen Strafgesetzbuches 4 mit Busse oder Haft bestraft.
+Schweizerischen Strafgesetzbuches 4 mit Busse 14 bestraft.
 § 52
 
 Rechtskraft
@@ -618,7 +618,7 @@ SR 161.1
 
 3
 
-SR 101
+SR 101 (heute Art. 136 BV)
 
 4
 
@@ -630,7 +630,8 @@ NG 151.1 (heute aufgehoben)
 
 6
 
-Fassung gemäss Landratsbeschluss vom 13. November 1981, A 1981, 1208; 1982, 58;
+Fassung gemäss Landratsbeschluss vom 13. November 1981, A 1981, 1208; 1982, 58; vom Bund genehmigt am 18.
+Dezember 1996
 
 7
 
@@ -664,4 +665,9 @@ vom 4. Februar 1998, A 1998, 216, 699
 
 13
 
-Fassung gemäss Landratsbeschluss vom 12. Juni 2002, A 2002, 978, 1311; vom Bund genehmigt am ...
+Fassung gemäss Landratsbeschluss vom 12. Juni 2002, A 2002, 978, 1311; vom Bund genehmigt am 2. September
+2002
+
+14
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
