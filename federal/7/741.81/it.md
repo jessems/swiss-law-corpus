@@ -4,8 +4,8 @@ sr: "741.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/2731_2731_2731"
 title: "Legge federale del 25 giugno 1976 concernente un contributo alla prevenzione degli infortuni nella circolazione stradale (Legge sul contributo alla prevenzione degli infortuni)"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2731_2731_2731/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2731_2731_2731-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2731_2731_2731/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2731_2731_2731-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ degli infortuni nella circolazione stradale
 741.81
 
 (Legge sul contributo alla prevenzione degli infortuni)
-del 25 giugno 1976 (Stato 6 dicembre 2005)
+del 25 giugno 1976 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 37bis della Costituzione federale1;
@@ -53,7 +53,7 @@ la polizia della circolazione.
 
 RU 1976 2731
 1
-[CS 13]
+[CS 1 3]
 2
 FF 1976 I 1085
 
@@ -153,11 +153,13 @@ Art. 9
 
 Protezione giuridica
 
-1 Contro le decisioni del Fondo è ammissibile il ricorso al Consiglio federale.
+1 Contro le decisioni del Fondo è ammissibile il ricorso al Tribunale amministrativo
+
+federale.5
 2 Per il resto sono applicabili le disposizioni generali sull’amministrazione della giu-
 
 stizia federale.
-Art. 105
+Art. 106
 
 Sorveglianza e sanzioni
 
@@ -165,7 +167,7 @@ Sorveglianza e sanzioni
 
 to del contributo alla prevenzione degli infortuni conformemente alla legislazione
 sulla sorveglianza degli assicuratori.
-2 È applicabile l’articolo 86 della legge del 17 dicembre 20046 sulla sorveglianza
+2 È applicabile l’articolo 86 della legge del 17 dicembre 20047 sulla sorveglianza
 degli assicuratori.
 3 Nel
 
@@ -185,10 +187,12 @@ Disposizione transitoria
 
 Il Consiglio federale può, fino alla designazione degli organi del Fondo, delegarne i
 compiti alla fondazione attuale «Fondo per la prevenzione degli infortuni nella circolazione stradale».
-
 5
 6
+7
 
+Nuovo testo giusta il n. 74 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Nuovo testo giusta il n. II 2 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli
 assicuratori, in vigore dal 1° gen. 2006 (RS 961.01).
 RS 961.01
@@ -205,9 +209,9 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 19777
+Data dell’entrata in vigore: 1° gennaio 19778
 
-7
+8
 
 4
 

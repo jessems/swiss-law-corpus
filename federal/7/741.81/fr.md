@@ -4,8 +4,8 @@ sr: "741.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/2731_2731_2731"
 title: "Loi fédérale du 25 juin 1976 sur une contribution financière à la prévention des accidents de la route (Loi sur une contribution à la prévention des accidents)"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2731_2731_2731/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2731_2731_2731-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2731_2731_2731/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2731_2731_2731-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des accidents de la route
 741.81
 
 (Loi sur une contribution à la prévention des accidents)
-du 25 juin 1976 (Etat le 6 décembre 2005)
+du 25 juin 1976 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 37bis de la constitution1,
@@ -165,12 +165,12 @@ Art. 9
 
 Voies de droit
 
-1 Les décisions du fonds peuvent être portées par voie de recours devant le Conseil
+1 Les décisions du fonds peuvent faire l’objet d’un recours devant le Tribunal admi-
 
-fédéral.
+nistratif fédéral.5
 2 Sont applicables au surplus les dispositions générales de la procédure fédérale.
 
-Art. 105
+Art. 106
 
 Surveillance et sanction
 
@@ -178,7 +178,7 @@ Surveillance et sanction
 
 contributions à la prévention des accidents conformément à la législation régissant la
 surveillance des assurances.
-2 L’art. 86 de la loi du 17 décembre 2004 sur la surveillance des assurances6 est
+2 L’art. 86 de la loi du 17 décembre 2004 sur la surveillance des assurances7 est
 
 applicable.
 3 En
@@ -205,10 +205,12 @@ Disposition transitoire
 Jusqu’au moment où les organes du fonds seront nommés, le Conseil fédéral peut
 confier les tâches qui lui sont attribuées à la fondation existante dénommée «Fonds
 de prévention routière».
-
 5
 6
+7
 
+Nouvelle teneur selon le ch. 74 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 Nouvelle teneur selon le ch. II 2 de l’annexe à la loi du 17 déc. 2004 sur la surveillance
 des assurances, en vigueur depuis le 1er janv. 2006 (RS 961.01).
 RS 961.01
@@ -225,9 +227,9 @@ Référendum et entrée en vigueur
 1 La présente loi est soumise au référendum facultatif.
 2 Le Conseil fédéral fixe la date de son entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 19777
+Date de l’entrée en vigueur: 1er janvier 19778
 
-7
+8
 
 4
 

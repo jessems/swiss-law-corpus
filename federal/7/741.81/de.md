@@ -4,8 +4,8 @@ sr: "741.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/2731_2731_2731"
 title: "Bundesgesetz vom 25. Juni 1976 über einen Beitrag für die Unfallverhütung im Strassenverkehr (Unfallverhütungsbeitragsgesetz)"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2731_2731_2731/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2731_2731_2731-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2731_2731_2731/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2731_2731_2731-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ im Strassenverkehr
 741.81
 
 (Unfallverhütungsbeitragsgesetz)
-vom 25. Juni 1976 (Stand am 6. Dezember 2005)
+vom 25. Juni 1976 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 37bis der Bundesverfassung1,
@@ -137,7 +137,7 @@ Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Fassung gemäss Ziff. I 22 des BG vom 9. Okt. 1992 über den Abbau von Finanzhilfen und
 Abgeltungen, in Kraft seit 1. Jan. 1993 (AS 1993 325).
 
-Beitrag für die Unfallverhütung - BG
+Beitrag für die Unfallverhütung – BG
 
 Art. 8
 
@@ -156,10 +156,10 @@ Art. 9
 
 Rechtsschutz
 
-1 Verfügungen des Fonds unterliegen der Beschwerde an den Bundesrat.
-2 Im übrigen gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
+1 Verfügungen des Fonds unterliegen der Beschwerde an das Bundesverwaltungsgericht.5
+2 Im Übrigen gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-Art. 105
+Art. 106
 
 Überwachung und Sanktionen
 
@@ -168,7 +168,7 @@ Art. 105
 sung des Unfallverhütungsbeitrags nach der Gesetzgebung über die Versicherungsaufsicht.
 2 Artikel
 
-86 des Versicherungsaufsichtsgesetzes vom 17. Dezember 20046 ist
+86 des Versicherungsaufsichtsgesetzes vom 17. Dezember 20047 ist
 anwendbar.
 
 3 Bei schwerer Widerhandlung kann das Bundesamt für Privatversicherungen den
@@ -192,7 +192,10 @@ Bis die Organe des Fonds bestellt sind, kann der Bundesrat dessen Aufgaben der b
 
 5
 6
+7
 
+Fassung gemäss Anhang Ziff. 74 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 Fassung gemäss Anhang Ziff. II 2 des Versicherungsaufsichtsgesetzes vom 17. Dez. 2004,
 in Kraft seit 1. Jan. 2006 (SR 961.01).
 SR 961.01
@@ -209,10 +212,10 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 19777
+Datum des Inkrafttretens: 1. Januar 19778
 
-7
+8
 
 4
 
-BRB vom 13. Dez. 1976 (AS 1976 2734)
+BRB vom 13. Dez. 1976 (AS 1976 2734).
