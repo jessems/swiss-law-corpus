@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1980/522_522_522"
 title: "Legge federale del 25 marzo 1977 sugli esplosivi (LEspl)"
 short: "LEspl"
 lang: "it"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/522_522_522/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1980-522_522_522-20050801-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/522_522_522/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1980-522_522_522-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli esplosivi
 
 941.41
 
-del 25 marzo 1977 (Stato 7 giugno 2005)
+del 25 marzo 1977 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 20 capoverso 1, 31bis capoverso 2, 32 capoverso 3, 34ter, 40bis, 64bis,
@@ -410,8 +410,8 @@ quest’ultimi nonché per la protezione della vita e dei beni, adottare tutti i
 6
 
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
-17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modificazione è stato tenuto
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modifica è stato tenuto
 conto in tutto il presente testo.
 
 941.41
@@ -628,8 +628,7 @@ Obbligo d’informare
 
 Chiunque commercia con esplosivi o pezzi pirotecnici deve informare gli organi
 incaricati dell’esecuzione della legge e consentire loro la consultazione dei documenti,
-per quanto richiesto dall’applicazione della legge e delle sue disposizioni
-d’esecuzione; è fatto salvo il diritto legale di non deporre.
+per quanto richiesto dall’applicazione della legge e delle sue disposizioni d’esecuzione; è fatto salvo il diritto legale di non deporre.
 Art. 32
 
 Organi d’esecuzione
@@ -700,22 +699,14 @@ caso di violazione grave delle prescrizioni di protezione o di sicurezza, metter
 sicuro gli esplosivi e i pezzi pirotecnici, revocare le autorizzazioni e far sospendere
 l’attività delle aziende di fabbricazione.
 
-Art. 36
+Art. 3628
 
 Protezione giuridica
 
-1 Le decisioni in materia di permessi d’uso di esplosivi e altre materie possono essere
+Le decisioni inerenti ai permessi d’uso possono essere impugnate mediante ricorso
+all’Ufficio federale competente.
 
-impugnate mediante ricorso all’unità amministrativa competente designata dal Consiglio federale.28
-2 Le decisioni cantonali d’ultima istanza concernenti i permessi d’acquisto possono
-
-essere impugnate davanti al Dipartimento federale di giustizia e polizia che decide
-definitivamente.
-3 Del rimanente, sono applicabili le disposizioni generali sull’amministrazione della
-
-giustizia federale.
-
-Sezione 8: Disposizioni penali
+Sezione 8: Disposizioni penali29
 Art. 37
 
 Commercio non autorizzato
@@ -726,26 +717,9 @@ chiunque fornisce indicazioni errate o incomplete, importanti per il rilascio di
 chiunque fa uso di un’autorizzazione ottenuta mediante siffatte indicazioni,
 è punito, se ha agito intenzionalmente, con la detenzione o con la multa. Se l’autore ha
 agito per negligenza, la pena è dell’arresto o della multa.
-2.29 Chiunque, senza autorizzazione, fabbrica, importa o commercia polvere da fuoco
+2.30 Chiunque, senza autorizzazione, fabbrica, importa o commercia polvere da fuoco
 oppure semifabbricati o prodotti finiti che la contengono è punito con la multa.
-
-28
-
-29
-
-Nuovo testo giusta il n. I 3 della LF del 22 giu. 2001 concernente il coordinamento della
-legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a
-fini civili e militari, in vigore dal 1° marzo 2002 (RU 2002 248 256; FF 2000 2971).
-Nuovo testo giusta il n. I 3 della LF del 22 giu. 2001 concernente il coordinamento della
-legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a
-fini civili e militari, in vigore dal 1° marzo 2002 (RU 2002 248 256; FF 2000 2971).
-
-11
-
-941.41
 Art. 38
-
-Commercio
 
 Altre infrazioni
 
@@ -753,6 +727,26 @@ Altre infrazioni
 presente legge (art. 17 a 26) o da una ordinanza d’esecuzione,
 chiunque viola gli obblighi di tenere gli inventari, di annunciare o di informare
 impostigli dalla presente legge o dalle disposizioni esecutive,
+28
+29
+
+30
+
+Nuovo testo giusta il n. 136 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la
+chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della
+LF del 13. dic. 2002 (RU 2006 3459).
+Nuovo testo giusta il n. I 3 della LF del 22 giu. 2001 concernente il coordinamento della
+legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a
+fini civili e militari, in vigore dal 1° marzo 2002 (RU 2002 248 256; FF 2000 2971).
+
+11
+
+941.41
+
+Commercio
+
 chiunque in altro modo contravviene intenzionalmente alla presente legge, alle disposizioni esecutive o ad una singola decisione (art. 35) notificatagli sotto comminatoria della pena prevista nel presente articolo è punito con l’arresto o con la multa.
 2. Se il colpevole ha agito per negligenza, la pena è della multa.
 Art. 39
@@ -780,20 +774,28 @@ Art. 40
 
 Rapporto con altre leggi penali
 
-1 Gli articoli 224 a 226 del Codice penale30 escludono l’irrogazione di pene giusta la
+1 Gli articoli 224 a 226 del Codice penale31 escludono l’irrogazione di pene giusta la
 
-presente legge soltanto se ricoprono l’atto in tutti i suoi aspetti, sia sul piano dell’illecito sia su quello della colpa.
-2 e 3 ... 31
+presente legge soltanto se ricoprono l’atto in tutti i suoi aspetti, sia sul piano
+dell’illecito sia su quello della colpa.
+2 e 3 ...32
 4 Le disposizioni penali della presente legge prevalgono sugli articoli 49 e 50 della
 
-legge del 15 dicembre 200032 sui prodotti chimici e sugli articoli 112 e 113 della legge
-del 20 marzo 198133 sull’assicurazione contro gli infortuni.34
+legge del 15 dicembre 200033 sui prodotti chimici e sugli articoli 112 e 113 della legge
+del 20 marzo 198134 sull’assicurazione contro gli infortuni.35
+Art. 41
 
-30
+Perseguimento penale
+
+1 Il perseguimento penale incombe ai Cantoni.
+2 ...36
+
 31
 32
 33
 34
+35
+36
 
 12
 
@@ -803,17 +805,11 @@ RS 813.1
 RS 832.20
 Nuovo testo giusta il n. II 5 dell’all. alla L del 15 dic. 2000 sui prodotti chimici, in vigore dal
 1° ago. 2005 (RS 813.1; RU 2005 2293).
+Abrogato dal n. I della LF del 13 dic. 1996 (RU 1998 990; FF 1996 II 922).
 
 941.41
 
 Esplosivi – LF
-
-Art. 41
-
-Perseguimento penale
-
-1 Il perseguimento penale incombe ai Cantoni.
-2 ...35
 
 Sezione 9: Disposizioni finali
 Art. 42
@@ -823,7 +819,7 @@ Esecuzione
 1 Il Consiglio federale emana le disposizioni d’esecuzione.
 2 I Cantoni designano le competenti autorità esecutive e emanano le necessarie dis-
 
-posizioni organizzative.36
+posizioni organizzative.37
 3 Nella misura in cui non è espressamente attribuita alla Confederazione, l’esecuzione
 
 della presente legge compete ai Cantoni. Quest’ultimi possono, entro i limiti stabiliti
@@ -855,27 +851,30 @@ ottenere il permesso richiesto, entro tre anni a contare dall’entrata in vigor
 
 l’effettivo degli operai titolari di un permesso d’uso dovrà corrispondere, in tali
 aziende, alle ordinazioni da eseguire.
+7 Fino all’entrata in vigore della legislazione della Confederazione sulle armi, gli
 
-35
-36
+articoli 9, 10, 15, 17, 27–32 e 34–41 sono applicabili anche per munizioni che non
+sottostanno alla legge del 13 dicembre 1996 38 sul materiale bellico; il Consiglio
+federale disciplina i particolari.39
 
-Abrogato dal n. I della LF del 13 dic. 1996 (RU 1998 990; FF 1996 II 922).
+37
+
+38
+39
+
 Nuovo testo giusta il n. II 54 della LF del 15 dic. 1989 concernente l’approvazione di atti
 legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991
 (RU 1991 362 369; FF 1988 II 1149).
+RS 514.51
+Introdotto dal il n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998
+(RU 1998 990 992; FF 1996 II 922).
 
 13
 
 941.41
+Art. 44
 
 Commercio
-
-7 Fino all’entrata in vigore della legislazione della Confederazione sulle armi, gli
-
-articoli 9, 10, 15, 17, 27–32 e 34–41 sono applicabili anche per munizioni che non
-sottostanno alla legge del 13 dicembre 1996 37 sul materiale bellico; il Consiglio
-federale disciplina i particolari.38
-Art. 44
 
 Riserva in favore dei Cantoni
 
@@ -886,7 +885,7 @@ Art. 45
 
 Abrogazione
 
-La legge federale del 30 aprile 184939 concernente il diritto regale della polvere da
+La legge federale del 30 aprile 184940 concernente il diritto regale della polvere da
 fuoco è abrogata.
 Art. 46
 
@@ -895,17 +894,12 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° giugno 198040
+Data dell’entrata in vigore: 1° giugno 198041
 
-37
-38
-39
 40
+41
 
 14
 
-RS 514.51
-Introdotto dal il n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998
-(RU 1998 990 992; FF 1996 II 922).
 [CS 5 658; RU 1974 1857 all. n. 5]
 DCF del 26 mar. 1980 (RU 1980 535).
