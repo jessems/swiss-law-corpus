@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "725.1"
 title: "Dekret über das Baubewilligungsverfahren"
 lang: "fr"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/107661/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/107674/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20365"
 format: "pdf"
 ---
@@ -1252,8 +1252,8 @@ Art. 50
 Infractions
 Les infractions aux dispositions du présent décret ainsi qu'aux ordonnances édictées et décisions rendues
 sur la base de ce dernier sont passibles des peines prévues à l'article 50 de la loi sur les constructions
-[RSB 721.0] (amende de 40 000 francs au plus; dans les cas graves, de 100 000 francs au plus et les
-arrêts; dans les cas de peu de gravité, amende de 1000 francs au plus).
+[RSB 721.0] (amende de 40 000 francs au plus; dans les cas graves, de 100 000 francs au plus [Teneur du
+14. 12. 2004]; dans les cas de peu de gravité, amende de 1000 francs au plus).
 XIII. Frais
 Art. 51
 Principe
@@ -1374,3 +1374,12 @@ ROB 00–128; en vigueur dès le 1. 1. 2001
 ROB 01–21; en vigueur dès le 1. 4. 2001
 25.11.2004 D
 ROB 05–50; en vigueur dès le 1. 8. 2005
+14.12.2004 D
+ROB 06–81 (II.); D fixant les émoluments en matière pénale (DEmoPén); en vigueur dès le 1. 1. 2007
+ACE no 1671 du 6 septembre 2006 (ROB 06–89):
+3. Les autres modifications du décret du 7 novembre 1996 fixant les émoluments en matière pénale
+adoptées par le Grand Conseil le 14 décembre 2004 qui comportent des modifications indirectes
+du décret du 25 novembre 1876 concernant les inhumations, du décret du 10 février 1970
+concernant le règlement-norme sur les constructions ainsi que du décret du 22 mars 1994
+concernant la procédure d’octroi du permis de construire (DPC) entrent en vigueur le 1er janvier
+2007

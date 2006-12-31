@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "725.1"
 title: "Dekret über das Baubewilligungsverfahren"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/107661/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/107674/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20365"
 format: "pdf"
 ---
@@ -1220,7 +1220,7 @@ Widerhandlungen
 Widerhandlungen gegen die Bestimmungen dieses Dekrets und der gestützt darauf erlassenen
 Verordnungen und Einzelverfügungen werden nach den Strafbestimmungen des Artikels 50 des
 Baugesetzes [BSG 721.0] geahndet (Busse bis zu 40 000 Franken, in schweren Fällen Busse bis zu 100
-000 Franken und überdies Haft, in leichten Fällen Busse bis zu 1000 Franken).
+000 Franken [Fassung vom 14. 12. 2004] , in leichten Fällen Busse bis zu 1000 Franken).
 XIII. Kosten
 Art. 51
 Grundsatz
@@ -1337,3 +1337,13 @@ BAG 00–128, in Kraft am 1. 1. 2001
 BAG 01–21, in Kraft am 1. 4. 2001
 25.11.2004 D
 BAG 05–50, in Kraft am 1. 8. 2005
+14.12.2004 D
+betreffend die Gebühren in Strafsachen, BAG 06–81, in Kraft am 1. 1. 2007
+RRB Nr. 1671 vom 6. September 2006 (BAG 06–89):
+
+3.
+Die weiteren vom Grossen Rat am 14. Dezember 2004 beschlossenen Änderungen des Dekretes vom 7.
+November 1996 betreffend die Gebühren in Strafsachen mit indirekten Änderungen des Dekretes vom 25.
+November 1876 betreffend das Begräbniswesen, des Dekretes vom 10. Februar 1970 über das
+Normalbaureglement sowie des Dekretes vom 22. März 1994 über das Baubewilligungsverfahren
+(Baubewilligungsdekret, BewD) treten am 1. Januar 2007 in Kraft.
