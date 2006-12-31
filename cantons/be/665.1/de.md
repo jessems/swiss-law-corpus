@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "665.1"
 title: "Gesetz über die Hundetaxe"
 lang: "de"
-version: "1992-12-15"
-source: "https://www.lexfind.ch/tolv/109102/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/109107/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20522"
 format: "pdf"
 ---
@@ -17,11 +17,10 @@ Gesetz
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
 beschliesst:
-Art. 1
-[Fassung vom 6. 5. 1985] Für jeden im Kanton Bern gehaltenen Hund, der über drei Monate alt ist, kann die
-
-zuständige Einwohnergemeinde eine jährliche Abgabe erheben. Diese beträgt für jeden Hund wenigstens
-20 und höchstens 100 Franken.
+Art. 1 [Fassung vom 6. 5. 1985]
+Für jeden im Kanton Bern gehaltenen Hund, der über drei Monate alt ist, kann die zuständige
+Einwohnergemeinde eine jährliche Abgabe erheben. Diese beträgt für jeden Hund wenigstens 20 und
+höchstens 100 Franken.
 Art. 2
 Die Festsetzung der Taxe steht den Einwohnergemeinden zu. Dieselben sind auch befugt, auf dem
 Reglementswege innerhalb der in Artikel 1 genannten Grenzen für die Taxe verschiedene Klassen
@@ -38,9 +37,8 @@ festgesetzten Taxe zu entrichten.
 
 ihres Eigentümers in eine andere Gemeinde gebracht werden und dort verweilen, in jeder der beiden
 Gemeinden die Hälfte der Taxe zu erlegen.
-Art. 4
-[Fassung vom 17. 9. 1992] Wer Hundetaxen hinterzieht, hat die Taxen nachzubezahlen und eine Geldbusse
-
+Art. 4 [Fassung vom 17. 9. 1992]
+Wer Hundetaxen hinterzieht, hat die Taxen nachzubezahlen und eine Busse [Fassung vom 14. 12. 2004]
 im doppelten Betrage der hinterzogenen Taxen zu entrichten. Falls die Busse nicht bezahlt wird, so ist
 nach den Vorschriften des Strafprozesses zu verfahren, und überdies hat die Abschaffung des Hundes
 stattzufinden.
@@ -57,9 +55,15 @@ Im Namen des Grossen Rates
 Der Präsident: Jacot
 Der Staatsschreiber: Kistler
 Anhang
-Änderungen
+27.5.1904 G
+GS II/136, in Kraft am 1. 1. 1904
 
-29. 9. 1968 G über die Änderung von Beitrags- und Abgabevorschriften, GS 1968/204 (Art. 34), in Kraft
-am 1. 1. 1969
-6. 5. 1985 G GS 1985/179, in Kraft am 1. 1. 1986
-17. 9. 1992 D GS 1992/332, in Kraft am 15. 12. 1992
+Änderungen
+29.9.1968 G
+über die Änderung von Beitrags- und Abgabevorschriften, GS 1968/204 (Art. 34), in Kraft am 1. 1. 1969
+6.5.1985 G
+GS 1985/179, in Kraft am 1. 1. 1986
+17.9.1992 D
+GS 1992/332, in Kraft am 15. 12. 1992
+14.12.2004 G
+über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
