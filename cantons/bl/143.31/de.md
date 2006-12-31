@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "143.31"
 title: "Dienstordnung der Kantonsspitäler und der Kantonalen Psychiatrischen Dienste"
 lang: "de"
-version: "2002-04-01"
-source: "https://www.lexfind.ch/tolv/12746/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/12748/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3159"
 format: "pdf"
 ---
@@ -16,240 +16,277 @@ format: "pdf"
 Dienstordnung
 der Kantonsspitäler und der Kantonalen Psychiatrischen
 Dienste
-Vom 26. März 2002
-GS 34.0464
+Vom 12. Dezember 2006
+
+GS 35.1073
 
 Der Regierungsrat, gestützt auf § 8 des Verwaltungsorganisationsgesetzes vom
 6. Juni 1983 1 und § 6 des Dekretes zum Verwaltungsorganisationsgesetz vom 6.
-Juni 1982 2 beschliesst:
+Juni 1983 2 sowie gestützt auf § 5 des Personalgesetzes vom 25. September
+1997 3 und § 8 des Spitalgesetzes vom 24. Juni 1976 4 beschliesst:
 §1
-Unterstellung
-Das Kantonsspital Liestal, das Kantonsspital Bruderholz und das Kantonsspital
-Laufen (kurz: Kantonsspitäler) sowie die Kantonalen Psychiatrischen Dienste
-unterstehen der Vorsteherin oder dem Vorsteher der Volkswirtschafts- und
-Sanitätsdirektion (kurz:Direktion).
-§2
-Aufgaben
-1
-Die Aufgaben der Kantonsspitäler und der Kantonalen Psychiatrischen Dienste
-ergeben sich aus der Gliederung in Kliniken, Abteilungen, Institute und Zentrale
-Dienste für den Kanton gemäss dem Spitaldekret vom 18. Oktober 1976 3 .
-2
-Die Fachgebiete der einzelnen Kantosspitäler und der Kantonalen Psychiatrischen Dienste werden vom Regierungsrat im Rahmen der Leistungsaufträge
-zugewiesen.
-§3
 
 Führung der Kantonsspitäler und der Kantonalen
 Psychiatrischen Dienste
 1
-Die Spitäler und die Kantonalen Psychiatrischen Dienste werden von einer
-Verwalterin oder einem Verwalter (Dienststellenleiter/in) geleitet. Diese sind für
-die Führung des Betriebes im Rahmen des Leistungsauftrages verantwortlich.
-Die Verwalterin oder der Verwalter berät die Direktion in den zugewiesenen
-Fachbereichen.
+Die Kantonsspitäler und die Kantonalen Psychiatrischen Dienste werden von
+einer Dienststellenleiterin oder einem Dienststellenleiter geführt. Diese sind für
+die Führung ihres Betriebes im Rahmen des Leistungsauftrages verantwortlich.
 2
-Die Verwalterin oder der Verwalter ernennt eine Stellvertreterin oder einen
-Stellvertreter. Die Ernennung der Stellvertreterin oder des Stellvertreters bedarf
-der Zustimmung der Direktion. Die Stellvertretung übernimmt bei Abwesenheit
+Die Funktion der Dienststellenleiterinnen oder Dienststellenleiter der Kantonsspitäler und der Kantonalen Psychiatrischen Dienste wird mit "Direktorin" oder
+"Direktor" bezeichnet.
+3
+Die Dienststellenleiterin oder der Dienststellenleiter ernennt eine Stellvertreterin
+oder einen Stellvertreter. Die Ernennung der Stellvertreterin oder des Stellvertreters bedarf der Zustimmung der Volkswirtschafts- und Sanitätsdirektion.
+4
+Die Stellvertretung übernimmt bei Abwesenheit der Dienststellenleiterin oder
+des Dienststellenleiters die Dienststellenleitung.
+§2
+Ärztliche Leiterinnen und Ärztliche Leiter
+1
+Die Volkswirtschafts- und Sanitätsdirektion ernennt für jedes Kantonsspital und
+für die Kantonalen Psychiatrischen Dienste auf Vorschlag der jeweiligen
+Chefärztinnen- und Chefärzte-Konferenz eine Ärztliche Leiterin oder einen
+Ärztlichen Leiter.
+2
+Die Funktion als Ärztliche Leiterin oder Ärztlicher Leiter wird zusätzlich zu den
+übrigen Aufgaben und für die Dauer von in der Regel zwei Jahren übertragen.
 1
 2
 3
+4
 
 GS 28.436, SGS 140
 GS 28.448, SGS 140.1
-GS 26.200, SGS 930.1
+GS 32.1008, SGS 150
+GS 26.187, SGS 930
 
-69 - 1.9.2002
-
-143.31
+78 - 1.1.2007
 
 2
 
-der Verwalterin oder des Verwalters deren bzw. dessen Aufgaben.
-Die Direktion ernennt für jedes Kantonsspital und für die Kantonalen Psychiatrischen Dienste eine Ärztliche Leiterin oder einen Ärztlichen Leiter. Die Ernennung
-erfolgt auf Vorschlag der jeweiligen Chefärztinnen- und Chefärzte-Konferenz. Die
-Funktion als Ärztliche Leiterin oder Ärztlicher Leiter wird zusätzlich zu den übrigen Aufgaben und für die Dauer von in der Regel zwei Jahren übertragen.
-4
+143.31
+
+3
+
 Die Stellvertreterin oder der Stellvertreter der Ärztlichen Leiterin oder des
 Ärztlichen Leiters ist in der Regel die unmittelbare Vorgängerin oder der unmittelbare Vorgänger in dieser Funktion.
+4
+Die Ärztlichen Leiterinnen oder Ärztlichen Leiter beraten die Volkswirtschaftsund Sanitätsdirektion bei strategischen Fragestellungen im medizinischen Fachbereich.
 5
-Die Ärztliche Leiterin oder der Ärztliche Leiter ist verantwortlich für die klinikübergreifende Koordination der medizinischen Belange innerhalb des einzelnen
-Kantonsspitals oder der Kantonalen Psychiatrischen Dienste. Bei Geschäften, die
-pflegerische und/oder therapeutische Belange tangieren, beziehen sie die betroffenen Fachbereiche mit ein.
-6
-Die Verwalterin oder der Verwalter und die Ärztliche Leiterin oder der Ärztliche
-Leiter bilden zusammen die Spitalleitung.
-7
-In der Funktion der Spitalleitung sind die Verwalterin oder der Verwalter und die
-Ärztliche Leiterin oder der Ärztliche Leiter einander gleichgestellt.
+Aufträge werden von der Volkswirtschafts- und Sanitätsdirektion über die
+zuständige Dienststellenleiterin oder den zuständige Dienststellenleiter an die
+ärztliche Leitung erteilt.
+§3
+Zusammenarbeit in der Führung
+Die Dienststellenleiterin oder der Dienststellenleiter und die Ärztliche Leiterin
+oder der Ärztliche Leiter arbeiten partnerschaftlich zusammen und vertreten das
+jeweilige Kantonsspital oder die Kantonalen Psychiatrischen Dienste gemeinsam
+gegenüber der Öffentlichkeit.
+2
+Die Ärztliche Leiterin oder der Ärztliche Leiter berät und unterstützt die Dienststellenleiterin oder den Dienststellenleiter in medizinischen Belangen innerhalb
+des einzelnen Kantonsspitals oder der Kantonalen Psychiatrischen Dienste.
 
-3
+1
 
 §4
-Aufgaben der Spitalleitung
+Interne Organisation
 1
-Die Spitalleitung trägt die Verantwortung für die Erarbeitung und die Erfüllung
-des Leistungsauftrages des jeweiligen Kantonsspitals und der Kantonalen Psychiatrischen Dienste sowie für die Wirtschaftlichkeit der Aufgabenlösung.
+Die Dienststellenleiterin oder der Dienststellenleiter regelt die innerbetriebliche
+Verteilung der Aufgaben, Kompetenzen und Verantwortlichkeiten.
 2
-Die Spitalleitung unterbreitet der Direktion:
-a. Anträge an den Regierungsrat für die Erteilung, die Anpassung oder die
-Erneuerung des Leistungsauftrages;
-b. Kooperationsverträge mit anderen Leistungserbringern;
-c. Anträge über interne Kreditverschiebungen in der Investitionsrechnung
-zwischen den Kantonsspitälern, den Kantonalen Psychiatrischen Diensten
-oder den übrigen Dienststellen der Direktion1 ;
-d. Anträge für die Anstellung von Personen in Chefarzt-Stellvertreter-Funktion;
-e. Anträge für die Anstellung von Leitenden Ärztinnen oder Leitenden Ärzten;
-f. Anträge für die Nomination von Delegierten in Wahlvorbereitungskommissionen
+Das oberste Führungsgremium des jeweiligen Betriebes setzt sich aus der
+Dienststellenleiterin oder dem Dienststellenleiter und der Aerztlichen Leiterin
+oder dem Aerztlichen Leiter zusammen, wobei über weitere Mitglieder die Dienststellenleiterin oder der Dienststellenleiter entscheidet.
 3
-
-Die Spitalleitung vertritt das jeweilige Kantonsspital und die Kantonalen Psychiatrischen Dienste nach aussen.
+D ie in te rn e O rg a n is a tio n s s tru k tu r b e d a r f d e r G e n e h m i g u n g d e r
+Volkswirtschafts- und Sanitätsdirektion.
 §5
-
+Verfügungs- und Antragskompetenz
 1
-
-Verfügungs- und Antragskompetenz der Verwalterin oder des
-Verwalters
-
-§ 29 Absatz 2 des Finanzhaushaltgesetzes vom 18. Juni 1987, GS 29.492, SGS 310.
-
-143.31
-
-4
-
-Die Verwalterin oder der Verwalter verfügt im Rahmen der geltenden Rechtsordnung über die zur Führung der Spitäler und der Kantonalen Psychiatrischen
-Dienste notwendigen Kompetenzen in finanzieller, organisatorischer und personeller Hinsicht, soweit diese nicht der Spitalleitung, der Direktion oder dem
-Regierungsrat zugeordnet sind.
+Die Dienststellenleiterin oder der Dienststellenleiter verfügt im Rahmen der
+geltenden Rechtsordnung über die zur Führung der Spitäler und der Kantonalen
+Psychiatrischen Dienste notwendigen Kompetenzen in finanzieller, organisatorischer und personeller Hinsicht.
 2
-Die Verwalterin oder der Verwalter legt der Direktion zur Unterschrift vor:
+Die Dienststellenleiterin oder der Dienststellenleiter legt der Volkswirtschaftsund Sanitätsdirektion zur Unterschrift vor:
 a. Anträge an den Regierungsrat;
 b. Verfügungen und Entscheide, die nicht an die Kantonsspitäler oder an die
 Kantonalen Psychiatrischen Dienste delegiert sind;
+
+78 - 1.1.2007
+
+3
+
+143.31
+
 c. Korrespondenz mit grundsätzlichem, politischem oder öffentlichkeitswirksamem Inhalt;
-d. Entscheide über Auftragsvergaben für Dienstleistungen ab einem Auftragswert von 100'000 Fr. und für Auftragsvergaben im Baunebengewerbe und für
-Lieferungen ab einem Auftragswert von 50'000 Fr.1
-e. Arbeitsverträge von Mitarbeiterinnen und Mitarbeitern, soweit die Verwalterin
-der oder Verwalter nicht als Anstellungsbehörde bezeichnet und zur Vertragsunterzeichnung ermächtigt ist.
-
-3
-
-3
-1
-
+d. Entscheide über Auftragsvergaben für Dienstleistungen und für Lieferungen
+entsprechend den geltenden Limiten gemäss Verordnung zum Beschaffungsgesetz.
 §6
 Budgetverantwortung
-Die Verwalterin oder der Verwalter ist für die Erstellung, Beantragung und Einhaltung des Budgets sowie der Kredite verantwortlich. Sie oder er wird dabei von
-der Ärztlichen Leiterin oder dem Ärztlichen Leiter unterstützt.
+Die Dienststellenleiterin oder der Dienststellenleiter ist für die Einhaltung des
+Budgets und des Soll-Stellenplanes verantwortlich.
 §7
 Anstellungsbehörde
 1
-Die Verwalterin oder der Verwalter ist Anstellungsbehörde für:
-a. alle Mitarbeiterinnen und Mitarbeiter im nichtärztlichen Bereich,
-b. alle Mitarbeiterinnen und Mitarbeiter bis und mit der Funktion der Oberärztin
-oder des Oberarztes im ärztlichen Bereich.
+Die Dienststellenleiterin oder der Dienststellenleiter ist Anstellungsbehörde für
+alle Mitarbeiterinnen und Mitarbeiter.
 2
-
+Die Anstellung von Chefärztinnen und Chefärzten der universitären Kliniken
+setzt die Wahl als Ordinaria oder Ordinarius durch den Universitätsrat voraus. Es
+gilt das universitäre Verfahren.
+3
 Die Chefärztinnen und Chefärzte haben für die Anstellung von Assistenz-,
-Spital- und Oberärztinnen und -ärzten ein Vorschlagsrecht.
+Spital- und Oberärztinnen und -ärzten sowie Leitenden Ärztinnen und Leitenden
+Ärzten ein Vorschlagsrecht.
 §8
 
-Unterschriftenregelung in den Kantonsspitälern und den
-Kantonalen Psychiatrischen Diensten
+Vorbereitungskommission für die Besetzung von
+Chefarztstellen in nicht-universitären Kliniken der
+Kantonsspitäler sowie bei den Kantonalen Psychiatrischen
+Diensten
 1
-Die Verwalterin oder der Verwalter führt Einzelunterschrift in den ihr oder ihm
-zugewiesenen Zuständigkeitsbereichen.
+Die Volkswirtschafts- und Sanitätsdirektion gibt die vakanten Chefarztstellen zur
+Wiederbesetzung frei und verfügt die Einsetzung der Vorbereitungskommission.
 2
-Die Verwalterin oder der Verwalter zeichnet kollektiv zu zweiten mit der Ärztlichen Leiterin oder dem Ärztlichen Leiter in den der Spitalleitung zugewiesenen
-Bereichen.
+Die Vorbereitungskommission setzt sich zusammen aus
+a. der Dienstellenleiterin oder dem Dienststellenleiter (Vorsitz);
+b. der Ärztlichen Leiterin oder dem Ärztlichen Leiter sowie 1-3 weiteren Vertretungen des betroffenen Spitals oder der Kantonalen Psychiatrischen
+Dienste;
+c. 1-2 Vertretungen des Generalsekretariats der Volkswirtschafts- und Sanitätsdirektion;
+d. 1-2 Vertretungen der Chefärztinnen- und Chefärzte-Konferenzen der Schwesterspitäler;
+e. allfälligen weiteren Mitgliedern.
+3
 
-Die Verwalterin oder der Verwalter legt die Zeichnungsberechtigung für die
-übrigen Bereiche ihres Kantonsspitals und der Kantonalen Psychiatrischen
-Dienste fest.
+Die Dienststellenleiterin oder der Dienststellenleiter und die Ärztliche Leiterin
+oder der Ärztliche Leiter unterbereiten der Volkswirtschafts- und Sanitätsdirektion
+einen gemeinsamen Antrag über die Wahl der Kommissionsmitglieder.
+4
+Die Volkswirtschafts- und Sanitätsdirektion entscheidet jeweils über die Not78 - 1.1.2007
+
+4
+
+143.31
+
+wendigkeit eines Strukturberichtes und beauftragt die Vorbereitungskommission
+mit der Ausarbeitung.
+5
+Nach Freigabe der Stelle durch die Volkswirtschafts- und Sanitätsdirektion
+evaluiert die Kommission die eingegangenen Bewerbungen und stellt Antrag zur
+Anstellung durch die Dienststellenleiterin oder den Dienststellenleiter.
+6
+Die Kommission arbeitet nach dem Konsensprinzip. Bei Uneinigkeit entscheidet
+die Vorsteherin oder der Vorsteher der Volkswirtschafts- und Sanitätsdirektion
+nach Anhörung der Dienststellenleiterin oder des Dienststellenleiters und der
+Ärztlichen Leiterin oder des Ärztlichen Leiters.
 §9
+Unterschriftenregelung
+1
+Die Dienststellenleiterin oder der Dienststellenleiter führt Einzelunterschrift in
+den ihr oder ihm zugewiesenen Zuständigkeitsbereichen.
+2
+Die Dienststellenleiterin oder der Dienststellenleiter legt die Zeichnungsberechtigung für die übrigen Bereiche ihres oder seines Kantonsspitals und der Kantonalen Psychiatrischen Dienste fest.
+§ 10
 Chefärztinnen- und Chefärzte-Konferenzen
 1
 Die Chefärztinnen und Chefärzte eines Kantonsspitals bzw. der Kantonalen
-Psychiatrischen Dienste bilden zusammen mit der jeweiligen Verwalterin oder mit
-dem jeweiligen Verwalter die Chefärztinnen- und Chefärzte-Konferenz.
+Psychiatrischen Dienste bilden zusammen mit der jeweiligen Dienststellenleiterin
+oder dem jeweiligen Dienststellenleiter die Chefärztinnen- und Chefärzte-Konferenz.
 2
 Die Ärztliche Leiterin oder der Ärztliche Leiter leitet die Konferenz.
 3
-Über die Konferenz(en) wird Protokoll geführt. Die Direktionsvorsteherin oder
-der Direktionsvorsteher erhält eine Kopie des Protokolls.
+Die Chefärztinnen- und Chefärzte-Konferenzen beraten
+a. über Fragen der klinikübergreifenden Koordination der medizinischen Belange der Kantonsspitäler oder der Kantonalen Psychiatrischen Dienste;
+b. über Fragen der spitalübergreifenden Koordination der medizinischen Belange der Kantonsspitäler; die Ärztlichen Leiterinnen und Ärztlichen Leiter
+koordinieren den Austausch;
+c. die Volkswirtschafts- und Sanitätsdirektion bei spezifischen Fragestellungen;
+die Volkswirtschafts- und Sanitätsdirektion erteilt diese Aufträge über die
+zuständige Dienststellenleiterin oder den zuständige Dienststellenleiter.
 4
-Die Chefärztinnen- und Chefärzte-Konferenzen beraten über Fragen der klinikübergreifenden Koordination der medizinischen Belange der Kantonsspitäler oder
-der Kantonalen Psychiatrischen Dienste.
-5
-Die Spitalleitungen können ihrer Chefärztinnen- und Chefärzte-Konferenz
-Aufträge erteilen.
-6
-Die Chefärztinnen- und Chefärzte-Konferenzen beraten die Direktion bei spezifischen Fragestellungen. Aufträge werden von der Direktion über die zuständige
-Spitalleitung erteilt.
-§ 10
-Interne Organisation
-Die Verwalterin oder der Verwalter regelt die innerbetriebliche Verteilung der
-Aufgaben, Kompetenzen und Verantwortlichkeiten selbst.
-2
-Die interne Organisationsstruktur ist der Direktion vor der Inkraftsetzung zur
-Genehmigung zu unterbreiten.
-1
 
+Über die Sitzungen wird Protokoll geführt. Die Volkswirtschafts- und Sanitätsdirektion erhält eine Kopie des Protokolls.
 § 11
-
-Koordinations-Konferenz der Kantonsspitäler und der
-Kantonalen Psychiatrischen Dienste
-1
-Die Koordinations-Konferenz ist im Rahmen der Rechtserlasse und Fachweisungen für die Koordination und Einheitlichkeit der Aufgabenlösung in den
-Kantonsspitälern und den Kantonalen Psychiatrischen Diensten verantwortlich.
-Sie setzt sich aus den Verwalterinnen und Verwaltern zusammen.
+Koordinationskonferenz
+Die Koordinationskonferenz setzt sich aus den Dienststellenleiterinnen oder
+Dienststellenleitern der Kantonsspitäler und der Kantonalen Psychiatrischen
+Dienste zusammen.
 2
+Die Koordinationskonferenz
+
+1
+
+78 - 1.1.2007
+
+5
+
+143.31
+
+a. ist im Rahmen der Rechtserlasse und Fachweisungen für die Koordination
+und Einheitlichkeit der Aufgabenlösung in den Kantonsspitälern und den
+Kantonalen Psychiatrischen Diensten verantwortlich;
+b. vertritt die Kantonsspitäler und die Kantonalen Psychiatrischen Dienste in der
+Organisation der Arbeitswelt (OdA);
+c. ist für die Bedarfsplanung und die Bereitstellung von genügend Ausbildungsplätzen verantwortlich, um die Deckung des zukünftigen Bedarfs der Kantonsspitäler und der Kantonalen Psychiatrischen Dienste im Bereich der
+Gesundheitsberufe sicherzustellen;
+d. sorgt für die Einhaltung der 50-Stunden-Wochenarbeitszeit im Bereich der
+Assistenz- und Oberärzteschaft durch die Ausarbeitung von gemeinsamen
+Dienstvorschriften.
+
+143.31
+
+6
+
+§ 13
+Änderung bisherigen Rechts
+Die Verordnung vom 19. Dezember 2000 1 zum Personalgesetz (Personalverordnung) wird wie folgt geändert: ...2
+§ 14
+Aufhebung bisherigen Rechts
+Die Dienstordnung der Kantonsspitäler und der Kantonalen Psychiatrischen
+Dienste vom 26. März 2002 3 wird aufgehoben.
+§ 15
+Inkrafttreten
+Diese Dienstordnung tritt am 1. Januar 2007 in Kraft.
+
+2
+
 Der Konferenz sind ständige Fachgruppen angegliedert, insbesondere für die
 Bereiche:
-a. Personalwesen
-b. Betriebswirtschaft
-c. Informatik
+a. Personalwesen;
+b. Tarifwesen und Betriebswirtschaft;
+c. Informatik.
 3
 
-Die Konferenz kann weitere ständige oder ad-hoc Fachgruppen bilden.
-Die Konferenz konstituiert sie sich selbst. Die Funktion als Präsidentin oder
-Präsident wird zusätzlich zu den übrigen Aufgaben und für die Dauer von in der
-4
-
-1
-
-§ 27 in Verbindung mit § 7 der Verordnung zum Beschaffungsgesetz vom 25. Januar 2000, GS 33.1090, SGS 420.11 sowie
-der Verfügung Nr. 151 vom 6. Juni 2000 der Volkswirtschafts- und Sanitätsdirektion.
-
-69 - 1.9.2002
-
-143.31
-
-5
-
-143.31
-
+Die Konferenz konstituiert sich selbst. Die Funktion als Präsidentin oder Präsident wird zusätzlich zu den übrigen Aufgaben und für die Dauer von in der
 Regel zwei Jahren ausgeführt.
-Die Direktion hat in der Konferenz einen Sitz. Ebenso kann sie in den Fachgruppen Einsitz nehmen. Die Direktion bestimmt ihre Vertretung.
-6
-Über die Konferenz wird ein Protokoll geführt. Die Direktionsvorsteherin oder
-der Direktionsvorsteher erhält eine Kopie des Protokolles.
-
+4
+Die Volkswirtschafts- und Sanitätsdirektion hat in der Konferenz einen Sitz.
+Ebenso kann sie in den Fachgruppen Einsitz nehmen.
 5
-
+Die Volkswirtschafts- und Sanitätsdirektion bestimmt ihre Vertretung. Die
+Vertretung hat beratende Funktion.
+6
+Über die Sitzungen wird Protokoll geführt. Die Volkswirtschafts- und Sanitätsdirektion erhält eine Kopie des Protokolls.
 § 12
-Spitalkonferenz
-1
-Die Direktion beruft die Verwalterinnen oder die Verwalter der Kantonsspitäler
-und der Kantonalen Psychiatrischen Dienste oder die Spitalleitungen regelmässig
-zur Behandlung gemeinsamer Fragen zu einer Spitalkonferenz ein.
+Spitalkonferenz / Quartalskonferenz
+Zur Koordination der Aufgaben und zum Informationsaustausch finden unter der
+Leitung der Vorsteherin oder des Vorstehers der Volkswirtschafts- und Sanitätsdirektion Spitalkonferenzen resp. Quartalskonferenzen statt.
 2
-Die Spitalkonferenz dient der Entwicklung von Strategien, der Koordination und
-Durchsetzung der Einheitlichkeit und Wirtschaftlichkeit der Aufgabenlösung,
-insbesondere in den Bereichen Personalwesen, Betriebswirtschaft und Informatik, dem Austausch von wichtigen Informationen aus den Kantonsspitälern und
-den Kantonalen Psychiatrischen Diensten und aus übergeordneten Bereichen,
-der Meinungsbildung und der Abstimmung einer einheitlichen Haltung der Direktion gegen aussen.
-§ 13
-Inkrafttreten
-Diese Dienstordnung tritt am 1. April 2002 in Kraft.
+An den Spitalkonferenzen nehmen als ständige Mitglieder die Dienststellenleiterinnen oder Dienststellenleiter der Kantonsspitäler und der Kantonalen Psychiatrischen Dienste, die Generalsekretärin oder der Generalsekretär sowie die
+Gesundheitsplanerin oder der Gesundheitsplaner der Volkswirtschafts- und
+Sanitätsdirektion teil.
+3
+An den Quartalskonferenzen nehmen die ständigen Mitglieder der Spitalkonferenzen und die Ärztlichen Leiterinnen oder Ärztlichen Leiter der Kantonsspitäler
+und der Kantonalen Psychiatrischen Dienste teil.
+1
 
-69 - 1.9.2002
+1
+2
+3
+
+78 - 1.1.2007
+
+GS 33.1471, SGS 150.11
+GS 35.1078
+GS 34.464, SGS 143.31
+
+78 - 1.1.2007
