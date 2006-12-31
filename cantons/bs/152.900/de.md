@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.900"
 title: "Gesetz betreffend die Beauftragte/den Beauftragten für das Beschwerdewesen (Ombudsman) des Kantons Basel-Stadt"
 lang: "de"
-version: "2003-06-29"
-source: "https://www.lexfind.ch/tolv/180684/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/180687/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32087"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Dienstverhältnis des vom Grossen Rat am 10. November 1999 auf die Amtsperiode v
 ist das bisherige Recht massgebend.
 
 1
-1. 10. 2003 65
+1. 1. 2007 75
 
 152.900
 
@@ -141,7 +141,7 @@ dem Beschwerdeführer und, nach ihrem/seinem Ermessen, auch
 weiteren Beteiligten und interessierten Behörden zu.
 
 3
-1. 10. 2003 65
+1. 1. 2007 75
 
 152.900
 
@@ -160,8 +160,9 @@ Alle Mitglieder von Behörden und Mitarbeiter von Stellen, die dem
 Wirkungsbereich der Beauftragten/des Beauftragten für das Beschwerdewesen (Ombudsman) unterstehen, sind dieser/diesem gegenüber von ihrer Schweigepflicht entbunden.
 3
 Zur Verweigerung der Auskunft und der Akteneinsicht sind berechtigt:
-a) wer sich selbst oder einen Angehörigen der Strafverfolgung aussetzen würde. Als Angehöriger gilt der Ehegatte und der geschiedene Ehegatte, die Verwandten und Verschwägerten in auf- und
-absteigender Linie, die Geschwister, Schwäger und Schwägerinnen, die Stiefeltern, Stiefkinder und Stiefgeschwister, die Adoptiveltern und Adoptivkinder sowie die Pflegeeltern und Pflegekinder;
+a) wer sich selbst oder einen Angehörigen der Strafverfolgung aussetzen würde. Als Angehöriger gilt der Ehegatte und der geschiedene Ehegatte, der und die Verlobte, der eingetragene Partner und
+die eingetragene Partnerin, auch wenn die eingetragene Partnerschaft aufgelöst ist, die durch faktische Lebensgemeinschaft verbundene Person, die Verwandten und Verschwägerten in auf- und
+absteigender Linie, die Geschwister, Schwäger und Schwägerinnen, die Stiefeltern, Stiefkinder und Stiefgeschwister, die Adoptiveltern und Adoptivkinder sowie die Pflegeeltern und Pflegekinder;2a)
 b) Geistliche, Advokaten, Notare, nach Obligationenrecht zur Verschwiegenheit verpflichtete Revisoren, Ärzte, Zahnärzte, Apotheker, Hebammen, soweit ihnen Fragen gestellt werden, durch deren
 Beantwortung sie ein ihnen bei der Ausübung ihres Berufes anvertrautes oder zur Kenntnis gelangtes Geheimnis verletzen würden;
 ihre Hilfskräfte sowie Dritte, die sie zur Ausübung ihres Berufs
@@ -174,7 +175,12 @@ Pflicht gemacht worden ist. Der Regierungsrat kann die Verweigerung der Auskunft
 und solange die Sicherheit und das Wohl des Gemeinwesens es
 dringend verlangt.
 
+2a)
+
 4
+
+§ 10 Abs. 3 lit. a in der Fassung von Abschn. II., 4., des GRB vom 18. 10. 2006
+(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01).
 
 Ombudsman: G
 
@@ -202,4 +208,4 @@ Referendum und wird mit Eintritt der Rechtskraft sofort wirksam.4)
 Wirksam seit 29. 9. 1986.
 
 5
-1. 10. 2003 65
+1. 1. 2007 75
