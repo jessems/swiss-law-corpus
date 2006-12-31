@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/58"
 title: "Ordonnance du 18 décembre 2002 concernant le fonds de secours du personnel de la Confédération (OFSPers)"
 short: "OFSPers"
 lang: "fr"
-version: "2003-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/58/20031101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-58-20031101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/58/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-58-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ du personnel de la Confédération
 172.222.023
 
 (OFSPers)
-du 18 décembre 2002 (Etat le 14 octobre 2003)
+du 18 décembre 2002 (Etat le 27 septembre 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 4, al. 5, de la loi fédérale du 23 juin 2000 régissant la Caisse fédérale
@@ -73,7 +73,6 @@ RS 172.010.1
 1
 
 172.222.023
-
 b.
 
 Personnel fédéral
@@ -82,8 +81,8 @@ services du Parlement au sens de l’art. 8novies de la loi fédérale du 23 mar
 1962 sur les rapports entre les conseils5;
 
 c.6 Tribunal pénal fédéral au sens de la loi fédérale du 4 octobre 2002 sur le
-Tribunal pénal fédéral7 et commissions fédérales de recours et d’arbitrage au
-sens des art. 71a à 71c de la loi fédérale du 20 décembre 1968 sur la procédure administrative8;
+Tribunal pénal fédéral7 et Tribunal administratif fédéral au sens de la loi
+fédérale du 17 juin 2005 sur le Tribunal administratif fédéral8;
 d.
 
 Tribunal fédéral au sens de la loi fédérale d’organisation judiciaire du
@@ -104,6 +103,7 @@ Conditions préalables et prestations
 bénéficiaires ne peuvent pas recevoir de prestations légales ou contractuelles ou si
 ces prestations ne sont pas suffisantes.
 2 Les prestations ne sont fournies qu’aux bénéficiaires qui sont disposés à coopérer,
+
 et uniquement après consultation d’un conseil professionnel.
 3 Les prestations se composent:
 
@@ -128,7 +128,6 @@ la Confédération, prêts hypothécaires exceptés.
 5
 
 6
-
 7
 8
 9
@@ -142,11 +141,10 @@ art. 16 ch. 3, 1989 257 260, 1990 1530 1642, 1991 857 appendice ch. 1, 1992 641 
 2022 annexe ch. 4, 1998 646 1418 2847 annexe ch. 8, 1999 468, 2000 273 2093,
 2001 114 ch. I 1, 2002 3371 annexe ch. 1, 2003 2119. RO 2003 3543 annexe ch. I 3].
 Voir actuellement la loi du 13 déc. 2002 sur le Parlement (RS 171.10).
-Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 26 sept. 2003 relative aux conditions
-de travail du personnel du Tribunal pénal fédéral, en vigueur depuis le 1er nov. 2003
-(RS 172.220.117).
+Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 7 sept. 2005, en vigueur depuis le
+1er janv. 2007 (RO 2005 4595).
 RS 173.71
-RS 172.021
+RS 173.32
 RS 173.110
 
 172.222.023
@@ -278,8 +276,6 @@ Tâches et compétences du conseil de gestion du fonds
 Le conseil de gestion du fonds:
 a.
 
-4
-
 définit dans un règlement (règlement des prestations) les critères ainsi que la
 procédure d’évaluation et de décision relative aux demandes de prestations;
 il soumet ce règlement à l’OFPER pour approbation;
@@ -331,10 +327,6 @@ l.
 
 propose à l’OFPER l’inscription au budget du crédit visé à l’art. 6, al. 2.
 
-172.222.023
-
-Fonds de secours
-
 Art. 11
 
 Composition et constitution du conseil de gestion du fonds
@@ -342,12 +334,19 @@ Composition et constitution du conseil de gestion du fonds
 1 Le conseil de gestion du fonds se compose de huit membres, dont quatre sont des
 
 représentants de l’employeur et quatre des représentants des employés. Les régions
+4
+
+172.222.023
+
+Fonds de secours
+
 linguistiques et les sexes doivent être représentés de manière équitable. Le chef du
 secrétariat est d’office membre du conseil de gestion du fonds avec voix consultative.
-2 Le conseil de gestion du fonds se constitue lui-même. Il désigne parmi ses membres le président et le vice-président (présidence). La présidence doit se composer
+2 Le conseil de gestion du fonds se constitue lui-même. Il désigne parmi ses mem-
+
+bres le président et le vice-président (présidence). La présidence doit se composer
 d’un représentant de l’employeur et d’un représentant des employés. L’un et l’autre
 exercent à tour de rôle pour deux ans la fonction de président.
-
 Art. 12
 
 Elections
@@ -370,9 +369,10 @@ Réunion, quorum
 
 de l’employeur et trois représentants des employés sont présents. Les décisions sont
 prises à la majorité simple. En cas d’égalité des voix, la voix du président est prépondérante.
-3 Les décisions peuvent également être prises par voie de circulaire. Elles sont adoptées si les trois quarts des membres approuvent la proposition. De telles décisions
-doivent être consignées dans le procès-verbal de la réunion suivante.
+3 Les décisions peuvent également être prises par voie de circulaire. Elles sont adop-
 
+tées si les trois quarts des membres approuvent la proposition. De telles décisions
+doivent être consignées dans le procès-verbal de la réunion suivante.
 Art. 14
 
 Secrétariat
@@ -395,14 +395,7 @@ assure le secrétariat du conseil de gestion du fonds.
 2 Le secrétariat du fonds de gestion est assuré par le service de consultation sociale
 
 pour le personnel rattaché à l’OFPER.
-
-5
-
-172.222.023
-
 Art. 15
-
-Personnel fédéral
 
 Procédure de recours
 
@@ -410,6 +403,12 @@ Procédure de recours
 
 secrétariat au sens de l’art. 14, al. 1, let. a.
 2 Le règlement des prestations règle la procédure de recours.
+
+5
+
+172.222.023
+
+Personnel fédéral
 
 Section 5
 
@@ -460,24 +459,12 @@ Dispositions transitoires
 
 secours de la Caisse fédérale d’assurance est transféré au fonds de secours.
 2 Les prêts hypothécaires accordés par la Caisse de secours aux œuvres d’entraide du
+
 personnel fédéral sont transférés au fonds de secours. Les prêts hypothécaires existants ne peuvent pas être augmentés.
-
-6
-
-172.222.023
-
-Fonds de secours
-
 Art. 20
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juin 2003.
 
-7
-
-172.222.023
-
-8
-
-Personnel fédéral
+6
