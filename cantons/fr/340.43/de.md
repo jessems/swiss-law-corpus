@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.43"
 title: "Beschluss über die rechtliche Stellung der Besucher von Gefangenen"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/22458/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/22460/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5121"
 format: "pdf"
 ---
@@ -50,9 +50,10 @@ Besucher von Gefangenen – B
 
 Dauer eines Jahres ausgestellt. Sie kann erstmals um ein Jahr, danach
 jeweils um zwei Jahre verlängert werden.
+
 Art. 3
-Die Gesuche werden der Direktion der Anstalten von Bellechasse und
-derjenigen des Zentralgefängnisses zur Stellungnahme vorgelegt.
+Die Gesuche werden der Direktion der Anstalten von Bellechasse und dem
+Vorsteher des Amtes für Gefängnisse zur Stellungnahme vorgelegt.
 Art. 4
 1 Der Besucher erhält eine obligatorische Grundausbildung und ist
 verpflichtet, die vom Amt für Bewährungshilfe bestimmten Kurse und
@@ -71,7 +72,6 @@ und sorgt für angemessene Beziehungen zwischen den Besuchern und dem
 Anstaltspersonal.
 Art. 6
 1 Der Tag, die Stunde und die Bedingungen für den Besuch werden in
-
 Übereinstimmung mit den Haftanstalten festgelegt; bei Untersuchungshaft
 ist die Bewilligung des Untersuchungsrichters vorbehalten.
 2 Grundsätzlich kann der Besuch ausserhalb der ordentlichen Besuchstage
