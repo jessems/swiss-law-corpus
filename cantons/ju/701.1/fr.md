@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "701.1"
 title: "Loi sur les constructions et l'aménagement du territoire"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/49886/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49888/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9424"
 format: "pdf"
 ---
@@ -69,7 +69,6 @@ inondations et autres dangers naturels.
 Demeure réservée, pour le propriétaire foncier, la possibilité d’établir
 que le danger qui menace le terrain à bâtir et la voie d’accès a été écarté
 par des mesures de sécurité.
-
 2. Equipement
 technique
 
@@ -96,6 +95,7 @@ l’entretien des routes4) (“Accès privés”).
 Le Gouvernement définit la notion d’équipement suffisant et fixe les
 conditions permettant de modérer la circulation sur certaines routes dans
 les quartiers d’habitation et commerciaux.
+
 3. Protection des
 sites
 
@@ -126,6 +126,7 @@ f) les vergers, pâturages maigres et terrains secs.
 
 La législation spéciale s’applique aux objets portés aux inventaires de
 la Confédération ou du Canton.
+
 4. Distances
 a) par rapport
 aux routes
@@ -220,6 +221,7 @@ L’accès, l’emplacement, les dimensions et l’aménagement des places
 de stationnement sont fixés en fonction des impératifs du trafic, de la
 protection de l’environnement bâti ainsi que de la sauvegarde du site et
 du paysage.
+
 4
 
 Dans leur règlement, les communes peuvent notamment :
@@ -319,6 +321,7 @@ communale compétente pour délivrer le permis procède immédiatement
 à l'examen sommaire du dossier. Elle retourne au requérant les requêtes
 incomplètes ou contraires aux prescriptions en l'invitant à y apporter les
 compléments et corrections nécessaires.
+
 3
 
 Lorsque la Section des permis de construire est compétente et que le
@@ -326,12 +329,14 @@ dossier est complet, elle en transmet, dans les 10 jours, un exemplaire à
 l'autorité communale afin qu'elle procède à la publication de la demande
 (art. 19 LCAT). La publication a lieu sans délai, après que les profils
 éventuellement exigés auront été posés.
+
 4
 
 Lorsqu'elle n'est pas compétente pour délivrer le permis, l'autorité
 communale transmet le dossier à la Section des permis de construire
 dans les 10 jours qui suivent l'échéance du délai d'opposition, avec son
 rapport et ses propositions.
+
 3. Publication;
 opposition
 
@@ -359,7 +364,6 @@ confiés.
 
 L’opposition, écrite et motivée, sera déposée auprès de l’autorité
 communale compétente.
-
 4. Droit
 applicable
 a) Règles
@@ -417,7 +421,6 @@ demande de permis sera prise en vertu du droit en vigueur.
 Le Département peut former opposition en vue de sauvegarder les
 intérêts importants de l’aménagement cantonal; l’alinéa 2 est applicable
 par analogie.
-
 5.6) Coordination
 
 Art. 21a7)25) 1 Une fois le dossier complet et sans attendre la publication,
@@ -435,6 +438,7 @@ Si les autorités concernées émettent des avis contradictoires ou si
 l'autorité compétente pour l'octroi du permis de construire est elle-même
 en désaccord avec les avis exprimés, cette dernière provoque un
 réexamen des autorisations et des préavis en cause.
+
 6. Décision;
 opposition3)
 
@@ -454,7 +458,6 @@ statuer sur des oppositions.26)
 
 Seule cette décision peut faire l’objet d’une opposition conformément
 aux articles 94 et suivants du Code de procédure administrative8).
-
 3
 
 La voie de l’opposition n’est cependant ouverte que lorsque le projet n’a
@@ -501,7 +504,6 @@ b) si le requérant a obtenu le permis en induisant l’autorité en erreur.
 La décision portant révocation est applicable immédiatement; elle peut
 être attaquée au même titre que les décisions concernant le permis (art.
 22, al. 2, et 23, al. 2).
-
 9. Dérogations
 a) Principe
 
@@ -514,6 +516,7 @@ Les dérogations ne doivent pas non plus léser des intérêts importants
 de voisins, à moins que cette atteinte ne puisse être pleinement
 compensée par un dédommagement (compensation des charges selon
 les art. 32 et 33).
+
 3
 
 La demande de dérogation doit être jointe à la demande de permis; il
@@ -561,6 +564,7 @@ conditions ou à des charges.
 A l’expiration du délai ou en cas de révocation, le propriétaire enlèvera,
 dans un délai approprié, la construction ou l’installation autorisée; il n’a
 droit à aucune indemnité.
+
 3
 
 L’autorité qui accorde la dérogation peut faire mentionner au registre
@@ -604,7 +608,6 @@ résulter :
 a) des plans d'aménagement local ou
 b) d'une décision prise en vertu de la législation sur la conservation des
 monuments historiques.
-
 d) Compétence
 
 Art. 29c26) 1 Le Département est compétent pour décider si les projets
@@ -633,7 +636,6 @@ d’un plan spécial (art. 60).
 
 Celui qui se propose de réaliser une telle construction ou installation
 peut exiger la procédure du plan spécial.
-
 b) Définition
 
 1
@@ -692,7 +694,6 @@ droit de superficie, le titulaire de ce droit.
 
 Pour la prétention à la compensation des charges, il existe une
 hypothèque légale qui prend rang après les gages immobiliers inscrits.
-
 b) Procédure
 
 Art. 33 1 L’avantage particulier au sens de l’article 32 sera signalé lors
@@ -741,7 +742,6 @@ l’article 35.
 
 Le Gouvernement exerce la haute surveillance sur la police des
 constructions.
-
 4
 
 En cas de nécessité, les organes de la police cantonale et de la police
@@ -774,6 +774,7 @@ autre manière contraires aux dispositions légales.
 
 Sont réservées les attributions de la police locale conformément au
 décret sur la police locale10).
+
 3. Rétablissement de l’état
 conforme à la loi
 
@@ -806,6 +807,7 @@ A l’expiration d’un délai de cinq ans à compter de la date de
 I’achèvement des travaux illicites, le rétablissement de l’état conforme à
 la loi ne peut être exigé que s’il est dicté par des intérêts publics
 impérieux.
+
 4. Recours
 
 Art. 37 1 Les décisions prises en vertu des articles 35 et 36 peuvent être
@@ -815,11 +817,11 @@ administratif.
 
 La Section des permis de construire sera entendue en cours de
 procédure.20)
+
 3
 
 Si le recours est rejeté, l’arrêt impartira un nouveau délai pour
 l’exécution des mesures qui avaient été ordonnées.
-
 5. Exécution par
 substitution
 
@@ -854,7 +856,7 @@ Les frais sont à la charge de la commune sous réserve de ses droits
 récursoires à l’égard des assujettis, conformément à l’article 38.
 7. Peines
 
-Art. 40 1 Est passible d’une amende de 40’000 francs11) au maximum :
+Art. 40 1 Est passible d’une amende de 40 000 francs11) au maximum :
 a) quiconque, en qualité de responsable, exécute ou fait exécuter un
 projet de construction sans permis, en violation des dispositions d’un
 permis ou des conditions et réserves dont il est assorti;
@@ -862,9 +864,9 @@ b) quiconque n’observe pas les ordres exécutoires de la police des
 constructions.
 2
 
-Dans les cas graves, ou de récidive, une amende de 70 000 francs11)
-au maximum, assortie éventuellement d’une peine d’arrêts, peut être
-prononcée.
+Dans les cas graves, une amende de 70 000 francs au plus peut être
+prononcée.29)
+
 3
 
 Si l’infraction a été commise dans la gestion d’une personne morale,
@@ -923,6 +925,7 @@ d’approvisionnement.
 Les mesures prises au titre de l’aménagement du territoire ne
 restreindront l’autonomie communale, la liberté individuelle et les intérêts
 privés que dans la mesure où l’intérêt général le commande.
+
 3. Information et
 participation
 
@@ -965,7 +968,6 @@ Le Gouvernement exerce la haute surveillance sur l’aménagement du
 territoire.
 CHAPITRE II : Tâches des communes
 SECTION 1 : Principe
-
 1. Obligation
 d’aménager le
 territoire
@@ -1009,6 +1011,7 @@ de ville) la compétence d’adopter ou de modifier un plan spécial lorsque
 celui-ci est conforme au plan de zones en ce qui concerne le genre et le
 degré d’affectation ou qu’il ne s’en écarte que de manière peu
 importante.3)
+
 4
 
 Le conseil communal est compétent pour adopter ou modifier un plan
@@ -1061,12 +1064,10 @@ situation existante et des exigences légales.
 Les plans directeurs fixent dans les grandes lignes les objectifs à
 atteindre, compte tenu du développement souhaité et de l’évolution des
 besoins.
-
 3
 
 Les plans directeurs lient les autorités exécutives communales et
 cantonales.
-
 2. Règlement de
 construction
 
@@ -1181,12 +1182,14 @@ Une zone de fermes peut être supprimée avant l’expiration du délai de
 quinze ans en fonction d’exigences impératives liées à l’aménagement
 local, ou si les moyens d’existence de l’entreprise agricole ne sont plus
 assurés.
+
 4
 
 En cas de suppression, l’obligation de payer des redevances pour
 I’équipement technique mis en place, et dont tire profit la nouvelle zone,
 reste due; le montant des redevances est déterminé en fonction de la
 nouvelle affectation.
+
 b) Zone d’utilité
 publique
 
@@ -1280,6 +1283,7 @@ l'agriculture.
 Des constructions et installations y sont autorisées si elles sont
 conformes à l'affectation de la zone agricole. Demeurent réservées les
 dispositions contraires de la législation fédérale et les articles 29a et 29b.
+
 3
 
 L'emplacement des constructions et installations doit être choisi en
@@ -1338,6 +1342,7 @@ les entoure.
 Les communes édictent les restrictions exigées par les mesures de
 protection; elles peuvent imposer des mesures de remplacement ou de
 compensation.
+
 8.28) Zones
 sensibles aux
 phénomènes
@@ -1351,8 +1356,8 @@ mentionnent dans leur plan de zones.
 Dans les zones sensibles aux phénomènes naturels, l’affectation à la
 construction et l’aménagement d’infrastructures sont soumis à des
 mesures adéquates dictées par la nature des risques.
-
 SECTION 3 : Plan spécial
+
 1. Définition,
 portée
 
@@ -1440,7 +1445,6 @@ Hormis les travaux d’entretien, les transformations d’un immeuble ou
 d’une partie d’immeuble en saillie au-delà de l’alignement ne pourront
 être autorisées qu’à titre exceptionnel (art. 25); demeure réservé
 l’alinéa 4 ci après.
-
 4
 
 Des prescriptions spéciales seront édictées pour déterminer si et dans
@@ -1452,6 +1456,7 @@ loi sur la construction et l’entretien des routes relatives à l’utilisation
 zones d’interdiction de bâtir et, en ce qui concerne la relation avec le
 terrain voisin, les dispositions de la loi d’introduction du Code civil
 suisse13).
+
 c) Alignements
 spéciaux
 
@@ -1483,7 +1488,6 @@ modification peut se faire à l’intérieur des limites sans modifier le plan
 spécial; il est tenu compte, dans la plus grande mesure possible, des
 intérêts des riverains; demeure réservée la procédure prévue dans la loi
 sur I’expropriation14) concernant l’étendue de l’obligation de cession.
-
 5. Plan spécial
 obligatoire
 
@@ -1507,13 +1511,13 @@ d’un ou plusieurs des propriétaires fonciers.
 
 Avant l’élaboration du plan spécial, la commune entend les
 propriétaires intéressés.
+
 3
 
 Avant de soumettre le projet de plan à l’examen préalable (art. 70), la
 commune recueille les propositions ou déterminations des propriétaires
 du périmètre; elle peut également convoquer les propriétaires de terrains
 adjacents; un procès-verbal de la séance est adressé aux intéressés.
-
 4
 
 Durant l’examen préalable, les propriétaires fonciers et les propriétaires
@@ -1576,6 +1580,7 @@ et ouvre les négociations nécessaires.
 L’organe communal compétent ne peut être appelé à statuer sur des
 prescriptions communales tant que la procédure d’examen préalable
 n’est pas terminée.
+
 2. Dépôt public,
 opposition
 
@@ -1623,6 +1628,7 @@ plans et prescriptions ainsi que leur conformité à la loi et à l’intérêt 
 il peut, après avoir entendu le conseil communal et les propriétaires
 intéressés, modifier les prescriptions qui sont contraires à ces principes;
 il statue en outre sur les oppositions.
+
 3
 
 L’arrêté d’approbation peut, dans les 30 jours, faire l’objet d’un recours
@@ -1630,7 +1636,6 @@ devant la Cour administrative, qui dispose d’un libre pouvoir d’examen au
 sens de l’article 33, alinéa 3, lettre b, de la loi fédérale sur
 l’aménagement du territoire; ont qualité pour recourir les opposants et la
 commune.
-
 5. Entrée en
 vigueur et droit
 subsidiaire
@@ -1772,7 +1777,6 @@ Les études de base et les plans sectoriels tiennent compte des plans
 d’aménagement locaux, du programme de développement de la Région
 Jura, des conceptions et plans sectoriels de la Confédération ainsi que
 des plans directeurs des cantons voisins.
-
 3
 
 Les plans sectoriels sont approuvés par le Gouvernement.
@@ -1801,7 +1805,6 @@ concernant le projet de plan directeur.
 
 En cas de divergence entre une commune ou un service intéressé et le
 Département, le Gouvernement statue sur l’objet du litige.
-
 3
 
 Après son adoption par le Gouvernement, le plan directeur est soumis
@@ -1810,7 +1813,6 @@ en force du plan directeur pour les autorités cantonales et communales;
 seule l’approbation du Conseil fédéral lui confère force obligatoire pour
 les autorités de la Confédération et des cantons voisins (art. 11, al. 2,
 LAT).
-
 5. Réexamen
 
 Art. 83 1 Le plan directeur est réexaminé intégralement tous les dix ans.
@@ -1823,7 +1825,6 @@ la loi fédérale sur l’aménagement du territoire sont réalisées.
 
 Le Gouvernement procède aux modifications mineures; il en informe
 les autorités concernées.
-
 TITRE TROISIEME : Equipement, remembrement, expropriation et
 financement
 CHAPITRE PREMIER : Equipement technique de la zone à bâtir
@@ -1868,7 +1869,6 @@ pédestre.
 L’équipement de détail comprend les routes de desserte, les chemins
 piétons, les conduites et canalisations nécessaires à la viabilité des
 terrains à bâtir et au raccordement de ceux-ci à l’équipement de base.
-
 3. Desserte
 privée
 
@@ -1893,6 +1893,7 @@ mêmes charges et compétences que les communes.
 
 Les installations d'équipement doivent être réalisées conformément à
 un plan spécial.
+
 4
 
 Pour les dessertes privées, la procédure est celle du permis de
@@ -1912,14 +1913,12 @@ dans lesquels les zones à bâtir seront équipées.
 
 Le programme d'équipement est établi par le conseil communal et lie ce
 dernier.
-
 3
 
 Le conseil communal l'actualise lorsque des motifs objectifs le justifient,
 notamment en cas de modification des circonstances, pour tenir compte
 des besoins de la construction et lors de chaque adaptation du plan
 d'aménagement local.
-
 4ter. Aperçu de
 l'état de
 l'équipement
@@ -1949,7 +1948,6 @@ elle ou les autoriser à lui avancer les frais des équipements.25)
 
 Avant l'échéance des délais, la commune peut procéder de même à
 l'égard des propriétaires fonciers qui en font la demande.26)
-
 2
 
 La convention précise notamment :
@@ -1987,7 +1985,6 @@ dans les quinze ans qui suivent la mise en service de l’ouvrage.
 
 Sauf mention contraire dans la convention, les avances consenties par
 les propriétaires fonciers ne portent pas intérêt et ne sont pas indexées.
-
 5bis. Mesures
 du Canton
 
@@ -2066,6 +2063,7 @@ l’avantage retiré.
 
 Le mode de contribution est fixé par le décret concernant les
 contributions des propriétaires fonciers.
+
 b) Litiges
 
 Art. 93 Les litiges relatifs à l’équipement du terrain à bâtir sont vidés par
@@ -2172,13 +2170,12 @@ aux télécommunications;
 d) voie de communication et place, voie cyclable, chemin piéton et
 chemin de randonnée pédestre le long des cours d’eau;
 7)
-e)
 zone industrielle et artisanale.
+e)
 2
 
 La nécessité de maintenir et de construire des logements à loyers
 modérés peut également emporter expropriation.
-
 b) Expropriant
 
 Art. 101 1 Le droit d’expropriation appartient à la collectivité qui a décidé
@@ -2187,7 +2184,6 @@ les plans impliquant le droit d’expropriation.
 
 La collectivité peut déléguer son droit d’expropriation à ceux qui, de
 plein droit, sont autorisés à réaliser le projet.
-
 3. Expropriation
 matérielle
 a) Notion
@@ -2236,7 +2232,6 @@ d’exister, le propriétaire foncier est tenu à une restitution proportionnell
 
 La collectivité fera mentionner au registre foncier l’obligation de
 restituer.
-
 3
 
 Les litiges concernant l’étendue de l’obligation de restituer sont vidés
@@ -2252,6 +2247,7 @@ Art. 105 1 L’action en paiement d’une indemnité se prescrit par cinq ans
 
 Les règles du Code des obligations15) concernant l’interruption de la
 prescription sont applicables.
+
 5. Droit de
 préemption
 a) But, notion
@@ -2278,6 +2274,7 @@ foncier.
 
 Le propriétaire d’un bien-fonds grevé du droit de préemption dispose,
 dans les 30 jours, d’un droit de recours à la Cour administrative.
+
 3
 
 Sur communication de la décision définitive, le conservateur annote au
@@ -2337,12 +2334,12 @@ Le propriétaire foncier sera informé en temps utile; on évitera de porter
 inutilement atteinte aux lieux et, dans la mesure du possible, il sera tenu
 compte des demandes justifiées que présenteront les propriétaires
 fonciers quant à l’emplacement et au genre de ces dispositifs.
-
 3
 
 Les dégâts causés aux biens et aux cultures feront l’objet d’un
 dédommagement; de même, un droit à indemnité existe en cas d’entrave
 considérable et manifeste faite à l’utilisation ou à l’exploitation du bienfonds.
+
 b) Litiges
 
 Art. 110 Le juge administratif statue sur tous les litiges pouvant résulter
@@ -2378,7 +2375,6 @@ b) des prêts pour l’équipement technique des terrains à bâtir.
 Des subventions peuvent être allouées à des associations et
 organismes pour leurs prestations en matière de chemins de randonnée
 et de pistes cyclables.
-
 3
 
 La fixation des subventions relevant de l’alinéa 1 incombe au
@@ -2508,19 +2504,16 @@ actuellement en vigueur est assimilé à la zone agricole.
 Les terrains à bâtir délimités provisoirement selon l’ancien droit doivent
 avoir été déclarés zone à bâtir avant le 31 décembre 1987; faute de quoi,
 ils sont réputés zone agricole5)
-
 4
 
 Les procédures en cours sont terminées sous le régime de l’ancien
 droit.
-
 5
 
 Le conseil communal est compétent pour procéder aux adaptations
 rédactionnelles concernant :
 a) le remplacement de la terminologie;
 b) le remplacement des références légales.
-
 L’approbation par le Service de l’aménagement du territoire demeure
 réservée (art. 73).
 2. Permis de
@@ -2597,19 +2590,19 @@ Abrogée par le ch. I de la loi du 11 décembre 1992, en vigueur depuis le 1er m
 1993
 10)
 RSJU 192.244.1
+11)
+Nouvelle teneur selon la section 4 de la loi du 21 octobre 1992 instituant des
+mesures d’économie, en vigueur du 1er janvier 1993 au 31 décembre 1993, et selon
+le ch. 1 de la loi du 11 décembre 1992, en vigueur depuis le 1er mars 1993
 2)
 
 45
 
 701.1
-11)
 
-Nouvelle teneur selon la section 4 de la loi du 21 octobre 1992 instituant des
-mesures d’économie, en vigueur du 1er janvier 1993 au 31 décembre 1993, et selon
-le ch. 1 de la loi du 11 décembre 1992, en vigueur depuis le 1er mars 1993
 12)
+
 RSJU 921.11
-13)
 RSJU 211.1
 14)
 RSJU 711
@@ -2646,6 +2639,11 @@ Abrogé par le ch. l de la loi du 20 avril 2005, en vigueur depuis le 1er janvie
 28)
 Nouvelle numérotation selon le ch. l de la loi du 20 avril 2005, en vigueur depuis le
 1er janvier 2006
+29)
+Nouvelle teneur selon le ch. XVl de la loi du 22 novembre 2006 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier
+2007
+13)
 
 46
 
