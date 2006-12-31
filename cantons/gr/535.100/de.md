@@ -3,43 +3,51 @@ jurisdiction: "GR"
 number: "535.100"
 title: "Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen"
 lang: "de"
-version: "1998-10-27"
-source: "https://www.lexfind.ch/tolv/45022/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/263158/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8385"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-535.100 Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen
-Gestützt auf Art. 20 Abs. 1 des Bundesgesetzes vom 28. September 1956 über die Allgemeinverbindlicherklärung von
-Gesamtarbeitsverträgen 1
+Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen
+
+Vom 6. April 1981 (Stand 1. Januar 2007)
+
+Gestützt auf Art. 20 Abs. 1 des Bundesgesetzes vom 28. September 1956 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen[^1]
+
 Regierungsbeschluss vom 6. April 1981
-1.
 
-Für die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen und deren Aufhebung ist die Regierung
-zuständig.
+###### Art. 1
 
-2.
+<sup>1</sup> Für die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen und deren Aufhebung ist die Regierung zuständig.
 
-Mit der Durchführung des Verfahrens wird das Departement des Innern und der Volkswirtschaft beauftragt.
+###### Art. 2 \*
 
-3.
+<sup>1</sup> Mit der Durchführung des Verfahrens wird das Departement für Volkswirtschaft und Soziales beauftragt.
 
-2 Als Kontrollorgan wird das Amt für Industrie, Gewerbe und Arbeit eingesetzt.
+###### Art. 3 \*
 
-4.
+<sup>1</sup> Als Kontrollorgan wird das Amt für Arbeit eingesetzt.
 
-Dieser Regierungsbeschluss tritt sofort in Kraft und ersetzt die Vollziehungsverordnung zum Bundesbeschluss über
-die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen, von der Regierung erlassen am 12. April 1946 3
+###### Art. 4
 
-Endnoten
-1
+<sup>1</sup> Dieser Regierungsbeschluss tritt sofort in Kraft und ersetzt die Vollziehungsverordnung zum Bundesbeschluss über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen, von der Regierung erlassen am 12. April 1946[^2].
 
-SR 221.215.311
+Änderungstabelle - Nach Beschluss
 
-2
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 06.04.1981 | 06.04.1981 | Erlass | Erstfassung | - |
+| 27.10.1998 | 01.12.1998 | Art. 3 | totalrevidiert | - |
+| 24.10.2006 | 01.01.2007 | Art. 2 | totalrevidiert | 2006, 4297 |
 
-Fassung gemäß RB vom 27. Oktober 1998
+Änderungstabelle - Nach Artikel
 
-3
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 06.04.1981 | 06.04.1981 | Erstfassung | - |
+| Art. 2 | 24.10.2006 | 01.01.2007 | totalrevidiert | 2006, 4297 |
+| Art. 3 | 27.10.1998 | 01.12.1998 | totalrevidiert | - |
 
-aRB 1360
+[^1]: SR 221.215.311
+[^2]: aRB 1360
