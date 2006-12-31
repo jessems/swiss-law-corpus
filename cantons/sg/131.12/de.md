@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "131.12"
 title: "Kantonsratsbeschluss über die Entschädigung der Mitglieder und der Fraktionen des Kantonsrates"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/70278/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/70279/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13879"
 format: "pdf"
 ---
@@ -21,24 +21,20 @@ genommen und
 beschliesst:
 
 1.4
-1 Die Entschädigungen für Mitglieder des Kantonsrates nach Art. 150 des
+1 Die Entschädigungen für die Mitglieder des Kantonsrates nach Art. 150 des
 Kantonsratsreglementes5 werden wie folgt festgesetzt:
 Fr.
 
-a)6 Taggeld
+a) Taggeld
+b) erhöhtes Taggeld für zwei Sitzungen am gleichen Tag
+c) Entfernungszuschlag je Strassenkilometer
 
-200.--
+250.350.-.70
 
-b)7 erhöhtes Taggeld für zwei Sitzungen am gleichen Tag
-
-250.--
-
-c)
-
---.70
-
-Entfernungszuschlag je Strassenkilometer
-
+1bis.6
+1 Der Infrastrukturbeitrag für die Mitglieder des Kantonsrates nach
+Art. 150bis des Kantonsratsreglementes7 wird auf Fr. 1000.- je Jahr
+festgesetzt.
 2.8
 1 Die Fraktionsvergütungen nach Art. 159 des Kantonsratsreglementes 9
 werden wie folgt festgesetzt:
@@ -60,16 +56,17 @@ Mitglieder des Grossen Rates vom 3. April 198410 wird aufgehoben.
 werden ab 1. Mai 1991 angewendet.
 
 1 Geändert durch VI. Nachtrag zum GRR.
-2 nGS 26-32, nGS 28-24. In Vollzug ab 1. Januar1991 (Ziff. 2) / 1. Mai
-1991 (übrige Bestimmungen). Geändert durch Nachtrag vom 26. November
-1991, nGS 26-119; II. Nachtrag vom 15. Februar 1993, nGS 28-23;
-VI. Nachtrag zum GRR vom 25. September 2002, nGS 37-76 (sGS 131.11);
-III. Nachtrag vom 25. September 2002, nGS 37-77.
+2 nGS 26-32, nGS 28-24; nGS 37-78. In Vollzug ab 1. Januar 1991 (Ziff. 2)
+/ 1. Mai1991 (übrige Bestimmungen). Geändert durch Nachtrag vom
+26. November 1991, nGS 26-119; II. Nachtrag vom 15. Februar 1993, nGS
+28-23; VI. Nachtrag zum GRR vom 25. September 2002, nGS 37-76 (sGS
+131.11); III. Nachtrag vom 25. September 2002, nGS 37-77; IV. Nachtrag
+vom 23. Januar 2007, nGS 42-38.
 3 ABl 1990, 118.
-4 Geändert durch VI. Nachtrag zum GRR.
+4 Fassung gemäss IV. Nachtrag.
 5 sGS 131.11.
-6 Fassung gemäss II. Nachtrag.
-7 Fassung gemäss II. Nachtrag.
+6 Eingefügt durch IV. Nachtrag.
+7 sGS 131.11.
 8 Fassung gemäss III. Nachtrag, geändert durch VI. Nachtrag zum GRR.
 9 sGS 131.11.
 10 nGS 19-18 (sGS 131.12).
