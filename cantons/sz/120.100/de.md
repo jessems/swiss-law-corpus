@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "120.100"
 title: "Gesetz über die Wahlen und Abstimmungen"
 lang: "de"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/83392/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/83393/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16883"
 format: "pdf-layout"
 ---
@@ -228,9 +228,7 @@ Jede Gemeinde beschafft für jedes Stimmlokal eine solide, verschliessbare Urne,
 
 ###### § 26[^28] 2. Zeit der Wahlen und Abstimmungen – a) Sonntag
 
-# [^1] Die Haupturne wird sonntags zwischen 10 Uhr und 12 Uhr während mindes-
-
-tens einer Stunde zur Benützung durch die Stimmberechtigten im Stimmlokal aufgestellt.
+<sup>1</sup> Die Haupturne wird sonntags zwischen 10 Uhr und 12 Uhr während mindestens einer Stunde zur Benützung durch die Stimmberechtigten im Stimmlokal aufgestellt.
 
 <sup>2</sup> Für Filialurnen setzt der Gemeinderat die Abstimmungszeiten fest.
 
@@ -446,9 +444,7 @@ Die für kantonale Abstimmungen geltenden Vorschriften sind, mit Ausnahmen von �
 
 ###### § 49a[^53] Abstimmungsarten bei der Totalrevision
 
-# [^1] Der Entwurf der total revidierten Verfassung kann den Stimmberechtigten mit
-
-oder ohne Varianten zur Abstimmung vorgelegt werden.
+<sup>1</sup> Der Entwurf der total revidierten Verfassung kann den Stimmberechtigten mit oder ohne Varianten zur Abstimmung vorgelegt werden.
 
 <sup>2</sup> Revisionsvorlage und Varianten werden den Stimmberechtigten gleichzeitig in gesonderten Fragen zur Abstimmung vorgelegt.
 
@@ -507,15 +503,15 @@ Die Ergebnisse aller Wahlen in die Kantonsbehörden und der kantonalen Volksabst
 
 Die Hinderung und Störung von Wahlen und Abstimmungen und andere Vergehen gegen den Volkswillen werden nach den Vorschriften des Bundesstrafrechts geahndet.
 
-###### § 56 2. Kantonales Strafrecht
+###### § 56[^58] 2. Kantonales Strafrecht
 
-Das planmässige Einsammeln, Ausfüllen oder Abändern von Wahlzetteln und das Verteilen so ausgefüllter oder abgeänderter Wahlzettel wird mit Haft oder Busse bestraft.
+Das planmässige Einsammeln, Ausfüllen oder Abändern von Wahlzetteln und das Verteilen so ausgefüllter oder abgeänderter Wahlzettel wird mit Busse bestraft.
 
 # 10. Schlussbestimmungen
 
-###### § 57[^58] 1. Abänderung bisherigen Rechts
+###### § 57[^59] 1. Abänderung bisherigen Rechts
 
-Das Gesetz vom 29. Oktober 1969 über die Organisation der Gemeinden und Bezirke[^59] wird wie folgt geändert:
+Das Gesetz vom 29. Oktober 1969 über die Organisation der Gemeinden und Bezirke[^60] wird wie folgt geändert:
 
 § 18
 
@@ -539,18 +535,18 @@ Das Gesetz vom 29. Oktober 1969 über die Organisation der Gemeinden und Bezirke
 
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse aufgehoben, namentlich:
 
-- a) die Abstimmungsverordnung vom 27. Juni 1922 mit allen seitherigen Abänderungen,[^60]
-- b) der Regierungsratsbeschluss vom 17. März 1934 betreffend den Ausschluss vom Stimmrecht gemäss § 70 Buchstabe h der Kantonsverfassung.[^61]
+- a) die Abstimmungsverordnung vom 27. Juni 1922 mit allen seitherigen Abänderungen,[^61]
+- b) der Regierungsratsbeschluss vom 17. März 1934 betreffend den Ausschluss vom Stimmrecht gemäss § 70 Buchstabe h der Kantonsverfassung.[^62]
 
 ###### § 59 3. Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
 
-<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach dem vom Regierungsrat verfügten Inkrafttreten[^62] in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach dem vom Regierungsrat verfügten Inkrafttreten[^63] in die Gesetzsammlung aufgenommen.
 
 <sup>3</sup> Der Regierungsrat erlässt die zum Vollzug erforderlichen Vorschriften.
 
-[^1]: GS 15-797 mit Änderungen vom 6. Juni 1974 (GS 16-472), vom 27. Januar 1993 (GS 18-335), vom 16. September 1998 (GS 19-323), vom 10. Februar 1999 (GS 19-358), vom 25. Mai 2005 (GS 21-25) und vom 23. November 2005 (GS 21-39).
+[^1]: GS 15-797 mit Änderungen vom 6. Juni 1974 (GS 16-472), vom 27. Januar 1993 (GS 18-335), vom 16. September 1998 (GS 19-323), vom 10. Februar 1999 (GS 19-358), vom 25. Mai 2005 (GS 21-25), vom 23. November 2005 (GS 21-39) und vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61i).
 [^2]: Angenommen in der Volksabstimmung vom 6. Juni 1971 mit 7 152 Ja gegen 3 973 Nein (Abl 1971 526). Änderungen vom 27. Januar 1993 angenommen in der Volksabstimmung vom 6. Juni 1993 mit 16 967 Ja gegen 14 826 Nein (AbI 1993 735), vom 10. Februar 1999 angenommen in der Volksabstimmung vom 18. April 1999 mit 17 996 Ja gegen 14 403 Nein (Abl 1999 621), vom 25. Mai 2005 angenommen in der Volksabstimmung vom 25. September 2005 mit 31 371 Ja gegen 15 643 Nein (Abl 2005 1556) und vom 23. November 2005 angenommen in der Volksabstimmung vom 12. Februar 2006 mit 24 402 Ja gegen 8 263 Nein (Abl 2006 274).
 [^3]: Aufgehoben am 10. Februar 1999.
 [^4]: Fassung vom 27 Januar 1993.
@@ -607,8 +603,9 @@ Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse a
 [^55]: Abs. 1 und 4 Fassung vom 6. Juni 1974; Abs. 2 und 3 Fassung vom 23. November 2005.
 [^56]: Abs. 1 Fassung vom 6. Juni 1974 und Abs. 2 Fassung vom 16. September 1998.
 [^57]: Neu eingefügt am 27. Januar 1993.
-[^58]: Fassung vom 10. Februar 1999.
-[^59]: SRSZ 152.100.
-[^60]: GS 10-30.
-[^61]: GS 11-241.
-[^62]: 1. Juli 1971 (GS 15-807); Änderungen vom 10. Februar 1999 am 1. Januar 2000 (Abl 1999 1580), vom 25. Mai 2005 am 1. Januar 2006 (Abl 2005 2075) und vom 23. November 2005 am 1. April 2006 (Abl 2006 466) in Kraft gesetzt.
+[^58]: Fassung vom 15. Februar 2006.
+[^59]: Fassung vom 10. Februar 1999.
+[^60]: SRSZ 152.100.
+[^61]: GS 10-30.
+[^62]: GS 11-241.
+[^63]: 1. Juli 1971 (GS 15-807); Änderungen vom 10. Februar 1999 am 1. Januar 2000 (Abl 1999 1580), vom 25. Mai 2005 am 1. Januar 2006 (Abl 2005 2075), vom 23. November 2005 am 1. April 2006 (Abl 2006 466) und vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090) in Kraft gesetzt.
