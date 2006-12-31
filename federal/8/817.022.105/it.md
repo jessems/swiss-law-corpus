@@ -4,8 +4,8 @@ sr: "817.022.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/798"
 title: "Ordinanza del DFI del 23 novembre 2005 concernente l'olio e il grasso commestibili nonché i prodotti da essi ottenuti"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/798/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-798-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/798/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-798-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ nonché i prodotti da essi ottenuti
 
 817.022.105
 
-del 23 novembre 2005 (Stato 27 dicembre 2005)
+del 23 novembre 2005 (Stato 12 dicembre 2006)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 4 capoverso 2, 26 capoversi 2 e 5 e 27 capoverso 3 dell’ordinanza
@@ -144,9 +144,9 @@ Olio e grasso commestibili nonché prodotti da essi ottenuti
 
 817.022.105
 
-2 L’olio totalmente o parzialmente indurito deve essere designato come tale (p. es.
+2 Il grasso idrogenato o parzialmente idrogenato deve essere designato come tale
 
-«olio di girasole indurito» o «olio commestibile, parzialmente indurito»).
+(p. es. «olio di girasole idrogenato» o «grasso commestibile, parzialmente idrogenato»).2
 3 Per l’olio che è usato come ingrediente, vale per analogia il capoverso 2.
 
 Sezione 3: Grassi commestibili e ciccioli
@@ -200,9 +200,11 @@ Denominazione specifica
 na» oppure «grasso commestibile». Se sono impiegati esclusivamente grassi vegetali
 o animali è permessa la designazione «grasso vegetale» rispettivamente «grasso
 animale».
-2 Per i grassi animali ricavati per fusione dal tessuto adiposo del maiale è autorizzato
 
-l’uso della denominazione «strutto».
+2
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4941).
 
 3
 
@@ -210,6 +212,9 @@ l’uso della denominazione «strutto».
 
 Derrate alimentari e oggetti d'uso
 
+2 Per i grassi animali ricavati per fusione dal tessuto adiposo del maiale è autorizzato
+
+l’uso della denominazione «strutto».
 3 La denominazione specifica può essere effettuata anche mediante la menzione
 
 delle diverse materie prime utilizzate, se sono indicate le quantità del loro contenuto.
@@ -223,7 +228,7 @@ Ulteriore caratterizzazione
 1 Il grasso commestibile i cui requisiti coincidono ai requisiti dell’allegato 2 può
 
 essere caratterizzato nel modo corrispondente.
-2 Il grasso totalmente o parzialmente indurito deve essere designato come tale.
+2 Il grasso totalmente o parzialmente idrogenato deve essere designato come tale.3
 3 Per quanto concerne il grasso utilizzato come ingrediente, sono applicabili per
 
 analogia i capoversi 1 e 2.
@@ -270,17 +275,21 @@ nei grassi da spalmare:
 2 Il grado di acidità del grasso non deve superare i 5 ml NaOH (1 mole/l) per ogni
 
 100 g di grasso.
-3 La parte di sale commestibile non può superare lo 0,5 per cento in massa a ecce-
-
-zione della margarina salata, della minarina salata e dei grassi da spalmare salati.
+3
 
 4
 
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4941).
+
 Olio e grasso commestibili nonché prodotti da essi ottenuti
 
-Art. 12
-
 817.022.105
+
+3 La parte di sale commestibile non può superare lo 0,5 per cento in massa a ecce-
+
+zione della margarina salata, della minarina salata e dei grassi da spalmare salati.
+Art. 12
 
 Denominazione specifica
 
@@ -314,12 +323,25 @@ Ulteriore caratterizzazione
 
 20053 sulla caratterizzazione delle derrate alimentari (OCDerr) deve figurare il
 tenore di grasso in per cento.
-2 L’aggiunta di un determinato grasso o olio (p. es. olio di girasole) può essere
+2 L’aggiunta di un determinato grasso od olio (p. es. olio di girasole) può essere
 
-menzionata soltanto se non questo non è indurito né interesterificato.
+menzionata soltanto se questo non è idrogenato né interesterificato.4
 3 La margarina, la minarina e i grassi da spalmare con oltre lo 0,5 per cento in massa
 
 di sale commestibile devono essere designati come «salati». Il tenore di sale deve essere indicato in per cento nell’elenco degli ingredienti.
+
+3
+4
+
+RS 817.022.21
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4941).
+
+5
+
+817.022.105
+
+Derrate alimentari e oggetti d'uso
 
 Sezione 5: Maionese, maionese per insalata
 Art. 14
@@ -329,17 +351,7 @@ Definizione
 La maionese e la maionese per insalata sono preparazioni contenenti olio commestibile, uova di gallina (intere o tuorli) e aceto di fermentazione; ad essi possono
 essere aggiunti sale commestibile, spezie, senape e altri ingredienti come zucchero,
 sorte di zuccheri o succo di limone.
-
-3
-
-RS 817.022.21
-
-5
-
-817.022.105
 Art. 15
-
-Derrate alimentari e oggetti d'uso
 
 Requisiti
 
@@ -375,24 +387,42 @@ Art. 18
 L’Ufficio federale della sanità pubblica adegua regolarmente gli allegati della presente ordinanza allo stato della scienza e della tecnica nonché al diritto dei più
 importanti partner commerciali della Svizzera.
 
-Sezione 8: Entrata in vigore
-Art. 19
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° gennaio 2006.
-
 6
 
 Olio e grasso commestibili nonché prodotti da essi ottenuti
 
 817.022.105
 
+Sezione 8: Entrata in vigore
+Art. 19
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 2006.
+Disposizioni finali della modifica del 15 novembre 20065
+Le derrate alimentari interessate dalle modifiche di cui alla cifra I possono essere
+importate, fabbricate e caratterizzate secondo il diritto anteriore fino al 31 dicembre
+2007. Esse possono essere consegnate ai consumatori fino ad esaurimento delle
+scorte.
+
+5
+
+RU 2006 4941
+
+7
+
+817.022.105
+
+Derrate alimentari e oggetti d'uso
+
 Allegato 1
 (art. 3 cpv. 1 e art. 5 cpv. 1 lett. b)
 
 Requisiti posti all’olio commestibile
 Il grado di acidità per 100 g di olio non deve superare:
+
+8
+
 a.
 
 per l’olio commestibile: 10 ml NaOH (1 mole/l);
@@ -405,18 +435,36 @@ c.
 
 per l’olio d’oliva designato come «extra vergine»: 3,55 ml NaOH (1 mole/l).
 
-7
-
 817.022.105
 
-Derrate alimentari e oggetti d'uso
+Olio e grasso commestibili nonché prodotti da essi ottenuti
 
-Allegato 2
-(art. 7 cpv. 4 e art. 9 cpv. 1)
+Allegato 26
+(art. 7 cpv. 4 e 9 cpv. 1)
 
-Requisiti posti ai grassi fusi di origine animale
+Requisiti posti ai grassi di origine animale
 Grasso di ruminanti
 Sego commestibile
+
+Grasso di suini
+Sego da
+raffinare
+
+Grasso commestibile
+
+Altri grassi di origine
+animale
+Strutto o
+altri grassi
+da raffinare
+
+Grassi
+Grassi da
+commeraffinare
+stibili
+(miscele di
+grassi
+commestibili)
 
 Prima
 spremitura1
@@ -448,37 +496,26 @@ totali
 massimo
 0,15 %
 
+massimo
+0,5 %
+
+massimo
+0,5 %
+
 Odore,
-sapore,
-colore
+Normale
+sapore, colore
+
+Normale
 
 Normale
 
 1
+
 2
 3
 
-8
-
-Grasso di suini
-Sego da
-raffinare
-
-Grasso commestibile
-
-Altri grassi di origine
-animale
-Strutto o
-altri grassi
-da raffinare
-
-Grassi
-Grassi da
-commeraffinare
-stibili
-(miscele di
-grassi
-commestibili)
+6
 
 Strutto
 
@@ -514,10 +551,19 @@ meq/kg
 10
 meq/kg
 
-massimo
-0,5 %
-
-Grassi fusi di origine animale ottenuti mediante fusione a bassa temperatura di grasso
-fresco di cuore, omento e reni di bovini, nonché di grassi provenienti dalle sale di taglio.
+Grassi commestibili di origine animale ottenuti mediante fusione a bassa temperatura di
+grasso fresco di cuore, omento e reni di bovini, nonché di grassi provenienti dalle sale di
+taglio.
 Acidi grassi liberi
 Numero di perossidi in meq O2/kg
+
+Nuovo testo giusta il n. II dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4941).
+
+9
+
+817.022.105
+
+10
+
+Derrate alimentari e oggetti d'uso

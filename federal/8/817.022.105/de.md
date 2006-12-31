@@ -4,8 +4,8 @@ sr: "817.022.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/798"
 title: "Verordnung des EDI vom 23. November 2005 über Speiseöl, Speisefett und daraus hergestellte Erzeugnisse"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/798/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-798-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/798/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-798-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EDI
 über Speiseöl, Speisefett und daraus hergestellte
 Erzeugnisse
-vom 23. November 2005 (Stand am 27. Dezember 2005)
+vom 23. November 2005 (Stand am 12. Dezember 2006)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 4 Absatz 2, 26 Absätze 2 und 5 und 27 Absatz 3
@@ -384,7 +384,15 @@ dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspa
 Art. 19
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
+Schlussbestimmung der Änderungen vom 15. Nov. 20064
+Die von den Änderungen nach Ziffer I betroffenen Lebensmittel dürfen noch bis
+zum 31. Dezember 2007 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+
+4
+
 6
+
+AS 2006 4941
 
 Speiseöl, Speisefett und daraus hergestellte Erzeugnisse
 
@@ -413,10 +421,16 @@ bei als «extra vierge» bezeichnetem Olivenöl: 3,55 ml NaOH (1 mol/l).
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 2
-(Art. 7 Abs. 4 und Art. 9 Abs. 1)
+Anhang 25
+(Art. 7 Abs. 4 und 9 Abs. 1)
+
+Anforderungen an tierische Fette
 Wiederkäuerfett
 Speisetalg
+
+Schweinefett
+Talg zum Speisefett
+Verfeinern
 
 Feintalg
 (Premier
@@ -440,24 +454,6 @@ meq/kg
 4
 meq/kg
 
-Unlösliche
-max.
-Unreinheiten 0,15 %
-insgesamt
-Geruch,
-Geschmack,
-Farbe
-1
-
-2
-3
-
-8
-
-Schweinefett
-Talg zum Speisefett
-Verfeinern
-
 Andere tierische Fette
 Schmalz
 und
@@ -465,12 +461,10 @@ anderes
 Schweinefett zum
 Verfeinern
 
-Speisefette
-(Speisefettmischungen)
-
-Fette
-zum
-Verfeinern
+SpeiseFette
+fette
+zum Ver(Speisefeinern
+fettmischungen)
 
 Schmalz
 
@@ -506,8 +500,33 @@ meq/kg
 10
 meq/kg
 
+Unlösliche
+max.
+Unreinheiten 0,15 %
+insgesamt
+
 max.
 0,5 %
+
+max.
+0,5 %
+
+Geruch,
+Geschmack,
+Farbe
+
+Normal
+
+Normal
+
+1
+
+2
+3
+
+5
+
+8
 
 Normal
 
@@ -516,3 +535,6 @@ von Rindern und in Zerlegungsbetrieben anfallenden Fetten bei niedriger Temperat
 gewonnen wird.
 freie Fettsäuren
 Peroxidzahl in meq O2/kg
+
+Fassung gemäss Ziff. II der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4941).

@@ -4,15 +4,15 @@ sr: "817.022.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/798"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les huiles et graisses comestibles et leurs dérivés"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/798/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-798-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/798/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-798-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 817.022.105
 Ordonnance du DFI
 sur les huiles et graisses comestibles et leurs dérivés
-du 23 novembre 2005 (Etat le 27 décembre 2005)
+du 23 novembre 2005 (Etat le 12 décembre 2006)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 4, al. 2, 26, al. 2 et 5, et 27, al. 3, de l’ordonnance du 23 novembre 2005
@@ -24,10 +24,11 @@ Section 1
 Objet et champ d’application
 
 Art. 1
-1 La présente ordonnance spécifie les denrées alimentaires suivantes et fixe les exi-
+1 La
 
-gences ainsi que les modalités d’étiquetage qui se rapportent à ces denrées et à leurs
-dérivés:
+présente ordonnance spécifie les denrées alimentaires suivantes et fixe les
+exigences ainsi que les modalités d’étiquetage qui se rapportent à ces denrées et à
+leurs dérivés:
 a.
 
 huile comestible;
@@ -122,9 +123,9 @@ dénomination «huile végétale» est admise lorsque le mélange est constitué
 
 différentes matières premières utilisées, pour autant que leur teneur respective soit
 indiquée, par exemple «huile d’olive avec 15 % d’huile de sésame».
-3 La dénomination spécifique des huiles comestibles aromatisées doit mettre en re-
+3 La dénomination spécifique des huiles comestibles aromatisées doit mettre en
 
-lief l’aromatisation (p. ex. «aux herbes» ou «à l’arôme de truffe»).
+relief l’aromatisation (p. ex. «aux herbes» ou «à l’arôme de truffe»).
 Art. 5
 
 Indications complémentaires
@@ -399,15 +400,34 @@ La présente ordonnance entre en vigueur le 1er janvier 2006.
 
 6
 
+Huiles et graisses comestibles et leurs dérivés
+
 817.022.105
 
-Huiles et graisses comestibles et leurs dérivés
+Dispositions finales de la modification du 15 novembre 20064
+Les denrées alimentaires concernées par les modifications visées au ch. I peuvent
+encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au
+31 décembre 2007. Elles peuvent encore être remises aux consommateurs jusqu’à
+épuisement des stocks.
+
+4
+
+RO 2006 4941
+
+7
+
+817.022.105
+
+Denrées alimentaires et divers objets usuels
 
 Annexe 1
 (art. 3, al. 1 et art. 5, al. 1, let. b)
 
 Exigences s’appliquant à l’huile comestible
 Le degré d’acidité ne doit pas dépasser par 100 g d’huile:
+
+8
+
 a.
 
 dans l’huile comestible: 10 ml NaOH (1 mol/l);
@@ -421,13 +441,11 @@ c.
 dans l’huile d’olive portant l’indication «extra vierge»: 3,55 ml NaOH
 (1 mol/l).
 
-7
-
 817.022.105
 
-Denrées alimentaires et divers objets usuels
+Huiles et graisses comestibles et leurs dérivés
 
-Annexe 2
+Annexe 25
 (art. 7, al. 4, et art. 9, al. 1)
 Ruminants
 
@@ -436,14 +454,15 @@ Porcins
 Suif comestible
 
 Premier
-jus1
+jus a
 
 Suif à
 raffiner
 
 Autres
 
-Autres graisses animales
+Autres graisses
+animales
 
 Graisses comestibles
 
@@ -453,18 +472,18 @@ Autres
 
 Saindoux
 et autres
-graisses
-à raffiner
-
-Graisses
-comestibles (mélanges de
-graisses
-comestibles)
-
-Graisses à
+graisses à
 raffiner
 
-FFA2
+Graisses
+Graisses
+comestià raffiner
+bles
+(mélanges
+de graisses
+comestibles)
+
+FFA b
 0,75
 (m/m % acide
 oléique)
@@ -484,7 +503,7 @@ maximal
 
 3,0
 
-Peroxyde3
+Peroxyde c
 maximal
 
 4
@@ -521,16 +540,38 @@ max.
 max.
 0,5 %
 
-Odeur, goût, Normal
+max.
+0,5 %
+
+Odeur, goût,
 couleur
-1
 
-2
-3
+Normal
 
-8
+Normal
 
-Graisses animales comestibles fondues obtenues par la fonte à basse température de graisses fraîches du coeur, de la crépine et des reins des bovins et de graisses provenant des
-ateliers de découpe.
+Normal
+
+a
+
+b
+c
+
+5
+
+Graisses animales comestibles fondues obtenues par la fonte à basse température de
+graisses fraîches du coeur, de la crépine et des reins des bovins et de graisses provenant
+des ateliers de découpe.
 Acides gras libres
 Indice de peroxyde (meq O2/kg)
+
+Nouvelle teneur selon le ch. II de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4941).
+
+9
+
+817.022.105
+
+10
+
+Denrées alimentaires et divers objets usuels
