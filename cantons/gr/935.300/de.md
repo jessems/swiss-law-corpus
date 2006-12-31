@@ -3,352 +3,178 @@ jurisdiction: "GR"
 number: "935.300"
 title: "Vollziehungsverordnung zum Bundesgesetz über das Messwesen"
 lang: "de"
-version: "1994-07-01"
-source: "https://www.lexfind.ch/tolv/39757/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/263438/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7752"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-935.300 Vollziehungsverordnung zum Bundesgesetz über das Messwesen 1
-Gestützt auf Art. 15 Abs. 3 der Kantonsverfassung 2
-vom Grossen Rat erlassen am 4. März l994 3
-Art.
+Vollziehungsverordnung zum Bundesgesetz über das Messwesen
 
-1
+Vom 4. März 1994 (Stand 1. Januar 2007)
 
-Bezeichnungen
+Gestützt auf Art. 15 Abs. 3 der Kantonsverfassung[^1]
 
-Wo diese Verordnung Begriffe verwendet, die nur das männliche oder weibliche Geschlecht erwähnen, gelten diese für
-beide Geschlechter, soweit sich aus dem Sinn der Verordnung nichts anderes ergibt.
-Art.
+vom Grossen Rat erlassen am 4. März 1994[^2]
 
-2
+###### Art. 1 Bezeichnungen
 
-Zweck
+<sup>1</sup> Wo diese Verordnung Begriffe verwendet, die nur das männliche oder weibliche Geschlecht erwähnen, gelten diese für beide Geschlechter, soweit sich aus dem Sinn der Verordnung nichts anderes ergibt.
 
-Diese Verordnung regelt den Vollzug der Bundesgesetzgebung über das Messwesen im Kanton. 4
-Art.
+###### Art. 2 Zweck
 
-3
+<sup>1</sup> Diese Verordnung regelt den Vollzug der Bundesgesetzgebung über das Messwesen im Kanton.[^3]
 
-Organisation und Behörden
+###### Art. 3 Organisation und Behörden
 
-1 Das Amt für Polizeiwesen übt die Aufsicht über den Vollzug der Bundesgesetzgebung über das Messwesen aus.
-2 Der Eichmeister untersteht dem Vorsteher des Amtes für Polizeiwesen.
-3 Der Eichmeister kann für nichtpolizeiliche Aufgaben Eichassistenten oder Hilfskräfte beiziehen.
+<sup>1</sup> Das Amt für Polizeiwesen übt die Aufsicht über den Vollzug der Bundesgesetzgebung über das Messwesen aus.
 
-Art.
+<sup>2</sup> Der Eichmeister untersteht dem Vorsteher des Amtes für Polizeiwesen.
 
-4
+<sup>3</sup> Der Eichmeister kann für nichtpolizeiliche Aufgaben Eichassistenten oder Hilfskräfte beiziehen.
 
-Eichkreis
+###### Art. 4 Eichkreis
 
-1 Der Kanton Graubünden bildet einen einzigen Eichkreis.
-2 Bei Bedarf kann die Regierung die Einrichtung weiterer Eichkreise anordnen. Für jeden Eichkreis wird mindestens ein
+<sup>1</sup> Der Kanton Graubünden bildet einen einzigen Eichkreis.
 
-Eichmeister eingesetzt.
-Art.
+<sup>2</sup> Bei Bedarf kann die Regierung die Einrichtung weiterer Eichkreise anordnen. Für jeden Eichkreis wird mindestens ein Eichmeister eingesetzt.
 
-5
+###### Art. 5 Eichamt
 
-Eichamt
+<sup>1</sup> Das Eichamt befindet sich in Chur. Die Regierung kann die Verlegung des Eichamtes anordnen.
 
-Das Eichamt befindet sich in Chur. Die Regierung kann die Verlegung des Eichamtes anordnen.
-Art.
+###### Art. 6 Eichmeister
 
-6
+<sup>1</sup> Eichmeister sind nebenamtliche Mitarbeiter gemäss Artikel 2 Absatz 4 der Verordnung über das Dienstverhältnis der Mitarbeiter des Kantons Graubünden.[^4]
 
-Eichmeister
+<sup>2</sup> Die Wahl der Eichmeister erfolgt durch die Regierung auf unbefristete Dauer.
 
-1 Eichmeister sind nebenamtliche Mitarbeiter gemäss Artikel 2 Absatz 4 der Verordnung über das Dienstverhältnis der
+<sup>3</sup> Die Eichmeister werden vom Vorsteher des Amtes für Polizeiwesen in Pflicht genommen.
 
-Mitarbeiter des Kantons Graubünden. 5
-2 Die Wahl der Eichmeister erfolgt durch die Regierung auf unbefristete Dauer.
-3 Die Eichmeister werden vom Vorsteher des Amtes für Polizeiwesen in Pflicht genommen.
+###### Art. 7 Waagmeister
 
-Art.
+<sup>1</sup> Die Waagmeister werden vom Vorsteher des Amtes für Polizeiwesen auf Antrag des Eichmeisters gewählt. Die Waagmeister werden vom Eichmeister in Pflicht genommen.
 
-7
+<sup>2</sup> Sie unterstehen der Aufsicht des Eichmeisters, welcher auch für ihre Instruktion und Weiterbildung sorgt.
 
-Waagmeister
+###### Art. 8 Aufgaben des Eichmeisters
 
-1 Die Waagmeister werden vom Vorsteher des Amtes für Polizeiwesen auf Antrag des Eichmeisters gewählt. Die
+<sup>1</sup> Der Eichmeister sorgt für die korrekte Anwendung und Durchsetzung der Bundesgesetzgebung über das Messwesen.
 
-Waagmeister werden vom Eichmeister in Pflicht genommen.
-2 Sie unterstehen der Aufsicht des Eichmeisters, welcher auch für ihre Instruktion und Weiterbildung sorgt.
+<sup>2</sup> Im einzelnen gehören dazu insbesondere folgende Aufgaben:
 
-Art.
+- a) Eichung aller der Eichpflicht unterstehenden Messgeräte, welche in Handel und Industrie eingesetzt oder bereitgehalten werden;
+- b) Vollzug der sich aus der eidgenössischen Deklarationsverordnung[^5] ergebenden Aufgaben;
+- c) Inkasso der Gebühren;
+- d) Eichung der Abgasprüfgeräte;
+- e) Führung der Register mit den eichpflichtigen Waagen;
+- f) Vornahme der periodischen Nachschau sowie allgemeine Kontrolle der im Handel und Verkehr benutzten und bereitgehaltenen Messmittel;
+- g) Aufsicht über die Waagmeister;
+- h) Berichterstattung über das Eichwesen;
+- i) Konfiszierung unzulässiger Messmittel.
 
-8
+<sup>3</sup> Der Eichmeister darf nur zur Erfüllung der Aufgaben gemäss Litera a-d ausgebildete Eichassistenten oder Hilfskräfte einsetzen.
 
-Aufgaben des Eichmeisters
+<sup>4</sup> Dem Eichmeister ist es untersagt, mit Messmitteln zu handeln oder solche für Dritte zu reparieren oder zu warten.
 
-1 Der Eichmeister sorgt für die korrekte Anwendung und Durchsetzung der Bundesgesetzgebung über das Messwesen.
-2 Im einzelnen gehören dazu insbesondere folgende Aufgaben:
+###### Art. 9 Messmittel des Eichmeisters
 
-a)
+<sup>1</sup> Sämtliche Messmittel des Eichmeisters stehen im Eigentum des Kantons.
 
-Eichung aller der Eichpflicht unterstehenden Messgeräte, welche in Handel und Industrie eingesetzt oder
-bereitgehalten werden;
+<sup>2</sup> Die zur Durchführung der Eicharbeiten notwendigen Hilfsmittel sowie das Verbrauchsmaterial werden dem Eichmeister vom Kanton unentgeltlich zur Verfügung gestellt.
 
-b)
+###### Art. 10 Öffentliche Wiegegeräte
 
-Vollzug der sich aus der eidgenössischen Deklarationsverordnung 6 ergebenden Aufgaben;
+<sup>1</sup> Öffentliche Wiegegeräte sind Brückenwaagen, die jedermann zum Wägen von Gütern zur Verfügung stehen. Der Eichmeister führt ein Verzeichnis über die öffentlichen Wiegegeräte.
 
-c)
+<sup>2</sup> Der Besitzer einer öffentlichen Brückenwaage bedarf für den Betrieb der Waage einer Bewilligung der Aufsichtsbehörde.
 
-Inkasso der Gebühren;
+<sup>3</sup> Die Bewilligung wird erteilt, wenn Gewähr für den korrekten Betrieb und die einwandfreie Instandhaltung der öffentlichen Brückenwaage besteht sowie ein Waagmeister bezeichnet ist.
 
-d)
+###### Art. 11 Betrieb der öffentlichen Wiegegeräte
 
-Eichung der Abgasprüfgeräte;
+<sup>1</sup> Öffentliche Brückenwaagen sind an Werktagen regelmässig offenzuhalten. Die Wägezeiten sind in geeigneter Form öffentlich bekanntzugeben.
 
-e)
+<sup>2</sup> Die Gebühren für die Benutzung von öffentlichen Brückenwaagen werden von der Regierung festgelegt.
 
-Führung der Register mit den eichpflichtigen Waagen;
+###### Art. 12 Inspektion
 
-f)
+<sup>1</sup> Dem Eichmeister ist für die Inspektion jederzeit uneingeschränkter Zutritt zu Geschäften, Garagen, Lager- und Produktionsräumen, öffentlich zugänglichen Gastwirtschaftsbetrieben sowie andern Verkaufs- und Handelseinrichtungen zu gewähren.
 
-Vornahme der periodischen Nachschau sowie allgemeine Kontrolle der im Handel und Verkehr benutzten und
-bereitgehaltenen Messmittel;
+###### Art. 13 Verantwortlichkeit
 
-g)
+<sup>1</sup> Für die Einhaltung der Vorschriften über das Eich- und Messwesen ist der Verwender der Instrumente verantwortlich. Der Eigentümer haftet für die Einhaltung der massgeblichen Vorschriften subsidiär.
 
-Aufsicht über die Waagmeister;
+###### Art. 14 Massnahme, Einzug der Messmittel
 
-h)
+<sup>1</sup> Werden Messmittel gesetzeswidrig eingesetzt, sorgt der Eichmeister unverzüglich für die Herstellung des rechtmässigen Zustandes.
 
-Berichterstattung über das Eichwesen;
+<sup>2</sup> Ist die unverzügliche Herstellung des rechtmässigen Zustandes nicht möglich, kann der Eichmeister durch Einzug, Plombierung oder andere geeignete Massnahmen die weitere Verwendung des Messmittels unterbinden. Vorbehalten bleibt Artikel 248 des Strafgesetzbuches[^6].
 
-i)
+###### Art. 15 \*…
 
-Konfiszierung unzulässiger Messmittel.
+###### Art. 16 Strafverfahren
 
-3 Der Eichmeister darf nur zur Erfüllung der Aufgaben gemäss litera a-d ausgebildete Eichassistenten oder Hilfskräfte
+<sup>1</sup> Eichmeister und Eichassistenten haben Widerhandlungen gegen das Bundesgesetz über das Messwesen dem Amt für Polizeiwesen schriftlich zu melden, welches die Einreichung der Strafanzeige vornimmt.
 
-einsetzen.
-4 Dem Eichmeister ist es untersagt, mit Messmitteln zu handeln oder solche für Dritte zu reparieren oder zu warten.
+<sup>2</sup> Die Strafverfolgung und Beurteilung von Widerhandlungen gegen das Bundesgesetz über das Messwesen[^7] obliegt den ordentlichen Strafbehörden.
 
-Art.
+###### Art. 17 Gebühren und Spesen
 
-9
+<sup>1</sup> Für die Durchführung der Eicharbeiten erhebt der Eichmeister vom Verwender des Messmittels die in der eidgenössischen Eichgebühren-Verordnung[^8] festgelegten Gebühren und Entschädigungen.
 
-Messmittel des Eichmeisters
+<sup>2</sup> Zusätzlich zu den Gebühren können insbesondere Spesen für Reise, Transport der Gewichte, Benutzung besonderer Gerätschaften und den Einsatz von Hilfskräften in Rechnung gestellt werden. Die Spesenansätze werden von der Regierung festgelegt.
 
-1 Sämtliche Messmittel des Eichmeisters stehen im Eigentum des Kantons.
-2 Die zur Durchführung der Eicharbeiten notwendigen Hilfsmittel sowie das Verbrauchsmaterial werden dem Eichmeister
+<sup>3</sup> Die Gebühren und Spesen werden vom Eichmeister in Rechnung gestellt und auf der Stelle erhoben.
 
-vom Kanton unentgeltlich zur Verfügung gestellt.
-Art.
+###### Art. 18 Entschädigung des Eichmeisters
 
-10
+<sup>1</sup> Dem Eichmeister steht der gesamte Ertrag aller Eichgebühren und Spesen zu.
 
-Öffentliche Wiegegeräte
+<sup>2</sup> Können weder Gebühren noch Entschädigungen erhoben werden, hat der Eichmeister Anspruch auf Vergütung der Spesen durch den Kanton.
 
-1 Öffentliche Wiegegeräte sind Brückenwaagen, die jedermann zum Wägen von Gütern zur Verfügung stehen. Der
+<sup>3</sup> Für den Vollzug der Deklarationsverordnung sowie für die Durchführung der allgemeinen Nachschau wird der Eichmeister nach dem Stundenansatz der eidgenössischen Eichgebühren-Verordnung[^9] entschädigt.
 
-Eichmeister führt ein Verzeichnis über die öffentlichen Wiegegeräte.
-2 Der Besitzer einer öffentlichen Brückenwaage bedarf für den Betrieb der Waage einer Bewilligung der
+<sup>4</sup> Die Entschädigung für die Verrichtung der allgemeinen Büroarbeiten, die Wartung des in staatlichen Eigentum stehenden Materials, die Führung des Verzeichnisses der Verwender, Eigentümer und Hersteller eichpflichtiger Messmittel sowie die Prüfung der Gewichtsstücke des Eichamtes erfolgt mit der Ausrichtung einer Pauschale, die von der Regierung festgelegt wird.
 
-Aufsichtsbehörde.
-3 Die Bewilligung wird erteilt, wenn Gewähr für den korrekten Betrieb und die einwandfreie Instandhaltung
+<sup>5</sup> Die Abgeltung der verrechenbaren Spesen des Eichmeisters erfolgt nach den Ansätzen der Ausführungsbestimmungen zur Personalverordnung.[^10]
 
-der öffentlichen Brückenwaage besteht sowie ein Waagmeister bezeichnet ist.
-Art.
+###### Art. 19 Haftung
 
-11
+<sup>1</sup> Für Schäden, welche der Eichmeister oder die von ihm eingesetzten Hilfskräfte bei der Vornahme der Eicharbeiten verursachen, haftet der Kanton Graubünden.
 
-Betrieb der öffentlichen Wiegegeräte
+<sup>2</sup> Der Regress auf den Eichmeister richtet sich nach dem Gesetz über die Verantwortlichkeit der Behörden und Beamten und die Haftung der öffentlich-rechtlichen Körperschaften.[^11]
 
-1 Öffentliche Brückenwaagen sind an Werktagen regelmässig offenzuhalten. Die Wägezeiten sind in geeigneter
+###### Art. 20 Änderung weiterer Erlasse[^12]
 
-Form öffentlich bekanntzugeben.
-2 Die Gebühren für die Benutzung von öffentlichen Brückenwaagen werden von der Regierung festgelegt.
+###### Art. 21 Inkrafttreten
 
-Art.
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 1994 in Kraft und ersetzt die Vollziehungsverordnung zum Bundesgesetz über das Messwesen vom 24. Mai 1983.[^13]
 
-12
+Änderungstabelle - Nach Beschluss
 
-Inspektion
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 04.03.1994 | 01.07.1994 | Erlass | Erstfassung | - |
+| 31.08.2006 | 01.01.2007 | Art. 15 | aufgehoben | 2006, 5024 |
 
-Dem Eichmeister ist für die Inspektion jederzeit uneingeschränkter Zutritt zu Geschäften, Garagen, Lager- und
-Produktionsräumen, öffentlich zugänglichen Gastwirtschaftsbetrieben sowie andern Verkaufs- und Handelseinrichtungen
-zu gewähren.
-Art.
+Änderungstabelle - Nach Artikel
 
-13
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.03.1994 | 01.07.1994 | Erstfassung | - |
+| Art. 15 | 31.08.2006 | 01.01.2007 | aufgehoben | 2006, 5024 |
 
-Verantwortlichkeit
-
-Für die Einhaltung der Vorschriften über das Eich- und Messwesen ist der Verwender der Instrumente verantwortlich.
-Der Eigentümer haftet für die Einhaltung der massgeblichen Vorschriften subsidiär.
-Art.
-
-14
-
-Massnahme, Einzug der Messmittel
-
-1 Werden Messmittel gesetzeswidrig eingesetzt, sorgt der Eichmeister unverzüglich für die Herstellung des
-
-rechtmässigen Zustandes.
-2 Ist die unverzügliche Herstellung des rechtmässigen Zustandes nicht möglich, kann der Eichmeister durch Einzug,
-
-Plombierung oder andere geeignete Massnahmen die weitere Verwendung des Messmittels unterbinden. Vorbehalten
-bleibt Artikel 248 des Strafgesetzbuches. 7
-Art.
-
-15
-
-Rechtsmittel
-
-1 Gegen Verfügungen des Amtes für Polizeiwesen kann gestützt auf Artikel 15 ff. des Gesetzes über das Verfahren in
-
-Verwaltungs- und Verfassungssachen 8 beim Justiz-, Polizei- und Sanitätsdepartement innert 20 Tagen seit Mitteilung
-Beschwerde erhoben werden.
-2 Entscheide des Departementes können mit Rekurs beim Verwaltungsgericht angefochten werden.
-
-Art.
-
-16
-
-Strafverfahren
-
-1 Eichmeister und Eichassistenten haben Widerhandlungen gegen das Bundesgesetz über das Messwesen dem Amt für
-
-Polizeiwesen schriftlich zu melden, welches die Einreichung der Strafanzeige vornimmt.
-2 Die Strafverfolgung und Beurteilung von Widerhandlungen gegen das Bundesgesetz über das Messwesen 9 obliegt
-
-den ordentlichen Strafbehörden.
-Art.
-
-17
-
-Gebühren und Spesen
-
-1 Für die Durchführung der Eicharbeiten erhebt der Eichmeister vom Verwender des Messmittels die in der
-
-eidgenössischen Eichgebühren-Verordnung 10 festgelegten Gebühren und Entschädigungen.
-2 Zusätzlich zu den Gebühren können insbesondere Spesen für Reise, Transport der Gewichte, Benutzung besonderer
-
-Gerätschaften und den Einsatz von Hilfskräften in Rechnung gestellt werden. Die Spesenansätze werden von der
-Regierung festgelegt.
-3 Die Gebühren und Spesen werden vom Eichmeister in Rechnung gestellt und auf der Stelle erhoben.
-
-Art.
-
-18
-
-Entschädigung des Eichmeisters
-
-1 Dem Eichmeister steht der gesamte Ertrag aller Eichgebühren und Spesen zu.
-2 Können weder Gebühren noch Entschädigungen erhoben werden, hat der Eichmeister Anspruch auf Vergütung der
-
-Spesen durch den Kanton.
-3 Für den Vollzug der Deklarationsverordnung sowie für die Durchführung der allgemeinen Nachschau wird der
-
-Eichmeister nach dem Stundenansatz der eidgenössischen Eichgebühren-Verordnung 11 entschädigt.
-4 Die Entschädigung für die Verrichtung der allgemeinen Büroarbeiten, die Wartung des in staatlichen Eigentum
-
-stehenden Materials, die Führung des Verzeichnisses der Verwender, Eigentümer und Hersteller eichpflichtiger
-Messmittel sowie die Prüfung der Gewichtsstücke des Eichamtes erfolgt mit der Ausrichtung einer Pauschale, die von
-der Regierung festgelegt wird.
-5 Die Abgeltung der verrechenbaren Spesen des Eichmeisters erfolgt nach den Ansätzen der Ausführungsbestimmungen
-
-zur Personalverordnung. 12
-Art.
-
-19
-
-Haftung
-
-1 Für Schäden, welche der Eichmeister oder die von ihm eingesetzten Hilfskräfte bei der Vornahme der Eicharbeiten
-
-verursachen, haftet der Kanton Graubünden.
-2 Der Regress auf den Eichmeister richtet sich nach dem Gesetz über die Verantwortlichkeit der Behörden und Beamten
-
-und die Haftung der öffentlich-rechtlichen Körperschaften. 13
-Art.
-
-20
-
-Änderung weiterer Erlasse
-
-1 Die Verordnung über die kantonale Polizeiabteilung wird wie folgt geändert:
-2 Titel: Verordnung über das Amt für Polizeiwesen
-3 Art. 1. Das kantonale Amt für Polizeiwesen (Amt) ist dem Justiz-, Polizei- und Sanitätsdepartement unterstellt. Ihm
-
-unterstehen...
-4 Art. 2. Das Amt ist zuständig für die Fremdenpolizei, das Pass- und Patentwesen, die Spielpolizei, das Mess- und
-
-Gewichtswesen und andere Aufgaben, die ihm durch Gesetz, Verordnung oder Weisung übertragen werden.
-5 Art. 3. In der Regel wird für jeden politischen Bezirk ein Bezirkskommissär gewählt. Die Regierung kann mit Rücksicht
-
-auf besondere Verhältnisse eine andere Einteilung vornehmen und die Gemeinden, das Amt und die Kantonspolizei mit
-Kommissariatsaufgaben betrauen.
-6 ...
-7 Art. 4. streichen.
-
-Art.
-
-21
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Juli 1994 in Kraft und ersetzt die Vollziehungsverordnung zum Bundesgesetz über das
-Messwesen vom 24. Mai 1983. 14
-Endnoten
-1
-
-BR 935.300
-
-2
-
-BR 110.100
-
-3
-
-B vom 16. November 1993, 321; GRP 1993/94, 1004
-
-4
-
-SR 941.20
-
-5
-
-BR 170.400
-
-6
-
-SR 941.281
-
-7
-
-SR 311.0
-
-8
-
-BR 370.500
-
-9
-
-SR 941.20
-
-10
-
-SR 941.298.1
-
-11
-
-SR 941.298.1
-
-12
-
-BR 170.410
-
-13
-
-BR 170.050
-
-14
-
-AGS 1983, 1153
+[^1]: Die neue Verfassung enthält keine entsprechende Delegationsnorm (vgl. Art. 103 Abs. 1 und 2 KV); BR 110.100
+[^2]: B vom 16. November 1993, 321; GRP 1993/94, 1004
+[^3]: SR 941.20
+[^4]: Nunmehr Art. 3 Abs. 4 Personalgesetz; BR 170.400
+[^5]: SR 941.281
+[^6]: SR 311.0
+[^7]: SR 941.20
+[^8]: SR 941.298.1
+[^9]: SR 941.298.1
+[^10]: Nunmehr Art. 25 ff. Personalverordnung; BR 170.410
+[^11]: BR 170.050
+[^12]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^13]: AGS 1983, 1153
