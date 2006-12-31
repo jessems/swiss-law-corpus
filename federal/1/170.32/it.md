@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489"
 title: "Legge federale del 14 marzo 1958 su la responsabilità della Confederazione, dei membri delle autorità federali e dei funzionari federali (Legge sulla responsabilità, LResp)"
 short: "LResp"
 lang: "it"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489/20031201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1413_1483_1489-20031201-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1413_1483_1489-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge federale
 su la responsabilità della Confederazione, dei membri
 delle autorità federali e dei funzionari federali
 (Legge sulla responsabilità)
-del 14 marzo 1958 (Stato 14 ottobre 2003)
+del 14 marzo 1958 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 117 della Costituzione federale1;2
@@ -25,18 +25,17 @@ decreta:
 Capo I. Campo d’applicazione
 Art. 1
 1 La presente legge è applicabile a tutte le persone cui è conferita una carica pubblica
-della Confederazione, quali:3
 
+della Confederazione, quali:3
 a.4 ...
 b.
 
 i membri del Consiglio federale e il Cancelliere della Confederazione;
 
-c.5 i membri e i supplenti del Tribunale federale e del Tribunale federale delle
-assicurazioni nonché i membri del Tribunale penale federale;
+c.5 i membri e i supplenti dei Tribunali della Confederazione;
 d.
 
-i membri e i supplenti delle autorità e commissioni federali che non dipendano dai tribunali federali nè dall’amministrazione federale;
+i membri e i supplenti delle autorità e commissioni federali che non dipendano dai tribunali federali né dall’amministrazione federale;
 
 e.
 
@@ -65,8 +64,8 @@ in vigore dal 1° ago. 2003 (RS 173.71).
 Abrogata dal n. II 2 dell’all. alla L del 13 dic. 2002 sul Parlamento, con effetto dal
 1° dic. 2003 (RS 171.10).
 5
-Nuovo testo giusta in n. 4 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° ago. 2003 (RS 173.71).
+Nuovo testo giusta il n. 8 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 1
 
@@ -77,6 +76,7 @@ Autorità federali
 Art. 2
 1 Le disposizioni concernenti i funzionari sono applicabili a tutte le persone menzionate nell’articolo 1, salvo che la presente legge non disponga altrimenti.
 2 I membri del Consiglio federale e il cancelliere della Confederazione non possono
+
 essere chiamati a rispondere dei pareri da loro espressi nell’Assemblea federale o nei
 suoi organi.6
 3 Sono, inoltre, riservate le disposizioni della legge federale del 26 marzo 19347 sulle
@@ -85,25 +85,30 @@ garanzie politiche e di polizia in favore della Confederazione.
 
 Capo II. Responsabilità per danni
 Art. 3
-1 La Confederazione risponde del danno cagionato illecitamente a terzi da un funzionario nell’esercizio delle sue funzioni, senza riguardo alla colpa del funzionario.
+1 La Confederazione risponde del danno cagionato illecitamente a terzi da un fun-
+
+zionario nell’esercizio delle sue funzioni, senza riguardo alla colpa del funzionario.
 2 Quando la responsabilità per determinati fatti è disciplinata in atti legislativi spe-
 
 ciali, questi sono applicabili alla responsabilità della Confederazione.
 3 Il danneggiato non ha azione contro il funzionario.
-4 Ove un terzo pretenda dalla Confederazione il risarcimento dei danni essa ne informa immediatamente il funzionario contro il quale possa avere un diritto di regresso.
+4 Ove un terzo pretenda dalla Confederazione il risarcimento dei danni essa ne infor-
 
+ma immediatamente il funzionario contro il quale possa avere un diritto di regresso.
 Art. 4
 L’autorità competente può ridurre o anche negare il risarcimento se il danneggiato ha
 consentito all’atto dannoso o se circostanze, per le quali egli è responsabile, hanno
 contribuito a cagionare o a peggiorare il danno.8
 Art. 5
-1 Nel caso di morte di un uomo, si dovranno rimborsare le spese cagionate, in particolare quelle di sepoltura. Ove la morte non segua immediatamente, dovranno risarcirsi specialmente anche le spese di cura e i danni per l’impedimento al lavoro. Se, a
+1 Nel caso di morte di un uomo, si dovranno rimborsare le spese cagionate, in parti-
+
+colare quelle di sepoltura. Ove la morte non segua immediatamente, dovranno risarcirsi specialmente anche le spese di cura e i danni per l’impedimento al lavoro. Se, a
 cagione della morte, altre persone fossero private del loro sostegno, dovrà essere
 risarcito anche questo danno.
 2 Nel caso di lesione corporale, il danneggiato ha diritto al rimborso delle spese e al
+
 risarcimento del danno derivante dal totale o parziale impedimento al lavoro, avuto
 riguardo alla difficoltà cagionata al suo avvenire economico.
-
 6
 7
 8
@@ -131,9 +136,10 @@ Art. 6
 
 tenuto conto delle particolari circostanze, potrà attribuire al danneggiato o ai congiunti
 dell’ucciso un’equa indennità pecuniaria a titolo di riparazione, in quanto il funzionario sia colpevole.10
-2 Chi è illecitamente leso nella sua personalità può chiedere, in caso di colpa del funzionario, quando la gravità dell’offesa lo giustifichi e questa non sia stata riparata in
-altro modo, il pagamento di una somma a titolo di riparazione morale.11
+2 Chi è illecitamente leso nella sua personalità può chiedere, in caso di colpa del fun-
 
+zionario, quando la gravità dell’offesa lo giustifichi e questa non sia stata riparata in
+altro modo, il pagamento di una somma a titolo di riparazione morale.11
 Art. 7
 La Confederazione, ove abbia risarcito il danno, ha regresso, anche dopo la cessazione del rapporto d’impiego, contro il funzionario che con intenzione o per grave
 negligenza l’ha cagionato.
@@ -145,7 +151,7 @@ Art. 9
 
 cabili per analogia le disposizioni del Codice delle obbligazioni12 sulle obbligazioni
 derivanti da atti illeciti.
-2 Contrariamente all’articolo 50 del Codice delle obbligazioni13, se il danno è cagio-
+2 Contrariamente all’articolo 50 del Codice delle obbligazioni, se il danno è cagio-
 
 nato da più funzionari insieme, ciascuno di essi risponde, verso la Confederazione,
 soltanto in ragione della sua colpa.
@@ -156,7 +162,6 @@ soltanto in ragione della sua colpa.
 
 11
 12
-13
 
 Nuovo testo giusta il n. 1 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni
 possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni,
@@ -167,7 +172,6 @@ in vigore dal 1° gen. 1994 (RS 173.51).
 Nuovo testo giusta il n. II 2 della LF del 16 dic. 1983, in vigore dal 1° lug. 1985
 (RU 1984 778 782; FF 1982 II 628).
 RS 220
-RS 220
 
 3
 
@@ -175,23 +179,25 @@ RS 220
 
 Autorità federali
 
-Art. 1014
+Art. 1013
 1 L’autorità competente giudica le pretese litigiose che siano avanzate dalla Confede-
 
-razione o contro di essa. Contro la decisione è ammissibile il ricorso alla commissione federale di ricorso competente conformemente alla legge federale del 20 dicembre 196815 sulla procedura amministrativa e, in ultima istanza, il ricorso di diritto
-amministrativo al Tribunale federale.16
-2 Il Tribunale federale giudica come istanza unica, secondo gli articoli 116 segg.
+razione o contro di essa. La procedura di ricorso è retta dalle disposizioni generali
+sull’amministrazione della giustizia federale.14
+2 Il Tribunale federale giudica in istanza unica, secondo l’articolo 120 della legge del
 
-della legge federale del 16 dicembre 194317 sull’organizzazione giudiziaria, le pretese litigiose di risarcimento o di indennità a titolo di riparazione morale risultanti
-dall’attività ufficiale delle persone indicate nell’articolo 1 capoverso 1 lettere a–c.
-L’azione contro la Confederazione può essere proposta dinanzi al Tribunale federale,
-se l’autorità competente ha contestato la pretesa o non si è pronunciata su di essa
-entro tre mesi dal giorno in cui è stata fatta valere.
+17 giugno 200515 sul Tribunale federale, le pretese litigiose di risarcimento o di
+indennità a titolo di riparazione morale risultanti dall’attività ufficiale delle persone
+indicate nell’articolo 1 capoverso 1 lettere a–c.16 L’azione contro la Confederazione
+può essere proposta dinanzi al Tribunale federale, se l’autorità competente ha contestato la pretesa o non si è pronunciata su di essa entro tre mesi dal giorno in cui è
+stata fatta valere.
 Art. 11
 1 La Confederazione, in quanto agisca come soggetto di diritto privato, è responsa-
 
 bile secondo le norme di quel diritto.
-2 Nemmeno in tale caso, il danneggiato ha azione contro il funzionario che ha cagionato il danno.
+2 Nemmeno in tale caso, il danneggiato ha azione contro il funzionario che ha cagio-
+
+nato il danno.
 3 Per il regresso della Confederazione, valgono le disposizioni degli articoli 7 e 9.
 
 Art. 12
@@ -200,11 +206,14 @@ provvedimenti, decisioni e sentenze cresciuti in giudicato.
 
 Capo III. Responsabilità penale
 Art. 13
-1 Il perseguimento penale contro funzionari colpevoli di crimine, o di delitto, commesso nell’esercizio delle loro funzioni, è disciplinato dalle disposizioni speciali del
+1 Il perseguimento penale contro funzionari colpevoli di crimine, o di delitto, com-
+
+messo nell’esercizio delle loro funzioni, è disciplinato dalle disposizioni speciali del
 diritto federale.
 2 Ai funzionari sottoposti alla giurisdizione militare sono applicabili le disposizioni
-del Codice penale militare18 e della legge federale del 28 giugno 188919 sull’organizzazione giudiziaria e procedura penale per la armata federale.
 
+del Codice penale militare17 e della legge federale del 28 giugno 188918 sull’organizzazione giudiziaria e procedura penale per la armata federale.
+13
 14
 15
 16
@@ -214,12 +223,15 @@ del Codice penale militare18 e della legge federale del 28 giugno 188919 sull’
 4
 
 Nuovo testo giusta il n. 1 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
-RS 172.021
-Nuovo testo del per. giusta il n. II 1 della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2719 2724; FF 1999 8431 8512).
+(RU 1992 288 337 art. 2 cpv. 1; FF 1991 II 413).
+Nuovo testo del per. giusta il n. 8 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
 RS 173.110
+Nuovo testo giusta il n. 8 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 RS 321.0
+[CS 3 433; RU 1951 435 n. II, 1968 228 n. III. RU 1979 1059 art. 219]. Ora: Procedura
+penale militare del 23 mar. 1979 (RS 322.1).
 
 Legge sulla responsabilità
 
@@ -229,25 +241,26 @@ Art. 14
 1 Nessun procedimento penale può essere promosso, senza il permesso delle Camere
 
 federali, contro membri di autorità o magistrati eletti dall’Assemblea federale, per
-reati attenenti all’attività o alla condizione ufficiale dei medesimi.20
+reati attenenti all’attività o alla condizione ufficiale dei medesimi.19
 2 In un caso siffatto, ciascuno dei due Consigli designa una commissione incaricata
 
 di esaminare la faccenda. La commissione dà l’opportunità all’incolpato di pronunciarsi, indi propone di concedere o di negare il permesso.
-3 ... 21
+3 ... 20
 4 Le due Camere, ove deliberino di concedere il permesso, dispongono anche circa la
-sospensione provvisoria dell’incolpato.22
-5 L’incolpato può essere rinviato
 
-al Tribunale penale federale, ancorché il reato
-soggiaccia alla giurisdizione cantonale, quando il rinvio fosse giustificato da circostanze particolari.23
+sospensione provvisoria dell’incolpato.21
+5 L’incolpato può essere rinviato al Tribunale penale federale, ancorché il reato
 
-6 Se il permesso è accordato e il caso è rimesso al Tribunale penale federale, l’Assemblea federale plenaria designa un procuratore generale straordinario.24
+soggiaccia alla giurisdizione cantonale, quando il rinvio fosse giustificato da circostanze particolari.22
+6 Se il permesso è accordato e il caso è rimesso al Tribunale penale federale, l’As-
 
-Art. 14bis 25
+semblea federale plenaria designa un procuratore generale straordinario.23
+Art. 14bis 24
 1 È segnatamente necessario un permesso per levare il segreto postale o il segreto
-delle telecomunicazioni giusta l’articolo 321ter del Codice penale26, riguardo a una
+
+delle telecomunicazioni giusta l’articolo 321ter del Codice penale25, riguardo a una
 persona menzionata all’articolo 14, quando si tratta di perseguire o di impedire un
-reato.27 Il permesso è sempre necessario quando si prendono provvedimenti nei
+reato.26 Il permesso è sempre necessario quando si prendono provvedimenti nei
 confronti di una di queste persone per sorvegliare un terzo con cui essa è in rapporto
 in virtù del mandato ufficiale.
 2 In tal caso, una commissione formata dei presidenti e dei vicepresidenti dei due
@@ -255,20 +268,19 @@ in virtù del mandato ufficiale.
 Consigli decide circa la concessione o il diniego del permesso. Quest’ultimo è negato
 se non è approvato da almeno tre membri della commissione.
 3 Le deliberazioni e le decisioni della commissione sono segrete.
+4 Le disposizioni che precedono sono parimente applicabili se, per un primo chia-
 
+rimento dei fatti o per assicurare le prove, si rendono necessari altri provvedimenti
 19
 20
 21
 22
 23
 24
+
 25
-
 26
-27
 
-[CS 3 433; RU 1951 435 n. II, 1968 228 n. III. RU 1979 1059 art. 219]. Ora: e della PPM
-del 23 mar. 1979 (RS 322.1).
 Nuovo testo giusta il n. II 2 dell’all. alla L del 13 dic. 2002 sul Parlamento, in vigore dal
 1° dic. 2003 (RS 171.10).
 Abrogata dal n. II 2 dell’all. alla L del 13 dic. 2002 sul Parlamento, con effetto dal
@@ -292,67 +304,72 @@ Nuovo testo giusta il n. 2 dell’all. della LF del 30 apr. 1997 sulle poste, in
 
 Autorità federali
 
-4 Le disposizioni che precedono sono parimente applicabili se, per un primo chiarimento dei fatti o per assicurare le prove, si rendono necessari altri provvedimenti
 d’inchiesta o d’istruzione penale contro una persona menzionata nell’articolo 14.
 Appena eseguiti i provvedimenti autorizzati dalla commissione dev’essere chiesto,
 per il procedimento penale, il permesso dei due Consigli, salvo che la procedura
 venga sospesa. L’incarcerazione è inammissibile senza il permesso dei due Consigli.
-
-Art. 14ter 28
+Art. 14ter 27
 Se vi è contestazione quanto alla necessità del permesso, la decisione spetta ai Consigli legislativi e, nel caso dell’articolo 14bis, alla commissione.
 Art. 15
 1 Nessun procedimento penale può essere promosso, senza un permesso del Diparti-
 
 mento federale di giustizia e polizia, contro un funzionario, per reati attenenti
-all’attività o alla condizione ufficiale del medesimo, purché non trattisi di reati concernenti la circolazione stradale. Per il personale dei servizi del Parlamento, tale
-permesso è accordato dalla Delegazione amministrativa dell’Assemblea federale, per
-il personale del Tribunale federale dalla Commissione amministrativa del Tribunale
-federale, per il personale del Tribunale federale delle assicurazioni dalla Commissione amministrativa del Tribunale federale delle assicurazioni e per il personale del
-Tribunale penale federale dalla direzione del Tribunale penale federale.29
+all’attività o alla condizione ufficiale del medesimo, purché non trattisi di reati concernenti la circolazione stradale. Tale permesso è accordato:
+a.
+
+per il personale dei servizi del Parlamento, dalla Delegazione amministrativa
+dell’Assemblea federale;
+
+b.
+
+per il personale del Tribunale federale, del Tribunale amministrativo federale
+e del Tribunale penale federale, dalla commissione amministrativa del tribunale interessato.28
+
 2 Le autorità penali cantonali, cui sia denunciato un caso siffatto, devono domandare
 
 immediatamente tale permesso e prendere provvedimenti conservativi urgenti.
 3 Se appaiano avverati gli estremi d’un reato e le condizioni legali d’una azione
 
 penale, il permesso può essere ricusato soltanto nei casi lievi e ove, considerate tutte
-le circostanze, l’inflizione di una misura disciplinare30 possa sembrare bastevole.
+le circostanze, l’inflizione di una misura disciplinare29 possa sembrare bastevole.
 4 La decisione che accorda il permesso è definitiva.
-5 Contro il diniego dell’autorizzazione è ammesso il ricorso di diritto amministrativo
-al Tribunale federale. Se l’autorizzazione è stata denegata dalla Commissione amministrativa del Tribunale federale, è ammesso il ricorso di diritto amministrativo al
-Tribunale federale delle assicurazioni.31
-5bis ...32
+5 Contro il diniego dell’autorizzazione da parte del Dipartimento federale di giustizia
+
+e polizia o della Delegazione amministrativa dell’Assemblea federale è ammesso il
+ricorso al Tribunale amministrativo federale. Le decisioni dei Tribunali della Confederazione circa l’autorizzazione sono definitive.30
+5bis L’accusatore pubblico del Cantone in cui il fatto è stato commesso è legittimato
+al ricorso.31
+27
 
 28
 
 29
-
 30
 31
-32
 
 6
 
 Introdotto dal n. I della LF del 6 ott. 1972 che modifica disposizioni concernenti il segreto
 postale, telefonico e telegrafico, come anche l’immunità, in vigore dal 1° lug. 1973
 (RU 1973 925 928; FF 1971 II 53 238).
-Per. introdotto dal n. 2 dell’all. della LF dell’8 ott. 1999 (RU 2000 273; FF 1999 4178
-4961). Nuovo testo del per. giusta il n. 4 dell’all. alla LF del 4 ott. 2002 sul
-Tribunale penale federale, in vigore dal 1° ago. 2003 (RS 173.71).
+Per. introdotto dal n. 2 dell’all. della LF dell’8 ott. 1999 (RU 2000 273;
+FF 1999 4178 4961). Nuovo testo del per. giusta il n. 8 dell’all. alla L del 17 giu. 2005 sul
+Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Nuova espressione giusta l’appendice n. 1 della LF del 19 dic. 1986, in vigore dal
 10 lug. 1987 (RU 1987 932 939; FF 1986 II 189).
-Nuovo testo giusta il n. 2 dell’all. della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000
-(RU 2000 273 277; FF 1999 4178 4961).
+Nuovo testo giusta il n. 8 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Introdotto dal n. 2 dell’all. della LF dell’8 ott. 1999 (RU 2000 273; FF 1999 4178 4961).
 Abrogato dal n. 4 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale
-(RS 173.71).
+(RS 173.71). Nuovo testo giusta il n. 8 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 Legge sulla responsabilità
 
 170.32
 
-6 Sono fatti salvi l’articolo 105 della legge federale del 15 giugno 193433 sulla pro-
+6 Sono fatti salvi l’articolo 105 della legge federale del 15 giugno 193432 sulla procedura penale e l’articolo 65 della legge del 23 marzo 196233 sui rapporti fra i Consigli.34
 
-cedura penale e l’articolo 65 della legge del 23 marzo 196234 sui rapporti fra i Consigli.35
 Art. 16
 1 Se un funzionario ha commesso un reato contro i doveri d’ufficio, è applicabile il
 
@@ -361,26 +378,26 @@ diritto svizzero, ancorché l’atto sia stato commesso all’estero.
 
 attività o condizione ufficiale, il diritto svizzero è applicabile soltanto se l’atto sia
 punibile anche nel luogo in cui fu commesso; in tale caso, è nondimeno applicabile
-per analogia l’articolo 6 capoverso 1 del Codice penale svizzero36.
+per analogia l’articolo 6 capoverso 1 del Codice penale svizzero35.
 3 È riservato l’articolo 4 del Codice penale svizzero.
 
 Capo IV. Responsabilità disciplinare
 Art. 17
 Per la responsabilità disciplinare delle persone assoggettate alla presente legge, valgono le disposizioni speciali applicabili alle medesime.
 Art. 18
-1 L’inflizione di una misura disciplinare37 non muta la responsabilità per danni né la
+1 L’inflizione di una misura disciplinare36 non muta la responsabilità per danni né la
 responsabilità penale.
 2 Ordinariamente, quando per uno stesso fatto sono aperti un’inchiesta disciplinare e
 
 un procedimento penale, la decisione sulla sanzione disciplinare dev’essere differita
 fin tanto che non sia espletato il procedimento penale.
 
+32
 33
-34
 
+34
 35
 36
-37
 
 RS 312.0
 [RU 1962 831, 1966 1363 1753, 1970 1249, 1972 245 1686, 1974 1051 II n. 1,
@@ -407,9 +424,8 @@ Responsabilità delle organizzazioni speciali incaricate di compiti
 per la Confederazione e dei loro componenti
 Art. 19
 1 Se un organo o un impiegato di una organizzazione incaricata di compiti di diritto
-pubblico della Confederazione, e indipendente dall’amministrazione federale ordinaria, cagiona illecitamente, nell’esercizio di questa sua attività, un danno a terzi
-oppure alla Confederazione:
 
+pubblico della Confederazione, e indipendente dall’amministrazione federale ordinaria, cagiona illecitamente, nell’esercizio di questa sua attività, un danno a terzi oppure alla Confederazione:
 a.
 
 del danno cagionato a terzi, risponde l’organizzazione, conformemente agli
@@ -423,44 +439,43 @@ del danno cagionato alla Confederazione, rispondono, in primo luogo, l’organo 
 applicabili gli articoli 8 e 9.
 
 2 Gli articoli 13 e seguenti sono applicabili per analogia nel caso di responsabilità
+
 penale.
-3 L’organizzazione statuisce sulle pretese litigiose avanzate da terzi o dalla Confederazione contro di essa, come anche sulle pretese dell’organizzazione avanzate contro
-gli organi o gli impiegati colpevoli. Contro la sua decisione è ammissibile il ricorso
-all’autorità federale di ricorso competente ai sensi della legge federale del 20 dicembre 196838 sulla procedura amministrativa e, in ultima istanza, il ricorso di diritto
-amministrativo al Tribunale federale.39 La procedura ricorsuale è retta dalla legge
-federale del 16 dicembre 194340 sull’organizzazione giudiziaria.41
+3 L’organizzazione emana una decisione formale sulle pretese litigiose avanzate da
+
+terzi o dalla Confederazione contro di essa, come anche sulle proprie pretese contro
+gli organi o gli impiegati colpevoli. La procedura di ricorso è retta dalle disposizioni
+generali sull’amministrazione della giustizia federale.37
 
 Capo VI. Prescrizione e perenzione
 Art. 20
 1 La responsabilità della Confederazione (art. 3 e segg.) si estingue, se il danneggiato
+
 non domanda il risarcimento, o l’indennità pecuniaria a titolo di riparazione, nel termine di un anno dal giorno in cui conobbe il danno e, in ogni caso, nel termine di
 dieci anni dal giorno in cui il funzionario commise l’atto che l’ha cagionato.
+2 La domanda di risarcimento deve essere presentata al Dipartimento federale delle
+finanze38.
+3 Se, nei casi di cui all’articolo 10 capoverso 2, la Confederazione contesta la pretesa
+
+oppure non si pronuncia su di essa nel termine di tre mesi, la persona lesa deve proporre un’azione entro un nuovo termine di sei mesi, a pena di perenzione.39
+37
 
 38
-39
-40
-41
 
 8
 
-RS 172.021
-Nuovo testo del per. giusta il n. II 1 della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2719 2724; FF 1999 8431 8512).
-RS 173.110
-Introdotto dal n. 1 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
+Introdotto dal n. 1 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413). Nuovo
+testo giusta il n. 8 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale
+n vigore dal 1° gen. 2007 (RS 173.32).
+Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento
+delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici
+(non pubblicato).
 
 Legge sulla responsabilità
 
 170.32
 
-2 La domanda di risarcimento deve essere presentata al Dipartimento federale delle
-
-finanze42.
-3 Se, nei casi di cui all’articolo 10 capoverso 2, la Confederazione contesta la pretesa
-oppure non si pronuncia su di essa nel termine di tre mesi, la persona lesa deve proporre un’azione entro un nuovo termine di sei mesi, a pena di perenzione.43
-
-Art. 2144
+Art. 2140
 Il diritto di regresso della Confederazione contro un funzionario si prescrive in un
 anno dal riconoscimento o dall’accertamento giudiziario della responsabilità della
 Confederazione e, in ogni caso, nel termine di dieci anni dal giorno dell’atto del funzionario che ha causato il danno.
@@ -470,9 +485,9 @@ Art. 22
 
 disciplinari speciali, ma, al più tardi, in un anno dalla scoperta dell’atto indisciplinato, e, in ogni caso, nel termine di tre anni dall’ultima violazione dei doveri di servizio.
 3 La prescrizione è sospesa finché duri il provvedimento penale promosso per il
+
 medesimo fatto oppure non si sia pronunciato su rimedi di diritto esercitati in un
 procedimento disciplinare.
-
 Art. 23
 1 Il diritto della Confederazione al risarcimento del danno cagionato da un funzio-
 
@@ -480,18 +495,23 @@ nario per la violazione di doveri di servizio (art. 8 e 19), si prescrive in un 
 giorno in cui il servizio o l’autorità competente conobbe il danno e, in ogni caso, nel
 termine di cinque anni dal giorno in cui il funzionario commise l’atto che l’ha cagionato.
 2 Se però il diritto al risarcimento deriva da un reato, rispetto al quale la legislazione
+
 penale stabilisce una prescrizione più lunga, questa si applica anche all’azione civile.
 
-42
+Capo VII.
+Disposizioni finali e transitorie
+Art. 24
+1 Il Consiglio federale emana le norme d’esecuzione necessarie.
+2 Segnatamente, esso disciplina la competenza dei Dipartimenti e delle divisioni a
 
-43
-44
+statuire definitivamente circa il riconoscimento o la contestazione delle pretese litigiose avanzate contro la Confederazione, come pure a far valere il diritto al risarcimento e il regresso contro il funzionario e a condurre le liti necessarie (art. 3, 10
+cpv. 2, e 11; art. 7, 8, 19 e 20).
 
-Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento
-delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici
-(non pubblicato).
+39
+40
+
 Nuovo testo giusta il n. 1 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
+(RU 1992 288 337 art. 2 cpv. 1; FF 1991 II 413).
 Nuovo testo giusta il n. 1 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni
 possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni,
 in vigore dal 1° gen. 1994 (RS 173.51).
@@ -502,23 +522,19 @@ in vigore dal 1° gen. 1994 (RS 173.51).
 
 Autorità federali
 
-Capo VII.
-Disposizioni finali e transitorie
-Art. 24
-1 Il Consiglio federale emana le norme d’esecuzione necessarie.
-2 Segnatamente, esso disciplina la competenza dei Dipartimenti e delle divisioni a
-statuire definitivamente circa il riconoscimento o la contestazione delle pretese litigiose avanzate contro la Confederazione, come pure a far valere il diritto al risarcimento e il regresso contro il funzionario e a condurre le liti necessarie (art. 3, 10
-cpv. 2, e 11; art. 7, 8, 19 e 20).
-
 Art. 25
 Il Consiglio federale stabilisce la data in cui la presente legge entra in vigore.
 Art. 26
-1 Alle domande di permesso di procedere penalmente contro un funzionario, pendenti al momento dell’entrata in vigore della presente legge, sono applicabili le
+1 Alle domande di permesso di procedere penalmente contro un funzionario, pen-
+
+denti al momento dell’entrata in vigore della presente legge, sono applicabili le
 disposizioni del diritto anteriore.
 2 La Confederazione risponde parimente, in virtù degli articoli 3 e seguenti, dei danni
+
 cagionati prima dell’entrata in vigore della presente legge, salva la prescrizione o la
 perenzione prevista nell’articolo 20.
 3 Le domande di permesso d’agire civilmente contro un funzionario, pendenti al
+
 momento dell’entrata in vigore della presente legge, sono considerate pretese litigiose conformemente all’articolo 10 capoverso 2; le medesime sono trasmesse d’ufficio
 al servizio competente.
 4 Se, per altro, su una siffatta domanda fosse già stato deciso, la questione è espletata
@@ -529,44 +545,29 @@ conformemente al diritto anteriore.
 contro i colpevoli è applicabile soltanto la presente legge.
 Art. 27
 A contare dall’entrata in vigore della presente legge, sono abrogate tutte le disposizioni a essa contrarie, in particolare:
-
-45
-46
-
-10
-
 a.
 
-la legge federale del 9 dicembre 185045 sulla responsabilità delle autorità e
+la legge federale del 9 dicembre 185041 sulla responsabilità delle autorità e
 dei funzionari federali;
 
 b.
 
-l’articolo 91 della legge federale del 5 aprile 191046 sulle poste svizzere;
-
-[CS 1 431]
-[CS 7 689, 8 273 art. 128 n. 3, RU 1997 2452 art. 69 n. 1. RU 1961 17 art. 19 lett. b]
-
-Legge sulla responsabilità
+l’articolo 91 della legge federale del 5 aprile 191042 sulle poste svizzere;
 
 c.
 
-170.32
+gli articoli 29, 35 e 36 della legge federale del 30 giugno 192743 sull’ordinamento dei funzionari federali.
 
-gli articoli 29, 35 e 36 della legge federale del 30 giugno 192747 sull’ordinamento dei funzionari federali.
+Data dell’entrata in vigore: 1° gennaio 195944
 
-Data dell’entrata in vigore: 1° gennaio 195948
+41
+42
+43
+44
 
-47
-48
+10
 
+[CS 1 431]
+[CS 7 689, 8 273 art. 128 n. 3, RU 1997 2452 art. 69 n. 1. RU 1961 17 art. 19 lett. b]
 RS 172.221.10. L’art. 36 ha ora un nuovo testo.
 DCF del 18 lug. 1958 (RU 1958 1497).
-
-11
-
-170.32
-
-12
-
-Autorità federali
