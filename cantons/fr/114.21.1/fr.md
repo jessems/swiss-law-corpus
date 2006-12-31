@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.21.1"
 title: "Gesetz über die Einwohnerkontrolle"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/24249/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/24251/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5451"
 format: "pdf"
 ---
@@ -74,8 +74,8 @@ Lieu et forme de l’annonce
 2 Les personnes majeures sont tenues de se présenter personnellement pour
 
 annoncer leur arrivée, à moins d’en avoir été dispensées pour de justes
-motifs par le préposé communal ; un conjoint peut toutefois faire l’annonce
-pour l’autre conjoint.
+motifs par le préposé communal ; un conjoint ou un partenaire enregistré
+peut toutefois faire l’annonce pour l’autre conjoint ou partenaire.
 3 Les déclarations d’arrivée concernant les mineurs et les interdits
 incombent à leur représentant légal ou, s’ils séjournent dans un
 établissement, à la direction de l’établissement.
@@ -96,8 +96,8 @@ Contrôle des habitants – L
 114.21.1
 
 f) l’adresse ;
-g) l’identité du conjoint et des enfants mineurs faisant ménage commun
-avec l’intéressé ;
+g) l’identité du conjoint ou du partenaire enregistré et des enfants mineurs
+faisant ménage commun avec l’intéressé ;
 h) le nom et l’adresse de l’employeur ; pour les indépendants, le lieu de
 travail ;
 i) le nom et l’adresse du bailleur ou du logeur ;
@@ -112,16 +112,18 @@ acte d’origine.
 2 Celles qui sont astreintes à s’annoncer pour un séjour doivent déposer
 une pièce officielle attestant le dépôt de l’acte d’origine dans la commune
 d’établissement (attestation de dépôt).
-3 Lorsqu’il y a un conjoint ou des enfants mineurs, la déclaration d’arrivée
-doit être complétée par la production du livret de famille ou d’un acte de
-famille.
+3 Lorsqu’il y a un conjoint, un partenaire enregistré ou des enfants
+mineurs, la déclaration d’arrivée doit être complétée par la production d’un
+certificat de famille ou d’un certificat de partenariat.
 Art. 9
 Attestations
-1 La personne qui s’établit dans une commune reçoit un certificat
+La personne qui s’établit dans une commune reçoit un certificat
 d’établissement, délivré pour une durée indéterminée.
 2 La personne qui s’annonce pour un séjour dans une commune reçoit une
 attestation de séjour. Celle-ci lui est délivrée pour la durée d’une année ;
 elle peut être renouvelée.
+1
+
 Art. 10
 Changement de situation
 1 Tout changement des données relatives à l’identité et à l’adresse d’une
@@ -274,7 +276,7 @@ administrative. La commune a qualité pour recourir.
 conseil communal.
 Art. 23
 Sanctions pénales
-1 Sera puni d’arrêts ou d’amende celui qui :
+1 Sera puni de l’amende celui qui :
 a) ne fait pas les annonces qui lui sont imposées par la présente loi ou ne
 les fait pas dans les délais prévus ;
 b) fait intentionnellement des annonces inexactes ;
@@ -284,8 +286,7 @@ d) ne dépose pas les papiers exigés par la présente loi ;
 e) utilise des données auxquelles il n’a pas droit ;
 f) utilise abusivement des renseignements reçus.
 2 La peine est prononcée par le préfet conformément à la procédure pénale.
-3 Dans les cas de très peu de gravité, le contrevenant peut être exempté de
-toute peine.
+3…
 VI. Etrangers
 Art. 24
 Annonce

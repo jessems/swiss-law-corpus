@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.21.1"
 title: "Gesetz über die Einwohnerkontrolle"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/24249/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/24251/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5451"
 format: "pdf"
 ---
@@ -72,8 +72,9 @@ Ort und Form der Anmeldung
 1 Die Anmeldung erfolgt auf der Gemeindeverwaltung.
 2 Volljährige Personen sind gehalten, persönlich vorzusprechen, um ihre
 Ankunft anzumelden, sofern sie nicht aus wichtigen Gründen vom
-Gemeindevorsteher davon befreit wurden; ein Ehegatte kann jedoch die
-Anmeldung für den andern Ehegatten vornehmen.
+Gemeindevorsteher davon befreit wurden; ein Ehegatte oder ein
+eingetragener Partner kann jedoch die Anmeldung für den anderen
+Ehegatten oder den anderen Partner vornehmen.
 3 Minderjährige und Bevormundete sind vom gesetzlichen Vertreter oder,
 wenn sie sich in einer Anstalt aufhalten, von der Direktion dieser Anstalt
 anzumelden.
@@ -86,7 +87,6 @@ b) den Zivilstand;
 c) die Muttersprache;
 d) den Beruf;
 e) die Konfession;
-
 2
 
 Einwohnerkontrolle – G
@@ -94,8 +94,9 @@ Einwohnerkontrolle – G
 114.21.1
 
 f) die Adresse;
-g) die Namen des Ehegatten und der minderjährigen Kinder, die im
-gemeinsamen Haushalt mit der betreffenden Person leben;
+g) die Namen des Ehegatten oder des eingetragenen Partners und der
+minderjährigen Kinder, die im gemeinsamen Haushalt mit der
+betreffenden Person leben;
 h) den
 Namen
 und
@@ -117,9 +118,9 @@ hinterlegen.
 2 Wer verpflichtet ist, sich für einen Aufenthalt anzumelden, hat eine
 amtliche Bescheinigung über die Hinterlegung des Heimatscheines in der
 Niederlassungsgemeinde abzugeben (Hinterlegungsbescheinigung).
-3 Sind ein Ehegatte oder minderjährige Kinder vorhanden, ist die
-Ankunftserklärung durch die Vorlage des Familienbüchleins oder eines
-Familienscheins zu vervollständigen.
+3 Sind ein Ehegatte, ein eingetragener Partner oder minderjährige Kinder
+vorhanden, ist die Ankunftserklärung durch die Vorlage eines
+Familienausweises oder eines Partnerschaftsausweises zu vervollständigen.
 Art. 9
 Bescheinigung
 1
@@ -289,7 +290,7 @@ anfechtbar. Die Gemeinde ist beschwerdeberechtigt.
 Einsprache zu erheben.
 Art. 23
 Strafbestimmungen
-1 Mit Haft oder Busse wird bestraft, wer:
+1 Mit Busse wird bestraft, wer:
 a) die ihm durch dieses Gesetz auferlegten Anmeldungen nicht oder nicht
 innerhalb der vorgeschriebenen Fristen vornimmt;
 b) absichtlich unzutreffende Anmeldungen macht;
@@ -300,8 +301,7 @@ e) Daten verwendet, auf die er kein Anrecht hat;
 f) erhaltene Auskünfte missbräuchlich verwendet.
 2 Die Strafe wird vom Oberamtmann gemäss dem Strafverfahrensrecht
 ausgesprochen.
-3 In besonders leichten Fällen kann von einer Bestrafung des
-Zuwiderhandelnden Umgang genommen werden.
+3…
 VI. Ausländer
 Art. 24
 Anmeldung
@@ -313,16 +313,14 @@ unverzüglich an das Amt weiterleitet.
 2 Die Ausländer haben ein nach Bundesrecht anerkanntes Ausweispapier
 und gegebenenfalls die Aufenthalts- oder Niederlassungsbewilligung
 vorzuweisen.
-
+3 Das Amt übermittelt der Gemeinde und dem Oberamt eine Kopie der dem
+Ausländer erteilten Bewilligung.
 7
 
 Einwohnerkontrolle – G
 
 114.21.1
 
-3 Das Amt übermittelt der Gemeinde und dem Oberamt eine Kopie der dem
-
-Ausländer erteilten Bewilligung.
 Art. 25
 Pflicht des Vermieters oder Beherbergers
 Der Vermieter oder Beherberger ist verpflichtet, die Ankunft und den
@@ -362,6 +360,7 @@ b) Einführungsgesetz zum Strafgesetzbuch
 Das Einführungsgesetz vom 9. Mai 1974 zum Strafgesetzbuch wird wie
 folgt geändert:
 ...
+
 8
 
 Einwohnerkontrolle – G
