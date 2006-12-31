@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "741.01.1"
 title: "RÈGLEMENT d'application de la loi vaudoise sur la circulation routière"
 lang: "fr"
-version: "1994-09-28"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b9aa1f58-be82-4e4f-ad04-3a13df38c0ba/html"
+version: "2007-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/59f7129a-b615-41ea-b5f6-9d21a092a46f/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19388"
 format: "portal-html"
 ---
@@ -81,21 +81,21 @@ arrête
 
 ###### Art. 8 Manifestations sportives et non sportives[^12]
 
-<sup>1</sup> Les manifestations sportives pédestres, de ski, de chevaux ou de véhicules (traîneaux, bobsleighs, luges, trottinettes, «caisses à savon» , etc.) ne peuvent être organisées qu'avec l'autorisation du Département de la justice, de la police et des affaires militaires.
+<sup>1</sup> Les manifestations sportives pédestres, cyclistes, motorisées ou de véhicules (trottinettes, "caisses à savon", rollers, etc.) ne peuvent être organisées qu'avec l'autorisation de la Police cantonale.
 
 <sup>2</sup> Les articles 52 LCR[^1] , 94 et 95 OCR[^2] sont applicables par analogie.
 
-<sup>3</sup> Les manifestations non sportives telles que cortèges, carnavals, abbayes, etc., empruntant les routes cantonales en excédant l'usage commun, ne peuvent être organisées qu'avec l'autorisation de la gendarmerie, laquelle a compétence pour restreindre ou détourner la circulation jusqu'à huit jours (art. 3, al. 6, LCR, art. 107, al. 4, OSR[^3] , art. 25 et 26 de la loi sur les routes)[^13] .
+<sup>3</sup> Les manifestations non sportives, empruntant les routes cantonales en excédent l'usage commun, ne peuvent être organisées qu'avec l'autorisation de la Police cantonale, laquelle a compétence pour restreindre ou détourner la circulation jusqu'à huit jours (art.3, al.6, LCR, art. 107, al. 4, OSR[^3] , art. 25 et 26 de la loi sur les routes)[^13] .
 
-<sup>4</sup> L'arrêté du 22 juillet 1970 fixant les émoluments et frais dus pour certaines interventions de la police cantonale est applicable.
+<sup>4</sup> Le règlement du 23 mars 1995 fixant les frais dus pour certaines interventions de la police cantonale[^14] et le règlement du 8 janvier 2001 fixant les émoluments en matière administrative[^15] sont applicables.
 
-# Chapitre IV Polices municipales (art. 2, ch. 7, et 12 LVCR)[^14]
+# Chapitre IV Polices municipales (art. 2, ch. 7, et 12 LVCR)[^16]
 
-###### Art. 9 Principe[^15]
+###### Art. 9 Principe[^17]
 
 <sup>1</sup> Sont seules autorisées à exercer la police de la circulation au sens des articles 2, chiffre 7, et 12 LVCR, soit d'une part à s'occuper de la régulation du trafic et, d'autre part, à constater et dénoncer les infractions dans la mesure prévue aux articles 10 à 19 du présent chapitre, les communes qui en font la demande, dont les agents de nationalité suisse ont reçu une formation adéquate et qui sont colloqués dans l'une des catégories définies ci-dessous.
 
-###### Art. 10 Définitions et compétences[^16]
+###### Art. 10 Définitions et compétences[^18]
 
 <sup>1</sup> Font partie de la première catégorie les communes dont le ou les agents sont pourvus d'un uniforme et doivent tout leur temps à leurs tâches de police.
 
@@ -104,13 +104,13 @@ arrête
 - a. les contraventions mentionnées à l'article 14 LVCR ;
 - b. les contraventions définies dans l'annexe I de l'OAO, à l'exception du dépassement de la vitesse imposée par un signal ou fixée par la loi.
 
-###### Art. 11 Catégorie II[^17]
+###### Art. 11 Catégorie II[^19]
 
 <sup>1</sup> Font partie de la deuxième catégorie les communes dont le ou les agents ont reçu une formation suffisante en matière de circulation routière.
 
 <sup>2</sup> Pour autant qu'il n'y ait pas eu d'accident, ces agents sont compétents pour constater et dénoncer les contraventions aux règles fédérales et cantonales en matière de circulation routière, à l'exception du dépassement de la vitesse imposée par un signal ou fixée par la loi.
 
-###### Art. 12 Catégorie III[^18]
+###### Art. 12 Catégorie III[^20]
 
 <sup>1</sup> Font partie de la troisième catégorie les communes qui remplissent les conditions fixées à l'article 11 et dont le corps de police assure une permanence et dispose du personnel instruit, ainsi que du matériel nécessaire pour procéder aux constats d'accidents.
 
@@ -124,7 +124,7 @@ arrête
 - a. les infractions réprimées par les articles 95, 96, 97, chiffre 1, alinéas 1 et 3, LCR et par l'article 145 OAC ;
 - b. les infractions réprimées par l'article 92, alinéa 1, LCR, pour autant que les opérations d'enquête ne dépassent pas le territoire communal.
 
-###### Art. 13 Catégorie IV[^19]
+###### Art. 13 Catégorie IV[^21]
 
 <sup>1</sup> Font partie de la quatrième catégorie les communes dont le corps de police assure un service permanent et dispose d'une majorité d'agents spécialisés en matière de circulation routière, ainsi que des installations et du matériel adéquats.
 
@@ -135,7 +135,7 @@ arrête
 - a. les infractions réprimées par les articles 95, 96, 97 chiffre 1, alinéas 1 et 3, LCR et l'article 145 OAC ;
 - b. les infractions réprimées par l'article 92, alinéa 1, LCR pour autant que les opérations d'enquête ne dépassent pas le territoire communal.
 
-###### Art. 14[^20]
+###### Art. 14[^22]
 
 <sup>1</sup> La compétence des agents des communes colloquées dans la catégorie IV peut s'étendre au constat et à la dénonciation des infractions réprimées par l'article 91 LCR, pour autant que les conditions suivantes soient remplies :
 
@@ -147,17 +147,17 @@ arrête
 
 <sup>2</sup> Dans tous les cas où ces conditions ne sont pas remplies, les agents municipaux s'assurent de l'usager en cause, préservent si nécessaire les lieux et font appel à la police cantonale, qui dirige l'enquête et à laquelle ils remettent un rapport sur leurs premières constatations.
 
-###### Art. 15 Contrôle de la vitesse[^21]
+###### Art. 15 Contrôle de la vitesse[^23]
 
 <sup>1</sup> A condition qu'ils aient été instruits et qu'ils disposent du matériel adéquat, conformément aux instructions fédérales concernant le contrôle de la vitesse, les agents des communes classées dans les catégories III et IV peuvent constater et dénoncer les infractions aux limitations de la vitesse imposées par un signal ou fixées par la loi.
 
-###### Art. 16 Catégorie V[^22]
+###### Art. 16 Catégorie V[^24]
 
 <sup>1</sup> Font partie de la cinquième catégorie les communes dont le corps de police comprend une ou plusieurs sections spécialisées dans la police de la circulation, assurant un service en permanence et disposant de l'ensemble des installations et du matériel adéquats.
 
 <sup>2</sup> Ces agents sont compétents pour constater et dénoncer tous les délits et contraventions aux règles fédérales et cantonales en matière de circulation routière.
 
-###### Art. 17 Cumul de contravention avec crime ou délit[^23]
+###### Art. 17 Cumul de contravention avec crime ou délit[^25]
 
 <sup>1</sup> Si, au cours d'un constat opéré par la police municipale d'une commune classée en catégorie I, II, III ou IV, il appert que l'une des personnes impliquées a commis un crime ou un délit poursuivi d'office, pour le constat duquel la police municipale n'est pas compétente, celle-ci fait appel à la police cantonale.
 
@@ -165,17 +165,17 @@ arrête
 
 <sup>3</sup> La police communale peut toujours faire appel à la police cantonale si des circonstances particulières le justifient.
 
-###### Art. 18 Compétence territoriale[^24]
+###### Art. 18 Compétence territoriale[^26]
 
 <sup>1</sup> Les agents des polices municipales ne peuvent procéder à des contrôles, à des constats ou à l'enlèvement de véhicules (art. 26 LVCR) qu'à l'intérieur des localités du territoire communal et sur les routes et chemins communaux du territoire communal ; le Département de la justice, de la police et des affaires militaires peut toutefois accorder des dérogations à cette règle lorsque les circonstances locales particulières les justifient.
 
 <sup>2</sup> Ces agents peuvent cependant procéder à des constats hors de ces limites si, au cours d'un déplacement ou lorsqu'ils sont appelés à régler le trafic en dehors d'une localité, ils voient se commettre une infraction sur le territoire communal.
 
-###### Art. 19 Fixation des compétences[^25]
+###### Art. 19 Fixation des compétences[^27]
 
 <sup>1</sup> Sur proposition du Département de la justice, de la police et des affaires militaires, le Conseil d'Etat fixe dans un arrêté spécial la liste des communes autorisées à exercer la police de la circulation et leur répartition dans les catégories définies aux articles 10 à 16 ci-dessus.
 
-###### Art. 20 Communes non colloquées[^26]
+###### Art. 20 Communes non colloquées[^28]
 
 <sup>1</sup> Dans les communes ne faisant partie d'aucune des cinq catégories susmentionnées, l'autorité municipale peut habiliter un ou plusieurs de ses membres ou employés à constater et dénoncer, dans les limites de l'article 18 ci-dessus et selon les règles ordinaires de la procédure en matière de sentences municipales les contraventions aux règles suivantes:
 
@@ -190,7 +190,7 @@ arrête
 
 <sup>4</sup> Les formulaires de dénonciation doivent être soumis à l'approbation du commandant de la police cantonale.
 
-###### Art. 21 Directives[^27]
+###### Art. 21 Directives[^29]
 
 <sup>1</sup> Le Département de la justice, de la police et des affaires militaires peut donner aux communes des directives ou des instructions en matière de police de la circulation routière.
 
@@ -198,13 +198,13 @@ arrête
 
 # Chapitre V Signalisation routière (art. 4 LVCR)
 
-###### Art. 22 Délégation de compétence[^28]
+###### Art. 22 Délégation de compétence[^30]
 
 <sup>1</sup> Les municipalités qui désirent obtenir une délégation de compétence en matière de signalisation routière en font la demande au Département des travaux publics.
 
 <sup>2</sup> Ce département fixe les conditions auxquelles la délégation de compétence est accordée.
 
-###### Art. 23 Frais relatifs à la signalisation routière[^29]
+###### Art. 23 Frais relatifs à la signalisation routière[^31]
 
 <sup>1</sup> Les frais de pose et d'entretien des signaux routiers incombent:
 
@@ -220,15 +220,15 @@ Les frais d'apposition et d'entretien des marques nécessaires au trafic en mouv
 
 <sup>2</sup> Les communes peuvent bénéficier d'un subside de l'Etat de 30 % au maximum pour les frais d'achat des signaux routiers dont la pose le long des routes cantonales à l'intérieur des localités est exigée par le trafic de transit. Il en va de même pour l'apposition de marques sur les routes cantonales à l'intérieur des traversées de localités.
 
-<sup>3</sup> Le taux du subside est fixé en fonction de l'importance du trafic de transit et de la capacité financière de la commune (art. 140a de la loi sur les communes[^30] ).
+<sup>3</sup> Le taux du subside est fixé en fonction de l'importance du trafic de transit et de la capacité financière de la commune (art. 140a de la loi sur les communes[^32] ).
 
 # Chapitre VI Durée du travail et du repos des conducteurs professionnels (art. 5. LVCR)
 
-###### Art. 24 Délivrance du livret de travail[^31]
+###### Art. 24 Délivrance du livret de travail[^33]
 
 <sup>1</sup> Le livret de travail est délivré par les recettes de district et les feuilles du registre de la durée du travail, de la conduite et du repos par le Service de l'emploi contre paiement de leur prix.
 
-###### Art. 25 Dispense de l'obligation de remplir le livret de travail[^32]
+###### Art. 25 Dispense de l'obligation de remplir le livret de travail[^34]
 
 <sup>1</sup> Le Service de l'emploi est l'autorité cantonale compétente pour accorder, dans les cas prévus par l'article 19 OTR, les dispenses de l'obligation de remplir le livret de travail.
 
@@ -236,19 +236,19 @@ Les frais d'apposition et d'entretien des marques nécessaires au trafic en mouv
 
 <sup>3</sup> …
 
-###### Art. 26 Conducteurs de taxis[^33] – a) Compétence communale
+###### Art. 26 Conducteurs de taxis[^35] – a) Compétence communale
 
 <sup>1</sup> Pour les conducteurs de taxis, les communes urbaines peuvent édicter des prescriptions dérogeant aux articles 5, 6, 8, 9, 11, 12, 17, 18 et 21 OTR .
 
 <sup>2</sup> Ces prescriptions doivent être soumises à l'approbation du Conseil d'Etat et de l'autorité fédérale.
 
-###### Art. 27 b) Cartes de contrôle[^34]
+###### Art. 27 b) Cartes de contrôle[^36]
 
 <sup>1</sup> A la demande d'une commune, le Service de l'emploi peut prescrire que les conducteurs de taxis doivent être munis de cartes de contrôle.
 
 <sup>2</sup> Ces cartes de contrôle doivent être soumises à l'approbation du Service de l'emploi ainsi qu'à l'autorité fédérale.
 
-###### Art. 28 Contrôles[^35]
+###### Art. 28 Contrôles[^37]
 
 <sup>1</sup> Le contrôle de l'exécution de l'OTR et des dispositions du présent chapitre est exercé :
 
@@ -259,7 +259,7 @@ Les frais d'apposition et d'entretien des marques nécessaires au trafic en mouv
 
 # Chapitre VII Commission consultative de circulation (CCC) (art. 6 LVCR)
 
-###### Art. 29 Composition[^36]
+###### Art. 29 Composition[^38]
 
 <sup>1</sup> La Commission consultative de circulation est présidée par le chef du Service des routes et des autoroutes.
 
@@ -282,7 +282,7 @@ Les frais d'apposition et d'entretien des marques nécessaires au trafic en mouv
 
 <sup>3</sup> Le secrétariat de la commission est assuré par le Service des routes et des autoroutes.
 
-###### Art. 30 Procédure[^37]
+###### Art. 30 Procédure[^39]
 
 <sup>1</sup> La commission fixe elle-même sa procédure.
 
@@ -292,71 +292,71 @@ Les frais d'apposition et d'entretien des marques nécessaires au trafic en mouv
 
 # Chapitre VIII
 
-###### Art. 31 …[^38]
+###### Art. 31 …[^40]
 
-###### Art. 32 …[^39]
+###### Art. 32 …[^41]
 
-###### Art. 33 …[^40]
+###### Art. 33 …[^42]
 
-###### Art. 34 …[^41]
+###### Art. 34 …[^43]
 
-###### Art. 35 …[^42]
+###### Art. 35 …[^44]
 
-###### Art. 36 …[^43]
+###### Art. 36 …[^45]
 
-###### Art. 37 …[^44]
+###### Art. 37 …[^46]
 
-###### Art. 38 …[^45]
+###### Art. 38 …[^47]
 
-###### Art. 39 …[^46]
+###### Art. 39 …[^48]
 
-###### Art. 40 …[^47]
+###### Art. 40 …[^49]
 
-###### Art. 41 …[^48]
+###### Art. 41 …[^50]
 
-###### Art. 42 …[^49]
+###### Art. 42 …[^51]
 
-###### Art. 43 …[^50]
+###### Art. 43 …[^52]
 
-###### Art. 44 …[^51]
+###### Art. 44 …[^53]
 
-###### Art. 45 …[^52]
+###### Art. 45 …[^54]
 
-###### Art. 46 …[^53]
+###### Art. 46 …[^55]
 
 # Chapitre IX Communication des dénonciations (art. 11 et 12 LVCR)
 
 ###### Art. 47 A l'autorité de répression
 
-<sup>1</sup> Toute dénonciation pour une infraction aux règles fédérales ou cantonales sur la circulation routière[^54] , à l'exception des infractions mentionnées dans l'annexe I de l'OAO[^55] , est transmise sans délai à l'autorité de répression compétente au sens des articles 14 à 19 LVCR[^4] .
+<sup>1</sup> Toute dénonciation pour une infraction aux règles fédérales ou cantonales sur la circulation routière[^56] , à l'exception des infractions mentionnées dans l'annexe I de l'OAO[^57] , est transmise sans délai à l'autorité de répression compétente au sens des articles 14 à 19 LVCR[^4] .
 
 <sup>2</sup> La dénonciation d'une infraction mentionnée dans l'annexe I de l'OAO n'est transmise à l'autorité de répression compétente que dans les cas où l'amende d'ordre prévue n'a pas été perçue sur place ou payée dans le délai de réflexion de 10 jours de l'article 7, alinéa 2, LAO .
 
-###### Art. 48 A l'autorité administrative[^56]
+###### Art. 48 A l'autorité administrative[^58]
 
 <sup>1</sup> A part les amendes d'ordre, toute dénonciation d'une infraction aux règles fédérales ou cantonales sur la circulation routière est transmise au Service des automobiles .
 
 # Chapitre X Communication des condamnations (art. 27 LVCR)
 
-###### Art. 49 …[^57]
+###### Art. 49 …[^59]
 
-###### Art. 50 …[^58]
+###### Art. 50 …[^60]
 
-###### Art. 51 Ordonnances, jugements ou arrêts des autorités judiciaires[^59]
+###### Art. 51 Ordonnances, jugements ou arrêts des autorités judiciaires[^61]
 
 <sup>1</sup> Les autorités judiciaires communiquent au Département de la justice, de la police et des affaires militaires (casier judiciaire) et au Service des automobiles tous leurs arrêts, jugements ou ordonnances de condamnation ou de non-lieu rendus en raison d'infraction aux règles fédérales ou cantonales sur la circulation routière.
 
 # Chapitre XI Cycles
 
-###### Art. 52 Délivrance des vignettes[^60]
+###### Art. 52 Délivrance des vignettes[^62]
 
 <sup>1</sup> Les vignettes pour les cycles sont délivrées par le Service des automobiles et par les bureaux de distribution qu'il aura désignés.
 
 # Chapitre XII Dispositions pénales
 
-###### Art. 53 …[^61]
+###### Art. 53 …[^63]
 
-###### Art. 54[^62]
+###### Art. 54[^64]
 
 <sup>1</sup> Celui qui organise une manifestation sportive ou non sportive sans avoir demandé l'autorisation nécessaire ou qui ne se conforme pas aux conditions de celle-ci,
 
@@ -366,9 +366,9 @@ Les frais d'apposition et d'entretien des marques nécessaires au trafic en mouv
 
 ###### Art. 55 Poursuite des infractions
 
-<sup>1</sup> La poursuite des infractions se fait conformément à la loi sur les contraventions[^63] .
+<sup>1</sup> La poursuite des infractions se fait conformément à la loi sur les contraventions[^65] .
 
-<sup>2</sup> La poursuite des infractions tombant sous le coup de la loi pénale ou de dispositions pénales de droit fédéral en matière de circulation routière[^64] demeure réservée.
+<sup>2</sup> La poursuite des infractions tombant sous le coup de la loi pénale ou de dispositions pénales de droit fédéral en matière de circulation routière[^66] demeure réservée.
 
 # Chapitre XIII Dispositions finales
 
@@ -406,61 +406,61 @@ Les frais d'apposition et d'entretien des marques nécessaires au trafic en mouv
 [^11]: Historique: Modif. 10 du 06.04.1994 (Modification Al. 2; entrée en vigueur au 06.04.1994)
 [^12]: Historique: Modif. 3 du 02.06.1982 (Modification Art. 8; entrée en vigueur au 02.06.1982) / Modif. 10 du 06.04.1994 (Modification Al. 2,3; entrée en vigueur au 06.04.1994; Introduction Al. 4; entrée en vigueur au 06.04.1994) / Modif. 13 du 13.12.2006 (Modification Al. 1-4; entrée en vigueur au 01.01.2007)
 [^13]: Loi du 10.12.1991 sur les routes (BLV 725.01)
-[^14]: Historique: Modif. 15 du 19.12.2011 (Modification ; entrée en vigueur au 01.01.2012)
-[^15]: Historique: Modif. 3 du 02.06.1982 (Modification Art. 9; entrée en vigueur au 02.06.1982) / Modif. 15 du 19.12.2011 (Abrogation Art. 9; entrée en vigueur au 01.01.2012)
-[^16]: Historique: Modif. 15 du 19.12.2011 (Abrogation Art. 10; entrée en vigueur au 01.01.2012)
-[^17]: Historique: Modif. 8 du 17.04.1991 (Modification Al. 1; entrée en vigueur au 17.04.1991) / Modif. 15 du 19.12.2011 (Abrogation Art. 11; entrée en vigueur au 01.01.2012)
-[^18]: Historique: Modif. 10 du 06.04.1994 (Modification Al. 2; entrée en vigueur au 06.04.1994; Introduction Al. 3; entrée en vigueur au 06.04.1994) / Modif. 15 du 19.12.2011 (Abrogation Art. 12; entrée en vigueur au 01.01.2012)
-[^19]: Historique: Modif. 10 du 06.04.1994 (Modification Al. 2,3; entrée en vigueur au 06.04.1994) / Modif. 15 du 19.12.2011 (Modification Al. 1,2; entrée en vigueur au 01.01.2012; Abrogation Al. 3; entrée en vigueur au 01.01.2012)
-[^20]: Historique: Modif. 12 du 28.09.1994 (Modification Al. 1 b; entrée en vigueur au 28.09.1994) / Modif. 15 du 19.12.2011 (Modification Al. t,1,2; entrée en vigueur au 01.01.2012)
-[^21]: Historique: Modif. 15 du 19.12.2011 (Modification Al. 1; entrée en vigueur au 01.01.2012)
-[^22]: Historique: Modif. 15 du 19.12.2011 (Modification Al. t,1; entrée en vigueur au 01.01.2012; Abrogation Al. 2; entrée en vigueur au 01.01.2012)
-[^23]: Historique: Modif. 15 du 19.12.2011 (Modification Al. 1,2,3; entrée en vigueur au 01.01.2012)
-[^24]: Historique: Modif. 15 du 19.12.2011 (Abrogation Art. 18; entrée en vigueur au 01.01.2012)
-[^25]: Historique: Modif. 15 du 19.12.2011 (Abrogation Art. 19; entrée en vigueur au 01.01.2012)
-[^26]: Historique: Modif. 3 du 02.06.1982 (Modification Art. 20; entrée en vigueur au 02.06.1982) / Modif. 10 du 06.04.1994 (Modification Al. 1,2; entrée en vigueur au 06.04.1994; Introduction Al. 3,4; entrée en vigueur au 06.04.1994) / Modif. 15 du 19.12.2011 (Modification Al. 1-4; entrée en vigueur au 01.01.2012)
-[^27]: Historique: Modif. 15 du 19.12.2011 (Modification Al. 1; entrée en vigueur au 01.01.2012)
-[^28]: Historique: Modif. 16 du 21.11.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
-[^29]: Historique: Modif. 3 du 02.06.1982 (Modification Art. 23; entrée en vigueur au 02.06.1982)
-[^30]: Loi du 28.02.1956 sur les communes (BLV 175.11)
-[^31]: Historique: Modif. 10 du 06.04.1994 (Modification Art. 24; entrée en vigueur au 06.04.1994) / Modif. 16 du 21.11.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
-[^32]: Historique: Modif. 3 du 02.06.1982 (Modification Al. 1; entrée en vigueur au 02.06.1982) / Modif. 10 du 06.04.1994 (Modification Al. 1; entrée en vigueur au 06.04.1994; Abrogation Al. 2,3; entrée en vigueur au 06.04.1994) / Modif. 16 du 21.11.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
-[^33]: Historique: Modif. 3 du 02.06.1982 (Modification Al. 1; entrée en vigueur au 02.06.1982) / Modif. 10 du 06.04.1994 (Modification Al. 1; entrée en vigueur au 06.04.1994)
-[^34]: Historique: Modif. 10 du 06.04.1994 (Modification Art. 27; entrée en vigueur au 06.04.1994) / Modif. 16 du 21.11.2012 (Modification Al. 1,2; entrée en vigueur au 01.01.2013)
-[^35]: Historique: Modif. 10 du 06.04.1994 (Modification Al. 1 ch.2; entrée en vigueur au 06.04.1994) / Modif. 16 du 21.11.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
-[^36]: Historique: Modif. 1 du 17.03.1978 (Modification Art. 29; entrée en vigueur au 17.03.1978) / Modif. 3 du 02.06.1982 (Modification Art. 29; entrée en vigueur au 02.06.1982) / Modif. 7 du 23.03.1990 (Modification Art. 29; entrée en vigueur au 23.03.1990) / Modif. 11 du 13.07.1994 (Modification Art. 29; entrée en vigueur au 13.07.1994) / Modif. 15 du 19.12.2011 (Modification Al. 1,2; entrée en vigueur au 01.01.2012) / Modif. 16 du 21.11.2012 (Modification Al. 1-3; entrée en vigueur au 01.01.2013)
-[^37]: Historique: Modif. 16 du 21.11.2012 (Modification Al. 2; entrée en vigueur au 01.01.2013)
-[^38]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 31; entrée en vigueur au 01.07.1991)
-[^39]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 32; entrée en vigueur au 01.07.1991)
-[^40]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 33; entrée en vigueur au 01.07.1991)
-[^41]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 34; entrée en vigueur au 01.07.1991)
-[^42]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 35; entrée en vigueur au 01.07.1991)
-[^43]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 36; entrée en vigueur au 01.07.1991)
-[^44]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 37; entrée en vigueur au 01.07.1991)
-[^45]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 38; entrée en vigueur au 01.07.1991)
-[^46]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 39; entrée en vigueur au 01.07.1991)
-[^47]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 40; entrée en vigueur au 01.07.1991)
-[^48]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 41; entrée en vigueur au 01.07.1991)
-[^49]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 42; entrée en vigueur au 01.07.1991)
-[^50]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 43; entrée en vigueur au 01.07.1991)
-[^51]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 44; entrée en vigueur au 01.07.1991)
-[^52]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 45; entrée en vigueur au 01.07.1991)
-[^53]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 46; entrée en vigueur au 01.07.1991)
-[^54]: Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01), ordonnance du 13.11.1962 sur les règles de la circulation routière (RS 741.11) et loi du 25.11.1974 sur la circulation routière (BLV 741.01)
-[^55]: Ordonnance du 04.03.1996 sur les amendes d'ordre (RS 741.031)
-[^56]: Historique: Modif. 6 du 22.10.1986 (Modification Al. 2; entrée en vigueur au 22.10.1986) / Modif. 10 du 06.04.1994 (Modification Art. 48; entrée en vigueur au 06.04.1994) / Modif. 16 du 21.11.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
-[^57]: Historique: Modif. 6 du 22.10.1986 (Modification Art. 49; entrée en vigueur au 22.10.1986) / Modif. 10 du 06.04.1994 (Abrogation Art. 49; entrée en vigueur au 06.04.1994)
-[^58]: Historique: Modif. 6 du 22.10.1986 (Modification Art. 50; entrée en vigueur au 22.10.1986) / Modif. 10 du 06.04.1994 (Abrogation Art. 50; entrée en vigueur au 06.04.1994)
-[^59]: Historique: Modif. 16 du 21.11.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
-[^60]: Historique: Modif. 5 du 02.03.1984 (Modification Al. 1; entrée en vigueur au 02.03.1984) / Modif. 10 du 06.04.1994 (Modification Art. 52; entrée en vigueur au 06.04.1994) / Modif. 16 du 21.11.2012 (Abrogation Art. 52; entrée en vigueur au 01.01.2013)
-[^61]: Historique: Modif. 2 du 29.08.1979 (Abrogation Art. 53; entrée en vigueur au 29.08.1979)
-[^62]: Historique: Modif. 3 du 02.06.1982 (Modification Art. 54; entrée en vigueur au 02.06.1982) / Modif. 10 du 06.04.1994 (Modification Al. 1,2; entrée en vigueur au 06.04.1994; Abrogation Al. 3; entrée en vigueur au 06.04.1994)
-[^63]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^64]: Voir art. 90 ss de la loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01)
-[^65]: Code pénal suisse du 21.12.1937, RS 311.0
-[^66]: Règlement du 08.01.2001 fixant les émoluments en matière administrative (BLV 172.55.1)
-[^67]: Ordonnance du 19.06.1995 sur la durée du travail et du repos des conducteurs professionnels de véhicules automobiles (RS 822.221) et ordonnance du 06.05.1981 sur la durée du travail et du repos des conducteurs professionnels de véhicules légers affectés au transport de personnes et de voitures de tourisme lourdes (RS 822.222)
-[^68]: Voir l'organigramme de l'Etat de Vaud
-[^69]: Règlement du 23.03.1995 fixant les frais dus pour certaines interventions de la police cantonale (BLV 133.12.1)
+[^14]: Règlement du 23.03.1995 fixant les frais dus pour certaines interventions de la police cantonale (BLV 133.12.1)
+[^15]: Règlement du 08.01.2001 fixant les émoluments en matière administrative (BLV 172.55.1)
+[^16]: Historique: Modif. 15 du 19.12.2011 (Modification ; entrée en vigueur au 01.01.2012)
+[^17]: Historique: Modif. 3 du 02.06.1982 (Modification Art. 9; entrée en vigueur au 02.06.1982) / Modif. 15 du 19.12.2011 (Abrogation Art. 9; entrée en vigueur au 01.01.2012)
+[^18]: Historique: Modif. 15 du 19.12.2011 (Abrogation Art. 10; entrée en vigueur au 01.01.2012)
+[^19]: Historique: Modif. 8 du 17.04.1991 (Modification Al. 1; entrée en vigueur au 17.04.1991) / Modif. 15 du 19.12.2011 (Abrogation Art. 11; entrée en vigueur au 01.01.2012)
+[^20]: Historique: Modif. 10 du 06.04.1994 (Modification Al. 2; entrée en vigueur au 06.04.1994; Introduction Al. 3; entrée en vigueur au 06.04.1994) / Modif. 15 du 19.12.2011 (Abrogation Art. 12; entrée en vigueur au 01.01.2012)
+[^21]: Historique: Modif. 10 du 06.04.1994 (Modification Al. 2,3; entrée en vigueur au 06.04.1994) / Modif. 15 du 19.12.2011 (Modification Al. 1,2; entrée en vigueur au 01.01.2012; Abrogation Al. 3; entrée en vigueur au 01.01.2012)
+[^22]: Historique: Modif. 12 du 28.09.1994 (Modification Al. 1 b; entrée en vigueur au 28.09.1994) / Modif. 15 du 19.12.2011 (Modification Al. t,1,2; entrée en vigueur au 01.01.2012)
+[^23]: Historique: Modif. 15 du 19.12.2011 (Modification Al. 1; entrée en vigueur au 01.01.2012)
+[^24]: Historique: Modif. 15 du 19.12.2011 (Modification Al. t,1; entrée en vigueur au 01.01.2012; Abrogation Al. 2; entrée en vigueur au 01.01.2012)
+[^25]: Historique: Modif. 15 du 19.12.2011 (Modification Al. 1,2,3; entrée en vigueur au 01.01.2012)
+[^26]: Historique: Modif. 15 du 19.12.2011 (Abrogation Art. 18; entrée en vigueur au 01.01.2012)
+[^27]: Historique: Modif. 15 du 19.12.2011 (Abrogation Art. 19; entrée en vigueur au 01.01.2012)
+[^28]: Historique: Modif. 3 du 02.06.1982 (Modification Art. 20; entrée en vigueur au 02.06.1982) / Modif. 10 du 06.04.1994 (Modification Al. 1,2; entrée en vigueur au 06.04.1994; Introduction Al. 3,4; entrée en vigueur au 06.04.1994) / Modif. 15 du 19.12.2011 (Modification Al. 1-4; entrée en vigueur au 01.01.2012)
+[^29]: Historique: Modif. 15 du 19.12.2011 (Modification Al. 1; entrée en vigueur au 01.01.2012)
+[^30]: Historique: Modif. 16 du 21.11.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
+[^31]: Historique: Modif. 3 du 02.06.1982 (Modification Art. 23; entrée en vigueur au 02.06.1982)
+[^32]: Loi du 28.02.1956 sur les communes (BLV 175.11)
+[^33]: Historique: Modif. 10 du 06.04.1994 (Modification Art. 24; entrée en vigueur au 06.04.1994) / Modif. 16 du 21.11.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
+[^34]: Historique: Modif. 3 du 02.06.1982 (Modification Al. 1; entrée en vigueur au 02.06.1982) / Modif. 10 du 06.04.1994 (Modification Al. 1; entrée en vigueur au 06.04.1994; Abrogation Al. 2,3; entrée en vigueur au 06.04.1994) / Modif. 16 du 21.11.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
+[^35]: Historique: Modif. 3 du 02.06.1982 (Modification Al. 1; entrée en vigueur au 02.06.1982) / Modif. 10 du 06.04.1994 (Modification Al. 1; entrée en vigueur au 06.04.1994)
+[^36]: Historique: Modif. 10 du 06.04.1994 (Modification Art. 27; entrée en vigueur au 06.04.1994) / Modif. 16 du 21.11.2012 (Modification Al. 1,2; entrée en vigueur au 01.01.2013)
+[^37]: Historique: Modif. 10 du 06.04.1994 (Modification Al. 1 ch.2; entrée en vigueur au 06.04.1994) / Modif. 16 du 21.11.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
+[^38]: Historique: Modif. 1 du 17.03.1978 (Modification Art. 29; entrée en vigueur au 17.03.1978) / Modif. 3 du 02.06.1982 (Modification Art. 29; entrée en vigueur au 02.06.1982) / Modif. 7 du 23.03.1990 (Modification Art. 29; entrée en vigueur au 23.03.1990) / Modif. 11 du 13.07.1994 (Modification Art. 29; entrée en vigueur au 13.07.1994) / Modif. 15 du 19.12.2011 (Modification Al. 1,2; entrée en vigueur au 01.01.2012) / Modif. 16 du 21.11.2012 (Modification Al. 1-3; entrée en vigueur au 01.01.2013)
+[^39]: Historique: Modif. 16 du 21.11.2012 (Modification Al. 2; entrée en vigueur au 01.01.2013)
+[^40]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 31; entrée en vigueur au 01.07.1991)
+[^41]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 32; entrée en vigueur au 01.07.1991)
+[^42]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 33; entrée en vigueur au 01.07.1991)
+[^43]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 34; entrée en vigueur au 01.07.1991)
+[^44]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 35; entrée en vigueur au 01.07.1991)
+[^45]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 36; entrée en vigueur au 01.07.1991)
+[^46]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 37; entrée en vigueur au 01.07.1991)
+[^47]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 38; entrée en vigueur au 01.07.1991)
+[^48]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 39; entrée en vigueur au 01.07.1991)
+[^49]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 40; entrée en vigueur au 01.07.1991)
+[^50]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 41; entrée en vigueur au 01.07.1991)
+[^51]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 42; entrée en vigueur au 01.07.1991)
+[^52]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 43; entrée en vigueur au 01.07.1991)
+[^53]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 44; entrée en vigueur au 01.07.1991)
+[^54]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 45; entrée en vigueur au 01.07.1991)
+[^55]: Historique: Modif. 9 du 21.06.1991 (Abrogation Art. 46; entrée en vigueur au 01.07.1991)
+[^56]: Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01), ordonnance du 13.11.1962 sur les règles de la circulation routière (RS 741.11) et loi du 25.11.1974 sur la circulation routière (BLV 741.01)
+[^57]: Ordonnance du 04.03.1996 sur les amendes d'ordre (RS 741.031)
+[^58]: Historique: Modif. 6 du 22.10.1986 (Modification Al. 2; entrée en vigueur au 22.10.1986) / Modif. 10 du 06.04.1994 (Modification Art. 48; entrée en vigueur au 06.04.1994) / Modif. 16 du 21.11.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
+[^59]: Historique: Modif. 6 du 22.10.1986 (Modification Art. 49; entrée en vigueur au 22.10.1986) / Modif. 10 du 06.04.1994 (Abrogation Art. 49; entrée en vigueur au 06.04.1994)
+[^60]: Historique: Modif. 6 du 22.10.1986 (Modification Art. 50; entrée en vigueur au 22.10.1986) / Modif. 10 du 06.04.1994 (Abrogation Art. 50; entrée en vigueur au 06.04.1994)
+[^61]: Historique: Modif. 16 du 21.11.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
+[^62]: Historique: Modif. 5 du 02.03.1984 (Modification Al. 1; entrée en vigueur au 02.03.1984) / Modif. 10 du 06.04.1994 (Modification Art. 52; entrée en vigueur au 06.04.1994) / Modif. 16 du 21.11.2012 (Abrogation Art. 52; entrée en vigueur au 01.01.2013)
+[^63]: Historique: Modif. 2 du 29.08.1979 (Abrogation Art. 53; entrée en vigueur au 29.08.1979)
+[^64]: Historique: Modif. 3 du 02.06.1982 (Modification Art. 54; entrée en vigueur au 02.06.1982) / Modif. 10 du 06.04.1994 (Modification Al. 1,2; entrée en vigueur au 06.04.1994; Abrogation Al. 3; entrée en vigueur au 06.04.1994)
+[^65]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^66]: Voir art. 90 ss de la loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01)
+[^67]: Code pénal suisse du 21.12.1937, RS 311.0
+[^68]: Ordonnance du 19.06.1995 sur la durée du travail et du repos des conducteurs professionnels de véhicules automobiles (RS 822.221) et ordonnance du 06.05.1981 sur la durée du travail et du repos des conducteurs professionnels de véhicules légers affectés au transport de personnes et de voitures de tourisme lourdes (RS 822.222)
+[^69]: Voir l'organigramme de l'Etat de Vaud
 [^70]: Loi fédérale du 18.03.2016 sur les amendes d'ordre (RS 314.1)
 [^71]: Ordonnance du 19.06.1995 concernant les exigences techniques requises pour les véhicules routiers (RS 741.41)
