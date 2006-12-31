@@ -1,324 +1,316 @@
 ---
 jurisdiction: "ZH"
 number: "331"
-title: "Gesetz über das kantonale Strafrecht und den Vollzug von Strafen und Massnahmen"
+title: "Straf- und Justizvollzugsgesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://zh.odat.ch/cc/331-051.html"
+version: "2007-01-01"
+source: "https://zh.odat.ch/cc/331-063.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22445"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Gesetz über das kantonale Strafrecht und den Vollzug von Strafen und Massnahmen (Kantonales Straf- und Vollzugsgesetz/StVG)
+Straf- und Justizvollzugsgesetz (StJVG)
 
-(vom 30. Juni 1974)[^1]
+(vom 19. Juni 2006)[^1]
 
-# I. Teil: Kantonales Strafrecht
+Der Kantonsrat,
 
-## 1. Abschnitt: Allgemeine Bestimmungen
+nach Einsichtnahme in die Anträge des Regierungsrates vom 6. Dezember 2005[^2] und der Kommission für Justiz und öffentliche Sicherheit vom 9. Mai 2006,
 
-###### § 1 Geltungsbereich
+auf der Grundlage der Revision des Schweizerischen Strafgesetzbuches[^3] vom 13. Dezember 2002 und des Jugendstrafgesetzes vom 20. Juni 2003[^4],
 
-Die nachfolgenden Bestimmungen finden auf das dem Kanton gemäss Art. 335 des Schweizerischen Strafgesetzbuches (StGB[^2]) vorbehaltene Strafrecht Anwendung.
+beschliesst:
 
-###### § 2 Allgemeine Bestimmungen des StGB
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Die allgemeinen Bestimmungen des Strafgesetzbuches über Verbrechen, Vergehen und Übertretungen (Art. 1 bis 110 StGB[^2]) finden auf das kantonale Strafrecht Anwendung.
+###### § 1 Gegenstand
 
-Für leichte Übertretungen des kantonalen Rechtes kann jedoch an Stelle der Busse ein Verweis ausgesprochen werden.
+Dieses Gesetz ergänzt den Deliktskatalog des Schweizerischen Strafgesetzbuches[^3] im Bereich der Übertretungen und regelt den Vollzug der strafrechtlichen Sanktionen (Justizvollzug).
 
-###### § 3 Strafbestimmungen anderer Gesetze
+###### § 2 Verhältnis zum StGB und JStG
 
-Die Bestimmungen des Strafgesetzbuches über dessen Verhältnis zu den Vorschriften der übrigen Bundesgesetze (Art. 333 und 334 StGB[^3]) finden sinngemäss auch auf das kantonale Recht Anwendung.
+<sup>1</sup> Die allgemeinen Bestimmungen des Strafgesetzbuches[^3] sowie das Jugendstrafgesetz[^4] gelten auch für alle nach kantonalem Recht strafbaren Handlungen. Ausdrücklich abweichende Bestimmungen bleiben vorbehalten.
 
-## 2. Abschnitt: Besondere Bestimmungen
+<sup>2</sup> Die Bestimmungen des Strafgesetzbuches[^3] (Art. 333 und 334) und des Jugendstrafgesetzes[^4] über dessen Verhältnis zu den Vorschriften anderer Bundesgesetze gelten sinngemäss für das kantonale Strafrecht.
 
-§§ 4–6.[^4]
+<sup>3</sup> Der Regierungsrat kann durch Verordnung Bestimmungen über die Gegenstände erlassen, für die das Strafgesetzbuch[^3] eine Verordnungskompetenz des Bundesrates begründet, soweit dieser keine Vorschriften erlässt.
 
-###### § 7 Unterlassung von Anzeigen
+###### § 3 Zuständige Direktion
 
-Wer in der Notwehr oder in einem Notstand einen Menschen getötet oder schwer verletzt hat und es unterlässt, den Vorfall sofort einer Behörde anzuzeigen, wird mit Busse bestraft.
+Direktion im Sinne dieses Gesetzes ist die für den Justizvollzug zuständige Direktion des Regierungsrates.
 
-###### § 8 Ausbeutung der Leichtgläubigkeit
+# 2. Abschnitt: Kantonales Übertretungsstrafrecht
 
-Wer gewerbsmässig die Leichtgläubigkeit der Leute durch Wahrsagen, insbesondere Traumdeuten, Kartenschlagen, durch Geisterbeschwören oder Anleitung zum Schatzgraben ausbeutet,
+###### § 4 Unterlassung von Anzeigen
 
-- wer sich öffentlich zur Ausübung solcher Künste anbietet, wird mit Busse oder Haft bestraft.
+Wer in Notwehr oder in einem Notstand einen Menschen getötet oder schwer verletzt hat und es unterlässt, den Vorfall sofort einer Behörde anzuzeigen, wird mit Busse bestraft.
 
-###### § 8a[^5] Missbrauch von akademischen Bezeichnungen und Titeln
+###### § 5 Ausbeutung der Leichtgläubigkeit
 
-Wer ohne Bewilligung der zuständigen Direktion des Regierungsrates für eine Institution oder Aktivität die Bezeichnung Universität, Universitätsinstitut, Fakultät, Hochschule, Fachhochschule oder eine andere akademische Bezeichnung in deutscher oder in einer anderen Sprache verwendet,
+Mit Busse wird bestraft, wer
 
-- wer ohne Bewilligung der zuständigen Direktion des Regierungsrates akademische Grade oder Titel verleiht,
-- wer unbefugterweise einen akademischen Grad oder Titel führt, wird mit Haft oder Busse nicht unter Fr. 2000 bestraft. Im Wiederholungsfall ist die Strafe Haft und Busse.
+- a. gewerbsmässig die Leichtgläubigkeit der Leute ausbeutet durch
+  - 1. Wahrsagen, insbesondere Traumdeuten oder Kartenschlagen,
+  - 2. Geisterbeschwörung,
+  - 3. Anleitung zum Schatzgraben,
+- b. sich öffentlich zur Ausübung von Tätigkeiten gemäss lit. a Ziff. 1–3 anbietet.
 
-###### § 9 Ruhestörung, Trunkenheit
+###### § 6 Missbrauch von akademischen Bezeichnungen und Titeln
 
-Wer durch Lärm oder Geschrei die Nachtruhe in grober Weise stört,
+Mit Busse nicht unter Fr. 2000 wird bestraft, wer
 
-- wer im Zustand der Betrunkenheit öffentlich Sitte und Anstand in grober Weise verletzt, wird mit Busse oder mit Haft bestraft.
+- a. ohne Bewilligung der dafür zuständigen Direktion des Regierungsrates für eine Institution oder Aktivität die Bezeichnung Universität, Universitätsinstitut, Fakultät, Hochschule, Fachhochschule oder eine andere akademische Bezeichnung in deutscher oder in einer anderen Sprache verwendet,
+- b. ohne Bewilligung der dafür zuständigen Direktion des Regierungsrates akademische Grade oder Titel verleiht,
+- c. unbefugterweise einen akademischen Grad oder Titel führt.
 
-###### § 10 Schreckung der Bevölkerung
+###### § 7 Ruhestörung
 
-Wer die Bevölkerung wissentlich durch falsche Nachrichten in Angst und Schrecken versetzt[^6],
+Mit Busse wird bestraft, wer
 
-- wer eine Menschenmenge ohne Grund, namentlich durch falschen Feueralarm, erschreckt, wird mit Haft oder Busse bestraft. Handelt der Täter fahrlässig, so wird er mit Busse bestraft.
+- a. durch Lärm oder Geschrei die Nachtruhe in grober Weise stört,
+- b. in berauschtem Zustand öffentlich Sitte und Anstand in grober Weise verletzt.
 
-###### § 11 Landstreicherei, Bettel
+###### § 8 Schreckung der Bevölkerung
 
-Wer aus Arbeitsscheu mittellos im Lande herumzieht,
+Mit Busse wird bestraft, wer
 
-- wer aus Arbeitsscheu bettelt oder Kinder oder Personen, die von ihm abhängig sind, zum Bettel ausschickt, wird mit Haft bestraft. Dem Täter kann gemäss Art. 53 StGB[^2] die elterliche Gewalt entzogen werden. Ist der Täter ein Ausländer, so kann neben der Hauptstrafe auf Landesverweisung (Art. 55 StGB[^2]) erkannt werden.
+- a. die Bevölkerung durch falsche Nachrichten in Angst und Schrecken versetzt,
+- b. eine Menschenmenge ohne Grund erschreckt, insbesondere durch falschen Feueralarm.
 
-###### § 11a[^7] Vermummungsverbot
+###### § 9 Betteln
 
-Wer sich bei bewilligungspflichtigen Versammlungen, Demonstrationen und sonstigen Menschenansammlungen auf öffentlichem Grund unkenntlich macht, wird mit Haft oder Busse bestraft. Die Untersuchung und Beurteilung der Übertretung steht dem Statthalteramt zu.
+Wer bettelt oder Kinder oder Personen, die von ihr oder ihm abhängig sind, zum Betteln schickt, wird mit Busse bestraft.
 
-Es können Ausnahmen bewilligt werden.
+###### § 10 Vermummungsverbot
 
-###### § 12 Beschädigung von Bekanntmachungen
+<sup>1</sup> Wer sich bei bewilligungspflichtigen Versammlungen, Demonstrationen und sonstigen Menschenansammlungen auf öffentlichem Grund unkenntlich macht, wird mit Busse bestraft. Die Untersuchung und Beurteilung der Übertretung steht dem Statthalteramt zu.
 
-Wer öffentlich angeschlagene amtliche Bekanntmachungen oder mit behördlicher Bewilligung angebrachte Plakate widerrechtlich wegnimmt, abreisst, entstellt oder besudelt, wird mit Busse oder mit Haft bestraft.
+<sup>2</sup> Es können Ausnahmen bewilligt werden.
 
-###### § 13 Unbefugtes Bestellen, Herstellen und Liefern von Stempeln
+###### § 11 Beschädigung von Bekanntmachungen
 
-Wer, ohne dazu berechtigt zu sein, behördliche Stempel bestellt,
+Wer öffentlich angeschlagene amtliche Bekanntmachungen oder mit behördlicher Bewilligung angebrachte Plakate widerrechtlich wegnimmt, abreisst, entstellt oder besudelt, wird mit Busse bestraft.
 
-- wer, obgleich die Berechtigung des Bestellers zweifelhaft oder der Zweck verdächtig ist, Stempel von Behörden oder Firmen anfertigt oder liefert, wird mit Haft oder mit Busse bestraft.
+###### § 12 Unbefugter Umgang mit Stempeln
 
-###### § 14 Verbrecherwerkzeug
+Mit Busse wird bestraft, wer
 
-Wer Diebes- und Mordwerkzeug in Gewahrsam hat oder von einem andern verwahren lässt oder es einem andern überlässt, obwohl er weiss oder damit rechnen muss, dass das Werkzeug zur Verwendung bei Diebstahl, Raub oder Tötung bestimmt ist, wird, wenn die Tat nicht nach andern Vorschriften mit schwererer Strafe bedroht ist, mit Haft oder Busse bestraft. Die Werkzeuge sind einzuziehen.
+- a. behördliche Stempel bestellt, ohne dazu berechtigt zu sein,
+- b. Stempel von Behörden oder Firmen anfertigt oder liefert, obgleich die Berechtigung des Bestellers zweifelhaft oder der Zweck verdächtig ist.
 
-###### § 15 Waffenhandel und Waffentragen
+###### § 13 Verbrecherwerkzeug
 
-Der Regierungsrat erlässt, unter Vorbehalt der Militärgesetzgebung, durch Verordnung die im öffentlichen Interesse und zum Schutze des Publikums gebotenen Vorschriften über den Handel mit Waffen und Munition, über den Waffenbesitz und das Waffentragen[^8].
+Wer Diebes- oder Mordwerkzeug in Gewahrsam hat oder von einer anderen Person verwahren lässt oder es einer solchen überlässt, obwohl er weiss oder damit rechnen muss, dass das Werkzeug zur Verwendung bei Diebstahl, Raub oder Tötung bestimmt ist, wird, wenn die Tat nicht nach anderer Vorschrift mit schwererer Strafe bedroht ist, mit Busse bestraft. Das Werkzeug wird eingezogen.
 
-Wer diesen Vorschriften zuwiderhandelt, wird mit Busse oder mit Haft bestraft.
+# 3. Abschnitt: Der Justizvollzug
 
-Die Verordnung des Regierungsrates bedarf der Genehmigung durch den Kantonsrat.
+## A. Zuständigkeiten
 
-# II. Teil: Der Vollzug von Strafen und Massnahmen
+###### § 14 Grundsatz
 
-## 1. Abschnitt: Anordnung des Vollzugs
+<sup>1</sup> Der Direktion obliegen alle im Zusammenhang mit dem Vollzug strafrechtlicher Sanktionen anfallenden Aufgaben und Entscheide, die nicht ausdrücklich anderen Instanzen übertragen sind.
 
-###### § 16[^9] Zuständigkeit, Grundsatz
+<sup>2</sup> Der Regierungsrat bezeichnet die Angelegenheiten, deren Erledigung er einer Amtsstelle überträgt.
 
-Der Regierungsrat bezeichnet unter Vorbehalt besonderer Bestimmungen die für den Vollzug von Strafurteilen und Strafbefehlen zuständige Behörde.
+###### § 15 Besondere Zuständigkeiten – a. Geldstrafen und Bussen
 
-###### § 17 Nebenstrafen
+Der Regierungsrat regelt unter Vorbehalt von § 352 StPO[^5] die Zuständigkeit für den Bezug von Bussen und Geldstrafen in einer Verordnung. Er kann eine einzige Stelle mit dem Bezug betrauen.
 
-Die Vollzugsbehörde erlässt die erforderlichen Anordnungen und Mitteilungen für den Vollzug der Nebenstrafen. Das Statthalteramt am Wohnsitz des Verurteilten vollzieht das Wirtshausverbot.
+###### § 16 b. Massnahmen im Sinne von Art. 68 ff. StGB
 
-###### § 18 Bussen, Übertretungsstrafen
+Das Gericht, das eine Massnahme im Sinne von Art. 68–73 StGB[^3] verhängt, ist für deren Vollzug zuständig.
 
-Die Zuständigkeit für den Bussenvollzug wird, unter Vorbehalt von § 22, durch gemeinsame Verordnung[^10] des Regierungsrates und des Obergerichts geregelt.
+###### § 17 Richterliche Entscheide
 
-...[^11]
+<sup>1</sup> Dem Gericht übertragene Entscheide nach einer Verurteilung fällt die Instanz, deren Entscheid in Rechtskraft erwachsen ist.
 
-Der Vollzug der durch Umwandlung einer Busse angeordneten Haft unterbleibt, wenn der Gebüsste die Busse vor Antritt der Haftstrafe bezahlt.
+<sup>2</sup> Begehren sind schriftlich zu stellen und zu begründen. Die Direktion hat Parteistellung.
 
-###### § 19 Ordnungsbussen im Strassenverkehr
+###### § 18 Fachkommission
 
-Die von den Polizeiorganen erhobenen bundesrechtlichen Ordnungsbussen im Strassenverkehr[^12] fallen demjenigen Gemeinwesen zu, dessen Polizeikorps sie erhoben hat. Wird das ordentliche Strafverfahren durchgeführt, so gelten die allgemeinen Vorschriften für die Übertretungsstrafen.
+Der Regierungsrat ist für die Wahl der Kommission im Sinne von Art. 62 d und 64 b StGB[^3] zuständig. Er regelt die Einzelheiten in einer Verordnung.
 
-###### § 20[^13] Massnahmenvollzug
+###### § 19 Justizvollzugskommission
 
-Die Vollzugsbehörde vollzieht Urteile und Einstellungsverfügungen, in denen Massnahmen nach Art. 42–44 und 100<sup>bis</sup>
+Der Regierungsrat kann zur Beratung in grundsätzlichen Fragen eine Justizvollzugskommission bestellen, die sich aus Vertreterinnen und Vertretern der Strafjustiz und der Politik zusammensetzt.
 
-StGB[^2] angeordnet sind. Sie trifft die anschliessenden, vom Bundesrecht der zuständigen Behörde übertragenen Entscheide.
+## B. Vollzugsbestimmungen
 
-###### § 21[^13] Bedingte Entlassung bei Freiheitsstrafen
+###### § 20 Vollzugsziel
 
-Die Vollzugsbehörde ist zuständig für die bedingte Entlassung bei Freiheitsstrafen und die anschliessenden Entscheide, welche das Bundesrecht nicht dem Richter überträgt.
+<sup>1</sup> Ziel des Vollzugs strafrechtlicher Sanktionen ist die Vermeidung von Rückfällen. Die Verurteilten werden soweit als möglich darin unterstützt, ihre Fähigkeit zur Führung eines straffreien Lebens zu verbessern.
 
-###### § 22 Richterliche Entscheide
+<sup>2</sup> Der Vollzug freiheitsentziehender Sanktionen ist auf die schrittweise Rückkehr in die Lebensumstände in Freiheit ausgerichtet. Massnahmen zum Schutz der Allgemeinheit, des Personals und der Mitgefangenen bleiben vorbehalten.
 
-Entscheide nach der Urteilsfällung, welche das Bundesrecht dem Richter überträgt, fällt die Behörde, welche das Urteil, den Strafbefehl oder die Strafverfügung rechtskräftig erlassen oder bestätigt hat.
+<sup>3</sup> Die verurteilte Person hat daran mitzuwirken, das Vollzugsziel zu erreichen.
 
-Die Begehren sind schriftlich zu stellen und zu begründen. Die Vollzugsbehörde ist Partei.[^13]
+###### § 21 Vollzugsbeginn bei Freiheitsentzug
 
-###### § 23 Vollzugsbeginn bei Freiheitsentzug
+<sup>1</sup> Eine vollstreckbare Freiheitsstrafe oder freiheitsentziehende Massnahme ist sofort zu vollziehen, wenn Fluchtgefahr oder eine erhebliche Gefährdung des Massnahmezweckes oder der Öffentlichkeit besteht.
 
-Eine vollstreckbare Freiheitsstrafe oder freiheitsentziehende Massnahme ist sofort zu vollziehen, wenn Fluchtgefahr oder eine erhebliche Gefährdung des Massnahmezweckes oder der Öffentlichkeit besteht.
+<sup>2</sup> In den übrigen Fällen wird ein Straf- oder Massnahmeantrittsbefehl erlassen.
 
-In den übrigen Fällen erlässt die Vollzugsbehörde einen Strafantrittsbefehl. Wenn besondere Umstände es rechtfertigen, kann sie einen Aufschub bewilligen.
+###### § 22 Sicherheitshaft
 
-Auf Gesuch des Opfers einer Straftat, durch welche dieses in seiner körperlichen, sexuellen oder psychischen Integrität unmittelbar beeinträchtigt worden ist, wird es von der Vollzugsbehörde über den Straf- und Massnahmenantritt des Verurteilten, seine Beurlaubung und über seine Entlassung orientiert. Von dieser Mitteilung wird dem Verurteilten keine Kenntnis gegeben.[^14]
+<sup>1</sup> Eine verurteilte Person kann vor der Einweisung in eine geeignete Vollzugseinrichtung in Sicherheitshaft gesetzt werden, wenn eine vollstreckbare freiheitsentziehende Massnahme aus folgenden Gründen sofort vollzogen werden muss:
 
-###### § 24 Sicherheitshaft
+- a. Fluchtgefahr,
+- b. erhebliche Gefährdung des Massnahmezweckes oder
+- c. erhebliche Gefährdung der Öffentlichkeit.
 
-Sind die Voraussetzungen von § 23 Abs. 1 gegeben, so kann die Vollzugsbehörde den Verurteilten vor der Einweisung in eine Vollzugsanstalt in Sicherheitshaft setzen.
+<sup>2</sup> In Fällen von Art. 95 Abs. 5 StGB[^3] kann dem für die Rückversetzung in den Massnahmevollzug zuständigen Gericht die Anordnung von Sicherheitshaft beantragt werden, wenn ernsthaft zu erwarten ist, dass die entlassene Person neue Straftaten begeht.
 
-###### § 25 Strafregister
+<sup>3</sup> Die Sicherheitshaft wird nach den Regeln des Vollzugs von Freiheitsstrafen durchgeführt.
 
-Das kantonale Strafregister wird bei der für das Justizwesen zuständigen Direktion geführt. Der Regierungsrat erlässt eine Verordnung[^15].[^16]
+###### § 23 Anwendung unmittelbaren Zwangs
 
-Löschungen, welche das Bundesrecht nicht dem Registerführer zuweist, ordnet die nach § 22 zuständige Stelle an. Über die Löschung ausländischer Entscheide befindet das Obergericht.
+<sup>1</sup> Physischer oder anderer unmittelbar wirksamer Zwang darf angewendet werden,
 
-###### § 26 Übernahme und Abtretung des Vollzugs
+- a. um Personal, Inhaftierte oder andere mit einer Justizvollzugseinrichtung in Beziehung stehende Personen vor einer erheblichen Gefahr zu schützen oder
+- b. um die Flucht von in Haft oder im Massnahmevollzug befindlichen Personen zu verhindern oder um flüchtige Personen wieder zu ergreifen.
 
-Die Vollzugsbehörde kann den Vollzug von Strafen und Massnahmen auswärtiger Behörden übernehmen und ihn an solche übertragen, wenn dies im Interesse des Betroffenen, seiner Angehörigen oder der Öffentlichkeit liegt. Die vom Bundesrecht nicht dem Richter vorbehaltenen Entscheidungsbefugnisse können gleichfalls abgetreten oder übernommen werden.[^13]
+<sup>2</sup> Unmittelbar wirksamer Zwang darf in einer Justizvollzugseinrichtung oder in deren Umfeld ferner angewendet werden, um die betriebliche Sicherheit oder die betriebliche Ordnung aufrechtzuerhalten oder wiederherzustellen.
 
-Der Bussenbezug in anderen Kantonen erfolgt direkt durch die Vollzugsbehörden.
+###### § 24 Dienstleistungen
 
-###### § 27 Rechtsmittel
+<sup>1</sup> Die Direktion erbringt Dienstleistungen mit direktem Kontakt zu verurteilten oder vor der Verurteilung inhaftierten Personen mit eigenem Personal. Dazu gehören insbesondere
 
-Die Vollzugsanordnungen der Gerichte sind mit Rekurs gemäss Strafprozessordnung[^17] anfechtbar.[^13]
+- a. die medizinische Versorgung,
+- b. die psychiatrisch-psychologische Betreuung und Behandlung,
+- c. die soziale Beratung und seelsorgerische Hilfe sowie
+- d. die Ausbildung eingewiesener Verurteilter.
 
-Die Anordnungen der Verwaltungsbehörden sind an die vorgesetzte Behörde weiterziehbar. Der Rekursentscheid ist endgültig, sofern nicht der Weiterzug an eine richterliche Behörde offensteht.[^13]
+<sup>2</sup> Kann die Leistung nicht mit eigenem Personal erbracht werden, beauftragt die Direktion Sachverständige.
 
-Beruht die Umwandlung einer Busse in Haft nicht auf einem gerichtlichen Entscheid, kann der Betroffene gerichtliche Beurteilung bei der Behörde verlangen, welche er zur Beurteilung des Bussenentscheides hätte anrufen können.
+<sup>3</sup> Personen, die sich im Straf- oder Massnahmevollzug befinden, haben keinen Anspruch auf freie Wahl der Leistungserbringenden oder der Behandlungsmethode.
 
-###### § 28 Strafvollzugskommission
+###### § 25 Zustellung von Entscheiden
 
-Der Regierungsrat bestellt eine Strafvollzugskommission, die sich aus Sachverständigen und Vertretern des öffentlichen Lebens zusammensetzt. Sie berät den Regierungsrat und dessen zuständige Direktion in den wesentlichen Fragen des Vollzugs- und Anstaltswesens. Die Behandlung einzelner Sachgebiete kann Ausschüssen übertragen werden.
+<sup>1</sup> Gerichte und Strafbehörden stellen der Direktion ihre Urteile, Vollzugsentscheide und Strafbefehle unverzüglich zu, wenn diese
 
-## 2. Abschnitt: Durchführung des Vollzugs
+- a. auf eine unbedingte Freiheitsstrafe oder auf eine bedingte Freiheitsstrafe verbunden mit Bewährungshilfe oder Weisungen lauten und
+- b. rechtskräftig oder vor Eintritt der Rechtskraft vollziehbar sind.
 
-###### § 29 Vollzugseinrichtungen
+<sup>2</sup> Wird Sicherheitshaft oder deren Fortsetzung angeordnet, informiert das Gericht die Direktion sofort durch Zustellung des Urteilsdispositivs und der Haftverfügung.
 
-Der Regierungsrat vollzieht die Vorschriften des Bundesrechtes und die Anordnungen der Bundesbehörden über den Vollzug von Strafen und Massnahmen. Er bestimmt durch Verordnung[^18] die Anstalten für die einzelnen Straf- und Massnahmearten.
+<sup>3</sup> Lautet das Urteil oder der Vollzugsentscheid auf eine ambulante oder stationäre Massnahme und ist die verurteilte Person mit dem sofortigen Vollzugsantritt einverstanden, teilt das Gericht dem Amt diesen Entscheid unter Beilage der Akten unverzüglich mit.
 
-Er erlässt die erforderlichen Vorschriften für die Fälle vermehrter Freiheitsgewährung, welche das Bundesrecht zulässt, und für die ambulante Behandlung.
+###### § 26 Bekanntgabe von Personendaten – a. An Amtsstellen und Betroffene
 
-Er kann mit privaten Institutionen Vereinbarungen über den Vollzug von Strafen und Massnahmen treffen und dabei Bestimmungen im Sinne der §§ 30 und 31 erlassen. Der Betrieb solcher Institutionen kann mit Subventionen bis höchstens 80% der anrechenbaren Aufwendungen oder mit Pauschalbeiträgen entsprechenden Umfangs unterstützt werden.[^19]
+<sup>1</sup> Nach rechtskräftiger Verurteilung einer Person stellen Strafverfolgungsbehörden und Gerichte der für den Strafvollzug zuständigen Verwaltungseinheit auf deren Verlangen sämtliche für den Vollzug erforderlichen Akten zu.
 
-###### § 30 Vollzugsgrundsätze
+<sup>2</sup> Mitarbeitende der Direktion sind im Rahmen ihrer dienstlichen Tätigkeit berechtigt, alle über eine Person angelegten Untersuchungs-, Gerichts- und Vollzugsakten einzusehen, sofern dies für ihre konkrete Aufgabenerfüllung geeignet und erforderlich ist.
 
-Der Regierungsrat erlässt durch Verordnung[^18]
+<sup>3</sup> Jede Person hat Anspruch auf Zugang zu den über sie geführten Vollzugsakten. Nimmt sie ärztliche Hilfe in Anspruch, hat sie das Recht auf Zugang zu ihrer Krankengeschichte. § 18 des Datenschutzgesetzes[^6] bleibt vorbehalten.
 
-Bestimmungen über die Führung der Anstalten, die Rechte und Pflichten der Eingewiesenen und den Vollzug von Freiheitsstrafen und Massnahmen nach den Bestimmungen des Bundesrechtes und unter Beachtung der folgenden Vollzugsgrundsätze:
+<sup>4</sup> Die Vollzugsakten umfassen nebst den grundlegenden Akten des Untersuchungs- und Gerichtsverfahrens die für das Vollzugsverfahren wesentlichen Gutachten, Berichte, Protokolle und Verfügungen.
 
-- 1. Der Vollzug der Freiheitsstrafen und Massnahmen ist als Hilfe für die Eingliederung des Eingewiesenen in die Gesellschaft zu gestalten. Der Eingewiesene hat daran mitzuwirken, das Vollzugsziel zu erreichen.
-- 2. Die menschliche Würde des Eingewiesenen ist zu achten und zu schützen. Beim Vollzug sind unnötige Einschränkungen, die sich nicht aus dem Freiheitsentzug selbst ergeben, zu unterlassen.
-- 3. Bei längerem Freiheitsentzug ist der Eingewiesene beim Eintritt und, wenn erforderlich, auch später durch Fachkräfte daraufhin zu prüfen, mit welchen Förderungsmassnahmen und Behandlungen das Vollzugsziel erreicht werden kann.
-- 4. Dem Eingewiesenen ist eine angemessene Entschädigung für seine Arbeitsleistungen auszurichten. Diese Entschädigung ist für seine Bedürfnisse in der Anstalt sowie nach Möglichkeit zur Erfüllung seiner Verpflichtungen und zur Bildung einer Reserve für den Übergang in die Freiheit zu verwenden.
-- 5. Dem Eingewiesenen kann in geeigneten Fällen die Selbstbeschäftigung gestattet werden, insbesondere zur beruflichen Umschulung und Weiterbildung.
-- 6. Der Verkehr mit der Aussenwelt, insbesondere mit Ehegatten, Angehörigen und anderen geeigneten Personen, ist zu fördern; wenn es verantwortbar ist, wird er ohne Überwachung gestattet. Behördemitglieder, Vormünder und Sozialarbeiter können mit dem Eingewiesenen in der Regel unbeaufsichtigt verkehren.
-- 7. Die in der Verordnung aufzuführenden Disziplinarmassnahmen als Rechtsfolgen schuldhafter Pflichtverletzung sind auf die Erreichung des Vollzugszweckes auszurichten. Körperliche Einwirkungen, Dunkelarrest und ungenügende Ernährung sind ausgeschlossen. Arrest soll nur wegen schwerer oder wiederholter Verfehlungen verhängt werden.
+###### § 27 b. An Dritte
 
-###### § 31 Vorbehalte
+<sup>1</sup> Folgende Personen werden auf schriftliches Gesuch hin über den Straf- und Massnahmenantritt einer verurteilten Person, ihre Beurlaubung, Versetzung und Entlassung orientiert:
 
-Bei der Anwendung der Vollzugsgrundsätze von § 30 bleiben die Verfolgung des Straf- und Massnahmezweckes, der Schutz des Anstaltspersonals und der Miteingewiesenen sowie die Gebote der öffentlichen Sicherheit in jedem Falle vorbehalten.
+- a. Opfer von Straftaten des Verurteilten, wenn diese Taten sie in ihrer körperlichen, sexuellen oder psychischen Integrität beeinträchtigten,
+- b. andere Personen, die gegenüber der verurteilten Person ein höheres schutzwürdiges Interesse an der Information nachweisen können.
 
-In Kliniken können die Eingewiesenen nicht mehr Rechte als die übrigen Insassen beanspruchen.
+<sup>2</sup> Die Verurteilten werden über die Mitteilung nicht informiert.
 
-###### § 32 Ausbildung des Vollzugspersonals
+###### § 28 Kostenbeteiligung
 
-Dem Vollzugspersonal wird die erforderliche Fachausbildung vermittelt. Der Regierungsrat trifft die nötigen Anordnungen.
+Der verurteilten Person zustehende Versicherungsleistungen für Behandlungen werden zur Kostendeckung verwendet.
 
-Der Kanton kann besondere Fachschulen für das Vollzugspersonal errichten.
+###### § 29 Rechtsmittel
 
-###### § 33 Interkantonale Vereinbarungen
+<sup>1</sup> Die Vollzugsanordnungen der Gerichte sind mit Rekurs gemäss Strafprozessordnung[^5] anfechtbar.
 
-Der Regierungsrat kann mit andern Kantonen Vereinbarungen treffen[^20]
+<sup>2</sup> Die Anordnungen der Verwaltungsbehörden sind an die vorgesetzte Behörde weiterziehbar. Der Rekursentscheid ist endgültig, sofern nicht der Weiterzug an eine richterliche Behörde offen steht.
 
-- a) über den gemeinsamen Bau und Betrieb von Anstalten des Straf- und Massnahmenvollzuges, insbesondere einer sozialtherapeutischen Anstalt, sowie von Ausbildungsstätten für das Vollzugspersonal. Das Ausgabenbewilligungsrecht des Kantonsrates und der Stimmberechtigten bleibt vorbehalten;
-- b) über den Vollzug bestimmter Straf- und Massnahmenarten in ausserkantonalen Anstalten und die Übernahme des Vollzuges ausserkantonaler Strafen und Massnahmen. In den Vereinbarungen ist dahin zu wirken, dass beim Vollzug von Strafurteilen des Kantons Zürich in ausserkantonalen Anstalten die Vollzugsgrundsätze von § 30 zur Anwendung gelangen.
+###### § 30 Aufsichtsbeschwerde
 
-###### § 34[^16] Fürsorge, Schutzaufsicht
+Personen, die sich im Straf- oder Massnahmevollzug befinden, können gegen das Verhalten von Mitarbeitenden des Justizvollzugs bei der Leitung der betreffenden Verwaltungseinheit Beschwerde führen.
 
-Der zuständigen Direktion obliegt die Betreuung der Verurteilten und ihrer Familien sowie die Ausübung der Schutzaufsicht im Sinne des Strafgesetzbuches[^2].
+###### § 31 Vollzugsverordnung
 
-Zur Erfüllung dieser Aufgaben kann sie Privatpersonen und private Vereinigungen heranziehen. Die Tätigkeit solcher Vereinigungen kann mit Subventionen bis höchstens 80% der anrechenbaren Aufwendungen oder mit Pauschalbeiträgen entsprechenden Umfangs unterstützt werden.
+Der Regierungsrat regelt durch Verordnung:
 
-Der Regierungsrat regelt das Nähere durch Verordnung[^18].
+- a. die Verfahren zur Vorbereitung, Durchführung und Beendigung der gemeinnützigen Arbeit, der Freiheitsstrafen und Massnahmen sowie des vorzeitigen Straf- und Massnahmeantritts,
+- b. den Vollzug freiheitsentziehender Sanktionen in staatlichen Einrichtungen, insbesondere die Rechte und Pflichten der Verurteilten im Anstaltsalltag,
+- c. die Durchführung der Bewährungshilfe und der Weisungskontrolle,
+- d. die Rahmenbedingungen der Zusammenarbeit mit Privaten im Sinne von Art. 379 StGB[^3],
+- e. die Einzelheiten der Verpflichtung der verurteilten Person zur teilweisen Kostenübernahme gemäss Art. 380 StGB[^3].
 
-###### § 35 Verkehr mit Verteidigern
+###### § 32 Interkantonale Vereinbarungen
 
-Dem Strafgefangenen und dem zum Vollzug einer Massnahme in eine Anstalt Eingewiesenen ist der unbeaufsichtigte Verkehr mit Rechtsanwälten, die ein schweizerisches Patent besitzen, und den nach § 371 StPO[^17] gerichtlich bestellten Verteidigern gestattet. Vorbehalten bleibt § 18 StPO[^17]. Bei Missbrauch kann die Anstaltsleitung den unbeaufsichtigten Verkehr untersagen.
+Der Regierungsrat kann mit andern Kantonen Vereinbarungen treffen
 
-###### § 36 Rechtsmittel
+- a. über den Vollzug von Strafen und Massnahmen sowie der Bewährungshilfe durch ausserkantonale Anstalten und Dienste, die Übernahme des Vollzugs ausserkantonaler Sanktionen und die dabei zur Anwendung gelangenden Tarife,
+- b. zur Vereinheitlichung der Verfahrensvoraussetzungen für die gemeinnützige Arbeit, die Freiheitsstrafen und Massnahmen sowie den vorzeitigen Straf- und Massnahmeantritt,
+- c. zur Vereinheitlichung des Vollzugs von freiheitsentziehenden Sanktionen in staatlichen Einrichtungen,
+- d. zur gemeinsamen Planung eines bedarfsgerechten Platzangebots für freiheitsentziehende Sanktionen,
+- e. über den gemeinsamen Betrieb von Ausbildungseinrichtungen für das Vollzugspersonal,
+- f. über die Fachkommission gemäss § 18.
 
-Gegen Angestellte und Mitarbeiter der Anstalten und der anderen von diesem Abschnitt erfassten Stellen kann bei deren Leitung mündlich oder schriftlich Beschwerde erhoben werden.[^16]
+## C. Besondere Vorschriften über den Vollzug jugendstrafrechtlicher Sanktionen
 
-Die Anordnungen der Anstalts- und Gefängnisleitung sind an die vorgesetzte Behörde weiterziehbar. Der Rekursentscheid ist endgültig, sofern nicht ein Weiterzug an eine richterliche Behörde offensteht.[^13]
+###### § 33 Zuständigkeit – a. Im Allgemeinen
 
-## 3. Abschnitt: Die Vollzugskosten
+<sup>1</sup> Die Jugendanwältin oder der Jugendanwalt vollzieht Entscheide, mit denen Schutzmassnahmen oder Strafen des JStG[^4] angeordnet werden. Besondere Vorschriften bleiben vorbehalten.
 
-###### § 37[^13] Strafvollzugskosten
+<sup>2</sup> Die Jugendanwältin oder der Jugendanwalt zieht die Organe der Jugendhilfe bei, namentlich wenn diese sich mit dem Fall schon befasst haben.
 
-Die Kosten des Vollzugs von Freiheitsstrafen mit Einschluss der durch Urteil auf die Freiheitsstrafe angerechneten Untersuchungs- und Sicherheitshaft samt Nebenkosten trägt der Staat; § 30 Ziffer 4 bleibt vorbehalten. Der Verurteilte kann bei günstigen wirtschaftlichen Verhältnissen durch die Vollzugsbehörde ganz oder teilweise zum Ersatz verpflichtet werden.
+###### § 34 b. Entscheide der urteilenden Behörde
 
-###### § 38[^13] Massnahme-kosten
+Wo das Bundesrecht den Vollzugsentscheid einer urteilenden Behörde verlangt, ist jene Behörde zuständig, die den erstinstanzlichen Entscheid erlassen hat. § 384 StPO[^5] bleibt vorbehalten.
 
-Die Kosten des Vollzugs von Massnahmen samt Nebenkosten trägt der Staat; § 30 Ziffer 4 bleibt vorbehalten. Versicherungsleistungen werden zur Kostendeckung verwendet. Der Verurteilte kann bei günstigen wirtschaftlichen Verhältnissen durch die Vollzugsbehörden ganz oder teilweise zum Ersatz verpflichtet werden.
+###### § 35 Rechtsmittel
 
-###### § 39 Interkantonale Vereinbarungen
+<sup>1</sup> Entscheide im Vollzugsverfahren, die sich auf das Jugendstrafgesetz stützen, sind mit Rekurs gemäss Strafprozessordnung[^5] anfechtbar.
 
-Der Regierungsrat ist ermächtigt, mit andern Kantonen Vereinbarungen über die Aufteilung der Kosten abzuschliessen.
+<sup>2</sup> Andere Entscheide sind an die vorgesetzte Behörde weiterziehbar. Der Rekursentscheid ist endgültig, sofern nicht der Weiterzug an eine richterliche Behörde offen steht.
 
-###### § 40 Verfahren
+<sup>3</sup> Gegen Entscheide der Jugendanwältin oder des Jugendanwaltes als urteilende Behörde ist die Einsprache nach § 384 Abs. 5 StPO[^5] zulässig.
 
-Auf die Anordnungen dieses Abschnittes findet das Verwaltungsrechtspflegegesetz[^21]
+###### § 36 Strafvollzugskosten
 
-Anwendung.
+Die Direktion entscheidet auf Antrag der Jugendanwaltschaft über den Beitrag von Verurteilten an die Strafvollzugskosten.
 
-## 4. Abschnitt: Besondere Vorschriften über den Vollzug bei Kindern und Jugendlichen
+###### § 37 Massnahmevollzugskosten
 
-###### § 41 Zuständigkeit – a) Allgemein
+Die Direktion erhebt auf Grund der Abklärungen und des Antrages der Jugendanwaltschaft von Verurteilten und ihren Eltern angemessene Ersatzleistungen. Versicherungsleistungen und Schulbeiträge, auf welche Verurteilte einen Rechtsanspruch haben, werden zur Kostendeckung verwendet.
 
-Der Vollzug der Urteile und Erziehungsverfügungen obliegt dem Jugendanwalt, soweit nicht besondere Vorschriften bestehen. Er zieht die Organe der Jugendhilfe bei, namentlich wenn sie sich mit dem Fall schon befasst haben. Er kann die Schutzaufsicht und die Erziehungshilfe den Organen der Jugendhilfe oder geeigneten Vereinigungen und Privatpersonen übertragen.
+###### § 38 Vollzugsverordnung
 
-Der Jugendanwalt kann den Vollzug des Schularrestes der zuständigen Schulpflege übertragen.
+Der Regierungsrat regelt durch Verordnung:
 
-###### § 42 b) Entscheide der urteilenden Behörde
+- a. den Vollzug von Schutzmassnahmen und Strafen,
+- b. die Begleitung nach bedingter Entlassung,
+- c. den Kostenbezug.
 
-Wo das Bundesrecht den Vollzugsentscheid einer urteilenden Behörde verlangt, ist jene Behörde zuständig, welche erstinstanzlich das Urteil oder die Erziehungsverfügung erlassen hat.
+# 4. Abschnitt: Schlussbestimmungen
 
-Strafen und Massnahmen, welche nicht Gegenstand einer Erziehungsverfügung des Jugendanwaltes sein können, stehen dem Jugendgericht zu.
+###### § 39 Anordnung von Haft
 
-###### § 43[^13] Rechtsmittel
+Wo das kantonale Recht eine Bestrafung mit Haft vorsieht, kann nur Busse gemäss Art. 106 StGB[^3] ausgesprochen werden.
 
-Gegen Entscheide im Vollzugsverfahren ist der Rekurs an die vorgesetzte Behörde zulässig. Der Rekursentscheid ist endgültig, sofern nicht ein Weiterzug an eine richterliche Behörde offensteht.
+###### § 40 Übergangsbestimmungen – a. Geltendes Recht
 
-Gegen Entscheide des Jugendanwaltes als urteilende Behörde ist die Einsprache nach § 384 Abs. 3 StPO[^17] zulässig.
+<sup>1</sup> Dieses Gesetz gilt auch für rechtshängige Verfahren.
 
-###### § 44 Strafvollzugskosten
+<sup>2</sup> Die Dauer der Fristen, die im Zeitpunkt des Inkrafttretens laufen, richtet sich nach bisherigem Recht.
 
-Die Kosten des Vollzugs der Strafen trägt der Staat. Der Verurteilte und seine Eltern können auf Antrag der Jugendanwaltschaft von der zuständigen Direktion des Regierungsrates ganz oder teilweise zum Ersatz der Kosten verpflichtet werden, wenn sie sich in günstigen Verhältnissen befinden. Die Kosten werden von der Gerichtskasse der ersten Instanz bezogen.
+###### § 41 b. Zuständigkeit
 
-###### § 45 Massnahmenvollzugskosten
+<sup>1</sup> Die Zuständigkeit der Instanz, bei der ein Verfahren im Zeitpunkt des Inkrafttretens rechtshängig ist, beurteilt sich nach bisherigem Recht.
 
-Die Kosten des Massnahmenvollzuges trägt der Staat. Versicherungsleistungen werden zur Kostendeckung verwendet. Die zuständige Direktion des Regierungsrates erhebt auf Grund der Abklärungen und des Antrages der Jugendanwaltschaft vom Verurteilten und seinen Eltern angemessene Ersatzleistungen.
+<sup>2</sup> Für die Zulässigkeit eines Rechtsmittels und für die aufschiebende Wirkung ist der Zeitpunkt der Ausfällung des angefochtenen Entscheides massgebend.
 
-###### § 46 Verordnung
+###### § 42 Aufhebung bisherigen Rechts
 
-Der Regierungsrat kann über die Anwendung der vorstehenden Bestimmungen, insbesondere über den Schularrest, die Arbeitsleistung, die Einschliessung, den Massnahmenvollzug, die Erziehungshilfe und die Schutzaufsicht, Verordnungen erlassen.
+Mit Inkrafttreten dieses Gesetzes wird das Gesetz über das kantonale Strafrecht und den Vollzug von Strafen und Massnahmen vom 30. Juni 1974 aufgehoben.
 
-## 5. Abschnitt: Ergänzende Bestimmungen
-
-###### § 47 Stellvertretender Vollzug bundesrätlicher Befugnisse
-
-Der Regierungsrat kann durch Verordnung Bestimmungen über die Gegenstände erlassen, für welche das Strafgesetzbuch[^2] eine Verordnungskompetenz des Bundesrates begründet, soweit dieser keine Vorschriften erlässt.
-
-## Einführungs-, Übergangs- und Schlussbestimmungen
-
-- 1. Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft. Art. 32 Abs. 2 des bisherigen EG zum StGB bleibt bis zur gesonderten Aufhebung durch den Regierungsrat in Kraft[^3].
-- 2. Das Gesetz findet auch auf Verfahren Anwendung, die im Zeitpunkt seines Inkrafttretens rechtshängig sind. Die Dauer der Fristen, die im Zeitpunkt des Inkrafttretens laufen, richten sich nach bisherigem Recht.
-- 3. Die Zuständigkeit der Instanz, bei welcher ein Verfahren im Zeitpunkt des Inkrafttretens rechtshängig ist, beurteilt sich nach bisherigem Recht. Für die Zulässigkeit eines Rechtsmittels und für die aufschiebende Wirkung ist der Zeitpunkt der Ausfällung des angefochtenen Entscheides massgebend.
-- 4. Der Kantonsratsbeschluss vom 5. April 1948 über die Errichtung eines kantonalen Schutzaufsichtsamtes wird aufgehoben.
-
-[^1]: OS 45, 132 und GS II, 687. In Kraft seit 1. April 1975 (OS 45, 263).
-[^2]: SR 311.0.
-[^3]: Aufgehoben 30. Mai 1984 (OS 49, 71).
-[^4]: Aufgehoben durch G vom 10. Mai 2004 (OS 59, 238). In Kraft seit 1. Januar 2005 (OS 59, 381).
-[^5]: Eingefügt durch G vom 15. März 1998 (OS 54, 502). In Kraft seit 1. Oktober 1998 (OS 54, 672).
-[^6]: Vgl. Art. 258 StGB.
-[^7]: Eingefügt durch G vom 12. März 1995 (OS 53, 175). In Kraft seit 1. Juli 1995 (OS 53, 177).
-[^8]: 552.1.
-[^9]: Fassung gemäss Strafprozessordnung vom 1. September 1991 (OS 51, 851). In Kraft seit 1. Juli 1992 (OS 52, 23).
-[^10]: 331.41.
-[^11]: Aufgehoben durch Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
-[^12]: SR 741.031.
-[^13]: Fassung gemäss Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
-[^14]: Eingefügt durch EG zum Opferhilfegesetz vom 25. Juni 1995 (OS 53, 225). In Kraft seit 1. Januar 1996 (OS 53, 251).
-[^15]: 331.5.
-[^16]: Fassung gemäss G vom 10. Mai 2004 (OS 59, 238). In Kraft seit 1. Januar 2005 (OS 59, 381).
-[^17]: 321.
-[^18]: 331.1.
-[^19]: Fassung gemäss G vom 20. September 1999 (OS 55, 603). In Kraft seit 1. Februar 2000 (OS 56, 12).
-[^20]: 334.
-[^21]: 175.2.
+[^1]: OS 61, 391. Inkrafttreten: 1. Januar 2007 (OS 61, 420).
+[^2]: ABl 2005, 1483.
+[^3]: SR 311.0.
+[^4]: SR 311.1.
+[^5]: LS 321.
+[^6]: Heute § 23 des Gesetzes über die Information und den Datenschutz (IDG) vom 12. Februar 2007 (LS 170.4).
