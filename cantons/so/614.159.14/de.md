@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.14"
 title: "Steuerverordnung Nr. 14 - Bewertung der Naturalbezüge bei unselbständiger Erwerbstätigkeit"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/78409/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/78410/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15730"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Steuerverordnung Nr. 14
 
 Bewertung der Naturalbezüge bei
 unselbständiger Erwerbstätigkeit
-RRB vom 28. Januar 1986
+RRB vom 28. Januar 1986 (Stand 1. Januar 2007)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 21 Absatz 2, 118 Absatz 2 und 264 Absatz 2 des Gesetzes
@@ -33,50 +33,55 @@ anzuwenden:
 Tag
 Monat
 Jahr
-Franken
-Franken
-Franken
+Franken Franken Franken
 Frühstück
-4
-120
-1440
+3,50
+105
+1‘260
 Mittagessen
-9
-270
-3240
-Abendessen
-7
-210
-2520
-volle Verpflegung
-20
-600
-7200
-Unterkunft (Zimmer)
 10
 300
-3600
+3‘600
+Abendessen
+8
+240
+2‘880
+volle Verpflegung
+21,50
+645
+7‘740
+Unterkunft (Zimmer)
+11,50
+345
+4‘140
+3
 volle Verpflegung und Unterkunft
-30
-900
-10‘800
+33
+990
+11‘880 )
 1
 
 2
 
 Kommt der Arbeitgeber weitgehend auch für Kleider, Leibwäsche und
-Schuhe sowie für deren Unterhalt auf, so sind hierfür zusätzlich 90 Franken im Monat beziehungsweise 1080 Franken im Jahr anzurechnen.
+Schuhe sowie für deren Unterhalt auf, so sind hierfür zusätzlich 80 Fran4
+ken im Monat beziehungsweise 960 Franken im Jahr anzurechnen. )
 
 ________________
 1
 
 )
 )
-
+)
+4
+)
 2
+3
 
 BGS 614.11.
 § 2 Fassung vom 22. August 2000.
+§ 2 Absatz 1 Fassung vom 30. Oktober 2006.
+§ 2 Absatz 2 Fassung vom 30. Oktober 2006.
 
 1
 
@@ -84,94 +89,94 @@ BGS 614.11.
 1
 
 § 3. ) Kinder
+1
 Für Kinder sind in der Regel die nachstehenden Ansätze anzuwenden:
 Tag
-Jahr
 Monat
-Franken
-Franken
-Franken
-a) bis 6jährig:
+Jahr
+Franken Franken Franken
+a) bis 6jährig
 Frühstück
 1
 30
 360
 Mittagessen
-2
-60
-720
-Abendessen
-2
-60
-720
-volle Verpflegung
-5
-150
-1800
-2.50
+2,50
 75
 900
-Unterkunft (Zimmer)
-7.50
-225
-2700
-volle Verpflegung + Unterkunft
-b) über 6jährig bis 13jährig:
-Frühstück
+Abendessen
 2
 60
 720
-4.50
-135
-1620
-Mittagessen
-3.50
-105
-1260
-Abendessen
 volle Verpflegung
-10
-300
-3600
+5,50
+165
+1‘980
 Unterkunft (Zimmer)
-5
-150
-1800
-volle Verpflegung + Unterkunft
-15
-450
-5400
-c) über 13jährig bis 18jährig
-Frühstück
 3
 90
-1080
+1‘080
+volle Verpflegung und Unterkunft
+8,50
+255
+3‘060
+b) über 6jährig bis 13jährig
+Frühstück
+1,50
+45
+540
 Mittagessen
-7
-210
-2520
+5
+150
+1‘800
+Abendessen
+4
+120
+1‘440
+volle Verpflegung
+10,50
+315
+3‘780
+Unterkunft (Zimmer)
+6
+180
+2‘160
+volle Verpflegung und Unterkunft
+16.50
+495
+5‘940
+c) über 13jährig bis 18jährig
+Frühstück
+2,50
+75
+900
+Mittagessen
+7,50
+225
+2‘700
 Abendessen
 6
 180
-2160
+2‘160
 volle Verpflegung
 16
 480
-5760
+5‘760
 Unterkunft (Zimmer)
-8
-240
-2880
-volle Verpflegung + Unterkunft
-24
-720
-8640
+9
+270
+3‘240
+2
+volle Verpflegung und Unterkunft
+25
+750
+9‘000 )
 2
 
 Massgebend ist das Alter des Kindes am Ende der Steuerperiode. Bei
 Familien mit mehr als 3 Kindern sind vom Totalwert der Kinderansätze
 abzuziehen: bei 4 Kindern 10%, bei 5 Kindern 20%, bei 6 und mehr Kindern 30%.
-bis 2
+bis 3
 
 § 3 . ) Wohnung und Zusatzleistungen
 1
@@ -185,12 +190,15 @@ ________________
 
 )
 )
+)
 
 2
+3
 
 2
 
 § 3 Fassung vom 22. August 2000.
+§ 3 Absatz 1 Fassung vom 30. Oktober 2006.
 bis
 § 3 eingefügt am 31. Januar 1994.
 
@@ -207,20 +215,21 @@ a) Erwachsene:
 Wohnungseinrichtung
 70
 840
-Heizung und Beleuchtung
-50
-600
+1
+60
+720
+Heizung und Beleuchtung )
 Reinigung von Kleidung und Wohnung
 10
 120
 b) Für Kinder gelten unabhängig vom Alter
-1
+2
 die halben Ansätze für Erwachsene. )
 § 4.
 Inkrafttreten
-2
-Diese Verordnung tritt am 1. Januar 1986 in Kraft ). Die Steuerweisung
 3
+Diese Verordnung tritt am 1. Januar 1986 in Kraft ). Die Steuerweisung
+4
 Nr. 14 vom 27. November 1984 ) wird auf diesen Zeitpunkt aufgehoben.
 
 ________________
@@ -228,20 +237,23 @@ ________________
 
 )
 )
+)
 
 2
-
 3
+
+4
 
 )
 
+Beträge angepasst am 30. Oktober 2006.
 bis
-
 § 3 Absatz 2 Fassung vom 22. August 2000.
 Inkrafttreten der Änderungen vom:
 - 31. Januar 1994 am 1. Januar 1994;
 - 16. September 1997 am 1. Januar 1998;
-- 22. August 2000 am 1. Januar 2001.
+- 22. August 2000 am 1. Januar 2001;
+- 30. Oktober 2006 am 1. Januar 2007.
 GS 89, 564.
 
 3
