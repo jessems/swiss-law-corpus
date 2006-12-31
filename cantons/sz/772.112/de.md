@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "772.112"
 title: "Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/85122/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/85124/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17264"
 format: "pdf"
 ---
@@ -63,7 +63,7 @@ d) Weitergehende Bestimmungen der Kantone
 
 Den Kantonen bleibt es vorbehalten, im Einvernehmen mit der Fischereikommission für ihr Seegebiet strengere Anforderungen an die zulässigen Gerätschaf-
 
-SRSZ 31.1.2004
+SRSZ 1.2.2007
 
 1
 
@@ -193,7 +193,8 @@ Hegenenfischerei
 2
 
 Die Hegene darf höchstens sechs an der Leitschnur angebrachte Seitenschnüre mit je einer einfachen Angel aufweisen.
-SRSZ 31.1.2004
+
+SRSZ 1.2.2007
 
 3
 
@@ -282,6 +283,8 @@ Albeli
 22 cm
 Balchen/Felchen
 30 cm
+Balchen/Felchen im Alpnachersee
+25 cm
 4
 
 772.112
@@ -353,7 +356,7 @@ Uferschutz
 
 Das Betreten und Befahren von Schilf- und Binsenbeständen ist verboten. Beim
 Setzen von Reusen dürfen die Pflanzenbestände nicht beschädigt werden.
-SRSZ 31.1.2004
+SRSZ 1.2.2007
 
 5
 
@@ -428,6 +431,7 @@ Departement des Innern, durch Beschluss der Fischereikommission auf den
 10
 1. Januar 1995 in Kraft.
 Veröffentlichung
+
 2
 
 Sie sind durch die Kantone zu veröffentlichen.
@@ -440,7 +444,8 @@ sprechenden Beschlüsse der Fischereikommission aufgehoben.
 
 1
 
-GS 19-5 mit Änderungen vom 3. November 1997 (GS 19-223), vom 18. Juni 1998 (GS 19307), vom 13. Juni 2002 (Abl 2002 2060) und vom 6. Juni 2003 (Abl 2003 1170).
+GS 19-5 mit Änderungen vom 3. November 1997 (GS 19-223), vom 18. Juni 1998 (GS 19307), vom 13. Juni 2002 (GS 20-339), vom 6. Juni 2003 (GS 20-413) und vom 22. Juni 2006
+(GS 21-95).
 2
 SRSZ 772.111.1.
 3
@@ -455,17 +460,18 @@ Fassung vom 13. Juni 2002 (Abs. 3 – 8 neu).
 Abs. 5 in der Fassung vom 13. Juni 2002.
 Aufgehoben am 13. Juni 2002.
 Fassung vom 6. Juni 2003.
-Fassung vom 3. November 1997.
+Fassung vom 22. Juni 2006.
 7. November 1994.
 15. Dezember 1994.
 
 10
 
-Änderung vom 18. Juni 1998 ist am 1. Dezember 1998; vom 13. Juni 2002 am 1. Januar
-2003 (Abl 2002 2060) und vom 6. Juni 2003 am 1. August 2003 (Abl 2003 170) in Kraft getreten.
+Änderung vom 18. Juni 1998 sind am 1. Dezember 1998; vom 13. Juni 2002 am 1. Januar
+2003 (Abl 2002 2060), vom 6. Juni 2003 am 1. August 2003 (Abl 2003 170) und vom 22. Juni
+2006 am 1. Januar 2007 (Abl 2006 2042) in Kraft getreten.
 11
 GS 17-333.
 
-SRSZ 31.1.2004
+SRSZ 1.2.2007
 
 7
