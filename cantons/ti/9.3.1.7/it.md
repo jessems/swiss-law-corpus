@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "9.3.1.7"
 title: "Legge cantonale sulla protezione della natura"
 lang: "it"
-version: "2006-07-14"
-source: "https://www.lexfind.ch/tolv/106402/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/106411/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20240"
 format: "pdf"
 ---
@@ -372,7 +372,7 @@ vigore finché la relativa decisione sia passata in giudicato.
 Espropriazione
 Art. 39
 II Cantone e i comuni possono procedere in via espropriativa qualora lo scopo della protezione
-non possa altrimenti essere conseguito. E’ applicabile la Legge cantonale di espropriazione dell’8 marzo
+non possa altrimenti essere conseguito. E’ applicabile l a Legge cantonale di espropriazione dell’8 marzo
 1971.
 TITOLO VI
 Inosservanza della legge e rimedi giuridici
@@ -399,10 +399,9 @@ Le contravvenzioni punite a norma dell’articolo 24a della Legge federale sulla
 paesaggio e le contravvenzioni al diritto cantonale sono perseguite dal Dipartimento competente secondo la
 Legge di procedura per le contravvenzioni del 19 dicembre 1994.
 Confisca
-Art. 42
-Oggetti costituenti il prodotto o il proﬁtto di un reato punibile a norma degli articoli 24 e 24a della
+Art. 421) Oggetti costituenti il prodotto o il proﬁtto di un reato punibile a norma degli articoli 24 e 24a della
 Legge federale sulla protezione della natura e del paesaggio e 40 di questa legge sono soggetti a conﬁsca,
-in analogia all’articolo 58 del Codice penale svizzero.
+in analogia all’articolo 69 del Codice penale svizzero.
 Obbligo di ripristino
 1
 Art. 43
@@ -434,7 +433,7 @@ Art. 45
 Contro le decisioni dei Municipi è dato ricorso al Consiglio di Stato.
 2
 Contro le decisioni del Consiglio di Stato in materia di protezione delle componenti naturali è dato ricorso al
-Tribunale cantonale amministrativo.1)
+Tribunale cantonale amministrativo.2)
 3
 Ove la decisione non venga pubblicata, il termine di ricorso di 30 giorni decorre dalla notiﬁca. II ricorso non
 ha effetto sospensivo.
@@ -451,18 +450,22 @@ Le associazioni aventi un’importanza nazionale, legittimate a ricorrere ai sen
 Legge federale sulla protezione della natura e del paesaggio, hanno facoltà di valersi dei mezzi di diritto
 cantonali contro decisioni prese in sede di pianificazione dell’utilizzazione.
 4
-Sono altresì legittimate a ricorrere le associazioni d’importanza cantonale, riconosciute dal Cantone tramite
-una legge, che esistono da più di dieci anni e che si occupano per statuto della protezione della natura e del
-paesaggio, della conservazione dei monumenti storici o di scopi affini puramente ideali.
+Sono altresì legittimate a ricorrere le associazioni d’importanza cantonale che esistono da più di dieci anni
+e che si occupano per statuto della protezione della natura e del paesaggio, della conservazione dei
+monumenti storici o di scopi affini puramente ideali.3)
 TITOLO VII
 Disposizioni transitorie e finali
 Regolamenti
-1
 Art. 47
-Il Consiglio di Stato disciplina i dettagli di questa legge mediante regolamento.
 2
-Per quanto non stabilito da questa legge, esso emana direttamente le necessarie disposizioni in
 
+1
+
+Il Consiglio di Stato disciplina i dettagli di questa legge mediante regolamento.
+
+2
+
+Per quanto non stabilito da questa legge, esso emana direttamente le necessarie disposizioni in
 applicazione della Legge federale sulla protezione della natura e del paesaggio.
 Norma transitoria
 1
@@ -481,15 +484,23 @@ Art. 49
 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge e il suo allegato
 sono pubblicati nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
 2
-ll Consiglio di Stato ne fissa la data di entrata in vigore. 2)
+ll Consiglio di Stato ne fissa la data di entrata in vigore. 4)
 
 Pubblicato nel BU 2002, 61.
 
 Note:
 1)
 
-Cpv. modificato dalla L 10.5.2006; in vigore dal 14.7.2006 - BU 2006, 234.
+Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 19.
 
 2)
+
+Cpv. modificato dalla L 10.5.2006; in vigore dal 14.7.2006 - BU 2006, 234.
+
+3)
+
+Errata corrige: articolo 46 cpv. 4 - BU 2007, 683.
+
+4)
 
 Entrata in vigore: 1° marzo 2002 - BU 2002, 68.
