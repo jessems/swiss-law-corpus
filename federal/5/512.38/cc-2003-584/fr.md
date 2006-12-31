@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/584"
 title: "Ordonnance du 29 octobre 2003 concernant le sport militaire"
 short: "OAHST"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-584-20040101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-584-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la troupe
 512.38
 
 (OAHST)
-du 29 octobre 2003 (Etat le 18 novembre 2003)
+du 29 octobre 2003 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 62, al. 3, et 150, al. 1, de la loi du 3 février 1995 sur l’armée1,
@@ -125,9 +125,9 @@ Art. 7
 
 Activités du CISM
 
-1 La Suisse, en sa qualité de membre du CISM, participe aux concours de cette or-
+1 La Suisse, en sa qualité de membre du CISM, participe aux concours de cette
 
-ganisation.
+organisation.
 2 Des cours d’entraînement peuvent être organisés pour préparer les concours du
 
 CISM.
@@ -394,41 +394,19 @@ Chapitre 3
 
 Dispositions finales
 
-Art. 28
-
-Protection juridique
-
-1 Les décisions d’ordre non pécuniaire rendues par le Groupement Défense en vertu
-
-de la présente ordonnance peuvent fait l’objet d’un recours auprès du Département
-fédéral de la défense, de la protection de la population et des sports dans les 30 jours
-suivant leur notification. Les dispositions de la loi fédérale du 20 décembre 1968 sur
-la procédure administrative3 sont en outre applicables.
-
-2
-3
-
-6
-
-RS 833.1
-RS 172.021
-
-Activité hors du service de la troupe
-
-512.38
-
-2 Les décisions d’ordre pécuniaire rendues par le Groupement Défense en vertu de la
-
-présente ordonnance peuvent fait l’objet d’un recours auprès de la Commission de
-recours du Département fédéral de la défense, de la protection de la population et
-des sports dans les 30 jours suivant leur notification. La décision sur recours de la
-Commission de recours est sujette au droit de recours administratif du Tribunal fédéral.
+Art. 283
 Art. 29
 
 Exécution
 
 Le Groupement Défense est chargé de l’exécution de la présente ordonnance et
 d’émettre les prescriptions nécessaires. Il fixe notamment les détails concernant:
+
+2
+3
+
+6
+
 a.
 
 l’activité des cours d’entraînement et des concours des cadres et des concurrents dans les diverses disciplines du CISM;
@@ -437,6 +415,15 @@ b.
 
 l’invitation de délégations d’armées étrangères et le décompte des coûts
 imputables;
+
+RS 833.1
+Abrogé par le ch. II 38 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
+Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+(RO 2006 4705).
+
+Activité hors du service de la troupe
+
+512.38
 
 c.
 

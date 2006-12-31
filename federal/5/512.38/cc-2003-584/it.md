@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/584"
 title: "Ordinanza del 29 ottobre 2003 sullo sport militare"
 short: "OATFS"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-584-20040101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-584-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle attività della truppa fuori del servizio
 512.38
 
 (OATFS)
-del 29 ottobre 2003 (Stato 18 novembre 2003)
+del 29 ottobre 2003 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 62 capoverso 3 e 150 capoverso 1 della legge militare
@@ -108,10 +108,7 @@ Spese d’organizzazione
 Il conteggio delle spese d’organizzazione avviene nell’ambito dei crediti preventivati e concessi.
 
 Sezione 2:
-
-Attività del «Conseil International du Sport Militaire»
-(CISM)
-
+Attività del «Conseil International du Sport Militaire» (CISM)
 Art. 7
 
 Attività del CISM
@@ -138,15 +135,12 @@ di gara del CISM.
 
 Attività della truppa fuori del servizio
 
-Sezione 3:
+512.38
 
-Gare internazionali dell’esercito
-
+Sezione 3: Gare internazionali dell’esercito
 Art. 9
 
 Grandi manifestazioni internazionali di sport militare
-
-512.38
 
 Sono considerate grandi manifestazioni internazionali di sport militare:
 a.
@@ -203,10 +197,7 @@ partecipazione di delegazioni dell’esercito a campionati di eserciti stranieri
 
 non è computata sul totale obbligatorio di giorni di servizio d’istruzione.
 
-Sezione 4:
-
-Corsi volontari di sport militare
-
+Sezione 4: Corsi volontari di sport militare
 Art. 15
 
 Organizzazione
@@ -220,9 +211,9 @@ invernali. Le date dei corsi sono pubblicate annualmente nella tabella dei corsi
 
 Istruzione
 
-2 Tali corsi servono al miglioramento della condizione generale e a trasmettere co-
+2 Tali corsi servono al miglioramento della condizione generale e a trasmettere
 
-noscenze tecniche sportive attuali. L’istruzione avviene in forma pratica e teorica.
+conoscenze tecniche sportive attuali. L’istruzione avviene in forma pratica e teorica.
 3 I corsi durano cinque giorni al massimo e i corsi preparatori dei quadri due giorni
 
 al massimo.
@@ -241,10 +232,7 @@ giorni di servizio d’istruzione soltanto nel caso dei partecipanti attivi come
 
 invernale, ma al massimo a due corsi volontari ai sensi degli articoli 15 e 17.
 
-Sezione 5:
-
-Corsi volontari d’alpinismo
-
+Sezione 5: Corsi volontari d’alpinismo
 Art. 17
 
 Organizzazione
@@ -280,15 +268,12 @@ nale, ma al massimo a due corsi volontari ai sensi degli articoli 15 e 17.
 
 Attività della truppa fuori del servizio
 
-Sezione 6:
+512.38
 
-Gare militari alle feste cantonali di tiro
-
+Sezione 6: Gare militari alle feste cantonali di tiro
 Art. 19
 
 Organizzazione
-
-512.38
 
 Nell’ambito delle feste cantonali di tiro possono essere organizzate gare militari.
 Art. 20
@@ -304,10 +289,7 @@ Contributo della Confederazione
 Nell’ambito dei crediti concessi, la Confederazione versa un contributo di dieci
 franchi per le spese di sussistenza di ogni militare partecipante.
 
-Sezione 7:
-
-Personale per l’organizzazione di corsi e gare
-
+Sezione 7: Personale per l’organizzazione di corsi e gare
 Art. 22
 
 Reclutamento dei funzionari di gara e del personale di servizio
@@ -333,10 +315,7 @@ scuole interi, i militari interessati ricevono la sussistenza dalla cucina della
 truppa.
 
 Sezione 8:
-
-Materiale dell’esercito, assicurazione militare e contro gli
-infortuni
-
+Materiale dell’esercito, assicurazione militare e contro gli infortuni
 Art. 24
 
 Materiale dell’esercito
@@ -378,19 +357,7 @@ conclude un’assicurazione contro gli infortuni per le persone non assicurate p
 l’assicurazione militare che sono autorizzate a partecipare ad attività fuori del servizio secondo la presente ordinanza.
 
 Capitolo 3: Disposizioni finali
-Art. 28
-
-Protezione giuridica
-
-1 Contro le decisioni di carattere non pecuniario dell’Aggruppamento Difesa fondate
-
-sulla presente ordinanza, è ammesso il ricorso al Dipartimento federale della difesa,
-della protezione della popolazione e dello sport entro 30 giorni. Del rimanente, sono
-applicabili le disposizioni della legge federale del 20 dicembre 19683 sulla procedura amministrativa.
-2 Contro le decisioni di carattere pecuniario dell’Aggruppamento Difesa fondate
-
-sulla presente ordinanza, è ammesso il ricorso alla Commissione di ricorso del Dipartimento federale della difesa, della protezione della popolazione e dello sport entro 30 giorni. La decisione della Commissione di ricorso sottostà al ricorso di diritto
-amministrativo al Tribunale federale.
+Art. 283
 Art. 29
 
 Esecuzione
@@ -412,13 +379,6 @@ b.
 
 l’invito di delegazioni di eserciti stranieri e il conteggio delle spese imputabili;
 
-RS 833.1
-RS 172.021
-
-Attività della truppa fuori del servizio
-
-512.38
-
 c.
 
 la partecipazione a campionati di eserciti stranieri, la selezione, l’invio
@@ -434,7 +394,16 @@ e.
 la durata massima dei servizi del personale per l’organizzazione dei corsi e
 delle gare.
 
+RS 833.1
+Abrogato dal n. II 38 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale,
+con effetto dal 1° gen. 2007 (RU 2006 4705).
+
+Attività della truppa fuori del servizio
+
 Art. 30
+
+512.38
 
 Diritto previgente: abrogazione
 
