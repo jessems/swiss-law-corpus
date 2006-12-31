@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "836.100"
 title: "Gesetz über Familien- und Sozialzulagen"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/72025/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/72029/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14259"
 format: "pdf"
 ---
@@ -178,20 +178,20 @@ Familienzulagen für Selbständigerwerbende und Nichterwerbstätige
 
 Art. 14
 Anspruchsvoraussetzungen
-1 Anspruch auf Familienzulagen gemäss Art. 2 und 3 haben Selbständig-erwerbende in nichtlandwirtschaftlichen Berufen, die im Kanton
+1 Anspruch auf Familienzulagen gemäss Art. 2 und 3 haben Selbständigerwerbende in nichtlandwirtschaftlichen Berufen, die im Kanton
 
-Schaffhausen ihren Wohn- und Geschäftssitz haben und deren steuerpflichtiges Einkommen bei Alleinstehenden 45’000 Franken und bei
-Ehepaaren 60’000 Franken im Jahr nicht übersteigt.
-2 Übersteigt das steuerpflichtige Vermögen von Selbständigerwerbenden bei Alleinstehenden 200’000 Franken und bei Ehepaaren 300’000
-
-Franken, entfällt der Anspruch.
+Schaffhausen ihren Wohn- und Geschäftssitz haben und deren steuerpflichtiges Einkommen bei Alleinstehenden 45'000 Franken und bei
+verheirateten oder in eingetragener Partnerschaft lebenden Personen 60'000 Franken im Jahr nicht übersteigt. 5)
+2 Übersteigt das steuerpflichtige Vermögen von Selbständigerwerbenden bei Alleinstehenden 200'000 Franken und bei verheirateten oder in
+eingetragener Partnerschaft lebenden Personen 300'000 Franken, entfällt der Anspruch. 5)
 3 Selbständigerwerbende in der Landwirtschaft, die keine Zulagen nach dem FLG beziehen können, haben ebenfalls Anspruch auf
 
 Familienzulagen, sofern sie die Voraussetzungen gemäss Abs. 1 und 2 erfüllen. Haben sie Anspruch auf gekürzte Zulagen gemäss FLG, wird die
 Differenz zwischen den gekürzten Zulagen und den Zulagen gemäss diesem Gesetz ausgerichtet.
-4 Anspruch auf Familienzulagen gemäss Art. 2 und 3 haben Nichterwerbstätige, die seit mindestens 1 Jahr Wohnsitz im Kanton Schaffhausen
+4 Anspruch auf Familienzulage gemäss Art. 2 und 3 haben Nichterwerbstätige, die seit mindestens einem Jahr Wohnsitz im Kanton
 
-haben und deren steuerpflichtiges Vermögen bei Alleinstehenden 200’000 und bei Ehepaaren 300’000 Franken nicht übersteigt.
+Schaffhausen haben und deren steuerpflichtiges Vermögen bei Alleinstehenden 200'000 Franken und bei verheirateten oder in eingetragener
+Partnerschaft lebenden Personen 300'000 Franken nicht übersteigt. 5)
 5 Den Nichterwerbstätigen gleichgestellt sind Arbeitnehmerinnen und Arbeitnehmer, deren wöchentliche Arbeitszeit nicht mindestens 12
 
 Stunden beträgt, die die übrigen Voraussetzungen gemäss Abs. 4 aber erfüllen.
@@ -543,3 +543,5 @@ Amtsblatt 1999, S. 1413
 Januar 2003 (Amtsblatt 2002, S. 1820).
 4) Fassung gemäss G vom 20. März 2006, in Kraft getreten am 1. Juli 2006
 (Amtsblatt 2006, S. 395, S. 848).
+5) Fassung gemäss G vom 3. Juli 2006, in Kraft getreten am 1. Januar 2007
+(Amtsblatt 2006, S. 929, S. 1547).
