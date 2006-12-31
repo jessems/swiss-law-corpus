@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "321.1"
 title: "Strafprozessordnung für den Kanton Zug"
 lang: "de"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/108068/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/108071/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20405"
 format: "pdf"
 ---
@@ -29,29 +29,31 @@ Wo das Gesetz keine Anweisung gibt, ist nach bewährter Lehre und
 kann auf dem Verordnungsweg ergänzende Bestimmungen aufstellen.
 § 1bis 3)
 Verzicht auf Strafverfolgung
-Sofern nach den Umständen eine Verurteilung oder Bestrafung des Täters
-im öffentlichen Interesse nicht geboten erscheint, insbesondere wenn sie
-nicht erforderlich ist, um den Angeschuldigten oder andere Personen von
-strafbaren Handlungen abzuhalten, kann auf die Verfolgung verzichtet werden,
-a) wenn das Unrecht der Straftat (Übertretung oder Vergehen) und das Verschulden des Täters gering wären und wenn die Tatfolgen unbedeutend
-sind oder ausschliesslich den Täter treffen,
+1
+Von einer Strafverfolgung, einer Überweisung an das Gericht oder einer
+Bestrafung ist abzusehen, wenn die Voraussetzungen der Strafbefreiung nach
+Art. 52–54 StGB erfüllt sind.
+2
+Von einer Strafverfolgung, einer Überweisung an das Gericht oder einer
+Bestrafung kann ferner abgesehen werden,
+a) wenn gemäss Art. 49 Abs. 2 StGB eine nicht ins Gewicht fallende
+Zusatzstrafe auszufällen wäre,
 GS 14, 297. Vom Bundesrat genehmigt am 3. Dez. 1940 (GS 14, 326).
 BGS 111.1
 3)
-Eingefügt durch Änderung vom 16. Dez. 1993 (GS 24, 367).
+Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
 1)
 2)
 
 1
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 321.1
-b) wenn im Falle der Verurteilung von Strafe abzusehen oder Umgang zu
-nehmen wäre,
-c) wenn gemäss Art. 68 Ziff. 2 StGB eine nicht ins Gewicht fallende Zusatzstrafe auszufällen wäre,
-d) wenn die Tat neben andern im Hinblick auf die zu erwartende Gesamtstrafe oder Massnahme keinen wesentlichen Einfluss hätte,
-e) wenn eine im Ausland verbüsste Strafe, die der zu erwartenden Strafe
-mindestens gleichkommt, anzurechnen wäre.
+b) wenn die Tat neben andern im Hinblick auf die zu erwartende Gesamtstrafe oder Massnahme keinen wesentlichen Einfluss hätte,
+c) wenn eine im Ausland verbüsste Strafe, die der zu erwartenden Strafe
+mindestens gleich kommt, anzurechnen wäre,
+d) wenn die Straftat bereits von einer ausländischen Behörde verfolgt oder
+die Verfolgung an eine solche abgetreten wird.
 §2
 2. Zuständigkeit
 1
@@ -81,6 +83,9 @@ aufzuheben.
 3
 Die Anwendung administrativer oder disziplinarischer Massnahmen
 bleibt ebenfalls vorbehalten.
+4
+Die Verurteilung zu den Gerichtskosten, zur Rückerstattung und zum
+Schadenersatz bleibt auch dann bestehen, wenn die Strafe dahinfällt.
 1)
 2)
 
@@ -90,27 +95,30 @@ BGS 161.1
 Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 2003.
 
 321.1
-4
-Die Verurteilung zu den Gerichtskosten, zur Rückerstattung und zum
-Schadenersatz bleibt auch dann bestehen, wenn die Strafe dahinfällt.
-
 §4
-4. Rechtshilfe
+4. Rechtshilfe1)
 1
-Gerichte und Polizeibehörden leisten einander für die Zwecke der Strafverfolgung und des Strafvollzuges Hilfe nach Massgabe der Art. 352 ff. StGB.
+Gerichte und Strafverfolgungsbehörden leisten einander für die Zwecke
+der Strafverfolgung und des Strafvollzugs Hilfe nach Massgabe der Art. 356 ff.
+StGB.
 2
 Eine Auslieferung wegen kantonaler Übertretungstatbestände darf nur
-mit Zustimmung des Angeschuldigten oder auf Beschluss des Regierungsrates stattfinden.
+mit Zustimmung des Beschuldigten oder mit Bewilligung des Untersuchungsrichteramtes erfolgen.
 3
 Konkordate, eidgenössische Bestimmungen und Staatsverträge bleiben
-vorbehalten.
+vorbehalten. Zuständige Bewilligungsbehörde für Amtshandlungen im Kanton gemäss Art. 359 Abs. 1 StGB ist das Untersuchungsrichteramt.
 §5
 5. Übernahme und Abtretung des Strafanspruches
 1
-Der Regierungsrat entscheidet über die Übernahme der Verfolgung und
-Beurteilung von Tatbeständen des kantonalen Strafrechts, die von Kantonsbürgern oder Niedergelassenen ausserhalb des Kantons begangen wurden.
+Das Untersuchungsrichteramt1) entscheidet über die Übernahme der Verfolgung und Beurteilung von Tatbeständen des kantonalen Strafrechts, die
+von Kantonsbürgern oder Niedergelassenen ausserhalb des Kantons begangen wurden.
 2
-Ein Verzicht auf die Ausübung der Gerichtsbarkeit und deren Übertragung an einen andern Kanton wird durch den Regierungsrat nach den Voraussetzungen des Art. 350 StGB ausgesprochen.
+Ein Verzicht auf die Ausübung der Gerichtsbarkeit und deren Übertragung an einen andern Kanton wird durch das Untersuchungsrichteramt1) nach
+den Voraussetzungen des Art. 344 StGB ausgesprochen.
+3
+Das Untersuchungsrichteramt befindet über seine Zuständigkeit im
+interkantonalen Verhältnis und vertritt im Streitfall den Kanton im Verfahren
+nach Art. 345 StGB vor dem Bundesstrafgericht.1)
 §6
 6. Anzeige und Privatklage
 1
@@ -120,33 +128,34 @@ Ausübung ihrer behördlichen, amtlichen oder beruflichen Tätigkeit bekannt
 werden, mit allen sachdienlichen Angaben zur Anzeige bringen.
 2
 Auf eine Anzeige kann verzichtet werden, sofern es sich bei der strafbaren Handlung um eine Übertretung handelt und im Falle einer Verurteilung
-von Strafe abzusehen oder Umgang zu nehmen wäre. Bei Beamten und Angestellten ist für den Verzicht die Zustimmung des Vorgesetzten notwendig.1)
+von Strafe abzusehen oder Umgang zu nehmen wäre. Bei Beamten und Angestellten ist für den Verzicht die Zustimmung des Vorgesetzten notwendig.2)
 3
 Jedermann kann Anzeige erstatten. Wer in seinen Rechten durch eine
 Straftat unmittelbar verletzt worden ist, kann die Einleitung einer Untersuchung und die Bestrafung des Täters durch eine Privatklage verlangen. Die
-Beteiligung am Verfahren richtet sich nach § 11 ff.2)
-4
-Anzeigen und Privatklagen sind an die Polizeiorgane oder an das Untersuchungsrichteramt zu richten.2) Werden sie mündlich angebracht, so sind sie
-zu Protokoll zu nehmen und vom Anzeiger oder Privatkläger zu unterschreiben.
-1)
+Beteiligung am Verfahren richtet sich nach § 11 ff.3)
+Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
+Eingefügt durch Änderung vom 16. Dez. 1993 (GS 24, 367); die Abs. 2–4 a.F. werden neu zu Abs. 3–5.
+3)
+Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 2003.
+2)
 2)
 
-Eingefügt durch Änderung vom 16. Dez. 1993 (GS 24, 367); die Abs. 2–4 a.F. werden neu zu Abs. 3–5.
-Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 2003.
-
 3
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 321.1
+4
+Anzeigen und Privatklagen sind an die Polizeiorgane oder an das Untersuchungsrichteramt zu richten.1) Werden sie mündlich angebracht, so sind sie
+zu Protokoll zu nehmen und vom Anzeiger oder Privatkläger zu unterschreiben.
 5
 Die Anhandnahme einer Privatklage kann unter besondern Umständen
 von der Leistung einer Kostengutsprache abhängig gemacht werden.
 
-§ 6bis 1)
+§ 6bis 2)
 6.bis Strafantrag
-Das Recht, gemäss Art. 217 Ziff. 2 des Schweizerischen Strafgesetzbuches vom 21. Dezember 19372) Strafantrag zu stellen, steht zu:
+Das Recht, gemäss Art. 217 Ziff. 2StGB3) Strafantrag zu stellen, steht zu:
 1. den mit der Inkassohilfe betrauten gemeindlichen Amtsstellen;
-2. der Inkassostelle gemäss dem Gesetz über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen vom 29. April 19933).
+2. der Inkassostelle gemäss dem Gesetz über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen vom 29. April 19934).
 §7
 7. Nichtanhandnahme, Beschwerde und Kostenfolge
 1
@@ -155,7 +164,7 @@ dem Anzeiger oder Privatkläger unter Angabe der Gründe mitzuteilen. Dagegen ka
 2
 Ist die Privatklage unbegründet oder wurde die Anzeige leichtfertig oder
 in bösem Glauben erstattet, so sind die Kosten dem Beschwerdeführer aufzuerlegen.
-§ 84)
+§ 85)
 8. Parteien und Verteidigung
 a) Parteien
 Als Parteien werden im Strafverfahren die Staatsanwaltschaft, der Beschuldigte und der Privatkläger anerkannt.
@@ -166,12 +175,13 @@ Der Staatsanwalt ist berechtigt, den einzelnen Untersuchungshandlungen beizuwohn
 zu verlangen.
 2
 Bei den Verhandlungen der Strafgerichte erster und zweiter Instanz vertritt er den Strafanspruch des Staates.
-
+Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 2003.
 Fassung gemäss § 13 Inkassohilfegesetz vom 29. April 1993 (GS 24, 251).
-SR 311.0
 3)
-BGS 213.711
+SR 311.0
 4)
+BGS 213.711
+5)
 Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 2003.
 1)
 2)
@@ -179,10 +189,13 @@ Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 20
 4
 
 321.1
-§ 101)
+§ 10
 c) Beschuldigter
-Beschuldigter ist jene Person, die in einer Strafanzeige, einem Strafantrag
-oder von einer Strafverfolgungsbehörde einer Straftat verdächtigt, beschuldigt oder angeklagt wird und gegen die sich das Strafverfahren richtet.
+1
+Beschuldigter ist jene Person, die in einer Strafanzeige, einem Strafantrag oder von einer Strafverfolgungsbehörde einer Straftat verdächtigt, beschuldigt oder angeklagt wird und gegen die sich das Strafverfahren richtet.1)
+2
+Als Beschuldigter gilt auch jene Person, die gemäss Art.102a StGB das
+Unternehmen vertritt.2)
 § 10bis 1)
 d) Wahlverteidigung
 1
@@ -198,7 +211,9 @@ Der Beschuldigte muss durch einen nach Anwaltsrecht zur Vertretung
 und Verbeiständung von Parteien zugelassenen Rechtsanwalt verteidigt werden, wenn:
 1. die Untersuchungshaft einschliesslich einer vorläufigen Festnahme mehr
 als fünfzehn Tage gedauert hat, für die Dauer der Haft;
-2. ein Freiheitsentzug von mehr als sechs Monaten zu erwarten oder beantragt ist;
+2. eine Freiheitsstrafe von mehr als sechs Monaten, eine Geldstrafe von über
+180 Tagessätzen oder eine Massnahme nach Art. 59–61, 63 oder 64 StGB
+zu erwarten oder beantragt ist;2)
 3. der Beschuldigte seine Rechte infolge seines geistigen oder körperlichen
 Zustandes nicht selbst zu wahren vermag und durch einen gesetzlichen
 Vertreter nicht ausreichend verteidigt werden kann;
@@ -212,17 +227,19 @@ diese Frist ungenutzt verstreichen oder drängt sich eine amtliche Verteidigung
 aus anderen Gründen auf, bestellt der Richter den Verteidiger von Amtes
 wegen. Wünsche des Beschuldigten in Bezug auf die Person des Verteidigers
 werden nach Möglichkeit berücksichtigt.
+1)
+2)
+
+Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 2003.
+Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
+
+5
+2. A. – 1. 1. 2007 – 0
+
+321.1
 3
 Die Zuständigkeit für die Bestellung und die Entlassung des amtlichen
 Verteidigers richtet sich nach § 2.
-1)
-
-Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 2003.
-
-5
-1. 4. 2006 - 31
-
-321.1
 4
 Der amtliche Verteidiger wird aus der Gerichtskasse entschädigt. Die
 Höhe der Entschädigung wird im Falle der Einstellung der Untersuchung vom
@@ -256,7 +273,6 @@ verletzt worden ist. Wer zur Stellung eines Strafantrages berechtigt ist, gilt i
 jedem Fall als Geschädigter.
 3
 Soweit für das Opfer im Sinne des Opferhilfegesetzes2) keine besonderen Bestimmungen bestehen, ist es dem Geschädigten gleichgestellt.
-
 1)
 2)
 
@@ -305,7 +321,7 @@ Rechte des Geschädigten ein, gehen auch dessen Mitwirkungsrechte auf ihn
 Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 2003.
 
 7
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 321.1
 II. Die Untersuchung
@@ -331,7 +347,9 @@ b) Einstellung und Wiederaufnahme
 1
 Polizeiliche Ermittlungen können nur mit Zustimmung des Untersuchungsrichters vorläufig oder dauernd eingestellt werden; diese Zustimmung
 ist nicht notwendig, sofern es sich bei der strafbaren Handlung um eine Übertretung handelt und im Falle einer Verurteilung von Strafe abzusehen oder Umgang zu nehmen wäre. Die Sicherheitsdirektion erlässt Weisungen.6)
-
+2
+Die Wiederaufnahme vorläufig oder dauernd eingestellter Ermittlungen
+steht im Ermessen des Polizeikommandos.
 Fassung gemäss Änderung vom 15. März 1979 (GS 21, 241).
 BGS 161.1
 3)
@@ -348,27 +366,26 @@ Fassung vom 16. Dez. 1993 (GS 24, 367).
 8
 
 321.1
-2
-Die Wiederaufnahme vorläufig oder dauernd eingestellter Ermittlungen
-steht im Ermessen des Polizeikommandos.
-
-§ 141)
+§ 14
 2. Strafbefehlsverfahren
 1
 Erscheint ein Sachverhalt durch das Ergebnis der polizeilichen Ermittlungen hinreichend geklärt und liegt die zu erwartende Sanktion im Rahmen
-der Spruchkompetenz des Einzelrichters bzw. im Falle von § 20 GOG des Gemeinderates, so sind die Ermittlungsakten dem Einzelrichteramt zur Beurteilung mit Strafbefehl zu übermitteln.
+der Spruchkompetenz des Einzelrichters oder des Jugendanwaltes oder im
+Falle von § 20 GOG des Gemeinderates, so sind die Ermittlungsakten dem
+Einzelrichter bzw. dem Jugendanwalt bzw. dem Polizeiamt zur Beurteilung
+mit Strafbefehl zu übermitteln.1)
 2
 Vereinzelte richterliche Untersuchungshandlungen, während oder unmittelbar nach Abschluss der polizeilichen Ermittlungen schliessen die Beurteilung im Strafbefehlsverfahren nicht aus.2)
 3
-Der Einzelrichter bzw. das Einzelrichteramt erlassen den Strafbefehl
-aufgrund der ihnen überwiesenen Akten ohne Vernehmlassung der Parteien
-und ohne Verhandlung.
+Der Einzelrichter, der Jugendanwalt bzw. das Polizeiamt erlassen den
+Strafbefehl aufgrund der ihnen überwiesenen Akten ohne Vernehmlassung
+der Parteien und ohne Verhandlung.1)
 4
 Der Strafbefehl ist ein bedingtes Urteil, das dem Verurteilten und dem
 Staatsanwalt schriftlich mitzuteilen ist und das rechtskräftig wird, wenn nicht
 innert zehn Tagen seit der Zustellung vom Verurteilten oder vom Staatsanwalt
 begründet dagegen Einsprache erhoben wird.
-§ 14bis 1)
+§ 14bis 3)
 3. Strafuntersuchung
 a) Eröffnung
 1
@@ -378,7 +395,7 @@ oder wird gegen einen Strafbefehl Einsprache erhoben, so eröffnet der Untersuch
 Die Eröffnung der Untersuchung ist dem Staatsanwalt mitzuteilen.
 3
 Gegen die Eröffnung einer Untersuchung ist eine Beschwerde nicht zulässig.
-§ 14ter 1)
+§ 14ter 3)
 b) Rückzug der Einsprache
 1
 Wird die Einsprache gegen einen Strafbefehl vor dem Abschluss der
@@ -389,14 +406,15 @@ Die Untersuchungskosten sind dem Angeschuldigten zu überbinden, sofern dieser d
 3
 Nach dem Abschluss der Untersuchung kann die Einsprache nur mit
 Zustimmung der Staatsanwaltschaft zurückgezogen werden.
+Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
+Fassung gemäss Änderung vom 31. Aug. 1989 (GS 23, 403).
+3)
+Fassung gemäss Änderung vom 15. März 1979 (GS 21, 241).
 1)
 2)
 
-Fassung gemäss Änderung vom 15. März 1979 (GS 21, 241).
-Fassung gemäss Änderung vom 31. Aug. 1989 (GS 23, 403).
-
 9
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 321.1
 § 15
@@ -483,7 +501,7 @@ SR 101
 Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 2003.
 
 11
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 321.1
 § 17bis 1)
@@ -568,7 +586,7 @@ Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. April 2
 Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 2003.
 
 13
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 321.1
 2
@@ -640,11 +658,13 @@ Art. 3 –10 BÜPF sinngemäss.
 3
 Der Untersuchungsrichter bzw. in Fällen internationaler Rechtshilfe der
 Staatsanwalt ordnet die Überwachungsmassnahmen durch schriftlich begründete Verfügung an. In dringenden Fällen kann die Anordnung zuerst mündlich
-erfolgen. Genehmigungsbehörde gemäss Art. 7 Abs. 1 lit. c BÜPF ist der Präsident des Strafgerichts.
-§ 21quater 3)
-ter
-7. Verdeckte Ermittlungen
+erfolgen. Einzige richterliche Behörde gemäss Art. 348 StGB in Verbindung
+mit Art. 179octies Abs. 1 StGB und Genehmigungsbehörde gemäss Art. 7 Abs.
+1 Bst. c BÜPF ist das Strafgerichtspräsidium.
 1
+
+§ 21quater 3)
+7.ter Verdeckte Ermittlungen
 Die verdeckte Ermittlung richtet sich nach den Bestimmungen des
 Bundesgesetzes vom 20. Juni 2003 über die verdeckte Ermittlung (BVE)4).
 2
@@ -672,7 +692,7 @@ SR 312.8
 2)
 
 15
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 321.1
 § 23
@@ -753,7 +773,7 @@ Ermahnung und Belehrung sind zu protokollieren. Werden sie unterlassen, ist die 
 Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 2003.
 
 17
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 321.1
 § 26quater 1)
@@ -840,7 +860,7 @@ Eingefügt durch Änderung vom 15. März 1979 (GS 21, 241).
 Fassung gemäss Änderung vom 15. März 1979 (GS 21, 241).
 
 19
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 321.1
 § 321)
@@ -894,8 +914,9 @@ Bei jedem Überweisungsbeschluss ist darüber zu entscheiden, ob der
 Beschuldigte weiter in Haft zu verbleiben habe, auf freien Fuss zu setzen oder
 in Freiheit zu belassen sei.
 2
-Wird die Untersuchung wegen Zurechnungsunfähigkeit des Beschuldigten im Sinne von Art. 10 StGB eingestellt, so können mit der Einstellungsverfügung vom Verhörrichter nötigenfalls die Massnahmen nach Artikel 43
-und 44 StGB angeordnet werden.1)
+Ist der Beschuldigte schuldunfähig im Sinne von Art. 19 Abs. 1 StGB,
+sind indessen Massnahmen nach den Artikeln 59, 60, 63 oder 64 StGB erforderlich, sind die Untersuchungsakten der Staatsanwaltschaft zu überweisen.
+Diese beantragt beim zuständigen erstinstanzlichen Richter schriftlich die anzuordnende Massnahme.1)
 § 362)
 c) Anordnungen bis zur Anklageerhebung
 1
@@ -917,12 +938,13 @@ Anklageschrift ein oder überweist die Akten mit einem kurz begründeten Antrag 
 2
 Die Anklageschrift soll, unter Hinweis auf die wesentlichen Ergebnisse
 der Untersuchung und die gesetzlichen Bestimmungen, sich aussprechen
-über die Freisprechung oder Verurteilung des Beschuldigten, über die Art und
-Dauer der Strafe oder sonstiger Massnahmen, über den allenfalls zu gewährenden bedingten Strafvollzug, über die Tragung der Kosten sowie die Urteilsmitteilung und auf allfällige Privatkläger und deren Zivilklagen hinweisen.2)
+über die Freisprechung oder Verurteilung des Beschuldigten oder über die
+Einstellung des Verfahrens, über die Strafen und Massnahmen (Artikel 34–73
+StGB), über die Tragung der Kosten und die Urteilsmitteilung sowie auf allfällige Privatkläger und deren Zivilklagen hinweisen.1)
 3
 In der Würdigung des Tatbestandes und der rechtlichen Beurteilung ist
 der Staatsanwalt frei.
-Fassung gemäss Änderung vom 15. März 1979 (GS 21, 241).
+Fassung gemäss Änderung vom 22. Dez 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
 Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 2003.
 3)
 Fassung gemäss Änderung vom 31. Aug. 1989 (GS 23, 403).
@@ -930,7 +952,7 @@ Fassung gemäss Änderung vom 31. Aug. 1989 (GS 23, 403).
 2)
 
 21
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 321.1
 § 38
@@ -1018,7 +1040,7 @@ die anwesenden Parteien angehört.
 Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. April 2006.
 
 23
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 321.1
 § 45
@@ -1103,7 +1125,7 @@ n) Beeidigung der Zeugen und Sachverständigen
 Aufgehoben durch Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 2003.
 
 25
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 321.1
 § 531)
@@ -1158,7 +1180,8 @@ Untersuchungs- und Gerichtskosten.
 Die Kosten können ganz oder teilweise dem Freigesprochenen auferlegt
 werden, wenn dieser die Einleitung des Strafverfahrens durch ein verwerfliches oder leichtfertiges Verhalten verursacht oder die Durchführung des Verfahrens erschwert hat.
 3
-Bei Freisprechung wegen Unzurechnungsfähigkeit entscheidet das Gericht über den Kostenpunkt unter Würdigung aller Umstände.
+Bei Freisprechung wegen Schuldunfähigkeit2) entscheidet das Gericht
+über den Kostenpunkt unter Würdigung aller Umstände.
 4
 Wurde die Untersuchung aufgrund einer Privatklage geführt, so können
 die Kosten, wenn der Beschuldigte von Schuld und Strafe freigesprochen
@@ -1171,7 +1194,7 @@ Im Rechtsmittelverfahren erfolgt die Auferlegung der Kosten in der Regel nach Ma
 2
 Die Einsprache gegen einen Strafbefehl gilt als Rechtsmittel im Sinne
 dieser Bestimmung.
-§ 572)
+§ 573)
 6. Entschädigung
 a) der Freigesprochenen
 1
@@ -1186,15 +1209,16 @@ ausgerichteten Entschädigung verpflichtet werden.
 Der Anzeiger kann nur dann zur Zahlung bzw. zum Ersatz einer Entschädigung verpflichtet werden, wenn er absichtlich oder grobfahrlässig unwahre Angaben, die zur Untersuchung Anlass gaben, gemacht hat.
 4
 Das Gericht hat dem Freigesprochenen eine den Umständen angemessene Entschädigung für ungesetzliche oder unbegründete Haft zuzusprechen.
-
 1)
 2)
+3)
 
 Eingefügt durch Änderung vom 15. März 1979 (GS 21, 241).
+Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
 Fassung gemäss Änderung vom 31. Aug. 1989 (GS 23, 403).
 
 27
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 321.1
 § 581)
@@ -1218,8 +1242,9 @@ Der Einzelrichter entscheidet in allen Fällen, die ihm zur Beurteilung
 2
 Dem Beschuldigten bzw. seinem Verteidiger wird der begründete Antrag
 des Staatsanwalts zugestellt, und es wird ihm Frist zu einer schriftlichen Stellungnahme angesetzt. Eine Verhandlung findet statt, wenn
-1. eine Freiheitsstrafe von über sechs Monaten oder die Anordnung einer
-Massnahme nach Art. 43, 44 oder l00bis StGB in Betracht fallen;
+1. eine Freiheitsstrafe von über sechs Monaten, eine Geldstrafe von mehr als
+180 Tagessätzen oder eine Massnahme nach Art. 59-61 und 63 StGB in
+Betracht fallen;3)
 2. der Beschuldigte es verlangt;
 3. der Einzelrichter es für geboten erachtet.
 Dem Staatsanwalt ist die Teilnahme an der Verhandlung freigestellt,
@@ -1228,82 +1253,119 @@ sofern der Einzelrichter das persönliche Erscheinen nicht ausdrücklich anordne
 Wird das Urteil an der Parteiverhandlung mündlich eröffnet und erklären die Parteien dessen Annahme, kann auf eine schriftliche Begründung verzichtet werden, und das Urteil ist nur im Dispositiv schriftlich mitzuteilen.
 4
 Das Urteil ist dem Verurteilten bzw. Freigesprochenen, dem Staatsanwalt und dem Privatkläger mitzuteilen.
-1)
-2)
-
 Fassung gemäss Änderung vom 31. Aug. 1989 (GS 23, 403).
 Fassung gemäss Änderung vom 17. Dez. 1998 (GS 26, 297); in Kraft am 27. Febr. 1999.
+3)
+Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
+1)
+2)
 
 28
 
 321.1
 § 601)
+2. Verfahren bei nachträglichen richterlichen Anordnungen
+a) Zuständigkeit
+Für nachträgliche richterliche Anordnungen, namentlich im Zusammenhang mit Massnahmen oder der Verwendung zu Gunsten der Geschädigten im
+Sinne von Art. 73 Abs. 3 StGB, ist unter Vorbehalt abweichender Bestimmungen des Bundesrechts der Richter zuständig, der das rechtskräftige Urteil
+gefällt hat.
 § 611)
-§ 622)
-2. Verfahren gegen Kinder und Jugendliche
+b) Erhebungen und Entscheid
+1
+Der zuständige Richter stellt Erhebungen über Tatsachen an, die für die
+nachträgliche richterliche Anordnung von Bedeutung sind.
+2
+Er kann dabei die Dienste der Polizei, des Untersuchungsrichteramtes
+und des Amtes für Straf- und Massnahmenvollzug in Anspruch nehmen.
+3
+Das Urteil ergeht nach Anhörung der Prozessbeteiligten aufgrund der
+Akten und wird schriftlich mit Rechtsmittelbelehrung mitgeteilt. Eine Verhandlung findet nur statt, wenn der Richter es für geboten erachtet.
+§ 621)
+3. Verfahren gegen Jugendliche
 a) Untersuchung
 1
-Die Untersuchung gegen Kinder und Jugendliche wird getrennt von den
-Untersuchungen gegen Erwachsene vom Jugendanwalt geführt.
+Die Untersuchung gegen Jugendliche gemäss Art. 5 ff. JStG1) wird getrennt von den Untersuchungen gegen Erwachsene vom Jugendanwalt geführt.
 2
-Kinder sollen in der Regel im Schulhaus ihrer Wohngemeinde einvernommen werden. Sie dürfen nur ausnahmsweise und nicht in einem Gefängnis in Untersuchungshaft gehalten werden.
-3
-Gegen Jugendliche findet das ordentliche Untersuchungsverfahren statt.
-§ 62bis 3)
-b) vorsorgliche Massnahmen
+Im Übrigen sind die Bestimmungen über das ordentliche Untersuchungsverfahren sinngemäss anwendbar. Dabei sind insbesondere die Grundsätze nach Art. 2 des Bundesgesetzes über das Jugendstrafrecht zu berücksichtigen.
+§ 62bis 1)
+b) Vorsorgliche Massnahmen
 1
-Ist eine Untersuchung hängig und erfordert das Wohl des Kindes oder
-des Jugendlichen seine sofortige Wegnahme aus der bisherigen Umgebung,
-so kann der Jugendanwalt das Kind oder den Jugendlichen vorsorglich in eine
-geeignete Familie, eine Klinik oder in ein Beobachtungs- oder Erziehungsheim einweisen. Die gleiche Befugnis steht dem Präsidenten des Jugendgerichtes zu, sobald der Fall beim Jugendgericht hängig ist.
+Ist eine Untersuchung hängig und erfordert das Wohl des Jugendlichen
+eine sofortige Wegnahme aus der bisherigen Umgebung, so kann der Jugendanwalt eine vorsorgliche Schutzmassnahme nach den Artikeln 12 – 15 JStG
+anordnen. Die gleiche Befugnis steht dem Präsidenten des Jugendgerichts zu,
+sobald der Fall beim Jugendgericht hängig ist.
 2
-Die vorsorgliche Einweisung kann mit Beschwerde an die Justizkommission angefochten werden. Der Beschwerde kann aufschiebende Wirkung
-zuerkannt werden.
-§ 632)
-c) Strafbefehl
-Polizeiübertretungen werden mit Strafbefehl der Gemeinderäte oder des
-Einzelrichters geahndet. Wird gegen den Strafbefehl Einsprache erhoben, so
-werden die Akten dem Jugendanwalt übermittelt.
-§ 63bis 3)
-d) Urteil gegen Kinder
-1
-Im Verfahren gegen Kinder fällt der Jugendanwalt nach Abschluss der
-Untersuchung das Urteil. Dieses ist dem Kind in der Regel mündlich zu eröffnen und zu begründen, verbunden mit einer Ermahnung und Verwarnung.
-Der gesetzliche Vertreter ist über das Urteil in geeigneter Form zu orientieren,
-wenn dies im Interesse des Kindes geboten erscheint.
-Aufgehoben durch Änderung vom 15. März 1979 (GS 21, 241).
-Fassung gemäss Änderung vom 15. März 1979 (GS 21, 241).
-3)
-Eingefügt durch Änderung vom 15. März 1979 (GS 21, 241).
+Die vorsorgliche Anordnung einer Schutzmassnahme kann mit Beschwerde an die Justizkommission angefochten werden. Der Beschwerde
+kann aufschiebende Wirkung zuerkannt werden.
 1)
-2)
+
+Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
 
 29
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 321.1
+§ 62ter 1)
+c) Untersuchungshaft
+1
+Untersuchungshaft kann angeordnet werden, wenn die Voraussetzungen
+von Art. 6 Abs. 1 JStG erfüllt sind.
 2
-Das Urteil ist ausserdem mit einer Rechtsmittelbelehrung dem gesetzlichen Vertreter des Kindes zu eröffnen, wenn eine Massnahme gemäss Artikel 84 oder 85 StGB angeordnet wird.
+Die Untersuchungshaft muss in einer besonderen Einrichtung gemäss
+Art. 6 Abs. 2 JStG vollzogen werden.
+§ 62quater 1)
+d) Verteidigung
+Die Verteidigung richtet sich nach Art. 40 JStG. Zuständig für die Bestellung eines amtlichen Verteidigers ist der Jugendanwalt bzw. der Jugendgerichtspräsident.
+§ 62quinquies 1)
+e) Mediation
+1
+Zum Zwecke der Mediation kann das Verfahren unter den Voraussetzungen von Art. 8 Abs. 1 JStG auch vorläufig eingestellt werden.
+2
+Der Jugendanwalt kann den Geschädigten und den Jugendlichen zu einem Einigungsversuch vorladen oder Dritte damit beauftragen, ein Mediationsverfahren durchzuführen.
+§ 631)
+f) Strafbefehl
+Strafbare Handlungen von Jugendlichen können mit Strafbefehl des Jugendanwaltes geahndet werden, sofern keine Schutzmassnahme angeordnet
+wird und die Strafe innerhalb der Strafbefehlskompetenz des Einzelrichters
+gemäss § 30 Abs. 3 und 4 GOG liegt. Vorbehalten bleiben Übertretungen, die
+in die Kompetenz der Gemeinderäte fallen. Wird gegen den Strafbefehl Einsprache erhoben, so eröffnet der Jugendanwalt eine Strafuntersuchung.
+§ 63bis 1)
+g) Urteil gegen Jugendliche bis zum vollendeten 15. Altersjahr
+Im Verfahren gegen Jugendliche bis zum vollendeten 15. Altersjahr fällt
+der Jugendanwalt nach Abschluss der Untersuchung das Urteil. Dieses ist
+dem Jugendlichen in der Regel mündlich zu eröffnen und zu begründen, verbunden mit einer Ermahnung und Verwarnung. Dem gesetzlichen Vertreter
+wird das Urteil in schriftlicher Form zugestellt.
+1)
 
+Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
+
+30
+
+321.1
 § 63ter 1)
-e) Hauptverfahren vor Jugendgericht
+h) Hauptverfahren vor Jugendgericht
 1
 Die Hauptverhandlung vor Jugendgericht findet unter Ausschluss der
-Öffentlichkeit statt.
+Öffentlichkeit statt. Vorbehalten bleibt Art. 39 Abs. 2 Bst. a JStG.
 2
-Der gesetzliche Vertreter des Kindes oder Jugendlichen sowie deren Beistand, Schutzaufseher oder Erziehungshelfer sind zu den Verhandlungen vorzuladen.
+Der Jugendliche hat persönlich vor Jugendgericht zu erscheinen. Der
+Gerichtspräsident kann den Jugendlichen bei ausgewiesener Krankheit oder
+aus andern wichtigen Gründen vom persönlichen Erscheinen befreien, sofern
+seine Anwesenheit nicht erforderlich ist.
 3
+Personen, die einen näheren Bezug zum Jugendlichen haben, wie Angehörige oder Erzieher, werden zur Verhandlung vorgeladen.
+4
 Personen, die ein berechtigtes Interesse haben, können zur Verhandlung
 zugelassen werden.
-4
-Ob das Kind oder der Jugendliche bei einer allfälligen Einvernahme von
-Zeugen oder Sachverständigen zugegen sein soll, wird vom Vorsitzenden bestimmt. Die Parteivorträge sollen in der Regel in Abwesenheit des Kindes
-oder des Jugendlichen gehalten werden.
 5
+Ob der Jugendliche bei einer allfälligen Einvernahme von Zeugen oder
+Sachverständigen zugegen sein soll, wird vom Vorsitzenden bestimmt.
+6
 Das Urteil ist in der Regel vom Vorsitzenden mündlich zu eröffnen und
-zu begründen. Im Übrigen sind die Bestimmungen über das ordentliche Verfahren sinngemäss anzuwenden.
+zu begründen.
+7
+Im Übrigen sind die Bestimmungen über das ordentliche Verfahren sinngemäss anwendbar.
 § 64
-3. Verfahren gegen Abwesende 2)
+4. Verfahren gegen Abwesende 2)
 1
 Ist der Wohnort des Beschuldigten unbekannt oder kann seine Auslieferung nicht herbeigeführt werden, so wird er zweimal im Amtsblatt öffentlich,
 unter Ansetzung einer angemessenen Frist, aufgefordert, sich zur Untersuchung oder zur Hauptverhandlung zu stellen. Die Aufforderung erfolgt unter
@@ -1322,18 +1384,19 @@ Das Urteil wird dem Verurteilten, wenn dessen Wohnsitz bekannt ist, zugestellt, 
 1)
 2)
 
-Eingefügt durch Änderung vom 15. März 1979 (GS 21, 241).
+Fassung gemäss Änderung vom 22. Dez 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
 Fassung gemäss Änderung vom 15. März 1979 (GS 21, 241).
 
-30
+31
+2. A. – 1. 1. 2007 – 0
 
 321.1
 § 65
-4. Verfahren bei Ehrverletzungen
-a) Einleitung und Widerklage1)
+5. Verfahren bei Ehrverletzungen, die nicht durch Veröffentlichung
+in einem Medium begangen wurden1)
+a) Einleitung und Widerklage
 1
-Strafklagen aus Ehrverletzungen, die nicht durch das Mittel der Presse
-erfolgen, sind beim Untersuchungsrichteramt einzureichen.2)
+Strafklagen aus Ehrverletzungen, die nicht durch Veröffentlichung in einem Medium begangen wurden, sind beim Untersuchungsrichteramt einzureichen.1)
 2
 Mit der schriftlich begründeten und im Doppel eingereichten Strafklage
 hat der Kläger einen Ausweis des zuständigen Friedensrichters zu erbringen,
@@ -1344,40 +1407,37 @@ Die Stellung einer Widerklage ist bis zur Überweisung zulässig.
 b) Vertretung des Strafanspruches
 Kläger und Widerkläger haben den Strafanspruch vor dem Richter selbst
 oder durch einen Bevollmächtigten zu vertreten.
-§ 673)
+§ 672)
 c) Untersuchung und Vermittlung
 Der Untersuchungsrichter klärt den Tatbestand ab. Er versucht vor der
 Überweisung eine Vermittlung, was im Protokoll festzuhalten ist.
-§ 683)
+§ 682)
 d) Rechtsmittel
 Das Verfahren richtet sich nach den Bestimmungen dieses Gesetzes.
-§ 68bis 4)
+§ 68bis 3)
 e) Kosten- und Entschädigungsfolgen
 1
 Im Ehrverletzungsprozess sind die Vorschriften der Zivilprozessordnung
-über die Prozesskosten (§§ 36 bis 45 ZPO5)) sinngemäss anzuwenden.
+über die Prozesskosten (§§ 36 bis 45 ZPO4)) sinngemäss anzuwenden.
 2
 Wenn besondere Umstände es rechtfertigen, kann von diesen Vorschriften abgewichen werden.
-§ 696)
-5. Privatklage im Zivilpunkt
+§ 695)
+6. Privatklage im Zivilpunkt
 a) Einreichung und Verfahren
 1
 Die Privatklage im Zivilpunkt ist schriftlich in der von der Zivilprozessordnung dafür vorgesehenen Form einzureichen.
-Fassung gemäss Änderung vom 15. März 1979 (GS 21, 241).
-Fassung gemäss Änderung vom 31. Aug. 1989 (GS 23, 403).
-3)
+Fassung gemäss Änderung vom 22. Dez 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
 Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. April 2006.
-4)
+3)
 Eingefügt durch Änderung vom 15. März 1979 (GS 21, 241).
-5)
+4)
 BGS 222.1
-6)
+5)
 Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 2003.
 1)
 2)
 
-31
-1. 4. 2006 - 31
+32
 
 321.1
 2
@@ -1400,7 +1460,7 @@ Der Rückzug der Zivilklage hat keinen Einfluss auf die Strafverfolgung.
 Zieht der Zivilkläger im Laufe des Verfahrens die Klage zurück, so kann
 er zur Tragung der durch die Klage verursachten Kosten verpflichtet werden.
 § 69 ter 2)
-6. Abgekürztes Verfahren
+7. Abgekürztes Verfahren
 Grundsatz
 1
 Der Beschuldigte kann während der Untersuchung beim Untersuchungsrichter und nach rechtskräftiger Überweisung bis zur Anklageerhebung bei der Staatsanwaltschaft das abgekürzte Verfahren beantragen. Der
@@ -1426,7 +1486,8 @@ Forderungen, die nicht innert Frist angemeldet werden, müssen beim Zivilrichter
 Eingefügt durch Änderung vom 15. März 1979 (GS 21, 241).
 Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 2003.
 
-32
+33
+2. A. – 1. 1. 2007 – 0
 
 321.1
 2
@@ -1439,19 +1500,16 @@ Anklageschrift
 Die Staatsanwaltschaft arbeitet aufgrund der Akten die Anklageschrift in
 Form eines Entwurfs des Urteilsdispositivs aus und eröffnet diese den Parteien.
 2
-Die Anklageschrift enthält insbesondere:
+Die Anklageschrift enthält insbesondere:2)
 a) die Bezeichnung der Parteien und ihrer Vertretungen;
-b) die Beschreibung der strafbaren Handlungen, die der angeklagten Person
-zur Last gelegt werden;
-c) die Angabe der Gesetzesbestimmungen, nach denen die unter Anklage gestellten Handlungen strafbar sind;
-d) das vorgesehene Strafmass;
-e) Weisungen bei Gewährung des bedingten Strafvollzugs;
-f) Nebenstrafen oder Massnahmen;
-g) die Regelung über die Vollstreckbarkeit allfälliger bedingt vollziehbarer
-Vorstrafen;
-h) die Regelung über zivilrechtliche Ansprüche der Privatkläger;
-i) die Kosten- und Entschädigungsfolgen;
-k) den Hinweis, dass die Parteien unwiderruflich dem abgekürzten Verfahren
+b) die Beschreibung der strafbaren Handlungen, die der beschuldigten Person zur Last gelegt werden;
+c) die Angabe der Gesetzesbestimmungen, nach denen die unter Anklage
+gestellten Handlungen strafbar sind;
+d) die vorgesehenen Strafen und Massnahmen;
+e) Weisungen, die der beschuldigten Person für die Probezeit erteilt werden;
+f) die Regelung über zivilrechtliche Ansprüche der Privatkläger;
+g) die Kosten- und Entschädigungsfolgen;
+h) den Hinweis, dass die Parteien unwiderruflich dem abgekürzten Verfahren
 zugestimmt haben.
 § 69 sexies 1)
 Eröffnung der Anklageschrift, Zustimmung
@@ -1466,16 +1524,18 @@ Stimmen alle Beteiligten zu, wird die Anklageschrift samt den Verfahrensakten un
 Gerichtsverfahren
 1
 Das gerichtliche Bestätigungsverfahren erfolgt in öffentlicher Verhandlung.
+2
+Das Gericht kann auf die Durchführung einer Parteiverhandlung verzichten. Ein Verzicht ist nicht zulässig, wenn eine Freiheitsstrafe von mehr als
+zwei Jahren oder eine Verwahrung beantragt wird.2)
 1)
+2)
 
 Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 2003.
+Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
 
-33
-1. 4. 2006 - 31
+34
 
 321.1
-2
-Bis zur gesetzlichen Grenze für den bedingten Strafvollzug kann das Gericht auf die Durchführung einer Parteiverhandlung verzichten.
 3
 Das Gericht entscheidet ohne weitere Beweismassnahmen, im Falle
 einer Parteiverhandlung aber nach Anhörung der Parteien, in der Regel innert
@@ -1505,31 +1565,26 @@ A. Die Berufung
 § 70 2)
 1. Zulässigkeit und Wirkung
 1
-Die Berufung ist zulässig:3)
+Mit der Berufung können erstinstanzliche Urteile, einschliesslich Einstellungsentscheide, angefochten werden.
+2
+Die Berufung ist zulässig:
 1. gegen Urteile des Jugendanwaltes an das Jugendgericht;
 2. gegen Urteile des Einzelrichters unter dem Vorbehalt der Einschränkung
-gemäss § 30 Abs. 5 GOG und gegen erstinstanzliche Urteile des Jugendgerichtes an das Strafgericht;3)
-3. gegen erstinstanzliche Urteile des Strafgerichtes an das Strafobergericht.
-Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 2003.
-Fassung gemäss Änderung vom 15. März 1979 (GS 21, 241).
-3)
-Fassung gemäss Änderung vom 17. Dez. 1998 (GS 26, 297); in Kraft am 27. Febr. 1999.
+gemäss § 30 Abs. 5 GOG und gegen erstinstanzliche Urteile des Jugendgerichtes an das Strafgericht;
+3. gegen erstinstanzliche Urteile des Strafgerichtes an das Obergericht.
 1)
 2)
 
-34
+Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 2003.
+Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
+
+35
+2. A. – 1. 1. 2007 – 0
 
 321.1
-1bis
-Die gleichen Behörden sind zuständig für die Behandlung allfälliger
-Zivilansprüche.1)
-2
-Die Berufung ist ferner unter den gleichen Voraussetzungen zulässig gegen Entscheide, durch welche der nachträgliche Vollzug oder die Änderung
-einer Strafe oder Massnahme angeordnet wird (Art. 41 Ziff. 3 Abs. 1, 42
-Ziff. 5, 43 Ziff. 3 Abs. 1 und Ziff. 5 Abs. 1, 44 Ziff. 3 und Ziff. 5, 45 Ziff. 6,
-49 Ziff. 3, 86 Abs. 1, 93 Abs. 1, 96 Ziff. 3, 97 Abs. 2, 100ter Ziff. 3 und Ziff. 4
-StGB).
 3
+Die gleichen Behörden sind zuständig für die Behandlung allfälliger Zivilansprüche.
+4
 Mit der Berufung können alle Mängel des Verfahrens und des Urteils angefochten werden. Wo die Berufung möglich ist, ist die Anrufung anderer
 Rechtsmittel nicht zulässig. Die Berufung hemmt die Rechtskraft des Urteils.
 
@@ -1552,24 +1607,25 @@ Wird das Urteil mündlich eröffnet und begründet oder den Betroffenen
 im Dispositiv zugestellt, kann sofort mündlich oder innert 10 Tagen nach Eröffnung oder Zustellung schriftlich der Verzicht auf ein schriftlich begründetes Urteil erklärt werden.
 § 721)
 3. Anschlussberufung
-1
 …2)
-2
 Hat nur eine Partei die Berufung eingereicht, so kann sich die andere
 Partei binnen 10 Tagen seit Bekanntgabe der Berufung unter Einreichung der
 Begehren und ihrer Begründung anschliessen. Die Anschlussberufung kann
+sämtliche Teile des angefochtenen Entscheides erfassen und ist nicht auf den
+Gegenstand der Berufung beschränkt, es sei denn, diese beziehe sich ausschliesslich auf den Zivilpunkt. Die Anschlussberufung wird dem Berufungskläger mitgeteilt. Der Hinfall der Berufung hat auch jenen der Anschlussberufung zur Folge.
+1
+
+2
+
 1)
 2)
 
 Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 2003.
 Aufgehoben durch Änderung vom 19. Dez. 2002.
 
-35
-1. 4. 2006 - 31
+36
 
 321.1
-sämtliche Teile des angefochtenen Entscheides erfassen und ist nicht auf den
-Gegenstand der Berufung beschränkt, es sei denn, diese beziehe sich ausschliesslich auf den Zivilpunkt. Die Anschlussberufung wird dem Berufungskläger mitgeteilt. Der Hinfall der Berufung hat auch jenen der Anschlussberufung zur Folge.
 § 731)
 § 74
 5. Beweisergänzungen
@@ -1585,10 +1641,10 @@ Begehren. Eine nachträgliche Aktenergänzung nach § 54 ist zulässig.
 § 753)
 6. Verfahren
 1
-Das Verfahren vor der Berufungsinstanz richtet sich nach den Bestimmungen der §§ 39 ff. Die besonderen Verfahrensvorschriften für Kinder und
-Jugendliche sind vorbehalten. Vor der Berufungskammer des Strafgerichts
-hat der Staatsanwalt zur Verhandlung nur zu erscheinen, wenn er selber Berufung oder Anschlussberufung eingelegt hat oder die Berufungskammer ausdrücklich das persönliche Erscheinen anordnet. Nimmt der Staatsanwalt nicht
-persönlich an der Verhandlung teil, reicht er eine schriftliche Berufungsantwort ein.4)
+Das Verfahren vor der Berufungsinstanz richtet sich nach den Bestimmungen der §§ 39 ff. Die besonderen Verfahrensvorschriften für Jugendliche
+sind vorbehalten. Vor der Berufungskammer des Strafgerichts hat der Staatsanwalt zur Verhandlung nur zu erscheinen, wenn er selber Berufung oder Anschlussberufung eingelegt hat oder die Berufungskammer ausdrücklich das
+persönliche Erscheinen anordnet. Nimmt der Staatsanwalt nicht persönlich an
+der Verhandlung teil, reicht er eine schriftliche Berufungsantwort ein.4)
 2
 Die Berufungsinstanz urteilt nach freiem Ermessen, wobei sie weder an
 die Anträge des Staatsanwaltes noch an das Urteil der ersten Instanz gebunden ist.
@@ -1600,7 +1656,7 @@ Anschlussberufung als zurückgezogen.5)
 Aufgehoben durch Änderung vom 19. Dez. 2002.
 Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. April 2006.
 3)
-Fassung gemäss Änderung vom 15. März 1979 (GS 21, 241).
+Fassung gemäss Änderung vom 15. März 1979 (GS 21, 241) und 22. Dez. 2005 (GS 28, 635).
 4)
 Fassung gemäss Änderung vom 24. Febr. 1994 (GS 24, 439); in Kraft am 1. Juli 1994.
 5)
@@ -1608,18 +1664,18 @@ Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 20
 1)
 2)
 
-36
+37
+2. A. – 1. 1. 2007 – 0
 
 321.1
 B. Die Wiederaufnahme des Verfahrens
-
 § 76
 1. Voraussetzungen
 1
 Die Wiederaufnahme des Verfahrens findet statt, wenn:
-1. neue erhebliche Tatsachen und Beweismittel zum Vorschein kommen,
-die dem Richter zur Zeit des früheren Verfahrens nicht bekannt waren
-(Art. 397 StGB);
+1. erhebliche Tatsachen und Beweismittel zum Vorschein kommen, die dem
+Gericht zur Zeit des früheren Verfahrens nicht bekannt waren (Art. 385
+StGB);1)
 2. glaubhaft gemacht wird, dass ein in Abwesenheit Verurteilter von der an
 ihn gerichteten Vorladung keine Kenntnis hatte oder dass er durch erhebliche Hindernisse abgehalten wurde, zur Untersuchung oder zur Hauptverhandlung zu erscheinen.
 2
@@ -1644,8 +1700,12 @@ Das Gericht kann, der Zulassung der Wiederaufnahne vorgängig, die Akten von sic
 3
 Wird dem Gesuch entsprochen, so entscheidet zugleich der Richter, welcher Teil des Verfahrens neu aufgenommen und durchgeführt werden soll.
 Das weitere Verfahren richtet sich nach den Bestimmungen dieses Gesetzes.
-37
-1. 4. 2006 - 31
+
+1)
+
+Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
+
+38
 
 321.1
 C. Die Beschwerde
@@ -1657,16 +1717,14 @@ C. Die Beschwerde
 
 5.
 6.
-
 7.
 8.
 9.
-
 10.
+
 11.
 
 12.
-13.
 
 § 801)
 1. Voraussetzungen
@@ -1677,12 +1735,9 @@ wegen Nichtanhandnahme einer Anzeige oder Privatklage (§ 7);
 gegen Entscheide über die Auferlegung von Kosten und die Zusprechung von Entschädigungen, soweit diese Entscheide nicht mit der
 Hauptsache an eine höhere Instanz weitergezogen werden;
 gegen die ungesetzliche Anordnung einer Überwachung (§ 21ter);2)
-gegen die Anordnung von Massnahmen im Sinne von Artikel 43 und 44
-StGB bei Einstellung der Untersuchung wegen Zurechnungsunfähigkeit
-(§ 35 Abs. 2);
 gegen die Einstellungsverfügung des Untersuchungsrichters (§ 34);2)
 gegen die Erweiterung der Anklage des Staatsanwaltes auf nicht beschuldigte Personen (§ 38);
-gegen Entscheide des Jugendanwaltes oder des Präsidenten des Jugendgerichtes über die vorsorgliche Einweisung eines Kindes oder Jugendlichen in eine geeignete Familie, eine Klinik oder in ein Beobachtungsoder Erziehungsheim (§ 62bis);
+gegen Entscheide des Jugendanwaltes oder des Präsidenten des Jugendgerichtes über die vorsorglichen Schutzmassnahmen (§ 62bis);
 gegen Entscheide des Staatsanwalts aufgrund des Einführungsgesetzes
 zum Bundesgesetz über internationale Rechtshilfe in Strafsachen;3)
 gegen Urteile des Einzelrichters wegen Übertretungen, wenn das der
@@ -1691,26 +1746,29 @@ Verurteilung zugrunde liegende Verhalten von der Anklage ebenfalls als
 Franken ausgesprochen wurde, wegen Verletzung klaren materiellen
 Rechts, offensichtlich unrichtiger Akten- und Beweiswürdigung und bei
 Verletzung bestimmter Prozessvorschriften;2)
-gegen Anordnungen des Einzelrichters bzw. des Strafgerichtspräsidenten nach § 2 Abs. 2;2)
+gegen Anordnungen des Einzelrichters bzw. des Strafgerichtspräsidenten nach § 2 Abs. 2 oder gegen Anordnungen des Jugendanwaltes nach
+§ 62quater Abs. 2;
 gegen Urteile nach § 69 octies im Rahmen von Abs. 5.2)
 
-Fassung gemäss Änderung vom 15. März 1979 (GS 21, 241).
+§ 81
+2. Berechtigung und Wirkung
+1
+Die Beschwerde kann von jedermann, der ein Interesse glaubhaft macht,
+erhoben werden, es sei denn, dass das Gesetz das Beschwerderecht auf gewisse Personen beschränkt.
+Fassung gemäss Änderung vom 22. Dez 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
 Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 2003.
 3)
 Eingefügt durch Änderung vom 31. Aug. 1989 (GS 23, 403).
 1)
 2)
 
-38
+39
+2. A. – 1. 1. 2007 – 0
 
 321.1
-§ 81
-2. Berechtigung und Wirkung
-1
-Die Beschwerde kann von jedermann, der ein Interesse glaubhaft macht,
-erhoben werden, es sei denn, dass das Gesetz das Beschwerderecht auf gewisse Personen beschränkt.
 2
 Die Beschwerde hat nur in den Fällen von § 80 Abs. 7 und 8 aufschiebende Wirkung.1)
+
 § 82
 3. Verfahren
 1
@@ -1731,48 +1789,88 @@ Dringt die beschwerdeführende Partei mit ihrem Antrag ganz oder teilweise durch
 nach Massgabe ihres Obsiegens zugesprochen.
 
 VII. Die Urteilsvollstreckung
-§ 831)
+§ 834)
 1. Zuständigkeit
 a) Regierungsrat
-Der Regierungsrat erlässt die für den Vollzug der Strafen und Massnahmen erforderlichen Verordnungen. Er übt ferner die Aufsicht über die Vollstreckung von Strafen und Massnahmen aus und regelt die Schutzaufsicht
-(Art. 379 StGB).
+Der Regierungsrat erlässt die für den Vollzug der Strafen und Massnahmen gegenüber Erwachsenen erforderlichen Verordnungen. Er regelt insbesondere das Disziplinarrecht (Art. 91 Abs. 3 StGB), die soziale Betreuung
+(Art. 96 StGB), die gemeinnützige Arbeit (Art. 375 in Verbindung mit Art. 37
+StGB) und die Bewährungshilfe (Art. 376 in Verbindung mit Art. 93 StGB).
+Er übt ferner die Aufsicht über die Vollstreckung von Strafen und Massnahmen gegenüber Erwachsenen aus.
 Fassung gemäss Änderung vom 15. März 1979 (GS 21, 241).
 Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 2003.
 3)
 Eingefügt durch Änderung vom 31. Aug. 1989 (GS 23, 403)
+4)
+Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
 1)
 2)
 
-39
-1. 4. 2006 - 31
+40
 
 321.1
+§ 83bis 1)
+b) Obergericht
+Das Obergericht erlässt die für den Vollzug der Schutzmassnahmen und
+Strafen gegenüber Jugendlichen erforderlichen Verordnungen. Es übt die
+Aufsicht über die Vollstreckung von Schutzmassnahmen und Strafen gegenüber Jugendlichen aus.
 § 841)
-b) Sicherheitsdirektion2)
+c) Sicherheitsdirektion
 1
-Der Sicherheitsdirektion2) obliegt der Vollzug der Strafen und Massnahmen, soweit das Gesetz nicht etwas anderes vorschreibt. Sie ist insbesondere
-die «zuständige Behörde» oder die «vollziehende Behörde» im Sinne der Art.
-37, 37bis, 38, 40, 42, 43, 44, 45, 46, 49, 55, 56, 86bis, 93bis, 93ter, 94, 94bis, 95,
-100bis, 100ter StGB.
+Der Sicherheitsdirektion obliegt, mit Ausnahme der Geldstrafen und
+Bussen, der Vollzug der Strafen und Massnahmen gegenüber Erwachsenen.
+Sie ist, mit Ausnahme der Art. 52 bis 55 StGB, die «zuständige Behörde», die
+«Vollzugsbehörde» sowie die «Strafvollzugsbehörde» im Sinne der allgemeinen Bestimmungen des Strafgesetzbuches sowie «zuständige Behörde» gemäss VI Übergangsbestimmungen StGB Ziff. 3 Strafregister. Sie ist auch die
+«zuständige Behörde» für die gemeinnützige Arbeit gemäss Art. 375 Abs. 2
+StGB.
 2
 Sie ist ausserdem zuständig für:
-1. die Löschung der Einträge im Strafregister (Art. 80 Ziff. 1 StGB und Art.
-99 Ziff. 1 StGB);
-2. die Verfügung über Einziehungen und verfallen erklärte Geschenke und
-andere Zuwendungen (Art. 381 Abs. 1 StGB).
+1. die Entfernung der Einträge im Strafregister (Art. 369 StGB);
+2. die Verwertung von eingezogenen Gegenständen und Vermögenswerten
+(Art. 69 und 70 StGB), soweit das Gericht diese bzw. deren Verwertungserlös nicht dem Geschädigten zugesprochen hat (Art. 73 StGB);
+3. die Unbrauchbarmachung oder Vernichtung von eingezogenen Gegenständen, soweit das Gericht dies nicht bereits angeordnet hat (Art. 69 Abs. 2
+StGB).
 3
 Die Verfügungen der Sicherheitsdirektion2) können im Rahmen des Verwaltungsrechtspflegegesetzes3) an den Regierungsrat oder an das Verwaltungsgericht weitergezogen werden.
-§ 85 1)
-c) Kanzleien
+§ 84bis 1)
+d) Jugendanwaltschaft
+Der Jugendanwaltschaft obliegt der Vollzug der Schutzmassnahmen und
+Strafen gegenüber Jugendlichen.
+§ 851)
+e) Kanzleien
 1
 Die Kosten gemäss §§ 56, 56bis und 56ter StPO werden von der Kanzlei
 der urteilenden Behörde eingezogen.
+Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+3)
+BGS 162.1
+1)
+2)
+
+41
+2. A. – 1. 1. 2007 – 0
+
+321.1
 2
-In Härtefällen können die Kosten vom Regierungsrat ganz oder teilweise
-erlassen werden.
-§ 86 1)
-2. Aufschub oder Unterbruch
-Der Vollzug einer Freiheitsstrafe wird ausserordentlicherweise verschoben oder unterbrochen (Art. 40 StGB), wenn:
+In Härtefällen können die Kosten vom Obergerichtspräsidium ganz oder
+teilweise erlassen werden.
+3
+Die Kanzlei
+1. des urteilenden Gerichts ist zuständig für den Vollzug der Geldstrafen
+gemäss Art. 35 StGB sowie der Bussen gemäss Art. 106 Abs. 5 StGB,
+2. der Jugendanwaltschaft ist zuständig für den Vollzug der Bussen gemäss
+Art. 24 JStG.
+§ 85bis 1)
+Verwertungserlös
+Die Geldstrafen (Art. 35 StGB), die Bussen (Art. 106 Abs. 5 StGB, Art. 24
+JStG) und die durch die Verwertung eingezogener Gegenstände und Vermögenswerte erzielten und nicht zu Gunsten des Geschädigten zugesprochenen
+Verwertungserlöse (Art. 73 StGB) fallen in die Staatskasse.
+
+§ 86
+2. Unterbruch oder Aufschub
+Der Vollzug von Strafen und Massnahmen darf aus wichtigen Gründen
+unterbrochen (Art. 92 StGB) oder verschoben werden. Ein wichtiger Grund
+liegt insbesondere vor, wenn:1)
 1. der Verurteilte geisteskrank ist;
 2. wegen Krankheit oder Schwangerschaft das Urteil ohne Gefahr für den
 Verurteilten oder die Verurteilte und ihr Kind nicht vollzogen werden
@@ -1780,29 +1878,26 @@ kann;
 3. die Wiederaufnahme des Prozesses beschlossen ist und der Richter die
 vorläufige Freilassung des Verurteilten anordnet (§ 79 Abs. 2 StPO);
 4. in der sofortigen Vollziehung der Freiheitsstrafe eine ganz besondere Härte liegt.
-
-Fassung gemäss Änderung vom 15. März 1979 (GS 21, 241).
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-3)
-BGS 162.1
-1)
-2)
-
-40
-
-321.1
-§ 86bis 1)
-2.bis Vorzeitiger Straf- und Massnahmenvollzug
-Hat der Beschuldigte eine längere unbedingte Freiheitsstrafe oder eine
-freiheitsentziehende Massnahme zu erwarten, kann der Untersuchungsrichter
-den vorzeitigen Vollzug anordnen, sofern der Stand des Verfahrens dies erlaubt und der Beschuldigte ausdrücklich sein Einverständnis erklärt.
+§ 86bis
+bis
+2. Vorzeitiger Straf- und Massnahmenvollzug
+1
+Ist eine unbedingte Freiheitsstrafe oder eine Massnahme nach den Artikeln 59–61 oder Artikel 63 StGB zu erwarten, so kann dem Beschuldigten gestattet werden, den Vollzug vorzeitig anzutreten (Art. 58 Abs. 1 und Art. 75
+Abs. 2 StGB).1)
 2
 Widerruft der Beschuldigte sein Einverständnis oder wird der vorzeitige
 Vollzug aus anderen Gründen abgebrochen, wird er in Untersuchungs- oder
 Sicherheitshaft versetzt, sofern die Voraussetzungen dazu gegeben sind.
-1
+3
+Die Zuständigkeit richtet sich nach § 2 Abs. 2 StPO.1)
+1)
 
-§ 872)
+Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
+
+42
+
+321.1
+§ 871)
 3. Vollzugskosten
 1
 Die Kosten des Vollzuges von Freiheitsstrafen trägt in der Regel der
@@ -1817,108 +1912,81 @@ Schulbeiträge usw. herangezogen werden. Der Verurteilte und, solange er
 minderjährig ist seine Eltern, sind bei günstigen wirtschaftlichen Verhältnissen ganz oder teilweise zum Ersatz verpflichtet. Das Amt für Straf- und Massnahmenvollzug trifft die entsprechenden Verfügungen bei Erwachsenen, die
 Jugendandwaltschaft bei Jugendlichen.
 
-VIII. Die Begnadigung 3)
+VIII. Die Begnadigung 2)
 § 88
 1. Zuständigkeit
-Das Recht der Begnadigung steht dem Kantonsrat zu (§ 41 Bst. f Kantonsverfassung4)).
-
-Eingefügt durch Änderung vom 31. Aug. 1989 (GS 23, 403).
-Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. April 2006.
-3)
-Fassung gemäss Änderung vom 15. März 1979 (GS 21, 241); der bisherige Abschnitt VIII («Die Rechtsvergünstigungen») wurde mit dieser Änderung aufgehoben (GS 21, 256).
-4)
-BGS 111.1
-1)
-2)
-
-41
-1. 4. 2006 - 31
-
-321.1
+Das Recht der Begnadigung steht dem Kantonsrat zu (§ 41 Bst. f Kantonsverfassung3)).
 § 89
 2. Vorprüfung
 1
 Das Begnadigungsgesuch ist schriftlich begründet, unter Anrufung oder
-Beilage der Beweismittel der Sicherheitsdirektion1) zuhanden des Regierungsrates einzureichen.
+Beilage der Beweismittel der Sicherheitsdirektion4) zuhanden des Regierungsrates einzureichen.
 2
 Der Regierungsrat prüft das Begnadigungsgesuch und leitet es mit Bericht und Antrag an den Kantonsrat weiter.
 § 90
 3. Aufschiebende Wirkung
 Das Begnadigungsgesuch hat nur aufschiebende Wirkung, wenn ihm der
 Regierungsrat diese verleiht und der Vollzug noch nicht eingesetzt hat.
+
+Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. April 2006.
+Fassung gemäss Änderung vom 15. März 1979 (GS 21, 241).
+3)
+BGS 111.1
+4)
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+1)
+2)
+
+43
+2. A. – 1. 1. 2007 – 0
+
+321.1
 § 91
 4. Verfahren vor dem Kantonsrat
 Das Verfahren vor dem Kantonsrat richtet sich nach der Geschäftsordnung
-des Kantonsrates.2)
+des Kantonsrates.1)
 § 92
 5. Widerruf
 Über den Widerruf der bedingt gewährten Begnadigung entscheidet der
 Regierungsrat.
 
-IX. Die Rehabilitation3)
-§ 93
-1. Zuständigkeit
-Die Rehabilitation wird von demjenigen Richter ausgesprochen, der das
-rechtskräftige Urteil gefällt hat.
-§ 94
-2. Verfahren
-1
-Das Rehabilitationsgesuch ist schriftlich begründet, unter Anrufung oder
-Beilage der Beweismittel, dem Richter einzureichen.
-2
-Der Richter holt die Stellungnahme des Staatsanwaltes ein, erhebt die erforderlichen Beweise und entscheidet ohne Parteiverhandlung.
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-BGS 141.1
-3)
-Eingefügt durch Änderung vom 15. März 1979 (GS 21, 241).
-1)
-2)
+IX. Die Rehabilitation2)
+§§ 93 – 962)
 
-42
-
-321.1
-3
-Vorbehalten bleibt Art. 80 Ziff. 1 StGB, wonach die Löschung des Eintrages von Amtes wegen erfolgt.
-
-§ 95
-3. Berufung
-War gegen das Haupturteil die Berufung möglich, so kann auch gegen den
-Entscheid über die Rehabilitation die Berufung erklärt werden.
-§ 96
-4. Publikation
-Der Entscheid wird auf Verlangen des Gesuchstellers im Amtsblatt publiziert.
-
-X. Schluss- und Übergangsbestimmungen1)
+X. Schluss- und Übergangsbestimmungen3)
 § 97
 1. Inkrafttreten
 1
 Die Strafprozessordnung tritt unter Vorbehalt von § 34 der Kantonsverfassung am 1. Januar 1941 in Kraft.
 2–3
-…2)
+…4)
 § 98
 2. Aufhebung bisherigen Rechts
 Mit Inkrafttreten dieses Gesetzes treten alle widersprechenden Bestimmungen ausser Kraft, insbesondere:
 1. Verordnung des Obergerichtes betreffend das Überweisungsverfahren in
-Strafsachen, vom 10. April 19263).
+Strafsachen, vom 10. April 19265).
 2. Gerichtsordnung für das Polizei- und Kriminalgericht, vom 28. November
-18514).
+18516).
 3. Übergangsbestimmungen betreffend die Rechtspflege, vom 24. Juni
-18745), soweit sie die Strafrechtspflege betreffen und noch in Rechtskraft
+18747), soweit sie die Strafrechtspflege betreffen und noch in Rechtskraft
 sind.
 4. Gesetz über bedingte Freilassung, Begnadigung und Rehabilitation in
-Straffällen, vom 27. Dezember 18716).
-Fassung gemäss Änderung vom 15. März 1979 (GS 21, 241).
-Gegenstandslose UeB.
+Straffällen, vom 27. Dezember 18718).
+BGS 141.1
+Aufgehoben durch Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
 3)
-GS 12, 155
+Fassung gemäss Änderung vom 15. März 1979 (GS 21, 241).
 4)
-Nicht in GS
+Gegenstandslose UeB.
 5)
-GS 5, 255
+GS 12, 155
 6)
+Nicht in GS
+7)
+GS 5, 255
+8)
 GS 5, 119
 1)
 2)
 
-43
-1. 4. 2006 - 31
+44
