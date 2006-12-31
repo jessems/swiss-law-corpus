@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "630.120"
 title: "Ausführungsbestimmungen zum Gesetz über die Katastrophenhilfe"
 lang: "it"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/43769/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/43771/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8151"
 format: "pdf"
 ---
@@ -40,12 +40,12 @@ stabilisce la composizione dei costi di formazione riconosciuti e fissa gli impo
 
 Art.
 
-2
+2 2
 
 Ufficio
 
-L'Ufficio della protezione civile e dell'aiuto in caso di catastrofi deve svolgere tutti i compiti e prendere le decisioni per le
-quali secondo il diritto federale o cantonale non è competente alcun'altra istanza.
+L'Ufficio del militare e della protezione civile deve svolgere tutti i compiti e prendere le decisioni per le quali secondo il
+diritto federale o cantonale non è competente alcun'altra istanza.
 II.
 Art.
 
@@ -72,10 +72,9 @@ Art.
 
 Obbligo di costruzione
 
-1 Negli stabili privi di scantinati devono essere costruiti rifugi, se gli stabili sono abitati di notte. Le case di vacanza sono
-
-parificate alle case d'abitazione.
-2 L'Ufficio della protezione civile decide le eccezioni.
+1 Negli stabili privi di scantinati devono essere costruiti rifugi, se gli stabili sono abitati di notte.
+2 Le case di vacanza sono parificate alle case d'abitazione.
+3 L'Ufficio decide le eccezioni.
 
 Art.
 
@@ -140,12 +139,16 @@ Art.
 Entrata in vigore
 
 Le presenti disposizioni esecutive entrano in vigore contemporaneamente alla revisione parziale della legge sull'aiuto in
-caso di catastrofi. 2
+caso di catastrofi. 3
 Note finali
 1
 
 CSC 630.100
 
 2
+
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4299; entrato in vigore il 1° gen. 2007
+
+3
 
 Entrate in vigore il 1o gen. 2001

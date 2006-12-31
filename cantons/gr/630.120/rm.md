@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "630.120"
 title: "Ausführungsbestimmungen zum Gesetz über die Katastrophenhilfe"
 lang: "rm"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/43769/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/43771/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8151"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ Art.
 
 Departament
 
-Il departament
+Il departament:
 a)
 
 cloma en acziun las organisaziuns da protecziun civila per l'agid en cas da catastrofas ed en cas d'urgenza sin il
@@ -43,12 +43,12 @@ vischnancas.
 
 Art.
 
-2
+2 2
 
 Uffizi
 
-L'uffizi per la protecziun civila e l'agid en cas da catastrofas sto supigliar tut las incumbensas e prender tut las decisiuns,
-per las qualas nagin'autra instanza n'è cumpetenta tenor il dretg federal u chantunal.
+L'uffizi da militar e da protecziun civila sto surpigliar tut las incumbensas e prender tut las decisiuns, per las qualas
+naginas autras instanzas n'èn cumpetentas tenor il dretg federal u chantunal.
 II.
 Art.
 
@@ -57,8 +57,8 @@ Organisaziun directiva chantunala
 
 Scheffa u schef dal stab, incumbensas
 
-La schefa u il schef dal stab maina il stab directiv chantunal e scolescha las persunas dal stab. Al stab directiv chantunal
-po el attribuir persunal da servetsch.
+La schefa u il schef dal stab maina il stab directiv chantunal e scolescha las commembras ed ils commembers dal stab.
+Al stab directiv chantunal po ella u el attribuir persunal da servetsch.
 III.
 Art.
 
@@ -73,7 +73,7 @@ Art.
 
 5
 
-Obligaziun da construir
+Obligaziun da construir refugis
 
 1 En edifizis senza plaun sutterran ston vegnir construids refugis, uschenavant ch'ils edifizis vegnan abitads durant la
 
@@ -87,7 +87,7 @@ Art.
 
 Excepziuns da l'obligaziun da construir refugis
 
-In refugi na sto betg vegnir construì
+In refugi na sto betg vegnir construì:
 a)
 
 en edifizis sulets, sch'i stuessan vegnir construidas main che tschintg plazzas protegidas;
@@ -95,7 +95,7 @@ en edifizis sulets, sch'i stuessan vegnir construidas main che tschintg plazzas 
 b)
 
 en edifizis che han per regla ina distanza dad 1,5 km da la proxima zona da construcziun e che na disponan da
-nagins letgs; en quest cas na sto vegnir pajada nagina contribuziun substitutiva.
+nagins letgs; en quest cas na ston vegnir pajadas naginas contribuziuns substitutivas.
 
 Art.
 
@@ -103,14 +103,14 @@ Art.
 
 Permissiun da construcziun
 
-La vischnanca dastga pir conceder la permissiun da construcziun per in project da construcziun, suenter che l'uffizi ha
+La vischnanca dastga conceder la permissiun da construcziun per in project da construcziun pir, suenter che l'uffizi ha:
 a)
 
-approvà in project da refugi u
+approvà in project da refugi; u
 
 b)
 
-approvà ina dumonda per ina contribuziun substitutiva u
+approvà ina dumonda per ina contribuziun substitutiva; u
 
 c)
 
@@ -136,7 +136,7 @@ Art.
 
 Aboliziun dal dretg vertent
 
-Las disposiziuns executivas da la regenza tar la lescha davart l'agid en cas da catastrofas dals 18 da december 1989 2
+Las disposiziuns executivas da la regenza tar la lescha davart l'agid en cas da catastrofas dals 18 da december 1989 3
 vegnan abolidas.
 Art.
 
@@ -145,7 +145,7 @@ Art.
 Entrada en vigur
 
 Questas disposiziuns executivas entran en vigur il medem mument sco la revisiun parziala da la lescha davart l'agid en
-cas da catastrofas 3 .
+cas da catastrofas 4 .
 annotaziun finala
 1
 
@@ -153,8 +153,12 @@ DG 630.100
 
 2
 
-CUL 1990, 2239
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4299; entrà en vigur il 1. da schaner 2007
 
 3
 
-1. da schaner 2001; publitgada ils 22 da december 2000 en l'agiunta tar il fegl uffizial dal chantun nr. 51
+CUL 1990, 2239
+
+4
+
+1. da schaner 2001; publitgada ils 22 da december 2000 en l'agiunta tar il FUC nr. 51
