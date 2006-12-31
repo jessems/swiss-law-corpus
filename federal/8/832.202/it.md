@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/38_38_38"
 title: "Ordinanza del 20 dicembre 1982 sull'assicurazione contro gli infortuni (OAINF)"
 short: "OAINF"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione contro gli infortuni
 832.202
 
 (OAINF)
-del 20 dicembre 1982 (Stato 6 dicembre 2005)
+del 20 dicembre 1982 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale del
@@ -187,8 +187,8 @@ il personale delle imprese ferroviarie svizzere occupato su una delle loro
 linee;
 
 Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
-17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 RU 1983 1160
 Nuovo testo del per. giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
 
@@ -2814,18 +2814,16 @@ Art. 130178
 Art. 131179
 Art. 132180
 
-Ricorso di diritto amministrativo interposto dall’Ufficio federale
+Ricorso interposto dall’Ufficio federale
 
 1 I tribunali arbitrali cantonali di cui all’articolo 57 della legge, i tribunali cantonali
 
-delle assicurazioni di cui all’articolo 57 LPGA e la commissione federale di ricorso
-in materia di assicurazione contro gli infortuni prevista nell’articolo 109 della legge
-devono comunicare le loro sentenze anche all’Ufficio federale.181
+delle assicurazioni di cui all’articolo 57 LPGA e il Tribunale amministrativo federale in caso di ricorsi di cui all’articolo 109 della legge devono comunicare le loro
+sentenze anche all’Ufficio federale.
 2 Contro le sentenze dei tribunali arbitrali cantonali, dei tribunali cantonali delle
 
-assicurazioni e della commissione federale di ricorso in materia di assicurazione
-contro gli infortuni, l’Ufficio federale può interporre ricorso di diritto amministrativo al Tribunale federale delle assicurazioni.
-Art. 133182
+assicurazioni e del Tribunale amministrativo federale, l’Ufficio federale è autorizzato a interporre ricorso al Tribunale federale.
+Art. 133181
 
 Titolo nono: Assicurazione facoltativa
 Art. 134
@@ -2837,36 +2835,40 @@ Facoltà d’assicurarsi
 come lavoratore.
 2 Le persone che raggiungono l’età dell’AVS possono stipulare una nuova assicura-
 
-zione facoltativa solo se sono state assicurate d’obbligo durante tutto l’anno precedente.183
+zione facoltativa solo se sono state assicurate d’obbligo durante tutto l’anno precedente.182
+3 L’assicuratore può, nei casi fondati, ovvero se esistono danni alla salute importanti
 
+e duraturi nonché un pericolo particolare ai sensi dell’articolo 78 capoverso 2
+dell’ordinanza del 19 dicembre 1983183 sulla prevenzione degli infortuni, rifiutare di
+concludere un’assicurazione facoltativa.184
 177
 178
 179
 180
 
+181
+182
+183
+184
+
 Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3914).
 Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3914).
 Abrogato dal n. I dell’O del 15 dic. 1997 (RU 1998 151).
-Nuovo testo giusta il n. I dell’O del 26 ott. 1994, in vigore dal 1° gen. 1995
-(RU 1994 2483).
-181 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3914).
-182 Abrogato dal n. 17 dell’all. n. 3 dell’O del 3 feb. 1993 concernente l’organizzazione e la
+Nuovo testo giusta il n. II 97 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+Abrogato dal n. 17 dell’all. n. 3 dell’O del 3 feb. 1993 concernente l’organizzazione e la
 procedura delle commissioni federali di ricorso e di arbitrato (RS 173.31).
-183 Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
+Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
+RS 832.30
+Introdotto dal n. I dell’O del 15 dic. 1997 (RU 1998 151).
 
 43
 
 832.202
+Art. 135
 
 Assicurazione contro gli infortuni
-
-3 L’assicuratore può, nei casi fondati, ovvero se esistono danni alla salute importanti
-
-e duraturi nonché un pericolo particolare ai sensi dell’articolo 78 capoverso 2
-dell’ordinanza del 19 dicembre 1983184 sulla prevenzione degli infortuni, rifiutare di
-concludere un’assicurazione facoltativa.185
-Art. 135
 
 Assicuratori
 
@@ -2880,7 +2882,7 @@ questa attività.
 3 Gli assicuratori di cui all’articolo 68 della legge assicurano a titolo facoltativo le
 
 altre persone le quali, senza occupare lavoratori, esercitano un’attività lucrativa
-indipendente, come pure i loro familiari collaboranti a questa attività.186
+indipendente, come pure i loro familiari collaboranti a questa attività.185
 Art. 136
 
 Base del rapporto assicurativo
@@ -2910,29 +2912,12 @@ tre mesi dopo la cessazione dell’attività lucrativa.
 
 fine di un anno di assicurazione, a condizione di osservare un preavviso, fissato nel
 contratto, che non superi i tre mesi. L’assicuratore beneficia dello stesso diritto. La
-disdetta deve essere in tal caso motivata per iscritto.187
+disdetta deve essere in tal caso motivata per iscritto.186
 4 L’assicuratore può escludere l’assicurato il quale, malgrado comminatoria scritta,
 
 non paga i premi o fa dichiarazioni inveritiere alla conclusione del contratto o in
 merito a un infortunio.
-
-184
-185
-186
-187
-
-44
-
-RS 832.30
-Introdotto dal n. I dell’O del 15 dic. 1997 (RU 1998 151).
-RU 1985 606
-Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
-
-832.202
-
-O
-
-Art. 138188
+Art. 138187
 
 Base di calcolo dei premi e delle prestazioni in contanti
 
@@ -2940,6 +2925,20 @@ Nei limiti dell’articolo 22 capoverso 1, i premi e le prestazioni in contanti 
 calcolati secondo il guadagno assicurato, il cui importo, pattuito alla conclusione del
 contratto, potrà essere modificato all’inizio di ogni anno civile. Per le persone esercitanti un’attività lucrativa indipendente, questo importo non può essere inferiore
 alla metà e, per i familiari, a un terzo del guadagno massimo assicurato.
+185
+186
+187
+
+44
+
+RU 1985 606
+Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
+Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
+
+832.202
+
+O
+
 Art. 139
 
 Premi
@@ -2953,7 +2952,7 @@ premio va calcolato tenendo conto che l’assicurazione facoltativa dev’essere
 2 Nell’assicurazione facoltativa non è riscosso alcun premio supplementare per le
 
 indennità di rincaro e per la prevenzione degli infortuni e malattie professionali e
-degli infortuni non professionali.189
+degli infortuni non professionali.188
 Art. 140
 
 Indennità di rincaro
@@ -2972,30 +2971,28 @@ Sono abrogate:
 191
 192
 193
-194
 
 a.
 
-l’ordinanza I del 25 marzo 1916190 sull’assicurazione contro gli infortuni;
+l’ordinanza I del 25 marzo 1916189 sull’assicurazione contro gli infortuni;
 
 b.
 
-l’ordinanza II del 3 dicembre 1917191 sull’assicurazione contro gli infortuni;
+l’ordinanza II del 3 dicembre 1917190 sull’assicurazione contro gli infortuni;
 
 c.
 
-l’ordinanza del 17 dicembre 1973192 sulle malattie professionali;
+l’ordinanza del 17 dicembre 1973191 sulle malattie professionali;
 
 d.
 
-l’ordinanza del 9 marzo 1954193 concernente l’assicurazione contro gli infortuni professionali e la prevenzione degli infortuni nell’agricoltura;
+l’ordinanza del 9 marzo 1954192 concernente l’assicurazione contro gli infortuni professionali e la prevenzione degli infortuni nell’agricoltura;
 
 e.
 
-l’ordinanza del 23 dicembre 1966194 che abroga le restrizioni alla libertà
+l’ordinanza del 23 dicembre 1966193 che abroga le restrizioni alla libertà
 contrattuale per le assicurazioni obbligatorie cantonali contro gli infortuni.
 
-Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
 Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
 [CS 8 341; RU 1952 916 art. 3, 1953 1389, 1957 1037, 1960 1720 art. 29 cpv. 1]
 [CS 8 356; RU 1972 623 art. 36 cpv. 2, 1974 273, 1975 1456]
@@ -3010,12 +3007,12 @@ Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
 Assicurazione contro gli infortuni
 
 Capitolo 2: Modificazioni d’ordinanze
-Art. 142195
+Art. 142194
 Art. 143
 
 Ordinanza sull’assicurazione per la vecchiaia e per i superstiti
 
-L’ordinanza del 31 ottobre 1947196 sull’assicurazione per la vecchiaia e per i superstiti è modificata come segue:
+L’ordinanza del 31 ottobre 1947195 sull’assicurazione per la vecchiaia e per i superstiti è modificata come segue:
 Art. 6 cpv. 2 lett. f
 ...
 Art. 49 cpv. 1 a 3
@@ -3034,7 +3031,7 @@ Art. 144
 
 Ordinanza sull’assicurazione per l’invalidità
 
-L’ordinanza del 17 gennaio 1961197 sull’assicurazione per l’invalidità è modificata
+L’ordinanza del 17 gennaio 1961196 sull’assicurazione per l’invalidità è modificata
 come segue:
 F.
 ...
@@ -3042,15 +3039,15 @@ Art. 39 bis
 ...
 Art. 66
 ...
+194
 195
 196
-197
 
 46
 
 Abrogato dal n. 4 dell’all. all’O del 27 giu. 1995 sull’assicurazione malattie (RS 832.102).
-RS 831.101. Le modificazioni qui appresso sono inserite nell’O menzionata.
-RS 831.201. Le modificazioni qui appresso sono inserite nell’O menzionata.
+RS 831.101. Le modifiche qui appresso sono inserite nell’O menzionata.
+RS 831.201. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 832.202
 
@@ -3066,7 +3063,7 @@ Prestazioni assicurative per malattie professionali
 
 Dall’entrata in vigore della presente ordinanza sono effettuate prestazioni in esito a
 malattie menzionate nell’allegato 1 per le quali, giusta l’ordinanza del 17 dicembre
-1973198 sulle malattie professionali non vi era diritto.
+1973197 sulle malattie professionali non vi era diritto.
 Art. 146
 
 Indennità di rincaro
@@ -3075,7 +3072,7 @@ Nessuna indennità di rincaro è accordata sulle rendite per i superstiti versat
 il diritto precedente ai fratelli e sorelle, genitori o nonni dell’assicurato.
 Art. 147
 
-Decadenza dei contratti d’assicurazione esistenti199
+Decadenza dei contratti d’assicurazione esistenti198
 
 1 Con l’entrata in vigore della legge decadono tutti i contratti d’assicurazione contro
 
@@ -3090,7 +3087,7 @@ avvertire convenientemente gli assicurati in merito al diritto di disdetta.
 
 disdetta secondo il capoverso 2 può essere data per il rischio infortunio, salvo si
 tratti d’assicurazioni sulla vita.
-Art. 147a200
+Art. 147a199
 
 Disposizioni transitorie relative alla modifica del 15 dicembre 1997
 
@@ -3098,9 +3095,9 @@ Le prestazioni assicurative versate per gli infortuni sopraggiunti prima dell’
 vigore della presente modifica e per le malattie professionali sopravvenute prima di
 questa data sono assegnate in base al diritto previgente.
 
+197
 198
 199
-200
 
 [RU 1974 47]
 Nuovo testo giusta il n. I dell’O del 15 dic. 1997 (RU 1998 151).
@@ -3116,19 +3113,19 @@ Capitolo 4: Entrata in vigore
 Art. 148
 La presente ordinanza entra in vigore il 1° gennaio 1984.
 
-Disposizioni finali della modificazione del 9 dicembre 1996201
+Disposizioni finali della modificazione del 9 dicembre 1996200
 1 Le rendite complementari di cui negli articoli 20 capoverso 2 e 31 capoverso 4
 
 della legge, stabilite prima dell’entrata in vigore della presente modificazione, sono
 rette dal diritto previgente.
-2 Se, conformemente alle disposizioni transitorie della 10a revisione dell’AVS202, le
+2 Se, conformemente alle disposizioni transitorie della 10a revisione dell’AVS201, le
 
 rendite in corso dell’AVS e dell’AI sono sostituite da rendite di vecchiaia o
 d’invalidità del nuovo diritto, non si procede a un nuovo calcolo delle rendite
 complementari.
 
+200
 201
-202
 
 48
 
@@ -3139,7 +3136,7 @@ RS 831.10
 
 O
 
-Allegato 1203
+Allegato 1202
 (art. 14, 77 lett. b)
 
 Malattie professionali
@@ -3207,13 +3204,13 @@ Bromo
 
 Gas nitrosi
 Glicoli, loro eteri ed esteri
-Glicoli nitrati (esteri nitrici die glicoli)
+Glicoli nitrati (esteri nitrici dei glicoli)
 
 Cadmio e suoi composti
 Carbammati e i loro composti
 Carburo di calcio
 Iodio
-203
+202
 
 Diazometano
 Dimetilformamide
@@ -3378,7 +3375,7 @@ tropicali e subtropicali, per ragioni di lavoro
 
 Assicurazione contro gli infortuni
 
-Allegato 2204
+Allegato 2203
 (art. 25 cpv. 1)
 
 Calcolo dell’indennità giornaliera
@@ -3459,7 +3456,7 @@ Assegni familiari mensili
 Tredicesima mensilità 8,33 %
 Orario di lavoro: 45 ore la settimana
 
-204
+203
 
 fr.
 
@@ -3477,7 +3474,7 @@ fr.
 
 O
 
-Allegato 3205
+Allegato 3204
 (art. 36 cpv. 2)
 
 Calcolo dell’indennità per menomazione dell’integrità
@@ -3523,7 +3520,7 @@ Deturpazione molto grave del viso
 Perdita di un rene
 Perdita della milza
 
-205
+204
 
 5
 20
