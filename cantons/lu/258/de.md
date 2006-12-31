@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "258"
 title: "Verordnung über die Beurkundungsgebühren"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/55683/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/55685/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10492"
 format: "pdf"
 ---
@@ -147,7 +147,7 @@ I. Beglaubigungen
 
 Unterschrift, Handzeichen
 
-Bei der Beglaubigung einer Unterschrift beträgt die Gebühr Fr. 50.–. 8
+Bei der Beglaubigung einer Unterschrift beträgt die Gebühr Fr. 30.– bis Fr. 50.–. 7a
 
 Bei gleichzeitiger Beglaubigung mehrerer Unterschriften auf demselben Schriftstück beträgt die Gebühr Fr.
 50.– für die erste und Fr. 10.– für jede weitere Unterschrift. 8
@@ -199,15 +199,17 @@ Stiftungen
 Bei der Errichtung einer Stiftung unter Lebenden (Art. 81 ZGB) beträgt die Gebühr Fr. 500.– bis Fr. 3000.–.
 § 16 15
 
-Ehevertrag
+Ehevertrag, Vermögensvertrag
 
-Bei Abschluss, Abänderung oder Aufhebung eines Ehevertrags (Art. 184 ZGB) beträgt die Gebühr Fr. 500.–
-bis Fr. 3000.–. Sind Grundstücke davon betroffen, kann die Hälfte der Gebühr gemäss § 21 berechnet
-werden, sofern dieser Betrag höher als Fr. 3000.– ist. 16
+Bei Abschluss, Abänderung oder Aufhebung eines Ehevertrages (Art. 184 ZGB) oder eines
+Vermögensvertrages (Art. 25 PartG 16 ) beträgt die Gebühr Fr. 500.– bis Fr. 3000.–. Sind Grundstücke davon
+betroffen, kann die Hälfte der Gebühr gemäss § 21 berechnet werden, sofern dieser Betrag höher als Fr.
+3000.– ist.
 1
 
-Ist mit dem Abschluss oder der Abänderung des Ehevertrags ein Inventar über eingebrachtes Gut (Art. 197
-und 198 ZGB 17 ) verbunden, so bezieht der Notar überdies die Gebühr nach § 17.
+Ist mit dem Abschluss oder der Abänderung des Ehevertrages oder des Vermögensvertrages ein Inventar
+über eingebrachtes Gut (Art. 197 und 198 ZGB) verbunden, so bezieht der Notar überdies die Gebühr nach §
+17.
 2
 
 § 17 18
@@ -274,28 +276,24 @@ bis
 plus 1‰ vom Mehrbetrag über
 
 Fr.
+Fr.
+Fr.
+Fr.
+
 bis
 
+Fr.
+
+500 000.–
+500 000.–
+1 000
+000.–
+1 000
+000.–
+5 000
+000.–
+
 plus 0,3‰ vom Mehrbetrag über
-
-Fr.
-Fr.
-Fr.
-
-Fr.
-Fr.
-
-500 000.–
-500 000.–
-1 000
-000.–
-1 000
-000.–
-5 000
-000.–
-5 000
-000.–
-
 bis
 plus 0,2‰ vom Mehrbetrag über
 b.
@@ -305,13 +303,17 @@ c.
 
 Fr.
 
-10 000
+5 000
 000.–
 
 Fr.
 
 10 000
 000.–
+10 000
+000.–
+
+Fr.
 
 mindestens Fr. 500.;
 für die Abänderung Fr. 150.– bis
@@ -485,11 +487,10 @@ Leistungen massgebend. Ist der Bauberechtigte zu periodischen Leistungen währen
 länger als 20 Jahre verpflichtet, so ist der zwanzigfache Betrag der einzelnen Leistung massgebend.
 2
 
+Werden Vereinbarungen nach Artikel 779e ZGB nicht im Vertrag über die Begründung eines selbständigen
+und dauernden Baurechtes getroffen, so beträgt die Gebühr für ihre Beurkundung Fr. 400.– bis Fr. 3000.–. 31
 3
 
-Werden Vereinbarungen nach Artikel 779e ZGB nicht im Vertrag über die Begründung eines selbständigen
-
-und dauernden Baurechtes getroffen, so beträgt die Gebühr für ihre Beurkundung Fr. 400.– bis Fr. 3000.–. 31
 § 28
 
 Grundlast
@@ -924,3 +925,190 @@ Der Gerichtsschreiber: Lustenberger
 
 Die neuen Gebührenansätze gelten für Beurkundungen, die am Tage des Inkrafttretens (1. Januar 1996) oder
 später vollzogen werden. 63
+
+* V XVIII 766
+1 SRL Nr. 255
+2 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+3 Fassung gemäss Änderung vom 4. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 69).
+4 Fassung gemäss Änderung vom 30. Oktober 1986, in Kraft seit dem 1. Januar 1987 (G 1986 211).
+5 Fassung gemäss Änderung vom 4. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 69).
+6 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+7 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+7a Fassung gemäss Änderung vom 5. Oktober 2006, in Kraft seit dem 1. Januar 2007 (G 2006 265).
+8 Fassung gemäss Änderung vom 4. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 69).
+9 Fassung gemäss Änderung vom 30. Oktober 1986, in Kraft seit dem 1. Januar 1987 (G 1986 211).
+10 Fassung gemäss Änderung vom 30. Oktober 1986, in Kraft seit dem 1. Januar 1987 (G 1986 211).
+11 Fassung gemäss Änderung vom 12. Juni 1978, in Kraft seit dem 1. August 1978 (G 1978 61).
+12 Fassung gemäss Änderung vom 30. Oktober 1986, in Kraft seit dem 1. Januar 1987 (G 1986 211).
+13 SR 210
+14 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+15 Fassung gemäss Änderung vom 5. Oktober 2006, in Kraft seit dem 1. Januar 2007 (G 2006 265).
+16 SR 211.231
+18 Fassung gemäss Änderung vom 30. Oktober 1986, in Kraft seit dem 1. Januar 1987 (G 1986 211).
+19 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+20 Fassung gemäss Änderung vom 12. Juni 1978, in Kraft seit dem 1. August 1978 (G 1978 61).
+21 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+22 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+23 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+24 SRL Nr. 256
+25 Gemäss Änderung vom 12. Juni 1978, in Kraft seit dem 1. August 1978 (G 1978 61), wurde Absatz 4 eingefügt.
+26 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+27 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+
+28 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+29 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+30 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+31 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+32 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+33 Gemäss Änderung vom 4. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 69), wurden die Absätze 4 und 5 neu gefasst und ein neuer
+Absatz 6 eingefügt.
+34 SR 220
+35 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+36 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+37 Fassung gemäss Änderung vom 4. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 69).
+38 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+39 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+40 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+41 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+42 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+43 Aufgehoben durch Änderung vom 4. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 69).
+44 Fassung gemäss Änderung vom 4. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 69).
+45 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+46 Gemäss Änderung vom 3. November 1997, in Kraft seit dem 1. Januar 1998 (G 1997 379), wurde Absatz 2 neu gefasst sowie Absatz 5
+eingefügt.
+47 Fassung gemäss Änderung vom 30. Oktober 1986, in Kraft seit dem 1. Januar 1987 (G 1986 211).
+48 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+49 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+50 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+51 SR 221.522.1
+52 Eingefügt durch Änderung vom 4. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 69).
+53 Eingefügt durch Änderung vom 4. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 69).
+54 SR 221.301. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+55 Eingefügt durch Änderung vom 4. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 69).
+56 Fassung gemäss Änderung vom 4. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 69).
+57 Fassung gemäss Änderung vom 12. Juni 1978, in Kraft seit dem 1. August 1978 (G 1978 61).
+58 Der am 23. November 1995 (G 1995 469) aufgehobene § 48 wurde durch Änderung vom 19. August 1998, in Kraft seit dem 1.
+September 1998 (G 1998 260), wieder eingefügt.
+59 SRL Nr. 255
+60 Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+61 Gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469), wurde Absatz 1 neu gefasst und Absatz 2
+eingefügt.
+62 V XVI 932. Änderungen: V XVII 336 und V XVIII 358.
+63 Eingefügt durch Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+
+Tabelle der Änderungen der Verordnung über die Beurkundungsgebühren vom 24. November
+1973 (V XVIII 766)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+12. 6. 78
+
+—
+
+G 1978 61
+
+geändert
+
+2.
+
+Änderung
+
+30. 10. 86
+
+—
+
+G 1986 211
+
+3.
+
+Änderung
+
+23. 11. 95
+
+—
+
+G 1995 469
+
+4.
+5.
+6.
+
+Änderung
+Änderung
+Änderung
+
+3. 11. 97
+19. 8. 98
+4. 4. 05
+
+—
+—
+—
+
+G 1997 379
+G 1998 260
+G 2005 69
+
+7.
+
+Änderung
+
+5. 10. 06
+
+—
+
+G 2006 265
+
+§§ 3, 11–13, 15–27, 29,
+32, 33, 35, 37–39, 41,
+42, 46, 50
+§§ 3, 11–14, 16, 17,
+19, 21, 24, 29–31,
+37, 38, 42, 50
+§ 48
+§§ 3, 8–11, 15–17,19–27,
+29–31, 33, 35, 37–39,
+41–45, 49–50
+§ 42
+§ 48
+§ 40
+§§ 3, 8, 11, 29, 32, 41,
+Titel vor § 46
+Titel nach § 45, §§ 45a–b
+§§ 11, 16
+
+1
+
+geändert
+
+aufgehoben
+geändert
+
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
