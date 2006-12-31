@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "892a"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/57882/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/57884/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10955"
 format: "pdf"
 ---
@@ -70,12 +70,12 @@ Ein Notfall besteht, wenn jemand ausserhalb seiner Wohnsitzgemeinde wegen Erkran
 andern Gründen unaufschiebbarer Hilfe bedarf.
 3
 
-§5
+§ 5 8a
 
 Inkassohilfe
 
-Der unterhaltsberechtigte Ehegatte und das unterhaltsberechtigte Kind haben das Gesuch um unentgeltliche
-Inkassohilfe beim Sozialamt ihres zivilrechtlichen Wohnsitzes einzureichen.
+Der unterhaltsberechtigte Ehegatte oder eingetragene Partner und das unterhaltsberechtigte Kind haben das
+Gesuch um unentgeltliche Inkassohilfe beim Sozialamt ihres zivilrechtlichen Wohnsitzes einzureichen.
 §6
 
 Bevorschussung
@@ -530,12 +530,12 @@ gekürzt werden.
 
 Anrechenbares Einkommen
 
-Anrechenbares Einkommen ist
+Anrechenbares Einkommen sind 34a
 a.
 
 das Erwerbseinkommen nach Abzug der Sozialversicherungsbeiträge,
 
-b. familien- und eherechtliche Unterhaltsbeiträge,
+b. familien-, ehe- und partnerschaftsrechtliche Unterhaltsbeiträge, 34a
 c.
 
 Kinder- und Familienzulagen,
@@ -1110,3 +1110,279 @@ Luzern, 13. Juli 1990
 Im Namen des Regierungsrates
 Der Schultheiss: Muff
 Der Staatsschreiber: Baumeler
+
+* G 1990 471
+1 SRL Nr. 20
+2 SRL Nr. 892. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+3 Fassung des Ingresses gemäss Änderung vom 19. Juni 1998, in Kraft seit dem 1. Juli 1998 (G 1998 172).
+4 Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde im
+Ingress und in den §§ 2, 11, 21, 40, 42, 45, 54, 60 und 61 die Bezeichnung «Sozialdepartement» durch «Gesundheits- und
+Sozialdepartement» ersetzt.
+5 SR 851.1
+6 SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+7 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
+8 Gemäss Ziffer II der Änderung vom 19. Juni 1998, in Kraft seit dem 1. Juli 1998 (G 1998 172), wurden in den §§ 2, 38 und 39 die
+Begriffe «Bürgergemeinde bzw. Bürgergemeinden» durch «Einwohnergemeinde bzw. Einwohnergemeinden» ersetzt.
+8a Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+9 Aufgehoben durch Änderung vom 19. Juni 1998, in Kraft seit dem 1. Juli 1998 (G 1998 172).
+10 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
+11 SRL Nr. 40
+12 Eingefügt durch Änderung vom 19. Juni 1998, in Kraft seit dem 1. Juli 1998 (G 1998 172).
+13 Fassung gemäss Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
+14 Fassung gemäss Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
+15 Fassung gemäss Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
+16 Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 298).
+17 Gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500), wurde Absatz 3 eingefügt.
+18 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
+19 SRL Nr. 40
+20 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
+21 Aufgehoben durch Änderung vom 1. September 1998, in Kraft seit dem 1. Juli 1998 (G 1998 306).
+22 Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 298).
+23 Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 298).
+24 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
+25 SR 851.1
+
+26 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
+27 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
+28 Fassung gemäss Änderung vom 22. Dezember 1992, in Kraft seit dem 1. Januar 1993 (G 1993 112).
+29 Fassung gemäss Änderung vom 11. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 501).
+30 SRL Nr. 620
+31 Fassung gemäss Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430).
+32 Fassung gemäss Änderung vom 22. Dezember 1992, in Kraft seit dem 1. Januar 1993 (G 1993 112).
+33 SR 220
+34 Fassung gemäss Änderung vom 21. Januar 2005, in Kraft seit dem 1. Februar 2005 (G 2005 15).
+34a Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+35 Gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500), wurde Unterabsatz g eingefügt. Der
+bisherige Unterabsatz g wurde zu Unterabsatz h.
+36 Fassung gemäss Änderung vom 11. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 501).
+37 Aufgehoben durch Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 298).
+38 Fassung gemäss Änderung vom 10. Dezember 1996, in Kraft seit dem 1. Januar 1997 (G 1996 366).
+39 Gemäss Änderung vom 23. September 2003 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Oktober 2003 (G 2003 303), wurde die Bezeichnung «Hochbauamt»
+durch «Amt für Hochbauten und Immobilien» ersetzt.
+40 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
+41 SRL Nr. 610
+42 Gemäss Änderung vom 9. April 1991, in Kraft seit dem 1. Mai 1991 (G 1991 130), wurden die Absätze 1 –3 neu gefasst und die Absätze
+4 –6 neu eingefügt.
+43 Aufgehoben durch Änderung vom 9. April 1991, in Kraft seit dem 1. Mai 1991 (G 1991 130).
+44 SRL Nr. 600
+45 SRL Nr. 603
+46 Der Zwischentitel «VI. Betriebskostenbeiträge an Pflegeheime» und § 53 wurden durch Änderung vom 19. Juni 1998, in Kraft seit dem
+1. Juli 1998 (G 1998 172), aufgehoben.
+47 Fassung gemäss Änderung vom 19. Juni 1998, in Kraft seit dem 1. Juli 1998 (G 1998 172).
+48 SRL Nr. 980
+49 Eingefügt durch Änderung vom 11. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 501).
+50 Eingefügt durch Änderung vom 11. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 501).
+
+51 Eingefügt durch Änderung vom 11. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 501).
+52 Fassung gemäss Änderung vom 24. August 2004, in Kraft seit dem 1. Januar 2003 (G 2004 375).
+53 Gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 298), wurde Absatz 2 neu gefasst und Absatz 3
+aufgehoben.
+54 Eingefügt durch Änderung vom 11. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 501).
+54a Aufgehoben durch Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
+55 Aufgehoben durch Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
+56 Eingefügt durch Änderung vom 21. Januar 2005, in Kraft seit dem 1. Februar 2005 (G 2005 15).
+57 SRL Nr. 603
+58 G 1978 197 (SRL Nr. 892a)
+
+Tabelle der Änderungen der Sozialhilfeverordnung vom 13. Juli 1990 (G 1990 471)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+9. 4. 91
+
+K 1991 912
+
+G 1991 130
+
+2.
+3.
+4.
+
+Änderung
+Änderung
+Änderung
+
+22. 12. 92
+21. 9. 93
+13. 12. 94
+
+—
+—
+—
+
+G 1993 112
+G 1993 366
+G 1994 500
+
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+
+5.
+6.
+
+Änderung
+Änderung
+
+10. 12. 96
+19. 6. 98
+
+—
+—
+
+G 1996 366
+G 1998 172
+
+7.
+8.
+9.
+
+Änderung
+Steuerverordnung
+Änderung
+
+1. 9. 98
+12. 12. 00
+11. 12. 01
+
+—
+—
+—
+
+G 1998 306
+G 2000 430
+G 2001 501
+
+10.
+11.
+
+Änderung
+Änderung
+
+3. 12. 02
+2. 9. 03
+
+—
+—
+
+G 2002 578
+G 2003 298
+
+12.
+13.
+
+Änderung
+Änderung
+
+24. 8. 04
+23. 11. 04
+
+—
+—
+
+G 2004 375
+G 2004 543
+
+14.
+
+Änderung
+
+21. 1. 05
+
+—
+
+G 2005 15
+
+15.
+
+Änderung
+
+26. 4. 05
+
+—
+
+G 2005 111
+
+16.
+
+Änderung
+
+1. 12. 06
+
+—
+
+G 2006 377
+
+§ 49
+§§ 39, 47, 48
+§§ 25, 26, 34, 36
+§ 47
+§§ 2, 11, 14–17, 20;
+Titel vor § 22;
+§§ 22, 35, 47
+§§ 25, 44
+§ 9, Titel vor § 53, § 53
+Ingress; § 54
+Titel nach Titel II.,
+§§ 13a, 60a
+§ 17
+§ 26
+§§ 25, 34, 36
+Titel nach § 58; §§ 58a–c
+§ 13a
+§§ 38, 39
+§§ 14, 18, 19, 58b
+§ 58b
+§ 13a
+§§ 13b, 13c
+§ 34
+§ 60b
+§§ 59, 60a
+§§ 13a–13c
+§§ 5, 35
+
+1
+
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
