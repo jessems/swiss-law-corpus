@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "320.000"
 title: "Zivilprozessordnung des Kantons Graubünden"
 lang: "it"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/48486/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48488/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9145"
 format: "pdf"
 ---
@@ -94,17 +94,14 @@ processo civile.
 COMPETENZA PER TERRITORIO
 
 A.
-
-Foro generale
-
 Art.
 
+Foro generale
 6
 
 Domicilio dimora
 
 1 Per le cause civili è competente il giudice del domicilio del convenuto (art. 23 sgg. e 56 CC). 4
-
 2 L'azione può essere intentata nell'abituale dimora del convenuto, se questi ha abbandonato il precedente domicilio
 
 senza stabilirne uno nuovo oppure se non ha alcun domicilio in Svizzera. Se non dimostra di avere una dimora abituale,
@@ -198,6 +195,7 @@ invocato.
 3 Se l'azione è stata intentata presso il tribunale competente, l'azione riconvenzionale non diventa priva d'oggetto con il
 
 ritiro o il riconoscimento dell'azione principale.
+
 Art.
 
 15
@@ -208,7 +206,6 @@ Foro pattuito
 
 possono designare il tribunale localmente competente mediante contratto scritto oppure in base allo statuto di persone
 giuridiche.
-
 2 Il tribunale deve entrare nel merito dell'azione, se una delle parti ha domicilio o sede nella sua circoscrizione giudiziaria
 
 oppure se il rapporto giuridico concerne un fondo situato nella stessa.
@@ -309,6 +306,7 @@ Accertamento dell'importo litigioso
 pretese dell'attore con esclusione degli interessi e delle spese nonché delle pretese derivanti da un'eventuale azione
 riconvenzionale.
 2 Gli utili oppure le prestazioni periodiche vengono capitalizzati al 5 percento.
+
 3 Per gli oggetti litigiosi di valore indeterminato il tribunale invocato determina il valore litigioso in libero apprezzamento
 
 oppure in base a una stima. Se in base a detta stima risulta la non competenza del giudice adito, gli atti vengono
@@ -426,14 +424,13 @@ Parcella del rappresentante legale
 Su domanda di una delle parti o del suo rappresentante legale il giudice unico o il presidente del tribunale che giudica in
 ultima istanza verifica la parcella del rappresentante e ne fissa l'ammontare. A tal fine deve essere prestato il deposito
 legale da lui fissato. Tali decisioni possono essere fatte proseguire entro dieci giorni al presidente del Tribunale
+
 cantonale.
 
 2.
-
-PARTI ACCESSORIE E MUTAMENTO DI PARTE
-
 Art.
 
+PARTI ACCESSORIE E MUTAMENTO DI PARTE
 28
 
 Litisconsorzio
@@ -524,6 +521,7 @@ sospensione del processo fino allo scadere del termine utile per la rinuncia all
 
 viene sospeso fino a quando non si sia deciso circa l'interdizione. Le cause che riguardano diritti altamente personali non
 sottostanno a questa regola.
+
 3 Se durante il processo una delle parti va in fallimento, vale l'articolo 207 della legge federale sulla esecuzione e sul
 
 fallimento. 8
@@ -816,6 +814,7 @@ decisione della domanda.
 4 I decreti provvisionali possono essere uniti all'esplicita comminatoria delle conseguenze penali giusta l'articolo 292 del
 
 codice penale. 19 All'occorrenza si potrà far ricorso alle forze di polizia.
+
 5 Se la situazione muta oppure la misura provvisionale si rivela ingiustificata in un secondo tempo, essa può essere
 
 revocata o modificata.
@@ -913,6 +912,7 @@ competente ufficio pubblico durante l'orario d'ufficio l'ultimo giorno del termi
 4 Se l'ultimo giorno del termine è un sabato, una domenica o un giorno festivo riconosciuto dallo Stato, vale come ultimo
 
 giorno del termine il giorno feriale successivo.
+
 5 Riservato l'articolo 62 della presente legge, un termine che decorre non subisce in alcun caso una sospensione o
 
 un'interruzione.
@@ -1020,6 +1020,7 @@ vengono citate per tempo e invitate a portare con sé i documenti di prova.
 2 Se all'istanza di conciliazione è stata unita la proposta di rinviare la procedura a una data successiva, si deve
 
 informarne la controparte, la quale ha il diritto di esigere in ogni momento lo svolgimento della procedura di conciliazione.
+
 Art.
 
 66 24
@@ -1030,7 +1031,6 @@ Comparsa personale, rappresentanza
 
 parti di un processo per divorzio. Per motivi importanti il presidente di circolo può dispensare una parte dal comparire
 personalmente.
-
 2 Le parti che non compaiono di persona dinanzi all'ufficio di circolo, possono essere rappresentate soltanto da un
 
 rappresentante legale o da un avvocato in possesso della patente. Resta riservato l'articolo 23 capoverso 3 della
@@ -1232,6 +1232,7 @@ Procedura
 1 L'azione deve essere rimessa al convenuto per la presentazione di una risposta processuale scritta. Per quest'ultima
 
 valgono le stesse norme come per l'azione.
+
 2 Una volta concluso lo scambio degli scritti legali il giudice, d'ufficio o su proposta di una delle parti, assume le
 
 necessarie prove, tiene un'udienza principale, a meno che le parti non vi rinuncino, e indi pronuncia la sua sentenza.
@@ -1242,7 +1243,6 @@ Art.
 Disposizioni sussidiarie
 
 Del resto per la procedura dinanzi al giudice unico fanno stato le norme della procedura ordinaria.
-
 D.
 
 Procedura dinanzi alla commissione del tribunale distrettuale e al tribunale distrettuale
@@ -1353,11 +1353,9 @@ cooperazione di un rappresentante legale, l'inesatta designazione delle parti ec
 l'effettuazione di un secondo scambio di scritti;
 
 3.
-
-lo svolgimento di un dibattimento orale (art. 91).
-
 Art.
 
+lo svolgimento di un dibattimento orale (art. 91).
 86
 
 Altri scritti legali
@@ -1464,7 +1462,6 @@ Decisione su questioni parziali
 
 segnatamente quelle concernenti la prescrizione e la legittimazione attiva o passiva, se si può presumere di poter
 semplificare in tal modo la procedura.
-
 2 Se il tribunale respinge l'azione in questa procedura, esso pronuncia una sentenza; in caso contrario la procedura
 
 viene portata avanti.
@@ -1562,11 +1559,9 @@ venuto a conoscenza di questi mezzi di prova soltanto nella procedura per l'assu
 deve essere fatta entro 20 giorni dalla data in cui la parte è venuta a conoscenza del rispettivo mezzo di prova;
 
 3.
-
-il tribunale può ordinare in ogni momento deposizioni delle parti, perizie e sopralluoghi.
-
 Art.
 
+il tribunale può ordinare in ogni momento deposizioni delle parti, perizie e sopralluoghi.
 99
 
 Giudice istruente
@@ -1783,7 +1778,6 @@ sopralluoghi effettuati prima dell'udienza principale.
 3 I documenti presentati dalle parti al dibattimento devono essere numerati in conformità al verbale e separatamente per
 
 ognuna delle parti, affinché siano facili da distinguere. La produzione viene attestata sui documenti.
-
 4 Ognuna delle parti può esigere che le dichiarazioni proprie e quelle dell'avversario su fatti importanti siano messe a
 
 verbale testualmente. Per il resto le esposizioni delle parti non devono essere messe a verbale.
@@ -1885,13 +1879,13 @@ Ripartizione delle spese
 1 La parte soccombente di regola viene obbligata ad assumersi tutte le spese della procedura. Se nessuna delle parti ha
 
 vinto completamente, le spese possono essere ripartite in proporzione. Si può prescindere da queste regole soprattutto
+
 se la parte soccombente ha deciso in buona fede di intentare la causa oppure se l'attore per motivi oggettivi non aveva
 potuto rendersi canto pienamente dell'esatta estensione della pretesa.
 2 La parte soccombente di regola viene obbligata a rifondere alla parte vincente tutte le spese necessarie derivanti a
 
 quest'ultima dalla controversia giudiziaria. Se la sentenza non va esclusivamente a favore di una delle parti, i ripetibili
 possono essere ripartiti in base agli stessi criteri validi per le spese giudiziarie.
-
 3 Se una delle parti ha causato spese giudiziarie o ripetibili inutili, questi le saranno addossati senza tener conto dell'esito
 
 della causa.
@@ -1979,6 +1973,7 @@ Art.
 Comunicazione della sentenza
 
 1 Ogni sentenza contumaciale viene comunicata alle parti per iscritto.
+
 2 In caso d'ignota dimora della parte non comparsa la sentenza viene comunicata mediante pubblicazione unica del
 
 dispositivo nel Foglio Ufficiale Cantonale e all'occorrenza in altri fogli che fanno al caso.
@@ -1986,7 +1981,6 @@ dispositivo nel Foglio Ufficiale Cantonale e all'occorrenza in altri fogli che f
 
 non ha costituito un domicilio di recapito ai sensi dell'articolo 55 della presente legge, basta la pubblicazione del
 dispositivo nel Foglio Ufficiale Cantonale.
-
 Art.
 
 130
@@ -2079,8 +2073,8 @@ comodato;
 5.
 
 controversie derivanti da contratti tra consumatori finali e offerenti, per quanto il diritto federale prescriva una
-procedura giudiziaria rapida.
 
+procedura giudiziaria rapida.
 Art.
 
 136
@@ -2090,7 +2084,6 @@ Procedura
 1 Le controversie nella procedura accelerata dovranno essere giudicate quanto prima. Di regola valgono soprattutto le
 
 seguenti norme:
-
 1.
 
 i termini processuali vengono prorogati una sola volta;
@@ -2130,7 +2123,7 @@ ammissione di un'opposizione successiva (art. 77 LEF) 40
 
 2. 41
 
-rigetto dell'opposizione (art 80-84, 279 cpv. 2, 153a LEF) 42 ;
+rigetto dell'opposizione (art. 80-84, 279 cpv. 2, 153a LEF) 42 ;
 
 3.
 
@@ -2198,9 +2191,9 @@ di prova devono essere allegati all'istanza;
 2.
 
 se l'istanza appare manifestamente infondata, essa può essere respinta senza ulteriore formalità. In caso contrario
+
 essa sarà comunicata immediatamente alla controparte, invitando la stessa a presentare entro breve termine le
 proposte e i mezzi di prova;
-
 3.
 
 l'udienza principale ha luogo immediatamente e senza precedente decreto sulle prove, di regola entro cinque giorni
@@ -2313,6 +2306,7 @@ c) Presidente del Tribunale distrettuale
 
 Il presidente del tribunale distrettuale nella cui giurisdizione si trova il tribunale arbitrale è competente per la disposizione
 di misure provvisionali ai sensi dell'articolo 26 del concordato.
+
 Art.
 
 144
@@ -2529,6 +2523,7 @@ Esecuzione del divieto ufficiale
 pubblicazione del comune e di un cartello di diffida, con la contemporanea comminatoria di una multa fino a 200 franchi,
 in caso di recidiva fino a 1000 franchi.
 2 Le contravvenzioni sono giudicate dal presidente di circolo.
+
 3 Se viene inflitta una multa, la procedura si conforma alle prescrizioni di procedura dei mandati penali giusta gli articoli
 
 170 e sgg. della legge sulla giustizia penale (LGP). 69
@@ -2537,9 +2532,11 @@ I.
 Prove e mezzi di prova
 
 1.
-Art.
 
 DISPOSIZIONI GENERALI
+
+Art.
+
 156
 
 Fatto che si intende provare
@@ -2643,7 +2640,6 @@ Concetto
 1 Per documenti nel senso più lato del termine s'intendono oggetti che sono stati realizzati da attività umana a memoria
 
 di un avvenimento o a contrassegno di un diritto.
-
 2 Ne fanno parte segnatamente componimenti scritti a mano o stampati, fatture, dichiarazioni, registrazioni sonore e
 
 simili (documenti e pezze d'appoggio), oltre ai monumenti quali segni di confine, lapidi commemorative, monumenti
@@ -2725,11 +2721,13 @@ Eccezioni
 1 I documenti di amministrazioni pubbliche concernenti gli affari di diritto privato e stipulati dalle stesse, sono soggetti
 
 all'obbligo di edizione.
-2 L'edizione di altri documenti di amministrazioni pubbliche può essere rifiutata soltanto se un interesse preponderante lo
+72 L'edizione di altri documenti di amministrazioni pubbliche può essere rifiutata soltanto se un interesse preponderante
+lo esige. In caso di contestazione decide il Governo in via definitiva, con riserva delle disposizioni divergenti della
+Confederazione o del Cantone.
+2
 
-esige. In caso di contestazione decide il Governo con riserva delle disposizioni divergenti della Confederazione o del
-Cantone.
 3 In caso di contestazione il presidente del Tribunale cantonale decide sull'edizione di atti giudiziari di qualsiasi genere.
+
 4 Terzi non sono tenuti all'edizione, se in applicazione per analogia degli articoli 174 e 175 hanno il diritto di rifiutarsi.
 
 Art.
@@ -2742,8 +2740,7 @@ Rifiuto dell'edizione
 
 nell'apprezzare le prove valuta tale comportamento in libero convincimento. Esso può considerare dimostrata
 l'asserzione della parte da provarsi mediante l'edizione.
-
-2 Terzi vengono invitati all'edizione con la comminatoria delle conseguenze penali previste dall'articolo 292 CP 72 e
+2 Terzi vengono invitati all'edizione con la comminatoria delle conseguenze penali previste dall'articolo 292 CP 73 e
 
 possono essere rinviati al giudice penale, se rifiutano l'edizione.
 3 I decreti di edizione contro le parti e contro terzi all'occorrenza possono essere eseguiti dalla polizia.
@@ -2838,8 +2835,8 @@ La testimonianza può inoltre essere rifiutata nel caso di:
 1.
 
 deposizioni che verrebbero fatte a disonore o a danno diretto del testimone o delle persone di cui all'articolo 174
-numeri 1 e 2;
 
+numeri 1 e 2;
 2.
 
 deposizioni su segreti d'ufficio, fintantoché l'autorità competente non abbia autorizzato il teste a deporre. Il
@@ -2849,13 +2846,14 @@ all'appuramento della verità nel processo;
 
 3.
 
-Art.
-
 deposizioni su fatti che sono stati confidati al testimone in una delle posizioni elencate all'articolo 321 CP1 o che
 egli ha percepito nell'esercizio di queste funzioni. Se il testimone viene sciolto dall'obbligo di segretezza, egli ha il
 dovere di deporre, a meno che non dichiari in coscienza l'esistenza di un interesse preponderante che impone la
 segretezza malgrado lo scioglimento. La dichiarazione deve essere fatta oralmente dinanzi al giudice istruente,
 dopo che al testimone è stato reso noto il fatto che si intende provare.
+
+Art.
+
 176
 
 c) Tutela della segretezza
@@ -2881,7 +2879,7 @@ Citazione dei testimoni
 
 1 I testimoni vengono citati con l'esplicita comminatoria delle conseguenze penali previste dall'articolo 292 del codice
 
-penale. 73 La mancata comparsa per negligenza di un testimone può essere punita con multa disciplinare sino a 500
+penale. 74 La mancata comparsa per negligenza di un testimone può essere punita con multa disciplinare sino a 500
 franchi.
 2 I testimoni ripetutamente contumaci possono essere tradotti dalla polizia.
 3 Il testimone contumace è tenuto al risarcimento secondo l'apprezzamento del giudice di tutte le spese giudiziarie e di
@@ -2907,12 +2905,12 @@ Esortazione alla deposizione secondo verità
 
 1 I testimoni vengono dapprima resi attenti delle conseguenze penali della falsa testimonianza mediante rinvio all'articolo
 
-307 del codice penale 74 e, se del caso, del diritto di astenersi dalla testimonianza giusta gli articoli 174 sgg. della
+307 del codice penale 75 e, se del caso, del diritto di astenersi dalla testimonianza giusta gli articoli 174 sgg. della
 presente legge. Prima della loro escussione essi vengono invitati a deporre secondo verità e successivamente ammessi
 alla promessa solenne.
 2 Se il testimone rifiuta la deposizione senza motivo legale, egli viene reso attento delle conseguenze penali previste
 
-dall'articolo 292 CP 75 e, in caso di ulteriore rifiuto, rinviato al giudice penale.
+dall'articolo 292 CP 76 e, in caso di ulteriore rifiuto, rinviato al giudice penale.
 Art.
 
 181
@@ -2926,7 +2924,7 @@ generalità, sui suoi rapporti personali con le parti nonché su altre circostan
 
 che il teste ne sa per percezione propria. Sono vietate le domande capziose e suggestive.
 3 Se i testimoni si contraddicono a vicenda circa fatti giuridicamente rilevanti, essi possono essere messi a confronto.
-4 76 In casi di scarsa rilevanza il presidente del tribunale può delegare l'interrogatorio dei testimoni all'asttuario.
+4 77 In casi di scarsa rilevanza il presidente del tribunale può delegare l'interrogatorio dei testimoni all'asttuario.
 
 Art.
 
@@ -2941,7 +2939,6 @@ istruente e compilati d'ufficio.
 2 Invece di seguire questo procedimento il giudice istruente può dettare in un magnetofono le deposizioni da mettere a
 
 verbale, far ascoltare la registrazione in presenza degli interessati e incidere su nastro la dichiarazione dell'interrogato
-
 circa l'esattezza. Il verbale viene redatto testualmente in base alla registrazione sonora e firmato dal giudice istruente e
 dalla persona incaricata della trascrizione. Il Tribunale cantonale emana un ordinamento sulla custodia.
 Art.
@@ -3024,7 +3021,7 @@ Qualità e doveri del perito
 
 1 Oltre alle necessarie cognizioni specifiche i periti devono possedere le qualità previste per i giudici giusta gli articoli 17
 
-e 18 della legge statutaria sui tribunali. 77
+e 18 della legge statutaria sui tribunali. 78
 2 Fatta eccezione per chi occupa una particolare posizione ufficiale, nessuno è obbligato ad assumere il mandato di
 
 perito. Chi però ha accettato un tale incarico, è tenuto a svolgerlo.
@@ -3033,7 +3030,7 @@ perito. Chi però ha accettato un tale incarico, è tenuto a svolgerlo.
 falsa, del dovere di eseguire la sua perizia secondo scienza e conoscenza.
 4 Per la consegna della perizia può essere fissato un determinato termine con la comminatoria della conseguenza penale
 
-prevista dall'articolo 292 Codice penale. 78
+prevista dall'articolo 292 Codice penale. 79
 Art.
 
 191
@@ -3047,7 +3044,6 @@ periti.
 2 Il presidente del tribunale può autorizzare il perito ad effettuare un sopralluogo, interrogare le parti e terzi nonché
 
 avvalersi di documenti e chiamare a consulto altri periti per questioni parziali. All'occorrenza l'autorizzazione può essere
-
 subordinata a particolari oneri.
 Art.
 
@@ -3117,7 +3113,7 @@ rifiuto in virtù dell'articolo 158.
 2 Terzi hanno l'obbligo di tollerare il sopralluogo delle cose in loro custodia, per quanto in applicazione per analogia non
 
 spetti loro il diritto di rifiutare la deposizione. In caso di rifiuto illecito essi possono essere rinviati al giudice penale dopo
-essere stati avvertiti delle conseguenze penali previste dall'articolo 292 CP. 79 L'accesso a immobili a scopo di ispezione
+essere stati avvertiti delle conseguenze penali previste dall'articolo 292 CP. 80 L'accesso a immobili a scopo di ispezione
 può inoltre essere imposto con l'ausilio della polizia.
 3 Durante il sopralluogo alle parti è consentito unicamente far notare al giudice i punti da accertare con questo mezzo di
 
@@ -3140,9 +3136,11 @@ Consultazione di testimoni e periti
 
 Il giudice, d'ufficio o su richiesta di una delle parti, può far intervenire al sopralluogo testimoni o periti convocati.
 E.
-Art.
 
 Deposizione
+
+Art.
+
 201
 
 Presupposti
@@ -3151,10 +3149,9 @@ Presupposti
 
 necessario in base all'esito del libero interrogatorio nonché della rimanente procedura di assunzione delle prove e se la
 persona interrogata appare insospettabile.
-
 2 Prima della deposizione la parte viene esortata alla verità e avvertita delle conseguenze penali previste dall'articolo 306
 
-CP. 80
+CP. 81
 Art.
 
 202
@@ -3263,7 +3260,7 @@ Ricorso
 1 I decreti circa la disposizione e l'esecuzione di prove a futura memoria in cause pendenti sottostanno al ricorso ai sensi
 
 dell'articolo 237.
-2 81 In cause non pendenti può essere presentato ricorso entro 20 giorni al presidente del Tribunale cantonale. Esso ha
+2 82 In cause non pendenti può essere presentato ricorso entro 20 giorni al presidente del Tribunale cantonale. Esso ha
 
 effetto sospensivo soltanto se il giudice competente dispone in tal senso.
 Art.
@@ -3346,6 +3343,7 @@ Oggetto dell'appello
 3 Se a un'azione creditoria si contrappone un'azione riconvenzionale, per l'appellabilità della sentenza è determinante il
 
 maggiore dei valori litigiosi.
+
 Art.
 
 219
@@ -3356,7 +3354,6 @@ Termine e forma
 
 dalla comunicazione scritta della sentenza. Esso deve contenere le proposte formulate a modifica della sentenza di
 prima istanza e le sentenze accessorie nonché le nuove eccezioni, per quanto ancora ammissibili.
-
 2 La dichiarazione d'appello deve essere notificata immediatamente alla controparte e al presidente del Tribunale
 
 cantonale da parte del presidente della prima istanza.
@@ -3449,6 +3446,7 @@ Art.
 Arringhe delle parti
 
 1 Le parti hanno diritto a due arringhe ciascuna. Queste non sono limitate a quanto esposto in prima istanza.
+
 2 Nel caso di assunzioni successive di prove giusta l'articolo precedente, l'istanza d'appello può, per quanto necessario,
 
 accordare un'ulteriore arringa per parte.
@@ -3539,7 +3537,7 @@ decreti concernenti l'esecutorietà e l'esecuzione di una sentenza (art. 263);
 
 decreti indipendenti sulle spese, segnatamente ai sensi degli articoli 76, 77, 83 e 178;
 
-8. 82
+8. 83
 
 decisioni circa l'assistenza giudiziaria (art. 47a)
 
@@ -3568,7 +3566,6 @@ senza meno; in caso contrario il ricorso viene rimesso all'istanza precedente e 
 entro breve termine.
 2 All'occorrenza il presidente del Tribunale cantonale può ordinare un secondo scambio degli scritti.
 3 Il ricorso ha effetto sospensivo.
-
 4 Non ha luogo dibattimento orale.
 
 Art.
@@ -3591,7 +3588,7 @@ B.
 Art.
 
 Ricorso in materia di rigetto d'opposizione
-236 83
+236 84
 
 Procedura
 
@@ -3748,6 +3745,7 @@ Competenza requisiti formali
 proseguibili hanno giudicato entrambe le istanze, essa deve essere presentata al presidente della seconda istanza e in
 tutti gli altri casi a quello della prima. Essa deve contenere le richieste di modifica e la specificazione dei motivi di
 revisione invocati.
+
 2 Per quanto possibile i documenti devono essere allegati, gli altri mezzi di prova specificati.
 3 Se vengono offerti dei testimoni, occorre indicare l'argomento dell'interrogatorio come nella procedura ordinaria.
 4 L'istanza di revisione non ha effetto sospensivo. A tal fine occorre un decreto presidenziale.
@@ -3803,7 +3801,7 @@ Esecutorietà
 1 Ogni sentenza di un tribunale grigione, del Tribunale federale o di tribunali ad esso equiparati è immediatamente
 
 esecutiva dopo essere passata in giudicato.
-2 84 Ciò vale anche per transazioni giudiziarie, per il riconoscimento dell'azione e per sentenze arbitrali esecutorie giusta
+2 85 Ciò vale anche per transazioni giudiziarie, per il riconoscimento dell'azione e per sentenze arbitrali esecutorie giusta
 
 il concordato sull'arbitrato.
 Art.
@@ -3813,7 +3811,7 @@ Art.
 Sentenze concernenti prestazioni in denaro
 
 Se la sentenza condanna al pagamento in denaro o a una prestazione di garanzia, la sua esecuzione può aver luogo in
-conformità alla legge federale sulla esecuzione e sul fallimento. 85
+conformità alla legge federale sulla esecuzione e sul fallimento. 86
 Art.
 
 254
@@ -3839,7 +3837,7 @@ Intimazione di esecuzione
 
 Se la sentenza non fissa una data successiva per l'esecuzione, l'ufficio di circolo invocato invita il soccombente mediante
 precetto giudiziario e con la comminatoria dell'esecuzione con l'ausilio della polizia nonché della conseguenza penale
-prevista dall'articolo 292 del codice penale, 86 a ottemperare alla sentenza entro un termine perentorio da fissarsi in un
+prevista dall'articolo 292 del codice penale, 87 a ottemperare alla sentenza entro un termine perentorio da fissarsi in un
 tempo quanto mai breve.
 Art.
 
@@ -3849,6 +3847,7 @@ Opposizione di terzi
 
 L'opposizione di terzi che asseriscono di essere lesi nei loro diritti a causa dell'esecuzione, viene decisa nel precetto
 giudiziario.
+
 Art.
 
 258
@@ -3902,7 +3901,7 @@ Assunzione delle spese, conseguenze della renitenza
 
 In tutti i casi menzionati negli articoli 258 e 259 della presente legge il renitente viene condannato dall'autorità di
 esecuzione al pagamento delle spese giudiziarie e dei ripetibili e rinviato al giudice penale in base all'articolo 292 del
-Codice penale. 87
+Codice penale. 88
 Art.
 
 261
@@ -3917,7 +3916,7 @@ autorità extracantonale attesta che la sentenza è passata in giudicato ed è e
 di non essere stata convocata regolarmente o di non essere stata legalmente rappresentata.
 Art.
 
-262 88
+262 89
 
 Sentenze estere
 
@@ -3929,7 +3928,7 @@ all'estero.
 precetto giudiziario.
 Art.
 
-263 89
+263 90
 
 Rimedi legati
 
@@ -3947,10 +3946,10 @@ Art.
 Tariffa e disposizioni concernenti la contabilità
 
 Il Gran Consiglio è competente per emanare una tariffa giudiziaria riguardante la presente legge e disposizioni
-concernenti la contabilità. 90
+concernenti la contabilità. 91
 Art.
 
-265 91
+265 92
 
 Art.
 
@@ -3958,15 +3957,15 @@ Art.
 
 Entrata in vigore, abrogazione
 
-1 Dopo l'accettazione della presente legge da parte del Popolo il Governo stabilisce la data dell'entrata in vigore. 92
+1 Dopo l'accettazione della presente legge da parte del Popolo il Governo stabilisce la data dell'entrata in vigore. 93
+
 2 A tal data vengono abrogati gli atti legislativi in contraddizione con la presente legge, segnatamente il codice di
 
-procedura civile del 20 giugno 1954. 93
+procedura civile del 20 giugno 1954. 94
 3 Se atti legislativi vigenti rimandano a disposizioni che vengono abrogate tramite la presente legge oppure ai suoi atti
 
 legislativi di adeguamento e di esecuzione, vengono applicate le rispettive disposizioni della presente legge e delle
 ordinanze emanate insieme con essa.
-
 Art.
 
 267
@@ -4003,7 +4002,7 @@ Modifica di atti legislativi
 Con l'entrata in vigore della presente legge alcuni atti legislativi vengono modificati come segue:
 1.
 
-Legge sulla giustizia amministrativa del Cantone dei Grigioni (LTA) del 9 aprile 1967 94
+Legge sulla giustizia amministrativa del Cantone dei Grigioni (LTA) del 9 aprile 1967 95
 Art. 19 cpv. 1: Le ferie giudiziarie vanno dal settimo giorno prima di Pasqua fino al settimo giorno dopo Pasqua
 compreso, dal 15 luglio fino al 15 agosto compreso e dal 18 dicembre fino al 2 gennaio compreso. Durante questo
 periodo la decorrenza dei termini è sospesa e non si possono indire atti processuali giudiziari.
@@ -4012,17 +4011,17 @@ Art. 49: con multa fino a 5 000 franchi.
 
 2.
 
-Legge sulla giustizia penale (LGP) dell'8 giugno 1958 95
+Legge sulla giustizia penale (LGP) dell'8 giugno 1958 96
 Art. 167 cpv. 4, ultimo periodo: Per le persone prive di mezzi si applicano le disposizioni del codice di procedura civile
 sull'assistenza giudiziaria.
 
 3.
 
-Legge d'introduzione al codice civile svizzero del 5 marzo 1944 96
+Legge d'introduzione al codice civile svizzero del 5 marzo 1944 97
 Art. 4 cpv. 3: Per il resto fanno stato per analogia le norme del codice di procedura civile sulla procedura sommaria.
-Art. 7: Per le azioni possessorie (art 927, 928) 97 e per le istanze richiedenti l'emissione di divieti concernenti boschi e
-pascoli che non appartengono al comune territoriale (art. 699) 98 valgono le norme del codice di procedura civile
-sul precetto giudiziario.
+Art. 7: Per le azioni possessorie (art. 927, 928) 98 e per le istanze richiedenti l'emissione di divieti concernenti boschi
+e pascoli che non appartengono al comune territoriale (art. 699) 99 valgono le norme del codice di procedura
+civile sul precetto giudiziario.
 Art. 13: cancellato.
 Art. 103 cpv. 3: La disposizione della stima e la nomina dei periti possono essere impugnate ai sensi dell'articolo 5
 della presente legge.
@@ -4038,559 +4037,1613 @@ precedente
 versione nuova / versione
 precedente
 
-1=1
+1
 
-35 = 66
+=
 
-69 = 82
+1
 
-2=2
+35
 
-36 = —
+=
 
-70 = 83
+66
 
-3=3
+69
 
-37 = 51
+=
 
-71 = 84
+82
 
-4=8
+2
 
-38 = 52
+=
 
-72 = 85
+2
 
-5=9
+36
 
-39 = 53
+=
 
-73 = 86
+—
 
-6 = 18
+70
 
-40 = 54
+=
 
-74 = 87
+83
 
-7 = 19
+3
 
-41 = 55
+=
 
-75 = 88
+3
 
-8 = 20
+37
 
-42 = 56/61
+=
 
-76 = 89
+51
 
-9 = 22
+71
 
-43 = 56/61
+=
 
-77 = 90
+84
 
-10 = 23
+4
 
-44 = 57
+=
 
-78 = 91/92
+8
 
-11 = 23
+38
 
-45 = 58
+=
 
-79 = —
+52
 
-12 = 24
+72
 
-46 = 59
+=
 
-80 = 93/94
+85
 
-13 = 26
+5
 
-47 = 60
+=
 
-81 = 95
+9
 
-14 = 27
+39
 
-48 = 62
+=
 
-82 = 96
+53
 
-15 = 28
+73
 
-49 = 63
+=
 
-83 = 97
+86
 
-16 = 31
+6
 
-50 = 64
+=
 
-84 = 98
+18
 
-17 = 32
+40
 
-51 = 65
+=
 
-85 = 105
+54
 
-18 = 33
+74
 
-52 = 67
+=
 
-86 = 99
+87
 
-19 = 34
+7
 
-53 = 67
+=
 
-87 = 99/100
+19
 
-20 = 35
+41
 
-54 = 68
+=
 
-88 = 101
+55
 
-21 = 36
+75
 
-55 = 69
+=
 
-89 = 102
+88
 
-22 = 37
+8
 
-56 = 70
+=
 
-90 = 103
+20
 
-23 = 39
+42
 
-57 = 72
+=
 
-91 = —
+56/61
 
-24 = 40
+76
 
-58 = 71/73
+=
 
-92 = 104
+89
 
-25 = 42
+9
 
-59 = 74
+=
 
-93 = 105
+22
 
-26 = 41
+43
 
-60 = 75
+=
 
-94 = —
+56/61
 
-27 = 43
+77
 
-61 = 76
+=
 
-95 = 106
+90
 
-28 = 44
+10
 
-62 = 77
+=
 
-96 = 107
+23
 
-29 = 45
+44
 
-63 = 78
+=
 
-97 = 108
+57
 
-30 = 46
+78
 
-64 = 79
+=
 
-98 = 122
+91/92
 
-31 = 47
+11
 
-65 = 79
+=
 
-99 = 110
+23
 
-32 = 48
+45
 
-66 = 80
+=
 
-100 = 111
+58
 
-33 = 49
+79
 
-67 = 81
+=
 
-101 = 112
+—
 
-34 = 50
+12
 
-68 = 81
+=
 
-102 = 113
+24
 
-versione nuova / versione
-precedente
+46
 
-versione nuova / versione
-precedente
+=
 
-versione nuova / versione
-precedente
+59
 
-103 = 114
+80
 
-139 = 154
+=
 
-175 = 196
+93/94
 
-104 = 115
+13
 
-140 = 155
+=
 
-176 = —
+26
 
-105 = 117
+47
 
-141 = 156
+=
 
-177 = 200
+60
 
-106 = 118
+81
 
-142 = 157
+=
 
-178 = 201
+95
 
-107 = 119/120
+14
 
-143 = —
+=
 
-179 = 202
+27
 
-108 = 122/123
+48
 
-144 = 158
+=
 
-180 = 203
+62
 
-109 = 124
+82
 
-145 = 166
+=
 
-181 = 205
+96
 
-110 = 125
+15
 
-146 = 167
+=
 
-182 = 205
+28
 
-111 = 126
+49
 
-147 = 167
+=
 
-183 = 207
+63
 
-112 = 127
+83
 
-148 = 170/171
+=
 
-184 = 208
+97
 
-113 = 128
+16
 
-149 = 176
+=
 
-185 = 209/210
+31
 
-114 = 129
+50
 
-150 = 168
+=
 
-186 = 211
+64
 
-115 = 130
+84
 
-151 = 169
+=
 
-187 = —
+98
 
-116 = 131
+17
 
-152 = 172
+=
 
-188 = 212
+32
 
-117 = 65
+51
 
-153 = 174
+=
 
-189 = 213
+65
 
-118 = 132
+85
 
-154 = 175
+=
 
-190 = 214
+105
 
-119 = 134
+18
 
-155 = 175
+=
 
-191 = 215
+33
 
-120 = 135
+52
 
-156 = 178/180
+=
 
-192 = 216
+67
 
-121 = 136
+86
 
-157 = 179
+=
 
-193 = 217
+99
 
-122 = 137
+19
 
-158 = 132/178
+=
 
-194 = 218
+34
 
-123 = 138
+53
 
-159 = 182
+=
 
-195 = 219
+67
 
-124 = 139
+87
 
-160 = 183
+=
 
-196 = 220
+99/100
 
-125 = 140
+20
 
-161 = 184
+=
 
-197 = 221
+35
 
-126 = 141
+54
 
-162 = 185
+=
 
-198 = 222
+68
 
-127 = 142
+88
 
-163 = 186
+=
 
-199 = 223
+101
 
-128 = 143
+21
 
-164 = 187
+=
 
-200 = 224
+36
 
-129 = 144
+55
 
-165 = 188
+=
 
-201 = 225/233
+69
 
-130 = 145
+89
 
-166 = 189
+=
 
-202 = 226
+102
 
-131 = 146
+22
 
-167 = 190
+=
 
-203 = 227
+37
 
-132 = 147
+56
 
-168 = 191
+=
 
-204 = 228
+70
 
-133 = 148
+90
 
-169 = 192
+=
 
-205 = 229
+103
 
-134 = 149
+23
 
-170 = 193
+=
 
-206 = 230
+39
 
-135 = 150
+57
 
-171 = 194
+=
 
-207 = 231/232/234
+72
 
-136 = 151
+91
 
-172 = 195
+=
 
-208 = 235
+—
 
-137 = 152
+24
 
-173 = 196/197
+=
 
-209 = 237
+40
 
-138 = 153
+58
 
-174 = 196
+=
 
-210 = 238
+71/73
 
-versione nuova / versione
-precedente
+92
 
-versione nuova / versione
-precedente
+=
 
-versione nuova / versione
-precedente
+104
 
-211 = 239
+25
 
-234 = 263
+=
 
-257 = —
+42
 
-212 = 240
+59
 
-235 = 264
+=
 
-258 = 287
+74
 
-213 = 241
+93
 
-236 = 265
+=
 
-259 = 288
+105
 
-214 = 242
+26
 
-237 = 267
+=
 
-260 = 289
+41
 
-215 = 243
+60
 
-238 = 268
+=
 
-261 = 290
+75
 
-216 = 244
+94
 
-239 = 269
+=
 
-262 = 291
+—
 
-217 = 245
+27
 
-240 = 270
+=
 
-263 = 292
+43
 
-218 = 246
+61
 
-241 = 271
+=
 
-264 = 293
+76
 
-219 = 247/248
+95
 
-242 = 272
+=
 
-265 = 294
+106
 
-220 = 249
+28
 
-243 = 273
+=
 
-266 = 296
+44
 
-221 = 250
+62
 
-244 = 274
+=
 
-267 = 297
+77
 
-222 = 251
+96
 
-245 = 275
+=
 
-268 = —
+107
 
-223 = 253
+29
 
-246 = 276
+=
 
-224 = —
+45
 
-247 = 277
+63
 
-225 = 254
+=
 
-248 = 278
+78
 
-226 = 255
+97
 
-249 = 279
+=
 
-227 = 256
+108
 
-250 = 280
+30
 
-228 = 257
+=
 
-251 = 281
+46
 
-229 = 258
+64
 
-252 = 282
+=
 
-230 = 259
+79
 
-253 = 283
+98
 
-231 = 260
+=
 
-254 = 284
+122
 
-232 = 261
+31
 
-255 = 285
+=
 
-233 = 262
+47
 
-256 = 286
+65
+
+=
+
+79
+
+99
+
+=
+
+110
+
+32
+
+=
+
+48
+
+66
+
+=
+
+80
+
+100
+
+=
+
+111
+
+33
+
+=
+
+49
+
+67
+
+=
+
+81
+
+101
+
+=
+
+112
+
+34
+
+=
+
+50
+
+68
+
+=
+
+81
+
+102
+
+=
+
+113
+
+103
+
+=
+
+114
+
+139
+
+=
+
+154
+
+175
+
+=
+
+196
+
+104
+
+=
+
+115
+
+140
+
+=
+
+155
+
+176
+
+=
+
+—
+
+105
+
+=
+
+117
+
+141
+
+=
+
+156
+
+177
+
+=
+
+200
+
+106
+
+=
+
+118
+
+142
+
+=
+
+157
+
+178
+
+=
+
+201
+
+107
+
+=
+
+119/120
+
+143
+
+=
+
+—
+
+179
+
+=
+
+202
+
+108
+
+=
+
+122/123
+
+144
+
+=
+
+158
+
+180
+
+=
+
+203
+
+109
+
+=
+
+124
+
+145
+
+=
+
+166
+
+181
+
+=
+
+205
+
+110
+
+=
+
+125
+
+146
+
+=
+
+167
+
+182
+
+=
+
+205
+
+111
+
+=
+
+126
+
+147
+
+=
+
+167
+
+183
+
+=
+
+207
+
+112
+
+=
+
+127
+
+148
+
+=
+
+170/171
+
+184
+
+=
+
+208
+
+113
+
+=
+
+128
+
+149
+
+=
+
+176
+
+185
+
+=
+
+209/210
+
+114
+
+=
+
+129
+
+150
+
+=
+
+168
+
+186
+
+=
+
+211
+
+115
+
+=
+
+130
+
+151
+
+=
+
+169
+
+187
+
+=
+
+—
+
+116
+
+=
+
+131
+
+152
+
+=
+
+172
+
+188
+
+=
+
+212
+
+117
+
+=
+
+65
+
+153
+
+=
+
+174
+
+189
+
+=
+
+213
+
+118
+
+=
+
+132
+
+154
+
+=
+
+175
+
+190
+
+=
+
+214
+
+119
+
+=
+
+134
+
+155
+
+=
+
+175
+
+191
+
+=
+
+215
+
+120
+
+=
+
+135
+
+156
+
+=
+
+178/180
+
+192
+
+=
+
+216
+
+121
+
+=
+
+136
+
+157
+
+=
+
+179
+
+193
+
+=
+
+217
+
+122
+
+=
+
+137
+
+158
+
+=
+
+132/178
+
+194
+
+=
+
+218
+
+123
+
+=
+
+138
+
+159
+
+=
+
+182
+
+195
+
+=
+
+219
+
+124
+
+=
+
+139
+
+160
+
+=
+
+183
+
+196
+
+=
+
+220
+
+125
+
+=
+
+140
+
+161
+
+=
+
+184
+
+197
+
+=
+
+221
+
+126
+
+=
+
+141
+
+162
+
+=
+
+185
+
+198
+
+=
+
+222
+
+127
+
+=
+
+142
+
+163
+
+=
+
+186
+
+199
+
+=
+
+223
+
+128
+
+=
+
+143
+
+164
+
+=
+
+187
+
+200
+
+=
+
+224
+
+129
+
+=
+
+144
+
+165
+
+=
+
+188
+
+201
+
+=
+
+225/233
+
+130
+
+=
+
+145
+
+166
+
+=
+
+189
+
+202
+
+=
+
+226
+
+131
+
+=
+
+146
+
+167
+
+=
+
+190
+
+203
+
+=
+
+227
+
+132
+
+=
+
+147
+
+168
+
+=
+
+191
+
+204
+
+=
+
+228
+
+133
+
+=
+
+148
+
+169
+
+=
+
+192
+
+205
+
+=
+
+229
+
+134
+
+=
+
+149
+
+170
+
+=
+
+193
+
+206
+
+=
+
+230
+
+135
+
+=
+
+150
+
+171
+
+=
+
+194
+
+207
+
+=
+
+231/232/234
+
+136
+
+=
+
+151
+
+172
+
+=
+
+195
+
+208
+
+=
+
+235
+
+137
+
+=
+
+152
+
+173
+
+=
+
+196/197
+
+209
+
+=
+
+237
+
+138
+
+=
+
+153
+
+174
+
+=
+
+196
+
+210
+
+=
+
+238
+
+211
+
+=
+
+239
+
+234
+
+=
+
+263
+
+257
+
+=
+
+—
+
+212
+
+=
+
+240
+
+235
+
+=
+
+264
+
+258
+
+=
+
+287
+
+213
+
+=
+
+241
+
+236
+
+=
+
+265
+
+259
+
+=
+
+288
+
+214
+
+=
+
+242
+
+237
+
+=
+
+267
+
+260
+
+=
+
+289
+
+215
+
+=
+
+243
+
+238
+
+=
+
+268
+
+261
+
+=
+
+290
+
+216
+
+=
+
+244
+
+239
+
+=
+
+269
+
+262
+
+=
+
+291
+
+217
+
+=
+
+245
+
+240
+
+=
+
+270
+
+263
+
+=
+
+292
+
+218
+
+=
+
+246
+
+241
+
+=
+
+271
+
+264
+
+=
+
+293
+
+219
+
+=
+
+247/248
+
+242
+
+=
+
+272
+
+265
+
+=
+
+294
+
+220
+
+=
+
+249
+
+243
+
+=
+
+273
+
+266
+
+=
+
+296
+
+221
+
+=
+
+250
+
+244
+
+=
+
+274
+
+267
+
+=
+
+297
+
+222
+
+=
+
+251
+
+245
+
+=
+
+275
+
+268
+
+=
+
+—
+
+223
+
+=
+
+253
+
+246
+
+=
+
+276
+
+224
+
+=
+
+—
+
+247
+
+=
+
+277
+
+225
+
+=
+
+254
+
+248
+
+=
+
+278
+
+226
+
+=
+
+255
+
+249
+
+=
+
+279
+
+227
+
+=
+
+256
+
+250
+
+=
+
+280
+
+228
+
+=
+
+257
+
+251
+
+=
+
+281
+
+229
+
+=
+
+258
+
+252
+
+=
+
+282
+
+230
+
+=
+
+259
+
+253
+
+=
+
+283
+
+231
+
+=
+
+260
+
+254
+
+=
+
+284
+
+232
+
+=
+
+261
+
+255
+
+=
+
+285
+
+233
+
+=
+
+262
+
+256
+
+=
+
+286
 
 Note finali
 1
@@ -4880,7 +5933,8 @@ RS 311.0
 
 72
 
-RS 311.0
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3407; entrato in vigore il
+1° gen. 2007
 
 73
 
@@ -4896,15 +5950,15 @@ RS 311.0
 
 76
 
-Introduzione giusta decreto popolare del 15 mar. 2000; vedi nota all'art. 1a
+RS 311.0
 
 77
 
-CSC 310.000
+Introduzione giusta decreto popolare del 15 mar. 2000; vedi nota all'art. 1a
 
 78
 
-RS 311.0
+CSC 310.000
 
 79
 
@@ -4916,27 +5970,27 @@ RS 311.0
 
 81
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
+RS 311.0
 
 82
 
-Introduzione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
 
 83
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
+Introduzione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
 
 84
 
-Testo giusta decreto popolare dei 12 mar. 2000; vedi nota all'art. 1a
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
 
 85
 
-RS 281.1
+Testo giusta decreto popolare dei 12 mar. 2000; vedi nota all'art. 1a
 
 86
 
-RS 311.0
+RS 281.1
 
 87
 
@@ -4944,7 +5998,7 @@ RS 311.0
 
 88
 
-Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
+RS 311.0
 
 89
 
@@ -4952,36 +6006,40 @@ Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
 
 90
 
-CSC 320.070
+Testo giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
 
 91
 
-Abrogazione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
+CSC 320.070
 
 92
 
-Dichiarata in vigore per il 1° gen. 1986 con DG del 9 dic. 1985
+Abrogazione giusta decreto popolare del 12 mar. 2000; vedi nota all'art. 1a
 
 93
 
-Pubblicato nel 1957 in edizione separata
+Dichiarata in vigore per il 1° gen. 1986 con DG del 9 dic. 1985
 
 94
 
-CSC 370.100
+Pubblicato nel 1957 in edizione separata
 
 95
 
-CSC 350.000
+CSC 370.100
 
 96
 
-CSC 210.100
+CSC 350.000
 
 97
 
-RS 210
+CSC 210.100
 
 98
+
+RS 210
+
+99
 
 RS 210
