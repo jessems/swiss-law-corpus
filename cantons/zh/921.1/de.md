@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "921.1"
 title: "Kantonales Waldgesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://zh.odat.ch/cc/921.1-047.html"
+version: "2007-01-01"
+source: "https://zh.odat.ch/cc/921.1-055.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22941"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -24,9 +24,9 @@ Dieses Gesetz ergänzt die Waldgesetzgebung des Bundes[^2] und regelt deren Voll
 
 Eine mit Waldbäumen oder Waldsträuchern bestockte Fläche gilt als Wald, wenn sie folgende Minimalerfordernisse aufweist:
 
-- a) 800 m <sup>2</sup> Fläche mit Einschluss eines zweckmässigen Waldsaumes,
-- b) 12 m Breite mit Einschluss eines zweckmässigen Waldsaumes,
-- c) ein Alter von 20 Jahren bei Einwuchsflächen.
+- a. 800 m <sup>2</sup> Fläche mit Einschluss eines zweckmässigen Waldsaumes,
+- b. 12 m Breite mit Einschluss eines zweckmässigen Waldsaumes,
+- c. ein Alter von 20 Jahren bei Einwuchsflächen.
 
 # II. Schutz des Waldes vor Eingriffen
 
@@ -34,31 +34,31 @@ Eine mit Waldbäumen oder Waldsträuchern bestockte Fläche gilt als Wald, wenn 
 
 Ersatzabgaben im Sinne von Art. 8 des Bundesgesetzes über den Wald vom 4. Oktober 1991 (WaG)[^2] fliessen in den kantonalen Waldfonds. Die Mittel des Fonds dienen zur Finanzierung der aus diesem Gesetz entstehenden Verpflichtungen.
 
-###### § 4 Betreten und Befahren des Waldes – a) Zugänglichkeit
+###### § 4 Betreten und Befahren des Waldes – a. Zugänglichkeit
 
 Die Einzäunung von Wald oder Teilen davon ist unzulässig. Der Forstdienst kann aus öffentlichen Interessen die Zugänglichkeit für bestimmte Waldgebiete einschränken, namentlich zum Schutz
 
-- a) der Waldverjüngung,
-- b) von Pflanzen und wildlebenden Tieren,
-- c) öffentlicher Anlagen.
+- a. der Waldverjüngung,
+- b. von Pflanzen und wildlebenden Tieren,
+- c. öffentlicher Anlagen.
 
-###### § 5 b) Veranstaltungen
+###### § 5 b. Veranstaltungen
 
-Veranstaltungen, die zu einer erheblichen Beanspruchung des Waldes führen können, sind bewilligungspflichtig. Der Regierungsrat regelt die Einzelheiten.
+<sup>1</sup> Veranstaltungen, die zu einer erheblichen Beanspruchung des Waldes führen können, sind bewilligungspflichtig. Der Regierungsrat regelt die Einzelheiten.
 
-Zuständig für die Erteilung der Bewilligung ist die Gemeinde. Der kantonale Forstdienst wird vor dem Entscheid angehört.
+<sup>2</sup> Zuständig für die Erteilung der Bewilligung ist die Gemeinde. Der kantonale Forstdienst wird vor dem Entscheid angehört.
 
-###### § 6 c) Reiten und Radfahren
+###### § 6 c. Reiten und Radfahren
 
-Reiten und Radfahren im Wald sind nur auf Strassen und Wegen erlaubt.
+<sup>1</sup> Reiten und Radfahren im Wald sind nur auf Strassen und Wegen erlaubt.
 
-Ausnahmen regelt die Gemeinde.
+<sup>2</sup> Ausnahmen regelt die Gemeinde.
 
-###### § 7 d) Motorfahrzeugverkehr
+###### § 7 d. Motorfahrzeugverkehr
 
-Waldstrassen dürfen, soweit notwendig, für die Ausübung der Jagd und der Landwirtschaft sowie für den Unterhalt von Gewässern und Versorgungsanlagen befahren werden. Die Gemeinde kann aus andern wichtigen Gründen Ausnahmebewilligungen im Einzelfall erteilen.
+<sup>1</sup> Waldstrassen dürfen, soweit notwendig, für die Ausübung der Jagd und der Landwirtschaft sowie für den Unterhalt von Gewässern und Versorgungsanlagen befahren werden. Die Gemeinde kann aus andern wichtigen Gründen Ausnahmebewilligungen im Einzelfall erteilen.
 
-Für die Signalisation und Kontrolle der Fahrverbote ist die Gemeinde zuständig. Der kantonale Forstdienst wird vor der Signalisation angehört.
+<sup>2</sup> Für die Signalisation und Kontrolle der Fahrverbote ist die Gemeinde zuständig. Der kantonale Forstdienst wird vor der Signalisation angehört.
 
 ###### § 8 Forstliche Bauten und Anlagen
 
@@ -66,15 +66,15 @@ Baubewilligungen für forstliche Bauten und Anlagen können mit der Bedingung ve
 
 ###### § 9 Nichtforstliche Kleinbauten und -anlagen
 
-Es ist verboten, nichtforstliche Kleinbauten und -anlagen im Wald zu errichten, zu erweitern oder ihrem Zweck zu entfremden.
+<sup>1</sup> Es ist verboten, nichtforstliche Kleinbauten und -anlagen im Wald zu errichten, zu erweitern oder ihrem Zweck zu entfremden.
 
-Für standortgebundene Einrichtungen kann eine Ausnahmebewilligung erteilt werden.
+<sup>2</sup> Für standortgebundene Einrichtungen kann eine Ausnahmebewilligung erteilt werden.
 
 ###### § 10[^3] Nachteilige Nutzungen
 
-Nachteilige Nutzungen wie Waldweide, Laub- und Mähnutzung, Niederhalten von Bäumen sowie das Kompostieren und Verbrennen von Feld- und Gartenabfällen sind unzulässig.
+<sup>1</sup> Nachteilige Nutzungen wie Waldweide, Laub- und Mähnutzung, Niederhalten von Bäumen sowie das Kompostieren und Verbrennen von Feld- und Gartenabfällen sind unzulässig.
 
-Aus wichtigen Gründen können solche Nutzungen bewilligt werden. Die Bewilligung wird widerrufen, wenn die Erfüllung der Waldfunktionen gefährdet ist.
+<sup>2</sup> Aus wichtigen Gründen können solche Nutzungen bewilligt werden. Die Bewilligung wird widerrufen, wenn die Erfüllung der Waldfunktionen gefährdet ist.
 
 ###### § 11 Erschliessung
 
@@ -86,30 +86,32 @@ Die Bau- und Kulturlanderschliessung und die Walderschliessung sind zu koordinie
 
 ###### § 12[^3] Waldentwicklungsplanung
 
-Die Waldentwicklungsplanung stellt für das gesamte Waldgebiet sicher, dass der Wald seine Funktionen nachhaltig erfüllen kann.
+<sup>1</sup> Die Waldentwicklungsplanung stellt für das gesamte Waldgebiet sicher, dass der Wald seine Funktionen nachhaltig erfüllen kann.
 
-Sie wird unter der Leitung des kantonalen Forstdienstes durchgeführt. Die Gemeinden, Waldeigentümerinnen und Waldeigentümer sowie berechtigte Interessierte sind zur Mitarbeit beizuziehen.
+<sup>2</sup> Sie wird unter der Leitung des kantonalen Forstdienstes durchgeführt. Die Gemeinden, Waldeigentümerinnen und Waldeigentümer sowie berechtigte Interessierte sind zur Mitarbeit beizuziehen.
 
-Die Waldentwicklungspläne sind vor der Festsetzung öffentlich aufzulegen. Innert 60 Tagen nach der Bekanntmachung kann sich jede Person zum Planinhalt äussern.
+<sup>3</sup> Die Waldentwicklungspläne sind vor der Festsetzung öffentlich aufzulegen. Innert 60 Tagen nach der Bekanntmachung kann sich jede Person zum Planinhalt äussern.
 
-Die Waldentwicklungspläne sind genehmigungspflichtig und für die Behörden verbindlich.
+<sup>4</sup> Die Waldentwicklungspläne sind genehmigungspflichtig und für die Behörden verbindlich.
 
 ###### § 13[^3] Ausführungsplanung
 
-Eine Ausführungsplanung wird erstellt für Wälder, in denen öffentliche Interessen durchzusetzen sind oder für welche Bundes- oder Staatsbeiträge ausbezahlt werden.
+<sup>1</sup> Eine Ausführungsplanung wird erstellt für Wälder, in denen öffentliche Interessen durchzusetzen sind oder für welche Bundes- oder Staatsbeiträge ausbezahlt werden.
 
-Die Ausführungsplanung erfolgt durch:
+<sup>2</sup> Die Ausführungsplanung erfolgt durch:
 
-- a) Betriebspläne,
-- b) Verordnungen und Verfügungen,
-- c) Beitragsbedingungen,
-- d) Verträge. Ab einer vom Regierungsrat festzulegenden Waldfläche erstellen die Waldeigentümerinnen und Waldeigentümer Betriebspläne; sie sind genehmigungspflichtig und für die Waldeigentümerinnen und Waldeigentümer verbindlich.
+- a. Betriebspläne,
+- b. Verordnungen und Verfügungen,
+- c. Beitragsbedingungen,
+- d. Verträge.
+
+<sup>3</sup> Ab einer vom Regierungsrat festzulegenden Waldfläche erstellen die Waldeigentümerinnen und Waldeigentümer Betriebspläne; sie sind genehmigungspflichtig und für die Waldeigentümerinnen und Waldeigentümer verbindlich.
 
 ###### § 14[^3] Planungsgrundlagen
 
-Der kantonale Forstdienst erhebt die Planungsgrundlagen und führt sie nach. Er stellt diese den Waldeigentümerinnen und Waldeigentümern unentgeltlich zur Verfügung.
+<sup>1</sup> Der kantonale Forstdienst erhebt die Planungsgrundlagen und führt sie nach. Er stellt diese den Waldeigentümerinnen und Waldeigentümern unentgeltlich zur Verfügung.
 
-Die Waldeigentümerinnen und Waldeigentümer beschaffen die notwendigen Grundlagen für die Betriebsführung.
+<sup>2</sup> Die Waldeigentümerinnen und Waldeigentümer beschaffen die notwendigen Grundlagen für die Betriebsführung.
 
 ###### § 15[^3] Planungsvorschriften
 
@@ -119,15 +121,15 @@ Der Regierungsrat regelt die Einzelheiten der forstlichen Planung durch Verordnu
 
 ###### § 16[^3] Bewirtschaftungsvorschriften
 
-Die Erhaltung und Bewirtschaftung des Waldes ist Sache der Waldeigentümerin oder des Waldeigentümers.
+<sup>1</sup> Die Erhaltung und Bewirtschaftung des Waldes ist Sache der Waldeigentümerin oder des Waldeigentümers.
 
-Sie halten sich an die Ausführungsplanung, berücksichtigen den naturnahen Waldbau und schonen Boden, Flora und Fauna.
+<sup>2</sup> Sie halten sich an die Ausführungsplanung, berücksichtigen den naturnahen Waldbau und schonen Boden, Flora und Fauna.
 
 ###### § 17 Holznutzung
 
-Vor der Ausführung von Holzschlägen werden die Bäume vom Forstdienst angezeichnet.
+<sup>1</sup> Vor der Ausführung von Holzschlägen werden die Bäume vom Forstdienst angezeichnet.
 
-In Wäldern ohne Ausführungsplanung kann im Rahmen von Durchforstungen im Einvernehmen mit dem kommunalen Forstdienst Holz ohne Anzeichnung genutzt werden.
+<sup>2</sup> In Wäldern ohne Ausführungsplanung kann im Rahmen von Durchforstungen im Einvernehmen mit dem kommunalen Forstdienst Holz ohne Anzeichnung genutzt werden.
 
 ## 3. Verhütung und Behebung von Waldschäden
 
@@ -157,26 +159,31 @@ Wer gewerbsmässig für Dritte Holzernte- oder Motorsägearbeiten ausführt, mus
 
 Staatsbeiträge werden nur ausgerichtet für Massnahmen,
 
-- a) die mit der forstlichen Planung übereinstimmen,
-- b) die durch den Ertrag und durch Beiträge Dritter nicht gedeckt werden,
-- c) die wirtschaftlich und fachkundig durchgeführt werden,
-- d) durch die eine dauerhafte, für die Walderhaltung günstige Regelung von Konflikten getroffen wird.
+- a. die mit der forstlichen Planung übereinstimmen,
+- b. die durch den Ertrag und durch Beiträge Dritter nicht gedeckt werden,
+- c. die wirtschaftlich und fachkundig durchgeführt werden,
+- d. durch die eine dauerhafte, für die Walderhaltung günstige Regelung von Konflikten getroffen wird.
 
 ###### § 23 Kostenanteile
 
-Der Staat leistet Kostenanteile bis zu 50% an die beitragsberechtigten Kosten für die Jungwaldpflege und für Massnahmen gemäss Art. 36, 37 und 38 Abs. 1 WaG[^2].
+<sup>1</sup> Der Staat leistet Kostenanteile bis zu 50% an die beitragsberechtigten Kosten für die Jungwaldpflege und für Massnahmen gemäss Art. 36, 37 und 38 Abs. 1 WaG[^2].
 
-Bei Massnahmen zum Schutz vor Naturereignissen und zur Erhaltung der Schutzfunktion des Waldes sind die nach Abzug des Bundes- und Staatsbeitrags verbleibenden Restkosten durch die Gemeinde zu tragen.
+<sup>2</sup> Bei Massnahmen zum Schutz vor Naturereignissen und zur Erhaltung der Schutzfunktion des Waldes sind die nach Abzug des Bundes- und Staatsbeitrags verbleibenden Restkosten durch die Gemeinde zu tragen.
 
 ###### § 24 Subventionen
 
-Der Staat kann Subventionen gewähren
+<sup>1</sup> Der Staat kann Subventionen gewähren
 
-- a) bis zu 50% an die beitragsberechtigten Kosten für Massnahmen gemäss Art. 38 Abs. 2 und 3 sowie Art. 39 WaG[^2],
-- b) bis zu 100% für Leistungen im Interesse des Naturschutzes. Der Regierungsrat kann weitere Massnahmen zur Förderung der Waldfunktionen mit Subventionen unterstützen, insbesondere:
-- a) die Erstellung von Betriebsplänen,
-- b) die Förderung der Holzverwendung,
-- c) die forstliche Aus- und Weiterbildung der Waldarbeiterinnen und Waldarbeiter sowie der Waldbesitzerinnen und Waldbesitzer. Der Regierungsrat kann Darlehen gemäss Art. 40 WaG[^2] gewähren.
+- a. bis zu 50% an die beitragsberechtigten Kosten für Massnahmen gemäss Art. 38 Abs. 2 und 3 sowie Art. 39 WaG[^2],
+- b. bis zu 100% für Leistungen im Interesse des Naturschutzes.
+
+<sup>2</sup> Der Regierungsrat kann weitere Massnahmen zur Förderung der Waldfunktionen mit Subventionen unterstützen, insbesondere:
+
+- a. die Erstellung von Betriebsplänen,
+- b. die Förderung der Holzverwendung,
+- c. die forstliche Aus- und Weiterbildung der Waldarbeiterinnen und Waldarbeiter sowie der Waldbesitzerinnen und Waldbesitzer.
+
+<sup>3</sup> Der Regierungsrat kann Darlehen gemäss Art. 40 WaG[^2] gewähren.
 
 # V. Forstorganisation
 
@@ -184,27 +191,27 @@ Der Staat kann Subventionen gewähren
 
 ###### § 25 Organisation, Aufgaben
 
-Die zuständige Direktion vollzieht die Waldgesetzgebung, soweit durch Gesetz oder Verordnung nichts anderes bestimmt ist.
+<sup>1</sup> Die zuständige Direktion vollzieht die Waldgesetzgebung, soweit durch Gesetz oder Verordnung nichts anderes bestimmt ist.
 
-Die Aufgaben des kantonalen Forstdienstes sind insbesondere:
+<sup>2</sup> Die Aufgaben des kantonalen Forstdienstes sind insbesondere:
 
-- a) Aufsicht über die Walderhaltung und -entwicklung sowie Anordnung der erforderlichen Massnahmen,
-- b) Erfassung des Waldzustandes,
-- c) Information der Behörden und der Öffentlichkeit über die Bedeutung und den Zustand des Waldes im Kanton,
-- d) Beratung des kommunalen Forstdienstes,
-- e) Förderung der forstlichen Aus- und Weiterbildung in Zusammenarbeit mit den Berufsverbänden und geeigneten Organisationen,
-- f) Förderung der überbetrieblichen Zusammenarbeit in der Waldwirtschaft,
-- g) Betreuung des Staatswaldes.
+- a. Aufsicht über die Walderhaltung und -entwicklung sowie Anordnung der erforderlichen Massnahmen,
+- b. Erfassung des Waldzustandes,
+- c. Information der Behörden und der Öffentlichkeit über die Bedeutung und den Zustand des Waldes im Kanton,
+- d. Beratung des kommunalen Forstdienstes,
+- e. Förderung der forstlichen Aus- und Weiterbildung in Zusammenarbeit mit den Berufsverbänden und geeigneten Organisationen,
+- f. Förderung der überbetrieblichen Zusammenarbeit in der Waldwirtschaft,
+- g. Betreuung des Staatswaldes.
 
 ## 2. Kommunaler Forstdienst
 
 ###### § 26 Forstreviere
 
-Die Gemeinden bilden Forstreviere und stellen Revierförsterinnen oder Revierförster an. Sie arbeiten dabei mit den Waldbesitzerinnen und Waldbesitzern und dem kantonalen Forstdienst zusammen. Sie legen Organisation und Perimeter des Reviers in einem Reglement fest.
+<sup>1</sup> Die Gemeinden bilden Forstreviere und stellen Revierförsterinnen oder Revierförster an. Sie arbeiten dabei mit den Waldbesitzerinnen und Waldbesitzern und dem kantonalen Forstdienst zusammen. Sie legen Organisation und Perimeter des Reviers in einem Reglement fest.
 
-Die Gemeinde kann die Aufgaben des kommunalen Forstdienstes durch Försterinnen oder Förster ausführen lassen, die im Dienste von forstlichen Organisationen wie Holzkorporationen oder Waldverbänden stehen.
+<sup>2</sup> Die Gemeinde kann die Aufgaben des kommunalen Forstdienstes durch Försterinnen oder Förster ausführen lassen, die im Dienste von forstlichen Organisationen wie Holzkorporationen oder Waldverbänden stehen.
 
-Soweit der Staatswald durch Staatsförsterinnen oder Staatsförster betreut wird, nehmen diese die Aufgaben des kommunalen Forstdienstes wahr.
+<sup>3</sup> Soweit der Staatswald durch Staatsförsterinnen oder Staatsförster betreut wird, nehmen diese die Aufgaben des kommunalen Forstdienstes wahr.
 
 ###### § 27 Technische Forstverwaltungen
 
@@ -214,11 +221,11 @@ Der Staat kann Gemeinden, die ihren Wald durch Forstingenieurinnen oder Forsting
 
 Die Aufgaben des kommunalen Forstdienstes sind:
 
-- a) unmittelbare forstpolizeiliche Aufsicht,
-- b) Anzeichnen der Holzschläge,
-- c) Information über die Bedeutung und den Zustand des Waldes sowie über die Wald- und Holzwirtschaft in der Gemeinde,
-- d) Beratung der Waldbesitzerinnen und Waldbesitzer sowie der Waldbenützerinnen und Waldbenützer,
-- e) Mitwirkung bei der Durchführung staatlicher Massnahmen.
+- a. unmittelbare forstpolizeiliche Aufsicht,
+- b. Anzeichnen der Holzschläge,
+- c. Information über die Bedeutung und den Zustand des Waldes sowie über die Wald- und Holzwirtschaft in der Gemeinde,
+- d. Beratung der Waldbesitzerinnen und Waldbesitzer sowie der Waldbenützerinnen und Waldbenützer,
+- e. Mitwirkung bei der Durchführung staatlicher Massnahmen.
 
 ###### § 29 Aufsicht
 
@@ -226,11 +233,11 @@ Der kantonale Forstdienst übt die Aufsicht über den kommunalen Forstdienst aus
 
 ###### § 30 Kosten
 
-Die Kosten des Forstreviers trägt die Gemeinde.
+<sup>1</sup> Die Kosten des Forstreviers trägt die Gemeinde.
 
-Die Kosten für die unmittelbare forstpolizeiliche Aufsicht, für das Anzeichnen und für das Grundangebot der Beratung dürfen Waldeigentümerinnen und Waldeigentümern sowie Dritten nicht belastet werden.
+<sup>2</sup> Die Kosten für die unmittelbare forstpolizeiliche Aufsicht, für das Anzeichnen und für das Grundangebot der Beratung dürfen Waldeigentümerinnen und Waldeigentümern sowie Dritten nicht belastet werden.
 
-Der Regierungsrat kann den Gemeinden Subventionen bis zu 50% an die beitragsberechtigten Kosten ausrichten.[^4]
+<sup>3</sup> Der Regierungsrat kann den Gemeinden Subventionen bis zu 50% an die beitragsberechtigten Kosten ausrichten.[^4]
 
 ## 3. Körperschaften kantonalen Rechts
 
@@ -240,11 +247,11 @@ Es können Korporationen des kantonalen Zivilrechts mit Teilrechten gebildet wer
 
 ###### § 32 Waldverbände
 
-Alle Waldeigentümerinnen und Waldeigentümer innerhalb eines vom Gemeinderat festgelegten Gebiets bilden zum Zweck der gemeinsamen Waldpflege und -bewirtschaftung eine Körperschaft des kantonalen Zivilrechts mit eigener Rechtspersönlichkeit, wenn die Mehrheit der Stimmenden, denen mindestens die Hälfte des Waldes gehört, der Gründung zustimmt. Für gemeindeübergreifende Zusammenschlüsse legt der kantonale Forstdienst den Perimeter fest.
+<sup>1</sup> Alle Waldeigentümerinnen und Waldeigentümer innerhalb eines vom Gemeinderat festgelegten Gebiets bilden zum Zweck der gemeinsamen Waldpflege und -bewirtschaftung eine Körperschaft des kantonalen Zivilrechts mit eigener Rechtspersönlichkeit, wenn die Mehrheit der Stimmenden, denen mindestens die Hälfte des Waldes gehört, der Gründung zustimmt. Für gemeindeübergreifende Zusammenschlüsse legt der kantonale Forstdienst den Perimeter fest.
 
-Der Gemeinderat, bei gemeindeübergreifenden Zusammenschlüssen der Bezirksrat, leitet die Gründungsversammlung.
+<sup>2</sup> Der Gemeinderat, bei gemeindeübergreifenden Zusammenschlüssen der Bezirksrat, leitet die Gründungsversammlung.
 
-Die Statuten regeln Zweck, Organisation und Finanzen. Sie bedürfen der Genehmigung.
+<sup>3</sup> Die Statuten regeln Zweck, Organisation und Finanzen. Sie bedürfen der Genehmigung.
 
 ## 4. Meliorationen
 
@@ -254,22 +261,26 @@ Für Waldzusammenlegungen und andere Verbesserungsmassnahmen gelten die Bestimmu
 
 # VI. Strafbestimmungen
 
-###### § 34 Übertretungen
+###### § 34[^6] Übertretungen
 
-Mit Haft oder Busse bis zu Fr. 10 000 wird bestraft, wer vorsätzlich und ohne Berechtigung:
+<sup>1</sup> Mit Busse bis zu Fr. 10 000 wird bestraft, wer vorsätzlich und ohne Berechtigung:
 
-- a) nichtforstliche Kleinbauten und -anlagen im Wald erstellt, erweitert oder ihrem Zweck entfremdet,
-- b) abseits von Waldstrassen oder Waldwegen reitet oder Rad fährt oder Anordnungen der Gemeinde im Sinne von § 6 Abs. 2 verletzt,
-- c) nachteilige Nutzungen im Sinne von § 10 Abs. 1 vornimmt,
-- d) im Wald bewilligungspflichtige Veranstaltungen durchführt,
-- e) Anordnungen des Forstdienstes missachtet,
-- f) im Wald ohne die erforderliche Ausbildung Arbeiten im Sinne von § 21 ausführt oder ausführen lässt. Gehilfenschaft ist strafbar. Handelt der Täter fahrlässig, ist die Strafe Busse.
+- a. nichtforstliche Kleinbauten und -anlagen im Wald erstellt, erweitert oder ihrem Zweck entfremdet,
+- b. abseits von Waldstrassen oder Waldwegen reitet oder Rad fährt oder Anordnungen der Gemeinde im Sinne von § 6 Abs. 2 verletzt,
+- c. nachteilige Nutzungen im Sinne von § 10 Abs. 1 vornimmt,
+- d. im Wald bewilligungspflichtige Veranstaltungen durchführt,
+- e. Anordnungen des Forstdienstes missachtet,
+- f. im Wald ohne die erforderliche Ausbildung Arbeiten im Sinne von § 21 ausführt oder ausführen lässt.
+
+<sup>2</sup> Gehilfenschaft ist strafbar.
+
+<sup>3</sup> ...[^7]
 
 ###### § 35 Strafverfahren
 
-Die Angehörigen des Forstdienstes sind zur Anzeige von Widerhandlungen gegen dieses Gesetz verpflichtet.
+<sup>1</sup> Die Angehörigen des Forstdienstes sind zur Anzeige von Widerhandlungen gegen dieses Gesetz verpflichtet.
 
-Die Untersuchung und Beurteilung von Widerhandlungen ist Sache der Statthalterämter.
+<sup>2</sup> Die Untersuchung und Beurteilung von Widerhandlungen ist Sache der Statthalterämter.
 
 # VII. Schlussbestimmungen
 
@@ -281,7 +292,7 @@ Das Gesetz betreffend das Forstwesen vom 28. Juli 1907 wird aufgehoben.
 
 ###### § 37 Änderung
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^6]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^8]
 
 ## 2. Übergangsbestimmungen
 
@@ -307,12 +318,14 @@ Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes notwendige Verordnung
 
 ###### § 42 Inkraftsetzung
 
-Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^7].
+Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^9].
 
 [^1]: OS 54, 658.
 [^2]: SR 921.0.
 [^3]: Genehmigt vom UVEK am 22. Januar 1999.
 [^4]: Fassung gemäss G vom 15. März 2004 (OS 59, 504). In Kraft seit 1. Januar 2005 (OS 59, 505).
-[^5]: 910.1.
-[^6]: Text siehe OS 54, 665.
-[^7]: In Kraft seit 1. April 1999 (OS 55, 160).
+[^5]: LS 910.1.
+[^6]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^7]: Aufgehoben durch G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^8]: Text siehe OS 54, 665.
+[^9]: In Kraft seit 1. April 1999 (OS 55, 160).
