@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "952.100"
 title: "Legge sul notariato"
 lang: "it"
-version: "2006-04-21"
-source: "https://www.lexfind.ch/tolv/109290/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/109298/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20542"
 format: "pdf"
 ---
@@ -249,7 +249,7 @@ Riammissione
 Art. 27
 una sola volta. Essa non viene concessa se non alla condizione:
 1. che gli attestati di carenza di beni siano stati estinti;
-2. che la condanna sia stata cancellata dal casellario giudiziale;
+2. che la condanna sia stata eliminata dal casellario giudiziale; 8)
 3. che siano nuovamente adempiute le condizioni di cui all’Art. 21.
 2Quando l’istante chieda di essere ammesso all’esercizio del notariato trascorso un periodo di cinque anni
 dalla cessazione o dal conseguimento del certiﬁcato di capacità, il Tribunale di appello ha la facoltà di
@@ -388,7 +388,7 @@ interprete.
 
 Contenuto dell’atto
 1
-Art. 428)
+Art. 429)
 Il pubblico istromento deve contenere:
 1. la data, che comprende l’indicazione del Comune, del giorno, mese ed anno;
 2. nome, cognome e qualiﬁca del notaio, nonché l’indicazione della sua residenza notarile nell’ambito
@@ -412,7 +412,7 @@ Art. 43
 una persona giuridica o di una società, nell’atto deve essere esattamente indicato non solo il rappresentato,
 ma anche il rappresentante. Il notaio deve chiedere sia prodotta la prova del rapporto di rappresentanza e
 ne farà menzione nell’atto. Analogamente si deve procedere, se taluno agisce in base a un potere di
-disposizione su patrimonio altrui.9)
+disposizione su patrimonio altrui.10)
 2Se per disposizione legale è necessaria, per la stipulazione di un negozio, una speciale autorizzazione,
 anche questa deve essere prodotta per iscritto.
 3I documenti concernenti la rappresentanza o un’autorizzazione devono essere autenticati, a meno che non
@@ -532,14 +532,15 @@ Il notaio è tenuto a presentare le richieste di iscrizione al registro fondiari
 parti, a norma del diritto relativo.
 Art. 58
 
-...10)
+...11)
 
 Divieto di prestare il ministero
 a) in generale
 Art. 59
 Il notaio non può prestare il suo ministero:
-1. quando egli stesso, un suo ascendente o discendente, il suo coniuge, fratello o sorella, zii o nipoti,
-generi, nuore o suoceri, intervengono all’atto notarile in qualità di parte o di rappresentante;
+1. quando egli stesso, un suo ascendente o discendente, il suo coniuge, il suo partner registrato, fratello
+o sorella, zii o nipoti, generi, nuore o suoceri, intervengono all’atto notarile in qualità di parte o di
+rappresentante;12)
 2. quando è parte dell’atto notarile una società in nome collettivo in accomandita di cui egli o una delle
 persone di cui alla cifra 1, sia membro;
 3. quando è parte dell’atto notarile una persona giuridica, una corporazione o un’azienda di diritto privato
@@ -570,8 +571,8 @@ rappresentanti di quelle giuridiche che a lui si presentano per contrarre;
 notaio può fare intervenire un medico che attesti la capacità mentale di un comparente facendone
 menzione nell’atto;
 5. abbia ragionevole sospetto che la volontà di una parte sia stata determinata da coercizione; se lo
-reputa necessario, il notaio deve indagare quale sia la reale intenzione della parte prima di redigere
 
+reputa necessario, il notaio deve indagare quale sia la reale intenzione della parte prima di redigere
 l’atto di cui è richiesto.
 Osservanza delle leggi fiscali
 Art. 63
@@ -631,15 +632,14 @@ seguendo identica procedura come quella prevista dall’Art. 70.
 5Se dopo aver consegnato la copia di prima edizione il notaio ne rilascia altre, qualiﬁcate ancor di prima
 edizione, incorre nella sanzione dell’ammenda, salvo l’obbligo di risarcimento dei danni che fossero derivati
 a terzi da tale fatto, riservata l’azione penale in caso di dolo.
-b) a terze persone
 
+b) a terze persone
 1Il notaio può rilasciare copia o estratto di atti notarili a terze persone solo nel caso in cui il
 Art. 70
 Tribunale di appello, sopra istanza del terzo o dell’autorità interessata, ne ordinasse l’estrazione dopo aver
 verificato la legittimità dei motivi della richiesta.
 2In margine all’originale e nella dichiarazione di autenticità della copia, il notaio menzionerà la circostanza
 del rilascio della copia, indicando altresì la data dell’ordine del Tribunale.
-
 c) forma
 1Le copie autentiche sono o dei duplicati dell’originale, portanti le ﬁrme autentiche degli
 Art. 71
@@ -694,9 +694,9 @@ Ciascuna pagina contiene delle colonne, destinate a ricevere:
 2. Il giorno, mese e anno in cui l’atto fu sottoscritto e pubblicato.
 3. La natura dell’atto.
 4. Il valore capitale espresso nell’atto o determinato dalle autorità competenti.
+
 5. Il nome, cognome e domicilio delle parti.
 6. Il nome e cognome dei testimoni.
-
 7. L’elenco degli allegati o inserti.
 8. Le osservazioni speciali.
 La rubrica è firmata dal notaio e contrassegnata con il tabellionato in calce a ogni pagina;
@@ -719,19 +719,20 @@ successorio e quello vitalizio, è retta dalle disposizioni del CCS e dalla legg
 complemento dello stesso.
 2Nei testamenti pubblici il notaio dovrà interrogare il testatore se voglia disporre qualche legato a favore di
 istituzioni di pubblica beneficenza e menzionare nell’atto la risposta o disposizione, qualunque essa sia.
-Ostensione dell’originale e rilascio di copie a terzi
+Ostensione dell’originale
+e rilascio di copie a terzi
 Art. 79
 Il notaio non può né ostendere l’originale, né rilasciare copie di testamento di persona vivente se
 non al testatore, sotto pena della sospensione dall’esercizio del notariato.
 Pubblicazione dei testamenti
 a) di persona domiciliata nel cantone
-Art. 8011) Il notaio che ha ricevuto o è depositario di un testamento pubblico od olografo, alla morte del
+Art. 8013) Il notaio che ha ricevuto o è depositario di un testamento pubblico od olografo, alla morte del
 testatore, deve procedere alla pubblicazione davanti al Pretore competente del luogo dell’aperta
 successione mediante istromento, previa esibizione del certiﬁcato di decesso, a norma delle disposizioni del
 diritto civile federale e cantonale.
 b) di persona domiciliata all’estero
 1La pubblicazione di testamenti ricevuti o deposti presso un notaio ticinese da persone
-Art. 8112)
+Art. 8114)
 domiciliate all’estero al momento del loro decesso può essere fatta dal notaio davanti alla Pretura della
 propria residenza notarile; l’eﬀetto materiale della pubblicazione è retto dalla legge che disciplina la
 successione.
@@ -754,11 +755,10 @@ Revoca del testamento
 1Quando il testatore voglia revocare un testamento pubblico mediante la distruzione del
 Art. 83
 documento, egli deve ﬁrmare insieme con il notaio un verbale constatante l’avvenuta materiale distruzione
+
 (lacerazione, combustione, radiazione, ecc.), che resterà in luogo dell’atto e del quale sarà fatta menzione
 nella finca delle osservazioni della rubrica.
-
 2Se invece il testatore chiede al notaio la consegna dell’originale del testamento pubblico, questi non dovrà
-
 aderire alla richiesta se non quando il testatore abbia fatto presso di lui un atto di revoca nella forma del
 testamento pubblico.
 3Dell’avvenuta revoca e della consegna dell’originale sarà fatta menzione nella rubrica ed annotazione in
@@ -800,7 +800,7 @@ dolo.
 documenti può essere anche apposto a mezzo di un timbro.
 Autentica di firma
 1Il notaio certiﬁca l’autenticità delle ﬁrme e dei segni a mano degli incapaci a ﬁrmare, apposti
-Art. 8713)
+Art. 8715)
 ai documenti concernenti rapporti giuridici che non chiedono l’atto pubblico per la loro validità, nei soli casi:
 1. in cui la ﬁrma o il segno siano stati apposti in sua presenza e vista dal sottoscrivente o che questi gli
 dichiari, personalmente e di presenza, che la ﬁrma o sottoscrizione fu fatta da lui stesso. In entrambi i
@@ -816,10 +816,10 @@ Il notaio ha qualità per certificare su di un documento privato:
 1. quando e da chi tale documento gli è stato esibito;
 2. quando e da chi tale documento è stato firmato in sua presenza.
 Certificato di conformità
+
 a) premesse
 1Il notaio ha qualità per certiﬁcare conformi agli originali le copie di atti estratti, inserti ed altri
 Art. 89
-
 documenti presso di lui deposti, come pure di protocolli di autorità, di partite di libri commerciali od altri
 documenti esibitigli, sopra domanda di chi vi ha legittimo interesse.
 2Tali certiﬁcati di conformità valgono unicamente ad attestare l’identità delle copie con gli originali, ma non
@@ -830,7 +830,8 @@ Art. 90
 Il notaio richiesto di simili attestazioni deve dichiarare espressamente di avere collazionato
 personalmente la copia confrontandola con l’originale ed indicare sommariamente lo stato di quest’ultimo e
 quale parte sia stata riprodotta (pagine, foglio, ecc.).
-Inventari giudiziali, divisioni e offerte di pagamento
+Inventari giudiziali, divisioni
+e offerte di pagamento
 1Il notaio stende gl’inventari giudiziali, gli atti concernenti divisioni e le oﬀerte di pagamento a
 Art. 91
 norma della procedura civile. Può redigere verbali diretti a constatare la realtà di fatti materiali cadenti sotto
@@ -857,9 +858,10 @@ firmandole e munendole del segno del tabellionato.
 d)
 Art. 95
 
-...14)
+...16)
 
-e) violazione delle norme sull’estensione dei protesti
+e) violazione delle norme
+sull’estensione dei protesti
 Art. 96
 Le violazioni delle norme prescritte per l’estensione dei protesti sono passibili delle sanzioni
 disciplinari previste dalla presente legge. Quando il notaio omette ripetutamente d’iscrivere al registro dei
@@ -878,11 +880,12 @@ quello della ricevuta.
 numero di rubrica e l’indicazione trattarsi di testamento di persona vivente. La copia integrale viene
 insinuata soltanto dopo la morte del testatore e la lettura e pubblicazione del testamento.
 3Della distruzione o della revoca del testamento sarà fatta semplice ed immediata notifica all’archivio.
+
 4Queste disposizioni si applicano anche all’istromento di deposito di un testamento olografo, previsto
+
 dall’Art. 79 della legge di applicazione e complemento del CCS.
 5I contratti successori e di vitalizio sono soggetti all’obbligo della insinuazione all’archivio ﬁn dal momento
 della loro stipulazione.
-
 Mancata o tardiva insinuazione
 a) in generale
 1L’istromento pubblico produce i suoi eﬀetti legali anche in difetto di insinuazione all’archivio.
@@ -938,13 +941,13 @@ constatante lo stato o il fatto della loro mancanza. Questo verbale va conservat
 istromenti del rogito di cui si tratta.
 SEZIONE II
 Conservazione dei rogiti dei notai che cessano dall’esercizio
+
 Proprietà dei rogiti
 1Il notaio è proprietario dei rogiti da lui ricevuti vita sua durante, salvo le discipline circa la
 Art. 107
 conservazione e la trasmissione degli stessi contenute nella presente legge.
 2I rogiti sono dichiarati esclusi dal fallimento e dal pignoramento e sono inalienabili durante l’esercizio
 professionale del notaio.
-
 Deposito di rogiti di notaio defunto o cessato
 1In caso di morte del notaio, i di lui eredi e, in caso di cessazione dell’esercizio del notariato, il
 Art. 108
@@ -972,7 +975,7 @@ notificare prontamente al Tribunale di appello la morte del notaio.
 TITOLO V
 Onorari e spese del notaio
 Tariffa
-Art. 11315) Il limite massimo dell’onorario e delle spese, al cui rimborso ha diritto il notaio, è stabilito dalla
+Art. 11317) Il limite massimo dell’onorario e delle spese, al cui rimborso ha diritto il notaio, è stabilito dalla
 tariffa.
 Onorario e rimborso spese
 a) superiore alla tariffa
@@ -981,7 +984,7 @@ Il notaio che esige onorari superiori a quelli legali o rimborsi di spese superi
 realmente sopportate, è obbligato alla retrocessione e va soggetto a un’ammenda corrispondente
 all’importo indebitamente percetto.
 b) inferiore alla tariffa
-Art. 11516) Non contravviene ai propri doveri professionali il notaio che applica onorari inferiori a quelli
+Art. 11518) Non contravviene ai propri doveri professionali il notaio che applica onorari inferiori a quelli
 massimi stabiliti dalla tariffa.
 Reclami
 Art. 116
@@ -997,12 +1000,12 @@ deposito della somma approssimativamente occorrente al pagamento degli onorari e
 dipendenti dall’atto stesso.
 TITOLO VI
 Disciplina del notariato
+
 Organi
 Art. 118 Organi disciplinari sono:
 1. il Consiglio di Stato;
 2. il Tribunale di appello;
 3. il Consiglio di disciplina notarile.
-
 Consiglio di Stato
 Art. 119 La superiore vigilanza sul notariato spetta al Consiglio di Stato, il quale stabilirà per regolamento
 le norme attinenti ai rapporti tra i notai ed i pubblici Uﬃci dei registri e le norme particolari riguardanti la
@@ -1015,11 +1018,12 @@ Art. 120 La Camera per l’avvocatura e il notariato del Tribunale di appello,
 3. emana le norme regolamentari e le istruzioni;
 4. dà le direttive quando l’interpretazione della legge appare dubbia;
 5. attesta l’autenticità delle sottoscrizioni e dei sigilli notarili ai ﬁni delle legalizzazioni consolari, riservate
-le diverse disposizioni dei trattati internazionali17);
+le diverse disposizioni dei trattati internazionali19);
 6. decide sulla revoca dalle funzioni di notaio;
 7. esercita tutte le altre competenze assegnate da questa legge al Tribunale di appello, ad eccezione del
 conferimento del diploma di notaio.
-b) protocollo delle decisioni su questioni di principio o di
+b) protocollo delle decisioni
+su questioni di principio o di
 sanzioni disciplinari
 1Le decisioni involgenti questioni di principio e le sanzioni disciplinari devono essere prese
 Art. 121
@@ -1055,15 +1059,15 @@ nominato dal Tribunale di appello. Esso nomina un vicepresidente, che deve esser
 tratti di sostituire un magistrato ed un notaio ove si tratti di sostituire un rappresentante dell’Ordine dei notai.
 Tale completamento, nei casi di ricusa, di autoricusa o d’impedimento per altri motivi del presidente del
 Consiglio, sarà fatto a cura del vicepresidente.
+
 3I membri del Consiglio di disciplina notarile possono essere ricusati per le cause previste dall’Art. 126 del
+
 Codice di procedura civile.
 4La cognizione dei motivi di ricusa spetta al Consiglio stesso, composto dei membri non ricusati e dei
 supplenti, scelti in conformità del cpv. 2.
 5Se è ricusato l’intero Consiglio di disciplina notarile, il Consiglio di Stato ne costituisce uno straordinario,
 sorteggiando due magistrati dell’Ordine giudiziario e due notai.
-
 6Le ricuse debbono essere proposte con istanza motivata in conformità degli art. 27 segg. Codice di
-
 procedura civile. Il relativo giudizio viene pronunciato con la massima celerità ed inappellabilmente, senza
 obbligo di sentire oralmente il notaio o le parti in contraddittorio.
 b) competenze
@@ -1112,18 +1116,20 @@ dell’opera degli ispettori notarili. Gli uﬃci pubblici del Cantone sono tenu
 dal Tribunale di appello, rispettivamente dal Consiglio di disciplina notarile, i quali sono abilitati ad assumere
 testimoni, con delazione del giuramento, ordinare o far ordinare sequestri e perquisizioni e, in genere a
 valersi di tutti i mezzi consentiti dalla procedura penale.
-c) notifica di procedimenti penali contro un notaio
+c) notifica di procedimenti penali
+contro un notaio
 Art. 131 I magistrati dell’Ordine penale comunicano d’uﬃcio al Consiglio di disciplina notarile l’apertura di
 un procedimento penale contro un notaio.
+
 TITOLO VII
 Entrata in vigore, disposizioni transitorie e abrogative
 Candidati già iscritti alla pratica
 Art. 132
 La presente legge si applica a tutti i candidati iscritti alla pratica senza che l’abbiano conclusa
 con l’ottenimento del certiﬁcato di capacità, secondo le disposizioni precedenti, entro due anni dalla sua
-
 entrata in vigore.
-Attestato per persone che non esercitano il notariato
+Attestato per persone che
+non esercitano il notariato
 Art. 133 Le persone che sono state ammesse all’esercizio del notariato giusta la precedente legislazione
 sul notariato e che hanno tuttavia cessato o cesseranno l’esercizio per incompatibilità o per altri motivi
 ricevono dal Tribunale di appello un attestato circa gli esami superati, che sarà valido a titolo per la
@@ -1141,7 +1147,8 @@ mediante costituzione di ipoteca nominativa, mantiene la propria validità.
 2L’aumento dell’importo della garanzia a franchi 100’000.- è applicabile anche per i notai già attualmente
 ammessi all’esercizio del notariato. Il Tribunale di appello ﬁsserà un termine entro il quale la nuova garanzia
 dovrà essere prestata, pena la cessazione dell’esercizio.
-Contratti nella forma della legislazione precedente
+Contratti nella forma della
+legislazione precedente
 Art. 136
 I contratti preliminari, le promesse di vendita o di recupero di beni immobiliari (Art. 216/2 CO) e
 le promesse di prestare ﬁdeiussione e le procure speciali a prestare ﬁdeiussioni (Art. 493 CO) stipulati
@@ -1151,10 +1158,10 @@ Modifica della LAC CCS
 Art. 137
 Sono modiﬁcati i seguenti articoli della legge di applicazione e complemento del Codice Civile
 Svizzero:
-Art. 19 cpv. 218)
-Art. 2619)
+Art. 19 cpv. 220)
+Art. 2621)
 Modifica della legge organica giudiziaria
-Art. 13820) All’art. 22 della legge organica giudiziaria civile e penale la lett. G 21)è modificata come segue:
+Art. 13822) All’art. 22 della legge organica giudiziaria civile e penale la lett. G 23)è modificata come segue:
 Norme abrogate
 Art. 139
 Sono abrogate la legge sul notariato, testo unico del 25 luglio 1967 e tutte le disposizioni
@@ -1163,7 +1170,7 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum la presente legge è pubblicata nel
 Art. 140
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato fissa la data dell’entrata in vigore. 22)
+2Il Consiglio di Stato fissa la data dell’entrata in vigore. 24)
 
 Pubblicata nel BU 1985, 217.
 
@@ -1198,55 +1205,63 @@ Cpv. introdotto dalla L 30.11.1992; in vigore dal 1.1.1993 - BU 1993, 43.
 
 8)
 
-Art. modificato dalla L 10.12.2001; in vigore dal 1.3.2002 - BU 2002, 55.
+Cifra modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 18.
 
 9)
 
-Cpv. modificato dalla L 23.11.1987; in vigore dal 1.5.1988 - BU 1988, 125.
+Art. modificato dalla L 10.12.2001; in vigore dal 1.3.2002 - BU 2002, 55.
 
 10)
 
-Art. abrogato dalla L 2.2.1998; in vigore dal 7.4.1998 - BU 1998, 102.
+Cpv. modificato dalla L 23.11.1987; in vigore dal 1.5.1988 - BU 1988, 125.
 
 11)
+
+Art. abrogato dalla L 2.2.1998; in vigore dal 7.4.1998 - BU 1998, 102.
+
+12)
+
+Cifra modificata dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 577.
+
+13)
 Art. modiﬁcato prima dell’entrata in vigore della presente legge dalla L 25.2.1985 - FU 1985,
 633; BU 1985, 217.
-12)
+14)
 Art. modiﬁcato prima dell’entrata in vigore della presente legge dalla L 25.2.1985- FU 1985,
 633; BU 1985, 217.
-13)
+15)
 
 Art. modificato dalla L 27.6.1985; in vigore dall’11.8.1995 - BU 1995, 415.
 
-14)
+16)
 Art. abrogato prima dell’entrata in vigore della presente legge dalla L 25.2.1985 - FU 1985, 633;
 BU 1985, 217.
-15)
+17)
 
 Art. modificato dalla L 22.9.2002; in vigore dal 2.11.2002 - BU 2002, 345 e 347.
 
-16)
+18)
 
 Art. modificato dalla L 22.9.2002; in vigore dal 2.11.2002 - BU 2002, 345.
 
-17)
+19)
 Cifra modiﬁcata prima dell’entrata in vigore della presente legge dalla L 25.2.1985 - FU 1985,
 633; BU 1985, 217.
-18)
-
-Le modifiche qui appresse sono inserite nella L menzionata.
-
-19)
-
-Le modifiche qui appresse sono inserite nella L menzionata.
-
 20)
-Art. modiﬁcato prima dell’entrata in vigore della presente legge dalla L 25.2.1985 - FU 1985,
-633; BU 1985, 217.
+
+Le modifiche qui appresse sono inserite nella L menzionata.
+
 21)
 
 Le modifiche qui appresse sono inserite nella L menzionata.
 
 22)
+Art. modiﬁcato prima dell’entrata in vigore della presente legge dalla L 25.2.1985 - FU 1985,
+633; BU 1985, 217.
+23)
+
+Le modifiche qui appresse sono inserite nella L menzionata.
+
+24)
 
 Entrata in vigore: 1° giugno 1985 - BU 1985, 217.
