@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "640.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/86601/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/86604/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17607"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ Bemessungsgrundlagen
 
 2) 640.1
 
-1/2006
+1/2007
 
 1
 
@@ -107,7 +107,7 @@ der Vollprogression gemäss § 10 Absatz 1 des Gesetzes.
 
 2
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - RRV
 
@@ -166,7 +166,7 @@ Aufwand
 
 4) 640.1
 
-1/2006
+1/2007
 
 3
 
@@ -217,7 +217,7 @@ Aufwendungen und ähnliches sowie die Liegenschaftensteuer inbegriffen.
 
 4
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - RRV
 
@@ -269,7 +269,7 @@ Behinderungsbedingte Kosten
 
 2005.
 
-1/2006
+1/2007
 
 5
 
@@ -336,7 +336,7 @@ gemäss RRV vom 11. November 2003, in Kraft gesetzt auf den
 
 6
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - RRV
 
@@ -388,7 +388,7 @@ Erwerbstätigkeit
 
 1999.
 
-1/2006
+1/2007
 
 7
 
@@ -442,7 +442,7 @@ der Gewinnsteuer möglich gewesen wäre.
 
 8
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - RRV
 
@@ -503,7 +503,7 @@ Tarifarten
 
 1995.
 
-1/2006
+1/2007
 
 9
 
@@ -568,7 +568,7 @@ wird.
 
 10
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - RRV
 
@@ -630,7 +630,7 @@ Referenten
 
 1999.
 
-1/2006
+1/2007
 
 11
 
@@ -682,7 +682,7 @@ von der Rente oder Kapitalleistung hat.
 
 12
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - RRV
 
@@ -735,7 +735,7 @@ Zuständigkeit
 gemäss RRV vom 11. November 2003, in Kraft gesetzt auf den
 1. Januar 2004.
 
-1/2006
+1/2007
 
 13
 
@@ -790,7 +790,7 @@ gemäss RRV vom 11. November 2003, in Kraft gesetzt auf den
 
 14
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - RRV
 
@@ -843,7 +843,7 @@ Bezugsbehörde
 
 1999.
 
-1/2006
+1/2007
 
 15
 
@@ -905,7 +905,7 @@ und soweit nicht öffentliche oder private Interessen entgegenstehen.
 
 16
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - RRV
 
@@ -958,7 +958,7 @@ gemäss RRV vom 11. November 2003, in Kraft gesetzt auf den
 2) Fassung gemäss RRV vom 18. August 1998, in Kraft gesetzt auf den 1. Januar
 1999.
 
-1/2006
+1/2007
 
 17
 
@@ -1017,7 +1017,7 @@ Ehegatte am folgenden Tag neu in die Steuerpflicht eintreten würde.
 
 18
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - RRV
 
@@ -1080,7 +1080,7 @@ Grundeigentum
 
 1999.
 
-1/2006
+1/2007
 
 19
 
@@ -1143,7 +1143,7 @@ Weisungen erteilen.
 
 in Kraft gesetzt auf den
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - RRV
 
@@ -1191,7 +1191,7 @@ gemäss RRV vom 11. November 2003, in Kraft gesetzt auf den
 2) Fassung gemäss RRV vom 23. Oktober 2001, in Kraft gesetzt auf den 1. Januar
 2002.
 
-1/2006
+1/2007
 
 21
 
@@ -1218,15 +1218,19 @@ Kürzung oder
 Verweigerung der
 Mitwirkungsentschädigung
 
+Aufteilung
+der Zinsen
+
 § 52
 1)1 Die Entschädigung der Gemeinde für die selbständige Veranlagung
-natürlicher Personen beträgt Fr. 15.– pro Steuerperiode.
-2)2 Gemeinden mit EDV-unterstützter Veranlagung erhalten pro Steuerperiode für jeden Steuerpflichtigen eine Entschädigung von Fr. 2.–.
+natürlicher Personen beträgt Fr. 8.– pro Steuerperiode.
+1)2 Die Gemeinden erhalten für jeden elektronisch verifizierten Fall Fr. 3.–
+pro Steuerperiode.
 3
 Zusammen mit der allgemeinen Mitwirkungsentschädigung nach § 201
-Absatz 1 des Gesetzes sind damit sämtliche Leistungen der Gemeinde im
-Zusammenhang mit der Veranlagung, dem Bezug und der Ablieferung der
-Steuern abgegolten.
+Absatz 1 des Gesetzes 2) sind damit sämtliche Leistungen der Gemeinde
+im Zusammenhang mit der Veranlagung, dem Bezug und der Ablieferung
+der Steuern abgegolten.
 § 53
 Die im Laufe eines Monats eingegangenen Hauptsteuern sind bis zum
 Ende des folgenden Monats an den Kanton sowie die beteiligten
@@ -1234,33 +1238,25 @@ Gemeinden abzuliefern.
 § 54
 Das Departement für Finanzen und Soziales entscheidet über die Kürzung
 oder Verweigerung der Mitwirkungsentschädigung gemäss § 201 Absatz 3
-des Gesetzes 3).
-
-1) Fassung gemäss RRV vom 23. Oktober 2001, in Kraft gesetzt auf den 1. Januar
-
-2002.
-
-2) Fassung gemäss RRV vom 18. August 1998, in Kraft gesetzt auf den 1. Januar
-
-1999.
-
-3) 640.1
-
-22
-
-1/2006
-
-Staats- und Gemeindesteuern - RRV
-
-§ 54a 1)
+des Gesetzes 2).
+§ 54a 3)
 Die von der Bezugsbehörde erhobenen Ausgleichs- und Verzugszinsen
 sowie ausgerichteten Rückerstattungszinsen sind im Verhältnis der Anteile
 an den Gesamtsteuern auf die beteiligten Körperschaften zu verteilen.
+1) Fassung gemäss RRV vom 5. Dezember 2006, in Kraft gesetzt auf den 1. Januar
+
+2007.
+
+2) 640.1
+3) Fassung gemäss RRV vom 28. November 2000.
+
+22
+
+1/2007
+
+Staats- und Gemeindesteuern - RRV
 
 640.11
-
-Aufteilung
-der Zinsen
 
 IX. Gemeindesteuern
 § 54b 1)
@@ -1295,30 +1291,35 @@ zuständigen kirchlichen Behörde zu belegen.
 
 Austritt
 
-1) Fassung gemäss RRV vom 28. November 2000.
-2) Fassung gemäss RRV vom 18. August 1998, in Kraft gesetzt auf den 1. Januar
-
-1999.
-
-1/2006
-
-23
-
-640.11
+§ 58 3)
+Für die Berechnung des Verhältnisses der Niedergelassenen und
+Aufenthalter beider Konfessionen einer Politischen Gemeinde ist die
+letzte eidgenössische Volkszählung massgebend.
 
 Kirchensteuern
 juristischer
 Personen
 
+1) Fassung gemäss RRV vom 28. November 2000.
+2) Fassung gemäss RRV vom 18. August 1998, in Kraft gesetzt auf den 1. Januar
+
+1999.
+
+3) Fassung
+
+gemäss RRV vom 11. November 2003, in Kraft gesetzt auf den
+1. Januar 2004.
+
+1/2007
+
+23
+
+640.11
+
 Staats- und Gemeindesteuern - RRV
 
-§ 58 1)
-Für die Berechnung des Verhältnisses der Niedergelassenen und
-Aufenthalter beider Konfessionen einer Politischen Gemeinde ist die
-letzte eidgenössische Volkszählung massgebend.
-
 X. Übergangs- und Schlussbestimmungen
-§ 59 2)
+§ 59 1)
 
 Mietwert
 selbstgenutzter
@@ -1326,8 +1327,10 @@ Liegenschaften
 
 Liegenschaften
 
+Steuerbefreiung
+
 § 60
-3)1 Der Mietwert für Liegenschaften, deren Mietwert noch nicht nach
+2)1 Der Mietwert für Liegenschaften, deren Mietwert noch nicht nach
 neuer Schätzungsverordnung geschätzt wurde, bestimmt sich in der Regel
 wie folgt:
 1. Liegenschaften, die bis und mit 1979 gebaut wurden, 6,5 % des
@@ -1340,28 +1343,10 @@ bisherigen Liegenschaftensteuerwertes;
 Liegenschaftensteuerwertes.
 2
 Vorbehalten bleibt ein Einzelbewertungsverfahren.
-§ 61 4)
+§ 61 3)
 Bis zur ersten Neuschätzung der Liegenschaften nach Inkrafttreten des
-Steuergesetzes 5) sind diese mit dem bisherigen amtlichen Schätzungswert
+Steuergesetzes 4) sind diese mit dem bisherigen amtlichen Schätzungswert
 einzusetzen.
-
-1) Fassung
-
-gemäss RRV vom 11. November 2003, in Kraft gesetzt auf den
-1. Januar 2004.
-2) Aufgehoben durch RRV vom 18. Oktober 1994, in Kraft gesetzt auf den
-1. Januar 1995.
-3) Fassung gemäss RRV vom 18. August 1998, in Kraft gesetzt auf den 1. Januar
-1999.
-4) Fassung gemäss RRV vom 28. November 2000.
-5) 640.1
-
-24
-
-1/2006
-
-Staats- und Gemeindesteuern - RRV
-
 § 62
 1
 Steuerbefreiungen für juristische Personen mit Sitz in der Schweiz, die
@@ -1375,9 +1360,22 @@ zweckgebundene Vermögen juristischer Personen werden aufgehoben.
 Die Steuerverwaltung kann bestimmen, welche der Organisationen
 gemäss Absatz 2 von der Steuerpflicht weiterhin befreit sind.
 
-640.11
+1) Aufgehoben
 
-Steuerbefreiung
+durch RRV vom 18. Oktober 1994, in Kraft gesetzt auf den
+1. Januar 1995.
+2) Fassung gemäss RRV vom 18. August 1998, in Kraft gesetzt auf den 1. Januar
+1999.
+3) Fassung gemäss RRV vom 28. November 2000.
+4) 640.1
+
+24
+
+1/2007
+
+Staats- und Gemeindesteuern - RRV
+
+640.11
 
 § 62a 1)
 § 62b 2)
@@ -1400,6 +1398,16 @@ Unterhalt von privaten Liegenschaften gemäss § 232 Absatz 2 des
 Gesetzes abzugsfähig, soweit sie nicht mit übrigem Einkommen verrechnet werden konnten.
 1
 
+§ 63 4)
+Von den Einkünften abgezogen werden, in Abweichung zu § 34 Absatz 1
+Ziffer 11 des Gesetzes 3), die freiwilligen Leistungen von Geld und
+übrigen Vermögenswerten an juristische Personen mit Sitz in der Schweiz,
+die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von
+der Steuerpflicht befreit sind, soweit sie gesamthaft Fr. 200.– übersteigen,
+bis zu zehn Prozent des Reineinkommens, mindestens aber Fr. 8 000.–. Im
+gleichen Umfang abzugsfähig sind entsprechende freiwillige Leistungen
+an Bund, Kantone, Gemeinden und deren Anstalten.
+
 Wechsel der zeitlichen
 Bemessung für
 die natürlichen
@@ -1409,40 +1417,37 @@ Personen
 2. Ausserordentliche
 Aufwendungen
 
+Freiwillige
+Zuwendungen
+
 1) Fassung gemäss RRV vom 28. November 2000.
 2) Fassung gemäss RRV vom 18. August 1998, in Kraft gesetzt auf den 1. Januar
 
 1999.
 
 3) 640.1
+4) Fassung
 
-1/2006
+gemäss RRV vom 6. Dezember 2005, gestützt auf Artikel 72 des
+Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und
+Gemeinden (SR 642.14), in Kraft gesetzt auf den 1. Januar 2006.
+
+1/2007
 
 25
 
 640.11
-
-Freiwillige
-Zuwendungen
 
 Geschäftsmässig
 begründeter Aufwand
 
 Alleinerziehende
 
-Inkrafttreten
+Eingetragene
+Partnerschaft
 
 Staats- und Gemeindesteuern - RRV
 
-§ 63 1)
-Von den Einkünften abgezogen werden, in Abweichung zu § 34 Absatz 1
-Ziffer 11 des Gesetzes 2), die freiwilligen Leistungen von Geld und
-übrigen Vermögenswerten an juristische Personen mit Sitz in der Schweiz,
-die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von
-der Steuerpflicht befreit sind, soweit sie gesamthaft Fr. 200.– übersteigen,
-bis zu zehn Prozent des Reineinkommens, mindestens aber Fr. 8 000.–. Im
-gleichen Umfang abzugsfähig sind entsprechende freiwillige Leistungen
-an Bund, Kantone, Gemeinden und deren Anstalten.
 § 63a 1)
 Zum geschäftsmässig begründeten Aufwand gehören, in Abweichung zu
 § 77 Absatz 1 Ziffer 4 des Gesetzes 2), auch die freiwilligen Leistungen
@@ -1455,12 +1460,18 @@ des Gesetzes 2) sinngemäss.
 2
 Der Sozialabzug nach § 36 Absatz 2 Ziffer 5 des Gesetzes findet keine
 Anwendung mehr.
-§ 64
+§ 63c 4)
 1
-Das Gesetz und diese Verordnung treten am 1. Januar 1993 in Kraft.
+Das Einkommen und Vermögen von Personen, die in rechtlich und
+tatsächlich ungetrennter eingetragener Partnerschaft leben, wird
+zusammengerechnet. Die Stellung eingetragener Partnerinnen oder
+Partner entspricht derjenigen von Ehegatten. Dies gilt auch bezüglich der
+Unterhaltsbeiträge während des Bestehens der eingetragenen Partnerschaft sowie der Unterhaltsbeiträge und der vermögensrechtlichen
+Auseinandersetzung bei Getrenntleben und Auflösung der eingetragenen
+Partnerschaft.
 2
-Die §§ 109 bis 113 des Gesetzes und die §§ 22 und 23 4) dieser
-Verordnung treten am 1. Januar 1995 in Kraft.
+Für Personen, die in rechtlich und tatsächlich ungetrennter eingetragener
+Partnerschaft leben, gilt § 37 Absatz 2 des Gesetzes 2) sinngemäss.
 
 1) Fassung
 
@@ -1470,21 +1481,37 @@ Gemeinden (SR 642.14), in Kraft gesetzt auf den 1. Januar 2006.
 2) 640.1
 3) Aufgehoben durch RRV vom 7. Dezember 2004, in Kraft gesetzt auf den 1. Januar 2005. § wieder eingefügt durch RRV vom 29. November 2005, in Kraft
 gesetzt auf den 1. Januar 2005.
-4) Fassung vom 10. November 1992.
+4) Fassung gemäss RRV vom 5. Dezember 2006, in Kraft gesetzt auf den 1. Januar
+2007.
 
 26
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - RRV
 
 640.11
 
+Die überlebenden eingetragenen Partnerinnen oder Partner haften mit
+ihrem Erbteil und dem Betrag, den sie aufgrund einer vermögensrechtlichen Regelung im Sinne von Artikel 25 Absatz 1 des Partnerschaftsgesetzes 1) erhalten haben.
+3
+
+§ 64
+1
+Das Gesetz und diese Verordnung treten am 1. Januar 1993 in Kraft.
+2
+Die §§ 109 bis 113 des Gesetzes und die §§ 22 und 23 2) dieser
+Verordnung treten am 1. Januar 1995 in Kraft.
+3
 Soweit sie die Kinderunterhaltsbeiträge betreffen, treten die §§ 25 Ziffer
 5, 34 Absatz 1 Ziffer 5 und 36 Absatz 7 des Gesetzes am 1. Januar 1997 in
 Kraft.
-3
 
-1/2006
+Inkrafttreten
+
+1) SR 211.231
+2) Fassung vom 10. November 1992.
+
+1/2007
 
 27
