@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.311"
 title: "Verordnung über Skonto, Vergütungs- und Verzugszinsen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/2950/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/2951/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/937"
 format: "pdf"
 ---
@@ -75,6 +75,10 @@ Verzugszins
 
 Vergütungszins
 
+pro Jahr
+
+pro Jahr
+
 Einkommensund Vermögenssteuern
 
 Gewinn- und
@@ -87,74 +91,78 @@ bei einer
 Vorauszahlung
 von 360 Tagen
 
-pro Jahr
-
-pro Jahr
-
 2001
 
 1,5 %
 
-3%
+3 %
 
-5%
+5 %
 
-3%
+3 %
 
 2002
 
-1%
+1 %
 
-2%
+2 %
 
-5%
+5 %
 
-3%
+3 %
 
 2003
 
-1%
+1 %
 
-2%
+2 %
 
-4%
+4 %
 
-2%
+2 %
 
 2004
 
-0.75 %
+0,75 %
 
-1.5 %
+1,5 %
 
-3.5 %
+3,5 %
 
-1.5 %
+1,5 %
 
 2005
 
-0.75 %
+0,75 %
 
-1.5 %
+1,5 %
 
-5.5 %
+5,5 %
 
-1.5 %
+1,5 %
 
 2006
 
-0.75 %
+0,75 %
 
-1.5 %
+1,5 %
 
-5.5 %
+5,5 %
 
-1.5 %
+1,5 %
 
-1) Fassung gemäss Verordnung vom 23. November
+2007
 
-2005, in Kraft seit 1. Januar
+0,75 %
 
-2006 (AGS 2005 S. 740).
+1,5 %
+
+5,5 %
+
+1,5 %
+
+1) Fassung gemäss Verordnung vom 22. November 2006, in Kraft seit 1. Januar
+
+2007 (AGS 2006 S. 302).
 
 3
