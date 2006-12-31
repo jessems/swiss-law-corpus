@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.12"
 title: "Verordnung über die Aussen- und Strassenreklame"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/65327/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/65328/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12644"
 format: "pdf"
 ---
@@ -562,7 +562,7 @@ Widerhandlungen
 
 Unter Vorbehalt besonderer gesetzlicher Bestimmungen werden Widerhandlungen gegen Vorschriften dieser
 Verordnung und der gestützt darauf erlassenen Verfügungen und Entscheide oder gegen an eine Bewilligung geknüpfte
-Bedingungen und Auflagen mit Haft oder Busse bestraft.
+Bedingungen und Auflagen mit Busse 12 bestraft.
 § 50
 
 Ersatzvornahme
@@ -640,3 +640,7 @@ NG 322.2
 11
 
 Fassung gemäss Landratsbeschluss vom 21. September 2005, A 2005, 1440, 1855; in Kraft seit 1. Januar 2006
+
+12
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
