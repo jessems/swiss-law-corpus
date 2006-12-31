@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "823.1"
 title: "Gesetz zur Reinhaltung der Luft"
 lang: "fr"
-version: "2004-06-01"
-source: "https://www.lexfind.ch/tolv/104371/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/104382/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20035"
 format: "pdf"
 ---
@@ -47,8 +47,8 @@ Art. 5
 ... [Abrogé le 18. 6. 2003]
 Art. 6
 3. Feux aux fins d'exercice
-Il est permis de faire du feu en plein air aux fins d'exercice et de démonstration, à condition d'employer des
-combustibles au sens de l'annexe 5 OPair [RS 814.318.142.1]; il est interdit d'employer de l'huile de
+Il est permis de faire du feu en plein air aux fins d'exercice et de démonstration, à condition d'employer
+des combustibles au sens de l'annexe 5 OPair [RS 814.318.142.1]; il est interdit d'employer de l'huile de
 chauffage «moyenne» ou «lourde».
 III. Exécution
 Art. 7
@@ -221,6 +221,7 @@ Art. 20
 Versements
 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] est chargé de
 [Teneur du 29. 10. 1997] tous les versements.
+
 V. Voies de droit et dispositions pénales
 Art. 21
 Recours
@@ -240,7 +241,7 @@ Art. 22
 Peines
 1 Celui qui contrevient intentionnellement aux articles 2 à 6 de la présente loi ou aux décisions rendues en
 
-vertu de ces dispositions est passible de l'amende ou des arrêts.
+vertu de ces dispositions est passible de l'amende [Teneur du 14. 12. 2004] .
 2 Au surplus, les dispositions pénales des articles 60 à 62 LPE [RS 814.01] sont applicables.
 
 Art. 23
@@ -291,3 +292,5 @@ ROB 97–94; en vigueur dès le 1. 1. 1998
 ROB 98–57 (art. 140); L sur les communes; en vigueur dès le 1. 1. 1999
 18.6.2003 L
 ROB 04–14 (art. 40); L sur les déchets (LD); en vigueur dès le 1. 6. 2004
+14.12.2004 L
+ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
