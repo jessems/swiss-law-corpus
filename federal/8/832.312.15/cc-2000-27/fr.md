@@ -4,8 +4,8 @@ sr: "832.312.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/27"
 title: "Ordonnance du 27 septembre 1999 sur les conditions de sécurité régissant l'utilisation des grues (Ordonnance sur les grues)"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/27/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-27-20010101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/27/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-27-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,11 @@ Ordonnance
 sur les conditions de sécurité régissant l’utilisation
 des grues
 (Ordonnance sur les grues)
-du 27 septembre 1999 (Etat le 25 janvier 2000)
+du 27 septembre 1999 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
-vu l’art. 83, al. 1, de la loi fédérale sur l’assurance-accidents (LAA)1,
+vu l’art. 83, al. 1, de la loi fédérale du 20 mars 1981 sur l’assurance-accidents
+(LAA)1,
 arrête:
 
 Chapitre 1
@@ -32,8 +33,8 @@ Objet
 
 grues.
 2 A défaut de réglementation spéciale dans la présente ordonnance, l’ordonnance du
-19 décembre 1983 sur la prévention des accidents (OPA)2 s’applique.
 
+19 décembre 1983 sur la prévention des accidents (OPA)2 s’applique.
 Art. 2
 
 Grues
@@ -45,7 +46,8 @@ que, les ponts roulants, les grues à flèche, les grues pivotantes, les grues d
 équipés d’une grue à treuil), les grues à tour pivotante (à tour fixe ou à base tournante), ainsi que les engins similaires lorsqu’ils présentent les caractéristiques suivantes:
 a.
 
-la charge nominale au crochet de la grue est de 1000 kg au moins ou le moment de la charge est de 40 000 Nm au moins;
+la charge nominale au crochet de la grue est de 1000 kg au moins ou le
+moment de la charge est de 40 000 Nm au moins;
 
 b.
 
@@ -66,16 +68,14 @@ b.
 les machines de chantier conçues pour les travaux de terrassement et équipées d’un crochet de suspension.
 
 RO 2000 166
-RS 832.20
-RS 832.30
-
 1
+RS 832.20
 2
+RS 832.30
 
 1
 
 832.312.15
-
 Art. 3
 
 Prévention des accidents professionnels
@@ -85,7 +85,9 @@ Livre de grue, livret de contrôle et déclaration de conformité
 1 Chaque grue doit être pourvue d’un livre de grue, d’un livret de contrôle et les
 
 grues qui ont été mises en circulation après le 31 décembre 1996, de la déclaration
-de conformité du fabricant selon l’art. 7 de l’ordonnance du 12 juin 1995 sur la sécurité d’installations et d’appareils techniques3. Ces documents doivent être conservés de façon à pouvoir être consultés sur demande par l’organe d’exécution compétent au sens des art. 47 à 51 OPA4 (organe d’exécution).
+de conformité du fabricant selon l’art. 7 de l’ordonnance du 12 juin 1995 sur la sécurité d’installations et d’appareils techniques3. Ces documents doivent être conservés
+de façon à pouvoir être consultés sur demande par l’organe d’exécution compétent
+au sens des art. 47 à 51 OPA4 (organe d’exécution).
 2 Le livre de grue doit au moins contenir les données suivantes:
 
 a.
@@ -110,8 +112,8 @@ les données techniques de base, en particulier les dimensions, le poids, la
 capacité de charge et l’état possible d’équipement.
 
 3 Doivent être portés dans le livret de contrôle, dans l’ordre chronologique, avec la
-date, le nom et la signature:
 
+date, le nom et la signature:
 a.
 
 le résultat des contrôles requis à l’art. 15;
@@ -144,8 +146,12 @@ Principes
 
 transportées, installées, entretenues et démontées de façon à ne mettre personne en
 danger. Les indications du fabricant doivent être observées.
-2 Le montage et le démontage de grues ainsi que les travaux de maintenance ne peuvent être exécutés que par des personnes formées à cet effet.
-3 Avant d’utiliser des grues à proximité de conduites électriques dénudées ou
+2 Le montage et le démontage de grues ainsi que les travaux de maintenance ne peu-
+
+vent être exécutés que par des personnes formées à cet effet.
+3 Avant
+
+d’utiliser des grues à proximité de conduites électriques dénudées ou
 d’installations ferroviaires, les mesures complémentaires adéquates doivent être convenues avec le propriétaire des conduites électriques ou avec les sociétés de chemins
 de fer. Si les personnes concernées ne parviennent pas à se mettre d’accord, il convient d’en informer l’organe d’exécution.
 
@@ -161,12 +167,14 @@ Ordonnance sur les grues
 
 832.312.15
 
-4 Lorsque des obstacles limitent le domaine d’action des grues, des mesures de protection doivent être prises pour éviter les collisions.
+4 Lorsque des obstacles limitent le domaine d’action des grues, des mesures de pro-
+
+tection doivent être prises pour éviter les collisions.
 5 Le transport de personnes au moyen de grues qui ne sont pas expressément prévues
+
 à cet effet par le fabricant est interdit. Lorsque des circonstances spéciales rendent
 un tel transport nécessaire, une autorisation préalable au sens de l’art. 69 OPA5 doit
 être demandée à la Caisse nationale suisse d’assurance en cas d’accidents (CNA).
-
 Art. 5
 
 Exigences applicables au personnel conduisant les grues
@@ -201,8 +209,8 @@ Travaux de levage
 2 Les systèmes de préhension des charges et les moyens de suspension doivent être
 adaptés à chaque transport et être en parfait état de service.
 3 Les personnes qui élinguent des charges doivent être instruites sur la manière de
-procéder.
 
+procéder.
 Art. 7
 
 Grue d’une autre entreprise
@@ -210,6 +218,16 @@ Grue d’une autre entreprise
 L’entreprise qui se voit mettre une grue à disposition par une autre entreprise répond
 du respect des prescriptions de la présente ordonnance, à moins que les entreprises
 concernées n’en conviennent autrement par écrit.
+
+5
+
+RS 832.30
+
+3
+
+832.312.15
+
+Prévention des accidents professionnels
 
 Chapitre 3
 Section 1
@@ -222,28 +240,21 @@ Art. 8
 Catégories
 
 Le permis de grutier est délivré pour les catégories suivantes:
-catégorie A:
-5
+a.
 
-pour les camions-grue;
+catégorie A: pour les camions-grue;
 
-RS 832.30
+b.
 
-3
+catégorie B: pour les grues à tour pivotante.
 
-832.312.15
-
-catégorie B:
 Art. 9
 
-Prévention des accidents professionnels
-
-pour les grues à tour pivotante.
 Octroi du permis d’élève grutier
 
-1 Les personnes qui veulent obtenir le permis de grutier de la catégorie A ou B re-
+1 Les personnes qui veulent obtenir le permis de grutier de la catégorie A ou B
 
-çoivent, sur requête, un permis d’élève grutier de la catégorie correspondante valable au maximum douze mois. La validité de ce permis peut, sur demande motivée,
+reçoivent, sur requête, un permis d’élève grutier de la catégorie correspondante valable au maximum douze mois. La validité de ce permis peut, sur demande motivée,
 être prolongée de douze mois.
 2 Le permis d’élève grutier est délivré à quiconque:
 
@@ -289,6 +300,10 @@ Compétence pour l’octroi et le retrait du permis
 1 Les permis de grutier et d’élève grutier sont délivrés par la CNA.
 2 La CNA retire le permis lorsque:
 
+6
+
+4
+
 a.
 
 les conditions requises pour l’octroi du permis ne sont plus remplies;
@@ -298,6 +313,10 @@ b.
 le titulaire du permis contrevient intentionnellement ou par négligence aux
 prescriptions sur la prévention des accidents.
 
+RS 832.30
+
+Ordonnance sur les grues
+
 Section 2
 
 Formation de grutier
@@ -306,20 +325,12 @@ Art. 12
 
 Généralités
 
+832.312.15
+
 La formation requise pour l’obtention du permis de grutier comprend un cours de
 base correspondant à chaque type de grue, une expérience pratique de 600 heures au
 moins sur un camion-grue ou sur une grue à tour pivotante et un examen.
-6
-
-4
-
-RS 832.30
-
-Ordonnance sur les grues
-
 Art. 13
-
-832.312.15
 
 Cours de base et examens
 
@@ -349,14 +360,19 @@ pour les candidats au permis de la catégorie A: le montage et l’utilisation d
 camions-grue.
 
 2 Le candidat ne peut se présenter à l’examen de grutier que s’il est prouvé qu’il a
+
 acquis la formation pratique requise. Les personnes ayant terminé une formation de
 cadres peuvent être admises à l’examen même si elles ne sont pas en mesure de
 prouver qu’elles possèdent l’expérience pratique requise.
-3 Le titulaire du permis de grutier de l’une des catégories peut se présenter à
+3 Le
+
+titulaire du permis de grutier de l’une des catégories peut se présenter à
 l’examen de l’autre catégorie sans avoir à suivre un nouveau cours de base ni à
 prouver une expérience pratique supplémentaire.
-4 La commission de coordination prévue à l’art. 85, al. 2, LAA (commission de coordination) édicte des directives applicables aux cours de base et aux examens.
 
+4 La commission de coordination prévue à l’art. 85, al. 2, LAA (commission de
+
+coordination) édicte des directives applicables aux cours de base et aux examens.
 Art. 14
 
 Reconnaissance des organisations et des institutions
@@ -373,34 +389,42 @@ les qualifications professionnelles du personnel enseignant;
 
 b.
 
-pour les examens: les documents décrivant les différentes branches, le règlement et les qualifications des experts.
+pour les examens: les documents décrivant les différentes branches, le
+règlement et les qualifications des experts.
 
 3 La CNA reconnaît les organisations et les institutions si les exigences visées à
+
 l’art. 13, al. 1, sont satisfaites et si le personnel enseignant est suffisamment qualifié.
 Elle examine périodiquement si les organisations et les institutions remplissent les
 conditions de la reconnaissance.
-4 La CNA tient une liste des organisations et des institutions reconnues; cette liste
-est publique.
 
 5
 
 832.312.15
 
+Prévention des accidents professionnels
+
+4 La CNA tient une liste des organisations et des institutions reconnues; cette liste
+
+est publique.
+
 Chapitre 4
 Section 1
-
-Prévention des accidents professionnels
 
 Contrôle
 Contrôles des grues
 
 Art. 15
 1 L’employeur doit faire contrôler régulièrement, selon les règles reconnues de la
+
 technique, si les grues qu’il utilise sont en parfait état de service ou s’assurer que ces
 contrôles ont été exécutés.
 2 Les contrôles doivent être exécutés par des personnes formées à cet effet.
-3 Pour le contrôle des camions-grue et des grues à tour pivotante, il doit être fait appel à un expert en grues au sens de l’art. 16, al. 1.
+3 Pour le contrôle des camions-grue et des grues à tour pivotante, il doit être fait
+
+appel à un expert en grues au sens de l’art. 16, al. 1.
 4 La commission de coordination édicte des directives sur la fréquence, l’ampleur et
+
 la procédure des contrôles.
 
 Section 2
@@ -445,25 +469,27 @@ particulier dans l’exercice de ses tâches.
 
 4 La CNA tient une liste des experts en grues; cette liste est publique.
 
+6
+
+Ordonnance sur les grues
+
 Art. 17
-1 L’employeur
+
+832.312.15
 
 Statut vis-à-vis de l’entreprise
+
+1 L’employeur
 
 doit assurer aux experts en grues les conditions nécessaires à
 l’accomplissement de leurs tâches. Ceux-ci doivent renseigner l’employeur sur leur
 activité.
 
-6
+2 Les
 
-Ordonnance sur les grues
-
-832.312.15
-
-2 Les experts en grues doivent bénéficier de l’indépendance nécessaire pour
+experts en grues doivent bénéficier de l’indépendance nécessaire pour
 s’acquitter de leur tâches. L’accomplissement de leur tâche ne doit entraîner pour
 eux aucun préjudice.
-
 Art. 18
 
 Statut vis-à-vis de la CNA
@@ -473,14 +499,16 @@ Statut vis-à-vis de la CNA
 de contrôle et tenir leurs documents à disposition. La CNA en informe l’employeur.
 2 La CNA conseille et soutient les experts en grues.
 3 En cas de danger grave et imminent pour la vie et la santé des travailleurs et si
+
 l’employeur refuse de prendre les mesures qui s’imposent, les experts en grues doivent immédiatement en aviser la CNA.
 
 Chapitre 5
 
 Voies de droit
 
-Art. 19
-Il peut être formé recours conformément à la loi fédérale sur la procédure administrative7 et à l’organisation judiciaire8 contre les décisions de la CNA prises en application des art. 11, 14 et 16.
+Art. 197
+Les décisions de la CNA prises en application des art. 11, 14 et 16 sont sujettes à
+recours conformément aux dispositions générales de la procédure fédérale.
 
 Chapitre 6
 
@@ -497,12 +525,23 @@ sans avoir suivi au préalable le cours de base décrit à l’art. 13, al. 1. S
 délivré un permis d’élève grutier valable jusqu’au 31 décembre 2004. On ne peut se
 présenter à l’examen de grutier qu’après avoir suivi le cours de base de la catégorie
 correspondante.
-2 Toute personne ayant obtenu, avant le 1er juillet 2000, un permis de grutier re-
+2 Toute personne ayant obtenu, avant le 1er juillet 2000, un permis de grutier reconnu
 
-connu par des autorités cantonales ou communales ou un permis équivalent, reçoit
-gratuitement de la CNA, sur demande, le permis de grutier de la catégorie A ou B.
+par des autorités cantonales ou communales ou un permis équivalent, reçoit gratuitement de la CNA, sur demande, le permis de grutier de la catégorie A ou B.
 L’art. 10, let. b, est réservé.
+
+7
+
+Nouvelle teneur selon le ch. II 98 de l'O du 8 nov. 2006 portant adaptation d'ordonnances
+du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
+
+7
+
+832.312.15
 Art. 21
+
+Prévention des accidents professionnels
 
 Dispositions transitoires concernant les experts en grues
 
@@ -510,40 +549,28 @@ Dispositions transitoires concernant les experts en grues
 
 une expérience professionnelle de 25 ans au moins dans les domaines du montage,
 du démontage et de la maintenance de camions-grue ou de grues à tour pivotante
-7
-8
-
-RS 172.021
-RS 173.110
-
-7
-
-832.312.15
-
-Prévention des accidents professionnels
-
 ainsi qu’une expérience en électrotechnique et en technique de commande usuelle
 dans la fabrication de grues, est reconnue, sur demande, comme expert en grues par
 la CNA.
 2 Toute personne ayant acquis, avant l’entrée en vigueur de la présente ordonnance,
+
 une expérience professionnelle de dix ans au moins dans les domaines du montage,
 du démontage et de la maintenance de camions-grue ou de grues à tour pivotante
 ainsi qu’une expérience en électrotechnique et en technique de commande usuelle
 dans la fabrication de grues, est reconnue, sur demande, sans devoir effectuer une
 formation complémentaire, comme expert en grues par la CNA jusqu’au 30 juin
 2003.
-
 Art. 22
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 22 juin 1951 concernant les mesures destinées à prévenir des accidents dans l’emploi de grues et d’engins de levage9 est abrogée.
+L’ordonnance du 22 juin 1951 concernant les mesures destinées à prévenir des accidents dans l’emploi de grues et d’engins de levage8 est abrogée.
 Art. 23
 
 Modification du droit en vigueur
 
 L’ordonnance du 13 septembre 1963 concernant la prévention des accidents dans les
-travaux de fouilles et de puits ainsi que dans les travaux similaires10 est modifiée
+travaux de fouilles et de puits ainsi que dans les travaux similaires9 est modifiée
 comme suit:
 Art. 3, al. 1
 Abrogé
@@ -551,13 +578,13 @@ Art. 24
 
 Entrée en vigueur
 
-1 La présente ordonnance entre en vigueur le 1 er janvier 2000, sous réserve de l’al. 2.
-2 L’art. 5, al. 2, entre en vigueur le 1 er janvier 2001.
+1 La présente ordonnance entre en vigueur le 1er janvier 2000, sous réserve de l’al. 2.
+2 L’art. 5, al. 2, entre en vigueur le 1er janvier 2001.
 
+8
 9
-10
 
 8
 
 [RO 1951 623 1160]
-RS 832.311.11
+[RO 1963 787, 2000 166 art. 23, 2002 3923. RO 2005 4289 art. 85 let. b]

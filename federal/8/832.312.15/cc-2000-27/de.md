@@ -4,8 +4,8 @@ sr: "832.312.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/27"
 title: "Verordnung vom 27. September 1999 über die sichere Verwendung von Kranen (Kranverordnung)"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/27/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-27-20010101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/27/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-27-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,11 @@ Verordnung
 832.312.15
 
 (Kranverordnung)
-vom 27. September 1999 (Stand am 25. Januar 2000)
+vom 27. September 1999 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 83 Absatz 1 des Unfallversicherungsgesetzes (UVG)1,
+gestützt auf Artikel 83 Absatz 1 des Unfallversicherungsgesetzes vom 20. März
+19811 (UVG),
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -37,9 +38,9 @@ Art. 2
 
 Krane
 
-1 Als Krane im Sinne dieser Verordnung gelten Portalkrane, Brückenkrane, Ausle-
+1 Als Krane im Sinne dieser Verordnung gelten Portalkrane, Brückenkrane, Aus-
 
-gerkrane, Drehkrane, Lastwagenkrane (Ladekrane), Fahrzeugkrane (Autokrane,
+legerkrane, Drehkrane, Lastwagenkrane (Ladekrane), Fahrzeugkrane (Autokrane,
 Mobilkrane), Turmdrehkrane (Oben- und Untendreher) sowie ähnliche Maschinen,
 wenn sie folgende Merkmale aufweisen:
 a.
@@ -67,29 +68,25 @@ Baumaschinen, deren Ausrüstungen für Erdbewegungsarbeiten konzipiert
 sind und die mit einem Lasthaken ausgerüstet sind.
 
 AS 2000 166
-SR 832.20
-SR 832.30
-
 1
+SR 832.20
 2
+SR 832.30
 
 1
 
 832.312.15
-
 Art. 3
 
 Kranken- und Unfallversicherung
 
 Kranbuch, Kranjournal und Konformitätserklärung
 
-1 Zu jedem Kran gehören ein Kranbuch, ein Kranjournal und für Krane, welche
+1 Zu jedem Kran gehören ein Kranbuch, ein Kranjournal und für Krane, welche nach
 
-nach dem 31. Dezember 1996 in Verkehr gebracht worden sind, die Konformitätserklärung des Herstellers nach Artikel 7 der Verordnung vom 12. Juni 19953 über
-die Sicherheit von technischen Einrichtungen und Geräten. Diese Unterlagen sind
-so aufzubewahren, dass sie vom zuständigen Durchführungsorgan nach den
-Artikeln 47–51 VUV 4 (Durchführungsorgan) auf Verlangen eingesehen werden
-können.
+dem 31. Dezember 1996 in Verkehr gebracht worden sind, die Konformitätserklärung des Herstellers nach Artikel 7 der Verordnung vom 12. Juni 19953 über die
+Sicherheit von technischen Einrichtungen und Geräten. Diese Unterlagen sind so
+aufzubewahren, dass sie vom zuständigen Durchführungsorgan nach den Artikeln 47–51 VUV4 (Durchführungsorgan) auf Verlangen eingesehen werden können.
 2 Das Kranbuch muss mindestens die folgenden Angaben enthalten:
 
 a.
@@ -143,7 +140,8 @@ Grundsätze
 
 1 Krane dürfen nur in sicherem Zustand betrieben werden. Sie sind so zu transportie-
 
-ren, aufzustellen, instandzuhalten und zu demontieren, dass Personen nicht gefährdet werden. Die Angaben des Herstellers sind zu beachten.
+ren, aufzustellen, instandzuhalten und zu demontieren, dass Personen nicht gefährdet
+werden. Die Angaben des Herstellers sind zu beachten.
 2 Die Montage und Demontage von Kranen sowie Instandhaltungsarbeiten an Kra-
 
 nen dürfen nur von Personen ausgeführt werden, die dafür ausgebildet sind.
@@ -210,8 +208,19 @@ Art. 7
 
 Kran eines Drittunternehmers
 
-Wer sich den Kran von einem Drittunternehmen zur Verfügung stellen lässt, ist dafür verantwortlich, dass die Bestimmungen dieser Verordnung eingehalten werden,
-sofern die betreffenden Unternehmen nicht schriftlich etwas Abweichendes vereinbaren.
+Wer sich den Kran von einem Drittunternehmen zur Verfügung stellen lässt, ist
+dafür verantwortlich, dass die Bestimmungen dieser Verordnung eingehalten werden, sofern die betreffenden Unternehmen nicht schriftlich etwas Abweichendes
+vereinbaren.
+
+5
+
+SR 832.30
+
+3
+
+832.312.15
+
+Kranken- und Unfallversicherung
 
 3. Kapitel: Kranführerausweise und Kranführerausbildung
 1. Abschnitt: Kranführerausweise
@@ -221,18 +230,10 @@ Kategorien
 
 Kranführerausweise werden für folgende Kategorien erteilt:
 a.
-5
 
 Kategorie A: für Fahrzeugkrane;
-SR 832.30
-
-3
-
-832.312.15
 
 b.
-
-Kranken- und Unfallversicherung
 
 Kategorie B: für Turmdrehkrane.
 
@@ -254,7 +255,7 @@ b.
 auf Grund der körperlichen und geistigen Verfassung die Voraussetzungen
 für eine sichere Bedienung des Kranes mitbringt und sich am Arbeitsplatz
 verständigen kann; für Jugendliche unter 19 Jahren und für Lehrlinge unter
-20 Jahren wird eine Eignungsuntersuchung im Sinne von Artikel 72 VUV 6
+20 Jahren wird eine Eignungsuntersuchung im Sinne von Artikel 72 VUV6
 verlangt;
 
 c.
@@ -295,7 +296,8 @@ die Voraussetzungen zur Erteilung nicht mehr bestehen;
 
 b.
 
-die Inhaberin oder der Inhaber des Ausweises die Vorschriften über die Unfallverhütung vorsätzlich oder fahrlässig verletzt.
+die Inhaberin oder der Inhaber des Ausweises die Vorschriften über die
+Unfallverhütung vorsätzlich oder fahrlässig verletzt.
 
 SR 832.30
 
@@ -342,11 +344,14 @@ Betreiben von Fahrzeugkranen.
 2 Die Kranführerprüfung kann erst abgelegt werden, wenn die erforderliche Fahr-
 
 praxis nachgewiesen ist. Personen, die eine Vorgesetztenausbildung abgeschlossen
-haben, können zur Prüfung zugelassen werden, auch wenn sie nicht die gesamte erforderliche Fahrpraxis nachweisen können.
+haben, können zur Prüfung zugelassen werden, auch wenn sie nicht die gesamte
+erforderliche Fahrpraxis nachweisen können.
 3 Wer
 
 einen Kranführerausweis einer Kategorie besitzt, kann ohne neuerlichen
-Grundkurs und ohne zusätzliche Fahrpraxis zur Prüfung der anderen Kategorie antreten.
+Grundkurs und ohne zusätzliche Fahrpraxis zur Prüfung der anderen Kategorie
+antreten.
+
 4 Die
 
 Koordinationskommission nach Artikel 85 Absatz 2 UVG (Koordinationskommission) erlässt Richtlinien zu den Grundkursen und Prüfungen.
@@ -370,7 +375,6 @@ für Prüfungen: Unterlagen, aus denen der Prüfungsstoff, das Prüfungsreglemen
 3 Die SUVA anerkennt die Organisationen und Institutionen, wenn die Anforderun-
 
 gen nach Artikel 13 Absatz 1 erfüllt sind und das Lehrpersonal ausreichend qualifiziert ist. Sie überprüft in regelmässigen Abständen, ob eine Organisation oder Institution die Voraussetzungen für die Anerkennung weiterhin erfüllt.
-
 5
 
 832.312.15
@@ -384,9 +388,10 @@ tionen.
 4. Kapitel: Kontrolle
 1. Abschnitt: Krankontrollen
 Art. 15
-1 Die Arbeitgeberin oder der Arbeitgeber muss die Krane regelmässig nach den an-
+1 Die Arbeitgeberin oder der Arbeitgeber muss die Krane regelmässig nach den
 
-erkannten Regeln der Technik auf ihren betriebssicheren Zustand kontrollieren lassen oder sich vergewissern, dass diese Kontrollen durchgeführt wurden.
+anerkannten Regeln der Technik auf ihren betriebssicheren Zustand kontrollieren
+lassen oder sich vergewissern, dass diese Kontrollen durchgeführt wurden.
 2 Die Kontrollen müssen von Personen durchgeführt werden, die dafür ausgebildet
 
 sind.
@@ -394,7 +399,6 @@ sind.
 
 eine Kranexpertin oder ein Kranexperte im Sinne von Artikel 16 Absatz 1 beigezogen werden.
 4 Die Koordinationskommission erlässt Richtlinien über die Intervalle, den Umfang
-
 und das Verfahren der Kontrollen.
 
 2. Abschnitt: Kranexpertinnen und -experten
@@ -467,16 +471,13 @@ Stellung gegenüber der SUVA
 Kontrolltätigkeit Auskunft erteilen und ihre Unterlagen zur Einsicht vorlegen. Die
 SUVA informiert die Arbeitgeberin oder den Arbeitgeber darüber.
 2 Die SUVA berät und unterstützt die Kranexpertinnen und -experten.
-3 Die Kranexpertinnen und -experten müssen die SUVA unverzüglich benachrich-
-
-tigen, wenn eine unmittelbare und schwere Gefahr für das Leben und die Gesundheit
+3 Die Kranexpertinnen und -experten müssen die SUVA unverzüglich benachrichtigen, wenn eine unmittelbare und schwere Gefahr für das Leben und die Gesundheit
 der Arbeitnehmerinnen und Arbeitnehmer besteht und wenn die Arbeitgeberin oder
 der Arbeitgeber sich weigert, die notwendigen Massnahmen zu ergreifen.
 
 5. Kapitel: Rechtsschutz
-Art. 19
-Gegen Verfügungen der SUVA nach den Artikeln 11, 14 und 16 kann Beschwerde
-nach dem Verwaltungsverfahrensgesetz7 und dem Bundesrechtspflegegesetz8 erhoben werden.
+Art. 197
+Verfügungen der SUVA nach den Artikeln 11, 14 und 16 unterliegen der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
 6. Kapitel: Schlussbestimmungen
 Art. 20
@@ -496,45 +497,42 @@ kannten Kranführerausweis oder einen gleichwertigen Ausweis erlangt hat, erhäl
 auf Gesuch hin von der SUVA kostenlos einen Kranführerausweis der Kategorie A
 oder B. Artikel 10 Buchstabe b bleibt vorbehalten.
 7
-8
 
-SR 172.021
-SR 173.110
+Fassung gemäss Ziff. II 98 der V vom 8. Nov. 2006 über die Anpassung von
+Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege,
+in Kraft seit 1. Jan. 2007 (AS 2006 4705).
 
 7
 
 832.312.15
-
 Art. 21
 
 Kranken- und Unfallversicherung
 
 Übergangsbestimmungen für Kranexpertinnen und -experten
 
-1 Wer vor Inkrafttreten dieser Verordnung eine Berufserfahrung von
+1 Wer vor Inkrafttreten dieser Verordnung eine Berufserfahrung von mindestens
 
-mindestens
 25 Jahren im Bereich des Aufstellens, der Demontage und der Instandhaltung von
 Fahrzeugkranen oder Turmdrehkranen sowie Erfahrung in Elektrotechnik und in der
 im Kranbau üblichen Steuerungstechnik erworben hat, wird auf Gesuch hin von der
 SUVA als Kranexpertin oder -experte anerkannt.
+2 Wer vor Inkrafttreten dieser Verordnung eine Berufserfahrung von mindestens
 
-2 Wer vor Inkrafttreten dieser Verordnung eine Berufserfahrung von
-
-mindestens
 zehn Jahren im Bereich des Aufstellens, der Demontage und der Instandhaltung von
-Fahrzeugkranen oder Turmdrehkranen, eine technische Berufsausbildung sowie Erfahrung in Elektrotechnik und in der im Kranbau üblichen Steuerungstechnik erworben hat, wird auf Gesuch hin bis zum 30. Juni 2003 ohne zusätzliche Ausbildung
-weiterhin als Kranexpertin oder -experte von der SUVA anerkannt.
+Fahrzeugkranen oder Turmdrehkranen, eine technische Berufsausbildung sowie
+Erfahrung in Elektrotechnik und in der im Kranbau üblichen Steuerungstechnik
+erworben hat, wird auf Gesuch hin bis zum 30. Juni 2003 ohne zusätzliche Ausbildung weiterhin als Kranexpertin oder -experte von der SUVA anerkannt.
 Art. 22
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 22. Juni 19519 über die Verhütung von Unfällen bei der Verwendung von Kranen und Hebezeugen wird aufgehoben.
+Die Verordnung vom 22. Juni 19518 über die Verhütung von Unfällen bei der Verwendung von Kranen und Hebezeugen wird aufgehoben.
 Art. 23
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 13. September 196310 über die Unfallverhütung beim Grabenund Schachtbau sowie bei ähnlichen Arbeiten wird wie folgt geändert:
+Die Verordnung vom 13. September 19639 über die Unfallverhütung beim Grabenund Schachtbau sowie bei ähnlichen Arbeiten wird wie folgt geändert:
 Art. 3 Abs. 1
 Aufgehoben
 Art. 24
@@ -544,10 +542,10 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2000 in Kraft.
 2 Artikel 5 Absatz 2 tritt am 1. Januar 2001 in Kraft.
 
+8
 9
-10
 
 8
 
 [AS 1951 625 1156]
-SR 832.311.11
+[AS 1963 791, 2000 166 Art. 23, 2002 3923. AS 2005 4289 Art. 85 Bst. b]
