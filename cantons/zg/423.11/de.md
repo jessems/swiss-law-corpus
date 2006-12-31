@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "423.11"
 title: "Gesetz über Denkmalpflege, Archäologie und Kulturgüterschutz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/109878/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/109881/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20599"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ SR 520.31
 2)
 
 1
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 423.11
 3
@@ -125,7 +125,7 @@ Fassung gemäss § 4 Bst. c DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. 
 2)
 
 3
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 423.11
 gemäss dem Denkmalschutz oder verwandten Zielen widmen und seit mindestens fünf Jahren bestehen, haben bei der Wahl der Kommission ein Vorschlagsrecht. Kommissionspräsident ist von Amtes wegen der Direktor des
@@ -159,8 +159,12 @@ f) Durchführung von archäologischen Boden- und Bauuntersuchungen sowie vorsorg
 g) Antragstellung für vorsorgliche Schutzmassnahmen;
 h) Beratung von Behörden und Privatpersonen in allen Fragen des Denkmalund Kulturgüterschutzes;
 i) Durchführung von Kulturgüterschutzmassnahmen in Zusammenarbeit
-mit dem Amt für Zivilschutz;
+mit dem Amt für Zivilschutz und Militär;1)
+1)
+
 4
+
+Fassung gemäss Änderung vom 26. Sept. 2006 (GS 28, 797); in Kraft am 1. Jan. 2007.
 
 423.11
 k) Öffentlichkeitsarbeit;
@@ -195,7 +199,7 @@ Archäologische Forschungen
 1
 Archäologische Grabungen und Bauuntersuchungen bedürfen der Zustimmung der Direktion des Innern.
 5
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 423.11
 2
@@ -275,7 +279,7 @@ Vorbehalten bleibt die Zuständigkeit gemäss § 11 Abs. 3.1)
 Fassung gemäss § 4 Bst. c DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
 
 7
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 423.11
 § 26
@@ -294,8 +298,8 @@ Eigentumsbeschränkung «Denkmalschutz» anzumerken1).
 2
 Solche Anmerkungen werden von der Direktion des Innern zur Eintragung bzw. zur Löschung angemeldet.
 3
-Das Grundbuchamt teilt Handänderungen von Grundstücken mit der Anmerkung «Denkmalschutz» dem Amt für Denkmalpflege und Archäologie
-mit.
+Das Grundbuch- und Vermessungsamt2) teilt Handänderungen von
+Grundstücken mit der Anmerkung «Denkmalschutz» dem Amt für Denkmalpflege und Archäologie mit.
 § 28
 7. Kennzeichnung als Denkmal
 Das geschützte Denkmal kann im Einvernehmen mit dem Eigentümer
@@ -313,10 +317,12 @@ Erneuerung und Veränderung von Denkmälern
 Veränderungen des Bauzustandes oder der geschützten Ausstattung
 eines unter Schutz gestellten Denkmals bedürfen der Zustimmung der Direktion des Innern.
 1)
+2)
 
 8
 
 Vom Bundesrat genehmigt am 3. Aug. 1990.
+Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 779); in Kraft am 1. Jan. 2007.
 
 423.11
 2
@@ -360,7 +366,7 @@ BGS 211.1
 2)
 
 9
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 423.11
 4. Abschnitt
@@ -444,7 +450,7 @@ GS 18, 575
 2)
 
 11
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 423.11
 2
