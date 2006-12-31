@@ -1,130 +1,246 @@
 ---
 jurisdiction: "BE"
 number: "168.221.1"
-title: "Verordnung über die Fürsprecherprüfung"
+title: "Verordnung über die Anwaltsprüfung"
 lang: "de"
-version: "2003-03-01"
-source: "https://www.lexfind.ch/tolv/123205/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/123213/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22178"
 format: "pdf"
 ---
 
 168.221.1
-19. Oktober 1994
+25. Oktober 2006
 
 Verordnung
-über die Fürsprecherprüfung
+über die Anwaltsprüfung (APV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 4 des Gesetzes vom 6. Februar 1984 über die Fürsprecher [BSG 168.11] ,
+gestützt auf die Artikel 4 und 5 des Kantonalen Anwaltsgesetzes vom 28. März 2006 (KAG) [BSG 168.11],
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
 beschliesst:
-I. Allgemeine Bestimmungen
+1. Zulassung zur Anwaltsprüfung
 Art. 1
-Patentvoraussetzung
-1 Wer das bernische Fürsprecherpatent erlangen will, hat eine staatliche Prüfung zu bestehen.
-2 Über die Zulassung zur Fürsprecherprüfung entscheidet die Präsidentin oder der Präsident der
+1 Zur Anwaltsprüfung wird zugelassen, wer
 
-Prüfungskommission.
-Art. 2
-Prüfungskommission
-1 Das Obergericht bestellt für eine Dauer von jeweils vier Jahren eine Prüfungskommission, die in der
-
-Regel von einem Mitglied des Obergerichts präsidiert wird. Der Kommission gehören für jedes
-Prüfungsfach eine ausreichende Anzahl von Expertinnen oder Experten an. Das Obergericht kann für
-Einzelfälle auch ausserordentliche Kommissionsmitglieder ernennen.
-2 Als Mitglieder der Prüfungskommission können Hochschuldozentinnen und -dozenten,
-
-Gerichtspersonen, bernische Fürsprecherinnen und Fürsprecher sowie bernische Notarinnen und Notare
-ernannt werden. Der bernische Anwaltsverband und die rechtswissenschaftliche Abteilung der Rechtsund Wirtschaftswissenschaftlichen Fakultät der Universität Bern sind anzuhören.
-3 Die Obergerichtsschreiberin oder der Obergerichtsschreiber besorgt das Sekretariat.
-
-II. Zulassung zur Prüfung
-Art. 3 [Fassung vom 25. 4. 2001]
-Voraussetzungen
-Zur Fürsprecherprüfung wird zugelassen, wer
 a
+
+die Voraussetzungen von Artikel 2 KAG [BSG 168.11] erfüllt,
+
 b
+
+Lehrveranstaltungen über Rechtsmedizin, gerichtliche Psychiatrie, Kriminologie und Anwaltsrecht
+an einer Universität sowie einen Buchhaltungskurs besucht hat.
+
+2 Der Anmeldung sind beizulegen
+
+a
+
+das Hochschuldiplom,
+
+b
+
+die allfällige Bewilligung nach Artikel 4 Absatz 3,
+
 c
+
+die Praktikumsbestätigung nach Artikel 6 Absatz 3,
 
 d
 
-das juristische Lizentiat einer schweizerischen Hochschule erworben hat:
-die praktische Ausbildung gemäss den nachfolgenden Bestimmungen absolviert hat;
-sich durch Immatrikulationsnachweis über den Besuch von Lehrveranstaltungen über
-Rechtsmedizin, gerichtliche Psychiatrie, Kriminologie und Anwaltsrecht an einer Hochschule
-sowie über den Besuch eines Buchhaltungskurses ausweist; [Fassung vom 29. 1. 2003]
-ein Handlungsfähigkeitszeugnis vorlegt und mittels eines Auszugs aus dem Strafregister
-nachweist, dass keine strafrechtliche Verurteilung vorliegt wegen Handlungen, die mit dem
-Anwaltsberuf nicht zu vereinbaren sind und deren Eintrag im Strafregister nicht gelöscht ist.
+die Bestätigung über die Immatrikulation und den Besuch der Lehrveranstaltungen und des
+Buchhaltungskurses nach Absatz 1 Buchstabe b.
 
-III. Praktische Ausbildung
+2. Anwaltsprüfungskommission
+Art. 2
+1 Der Anwaltsprüfungskommission gehören für jedes Prüfungsfach eine ausreichende Anzahl von
+
+Expertinnen und Experten als Kommissionsmitglieder an. Das Obergericht kann für Einzelfälle auch
+ausserordentliche Kommissionsmitglieder ernennen.
+2 Als Mitglieder der Anwaltsprüfungskommission können Universitätsdozentinnen und -dozenten,
+
+Gerichtspersonen sowie Personen mit bernischem Anwalts- oder Notariatspatent ernannt werden. Der
+Bernische Anwaltsverband und die Rechtswissenschaftliche Fakultät der Universität Bern sind anzuhören.
+3 Die Amtsdauer beträgt vier Jahre.
+4 Das Obergericht führt das Sekretariat.
+
+3. Praktische Ausbildung
+Art. 3
+Grundsatz
+1 Das Praktikum soll im Rahmen einer zeitlich befristeten Anstellung eine praxisbezogene Ausbildung
+
+vermitteln.
+2 Die Praktikantin oder der Praktikant muss von einer Person mit juristischem Studienabschluss betreut
+
+werden.
 Art. 4
-Zulassung
-Zur praktischen Ausbildung ist zugelassen, wer das juristische Lizentiat einer schweizerischen Hochschule
-erworben hat.
+Ort
+1 Die praktische Ausbildung hat im Kanton Bern zu erfolgen.
+2 Sie kann in einem Anwaltsbüro, bei einem kantonalen Gericht, einer kantonalen Staatsanwaltschaft,
+
+beim Rechtsdienst der Staatskanzlei, einer Direktion oder eines Amtes der Kantonsverwaltung oder bei
+
+einem Regierungsstatthalteramt absolviert werden.
+3 Auf Gesuch hin kann die Präsidentin oder der Präsident der Anwaltsprüfungskommission die praktische
+
+Ausbildung in einem ausserkantonalen Anwaltsbüro, bei einem ausserkantonalen Gericht, einer
+ausserkantonalen Staatsanwaltschaft oder einem Rechtsdienst der Bundesverwaltung oder eines anderen
+Kantons für höchstens sechs Monate bewilligen. Die Bewilligung muss vor Antritt der Ausbildung vorliegen.
 Art. 5
 Dauer
+1 Die praktische Ausbildung dauert 18 Monate.
+2 Mindestens neun Monate sind in einem Anwaltsbüro und mindestens drei Monate bei einem Gericht,
 
-1 Die praktische Ausbildung dauert 18 Monate. Mindestens neun Monate sind in einem Anwaltsbüro und
+einer Staatsanwaltschaft, beim Rechtsdienst der Staatskanzlei oder einer Direktion der Kantonsverwaltung
+oder bei einem Regierungsstatthalteramt zu absolvieren.
+3 Die praktische Ausbildung beim Rechtsdienst der Staatskanzlei oder einer Direktion der
 
-mindestens drei Monate bei einem Gericht zu bestehen.
-2 Wer das bernische Notariatspatent besitzt, hat eine verkürzte praktische Ausbildung von zwölf Monaten
-
-zu absolvieren. Davon sind neun Monate in einem Anwaltsbüro und drei Monate bei einem Gericht zu
-bestehen. Während der Praktikumsdauer darf im Rahmen der gemäss Artikel 6 Absatz 1
-vorgeschriebenen minimalen Präsenzzeit keine Notariatstätigkeit ausgeübt werden.
+Kantonsverwaltung wird nur dann an die Mindestdauer von drei Monaten angerechnet, wenn der
+Rechtsdienst mit Verwaltungsjustizaufgaben befasst ist.
 Art. 6
-Unterbrechungen
-1 Die praktische Ausbildung hat in der Regel vollzeitlich zu erfolgen. Lehrveranstaltungen über
+Präsenzzeit und Unterbrechungen
+1 Die Präsenzzeit am Praktikumsort beträgt mindestens 32 Stunden pro Woche. In besonderen Fällen
 
-Prüfungsfächer an der Universität können besucht werden. Die Präsenzzeit am Arbeitsort soll jedoch 32
-Stunden, bezogen auf eine volle Arbeitswoche, nicht unterschreiten. In besondern Fällen kann die
-Präsidentin oder der Präsident der Prüfungskommission eine abweichende Regelung bewilligen.
-2 Unterbrechungen in der praktischen Ausbildung wegen Schwangerschaft, Militärdienst, Ferien, Krankheit
+kann die Präsidentin oder der Präsident der Anwaltsprüfungskommission eine kürzere Präsenzzeit
+bewilligen und die Praktikumsdauer entsprechend verlängern.
+2 Unterbrechungen in der praktischen Ausbildung wegen Schwangerschaft, Militärdienstes, Ferien,
 
-oder aus andern Gründen werden, soweit sie insgesamt die Dauer von vier Wochen übersteigen, nicht an
-die vorgeschriebene Praktikumszeit angerechnet.
+Krankheit oder aus andern Gründen werden, soweit sie insgesamt die Dauer von acht Wochen
+übersteigen, nicht an die vorgeschriebene Praktikumsdauer angerechnet.
+3 In der Praktikumsbestätigung sind die Präsenzzeit gemäss Absatz 1 und die Dauer der
+
+Unterbrechungen gemäss Absatz 2 anzugeben.
 Art. 7
-Ort
-1 Die praktische Ausbildung kann in der Regel nur in einem Anwaltsbüro im Kanton Bern, bei einem
-
-bernischen Gericht, bei einer bernischen Staatsanwaltschaft, bei einem Regierungsstatthalteramt oder
-beim Rechtsdienst einer Direktion der bernischen Kantonsverwaltung bestanden werden.
-2 Auf Gesuch kann die Präsidentin oder der Präsident der Prüfungskommission die praktische Ausbildung
-
-in einem ausserkantonalen Anwaltsbüro, bei einem ausserkantonalen Gericht oder bei einem Rechtsdienst
-der Bundesverwaltung während höchstens sechs Monaten bewilligen. Die Bewilligung muss vor Antritt
-dieser andern Ausbildung erteilt sein.
-IV. Fürsprecherprüfung
-1. Allgemeine Bestimmungen
+Anrechenbarkeit zurückliegender Praktika
+Praktika und Praktikumsteile, die bei Prüfungsbeginn mehr als zehn Jahre zurückliegen, werden nicht
+angerechnet.
 Art. 8
-Gliederung, Durchführung
-1 Die Prüfung findet zweimal jährlich statt. Sie besteht aus einem schriftlichen und einem mündlichen Teil.
-2 Die schriftlichen Prüfungen finden unter Aufsicht statt; die Verfasserin oder der Verfasser der
+Anrechenbarkeit juristischer Berufstätigkeiten
+1 Auf Gesuch hin kann die Präsidentin oder der Präsident der Anwaltsprüfungskommission eine juristische
+
+Berufstätigkeit ganz oder teilweise an die Praktikumsdauer anrechnen.
+2 Die Berufstätigkeit muss an einem der in Artikel 4 genannten Orte ausgeübt worden sein.
+3 Berufstätigkeiten, die bei Prüfungsbeginn mehr als zehn Jahre zurückliegen, werden nicht angerechnet.
+
+Art. 9
+Notarinnen und Notare
+1 Wer das bernische Notariatspatent besitzt, hat eine verkürzte praktische Ausbildung von zwölf Monaten
+
+zu absolvieren, und zwar neun Monate in einem Anwaltsbüro und drei Monate bei einem Gericht, einer
+Staatsanwaltschaft, beim Rechtsdienst der Staatskanzlei oder einer Direktion der Kantonsverwaltung oder
+bei einem Regierungsstatthalteramt.
+2 Während der Praktikumsdauer darf im Rahmen der gemäss Artikel 6 Absatz 1 vorgeschriebenen
+
+minimalen Präsenzzeit keine Notariatstätigkeit ausgeübt werden.
+4. Anwaltsprüfung
+4.1 Allgemeines
+Art. 10
+Gegenstand
+1 Die Anwaltsprüfung besteht aus einem schriftlichen und einem mündlichen Teil sowie einem
+
+Probevortrag.
+2 Die schriftlichen Prüfungen umfassen die Abfassung je eines Urteils oder einer Prozessschrift aus den
+
+folgenden Rechtsgebieten:
+a
+
+Staats-, Verwaltungs- oder Steuerrecht,
+
+b
+
+Strafrecht,
+
+c
+
+Zivilrecht oder Schuldbetreibungs- und Konkursrecht mit Einschluss des internationalen Privatund Verfahrensrechts.
+
+3 Die mündlichen Prüfungen haben folgende Fächer zum Gegenstand:
+
+a
+
+bernisches Staats- und Verwaltungsrecht mit Einschluss der Verwaltungsrechtspflege,
+
+b
+
+Strafprozessrecht,
+
+c
+
+Zivilprozessrecht, Schuldbetreibungs- und Konkursrecht,
+
+d
+
+Steuerrecht.
+
+4 Der Probevortrag hat einen praktischen Fall aus dem Gebiet des Zivil- oder Strafrechts zum
+
+Gegenstand. Die Akten werden den Kandidatinnen und Kandidaten erst am Tag des Probevortrags
+abgegeben.
+Art. 11
+Anrechnung der Notariatsprüfung
+1 Wer das bernische Notariatspatent besitzt und dieses nach dem 1. Januar 2003 erlangt hat, kann für die
+
+Anwaltsprüfung die Noten der mündlichen Notariatsprüfungen in den folgenden Fächern je einzeln
+anrechnen lassen:
+a
+
+bernisches Staats- und Verwaltungsrecht mit Einschluss der Verwaltungsrechtspflege,
+
+b
+
+Strafprozessrecht,
+
+c
+
+Zivilprozessrecht, Schuldbetreibungs- und Konkursrecht.
+
+2 Bei der Anmeldung zur Anwaltsprüfung hat die Kandidatin oder der Kandidat für jedes Fach einzeln
+
+anzugeben, ob sie oder er die Note anrechnen lassen will.
+Art. 12
+Dauer
+1 Die schriftlichen Prüfungen dauern im Strafrecht acht Stunden, in den übrigen Fächern je sechs
+
+Stunden.
+2 Die mündlichen Prüfungen dauern in allen Fächern je 20 Minuten.
+3 Die Redezeit für den Probevortrag beträgt zehn Minuten.
+
+4.2 Durchführung und Bewertung
+Art. 13
+Prüfungstermine
+Die Anwaltsprüfung findet zweimal jährlich statt.
+Art. 14
+Schriftliche Prüfungen
+1 Die schriftlichen Prüfungen finden unter Aufsicht statt. Die Verfasserin oder der Verfasser der
 
 Prüfungsaufgabe bestimmt die zulässigen Hilfsmittel.
-3 Die mündlichen Prüfungen und die Probevorträge sind öffentlich. Zuhörerinnen oder Zuhörer, welche die
+2 Die schriftlichen Prüfungen werden durch je zwei Mitglieder der Anwaltsprüfungskommission bewertet.
 
-Prüfung stören, werden weggewiesen.
+Art. 15
+Mündliche Prüfungen und Probevortrag
+1 Die mündlichen Prüfungen werden von je einem Mitglied der Anwaltsprüfungskommission
+
+abgenommen. Eine Beisitzerin oder ein Beisitzer mit juristischem Studienabschluss erstellt ein Protokoll
+
+der Prüfung.
+2 Der Probevortrag wird durch drei Mitglieder des Obergerichts abgenommen. Diese müssen nicht
+
+Mitglieder der Anwaltsprüfungskommission sein. Eine Kammerschreiberin oder ein Kammerschreiber
+erstellt ein Protokoll des Probevortrags.
+3 Die mündlichen Prüfungen und der Probevortrag sind öffentlich. Zuhörerinnen oder Zuhörer, welche die
+
+Prüfungen stören, werden weggewiesen.
 4 Zu den mündlichen Prüfungen und zum Probevortrag haben die Beteiligten in schicklicher Kleidung zu
 
 erscheinen.
-Art. 9
-Prüfende
-1 Die schriftlichen Prüfungen sind je durch zwei Mitglieder der Prüfungskommission zu bewerten.
-2 Die mündlichen Prüfungen werden von je einem Mitglied der Prüfungskommission in Anwesenheit einer
-
-Beisitzerin oder eines Beisitzers mit juristischem Studienabschluss abgenommen.
-3 Wer die Prüfung zum zweiten Mal ablegt, kann beantragen, dass ein zweites Mitglied der
-
-Prüfungskommission den mündlichen Prüfungen beiwohnt.
-4 Der Probevortrag ist durch drei Mitglieder des Obergerichts abzunehmen.
-
-Art. 10
+Art. 16
 Bewertung
-1 Die Leistungen sind mit den Noten 6 bis 1 zu bewerten. Es bedeuten
+1 Genügende Prüfungsleistungen werden nach der folgenden Notenskala bewertet:
 
 6
+
+= ausgezeichnet
+
+5,5
 
 = sehr gut
 
@@ -132,181 +248,184 @@ Bewertung
 
 = gut
 
+4,5
+
+= befriedigend
+
 4
-3
-2
-1
 
-= genügend
-= ungenügend
-= schwach
-= völlig ungenügend
+= ausreichend
 
-2 Die Noten werden auf Vorschlag der gemäss Artikel 9 Prüfenden durch die Prüfungskommission
+2 Ungenügende Prüfungsleistungen werden nach der folgenden Notenskala bewertet: 3,5; 3; 2,5; 2; 1,5;
 
-festgesetzt.
-Art. 11
+1.
+3 Die Prüfung ist bestanden, wenn der Notendurchschnitt mit Einschluss des Probevortrags mindestens
+
+4,0 beträgt und nicht mehr als drei ungenügende Noten vorliegen. Für die Berechnung des Durchschnitts
+zählen die Noten der schriftlichen Prüfungen doppelt.
+Art. 17
+Festsetzung der Noten
+Nach Abschluss der Prüfungen stellt das Sekretariat der Anwaltsprüfungskommission die Noten der
+einzelnen Fächer zusammen. Die Noten werden auf Vorschlag der prüfenden Mitglieder durch die
+Anwaltsprüfungskommission festgesetzt.
+Art. 18
 Eröffnung
-Nach Abschluss der mündlichen Prüfungen und nach Abnahme des Probevortrages werden die Noten der
-einzelnen Fächer zusammengestellt. Das Ergebnis der Beratung der Prüfungskommission wird
-protokolliert und den Kandidatinnen und Kandidaten schriftlich eröffnet.
-Art. 12
+Der Entscheid der Anwaltsprüfungskommission über das Bestehen oder Nichtbestehen der
+Anwaltsprüfung wird den Kandidatinnen und Kandidaten schriftlich eröffnet.
+Art. 19
+Verwendung nicht zulässiger Hilfsmittel
+1 Wer eine Prüfungsnote durch Täuschung, namentlich durch Verwendung nicht zulässiger Hilfsmittel,
+
+beeinflusst oder zu beeinflussen versucht, hat die Anwaltsprüfung nicht bestanden.
+2 Bei schriftlichen Prüfungen hält die beaufsichtigende Person den Vorfall schriftlich fest und meldet ihn
+
+der Präsidentin oder dem Präsidenten der Anwaltsprüfungskommission. Diese oder dieser entscheidet
+über den Ausschluss der Kandidatin oder des Kandidaten von den weiteren Prüfungen.
+Art. 20
+Wiederholung und Prüfungsabbruch
+1 Die Anwaltsprüfung kann einmal wiederholt werden.
+2 Wer die Anwaltsprüfung zum zweiten Mal ablegt, kann für die mündlichen Prüfungen den Beizug eines
+
+zweiten Mitglieds der Anwaltsprüfungskommission verlangen.
+3 Der Abbruch der Prüfung ohne zwingende Gründe wird dem Nichtbestehen gleichgestellt. Über das
+
+Vorliegen zwingender Gründe entscheidet die Präsidentin oder der Präsident der
+Anwaltsprüfungskommission.
+5. Eignungsprüfung und Prüfungsgespräch
+
+5.1 Allgemeine Bestimmungen
+Art. 21
+Zulassung
+Die Präsidentin oder der Präsident der Anwaltsprüfungskommission entscheidet über die Zulassung zur
+Eignungsprüfung und zum Gespräch zur Prüfung der beruflichen Fähigkeiten (Prüfungsgespräch) (Art. 31
+und 32 des Bundesgesetzes vom 23. Juni 2000 über die Freizügigkeit der Anwältinnen und Anwälte
+[Anwaltsgesetz, BGFA] [SR 935.61]).
+Art. 22
+Organisation und Durchführung
+Für die Organisation und Durchführung der Eignungsprüfung und des Prüfungsgesprächs gelten Artikel
+13, 14, 18, 19 und 20 Absatz 3 sinngemäss.
+Art. 23
 Wiederholung
-1 Die Prüfung kann einmal wiederholt werden.
-2 Der Rücktritt nach begonnener Prüfung ohne zwingende Gründe wird dem Nichtbestehen gleichgestellt.
-
-Über das Vorliegen zwingender Gründe entscheidet die Präsidentin oder der Präsident der
-Prüfungskommission.
-Art. 13
-Verwendung unerlaubter Hilfsmittel
-1 Wer eine Prüfungsnote durch Täuschung, namentlich durch Verwendung nicht zugelassener Hilfsmittel,
-
-beeinflusst oder zu beeinflussen versucht, hat die Prüfung nicht bestanden.
-2 Die beaufsichtigende Person meldet den Vorfall der Präsidentin oder dem Präsidenten der
-
-Prüfungskommission zum Entscheid.
-2. Gegenstand der Prüfung
-Art. 14
-Inhalt
-1 Die schriftliche Prüfung hat zum Gegenstand:
-
-Die Abfassung eines Urteils oder einer Prozessschrift
+Die Eignungsprüfung kann zweimal wiederholt werden, das Prüfungsgespräch einmal.
+5.2 Eignungsprüfung
+Art. 24
+Gesuch um Zulassung
+Dem Gesuch um Zulassung sind beizulegen
 a
+
+Belege über das absolvierte Studium und die gegebenenfalls absolvierte weitere berufliche
+Ausbildung im Sinne von Artikel 31 Absatz 1 Buchstabe a BGFA,
+
 b
+
+ein Diplom, das zur Ausübung des Anwaltsberufs in einem Mitgliedstaat der EU oder der EFTA
+berechtigt,
+
 c
 
-in einem Fall aus dem Staats-, Verwaltungs- oder Steuerrecht,
-in einer Strafsache,
-in einer Zivilrechts- oder Schuldbetreibungs- und Konkurssache mit Einschluss des
-internationalen Privat- und Verfahrensrechts. [Fassung vom 25. 4. 2001]
+Belege über die Sachgebiete, die im Rahmen der Anwaltsausbildung im Herkunftsstaat geprüft
+worden sind,
 
-2 Die mündliche Prüfung hat folgende Fächer zum Gegenstand:
-
-a
-b
-c
 d
 
-bernisches Staats- und Verwaltungsrecht mit Einschluss der Verwaltungsrechtspflege,
-Strafprozessrecht,
-Zivilprozessrecht, Schuldbetreibungs- und Konkursrecht,
-Steuerrecht. [Fassung vom 25. 4. 2001]
+Belege über die anwaltliche Berufserfahrung.
 
-3 Der Probevortrag hat einen praktischen Fall aus dem Gebiet des Zivil- oder Strafrechts zum Gegenstand.
+Art. 25
+Inhalt
+Die Präsidentin oder der Präsident der Anwaltsprüfungskommission bestimmt im Einzelfall den Umfang
+der Eignungsprüfung im Rahmen von Artikel 10.
+5.3 Prüfungsgespräch
+Art. 26
+Gesuch um Zulassung
+Mit dem Gesuch um Zulassung sind Belege einzureichen, die Auskunft über Folgendes geben:
+a
 
-Die Akten werden den Kandidatinnen und Kandidaten erst am Tage des Probevortrages eröffnet.
-Art. 15
-Dauer
-1 Die schriftlichen Prüfungen dauern im Strafrecht acht Stunden, in den übrigen Fächern je sechs Stunden.
-2 Die mündlichen Prüfungen dauern in allen Fächern je 20 Minuten.
-3 Die Redezeit für den Probevortrag beträgt zehn Minuten.
+Art und Dauer der Tätigkeit im schweizerischen Recht,
 
-Art. 16
-Ergebnis
-1 Die Prüfung ist bestanden, wenn der Notendurchschnitt, inklusive Probevortrag, mindestens 4,0 beträgt
+b
 
-und nicht mehr als zwei ungenügende Bewertungen vorliegen. Für die Berechnung des Durchschnittes
-zählen die Noten der schriftlichen Arbeiten doppelt.
-2 Wer die Prüfung bestanden hat, wird dem Obergericht zur Patentierung empfohlen.
+anwaltliche Berufserfahrung, insbesondere über die Anzahl der bisher in der Schweiz
+ausgeübten Mandate,
 
-V. Gebühren, Entschädigungen
-Art. 17
-Gebühren
-1 Die Prüfungsgebühr beträgt 600 Franken.
-2 Wer die Anmeldung vor Prüfungsbeginn zurückzieht, hat eine Gebühr von 100 Franken zu entrichten.
-3 Die Patentgebühr beträgt 300 Franken.
-4 Ferner kann eine Gebühr bezogen werden [Absatz 4 eingefügt am 27. 8. 1997]
+c
+
+Besuch von Vorlesungen, Kursen oder Seminaren über das schweizerische Recht.
+
+Art. 27
+Inhalt
+Die Präsidentin oder der Präsident der Anwaltsprüfungskommission bestimmt im Einzelfall den Umfang
+des Prüfungsgesprächs im Rahmen von Artikel 10.
+6. Gebühren
+Art. 28
+
+1 Die Anwaltsprüfungskommission erhebt folgende Gebühren:
+CHF
 
 a
 
+für die Anwaltsprüfung
+
+1200
+
 b
+
+für die Eignungsprüfung und das
+Prüfungsgespräch
+
+400 bis 1200
+
 c
 
-Franken
-20.- bis 200.-
+bei Rückzug der Anmeldung vor
+Prüfungsbeginn
 
-für Entscheide der Präsidentin oder des Präsidenten der Prüfungskommission
-gemäss den Artikeln 1 Absatz 2, 3 Absatz 2, 6 Absatz 1, 7 Absatz 2, 12 Absatz
-2 sowie 13 Absatz 2
-für Beschwerdeentscheide des Obergerichts gemäss Artikel 19 Absatz 1
-200.- bis 500.für Abschriften, Beglaubigungen, Bestätigungen und dergleichen, die nicht in
-20.- bis 100.der Prüfungsgebühr inbegriffen sind
+100 bis 200
 
-Art. 18
-Entschädigungen
-Die Entschädigungen der Prüfenden sowie der Beisitzerinnen und Beisitzer richten sich nach der
-Verordnung über die Entschädigung der Mitglieder der Prüfungskommissionen für Fürsprecher und für
-Notare.
-VI. Rechtspflege
-Art. 19
-Beschwerde
-1 Gegen Verfügungen der Präsidentin oder des Präsidenten der Prüfungskommission sowie gegen
+d
 
-Verfügungen der Prüfungskommission kann beim Obergericht Beschwerde geführt werden. Dieses
-entscheidet endgültig.
-2 Beschwerden gegen Prüfungsergebnisse werden nur auf Rechtsfehler hin überprüft.
-3 Im übrigen gilt das Gesetz über die Verwaltungsrechtspflege.
+für das Anwaltspatent
 
-VII. Übergangs- und Schlussbestimmungen
-Art. 20
-Zulassung zur praktischen Ausbildung und zur Prüfung nach bisherigem Recht
-1 Studierende, die nach bisherigem Recht zur praktischen Ausbildung zugelassen worden sind oder die
+300
 
-erste Lizentiatsprüfung an der Universität Bern vor dem 1. Oktober 1993 bestanden haben, können sich
-noch bis zum 1. Oktober 1997 zur Fürsprecherprüfung nach der Verordnung vom 25. November 1987
-[BSG 168.221.1] anmelden.
-2 Studierende, welche die altrechtliche erste Lizentiatsprüfung in Anwendung von Artikel 31 des
+e
 
-Reglementes vom 16. September 1993 über den Studiengang und die Prüfungen an der
-rechtswissenschaftlichen Abteilung der Rechts- und Wirtschaftswissenschaftlichen Fakultät der Universität
-Bern nach dem 1. Oktober 1993 bestanden haben, werden gemäss Artikel 10 der Verordnung vom 25.
-November 1987 [BSG 168.221.1] zur praktischen Ausbildung zugelassen. Sie können sich noch innert vier
-Jahren nach Bestehen der ersten Lizentiatsprüfung zur Fürsprecherprüfung nach der Verordnung vom 25.
-November 1987 anmelden.
-3 Die Fristen gemäss den Absätzen 1 und 2 können ausnahmsweise verlängert werden. Über
+für Entscheide der Präsidentin
+oder des Präsidenten der
+Anwaltsprüfungskommission
 
-Fristverlängerungen entscheidet die Präsidentin oder der Präsident der Prüfungskommission.
-4 Die Prüfungen sind in allen Fällen ohne Unterbruch abzulegen.
+50 bis 300
 
-Art. 21
-Endgültige Abweisung nach altem Recht
-1 Wer zur Fürsprecherprüfung nach altem Recht zugelassen ist, kann sie nach altem oder, wenn die
+f
 
-Voraussetzungen hierzu erfüllt sind, auch nach neuem Recht wiederholen.
-2 Wer nach altem Recht endgültig abgewiesen worden ist, wird zu keiner Prüfung nach dieser Verordnung
+für Fotokopien pro Seite
 
-zugelassen.
-Art. 22
-Zulassung zur Prüfung für altrechtliche Notare
-Wer das bernische Notariatspatent nach den Bestimmungen der Verordnung vom 16. Dezember 1987
-[Aufgehoben durch V vom 19. 10. 1994 über die Notariatsprüfung; BSG 169.221] oder einer früheren Regelung
-erworben hat, wird zur praktischen Ausbildung gemäss den Artikeln 5, 6 und 7 und, bei Vorliegen der
-Voraussetzungen von Artikel 3 Absatz 1 Buchstaben c und d sowie Artikel 5 Absatz 2 hiervor, zur
-Fürsprecherprüfung nach dieser Verordnung zugelassen.
-Art. 23
-Zulassung zur Prüfung für altrechtliche Lizentiaten der Universität Bern
-Wer das juristische Lizentiat der Universität Bern nach dem Reglement vom 2. Juli 1981 über den
-Studiengang und die Prüfungen an der rechtswissenschaftlichen Abteilung der Rechts- und
-Wirtschaftswissenschaftlichen Fakultät der Universität Bern oder nach einer früheren Regelung erworben
-hat, wird zur praktischen Ausbildung gemäss den Artikeln 5, 6 und 7 und, bei Vorliegen der
-Voraussetzungen von Artikel 3 Absatz 1 Buchstaben c und d sowie Artikel 5 Absatz 1 hiervor, zur
-Fürsprecherprüfung nach dieser Verordnung zugelassen.
-Art. 24
+0,2 bis 2
+
+g
+
+für Beglaubigungen,
+Bestätigungen und dergleichen
+
+20 bis 50
+
+2 Die Gebühren gemäss Buchstaben f und g werden nur erhoben, soweit sie nicht in den Gebühren
+
+gemäss Buchstaben a bis e inbegriffen sind.
+7. Übergangs- und Schlussbestimmungen
+Art. 29
+Übergangsrecht
+Wer das bernische Notariatspatent nach den bis zum 31. Dezember 1994 geltenden Bestimmungen
+erworben hat, wird zur praktischen Ausbildung zugelassen.
+Art. 30
 Aufhebung eines Erlasses
-Die Verordnung vom 25. November 1987 über die Fürsprecherprüfung wird aufgehoben.
-Art. 25
+Die Verordnung vom 19. Oktober 1994 über die Fürsprecherprüfung (BSG 168.221.1) wird aufgehoben.
+Art. 31
 Inkrafttreten
-Diese Verordnung tritt auf den 1. Januar 1995 in Kraft.
-Bern, 19. Oktober 1994
+Diese Verordnung tritt zusammen mit dem Kantonalen Anwaltsgesetz in Kraft.
+Bern, 25. Oktober 2006
 Im Namen des Regierungsrates
-Der Präsident: Annoni
+Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
 Anhang
-19. 10. 1994 V BAG 94–125, in Kraft am 1. 1. 1995
-Änderungen
-27. 8. 1997 V BAG 97–70, in Kraft am 1. 11. 1997
-25. 4. 2001 V BAG 01–30, in Kraft am 1. 9. 2001
-29. 1. 2003 V BAG 03–24, in Kraft am 1. 3. 2003
-Übergangsbestimmung
-Die Immatrikulationspflicht gemäss Artikel 3 Buchstabe c bezieht sich auf alle Lehrveranstaltungen, die
-nach dem Inkrafttreten dieser Änderung besucht werden.
+25.10.2006 V
+BAG 06–118, in Kraft am 1. 1. 2007
