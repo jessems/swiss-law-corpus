@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "328.1"
 title: "Dekret betreffend die Gebühren in Strafsachen"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/119460/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/119473/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21656"
 format: "pdf"
 ---
@@ -63,28 +63,10 @@ Pour les affaires particulièrement importantes et absorbantes et dans les proc�
 
 plusieurs personnes inculpées, les émoluments maximaux peuvent être majorés. L'émolument ne peut
 cependant pas dépasser, pour chaque personne inculpée, le double de l'émolument maximal ordinaire.
-Art. 7
-3. Exceptions
-En première instance, il ne sera perçu aucun émolument pour
-a
-
-la disjonction d'une partie de la peine sanctionnant l'infraction commise pendant le délai
-d'épreuve (art. 38, ch. 4, 1er al. et art. 45, ch. 3, 1er al. CPS [RS 311.0]);
-
-b
-
-l'exécution ultérieure d'une peine, lorsque cette dernière est purgée par l'exécution d'une mesure
-(art. 43, ch. 5 et art. 44, ch. 5 CPS [RS 311.0]);
-
-c
-
-la conversion d'une amende en arrêts (art. 49, ch. 3 CPS [RS 311.0]);
-
-d
-
-la radiation d'un jugement au casier judiciaire à la requête de la personne condamnée (art. 80,
-ch. 2 CPS [RS 311.0]).
-
+Art. 7 [Teneur du 14. 12. 2004]
+3. Exception [Teneur du 14. 12. 2004]
+En première instance, il ne sera perçu aucun émolument pour les décisions admettant une demande
+prévue par l’article 36, alinéa 3 CPS [RS 311.0].
 Art. 8
 Perception des frais de procédure
 1 Les frais de procédure sont perçus par la chancellerie de l'autorité qui a statué.
@@ -125,39 +107,26 @@ ou la juge de l'arrestation
 comprise, l'émolument forfaitaire
 est de
 Art. 12
-
 Collaboration du service de révision
 Un émolument de 45 000 points au maximum peut être perçu dans les procédures d'instruction
 auxquelles collabore le service de révision du service cantonal de juges d'instruction.
 Art. 13
 Exceptions
 Pour les instructions n'ayant occasionné que peu de frais, l'émolument minimal peut être réduit jusqu'à
+
 concurrence de la moitié.
 III. Emoluments concernant les procédures de mandat de répression
-Art. 14
-Emolument en cas d'amende ou de réprimande
-Points
-Si la condamnation consiste en
-une amende ou en une
-réprimande, l'émolument
-forfaitaire est de
-
-20 à 120
-
+Art. 14 [Teneur du 14. 12. 2004]
+Emolument concernant la procédure du mandat de répression [Teneur du 14. 12. 2004]
+Un émolument de 30 à 200 points est perçu dans une procédure de mandat de répression.
 Art. 15
-Emolument en cas de peine privative de liberté
-Si la condamnation consiste en une peine
-privative de liberté ne dépassant pas un mois,
-l'émolument forfaitaire est de
-
-50 à 150
-
-Art. 16
+... [Abrogé le 14. 12. 2004]
+Art. 16 [Teneur du 14. 12. 2004]
 Emolument en cas d'administration des preuves
-Si le mandat de répression est précédé d'une administration de preuves (audition de la personne inculpée
-ou de témoins, levé de plans, photographies de la police, etc.) ou si l'opposition n'est retirée qu'après une
-telle administration, les frais de cette procédure seront portés séparément en compte à raison de 50 à 300
-points.
+Si le mandat de répression est précédé d’une administration de preuves (audition de la personne inculpée
+ou de témoins, levé de plans, photographies de la police, détermination de la situation personnelle et
+économique de l’auteur, etc.) ou si l’opposition n’est retirée qu’après une telle administration, les frais de
+cette procédure seront portés séparément en compte à raison de 50 à 300 points.
 IV. Emoluments du président ou de la présidente de tribunal, du tribunal d'arrondissement et du
 Tribunal pénal économique
 Art. 17
@@ -181,20 +150,19 @@ c
 dans les affaires ressortissant au 200 à 6000
 Tribunal pénal économique, de
 
-Art. 18
+Art. 18 [Teneur du 14. 12. 2004]
 Jugements finals
-1 Pour un jugement final sur le fond, l'émolument forfaitaire est,
-
+Pour un jugement final sur le fond, l’émolument forfaitaire est,
 Points
 a
 
-dans les affaires ressortissant au 250 à 3500
+dans les affaires ressortissant au 50 à 300
 président ou à la présidente de
 tribunal, de
-l'émolument minimal pouvant être
-réduit jusqu'à concurrence de la
-moitié lorsque les frais
-occasionnés sont peu élevés,
+l’émolument minimal pouvant
+être réduit jusqu’à concurrence
+de la moitié lorsque les frais
+occasionnés sont peu élevés
 
 b
 
@@ -206,9 +174,15 @@ c
 dans les affaires ressortissant au 3000 à 30 000
 Tribunal pénal économique, de
 
-2 Les émoluments pour la révocation du sursis à l'exécution d'une peine, la non-radiation du jugement au
+IVa. Emoluments concernant les procédures de révocation et les décisions judiciaires ultérieures
+[Introduit le 14. 12. 2004]
 
-casier judiciaire et d'autres décisions semblables sont perçus conformément à l'article 17.
+Art. 18a [Introduit le 14. 12. 2004]
+Emolument
+
+Pour les décisions en procédure de révocation (art.46 CPS [RS 311.0]) et pour les décisions judiciaires
+ultérieures au sens de l’article 27 de la loi du 6 octobre 1940 sur l’introduction du Code pénal suisse
+(LiCPS) [RSB 311.1], un émolument de 50 à 2000 points est perçu.
 V. Emoluments concernant les procédures de recours
 Art. 19
 Procédures d'appel
@@ -270,7 +244,6 @@ Art. 22
 Pour les ordonnances, décisions et arrêts rendus en procédure de relevé du défaut, l'émolument
 forfaitaire est,
 Points
-
 a
 
 dans les affaires émanant du
@@ -356,8 +329,6 @@ Art. 26
 Emoluments pour des décisions au sens de l'article 83 CPP
 1
 
-10 à 80
-
 Pour les décisions rendues par une autorité
 100 à 400
 judiciaire ou une autorité d'instruction concernant
@@ -371,15 +342,17 @@ Pour les décisions rendues en procédure de
 recours devant la Chambre d'accusation ainsi
 qu'en procédure de prise à partie au sens de
 l'article 18 LOJ [RSB 161.1], l'émolument est de
-
-100 à 400
-
 3
 
 Il n'est pas perçu d'émolument pour les décisions
 concernant le droit d'autorités ainsi que
 d'institutions d'assurance de droit public de
 consulter les dossiers.
+
+100 à 400
+
+10 à 80
+
 X. Indemnités de témoins, honoraires d'experts et d'expertes et d'interprètes
 Art. 27
 Indemnité de témoin
@@ -430,7 +403,6 @@ dernier qui fait règle.
 Art. 28
 Honoraires d'experts et d'expertes
 1 Les experts et expertes touchent des honoraires de 40 à 6500 points.
-
 2 Ces honoraires comprennent la rémunération pour un rapport écrit.
 3 Les dispositions d'actes législatifs spéciaux du Conseil-exécutif concernant les honoraires versés aux
 
@@ -447,6 +419,7 @@ Art. 30
 Autres débours
 Les montants fixés à l'article 27 s'appliquent également aux indemnités de déplacement et de repas et
 aux autres suppléments versés aux experts et expertes ainsi qu'aux interprètes.
+
 Art. 31
 Cas particuliers
 Dans des cas particuliers, les indemnités des témoins et les honoraires des experts et des expertes ainsi
@@ -475,12 +448,11 @@ Modifications
 20.11.2002 D
 ROB 03–54; en vigueur dès le 1. 8. 2003
 14.12.2004 D
-ROB 06–81; en vigueur dès le 1. 9. 2006
-ACE no 1671 du 6 septembre 2006 (ROB 06–89:
-
+ROB 06–81; en vigueur dès le 1. 9. 2006 et le 1. 1. 2007
+ACE no 1671 du 6 septembre 2006 (ROB 06–89):
 1. L’arrêté du Conseil-exécutif no 1318 du 21 juin 2006 concernant l’entrée en vigueur de la
 modification du décret du 7 novembre 1996 fixant les émoluments en matière pénale (DEmoPén)
-adoptée par le Grand Conseil le 14 décembre 2004 et le 7 juin 2006 est abrogé.
+adoptée par le Grand Conseil le 14 décembre 2004 et le 7 juin 2006 (ROB 06–82) est abrogé.
 2. La modification, adoptée le 14 décembre 2004 par le Grand Conseil, de l’article 9 du décret du 7
 novembre 1996 fixant les émoluments en matière pénale, de l’article 8 du décret du 17 novembre
 1997 fixant les émoluments du Tribunal administratif et des autorités de justice administrative
@@ -492,5 +464,3 @@ du décret du 25 novembre 1876 concernant les inhumations, du décret du 10 fév
 concernant le règlement-norme sur les constructions ainsi que du décret du 22 mars 1994
 concernant la procédure d’octroi du permis de construire (DPC) entrent en vigueur le 1er janvier
 2007
-7.6.2006 D
-ROB 06–82; en vigueur dès le 1. 9. 2006
