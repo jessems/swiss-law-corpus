@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "150.110"
 title: "Regolamento di applicazione della Legge sull’esercizio dei diritti politici"
 lang: "it"
-version: "2005-04-15"
-source: "https://www.lexfind.ch/tolv/101066/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/101071/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19714"
 format: "pdf"
 ---
@@ -103,7 +103,8 @@ Uffici incompleti
 Art. 13
 Il Presidente ha la facoltà di assumere altri cittadini nel caso in cui l’Uﬃcio elettorale risultasse
 incompleto all’apertura delle operazioni di voto.
-Contenuto del verbale e dell’elenco dei votanti
+Contenuto del verbale e
+dell’elenco dei votanti
 1Il verbale deve contenere:
 Art. 14
 a) la composizione dell’Ufficio elettorale, incluso il segretario;
@@ -127,8 +128,8 @@ Art. 15
 2Il delegato ha diritto di assistere a tutte le operazioni di voto e di spoglio; ha diritto di ﬁrmare il verbale, ma
 non ha diritto di voto in seno all’Ufficio elettorale.
 3I gruppi comunicano al Municipio, di regola almeno 3 giorni prima dell’inizio delle operazioni di voto, i nomi
-dei delegati, dei loro supplenti, gli orari di presenza e l’Uﬃcio elettorale per il quale sono stati designati. Il
 
+dei delegati, dei loro supplenti, gli orari di presenza e l’Uﬃcio elettorale per il quale sono stati designati. Il
 Municipio trasmette queste informazioni agli Uffici elettorali interessati.
 4
 Per l’elezione del Consiglio nazionale, nel caso di spoglio in forma raggruppata per più Comuni, il
@@ -151,7 +152,8 @@ a) per le votazioni in generale
 Art. 18
 sottoposti alla decisione popolare con l’adeguato spazio per l’espressione del voto.
 2Non è ammessa l’utilizzazione di schede con l’indicazione dell’espressione del voto prestampata.
-b) per le votazioni con domanda eventuale o varianti
+b) per le votazioni con domanda
+eventuale o varianti
 1Nelle votazioni con domanda eventuale o con varianti gli elettori devono poter rispondere sì o
 Art. 19
 no ad entrambe le domande principali.
@@ -190,19 +192,21 @@ essere presentate entro le ore 18:00 del sett’ultimo lunedì antecedente le op
 2Tale termine non vale per:
 a) l’elezione dei Giudici di pace e dei loro supplenti;
 b) l’elezione del Sindaco;
+
 c) le elezioni complementari comunali con il sistema della maggioranza assoluta.
 3La presentazione delle candidature in doppio esemplare avviene:
-
-a)
-b)
-
-alla Cancelleria dello Stato per le elezioni federali e cantonali e per i Giudici di pace e i loro supplenti;
-alla Cancelleria comunale per ogni elezione comunale.
-
-Art. 24
-
-…7)
-
+a) alla Cancelleria dello Stato per le elezioni federali e cantonali e per i Giudici di pace e i loro supplenti;
+b) alla Cancelleria comunale per ogni elezione comunale.
+Estratti del casellario giudiziale:
+elezioni cantonali
+1
+Art. 247)
+È valido ai ﬁni della presentazione della candidatura l’estratto del casellario giudiziale rilasciato
+nei sei mesi precedenti la data dell’elezione; esso deve essere presentato in originale alla Cancelleria dello
+Stato.
+2
+La Cancelleria dello Stato pubblica nel Foglio uﬃciale, al più tardi quattro settimane prima la data
+dell’elezione, l’elenco dei candidati riportando ciò che risulta nell’estratto del casellario giudiziale.
 Cauzione
 Art. 25
 All’atto della presentazione delle candidature la dichiarazione della Cancelleria di cui all’art. 61
@@ -256,18 +260,20 @@ Nei casi di cui all’art. 32 della legge, la richiesta deve essere accompagnata
 per le lett. a) e b), da una dichiarazione della direzione del relativo istituto che attesti la degenza nello
 stesso;
 per la lett. c), da un certiﬁcato medico che attesti l’impedimento di recarsi personalmente al locale di
+
+-
+
 voto;
 per le lett. d), e) e f), non è necessaria alcuna dichiarazione. 12)
+
 b) modalità
 1Il Sindaco, chi ne fa le veci o il segretario comunale, trasmette senza indugio al richiedente
 Art. 33
 l’autorizzazione, il materiale di voto e la busta di trasmissione; l’elenco di questi elettori è da consegnare
 all’Uﬃcio elettorale presso il quale l’elettore dovrebbe votare. Se la richiesta è respinta, il Sindaco ne fa
 immediatamente notifica al richiedente con l’indicazione del termine di 3 giorni per il ricorso.
-
 2Il modulo della busta di trasmissione è stabilito dal Dipartimento delle istituzioni.
 3L’elettore ripone la scheda nella busta di trasmissione unitamente all’autorizzazione controﬁrmata che
-
 spedisce tramite il servizio postale alla Cancelleria comunale.
 4La busta di trasmissione deve rientrare prima della chiusura delle operazioni di voto.
 5Può votare all’Uﬃcio elettorale del suo Comune chi, dopo essere stato autorizzato a votare per
@@ -277,7 +283,7 @@ nome.
 elettorale; nei Comuni con più Uffici elettorali la consegna va fatta all’Ufficio elettorale principale.
 7L’Uﬃcio elettorale principale registra nell’elenco dei votanti i cittadini che hanno votato per corrispondenza,
 apre le buste di trasmissione e, nel rispetto del segreto del voto, depone le schede nell’urna.
-Voto per corrispondenza nelle elezioni fedeali
+Voto per corrispondenza nelle elezioni federali
 e cantonali: cittadini all’estero13)
 1
 Art. 34
@@ -291,7 +297,8 @@ procedura di cui ai capoversi precedenti trasmettono senza indugio a questi ulti
 4Per il resto si applicano le disposizioni di cui ai precedenti art. 32 e 33 nella misura in cui non siano in
 contrasto con le norme dell’Ordinanza federale.
 I. Spoglio comunale
-Conteggio, trasmissione dei risultati e del materiale
+Conteggio, trasmissione dei risultati
+e del materiale
 1Prima di procedere allo spoglio tutte le schede votate nei giorni in cui hanno avuto luogo le
 Art. 35
 operazioni di voto, e custodite ai sensi dell’art. 21 del presente regolamento, devono essere riunite.
@@ -316,13 +323,18 @@ presentazione delle nuove candidature.
 2Per l’elezione prorogata, la presentazione delle candidature avviene secondo le norme generali con le
 variazioni che seguono:
 a) all’atto del deposito delle candidature, non si esige la dichiarazione scritta di accettazione da parte dei
-candidati;
-b) il Sindaco avverte immediatamente i candidati della loro candidatura;
+
+b)
 c)
+
+candidati;
+il Sindaco avverte immediatamente i candidati della loro candidatura;
 ogni candidato può dichiarare al Sindaco entro due giorni dalla ricevuta di tale notiﬁca di riﬁutare la
 candidatura; in tal caso il gruppo che lo propone può sostituirlo entro tre giorni dalla notifica.
-3 15)
-…
+
+3
+
+…15)
 M. Finanziamento dei gruppi politici, delle campagne elettorali cantonali
 e dei candidati
 
@@ -376,6 +388,9 @@ Art. 42a17) In occasione delle votazioni popolari cantonali e comunali, ai citta
 informativo, che viene distribuito con il materiale di voto.
 Principi generali
 1
+
+1
+
 Art. 42b18) L’informazione deve essere succinta, accurata, attraente e comprensibile.
 2
 Nel limite del possibile bisognerà tener conto delle diverse opinioni.
@@ -388,8 +403,8 @@ le argomentazioni alla base della revisione costituzionale, della legge, del dec
 controprogetto usciti dalle deliberazioni del Gran Consiglio;
 c)
 le raccomandazioni di voto del Gran Consiglio, con le relative argomentazioni, nel caso di iniziativa
-
 popolare o di controprogetto;
+d)
 le argomentazioni del comitato che sostiene l’iniziativa popolare costituzionale o legislativa o il
 referendum;
 e)
@@ -399,8 +414,6 @@ argomentazioni contrarie espresse durante il dibattito parlamentare o da comitat
 Se un controprogetto è opposto a un’iniziativa popolare, l’opuscolo informativo riﬂette l’opinione di
 ambedue i temi del Gran Consiglio e del comitato che ha promosso l’iniziativa, come pure, se del caso,
 l’opinione del comitato che avversa entrambi gli oggetti.
-d)
-
 Competenze e termini
 1
 Art. 42d20)
@@ -451,6 +464,7 @@ loro consegnato.
 I deputati e i consiglieri comunali che subentrano nel corso della legislatura fanno altrettanto all’inizio della
 prima seduta cui partecipano.
 Subingresso alla carica di municipale28)
+
 Art. 42h29) In caso di subingresso nella carica di municipale o di supplente, il Municipio comunica
 immediatamente il nome del subentrante al Giudice di pace, che convoca tempestivamente l’interessato e
 procede alla proclamazione come nel caso dell’elezione normale, entro il sabato successivo alla data del
@@ -459,7 +473,6 @@ Verbale di proclamazione dei Municipi
 Art. 42i30) Il Giudice di pace tiene un verbale delle operazioni di proclamazione.
 Una copia del verbale viene conservata presso l’archivio della Giudicatura di pace unitamente al verbale di
 proclamazione o alle liste in caso di nomina tacita; la seconda copia viene trasmessa dal Giudice al
-
 Municipio interessato.
 Tasse
 Art. 42l31) Il Giudice di pace percepisce, a carico del Comune interessato, le seguenti tasse di cancelleria:
@@ -476,7 +489,7 @@ dichiarazione di fedeltà alla Costituzione ed alle leggi da parte del President
 degli Uffici patriziali e delle Delegazioni consortili.
 Art. 43
 
-... 33)
+...33)
 
 Entrata in vigore
 Art. 44
@@ -486,9 +499,7 @@ a) modello di iniziativa popolare cantonale,
 b) modello di domanda di referendum,
 è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi del Cantone Ticino ed entra
 immediatamente in vigore.35)
-
 Pubblicato nel BU 1998, 394.
-
 Note:
 1)
 
@@ -515,8 +526,8 @@ Cpv. introdotto dal R 1.7.2003, in vigore dal 4.7.2003 - BU 2003, 229.
 Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363.
 
 7)
-Art. abrogato dal R 23.12.2003; in vigore dal 1.1.2004 - BU 2003, 512; precedente modiﬁca: BU
-2003, 363.
+Art. reintrodotto dal R 5.12.2006; in vigore dal 1.1.2007 - BU 2006, 502; precedenti modiﬁche:
+BU 2003, 363; BU 2003, 512.
 8)
 
 Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 363.
