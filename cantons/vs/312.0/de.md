@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.0"
 title: "Strafprozessordnung des Kantons Wallis"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/93609/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/93614/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18610"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ format: "pdf"
 
 Strafprozessordnung des Kantons Wallis
 vom 22. Februar 1962
+______________________________________________________________
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 31, Absatz 1, Ziffer 1 und 42, Absatz 1 der Kantonsverfassung;
@@ -91,10 +92,10 @@ beider Geschlechter.
 Art. 74,7
 Gerichtsstand
 1. Die örtliche Zuständigkeit bestimmt sich nach den bundesrechtlichen Gerichtsstandsregeln. In schweren Fällen von Wirtschafts- und Drogenkriminalität sowie organisiertem Verbrechen im Sinne von Artikel 11 Absatz 2
-Buchstabe a des Gesetzes über die Gerichtsbehörden befindet sich der Gerichtsstand der Untersuchung am zentralen Amt des kantonalen Untersu-
+Buchstabe a des Gesetzes über die Gerichtsbehörden befindet sich der Ge-
 
 312.0
--3chungsrichters.
+-3richtsstand der Untersuchung am zentralen Amt des kantonalen Untersuchungsrichters.
 2. Die Gerichtsbehörden prüfen ihre Zuständigkeit von Amtes wegen. Die
 Parteien müssen der mit der Sache befassten Behörde allfällige Unzuständigkeitsgründe unverzüglich melden. Der Artikel 128 Ziffer 2 bleibt vorbehalten.
 3. Im Bestreitungsfalle einer Partei oder bei Kompetenzkonflikten zwischen
@@ -130,11 +131,11 @@ Polizeigericht
 Das Polizeigericht untersucht und beurteilt die Übertretungen, die kantonale
 Spezialgesetze und Gemeindepolizeireglemente seiner Zuständigkeit unterstellen.
 Art. 11bis4,7 Untersuchungsrichter
-1. Der Untersuchungsrichter ist zuständig :
-a) alle Strafsachen zu untersuchen, die weder in die Zuständigkeit der Jugendrichter noch in jene der Polizeigerichte oder der Verwaltungsbe-
+1. Der Untersuchungsrichter ist zuständig:
+a) alle Strafsachen zu untersuchen, die weder in die Zuständigkeit der Ju-
 
 312.0
--4hörden fallen;
+-4gendrichter noch in jene der Polizeigerichte oder der Verwaltungsbehörden fallen;
 b) die Verfügungen betreffend die Weigerung, einer Anzeige oder Klage
 Folge zu geben (Art. 46 Ziff. 3 StPO) und die Entscheide zum Verzicht
 auf die öffentliche Klage (Art. 46bis StPO) zu erlassen;
@@ -144,14 +145,14 @@ Ziff. 2 StPO);
 e) die Strafbefehle zu erlassen (Art. 143 ff. StPO).
 2. Im Übrigen führt der kantonale Untersuchungsrichter jene Aufgaben aus,
 welche ihm das Gesetz über die Gerichtsbehörden verleiht und jene, welche den Untersuchungsrichtern durch die vorliegende Prozessordnung zugewiesen werden.
-Art. 127
-Bezirksrichter
+Art. 127,11 Bezirksrichter
 1. Der Bezirksrichter beurteilt die Übertretungen des StGB und jene der Sp ezialgesetzgebung, die weder dem Polizeigericht noch einer Verwaltungsbehörde vorbehalten sind.
 2. Er beurteilt Verbrechen und Vergehen, die durch das StGB oder die Spezialgesetzgebung unter Strafe gestellt sind und die nicht durch besondere Bestimmungen in die Zuständigkeit einer anderen Behörde fallen, insofern
 die voraussichtliche Freiheitsstrafe die Dauer von 24 Monaten nicht übersteigt.
-Unter Vorbehalt der Zuständigkeit anderer Behörden kann er ebenfalls
-Haftstrafen, Bussen oder eine Nebenstrafe aussprechen und Massnahmen
-im Sinne von Artikel 57 bis 61 StGB oder die Unterbringung in eine Arbeitserziehungsanstalt anordnen.
+Unter Vorbehalt der Zuständigkeit anderer Behörden kann er ebenfalls eine
+Geldstrafe, eine Busse, eine Massnahme im Sinne von Artikel 66 bis 73
+StGB oder die Unterbringung in einer Einrichtung für junge Erwachsene
+anordnen.
 3. Wenn er annimmt, dass die anwendbare Strafe seine Zuständigkeit überschreitet, so hat der Bezirksrichter innert 30 Tagen seit Erhalt der Akten,
 diese ans Kreisgericht zu überweisen. Dieses beurteilt die Sache, selbst
 wenn sich aus den Verhandlungen ergibt, dass sie vom Bezirksrichter hätte
@@ -169,40 +170,36 @@ b) die Verbrechen und Vergehen der Spezialgesetzgebung, deren Beurteilung den ka
 Art. 147
 Kantonsgericht
 1. Das Kantonsgericht urteilt auf Berufung hin über strafbare Handlungen,
-die der Bezirksrichter oder das Kreisgericht in erster Instanz beurteilt haben.
+die der Bezirksrichter oder das Kreisgericht in erster Instanz beurteilt ha-
 
 312.0
--52. Ein Richter des Kantonsgerichtes urteilt auf Berufung hin über die administrativen Strafentscheide.
+-5ben.
+2. Ein Richter des Kantonsgerichtes urteilt auf Berufung hin über die administrativen Strafentscheide.
 3. Das Kantonsgericht waltet als Beschwerde- und Revisionsinstanz.
-Art. 154,7 Jugendgerichtsbarkeit
-1. Die von Kindern oder Jugendlichen begangenen Verstösse gegen die
-Strafgesetzgebung unterstehen der Jugendgerichtsbarkeit.
+Art. 154,7,12 Jugendgerichtsbarkeit
+1. Die von Jugendlichen begangenen Verstösse gegen die Strafgesetzgebung
+unterstehen der Jugendgerichtsbarkeit.
 2. Der Jugendrichter untersucht, in Zusammenarbeit mit der Polizei, die
-Strafsachen betreffend die Jugendlichen.
-In Sozialangelegenheiten kann er die Dienste des kantonalen Jugendamtes
-beanspruchen und andere Spezialdienste zur Zusammenarbeit auffordern.
+Strafsachen betreffend die Jugendlichen. Zur Untersuchung der persönlichen Verhältnisse des Jugendlichen kann er das im Jugendgesetz vorgesehene Amt für Kindesschutz beanspruchen. Er wendet sich an alle öffentlichen und privaten Dienste und ersucht diese, ihm die dienlichen Auskünfte
+zu erteilen.
 Ausnahmsweise und im Auftrag des Jugendrichters kann ein Beisitzer mit
 der Führung der Untersuchung beauftragt werden.
-Der Jugendrichter verfügt provisorisch die Erziehungsmassnahmen (Art.
-84, Ziff. 1 und 91, Ziff. 1 und 2 StGB) und die besondere Behandlung (Art.
-85 und 92 StGB) sowie die Beobachtung (Art. 83 und 90 StGB).
-3. Der Jugendrichter ist Urteilsbehörde für die durch Kinder oder Jugendliche
-begangenen Verstösse gegen die Strafgesetzgebung.
-Er beurteilt auf Berufung hin die gegen Kinder und Jugendliche ausgesprochenen administrativen Strafent scheide.
-4. Das Jugendgericht ist allein zuständig für:
-a) die Unterbringung in einer Familie (Art. 84, Ziff. 1 und 91, Ziff. 1
-StGB);
-b) die Unterbringung in einem Erziehungsheim (Art. 84, Ziff. 1 und 91,
-Ziff. 1 und 2 StGB);
-c) die besondere Behandlung (Art. 84 und 92 StGB), soweit es sich um die
-Entfernung des Minderjährigen aus seiner natürlichen Umgebung handelt;
-d) das Aussprechen einer Busse von mehr als 1000 Franken (Art. 95
-StGB);
-e) die Einschliessung von mehr als 30 Tagen (Art. 95 StGB).
-5. Das Jugendgericht besteht aus drei Mitgliedern, nämlich dem Jugendrichter als Präsident und zwei Beisitzern. Der Präsident bestimmt die Zusammensetzung des Gerichts für jede Angelegenheit.
-6. Die Änderung einer Massnahme (Art. 86 und 93 StGB) hat durch die für
-die neue Massnahme zuständige Behörde zu erfolgen.
-7. In der Regel werden die Fälle am Wohnsitz des Minderjährigen untersucht
+3. Der Jugendrichter verfügt vorsorglich die Schutzmassnahmen der Artikel
+12 bis 15 JStG. Er ordnet die ambulante und stationäre Beobachtung und
+die Gutachten an (Art. 9 JStG).
+4. Der Jugendrichter ist Urteilsbehörde für die durch Jugendliche begangenen
+Verstösse gegen die Strafgesetzgebung.
+Er beurteilt auf Berufung hin die gegen Jugendliche ausgesprochenen administrativen Strafentscheide.
+5. Das Jugendgericht ist allein zuständig für:
+a) die Unterbringung (Art. 15 JStG);
+b) die qualifizierte persönlich Leistung, insofern sie einen Monat übersteigt und einen Auswärtsaufenthalt mitbeinhaltet (Art. 23 Abs. 3 JStG);
+c) die Busse über 1'000 Franken (Art. 24 JStG);
+d) den Freiheitsentzug von mehr als 30 Tagen (Art. 25 JStG).
+6. Das Jugendgericht besteht aus drei Richtern, nämlich einem Jugendrichter
+als Präsident und zwei Beisitzern. Der Präsident bestimmt die Zusammensetzung des Gerichts für jede Angelegenheit.
+7. Das Einführungsgesetz zum Bundesgesetz über das Jugendstrafrecht
+(EGJStG) bezeichnet die zuständige Behörde für die Änderung der Massnahme, die Umwandlung der Busse oder des Freiheitsentzuges in eine persönliche Leistung.
+8. In der Regel werden die Fälle am Wohnsitz des Jugendlichen untersucht
 und beurteilt.
 
 4. Kapitel: Vorladungen und Protokolle
@@ -275,7 +272,7 @@ Art. 26
 Einvernahme
 Kann die vorgeführte Person nicht sofort einvernommen werden, so hat das
 spätestens innert 24 Stunden zu geschehen.
-Art. 274,7 C. Protokolle im allgemeinen
+Art. 274,7 C. Protokolle im Allgemeinen
 1. Alle gerichtlichen Vorkehren sind im Protokoll zu verzeichnen.
 2. Alle die persönliche Freiheit einschränkenden Massnahmen müssen in
 einem Protokoll festgehalten werden.
@@ -374,7 +371,7 @@ oder das Kreisgericht richtet, der Präsident des Kantonsgerichts;
 c) wenn er sich gegen den Gerichtsschreiber richtet, die Behörde, bei der
 er amtet.
 5. Die zur Beurteilung der Streitigkeit zuständige Behörde fordert die anderen
-Parteien zur Stellungn ahme auf und entscheidet nach Beschaffung der
+Parteien zur Stellungnahme auf und entscheidet nach Beschaffung der
 notwendigen Auskünfte innert kurzer Frist.
 Art. 36
 Wirkungen
@@ -394,7 +391,7 @@ Art. 36a7 Grundsätze
 1. Die Gerichtsbehörden des Kantons sind zur Rechtshilfe verpflichtet.
 2. Die Rechtshilfe unter den Kantonen und gegenüber dem Bund richtet sich
 nach den Artikeln 352 und folgende StGB und nach den Bestimmungen
-des Einführungs gesetzes zum StGB sowie dem Konkordat vom
+des Einführungsgesetzes zum StGB sowie dem Konkordat vom
 5. November 1992 über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen.
 3. Die internationale Rechtshilfe ist durch die Bundesgesetzgebung über die
 internationale Rechtshilfe und durch nachfolgende Bestimmungen geregelt.
@@ -703,7 +700,7 @@ es nicht selber schon getan hat, einen Verteidiger. Dabei ist den Wünschen
 des Beschuldigten nach Möglichkeit Rechnung zu tragen.
 4. Als Verteidiger werden zugelassen die im kantonalen Anwaltsregister aufgeführten Anwälte, welche Parteien vor Gerichtsbehörden vertreten sowie
 die im Kanton tätigen Rechtspraktikanten.
-5. Der Verteidiger trifft die Massnahmen, die ihm zur Wahrung der Interessen des Beschuldigten geeignet erscheinen. Er kann alle Rechte ausüben,
+5. Der Verteidiger trifft die Massnahmen, die ihm zur Wahrung der Interessen des Beschuldigt en geeignet erscheinen. Er kann alle Rechte ausüben,
 die das Gesetz dem Beschuldigten für seine Verteidigung einräumt.
 6. Die Staatskasse übernimmt die Kosten und Honorare des amtlichen Verteidigers, soweit dieser sie von seinem Klienten nicht einbringen kann.
 Diese kann ihrerseits vom letzteren die Rückerstattung der von ihr erbrachten Leistungen während einer Frist von zehn Jahren verlangen.
@@ -868,14 +865,14 @@ protokollieren, die Fragen dagegen nur insoweit, als das Protokoll dadurch
 an Klarheit gewinnt.
 
 3. Verhaftung, Untersuchungshaft, provisorische Freilassung, gerichtliche Kontrolle
-Art. 654
-A. Verhaftungsgründe
+Art. 654,11 A. Verhaftungsgründe
 Der Beschuldigte darf nur verhaftet werden, wenn ein schwerwiegendes Indiz
 ihn belastet und überdies eine der nachfolgenden Voraussetzungen vorliegt:
 a) wenn zu befürchten ist, dass sich der Beschuldigte der Untersuchung und
 der Strafe durch die Flucht entzieht. Die Flucht ist hauptsächlich dann zu
-befürchten, wenn der Beschuldigte einer mit Zuchthaus bestraften Tat bezichtigt wird, wenn er nicht in der Lage ist, seine Identität darzutun oder in
-der Schweiz keinen Wohnsitz hat;
+befürchten, wenn der Beschuldigte einer mit einer Freiheitsstrafe von mehr
+als einem Jahr bestraften Tat bezichtigt wird, wenn er nicht in der Lage ist,
+seine Identität darzutun oder in der Schweiz keinen Wohnsitz hat;
 b) wenn zu befürchten ist, dass der Beschuldigte die Untersuchung erschwert,
 indem er die Spuren der strafbaren Handlungen vernichtet oder mit Zeugen
 oder Mitangeklagten Abreden trifft;
@@ -939,11 +936,11 @@ b) berechtigt, ausser bei gegenteiligem Entscheid des Richters, seinen
 Anwalt oder einen Angehörigen unverzüglich über seine Lage zu unterrichten;
 c) auf sein Recht, die Antwort zu verweigern, aufmerksam zu machen
 (Art. 61 Ziff. 3);
+d) auf sein Verlangen vom Anstaltsarzt oder ausnahmsweise durch einen
+vom Untersuchungsrichter bezeichneten Arzt zu untersuchen.
 
 312.0
-- 24 d) auf sein Verlangen vom Anstaltsarzt oder ausnahmsweise durch einen
-vom Untersuchungsrichter bezeichneten Arzt zu untersuchen.
-Die Bekanntgabe der Rechte des Beschuldigten ist im Protokoll festzuhalten.
+- 24 Die Bekanntgabe der Rechte des Beschuldigten ist im Protokoll festzuhalten.
 2. Der Untersuchungsrichter oder die Polizei können die verhafteten Beschuldigten jederzeit der in Absatz 1 Buchstabe d vorgesehenen ärztlichen
 Untersuchung unterziehen; wenn sich der Betroffene weigert, wird dies im
 Dossier oder im Polizeirapport vermerkt.
@@ -981,23 +978,19 @@ den Verurteilten zu trennen.
 2. Seine Freiheit ist nur soweit einzuschränken, als es der Zweck der Haft
 erfordert.
 3. Er ist berechtigt, sich selbst zu verköstigen.
-
-312.0
-- 25 Art. 754
-C. Provisorische Freilassung Voraussetzungen
+Art. 754,11 C. Provisorische Freilassung - Voraussetzungen
 1. Sobald die Aufrechterhaltung der Untersuchungshaft für die Untersuchung
 nicht mehr nötig, noch sonst durch die Umstände gerechtfertigt ist, muss
-der Verhaftete freigelassen werden.
+
+312.0
+- 25 der Verhaftete freigelassen werden.
 2. Wurde die Haft angeordnet, um den Beschuldigten daran zu hindern, die
 Untersuchung zu erschweren, so soll sie in der Regel 30 Tage nicht übersteigen.
 Erachtet der Untersuchungsrichter eine Verlängerung als unerlässlich, so
 hat er dem Beschuldigten und seinem Vertreter den Grund dafür bekannt
 zu geben.
 3. Diese Verfügung kann durch Beschwerde angefochten werden.
-4. Wenn der Tatbestand anerkannt ist, der Beschuldigte eine Freiheitsstrafe
-zu gewärtigen hat, und wenn ihm wahrscheinlich der bedingte Strafvollzug
-nicht gewährt werden kann, so kann er die Beibehaltung der Untersuchungshaft beantragen. In diesem Fall kann mit seinem Einverständnis die
-Untersuchungshaft in einer Strafvollzugsanstalt verbüsst werden.
+4. Aufgehoben.
 Art. 76
 Freilassungsbegehren
 1. Der Beschuldigte kann jederzeit seine Freilassung verlangen.
@@ -1026,15 +1019,14 @@ Art. 80
 Freiwerden der Sicherheiten
 Die bestellten Sicherheiten werden frei, sobald die Haft sich nicht mehr rechtfertig, die Untersuchung zu einem Einstellungsbeschluss geführt hat, der Handel abgeschrieben oder der Angeklagte freigesprochen wird oder dieser sich
 stellt, um seine Strafe zu verbüssen.
-
-312.0
-- 26 Art. 81
-Verfall der Sicherheiten
+Art. 8111 Verfall der Sicherheiten
 1. Im Fall der Flucht verfallen die Sicherheiten.
-2. Mit den verfallenen Sicherheiten werden zuerst die Kosten, dann der Schaden und zuletzt die Busse bezahlt.
+2. Mit den verfallenen Sicherheiten werden zuerst die Kosten, dann der Schaden und zuletzt die Geldstrafe und die Busse bezahlt.
 3. Ein allfälliger Überschuss verfällt der Staatskasse, ist jedoch sofort zurückzuerstatten, wenn der Verurteilte sich vor Eintritt der Verjährung stellt, um
 seine Strafe zu verbüssen.
-Art. 82
+
+312.0
+- 26 Art. 82
 Entscheid über Freiwerden oder Verfall von Sicherheiten
 1. Zum Entscheid über Freiwerden oder Verfall der Sicherheiten ist die Behörde zuständig, vor der der Handel hängig ist oder zuletzt hängig war.
 2. Dieser Entscheid kann durch Beschwerde angefochten werden.
@@ -1066,9 +1058,6 @@ Gewalt zwangsweise vorgeführt werden.
 3. Ist die als Auskunftsperson einvernommene Person zur Verweigerung der
 Zeugenaussage berechtigt, so muss sie vom Richter auf ihr Auskunftsverweigerungsrecht aufmerksam gemacht werden.
 
-312.0
-- 27 -
-
 4. Zeugen
 Art. 84
 Zeugniszwang
@@ -1076,7 +1065,9 @@ Zeugniszwang
 2. Jede vorschriftsgemäss geladene Person ist zum Erscheinen verpflichtet,
 selbst wenn sie ihre Aussage verweigern kann.
 3. Der Zeuge, dem es wegen Krankheit oder Gebrechen unmöglich ist, vor
-Gericht zu erscheinen, wird in seiner Wohnung einvernommen.
+
+312.0
+- 27 Gericht zu erscheinen, wird in seiner Wohnung einvernommen.
 4. Die nicht im Kanton wohnsässigen Zeugen sind in der Regel rogatorisch
 einzuvernehmen.
 Art. 85
@@ -1111,14 +1102,14 @@ nichtig.
 Art. 90
 Identität und persönliche Verhältnisse
 1. Vor der Einvernahme macht der Richter die nötigen Feststellungen in Bezug auf die persönlichen Verhältnisse des Zeugen und seine Beziehungen
-
-312.0
-- 28 zum Beschuldigten und zum Geschädigten.
+zum Beschuldigten und zum Geschädigten.
 2. Hat ein Zeuge das Zeugnisverweigerungsrecht, so hat ihn der Richter auf
 diesen Umstand aufmerksam zu machen.
 Dieser Hinweis ist im Protokoll zu vermerken.
 Erklärt sich der Zeuge trotzdem zur Aussage bereit, so kann er diese Erklärung im Verlauf der Einvernahme widerrufen. Die vor dem Widerruf gemachten Aussagen verbleiben jedoch als gültig in den Akten.
-Art. 90a7,10
+
+312.0
+- 28 Art. 90a7,10
 Anonyme Zeugenaussage
 1. Macht der Zeuge glaubhaft, dass seine Aussage eine ernsthafte Gefährdung
 des Lebens oder der körperlichen Integrität seiner selbst oder seiner Angehörigen bewirken könnte, gibt er seine Identität nur dem Richter bekannt,
@@ -1153,22 +1144,22 @@ sind.
 5. In der Regel leistet der Zeuge den Eid bei seiner ersten Einvernahme.
 Wird der beeidigte Zeuge im gleichen Handel neuerdings verhört, so
 braucht er keinen neuen Eid zu leisten, wenn er unter dem bereits geleisteten Eid auszusagen erklärt.
-
-312.0
-- 29 Art. 93
+Art. 93
 Inhalt der Zeugenaussage
 1. Der Zeuge soll mündlich im Zusammenhang berichten und genau unterscheiden, was er von der Sache aus eigener Wahrnehmung weiss, und was
 er von andern darüber erfahren hat.
 2. Ist die Aussage unvollständig, unklar oder widerspruchsvoll, so stellt der
 Richter besondere Fragen.
 3. Verfängliche Fragen sind untersagt.
-Art. 94
+
+312.0
+- 29 Art. 94
 Sanktionen
 1. Der Richter kann den Zeugen, der ohne gesetzlichen Grund seine Aussage
 verweigert, in Haft setzten, jedoch nicht länger als 24 Stunden. Die
 Zwangshaft hört auf, wenn ihr Zweck erreicht wird.
 2. Beharrt der Zeuge trotz neuer Aufforderung bei seiner Weigerung, so belegt ihn der Richter mit einer Ordnungsbusse bis 300 Franken oder mit
-Haft bis zu z ehn Tagen.
+Haft bis zu zehn Tagen.
 3. Der Zeuge, der durch sein Verhalten den Gang der Untersuchung verzögert
 oder erschwert hat, hat die dadurch verursachten Kosten zu bezahlen.
 4. Der Zeuge, der ein falsches Zeugnis ablegt, wird im ordentlichen Verfahren nach Artikeln 307 und 308 StGB bestraft.
@@ -1193,10 +1184,7 @@ sind, so ist der Augenschein sofort vorzunehmen.
 4. Das Protokoll wird wenn nötig durch Skizzen, Pläne und Photographien
 ergänzt.
 
-312.0
-- 30 -
-
-6. Hausdurchsuchungen
+6. Ha usdurchsuchungen
 Art. 964
 Gegenstand und Vorgehen
 1. Jedermann hat Anspruch auf Achtung seiner Wohnung.
@@ -1204,7 +1192,9 @@ Ausser in Fällen der frischen Tat, darf kein Polizeibeamter ohne schriftliche E
 2. Besteht die Wahrscheinlichkeit, dass sich der Beschuldigte in einem Haus
 verbirgt oder sich dort Beweisgegenstände oder Tatspuren finden, so ist
 der Richter berechtigt, jenes zu durchsuchen.
-3. Zur Hausdurchsuchung ist der Inhaber oder sein Vertreter, in deren Abwesenheit ein Verwandter oder Hausgenosse, wenn möglich beizuziehen.
+
+312.0
+- 30 3. Zur Hausdurchsuchung ist der Inhaber oder sein Vertreter, in deren Abwesenheit ein Verwandter oder Hausgenosse, wenn möglich beizuziehen.
 4. Zur Nachtzeit darf eine Hausdurchsuchung nur bei dringender Gefahr stattfinden.
 5. Ist die Wohnung geschlossen, so verlangt der Richter Einlass. Bleibt diese
 Aufforderung erfolglos, so lässt er gewaltsam öffnen.
@@ -1235,9 +1225,7 @@ Durchführung
 1. Beschlagnahmte Gegenstände und Vermögenswerte werden dem Inhaber
 weggenommen und verwahrt oder auf andere Weise einer unbefugten Verfügung entzogen.
 2. Sie werden wenn möglich gesondert aufbewahrt und amtlich gekennzeichnet.
-
-312.0
-- 31 3. Es wird ein Verzeichnis davon angelegt, von dem der Inhaber eine Kopie
+3. Es wird ein Verzeichnis davon angelegt, von dem der Inhaber eine Kopie
 erhält.
 4. Widersetzt sich der Inhaber von Schriftstücken der Beschlagnahme, so
 werden sie versiegelt; das weitere Vorgehen richtet sich nach den Vorschriften über die Durchsuchung von Schriftstücken.
@@ -1245,7 +1233,9 @@ werden sie versiegelt; das weitere Vorgehen richtet sich nach den Vorschriften �
 können entweder vorzeitig freihändig verwertet werden, sofern eine Rückerstattung aus rechtlichen oder tatsächlichen Gründen nicht in Frage
 kommt, oder können bereits während der Voruntersuchung mit Entscheid
 des Richters und der Zustimmung des Staatsanwaltes zerstört werden.
-Wenn im zweiten Fall das Endurteil oder der instanzabschliessende Verfahrensentscheid feststellt, dass die Vernichtung nicht rechtens war, und
+
+312.0
+- 31 Wenn im zweiten Fall das Endurteil oder der instanzabschliessende Verfahrensentscheid feststellt, dass die Vernichtung nicht rechtens war, und
 dass der betroffene Gegenstand zulässig war, wird der Gegenstand auf Gesuch des Betroffenen zum Markwert ersetzt; die Berufung ist möglich. Das
 Gesuch muss innert 60 Tagen nach Inkrafttreten des Urteils oder des Entscheids der Unzulässigkeit der Strafe in zweifacher Ausführung eingereicht
 werden.
@@ -1268,17 +1258,16 @@ entschädigt, soweit dies angemessen erscheint.
 6. Die Bestimmungen über die Einziehung und den Verfall an den Staat bleiben vorbehalten.
 Art. 1017 Postsendungen und Postguthaben
 1. Jedermann hat Anspruch auf Achtung seines Briefverkehrs.
-2. Die Post- und Telegraphenverwaltung hat Postsendungen und Postgutha-
-
-312.0
-- 32 ben, die an den Beschuldigten gerichtet sind, die offenbar von ihm herrühren oder deren Inhaber er ist, auf Anordnung des Richters anzuhalten und
+2. Die Post- und Telegraphenverwaltung hat Postsendungen und Postguthaben, die an den Beschuldigten gerichtet sind, die offenbar von ihm herrühren oder deren Inhaber er ist, auf Anordnung des Richters anzuhalten und
 ihm auszuliefern, wenn er annimmt, dass diese für die Untersuchung von
 Bedeutung sind.
 Art. 1027 Zufallsfunde
 1. Werden bei einer Durchsuchung Gegenstände oder Spuren gefunden, die
 mit der abzuklärenden Tat in keinem Zusammenhang stehen, aber auf andere begangene Verbrechen oder Vergehen hindeuten, sind sie sicherzustellen.
 2. Die Gegenstände sind mit einem Bericht der zuständigen Behörde zu
-übermitteln. Kommt es zu keinem Strafverfahren, sind die Gegenstände
+
+312.0
+- 32 übermitteln. Kommt es zu keinem Strafverfahren, sind die Gegenstände
 zurückzugeben.
 
 8. Durchsuchung von Papieren und anderen Informationsträgern
@@ -1305,17 +1294,17 @@ Teile davon auszuscheiden, die geschützte Daten enthalten.
 9. Amtliche Überwachung 2
 Art. 103a4 Amtliche Überwachung des Angeschuldigten oder Verdächtigen
 Der Untersuchungsrichter kann den Post-, Telefon- und Telegrafenverkehr
-sowie die Übermittlung von Nachrichten durch Datenverarbeitung, Telekopierer oder gleichartige Verfahren eines Angeschuldigten oder eines Verdächti-
-
-312.0
-- 33 gen überwachen oder technische Überwachungsgeräte einsetzen, wenn:
+sowie die Übermittlung von Nachrichten durch Datenverarbeitung, Telekopierer oder gleichartige Verfahren eines Angeschuldigten oder eines Verdächtigen überwachen oder technische Überwachungsgeräte einsetzen, wenn:
 a) ein Verbrechen oder ein Vergehen, dessen Schwere oder Eigenart den Eingriff rechtfertigt, oder eine mit Hilfe der vorgenannten technischen Mittel
 begangene Straftat verfolgt wird und wenn;
 b) bestimmte Tatsachen die zu überwachende Person als Täter oder Teilnehmer verdächtig machen und wenn;
 c) die notwendigen Ermittlungen oder die Überwachung wesentlich erschwert
 würden oder andere Untersuchungshandlungen erfolglos geblieben sind.
 Art. 103b7 Amtliche Überwachung von Drittpersonen
-1. Sind die Voraussetzungen beim Angeschuldigten oder Verdächtigen erfüllt, so können Drittpersonen überwacht werden, wenn aufgrund bestimmter Tatsachen angenommen werden muss, dass sie für ihn bestimmte oder
+1. Sind die Voraussetzungen beim Angeschuldigten oder Verdächtigen er-
+
+312.0
+- 33 füllt, so können Drittpersonen überwacht werden, wenn aufgrund bestimmter Tatsachen angenommen werden muss, dass sie für ihn bestimmte oder
 von ihm herrührende Mitteilungen entgegennehmen oder weitergeben.
 2. Der Telefonanschluss von Drittpersonen kann stets überwacht werden,
 wenn es wahrscheinlich ist, dass der Angeschuldigte oder Verdächtige ihn
@@ -1342,9 +1331,7 @@ Art. 103e4 Dauer der Überwachungsmassnahmen
 denn, der Präsident der Strafkammer setze eine kürzere Dauer fest.
 2. Sie kann unter den gleichen Voraussetzungen und nach dem gleichen Verfahren verlängert werden. Die Verlängerungsverfügung ist aber dem Präsidenten der Strafkammer mit den Akten und der Begründung zehn Tage vor
 Ablauf der Frist zur Genehmigung einzureichen.
-
-312.0
-- 34 3. Der Untersuchungsrichter hat die Überwachung unverzüglich einzustellen,
+3. Der Untersuchungsrichter hat die Überwachung unverzüglich einzustellen,
 wenn ihre Genehmigung oder Verlängerung verweigert wird oder ihre
 Voraussetzungen für die Durchführung nicht mehr vorliegen.
 Art. 103f4,7 Verwendung der Überwachungsergebnisse
@@ -1352,7 +1339,10 @@ Art. 103f4,7 Verwendung der Überwachungsergebnisse
 Original oder in Abschrift, zu den Gerichtsakten, wenn sie für die Wahrheitsfindung in der hängigen Strafsache notwendig sind.
 2. Die Aufzeichnungen und die Belege werden dem Untersuchungsrichter
 erst dann zugestellt, wenn der Präsident der Strafkammer einen endgültigen Genehmigungsentscheid erlassen hat.
-3. In den Gerichtsakten dürfen weder Aufzeichnungen noch Belege von Personen stehen, die das Zeugnis verweigern können oder von der Zeugnispflicht befreit sind.
+3. In den Gerichtsakten dürfen weder Aufzeichnungen noch Belege von Personen stehen, die das Zeugnis verweigern können oder von der Zeugnis-
+
+312.0
+- 34 pflicht befreit sind.
 4. Postsendungen und Postguthaben der überwachten Person können gemäss
 Artikel 101 der StPO beschlagnahmt werden. Andernfalls werden sie dem
 Adressaten ausgehändigt, sobald es der Stand des Verfahrens erlaubt.
@@ -1382,14 +1372,15 @@ Art. 103i 7 Geheimhaltung des Verfahrens, Rechtsmittel
 3. Er darf von dieser Mitteilung nur absehen, wenn wesentliche öffentliche
 Interessen die Geheimhaltung erfordern. Er holt dafür die Genehmigung
 des Präsidenten der Strafkammer ein.
-
-312.0
-- 35 4. Verweigert der Untersuchungsrichter auf Anfrage die Auskunft, ob eine
+4. Verweigert der Untersuchungsrichter auf Anfrage die Auskunft, ob eine
 Überwachung erfolgt sei, so kann der Betroffene innert zehn Tagen bei der
 Strafkammer Beschwerde erheben.
 5. Die der betroffenen Person angezeigte amtliche Überwachung kann Gegenstand einer Beschwerde an die Strafkammer bilden; in seiner Mitteilung führt der Untersuchungsrichter das Rechtsmittel auf.
 6. Die tatsächlich abgehörten Mitbenützer des überwachten Anschlusses können in gleicher Weise Beschwerde führen wie die von der amtlichen Massnahme betroffene Person.
 7. Das Kantonsgericht erstattet jährlich Bericht über Anzahl und Art der vorgenommenen amtlichen Überwachungen.
+
+312.0
+- 35 -
 
 10. Einsatz eines V-Mannes
 Art. 103k4,7,10
@@ -1419,11 +1410,7 @@ Art. 104 Aufgabe
 von Bedeutung sind, besondere Kenntnisse erfordert, so sind Sachverständige zu ernennen.
 2. Sachverständige müssen beigezogen werden, wenn über die Zurechnungsfähigkeit des Beschuldigten Zweifel bestehen. Auf Vorschlag des Arztes
 kann der Beschuldigte zur Beobachtung in eine Heilanstalt verbracht werden. Dieser Aufenthalt dauert in der Regel längstens sechs Wochen.
-
-312.0
-- 36 7
-
-Art. 105 Wahl
+Art. 1057 Wahl
 1. Der Richter ernennt einen oder mehrere Sachverständige und teilt deren
 Namen den Parteien mit. Die Bestimmungen über den Ausstand sind auf
 den Sachverständigen anwendbar.
@@ -1432,7 +1419,9 @@ Art. 106 Beeidigung
 1. Der Sachverständige wird aufgefordert, sein Gutachten nach bestem Wissen und Gewissen abzugeben; er tut es unter der Drohung des Strafgesetzbuches. Der Richter kann ihn von sich aus oder auf Begehren der Parteien
 vereidigen.
 2. Die Eidesformel enthält das Versprechen des Sachverständigen, die ihm
-übertragene Aufgabe nach bestem Wissen und Gewissen zu erfüllen.
+
+312.0
+- 36 übertragene Aufgabe nach bestem Wissen und Gewissen zu erfüllen.
 3. Sachverständige, die einen Amtseid geleistet haben oder deren Beeidigung
 infolge besonderen technischen Wissens als überflüssig erscheint, sind der
 Eidesleistung enthoben.
@@ -1455,9 +1444,6 @@ Art. 110 Sanktionen
 wie ein widerspenstiger Zeuge bestraft.
 2. Der Sachverständige, der ein falsches Gutachten erstattet, wird im ordentlichen Verfahren nach Artikeln 307 und 308 StGB bestraft.
 
-312.0
-- 37 -
-
 12. Schluss der Untersuchung
 Art. 1114
 Schlussverfügung
@@ -1470,7 +1456,10 @@ Art. 1127 Zulassungsbeschluss und Einstellung des Verfahrens
 1. Bei einem Antragsdelikt oder einer Übertretung, die in die Zuständigkeit
 des Bezirksrichters fallen, verfährt der Untersuchungsrichter wie folgt:
 a) Genügen seiner Ansicht nach die von der Untersuchung erbrachten Beweise zur Feststellung der strafbaren Handlung und des Täters, so erlässt er einen Zulassungsbeschluss an den Bezirksrichter.
-Dieser Beschluss bezeichnet den Beschuldigten, die ihm zur Last gelegten Tatsachen, deren juristische Qualifikation und die anwendbaren Bestimmungen des Strafgesetzes.
+Dieser Beschluss bezeichnet den Beschuldigten, die ihm zur Last geleg-
+
+312.0
+- 37 ten Tatsachen, deren juristische Qualifikation und die anwendbaren Bestimmungen des Strafgesetzes.
 Der Zulassungsbeschluss darf keine anderen Tatsachen aufführen, als
 die in der Anschuldigungsverfügung enthaltenen.
 Dieser Beschluss kann nicht weitergezogen werden.
@@ -1493,10 +1482,8 @@ a) Zusammen mit seinem Entscheid über den Abschluss der Untersuchung
 überweist der Untersuchungsrichter dem Staatsanwalt die Akten.
 b) Der Staatsanwalt prüft die Akten, die ihm vom Untersuchungsrichter
 zugestellt wurden. Er kann eine Ergänzung der Untersuchung innert 60
-Tagen seit Erhalt der Akten verlangen; andernfalls verfällt diese Möglichkeit zu diesem Verfahrenszeitpunkt.
-
-312.0
-- 38 c) Bei ausreichendem Schuldverdacht verfasst der Staatsanwalt den Überweisungsbeschluss.
+Tagen seit Erhalt der Akten verlangen; andernfalls verfällt diese Möglichkeit zu diesem Verfahrenszeitpunkt .
+c) Bei ausreichendem Schuldverdacht verfasst der Staatsanwalt den Überweisungsbeschluss.
 Der Überweisungsbeschluss bezeichnet den Beschuldigten, die ihm zur
 Last gelegten Tatsachen, deren juristische Qualifikation und die Bestimmungen des Strafgesetzes, die anwendbar scheinen. Der Überweisungsbeschluss wird in ebenso vielen Paragraphen abgefasst wie zur
 Last gelegte Straftaten bestehen. Jede sich auf eine Straftat beziehende
@@ -1506,7 +1493,10 @@ Beweismittel.
 Der Staatsanwalt bestimmt das zuständige Gericht, namentlich nach der
 gegen den Beschuldigten aufgrund der gesamten Umstände voraussichtlich zu verhängenden Strafe.
 Auf Gesuch einer Partei an den Untersuchungsrichter innert der Frist
-von zehn Tagen seit Zustellung des Überweisungsbeschlusses findet eine ergänzende Untersuchung statt (Art. 58) über die im Überweisungsbeschluss aufgeführten Tatsachen und die Beurteilung, welche in der
+von zehn Tagen seit Zustellung des Überweisungsbeschlusses findet ei-
+
+312.0
+- 38 ne ergänzende Untersuchung statt (Art. 58) über die im Überweisungsbeschluss aufgeführten Tatsachen und die Beurteilung, welche in der
 Anschuldigungsverfügung noch nicht enthalten waren. Der Entscheid,
 welcher eine Ergänzung der Untersuchung ablehnt, kann mit Beschwerde angefochten werden.
 d) Erachtet der Staatsanwalt die Erhebung der Anklage als unbegründet,
@@ -1530,9 +1520,7 @@ erlittene Benachteiligungen auszurichten. Diese Entschädigung kann ej doch ganz
 Untersuchung durch sein eigenes Verschulden verursacht, oder wenn er
 das Verfahren grundlos behindert oder verzögert hat. Im weiteren sind die
 Bestimmungen des Obligationenrechts analog anwendbar.
-
-312.0
-- 39 Wenn der Inhaber eines beschlagnahmten Gegenstandes oder einer durchsuchten Unterkunft nicht beschuldigt wurde, so hat dieser Anspruch auf eine Entschädigung, wenn er ohne Verschulden seinerseits einen materiellen
+Wenn der Inhaber eines beschlagnahmten Gegenstandes oder einer durchsuchten Unterkunft nicht beschuldigt wurde, so hat dieser Anspruch auf eine Entschädigung, wenn er ohne Verschulden seinerseits einen materiellen
 Schaden erlitten hat.
 2. Die Strafkammer des Kantonsgerichtes entscheidet im Beschwerdeverfahren.
 Das entsprechende Gesuch ist innert 60 Tagen nach Eintritt der Rechtskraft
@@ -1544,7 +1532,9 @@ Kantons.
 5. Der Kläger oder Anzeiger, den ein Verschulden trifft, kann zum ganzen
 oder teilweisen Ersatz dieser Entschädigung verurteilt werden; er ist jedoch
 anzuhören.
-6. Vorbehalten bleibt die Gesetzgebung über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger.
+
+312.0
+- 39 6. Vorbehalten bleibt die Gesetzgebung über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger.
 Art. 115 Neues Verfahren
 Nach Erlass einer Einstellungsverfügung kann das Verfahren wegen der gleichen Tat nur dann wieder aufgenommen werden, wenn neue Beweismittel
 entdeckt worden sind.
@@ -1569,9 +1559,7 @@ Zeugen, so lässt ihn der Bezirksrichter oder der Präsident vorher aufnehmen.
 2. Die Parteien werden womöglich eingeladen, der Aufnahme beizuwohnen.
 Tun sie es nicht, so erhalten sie vor der Hauptverhandlung eine Abschrift
 des Protokolls.
-
-312.0
-- 40 3. Die Bestimmungen des Bundesgesetzes über die Hilfe an Opfer von Straftaten betreffend den Schutz der Persönlichkeit von Kindern als Opfer einer
+3. Die Bestimmungen des Bundesgesetzes über die Hilfe an Opfer von Straftaten betreffend den Schutz der Persönlichkeit von Kindern als Opfer einer
 Straftat bleiben vorbehalten.
 Art. 1184 Vorladungen
 1. Der Bezirksrichter oder der Präsident setzt Ort, Tag und Stunde der Hauptverhandlung fest. Er benachrichtigt davon die Parteien und ihre Vertreter.
@@ -1583,7 +1571,9 @@ zuzustellen.
 Art. 119 Akten
 Vom Tag der Vorladung an liegen die Akten beim Gericht zur Einsicht der
 Parteien auf.
-Art. 120 Befugnisse des Präsidenten
+
+312.0
+- 40 Art. 120 Befugnisse des Präsidenten
 Solange ein Prozess vor einem Gericht hängig ist, hat dessen Leitung der Präsident des Gerichts; er trifft alle Massnahmen, die nicht in die Zuständigkeit
 des Gerichts fallen.
 Art. 1214
@@ -1609,9 +1599,7 @@ Art. 1234 Aufgabe des Präsidenten
 nicht Folge leisten, aus der Sitzung weisen lassen. Er kann auf der Stelle
 Haft bis zu 48 Stunden oder Busse bis zu 500 Franken aussprechen. Seine
 Entscheide unterliegen nicht der Beschwerde, ausgenommen die Haft- oder
-
-312.0
-- 41 Bussenentscheide (Art. 194ter).
+Bussenentscheide (Art. 194ter).
 5. Die Verhandlung findet nach seiner Anordnung unter Ausschluss der Öffentlichkeit statt, wenn die guten Sitten, die öffentliche Ordnung oder ein
 anderes überwiegendes öffentliches oder privates Interesse dies verlangen.
 Art. 1244 Anwesenheit der Parteien Anwesenheit des Angeklagten
@@ -1622,7 +1610,9 @@ durch den Gerichtspräsidenten von der Pflicht der Hauptverhandlung beizuwohnen 
 4. War der Angeklagte ohne sein Verschulden am Erscheinen verhindert, so
 kann er innert zehn Tagen seit Wegfall des Hindernisses beim urteilenden
 Gericht die Wiedereinsetzung in den vorigen Stand beantragen. Die Bestimmungen über die Wiederherstellung einer Frist sind anwendbar.
-Art. 1254 Anwesenheit des Staatsanwalts und des Verteidigers
+
+312.0
+- 41 Art. 1254 Anwesenheit des Staatsanwalts und des Verteidigers
 1. Bleiben der Staatsanwalt oder der Verteidiger aus, so vertagt das Gericht
 die Verhandlung, wenn deren Anwesenheit erforderlich ist.
 2. In der Regel können die Verhandlungen nur einmal vertagt werden.
@@ -1644,10 +1634,7 @@ der Zeugen geschehen. Die Parteien können auf das Verlesen des Überweisungsbes
 Art. 1284 Vorfragen
 1. Das Gericht prüft von Amtes wegen, ob die Voraussetzungen für die Geltendmachung des öffentlichen Strafanspruchs vorliegen.
 2. Die Parteien werden zur Erklärung aufgefordert, ob sie Einreden erheben,
-wie Verjährung, abgeurteilte Sache oder andere Vorfragen, wie Beanstan-
-
-312.0
-- 42 dungen über die Zuständigkeit oder die Zusammensetzung des Gerichts,
+wie Verjährung, abgeurteilte Sache oder andere Vorfragen, wie Beanstandungen über die Zuständigkeit oder die Zusammensetzung des Gerichts,
 Beweisergänzungsanträge oder Vertagen der Verhandlung.
 3. Vorbehalten bleibt das Recht der Parteien, bis zum Schluss der Hauptverhandlung die Einreden der abgeurteilten Sache und der Verjährung sowie
 die erst im weitern Verlauf der Hauptverhandlung auftretenden Mängel des
@@ -1659,7 +1646,9 @@ Art. 1298 Einvernahme der Parteien
 Anzeiger.
 2. Dann frägt er den Angeklagten, was er auf die Anklage zu sagen habe.
 3. Die Bestimmungen des Bundesgesetzes über die Hilfe an Opfer von Straftaten betreffend den Schutz der Persönlichkeit von Kindern als Opfer einer
-Straftat bleiben vorbehalten.
+
+312.0
+- 42 Straftat bleiben vorbehalten.
 Art. 1308 Einvernahme der Zeugen und der Sachverständigen
 1. Die Zeugen werden in der vom Präsidenten bestimmten Reihenfolge, die
 auf Begehren des Angeklagten vorgeladenen in der Regel zuletzt verhört.
@@ -1680,9 +1669,7 @@ Aufgehoben
 Art. 131 Fragen der Richter und der Parteien
 1. Die Richter und die Parteien haben das Recht, an die Zeugen und Sachverständigen durch den Präsidenten weitere Fragen stellen zu lassen, die zur
 Abklärung des Sachverhalts dienen können. Der Präsident kann ihnen gestatten, die Fragen selber zu stellen.
-
-312.0
-- 43 2. Gleicherweise können auch dem Angeklagten Fragen gestellt werden.
+2. Gleicherweise können auch dem Angeklagten Fragen gestellt werden.
 3. Ist die Zulässigkeit einer Frage bestritten, so entscheidet das Gericht.
 Art. 1324 Verlesen von Beweisurkunden und Protokollen
 1. Urkunden und Augenscheinprotokolle werden verlesen. Die Parteien können darauf verzichten.
@@ -1694,7 +1681,9 @@ Zeugen verzichtet haben.
 Art. 133 Protokoll der Hauptverhandlung
 1. Die Erklärungen der Parteien und die Zeugenaussagen nimmt der Gerichtsschreiber zusammengefasst zu Protokoll.
 Sind sie schon aufgenommen, so genügt ein Hinweis auf das Protokoll der
-Untersuchung.
+
+312.0
+- 43 Untersuchung.
 2. Der Präsident kann von Amtes wegen oder auf Antrag einer Partei einen
 Sachverhalt, eine Erklärung oder eine Aussage ausführlich wiedergeben
 lassen, dies besonders wenn ein Zeuge seine Aussage abändert oder ergänzt. Der Betreffende hat die Erklärung oder Aussage im Protokoll neu zu
@@ -1716,9 +1705,7 @@ die in der Anklage nicht berücksichtigt wurde, oder stellt die Tat eine andere 
 die neuen Anklagen vom Präsidenten ausdrücklich angezeigt.
 Das Protokoll erwähnt diese Anzeige, welche als Abänderung der Anklage
 gilt.
-
-312.0
-- 44 2. Wird die Anklage im Verlauf der Verhandlung erweitert oder berichtigt, so
+2. Wird die Anklage im Verlauf der Verhandlung erweitert oder berichtigt, so
 muss der Angeklagte Gelegenheit erhalten, seine Verteidigung neu vorzubereiten. Erachtet das Gericht nach Anhörung der Parteien es als notwendig, so kann es die Verhandlung vertagen, um die Untersuchung zu ergänzen (Art. 58). In der Regel ist über alles, was Gegenstand der Anklage bildet, in einem einzigen Urteil zu befinden.
 3. Das Gericht leitet die Akten an das höhere Gericht, wenn durch die Änderung der Anklage dieses zuständig wird.
 Wird dagegen infolge solcher Änderung eine untere Instanz zuständig, so
@@ -1730,7 +1717,9 @@ Vor Kantonsgericht ist der Bericht und Antrag des Staatsanwaltes deutsch
 oder französisch.
 2. Dann hat die Zivilpartei das Wort.
 3. Hierauf folgt die Verteidigung.
-4. Jede Partei hat das Recht zu einem zweiten Vortrag.
+
+312.0
+- 44 4. Jede Partei hat das Recht zu einem zweiten Vortrag.
 Treten für verschiedene Angeklagte mehrere Verteidiger auf, so kann ihnen der Präsident einen zweiten Vortrag gestatten, auch wenn der Staatsanwalt und der Geschädigte auf einen solchen verzichtet haben.
 5. Der Angeklagte hat immer zuletzt das Wort.
 6. Je nachdem kann der Präsident die Dauer der Vorträge beschränken.
@@ -1752,9 +1741,7 @@ b) über die Schuld des Angeklagten;
 c) über die zu verhängende Strafe;
 d) gegebenenfalls über die Anträge der Zivilpartei.
 5. Der Präsident spricht sich als letzter aus.
-
-312.0
-- 45 6. Das Urteil wird mit einfacher Stimmenmehrheit gefasst.
+6. Das Urteil wird mit einfacher Stimmenmehrheit gefasst.
 7. Das Gericht kann auf die öffentliche Klage unter den in Artikel 46bis festgelegten Bedingungen verzichten.
 Art. 1407 Inhalt des Urteils
 1. Das Urteil soll anführen:
@@ -1770,7 +1757,9 @@ Massnahmen, sowie die angewendeten gesetzlichen Bestimmungen;
 2. beim Freispruch: die Feststellung, dass die Tat nicht erwiesen oder
 nicht strafbar ist, oder dass nicht feststeht, dass der Angeklagte der
 Täter ist;
-3. bei Verzicht auf die öffentliche Klage: die Feststellung, dass einer
+
+312.0
+- 45 3. bei Verzicht auf die öffentliche Klage: die Feststellung, dass einer
 der in Artikel 46bis Ziffer 1 enthaltenen Umstände vorliegt;
 f) gegebenenfalls den begründeten Entscheid über die Anträge der Zivilpartei;
 g) den begründeten Entscheid über die Kosten;
@@ -1778,12 +1767,12 @@ h) den Urteilsspruch.
 2. Bei Vermögensdelikten ist die Rückerstattung der Gegenstände oder Vermögenswerte, die sich im Besitz des Angeklagten befinden, selbst dann zu
 verfügen, wenn sich der Geschädigte nicht als Zivilpartei gestellt hat.
 3. Das Urteil muss vom Präsidenten und Gerichtsschreiber unterzeichnet sein.
-Art. 1414
-Entschädigung an den freigesprochenen Angeklagten
+Art. 1414,11
+Entschädigung an den freigesprochenen Angeklagt en
 1. Im Falle eines Freispruchs spricht das endgültig urteilende Gericht dem
 Angeklagten, der dies verlangt, eine Entschädigung zu.
-Wenn es die Billigkeit erfordert, wird eine Entschädigung ebenfalls demjenigen zugesprochen, der lediglich zu einer Busse oder zu einer Freiheitsstrafe, deren Dauer geringer ist als die ausgestandene Untersuchungshaft,
-verurteilt wurde.
+Wenn es die Billigkeit erfordert, wird eine Entschädigung ebenfalls demjenigen zugesprochen, der lediglich zu einer Geldstrafe, zu einer Busse oder
+zu einer Freiheitsstrafe, deren Dauer geringer ist als die ausgestandene Untersuchungshaft, verurteilt wurde.
 2. Die Bestimmungen über die Zusprechung einer Entschädigung bei einem
 Einstellungsentscheid sind anwendbar.
 Art. 1424,7 Zustellung des Dispositivs und des Urteils
@@ -1792,9 +1781,7 @@ Gründen des Geschäftsverzeichnisses nicht unverzüglich erfolgen, so können d
 Tag und die Stunde der Urteilseröffnung bekannt.
 Im Einverständnis der Parteien kann ihnen das Dispositiv schriftlich und in
 derselben Frist zugestellt werden.
-
-312.0
-- 46 Auf Gesuch hin kann jede sich über ein berechtigtes Interesse ausweisende
+Auf Gesuch hin kann jede sich über ein berechtigtes Interesse ausweisende
 Person gemäss den vom Richter festgelegten Modalitäten Kenntnis vom
 Urteilsdispositiv erhalten. Der Letztgenannte hat sich vorgängig zu vergewissern, dass die Parteien das Dispositiv erhalten haben oder dass dieses
 durch Veröffentlichung mitgeteilt wurde.
@@ -1805,14 +1792,18 @@ Die Rechtsmittelfristen laufen vom Tag dieser Zustellung.
 
 4. Teil: Besondere Prozessverfahren
 1. Kapitel: Der Strafbefehl
-Art. 1431,4,7
+Art. 1431,4,7,11
 Der Strafbefehl
 1. Der Untersuchungsrichter kann bei den von ihm untersuchten und beurteilten Straftaten und Vergehen einen Strafbefehl erlassen, wenn der Tatbestand insbesondere durch das Geständnis des Angeschuldigten oder durch
-die Feststellung eines vereidigten Beamten hinreichend erwiesen ist, und
+
+312.0
+- 46 die Feststellung eines vereidigten Beamten hinreichend erwiesen ist, und
 wenn der Untersuchungsrichter eine Gefängnisstrafe bis zu sechs Monaten
-oder Haft, oder eine Busse nicht über 10 000 Franken als angemessen erachtet.
-Die Busse kann mit einer Freiheitsstrafe verbunden werden.
-Der Untersuchungsrichter kann ebenfalls eine Nebenstrafe oder eine Massnahme im Sinne der Artikel 57 bis 61 StGB aussprechen.
+oder eine Geldstrafe von höchstens 10'000 Franken oder eine Busse als angemessen erachtet.
+Die Geldstrafe oder die Busse kann mit einer Freiheitsstrafe verbunden
+werden.
+Der Untersuchungsrichter kann ebenfalls eine Massnahme im Sinne der
+Artikel 66 bis 73 StGB aussprechen.
 2. Der Untersuchungsrichter tritt auf zivilrechtliche Ansprüche nur ein, wenn
 der Fall einfach ist und der Streitwert 10 000 Franken nicht erreicht.
 3. Im Einverständnis mit der Staatsanwaltschaft und der Zivilpartei kann der
@@ -1834,9 +1825,7 @@ i) das Datum und die Unterschrift des Richters.
 Art. 1457 Bekanntmachung
 1. Der Strafbefehl wird den einspracheberechtigten Parteien in der in Artikel
 18 vorgesehenen Form zugestellt.
-
-312.0
-- 47 2. Auf Gesuch hin kann jede sich über ein rechtmässiges Interesse ausweisende Person gemäss den vom Richter festgelegten Modalitäten Kenntnis
+2. Auf Gesuch hin kann jede sich über ein rechtmässiges Interesse ausweisende Person gemäss den vom Richter festgelegten Modalitäten Kenntnis
 vom Dispositiv des Strafbefehls erhalten.
 Art. 1461,4,7
 Anfechtung
@@ -1850,12 +1839,14 @@ Wenn die Einsprache nur den Zivilpunkt betrifft, so sind die Bestimmungen der Zi
 vorgängigen Vermittlungsversuch befreit.
 4. Der angefochtene Strafbefehl kann als Überweisungsbeschluss dienen.
 5. Die Einsprache gegen einen Strafbefehl, der gegen einen Abwesenden
-erlassen wurde, richtet sich nach den Bestimmungen über die Erhebung
+
+312.0
+- 47 erlassen wurde, richtet sich nach den Bestimmungen über die Erhebung
 (Art. 164).
 Art. 147 Vollstreckung
 Wird der Strafbefehl nicht angefochten, so wird er wie ein Urteil vollstreckt.
 
-2. Kapitel: Verfahren gegen Kinder und Jugendliche
+2. Kapitel: Verfahren gegen Jugendliche
 Art. 148 Abweichung von der StPO
 Das Verfahren für die von Kindern oder Jugendlichen begangenen strafbaren
 Handlungen richtet sich in Abweichung von den Bestimmungen der StPO
@@ -1872,46 +1863,76 @@ Gesundheitszustand, körperliche und geistige Entwicklung, Vorleben, Erziehung s
 Einblick zu gewinnen, kann der Richter an die Verwaltungsbehörden, besonders Vormundschafts- und Schulbehörden, gelangen und die besonderen kantonalen Dienststellen in Anspruch nehmen.
 4. Im Übrigen wird die Untersuchung gemäss den Artikeln 83 und 90 StGB
 durchgeführt.
-
-312.0
-- 48 4
-
-Art. 150 Staatsanwalt
-1. Der Staatsanwalt nimmt an der Untersuchung und den Verhandlungen über
-die von Kindern und Jugendlichen begangenen strafbaren Handlungen teil,
-wenn er annimmt, dass das öffentliche Interesse seine Intervention rechtfertigt. Er ist in jedem Fall befugt, die Akten einzusehen.
-2. Der Jugendrichter übermittelt ihm die Entscheide zur Eröffnung der Untersuchung, welche von Amtes wegen weitergeführt werden.
+Art. 1504,12 Staatsanwaltschaft
+1. Im Jugendstrafverfahren greift die Staatsanwaltschaft von Amtes wegen in
+jenen Fällen ein, wo die Anwendung von Artikel 25 Absatz 2 JStG in Betracht gezogen wird.
+2. In allen anderen Fällen kann die Staatsanwaltschaft eingreifen, wenn sie es
+für notwendig erachtet oder wenn der Jugendrichter oder das Jugendgericht
+sie dazu angeht.
+3. Greift die Staatsanwaltschaft im Jugendstrafverfahren ein, so erhält sie
+Parteistellung.
+4. Der Jugendrichter übermittelt der Staatsanwaltschaft die Entscheide zur
+Eröffnung der Untersuchung, welche von Amtes wegen weitergeführt werden.
 Art. 151 Zustellungen
 Jede Zustellung an einen Minderjährigen geht gleichzeitig auch an seinen
 gesetzlichen Vertreter. Diesem stehen alle Rechte zu, die das vorliegende Gesetz dem Beschuldigten einräumt.
-Art. 152 Verhaftung
+
+312.0
+- 48 Art. 152 Verhaftung
 Der Vollzug der Vorführungs- und Haftbefehle erfolgt in der Regel durch
 Polizeibeamte in Zivil.
-Art. 153 Untersuchungs- und Sicherungshaft
-1. Kinder und Jugendliche dürfen nur dann in Untersuchungshaft gesetzt
-werden, wenn es die Untersuchung dringend verlangt und andere Massnahmen dem Fall nicht gerecht werden.
-2. Kinder oder Jugendliche dürfen nicht mit Erwachsenen zusammen in Haft
-gehalten werden.
+Art. 15312 Untersuchungshaft
+1. Die Untersuchungshaft wird nicht angeordnet, wenn das angestrebte Ziel
+anders erreicht werden kann, namentlich durch vorsorgliche Schutzmassnahmen, Hinterlegung einer Sicherheit, die vorläufige Einziehung von
+Schriftstücken, Hausarrest, Mitteilungsverbot, Beschlagnahme von Kommunikationsgeräten oder durch die Verpflichtung, sich regelmässig bei einer Behörde zu melden.
+2. Der Entscheid wird schriftlich begründet.
+3. Der beschuldigte Jugendliche wird innert 48 Stunden seit seiner Verhaftung durch die Polizei vom Jugendrichter angehört.
+4. Während der Untersuchungshaft wird der Jugendliche von den Erwachsenen getrennt. Eine angemessene Betreuung wird ihm zugesichert.
+5. Im Rahmen des Möglichen und je nach Dauer seines Aufenthaltes kann der
+Jugendliche auf seinen Antrag hin eine Beschäftigung ausüben.
+6. Die Freiheit des Jugendlichen wird nicht mehr als notwendig eingeschränkt. Der Jugendliche wird in Freiheit entlassen, sobald die Gründe der
+Untersuchungshaft wegfallen.
+Art. 153bis12 Verteidigung
+1. Während des Untersuchungs- und des Urteilsverfahrens haben der Jugendliche und seine gesetzlichen Vertreter jederzeit das Recht, einen Verteidiger zu bestellen.
+2. In den von Artikel 49 vorgesehenen Fällen dieses Gesetzes und in den von
+Artikel 40 JStG vorgesehenen Fällen muss der angeschuldigte Jugendliche
+von einem Verteidiger verbeiständet werden.
+3. Der amtliche Verteidiger kann vom Jugendlichen und seinen gesetzlichen
+Vertretern bezeichnet werden; wird keiner bezeichnet, wird er durch den
+Jugendrichter bestimmt.
 Art. 154 Trennung der Händel
 In der Regel ist das Verfahren, in das Kinder oder Jugendliche mit Erwachsenen verstrickt sind, getrennt durchzuführen.
 Art. 155 Stellung des Geschädigten
 1. Der Geschädigte nimmt am Verfahren nicht teil.
 2. Sofern die zivilrechtlichen Ansprüche eine besondere Instruktion verlangen, kann sich der Geschädigte nicht als Zivilpartei stellen.
-Art. 156 Hauptverhandlung
-1. Erachtet der Präsident die Schlussverhandlung als notwendig, so lädt er
-den Beschuldigten und seinen gesetzlichen Vertreter dazu vor.
+Art. 15612 Hauptverhandlung
+1. Grundsätzlich findet die Schlussverhandlung vor dem Jugendrichter bzw.
+vor dem Jugendgericht statt. Der Jugendliche hat persönlich zu erscheinen,
+ausser er werde auf sein Gesuch hin davon entbunden. Die Urteilsbehörde
+kann jederzeit anordnen, dass sich der Jugendliche oder seine gesetzlichen
+Vertreter ganz oder teilweise von der Hauptverhandlung zurückziehen.
+Sind die während der Untersuchung erhobenen Beweise genügend und ist
+
+312.0
+- 49 die Angelegenheit nicht besonders schwerwiegend, kann der Jugendrichter
+einen Strafbefehl erlassen.
 2. Die Hauptverhandlung erfolgt unter Ausschluss der Öffentlichkeit.
-3. Der Präsident entscheidet, wieweit das Kind oder der Jugendliche der Einvernahme der Zeugen und der Sachverständigen beiwohnen darf.
-4. Der Beschuldigte kann von einem Anwalt verbeiständet sein; dessen
-mündlicher Vortrag erfolgt jedoch in Abwesenheit des Beschuldigten.
+Hingegen ist die Hauptverhandlung vor dem Jugendrichter oder dem Jugendgericht öffentlich:
+a) wenn der Jugendliche dies verlangt und dem Begehren keine höherwertigen Interessen entgegenstehen, oder
+b) wenn das öffentliche Interesse es erfordert.
+Art. 156bis12 Ausstand
+Nebst den ordentlichen Ausstandsgründen können der Jugendliche oder seine
+gesetzlichen Vertreter bis spätestens zehn Tage vor Beginn der Hauptverhandlung und ohne Angabe von Gründen den Ausstand des Jugendrichters als Einzelrichter oder als Mitglied des Jugendgerichts verlangen,
+a) wenn dieser die Untersuchungshaft, die stationäre Beobachtung oder die
+vorsorgliche Unterbringung angeordnet hat, oder
+b) wenn einer seiner Verfahrensentscheide Gegenstand einer Beschwerde
+bildete.
 Art. 1571
 Unentgeltlichkeit des Verfahrens
 Das Verfahren ist unentgeltlich. Die Prozessakten sind nicht stempelpflichtig.
 Indessen kann der Richter, falls es die Umstände rechtfertigen, die Kosten
 ganz oder teilweise dem Minderjährigen oder seinen Eltern auferlegen.
-
-312.0
-- 49 Art. 158 Säumnis
+Art. 158 Säumnis
 Das Verfahren gegen Abwesende ist im Strafprozess gegen Kinder und Jugendliche nicht anwendbar.
 
 3. Kapitel: Verfahren gegen Abwesende
@@ -1932,7 +1953,9 @@ die Zivilpartei werden gemäss Artikel 118 vorgeladen.
 2. Erscheint der Angeklagte nicht, so kann der zuständige Richter die Prozessakten verlesen lassen. Die anwesenden Parteien werden angehört. Das
 Urteil wird auf Grund der Akten und der mündlichen Vorträge gefällt.
 3. Doch kann der Bezirksrichter oder der Präsident des Gerichts auf Antrag
-einer Partei oder von Amtes wegen die Einvernahme von Zeugen oder
+
+312.0
+- 50 einer Partei oder von Amtes wegen die Einvernahme von Zeugen oder
 Sachverständigen sowie andere Beweiserhebungen anordnen.
 Art. 161 Urteil
 1. Das Gericht kann den Angeklagten verurteilen, ihn freisprechen oder das
@@ -1950,15 +1973,13 @@ Art. 1644,7 Erhebung
 1. Wird der im Abwesenheitsverfahren zu einer Strafe, zu Kosten oder zu
 einer Entschädigung Verurteilte ergriffen oder stellt er sich selbst, so wird
 ihm das Säumnisurteil zugestellt.
-
-312.0
-- 50 2. Der Verurteilte kann beim urteilenden Gericht innert 30 Tagen seit Zustellung des Säumnisurteils das Begehren stellen, sich von diesem zu erheben.
+2. Der Verurteilte kann beim urteilenden Gericht innert 30 Tagen seit Zustellung des Säumnisurteils das Begehren stellen, sich von diesem zu erheben.
 Das Begehren ist schriftlich einzureichen.
 3. Ist die Strafe verjährt, so wird die Erhebung nicht mehr bewilligt.
 4. Das Gericht hebt ohne Verhandlung das Säumnisurteil auf, nachdem es
 gegebenenfalls die Untersuchungshandlungen betreffend die Säumnisvoraussetzungen angeordnet hat.
 5. Es folgt eine neue Untersuchung mit neuem Urteil im ordentlichen Verfahren.
-Die Untersuchungsakten behalten hi re Gültigkeit im Prozessverfahren.
+Die Untersuchungsakten behalten ihre Gültigkeit im Prozessverfahren.
 Insofern dies möglich ist, kann der Angeklagte jedoch verlangen, dass die
 in seiner Abwesenheit oder in Abwesenheit seines Vertreters berücksichtigten Beweise erneut erhoben werden.
 6. Das neue Urteil befindet auch über die Kosten des Säumnisverfahrens.
@@ -1972,7 +1993,9 @@ darzutun, dass er ohne sein Verschulden am Erscheinen verhindert war.
 Art. 165 Wirkungen des Säumnisurteils für die Zivilpartei
 1. Nach Ablauf der Rechtsmittelfrist wird das Säumnisurteil im Zivilpunkt
 vollstreckbar.
-2. Die Zivilpartei kann im Urteil verhalten werden, auf die Dauer von längstens fünf Jahren für die Rückerstattung der Entschädigung und der Gegenstände, die ihr zugesprochen wurden, Sicherheit zu leisten.
+
+312.0
+- 51 2. Die Zivilpartei kann im Urteil verhalten werden, auf die Dauer von längstens fünf Jahren für die Rückerstattung der Entschädigung und der Gegenstände, die ihr zugesprochen wurden, Sicherheit zu leisten.
 
 5. Teil: Rechtsmittel
 1. Kapitel: Beschwerde
@@ -1988,9 +2011,7 @@ Beschwerde führen können die Parteien sowie jedermann, der durch eine
 Massnahme oder Entscheidung in ungerechtfertigter Weise beeinträchtigt
 wird oder sich über Rechtsverzögerung oder Rechtsverweigerung zu beklagen
 hat.
-
-312.0
-- 51 Art. 1697 Form und Frist
+Art. 1697 Form und Frist
 1. Innert zehn Tagen, nachdem der Beschwerdeführer oder sein Vertreter von
 der angefochtenen Entscheidung oder Massnahme Kenntnis erhalten hat,
 ist die Beschwerde schriftlich und in doppelter Ausfertigung beim Kantonsgericht einzureichen. Sie muss begründet sein.
@@ -2005,7 +2026,10 @@ Strafkammer nicht ausdrücklich anders verfügt.
 2. Letzterer ist befugt, alle vorsorglichen Massnahmen zu treffen, die er für
 angezeigt erachtet.
 Art. 1717 Erhebungen
-1. Ist die Beschwerde nicht unzulässig oder erscheint sie nicht zum vornherein als ungerechtfertigt, so wird sie der Behörde, die sie betrifft, zur Vernehmlassung innert bestimmter Frist zugestellt. Die Strafkammer benachrichtigt die Parteien, macht die Erhebungen und ersucht um die Stellungnahmen, die sie für zweckmässig erachtet.
+1. Ist die Beschwerde nicht unzulässig oder erscheint sie nicht zum vornherein als ungerechtfertigt, so wird sie der Behörde, die sie betrifft, zur Ver-
+
+312.0
+- 52 nehmlassung innert bestimmter Frist zugestellt. Die Strafkammer benachrichtigt die Parteien, macht die Erhebungen und ersucht um die Stellungnahmen, die sie für zweckmässig erachtet.
 2. Ist die Beschwerde offensichtlich unzulässig oder unbegründet, so schickt
 sie der Präsident der Strafkammer dem Beschwerdeführer mit kurzer Begründung und der Mitteilung wieder zu, dass er, falls er sich damit nicht
 abfindet, die Beschwerde innert fünf Tagen neuerdings bei der Strafkammer einzureichen hat, die im gewöhnlichen Verfahren darüber entscheidet.
@@ -2021,12 +2045,7 @@ mit zivilrechtlichem Charakter bewirkt, angewandt werden.
 Massnahmen an.
 3. Der über die Hauptfrage urteilende Richter ist durch den Entscheid der
 Strafkammer nicht gebunden.
-
-312.0
-- 52 4,7,8
-
-Art. 173
-Zustellung
+Art. 1734,7,8 Zustellung
 1. Der Entscheid wird dem Beschwerdeführer der unteren Instanz, dem
 Staatsanwalt und den um Stellungnahme ersuchten Parteien mitgeteilt;
 M itteilung an die anderen Parteien erfolgt.
@@ -2046,7 +2065,10 @@ bösgläubig eine Beschwerde einreicht, kann ein Verweis oder Busse bis zu
 2. Kapitel: Berufung
 1. Berufung gegen Entscheide der Strafgerichte
 Art. 1764,7 Zuständigkeit
-1. Die Berufung ans Kantonsgericht ist zulässig gegen Einstellungsverfügungen sowie gegen erstinstanzliche Urteile des Bezirksrichters und des
+1. Die Berufung ans Kantonsgericht ist zulässig gegen Einstellungsverfügun-
+
+312.0
+- 53 gen sowie gegen erstinstanzliche Urteile des Bezirksrichters und des
 Kreisgerichtes.
 2. Gegen die vom Jugendrichter in erster Instanz gefällten Urteile ist die Berufung an das Jugendgericht zulässig.
 Die Berufung ans Kantonsgericht ist zulässig gegen erstinstanzliche Urteile
@@ -2059,9 +2081,7 @@ Durch Berufung anfechtbar sind alle Mängel der Untersuchung, der Verhandlung un
 Art. 1784 Legitimation
 Berufung erklären kann unter Vorbehalt der nachfolgenden Bestimmungen
 der Staatsanwalt und wer als Partei vor erster Instanz am Verfahren teilgenommen hat.
-
-312.0
-- 53 Art. 1794 Berufung der Zivilpartei
+Art. 1794 Berufung der Zivilpartei
 1. Für die von Amtes wegen verfolgten Straftaten kann die Zivilpartei im
 Strafpunkt nur bei Freispruch und bei Befreiung von einem Anklagepunkt,
 für den sie sich als Zivilpartei stellte, Berufung einlegen. Sie kann sich jedoch der Berufung des Staatsanwaltes anschliessen.
@@ -2076,7 +2096,9 @@ Art. 181 Berufung im Zivilpunkt
 Art. 1824 Berufung im Kostenpunkt
 Richtet sich die Berufung bloss gegen die Verurteilung zu den Kosten oder
 zur Parteientschädigung, so entscheidet die Berufungsinstanz nach den Vorschriften über die Beschwerde.
-Art. 1834
+
+312.0
+- 54 Art. 1834
 
 Berufung betreffend die vom Angeklagten geforderte Entschädigung
 1. Der Angeklagte kann das Urteil einer untern Instanz durch Berufung anfechten auch in Bezug auf die vom Staat verlangte Entschädigung und deren Betrag.
@@ -2091,9 +2113,7 @@ angeben, inwiefern der Entscheid angefochten wird, und muss die Berufungsanträg
 Art. 1861 Berufungsfrist und Ort der Einreichung
 Die Berufungserklärung ist innert 30 Tagen nach Zustellung des Urteils bei
 jenem Gericht zu hinterlegen, dessen Urteil angefochten wird.
-
-312.0
-- 54 Art. 187 Anschlussberufung
+Art. 187 Anschlussberufung
 1. Das Gericht, bei dem eine Berufungserklärung eingeht, stellt sie den andern Parteien zu.
 2. Jede Partei kann sich innert zehn Tagen der Berufung anschliessen, indem
 sie beim Gericht ihre Berufungsanträge einreicht.
@@ -2112,7 +2132,9 @@ Untersuchungs- und Sicherungshaft.
 Anschlussberufung) angefochtenen Punkte des Entscheids der Überprüfung unterstellt.
 Art. 1904 Neue Beweisaufnahme
 1. Neue Beweisaufnahmen erfolgen im Berufungsverfahren nur:
-a) wenn die Parteien dartun, dass sie seit der Hauptverhandlung neue, für
+
+312.0
+- 55 a) wenn die Parteien dartun, dass sie seit der Hauptverhandlung neue, für
 den Tatbestand wesentliche und entscheidende Tatsachen und Beweismittel entdeckt haben;
 b) wenn von Amtes wegen neue und als notwendig erachtete Beweiserhebungen angeordnet werden, während der Hauptverhandlung vom Gericht, sonst von dessen Präsidenten;
 c) in allen Fällen, in denen die vorgeschlagene ergänzende Beweiserhebung in einem Revisionsverfahren zulässig wäre.
@@ -2129,9 +2151,7 @@ Art. 1914 Berufungsverhandlung
 Grund der Akten erster Instanz und allfälliger im Berufungsverfahren erhobener Beweise (Art. 190) gefällt.
 3. Die Änderung der Anklage (Art. 135) wird nur im Rahmen des Artikels
 193, Ziffer 2, angenommen.
-
-312.0
-- 55 4. Ohne Schriftenwechsel oder Hauptverhandlung kann eine offensichtlich
+4. Ohne Schriftenwechsel oder Hauptverhandlung kann eine offensichtlich
 unzulässige Berufung durch einen Entscheid, der den Parteien schriftlich
 mitgeteilt wird, abgewiesen werden.
 5. Ist eine Voraussetzung der Strafklage nicht gegeben, kann ohne Hauptverhandlungen entschieden werden; dies insbesondere im Falle der Verjährung.
@@ -2150,7 +2170,11 @@ seinen Anwalt vertreten, so sind die Bestimmungen über die Säumnis des
 Angeklagten bei der Hauptverhandlung anwendbar.
 5. Die berufungsbeklagte Zivilpartei braucht an der Berufungsverhandlung
 nicht teilzunehmen.
-Art. 1934 Urteil
+
+312.0
+- 56 4
+
+Art. 193 Urteil
 1. Das Gericht kann das Urteil erster Instanz bestätigen, mildern oder verschärfen.
 2. Hat jedoch weder der Staatsanwalt noch die Zivilpartei Haupt- oder Anschlussberufung eingelegt, dann kann das Urteil weder im Straf- noch Zivilpunkt zu Ungunsten des Angeklagten abgeändert werden.
 3. Ist ein Verfahrensfehler bei der Untersuchung oder der Hauptverhandlung
@@ -2164,9 +2188,7 @@ Art. 194bis7
 kommunalen Gesetzgebung gefällt wurden.
 2. Die Berufung gegen die administrativen Strafentscheide ist geregelt durch
 die Artikel 177, 182, 185, 189, 191 Ziffern 1, 2, 4 und 5, 192, 193 Ziffer 3
-
-312.0
-- 56 und 194 des vorliegenden Gesetzes.
+und 194 des vorliegenden Gesetzes.
 Ausserdem sind folgende Zusatzbestimmungen anwendbar:
 a) einzig der Verurteilte ist zur Berufung berechtigt;
 b) die Berufungserklärung ist innert 30 Tagen nach Zustellung des Entscheides beim zuständigen Richter zu hinterlegen;
@@ -2183,7 +2205,9 @@ Art. 194ter 4
 Kantonsgericht, unterstehen die Disziplinarentscheide, die vom Richter in
 Anwendung des vorliegenden Gesetzes erlassen werden.
 2. Das Berufungsverfahren gegen administrative Strafentscheide ist anwendbar.
-3. Die Berufung hat keine aufschiebende Wirkung, ausser bei gegenteiligem
+
+312.0
+- 57 3. Die Berufung hat keine aufschiebende Wirkung, ausser bei gegenteiligem
 Entscheid des mit der Berufung befassten Gerichtspräsidenten.
 
 3. Kapitel: Revision
@@ -2203,9 +2227,7 @@ eine Revision die Wiedergutmachung ermöglicht.
 Art. 196 Legitimation
 Um die Revision können nachsuchen:
 a) der Staatsanwalt;
-
-312.0
-- 57 b) der Verurteilte oder nach seinem Tod die Verwandten und Verschwägerten
+b) der Verurteilte oder nach seinem Tod die Verwandten und Verschwägerten
 in auf- und absteigender Linie, seine Geschwister und sein Ehegatte;
 c) der Geschädigte in Bezug auf den privatrechtlichen Anspruch.
 Art. 197 Zuständigkeit
@@ -2222,7 +2244,9 @@ b) vom Staatsanwalt, solange die Vollstreckungsverjährung nicht eingetreten
 ist;
 c) von der Zivilpartei innert 30 Tagen, nachdem sie von den Revisionsgründen Kenntnis erhalten hat. Sind jedoch seit der Zustellung des Urteils zehn
 Jahre verstrichen, so ist ihr Revisionsgesuch nicht mehr zulässig.
-Art. 200 Aufschiebende Wirkung
+
+312.0
+- 58 Art. 200 Aufschiebende Wirkung
 Das Gesuch hemmt den Vollzug des Urteils nur, wenn das Kantonsgericht es
 verfügt.
 Art. 201 Mitteilung an die übrigen Parteien
@@ -2242,9 +2266,7 @@ betrauen. Die Parteien erhalten Gelegenheit, der Beweisaufnahme beizuwohnen.
 Art. 2034 Verhandlungen
 1. Die Parteien werden zur Verhandlung vorgeladen. Fehlt der Gesuchsteller
 an der Verhandlung, so gilt die Revision als zurückgezogen.
-
-312.0
-- 58 2. Es steht den anderen Parteien frei, zu erscheinen oder ihre Anträge einzureichen.
+2. Es steht den anderen Parteien frei, zu erscheinen oder ihre Anträge einzureichen.
 3. Das Gericht entscheidet aufgrund der Akten.
 Art. 204 Urteil
 1. Ist das Revisionsgesuch begründet, so hebt das Kantonsgericht das Urteil
@@ -2262,15 +2284,18 @@ Revisionsurteil erlassen hat, dem Verurteilten eine angemessene Entschädigung z
 und nach seinem Ermessen auch in andern Zeitungen anordnen.
 3. Ist der Verurteilte gestorben, so ist jenen Personen, zu deren Unterstützung
 er verpflichtet war oder die durch seine Verurteilung besonders Schaden
-gelitten haben, auf ihr Gesuch hin eine angemessene Entschädigung zuzusprechen.
+gelitten haben, auf ihr Gesuch hin eine angemessene Entschädigung zuzu-
+
+312.0
+- 59 sprechen.
 4. Im übrigen sind die Bestimmungen betreffend die Gewährung einer Entschädigung im Falle der Einstellung des Verfahrens anwendbar.
 Art. 2064 Rechtsmittel und Vollstreckbarkeit
-Die ordentlichen Rechtsmittel gegen den Entscheid nach erfolgt er Revision
+Die ordentlichen Rechtsmittel gegen den Entscheid nach erfolgter Revision
 bleiben vorbehalten.
 
 6. Teil: Kosten und Vollstreckung des Urteils
 1. Kapitel: Kosten des Strafverfahrens
-Art. 2072,4,7
+Art. 2072,4,7,11
 Übernahme von Gerichtskosten und Parteientschädigung
 1. Grundsätzlich zieht die Verurteilung zu einer Strafe auch die Verurteilung
 zu den Gerichts- und Parteikosten nach sich.
@@ -2279,11 +2304,7 @@ die die Strafuntersuchung eröffnet wurde, so werden die Kosten im Zusammenhang 
 aufgeteilt. Die Ziffern 2 und 3 dieser Bestimmung bleiben vorbehalten.
 Die Gerichtskosten umfassen:
 a) die Untersuchungskosten, nämlich die Auslagen der Behörde, die Gerichtsgebühr und das Honorar des amtlichen Verteidigers;
-
-312.0
-- 59 b) die Kosten der Untersuchungshaft. Verlangt der Gesundheitszustand des
-Beschuldigten eine ambulante Behandlung, Spitalpflege oder Einlieferung in eine besondere Anstalt, so trägt die Kosten das unterstützungspflichtige Gemeinwesen, sofern der Verurteilte sie nicht aufzubringen
-vermag;
+b) aufgehoben;
 c) aufgehoben.
 2. Im Falle einer Einstellungsverfügung, eines Freispruchs oder eines Verzichts der Strafverfolgung hat der Beschuldigte die Kosten nur zu tragen,
 wenn er durch einen Verstoss gegen die Rechtsordnung das Verfahren veranlasst oder erschwert hat.
@@ -2303,7 +2324,12 @@ Art. 2087 Verzeichnis der gerichtlichen Kosten
 Aufgehoben.
 Art. 2096 Kostenliste der Parteien
 Aufgehoben
-Art. 2102,4,6,7 Kosten zu Lasten des Fiskus
+
+312.0
+- 60 2,4,6,7
+
+Art. 210
+Kosten zu Lasten des Fiskus
 1. Der Entscheid, mit dem die Kosten dem Fiskus auferlegt werden, enthält
 für den Staat die Verpflichtung zur Bezahlung der Kosten sowie der Auslagen und Entschädigungen zum ordentlichen Tarif des Anwalts des Beschuldigten.
 2. Diese Verpflichtung ist von der Gemeindekasse zu tragen, wenn der Richter des Kantonsgerichtes auf Berufung gegen einen administrativen Strafentscheid einer kommunalen Verwaltungsbehörde die Kosten dem Fiskus
@@ -2311,12 +2337,11 @@ auferlegt.
 3. Der Anwalt macht seine Auslagen und Entschädigungen in Form einer
 Abrechnung geltend. Im Übrigen sind die Bestimmungen des Gesetzes betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder
 Verwaltungsbehörden anwendbar.
-Art. 210bis7 Beschlagnahme zur Sicherstellung
-1. Zur Sicherstellung der Bezahlung der Kosten und der Busse kann der Richter die Beschlagnahme von Gütern des Beschuldigten bis zur Höhe des
-voraussichtlichen Betrages anordnen, wenn:
-
-312.0
-- 60 a) der begründete Verdacht besteht, dass der Beschuldigte die Flucht ergreift oder die Güter verschwinden lässt;
+Art. 210bis7,11 Beschlagnahme zur Sicherstellung
+1. Zur Sicherstellung der Bezahlung der Kosten, der Geldstrafe und der Busse
+kann der Richter die Beschlagnahme von Gütern des Beschuldigten bis zur
+Höhe des voraussichtlichen Betrages anordnen, wenn:
+a) der begründete Verdacht besteht, dass der Beschuldigte die Flucht ergreift oder die Güter verschwinden lässt;
 b) der Beschuldigte keinen festen Wohnsitz hat;
 c) der Beschuldigte nicht in der Schweiz wohnt.
 2. Die Beschlagnahme darf keine gemäss dem Bundesgesetz über Schuldbetreibung und Konkurs nicht pfändbare Güter betreffen.
@@ -2333,23 +2358,10 @@ Verhaftung anordnen.
 Art. 212 Mitteilung der Urteile
 Die vollstreckbaren Strafurteile und Strafbefehle, mit Ausnahme der Entscheide und Urteile der Polizeigerichte, sind beförderlichst dem zuständigen
 Departement mitzuteilen, das die Vollstreckung anordnet.
-Art. 213 Busse
-Kann die Busse nicht eingebracht werden, so verlangt das zuständige Departement die Umwandlung in Haft.
-Art. 2144,7 Widerruf des bedingten Strafvollzugs
-1. Der Widerruf des bedingten Strafvollzugs erfolgt durch das Gericht, das in
-letzter Instanz geurteilt hat.
-2. Der Präsident des zuständigen Gerichts oder der mit der Untersuchung des
-Falls betraute Kantonsrichter lädt den Verurteilten vor. Er teilt ihm gleichzeitig die für den Widerruf des bedingten Strafvollzugs vorliegenden
-Gründe mit, sowie die Beweismittel, die erhoben werden sollen. Er setzt
-ihm eine peremptorische Frist für eine zusammenfassende schriftliche Eingabe seiner Verteidigungsmittel und macht ihn darauf aufmerksam, dass
-der Entscheid gefällt wird, auch wenn er der Vorladung nicht Folge leistet
-oder sich nicht verteidigt.
-3. Der mit der Untersuchung betraute Richter nimmt bei der Sitzung die Ausführungen des Verurteilten entgegen und macht die nach seinem Ermessen
-nötigen Beweiserhebungen.
-4. Der Staatsanwalt kann seine Anträge schriftlich einreichen.
-5. Das Gericht fällt seinen Entscheid auf Grund der Akten. Er muss begründet
-werden.
-6. Die dem Widerruf des bedingten Strafvollzuges vorausgehenden Massnahmen werden vom Einführungsgesetz zum Schweizerischen Strafgesetzbuch geregelt.
+Art. 21311 Busse
+Aufgehoben
+Art. 21411 Widerruf des bedingten Strafvollzugs
+Aufgehoben
 
 312.0
 - 61 -
@@ -2388,13 +2400,11 @@ stellen, wenn der von ihm verlangte Schadenersatz 200 Franken nicht
 3. Wer sich als Zivilpartei stellen will, erklärt dies dem Beamten, der die Anzeige erstattet; dieser nimmt davon im Strafverbal Vormerk. Er kann die
 Erklärung auch der zuständigen Behörde abgeben, jedoch spätestens bei
 der Urteilsverhandlung.
+Art. 2204 Verhaftung durch die Polizei
+1. In dringenden Fällen haben vereidigte Polizeibeamte das Recht, eine auf
 
 312.0
-- 62 4
-
-Art. 220 Verhaftung durch die Polizei
-1. In dringenden Fällen haben vereidigte Polizeibeamte das Recht, eine auf
-frischer Tat ertappte Person anzuhalten.
+- 62 frischer Tat ertappte Person anzuhalten.
 2. Der Beschuldigte wird der zuständigen Behörde zugeführt.
 Art. 2214,7 Vorsorgliche Verhaftung
 1. Der Präsident des Polizeigerichts kann die Verhaftung des Beschuldigten
@@ -2430,9 +2440,10 @@ aus.
 spricht der Präsident des Polizeigerichts die Strafe aus. Er macht den Beschuldigten jedoch darauf aufmerksam, dass er gegen dieses Erkenntnis
 Einsprache erheben kann, indem er innert zehn Tagen schriftlich die Untersuchung des Falles verlangt. In der Einsprache sind die Beweismittel
 anzugeben.
+3. In den unter Ziffern 1 und 2 genannten Fällen wird über die zivilrechtlichen Ansprüche ohne weiteres Prozessverfahren auf Grund der von Sach-
 
 312.0
-- 63 3. In den unter Ziffern 1 und 2 genannten Fällen wird über die zivilrechtlichen Ansprüche ohne weiteres Prozessverfahren auf Grund der von Sachverständigen oder auf andere Weise gemachten Feststellungen entschieden.
+- 63 verständigen oder auf andere Weise gemachten Feststellungen entschieden.
 Steht der Schaden nicht eindeutig fest, so wird der Anspruch auf den Zivilweg verwiesen.
 Art. 2274 Fälle mit Untersuchung
 1. Bestreitet der Beschuldigte die ihm zur Last gelegten Tatsachen, so nimmt
@@ -2441,7 +2452,7 @@ das Polizeigericht eine Untersuchung vor.
 Dieser führt das Protokoll und verzeichnet die wesentlichen Erklärungen
 und Aussagen. Er sorgt für die Ausfertigung und Zustellung der Akten.
 3. Die Untersuchung ist ohne Verzug durchzuführen.
-4. Der Beschuldigt e hat immer das Recht, angehört zu werden.
+4. Der Beschuldigte hat immer das Recht, angehört zu werden.
 5. Beantragt der Beschuldigte, dass Zeugen einvernommen oder ein Gutachten eingeholt werden, so hat er innert der vom Präsident des Polizeigerichts
 festgesetzten Frist den nötigen Kostenvorschuss zu leisten; andernfalls unterbleibt die verlangte Beweisaufnahme.
 Von diesem Grundsatz darf nur aus Billigkeitsgründen abgewichen werden.
@@ -2469,13 +2480,14 @@ War der Verurteilte ohne sein Verschulden am Erscheinen verhindert, so kann
 er innert zehn Tagen nach Zustellung des Urteils das Begehren stellen, sich
 davon zu erheben, indem er die Gründe seines Fernbleibens angibt.
 Heisst das Gericht das Begehren gut, so nimmt es das Verfahren wieder auf.
+Art. 2301
+Aufgehoben.
 
 312.0
-- 64 1
+- 64 Art. 231
 
-Art. 230
-Aufgehoben.
-Art. 231 Kosten
+Kosten
+
 1. Die Verurteilung zu einer Strafe zieht die Verurteilung zu sämtlichen oder
 zu einem Teil der Kosten nach sich.
 2. Der Kläger, der Anzeiger oder die Zivilpartei, die ein Verschulden trifft,
@@ -2486,7 +2498,10 @@ handelt, noch der Zivilpartei oder dem Beschuldigten wird für seine Anwesenheit
 4. Der Schreiber, die Zeugen und Sachverständigen werden nach dem Gesetz
 betreffend den Tarif der Kosten und Entschädigungen für das Verfahren
 vor dem Gemeinderichter entschädigt.
-Art. 2324 Rechtsverweigerung
+Art. 2324
+
+Rechtsverweigerung
+
 1. Jede Klage oder Anzeige, die sich gegen eine Übertretung von Polizeivorschriften richtet, muss dem Polizeigericht unterbreitet und in das von diesem geführte Register eingetragen werden.
 2. Das Urteil des Polizeigerichts wird dem Verurteilten, dem Kläger, dem
 Anzeiger oder der Zivilpartei innert 30 Tagen seit der Urteilsverhandlung
@@ -2502,9 +2517,15 @@ Art. 233 bis 2394
 Aufgehoben.
 
 4. Kapitel: Verschiedene Bestimmungen
-Art. 240 Allgemeine Grundsätze
+Art. 240
+
+Allgemeine Grundsätze
+
 Neben den Bestimmungen des siebenten Teils sind nötigenfalls jene des ordentlichen Verfahrens anzuwenden.
-Art. 241 Stempelmarken
+Art. 241
+
+Stempelmarken
+
 1. Die vom Polizeigericht ausgehenden oder bei ihm eingereichten Aktenstücke sind stempelfrei.
 2. Das gleiche gilt für die Berufungserklärung.
 
@@ -2512,16 +2533,28 @@ Art. 241 Stempelmarken
 - 65 -
 
 8. Teil: Schlussbestimmungen
-Art. 242 Inkrafttreten
+Art. 242
+
+Inkrafttreten
+
 Der Staatsrat bestimmt das Datum, an dem dieses Gesetz in Kraft tritt.
-Art. 2434 Übergangsbestimmung
+Art. 2434
+
+Übergangsbestimmung
+
 Das vorliegende Gesetz ist für alle Straffälle anwendbar, für die zum Zeitpunkt der Inkrafttretung des Gesetzes eine Untersuchung im Sinne der Artikel
 51 ff. eröffnet ist, wenn nicht das alte Gesetz das mildere ist.
-Art. 244 Formulare
+Art. 244
+
+Formulare
+
 Das Kantonsgericht erstellt einheitliche Formulare für die Vorladung, für den
 Vorführungs-, Haft- und Strafbefehl, sowie für die Register und Urteile der
 Polizeigerichte.
-Art. 2454 Aufhebung und Abänderung von gesetzlichen Bestimmungen
+Art. 2454
+
+Aufhebung und Abänderung von gesetzlichen Bestimmungen
+
 1. Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind
 aufgehoben, insbesondere:
 1. das Ergänzungsgesetz vom 12. Mai 1944 zum Einführungsgesetz des
@@ -2545,11 +2578,11 @@ Vollziehung des Bundesgesetzes vom 8. Oktober 1971 über den
 Schutz der Gewässer gegen Verunreinigung;
 9. der Artikel 6 der Vollziehungsverordnung vom 3. November 1972
 zum Bundesgesetz über den Verkehr mit Giften vom 21. März 1969;
-10. alle Bestimmungen der Gesetze, Dekrete, Reglemente, Verfügungen
-und Beschlüsse, welche gegen administrative Strafentscheide die Beschwerde an den Staatrat ermöglichen.
 
 312.0
-- 66 2. Der Artikel 31, Ziffer 6 der kantonalen Vollziehungsverordnung vom 11.
+- 66 10. alle Bestimmungen der Gesetze, Dekrete, Reglemente, Verfügungen
+und Beschlüsse, welche gegen administrative Strafentscheide die Beschwerde an den Staatrat ermöglichen.
+2. Der Artikel 31, Ziffer 6 der kantonalen Vollziehungsverordnung vom 11.
 Juni 1969 zum Bundesgesetz vom 1. Juli 1966 über die Bekämpfung von
 Tierseuchen und zur Verordnung vom 15. Dezember 1967 erhält neu die
 folgende Fassung:
@@ -2561,28 +2594,18 @@ So angenommen in zweiter Lesung, in der Sitzung des Grossen Rates zu Sitten, den
 Der Präsident des Grosses Rates: H. Rausis
 Die Schriftführer: A. Imsand, J. Délèze
 
-312.0
-- 67 Titel und Änderungen
-Publikation
-In Kraft
+Titel und Änderungen
 Strafprozessordnung vom 22. Februar 1962
-GS/VS 1962, 299
-1.1.1964
 1
 Änderung vom 27. Juni 1979: n.W.: Art. 12, 143,
 146, 157, 186
-GS/VS 1979, 12
-2.1.1980
 2
 Änderung vom 20. Mai 1985: n.: Art. 36a-36f,
 103a-103i; n.W.: Art. 51, 52, 207, 210
-GS/VS 1985, 45 1.11.1985
 3
 G über den Anwaltsberuf und den gerichtlichen
 und administrativen Rechtsbeistand vom 29. Januar
 1988: n.W.: Art. 48, 49
-GS/VS 1989, 11
-1.9.1989
 4
 Änderung vom 13. Mai 1992: a.: Art. 121, 188,
 233-239; n.: art. 11bis, 41bis, 41ter, 45bis, 83bis,
@@ -2593,19 +2616,48 @@ GS/VS 1989, 11
 164, 166-168, 172, 173, 175, 176, 178, 179, 182,
 183, 186, 187, 189-193, 195, 202, 203, 205-207,
 210, 214, 220-223, 225, 227, 232, 241, 243, 245
-GS/VS 1992, 103
-1.1.1993
 5
 G zur Aufhebung des Gesetzes betreffend die
 Übertretungen von Polizeivorschriften vom 13.
 November 1995: a.: Art. 11, Ziff. 1
-GS/VS 1996, 48 15.3.1996
 6
 G betreffend den Tarif der Kosten und Entschädigungen vom 14. Mai 1998: a.: Art. 209; n.W.: Art.
 210
-GS/VS 1998, 161
+
+Publikation
+
+In Kraft
+
+GS/VS 1962, 299
+
+1.1.1964
+
+GS/VS 1979, 12
+
+2.1.1980
+
+GS/VS 1985, 45
+
+1.11.1985
+
+GS/VS 1989, 11
+
+1.9.1989
+
+GS/VS 1992, 103
+
+1.1.1993
+
+GS/VS 1996, 48
+
+15.3.1996
 1.1.1999
-7
+
+GS/VS 1998, 161
+
+312.0
+- 67 7
+
 Änderung vom 27. Juni 2000: a.: Art. 25, 208; n.:
 Art. 11bis, 46bis, 52bis, 60bis, 60ter, 82bis, 90a,
 94bis, 112bis, 130a, 210bis; n.W.: Art. 7, 11, 12,
@@ -2616,19 +2668,41 @@ Art. 11bis, 46bis, 52bis, 60bis, 60ter, 82bis, 90a,
 142, 143, 145, 146, 164, 166, 169, 171, 173, 174,
 176, 185, 189, 192, 194bis, 195, 207, 210, 214,
 221
-GS/VS 2000, 55
-1.1.2001
 8
 Änderung vom 22. Mai 2002: n.: Art. 1a; n.W.:
 Art. 41ter, 53, 56, 94bis, 117, 126, 129, 130, 173
-GS/VS 2002, 46 1.10.2002
 9
 Änderung vom 6. Februar 2001: n.W.: Art. 49
-GS/VS 2002, 2
-1.6.2002
 10
 Änderung vom 16. September 2004: a.: Art.
 130a; n.W.: Art. 41, 90a, 99, 103k, 172
-Abl. Nr. 3/2005
-1.1.2005
+11
+Änderung vom 14. September 2006: a.: Art. 213,
+214; n.W.: Art. 12, 65, 75, 81, 141, 143, 207,
+210bis
+12
+Änderung vom 14. September 2006: n.: Art.
+153bis, 156bis; n.W.: Art. 15, 150, 153, 156
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+
+GS/VS 2000, 55
+
+1.1.2001
+
+GS/VS 2002, 46
+GS/VS 2002, 2
+
+1.10.2002
+1.6.2002
+
+GS/VS 2005, 3
+
+1.1.2005
+
+Abl. Nr. 38/2006
+
+1.1.2007
+
+Abl. Nr. 38/2006
+
+1.1.2007
