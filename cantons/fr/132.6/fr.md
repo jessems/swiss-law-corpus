@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "132.6"
 title: "Gesetz über die Jugendstrafrechtspflege"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/23382/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/23391/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5322"
 format: "pdf"
 ---
@@ -16,8 +16,9 @@ du 27 novembre 1973
 sur la juridiction pénale des mineurs
 
 Le Grand Conseil du canton de Fribourg
-Vu les articles 59 et suivants de la Constitution cantonale ;
-Vu les articles 82 à 99 et 369 à 373 du code pénal ;
+Vu l’article 123 de la Constitution du canton de Fribourg du 16 mai 2004 ;
+Vu la loi fédérale du 20 juin 2003 régissant la condition pénale des
+mineurs (Droit pénal des mineurs, DPMin) ;
 Vu l’article premier de la loi du 22 novembre 1949 sur l’organisation
 judiciaire ;
 Vu le message du Conseil d’Etat du 28 septembre 1973 ;
@@ -30,10 +31,8 @@ CHAPITRE PREMIER
 Dispositions générales
 Art. 1
 I. Champ d’application
-La présente loi est applicable aux mineurs, c’est-à-dire aux enfants âgés de
-plus de sept ans mais de moins de quinze ans révolus et aux adolescents de
-plus de quinze ans mais de moins de dix-huit ans révolus (art. 82 et 89 du
-code pénal).
+La présente loi s’applique à quiconque commet un acte punissable entre 10
+et 18 ans (art. 3 DPMin).
 Art. 2
 
 II. Chambre des mineurs
@@ -62,22 +61,28 @@ I. Eligibilité
 et au greffier de la Chambre.
 2 Ne peuvent être simultanément membres de la Chambre :
 a) les parents en ligne directe et les parents d’adoption ;
-b) les conjoints ;
+b) les conjoints et les partenaires enregistrés ;
 c) les alliés au premier degré (beau-père ou belle-mère et gendre ou bru) ;
 d) les frères et sœurs germains, consanguins et utérins ;
 e) les parents et alliés au troisième degré (oncle, tante, neveu et nièce) ;
 f) les cousins germains ;
 g) les alliés au deuxième degré (beaux-frères, belles-sœurs) ;
-h) les maris de sœurs, les épouses de frères ;
-i) l’épouse d’un frère et le mari d’une sœur.
+h) les personnes dont les conjoints ou les partenaires enregistrés sont
+frères et sœurs ;
+i) …
 Cette règle s’applique au greffier.
 Si une alliance au degré prohibé se forme en cours de période, celui qui
 donne lieu à cette alliance est réputé démissionnaire.
 Art. 5
+
 2. Membres
+
 1 Le président doit être licencié en droit et connaître les langues française
+
 et allemande.
+
 2 Les vice-présidents doivent être, en règle générale, licenciés en droit et
+
 être l’un de langue maternelle française et l’autre de langue maternelle
 allemande.
 3 Deux assesseurs et un suppléant doivent être de langue maternelle
@@ -122,9 +127,9 @@ II. Récusation
 jugement et il doit se récuser lui-même lorsqu’y sont directement
 intéressés :
 a) un parent jusqu’au quatrième degré ou un allié jusqu’au troisième
-degré, y compris la fiancée ou le fiancé, le mari d’une belle-soeur ou
-l’épouse d’un beau-frère, même dans les cas où le mariage a été
-dissous ;
+degré, y compris la fiancée ou le fiancé, le conjoint ou le partenaire
+enregistré d’une belle-sœur ou d’un beau-frère, même dans les cas où
+le mariage ou le partenariat a été dissous ;
 b) un parent adoptif, un enfant adoptif ou un descendant de celui-ci ;
 
 3
@@ -134,7 +139,7 @@ Juridiction pénale des mineurs – L
 132.6
 
 c) une personne dont il est le tuteur, le curateur ou le conseil légal ou
-encore le conjoint de ladite personne ;
+encore le conjoint ou le partenaire enregistré de ladite personne ;
 d) une hoirie, une indivision, une société simple ou une société en nom
 collectif dont il est le membre ;
 e) une personne morale dont il est le membre en qualité de directeur,
@@ -149,8 +154,11 @@ obligatoire, à la demande de récusation, à la compétence, au mode de
 procéder sur la récusation et à la participation irrégulière se résolvent à la
 lumière des articles 54 à 57, 59 et 60 de la loi d’organisation judiciaire.
 Art. 11
+
 2. En cas de récusation générale
+
 1 Lorsqu’à la suite des récusations opérées, la Chambre ne peut pas être
+
 constituée, le Tribunal cantonal désigne un président et deux assesseurs et
 renvoie l’affaire en l’état devant la Chambre ainsi constituée.
 2 En cas de récusation du président, prononçant comme juge unique et de
@@ -160,9 +168,12 @@ cantonal désigne un remplaçant.
 CHAPITRE IV
 Organisation interne
 Art. 12
+
 I. Siège
+
 1 La Chambre a son siège à Fribourg.
 2 Elle tient ses séances dans la localité désignée par le président.
+
 Art. 13
 II. Vice-présidents
 Les vice-présidents suppléent le président. En cas d’empêchement des
@@ -196,16 +207,19 @@ CHAPITRE V
 Surveillance, discipline, responsabilité
 Art. 17
 I. Rapport au Tribunal cantonal et contrôle du greffe
-1 Le président adresse chaque année au Tribunal cantonal un rapport
+Le président adresse chaque année au Tribunal cantonal un rapport
 d’activité.
 2 Le Tribunal cantonal inspecte périodiquement le greffe.
 3 Le contrôle financier du greffe est exercé par l’Administration des
 finances.
+1
+
 Art. 18
 II. Règles diverses
-1 Les articles 93, 95 al. 1 à 4, 96, 97 al. 1 et 4, 98 à 115 de la loi
+Les articles 93, 95 al. 1 à 4, 96, 97 al. 1 et 4, 98 à 115 de la loi
 d’organisation judiciaire sont applicables.
-2 …
+2…
+1
 
 5
 
@@ -230,19 +244,26 @@ II. Salles, locaux, fournitures
 3 La commune sur le territoire de laquelle a lieu l’audience est tenue de
 mettre à disposition gratuitement une salle convenable.
 Art. 21
+
 2. Locaux de la Chambre, fournitures
+
 1 L’Etat fournit les locaux et l’ameublement nécessaires à la présidence, au
+
 greffe et aux archives de la Chambre.
 2 Le chauffage, l’éclairage et les fournitures nécessaires à la Chambre sont
 à la charge de l’Etat.
 Art. 22
+
 III. Traitements, indemnités, frais
+
 1 Les traitements du président et du greffier et les indemnités de séance des
+
 assesseurs et, s’ils ne sont pas membres permanents des autorités
 judiciaires, des vice-présidents, sont fixés par le Conseil d’Etat.
 2 Les articles 132 et 133 de la loi d’organisation judiciaire sont applicables.
 CHAPITRE VII
 Compétence
+
 Art. 23
 I. Juge informateur
 1 Le président exerce les fonctions de juge informateur.
@@ -275,35 +296,37 @@ II. Chambre et président
 La Chambre ou son président, à l’exclusion de toute autre autorité,
 connaissent des infractions commises par les mineurs et sont compétents
 pour ordonner les mesures, prescrire les traitements et infliger les peines
-prévus à leur égard par le code pénal et par les autres lois fédérales et
-cantonales.
+prévus à leur égard par le droit pénal des mineurs et par les autres lois
+fédérales et cantonales.
 Art. 25
+
 2. Président
+
 1 Le président siégeant comme juge unique est compétent pour prendre les
+
 mesures et infliger les peines suivantes :
-a) l’ajournement des sanctions (art. 97 al. 1 CP) ;
-b) l’assistance éducative (art. 84 et 91 CP) ;
-c) le traitement spécial (art. 85 et 92 CP) ;
-d) la réprimande (art. 87 et 95 CP) ;
+a) la surveillance (art. 12 DPMin) ;
+b) l’assistance personnelle (art. 13 DPMin) ;
+c) le traitement ambulatoire (art. 14 DPMin) ;
+d) la réprimande (art. 22 DPMin) ;
 e) une prestation personnelle sous la forme d’une astreinte au travail
-jusqu’à vingt jours ou d’une participation à des cours (art. 87 et 95
-CP) ;
-f) les arrêts scolaires (art. 87 CP) ;
-g) l’amende jusqu’à 500 francs (art. 95 CP) ;
-h) la détention jusqu’à quatorze jours (art. 95 CP).
-2 Il est en outre compétent pour décider, conformément aux articles 87
-al. 2, 88 et 98 du code pénal, la renonciation à toute mesure ou peine. …
+jusqu’à vingt jours ou d’une participation à des cours (art. 23 DPMin) ;
+f) l’amende jusqu’à 500 francs (art. 24 DPMin) ;
+g) la privation de liberté jusqu’à trente jours (art. 25 DPMin).
+2 Il est en outre compétent pour décider de renoncer à prononcer une peine,
+conformément au droit pénal des mineurs.
 2bis Il peut également adresser aux parents, au tuteur ou à la personne
 exerçant l’autorité domestique une mise en garde qui est inscrite au procèsverbal.
+3 Dans les cas qu’il a lui-même jugés, il est compétent, conformément au
+droit pénal des mineurs, pour convertir les amendes (art. 24 al. 5 DPMin),
 7
 
 Juridiction pénale des mineurs – L
 
 132.6
 
-3 Dans les cas qu’il a lui-même jugés, il est compétent pour convertir les
-
-amendes.
+les prestations personnelles (art. 23 al. 6 DPMin) et les privations de
+liberté (art. 26 DPMin).
 Art. 26
 3. Chambre
 La Chambre est compétente pour ordonner les mesures et les peines autres
@@ -344,8 +367,11 @@ Juridiction pénale des mineurs – L
 
 132.6
 
+Art. 30a b) Défense
+Le mineur ou ses représentants légaux ont droit de se pourvoir d’un
+défenseur, conformément à l’article 40 du droit pénal des mineurs.
 Art. 31
-b) Ministère public
+c) Ministère public
 Le Ministère public peut soutenir l’accusation devant la Chambre pénale
 des mineurs.
 Art. 32
@@ -375,16 +401,16 @@ Art. 36
 Mesures de contrainte
 a) Compétence en cas de nécessité
 
-...
+…
 Art. 37
+
 b) Garde à vue
-1 La garde à vue d’un adolescent ne peut excéder douze heures, celle d’un
-enfant, six heures.
+
+1 La garde à vue d’un mineur de moins de 15 ans révolus ne peut excéder
+
+six heures, celle d’un mineur de plus de 15 ans, douze heures.
 2 La police avise immédiatement le juge de toute garde à vue. Elle informe
 également les parents, le tuteur ou la personne exerçant l’autorité
-domestique du fait que le mineur est momentanément retenu au poste.
-Cette information peut être différée en accord avec le juge s’il existe un
-risque de collusion et si l’enfant est âgé de 12 ans et plus.
 
 9
 
@@ -392,40 +418,45 @@ Juridiction pénale des mineurs – L
 
 132.6
 
+domestique du fait que le mineur est momentanément retenu au poste.
+Cette information peut être différée en accord avec le juge s’il existe un
+risque de collusion et si l’enfant est âgé de 12 ans et plus.
 3 La personne qui est retenue en garde à vue peut solliciter son audition par
-
 le juge informateur. Elle est informée de ce droit.
 Art. 38
 c) Détention préventive
-1 La décision de mise en détention préventive est communiquée au
+La décision de mise en détention préventive est communiquée au
 prévenu, à ses parents ou son tuteur, au Ministère public, à la police, à
 l’établissement de détention et à la Chambre pénale. En cas de nécessité,
 les services sociaux compétents ou l’employeur sont avisés.
 2 La détention doit être exécutée dans des locaux séparés de ceux qui sont
 occupés par des adultes; elle doit être accompagnée d’un encadrement
 approprié.
-3 ...
-Art. 38a d) Observation institutionnelle
-Le juge informateur peut ordonner une observation, au sens des articles 83
-et 90 du code pénal suisse, dans une institution spécialisée. Toutefois, la
+3…
+Art. 38a
+d) Observation institutionnelle
+Le juge informateur peut ordonner une observation, au sens de l’article 9
+du droit pénal des mineurs, dans une institution spécialisée. Toutefois, la
 durée de cette mise en observation ne doit pas excéder six mois.
-Art. 38b e) Placement provisoire
+1
+
+Art. 38b e) Placement à titre provisionnel
 Si les besoins de l’instruction n’exigent pas ou plus la détention
 préventive, le juge informateur peut, dans l’intérêt du mineur, en confier la
 garde à une famille d’accueil ou à une institution de son choix.
 CHAPITRE II
 Déroulement de la procédure
 Art. 39
+
 Conciliation
+
 1 Lorsqu’un mineur a commis une infraction qui ne se poursuit que sur
+
 plainte, le juge informateur entend le plaignant, le représentant légal et, au
 besoin, le mineur et tente la conciliation.
 2 Toutefois, si l’affaire implique également un prévenu âgé de plus de 18
 ans, la tentative de conciliation peut avoir lieu simultanément pour tous les
 prévenus soit devant le juge informateur, soit devant le préfet.
-Art. 39a Médiation
-Le juge peut recourir à un médiateur pénal à tout stade de la procédure, de
-l'instruction, du jugement ou de l'exécution.
 
 10
 
@@ -433,40 +464,59 @@ Juridiction pénale des mineurs – L
 
 132.6
 
+Art. 39a Médiation
+Le juge peut recourir, dans les limites des articles 8 et 21 al. 3 du droit
+pénal des mineurs, à un médiateur pénal au stade de l’instruction ou du
+jugement.
 Art. 40
 
 Instruction
 a) En général
 1 Le juge informateur conduit les opérations d’instruction, en conformité
-avec les articles 83 et 90 du code pénal suisse.
+avec les articles 5 et suivants du droit pénal des mineurs.
 2 Il peut confier certaines missions à la police. Toutefois, le prévenu peut
 exiger que, sauf impossibilité reconnue, son audition ou les confrontations
 avec les témoins à charge soient conduites par le juge informateur luimême.
 3 Au cours de l’instruction, toute confrontation entre prévenus doit être
 évitée, à moins de nécessité.
 Art. 41
-...
+…
 
 b) Instruction qualifiée
 
 Art. 42
+
 c) Concours d’autorités et institutions
+
 1 Le juge informateur peut faire appel au concours des autorités judiciaires
+
 et administratives, en particulier du Service de l’enfance et de la jeunesse
 (ci-après : le Service) et des autorités scolaires, et leur demander les
 dossiers, renseignements ou rapports concernant le mineur ou sa famille.
 2 Il peut également faire appel au concours d’institutions publiques ou
 privées.
 Art. 43
+
 d) Droit d’être entendu
+
 1 En règle générale, le juge informateur entend les père et mère, le tuteur
+
 du mineur ou la personne qui exerce sur lui l’autorité domestique.
+
 2 Dans l’intérêt du mineur, le juge informateur peut limiter son droit de
+
 participer aux opérations de l’instruction. Cette règle ne s’applique ni aux
 représentants légaux du mineur ni à son défenseur.
 3 Le juge peut également décider d’entendre le prévenu hors la présence de
 ses représentants légaux et d’autres personnes. Cette règle ne s’applique
 pas au défenseur ni, le cas échéant, au Ministère public.
+
+11
+
+Juridiction pénale des mineurs – L
+
+132.6
+
 Art. 44
 Communication de la décision sur la suite de la procédure
 1 La décision de renonciation à la poursuite ou celle de renvoi en jugement
@@ -475,37 +525,34 @@ l’estime opportun, au mineur, à la personne qui exerce sur lui l’autorité
 domestique ou au Service.
 2 La décision de renvoi en jugement devant la Chambre pénale des mineurs
 est également communiquée au Ministère public.
-11
-
-Juridiction pénale des mineurs – L
-
-132.6
-
 3 La citation à comparaître devant le juge unique a valeur de décision de
-
 renvoi en jugement. Elle doit contenir tous les éléments prévus à l’article
 165 du code de procédure pénale.
 Art. 45
 
 Débats
 a) Huis clos
-1 Les débats se déroulent à huis clos.
+1 Les débats se déroulent à huis clos, sous réserve des exceptions prévues à
+l’article 39 al. 2 du droit pénal des mineurs.
 2 Toute personne qui participe à l’audience est tenue de garder le secret du
 huis clos, sous peine d’une amende de 1000 francs au plus.
 Art. 46
 b) Comparution du Ministère public
-Le Ministère public doit, dans les trente jours dès la communication de la
+Le Ministère public doit, dans les dix jours dès la communication de la
 décision de renvoi, aviser le président du fait qu’il comparaîtra aux débats ;
 celui-ci en fait mention dans le dossier et en informe les parties.
-
 Art. 47
+
 c) Auditions et plaidoiries
+
 1 En règle générale, les père et mère, le tuteur du mineur ou la personne qui
+
 exerce sur lui l’autorité domestique sont entendus.
 2 Le juge décide dans quelle mesure le mineur peut assister à l’audition des
 témoins et des experts.
 3 Dans l’intérêt du mineur, les plaidoiries peuvent être prononcées en son
 absence.
+
 Art. 48
 Jugement
 La rédaction du jugement a lieu conformément aux règles de l’article 186
@@ -515,20 +562,19 @@ Ordonnance pénale
 Le Ministère public ne peut pas faire opposition aux ordonnances pénales
 rendues par le juge informateur. En outre, il n’est pas informé d’une
 éventuelle opposition du condamné.
-Art. 50
-
-Frais de procédure
-a) Notion
-Les frais de procédure comprennent, outre ceux qui sont prévus à l’article
-228 du code de procédure pénale, les frais de garde et ceux de mise en
-observation.
-
 12
 
 Juridiction pénale des mineurs – L
 
 132.6
 
+Art. 50
+
+Frais de procédure
+a) Notion
+Les frais de procédure comprennent, outre ceux qui sont prévus à l’article
+228 du code de procédure pénale, les frais de défense d’office,
+conformément à l’article 40 du droit pénal des mineurs.
 Art. 51
 b) Débiteurs
 1 La charge des frais ne doit pas risquer de compromettre l’entretien ou
@@ -537,30 +583,32 @@ l’éducation du mineur.
 ceux-ci sont supportés par l’Etat. Les dispositions de la loi sur l’assistance
 judiciaire sont applicables.
 Art. 52 à 73
-...
+…
 CHAPITRE III
 Exécution des jugements
 Art. 74
 I. Principe
-L’exécution des jugements est régie exclusivement par les dispositions du
-présent chapitre.
+L’exécution des jugements est régie par les dispositions du présent
+chapitre.
 Art. 75
 II. Autorité d’exécution
-1 Le président de la Chambre est l’autorité d’exécution au sens du code
-pénal.
-2 Pour l’exécution des mesures et le patronage, il dispose du Service.
-3 Il est l’autorité compétente au sens de l’article 94 ch. 2, 95 ch. 5 et 96
-ch. 3 du code pénal.
+1 Le président de la Chambre est l’autorité d’exécution au sens du droit
+pénal des mineurs.
+2 Pour l’exécution des mesures et des peines, il dispose du Service.
 Art. 76
+
 III. Dispositions d’exécution
+
 1 Le Service choisit la famille, la maison d’éducation, l’établissement où le
+
 mineur doit être placé.
-2 Il veille à la manière dont les mesures sont exécutées et renseigne
+Il veille à la manière dont les mesures sont exécutées et renseigne
 périodiquement l’autorité d’exécution.
 3 Il peut en tout temps changer de famille, de maison d’éducation ou
 d’établissement, si cette mesure est dans l’intérêt du mineur. Il informe
 sans délai l’autorité d’exécution des changements intervenus.
-4 …
+4…
+2
 
 13
 
@@ -575,24 +623,32 @@ modification d’une mesure, après avoir entendu le mineur, reçu les
 renseignements nécessaires et le préavis du Service.
 2 Il demande aussi le préavis du Service pour mettre fin à une mesure.
 Art. 78
-V. Patronage, surveillance
-1 La surveillance et le patronage des mineurs, en cas de sursis,
-d’ajournement des sanctions, de libération conditionnelle, de libération à
-l’essai, sont exercés par le Service, auquel le président donne les
-instructions utiles.
+
+V. Accompagnement
+
+1 L’accompagnement des mineurs, au sens de l’article 29 al. 3 du droit
+
+pénal des mineurs, est exercé en principe par le Service, auquel le
+président donne les instructions utiles.
 2 Le mineur, ainsi que toutes les personnes qui en ont la charge, sont tenus
 de se conformer aux directives données par le président et par le Service.
 Art. 79
+
 VI. Concours de tiers
+
 1 Le président et le Service peuvent faire appel, dans l’accomplissement de
+
 leurs tâches, au concours de personnes et d’institutions publiques ou
 privées.
 2 Ils leur donnent les directives nécessaires.
 Art. 80
+
 VII. Frais d’exécution
-1 Les frais d’exécution (arrêts scolaires, détention, placement, traitement
-spécial) sont supportés par le mineur et par ses parents conformément à
-l’article 373 du code pénal, subsidiairement par l’Etat.
+
+1 Les frais d’exécution (garde, observation, privation de liberté, placement,
+
+traitement ambulatoire) sont supportés par le mineur et par ses parents,
+conformément à l’article 43 al. 4 et 5 du droit pénal des mineurs.
 2 Le président ou, en cas de frais d’exécution de mesures, le Service décide
 d’une répartition éventuelle. La décision peut être revue en tout temps.
 Art. 80a VII. Voies de droit
@@ -600,6 +656,13 @@ Art. 80a VII. Voies de droit
 sujettes à réclamation auprès du président de la Chambre.
 2 Les décisions du président de la Chambre relatives à l’exécution des
 jugements sont sujettes à recours au Tribunal administratif.
+TITRE TROISIÈME
+Dispositions finales et transitoires
+Art. 81
+
+I. Modification
+
+1 ...
 
 14
 
@@ -607,12 +670,8 @@ Juridiction pénale des mineurs – L
 
 132.6
 
-TITRE TROISIÈME
-Dispositions finales et transitoires
-Art. 81
-I. Modification
-1 ...
 2 L’article 14 al. 2 de la loi d’application du 25 février 1960 de la loi
+
 fédérale du 19 décembre 1958 sur la circulation routière est modifiée et
 prend la teneur suivante :
 ...
@@ -620,6 +679,7 @@ prend la teneur suivante :
 fédérale du 20 septembre 1963 sur la formation professionnelle est modifié
 et prend la teneur suivante :
 ...
+
 Art. 82
 II. Clause abrogatoire
 Les dispositions contraires à la présente loi ou qui font double emploi avec
