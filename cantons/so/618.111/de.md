@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "618.111"
 title: "Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/79859/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/79865/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16118"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetz über die Gebäudeversicherung,
 Brandverhütung, Feuerwehr und
 Elementarschadenhilfe
 (Gebäudeversicherungsgesetz)
-Vom 24. September 1972 (Stand 1. August 2005)
+Vom 24. September 1972 (Stand 1. Juli 2007)
 
 Der Kantonsrat von Solothurn
 1
@@ -177,8 +177,8 @@ Die Schätzungskommissionen bestehen aus einem Schätzungspräsidenten
 der Gebäudeversicherung und 2 Schätzern. Jeder Schätzungspräsident
 kann mehreren Schätzungskommissionen vorstehen und in allen als Stellvertreter amten.
 2
-Die Verwaltungskommission wählt für jeden Bezirk die notwendige An4
-zahl Schätzer. ) Als Schätzer sind im Baufach tätige Personen mit abgeschlossener Berufsausbildung im Baufach wählbar.
+Die Verwaltungskommission wählt für jede Amtei die notwendige Anzahl Schätzer. Als Schätzer sind im Baufach tätige Personen mit abge4
+schlossener Berufsausbildung wählbar. )
 3
 5
 Die Schätzungskommissionen stellen Anträge an die Direktion ) über:
@@ -236,7 +236,7 @@ ________________
 Fassung vom 7. Februar 1999.
 § 6 Absatz 4 aufgehoben am 7. Dezember 1986.
 § 8 Fassung vom 7. Dezember 1986; GS 90, 653.
-§ 8 Absatz 2 Satz 1 Fassung vom 11. April 2000.
+§ 8 Absatz 2 Fassung vom 26. Juni 2007.
 Fassung vom 7. Februar 1999.
 Titel eingefügt am 7. Dezember 1986.
 § 9 aufgehoben am 24. Juni 2004.
@@ -320,7 +320,8 @@ Fenster irgendwelcher Art, sofern das Eindringen nicht auf ein versichertes Erei
 § 15. Schäden infolge ausserordentlicher Ereignisse
 Die Gebäudeversicherung ersetzt nicht die durch Krieg, Neutralitätsverletzungen, Unruhen, Militär- und Zivilschutzübungen, Erdbeben oder
 Veränderung der Atomkernstruktur verursachten Schäden.
-2 Die Verwaltungskommission kann beschliessen, dass die Gebäudeversicherung einem Konkordat oder einem Pool beitritt oder andere geeignete
+2
+Die Verwaltungskommission kann beschliessen, dass die Gebäudeversicherung einem Konkordat oder einem Pool beitritt oder andere geeignete
 Massnahmen ergreift, die es ihr ermöglichen, Schäden nach Absatz 1 ganz
 1
 oder teilweise in die Versicherung einzubeziehen. )
@@ -509,7 +510,6 @@ d) bei Neubauten.
 § 29. ) Verwaltungsgerichtsbeschwerde
 Der Eigentümer kann gegen die Einschätzungsverfügung der Direktion
 innert 10 Tagen Verwaltungsgerichtsbeschwerde erheben.
-
 1
 
 ________________
@@ -535,15 +535,15 @@ Die Ausstands- und Ablehnungsgründe des Gesetzes über die Gerichtsorganisation
 Finanzierung der zu schätzenden Objekte beteiligt war.
 § 31. Gebäudenummerierung
 1
-1
-Der Eigentümer hat nach Weisung der Direktion ) das versicherte Gebäude zu nummerieren.
+Der Eigentümer hat das versicherte Gebäude nach Weisung der Gebäu1
+deversicherung und der Gemeinde zu nummerieren. )
 2
 Die Nummerierung steht unter der Kontrolle der Anstaltsorgane und
 Gemeindebehörden.
 3
-Die Gebäudeversicherung liefert die Nummernschilder bei neu aufgenommenen Gebäuden auf eigene Kosten. Besondere Abmachungen mit
-Einwohnergemeinden bleiben vorbehalten.
-2
+Die Gebäudeversicherung übernimmt bei neu aufgenommenen Gebäu2
+den die Kosten für die Nummernschilder. )
+3
 
 § 32 ). Meldung an das Grundbuchamt
 Die Gebäudeversicherung meldet dem Grundbuchamt den Versicherungswert.
@@ -560,26 +560,29 @@ Insbesondere muss er das Gebäude ordnungsgemäss unterhalten und die
 Vorschriften über die Brandverhütung beachten.
 1
 
-VI. Prämien und Reservefonds
-§ 35. Prämienpflicht
-1
-Der Versicherungsnehmer hat der Gebäudeversicherung für jedes Kalenderjahr vom zutreffenden Versicherungswert inklusive Anpassung nach §
-26 Prämien zu entrichten. Die Verwaltungskommission kann eine Mindestprämie festsetzen. Besteht die Versicherung nur während eines Teils
-des Jahres, werden die Prämien nur für diese Zeit geschuldet. Angebro________________
+________________
 1
 
+)
 )
 )
 
 2
+3
 
-Fassung vom 7. Februar 1999.
+§ 31 Absatz 1 Fassung vom 26. Juni 2007.
+§ 31 Absatz 3 Fassung vom 26. Juni 2007.
 § 32 Fassung vom 7. Februar 1999.
 
 9
 
 618.111
-chene Monate werden voll gerechnet. Bei Ausschluss einzelner Risiken
+VI. Prämien und Reservefonds
+§ 35. Prämienpflicht
+1
+Der Versicherungsnehmer hat der Gebäudeversicherung für jedes Kalenderjahr vom zutreffenden Versicherungswert inklusive Anpassung nach §
+26 Prämien zu entrichten. Die Verwaltungskommission kann eine Mindestprämie festsetzen. Besteht die Versicherung nur während eines Teils
+des Jahres, werden die Prämien nur für diese Zeit geschuldet. Angebrochene Monate werden voll gerechnet. Bei Ausschluss einzelner Risiken
 1
 entsteht kein Anspruch auf Prämienreduktion. )
 2
@@ -621,13 +624,6 @@ versicherungstechnischen Grundsätzen. Der Tarif berücksichtigt insbesondere Ba
 ... )
 1
 
-7
-
-§ 37. ) Reservefonds
-Die Gebäudeversicherung hat die ihren Verpflichtungen entsprechenden
-Reserven zu äufnen. Der Reservefonds soll im Minimum 2,5 Promille und
-im Maximum 4,5 Promille des Versicherungsbestandes betragen.
-
 ________________
 1
 
@@ -639,8 +635,6 @@ ________________
 5
 )
 6
-)
-7
 )
 2
 3
@@ -654,20 +648,25 @@ bis
 § 36 Fassung vom 7. Dezember 1986; GS 90, 653.
 § 36 Absatz 2 Fassung vom 15. Dezember 1998.
 § 36 Absatz 5 aufgehoben am 11. April 2000.
-§ 37 Fassung vom 7. Dezember 1986.
 
 618.111
 1
 
+§ 37. ) Reservefonds
+Die Gebäudeversicherung hat die ihren Verpflichtungen entsprechenden
+Reserven zu äufnen. Der Reservefonds soll im Minimum 2,5 Promille und
+im Maximum 4,5 Promille des Versicherungsbestandes betragen.
+2
+
 § 38. ) Festsetzung des Prämiensatzes im Einzelfall
 Die Festsetzung der Prämiensätze für die einzelnen Gebäude erfolgt durch
-2
+3
 die Direktion ). Gegen ihre Verfügung kann nach § 10 bei der Verwaltungskommission Beschwerde eingereicht werden.
 § 39. Fälligkeit der Prämie Prämienbezug Gesetzliches Pfandrecht
 1
 Die Teilprämie wird mit dem Beginn der Haftung der Gebäudeversicherung fällig; die Jahresprämie wird fällig mit dem Beginn des Versicherungsjahres (1. Januar).
 2
-3
+4
 Der Prämienbezug erfolgt durch die Direktion ).
 3
 Die Prämienrechnungen, welche auf rechtskräftigen Einschätzungen und
@@ -681,7 +680,7 @@ VII. Schadenermittlung
 1
 Der Eigentümer oder sein Bevollmächtigter ist verpflichtet, den Eintritt
 eines Schadenereignisses sofort der Kantonspolizei oder der Gebäudeversicherung anzuzeigen. Werden Anzeigen aus Verschulden nach mehr als 5
-4
+5
 Tagen seit Entdeckung des Schadens eingereicht, ist die Direktion ) zur
 Ablehnung des Entschädigungsanspruches berechtigt.
 2
@@ -691,20 +690,9 @@ erlischt in jedem Fall.
 Die Polizeiorgane ordnen von Amtes wegen im Einvernehmen mit der
 Gebäudeversicherung und - so fern notwendig - unter Beizug von Fachleuten der Gebäudeversicherung oder von anerkannten wissenschaftlichen
 Fachorganen die erforderliche Untersuchung an. Besteht Verdacht eines
-5
+6
 Verbrechens, ist die Staatsanwaltschaft sofort zu benachrichtigen. ) Die
 Kosten der Untersuchung trägt die Gebäudeversicherung; in einem Strafverfahren gelten die Vorschriften der Strafprozessordnung. Über das Ergebnis der Untersuchung ist der Gebäudeversicherung Bericht zu erstatten.
-6
-
-§ 41. Schadenabschätzung; Verwaltungsgerichtsbeschwerde )
-Die Schadenabschätzung ist kostenlos.
-2
-Gegen Verfügungen der Direktion betreffend Schadenabschätzungen
-kann der Eigentümer innert 10 Tagen Verwaltungsgerichtsbeschwerde
-7
-erheben. )
-1
-
 ________________
 1
 
@@ -717,22 +705,29 @@ ________________
 )
 6
 )
-7
-)
 2
 3
 
+§ 37 Fassung vom 7. Dezember 1986.
 § 38 Fassung vom 7. Dezember 1986.
 Fassung vom 7. Februar 1999.
 Fassung vom 7. Februar 1999.
 Fassung vom 7. Februar 1999.
 § 40 Absatz 3 Satz 2 Fassung vom 5. November 2003.
-§ 41 Marginalie Fassung vom 24. Juni 2004.
-§ 41 Absatz 2 Fassung vom 24. Juni 2004.
 
 11
 
 618.111
+1
+
+§ 41. Schadenabschätzung; Verwaltungsgerichtsbeschwerde )
+1
+Die Schadenabschätzung ist kostenlos.
+2
+Gegen Verfügungen der Direktion betreffend Schadenabschätzungen
+kann der Eigentümer innert 10 Tagen Verwaltungsgerichtsbeschwerde
+2
+erheben. )
 § 42. Nachträgliche Schäden
 Wird ein Schaden festgestellt, der bei der Abschätzung nicht bemerkt
 worden ist, kann innert 30 Tagen seit Feststellung des Schadens, spätestens innert einem Jahr seit dem Schadenereignis, eine nochmalige Abschätzung verlangt werden.
@@ -759,8 +754,9 @@ abzuziehen.
 Bei Gebäuden, die zum Abbruch bestimmt waren, gilt der Abbruchwert
 als Grundlage der Schadenermittlung.
 5
-Beträgt der Zustandswert bei Eintritt des Schadenfalles wegen Verwahrlosung offensichtlich weniger als 50% der Neuwertversicherung, beziehungsweise weniger als der eingeschätzte Zeitwert, wird nur der wirkliche
-Zustandswert entschädigt.
+Beträgt der Zustandswert des Gebäudes oder einzelner Gebäudebestandteile bei Eintritt des Schadenfalles wegen Verwahrlosung, umweltbedingter Alterung und Schwächung des Materials oder Verwendung nicht geeigneter Materialien offensichtlich weniger als 50% des Neuwertes, beziehungsweise weniger als der eingeschätzte Zeitwert, wird der wirkliche
+3
+Zustandswert entschädigt. )
 6
 Vollständig abgeschätzte Gebäudeteile dürfen nicht mehr verwendet
 werden .
@@ -771,6 +767,23 @@ den Schaden nachzuweisen.
 1
 Bei Teilschäden ist der Schaden nach dem Verhältnis des beschädigten
 Teiles zum gesamten Gebäude und dessen Schätzungssumme auszumitteln. Beträgt die Schadensumme weniger als 1/5 der Schätzungssumme, ist
+________________
+1
+
+)
+)
+)
+
+2
+3
+
+12
+
+§ 41 Marginalie Fassung vom 24. Juni 2004.
+§ 41 Absatz 2 Fassung vom 24. Juni 2004.
+§ 44 Absatz 5 Fassung vom 26. Juni 2007.
+
+618.111
 sie nach den Wiederherstellungskosten zu berechnen. Die Entschädigung
 ist bei einer Zeitwertversicherung um den sich durch die Wiederherstellung ergebenden Mehrwert zu kürzen.
 2
@@ -778,16 +791,6 @@ Sind die Wiederherstellungskosten im Vergleich zum entstandenen Schaden unverhä
 1
 und auf die Wiederherstellung verzichten. )
 
-________________
-1
-
-)
-
-12
-
-§ 46 Absatz 2 beigefügt am 7. Dezember 1986; GS 90, 653.
-
-618.111
 VIII. Schadenvergütung
 § 47. Grundsatz Teuerungszuschläge
 1
@@ -797,7 +800,7 @@ Werden die Wiederherstellungskosten nicht von Gesetzes wegen vergütet (§ 46), 
 ausgerichtet. Dieser wird berechnet aus der Differenz der im Schadenjahr
 und der im folgenden Jahr in den Versicherungswerten erfassten Baukostenteuerung (§ 26), pro rata der massgebenden Zeit und aufgerundet auf
 ganze Monate.
-1
+2
 
 § 48. ) Bemessung der weiteren Entschädigungen
 Als Räumungskosten nach § 13 litera a sind die ausgewiesenen Kosten zu
@@ -806,7 +809,7 @@ a) bei Feuer, Rauch, Hitze, Elektrizität, Blitzschlag und Explosion (§ 12 lit.
 a-d): 8% der Schadensumme;
 b) bei den übrigen Schäden (§ 12 lit. e und g): 4% des Versicherungswertes.
 2
-2
+3
 In besonderen Fällen kann die Direktion ) höhere Aufräumungskosten
 vergüten.
 3
@@ -822,17 +825,7 @@ ist.
 3
 Er wird der Gebäudeversicherung ersatzpflichtig für sämtliche ihr durch
 sein Verhalten erwachsenen Auslagen.
-§ 50. Kürzung der Entschädigung
-3
-Die Direktion ) ist berechtigt, die Entschädigungssumme in einem dem
-Grade des Verschuldens des Eigentümers entsprechenden Verhältnis, höchstens aber um 2/3 zu kürzen, wenn:
-a) der Eigentümer den Schaden grobfahrlässig verursacht oder die zu
-seiner Minderung geeigneten Massnahmen grobfahrlässig unterlassen
-hat;
-b) eine Person, die mit dem Eigentümer in häuslicher Gemeinschaft lebt,
-oder für deren Handlungen er haftbar ist, den Schaden absichtlich oder
-grobfahrlässig verursacht hat, sofern sich der Eigentümer in der Beaufsichtigung dieser Person einer groben Fahrlässigkeit schuldig gemacht
-hat;
+
 ________________
 1
 
@@ -843,13 +836,24 @@ ________________
 2
 3
 
+§ 46 Absatz 2 beigefügt am 7. Dezember 1986; GS 90, 653.
 § 48 Fassung vom 7. Dezember 1986; GS 90, 653.
-Fassung vom 7. Februar 1999.
 Fassung vom 7. Februar 1999.
 
 13
 
 618.111
+§ 50. Kürzung der Entschädigung
+1
+Die Direktion ) ist berechtigt, die Entschädigungssumme in einem dem
+Grade des Verschuldens des Eigentümers entsprechenden Verhältnis, höchstens aber um 2/3 zu kürzen, wenn:
+a) der Eigentümer den Schaden grobfahrlässig verursacht oder die zu
+seiner Minderung geeigneten Massnahmen grobfahrlässig unterlassen
+hat;
+b) eine Person, die mit dem Eigentümer in häuslicher Gemeinschaft lebt,
+oder für deren Handlungen er haftbar ist, den Schaden absichtlich oder
+grobfahrlässig verursacht hat, sofern sich der Eigentümer in der Beaufsichtigung dieser Person einer groben Fahrlässigkeit schuldig gemacht
+hat;
 c) der Eigentümer der Gebäudeversicherung innert 30 Tagen eine erhöhte Schadengefahr des Gebäudes vorsätzlich nicht angezeigt oder den
 Schätzungsorganen die die Prämienfestsetzung beeinflussenden Tatsachen vorsätzlich verschwiegen hat;
 d) der Eigentümer den Schaden dadurch erhöht hat, dass er, ohne dass es
@@ -867,7 +871,7 @@ Im Falle der Zahlungsleistung gehen die Rechte des Grundpfandgläubigers auf die
 Hat sich der Eigentümer einer leichten Fahrlässigkeit im Sinne des § 50
 litera b schuldig gemacht, oder hat eine der übrigen dort aufgeführten
 Personen den Schaden leichtfahrlässig verursacht, wird die Entschädigungssumme nicht gekürzt.
-1
+2
 
 § 53. ... )
 § 54.
@@ -876,43 +880,46 @@ Auszahlung
 a) allgemeine Voraussetzungen
 1
 Die rechtskräftig festgesetzte Versicherungsleistung wird ausbezahlt,
-2
-wenn )
+wenn
 a) allfällig beanstandete Baumängel behoben sind;
-b) bei Total- oder Teilschäden über 1/5 des Versicherungswertes der Schadenplatz geräumt ist;
-c) bei Teilschäden unter 1/5 des Versicherungswertes die Wiederherstellung durchgeführt ist;
-d) der Kostenausweis über die Räumung bzw. Wiederherstellung eingereicht wurde.
-Vorbehalten bleiben die §§ 46 Absatz 2, 54 Absatz 5 und 55.
-2
-3
-... )
-3
-Sind bei der Wiederherstellung abgeschätzte Gebäudeteile verwendet
-worden, wird die Versicherungsleistung entsprechend gekürzt.
-4
-Werden die Voraussetzungen nicht innert 3 Jahren erfüllt, entfällt eine
-Leistungspflicht der Gebäudeversicherung. Die Frist kann auf begründetes
-Gesuch hin erstreckt werden.
-5
-Der Teuerungszuschlag nach § 47 Absatz 2 wird erst nach Ablauf des
-Schadenjahres ausgerichtet.
+b) bei Total- oder Teilschäden über 1/5 des Versicherungswertes die Wiederherstellung mindestens in der Höhe des bisherigen Versicherungswertes erfolgt ist. Die Wiederherstellung ist in der Regel vom Eigentümer oder dessen Erben vorzunehmen. Wenn sie innerhalb des Kantons
+nicht am selben Standort erfolgt, ist das beschädigte Gebäude zuerst
+vollständig abzubrechen und zu entfernen. In der Höhe des Zeitwertes
 ________________
 1
 
 )
 )
-)
 
 2
-3
 
 14
 
+Fassung vom 7. Februar 1999.
 § 53 aufgehoben am 7. Dezember 1986; GS 90, 653.
-§ 54 Absatz 1 Fassung vom 7. Dezember 1986.
-§ 54 Absatz 2 aufgehoben am 7. Dezember 1986; GS 90, 653.
 
 618.111
+erfolgt die Auszahlung, wenn der Schadenplatz bis auf den Gebäudeüberrest geräumt ist;
+c) bei Teilschäden unter 1/5 des Versicherungswertes die Wiederherstellung durchgeführt ist;
+d) der Kostenausweis über die Räumung bzw. Wiederherstellung eingereicht wurde.
+1
+Vorbehalten bleiben die §§ 46 Absatz 2, 54 Absatz 5 und 55. )
+2
+2
+... )
+3
+Sind bei der Wiederherstellung abgeschätzte Gebäudeteile verwendet
+3
+worden, wird die Versicherungsleistung entsprechend gekürzt. )
+4
+Werden die Voraussetzungen nicht innert 3 Jahren erfüllt, entfällt eine
+Leistungspflicht der Gebäudeversicherung. Die Frist kann auf begründetes
+4
+Gesuch hin erstreckt werden. )
+5
+Der Teuerungszuschlag nach § 47 Absatz 2 wird erst nach Ablauf des
+5
+Schadenjahres ausgerichtet. )
 § 55. b) Rechte der Grundpfandgläubiger
 1
 Die Rechte der Grundpfandgläubiger werden nach Artikel 822 ZGB gewahrt.
@@ -929,13 +936,41 @@ Bestimmungen des Obligationenrechtes und des Versicherungsvertragsgesetzes haftb
 § 57. Rückforderung
 1
 Werden nachträglich Tatsachen bekannt, welche die Verweigerung oder
-die Kürzung der Versicherungsleistung begründet hätten, kann die Direk1
-2
+die Kürzung der Versicherungsleistung begründet hätten, kann die Direk6
+7
 tion ) eine entsprechende Rückforderung geltend machen. )
 2
 Das Rückforderungsrecht erlischt mit dem Ablauf von 10 Jahren nach der
 Schadenersatzleistung.
 
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+7
+)
+2
+3
+
+§ 54 Absatz 1 Fassung vom 26. Juni 2007.
+§ 54 Absatz 2 aufgehoben am 7. Dezember 1986; GS 90, 653.
+§ 54 Absatz 3 Fassung vom 26. Juni 2007.
+§ 54 Absatz 4 Fassung vom 26. Juni 2007.
+§ 54 Absatz 5 Fassung vom 26. Juni 2007.
+Fassung vom 7. Februar 1999.
+§ 57 Absatz 1 Fassung vom 7. Dezember 1986.
+
+15
+
+618.111
 IX. Leistungen zur Schadenverhütung
 § 58. Ausrichtung von Beiträgen
 1
@@ -943,7 +978,7 @@ Zur Förderung der Brandverhütung, des Feuerwehrwesens und zur Unterstützung v
 wird, richtet die Gebäudeversicherung Beiträge aus. Ausgenommen sind
 Beiträge an Uferschutzbauten.
 2
-3
+1
 ... )
 3
 Die Beitragsberechtigung und die Höhe der Beiträge werden durch die
@@ -954,17 +989,10 @@ ________________
 1
 
 )
-)
-)
 
-2
-3
+16
 
-Fassung vom 7. Februar 1999.
-§ 57 Absatz 1 Fassung vom 7. Dezember 1986.
 § 58 Absatz 2 aufgehoben am 7. Dezember 1986.
-
-15
 
 618.111
 B. Brandverhütung
@@ -1026,11 +1054,11 @@ ________________
 2
 3
 
-16
+Fassung vom 7. Februar 1999.
+Fassung vom 7. Februar 1999.
+Fassung vom 7. Februar 1999.
 
-Fassung vom 7. Februar 1999.
-Fassung vom 7. Februar 1999.
-Fassung vom 7. Februar 1999.
+17
 
 618.111
 3
@@ -1095,12 +1123,12 @@ ________________
 2
 3
 
+18
+
 § 64 Fassung vom 7. Februar 1999.
 Fassung vom 7. Februar 1999.
 § 67 Absatz 1 Fassung vom 11. April 2000.
 § 68 Fassung vom 11. April 2000.
-
-17
 
 618.111
 C. Feuerwehrwesen
@@ -1143,10 +1171,10 @@ kommission. ) Bei der Betriebsfeuerwehr eingeteilte Personen sind von der
 Dienstpflicht bei der Ortsfeuerwehr befreit.
 § 73. Aufgabe der Feuerwehr
 Die Feuerwehr hat bei Bränden, Explosionen, Hochwasser, Erdbeben,
-anderen Elementarereignissen, Katastrophen und dergleichen unverzüglich Hilfe zu leisten. Sie kann vom Gemeinderat auch für Bewachungsaufgaben und zur Unterstützung von Polizeiaktionen (Verkehrspolizei usw.)
-eingesetzt werden. Die Mitwirkung aufgrund anderer Gesetze bleibt vorbehalten.
-2
-Die Hilfeleistung der Feuerwehr ist unentgeltlich. Bei Bewachungsaufgaben können die Dienstleistungskosten dem Veranstalter belastet werden.
+anderen Elementarereignissen, Katastrophen und dergleichen unverzüglich Hilfe zu leisten. Sie kann von der Gemeinde auch für den Einsatz bei
+Herznotfällen, für Bewachungsaufgaben und zur Unterstützung von Polizeiaktionen (Verkehrspolizei usw.) eingesetzt werden. Die Mitwirkung
+4
+aufgrund anderer Gesetze bleibt vorbehalten. )
 1
 
 ________________
@@ -1155,19 +1183,25 @@ ________________
 )
 )
 )
-
+4
+)
 2
 3
-
-18
 
 § 72 Absatz 1 Satz 1 Fassung vom 11. April 2000.
 § 72 Absatz 2 Fassung vom 11. April 2000.
 § 72 Absatz 3 Sätze 1 und 2 Fassung vom 11. April 2000.
+§ 73 Absatz 1 Fassung vom 26. Juni 2007.
+
+19
 
 618.111
-3
+2
 
+Die Hilfeleistung und der Einsatz bei Herznotfällen durch die Feuerwehr
+sind unentgeltlich. Bei Bewachungsaufgaben können die Dienstleistungs1
+kosten dem Veranstalter belastet werden. )
+3
 Die Pflicht zur Hilfeleistung in andern Gemeinden und der Entschädigungsanspruch werden durch die Verwaltungskommission geregelt.
 § 74. Beanspruchung von Sachen
 1
@@ -1180,13 +1214,34 @@ orientieren.
 3
 Auf schutzwürdige Interessen der Betroffenen ist Rücksicht zu nehmen.
 § 75. Rückgriff
+1
 Auf Personen, die den Einsatz der Feuerwehr durch eine vorsätzliche
 rechtswidrige Handlung oder Unterlassung nötig gemacht oder veranlasst
 haben, kann für alle Auslagen aus dem Einsatz Rückgriff genommen werden.
-1
+2
+Die Gemeinde kann festlegen, dass die Kosten weiterer notwendiger
+Einsätze gedeckt werden durch:
+a) Personen, denen mit dem Einsatz bei Unglücksfällen (ausgenommen
+Brand-, Explosions- und Elementarereignisse sowie Katastrophen und
+dergleichen) Hilfe geleistet wurde;
+b) Eigentümer von Brandmelde- und Löschanlagen bei wiederholtem
+Fehlalarm; die Verwaltungskommission erlässt ein Reglement;
+c) Antragsteller von Dienstleistungen bei besonderen Vorkommnissen
+2
+oder Veranstaltungen. )
+3
+Eigentümer von Brandmelde- und Löschanlagen haben folgende Kosten
+zu entrichten:
+d) eine einmalige Gebühr für die Kosten der Bereitstellung des Anschlusses in der Alarmstelle;
+e) eine jährlich wiederkehrende Gebühr für die Vorsorgeleistung der
+3
+Feuerwehr und den Unterhalt des Anschlusses. )
+4
+Grundlage für die Verrechnung von Einsatzkosten ist ein von der Ge4
+meindeversammlung genehmigter Gebührentarif. )
+5
 
 § 76. ) Dienstpflicht
-1
 Männer und Frauen sind in der Wohnsitzgemeinde feuerwehrdienstpflichtig.
 2
 Die Feuerwehrdienstpflicht besteht in der persönlichen Leistung des
@@ -1194,30 +1249,8 @@ Feuerwehrdienstes oder in der Bezahlung der Ersatzabgabe. Über die Art
 der Dienstpflicht entscheiden die für die Aushebung und Einteilung der
 Dienstpflichtigen zuständigen Gemeindebehörden. Für Dienstleistungen in
 einer Betriebsfeuerwehr gilt § 72 Absatz 3.
-§ 77. Dauer der Dienstpflicht
 1
-Die Feuerwehrdienstpflicht beginnt in dem Jahre, in welchem das 21.
-Altersjahr vollendet wird, und hört mit dem Jahre auf, in welchem das 42.
-Altersjahr vollendet wird.
-2
-Wo die Verhältnisse es erfordern, kann der Regierungsrat auf Antrag der
-2
-Gemeinde die Dienstpflicht auf jüngere oder ältere Personen erstrecken. )
-3
-Ist die Einsatzbereitschaft der Feuerwehr nicht mehr gewährleistet, kann
-der Regierungsrat die geltende Dienstpflicht nach Anhörung der Gemein3
-de auf jüngere oder ältere Personen erstrecken. )
-4
-Für selbständige Betriebsfeuerwehren gelten die Absätze 1-3 sinnge4
-mäss. )
-bis 5
 
-§ 77 . ) Befreiung von der Dienstpflicht
-Von der persönlichen Feuerwehrdienstleistung und von der Bezahlung der
-Ersatzabgabe sind befreit:
-a) Schwangere;
-b) diejenige Person, die mindestens ein im eigenen Haushalt lebendes
-Kind bis zum vollendeten 15. Altersjahr allein oder vorwiegend betreut;
 ________________
 1
 
@@ -1231,16 +1264,39 @@ ________________
 2
 3
 
-§ 76 Absatz 1 Fassung vom 28. November 1993; GS 92, 1000.
-§ 77 Absatz 2 Fassung vom 7. Dezember 1986; GS 90, 653.
-§ 77 Absatz 3 beigefügt am 7. Dezember 1986.
-§ 77 Absatz 4 beigefügt am 7. Dezember 1986.
-bis
-§ 77 eingefügt am 28. November 1993.
+20
 
-19
+§ 73 Absatz 2 Fassung vom 26. Juni 2007.
+§ 75 Absatz 2 angefügt am 26. Juni 2007.
+§ 75 Absatz 3 angefügt am 26. Juni 2007.
+§ 75 Absatz 4 angefügt am 26. Juni 2007.
+§ 76 Absatz 1 Fassung vom 28. November 1993; GS 92, 1000.
 
 618.111
+§ 77. Dauer der Dienstpflicht
+1
+Die Feuerwehrdienstpflicht beginnt in dem Jahre, in welchem das
+21. Altersjahr vollendet wird, und hört mit dem Jahre auf, in welchem das
+42. Altersjahr vollendet wird.
+2
+Wo die Verhältnisse es erfordern, kann der Regierungsrat auf Antrag der
+1
+Gemeinde die Dienstpflicht auf jüngere oder ältere Personen erstrecken. )
+3
+Ist die Einsatzbereitschaft der Feuerwehr nicht mehr gewährleistet, kann
+der Regierungsrat die geltende Dienstpflicht nach Anhörung der Gemein2
+de auf jüngere oder ältere Personen erstrecken. )
+4
+Für selbständige Betriebsfeuerwehren gelten die Absätze 1-3 sinnge3
+mäss. )
+bis 4
+
+§ 77 . ) Befreiung von der Dienstpflicht
+Von der persönlichen Feuerwehrdienstleistung und von der Bezahlung der
+Ersatzabgabe sind befreit:
+a) Schwangere;
+b) diejenige Person, die mindestens ein im eigenen Haushalt lebendes
+Kind bis zum vollendeten 15. Altersjahr allein oder vorwiegend betreut;
 c) Personen, die eine Invalidenrente oder eine Hilflosenentschädigung
 der Eidgenössischen Invalidenversicherung beziehen;
 d) diejenige Person, die eine im eigenen Haushalt lebende Person nach
@@ -1250,42 +1306,22 @@ Der Regierungsrat kann Personen, die bei Brandfällen in die Lage kommen, amtlic
 3
 Wer im Verlaufe eines Jahres von der Dienstpflicht befreit wird, hat die
 Ersatzabgabe für das ganze Jahr zu bezahlen, erhält sie jedoch anteilsmässig von der Gemeinde zurückerstattet.
-ter 1
+ter 5
 
 § 77 . ) Befreiung vom persönlichen Feuerwehrdienst
 Die Gemeinde kann in ihrem Feuerwehrreglement weitere Personen von
 der Leistung des persönlichen Feuerwehrdienstes, hingegen nicht von der
 Bezahlung der Ersatzabgabe befreien.
-2
+6
 
 § 78. ) Ersatzpflicht
 Wer nicht in einer Orts- oder anerkannten Betriebsfeuerwehr eingeteilt
 ist, hat, solange eine Dienstpflicht besteht, eine von der Gemeinde festzusetzende Ersatzabgabe zu bezahlen. Diese beträgt jährlich einen Prozentsatz der rechtskräftig eingeschätzten ganzen Staatssteuer. Gesondert
 veranlagte Staatssteuern sind dabei nicht zu berücksichtigen.
-1 bis
+1bis
 Die Feuerwehrersatzabgabe ist in jener Gemeinde geschuldet, in der die
-abgabepflichtige Person ihren Wohnsitz am 31. Dezember oder vor ihrem
-3
-Wegzug aus dem Kanton hat. )
-1 ter
-Zieht eine Person während des Jahres von ausserhalb des Kantons zu,
-wird die Ersatzabgabe pro rata temporis erhoben. Bei Wegzug aus dem
-Kanton während des Jahres wird die Ersatzabgabe pro rata temporis gestützt auf die Veranlagung des Vorjahres erhoben. Liegt keine solothurnische Veranlagung vor, wird die Ersatzabgabe aufgrund der mutmasslich
-geschuldeten Staatssteuer festgelegt. Der Regierungsrat regelt die Einzel4
-heiten. )
-2
-Die Ersatzabgabe beträgt im Minimum 10 Franken, im Maximum 150
-Franken. Die Verwaltungskommission kann das Minimum und das Maxi5 6
-mum dem Stande der Teuerung anpassen. ). )
-3
-Ein ganzer oder teilweiser Erlass der Staatssteuer hat eine entsprechende
-Reduktion der Ersatzabgabe zur Folge.
-4
-Feuerwehrdienstpflichtige, die mit einem Ehepartner, der persönlich
-Feuerwehrdienst leistet, in ungetrennter Ehe leben, sind von der Bezah7
-lung der Ersatzabgabe befreit. )
-5
-Ehegatten, die in ungetrennter Ehe leben und persönlich keinen Feuerwehrdienst leisten, schulden zusammen unter solidarischer Haftung eine
+7
+abgabepflichtige Person am 31. Dezember ihren Wohnsitz hat. )
 1
 
 ________________
@@ -1293,7 +1329,6 @@ ________________
 
 )
 )
-3
 )
 4
 )
@@ -1301,35 +1336,54 @@ ________________
 )
 6
 )
-2
-
 7
-
 )
+2
+3
 
-20
-
+§ 77 Absatz 2 Fassung vom 7. Dezember 1986; GS 90, 653.
+§ 77 Absatz 3 beigefügt am 7. Dezember 1986.
+§ 77 Absatz 4 beigefügt am 7. Dezember 1986.
+bis
+§ 77 eingefügt am 28. November 1993.
 ter
-
 § 77 eingefügt am 28. November 1993; GS 92, 1000.
 § 78 Fassung vom 7. Dezember 1986; GS 90, 653.
 bis
-§ 78 Absatz 1 Fassung vom 21. Mai 2002.
-ter
-§ 78 Absatz 1 Fassung vom 21. Mai 2002.
-§ 78 Absatz 2 Satz 2 Fassung vom 11. April 2000.
-Das Minimum wurde auf 20 Franken und das Maximum auf 300 Franken festgelegt, vgl. BGS 618.23.
-§ 78 Absatz 4 Fassung vom 28. November 1993.
+§ 78 Absatz 1 Fassung vom 26. Juni 2007.
+
+21
 
 618.111
-Ersatzabgabe. Wenn die Ehegatten einen eigenen Wohnsitz haben, schul1
-det jeder Ehegatte am Wohnsitz eine halbe Ersatzabgabe. )
-6
-Feuerwehrdienstpflichtige, die mit einem Ehepartner, der nicht mehr
-bis
-dienstpflichtig oder nach § 77 von der Dienstpflicht befreit ist, in unge2
-trennter Ehe leben, bezahlen eine halbe Ersatzabgabe. )
+1ter
+
+1
+
+. ... )
+Die Ersatzabgabe beträgt im Minimum 10 Franken, im Maximum 150
+Franken. Die Verwaltungskommission kann das Minimum und das Maxi2 3
+mum dem Stande der Teuerung anpassen. ) )
 3
+Ein ganzer oder teilweiser Erlass der Staatssteuer hat eine entsprechende
+Reduktion der Ersatzabgabe zur Folge.
+4
+Feuerwehrdienstpflichtige, die mit einem Partner, der persönlich Feuerwehrdienst leistet, in ungetrennter Ehe oder eingetragener Partnerschaft
+4
+leben, sind von der Bezahlung der Ersatzabgabe befreit. )
+5
+Partner, die in ungetrennter Ehe oder eingetragener Partnerschaft leben
+und persönlich keinen Feuerwehrdienst leisten, schulden zusammen unter
+solidarischer Haftung eine Ersatzabgabe. Wenn die beiden Partner einen
+eigenen Wohnsitz haben, schuldet jeder am Wohnsitz eine halbe Ersatz5
+abgabe. )
+6
+Feuerwehrdienstpflichtige, die mit einem Partner, der nicht mehr dienstbis
+pflichtig oder nach § 77 von der Dienstpflicht befreit ist, in ungetrennter
+Ehe oder eingetragener Partnerschaft leben, bezahlen eine halbe Ersatz6
+abgabe. )
+2
+
+7
 
 § 79. ... )
 § 80. Pflicht zur Bekleidung eines Grades
@@ -1345,16 +1399,54 @@ Die Funktionen eines Kommandanten, Offiziers oder der übrigen Chargierten könn
 Die Wahl der Feuerwehroffiziere erfolgt durch den Gemeinderat.
 4
 Sämtliche Funktionsbezeichnungen gelten in gleicher Weise für Männer
-4
+8
 und Frauen. )
 § 81. Kurse
 Zur Förderung des Feuerwehrwesens organisiert die Gebäudeversicherung
 Kurse. Art und Dauer der Kurse werden in der Vollzugsverordnung geregelt.
 
+________________
+1
+
+)
+)
+
+2
+
+3
+
+)
+
+4
+
+)
+)
+)
+7
+)
+8
+)
+5
+6
+
+22
+
+ter
+
+§ 78 Absatz 1 aufgehoben am 26. Juni 2007.
+§ 78 Absatz 2 Satz 2 Fassung vom 11. April 2000.
+Das Minimum wurde auf 20 Franken und das Maximum auf 400 Franken festgelegt; vgl. BGS 618.23.
+§ 78 Absatz 4 Fassung vom 28. Juni 2006 Eingetragene Partnerschaft.
+§ 78 Absatz 5 Fassung vom 28. Juni 2006 Eingetragene Partnerschaft.
+§ 78 Absatz 6 Fassung vom 28. Juni 2006 Eingetragene Partnerschaft.
+§ 79 aufgehoben am 28. November 1993.
+§ 80 Absatz 4 eingefügt am 28. November 1993.
+
+618.111
 D. Elementarschadenhilfe
 § 82. Katastrophenhilfe
 Für die bei Katastrophen zu treffenden Massnahmen sowie für die Dekkung der daraus entstehenden Kosten gelten die Bestimmungen des Gesetzes über vorsorgliche Massnahmen für den Fall von Katastrophen und
-5
+1
 kriegerischen Ereignissen (Katastrophengegesetz) vom 5. März 1972 ).
 § 83. Elementarschadenfonds
 1
@@ -1365,29 +1457,7 @@ Staat mit 50%, die Gebäudeversicherung mit 25% und die Einwohnergemeinden mit 2
 vom Regierungsrat nach Finanzausgleichsgrundsätzen festgelegt.
 2
 Der Fonds ist durch entsprechende Beiträge der Beteiligten zu äufnen.
-Der Anfangsbestand bei Inkrafttreten des Gesetzes wird auf 150000 Fran________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-2
-3
-
-§ 78 Absatz 5 eingefügt am 28. November 1993.
-§ 78 Absatz 6 eingefügt am 28. November 1993; GS 92, 1000.
-§ 79 aufgehoben am 28. November 1993.
-§ 80 Absatz 4 eingefügt am 28. November 1993.
-BGS 122.151.
-
-21
-
-618.111
-ken festgesetzt. In den folgenden Jahren sind Beiträge in der gleichen
+Der Anfangsbestand bei Inkrafttreten des Gesetzes wird auf 150000 Franken festgesetzt. In den folgenden Jahren sind Beiträge in der gleichen
 Höhe zu entrichten. Erreicht der Fonds einen Bestand von über 600000
 Franken, kann der Regierungsrat nach Anhören der beteiligten Kreise die
 weitere Beitragsleistung reduzieren oder vorübergehend aufheben.
@@ -1413,6 +1483,16 @@ Die Beitragsberechtigung und die obere und untere Grenze des anrechenbaren Schad
 § 85. Schadenursache
 Berücksichtigt werden die Schäden, die durch Hochwasser, Überschwemmungen, Uferanbrüche, Erd- und Felsrutschungen, Steinschlag, Lawinen,
 ausserordentlichen Schneedruck und Sturmwind verursacht werden. Ausgenommen sind Schäden, die Frost, Hagel, Nässe, Trockenheit oder Schädlinge an Kulturen anrichten.
+________________
+1
+
+)
+
+BGS 122.151.
+
+23
+
+618.111
 § 86. Beitragsberechtigte Objekte
 1
 Berücksichtigt werden nicht versicherbare Elementarschäden an Boden,
@@ -1424,12 +1504,8 @@ einbezogen.
 2
 Die §§ 14 und 34 Absatz 2 sind sinngemäss anwendbar.
 § 87. Anmeldung der Schäden
-Nicht versicherbare Elementarschäden sind zuhanden des „Schweizerischen Fonds für Hilfe bei nicht versicherbaren Elementarschäden“ und des
+Nicht versicherbare Elementarschäden sind zuhanden des «Schweizerischen Fonds für Hilfe bei nicht versicherbaren Elementarschäden» und des
 kantonalen Elementarschadenfonds im gleichen Verfahren wie die versicherten Elementarschäden an Gebäuden zu melden.
-
-22
-
-618.111
 § 88. Abschätzung der Schäden
 Die Abschätzungen erfolgen nach den Weisungen des Schweizerischen
 Fonds. Das Abschätzungsverfahren wird im Reglement des Regierungsrates
@@ -1456,22 +1532,22 @@ f) wer den §§ 62 und 63 über die elektrischen Installationen und die
 Gebäudeblitzschutzvorrichtungen zuwiderhandelt, mit einer Busse von
 30-600 Franken. Strafbar sind der Eigentümer und die Person, welche
 die Arbeiten ausführt oder ausführen sollte;
+________________
+1
+
+)
+
+24
+
+Fassung vom 7. Februar 1999.
+
+618.111
 g) wer eine Verfügung nach § 65 zur Behebung von Mängeln nicht fristgerecht befolgt, mit einer Busse von 30-600 Franken. Vorbehalten
 bleibt das Exekutionsverfahren;
 h) wer sich weigert, die notwendigen Russungen vornehmen zu lassen,
 mit einer Busse von 20-100 Franken;
 i) wer vorsätzlich einem Aufgebot zum Besuch eines von der Gebäudeversicherung organisierten Feuerwehrkurses nicht Folge leistet, mit einer Busse von 20-100 Franken.
 
-________________
-1
-
-)
-
-Fassung vom 7. Februar 1999.
-
-23
-
-618.111
 F. Schlussbestimmungen
 § 91. Aufhebungsbestimmungen
 Durch dieses Gesetz werden aufgehoben:
@@ -1500,10 +1576,6 @@ Schadens geltende Recht.
 3
 Bei Inkrafttreten des Gesetzes bereits erhobene Rechtsmittel sind von der
 nach bisherigem Recht zuständigen Instanz zu beurteilen.
-§ 95. Inkrafttreten
-Das Gesetz tritt nach Annahme durch das Volk am 1. Januar 1973 in
-4
-Kraft. )
 
 ________________
 1
@@ -1511,16 +1583,29 @@ ________________
 )
 )
 )
-4
-)
+
 2
 3
-
-24
 
 GS 77, 231.
 § 92 Absatz 2 Fassung vom 7. Dezember 1986; GS 90, 653.
 § 94 Fassung vom 7. Dezember 1986.
+
+25
+
+618.111
+§ 95. Inkrafttreten
+Das Gesetz tritt nach Annahme durch das Volk am 1. Januar 1973 in
+1
+Kraft. )
+
+________________
+1
+
+)
+
+26
+
 Inkrafttreten der Änderungen vom:
 - 7. Dezember 1986 am 1. Januar 1987;
 - 28. November 1993 am 1. Januar 1994;
@@ -1529,4 +1614,6 @@ Inkrafttreten der Änderungen vom:
 - 11. April 2000 am 1. August 2000;
 - 21. Mai 2002 am 1. Januar 2002;
 - 5. November 2003 am 1. August 2005;
-- 24. Juni 2004 am 1. August 2005.
+- 24. Juni 2004 am 1. August 2005;
+- 28. Juni 2006 am 1. Januar 2007;
+- 26. Juni 2007 am 1. Juli 2007.
