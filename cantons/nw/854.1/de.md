@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "854.1"
 title: "Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/180841/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/180842/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32104"
 format: "pdf"
 ---
@@ -520,7 +520,7 @@ Art. 41
 
 Bemessung
 
-1 Die jährliche Abgabe beträgt zwischen Fr. 200.- und Fr. 4 000.-. Sie wird nach Art und Bedeutung des Betriebs
+1 Die jährliche Abgabe beträgt zwischen Fr. 200.– und Fr. 4000.–. Sie wird nach Art und Bedeutung des Betriebs
 festgelegt. Bei der Festsetzung für den einzelnen Betrieb sind insbesondere Lage und Grösse sowie die Betriebszeiten
 zu berücksichtigen.
 2 Die für die richtige Einschätzung notwendigen Unterlagen können von den Bewilligungsinhabern eingefordert
@@ -550,7 +550,7 @@ Art. 44
 Gelegenheitswirtschaften
 
 1 Gelegenheitswirtschaften mit Alkoholausschank müssen eine Abgabe entrichten.
-2 Die Abgabe beträgt zwischen Fr. 50.- und Fr. 400.- und fällt den Gemeinden zu. Wird die Gelegenheitswirtschaft
+2 Die Abgabe beträgt zwischen Fr. 50.– und Fr. 400.– und fällt den Gemeinden zu. Wird die Gelegenheitswirtschaft
 anlässlich einer Veranstaltung mit gemeinnützigem Charakter betrieben, kann die Abgabe ganz oder teilweise erlassen
 werden.
 
@@ -580,8 +580,8 @@ Art. 47
 Strafen
 
 1 Widerhandlungen gegen Vorschriften dieses Gesetzes sowie darauf gestützte Erlasse und Verfügungen werden mit
-Haft oder Busse bestraft; strafbar ist insbesondere:
 
+Busse 14 bestraft; strafbar ist insbesondere:
 1.
 
 wer als verantwortliche Person eine gastgewerbliche Tätigkeit oder den Handel mit alkoholischen Getränken ohne
@@ -598,7 +598,7 @@ wer als Gast den Anordnungen der verantwortlichen Person zur Einhaltung von Ruhe
 keine Folge leistet.
 
 2 Wer als verantwortliche Person die Bestimmungen betreffend die Betriebszeiten verletzt, wird im Wiederholungsfall
-mit einer Busse von Fr. 50.- bis Fr. 500.- bestraft; in besonders leichten Fällen kann auf Strafe verzichtet werden.
+mit einer Busse von Fr. 50.– bis Fr. 500.– bestraft; in besonders leichten Fällen kann auf Strafe verzichtet werden.
 3 Geeignete Verwaltungsmassnahmen können unabhängig vom Ausgang eines Strafverfahrens angeordnet werden.
 
 VI.
@@ -647,8 +647,8 @@ Rechtskraft
 1 Dieses Gesetz tritt am 1. Januar 1997 in Kraft; es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung
 aufzunehmen.
 2 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 28. April
-
 1985 über das Gastgewerbe und den Handel mit alkoholischen Getränken (Gastgewerbegesetz) 11 .
+
 Endnoten
 1
 
@@ -701,3 +701,7 @@ Fassung gemäss Landratsbeschluss vom 27. Juni 2001, A 2001, 935, 1252; in Kraft
 13
 
 NG 265.5
+
+14
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
