@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "314.100"
 title: "Legge sulla magistratura dei minorenni"
 lang: "it"
-version: "2006-07-21"
-source: "https://www.lexfind.ch/tolv/102092/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/102110/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19828"
 format: "pdf"
 ---
+
+4.2.2.1: L sulla magistratura dei minorenni - 8 marzo 1999
 
 4.2.2.1
 Legge
@@ -25,10 +27,11 @@ TITOLO I
 Applicazione della legge
 
 Campo d’applicazione
+[1]
 Art. 1
-La presente legge è applicabile ai fanciulli e agli adolescenti ai sensi del Codice penale (in
-seguito minorenni) che hanno commesso un atto punibile secondo le disposizioni del diritto federale o
-cantonale.
+La presente legge è applicabile alle persone ai sensi della legge federale sul diritto penale
+minorile (in seguito minorenni) che hanno commesso un atto punibile secondo le disposizioni del diritto
+federale o cantonale.
 TITOLO II
 Autorità giudiziarie
 Autorità
@@ -36,11 +39,13 @@ Art. 2
 Le Autorità preposte all’applicazione della presente legge sono:
 a) il Magistrato dei minorenni (in seguito magistrato);
 b) il Consiglio per i minorenni;
-c) il Dipartimento delle istituzioni, Sezione della circolazione.
+[2]
+c) l’autorità amministrativa designata dal Consiglio di Stato.
 Elezione, durata e requisiti:
 a) magistrato
+[3]
 1
-Art. 31)
+Art. 3
 Il Gran Consiglio nomina il magistrato dei minorenni e il sostituto magistrato dei minorenni.
 2
 …
@@ -58,7 +63,8 @@ giudiziario e da due membri scelti tra persone con una formazione in psichiatria
 Il Presidente e il suo supplente non possono essere scelti tra i membri del Tribunale penale cantonale,
 della Camera dei ricorsi penali, della Corte di cassazione e di revisione penale, del Ministero pubblico, dei
 Giudici dell’istruzione e dell’arresto e non può essere il magistrato dei minorenni o il sostituto di
-quest’ultimo.2)
+[4]
+quest’ultimo.
 3
 Il Presidente, i membri del Consiglio per i minorenni ed i loro supplenti, con gli stessi requisiti, sono
 nominati dal Gran Consiglio per un periodo di sei anni.
@@ -72,21 +78,20 @@ Art. 5
 Il magistrato è l’Autorità competente:
 a) per l’inchiesta sui reati commessi da minorenni;
 b) per formulare la proposta di giudizio o l’atto d’accusa;
-c) per l’esecuzione delle pene e delle misure, comprese quelle ordinate in via provvisionale.
-2
-Sono riservate le competenze del Dipartimento delle istituzioni, Sezione della circolazione, per le infrazioni
-poco gravi alla legge federale sulla circolazione stradale.
+c) per l’esecuzione delle pene e delle misure protettive, comprese quelle ordinate in via provvisionale e
 
-Altre competenze del magistrato
+[5]
+per l’esecuzione della carcerazione preventiva.
+2
+Sono riservate le competenze dell’autorità amministrativa designata dal Consiglio di Stato per le infrazioni
+[6]
+poco gravi alla legge federale sulla circolazione stradale.
 Art. 6
-Il magistrato:
-3)
-a) …
-b) …4)
-c) ordina la cancellazione delle pene e delle misure nel casellario giudiziale;
-d)
-se richiesto dà al giudice il suo preavviso circa l’attribuzione dei ﬁgli nelle azioni di divorzio, di
-separazione e di attribuzione dell’autorità parentale.
+
+…
+
+[7]
+
 Protezione della gioventù
 1
 Art. 7
@@ -97,15 +102,18 @@ sua competenza.
 Egli collabora con i magistrati di uguale ordine negli altri Cantoni e con le Autorità interessate alla
 protezione e all’educazione della gioventù.
 Sostituto magistrato dei minorenni
+[8]
 1
-Art. 7a5)
-Le disposizioni di legge che reggono l’attività del magistrato dei minorenni si applicano anche al
-sostituto.
+Art. 7a
+Le disposizioni di legge che reggono l’attività del magistrato dei minorenni si applicano anche
+al sostituto.
 2
 Quest’ultimo agisce sotto la vigilanza del magistrato dei minorenni.
 Ripartizione degli incarti
-Art. 7b6) Il magistrato dei minorenni ripartisce gli incarti e può modiﬁcare, anche in corso di procedura, la
-loro attribuzione.
+[9]
+Art. 7b
+Il magistrato dei minorenni ripartisce gli incarti e può modiﬁcare, anche in corso di procedura,
+la loro attribuzione.
 Competenze del Consiglio per i minorenni
 Art. 8
 Il Consiglio per i minorenni è l’Autorità competente:
@@ -113,12 +121,13 @@ a) per il giudizio sui reati commessi da minorenni se, per la gravità del reato
 del minorenne, il magistrato ritiene di dovere deferire il caso al Consiglio per i minorenni;
 b) per il giudizio sull’opposizione alle proposte di giudizio del magistrato formulate in applicazione dell’art.
 29 della presente legge.
-Competenze del Dipartimento delle istituzioni,
-Sezione della circolazione
+[10]
+Competenze dell’autorità amministrativa
+[11]
 1
 Art. 9
-Il Dipartimento delle istituzioni, Sezione della circolazione, è competente, in prima istanza, per il
-giudizio sulle infrazioni poco gravi alla Legge federale sulla circolazione stradale.
+L’autorità amministrativa designata dal Consiglio di Stato è competente, in prima istanza, per
+il giudizio sulle infrazioni poco gravi alla legge federale sulla circolazione stradale.
 2
 Sono considerate infrazioni poco gravi alla legge federale sulla circolazione stradale le contravvenzioni che
 non rientrano nelle seguenti fattispecie:
@@ -128,37 +137,41 @@ c) circolazione con veicoli a motore senza licenza di condurre;
 d) circolazione con veicoli a motore senza licenza di circolazione e senza la prescritta assicurazione per la
 responsabilità civile, abuso della licenza e delle targhe;
 e) inosservanza dei doveri in caso d’infortunio;
-f)
-altre infrazioni che, per la loro gravità oggettiva o soggettiva o per la recidiva dell’autore, denotano una
+f) altre infrazioni che, per la loro gravità oggettiva o soggettiva o per la recidiva dell’autore, denotano una
 particolare pericolosità dello stesso.
 3
-Il Dipartimento delle istituzioni, Sezione della circolazione, è competente a pronunciare l’ammonimento e,
-per gli adolescenti, la multa sino a fr. 300.--, ai sensi degli art. 87, 95 e 96 del Codice penale.
+L’autorità amministrativa è competente a pronunciare l’ammonimento e la multa sino a fr. 300.--, ai sensi
+degli articoli 22 e 24 della legge federale sul diritto penale minorile.
 4
-Il Dipartimento delle istituzioni, Sezione della circolazione, può convocare il minorenne, accompagnato dai
-genitori o dal suo tutore.
+L’autorità amministrativa può convocare il minorenne, accompagnato dai genitori o dal suo tutore.
 5
-Contro la decisione del Dipartimento delle istituzioni, Sezione della circolazione, il minorenne e i suoi
-rappresentanti legali possono interporre ricorso alla Pretura penale secondo gli art. 4 e segg. della legge di
-procedura per le contravvenzioni o proporre la revisione secondo gli art. 19 e segg. della stessa legge.7)
+Contro la decisione dell’autorità amministrativa il minorenne e i suoi rappresentanti legali possono
+interporre ricorso alla Pretura penale secondo gli art. 4 e seguenti della legge di procedura per le
+contravvenzioni o proporre la revisione secondo gli art. 19 e seguenti della stessa legge.
 TITOLO IV
 Rinvii ad altre leggi
-Applicazione di altre leggi8)
+[12]
+Applicazione di altre leggi
 1
 Art. 10
 Se non disposto altrimenti e compatibilmente con le disposizioni della presente legge, sono
 applicate per analogia le norme previste dalla procedura penale ordinaria e dalla legge sull’assistenza
 giudiziaria e sul patrocinio gratuito, segnatamente in materia di garanzie fondamentali, intimazione di atti
-
-procedurali e requisiti di forma, esclusione e ricusa, difesa d’ufficio e gratuito patrocinio.9)
+[13]
+procedurali e requisiti di forma, esclusione e ricusa, difesa d’ufficio e gratuito patrocinio.
 2
+
+2
+
 Il Giudice dell’istruzione e dell’arresto, rispettivamente la Camera dei ricorsi penali e la Corte di revisione e
 cassazione penale esercitano analogamente le proprie competenze processuali.
 Disciplina giudiziaria
-Art. 1110) Le disposizioni comuni e di disciplina giudiziaria di cui agli articoli 18 e seguenti e 74 e seguenti
-della legge sull’organizzazione giudiziaria del 10 maggio 2006 sono applicabili anche al magistrato e al
-sostituto e ai membri e ai supplenti del Consiglio; ai membri e ai supplenti del Consiglio non si applica
-l’articolo 19 della legge sull’organizzazione giudiziaria.
+[14]
+Art. 11
+Le disposizioni comuni e di disciplina giudiziaria di cui agli articoli 18 e seguenti e 74 e
+seguenti della legge sull’organizzazione giudiziaria sono applicabili anche al magistrato e al suo sostituto e
+ai membri del Consiglio e ai supplenti; ai membri e ai supplenti non si applica l’articolo 19 della legge
+sull’organizzazione giudiziaria.
 TITOLO V
 Procedura
 Capitolo I
@@ -185,6 +198,9 @@ Consiglio per i minorenni.
 2
 In caso di conferma dell’arresto, il GIAR nomina un difensore d’uﬃcio al minorenne che non intende
 designarne uno di fiducia.
+[15]
+3
+Per il resto, si applica l’articolo 40 della legge federale sul diritto penale minorile.
 Parte lesa
 1
 Art. 15
@@ -219,9 +235,10 @@ L’applicazione della multa è di competenza del Dipartimento delle istituzioni
 riservato il diritto di ricorso secondo la legge di procedura per le contravvenzioni.
 3
 Quando un rilevante interesse pubblico lo giustiﬁca, il magistrato può rilasciare eccezionalmente un
-comunicato stampa.
-Capitolo II
+[16]
+comunicato stampa; sono inoltre fatti salvi gli articoli 28 e 32.
 
+Capitolo II
 Inchiesta
 Oggetto
 Art. 18
@@ -268,20 +285,23 @@ trasmissione dell’atto d’accusa.
 Misure provvisionali
 1
 Art. 22
-Il magistrato può decretare una delle misure previste agli art. 91 e 92 CP già nel corso
-dell’inchiesta, segnatamente collocare provvisoriamente il minorenne presso un istituto o una famiglia.
+Durante l’istruzione il magistrato può decretare una delle misure protettive cautelari previste agli
+articoli 12-15 della legge federale sul diritto penale minorile, segnatamente ordinare la sorveglianza, il
+sostegno esterno, il trattamento ambulatoriale o collocare provvisoriamente il minorenne presso privati o
+[17]
+istituti educativi o di cura.
 2
 Contro la misura provvisionale il minorenne e i suoi rappresentanti legali possono interporre ricorso al
 Giudice dell’istruzione e dell’arresto entro dieci giorni.
 Arresto preventivo
 1
 Art. 23
-Il minore che non ha ancora quindici anni non può essere sottoposto alla misura dell’arresto
-preventivo.
-2
-Negli altri casi il magistrato può ordinare l’arresto di un minorenne solo se ciò è indispensabile ai ﬁni
+Il magistrato può ordinare l’arresto di un minorenne solo se ciò è indispensabile ai ﬁni
 dell’inchiesta o della sicurezza pubblica e se il suo scopo non può essere conseguito con un’altra misura
-provvisionale.
+[18]
+protettiva cautelare.
+2 [19]
+…
 3
 L’arrestato deve essere sentito e informato dal Giudice dell’istruzione e dell’arresto sull’oggetto
 dell’imputazione al più tardi il giorno successivo all’arresto.
@@ -296,14 +316,28 @@ Capitolo III
 Giudizio del magistrato
 
 Abbandono
+
+1Terminata l’inchiesta, se non è ravvisata un’azione punibile, il magistrato decreta l’abbandono
 Art. 25
-Terminata l’inchiesta, se non è ravvisata un’azione punibile, il magistrato decreta l’abbandono
 del procedimento.
+2
+Il magistrato decreta inoltre l’abbandono del procedimento nei casi previsti dall’art. 7 della legge federale
+[20]
+sul diritto penale minorile.
+
+Abbandono ai fini della mediazione
+[21] 1
+Art. 25a
+Il magistrato o il Consiglio per i minorenni possono abbandonare provvisoriamente il
+procedimento e incaricare di avviare una procedura di mediazione uno o più mediatori ai sensi dell’art. 8
+della legge federale sul diritto penale minorile.
+2
+Il magistrato o il Consiglio per i minorenni abbandonano deﬁnitivamente il procedimento se grazie alla
+mediazione si è giunti a un accordo fra il danneggiato e il minore.
+3
+Il Consiglio di Stato disciplina mediante regolamento le modalità e lo svolgimento della mediazione.
 Atto d’accusa
 1
-
-1
-
 Art. 26
 Se il minore ha commesso un reato molto grave o si tratta di un caso particolarmente
 complesso, il magistrato formula l’atto d’accusa.
@@ -333,7 +367,13 @@ individualmente.
 4
 La presenza del difensore è facoltativa.
 5
+L’udienza è pubblica se:
+a) il minorenne lo richiede e nessun interesse preponderante vi si oppone; o
+[22]
+b) l’interesse pubblico lo esige.
+6
 Nei casi lievi, in cui viene pronunciato l’ammonimento o la multa, il magistrato può prescindere dall’udienza
+[23]
 e procedere direttamente alla comunicazione scritta.
 Comunicazione scritta
 1
@@ -359,17 +399,24 @@ Capitolo IV
 Giudizio del Consiglio per i minorenni
 Convocazione al dibattimento
 1
+
+1
+
 Art. 31
 Il Presidente convoca i membri del Consiglio per i minorenni e dirama le citazioni al magistrato,
 al minorenne, se del caso al suo difensore, ai genitori o al tutore, ai testi e ai periti.
 2
 Il dibattimento deve avere luogo di regola entro 60 giorni dall’opposizione o dall’atto di accusa, salvo
 accordo scritto delle parti o proroga decisa dalla Camera dei ricorsi penali.
-Dibattimento davanti al Consiglio per i minorenni
+Dibattimento davanti al Consiglio
+per i minorenni
 1
 Art. 32
-Il dibattimento non è pubblico e non deve avere luogo nelle aule penali normalmente adibite agli
-adulti.
+Il dibattimento è pubblico se:
+a) il minorenne lo richiede e nessun interesse preponderante vi si oppone; o
+b) l’interesse pubblico lo esige.
+[24]
+Il dibattimento non deve aver luogo nelle aule penali normalmente adibite agli adulti.
 2
 Il difensore può rinunciare a partecipare al dibattimento.
 3
@@ -387,7 +434,6 @@ l’inchiesta d’ufficio.
 2
 Esaurita l’assunzione delle prove, il magistrato fa la sua esposizione a proposito dell’oggetto dell’accusa e
 propone la sanzione applicabile; in seguito la parola viene data al minorenne, al suo difensore e ai suoi
-
 rappresentanti legali.
 3
 Il Presidente disciplina il dibattimento conformemente all’art. 28 cpv. 2 della presente legge.
@@ -428,11 +474,16 @@ La revisione di una sentenza assolutoria non è ammissibile.
 TITOLO VII
 Esecuzione
 Esecuzione
-1
 Art. 39
-Il magistrato sorveglia l’esecuzione delle misure e delle pene ordinate nei confronti dei
 minorenni.
 2
+
+1
+
+Il magistrato sorveglia l’esecuzione delle misure e delle pene ordinate nei confronti dei
+
+2
+
 La vigilanza riguarda in particolare:
 a) l’esecuzione delle misure educative, delle pene e del trattamento speciale negli stabilimenti pubblici o
 privati;
@@ -453,17 +504,15 @@ Ricorso
 Art. 41
 Contro le decisioni del magistrato dei minorenni in materia di esecuzione è dato ricorso alla CRP
 secondo le modalità dell’art. 341 CPP.
-Servizio educativo e Patronato minorile
-1
+[25]
+Servizio educativo minorile
+[26]
 Art. 42
-Per l’esecuzione delle misure educative pronunciate a norma degli art. 84 e 91 CP e del
-Patronato minorile in applicazione degli art. 47 e 379 CP, il magistrato si avvale di un Servizio minorile
-composto di educatori specializzati.
-2
-Il Servizio minorile collabora con le Autorità comunali o altri enti pubblici nell’organizzazione ed esecuzione
-delle prestazioni di lavoro previste agli art. 87 e 95 CP; collabora inoltre con altre Autorità cantonali ed enti
-
-privati che operano nel settore minorile.
+Per l’assistenza del minorenne in carcerazione preventiva ai sensi dell’art. 6 cpv. 2 della legge
+federale sul diritto penale minorile (DPMin), per l’inchiesta sulla situazione personale ai sensi dell’art. 9 cpv.
+2 DPMin, per l’esecuzione delle misure protettive pronunciate ai sensi degli art. 12 e 13 DPMin, per
+l’accompagnamento del minore in caso di privazione della libertà superiore a un mese e in caso di libertà
+condizionale, il magistrato si avvale di un servizio minorile composto di educatori specializzati.
 TITOLO VIII
 Spese
 Spese di procedura
@@ -480,13 +529,44 @@ Art. 44
 Sono assunte di regola dallo Stato le spese derivanti dall’esecuzione delle pene e delle misure
 pronunciate contro i minorenni.
 2
-Tali spese non sono soggette a rimborso e regresso salvo che l’Autorità giudicante, per equità o a scopi
-educativi, non decida altrimenti.
-Spese di patronato
+Nei limiti del loro obbligo di mantenimento (art. 276 e seguenti del codice civile) i genitori contribuiscono
+[27]
+alle spese delle misure protettive.
+3
+Se dispone di un reddito lavorativo regolare o di un patrimonio, il minorenne può essere tenuto a
+[28]
+contribuire in misura adeguata alle spese d’esecuzione.
+[29]
+Spese di accompagnamento
+[30]
 Art. 45
-Le spese di patronato sono a carico dello Stato o dell’apposito fondo, amministrato dal
-magistrato.
+Le spese derivanti dall’accompagnamento dei minori nei casi previsti agli art. 27 cpv. 5 e 29
+cpv. 3 della legge federale sul diritto penale minorile sono a carico dello Stato o dell’apposito fondo,
+amministrativo dal magistrato, riservato l’art. 44 cpv. 3 della presente legge.
 TITOLO IX
+Conservazione e consultazione degli atti
+
+[31]
+
+Conservazione degli atti
+[32]
+Art. 45a
+Gli atti di polizia, d’istruzione, giudiziari e di esecuzione allestiti in relazione ad un reato
+commesso da un minorenne devono essere conservati per 10 anni dalla crescita in giudicato della
+decisione o dell’abbandono del procedimento penale.
+Autorità autorizzate a consultare gli atti
+[33]
+Art. 45b
+Sono autorizzate a consultare gli atti allestiti in relazione ad un reato commesso da un
+
+minorenne le autorità penali, civili e amministrative come pure le autorità di polizia.
+Condizioni di consultazione degli atti
+[34]
+Art. 45c
+Il magistrato può limitare la consultazione degli atti concernenti informazioni di carattere
+personale riguardanti il minorenne o i suoi congiunti o riguardanti altri minorenni coinvolti nel medesimo
+procedimento.
+TITOLO X
 Disposizioni finali
 Abrogazione
 Art. 46
@@ -494,61 +574,92 @@ Art. 46
 La legge sulla magistratura dei minorenni del 4 novembre 1974 è abrogata.
 
 Nomina del sostituto magistrato dei minorenni
-Art. 46a11) Il primo periodo di nomina del sostituto magistrato dei minorenni scade il 31 dicembre 2008.
+[35]
+Art. 46a
+Il primo periodo di nomina del sostituto magistrato dei minorenni scade il 31 dicembre 2008.
 Entrata in vigore
 1
 Art. 47
 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
+[36]
 2
-Il Consiglio di Stato ne stabilisce la data di entrata in vigore. 12)
+Il Consiglio di Stato ne stabilisce la data di entrata in vigore.
 
 Pubblicata nel BU 2000, 80.
 
-Note:
-1)
-Art. modiﬁcato dalla L 29.5.2006; in vigore dal 21.7.2006 - BU 2006, 279; precedente modiﬁca:
-BU 2006, 232.
-2)
+[1]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
+[9]
+[10]
+[11]
+[12]
+[13]
+[14]
+[15]
+[16]
+[17]
+[18]
+[19]
+[20]
+[21]
 
+Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14.
+Lett. modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14.
+Art. modificato dalla L 29.5.2006; in vigore dal 21.7.2006 - BU 2006, 279; precedente modifica: BU 2006, 232.
 Cpv. modificato dalla L 29.5.2006; in vigore dal 21.7.2006 - BU 2006, 279.
-
-3)
-
-Lett. abrogate dalla L 2.6.2004; in vigore dal 1.1.2005 - BU 2004, 337.
-
-4)
-
-Lett. abrogate dalla L 2.6.2004; in vigore dal 1.1.2005 - BU 2004, 337.
-
-5)
-
+Lett. modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14.
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14.
+Art. abrogato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14; precedente modifica: BU 2004, 337.
 Art. introdotto dalla L 29.5.2006; in vigore dal 21.7.2006 - BU 2006, 279.
-
-6)
-
 Art. introdotto dalla L 29.5.2006; in vigore dal 21.7.2006 - BU 2006, 279.
-
-7)
-
-Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 130.
-
-8)
-
+Nota marginale modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14.
+Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14; precedente modifica: BU 2002, 130.
 Nota marginale modificata dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 220.
-
-9)
-
 Cpv. modificato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 220.
+Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14; precedente modifica: BU 2006, 279.
+Cpv. introdotto dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14.
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14.
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14.
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14.
+Cpv. abrogato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14.
+Cpv. introdotto dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14.
+Art. introdotto dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14.
 
-10)
+[22]
+[23]
+[24]
+[25]
+[26]
+[27]
+[28]
+[29]
+[30]
+[31]
+[32]
+[33]
+[34]
+[35]
+[36]
 
-Art. modificato dalla L 29.5.2006; in vigore dal 21.5.2006 - BU 2006, 279.
-
-11)
-
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14.
+Numero del cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14.
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14.
+Nota marginale modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14.
+Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14.
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14.
+Cpv. introdotto dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14.
+Nota marginale modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14.
+Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14.
+Titolo modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14.
+Art. introdotto dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14.
+Art. introdotto dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14.
+Art. introdotto dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 14.
 Art. introdotto dalla L 29.5.2006; in vigore dal 21.7.2006 - BU 2006, 279.
-
-12)
-
 Entrata in vigore: 1° aprile 2000 - BU 2000, 87.
