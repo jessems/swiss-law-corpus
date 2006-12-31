@@ -3,24 +3,24 @@ jurisdiction: "BL"
 number: "930.122"
 title: "Spitalliste für den Kanton Basel-Landschaft"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/13708/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/13710/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3318"
 format: "pdf"
 ---
 
-1
-
 930.122
+
+1
 
 Spitalliste
 für den Kanton Basel-Landschaft1
-Vom 5. November 19972
+Vom 5. November 1997 2
 
 GS 33.1146
 
 Der Regierungsrat des Kantons Basel-Landschaft erlässt – gestützt auf Art. 39
-des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 19943
+des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 3
 – die nachstehende Spitalliste für den Kanton Basel-Landschaft.
 1
 
@@ -34,11 +34,11 @@ sind zur Erbringung von Leistungen zulasten der Grundversicherung zugelassen.
 Gemäss der Verordnung über die Inkraftsetzung und Einführung des KVG haben
 die Kantone die Spitalplanung, welche das Angebot privater Anbieter angemessen und regionale Aspekte soweit als möglich berücksichtigt, sowie die Spitallisten bis zum 1. Januar 1998 zu erstellen.
 1.2 Zuständigkeit für den Erlass der Spitalliste
-Im Kanton Basel-Landschaft weist das Spitalgesetz in § 2 Absatz 34 den Regierungsrat an, eine bedarfsgerechte Spitalplanung durchzuführen und eine Spitalliste zu erlassen.
+Im Kanton Basel-Landschaft weist das Spitalgesetz in § 2 Absatz 3 4 den Regierungsrat an, eine bedarfsgerechte Spitalplanung durchzuführen und eine Spitalliste zu erlassen.
 2 Aufteilung der Spitalliste
 Für die Somatische Akutmedizin ist von den Kantonen Basel-Landschaft und
 Basel-Stadt eine gemeinsame Spitalliste ausgearbeitet worden.
-Ausserkantonale Vertragsspitäler, sowie Spitäler, die der psychiatrischen, geriatri1
+Ausserkantonale Vertragsspitäler, sowie Spitäler, die der psychiatrischen, geri1
 2
 3
 4
@@ -49,29 +49,33 @@ bzw. Nr. 49 vom 1. Dezember 1998 sowie der Änderung vom 1. Februar 2000.
 SR 832.10
 SGS 930
 
-72 - 1.1.2004
-
-2
+78 - 1.1.2007
 
 930.122
 
-schen oder rehabilitativen Versorgung dienen, sind jeweils für die Kantone BaselLandschaft und Basel-Stadt in einer separaten kantonalen Spitalliste aufgeführt.
-Diese Trennung reflektiert die unterschiedliche geographische Situation und
-historische Entwicklung der beiden Halbkantone.
+2
+
+atrischen oder rehabilitativen Versorgung dienen, sind jeweils für die Kantone
+Basel-Landschaft und Basel-Stadt in einer separaten kantonalen Spitalliste
+aufgeführt. Diese Trennung reflektiert die unterschiedliche geographische Situation und historische Entwicklung der beiden Halbkantone.
 3 Gliederung
 Die Spitalliste ist in die innerkantonalen Teilbereiche Psychiatrie, Geriatrie,
 Rehabilitation, Spezialkrankenhäuser und den Bereich ausserkantonale Vertragsspitäler gegliedert. Die Liste bezeichnet für alle Institutionen den entsprechenden
 Rechtsträger, liefert Angaben zur Finanzierung und ordnet einen allgemeinen
 Leistungsauftrag zu.
-Bezüglich Trägerschaft wird zwischen öffentlich betriebenen Spitälern und Institutionen, die privatrechtlich organisiert sind, unterschieden.
+Bezüglich Trägerschaft wird zwischen öffentlich betriebenen Spitälern und
+Institutionen, die privatrechtlich organisiert sind, unterschieden.
 In der Rubrik Finanzierung ist festgehalten, ob das Spital vollumfänglich bzw.
 gemäss Vertrag subventioniert oder nicht subventioniert wird.
 In der Rubrik Leistungsauftrag ist festgehalten, für welches Leistungsspektrum
 das Spital zulasten der Grundversicherung zugelassen ist:
-– Leistungskatalog Psychiatrie: Allgemeine Psychiatrie, Alterspsychiatrie,
+–
+Leistungskatalog Psychiatrie: Allgemeine Psychiatrie, Alterspsychiatrie,
 Kinder- und Jugendpsychiatrie.
-– Leistungskatalog Geriatrie: Akutgeriatrie, geriatrische Rehabilitation, Langzeitpflege mit erhöhten Anforderungen.
-– Leistungskatalog Rehabilitation: Neurorehabilitation, Internistische Rehabilitation, Rehabilitation des Stütz- und Bewegungsapparates.
+–
+Leistungskatalog Geriatrie: Akutgeriatrie, geriatrische Rehabilitation, Langzeitpflege mit erhöhten Anforderungen.
+–
+Leistungskatalog Rehabilitation: Neurorehabilitation, Internistische Rehabilitation, Rehabilitation des Stütz- und Bewegungsapparates.
 4
 
 Planung und Entwicklung
@@ -90,9 +94,9 @@ in den kantonalen Institutionen ist 1996 von einer interkantonalen Fachgruppe
 parallel zur Spitalplanung abgehandelt worden. Durch das KVG verursachte
 Änderungen der Finanzierung führen zu Verschiebungen in der Bettenzuordnung.
 
-3
-
 930.122
+
+3
 
 Diese Entwicklung ist noch nicht abge-schlossen. Die Institutionen mit einem
 Geriatrieangebot erscheinen deshalb mit ihren Betten gleichzeitig auf der Pflegeheimliste.
@@ -116,17 +120,18 @@ Patientinnen und Patienten finanziell mit einer Entzugsmöglichkeit in der Kanto
 4.5 Ausserkantonale Vertragsspitäler
 Der Kanton Basel-Landschaft hat mit seinen Nachbarkantonen Spitalverträge
 abgeschlossen. Neben dem Kanton Basel-Stadt sind dies die Kantone Aargau,
-Solothurn und Jura1 .
+Solothurn und Jura 1 .
 Die Abkommmen regeln die Kostenabgeltung für Spitalpatientinnen und -patienten der allgemeinen Versicherungklasse in bestimmten Spitälern des jeweiligen
 Nachbarkantons durch den Wohnkanton. Im Rehabilitationsbereich sind zusätzliche, neue Abkommen mit einer oder mehreren Kliniken im Kanton Aargau ins
 Auge gefasst worden. In Erfüllung von KVG Artikel 41 Absatz 3 ist der Kanton
-gehalten, medizinisch notwendige ausserkantonale Spitalbehandlungen mitzufinanzieren. Ein Vertrag könnte zusätzliche administrative Vereinfachungen bringen.
+gehalten, medizinisch notwendige ausserkantonale Spitalbehandlungen mitzufinanzieren. Ein Vertrag könnte zusätzliche administrative Vereinfachungen
+bringen.
 
 1
 
 Das Abkommen mit dem Kanton Jura wurde beim Kantonswechsel des Bezirks Laufen vom Kanton Bern übernommen.
 
-72 - 1.1.2004
+78 - 1.1.2007
 
 4
 
@@ -136,9 +141,9 @@ Das Abkommen mit dem Kanton Jura wurde beim Kantonswechsel des Bezirks Laufen vo
 Einige medizinisch notwendige Behandlungen können nur in Spitälern erbracht
 werden, die nicht auf dieser Liste erscheinen, so zum Beispiel in den Epilepsiekliniken Tschugg (BE) und Zürich oder in der psychosomatischen Klinik Schützen
 in Rheinfelden. Diese Institutionen, mit denen der Kanton Basel-Landschaft keine
-Verträge abgeschlossen hat, erscheinen auf den Spitallisten der Standortkantone.
-Die Krankenversicherer werden dadurch ermächtigt, Leistungen aus der Grundversicherung zu erbringen. Allfällig notwendige Beiträge des Wohnsitzkantons der
-Patientinnen und Patienten werden wieder durch KVG Artikel 41 Absatz 3 geregelt.
+Verträge abgeschlossen hat, erscheinen auf den Spitallisten der Standortkantone. Die Krankenversicherer werden dadurch ermächtigt, Leistungen aus der
+Grundversicherung zu erbringen. Allfällig notwendige Beiträge des Wohnsitzkantons der Patientinnen und Patienten werden wieder durch KVG Artikel 41 Absatz
+3 geregelt.
 Heilbäder (Bad Ramsach Läufelfingen) erscheinen nicht auf der Spitalliste. Sie
 werden gemäss KVG Artikel 40 durch das Eidgenössische Departement des
 Innern EDI zugelassen.
@@ -147,17 +152,16 @@ Die Spitalliste für den Kanton Basel-Landschaft tritt per 1. Januar 1998 in Kra
 Sie wird mit einer Rechtsmittelbelehrung im Amtsblatt des Kantons Basel-Landschaft veröffentlicht. Der Erlass kann gemäss Art. 53 KVG innerhalb von 30
 Tagen nach der Eröffnung beim Bundesrat angefochten werden.
 
-5
-
 930.122
+
+5
 
 Spitalliste
 Psychiatrie, Geriatrie, Rehabilitation, Spezialkrankenhäuser, ausserkantonale Vertragsspitäler und Angebote im Zusatzversicherungsbereich
 
-6
-
 930.122
 
+6
 Institution
 
 Rechtsträger
@@ -197,13 +201,11 @@ Geriatrische Rehabilitation; Neurorehabilitation
 
 87
 
-Universitätskinderspital
-beider Basel
+Universitätskinderspital beider Basel
 
 öffentl.
 
-voll subventioniert durch
-beide Kantone;
+voll subventioniert durch beide Kantone;
 Kategorie: HS
 
 Rehabilitation Stützund Bewegungsapparat; Neurorehabilitation; Internistische Rehabilitation
@@ -260,11 +262,11 @@ nicht subventioniert
 
 Psychiatrie
 
-Dienstleistung
-erfolgt in den Betten der Akutmedizin
-
 Rehabilitation
 Institution
+
+Dienstleistung erfolgt in den Betten
+der Akutmedizin
 
 Geriatrie
 Institution
@@ -333,12 +335,11 @@ Aufgehoben am 18. Dezember 2001 (GS 34.356), mit Wirkung ab 1. Januar 2002.
 Fassung vom 18. Dezember 2001 (GS 34.356), in Kraft seit 1. Januar 2002.
 Fassung vom 16. Dezember 2001 (GS 34.1352), in Kraft seit 1. Januar 2004.
 
-72 - 1.1.2004
+78 - 1.1.2007
 
 Dienstleistung
 erfolgt in den
-Betten der
-Geriatrie
+Betten der Geriatrie
 
 2
 
@@ -395,16 +396,15 @@ Fassung vom 18. Dezember 2001 (GS 34.356), in Kraft seit 1. Januar 2002.
 Bem.
 2
 
-7
-
 930.122
 
+7
 Ausserkantonale Vertragsspitäler1
-Kanton
+K anton
 
-Spital
+S pital
 
-Vertragsgebiet
+V ertragsgebiet
 
 Leistungsauftrag
 
@@ -443,8 +443,6 @@ und Hirnverletzte
 
 Behandlung und Rehabilitation von Paraplegikern
 Neurorehabilitation
-
-BS
 
 Psychiatrische Klinik
 Sonnenhalde 4125
@@ -521,35 +519,63 @@ Bezirk Laufen
 
 Akutmedizin
 
-Bemerkungen
+BS
 
-8
+1
+
+Fassung vom 16. Dezember 2003 (GS 34.1352), in Kraft seit 1. Januar 2004.
+
+78 - 1.1.2007
+
+B em erkungen
+
+Vertrag in
+Erwägung
 
 930.122
 
+8
+
+Ausserkantonale Institutionen mit Zulassung zur Versorgung von Patientinnen und Patienten in der Allgemeinen Abteilung zu Lasten der obligatorischen Krankenversicherung ohne Beiträge des Kantons1
+K anton
+
+Institution
+
+R echtsträger
+
+AG
+
+Reha Rheinfelden Privat
+4310 Rheinfelden
+
+Finanzierung
+
+Leistungsauftrag gem .
+A rt 39 A bs 1e K V G
+
+B em erkungen
+
+nicht subventioniert
+
+> Neurorehabilitation Kostengut< Muskuloskelettale sprache
+Rehabilitation
+durch Versicherer
+
+Angebote im Zusatzversicherungsbereich
 Raxis-Klinik Ergolz AG
 4410 Liestal
 
 Ausschliesslich Halbprivat- und Privatabteilung
 Zulassung ohne Leistungsauftrag
 
-Vista Klinik1
+Vista Klinik2
 4102 Binningen
 
 Ausschliesslich Halbprivat- und Privatabteilung
 Befristete Zulassung bis zur Inkraftsetzung der zweiten Teilrevision KVG; ohne Leistungsauftrag
 
-Vertrag in
-Erwägung
-
-Angebote im Zusatzversicherungsbereich
-
 1
+2
 
-Fassung vom 16. Dezember 2003 (GS 34.1352), in Kraft seit 1. Januar 2004.
-
-72 - 1.1.2004
-
-1
-
+Ergänzung vom 12. Dezember 2006 (GS 35.1079), in Kraft seit 1. Januar 2007.
 Fassung vom 15. Juli 2003 (GS 34.1118), in Kraft seit 1. August 2003.
