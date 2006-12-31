@@ -3,17 +3,18 @@ jurisdiction: "LU"
 number: "315"
 title: "Verordnung über psychiatrische und aussagepsychologische Gutachten im Strafverfahren"
 lang: "de"
-version: "2002-02-01"
-source: "https://www.lexfind.ch/tolv/54643/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/54644/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10275"
 format: "pdf"
 ---
 
 Verordnung
 über psychiatrische und aussagepsychologische Gutachten im Strafverfahren
-vom 8. Januar 2002*
+vom 8. Januar 2002 *
+
 Das Obergericht des Kantons Luzern,
-gestützt auf § 111 Absatz 3 des Gesetzes über die Strafprozessordnung vom 3. Juni 195 7 1 ,
+gestützt auf § 111 Absatz 3 des Gesetzes über die Strafprozessordnung vom 3. Juni 1957 1 ,
 
 beschliesst:
 
@@ -27,19 +28,18 @@ aussagepsychologischen Gutachten und bezweckt die Sicherung ihrer Qualität für
 Vollzug von Strafen und Massnahmen.
 1
 
-Auf die Begutachtung von Kindern und Jugendlichen im Sinn von § 206 Absatz 4 und § 215 Absatz 4 des
-Gesetzes über die Strafprozessordnung vom 3. Juni 1957 2 findet diese Verordnung sinngemäss
-Anwendung.
+Auf die Begutachtung von Jugendlichen im Sinn von § 204 Absatz 1 des Gesetzes über die
+Strafprozessordnung vom 3. Juni 1957 2 findet diese Verordnung sinngemäss Anwendung. 3
 2
 
 §2
 
 Begriff des Gutachtens
 
-Als Gutachten im Sinn dieser Verordnung gelten Erkenntnisse von Sachverständigen, die im Auftrag der Strafverfolgungsbehörden oder eines
-Gerichts nach Hinweis auf ihre Wahrheitspflicht im Sinn von Artikel 307 des Schweizerischen Strafgesetzbuches 3 festgehalten werden
-
-und eine einlässliche Beantwortung der gestellten Fragen zum Inhalt haben.
+Als Gutachten im Sinn dieser Verordnung gelten Erkenntnisse von Sachverständigen, die im Auftrag der
+Strafverfolgungsbehörden oder eines Gerichts nach Hinweis auf ihre Wahrheitspflicht im Sinn von Artikel
+307 des Schweizerischen Strafgesetzbuches 4 festgehalten werden und eine einlässliche Beantwortung der
+gestellten Fragen zum Inhalt haben.
 
 II. Sachverständige
 §3
@@ -54,25 +54,25 @@ Zu Sachverständigen können nur natürliche Personen ernannt werden.
 
 Aufträge für Gutachten werden erteilt an
 
-a. Chefärztinnen und Chefärzte sowie leitende Ärztinnen und Ärzte der kantonalen psychiatrischen Kliniken mit Erfahrung in forensischer
-Psychiatrie oder Aussagepsychologie,
-b. hauptsächlich in der forensischen Psychiatrie oder der Aussagepsychologie tätige Fachpersonen, die sich über besondere Qualifikationen
-ausweisen können.
+a. Chefärztinnen und Chefärzte sowie leitende Ärztinnen und Ärzte der kantonalen psychiatrischen
+Kliniken mit Erfahrung in forensischer Psychiatrie oder Aussagepsychologie,
+b. hauptsächlich in der forensischen Psychiatrie oder der Aussagepsychologie tätige Fachpersonen, die sich
+über besondere Qualifikationen ausweisen können.
 
-Es können auch Sachverständige mit entsprechenden Qualifikationen aus anderen Kantonen oder
-benachbarten Ländern zugezogen werden.
 3
 
-4
+Es können auch Sachverständige mit entsprechenden Qualifikationen aus anderen Kantonen oder
+
+benachbarten Ländern zugezogen werden.
 
 Als besondere Qualifikationen gelten die Anerkennung als Fachärztin oder Facharzt für Psychiatrie FMH
-
-oder eine gleichwertige Ausbildung und zusätzlich Erfahrung in gut-achterlicher Tätigkeit. Sachverständige
+oder eine gleichwertige Ausbildung und zusätzlich Erfahrung in gutachterlicher Tätigkeit. Sachverständige
 haben sich auf Anfrage hin über ihre Fortbildung in Forensik auszuweisen.
+4
 
-Mit der Begutachtung von Kindern und Jugendlichen im Sinn von § 206 Absatz 4 und § 215 Absatz 4 des
-Gesetzes über die Strafprozessordnung vom 3. Juni 1957 4 können auch ausgewiesene Sachverständige aus
-dem Fachbereich der Psychologie beauftragt werden.
+Mit der Begutachtung von Jugendlichen im Sinn von § 204 Absatz 1 des Gesetzes über die
+Strafprozessordnung vom 3. Juni 1957 können auch ausgewiesene Sachverständige aus dem Fachbereich der
+Psychologie beauftragt werden. 5
 5
 
 §4
@@ -97,7 +97,7 @@ Ablehnungs- und Ausstandsgründe
 Als Sachverständige können nur Personen tätig sein, die für eine unbefangene Begutachtung Gewähr bieten.
 
 Für Sachverständige gelten die Ausstands- und Ablehnungsgründe nach §§ 29 und 30 des Gesetzes über die
-Strafprozessordnung vom 3. Juni 1957 5 .
+Strafprozessordnung vom 3. Juni 1957.
 2
 
 Eine umfassende psychiatrische Begutachtung von Angeschuldigten kann insbesondere nicht vornehmen,
@@ -111,9 +111,9 @@ und diese nach dem Grundsatz der freien richterlichen Beweiswürdigung beachten.
 
 Mitwirkung der Parteien
 
-Die Parteien erhalten Gelegenheit, sich zur Person der oder des Sachverständigen sowie zu den Expertenfragen zu äussern. Über die
-Zulässigkeit von Ergänzungsfragen der Parteien entscheidet die auftraggebende Behörde endgültig.
-
+Die Parteien erhalten Gelegenheit, sich zur Person der oder des Sachverständigen sowie zu den
+Expertenfragen zu äussern. Über die Zulässigkeit von Ergänzungsfragen der Parteien entscheidet die
+auftraggebende Behörde endgültig.
 §7
 1
 
@@ -142,10 +142,8 @@ nach Möglichkeit eine Zusammenfassung des Sachverhalts,
 
 den Auftrag und die Fragen,
 
-–
-
-den Hinweis auf die Straffolgen eines vorsätzlich falsch erstellten Gutachtens und auf die Geheimhaltungspflicht,
-
+– den Hinweis auf die Straffolgen eines vorsätzlich falsch erstellten Gutachtens und auf die
+Geheimhaltungspflicht,
 –
 
 die Vereinbarungen mit der sachverständigen Person über die Erstellung des Gutachtens.
@@ -171,42 +169,46 @@ abgewichen werden darf. Über Verzögerungen ist die auftraggebende Behörde rec
 
 Verantwortlichkeit
 
-Die ernannte sachverständige Person ist für die fachgerechte Begutachtung persönlich verantwortlich. Eine Weiterleitung des Auftrags im Sinn
-von § 4 Absatz 1 dieser Verordnung ändert auch die entsprechende Verantwortlichkeit. Im Übrigen ändert der Beizug von Hilfspersonen oder
-anderen Fachpersonen im Sinn von § 4 Absatz 2 dieser Verordnung nichts an der fachlichen Alleinverantwortung der Beauftragten für den
+Die ernannte sachverständige Person ist für die fachgerechte Begutachtung persönlich verantwortlich. Eine
+Weiterleitung des Auftrags im Sinn von § 4 Absatz 1 dieser Verordnung ändert auch die entsprechende
+Verantwortlichkeit. Im Übrigen ändert der Beizug von Hilfspersonen oder anderen Fachpersonen im Sinn
+von § 4 Absatz 2 dieser Verordnung nichts an der fachlichen Alleinverantwortung der Beauftragten für den
 Inhalt des Gutachtens.
-
 § 11
 
 Leitung durch auftraggebende Behörde
 
-Die auftraggebende Behörde hat, soweit dies erforderlich erscheint, die Tätigkeit der sachverständigen Person zu leiten.
-
+Die auftraggebende Behörde hat, soweit dies erforderlich erscheint, die Tätigkeit der sachverständigen
+Person zu leiten.
 § 12
 
 Verhältnis der Sachverständigen zur auftraggebenden Behörde
 
-Die sachverständige Person wahrt primär die Interessen der auftraggebenden Behörde und lässt therapeutische Gesichtspunkte ausser Acht. Sie
-ist der auftraggebenden Behörde gegenüber nicht an das Arztgeheimnis gebunden, soweit die entsprechenden Tatsachen für das Gutachten
-relevant sind. Unklarheiten über die Relevanz von Tatsachen sind der auftraggebenden Behörde zu unterbreiten.
-
+Die sachverständige Person wahrt primär die Interessen der auftraggebenden Behörde und lässt
+therapeutische Gesichtspunkte ausser Acht. Sie ist der auftraggebenden Behörde gegenüber nicht an das
+Arztgeheimnis gebunden, soweit die entsprechenden Tatsachen für das Gutachten relevant sind. Unklarheiten
+über die Relevanz von Tatsachen sind der auftraggebenden Behörde zu unterbreiten.
 § 13
 
 Darlegungspflicht
 
-Die sachverständige Person hat der auftraggebenden Behörde die Erkenntnisse ihrer Abklärungen in ihrem Gutachten darzulegen. Soweit diese
-für eine Beantwortung der gestellten Fragen nicht relevant sind, entfällt diese Darlegungspflicht.
+Die sachverständige Person hat der auftraggebenden Behörde die Erkenntnisse ihrer Abklärungen in ihrem
+Gutachten darzulegen. Soweit diese für eine Beantwortung der gestellten Fragen nicht relevant sind, entfällt
 
+diese Darlegungspflicht.
 § 14
 
 Information des Exploranden
 
-Der Explorand ist nach Möglichkeit über den Gutachtensauftrag sowie über Sinn und Zweck der Vorkehren im Rahmen der Begutachtung
-aufzuklären. Es ist ihm darzulegen, dass die sachverständige Person nicht als Therapeut oder Therapeutin wirkt und dass sie der
-auftraggebenden Behörde gegenüber nicht an das Arztgeheimnis gebunden ist.
+Der Explorand ist nach Möglichkeit über den Gutachtensauftrag sowie über Sinn und Zweck der Vorkehren
+im Rahmen der Begutachtung aufzuklären. Es ist ihm darzulegen, dass die sachverständige Person nicht als
+Therapeut oder Therapeutin wirkt und dass sie der auftraggebenden Behörde gegenüber nicht an das
+Arztgeheimnis gebunden ist.
 
 IV. Begutachtung
+
 1. Methode der Begutachtung
+
 § 15
 
 Grundsätzliches zur Methode
@@ -214,8 +216,6 @@ Grundsätzliches zur Methode
 Das Gutachten ist nach umfassender Kenntnis des Einzelfalls zu erstellen. Es sind namentlich die
 Untersuchungsakten sowie allfällige bereits vorhandene psychiatrische Gutachten zu studieren.
 1
-
-2
 
 Psychiatrisch-psychologische Befunde sind in der Regel auf mindestens eine persönliche Exploration des
 oder der Betroffenen durch den Sachverständigen zu stützen. Es kann davon abgesehen werden, wenn eine
@@ -229,9 +229,8 @@ Explorandin und weiteren Kriterien im Einzelfall.
 
 Gefährlichkeitsprognosen
 
-Gefährlichkeitsprognosen sind aufgrund einer kriterienorientierten Risikokalkulation zu stellen. Es ist auch darzulegen, auf welchen Zeitraum
-sich diese beziehen.
-
+Gefährlichkeitsprognosen sind aufgrund einer kriterienorientierten Risikokalkulation zu stellen. Es ist auch
+darzulegen, auf welchen Zeitraum sich diese beziehen.
 § 17
 
 Eigene Abklärungen
@@ -239,12 +238,13 @@ Eigene Abklärungen
 Eigene Abklärungen sind umfassend zu dokumentieren.
 
 2. Materielle Anforderungen an Gutachten
+
 § 18
 
 Aktueller Stand der Lehre
 
-Gutachten sind nach dem aktuellen Stand der forensisch-psychiatrischen oder der aussagepsychologischen Lehre zu erstellen.
-
+Gutachten sind nach dem aktuellen Stand der forensisch-psychiatrischen oder der aussagepsychologischen
+Lehre zu erstellen.
 § 19
 
 Psychiatrische Diagnostik
@@ -265,16 +265,14 @@ Stellung zu nehmen.
 
 Beschränkung auf Fachfragen
 
-Die Sachverständigen haben sich auf die Behandlung von Fragen zu beschränken, die sich aus ihrem Fachwissen heraus ergeben. Sie haben
-sich insbesondere juristischer Wertungen zu enthalten.
-
+Die Sachverständigen haben sich auf die Behandlung von Fragen zu beschränken, die sich aus ihrem
+Fachwissen heraus ergeben. Sie haben sich insbesondere juristischer Wertungen zu enthalten.
 § 21
 
 Vollständigkeit und Nachvollziehbarkeit
 
-Die Sachverständigen haben sämtliche wesentlichen Quellen und Untersuchungsbefunde darzustellen. Die Befunde sind eingehend zu
-begründen. Eine Diagnose muss für Dritte nachvollziehbar sein.
-
+Die Sachverständigen haben sämtliche wesentlichen Quellen und Untersuchungsbefunde darzustellen. Die
+Befunde sind eingehend zu begründen. Eine Diagnose muss für Dritte nachvollziehbar sein.
 § 22
 
 Begründung von Abweichungen
@@ -282,6 +280,7 @@ Begründung von Abweichungen
 Eine von Feststellungen anderer Sachverständiger abweichende Meinung ist zu erläutern.
 
 3. Umfang der Begutachtung
+
 § 23
 
 Verhältnismässigkeit, Kurzgutachten und Verweise
@@ -289,8 +288,6 @@ Verhältnismässigkeit, Kurzgutachten und Verweise
 Der Umfang der Begutachtung muss verhältnismässig sein. Zu beachten ist namentlich ein sinnvolles
 Verhältnis der Begutachtung zum Anlass des Auftrags und zur Schwere der Tatvorwürfe.
 1
-
-2
 
 Die zuständige Behörde kann so genannte Kurzgutachten in Auftrag geben, indem sie sich mit der
 sachverständigen Person auf eine Beschränkung der Fragen oder des Untersuchungsaufwands einigt.
@@ -305,16 +302,17 @@ der Explorandin) verweisen, sofern sie sich diesen anschliessen kann.
 
 Erweiterung des Auftrags
 
-Falls die gestellten Fragen nach Auffassung der sachverständigen Person nicht umfassend genug sind, hat sie dies der auftraggebenden Behörde
-mitzuteilen und eine mögliche Erweiterung ihres Auftrags mit dieser abzusprechen.
+Falls die gestellten Fragen nach Auffassung der sachverständigen Person nicht umfassend genug sind, hat sie
+dies der auftraggebenden Behörde mitzuteilen und eine mögliche Erweiterung ihres Auftrags mit dieser
+abzusprechen.
 
 4. Massgebender Sachverhalt für Gutachten
+
 § 25
 
 Akteneinsicht
 
 Der sachverständigen Person sind alle notwendigen Akten zu überlassen.
-
 § 26
 
 Massgebender Sachverhalt
@@ -323,10 +321,11 @@ Die sachverständige Person hat dem Gutachten denjenigen Sachverhalt zu Grunde z
 auftraggebende Behörde mitteilt oder der sich aus den Akten klar ergibt.
 1
 
-Zweifel über den Sachverhalt sind der auftraggebenden Behörde rechtzeitig zur Kenntnis zu bringen.
-Allenfalls sind bei der Begutachtung mehrere mögliche Varianten des Sachverhalts zu berücksichtigen.
 2
 
+Zweifel über den Sachverhalt sind der auftraggebenden Behörde rechtzeitig zur Kenntnis zu bringen.
+
+Allenfalls sind bei der Begutachtung mehrere mögliche Varianten des Sachverhalts zu berücksichtigen.
 § 27
 
 Sachverhalt und Exploration
@@ -342,6 +341,7 @@ wesentliche neue Tatsachen bekannt, ist dies der auftraggebenden Behörde mitzut
 2
 
 5. Ergänzung der Beweise
+
 § 28
 
 Zusatztatsachen und zusätzliche Abklärungen
@@ -359,10 +359,9 @@ zuständigen Behörde mit.
 
 Zusätzliche fachliche Erhebungen
 
-Die sachverständige Person kann zusätzliche fachspezifische Erhebungen, beispielsweise die Edition von Krankengeschichten, ärztlichen
-
-Berichten oder dergleichen, selbst vornehmen. Sie hat darauf zu achten, dass eine Entbindung vom Arztgeheimnis vorliegt.
-
+Die sachverständige Person kann zusätzliche fachspezifische Erhebungen, beispielsweise die Edition von
+Krankengeschichten, ärztlichen Berichten oder dergleichen, selbst vornehmen. Sie hat darauf zu achten, dass
+eine Entbindung vom Arztgeheimnis vorliegt.
 § 30
 
 Einholung von Auskünften
@@ -382,14 +381,18 @@ und Ergänzungsfragen an diese Personen stellen.
 3
 
 6. Form des Gutachtens
+
 § 31
 
 Schriftlichkeit
 
-Das Gutachten ist der auftraggebenden Behörde in der Regel schriftlich und dreifach zusammen mit der Rechnung einzureichen.
+Das Gutachten ist der auftraggebenden Behörde in der Regel schriftlich und dreifach zusammen mit der
+Rechnung einzureichen.
 
 V. Verwendung und Funktion von Gutachten
+
 1. Kenntnisnahme des Gutachtens
+
 § 32
 1
 
@@ -408,21 +411,20 @@ und dadurch gesundheitlich akut beeinträchtigt werden könnte.
 3
 
 2. Ergänzung von Gutachten
+
 § 33
 
 Erläuterungs- und Ergänzungsfragen der Parteien
 
-Nach Erstellung des Gutachtens gibt die zuständige Behörde den Parteien Gelegenheit, Erläuterungs- und Ergänzungsfragen zu stellen. Über
-deren Zulässigkeit entscheidet die zuständige Behörde endgültig.
-
+Nach Erstellung des Gutachtens gibt die zuständige Behörde den Parteien Gelegenheit, Erläuterungs- und
+Ergänzungsfragen zu stellen. Über deren Zulässigkeit entscheidet die zuständige Behörde endgültig.
 § 34
-1
 
 Ergänzung und Erläuterung durch Sachverständige
 
 Sind gutachterliche Feststellungen unvollständig oder nicht mehr aktuell, ordnet die zuständige Behörde
-
 eine Ergänzung des Gutachtens durch die sachverständige Person an, welche das Gutachten erarbeitet hat.
+1
 
 Erscheinen die gutachterlichen Feststellungen nicht schlüssig, namentlich unklar oder widersprüchlich,
 fordert die zuständige Behörde die sachverständige Person zur Erläuterung ihrer Feststellungen auf.
@@ -441,85 +443,78 @@ sachverständige Zeugen oder Zeuginnen befragt werden.
 2
 
 3. Weiteres Gutachten
+
 § 36
 
 Gründe für ein weiteres Gutachten
 
-Die zuständige Behörde holt ein weiteres Gutachten durch eine andere sachverständige Person ein, wenn ein Gutachten
+Die zuständige Behörde holt ein weiteres Gutachten durch eine andere sachverständige Person ein, wenn ein
+Gutachten
 –
 
 eindeutig unsorgfältig oder auftragswidrig erstellt worden ist,
 
-–
-
-zu ernsthaften Zweifeln an der Sachkunde oder der persönlichen Eignung der sachverständigen Person Anlass gibt,
-
-–
-
-ernsthafte Bedenken gegen die Richtigkeit von wesentlichen Tatsachen weckt, die dem Gutachten zu Grunde gelegt worden sind,
-
-–
-
-aus anderen Gründen nicht beweistauglich erscheint und eine Ergänzung des Erstgutachtens nicht mehr möglich oder sinnvoll ist.
+– zu ernsthaften Zweifeln an der Sachkunde oder der persönlichen Eignung der sachverständigen Person
+Anlass gibt,
+– ernsthafte Bedenken gegen die Richtigkeit von wesentlichen Tatsachen weckt, die dem Gutachten zu
+Grunde gelegt worden sind,
+– aus anderen Gründen nicht beweistauglich erscheint und eine Ergänzung des Erstgutachtens nicht mehr
+möglich oder sinnvoll ist.
 
 4. Beweiswert von Gutachten, Privatgutachten und ärztlichen Dokumenten
+
 § 37
 
 Richterliche Beweiswürdigung
 
-Gutachten unterliegen der freien richterlichen Beweiswürdigung. Abweichungen von den Feststellungen Sachverständiger sind aber nur aus
-triftigen Gründen zulässig und besonders zu begründen.
-
+Gutachten unterliegen der freien richterlichen Beweiswürdigung. Abweichungen von den Feststellungen
+Sachverständiger sind aber nur aus triftigen Gründen zulässig und besonders zu begründen.
 § 38
 
 Alter der Gutachten
 
-Als rechtsgenügliche Entscheidungsgrundlage können nur Gutachten neueren Datums dienen. Wird auf frühere Gutachten abgestellt, muss
-sichergestellt sein, dass sich die Verhältnisse nicht geändert haben.
-
+Als rechtsgenügliche Entscheidungsgrundlage können nur Gutachten neueren Datums dienen. Wird auf
+frühere Gutachten abgestellt, muss sichergestellt sein, dass sich die Verhältnisse nicht geändert haben.
 § 39
 
 Widersprüchliche Gutachten
 
-Bei Vorliegen mehrerer voneinander abweichender Gutachten stützt die zuständige Behörde ihren Entscheid auf diejenigen Feststellungen, die
-am besten überzeugen. Die Wahl ist zu begründen.
-
+Bei Vorliegen mehrerer voneinander abweichender Gutachten stützt die zuständige Behörde ihren Entscheid
+auf diejenigen Feststellungen, die am besten überzeugen. Die Wahl ist zu begründen.
 § 40
 
 Privatgutachten
 
-Von einer Partei privat in Auftrag gegebene Gutachten können von der zuständigen Behörde entgegengenommen werden. Sie finden als
-Parteivorbringen Beachtung.
-
+Von einer Partei privat in Auftrag gegebene Gutachten können von der zuständigen Behörde
+entgegengenommen werden. Sie finden als Parteivorbringen Beachtung.
 § 41
 
 Ärztliche Dokumente
 
-Soweit Arztberichte oder ärztliche Zeugnisse zu den Akten genommen werden, kommt diesen Erkenntnissen gegenüber gutachterlichen
-Feststellungen eine untergeordnete Bedeutung zu.
-
+Soweit Arztberichte oder ärztliche Zeugnisse zu den Akten genommen werden, kommt diesen Erkenntnissen
+gegenüber gutachterlichen Feststellungen eine untergeordnete Bedeutung zu.
 § 42
 
 Gutachten aus anderen Verfahren
 
-Gutachten aus anderen Verfahren, beispielsweise solche betreffend vormundschaftliche Massnahmen und den fürsorgerischen Freiheitsentzug,
-
-können beigezogen werden. Sie vermögen jedoch die im Strafverfahren notwendigen Gutachten in der Regel nicht zu ersetzen.
+Gutachten aus anderen Verfahren, beispielsweise solche betreffend vormundschaftliche Massnahmen und
+den fürsorgerischen Freiheitsentzug, können beigezogen werden. Sie vermögen jedoch die im Strafverfahren
+notwendigen Gutachten in der Regel nicht zu ersetzen.
 
 VI. Verschiedene Bestimmungen
 § 43
 
 Entschädigung der sachverständigen Person
 
-Die sachverständige Person ist für ihre Arbeit zu entschädigen. Die zuständige Behörde entscheidet darüber nach freiem Ermessen.
+Die sachverständige Person ist für ihre Arbeit zu entschädigen. Die zuständige Behörde entscheidet darüber
 
+nach freiem Ermessen.
 § 44
 
 Diskussionsrunden
 
-Unter der Leitung des Obergerichts werden nach Bedarf Diskussionsrunden zwischen Strafverfolgungsbehörden, Gerichten und
-Sachverständigen durchgeführt.
-
+Unter der Leitung des Obergerichts werden nach Bedarf Diskussionsrunden zwischen
+Strafverfolgungsbehörden, Gerichten und Sachverständigen durchgeführt.
 § 45
 
 Inkrafttreten
@@ -531,3 +526,194 @@ Luzern, 8. Januar 2002
 Im Namen des Obergerichtes
 Der Präsident: Michael Kreienbühl
 Der Kanzleichef: Marco Meier
+
+* G 2002 12
+1 SRL Nr. 305
+2 SRL Nr. 305. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+3 Fassung gemäss Änderung vom 13. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 460).
+4 SR 311.0
+5 Fassung gemäss Änderung vom 13. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 460).
+
+Anhang 1 1
+
+Fragenkatalog für forensisch-psychiatrische Gutachten
+
+1. Zur Frage nach einer psychischen Störung
+
+Hat die psychiatrische Untersuchung ergeben, dass die beschuldigte Person zur Zeit der Tat(en) an einer
+psychischen Störung gelitten hat? Wenn ja, an welcher und welchen Ausmasses?
+
+2. Zur Frage der Schuldfähigkeit (Art. 19 Abs. 1 und 2 StGB)
+
+2.1.
+
+War die beschuldigte Person zur Zeit der Tat(en) wegen dieser psychischen Störung nicht fähig zur
+Einsicht in das Unrecht der Tat(en) oder zum Handeln gemäss dieser Einsicht (Art. 19 Abs. 1 StGB)?
+
+2.2.
+
+War die beschuldigte Person zur Zeit der Tat(en) wegen dieser psychischen Störung nur teilweise
+fähig
+–
+
+zur Einsicht in das Unrecht der Tat(en) oder
+
+–
+
+zum Handeln gemäss dieser Einsicht (Art. 19 Abs. 2 StGB)?
+
+Wenn ja, in welchem Grad (leicht, mittel, schwer) schätzen Sie die Verminderung der Schuldfähigkeit
+ein?
+
+3. Zur Rückfallgefahr
+
+3.1.
+
+Besteht bei der beschuldigten Person die Gefahr, erneut Straftaten zu begehen?
+
+3.2.
+
+Welche Straftaten sind mit welcher Wahrscheinlichkeit zu erwarten?
+
+3.3.
+
+Sofern ein Delikt gemäss Art. 64 in Betracht kommt:
+Besteht die Gefahr erneuter solcher Straftaten auf Grund einer anhaltenden oder lang dauernden
+psychischen Störung von erheblicher Schwere, oder besteht die Gefahr auf Grund von
+Persönlichkeitsmerkmalen der beschuldigten Person, der Tatumstände oder seiner gesamten
+Lebensumstände?
+
+4. Zu einer Massnahme (Art. 59–61 und 63 StGB)
+
+4.1.
+
+Besteht die für die Tatzeit festgestellte psychische Störung weiterhin? Stand(en) die vorgeworfene(n)
+Tat(en) damit in Zusammenhang?
+
+4.2.
+
+Gibt es für die festgestellte psychische Störung eine Behandlung? Lässt sich durch diese der Gefahr
+neuerlicher Straftaten begegnen? Wenn ja, wie sollte eine solche Behandlung aussehen?
+
+4.3.
+
+Ist die beschuldigte Person bereit, sich dieser Behandlung zu unterziehen? Könnte allenfalls auch die
+gegen den Willen der beschuldigten Person angeordnete Behandlung erfolgversprechend durchgeführt
+werden?
+
+4.4.
+
+Ist die Anordnung einer stationären therapeutischen Massnahme im Sinne von Art. 59–60 StGB,
+einer ambulanten Behandlung im Sinne von Art. 63 StGB oder mehrerer Massnahmen im Sinne von Art.
+56a StGB zweckmässig? Ist nur eine stationäre Behandlung geeignet, der Gefahr weiterer Straftaten zu
+begegnen, oder genügt auch eine ambulante Behandlung? Welche Möglichkeiten der praktischen
+Durchführbarkeit der Massnahme gibt es?
+
+4.5.
+
+Kann der Art der Behandlung auch bei gleichzeitigem oder vorherigem Strafvollzug Rechnung
+getragen werden?
+
+4.6.
+
+Sofern die beschuldigte Person zur Zeit der Tat(en) noch nicht 25 Jahre alt war:
+
+4.6.1 Ist die beschuldigte Person in ihrer Persönlichkeitsentwicklung erheblich gestört?
+4.6.2 Besteht ein Zusammenhang zwischen Tat und Störung der Persönlichkeitsentwicklung?
+4.6.3 Kann die Massnahme für junge Erwachsene im Sinne von Art. 61 StGB die Wahrscheinlichkeit
+weiterer Straftaten vermindern? Ist die beschuldigte Person zu einem Aufenthalt in einer solchen Anstalt
+bereit? Ist diese Massnahme gegen den Willen der beschuldigten Person erfolgreich durchführbar?
+Bedarf es zusätzlich einer Massnahme nach Art. 59–60 und 63 StGB?
+
+5. Zusätzliche Fragen
+
+6. Haben Sie noch weitere Bemerkungen?
+
+1
+
+Fassung gemäss Änderung vom 13. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 460).
+
+Anhang 2 1
+
+Erläuterung zum Fragenkatalog für forensisch-psychiatrische Gutachten
+
+Allgemeines
+
+Im Hinblick auf den neuen Allgemeinen Teil des Strafgesetzbuches (AT StGB) per 1.1.2007 hat die
+Arbeitsgruppe Forensische Psychiatrie und Rechtsmedizin der Konferenz der Strafverfolgungsbehörden der
+Schweiz (KSBS) zusammen mit der Schweizerischen Gesellschaft für Forensische Psychiatrie (SGFP) einen
+neuen Fragebogen für forensisch-psychiatrische Gutachten ausgearbeitet. Gemäss SGFP kennen die
+Personen, die forensisch-psychiatrische Gutachten im Strafverfahren erstellen, die Bestimmungen des
+Strafgesetzbuches. Der Fragebogen ist vollständig und muss von der auftraggebenden Strafbehörde dem
+Einzelfall angepasst werden (Fragen zur Verwahrung oder zu Massnahmen für junge Erwachsene).
+
+1. Zur Frage nach einer psychischen Störung
+
+Zu den psychischen Störungen gemäss ICD-10 gehören auch die Sucht und Abhängigkeiten.
+
+2. Zur Frage der Schuldfähigkeit
+
+Die Beurteilung der Verminderung der Schuldfähigkeit muss mit einem der drei Adjektive leicht, mittel oder
+schwer eingeschätzt werden. Bei der Frage nach der teilweisen Fähigkeit zur Einsicht in das Unrecht oder
+zum Handeln gemäss dieser Einsicht, ist auch und zu verstehen.
+
+3. Zur Frage für die Verwahrung (Art. 64 StGB)
+
+Bei den Fragen zur Rückfallgefahr ist für die Delikte, die in Art. 64 StGB aufgezählt sind, auch diejenige zur
+Verwahrung untergebracht. Liegt kein Delikt nach Art. 64 StGB vor, so hat die auftraggebende Strafbehörde
+diese Frage wegzulassen.
+
+4. Zu den Fragen für eine Massnahme (Art. 59–61 und 63 StGB)
+
+Gemäss Art. 56a Abs. 2 StGB können auch mehrere Massnahmen angeordnet werden. Dies ist in der
+Diskussion der einzelnen möglichen Massnahmen zu berücksichtigen und gilt auch bei jungen Erwachsenen.
+War die beschuldigte Person zur Zeit der Tat älter als 25, so sind die Fragen zu 4.6 von der auftraggebenden
+Strafbehörde wegzulassen.
+
+5. Zu «6. Haben Sie noch weitere Bemerkungen?»
+
+Die abschliessende Frage ist wichtig, damit die Gutachterin oder der Gutachter berechtigt und verpflichtet ist,
+weitere für die Beurteilung wichtige Feststellungen mitzuberücksichtigen.
+
+1
+
+Eingefügt durch Änderung vom 13. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 460).
+
+Tabelle der Änderungen der Verordnung über psychiatrische und aussagepsychologische Gutachten im Strafverfahren vom 8. Januar 2002 (G 2002 12)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+13. 12. 06
+
+—
+
+G 2006 460
+
+§§ 1, 3, Anhang 1
+Anhang 2
+
+geändert
+eingefügt
+
+1
