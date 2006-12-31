@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "872.100"
 title: "Legge sull'assistenza e cura a domicilio"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/122294/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/122297/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22065"
 format: "pdf"
 ---
@@ -75,16 +75,22 @@ o per il tramite di un’associazione, all’oﬀerta delle prestazioni previste
 profitto.
 D. Competenze
 I. Cantone
-1Il Gran Consiglio:
-Art. 7
-a) discute, ogni quattro anni, i principi generali della pianiﬁcazione degli interventi di assistenza e cura a
-domicilio;
-b) decide sui ricorsi dei Comuni in materia di pianificazione;
-c) concede i sussidi per le spese di investimento per importi superiori ai 500’000 franchi.
-2Il Consiglio di Stato, tenuto conto delle specifiche realtà locali:
+1
+Art. 71)
+Il Gran Consiglio:
 a)
-elabora in collaborazione con i Comuni e gli enti interessati, una pianiﬁcazione degli interventi di
-assistenza e cura a domicilio;
+discute, ogni 4 anni, i principi generali della pianiﬁcazione degli interventi di assistenza e cura a
+domicilio e li approva oppure li rinvia totalmente o parzialmente al Consiglio di Stato; la presentazione
+per il voto di emendamenti è esclusa;
+b) in caso di rinvio totale o parziale, il Consiglio di Stato deve modiﬁcare la pianiﬁcazione degli interventi
+nel senso indicato dalla discussione parlamentare;
+c) decide sui ricorsi dei Comuni in materia di pianificazione;
+d) concede i sussidi per le spese di investimento per importi superiori ai 500’000 franchi.
+2
+Il Consiglio di Stato, tenuto conto delle specifiche realtà locali:
+a)
+elabora in collaborazione con i Comuni e gli enti interessati una pianiﬁcazione degli interventi di
+assistenza e cura a domicilio e la sottopone al Gran Consiglio;
 b) coordina le attività di assistenza e cura a domicilio, comprese quelle erogate da enti istituiti sulla base
 di altre leggi;
 c) riconosce gli Enti e le prestazioni ai sensi di questa legge e stipula o ratifica le relative convenzioni;
@@ -135,7 +141,11 @@ I. Forma istituzionale
 Art. 10
 dell’associazione ai sensi degli art. 60 e ss. del Codice civile svizzero;
 della convenzione tra un Comune che gestisce direttamente un SACD e altri Comuni;
+
+-
+
 del consorzio di Comuni.
+
 2Per ogni comprensorio viene riconosciuto un solo SACD, che deve assumersi il servizio per l’intera zona.
 
 2. Requisiti particolari
@@ -198,11 +208,11 @@ Art. 19
 geograﬁca, demograﬁca e dell’ubicazione di infrastrutture sanitarie. Le eccezioni devono essere approvate
 dal Consiglio di Stato.
 2Ogni zona di intervento è dotata di un’unità operativa.
+
 4. Unità operativa
 a) Principio
 1L’unità operativa è costituita da un’équipe polivalente composta almeno da operatori/trici
 Art. 20
-
 appartenenti ad ognuna delle seguenti categorie professionali:
 infermiere/a;
 aiuto familiare;
@@ -251,7 +261,7 @@ A. In generale
 Art. 26
 Per il ﬁnanziamento delle prestazioni di assistenza e cura a domicilio e dei servizi d’appoggio,
 possono essere concessi:
-a) contributi al fabbisogno d’esercizio;1)2)
+a) contributi al fabbisogno d’esercizio;2)3)
 b) sussidi per progetti specifici o supplementari (art 8. lett. c);
 c) sussidi per gli investimenti e per casi particolari;
 d) aiuti diretti.
@@ -263,21 +273,19 @@ superare il limite massimo previsto dalla presente legge.
 1
 Art. 27
 Fatta eccezione per gli aiuti diretti, i sussidi possono essere concessi unicamente a persone
+
 giuridiche.
 2
 Per i SACD, prestazioni eccedenti quelle previste dall’art. 3 sono sussidiate solo se conformi alla
-pianificazione o nell’ambito di quanto statuito dagli artt. 8 lett. c) e 36.
+pianificazione o nell’ambito di quanto statuito dagli art. 8 lett. c) e 36.
 3
-
-3
-
 Il Consiglio di Stato stabilisce i requisiti, i criteri determinanti per la commisurazione del sussidio e per
 l’adeguamento della spesa preventivata all’evoluzione del rincaro.
 B. Requisiti per il sussidiamento
 1
 Art. 28
 I contributi al fabbisogno d’esercizio e i sussidi sono concessi a Comuni, Consorzi, associazioni
-o altri enti riconosciuti ai sensi della presente legge (in seguito: enti sussidiati).3)4)
+o altri enti riconosciuti ai sensi della presente legge (in seguito: enti sussidiati).4)5)
 2
 Contributi e sussidi sono concessi unicamente se l’ente sussidiato oﬀre prestazioni conformi alla legge e a
 quanto stabilito dalla pianificazione e collabora alla realizzazione degli scopi della presente legge.
@@ -314,17 +322,17 @@ del 22 giugno 1994.
 Capitolo II
 Spese per investimenti
 Ammontare dei sussidi
-Art. 325)6) Per la costruzione, la ricostruzione, l’ampliamento, la ristrutturazione e l’acquisto di locali
+Art. 326)7) Per la costruzione, la ricostruzione, l’ampliamento, la ristrutturazione e l’acquisto di locali
 necessari per l’oﬀerta delle prestazioni di cui agli art. 3 e 4 il Cantone concede un sussidio ﬁno ad un
 massimo del 70%.
 Capitolo III
-Spese d’esercizio e di acquisto di attrezzature 7)
+Spese d’esercizio e di acquisto di attrezzature 8)
 I. SACD
 1. Principio
 1
-Art. 338)9) Il finanziamento del fabbisogno dei SACD riconosciuti ai sensi della legge è assicurato da tutte
-le entrate d’esercizio e dal contributo globale composto dalla partecipazione dello Stato da una parte e da
-quella dei Comuni dall’altra.
+Art. 339)10) Il ﬁnanziamento del fabbisogno dei SACD riconosciuti ai sensi della legge è assicurato da
+tutte le entrate d’esercizio e dal contributo globale composto dalla partecipazione dello Stato da una parte e
+da quella dei Comuni dall’altra.
 2
 Il contributo globale è calcolato annualmente sulla base dei compiti attribuiti all’ente sussidiato mediante
 contratto di prestazione e della relativa attività e nel rispetto delle disposizioni legali e degli accordi tariﬀali
@@ -336,17 +344,17 @@ La determinazione del contributo globale e la stipulazione del contratto di pres
 Consiglio di Stato.
 2. Istanza di compensazione
 1
-Art. 33a10)11)
+Art. 33a11)12)
 Il Consiglio di Stato, sentito il parere dei SACD, designa un’istanza di compensazione
 che riceve in pagamento i contributi del Cantone e dei Comuni e versa al SACD l’importo corrispondente al
+
 contributo globale stabilito dal Consiglio di Stato.
 2
 Ulteriori modalità di pagamento, in particolare quelle relative al versamento di acconti, sono stabilite dal
 regolamento.
-
-3. Determinazione del contributo globale 12)
+3. Determinazione del contributo globale 13)
 1
-Art. 3413)14) Nel calcolare il contributo globale il Consiglio di Stato tiene in particolare conto delle seguenti
+Art. 3414)15) Nel calcolare il contributo globale il Consiglio di Stato tiene in particolare conto delle seguenti
 entrate:
 a) i contributi corrisposti dagli utenti secondo l’art. 29;
 b) le partecipazioni degli assicuratori malattia;
@@ -358,9 +366,9 @@ Il sussidio, effettivo o potenziale, in base all’art. 101 bis LAVS viene compu
 per il SACD che ne beneficia, il sussidio effettivo;
 per il SACD che non ne beneﬁcia, il sussidio potenziale, calcolato secondo i parametri dell’Uﬃcio
 federale delle assicurazioni sociali.
-4. Ripartizione del contributo globale 15)
+4. Ripartizione del contributo globale 16)
 1
-Art. 3516)17) Riservato il cpv. 3, i Comuni si assumono complessivamente i quattro quinti della somma dei
+Art. 3517)18) Riservato il cpv. 3, i Comuni si assumono complessivamente i quattro quinti della somma dei
 contributi globali di cui all’art. 34, ripartiti nella misura corrispondente ad una percentuale uniforme del loro
 gettito d’imposta cantonale.
 2
@@ -377,7 +385,7 @@ I Comuni del comprensorio si ripartiscono inoltre l’eventuale disavanzo del SA
 riserve, se le spese che lo hanno determinato sono state approvate nell’ambito dei preventivi.
 II. Progetti specifici secondo l’art. 8 lett. c)
 1
-Art. 3618)19) Il Cantone può partecipare al ﬁnanziamento di progetti speciﬁci o supplementari decisi da
+Art. 3619)20) Il Cantone può partecipare al ﬁnanziamento di progetti speciﬁci o supplementari decisi da
 singoli enti per il proprio comprensorio in base all’art. 8 lett. c) con un contributo ﬁsso stabilito annualmente
 a preventivo dal Consiglio di Stato.
 2
@@ -389,14 +397,14 @@ accordo.
 III. Servizi d’appoggio
 1. Principio
 1
-Art. 3720)21) Il ﬁnanziamento dei servizi d’appoggio necessari al conseguimento degli scopi della legge e
+Art. 3721)22) Il ﬁnanziamento dei servizi d’appoggio necessari al conseguimento degli scopi della legge e
 coerenti con gli indirizzi della pianiﬁcazione cantonale è assicurato da tutte le entrate d’esercizio e dal
 contributo fisso composto dalla partecipazione dello Stato da una parte e da quella dei Comuni dall’altra.
 2
 Il contributo fisso è stabilito annualmente a preventivo mediante decisione del Consiglio di Stato.
-2. Determinazione e ripartizione22)
+2. Determinazione e ripartizione23)
 1
-Art. 3823)24) Alla determinazione del contributo ﬁsso e alla ripartizione dello stesso tra Cantone e Comuni
+Art. 3824)25) Alla determinazione del contributo ﬁsso e alla ripartizione dello stesso tra Cantone e Comuni
 si applicano per analogia gli articoli 34 e 35.
 2
 Nel calcolare il contributo fisso il Consiglio di Stato tiene in particolare conto delle seguenti entrate:
@@ -410,15 +418,15 @@ Sussidi particolari
 Art. 39
 Il Cantone può sussidiare, nell’ambito dell’assistenza e cura a domicilio e nei limiti posti dall’art.
 26, le attività conformi alla pianiﬁcazione distribuite da enti pubblici o privati di interesse generale e senza
+
 scopo di lucro.
 2
 È comunque escluso un sussidiamento dell’attività individuale di assistenza e cura prestate direttamente
 presso l’abitazione dell’utente da parte di membri e operatori/trici di detti enti, oltre a quanto previsto agli art.
-
 15 cpv. 3 e 34 cpv. 3.
 3
 Il sussidio viene erogato nella forma del contributo ﬁsso e stabilito annualmente a preventivo dal Consiglio
-di Stato. Il contributo fisso non può superare il 75% delle spese preventivate.25)26)
+di Stato. Il contributo fisso non può superare il 75% delle spese preventivate.26)27)
 4
 Il regolamento d’applicazione stabilisce i requisiti e la procedura per l’ottenimento del sussidio.
 Capitolo V
@@ -468,13 +476,13 @@ d’uscita o rendite dovute alla mancata conferma o alla soppressione della funz
 di ingiustiﬁcato riﬁuto di un posto di lavoro oﬀerto dai nuovi SACD o di ingiustiﬁcata mancata partecipazione
 al relativo concorso.
 C. Valutazione legislativa
-Art. 4527) Ogni quattro anni, il Consiglio di Stato sottopone al Gran Consiglio un rapporto di valutazione
+Art. 4528) Ogni quattro anni, il Consiglio di Stato sottopone al Gran Consiglio un rapporto di valutazione
 dei risultati dell’attività degli enti sussidiati e delle conseguenze sulle finanze comunali.
+
 D. Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge, unitamente al suo
 Art. 46
 allegato, è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-
 2Il Consiglio di Stato ne fissa la data di entrata in vigore.
 
 IL CONSIGLIO DI STATO, visto l’art. 46 della legge che precede,
@@ -482,7 +490,7 @@ o r d i n a :
 la legge sull’assistenza e cura a domicilio del 16 dicembre 1997 è pubblicata nel Bollettino uﬃciale delle
 leggi e degli atti esecutivi del Cantone Ticino.
 Gli articoli da 1 a 6, 7 cpv. 1 lett. a) e b), 7 cpv. 2 lett. a), b), c), d), h), i), l), m), e n), 7 cpv. 3 e 4, 8 lett. a),
-da 9 a 19, 24, 25, 41, 42 e da 44 a 46 entrano immediatamente in vigore.28)
+da 9 a 19, 24, 25, 41, 42 e da 44 a 46 entrano immediatamente in vigore.29)
 Gli articoli 7 cpv. 1 lett. c), 7 cpv. 2 lett. e), f), e g), 8 lett. b) e c), da 20 a 23, da 26 a 40 e 43 e
 l’allegato (modifica di altre leggi) entrano in vigore il 1° gennaio 2000.
 
@@ -498,112 +506,116 @@ Pubblicata nel BU 1999, 25.
 Note:
 1)
 
-Lett. modificata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
+Art. modificato dalla L 7.11.2006; in vigore dal 1.1.2007 - BU 2006, 574.
 
 2)
 
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
+Lett. modificata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
 
 3)
 
-Cpv. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
+Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
 
 4)
 
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
+Cpv. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
 
 5)
 
-Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
+Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
 
 6)
 
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
+Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
 
 7)
 
-Titolo modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
+Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
 
 8)
 
-Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
+Titolo modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
 
 9)
 
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
+Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
 
 10)
 
-Art. introdotto dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
+Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
 
 11)
 
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
+Art. introdotto dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
 
 12)
 
-Nota marginale modificata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
+Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
 
 13)
 
-Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
+Nota marginale modificata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
 
 14)
 
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
+Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
 
 15)
 
-Nota marginale modificata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
+Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
 
 16)
 
-Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
+Nota marginale modificata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
 
 17)
 
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
+Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
 
 18)
 
-Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
+Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
 
 19)
 
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
+Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
 
 20)
 
-Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
+Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
 
 21)
 
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
+Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
 
 22)
 
-Nota marginale modificata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
+Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
 
 23)
 
-Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
+Nota marginale modificata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
 
 24)
 
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
+Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
 
 25)
 
-Cpv. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
+Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
 
 26)
 
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
+Cpv. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
 
 27)
 
-Errata corrige: BU 2000, 76.
+Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
 
 28)
+
+Errata corrige: BU 2000, 76.
+
+29)
 
 Entrata in vigore: 5 febbraio 1999 - BU 1999, 25.
