@@ -1,0 +1,62 @@
+---
+jurisdiction: "GR"
+number: "219.210"
+title: "Verordnung über die Zusammenarbeit und Koordination in der Jugendhilfe"
+lang: "rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/263080/rm"
+lexfind: "https://www.lexfind.ch/fe/de/tol/9716"
+format: "pdf-tagged"
+---
+
+Ordinaziun davart la collavuraziun e davart la coordinaziun en l'agid per la giuventetgna
+
+dals 15-08-2006 (versiun dals 01-01-2007)
+
+sa basond sin l'art. 41 al. 4 da la lescha introductiva tar il cudesch civil svizzer dals 12 da zercladur 1994[^1]
+
+relaschada da la regenza ils 15 d'avust 2006
+
+###### Art. 1 Cumissiun per la protecziun da l'uffant e per l'agid per la giuventetgna
+
+<sup>1</sup> Il departament cumpetent elegia ina cumissiun per la protecziun da l'uffant e per l'agid per la giuventetgna che consista da maximalmain nov commembras e commembers. El designescha il presidi da la cumissiun.
+
+<sup>2</sup> La perioda d'uffizi dura quatter onns. La reelecziun è pussaivla.
+
+###### Art. 2 Incumbensas
+
+<sup>1</sup> La cumissiun:
+
+- a) elavura la basa per la collavuraziun coordinada tranter las autoritads ed ils posts ch'èn involvids sin il champ da la protecziun da l'uffant tenor il dretg civil, sin il champ dal dretg penal per giuvenils e sin il champ da l'ulteriur agid per la giuventetgna ed examinescha periodicamain che questa basa saja cunvegnenta;
+- b) giuditgescha, sche relaschs sin il champ da la protecziun da l'uffant tenor il dretg civil, sin il champ dal dretg penal per giuvenils e sin il champ da l'ulteriur agid per la giuventetgna èn cunvegnents;
+- c) observa ils svilups e las tendenzas en dumondas da la protecziun da l'uffant e cusseglia il departament areguard las consequenzas pussaivlas ed areguard in eventual basegn d'agir.
+
+<sup>2</sup> Exceptadas dal champ d'incumbensas da la cumissiun èn proceduras pendentas en il sectur da la protecziun da l'uffant tenor il dretg civil, en il sectur dal dretg penal per giuvenils ed en il sectur da l'ulteriur agid per la giuventetgna.
+
+###### Art. 3 Organisaziun
+
+<sup>1</sup> Cun excepziun dal presidi sa constituescha la cumissiun sezza.
+
+<sup>2</sup> Ella po furmar giuntas d'expertas e d'experts.
+
+###### Art. 4 Secretariat
+
+<sup>1</sup> L'Uffizi da fatgs socials maina il secretariat.
+
+###### Art. 5 Entrada en vigur
+
+<sup>1</sup> Questa ordinaziun entra en vigur il 1. da schaner 2007.
+
+Tabella da las modificaziuns - tenor conclus
+
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 15-08-2006 | 01-01-2007 | relasch | emprima versiun | - |
+
+Tabella da las modificaziuns - tenor element
+
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 15-08-2006 | 01-01-2007 | emprima versiun | - |
+
+[^1]: DG 210.100
