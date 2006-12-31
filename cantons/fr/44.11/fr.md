@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "44.11"
 title: "Ausführungsreglement zum Gesetz über die Stipendien und Ausbildungsdarlehen"
 lang: "fr"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/19572/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/19575/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4534"
 format: "pdf"
 ---
@@ -98,6 +98,7 @@ Bourses et prêts de formation – R
 3 Les requérants interdits ont leur domicile déterminant dans le canton si le
 
 siège de l’autorité tutélaire compétente s’y trouve.
+
 Art. 9
 
 Requérants majeurs
@@ -108,6 +109,7 @@ leur père ou leur mère y ont leur domicile civil.
 dans le canton ou être titulaires d’une autorisation de séjour.
 3 Les requérants interdits ont leur domicile déterminant dans le canton si le
 siège de l’autorité tutélaire compétente s’y trouve.
+
 Art. 10
 b) Domicile propre
 1 Les requérants majeurs créent leur propre domicile déterminant dans le
@@ -152,10 +154,10 @@ Service) en utilisant les formules officielles.
 a) de l’attestation d’admission à la formation ou d’immatriculation à
 l’établissement fréquenté ou une copie du contrat d’apprentissage ;
 b) de l’avis de taxation ordinaire des parents du requérant, du requérant
-lui-même et, le cas échéant, de son conjoint, pour la période fiscale qui
-précède l’année de formation ;
+lui-même et, le cas échéant, de son conjoint ou de son partenaire
+enregistré, pour la période fiscale qui précède l’année de formation ;
 c) des derniers certificats de salaire et attestations de tout autre revenu du
-requérant et de son conjoint ;
+requérant et de son conjoint ou de son partenaire enregistré ;
 d) de l’attestation d’établissement ou de séjour en Suisse pour les
 étrangers.
 3 Le Service peut exiger au besoin la présentation de documents
@@ -218,7 +220,6 @@ a) pour le contribuable salarié :
 – les frais d’entretien d’immeubles pour la part qui excède 15 000
 francs
 b) pour le contribuable indépendant :
-
 5
 
 Bourses et prêts de formation – R
@@ -235,9 +236,10 @@ ainsi que 15 % de la fortune déterminante. Il est tenu compte en outre du
 nombre d’enfants à charge.
 2 La fortune déterminante est égale à la fortune imposable figurant sur
 l’avis de taxation, diminuée de 50 000 francs pour le père ou la mère et, le
-cas échéant, pour le conjoint et pour chaque enfant.
-3 Le montant des possibilités financières des parents pris en compte est fixé
-dans le tableau 2 en annexe au présent règlement.
+cas échéant, pour le conjoint ou le partenaire enregistré et pour chaque
+enfant.
+3 Le montant des possibilités financières des parents pris en compte est
+fixé dans le tableau 2 en annexe au présent règlement.
 4 En cas de prise en compte partielle du revenu des parents, le montant des
 possibilités financières de ces derniers, selon le tableau 2, est retenu avec
 les taux suivants:
@@ -271,28 +273,30 @@ Art. 19
 Du requérant
 a) Principe
 Les possibilités financières du requérant et, le cas échéant, de son conjoint
-sont calculées sur la base de leur revenu déterminant auquel on ajoute 10
-% de leur fortune déterminante.
+ou de son partenaire enregistré sont calculées sur la base de leur revenu
+déterminant auquel on ajoute 10 % de leur fortune déterminante.
 Art. 20
 b) Le revenu déterminant
 1 Le revenu déterminant correspond au revenu brut diminué comme il suit :
-a) 20 % pour le requérant célibataire ou divorcé ;
-b) 35 % pour le requérant marié.
+
 6
 
 Bourses et prêts de formation – R
 
 44.11
 
+a) 20 % pour le requérant célibataire, divorcé ou dont le partenariat
+enregistré a été dissous ;
+b) 35 % pour le requérant marié ou lié par un partenariat enregistré.
 Un abattement de 5 % est accordé pour chacun de ses enfants.
 2 Toutefois, la participation du requérant est au moins de :
 a) 1000 francs s’il est âgé de moins de 20 ans ;
 b) 2000 francs s’il est âgé de plus de 20 ans.
 Art. 21
 c) La fortune déterminante
-La fortune déterminante est égale à la fortune imposable diminuée de 50
-000 francs pour le requérant et, le cas échéant, pour son conjoint et pour
-chacun de ses enfants.
+La fortune déterminante est égale à la fortune imposable diminuée de
+50 000 francs pour le requérant et, le cas échéant, pour son conjoint ou son
+partenaire enregistré et pour chacun de ses enfants.
 Art. 22
 Absence d’avis de taxation fiscale
 1 Si l’avis de taxation fiscale n’est pas établi, la Commission calcule les
@@ -310,15 +314,11 @@ b) Montant maximal
 1 Le montant annuel maximal d’une bourse est le suivant:
 a) 10 000 francs pour une personne âgée de moins de 20 ans;
 b) 13 000 francs pour une personne âgée de plus de 20 ans;
-c) 18 000 francs pour une personne mariée.
+c) 18 000 francs pour une personne mariée ou liée par un partenariat
+enregistré.
 2 Ces maxima peuvent être augmentés selon le tableau 1:
 a) si le requérant suit une formation particulièrement onéreuse;
 b) si le requérant a un ou plusieurs enfants à charge.
-Art. 25
-Prêts
-1 Le montant minimal d’un prêt est de 1500 francs.
-2 Le montant total des prêts accordés à un requérant ne peut dépasser
-30 000 francs.
 
 7
 
@@ -326,16 +326,17 @@ Bourses et prêts de formation – R
 
 44.11
 
+Art. 25
+Prêts
+1 Le montant minimal d’un prêt est de 1500 francs.
+2 Le montant total des prêts accordés à un requérant ne peut dépasser
+30 000 francs.
 3 Pour les frais administratifs, un émolument, tenant compte du montant du
-
 prêt et du délai de remboursement, est perçu conformément au tarif des
 émoluments administratifs.
 Art. 26
-
 Adaptation
-
 1 Dans les limites fixées aux articles 23 à 25, le montant des subsides est
-
 adapté en fonction, d’une part, des moyens de financement à disposition et,
 d’autre part, du nombre de requérants.
 2 La Commission décide des modalités de cette adaptation.
@@ -360,6 +361,13 @@ requérant ou, s’il est mineur ou sous tutelle, à son représentant légal.
 institutions attribuant des subsides de formation le montant de la bourse
 attribuée au requérant en les invitant à contribuer au financement des
 éventuels frais de formation non couverts.
+
+8
+
+Bourses et prêts de formation – R
+
+44.11
+
 Art. 30
 Paiement de la bourse
 1 Le montant annuel de la bourse est payé par le Service en principe en
@@ -368,14 +376,7 @@ d’octroi, la seconde l’est sur présentation d’une pièce officielle attes
 que la formation est régulièrement suivie. Le délai pour présenter
 l’attestation est fixé par la Commission et indiqué dans la décision
 d’octroi.
-8
-
-Bourses et prêts de formation – R
-
-44.11
-
 2 Passé le délai, le versement de la bourse est suspendu jusqu’à la fin de
-
 l’année scolaire du requérant. Puis, le montant non retiré est transmis au
 Fonds cantonal.
 Art. 31
@@ -404,6 +405,13 @@ première tranche est versée à la suite de la signature du contrat de prêt, l
 suivantes sur présentation d’une pièce officielle attestant que la formation
 est régulièrement suivie et, au besoin, de tout autre document requis par la
 Commission.
+
+9
+
+Bourses et prêts de formation – R
+
+44.11
+
 Art. 33
 c) Intérêts
 1 En principe, le prêt ne porte pas d’intérêt.
@@ -412,18 +420,16 @@ supérieur au taux usuel, notamment si le requérant possède une fortune
 dont il ne peut encore disposer.
 3 Lorsque les délais de remboursement fixés ne sont pas respectés, un
 intérêt moratoire de 5 % peut être exigé par la Commission.
-
-9
-
-Bourses et prêts de formation – R
-
-44.11
-
 Art. 34
+
 d) Délai de remboursement
+
 1 En principe, le remboursement du prêt commence un an après la fin de la
+
 formation et doit être achevé en dix ans au plus.
+
 2 Le remboursement est effectué en mensualités.
+
 Art. 35
 
 Durée normale des subsides (art. 14 LBPF)
@@ -446,6 +452,13 @@ b) En cas de changement de formation
 En cas de changement de voie de formation après deux semestres et plus,
 la durée normale des subsides pour la nouvelle formation correspond à la
 durée minimale de la nouvelle formation. L’article 35 al. 4 est réservé.
+
+10
+
+Bourses et prêts de formation – R
+
+44.11
+
 CHAPITRE VI
 La Commission des subsides de formation
 Art. 37
@@ -458,12 +471,6 @@ choisis par la Commission en son sein.
 Art. 38
 b) Attributions
 La Commission détermine les attributions des sous–commissions.
-10
-
-Bourses et prêts de formation – R
-
-44.11
-
 Art. 39
 Séances
 1 La Commission se réunit au moins deux fois par année, sur convocation
@@ -488,8 +495,17 @@ Art. 41
 Administration
 1 La Commission administre le Fonds et décide de son affectation.
 2 ...
-3 La Commission remet au Conseil d’Etat un rapport annuel sur
+11
+
+Bourses et prêts de formation – R
+
+44.11
+
+3
+
+La Commission remet au Conseil d’Etat un rapport annuel sur
 l’administration du Fonds.
+
 CHAPITRE VIII
 Dispositions finales
 Art. 42
@@ -497,13 +513,6 @@ Abrogation
 Sont abrogés :
 a) l’arrêté du 23 janvier 1923 concernant l’octroi de bourses pour les
 études agricoles (RSF 911.0.41) ;
-
-11
-
-Bourses et prêts de formation – R
-
-44.11
-
 b) l’ordonnance du 15 mars 1938 concernant le Fonds cantonal destiné au
 développement de l’apprentissage et de l’enseignement professionnel
 (RSF 420.21) ;
@@ -527,15 +536,6 @@ sont à leur charge:
 – 1 enfant
 – 2 enfants
 – 3 enfants
-– 4 enfants
-– 5 enfants
-– 6 enfants
-– 7 enfants
-– 8 enfants
-b) lorsque le revenu des parents est partiellement
-déterminant
-2. Subsistance et logement à l’extérieur
-a) le dîner:
 
 Tableau 1
 Montant maximal
@@ -545,16 +545,11 @@ Fr.
 8800.–
 7900.–
 7200.–
-6900.–
-6700.–
-6400.–
-6100.–
-5800.–
-18 000.–
-
 12
 
 Bourses et prêts de formation – R
+
+2.
 
 3.
 
@@ -563,6 +558,15 @@ Bourses et prêts de formation – R
 5.
 6.
 
+– 4 enfants
+– 5 enfants
+– 6 enfants
+– 7 enfants
+– 8 enfants
+b) lorsque le revenu des parents est partiellement
+déterminant
+Subsistance et logement à l’extérieur
+a) le dîner:
 – étant étudiant
 – étant apprenti
 b) la subsistance complète
@@ -582,6 +586,13 @@ Par personne
 Frais spéciaux
 
 44.11
+6900.–
+6700.–
+6400.–
+6100.–
+5800.–
+18 000.–
+
 1200.–
 1700.–
 3700.–
@@ -599,189 +610,335 @@ Frais spéciaux
 13
 
 44.11
+
+Bourses et prêts de formation – R
+
 TABLEAU 2
-Possibilités financières des parents, en francs et par enfant à charge,
-par rapport au revenu déterminant *
+Possibilités financières des parents, en francs et par enfant à charge, par rapport au revenu déterminant *
 
-* Pour les familles avec un représentant seulement, ces chiffres valent à partir de 22 000
-francs.
-Pour les revenus et un nombre d’enfants plus élevés, les chiffres peuvent être demandés
-au Service.
-
+* Pour les familles avec un représentant seulement, ces chiffres valent à partir de 22 000 francs.
+Pour les revenus et un nombre d’enfants plus élevés, les chiffres peuvent être demandés au Service.
 Enfants
 à charge
 Enfants en
 formation
-Revenu
-déterminan
-t
+
+1
+
+2
+
+3
+
+4
+
+1
+
+1
+
+2
+
+1
+
+2
+
+3
+
+1
+
+2
+
+3
+
+4
+
 26 000
+
+800
+
+400
+
+400
+
+270
+
+270
+
+270
+
+200
+
+200
+
+200
+
+200
+
 27 000
-28 000
-29 000
-30 000
-31 000
-32 000
-33 000
-34 000
-35 000
-36 000
-37 000
-38 000
-39 000
-40 000
-41 000
-42 000
 
-1
-
-2
-
-3
-
-1
-
-1
-
-2
-
-1
-
-2
-
-3
-
-800
 1 600
+
+800
+
+800
+
+530
+
+530
+
+530
+
+400
+
+400
+
+400
+
+400
+
+28 000
+
 2 380
+
+1 190
+
+1 190
+
+790
+
+790
+
+790
+
+590
+
+590
+
+590
+
+590
+
+29 000
+
 3 160
+
+1 580
+
+1 580
+
+1 050
+
+1 050
+
+1 050
+
+790
+
+790
+
+790
+
+790
+
+30 000
+
 3 940
+
+1 970
+
+1 970
+
+1 310
+
+1 310
+
+1 310
+
+980
+
+980
+
+980
+
+980
+
+31 000
+
 4 720
+
+2 360
+
+2 360
+
+1 570
+
+1 570
+
+1 570
+
+1 180
+
+1 180
+
+1 180
+
+1 180
+
+32 000
+
 5 500
+
+2 750
+
+2 750
+
+1 830
+
+1 830
+
+1 830
+
+1 370
+
+1 370
+
+1 370
+
+1 370
+
+33 000
+
 6 280
+
+3 140
+
+3 140
+
+2 090
+
+2 090
+
+2 090
+
+1 590
+
+1 590
+
+1 590
+
+1 590
+
+34 000
+
 7 060
+
+3 530
+
+3 530
+
+2 350
+
+2 350
+
+2 350
+
+1 760
+
+1 760
+
+1 760
+
+1 760
+
+35 000
+
 7 840
+
+3 920
+
+3 920
+
+2 610
+
+2 610
+
+2 610
+
+1 960
+
+1 960
+
+1 960
+
+1 960
+
+36 000
+
 8 620
+
+4 310
+
+4 310
+
+2 870
+
+2 870
+
+2 870
+
+2 150
+
+2 150
+
+2 150
+
+2 150
+
+37 000
+
 9 400
-10 15
-0
-10 90
-0
-11 65
-0
-12 40
-0
-13 15
 
-400
-800
-1 190
-1 580
-1 970
-2 360
-2 750
-3 140
-3 530
-3 920
-4 310
 4 700
+
+4 700
+
+3 130
+
+3 130
+
+3 130
+
+2 350
+
+2 350
+
+2 350
+
+2 350
+
+38 000
+
+10 150
+
 5 080
 
-400
-800
-1 190
-1 580
-1 970
-2 360
-2 750
-3 140
-3 530
-3 920
-4 310
-4 700
 5 080
 
-270
-530
-790
-1 050
-1 310
-1 570
-1 830
-2 090
-2 350
-2 610
-2 870
-3 130
 3 380
 
-270
-530
-790
-1 050
-1 310
-1 570
-1 830
-2 090
-2 350
-2 610
-2 870
-3 130
 3 380
 
-270
-530
-790
-1 050
-1 310
-1 570
-1 830
-2 090
-2 350
-2 610
-2 870
-3 130
 3 380
 
-5 450
+2 540
 
-5 450
+2 540
 
-3 630
+2 540
 
-3 630
+2 540
 
-3 630
-
-5 830
-
-5 830
-
-3 880
-
-3 880
-
-3 880
-
-6 200
-
-6 200
-
-4 130
-
-4 130
-
-4 130
-
-6 580
-
-6 580
-
-4 380
-
-4 380
-
-4 380
+Revenu
+déterminant
 
 14
 
@@ -793,102 +950,192 @@ Enfants
 à charge
 Enfants en
 formation
-Revenu
-déterminan
-t
+
+1
+
+2
+
+3
+
+4
+
+1
+
+1
+
+2
+
+1
+
+2
+
+3
+
+1
+
+2
+
+3
+
+4
+
+39 000
+
+10 900
+
+5 450
+
+5 450
+
+3 630
+
+3 630
+
+3 630
+
+2 720
+
+2 720
+
+2 720
+
+2 720
+
+40 000
+
+11 650
+
+5 830
+
+5 830
+
+3 880
+
+3 880
+
+3 880
+
+2 910
+
+2 910
+
+2 910
+
+2 910
+
+41 000
+
+12 400
+
+6 200
+
+6 200
+
+4 130
+
+4 130
+
+4 130
+
+3 100
+
+3 100
+
+3 100
+
+3 100
+
+42 000
+
+13 150
+
+6 580
+
+6 580
+
+4 380
+
+4 380
+
+4 380
+
+3 290
+
+3 290
+
+3 290
+
+3 290
+
 43 000
+
+13 900
+
+6 950
+
+6 950
+
+4 630
+
+4 630
+
+4 630
+
+3 470
+
+3 470
+
+3 470
+
+3 470
+
 44 000
+
+14 650
+
+7 330
+
+7 330
+
+4 880
+
+4 880
+
+4 880
+
+3 660
+
+3 660
+
+3 660
+
+3 660
+
 45 000
+
+15 400
+
+7 700
+
+7 700
+
+5 130
+
+5 130
+
+5 130
+
+3 850
+
+3 850
+
+3 850
+
+3 850
+
 46 000
-47 000
-48 000
-49 000
-50 000
-51 000
-52 000
-53 000
-54 000
-55 000
-56 000
-57 000
 
-1
-1
-
-0
-13 90
-0
-14 65
-0
-15 40
-0
-16 15
-0
-16 90
-0
-17 65
-0
-18 40
-0
-19 15
-0
-19 90
-0
-20 65
-0
-21 40
-0
-22 13
-0
-22 86
-0
-23 59
-0
-24 32
-
-2
-
-3
-
-1
-
-2
-
-1
-
-2
-
-3
-
-6 950
-
-6 950
-
-4 630
-
-4 630
-
-4 630
-
-7 330
-
-7 330
-
-4 880
-
-4 880
-
-4 880
-
-7 700
-
-7 700
-
-5 130
-
-5 130
-
-5 130
+16 150
 
 8 450
 
@@ -900,6 +1147,18 @@ t
 
 5 380
 
+4 040
+
+4 040
+
+4 040
+
+4 040
+
+47 000
+
+16 900
+
 9 200
 
 8 450
@@ -909,6 +1168,18 @@ t
 5 630
 
 5 630
+
+4 220
+
+4 220
+
+4 220
+
+4 220
+
+48 000
+
+17 650
 
 9 950
 
@@ -920,23 +1191,19 @@ t
 
 5 880
 
-10 70
-0
-11 45
-0
-12 20
-0
-12 95
-0
-13 70
-0
-14 43
-0
-15 16
-0
-15 89
-0
-16 62
+4 410
+
+4 410
+
+4 410
+
+4 410
+
+49 000
+
+18 400
+
+10 700
 
 9 200
 
@@ -946,6 +1213,20 @@ t
 
 6 130
 
+4 600
+
+4 600
+
+4 600
+
+4 600
+
+50 000
+
+19 150
+
+11 450
+
 9 580
 
 6 380
@@ -953,6 +1234,20 @@ t
 6 380
 
 6 380
+
+4 790
+
+4 790
+
+4 790
+
+4 790
+
+51 000
+
+19 900
+
+12 200
 
 9 950
 
@@ -962,17 +1257,21 @@ t
 
 6 630
 
-10 33
-0
-10 70
-0
-11 07
-0
-11 43
-0
-11 80
-0
-12 16
+4 970
+
+4 970
+
+4 970
+
+4 970
+
+52 000
+
+20 650
+
+12 950
+
+10 330
 
 6 880
 
@@ -980,11 +1279,43 @@ t
 
 6 880
 
-7 130
+5 160
+
+5 160
+
+5 160
+
+5 160
+
+53 000
+
+21 400
+
+13 700
+
+10 700
 
 7 130
 
 7 130
+
+7 130
+
+5 350
+
+5 350
+
+5 350
+
+5 350
+
+54 000
+
+22 130
+
+14 430
+
+11 070
 
 7 860
 
@@ -992,23 +1323,38 @@ t
 
 7 380
 
+5 530
+
+5 530
+
+5 530
+
+5 530
+
+55 000
+
+22 860
+
+15 160
+
+11 430
+
 8 590
 
 7 860
 
 7 620
 
-9 320
+5 710
 
-8 230
+5 710
 
-7 860
+5 710
 
-10 05
+5 710
 
-8 590
-
-8 110
+Revenu
+déterminant
 
 15
 
@@ -1020,24 +1366,39 @@ Enfants
 à charge
 Enfants en
 formation
-Revenu
-déterminan
-t
+
+1
+
+2
+
+3
+
+1
+
+1
+
+2
+
+56 000
+
+23 590
+
+15 890
+
+57 000
+
+24 320
+
+16 620
+
 58 000
+
+25 050
+
 59 000
 60 000
-61 000
-62 000
-63 000
-64 000
-65 000
-66 000
-67 000
-68 000
-69 000
-70 000
-71 000
-72 000
+
+4
 
 1
 
@@ -1047,198 +1408,370 @@ t
 
 1
 
-1
-
-2
-
-1
-
-0
-25 05
-0
-25 78
-0
-26 51
-0
-27 24
-0
-27 97
-0
-28 70
-0
-29 43
-0
-30 16
-0
-30 89
-0
-31 62
-0
-32 35
-0
-33 07
-0
-33 79
-0
-34 51
-0
-35 23
-
-0
-17 35
-0
-18 08
-0
-18 81
-0
-19 54
-0
-20 27
-0
-21 00
-0
-21 73
-0
-22 46
-0
-23 19
-0
-23 92
-0
-24 65
-0
-25 37
-0
-26 09
-0
-26 81
-0
-27 53
-
-0
-12 53
-0
-12 89
-0
-13 26
-0
-13 62
-0
-13 99
-0
-14 35
-0
-14 72
-0
-15 08
-0
-15 45
-0
-15 81
-0
-16 18
-0
-16 54
-0
-16 90
-0
-17 26
-0
-17 62
-
-0
-10 78
-0
-11 51
-0
-12 24
-0
-12 97
-0
-13 70
-0
-14 43
-0
-15 16
-0
-15 89
-0
-16 62
-0
-17 35
-0
-18 08
-0
-18 80
-0
-19 52
-0
-20 24
-0
-20 96
-
 2
 
 3
+
+4
+
+11 800
+
+9 320
+
+8 230
+
+7 860
+
+5 900
+
+5 900
+
+5 900
+
+5 900
+
+12 160
+
+10 050
+
+8 590
+
+8 110
+
+6 080
+
+6 080
+
+6 080
+
+6 080
+
+17 350
+
+12 530
+
+10 780
 
 8 960
 
 8 360
 
+6 260
+
+6 260
+
+6 260
+
+6 260
+
+25 780
+
+18 080
+
+12 890
+
+11 510
+
 9 320
 
 8 590
+
+6 440
+
+6 440
+
+6 440
+
+6 440
+
+26 510
+
+18 810
+
+13 260
+
+12 240
 
 9 690
 
 8 840
 
-10 05
-0
-10 42
-0
-10 78
-0
-11 15
-0
-11 51
-0
-11 88
-0
-12 24
-0
-12 61
-0
-12 97
-0
-13 33
-0
-13 69
-0
-14 05
+6 630
+
+6 630
+
+6 630
+
+6 630
+
+61 000
+
+27 240
+
+19 540
+
+13 620
+
+12 970
+
+10 050
 
 9 080
 
-16
+6 810
+
+6 810
+
+6 810
+
+6 810
+
+62 000
+
+27 970
+
+20 270
+
+13 990
+
+13 700
+
+10 420
 
 9 320
+
+7 540
+
+7 170
+
+7 050
+
+6 990
+
+63 000
+
+28 700
+
+21 000
+
+14 350
+
+14 430
+
+10 780
+
 9 570
+
+8 270
+
+7 540
+
+7 300
+
+7 170
+
+64 000
+
+29 430
+
+21 730
+
+14 720
+
+15 160
+
+11 150
+
 9 810
-10 05
-0
-10 30
-0
-10 54
-0
-10 78
-0
-11 02
-0
-11 26
-0
-11 50
-0
-11 74
+
+9 000
+
+7 900
+
+7 540
+
+7 360
+
+65 000
+
+30 160
+
+22 460
+
+15 080
+
+15 890
+
+11 510
+
+10 050
+
+9 730
+
+8 270
+
+7 780
+
+7 540
+
+66 000
+
+30 890
+
+23 190
+
+15 450
+
+16 620
+
+11 880
+
+10 300
+
+10 460
+
+8 630
+
+8 030
+
+7 720
+
+67 000
+
+31 620
+
+23 920
+
+15 810
+
+17 350
+
+12 240
+
+10 540
+
+11 190
+
+9 000
+
+8 270
+
+7 900
+
+68 000
+
+32 350
+
+24 650
+
+16 180
+
+18 080
+
+12 610
+
+10 780
+
+11 920
+
+9 360
+
+8 510
+
+8 090
+
+69 000
+
+33 070
+
+25 370
+
+16 540
+
+18 800
+
+12 970
+
+11 020
+
+12 640
+
+9 720
+
+8 750
+
+8 270
+
+70 000
+
+33 790
+
+26 090
+
+16 900
+
+19 520
+
+13 330
+
+11 260
+
+13 360
+
+10 080
+
+8 990
+
+8 450
+
+71 000
+
+34 510
+
+26 810
+
+17 260
+
+20 240
+
+13 690
+
+11 500
+
+14 080
+
+10 440
+
+9 230
+
+8 630
+
+72 000
+
+35 230
+
+27 530
+
+17 620
+
+20 960
+
+14 050
+
+11 740
+
+14 800
+
+10 800
+
+9 470
+
+8 810
+
+Revenu
+déterminant
+
+16
 
 44.11
 
@@ -1248,228 +1781,411 @@ Enfants
 à charge
 Enfants en
 formation
-Revenu
-déterminan
-t
+
+1
+
+2
+
+3
+
+4
+
+1
+
+1
+
+2
+
+1
+
+2
+
+3
+
+1
+
+2
+
+3
+
+4
+
 73 000
+
+35 950
+
+28 250
+
+17 980
+
+21 680
+
+14 410
+
+11 980
+
+15 520
+
+11 160
+
+9 710
+
+8 990
+
 74 000
+
+36 670
+
+28 970
+
+18 340
+
+22 400
+
+14 770
+
+12 220
+
+16 240
+
+11 520
+
+9 950
+
+9 170
+
 75 000
+
+37 390
+
+29 690
+
+18 700
+
+23 120
+
+15 130
+
+12 460
+
+16 960
+
+11 880
+
+10 190
+
+9 350
+
 76 000
+
+38 110
+
+30 410
+
+19 060
+
+23 840
+
+15 490
+
+12 700
+
+17 680
+
+12 240
+
+10 430
+
+9 530
+
 77 000
+
+38 830
+
+31 130
+
+19 420
+
+24 560
+
+15 850
+
+12 940
+
+18 400
+
+12 600
+
+10 670
+
+9 710
+
 78 000
+
+39 550
+
+31 850
+
+19 780
+
+25 280
+
+16 210
+
+13 180
+
+19 120
+
+12 960
+
+10 910
+
+9 890
+
 79 000
+
+40 270
+
+32 570
+
+20 140
+
+26 000
+
+16 570
+
+13 420
+
+19 840
+
+13 320
+
+11 150
+
+10 070
+
 80 000
+
+40 990
+
+33 290
+
+20 500
+
+26 720
+
+16 930
+
+13 660
+
+20 560
+
+13 680
+
+11 390
+
+10 250
+
 81 000
+
+41 710
+
+34 010
+
+20 860
+
+27 440
+
+17 290
+
+13 900
+
+21 280
+
+14 040
+
+11 630
+
+10 430
+
 82 000
+
+42 430
+
+34 730
+
+21 220
+
+28 160
+
+17 650
+
+14 140
+
+22 000
+
+14 400
+
+11 870
+
+10 610
+
 83 000
+
+43 130
+
+35 430
+
+21 570
+
+28 860
+
+18 000
+
+14 380
+
+22 700
+
+14 750
+
+12 110
+
+10 790
+
 84 000
+
+43 830
+
+36 130
+
+21 920
+
+29 560
+
+18 350
+
+14 620
+
+23 400
+
+15 100
+
+12 350
+
+10 970
+
 85 000
+
+44 530
+
+36 830
+
+22 270
+
+30 260
+
+18 700
+
+14 860
+
+24 100
+
+15 450
+
+12 590
+
+11 150
+
 86 000
+
+45 230
+
+37 530
+
+22 620
+
+30 960
+
+19 050
+
+15 100
+
+24 800
+
+15 800
+
+12 830
+
+11 330
+
 87 000
 
-1
+45 930
 
-2
+38 230
 
-3
+22 970
 
-1
+31 660
 
-1
+19 400
 
-2
+15 340
 
-1
+25 500
 
-2
+16 150
 
-3
+13 070
 
-0
-35 95
-0
-36 67
-0
-37 39
-0
-38 11
-0
-38 83
-0
-39 55
-0
-40 27
-0
-40 99
-0
-41 71
-0
-42 43
-0
-43 13
-0
-43 83
-0
-44 53
-0
-45 23
-0
-45 93
+11 510
 
-0
-28 25
-0
-28 97
-0
-29 69
-0
-30 41
-0
-31 13
-0
-31 85
-0
-32 57
-0
-33 29
-0
-34 01
-0
-34 73
-0
-35 43
-0
-36 13
-0
-36 83
-0
-37 53
-0
-38 23
+88 000
 
-0
-17 98
-0
-18 34
-0
-18 70
-0
-19 06
-0
-19 42
-0
-19 78
-0
-20 14
-0
-20 50
-0
-20 86
-0
-21 22
-0
-21 57
-0
-21 92
-0
-22 27
-0
-22 62
-0
-22 97
+46 630
 
-0
-21 68
-0
-22 40
-0
-23 12
-0
-23 84
-0
-24 56
-0
-25 28
-0
-26 00
-0
-26 72
-0
-27 44
-0
-28 16
-0
-28 86
-0
-29 56
-0
-30 26
-0
-30 96
-0
-31 66
+38 930
 
-0
-14 41
-0
-14 77
-0
-15 13
-0
-15 49
-0
-15 85
-0
-16 21
-0
-16 57
-0
-16 93
-0
-17 29
-0
-17 65
-0
-18 00
-0
-18 35
-0
-18 70
-0
-19 05
-0
-19 40
+23 320
 
-0
-11 98
-0
-12 22
-0
-12 46
-0
-12 70
-0
-12 94
-0
-13 18
-0
-13 42
-0
-13 66
-0
-13 90
-0
-14 14
-0
-14 38
-0
-14 62
-0
-14 86
-0
-15 10
-0
-15 34
+32 360
+
+19 750
+
+15 580
+
+26 200
+
+16 500
+
+13 310
+
+11 690
+
+89 000
+
+47 330
+
+39 630
+
+23 670
+
+33 060
+
+20 100
+
+15 820
+
+26 900
+
+16 850
+
+13 550
+
+11 870
+
+Revenu
+déterminant
 
 17
 
@@ -1481,228 +2197,411 @@ Enfants
 à charge
 Enfants en
 formation
-Revenu
-déterminan
-t
-88 000
-89 000
+
+1
+
+2
+
+3
+
+4
+
+1
+
+1
+
+2
+
+1
+
+2
+
+3
+
+1
+
+2
+
+3
+
+4
+
 90 000
+
+48 030
+
+40 330
+
+24 020
+
+33 760
+
+20 450
+
+16 060
+
+27 600
+
+17 200
+
+13 790
+
+12 050
+
 91 000
+
+48 730
+
+41 030
+
+24 370
+
+34 460
+
+20 800
+
+16 300
+
+28 300
+
+17 550
+
+14 030
+
+12 230
+
 92 000
+
+49 430
+
+41 730
+
+24 720
+
+35 160
+
+21 150
+
+16 540
+
+29 000
+
+17 900
+
+14 270
+
+12 410
+
 93 000
+
+50 110
+
+42 410
+
+25 060
+
+35 840
+
+21 490
+
+16 770
+
+29 680
+
+18 240
+
+14 500
+
+12 580
+
 94 000
+
+50 790
+
+43 090
+
+25 400
+
+36 520
+
+21 830
+
+17 000
+
+30 360
+
+18 580
+
+14 730
+
+12 750
+
 95 000
+
+51 470
+
+43 770
+
+25 740
+
+37 200
+
+22 170
+
+17 230
+
+31 040
+
+18 920
+
+14 960
+
+12 920
+
 96 000
+
+52 150
+
+44 450
+
+26 080
+
+37 880
+
+22 510
+
+17 460
+
+31 720
+
+19 260
+
+15 190
+
+13 090
+
 97 000
+
+52 830
+
+45 130
+
+26 420
+
+38 560
+
+22 850
+
+17 690
+
+32 400
+
+19 600
+
+15 420
+
+13 260
+
 98 000
+
+53 510
+
+45 810
+
+26 760
+
+39 240
+
+23 190
+
+17 920
+
+33 080
+
+19 940
+
+15 620
+
+13 430
+
 99 000
+
+54 190
+
+46 490
+
+27 100
+
+39 920
+
+23 530
+
+18 150
+
+33 760
+
+20 280
+
+15 880
+
+13 600
+
 100 000
+
+54 870
+
+47 170
+
+27 440
+
+40 600
+
+23 870
+
+18 380
+
+34 440
+
+20 620
+
+16 110
+
+13 770
+
 101 000
+
+55 550
+
+47 850
+
+27 780
+
+41 280
+
+24 210
+
+18 610
+
+35 120
+
+20 960
+
+16 340
+
+13 940
+
 102 000
 
-1
+56 230
 
-2
+48 530
 
-3
+28 120
 
-1
+41 960
 
-1
+24 550
 
-2
+18 840
 
-1
+35 800
 
-2
+21 300
 
-3
+16 570
 
-0
-46 63
-0
-47 33
-0
-48 03
-0
-48 73
-0
-49 43
-0
-50 11
-0
-50 79
-0
-51 47
-0
-52 15
-0
-52 83
-0
-53 51
-0
-54 19
-0
-54 87
-0
-55 55
-0
-56 23
+14 110
 
-0
-38 93
-0
-39 63
-0
-40 33
-0
-41 03
-0
-41 73
-0
-42 41
-0
-43 09
-0
-43 77
-0
-44 45
-0
-45 13
-0
-45 81
-0
-46 49
-0
-47 17
-0
-47 85
-0
-48 53
+103 000
 
-0
-23 32
-0
-23 67
-0
-24 02
-0
-24 37
-0
-24 72
-0
-25 06
-0
-25 40
-0
-25 74
-0
-26 08
-0
-26 42
-0
-26 76
-0
-27 10
-0
-27 44
-0
-27 78
-0
-28 12
+56 900
 
-0
-32 36
-0
-33 06
-0
-33 76
-0
-34 46
-0
-35 16
-0
-35 84
-0
-36 52
-0
-37 20
-0
-37 88
-0
-38 56
-0
-39 24
-0
-39 92
-0
-40 60
-0
-41 28
-0
-41 96
+49 200
 
-0
-19 75
-0
-20 10
-0
-20 45
-0
-20 80
-0
-21 15
-0
-21 49
-0
-21 83
-0
-22 17
-0
-22 51
-0
-22 85
-0
-23 19
-0
-23 53
-0
-23 87
-0
-24 21
-0
-24 55
+28 460
 
-0
-15 58
-0
-15 82
-0
-16 06
-0
-16 30
-0
-16 54
-0
-16 77
-0
-17 00
-0
-17 23
-0
-17 46
-0
-17 69
-0
-17 92
-0
-18 15
-0
-18 38
-0
-18 61
-0
-18 84
+42 630
+
+24 890
+
+19 060
+
+36 570
+
+21 640
+
+16 790
+
+14 280
+
+104 000
+
+57 570
+
+49 870
+
+28 800
+
+43 300
+
+25 230
+
+19 280
+
+37 240
+
+21 980
+
+17 010
+
+14 450
+
+105 000
+
+58 240
+
+50 540
+
+29 140
+
+43 970
+
+25 570
+
+19 500
+
+37 910
+
+22 320
+
+17 230
+
+14 620
+
+106 000
+
+58 910
+
+51 210
+
+29 480
+
+44 640
+
+25 910
+
+19 720
+
+38 580
+
+22 660
+
+17 450
+
+14 790
+
+Revenu
+déterminant
 
 18
 
@@ -1714,228 +2613,411 @@ Enfants
 à charge
 Enfants en
 formation
-Revenu
-déterminan
-t
-103 000
-104 000
-105 000
-106 000
+
+1
+
+2
+
+3
+
+4
+
+1
+
+1
+
+2
+
+1
+
+2
+
+3
+
+1
+
+2
+
+3
+
+4
+
 107 000
+
+59 570
+
+51 870
+
+29 810
+
+45 300
+
+26 240
+
+19 940
+
+39 240
+
+22 990
+
+17 670
+
+14 950
+
 108 000
+
+60 230
+
+52 530
+
+30 140
+
+45 960
+
+26 570
+
+20 160
+
+39 900
+
+23 320
+
+17 890
+
+15 110
+
 109 000
+
+60 890
+
+53 190
+
+30 470
+
+46 620
+
+26 900
+
+20 380
+
+40 560
+
+23 650
+
+18 110
+
+15 270
+
 110 000
+
+61 550
+
+53 850
+
+30 800
+
+47 280
+
+27 230
+
+20 600
+
+41 220
+
+23 980
+
+18 330
+
+15 430
+
 111 000
+
+62 210
+
+54 510
+
+31 130
+
+47 940
+
+27 560
+
+20 820
+
+41 880
+
+24 310
+
+18 550
+
+15 590
+
 112 000
+
+62 870
+
+55 170
+
+31 460
+
+48 600
+
+27 890
+
+21 040
+
+42 540
+
+24 640
+
+18 770
+
+15 750
+
 113 000
+
+63 520
+
+55 820
+
+31 790
+
+49 250
+
+28 220
+
+21 250
+
+43 190
+
+24 970
+
+18 980
+
+15 910
+
 114 000
+
+64 170
+
+56 470
+
+32 120
+
+49 900
+
+28 550
+
+21 460
+
+43 840
+
+25 300
+
+19 190
+
+16 070
+
 115 000
+
+64 820
+
+57 120
+
+32 450
+
+50 550
+
+28 880
+
+21 670
+
+44 490
+
+25 630
+
+19 400
+
+16 230
+
 116 000
+
+65 470
+
+57 770
+
+32 780
+
+51 200
+
+29 210
+
+21 880
+
+45 140
+
+25 960
+
+19 610
+
+16 390
+
 117 000
 
-1
+66 120
 
-2
+58 420
 
-3
+33 110
 
-1
+51 850
 
-1
+29 540
 
-2
+22 090
 
-1
+45 790
 
-2
+26 290
 
-3
+19 820
 
-0
-56 90
-0
-57 57
-0
-58 24
-0
-58 91
-0
-59 57
-0
-60 23
-0
-60 89
-0
-61 55
-0
-62 21
-0
-62 87
-0
-63 52
-0
-64 17
-0
-64 82
-0
-65 47
-0
-66 12
+16 550
 
-0
-49 20
-0
-49 87
-0
-50 54
-0
-51 21
-0
-51 87
-0
-52 53
-0
-53 19
-0
-53 85
-0
-54 51
-0
-55 17
-0
-55 82
-0
-56 47
-0
-57 12
-0
-57 77
-0
-58 42
+118 000
 
-0
-28 46
-0
-28 80
-0
-29 14
-0
-29 48
-0
-29 81
-0
-30 14
-0
-30 47
-0
-30 80
-0
-31 13
-0
-31 46
-0
-31 79
-0
-32 12
-0
-32 45
-0
-32 78
-0
-33 11
+66 770
 
-0
-42 63
-0
-43 30
-0
-43 97
-0
-44 64
-0
-45 30
-0
-45 96
-0
-46 62
-0
-47 28
-0
-47 94
-0
-48 60
-0
-49 25
-0
-49 90
-0
-50 55
-0
-51 20
-0
-51 85
+59 070
 
-0
-24 89
-0
-25 23
-0
-25 57
-0
-25 91
-0
-26 24
-0
-26 57
-0
-26 90
-0
-27 23
-0
-27 56
-0
-27 89
-0
-28 22
-0
-28 55
-0
-28 88
-0
-29 21
-0
-29 54
+33 440
 
-0
-19 06
-0
-19 28
-0
-19 50
-0
-19 72
-0
-19 94
-0
-20 16
-0
-20 38
-0
-20 60
-0
-20 82
-0
-21 04
-0
-21 25
-0
-21 46
-0
-21 67
-0
-21 88
-0
-22 09
+52 500
+
+29 870
+
+22 300
+
+46 440
+
+26 620
+
+20 030
+
+16 710
+
+119 000
+
+67 450
+
+59 750
+
+33 780
+
+53 180
+
+30 210
+
+22 530
+
+47 120
+
+26 960
+
+20 260
+
+16 880
+
+120 000
+
+68 130
+
+60 430
+
+34 120
+
+53 860
+
+30 550
+
+22 760
+
+47 800
+
+27 300
+
+20 490
+
+17 050
+
+121 000
+
+68 810
+
+61 110
+
+34 460
+
+54 540
+
+30 890
+
+22 990
+
+48 480
+
+27 640
+
+20 720
+
+17 220
+
+122 000
+
+69 490
+
+61 790
+
+34 800
+
+55 220
+
+31 230
+
+23 220
+
+49 160
+
+27 980
+
+20 950
+
+17 390
+
+123 000
+
+70 170
+
+62 470
+
+35 140
+
+55 900
+
+31 570
+
+23 450
+
+49 840
+
+28 320
+
+21 180
+
+17 560
+
+Revenu
+déterminant
 
 19
 
@@ -1947,228 +3029,411 @@ Enfants
 à charge
 Enfants en
 formation
-Revenu
-déterminan
-t
-118 000
-119 000
-120 000
-121 000
-122 000
-123 000
+
+1
+
+2
+
+3
+
+4
+
+1
+
+1
+
+2
+
+1
+
+2
+
+3
+
+1
+
+2
+
+3
+
+4
+
 124 000
+
+70 850
+
+63 150
+
+35 480
+
+56 580
+
+31 910
+
+23 680
+
+50 520
+
+28 660
+
+21 410
+
+17 730
+
 125 000
+
+71 530
+
+63 830
+
+35 820
+
+57 260
+
+32 250
+
+23 910
+
+51 200
+
+29 000
+
+21 640
+
+17 900
+
 126 000
+
+72 210
+
+64 510
+
+36 160
+
+57 940
+
+32 590
+
+24 140
+
+51 880
+
+29 340
+
+21 870
+
+18 070
+
 127 000
+
+72 890
+
+65 190
+
+36 500
+
+58 620
+
+32 930
+
+24 370
+
+52 560
+
+29 680
+
+22 100
+
+18 240
+
 128 000
+
+73 570
+
+65 870
+
+36 840
+
+59 300
+
+33 270
+
+24 600
+
+53 240
+
+30 020
+
+22 300
+
+18 410
+
 129 000
+
+74 250
+
+66 550
+
+37 180
+
+59 980
+
+33 610
+
+24 830
+
+53 920
+
+30 360
+
+22 560
+
+18 580
+
 130 000
+
+74 930
+
+67 230
+
+37 520
+
+60 660
+
+33 950
+
+25 060
+
+54 600
+
+30 700
+
+22 790
+
+18 750
+
 131 000
+
+75 610
+
+67 910
+
+37 860
+
+61 340
+
+34 290
+
+25 290
+
+55 280
+
+31 040
+
+23 020
+
+18 920
+
 132 000
 
-1
+76 290
 
-2
+68 590
 
-3
+38 200
 
-1
+62 020
 
-1
+34 630
 
-2
+25 520
 
-1
+55 960
 
-2
+31 380
 
-3
+23 250
 
-0
-66 77
-0
-67 45
-0
-68 13
-0
-68 81
-0
-69 49
-0
-70 17
-0
-70 85
-0
-71 53
-0
-72 21
-0
-72 89
-0
-73 57
-0
-74 25
-0
-74 93
-0
-75 61
-0
-76 29
+19 090
 
-0
-59 07
-0
-59 75
-0
-60 43
-0
-61 11
-0
-61 79
-0
-62 47
-0
-63 15
-0
-63 83
-0
-64 51
-0
-65 19
-0
-65 87
-0
-66 55
-0
-67 23
-0
-67 91
-0
-68 59
+133 000
 
-0
-33 44
-0
-33 78
-0
-34 12
-0
-34 46
-0
-34 80
-0
-35 14
-0
-35 48
-0
-35 82
-0
-36 16
-0
-36 50
-0
-36 84
-0
-37 18
-0
-37 52
-0
-37 86
-0
-38 20
+76 960
 
-0
-52 50
-0
-53 18
-0
-53 86
-0
-54 54
-0
-55 22
-0
-55 90
-0
-56 58
-0
-57 26
-0
-57 94
-0
-58 62
-0
-59 30
-0
-59 98
-0
-60 66
-0
-61 34
-0
-62 02
+69 260
 
-0
-29 87
-0
-30 21
-0
-30 55
-0
-30 89
-0
-31 23
-0
-31 57
-0
-31 91
-0
-32 25
-0
-32 59
-0
-32 93
-0
-33 27
-0
-33 61
-0
-33 95
-0
-34 29
-0
-34 63
+38 540
 
-0
-22 30
-0
-22 53
-0
-22 76
-0
-22 99
-0
-23 22
-0
-23 45
-0
-23 68
-0
-23 91
-0
-24 14
-0
-24 37
-0
-24 60
-0
-24 83
-0
-25 06
-0
-25 29
-0
-25 52
+62 690
+
+34 970
+
+25 740
+
+56 630
+
+31 720
+
+23 470
+
+19 260
+
+134 000
+
+77 630
+
+69 940
+
+38 880
+
+63 360
+
+35 310
+
+25 960
+
+57 300
+
+32 060
+
+23 690
+
+19 430
+
+135 000
+
+78 300
+
+70 610
+
+39 220
+
+64 030
+
+35 650
+
+26 180
+
+57 970
+
+32 400
+
+23 910
+
+19 600
+
+136 000
+
+78 970
+
+71 280
+
+39 560
+
+64 700
+
+35 990
+
+26 400
+
+58 640
+
+32 740
+
+24 130
+
+19 770
+
+137 000
+
+79 640
+
+71 950
+
+39 900
+
+65 370
+
+36 330
+
+26 620
+
+59 310
+
+33 080
+
+24 350
+
+19 940
+
+138 000
+
+80 310
+
+72 620
+
+40 240
+
+66 040
+
+36 670
+
+26 840
+
+59 980
+
+33 420
+
+24 570
+
+20 110
+
+139 000
+
+80 980
+
+73 290
+
+40 580
+
+66 710
+
+37 010
+
+27 060
+
+60 650
+
+33 760
+
+24 790
+
+20 280
+
+140 000
+
+81 650
+
+73 960
+
+40 920
+
+67 380
+
+37 350
+
+27 280
+
+61 320
+
+34 100
+
+25 010
+
+20 450
+
+Revenu
+déterminant
 
 20
 
@@ -2180,310 +3445,256 @@ Enfants
 à charge
 Enfants en
 formation
-Revenu
-déterminan
-t
-133 000
-134 000
-135 000
-136 000
-137 000
-138 000
-139 000
-140 000
+
+1
+
+2
+
+3
+
+4
+
+1
+
+1
+
+2
+
+1
+
+2
+
+3
+
+1
+
+2
+
+3
+
+4
+
 141 000
+
+82 320
+
+74 630
+
+41 260
+
+68 050
+
+37 690
+
+27 500
+
+61 990
+
+34 440
+
+25 230
+
+20 620
+
 142 000
+
+83 000
+
+75 310
+
+41 600
+
+68 730
+
+37 920
+
+27 670
+
+62 670
+
+34 780
+
+25 460
+
+20 790
+
 143 000
+
+83 680
+
+75 990
+
+41 940
+
+69 410
+
+38 150
+
+27 840
+
+63 350
+
+35 120
+
+25 690
+
+20 960
+
 144 000
+
+84 360
+
+76 670
+
+42 280
+
+70 090
+
+38 380
+
+28 010
+
+64 030
+
+35 460
+
+25 920
+
+21 130
+
 145 000
+
+85 040
+
+77 350
+
+42 620
+
+70 770
+
+38 610
+
+28 180
+
+64 710
+
+35 800
+
+26 150
+
+21 300
+
 146 000
+
+85 720
+
+78 030
+
+42 960
+
+71 450
+
+38 840
+
+28 350
+
+65 390
+
+36 140
+
+26 380
+
+21 470
+
 147 000
 
-1
+86 400
 
-2
+78 710
 
-3
+43 300
 
-1
+72 130
 
-1
+39 070
 
-2
+28 520
 
-1
+66 070
 
-2
+36 480
 
-3
+26 610
 
-0
-76 96
-0
-77 63
-0
-78 30
-0
-78 97
-0
-79 64
-0
-80 31
-0
-80 98
-0
-81 65
-0
-82 32
-0
-83 00
-0
-83 68
-0
-84 36
-0
-85 04
-0
-85 72
-0
-86 40
+21 640
 
-0
-69 26
-0
-69 94
-0
-70 61
-0
-71 28
-0
-71 95
-0
-72 62
-0
-73 29
-0
-73 96
-0
-74 63
-0
-75 31
-0
-75 99
-0
-76 67
-0
-77 35
-0
-78 03
-0
-78 71
-
-0
-38 54
-0
-38 88
-0
-39 22
-0
-39 56
-0
-39 90
-0
-40 24
-0
-40 58
-0
-40 92
-0
-41 26
-0
-41 60
-0
-41 94
-0
-42 28
-0
-42 62
-0
-42 96
-0
-43 30
-
-0
-62 69
-0
-63 36
-0
-64 03
-0
-64 70
-0
-65 37
-0
-66 04
-0
-66 71
-0
-67 38
-0
-68 05
-0
-68 73
-0
-69 41
-0
-70 09
-0
-70 77
-0
-71 45
-0
-72 13
-
-0
-34 97
-0
-35 31
-0
-35 65
-0
-35 99
-0
-36 33
-0
-36 67
-0
-37 01
-0
-37 35
-0
-37 69
-0
-37 92
-0
-38 15
-0
-38 38
-0
-38 61
-0
-38 84
-0
-39 07
-
-0
-25 74
-0
-25 96
-0
-26 18
-0
-26 40
-0
-26 62
-0
-26 84
-0
-27 06
-0
-27 28
-0
-27 50
-0
-27 67
-0
-27 84
-0
-28 01
-0
-28 18
-0
-28 35
-0
-28 52
-
-21
-
-44.11
-
-Bourses et prêts de formation – R
-
-Enfants
-à charge
-Enfants en
-formation
-Revenu
-déterminan
-t
 148 000
+
+87 080
+
+79 390
+
+43 640
+
+72 810
+
+39 300
+
+28 690
+
+66 750
+
+36 820
+
+26 840
+
+21 810
+
 149 000
+
+87 760
+
+80 070
+
+43 980
+
+73 490
+
+39 530
+
+28 860
+
+67 430
+
+37 160
+
+27 070
+
+21 980
+
 150 000
 
-1
+88 440
 
-2
+80 750
 
-3
+44 320
 
-1
+74 170
 
-1
+39 760
 
-2
+29 030
 
-1
+68 110
 
-2
+37 500
 
-3
+27 300
 
-0
-87 08
-0
-87 76
-0
-88 44
-0
+22 150
 
-0
-79 39
-0
-80 07
-0
-80 75
-0
+Revenu
+déterminant
 
-0
-43 64
-0
-43 98
-0
-44 32
-0
-
-0
-72 81
-0
-73 49
-0
-74 17
-0
-
-0
-39 30
-0
-39 53
-0
-39 76
-0
-
-0
-28 69
-0
-28 86
-0
-29 03
-0
-
-22
+21
