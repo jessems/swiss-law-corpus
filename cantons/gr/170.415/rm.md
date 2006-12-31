@@ -1,565 +1,544 @@
 ---
 jurisdiction: "GR"
 number: "170.415"
-title: "Reglement über die Arbeitszeit der Mitarbeitenden des Kantons Graubünden"
+title: "Arbeitszeitverordnung"
 lang: "rm"
-version: "2004-12-01"
-source: "https://www.lexfind.ch/tolv/49838/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49843/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9415"
 format: "pdf"
 ---
 
-170.415 Reglament per il temp da lavur dals collavuraturs dal chantun Grischun (reglament davart il temp da
-lavur, RTL)
-sa basond sin l'art. 43 e l'art. 82 da l'ordinaziun dal persunal (OP) 1
-concludì da la regenza ils 23 da december 1997
+170.415
+
+Ordinaziun davart il temp da lavur (OTL)
+sa basond sin l'art. 45 da la constituziun chantunala 1) e sin l'art. 49 da la
+lescha davart la relaziun da lavur da las collavuraturas e dals collavuraturs
+dal chantun Grischun (lescha dal persunal, LP) 2)
+relaschada da la regenza ils 12 da december 2006
+
 I.
 
-Champ d'applicaziun, cundiziuns da basa e cumpetenza
+Champ d'applicaziun, cundiziuns generalas
+e cumpetenza
 
-Art.
+Art. 1
+1
+Questa ordinaziun regla il temp da lavur da las collavuraturas e dals col- Champ
+d'applicaziun
+lavuraturs chantunals tenor l'artitgel 3 alinea 1 LP 3).
+2
+Ils instituts chantunals autonoms e las dretgiras chantunalas pon relaschar autras regulaziuns equivalentas per lur collavuraturas e per lur collavuraturs.
+Art. 2
+Ils posts da servetsch, ils instituts chantunals autonoms e las dretgiras Instanzas
+chantunalas valan sco instanzas cumpetentas. Ils secretariats dal departa- cumpetentas
+ment han il medem status sco ils posts da servetsch.
+2
+Las instanzas cumpetentas fixeschan las furmas da temp da lavur e pon
+tscherner soluziuns adattadas e restrenscher las regulaziuns da questa ordinaziun en il rom da las suandantas disposiziuns, sch'igl èn avant maun interess surordinads.
+3
+L'uffizi da persunal e d'organisaziun (UPO) cusseglia las instanzas cumpetentas en dumondas da princip.
+1
+
+Art. 3
+1
+Areguard il temp sto la prestaziun da lavur vegnir concepida tenor las Cundiziuns
+pretensiuns da las incumbensas che ston vegnir ademplidas. Ils interess da generalas
+la clientella externa ed interna han la preferenza envers ils interess dal
+team, ils interess dal team han la preferenza envers ils interess da las collavuraturas e dals collavuraturs.
+
+1) DG 110.100
+2) DG 170.400
+3) DG 170.400
+
+1-1-2007
 
 1
 
-Champ d'applicaziun
+170.415
 
-1 Quest reglament vala per tut ils collavuraturs ch'èn numnads en l'artitgel 1a alineas 1 e 2 OP 2 .
-2
-
-3 Las dretgiras chantunalas, la cumissiun administrativa da l'institut d'assicuranza sociala dal chantun Grischun, da
-
-l'institut d'assicuranza d'edifizis e da la cassa per donns elementars sco er il cussegl da scola dal center da furmaziun
-per la sanadad ed ils fatgs socials pon fixar autras regulaziuns equivalentas per lur collavuraturs.
-Art.
+Ordinaziun davart il temp da lavur
+Las collavuraturas ed ils collavuraturs n'han nagin dretg sin ina tscherta
+furma da temp da lavur.
 
 2
-
-Cundiziuns da basa
-
-1 La prestaziun temporala da lavur sto vegnir drizzada tenor las pretensiuns da las incumbensas che ston vegnir
-
-ademplidas. Ils interess da la clientella externa ed interna han la preferenza envers ils interess da la gruppa, ils interess
-da la gruppa envers quels dals collavuraturs.
-2 Ils collavuraturs n'han nagin dretg d'ina furma determinada dal temp da lavur.
-
-Art.
-
-3
-
-Instanzas cumpetentas
-
-1 Ils posts da servetsch superiurs, las clinicas superiuras, ils manaschis superiurs, ils instituts superiurs e las dretgiras
-
-superiuras valan sco instanzas cumpetentas.
-2 En il rom da las sequentas disposiziuns pon ellas u els prevair schliaziuns adattadas e restrenscher las regulaziuns da
-
-quest reglament, sch'igl existan interess surordinads.
-3 L'uffizi da persunal e d'organisaziun cusseglia las instanzas cumpetentas en dumondas fundamentalas.
 
 II.
+Temp da lavur
+
+Temp da lavur
+imputabel
 
 Disposiziuns generalas
 
-Art.
-
+Art. 4
+1
+Il temp da lavur sa drizza tenor l'artitgel 49 LP 1) sco er tenor ils relaschs
+spezials e tenor las regulaziuns spezialas.
+2
+Mintga onn communitgescha il UPO il temp da lavur regular a las
+instanzas cumpetentas.
+3
+Las manadras ed ils manaders dals posts da servetsch sco er las secretarias ed ils secretaris dals departaments repartan lur temp da lavur en moda
+independenta confurm a lur incumbensas. Per regla duain ellas ed els
+esser preschents durant ils temps da lavur fixads tenor l'artitgel 15 alinea
+1. Eventualas uras supplementaras na vegnan indemnisadas ni tras temp
+liber ni tras il pajament dal salari, mabain valan sco cumpraisas en il
+salari.
+Art. 5
+1
+Absenzas pajadas – sco vacanzas, servetsch militar, servetsch da protecziun civila, servetsch militar feminin, servetsch civil e servetsch da la
+crusch cotschna, scolaziun u furmaziun supplementara pajada, accident,
+malsogna e congedi pajà – vegnan messas a quint al temp da lavur en la
+dimensiun dal temp da lavur regular.
+2
+Per la lavur tenor in plan da lavur vala la suandanta regulaziun: Absenzas
+pajadas betg planisablas – sco malsogna, accident e congedis curts – vegnan messas a quint al temp da lavur ensemen cun il temp da lavur regular
+tenor il plan da lavur. Sche talas absenzas duran pli ditg ch'il temp previs
+en il plan da lavur, vala l'alinea 1.
+3
+Per motivs da l'organisaziun dal manaschi po l'instanza cumpetenta divergiar da las disposiziuns tenor ils alineas 1 e 2.
 4
+Visitas tar la media u tar il medi e tar la dentista u tar il dentist sco er terapias che vegnan ordinadas da la media u dal medi valan sco absenzas
+pajadas. I vegn messa a quint la durada effectiva da l'absenza, dentant maximalmain 2 uras per di. Visitas tar la media u tar il medi che vegnan chaschunadas tras accidents da lavur sco er terapias che vegnan ordinadas da
+la media u dal medi e che duran pli ditg, pon las superiuras ed ils
+superiurs metter a quint sco temp da lavur. La durada da l'absenza che
+vegn messa a quint na dastga dentant betg surpassar la media dal temp da
+lavur regular per di.
 
-Temp da lavur
-
-Il temp da lavur sa drizza tenor l'artitgel 43 dal OP 4 e tenor ils decrets ed ils reglaments spezials.
-Art.
-
-5 5
-
-Temp da manaschi
-
-Il temp da manaschi da glindesdi a venderdi dura da las 06.30 fin las 19.30. Davart excepziuns motivadas tras il
-manaschi, sco la lavur tenor plan da lavur, la lavur en squadras e da notg sco er la lavur a las fins d'emna, decida
-l'instanza cumpetenta.
-Art.
-
-6
-
-Cuntanschibladad per telefon
-
-1 La cuntanschibladad per telefon sto vegnir garantida almain da las 08.00 fin las 12.00 e da las 13.30 fin las 17.00.
-2
-
-6 En la centrala da telefon da l'administraziun chantunala sto la cuntanschibladad per telefon vegnir garantida da las
-
-07.30 fin las 12.00 e da las 13.30 fin las 17.30, il venderdi suentermezdi fin las 17.00.
-Art.
-
-7 7
-
-Uras d'avertura
-
-1 Ils posts da servetsch reglan las uras d'avertura per il traffic regular da public betg annunzià tenor ils basegns da la
-
-clientella. Per regla valan almain las sequentas uras d'avertura:
-glindesdi fin venderdi da las 08.00 fin las 11.30 e da las 14.00 fin las 16.30.
-2 Tenor pussaivladad ston clients vegnir retschets er dador las uras d'avertura.
-
-Art.
-
-8
-
-Firads
-
-1 Sco firads valan Bumaun, Venderdi sontg, glindesdi da Pasca, Ascensiun, glindesdi da Tschuncaisma, il 1. d'avust, il di
-
-da Nadal e Son Steffan (firà da Nadal). Sche quests firads na pon betg vegnir retratgs per motivs da manaschi, alura
-exista il dretg da cumpensaziun cun temp liber. Firads che crodan en las vacanzas na vegnan betg quintads sco
-vacanzas.
-
-2 Ils firads locals fixads da las vischnancas valan, cun la resalva dals interess da manaschi, per ils collavuraturs ch'han là
-
-lur lieu da servetsch. Exclus da questa regulaziun èn ils collavuraturs dals instituts e dals manaschis.
-3 Per motivs da manaschi pon ils collavuraturs vegnir engaschads en auters lieus durant ils firads locals.
-4 Sche firads locals crodan en las vacanzas, na pon els betg vegnir retratgs ordavant u pli tard, mabain valan sco
-
-vacanzas.
-Art.
-
-9
-
-Mezs dis libers da lavur e dis da lavur pli curts
-
-1 Ils suentermezdis da Gievgia sontga e dals 24 da december èn libers da lavur. Sch'els crodan en las vacanzas, alura
-
-na vegnan els betg quintads sco vacanzas.
-2 Il di avant l'Ascensiun vegn la lavur smessa a las 16.00. Sche quest di croda en las vacanzas, alura vegn el quintà sco
-
-in entir di da vacanzas.
-Art.
-
-10
-
-Pausa da mezdi, pausas da lavur
-
-1 La pausa da mezdi munta almain a 30 minutas. Excepziunalmain po vegnir permessa u ordinada ina pausa da mezdi
-
-pli curta.
-2 La pausa da lavur che po vegnir quintada sco temp da lavur munta a maximalmain 15 minutas per mez di da lavur.
-
-Art.
-
-11
-
-Uras supplementaras
-
-8 Sco uras supplementaras valan sulettamain uras da lavur ordinadas dal superiur u uras da lavur renconuschidas per
-mais dador il temp da manaschi ordinari.
-1
-
-2 Uras supplementaras pon vegnir cumpensadas cun temp liber da medema durada. Sche la cumpensaziun cun temp
-
-liber nun è pussaivla, alura munta la bunificaziun finanziala en cas d'occupaziun a temp cumplain per ura supplementara
-ad 1/183 da la paja fundamentala mensila. Ella vegn fixada senza supplement da l'instanza cumpetenta suenter avair
-consultà l'uffizi da persunal e d'organisaziun.
-3 Davart la prestaziun, la retratga e la bunificaziun d'uras supplementaras sto vegnir manada ina controlla; quella sto
-
-vegnir visada dals superiurs.
-Art.
-1
-
-12
-
-Menus da temp da lavur
-
-9 Premess ch'il manaschi dal servetsch permetta quai, pon persunas occupadas a temp cumplain eleger cun la
-
-lubientscha da l'instanza cumpetenta in dals sequents menus da temp da lavur:
-menu
-
-temp da lavur per emna
-en uras
-
-+ dis da cumpensaziun
-pajament en procents
-(supplementarmain als 5
-dis da cumpensaziun gia
-existents tenor art. 43 al. 1
-dal OP)
-
-1
-
-43
-
---
-
-100
+1) DG 170.400
 
 2
 
-43
+1-1-2007
 
+Ordinaziun davart il temp da lavur
+
+170.415
+
+En il servetsch extern sto vegnir registrà il temp da lavur ch'è effectivamain vegnì prestà entaifer il temp da manaschi. Quel vegn mess a quint
+cun maximalmain 11 uras per in di entir e cun maximalmain 5 1/2 uras per
+in mez di. Il temp da viadi davent dal lieu da lavur al lieu d'acziun respectiv ed enavos vala sco temp da lavur. Sch'il lieu d'acziun sa chatta pli datiers dal lieu da domicil da la collavuratura u dal collavuratur, vegn mess a
+quint sco temp da lavur il temp da viadi davent dal lieu da domicil al lieu
+d'acziun. La visita da dietas en l'atgna branscha vala sco servetsch extern.
 5
 
-98,02
+Art. 6
+Il temp da manaschi da glindesdi fin venderdi dura da las 06.00 fin las Temp da
+20.00. Davart excepziuns ch'èn motivadas tras il manaschi – sco lavur te- manaschi
+nor plan da lavur, lavur en squadras, lavur da notg e lavur durant las fins
+d'emna – decida l'instanza cumpetenta.
+Art. 7
+1
+La cuntanschibladad per telefon sto vegnir garantida almain da las 08.00 Cuntanschibladad
+per telefon
+fin las 12.00 e da las 13.30 fin las 17.00.
+2
+En la centrala da telefon da l'administraziun chantunala sto la
+cuntanschibladad per telefon vegnir garantida da las 07.30 fin las 12.00 e
+da las 13.30 fin las 17.30, il venderdi suentermezdi fin las 17.00.
+Art. 8
+1
+Ils posts da servetsch reglan las uras d'avertura per il traffic da clientella Uras d'avertura
+regular betg annunzià, e quai tenor ils basegns da la clientella. Per regla
+valan almain las suandantas uras d'avertura:
+glindesdi fin venderdi da las 08.00 fin las 11.30 e da las 14.00 fin las
+16.30.
+2
+Tenor pussaivladad sto la clientella vegnir servida er ordaifer las uras
+d'avertura.
+Art. 9
+1
+Sco firads valan Bumaun, il Venderdi sontg, il glindesdi da Pasca, Firads
+Ascensiun, il glindesdi da Tschuncaisma, il 1. d'avust, il di da Nadal e Son
+Steffan. Sche quests firads na pon betg vegnir retratgs per motivs dal
+manaschi, exista in dretg sin cumpensaziun cun temp liber. Firads che
+crodan en las vacanzas na vegnan betg mess a quint sco vacanzas.
+2
+Ils firads locals supplementars che vegnan designads da las vischnancas
+valan – cun resalva dals interess dal manaschi – per las collavuraturas e
+per ils collavuraturs che han là lur lieu da lavur. Exceptads da quai èn las
+collavuraturas ed ils collavuraturs dals stabiliments e dals manaschis.
+3
+Per motivs dal manaschi pon las collavuraturas ed ils collavuraturs vegnir engaschads en auters lieus durant ils firads locals.
+1-1-2007
 
 3
 
-43
+170.415
 
-10
-
-96,04
+Ordinaziun davart il temp da lavur
+Sche firads locals crodan en las vacanzas, na pon els betg vegnir retratgs
+ordavant u pli tard, mabain valan sco vacanzas.
 
 4
 
+Dis libers da
+lavur e dis da
+lavur scursanids
+
+Pausa da mezdi,
+pausas da lavur
+
+Uras supplementaras
+
+Art. 10
+Ils suentermezdis da la Gievgia sontga e dals 24 da december èsi liber.
+Sche quels suentermezdis crodan en las vacanzas, na vegnan els betg mess
+a quint sco vacanzas.
+2
+Il di avant l'Ascensiun vegn la lavur terminada a las 16.00. Uschia sa reducescha il temp da lavur regular da quest di per 2 uras. Sche quest di croda en las vacanzas, vegn l'absenza messa a quint cun in entir di.
+3
+Ils 5 dis libers tenor l'artitgel 49 alinea 1 LP 1) sa cumponan dals 2 da
+schaner, da l'avantmezdi dals 24 da december, sco er dals 31 da december.
+Sche quests dis crodan sin in di liber da lavur, fixescha il UPO la cumpensaziun suenter avair consultà il departament da finanzas e vischnancas. Ils
+ulteriurs 2 1/2 dis vegnan fixads da las collavuraturas e dals collavuraturs
+en enclegientscha cun las superiuras e cun ils superiurs.
+1
+
+Art. 11
+1
+La pausa da mezdi importa almain 30 minutas. Excepziunalmain po vegnir permessa u ordinada ina pausa da mezdi pli curta.
+2
+La pausa da lavur che po vegnir messa quint sco temp da lavur importa
+maximalmain 15 minutas per mintga mez di da lavur.
+Art. 12
+Sco uras supplementaras valan mo uras da lavur che vegnan ordinadas
+da la superiura u dal superiur ubain uras da lavur ch'èn renconuschidas
+mintga mais ordaifer il temp da manaschi ordinari tenor l'artitgel 6.
+2
+Uras supplementaras pon vegnir cumpensadas cun temp liber da
+medema durada. Sche la cumpensaziun cun temp liber n'è betg pussaivla,
+importa l'indemnisaziun finanziala – tar in'occupaziun a temp cumplain –
+1/183 dal salari da basa mensil per mintga ura supplementara.
+3
+Sch'i vegn concedì in supplement finanzial, crodan eventuals supplements per la lavur da notg e da dumengia.
+4
+Tar las furmas da temp da lavur dal "temp da lavur fix" tenor l'artitgel 17
+e dal "temp da lavur per onn" tenor ils artitgel 18 ss. po vegnir divergià da
+questa disposiziun.
+5
+Davart la prestaziun, davart la retratga e davart l'indemnisaziun d'uras
+supplementaras sto vegnir manada ina controlla. Quella sto vegnir visada
+da las superiuras e dals superiurs.
+1
+
+1) DG 170.400
+
+4
+
+1-1-2007
+
+Ordinaziun davart il temp da lavur
+
+170.415
+
+Art. 13
+1
+Sch'il manaschi da lavur permetta quai, pon persunas ch'èn occupadas a Menus da temp
+temp cumplain tscherner – cun il consentiment da l'instanza cumpetenta – da lavur
+in dals suandants menus da temp da lavur:
+temp da lavur
+dis da vacanzas
+salarisaziun
+menu
+per emna en uras
+supplementars
+en pertschients
+1
+43
+–
+100
+2
+43
+5
+98,02
+3
+43
+10
+96,04
+4
 42
-
---
-
+–
 97,67
-
 5
-
 42
-
 5
-
 95,69
-
 6
-
 42
-
 10
-
 93,71
-
 7
-
 41
-
---
-
+–
 95,34
-
 8
-
 41
-
 5
-
 93,36
-
 9
-
 41
-
 10
-
 91,38
-
 10
-
 40
-
---
-
+–
 93,01
-
 11
-
 40
-
 5
-
 91,03
-
-5 dis da cumpensaziun = 1,98 % reducziun da paja
-1 ura da lavur per emna = 2,33 % reducziun da paja
-
-2 La calculaziun da quests menus da temp da lavur sa basa sin in temp da lavur per emna da 43 uras. En cas d'autras
-
-regulaziuns dal temp da lavur ston vegnir adattadas correspundentamain las calculaziuns dals menus da temp da lavur.
-3 Il menu da temp da lavur ch'è vegnì tschernì ina giada vala almain per in onn chalendar e na po per regla betg vegnir
-
-midà tranteren. Senza ch'i vegnia fatg ina autra proposta vegn el manà vinavant l'onn sequent senza midadas.
-4 ... 10
+12
+40
+10
+89,05
+5 dis da vacanzas = reducziun dal salari dad 1,98 pertschient
+1 ura da lavur per emna = reducziun dal salari da 2,33 pertschient
+2
+La calculaziun da quests menus da temp da lavur sa basa sin in temp da
+lavur da 43 uras per emna. En cas d'autras regulaziuns dal temp da lavur
+ston vegnir adattadas correspundentamain las calculaziuns dals menus da
+temp da lavur.
+3
+Il menu da temp da lavur ch'è vegnì tschernì ina giada vala almain per in
+onn chalendar e na po per regla betg vegnir midà tranteren. Sch'i na vegn
+betg fatg in'autra proposta, vegn el manà vinavant l'onn suandant senza
+midadas.
 
 III.
 
-Furmas dal temp da lavur
+Furmas da temp da lavur
 
 1.
 
 TEMP DA LAVUR FLEXIBEL
 
-Art.
+Art. 14
+Il temp da lavur flexibel pussibilitescha a las collavuraturas ed als collavu- Intent
+raturs da fixar sezs il temp da lavur en il rom da questa ordinaziun.
 
-13
+1-1-2007
 
-Intent
+5
 
-Il temp da lavur flexibel pussibilitescha als collavuraturs da fixar sezs il temp da lavur en il rom dal reglament.
-Art.
+170.415
+
+Temp da lavur
+flexibel e temp da
+lavur fixà
+
+Ordinaziun davart il temp da lavur
+
+Art. 15
 1
-
-14
-
-Temp da lavur fixà e temp da lavur flexibel
-
-11 I valan ils sequents temps da lavur fixads e flexibels:
+I valan ils suandants temps da lavur flexibels e temps da lavur fixads:
+temps da lavur flexibels:
+da las 06.00 fin las 08.30
+da las 11.00 fin las 14.00
+da las 16.30 fin las 20.00
 
 temps da lavur fixads:
-08.30 fin las 11.00
-14.00 fin las 16.30
+da las 08.30 fin las 11.00
+da las 14.00 fin las 16.30
 
-temps da lavur flexibels:
-06.30 fin las 08.30
-11.00 fin las 14.00
-16.30 fin las 19.30
-
-Exceptà da quai è il venderdi suentermezdi; alura dura il temp da lavur fixà da las 14.00 fin las 16.00 ed il temp da lavur
-flexibel da las 16.00 fin las 19.30.
-2 Durant ils temps da lavur fixads ston da princip esser preschents tut ils collavuraturs. Ils superiurs pon permetter
-
-sortidas privatas motivadas durant ils temps da lavur fixads.
-3 Aifer ils temps flexibels pon ils collavuraturs fixar libramain il cumenzament e la fin da la lavur.
-
-Art.
-1
-
-15
-
-Saldo dal temp da lavur flexibel, temp da lavur che po vegnir quintà
-
-12 Il saldo dal temp da lavur flexibel resulta dal temp da lavur che po vegnir quintà mintga di reducì per il temp da lavur
-
-regular tenor l'artitgel 4. Il dabun u il deficit persunal da temp ch'è mintgamai da transponer la fin dal mais na dastga betg
-surpassar 50 uras en tut. En cas excepziunals motivads pon ils superiurs dauzar il dabun u il deficit da temp che sto
-vegnir transponì ad enfin 80 uras.
-2 Sco temp da lavur che po vegnir quintà vala il temp da lavur prestà, inclusiv las absenzas pajadas.
-3 Absenzas pajadas, sco vacanzas, servetsch militar e da protecziun civila, servetsch militar da las dunnas, servetsch
-
-civil e da la crusch cotschna, perfecziunament pajà u furmaziun supplementara pajada, dietas, accident, malsogna e
-congedi pajà, vegnan quintadas en la dimensiuns dal temp da lavur regular.
-13 Per visitas tar il medi e tar il dentist vegn quintà sulettamain il temp che croda tranter las 08.00 e las 18.00,
-maximalmain però duas uras. En cas da visitas tar il medi che vegnan chaschunadas tras in accident da lavur ed en cas
-da terapias che duran pli lung temp, pon ils superiurs quintar il temp da lavur regular che croda effectivamain or.
+Exceptà da quai è il venderdi suentermezdi. Là dura il temp da lavur fixà
+da las 14.00 fin las 16.00 ed il temp da lavur flexibel da las 16.00 fin las
+20.00.
+2
+Durant ils temps da lavur fixads ston da princip esser preschents tut las
+collavuraturas e tut ils collavuraturs. Las superiuras ed ils superiurs pon
+permetter sortidas privatas motivadas durant ils temps da lavur fixads.
+3
+Entaifer ils temps da lavur flexibels pon las collavuraturas ed ils collavuraturs fixar libramain il cumenzament e la fin da la lavur.
 4
+Sche cundiziuns externas giustifitgeschan quai, pon las instanzas cumpetentas divergiar dals temps da lavur flexibels e dals temps da lavur fixads.
 
-5 En il servetsch extern sto vegnir registrà il temp da lavur prestà effectivamain. Quest temp da lavur vegn quintà cun
+Saldo dal temp da
+lavur flexibel
 
-maximalmain diesch uras per in di entir e cun maximalmain tschintg uras per in mez di. Il temp da lavur prestà ultra da
-quai croda per regla senza ulteriur dretg.
 6
 
-14 Il saldo da temp da lavur flexibel po vegnir cumpensà, en enclegientscha cun il superiur, cun temp liber da
+Art. 16
+Il saldo dal temp da lavur flexibel resulta dal temp da lavur che po vegnir
+mess a quint mintga di minus il temp da lavur regular tenor l'artitgel 4. Il
+dabun u il deficit persunal da temp che sto mintgamai vegnir transferì la
+fin dal mais na dastga betg surpassar 50 uras. En cas excepziunals motivads pon las superiuras ed ils superiurs auzar fin ad 80 uras il dabun u il
+deficit da temp che sto vegnir transferì.
+2
+Il saldo dal temp da lavur flexibel sto da princip vegnir cumpensà durant
+il temp da lavur flexibel. Sche la situaziun dal manaschi permetta quai, po
+il saldo dal temp da lavur flexibel vegnir cumpensà – en enclegientscha
+cun las superiuras e cun ils superiurs – cun temp liber d'entirs dis u da
+mezs dis. Per mintga onn chalendar dastgan vegnir retratgs maximalmain
+5 entirs dis da lavur. Per motivs dal manaschi, cunzunt tar grondas variaziuns dal quantum da lavur, pon las superiuras ed ils superiurs ordinar u
+permetter fin 15 dis da cumpensaziun.
+3
+Avant che la relaziun da lavur finescha, ston deficits da temp vegnir
+cumpensads. En cas d'in eventual saldo restant negativ vegn reducì u vegn
+pretendì enavos proporziunalmain il salari. Dabuns da temp che n'èn betg
+vegnids cumpensads fin il mument da l'extrada crodan senza
+indemnisaziun.
+1
 
-mintgamai in entir u in mez di. Per onn chalendar dastgan vegnir retratgs sin il pli tschintg entirs dis da lavur. Per motivs
-da manaschi, surtut tar grondas fluctuaziuns da lavur, pon ils superiurs ordinar u permetter fin quindesch dis da
-cumpensaziun.
-7 Avant che la relaziun da lavur vegnia schliada, ston deficits da temp vegnir egualisads. Dabuns da temp che n'èn betg
+1-1-2007
 
-egualisads il mument da l'extrada crodan senza bunificaziun.
+Ordinaziun davart il temp da lavur
 
 2.
-Art.
 
-TEMP DA LAVUR FIX E TEMP DA LAVUR EN GRUPPA
-16
+170.415
 
-Temp da lavur fix
+TEMP DA LAVUR FIX
+E TEMP DA LAVUR EN GRUPPA
 
-Per motivs organisatoris u per auters motivs da manaschi po l'instanza cumpetenta fixar il cumenzament e la fin da la
-lavur per sectur u individualmain.
-Art.
-
-17
-
-Temp da lavur en gruppa
-
-L'instanza cumpetenta po permetter ad ina gruppa da lavur da fixar libramain la planisaziun da la lavur, la repartiziun da
-las vacanzas ed il barat da lavur a curta vista. A la gruppa da lavur pon vegnir fatgas pretensiuns pertutgant ils temps da
-preschientscha.
+Art. 17
+1
+Per motivs organisatorics u per auters motivs dal manaschi po l'instanza Temp da lavur
+temp da lavur
+cumpetenta fixar il cumenzament e la fin da la lavur per mintga sectur u fix,
+en gruppa
+en moda individuala.
+2
+L'instanza cumpetenta po permetter ad ina gruppa da lavur da concepir
+libramain la planisaziun da la lavur, la planisaziun da las vacanzas ed il
+barat da lavur a curta vista. A la gruppa da lavur pon vegnir fatgas cundiziuns areguard las uras da preschientscha.
 
 3.
-Art.
 
 TEMP DA LAVUR PER ONN
-18
 
+Art. 18
+1
+Tar il temp da lavur per onn importa il spazi da temp per far il rendaquint Basa, intent
+dal temp da lavur in entir onn.
+2
+Cun il temp da lavur per onn duai vegnir cuntanschida ina flexibilitad
+uschè gronda sco pussaivel tar la concepziun dal temp da lavur. Il temp da
+lavur duai vegnir adattà ad eventualas variaziuns da la chargia da lavur
+durant l'onn sco er als differents basegns da las collavuraturas e dals
+collavuraturs.
+Art. 19
+La basa per lavurar tenor il temp da lavur per onn è il temp da lavur regu- Temp da lavur
+lar per onn che correspunda al grad d'occupaziun. Il temp da lavur regular regular per onn
+per onn po vegnir prestà entaifer main che 12 mais u cun differents pensums parzials durant in onn chalendar. La cumpensaziun dal temp po vegnir retratga en moda coerenta.
+Art. 20
+1
+Il temp da lavur per onn ch'è vegnì concludì sto vegnir prestà entaifer in Transferiment
+onn chalendar. Il transferiment dal saldo ha per regla lieu la fin da decem- annual dal saldo
+ber. Suenter avair consultà il UPO ed en cas da basegn po l'instanza cumpetenta fixar in'autra data adattada per transferir il saldo.
+2
+Tar collavuraturas e tar collavuraturs che lavuran a temp cumplain ed a
+temp parzial dastga il transferiment dal saldo importar maximalmain +50
+uras respectivamain –50 uras. Dabuns da temp che surpassan 50 uras
+scadan. Debits da temp da passa 50 uras vegnan cumpensads cun deducir
+il salari. En cas excepziunals po l'instanza cumpetenta – suenter avair
+tadlà il UPO – fixar questas valurs da referenza sin +/– 100 uras.
+
+1-1-2007
+
+7
+
+170.415
+
+Finiziun da la
+relaziun da lavur
+
+Uras da
+preschientscha
+
+Salarisaziun
+
+Ordinaziun davart il temp da lavur
+
+Art. 21
+Avant che finir la relaziun da lavur sto da princip vegnir cumpensà il saldo
+d'uras positiv u negativ. In saldo positiv vegn indemnisà en daners e senza
+supplements, sch'i n'è – pervia da motivs da la lavur, pervia da malsogna u
+pervia d'accident – betg stà pussaivel da reducir il surpli d'uras fin tar l'extrada. En cas d'in eventual saldo restant negativ vegn reducì u vegn pretendì enavos proporziunalmain il salari.
+Art. 22
+1
+Las instanzas cumpetentas fixeschan las uras da preschientscha, durant
+las qualas las collavuraturas ed ils collavuraturs ston esser preschents.
+2
+Las collavuraturas ed ils collavuraturs pon fixar sezs l'ulteriur temp da
+lavur.
+Art. 23
+La salarisaziun succeda per regla en ratas mensilas egualas.
+
+4.
 Intent
 
-Cun il temp da lavur per onn vegnan tschiffadas oravant tut grondas fluctuaziuns dal volumen da lavur. Il temp da lavur
-per onn po vegnir applitgà per persunas occupadas a temp parzial, en il cas excepziunal motivà er per persunas
-occupadas a temp cumplain.
-Art.
+Art. 24
+Per motivs dal manaschi pon las instanzas cumpetentas tscherner furmas
+da temp da lavur che divergeschan dals artitgels 14 fin 23, e quai sa referind ad in sectur u ad ina persuna. Las disposiziuns spezialas da questas
+furmas da temp da lavur – sco temp da lavur variabel ch'è orientà a la capacitad, lavur en squadras e lavur da notg, job-sharing u lavur a chasa –
+ston vegnir fixadas ensemen cun il UPO.
 
-19
-
-Temp da lavur regular, temp da lavur che po vegnir quintà
-
-1 La basa per lavurar tenor il temp da lavur per in onn furma il temp da lavur regular annual che correspunda al grad
-
-d'occupaziun. Il temp da lavur regular po vegnir prestà en main che dudesch mais. La cumpensaziun dal temp po vegnir
-retratga en ina giada.
-2 Il temp da lavur durant ina emna dastga per regla importar maximalmain 50 uras.
-3 Absenzas pajadas planisablas, sco vacanzas, servetsch militar e da protecziun civila, servetsch militar da las dunnas,
-
-servetsch civil e da la crusch cotschna, perfecziunament pajà u furmaziun supplementara pajada, dietas e congedi pajà,
-vegnan quintadas cun il temp da lavur regular per di en la media annuala. Absenzas pajadas na planisablas, sco
-malsogna, accident e congedis curts, vegnan quintadas cun il temp da lavur regular tenor il plan da lavur, premess ch'in
-tal exista. Sche talas absenzas duran pli ditg che quai ch'il plan da lavur prevesa u sch'in tal n'exista betg, alura vegnan
-ellas quintadas tenor il temp da lavur regular per di en la media annuala.
-4 L'instanza cumpetenta po, per motivs da l'organisaziun da manaschi, divergiar da las disposiziuns tenor l'alinea 3.
-
-Art.
-
-20
-
-Pajament
-
-Il pajament succeda per regla en ratas regularas per mais. L'onn d'entrada e d'extrada sto vegnir cumpensà l'ultim
-pajament da la paja en proporziun da la prestaziun da lavur prestada fin alura cun il temp da lavur regular per onn. Empè
-d'ina cumpensaziun da la paja l'onn d'entrada po vegnir transponì il dabun u deficit persunal da temp sin l'onn chalendar
-sequent.
-
-4. AUTRAS FURMAS DA TEMP DA LAVUR
-Art.
-
-21
-
-Intent
-
-Las instanzas cumpetentas obtegnan la cumpetenza d'eleger, per motivs da manaschi, furmas da temp da lavur
-differentas dals artitgels 13 fin 20 en reguard al sectur u a la persuna. Las disposiziuns spezialas da questas furmas da
-temp da lavur, sco temp da lavur variabel orientà a la capacitad, lavur en squadras e lavur da notg, job-sharing u lavur a
-chasa, ston vegnir fixadas ensemen cun l'uffizi da persunal e d'organisaziun.
 IV.
-Art.
+Registraziun dal
+temp
+
+Controlla da
+preschientscha
+e d'absenza
+
+8
+
+AUTRAS FURMAS DA TEMP DA LAVUR
 
 Controlla, responsabladad e sancziuns
-22
 
-Registraziun dal temp
+Art. 25
+1
+La regenza fixescha ils princips per la registraziun dal temp e da las prestaziuns.
+2
+Il UPO relascha in mussavia per registrar il temp da lavur e po dar directivas administrativas.
+3
+Las manadras ed ils manaders dals posts da servetsch sco er las secretarias ed ils secretaris dals departaments vegnan liberads da la registraziun
+dal temp.
+Art. 26
+1
+Las instanzas cumpetentas han da manar ina controlla da preschientscha
+e d'absenza tenor las directivas dal UPO. En questa controlla ston vegnir
 
-L'uffizi da persunal e d'organisaziun relascha in mussavia per registrar il temp da lavur, communitgescha il temp da lavur
-regular annual a las instanzas cumpetentas e po dar directivas administrativas.
-Art.
+1-1-2007
 
-23
+Ordinaziun davart il temp da lavur
 
-Controlla da preschientscha ed absenza
+170.415
 
-1 Las instanzas cumpetentas han da manar ina controlla da preschientscha e d'absenza tenor las directivas da l'uffizi da
+enumerads tut las collavuraturas e tut ils collavuraturs cun in salari mensil
+e cun ina durada d'engaschament da passa trais mais.
+2
+La controlla da preschientscha e d'absenza sto vegnir concludida mintga
+mais chalendar e sto vegnir inoltrada al UPO fin il pli tard ils 10 dal mais
+suandant. Il UPO po dispensar singuls secturs da questa obligaziun, sch'i
+vegn manà in plan da lavur u sch'i vegnan fatgas controllas equivalentas
+sumegliantas.
+Art. 27
+Surpassaments da las disposiziuns davart il temp da lavur vegnan cha- Sancziuns
+stiads cun mesiras directivas tenor il dretg da persunal. Disposiziuns davart il temp da lavur che vegnan surpassadas intenziunadamain vegnan
+chastiadas rigurusamain e pon manar – senza smanatschas precedentas –
+fin a la relaschada.
 
-persunal e d'organisaziun.
-2 La controlla da preschientscha ed absenza sto vegnir concludida mintga mais chalendar e sto vegnir inoltrada a l'uffizi
-
-da persunal e d'organisaziun fin il pli tard ils 10 dal mais sequent. Quel uffizi po dispensar singuls secturs da questa
-obligaziun, sch'i vegn manà in plan da lavur u sch'i vegnan fatgas controllas equivalentas sumegliantas.
-Art.
-
-24
-
-Responsabladad
-
-Ultra dals collavuraturs èn las instanzas cumpetentas ed ils superiurs responsabels ch'i vegnian observadas las
-disposiziuns e las directivas respectivas da quest reglament.
-Art.
-
-25
-
-Sancziuns
-
-Surpassaments da las disposiziuns davart il temp da lavur vegnan chastiads cun mesiras directivas tenor il OP 15 .
-Surpassaments intenziunads cunter las disposiziuns davart il temp da lavur ston vegnir chastiads rigurusamain e pon
-manar a la relaschada senza smanatscha precedenta.
 V.
 
 Disposiziuns finalas
 
-Art.
+Art. 28
+Il supplement da salari tenor l'artitgel 12 alinea 2 vala per uras supplemen- Disposiziun
+transitorica
+taras che vegnan prestadas a partir dal 1. da schaner 2007.
+Art. 29
+Questa ordinaziun entra en vigur il medem mument sco la lescha dal per- Aboliziun dal
+vertent,
+sunal (LP) e remplazza cun quest termin il reglament per il temp da lavur dretg
+entrada en vigur
+dals collavuraturs dal chantun Grischun dals 23 da december 1997 1).
 
-26
+1) CUL 1997, 4014 e CUL 2001, FUC 2001_1106
 
-Aboliziun dal dretg vertent
-
-Cun l'entrada en vigur da quest reglament vegnan abolids il reglament per il temp da lavur dals collavuraturs dal chantun
-Grischun (reglament davart il temp da lavur) dals 21 da december 1987 16 ed il reglament davart il temp da lavur flexibel
-(reglament da TELF) dals 21 da december 1987 17 .
-Art.
-
-27
-
-Entrada en vigur
-
-1 Quest reglament entra en vigur il 1. da mars 1998 cun la resalva da l'alinea 2.
-2 Ils artitgels 13 fin 15 alinea 5 ed ils artitgels 15 alinea 7 fin 21 entran en vigur cun l'introducziun en etappas da las
-
-novas furmas da temps da lavur en ils posts da servetsch.
-annotaziun finala
-1
-
-DG 170.400
-
-2
-
-DG 170.400
-
-3
-
-versiun tenor l'art. 23 cifra 2 da l'ordinaziun tar la lescha davart lieus da scolaziun en ils fatgs da la sanadad e socials,
-DG 432.010; entra en vigur il 1. da december 2004
-
-4
-
-DG 170.400
-
-5
-
-versiun tenor CR dals 20 da mars 2001
-
-6
-
-versiun tenor CR dals 20 da mars 2001
-
-7
-
-versiun tenor CR dals 20 da mars 2001
-
-8
-
-versiun tenor CR dals 20 da mars 2001
+1-1-2007
 
 9
-
-versiun tenor CR dals 20 da mars 2001
-
-10
-
-abolì tenor CR dals 20 da mars 2001
-
-11
-
-versiun tenor CR dals 20 da mars 2001
-
-12
-
-versiun tenor CR dals 20 da mars 2001
-
-13
-
-versiun tenor CR dals 20 da mars 2001
-
-14
-
-versiun tenor CR dals 20 da mars 2001
-
-15
-
-DG 170.400
-
-16
-
-CUL 1987, 1914 e CUL 1994, 3045
-
-17
-
-na betg cuntegnì en il DG
