@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/279"
 title: "Verordnung des ETH-Rates vom 15. März 2001 über das Personal im Bereich der Eidgenössischen Technischen Hochschulen (Personalverordnung ETH-Bereich, PVO-ETH)"
 short: "PVO-ETH"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/279/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-279-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/279/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-279-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des ETH-Rates
 über das Personal im Bereich der Eidgenössischen
 Technischen Hochschulen
 (Personalverordnung ETH-Bereich, PVO-ETH)1
-vom 15. März 2001 (Stand am 1. November 2005)
+vom 15. März 2001 (Stand am 27. Februar 2007)
 vom Bundesrat genehmigt am 25. April 2001
 
 Der ETH-Rat,
@@ -252,9 +252,9 @@ Art. 9
 Schutz der Persönlichkeit
 (Art. 4 Abs. 2 Bst. g BPG)
 
-1 Die beiden ETH und die Forschungsanstalten sorgen für ein Klima des persön-
+1 Die beiden ETH und die Forschungsanstalten sorgen für ein Klima des persönli-
 
-lichen Respekts und Vertrauens, das jede Diskriminierung ausschliesst.
+chen Respekts und Vertrauens, das jede Diskriminierung ausschliesst.
 2 Sie verhindern durch geeignete Massnahmen unzulässige Eingriffe in die Persön-
 
 lichkeit der einzelnen Mitarbeiterinnen und Mitarbeiter, unabhängig davon, von
@@ -369,10 +369,7 @@ d.
 
 die Durchführung des Personalgesprächs;
 
-e.15
-
-die Anwendung des Lohnsystems.
-
+e.15 die Anwendung des Lohnsystems.
 4 Der ETH-Rat wertet die Berichte aus und erstattet darüber dem Eidgenössischen
 
 Departement des Innern Bericht.
@@ -382,9 +379,9 @@ Art. 13
 
 (Art. 33 BPG)
 
-1 Der ETH-Rat, die beiden ETH und die Forschungsanstalten treffen alle erforder-
+1 Der ETH-Rat, die beiden ETH und die Forschungsanstalten treffen alle erforderli-
 
-lichen Massnahmen zur Sicherung einer intakten Sozialpartnerschaft.
+chen Massnahmen zur Sicherung einer intakten Sozialpartnerschaft.
 2 Der ETH-Rat, die beiden ETH und die Forschungsanstalten schliessen mit den
 
 Sozialpartnern periodisch eine Vereinbarung über die Zusammenarbeit und die
@@ -409,8 +406,7 @@ Stellenausschreibung
 schrieben.
 2 Wenn
 
-eine interne Ausschreibung eine ausreichende Wettbewerbssituation
-gewährleistet oder der rechtsgleiche Zugang zu einer Stelle nicht gefährdet ist, kann
+eine interne Ausschreibung eine ausreichende Wettbewerbssituation gewährleistet oder der rechtsgleiche Zugang zu einer Stelle nicht gefährdet ist, kann
 von einer öffentlichen Ausschreibung ausnahmsweise abgesehen werden. Die beiden
 ETH und die Forschungsanstalten regeln für ihren Bereich die Einzelheiten und die
 Kompetenzordnung.
@@ -636,8 +632,7 @@ Die Stelle wird aufgehoben.
 
 b.
 
-Das Aufgabengebiet der Mitarbeiterin oder des Mitarbeiters müsste in
-unzumutbarer Weise verändert werden.
+Das Aufgabengebiet der Mitarbeiterin oder des Mitarbeiters müsste in unzumutbarer Weise verändert werden.
 
 c.
 
@@ -778,8 +773,7 @@ Leistungsbeurteilung vorsehen; der Maximalbetrag der jeweiligen Funktionsstufe d
 b.
 
 Personalkategorien nach Artikel 19 Absatz 2 von den Absätzen 1–3 ausnehmen, wenn ein wesentlicher Zweck der Anstellung in der Ausbildung
-liegt; in diesem Fall richtet sich die Lohnentwicklung nach Artikel 35
-Absatz 1.
+liegt; in diesem Fall richtet sich die Lohnentwicklung nach Artikel 35 Absatz 1.
 
 6 Die beiden ETH und die Forschungsanstalten bezeichnen ein internes Organ, an
 
@@ -946,8 +940,7 @@ Arbeitsaussetzung bei voller Lohnfortzahlung.
 errechneten Geburt aussetzen.
 3 Die Hälfte des Mutterschaftsurlaubs kann nach Absprache mit der zuständigen
 
-Stelle in Form einer selbst gewählten Reduktion des vertraglich vereinbarten
-Beschäftigungsgrades bezogen werden. Arbeitet auch der Vater im ETH-Bereich, so
+Stelle in Form einer selbst gewählten Reduktion des vertraglich vereinbarten Beschäftigungsgrades bezogen werden. Arbeitet auch der Vater im ETH-Bereich, so
 können die Eltern diese Arbeitsaussetzung nach eigenem Ermessen aufteilen.
 4 Zur Aufnahme von Kindern bis zum sechsten Altersjahr und von behinderten
 
@@ -974,7 +967,7 @@ Art. 39
 Leistungen bei Berufsunfall
 (Art. 29 Abs. 1 BPG)
 
-1 Bei Invalidität als Folge eines Berufsunfalles oder einer gleichzustellenden Berufs-
+1 Bei Invalidität als Folge eines Berufsunfalls oder einer gleichzustellenden Berufs-
 
 krankheit besteht ein Anspruch auf:30
 a.
@@ -1470,12 +1463,11 @@ Art. 55
 Überstunden und Überzeit
 (Art. 17 BPG)
 
-1 Bei
+1 Bei ausserordentlicher Geschäftslast oder wegen dringender Arbeit kann die zu-
 
-ausserordentlicher Geschäftslast oder wegen dringender Arbeit kann die
-zuständige Stelle unter Wahrung einer angemessenen Frist Überstunden oder Überzeit anordnen oder bewilligen. Die zuständige Stelle plant mit den Mitarbeiterinnen
-und Mitarbeitern den Abbau angeordneter oder bewilligter Überstunden oder Überzeit.
-
+ständige Stelle unter Wahrung einer angemessenen Frist Überstunden oder Überzeit
+anordnen oder bewilligen. Die zuständige Stelle plant mit den Mitarbeiterinnen und
+Mitarbeitern den Abbau angeordneter oder bewilligter Überstunden oder Überzeit.
 2 Überstunden sind geleistete Arbeitsstunden, die über das wöchentlich festgesetzte
 
 Pensum bei Vollzeit- oder Teilzeitbeschäftigten hinausgehen, jedoch die gesetzliche
@@ -1519,19 +1511,17 @@ besonderer Vorschrift geheimzuhalten sind.
 2 Die Pflicht zur Verschwiegenheit bleibt auch nach Beendigung des Arbeitsver-
 
 hältnisses bestehen.
-3 Die
+3 Die Mitarbeiterinnen und Mitarbeiter dürfen sich bei Einvernahmen und in Ge-
 
-Mitarbeiterinnen und Mitarbeiter dürfen sich bei Einvernahmen und in
-Gerichtsverfahren als Partei, Zeuge oder Sachverständiger über Wahrnehmungen,
+richtsverfahren als Partei, Zeuge oder Sachverständiger über Wahrnehmungen, die
+sie aufgrund ihrer Aufgabe oder in Ausübung ihrer Funktion gemacht haben und die
 21
 
 172.220.113
 
 Bundespersonal
 
-die sie aufgrund ihrer Aufgabe oder in Ausübung ihrer Funktion gemacht haben und
-die sich auf ihre dienstlichen Aufgaben beziehen, nur äussern, wenn sie von der
-zuständigen Stelle dazu ermächtigt worden sind.
+sich auf ihre dienstlichen Aufgaben beziehen, nur äussern, wenn sie von der zuständigen Stelle dazu ermächtigt worden sind.
 
 5a. Kapitel: Verletzung arbeitsrechtlicher Pflichten41
 Art. 58
@@ -1582,8 +1572,7 @@ bei fahrlässig begangenen Pflichtverletzungen: Verwarnung, Verweis oder
 b.
 
 bei vorsätzlich oder grobfahrlässig begangenen Pflichtverletzungen: Massnahmen nach Buchstabe a und überdies eine Lohnkürzung bis zu 10 Prozent
-während längstens eines Jahres, eine Änderung der Arbeitszeit oder des
-Arbeitsortes.
+während längstens eines Jahres, eine Änderung der Arbeitszeit oder des Arbeitsortes.
 
 Eingefügt durch Ziff. I der V des ETH-Rates vom 24. März 2004, vom Bundesrat
 genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
@@ -1632,11 +1621,11 @@ Art. 59
 
 Zuständigkeiten
 
-1 Die
+1 Die beiden ETH und die Forschungsanstalten sorgen für die Einhaltung der Be-
 
-beiden ETH und die Forschungsanstalten sorgen für die Einhaltung der
-Bestimmungen des Bundesgesetzes vom 19. Juni 199248 über den Datenschutz
-(DSG) und der Verordnung vom 14. Juni 199349 zum Bundesgesetz über den Datenschutz (VDSG).
+stimmungen des Bundesgesetzes vom 19. Juni 199248 über den Datenschutz (DSG)
+und der Verordnung vom 14. Juni 199349 zum Bundesgesetz über den Datenschutz
+(VDSG).
 2 Die beiden ETH und die Forschungsanstalten bestimmen für ihren Bereich die
 
 zuständigen Stellen für die Bearbeitung:
@@ -1684,7 +1673,7 @@ Bundespersonal
 
 zur Einführung oder zu einer Änderung eines Systems oder einer Datensammlung
 angehört.
-Die beiden ETH und die Forschungsanstalten melden sämtliche Datensammlungen vor deren Eröffnung selbständig beim Datenschutzbeauftragten zur Registrierung an (Art. 11 DSG, Art. 3 VDSG).
+Die beiden ETH und die Forschungsanstalten melden sämtliche Datensammlungen vor deren Eröffnung selbständig beim Datenschutz- und Öffentlichkeitsbeauftragten50 zur Registrierung an (Art. 11 DSG, Art. 3 VDSG).
 
 4
 
@@ -1729,7 +1718,7 @@ für Persönlichkeitsprofile: fünf Jahre nach Erhebung der Daten wenn die
 betroffene Person nicht einer längeren Aufbewahrung schriftlich zugestimmt
 hat.
 
-6 Nach Ablauf der Aufbewahrungsfrist ist nach den Artikeln 21 und 22 DSG50 zu
+6 Nach Ablauf der Aufbewahrungsfrist ist nach den Artikeln 21 und 22 DSG51 zu
 
 verfahren. In begründeten Einzelfällen kann der ETH-Rat auf Antrag der zuständigen Stelle die Fristen nach Absatz 5 verlängern.
 7 Die beiden ETH und die Forschungsanstalten regeln für ihr Personal die Einzelhei-
@@ -1737,20 +1726,24 @@ verfahren. In begründeten Einzelfällen kann der ETH-Rat auf Antrag der zustän
 ten. Sie legen die Sicherheitsmassnahmen für die elektronischen Datensammlungen
 fest. Dabei kann mit Ausnahme von besonders schützenswerten Personendaten im
 Sinne von Artikel 3 Buchstabe c DSG und von Persönlichkeitsprofilen nach Artikel 3 Buchstabe d DSG der Datenzugriff im Abrufverfahren vorgesehen werden für:
-a.
 
 50
+51
 
 24
 
-die Zentrale Ausgleichsstelle der Alters- und Hinterlassenenversicherung
-zwecks Aktualisierung der individuellen Konten;
-
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 SR 235.1
 
 Personalverordnung ETH-Bereich
 
 172.220.113
+
+a.
+
+die Zentrale Ausgleichsstelle der Alters- und Hinterlassenenversicherung
+zwecks Aktualisierung der individuellen Konten;
 
 b.
 
@@ -1788,7 +1781,7 @@ ETH-Rat kann die Ermächtigung zur Weitergabe von Gesundheitsdaten erteilen,
 wenn keine Zustimmung der betroffenen Person vorliegt.
 
 2. Abschnitt: Beschwerden
-Art. 6251
+Art. 6252
 
 Interne Beschwerdeinstanz und Verfahren
 (Art. 35 Abs. 1 BPG)
@@ -1801,10 +1794,9 @@ Verjährung
 (Art. 34 BPG)
 
 Die Verjährungsfristen für Ansprüche aus dem Arbeitsverhältnis richten sich nach
-den Artikeln 127 und 128 des Obligationenrechts52.
-
-51
+den Artikeln 127 und 128 des Obligationenrechts53.
 52
+53
 
 Fassung gemäss Ziff. I der V des ETH-Rates vom 24. März 2004, vom Bundesrat
 genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
@@ -1824,38 +1816,37 @@ Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 1.
 
-Verordnung vom 25. Februar 198753 über besondere Dienstverhältnisse an
+Verordnung vom 25. Februar 198754 über besondere Dienstverhältnisse an
 den Eidgenössischen Technischen Hochschulen und ihren Annexanstalten
 
 2.
 
-ETH-Assistenten-Verordnung vom 23. Januar 199154
+ETH-Assistenten-Verordnung vom 23. Januar 199155
 
 3.
 
-Reglement vom 14. November 196955 über die Anstellung von Hilfsassistenten an den Eidgenössischen Technischen Hochschulen
+Reglement vom 14. November 196956 über die Anstellung von Hilfsassistenten an den Eidgenössischen Technischen Hochschulen
 
 4.
 
-Verordnung vom 31. März 199356 über die Wahl der Bediensteten des ETHBereiches
+Verordnung vom 31. März 199357 über die Wahl der Bediensteten des ETHBereiches
 
 Art. 65
 Änderung bisherigen Rechts
 Die nachstehenden Erlasse werden wie folgt geändert:
-1. Organisationsverordnung ETHZ vom 14. Mai 199857
+1. Organisationsverordnung ETHZ vom 14. Mai 199858
 Art. 4 Abs. 2 Bst. f
 ...
-2. Organisationsverordnung ETHL vom 23. September 199358
+2. Organisationsverordnung ETHL vom 23. September 199359
 Art. 4 Abs. 2 Bst. e
 ...
-3. Organisationsverordnung EAWAG vom 11. November 199959
+3. Organisationsverordnung EAWAG vom 11. November 199960
 Art. 4 Bst. a
 ...
-4. Organisationsverordnung WSL vom 19. März 199860
+4. Organisationsverordnung WSL vom 19. März 199861
 Art. 3 Abs. 3
 ...
 
-53
 54
 55
 56
@@ -1863,6 +1854,7 @@ Art. 3 Abs. 3
 58
 59
 60
+61
 
 26
 
@@ -1873,22 +1865,22 @@ In der AS nicht veröffentlicht.
 [AS 1999 1178 2473, 2001 2447, 2002 4001, 2003 275. AS 2004 825]
 [AS 1993 2957, 2000 1159, 2001 1789 Art. 65 Ziff. 2. AS 2002 60 Art. 18]
 [AS 2001 2553. AS 2004 4245]
-SR 414.164.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+[AS 1998 1786, 2001 1789 Art. 65 Ziff. 4. AS 2006 2399]
 
 Personalverordnung ETH-Bereich
 
 172.220.113
 
-5. Organisationsverordnung EMPA vom 23. September 199361
+5. Organisationsverordnung EMPA vom 23. September 199362
 Art. 3 Abs. 3
 ...
-6. Organisationsverordnung PSI vom 17. September 199862
+6. Organisationsverordnung PSI vom 17. September 199863
 Art. 3 Abs. 3
 ...
 Art. 4 Abs. 2
 Aufgehoben
 
-3a. Abschnitt:63
+3a. Abschnitt:64
 Übergangsbestimmung zur Änderung vom 29. Juni 2005
 Art. 65a
 1 Die
@@ -1904,11 +1896,9 @@ Gleichbehandlung erfordert.
 3 Liegt der bisherige Lohn unterhalb des Lohnbandes nach Absatz 2, so wird der
 
 neue Lohn an den unteren Rand dieses Lohnbandes angepasst.
-4 Die
+4 Die Mitarbeiterinnen und Mitarbeiter werden schriftlich über die Zuordnung in-
 
-Mitarbeiterinnen und Mitarbeiter werden schriftlich über die Zuordnung
-informiert.
-
+formiert.
 5 Die beiden ETH und die Forschungsanstalten wenden Artikel 27 Absätze 1–3
 
 spätestens ab 1. Januar 2009 an. Bis zum Zeitpunkt der Anwendung ist die Beurteilung C die Grundlage für die Lohnentwicklung.
@@ -1917,9 +1907,9 @@ spätestens ab 1. Januar 2009 an. Bis zum Zeitpunkt der Anwendung ist die Beurte
 Art. 66
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-61
 62
 63
+64
 
 [AS 1993 2908, 2001 1789 Art. 65 Ziff. 5. AS 2002 1355 Art. 6]
 [AS 1999 863, 2001 1789 Art. 65 Ziff. 6, 2002 2545. AS 2004 1797]
@@ -2048,7 +2038,7 @@ Funktionsstufen
 
 15
 
-Anhang 164
+Anhang 165
 (Art. 25 Abs. 1)
 
 172.220.113
@@ -2065,7 +2055,7 @@ Anforderungsprofil III
 2022/3022/4022-04
 2023/3023/4023-05
 
-64
+65
 
 Mitarbeitende Support
 Anforderungsprofil I
@@ -2249,7 +2239,7 @@ Funktionsstufen
 
 30
 
-65
+66
 
 0
 1
@@ -2265,253 +2255,269 @@ Funktionsstufen
 11
 12
 13
+14
 
-59 330
-60 516
-61 703
-62 889
-64 076
-65 263
-66 153
-67 043
-67 932
-68 822
-69 712
-70 306
-70 899
-71 492
+60 042
+61 242
+62 443
+63 644
+64 845
+66 046
+66 946
+67 847
+68 748
+69 648
+70 549
+71 149
+71 750
+72 350
+72 951
 
-64 255
-65 540
-66 825
-68 110
-69 396
-70 681
-71 644
-72 608
-73 572
-74 536
-75 500
-76 142
-76 785
-77 427
+65 026
+66 327
+67 627
+68 928
+70 228
+71 529
+72 504
+73 480
+74 455
+75 430
+76 406
+77 056
+77 706
+78 357
+79 007
 
 3
 
-69 620
-71 012
-72 405
-73 797
-75 189
-76 582
-77 626
-78 670
-79 715
-80 759
-81 803
-82 500
-83 196
-83 892
+70 455
+71 864
+73 273
+74 683
+76 092
+77 501
+78 558
+79 614
+80 671
+81 728
+82 785
+83 490
+84 194
+84 899
+85 603
 
 4
 
-75 468
-76 977
-78 486
-79 996
-81 505
-83 014
-84 146
-85 278
-86 410
-87 542
-88 674
-89 429
-90 184
-90 938
+76 373
+77 901
+79 428
+80 956
+82 483
+84 011
+85 156
+86 302
+87 447
+88 593
+89 739
+90 502
+91 266
+92 030
+92 793
 
 5
 
-81 996
-83 636
-85 276
-86 916
-88 556
-90 196
-91 426
-92 656
-93 886
-95 116
-96 345
-97 165
-97 985
-98 805
+82 980
+84 640
+86 299
+87 959
+89 619
+91 278
+92 523
+93 768
+95 012
+96 257
+97 502
+98 331
+99 161
+99 991
+100 821
 
 6
 
-89 457
-91 246
-93 036
-94 825
-96 614
-98 403
-99 745
-101 087
-102 429
-103 771
-105 112
-106 007
-106 902
-107 796
+90 531
+92 341
+94 152
+95 963
+97 773
+99 584
+100 942
+102 300
+103 658
+105 016
+106 374
+107 279
+108 184
+109 090
+109 995
 
 7
 
-98 180
-100 144
-102 107
-104 071
-106 035
-107 998
-109 471
-110 944
-112 416
-113 889
-115 362
-116 343
-117 325
-118 307
+99 358
+101 345
+103 333
+105 320
+107 307
+109 294
+110 784
+112 275
+113 765
+115 256
+116 746
+117 740
+118 733
+119 727
+120 720
 
 8
 
-108 586
-110 758
-112 930
-115 102
-117 273
-119 445
-121 074
-122 703
-124 331
-125 960
-127 589
-128 675
-129 761
-130 847
+109 889
+112 087
+114 285
+116 483
+118 681
+120 878
+122 527
+124 175
+125 823
+127 472
+129 120
+130 219
+131 318
+132 417
+133 516
 
 9
 
-121 563
-123 994
-126 426
-128 857
-131 288
-133 719
-135 543
-137 366
-139 190
-141 013
-142 837
-144 052
-145 268
-146 483
+123 022
+125 482
+127 943
+130 403
+132 864
+135 324
+137 169
+139 015
+140 860
+142 705
+144 551
+145 781
+147 011
+148 241
+149 471
 
 10
 
-138 338
-141 105
-143 872
-146 638
-149 405
-152 172
-154 247
-156 322
-158 397
-160 472
-162 547
-163 931
-165 314
-166 697
+139 998
+142 798
+145 598
+148 398
+151 198
+153 998
+156 098
+158 198
+160 298
+162 398
+164 498
+165 898
+167 298
+168 698
+170 098
 
 11
 
-160 680
-163 894
-167 108
-170 321
-173 535
-176 748
-179 159
-181 569
-183 979
-186 389
-188 799
-190 406
-192 013
-193 620
+162 608
+165 861
+169 113
+172 365
+175 617
+178 869
+181 308
+183 748
+186 187
+188 626
+191 065
+192 691
+194 317
+195 943
+197 569
 
 12
 
-191 209
-195 034
-198 858
-202 682
-206 506
-210 330
-213 198
-216 067
-218 935
-221 803
-224 671
-226 583
-228 495
-230 407
+193 504
+197 374
+201 244
+205 114
+208 984
+212 854
+215 757
+218 659
+221 562
+224 464
+227 367
+229 302
+231 237
+233 172
+235 107
 
 13
 
 15
 
-233 944
-238 623
-243 302
-247 981
-252 660 Diese
-257 339 Löhne
+236 752
+241 487
+246 222
+250 957
+255 692 Diese
+260 427 Löhne
 werden
-260 848 durch
+263 978 durch
 den
-264 357
-Bundes267 866
+267 530
+Bundes271 081
 rat
-fest271 376
+fest274 632
 gelegt
-274 885
-277 224
-279 564
-281 903
+278 183
+280 551
+282 918
+285 286
+287 653
 
 14
 
-Anhang 265
+Anhang 266
 (Art. 26 Abs. 1, 28 Abs. 1, 30 Abs. 3)
 
 172.220.113
 
-Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
+Fassung gemäss Art. 6 Ziff. 1 der V des ETH-Rates vom 14. Dez. 2006 über eine Lohnzulage für das Personal des ETH-Bereichs im Jahr 2007, vom BR
+genehmigt am 14. Febr. 2007 und in Kraft bis 31. Dez. 2007 (SR 172.220.111.82).
 
-54 809
-55 905
-57 001
-58 098
-59 194
-60 290
-61 112
-61 934
-62 756
-63 578
-64 401
-64 949
-65 497
-66 045
+55 467
+56 576
+57 685
+58 795
+59 904
+61 013
+61 845
+62 677
+63 509
+64 341
+65 173
+65 728
+66 283
+66 837
+67 392
 
 Anzahl
 Funktionsstufe
@@ -2521,15 +2527,13 @@ Erfahrungsjahre
 
 Beurteilungslinie «A»
 
-Lohnskala ETH-Bereich (Stand Juni 2005)
+Lohnskala ETH-Bereich 2007
 
 Bundespersonal
 
-66 593
-67 141
+67 947
 
-72 086
-72 679
+73 551
 
 31
 
@@ -2550,39 +2554,39 @@ Bundespersonal
 14
 15
 
-51 235
-52 259
-53 284
-54 309
-55 333
-56 358
-57 126
-57 895
-58 664
-59 432
-60 201
-60 713
-61 225
-61 738
-62 250
-62 762
+51 849
+52 886
+53 923
+54 960
+55 997
+57 034
+57 812
+58 590
+59 367
+60 145
+60 923
+61 441
+61 960
+62 478
+62 997
+63 515
 
-55 460
-56 570
-57 679
-58 788
-59 897
-61 006
-61 838
-62 670
-63 502
-64 334
-65 166
-65 720
-66 275
-66 830
-67 384
-67 939
+56 126
+57 248
+58 371
+59 493
+60 616
+61 738
+62 580
+63 422
+64 264
+65 106
+65 948
+66 509
+67 070
+67 632
+68 193
+68 754
 
 Anzahl
 Funktionsstufe
@@ -2592,222 +2596,283 @@ Erfahrungsjahre
 
 Beurteilungslinie «B»
 
-14
 15
 
-60 065
-61 266
-62 467
-63 668
-64 870
-66 071
-66 972
-67 873
-68 774
-69 675
-70 576
-71 176
-71 777
-72 378
-72 978
-73 579
+Anzahl
+Funktionsstufe
+Erfahrungsjahre
+1
+2
 
 3
 
-78 070
-78 712
+60 785
+62 001
+63 217
+64 432
+65 648
+66 864
+67 776
+68 687
+69 599
+70 511
+71 423
+72 031
+72 638
+73 246
+73 854
+74 462
+
+3
+
+79 657
 
 Personalverordnung ETH-Bereich
 
-65 079
-66 381
-67 683
-68 984
-70 286
-71 587
-72 564
-73 540
-74 516
-75 492
-76 468
-77 119
-77 770
-78 421
-79 072
-79 722
+65 860
+67 178
+68 495
+69 812
+71 129
+72 446
+73 434
+74 422
+75 410
+76 398
+77 386
+78 045
+78 703
+79 362
+80 020
+80 679
 
 4
 
-84 588
-85 284
+86 308
 
-70 546
-71 957
-73 368
-74 779
-76 189
-77 600
-78 659
-79 717
-80 775
-81 833
-82 891
-83 597
-84 302
-85 008
-85 713
-86 419
+4
+
+71 392
+72 820
+74 248
+75 676
+77 104
+78 532
+79 602
+80 673
+81 744
+82 815
+83 886
+84 600
+85 314
+86 028
+86 742
+87 456
 
 5
 
-91 693
-92 448
+93 557
 
-76 649
-78 182
-79 715
-81 247
-82 780
-84 313
-85 463
-86 613
-87 763
-88 912
-90 062
-90 829
-91 595
-92 362
-93 128
-93 895
+5
 
-6
+7
 
 8
 
 9
 
-83 623 91 777 101 505
-85 296 93 613 103 535
-86 968 95 448 105 565
-88 641 97 284 107 595
-90 313 99 119 109 625
-91 985 100 955 111 655
-93 240 102 331 113 178
-94 494 103 708 114 700
-95 749 105 085 116 223
-97 003 106 461 117 745
-98 257 107 838 119 268
-99 093 108 756 120 283
-99 930 109 674 121 298
-100 766 110 591 122 313
-101 602 111 509 123 328
-102 438 112 ’427 124 343
-
-7
-
-113 635
-115 908
-118 180
-120 453
-122 726
-124 999
-126 703
-128 408
-130 112
-131 817
-133 521
-134 658
-135 794
-136 930
-138 067
-139 203
-
 10
-
-129 316
-131 902
-134 489
-137 075
-139 661
-142 248
-144 187
-146 127
-148 067
-150 007
-151 946
-153 240
-154 533
-155 826
-157 119
-158 412
 
 11
 
-150 201
-153 205
-156 209
-159 213
-162 217
-165 221
-167 474
-169 727
-171 980
-174 233
-176 486
-177 988
-179 490
-180 992
-182 494
-183 996
+12
+
+13
+
+14
+
+77 568
+79 120
+80 671
+82 222
+83 774
+85 325
+86 489
+87 652
+88 816
+89 979
+91 143
+91 919
+92 694
+93 470
+94 246
+95 021
+
+6
+
+84 627
+86 319
+88 012
+89 704
+91 397
+93 089
+94 359
+95 628
+96 898
+98 167
+99 436
+100 283
+101 129
+101 975
+102 821
+103 668
+
+7
+
+92 878
+94 736
+96 594
+98 451
+100 309
+102 166
+103 559
+104 953
+106 346
+107 739
+109 132
+110 061
+110 990
+111 918
+112 847
+113 776
+
+8
+
+102 723
+104 777
+106 832
+108 886
+110 941
+112 995
+114 536
+116 077
+117 618
+119 158
+120 699
+121 726
+122 754
+123 781
+124 808
+125 835
+
+9
+
+114 999
+117 299
+119 599
+121 899
+124 199
+126 499
+128 223
+129 948
+131 673
+133 398
+135 123
+136 273
+137 423
+138 573
+139 723
+140 873
+
+10
+
+130 868
+133 485
+136 103
+138 720
+141 337
+143 955
+145 918
+147 881
+149 844
+151 807
+153 770
+155 078
+156 387
+157 696
+159 004
+160 313
+
+11
+
+152 004
+155 044
+158 084
+161 124
+164 164
+167 204
+169 484
+171 764
+174 044
+176 324
+178 604
+180 124
+181 644
+183 164
+184 684
+186 204
 
 12
 
-178 739
-182 314
-185 889
-189 464
-193 038
-196 613
-199 294
-201 975
-204 656
-207 337
-210 019
-211 806
-213 593
-215 381
-217 168
-218 955
+180 884
+184 502
+188 119
+191 737
+195 355
+198 972
+201 686
+204 399
+207 112
+209 825
+212 539
+214 348
+216 156
+217 965
+219 774
+221 583
 
 13
 
 15
 
-218 687
-223 061
-227 435
-231 808
-236 182 Diese
-240 556 Löhne
+15
+
+221 311
+225 738
+230 164
+234 590
+239 016 Diese
+243 443 Löhne
 werden
-243 836 durch
+246 762 durch
 den
-247 117
-Bundes250 397
+250 082
+Bundes253 402
 rat
-fest253 677
+fest256 721
 gelegt
-256 958
-259 144
-261 331
-263 518
-265 705
-267 892
+260 041
+262 254
+264 467
+266 680
+268 893
+271 107
 
 14
 
-99 625 108 691 119 289 131 933 147 699 168 081 195 227 232 319 284 243
-100 445 109 585 120 271 133 018 148 915 169 464 196 833 234 231 286 582
+101 651 110 900 121 714 134 615 150 702 171 498 199 195 237 042 290 021
+
+6
 
 172.220.113
 
@@ -2830,39 +2895,39 @@ gelegt
 14
 15
 
-47 660
-48 613
-49 566
-50 520
-51 473
-52 426
-53 141
-53 856
-54 571
-55 286
-56 001
-56 477
-56 954
-57 430
-57 907
-58 384
+48 232
+49 197
+50 161
+51 126
+52 090
+53 055
+53 779
+54 502
+55 226
+55 949
+56 673
+57 155
+57 637
+58 119
+58 602
+59 084
 
-51 591
-52 623
-53 655
-54 686
-55 718
-56 750
-57 524
-58 298
-59 072
-59 846
-60 619
-61 135
-61 651
-62 167
-62 683
-63 199
+52 210
+53 254
+54 298
+55 343
+56 387
+57 431
+58 214
+58 997
+59 781
+60 564
+61 347
+61 869
+62 391
+62 913
+63 435
+63 957
 
 Anzahl
 Funktionsstufe
@@ -2876,235 +2941,235 @@ Bundespersonal
 
 3
 
-55 874
-56 991
-58 109
-59 226
-60 344
-61 461
-62 300
-63 138
-63 976
-64 814
-65 652
-66 211
-66 769
-67 328
-67 887
-68 446
+56 544
+57 675
+58 806
+59 937
+61 068
+62 199
+63 047
+63 895
+64 743
+65 592
+66 440
+67 005
+67 571
+68 136
+68 702
+69 267
 
 4
 
-60 539
-61 750
-62 961
-64 171
-65 382
-66 593
-67 501
-68 409
-69 317
-70 225
-71 133
-71 739
-72 344
-72 949
-73 555
-74 160
+61 265
+62 491
+63 716
+64 941
+66 167
+67 392
+68 311
+69 230
+70 149
+71 068
+71 987
+72 600
+73 212
+73 825
+74 438
+75 050
 
 5
 
-65 624
-66 936
-68 249
-69 561
-70 874
-72 186
-73 171
-74 155
-75 139
-76 124
-77 108
-77 764
-78 421
-79 077
-79 733
-80 389
+66 411
+67 740
+69 068
+70 396
+71 724
+73 053
+74 049
+75 045
+76 041
+77 037
+78 033
+78 698
+79 362
+80 026
+80 690
+81 354
 
 6
 
-71 301
-72 727
-74 153
-75 579
-77 005
-78 431
-79 501
-80 570
-81 640
-82 709
-83 779
-84 492
-85 205
-85 918
-86 631
-87 344
+72 157
+73 600
+75 043
+76 486
+77 929
+79 372
+80 455
+81 537
+82 619
+83 702
+84 784
+85 506
+86 227
+86 949
+87 670
+88 392
 
 7
 
-77 789
-79 345
-80 901
-82 456
-84 012
-85 568
-86 735
-87 902
-89 068
-90 235
-91 402
-92 180
-92 958
-93 736
-94 514
-95 292
+78 722
+80 297
+81 871
+83 446
+85 020
+86 595
+87 776
+88 956
+90 137
+91 318
+92 499
+93 286
+94 073
+94 861
+95 648
+96 435
 
 8
 
-85 374
-87 081
-88 789
-90 496
-92 204
-93 911
-95 192
-96 473
-97 753
-99 034
-100 314
-101 168
-102 022
-102 876
-103 729
-104 583
+86 398
+88 126
+89 854
+91 582
+93 310
+95 038
+96 334
+97 630
+98 926
+100 222
+101 518
+102 382
+103 246
+104 110
+104 974
+105 838
 
 9
 
-94 423
-96 311
-98 200
-100 088
-101 977
-103 865
-105 282
-106 698
-108 114
-109 531
-110 947
-111 891
-112 835
-113 780
-114 724
-115 668
+95 556
+97 467
+99 378
+101 289
+103 201
+105 112
+106 545
+107 978
+109 412
+110 845
+112 278
+113 234
+114 190
+115 145
+116 101
+117 056
 
 10
 
-105 707
-107 821
-109 935
-112 049
-114 164
-116 278
-117 863
-119 449
-121 035
-122 620
-124 206
-125 263
-126 320
-127 377
-128 434
-129 491
+106 975
+109 115
+111 255
+113 394
+115 534
+117 673
+119 278
+120 882
+122 487
+124 092
+125 696
+126 766
+127 836
+128 905
+129 975
+131 045
 
 11
 
-120 294
-122 700
-125 106
-127 512
-129 918
-132 323
-134 128
-135 932
-137 737
-139 541
-141 345
-142 548
-143 751
-144 954
-146 157
-147 360
+121 738
+124 172
+126 607
+129 042
+131 477
+133 911
+135 737
+137 563
+139 389
+141 216
+143 042
+144 259
+145 476
+146 694
+147 911
+149 128
 
 12
 
-139 722
-142 516
-145 311
-148 105
-150 900
-153 694
-155 790
-157 886
-159 982
-162 078
-164 173
-165 571
-166 968
-168 365
-169 762
-171 159
+141 399
+144 227
+147 055
+149 883
+152 711
+155 539
+157 660
+159 780
+161 901
+164 022
+166 143
+167 557
+168 971
+170 385
+171 799
+173 213
 
 13
 
-166 269
-169 594
-172 920
-176 245
-179 571
-182 896
-185 390
-187 884
-190 378
-192 872
-195 366
-197 029
-198 691
-200 354
-202 017
-203 680
+168 264
+171 630
+174 995
+178 360
+181 725
+185 091
+187 615
+190 139
+192 663
+195 187
+197 710
+199 393
+201 076
+202 758
+204 441
+206 124
 
 15
 
-203 430
-207 499
-211 567
-215 636
-219 704 Diese
-223 773 Löhne
+205 871
+209 989
+214 106
+218 223
+222 341 Diese
+226 458 Löhne
 werden
-226 824 durch
+229 546 durch
 den
-229 876
-Bundes232 927
+232 634
+Bundes235 722
 rat
-fest235 979
+fest238 811
 gelegt
-239 030
-241 065
-243 099
-245 133
-247 167
-249 202
+241 899
+243 957
+246 016
+248 075
+250 133
+252 192
 
 14
 
@@ -3131,143 +3196,142 @@ gelegt
 14
 15
 
-2
-
-47 722
-48 676
-49 631
-50 585
-51 539
-52 494
-53 210
-53 925
-54 641
-55 357
-56 073
-56 550
-57 027
-57 505
-57 982
-58 459
+48 294
+49 260
+50 226
+51 192
+52 158
+53 124
+53 848
+54 573
+55 297
+56 021
+56 746
+57 229
+57 712
+58 195
+58 678
+59 161
 
 3
 
-51 683
-52 717
-53 751
-54 784
-55 818
-56 852
-57 627
-58 402
-59 178
-59 953
-60 728
-61 245
-61 762
-62 279
-62 795
-63 312
+52 304
+53 350
+54 396
+55 442
+56 488
+57 534
+58 319
+59 103
+59 888
+60 672
+61 457
+61 980
+62 503
+63 026
+63 549
+64 072
 
 4
 
-55 999
-57 119
-58 239
-59 358
-60 478
-61 598
-62 438
-63 278
-64 118
-64 958
-65 798
-66 358
-66 918
-67 478
-68 038
-68 598
+56 671
+57 804
+58 937
+60 071
+61 204
+62 338
+63 188
+64 038
+64 888
+65 738
+66 588
+67 155
+67 721
+68 288
+68 855
+69 421
 
 5
 
-60 702
-61 916
-63 130
-64 344
-65 558
-66 772
-67 683
-68 593
-69 504
-70 415
-71 325
-71 932
-72 539
-73 146
-73 753
-74 360
+61 431
+62 659
+63 888
+65 116
+66 345
+67 574
+68 495
+69 417
+70 338
+71 260
+72 181
+72 795
+73 410
+74 024
+74 638
+75 253
 
 6
 
-65 953
-67 272
-68 592
-69 911
-71 230
-72 549
-73 538
-74 527
-75 517
-76 506
-77 495
-78 155
-78 814
-79 474
-80 133
-80 793
+66 745
+68 080
+69 415
+70 750
+72 084
+73 419
+74 421
+75 422
+76 423
+77 424
+78 425
+79 093
+79 760
+80 428
+81 095
+81 762
 
 7
 
-71 955
-73 394
-74 833
-76 272
-77 711
-79 150
-80 230
-81 309
-82 388
-83 468
-84 547
-85 266
-85 986
-86 706
-87 425
-88 145
+72 818
+74 275
+75 731
+77 187
+78 644
+80 100
+81 192
+82 285
+83 377
+84 469
+85 561
+86 290
+87 018
+87 746
+88 474
+89 202
 
 Rechnerische Systemlöhne, die im ETH-Bereich keine Anwendung finden.
 
 *
 *
-*
-46 731
-47 612
-48 494
-49 155
-49 817
-50 478
-51 139
-51 800
-52 241
-52 682
-53 123
-53 564
-54 005
+46 399
+47 291
+48 184
+49 076
+49 745
+50 414
+51 084
+51 753
+52 422
+52 868
+53 314
+53 761
+54 207
+54 653
 
 Anzahl
 Funktionsstufe
 Erfahrungsjahre
 1
+2
 
 Beurteilungslinie «D»
 
@@ -3275,140 +3339,140 @@ Personalverordnung ETH-Bereich
 
 8
 
-78 971
-80 550
-82 130
-83 709
-85 289
-86 868
-88 053
-89 237
-90 422
-91 606
-92 791
-93 581
-94 370
-95 160
-95 950
-96 739
+79 919
+81 517
+83 115
+84 714
+86 312
+87 910
+89 109
+90 308
+91 507
+92 706
+93 904
+94 704
+95 503
+96 302
+97 101
+97 900
 
 9
 
-87 341
-89 088
-90 835
-92 582
-94 329
-96 075
-97 386
-98 696
-100 006
-101 316
-102 626
-103 499
-104 373
-105 246
-106 120
-106 993
+88 389
+90 157
+91 925
+93 693
+95 461
+97 228
+98 554
+99 880
+101 206
+102 532
+103 858
+104 741
+105 625
+106 509
+107 393
+108 277
 
 10
 
-97 779
-99 735
-101 690
-103 646
-105 601
-107 557
-109 024
-110 490
-111 957
-113 424
-114 890
-115 868
-116 846
-117 824
-118 801
-119 779
+98 952
+100 931
+102 910
+104 889
+106 869
+108 848
+110 332
+111 816
+113 300
+114 785
+116 269
+117 259
+118 248
+119 238
+120 227
+121 217
 
 11
 
-111 272
-113 497
-115 723
-117 948
-120 174
-122 399
-124 068
-125 737
-127 406
-129 075
-130 745
-131 857
-132 970
-134 083
-135 195
-136 308
+112 607
+114 859
+117 112
+119 364
+121 616
+123 868
+125 557
+127 246
+128 935
+130 624
+132 313
+133 440
+134 566
+135 692
+136 818
+137 944
 
 12
 
-129 243
-131 828
-134 413
-136 997
-139 582
-142 167
-144 106
-146 044
-147 983
-149 922
-151 860
-153 153
-154 445
-155 738
-157 030
-158 322
+130 794
+133 410
+136 026
+138 641
+141 257
+143 873
+145 835
+147 797
+149 759
+151 721
+153 683
+154 991
+156 299
+157 606
+158 914
+160 222
 
 13
 
-153 799
-156 875
-159 951
-163 027
-166 103
-169 179
-171 486
-173 793
-176 100
-178 407
-180 714
-182 252
-183 790
-185 328
-186 866
-188 404
+155 644
+158 757
+161 870
+164 983
+168 096
+171 209
+173 544
+175 878
+178 213
+180 548
+182 882
+184 439
+185 995
+187 552
+189 108
+190 664
 
 15
 
-188 173
-191 936
-195 700
-199 463
-203 227 Diese
-206 990 Löhne
+190 431
+194 239
+198 048
+201 857
+205 665 Diese
+209 474 Löhne
 werden
-209 813 durch
+212 330 durch
 den
-212 635
-Bundes215 458
+215 187
+Bundes218 043
 rat
-fest218 280
+fest220 900
 gelegt
-221 103
-222 985
-224 866
-226 748
-228 630
-230 512
+223 756
+225 661
+227 565
+229 469
+231 373
+233 278
 
 14
 
@@ -3438,283 +3502,280 @@ gelegt
 *
 *
 *
-*
-*
-*
-*
-*
-46 385
-46 993
-47 600
-48 006
-48 411
+47 041
+47 929
 48 816
-49 221
-49 626
-
-1
-
-2
-
-*
-*
-*
-46 483
-47 361
-48 238
-48 895
-49 553
-50 211
-50 869
-51 527
-51 965
-52 404
-52 842
-53 281
-53 719
-
-Funktionsstufe
-
-47 493
-48 443
-49 393
-50 342
-51 292
-52 242
-52 955
-53 667
-54 379
-55 092
-55 804
-56 279
-56 754
-57 229
-57 704
-58 179
+49 482
+50 148
+50 813
+51 479
+52 145
+52 589
+53 032
+53 476
+53 920
+54 364
 
 3
 
-51 458
-52 487
-53 516
-54 546
-55 575
-56 604
-57 376
-58 148
-58 920
-59 691
-60 463
-60 978
-61 492
-62 007
-62 522
-63 036
+48 063
+49 024
+49 985
+50 947
+51 908
+52 869
+53 590
+54 311
+55 032
+55 753
+56 474
+56 954
+57 435
+57 916
+58 396
+58 877
 
 4
 
-55 780
-56 896
-58 012
-59 127
-60 243
-61 358
-62 195
-63 032
-63 869
-64 705
-65 542
-66 100
-66 658
-67 215
-67 773
-68 331
+52 076
+53 117
+54 159
+55 200
+56 242
+57 283
+58 064
+58 845
+59 627
+60 408
+61 189
+61 710
+62 230
+62 751
+63 272
+63 793
 
 5
 
-60 606
-61 818
-63 030
-64 242
-65 454
-66 666
-67 576
-68 485
-69 394
-70 303
-71 212
-71 818
-72 424
-73 030
-73 636
-74 242
+56 450
+57 579
+58 708
+59 837
+60 966
+62 095
+62 941
+63 788
+64 635
+65 482
+66 328
+66 893
+67 457
+68 022
+68 586
+69 151
 
 6
 
-66 121
-67 443
-68 765
-70 088
-71 410
-72 733
-73 725
-74 716
-75 708
-76 700
-77 692
-78 353
-79 014
-79 675
-80 337
-80 998
+61 333
+62 560
+63 786
+65 013
+66 240
+67 466
+68 386
+69 306
+70 226
+71 146
+72 066
+72 680
+73 293
+73 906
+74 520
+75 133
 
 7
 
+66 914
+68 252
+69 591
+70 929
+72 267
+73 606
+74 609
+75 613
+76 617
+77 620
+78 624
+79 293
+79 962
+80 631
+81 301
+81 970
+
 Rechnerische Systemlöhne, die im ETH-Bereich keine Anwendung finden.
 
-Anzahl
-Erfahrungsjahre
+*
+*
+*
+*
+*
+*
+*
+46 327
+46 942
+47 557
+48 172
+48 582
+48 992
+49 402
+49 812
+50 221
 
-Löhne auf der Beurteilungslinie «E»
+Anzahl
+Funktionsstufe
+Erfahrungsjahre
+1
+2
+
+Beurteilungslinie «E»
 
 Bundespersonal
 
-72 568
-74 019
-75 471
-76 922
-78 373
-79 825
-80 913
-82 002
-83 090
-84 179
-85 267
-85 993
-86 719
-87 444
-88 170
-88 896
-
 8
 
-80 260
-81 865
-83 470
-85 075
-86 680
-88 286
-89 489
-90 693
-91 897
-93 101
-94 305
-95 108
-95 910
-96 713
-97 515
-98 318
+73 439
+74 907
+76 376
+77 845
+79 314
+80 783
+81 884
+82 986
+84 087
+85 189
+86 290
+87 025
+87 759
+88 494
+89 228
+89 962
 
 9
 
-89 851
-91 648
-93 445
-95 242
-97 039
-98 836
-100 184
-101 532
-102 879
-104 227
-105 575
-106 473
-107 372
-108 270
-109 169
-110 067
+81 223
+82 847
+84 472
+86 096
+87 720
+89 345
+90 563
+91 782
+93 000
+94 218
+95 437
+96 249
+97 061
+97 873
+98 686
+99 498
 
 10
 
-102 250
-104 295
-106 340
-108 385
-110 430
-112 475
-114 009
-115 542
-117 076
-118 610
-120 144
-121 166
-122 189
-123 211
-124 234
-125 256
+90 929
+92 748
+94 566
+96 385
+98 203
+100 022
+101 386
+102 750
+104 114
+105 478
+106 842
+107 751
+108 660
+109 570
+110 479
+111 388
 
 11
 
-118 764
-121 139
-123 514
-125 890
-128 265
-130 640
-132 422
-134 203
-135 984
-137 766
-139 547
-140 735
-141 923
-143 110
-144 298
-145 486
+103 477
+105 546
+107 616
+109 686
+111 755
+113 825
+115 377
+116 929
+118 481
+120 033
+121 585
+122 620
+123 655
+124 690
+125 724
+126 759
 
 12
 
-141 329
-144 155
-146 982
-149 808
-152 635
-155 462
-157 581
-159 701
-161 821
-163 941
-166 061
-167 474
-168 888
-170 301
-171 714
-173 128
+120 189
+122 593
+124 996
+127 400
+129 804
+132 208
+134 011
+135 813
+137 616
+139 419
+141 222
+142 424
+143 626
+144 828
+146 029
+147 231
 
 13
 
+143 025
+145 885
+148 746
+151 606
+154 467
+157 327
+159 472
+161 618
+163 763
+165 909
+168 054
+169 484
+170 914
+172 345
+173 775
+175 205
+
 15
 
-172 916
-176 374
-179 832
-183 290
-186 749 Diese
-190 207 Löhne
+174 990
+178 490
+181 990
+185 490
+188 990 Diese
+192 490 Löhne
 werden
-192 801 durch
+195 114 durch
 den
-195 395
-Bundes197 988
+197 739
+Bundes200 364
 rat
-fest200 582
+fest202 989
 gelegt
-203 176
-204 905
-206 634
-208 363
-210 092
-211 821
+205 614
+207 364
+209 114
+210 864
+212 613
+214 363
 
 14
 
@@ -3724,7 +3785,7 @@ gelegt
 
 Personalverordnung ETH-Bereich
 
-Anhang 366
+Anhang 367
 (Art. 65a Abs. 2)
 
 Berechnung der nutzbaren Erfahrung
@@ -3810,7 +3871,7 @@ Profil-Nr.
 6032-14
 6033-15
 
-66
+67
 
 Profil-Bezeichnung
 
@@ -4129,13 +4190,13 @@ Aktuelles Lebensalter abzüglich kalkulatorisches Altersminimum
 Personalverordnung ETH-Bereich
 
 172.220.113
-Anhang 467
+Anhang 468
 (Art. 41)
 
 Betreuungszulage
 Die Betreuungszulage beträgt jährlich:
 
-67
+68
 
 a.
 
