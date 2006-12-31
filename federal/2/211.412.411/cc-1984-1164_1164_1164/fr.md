@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164"
 title: "Ordonnance du 1<sup>er</sup> octobre 1984 sur l'acquisition d'immeubles par des personnes à l'étranger (OAIE)"
 short: "OAIE"
 lang: "fr"
-version: "2006-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20060201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20060201-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ par des personnes à l’étranger
 211.412.411
 
 (OAIE)
-du 1er octobre 1984 (Etat le 31 janvier 2006)
+du 1er octobre 1984 (Etat le 25 juillet 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 36, al. 1, de la loi fédérale du 16 décembre 1983 sur l’acquisition
@@ -73,8 +73,10 @@ Dispositions complémentaires et d'exécution du CC
 
 b.
 
-le financement de l’achat d’un immeuble ou de sa construction, si les accords intervenus, le montant des crédits octroyés ou la situation financière du
-débiteur placent l’acquéreur ou le maître d’ouvrage dans un rapport de dépendance particulière à l’égard du créancier;
+le financement de l’achat d’un immeuble ou de sa construction, si les
+accords intervenus, le montant des crédits octroyés ou la situation financière
+du débiteur placent l’acquéreur ou le maître d’ouvrage dans un rapport de
+dépendance particulière à l’égard du créancier;
 
 c.
 
@@ -165,7 +167,9 @@ soit un autre droit.
 3 Lorsque les conditions du domicile sont remplies, sont réputées au bénéfice d’un
 
 autre droit les personnes au service:
-a.14 de missions diplomatiques, de postes consulaires, d’organisations internationales ayant leur siège en Suisse et missions permanentes auprès de ces organisations (carte de légitimation du Département fédéral des affaires étrangères);
+a.14 de missions diplomatiques, de postes consulaires, d’organisations internationales ayant leur siège en Suisse et missions permanentes auprès de ces
+organisations (carte de légitimation du Département fédéral des affaires
+étrangères);
 b.
 
 Art. 6
@@ -303,11 +307,12 @@ Art. 11
 
 Conditions et charges
 
-1 Si une personne à l’étranger, son conjoint ou ses enfants de moins de 18 ans sont
+1 Si une personne à l’étranger, son conjoint, son partenaire enregistré ou ses enfants
 
-déjà propriétaires d’une résidence secondaire au sens de l’art. 9, al. 1, let. c, LFAIE,
-d’un logement de vacances ou d’un appartement dans un apparthôtel, elle ne peut
-acquérir un autre immeuble de ce genre qu’à la condition d’aliéner d’abord le premier (art. 12, let. d, LFAIE).26
+de moins de 18 ans sont déjà propriétaires d’une résidence secondaire au sens de
+l’art. 9, al. 1, let. c, LFAIE, d’un logement de vacances ou d’un appartement dans un
+apparthôtel, elle ne peut acquérir un autre immeuble de ce genre qu’à la condition
+d’aliéner d’abord le premier (art. 12, let. d, LFAIE).26
 2 En règle générale, les autorisations doivent au moins être assorties des charges sui-
 
 vantes (art. 14 LFAIE) qui seront mentionnées au registre foncier;
@@ -328,7 +333,8 @@ Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er
 (RO 2003 1635).
 Nouvelle teneur selon le ch. I de l’O du 23 janv. 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1115).
-Nouvelle teneur selon le ch. I de l’O du 4 mars 2005 (RO 2005 1341).
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 28 juin 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 2923).
 
 5
 
@@ -353,7 +359,8 @@ de prévoyance en faveur du personnel ou servant de logements à caractère
 social, interdiction de les aliéner pendant dix ans à partir de l’acquisition;
 d.
 
-en cas d’immeubles destinés à la construction de logements à caractère social ou comprenant de tels logements, interdiction pour l’acquéreur de les
+en cas d’immeubles destinés à la construction de logements à caractère
+social ou comprenant de tels logements, interdiction pour l’acquéreur de les
 utiliser pour lui-même;
 
 e.28 lorsqu’il s’agit d’une résidence secondaire au sens de l’art. 9, al. 1, let. c,
@@ -573,7 +580,8 @@ al. 1, OLCP38);
 
 b.
 
-l’acquéreur déclare par écrit qu’il acquiert l’immeuble comme résidence secondaire;
+l’acquéreur déclare par écrit qu’il acquiert l’immeuble comme résidence
+secondaire;
 
 c.
 
@@ -603,7 +611,8 @@ a.
 
 du secrétariat de la Commission fédérale des banques, lorsqu’il s’agit de
 l’assujettissement au régime de l’autorisation pour l’acquisition de parts
-d’un fonds de placement immobilier qui ne fait pas l’objet d’un marché régulier ou de parts d’un patrimoine analogue (art. 4, al. 1, let. c, LFAIE);
+d’un fonds de placement immobilier qui ne fait pas l’objet d’un marché
+régulier ou de parts d’un patrimoine analogue (art. 4, al. 1, let. c, LFAIE);
 
 b.
 
@@ -813,11 +822,9 @@ Données minimales devant figurer dans les décisions
 (art. 17, al. 1)
 
 1
-
-Acquéreur
-
 11
 
+Acquéreur
 Nom ou raison sociale, représenté par:
 
 12
@@ -865,11 +872,9 @@ autorisées à acquérir l’immeuble qu’elles vendent)
 Nationalité (pour les personnes physiques)
 
 3
-
-Immeubles
-
 31
 
+Immeubles
 Canton, commune, lieu, numéro du registre foncier et de la parcelle
 
 32
@@ -878,7 +883,8 @@ Genre (affectation prévue)
 
 33
 
-Quote-part en priorité indivise ou nombre des propriétaires en mains communes
+Quote-part en priorité indivise ou nombre des propriétaires en mains
+communes
 
 34
 
@@ -893,11 +899,11 @@ d’acquérir: les surfaces de tous les immeubles appartenant à la société)
 211.412.411
 
 4
-
-Acte juridique
-
 41
 
+Dispositions complémentaires et d'exécution du CC
+
+Acte juridique
 Forme et date
 
 42
@@ -911,9 +917,6 @@ Prix en francs
 5
 
 Régime de l’autorisation
-
-Dispositions complémentaires et d'exécution du CC
-
 (art. 4 à 7 LFAIE, art. 1 et 2 OAIE)
 
 6
@@ -923,7 +926,8 @@ Motifs d’autorisation ou de refus
 
 7
 
-Dispositif de la décision y compris les conditions et charges
+Dispositif de la décision y compris les conditions et
+charges
 (art. 14 LFAIE, art. 11 OAIE)
 
 8

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164"
 title: "Ordinanza del 1<sup>o</sup> ottobre 1984 sull'acquisto di fondi da parte di persone all'estero (OAFE)"
 short: "OAFE"
 lang: "it"
-version: "2006-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20060201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20060201-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di persone all’estero
 211.412.411
 
 (OAFE)
-del 1° ottobre 1984 (Stato 31 gennaio 2006)
+del 1° ottobre 1984 (Stato 25 luglio 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 36 capoverso 1 della legge federale del 16 dicembre 19831
@@ -178,7 +178,7 @@ che l’acquirente deve intrattenere nel luogo dell’abitazione secondaria per 
 interessi prevalentemente economici, scientifici, culturali o altri interessi importanti.
 2 Parentela o affinità con persone in Svizzera e soggiorni di vacanza, di cura, di stu-
 
-dio o altri soggiorni passeggeri non giustificano di per sè rapporti stretti e degni di
+dio o altri soggiorni passeggeri non giustificano di per sé rapporti stretti e degni di
 protezione.
 
 12
@@ -303,12 +303,12 @@ Art. 11
 
 Condizioni e oneri
 
-1 Se l’acquirente, il coniuge o un suo figlio minore di 18 anni sono già proprietari di
+1 Se l’acquirente, il coniuge, il partner registrato o un suo figlio minore di 18 anni sono
 
-un’abitazione secondaria ai sensi dell’articolo 9 capoverso 1 lettera c LAFE, di
-un’abitazione di vacanza o di un’unità di abitazione in apparthotel, l’acquisto di un
-altro fondo di tale genere può essere autorizzato unicamente alla condizione che il
-primo fondo venga precedentemente alienato (art. 12 lett. d LAFE).27
+già proprietari di un’abitazione secondaria ai sensi dell’articolo 9 capoverso 1 lettera c
+LAFE, di un’abitazione di vacanza o di un’unità di abitazione in apparthotel, l’acquisto
+di un altro fondo di tale genere può essere autorizzato unicamente alla condizione che
+il primo fondo venga precedentemente alienato (art. 12 lett. d LAFE).27
 2 Le autorizzazioni sono di regola subordinate almeno ai seguenti oneri da menzio-
 
 nare nel registro fondiario (art. 14 LAFE):
@@ -337,7 +337,8 @@ Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 200
 (RU 2003 1635).
 Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1115).
-Nuovo testo giusta il n. I dell’O del 4 mar. 2005 (RU 2005 1341).
+Nuovo testo giusta il n. 2 dell’all. 2 all’O del 28 giu. 2006, in vigore dal 1° gen. 2007
+(RU 2006 2923).
 
 5
 
@@ -540,7 +541,6 @@ la superficie del fondo non supera i 3000 m2.
 3 Nel caso di un acquisto di un’abitazione secondaria da parte di un frontaliere nella
 
 regione del suo luogo di lavoro (art. 7 lett. j LAFE), si rinuncia al rinvio se:
-a.
 
 33
 34
@@ -551,8 +551,6 @@ a.
 
 8
 
-l’acquirente presenta un permesso per frontalieri CE-AELS valido (art. 4
-cpv. 1 OLCP39);
 Nuovo testo giusta il n. I dell’O del 10 set. 1997 (RU 1997 2122).
 RS 210
 Per. introdotto dal n. I dell’O del 10 set. 1997 (RU 1997 2122).
@@ -563,6 +561,11 @@ Introdotto dal n. I dell’O del 10 set. 1997 (RU 1997 2122).
 Acquisto di fondi da parte di persone all’estero – O
 
 211.412.411
+
+a.
+
+l’acquirente presenta un permesso per frontalieri CE-AELS valido (art. 4
+cpv. 1 OLCP39);
 
 b.
 
@@ -616,7 +619,6 @@ abitazioni (art. 9 cpv. 1 lett. a LAFE);
 e.42 delle autorità cantonale e federale competenti quando si tratti di stabilire se
 esistano interessi che giustificano l’acquisto di una abitazione secondaria ai
 sensi dell’articolo 9 capoverso 1 lettera c LAFE.
-2 L’autorità di prima istanza può chiedere il parere di altre autorità federali o cantonali per accertare i fatti (art. 22 cpv. 1 e 24 cpv. 1 LAFE).
 
 39
 40
@@ -632,9 +634,12 @@ Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 200
 9
 
 211.412.411
-Art. 20
 
 Disposizioni di complemento e d’applicazione del CC
+
+2 L’autorità di prima istanza può chiedere il parere di altre autorità federali o cantonali per accertare i fatti (art. 22 cpv. 1 e 24 cpv. 1 LAFE).
+
+Art. 20
 
 Statistica
 
@@ -647,7 +652,10 @@ b.
 
 ...44
 
-c.45 il riacquisto svizzero di abitazioni di vacanza e unità d’abitazione in apparthotel.
+c.45
+
+il riacquisto svizzero di abitazioni di vacanza e unità d’abitazione in apparthotel.
+
 2 L’ufficiale del registro fondiario comunica senza indugi e gratuitamente le relative
 
 iscrizioni all’Ufficio federale di giustizia, tramite modulo procuratogli da quest’ultimo; i Cantoni possono stabilire che le comunicazioni vengano trasmesse dalle
@@ -668,6 +676,14 @@ Abrogazione di disposizioni
 
 1 Sono abrogate:
 
+43
+44
+45
+46
+47
+
+10
+
 a.
 
 l’ordinanza del 21 dicembre 197346 sull’acquisto di fondi da parte di persone
@@ -678,33 +694,20 @@ b.
 l’ordinanza del 25 marzo 196447 del Dipartimento militare federale concernente l’acquisto di fondi situati in prossimità di opere militari importanti, da
 parte di persone all’estero.
 
-2 Gli oneri derivanti da autorizzazioni rilasciate conformemente al diritto previgente
-
-(DF del 23 mar. 196148 sull’acquisto di fondi da parte di persone all’estero, DCF del
-26 giu. 197249 che vieta l’investimento di capitali stranieri in immobili svizzeri e
-43
-44
-45
-46
-47
-48
-49
-
-10
-
 Nuovo testo giusta il n. I dell’O del 10 set. 1997 (RU 1997 2122).
 Abrogata dal n. I dell’O del 23 nov. 1988 (RU 1988 1998).
 Nuovo testo giusta il n. I dell’O del 10 set. 1997 (RU 1997 2122).
 [RU 1974 95 998, 1976 607 884 1746]
 [RU 1964 314]
-[RU 1961 213, 1965 1240, 1970 1195, 1974 83, 1977 1689 n. II, 1982 1914.
-RU 1984 1148 art. 37 cpv. 1]
-[RU 1972 1238. RU 1974 95 art. 26]
 
 Acquisto di fondi da parte di persone all’estero – O
 
 211.412.411
 
+2 Gli oneri derivanti da autorizzazioni rilasciate conformemente al diritto previgente
+
+(DF del 23 mar. 196148 sull’acquisto di fondi da parte di persone all’estero, DCF del
+26 giu. 197249 che vieta l’investimento di capitali stranieri in immobili svizzeri e
 O del 10 nov. 197650 sull’acquisto di fondi in luoghi turistici da parte di persone
 all’estero), restano in vigore; rimangono salvi il capoverso 2 delle disposizioni finali
 della modifica del 30 aprile 199751 e le disposizioni finali della modifica
@@ -715,12 +718,17 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1985.
 
+48
+49
 50
 51
 52
 53
 54
 
+[RU 1961 213, 1965 1240, 1970 1195, 1974 83, 1977 1689 n. II, 1982 1914.
+RU 1984 1148 art. 37 cpv. 1]
+[RU 1972 1238. RU 1974 95 art. 26]
 [RU 1976 2389, 1979 806, 1980 1875, 1981 2070, 1983 1614]
 RU 1997 2086
 RU 2002 702
@@ -741,8 +749,8 @@ Contingenti d’autorizzazioni
 1 Il
 
 numero massimo, previsto per l’insieme del Paese, delle autorizzazioni per
-l’acquisto di abitazioni di vacanza e di unità d’abitazione in apparthotel è stabilito
-a 1420 l’anno.
+l’acquisto di abitazioni di vacanza e di unità d’abitazione in apparthotel è stabilito a
+1420 l’anno.
 
 2 I contingenti d’autorizzazioni cantonali annui sono stabiliti come segue:
 
@@ -779,7 +787,7 @@ Vallese
 Neuchâtel
 Giura
 
-Nuovo testo giusta il n. I dell’O dell'11 gen. 2006 (RU 2006 93).
+Nuovo testo giusta il n. I dell’O dell’11 gen. 2006 (RU 2006 93).
 
 20
 45
@@ -799,11 +807,9 @@ Dati minimi che devono figurare nelle decisioni
 (art. 17 cpv. 1)
 
 1
-
-Acquirente
-
 11
 
+Acquirente
 Nome o ditta, rappresentato da:
 
 12
@@ -872,7 +878,13 @@ di partecipazione ad una persona giuridica o ad una società senza
 personalità giuridica ma con capacità patrimoniale: la superficie di ogni
 fondo appartenente alla società)
 
+13
+
+211.412.411
+
 4
+
+Disposizioni di complemento e d’applicazione del CC
 
 Negozio giuridico
 
@@ -887,13 +899,8 @@ Genere del diritto
 43
 
 Prezzo in franchi
-13
-
-211.412.411
 
 5
-
-Disposizioni di complemento e d’applicazione del CC
 
 Obbligo dell’autorizzazione
 (art. 4 a 7 LAFE, art. 1 e 2 OAFE)
@@ -912,5 +919,5 @@ Dispositivo della decisione, condizioni e oneri compresi
 
 14
 
-Comunicazione con data, destinatario ed indicazione dei rimedi
-giuridici
+Comunicazione con data, destinatario ed indicazione
+dei rimedi giuridici
