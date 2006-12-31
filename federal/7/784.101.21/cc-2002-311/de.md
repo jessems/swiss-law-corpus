@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20060801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20060801-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 18. Juli 2006)
+vom 14. Juni 2002 (Stand am 28. November 2006)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom
@@ -60,8 +60,7 @@ Marke, Typ und Name des Herstellers;
 
 c.
 
-angewandtes Konformitätsbewertungsverfahren (Art. 13 FAV) sowie gegebenenfalls Identifikationsnummer der für die Konformitätsbewertung
-zuständigen Stelle (Art. 21 FAV);
+angewandtes Konformitätsbewertungsverfahren (Art. 13 FAV) sowie gegebenenfalls Identifikationsnummer der für die Konformitätsbewertung zuständigen Stelle (Art. 21 FAV);
 
 d.
 
@@ -340,10 +339,10 @@ betreffend die Funkanlagen, die der regionalen
 Vereinbarung über den Binnenschifffahrtsfunk
 unterliegen.
 Technische und administrative Anforderungen
-betreffend die Seefunkanlagen, die für die Ausrüstung von nicht dem SOLAS-Übereinkommen
+betreffend die Seefunkanlagen, die für die Ausrüstung von nicht dem SOLAS-Übereinkommen9
 unterliegenden Seeschiffen zwecks Teilnahme am
 weltweiten Seenot- und Sicherheitsfunksystem
-(GMDSS) bestimmt sind und nicht unter die Richtlinie 96/98/EG9 des Rates über Schiffsausrüstung
+(GMDSS) bestimmt sind und nicht unter die Richtlinie 96/98/EG10 des Rates über Schiffsausrüstung
 fallen.
 Technische und administrative Anforderungen
 betreffend Lawinenverschüttetensuchgeräte mit
@@ -372,6 +371,7 @@ PTA 05
 8
 
 9
+10
 
 6
 
@@ -390,17 +390,18 @@ FAV
 Fassung gemäss Ziff. I Abs. 1 der V des BAKOM vom 19. Mai 2005 (AS 2005 2219).
 Bereinigt gemäss Ziff. I der V des BAKOM vom 21. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5139).
+SR 0.747.363.33
 Abl. Nr. L 46 vom 17. 2.1997. Der Text der Richtlinie kann beim Bundesamt für
 Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen werden.
 
 Fernmeldeanlagen - V des BAKOM
 
 784.101.21
-Anhang 210
+Anhang 211
 (Art. 1 Abs. 2)
 
 Vorgeschriebene Schnittstellen gemäss Artikel 3 Absatz 1 FAV
-Nr
+Nr.
 
 Titel der technischen Anforderung
 
@@ -473,29 +474,30 @@ Strassentransport- und Verkehrstelematik (SRD)
 2
 2
 2
-
-10
-
-3
-3
-3
-4
-2
-2
-4
-3
-3
-
 2
 3
 3
 3
-2
-4
-3
-2
 5
 3
+
+11
+
+2
+4
+3
+3
+2
+2
+3
+3
+3
+2
+4
+4
+3
+5
+4
 3
 4
 2
@@ -503,15 +505,15 @@ Strassentransport- und Verkehrstelematik (SRD)
 Fassung gemäss Ziff. II der V des BAKOM vom 19. Mai 2003 (AS 2003 1490). Bereinigt
 gemäss Ziff. II Abs. 2 der V des BAKOM vom 15. Dez. 2003 (AS 2003 5193), Ziff. I der
 V des BAKOM vom 20. Jan. 2005 (AS 2005 681), Ziff. I Abs. 2 der V des BAKOM vom
-19. Mai 2005 (AS 2005 2219), Ziff. I der V des BAKOM vom 7. Sept. 2005
-(AS 2005 4627), vom 21. Nov. 2005 (AS 2005 5139) und vom 3. Juli 2006
-(AS 2006 2915).
+19. Mai 2005 (AS 2005 2219), Ziff. I der V des BAKOM vom 7. Sept. 2005 (AS 2005
+4627), vom 21. Nov. 2005 (AS 2005 5139), vom 3. Juli 2006 (AS 2006 2915) und vom
+15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4665).
 
 7
 
 784.101.21
 
-Nr
+Nr.
 
 Titel der technischen Anforderung
 
@@ -530,7 +532,7 @@ Fernmeldeverkehr
 
 Ausgabe
 
-5
+6
 2
 3
-3
+4
