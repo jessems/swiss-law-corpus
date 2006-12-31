@@ -5,18 +5,16 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/142"
 title: "Ordinanza del 25 novembre 1998 concernente l'accesso alla rete ferroviaria (OARF)"
 short: "OARF"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-142-20040101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-142-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+742.122
 Ordinanza
 concernente l’accesso alla rete ferroviaria
-
-742.122
-
 (OARF)
-del 25 novembre 1998 (Stato 12 agosto 2003)
+del 25 novembre 1998 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9, 9a, 9b e 97 della legge del 20 dicembre 19571 sulle ferrovie
@@ -120,8 +118,8 @@ sono titolari di una concessione ai sensi dell’articolo 5 della LFerr.
 
 rete.
 3 L’autorizzazione dev’essere richiesta almeno tre mesi prima dell’inizio previsto
-dell’esercizio.
 
+dell’esercizio.
 Art. 4
 
 Affidabilità
@@ -131,8 +129,8 @@ Affidabilità
 ferroviario, l’impresa richiedente deve fornire la prova che è in grado di garantire
 sempre un esercizio sicuro e affidabile (art. 9 cpv. 2 lett. a LFerr).
 2 L’impresa richiedente e i suoi amministratori responsabili non devono essere stati
-condannati nel corso degli ultimi dieci anni per:
 
+condannati nel corso degli ultimi dieci anni per:
 a.
 
 un crimine; o
@@ -161,7 +159,6 @@ Efficienza finanziaria
 il capitale proprio (incluso il capitale di terzi a copertura dei rischi) e il capitale di
 terzi, le riserve palesi e occulte, le liquidità disponibili, i debiti e le entrate assicurate
 lascia presumere che essa può fare fronte ai suoi obblighi finanziari per almeno un
-anno. Le indicazioni necessarie sono definite nell’allegato 1. Qualora la condizione
 2
 
 2
@@ -172,18 +169,19 @@ Accesso alla rete ferroviaria
 
 742.122
 
+anno. Le indicazioni necessarie sono definite nell’allegato 1. Qualora la condizione
 non sia adempiuta, ma sia in atto un risanamento finanziario, può essere rilasciata
 un’autorizzazione provvisoria per un massimo di sei mesi.
 2 Se gli obblighi finanziari superano le liquidità e i ricavi disponibili in Svizzera,
 
 l’Ufficio federale può esigere una garanzia bancaria o una fideiussione di un’impresa svizzera solvibile.
 3 L’impresa richiedente deve provare all’Ufficio federale che è assicurata contro le
+
 conseguenze della responsabilità civile per almeno 100 milioni di franchi per sinistro, oppure deve esibire coperture assicurative equivalenti (art. 9 cpv. 2 lett. d
 LFerr). Il contratto d’assicurazione deve contenere la seguente disposizione: se il
 contratto si estingue prima della data indicata nel certificato assicurativo, la compagnia d’assicurazione s’impegna nondimeno a coprire le pretese di risarcimento
 secondo le disposizioni del contratto fino al momento della revoca dell’autorizzazione, ma al massimo per 15 giorni dopo che l’Ufficio federale è stato informato della fine del contratto. È considerata quale data di revoca il giorno in cui la
 relativa decisione è entrata in vigore.
-
 Art. 6
 
 Personale
@@ -194,9 +192,9 @@ impiegato dispone delle qualifiche necessarie per garantire un esercizio sicuro,
 particolare ai sensi dell’ordinanza del 23 novembre 19833 sulle ferrovie (OFerr)
 (art. 9 cpv. 2 lett. b LFerr).
 2 L’impresa richiedente deve provare di osservare le prescrizioni in materia di diritto
+
 del lavoro e di garantire le condizioni di lavoro del settore (art. 9 cpv. 2 lett. e
 LFerr).
-
 Art. 7
 
 Veicoli
@@ -206,8 +204,7 @@ Veicoli
 cizio sicuro (art. 9 cpv. 2 lett. c LFerr). In particolare, occorre assicurarsi che:
 a.
 
-siano impiegati soltanto veicoli omologati conformemente alla OFerr4,
-secondo disposizioni estere almeno equivalenti o secondo le disposizioni
+siano impiegati soltanto veicoli omologati conformemente alla OFerr4, secondo disposizioni estere almeno equivalenti o secondo le disposizioni
 dell’UIC, e ne sia garantito il controllo periodico;
 
 b.
@@ -222,12 +219,7 @@ le prescrizioni d’esercizio del gestore dell’infrastruttura siano rispettate
 2 Dalle indicazioni sul veicolo deve risultare in quale Paese è avvenuta l’omologa-
 
 zione e quando è stato effettuato l’ultimo controllo periodico generale.
-Art. 8
 
-Attestato di sicurezza
-
-Il rispetto delle disposizioni concernenti il personale da impiegare e i veicoli, in
-relazione alle tratte da percorrere, alla garanzia dell’assicurazione di responsabilità
 3
 4
 
@@ -237,9 +229,14 @@ RS 742.141.1
 3
 
 742.122
+Art. 8
 
 Ferrovie
 
+Attestato di sicurezza
+
+Il rispetto delle disposizioni concernenti il personale da impiegare e i veicoli, in
+relazione alle tratte da percorrere, alla garanzia dell’assicurazione di responsabilità
 civile prescritta e al rispetto generale delle disposizioni di sicurezza per le tratte da
 utilizzare (art. 9 cpv. 2 lett. f LFerr), va confermato all’Ufficio federale 30 giorni
 prima di avviare l’esercizio e in seguito all’inizio di ogni anno d’orario, corredate
@@ -278,23 +275,14 @@ un’ordinanza;
 
 d.
 
-pubblica le condizioni fondamentali dell’accesso alla rete che non sono
-esplicitate nella presente ordinanza e le caratteristiche tecniche essenziali
-della tratta quali il profilo (pendenza), i raggi delle curve, la lunghezza dei
-binari di scambio, le lunghezze dei marciapiedi, la classe della tratta, il
+pubblica le condizioni fondamentali dell’accesso alla rete che non sono esplicitate nella presente ordinanza e le caratteristiche tecniche essenziali della tratta quali il profilo (pendenza), i raggi delle curve, la lunghezza dei binari di scambio, le lunghezze dei marciapiedi, la classe della tratta, il
 dispositivo di sicurezza (art. 42 OFerr5).
 
 2 L’Ufficio federale stabilisce le modalità delle pubblicazioni.
 3 Il gestore dell’infrastruttura deve fornire a tutti i macchinisti le istruzioni necessa-
 
 rie ad acquisire le conoscenze della tratta.
-Art. 11
 
-Scadenze per la richiesta di tracciati
-
-1 La normale attribuzione dei tracciati avviene in sintonia con la procedura in mate-
-
-ria di orario. L’Ufficio federale fissa le scadenze per la richiesta di tracciati e la procedura d’attribuzione unitamente a quelle per la procedura in materia di orario.
 5
 
 4
@@ -303,10 +291,16 @@ RS 742.141.1
 
 Accesso alla rete ferroviaria
 
+Art. 11
+
 742.122
 
-2 Chi richiede un tracciato al di fuori delle scadenze previste al capoverso 1, ma
+Scadenze per la richiesta di tracciati
 
+1 La normale attribuzione dei tracciati avviene in sintonia con la procedura in mate-
+
+ria di orario. L’Ufficio federale fissa le scadenze per la richiesta di tracciati e la procedura d’attribuzione unitamente a quelle per la procedura in materia di orario.
+2 Chi richiede un tracciato al di fuori delle scadenze previste al capoverso 1, ma
 almeno 60 giorni prima della prima corsa, è informato entro 30 giorni se il tracciato
 desiderato è libero.
 3 L’ultima scadenza per richiedere un tracciato scade:
@@ -335,14 +329,20 @@ Art. 12
 
 Attribuzione dei tracciati
 
-1 Il gestore dell’infrastruttura attribuisce i tracciati secondo l’ordine di priorità del-
+1 Il
 
-l’articolo 9a della LFerr. In caso di richieste dello stesso rango prende in considerazione quella che offre il maggiore contributo di copertura.
+gestore dell’infrastruttura attribuisce i tracciati secondo l’ordine di priorità
+dell’articolo 9a della LFerr. In caso di richieste dello stesso rango prende in considerazione quella che offre il maggiore contributo di copertura.
+
 2 Un’attribuzione è nulla se è stata concessa per eludere l’ordine di priorità.7
-3 La decisione di non attribuire un tracciato o di non attribuirlo nel momento auspicato dev’essere comunicata all’impresa richiedente spiegandone i motivi.
+3 La decisione di non attribuire un tracciato o di non attribuirlo nel momento auspi-
+
+cato dev’essere comunicata all’impresa richiedente spiegandone i motivi.
 4 L’impresa richiedente che per motivi non imputabili al gestore dell’infrastruttura
+
 rinuncia a utilizzare un tracciato attribuitole, è tenuta a risarcire il danno.
 4bis Se un utente della rete utilizza un tracciato su una tratta saturata (art. 12a) in
+
 misura minore rispetto a quanto stabilito dalle condizioni di accesso alla rete pubblicate, tale tracciato può essere attribuito a un’altra impresa richiedente. Sono
 eccettuati i casi in cui la minore utilizzazione non può essere influenzata dall’utente
 della rete e non è riconducibile a cause di carattere economico.8
@@ -350,11 +350,6 @@ della rete e non è riconducibile a cause di carattere economico.8
 
 tutto o in parte la priorità al traffico merci ai sensi dell’articolo 9a capoverso 3 della
 legge del 20 dicembre 1957 sulle ferrovie se soltanto in questo modo può essere
-svolto su rotaia. Sulle tratte sulle quali per giorno e settore vengono trasportati
-almeno 1000 passeggeri la priorità rimane accordata ogni ora a un paio di treni del
-traffico regionale e a lunga distanza. Se i passeggeri di un settore superano le
-4000 unità, la priorità si estenderà a due paia di treni.
-
 6
 7
 8
@@ -370,56 +365,55 @@ Introdotto dal n. I dell’O del 16 giu. 2003, in vigore dal 1° gen. 2004 (RU 2
 
 Ferrovie
 
+svolto su rotaia. Sulle tratte sulle quali per giorno e settore vengono trasportati
+almeno 1000 passeggeri la priorità rimane accordata ogni ora a un paio di treni del
+traffico regionale e a lunga distanza. Se i passeggeri di un settore superano le
+4000 unità, la priorità si estenderà a due paia di treni.
 6 Sono fatte salve le disposizioni inerenti ai trasporti della difesa integrata (art. 8a
+della L del 4 ott. 19859 sul trasporto pubblico).
 
-della legge del 4 ottobre 19859 sul trasporto pubblico).
 Art. 12a10
 
 Tratte saturate
 
-1 Se il gestore dell’infrastruttura non può prendere in considerazione tutte le richie-
+1 Se il gestore dell’infrastruttura non può prendere in considerazione tutte le richieste
 
-ste di attribuzione di tracciati a causa della capacità insufficiente della tratta, dichiara saturata tale tratta.
+di attribuzione di tracciati a causa della capacità insufficiente della tratta, dichiara
+saturata tale tratta.
 2 Se sono disponibili tratte alternative non saturate, queste vanno offerte a titolo
+
 sostitutivo.
 3 Quando una tratta è dichiarata saturata, il gestore dell’infrastruttura ha il diritto di
 
 sopprimere i tracciati già attribuiti a treni facoltativi e di non riproporli, a condizione
 che questo contribuisca ad aumentare la capacità.
 4 In caso di saturazione di una tratta, il gestore dell’infrastruttura esegue un’analisi
+
 delle cause della saturazione e presenta misure a breve e medio termine per porvi
 rimedio. Questa analisi della capacità è sottoposta all’Ufficio federale entro tre mesi
 dal giorno in cui la tratta è dichiarata saturata.
-
 Art. 12b11
 
 Accordi quadro
 
 1 Il gestore dell’infrastruttura e l’utente della rete possono concludere un accordo
 
-quadro sull’accesso alla rete. L’accordo specifica le caratteristiche dei tracciati attribuiti.
+quadro sull’accesso alla rete. L’accordo specifica le caratteristiche dei tracciati
+attribuiti.
 2 Gli accordi quadro sono conclusi di regola per due periodi di vigenza di un orario,
+
 al massimo tuttavia per un periodo di dieci anni.
 3 Gli accordi quadro non possono assicurare alcun diritto esclusivo all’utilizzazione.
 4 L’accordo quadro può essere denunciato dal gestore dell’infrastruttura per consen-
 
-tire un migliore utilizzo della tratta. L’accordo può prevedere il versamento di
-indennità per questi casi.
+tire un migliore utilizzo della tratta. L’accordo può prevedere il versamento di indennità per questi casi.
 Art. 13
 
 Indicazioni relative all’utente della rete
 
 I nomi e gli indirizzi degli utenti della rete e le indicazioni contenute negli orari di
 servizio sono pubblici.
-Art. 14
 
-Perturbazioni dell’esercizio
-
-In caso di perturbazioni dell’esercizio, il gestore dell’infrastruttura ha il diritto di
-impartire istruzioni agli utenti della rete. Questi ultimi e il gestore dell’infrastruttura,
-per ovviare alle perturbazioni e per garantire il trasporto pubblico, sono tenuti a
-informarsi e prestarsi reciprocamente aiuto mettendo a disposizione personale e
-materiale.
 9
 10
 11
@@ -432,7 +426,17 @@ Introdotto dal n. I dell’O del 16 giu. 2003, in vigore dal 1° gen. 2004 (RU 2
 
 Accesso alla rete ferroviaria
 
+Art. 14
+
 742.122
+
+Perturbazioni dell’esercizio
+
+In caso di perturbazioni dell’esercizio, il gestore dell’infrastruttura ha il diritto di
+impartire istruzioni agli utenti della rete. Questi ultimi e il gestore dell’infrastruttura,
+per ovviare alle perturbazioni e per garantire il trasporto pubblico, sono tenuti a
+informarsi e prestarsi reciprocamente aiuto mettendo a disposizione personale e
+materiale.
 
 Sezione 5: Convenzione sull’accesso alla rete
 Art. 15
@@ -450,8 +454,7 @@ le parti contraenti;
 
 b.
 
-l’ammissibilità di ricorrere a subappaltatori o a imprese consociate e le
-informazioni da scambiare in questo caso;
+l’ammissibilità di ricorrere a subappaltatori o a imprese consociate e le informazioni da scambiare in questo caso;
 
 c.
 
@@ -490,31 +493,30 @@ Art. 16
 Diritto complementare
 
 Se la convenzione non prevede altrimenti, valgono le seguenti disposizioni:
+
+12
+
 a.
 
-la convenzione è trasferita senza altre formalità a un eventuale successore di
-diritto;
+la convenzione è trasferita senza altre formalità a un eventuale successore di diritto;
 
 b.
 
 le deroghe temporali e territoriali al tracciato definito sono ammesse soltanto
 in caso di forza maggiore.
 
-Art. 17
-
-Utilizzo delle propria infrastruttura
-
-Se un’impresa circola sulla propria infrastruttura, deve previamente fornire all’Ufficio federale indicazioni ai sensi dell’articolo 15 capoverso 2 lettere d–g.
-
-12
-
 Abrogata dal n. I dell’O del 16 giu. 2003 (RU 2003 2479).
 
 7
 
 742.122
+Art. 17
 
 Ferrovie
+
+Utilizzo delle propria infrastruttura
+
+Se un’impresa circola sulla propria infrastruttura, deve previamente fornire all’Ufficio federale indicazioni ai sensi dell’articolo 15 capoverso 2 lettere d–g.
 
 Sezione 6:
 
@@ -528,11 +530,13 @@ Principio
 
 prezzo di base e dei prezzi per le prestazioni complementari.
 2 Il prezzo di base si compone del prezzo minimo e del contributo di copertura.
-3 Il prezzo dei tracciati per una tratta deve sempre essere fissato senza discriminazioni secondo le stesse tariffe.
+3 Il prezzo dei tracciati per una tratta deve sempre essere fissato senza discrimina-
+
+zioni secondo le stesse tariffe.
 4 Non sono ammessi differenziazioni e sconti che vanno oltre quelli stabiliti negli
+
 articoli 19, 20 e 22. Sono ammesse convenzioni che semplificano il conteggio;
 dev’essere però possibile provare in ogni momento che terzi non ne sono svantaggiati.
-
 Art. 19
 
 Prezzo minimo
@@ -582,10 +586,13 @@ c.
 la copertura del tracciato nelle ore di punta e in quelle di scarso traffico,
 nonché la regolarità e la frequenza di utilizzazione di una tratta;
 
+Accesso alla rete ferroviaria
+
 d.
 
-il prezzo offerto dall’utente della rete se per certi tracciati vi è una grossa
-richiesta o se per un determinato tracciato vi sono più richieste;
+742.122
+
+il prezzo offerto dall’utente della rete se per certi tracciati vi è una grossa richiesta o se per un determinato tracciato vi sono più richieste;
 
 e.
 
@@ -594,10 +601,6 @@ le tonnellate-chilometri lorde (tkmL) e la velocità massima consentita;
 f.
 
 le tonnellate-chilometri nette (tkmN), ma indipendentemente dalla merce trasportata, o i viaggiatori-chilometri (vkm);
-
-Accesso alla rete ferroviaria
-
-742.122
 
 g.
 
@@ -617,19 +620,19 @@ j.
 le indicazioni della Confederazione nel quadro della promozione del traffico
 combinato.
 
-2 Nel traffico viaggiatori concessionario, il contributo di copertura è fissato dall’autorità di concessione nel seguente modo:
+2 Nel traffico viaggiatori concessionario, il contributo di copertura è fissato dall’au-
 
+torità di concessione nel seguente modo:
 a.
 
 per il traffico commissionato, ogni volta 18 mesi prima dell’inizio dell’anno
-d’orario, dopo aver consultato i gestori dell’infrastruttura, gli utenti della
-rete e i committenti interessati;
+d’orario, dopo aver consultato i gestori dell’infrastruttura, gli utenti della rete
+e i committenti interessati;
 
 b.
 
 per gli altri tipi di traffico all’atto del rilascio della concessione in base alla
-domanda e alla proposta dei gestori dell’infrastruttura interessati; se la concessione è rilasciata per più di cinque anni, occorre prevedere un riesame
-periodico e una rideterminazione del contributo di copertura.
+domanda e alla proposta dei gestori dell’infrastruttura interessati; se la concessione è rilasciata per più di cinque anni, occorre prevedere un riesame periodico e una rideterminazione del contributo di copertura.
 
 3 I contributi di copertura devono essere pubblicati (art. 10).
 
@@ -657,30 +660,28 @@ informatiche necessarie a tale scopo;
 d.
 
 per i treni viaggiatori, la messa a disposizione di un binario con bordo del
-marciapiede nelle stazioni di partenza, intermediarie e di arrivo dei treni nell’ambito delle esigenze del traffico sistematico e l’accesso dei passeggeri alle
-installazioni per il pubblico di tali stazioni;
+marciapiede nelle stazioni di partenza, intermediarie e di arrivo dei treni
+nell’ambito delle esigenze del traffico sistematico e l’accesso dei passeggeri
+alle installazioni per il pubblico di tali stazioni;
 
 e.
 
 nel traffico merci, l’utilizzazione del binario da parte del treno la cui composizione rimane invariata tra il punto di partenza e il punto d’arrivo convenuti.
 
 2 Il prezzo di base è completato da un sistema bonus/malus volto a ridurre al minimo
+
 le perturbazioni e a migliorare le prestazioni della rete ferroviaria. Questo sistema
 può prevedere pene convenzionali per atti che perturbano il funzionamento della
-rete, compensazioni per le imprese vittime di tali perturbazioni nonché premi in caso
-di prestazioni superiori alle previsioni. L’Ufficio federale regola i dettagli.13
-
-13
-
-Introdotto dal n. I dell’O del 16 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 2479).
 
 9
 
 742.122
 
-Art. 22
-
 Ferrovie
+
+rete, compensazioni per le imprese vittime di tali perturbazioni nonché premi in caso
+di prestazioni superiori alle previsioni. L’Ufficio federale regola i dettagli.13
+Art. 22
 
 Prestazioni supplementari
 
@@ -729,9 +730,9 @@ l’ubicazione in funzione della domanda e del valore dell’investimento. Gli a
 prezzi devono essere fissati per analogia secondo quanto previsto negli articoli 19 e
 20.
 3 Gli utenti della rete possono acquistare le prestazioni di cui al capoverso 1 lettera i,
-a prezzi liberamente negoziabili, anche presso imprese diverse dal gestore dell’infrastruttura. In tal caso, tali prestazioni sono considerate prestazioni di servizio
-(art. 23).16
 
+a prezzi liberamente negoziabili, anche presso imprese diverse dal gestore
+dell’infrastruttura. In tal caso, tali prestazioni sono considerate prestazioni di servizio (art. 23).16
 Art. 23
 
 Prestazioni di servizio
@@ -740,6 +741,7 @@ Prestazioni di servizio
 
 negoziabili anche presso imprese diverse dal gestore dell’infrastruttura. Non rientrano nell’accesso alla rete e comprendono in particolare:
 
+13
 14
 15
 16
@@ -755,15 +757,7 @@ b.
 
 prestazioni di distribuzione;
 
-c.
-
-gestione dei bagagli;
-
-d.
-
-intervento per ovviare a difetti non tali da impedire l’esercizio, piccola
-manutenzione, grande manutenzione, pulizia dei veicoli;
-
+Introdotto dal n. I dell’O del 16 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 2479).
 Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 2479).
 Introdotta dal n. I dell’O del 16 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 2479).
@@ -772,9 +766,17 @@ Abrogata dal n. I dell’O del 16 giu. 2003 (RU 2003 2479).
 
 Accesso alla rete ferroviaria
 
-e.
-
 742.122
+
+c.
+
+gestione dei bagagli;
+
+d.
+
+intervento per ovviare a difetti non tali da impedire l’esercizio, piccola manutenzione, grande manutenzione, pulizia dei veicoli;
+
+e.
 
 prestazioni di telecomunicazione e di informatica che non concernono la circolazione dei treni propriamente detta.
 
@@ -793,20 +795,19 @@ Art. 25
 
 Commissione di arbitrato
 
-1 Organizzazione
+1 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comuni-
 
-e procedura della Commissione di arbitrato conformemente
-all’articolo 40a della LFerr sono rette dall’ordinanza del 3 febbraio 199318 concernente l’organizzazione e la procedura delle commissioni federali di ricorso e di
-arbitrato.
+cazioni regola l’organizzazione e la procedura della Commissione di arbitrato conformemente all’articolo 40a della LFerr.18
 2 I membri della Commissione non devono essere necessariamente cittadini svizzeri.
 3 La Commissione sottostà amministrativamente all’Ufficio federale.
 4 Essa
 
 è tenuta a emanare la sua decisione nei due mesi successivi alla fine
 dell’istruttoria e a notificarla alle parti.
-5 Se la Commissione deve giudicare questioni fondamentali che toccano la legge sui
-cartelli19, consulta la Commissione della concorrenza. Nella sua decisione, la Commissione di arbitrato menziona il parere della Commissione della concorrenza.
 
+5 Se la Commissione deve giudicare questioni fondamentali che toccano la legge
+
+federale del 6 ottobre 199519 sui cartelli e altre limitazioni della concorrenza, consulta la Commissione della concorrenza. Nella sua decisione, la Commissione di arbitrato menziona il parere della Commissione della concorrenza.
 Art. 26
 
 Consultazione delle convenzioni
@@ -815,16 +816,18 @@ Consultazione delle convenzioni
 
 federale e la Commissione di arbitrato possono chiedere al gestore
 dell’infrastruttura di consultare le convenzioni.
+
 2 Chi prova di avere un interesse degno di protezione, in particolare chi percorre una
 
 tratta o prevede di percorrerla, può chiedere che gli vengano comunicati i prezzi dei
-tracciati. In caso di contenzioso in merito al diritto di consultazione, decide la
-Commissione di arbitrato.
-
+tracciati. In caso di contenzioso in merito al diritto di consultazione, decide la Commissione di arbitrato.
 18
+
 19
 
-RS 173.31
+Nuovo testo giusta il n. II 67 dell'O dell'8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 RS 251
 
 11
@@ -836,8 +839,11 @@ Ferrovie
 Sezione 8: Revoca dell’autorizzazione di accesso alla rete
 Art. 27
 1 L’Ufficio federale revoca l’autorizzazione di accesso alla rete se il titolare non
+
 adempie più le condizioni.
-2 Se il titolare di un’autorizzazione estera non adempie più i requisiti di cui agli articoli 4 - 8, l’Ufficio federale gli vieta l’accesso alla rete. L’Ufficio federale comunica
+2 Se il titolare di un’autorizzazione estera non adempie più i requisiti di cui agli arti-
+
+coli 4 - 8, l’Ufficio federale gli vieta l’accesso alla rete. L’Ufficio federale comunica
 questo divieto al servizio che ha rilasciato l’autorizzazione
 3 La revoca di un’autorizzazione estera riconosciuta in Svizzera vale anche per la
 
@@ -861,33 +867,35 @@ Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
 comunicazioni
 Inserire:
 ...
+
+20
+21
+
+12
+
+RS 742.101.1. Le modifiche qui appresso sono inserite nell’O menzionata.
+RS 173.31. Le modifiche qui appresso sono inserite nell’O menzionata.
+
+Accesso alla rete ferroviaria
+
 Art. 29
+
+742.122
 
 Disposizioni transitorie
 
 1 Per il traffico commissionato sulla base dell’ordinanza del 18 dicembre 199522
 
-sulle indennità, i prezzi dei tracciati validi all’entrata in vigore della presente ordi20
-21
-
-12
-
-RS 742.101.1. Le modificazioni qui appresso sono inserite nell’O menzionata.
-RS 173.31. Le modificazioni qui appresso sono inserite nell’O menzionata.
-
-Accesso alla rete ferroviaria
-
-742.122
-
-nanza e le indennità per le attuali stazioni e tratte comuni rimangono in vigore fino
+sulle indennità, i prezzi dei tracciati validi all’entrata in vigore della presente ordinanza e le indennità per le attuali stazioni e tratte comuni rimangono in vigore fino
 al cambiamento d’orario nel 1999. Il termine ai sensi dell’articolo 20 capoverso 1
 lettera a è applicato per la prima volta all’anno d’orario 2001/2002.
-2 Per le imprese di trasporto che prima dell’entrata in vigore della presente ordinanza impiegavano i propri veicoli su tratte estere, la domanda di rilascio di
+2 Per le imprese di trasporto che prima dell’entrata in vigore della presente ordinanza
+
+impiegavano i propri veicoli su tratte estere, la domanda di rilascio di
 un’autorizzazione per l’accesso alla rete è trattata come la domanda di rinnovo di
 detta autorizzazione. L’Ufficio federale accorda un termine da 6 a 24 mesi per i
 necessari adeguamenti risultanti dal nuovo diritto. Durante questo termine non è
 ancora necessario un attestato di sicurezza.
-
 Art. 30
 
 Entrata in vigore
@@ -925,8 +933,7 @@ capitale aziendale;
 
 d.
 
-costi pertinenti, inclusi i costi d’acquisto o gli acconti per veicoli, fondi,
-edifici, impianti e materiale rotabile;
+costi pertinenti, inclusi i costi d’acquisto o gli acconti per veicoli, fondi, edifici, impianti e materiale rotabile;
 
 e.
 
