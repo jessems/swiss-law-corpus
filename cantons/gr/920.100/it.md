@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "920.100"
 title: "Kantonales Waldgesetz"
 lang: "it"
-version: "2000-11-26"
-source: "https://www.lexfind.ch/tolv/40068/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40072/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7781"
 format: "pdf"
 ---
@@ -143,12 +143,14 @@ conservazione del bosco.
 2
 
 Art.
+1
 
 7
 
 Competenza
 
-1 9 L'autorità cantonale competente per la concessione di deroghe è il Dipartimento.
+9 L'autorità cantonale competente per la concessione di deroghe è il Dipartimento.
+
 2 Le domande di dissodamento devono essere inoltrate al competente ufficio forestale di circondario.
 
 Art.
@@ -157,9 +159,10 @@ Art.
 
 Esposizione / pubblicazione / opposizione
 
-1 10 Le domande di dissodamento vengono pubblicate nel Foglio ufficiale cantonale e sono esposte per 30 giorni nel
-
+10 Le domande di dissodamento vengono pubblicate nel Foglio ufficiale cantonale e sono esposte per 30 giorni nel
 comune interessato.
+1
+
 2 Le opposizioni devono essere indirizzate al Dipartimento entro il termine d'esposizione.
 3 Ha diritto a inoltrare opposizione colui che in base alla LFo 11 può impugnare un'autorizzazione di dissodamento
 
@@ -168,20 +171,16 @@ rilasciata.
 
 Art.
 
-9
+9 12
 
-Rimedi giuridici
-
-Contro le decisioni di dissodamento del Dipartimento può essere presentato ricorso al Tribunale amministrativo
-cantonale entro 20 giorni.
 Art.
 
 10
 
 Rimboschimento compensativo
 
-1 ... 12
-2 ... 13
+1 ... 13
+2 ... 14
 3 Prima di intraprendere il dissodamento può essere richiesta una garanzia della compensazione.
 
 Art.
@@ -203,10 +202,10 @@ Art.
 
 Compensazione
 
-1 ... 14
+1 ... 15
 2
 
-15 I vantaggi che risultano dalle autorizzazioni di dissodamento devono essere compensati da colui che causa il
+16 I vantaggi che risultano dalle autorizzazioni di dissodamento devono essere compensati da colui che causa il
 
 dissodamento e corrispondono al 50 percento della differenza di valore del fondo prima e dopo il dissodamento.
 3 I mezzi provenienti dalla compensazione di notevoli vantaggi in seguito a dissodamenti vengono assegnati al fondo di
@@ -222,16 +221,14 @@ Accertamento del carattere forestale
 
 forestale. Se la domanda d'accertamento del carattere forestale sta in relazione con una domanda di dissodamento, la
 competenza si conforma all'articolo 7.
-
 2 Il Dipartimento è competente per l'accertamento del carattere forestale tra zone edificabili e bosco. A tale scopo è
 
 possibile usufruire dell'esposizione pianificatoria delle utilizzazioni secondo la legge cantonale sulla pianificazione
 territoriale oppure eseguire una procedura autonoma d'esposizione dei piani. Gli accertamenti del carattere forestale
+
 contenuti nei piani d'esposizione entrano in vigore, se e per quanto entro il termine d'esposizione non venga inoltrata
 opposizione al Dipartimento e rilasciata una formale decisione dipartimentale.
-3 Contro le decisioni sull'accertamento del carattere forestale del Dipartimento può essere presentato ricorso al Tribunale
-
-amministrativo cantonale entro 20 giorni.
+3 … 17
 4 I costi vanno a carico del richiedente.
 5 Il Governo disciplina le particolarità della procedura per l'accertamento del carattere forestale.
 
@@ -252,7 +249,9 @@ competenza spetta al Governo, il quale decide in merito ai sussidiamenti nella s
 
 pianificazione delle utilizzazioni e di una licenza edilizia. Nel caso di strade forestali e opere di premunizione tale effetto
 vale anche per quanto concerne eventuali tratti situati al di fuori dell'area boschiva.
-3 Contro il progetto da esporre pubblicamente può essere presentata opposizione scritta al Governo entro 20 giorni
+3
+
+18 Contro il progetto da esporre pubblicamente può essere presentata opposizione scritta al Governo entro 30 giorni
 
 durante il termine d'esposizione. L'esposizione del progetto viene eseguita nei comuni interessati.
 4 E' autorizzato a inoltrare opposizione:
@@ -268,12 +267,12 @@ il comune interessato;
 
 c)
 
-le organizzazioni ecologiste a livello svizzero, se e per quanto sia loro aperto anche il gravame di diritto
-amministrativo al Tribunale federale.
+19 le organizzazioni ecologiste a livello svizzero, se e per quanto sia loro aperto anche il ricorso amministrativo al
 
-5 Contro l'approvazione del progetto può essere interposto ricorso presso il Tribunale amministrativo cantonale entro 20
+Tribunale federale.
+5 20 Contro l'approvazione del progetto può essere interposto ricorso presso il Tribunale amministrativo cantonale entro
 
-giorni.
+30 giorni.
 6 Il comune d'ubicazione rilascia il permesso per piccoli edifici e impianti forestali.
 7 Il competente ufficio forestale di circondario e il proprietario del bosco devono essere ascoltati.
 
@@ -285,7 +284,7 @@ Costruzioni e impianti non forestali nel bosco
 
 1 Costruzioni e impianti non forestali nel bosco necessitano oltre al permesso di dissodamento anche di
 
-un'autorizzazione d'eccezione giusta la legge federale sulla pianificazione del territorio del 22 giugno 1979 (LPT). 16
+un'autorizzazione d'eccezione giusta la legge federale sulla pianificazione del territorio del 22 giugno 1979 (LPT). 21
 2 Il Governo disciplina l'opportuno coordinamento della procedura.
 
 Art.
@@ -294,18 +293,20 @@ Art.
 
 Piccoli edifici e impianti non forestali nel bosco
 
-1 ... 17
+1 ... 22
 2 Le autorizzazioni d'eccezione giusta la legge sulla pianificazione del territorio necessitano dell'approvazione dell'Ufficio
 
 forestale di circondario. Eventuali oneri forestali devono essere integrati nell'autorizzazione d'eccezione in materia di
 pianificazione territoriale.
 Art.
+1
 
 17
 
 Inclusione del bosco nei piani d'utilizzazione
 
-1 18 L'inclusione di bosco in una zona d'utilizzazione è subordinata ad un'autorizzazione di dissodamento.
+23 L'inclusione di bosco in una zona d'utilizzazione è subordinata ad un'autorizzazione di dissodamento.
+
 2 Il bosco può essere utilizzato a titolo supplementare soltanto se le funzioni del bosco non vengono sostanzialmente
 
 pregiudicate.
@@ -319,7 +320,8 @@ Delimitazione tra bosco e zone edificabili
 
 presente legge i margini del bosco devono essere iscritti esattamente nei piani delle zone nel settore delle zone
 edificabili.
-2 ... 19
+
+2 ... 24
 3 Il Governo disciplina i dettagli sulla procedura.
 
 3.
@@ -332,16 +334,16 @@ Art.
 
 Accessibilità
 
-1 ... 20
-2 ... 21
+1 ... 25
+2 ... 26
 3
 
-22 Il Comune può stabilire limitazioni a breve scadenza relative all'accessibilità del bosco.
+27 Il Comune può stabilire limitazioni a breve scadenza relative all'accessibilità del bosco.
 
 4 Le limitazioni a lunga scadenza vengono stabilite nel quadro della pianificazione forestale o nei vari progetti.
 5
 
-23 Nelle selve di noci e nei castagneti la raccolta di frutti è riservata ai proprietari.
+28 Nelle selve di noci e nei castagneti la raccolta di frutti è riservata ai proprietari.
 
 6 L'organizzazione di grandi manifestazioni nel bosco necessita di un'autorizzazione del comune responsabile.
 
@@ -368,12 +370,16 @@ b)
 adempimento di compiti pubblici.
 
 3 I comuni possono ammettere ulteriori eccezioni e farle dipendere dal rilascio di un'autorizzazione.
-4 24 L'esecuzione spetta ai comuni.
+4
+
+29 L'esecuzione spetta ai comuni.
 
 4.
-Art.
 
 PROTEZIONE DEL BOSCO DA ALTRI INTERVENTI NOCIVI
+
+Art.
+
 21
 
 Utilizzazioni nocive
@@ -392,7 +398,9 @@ Art.
 Distanza dal bosco
 
 1 I comuni disciplinano la distanza di edifici e impianti rispetto al bosco nell'ambito della pianificazione delle utilizzazioni.
-2 25 Il Governo stabilisce le distanze minime.
+2
+
+30 Il Governo stabilisce le distanze minime.
 
 Art.
 
@@ -403,7 +411,6 @@ Pericolo d'incendio di boschi
 1 Nei periodi in cui sussiste un maggiorato pericolo d'incendio di boschi è proibito accendere fuochi nei boschi o nelle
 
 immediate vicinanze. Il servizio forestale cantonale diffonde la comunicazione di pericolo.
-
 2 Il Cantone sostiene i proprietari di boschi nella lotta contro gli incendi.
 
 III.
@@ -421,7 +428,7 @@ l'arginatura dei torrenti nel bosco.
 2 La delimitazione delle zone di pericolo spetta al servizio forestale cantonale.
 3 Il rilascio di piani delle zone di pericolo avviene nella procedura dei piani delle utilizzazioni giusta la legge cantonale
 
-sulla pianificazione territoriale. 26
+sulla pianificazione territoriale. 31
 4 Il Governo istituisce delle commissioni per la valutazione delle zone di pericolo.
 
 IV.
@@ -461,11 +468,13 @@ Piano di sviluppo del bosco
 
 gestione del bosco. Esso viene elaborato sotto la direzione del servizio cantonale forestale e in collaborazione con i
 comuni.
-2 Il piano di sviluppo del bosco viene esposto per 20 giorni in pubblica visione presso l'Ispettorato forestale cantonale 27
+2
 
-e nei comuni interessati.
+32 Il piano di sviluppo del bosco viene esposto per 30 giorni in pubblica visione presso l'Ispettorato forestale
+
+cantonale 33 e nei comuni interessati.
 3 La pubblicazione avviene sul Foglio Ufficiale Cantonale.
-4 Le obiezioni e i suggerimenti devono essere inoltrati all'Ispettorato forestale cantonale 28 entro il termine d'esposizione.
+4 Le obiezioni e i suggerimenti devono essere inoltrati all'Ispettorato forestale cantonale 34 entro il termine d'esposizione.
 4 Il piano di sviluppo del bosco necessita del consenso dei comuni interessati nonché dell'approvazione del Governo.
 
 Esso è vincolante per le autorità.
@@ -481,7 +490,7 @@ piano di sviluppo del bosco.
 2 Un piano aziendale forestale deve essere elaborato da tutti i proprietari di boschi con più di 40 ettari di superficie
 
 boschiva e per tutti i boschi con funzioni speciali di protezione. Esso necessita dell'approvazione dell'Ispettorato
-forestale 29 .
+forestale 35 .
 3 Le rinunce all'utilizzazione e le disposizioni di misure minime di cura devono di regola essere comprovate nel piano
 
 aziendale.
@@ -495,7 +504,6 @@ Riserve boschive
 
 di specie di fauna e flora e per mantenere particolari forme di sfruttamento.
 2 La delimitazione deve essere effettuata nel piano di sviluppo del bosco.
-
 3 Le riserve boschive necessitano dell'approvazione del proprietario del bosco.
 
 Art.
@@ -507,6 +515,7 @@ Sfruttamento del legno
 1 Per sfruttamenti del legno e interventi di cura nel bosco pubblico è necessaria di regola un'autorizzazione dell'Ufficio
 
 forestale.
+
 2 Nel bosco privato il proprietario può sfruttare il legno senza autorizzazione dell'organo forestale:
 
 a)
@@ -528,7 +537,7 @@ Divieto di taglio raso
 2 Sono escluse da tale divieto le misure previste giusta la legge federale per la rigenerazione di specie eliofile nonché gli
 
 sfruttamenti conformi alla superficie del bosco ceduo.
-3 Le deroghe vengono rilasciate dall'Ispettorato forestale cantonale 30 .
+3 Le deroghe vengono rilasciate dall'Ispettorato forestale cantonale 36 .
 
 Art.
 
@@ -564,12 +573,10 @@ Alienazione e spartizione
 necessitano dell'autorizzazione del Dipartimento.
 2 Se l'alienazione o la spartizione sono contemporaneamente subordinate a un'autorizzazione in virtù della legge
 
-federale del 4 ottobre 1991 sul diritto fondiario rurale, 31 le procedure d'autorizzazione vengono raggruppate e concluse
+federale del 4 ottobre 1991 sul diritto fondiario rurale, 37 le procedure d'autorizzazione vengono raggruppate e concluse
 con decisione unica.
 3 I boschi privati con una superficie globale inferiore a due ettari non possono essere frazionati.
-4 Contro le decisioni giusta i capoversi 1 e 2 può essere inoltrato ricorso al Tribunale amministrativo cantonale entro 20
-
-giorni.
+4 … 38
 
 2.
 
@@ -592,7 +599,6 @@ prevenzione e l'eliminazione di danni al bosco.
 
 l'adempimento duraturo delle funzioni del bosco. In modo particolare deve essere assicurato senza misure protettive il
 ringiovanimento con specie arboree stanziali.
-
 5 I proprietari del bosco, in collaborazione con gli organi cantonali, sono tenuti a mettere in pratica gli studi per la
 
 prevenzione e il ripristino dei danni al bosco.
@@ -605,6 +611,7 @@ Interventi straordinari nel caso di catastrofi forestali
 1 In caso di catastrofi, di minaccia per l'uomo o per beni materiali di valore, i comuni, d'intesa con gli organi forestali,
 
 possono adottare immediatamente i provvedimenti necessari.
+
 2 Eventuali autorizzazioni necessarie possono essere richieste successivamente.
 
 V.
@@ -695,14 +702,13 @@ di progetti con un elevato interesse cantonale.
 5 Se l'inizio della costruzione o l'ordinazione avvengono prima dell'emanazione della decisione di sussidio, il relativo
 
 diritto viene meno. Ne fanno eccezione i provvedimenti urgenti ai sensi dell'articolo 36 della presente legge.
-
 6 Il Cantone versa agli enti forestali responsabili una parte delle spese per gli stipendi dei sottispettori forestali. Con ciò
 
-vengono compensate le prestazioni pretese dal Cantone. Il Gran Consiglio stabilisce nell'ordinanza d'esecuzione 32
+vengono compensate le prestazioni pretese dal Cantone. Il Gran Consiglio stabilisce nell'ordinanza d'esecuzione 39
 l'ammontare del sussidio cantonale.
 7 I sussidi percepiti in modo indebito devono essere rimborsati.
 
-42 33
+42 40
 
 Art.
 
@@ -731,15 +737,15 @@ alla formazione e al perfezionamento del personale forestale.
 
 Art.
 
-43 34
+43 41
 
 Art.
 
-44 35
+44 42
 
 Art.
 
-45 36
+45 43
 
 Art.
 
@@ -747,12 +753,12 @@ Art.
 
 Crediti
 
-1 ... 37
+1 ... 44
 2
 
-38 I crediti d'investimento vengono svincolati dal Cantone, il quale è responsabile per la garanzia del rimborso.
+45 I crediti d'investimento vengono svincolati dal Cantone, il quale è responsabile per la garanzia del rimborso.
 
-3 ... 39
+3 ... 46
 
 VI.
 Art.
@@ -770,7 +776,9 @@ federale.
 3 Le contravvenzioni alle prescrizioni dell'articolo 20 della presente legge vengono punite dai comuni con multa fino a
 
 5 000 franchi.
-4 40 I comuni possono quindi punire infrazioni al diritto comunale alla stregua di contravvenzioni, per quanto non sia già
+4
+
+47 I comuni possono quindi punire infrazioni al diritto comunale alla stregua di contravvenzioni, per quanto non sia già
 
 prevista una relativa pena nel diritto federale o cantonale.
 Art.
@@ -779,13 +787,13 @@ Art.
 
 Azione penale: autorità competente, denuncia
 
-1 I reati giusta l'articolo 42 LFo 41 vengono giudicati dal giudice penale.
+1 I reati giusta l'articolo 42 LFo 48 vengono giudicati dal giudice penale.
 2 Le contravvenzioni giusta l'articolo 43 LFo e le contravvenzioni al diritto forestale cantonale vengono giudicate dal
 
 Dipartimento.
 3 I reati devono essere denunciati alla Procura pubblica, le contravvenzioni all'ufficio forestale di circondario competente
 
-o all'Ispettorato forestale cantonale 42 . Gli uffici di circolo e la Polizia cantonale sono tuttavia tenuti ad accogliere tutte le
+o all'Ispettorato forestale cantonale 49 . Gli uffici di circolo e la Polizia cantonale sono tuttavia tenuti ad accogliere tutte le
 denunce penali.
 Art.
 
@@ -793,7 +801,7 @@ Art.
 
 Procedura
 
-La procedura si conforma alle disposizioni della legge sulla giustizia penale 43 la procedura penale dinanzi alle autorità
+La procedura si conforma alle disposizioni della legge sulla giustizia penale 50 la procedura penale dinanzi alle autorità
 amministrative.
 Art.
 
@@ -813,17 +821,8 @@ PROCEDURA
 
 Art.
 
-51
+51 51
 
-Amministrazione della giustizia
-
-1 La procedura di gravame contro decisioni che vengono rilasciate in base alla presente legge si conforma alla legge
-
-sulla procedura nelle pratiche amministrative e costituzionali, 44 se la presente legge non dispone diversamente.
-2 Le decisioni del Governo o del Dipartimento possono essere impugnate con ricorso presso il Tribunale amministrativo,
-
-se giusta l'articolo 98a della legge federale sull'organizzazione giudiziaria (OG) 45 è necessaria una sentenza in ultima
-istanza da parte di un tribunale cantonale.
 Art.
 
 52
@@ -849,18 +848,19 @@ Art.
 
 Competenza del Cantone
 
-1 ... 46
+1 ... 52
 2 L'esecuzione della presente legge spetta al Governo.
 
 Art.
+1
 
 54
 
 Competenza dei comuni
 
-1 47 I comuni, in conformità al diritto preposto, possono rilasciare un ordinamento comunale sul bosco. Questo necessita
+53 I comuni, in conformità al diritto preposto, possono rilasciare un ordinamento comunale sul bosco. Questo necessita
 
-per la sua validità dell'approvazione dell’Ispettorato forestale 48 .
+per la sua validità dell'approvazione dell’Ispettorato forestale 54 .
 2 Se il comune non emana alcun ordinamento sul bosco, fa stato l'ordinamento del Cantone sul bosco.
 
 Art.
@@ -869,7 +869,7 @@ Art.
 
 Organizzazione forestale
 
-1 Gli organi del servizio forestale cantonale sono l'Ispettorato forestale 49 nonché gli uffici forestali di circondario e i
+1 Gli organi del servizio forestale cantonale sono l'Ispettorato forestale 55 nonché gli uffici forestali di circondario e i
 
 sottispettorati forestali.
 2 All'interno dei circondari forestali le superfici boschive sono ripartite in sottispettorati forestali.
@@ -892,11 +892,11 @@ Abrogazioni
 Vengono abrogate le disposizioni che si contrappongono alla presente legge, segnatamente:
 1.
 
-la legge forestale del Cantone dei Grigioni del 6 ottobre 1963 50 ;
+la legge forestale del Cantone dei Grigioni del 6 ottobre 1963 56 ;
 
 2.
 
-l'articolo 3 lettera a) cifra 7 della legge sull'incremento economico del 23 settembre 1990. 51
+l'articolo 3 lettera a) cifra 7 della legge sull'incremento economico del 23 settembre 1990. 57
 
 Art.
 
@@ -917,6 +917,7 @@ presente legge.
 4 I diritti di pascolo contestati devono essere rettificati entro 20 anni dall'entrata in vigore della legge. Se necessario il
 
 Governo può decretarne il riscatto.
+
 5 Gli esistenti ordinamenti forestali dei comuni devono essere adeguati al nuovo diritto entro cinque anni.
 
 Art.
@@ -926,7 +927,7 @@ Art.
 Entrata in vigore
 
 La presente legge, dopo la sua accettazione da parte del Popolo e dopo l'approvazione da parte della
-Confederazione, 52 viene dichiarata in vigore 53 dal Governo.
+Confederazione, 58 viene dichiarata in vigore 59 dal Governo.
 Note finali
 1
 
@@ -974,7 +975,8 @@ RS 921.0
 
 12
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
+Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3421; entrata in vigore
+il 1° gen. 2007
 
 13
 
@@ -986,35 +988,39 @@ Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv
 
 15
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
 
 16
 
-RS 700
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
 
 17
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
+Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3421; entrata in vigore
+il 1° gen. 2007
 
 18
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3422; entrato in vigore il
+1° gen. 2007
 
 19
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3422; entrato in vigore il
+1° gen. 2007
 
 20
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3422; entrato in vigore il
+1° gen. 2007
 
 21
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
+RS 700
 
 22
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
 
 23
 
@@ -1022,91 +1028,93 @@ Testo giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
 
 24
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
 
 25
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
 
 26
 
-CSC 801.100
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
 
 27
 
-Ora Ufficio forestale
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
 
 28
 
-Ora Ufficio forestale
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
 
 29
 
-Ora Ufficio forestale
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
 
 30
 
-Ora Ufficio forestale
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
 
 31
 
-RS 211.412.11
+CSC 801.100
 
 32
 
-AGS 1995, 3395
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3422; entrato in vigore il
+1° gen. 2007
 
 33
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
+Ora Ufficio forestale
 
 34
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
+Ora Ufficio forestale
 
 35
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
+Ora Ufficio forestale
 
 36
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
+Ora Ufficio forestale
 
 37
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
+RS 211.412.11
 
 38
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
+Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3422; entrata in vigore
+il 1° gen. 2007
 
 39
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
+AGS 1995, 3395
 
 40
 
-Introduzione giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
 
 41
 
-RS 921.0
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
 
 42
 
-Ora Ufficio forestale
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
 
 43
 
-CSC 350.000
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
 
 44
 
-CSC 370.500
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
 
 45
 
-RS 173.110
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
 
 46
 
@@ -1114,11 +1122,11 @@ Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv
 
 47
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
+Introduzione giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
 
 48
 
-Ora Ufficio forestale
+RS 921.0
 
 49
 
@@ -1126,16 +1134,41 @@ Ora Ufficio forestale
 
 50
 
-AGS 1964, 410
+CSC 350.000
 
 51
 
-CSC 932.100
+Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3422; entrata in vigore
+il 1° gen. 2007
 
 52
 
-Con decisione del 17 mar. 1995 del DFI
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
 
 53
+
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all’art. 2 cpv. 1
+
+54
+
+Ora Ufficio forestale
+
+55
+
+Ora Ufficio forestale
+
+56
+
+AGS 1964, 410
+
+57
+
+CSC 932.100
+
+58
+
+Con decisione del 17 mar. 1995 del DFI
+
+59
 
 Dichiarata in vigore con DG del 26 set. 1995 per il 1o gen. 1996
