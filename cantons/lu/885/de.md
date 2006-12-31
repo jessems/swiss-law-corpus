@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "885"
 title: "Gesetz über die Familienzulagen"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/58102/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/58106/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10996"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Gesetz
 über die Familienzulagen
 vom 10. März 1981 *
+
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 20. Juni 1980, 1
 
@@ -43,8 +44,8 @@ Zweigniederlassung oder Arbeitsstätte unterhalten.
 1
 
 Die Unterstellung bezieht sich auf die vom Arbeitgeber Beschäftigten. In Einzelfirmen oder
-Personengesellschaften mitarbeitende Ehegatten von Betriebsinhabern gelten nicht als Beschäftigte im Sinn
-dieses Gesetzes. 4
+Personengesellschaften mitarbeitende Ehegatten oder eingetragene Partner von Betriebsinhabern gelten nicht
+als Beschäftigte im Sinn dieses Gesetzes. 3a
 2
 
 Dem Gesetz unterstellt sind Arbeitgeber ohne Niederlassung oder Arbeitsstätte im Kanton Luzern für ihre
@@ -60,11 +61,13 @@ a.
 
 die eidgenössischen Gerichte, Anstalten, Verwaltungen und Betriebe,
 
-b. die landwirtschaftlichen Arbeitgeber, die dem Bundesgesetz über die Familienzulagen in der Landwirtschaft unterstehen.
+b. die landwirtschaftlichen Arbeitgeber, die dem Bundesgesetz über die Familienzulagen in der
+Landwirtschaft unterstehen.
 
 II. Familienzulagen für Arbeitnehmer
 
 1. Leistungen
+
 §45
 1
 
@@ -101,10 +104,10 @@ Nichterwerbstätige alleinstehende Mütter haben Anspruch auf die Geburtszulage,
 vor der Geburt bei einem diesem Gesetz unterstellten Arbeitgeber beschäftigt waren. 6
 2
 
-Arbeitslose, deren letzter Arbeitgeber dem Gesetz unterstand, haben Anspruch auf die Geburtszulage, wenn
-sie im Zeitpunkt der Geburt des Kindes Leistungen aufgrund des Bundesgesetzes über die
-Arbeitslosenversicherung und Insolvenzentschädigung 7 beziehen. 8
 3
+
+Arbeitslose, deren letzter Arbeitgeber dem Gesetz unterstand, haben Anspruch auf die Geburtszulage, wenn sie im Zeitpunkt der Geburt des
+Kindes Leistungen aufgrund des Bundesgesetzes über die Arbeitslosenversicherung und Insolvenzentschädigung 7 beziehen. 8
 
 Die Geburtszulage wird von der Familienausgleichskasse ausbezahlt, die im Zeitpunkt der Geburt für die
 Entrichtung der Kinderzulage zuständig ist, bzw. von der Familienausgleichskasse des letzten Arbeitgebers;
@@ -124,9 +127,9 @@ sind, endet der Anspruch auf Kinderzulagen mit dem letzten Tag des Monats, in de
 vollendet wird.
 2
 
-§7
-
 Anspruch auf Ausbildungszulagen 10
+
+§7
 
 Der Anspruch auf Ausbildungszulagen entsteht mit dem ersten Tag des Monats, in dem eine Ausbildung
 begonnen wird, frühestens jedoch nach vollendetem 16. Altersjahr, und endet am letzten Tag des Monats, in
@@ -134,19 +137,16 @@ dem die Ausbildung beendet wird oder die übrigen Bezugsvoraussetzungen wegfalle
 nach vollendetem 25. Altersjahr.
 1
 
+Der Anspruch auf Ausbildungszulagen besteht auch für verheiratete oder in eingetragener Partnerschaft
+lebende Jugendliche. 10a
 2
-
-10
-
-2
-
-Der Anspruch auf Ausbildungszulagen besteht auch für verheiratete Jugendliche. 10
 
 Übersteigt das Einkommen der anspruchsberechtigten Jugendlichen während der Ausbildung 70 Prozent der
 maximalen einfachen Altersrente der AHV, entfällt der Anspruch auf Ausbildungszulagen. 10
 3
 
 2. Bezugsvoraussetzungen
+
 §8
 1
 
@@ -174,7 +174,8 @@ a.
 eigenen Kinder,
 
 b. Stief- und Adoptivkinder, die unter ihrer Obhut leben,
-sofern diese in einem Staat wohnen, mit dem die Schweiz durch ein Sozialversicherungsabkommen verbunden ist. 12
+sofern diese in einem Staat wohnen, mit dem die Schweiz durch ein Sozialversicherungsabkommen
+verbunden ist. 12
 
 Wer Anspruch auf Familienzulagen erhebt, hat die Bezugsvoraussetzungen anhand amtlicher Dokumente
 nachzuweisen. Ausländische Dokumente sind zu übersetzen und in der Regel beglaubigen zu lassen. 12
@@ -192,19 +193,21 @@ Bezugsberechtigt sind Beschäftigte, deren Arbeitgeber diesem Gesetz unterstellt
 
 Teilzeitlich Beschäftigten werden Teilzulagen nach Massgabe der geleisteten Arbeitszeit ausgerichtet.
 
-Teilzeitlich Beschäftigten, unter deren Obhut das Kind steht und die dieses allein er-ziehen, wird die volle
+Teilzeitlich Beschäftigten, unter deren Obhut das Kind steht und die dieses allein erziehen, wird die volle
 Zulage ausgerichtet, wenn sie aufgrund eines ununterbrochenen Arbeitsverhältnisses während mindestens
 eines Fünftels der branchenüblichen Arbeitszeit erwerbstätig sind.
 3
 
-§ 10 14 Dauer der Bezugsberechtigung
+§ 10 14
+
+Dauer der Bezugsberechtigung
 
 Der Anspruch auf Zulagen besteht, unter Vorbehalt von § 5 Absatz 3, solange Anspruch auf einen der
 Arbeitsleistung angemessenen beitragspflichtigen Lohn besteht.
 1
 
 Endet ein Arbeitsverhältnis durch Todesfall, werden die Zulagen ausgerichtet, solange nach Arbeitsvertrag
-oder nach Artikel 338 OR 15 ein Lohnnachgenuss besteht.
+oder nach Artikel 338 OR 15 15 ein Lohnnachgenuss besteht.
 2
 
 Nach Eintritt der Arbeitsunfähigkeit wegen Krankheit oder Schwangerschaft besteht der Anspruch auf
@@ -214,8 +217,8 @@ Arbeitsunfähigkeit.
 
 Bei bewilligter Kurzarbeit oder wetterbedingter Reduktion der betriebsüblichen Arbeitszeit besteht
 Anspruch auf die bisherigen Zulagen, solange Kurzarbeits- oder Schlechtwetterentschädigung gemäss
-Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung
-16 ausgerichtet wird.
+Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung 16
+ausgerichtet wird.
 4
 
 § 11
@@ -226,8 +229,9 @@ Begrenzung der Zulage 17
 Für ein Kind wird höchstens eine volle Zulage nach diesem Gesetz ausgerichtet.
 
 Absatz 2 18
+§ 12 19
 
-§ 12 19 Anwendbare Zulagenordnung
+Anwendbare Zulagenordnung
 
 Können für ein Kind Leistungen aufgrund anderer Zulagenordnungen oder gleichartiger ausländischer
 Regelungen bezogen werden, findet dieses Gesetz ungeachtet der Höhe dieser Leistungen keine Anwendung.
@@ -238,14 +242,11 @@ Vorbehalten bleibt Absatz 2.
 
 Die Regelung von § 9 Absatz 2 findet Anwendung
 
-a. auf Personen, die Teilzulagen aufgrund einer andern schweizerischen Familienzulagenordnung beziehen und gleichzeitig bei einem diesem
-Gesetz unterstellten Arbeitgeber teilzeitlich beschäftigt sind,
-b. auf Selbständigerwerbende, die keine oder eine Teilzulage nach dem Bundesgesetz über die Familienzulagen in der Landwirtschaft
-
-oder nach § 26 dieses Gesetzes beziehen und gleichzeitig bei einem diesem Gesetz unterstellten
-Arbeitgeber teilzeitlich beschäftigt sind.
-20
-
+a. auf Personen, die Teilzulagen aufgrund einer andern schweizerischen Familienzulagenordnung beziehen
+und gleichzeitig bei einem diesem Gesetz unterstellten Arbeitgeber teilzeitlich beschäftigt sind,
+b. auf Selbständigerwerbende, die keine oder eine Teilzulage nach dem Bundesgesetz über die
+Familienzulagen in der Landwirtschaft 20 oder nach § 26 dieses Gesetzes beziehen und gleichzeitig bei
+einem diesem Gesetz unterstellten Arbeitgeber teilzeitlich beschäftigt sind.
 § 12a 21
 
 Anspruchskonkurrenz
@@ -275,7 +276,6 @@ c.
 die Person, die überwiegend für den Unterhalt des Kindes aufkommt.
 
 Die konkurrierende Zulage wird gemäss § 11 begrenzt.
-
 § 13
 1
 
@@ -323,6 +323,7 @@ Bundesgesetzes über die Alters- und Hinterlassenenversicherung 25 sinngemäss a
 3
 
 3. Organisation
+
 § 16
 
 Familienausgleichskassen
@@ -341,28 +342,25 @@ wahrnehmen, erstreckt sich auf alle Schäden, die durch absichtliche oder grobfa
 Vorschriften oder durch strafbare Handlungen ihrer Organe oder einzelner Funktionäre entstanden sind.
 3
 
-27
+Anerkannte Familienausgleichskassen 27
 
 § 17
-
-Anerkannte Familienausgleichskassen 27
 
 Im Jahr 1994 im Kanton Luzern tätige Familienausgleichskassen bleiben im bisherigen Rahmen anerkannt,
 solange sie
 1
 
-a. als einzelne Verbandskassen von einem oder mehreren Berufsverbänden getragen werden und im Kanton Luzern mindestens 600
-Beschäftigte erfassen oder als einzelne Betriebskassen von einer privaten Firma mit Hauptsitz im Kanton Luzern getragen werden und
-gesamtschweizerisch mindestens 600 Beschäftigte erfassen. Als Beschäftigte gelten vollbeschäftigte Personen, für die der Arbeitgeber die
-AHV-Beiträge entrichtet, wobei Teilzeitbeschäftigte auf volle Stellen umgerechnet werden; 27
-b. die gesetzlich vorgeschriebenen Mindestleistungen erbringen und die Beitragspflicht an die Familienzulagenordnung für die
-Selbständigerwerbenden übernehmen;
-c.
-
-eine geordnete Geschäftsführung und fristgerechte Berichterstattung zuhanden der Aufsichtskommission gewährleisten;
-
-d. eine lückenlose Erfassung der unterstellten Arbeitgeber gewährleisten, die weder als Betriebskasse anerkannt noch gemäss § 21a Absatz 2
-der Familienausgleichskasse des Kantons Luzern angeschlossen sind. 27
+a. als einzelne Verbandskassen von einem oder mehreren Berufsverbänden getragen werden und im
+Kanton Luzern mindestens 600 Beschäftigte erfassen oder als einzelne Betriebskassen von einer privaten
+Firma mit Hauptsitz im Kanton Luzern getragen werden und gesamtschweizerisch mindestens 600
+Beschäftigte erfassen. Als Beschäftigte gelten vollbeschäftigte Personen, für die der Arbeitgeber die AHVBeiträge entrichtet, wobei Teilzeitbeschäftigte auf volle Stellen umgerechnet werden; 27
+b. die gesetzlich vorgeschriebenen Mindestleistungen erbringen und die Beitragspflicht an die
+Familienzulagenordnung für die Selbständigerwerbenden übernehmen;
+c. eine geordnete Geschäftsführung und fristgerechte Berichterstattung zuhanden der Aufsichtskommission
+gewährleisten;
+d. eine lückenlose Erfassung der unterstellten Arbeitgeber gewährleisten, die weder als Betriebskasse
+anerkannt noch gemäss § 21a Absatz 2 der Familienausgleichskasse des Kantons Luzern angeschlossen sind.
+27
 
 Die Aufsichtskommission kann besondere Kontrollen der Kassen anordnen; die Anerkennung ist zu
 entziehen, wenn die Kasse nicht mehr alle Voraussetzungen erfüllt und den gesetzlichen Zustand trotz
@@ -374,16 +372,15 @@ formeller Mahnung innert nützlicher Frist nicht wieder herstellt.
 Die Anerkennung neuer Familienausgleichskassen von Betrieben und Verbänden ist ausgeschlossen. 27
 
 Absatz 4 27
-
 § 18 27a
 
 Steuerbefreiung
 
-Vermögen und Einkommen der Familienausgleichskassen sind im Sinn von § 70 Absatz 1f des Steuergesetzes 28 von den Steuern des
-
-Kantons und der Gemeinden befreit.
+Vermögen und Einkommen der Familienausgleichskassen sind im Sinn von § 70 Absatz 1f des
+Steuergesetzes 28 von den Steuern des Kantons und der Gemeinden befreit.
 
 4. Finanzierung
+
 § 19
 
 Beiträge der Arbeitgeber
@@ -397,18 +394,23 @@ Die Beiträge der Arbeitgeber dürfen nicht den Beschäftigten belastet oder dem
 werden. 29
 2
 
-Die Bestimmungen des Bundesgesetzes über die Alters- und Hinterlassenenversicherung 30 betreffend den
+Die Bestimmungen des Bundesgesetzes über die Alters- und Hinterlassenenversicherung 30 30 betreffend den
 Bezug der Beiträge, die Nachzahlung geschuldeter und die Rückforderung zuviel bezahlter Beiträge sowie
 die Deckung von Schäden durch Arbeitgeber sind sinngemäss anwendbar.29
 3
 
-§ 20 31 Beitragsbefreiung
-Wohltätige und gemeinnützige Institutionen, deren Tätigkeit ganz oder überwiegend aus freiwilligen Zuwendungen Privater finanziert wird,
-können unter Vorbehalt von § 21a Absatz 2 auf Antrag vom Kassenanschluss und von der Beitragspflicht an die Zulagenordnung für
-Arbeitnehmer befreit werden, sofern sie ihren Beschäftigten die gesetzlichen Mindestleistungen zu ihren Lasten ausrichten und die Beiträge
+§ 20 31
+
+Beitragsbefreiung
+
+Wohltätige und gemeinnützige Institutionen, deren Tätigkeit ganz oder überwiegend aus freiwilligen
+Zuwendungen Privater finanziert wird, können unter Vorbehalt von § 21a Absatz 2 auf Antrag vom
+Kassenanschluss und von der Beitragspflicht an die Zulagenordnung für Arbeitnehmer befreit werden, sofern
+sie ihren Beschäftigten die gesetzlichen Mindestleistungen zu ihren Lasten ausrichten und die Beiträge
 gemäss § 27 Absatz 1b an die Familienausgleichskasse für Selbständigerwerbende entrichten.
 
 5. Familienausgleichskasse des Kantons Luzern
+
 § 21
 
 Organisation
@@ -435,10 +437,11 @@ zuständig ist, alle diesem Gesetz unterstehenden Gerichte und öffentlichen Gem
 Verwaltungen, Betrieben und Anstalten sowie die übrigen Körperschaften des öffentlichen Rechts.
 1
 
-Der Regierungsrat kann Arbeitgeber, die von einer in Absatz 1 genannten Institution regelmässig Beiträge
-erhalten, der Familienausgleichskasse des Kantons Luzern anschliessen.
 2
 
+Der Regierungsrat kann Arbeitgeber, die von einer in Absatz 1 genannten Institution regelmässig Beiträge
+
+erhalten, der Familienausgleichskasse des Kantons Luzern anschliessen.
 § 22
 
 Beitrag und Leistungen
@@ -469,12 +472,10 @@ Familienzulagen übertragen; in diesen Fällen sind die erhobenen Beiträge und 
 periodisch abzurechnen.
 1
 
-2
-
 Die Verbandsabrechnungsstellen erhalten von der Familienausgleichskasse des Kantons Luzern einen
-
 Beitrag an die Verwaltungskosten, der vom Regierungsrat festgelegt wird und die tatsächlich ausgewiesenen
 Verwaltungskosten nicht übersteigen darf.
+2
 
 III. Familienzulagen für Selbständigerwerbende
 § 24
@@ -527,13 +528,13 @@ die Renten der AHV oder IV beziehen, sofern das Renteneinkommen höher ist als d
 selbständigem Erwerb.36
 4
 
+Im übrigen gelten die Bestimmungen über die Bezugsvoraussetzungen der Familienzulagen für
+Arbeitnehmer sinngemäss für die Familienausgleichskasse für Selbständigerwerbende.36
 5
 
-Im übrigen gelten die Bestimmungen über die Bezugsvoraussetzungen der Familienzulagen für
-36
+§ 26 37
 
-Arbeitnehmer sinngemäss für die Familienausgleichskasse für Selbständigerwerbende.36
-§ 26 37 Leistungen
+Leistungen
 
 Die Kinderzulagen und die Ausbildungszulagen an Selbständigerwerbende betragen monatlich mindestens
 165 Franken für jedes Kind, das die Voraussetzungen nach § 6 oder 7 erfüllt.
@@ -553,10 +554,11 @@ Finanzierung
 
 Die Familienzulagen für Selbständigerwerbende werden finanziert durch
 
-a. Beiträge der Bezugsberechtigten, deren Höhe auf Antrag des Kassenvorstands vom Regierungsrat bestimmt wird und die den halben
-Betrag der Zulage für Kinder bis 12 Jahre nicht übersteigen dürfen; 38
-b. jährliche Beiträge der Familienausgleichskassen in der Höhe von 0,06 Prozent der von ihren angeschlossenen Arbeitgebern im Kanton
-Luzern ausgerichteten Lohnsumme;38
+a. Beiträge der Bezugsberechtigten, deren Höhe auf Antrag des Kassenvorstands vom Regierungsrat
+bestimmt wird und die den halben Betrag der Zulage für Kinder bis 12 Jahre nicht übersteigen dürfen; 38
+b. jährliche Beiträge der Familienausgleichskassen in der Höhe von 0,06 Prozent der von ihren
+
+angeschlossenen Arbeitgebern im Kanton Luzern ausgerichteten Lohnsumme;38
 c.
 
 Mittel des Reservefonds.
@@ -575,7 +577,8 @@ IV. Aufsicht und Vollzug
 
 Regierungsrat
 
-Der Regierungsrat hat die Oberaufsicht über die Anwendung dieses Gesetzes; er hat insbesondere folgende Aufgaben:
+Der Regierungsrat hat die Oberaufsicht über die Anwendung dieses Gesetzes; er hat insbesondere folgende
+Aufgaben:
 a.
 
 Genehmigung von Rechnung und Jahresbericht der Familienausgleichskasse des Kantons Luzern,
@@ -590,13 +593,13 @@ e.
 
 Erlass der zum Vollzug dieses Gesetzes erforderlichen Vorschriften.
 
-§ 29 41 Aufsichtskommission; Organisation
+§ 29 41
+
+Aufsichtskommission; Organisation
 
 Die Aufsichtskommission für die Ausgleichskasse Luzern nimmt die Aufgaben der kantonalen
 Aufsichtskommission für die Familienausgleichskassen wahr.
 1
-
-2
 
 Die Geschäftsstelle der Aufsichtskommission wird von der Ausgleichskasse Luzern als übertragene
 Aufgabe geführt; alle daraus entstehenden Aufwendungen sind der Ausgleichskasse Luzern durch den
@@ -620,11 +623,13 @@ a.
 Anordnung besonderer Kontrollen und Entzug der Anerkennung von Kassen, 42
 
 b. Genehmigung des ausserkantonalen Kassenanschlusses von Zweigniederlassungen oder Arbeitsstätten,
+
 c.
 
 Entgegennahme der Berichte der Geschäftsstelle über die Kontrolle der Familienausgleichskassen,
 
-d. Erlass von allgemeinen Richtlinien zur einheitlichen Anwendung dieses Gesetzes durch die Familienausgleichskassen.
+d. Erlass von allgemeinen Richtlinien zur einheitlichen Anwendung dieses Gesetzes durch die
+Familienausgleichskassen.
 
 Die im Kanton Luzern tätigen Familienausgleichskassen haben der Geschäftsstelle der
 Aufsichtskommission jährlich den Geschäftsbericht, die Jahresrechnung und den Revisionsbericht
@@ -671,8 +676,6 @@ Gegen die Verfügungen können die Betroffenen innert 30 Tagen seit Zustellung
 Verwaltungsgerichtsbeschwerde führen.
 2
 
-3
-
 Für das Beschwerdeverfahren gelten sinngemäss die Verfahrensvorschriften für Streitsachen aus dem
 Gebiet der eidgenössischen Sozialversicherung.
 3
@@ -682,15 +685,15 @@ Gebiet der eidgenössischen Sozialversicherung.
 Vergütungs- und Verzugszinsen
 
 Auf Beiträgen und Leistungen nach diesem Gesetz sind weder Vergütungs- noch Verzugszinsen geschuldet.
-
 § 33
 
 Auskunfts- und Schweigepflicht
 
 Personen, die Anspruch auf Familienzulagen erheben, die beitragspflichtigen Arbeitgeber sowie die
 Amtsstellen haben den Kassenorganen und der Aufsichtskommission die zur Durchführung des Gesetzes
-erforderlichen Auskünfte unentgeltlich und wahrheitsgetreu zu erteilen. 45
 1
+
+erforderlichen Auskünfte unentgeltlich und wahrheitsgetreu zu erteilen. 45
 
 Die Personen, die mit dem Vollzug dieses Gesetzes betraut sind, haben über ihre Wahrnehmungen
 Verschwiegenheit zu bewahren.
@@ -700,21 +703,20 @@ Verschwiegenheit zu bewahren.
 
 Strafbestimmungen
 
-Bei Verletzung der Vorschriften dieses Gesetzes sind die Artikel 87–91 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung
-46
-
-sinngemäss anwendbar.
+Bei Verletzung der Vorschriften dieses Gesetzes sind die Artikel 87–91 des Bundesgesetzes über die Altersund Hinterlassenenversicherung 46 sinngemäss anwendbar.
 
 V. Übergangs- und Schlussbestimmungen
 § 35
 
 Ergänzendes Recht
 
-Soweit dieses Gesetz nichts anderes bestimmt, finden für die Familienzulagen an Arbeitnehmer die Vorschriften über die eidgenössische
-Alters- und Hinterlassenenversicherung, für die Familienzulagen an Selbständigerwerbende die Vorschriften der Familienzulagenordnung des
-Bundes für Kleinbauern sinngemäss Anwendung.
+Soweit dieses Gesetz nichts anderes bestimmt, finden für die Familienzulagen an Arbeitnehmer die
+Vorschriften über die eidgenössische Alters- und Hinterlassenenversicherung, für die Familienzulagen an
+Selbständigerwerbende die Vorschriften der Familienzulagenordnung des Bundes für Kleinbauern
+sinngemäss Anwendung.
+§ 36 47
 
-§ 36 47 Auflösung und Liquidation anerkannter Familienausgleichskassen
+Auflösung und Liquidation anerkannter Familienausgleichskassen
 
 Eine Familienausgleichskasse kann unter Vorbehalt der Zustimmung der Aufsichtskommission auf das
 Ende eines Kalenderjahres aufgelöst werden. Die entsprechende Mitteilung ist der Geschäftsstelle der
@@ -731,31 +733,165 @@ Auflösung der Kasse über die vorgesehene Aufteilung Bericht zu erstatten.
 
 Die Aufsichtskommission stimmt der Auflösung zu, wenn
 
-a. alle laufenden Verpflichtungen, einschliesslich die Beiträge an die Luzerner Zulagenordnung für die Selbständigerwerbenden nach § 27
-Absatz 1b, sichergestellt sind,
+a. alle laufenden Verpflichtungen, einschliesslich die Beiträge an die Luzerner Zulagenordnung für die
+Selbständigerwerbenden nach § 27 Absatz 1b, sichergestellt sind,
 b. die Erfassung der Arbeitgeber durch andere Familienausgleichskassen gewährleistet ist,
 c.
 
 der Bericht der Kontrollstelle über die Abschlussrevision vorliegt.
 
 § 37
-1
-
-2
 
 Inkrafttreten, Aufhebung bisheriger Erlasse
+
+1
 
 Dieses Gesetz tritt am 1. Juli 1981 in Kraft. Es unterliegt dem fakultativen Referendum 48 .
 
 2
 
-Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Familienzulagen vom 21. April 1959
+Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Familienzulagen vom 21. April 1959 49
 aufgehoben.
-
-49
 
 Luzern, 10. März 1981
 
 Im Namen des Grossen Rates
 Der Präsident: Peer Jäggi
 Der Staatsschreiber: Franz Schwegler
+
+* G 1981 60
+1 GR 1980 621
+2 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+3 SR 831.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+3a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+4 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+5 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+6 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+7 SR 837.0
+8 Gemäss Änderung vom 20. Oktober 1986, in Kraft seit dem 1. Januar 1987 (G 1987 5), wurde Absatz 3 neu gefasst, und der bisherige
+Absatz 3 wurde neu zu Absatz 4.
+9 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+10 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+10a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+11 SRL Nr. 206
+12 Gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409), wurde Absatz 1 neu gefasst und die
+Absätze 2 und 3 eingefügt.
+13 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+14 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+15 SR 200
+16 SR 837.0
+17 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+18 Aufgehoben durch Änderung vom 20. Oktober 1986, in Kraft seit dem 1. Januar 1987 (G 1987 5).
+19 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+20 SR 836.1
+21 Eingefügt durch Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+22 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+23 Fassung gemäss Änderung vom 20. Oktober 1986, in Kraft seit dem 1. Januar 1987 (G 1987 5).
+24 Gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409), wurden die Absätze 1 und 2 neu gefasst
+und Absatz 3 eingefügt.
+
+25 SR 831.10
+26 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 G 1994 409).
+27 Gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409), wurden die Sachüberschrift und Absatz 1a
+und d sowie Absatz 3 neu gefasst und Absatz 4 aufgehoben.
+27a Fassung gemäss Steuergesetz vom 22. November 1999, in Kraft seit dem 1. Januar 2001 (G 2000 1).
+28 SRL Nr. 620
+29 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+30 SR 831.10
+31 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+32 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+33 Eingefügt durch Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+34 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+35 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+36 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+37 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+38 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+39 Gemäss Änderung vom 20. Oktober 1986, in Kraft seit dem 1. Januar 1987 (G 1987 5), wurde Absatz 3 eingefügt.
+40 Aufgehoben durch Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+41 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Juli 1995 (G 1994 409).
+42 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+43 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+44 Eingefügt durch Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+45 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+46 SR 831.10
+47 Fassung gemäss Änderung vom 13. September 1994, in Kraft seit dem 1. Januar 1995 (G 1994 409).
+48 Dieses Gesetz wurde am 14. März 1981 im Kantonsblatt veröffentlicht (K 1981 269). Die Referendumsfrist lief am 13. Mai 1981
+unbenützt ab.
+49 G XV 464
+
+Tabelle der Änderungen des Gesetzes über die Familienzulagen vom 10. März 1981 (G 1981 60)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+20. 10. 86
+
+K 1986 1473
+
+G 1987 5
+
+geändert
+
+2.
+
+Änderung
+
+13. 9. 94
+
+K 1994 2595
+
+G 1994 409
+
+3.
+4.
+
+Steuergesetz
+Änderung
+
+22. 11. 99
+11. 9. 06
+
+K 1999 3078
+K 2006 2196
+
+G 2000 1
+G 2006 316
+
+§§ 4, 5, 7, 9, 10, 11, 12,
+14, 17, 21, 22, 25, 26, 27,
+31, 36
+§§ 1, 2, 4, 5, 6, 7, 8, 9, 10,
+11, 12, 13, 15, 16, 17, 19,
+20, 21, 22, 24, 25, 26, 27,
+28, 29, 30, 31, 33, 36
+§§ 12a, 21a, 32a
+§ 18
+§§ 2, 7
+
+1
+
+geändert
+
+eingefügt
+geändert
+geändert
