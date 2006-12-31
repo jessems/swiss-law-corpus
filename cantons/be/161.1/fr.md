@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "161.1"
 title: "Gesetz über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/123940/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/123950/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22285"
 format: "pdf"
 ---
@@ -35,8 +35,10 @@ liberté à des fins d'assistance,
 7. les offices des locations.
 2 Les parents et alliés en ligne directe, ceux en ligne collatérale jusqu'au troisième degré inclusivement ou
 
-les personnes unies par mariage ne peuvent pas être simultanément membres ou membres-suppléants du
-même tribunal collégial.
+les personnes unies par mariage ou partenariat enregistré ou menant de fait une vie de couple ne peuvent
+pas être simultanément membres ou membres-suppléants du même tribunal collégial. [Teneur du 8. 9.
+2005]
+
 Art. 2
 Compétences, langue judiciaire
 1 Les compétences et les tâches de chacune de ces autorités judiciaires sont définies par le Code de
@@ -61,8 +63,8 @@ les présidents et présidentes de tribunal.
 d'instruction, les présidents et présidentes et les juges spécialisés des tribunaux des mineurs, les
 membres commerciaux du Tribunal de commerce ainsi que les juges spécialisés de la Commission de
 recours en matière de privation de liberté à des fins d'assistance.
-Art. 4
 
+Art. 4
 Période de fonction
 1 Les membres es les membres-suppléants de la Cour suprême sont élus pour une période de fonction
 
@@ -74,10 +76,10 @@ différé de trois ans.
 reste de la période.
 Art. 5
 Conditions d'éligibilité
-1 Les membres des autorités judiciaires suivants doivent justifier d'une formation juridique complète qui
+1 Les membres des autorités judiciaires suivants doivent justifier d’une formation juridique complète qui
 
-leur donne droit à l'obtention d'une autorisation d'exercer la profession d'avocat ou d'avocate ou à
-l’inscription au registre des notaires du canton de Berne: [Alinéa 1 selon teneur du 22. 11. 2005]
+leur donne le droit de s’inscrire à un registre cantonal des avocats et des avocates ou au registre des
+notaires du canton de Berne: [Teneur du 28. 3. 2006]
 1. les membres et les membres-suppléants de la Cour suprême,
 2. les présidents et présidentes de tribunal,
 3. les juges d'instruction.
@@ -122,8 +124,8 @@ permanent. [Teneur du 20. 11. 2002]
 3 Elle exerce la surveillance de la gestion des tribunaux des mineurs avec la participation de la Direction
 
 de la justice, des affaires communales et des affaires ecclésiastiques.
-Art. 9
 
+Art. 9
 Plenum
 1 Les juges à plein temps et les juges à temps partiel de la Cour suprême constituent le plenum. [Teneur
 
@@ -190,9 +192,9 @@ La Cour suprême se compose
 1. de la section civile qui comprend le nombre requis de chambres civiles (Cour d'appel), l'autorité
 de surveillance en matière de poursuite et faillite, le Tribunal de commerce et la Commission de
 recours en matière de privation de liberté à des fins d'assistance;
+
 2. de la section pénale qui comprend le nombre requis de chambres pénales, la Cour de cassation,
 la Chambre d'accusation et le Tribunal pénal économique;
-
 3. de la Chambre de surveillance (art. 18).
 Art. 12
 Plenums des sections
@@ -233,11 +235,10 @@ personne chargée de la rédaction du procès-verbal.
 2 La Cour suprême dispose d'un poste de greffier ou de greffière. Le nombre de postes de greffiers et de
 
 greffières de chambre est fixé par un décret du Grand Conseil. [Teneur du 6. 6. 2000]
-3 Les rédacteurs et rédactrices des procès-verbaux doivent justifier d'une formation juridique complète; en
+3 Les rédacteurs et rédactrices des procès-verbaux doivent justifier d’une formation juridique complète; en
 
-règle générale, il doit s'agir d'une formation donnant droit à l'obtention d'une autorisation d'exercer la
-profession d'avocat ou d'avocate ou à l’inscription au registre des notaires du canton de Berne. [Teneur du
-22. 11. 2005]
+règle générale, il doit s'agir d’une formation donnant le droit de s’inscrire à un registre cantonal des
+avocats et des avocates ou au registre des notaires du canton de Berne. [Teneur du 28. 3. 2006]
 4 Le ou la juge qui dirige la procédure peut confier la rédaction du procès-verbal au personnel
 
 administratif du greffe.
@@ -311,7 +312,6 @@ quatre membres et quatre membres-suppléants. Le nombre exact est fixé par un d
 2 Un président ou une présidente de tribunal assume la présidence du tribunal d'arrondissement. Le
 
 tribunal nomme le vice-président ou la vice-présidente parmi ses membres.
-
 Art. 22
 Suppléance du ou de la juge qui assume la présidence
 1 La suppléance du ou de la juge qui assume la présidence a lieu conformément à l'article 32, 1er alinéa.
@@ -355,10 +355,10 @@ b Nomination
 1 Les greffiers et greffières sont nommés par la Direction de la justice, des affaires communales et des
 
 affaires ecclésiastiques. Le Conseil-exécutif règle leur répartition par voie d'ordonnance.
-2 Les greffiers et greffières doivent justifier d'une formation juridique complète; en règle générale, il doit
+2 Les greffiers et greffières doivent justifier d’une formation juridique complète; en règle générale, il doit
 
-s'agir d'une formation donnant droit à l'obtention d'une autorisation d'exercer la profession d'avocat ou
-d'avocate ou à l’inscription au registre des notaires du canton de Berne. [Teneur du 22. 11. 2005]
+s’agir d’une formation donnant le droit de s’inscrire à un registre cantonal des avocats et des avocates ou
+au registre des notaires du canton de Berne. [Teneur du 28. 3. 2006]
 Art. 28
 c Suppléance
 1 En cas d'empêchement du greffier ou de la greffière, le président ou la présidente du tribunal désigne
@@ -368,10 +368,10 @@ pour le ou la suppléer une personne qui remplit les conditions de nomination pr
 
 affaires ecclésiastiques charge de la suppléance un autre greffier ou une autre greffière, ou une personne
 satisfaisant aux conditions de nomination.
+
 3 Le ou la juge qui dirige la procédure peut confier la rédaction du procès-verbal au personnel
 
 administratif du greffe.
-
 Art. 29
 Service des audiences
 Le service des audiences du tribunal d'arrondissement et de son président ou de sa présidente est assuré
@@ -428,7 +428,6 @@ liquidation des affaires. Les audiences peuvent avoir lieu ailleurs qu'au siège
 
 fonction également en dehors de l'horaire de travail ordinaire.
 Art. 34
-
 Rédaction du procès-verbal
 Les procès-verbaux sont rédigés par les greffiers et greffières ou par le personnel administratif du greffe.
 Un règlement de la Cour suprême fixe les détails.
@@ -489,10 +488,10 @@ Service cantonal de juges d'instruction
 
 les affaires importantes de criminalité économique, de drogue et de crime organisé. Un service de révision
 lui est adjoint.
+
 2 Le nombre de postes de juge d'instruction et de réviseur ou de réviseuse est fixé par un décret du
 
 Grand Conseil. [Teneur du 6. 6. 2000]
-
 3 Les juges d'instruction assumant la direction des affaires dans le service régional compétent à raison du
 
 lieu et au sein du service cantonal déterminent ensemble les affaires devant être traitées par le service
@@ -543,8 +542,8 @@ Arrondissements de la juridiction des mineurs
 Pour l'administration de la justice par les tribunaux des mineurs, le territoire cantonal est subdivisé en
 arrondissements fixés par un décret du Grand Conseil.
 Art. 45
-Effectifs
 
+Effectifs
 1 Le tribunal des mineurs se compose
 
 1. d'un président ou d'une présidente,
@@ -605,8 +604,8 @@ d'arrondissement compétent à raison du lieu (art. 372 CPS [RS 311.0]).
 3 La loi sur le régime applicable aux mineurs délinquants détermine les attributions qui peuvent être
 
 déléguées au greffier ou à la greffière [Teneur du 27. 1. 1998] .
-Art. 48
 
+Art. 48
 Suppléance
 1 En cas d'empêchement, d'incapacité ou de récusation, les membres ci-après désignés du tribunal des
 
@@ -663,7 +662,6 @@ vote.
 2 Il n'en peut être appelé qu'un seul ou une seule pour la même affaire.
 
 Art. 54
-
 Compétence
 1 Le Tribunal de commerce connaît en tant que juridiction cantonale unique des contestations
 
@@ -719,9 +717,9 @@ surgissent entre employeurs ou employeuses et travailleurs ou travailleuses.
 
 concurrence de la valeur litigieuse déterminée par le Code de procédure civile.
 Art. 61
+
 Compétence
 Est compétent le tribunal du travail de la commune ou de l'arrondissement (art. 63. 2e al.) dans laquelle
-
 ou lequel se trouve le domicile de la partie défenderesse, ou l'entreprise ou le ménage pour lesquels le
 travailleur ou la travailleuse accomplit ou a accompli son travail. Si plusieurs tribunaux du travail sont
 compétents, la partie demanderesse opte pour celui de son choix.
@@ -782,7 +780,6 @@ employeuses et l'autre à celui des travailleurs et travailleuses.
 
 procédure indispensables à la connaissance de la cause.
 Art. 68
-
 Représentation
 Le décret régissant la procédure détermine dans quels cas les parties peuvent se faire représenter.
 Art. 69
@@ -839,11 +836,11 @@ aux assesseurs ou assesseuses.
 
 Art. 73
 Nomination
+
 1 Le conseil communal nomme les membres de l'office des locations. Si plusieurs communes sont
 
 réunies, l'autorité de nomination est une délégation des conseils communaux composée
 proportionnellement au nombre des habitants des différentes communes.
-
 2 Les assesseurs ou assesseuses et leurs suppléants ou suppléantes sont nommés sur proposition des
 
 associations de bailleurs et de locataires de l'arrondissement de l'office des locations concerné ou, à titre
@@ -902,7 +899,6 @@ surveillance de l'activité judiciaire et des autres activités des offices des 
 
 II. Ministère public
 Art. 80
-
 Tâche générale
 1 En matière d'administration de la justice, le Ministère public assume les tâches qui lui incombent de par
 
@@ -960,6 +956,7 @@ des mineurs. La Direction de la justice, des affaires communales et des affaires
 entendue au préalable.
 Art. 82
 Election et nomination
+
 1 Le Grand Conseil élit le procureur général ou la procureure générale. La Cour suprême peut proposer
 
 une ou plusieurs personnes en vue de l'élection. Le Conseil-exécutif peut compléter cette proposition.
@@ -971,10 +968,10 @@ suprême selon le système de la période de fonctions.
 qui sont nécessaires pour le reste de la période.
 Art. 83
 Conditions d'éligibilité et de nomination
-1 Les personnes faisant partie du Ministère public doivent justifier d'une formation juridique complète
+1 Les personnes faisant partie du Ministère public doivent justifier d’une formation juridique complète
 
-donnant droit à l'obtention d'une autorisation d'exercer la profession d'avocat ou d'avocate ou à l’inscription
-au registre des notaires du canton de Berne. [Teneur du 22. 11. 2005]
+donnant le droit de s’inscrire à un registre cantonal des avocats et des avocates ou au registre des
+notaires du canton de Berne. [Teneur du 28. 3. 2006]
 2 Elles doivent savoir les deux langues nationales.
 
 Art. 84
@@ -1018,6 +1015,7 @@ En cas de surcharge durable ou pour d'autres motifs importants, la Cour suprême
 Parquet général, désigner en qualité de procureur ou procureure extraordinaire une personne remplissant
 les conditions de nomination à cette fonction.
 Art. 89
+
 Autres tâches
 1 Les procureurs ou procureures régionaux surveillent les autorités de poursuite pénale énoncées à
 
@@ -1074,9 +1072,9 @@ c Rapport
 Les procureurs et procureures des mineurs font rapport chaque année à la Cour suprême et à la Direction
 de la justice, des affaires communales et des affaires ecclésiastiques sur l'administration de la justice
 applicable aux mineurs délinquants.
+
 III. Comptes rendus judiciaires
 Art. 97
-
 Principe
 Tout compte rendu d'audience judiciaire par les médias doit être conforme à la réalité, objectif et ne
 ridiculiser personne inutilement.
@@ -1122,10 +1120,10 @@ cas du 1er alinéa, chiffre 4 peut autoriser les personnes composant le Ministè
 un autre lieu s'il n'en résulte aucun inconvénient pour l'administration de la justice.
 Art. 103
 Interdiction d'informer
+
 Il est interdit à toutes les autorités judiciaires de s'entretenir d'un litige pendant avec les parties en dehors
 de la procédure.
 Art. 104
-
 Activités annexes et charges publiques
 1 Les juges à plein temps ou à temps partiel de la Cour suprême ne peuvent exercer une activité annexe
 
@@ -1180,11 +1178,11 @@ Les fonctionnaires de l'ordre judiciaire à fonction accessoire ont droit, pour 
 indemnisation du canton. Le Conseil-exécutif règle les détails par voie d'ordonnance.
 V. Dispositions transitoires et finales
 Art. 110
+
 Disposition transitoire
 1 Le Conseil-exécutif ordonne des élections de renouvellement général pour le reste de la période de
 
 fonctions en cours au moment de l'entrée en vigueur des nouvelles dispositions réglant l'élection des
-
 préfets et préfètes, des présidents et présidentes de tribunal ainsi que des juges et des membressuppléants des tribunaux d'arrondissement.
 2 Il n'y a pas d'élections de renouvellement pour les préfets et préfètes qui n'occupaient pas jusque-là la
 
@@ -1230,9 +1228,9 @@ dans le district de Seftigen (RSB 152.373.61),
 tribunal dans le district de Signau (RSB 152.373.71),
 14. décret du 5 mars 1951 concernant l'organisation de la préfecture et de la présidence du tribunal
 dans le district de Trachselwald (RSB 152.373.91),
+
 15. décret du 16 novembre 1949 concernant l'organisation des fonctions de préfet et de président du
 tribunal dans le district de Wangen (RSB 152.374.01),
-
 16. décret du 3 mai 1983 concernant l'organisation du greffe du tribunal et de l'office des poursuites
 et faillites dans le district de Wangen (RSB 152.374.011),
 17. loi du 31 janvier 1909 sur l'organisation judiciaire (RSB 161.1),
@@ -1281,9 +1279,9 @@ Konolfingen (RSB 165.241.1),
 Moutier (RSB 165.271),
 41. règlement du 1er juin 1961 sur les attributions des présidents du tribunal du district de Moutier
 (RSB 165.271.1),
+
 42. décret du 9 novembre 1971 concernant l'organisation des autorités judiciaires dans le district de
 Nidau (RSB 165.291),
-
 43. règlement du 17 juin 1986 concernant les attributions des présidents du tribunal du district de
 Nidau (RSB 165.291.1),
 44. décret du 4 septembre 1956 concernant l'organisation des autorités judiciaires dans le district de
@@ -1332,9 +1330,9 @@ faillites du district de Berne (RSB 282.813.1),
 poursuites et faillites des districts de Berne, Bienne, Berthoud et Thoune (RSB 282.813.2).
 Art. 113
 Entrée en vigueur
+
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 Berne, 14 mars 1995
-
 Au nom du Grand Conseil,
 le président: Marthaler
 le chancelier: Nuspliger
@@ -1371,3 +1369,8 @@ ROB 03–43; en vigueur dès le 1. 8. 2003
 ROB 05–45 (art. 117); L sur le personnel (LPers); en vigueur dès le 1. 7. 2005
 22.11.2005 L
 ROB 06–40 (art. 63); L sur le notariat (LN); en vigueur dès le 1. 7. 2006
+8.9.2005 L
+ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
+personnes du même sexe; en vigueur dès le 1. 1. 2007
+28.3.2006 L
+ROB 06–94 (art. 47); L sur les avocats et les avocates (LA); en vigueur dès le 1. 1. 2007
