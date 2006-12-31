@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/125"
 title: "Rohrleitungsverordnung vom 2. Februar 2000 (RLV)"
 short: "RLV"
 lang: "de"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/125/20000301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-125-20000301-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/125/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-125-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Rohrleitungsverordnung
 746.11
 
 (RLV)
-vom 2. Februar 2000 (Stand am 28. März 2000)
+vom 2. Februar 2000 (Stand am 12. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 52 Absatz 2 des Rohrleitungsgesetzes vom 4. Oktober 19631
@@ -39,9 +39,8 @@ Geltungsbereich
 a.
 
 Rohrleitungsanlagen, bei denen das Produkt aus dem genehmigten Betriebsdruck in Pascal (Pa) mal Aussendurchmesser in m grösser als 200 000 Pa m
-(200 bar cm) und zugleich der genehmigte Betriebsdruck grösser als
-500 000 Pa (5 bar) ist; bei den Angaben ist der Druck als Überdruck zu
-verstehen;
+(200 bar cm) und zugleich der genehmigte Betriebsdruck grösser als 500 000
+Pa (5 bar) ist; bei den Angaben ist der Druck als Überdruck zu verstehen;
 
 b.
 
@@ -61,7 +60,8 @@ Nicht unter das Gesetz fallende Anlagen
 
 a.
 
-Rohrleitungen, die Bestandteile einer Einrichtung zur Lagerung, zum Umschlag, zur Aufbereitung oder zur Verwertung von flüssigen Brenn- oder
+Rohrleitungen, die Bestandteile einer Einrichtung zur Lagerung, zum
+Umschlag, zur Aufbereitung oder zur Verwertung von flüssigen Brenn- oder
 Treibstoffen bilden und das Areal dieser Einrichtung um höchstens 100 m
 überschreiten;
 
@@ -73,7 +73,6 @@ SR 746.1
 1
 
 746.11
-
 b.
 
 Rohrleitungsanlagen
@@ -82,9 +81,9 @@ Rohrleitungen, die von der Station der Unternehmung zu den Verbrauchern
 führen und nicht länger als 100 m sind.
 
 2 Anfang und Ende der dem Gesetz unterstehenden Rohrleitungsanlage sind vom
+
 Bundesamt bei der Plangenehmigung festzulegen und sollen sich bei Schiebern oder
 anderen geeigneten Installationen befinden.
-
 Art. 4
 
 Technische Aufsicht
@@ -133,9 +132,10 @@ Art. 6
 Technischer Bericht
 
 Der technische Bericht umfasst insbesondere:
-a.
 
 2
+
+a.
 
 Angaben über die Unternehmung;
 
@@ -234,7 +234,8 @@ Objekt- und Normpläne;
 e.
 
 Pläne von Nebenanlagen, einschliesslich Hoch- und Tiefbauten, mit Fassaden- und Umgebungsgestaltungsplänen und eingetragenen Schutzzonen
-nach den Artikeln 15 und 19 der Verordnung vom 20. April 19836 über Sicherheitsvorschriften für Rohrleitungsanlagen;
+nach den Artikeln 15 und 19 der Verordnung vom 20. April 19836 über
+Sicherheitsvorschriften für Rohrleitungsanlagen;
 SR 746.2
 SR 814.011
 SR 814.012
@@ -274,10 +275,16 @@ Art. 10
 Inhalt der Situationspläne
 
 Die Situationspläne umfassen:
+
+7
+
+4
+
 a.
 
 massstäblich genaue Lage und Überdeckung der Rohrleitung und Nebenanlagen einschliesslich der Hochbauten, Dämme usw. in ihrem Verhältnis zu
-anderen Objekten bis zu einer Entfernung von 100 m beidseitig der Rohrleitung; auf weiter entfernte Objekte, die für die Plangenehmigung von Bedeutung sind, ist hinzuweisen;
+anderen Objekten bis zu einer Entfernung von 100 m beidseitig der Rohrleitung; auf weiter entfernte Objekte, die für die Plangenehmigung von
+Bedeutung sind, ist hinzuweisen;
 
 b.
 
@@ -322,23 +329,19 @@ k.
 
 Bezeichnung von Freileitungen mit Angabe der Betriebsspannung;
 
-l.
-
-Schutzmassnahmen für die Rohrleitungsanlage;
-
-m. die wesentlichen Elemente des kathodischen Schutzes;
-7
-
-4
-
 SR 746.2
 
 Rohrleitungsverordnung
 
-n.
-Art. 11
+l.
 
 746.11
+
+Schutzmassnahmen für die Rohrleitungsanlage;
+
+m. die wesentlichen Elemente des kathodischen Schutzes;
+n.
+Art. 11
 
 Standorte der Trasseemarkierungen.
 Rohrleitungstechnische Unterlagen
@@ -393,8 +396,9 @@ d.
 Die äusseren Kanten von zur Leitung gehörenden Hochbauten sind durch
 Profile zu kennzeichnen.
 
-2 Die Aussteckung muss während der ganzen Dauer der Auflage des Projektes aufrechterhalten werden.
+2 Die Aussteckung muss während der ganzen Dauer der Auflage des Projektes auf-
 
+rechterhalten werden.
 Art. 13
 
 Wesentliche Projektänderungen
@@ -408,17 +412,18 @@ Verfahren des Inspektorates
 
 Das Inspektorat prüft die rohrleitungstechnischen Unterlagen nach Artikel 11 und
 übermittelt der Gesuchstellerin seine Stellungnahme.
-Art. 15
-
-Plangenehmigung
-
-1 Bestandteil der Plangenehmigungsverfügung sind:
 
 5
 
 746.11
 
 Rohrleitungsanlagen
+
+Art. 15
+
+Plangenehmigung
+
+1 Bestandteil der Plangenehmigungsverfügung sind:
 
 a.
 
@@ -443,9 +448,10 @@ präjudiziert wird.
 3 Über Begehren in Vernehmlassungen und Einsprachen wird in der Plangenehmi-
 
 gungsverfügung entschieden. Ist es verfahrensmässig gerechtfertigt, kann über solche Begehren mit besonderen Verfügungen entschieden werden.
-4 Die Plangenehmigungsverfügung ist der Gesuchstellerin, den von der Anlage be-
+4 Die
 
-troffenen Kantonen und Gemeinden, den betroffenen Bundesbehörden sowie den
+Plangenehmigungsverfügung ist der Gesuchstellerin, den von der Anlage
+betroffenen Kantonen und Gemeinden, den betroffenen Bundesbehörden sowie den
 Einsprechern zu eröffnen, letzteren soweit über ihre Einsprachen nicht mit besonderer Verfügung entschieden wurde.
 Art. 16
 
@@ -460,16 +466,19 @@ zehn Arbeitstage vom Eingang des vollständigen Gesuches bis zur Übermittlung a
 b.
 
 30 Arbeitstage für die Ausfertigung des Entscheides nach Abschluss der
-Einspracheverhandlungen und dem Vorliegen der Stellungnahmen der Behörden.
+Einspracheverhandlungen und dem Vorliegen der Stellungnahmen der
+Behörden.
 
 3. Abschnitt: Bau
 Art. 17
 
 Baupläne
 
-1 Im Anschluss an die Plangenehmigung und in Ausführung derselben hat die Un-
+1 Im
 
-ternehmung dem Bundesamt die Baupläne vorzulegen.
+Anschluss an die Plangenehmigung und in Ausführung derselben hat die
+Unternehmung dem Bundesamt die Baupläne vorzulegen.
+
 2 Das Bundesamt prüft die Baupläne auf ihre Übereinstimmung mit der Plangeneh-
 
 migung.
@@ -480,11 +489,6 @@ Bauaufsicht
 1 Das Inspektorat überwacht die fachgerechte Ausführung der Bauarbeiten. Es kann
 
 Kontrollen durchführen oder von Dritten durchführen lassen.
-2 Es setzt die Massnahmen durch, die von anderen eidgenössischen oder kantonalen
-
-Stellen, insbesondere auf dem Gebiet des Arbeitnehmerschutzes und der
-Gesundheit, verlangt werden.
-3 Die Unternehmung muss dem Inspektorat die Organisation der Baustelle, die technischen Spezifikationen der Bauausführung und den Terminplan für die Ausführung
 
 6
 
@@ -492,6 +496,13 @@ Rohrleitungsverordnung
 
 746.11
 
+2 Es setzt die Massnahmen durch, die von anderen eidgenössischen oder kantonalen
+
+Stellen, insbesondere auf dem Gebiet des Arbeitnehmerschutzes und der Gesundheit,
+verlangt werden.
+3 Die Unternehmung muss dem Inspektorat die Organisation der Baustelle, die tech-
+
+nischen Spezifikationen der Bauausführung und den Terminplan für die Ausführung
 des Projektes rechtzeitig im Voraus und besondere Vorkommnisse unverzüglich
 mitteilen.
 4 Sie erstellt Protokolle über die durchgeführten Arbeiten und Kontrollen und weist
@@ -503,10 +514,9 @@ Art. 19
 
 Gesuch um die Betriebsbewilligung
 
-1 Nach Erstellung der Rohrleitungsanlage hat die Unternehmung dem Bundesamt
+1 Nach Erstellung der Rohrleitungsanlage hat die Unternehmung dem Bundesamt ein
 
-ein Gesuch um Erteilung einer neuen oder um Ergänzung der bestehenden
-Betriebsbewilligung einzureichen.
+Gesuch um Erteilung einer neuen oder um Ergänzung der bestehenden Betriebsbewilligung einzureichen.
 2 Dem Gesuch sind beizulegen:
 
 a.
@@ -561,6 +571,11 @@ den zulässigen Betriebsdruck der Anlage;
 b.
 
 die Aufsichtsgrenzen;
+7
+
+746.11
+
+Rohrleitungsanlagen
 
 c.
 
@@ -573,19 +588,14 @@ den Verteiler der Ausführungspläne.
 2 Mit der Betriebsbewilligung wird das Betriebsreglement genehmigt.
 3 Die Erteilung der Betriebsbewilligung ist den interessierten Behörden mitzuteilen.
 
-7
-
-746.11
-
-Rohrleitungsanlagen
-
 Art. 22
 
 Inhalt des Betriebsreglementes
 
-1 Das Betriebsreglement umfasst insbesondere die folgenden Angaben über die Un-
+1 Das
 
-ternehmung:
+Betriebsreglement umfasst insbesondere die folgenden Angaben über die
+Unternehmung:
 a.
 
 Organigramm;
@@ -601,11 +611,12 @@ Schulung und Weiterbildung;
 d.
 
 Verhältnis der Unternehmung zu Dritten, für welche die Rohrleitungsanlage
-betrieben wird oder welche für die Unternehmung die Anlage oder Teile davon betreiben.
+betrieben wird oder welche für die Unternehmung die Anlage oder Teile
+davon betreiben.
 
 2 In Bezug auf den Betrieb der Anlage muss das Betriebsreglement Auskunft geben
-über:
 
+über:
 a.
 
 Betrieb, Besetzung, Zuständigkeiten und Verantwortlichkeiten der einzelnen
@@ -621,7 +632,8 @@ Pflichtenhefte für Kontrolle und Unterhalt von Stationen und Leitungen;
 
 d.
 
-Konzept über die Information der betroffenen Grundeigentümer und Gemeinden;
+Konzept über die Information der betroffenen Grundeigentümer und
+Gemeinden;
 
 e.
 
@@ -660,8 +672,7 @@ lage:
 
 a.
 
-Übersichtskarten der Rohrleitungsanlage (Leitungen und Nebenanlagen),
-allfällige Aufsichtsgrenzen;
+Übersichtskarten der Rohrleitungsanlage (Leitungen und Nebenanlagen), allfällige Aufsichtsgrenzen;
 
 b.
 
@@ -671,19 +682,20 @@ c.
 
 Liste der gültigen Planunterlagen;
 
+Rohrleitungsverordnung
+
+746.11
+
 d.
 
-Vorschriften über Kontrolle und Wartung von Leitungen, Trassee und Nebenanlagen;
+Vorschriften über Kontrolle und Wartung von Leitungen, Trassee und
+Nebenanlagen;
 
 e.
 
 Sicherheitsbestimmungen für Betrieb und Wartung der Anlagen.
 
-Rohrleitungsverordnung
-
 Art. 23
-
-746.11
 
 Ausführungspläne
 
@@ -712,23 +724,25 @@ e.
 
 Gebäudeplänen.
 
-3 Den Unterlagen für das Inspektorat sind zusätzlich die Verrohrungspläne und
+3 Den
 
+Unterlagen für das Inspektorat sind zusätzlich die Verrohrungspläne und
 Schemas beizulegen.
 Art. 24
 
 Betriebsaufsicht
 
-1 Das Inspektorat führt regelmässig,
+1 Das
 
-angemeldet oder unangemeldet, Betriebsinspektionen durch. Diese umfassen insbesondere:
+Inspektorat führt regelmässig, angemeldet oder unangemeldet, Betriebsinspektionen durch. Diese umfassen insbesondere:
 a.
 
 die Kontrolle der Unterlagen wie Betriebsreglement, Pläne, Schemas;
 
 b.
 
-Trasseekontrollen (Markierung, Geländeveränderungen, Bauten Dritter, Bepflanzung);
+Trasseekontrollen (Markierung, Geländeveränderungen, Bauten Dritter,
+Bepflanzung);
 
 c.
 
@@ -757,31 +771,34 @@ Dichtheitsprüfungen.
 2 Das Inspektorat ordnet die Verbesserung allfälliger Mängel an und setzt dafür eine
 
 Frist.
-3 Die Unternehmung muss das Inspektorat über aussergewöhnliche Ereignisse um-
+3 Die
 
-gehend informieren. Bei grösseren Schäden oder Austritt des Fördergutes ist zusätzlich das Bundesamt zu orientieren.
+Unternehmung muss das Inspektorat über aussergewöhnliche Ereignisse
+umgehend informieren. Bei grösseren Schäden oder Austritt des Fördergutes ist
+zusätzlich das Bundesamt zu orientieren.
+
 4 Die Unternehmung übermittelt dem Bundesamt jährlich Geschäftsbericht, Jahres-
 
 rechnung und Bilanz. Das Bundesamt kann zusätzliche Angaben verlangen, wenn
 das für die Ausübung der Aufsicht oder zu statistischen Zwecken erforderlich ist.
+
+9
+
+746.11
 Art. 25
+
+Rohrleitungsanlagen
 
 Betriebseinstellung
 
 1 Die Unternehmung informiert das Bundesamt rechtzeitig im Voraus über eine vor-
 
 übergehende oder eine endgültige Betriebseinstellung.
-
-9
-
-746.11
-
-Rohrleitungsanlagen
-
 2 Anlagen, deren Betrieb vorübergehend eingestellt wird, sind in Bezug auf Unter-
 
 halt und Kontrolle wie in Betrieb stehende Anlagen zu behandeln.
 3 Wird der Betrieb einer Anlage endgültig eingestellt, so ordnet das Bundesamt die
+
 notwendigen Massnahmen an und überwacht deren Ausführung.
 
 5. Abschnitt: Bauvorhaben Dritter
@@ -796,10 +813,9 @@ wollen, müssen rechtzeitig vor Baubeginn die Zustimmung des Bundesamtes einhole
 
 a.
 
-Grabarbeiten (einschliesslich Tiefpflügen und Bodenlockerungen), Aufschüttungen, Unterhöhlungen und erhebliche Nutzungsänderungen
-innerhalb eines waagrecht gemessenen Abstandes von 10 m von der
-Rohrleitung bzw. innerhalb der Schutzzone von Nebenanlagen und
-Stollenportalen;
+Grabarbeiten (einschliesslich Tiefpflügen und Bodenlockerungen), Aufschüttungen, Unterhöhlungen und erhebliche Nutzungsänderungen innerhalb
+eines waagrecht gemessenen Abstandes von 10 m von der Rohrleitung bzw.
+innerhalb der Schutzzone von Nebenanlagen und Stollenportalen;
 
 b.
 
@@ -810,8 +826,7 @@ der Rohrleitungsanlage oder deren Betrieb beeinträchtigen können.
 Rechtskraft der Plangenehmigungsverfügung.
 4 Die Unternehmung macht die Grundeigentümer und Grundeigentümerinnen, die
 
-für Bauvorhaben eine Zustimmung nach Absatz 1 einholen müssen, mindestens
-einmal alle vier Jahre schriftlich auf die Pflicht aufmerksam, für die Ausführung von
+für Bauvorhaben eine Zustimmung nach Absatz 1 einholen müssen, mindestens einmal alle vier Jahre schriftlich auf die Pflicht aufmerksam, für die Ausführung von
 Bauvorhaben die Zustimmung des Bundesamtes einzuholen. Verstösse gegen diese
 Pflicht sind dem Bundesamt unverzüglich zu melden.
 Art. 27
@@ -822,6 +837,7 @@ Verfahren und Voraussetzung für die Zustimmung
 
 wie Plänen, Beschreibungen, Bauprogrammen und, soweit möglich, mit der Stellungnahme der betroffenen Unternehmung dem Inspektorat einzureichen.
 2 Das Bundesamt erteilt die Zustimmung, wenn dargelegt wird, dass dem Dritten
+
 oder der Unternehmung durch die Ablehnung erhebliche Nachteile erwachsen würden und der Erteilung nicht schwerwiegendere Sicherheitsgründe entgegenstehen.
 3 Die Zustimmung kann mit Bedingungen und Auflagen verknüpft werden, die sich
 
@@ -835,90 +851,17 @@ Rohrleitungsverordnung
 
 6. Abschnitt: Rohrleitungen unter der Aufsicht der Kantone
 Art. 28
-1 Die Kantone regeln das Verfahren für den Bau und den Betrieb sowie die Kontrolle der unter ihrer Aufsicht stehenden Rohrleitungsanlagen und informieren das
+1 Die Kantone regeln das Verfahren für den Bau und den Betrieb sowie die Kon-
+
+trolle der unter ihrer Aufsicht stehenden Rohrleitungsanlagen und informieren das
 Bundesamt darüber.
 2 Liegen Bauvorhaben Dritter innerhalb des Abstandes nach Artikel 26 Absatz 2
 
 Buchstabe a zu einer Rohrleitungsanlage mit einem Betriebsdruck über 500 000 Pa
 (5 bar), ist die Zustimmung der zuständigen kantonalen Stelle einzuholen. Die Voraussetzungen für die Zustimmung richten sich nach Artikel 27.
 
-7. Abschnitt: Gebühren und Auslagen
-Art. 29
-
-Gebührenpflicht
-
-1 Eine Gebühr muss bezahlen, wer eine Tätigkeit nach den Artikeln 30 und 31 ver-
-
-anlasst.
-2 Auslagen, die durch den Beizug von Sachverständigen und Prüfanstalten und die
-
-Einholung von Gutachten entstehen, werden gesondert berechnet.
-Art. 30
-
-Gebühren des Bundesamtes
-
-1 Die Gebühren bemessen sich wie folgt:
-
-a.
-
-für die Genehmigung einer Planvorlage 8000 Franken Grundtaxe zuzüglich
-800 Franken pro Leitungskilometer;
-
-b.
-
-für die Betriebsaufsicht und Dienstleistungen jährlich 800 Franken Grundtaxe zuzüglich 80 Franken pro Leitungskilometer;
-
-c.
-
-für Verfügungen und Entscheide, die nicht nach Buchstabe a oder b verrechnet werden können, höchstens 3000 Franken; massgebend ist der tatsächliche Aufwand des Bundesamtes nach den jeweils geltenden Personal- und
-Arbeitsplatzkosten der allgemeinen Bundesverwaltung.
-
-2 Verursacht ein Plangenehmigungsgesuch wegen besonders aufwändigen Einspra-
-
-cheverfahren, einer grossen Zahl von Einsprachen sowie bei ungewöhnlichen Umständen einen erheblichen Mehraufwand, so kann auf die Gebühr nach Absatz 1
-Buchstabe a ein Zuschlag von höchstens 100 Prozent erhoben werden.
-3 Für abgelehnte, zurückgezogene oder sistierte Planvorlagen oder in besonders ein-
-
-fachen Fällen kann entsprechend dem Aufwand nur ein Teil der Gebühr nach Absatz
-1 Buchstabe a verrechnet werden.
-Art. 31
-
-Gebühren des Inspektorates
-
-1 Die Gebühren des Inspektorates für die Prüfung der rohrleitungstechnischen Un-
-
-terlagen und die technische Aufsicht werden nach Zeitaufwand bemessen.
-
-11
-
-746.11
-
-Rohrleitungsanlagen
-
-2 Bemessungsgrundlage sind die in der Privatwirtschaft üblichen Ansätze für gleich-
-
-wertige Arbeiten.
-3 Das Inspektorat stellt der Unternehmung direkt Rechnung. Ist die Gebühr streitig,
-
-entscheidet das Bundesamt.
-Art. 32
-
-Fälligkeit
-
-1 Gebühren und Auslagen sind innert 30 Tagen nach Eintritt der Rechtskraft der
-
-Verfügung zu überweisen, sofern nichts anderes bestimmt wird. Beim Verzug wird
-ein Zins von 5 Prozent berechnet.
-2 Die Gebühr für die Betriebsaufsicht nach Artikel 30 Absatz 1 Buchstabe b wird auf
-den 30. Juni für das laufende Jahr fällig.
-
-Art. 33
-
-Verjährung
-
-1 Die Gebührenforderung verjährt fünf Jahre nach Eintritt der Fälligkeit.
-2 Die Verjährung wird durch jede Verwaltungshandlung unterbrochen, mit der die
-Gebührenforderung beim Pflichtigen geltend gemacht wird.
+7. Abschnitt:8 ...
+Art. 29-33
 
 8. Abschnitt: Organisation
 Art. 34
@@ -929,9 +872,9 @@ Inspektorat
 
 technische Inspektionen (SVTI) mit eigener Rechnung. Die Einzelheiten sind im
 Vertrag zwischen dem Bundesamt und dem SVTI geregelt.
-2 Es verkehrt mit den Unternehmungen, Behörden und Dritten direkt. Bei Mei-
+2 Es verkehrt mit den Unternehmungen, Behörden und Dritten direkt. Bei Meinungs-
 
-nungsverschiedenheiten entscheidet das Bundesamt.
+verschiedenheiten entscheidet das Bundesamt.
 Art. 35
 
 Sicherheitskommission
@@ -942,7 +885,7 @@ tion (Departement) wählt eine aus drei bis fünf Mitgliedern bestehende Eidgen�
 sich die Kommission selbst.
 2 Die Sicherheitskommission:
 
-12
+8
 
 a.
 
@@ -951,20 +894,24 @@ vorgelegten Fragen;
 
 b.
 
-verfolgt die Entwicklung der Wissenschaft und Technik in Bezug auf die Sicherheit der Rohrleitungsanlagen und unterbreitet dem Bundesamt und dem
-Inspektorat ihre Vorschläge;
+verfolgt die Entwicklung der Wissenschaft und Technik in Bezug auf die
+Sicherheit der Rohrleitungsanlagen und unterbreitet dem Bundesamt und
+dem Inspektorat ihre Vorschläge;
 
+Aufgehoben durch Anhang 2 Ziff. 4 der V vom 22. Nov. 2006 Verordnung über die
+Gebühren und Aufsichtsabgaben des Bundesamtes für Energie,
+mit Wirkung seit 1. Jan. 2007 (SR 730.05).
+
+11
+
+746.11
 c.
+
+Rohrleitungsanlagen
 
 äussert sich zu den Entwürfen sicherheitsrelevanter Vorschriften.
 
-Rohrleitungsverordnung
-
-746.11
-
-3 Sie hört wenn nötig die betroffenen Unternehmen oder Vertreter der Branche
-
-an.
+3 Sie hört wenn nötig die betroffenen Unternehmen oder Vertreter der Branche an.
 4 Das Sekretariat der Sicherheitskommission wird vom Inspektorat geführt.
 
 9. Abschnitt: Strafbestimmungen
@@ -994,35 +941,30 @@ Art. 37
 
 Aufhebung bisherigen Rechts
 
-Die Rohrleitungsverordnung vom 11. September 19688 wird aufgehoben.
+Die Rohrleitungsverordnung vom 11. September 19689 wird aufgehoben.
 Art. 38
 
 Übergangsbestimmungen
 
-1 Unternehmungen, die bestehende Rohrleitungsanlagen betreiben, müssen die Be-
+1 Unternehmungen,
 
-triebsreglemente an die Vorgaben nach Artikel 22 anpassen und innerhalb von drei
-Jahren nach Inkrafttreten dieser Verordnung dem Inspektorat zur Prüfung vorlegen.
-2 Unternehmungen, die bestehende Rohrleitungsanlagen betreiben, müssen
-innerhalb von zwei Jahren nach Inkrafttreten dieser Verordnung die betroffenen
-Grundeigentümer und Grundeigentümerinnen erstmals nach Artikel 26 Absatz 4
-informieren.
+die bestehende Rohrleitungsanlagen betreiben, müssen die
+Betriebsreglemente an die Vorgaben nach Artikel 22 anpassen und innerhalb von
+drei Jahren nach Inkrafttreten dieser Verordnung dem Inspektorat zur Prüfung
+vorlegen.
 
+2 Unternehmungen, die bestehende Rohrleitungsanlagen betreiben, müssen innerhalb
+
+von zwei Jahren nach Inkrafttreten dieser Verordnung die betroffenen Grundeigentümer und Grundeigentümerinnen erstmals nach Artikel 26 Absatz 4 informieren.
 Art. 39
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2000 in Kraft.
 
-8
+9
+
+12
 
 [AS 1968 1120, 1970 969, 1976 789, 1983 600, 1986 1436, 1991 748 Art. 24 Ziff. 2,
 1993 879 Anhang 3 Ziff. 15 2609, 1996 2418]
-
-13
-
-746.11
-
-14
-
-Rohrleitungsanlagen
