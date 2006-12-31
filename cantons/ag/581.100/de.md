@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "581.100"
 title: "Feuerwehrgesetz"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/483/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/484/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/106"
 format: "pdf"
 ---
@@ -247,7 +247,10 @@ Ehegatten für beide zusammen vom steuerbaren Einkommen der Ehegatten erhoben. I
 Haben die in rechtlich ungetrennter Ehe lebenden Ehegatten je einen
 eigenen Wohnsitz, schuldet jeder Ehegatte am Wohnsitz den ordentlichen
 Pflichtersatz.
-§ 9 2)
+5
+Diese Regelungen sind bei eingetragenen Partnerschaften sinngemäss
+anwendbar. 2)
+§ 9 3)
 Befreiung
 Vom aktiven Feuerwehrdienst sind befreit:
 vom aktiven
@@ -258,27 +261,32 @@ sowie Angehörige der Kantons- und Gemeindepolizei;
 b) Personen, die wegen offensichtlicher körperlicher oder geistiger
 Gebrechen zum Feuerwehrdienst nicht befähigt sind oder sich nach
 vertrauensärztlichem Zeugnis nicht für den Feuerwehrdienst eignen;
-c) werdende Mütter und Personen, die allein oder hauptverantwortlich
-Kinder bis zum vollendeten 15. Altersjahr, Behinderte, Betagte und
-Chronischkranke betreuen, soweit die Betreuung nicht in Ausübung
-einer beruflichen Tätigkeit erfolgt.
-
 1) Fassung gemäss Gesetz vom 5. März 1996, in Kraft seit 1. Januar 1997 (AGS
 
 1996 S. 322).
-2) Fassung gemäss Gesetz vom 5. März 1996, in Kraft seit 1. Januar 1997 (AGS
-
+gemäss Ziffer 8 der Verordnung über den Vollzug des
+Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
+2006 S. 116).
+3) Fassung gemäss Gesetz vom 5. März 1996, in Kraft seit 1. Januar 1997 (AGS
 1996 S. 322).
+2) Fassung
 
 5
 
 581.100
 
+Feuerwehrgesetz
+
+c)
+
 Pflichtersatz,
 Befreiung und
 Ermässigung
 
-Feuerwehrgesetz
+werdende Mütter und Personen, die allein oder hauptverantwortlich
+Kinder bis zum vollendeten 15. Altersjahr, Behinderte, Betagte und
+Chronischkranke betreuen, soweit die Betreuung nicht in Ausübung
+einer beruflichen Tätigkeit erfolgt.
 
 § 10
 1
@@ -289,15 +297,14 @@ Ebenso wird vom Pflichtersatz befreit, wer gestützt auf § 9 lit. b dieses
 Gesetzes keinen aktiven Feuerwehrdienst leistet. 1)
 3
 Bei Ausscheiden aus dem aktiven Feuerwehrdienst wird der Pflichtersatz
-des Dienstpflichtigen oder, falls dieser in tatsächlich und rechtlich
-ungetrennter Ehe lebt, des Ehepaares wie folgt herabgesetzt: 2)
+des Dienstpflichtigen oder, falls dieser in tatsächlich und rechtlich ungetrennter Ehe lebt, des Ehepaares wie folgt herabgesetzt:
 nach 5 Jahren Dienst um 10 %,
 nach 10 Jahren Dienst um 30 %,
 nach 15 Jahren Dienst um 50 %,
 nach 20 Jahren Dienst um 80 %.
-3)
+Diese Regelung gilt auch bei eingetragenen Partnerschaften. 2)
 4
-...
+... 3)
 § 11
 Bei der Rekrutierung und Einteilung ist auf die Eignung und nach
 Möglichkeit auf die Berufsverhältnisse und die persönlichen Wünsche
@@ -322,21 +329,16 @@ Versicherung
 Die Gemeinden haben alle, die aktiven Dienst leisten, bei der Hilfskasse
 des Schweizerischen Feuerwehrverbandes oder mit Zustimmung des
 Amtes bei einem andern Versicherer gegen die Folgen von Krankheit und
-Unfall zu versichern, wobei das Amt die nähern Bedingungen festsetzt
-und den Gemeinden an die Prämien einen Beitrag von 50 % gewährt.
-2
-Das Amt versichert auf seine Kosten gegen Unfall die nichtdienstpflichtigen Personen, welche bei Brandfällen, Elementarereignissen und
-Feuerwehrübungen Hilfe leisten.
 
 1) Fassung gemäss Gesetz vom 5. März 1996, in Kraft seit 1. Januar 1997 (AGS
 
 1996 S. 322).
-2) Fassung gemäss Gesetz vom 5. März 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 322).
+gemäss Ziffer 8 der Verordnung über den Vollzug des
+Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
+2006 S. 116).
 3) Aufgehoben durch Gesetz vom 5. März 1996, in Kraft seit 1. Januar 1997 (AGS
-
 1996 S. 322).
+2) Fassung
 
 6
 
@@ -344,6 +346,11 @@ Feuerwehrgesetz
 
 581.100
 
+Unfall zu versichern, wobei das Amt die nähern Bedingungen festsetzt
+und den Gemeinden an die Prämien einen Beitrag von 50 % gewährt.
+2
+Das Amt versichert auf seine Kosten gegen Unfall die nichtdienstpflichtigen Personen, welche bei Brandfällen, Elementarereignissen und
+Feuerwehrübungen Hilfe leisten.
 § 13
 1
 Der Gemeinderat hat für den Feuerwehrdienst ein Reglement zu erlas- Feuerwehrreglement der
@@ -377,31 +384,33 @@ und der Bussen
 2
 Ein allfälliger Überschuss ist für Zwecke der Feuerwehr und zur Förderung des Löschwesens zurückzustellen.
 
-3. Haftpflicht der Gemeinde
-§ 16
-1
-Die Gemeinden sind gemäss kantonalem Verantwortlichkeitsgesetz Haftpflicht der
-und
-ersatzpflichtig für Schaden, welcher Dritten durch Dienstpflichtige in Gemeinde
-Versicherung
-Ausübung des Dienstes schuldhaft zugefügt wird.
-2
-Für Schaden an requirierten Fahrzeugen und requiriertem Material sowie
-für Schaden, der bei übungsweisem Betreten von Liegenschaften entsteht,
-haftet die Gemeinde ohne Nachweis eines Verschuldens der Feuerwehr.
-
 7
 
 581.100
 
 Feuerwehrgesetz
 
+3. Haftpflicht der Gemeinde
+
+Haftpflicht der
+Gemeinde und
+Versicherung
+
+§ 16
+1
+Die Gemeinden sind gemäss kantonalem Verantwortlichkeitsgesetz
+ersatzpflichtig für Schaden, welcher Dritten durch Dienstpflichtige in
+Ausübung des Dienstes schuldhaft zugefügt wird.
+2
+Für Schaden an requirierten Fahrzeugen und requiriertem Material sowie
+für Schaden, der bei übungsweisem Betreten von Liegenschaften entsteht,
+haftet die Gemeinde ohne Nachweis eines Verschuldens der Feuerwehr.
+3
 Wenn die Gemeinde ihre Haftpflicht gemäss Absatz 1 und 2 versichert,
 leistet ihr das Amt an die Prämien einen Beitrag von 50 %, sofern die
 Versicherungsverträge mit Genehmigung des Amtes abgeschlossen sind.
 4
 Das Amt kann mit Versicherungsgesellschaften Rahmen- oder Kollektivverträge abschliessen.
-3
 
 4. Lösch- und Rettungseinrichtungen
 
@@ -409,6 +418,8 @@ Lösch- und
 Rettungseinrichtungen
 
 Betriebsbereitschaft
+
+8
 
 § 17
 1
@@ -430,27 +441,22 @@ Die Funktionsfähigkeit der Löscheinrichtungen, insbesondere der
 Löschreserve und der Alarmeinrichtungen, ist periodisch zu kontrollieren.
 1
 
+Feuerwehrgesetz
+
+581.100
+
 § 19
-Besondere Lösch- 1 In grösseren gewerblichen und industriellen Betrieben sowie ohne
-einrichtungen
-Rücksicht auf die Betriebsgrösse in allen feuergefährlichen Betrieben,
+1
+In grösseren gewerblichen und industriellen Betrieben sowie ohne Besondere LöschRücksicht auf die Betriebsgrösse in allen feuergefährlichen Betrieben, einrichtungen
 ebenso in allen Bauten und Räumen, die zur Aufnahme einer grösseren
 Zahl von Personen dienen, hat der Betriebsinhaber nach Anordnung des
 Amtes die zur ersten Bekämpfung eines Schadenfeuers erforderlichen
 Löscheinrichtungen anzubringen und für zweckdienliche Rettungsvorrichtungen zu sorgen.
 2
 Der Betriebsinhaber ist für die ständige Funktionsbereitschaft der Einrichtungen verantwortlich.
-
-8
-
-Feuerwehrgesetz
-
-581.100
-
+3
 Zu deren Handhabung ist das nötige Bedienungspersonal zu bestellen
 und auszubilden.
-3
-
 § 20
 1
 Wo es das Amt als notwendig erachtet, sind besondere Betriebs- Betriebsund
@@ -478,19 +484,6 @@ Feuerwehrpflicht in der Wohngemeinde gemäss § 7 Abs. 1.
 § 21
 Für die Ausbildung der Feuerwehr sind die vom Amt als anwendbar Allgemeines
 erklärten Reglemente massgebend.
-§ 22
-1
-Das Amt führt Kurse durch zur Ausbildung von Feuerwehrinstruktoren, Ausbildung der
-und
-Chargierten und mit einer Spezialaufgabe betrauten Feuerwehrpflichtigen. Chargierten
-Spezialisten
-Sie kann hiefür Fachverbände zur Mithilfe beiziehen.
-2
-Den Kursteilnehmern wird auf Kosten des Amtes ein Sold ausgerichtet,
-dessen Höhe vom Verwaltungsrat festgesetzt wird.
-3
-Die Gemeinden haben eine angemessene Verdienstausfallentschädigung
-zu entrichten. Der Regierungsrat erlässt hiefür Richtlinien.
 
 1) Heute: § 7 Abs. 4
 
@@ -498,20 +491,33 @@ zu entrichten. Der Regierungsrat erlässt hiefür Richtlinien.
 
 581.100
 
-Feuerwehrgesetz
+Ausbildung der
+Chargierten und
+Spezialisten
 
 Inspektionen
-
-§ 23
-Das Amt ordnet periodisch Inspektionen der Feuerwehren an.
 
 Übungsdienst
 
 Betreten von
 Liegenschaften
 
-§ 24
+Feuerwehrgesetz
+
+§ 22
 1
+Das Amt führt Kurse durch zur Ausbildung von Feuerwehrinstruktoren,
+Chargierten und mit einer Spezialaufgabe betrauten Feuerwehrpflichtigen.
+Sie kann hiefür Fachverbände zur Mithilfe beiziehen.
+2
+Den Kursteilnehmern wird auf Kosten des Amtes ein Sold ausgerichtet,
+dessen Höhe vom Verwaltungsrat festgesetzt wird.
+3
+Die Gemeinden haben eine angemessene Verdienstausfallentschädigung
+zu entrichten. Der Regierungsrat erlässt hiefür Richtlinien.
+§ 23
+Das Amt ordnet periodisch Inspektionen der Feuerwehren an.
+§ 24
 Die Ausbildung in der Gemeinde obliegt dem Feuerwehrkommandanten
 und den Chargierten.
 2
@@ -528,6 +534,8 @@ der Feuerwehrpflichtigen ist nach Möglichkeit Rücksicht zu nehmen.
 4
 Der Besuch sämtlicher von den zuständigen Organen angeordneten
 Übungen ist obligatorisch.
+1
+
 § 25
 Die Feuerwehr ist berechtigt, unter möglichster Schonung des Eigentums
 private und öffentliche Liegenschaften zu betreten.
@@ -536,26 +544,25 @@ private und öffentliche Liegenschaften zu betreten.
 
 Alarmierung
 
-Art der
-Alarmierung
-
 10
 
 § 26
 Jedermann ist verpflichtet, einen wahrgenommenen Brandausbruch sofort
 der öffentlich bekannt gemachten Alarmstelle zu melden.
-§ 27
-1
-Die Alarmierung der Feuerwehr erfolgt durch den Feuerwehrkommandanten, seinen Stellvertreter oder durch die Alarmstelle. Der Feuerwehrkommandant ist dafür verantwortlich, dass die Alarmierung zu jeder
-Tages- und Nachtzeit sichergestellt ist.
-2
-Über das arbeitsfreie Wochenende sowie an allgemeinen Feiertagen und
-bei besonderen Anlässen ist ein Pikettdienst zu organisieren.
 
 Feuerwehrgesetz
 
 581.100
 
+§ 27
+1
+Die Alarmierung der Feuerwehr erfolgt durch den Feuerwehrkomman- Art der
+danten, seinen Stellvertreter oder durch die Alarmstelle. Der Feuer- Alarmierung
+wehrkommandant ist dafür verantwortlich, dass die Alarmierung zu jeder
+Tages- und Nachtzeit sichergestellt ist.
+2
+Über das arbeitsfreie Wochenende sowie an allgemeinen Feiertagen und
+bei besonderen Anlässen ist ein Pikettdienst zu organisieren.
 § 28
 1
 Auf dem Schadenplatz führt der Feuerwehrkommandant den Befehl. Kommandoauf
@@ -591,27 +598,14 @@ der Sicherung der Spuren dienlich sein kann.
 Nach einem Brande muss die Brandstätte durch eine Abteilung der Brandwache
 Feuerwehr auf eine den jeweiligen Verhältnissen entsprechende Zeitdauer
 bewacht werden.
-§ 32
-1
-Über den Brandfall hat der Feuerwehrkommandant dem Gemeinderat Rapporte
-zuhanden des Amtes einen Rapport auf vorgeschriebenem Formular zu
-erstatten.
-2
-Er meldet dem Amt nach Formular die Ereignisse, die zum Einsatz der
-Feuerwehr Anlass gegeben haben.
 
 11
 
 581.100
 
-Feuerwehrgesetz
+Rapporte
 
 Ersatz nicht versicherter Schäden
-
-§ 33
-Der beim Einsatz der Feuerwehr in Brand- und Elementarschadenfällen
-an nicht versichertem Eigentum entstehende Sachschaden wird durch das
-Amt vergütet.
 
 Nachbarliche
 Hilfeleistung
@@ -625,8 +619,21 @@ Feuerwehrgeräten
 
 12
 
-§ 34
+Feuerwehrgesetz
+
+§ 32
 1
+Über den Brandfall hat der Feuerwehrkommandant dem Gemeinderat
+zuhanden des Amtes einen Rapport auf vorgeschriebenem Formular zu
+erstatten.
+2
+Er meldet dem Amt nach Formular die Ereignisse, die zum Einsatz der
+Feuerwehr Anlass gegeben haben.
+§ 33
+Der beim Einsatz der Feuerwehr in Brand- und Elementarschadenfällen
+an nicht versichertem Eigentum entstehende Sachschaden wird durch das
+Amt vergütet.
+§ 34
 Jede Gemeinde hat bei Wehrdiensten, die nicht weiter als 6 km von ihrer
 Grenze nötig werden, auf Verlangen mit ihrer Feuerwehr unentgeltliche
 Hilfe zu leisten.
@@ -639,6 +646,8 @@ Gemeinde den Schadenplatz verlassen.
 Das Amt kann Feuerwehren, welche bei Wehrdiensten durch besonders
 raschen Einsatz einer anderen Gemeinde Hilfe geleistet haben, eine
 Prämie bezahlen.
+1
+
 § 35
 1
 Das Amt kann mit Gemeinden vereinbaren, ihre Feuerwehr nötigenfalls
@@ -655,14 +664,15 @@ eigenen Region zu Hilfe gerufen werden.
 Für den Transport der Feuerwehrgeräte haben die Gemeinden geeignete
 Motorfahrzeuge anzuschaffen, wenn die Gemeinde nicht durch das Amt
 aus triftigen Gründen hievon befristet entbunden wird.
-2
-Im Notfall ist das Feuerwehrkommando berechtigt, die nötigen Transportmittel gegen Entschädigung zu requirieren. Für allfälligen Schaden
-haftet die Gemeinde (§ 16).
 1
 
 Feuerwehrgesetz
 
 581.100
+
+2
+Im Notfall ist das Feuerwehrkommando berechtigt, die nötigen Transportmittel gegen Entschädigung zu requirieren. Für allfälligen Schaden
+haftet die Gemeinde (§ 16).
 
 III. Beschwerdeverfahren
 § 37
@@ -696,35 +706,39 @@ Kosten.
 Für die Zuständigkeit und das Verfahren bei der Untersuchung und
 Aburteilung sind die Vorschriften des Gesetzes über die Strafrechtspflege
 (Strafprozessordnung, StPO) 1) massgebend.
-§ 39
-Durch dieses Gesetz sind das Gesetz über das Feuerwehrwesen vom 28. Aufhebung
-Februar 1905 2), die Vollziehungsverordnung vom 5. Januar 1907 3) zum bestehender
-Vorschriften
-Gesetz über das Feuerwehrwesen, die Vollziehungsverordnung vom 31.
-August 1923 4) zu § 16 des Gesetzes über das Feuerwehrwesen sowie alle
-weitern widersprechenden Vorschriften aufgehoben.
+
 1) SAR 251.100
-2) AGS Bd. 1 S. 518
-3) AGS Bd. 1 S. 550
-4) AGS Bd. 2 S. 303
 
 13
 
 581.100
+
+Aufhebung
+bestehender
+Vorschriften
 
 Inkrafttreten
 und Vollzug
 
 Feuerwehrgesetz
 
+§ 39
+Durch dieses Gesetz sind das Gesetz über das Feuerwehrwesen vom 28.
+Februar 1905 1), die Vollziehungsverordnung vom 5. Januar 1907 2) zum
+Gesetz über das Feuerwehrwesen, die Vollziehungsverordnung vom 31.
+August 1923 3) zu § 16 des Gesetzes über das Feuerwehrwesen sowie alle
+weitern widersprechenden Vorschriften aufgehoben.
 § 40
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens dieses
 Gesetzes. Er ist mit dem Vollzug beauftragt.
 
 Angenommen in der Volksabstimmung vom 21. November 1971.
-Inkrafttreten: 1. Januar 1973 1)
+Inkrafttreten: 1. Januar 1973 4)
 
-1) § 31 der Vollziehungsverordnung (heute: Verordnung) zum Gesetz über das
+1) AGS Bd. 1 S. 518
+2) AGS Bd. 1 S. 550
+3) AGS Bd. 2 S. 303
+4) § 31 der Vollziehungsverordnung (heute: Verordnung) zum Gesetz über das
 
 Feuerwehrwesen vom 18. Dezember 1972 (AGS Bd. 8 S. 407); aufgehoben
 (AGS 1996 S. 412).
