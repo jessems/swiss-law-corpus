@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.2.1"
 title: "Gesetz betreffend die Einregistrierungsgebühren"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/29011/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/29012/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6128"
 format: "pdf"
 ---
@@ -105,7 +105,7 @@ main commune ou d’une modification des parts des personnes composant
 cette communauté, notamment à l’occasion d’un partage.
 6 Sont exceptées les transmissions ou mutations de biens qui s’opèrent en
 ligne directe par suite de décès ou de convention successorale ainsi que
-celles qui s’opèrent entre époux.
+celles qui s’opèrent entre époux ou entre partenaires enregistrés.
 Art. 5
 Les droits fixes et les droits proportionnels sont perçus aux taux réglés par
 le tarif annexé à la présente loi.
@@ -117,8 +117,12 @@ l’enregistrement des actes ou contrats dont les sommes ou valeurs ne
 produiraient pas deux francs de droit proportionnel.
 Art. 7
 1 L’enregistrement est opéré :
-– pour les actes des notaires, sur la base des expéditions ;
-– pour les actes des autorités judiciaires soumis à cette formalité, sur la
+
+–
+–
+
+pour les actes des notaires, sur la base des expéditions ;
+pour les actes des autorités judiciaires soumis à cette formalité, sur la
 base des expéditions ou si celles-ci ne sont pas demandées, sur la base
 d’un extrait exécutoire délivré d’office par le greffier ;
 – pour les adjudications, sur la base du procès-verbal dressé par les
@@ -178,7 +182,9 @@ a) pour les créances, pour les constitutions d’hypothèques, pour tous les
 actes ou contrats portant reconnaissance de sommes ou de valeurs, pour
 leur cession ou transport, par le capital exprimé dans l’acte et qui en
 fait l’objet ;
-b) 1 pour les ventes et autres transmissions à titre onéreux de biens
+1
+b)
+pour les ventes et autres transmissions à titre onéreux de biens
 meubles ou immeubles, par le prix exprimé et le capital des charges qui
 peuvent s’ajouter au prix ou par une estimation d’experts dans les cas
 prévus par la présente loi.
@@ -232,7 +238,9 @@ droit d’enregistrement a été payé sur la valeur entière de la propriété.
 3 La répartition des droits est faite entre les héritiers, donataires ou
 usufruitiers, de manière que le même capital ne soit pas atteint de deux
 droits ;
-e) 1 L’usufruit transmis seul à titre gratuit, entre vifs ou par décès,
+1
+e)
+L’usufruit transmis seul à titre gratuit, entre vifs ou par décès,
 s’évalue à raison d’un capital déterminé conformément à la littera g ciaprès. Le rendement de l’usufruit est fixé aux taux moyens arrêtés par
 le Conseil d’Etat.
 2 Lorsque l’usufruitier qui a payé le droit d’enregistrement pour son
@@ -718,11 +726,13 @@ Droits d'enregistrement – L
 5 Le Tribunal administratif statue sur le recours et ordonne éventuellement
 
 une seconde expertise, qui devient définitive.
-6 Les frais de l’expertise sont à la charge du contribuable, lorsque
+Les frais de l’expertise sont à la charge du contribuable, lorsque
 l’évaluation excède d’un cinquième au moins le prix énoncé dans le
 contrat.
 7 Le double droit est dû, dans tous les cas, pour l’excédent résultant de
 l’expertise.
+6
+
 Art. 17
 En cas de donation de biens meubles, il est procédé à l’expertise dans la
 forme prévue à l’article précédent, lorsqu’il y a insuffisance d’évaluation
@@ -889,13 +899,15 @@ mais comptée à celui qui en a le bénéfice.
 TITRE VII
 Pénalités
 Art. 35
-1 Les notaires, greffiers et préposés qui négligent de déposer à
+Les notaires, greffiers et préposés qui négligent de déposer à
 l’enregistrement, dans le délai fixé, les actes, contrats ou jugements qu’ils
 sont tenus de présenter à cette formalité, sont passibles, pour chaque
 contravention, d’une amende de 10 à 100 francs.
 2 Le chef du bureau d’enregistrement qui ne procède pas à l’enregistrement
 des actes dans le délai de 45 jours, fixé par l’article 18, est passible de la
 même peine.
+1
+
 Art. 36
 Lorsque les parties n’ont pas payé les droits dans le délai prescrit à l’article
 26, le recouvrement en est poursuivi par les services financiers de district
@@ -999,6 +1011,7 @@ Droits d'enregistrement – L
 
 Cette disposition est applicable, par analogie, aux préposés aux
 poursuites et aux faillites.
+
 Art. 49
 Les notaires, les greffiers et les préposés aux poursuites et faillites tiennent
 des répertoires sur lesquels ils inscrivent, jour par jour, sans blanc, ni
@@ -1047,6 +1060,7 @@ francs.
 se munir de l’autorisation de la Direction des finances.
 Art. 54
 1 Les préposés à l’enregistrement ne peuvent, sous aucun prétexte, même
+
 lorsqu’il y a lieu à expertise, différer l’enregistrement des actes et
 mutations dont les droits ont été payés. Par contre, ils ne sont pas tenus de
 délivrer l’acte au débiteur des droits, tant que ceux-ci ne sont pas payés.
@@ -1270,26 +1284,41 @@ foncières ou l’inspection cantonale des forêts, ainsi que les transferts
 
 Droits d'enregistrement – L
 
+f)
+
+g)
+h)
+
+i)
+
+j)
+
+k)
+l)
+
 635.2.1
 
 de propriétés réalisés en vue d’une régularisation peu importante de
 limites dictées par des raisons cadastrales ;
-f) les acquisitions tenant lieu de partage total ou partiel entre parents, ou
+les acquisitions tenant lieu de partage total ou partiel entre parents, ou
 consécutives à de telles opérations, lorsqu’elles portent sur des objets
-provenant de ligne directe;
+provenant de ligne directe ;
 ces acquisitions sont par ailleurs exonérées lorsqu’elles sont opérées
-entre ces parents et le conjoint survivant;
+entre ces parents et le conjoint ou le partenaire enregistré survivant ;
 elles sont également exonérées si elles sont opérées entre ces parents et
 le conjoint divorcé lorsqu’elles portent sur des objets acquis sur la base
-d’un jugement de divorce;
-g) les acquisitions résultant d’un partage entre indivis (art. 336 CCS) ou
+d’un jugement de divorce, ou entre ces parents et le partenaire
+enregistré après dissolution du partenariat, lorsqu’elles portent sur des
+objets acquis sur la base de la liquidation des biens découlant de la
+dissolution du partenariat ;
+les acquisitions résultant d’un partage entre indivis (art. 336 CCS) ou
 entre cohéritiers (art. 602 CCS);
-h) 1 les donations entre vifs ou par décès, d’une valeur qui n’excède pas
+1 les donations entre vifs ou par décès, d’une valeur qui n’excède pas
 1000 francs, faites en faveur de personnes indigentes et celles
 n’excédant pas 100 francs faites en faveur de filleuls, d’employés et
 domestiques du donateur.
 2 ...
-i) 1 ...
+1 ...
 2 Les mutations en propriété ou en usufruit de biens meubles ou
 immeubles qui s’effectuent ensuite de donation entre vifs ou par décès,
 en faveur des communes, des corporations ecclésiastiques et des
@@ -1302,21 +1331,21 @@ cantonale, pour autant que ces bénéficiaires ont leur siège dans le
 canton ou dans un canton assurant la réciprocité.
 3 S’il est donné une destination différente à la donation, les droits
 seront perçus;
-j) les acquisitions faites par la Confédération et les établissements
+les acquisitions faites par la Confédération et les établissements
 fédéraux si les lois spéciales le prévoient ainsi que les acquisitions
 faites par l’Etat de Fribourg;
-k) ...
-l) les transferts juridiques d’immeubles d’une société immobilière à un
+...
+les transferts juridiques d’immeubles d’une société immobilière à un
 détenteur de droits de participation revêtant la qualité de personne
-physique, en proportion de ses droits et en cas de liquidation totale de
-la société;
-m) ...
 26
 
 635.2.1
 
 Droits d'enregistrement – L
 
+physique, en proportion de ses droits et en cas de liquidation totale de
+la société;
+m) ...
 TITRE XII
 Organisation des bureaux d’enregistrement
 Art. 77
@@ -1358,8 +1387,6 @@ Art. 82
 Les actes passés avant l’entrée en vigueur de la présente loi, mais ne
 donnant ouverture aux droits que lors de leur inscription au registre
 foncier, les jugements non encore exécutoires, ainsi que les actes passés
-hors du canton, présentés après l’entrée en vigueur, sont soumis aux
-dispositions nouvelles.
 
 27
 
@@ -1367,6 +1394,8 @@ Droits d'enregistrement – L
 
 635.2.1
 
+hors du canton, présentés après l’entrée en vigueur, sont soumis aux
+dispositions nouvelles.
 Art. 83
 Le Conseil d’Etat est autorisé à permettre l’usage de timbres d’application
 pour la perception des droits d’enregistrement, lorsque cette utilisation
