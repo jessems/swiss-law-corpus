@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.731"
 title: "Verordnung über die Regelung des kleinen Grenzverkehrs im Abschnitt des Kantons Aargau"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/426/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/428/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/88"
 format: "pdf"
 ---
@@ -24,6 +24,7 @@ Abs. 1 lit. a und § 2 des Dekretes über die durch den Staat zu beziehenden
 Gebühren vom 23. November 1977 2), 3)
 beschliesst:
 § 1
+1
 Die Aufsicht über den kleinen Grenzverkehr obliegt dem Departement Zuständigkeit
 Volkswirtschaft und Inneres. 4)
 2
@@ -34,8 +35,6 @@ Zuständig zum Vollzug ist das Migrationsamt Kanton Aargau (MKA). 5)
 Im land- und forstwirtschaftlichen Bewirtschaftungsverkehr ist die
 Bewilligung zum Grenzübertritt ausserhalb der zugelassenen Grenzübergangsstellen oder ausserhalb der festgesetzten Verkehrsstunden durch die
 zuständige Zollbehörde auszustellen.
-1
-
 1) SR 0.631.256.913.63
 2) SAR 661.110
 3) Fassung gemäss Verordnung vom 18. Juni 1997, in Kraft seit 1. Oktober 1997
@@ -91,9 +90,6 @@ Fr. 20.–
 § 4
 1
 Vorsätzliche Widerhandlungen gegen die Bestimmungen des Abkommens, der vorliegenden Verordnung und gegen die Weisungen der mit
-dem Vollzug beauftragten Organe werden mit Busse bis zu Fr. 100.– oder
-mit Haft bis zu zehn Tagen bestraft. Die beiden Strafen können verbunden
-werden.
 
 1) SR 0.631.256.913.63
 2) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
@@ -124,21 +120,26 @@ V Kleiner Grenzverkehr
 
 122.731
 
-Die Strafbestimmungen des Bundesgesetzes über Aufenthalt und Niederlassung der Ausländer vom 26. März 1931/8. Oktober 1948 1) bleiben
-vorbehalten.
+dem Vollzug beauftragten Organe werden mit Busse bis zu Fr. 100.–
+bestraft. 1)
 2
-
+Die Strafbestimmungen des Bundesgesetzes über Aufenthalt und Niederlassung der Ausländer vom 26. März 1931/8. Oktober 1948 2) bleiben
+vorbehalten.
 § 5
 1
 SchlussDiese Verordnung tritt sofort in Kraft.
 bestimmungen
 2
 Die Verordnung über die Regelung des kleinen Grenzverkehrs im
-2)
-Abschnitt des Kantons Aargau vom 1. Mai 1953 und die Abänderungsverordnung vom 2. Juni 1967 3) sind aufgehoben.
+3)
+Abschnitt des Kantons Aargau vom 1. Mai 1953 und die Abänderungsverordnung vom 2. Juni 1967 4) sind aufgehoben.
 
-1) SR 142.20
-2) AGS Bd. 4 S. 72
-3) AGS Bd. 6 S. 681
+1) Fassung gemäss Ziffer I./2. der Verordnung über die Umsetzung der neuen
+
+Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
+2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 353).
+2) SR 142.20
+3) AGS Bd. 4 S. 72
+4) AGS Bd. 6 S. 681
 
 3
