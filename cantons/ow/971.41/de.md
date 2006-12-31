@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "971.41"
 title: "Verordnung über das Kampieren"
 lang: "de"
-version: "1977-05-01"
-source: "https://www.lexfind.ch/tolv/66570/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/66572/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12938"
 format: "pdf"
 ---
@@ -56,17 +56,16 @@ Fassungsvermögen und die Parzellierung des Campingplatzes, die für den
 Betrieb notwendigen festen Bauten, die hygienischen Einrichtungen, die Art
 der Trink- und Löschwasserbeschaffung sowie der Abwasser- und
 Abfallbeseitigung.
-
 3
 
 Betriebsfremde Bauten innerhalb eines Campingplatzes sind unzulässig.
 
 4
-
 Zuständig für die Erteilung der Bewilligung ist die ordentliche
 Baubewilligungsbehörde. Der Gemeinderat hat die Stellungnahme des
 Polizeidepartementes, des Baudepartementes und der zuständigen Organe
 des Natur- und Heimatschutzes einzuholen.
+
 Art. 3
 
 Örtliche Anforderungen
@@ -75,7 +74,6 @@ Art. 3
 
 Die Grundstücke sollen sich für Campingplätze eignen. Sie müssen gegen
 allgemeine Gefahren geschützt sein.
-
 2
 
 Campingplätze dürfen nicht bewilligt werden auf Grundstücken:
@@ -118,12 +116,9 @@ d. Abwasser- und Kehrichtbeseitigung
 1
 
 Für die Abwasserbeseitigung gelten die Vorschriften der Gewässerschutzgesetzgebung. Versickerungen sind verboten.
-
 2
-
 Wenn Wohnwagen mit einem geschlossenen Behälter versehen sind, ist
 dieser regelmässig in die besonderen Entleerungsstellen (Ausgussvorrichtungen) der Schmutzwasser-Kanalisationsanlage zu entleeren.
-
 3
 
 Wohnwagen,
@@ -133,12 +128,10 @@ grössere
 Abwassermengen
 anfallen
 (WC/Dusche/Küche), sind an die Kanalisationsanlagen anzuschliessen.
-
 4
 
 Die Behandlung der Fäkalien mit chemischen Mitteln, die deren Abbau
 erschweren oder verunmöglichen, ist verboten.
-
 5
 
 Für die festen Abfälle sind an einem geeigneten Platz ausreichende
@@ -160,7 +153,6 @@ f. Einfriedung und Bepflanzung
 Die Baubewilligungsbehörde kann aus Gründen der Verkehrssicherheit
 oder zum Schutze benachbarter Grundstücke eine geeignete Einfriedung
 der Campingplätze verlangen.
-
 2
 
 Zum Schutze der Landschaft sind die Plätze angemessen zu bepflanzen.
@@ -174,7 +166,6 @@ g. Fester Raum, Telefon
 Auf jedem Campingplatz ist ein überdachter Platz für das Einschreiben der
 Gäste und ein fester Raum für die Postlagerung sowie für die Aufbewahrung
 des Sanitätsmaterials usw. zur Verfügung zu halten.
-
 2
 
 Eine Telefonanlage soll leicht erreichbar sein.
@@ -188,7 +179,6 @@ Platzunterteilung
 Wird ein Campingplatz durch einen öffentlichen Verkehrsweg (Strasse,
 Bahn usw.) durchschnitten, ist jeder Platzteil entsprechend als eine
 selbständige Einheit zu behandeln.
-
 2
 
 Die Campingplätze sind in verschiedene Benützungszonen zu unterteilen.
@@ -213,7 +203,6 @@ Interessen des Eigentümers Ausnahmebewilligungen in bezug auf die
 baulichen und für bestehende Campingplätze in bezug auf die örtlichen
 Anforderungen erteilen, sofern dadurch keine wichtigen öffentlichen oder
 privaten Interessen gefährdet oder verletzt werden.
-
 2
 
 Ausnahmebewilligungen bedürfen der Genehmigung des Regierungsrates.
@@ -227,7 +216,6 @@ Betriebsbewilligung, Zuständigkeit
 
 Zur Aufnahme des Campingbetriebes bedarf der Inhaber eines
 Campingplatzes einer schriftlichen Betriebsbewilligung des Polizeidepartementes.
-
 2
 
 Die Betriebsbewilligung wird erteilt, wenn:
@@ -240,7 +228,6 @@ e. eine entsprechende Platzordnung vorliegt;
 f. der Platzinhaber und der allenfalls von ihm bezeichnete Platzwart
 Gewähr für eine vorschriftsgemässe Führung des Campingplatzes
 bieten, gut beleumdet und volljährig sind.
-
 3
 
 Vor Erteilung der Betriebsbewilligung
@@ -264,12 +251,10 @@ Platzordnung insbesondere zu regeln: Zulassungsbedingungen, Benützung
 der Installationen, Taxen, Nachtruhe, Spiele, Betrieb von LautsprecherApparaten, Aufstellen von Antennen sowie Vor- und Unterbauten, Halten
 von Tieren, Verkehr und Hinstellen von Motor- und Wasserfahrzeugen,
 Sauberkeit.
-
 2
 
 Für die Zelte und Wohnwagen ist mitsamt den Vor- und Unterbauten
 gegenseitig genügend Abstand vorzusehen.
-
 3
 
 Die Platzordnung bedarf der Genehmigung des Polizeidepartementes. Sie
@@ -283,7 +268,6 @@ Pflichten des Bewilligungsinhabers und des Platzwartes
 Der Bewilligungsinhaber hat darüber zu wachen, dass die für
 Campingplätze geltenden Vorschriften und die Platzordnung eingehalten
 werden.
-
 2
 3
 
@@ -308,12 +292,10 @@ Sicherheitsvorkehren
 Für Notfälle sind der Bedeutung des Platzes entsprechende Vorkehren zu
 treffen (Bereitstellung von Seerettungs-, Brandverhütungs- und Feuerlöschmaterial, Angabe der Telefonnummer von Arzt, Polizei, Feuer- und
 Ölwehr usw.).
-
 2
 
 Jeder Campingplatz muss über Sanitätsmaterial für erste Hilfeleistung
 verfügen. Das Personal ist so auszubilden, dass es erste Hilfe leisten kann.
-
 3
 
 Das Entfachen offenen Feuers ist nur in den hiefür eingerichteten
@@ -339,12 +321,10 @@ Aufsicht, Bewilligungsentzug
 Das Polizeidepartement überwacht den Betrieb der Campingplätze.
 
 2
-
 Es hat die Betriebsbewilligungen zu entziehen, wenn ein Campingplatz
 bezüglich Einrichtungen, Betrieb und Verwaltung den Vorschriften nicht
 mehr entspricht und die gerügten Mängel nicht innert angemessener Frist
 behoben werden.
-
 3
 
 Die zuständigen Organe des Kantons und der Gemeinde haben das Recht,
@@ -371,12 +351,10 @@ b. bei Vorliegen besonderer Gründe das kurzfristige Aufstellen eines
 einzelnen Wohnwagens neben einem Wohnhaus, wenn die
 Kampierenden jederzeit die sanitären Anlagen des Wohnhauses
 benützen können.
-
 2
 
 Die Ausnahmebewilligung kann befristet und mit Rücksicht auf die
 öffentliche Ordnung mit Auflagen verbunden werden.
-
 3
 
 Bei Vorliegen besonderer Gründe ist das kurzfristige Aufstellen eines
@@ -400,10 +378,8 @@ Art. 23
 c. Zustimmung des Grundeigentümers
 
 1
-
 Das ausnahmsweise Kampieren ausserhalb bewilligter Campingplätze
 bedarf in jedem Fall der Zustimmung des betroffenen Grundeigentümers.
-
 2
 
 Die Kampierenden haben sich den Weisungen der zuständigen Organe zu
@@ -431,7 +407,6 @@ Beschwerden
 Verfügungen der zuständigen Behörde können innert 20 Tagen durch
 schriftliche und begründete Beschwerde beim Regierungsrat angefochten
 werden.
-
 2
 
 Belastende Verfügungen sind mit dieser Rechtsmittelbelehrung zu
@@ -444,9 +419,7 @@ Strafen und Ersatzvornahme
 
 Wer vorsätzlich oder fahrlässig gegen diese Verordnung oder die gestützt
 darauf erteilten Einrichtungs- und Betriebsbewilligungen sowie die
-Platzordnung verstösst, wird mit Haft oder Busse bestraft. Beide Strafen
-können vereinigt werden.
-
+Platzordnung verstösst, wird mit Busse bestraft.4
 2
 
 Vorbehalten bleibt die Ersatzvornahme auf Kosten des Verantwortlichen.
@@ -457,10 +430,10 @@ Aufhebung bisherigen Rechts
 
 Die mit dieser Verordnung in Widerspruch stehenden Vorschriften werden
 aufgehoben, insbesondere der Regierungsratsbeschluss betreffend die
-Errichtung und den Betrieb öffentlicher Zeltplätze vom 3. Juli 19614 sowie
+Errichtung und den Betrieb öffentlicher Zeltplätze vom 3. Juli 19615 sowie
 der Regierungsratsbeschluss über die Ergänzung des Beschlusses
 betreffend die Errichtung und den Betrieb öffentlicher Zeltplätze vom
-25. Oktober 19655.
+25. Oktober 19656.
 Art. 29
 
 Inkrafttreten
@@ -470,15 +443,20 @@ Diese Verordnung tritt am 1. Mai 1977 in Kraft.
 Verordnung über das Kampieren
 
 1
+
 2
 3
 4
 5
-
-LB XVI, 1
-LB XIII, 373
-LB XIII, 347
-LB X, 374
-LB XI, 275
+6
 
 971.41
+
+LB XVI, 1; geändert durch das Einführungsgesetz zur Änderung des
+Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom
+14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896)
+LB XIII, 373
+LB XIII, 347
+Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 8.)
+LB X, 374
+LB XI, 275
