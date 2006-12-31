@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.15"
 title: "Verordnung über die Versteigerung und die Verpachtung der Fischereilose für die Jahre 2004–2009"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/20765/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/20767/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4756"
 format: "pdf"
 ---
@@ -36,8 +36,8 @@ Art. 2
 1 La Direction des institutions, de l’agriculture et des forêts (ci-après : la
 Direction) est compétente pour conclure les contrats d’affermage.
 2 La période de l’affermage s’étend du 7 mars 2004 au 4 octobre 2009.
-3 La Direction peut néanmoins mettre aux enchères, procéder à une mise en
-soumission ou attribuer de gré à gré en cours de période d’affermage les
+3 La Direction peut néanmoins mettre aux enchères, procéder à une mise
+en soumission ou attribuer de gré à gré en cours de période d’affermage les
 lots nouvellement créés et ceux qui, à la suite de résiliation ou d’abandon,
 sont devenus disponibles.
 1
@@ -77,9 +77,9 @@ Art. 7
 des deux systèmes suivants :
 a) le droit de pêcher appartient au fermier et à un seul cofermier désigné
 par lui, chacun pouvant être accompagné d’invités pêchant en sa
-présence, ainsi qu’aux membres de la famille du fermier et du
-cofermier vivant dans leur ménage, pour autant qu’ils portent la carte
-du fermier ou du cofermier ;
+présence, ainsi qu’aux personnes vivant dans le ménage du fermier et
+du cofermier, à la condition qu’ils portent la carte du fermier ou du
+cofermier ;
 2
 
 Mise aux enchères et affermage des lots de pêche – O
@@ -109,6 +109,7 @@ photographie.
 Art. 9
 1 Aucun changement de fermier n’est admis pendant la durée du bail.
 2 Si, pour une raison majeure, le fermier doit renoncer à son lot de pêche, il
+
 en informe aussitôt le Service. Il appartient au fermier de proposer au
 Service un successeur solvable. Le Service n’est en aucun cas lié par cette
 proposition.
@@ -146,6 +147,7 @@ espèces étrangères au cours d’eau, notamment la truite arc-en-ciel, ne
 peuvent être introduites.
 Art. 13
 1 En cas de pollution, l’Etat ne pourvoit qu’au repeuplement du ruisseau.
+
 Le fermier dispose d’une action civile contre le responsable de la pollution
 pour le dommage supplémentaire qu’il subit (perte de rendement
 piscicole).
@@ -371,8 +373,8 @@ Von der Brücke der Strasse Niedermuhren–Schürgraben, mit dem
 Lettiswilbach
 (400 Bachforellensömmerlinge)
 Galtera II
-Von der Ameismühle-Brücke bis zur Brücke in Poffetsmühle, ohne
-den Tasbergbach
+Von der Ameismühle-Brücke bis zur Brücke in Poffetsmühle,
+ohne den Tasbergbach
 (800 Bachforellensömmerlinge)
 Galtera III
 Von der Brücke in Poffetsmühle bis zur Brücke in Zbindenmühle,
