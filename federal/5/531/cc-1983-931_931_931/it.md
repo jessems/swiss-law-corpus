@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/931_931_931"
 title: "Legge federale dell'8 ottobre 1982 sull'approvvigionamento economico del Paese (Legge sull'approvvigionamento del Paese, LAP)"
 short: "LAP"
 lang: "it"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/931_931_931/20010701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-931_931_931-20010701-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/931_931_931/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-931_931_931-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’approvvigionamento economico del Paese
 531
 
 (Legge sull’approvvigionamento del Paese [LAP])
-dell’8 ottobre 1982 (Stato 5 giugno 2001)
+dell’8 ottobre 1982 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis capoverso 3 lettera e e 32 della Costituzione federale1,2
@@ -28,8 +28,10 @@ Art. 1
 
 Scopo
 
-La presente legge disciplina i provvedimenti precauzionali in materia di difesa nazionale economica nonché quelli intesi a garantire l’approvvigionamento del Paese
-in beni e servizi d’importanza vitale in caso di grave penuria non rimediabile dall’economia stessa.
+La presente legge disciplina i provvedimenti precauzionali in materia di difesa
+nazionale economica nonché quelli intesi a garantire l’approvvigionamento del Paese
+in beni e servizi d’importanza vitale in caso di grave penuria non rimediabile
+dall’economia stessa.
 Art. 2
 
 Beni e servizi d’importanza vitale
@@ -77,8 +79,10 @@ Art. 3
 
 d’importanza vitale per il caso che il Paese sia minacciato direttamente o indirettamente o sia esposto ad altri eventi di natura politico-militare; essa collabora a tal fine
 con i Cantoni e l’economia.4
-2 Lo stato di preparazione della Confederazione deve essere adeguato alla natura,
-alla gravità e all’importanza della minaccia in modo che, se necessario, i provvedimenti di difesa nazionale economica possano essere posti in vigore immediatamente.
+2 Lo stato di preparazione della Confederazione deve essere adeguato alla natura, alla
+
+gravità e all’importanza della minaccia in modo che, se necessario, i provvedimenti
+di difesa nazionale economica possano essere posti in vigore immediatamente.
 
 Capitolo 2: Stato di preparazione permanente
 Sezione 1: Costituzione di scorte
@@ -97,9 +101,10 @@ che le scorte volontariamente costituite siano per principio lasciate a disposiz
 proprietari, per l’esercizio della loro azienda o l’approvvigionamento della loro
 clientela, nei limiti di eventuali prescrizioni sul disciplinamento delle merci.
 3 ...5
-4 Il Consiglio federale provvede per un’informazione adeguata del pubblico, segnatamente al fine di promuovere la costituzione di scorte domestiche e di prevenire
-l’accaparramento.
+4 Il Consiglio federale provvede per un’informazione adeguata del pubblico, segna-
 
+tamente al fine di promuovere la costituzione di scorte domestiche e di prevenire
+l’accaparramento.
 Art. 5
 
 Costituzione di scorte minime
@@ -178,10 +183,10 @@ Art. 8
 
 Garanzia delle scorte obbligatorie6
 
-1 Il Consiglio federale può subordinare al regime delle scorte obbligatorie determi-
+1 Il Consiglio federale può subordinare al regime delle scorte obbligatorie determina-
 
-nati beni di importanza vitale che sono importati, prodotti o trasformati nel Paese.
-Può prevedere deroghe per determinati tipi di utilizzazione.7
+ti beni di importanza vitale che sono importati, prodotti o trasformati nel Paese. Può
+prevedere deroghe per determinati tipi di utilizzazione.7
 
 6
 7
@@ -199,17 +204,22 @@ Difesa economica
 
 2 Per tali beni, il Consiglio federale determina l’ampiezza del fabbisogno o stabilisce
 
-quantità indicative. Esso vigila affinché le riserve siano ripartite in funzione dei bisogni delle diverse regioni del Paese e delle esigenze della difesa nazionale.
+quantità indicative. Esso vigila affinché le riserve siano ripartite in funzione dei
+bisogni delle diverse regioni del Paese e delle esigenze della difesa nazionale.
 3 Sottostà all’obbligo di costituire scorte chi importa tali beni oppure chi, in qualità
+
 di produttore, trasformatore o commerciante, li mette in circolazione per la prima
 volta nel Paese. Il Consiglio federale determina la cerchia degli assoggettati.8
 4 Il Consiglio federale può subordinare l’importazione di tali beni a un permesso e
+
 far dipendere il permesso dalla conclusione di un contratto per la costituzione di
 scorte obbligatorie.9
 5 Per i beni subordinati al regime delle scorte obbligatorie, occorre concludere con la
 
 Confederazione contratti per la costituzione di scorte obbligatorie.10
-6 Eccezionalmente, può essere esentato dall’obbligo di costituire scorte chi si assume, nei confronti dell’organizzazione che gestisce il fondo di garanzia o un’istituzione analoga, gli stessi impegni finanziari che gli deriverebbero dalla conclusione di
+6 Eccezionalmente, può essere esentato dall’obbligo di costituire scorte chi si assu-
+
+me, nei confronti dell’organizzazione che gestisce il fondo di garanzia o un’istituzione analoga, gli stessi impegni finanziari che gli deriverebbero dalla conclusione di
 un contratto per la costituzione di scorte obbligatorie.11
 7 Il contratto per la costituzione di scorte obbligatorie può prevedere che una parte
 
@@ -230,7 +240,6 @@ Fondi di garanzia e istituzioni analoghe
 prietari delle scorte debbano contribuire ad alimentare fondi di garanzia od altre
 istituzioni analoghe della loro categoria per sopperire alle spese di deposito e alle
 perdite conseguenti a un ribasso dei prezzi delle scorte obbligatorie.
-2 La costituzione, la modifica e la soppressione di tali istituzioni sottostanno all’approvazione del Dipartimento federale dell’economia (DFE). Qualora, per garantire
 
 8
 9
@@ -255,11 +264,15 @@ Approvvigionamento economico del Paese – LF
 
 531
 
-l’esecuzione, i rami economici interessati ricorrano a corporazioni o ne costituiscano, gli statuti di dette corporazioni devono essere approvati dal DFE. 13
+2 La costituzione, la modifica e la soppressione di tali istituzioni sottostanno all’ap-
+
+provazione del Dipartimento federale dell’economia (DFE). Qualora, per garantire
+l’esecuzione, i rami economici interessati ricorrano a corporazioni o ne costituiscano,
+gli statuti di dette corporazioni devono essere approvati dal DFE.13
 3 Se l’interesse pubblico lo esige, gli statuti possono derogare alle disposizioni di
+
 diritto privato riguardanti l’acquisto e la perdita della qualità di membro, nonché
 l’ottenimento e l’utilizzazione delle risorse.
-
 Art. 10a14
 
 Rispetto degli impegni internazionali
@@ -268,9 +281,9 @@ Rispetto degli impegni internazionali
 
 scrivere ai fondi di garanzia e a istituzioni simili l’ammontare massimo consentito
 dei contributi. Può delegare tale competenza al DFE15.
-2 Se l’importo massimo consentito dei contributi viene ridotto in base ad accordi in-
+2 Se l’importo massimo consentito dei contributi viene ridotto in base ad accordi
 
-ternazionali, la riduzione avviene nella stessa proporzione dei dazi. In casi giustificati, sono consentite deroghe a tale norma.
+internazionali, la riduzione avviene nella stessa proporzione dei dazi. In casi giustificati, sono consentite deroghe a tale norma.
 Art. 11
 
 Finanziamento. Copertura dei rischi non assicurabili
@@ -285,7 +298,8 @@ Art. 11a16
 Assunzione dei costi delle scorte obbligatorie da parte
 della Confederazione
 
-Se i costi di deposito e le perdite su derrate alimentari di base delle scorte obbligatorie, siano esse importate oppure prodotte o trasformate in Svizzera, non possono essere coperti mediante i mezzi del fondo di garanzia o di istituzioni analoghe, la
+Se i costi di deposito e le perdite su derrate alimentari di base delle scorte obbligatorie, siano esse importate oppure prodotte o trasformate in Svizzera, non possono
+essere coperti mediante i mezzi del fondo di garanzia o di istituzioni analoghe, la
 Confederazione può assumere, in parte o integralmente, i costi non coperti. Il Consiglio federale determina per quali scorte obbligatorie sono versati i relativi contributi.
 Art. 12
 
@@ -297,8 +311,6 @@ toria, quest’ultima ed eventuali pretese di risarcimento le servono da garanzi
 2 Le pretese di terzi, di natura civile o pubblica, contrattuali o legali, e le pretese di
 
 risarcimento non sono opponibili al diritto della Confederazione di separarsi dalla
-massa o al suo diritto di pegno (art. 13 e 14). È fatta eccezione soltanto per il diritto
-
 13
 14
 15
@@ -308,8 +320,8 @@ Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 200
 (RU 2001 1439 1442; FF 1999 8173).
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
 (RU 1995 1794 1795; FF 1994 IV 923)
-Nuova denominazione giusta il DCF non pubblicato del 19 dic 1997. Di detta
-modificazione è stato tenuto conto in tutto il presente testo.
+Nuova denominazione giusta il DCF non pubblicato del 19 dic 1997. Di detta modifica è
+stato tenuto conto in tutto il presente testo.
 Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
 (RU 2001 1439 1442; FF 1999 8173).
 
@@ -319,6 +331,7 @@ Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
 
 Difesa economica
 
+massa o al suo diritto di pegno (art. 13 e 14). È fatta eccezione soltanto per il diritto
 di ritenzione di cui i magazzinieri possono prevalersi per garantire i loro crediti nel
 senso dell’articolo 485 del Codice delle obbligazioni17.
 Art. 13
@@ -332,7 +345,9 @@ differito giusta gli articoli 72518, 764, 817 o 903 del Codice delle obbligazion
 proprietaria della scorta obbligatoria e, se è il caso, subentra nelle pretese di risarcimento del proprietario, nella misura in cui essa si assume gli obblighi contrattuali
 derivanti al proprietario dal mutuo bancario.
 2 Se, dedotte tutte le spese, il controvalore delle scorte obbligatorie o delle pretese di
-risarcimento – nel momento del ritiro effettivo o alla fine della realizzazione – è superiore all’importo che la Confederazione può esigere per aver rimborsato i prestatori di fondi, essa deve innanzitutto adempiere gli obblighi del debitore verso il fondo di garanzia. L’eccedenza dev’essere versata alla massa oppure, nel caso di differimento del fallimento o di moratoria concordataria o straordinaria, al debitore.
+
+risarcimento – nel momento del ritiro effettivo o alla fine della realizzazione – è
+superiore all’importo che la Confederazione può esigere per aver rimborsato i prestatori di fondi, essa deve innanzitutto adempiere gli obblighi del debitore verso il fondo di garanzia. L’eccedenza dev’essere versata alla massa oppure, nel caso di differimento del fallimento o di moratoria concordataria o straordinaria, al debitore.
 3 Se, dedotte tutte le spese, la Confederazione non è interamente tacitata con le merci
 
 che ha ritirate o realizzate in virtù del proprio diritto di separazione dalla massa, essa
@@ -344,18 +359,21 @@ Diritto di pegno della Confederazione
 1 Se contro il proprietario di una scorta è avviata l’esecuzione in via di pignoramento
 
 o di realizzazione del pegno sulla scorta obbligatoria, nonché per eventuali pretese di
-risarcimento, la Confederazione è creditrice in primo rango, non partecipante all’esecuzione, per i crediti garantiti (art. 12). Le pretese contrattuali o legali di terzi
+risarcimento, la Confederazione è creditrice in primo rango, non partecipante
+all’esecuzione, per i crediti garantiti (art. 12). Le pretese contrattuali o legali di terzi
 sulla scorta obbligatoria (art. 12 cpv. 2 primo periodo) succedono immediatamente a
 quelle della Confederazione e a eventuali crediti del fondo di garanzia.
-2 Le pretese di terzi sulle scorte obbligatorie o su eventuali diritti del debitore possono essere esercitate unicamente mediante esecuzione.
+2 Le pretese di terzi sulle scorte obbligatorie o su eventuali diritti del debitore pos-
 
+sono essere esercitate unicamente mediante esecuzione.
 Art. 15
 
 Azione revocatoria
 
 Per quanto la separazione dalla massa e il diritto di pegno non bastino a tacitare la
 Confederazione, soltanto quest’ultima è autorizzata all’azione revocatoria (art. 285
-segg. LF sull’esecuzione e sul fallimento20). L’azione revocatoria della Confederazione si prescrive in 10 anni.
+segg. LF dell’11 apr. 188920 sull’esecuzione e sul fallimento). L’azione revocatoria
+della Confederazione si prescrive in 10 anni.
 
 17
 18
@@ -379,7 +397,8 @@ Imposte e tasse
 
 1 Nella tassazione al fine delle imposte federali dirette, dev’essere equamente tenuto
 
-conto dei rischi speciali assunti dai tenitori di scorte obbligatorie. Il Consiglio federale disciplina i particolari e assicura il coordinamento con i Cantoni per quanto concerne le imposte cantonali dirette.
+conto dei rischi speciali assunti dai tenitori di scorte obbligatorie. Il Consiglio federale disciplina i particolari e assicura il coordinamento con i Cantoni per quanto
+concerne le imposte cantonali dirette.
 2 I contratti per la costituzione di scorte obbligatorie non sottostanno ad alcuna tassa
 
 di bollo o altra analoga.
@@ -388,19 +407,21 @@ Art. 17
 Depositi
 
 Ove i terreni necessari alla costruzione di locali o impianti destinati al deposito di
-scorte obbligatorie oppure i locali o gli impianti necessari al deposito di queste
-scorte non possano essere ottenuti a condizioni ragionevoli e in via amichevole, il
-DFE può esercitare il diritto d’espropriazione conformemente alla legge federale
-sull’espropriazione21.
+scorte obbligatorie oppure i locali o gli impianti necessari al deposito di queste scorte
+non possano essere ottenuti a condizioni ragionevoli e in via amichevole, il DFE può
+esercitare il diritto d’espropriazione conformemente alla legge federale del 20 giugno
+193021 sull’espropriazione.
 
 Sezione 3: Scorte della Confederazione
 Art. 18
-1 La Confederazione costituisce scorte per il proprio
+1 La
 
-fabbisogno, soprattutto per
-
+Confederazione costituisce scorte per il proprio fabbisogno, soprattutto per
 l’equipaggiamento e il sostegno dell’esercito.
-2 Essa può costituire scorte proprie per completare quelle obbligatorie qualora i proprietari di scorte non siano in grado, da soli, di approntare scorte sufficienti conformemente agli articoli 6 e seguenti.
+
+2 Essa può costituire scorte proprie per completare quelle obbligatorie qualora i pro-
+
+prietari di scorte non siano in grado, da soli, di approntare scorte sufficienti conformemente agli articoli 6 e seguenti.
 
 Sezione 4: Sfruttamento delle risorse indigene
 Art. 19
@@ -413,10 +434,11 @@ maggior sfruttamento delle foreste.
 2 Per la copertura dei costi cagionati dal maggiore sfruttamento può essere istituito
 
 un fondo di compensazione; questo fondo va alimentato mediante tasse riscosse in
-modo uniforme presso i proprietari di foreste in occasione di ciascun taglio del legname.
+modo uniforme presso i proprietari di foreste in occasione di ciascun taglio del
+legname.
 3 Per quanto indispensabile al maggiore sfruttamento delle foreste, la dotazione in
-
-macchine e impianti delle aziende forestali può essere promossa mediante aiuti finanziari federali.
+macchine e impianti delle aziende forestali può essere promossa mediante aiuti
+finanziari federali.
 
 21
 
@@ -425,7 +447,6 @@ RS 711
 7
 
 531
-
 Art. 20
 
 Difesa economica
@@ -445,7 +466,9 @@ Art. 22
 
 sporto e di comunicazione sufficienti, per mantenere aperte le vie di trasporto e di
 comunicazione e garantire la disponibilità di depositi.
-2 Per consentire l’esecuzione di determinati trasporti nell’interesse dell’approvvigionamento del Paese e per assicurare preventivamente i mezzi di trasporto necessari, la Confederazione può, su domanda motivata o mediante conclusione di un
+2 Per consentire l’esecuzione di determinati trasporti nell’interesse dell’approvvi-
+
+gionamento del Paese e per assicurare preventivamente i mezzi di trasporto necessari, la Confederazione può, su domanda motivata o mediante conclusione di un
 contratto di trasporto, assicurare o riassicurare i trasporti contro il rischio di guerra e
 contro rischi analoghi.
 
@@ -454,23 +477,25 @@ Art. 23
 
 Provvedimenti
 
-1 Se l’approvvigionamento in beni e servizi d’importanza vitale è seriamente mi-
+1 Se l’approvvigionamento in beni e servizi d’importanza vitale è seriamente minac-
 
-nacciato o perturbato a causa di conflitto armato o di altri eventi egemonici, il Consiglio federale può prendere provvedimenti nell’intento di:
+ciato o perturbato a causa di conflitto armato o di altri eventi egemonici, il Consiglio
+federale può prendere provvedimenti nell’intento di:
 
 8
 
 a.
 
 intensificare e adeguare la produzione indigena nel campo dell’agricoltura
-(esecuzione di programmi di estensione e di sfruttamento, instaurazione di
-un regime di coltura e di fornitura obbligatorio ecc.) come anche in quelli
+(esecuzione di programmi di estensione e di sfruttamento, instaurazione di un
+regime di coltura e di fornitura obbligatorio ecc.) come anche in quelli
 dell’economia energetica e dello sfruttamento dei giacimenti e dei succedanei;
 
 b.
 
-acquistare merci (conclusione di negozi giuridici, azione comune degli importatori, finanziamento di queste azioni, copertura dei rischi di prezzo e dei
-rischi inassicurabili, obbligo di fornitura ecc.);
+acquistare merci (conclusione di negozi giuridici, azione comune degli
+importatori, finanziamento di queste azioni, copertura dei rischi di prezzo e
+dei rischi inassicurabili, obbligo di fornitura ecc.);
 
 c.
 
@@ -485,17 +510,18 @@ e.
 
 limitare le esportazioni;
 
-f.
-
-intensificare la costituzione di scorte e spostare scorte;
-
 Approvvigionamento economico del Paese – LF
 
 531
 
+f.
+
+intensificare la costituzione di scorte e spostare scorte;
+
 g.
 
-garantire una ripartizione equa dei beni (attribuzione, contingentamento, razionamento, blocco, antiaccaparramento ecc.);
+garantire una ripartizione equa dei beni (attribuzione, contingentamento,
+razionamento, blocco, antiaccaparramento ecc.);
 
 h.
 
@@ -506,8 +532,9 @@ i.
 garantire la prestazione di servizi, segnatamente i trasporti (obbligo di prestare il servizio, garanzia della disponibilità dei mezzi di trasporto, modificazione o abrogazione di prescrizioni concernenti l’obbligo di garantire
 l’esercizio, i trasporti, l’orario e il piano di volo, autorizzazione per l’alienazione e l’immobilizzazione di mezzi di trasporto ecc.).
 
-2 Il Consiglio federale disciplina segnatamente l’utilizzazione delle scorte obbligatorie.
+2 Il Consiglio federale disciplina segnatamente l’utilizzazione delle scorte obbliga-
 
+torie.
 Art. 24
 
 Prezzi
@@ -541,7 +568,8 @@ Misure di promuovimento
 1 Per prevenire o eliminare situazioni di grave penuria derivanti da perturbazioni dei
 
 mercati non rimediabili dall’economia stessa, il Consiglio federale può promuovere
-la costituzione di scorte, l’acquisto e la distribuzione di beni. Esso assegna aiuti finanziari unicamente quando si tratta del solo mezzo di promozione possibile.
+la costituzione di scorte, l’acquisto e la distribuzione di beni. Esso assegna aiuti
+finanziari unicamente quando si tratta del solo mezzo di promozione possibile.
 2 La Confederazione può sostenere i provvedimenti d’aiuto reciproco adottati dalle
 
 organizzazioni o dalle branche economiche.
@@ -557,7 +585,7 @@ Art. 2722
 Utilizzazione delle scorte obbligatorie
 
 Le scorte obbligatorie costituite nell’ambito dei provvedimenti di difesa nazionale
-economica (art. 6-17) possono essere utilizzate anche in caso di provvedimenti per
+economica (art. 6–17) possono essere utilizzate anche in caso di provvedimenti per
 rimediare a situazioni di grave penuria derivanti da perturbazioni dei mercati (art. 28
 cpv. 1 lett. a).
 Art. 28
@@ -566,7 +594,8 @@ Altri provvedimenti
 
 1 Se l’economia non è in grado di garantire l’approvvigionamento e i provvedimenti
 
-promozionali adottati dalla Confederazione si rivelano insufficienti, il Consiglio federale può, all’occorrenza, emanare, per la durata delle situazioni di grave penuria,
+promozionali adottati dalla Confederazione si rivelano insufficienti, il Consiglio
+federale può, all’occorrenza, emanare, per la durata delle situazioni di grave penuria,
 prescrizioni disciplinanti determinati beni d’importanza vitale per quanto concerne:
 a.23 la liberazione di scorte obbligatorie;
 b.
@@ -598,14 +627,13 @@ i succedanei.
 2 Alle medesime condizioni, il Consiglio federale può anche emanare prescrizioni
 
 relative ai servizi d’importanza vitale, in funzione dell’importanza per l’approvvigionamento.
-3 Durante la validità delle prescrizioni previste nel presente articolo, il Consiglio fe-
-
-derale può, riguardo ai beni e ai servizi di cui si tratta, ordinare la sorveglianza dei
+3 Durante la validità delle prescrizioni previste nel presente articolo, il Consiglio
+federale può, riguardo ai beni e ai servizi di cui si tratta, ordinare la sorveglianza dei
 prezzi. All’occorrenza esso può stabilire prezzi massimi.
 4 Per rimediare a situazioni di penuria, il Consiglio federale può delegare al DFE la
 
 competenza di liberare le scorte obbligatorie a titolo cautelare già nell’ambito dello
-stato di preparazione permanente. 24
+stato di preparazione permanente.24
 Art. 29
 
 Provvedimenti della Confederazione
@@ -692,9 +720,6 @@ d.
 
 lavorazione
 
-e.
-
-distribuzione
 Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
 (RU 2001 1439 1442; FF 1999 8173).
 
@@ -703,6 +728,10 @@ Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 200
 531
 
 Difesa economica
+
+e.
+
+distribuzione
 
 f.
 
@@ -735,8 +764,10 @@ Pene convenzionali
 1 Nel contratto per la costituzione di scorte obbligatorie possono essere convenute
 
 pene convenzionali.
-2 L’organo competente della Confederazione fissa nei singoli casi l’importo che dev’essere riscosso entro i limiti della pena stipulata. Se il principio stesso della pena
-convenzionale o l’importo richiesto è contestato, gli organi competenti della Confederazione sottopongono la contestazione alla commissione per le scorte obbligatorie26 (art. 39).
+2 L’organo competente della Confederazione fissa nei singoli casi l’importo che
+
+dev’essere riscosso entro i limiti della pena stipulata. Se il principio stesso della pena
+convenzionale o l’importo richiesto è contestato, gli organi competenti della Confederazione sottopongono la contestazione al Tribunale amministrativo federale.26
 3 L’inflizione di una pena convenzionale non libera dagli obblighi contrattuali.
 
 Art. 35
@@ -746,8 +777,10 @@ Decisione in materia di provvedimenti amministrativi
 1 Gli organi competenti della Confederazione notificano agli interessati, mediante
 
 decisione, i provvedimenti previsti negli articoli 31 a 33.
-2 I terzi lesi (art. 32 cpv. 4) assumono una parte proporzionale delle spese che derivassero alla Confederazione da un’azione di restituzione, di merci o profitti pecuniari, da essa promossa. L’organo federale competente ne stabilisce la somma mediante decisione.
+2 I terzi lesi (art. 32 cpv. 4) assumono una parte proporzionale delle spese che deri-
 
+vassero alla Confederazione da un’azione di restituzione, di merci o profitti pecuniari, da essa promossa. L’organo federale competente ne stabilisce la somma
+mediante decisione.
 Art. 36
 
 Prescrizione
@@ -756,7 +789,8 @@ Prescrizione
 
 anno a contare dal giorno in cui gli organi federali competenti hanno avuto notizia
 dei fatti da cui sono nate, ma al più tardi in 5 anni a contare dal giorno in cui sono
-nate. Se la pretesa della Confederazione deriva da un reato per il quale la legge penale prevede un termine di prescrizione più lungo, è applicabile quest’ultimo.
+nate. Se la pretesa della Confederazione deriva da un reato per il quale la legge
+penale prevede un termine di prescrizione più lungo, è applicabile quest’ultimo.
 2 Il corso della prescrizione è interrotto da qualsiasi atto di esazione; esso è sospeso
 
 fintanto che la persona di cui si tratta non può essere escussa nella Svizzera.
@@ -769,7 +803,8 @@ notizia del recupero, da parte della Confederazione, delle merci o dei profitti 
 
 12
 
-Ora: Commissione di ricorso DFE.
+Nuovo testo del per. giusta il n. 48 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 Approvvigionamento economico del Paese – LF
 
@@ -785,35 +820,41 @@ nali non escludono il perseguimento penale.
 2 Gli organi competenti devono indicare nelle loro denuncie (art. 50 cpv. 2) i prov-
 
 vedimenti amministrativi già presi e le pene convenzionali inflitte.
+Art. 37a27
+
+Opposizione
+
+Il Consiglio federale può prevedere una procedura di opposizione per le decisioni
+prese dall’Ufficio federale per l’approvvigionamento economico del Paese (Ufficio
+federale) in caso di aggravamento della minaccia o di grave penuria (art. 23–28).
 
 Titolo quinto: Protezione giuridica
-Art. 38
+Art. 3828
 
-Ricorso contro decisioni
+Ricorso
 
-Sono istanze di ricorso:
-a.27 l’Ufficio federale per l’approvvigionamento economico del Paese (Ufficio
-federale) contro le decisioni rese dai settori dell’approvvigionamento economico del Paese (art. 53 cpv. 2) e dalle organizzazioni economiche chiamate a cooperare;
-b.28 la commissione di ricorso DFE, contro le decisioni prese dall’Ufficio federale in prima istanza o su ricorso e contro le decisioni prese in ultima istanza
-cantonale;
-c.29 il Tribunale federale, contro le decisioni della commissione di ricorso DFE,
-in quanto sia ammissibile il ricorso di diritto amministrativo; nei casi di cui
-agli articoli 23 a 28, le decisioni della commissione di ricorso DFE sono definitive;
-d.
+1 Le decisioni prese dai settori (art. 53 cpv. 2) e dalle organizzazioni economiche
 
-...30
+chiamate a cooperare possono essere impugnate mediante ricorso dinanzi all’Ufficio
+federale.
+2 Le decisioni pronunciate dalle autorità cantonali di ultima istanza possono essere
 
-Art. 3931
+impugnate mediante ricorso dinanzi al Tribunale amministrativo federale.
+3 Per
+
+il rimanente, la procedura di ricorso è retta dalle disposizioni generali
+sull’amministrazione della giustizia federale.
+Art. 3929
 
 Controversie in materia di scorte obbligatorie
 
-La commissione di ricorso DFE statuisce come commissione d’arbitrato sulle controversie opponenti:
+Il Tribunale amministrativo federale decide su azione in merito alle controversie
+opponenti:30
 
 27
 28
 29
 30
-31
 
 a.
 
@@ -828,15 +869,14 @@ c.
 
 la Confederazione e le organizzazioni di proprietari di scorte obbligatorie.
 
-Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
+Introdotto dal n. 48 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 48 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Nuovo testo giusta il n. 24 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
-Nuovo testo giusta il n. 24 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
-Abrogata dal n. 24 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
-Nuovo testo giusta il n. 24 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
+(RU 1992 288; RU 1993 877 art. 2 cpv. 1; FF 1991 II 413).
+Nuovo testo giusta il n. 48 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 13
 
@@ -844,14 +884,7 @@ Nuovo testo giusta il n. 24 dell’all. alla LF del 4 ott. 1991, in vigore dal 1
 
 Difesa economica
 
-Art. 40
-
-Procedura
-
-La procedura davanti al Tribunale federale è retta dalla legge federale
-sull’organizzazione giudiziaria32, quella davanti alle altre autorità federali dalla legge
-federale sulla procedura amministrativa33 e quella davanti alle autorità cantonali,
-nell’ambito del diritto federale, dal diritto cantonale.
+Art. 4031
 Art. 41
 
 Tribunali civili
@@ -860,25 +893,30 @@ I tribunali civili giudicano in merito alle controversie concernenti il diritto 
 Confederazione di separarsi dalla massa, il suo diritto di pegno sulle scorte obbligatorie nonché eventuali pretese di risarcimento della Confederazione e circa l’azione
 revocatoria (art. 13 a 15).
 
-Titolo sesto: Disposizioni penali
+Titolo sesto:32 Disposizioni penali
 Art. 42
 
 Violazione dell’obbligo di costituire le scorte obbligatorie
 
-1 Chiunque, intenzionalmente e nonostante diffida, non adempia l’obbligo di costi-
+1 Chiunque, intenzionalmente e nonostante diffida, non adempia l’obbligo di costitui-
 
-tuire scorte obbligatorie giusta l’articolo 5 oppure una decisione relativa alla conclusione di un contratto per scorte obbligatorie ai sensi dell’articolo 8 capoverso 5 o al
-pagamento delle corrispondenti prestazioni finanziarie secondo l’articolo 8 capoverso 6, è punito con la detenzione o con la multa fino a 100 000 franchi.34
+re scorte obbligatorie giusta l’articolo 5 oppure una decisione relativa alla conclusione di un contratto per scorte obbligatorie ai sensi dell’articolo 8 capoverso 5 o al
+pagamento delle corrispondenti prestazioni finanziarie secondo l’articolo 8 capoverso 6, è punito con la detenzione o con la multa fino a 100 000 franchi.33
 2 Incorre nella stessa pena chiunque, intenzionalmente, riduce il volume o altera la
 
 qualità dei beni che compongono una scorta obbligatoria stipulata, per il cui finanziamento ha ricevuto un credito bancario garantito dalla Confederazione.
 3 Se l’autore ha agito per negligenza, la pena è dell’arresto o della multa sino a
+
 50 000 franchi.
-4 È parimente punito con l’arresto o con la multa sino a 50 000 franchi chiunque intenzionalmente riduce il volume o altera la qualità dei beni che compongono una
-scorta obbligatoria stipulata per cui la Confederazione non ha prestato garanzia alcuna. Le violazioni contrattuali di esigua entità sono esenti da pena.
+4 È parimente punito con l’arresto o con la multa sino a 50 000 franchi chiunque
+
+intenzionalmente riduce il volume o altera la qualità dei beni che compongono una
+scorta obbligatoria stipulata per cui la Confederazione non ha prestato garanzia
+alcuna. Le violazioni contrattuali di esigua entità sono esenti da pena.
 5 Per le contravvenzioni di cui ai capoversi 3 e 4, l’azione penale e le pene si pre-
 
-scrivono in cinque anni, ma, in caso di sospensione o interruzione, il più tardi quando questo termine è superato della metà.
+scrivono in cinque anni, ma, in caso di sospensione o interruzione, il più tardi quando
+questo termine è superato della metà.
 Art. 43
 
 Violazione dell’obbligo di informare
@@ -886,15 +924,22 @@ Violazione dell’obbligo di informare
 1 Chiunque, nonostante l’obbligo contrattuale, fornisce in rapporti scritti indicazioni
 
 inveritiere o incomplete è punito con la detenzione fino a un anno o con la multa.
+2 Chiunque, nonostante diffida e comminatoria delle pene previste nel presente arti-
 
+colo, non ottempera all’obbligo di informare (art. 57 cpv. 1) è punito con l’arresto o
+con la multa.
+31
 32
+
 33
-34
 
 14
 
-RS 173.110
-RS 172.021
+Abrogato dal n. 48 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
 Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
 (RU 2001 1439 1442; FF 1999 8173).
 
@@ -902,10 +947,6 @@ Approvvigionamento economico del Paese – LF
 
 531
 
-2 Chiunque, nonostante diffida e comminatoria delle pene previste nel presente arti-
-
-colo, non ottempera all’obbligo di informare (art. 57 cpv. 1) è punito con l’arresto o
-con la multa.
 3 La stessa pena è inflitta a chiunque non fornisce informazioni nonostante l’obbligo
 
 contrattuale.
@@ -913,12 +954,12 @@ Art. 44
 
 Violazione dell’obbligo di serbare il segreto
 
-1 Alle violazioni dell’obbligo di serbare il segreto giusta l’articolo 58 si applica
+1 Alle violazioni dell’obbligo di serbare il segreto giusta l’articolo 5834 si applica
 
 l’articolo 320 del Codice penale svizzero35.
-2 È riservata l’applicazione di altre disposizioni del Codice penale svizzero36 e del
+2 È riservata l’applicazione di altre disposizioni del Codice penale svizzero e del
 
-Codice penale militare37.
+Codice penale militare36.
 Art. 45
 
 Truffa in materia di prestazioni e di tasse
@@ -926,22 +967,23 @@ Truffa in materia di prestazioni e di tasse
 1 Alla truffa in materia di prestazioni e di tasse, alla falsità in documenti, al conse-
 
 guimento fraudolento di una falsa attestazione e alla soppressione di documenti si
-applicano gli articoli 14–16 della legge federale sul diritto penale amministrativo38.
+applicano gli articoli 14–16 della legge federale del 22 marzo 197437 sul diritto
+penale amministrativo.
 2 La pena è però la detenzione fino a cinque anni o la multa fino a 100 000 franchi.
 
-Art. 45a39
+Art. 45a38
 
 Ricettazione
 
-1 Chiunque acquisisce, riceve in dono o in pegno, occulta o aiuta ad alienare una co-
+1 Chiunque acquisisce, riceve in dono o in pegno, occulta o aiuta ad alienare una
 
-sa che sa o deve presumere ottenuta da un terzo mediante un atto punibile secondo la
-presente legge, è punito con la detenzione sino a cinque anni o con la multa sino a
+cosa che sa o deve presumere ottenuta da un terzo mediante un atto punibile secondo
+la presente legge, è punito con la detenzione sino a cinque anni o con la multa sino a
 100 000 franchi.
 2 Il ricettatore è punito con la pena comminata al reato preliminare, se questa è più
 
 mite.
-Art. 45b40
+Art. 45b39
 
 Favoreggiamento
 
@@ -951,14 +993,15 @@ chiunque contribuisce ad assicurare all’autore o a un compartecipe i profitti 
 da siffatte infrazioni,
 è punito con la pena applicabile all’autore.
 2. Chiunque contribuisce illecitamente a impedire l’esecuzione di un provvedimento
-adottato in virtù della presente legge o di disposizioni d’esecuzione fondate su di es35
+adottato in virtù della presente legge o di disposizioni d’esecuzione fondate su di essa, è punito con la detenzione sino a cinque anni o con la multa sino a 100 000 franchi.
+34
+35
 36
 37
 38
 39
-40
 
-RS 311.0
+Ora: art. 69.
 RS 311.0
 RS 321.0
 RS 313.0
@@ -973,7 +1016,6 @@ Introdotto dal n. I della LF del 7 ott. 1994, in vigore dal 1° mar. 1995
 
 Difesa economica
 
-sa, è punito con la detenzione sino a cinque anni o con la multa sino a 100 000 franchi.
 3. Se fra il colpevole e la persona favoreggiata esistono relazioni strette, il giudice
 può attenuare la pena o prescindere da essa secondo il suo libero apprezzamento.
 Art. 46
@@ -986,8 +1028,8 @@ nalmente affermazioni inveritiere o tendenziose riguardanti provvedimenti vigent
 imminenti nel settore dell’approvvigionamento economico del Paese è punito con
 l’arresto o con la multa.
 2 Se l’autore ha agito nell’intento di procurare a sé o a terzi profitti illeciti è punito
-con la detenzione o con la multa.
 
+con la detenzione o con la multa.
 Art. 47
 
 Contravvenzione a provvedimenti contro le situazioni
@@ -1014,22 +1056,20 @@ emanata in virtù dei medesimi articoli.
 
 violazioni contrattuali di esigua entità sono esenti da pena.
 5 Per le contravvenzioni, l’azione penale e le pene si prescrivono in cinque anni, ma,
+
 in caso di sospensione o interruzione, il più tardi quando questo termine è superato
 della metà.
-
 Art. 48
 
 Delitti contro provvedimenti in caso d’aggravamento della minaccia
 
-1 Chiunque,
+1 Chiunque, intenzionalmente, viola le prescrizioni emanate in virtù degli articoli 23–
 
-intenzionalmente, viola le prescrizioni emanate in virtù degli articoli 23–25 è punito con la detenzione sino a cinque anni o con la multa sino a
-100 000 franchi.41
-
+25 è punito con la detenzione sino a cinque anni o con la multa sino a 100 000 franchi.40
 2 Incorre nella stessa pena chiunque, intenzionalmente e nonostante comminatoria
 delle pene previste nel presente articolo,
 
-41
+40
 
 16
 
@@ -1052,7 +1092,7 @@ se la decisione o il contratto si fondano sugli articoli 23 a 25 o su una dispos
 emanata in virtù dei medesimi articoli.
 3 Se l’autore ha agito per negligenza, è punito con l’arresto o con la multa sino a
 
-50 000 franchi.42
+50 000 franchi.41
 4 Per le contravvenzioni di cui al capoverso 3, l’azione penale e le pene si prescri-
 
 vono in cinque anni, ma, in caso di sospensione o interruzione, il più tardi quando
@@ -1061,11 +1101,12 @@ Art. 49
 
 Applicabilità del Codice penale e del diritto penale amministrativo
 
-1 Le disposizioni generali del Codice penale svizzero43 sono applicabili.
-2 Gli articoli 6 e 7 della legge federale sul diritto penale amministrativo44 sono appli-
+1 Le disposizioni generali del Codice penale svizzero42 sono applicabili.
+2 Gli articoli 6 e 7 della legge federale del 22 marzo 197443
 
-cabili alle infrazioni commesse nell’azienda. Essi si applicano parimente alle imprese
-e amministrazioni di corporazioni e stabilimenti di diritto pubblico.
+sul diritto penale amministrativosono applicabili alle infrazioni commesse nell’azienda. Essi si applicano
+parimente alle imprese e amministrazioni di corporazioni e stabilimenti di diritto
+pubblico.
 Art. 50
 
 Perseguimento penale
@@ -1078,17 +1119,26 @@ cui all’articolo 45.
 ingiungere alle autorità cantonali di aprire il procedimento e provvedere all’istruzione.
 3 Tutte le sentenze, i decreti penali delle autorità amministrative e le dichiarazioni di
 
-non doversi procedere sono comunicate senza indugio e gratuitamente, in copia integrale, all’Ufficio federale.
+non doversi procedere sono comunicate senza indugio e gratuitamente, in copia
+integrale, all’Ufficio federale.
 Art. 51
 
 Applicazione della legge sulle dogane
 
-Le infrazioni alle disposizioni della presente legge concernenti l’obbligo del permesso d’importazione (art. 8) e la limitazione delle importazioni (art. 23 e 28) sono punite giusta la legge federale sulle dogane45.
+Le infrazioni alle disposizioni della presente legge concernenti l’obbligo del permesso d’importazione (art. 8) e la limitazione delle importazioni (art. 23 e 28) sono
+punite giusta la legge federale del 1° ottobre 192544 sulle dogane.
 
+Titolo settimo: Disposizioni d’esecuzione
+Art. 52
+
+Principio
+
+1 Il Consiglio federale è incaricato dell’esecuzione della presente legge e adotta i
+
+provvedimenti necessari. Per l’esecuzione dei provvedimenti in caso di aggravamento della minaccia (art. 23–25), può abilitare il delegato (art. 53) e i settori dell’ap41
 42
 43
 44
-45
 
 Nuovo testo giusta il n. I della LF del 7 ott. 1994, in vigore dal 1° mar. 1995
 (RU 1995 1018 1019; FF 1991 II 797).
@@ -1102,23 +1152,19 @@ RS 631.0
 
 Difesa economica
 
-Titolo settimo: Disposizioni d’esecuzione
-Art. 52
-
-Principio
-
-1 Il Consiglio federale è incaricato dell’esecuzione della presente legge e adotta i
-
-provvedimenti necessari. Per l’esecuzione dei provvedimenti in caso di aggravamento della minaccia (art. 23-25), può abilitare il delegato (art. 53) e i settori
-dell’approvvigionamento economico del Paese a emanare prescrizioni di obbligatorietà generale. 46
+provvigionamento economico del Paese a emanare prescrizioni di obbligatorietà
+generale.45
 2 Esso si avvale della collaborazione dei Cantoni e delle organizzazioni economiche.
-3 Prima dell’emanazione di disposizioni d’esecuzione devono essere consultati i
+3 Prima
+
+dell’emanazione di disposizioni d’esecuzione devono essere consultati i
 Cantoni e le organizzazioni economiche interessate. Sono ammesse eccezioni unicamente se imposte dall’obbligo di serbare il segreto o dall’urgenza dei provvedimenti.
+
 4 Il Consiglio federale fa rapporto all’Assemblea federale circa i provvedimenti presi
 
 in virtù degli articoli 23 a 25 o 28 e 29. L’Assemblea federale può esigere che tali
 provvedimenti siano abrogati, modificati o completati.
-Art. 52a47
+Art. 52a46
 
 Partecipazione a provvedimenti internazionali intesi a garantire
 l’approvvigionamento
@@ -1132,15 +1178,10 @@ Organi della Confederazione
 1 Il Consiglio federale nomina un delegato all’approvvigionamento economico del
 
 Paese proveniente dagli ambienti economici, il quale è subordinato al DFE. Il delegato dirige l’intera organizzazione dell’approvvigionamento economico del Paese. È
-responsabile di tutti i provvedimenti preparatori conformemente alla presente legge.48
-2 L’esecuzione della presente legge incombe al delegato, all’Ufficio federale e ai seguenti settori dell’approvvigionamento economico del Paese:
+responsabile di tutti i provvedimenti preparatori conformemente alla presente legge.47
+2 L’esecuzione della presente legge incombe al delegato, all’Ufficio federale e ai
 
-46
-47
-48
-
-18
-
+seguenti settori dell’approvvigionamento economico del Paese:
 a.
 
 settore dell’alimentazione;
@@ -1149,32 +1190,45 @@ b.
 
 settore dell’industria;
 
-Nuovo testo del per. giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
-Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
-Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
-
-Approvvigionamento economico del Paese – LF
-
 c.
 
 settore dei trasporti;
 
 d.
 
-settore del lavoro.49
-
-531
+settore del lavoro.48
 
 3 I settori constano, oltre che di funzionari federali, di specialisti che esercitano la
 
-propria funzione a titolo accessorio e che fanno parte dell’economia e delle amministrazioni cantonali e comunali.50 Gli uffici possono avere una segreteria permanente.
-4 Il Consiglio federale può, all’occorrenza, istituire altri settori. 51
+propria funzione a titolo accessorio e che fanno parte dell’economia e delle amministrazioni cantonali e comunali.49 Gli uffici possono avere una segreteria permanente.
+
+45
+46
+47
+48
+49
+
+18
+
+Nuovo testo del per. giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
+(RU 2001 1439 1442; FF 1999 8173).
+Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
+(RU 2001 1439 1442; FF 1999 8173).
+Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
+(RU 2001 1439 1442; FF 1999 8173).
+Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
+(RU 2001 1439 1442; FF 1999 8173).
+Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
+(RU 2001 1439 1442; FF 1999 8173).
+
+Approvvigionamento economico del Paese – LF
+
+531
+
+4 Il Consiglio federale può, all’occorrenza, istituire altri settori.50
 5 Il Consiglio federale può assegnare a uffici federali esistenti compiti previsti dalla
 
-presente legge; questi uffici sono equiparati ai settori. 52
+presente legge; questi uffici sono equiparati ai settori.51
 6 Il Consiglio federale disciplina i particolari.
 
 Art. 54
@@ -1188,6 +1242,7 @@ gati e istituiscono gli organi necessari.
 
 un Cantone omette di emanare tempestivamente le necessarie disposizioni
 d’esecuzione, il Consiglio federale vi provvede, a titolo provvisorio, mediante ordinanza.
+
 3 Il Consiglio federale vigila sull’esecuzione della presente legge da parte dei Can-
 
 toni. Ove occorra, esso agisce in vece del Cantone negligente, a spese di quest’ultimo.
@@ -1209,20 +1264,29 @@ Obbligo d’informare
 
 1 Ognuno è tenuto a fornire alle autorità competenti e, nell’ambito dei compiti pub-
 
-blici loro delegati, alle organizzazioni economiche, le informazioni necessarie all’esecuzione della presente legge, a mettere a loro disposizione tutti i documenti necessari, segnatamente i libri, la corrispondenza e le fatture, e a permettere loro l’accesso ai locali.
-49
+blici loro delegati, alle organizzazioni economiche, le informazioni necessarie all’esecuzione della presente legge, a mettere a loro disposizione tutti i documenti
+necessari, segnatamente i libri, la corrispondenza e le fatture, e a permettere loro
+l’accesso ai locali.
+2 L’articolo 79 della legge federale del 15 giugno 193452 sulla procedura penale è
+
+applicabile per analogia.
+3 Nonostante l’obbligo del segreto, l’Amministrazione federale delle dogane mette a
+
+disposizione dell’Ufficio federale e delle organizzazioni economiche chiamate a
+cooperare tutti gli atti e le indicazioni, sempre che siano indispensabili all’esecuzione
+della presente legge.53
 50
 51
 52
+53
 
 Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
 (RU 2001 1439 1442; FF 1999 8173).
 Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
 (RU 2001 1439 1442; FF 1999 8173).
-Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
-Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
+RS 312.0
+Nuovo testo giusta il n. 1 dell’all. 2 alla LF del 21 giu. 1996 sull’imposizione degli oli
+minerali, in vigore dal 1° gen. 1997 (RS 641.61).
 
 19
 
@@ -1230,12 +1294,7 @@ Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 200
 
 Difesa economica
 
-2 L’articolo 79 della legge federale sulla procedura penale53 è applicabile per analogia.
-3 Nonostante l’obbligo del segreto, l’Amministrazione federale delle dogane mette a
-disposizione dell’Ufficio federale e delle organizzazioni economiche chiamate a cooperare tutti gli atti e le indicazioni, sempre che siano indispensabili all’esecuzione
-della presente legge.54
-
-Art. 5855
+Art. 5854
 
 Obbligo del segreto
 
@@ -1247,10 +1306,11 @@ Art. 59
 
 Modificazioni
 
-1. La legge sulle dogane56 è completata come segue:
+1. La legge del 1° ottobre 192555 sulle dogane è completata come segue:
 Art. 42 cpv. 3
-...57
-2. La legge sull’organizzazione dell’amministrazione58 è modificata come segue:
+...
+2. La legge del 19 settembre 197856 sull’organizzazione dell’amministrazione è
+modificata come segue:
 Art. 58 cpv. 1 lett. C
 ...
 Art. 60
@@ -1259,68 +1319,63 @@ Abrogazioni
 
 1 Il Consiglio federale stabilisce l’abrogazione della legge federale del 30 settembre
 
-195559 concernente la preparazione della difesa nazionale economica. Esso può distribuirla nel tempo60.
-
-53
-54
-55
-56
-57
-58
-
-59
-60
-
-20
-
-RS 312.0
-Nuovo testo giusta il n. 1 dell’all. 2 alla LF del 21 giu. 1996 sull’imposizione degli oli
-minerali, in vigore dal 1° gen. 1997 (RS 641.61).
-Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
-RS 631.0
-Testo inserito nella L menzionata.
-[RU 1979 114, 1983 170, 1985 699, 1987 226 n. II 2 808, 1989 2116, 1990 3 art. 1 1530
-n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510, 1993 1770, 1995 978
-4362 art. 1, 1996 1486; RU 1983 931 art. 59 n. 2, 1995 4093 all. n. 2 5050 all. n. 1,
-1996 546 all. n. 1 1498 all. n. 1, 1997 2187 all. n. 2. RU 1997 2022]
-[RU 1956 89. RU 1983 949 art. 1, 1986 811 art. 1 cpv. 2]
-Vedi RS 531.02
-
-Approvvigionamento economico del Paese – LF
-
-531
-
+195557 concernente la preparazione della difesa nazionale economica. Esso può
+distribuirla nel tempo58.
 2 Con l’entrata in vigore della presente legge è abrogato il decreto federale del
+19 giugno 198159 sull’approvvigionamento elettrico.
 
-19 giugno 198161 sull’approvvigionamento elettrico.
 Art. 61
 
 Protezione di averi
 
-Il decreto del Consiglio federale del 12 aprile 195762 concernente misure preventive
+Il decreto del Consiglio federale del 12 aprile 195760 concernente misure preventive
 di protezione delle persone giuridiche, società di persone e ditte individuali come
-anche il decreto del Consiglio federale del 12 aprile 195763 concernente misure preventive di protezione dei titoli di credito e documenti analoghi sono applicabili sino
+anche il decreto del Consiglio federale del 12 aprile 195761 concernente misure preventive di protezione dei titoli di credito e documenti analoghi sono applicabili sino
 all’entrata in vigore di una legislazione speciale sulla protezione degli averi.
+
+54
+55
+56
+
+57
+58
+59
+60
+61
+
+20
+
+Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
+(RU 2001 1439 1442; FF 1999 8173).
+RS 631.0. La modifica qui appresso é stata inserita nella L menzionata.
+[RU 1979 114, 1983 170, 1985 699, 1987 226 n. II 2 808, 1989 2116, 1990 3 art. 1 1530
+n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510, 1993 1770,
+1995 978 4362 art. 1, 1996 1486; RU 1983 931 art. 59 n. 2, 1995 4093 all. n. 2 5050
+all. n. 1, 1996 546 all. n. 1 1498 all. n. 1, 1997 2187 all. n. 2. RU 1997 2022]
+[RU 1956 89. RU 1983 949 art. 1, 1986 811 art. 1 cpv. 2]
+Vedi RS 531.02
+[RU 1981 1801]
+RS 531.54
+RS 531.55
+
+Approvvigionamento economico del Paese – LF
+
 Art. 62
+
+531
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore; esso può distribuirla nel tempo.
+2 Il Consiglio federale ne determina l’entrata in vigore; esso può distribuirla nel
 
-Data dell’entrata in vigore: 1° settembre 198364
-Art. 22 cpv. 2: 1° giugno 198665
+tempo.
+Data dell’entrata in vigore: 1° settembre 198362
+Art. 22 cpv. 2: 1° giugno 198663
 
-61
 62
 63
-64
-65
 
-[RU 1981 1801]
-RS 531.54
-RS 531.55
 Art. 2 dell’O del 6 lug. 1983 (RS 531.02).
 Art. 1 cpv. 1 dell’O del 7 mag. 1986 (RS 531.03).
 
