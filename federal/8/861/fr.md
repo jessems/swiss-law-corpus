@@ -4,8 +4,8 @@ sr: "861"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/31"
 title: "Loi fédérale du 4 octobre 2002 sur les aides financières à l'accueil extra-familial pour enfants (LAAcc)"
 lang: "fr"
-version: "2003-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/31/20030201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-31-20030201-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/31/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-31-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ extra-familial pour enfants
 
 861
 
-du 4 octobre 2002 (Etat le 28 janvier 2003)
+du 4 octobre 2002 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 116, al. 1, de la Constitution1,
@@ -35,7 +35,8 @@ la création de places d’accueil extra-familial pour enfants afin d’aider le
 mieux concilier famille et travail ou formation.
 2 Les aides financières fédérales ne sont allouées que si les cantons, les collectivités
 
-locales de droit public, des employeurs ou d’autres tiers fournissent une participation financière appropriée.
+locales de droit public, des employeurs ou d’autres tiers fournissent une participation
+financière appropriée.
 
 Section 2
 
@@ -136,7 +137,7 @@ d’exploitation, mais ne peuvent excéder 5000 francs par place et an.
 
 Section 3
 
-Procédure et voies de recours
+Procédure4
 
 Art. 6
 
@@ -146,23 +147,24 @@ Demandes d’aides financières et décision
 
 (office).
 2 Les structures d’accueil collectif de jour et d’accueil parascolaire doivent déposer
+
 leur demande avant l’ouverture de la structure ou l’augmentation de l’offre.
-3 L’office statue sur la demande après consultation de l’autorité compétente du canton.
+
+4
 
 2
 
-Accueil extra-familial pour enfants. Aides financières - LF
+Nouvelle teneur selon le ch. 121 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
-Art. 7
+Accueil extra-familial pour enfants. Aides financières - LF
 
 861
 
-Voies de recours
+3 L’office statue sur la demande après consultation de l’autorité compétente du can-
 
-1 Les voies de recours sont régies par les dispositions générales sur la procédure fé-
-
-dérale.
-2 Le recours au Conseil fédéral est exclu.
+ton.
+Art. 75
 
 Section 4
 
@@ -188,10 +190,13 @@ Référendum, durée de validité et entrée en vigueur
 2 Sa durée de validité est de huit ans.
 3 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur: 1er février 20034
+Date de l’entrée en vigueur: 1er février 20036
 
-4
+5
+6
 
+Abrogé par le ch. 121 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 ACF du 9 déc. 2002 (RO 2003 231). La présente loi a effet jusqu’au 31 janv. 2011.
 
 3

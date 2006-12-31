@@ -4,8 +4,8 @@ sr: "861"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/31"
 title: "Bundesgesetz vom 4. Oktober 2002 über Finanzhilfen für familienergänzende Kinderbetreuung (KBFHG)"
 lang: "de"
-version: "2003-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/31/20030201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-31-20030201-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/31/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-31-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Kinderbetreuung
 
 861
 
-vom 4. Oktober 2002 (Stand am 28. Januar 2003)
+vom 4. Oktober 2002 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 116 Absatz 1 der Bundesverfassung1,
@@ -47,8 +47,8 @@ Kindertagesstätten;
 
 b.
 
-Einrichtungen für die schulergänzende Betreuung von Kindern bis zum
-Ende der obligatorischen Schulzeit; und
+Einrichtungen für die schulergänzende Betreuung von Kindern bis zum Ende
+der obligatorischen Schulzeit; und
 
 c.
 
@@ -56,7 +56,8 @@ Strukturen für die Koordination der Betreuung in Tagesfamilien.
 
 2 Die Finanzhilfen werden in erster Linie für neue Institutionen gewährt. Sie können
 
-auch für bestehende Institutionen gewährt werden, die ihr Angebot wesentlich erhöhen.
+auch für bestehende Institutionen gewährt werden, die ihr Angebot wesentlich
+erhöhen.
 
 AS 2003 229
 1
@@ -86,7 +87,8 @@ die von der öffentlichen Hand getragen sind;
 
 b.
 
-deren Finanzierung langfristig, mindestens aber für sechs Jahre, gesichert erscheint; und
+deren Finanzierung langfristig, mindestens aber für sechs Jahre, gesichert
+erscheint; und
 
 c.
 
@@ -111,6 +113,7 @@ Verfügbare Mittel
 
 Form eines mehrjährigen Verpflichtungskredits.
 2 Aufwand und Personal für den Vollzug werden aus den Mitteln nach Absatz 1
+
 finanziert.
 3 Übersteigen die Gesuche die zur Verfügung stehenden Mittel, so erlässt das Eid-
 
@@ -119,12 +122,12 @@ Art. 5
 
 Bemessung und Dauer der Finanzhilfen
 
-1 Die Finanzhilfen decken höchstens einen Drittel der Investitions- und Betriebs-
+1 Die Finanzhilfen decken höchstens einen Drittel der Investitions- und Betriebskos-
 
-kosten und dürfen pro Platz und Jahr 5000 Franken nicht übersteigen.
+ten und dürfen pro Platz und Jahr 5000 Franken nicht übersteigen.
 2 Sie werden höchstens während drei Jahren ausgerichtet.
 
-3. Abschnitt: Verfahren und Rechtsschutz
+3. Abschnitt: Verfahren4
 Art. 6
 
 Beitragsgesuch und Entscheid
@@ -132,25 +135,25 @@ Beitragsgesuch und Entscheid
 1 Beitragsgesuche sind beim Bundesamt für Sozialversicherung (Bundesamt) einzu-
 
 reichen.
-2 Gesuche um Finanzhilfe an Kindertagesstätten und Einrichtungen für die schuler-
 
-gänzende Betreuung sind vor der Betriebsaufnahme der Institution oder vor der Erhöhung des Angebots einzureichen.
-3 Das Bundesamt entscheidet nach Anhörung der zuständigen Behörde des Kantons.
+4
 
 2
 
-Finanzhilfen für familienergänzende Kinderbetreuung. BG
+Fassung gemäss Anhang Ziff. 121 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 
-Art. 7
+Finanzhilfen für familienergänzende Kinderbetreuung. BG
 
 861
 
-Rechtsschutz
+2 Gesuche um Finanzhilfe an Kindertagesstätten und Einrichtungen für die schul-
 
-1 Der Rechtsschutz richtet sich nach den allgemeinen Bestimmungen über die Bun-
+ergänzende Betreuung sind vor der Betriebsaufnahme der Institution oder vor der
+Erhöhung des Angebots einzureichen.
+3 Das Bundesamt entscheidet nach Anhörung der zuständigen Behörde des Kantons.
 
-desrechtspflege.
-2 Die Beschwerde an den Bundesrat ist ausgeschlossen.
+Art. 75
 
 4. Abschnitt: Evaluation
 Art. 8
@@ -170,10 +173,13 @@ Referendum, Geltungsdauer und Inkrafttreten
 2 Es gilt während der Dauer von acht Jahren.
 3 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Febr. 20034
+Datum des Inkrafttretens: 1. Febr. 20036
 
-4
+5
+6
 
+Aufgehoben durch Anhang Ziff. 121 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 BRB vom 9. Dez. 2002 (AS 2003 231). Dieses Gesetz gilt bis zum 31. Jan. 2011.
 
 3
