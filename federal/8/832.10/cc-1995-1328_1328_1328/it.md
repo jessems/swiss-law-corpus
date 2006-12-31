@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328"
 title: "Legge federale del 18 marzo 1994 sull'assicurazione malattie (LAMal)"
 short: "LAMal"
 lang: "it"
-version: "2006-12-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20061221/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20061221-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20070101-it-pdf-a-1.pdf"
 format: "pdf"
 ---
 
