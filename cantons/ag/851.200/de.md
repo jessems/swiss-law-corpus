@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.200"
 title: "Gesetz über die öffentliche Sozialhilfe und die soziale Prävention"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/25/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/26/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8"
 format: "pdf"
 ---
@@ -32,9 +32,25 @@ die Hilfe benötigen, durch geeignete Massnahmen zu fördern, zu erhalten
 oder wiederherzustellen.
 2
 Sozialhilfe und Prävention richten sich nach den Grundsätzen der Menschenwürde, der Eigenverantwortung, der Selbsthilfe und der Solidarität.
+§ 1a 1)
+Im Anwendungsbereich dieses Gesetzes und seiner Vollzugserlasse ist die
+eingetragene Partnerschaft der Ehe gleichgestellt.
 § 2
 1
 Personen, die Leistungen nach diesem Gesetz geltend machen, beziehen Mitwirkungsoder erhalten haben, sind verpflichtet, über ihre Verhältnisse wahrheits- und Meldepflicht
+
+1) Eingefügt
+
+durch Ziffer 11 der Verordnung über den Vollzug des
+Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
+2006 S. 117).
+
+1
+
+851.200
+
+Sozialhilfe- und Präventionsgesetz (SPG)
+
 getreu und umfassend Auskunft zu geben sowie die erforderlichen Unterlagen vorzulegen.
 2
 Kommen sie dieser Verpflichtung nicht nach, sind die zuständigen
@@ -43,14 +59,8 @@ Behörden berechtigt, die für den Vollzug erforderlichen Auskünfte einzuholen.
 Personen, die Leistungen nach diesem Gesetz geltend machen oder
 beziehen, sind verpflichtet, Veränderungen in ihren Verhältnissen umgehend zu melden.
 
-1
-
-851.200
-
 Unrechtmässiger
 Bezug
-
-Sozialhilfe- und Präventionsgesetz (SPG)
 
 § 3
 Unrechtmässig bezogene Leistungen sind samt Zins zurückzuzahlen.
@@ -68,8 +78,6 @@ Anspruch und
 Subsidiarität;
 Individualisierung;
 Mitspracherecht
-
-Zuständigkeit
 
 § 4
 1
@@ -92,14 +100,6 @@ einerseits und der Schweizerischen Eidgenossenschaft andererseits über
 die Freizügigkeit 1) sind von der Sozialhilfe ausgeschlossen.
 1
 
-§ 6
-1
-Zuständig und zur wirksamen Hilfeleistung verpflichtet ist die Gemeinde
-am Unterstützungswohnsitz, bei Personen ohne Unterstützungswohnsitz
-und im Notfall die Gemeinde am Aufenthaltsort der Hilfe suchenden Person.
-2
-Bei Streitigkeiten über die Zuständigkeit zwischen Gemeinden entscheidet die zuständige kantonale Behörde.
-
 1) BBl 1999 S. 7027
 
 2
@@ -108,16 +108,23 @@ Sozialhilfe- und Präventionsgesetz (SPG)
 
 851.200
 
+§ 6
+1
+Zuständig und zur wirksamen Hilfeleistung verpflichtet ist die Gemeinde Zuständigkeit
+am Unterstützungswohnsitz, bei Personen ohne Unterstützungswohnsitz
+und im Notfall die Gemeinde am Aufenthaltsort der Hilfe suchenden Person.
+2
+Bei Streitigkeiten über die Zuständigkeit zwischen Gemeinden entscheidet die zuständige kantonale Behörde.
+3
 Für die Bestimmung des Unterstützungswohnsitzes und des Aufenthaltsortes gelten die Vorschriften des Bundesgesetzes über die Zuständigkeit
 für die Unterstützung Bedürftiger (Zuständigkeitsgesetz, ZUG) vom
 24. Juni 1977 1).
-3
-
 § 7
 1
 Die Gemeinde prüft das Vorliegen von Ansprüchen aus Unterhalts- und Unterhalts- und
 Verwandtenunterstützungspflicht gemäss Art. 131 Abs. 3, Art. 289 Abs. 2 Verwandtenunterstützungsund Art. 329 Abs. 3 des Schweizerischen Zivilgesetzbuches (ZGB) vom pflicht
-10. Dezember 1907 2) und trifft mit pflichtigen Personen nach Möglichkeit
+2)
+10. Dezember 1907 und trifft mit pflichtigen Personen nach Möglichkeit
 eine Vereinbarung über Art und Umfang der Leistung.
 2
 Sie ergreift die erforderlichen prozessualen Massnahmen.
@@ -137,15 +144,6 @@ III. Materielle Hilfe
 1
 Materielle Hilfe wird auf Gesuch hin in der Regel durch Geldleistungen Gegenstand
 oder durch Erteilung von Kostengutsprachen gewährt.
-2
-Liegen besondere Umstände vor, kann materielle Hilfe auch auf andere
-Weise erbracht werden.
-§ 10
-1
-Der Regierungsrat regelt Art und Höhe der materiellen Hilfe, wobei eine Bemessung
-Koordination mit andern Kantonen angestrebt wird.
-2
-Einzelne Leistungen können pauschaliert werden.
 
 1) SR 851.1
 2) SR 210
@@ -154,17 +152,26 @@ Einzelne Leistungen können pauschaliert werden.
 
 851.200
 
+Sozialhilfe- und Präventionsgesetz (SPG)
+
+Liegen besondere Umstände vor, kann materielle Hilfe auch auf andere
+Weise erbracht werden.
+2
+
+Bemessung
+
 Eigene Mittel
 
 Vorschussleistungen
 
-Auflagen und
-Weisungen
-
 4
 
-Sozialhilfe- und Präventionsgesetz (SPG)
-
+§ 10
+1
+Der Regierungsrat regelt Art und Höhe der materiellen Hilfe, wobei eine
+Koordination mit andern Kantonen angestrebt wird.
+2
+Einzelne Leistungen können pauschaliert werden.
 § 11
 1
 Eigene Mittel sind namentlich Einkünfte und Zuwendungen aller Art
@@ -201,18 +208,20 @@ Im Übrigen kann die Gewährung materieller Hilfe davon abhängig
 gemacht werden, dass der Anspruch für den Zeitraum der Unterstützung
 und im Umfang der Unterstützungsleistungen an die Gemeinde abgetreten
 wird.
+
+Sozialhilfe- und Präventionsgesetz (SPG)
+
+851.200
+
 § 13
-Die Gewährung materieller Hilfe kann mit Auflagen und Weisungen
+1
+Die Gewährung materieller Hilfe kann mit Auflagen und Weisungen Auflagen und
+Weisungen
 verbunden werden.
 2
 Werden Auflagen und Weisungen, die unter Androhung der Folgen bei
 Missachtung erlassen wurden, nicht befolgt, können die Leistungen
 gekürzt werden.
-1
-
-Sozialhilfe- und Präventionsgesetz (SPG)
-
-851.200
 
 IV. Sonderbestimmungen
 § 14
@@ -246,13 +255,6 @@ d) die Therapieeinrichtung der Bedarfsplanung des Regierungsrates entspricht.
 3
 Vom Standortkanton anerkannte ausserkantonale Therapieeinrichtungen
 sind den anerkannten kantonalen Therapieeinrichtungen gleichgestellt.
-4
-Sofern die für aargauische Therapieeinrichtungen geltenden Voraussetzungen sinngemäss erfüllt sind, können im Einzelfall auch als anerkannt
-gelten:
-a) Therapieeinrichtungen in Kantonen, die kein Anerkennungsverfahren
-kennen;
-b) Therapieeinrichtungen im europäischen Ausland;
-c) Familien oder familienähnliche Gemeinschaften.
 
 1) Heute: Departement Gesundheit und Soziales
 
@@ -262,6 +264,15 @@ c) Familien oder familienähnliche Gemeinschaften.
 
 Sozialhilfe- und Präventionsgesetz (SPG)
 
+Sofern die für aargauische Therapieeinrichtungen geltenden Voraussetzungen sinngemäss erfüllt sind, können im Einzelfall auch als anerkannt
+gelten:
+a) Therapieeinrichtungen in Kantonen, die kein Anerkennungsverfahren
+kennen;
+b) Therapieeinrichtungen im europäischen Ausland;
+c) Familien oder familienähnliche Gemeinschaften.
+
+4
+
 Sozialhilfe an
 Asylsuchende,
 Schutzbedürftige,
@@ -270,23 +281,19 @@ Aufgenommene
 und Flüchtlinge;
 Grundsatz
 
-§ 16
-1
-Für Asylsuchende, Schutzbedürftige ohne Aufenthaltsbewilligung und
-vorläufig Aufgenommene gelten die §§ 17–19.
-2
-Die Gewährung von Sozialhilfe an Schutzbedürftige mit Aufenthaltsbewilligung sowie an Flüchtlinge richtet sich nach den ordentlichen
-Bestimmungen dieses Gesetzes.
-
 Bemessung
 
 Zuweisung,
 Unterstützung
 und Betreuung
 
-Verteilschlüssel
-und
-Ersatzabgabe 3)
+§ 16
+Für Asylsuchende, Schutzbedürftige ohne Aufenthaltsbewilligung und
+vorläufig Aufgenommene gelten die §§ 17–19.
+2
+Die Gewährung von Sozialhilfe an Schutzbedürftige mit Aufenthaltsbewilligung sowie an Flüchtlinge richtet sich nach den ordentlichen
+Bestimmungen dieses Gesetzes.
+1
 
 § 17
 1
@@ -312,13 +319,6 @@ Betreuung Dritten übertragen. 1)
 4
 Der Regierungsrat legt auf der Grundlage der Abgeltungen des Bundes
 die Entschädigungen an die Gemeinden fest. 2)
-§ 19
-1
-Der Regierungsrat bestimmt nach Anhörung der Gemeinden den Verteilschlüssel.
-2
-Gemeinden, die ihre Aufnahmepflicht nicht oder nur teilweise erfüllen,
-entrichten dem Kanton eine Ersatzabgabe. Diese beträgt maximal Fr. 10.–
-pro Tag und pro nicht aufgenommene Person. 1)
 
 1) Fassung gemäss Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005 (AGS
 
@@ -326,9 +326,6 @@ pro Tag und pro nicht aufgenommene Person. 1)
 2) Eingefügt durch Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005 (AGS
 
 2004 S. 189).
-3) Fassung gemäss Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005 (AGS
-
-2004 S. 190).
 
 6
 
@@ -336,16 +333,26 @@ Sozialhilfe- und Präventionsgesetz (SPG)
 
 851.200
 
+§ 19
+1
+Der Regierungsrat bestimmt nach Anhörung der Gemeinden den Verteil- Verteilschlüssel
+und
+schlüssel.
+Ersatzabgabe 1)
+2
+Gemeinden, die ihre Aufnahmepflicht nicht oder nur teilweise erfüllen,
+entrichten dem Kanton eine Ersatzabgabe. Diese beträgt maximal Fr. 10.–
+pro Tag und pro nicht aufgenommene Person. 2)
 3
 Die Aufnahmepflicht der einzelnen Gemeinde erstreckt sich auf die dem
-Kanton zugewiesenen Personen, verteilt auf die Gemeinden gemäss Einwohnerzahl. 2)
+Kanton zugewiesenen Personen, verteilt auf die Gemeinden gemäss Einwohnerzahl. 3)
 4
 Mehrere Gemeinden können mittels Vertrag die gemeinsame Erfüllung
 der Aufnahmepflicht vereinbaren. Für die Ersatzabgabe haften sie dem
-Kanton solidarisch. 3)
+Kanton solidarisch. 4)
 5
 Der Regierungsrat legt die Ersatzabgabe im Detail fest und regelt die
-Modalitäten für die Abrechnung. 4)
+Modalitäten für die Abrechnung. 5)
 
 B. Rückerstattung
 § 20
@@ -362,22 +369,8 @@ sind, zur Rückerstattung verpflichtet.
 Rückerstattungsforderungen sind unverzinslich.
 5
 Besondere Bestimmungen des Bundesrechts bleiben vorbehalten.
-§ 21
-1
-Die Gemeinde, die den Beschluss über die materielle Hilfe gefasst hat, Zuständigkeit
-und Verfahren
-klärt periodisch die Voraussetzungen der Rückerstattung ab.
-2
-Sie trifft mit der rückerstattungspflichtigen Person eine Vereinbarung
-über die Rückerstattung und deren Modalitäten.
-3
-Kommt keine Vereinbarung zu Stande, entscheidet die Gemeinde über
-die Rückerstattung.
-4
-Vorbehalten bleibt die Zuständigkeit der kantonalen Behörde in den
-Fällen gemäss § 51 Abs. 1 lit. b–d.
 
-1) Eingefügt durch Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005 (AGS
+1) Fassung gemäss Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005 (AGS
 
 2004 S. 190).
 2) Eingefügt durch Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005 (AGS
@@ -389,16 +382,35 @@ Fällen gemäss § 51 Abs. 1 lit. b–d.
 4) Eingefügt durch Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005 (AGS
 
 2004 S. 190).
+5) Eingefügt durch Gesetz vom 22. Juni 2004, in Kraft seit 1. Januar 2005 (AGS
+
+2004 S. 190).
 
 7
 
 851.200
+
+Zuständigkeit
+und Verfahren
 
 Erlöschen der
 Rückerstattungsforderung
 
 Sozialhilfe- und Präventionsgesetz (SPG)
 
+§ 21
+1
+Die Gemeinde, die den Beschluss über die materielle Hilfe gefasst hat,
+klärt periodisch die Voraussetzungen der Rückerstattung ab.
+2
+Sie trifft mit der rückerstattungspflichtigen Person eine Vereinbarung
+über die Rückerstattung und deren Modalitäten.
+3
+Kommt keine Vereinbarung zu Stande, entscheidet die Gemeinde über
+die Rückerstattung.
+4
+Vorbehalten bleibt die Zuständigkeit der kantonalen Behörde in den
+Fällen gemäss § 51 Abs. 1 lit. b–d.
 § 22
 Der Anspruch auf Rückerstattung gegenüber unterstützten Personen sowie
 Erbinnen und Erben erlischt, sofern nicht innert 15 Jahren seit Ende des
@@ -423,8 +435,6 @@ Nichtanrechnung
 von Einkommen;
 Beiträge
 
-Projekte
-
 8
 
 § 24
@@ -434,17 +444,21 @@ a) Verzicht auf die volle Anrechnung des Einkommens aus Erwerbstätigkeit als ei
 Lebensunterhalt teilweise selber aufkommen;
 b) Ausrichtung von zusätzlichen finanziellen Beiträgen an unterstützte
 Personen, die dazu beitragen, dass sie weniger Sozialhilfe beziehen;
-c) Ausrichtung von Beiträgen an erwerbslose unterstützte Personen, die
-eigene vorschulpflichtige Kinder oder pflegebedürftige nahe Angehörige betreuen.
-2
-Beiträge gemäss Absatz 1 lit. b und c sind nicht rückerstattungspflichtig.
-§ 25
-Der Regierungsrat kann Projekte fördern, welche die wirtschaftliche Verselbstständigung unterstützter oder sonst in wirtschaftliche Not geratener
-Personen zum Ziel haben.
 
 Sozialhilfe- und Präventionsgesetz (SPG)
 
 851.200
+
+c)
+
+Ausrichtung von Beiträgen an erwerbslose unterstützte Personen, die
+eigene vorschulpflichtige Kinder oder pflegebedürftige nahe Angehörige betreuen.
+2
+Beiträge gemäss Absatz 1 lit. b und c sind nicht rückerstattungspflichtig.
+§ 25
+Der Regierungsrat kann Projekte fördern, welche die wirtschaftliche Ver- Projekte
+selbstständigung unterstützter oder sonst in wirtschaftliche Not geratener
+Personen zum Ziel haben.
 
 C. Elternschaftsbeihilfe
 § 26
@@ -474,27 +488,28 @@ Die Elternschaftsbeihilfe entspricht der Differenz zwischen dem Grenz- Höhe und
 Elternschaftsbetrag und den Jahreseinkünften gemäss § 27 Abs. 1 lit. d. Sie wird im der
 beihilfe
 Voraus in monatlichen Raten ausgerichtet.
-2
-Sie wird ab Gesuchstellung mit dreimonatiger Rückwirkung, frühestens
-ab Geburt, bis zur Vollendung der ersten 6 Lebensmonate des Kindes
-gewährt. In Härtefällen kann Elternschaftsbeihilfe bis zur Vollendung des
-24. Lebensmonats ausgerichtet werden.
-§ 29
-1
-Zuständig für die Elternschaftsbeihilfe ist die Gemeinde am zivilrechtli- Zuständigkeit
-Informationschen Wohnsitz der anspruchsberechtigten Eltern beziehungsweise des und
-pflichten
-anspruchsberechtigten Elternteils.
-
 9
 
 851.200
 
 Sozialhilfe- und Präventionsgesetz (SPG)
 
+Sie wird ab Gesuchstellung mit dreimonatiger Rückwirkung, frühestens
+ab Geburt, bis zur Vollendung der ersten 6 Lebensmonate des Kindes
+gewährt. In Härtefällen kann Elternschaftsbeihilfe bis zur Vollendung des
+24. Lebensmonats ausgerichtet werden.
+
+2
+
+§ 29
+Zuständigkeit
+Zuständig für die Elternschaftsbeihilfe ist die Gemeinde am zivilrechtliund Informationschen Wohnsitz der anspruchsberechtigten Eltern beziehungsweise des
+pflichten
+anspruchsberechtigten Elternteils.
+2
 Die Gemeinde informiert die Bevölkerung in geeigneter Weise über den
 Anspruch auf Elternschaftsbeihilfe.
-2
+1
 
 Rückerstattung
 
@@ -524,29 +539,28 @@ E. Bevorschussung von Unterhaltsbeiträgen für Kinder
 
 Grundsatz
 
-Anspruchsvoraussetzungen
-
 10
 
 § 32
 Die Bevorschussung von Unterhaltsbeiträgen dient dem Kindeswohl und
 soll die nachteiligen Folgen bei Säumnis des zu Unterhaltsbeiträgen verpflichteten Elternteils mindern.
-§ 33
-Unmündige und Personen in Ausbildung bis zum vollendeten
-20. Altersjahr haben unter Vorbehalt von § 34 Anspruch auf Bevorschussung der Unterhaltsbeiträge, wenn
-a) der unterhaltsbeitragspflichtige Elternteil seiner Unterhaltspflicht
-nicht oder nicht rechtzeitig nachkommt,
-b) ein vollstreckbarer Rechtstitel vorliegt,
-c) das Kind zivilrechtlichen Wohnsitz im Kanton hat und
-d) sowohl die voraussichtlichen Jahreseinkünfte als auch das steuerbare
-Vermögen gemäss letzter rechtskräftiger Steuerveranlagung des nicht
-unterhaltsbeitragspflichtigen Elternteils und des Kindes unter den
-vom Regierungsrat festzulegenden Grenzbeträgen liegen.
 
 Sozialhilfe- und Präventionsgesetz (SPG)
 
 851.200
 
+§ 33
+Unmündige und Personen in Ausbildung bis zum vollendeten Anspruchs20. Altersjahr haben unter Vorbehalt von § 34 Anspruch auf Bevor- voraussetzungen
+schussung der Unterhaltsbeiträge, wenn
+a) der unterhaltsbeitragspflichtige Elternteil seiner Unterhaltspflicht
+nicht oder nicht rechtzeitig nachkommt,
+b) ein vollstreckbarer Rechtstitel vorliegt,
+c) das Kind zivilrechtlichen Wohnsitz im Kanton hat und
+d) 1) sowohl die voraussichtlichen Jahreseinkünfte als auch das
+Reinvermögen gemäss steuerrechtlichen Vorgaben des nicht unterhaltsbeitragspflichtigen Elternteils und des Kindes unter den vom
+Regierungsrat festzulegenden Grenzbeträgen liegen. Einkünfte und
+Vermögen des Stiefelternteils oder derjenigen Person, mit welcher
+der Elternteil in stabiler eheähnlicher Beziehung lebt, sind anzurechnen.
 § 34
 Kein Anspruch auf Bevorschussung der Unterhaltsbeiträge besteht, wenn Ausnahmen
 a) der Unterhalt des Kindes anderweitig gesichert ist, namentlich wenn
@@ -566,17 +580,27 @@ zusammen den vom Regierungsrat gemäss § 33 lit. d festgesetzten Einkommensgren
 Die Gemeinde am zivilrechtlichen Wohnsitz des Kindes entscheidet auf Zuständigkeit
 und Verfahren
 Gesuch über die Bevorschussung.
-2
+
+1) Fassung gemäss Gesetz vom 9. Mai 2006, in Kraft seit 1. Januar 2007 (AGS
+
+2006 S. 148).
+
+11
+
+851.200
+
+Sozialhilfe- und Präventionsgesetz (SPG)
+
 Bevorschusst werden die nach der Gesuchstellung fällig werdenden
 Unterhaltsbeiträge. Im Zeitpunkt der Gesuchstellung ausstehende Beiträge
 werden auf drei Monate zurück bevorschusst.
 3
 Die Durchführung der Bevorschussung kann privaten Organisationen
 übertragen werden.
+2
+
 § 37
-1
-Die Gemeinde fordert die ausgerichtete Bevorschussung beim unter- Rückforderung
-haltsbeitragspflichtigen Elternteil zurück.
+Die Gemeinde fordert die ausgerichtete Bevorschussung beim unterhaltsbeitragspflichtigen Elternteil zurück.
 2
 Bevorschusste Unterhaltsbeiträge, die vom pflichtigen Elternteil nicht
 erhältlich sind, dürfen – unter Vorbehalt von Absatz 3 – weder vom Kind,
@@ -587,16 +611,16 @@ Das Kind ist zur Rückerstattung verpflichtet, wenn es den pflichtigen
 Elternteil beerbt. Die Rückerstattungspflicht besteht höchstens im Umfang
 der empfangenen Erbschaft und soweit dadurch eine Bereicherung vorliegt. § 22 gilt sinngemäss.
 
-11
+Rückforderung
 
-851.200
+1
 
-Sozialhilfe- und Präventionsgesetz (SPG)
+Vernachlässigung
+von Unterhaltspflichten
 
 § 38
-Vernachlässigung Das Antragsrecht bei Vernachlässigung von Unterhaltspflichten gemäss
-von UnterhaltsArt. 217 Abs. 2 des Schweizerischen Strafgesetzbuches vom
-pflichten
+Das Antragsrecht bei Vernachlässigung von Unterhaltspflichten gemäss
+Art. 217 Abs. 2 des Schweizerischen Strafgesetzbuches vom
 21. Dezember 1937 1) steht den Sozial- und Vormundschaftsbehörden der
 Gemeinden zu.
 
@@ -608,8 +632,6 @@ Kinderbetreuung
 Notunterkünfte
 für Obdachlose
 
-Beschäftigungsprogramme
-
 § 39
 Die Gemeinde kann, soweit möglich in Zusammenarbeit mit Privaten und
 anderen Gemeinden, für eine bedarfsgerechte Bereitstellung von Einrichtungen der familienergänzenden Kinderbetreuung, wie zum Beispiel
@@ -619,25 +641,6 @@ Aspekte.
 § 40
 Die Gemeinde erstellt und betreibt bei Bedarf selbst oder gemeinsam mit
 andern Gemeinden Notunterkünfte für Obdachlose. Sie kann diese Aufgaben Dritten übertragen und regelt die Kostenbeteiligung der Benützenden.
-§ 41
-1
-Die Gemeinden können Arbeitslosen, die ihre Ansprüche auf Taggelder
-der Arbeitslosenversicherung ausgeschöpft oder keine Taggeldansprüche
-besessen haben, die Teilnahme an Beschäftigungsprogrammen ermöglichen.
-2
-Die Kosten der Teilnahme an einem Beschäftigungsprogramm sind nicht
-rückerstattungspflichtig.
-
-Vierter Teil
-
-Behörden
-Kanton
-
-§ 42
-1
-Der Kanton führt den Kantonalen Sozialdienst, dem insbesondere folgende Aufgaben obliegen:
-a) Beratung von Gemeinden, Behörden und Institutionen;
-
 1) SR 311.0
 
 12
@@ -646,9 +649,23 @@ Sozialhilfe- und Präventionsgesetz (SPG)
 
 851.200
 
-b)
+§ 41
+1
+Die Gemeinden können Arbeitslosen, die ihre Ansprüche auf Taggelder Beschäftigungsder Arbeitslosenversicherung ausgeschöpft oder keine Taggeldansprüche programme
+besessen haben, die Teilnahme an Beschäftigungsprogrammen ermöglichen.
+2
+Die Kosten der Teilnahme an einem Beschäftigungsprogramm sind nicht
+rückerstattungspflichtig.
 
-Amtsverkehr mit Gemeinden, anderen Kantonen, dem Bund und dem
+Vierter Teil
+
+Behörden
+§ 42
+1
+Der Kanton führt den Kantonalen Sozialdienst, dem insbesondere fol- Kanton
+gende Aufgaben obliegen:
+a) Beratung von Gemeinden, Behörden und Institutionen;
+b) Amtsverkehr mit Gemeinden, anderen Kantonen, dem Bund und dem
 Ausland;
 c) Planung, Förderung und Koordination privater und öffentlicher
 sozialer Tätigkeiten im Kanton;
@@ -675,29 +692,34 @@ des Gemeindegesetzes über die Zusammenarbeit der Gemeinden.
 2
 Die Sozialbehörde trifft die nach diesem Gesetz erforderlichen Verfügungen und Entscheide, soweit die Zuständigkeit nicht ausdrücklich einer
 anderen Behörde zugewiesen ist.
-3
-Sie fördert und koordiniert die private soziale Tätigkeit in der Gemeinde
-und die Zusammenarbeit von öffentlichen und privaten Sozialinstitutionen.
-§ 45
-1
-Personen, die sich mit dem Vollzug dieses Gesetzes befassen, unterste- Schweigepflicht
-hen dem Amtsgeheimnis.
-2
-Das Amtsgeheimnis bleibt auch nach Beendigung der Tätigkeit
-bestehen.
-§ 46
-1
-Behörden und Dritte im Sinne der §§ 42 Abs. 2 und 43 Abs. 4, die mit Amtshilfe und
-dem Vollzug dieses Gesetzes betraut sind, werden zur gegenseitigen Datenschutz
-Amtshilfe verpflichtet, soweit die Auskünfte nicht gemäss § 2 Abs. 1
-erhältlich gemacht werden können.
-
 13
 
 851.200
 
 Sozialhilfe- und Präventionsgesetz (SPG)
 
+Sie fördert und koordiniert die private soziale Tätigkeit in der Gemeinde
+und die Zusammenarbeit von öffentlichen und privaten Sozialinstitutionen.
+3
+
+Schweigepflicht
+
+Amtshilfe und
+Datenschutz
+
+§ 45
+1
+Personen, die sich mit dem Vollzug dieses Gesetzes befassen, unterstehen dem Amtsgeheimnis.
+2
+Das Amtsgeheimnis bleibt auch nach Beendigung der Tätigkeit
+bestehen.
+§ 46
+1
+Behörden und Dritte im Sinne der §§ 42 Abs. 2 und 43 Abs. 4, die mit
+dem Vollzug dieses Gesetzes betraut sind, werden zur gegenseitigen
+Amtshilfe verpflichtet, soweit die Auskünfte nicht gemäss § 2 Abs. 1
+erhältlich gemacht werden können.
+2
 Andere Behörden sind verpflichtet, die zur Aufgabenerfüllung notwendigen Auskünfte an Behörden und Dritte im Sinne der §§ 42 Abs. 2 und
 43 Abs. 4, die mit dem Vollzug dieses Gesetzes betraut sind, zu erteilen.
 3
@@ -712,7 +734,6 @@ Im Streitfall entscheidet die zuständige kantonale Instanz.
 5
 Die Weitergabe personenbezogener Daten durch die Gemeinde an den
 Kanton zu Statistikzwecken erfolgt in anonymisierter Form.
-2
 
 Fünfter Teil
 
@@ -720,8 +741,6 @@ Kostentragung und Kostenteilung
 Kanton und
 Gemeinde;
 Grundsätze
-
-Begriffe
 
 14
 
@@ -734,6 +753,11 @@ b) der Massnahmen zur wirtschaftlichen Verselbstständigung gemäss
 c) der Elternschaftsbeihilfe,
 d) der Bevorschussung von Unterhaltsbeiträgen und
 e) der Beschäftigungsprogramme.
+
+Sozialhilfe- und Präventionsgesetz (SPG)
+
+851.200
+
 2
 Die Kosten der materiellen Hilfe gemäss § 51 Abs. 1 lit. b–d werden der
 Gemeinde vom Kanton voll vergütet.
@@ -745,19 +769,15 @@ b) den pro Einwohnerin und Einwohner der Gemeinde entstandenen
 Nettoaufwändungen im Vergleich zum Kantonsmittel.
 4
 Massgebend ist die Bevölkerungszahl am 31. Dezember des Beitragsjahres gemäss den Erhebungen des Statistischen Amtes.
+
 § 48
-Als Fall im Sinne von § 47 Abs. 3 lit. a gilt die Ausrichtung von Leistungen gemäss § 47 Abs. 1 an eine Person oder Personengemeinschaft
-(Unterstützungseinheit) innerhalb eines Kalenderjahres.
 1
-
-Sozialhilfe- und Präventionsgesetz (SPG)
-
-851.200
-
+Als Fall im Sinne von § 47 Abs. 3 lit. a gilt die Ausrichtung von Leis- Begriffe
+tungen gemäss § 47 Abs. 1 an eine Person oder Personengemeinschaft
+(Unterstützungseinheit) innerhalb eines Kalenderjahres.
 2
 Als Nettoaufwändungen im Sinne von § 47 Abs. 3 lit. b gelten die innerhalb eines Kalenderjahres ausgerichteten Leistungen gemäss § 47 Abs. 1
 abzüglich der im gleichen Zeitraum eingegangenen Zahlungen, insbesondere Rückerstattungen, Rückzahlungen oder Kostenersatz.
-
 § 49
 1
 Der kantonale Beitrag gemäss § 47 Abs. 3 lit. a beträgt zwischen 5 % Beitragshöhe
@@ -773,22 +793,7 @@ nalen Behörde geltend.
 Sie ist verpflichtet, die zur Prüfung des Gesuches erforderlichen Auskünfte zu erteilen und Akteneinsicht zu gewähren.
 3
 Die zuständige kantonale Behörde entscheidet über die Höhe des Beitrages.
-4
-Die Gemeinden erhalten Akontozahlungen in der Höhe von 80 % des
-Vorjahresbeitrages. Die Auszahlung erfolgt vierteljährlich.
 1
-
-§ 51
-1
-Kanton
-Der Kanton trägt nach Abzug allfälliger Einnahmen die Kosten für
-a) die Infrastruktur und den Betrieb des Kantonalen Sozialdienstes,
-b) die materielle Hilfe im Rahmen des ZUG sowie internationaler
-Abkommen,
-c) die materielle Hilfe an Personen ohne Unterstützungswohnsitz,
-d) die im Rahmen von § 17 Abs. 2 ausgerichtete materielle Hilfe an Personen gemäss § 16 Abs. 1, soweit sie nicht vom Bund getragen wird,
-e) Projekte gemäss § 25,
-f) seine Aufsicht über stationäre Einrichtungen mit sozialer Zweckbestimmung.
 
 1) Fassung gemäss § 1 Ziff. 1 des Gesetzes II zur Aufgabenteilung zwischen
 
@@ -804,17 +809,32 @@ Kanton und Gemeinden (GAT II) vom 20. Mai 2003, in Kraft seit 1. Januar
 
 Sozialhilfe- und Präventionsgesetz (SPG)
 
-Er beteiligt sich auf der Grundlage von Leistungsvereinbarungen an privaten Institutionen der Tagesbetreuung von Kindern gemäss § 39 im
-Umfang von maximal 20 % der anrechenbaren Betriebskosten, sofern sich
-die Gemeinde angemessen beteiligt.
-3
-... 1)
-2
+Die Gemeinden erhalten Akontozahlungen in der Höhe von 80 % des
+Vorjahresbeitrages. Die Auszahlung erfolgt vierteljährlich.
+4
+
+Kanton
 
 Gemeinde
 
 Kostenersatz
 
+§ 51
+1
+Der Kanton trägt nach Abzug allfälliger Einnahmen die Kosten für
+a) die Infrastruktur und den Betrieb des Kantonalen Sozialdienstes,
+b) die materielle Hilfe im Rahmen des ZUG sowie internationaler
+Abkommen,
+c) die materielle Hilfe an Personen ohne Unterstützungswohnsitz,
+d) die im Rahmen von § 17 Abs. 2 ausgerichtete materielle Hilfe an Personen gemäss § 16 Abs. 1, soweit sie nicht vom Bund getragen wird,
+e) Projekte gemäss § 25,
+f) seine Aufsicht über stationäre Einrichtungen mit sozialer Zweckbestimmung.
+2
+Er beteiligt sich auf der Grundlage von Leistungsvereinbarungen an privaten Institutionen der Tagesbetreuung von Kindern gemäss § 39 im
+Umfang von maximal 20 % der anrechenbaren Betriebskosten, sofern sich
+die Gemeinde angemessen beteiligt.
+3
+... 1)
 § 52
 Die Gemeinde trägt die Kosten für
 a) die Infrastruktur und den Betrieb des kommunalen oder regionalen
@@ -833,28 +853,6 @@ sowie über die Höhe des Kostenersatzes entscheidet im Streitfall die
 zuständige kantonale Behörde.
 1
 
-Sechster Teil
-
-Weitere Bestimmungen
-Beiträge an
-Institutionen der
-Sozialhilfe und
-der sozialen
-Prävention
-
-Schulgelder
-
-§ 54
-1
-Kanton und Gemeinden können durch die Gewährung von Beiträgen
-oder durch den Abschluss von Leistungsverträgen private Institutionen,
-die im Rahmen dieses Gesetzes tätig sind, fördern und unterstützen.
-2
-Vorbehalten bleiben besondere Subventionsbestimmungen.
-§ 55
-Für die Ausbildung von Personen, die im Rahmen dieses Gesetzes tätig
-sind, kann der Kanton Schulgelder ganz oder teilweise übernehmen.
-
 1) Aufgehoben durch § 3 Ziff. 15 des Gesetzes I zur Aufgabenteilung zwischen
 
 Kanton und Gemeinden (GAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003
@@ -866,15 +864,24 @@ Sozialhilfe- und Präventionsgesetz (SPG)
 
 851.200
 
-§ 56
+Sechster Teil
+
+Weitere Bestimmungen
+§ 54
 1
-Der Regierungsrat wird ermächtigt, mit anderen Kantonen Verträge über Interkantonale
-die Unterbringung von betreuungsbedürftigen Erwachsenen in geeigneten Heimvereinbarung;
-Heimen und Einrichtungen sowie deren Finanzierung abzuschliessen.
-Kostenverteilung
+Kanton und Gemeinden können durch die Gewährung von Beiträgen Beiträge an
+der
+oder durch den Abschluss von Leistungsverträgen private Institutionen, Institutionen
+Sozialhilfe und
+die im Rahmen dieses Gesetzes tätig sind, fördern und unterstützen.
+der sozialen
+Prävention
 2
-Der Grosse Rat regelt durch Dekret die Kostenverteilung zwischen
-Kanton, Gemeinden und Privaten sowie das Verfahren.
+Vorbehalten bleiben besondere Subventionsbestimmungen.
+§ 55
+Für die Ausbildung von Personen, die im Rahmen dieses Gesetzes tätig Schulgelder
+sind, kann der Kanton Schulgelder ganz oder teilweise übernehmen.
+§ 56 1)
 § 57
 1
 Der Betrieb von stationären Einrichtungen mit sozialer Zweckbestim- Stationäre
@@ -899,19 +906,11 @@ nicht mehr gegeben sind.
 6
 Die zuständige kantonale Behörde führt die Aufsicht. Ihr sind auf Verlangen Zutritt zu den Räumlichkeiten zu gewähren sowie unter Beachtung
 des Datenschutzes die erforderlichen Auskünfte zu erteilen und Unterlagen zur Verfügung zu stellen.
+1) Aufgehoben
 
-Siebter Teil
-
-Rechtsschutz
-§ 58
-1
-Verfügungen und Entscheide der Sozialbehörden können mit Rechtsmittel
-Beschwerde beim Bezirksamt angefochten werden.
-2
-Die Entscheide des Bezirksamtes können an das Verwaltungsgericht
-weitergezogen werden.
-3
-Die Beschwerdefrist beträgt 20 Tage.
+durch § 38 Abs. 3 des Gesetzes über die Einrichtungen für
+Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2.
+Mai 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 133).
 
 17
 
@@ -919,9 +918,23 @@ Die Beschwerdefrist beträgt 20 Tage.
 
 Sozialhilfe- und Präventionsgesetz (SPG)
 
+Siebter Teil
+
+Rechtsschutz
+Rechtsmittel
+
+§ 58
+1
+Verfügungen und Entscheide der Sozialbehörden können mit
+Beschwerde beim Bezirksamt angefochten werden.
+2
+Die Entscheide des Bezirksamtes können an das Verwaltungsgericht
+weitergezogen werden.
+3
+Die Beschwerdefrist beträgt 20 Tage.
+4
 Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli
 1968 1).
-4
 
 Achter Teil
 
@@ -932,9 +945,9 @@ Leistungen
 
 § 59
 1
-Mit Haft oder Busse wird bestraft, wer durch unwahre oder unvollständige Angaben, durch Verschweigen von veränderten Verhältnissen
-oder in anderer Weise für sich oder andere Leistungen nach diesem
-Gesetz unrechtmässig erwirkt. Gehilfenschaft und Versuch sind strafbar.
+Mit Busse wird bestraft, wer durch unwahre oder unvollständige Angaben, durch Verschweigen von veränderten Verhältnissen oder in anderer
+Weise für sich oder andere Leistungen nach diesem Gesetz unrechtmässig
+erwirkt. Gehilfenschaft und Versuch sind strafbar. 2)
 2
 Im Übrigen gelten die Vorschriften des Schweizerischen Strafgesetzbuches (StGB) betreffend Übertretungen.
 3
@@ -948,9 +961,23 @@ Neunter Teil
 § 60
 1
 Der Kanton bleibt weiterhin Kostenträger für die nach dem Gesetz über
-die Armenfürsorge vom 12. März 1936 2) dauernd durch ihn unterstützten
+die Armenfürsorge vom 12. März 1936 3) dauernd durch ihn unterstützten
 Personen mit Aargauer Bürgerrecht.
-2
+
+1) SAR 271.100
+2) Fassung gemäss Ziffer I./18. der Übergangsverordnung über die Umsetzung der
+
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
+November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 332).
+3) AGS Bd. 2 S. 560; Bd. 7 S. 221; Bd. 10 S. 200, 310 (aufgehoben: AGS Bd. 11
+S. 26)
+
+18
+
+Sozialhilfe- und Präventionsgesetz (SPG)
+
+851.200
+
 Auf die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Gesuche und Verfahren und deren Kostenverteilung ist das bisherige Recht
 anwendbar, soweit es um Ansprüche oder Leistungen für die Zeit vor dem
 Inkrafttreten geht.
@@ -963,20 +990,7 @@ Leistungen, deren Kosten der Kanton getragen hat, bis zum Ablauf von
 5 Jahren seit Inkrafttreten dieses Gesetzes beim Kanton, wobei der
 Rechtsschutz sich nach dem bisherigen Recht richtet. Diese Zuständigkeit
 verbleibt darüber hinaus beim Kanton, wenn
-1) SAR 271.100
-2) AGS Bd. 2 S. 560; Bd. 7 S. 221; Bd. 10 S. 200, 310 (aufgehoben: AGS Bd. 11
-
-S. 26)
-
-18
-
-Sozialhilfe- und Präventionsgesetz (SPG)
-
-851.200
-
-a)
-
-die rückerstattungspflichtige Person nicht mehr im Kanton Aargau
+a) die rückerstattungspflichtige Person nicht mehr im Kanton Aargau
 Wohnsitz hat oder
 b) der Kanton eine schriftliche Rückerstattungsverpflichtung, eine
 pfandrechtliche Sicherstellung oder eine Forderungsabtretung besitzt.
@@ -993,6 +1007,8 @@ Stationären Einrichtungen mit sozialer Zweckbestimmung, die bereits
 vor Inkrafttreten dieses Gesetzes in Betrieb waren, kann bei Vorliegen
 wichtiger Gründe die Bewilligung unter erleichterten Bedingungen erteilt
 werden.
+2
+
 § 61
 1
 Aufhebung
@@ -1007,33 +1023,32 @@ vorschulpflichtige
 Kinder
 (Säuglingsfürsorgegesetz) vom 12. November 1946 3);
 c) das Gesetz über die Trinkerfürsorge vom 28. Dezember 1915 4).
-2
-Das Gesundheitsgesetz (GesG) vom 10. November 1987 5) wird wie folgt
-geändert:
-Text im betreffenden Erlass eingefügt.
-Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968 6) wird wie folgt geändert:
-3
-
-Text im betreffenden Erlass eingefügt.
-Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB)
-vom 27. März 1911 1) wird wie folgt geändert:
-4
-
 1) Heute: Departement Gesundheit und Soziales
 2) AGS Bd. 11 S. 13; 1995 S. 146 (SAR 851.100)
 3) AGS Bd. 3 S. 479; Bd. 5 S. 303 (SAR 855.100)
 4) AGS Bd. 2 S. 128; Bd. 10 S. 310 (SAR 853.100)
-5) AGS Bd. 12 S. 533; 1995 S. 146; 1996 S. 44; 1999 S. 372, 393 (SAR 301.100)
-6) AGS Bd. 7 S. 199; Bd. 9 S. 543; Bd. 10 S. 498; Bd. 11 S. 190, 216, 574; Bd. 12
-
-S. 396; Bd. 14 S. 366, 509; 1996 S. 171, 348; 1997 S. 356; 1999 S. 120; 2000 S.
-242 (SAR 271.100)
 
 19
 
 851.200
 
 Sozialhilfe- und Präventionsgesetz (SPG)
+
+Das Gesundheitsgesetz (GesG) vom 10. November 1987 1) wird wie folgt
+geändert:
+
+2
+
+Text im betreffenden Erlass eingefügt.
+Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968 2) wird wie folgt geändert:
+
+3
+
+Text im betreffenden Erlass eingefügt.
+Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB)
+vom 27. März 1911 3) wird wie folgt geändert:
+
+4
 
 Text im betreffenden Erlass eingefügt.
 
@@ -1056,12 +1071,22 @@ Dieses Gesetz ist nach Annahme durch das Volk in der Gesetzessammlung zu publizi
 Inkrafttretens.
 
 Angenommen in der Volksabstimmung vom 10. Juni 2001.
-Inkrafttreten: 1. Januar 2003 2)
+Inkrafttreten: 1. Januar 2003 4)
 
-1) AGS Bd. 1 S. 603; Bd. 7 S. 219; Bd. 8 S. 196; Bd. 9 S. 511; Bd. 10 S. 201, 305,
+1) AGS Bd. 12 S. 533; 1995 S. 146; 1996 S. 44; 1999 S. 372, 393 (SAR 301.100)
+2) AGS Bd. 7 S. 199; Bd. 9 S. 543; Bd. 10 S. 498; Bd. 11 S. 190, 216, 574; Bd. 12
 
+S. 396; Bd. 14 S. 366, 509; 1996 S. 171, 348; 1997 S. 356; 1999 S. 120; 2000 S.
+242 (SAR 271.100)
+3) AGS Bd. 1 S. 603; Bd. 7 S. 219; Bd. 8 S. 196; Bd. 9 S. 511; Bd. 10 S. 201, 305,
 496, 497, 596; Bd. 11 S. 27, 79, 479; Bd. 12 S. 390, 499; 1995 S. 138; 1999 S.
 116, 367 (SAR 210.100)
-2) RRB vom 6. März 2002 (AGS 2002 S. 275)
+4) RRB vom 6. März 2002 (AGS 2002 S. 275)
 
 20
+
+Sozialhilfe- und Präventionsgesetz (SPG)
+
+851.200
+
+21
