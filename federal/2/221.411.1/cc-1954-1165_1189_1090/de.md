@@ -4,8 +4,8 @@ sr: "221.411.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/1165_1189_1090"
 title: "Verordnung vom 3. Dezember 1954 über die Gebühren für das Handelsregister"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/1165_1189_1090/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1954-1165_1189_1090-20050101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/1165_1189_1090/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1954-1165_1189_1090-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 221.411.1
 
-vom 3. Dezember 1954 (Stand am 14. Dezember 2004)
+vom 3. Dezember 1954 (Stand am 27. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 in Ausführung der Artikel 929 und 936 des Obligationenrechts (OR)2,
@@ -70,6 +70,45 @@ Stiftungen
 
 300
 
+7bis.4
+
+Investmentgesellschaften mit variablem Kapital
+
+600
+
+7ter.5
+
+Kommanditgesellschaften für kollektive Kapitalanlagen
+
+600
+
+7quater.6 Investmentgesellschaften mit festem Kapital
+
+600
+
+AS 1954 1165
+1
+Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1223).
+2
+SR 220
+3
+Fassung gemäss Ziff. I der V vom 11. Dez. 1972 (AS 1972 2771).
+4
+Eingefügt durch Anhang 3 Ziff. II 2 der Kollektivanlagenverordnung KKV vom
+22. Nov. 2006, in Kraft seit 1. Jan. 2007 (SR 951.311).
+5
+Eingefügt durch Anhang 3 Ziff. II 2 der Kollektivanlagenverordnung KKV vom
+22. Nov. 2006, in Kraft seit 1. Jan. 2007 (SR 951.311).
+6
+Eingefügt durch Anhang 3 Ziff. II 2 der Kollektivanlagenverordnung KKV vom
+22. Nov. 2006, in Kraft seit 1. Jan. 2007 (SR 951.311).
+
+1
+
+221.411.1
+
+Ergänzungs- und Ausführungserlasse zum OR
+
 8.
 
 Institute auf Rechnung öffentlicher Gemeinwesen
@@ -82,47 +121,28 @@ Vertreter von Gemeinderschaften
 
 80
 
-10. der Nichtkaufmann, der einen Prokuristen bestellt
+10.
 
-801
+der Nichtkaufmann, der einen Prokuristen bestellt
 
-2 Beträgt bei den unter den Ziffern 3, 4, 5 und 8 aufgeführten juristi-
+80
 
-schen Personen das Grund-, Stamm- oder Dotationskapital mehr als
-200 000 Franken, so erhöht sich die Grundgebühr um 0,2 Promille der
-diesen Betrag übersteigenden Summe, jedoch höchstens bis auf
-10 000 Franken.4
-
-AS 1954 1165
-1
-Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1223).
-2
-SR 220
-3
-Fassung gemäss Ziff. I der V vom 11. Dez. 1972 (AS 1972 2771).
-4
-Fassung gemäss Ziff. I der V vom 10. Nov. 1982, in Kraft seit 1. Jan. 1983
-(AS 1982 1998).
-
-1
-
-221.411.1
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-3 Bei
-
-konzessionierten Versicherungsgenossenschaften ohne Genossenschaftskapital wird dieser Zuschlag auf dem Reinvermögen
-berechnet, unter Ausschluss der versicherungstechnischen Reserven.
-
+2 Beträgt bei den unter den Ziffern 3, 4, 5, 7quater und 8 aufgeführten
+juristischen Personen das Grund-, Stamm- oder Dotationskapital mehr
+als 200 000 Franken, so erhöht sich die Grundgebühr um 0,2 Promille
+der diesen Betrag übersteigenden Summe, jedoch höchstens auf 10 000
+Franken.7
+3 Beträgt bei der unter der Ziffer 7bis aufgeführten Investmentgesellschaft mit variablem Kapital die Mindesteinlage mehr als 250 000
+Franken, so erhöht sich die Grundgebühr um 0,2 Promille der diesen
+Betrag übersteigenden Summe, jedoch höchstens auf 10 000 Franken.8
 4 Für jede einzutragende Zeichnungsberechtigung wird zusätzlich eine
 
 Gebühr von 30 Franken und für die Eintragung einer Funktion eine
-Gebühr von 20 Franken erhoben.5
+Gebühr von 20 Franken erhoben.9
 5 Für
 
 die Verlegung des Sitzes einer Firma vom Ausland in die
-Schweiz wird die gleiche Gebühr wie für eine Neueintragung erhoben.6
+Schweiz wird die gleiche Gebühr wie für eine Neueintragung erhoben.10
 
 Art. 2
 2. Zweigniederlassungen
@@ -130,15 +150,37 @@ Art. 2
 1 Für
 
 die Eintragung einer Zweigniederlassung beträgt die Gebühr
-50 Prozent des nach Artikel 1 für den Hauptsitz vorgesehenen Betrages, höchstens aber 2500 Franken.7
+50 Prozent des nach Artikel 1 für den Hauptsitz vorgesehenen Betrages, höchstens aber 2500 Franken.11
 
 2 Befindet sich der Hauptsitz im Ausland, so ist für die Eintragung der
 
 ersten Zweigniederlassung in der Schweiz die gleiche Gebühr zu
 beziehen wie für einen Hauptsitz. Für weitere schweizerische Zweigniederlassungen gilt Absatz 1 hievor.
 
+7
+8
+9
+10
+11
+
+2
+
+Fassung gemäss Anhang 3 Ziff. II 2 der Kollektivanlagenverordnung KKV vom
+22. Nov. 2006, in Kraft seit 1. Jan. 2007 (SR 951.311)
+Fassung gemäss Anhang 3 Ziff. II 2 der Kollektivanlagenverordnung KKV vom
+22. Nov. 2006, in Kraft seit 1. Jan. 2007 (SR 951.311).
+Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1223).
+Eingefügt durch Ziff. I der V vom 21. Dez. 1973, in Kraft seit 1. Febr. 1974
+(AS 1974 191).
+Fassung gemäss Ziff. I der V vom 10. Nov. 1982, in Kraft seit 1. Jan. 1983
+(AS 1982 1998).
+
+Gebühren für das Handelsregister
+
+221.411.1
+
 B. Änderungen und Löschungen
-Art. 38
+Art. 312
 B. Änderungen
 und Löschungen
 1. Am Hauptsitz
@@ -156,32 +198,11 @@ b. Statutenänderungen
 
 1 Für die Eintragung von Statutenänderungen sind auf den nächsten
 
-gerundeten Franken zu beziehen:9
+gerundeten Franken zu beziehen:13
 a.
-
-5
-6
-7
-8
-9
-
-2
 
 50 Prozent der Grundgebühr, wenn das Kapital erhöht oder
 herabgesetzt wird;
-
-Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1223).
-Eingefügt durch Ziff. I der V vom 21. Dez. 1973, in Kraft seit 1. Febr. 1974
-(AS 1974 191).
-Fassung gemäss Ziff. I der V vom 10. Nov. 1982, in Kraft seit 1. Jan. 1983
-(AS 1982 1998).
-Fassung gemäss Ziff. I der V vom 21. Dez. 1973, in Kraft seit 1. Febr. 1974
-(AS 1974 191).
-Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1223).
-
-Gebühren für das Handelsregister
-
-221.411.1
 
 b.
 
@@ -190,16 +211,21 @@ nicht Buchstabe c anwendbar ist;
 
 c.
 
-20 Prozent der Grundgebühr für die dem Umfang nach geringfügigen Änderungen.10
+20 Prozent der Grundgebühr für die dem Umfang nach geringfügigen Änderungen.14
 
 2 Wird
 
 das Kapital erhöht oder herabgesetzt, so ist der Zuschlag
 gemäss Artikel 1 Absatz 2 auf der Grundlage des neuen Kapitals zu
 berechnen.
-Art. 4a11
+Art. 4a15
 
 c. Fusion
+
+12
+13
+14
+15
 
 Für die Eintragung einer Fusion bezieht das Handelsregisteramt am
 Sitz des übernehmenden Rechtsträgers:
@@ -215,12 +241,22 @@ Artikel 1;
 
 120 Franken für die Löschung bei der übertragenden Gesellschaft.
 
-Art. 4b12
-Spaltung
+Fassung gemäss Ziff. I der V vom 21. Dez. 1973, in Kraft seit 1. Febr. 1974
+(AS 1974 191).
+Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1223).
+Fassung gemäss Ziff. I der V vom 21. Dez. 1973, in Kraft seit 1. Febr. 1974
+(AS 1974 191).
+Eingefügt durch Anhang Ziff. 1 der V vom 21. April 2004, in Kraft seit 1. Juli 2004
+(AS 2004 2669).
 
-10
-11
-12
+3
+
+221.411.1
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+Art. 4b16
+Spaltung
 
 Für die Eintragung einer Spaltung bezieht das Handelsregisteramt am
 Sitz der übertragenden Gesellschaft:
@@ -238,20 +274,7 @@ Artikel 4 Absatz 1 Buchstabe a für den Fall, dass im Zusammenhang mit der Spalt
 
 120 Franken für die Löschung im Falle einer Aufspaltung.
 
-Fassung gemäss Ziff. I der V vom 21. Dez. 1973, in Kraft seit 1. Febr. 1974
-(AS 1974 191).
-Eingefügt durch Anhang Ziff. 1 der V vom 21. April 2004, in Kraft seit 1. Juli 2004
-(AS 2004 2669).
-Eingefügt durch Anhang Ziff. 1 der V vom 21. April 2004, in Kraft seit 1. Juli 2004
-(AS 2004 2669).
-
-3
-
-221.411.1
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-Art. 4c13
+Art. 4c17
 Umwandlung
 und Vermögensübertragung
 
@@ -272,25 +295,40 @@ in eine Kommanditgesellschaft und umgekehrt.
 
 registeramt am Sitz des übertragenden Rechtsträgers eine Gebühr von
 400 Franken.
-Art. 4d14
+Art. 4d18
 Zusätzliche
 Gebühr
+
+16
+17
+18
+
+4
 
 Sind spezielle Abklärungen im Zusammenhang mit der Eintragung
 erforderlich, so kann das Handelsregisteramt die Gebühren nach den
 Artikeln 4a–4c unter Berücksichtigung von Artikel 929 Absatz 2 des
 OR erhöhen. Die zusätzliche Gebühr bemisst sich nach Artikel 9
 Absatz 1 Ziffer 4.
-Art. 515
 
+Eingefügt durch Anhang Ziff. 1 der V vom 21. April 2004, in Kraft seit 1. Juli 2004
+(AS 2004 2669).
+Eingefügt durch Anhang Ziff. 1 der V vom 21. April 2004, in Kraft seit 1. Juli 2004
+(AS 2004 2669).
+Eingefügt durch Anhang Ziff. 1 der V vom 21. April 2004, in Kraft seit 1. Juli 2004
+(AS 2004 2669).
+
+Gebühren für das Handelsregister
+
+221.411.1
+
+Art. 519
 d. Übrige
 Änderungen
 
-13
-14
-15
-
-4
+19
+20
+21
 
 Für folgende Leistungen werden bezogen:
 a.
@@ -310,34 +348,30 @@ Revisorinnen und Revisoren 40 Franken,
 Geschäftsbezeichnung 100 Franken, für deren Löschung
 40 Franken,
 6. die Eintragung eines Nachlassvertrages mit Vermögensabtretung 100 Franken,
-
-Eingefügt durch Anhang Ziff. 1 der V vom 21. April 2004, in Kraft seit 1. Juli 2004
-(AS 2004 2669).
-Eingefügt durch Anhang Ziff. 1 der V vom 21. April 2004, in Kraft seit 1. Juli 2004
-(AS 2004 2669).
-Fassung gemäss Anhang Ziff. 1 der V vom 21. April 2004, in Kraft seit 1. Juli 2004
-(AS 2004 2669).
-
-Gebühren für das Handelsregister
-
-221.411.1
-
-7.
-
-die Eintragung der Übernahme eines Vermögens oder
+7. die Eintragung der Übernahme eines Vermögens oder
 eines Geschäfts nach Artikel 181 OR 50 Franken, sofern
-nicht die Vorschriften des Fusionsgesetzes vom 3. Oktober 200316 über die Vermögensübertragung zur Anwendung gelangen,
+nicht die Vorschriften des Fusionsgesetzes vom 3. Oktober 200320 über die Vermögensübertragung zur Anwendung gelangen,
 8. die Wiedereintragung eines gelöschten Rechtsträgers
 100 Franken,
 9. die Eintragung einer Gesellschaft, die sich gemäss
 Artikel 161 des Bundesgesetzes vom 18. Dezember
-198717 über das Internationale Privatrecht (IPRG)
+198721 über das Internationale Privatrecht (IPRG)
 schweizerischem Recht unterstellt, 600 Franken zuzüglich
 die Gebühr für eine Neueintragung gemäss Artikel 1,
 10. die Löschung einer Gesellschaft, die sich gemäss Artikel 163 IPRG ausländischem Recht unterstellt, 300 Franken;
 
-16
-17
+Fassung gemäss Anhang Ziff. 1 der V vom 21. April 2004, in Kraft seit 1. Juli 2004
+(AS 2004 2669).
+SR 221.301
+SR 291
+
+5
+
+221.411.1
+
+6
+
+Ergänzungs- und Ausführungserlasse zum OR
 
 b.
 
@@ -364,19 +398,7 @@ haftenden Gesellschafter und umgekehrt 80 Franken,
 7. die Auflösung und Löschung einer Kollektiv- oder Kommanditgesellschaft und die Fortsetzung des Geschäftes
 durch einen bisherigen Gesellschafter als Einzelunternehmen gemäss Artikel 579 OR 200 Franken,
 8. die Auflösung zwecks Liquidation 100 Franken,
-
-SR 221.301
-SR 291
-
-5
-
-221.411.1
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-9.
-
-den Widerruf der Auflösung durch Beschluss der Gesellschaft 100 Franken;
+9. den Widerruf der Auflösung durch Beschluss der Gesellschaft 100 Franken;
 
 d.
 
@@ -393,9 +415,15 @@ sowie die Änderung oder die Löschung der Eintragung
 6. die Auflösung zwecks Liquidation 100 Franken,
 7. den Widerruf der von Amtes wegen verfügten Auflösung
 100 Franken,
-8. den Widerruf der Auflösung durch Beschluss der Gesellschaft 300 Franken;
 
+Gebühren für das Handelsregister
+
+8.
 e.
+
+221.411.1
+
+den Widerruf der Auflösung durch Beschluss der Gesellschaft 300 Franken;
 
 bei Vereinen und Stiftungen für:
 1. die Verlegung des Sitzes innerhalb desselben Registerbezirkes 40 Franken, ausserhalb des Registerbezirkes
@@ -410,41 +438,47 @@ vorsehen,
 5. den Widerruf der Auflösung des Vereins durch Beschluss
 der Vereinsversammlung 200 Franken.
 
-Art. 618
+Art. 622
 2. Zweigniederlassungen
-
-18
-
-6
 
 Bei Zweigniederlassungen wird die Gebühr in allen Fällen nach den
 Artikeln 3 und 5 berechnet.
+Art. 723
 
-Fassung gemäss Ziff. I der V vom 21. Dez. 1973, in Kraft seit 1. Febr. 1974
-(AS 1974 191).
-
-Gebühren für das Handelsregister
-
-221.411.1
-
-Art. 719
 3. Anleihensobligationen
 
 Für die Vormerkung der Einreichung von Urkunden betreffend Anleihensobligationen sind 25 Franken zu entrichten.
-Art. 820
+Art. 824
 
 4. Löschung
+
+22
+23
+24
 
 Für die vollständige Löschung der in den Artikeln 1 und 2 erwähnten
 Eintragungen beträgt die Gebühr 40 Franken bei Einzelfirmen,
 120 Franken in den übrigen Fällen.
 
+Fassung gemäss Ziff. I der V vom 21. Dez. 1973, in Kraft seit 1. Febr. 1974
+(AS 1974 191).
+Fassung gemäss Ziff. I der V vom 10. Nov. 1982, in Kraft seit 1. Jan. 1983
+(AS 1982 1998).
+Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1223).
+
+7
+
+221.411.1
+
+Ergänzungs- und Ausführungserlasse zum OR
+
 II. Besondere Obliegenheiten der kantonalen
 Handelsregisterämter
-Art. 921
+Art. 925
 Kantonale Ämter
 Sondergebühren
-a. Im allgemeinen
+a. Im
+allgemeinen
 
 Die kantonalen Handelsregisterämter beziehen in nachstehenden Fällen folgende Gebühren:
 1.
@@ -463,19 +497,12 @@ für die Abweisung einer Anmeldung, wenn sie schriftlich und
 unter Angabe der Gründe und des Rechtsmittels erfolgt, 50–
 500 Franken;
 
-4.22 für juristische Auskünfte, Stellungnahmen und Gutachten
+4.26 für juristische Auskünfte, Stellungnahmen und Gutachten
 sowie für die Vorprüfung von Eintragungsbelegen eine Gebühr
 von 100–250 Franken je aufgewendete Stunde;
-
-19
-20
-21
-22
-23
-
 5.
 
-für die Beglaubigung oder die Erstellung von Anmeldungsbelegen im Sinne von Artikel 28 Absatz 3 der Handelsregisterverordnung vom 7. Juni 193723 (HRegV) 10–120 Franken;
+für die Beglaubigung oder die Erstellung von Anmeldungsbelegen im Sinne von Artikel 28 Absatz 3 der Handelsregisterverordnung vom 7. Juni 193727 (HRegV) 10–120 Franken;
 
 6.
 
@@ -488,20 +515,6 @@ für mündliche oder telefonische Auskunft 6 Franken für jede
 Firma; bei zeitraubenden Nachschlagungen kann die Gebühr
 bis auf 30 Franken erhöht werden;
 
-Fassung gemäss Ziff. I der V vom 10. Nov. 1982, in Kraft seit 1. Jan. 1983
-(AS 1982 1998).
-Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1223).
-Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1223).
-Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2233).
-SR 221.411
-
-7
-
-221.411.1
-
-Ergänzungs- und Ausführungserlasse zum OR
-
 8.
 
 für die schriftliche Aufforderung, eine fällige Anmeldung vorzunehmen, oder für die zweite schriftliche Mahnung, eine fällige Gebühr zu bezahlen, 50 Franken;
@@ -511,11 +524,31 @@ für die schriftliche Aufforderung, eine fällige Anmeldung vorzunehmen, oder f�
 für die Einholung der vorzeitigen Genehmigung der Eintragung beim Eidgenössischen Amt für das Handelsregister 100–
 200 Franken;
 
-10.24 für besondere Abklärungen im Zusammenhang mit der Zulässigkeit von Firmen und Namen 100–500 Franken.
-2 Die Gebühr nach Absatz 1 Ziffer 4 erhöht sich um 50 Prozent, sofern
+10.28 für besondere Abklärungen im Zusammenhang mit der Zulässigkeit von Firmen und Namen 100–500 Franken.
 
-das Amt die Anfrage dringlich erledigt.25
-Art. 1026
+25
+26
+27
+28
+
+8
+
+Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1223).
+Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2233).
+SR 221.411
+Eingefügt durch Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2233).
+
+Gebühren für das Handelsregister
+
+221.411.1
+
+2 Für Dienstleistungen von aussergewöhnlichem Umfang, besonderer
+
+Schwierigkeit oder Dringlichkeit kann das kantonale Handelsregisteramt Zuschläge bis zu 50 Prozent der Gebühr nach Absatz 1 Ziffer 4
+erheben.29
+Art. 1030
 b. Nachführung
 von Mitgliederverzeichnissen
 
@@ -526,10 +559,10 @@ haftenden oder zu Nachschüssen verpflichteten Mitglieder von Genossenschaften o
 2 Für die Mitteilung an die Verwaltung, dass ein oder mehrere Mit-
 
 glieder auf eigenes Begehren oder auf Verlangen eines Erben gestrichen worden sind, ist eine Gebühr von 20 Franken zu entrichten.
-Art. 1127
+Art. 1131
 c. ...
 
-Art. 1228
+Art. 1232
 d. Aufforderung
 zur Wiederherstellung des
 gesetzlichen
@@ -537,47 +570,46 @@ Zustandes
 
 1 Für alle Aufforderungen gemäss den Artikeln 57, 60, 86, 88a und 91
 
-Absatz 2 HRegV29 sind 50–200 Franken zu erheben.
+Absatz 2 HRegV33 sind 50–200 Franken zu erheben.
 2 In den Fällen der Artikel 57 und 60 HRegV wird die Gebühr nur
 
 geschuldet, wenn die entsprechende Eintragung erfolgt.
-
-24
-25
-26
-27
-28
-29
-
-8
-
-Eingefügt durch Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2233).
-Eingefügt durch Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2233).
-Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1223).
-Aufgehoben durch Ziff. I der V vom 9. Juni 1992 (AS 1992 1223).
-Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1223).
-SR 221.411
-
-Gebühren für das Handelsregister
-
-221.411.1
 
 III. Verfügungen kantonaler Aufsichtsbehörden
 Art. 13
 Kantonale Aufsichtsbehörden
 a. Ersatzpflichtige
 
+29
+30
+31
+32
+33
+34
+
 Die Kosten des Verfahrens sind aufzuerlegen:
 1.
 
-nach Artikel 31 HRegV30 der betreffenden Firma;
+nach Artikel 31 HRegV34 der betreffenden Firma;
 
 2.
 
 nach Artikel 3 Absatz 3 HRegV dem Beschwerdeführer, so
 weit er unterliegt;
+
+Eingefügt durch Ziff. I der V vom 29. Sept. 1997 (AS 1997 2233). Fassung gemäss Ziff. I
+der V vom 5. Juli 2006, in Kraft seit 1. Jan. 2007 (AS 2006 3387).
+Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1223).
+Aufgehoben durch Ziff. I der V vom 9. Juni 1992 (AS 1992 1223).
+Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1223).
+SR 221.411
+SR 221.411
+
+9
+
+221.411.1
+
+Ergänzungs- und Ausführungserlasse zum OR
 
 3.
 
@@ -589,13 +621,13 @@ veranlasst worden ist;
 
 4.
 
-nach Artikel 85 Absatz 331 HRegV der unterliegenden Partei;
+nach Artikel 85 Absatz 335 HRegV der unterliegenden Partei;
 
 5.
 
 nach Artikel 91 Absatz 2 HRegV den säumigen Geschäftsführern.
 
-Art. 1432
+Art. 1436
 b. Art der Kosten
 
 Die kantonalen Aufsichtsbehörden beziehen:
@@ -603,68 +635,68 @@ a.
 
 die Auslagen;
 
-b.33
-
-eine Spruchgebühr bis 1500 Franken, je nach Bedeutung der
+b.37 eine Spruchgebühr bis 1500 Franken, je nach Bedeutung der
 Verfügung und Arbeitsaufwand;
-
 c.
 
 eine Schreibgebühr nach kantonalem Recht für jede Ausfertigung eines Entscheides sowie für Abschriften.
 
 IV. Obliegenheiten des Eidgenössischen Amtes
 für das Handelsregister
-Art. 1534
+Art. 1538
 1 Das Eidgenössische Amt für das Handelsregister bezieht folgende
 
 Gebühren:
 1.
 
-30
-31
-32
-33
-34
-
 für Auskunft über den Inhalt des Zentralregisters 30–50 Franken für jede Firma, die Gegenstand der Nachforschung ist;
 
-SR 221.411
+2.39 für Stellungnahmen über die Zulässigkeit von Firmen und
+Namen 100–500 Franken;
+3.
+
+35
+36
+37
+38
+39
+
+10
+
+für die Bestätigung, dass eine noch nicht veröffentlichte Eintragung genehmigt worden ist, 50 Franken, Kosten inbegriffen;
+
 Dieser Art. ist heute aufgehoben.
 Fassung gemäss Ziff. I der V vom 11. Dez. 1972 (AS 1972 2771).
 Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1223).
 Fassung gemäss Ziff. I der V vom 9. Juni 1992 (AS 1992 1223).
+Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
+(AS 1998 2233).
 
-9
-
-221.411.1
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-2.35 für Stellungnahmen über die Zulässigkeit von Firmen und
-Namen 100–500 Franken;
-3.
-
-für die Bestätigung, dass eine noch nicht veröffentlichte Eintragung genehmigt worden ist, 50 Franken, Kosten inbegriffen;
+Gebühren für das Handelsregister
 
 4.
+
+221.411.1
 
 für nicht unter Ziffer 1 fallende Auskunft, ob eine Sache im
 Handelsregister eingetragen ist oder nicht, 10–20 Franken;
 
-5.36 für juristische Auskünfte, Stellungnahmen und Gutachten
+5.40 für juristische Auskünfte, Stellungnahmen und Gutachten
 sowie für die Vorprüfung von Eintragungsbelegen eine Gebühr
 von 100–250 Franken je aufgewendete Stunde;
-6.37 für das erstmalige Zurverfügungstellen des gesamten Datenbestandes des Zentralregisters 10 000 Franken;
-7.38 für den Weiterbezug des gesamten Datenbestandes des Zentralregisters 2 000 Franken pro Jahr.
-2 Die Gebühr nach Absatz 1 Ziffer 5 erhöht sich um 50 Prozent, sofern
+6.41 für das erstmalige Zurverfügungstellen des gesamten Datenbestandes des Zentralregisters 10 000 Franken;
+7.42 für den Weiterbezug des gesamten Datenbestandes des Zentralregisters 2 000 Franken pro Jahr.
+2 Für Dienstleistungen von aussergewöhnlichem Umfang, besonderer
 
-das Amt die Anfrage dringlich erledigt.39
+Schwierigkeit oder Dringlichkeit kann das Eidgenössische Amt für das
+Handelsregister Zuschläge bis zu 50 Prozent der Gebühr nach Absatz 1
+Ziffer 5 erheben.43
 3 Die Gebühren nach Absatz 1 Ziffern 6 und 7 können ermässigt oder
 
-erlassen werden, sofern dafür wichtige Gründe vorliegen.40
+erlassen werden, sofern dafür wichtige Gründe vorliegen.44
 
 V. Befreiung von der Gebührenpflicht
-Art. 1641
+Art. 1645
 Befreiung von
 der Gebührenpflicht
 a. Widerruf der
@@ -676,48 +708,45 @@ der Veröffentlichung widerrufen, so ermässigt sich die Gebühr um ein
 Viertel.
 2 Erfolgt der Widerruf vor der Eintragung, aber nach der Prüfung der
 
-Eintragungsbelege, so findet Artikel 9 Ziffer 4 sinngemäss Anwendung.42
+Eintragungsbelege, so findet Artikel 9 Ziffer 4 sinngemäss Anwendung.46
 
-35
-36
-37
-38
-39
 40
 41
 42
+43
+44
+45
+46
 
-10
-
-Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
-(AS 1998 2233).
 Fassung gemäss Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
 (AS 1998 2233).
 Eingefügt durch Anhang Ziff. II 2 der Publikationsverordnung vom 17. Nov. 2004,
 in Kraft seit 1. Jan. 2005 (SR 170.512.1).
 Eingefügt durch Anhang Ziff. II 2 der Publikationsverordnung vom 17. Nov. 2004,
 in Kraft seit 1. Jan. 2005 (SR 170.512.1).
-Eingefügt durch Ziff. I der V vom 29. Sept. 1997, in Kraft seit 1. Jan. 1998
-(AS 1998 2233).
+Eingefügt durch Ziff. I der V vom 29. Sept. 1997 (AS 1997 2233). Fassung gemäss Ziff. I
+der V vom 5. Juli 2006, in Kraft seit 1. Jan. 2007 (AS 2006 3387).
 Eingefügt durch Anhang Ziff. II 2 der Publikationsverordnung vom 17. Nov. 2004,
 in Kraft seit 1. Jan. 2005 (SR 170.512.1).
 Fassung gemäss Ziff. I der V vom 11. Dez. 1972 (AS 1972 2771).
 Eingefügt durch Ziff. I der V vom 21. Dez. 1973, in Kraft seit 1. Febr. 1974
 (AS 1974 191).
 
-Gebühren für das Handelsregister
+11
 
 221.411.1
 
-Art. 1743
+Ergänzungs- und Ausführungserlasse zum OR
+
+Art. 1747
 b. Eintragungen
 von Amtes
 wegen
 
 Eintragungen von Amtes wegen erfolgen gebührenfrei mit Ausnahme
-derjenigen, die nach den Artikeln 57, 58, 60, 86, 88bis 44 und 104
-HRegV45 vorgenommen werden.
-Art. 1846
+derjenigen, die nach den Artikeln 57, 58, 60, 86, 88bis 48 und 104
+HRegV49 vorgenommen werden.
+Art. 1850
 
 c. Auskünfte an
 Behörden
@@ -725,7 +754,7 @@ Behörden
 Behörden und weitere Stellen mit amtlichem Charakter sind von der
 Bezahlung der in den Artikeln 9 Ziffer 7 und 15 Ziffer 4 erwähnten
 Gebühren befreit.
-Art. 1947
+Art. 1951
 
 d. Herabsetzung
 von Gebühren
@@ -744,11 +773,34 @@ erlassen noch ermässigt werden.
 2 Ist der Schuldner mittellos, ohne bekannte Adresse oder im Ausland,
 
 so kann nach Verständigung mit dem Eidgenössischen Amt für das
-Handelsregister die Gebühr als uneinbringlich abgeschrieben werden.48
+Handelsregister die Gebühr als uneinbringlich abgeschrieben werden.52
 3 Auf
 
 Verlangen des Handelsregisteramtes sind die Behörden des
 Wohnortes des Schuldners verpflichtet, über dessen persönliche Verhältnisse schriftlich und gebührenfrei Auskunft zu erteilen.
+
+47
+48
+49
+50
+51
+52
+
+12
+
+Fassung gemäss Ziff. I der V vom 21. Dez. 1973, in Kraft seit 1. Febr. 1974
+(AS 1974 191).
+Heute: Art. 88a.
+SR 221.411
+Fassung gemäss Ziff. I der V vom 21. Dez. 1973, in Kraft seit 1. Febr. 1974
+(AS 1974 191).
+Fassung gemäss Ziff. I der V vom 11. Dez. 1972 (AS 1972 2771).
+Fassung gemäss Ziff. I der V vom 21. Dez. 1973, in Kraft seit 1. Febr. 1974
+(AS 1974 191).
+
+Gebühren für das Handelsregister
+
+221.411.1
 
 VI. Kostentragung und Vollstreckung
 Art. 21
@@ -757,29 +809,6 @@ Kostentragung
 und Vollwer eine Anmeldung einreicht oder eine Amtshandlung verlangt, hafstreckung
 a. Kostentragung tet persönlich für die Bezahlung der Gebühren und Auslagen. Mehrere
 
-43
-44
-45
-46
-47
-48
-
-Fassung gemäss Ziff. I der V vom 21. Dez. 1973, in Kraft seit 1. Febr. 1974
-(AS 1974 191).
-Heute: Art. 88a
-SR 221.411
-Fassung gemäss Ziff. I der V vom 21. Dez. 1973, in Kraft seit 1. Febr. 1974
-(AS 1974 191).
-Fassung gemäss Ziff. I der V vom 11. Dez. 1972 (AS 1972 2771).
-Fassung gemäss Ziff. I der V vom 21. Dez. 1973, in Kraft seit 1. Febr. 1974
-(AS 1974 191).
-
-11
-
-221.411.1
-
-Ergänzungs- und Ausführungserlasse zum OR
-
 Personen haften solidarisch. Ebenso haftet solidarisch die Firma, für
 die die Eintragung befugterweise nachgesucht oder von Amtes wegen
 angeordnet worden ist.
@@ -787,7 +816,7 @@ angeordnet worden ist.
 
 denden; mit ihnen haftet solidarisch die Firma, die die Anmeldung
 veranlasst hat.
-3 Die Gebühren sind im voraus zu entrichten. Eintragungen und Amts-
+3 Die Gebühren sind im Voraus zu entrichten. Eintragungen und Amts-
 
 handlungen, die nur auf Antrag vorzunehmen sind, können verweigert
 werden, solange der Vorschuss nicht geleistet ist.
@@ -797,39 +826,39 @@ b. Vollstreckung
 Rechtskräftige Entscheide und Verfügungen der kantonalen Handelsregisterämter und Aufsichtsbehörden sowie des Eidgenössischen
 Amtes für das Handelsregister betreffend Zahlung von Gebühren oder
 Ordnungsbussen sowie Rückerstattung von Auslagen und Kosten sind
-in der ganzen Schweiz vollstreckbaren Gerichtsurteilen nach Artikel 80 des Schuldbetreibungs- und Konkursgesetzes49 gleichgestellt.
+in der ganzen Schweiz vollstreckbaren Gerichtsurteilen nach Artikel 80 des Schuldbetreibungs- und Konkursgesetzes vom 11. April
+188953 gleichgestellt.
 
 VII. Verteilung der Gebühren zwischen Bund
 und Kantonen
-Art. 2350
-1 Die Gebühren für die Handelsregistereintragungen, die nach eidge-
+Art. 2354
+1 Die
 
-nössischer oder kantonaler Vorschrift im Schweizerischen Handelsamtsblatt ganz oder teilweise veröffentlicht werden, fallen zu 20 Prozent der Eidgenossenschaft und zu 80 Prozent dem Kanton zu, der die
+Gebühren für die Handelsregistereintragungen, die nach eidgenössischer oder kantonaler Vorschrift im Schweizerischen Handelsamtsblatt ganz oder teilweise veröffentlicht werden, fallen zu 20 Prozent der Eidgenossenschaft und zu 80 Prozent dem Kanton zu, der die
 Eintragung vollzogen hat. Die gleiche Regelung gilt auch für Eintragungen nach Artikel 5 Ziffer 14, die nicht der Publikationspflicht
 unterliegen.
+
+53
+54
+
+SR 281.1
+Fassung gemäss Ziff. I der V vom 9. Juni 1992, in Kraft seit 1. Jan. 1993 (AS 1992 1223).
+
+13
+
+221.411.1
+
+Ergänzungs- und Ausführungserlasse zum OR
+
 2 Der Kanton erhält 85 Prozent der Gebühren, wenn alle Tagebuchein-
 
-tragungen dem Eidgenössischen Amt für das Handelsregister elektronisch so übermittelt werden (Art. 114 Abs. 1 HRegV51), dass es sie
+tragungen dem Eidgenössischen Amt für das Handelsregister elektronisch so übermittelt werden (Art. 114 Abs. 1 HRegV55), dass es sie
 elektronisch weiterverarbeiten kann. Das betreffende Register muss
 zudem vollständig auf elektronischen Datenträgern erfasst sein
 (Art. 15a HRegV) und dem Eidgenössischen Amt für das Handelsregister weiterverarbeitbar zur Verfügung stehen.
 3 Die übrigen Gebühren erhält der Bund oder der betreffende Kanton,
 
 je nachdem, wer die Amtshandlung vorgenommen hat. Ordnungsbussen fallen den Kantonen zu.
-49
-50
-51
-
-12
-
-SR 281.1
-Fassung gemäss Ziff. I der V vom 9. Juni 1992, in Kraft seit 1. Jan. 1993 (AS 1992 1223).
-SR 221.411
-
-Gebühren für das Handelsregister
-
-221.411.1
-
 4 Der Anteil des Bundes an den von den kantonalen Handelsregis-
 
 terämtern bezogenen Gebühren ist zu Beginn jedes Jahres abzuliefern.
@@ -837,16 +866,12 @@ terämtern bezogenen Gebühren ist zu Beginn jedes Jahres abzuliefern.
 VIII. Schlussbestimmung
 Art. 24
 Diese Verordnung tritt am 1. Januar 1955 in Kraft. Damit ist der
-Gebührentarif vom 21. Juni 193752 aufgehoben.
+Gebührentarif vom 21. Juni 193756 aufgehoben.
 
-52
-
-[BS 2 716]
-
-13
-
-221.411.1
+55
+56
 
 14
 
-Ergänzungs- und Ausführungserlasse zum OR
+SR 221.411
+[BS 2 716]
