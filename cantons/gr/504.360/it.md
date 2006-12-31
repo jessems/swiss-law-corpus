@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "504.360"
 title: "Verordnung über die Meldepflicht für den Anbau von Hanf (cannabis sativa) und dessen Verwendung im Kanton Graubünden"
 lang: "it"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/45489/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/45490/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8480"
 format: "pdf"
 ---
@@ -20,9 +20,12 @@ Art.
 Obbligo di notifica
 
 1 Le persone che coltivano o raccolgono canapa nel Cantone dei Grigioni, sottostanno all'obbligo di notifica.
-2 Le piantagioni di canapa per l'utilizzazione professionale nonché per l'uso privato devono essere notificate prima della
+2
 
-semina, al più tardi comunque entro il 15 maggio dell'anno in corso, all'Ufficio cantonale di agricoltura.
+3 Le piantagioni di canapa per l'utilizzazione professionale nonché per l'uso privato devono essere notificate prima
+
+della semina, al più tardi comunque entro il 15 maggio dell'anno in corso, all'Ufficio cantonale di per l'agricoltura e la
+geoinformazione.
 3 Ne sono eccettuate le piantagioni inferiori a 10 piante.
 
 Art.
@@ -62,30 +65,35 @@ g)
 
 gli acquirenti noti (contratto).
 
-3 È possibile ritirare un modulo di notifica presso l'Ufficio di agricoltura.
+3
+
+4 È possibile ritirare un modulo di notifica presso l'Ufficio per l'agricoltura e la geoinformazione.
 
 Art.
+1
 
 3
 
 Indicazioni sulla data della raccolta e sull'utilizzazione
 
-1 La probabile data della raccolta deve essere notificata per iscritto all'Ufficio di agricoltura almeno con un preavviso di 15
+5 La probabile data della raccolta deve essere notificata per iscritto all'Ufficio per l'agricoltura e la geoinformazione
 
-giorni, al più tardi tuttavia entro il 15 agosto dell'anno in corso, indicando il tipo di utilizzazione concreta (prodotti) nonché
-il luogo di immagazzinaggio e di lavorazione.
+almeno con un preavviso di 15 giorni, al più tardi tuttavia entro il 15 agosto dell'anno in corso, indicando il tipo di
+utilizzazione concreta (prodotti) nonché il luogo di immagazzinaggio e di lavorazione.
 2 Se il raccolto non viene lavorato per conto proprio, deve essere reso noto l'acquirente.
 
 Art.
 
-4
+4 6
 
 Controllo del contenuto di THC
 
-1 L'Ufficio di agricoltura controlla i dati relativi alla semente, i probabili valori THC e lo scopo di utilizzazione indicato.
-2 Il Laboratorio chimico preleva, in accordo con l'Ufficio di agricoltura, campioni di canapa e li analizza circa in loro
+1 L'Ufficio per l'agricoltura e la geoinformazione controlla i dati relativi alla semente, i probabili valori THC e lo scopo di
 
-contenuto effettivo di THC.
+utilizzazione indicato.
+2 L'Ufficio per la sicurezza delle derrate alimentari e la salute degli animali preleva, in accordo con l'Ufficio per
+
+l'agricoltura e la geoinformazione, campioni di canapa e li analizza circa in loro contenuto effettivo di THC.
 Art.
 
 5
@@ -97,7 +105,7 @@ Controllo delle derrate alimentari
 alimentari, i prodotti a base di canapa in vendita.
 2 Esso controlla in particolare l'osservanza dell'obbligo di dichiarazione dei prodotti a base di canapa e i valori soglia di
 
-THC consentiti giusta l'ordinanza sulle sostanze estranee e sui componenti presenti negli alimenti 3 .
+THC consentiti giusta l'ordinanza sulle sostanze estranee e sui componenti presenti negli alimenti 7 .
 3 Esso può inoltre, in collaborazione con la farmacista cantonale, sorvegliare il rispetto delle prescrizioni sulla pubblicità
 
 di medicamenti.
@@ -110,9 +118,9 @@ Sequestro del raccolto
 1 Qualora vi siano indizi che il raccolto venga utilizzato per la fabbricazione di stupefacenti o che vengano offerti prodotti
 
 che superano i valori soglia consentiti o che sono idonei al consumo ai sensi della legge sugli stupefacenti, tale raccolto
+
 e tali prodotti possono essere sequestrati in virtù delle disposizioni della legislazione federale sugli stupefacenti e
 secondo l'articolo 50 della legge sull'igiene pubblica.
-
 2 Il sequestro è annullato, se è fornita la comprova che il raccolto o i prodotti vengono utilizzati per scopi legali.
 
 Art.
@@ -148,5 +156,21 @@ RS 812.121
 RS 812.121.1
 
 3
+
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4294; entrato in vigore il 1° gen. 2007
+
+4
+
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4294; entrato in vigore il 1° gen. 2007
+
+5
+
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4294; entrato in vigore il 1° gen. 2007
+
+6
+
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4295; entrato in vigore il 1° gen. 2007
+
+7
 
 RS 817.021.23
