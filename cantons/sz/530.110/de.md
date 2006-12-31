@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "530.110"
 title: "Verordnung über die Schadenwehr"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/83246/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/83247/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16856"
 format: "pdf-layout"
 ---
@@ -151,14 +151,14 @@ Die Gemeinden haben die für die Schadenwehr notwendigen Personen-, Sach- und Ha
 
 <sup>3</sup> Die Feuerwehrpflicht wird durch den Feuerwehrdienst in der Stützpunkt- oder Gemeindefeuerwehr oder in einer anerkannten Betriebsfeuerwehr der Wohnsitzgemeinde erfüllt.
 
-###### § 18 Befreiung von der Feuerwehrpflicht
+###### § 18[^3] Befreiung von der Feuerwehrpflicht
 
 <sup>1</sup> Von der Feuerwehrpflicht sind befreit:
 
 - a) Personen, die wegen schwerer Behinderung keinen Feuerwehrdienst leisten können;
 - b) Personen, die infolge gesundheitlicher Schädigung durch Feuerwehrdienst für den aktiven Dienst untauglich geworden sind;
 - c) Personen, die 25 Jahre aktiven Dienst geleistet haben;
-- d) Ehegatten von Feuerwehrdienst Leistenden sowie von Befreiten gemäss Buchstaben a, b und c, sofern sie in ungetrennter Ehe leben;
+- d) Ehegatten und eingetragene Partner von Feuerwehrdienst Leistenden sowie von Befreiten gemäss Buchstaben a, b und c, sofern sie in ungetrennter Ehe oder Partnerschaft leben;
 - e) Angehörige des Polizeikorps.
 
 <sup>2</sup> Von der Feuerwehrpflicht können auf Gesuch hin Alleinerziehende, die Kinder im Vorschul- oder Primarschulalter betreuen, befreit werden.
@@ -261,7 +261,7 @@ Der Kanton betreibt eine Alarmzentrale, die
 
 # IV. Kantonsbeiträge
 
-###### § 31[^3] Voraussetzungen und Höhe
+###### § 31[^4] Voraussetzungen und Höhe
 
 <sup>1</sup> Der Kanton richtet den Gemeinden Beiträge aus an:
 
@@ -323,17 +323,18 @@ Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kanto
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^4]
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^5]
 
-<sup>3</sup> Mit dem Inkrafttreten dieser Verordnung werden die Verordnung über die Feuerpolizei und das Feuerwehrwesen im Kanton Schwyz vom 25. Oktober 1974[^5] sowie die Verordnung über die Chemie- und Strahlenwehr vom 29. August 1990[^6] aufgehoben.
+<sup>3</sup> Mit dem Inkrafttreten dieser Verordnung werden die Verordnung über die Feuerpolizei und das Feuerwehrwesen im Kanton Schwyz vom 25. Oktober 1974[^6] sowie die Verordnung über die Chemie- und Strahlenwehr vom 29. August 1990[^7] aufgehoben.
 
 ###### § 41 Vollzug
 
 Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-[^1]: GS 18-381 mit Änderung vom 7. Februar 2001 (Finanzausgleichsgesetz, Abl 2001 282).
+[^1]: GS 18-381 mit Änderungen vom 7. Februar 2001 (Finanzausgleichsgesetz, GS 20-42) und vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 21-98d).
 [^2]: SRSZ 100.000.
-[^3]: Abs. 3 in der Fassung vom 7. Februar 2001.
-[^4]: 1. Januar 1996 (GS 18-388); Änderung vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 970) in Kraft getreten.
-[^5]: GS 16-553.
-[^6]: GS 18-67.
+[^3]: Abs. 1 Bst. d in der Fassung vom 22. November 2006.
+[^4]: Abs. 3 in der Fassung vom 7. Februar 2001.
+[^5]: 1. Januar 1996 (GS 18-388); Inkrafttreten der Änderungen: vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 970) und vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51).
+[^6]: GS 16-553.
+[^7]: GS 18-67.
