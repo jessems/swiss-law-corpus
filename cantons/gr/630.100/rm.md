@@ -3,314 +3,270 @@ jurisdiction: "GR"
 number: "630.100"
 title: "Gesetz über die Katastrophenhilfe"
 lang: "rm"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/43787/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/43797/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8154"
 format: "pdf"
 ---
 
-630.100 Lescha davart l'agid en cas da catastrofas (LAC)
-acceptada dal pievel ils 4 da zercladur 1989 1
+630.100
+
+Lescha davart l'agid en cas da catastrofas (LAC)
+acceptada dal pievel ils 4 da zercladur 1989 1)
+
 I.
 
 Cuntegn e noziun
 
-Art.
-
-1 2
-
-Cuntegn
-
-1 Questa lescha cumpiglia la preparaziun e la realisaziun da las mesiras per la protecziun da la populaziun en cas da
-
-catastrofas ed en situaziuns d'urgenza.
-2 Ella regla plinavant l'execuziun dal dretg federal davart la protecziun civila e davart il provediment economic dal pajais.
-
-Art.
-
-1a 3
-
-Egualitad da las schlattainas
-
-Las indicaziuns davart las persunas e las funcziuns en questa lescha sa refereschan a domaduas schlattainas
-uschenavant ch'i na resulta nagut auter or dal senn da questa lescha.
-Art.
-
+Art. 1 2)
+1
+Questa lescha cumpiglia la preparaziun e la realisaziun da las mesiras Cuntegn
+per la protecziun da la populaziun en cas da catastrofas ed en situaziuns
+d'urgenza.
 2
+Ella regla plinavant l'execuziun dal dretg federal davart la protecziun civila e davart il provediment economic dal pajais.
+Art. 1a 3)
+Las indicaziuns davart las persunas e davart las funcziuns en questa lescha Egualitad da las
+sa refereschan ad omaduas schlattainas, uschenavant ch'i na resulta nagut schlattainas
+auter or dal senn da questa lescha.
+Art. 2
+In eveniment daventa ina catastrofa, sch'ins ha da cumplanscher tantas
+victimas u tants donns, che la communitad pertutgada na dumogna betg
+pli suletta e cuntentaivlamain la situaziun cun ses meds e cun sias organisaziuns ch'èn previs per il cas normal.
 
-In eveniment daventa ina catastrofa, sch'ins ha da cumplanscher tantas victimas u tants donns, che la communitad
-pertutgada na dumogna betg pli suletta e cuntentaivlamain la situaziun cun ses meds e cun sias organisaziuns ch'èn
-previs per il cas normal.
 II.
 
 Incumbensas
 
+Art. 3
+La regenza sto spezialmain preparar e realisar mesiras per – e quai da tut Regenza
+temp:
+a) garantir la lavur da la regenza e da l'administraziun;
+b) mantegnair l'urden public e la segirezza publica;
+c) alarmar ed infurmar las vischnancas e la populaziun;
+d) 1)ademplir la protecziun civila;
+1) M dals 14 da november 1988, 315; PCG 1988/89, 757
+2)
+
+versiun tenor il conclus dal pievel dals 26 da november 2000; M dals 14 da december 1999, 413; PCG 1999/2000, 939
+3) integraziun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar
+l'art. 1
+1-7-2007
+
+1
+
+630.100
+
+Lescha davart l'agid en cas da catastrofas
+e)
+
+mantegnair ils fatgs da sanadad publics ed als coordinar cun auters
+partenaris sanitars;
+f) garantir e sustegnair las instituziuns socialas;
+g) retschaiver ed assister persunas senza tetg e fugitivs;
+h) mantegnair vias da traffic ed indrizs publics;
+i) garantir la collavuraziun cun l'armada;
+k) proveder la populaziun cun rauba e cun prestaziuns da servetsch
+d'impurtanza existenziala;
+l) ... 2)
+m) liquidar incumbensas federalas delegadas.
+
+Vischnancas
+
+Art. 4
+Uschenavant che questa lescha na dispona betg auter, fan las vischnancas
+– independentamain u ensemen cun vischnancas vischinas – las preparaziuns necessarias per dumagnar catastrofas sin lur territori en il rom da lur
+pussaivladads.
+
+III.
+Intent
+
+Art. 5
+1 3)
+Per preparar la superaziun da catastrofas e da situaziuns d'urgenza e
+per realisar mesiras vegn l'organisaziun cumplettada, en il cas normal, cun
+l'organisaziun directiva chantunala (ODC).
+2 4)
+Ella consista dal stab directiv chantunal e dals stabs directivs communals.
+3
+L'organisaziun directiva chantunala è la colliaziun tar l'armada.
 Art.
+
+Stab directiv
+chantunal (SDC)
+
+Organisaziun directiva chantunala
+
+6 5)
+
+Art. 7
+1 6)
+La regenza fixescha la structura da direcziun dal stab directiv
+chantunal e nominescha il schef dal stab e ses substitut. Il departament
+nominescha ils commembers dal stab.
+2
+Il stab directiv chantunal infurmescha e cusseglia la regenza u autras persunas che prendan decisiuns chantunalas, propona mesiras e procura che
+lur conclus vegnian exequids.
+1) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+2) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+3) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+4) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+5) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+6) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+
+2
+
+1-7-2007
+
+Lescha davart l'agid en cas da catastrofas
+
+Art.
+
+630.100
+
+8 1)
+
+Art. 9 2)
+Las vischnancas nomineschan stabs directivs communals e circumscrivan Stabs directivs
+lur incumbensas e cumpetenzas. Ellas fixeschan l'indemnisaziun dals communals
+(SDCom)
+commembers da quests stabs e surpiglian ils custs.
+Art. 10
+1
+La regenza metta en acziun l'organisaziun directiva chantunala u parts da Acziun
+quella.
+2
+Sch'ella è impedida da far quai u sch'i sto vegnir agì immediatamain, ha
+er il schef dal stab directiv chantunal quest dretg.
+3
+Las vischnancas pon metter en acziun er independentamain lur stabs directivs communals.
+Art. 10a 3)
+Sch'in accident u sch'in cas d'urgenza pretenda l'acziun da la polizia, dals Direcziun da
+pumpiers e d'ulteriuras organisaziuns, garantescha la polizia chantunala la l'acziun
+direcziun generala da l'acziun.
+Art. 11 4)
+Ils abitants masculins maiorens dal chantun pon vegnir obligads da colla- Recrutaziun
+vurar en ils differents stabs directivs.
+Art. 12
+1
+Scolaziun
+La regenza procura per la scolaziun da tut ils commembers dal stab.
+2
+Ils commembers da tut ils stabs directivs pon vegnir clamads en acziun,
+ad exercizis ed a rapports ed èn obligads da sa participar.
+Art.
+
+13 5)
+
+Art. 14 6)
+En il preventiv metta il cussegl grond a disposiziun ils meds per construir, Edifizis ed indrizs
+per manar e per mantegnair ils edifizis ed indrizs dal stab directiv chantunal.
+1) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+2) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+3) integraziun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar
+
+l'art. 1
+4) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+5) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+6) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+
+1-7-2007
 
 3
 
-Regenza
+630.100
 
-La regenza sto spezialmain preparar e realisar mesiras per – e quai da tut temp:
-a)
+Lescha davart l'agid en cas da catastrofas
 
-garantir la lavur da la regenza e da l'administraziun;
-
-b)
-
-mantegnair l'urden public e la segirezza publica;
-
-c)
-
-alarmar ed infurmar las vischnancas e la populaziun;
-
-d) 4
-
-ademplir la protecziun civila;
-
-e)
-
-mantegnair ils fatgs da sanadad publics ed als coordinar cun auters partenaris sanitars;
-
-f)
-
-garantir e sustegnair las instituziuns socialas;
-
-g)
-
-retschaiver ed assister persunas senza tetg e fugitivs;
-
-h)
-
-mantegnair vias da traffic ed indrizs publics;
-
-i)
-
-garantir la collavuraziun cun l'armada;
-
-k)
-
-proveder la populaziun cun rauba e cun prestaziuns da servetsch d'impurtanza existenziala;
-
-l)
-
-... 5
-
-m)
-
-liquidar incumbensas federalas delegadas.
-
-Art.
-
-4
-
-Vischnancas
-
-Uschenavant che questa lescha na dispona betg auter, fan las vischnancas – independentamain u ensemen cun
-vischnancas vischinas – las preparaziuns necessarias per dumagnar catastrofas sin lur territori en il rom da lur
-pussaivladads.
-III.
-Art.
-1
-
-Organisaziun directiva chantunala
-5
-
-Intent
-
-6 Per preparar la superaziun da catastrofas e da situaziuns d'urgenza e per realisar mesiras vegn l'organisaziun
-
-cumplettada, en il cas normal, cun l'organisaziun directiva chantunala (ODC).
-2
-
-7 Ella consista dal stab directiv chantunal e dals stabs directivs communals.
-
-3 L'organisaziun directiva chantunala è la colliaziun tar l'armada.
-
-Art.
-
-6 8
-
-Art.
-
-7
-
-1
-
-Stab directiv chantunal (SDC)
-
-9 La regenza fixescha la structura da direcziun dal stab directiv chantunal e nominescha il schef dal stab e ses
-
-substitut. Il departament nominescha ils commembers dal stab.
-2 Il stab directiv chantunal infurmescha e cusseglia la regenza u auters purtaders da decisiuns chantunals, propona
-
-mesiras e procura che lur conclus vegnian exequids.
-Art.
-
-8 10
-
-Art.
-
-9 11
-
-Stabs directivs communals (SDCom)
-
-Las vischnancas nomineschan stabs directivs communals e circumscrivan lur incumbensas e cumpetenzas. Ellas
-fixeschan l'indemnisaziun dals commembers da quests stabs e portan ils custs.
-Art.
-
-10
-
-Acziun
-
-1 La regenza metta en acziun l'organisaziun directiva chantunala u parts da quella.
-2 Sch'ella è impedida da far quai u sch'i sto vegnir agì immediatamain, ha er il schef dal stab directiv chantunal quest
-
-dretg.
-3 Las vischnancas pon metter en acziun er independentamain lur stabs directivs communals.
-
-Art.
-
-10a 12
-
-Direcziun da l'acziun
-
-Sch'in accident u in cas d'urgenza pretenda l'acziun da la polizia, dals pumpiers e d'ulteriuras organisaziuns,
-garantescha la polizia chantunala la direcziun generala da l'acziun.
-Art.
-
-11 13
-
-Recrutaziun
-
-Ils abitants masculins maiorens dal chantun pon vegnir obligads da collavurar en ils differents stabs directivs.
-Art.
-
-12
-
-Scolaziun
-
-1 La regenza procura per la scolaziun da tut ils commembers dal stab.
-2 Ils commembers da tut ils stabs directivs pon vegnir clamads en acziun, ad exercizis ed a rapports ed èn obligads da
-
-sa participar.
-Art.
-
-13 14
-
-Art.
-
-14 15
-
-Edifizis ed indrizs
-
-En il preventiv metta il cussegl grond a disposiziun ils meds per construir, per manar e per mantegnair ils edifizis ed
-indrizs dal stab directiv chantunal.
 IV.
-Art.
-
-Utilisaziun dals meds
-15
-
 Vischnancas
 
-1 Per superar catastrofas sin lur territoris utiliseschan las vischnancas lur meds e lur organisaziuns.
-2 Sche la vischnanca n'è betg pertutgada sezza, è ella obligada a l'agid vicendaivel coordinà.
-
-Art.
-
-16
-
 Regenza
-
-1 La regenza po utilisar tut ils meds e tut las organisaziuns ch'èn avant maun en il chantun, sch'ina vischnanca n'è –
-
-malgrà l'agid vicendaivel – betg en cas da superar la catastrofa, u sche quai è necessari per auters motivs.
-2 A la regenza stattan spezialmain a disposiziun:
-
-a)
-
-la polizia;
-
-b)
-
-ils pumpiers;
-
-c)
-
-las dustanzas da chemia e d'ieli;
-
-d)
-
-la protecziun civila;
-
-e)
-
-las organisaziuns dals fatgs da sanadad;
-
-f)
-
-las parts da l'armada che stattan a disposiziun;
-
-g)
-
-las organisaziuns d'agid privatas, sco las secziuns da la crusch cotschna svizra e da las uniuns da samaritans, il
-corp da sanitad, las associaziuns militaras, las uniuns cinologicas, ils servetschs da salvament alpins e da
-salvament en cas da lavinas, la societad svizra da salvament e la guardia aviatica svizra da salvament.
-
-3 ... 16
-
-Art.
-
-17
 
 Custs
 
-1 Ils custs per superar catastrofas vegnan repartids tenor las leschas spezialas da la confederaziun e dal chantun.
+Utilisaziun dals meds
+
+Art. 15
+1
+Per superar catastrofas sin lur territoris utiliseschan las vischnancas lur
+meds e lur organisaziuns.
 2
+Sche la vischnanca n'è betg pertutgada sezza, è ella obligada a l'agid vicendaivel coordinà.
+Art. 16
+La regenza po utilisar tut ils meds e tut las organisaziuns ch'èn avant
+maun en il chantun, sch'ina vischnanca n'è – malgrà l'agid vicendaivel –
+betg en cas da superar la catastrofa, u sche quai è necessari per auters motivs.
+2
+A la regenza stattan spezialmain a disposiziun:
+a) la polizia;
+b) ils pumpiers;
+c) las dustanzas da chemia e d'ieli;
+d) la protecziun civila;
+e) las organisaziuns dals fatgs da sanadad;
+f) las parts da l'armada che stattan a disposiziun;
+g) las organisaziuns d'agid privatas, sco las secziuns da la crusch cotschna svizra e da las uniuns da samaritans, il corp da sanitad, las associaziuns militaras, las uniuns cinologicas, ils servetschs da salvament alpins e da salvament en cas da lavinas, la societad svizra da salvament
+e la guardia aviatica svizra da salvament.
+3
+... 1)
+1
 
-17 Sch'il chantun ha utilisà meds en favur da terzas persunas, po el prefinanziar senza tschains ils custs ch'èn
+Art. 17
+Ils custs per superar catastrofas vegnan repartids tenor las leschas spezialas da la confederaziun e dal chantun.
+2 2)
+Sch'il chantun ha utilisà meds a favur da terzas persunas, po el prefinanziar senza tschains ils custs ch'èn resultads da quai.
+3
+Il chantun po conceder contribuziuns a vischnancas ch'èn pertutgadas
+spezialmain fitg.
+4
+Sch'i ston vegnir requirids meds, valan las prescripziuns da la confederaziun davart la requisiziun d'urgenza 3) confurm al senn.
+1
 
-resultads da quai.
-3 Il chantun po conceder contribuziuns a vischnancas ch'èn pertutgadas spezialmain fitg.
-4 Sch'i ston vegnir requirids meds, valan las prescripziuns da la confederaziun davart la requisiziun d'urgenza 18 confurm
+1) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+2) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+3) CS 519.7
 
-al senn.
+4
+
+1-7-2007
+
+Lescha davart l'agid en cas da catastrofas
+
 V.
 
 Protecziun civila
 
 1.
 
-DISPOSIZIUNS ORGANISATORIAS
-18 19
+DISPOSIZIUNS ORGANISATORICAS
+
+630.100
+
+Art. 18 1)
+1
+La regenza designescha ils posts ch'èn cumpetents per l'execuziun dal Instanzas
+cumpetentas
+dretg davart la protecziun civila e regla lur incumbensas e cumpetenzas.
+2)
+2
+Sa basond sin la lescha davart la protecziun civila e sin la lescha davart
+la construcziun da protecziun civila 3) po ella relaschar directivas e reglaments.
+3
+En in'ordinaziun speziala fixescha ella las taxas per elavurar approvaziuns da projects, per expensas tar controllas da stabiliments e da refugis
+sco er per proceduras administrativas.
+4
+Il departament surveglia l'execuziun dal dretg davart la protecziun civila.
+Art.
+
+19 4)
 
 Art.
 
-Instanzas cumpetentas
-
-1 La regenza designescha ils posts ch'èn cumpetents per l'execuziun dal dretg davart la protecziun civila e regla lur
-
-incumbensas e cumpetenzas.
-2 Sa basond sin la lescha davart la protecziun civila 20 e sin la lescha davart la construcziun da protecziun civila 21 po
-
-ella relaschar directivas e reglaments.
-3 En in'ordinaziun speziala fixescha ella las taxas per elavurar approvaziuns da projects, per expensas tar controllas da
-
-stabiliments e da refugis sco er per proceduras administrativas.
-4 Il departament surveglia l'execuziun dal dretg davart la protecziun civila.
+20 5)
 
 Art.
 
-19 22
-
-Art.
-
-20 23
-
-Art.
-
-21 24
+21 6)
 
 2.
 
@@ -318,500 +274,333 @@ SCOLAZIUN
 
 Art.
 
-22 25
-
-Art.
-
-23
-
-1
-
-Curs da scolaziun
-
-26 La scolaziun ch'è – tenor il dretg federal – chaussa da las vischnancas, vegn garantida dal chantun.
-
-2 ... 27
-3 Ils exercezis da protecziun civila han per regla lieu en las vischnancas.
-
-Art.
-
-24 28
-
-Clamada en acziun
-
-L'affischa da clamada dal chantun che vegn exponida publicamain u las preannunzias da servetsch han il medem status
-sco la clamada persunala.
-
-3.
-
-MESIRAS ARCHITECTONICAS
-
-Art.
-
-25
-
-Stabiliments communabels
-
-1 Stabiliments che servan a differentas vischnancas, ston las vischnancas construir e manar communablamain.
-2 Sche las vischnancas pertutgadas n'han fixà nagut auter, portan ellas ils custs per construir, per manar e per
-
-mantegnair ils stabiliments communabels en la proporziun da lur dumber d'abitants.
-3 Sche la construcziun d'in stabiliment che serva a differentas vischnancas, vegn concludida da la maioritad da questas
-
-vischnancas, u sch'ina vischnanca refusescha da pajar sia contribuziun ad in stabiliment gia construì, po la regenza
-obligar las vischnancas refusantas da sa participar en moda adequata a la construcziun, al manaschi ed al
-mantegniment.
-
-4.
-
-CUSTS E CONTRIBUZIUNS
-
-Art.
-1
-
-26 29
-
-Scolaziun
-
-30 Il chantun surpiglia – tut tenor la forza finanziala da la vischnanca – 15 fin 35 pertschient dals custs da persunal e
-
-dals custs reals per la scolaziun. La part dals custs che resta per las vischnancas vegn adossada a quellas en
-proporziun cun lur dumber d'abitants.
-2 Per acziuns en cas da catastrofas e da situaziuns d'urgenza valan las medemas tariffas.
-
-Art.
-
-27 31
-
-Contribuziuns substitutivas, construcziun, renovaziun
-
-1 L'incassament e l'administraziun da las contribuziuns substitutivas vegnan fatgs dal chantun. La regenza concluda
-
-annualmain, en il rom dals credits da budget concedids, davart l'utilisaziun da questas contribuziuns.
-2 Per construir e renovar refugis publics paja il chantun – tut tenor la forza finanziala da la vischnanca – contribuziuns
-
-substitutivas da 75 fin 85 pertschient.
-3 Las contribuziuns substitutivas cumprovadas en las vischnancas ston vegnir utilisadas tenor il dretg federal.
-
-VI.
-Art.
-
-Servetsch sanitar coordinà
-28
-
-Intent
-
-1 Il servetsch sanitar coordinà vegn mess en acziun confurm al senn tenor ils princips da l'artitgel 16 ed ha l'intent da
-
-garantir il tractament da tut ils pazients er en cas da catastrofas.
-2 Ils partenaris dal servetsch sanitar coordinà èn:
-
-a)
-
-ils fatgs da sanadad publics;
-
-b)
-
-il servetsch sanitar da la protecziun civila;
-
-c)
-
-il servetsch sanitar da l'armada;
-
-d)
-
-las organisaziuns sanitaras privatas.
-
-3 La regenza relascha in concept per ils stabiliments e per ils indrizs dal servetsch sanitar coordinà e fixescha ils locals e
-
-las attribuziuns per il servetsch sanitar.
-Art.
-
-29
-
-Acziun da persunal ed indrizs
-
-1 En il rom dal servetsch sanitar coordinà procura la regenza ch'il persunal, che servetschs e che meds vegnian utilisads
-
-en ina moda ch'è coordinada cun tut ils basegns, sco er ch'ils stabiliments da malsauns e ch'ils stabiliments sanitars da
-la protecziun civila sajan occupads en moda equilibrada.
-2 Per quest intent po ella clamar en acziun il persunal medicinal ed il persunal da tgira che lavura en stabiliments da
-
-malsauns, en praticas da medis e da dentists sco er en apotecas ed en manaschis sumegliants.
-3 La cumpensaziun da las spesas, l'assicuranza e l'indemnisaziun d'ina eventuala perdita da salari sa drizzan confurm al
-
-senn tenor l'artitgel 13.
-Art.
-
-30
-
-Pazients
-
-En il rom dal servetsch sanitar coordinà:
-a)
-
-valan tut las persunas civilas e militaras malsaunas e blessadas sco pazients;
-
-b)
-
-è abolida la libra tscherna dal medi e da l'ospital.
-
-Art.
-
-31
-
-Obligaziuns spezialas dals stabiliments da malsauns
-
-En il rom dal servetsch sanitar coordinà èn ils stabiliments da malsauns obligads:
-a)
-
-da preparar organisaziuns per cas d'urgenza;
-
-b)
-
-da retschaiver e d'assister ils pazients che als vegnan attribuids;
-
-c)
-
-d'avair provisiuns da medicaments e da material sanitar.
-
-VII.
-
-Coordinaziun d'ulteriurs servetschs
-
-Art.
-
-32
-
-Obligaziun da coordinaziun
-
-1 La regenza relascha directivas per la coordinaziun d'ulteriurs servetschs, ordinada da la confederaziun, spezialmain
-
-per:
-a)
-
-la transmissiun e l'infurmaziun;
-
-b)
-
-il provediment ed il transport;
-
-c)
-
-la polizia;
-
-d)
-
-la protecziun AC;
-
-e)
-
-l'assistenza spirituala;
-
-f)
-
-il servetsch veterinar;
-
-g)
-
-la requisiziun.
-
-2 En il rom dal preventiv metta il cussegl grond a disposiziun ils credits necessaris per quest intent.
-
-VIII.
-
-Provediment dal pajais
-
-Art.
-
-33 32
-
-Organisaziun e custs
-
-1 Per exequir las incumbensas dal provediment economic dal pajais, delegadas da la confederaziun, è cumpetent l'uffizi
-
-designà da la regenza.
-2 Mintga vischnanca designescha in responsabel per l'execuziun dal provediment economic dal pajais ch'è vegnì delegà
-
-ad ella.
-IX.
-Art.
-
-Protecziun dals bains culturals
-34
-
-Responsabladad e cumpetenza
-
-1 La protecziun dals bains culturals tras mesiras architectonicas, documentaras ed organisatorias è chaussa dal
-
-possessur tant per ils agens bains sco er per ils bains affidads.
-2 Il post cumpetent en il senn dal dretg federal è l'uffizi chantunal per la tgira da monuments.
-3 Quel surveglia l'execuziun dal dretg federal e propona las mesiras necessarias a las instanzas cumpetentas.
-
-Art.
-
-35
-
-Scolaziun, edifizis e contribuziuns
-
-1 La scolaziun dal persunal necessari sa drizza tenor ils artitgels 23 e 26.
-2 Per ses bains culturals movibels construescha il chantun refugis e per la protecziun dals ulteriurs bains culturals
-
-concepescha el in dispositiv.
-3 Sche vischnancas construeschan communablamain refugis, è applitgabel l'artitgel 25.
-4 Als custs renconuschids da la confederaziun per mesiras per proteger ils bains culturals paja il chantun contribuziuns
-
-da 20 pertschient. Per mesiras documentaras po la contribuziun vegnir augmentada per maximalmain ulteriurs 20
-pertschient.
-X.
-Art.
-
-Persunas senza tetg e fugitivs
-36
-
-Persunas senza tetg
-
-1 Persunas senza tetg ston las vischnancas retschaiver ed assister tenor las directivas dal chantun, e quai resguardond
-
-lur relaziuns da spazi.
-2 Ils custs vegnan repartids tenor las prescripziuns federalas e chantunalas davart l'agid social.
-
-Art.
-
-37
-
-Fugitivs
-
-1 Fugitivs vegnan assistids tenor las directivas da la confederaziun. Sch'il chantun vegn obligà da retschaiver fugitivs, po
-
-el attribuir quels a las vischnancas resguardond lur relaziuns da spazi e suenter avair consultà las vischnancas.
-2 Ils custs vegnan repartids tenor il dretg federal.
-
-Meds legals, disposiziuns penalas e finalas 33
-
-XI.
-Art.
-
-38
-
-Disposiziuns penalas
-
-1 Tgi che n'observa betg las directivas e las ordinaziuns da las instanzas ch'èn cumpetentas tenor questa lescha u tenor
-
-ses relaschs executivs, vegn chastià cun arrest u multa.
-2 Resalvadas restan las disposiziuns penalas da las leschas federalas respectivas.
-
-38a 34
-
-Art.
-
-Dretgira administrativa
-
-Cunter disposiziuns e decisiuns dal departament po vegnir recurrì tar la dretgira administrativa.
-39 35
-
-Art.
-
-Disposiziuns executivas
-
-La regenza relascha las disposiziuns executivas necessarias per l'execuziun da questa lescha 36 .
-Art.
-
-40
-
-Aboliziun dal dretg vertent
-
-1 Abolidas vegnan:
-
-a)
-
-la lescha introductiva dals 25 d'october 1964 tar la lescha federala davart la protecziun civila dals 23 da mars 1962
-e tar la lescha federala davart la construcziun da protecziun civila dals 4 d'october 1963 (lescha chantunala davart
-la protecziun civila) 37 ;
-
-b)
-
-la lescha davart l'acquisiziun da faschadiras per la populaziun civila en cas da guerra dals 6 d'october 1963 38 .
-
+22 7)
+
+Art. 23
+1 8)
+La scolaziun ch'è – tenor il dretg federal – chaussa da las vischnancas, Curs da scolaziun
+vegn garantida dal chantun.
 2
-
-39 La lescha per promover la tgira da malsauns dals 2 da december 1979 40 vegn midada sco suonda:
-
-Art. 35
-abolì
-Art.
-
-41
-
-Entrada en vigur
-
-La regenza metta en vigur questa lescha 41 , sche la cumplettaziun da la constituziun chantunala cun in nov artitgel 43 –
-davart la quala i vegn votà a medem temp – vegn acceptada.
-annotaziun finala
-1
-
-M dals 14 da november 1988, 315; PCG 1988/89, 757
-
-2
-
-versiun tenor il conclus dal pievel dals 26 da november 2000; M dals 14 da december 1999, 413; PCG 1999/2000, 939
-
+... 9)
 3
+Ils exercizis da protecziun civila han per regla lieu en las vischnancas.
 
-integraziun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+1) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+2) CS 520.1
+3) CS 520.2
+4) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+5) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+6) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+7) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+8) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+9) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
 
-4
-
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+1-7-2007
 
 5
 
-abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+630.100
+
+Clamada en
+acziun
+
+Lescha davart l'agid en cas da catastrofas
+
+Art. 24 1)
+L'affischa da clamada dal chantun che vegn exponida publicamain u las
+preannunzias da servetsch han il medem status sco la clamada persunala.
+
+3.
+Stabiliments
+communabels
+
+Art. 25
+1
+Stabiliments che servan a differentas vischnancas ston las vischnancas
+construir e manar communablamain.
+2
+Sche las vischnancas pertutgadas n'han fixà nagut auter, surpiglian ellas
+ils custs per construir, per manar e per mantegnair ils stabiliments communabels en la proporziun da lur dumber d'abitants.
+3
+Sche la construcziun d'in stabiliment che serva a differentas vischnancas
+vegn concludida da la maioritad da questas vischnancas u sch'ina vischnanca refusescha da pajar sia contribuziun ad in stabiliment gia construì,
+po la regenza obligar las vischnancas refusantas da sa participar en moda
+adequata a la construcziun, al manaschi ed al mantegniment.
+
+4.
+Scolaziun
+
+MESIRAS ARCHITECTONICAS
+
+CUSTS E CONTRIBUZIUNS
+
+Art. 26 2)
+1 3)
+Il chantun surpiglia – tut tenor la forza finanziala da la vischnanca – 15
+15 fin 35 pertschient dals custs da persunal e dals custs reals per la
+scolaziun. La part dals custs che resta per las vischnancas vegn adossada a
+quellas en proporziun cun lur dumber d'abitants.
+2
+Per acziuns en cas da catastrofas e da situaziuns d'urgenza valan las medemas tariffas.
+
+1) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+2) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+3) versiun tenor CCG dals 20 d'avrigl 2004, 743; M pertutgant l'examinaziun da
+
+las structuras e da las prestaziuns per sanar las finanzas dal chantun dals 13 da
+schaner 2004, 586; PCG 2003/2004, 761; mess en vigur cun CR dals 10 d'avust
+2004 per il 1. da settember 2004
 
 6
 
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+1-7-2007
+
+Lescha davart l'agid en cas da catastrofas
+
+630.100
+
+Art. 27 1)
+1
+L'incassament e l'administraziun da las contribuziuns substitutivas vegnan fatgs dal chantun. La regenza concluda annualmain, en il rom dals
+credits da budget concedids, davart l'utilisaziun da questas contribuziuns.
+2
+Per construir e per renovar refugis publics paja il chantun – tut tenor la
+forza finanziala da la vischnanca – contribuziuns substitutivas da 75 fin 85
+pertschient.
+3
+Las contribuziuns substitutivas cumprovadas en las vischnancas ston vegnir utilisadas tenor il dretg federal.
+
+VI.
+
+Servetsch sanitar coordinà
+
+Art. 28
+1
+Il servetsch sanitar coordinà vegn mess en acziun confurm al senn tenor Intent
+ils princips da l'artitgel 16 ed ha l'intent da garantir il tractament da tut ils
+pazients er en cas da catastrofas.
+2
+Ils partenaris dal servetsch sanitar coordinà èn:
+a) ils fatgs da sanadad publics;
+b) il servetsch sanitar da la protecziun civila;
+c) il servetsch sanitar da l'armada;
+d) las organisaziuns sanitaras privatas.
+3
+La regenza relascha in concept per ils stabiliments e per ils indrizs dal
+servetsch sanitar coordinà e fixescha ils locals e las attribuziuns per il servetsch sanitar.
+Art. 29
+1
+En il rom dal servetsch sanitar coordinà procura la regenza ch'il Acziun da
+ed
+persunal, che servetschs e che meds vegnian utilisads en ina moda ch'è persunal
+indrizs
+coordinada cun tut ils basegns, sco er ch'ils stabiliments da malsauns e
+ch'ils stabiliments sanitars da la protecziun civila sajan occupads en moda
+equilibrada.
+2
+Per quest intent po ella clamar en acziun il persunal medicinal ed il persunal da tgira che lavura en stabiliments da malsauns, en praticas da medis
+e da dentists sco er en apotecas ed en manaschis sumegliants.
+3
+La cumpensaziun da las spesas, l'assicuranza e l'indemnisaziun d'ina
+eventuala perdita da salari sa drizzan confurm al senn tenor l'artitgel 13.
+
+1) versiun tenor CCG dals 20 d'avrigl 2004, 743; M pertutgant l'examinaziun da
+
+las structuras e da las prestaziuns per sanar las finanzas dal chantun dals 13 da
+schaner 2004, 586; PCG 2003/2004, 761; mess en vigur cun CR dals 10 d'avust
+2004 per il 1. da settember 2004
+1-7-2007
 
 7
 
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+630.100
+
+Pazients
+
+Obligaziuns
+spezialas dals
+stabiliments da
+malsauns
+
+Lescha davart l'agid en cas da catastrofas
+
+Art. 30
+En il rom dal servetsch sanitar coordinà:
+a) valan tut las persunas civilas e militaras malsaunas e blessadas sco
+pazients;
+b) è abolida la libra tscherna dal medi e da l'ospital.
+Art. 31
+En il rom dal servetsch sanitar coordinà èn ils stabiliments da malsauns
+obligads:
+a) da preparar organisaziuns per cas d'urgenza;
+b) da retschaiver e d'assister ils pazients che als vegnan attribuids;
+c) d'avair provisiuns da medicaments e da material sanitar.
+
+VII.
+Obligaziun da
+coordinaziun
+
+Coordinaziun d'ulteriurs servetschs
+
+Art. 32
+1
+La regenza relascha directivas per la coordinaziun d'ulteriurs servetschs,
+ordinada da la confederaziun, spezialmain per:
+a) la transmissiun e l'infurmaziun;
+b) il provediment ed il transport;
+c) la polizia;
+d) la protecziun AC;
+e) l'assistenza spirituala;
+f) il servetsch veterinar;
+g) la requisiziun.
+2
+En il rom dal preventiv metta il cussegl grond a disposiziun ils credits
+necessaris per quest intent.
+
+VIII. Provediment dal pajais
+Organisaziun e
+custs
+
+Art. 33 1)
+1
+Per exequir las incumbensas dal provediment economic dal pajais, delegadas da la confederaziun, è cumpetent l'uffizi designà da la regenza.
+2
+Mintga vischnanca designescha in responsabel per l'execuziun dal provediment economic dal pajais ch'è vegnì delegà ad ella.
+
+1) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
 
 8
 
-abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+1-7-2007
+
+Lescha davart l'agid en cas da catastrofas
+
+IX.
+
+630.100
+
+Protecziun dals bains culturals
+
+Art. 34
+1
+La protecziun dals bains culturals tras mesiras architectonicas, documen- Responsabladad e
+taras ed organisatoricas è chaussa dal possessur tant per ils agens bains cumpetenza
+sco er per ils bains affidads.
+2
+Il post cumpetent en il senn dal dretg federal è l'uffizi chantunal per la
+tgira da monuments.
+3
+Quel surveglia l'execuziun dal dretg federal e propona las mesiras necessarias a las instanzas cumpetentas.
+Art. 35
+1
+Scolaziun,
+La scolaziun dal persunal necessari sa drizza tenor ils artitgels 23 e 26.
+edifizis e
+2
+Per ses bains culturals movibels construescha il chantun refugis e per la contribuziuns
+protecziun dals ulteriurs bains culturals concepescha el in dispositiv.
+3
+Sche vischnancas construeschan communablamain refugis, è applitgabel
+l'artitgel 25.
+4
+Als custs ch'èn renconuschids da la confederaziun per mesiras per proteger ils bains culturals paja il chantun contribuziuns da 20 pertschient. Per
+mesiras documentaras po la contribuziun vegnir augmentada per
+maximalmain ulteriurs 20 pertschient.
+
+X.
+
+Persunas senza tetg e fugitivs
+
+Art. 36
+1
+Persunas senza tetg ston las vischnancas retschaiver ed assister tenor las Persunas senza
+tetg
+directivas dal chantun, e quai resguardond lur relaziuns da spazi.
+2
+Ils custs vegnan repartids tenor las prescripziuns federalas e chantunalas
+davart l'agid social.
+Art. 37
+1
+Fugitivs vegnan assistids tenor las directivas da la confederaziun. Sch'il Fugitivs
+chantun vegn obligà da retschaiver fugitivs, po el attribuir quels a las
+vischnancas resguardond lur relaziuns da spazi e suenter avair consultà las
+vischnancas.
+2
+Ils custs vegnan repartids tenor il dretg federal.
+
+1-7-2007
 
 9
 
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+630.100
+
+Lescha davart l'agid en cas da catastrofas
+
+XI.
+Disposiziuns
+penalas
+
+Art. 38
+1
+Tgi che n'observa betg las directivas e las ordinaziuns da las instanzas
+ch'èn cumpetentas tenor questa lescha u tenor ses relaschs executivs, vegn
+chastià cun arrest u cun multa 2).
+2
+Resalvadas restan las disposiziuns penalas da las leschas federalas respectivas.
+Art.
+
+Disposiziuns
+executivas
+
+Aboliziun dal
+dretg vertent
+
+Meds legals, disposiziuns penalas e finalas 1)
+
+38a 3)
+
+Art. 39 4)
+La regenza relascha las disposiziuns executivas necessarias per l'execuziun da questa lescha 5).
+Art. 40
+1
+Abolidas vegnan:
+a) la lescha introductiva dals 25 d'october 1964 tar la lescha federala davart la protecziun civila dals 23 da mars 1962 e tar la lescha federala
+davart la construcziun da protecziun civila dals 4 d'october 1963 (lescha chantunala davart la protecziun civila) 6);
+b) la lescha davart l'acquisiziun da faschadiras per la populaziun civila
+en cas da guerra dals 6 d'october 1963 7).
+2 8)
+La lescha per promover la tgira da malsauns dals 2 da december
+1979 9) vegn midada sco suonda:
+Art. 35
+abolì
+
+1) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+2) il chasti admissibel sa drizza tenor l'art. 4 al. 1 PP, DG 350.000 (mo pli multa)
+3) abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA);
+
+CUL 2006, FUC 3319; entrà en vigur il 1. da schaner 2007
+4) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+5) DG 630.120
+6) CUL 1964, 548, CUL 1982, 1041
+7) CUL 1964, 372
+8) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+9) DG 506.000
 
 10
 
-abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
+1-7-2007
+
+Lescha davart l'agid en cas da catastrofas
+
+630.100
+
+Art. 41
+La regenza metta en vigur questa lescha 1), sche la cumplettaziun da la Entrada en vigur
+constituziun chantunala cun in nov artitgel 43 – davart la quala i vegn votà
+a medem temp – vegn acceptada.
+
+1) messa en vigur cun CR dals 19 da zercladur 1989 per il 1. da schaner 1990
+
+1-7-2007
 
 11
-
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-
-12
-
-integraziun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-
-13
-
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-
-14
-
-abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-
-15
-
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-
-16
-
-abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-
-17
-
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-
-18
-
-CS 519.7
-
-19
-
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-
-20
-
-CS 520.1
-
-21
-
-CS 520.2
-
-22
-
-abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-
-23
-
-abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-
-24
-
-abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-
-25
-
-abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-
-26
-
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-
-27
-
-abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-
-28
-
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-
-29
-
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-
-30
-
-versiun tenor CCG dals 20 d'avrigl 2004, 743; M pertutgant l'examinaziun da las structuras e da las prestaziuns per
-sanar las finanzas dal chantun dals 13 da schaner 2004, 586; PCG 2003/2004, 761; mess en vigur cun CR dals 10
-d'avust 2004 per il 1. da settember 2004
-
-31
-
-versiun tenor CCG dals 20 d'avrigl 2004, 743; M pertutgant l'examinaziun da las structuras e da las prestaziuns per
-sanar las finanzas dal chantun dals 13 da schaner 2004, 586; PCG 2003/2004, 761; mess en vigur cun CR dals 10
-d'avust 2004 per il 1. da settember 2004
-
-32
-
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-
-33
-
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-
-34
-
-integraziun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-
-35
-
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-
-36
-
-DG 630.120
-
-37
-
-CUL 1964, 548, CUL 1982, 1041
-
-38
-
-CUL 1964, 372
-
-39
-
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 1
-
-40
-
-DG 506.000
-
-41
-
-messa en vigur cun CR dals 19 da zercladur 1989 per il 1. da schaner 1990
