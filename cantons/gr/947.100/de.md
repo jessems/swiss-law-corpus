@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "947.100"
 title: "Gesetz über das Berg- und Schneesportwesen"
 lang: "de"
-version: "2000-12-11"
-source: "https://www.lexfind.ch/tolv/39372/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/39374/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7715"
 format: "pdf"
 ---
@@ -110,8 +110,13 @@ Art.
 
 Beiträge
 
-Der Kanton kann im Sinne der Tourismusförderung Beiträge an die Aus- und Weiterbildung ausrichten. Das
+1 Der Kanton kann im Sinne der Tourismusförderung Beiträge an die Aus- und Weiterbildung ausrichten. Das
+
 Departement bestimmt im Einzelfall die Beiträge nach den Grundsätzen der Regierung.
+2
+
+2 Entscheide des Departementes können an die Regierung weitergezogen werden. Diese entscheidet endgültig.
+
 II.
 Art.
 
@@ -123,7 +128,6 @@ Strafmass
 1 Widerhandlungen gegen dieses Gesetz und die ergänzenden Erlasse werden mit Busse bis zu 2000 Franken, im
 
 Wiederholungsfalle bis zu 10000 Franken geahndet.
-
 2 In leichten Fällen kann ein Verweis erteilt werden.
 
 Art.
@@ -167,7 +171,7 @@ Art.
 
 Ausführungs-bestimmungen
 
-Die Regierung erlässt Ausführungsbestimmungen 2 . Sie legt insbesondere fest:
+Die Regierung erlässt Ausführungsbestimmungen 3 . Sie legt insbesondere fest:
 a)
 
 das Gelände, auf welchem die verschiedenen anerkannten Ausbildungen zur Tätigkeit berechtigen;
@@ -198,14 +202,14 @@ Art.
 
 Aufhebung bisherigen Rechts
 
-Das Gesetz über das Bergführer- und Skisportwesen vom 2. Juni 1991 3 wird aufgehoben.
+Das Gesetz über das Bergführer- und Skisportwesen vom 2. Juni 1991 4 wird aufgehoben.
 Art.
 
 17
 
 In-Kraft-Treten
 
-Die Regierung bestimmt den Zeitpunkt 4 des In-Kraft-Tretens dieses Gesetzes.
+Die Regierung bestimmt den Zeitpunkt 5 des In-Kraft-Tretens dieses Gesetzes.
 Endnoten
 1
 
@@ -213,12 +217,17 @@ B vom 14. Dezember 1999, 413, GRP 1999/2000, 939
 
 2
 
-BR 947.200
+Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3331, am 1. Januar
+2007 in Kraft getreten.
 
 3
 
-AGS 1991, 2494 undAGS 1995, 3413
+BR 947.200
 
 4
+
+AGS 1991, 2494 undAGS 1995, 3413
+
+5
 
 Mit RB vom 27. November 2001 auf den 11. Dezember 2000 in Kraft gesetzt.
