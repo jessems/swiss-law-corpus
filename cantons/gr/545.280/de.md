@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "545.280"
 title: "Reglement der Arbeitslosenkasse Graubünden"
 lang: "de"
-version: "1984-01-01"
-source: "https://www.lexfind.ch/tolv/44613/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/44615/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8293"
 format: "pdf"
 ---
@@ -24,19 +24,20 @@ Gestützt auf Artikel 1 des Einführungsgesetzes vom 4. Dezember 1983 2 zum Bund
 obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung führt der Kanton Graubünden, vertreten durch
 die Regierung, eine Arbeitslosenkasse mit Sitz in Chur.
 Art.
+1
 
 2
 
 Verantwortliche Personen
 
-1 Für die Kassenführung sind der Kassenleiter und das für eine ordnungsgemässe Verwaltung notwendige Personal
+3 Für die Kassenführung sind der Kassenleiter und das für eine ordnungsgemässe Verwaltung notwendige Personal
 
-verantwortlich. Zeichnungsberechtigt sind der Kassenleiter sowie weitere durch das Departement des Innern und der
-Volkswirtschaft bestimmte Funktionäre.
+verantwortlich. Zeichnungsberechtigt sind der Kassenleiter sowie weitere durch das Departement für Volkswirtschaft und
+Soziales bestimmte Funktionäre.
 2 Die Wahl und das Arbeitsverhältnis der verantwortlichen Kassenfunktionäre richtet sich nach den Bestimmungen der
 
 grossrätlichen Verordnung vom 29. November 1951 über das Dienstverhältnis der Funktionäre des Kantons Graubünden
-(Personalverordnung). 3
+(Personalverordnung). 4
 3 Die für die Kassenführung verantwortlichen Personen vertreten den Träger in allen Kassenangelegenheiten nach
 
 aussen in verbindlicher Weise.
@@ -69,8 +70,8 @@ Art.
 Inkrafttreten und Aufhebung des bisherigen Reglements
 
 Dieses Reglement tritt nach der Genehmigung durch das Bundesamt für Industrie, Gewerbe und Arbeit auf den
-Zeitpunkt des Inkrafttretens 4 des AVIG in Kraft. Das Reglement der Arbeitslosenkasse Graubünden vom 27. Juni
-1977 5 wird dadurch aufgehoben.
+Zeitpunkt des Inkrafttretens 5 des AVIG in Kraft. Das Reglement der Arbeitslosenkasse Graubünden vom 27. Juni
+1977 6 wird dadurch aufgehoben.
 Endnoten
 1
 
@@ -82,12 +83,16 @@ BR 545.250
 
 3
 
-BR 170.400
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4298; am 1. Januar 2007 in Kraft getreten
 
 4
 
-In Kraft seit 1. Januar 1984
+BR 170.400
 
 5
+
+In Kraft seit 1. Januar 1984
+
+6
 
 AGS 1977, 172
