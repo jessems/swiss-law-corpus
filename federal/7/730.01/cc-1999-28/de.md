@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/28"
 title: "Energieverordnung vom 7. Dezember 1998 (EnV)"
 short: "EnV"
 lang: "de"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20060701-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Energieverordnung
 730.01
 
 (EnV)
-vom 7. Dezember 1998 (Stand am 27. Juni 2006)
+vom 7. Dezember 1998 (Stand am 12. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 16 Absatz 1 des Energiegesetzes vom 26. Juni 19981
@@ -1040,27 +1040,18 @@ nahmen des Gesetzes und seiner Ausführungserlasse Aufträge an Dritte erteilen.
 
 erforderlichen Daten und Unterlagen zur Verfügung.
 
-6. Kapitel: Gebühren und Strafbestimmung
-Art. 27
+6. Kapitel: Strafbestimmungen21
+Art. 2722
+Art. 2823
 
-Gebühren
-
-1 Für die Verfügung von Massnahmen im Zusammenhang mit der nachträglichen
-
-Kontrolle (Art. 22) erhebt das Bundesamt eine Gebühr nach Zeitaufwand und
-Schwierigkeitsgrad (100–130 Fr. pro Stunde).21
-2 Auslagen (Spesen, Fotokopien usw.) werden zusätzlich in Rechnung gestellt.
-
-Art. 2822
-
-Strafbestimmung
+...24
 
 Nach Artikel 28 des Gesetzes wird bestraft, wer vorsätzlich oder fahrlässig:
 a.
 
 Anlagen und Geräte unrechtmässig in Verkehr bringt (Art. 10);
 
-b.23
+b.25
 
 nicht oder unrechtmässig angibt (Art. 11):
 1. bei Anlagen, Fahrzeugen und Geräten den Energieverbrauch,
@@ -1068,8 +1059,8 @@ nicht oder unrechtmässig angibt (Art. 11):
 Diesel als Treibstoff die Angabe zum Partikelfilter,
 3. bei Geräten nach Artikel 11 Absatz 1 Buchstabe b–d zusätzlich zu Ziffer 1 die dort genannten Wirkungen;
 
-c.24 die Kennzeichnungspflicht nicht erfüllt (Art. 1a);
-d.25 die Informationspflicht nicht erfüllt (Art. 1b).
+c.26 die Kennzeichnungspflicht nicht erfüllt (Art. 1a);
+d.27 die Informationspflicht nicht erfüllt (Art. 1b).
 
 7. Kapitel: Schlussbestimmungen
 Art. 29
@@ -1080,15 +1071,22 @@ Art. 29
 
 zenten kann von beiden Parteien nach Ablauf von einem Jahr nach Inkrafttreten dieser Verordnung eine Anpassung an die Anforderungen von Artikel 7 des Gesetzes
 und dieser Verordnung verlangt werden.
+
 21
 22
 23
 24
 25
+26
+27
 
-Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4709).
+Fassung gemäss Anhang 2 Ziff. 2 der Gebührenverordnung BFE vom 22. Nov. 2006,
+in Kraft seit 1. Jan. 2007 (SR 730.05).
+Aufgehoben durch Anhang 2 Ziff. 2 der Gebührenverordnung BFE vom 22. Nov. 2006,
+mit Wirkung seit 1. Jan. 2007 (SR 730.05).
 Fassung gemäss Ziff. I der V vom 7. Dez. 2001 (AS 2002 181).
+Aufgehoben durch Anhang 2 Ziff. 2 der Gebührenverordnung BFE vom 22. Nov. 2006,
+mit Wirkung seit 1. Jan. 2007 (SR 730.05).
 Fassung gemäss Ziff. I der V vom 9. Juni 2006 (AS 2006 2411).
 Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4709).
@@ -1113,11 +1111,11 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Energienutzungsverordnung vom 22. Januar 199226;
+die Energienutzungsverordnung vom 22. Januar 199228;
 
 b.
 
-die Verordnung vom 18. Dezember 199527 über die Absenkung des spezifischen Treibstoffverbrauchs von Personenwagen.
+die Verordnung vom 18. Dezember 199529 über die Absenkung des spezifischen Treibstoffverbrauchs von Personenwagen.
 
 Art. 31
 
@@ -1126,8 +1124,8 @@ Inkrafttreten
 1 Diese Verordnung tritt mit Ausnahme des Artikels 17 am 1. Januar 1999 in Kraft.
 2 Artikel 17 tritt am 1. Januar 2000 in Kraft.
 
-26
-27
+28
+29
 
 16
 
@@ -1138,7 +1136,7 @@ Inkrafttreten
 
 Verordnung
 
-Anhang 1.128
+Anhang 1.130
 (Art. 7 Abs. 1, 10 Abs. 1–4, 11 Abs. 1 und 3, 21a Abs. 1 Bst. c)
 
 Anforderungen für das Inverkehrbringen
@@ -1217,7 +1215,7 @@ max. zulässige Wärmeverluste in kWh in 24 h
 
 a
 
-28
+30
 
 Zwischengrössen sind linear zu interpolieren.
 Der tatsächliche Inhalt darf den Nenninhalt um max. 5 % unterschreiten.
@@ -1305,7 +1303,7 @@ Interesse besteht, geheim gehalten werden.
 
 7.1
 
-Für die unter Ziffer 1.1 aufgeführten Anlagen und Geräte, die vor Inkrafttreten dieser Verordnung auf den Markt gekommen sind, gelten die Anforderungen und das Verfahren für die Zulassung nach der Energienutzungsverordnung vom 22. Januar 199229.
+Für die unter Ziffer 1.1 aufgeführten Anlagen und Geräte, die vor Inkrafttreten dieser Verordnung auf den Markt gekommen sind, gelten die Anforderungen und das Verfahren für die Zulassung nach der Energienutzungsverordnung vom 22. Januar 199231.
 
 7.2
 
@@ -1313,7 +1311,7 @@ Artikel 10 Absatz 2 gilt nicht für die unter Ziffer 1.1 aufgeführten Anlagen
 und Geräte, für die eine Zulassung nach der Energienutzungsverordnung
 vom 22. Januar 1992 erteilt worden ist.
 
-29
+31
 
 [AS 1992 397, 1993 2366, 1994 1168 1839, 1995 2760, 1996 2243 Ziff. I 64]
 
@@ -1323,7 +1321,7 @@ vom 22. Januar 1992 erteilt worden ist.
 
 Energie
 
-Anhang 1. 230
+Anhang 1. 232
 (Art. 7 Abs. 1 und 2, 10 Abs. 1–4, 11 Abs. 1, 21a Abs. 1 Bst. c)
 
 Anforderungen an das Inverkehrbringen von netzbetriebenen
@@ -1348,7 +1346,7 @@ vom Anwendungsbereich dieses Anhangs ausgenommen.
 Anforderungen für das Inverkehrbringen
 Die Voraussetzungen für das Inverkehrbringen entsprechen der Richtlinie
 96/57/EG des Europäischen Parlaments und des Rates vom 3. September
-199631 über Anforderungen im Hinblick auf die Energieeffizienz von elektrischen Haushaltskühl- und -gefriergeräten und entsprechenden Kombinationen.
+199633 über Anforderungen im Hinblick auf die Energieeffizienz von elektrischen Haushaltskühl- und -gefriergeräten und entsprechenden Kombinationen.
 
 3.
 
@@ -1363,9 +1361,9 @@ Die Konformitätserklärung muss folgende Angaben enthalten:
 a. Namen und Adresse des Herstellers oder seines in der Schweiz niedergelassenen Vertreters;
 b. eine Beschreibung des Gerätes;
 
-30
+32
 
-31
+33
 
 20
 
@@ -1434,10 +1432,10 @@ Angabe des Energieverbrauchs und Kennzeichnung
 
 Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen
 gemäss:
-a. der Richtlinie 92/75/EWG des Rates vom 22. September 199232 über
+a. der Richtlinie 92/75/EWG des Rates vom 22. September 199234 über
 die Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
-b. der Richtlinie 94/2/EG der Kommission vom 21. Januar 199433 zur
+b. der Richtlinie 94/2/EG der Kommission vom 21. Januar 199435 zur
 Durchführung der Richtlinie 92/75/EWG des Rates betreffend die
 Energieetikettierung für elektrische Haushaltskühl- und -gefriergeräte
 sowie deren Kombinationen in der Fassung der Richtlinie 2003/66/EG.
@@ -1453,8 +1451,8 @@ der Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt, Bedienungsanleit
 Übergangsregelung
 Geräte, die die Anforderungen dieses Anhanges nicht erfüllen, sind spätestens bis zum 31. Dezember 2002 vom Markt zu nehmen.
 
-32
-33
+34
+35
 
 22
 
@@ -1470,9 +1468,9 @@ technische Regeln (switec), Mühlebachstr. 54, 8008 Zürich, bezogen werden.
 
 Verordnung
 
-Anhang 2.134
+Anhang 2.136
 
-34
+36
 
 Aufgehoben durch Ziff. II Abs. 1 der V vom 4. Sept. 2002 (AS 2002 3005).
 
@@ -1482,9 +1480,9 @@ Aufgehoben durch Ziff. II Abs. 1 der V vom 4. Sept. 2002 (AS 2002 3005).
 
 Energie
 
-Anhänge 2.2 und 2.335
+Anhänge 2.2 und 2.337
 
-35
+37
 
 24
 
@@ -1494,7 +1492,7 @@ Aufgehoben durch Ziff. II Abs. 2 der V vom 7. Dez. 2001 (AS 2002 181).
 
 Verordnung
 
-Anhang 3.136
+Anhang 3.138
 (Art. 7 Abs. 1 und 2, 11 Abs. 1)
 
 Angabe des Energieverbrauchs und der Geräteeigenschaften
@@ -1523,14 +1521,14 @@ Angaben und Kennzeichnung
 
 Die Angabe des Energieverbrauchs, der Wasch- und Schleuderwirkung
 sowie die Kennzeichnung erfolgen gemäss:
-a. der Richtlinie 92/75/EWG des Rates vom 22. September 199237 über
+a. der Richtlinie 92/75/EWG des Rates vom 22. September 199239 über
 die Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
-b. der Richtlinie 95/12/EG der Kommission vom 23. Mai 199538 zur
+b. der Richtlinie 95/12/EG der Kommission vom 23. Mai 199540 zur
 Durchführung der Richtlinie 92/75/EWG des Rates betreffend die
 Energieetikettierung für elektrische Haushaltswaschmaschinen in der
 Fassung der Richtlinie 96/89/EG der Kommission vom 17. Dezember
-199639.
+199641.
 
 2.2
 
@@ -1539,11 +1537,11 @@ die Energieetikette an den Ausstellungsexemplaren der genannten Geräte,
 auf der Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt,
 Bedienungsanleitung usw.) erscheint.
 
-36
-
-37
 38
+
 39
+40
+41
 
 Eingefügt durch Ziff. II Abs. 1 der V vom 7 Dez. 2001 (AS 2002 181). Bereinigt durch
 Ziff. I Abs. 1 der V vom 19. Nov. 2003 (AS 2003 4747) und Ziff. II Abs. 1 der V vom
@@ -1580,7 +1578,7 @@ bis zum 31. Dezember 2002 vom Markt zu nehmen.
 
 Verordnung
 
-Anhang 3.240
+Anhang 3.242
 (Art. 7 Abs. 1 und 2, 11 Abs. 1)
 
 Angabe des Energieverbrauchs von Haushaltswäschetrocknern
@@ -1605,10 +1603,10 @@ Angabe des Energieverbrauchs und Kennzeichnung
 
 Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen
 gemäss:
-a. der Richtlinie 92/75/EWG des Rates vom 22. September 199241 über
+a. der Richtlinie 92/75/EWG des Rates vom 22. September 199243 über
 die Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
-b. der Richtlinie 95/13/EG der Kommission vom 23. Mai 199542 zur
+b. der Richtlinie 95/13/EG der Kommission vom 23. Mai 199544 zur
 Durchführung der Richtlinie 92/75/EWG des Rates betreffend die
 Energieetikettierung für elektrische Haushaltswäschetrockner.
 
@@ -1625,9 +1623,9 @@ Energietechnisches Prüfverfahren
 Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1 genannten
 Geräte werden entsprechend der europäischen Norm EN 61121 gemessen.
 
-40
-41
 42
+43
+44
 
 Eingefügt durch Ziff. II Abs. 1 der V vom 7 Dez. 2001 (AS 2002 181). Bereinigt durch
 Ziff. I Abs. 1 der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4747).
@@ -1656,7 +1654,7 @@ bis zum 31. Dezember 2002 vom Markt zu nehmen.
 
 Verordnung
 
-Anhang 3.343
+Anhang 3.345
 (Art. 7 Abs. 1 und 2, 11 Abs. 1)
 
 Angabe des Energieverbrauchs von Haushaltslampen
@@ -1693,12 +1691,12 @@ Angabe des Energieverbrauchs und Kennzeichnung
 
 Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen
 gemäss:
-a. der Richtlinie 92/75/EWG des Rates vom 22. September 199244 über
+a. der Richtlinie 92/75/EWG des Rates vom 22. September 199246 über
 die Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
 
-43
-44
+45
+46
 
 Eingefügt durch Ziff. II Abs. 1 der V vom 7 Dez. 2001 (AS 2002 181). Bereinigt durch
 Ziff. I Abs. 1 der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4747).
@@ -1720,7 +1718,7 @@ b.
 
 3.
 
-der Richtlinie 98/11/EG der Kommission vom 27. Januar 199845 zur
+der Richtlinie 98/11/EG der Kommission vom 27. Januar 199847 zur
 Durchführung der Richtlinie 92/75/EWG des Rates betreffend die
 Energieetikettierung für Haushaltslampen (Beleuchtungsquellen).
 
@@ -1737,7 +1735,7 @@ Geräte werden entsprechend der europäischen Norm EN 50285 gemessen.
 Geräte, die die Anforderungen dieses Anhangs nicht erfüllen, sind spätestens
 bis zum 31. Dezember 2002 vom Markt zu nehmen.
 
-45
+47
 
 30
 
@@ -1751,7 +1749,7 @@ technische Regeln (switec), Mühlebachstr. 54, 8008 Zürich, bezogen werden.
 
 Verordnung
 
-Anhang 3.446
+Anhang 3.448
 (Art. 7 Abs. 1 und 2, 11 Abs. 1)
 
 Angabe des Energieverbrauchs und der Geräteeigenschaften
@@ -1776,12 +1774,12 @@ Angaben und Kennzeichnung
 2.1
 
 Die Angabe des Energieverbrauchs, der Reinigungs- und der Trockenwirkung sowie die Kennzeichnung erfolgen gemäss:
-a. der Richtlinie 92/75/EWG des Rates vom 22. September 199247 über
+a. der Richtlinie 92/75/EWG des Rates vom 22. September 199249 über
 die Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
-b. der Richtlinie 97/17/EG der Kommission vom 16. April 199748 zur
+b. der Richtlinie 97/17/EG der Kommission vom 16. April 199750 zur
 Durchführung der Richtlinie 92/75/EWG des Rates betreffend die
-Energieetikettierung für elektrische Haushaltsgeschirrspüler in der Fassung der Richtlinie 99/9/EG der Kommission vom 26. Februar 199949.
+Energieetikettierung für elektrische Haushaltsgeschirrspüler in der Fassung der Richtlinie 99/9/EG der Kommission vom 26. Februar 199951.
 
 2.2
 
@@ -1789,11 +1787,11 @@ Wer Haushaltsgeschirrspüler in Verkehr bringt, muss dafür sorgen, dass die
 Energieetikette an den Ausstellungsexemplaren der genannten Geräte, auf
 der Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt, Bedienungsanleitung usw.) erscheint.
 
-46
-
-47
 48
+
 49
+50
+51
 
 Eingefügt durch Ziff. II Abs. 1 der V vom 7 Dez. 2001 (AS 2002 181). Bereinigt durch
 Ziff. I Abs. 1 der V vom 19. Nov. 2003 (AS 2003 4747) und Ziff. II Abs. 1 der V vom
@@ -1830,7 +1828,7 @@ bis zum 31. Dezember 2002 vom Markt zu nehmen.
 
 Verordnung
 
-Anhang 3.550
+Anhang 3.552
 (Art. 7 Abs. 1 und 2, 11 Abs. 1)
 
 Angabe des Energieverbrauchs und der Geräteeigenschaften
@@ -1856,10 +1854,10 @@ Angaben und Kennzeichnung
 2.1
 
 Die Angabe des Energieverbrauchs und der Waschwirkung sowie die Kennzeichnung erfolgen gemäss:
-a. der Richtlinie 92/75/EWG des Rates vom 22. September 199251 über
+a. der Richtlinie 92/75/EWG des Rates vom 22. September 199253 über
 die Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
-b. der Richtlinie 96/60/EG der Kommission vom 19. September 199652
+b. der Richtlinie 96/60/EG der Kommission vom 19. September 199654
 zur Durchführung der Richtlinie 92/75/EWG des Rates betreffend die
 Energieetikettierung für kombinierte Haushalts-Wasch-Trockenautomaten.
 
@@ -1869,10 +1867,10 @@ Wer kombinierte Haushalts-Wasch-Trockenautomaten in Verkehr bringt,
 muss dafür sorgen, dass die Energieetikette an den Ausstellungsexemplaren
 der genannten Geräte, auf der Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt, Bedienungsanleitung usw.) erscheint.
 
-50
-
-51
 52
+
+53
+54
 
 Eingefügt durch Ziff. II Abs. 1 der V vom 7 Dez. 2001 (AS 2002 181). Bereinigt durch
 Ziff. I Abs. 1 der V vom 19. Nov. 2003 (AS 2003 4747) und Ziff. II Abs. 1 der V vom
@@ -1908,7 +1906,7 @@ bis zum 31. Dezember 2002 vom Markt zu nehmen.
 
 Verordnung
 
-Anhang 3.653
+Anhang 3.655
 (Art. 7 Abs. 1 und 2, 11 Abs. 1 und 2)
 
 Angaben des Treibstoffverbrauchs und der CO2-Emissionen
@@ -1950,7 +1948,7 @@ mit diesen Gemischen betrieben werden können, die CO2-Emissionen differenziert 
 
 2.1.2.1 Der zu diesem Zeitpunkt geltende biogene Treibstoffanteil des entsprechenden Treibstoffgemischs ist gemäss den Figuren 2–4 sowie 6–8 mit dem Prozentwert anzugeben. Die CO2-Emissionen inklusive deren Durchschnittswert sind in Gramm pro Kilometer anzugeben.
 
-53
+55
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 4. Sept. 2002 (AS 2002 3005). Fassung gemäss
 Ziff. II Abs. 2 der V vom 9. Juni 2006 (AS 2006 2411).
@@ -1999,14 +1997,14 @@ Nullgewicht (600 kg)
 
 mF:
 
-Fahrzeugleergewicht gemäss Artikel 7 Absatz 1 der Verordnung vom 19. Juni 199554 über die technischen Anforderungen an Strassenfahrzeuge (VTS) in kg
+Fahrzeugleergewicht gemäss Artikel 7 Absatz 1 der Verordnung vom 19. Juni 199556 über die technischen Anforderungen an Strassenfahrzeuge (VTS) in kg
 
 Für die Verbrauchs- und Leergewichtsdaten (mv und mF) ist die Typengenehmigung des entsprechenden Modells massgebend. Sind unter der gleichen Typengenehmigung mehrere Modellversionen/-varianten mit einem
 Leergewichtsbereich aufgeführt, so wird die Bewertungszahl – unterschieden nach Getriebeart (manuell, automatisch, stufenlos) sowie nach Gangzahl
 – auf Grundlage des jeweils höchsten Verbrauchs und des höchsten Leergewichts ermittelt. Die ermittelten Bewertungszahlen respektive Energieeffizienz-Kategorien gelten in diesem Fall für alle auf der Typengenehmigung geführten Modellversionen/-varianten derselben Getriebeart. Die zur
 Umrechnung von Litern (Diesel, Benzin) resp. m3 (Erdgas CNG) in Kilogramm verwendete Dichte beträgt:
 
-54
+56
 
 36
 
@@ -2021,9 +2019,9 @@ Verordnung
 –
 2.2.3
 
-745 kg/m3 für Benzin55;
-829 kg/m3 für Diesel56;
-0,654 kg/m3 für Erdgas CNG57.
+745 kg/m3 für Benzin57;
+829 kg/m3 für Diesel58;
+0,654 kg/m3 für Erdgas CNG59.
 
 Die Fahrzeuge werden entsprechend ihrer Bewertungszahl in eine der sieben
 Energieeffizienz-Kategorien A, B, C, D, E, F, G gemäss den folgenden
@@ -2082,9 +2080,9 @@ Alle Zahlen werden auf die zweite Stelle nach dem Komma gerundet.
 Modelle mit identischer Bewertungszahl werden jeweils der gleichen Energieeffizienz-Kategorie zugeordnet.
 Das Departement legt die Grenzen der Energieeffizienz-Kategorien fest. Es
 überprüft sie alle zwei Jahre und bestimmt sie gegebenenfalls gestützt auf
-55
-56
 57
+58
+59
 
 Gemäss einer Messung der Eidg. Materialprüfungsanstalt für das Bundesamt für Energie
 1998
@@ -2158,7 +2156,7 @@ Die Gestaltung richtet sich nach Ziffer 6.3.
 Energietechnisches Prüfverfahren
 
 Der Treibstoffverbrauch und die CO2-Emissionen der Personenwagen werden nach
-Artikel 97 Absatz 5 VTS58 gemessen.
+Artikel 97 Absatz 5 VTS60 gemessen.
 
 5
 5.1
@@ -2192,7 +2190,7 @@ nach dem Komma;
 e. CO2-Emissionen in Gramm pro Kilometer;
 f. Energieeffizienz-Kategorie.
 
-58
+60
 
 SR 741.41
 
@@ -2975,7 +2973,7 @@ Für die CO2-Emissionen ist folgender Text zu verwenden: «CO2-Emissionen: x g/k
 
 Energie
 
-Anhang 3.759
+Anhang 3.761
 (Art. 7 Abs. 1 und 2; 11 Abs. 1 und 2)
 
 Angabe des Energieverbrauchs von Elektrobacköfen
@@ -3003,10 +3001,10 @@ Angabe des Energieverbrauchs und Kennzeichnung
 
 Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen
 gemäss:
-a. der Richtlinie 92/75/EWG des Rates vom 22. September 199260 über die
+a. der Richtlinie 92/75/EWG des Rates vom 22. September 199262 über die
 Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
-b. der Richtlinie 2002/40/EG der Kommission vom 8. Mai 200261 zur
+b. der Richtlinie 2002/40/EG der Kommission vom 8. Mai 200263 zur
 Durchführung der Richtlinie 92/75/EWG des Rates betreffend die
 Energieetikettierung für Elektrobacköfen.
 
@@ -3015,9 +3013,9 @@ Energieetikettierung für Elektrobacköfen.
 Wer Elektrobacköfen in Verkehr bringt, muss dafür sorgen, dass die Energieetikette an den Ausstellungsexemplaren der genannten Geräte, auf der
 Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt, Bedienungsanleitung usw.) erscheint.
 
-59
-60
 61
+62
+63
 
 50
 
@@ -3052,7 +3050,7 @@ bis zum 30. Juni 2004 vom Markt zu nehmen.
 
 Energie
 
-Anhang 3.862
+Anhang 3.864
 (Art. 7 Abs. 1 und 2, 11 Abs. 1 und 2)
 
 Angabe des Energieverbrauchs von Raumklimageräten
@@ -3080,10 +3078,10 @@ Angabe des Energieverbrauchs und Kennzeichnung
 
 Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen
 gemäss:
-a. der Richtlinie 92/75/EWG des Rates vom 22. September 199263 über
+a. der Richtlinie 92/75/EWG des Rates vom 22. September 199265 über
 die Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
-b. der Richtlinie 2002/31/EG der Kommission vom 22. März 200264 zur
+b. der Richtlinie 2002/31/EG der Kommission vom 22. März 200266 zur
 Durchführung der Richtlinie 92/75/EWG des Rates betreffend die
 Energieetikettierung für Raumklimageräte.
 
@@ -3092,9 +3090,9 @@ Energieetikettierung für Raumklimageräte.
 Wer Raumklimageräte in Verkehr bringt, muss dafür sorgen, dass die Energieetikette an den Ausstellungsexemplaren der genannten Geräte, auf der
 Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt, Bedienungsanleitung usw.) erscheint.
 
-62
-63
 64
+65
+66
 
 52
 
@@ -3130,7 +3128,7 @@ zum 31. Dezember 2006 vom Markt zu nehmen.
 
 Energie
 
-Anhang 465
+Anhang 467
 (Art. 1c)
 
 Anforderungen an die Elektrizitätsbuchhaltung
@@ -3173,7 +3171,7 @@ Nicht überprüfbare Energieträger
 a
 b
 
-65
+67
 
 54
 
