@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "550.400"
 title: "Legge sulle attività private di investigazione e di sorveglianza"
 lang: "it"
-version: "2004-11-12"
-source: "https://www.lexfind.ch/tolv/110605/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/110608/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20652"
 format: "pdf"
 ---
@@ -82,13 +82,14 @@ responsabilità dello Stato.
 Rifiuto dell’autorizzazione
 1L’autorizzazione è rifiutata a chi non adempie le condizioni della presente legge.
 Art. 812)
-2L’autorizzazione è in ogni caso riﬁutata a chi è stato condannato per reati intenzionali e la cui pena non è
-ancora stata cancellata dal casellario giudiziale e a chi, per i suoi precedenti, non presenta suﬃcienti
-garanzie per un corretto adempimento delle sue attività.
+2
+L’autorizzazione è in ogni caso riﬁutata a chi è stato condannato per reati intenzionali e la cui pena non è
+ancora stata eliminata dal casellario giudiziale e a chi, per i suoi precedenti, non presenta suﬃcienti
+garanzie per un corretto adempimento delle sue attività.13)
 3L’autorizzazione può essere rifiutata alle persone in possesso di attestati di carenza beni.
 Revoca dell’autorizzazione
 1Il Dipartimento revoca temporaneamente o definitivamente l’autorizzazione:
-Art. 913)
+Art. 914)
 a) quando il titolare non soddisfi più alle condizioni previste per il rilascio dell’autorizzazione;
 b)
 quando ripetutamente o in modo grave egli contravvenga alle norme della presente legge o del
@@ -97,14 +98,14 @@ c) quando uno o più dei dipendenti o collaboratori violi gravemente o ripetutam
 regolamenti applicabili.
 2La revoca temporanea o definitiva dell’autorizzazione è pubblicata sul Foglio ufficiale.
 Estinzione dell’autorizzazione
-Art. 1014)
+Art. 1015)
 L’autorizzazione si estingue:
 a) con la morte del titolare o lo scioglimento della persona giuridica;
 b) con la rinuncia del titolare;
 c) con la revoca definitiva.
 Personale in prova
 1Le agenzie private di sorveglianza o le agenzie di trasporto valori, previa notiﬁca al
-Art. 1115)
+Art. 1116)
 Dipartimento e alla Polizia cantonale, possono sottoporre i candidati ad un periodo di prova non superiore a
 15 giorni.
 2Alla notifica deve essere allegato l’estratto del casellario giudiziale del candidato.
@@ -114,14 +115,14 @@ richiesta secondo l’art. 3.
 Dipartimento.
 Personale di altri Cantoni
 1Le agenzie private di sorveglianza o le agenzie di trasporto valori operanti sul territorio
-Art. 1216)
+Art. 1217)
 cantonale possono in casi eccezionali assumere personale in possesso di un’autorizzazione rilasciata da
 altro Cantone.
 2Il trasferimento definitivo di tale personale non soggiace alla condizione stabilita dall’art. 5 cpv. 2.
 3Il regolamento d’applicazione fissa le condizioni e la procedura.
 Personale avventizio e/o straniero
 1Il personale non autorizzato, segnatamente straniero, impiegato per la sorveglianza di
-Art. 1317)
+Art. 1318)
 manifestazioni occasionali, deve essere notiﬁcato alla Polizia cantonale almeno 15 giorni prima da parte
 degli organizzatori.
 2L’art. 22 si applica pure agli organizzatori, anche se il personale di sorveglianza non è da loro direttamente
@@ -129,11 +130,11 @@ impiegato.
 3Sono riservate le disposizioni della legislazione in materia di stranieri.
 
 Agenzie di trasporto valori straniere
-Art. 1418)19) Le agenzie di trasporto di valori straniere possono accedere al territorio cantonale, purché alla
+Art. 1419)20) Le agenzie di trasporto di valori straniere possono accedere al territorio cantonale, purché alla
 scorta provveda personale autorizzato ad operare nel nostro Cantone.
 Scorte
 1La Polizia cantonale autorizza la scorta adeguata a persone o valori in transito sul territorio
-Art. 1520)
+Art. 1521)
 cantonale.
 2In casi giustiﬁcati tale autorizzazione può estendersi al porto d’arma di breve durata, qualora ciò sia
 conforme ai criteri della legislazione in materia d’armi.
@@ -141,7 +142,7 @@ TITOLO III
 Degli obblighi dei titolari di autorizzazione
 Rapporti con le autorità
 1I titolari di un’autorizzazione non devono ostacolare il compito dell’autorità giudiziaria e della
-Art. 1621)
+Art. 1622)
 Polizia.
 2Qualora abbiano notizia di un crimine o di un delitto di azione pubblica devono avvisare immediatamente il
 Procuratore pubblico o la Polizia cantonale.
@@ -153,30 +154,30 @@ investigazione, o su richiesta della Polizia o d’uﬃcio, può esigere dall’
 nome del mandante, indipendentemente dall’esistenza di un procedimento penale.
 Collaborazione
 1Il personale in uniforme delle agenzie private di sorveglianza può collaborare, se così
-Art. 1722)
+Art. 1723)
 richiesto, con le autorità cantonali e comunali per disciplinare il traﬃco o le manifestazioni e per svolgere
 servizi o funzioni particolari.
 2Sono riservate le forme di collaborazione previste da altre leggi.
 Perquisizioni personali
 1La Polizia cantonale può autorizzare le agenzie private di sorveglianza ad eseguire
-Art. 1823)
+Art. 1824)
 perquisizioni di persone sospette o la perquisizione di persone che accedono a manifestazioni dove
 possono temersi atti di violenza.
 2La perquisizione è volta in particolare all’accertamento del porto abusivo di armi, munizioni ed altri oggetti
 contundenti.
 Sequestro
 1Gli oggetti di cui all’art. 18 cpv. 2 sono immediatamente sequestrati dal personale delle
-Art. 1924)
+Art. 1925)
 agenzie private di sorveglianza.
 2La Polizia cantonale è immediatamente informata del sequestro e procede al dissequestro o alle formali
 denunce per consentire la confisca nei casi previsti dalla legge.
 Designazioni
-Art. 2025)
+Art. 2026)
 Il titolare dell’autorizzazione non può aggiungere al proprio nome delle designazioni della sua
 attività che possono ingenerare confusioni o far presumere che egli rappresenti l’Autorità pubblica o sia in
 rapporto con la polizia.
 Armi e apparecchiature
-Art. 2126)
+Art. 2127)
 Il porto e l’uso delle armi da parte di titolari di autorizzazioni, nonché l’installazione e l’impiego
 di apparecchiature particolari per l’esercizio dell’attività, sono consentiti nel limite del Codice penale
 svizzero e delle leggi speciali applicabili.
@@ -184,9 +185,9 @@ TITOLO IV
 Penalità e ricorsi
 Penalità
 1
-Art. 2227)
+Art. 2228)
 Chiunque viola le disposizioni della presente legge e del regolamento di applicazione è punito
-con la multa sino a fr. 20'000.-- secondo la Legge di procedura per le contravvenzioni.28)
+con la multa sino a fr. 20'000.-- secondo la Legge di procedura per le contravvenzioni.29)
 2
 
 2
@@ -197,14 +198,14 @@ gravità dei fatti o un’altra adeguata garanzia.
 Sono riservate altre sanzioni penali.
 Ricorsi
 1Contro le decisioni prese dal Dipartimento in applicazione della presente legge è ammesso
-Art. 2329)
+Art. 2330)
 ricorso al Consiglio di Stato, secondo le norme della legge di procedura per le cause amministrative.
 2Il ricorso non ha effetto sospensivo.
 TITOLO V
 Norme transitorie e finali
 Regolamento di applicazione
 1Il Consiglio di Stato promulga le norme d’applicazione e designa il Dipartimento competente.
-Art. 2430)
+Art. 2431)
 2In particolare mediante regolamento stabilisce:
 a) gli importi minimi delle prestazioni assicurative secondo il contratto di assicurazione di responsabilità
 civile;
@@ -219,15 +220,15 @@ f) il rilascio della tessera di legittimazione ai titolari di un’autorizzazion
 g) le attività per le quali è sufficiente la notifica;
 h) ulteriori dettami di correttezza nei rapporti di titolari di un’autorizzazione con i terzi e le autorità.
 Norme transitorie
-Art. 2531)
+Art. 2532)
 Gli enti morali e le singole persone, esercitanti le attività disciplinate dalle presenti disposizioni,
 sono tenuti ad adeguarsi alle nuove norme e chiedere l’autorizzazione entro 6 mesi dall’entrata in vigore
 della presente legge.
 Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
-Art. 2632)
+Art. 2633)
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data dell’entrata in vigore. 33)
+2Il Consiglio di Stato ne fissa la data dell’entrata in vigore. 34)
 N.B. NORMA TRANSITORIA:
 - BU 1991, 223 (11 marzo 1991)
 1Le persone giuridiche o le singole persone esercitanti le attività sancite dall’art. 1 devono richiedere
@@ -288,11 +289,11 @@ Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
 
 13)
 
-Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 17.
 
 14)
 
-Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
 
 15)
 
@@ -312,11 +313,11 @@ Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
 
 19)
 
-Norma transitoria: v. BU 1991, 223 art. 2; testo completo, nota a fine legge.
+Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
 
 20)
 
-Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+Norma transitoria: v. BU 1991, 223 art. 2; testo completo, nota a fine legge.
 
 21)
 
@@ -336,7 +337,7 @@ Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
 
 25)
 
-Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
 
 26)
 
@@ -344,28 +345,32 @@ Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 199
 
 27)
 
-Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
 
 28)
 
-Cpv. modificato dal DL 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 387.
+Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
 
 29)
 
-Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+Cpv. modificato dal DL 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 387.
 
 30)
 
-Numero dell’art. e testo modificati dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
 
 31)
 
-Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+Numero dell’art. e testo modificati dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
 
 32)
 
 Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
 
 33)
+
+Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+
+34)
 
 Entrata in vigore: 1° gennaio 1977 - BU 1976, 373.
