@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "571.110"
 title: "Gesundheitsverordnung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/83798/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/83801/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16971"
 format: "pdf-layout"
 ---
@@ -359,7 +359,7 @@ Verschreibungspflichtige Arzneimittel dürfen nur durch Ärztinnen und Ärzte, Z
 
 <sup>2</sup> Die Behandlung hat sich nach den anerkannten Berufsgrundsätzen, der Verhältnismässigkeit und der Wirtschaftlichkeit zu richten.
 
-###### § 39 2. Selbstbestimmung – a) Grundsatz
+###### § 39 2. Selbstbestimmung Grundsatz a)
 
 <sup>1</sup> Sämtliche medizinischen und pflegerischen Massnahmen bedürfen der Zustimmung der Patientin oder des Patienten, bei Urteilsunfähigen der gesetzlichen Vertretung.
 
@@ -478,9 +478,9 @@ Das Verfahren richtet sich, soweit es nicht bundesrechtlich geregelt ist, nach d
 
 # VIII. Straf-, Übergangs- und Schlussbestimmungen
 
-###### § 55 1. Strafbestimmungen
+###### § 55[^11] 1. Strafbestimmungen
 
-<sup>1</sup> Mit Haft oder Busse bis zu 100 000 Franken wird bestraft:
+<sup>1</sup> Mit Busse bis zu 100 000 Franken wird bestraft:
 
 - a) wer ohne Bewilligung eine nach dieser Verordnung bewilligungspflichtige Tätigkeit ausübt oder sich dafür empfiehlt;
 - b) wer als Inhaberin oder Inhaber einer nach dieser Verordnung ausgestellten Bewilligung sein erlaubtes Tätigkeitsgebiet überschreitet;
@@ -526,11 +526,11 @@ Das Verfahren richtet sich, soweit es nicht bundesrechtlich geregelt ist, nach d
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Verordnung über die Volksschulen vom 25. Januar 1973[^11]
+- a) Verordnung über die Volksschulen vom 25. Januar 1973[^12]
 
 § 61 Abs. 3 Der Regierungsrat ist befugt, Vereinbarungen über den Besuch von Schulen und Heimen, über die Weiter- und Fortbildung der Lehrer, über gemeinsame Lehrmittel und weitere dem Vollzug dieser Verordnung dienende Massnahmen abzuschliessen und finanzielle Verpflichtungen einzugehen. Vorbehalten bleibt die Zuständigkeit des Kantonsrates für Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen Trägerschaften vorsehen.
 
-- b) Verordnung über die Berufsbildung und Berufsberatung vom 19. Mai 1983[^12]
+- b) Verordnung über die Berufsbildung und Berufsberatung vom 19. Mai 1983[^13]
 
 § 2 Abs. 3 Er kann im Rahmen dieser Verordnung Vereinbarungen abschliessen und finanzielle Verpflichtungen eingehen. Vorbehalten bleibt die Zuständigkeit des Kantonsrates für Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen Trägerschaften vorsehen.
 
@@ -540,21 +540,21 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 § 52 Abs. 3 (neu) Dazu kann der Regierungsrat Vereinbarungen abschliessen und finanzielle Verpflichtungen eingehen. Vorbehalten bleibt die Zuständigkeit des Kantonsrates für Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen Trägerschaften vorsehen.
 
-- c) Verordnung über die Mittelschulen vom 9. Mai 1973[^13]
+- c) Verordnung über die Mittelschulen vom 9. Mai 1973[^14]
 
 § 31 Abs. 4 Der Regierungsrat kann mit Dritten Vereinbarungen, welche Kantonseinwohnern den Besuch von Mittelschulen ermöglichen oder erleichtern, abschliessen und finanzielle Verpflichtungen eingehen. Vorbehalten bleibt die Zuständigkeit des Kantonsrates für Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen Trägerschaften vorsehen.
 
-- d) Gesetz über die Landwirtschaft vom 5. Februar 1976[^14]
+- d) Gesetz über die Landwirtschaft vom 5. Februar 1976[^15]
 
 § 4 Abs. 2 und 3 (neu)[^2] Er kann hiezu eigene Schulen führen.
 
 <sup>3</sup> Der Regierungsrat kann mit Dritten hierüber auch Vereinbarungen abschliessen und finanzielle Verpflichtungen eingehen. Vorbehalten bleibt die Zuständigkeit des Kantonsrates für Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen Trägerschaften vorsehen.
 
-- e) Verordnung über das landwirtschaftliche Bildungs- und Beratungswesen vom 18. Oktober 1978[^15]
+- e) Verordnung über das landwirtschaftliche Bildungs- und Beratungswesen vom 18. Oktober 1978[^16]
 
 § 21 Abs. 3 (neu) Er kann dazu Vereinbarungen mit Dritten abschliessen und finanzielle Verpflichtungen eingehen. Vorbehalten bleibt die Zuständigkeit des Kantonsrates für Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen Trägerschaften vorsehen.
 
-- f) Kantonale Verordnung zum Bundesgesetz über den Wald vom 21. Oktober 1998[^16]
+- f) Kantonale Verordnung zum Bundesgesetz über den Wald vom 21. Oktober 1998[^17]
 
 § 19 Abs. 3 Ziff. 5 5. der Abschluss von Vereinbarungen über die forstliche Aus-, Weiter- und Fortbildung. Vorbehalten bleibt die Zuständigkeit des Kantonsrates für Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen Trägerschaften vorsehen.
 
@@ -562,9 +562,9 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 <sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
-- a) die Verordnung über das Gesundheitswesen im Kanton Schwyz vom 9. September 1971;[^17]
-- b) die Verordnung über die schiedsgerichtliche Erledigung von Streitigkeiten zwischen Krankenkassen einerseits und Ärzten, Apothekern, Chiropraktoren, Hebammen, medizinischen Hilfspersonen, Laboratorien oder Heilanstalten anderseits vom 7. April 1965;[^18]
-- c) § 14 der Verordnung über den Verkehr mit Heilmitteln vom 6. Juni 1974.[^19]
+- a) die Verordnung über das Gesundheitswesen im Kanton Schwyz vom 9. September 1971;[^18]
+- b) die Verordnung über die schiedsgerichtliche Erledigung von Streitigkeiten zwischen Krankenkassen einerseits und Ärzten, Apothekern, Chiropraktoren, Hebammen, medizinischen Hilfspersonen, Laboratorien oder Heilanstalten anderseits vom 7. April 1965;[^19]
+- c) § 14 der Verordnung über den Verkehr mit Heilmitteln vom 6. Juni 1974.[^20]
 
 <sup>2</sup> Der Regierungsrat wird ermächtigt, nach Inkrafttreten des Bundesgesetzes über die Heilmittel alle mit diesem Bundesgesetz in Widerspruch stehenden Erlasse und Bestimmungen des kantonalen Rechts aufzuheben.
 
@@ -574,9 +574,9 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^20]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^21]
 
-[^1]: Abl 2002 1802.
+[^1]: GS 20-364 mit Änderung vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61l).
 [^2]: SRSZ 100.000.
 [^3]: Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994, SR 832.10; Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995, SR 832.102.
 [^4]: SR 311.0.
@@ -586,13 +586,14 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^8]: SRSZ 173.111.
 [^9]: SRSZ 234.110.
 [^10]: SRSZ 231.110.
-[^11]: SRSZ 611.210.
-[^12]: SRSZ 622.110.
-[^13]: SRSZ 623.110.
-[^14]: SRSZ 312.100.
-[^15]: SRSZ 622.120.
-[^16]: SRSZ 313.110.
-[^17]: GS 16-79.
-[^18]: GS 15-117.
-[^19]: SRSZ 573.210.
-[^20]: 1. Januar 2004 (Abl 2003 1514).
+[^11]: Abs. 1 in der Fassung vom 15. Februar 2006.
+[^12]: SRSZ 611.210.
+[^13]: SRSZ 622.110.
+[^14]: SRSZ 623.110.
+[^15]: SRSZ 312.100.
+[^16]: SRSZ 622.120.
+[^17]: SRSZ 313.110.
+[^18]: GS 16-79.
+[^19]: GS 15-117.
+[^20]: SRSZ 573.210.
+[^21]: In Kraft getreten am 1. Januar 2004 (Abl 2003 1514); Änderung vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090)..
