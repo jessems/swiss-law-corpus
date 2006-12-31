@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.111.1"
 title: "Kantonale Krankenversicherungsverordnung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/103148/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/103166/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19920"
 format: "pdf"
 ---
@@ -49,155 +49,149 @@ Anschluss zu bestätigen.
 III. Prämienverbilligung
 Art. 4
 Persönliche Verhältnisse
-1 Als Kinder gelten Versicherte bis zum Ende des Kalenderjahrs, in dem sie ihr 18. Altersjahr vollenden.
-2 Jugendliche sind Personen ab Beginn des Kalenderjahrs, in dem sie das 19. Altersjahr vollenden, bis
+1 Als Kinder gelten Personen bis zum vollendeten 18. Altersjahr. [Fassung vom 30. 8. 2006]
+2 Als junge Erwachsene gelten Personen nach dem vollendeten 18. Altersjahr bis zum vollendeten 25.
 
-zum Ende des Kalenderjahrs, in dem sie das 25. Altersjahr vollenden.
+Altersjahr. [Fassung vom 30. 8. 2006]
 3 Als Erwachsene werden alle übrigen Personen bezeichnet.
 
 Art. 5
 Familiäre Verhältnisse
-1 Zur Familie zählen Personen, die am 1. Januar des Kalenderjahrs das 30. Altersjahr noch nicht vollendet
+1 Junge Erwachsene zählen zur Familie, wenn sie ledig sind und entweder kein eigenes Einkommen
 
-haben und im Jahr ein Erwerbseinkommen von weniger als 18'000 Franken netto erzielen oder ihren
-Lebensunterhalt noch nicht dauernd aus eigenen Mitteln bestreiten.
+erzielen oder ein Einkommen nach Artikel 6 unter 12 000 Franken im Jahr erzielen oder ein Einkommen
+von mehr als 12 000 Franken im Jahr noch nicht dauerhaft erzielen. [Fassung vom 30. 8. 2006]
 
-2 Zur Familie zählen auch Kinder, Jugendliche und Personen nach Absatz 1, die nicht im Kanton wohnen.
-3 Bei allein stehenden Eltern bilden Kinder, Jugendliche und Personen nach Absatz 1 zusammen mit der
+2 Zur Familie zählen auch Personen, die nicht im Kanton wohnen. [Fassung vom 30. 8. 2006]
+3 Bei alleinstehenden Eltern bilden Kinder und ledige junge Erwachsene zusammen mit der Mutter eine
 
-Mutter eine Familie, es sei denn, sie wohnen beim Vater oder haben vor Begründung des eigenen
-Wohnsitzes beim Vater gewohnt.
+Familie, es sei denn, sie wohnen beim Vater oder haben vor Begründung des eigenen Wohnsitzes beim
+Vater gewohnt. [Fassung vom 30. 8. 2006]
 4 Nicht zur Familie zählen Personen, welche das 18. Altersjahr überschritten haben und Anspruch auf eine
 
 Invalidenrente haben.
 Art. 6
 Finanzielle Verhältnisse
 a Definition des Einkommens und des Vermögens
-1 Zur Beurteilung der finanziellen Verhältnisse sind das reine Einkommen und fünf Prozent des reinen
+1 Zur Beurteilung der finanziellen Verhältnisse sind das Reineinkommen nach Artikel 30 bis 39 des
 
-Vermögens heranzuziehen.
-2 Das reine Einkommen bestimmt sich nach Artikel 30 ff. des Steuergesetzes vom 21. Mai 2000 [BSG
-
-661.11] (StG). Es sind jedoch
+Steuergesetzes vom 21. Mai 2000 (StG [BSG 661.11]) und fünf Prozent des Reinvermögens nach Artikel
+48 bis 63 StG heranzuziehen. [Fassung vom 30. 8. 2006]
+2 Das Reineinkommen wird wie folgt korrigiert: [Absatz 2 Fassung vom 30. 8. 2006]
 
 a
 
-steuerbefreite Einkünfte und Gewinne dazu zu zählen;
+Steuerbefreite Einkünfte und Gewinne werden dazugerechnet.
 
 b
 
-für den Liegenschaftsunterhalt bei Ein- und Zweifamilienhäusern höchstens ein Prozent und bei
-Mehrfamilienhäusern höchstens 2,5 Prozent des amtlichen Werts zuzulassen;
+Der Liegenschaftsunterhalt, der ein Prozent des amtlichen Werts überschreitet, wird
+dazugerechnet.
 
 c
 
-für Erben- und Miteigentümergemeinschaften der den Liegenschaftsertrag überschiessenden aufwand nicht zu berücksichtigen; [Fassung vom 29. 10. 2003]
+Bei Erben- und Miteigentümergemeinschaften wird der den Liegenschaftsertrag übersteigende
+Liegenschaftsaufwand nicht berücksichtigt.
 
 d
 
-freiwillige Geldleistungen, Mitgliederbeiträge und Zuwendungen im Sinne von Artikel 38 Absatz 1
-Buchstabe i und l StG nicht anzurechnen; [Die Buchstaben d bis g entsprechen den bisherigen
-Buchstaben c bis f]
+Freiwillige Geldleistungen, Mitgliederbeiträge und Zuwendungen im Sinne von Artikel 38 Absatz 1
+Buchstabe k und m StG werden nicht angerechnet.
 
 e
 
-die Auslagen für den auswärtigen Wochenaufenthalt nicht zu berücksichtigen; [Die Buchstaben d
-bis g entsprechen den bisherigen Buchstaben c bis f]
+Die Auslagen für den auswärtigen Wochenaufenthalt werden nicht berücksichtigt.
 
 f
 
-Verlustüberschüsse und Verluste im Sinne von Artikel 35 StG dazuzuzählen; [Die Buchstaben d
-bis g entsprechen den bisherigen Buchstaben c bis f]
+Verlustüberschüsse und Verluste im Sinne von Artikel 35 StG werden dazugerechnet.
 
 g
 
-der Zweiverdienerabzug und der Abzug für die Mitarbeit im Betrieb des Ehegatten im Sinne von
-Artikel 38 Absatz 2 StG nicht zu berücksichtigen; [Die Buchstaben d bis g entsprechen den
-bisherigen Buchstaben c bis f.]
+Der Zweiverdienerabzug und der Abzug für die Mitarbeit im Betrieb des Ehegatten im Sinne von
+Artikel 38 Absatz 2 StG werden nicht berücksichtigt.
 
 h
 
-bei Dienstalters- und Jubiläumsgeschenken der steuerbefreite Betrag (Art. 20 Abs. 1 StG)
-dazuzuzählen; [Fassung vom 29. 10. 2003]
+Beiträge an die berufliche Vorsorge (Säule 2), die nicht im Nettolohn II berücksichtigt sind und
+nicht als Aufwand verbucht worden sind, werden dazugerechnet.
 
 i
 
-die Krankheits-, Unfall- und Invaliditätskosten im Sinne von Artikel 38 Absatz 1 Buchstabe h StG
-zu berücksichtigen. [Eingefügt am 24. 10. 2001]
+Beiträge an die gebundene Selbstvorsorge (Säule 3a) bis zum nach Bundesrecht zulässigen
+Maximalbetrag für unselbständig Erwerbstätige werden dazugerechnet.
 
-3 Das reine Vermögen bestimmt sich nach Artikel 48 ff. StG [BSG 661.11]. Nutzniessungsvermögen wird
+k
 
-der berechtigten Person zugerechnet. Liegenschaften sind zum Verkehrswert einzusetzen, der sich
-aufgrund der Regeln über die Bewertung der Grundstücke bei interkantonalen Steuerausscheidungen
-ergibt.
+Die Krankheits- und Unfallkosten im Sinne von Artikel 38 Absatz 1 Buchstabe h StG werden
+berücksichtigt.
+
+3 Das Nutzniessungsvermögen wird der berechtigten Person zugerechnet. Liegenschaften werden zum
+
+Verkehrswert eingesetzt, der sich auf Grund der Regeln über die Bewertung der Grundstücke bei
+interkantonalen Steuerausscheidungen ergibt. [Fassung vom 30. 8. 2006]
 4 Bei teilweiser Steuerpflicht im Kanton (Art. 8 StG) ist das gesamte Einkommen und Vermögen zu
 
 berücksichtigen.
-5 Personen, die in der letzten Steuererklärung ein Bruttovermögen von mehr als Fr. 1 000 000.–
+5 Personen mit einem Bruttovermögen von mehr als 750 000 Franken haben keinen Anspruch auf
 
-ausweisen, haben keinen Anspruch auf Prämienverbilligung. [Eingefügt am 29. 10. 2003]
-Art. 7 [Fassung vom 29. 10. 2003]
+Prämienverbilligung. [Fassung vom 30. 8. 2006]
+Art. 7
 b Ermittlung des Einkommens und des Vermögens
-1 Das reine Einkommen und das reine Vermögen bestimmen sich auf Grund der rechtskräftigen
+1 Das Reineinkommen und das Reinvermögen bestimmen sich auf Grund der rechtskräftigen
 
-Veranlagung der letzten Steuerperiode. Liegt keine solche vor, wird auf die provisorische Veranlagung der
-letzten Steuerperiode oder auf die rechtskräftige Veranlagung der vorletzten Steuerperiode abgestellt.
+Veranlagung der letzten Steuerperiode. Solange keine solche vorliegt, wird auf die provisorische
+Veranlagung der letzten Steuerperiode oder auf die rechtskräftige Veranlagung der vorletzten
+Steuerperiode abgestellt. [Fassung vom 30. 8. 2006]
 2 Für Personen, die an der Quelle besteuert sind, werden die Einkommen und Vermögen des Vorjahres
 
-sinngemäss als Berechnungsgrundlage herangezogen.
-Art. 8
+sinngemäss als Berechnungsgrundlage herangezogen [Fassung vom 29. 10. 2003]
+Art. 8 [Fassung vom 30. 8. 2006]
 c Sonderfälle
-Geben die Steuerdaten die wirtschaftlichen Verhältnisse nur ungenügend wieder, werden für deren
+Geben die Steuerdaten die wirtschaftlichen Verhältnisse nur ungenügend wieder, berücksichtigt das
+ASVS für deren Ermittlung die Vermögensentwicklung und die tatsächlich aufgewendeten Mittel für die
 
-Ermittlung die Vermögensentwicklung und die tatsächlich aufgewendeten Mittel für die Lebensführung
-berücksichtigt.
+Lebensführung.
 Art. 8a [Eingefügt am 29. 10. 2003]
 d Im Ausland wohnhafte Personen
 Bei Personen, die im Ausland wohnen und in der Schweiz versichert sind, sind die
 Lebensunterhaltskosten des Wohnlandes zu berücksichtigen.
-Art. 9
+Art. 9 [Fassung vom 30. 8. 2006]
 Sozialabzüge
-1 Vor der Ermittlung des anrechenbaren Einkommens ist der Mehraufwand auf Grund der persönlichen
+1 Vor der Ermittlung des massgebenden Einkommens ist der Mehraufwand auf Grund der persönlichen
 
-und der familiären Verhältnisse zu berücksichtigen und vom reinen Einkommen abzuziehen für [Fassung
-vom 29. 10. 2003]
-
-Fr.
-a [Fassung vom 23. 10. 2002]
+und der familiären Verhältnisse zu berücksichtigen und vom Reineinkommen abzuziehen für
+CHF
+a
 
 verheiratete Personen
 
-16 000.–
+13 000.–
 
 b
 
-allein stehende Personen, die mit 5 700.–
-einem oder mehreren Kindern,
-Jugendlichen oder Erwachsenen,
-die im Sinne von Artikel 5 zur
-Familie zählen, in gemeinsamem
-Haushalt wohnen,
+den alleinstehenden Elternteil,
+6 500.–
+der gemeinsam mit Personen
+nach Artikel 5 eine Familie bildet,
 
 c
 
-allein stehende Personen mit
-eigenem Haushalt
+alleinstehende Personen, die
+nach Artikel 5 nicht zur Familie
+zählen,
 
 2 200.–
 
-d [Fassung vom 29. 10. 2003]
+d
 
-jedes Kind
+Kinder und junge Erwachsene,
+die nach Artikel 5 zur Familie
+zählen,
 
-8 500.–
+10 000.–
 
-e [Eingefügt am 23. 10. 2002]
-
-jeden Jugendlichen und für jeden 10 000.–
-Erwachsenen, der im Sinne von
-Artikel 5 zur Familie zu zählen ist
-
-2 Vom reinen Vermögen sind für jedes Mitglied der Familie 17 000 Franken abzuziehen.
+2 Vom Reinvermögen sind für jedes Mitglied der Familie 17 000 Franken abzuziehen.
 
 Art. 10
 Höhe der Prämienverbilligung
@@ -213,253 +207,377 @@ hat, für welches die Prämienverbilligung ausgerichtet wird;
 b
 
 in welche die anspruchsberechtigte Person nach dem 1. September neu in den Kanton
-zugezogen ist beziehungsweise;
+zugezogen ist beziehungsweise
 
 c
 
-in welcher die Eltern von Kindern, Jugendlichen und Erwachsenen, die nach Artikel 5 zur Familie
-zu zählen sind, nach Buchstabe a oder b gewohnt haben.
+in welcher die Eltern von Personen, die nach Artikel 5 zur Familie zählen, nach Buchstabe a oder
+b gewohnt haben. [Fassung vom 30. 8. 2006]
 
-3 In den Amtsbezirken Bern und Biel werden im Monat folgende Verbilligungen ausgerichtet:
+3 In den Amtsbezirken Bern und Biel werden monatlich folgende Verbilligungen ausgerichtet: [ Fassung
 
-[Einleitungssatz Fassung vom 29. 10. 2003]
+vom 30. 8. 2006]
 
 a
 
 Erwachsene
 
-Fr.
+CHF
 
 1.
 
-mit einem anrechenbaren
-Einkommen unter 18 000
-Franken
-
-155.–
+mit einem massgebenden 170.–
+Einkommen unter 8000
+Franken.
 
 2.
 
-mit einem anrechenbaren
-Einkommen zwischen 18
-001 und 24 000 Franken
-
-100.–
+mit einem massgebenden 125.–
+Einkommen zwischen
+8001 und 16 000 Franken
 
 3.
 
-mit einem anrechenbaren
-Einkommen zwischen 24
-001 und 33 000 Franken
+mit einem massgebenden 85.–
+Einkommen zwischen 16
+001 und 24 000 Franken
 
-60.–
+4.
+
+mit einem massgebenden 45.–
+Einkommen zwischen 24
+001 und 34 000 Franken
 
 b
 
-c
-
-Jugendliche
+Junge Erwachsene, die
+nach Artikel 5 nicht zur
+Familie ihrer Eltern zählen,
 1.
 
-mit einem anrechenbaren
-Einkommen unter 18 000
-Franken
-
-100.–
+mit einem massgebenden 125.–
+Einkommen unter 8000
+Franken.
 
 2.
 
-mit einem anrechenbaren
-Einkommen zwischen 18
-001 und 24 000 Franken
-
-65.–
+mit einem massgebenden 100.–
+Einkommen zwischen
+8001 und 16 000 Franken
 
 3.
 
-mit einem anrechenbaren
+mit einem massgebenden 70.–
+Einkommen zwischen 16
+001 und 24 000 Franken
+
+4.
+
+mit einem massgebenden 40.–
 Einkommen zwischen 24
-001 Franken und 33 000
-Franken
+001 und 34 000 Franken
 
-60.–
+c
 
-Kinder
+Junge Erwachsene erhalten
+50 Prozent der Prämie
+verbilligt, sofern sie nach
+Artikel 5 zur Familie zählen
+und das massgebende
+Familieneinkommen unter
+34 000 Franken liegt oder
+wenn sie sich in Ausbildung
+befinden und ihr
+massgebendes Einkommen
+unter 34 000 Franken liegt.
+Die Höhe der Verbilligung
+richtet sich nach der
+durchschnittlichen
+Vorjahresprämie für junge
+Erwachsene der zwanzig
+günstigsten
+Krankenversicherer in der
+Region 1.
 
-55.–
+d
+
+Kinder erhalten 50 Prozent
+der Prämie verbilligt, sofern
+das massgebende
+Familieneinkommen unter
+34 000 Franken liegt. Die
+Höhe der Verbilligung richtet
+sich nach der
+durchschnittlichen
+Vorjahresprämie für Kinder
+der zwanzig günstigsten
+Krankenversicherer in der
+Region 1.
 
 4 In den Amtsbezirken Aarberg, Burgdorf, Courterlary, Moutier, La Neuveville, Nidau, Erlach, Büren,
 
-Fraubrunnen, Konolfingen, Laupen, Thun, Schwarzenburg und Seftigen werden im Monat folgende
-Verbilligungen ausgerichtet: [Einleitungssatz Fassung vom 29. 10. 2003]
+Fraubrunnen, Konolfingen, Laupen, Thun, Schwarzenburg und Seftigen werden monatlich folgende
+Verbilligungen ausgerichtet: [ Fassung vom 30. 8. 2006]
 a
-
-b
-
-c
 
 Erwachsene
 
-Fr.
+CHF
 
 1.
 
-mit einem anrechenbaren
-Einkommen unter 18 000
+mit einem massgebenden 150.–
+Einkommen unter 8000
 Franken
-
-135.–
 
 2.
 
-mit einem anrechenbaren
-Einkommen zwischen 18
-001 und 24 000 Franken
+mit einem massgebenden 110.–
+Einkommen zwischen
+8001 und 16 000 Franken
 
-85.–
+b
 
 3.
 
-mit einem anrechenbaren
+mit einem massgebenden 75.–
+Einkommen zwischen 16
+001 und 24 000 Franken
+
+4.
+
+mit einem massgebenden 40.–
 Einkommen zwischen 24
-001 und 33 000 Franken
+001 und 34 000 Franken
 
-50.–
-
+Junge Erwachsene, die
+nach Artikel 5 nicht zur
+Familie ihrer Eltern zählen,
 1.
 
-mit einem anrechenbaren
-Einkommen unter 18 000
+mit einem massgebenden 110.–
+Einkommen unter 8000
 Franken
-
-90.–
 
 2.
 
-mit einem anrechenbaren
-Einkommen zwischen 18
-001 und 24 000 Franken
-
-55.–
+mit einem massgebenden 90.–
+Einkommen zwischen
+8001 und 16 000 Franken
 
 3.
 
-mit einem anrechenbaren
+mit einem massgebenden 60.–
+Einkommen zwischen 16
+001 und 24 000 Franken
+
+4.
+
+mit einem massgebenden 35.–
 Einkommen zwischen 24
-001 Franken und 33 000
-Franken
+001 und 34 000 Franken
 
-50.–
+c
 
-Jugendliche
+Junge Erwachsene erhalten
+50 Prozent der Prämie
+verbilligt, sofern sie nach
+Artikel 5 zur Familie zählen
+und das massgebende
+Familieneinkommen unter
+34 000 Franken liegt oder
+wenn sie sich in Ausbildung
+befinden und ihr
+massgebendes Einkommen
+unter 34 000 Franken liegt.
+Die Höhe der Verbilligung
+richtet sich nach der
+durchschnittlichen
+Vorjahresprämie für junge
+Erwachsene der zwanzig
+günstigsten
+Krankenversicherer in der
+Region 2.
 
-Kinder
+d
 
-50.–
+Kinder erhalten 50 Prozent
+der Prämie verbilligt, sofern
+das massgebende
+Familieneinkommen unter
+34 000 Franken liegt. Die
+Höhe der Verbilligung richtet
+sich nach der
+durchschnittlichen
+Vorjahresprämie für Kinder
+der zwanzig günstigsten
+Krankenversicherer in der
+Region 2.
 
 5 In den Amtsbezirken Oberhasli, Obersimmental, Saanen, Wangen, Trachselwald, Signau,
 
-Niederemmental, Frutigen, Interlaken und Aarwangen werden im Monat folgende Verbilligungen
-ausgerichtet: [Einleitungssatz Fassung vom 29. 10. 2003]
+Niedersimmental, Frutigen, Interlaken und Aarwangen werdenmonatlich folgende Verbilligungen
+ausgerichtet: [ Fassung vom 30. 8. 2006]
 a
-
-b
 
 Erwachsene
 
-Fr.
-
-1.
-
-mit einem anrechenbaren
-Einkommen unter 18 000
-Franken
-
-130.–
-
-2.
-
-mit einem anrechenbaren
-Einkommen zwischen 18
-001 und 24 000 Franken
-
-80.–
-
-3.
-
-mit einem anrechenbaren
-Einkommen zwischen 24
-001 und 33 000 Franken
-
-50.–
-
-Jugendliche
-
-c
-
-1.
-
-mit einem anrechenbaren
-Einkommen unter 18 000
-Franken
-
-80.–
-
-2.
-
-mit einem anrechenbaren
-Einkommen zwischen 18
-001 und 24 000 Franken
-
-50.–
-
-3.
-
-mit einem anrechenbaren
-Einkommen zwischen 24
-001 Franken und 33 000
-Franken
-
-50.–
-
-Kinder
-
-50.–
-
-6 Für Personen, die nicht in der Schweiz wohnhaft sind, werden folgende Verbilligungen im Monat
-
-ausgerichtet: [Einleitungssatz Fassung vom 29. 10. 2003]
-a
-
-Erwachsene und
-Jugendliche
-1.
-
-mit einem anrechenbaren 60% der
-Einkommen unter 18 000 Durchschnittsprämie des
-Franken
-jeweiligen Wohnstaates
-
-2.
-
-mit einem anrechenbaren 40% der
-Einkommen zwischen 18 Durchschnittsprämie des
-001 Franken und 24 000 jeweiligen Wohnstaates
-Franken
-
-3.
-
-mit einem anrechenbaren 20% der
-Einkommen zwischen 24 Durchschnittsprämie des
-001 Franken und 33 000 jeweiligen Wohnstaates
-Franken
+CHF
 
 b
 
-Bei Kindern beträgt die
-Verbilligung 80% der
+1.
+
+mit einem massgebenden 140.–
+Einkommen unter 8000
+Franken
+
+2.
+
+mit einem massgebenden 100.–
+Einkommen zwischen
+8001 und 16 000 Franken
+
+3.
+
+mit einem massgebenden 70.–
+Einkommen zwischen 16
+001 und 24 000 Franken
+
+4.
+
+mit einem massgebenden 40.–
+Einkommen zwischen 24
+001 und 34 000 Franken
+
+Junge Erwachsene, die
+nach Artikel 5 nicht zur
+Familie ihrer Eltern zählen,
+1.
+
+mit einem massgebenden 100.–
+Einkommen unter 8000
+Franken
+
+2.
+
+mit einem massgebenden 80.–
+Einkommen zwischen
+8001 und 16 000 Franken
+
+3.
+
+mit einem massgebenden 55.––
+Einkommen zwischen 16
+001 und 24 000 Franken
+
+4.
+
+mit einem massgebenden 30.–
+Einkommen zwischen 24
+001 und 34 000 Franken
+
+c
+
+Junge Erwachsene erhalten
+50 Prozent der Prämie
+verbilligt, sofern sie nach
+Artikel 5 zur Familie zählen
+und das massgebende
+Familieneinkommen unter
+34 000 Franken liegt oder
+wenn sie sich in Ausbildung
+befinden und ihr
+massgebendes Einkommen
+unter 34 000 Franken liegt.
+Die Höhe der Verbilligung
+richtet sich nach der
+durchschnittlichen
+Vorjahresprämie für junge
+Erwachsene der zwanzig
+günstigsten
+Krankenversicherer in der
+Region 3.
+
+50.–
+
+d
+
+Kinder erhalten 50 Prozent
+der Prämie verbilligt, sofern
+das massgebende
+Familieneinkommen unter
+34 000 Franken liegt. Die
+Höhe der Verbilligung richtet
+sich nach der
+durchschnittlichen
+Vorjahresprämie für Kinder
+der zwanzig günstigsten
+Krankenversicherer in der
+Region 3.
+
+50.–
+
+6 Für Personen, die nicht in der Schweiz wohnhaft sind, werden monatlich folgende Verbilligungen
+
+ausgerichtet: [ Fassung vom 30. 8. 2006]
+a
+
+b
+
+Erwachsene sowie junge
+Erwachsene, die nach
+Artikel 5 nicht zur Familie
+ihrer Eltern zählen,
+1.
+
+mit einem massgebenden
+Einkommen unter 8000
+Franken 50 Prozent der
+Durchschnittsprämie des
+jeweiligen Wohnstaates;
+
+2.
+
+mit einem massgebenden
+Einkommen zwischen 8001
+Franken und 16 000
+Franken 40 Prozent der
+Durchschnittsprämie des
+jeweiligen Wohnstaates;
+
+3.
+
+mit einem massgebenden
+Einkommen zwischen 16
+001 Franken und 24 000
+Franken 27,5 Prozent der
+Durchschnittsprämie des
+jeweiligen Wohnstaates;
+
+4.
+
+mit einem massgebenden
+Einkommen zwischen 24
+001 Franken und 34 000
+Franken 15 Prozent der
 Durchschnittsprämie des
 jeweiligen Wohnstaates.
+
+Kinder und junge
+Erwachsene erhalten 50
+Prozent der
+Durchschnittsprämie des
+jeweiligen Wohnstaates
+verbilligt, sofern sie nach
+Artikel 5 zur Familie zählen
+und das massgebende
+Familieneinkommen unter
+34 000 Franken liegt oder
+wenn sie sich in Ausbildung
+befinden und ihr
+massgebendes Einkommen
+unter 34 000 Franken liegt.
 
 Art. 11
 b Sozialhilfe
@@ -476,6 +594,7 @@ Innern festgelegten durchschnittlichen Prämie vollumfänglich verbilligt.
 2 Der Anspruch auf eine vollumfängliche Verbilligung entsteht mit dem Anspruchsbeginn auf
 
 Ergänzungsleistungen. Erhält eine anspruchsberechtigte Person rückwirkend Ergänzungsleistungen,
+
 werden die für diesen Zeitraum bereits ausgerichteten Prämienverbilligungen mit den
 Ergänzungsleistungen verrechnet.
 3 Die Verbilligung wird in die Ergänzungsleistung eingerechnet und mit dieser ausgerichtet.
@@ -483,45 +602,44 @@ Ergänzungsleistungen verrechnet.
 Art. 13
 Feststellen des Anspruchs
 1 Der Anspruch auf Prämienverbilligung wird alljährlich und in der Regel von Amtes wegen festgestellt.
-2 Folgende Personen müssen die Verbilligung der Prämien beantragen:
+2 Folgende Personen müssen die Verbilligung der Prämien beantragen: [Absatz 2 Fassung vom 30. 8.
+
+2006]
 
 a
 
-Personen, welche ihr Einkommen zur Hauptsache aus selbstständiger Erwerbstätigkeit erzielen;
+an der Quelle besteuerte Personen und Personen, die im Vorjahr teilweise an der Quelle
+besteuert wurden;
 
 b
 
-an der Quelle besteuerte Personen;
+ledige junge Erwachsene, die im Jahr ein Einkommen nach Artikel 6 von weniger als 12 000
+Franken erzielen;
 
 c
 
-ledige Personen, die am 1. Januar des Kalenderjahres das 30. Altersjahr noch nicht vollendet
-haben und ein nach Artikel 6 korrigiertes Reineinkommen von weniger als 12 000.– Franken
-erzielen; [Fassung vom 29. 10. 2003]
+Personen, die in der letzten Steuererklärung kein Einkommen ausgewiesen haben oder die nach
+Ermessen taxiert wurden;
 
 d
-
-Personen, welche ihre Erwerbstätigkeit für fünf oder mehr Monate im Jahr unbezahlt
-unterbrechen; [Fassung vom 29. 10. 2003]
-
-e
-
-Personen, die in der letzten Steuererklärung kein Einkommen ausweisen; [Fassung vom 29. 10.
-2003]
-
-f
 
 Personen, die gemäss dem Abkommen vom 21. Juni 1999 zwischen der Schweizerischen
 Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten
 andererseits über die Freizügigkeit [SR 0.142.112.681] in der Schweiz versicherungspflichtig sind
-und im Ausland wohnen. [Eingefügt am 29. 10. 2003]
+und im Ausland wohnen;
 
-3 Der Antrag kann jederzeit, aber nur für das laufende Kalenderjahr gestellt werden.
-4 Für die versicherte Person kann die Verbilligung beantragt werden
+e
+
+junge Erwachsene, die sich in Ausbildung befinden und nicht nach Artikel 5 zur Familie zählen,
+wenn sie eine Prämienverbilligung von 50 Prozent geltend machen wollen.
+
+3 ... [Aufgehoben am 30. 8. 2006]
+4 Für die versicherten Personen kann die Verbilligung beantragt werden [Fassung vom 30. 8. 2006]
 
 a
 
-von der Ehegattin, vom Ehegatten oder von einer verwandten Person,
+von der Ehegattin, vom Ehegatten, von der eingetragenen Partnerin oder vom eingetragenen
+Partner oder von einer verwandten Person, [Fassung vom 30. 8. 2006]
 
 b
 
@@ -556,21 +674,22 @@ die familiären Verhältnisse der versicherten Person geändert haben oder
 
 b
 
-die aktuellen finanziellen Verhältnisse dauerhaft und mindestens um 30 Prozent von den
-bisherigen unterscheiden. Härtefälle bleiben vorbehalten.
+die aktuellen Einkommensverhältnisse dauerhaft und mindestens um 30 Prozent von den
+bisherigen abweichen. [Fassung vom 30. 8. 2006]
 
 2 Die Neubeurteilung wirkt ab Eintritt des Ereignisses. Bei veränderten wirtschaftlichen Verhältnissen kann
 
 eine rückwirkende Neubeurteilung von höchstens 6 Monaten seit der Antragsstellung vorgenommen
 werden.
+
 Art. 17
 Einstellen der Prämienverbilligung
 Die Verbilligung der Prämien in der obligatorischen Krankenpflegeversicherung ist einstweilen
 einzustellen oder herabzusetzen, wenn
 a
 
-sich auf Grund der eingereichten Steuererklärung ergibt, dass der Anspruch auf Verbilligung
-dahinfallen oder sich reduzieren wird;
+sich auf Grund der provisorischen Steuerveranlagung ergibt, dass der Anspruch auf Verbilligung
+dahinfallen oder sich reduzieren wird; [Fassung vom 30. 8. 2006]
 
 b
 
@@ -579,18 +698,19 @@ für die vorletzte Steuerperiode nicht einmal eine provisorische Steuerveranlagu
 Art. 18
 Ausrichten der Prämienverbilligung
 1 Die Prämienverbilligung wird grundsätzlich dem Versicherer ausgerichtet.
-2 Ausnahmsweise kann die Verbilligung direkt an die versicherte Person auf ein von ihr zu bezeichnendes
+2 Ist die Ausrichtung der Prämienverbilligung über den Versicherer nicht möglich, kann die Verbilligung
 
-Bank- oder Postcheckkonto überwiesen werden. Die Verbilligung wird dann vierteljährlich und
-nachschüssig ausgerichtet und kann vom Nachweis abhängig gemacht werden, dass die
-anspruchsberechtigte Person keine Prämienausstände für die obligatorische Krankenpflegeversicherung
-hat.
+direkt an die versicherte Person auf ein von ihr zu bezeichnendes Bank- oder Postcheckkonto überwiesen
+werden. Die Verbilligung wird dann vierteljährlich und rückwirkend ausgerichtet. [Fassung vom 30. 8. 2006]
 3 Bei Familien ist die Verbilligung auf ein gemeinsames Bank- oder Postcheckkonto zu überweisen.
 
 Ehegatten können für sich eine getrennte Auszahlung verlangen.
 4 Den Bezügerinnen und den Bezügern von Leistungen der Sozialhilfe kann die Prämienverbilligung über
 
 die zuständige Stelle der Gemeinde ausgerichtet werden.
+5 Dem ASVS abgetretene Verlustscheine gemäss Artikel 28 EG KUMV werden mit
+
+Prämienverbilligungsguthaben verrechnet. [Eingefügt am 30. 8. 2006]
 IV. Zusammenarbeit mit Dritten
 Art. 19
 Gemeinden
@@ -627,6 +747,7 @@ Prämien in der obligatorischen Krankenpflegeversicherung kostenlos die folgende
 Bezügerinnen und Bezüger von Leistungen der AHV oder der IV zur Verfügung: Name, Vorname,
 Adresse, Zivilstand, AHV-Nummer, Angaben darüber, ab wann eine Person Leistungen der AHV bezieht,
 Beginn und das Ende der Anspruchsberechtigung auf Ergänzungsleistungen zur AHV und zur IV.
+
 2 Die AKB kann ihre Zweigstellen ermächtigen, diese Daten dem ASVS zur Verfügung zu stellen.
 
 Art. 22
@@ -639,22 +760,26 @@ abschliessen.
 
 folgenden Daten aller ihrer im Kanton versicherten Mitglieder zur Verfügung:
 Name, Vorname, Adresse, Versichertennummer, Datum des Versicherungsbeginns und des Austritts.
-
 3 Die Krankenversicherer stellen dem ASVS für den Vollzug der Prämienverbilligung kostenlos zusätzlich
 
 die folgenden Daten aller ihrer im Kanton versicherten Mitglieder zur Verfügung:
 Höhe der Prämie in der obligatorischen Krankenpflegeversicherung und Angaben darüber, ob die
 versicherte Person offene Prämienrechnungen hat.
+4 Die Krankenversicherer können nach Artikel 28 EG KUMV beim ASVS Ersatz für uneinbringliche
+
+Prämien und Kostenbeteiligungen verlangen, wenn die Versicherten zur Zeit der Entstehung der Schuld im
+Kanton Bern wohnhaft waren. [Eingefügt am 30. 8. 2006]
 V. Persönlichkeitsschutz
 Art. 23
 Schutz der Persönlichkeit
-1 Zum Schutz der Persönlichkeitsrechte der Betroffenen richtet das ASVS ein internes Kontrollsystem ein.
+1 Zum Schutz der Persönlichkeitsrechte der Betroffenen unterhält das ASVS ein
+
+Datenschutzmanagementsystem. [Fassung vom 30. 8. 2006]
 2 Eine unabhängige Kontrollstelle prüft periodisch die Umsetzung dieses Systems und erstattet der JGK
 
 über die erfolgten Kontrollen Bericht.
-3 Für die Massnahmen der Datensicherheit gilt sinngemäss die Weisung S02 des Bundesamts für
+3 ... [Aufgehoben am 30. 8. 2006]
 
-Informatik.
 Art. 24
 Aktenaufbewahrung
 Die erhobenen Daten über eine Person werden vernichtet:
@@ -689,6 +814,7 @@ einjährigen Gegenwartsbemessung ergeben, insbesondere ausserordentliche Aufwän
 werden nicht berücksichtigt. [Entspricht dem bisherigen Absatz 3]
 Art. 26
 Änderung eines Erlasses
+
 Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung [BSG 154.21]
 (Gebührenverordnung; GebV) wird wie folgt geändert:
 Art. 27
@@ -701,7 +827,6 @@ Im Namen des Regierungsrates
 Die Präsidentin: Andres
 Der Staatsschreiber: Nuspliger
 Anhang
-
 25.10.2000 V
 BAG 00–110, in Kraft am 1. 1. 2001 bzw. am 1. 1. 2002
 Änderungen
@@ -711,3 +836,5 @@ BAG 01–82, in Kraft am 1. 1. 2002
 BAG 02–79, in Kraft am 1. 1. 2003
 29.10.2003 V
 BAG 03–105, in Kraft am 1. 1. 2004
+30.8.2006 V
+BAG 06–92, in Kraft am 1. 1. 2007
