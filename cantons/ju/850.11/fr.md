@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "850.11"
 title: "Décret concernant les institutions sociales"
 lang: "fr"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/49871/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49872/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9423"
 format: "pdf"
 ---
@@ -228,15 +228,16 @@ qu’une prolongation de ce délai n’ait été sollicitée auparavant;
 c) l’institution n’a pas commencé son exploitation dans l’année qui suit
 l’octroi de l’autorisation, sans qu’une prolongation de ce délai n’ait été
 demandée auparavant.
+
+4
+
+850.11
+
 2
 
 Le Département constate par une décision que l’autorisation s’est éteinte de
 plein droit. Il accorde les prolongations de délai prévues à l’alinéa 1, lettres b
 et c, s’il existe des motifs justifiés pour cela.
-
-4
-
-850.11
 
 Reconnaissance
 d’utilité publique
@@ -278,74 +279,74 @@ Enumération
 Art. 21 1 Les institutions ci-après entrent dans la catégorie des institutions
 sociales au sens de la présente législation :
 1. Les institutions d’action sociale générale qui ont pour but :
-− d’offrir des conseils et un soutien qualifié en matière sociale;
-− d’organiser des mesures d’insertion;
-− de fournir une aide en espèces ou en nature aux personnes en situation
+d’offrir des conseils et un soutien qualifié en matière sociale;
+d’organiser des mesures d’insertion;
+de fournir une aide en espèces ou en nature aux personnes en situation
 de précarité;
-− de proposer des permanences téléphoniques pour les situations de
+de proposer des permanences téléphoniques pour les situations de
 détresse;
-− d’héberger et d’accueillir des personnes en difficulté;
-− d’assumer des mandats tutélaires ou de patronage;
-− d’effectuer des expertises en matière sociale pour les autorités
+d’héberger et d’accueillir des personnes en difficulté;
+d’assumer des mandats tutélaires ou d'assistance de probation2);
+d’effectuer des expertises en matière sociale pour les autorités
 administratives et judiciaires;
-− d’aider les victimes d’infractions;
-− de favoriser l’intégration des migrants;
-− d’accueillir les requérants d’asile.
-2. Les institutions d’entraide et de prévention qui ont pour but :
-− d’étudier et d’observer l’évolution des problèmes sociaux;
-− de proposer des actions et des cours en vue de prévenir les problèmes
-sociaux;
+d’aider les victimes d’infractions;
 5
 
 850.11
-− de favoriser les mouvements d’usagers;
-− d’organiser et de soutenir le volontariat.
+de favoriser l’intégration des migrants;
+d’accueillir les requérants d’asile.
+2. Les institutions d’entraide et de prévention qui ont pour but :
+d’étudier et d’observer l’évolution des problèmes sociaux;
+de proposer des actions et des cours en vue de prévenir les problèmes
+sociaux;
+de favoriser les mouvements d’usagers;
+d’organiser et de soutenir le volontariat.
 3. Les institutions d’aide à la famille qui ont pour but :
-− de proposer des consultations familiales, conjugales ou des services de
+de proposer des consultations familiales, conjugales ou des services de
 médiation;
-− de fournir des conseils en matière d’éducation;
-− d’offrir des services en matière de grossesse et de planisme familial;
-− d’offrir des conseils et une aide matérielle aux familles se trouvant en
+de fournir des conseils en matière d’éducation;
+d’offrir des services en matière de grossesse et de planisme familial;
+d’offrir des conseils et une aide matérielle aux familles se trouvant en
 situation de précarité;
-− de former, de soutenir et de surveiller les familles d'accueil et les parents
+de former, de soutenir et de surveiller les familles d'accueil et les parents
 nourriciers;
-− de procéder à des évaluations et de fournir des conseils en matière
+de procéder à des évaluations et de fournir des conseils en matière
 d’adoption;
-− de fournir des avances ou d’aider au recouvrement des contributions
+de fournir des avances ou d’aider au recouvrement des contributions
 d’entretien.
 4. Les institutions d’aide à l’enfance et à la jeunesse telles que :
-− les foyers d’éducation accueillant des mineurs et de jeunes adultes;
-− les services d’action éducative en milieu ouvert;
-− les organismes intervenant dans le domaine de la maltraitance;
-− les points-rencontre;
-− les crèches, garderies, jardins d'enfants, unités d'accueil pour écoliers,
+les foyers d’éducation accueillant des mineurs et de jeunes adultes;
+les services d’action éducative en milieu ouvert;
+les organismes intervenant dans le domaine de la maltraitance;
+les points-rencontre;
+les crèches, garderies, jardins d'enfants, unités d'accueil pour écoliers,
 crèches à domicile;
-− les structures de garde pour enfants malades ou handicapés;
-− les espaces socioculturels destinés aux enfants et aux jeunes;
-− les colonies de vacances pour mineurs.
+les structures de garde pour enfants malades ou handicapés;
+les espaces socioculturels destinés aux enfants et aux jeunes;
+les colonies de vacances pour mineurs.
 5. Les institutions d’aide aux personnes âgées ou handicapées qui ont pour
 but :
-− de leur fournir des conseils et un soutien qualifié;
-− d’organiser des cours et des mesures préventives;
-− de fournir des prestations favorisant le maintien à domicile;
-− de gérer des ateliers protégés, des ateliers d’occupation ou de
+de leur fournir des conseils et un soutien qualifié;
+d’organiser des cours et des mesures préventives;
+de fournir des prestations favorisant le maintien à domicile;
+de gérer des ateliers protégés, des ateliers d’occupation ou de
 réadaptation;
-− de les héberger; demeurent cependant réservés les établissements
+de les héberger; demeurent cependant réservés les établissements
 relevant du Service de la santé.
 6. Les institutions d’aide aux personnes dépendantes qui ont pour but :
-− de leur fournir, ainsi qu’à leur entourage, des conseils et un soutien
+de leur fournir, ainsi qu’à leur entourage, des conseils et un soutien
 qualifié;
-− d’organiser des cours et des mesures préventives;
-− de gérer des ateliers de réadaptation;
-− de les héberger et de les accueillir.
+d’organiser des cours et des mesures préventives;
+6
+
+850.11
+de gérer des ateliers de réadaptation;
+de les héberger et de les accueillir.
 2
 
 Le Département peut, après avoir pris l’avis de la commission de l’action
 sociale, admettre d’autres institutions n’entrant pas dans les catégories
 mentionnées à l’alinéa 1.
-6
-
-850.11
 Liste
 
 Art. 22 Le Département tient la liste des institutions reconnues d’utilité
@@ -397,17 +398,15 @@ c) elle nomme les responsables d'antenne;
 d) elle est seule compétente pour résilier, s'il y a lieu, les contrats des
 membres du collège de direction;
 e) elle désigne l'organe de contrôle;
+7
+
+850.11
 f) elle adopte le budget et les comptes;
 g) elle arrête le cahier des charges du collège de direction et des
 responsables d'antenne;
 h) elle définit les options en matière de gestion institutionnelle;
 i) elle exerce toute compétence qui n'est pas expressément attribuée à un
 autre organe.
-
-7
-
-850.11
-
 Conseil de
 gestion
 a) Composition
@@ -457,6 +456,10 @@ personnel
 
 Art. 31 1 L'ensemble du personnel est engagé sur la base de contrats de
 droit administratif.
+
+8
+
+850.11
 2
 
 La réglementation concernant les traitements, le remboursement des
@@ -467,10 +470,6 @@ sociaux régionaux.
 
 Le Département arrête la classification des fonctions, sur proposition de la
 commission de classification des fonctions de l’Etat.
-
-8
-
-850.11
 Commission du
 personnel
 
@@ -514,10 +513,13 @@ a) les initiatives, les actions et les institutions ayant pour but de renseigner
 population sur les dangers de l’alcoolisme et des autres dépendances et
 de la prévenir de l’abus d’alcool, de la consommation d’autres substances
 et de pratiques engendrant la dépendance;
+
+9
+
+850.11
 b) la création et l’activité de centres de consultations pour les personnes
 souffrant de dépendance, ainsi que des institutions pour le traitement de
 telles affections.
-
 Répartition des
 charges
 
@@ -527,9 +529,6 @@ dépendance est soumis à la répartition des charges, après déduction de la
 part du Canton aux recettes nettes de la Confédération provenant de
 l’imposition des boissons distillées (dîme de l’alcool).
 
-9
-
-850.11
 Commission de
 coordination en
 matière de
@@ -548,6 +547,7 @@ son intention les questions et les demandes de subvention en la matière.
 Elle est également au service des autorités et des institutions actives dans
 son domaine d’activité.
 SECTION 6 : Dispositions transitoires et finales
+
 Disposition
 transitoire
 
@@ -563,6 +563,10 @@ Art. 39 Sont abrogés :
 communes pour les foyers, hospices et asiles;
 2. le décret du 6 décembre 1978 concernant la lutte contre l’alcoolisme.
 
+10
+
+850.11
+
 Entrée en
 vigueur
 
@@ -575,7 +579,10 @@ Le président : Marcel Hubleur
 Le vice-chancelier : Jean-Claude Montavon
 
 1)
+2)
 
 RSJU 850.1
+Nouvelle teneur selon le ch. XXlV de la loi du 22 novembre 2006 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
 
-10
+11
