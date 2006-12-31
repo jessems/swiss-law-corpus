@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "170.41"
 title: "Loi sur la protection des données à caractère personnel"
 lang: "fr"
-version: "1987-01-01"
-source: "https://www.lexfind.ch/tolv/50427/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50429/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9531"
 format: "pdf"
 ---
@@ -177,13 +177,12 @@ organes publics lorsque :
 a) le responsable du fichier y est tenu ou autorisé par la loi;
 b) le requérant établit qu'il en a absolument besoin pour l'exécution de
 ses tâches légales;
-c) la communication sert les intérêts de la personne concernée et que
-celle-ci y a expressément consenti.
 
 3
 
 170.41
-
+c) la communication sert les intérêts de la personne concernée et que
+celle-ci y a expressément consenti.
 2. Communication à des organisations privées
 a) Principe
 
@@ -229,22 +228,22 @@ quelconque, le contrôle des habitants peut les lui communiquer selon un
 classement systématique.
 c) Etat civil
 
-Art. 16 1 Les naissances, les décès et les célébrations de mariage
-peuvent être publiés dans les journaux.
+Art. 16 1 Les naissances, les décès, les célébrations de mariage et les
+enregistrements de partenariat peuvent être publiés dans les journaux, si
+les personnes concernées ont donné leur accord.5)
 2
 
-Sur demande formelle des intéressés, les officiers de l'état civil font
-abstraction de cette publication.
-d) Droit
-d'interdire
-
-Art. 17 1 La personne concernée peut faire interdire la communication
-de ses données à des personnes et organisations privées.
+…6)
 
 4
 
 170.41
 
+d) Droit
+d'interdire
+
+Art. 17 1 La personne concernée peut faire interdire la communication
+de ses données à des personnes et organisations privées.
 2
 
 La communication est autorisée malgré l'interdiction :
@@ -413,12 +412,12 @@ Ce registre contient, pour chaque fichier, les informations suivantes :
 
 a) base légale:
 b) but et moyens de traitement;
-c) nature des données traitées;
-d) origine de ces données;
 
 7
 
 170.41
+c) nature des données traitées;
+d) origine de ces données;
 e) autorités gérant conjointement le fichier;
 f) autorités ayant accès au fichier;
 g) destinataires réguliers des données contenues dans le fichier.
@@ -474,15 +473,15 @@ Droit d'accès
 Art. 33 1 Toute personne concernée peut exiger du responsable d'un
 fichier qu'il lui communique les données à caractère personnel qui la
 concernent et qui sont traitées dans un fichier déterminé.
-2
-
-En principe, la personne concernée peut elle-même consulter ses
-données.
 
 8
 
 170.41
 
+2
+
+En principe, la personne concernée peut elle-même consulter ses
+données.
 3
 
 Si des raisons importantes ou des motifs techniques s'opposent à la
@@ -532,15 +531,15 @@ surveillance pour :
 a) faire interdire le traitement;
 b) faire cesser le traitement et faire détruire les données déjà recueillies;
 c) faire constater l'illicéité du traitement.
-2
-
-Sont réservées les dispositions du Code civil suisse2) relatives à la
-protection de la personnalité.
 
 9
 
 170.41
 
+2
+
+Sont réservées les dispositions du Code civil suisse2) relatives à la
+protection de la personnalité.
 3
 
 Si le responsable du fichier conteste l'atteinte invoquée par la personne
@@ -592,6 +591,10 @@ Droit applicable
 Art. 40 Sauf disposition contraire de la présente loi, le Code de
 procédure administrative3) est applicable.
 
+10
+
+170.41
+
 Identité
 
 Art. 41 Toute personne qui revendique l'exercice des droits reconnus
@@ -601,11 +604,6 @@ Requête
 
 Art. 42 1 La personne concernée présente une requête écrite au
 responsable du fichier.
-
-10
-
-170.41
-
 2
 
 La requête contient les indications nécessaires à l'identification de la
@@ -656,17 +654,16 @@ Art. 47 Un émolument fixé dans la législation sur les émoluments ainsi
 que les frais sont perçus lorsque :
 a) le requérant abuse de ses droits manifestement et à réitérées
 reprises;
+
+11
+
+170.41
 b) le requérant a déjà obtenu le même renseignement dans les douze
 derniers mois et ne peut exciper d'un intérêt pressant;
 c) la demande nécessite l'établissement et la remise de listes ou de
 documents analogues;
 d) la demande de renseignements est faite à des fins commerciales
 évidentes.
-
-11
-
-170.41
-
 SECTION 8 : Surveillance
 Autorité de
 surveillance
@@ -714,17 +711,17 @@ Saisine
 
 Art. 51 1 La commission est saisie sur demande des personnes
 concernées ou du responsable du fichier.
+
+12
+
+170.41
+
 2
 
 Elle agit également d'office.
 
 Art. 52 1 Le Gouvernement met un secrétariat à la disposition de la
 commission.
-
-12
-
-170.41
-
 2
 
 Celui-ci a notamment pour tâche :
@@ -756,6 +753,7 @@ Ils peuvent être déliés du secret de fonction par le Parlement lorsque
 l'intérêt prépondérant de la personne concernée ou un intérêt public
 important l'exige.
 SECTION 9 : Données de police
+
 Données
 sensibles
 
@@ -776,17 +774,17 @@ fichier.
 
 Celle-ci décide si ces données peuvent être communiquées ou non au
 requérant.
+
+13
+
+170.41
+
 Communication
 à des tiers
 
 Art. 57 1 Les données à caractère personnel contenues dans les fichiers
 de la police ne peuvent être communiquées à des tiers que si une loi le
 prévoit expressément.
-
-13
-
-170.41
-
 2
 
 Ces données ne sont communiquées régulièrement qu'aux autorités
@@ -802,7 +800,7 @@ caractère personnel contenues dans les fichiers de la police que si :
 a) elle reste maîtresse de ces données;
 b) elle obtient au moins la garantie que ces données ne seront pas
 traitées ou utilisées dans des buts incompatibles avec la présente loi.
-SECTION 10: Dispositions finales
+SECTION 10 : Dispositions finales
 
 Exécution
 
@@ -842,15 +840,28 @@ AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : Jean-Marie Ory
 Le secrétaire : Jean-Claude Montavon
+
+14
+
+170.41
+
 1)
+2
+3
+4)
+5)
+
+6)
 
 RSJU 101
 RS 210
-3)
 RSJU 175.1
-4) er
-er
-1 janvier 1987 (art. 48 et 49 : 1 décembre 1986)
-2)
+1er janvier 1987 (art. 48 et 49 : 1er décembre 1986)
+Nouvelle teneur selon le ch. lll de l'annexe à la loi du 22 novembre 2006 portant
+application de la loi fédérale sur le partenariat enregistré entre personnes du même
+sexe (RSJU 211.2), en vigueur depuis le 1er janvier 2007
+Abrogé par le ch. lll de l'annexe à la loi du 22 novembre 2006 portant application de
+la loi fédérale sur le partenariat enregistré entre personnes du même sexe (RSJU
+211.2), en vigueur depuis le 1er janvier 2007
 
-14
+15
