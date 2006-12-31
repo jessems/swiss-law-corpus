@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.550"
 title: "Vollziehungsverordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "it"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/42892/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/42893/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8049"
 format: "pdf"
 ---
@@ -167,9 +167,9 @@ Art.
 2. Ricorso (art. 140 cpv. 1, art. 144 cpv. 5 LIFD)
 
 1 I ricorsi contro decisioni su reclamo devono essere inoltrati al Tribunale amministrativo del Cantone dei Grigioni.
-2 L'ammontare delle spese della procedura di ricorso si conforma alle disposizioni della legge sulla giustizia
+2 15 L'ammontare delle spese della procedura di ricorso si conforma alle disposizioni della legge sulla giustizia
 
-amministrativa nel Cantone dei Grigioni (LTA) 15 .
+amministrativa.
 Art.
 
 9
@@ -356,8 +356,9 @@ RS 642.11
 
 15
 
-CSC 370.100
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
 
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5021; entrato in vigore il 1° gen. 2007
 16
 
 RS 642.11
