@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "571.110"
 title: "Gesundheitsverordnung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/83798/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/83801/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16971"
 format: "pdf"
 ---
@@ -68,7 +68,7 @@ b) das Inverkehrbringen von Heilmitteln;
 c) die medizinische Katastrophen- und Nothilfe;
 2
 
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 1
 
@@ -184,7 +184,7 @@ Dritte gedeckt werden.
 Der Kanton koordiniert die medizinische Katastrophen- und Nothilfe. Er sorgt
 für den Sanitätsnotruf und die notwendige sanitätsdienstliche Vorratshaltung.
 
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 3
 
@@ -314,7 +314,7 @@ konservierende und orthodontische Behandlungen, Setzen von Implantatpfeilern, Be
 e) Gelenksmanipulationen mit Impuls;
 f) das Ausstellen von medizinischen Zeugnissen und Berichten;
 g) die Abgabe und die Verschreibung von Arzneimitteln.
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 5
 
@@ -441,7 +441,7 @@ Beruf notwendigen Aufzeichnungen zu machen.
 Die Aufzeichnungen sind solange aufzubewahren, als sie für die Gesundheit
 der Patientin oder des Patienten von Interesse sind, mindestens aber während
 zehn Jahren. Der Regierungsrat kann für bestimmte Tätigkeiten längere Aufbewahrungsfristen vorsehen, wenn dies im Interesse der Patientinnen und Patienten liegt.
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 7
 
@@ -566,7 +566,7 @@ Gegenüber dem zuständigen Amt ist die Inhaberin oder der Inhaber einer
 kantonalen Bewilligung als gesamtverantwortliche Person zu bezeichnen.
 3
 Die Bestimmungen über das Erlöschen einer Bewilligung gelten sinngemäss.
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 9
 
@@ -696,7 +696,7 @@ Einschränkungen der Bewegungsfreiheit und ähnliche Massnahmen sind gegen
 den Willen der Patientin oder des Patienten nur bei einer unmittelbaren und
 ernsthaften Selbst- oder Drittgefährdung zulässig.
 
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 11
 
@@ -810,11 +810,13 @@ richtsordnung.
 VIII. Straf-, Übergangs- und Schlussbestimmungen
 § 55
 
+11
+
 1. Strafbestimmungen
 
 1
 
-Mit Haft oder Busse bis zu 100 000 Franken wird bestraft:
+Mit Busse bis zu 100 000 Franken wird bestraft:
 a) wer ohne Bewilligung eine nach dieser Verordnung bewilligungspflichtige
 Tätigkeit ausübt oder sich dafür empfiehlt;
 b) wer als Inhaberin oder Inhaber einer nach dieser Verordnung ausgestellten
@@ -825,7 +827,7 @@ d) wer als Inhaberin oder Inhaber einer nach dieser Verordnung ausgestellten
 Bewilligung seiner Aufzeichnungs- und Aufbewahrungspflicht nicht nachkommt (§ 28), das Schweigegebot missachtet (§ 29) oder eine Anzeige unterlässt (§ 30).
 2
 Versuch und Gehilfenschaft sind strafbar.
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 13
 
@@ -900,16 +902,16 @@ eine Patientenapotheke zu führen, und dürfen verschreibungspflichtige Arzneimi
 3. Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-11
-
 a) Verordnung über die Volksschulen vom 25. Januar 1973
+
+12
 
 § 61 Abs. 3
 Der Regierungsrat ist befugt, Vereinbarungen über den Besuch von Schulen und
 Heimen, über die Weiter- und Fortbildung der Lehrer, über gemeinsame Lehrmittel und weitere dem Vollzug dieser Verordnung dienende Massnahmen abzuschliessen und finanzielle Verpflichtungen einzugehen. Vorbehalten bleibt die
 Zuständigkeit des Kantonsrates für Verträge, die Investitionsbeiträge oder die
 Beteiligung an interkantonalen Trägerschaften vorsehen.
-12
+13
 
 b) Verordnung über die Berufsbildung und Berufsberatung vom 19. Mai 1983
 
@@ -928,7 +930,7 @@ Schweizerischen Roten Kreuz oder vom Kanton geregelten Berufen der Gesundheits- 
 Dazu kann der Regierungsrat Vereinbarungen abschliessen und finanzielle Verpflichtungen eingehen. Vorbehalten bleibt die Zuständigkeit des Kantonsrates
 für Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen
 Trägerschaften vorsehen.
-13
+14
 
 c) Verordnung über die Mittelschulen vom 9. Mai 1973
 
@@ -937,12 +939,12 @@ Der Regierungsrat kann mit Dritten Vereinbarungen, welche Kantonseinwohnern
 den Besuch von Mittelschulen ermöglichen oder erleichtern, abschliessen und
 finanzielle Verpflichtungen eingehen. Vorbehalten bleibt die Zuständigkeit des
 Kantonsrates für Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen Trägerschaften vorsehen.
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 15
 
 571.110
-14
+15
 
 d) Gesetz über die Landwirtschaft vom 5. Februar 1976
 
@@ -955,14 +957,14 @@ und finanzielle Verpflichtungen eingehen. Vorbehalten bleibt die Zuständigkeit
 des Kantonsrates für Verträge, die Investitionsbeiträge oder die Beteiligung an
 interkantonalen Trägerschaften vorsehen.
 e) Verordnung über das landwirtschaftliche Bildungs- und Beratungswesen vom
-15
+16
 18. Oktober 1978
 
 § 21 Abs. 3 (neu)
 Er kann dazu Vereinbarungen mit Dritten abschliessen und finanzielle Verpflichtungen eingehen. Vorbehalten bleibt die Zuständigkeit des Kantonsrates für
 Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen Trägerschaften vorsehen.
 f) Kantonale Verordnung zum Bundesgesetz über den Wald vom 21. Oktober
-16
+17
 1998
 
 § 19 Abs. 3 Ziff. 5
@@ -976,14 +978,14 @@ vorsehen.
 1
 
 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
-a) die Verordnung über das Gesundheitswesen im Kanton Schwyz vom 9. Sep17
+a) die Verordnung über das Gesundheitswesen im Kanton Schwyz vom 9. Sep18
 tember 1971;
 b) die Verordnung über die schiedsgerichtliche Erledigung von Streitigkeiten
 zwischen Krankenkassen einerseits und Ärzten, Apothekern, Chiropraktoren,
 Hebammen, medizinischen Hilfspersonen, Laboratorien oder Heilanstalten
-18
-anderseits vom 7. April 1965;
 19
+anderseits vom 7. April 1965;
+20
 c) § 14 der Verordnung über den Verkehr mit Heilmitteln vom 6. Juni 1974.
 2
 Der Regierungsrat wird ermächtigt, nach Inkrafttreten des Bundesgesetzes über
@@ -1000,14 +1002,14 @@ Kantonsverfassung unterstellt.
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-20
+21
 des Inkrafttretens.
 16
 
 571.110
 1
 
-Abl 2002 1802.
+GS 20-364 mit Änderung vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61l).
 SRSZ 100.000.
 3
 Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994, SR 832.10; Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995, SR 832.102.
@@ -1026,27 +1028,30 @@ SRSZ 234.110.
 10
 SRSZ 231.110.
 11
-SRSZ 611.210.
+Abs. 1 in der Fassung vom 15. Februar 2006.
 12
-SRSZ 622.110.
+SRSZ 611.210.
 13
-SRSZ 623.110.
+SRSZ 622.110.
 14
-SRSZ 312.100.
+SRSZ 623.110.
 15
-SRSZ 622.120.
+SRSZ 312.100.
 16
-SRSZ 313.110.
+SRSZ 622.120.
 17
-GS 16-79.
+SRSZ 313.110.
 18
-GS 15-117.
+GS 16-79.
 19
-SRSZ 573.210.
+GS 15-117.
 20
-1. Januar 2004 (Abl 2003 1514).
+SRSZ 573.210.
+21
+In Kraft getreten am 1. Januar 2004 (Abl 2003 1514); Änderung vom 15. Februar 2006 am
+1. Januar 2007 (Abl 2006 2090)..
 2
 
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 17
