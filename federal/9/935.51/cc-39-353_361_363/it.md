@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/39/353_361_363"
 title: "Legge federale dell'8 giugno 1923 concernente le lotterie e le scommesse professionalmente organizzate"
 short: "LLS"
 lang: "it"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/353_361_363/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-39-353_361_363-20040401-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/353_361_363/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-39-353_361_363-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ e le scommesse professionalmente organizzate
 
 935.51
 
-dell’8 giugno 1923 (Stato 22 luglio 2003)
+dell’8 giugno 1923 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 in virtù degli articoli 35 capoverso 3, 34ter, 36 e 64bis della Costituzione federale1;
@@ -34,7 +34,7 @@ delle lotterie
 
 mento d’una posta od a dipendenza della conclusione d’un contratto, si
 offre la probabilità di conseguire un lucro sotto forma di premio, il cui
-acquisto, l’entità e la natura dipendono dell’estrazione a sorte di numeri o titoli o da altro procedimento fortuito seguendo un piano prestabilito.3
+acquisto, l’entità e la natura dipendono dell’estrazione a sorte di numeri o titoli o da altro procedimento fortuito seguendo un piano prestabilito.
 Art. 2
 B. Limitazione
 della proibizione
@@ -43,24 +43,22 @@ della proibizione
 
 trattenimenti ricreativi, sempreché i premi non consistano in danaro e
 tanto l’emissione e il sorteggio dei biglietti quanto la distribuzione dei
-premi siano in diretta correlazione col trattenimento stesso (tombole).4
+premi siano in diretta correlazione col trattenimento stesso (tombole).
 2 Siffatte lotterie sono rette esclusivamente dalla legislazione canto-
 
 nale, la quale può ammetterle, limitarle o vietarle.
+Art. 3
+C. Eccezioni
+alla proibizione
+
+Non sono proibite le lotterie a scopo di utilità pubblica o di beneficenza (art. 5 e segg.) e i prestiti a premi (art. 17 e segg.), in quanto
+siano autorizzati.
 
 RU 39 363 e CS 10 250
 1
 [CS 1 3; RU 1976 2001]
 2
 FF 1918 I 991
-3
-Contro le decisioni cantonali sulla nozione di lotterie, tombole e imprese analoghe alle
-lotterie, nel diritto federale, è ora ammissibile il ricorso di diritto amministrativo al TF
-(art. 97 e segg. OG nel testo del 20 dic. 1968 – RS 173.110).
-4
-Contro le decisioni cantonali sulla nozione di lotterie, tombole e imprese analoghe alle
-lotterie, nel diritto federale, è ora ammissibile il ricorso di diritto amministrativo al TF
-(art. 97 e segg. OG nel testo del 20 dic. 1968 – RS 173.110).
 
 1
 
@@ -68,14 +66,7 @@ lotterie, nel diritto federale, è ora ammissibile il ricorso di diritto amminis
 
 Industria
 
-Art. 3
-C. Eccezioni
-alla proibizione
-
-Non sono proibite le lotterie a scopo di utilità pubblica o di beneficenza5 (art. 5 e segg.) e i prestiti a premi (art. 17 e segg.), in quanto
-siano autorizzati.
 Art. 4
-
 D. Operazioni
 proibite
 
@@ -86,7 +77,7 @@ distribuzione dei premi, l’impiego del prodotto.
 
 II. Eccezioni alla proibizione
 1. Lotterie d’utilità pubblica o di beneficenza
-Art. 56
+Art. 53
 A. Lotterie di
 utilità pubblica
 secondo la legislazione federale
@@ -97,7 +88,8 @@ emesse
 
 1 Le lotterie a scopo d’utilità pubblica o di beneficenza possono essere
 
-2. Titolare dell’autorizzazione
+2. Titolare
+dell’autorizzazione
 
 1 L’autorizzazione non è data se non a corporazioni ed enti di diritto
 
@@ -125,30 +117,27 @@ proporzionato all’ammontare dei biglietti da emettere.
 2 L’autorizzazione può essere vincolata a certe condizioni di sicurezza.
 
 È lecito, specialmente, richiedere che determinate persone domiciliate
-5
-
-6
-
-2
-
-Contro le decisioni cantonali sulla nozione di lotterie di utilità pubblica nel diritto federale,
-è ora ammissibile il ricorso di diritto amministrativo al TF (art. 97 e segg. OG nel testo del
-20 dic. 1968 – RS 173.110).
-Nel testo francese questo articolo non è suddiviso in capoversi.
-
-Lotterie e scommesse professionalmente organizzate – LF
-
-935.51
-
 nella Svizzera assumano la responsabilità della retta esecuzione della
 lotteria e che i premi siano depositati presso un’amministrazione pubblica.
 Art. 8
 4. Durata della
 esecuzione
 
+3
+
+2
+
 1 La lotteria dev’essere condotta a termine entro due anni e, se viene
 
-estratta per serie successive, entro tre anni al più. L’autorità competente a dare l’autorizzazione (che più innanzi sarà detta «l’autorità»
+estratta per serie successive, entro tre anni al più. L’autorità compe-
+
+Nel testo francese questo articolo non è suddiviso in capoversi.
+
+Lotterie e scommesse professionalmente organizzate – LF
+
+935.51
+
+tente a dare l’autorizzazione (che più innanzi sarà detta «l’autorità»
 senz’altro) stabilisce entro questi limiti il termine per l’esecuzione di
 ogni singola lotteria.
 2 Per giustificati motivi, l’autorità può consentire, a domanda del titolare dell’autorizzazione, una proroga del termine non maggiore di un
@@ -199,6 +188,12 @@ caducità dell’autorizzazione
 
 condizioni che gli sono state poste o se trasgredisca le prescrizioni
 della legge o delle ordinanze.
+2 Quando l’autorizzazione sia revocata o l’esecuzione della lotteria,
+
+secondo il piano prestabilito, risulti inattuabile per altre ragioni,
+l’autorità deve prendere i provvedimenti necessari. Qualora il titolare
+intenda rinunziare all’esecuzione della lotteria come è prevista dal
+piano, deve darne avviso in tempo utile.
 
 3
 
@@ -206,12 +201,6 @@ della legge o delle ordinanze.
 
 Industria
 
-2 Quando l’autorizzazione sia revocata o l’esecuzione della lotteria,
-
-secondo il piano prestabilito, risulti inattuabile per altre ragioni,
-l’autorità deve prendere i provvedimenti necessari. Qualora il titolare
-intenda rinunziare all’esecuzione della lotteria come è prevista dal
-piano, deve darne avviso in tempo utile.
 Art. 14
 II. Estensione
 della lotteria in
@@ -233,11 +222,12 @@ l’autorità dei Cantoni che ne hanno autorizzato o en autorizzano unicamente l
 
 Art. 15
 III. Legislazione
-cantonale completiva
+cantonale
+completiva
 
 1 L’autorità competente a dare le autorizzazioni è designata dalla legi-
 
-slazione cantonale.7
+slazione cantonale.
 2 È pure in facoltà di quest’ultima di regolare in modo più particola-
 
 reggiato le operazioni delle lotterie.
@@ -259,29 +249,31 @@ stessa, non possono essere eseguiti nel territorio svizzero se non colI. Autoriz
 
 l’autorizzazione del Consiglio federale.
 
-2 Il Dipartimento federale delle finanze e delle dogane esaminerà il
+2 Il Dipartimento federale delle finanze4 esaminerà il programma del
 
-programma del prestito e determinerà le condizioni alle quali va
-7
+prestito e determinerà le condizioni alle quali va assoggettato. Esso
+può specialmente limitare la durata del prestito, prescrivere il numero e
+l’ammontare dei premi nonché il modo di ripartirli sulla durata del
+prestito, e fissare il saggio d’interesse. L’impresa deve offrire ogni
+garanzia per la retta esecuzione di queste prescrizioni.
+3 Per i prestiti a premi emessi da un Comune va inoltre chiesta l’auto-
+
+rizzazione del Governo cantonale.
 
 4
 
-Contro le decisioni cantonali sulla nozione di lotterie, tombole, lotterie d’utilità pubblica e
-imprese analoghe alle lotterie, nel diritto federale, è ora ammissibile il ricorso di diritto
-amministrativo (art. 97 e segg. OG, nel testo del 20 dic. 1968 – RS 173.110).
+4
+
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta modifica è
+stato tenuto conto in tutto il presente testo.
 
 Lotterie e scommesse professionalmente organizzate – LF
 
 935.51
 
-assoggettato. Esso può specialmente limitare la durata del prestito, prescrivere il numero e l’ammontare dei premi nonché il modo di ripartirli
-sulla durata del prestito, e fissare il saggio d’interesse. L’impresa deve
-offrire ogni garanzia per la retta esecuzione di queste prescrizioni.
-3 Per i prestiti a premi emessi da un Comune va inoltre chiesta l’auto-
-
-rizzazione del Governo cantonale.
 Art. 18
-II. Eccezione all’autorizzazione
+II. Eccezione
+all’autorizzazione
 
 Non possono essere autorizzati i prestiti a premi che hanno uno scopo
 di lucro e non sono emessi dalla Confederazione, da un Cantone o da
@@ -296,35 +288,41 @@ Art. 20
 IV. Effetto
 
 L’autorizzazione vale per tutto il territorio della Confederazione.
+Art. 21
 
 V. Tassa e spese
 
-1 Il Dipartimento federale delle finanze e delle dogane fissa in ogni
+1 Il Dipartimento federale delle finanze fissa in ogni singolo caso la
 
-Art. 21
-singolo caso la tassa di autorizzazione.
+tassa di autorizzazione.
 2 Le spese della procedura d’autorizzazione sono a carico del richie-
 
 dente.
 Art. 22
 VI. Vigilanza
 
-1 È in facoltà del Dipartimento federale delle finanze e delle dogane di
+1È
 
-dare all’impresa le istruzioni necessarie. Esso vigila che tali istruzioni
-e le condizioni del prestito siano osservate e prende i provvedimenti
-necessari in caso di inosservanza delle medesime.
+in facoltà del Dipartimento federale delle finanze di dare
+all’impresa le istruzioni necessarie. Esso vigila che tali istruzioni e le
+condizioni del prestito siano osservate e prende i provvedimenti necessari in caso di inosservanza delle medesime.
+
 2 L’impresa ha l’obbligo di dare all’autorità tutte le informazioni che
 
 occorressero per l’esercizio della vigilanza.
-Art. 238
+Art. 235
 VII. Bollo
 
 1 I prestiti svizzeri a premi sono sottoposti al diritto di bollo della Con-
 
 federazione in conformità della legislazione federale.
+2 Qualora un prestito sia esentato dal diritto di bollo dalla legislazione
 
-8
+federale, i titoli del prestito sono presentati, compiuta la procedura
+d’autorizzazione, all’Amministrazione federale delle contribuzioni per
+esservi muniti d’un bollo di controllo. Questa bollatura è gratuita.
+
+5
 
 I prestiti a premi emessi dopo il 30 giu. 1974 non sono più soggetti al diritto di bollo
 (LF del 27 giu. 1973 sulle tasse di bollo – RS 641.10).
@@ -335,18 +333,14 @@ I prestiti a premi emessi dopo il 30 giu. 1974 non sono più soggetti al diritto
 
 Industria
 
-2 Qualora un prestito sia esentato dal diritto di bollo dalla legislazione
-
-federale, i titoli del prestito sono presentati, compiuta la procedura
-d’autorizzazione, all’Amministrazione federale delle contribuzioni per
-esservi muniti d’un bollo di controllo. Questa bollatura è gratuita.
 Art. 24
 B. Prestiti esteri 1 I prestiti a premi emessi all’estero non possono essere eseguiti nella
 a premi
 Svizzera se non coll’autorizzazione del Dipartimento federale delle
 I. Autorizzazione
 
-finanze e delle dogane. Essi devono adempiere almeno le stesse condizioni che sono richieste per i prestiti a premi emessi nella Svizzera.
+finanze. Essi devono adempiere almeno le stesse condizioni che sono
+richieste per i prestiti a premi emessi nella Svizzera.
 
 2 L’autorizzazione non è concessa che in via eccezionale.
 3 Essa è pubblicata nel Foglio ufficiale svizzero di commercio.
@@ -371,44 +365,37 @@ facoltà di presentare i titoli a premi per la bollatura.
 
 4 Per la bollatura dev’essere pagata una tassa stabilita per ogni singolo
 
-prestito dal Dipartimento federale delle finanze e delle dogane e il cui
-ammontare va indicato nella pubblicazione dell’autorizzazione.
+prestito dal Dipartimento federale delle finanze e il cui ammontare va
+indicato nella pubblicazione dell’autorizzazione.
 Art. 26
 III. Vigilanza
 
-1 È in facoltà del Dipartimento federale delle finanze e delle dogane di
+1 È in facoltà del Dipartimento federale delle finanze di prendere in
 
-prendere in ogni tempo i provvedimenti necessari per assicurare la
-retta esecuzione dei prestiti esteri a premi.
+ogni tempo i provvedimenti necessari per assicurare la retta esecuzione
+dei prestiti esteri a premi.
 2 Esso può altresì revocare l’autorizzazione.
 3 In quest’ultimo caso, rimane lecito di eseguire il commercio dei titoli
 
 del prestito già bollati.
-
-6
-
-Lotterie e scommesse professionalmente organizzate – LF
-
-935.51
-
-Art. 27
-C. Ricorso
-
-1 Contro le decisioni prese dal Dipartimento federale delle finanze e
-
-delle dogane in applicazione degli articoli 17, 21, 22, 24, 25 e 26 è
-ammesso il ricorso al Consiglio federale entro il termine di 14 giorni a
-contare dalla loro notificazione9.
-2 Il ricorso può essere esercitato dall’impresa che emette od eseguisce
-
-il prestito.
-3 La risoluzione del Consiglio federale è inappellabile.
+Art. 276
+C. ...
 
 Art. 28
 1 Il commercio professionale dei titoli a premi non può essere eserciD. Commercio
 professionale di
 tato che in forza d’un’autorizzazione concessa dalla competente autotitoli a premi
 I. Autorizzazione rità cantonale. La legislazione cantonale designa codesta autorità e
+6
+
+6
+
+Abrogato dal n. 132 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
+
+Lotterie e scommesse professionalmente organizzate – LF
+
+935.51
 
 determina le condizioni e la procedura per ottenere l’autorizzazione
 nonché la durata della validità della stessa.
@@ -422,7 +409,7 @@ essere, a loro volta, specialmente autorizzati.
 4 La concessione dell’autorizzazione al capo dell’impresa, ai suoi col-
 
 laboratori ed ai suoi agenti deve essere comunicata al Dipartimento
-federale delle finanze e delle dogane e adeguatamente pubblicata.
+federale delle finanze e adeguatamente pubblicata.
 Art. 29
 II. Controllo
 
@@ -438,18 +425,6 @@ un periodo di dieci anni.
 3 Tanto l’atto di compra-vendita quanto il libro giornale devono, a
 
 richiesta, essere sottoposti per esame alle autorità di polizia, ai tribunali e all’Amministrazione federale delle contribuzioni.
-
-9
-
-Ora: è ammesso il ricorso di diritto amministrativo al TF entro il termine di 30 giorni a
-contare dalla loro notificazione (art. 97 e segg. OG – RS 173.110).
-
-7
-
-935.51
-
-Industria
-
 Art. 30
 III. Divieto di
 combinazioni
@@ -458,7 +433,8 @@ Chiunque eserciti professionalmente il commercio di titoli a premi
 deve astenersi dal combinare con altri atti giuridici le operazioni d’alienazione di essi titoli.
 Art. 31
 
-IV. Revoca dell’autorizzazione
+IV. Revoca
+dell’autorizzazione
 
 L’autorizzazione può essere revocata quando il titolare si renda ripetutamente colpevole di trasgressione delle prescrizioni federali o cantonali.
 Art 32
@@ -469,6 +445,12 @@ Sono proibiti:
 la vendita a pagamento rateale dei titoli a premi;
 l’alienazione delle probabilità di guadagno di prestiti a premi sotto
 qualunque forma, e specialmente sotto forma delle cosiddette promesse (vendita del diritto di partecipazione all’estrazione, locazione di
+7
+
+935.51
+
+Industria
+
 obbligazioni a premi per l’estrazione ed altre operazioni simili) o per
 mezzo della creazione di società di partecipazione;
 il commercio ambulante di titoli a premi autorizzati o la cerca a domicilio di commissioni di tali titoli.
@@ -491,13 +473,6 @@ lettere o di stampati o sotto altra forma;
 la cessione in affitto o a qualsiasi altro titolo di locali per l’esercizio
 dell’impresa;
 l’attività prestata come impiegato dell’impresa od in qualità analoga.
-
-8
-
-Lotterie e scommesse professionalmente organizzate – LF
-
-935.51
-
 Art. 34
 B. Eccezioni alla
 proibizione
@@ -521,10 +496,22 @@ indicanti all’esterno un contenuto di tal genere, non sono trasportati
 dalla posta che se lo speditore provi che la lotteria è autorizzata.
 2 L’autorità che concede o revoca un’autorizzazione deve informarne
 
-senz’indugio e d’ufficio la Direzione generale dell’Azienda delle
-PTT10.
+senz’indugio e d’ufficio la Direzione generale dell’Azienda delle PTT7.
+
+7
+
+8
+
+Nuova denominazione giusta il n. 1 dell’all. alla L del 21 giu. 1991 sulle telecomunicazioni [RU 1992 581]. Ora: La Posta.
+
+Lotterie e scommesse professionalmente organizzate – LF
+
+935.51
+
 Art. 36
-II. Invii di giornali e periodici
+II. Invii di
+giornali e
+periodici
 
 I giornali e i periodici che servono essenzialmente alla diffusione di
 annunci di lotterie che non siano prestiti a premi, sono esclusi dal trasporto per posta e ritornati allo speditore con l’indicazione del motivo.
@@ -539,28 +526,16 @@ un’impresa di scommesse proibite e relative alla conclusione di scommesse, né
 D. Disposizioni penali e di procedura
 Art. 38
 A. Disposizioni
-penali
+penali8
 I. Lotterie
 1. Emissione,
 esecuzione
 
-10
-11
-
 1 Chiunque emette od eseguisce una lotteria proibita dalla presente
 
-legge, è punito con la prigionia o cogli arresti11 fino a tre mesi o con la
+legge, è punito con la prigionia o cogli arresti fino a tre mesi o con la
 multa fino a diecimila franchi. Le due pene possono essere cumulate.
 2 L’acquisto dei biglietti non è punito.
-
-Nuova denominazione giusta il n. 1 dell’all. alla L del 21 giu. 1991 sulle telecomunicazioni [RU 1992 581]. Ora: La Posta.
-Vedi ora nondimeno l’art. 333 cpv. 2 CP (RS 311.0).
-
-9
-
-935.51
-
-Industria
 
 Art. 39
 2. Commercio
@@ -572,7 +547,7 @@ chiunque, senza possedere l’autorizzazione dell’autorità, collabora o
 agisce per conto d’altra persona esercitante professionalmente il commercio dei titoli a premi;
 chiunque vende a pagamento rateale titoli a premio, aliena probabilità
 di guadagno, crea società di partecipazione,
-è punito con la prigionia o gli arresti12 fino a due mesi o con la multa
+è punito con la prigionia o gli arresti fino a due mesi o con la multa
 fino a cinquemila franchi. Le due pene possono essere cumulate.
 Art. 40
 
@@ -584,9 +559,22 @@ autorizzati o sollecita a domicilio commissioni di tali titoli;
 chiunque fa per professione il commercio ambulante di titoli che non
 siano lotterie autorizzate,
 è punito con la multa fino a mille franchi.
-Art. 41
 
-4. Altre contravvenzioni
+8
+
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
+
+9
+
+935.51
+
+Industria
+
+Art. 41
+4. Altre
+contravvenzioni
 
 1 Chiunque, esercitando per professione il commercio di titoli a premi,
 
@@ -606,22 +594,10 @@ professionali
 Chiunque per professione conclude, negozia o fornisce l’occasione di
 concludere scommesse proibite;
 chiunque esercita un’impresa di tal genere,
-è punito con la prigionia o cogli arresti13 fino a tre mesi o con la multa
+è punito con la prigionia o cogli arresti fino a tre mesi o con la multa
 fino a diecimila franchi. Le due pene possono essere cumulate.
-
-12
-13
-
-10
-
-Vedi ora nondimeno l’art. 333 cpv. 2 CP (RS 311.0).
-Vedi ora nondimeno l’art. 333 cpv. 2 CP (RS 311.0).
-
-Lotterie e scommesse professionalmente organizzate – LF
-
-935.51
-
 Art. 43
+
 III. Disposizioni
 comuni
 1. Confisca
@@ -634,14 +610,22 @@ Art. 44
 
 2. Recidiva
 
+10
+
 Il giudice può aumentare la pena fino al doppio del massimo previsto
 o, nei casi di cui agli articoli 40 e 41, può anche cumulare la pena privativa della libertà con la multa in confronto di chi, essendo già stato
 punito per aver trasgredito la presente legge, si renda colpevole di una
 nuova trasgressione della stessa prima che siano trascorsi i tre anni dal
 giorno in cui la sentenza è passata in giudicato.
-Art. 45
 
-3. Persone giuridiche e società
+Lotterie e scommesse professionalmente organizzate – LF
+
+935.51
+
+Art. 45
+3. Persone
+giuridiche e
+società
 
 Quando una persona giuridica od una società si renda colpevole,
 nell’esercizio della propria attività, di una delle trasgressioni di legge
@@ -650,11 +634,12 @@ della medesima.
 Art. 46
 
 4. Applicazione
-del Codice penale federale
+del Codice
+penale federale
 
 Per le trasgressioni alla presente legge è applicabile, in quanto essa
 non disponga altrimenti, la prima parte del Codice penale federale del
-4 febbraio 185314 .
+4 febbraio 18539 .
 Art. 47
 
 B. Procedura
@@ -664,26 +649,15 @@ Spetta ai Cantoni di perseguire e di giudicare le trasgressioni alla presente le
 Art. 48
 
 II. Foro.
-Unità del procedimento
-
-14
+Unità del
+procedimento
 
 Per il procedimento e il giudizio d’una trasgressione sono competenti
 le autorità del Cantone in cui essa è stata commessa e quelle del Cantone di domicilio del colpevole. Il processo viene compiuto nel luogo
 in cui è stata prima aperta l’istruzione. Una trasgressione non può dar
 luogo a più d’un procedimento penale.
-
-[RU III 335, VI 284 art. 5, 19 250, 28 127 art. 227 cpv. 1 n. 6; CS 3 386 art. 342 cpv. 2
-n. 3, 4 777 art. 61, 7 698 art. 69 n. 4 872 art. 48. CS 3 187 art. 398 cpv. 2 lett. a].
-Ora: le disposizioni generali del CP (art. 334 CP – RS 311.0).
-
-11
-
-935.51
-
-Industria
-
 Art. 49
+
 III. Foro per
 i partecipanti
 
@@ -696,11 +670,23 @@ Art. 50
 IV. Concorso di
 più trasgressioni
 
+9
+
 Se contro alcuno si procede per più trasgressioni fra esse in correlazione e commesse in luoghi diversi, competenti sono per il procedimento e il giudizio anche degli altri fatti le autorità del luogo, in cui
 egli ha commesso il fatto al quale è comminata la pena più grave, e
 quelle del domicilio del colpevole.
-Art. 5115
 
+[RU III 335, VI 284 art. 5, 19 250, 28 127 art. 227 cpv. 1 n. 6; CS 3 386 art. 342 cpv. 2
+n. 3, 4 777 art. 61, 7 698 art. 69 n. 4 872 art. 48. CS 3 187 art. 398 cpv. 2 lett. a].
+Ora: le disposizioni generali del CP (art. 334 CP – RS 311.0).
+
+11
+
+935.51
+
+Industria
+
+Art. 5110
 V. Contestazione
 sul foro
 
@@ -718,27 +704,8 @@ nonché delle ordinanze delle autorità di rinvio pronunciate sul loro
 territorio in applicazione della presente legge.
 2 In conformità degli articoli 160 e seguenti della legge federale del
 
-22 marzo 189316 sull’organizzazione giudiziaria federale, il Dipartimento federale di giustizia e polizia può ricorrere in cassazione17 presso il Tribunale federale contro i giudizi di merito pronunciati dai tribunali cantonali in applicazione della presente legge, nonché contro le
+22 marzo 189311 sull’organizzazione giudiziaria federale, il Dipartimento federale di giustizia e polizia può ricorrere in cassazione12 presso il Tribunale federale contro i giudizi di merito pronunciati dai tribunali cantonali in applicazione della presente legge, nonché contro le
 ordinanze delle autorità cantonali di rinvio.
-
-15
-16
-
-17
-
-12
-
-Nuovo testo giusta il n. 20 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71).
-[RU 28 127 393, 37 802, 43 453 art. 80 cpv. 2, 44 749; CS 1 148 art. 16 lett. c e in fine,
-disp. fin. mod. 20 giu. 1947, 3 286 art. 342 cpv. 2 n. 4. CS 3 499 art. 169]. Alle disp. cit.
-corrispondono ora gli art. 268 e segg. PP (RS 312.0).
-Ora: il procuratore generale della Confederazione può ricorrere per cassazione
-(art. 268 e segg. PP – RS 312.0).
-
-Lotterie e scommesse professionalmente organizzate – LF
-
-935.51
 
 E. Disposizioni transitorie e finali
 A. Disposizioni
@@ -747,7 +714,7 @@ I. ...
 II. Prestiti esteri
 a premi
 
-Art. 5318
+Art. 5313
 Art. 54
 1 I titoli di prestiti a premi emessi all’estero possono, in via eccezio-
 
@@ -758,6 +725,28 @@ proprietà o di pegno.
 2 Le condizioni d’ammissione e la procedura da seguire saranno sta-
 
 bilite con un’ordinanza del Consiglio federale.
+
+10
+11
+
+12
+13
+
+12
+
+Nuovo testo giusta il n. 20 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° apr. 2004 (RS 173.71).
+[RU 28 127 393, 37 802, 43 453 art. 80 cpv. 2, 44 749; CS 1 148 art. 16 lett. c e in fine,
+disp. fin. mod. 20 giu. 1947, 3 286 art. 342 cpv. 2 n. 4. CS 3 499 art. 169]. Alle disp. cit.
+corrispondono ora gli art. 268 e segg. PP (RS 312.0).
+Ora: il procuratore generale della Confederazione può ricorrere per cassazione
+(art. 268 e segg. PP – RS 312.0).
+Disp. trans. priva d’oggetto.
+
+Lotterie e scommesse professionalmente organizzate – LF
+
+935.51
+
 Art. 55
 B. Disposizioni
 finali
@@ -779,12 +768,10 @@ sarie per l’esecuzione della presente legge.
 2 Mediante ordinanza, esso può sottoporre delle imprese analoghe alle
 
 lotterie alle disposizioni della presente legge.
-Data dell’entrata in vigore: 1° luglio 192419
+Data dell’entrata in vigore: 1° luglio 192414
 
-18
-19
+14
 
-Disp. trans. priva d’oggetto.
 DCF del 30 ott. 1923 (RU 39 376).
 
 13

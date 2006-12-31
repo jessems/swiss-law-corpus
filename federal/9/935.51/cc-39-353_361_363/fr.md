@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/39/353_361_363"
 title: "Loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels"
 short: "LLP"
 lang: "fr"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/353_361_363/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-39-353_361_363-20040401-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/353_361_363/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-39-353_361_363-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ sur les loteries et les paris professionnels
 
 935.51
 
-du 8 juin 1923 (Etat le 22 juillet 2003)
+du 8 juin 1923 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 35, al. 3, 34ter, 36 et 64bis de la constitution fédérale1;
+vu les art. 35, al. 3, 34ter, 36 et 64bis de la constitution1,
 vu le message du Conseil fédéral du 13 août 19182,
 décrète:
 
@@ -34,7 +34,7 @@ des loteries
 ment ou lors de la conclusion d’un contrat, la chance de réaliser un
 avantage matériel consistant en un lot, l’acquisition, l’importance ou la
 nature de ce lot étant subordonnées, d’après un plan, au hasard d’un
-tirage de titres ou de numéros ou de quelque procédé analogue.3
+tirage de titres ou de numéros ou de quelque procédé analogue.
 Art. 2
 B. Limitation de
 la prohibition
@@ -43,24 +43,23 @@ la prohibition
 
 d’une réunion récréative, lorsque les lots ne consistent pas en espèces
 et que l’émission et le tirage des billets, ainsi que la délivrance des
-lots, sont en corrélation directe avec la réunion récréative (tombolas).4
+lots, sont en corrélation directe avec la réunion récréative (tombolas).
 2 Les loteries de ce genre sont régies exclusivement par la législation
 
 cantonale, qui peut les admettre, les restreindre ou les interdire.
+Art. 3
+C. Exceptions
+à la prohibition
+
+Sont exceptés de la prohibition les loteries servant à des fins d’utilité
+publique ou de bienfaisance (art. 5 ss) et les emprunts à primes
+(art. 17 ss), en tant que l’organisation et l’exploitation en sont permises.
 
 RO 39 361 et RS 10 247
 1
 [RS 1 3; RO 1976 2001]
 2
 FF 1918 IV 343
-3
-Contre les décisions cantonales concernant la définition, en droit fédéral, des loteries, des
-entreprises analogues aux loteries et des tombolas, le recours de droit administratif au TF
-est actuellement recevable (art. 97 et s. OJ – RS 173.110).
-4
-Contre les décisions cantonales concernant la définition, en droit fédéral, des loteries, des
-entreprises analogues aux loteries et des tombolas, le recours de droit administratif au TF
-est actuellement recevable (art. 97 et s. OJ – RS 173.110).
 
 1
 
@@ -68,15 +67,7 @@ est actuellement recevable (art. 97 et s. OJ – RS 173.110).
 
 Services
 
-Art. 3
-C. Exceptions
-à la prohibition
-
-Sont exceptés de la prohibition les loteries servant à des fin d’utilité
-publique ou de bienfaisance5 (art. 5 et s.) et les emprunts à primes
-(art. 17 et s.), en tant que l’organisation et l’exploitation en sont permises.
 Art. 4
-
 D. Opérations
 interdites
 
@@ -87,7 +78,7 @@ l’emploi du produit.
 
 II. Exceptions à la prohibition
 1. Loteries d’utilité publique ou de bienfaisance
-Art. 56
+Art. 53
 A. Loteries
 d’utilité publique
 selon la législation fédérale
@@ -118,31 +109,27 @@ Art. 7
 l’octroi de
 l’autorisation
 
-5
-
-6
-
-2
-
 1 L’autorisation n’est accordée que si l’entreprise offre aux acquéreurs
 
 de billets des garanties suffisantes au point de vue de la sécurité et de
 la protection de leurs droits, et si la valeur totale des lots est convenablement proportionnée au montant des billets à émettre.
-
-Contre les décisions cantonales concernant la définition, en droit fédéral des loteries
-d’utilité publique, le recours de droit administratif au TF est actuellement recevable
-(art. 97 et s. OJ – RS 173.110).
-Dans les textes allemand et italien, cet article est divisé en deux alinéas. Le 2e al. correspond à la 2e phrase du présent texte.
-
-Loteries et paris professionnels – LF
-
-935.51
-
 2 L’autorisation peut être subordonnée à certaines conditions de sécu-
 
 rité. Il est loisible d’exiger, notamment, que des personnes désignées à
 cet effet et domiciliées en suisse assument la responsabilité de l’exploitation correcte de la loterie et que les lots soient consignés auprès
 d’une administration publique.
+
+3
+
+2
+
+Dans les textes allemand et italien, cet article est divisé en deux alinéas. L’al. 2 correspond
+à la 2e phrase du présent texte.
+
+Loteries et paris professionnels – LF
+
+935.51
+
 Art. 8
 4. Durée de
 l’exploitation
@@ -201,14 +188,15 @@ ou des ordonnances.
 2 Si l’autorisation est révoquée ou si l’exploitation de la loterie. telle
 
 qu’elle est prévue par le plan, est irréalisable ou si elle est abandonnée
+en raison d’autres circonstances, l’autorité prend les mesures nécessaires. Si le titulaire entend renoncer à l’exploitation de la loterie telle
+qu’elle est prévue par le plan, il doit en donner avis en temps utile.
+
 3
 
 935.51
 
 Services
 
-en raison d’autres circonstances, l’autorité prend les mesures nécessaires. Si le titulaire entend renoncer à l’exploitation de la loterie telle
-qu’elle est prévue par le plan, il doit en donner avis en temps utile.
 Art. 14
 II. Exploitation
 dans d’autres
@@ -236,7 +224,7 @@ complémentaire
 1 La
 
 législation cantonale désigne une autorité unique, compétente
-pour accorder les autorisations.7
+pour accorder les autorisations.
 
 2 Elle peut réglementer d’une façon plus détaillée les opérations des
 
@@ -257,25 +245,11 @@ A. Emprunts à
 primes suisses
 I. Autorisation
 
-7
-
-4
-
 1 L’émission d’emprunts à primes sur territoire suisse ne peut avoir
 
 lieu, en tant qu’elle n’est pas effectuée par la Confédération, qu’avec
 l’autorisation du Conseil fédéral.
-
-Contre les décisions cantonales concernant la définition, en droit fédéral, des loteries, des
-tombolas, des loteries d’utilité publique et des entreprises analogues aux loteries,
-le recours de droit administratif au TF est actuellement recevable (art. 97 et s. OJ –
-RS 173.110).
-
-Loteries et paris professionnels – LF
-
-935.51
-
-2 Le Département fédéral des finances8 examine le programme
+2 Le Département fédéral des finances4 examine le programme
 d’emprunt et détermine les conditions à remplir. Il peut notamment
 limiter la durée de l’emprunt, prescrire le nombre et le montant des
 primes ainsi que leur mode de répartition sur la durée de l’emprunt, et
@@ -284,6 +258,17 @@ l’exécution de ces prescriptions.
 3 L’autorisation du gouvernement cantonal doit en outre être requise
 
 pour les emprunts à primes organisés par une commune.
+4
+
+4
+
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
+cette modification dans tout le présent texte.
+
+Loteries et paris professionnels – LF
+
+935.51
+
 Art. 18
 II. Exception à
 l’autorisation
@@ -302,15 +287,15 @@ Art. 20
 IV. Effets
 
 L’autorisation déploie ses effets sur tout le territoire de la Confédération.
+Art. 21
 
 V. Emolument
 et frais
 
 1 Le Département fédéral des finances fixe dans chaque cas l’émo-
 
-Art. 21
 lument d’autorisation.
-2 Les frais de la procédure d’autorisation sont a la charge du requérant.
+2 Les frais de la procédure d’autorisation sont à la charge du requérant.
 
 Art. 22
 VI. Surveillance
@@ -323,20 +308,7 @@ d’infraction, il prend les mesures exigées par les circonstances.
 2 L’entreprise est tenue de fournir à l’autorité tous renseignements
 
 nécessaires à l’exercice de la surveillance.
-
-8
-
-Nouvelle dénomination selon l’art. 1er de l’ACF du 23 avril 1980 concernant l’adaptation
-des dispositions du droit fédéral aux nouvelles dénominations des départements et des
-offices (non publié). Il a été tenu compte de cette modification dans tout le présent texte.
-
-5
-
-935.51
-
-Services
-
-Art. 239
+Art. 235
 VII. Timbre
 
 1 Les emprunts à primes suisses sont soumis au droit de timbre de la
@@ -346,6 +318,18 @@ Confédération en conformité de la législation fédérale.
 
 bre, les titres de cet emprunt sont présentés, après clôture de la procédure d’autorisation, à l’Administration fédérale des contributions pour
 y être revêtus d’un timbre de contrôle. Ce timbrage est gratuit.
+
+5
+
+Les emprunts à primes émis après le 30 juin 1974 ne sont plus soumis au droit de timbre
+(LF du 27 juin 1973 sur les droits de timbre – RS 641.10).
+
+5
+
+935.51
+
+Services
+
 Art. 24
 B. Emprunts
 à primes
@@ -388,32 +372,8 @@ mesures nécessaires pour assurer l’exploitation correcte des emprunts
 3 Si l’autorisation est retirée, le commerce des valeurs de l’emprunt
 
 déjà munies du timbre demeure licite.
-
-9
-
-6
-
-Les emprunts à primes émis après le 30 juin 1974 ne sont plus soumis au droit de timbre
-(LF du 27 juin 1973 sur les droits de timbre – RS 641.10).
-
-Loteries et paris professionnels – LF
-
-935.51
-
-Art. 27
-C. Recours
-
-1 Les
-
-décisions prises par le Département fédéral des finances en
-application des art. 17, 21, 22, 24, 25 et 26 peuvent faire l’objet d’un
-recours au Conseil fédéral dans les quatorze jours à partir de leur
-communication10.
-
-2 Le recours peut être formé par l’entreprise qui organise ou exploite
-
-l’emprunt.
-3 Le Conseil fédéral statue définitivement.
+Art. 276
+C. ...
 
 Art. 28
 1 Le commerce professionnel des valeurs à lots ne peut être exercé
@@ -428,6 +388,17 @@ la procédure d’octroi et la durée de validité de l’autorisation.
 2 L’autorisation n’est accordée qu’à une personne physique ou à une
 
 firme établies dans le canton et inscrites au registre du commerce. Les
+6
+
+6
+
+Abrogé par le ch. 132 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+
+Loteries et paris professionnels – LF
+
+935.51
+
 cantons peuvent subordonner l’octroi de l’autorisation à certaines conditions notamment au dépôt de sûretés appropriées et au paiement d’un
 émolument annuel.
 3 Les aides et agents du titulaire de l’autorisation doivent être eux-
@@ -452,19 +423,8 @@ pendant dix ans.
 journal et les actes de vente sont soumis, sur réquisition, à
 l’examen des autorités de police, des tribunaux et de l’Administration
 fédérale des contributions.
-
-10
-
-Actuellement «d’un recours de droit administratif an TF dans les trente jours dès la
-notification de la décision» (art. 97 et s. OJ – RS 173.110).
-
-7
-
-935.51
-
-Services
-
 Art. 30
+
 III. Prohibition
 de la combinaison avec
 d’autres actes
@@ -496,6 +456,12 @@ participation;
 le colportage et la prise de commandes à domicile de titres d’emprunts
 à primes autorisés.
 
+7
+
+935.51
+
+Services
+
 B. Des paris professionnels
 Art. 33
 A. Prohibition
@@ -515,13 +481,6 @@ façon;
 la remise à bail ou à tout autre titre de locaux en vue de l’exploitation
 de l’entreprise;
 l’activité comme employé de l’entreprise ou à titre analogue.
-
-8
-
-Loteries et paris professionnels – LF
-
-935.51
-
 Art. 34
 B. Exceptions
 à la prohibition
@@ -542,25 +501,37 @@ billets, valeurs
 ainsi que de coupons ou de listes de tirage de loteries et les envois fermés dont l’extérieur indique qu’ils ont un tel contenu, ne sont transportés par la poste que si l’expéditeur prouve que la loterie est autorisée.
 2 L’autorité qui accorde ou retire une autorisation en informe sans
 
-retard et d’office la Direction générale de l’Entreprise des PTT11.
+retard et d’office la Direction générale de l’Entreprise des PTT7.
 Art. 36
 II. Envois de
 journaux et
 périodiques
 
+7
+
+8
+
 Les journaux et périodiques servant essentiellement à la diffusion
 d’annonces de loteries autres que des emprunts à primes, sont exclus
 du transport par la poste et retournés à l’expéditeur avec indication des
 motifs.
-Art. 37
 
-B. Paris professionnels
+Nouvelle dénomination selon le ch. 1 de l’appendice à la loi du 21 juin 1991 sur les
+télécommunications [RO 1992 581]. Actuellement «La Poste suisse».
+
+Loteries et paris professionnels – LF
+
+935.51
+
+Art. 37
+B. Paris
+professionnels
 
 La poste ne transporte pas les envois ouverts de communications provenant d’une entreprise de paris prohibée et relatives à la conclusion
 de paris, non plus que les envois fermés dont l’extérieur indique qu’ils
 contiennent des communications de cette nature.
 
-D. Dispositions pénales et procédure
+D. Dispositions pénales8 et procédure
 Art. 38
 A. Dispositions
 pénales
@@ -570,23 +541,10 @@ exploitation
 
 1 Celui qui organise ou exploite une loterie prohibée par la présente
 
-loi, est puni de l’emprisonnement ou des arrêts12 jusqu’à trois mois ou
+loi, est puni de l’emprisonnement ou des arrêts jusqu’à trois mois ou
 de l’amende jusqu’à 10 000 francs. Les deux peines peuvent être
 cumulées.
 2 La mise dans une loterie n’est pas punissable.
-
-11
-12
-
-Nouvelle dénomination selon le ch. 1 de l’appendice à la loi du 21 juin 1991 sur les
-télécommunications [RO 1992 581]. Actuellement «La Poste suisse».
-Voir cependant l’art. 333 al. 2 CP (RS 311.0).
-
-9
-
-935.51
-
-Services
 
 Art. 39
 2. Commerce
@@ -600,7 +558,7 @@ l’agent d’une personne faisant professionnellement le commerce de
 valeurs à lots;
 celui qui vend à tempérament des valeurs à lots, aliène des chances de
 gain, crée des sociétés de participation,
-est puni de l’emprisonnement ou des arrêts13 jusqu’à deux mois ou de
+est puni de l’emprisonnement ou des arrêts jusqu’à deux mois ou de
 l’amende jusqu’à 5000 francs. Les deux peines peuvent être cumulées.
 Art. 40
 
@@ -611,8 +569,20 @@ domicile des commandes de titres semblables;
 celui qui colporte professionnellement des valeurs d’autres loteries
 autorisées,
 est puni de l’amende jusqu’à 1000 francs.
-Art. 41
 
+8
+
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon
+la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la
+LF du 13 déc. 2002 (RO 2006 3459).
+
+9
+
+935.51
+
+Services
+
+Art. 41
 4. Autres contraventions
 
 1 Celui qui, dans le commerce professionnel des valeurs à lots, ne se
@@ -627,27 +597,16 @@ est puni de l’amende jusqu’à 1000 francs.
 
 rale sur les droits de timbre.
 Art. 42
-II. Paris professionnels
+II. Paris
+professionnels
 
 Celui qui, professionnellement, conclut, négocie ou fournit l’occasion
 de conclure des paris interdits;
 celui qui exploite une entreprise de ce genre,
-est puni de l’emprisonnement ou des arrêts14 jusqu’à trois mois ou de
+est puni de l’emprisonnement ou des arrêts jusqu’à trois mois ou de
 l’amende jusqu’à 10 000 francs. Les deux peines peuvent être cumulées.
-
-13
-14
-
-10
-
-Voir cependant l’art. 333 al. 2 CP (RS 311.0).
-Voir cependant l’art. 333 al. 2 CP (RS 311.0).
-
-Loteries et paris professionnels – LF
-
-935.51
-
 Art. 43
+
 III. Dispositions
 communes
 1. Confiscation
@@ -664,24 +623,30 @@ Art. 44
 Lorsque celui qui a été puni pour une infraction à la présente loi,
 commet une nouvelle infraction à cette loi dans les trois ans dès
 l’entrée en force du jugement, le juge peut élever la peine jusqu’au
-double du maximum prévu ou encore, dans les cas énoncés aux articles
-40 et 41, cumuler la peine privative de liberté et l’amende.
+double du maximum prévu ou encore, dans les cas énoncés aux art. 40
+et 41, cumuler la peine privative de liberté et l’amende.
 Art. 45
 
 3. Personnes
 morales
 et sociétés
 
+10
+
 Lorsqu’une personne morale ou une société enfreint les art. 38 à 42
 dans l’exploitation de son négoce, les organes agissants de la personne
 morale ou les associés agissants sont punissables.
-Art. 46
 
+Loteries et paris professionnels – LF
+
+935.51
+
+Art. 46
 4. Application
 du code pénal
 fédéral
 
-La première partie du code pénal fédéral du 4 février 185315 est applicable pour le jugement des infractions à la présente loi, à moins que
+La première partie du code pénal fédéral du 4 février 18539 est applicable pour le jugement des infractions à la présente loi, à moins que
 celle-ci n’en dispose autrement.
 Art. 47
 
@@ -694,23 +659,11 @@ Art. 48
 II. For. Interdiction du cumul
 des poursuites
 
-15
-
 Sont compétentes pour la poursuite et le jugement l’autorité du canton
 où l’infraction a été commise et celle du canton où l’inculpé a sa résidence. Le procès a lieu là où la première instruction a été ouverte. Une
 infraction ne peut pas faire l’objet de plusieurs poursuites pénales.
-
-[RO III 335, VI 300 art. 5, 19 244, 28 113 art. 227 al. 1 ch. 6; RS 3 295 art. 342 al. 2
-ch. 3, 4 798 art. 61, 7 752 art. 69 ch. 4 872 art. 48. RS 3 193 art. 398 al. 2 let. a].
-Actuellement «Les dispositions générales du CP» (art. 334 CP – RS 311.0).
-
-11
-
-935.51
-
-Services
-
 Art. 49
+
 III. For en cas de
 participation
 
@@ -727,14 +680,30 @@ Lorsqu’un inculpé est poursuivi pour plusieurs infractions en corrélation en
 été commise l’infraction punie de la peine la plus forte et celle du lieu
 où l’inculpé a sa résidence sont aussi compétentes pour la poursuite et
 le jugement des autres infractions.
-Art. 5116
+Art. 5110
 
 V. Contestation
 en matière de for
 
-S’il y a contestation sur l’attribution de la compétence entre les autorités de plusieurs cantons, la cour des plaintes du Tribunal pénal fédéral désigne le canton qui a le droit et l’obligation de poursuivre.
-Art. 52
+9
 
+10
+
+S’il y a contestation sur l’attribution de la compétence entre les autorités de plusieurs cantons, la cour des plaintes du Tribunal pénal fédéral désigne le canton qui a le droit et l’obligation de poursuivre.
+
+[RO III 335, VI 300 art. 5, 19 244, 28 113 art. 227 al. 1 ch. 6; RS 3 295 art. 342 al. 2
+ch. 3, 4 798 art. 61, 7 752 art. 69 ch. 4 872 art. 48. RS 3 193 art. 398 al. 2 let. a].
+Actuellement «Les dispositions générales du CP» (art. 334 CP – RS 311.0).
+Nouvelle teneur selon le ch. 20 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+
+11
+
+935.51
+
+Services
+
+Art. 52
 VI. Recours en
 cassation
 
@@ -745,38 +714,19 @@ Département fédéral de justice et police une expédition intégrale de
 tous les jugements, ainsi que des ordonnances des autorités de renvoi
 rendus sur leur territoire en application de la présente loi.
 
-2 En conformité des art. 160 et suivants de la loi fédérale du 22 mars
-189317 sur l’organisation judiciaire fédérale, le Département fédéral de
-justice et police peut recourir en cassation18 auprès du Tribunal fédéral
-contre les jugements au fond rendus par les tribunaux cantonaux en
-application de la présente loi, ainsi que contre les ordonnances des
-autorités cantonales de renvoi.
+2 En conformité des art. 160 ss de la loi fédérale du 22 mars 1893 sur
 
-16
-17
-
-18
-
-12
-
-Nouvelle teneur selon le ch. 20 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-[RO 28 113 402, 37 718, 43 459 art. 80 al. 2, 44 765; RS 1 141 art. 16 let. c et in fine,
-disp. fin. mod. 20 juin 1947, 3 295 art. 342 al. 2 ch. 4. RS 3 521 art. 169]. Aux
-dispositions mentionnées correspondent actuellement les art. 268 et s. PP (RS 312.0).
-Actuellement «le procureur général de la Confédération peut se pourvoir en nullité»
-(art. 268 et s. PP – RS 312.0).
-
-Loteries et paris professionnels – LF
-
-935.51
+l’organisation judiciaire fédérale11, le Département fédéral de justice et
+police peut recourir en cassation12 auprès du Tribunal fédéral contre
+les jugements au fond rendus par les tribunaux cantonaux en application de la présente loi, ainsi que contre les ordonnances des autorités
+cantonales de renvoi.
 
 E. Dispositions transitoires et finales
 A. Dispositions
 transitoires
 I. ...
 
-Art. 5319
+Art. 5313
 Art. 54
 
 II. Emprunts à
@@ -785,8 +735,9 @@ primes étrangers
 1 Les titres d’emprunts à primes organisés à l’étranger peuvent être
 
 admis exceptionnellement dans le commerce en Suisse, même quand
-l’autorisation de vente en application de l’article 24 ne peut être obtenue, si lors de l’entrée en vigueur de la présente loi une personne ou
-maison établie en Suisse les détenait au titre de propriété ou de gage.
+l’autorisation de vente en application de l’art. 24 ne peut être obtenue,
+si lors de l’entrée en vigueur de la présente loi une personne ou maison
+établie en Suisse les détenait au titre de propriété ou de gage.
 2 Une ordonnance du Conseil fédéral fixe les conditions d’admission et
 
 la procédure à suivre.
@@ -805,20 +756,36 @@ cantonales contraires à la présente loi.
 Art. 56
 II. Exécution
 
+11
+
+12
+13
+
+12
+
 1 Le
 
 Conseil fédéral édicte les prescriptions et prend les mesures
 nécessaires pour l’exécution de la présente loi.
 
+[RO 28 113 402, 37 718, 43 459 art. 80 al. 2, 44 765; RS 1 141 art. 16 let. c et in fine,
+disp. fin. mod. 20 juin 1947, 3 295 art. 342 al. 2 ch. 4. RS 3 521 art. 169].
+Aux dispositions mentionnées correspondent actuellement les art. 268 ss PP (RS 312.0).
+Actuellement «le procureur général de la Confédération peut se pourvoir en nullité»
+(art. 268 ss PP – RS 312.0).
+Disp. trans. sans objet.
+
+Loteries et paris professionnels – LF
+
+935.51
+
 2 Il peut, par voie d’ordonnance, soumettre aux dispositions sur les
 
 loteries des entreprises analogues.
-Date de l’entrée en vigueur: 1er juillet 192420
+Date de l’entrée en vigueur: 1er juillet 192414
 
-19
-20
+14
 
-Disp. trans. sans objet.
 ACF du 30 oct. 1923 (RO 39 374)
 
 13
