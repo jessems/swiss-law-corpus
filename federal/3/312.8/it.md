@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/177"
 title: "Legge federale del 20 giugno 2003 sull'inchiesta mascherata (LFIM)"
 short: "LFIM"
 lang: "it"
-version: "2006-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/177/20061201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-177-20061201-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/177/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-177-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -143,10 +143,11 @@ svizzero il Prot. facoltativo del 25 mag. 2000 alla Conv. sui diritti del fanciu
 RS 311.0
 RS 321.0
 RS 514.51
-[RU 1960 571, 1983 1886 art. 36 n. 2, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48 n.
-1, 1995 4954, 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4. RU 2004 4719 all. n. I 1]. Vedi
-ora la LF del 21 marzo 2003 sull'energia nucleare (RS 732.1).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParL RS 171.10).
+[RU 1960 571, 1983 1886 art. 36 n. 2, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48
+n. 1, 1995 4954, 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4. RU 2004 4719 all. n. I 1].
+Vedi ora la LF del 21 mar. 2003 sull’energia nucleare (RS 732.1).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParL –
+RS 171.10).
 RS 812.121
 RS 946.202
 RS 211.221.31
@@ -215,14 +216,25 @@ Procedura d’approvazione
 1 La decisione motivata relativa alla designazione dell’agente infiltrato e gli atti
 
 indispensabili alla sua approvazione vanno trasmessi alle autorità seguenti:
-a.
-
-per le autorità federali: al presidente della Camera d’accusa del Tribunale
-federale;
-
+a.13 per le autorità civili federali: al presidente della Corte dei reclami del Tribunale penale federale;
+abis.14 per i giudici istruttori militari: al presidente del Tribunale militare di cassazione;
 b.
 
+13
+14
+
 per le autorità cantonali: all’autorità giudiziaria designata dal Cantone.
+
+Nuovo testo giusta il n. 29 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Introdotta dal n. 29 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+in vigore dal 1° gen. 2007 (RS 173.32).
+
+3
+
+312.8
+
+Procedura penale federale
 
 2 L’autorità d’approvazione emana la decisione con breve motivazione. Può autoriz-
 
@@ -232,13 +244,7 @@ che l’incartamento sia completato o che siano fornite delucidazioni ulteriori.
 
 comando di polizia redige un rapporto sullo svolgimento dell’inchiesta mascherata e,
 se necessario, chiede una proroga dell’approvazione.
-
-3
-
-312.8
 Art. 9
-
-Procedura penale federale
 
 Diritti e obblighi
 
@@ -287,12 +293,15 @@ persona di contatto.
 2 La persona di contatto ha la facoltà di impartire istruzioni alla stregua di un supe-
 
 riore gerarchico e adempie segnatamente i compiti seguenti:
+a.
 
 4
 
-a.
-
 istruisce in dettaglio l’agente infiltrato sul suo intervento, sulle sue attribuzioni e sull’utilizzazione dell’identità fittizia;
+
+Inchiesta mascherata - LF
+
+312.8
 
 b.
 
@@ -302,10 +311,6 @@ costantemente i rischi;
 c.
 
 registra per scritto eventuali rapporti forniti oralmente e gestisce gli atti conformemente all’articolo 9 capoverso 2;
-
-Inchiesta mascherata - LF
-
-312.8
 
 d.
 
@@ -357,6 +362,12 @@ comando di polizia provvede se del caso a fornire un’assistenza adeguata
 all’agente infiltrato esonerato dalle sue funzioni. Ciò vale anche per i terzi coinvolti
 nell’inchiesta.
 
+5
+
+312.8
+
+Procedura penale federale
+
 Sezione 2: Intervento nell’ambito di un procedimento penale
 Art. 14
 
@@ -368,14 +379,10 @@ a.
 
 dal procuratore generale della Confederazione e dai giudici istruttori federali;
 
+abis.15 dai giudici istruttori militari;
 b.
 
 dalle autorità cantonali competenti per l’istruzione penale.
-5
-
-312.8
-
-Procedura penale federale
 
 Art. 15
 
@@ -389,7 +396,7 @@ Art. 16
 Impunità per reati in materia di stupefacenti
 
 L’agente infiltrato che agisce conformemente alla presente legge non è punibile
-giusta gli articoli 19 e 20–22 della legge federale del 3 ottobre 195113 sugli stupefacenti.
+giusta gli articoli 19 e 20–22 della legge federale del 3 ottobre 195116 sugli stupefacenti.
 Art. 17
 
 Approvazione giudiziaria
@@ -422,6 +429,19 @@ entro cinque giorni dal momento in cui l’inchiesta è stata ordinata. Può ril
 l’autorizzazione a titolo provvisorio o a determinate condizioni, oppure esigere che
 l’incartamento sia completato o che siano fornite delucidazioni ulteriori.
 
+15
+16
+
+6
+
+Introdotta dal n. 29 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+in vigore dal 1° gen. 2007 (RS 173.32).
+RS 812.121
+
+Inchiesta mascherata - LF
+
+312.8
+
 3 L’approvazione è rilasciata per un anno al massimo. Prima della scadenza, l’autorità che ha ordinato l’inchiesta mascherata presenta un rapporto sul suo svolgimento
 e, se necessario, chiede una proroga dell’approvazione.
 4 Se è ordinato l’intervento di un agente infiltrato straniero, l’autorità d’approva-
@@ -432,18 +452,7 @@ zione verifica anche se sono soddisfatte le condizioni di cui all’articolo 5.
 approvazione, l’autorità che l’ha ordinata è tenuta a concludere l’intervento e a
 stralciare immediatamente dagli atti procedurali tutti i relativi documenti. Le informazioni raccolte nel corso dell’inchiesta non possono essere utilizzate né per altre
 inchieste né a danno di un imputato.
-
-13
-
-6
-
-RS 812.121
-
-Inchiesta mascherata - LF
-
 Art. 19
-
-312.8
 
 Fine dell’inchiesta mascherata
 
@@ -486,6 +495,12 @@ ordinata un’inchiesta mascherata.
 messi da persone che non sono menzionate nell’ordine d’inchiesta, le informazioni
 raccolte possono essere utilizzate per quanto contro le persone sospette possa pure
 essere ordinata un’inchiesta mascherata.
+7
+
+312.8
+
+Procedura penale federale
+
 4 La persona di contatto comunica le informazioni di cui ai capoversi 2 e 3 all’auto-
 
 rità che ha ordinato l’inchiesta mascherata; le informazioni di cui al capoverso 3
@@ -502,12 +517,6 @@ Comunicazione
 
 prima della fine dell’istruttoria o dopo la decisione di non doversi procedere, che nei
 suoi confronti è stata svolta un’inchiesta mascherata.
-7
-
-312.8
-
-Procedura penale federale
-
 2 Con il consenso dell’autorità d’approvazione, l’autorità che ha ordinato l’inchiesta
 
 mascherata può eccezionalmente differire la comunicazione o rinunciarvi se le
@@ -549,6 +558,8 @@ dura prende le misure di protezione indispensabili per mantenere la promessa di
 riservatezza.
 4 Possono segnatamente essere ordinate le seguenti misure di protezione:
 
+8
+
 a.
 
 l’alterazione dell’aspetto e della voce dell’agente infiltrato;
@@ -567,6 +578,10 @@ d.
 l’esclusione degli imputati, se il confronto dovesse costituire una minaccia
 considerevole per l’agente infiltrato.
 
+Inchiesta mascherata - LF
+
+312.8
+
 5 Le stesse misure sono se necessario prese nei confronti di terzi che hanno collabo-
 
 rato all’inchiesta.
@@ -577,17 +592,10 @@ Art. 24
 Modifica del diritto vigente
 
 Le seguenti leggi federali sono modificate come segue:
-
-8
-
-Inchiesta mascherata - LF
-
-312.8
-
-1. Codice penale14
+1. Codice penale17
 Art. 317bis
 ...
-2. Legge federale del 3 ottobre 195115 sugli stupefacenti
+2. Legge federale del 3 ottobre 195118 sugli stupefacenti
 Art. 23 cpv. 2
 ...
 Art. 25
@@ -610,14 +618,14 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Entrata in vigore: 1° gennaio 200516
+Entrata in vigore: 1° gennaio 200519
 
-14
-15
-16
+17
+18
+19
 
-RS 311.0. La modificazione qui appresso é stata inserita nella L menzionata.
-RS 812.121. La modificazione qui appresso é stata inserita nella L menzionata.
+RS 311.0. La modifica qui appresso é stata inserita nella L menzionata.
+RS 812.121. La modifica qui appresso é stata inserita nella L menzionata.
 DCF del 26 feb. 2004 (RU 2004 1418).
 
 9
