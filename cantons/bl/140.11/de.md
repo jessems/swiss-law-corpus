@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.11"
 title: "Verordnung über die Zuordnung der Dienststellen"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/15853/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/15855/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3700"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ Aufgehoben am 3. September 2002 (GS 34.603), mit Wirkung ab 1. Oktober 2002.
 Fassung vom 25. September 2001 (GS 34.272), in Kraft seit 1. Januar 2002.
 Fassung vom 17. Dezember 2002 (GS 34.776), in Kraft seit 1. Januar 2003.
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 140.11
 
@@ -92,23 +92,24 @@ Die Justiz-, Polizei- und Militärdirektion besteht aus folgenden 15 Dienststell
 a. Generalsekretariat,
 b. Amt für Migration,
 c. Amt für Militär und Bevölkerungsschutz,
-d. Arbeitserziehungsanstalt Arxhof,
+d.3 Massnahmezentrum für junge Erwachsene Arxhof
 e. Bezirksschreibereien (6),
 f. Jugendanwaltschaft,
 g. Motorfahrzeugkontrolle,
 h. Polizei Basel-Landschaft,
 i. Rechtsdienst des Regierungsrates,
 k. Staatsanwaltschaft.
-§ 53
+§ 54
 Bildungs-, Kultur- und Sportdirektion
 Die Bildungs-, Kultur- und Sportdirektion besteht aus folgenden 10 Dienststellen:
-
 1
 2
 3
+4
 
 Fassung vom 3. September 2002 (GS 34.603), in Kraft seit 1. Oktober 2002.
 Fassung vom 17. Dezember 2002 (GS 34.764), in Kraft seit 1. Januar 2004.
+Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
 Fassung vom 22. Juni 2004 (GS 35.180), in Kraft seit 1. August 2004.
 
 3
@@ -163,4 +164,4 @@ Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 
 GS 28.462, SGS 140.11
 
-77 - 1.9.2006
+78 - 1.1.2007
