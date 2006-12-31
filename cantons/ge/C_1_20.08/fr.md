@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "C 1 20.08"
 title: "Règlement concernant le remboursement partiel des écolages aux élèves des écoles de musique"
 lang: "fr"
-version: "2002-09-01"
-source: "https://www.lexfind.ch/tolv/175520/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/175523/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31432"
 format: "pdf"
 ---
 
 Règlement concernant le remboursement partiel
 des écolages aux élèves des écoles de musique
+(RRPEM)
 
 C 1 20.08
 
@@ -42,7 +43,7 @@ Le remboursement partiel est égal à 90% du montant des écolages.
 Art. 5 Barème des revenus
 1 La limite du barème du revenu du groupe familial est fixée à 46 655 F, montant auquel s'ajoutent 7 780 F : (12)
 a) pour le père ou le répondant au sens de la loi sur l'encouragement aux études, du 4 octobre 1989 (ci-après : loi); (11)
-b) pour son conjoint;
+b) pour son conjoint ou son partenaire enregistré; (13)
 c) pour chaque enfant mineur;
 d) pour chaque élève majeur (dans les limites de l'art. 2, lettre b, du présent règlement);
 e) pour chaque enfant majeur, reconnu comme charge par l'administration des contributions publiques dans la déclaration fiscale du répondant. (2)
@@ -50,10 +51,10 @@ e) pour chaque enfant majeur, reconnu comme charge par l'administration des cont
 varié de plus de 1,5% depuis la précédente indexation. L'indexation prend effet au 1 er septembre. (10)
 Art. 6 Revenu du groupe familial
 1 Le revenu du groupe familial est la somme des montants suivants :
-a) les revenus bruts du répondant et de son conjoint tels qu'ils ressortent du chiffre 10 de la déclaration fiscale, après déduction du total des allocations familiales reçues, jusqu'à
-concurrence du montant fixé par la législation genevoise sur les allocations familiales;(11)
+a) le revenu brut du répondant et de son conjoint ou de son partenaire enregistré tel que retenu par l'administration fiscale cantonale sur la base de la loi, après déduction du total
+des allocations familiales reçues, jusqu'à concurrence du montant fixé par la législation genevoise sur les allocations familiales;(13)
 b) des gains annuels bruts provenant de l'activité des enfants mineurs;
-c) des revenus bruts de l'élève majeur tels qu'ils ressortent du chiffre 10 de sa déclaration fiscale. (11)
+c) des revenus bruts de l'élève majeur tels que retenus par l'administration fiscale cantonale. (13)
 2 Cette somme des revenus est augmentée du quinzième de la fortune, après déduction d'une franchise de 25 000 F par membre du groupe familial.
 Art. 7 Non-promotion
 1 Un élève non promu perd son droit au remboursement partiel des écolages.
@@ -96,6 +97,7 @@ Entrée en vigueur
 30.07.1991
 12.08.1992
 28.08.2002
+01.11.2006
 
 01.09.1982
 01.09.1983
@@ -109,6 +111,7 @@ Entrée en vigueur
 01.09.1991
 01.09.1992
 01.09.2002
+01.01.2007
 
 Modifications :
 1. n.t. : 5/1
@@ -123,5 +126,4 @@ Modifications :
 10. n.t. : 5/1 phr. 1, 5/2
 11. n.t. : 5/1 phr. 1, 5/1a, 6/1a, 6/1c, 7/2
 12. n.t. : 5/1 phr. 1
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+13. n.t. : 5/1 phr. 1, 5/1b, 6/1a, 6/1c
