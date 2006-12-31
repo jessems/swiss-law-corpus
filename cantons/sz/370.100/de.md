@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "370.100"
 title: "Gesetz über die Familienzulagen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/85064/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/85066/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17248"
 format: "pdf"
 ---
@@ -70,7 +70,7 @@ werden Leistungen anderer Kassen angerechnet.
 
 2
 
-SRSZ 31.1.2003
+SRSZ 1.2.2007
 
 1
 
@@ -134,7 +134,6 @@ Ordentlicher Anspruch
 Anspruch auf Familienzulagen haben:
 a) Die Arbeitnehmer, deren Arbeitgeber diesem Gesetz unterstellt sind.
 b) Die diesem Gesetz unterstellten Selbstständigerwerbenden.
-
 2
 
 370.100
@@ -194,7 +193,8 @@ Zweckmässige Verwendung; Verrechnung
 Bietet die anspruchsberechtigte Person keine Gewähr für eine zweckmässige
 Verwendung der Familienzulagen, so kann die Auszahlung an jene Person, Behörde oder Institution erfolgen, die für das Kind sorgt, oder an den mündigen, in
 Ausbildung stehenden Jugendlichen selbst.
-SRSZ 31.1.2003
+
+SRSZ 1.2.2007
 
 3
 
@@ -236,6 +236,7 @@ Wer Familienzulagen bezogen hat, auf die ihm kein oder nur ein geringerer
 Anspruch zustand, hat den zu Unrecht bezogenen Betrag zurückzuerstatten.
 2
 Die Rückerstattungsfrist beträgt fünf Jahre. Im Übrigen sind die Bestimmungen des Bundesgesetzes über die Alters- und Hinterlassenenversicherung sinngemäss anwendbar.
+
 V. Organisation
 § 16
 
@@ -321,7 +322,7 @@ Beiträge
 Die Familienzulagen und Verwaltungskosten werden durch Beiträge der Arbeitgeber und der der Kasse angeschlossenen Selbstständigerwerbenden finanziert.
 Die Beiträge der Arbeitgeber dürfen nicht den Arbeitnehmern belastet werden.
 
-SRSZ 31.1.2003
+SRSZ 1.2.2007
 
 5
 
@@ -339,13 +340,11 @@ Beitrag, der bei einem bezugsberechtigten Kind einer halben JahresKinderzulage, 
 entspricht.
 5
 Die Bestimmungen des Bundesgesetzes über die Alters- und Hinterlassenenversicherung betreffend den Bezug der Beiträge, die Nachzahlung geschuldeter und die Rückforderung zu viel bezahlter Beiträge sind sinngemäss anwendbar.
-
 § 23
 
 Verwendung der Beiträge
 
 Die Beiträge der Arbeitgeber und der Selbstständigerwerbenden sowie die Erträge aus Anlagen dürfen nur zur Finanzierung der Familienzulagen und zur Deckung der Verwaltungskosten verwendet werden.
-
 § 24
 
 Überschüsse
@@ -361,13 +360,12 @@ Wenn die Reserve die Spanne von 20 – 25 Prozent einer Jahresausgabe überschre
 Überschüsse zu unterbreiten.
 3
 Die Trägerschaften privater Kassen bestimmen über die Verwendung von Überschüssen im Rahmen von Absatz 1 selbst.
-
 VII. Aufsicht und Vollzug
-
 § 25
-1
 
 Aufsicht
+
+1
 
 Der Regierungsrat übt die Oberaufsicht über die Kassen aus.
 Die kantonale Kasse unterbreitet dem Regierungsrat die Jahresrechnung zur
@@ -377,15 +375,15 @@ Das zuständige Departement nimmt für den Regierungsrat die Aufsicht über
 die Familienausgleichskasse und ihre Zweigstellen wahr.
 2
 
-6
-
-370.100
 § 26
 
 Vollzug
 
 Die Kassen vollziehen dieses Gesetz, soweit es keine anderen Zuständigkeiten
 festlegt.
+6
+
+370.100
 § 27
 
 Auskunftspflicht
@@ -431,12 +429,6 @@ Beitragspflicht ganz oder teilweise entzieht;
 b) durch unwahre oder unvollständige Angaben oder in anderer Weise für sich
 oder einen andern eine Leistung auf Grund dieses Gesetzes erreicht, die ihm
 nicht zukommt;
-
-SRSZ 31.1.2003
-
-7
-
-370.100
 c) die Schweigepflicht verletzt;
 d) einer Kasse in Verletzung der Auskunftspflicht wissentlich unwahre Auskunft
 erteilt oder die Auskunft verweigert;
@@ -444,6 +436,11 @@ e) sich einer von der zuständigen Kasse angeordneten Kontrolle widersetzt oder
 diese auf andere Weise verunmöglicht.
 2
 Vorbehalten bleiben die Straftatbestände der Bundesgesetzgebung.
+SRSZ 1.2.2007
+
+7
+
+370.100
 § 31
 
 Ordnungsbussen
@@ -454,15 +451,10 @@ belegt. Im Wiederholungsfalle innert zweier Jahre kann eine Ordnungsbusse bis
 zu 5 000 Franken ausgesprochen werden.
 § 32
 
+8
+
 Verantwortlichkeit
 
-1
-
-Wird die Übertretung im Geschäftsbetrieb einer juristischen Person, einer
-Personengesellschaft oder einer Einzelfirma begangen, so finden die Strafbestimmungen auf die Personen Anwendung, welche für sie gehandelt haben oder
-hätten handeln sollen, jedoch in der Regel unter solidarischer Haftung der juristischen Person, der Personengesellschaft oder des Inhabers der Einzelfirma für
-Busse und Kosten.
-2
 Verursacht ein Arbeitgeber durch vorsätzliche oder grobfahrlässige Missachtung
 von Vorschriften einen Schaden, so hat er diesen der Kasse zu ersetzen. Art. 52
 AHVG ist sinngemäss anwendbar.
@@ -484,16 +476,12 @@ Recht anzupassen.
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Familienzulagen
-8
+9
 vom 11. September 1991 aufgehoben.
-8
-
-370.100
 § 36
+1
 
 Vollzug
-
-1
 
 Der Regierungsrat wird mit dem Vollzug beauftragt.
 Er erlässt eine Vollzugsverordnung und regelt insbesondere:
@@ -503,23 +491,28 @@ c) die Berechnung der Kinderzulagen bei Teilzeitarbeit;
 d) Sonderfälle der Zulagen- und Anspruchsberechtigung;
 e) die Organisation der Kassen sowie das Anmelde-, Auszahlungs- und Abrechnungsverfahren;
 f) die Umsetzung der Übergangsbestimmungen für Selbstständigerwerbende.
+
 2
 
+8
+
+370.100
 § 37
-1
-2
-3
 
 Volksabstimmung, Inkraftsetzung
 
+1
+
 Dieses Gesetz wird der Volksabstimmung unterbreitet.
 Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
-9
+3
+10
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+2
 
 1
 
-Abl 2002 1559.
+GS 20-297 mit Änderung vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61o).
 Angenommen in der Volksabstimmung vom 24. November 2002 mit 37 027 Ja gegen 8 875
 Nein (Abl 2002 1980).
 3
@@ -533,11 +526,14 @@ SR 837.0.
 7
 SRSZ 362.100.
 8
-GS 18-161.
+Abs. 1 aufgehoben am 15. Februar 2006.
 9
-Am 1. Januar 2003 in Kraft gesetzt (Abl 2002 2123).
+GS 18-161.
+10
+Am 1. Januar 2003 in Kraft gesetzt (Abl 2002 2123); Änderung vom 15. Februar 2006 am 1.
+Januar 2007 (Abl 2006 2090).
 2
 
-SRSZ 31.1.2003
+SRSZ 1.2.2007
 
 9
