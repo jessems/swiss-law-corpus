@@ -3,305 +3,386 @@ jurisdiction: "SO"
 number: "614.159.15"
 title: "Steuerverordnung Nr. 15: Bemessung des Mietwertes der eigenen Wohnung"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/75511/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/75519/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15045"
 format: "pdf"
 ---
 
 614.159.15
-Steuerverordnung Nr. 15
-
-Bemessung des Mietwertes der eigenen
-Wohnung
-RRB vom 28. Januar 1986
+Steuerverordnung Nr. 15: Bemessung
+des Mietwertes der eigenen Wohnung
+Vom 28. Januar 1986 (Stand 1. Januar 2007)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf §§ 28 Absatz 3, 118 Absatz 2 und 264 Absatz 2 des Gesetzes
-1
-über die Staats- und Gemeindesteuern vom 1. Dezember 1985 )
+Der Regierungsrat des Kantons Solothurn gestützt auf §§ 28 Absatz 3, 118
+Absatz 2 und 264 Absatz 2 des Gesetzes über die Staats- und Gemeindesteuern vom 1. Dezember 19851)
 beschliesst:
-§ 1.
+§ 1
 
 I. Gebäude durchschnittlicher Bauart
 1. Pauschalansätze
 1
 Als Gebäude durchschnittlicher Bauart gilt ein Gebäude dann, wenn die
 Katasterschätzung, welche auf die selbst benützte Wohnung entfällt, nicht
-mehr als 180 000 Franken beträgt.
+mehr als 240‘000 Franken beträgt.*
 2
 Der Mietwert von Wohnungen in Gebäuden durchschnittlicher Bauart
-wird in der Regel pauschal nach folgenden Prozentsätzen der auf die
-Wohnung entfallenden Katasterschätzung für Gebäude und normalen
-2
-Umschwung bemessen: )
+wird in der Regel pauschal nach folgenden Prozentsätzen der auf die Wohnung entfallenden Katasterschätzung für Gebäude und normalen Umschwung bemessen:*
 Gemeindegruppe
-Prozentsatz
 I
-10,63
 II
-10,02
 III
-9,42
 IV
-9,11
 V
+
+Prozentsatz
+10,63
+10,02
+9,42
+9,11
 8,80
-§ 2.
+
+§ 2
 2. Gemeindegruppen
-Die Gemeinden werden den Gruppen wie folgt zugeteilt:
-3
-
-Gruppe I: )
-Solothurn; Feldbrunnen-St.Niklaus, Grenchen (ausser Staad); Olten.
-4
-
-Gruppe II: )
-Bellach, Bettlach, Langendorf; Biberist, Derendingen, Gerlafingen,
-Zuchwil; Balsthal, Egerkingen, Oensingen; Schönenwerd, Starrkirch-Wil,
-Wangen bei Olten; Trimbach; Dornach; Breitenbach.
-
-________________
 1
+Die Gemeinden werden den Gruppen wie folgt zugeteilt:
+a)*
+Gruppe I: Solothurn; Feldbrunnen-St.Niklaus, Grenchen (ausser
+Staad); Olten.
+b)* Gruppe II: Bellach, Bettlach, Langendorf; Biberist, Derendingen, Gerlafingen, Zuchwil; Balsthal, Egerkingen, Oensingen; Schönenwerd,
+Starrkirch-Wil, Wangen bei Olten; Trimbach; Dornach; Breitenbach.
 
-)
-)
-)
-4
-)
-2
-3
+1)
 
 BGS 614.11.
-§ 1 Abs. 2 Fassung vom 28. September 1998.
-Fassung vom 22. Dezember 1987; GS 90, 1122.
-Fassung vom 22. Dezember 1987; GS 90, 1122.
+
+GS 90, 384
 
 1
 
 614.159.15
-Gruppe III:
-Grenchen (nur Staad), Lommiswil, Niederwil, Oberdorf, Riedholz, Rüttenen, Selzach (ausser Altreu, Haag, Oberes Moos und Känelmoos); Lüsslingen, Lüterkofen-Ichertswil (ausser Ichertswil), Nennigkofen; Aeschi, Ammannsegg, Deitingen, Etziken, Kriegstetten, Lohn, Luterbach, Subingen;
-Härkingen, Kestenholz, Neuendorf, Niederbuchsiten, Oberbuchsiten; Däniken, Dulliken, Gretzenbach (ausser Grod), Gunzgen (ausser Allmend),
-Hägendorf, Kappel, Rickenbach; Lostorf (ausser Mahren), Niedererlinsbach, Niedergösgen, Obergösgen, Winznau; Gempen, Hochwald, Hofstetten (ausser Flüh); Büsserach, Kleinlützel, Nunningen.
-Gruppe IV:
-Flumenthal, Günsberg, Hubersdorf, Selzach (nur Altreu, Haag, Oberes
-Moos und Känelmoos); Aetingen (ausser Brittern), Hessigkofen, Küttigkofen, Kyburg-Buchegg, Lüterkofen-Ichertswil (nur Ichertswil), Lüterswil,
-Messen, Mühledorf, Schnottwil; Halten, Horriwil, Obergerlafingen, Oekingen, Recherswil; Aedermannsdorf, Herbetswil, Holderbank, Laupersdorf
-(ohne Höngen), Matzendorf, Mümliswil-Ramiswil (ausser Ramiswil),
-Welschenrohr; Wolfwil; Boningen, Eppenberg-Wöschnau, Fulenbach,
-Gretzenbach (nur Grod), Gunzgen (nur Allmend), Walterswil, Lostorf (nur
-Mahren), Obererlinsbach, Stüsslingen, Wisen; Bättwil, Büren, Hofstetten
-(nur Flüh), Metzerlen, Nuglar-St.Pantaleon, Rodersdorf, Seewen, Witterswil; Bärschwil, Erschwil, Fehren, Himmelried, Meltingen, Zullwil.
-Gruppe V:
-Balm bei Günsberg, Kammersrohr; Aetigkofen, Aetingen (nur Brittern),
-Balm bei Messen, Bibern, Biezwil, Brügglen, Brunnenthal, Gächliwil, Gossliwil, Oberramsern, Tscheppach, Unterramsern; Bolken, Burgäschi, Heinrichswil, Hersiwil, Hüniken, Steinhof, Winistorf; Gänsbrunnen, Laupersdorf
-(nur Höngen), Mümliswil-Ramiswil (nur Ramiswil); Hauenstein-Ifenthal,
-Kienberg, Rohr; Beinwil, Grindel.
-§ 3.
+c)*
+
+Gruppe III: Grenchen (nur Staad), Lommiswil, Niederwil, Oberdorf,
+Riedholz, Rüttenen, Selzach (ausser Altreu, Haag, Oberes Moos und
+Känelmoos); Lüsslingen, Lüterkofen-Ichertswil (ausser Ichertswil),
+Nennigkofen; Aeschi (ausser Burgäschi), Deitingen, Etziken, Kriegstetten, Lohn-Ammannsegg, Luterbach, Subingen; Härkingen, Kestenholz, Neuendorf, Niederbuchsiten, Oberbuchsiten; Däniken, Dulliken, Gretzenbach (ausser Grod), Gunzgen (ausser Allmend), Hägendorf, Kappel, Rickenbach; Erlinsbach (nur Niedererlinsbach), Lostorf
+(ausser Mahren), Niedergösgen, Obergösgen, Winznau; Gempen,
+Hochwald, Hofstetten (ausser Flüh); Büsserach, Kleinlützel, Nunningen.
+Gruppe IV: Flumenthal, Günsberg, Hubersdorf, Selzach (nur Altreu,
+Haag, Oberes Moos und Känelmoos); Aetingen (ausser Brittern),
+Hessigkofen, Küttigkofen, Kyburg-Buchegg, Lüterkofen-Ichertswil
+(nur Ichertswil), Lüterswil- Gächliwil (ausser Gächliwil), Messen, Mühledorf, Schnottwil; Halten, Horriwil, Obergerlafingen, Oekingen, Recherswil; Aedermannsdorf, Herbetswil, Holderbank, Laupersdorf
+(ohne Höngen), Matzendorf, Mümliswil- Ramiswil (ausser Ramiswil),
+Welschenrohr; Wolfwil; Boningen, Eppenberg- Wöschnau, Fulenbach, Gretzenbach (nur Grod), Gunzgen (nur Allmend), Walterswil;
+Erlinsbach (nur Obererlinsbach), Lostorf (nur Mahren), Stüsslingen,
+Wisen; Bättwil, Büren, Hofstetten (nur Flüh), Metzerlen, NuglarSt.Pantaleon, Rodersdorf, Seewen, Witterswil; Bärschwil, Erschwil,
+Fehren, Himmelried, Meltingen, Zullwil.
+Gruppe V: Balm bei Günsberg, Kammersrohr; Aetigkofen, Aetingen
+(nur Brittern), Balm bei Messen, Bibern, Biezwil, Brügglen, Brunnenthal, Gossliwil, Lüterswil- Gächliwil (nur Gächliwil), Oberramsern,
+Tscheppach, Unterramsern; Aeschi (nur Burgäschi), Bolken, Heinrichswil-Winistorf, Hersiwil, Hüniken, Steinhof; Gänsbrunnen, Laupersdorf (nur Höngen), Mümliswil-Ramiswil (nur Ramiswil); Hauenstein-Ifenthal, Kienberg, Rohr; Beinwil, Grindel.
+
+d)*
+
+e)*
+
+§ 3
 3. Zuschläge
+1
 Für Gebäudeteile, Einrichtungen und Anlagen, die in der Katasterschätzung nicht berücksichtigt sind, sowie für die in der Gebäudeschätzung
 nicht inbegriffene Landfläche sind angemessene Zuschläge zu machen.
-§ 4.
+§ 4*
 
 II. Gebäude überdurchschnittlicher Bauart
 1. Begriff
+1
 Als Gebäude überdurchschnittlicher Bauart gilt ein Gebäude dann, wenn
 die Katasterschätzung, welche auf die selbst benützte Wohnung entfällt,
-mehr als 180’000 Franken beträgt.
-§ 5.
+mehr als 240’000 Franken beträgt.
+§ 5*
 2. Einzelbewertung
 1
-Der Mietwert von Wohnungen in solchen Gebäuden ist durch Einzelbewertung zu ermitteln. Steuerlich massgebend ist
-− bei Katasterschätzungen von 180'001 bis 200'000 Franken: das Mittel
-zwischen dem doppelten Pauschalwert und dem einfachen Ergebnis
-der Einzelbewertung;
+Der Mietwert von Wohnungen in solchen Gebäuden ist durch Einzelbewertung zu ermitteln.
 2
+Für die Einzelbewertung ist auf die Raumeinheiten der Katasterschätzung
+gemäss Weisung II zur Bewertung überbauter Grundstücke1) abzustellen.
+Der Ansatz (Franken pro Raumeinheit und Monat) beträgt in der Regel:
+
+1)
+
+2
+
+BGS 212.478.452 (B. Ertragswert, Ziffer 2.2).
 
 614.159.15
-−
-
-bei Katasterschätzungen von 200'001 bis 220'000 Franken: das Mittel
-zwischen dem Pauschalwert und dem Ergebnis der Einzelbewertung;
-− bei Katasterschätzungen von 220’001 bis 240'000 Franken: das Mittel
-zwischen dem Pauschalwert und dem doppelten Ergebnis der Einzelbewertung;
-− bei Katasterschätzungen über 240'000 Franken: das Ergebnis der Einzelbewertung.
-2
-Für die Einzelbewertung sind Raumeinheiten festzulegen. Der Ansatz
-1
-(Franken pro Raumeinheit und Monat) beträgt in der Regel )
-Alter des Gebäudes
-Gemeinde-Gruppe
+Gemeindegrup- Alter des Gebäu- Alter des Gebäu- Alter des Gebäupe
+des bis 10 Jahre des bis 20 Jahre des über 20 Jahre
 I
-II
-III
-IV
-V
-
-bis 10 Jahre
-in Franken
-
-bis 20 Jahre
-in Franken
-
-über 20 Jahre
-in Franken
-
 170
+160
+145
+II
 165
-160
-150
-145
-
-160
 155
+140
+III
+160
+150
+135
+IV
 150
 145
-140
-
+130
+V
 145
 140
-135
-130
 125
-
-2
-
-§ 6. ) III. Garagen
-Die Katasterschätzung von Garagen, die funktionell und eigentumsmässig
-zu einer Wohnung gehören, ist für die Zuordnung nach §§ 1 Absatz 1, 4
+§ 6*
+III. Garagen
+1
+Die Katasterschätzung von Garagen, die funktionell und eigentumsmässig zu einer Wohnung gehören, ist für die Zuordnung nach §§ 1 Absatz 1, 4
 und 5 Absatz 1 sowie für die Bemessung des Mietwertes zur Katasterschätzung der Wohnung hinzuzurechnen.
-§ 7.
+§ 7
 IV. Gebäude im Baurecht
+1
 Ist das Gebäude im Baurecht erstellt, so wird der Mietwert pauschal oder
 nach Einzelbewertung ermittelt je nach Höhe der Katasterschätzung, die
 sich ergibt, wenn Gebäude und Land zusammen geschätzt werden. Bei der
 Pauschalbewertung ist der Katasterwert des Bodens ausser acht zu lassen.
-§ 8.
+§ 8*
 V. Landwirtschaftliche Heimwesen
-Der Mietwert von Wohnungen landwirtschaftlicher Heimwesen ist nach
-der Zahl der vom Eigentümer oder Pächter und seinen Angehörigen bewohnten Raumeinheiten (ohne die Wohnräume der im Betrieb mitarbeitenden, selbständig steuerpflichtigen Kinder und Angestellten) zu bemessen. Dabei sind in der Regel folgende Pauschalansätze (in Franken pro
-3
-Raumeinheit und Jahr) anzuwenden: )
-
-________________
 1
+Der Mietwert von Wohnungen landwirtschaftlicher Heimwesen beträgt,
+abhängig von der Gösse der Wohnung in Raumeinheiten (RE) gemäss § 5
+Absatz 2, in der Regel (Franken pro Wohnung und Jahr):
+Verkehrslage Zustand der Wohnung
+Wohnung
+klein, bis 8
+RE
+gut
+gut
+9'100
+gut
+mittel
+7'100
+gut
+schlecht
+4'100
+mittel
+gut
+8'100
+mittel
+mittel
+6'200
+mittel
+schlecht
+3'300
+schlecht
+gut
+7'500
+schlecht
+mittel
+5'500
+schlecht
+schlecht
+2'700
 
-)
-)
-)
+Wohnung
+Wohnung
+mittel, bis 12 gross, über
+RE
+12 RE
+12'500
+15'900
+9'700
+12'400
+5'600
+7'200
+11'200
+14'200
+8'500
+10'800
+4'500
+5'700
+10'300
+13'100
+7'600
+9'700
+3'700
+4'800
 
 2
-3
 
-§ 5 Abs. 2 Fassung vom 28. September 1998.
-§ 6 Fassung vom 27. Oktober 1992; GS 92, 638.
-Fassung der Ansätze vom 28. September 1998.
+Massgebend ist die Zahl der Räume, welche der Eigentümer oder Pächter
+mit seinen Angehörigen bewohnt, ohne die Wohnräume der im Betrieb
+mitarbeitenden, selbstständig steuerpflichtigen Kinder und Angestellten.
+3
+Abweichend von Absatz 1 wird der Mietwert von Wohnungen landwirtschaftlicher Heimwesen aufgrund der eidgenössischen Pachtzinsgesetzgebung festgesetzt, wenn die Steuerpflichtigen eine aktuelle Schätzung der
+kantonalen Schätzungsstelle vorlegen.
+§ 9
+VI. Besondere Fälle und ergänzendes Recht
+1
+In besonderen Fällen sind die in § 1 und § 8 genannten Pauschalansätze
+nicht massgebend, so etwa einerseits für alte, primitiv eingerichtete oder
+sehr schlecht unterhaltene Häuser oder anderseits für Gebäude mit höchstem Komfort.
 
 3
 
 614.159.15
-Besondere Verkehrslage
-
-I. Sehr gut erschlossene Gebiete
-II. Gebiete mit guter
-bis mittlerer Erschlossenheit
-III. Gebiete mit mittlerer bis mässiger Erschlossenheit
-IV. Abgelegene Gebiete, Berggebiet
-
-Bauart, Ausbau und Zweckmässigkeit der Einrichtung
-Eng,
-Wenig
-Geräumig, Sehr geschlecht
-geräumig,
-befrieräumig,
-ausgebaut mässig
-digend
-gut ausgeausgebaut
-ausgebaut baut
-
-495
-
-610
-
-755
-
-945
-
-395
-
-495
-
-610
-
-755
-
-310
-
-395
-
-495
-
-610
-
-250
-
-310
-
-395
-
-495
-
-§ 9.
-VI. Besondere Fälle und ergänzendes Recht
-In besonderen Fällen sind die in § 1 und § 8 genannten Pauschalansätze
-nicht massgebend, so etwa einerseits für alte, primitiv eingerichtete oder
-sehr schlecht unterhaltene Häuser oder anderseits für Gebäude mit höchstem Komfort.
+Beträgt der nach den §§ 1, 5 und 8 ermittelte Mietwert weniger als 60%
+des Betrages, der für die Miete einer gleichartigen Wohnung aufgewendet
+werden müsste (Wohnwert), setzt die Veranlagungsbehörde den Mietwert
+auf 60% des Wohnwertes fest. Beträgt der nach den §§ 1, 5 und 8 ermittelte Mietwert mehr als 90% des Wohnwertes, setzt die Veranlagungsbehörde den Mietwert auf 90% des Wohnwertes fest.*
+2
+Die von der Eidgenössischen Steuerverwaltung herausgegebenen Richtlinien für die Ermittlung des Mietwertes selbstgenutzter Wohnliegenschaften sind ergänzend anwendbar.*
 1bis
-Beträgt der nach den §§ 1, 5 und 8 ermittelte Mietwert weniger als
-60% des Betrages, der für die Miete einer gleichartigen Wohnung aufgewendet werden müsste (Wohnwert), setzt die Veranlagungsbehörde den
-Mietwert auf 60% des Wohnwertes fest. Beträgt der nach den §§ 1, 5 und
-8 ermittelte Mietwert mehr als 90% des Wohnwertes, setzt die Veranla1
-gungsbehörde den Mietwert auf 90% des Wohnwertes fest. )
-2
-Die von der Eidgenössischen Steuerverwaltung herausgegebenen Richtlinien für die Ermittlung des Mietwertes selbstgenutzter Wohnliegen2
-schaften sind ergänzend anwendbar. )
+
+§ 10
+VII. Inkrafttreten
 1
+Diese Verordnung tritt am 1. Januar 1986 in Kraft. Die Steuerweisung Nr.
+13 vom 21. Dezember 19821) und der Beschluss über den maximalen Pauschalansatz zur Bemessung des Mietwertes vom 11. Januar 19802) werden
+auf diesen Zeitpunkt aufgehoben.
 
-§ 10. VII. Inkrafttreten
-3
-Diese Verordnung tritt am 1. Januar 1986 in Kraft. ) Die Steuerweisung
-4
-Nr. 13 vom 21. Dezember 1982 ) und der Beschluss über den maximalen
-5
-Pauschalansatz zur Bemessung des Mietwertes vom 11. Januar 1980 ) werden auf diesen Zeitpunkt aufgehoben.
-
-_______________
-1
-
-)
-)
-3
-)
-2
+1)
+2)
 
 4
 
-)
-)
-
-5
-
-4
-
-bis
-
-§ 9 Abs. 1 eingefügt am 28. September 1998.
-§ 9 Abs. 2 beigefügt am 27. Oktober 1992.
-Inkrafttreten der Änderungen vom:
-- 22. Dezember 1987 am 1. Januar 1988;
-- 3. Juli 1990 am 1. Januar 1991;
-- 27. Oktober 1992 am 1. Januar 1993
-- 28. September 1998 am 1. Januar 1999.
 GS 89, 224.
 GS 88, 326.
+
+614.159.15
+Änderungstabelle - Nach Beschluss
+Beschluss
+22.12.1987
+22.12.1987
+27.10.1992
+27.10.1992
+28.09.1998
+28.09.1998
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+
+Inkrafttreten
+01.01.1988
+01.01.1988
+01.01.1993
+01.01.1993
+01.01.1999
+01.01.1999
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+
+Element
+§ 2 Abs. 1, a)
+§ 2 Abs. 1, b)
+§6
+§ 9 Abs. 2
+§ 1 Abs. 2
+§ 9 Abs. 1bis
+§ 1 Abs. 1
+§ 2 Abs. 1, c)
+§ 2 Abs. 1, d)
+§ 2 Abs. 1, e)
+§4
+§5
+§8
+
+Änderung
+geändert
+geändert
+totalrevidiert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+
+GS Fundstelle
+-
+
+5
+
+614.159.15
+Änderungstabelle - Nach Artikel
+Element
+§ 1 Abs. 1
+§ 1 Abs. 2
+§ 2 Abs. 1, a)
+§ 2 Abs. 1, b)
+§ 2 Abs. 1, c)
+§ 2 Abs. 1, d)
+§ 2 Abs. 1, e)
+§4
+§5
+§6
+§8
+§ 9 Abs. 1bis
+§ 9 Abs. 2
+
+6
+
+Beschluss
+26.09.2006
+28.09.1998
+22.12.1987
+22.12.1987
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+27.10.1992
+26.09.2006
+28.09.1998
+27.10.1992
+
+Inkrafttreten
+01.01.2007
+01.01.1999
+01.01.1988
+01.01.1988
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.1993
+01.01.2007
+01.01.1999
+01.01.1993
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+eingefügt
+eingefügt
+
+GS Fundstelle
+-
