@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "142.11"
 title: "Loi sur l'établissement et le séjour des citoyens suisses"
 lang: "fr"
-version: "1978-11-09"
-source: "https://www.lexfind.ch/tolv/50346/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50348/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9515"
 format: "pdf"
 ---
@@ -21,6 +21,7 @@ vu l'article 3 des dispositions finales et transitoires de la Constitution
 cantonale,
 vu l'article 8, lettre l, de la Constitution cantonale,
 arrête :
+
 Obligation
 d'annoncer
 l'arrivée
@@ -84,16 +85,20 @@ autorisation de séjour ou, si elle est ressortissante de la commune, d'un
 permis de séjour.
 3
 
-L'article 3, alinéa 3, est applicable en pareil cas.
-
 Etablissement et
 séjour de la
 famille
 
-Art. 5 Le permis d'établissement ou de séjour délivré au chef de famille
-est également valable pour l'épouse et les enfants mineurs, pour autant
-qu'ils vivent en commun ménage avec lui.
+L'article 3, alinéa 3, est applicable en pareil cas.
 
+Art. 5 1 Le permis d'établissement ou de séjour délivré à une personne
+mariée est également valable pour le conjoint et les enfants mineurs du
+couple, pour autant qu'ils vivent en commun ménage avec elle.4)
+2
+
+S'il est délivré à un personne liée par un partenariat enregistré, il est
+également valable pour le partenaire enregistré, pour autant qu'ils vivent
+en ménage commun.5)
 Durée des
 permis
 
@@ -119,6 +124,10 @@ domicile dans le canton ou, faute d'un tel domicile, à leur commune
 d'origine; les ressortissants d'autres cantons sont conduits dans leur
 canton d'origine.
 
+2
+
+142.11
+
 Refus et retrait
 du permis
 
@@ -129,14 +138,10 @@ Département de la Justice et de l'Intérieur et de celui de l'Education et
 des Affaires sociales.
 2
 
-Les communes ont un droit de proposition.
-
-2
-
-142.11
-
 Annonce de
 modifications
+
+Les communes ont un droit de proposition.
 
 Art. 10 1 Les personnes établies ou en séjour sont tenues d'annoncer
 dans les quatorze jours au contrôle des habitants les modifications
@@ -184,6 +189,11 @@ jusqu'à 200 francs.
 Est passible de la même peine celui qui fournit des indications fausses
 aux communes concernant des circonstances ou des faits jouant un rôle
 important dans la délivrance du permis d'établissement ou de séjour.
+
+3
+
+142.11
+
 3
 
 Les communes appliqueront en cette matière les dispositions du décret
@@ -194,10 +204,6 @@ Art. 15 Le Parlement édicte par voie de décret les dispositions réglant la
 tenue des registres, le dépôt de papiers en cas d'établissement multiple,
 la procédure d'annonce des arrivées et des départs, ainsi que les
 émoluments3) à prélever dans le cadre des prescriptions fédérales.
-
-3
-
-142.11
 
 Entrée en
 vigueur
@@ -216,10 +222,20 @@ Le secrétaire général : Joseph Boinay
 2)
 3)
 
+4)
+
+5)
+
 Loi du 22 octobre 1961 sur l'établissement et le séjour des citoyens suisses (RSB
 122.11)
 RSJU 175.1
 Décret fixant les émoluments en matière d'établissement et de séjour des citoyens
 suisses
+Nouvelle teneur selon le ch. l de l'annexe à la loi du 22 novembre 2006 portant
+application de la loi fédérale sur le partenariat enregistré entre personnes du même
+sexe (RSJU 211.2), en vigueur depuis le 1er janvier 2007
+Introduit par le ch. l de l'annexe à la loi du 22 novembre 2006 portant application de
+la loi fédérale sur le partenariat enregistré entre personnes du même sexe (RSJU
+211.2), en vigueur depuis le 1er janvier 2007
 
 4
