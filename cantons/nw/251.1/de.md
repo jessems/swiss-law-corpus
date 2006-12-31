@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "251.1"
 title: "Gesetz über das kantonale Strafrecht"
 lang: "de"
-version: "1986-04-27"
-source: "https://www.lexfind.ch/tolv/67108/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/67109/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13066"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Art. 4
 
 Falscher Alarm
 
-Mit Haft oder Busse wird bestraft:
+Mit Busse 4 wird bestraft:
 1.
 
 wer mutwillig der Allgemeinheit dienende Sicherheits- und Hilfsdienste oder Medizinalpersonen alarmiert;
@@ -63,17 +63,16 @@ Art. 5
 
 Missbrauch von Läutwerken, Alarmvorrichtungen und Rettungsgeräten
 
-1 Wer Läutwerke oder Alarmvorrichtungen zur Belästigung oder Beunruhigung missbraucht, wird auf Antrag mit Haft
-oder Busse bestraft.
-2
+1 Wer Läutwerke oder Alarmvorrichtungen zur Belästigung oder Beunruhigung missbraucht, wird auf Antrag mit Busse
 
-Wer Rettungsgeräte missbräuchlich verwendet oder ihre Funktion beeinträchtigt, wird mit Haft oder Busse bestraft.
+4 bestraft.
+2 Wer Rettungsgeräte missbräuchlich verwendet oder ihre Funktion beeinträchtigt, wird mit Busse 4 bestraft.
 
 Art. 6
 
 Rücksichtslose Belästigung, unanständiges Benehmen
 
-Mit Haft oder Busse wird bestraft:
+Mit Busse 4 wird bestraft:
 1.
 
 wer andere rücksichtslos durch Lärm oder auf andere Weise grob belästigt, namentlich die Nachtruhe stört;
@@ -87,17 +86,15 @@ Art. 7
 Beschädigung von Bekanntmachungen
 
 1 Wer öffentlich angeschlagene amtliche Bekanntmachungen oder befugterweise angebrachte private
-Bekanntmachungen vorsätzlich wegnimmt, abreisst, entstellt oder besudelt, wird mit Haft oder Busse bestraft.
-2
 
-Betrifft die Übertretung private Bekanntmachungen, wird der Täter nur auf Antrag verfolgt.
+Bekanntmachungen vorsätzlich wegnimmt, abreisst, entstellt oder besudelt, wird mit Busse 4 bestraft.
+2 Betrifft die Übertretung private Bekanntmachungen, wird der Täter nur auf Antrag verfolgt.
 
 Art. 8
-1
 
 Verunreinigung fremden Eigentums
 
-Mit Haft oder Busse wird bestraft:
+1 Mit Busse 4 wird bestraft:
 
 1.
 
@@ -106,15 +103,14 @@ wer unbefugt auf öffentlichem oder privatem Eigentum Zeichen, Inschriften oder 
 2.
 
 wer öffentliches oder privates Eigentum verunreinigt oder verunstaltet.
-2
 
-Betrifft die Übertretung privates Eigentum, wird der Täter nur auf Antrag verfolgt.
+2 Betrifft die Übertretung privates Eigentum, wird der Täter nur auf Antrag verfolgt.
 
 Art. 9
 
 Gefährdung durch Tiere
 
-Mit Haft oder Busse wird bestraft:
+Mit Busse 4 wird bestraft:
 1.
 
 wer ein gefährliches oder bösartiges Tier nicht gehörig verwahrt und beaufsichtigt;
@@ -126,10 +122,9 @@ herbeiführt.
 
 Art. 10
 
-Leichtfertiger Umgang mit Schusswaffen oder
-Munition
+Leichtfertiger Umgang mit Schusswaffen oder Munition
 
-Mit Haft oder Busse wird bestraft:
+Mit Busse 4 wird bestraft:
 1.
 
 wer Personen unter 18 Jahren ohne pflichtgemässe Beaufsichtigung Schusswaffen oder Munition zum Gebrauch
@@ -150,13 +145,13 @@ Art. 11
 Falsche Identitätsangabe
 
 Wer einer Behörde oder einem Beamten auf berechtigte Aufforderung hin die Angabe seines Namens oder andere
-Angaben über die eigene Person verweigert oder darüber unrichtige Angaben macht, wird mit Haft oder Busse bestraft.
+Angaben über die eigene Person verweigert oder darüber unrichtige Angaben macht, wird mit Busse 4 bestraft.
 Art. 12
 
 Störung des Polizeidienstes
 
-Wer der Anordnung nicht nachkommt, die ein Polizeibeamter innerhalb seiner Befugnisse erlässt, wird mit Haft oder
-Busse bestraft.
+Wer der Anordnung nicht nachkommt, die ein Polizeibeamter innerhalb seiner Befugnisse erlässt, wird mit Busse 4
+bestraft.
 III.
 
 SCHLUSSBESTIMMUNG
@@ -169,3 +164,20 @@ Rechtskraft
 die Gesetzessammlung aufzunehmen.
 2 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Polizei-Strafgesetz vom
 27. April 1941.
+
+Endnoten
+1
+
+A1986, 740
+
+2
+
+SR 311.0
+
+3
+
+SR 210
+
+4
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
