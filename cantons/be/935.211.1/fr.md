@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.211.1"
 title: "Tourismusentwicklungsverordnung"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/99732/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/99739/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19499"
 format: "pdf"
 ---
@@ -280,11 +280,15 @@ contrôle de gestion et des résultats.
 
 3 Il ne traite pas d’affaires particulières.
 
-Art. 14
-Nomination
+Art. 14 [Teneur du 13. 9. 2006]
+Nomination, éligibilité [Teneur du 13. 9. 2006]
 
-Le Conseil-exécutif nomme le collège du tourisme pour une durée de quatre ans sur proposition de la
-Direction de l’économie publique.
+1 Le Conseil-exécutif nomme les membres du collège du tourisme pour une durée de quatre ans sur
+
+proposition de la Direction de l’économie publique.
+2 Les membres du Grand Conseil ne sont pas éligibles; il en va de même des agents et des agentes de
+
+l’administration cantonale.
 Art. 15
 Composition
 1 Le collège du tourisme comprend cinq à neuf membres.
@@ -306,15 +310,15 @@ d
 
 des sciences.
 
-3 Les détenteurs d’un mandat politique ne peuvent pas devenir membres du collège.
+3 ... [Abrogé le 13. 9. 2006]
 
 Art. 16
 Organisation
 1 Le collège du tourisme se constitue lui-même, à moins que le Conseil-exécutif n’en décide autrement.
 2 Le service compétent gère le secrétariat.
-3 Des personnes issues de l’administration et des spécialistes externes peuvent également être appelés à
+3 Des agents et des agentes de l’administration cantonale [Teneur du 13. 9. 2006] et des spécialistes
 
-participer aux séances.
+externes peuvent également être appelés à participer aux séances.
 Art. 17
 Indemnités
 Les indemnités sont fixées conformément à l’ordonnance du 2 juillet 1980 concernant les indemnités
@@ -338,3 +342,7 @@ le chancelier: Nuspliger
 Appendice
 19.10.2005 O
 ROB 05–118; en vigueur dès le 1. 1. 2006
+
+Modification
+13.9.2006 O
+ROB 06–102; en vigueur dès le 1. 1. 2007
