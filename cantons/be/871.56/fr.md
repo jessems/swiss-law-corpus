@@ -3,319 +3,273 @@ jurisdiction: "BE"
 number: "871.56"
 title: "Verordnung über die Kaminfegertarife"
 lang: "fr"
-version: "2001-03-01"
-source: "https://www.lexfind.ch/tolv/101532/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/101537/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19778"
 format: "pdf"
 ---
 
 871.56
-30 novembre 1994
+1er novembre 2006
 
 Ordonnance
-concernant les tarifs des ramoneurs
+concernant les tarifs des ramoneurs et des ramoneuses
 Le Conseil-exécutif du canton de Berne,
-vu l'article 11, 3 e alinéa de la loi du 20 janvier 1994 sur la protection contre le feu et les services de
-défense (LPFSD) [RSB 871.11, nouveau titre du 25. 3. 2002: L sur la protection contre le feu et sur les sapeurspompiers (LPFSP); ROB 02–67] , sur proposition de la Direction de l'économie publique,
+vu l’article 11, alinéa 3 de la loi du 20 janvier 1994 sur la protection contre le feu et sur les sapeurspompiers (LPFSP) [RSB 871.11],
+sur proposition de la Direction de l’économie publique,
 arrête:
-Article premier
-Tarif indicatif
-1 Tous les travaux de ramonage, y compris les tâches de contrôle relatives à la police du feu, sont
-
-indemnisés selon le Tarif indicatif, reproduit en annexe, de l'Association suisse des maîtres ramoneurs et
-de l'Association des établissements cantonaux d'assurance incendie.
-2 Si le Tarif indicatif est modifié, le Conseil-exécutif fixe le tarif horaire, les forfaits de déplacement et les
-
-temps impartis.
-3 Il est interdit de dépasser les taux tarifaires.
-
-Art. 2
-Travaux effectués hors de l'arrondissement attribué
-Pour les travaux effectués à l'extérieur de l'arrondissement de ramonage attribué, la taxe de base peut
-être augmentée de 100 pour cent au plus.
-Art. 3
-Différends, voies de droit
-1 En cas de différend concernant l'application du présent tarif, le préfet ou la préfète concilie et juge.
-2 Pour le surplus, l'article 42 LPFSD [RSB 871.11, nouveau titre du 25. 3. 2002: L sur la protection contre le feu
-
-et sur les sapeurs-pompiers (LPFSP); ROB 02–67] concernant les voies de droit est applicable.
-
-Art. 4
-Abrogation d'un acte législatif
-Le tarif des ramoneurs du 19 décembre 1990 est abrogé.
-Art. 5
-Entrée en vigueur
-Le présent tarif entre en vigueur le 1 er février 1995.
-Berne, 30 novembre 1994
-Au nom du Conseil-exécutif,
-le président: Annoni
-le chancelier: Nuspliger
-Annexe
-Tarif indicatif pour les travaux de ramonage
-I. Généralités
+1. Dispositions générales
 Art. 1
-Champ d'application
-Ce tarif indicatif suisse règle l'indemnité du maître ramoneur ou de la maître ramoneuse pour les travaux
-de nettoyage qui lui sont confiés par les autorités compétentes, ainsi que le devoir intrinsèque à ces
-
-travaux, d'annoncer les manquements en matière de police du feu.
+Objet
+La présente ordonnance règle l’indemnité du maître ramoneur ou de la maître ramoneuse pour les
+travaux de nettoyage et les contrôles de protection incendie qui lui sont confiés, ainsi que le devoir,
+intrinsèque à ces travaux, d’annoncer les manquements en matière de police du feu.
 Art. 2
 Méthode de nettoyage
-1 Le ramoneur ou la ramoneuse doit appliquer les méthodes de nettoyage commandées par l'exécution
+1 Le ramoneur ou la ramoneuse doit appliquer la méthode de nettoyage commandée par l’exécution
 
 correcte des travaux de nettoyage.
-2 Les autorités compétentes peuvent, le cas échéant, prescrire la méthode de nettoyage.
+2 Dans des cas particuliers, l’Assurance immobilière du canton de Berne (AIB) peut prescrire la méthode
 
-II. Indemnité
+de nettoyage.
+2. Taux tarifaires
 Art. 3
-Calcul de l'indemnité
-1 L'indemnité pour les travaux de ramonage est déterminée selon le temps imparti ou le temps investi et la
+Calcul de l’indemnité
+1 L’indemnité pour les travaux de ramonage est déterminée selon les durées indicatives et la taxe de base
 
-taxe de base.
-2 Le salaire horaire est déterminé, pour le maître ramoneur ou la maître ramoneuse, les employés et les
+ou selon le temps effectivement investi et la taxe de base.
+2 Lorsque la facture est établie sur la base des durées indicatives, il n’importe pas de savoir si le travail a
 
-apprentis, par les autorités cantonales.
-3 Lorsque la facture est établie sur la base du temps imparti, il est insignifiant que le travail ait été effectué
+été effectué par des maîtres ramoneurs ou maîtres ramoneuses, des ouvriers qualifiés ou ouvrières
+qualifiées ou des apprentis ou apprenties. Les travaux supplémentaires stipulés à l’article 9 sont réservés.
+3 Il est interdit de dépasser les taux tarifaires mentionnés en annexe.
 
-par le maître ramoneur ou la maître ramoneuse, l'employé(e) ou l'apprenti(e). Les éventuels frais
-particuliers stipulés à l'article 13 peuvent être ajoutés.
 Art. 4
-Tarif selon le temps imparti
-1. Principe fondamental
-1 Le temps imparti tient compte de tous les frais inhérents au nettoyage dans l'objet, notamment
+Tarif selon les durées indicatives
+1. Principe
+1 La durée indicative conformément au chiffre I de l’annexe tient compte de tous les coûts du nettoyage
 
-l'utilisation d'appareils, outils et machines.
-2 Le temps imparti correspond à la moyenne du temps nécessaire pour le nettoyage d'une installation dont
+de l’objet, notamment de l’utilisation d’appareils, d’outils ou de machines.
+2 Les durées indicatives correspondent à la moyenne du temps nécessaire pour le nettoyage d’une
 
-l'encrassement est normal.
-3 Les conseils, l'encaissement ainsi que les éventuels rapports de police du feu mentionnés à l'article
+installation dont l’encrassement est normal.
+3 Les conseils, l’encaissement et les contrôles de protection incendie prescrits par la loi au sens de
 
-premier ne sont pas considérés.
+l’article 1, alinéa 1, sont inclus.
 Art. 5
 2. Exception
-Lorsque, pour des raisons imputables à l'installation, le dépassement vers le haut ou le bas du temps
-imparti est de plus de 20 pour cent mais au moins de 10 minutes, le décompte doit être fait sur la base du
-temps investi effectivement auquel s'ajoute la taxe de base (art. 6).
+Si l'écart positif ou négatif par rapport à la durée indicative est de plus de 20%, mais au moins de 10
+minutes, à cause d’un fort encrassement ou d’un encrassement minime de l'installation, le décompte doit
+être fait sur la base du temps effectivement investi (art. 6).
+
 Art. 6
 Tarif selon le temps investi
-1 Le tarif selon le temps investi, plus la taxe de base, comprend le temps effectif de nettoyage par
+1 Dans le tarif selon le temps investi conformément au chiffre II de l’annexe, les coûts du nettoyage sont
 
-personne travaillant dans l'objet, sur l'installation de chauffage, le déplacement, les conseils et
-l'encaissement ainsi que les éventuels rapports de police du feu, selon l'article premier.
-2 Le tarif selon le temps investi ne doit être appliqué que pour les travaux qui ne sont pas consignés dans
+indemnisés en fonction du temps effectivement nécessaire pour exécuter sur l’objet les travaux en rapport
+avec l’installation thermique, y compris les conseils, l’encaissement et l’exécution des contrôles de
+protection incendie prescrits par la loi au sens de l’article 1, alinéa 1.
+2 Le tarif selon le temps investi est appliqué aux travaux pour lesquels aucune durée indicative n'est
 
-le tarif fondé sur le temps imparti (art. 4 et 5).
+définie, lorsque le temps de travail est notablement supérieur ou inférieur à la durée indicative en raison du
+fort ou faible encrassement de l'installation (art. 5), ou lorsque les travaux doivent être extrapériodiques ou
+exécutés en dehors du territoire attribué (art. 11).
 Art. 7
 Taxe de base
-1 La taxe de base sert à couvrir la partie des coûts qui ne peut pas être imputée directement à chaque
+1 La taxe de base conformément au chiffre I.12 de l’annexe sert à couvrir la partie des coûts qui ne peut
 
-objet (déplacement, avis de passage, préparation du travail et consignes, établissement des rapports de
-police du feu, mise à disposition et reddition des outils, véhicules, outillage et machines, décompte,
-pauses et temps consacré aux soins corporels selon la convention collective de travail).
-2 La taxe de base ne peut être portée en compte qu'une seule fois par ménage indépendant.
-3 Pour les maisons d'habitation comptant plus de cinq appartements avec chauffages individuels pouvant
+pas être imputée directement à chaque objet (déplacement, avis de passage, préparation du travail et
+consignes, préparation et rangement des outils, véhicules, outillage et machines, nettoyage de locaux de
+l’exploitation, décompte, pauses et temps consacré aux soins corporels du ramoneur ou de la ramoneuse
+selon la convention collective de travail).
+2 La taxe de base ne peut être perçue qu’une seule fois par ménage indépendant.
 
-être nettoyés dans un temps de travail, la taxe de base devra être réduite raisonnablement.
 Art. 8
+Charges supplémentaires
+1 Les indemnités particulières découlant de la convention collective de travail et reconnues par l’AIB pour
 
-Travaux supplémentaires
-1. Principe fondamental
-1 Les travaux supplémentaires ne peuvent être exécutés qu'avec le consentement du ou de la propriétaire,
+les travaux spéciaux (p. ex. pénétration dans la chaudière) sont perçues en supplément.
+2 Le matériel d’usage nécessaire au nettoyage est compris dans le salaire horaire. En revanche, les coûts
 
-de son représentant ou de sa représentante ou du ou de la locataire.
-2 Les travaux supplémentaires sont facultatifs et non tarifés.
-
+relatifs à l’objet (notamment gaz, produits de lavage et de conservation) en sont exclus.
 Art. 9
-2. Nettoyage alcalin de la chaudière
-Le nettoyage alcalin de la chaudière, recommandé pour des questions de protection de l'environnement et
-d'économie d'énergie, n'est effectué que d'entente avec le ou la propriétaire de l'installation.
+Travaux supplémentaires
+1. Principe
+1 Les travaux supplémentaires ne peuvent être exécutés qu’avec le consentement du détenteur ou de la
+
+détentrice de l’installation (propriétaire ou locataire ou son représentant ou sa représentante).
+2 Les travaux supplémentaires sont facultatifs et ne sont pas tarifés.
+
 Art. 10
-Travaux extra-périodiques et à l'extérieur de l'arrondissement attribué
-Pour les travaux extra-périodiques et à l'extérieur de l'arrondissement attribué une augmentation
-raisonnable de la taxe de base peut être perçue.
+2. Nettoyage alcalin de la chaudière
+Le nettoyage alcalin de la chaudière, recommandé pour des raisons de protection de l’environnement et
+d’économie d’énergie, n’est effectué qu’en accord avec le détenteur ou la détentrice de l’installation.
 Art. 11
-Impossibilité d'effectuer le nettoyage
-Lorsque le nettoyage annoncé correctement est empêché par le ou la propriétaire ou le ou la locataire, la
-taxe de base peut être perçue.
+Travaux extrapériodiques ou exécutés en dehors du territoire attribué
+1 Les travaux extrapériodiques ou exécutés en dehors du territoire attribué sont facturés selon le temps
+
+investi.
+2 Pour les immeubles difficilement accessibles en véhicule, des frais supplémentaires peuvent être
+
+facturés.
+3 Les éventuels péages routiers et coûts de transport sont facturés comme frais supplémentaires.
+
 Art. 12
-Heures supplémentaires
+Impossibilité d’effectuer le nettoyage
+Lorsque le nettoyage annoncé correctement est empêché par la faute du ou de la propriétaire ou du ou de
+la locataire, la taxe de base peut être perçue.
+Art. 13
+Majorations
+
 Les majorations tarifaires suivantes sont dues pour les travaux commandés par le client ou la cliente hors
 des heures de travail normales:
 a
 
-Heures supplémentaires (18.00–20.00 h, 06.00–07.00 h)
-
-+25 %
+Heures supplémentaires (18h00– + 25%
+20h00, 06h00–07h00)
 
 b
 
-Travail le samedi et de nuit (20.00–06.00 h)
+Travail le samedi et de nuit
+(20h00–06h00)
 
-+50 %
++ 50%
 
 c
 
 Travail du dimanche
 
-+ 100 %
++ 100%
 
-Art. 13
-Frais particuliers
-1 Les indemnités particulières découlant du contrat collectif de travail et reconnues par les autorités
-
-compétentes pour les travaux spéciaux (pénétration dans la chaudière) peuvent être perçues en
-supplément.
-2 Le matériel d'usage nécessaire au nettoyage est compris dans le salaire horaire. Par contre, les coûts
-
-relatifs à l'objet, notamment de gaz, produit de lavage, de conservation et autres sont exclus.
 Art. 14
 Facturation
-1 Le ramoneur ou la ramoneuse a l'obligation de remettre au client ou à la cliente un rapport de travail
+1 Le ramoneur ou la ramoneuse est tenue de remettre au client ou à la cliente un rapport de travail détaillé
 
-détaillé contenant le temps engagé et les bases tarifaires.
-2 Les réclamations concernant la facturation et l'exécution du travail doivent être adressées au maître
+contenant la durée indicative, les charges supplémentaires, le montant dû et les bases tarifaires.
+2 Les réclamations concernant la facturation et l’exécution du travail doivent être adressées au maître
 
 ramoneur compétent ou à la maître ramoneuse compétente.
-III. Tarif
+3. Exécution et voies de droit
 Art. 15
-L'indemnisation des travaux de ramonage est fixée selon le tarif suivant:
-Temps impartis/ taxe à l'objet
-1. Chauffages centraux (cheminée et tuyaux jusqu'à 3 m de longueur incl.)
+Exécution
+L’AIB peut édicter des directives pour l’application du présent tarif.
+Art. 16
+Voies de droit
+Les voies de droit sont régies par l’article 42 LPFSP [RSB 871.11].
+4. Dispositions finales
+Art. 17
+Abrogation d’un acte législatif
+L’ordonnance du 30 novembre 1994 concernant les tarifs des ramoneurs (RSB 871.56) est abrogée.
+Art. 18
+Entrée en vigueur
+La présente ordonnance entre en vigueur le 1er janvier 2007.
+Berne, le 1er novembre 2006
+Au nom du Conseil-exécutif,
+le président: Luginbühl
+le chancelier: Nuspliger
+Annexe
+aux articles 4, 6 et 7
+Tarif indicatif pour les travaux de ramonage
+I. Durées indicatives
+Chauffages centraux (y compris conduits de fumée et tuyaux jusqu’à 3 m de longueur)
+1.1 Chaudière – puissance en kW
 Puissance kW
 
-kcal/h (1 kW = 860 kcal/h)
+Durée indicative en minutes
 
-Temps imparti en minutes
-
-jusqu'à 24.4
-
-jusqu'à 21 000
+jusqu'à 30
 
 50
 
-24.5 – 30
+30.1 –
 
-21 001 – 25 800
-
-50
-
-30.1 – 40
-
-25 801 – 34 400
+40
 
 60
 
-40.1 – 50
+40.1 –
 
-34 401 – 43 000
+50
 
 65
 
-50.1 – 60
+50.1 –
 
-43 001 – 51 600
+60
 
 70
 
-60.1 – 70
+60.1 –
 
-51 601 – 60 200
+70
 
 75
 
-70.1 – 80
-
-60 201 – 68 800
+70.1 –
 
 80
 
-80.1 – 90
+80
 
-68 801 – 77 400
+80.1 –
+
+90
 
 85
 
 90.1 – 100
 
-77 401 – 86 000
-
 90
 
 100.1 – 150
-
-86 001 – 129 000
 
 110
 
 150.1 – 200
 
-129 001 – 172 000
-
 125
 
 200.1 – 250
-
-172 001 – 215 000
 
 140
 
 250.1 – 300
 
-215 001 – 258 000
-
 155
 
 300.1 – 350
-
-258 001 – 301 000
 
 170
 
 350.1 – 400
 
-301 001 – 344 000
-
 180
 
 400.1 – 450
-
-344 001 – 387 000
 
 190
 
 450.1 – 500
 
-387 001 – 430 000
-
 200
 
 500.1 – 600
-
-430 001 – 516 000
 
 210
 
 600.1 – 700
 
-516 001 – 602 000
-
 220
 
 700.1 – 800
-
-602 001 – 688 000
 
 230
 
 800.1 – 900
 
-688 001 – 774 000
-
 240
 
 900.1 – 1000
-
-774 001 – 860 000
 
 250
 
@@ -323,34 +277,30 @@ Pour les installations au-delà de 1000 kW
 
 selon le temps engagé
 
-1.2 Majoration pour chicanes et éléments d'aide à la combustion
-jusqu'à 5
+1.2 Majoration pour chicanes et éléments d’aide à la combustion
+jusqu’à 5 chicanes ou éléments d’aide à la
+combustion
 
-compris dans le temps
-imparti
+compris dans la durée indicative pour la chaudière
 
-dès 6
+à partir de 6 chicanes ou éléments d’aide à la
+combustion
 
-1 / du temps imparti pour le
-10
+un dixième de la durée indicative pour la chaudière
 
-nettoyage de la chaudière
-1.3 Nettoyage des installations de filtrage
+1.3 Nettoyage des installations de filtrage selon le temps engagé
+2. Cuisinières, poêles en faïence et fours à chauffage central avec 3 carneaux
+jusqu'à 20 kW
 
-selon le temps engagé
+45
 
-2. Cuisinières, poêles en faïence et fours à chauffage central
-avec 3 carneaux
-jusqu'à 19.9 kW (17 199 kcal/h)
+dès 20.1 kW
 
-40
+55
 
-dès 20.0 kW (17 200 kcal/h)
-
-50
-
-Majoration pour chaque carneau supplémentaire (2 carneaux de 50
-cm chacun représentent 1 carneau)
+Majoration pour chaque carneau supplémentaire
+(2 carneaux de moins de 50 cm chacun
+représentent 1 carneau)
 
 4
 
@@ -358,14 +308,15 @@ Majoration pour four à rôtir
 
 4
 
-3. Fourneaux, fourneaux à banc, fourneaux portatifs, fourneaux
-en faïence, fourneaux de bain, fours et installations similaires
+3. Fourneaux, fourneaux à banc, fourneaux portatifs, fourneaux en faïence, fourneaux de bain,
+fours et installations similaires
 Taxe de base avec un carneau
 
-10
+12
 
-Majoration pour chaque carneau supplémentaire (2 carneaux de 50
-cm chacun représentent 1 carneau)
+Majoration pour chaque carneau supplémentaire
+(2 carneaux de moins de 50 cm chacun
+représentent 1 carneau)
 
 4
 
@@ -378,19 +329,21 @@ Taxe de base avec 3 trous de cuisson
 
 10
 
-Majoration pour chaque trou supplémentaire (sont considérés comme 4
-trous de cuisson le four, le bain-marie amovible ou fixe et les plaques
-de cuisson)
+Majoration pour chaque trou supplémentaire (sont 4
+considérés comme trous de cuisson le four, le
+bain-marie amovible ou fixe et les plaques de
+cuisson)
 Majoration pour chauffe-eau et bouilleur intégrés
+5. Cuisinières à plaques
 
 4
 
-5. Cuisinières à plaques
-Jusqu'à une surface de 30 dm 2 de la cuisinière
+jusqu’à une surface de cuisinière de 30 dm2
 
-16
+18
 
-Majoration pour chaque tranche de 10 dm 2 supplémentaire
+Majoration pour chaque tranche de 10 dm2
+supplémentaire
 
 4
 
@@ -402,105 +355,98 @@ Majoration pour four à rôtir
 
 4
 
-6. Fourneau à huiles
-Jusqu'à 9.9 kW (8600 kcal/h), 1 brûleur
+6. Fourneaux à mazout
+jusqu’à 10 kW, 1 brûleur
 
 20
 
-dès 10.0 kW (8601 kcal/h), 1 brûleur
+dès 10.1 kW, 1 brûleur
 
 25
 
-Majoration pour le démontage et le montage du dispositif d'allumage
-électrique
+Majoration pour le démontage et le montage du
+dispositif d’allumage électrique
 
 5
 
-Pulseur d'air nécessaire à la combustion
+Pulseur d’air nécessaire à la combustion
 
 10
 
-7. Cheminées de salon, fumoirs, chambres-fumoirs et
-installations similaires
-
-selon le temps engagé
-
-8. Cheminées et tuyaux
-Pour les chauffages centraux (chiffre 1), le contrôle et le nettoyage de
-la cheminée et des tuyaux de raccordement allant jusqu'à 3 m de
-longueur sont compris dans le temps imparti. Pour les tuyaux de plus
-de 3 m de longueur, la position 8.4 est applicable. Pour tous les
-chauffages centraux spéciaux (chiffre 2) et les fourneaux isolés
-(chiffres 3 à 7), les contrôles et le nettoyage de la cheminée et des
-tuyaux de raccordement excédant 3 m de longueur sont facturés
-séparément.
-8.1 Cheminées
-Jusqu'à 9.00 m de longueur
+7. Cheminées de salon, fumoirs, chambres-fumoirs et installations similairesselon le temps engagé
+8. Conduits de fumée et tuyaux
+Pour les chauffages centraux (chiffre 1), le contrôle et le nettoyage des conduits de fumée et des tuyaux
+de raccordement allant jusqu’à 3 m de longueur sont compris dans la durée indicative. Pour les tuyaux
+plus longs, le chiffre 8.4 est applicable. Pour tous les chauffages centraux spéciaux (chiffre 2) et les
+fourneaux isolés (chiffres 3 à 7), le contrôle et le nettoyage du conduit de fumée et des tuyaux de raccordement sont facturés séparément.
+8.1 Conduits de fumée
+jusqu’à 9.00 m de longueur
 
 12
 
-de 9.01 m à 15.00 m de longueur
+9.01–15.00 m de longueur
 
 16
 
-de 15.01 m de longueur et plus
+15.01 m de longueur et plus
 
 20
 
-8.2 Cheminées pénétrables
-Les cheminées dans lesquelles le ramoneur ou la ramoneuse doit
-pénétrer pour procéder au nettoyage
-
-selon le temps engagé
-
-8.3 Brûlage
-
-selon le temps engagé
-
+8.2 Conduits de fumée pénétrables
+Conduits de fumée dans lesquels le ramoneur ou selon le temps engagé
+la ramoneuse doit pénétrer pour procéder au
+nettoyage
+8.3 Brûlageselon le temps engagé
 8.4 Tuyaux de raccordement
-3.00 à 5.00 m de longueur
+1.00–5.00 m de longueur
 
 6
 
-5.01 à 8.00 m de longueur
+5.01– 8.00 m de longueur
 
 10
 
-8.01 m de longueur et plus
+8.01 m de longueur et plus (pour le calcul, deux
+coudes constituent 1 m)
 
 selon le temps engagé
 
-(Pour le calcul, deux coudes constituent 1 m)
 9. Installations de chauffage à gaz
-
-Les installations et cheminées
+Installations et conduits de fumée
 
 selon le temps engagé
 
 10. Installations de chauffage industrielles
-Les installations ne servant pas au chauffage des locaux, engagées
-pour des processus artisanaux, industriels ou similaires
+Installations dans des exploitations artisanales,
+industrielles et similaires qui ne servent pas au
+chauffage de locaux
 
 selon le temps engagé
 
-11. Travaux de contrôle
-
-selon le temps engagé
-
+11. Travaux de contrôleselon le temps engagé
 12. Taxe de base
+par ménage indépendant
 
-15
+17
+
+pour les immeubles avec chauffages individuels
+pouvant être nettoyés en une seule opération
+
+5 par appartement, au moins 17 par immeuble
 
 13. Nettoyage avec des produits alcalins
-Les coûts supplémentaires ne doivent pas excéder plus de 50 pour
-cent environ des coûts du nettoyage mécanique, sans compter la taxe
-de base. Dans ces coûts sont compris: le temps de travail
-supplémentaire, le matériel et les frais d'évacuation des eaux usées.
-14. Salaire horaire [Teneur du 20. 12. 2000]
-Maîtres/employés CHF 71.43 TVA exclue
-Apprentis CHF 24.96 TVA exclue
+Les coûts supplémentaires ne doivent pas excéder env. 50% des coûts du nettoyage mécanique, sans
+compter la taxe de base. Dans ces coûts sont compris le temps de travail supplémentaire et le matériel.
+II. Salaire horaire
+
+Maître / ouvrier qualifié ou ouvrière qualifiée
+
+CHF 76.22 TVA exclue
+
+Apprenti ou apprentie
+
+CHF 25.00 TVA exclue
+
 Appendice
-30. 11. 1994 O ROB–95–3; en vigueur dès le 1. 2. 1995
-Modifications
-20. 1. 1999 O ROB 99–15; en vigueur dès le 1. 1. 1999
-20. 12. 2000 O ROB 01–8; en vigueur dès le 1. 3. 2001
+1.11.2006 O
+ROB 06–125; en vigueur dès le 1. 1. 2007
