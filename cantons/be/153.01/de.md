@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.01"
 title: "Personalgesetz"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/126175/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/126194/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22583"
 format: "pdf"
 ---
@@ -848,8 +848,9 @@ an einem Vorentscheid mitgewirkt haben,
 c
 
 mit einer Partei in gerader Linie oder in der Seitenlinie bis zum dritten Grade verwandt oder
-verschwägert oder durch Ehe oder Adoption verbunden sind, wobei die Auflösung der Ehe den
-Ausstandsgrund nicht aufhebt,
+verschwägert oder durch Ehe, eingetragene Partnerschaft, faktische Lebensgemeinschaft oder
+Adoption verbunden sind, wobei die Auflösung der Ehe oder der eingetragenen Partnerschaft
+den Ausstandsgrund nicht aufhebt, [Fassung vom 8. 9. 2005]
 
 d
 
@@ -1129,9 +1130,9 @@ Beschäftigungsgrad. Teilzeitlich beim Arbeitgeber beschäftigte Eltern gemeinsa
 volle Kinderzulage, wenn ihr Beschäftigungsgrad zusammengerechnet mehr als 50 Prozent ergibt.
 3 Bei allein Erziehenden sowie bei Mitarbeiterinnen und Mitarbeitern, deren nicht erwerbstätige Ehegatten
 
-eine Rente gestützt auf das Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung (IVG [SR
-831.201]) beziehen, besteht ab einem Beschäftigungsgrad von 25 Prozent Anspruch auf eine ganze
-Kinderzulage.
+oder eingetragene Partner eine Rente gestützt auf das Bundesgesetz vom 19. Juni 1959 über die
+Invalidenversicherung (IVG [SR 831.20]) beziehen, besteht ab einem Beschäftigungsgrad von 25 Prozent
+Anspruch auf eine ganze Kinderzulage. [Fassung vom 8. 9. 2005]
 4 Die Kinderzulagen werden auf Grund der Bestimmungen des Gesetzes vom 5. März 1961 über die
 
 Kinderzulagen für Arbeitnehmerinnen und Arbeitnehmer (KZG [BSG 832.71]) der Teuerung angepasst.
@@ -1142,8 +1143,9 @@ auf diese Voraussetzung zu verzichten und besondere Vorschriften über den Anspr
 zu erlassen.
 Art. 85
 Anspruchskonkurrenz
-Pro Kind darf nur eine Kinderzulage bezogen werden.
-Besteht das Arbeitsverhältnis mit dem Kanton sowohl mit der Mutter als auch mit dem Vater, so wird die
+1 Pro Kind darf nur eine Kinderzulage bezogen werden.
+2 Besteht das Arbeitsverhältnis mit dem Kanton sowohl mit der Mutter als auch mit dem Vater, so wird die
+
 Kinderzulage ausbezahlt
 a
 
@@ -1688,3 +1690,6 @@ Grundgehalt
 Anhang II
 16.9.2004 G
 BAG 05–45, in Kraft am 1. 7. 2005
+Änderung
+8.9.2005 G
+BAG 06–39, in Kraft am 1. 1. 2007
