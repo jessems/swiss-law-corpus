@@ -3,20 +3,20 @@ jurisdiction: "AI"
 number: "211.620"
 title: "Verordnung über das Grundbuch"
 lang: "de"
-version: "2006-09-12"
-source: "https://www.lexfind.ch/tolv/187554/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/2710/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/885"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. –Januar 2007
 1
 
-222
+211.620
 
 Verordnung
 über das Grundbuch (VGB)
-vom 31. Oktober 20051
+vom 31. Oktober 2005 1
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 gestützt auf Art. 953 Abs. 1 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB) sowie Art. 183c und Art. 202 des Einführungsgesetzes zum
@@ -43,37 +43,43 @@ Art. 2
 1
 
 Das Grundbuchamt Appenzell und das Grundbuchamt Oberegg führen das eidgenössische Grundbuch ein.
-2
-
-Hierzu haben sie eine umfassende Bereinigung der Rechtsverhältnisse an den einbezogenen Grundstücken vorzunehmen.
-
-1 Mit Revision vom 12. September 2006.
 
 Grundsatz
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+2
 
-222
+Hierzu haben sie eine umfassende Bereinigung der Rechtsverhältnisse an den einbezogenen Grundstücken vorzunehmen.
+Art. 3
+Die Bereinigung bezweckt:
+
+1 Mit Revision vom 20. November 2006.
+
+Zweck der Bereinigung
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+211.620
+
+a)
+
+b)
+
+c)
 
 2
 
-Art. 3
-Zweck der Bereinigung
-
-Die Bereinigung bezweckt:
-a) die Feststellung und Eintragung nicht protokollierter Rechte, insbesondere der
+die Feststellung und Eintragung nicht protokollierter Rechte, insbesondere der
 vor dem 1. Januar 1912 entstandenen Rechtsverhältnisse, die nach den Bestimmungen des ZGB eintragungspflichtig sind;
-b) die Überprüfung der in den kantonalen Registern eingetragenen Rechte, die
+die Überprüfung der in den kantonalen Registern eingetragenen Rechte, die
 Behebung bestehender Mängel und die Überführung der bereinigten Rechte in
 das eidgenössische Grundbuch;
-c) die Löschung der nicht eintragungsfähigen und der untergegangenen Rechte.
+die Löschung der nicht eintragungsfähigen und der untergegangenen Rechte.
 Art. 4
 
 Durchführung
 
-Die Bereinigung wird unter der Leitung des Grundbuchverwalters* oder einer seiner
+Die Bereinigung wird unter der Leitung des Grundbuchverwalters * oder einer seiner
 Stellvertreter durchgeführt.
-
 1
 
 2
@@ -102,12 +108,12 @@ Art. 6
 Aufsicht
 
 Die Standeskommission erlässt die erforderlichen Weisungen.
+Art. 7
 
 Gebühren
 
 1
 
-Art. 7
 Die Kosten des Bereinigungsverfahrens trägt der Staat.
 
 2
@@ -115,12 +121,12 @@ Die Kosten des Bereinigungsverfahrens trägt der Staat.
 Für die den bisherigen öffentlichen Büchern entnommenen Eintragungen in das
 Grundbuch dürfen keine Gebühren erhoben werden.
 
-* Die Verwendung der männlichen Bezeichnung gilt sinngemäss für beide Geschlechter.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 3
 
-222
+211.620
 
 II. Bereinigungsverfahren
 1. Einvernehmliche Erledigung
@@ -175,9 +181,9 @@ nachzuweisen.
 
 Eigentum
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-222
+211.620
 
 4
 
@@ -240,10 +246,10 @@ Anlegung der vorgeschriebenen Hauptbuchblätter.
 Die Hauptbuchblattnummern müssen mit den im Vermessungswerk zugeteilten
 Grundstücknummern übereinstimmen.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 5
 
-222
+211.620
 
 3. Anmeldung und Behandlung noch nicht eingetragener Rechte
 Art. 15
@@ -303,9 +309,9 @@ Bereinigungsorgane den Beteiligten eine Frist von 60 Tagen an, um die Sache ge-
 
 Klagefristansetzung
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-222
+211.620
 
 6
 
@@ -363,10 +369,10 @@ Offene Rechtsverhältnisse
 Die noch streitigen dinglichen Rechte bleiben bzw. werden von Amtes wegen durch
 eine vorläufige Eintragung (Art. 961 ZGB) gesichert.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 7
 
-222
+211.620
 
 2
 
@@ -427,9 +433,9 @@ GBV sowie die nachfolgenden Bestimmungen.
 Rechtliche
 Grundlagen
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-222
+211.620
 
 8
 
@@ -489,10 +495,10 @@ Sämtliche Akten sind dauernd und geeignet aufzubewahren.
 Die Hauptbuchblätter und Belege müssen mindestens alle fünf Jahre mikroverfilmt
 oder mit elektronischen Mitteln gesichert werden. Die Mikrofilme oder die elektronische Datensicherung sind dem Landesarchiv abzuliefern.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 9
 
-222
+211.620
 
 E. Führung des Grundbuches mit elektronischer Datenverarbeitung
 
@@ -513,10 +519,10 @@ Personendaten
 
 2
 
-Weitere Personendaten können elektronisch erfasst werden, wenn sie für die Identifikation der berechtigten Person oder für die Erfüllung der Aufgaben des
-Grundbuchamtes nötig sind.
-Art. 34
-Miteigentumsanteile im Eigentum von Ehegatten sowie Miteigentumsanteile bei Autoabstellplätzen und dergleichen müssen nicht als eigene Grundstücke im Grundbuch aufgenommen werden.
+Weitere Personendaten können elektronisch erfasst werden, wenn sie für die Identifikation der berechtigten Person oder für die Erfüllung der Aufgaben des Grundbuchamtes nötig sind.
+Art. 34 1
+Miteigentumsanteile im Eigentum von Ehegatten oder eingetragenen Partnern sowie
+Miteigentumsanteile bei Autoabstellplätzen und dergleichen müssen nicht als eigene Grundstücke im Grundbuch aufgenommen werden.
 
 Aufnahme von
 Grundstücken
@@ -541,31 +547,33 @@ direkten Zugriff auf die Grundbuchsoftware haben,
 – des Zugriffs auf Grundbuchdaten durch nicht autorisierte Personen und
 – von Viren und dergleichen bei den Grundbuchdaten
 verantwortlich.
+
+1 Ergänzt durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
+
+Grundsatz
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+211.620
+
+10
+
 4
 
 Das Grundbuchamt ist für den Datenverlust durch unsachgemässe Bearbeitung am
 Systemarbeitsplatz, die Entwendung von Daten und die unbefugte Kenntnisgabe an
 Dritte verantwortlich.
-
-Grundsatz
-
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-
-222
-
-10
-
 Art. 36
 Datensicherung
 
 Sämtliche Daten sind täglich, wöchentlich, monatlich und jährlich nach den Weisungen der Standeskommission zu sichern. Die Monats- und Jahressicherung ist vom
 Amt für Informatik ausserhalb der Gebäulichkeiten des Grundbuchamtes aufzubewahren.
-Art. 37
 
 Zugriff im Abrufverfahren
 
 1
 
+Art. 37
 Der Nachführungsgeometer und das Schatzungsamt dürfen direkt oder mittelbar
 auf die Daten des Hauptbuches (Grundstücksbeschrieb, Anmerkungen, Vormerkungen, Dienstbarkeiten, Grundlasten, Personendaten) greifen, die sie zur Erfüllung
 ihrer Aufgaben benötigen.
@@ -597,26 +605,25 @@ Art. 41
 
 Aufsichtstätigkeit
 
-Die Aufsichtstätigkeit der Standeskommission und die Inspektion durch den
-beauftragten Grundbuchfachmann findet mittels Überprüfung auf den EDV-Geräten
-des Grundbuchamtes statt.
+Die Aufsichtstätigkeit der Standeskommission und die Inspektion durch den beauftragten Grundbuchfachmann findet mittels Überprüfung auf den EDV-Geräten des
+Grundbuchamtes statt.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+11
+
+211.620
+
+Art. 42
+1
+
+Im Übrigen richten sich Datenschutz und Datensicherheit nach den Bestimmungen
+des Datenschutzgesetzes vom 30. April 2000.
 
 Datenschutzgesetzgebung
 
-1
-
-Art. 42
-Im Übrigen richten sich Datenschutz und Datensicherheit nach den Bestimmungen
-des Datenschutzgesetzes vom 30. April 2000.
 2
 
 Subsidiär gelangen die Bestimmungen der Bundesgesetzgebung über den Datenschutz zur Anwendung.
-
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-11
-
-222
-
 F. Organisation
 
 Art. 43
@@ -653,13 +660,21 @@ Art. 46
 
 Das Grundbuchamt Appenzell und das Grundbuchamt Oberegg veröffentlichen
 innert angemessener Frist den Erwerb des Eigentums an Grundstücken.
-
-Grundsatz
-
 2
 
 Die Veröffentlichung erfolgt mittels Publikation im Internet und im amtlichen Publikationsorgan. Die Dauer der Veröffentlichung beträgt im Internet 20 Tage.
+
+Grundsatz
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+
+211.620
+
+12
+
 Art. 47
+Inhalt
+
 1
 
 Die Veröffentlichung umfasst:
@@ -668,15 +683,6 @@ sowie die Art der in der Liegenschaftsbeschreibung aufgeführten Gebäude;
 b) die Namen und den Wohnort oder den Sitz der Personen, die das Eigentum
 veräussern und derjenigen, die es erwerben;
 c) bei Miteigentum den Anteil und bei Stockwerkeigentum die Wertquote.
-
-Inhalt
-
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-
-222
-
-12
-
 2
 
 Nicht veröffentlicht werden namentlich:
@@ -684,7 +690,7 @@ a) die Gegenleistung;
 b) der Erwerb kleiner Flächen sowie geringfügiger Anteile oder Wertquoten.
 H. Schluss- und Übergangsbestimmungen
 
-Art. 481
+Art. 48 1
 Art. 49
 Grundbucheinführung
 
@@ -699,4 +705,4 @@ Genehmigung des Bundes in Kraft. Die Art. 32 - 42 bedürfen zusätzlich der Erm�
 
 Vom Eidg. Justiz- und Polizeidepartement genehmigt am 30. November 2005.
 
-1 Aufgehoben durch StKB vom 12. September 2006.
+1 Aufgehoben durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
