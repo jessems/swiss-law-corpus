@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "219.100"
 title: "Verordnung betreffend die Aufsicht über die Stiftungen"
 lang: "de"
-version: "2005-11-01"
-source: "https://www.lexfind.ch/tolv/48793/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48798/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9202"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ Art.
 
 Geltungsbereich
 
-Diese Verordnung regelt die Zuständigkeit und das Verfahren bei der Aufsicht über die Stiftungen des privaten
-und öffentlichen Rechts sowie über die Vorsorgeeinrichtungen.
+Diese Verordnung regelt die Zuständigkeit und das Verfahren bei der Aufsicht über die Stiftungen des privaten und
+öffentlichen Rechts sowie über die Vorsorgeeinrichtungen.
 Art.
 
 2
@@ -38,29 +38,33 @@ Destinatäre massgebend.
 2 Das Handelsregisteramt 3 holt zur Frage der Zuständigkeit der Aufsichtsbehörde die Stellungnahme der
 
 Finanzverwaltung ein.
-Art.
-
 3 4
+
+Art.
+1
 
 b) Kantonale Aufsichtsbehörde
 
-1 Das Finanz- und Militärdepartement ist kantonale Aufsichtsbehörde. Es nimmt seine Befugnisse durch die
+5 Das Departement für Finanzen und Gemeinden ist kantonale Aufsichtsbehörde. Es nimmt seine Befugnisse durch die
 
 Finanzverwaltung wahr.
-2 Gegen Weisungen, Verfügungen oder Entscheide der Finanzverwaltung können betroffene Personen und Organe
+2
 
-innert 20 Tagen seit Mitteilung Beschwerde nach Artikel 15 ff. des Gesetzes über das Verfahren in Verwaltungs- und
-Verfassungssachen 5 beim vorgesetzten Departement erheben.
-3 Das Finanz- und Militärdepartement ist Umwandlungsbehörde (Art. 25 EGzZGB)
+6 Gegen Weisungen, Verfügungen oder Entscheide der Finanzverwaltung kann die Verwaltungsbeschwerde gemäss
+
+Verwaltungsrechtspflegegesetz 7 ergriffen werden.
+3
+
+8 Das Departement für Finanzen und Gemeinden ist Umwandlungsbehörde (Art. 25 EGzZGB)
+
+4 9
 
 Art.
-
-4 6
 
 2. Vorsorgeeinrichtungen
 
 Die Zuständigkeit betreffend die Aufsicht über die Vorsorgeeinrichtungen richtet sich nach dem Gesetz über die
-berufliche Vorsorge 7 und dem Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge 8 .
+berufliche Vorsorge 10 und dem Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge 11 .
 Art.
 
 5
@@ -77,7 +81,7 @@ Art.
 
 4. Stiftungen des öffentlichen Rechts
 
-1 ... 9
+1 … 12
 2 Als Einrichtungen des öffentlichen Rechts gelten Stiftungen und Anstalten, welche vom Kanton oder einer Korporation
 
 des öffentlichen Rechts in Erfüllung einer öffentlichen Aufgabe errichtet werden.
@@ -127,8 +131,8 @@ den Bericht des Experten für die berufliche Vorsorge über die periodische Übe
 
 b)
 
-den Bericht über die Einhaltung der Bestimmungen über die Sicherheit und Risikoverteilung, 10 wenn von den
-Erweiterungen der Anlagemöglichkeiten 11 Gebrauch gemacht wird;
+den Bericht über die Einhaltung der Bestimmungen über die Sicherheit und Risikoverteilung, 13 wenn von den
+Erweiterungen der Anlagemöglichkeiten 14 Gebrauch gemacht wird;
 
 c)
 
@@ -168,7 +172,7 @@ Freizügigkeitsleistungen.
 Einblick in die Jahresrechnung und in den Bericht der Kontrollstelle.
 Art.
 
-12 12
+12 15
 
 Art.
 
@@ -185,7 +189,7 @@ den Stiftungsorganen oder der Kontrollstelle Weisungen erteilt;
 b)
 
 die Änderung oder Neuschrift der Stiftungsurkunde oder anderer Rechtsgrundlagen der Stiftung genehmigt bzw.
-der Umwandlungsbehörde 13 beantragt;
+der Umwandlungsbehörde 16 beantragt;
 
 c)
 
@@ -205,7 +209,7 @@ die Geschäftsführung und das Rechnungswesen am Sitz der Stiftung prüft;
 
 g)
 
-Ersatzvornahmen anordnet oder die Einsetzung eines Regierungskommissärs beantragt 14 ,
+Ersatzvornahmen anordnet oder die Einsetzung eines Regierungskommissärs beantragt 17 ,
 
 h)
 
@@ -241,7 +245,7 @@ verfügt;
 
 f)
 
-... 15
+… 18
 
 Art.
 
@@ -263,7 +267,7 @@ Art.
 Aufhebung der Stiftung
 
 Die Löschung der Stiftung im Handelsregister bedarf der Zustimmung der Aufsichtsbehörde, sofern sie nicht vom Richter
-angeordnet wird (Art. 88 ZGB, Art. 104 der Verordnung des Bundesrates über das Handelsregister) 16 .
+angeordnet wird (Art. 88 ZGB, Art. 104 der Verordnung des Bundesrates über das Handelsregister) 19 .
 Art.
 
 17
@@ -271,7 +275,7 @@ Art.
 Schlussbestimmungen
 
 1 Diese Verordnung tritt am 1. Juli 2003 in Kraft.
-2 Sie ersetzt die Verordnung der Regierung betreffend die Aufsicht über die Stiftungen vom 27. Juni 1994. 17
+2 Sie ersetzt die Verordnung der Regierung betreffend die Aufsicht über die Stiftungen vom 27. Juni 1994. 20
 
 Endnoten
 1
@@ -296,45 +300,47 @@ Januar 2005 in Kraft
 
 5
 
-BR 370.500
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4282; am 1. Januar 2007 in Kraft getreten
 
 6
 
-Fassung gemäss RB vom 17. Oktober 2005; tritt auf den 1. November 2005 in Kraft
+Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen an das
+Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5026; am 1. Januar 2007 in Kraft getreten.
 
 7
 
-BR 543.100
+BR 370.100
 
 8
 
-SR 831.40
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4282; am 1. Januar 2007 in Kraft getreten
 
 9
+
+Fassung gemäss RB vom 17. Oktober 2005; tritt auf den 1. November 2005 in Kraft
+
+10
+
+Nunmehr nach Art. 21a EG zum ZGB, BR 210.100
+
+11
+
+Nunmehr nach der Interkantonalen Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht vom 26.
+September 2005, BR 219.160
+
+12
 
 Aufgehoben gemäss Verordnung über die Anpassung regierungsrätlicher Erlasse im Zusammenhang mit der
 Reorganisation und der Neuunterstellung des Amtes für Zivilrecht vom 1. Februar 2005; tritt rückwirkend auf den 1.
 Januar 2005 in Kraft
 
-10
+13
 
 Art. 50 BVV2; SR 831.441.1.
 
-11
-
-Art. 53 bis 56, Art. 56a Abs. 1 und 5 sowie Art. 57 Abs. 2 und 3 BVV2;
-
-12
-
-Aufgehoben gemäss RB vom 17. Oktober 2005; tritt auf den 1. November 2005 in Kraft
-
-13
-
-Art. 25 EGzZGB (BR 210.100)
-
 14
 
-Art. 24 Abs. 3 EGzZGB (BR 210.100)
+Art. 53 bis 56, Art. 56a Abs. 1 und 5 sowie Art. 57 Abs. 2 und 3 BVV2;
 
 15
 
@@ -342,8 +348,20 @@ Aufgehoben gemäss RB vom 17. Oktober 2005; tritt auf den 1. November 2005 in Kr
 
 16
 
-SR 221.411
+Art. 25 EGzZGB (BR 210.100)
 
 17
+
+Art. 24 Abs. 3 EGzZGB (BR 210.100)
+
+18
+
+Aufgehoben gemäss RB vom 17. Oktober 2005; tritt auf den 1. November 2005 in Kraft
+
+19
+
+SR 221.411
+
+20
 
 AGS 1994, 3037; AGS 1998, 4165

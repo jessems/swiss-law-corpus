@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "219.100"
 title: "Verordnung betreffend die Aufsicht über die Stiftungen"
 lang: "rm"
-version: "2005-11-01"
-source: "https://www.lexfind.ch/tolv/48793/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48798/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9202"
 format: "pdf"
 ---
@@ -38,30 +38,34 @@ basa da l'intent da la fundaziun, è decisiv il circul da las destinatarias e da
 2 L'uffizi dal register da commerzi 3 sa procura la posiziun da l'administraziun da finanzas areguard la dumonda da la
 
 cumpetenza da l'autoritad da surveglianza.
-Art.
-
 3 4
+
+Art.
+1
 
 b) autoritad chantunala da surveglianza
 
-1 Il departament da finanzas e militar è l'autoritad chantunala da surveglianza. El ademplescha sias incumbensas tras
+5 Il departament da finanzas e vischnancas è l'autoritad chantunala da surveglianza. El ademplescha sias
 
-l'administraziun da finanzas.
-2 Cunter directivas, disposiziuns u decisiuns da l'administraziun da finanzas pon persunas pertutgadas ed organs
+incumbensas tras l'administraziun da finanzas.
+2
 
-pertutgads far recurs tar il departament superiur tenor ils artitgels 15 ss. da la lescha davart la procedura en fatgs
-administrativs e constituziunals 5 , e quai entaifer 20 dis dapi la communicaziun.
-3 Il departament da finanzas e militar è l'autoritad da modificaziun (art. 25 LItCCS).
+6 Cunter directivas, cunter disposiziuns u cunter decisiuns da l'administraziun da finanzas po vegnir fatg in recurs
+
+administrativ tenor la lescha davart la giurisdicziun administrativa 7 .
+3
+
+8 Il departament da finanzas e vischnancas è l'autoritad da modificaziun (art. 25 LItCCS).
+
+4 9
 
 Art.
-
-4 6
 
 2. instituziuns da prevenziun
 
 La cumpetenza davart la surveglianza da las instituziuns da prevenziun sa drizza tenor la lescha davart la prevenziun
-professiunala 7 e tenor la lescha federala davart la prevenziun professiunala per vegliadetgna, survivents ed
-invaliditad 8 .
+professiunala 10 e tenor la lescha federala davart la prevenziun professiunala per vegliadetgna, survivents ed
+invaliditad 11 .
 Art.
 
 5
@@ -78,13 +82,13 @@ Art.
 
 4. fundaziuns dal dretg public
 
-1 ... 9
+1 ... 12
 2 Sco instituziuns dal dretg public valan fundaziuns ed instituts che vegnan constituids dal chantun u d'ina corporaziun
 
 dal dretg public per ademplir ina incumbensa publica.
 3 Latiers tutgan er fundaziuns che vegnan constituidas da persunas privatas per ademplir ina incumbensa publica e
 
-ch'èn integradas organisatoriamain en l'administraziun publica da la vischnanca, dal circul u dal chantun.
+ch'èn integradas organisatoricamain en l'administraziun publica da la vischnanca, dal circul u dal chantun.
 Art.
 
 7
@@ -111,8 +115,9 @@ c)
 il rapport da l'organ da controlla, uschenavant ch'in tal organ è previs.
 
 3 Sin dumonda da l'autoritad da surveglianza ston vegnir preschentads ulteriurs documents per l'examinaziun.
-4 L'examinaziun tras l'autoritad da surveglianza na chaschuna nagina distgargia dals organs cumpetents da la fundaziun.
+4 L'examinaziun tras l'autoritad da surveglianza na chaschuna naginas distgargias dals organs cumpetents da la
 
+fundaziun.
 Art.
 
 8
@@ -127,8 +132,8 @@ il rapport da l'experta u da l'expert per la prevenziun professiunala davart la 
 
 b)
 
-il rapport davart l'observanza da las disposiziuns davart la segirezza e la repartiziun da las ristgas 10 , sch'i vegn
-fatg diever dals schlargiaments da las pussaivladads d'investiziun 11 ;
+il rapport davart l'observanza da las disposiziuns davart la segirezza e la repartiziun da las ristgas 13 , sch'i vegn
+fatg diever dals schlargiaments da las pussaivladads d'investiziun 14 ;
 
 c)
 
@@ -155,7 +160,7 @@ Art.
 
 11
 
-Infurmaziun dals destinataris
+Infurmaziun da las destinatarias e dals destinataris
 
 1 Il cussegl da fundaziun d'instituziuns da prevenziun consegna a las destinatarias ed als destinataris ils relaschs che
 
@@ -168,7 +173,7 @@ e cun pretensiuns sin prestaziuns da prevenziun e da libra circulaziun.
 ed als permetta – sin dumonda – da prender invista dal quint annual e dal rapport da l'organ da controlla.
 Art.
 
-12 12
+12 15
 
 Art.
 
@@ -185,7 +190,7 @@ dar instrucziuns als organs da fundaziun u a l'organ da controlla;
 b)
 
 approvar la midada u la nova formulaziun dal document da fundaziun u d'autras basas legalas da la fundaziun
-respectivamain cun pretender quai da l'autoritad cumpetenta 13 ;
+respectivamain cun pretender quai da l'autoritad cumpetenta 16 ;
 
 c)
 
@@ -205,7 +210,7 @@ controllar la gestiun e la contabilitad a la sedia da la fundaziun;
 
 g)
 
-ordinar execuziuns d'uffizi u pretender ch'ina cumissaria u ch'in cumissari da la regenza vegnia installà 14 ;
+ordinar execuziuns d'uffizi u pretender ch'ina cumissaria u ch'in cumissari da la regenza vegnia installà 17 ;
 
 h)
 
@@ -240,7 +245,7 @@ disponer la fusiun u l'aboliziun d'instituziuns da prevenziun sco er lur extincz
 
 f)
 
-... 15
+... 18
 
 Art.
 
@@ -263,7 +268,7 @@ Aboliziun da la fundaziun
 
 L'extincziun da la fundaziun en il register da commerzi basegna l'approvaziun da l'autoritad da surveglianza, sch'ella na
 vegn betg ordinada da la derschadra u dal derschader (art. 88 CCS, art. 104 da l'ordinaziun dal cussegl federal davart il
-register da commerzi 16 ).
+register da commerzi 19 ).
 Art.
 
 17
@@ -271,7 +276,7 @@ Art.
 Disposiziuns finalas
 
 1 Questa ordinaziun entra en vigur il 1. da fanadur 2003.
-2 Ella remplazza l'ordinaziun da la regenza davart la surveglianza da las fundaziuns dals 27 da zercladur 1994 17 .
+2 Ella remplazza l'ordinaziun da la regenza davart la surveglianza da las fundaziuns dals 27 da zercladur 1994 20 .
 
 annotaziun finala
 1
@@ -281,7 +286,7 @@ DG 210.100
 2
 
 versiun tenor l'ordinaziun davart l'adattaziun da relaschs da la regenza en connex cun la reorganisaziun e la nova
-subordinaziun da l'uffizi da dretg civil dal 1. da favrer 2005; entra en vigur retroactivamain per il 1. da schaner 2005
+subordinaziun da l'uffizi da dretg civil dal 1. da favrer 2005; entrà en vigur retroactivamain per il 1. da schaner 2005
 
 3
 
@@ -290,57 +295,67 @@ art. 103 da l'ordinaziun dal register da commerzi; CS 221.411
 4
 
 versiun tenor l'ordinaziun davart l'adattaziun da relaschs da la regenza en connex cun la reorganisaziun e la nova
-subordinaziun da l'uffizi da dretg civil dal 1. da favrer 2005; entra en vigur retroactivamain per il 1. da schaner 2005
+subordinaziun da l'uffizi da dretg civil dal 1. da favrer 2005; entrà en vigur retroactivamain per il 1. da schaner 2005
 
 5
 
-DG 370.500
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4282; entrà en vigur il 1. da schaner 2007
 
 6
 
-versiun tenor CR dals 17 d'october 2005; entra en vigur il 1. da november 2005
+versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun
+administrativa; CUL 2006, FUC 5026; entrà en vigur il 1. da schaner 2007
 
 7
 
-DG 543.100
+DG 370.100
 
 8
 
-CS 831.40
-
-9
-
-abolì tenor l'ordinaziun davart l'adattaziun da relaschs da la regenza en connex cun la reorganisaziun e la nova
-subordinaziun da l'uffizi da dretg civil dal 1. da favrer 2005; entra retroactivamain en vigur per il 1. da schaner 2005
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4282; entrà en vigur il 1. da schaner 2007
 
 10
 
-art. 50 OPP 2; CS 831.441.1
+ussa tenor l'art. 21a LItCCS, DG 210.100
 
 11
 
-art. 53 fin 56, art. 56a al. 1 e 5 sco er art. 57 al.. 2 e 3 OPP 2;
+ussa tenor la cunvegna interchantunala davart la surveglianza da la LPP e da las fundaziuns da la Svizra orientala dals
+26 da settember 2005, DG 219.160
 
 12
 
-abolì tenor CR dals 17 d'october 2005; entra en vigur il 1. da november 2005
+abolì tenor l'ordinaziun davart l'adattaziun da relaschs da la regenza en connex cun la reorganisaziun e la nova
+subordinaziun da l'uffizi da dretg civil dal 1. da favrer 2005; entrà en vigur retroactivamain per il 1. da schaner 2005
 
 13
 
-art. 25 LItCCS; DG 210.100
+art. 50 OPP 2; CS 831.441.1
 
 14
 
-art. 24 al. 3 LItCCS; DG 210.100
+art. 53 fin 56, art. 56a al. 1 e 5 sco er art. 57 al. 2 e 3 OPP 2
 
 15
 
-abolì tenor CR dals 17 d'october 2005; entra en vigur il 1. da november 2005
+abolì tenor CR dals 17 d'october 2005; entrà en vigur il 1. da november 2005
 
 16
 
-CS 221.411
+art. 25 LItCCS; DG 210.100
 
 17
+
+art. 24 al. 3 LItCCS; DG 210.100
+
+18
+
+abolì tenor CR dals 17 d'october 2005; entrà en vigur il 1. da november 2005
+
+19
+
+CS 221.411
+
+20
 
 CUL 1994, 3037, CUL 1998, 4165
