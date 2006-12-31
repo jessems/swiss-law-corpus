@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "773"
 title: "Energiegesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/59469/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/59472/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11256"
 format: "pdf"
 ---
@@ -67,8 +67,8 @@ Er kann für einzelne Sachbereiche beratende Kommissionen einsetzen.
 Zuständiges Departement
 
 Das zuständige Departement führt die Aufsicht über den Vollzug der Energiepolitik und trifft die
-erforderlichen Massnahmen, soweit nicht die Einwohnergemeinden damit beauftragt sind.
 
+erforderlichen Massnahmen, soweit nicht die Einwohnergemeinden damit beauftragt sind.
 §74
 
 Zuständige Dienststellen
@@ -130,10 +130,9 @@ wesentlich geändert oder erneuert werden.
 3
 
 § 12
+1
 
 Klima- und Lüftungsanlagen
-
-1
 
 Der Einbau von Klima- und Lüftungsanlagen bedarf einer Bewilligung des Gemeinderates.
 
@@ -260,7 +259,6 @@ Gesetzes zu einer unzumutbaren Härte, einem unverhältnismässigen Erschwernis 
 Ergebnis führt.
 
 IV. Förderungsmassnahmen
-
 § 21
 
 Information, Beratung, Aus- und Weiterbildung
@@ -307,10 +305,8 @@ Strafbestimmungen
 
 Wer vorsätzlich oder fahrlässig die Vorschriften der §§ 10 Absatz 1, 12 Absätze 1, 3 und 5, 13 Absätze 1
 und 4, 14 Absatz 1, 15 Absatz 1, 16 Absatz 2, 17 Absatz 1 und 18 Absatz 3 dieses Gesetzes und die
-entsprechenden Vollzugsvorschriften übertritt, wird mit Busse bis zu 20 000 Franken oder mit Haft bestraft.
+entsprechenden Vollzugsvorschriften übertritt, wird mit Busse bis zu 20 000 Franken bestraft. 13
 1
-
-13
 
 2
 
@@ -340,3 +336,108 @@ Luzern, 7. März 1989
 Im Namen des Grossen Rates
 Der Präsident: Martin Senn
 Der Staatsschreiber: Viktor Baumeler
+
+* K 1989 517 und G 1989 220
+1 GR 1987 507
+2 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
+3 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
+4 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
+5 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
+6 SRL Nr. 735
+7 Aufgehoben durch Änderung vom 8. Mai 2000, in Kraft seit dem 1. August 2000 (G 2000 268).
+8 Gemäss Änderung vom 8. Mai 2000, in Kraft seit dem 1. August 2000 (G 2000 268), wurde Absat z 1 neu gefasst, Absatz 2 aufgehoben
+und der bisherige Absatz 3 wurde neu zu Absatz 2.
+9 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
+10 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
+11 Aufgehoben durch Steuergesetz vom 22. November 1999, in Kraft seit dem 1. Januar 2001 (G 2000 1).
+12 Fassung gemäss Steuergesetz vom 22. November 1999, in Kraft seit dem 1. Januar 2001 (G 2000 1).
+12a Aufgehoben durch Änderung vom 14. Juni 2004, in Kraft seit dem 1. Januar 2005 (G 2004 367).
+13 Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G
+2006 277).
+14 SRL Nr. 40
+15 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
+16 Dieses Gesetz wurde am 18. März 1989 im Kantonsblatt veröffentlicht (K 1989 517). Die Referendumsfrist lief am 1 7. Mai 1989
+unbenützt ab.
+
+Tabelle der Änderungen des Energiegesetzes vom 7. März 1989 (G 1989 220)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Steuergesetz
+
+22. 11. 99
+
+K 1999 3078
+
+G 2000 1
+
+2.
+3.
+
+Änderung
+8. 5. 00
+Organisations5. 6. 00
+gesetz, Änderung
+Änderung
+19. 1. 04
+Änderung
+14. 6. 04
+Strafprozess11. 9. 06
+ordnung, Änderung
+
+K 2000 1210
+K 2000 1492
+
+G 2000 268
+G 2000 273
+
+§ 22
+§ 24
+§§ 15, 16
+§§ 6, 7, 19
+
+aufgehoben
+geändert
+geändert
+geändert
+
+K 2004 210
+K 2004 1644
+K 2006 2147
+
+G 2004 137
+G 2004 367
+G 2006 277
+
+§§ 5–8, 19, 20, 25, 27
+§ 24
+§ 25
+
+geändert
+geändert
+geändert
+
+4.
+5.
+6.
+
+1
