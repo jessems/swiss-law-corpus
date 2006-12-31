@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.1"
 title: "Strassengesetz"
 lang: "de"
-version: "2004-02-01"
-source: "https://www.lexfind.ch/tolv/20414/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/20416/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4686"
 format: "pdf"
 ---
@@ -174,7 +174,6 @@ Ausführungsreglement festgelegt.
 4 Das Ausführungsreglement legt die Kriterien fest, die ein besonders
 verkehrsverursachendes Zentrum erfüllen muss, damit es an das kantonale
 oder nationale Strassennetz angeschlossen werden kann.
-
 4
 
 741.1
@@ -284,6 +283,7 @@ Strassen – G
 
 Zweckbestimmung der Bodenverbesserungswege zum Gemeingebrauch
 richten sich nach dem Gesetz über die Bodenverbesserungen.
+
 Art. 18
 Folgen der Zweckbestimmung
 1 Wird eine Strasse zur allgemeinen Benützung bestimmt, so können die
@@ -635,6 +635,7 @@ I. Kantonsstrassen
 vom Staatsrat angeordnet.
 2 Die Ausschreibung und die Bauleitung obliegen dem Tiefbauamt.
 3 Der Staatsrat vergibt die Arbeiten.
+
 Art. 45
 II. Gemeindestrassen
 1 Die Ausführung der Bau- und Ausbauarbeiten an Gemeindestrassen wird
@@ -734,7 +735,6 @@ der Gemeinden. Der Staat beteiligt sich daran bis zum Betrag, der für einen
 Ausbau entlang einer Kantonsstrasse hätte bezahlt werden müssen.
 3 Die Merkmale dieser Werke werden im Ausführungsreglement festgelegt.
 4 ...
-
 16
 
 Strassen – G
@@ -944,7 +944,6 @@ Anwendung der Signalisation werden vom Eigentümer der betreffenden
 Strasse ausgeführt.
 2 Bei Kreuzungen werden diese Massnahmen gesamthaft vom Eigentümer
 der höher eingeteilten Strasse ausgeführt.
-
 21
 
 Strassen – G
@@ -1018,8 +1017,8 @@ Seitenanschluss, Aufhebung, Einschränkung
 oder der Strassensicherheit untersagt, begrenzt oder geändert werden, ohne
 dass jemand dagegen Einspruch erheben kann.
 2 Wenn ein Anstösser den Zugang zur öffentlichen Strasse verliert, sei es,
-weil diese selbst aufgehoben, verlegt oder umnivelliert wurde oder weil der
-Zugang aufgehoben wurde, so kann aus der Vorteilseinbusse kein
+weil diese selbst aufgehoben, verlegt oder umnivelliert wurde oder weil
+der Zugang aufgehoben wurde, so kann aus der Vorteilseinbusse kein
 Entschädigungsanspruch geltend gemacht werden. Der Strasseneigentümer
 ist jedoch gehalten, in vernünftigem Masse und zu seinen Lasten einen
 genügenden Zugang zu erstellen.
@@ -1127,6 +1126,7 @@ Direktion und für die Gemeindestrassen durch den Gemeinderat, sofern sie
 durch besondere Umstände gerechtfertigt sind, dem öffentlichen Interesse
 nicht entgegenstehen und die Nachbarn nicht benachteiligen. Diese sind
 vorher anzuhören.
+
 A. Mauern, Einfriedungen, Pflanzungen
 Art. 93a 1. Mauern und Einfriedungen
 1 Mauern und Einfriedungen dürfen nur in einem Abstand von mindestens
@@ -1210,29 +1210,32 @@ Strasse noch ihre Benützer behelligen.
 
 27
 
-Strassen – G
-
 741.1
+
+Strassen – G
 
 2 Die bereits vorhandenen Miststöcke in einer geringeren Entfernung sind
 
 mit einer Schutzmauer zu umgeben, deren Höhe 90 Zentimeter nicht
 übersteigen darf.
+
 Art. 101 4. Verschiedene Ablagen / Laden und Abladen der Fahrzeuge
 1
 Längs
 der
-öffentlichen Strassen
-müssen
-Ablagen und
+öffentlichen Strassen müssen Ablagen und
 Materialanhäufungen mindestens 5 Meter von der Fahrbahn entfernt sein.
 2 Auf keinen Fall dürfen sie in Kurven und Zufahrten die Sicht behindern.
 Die Stapelung ist abrutschsicher zu erstellen.
 3 Es ist untersagt, die Fahrbahn zum Laden oder Ausladen der Fahrzeuge
 zu benützen, ausser wenn dies wegen der Ortsbeschaffenheit nicht anders
 möglich ist.
-Art. 102 5. Tankstellen
+Art. 102
+
+5. Tankstellen
+
 1 Die Tankstellen sind nach den Normen des Ausführungsreglementes zu
+
 erstellen. Insbesondere sind dort, wo die Verkehrssicherheit es verlangt,
 Zufahrtsstreifen anzubringen.
 2 Erfordert es die Sicherheit, so kann der Benzinvertrieb beidseitig der
@@ -1353,8 +1356,8 @@ Häuser, Anlagen und andere Bauten erstellt werden dürfen.
 4 Es ist nicht erforderlich, dass eine Baugrenzeparallel zur Fahrbahnachse
 verläuft oder zur Fahrbahnachse denselben Abstand aufweist wie die
 gegenüberliegende Baugrenze. Bei der Festlegung ist besonders auf die
-Sicherheit des Verkehrs, die Wohnhygiene sowie auf eine mögliche spätere
-Strassenverbreiterung Rücksicht zu nehmen.
+Sicherheit des Verkehrs, die Wohnhygiene sowie auf eine mögliche
+spätere Strassenverbreiterung Rücksicht zu nehmen.
 Art. 116
 
 Baugrenzenabstand
@@ -1392,6 +1395,7 @@ Strassen – G
 In den Ortschaften und in ihrer unmittelbaren Umgebung kann der
 Abstand aus wichtigen Gründen, und wenn das öffentliche Interesse es
 erlaubt, herabgesetzt werden.
+
 Art. 118 II. Von Baugrenzen nicht bestimmte Abstände
 1 Ist der Abstand durch keine Baugrenze bestimmt oder erweisen sich die
 vor dem Inkrafttreten dieses Gesetzes in einem Plan festgelegten
@@ -1565,29 +1569,20 @@ Ausführungsbestimmungen werden mit Bussen von 500 bis 10 000
 Franken geahndet.
 2 Anstifter und Gehilfen sind wie der Urheber der Widerhandlung zu
 bestrafen.
-3
-Begeht eine juristische Person, eine Kollektiv- oder eine
-Kommanditgesellschaft
-eine
-Widerhandlung,
-so
-werden
-die
-Strafmassnahmen gegen die Personen ergriffen, die für sie gehandelt haben
-oder hätten handeln sollen.
+3…
 Art. 134 Verfahren
 1 Die Busse wird vom Oberamtmann nach dem Verfahren des Strafbefehls
 auferlegt.
 2…
 3…
 4…
-5 Die Bestimmungen des Strafrechtes betreffend die Umwandlung von
-Bussen in Haft sind anwendbar.
+5…
 6 Die zivilrechtliche Pflicht des Täters, die Lage auf seine Kosten
 wiederherzustellen, bleibt unabhängig vom Strafurteil bestehen.
 Art. 135 Bussenverwendung
 Der Erlös aus Bussen kommt der Staatskasse zu, bzw. der Gemeindekasse,
 wenn sich die Widerhandlung auf eine Gemeindestrasse bezieht.
+
 36
 
 741.1
