@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.210"
 title: "Ausführungsreglement zum Gesetz über das Dienstverhältnis der Beamten"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/97703/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/97705/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19178"
 format: "pdf"
 ---
@@ -82,7 +82,7 @@ Der Dienstchef bzw. der Departementsvorsteher ist zuständig für die Bedarfserm
 Aus- und Weiterbildung des Personals.
 4
 Vorbehalten bleiben die spezifischen Bedingungen betreffend die Zeitverpflichtung.
-Art. 72
+Art. 72,4
 Beendigung des Dienstverhältnisses aus Altersgründen
 1
 Das Dienstverhältnis wird von Amtes wegen auf Monatsende aufgelöst, in
@@ -92,17 +92,16 @@ Die Altersgrenze wird wie folgt festgesetzt:
 a) Für die Versicherten der Kategorie 1 der Vorsorgekasse für das Personal
 des Staates Wallis:
 – 65. Altersjahr für Männer;
-– 63. Altersjahr für Frauen, welche zwischen 1939 und 1941 geboren sind;
-– 64. Altersjahr für Frauen, welche 1942 oder später geboren sind.
+– 64. Altersjahr für Frauen.
 b) Für die Versicherten der Kategorie 2 der Vorsorgekasse für das Personal
 des Staates Wallis:
 – 63. Altersjahr für Männer und Frauen.
-c) Für die Versicherten der Kategorie 3 der Vorsorgekasse für das Personal
-des Staates Wallis:
-– 60. Altersjahr für Männer und Frauen.
+c) aufgehoben
 3
-Der Staatsrat kann in besonderen Fällen und im Einvernehmen mit dem Beamten das Dienstverhältnis um höchstens drei Monate verlängern, ohne dass
-sich diese Verlängerung jedoch über das Jahresende hinauszieht.
+Der Staatsrat kann in besonderen Fällen und im Einvernehmen mit dem Beamten über die Altersgrenze hinaus eine neue Anstellung von höchstens drei
+Monaten vereinbaren. In diesem Fall wird der Lohn um den Betrag der Rente,
+die von der Vorsorgekasse ausgerichtet wird, reduziert, ausgenommen die
+AHV-Überbrückungsrente.
 
 172.210
 -3Art. 8
@@ -133,6 +132,8 @@ n.W. Art. 7
 3
 Änderung vom 29. Juni 2005: a.: Art. 1; n.W.:
 Art. 5, 6
+4
+Änderung vom 28. Februar 2007: n.W. Art. 7
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 GS/VS 1984, 211
@@ -146,5 +147,7 @@ GS/VS 2000, 226
 1.1.2001
 
 Abl. Nr. 30/2005
+Abl. Nr. 13/2007
 
 1.8.2005
+1.1.2007
