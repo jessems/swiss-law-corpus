@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.01"
 title: "Règlement d'application de la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux"
 lang: "fr"
-version: "2006-05-04"
-source: "https://www.lexfind.ch/tolv/169591/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/169592/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30870"
 format: "pdf"
 ---
@@ -242,35 +242,33 @@ Autres congés
 4 Les membres du personnel ont congé le 1 er mai. Le cas échéant, l'alinéa 2 est applicable.
 Art. 33 Congés spéciaux
 1 Les membres du personnel ont droit aux congés spéciaux suivants :
-a)
+a) mariage ou partenariat enregistré
 
-mariage
+5 jours (9)
 
-5 jours
+b) mariage ou partenariat enregistré d'un enfant ou d'un enfant du conjoint ou du partenaire enregistré
 
-b)
-
-mariage d'un enfant ou d'un enfant du conjoint
-
-1 jour
+1 jour (9)
 
 c)
 
 naissance d'un enfant
 
-5 jours (4)
+5
 
 d)
 
-décès du conjoint
-
-5 jours
+dècès du conjoint ou partenaire enregistré
 
 e)
 
 décès d'un ascendant ou d'un descendant au 1 er degré
 
 5 jours
+
+jours (4)
+5
+jours (9)
 
 f)
 
@@ -280,15 +278,15 @@ décès d'un ascendant ou descendant au 2 e degré
 
 g)
 
-décès d'un ascendant ou descendant au 1 er degré du conjoint
+décès d'un ascendant ou descendant au 1 er degré du conjoint ou partenaire enregistré
 
-2 jours
+2
 
 h)
 
-décès d'un ascendant ou descendant au 2 e degré du conjoint
+décès d'un ascendant ou descendant au 2 e degré du conjoint ou partenaire enregistré
 
-1 jour
+1
 
 i)
 
@@ -301,6 +299,9 @@ j)
 décès d'un beau-frère ou d'une belle-sœur
 
 2 jours
+
+jours (9)
+jour (9)
 
 k)
 
@@ -320,10 +321,16 @@ déménagement (une seule fois par an)
 
 2 jours
 
-n) 1° maladie grave de père, mère, conjoint, enfant ou d'une personne, en faveur de laquelle le membre du personnel remplit une obligation d'entretien, et qui fait ménage
-commun avec lui : 15 jours par année moyennant certificat médical dès le 1er jour (sauf pour les enfants jusqu'à 6 ans) (4)
+n)
+
+1° maladie grave de père, mère, conjoint, partenaire enregistré, enfant ou d'une personne en faveur de laquelle le membre du personnel remplit une
+obligation d'entretien, et qui fait ménage commun avec lui : 15 jours par année moyennant certificat médical dès le 1er jour (sauf pour les enfants jusqu'à
+6 ans)
+
 ou
-2° lorsque ces personnes ne font pas ménage commun avec le travailleur : 10 jours par année avec retenue d'un quart du traitement.
+
+2° lorsque ces personnes ne font pas ménage commun avec le travailleur : 10 jours par année avec retenue d'un quart du traitement (9)
+
 2 Le supérieur direct est compétent pour fixer, d'entente avec l'intéressé, la date du congé.
 Art. 34 Congé maternité
 1 En cas de maternité, l'intéressée a droit à un congé avec traitement plein pour son accouchement pour autant qu'elle exerce une activité régulière faisant l'objet d'une rétribution
@@ -395,7 +402,6 @@ Les articles 336c et 336d du code des obligations sont applicables par analogie.
 
 Titre VI Dispositions particulières aux fonctionnaires
 Chapitre I Conditions et affectation
-
 Art. 45 Conditions
 1 Peut être nommée fonctionnaire, toute personne définie à l'article 5 de la loi et qui remplit les conditions suivantes :
 a) avoir, en règle générale, occupé un emploi au sein de l'administration cantonale durant 3 ans et avoir accompli à satisfaction les tâches qui lui incombaient à ce titre;
@@ -478,7 +484,6 @@ connaissances professionnelles et sa situation.
 
 Chapitre II Engagement
 Art. 56 Engagement
-
 L'engagement fait l'objet d'une lettre de l'office du personnel ou des services administratifs et financiers du département de l'instruction publique qui mentionne notamment :
 a) la fonction occupée par l'employé;
 b) le taux d'activité;
@@ -555,10 +560,10 @@ Chaque apprenti reçoit, au moment de son engagement, l'original du contrat d'ap
 Chapitre III Organisation
 Art. 70 Cours
 L'apprenti est tenu de suivre, en plus des cours professionnels, les cours organisés à son intention par le maître d'apprentissage.
+
 Art. 71 Organisation
 1 Le plan d'apprentissage est déterminé par l'office du personnel d'entente avec les chefs de service intéressés, selon les directives de l'office pour l'orientation, la formation
 professionnelle et continue.(5)
-
 2 Le plan d'apprentissage est élaboré de telle façon que l'apprenti acquière sa formation dans divers services de l'administration et, le cas échéant, dans une entreprise privée.
 
 Chapitre IV Indemnités
@@ -633,10 +638,10 @@ g) si l'engagement est de durée indéterminée, le délai de congé.
 Chapitre II Traitement
 Art. 86 Principe
 1 Le traitement de l'agent spécialisé est fixé par le Conseil d'Etat, sous réserve des compétences du Grand Conseil à l'occasion du vote du budget.
+
 2 L'agent spécialisé a droit à son traitement dès le jour où il occupe sa fonction, jusqu'au jour où il cesse de l'occuper.
 Art. 87 Absence pour cause de maladie ou d'accident
 1 Pendant la première année de service, le traitement de l'agent spécialisé est :
-
 a) réduit de moitié, en cas d'absence pour cause de maladie établie par certificat médical, continue ou discontinue, excédant un mois au total sur une période de 6 mois à compter
 du premier jour d'absence;
 b) réduit de moitié après 5 jours ouvrables d'absence au total, non justifiée par certificat médical, sur une période de 6 mois, à compter du premier jour d'absence;
@@ -668,7 +673,7 @@ Art. 90 Composition
 Art. 91(3) Congé
 En plus du temps nécessaire pour participer aux séances de travail, les membres de la commission paritaire représentant le personnel sont mis au bénéfice d'un congé de 5 jours
 ouvrables par année, sans retenue de traitement, pour l'exercice de leur mandat.
-Art. 92 Durée - Désignation
+Art. 92 Durée – Désignation
 1 La commission paritaire est constituée pour une durée de 4 ans après chaque renouvellement du Conseil d'Etat. Elle entre en fonctions le 1 er avril suivant.
 2 Le Conseil d'Etat nomme par arrêté les membres de la commission paritaire en veillant à une représentation équitable des départements.
 3 La nomination de 7 représentants du personnel est faite sur proposition du Cartel intersyndical du personnel de l'Etat qui veille à une représentation équitable des divers
@@ -690,7 +695,7 @@ Intitulé
 
 B 5 05.01
 
-R d'application de la loi générale relative au personnel de l'administration cantonale et des établissements
+R d’application de la loi générale relative au personnel de l’administration cantonale et des établissements
 publics médicaux
 
 Date
@@ -719,11 +724,13 @@ vigueur
 11.05.2005
 23.11.2005
 26.04.2006
+01.11.2006
 
 02.04.2005
 01.07.2005
 01.01.2006
 04.05.2006
+01.01.2007
 
 a. ad 32/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -740,3 +747,6 @@ a. : 34/2c
 6. n.t. : 34/2a
 7. a. : 42, 65, 81
 8. n.t. : 48/2
+9. n.t. : 33/1a, 33/1b, 33/1d, 33/1g, 33/1h, 33/1n
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
