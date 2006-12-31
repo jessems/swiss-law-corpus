@@ -4,8 +4,8 @@ sr: "173.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/316"
 title: "Bundesgesetz vom 21. Juni 2002 über den Sitz des Bundesstrafgerichts und des Bundesverwaltungsgerichts"
 lang: "de"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/316/20051001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-316-20051001-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/316/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-316-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ und des Bundesverwaltungsgerichts
 
 173.72
 
-vom 21. Juni 2002 (Stand am 27. September 2005)
+vom 21. Juni 2002 (Stand am 4. April 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 191a der Bundesverfassung1,
@@ -63,7 +63,7 @@ BBl 2001 6049
 4
 SR 173.71
 5
-SR 173.32; BBl 2005 4093
+SR 173.32
 6
 Eingefügt durch Art. 5 Ziff. 2 des BG vom 18. März 2005 über den Aufbau des
 Bundesverwaltungsgerichts, in Kraft seit 1. Okt. 2005 bis zum Inkrafttreten des
@@ -86,14 +86,16 @@ Referendum und Inkrafttreten
 2 Der Bundesrat bestimmt das Inkrafttreten. Er kann das Gesetz zeitlich gestaffelt in
 
 Kraft setzen.
-Datum des Inkrafttretens:8
-Art. 1, 3 und 4: 1. August 2003
-Art. 2: tritt zu einem späteren Zeitpunkt in Kraft
+Datum des Inkrafttretens:
+Art. 1, 3 und 4: 1. August 20038
+Art. 2: 1. Januar 20079
 
 7
 8
+9
 
 2
 
-SR 173.32; BBl 2005 4093
-Art. 2 der V vom 25. Juni 2003 (AS 2003 2131)
+SR 173.32
+Art. 2 der V vom 25. Juni 2003 (AS 2003 2131).
+Art. 1 Bst. c der V vom 1. März 2006 (AS 2006 1069).
