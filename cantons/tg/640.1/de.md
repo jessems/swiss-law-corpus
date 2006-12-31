@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "640.1"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/90782/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/90785/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18285"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Gegenrechtsvereinbarungen
 1) In Kraft gesetzt auf den 1. Januar 1993.
 2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2006
+1/2007
 
 1
 
@@ -104,7 +104,7 @@ Heilzwecken begründet keinen steuerlichen Wohnsitz.
 
 2
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -160,7 +160,7 @@ Anknüpfung
 
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2006
+1/2007
 
 3
 
@@ -218,7 +218,7 @@ Doppelbesteuerung ausgeschieden.
 
 4
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -278,7 +278,7 @@ Steuernachfolge
 
 1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 
-1/2006
+1/2007
 
 5
 
@@ -330,7 +330,7 @@ dass er alle nach den Umständen gebotene Sorgfalt angewendet hat.
 
 6
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -378,7 +378,7 @@ dem Aufwand
 
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2006
+1/2007
 
 7
 
@@ -430,7 +430,7 @@ Abschreibungen zugelassen worden sind.
 
 8
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -473,7 +473,7 @@ Vermögen
 1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 2) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
 
-1/2006
+1/2007
 
 9
 
@@ -520,7 +520,7 @@ Absatz 2 festgelegten Mietwert ein Abzug von 40 Prozent vorgenommen.
 
 10
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -572,7 +572,7 @@ Einkünfte
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 
-1/2006
+1/2007
 
 11
 
@@ -612,7 +612,7 @@ Zur Ermittlung des Reineinkommens werden von den gesamten steuerbaren Einkünfte
 
 12
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -656,7 +656,7 @@ Erwerbstätigkeit
 3) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 4) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
 
-1/2006
+1/2007
 
 13
 
@@ -713,7 +713,7 @@ nicht zu den Anlagekosten gehören;
 
 14
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -761,7 +761,7 @@ Verordnung (640.11).
 
 4) Gestützt
 
-1/2006
+1/2007
 
 15
 
@@ -795,21 +795,9 @@ Aufwand der daran beteiligten Personen als Reineinkommen des Steuerpflichtigen.
 Vorbehalten bleibt der Nachweis, dass der Aufwand aus steuerfreien
 Einkünften oder aus dem Vermögen bestritten wurde.
 
-1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
-2) SR 151.3
-3) Fassung gemäss G vom 12. September 2001, in Kraft gesetzt auf den
-
-1. Januar 2002.
-
-16
-
-1/2006
-
-Staats- und Gemeindesteuern - G
-
-640.1
-
 D. Sozialabzüge
+Sozialabzüge
+
 § 36
 1)1 ...
 1)2 Vom Reineinkommen werden abgezogen:
@@ -820,6 +808,21 @@ Fr. 7 000.–;
 der Abzug erhöht sich für jedes in Ausbildung stehende
 Kind nach Vollendung des 16. Altersjahres auf
 Fr. 8 000.–;
+
+1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+2) SR 151.3
+3) Fassung gemäss G vom 12. September 2001, in Kraft gesetzt auf den 1. Januar
+
+2002.
+
+16
+
+1/2007
+
+Staats- und Gemeindesteuern - G
+
+640.1
+
 und nach Vollendung des 20. Altersjahres bis höchstens
 zum vollendeten 26. Altersjahr auf
 Fr. 10 000.–;
@@ -848,24 +851,8 @@ oder unterstützungsbedürftigen Personen, für die gemäss
 Absatz 2 Ziffern 1 oder 2 das Recht auf einen Abzug
 besteht, einen Haushalt führen,
 Fr. 4 000.–.
-
-Sozialabzüge
-
-1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
-2) Fassung gemäss G vom 12. September 2001, in Kraft gesetzt auf den 1. Januar
-
-2002.
-
-1/2006
-
-17
-
-640.1
-
-Staats- und Gemeindesteuern - G
-
-1)3 Die Sozialabzüge werden nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgesetzt.
-1)4 Besteht die Steuerpflicht nur während eines Teils der Steuerperiode,
+3)3 Die Sozialabzüge werden nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgesetzt.
+3)4 Besteht die Steuerpflicht nur während eines Teils der Steuerperiode,
 werden die Sozialabzüge anteilsmässig gewährt; für die Satzbestimmung
 werden sie voll angerechnet.
 5
@@ -874,7 +861,23 @@ gewährt.
 6
 Im internationalen Verhältnis werden die Sozialabzüge nur dem unbeschränkt Steuerpflichtigen gewährt. Vorbehalten bleibt das Bundesrecht
 einschliesslich der staatsvertraglichen Bestimmungen.
-2)7 Erhält ein Elternteil für die unter seiner elterlichen Sorge stehenden
+
+1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+2) Fassung gemäss G vom 12. September 2001, in Kraft gesetzt auf den 1. Januar
+
+2002.
+
+3) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+
+1/2007
+
+17
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
+1)7 Erhält ein Elternteil für die unter seiner elterlichen Sorge stehenden
 Kinder Unterhaltsbeiträge, die er gemäss § 25 Ziffer 5 zu versteuern hat,
 stehen die Abzüge gemäss Absatz 2 Ziffer 1 ihm zu. Bei getrennt
 besteuerten Pflichtigen mit gemeinsamer elterlicher Sorge regelt der
@@ -883,7 +886,11 @@ Regierungsrat die Zuteilung der Abzüge.
 E. Steuerberechnung
 Tarif
 
-§ 37 2)
+Kapitalabfindungen für
+wiederkehrende
+Leistungen
+
+§ 37 1)
 1
 Die einfache Steuer vom Einkommen beträgt:
 Fr.
@@ -911,21 +918,27 @@ Für gemeinsam steuerpflichtige Ehepaare wird der Steuersatz ermittelt,
 indem das steuerbare Einkommen durch den Divisor 1,9 geteilt wird.
 Massgebend sind die Verhältnisse am Ende der Steuerperiode oder der
 Steuerpflicht.
-
-1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
-
-18
-
-1/2006
-
-Staats- und Gemeindesteuern - G
-
+2)3 Ausgeschüttete, versteuerte Gewinne aus Kapitalgesellschaften und
+Genossenschaften mit Sitz in der Schweiz werden zum halben Satz des
+steuerbaren Gesamteinkommens besteuert, sofern die steuerpflichtige
+Person mit mindestens 5 Prozent am Aktien-, Grund- oder Stammkapital
+beteiligt ist.
 § 38
 Gehören zu den Einkünften Kapitalabfindungen für wiederkehrende Leistungen, wird die Einkommenssteuer unter Berücksichtigung der übrigen
 Einkünfte und der zulässigen Abzüge zu dem Steuersatz berechnet, der
 sich ergäbe, wenn anstelle der einmaligen Leistung eine entsprechende
 jährliche Leistung ausgerichtet würde.
+1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+2) Fassung gemäss G vom 14. September 2005, in Kraft gesetzt auf den 1. Januar
+
+2007.
+
+18
+
+1/2007
+
+Staats- und Gemeindesteuern - G
+
 § 39 1)
 1
 Kapitalleistungen aus Vorsorgeeinrichtungen gemäss § 24 sowie
@@ -953,39 +966,36 @@ Grossen Rates.
 
 640.1
 
-Kapitalabfindungen für
-wiederkehrende
-Leistungen
-
 Kapitalleistungen
 aus Vorsorge
 
 Anpassung
 an den Index
 
-1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
-
-1/2006
-
-19
-
-640.1
-
-Staats- und Gemeindesteuern - G
-
 III. Vermögenssteuer
 A. Steuerobjekt
-Grundsatz
-
-Steuerfreies
-Vermögen
-
 § 41
 1
 Der Steuer unterliegt das gesamte Reinvermögen.
 2
 Nutzniessungsvermögen wird dem Nutzniesser zugerechnet.
+
+Grundsatz
+
+1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+
+1/2007
+
+19
+
+640.1
+
+Steuerfreies
+Vermögen
+
+Staats- und Gemeindesteuern - G
+
 § 42
 Von der Vermögenssteuer sind ausgenommen:
 1. 1) Hausrat und persönliche Gebrauchsgegenstände;
@@ -995,6 +1005,13 @@ B. Aktiven
 Bewertung
 
 Landwirtschaftliche Grundstücke
+
+Fahrnis im
+Geschäftsvermögen
+
+Forderungs- oder
+Beteiligungsrechte, Anteilscheine an
+Immoblienfonds
 
 § 43
 1
@@ -1014,29 +1031,31 @@ wenn sie Bestandteil eines gesamthaft existenzfähigen Betriebes sind, der
 vom Eigentümer oder Nutzniesser hauptberuflich selbst bewirtschaftet
 wird, oder wenn ein existenzfähiger Betrieb gesamthaft verpachtet und
 hauptberuflich als Einheit bewirtschaftet wird.
+§ 45
+Fahrnis des Geschäftsvermögens wie Waren, Maschinen, Fahrzeuge,
+Instrumente, Mobiliar, Viehhabe, wird, mit Ausnahme von Wertpapieren,
+zu dem für die Einkommenssteuer massgebenden Wert bewertet.
+§ 46
+1
+Bei Forderungs- oder Beteiligungsrechten mit regelmässiger Kursnotierung gilt diese als Verkehrswert.
 
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 2) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
 
 20
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
-§ 45
-Fahrnis des Geschäftsvermögens wie Waren, Maschinen, Fahrzeuge,
-Instrumente, Mobiliar, Viehhabe, wird, mit Ausnahme von Wertpapieren,
-zu dem für die Einkommenssteuer massgebenden Wert bewertet.
-§ 46
-Bei Forderungs- oder Beteiligungsrechten mit regelmässiger Kursnotierung gilt diese als Verkehrswert.
-2
+640.1
+
 Bei Forderungs- oder Beteiligungsrechten ohne Kurswert ist der Verkehrswert zu schätzen, wobei für Beteiligungsrechte der Ertrags- und der
 Substanzwert des Unternehmens angemessen zu berücksichtigen sind.
 3
 Anteilscheine an Anlagefonds gemäss § 67 Absatz 3 sind steuerbar,
 soweit die Gesamtaktiven des Anlagefonds den Wert des direkten Grundbesitzes übersteigen.
-1
+2
 
 § 47
 1
@@ -1048,15 +1067,6 @@ dem für die Einkommenssteuer massgebenden Wert besteuert.
 § 48 1)
 Kapital- und Rentenversicherungen unterliegen der Vermögenssteuer mit
 ihrem Rückkaufswert.
-
-640.1
-
-Fahrnis im
-Geschäftsvermögen
-
-Forderungs- oder
-Beteiligungsrechte, Anteilscheine an
-Immoblienfonds
 
 Immaterielle
 Güter
@@ -1077,9 +1087,19 @@ Schuld berücksichtigt, wenn die Rente gegen Entgelt zugesichert wurde.
 Abzug von
 Schulden
 
+D. Ergänzende Vermögenssteuer
+§ 50
+1
+Wird eine Liegenschaft, die zum Ertragswert bewertet worden ist, ganz
+oder zum Teil veräussert oder der bisherigen land- und forstwirtschaftlichen Bewirtschaftung entfremdet, wird auf diesen Zeitpunkt vom bisherigen Eigentümer eine ergänzende Vermögenssteuer erhoben.
+2
+Die ergänzende Vermögenssteuer wird in einem besonderen, vom ordentlichen Einschätzungsverfahren unabhängigen Verfahren festgesetzt.
+
+Gegenstand
+
 1) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
 
-1/2006
+1/2007
 
 21
 
@@ -1087,23 +1107,15 @@ Schulden
 
 Staats- und Gemeindesteuern - G
 
-D. Ergänzende Vermögenssteuer
-Gegenstand
+1)3 Der Betrag der ergänzenden Vermögenssteuer wird in den Fällen von
+§ 44 Absatz 2 veranlagt. Die Fälligkeit tritt erst bei der Veräusserung des
+Grundstückes ein. Mit der Veräusserung beginnt die Bezugsverjährung.
 
 Aufschub der
 Besteuerung
 
 Berechnung
 
-§ 50
-1
-Wird eine Liegenschaft, die zum Ertragswert bewertet worden ist, ganz
-oder zum Teil veräussert oder der bisherigen land- und forstwirtschaftlichen Bewirtschaftung entfremdet, wird auf diesen Zeitpunkt vom bisherigen Eigentümer eine ergänzende Vermögenssteuer erhoben.
-2
-Die ergänzende Vermögenssteuer wird in einem besonderen, vom ordentlichen Einschätzungsverfahren unabhängigen Verfahren festgesetzt.
-1)3 Der Betrag der ergänzenden Vermögenssteuer wird in den Fällen von
-§ 44 Absatz 2 veranlagt. Die Fälligkeit tritt erst bei der Veräusserung des
-Grundstückes ein. Mit der Veräusserung beginnt die Bezugsverjährung.
 § 51
 In den Fällen von § 129 wird die Erhebung der ergänzenden Vermögenssteuer aufgeschoben.
 § 52
@@ -1121,34 +1133,31 @@ Beträge
 § 53
 2)1 Vom Reinvermögen werden abgezogen:
 1. bei Steuerpflichtigen in ungetrennter Ehe
-2. bei allen übrigen Steuerpflichtigen
-3. für jedes nicht selbständig besteuerte Kind zusätzlich
-
 Fr. 100 000.–
+2. bei allen übrigen Steuerpflichtigen
 Fr. 050 000.–
-Fr. 040 000.–
-
-1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-2) Fassung gemäss G vom 12. September 2001, in Kraft gesetzt auf den
-
-1. Januar 2002.
-
-22
-
-1/2006
-
-Staats- und Gemeindesteuern - G
-
-640.1
-
+3. für jedes nicht selbständig besteuerte Kind zusätzlich Fr. 040 000.–
 1)2 Die steuerfreien Beträge werden nach den Verhältnissen am Ende der
 Steuerperiode oder der Steuerpflicht festgesetzt.
 1)3 Bei beschränkter Steuerpflicht werden die steuerfreien Beträge anteilsmässig gewährt.
-2)4 Bei getrennt besteuerten Pflichtigen mit gemeinsamer elterlicher Sorge
+3)4 Bei getrennt besteuerten Pflichtigen mit gemeinsamer elterlicher Sorge
 regelt der Regierungsrat die Zuteilung des Abzuges gemäss Absatz 1
 Ziffer 3.
 
-§ 54 3)
+1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+2) Fassung gemäss G vom 12. September 2001, in Kraft gesetzt auf den 1. Januar
+
+2002.
+
+3) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+
+22
+
+1/2007
+
+Staats- und Gemeindesteuern - G
+
+§ 54 1)
 1
 Die Vermögenssteuer beträgt
 bis Fr. 0 500 000.–
@@ -1165,13 +1174,15 @@ Die ergänzende Vermögenssteuer beträgt 1,1 Promille. Massgebend ist
 der Steuerfuss, der im Jahr der Veräusserung oder der Beendigung der
 bisherigen landwirtschaftlichen Nutzung gilt.
 
+640.1
+
 Steuersätze,
 ergänzende
 Vermögenssteuer
 
 IV. Zeitliche Bemessung
-A. 1)
-§ 55 1)
+A. 2)
+§ 55 2)
 1
 Die Einkommens- und Vermögenssteuern werden für jede Steuerperiode
 festgesetzt und erhoben.
@@ -1182,33 +1193,33 @@ Besteht die Steuerpflicht für das Einkommen nur während eines Teils
 der Steuerperiode, wird die Steuer auf den in diesem Zeitraum erzielten
 Einkünften erhoben. Dabei bestimmt sich der Steuersatz für regelmässig
 fliessende Einkünfte nach dem auf zwölf Monate berechneten Einkommen; nicht regelmässig fliessende Einkünfte werden für die Satzbestimmung nicht umgerechnet. Die Berechnung der Abzüge erfolgt sinngemäss. § 39 bleibt vorbehalten.
+4
+Besteht die Steuerpflicht für das Vermögen nur während eines Teils der
+Steuerperiode, wird die diesem Zeitraum entsprechende Steuer erhoben.
+3)5 Erbt der Steuerpflichtige während der Steuerperiode Vermögen, gilt
+Absatz 4 sinngemäss.
 
 Steuerperiode
 
-1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
-3) Fassung gemäss G vom 12. September 2001, in Kraft gesetzt auf den
+1) Fassung gemäss G vom 12. September 2001, in Kraft gesetzt auf den 1. Januar
 
-1. Januar 2002.
+2002.
 
-1/2006
+2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+3) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+
+1/2007
 
 23
 
 640.1
 
-Staats- und Gemeindesteuern - G
-
-4
-Besteht die Steuerpflicht für das Vermögen nur während eines Teils der
-Steuerperiode, wird die diesem Zeitraum entsprechende Steuer erhoben.
-1)5 Erbt der Steuerpflichtige während der Steuerperiode Vermögen, gilt
-Absatz 4 sinngemäss.
-
 Bemessung des
 Einkommens
 
-§ 56 2)
+Staats- und Gemeindesteuern - G
+
+§ 56 1)
 1
 Das steuerbare Einkommen bemisst sich nach den Einkünften in der
 Steuerperiode.
@@ -1221,23 +1232,27 @@ am Ende der Steuerpflicht einen Geschäftsabschluss erstellen. Ein
 Geschäftsabschluss ist nicht notwendig, wenn die Erwerbstätigkeit erst im
 letzten Quartal der Steuerperiode aufgenommen worden ist.
 
-B. 2)
-Bemessung
-des Vermögens
+B. 1)
+Bemessung des
+Vermögens
 
 Besteuerung
 bei Begründung
 oder Auflösung
 der Ehe
 
-§ 57 2)
+Beginn der
+selbständigen
+Veranlagung
+
+§ 57 1)
 1
 Das steuerbare Vermögen bemisst sich nach dem Stand am Ende der
 Steuerperiode oder der Steuerpflicht.
 2
 Für Steuerpflichtige mit selbständiger Erwerbstätigkeit, deren Geschäftsjahr nicht mit dem Kalenderjahr übereinstimmt, bemisst sich das steuerbare Geschäftsvermögen nach dem Eigenkapital am Ende des in der
 Steuerperiode abgeschlossenen Geschäftsjahres.
-§ 58 2)
+§ 58 1)
 1
 Bei Heirat werden die Ehegatten für die ganze Steuerperiode gemeinsam
 besteuert.
@@ -1249,28 +1264,22 @@ Stirbt ein Ehegatte im Verlauf einer Steuerperiode, erfolgt bis zum
 Todestag eine gemeinsame Veranlagung beider Ehegatten. Der Tod gilt
 als Beendigung der Steuerpflicht beider Ehegatten und als Beginn der
 Steuerpflicht des überlebenden Ehegatten.
-
-1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
-2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-
-24
-
-1/2006
-
-Staats- und Gemeindesteuern - G
-
 § 59 1)
 1
 Steuerpflichtige werden erstmals für die Steuerperiode, in der sie
 mündig werden, selbständig veranlagt.
 2)2 Selbständig veranlagt werden auch Unmündige für ihr Erwerbs- oder
 Ersatzeinkommen oder wenn sie nicht unter elterlicher Sorge stehen.
+1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+
+24
+
+1/2007
+
+Staats- und Gemeindesteuern - G
 
 640.1
-
-Beginn der
-selbständigen
-Veranlagung
 
 §§ 60 – 61 1)
 
@@ -1291,29 +1300,28 @@ Als juristische Personen werden besteuert:
 Die Kantonalbank ist den Kapitalgesellschaften gleichgestellt; vorbehalten bleibt § 97.
 3
 Den übrigen juristischen Personen gleichgestellt sind die Anlagefonds
-mit direktem Grundbesitz im Sinn des Bundesgesetzes über die Anlagefonds 3).
-
-Steuersubjekte
-
-1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
-3) SR 951.31
-
-1/2006
-
-25
-
-640.1
-
-Staats- und Gemeindesteuern - G
-
+mit direktem Grundbesitz im Sinn des Bundesgesetzes über die Anlagefonds 2).
 4
 Ausländische juristische Personen sowie die gemäss § 14 steuerpflichtigen ausländischen Handelsgesellschaften und Personengesamtheiten
 werden jenen inländischen juristischen Personen gleichgestellt, denen sie
 rechtlich oder tatsächlich am ähnlichsten sind.
+§ 68
+Juristische Personen sind steuerpflichtig, wenn sich ihr Sitz oder ihre
+tatsächliche Verwaltung im Kanton befindet.
+
+Steuersubjekte
 
 Persönliche
 Zugehörigkeit
+
+1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+2) SR 951.31
+
+1/2007
+
+25
+
+640.1
 
 Wirtschaftliche
 Zugehörigkeit
@@ -1328,9 +1336,8 @@ Steuerpflicht
 Dauer der
 Steuerpflicht
 
-§ 68
-Juristische Personen sind steuerpflichtig, wenn sich ihr Sitz oder ihre
-tatsächliche Verwaltung im Kanton befindet.
+Staats- und Gemeindesteuern - G
+
 § 69
 Die Steuerpflicht aufgrund wirtschaftlicher Zugehörigkeit richtet sich
 sinngemäss nach den §§ 8 und 9.
@@ -1354,6 +1361,10 @@ Kanton oder mit dem Erwerb von im Kanton steuerbaren Werten.
 Die Steuerpflicht endet mit dem Abschluss der Liquidation, mit der
 Verlegung des Sitzes oder der tatsächlichen Verwaltung aus dem Kanton
 oder mit dem Wegfall der im Kanton steuerbaren Werte.
+3
+Verlegt eine juristische Person während einer Steuerperiode ihren Sitz
+oder die tatsächliche Verwaltung in einen anderen Kanton, so ist sie in den
+beteiligten Kantonen für die gesamte Steuerperiode steuerpflichtig.
 1
 
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
@@ -1361,16 +1372,12 @@ oder mit dem Wegfall der im Kanton steuerbaren Werte.
 
 26
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
 640.1
 
-Verlegt eine juristische Person während einer Steuerperiode ihren Sitz
-oder die tatsächliche Verwaltung in einen anderen Kanton, so ist sie in den
-beteiligten Kantonen für die gesamte Steuerperiode steuerpflichtig.
-4
 Eine Steuerpflicht aufgrund wirtschaftlicher Zugehörigkeit in einem
 anderen Kanton als demjenigen des Sitzes oder der tatsächlichen
 Verwaltung besteht für die gesamte Steuerperiode, auch wenn sie während
@@ -1380,7 +1387,7 @@ In den Fällen gemäss Absatz 3 oder 4 werden der Gewinn und das
 Kapital zwischen den beteiligten Kantonen in sinngemässer Anwendung
 der Grundsätze des Bundesrechts über das Verbot der interkantonalen
 Doppelbesteuerung ausgeschieden.
-3
+4
 
 § 73
 1
@@ -1407,6 +1414,7 @@ die Teilhaber solidarisch.
 Von der Steuerpflicht befreit sind:
 1. der Bund und seine Anstalten nach Massgabe des Bundesrechtes;
 2. der Kanton und seine Anstalten mit Ausnahme der Kantonalbank;
+3. die politischen, Schul- und Kirchgemeinden sowie die Zweckverbände;
 
 Steuernachfolge
 
@@ -1416,7 +1424,7 @@ Steuerbefreiung
 
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2006
+1/2007
 
 27
 
@@ -1424,10 +1432,9 @@ Steuerbefreiung
 
 Staats- und Gemeindesteuern - G
 
-3.
+4.
 
-die politischen, Schul- und Kirchgemeinden sowie die Zweckverbände;
-4. konzessionierte Verkehrsunternehmen, sofern sie von verkehrspolitischer Bedeutung sind und im Steuerjahr keinen Reingewinn erzielt
+konzessionierte Verkehrsunternehmen, sofern sie von verkehrspolitischer Bedeutung sind und im Steuerjahr keinen Reingewinn erzielt
 oder im Steuerjahr und den zwei vorangegangenen Jahren keine
 Dividenden oder ähnliche Gewinnanteile ausgerichtet haben;
 5. inländische Sozialversicherungs- und Ausgleichskassen, insbesondere
@@ -1455,22 +1462,22 @@ zusammen aus:
 1. dem Saldo der Erfolgsrechnung unter Berücksichtigung des Saldovortrages des Vorjahres;
 2. allen vor Berechnung des Saldos der Erfolgsrechnung ausgeschiedenen Teilen des Geschäftsergebnisses, die nicht zur Deckung von
 geschäftsmässig begründetem Aufwand verwendet werden, insbesondere
+a. Kosten für die Anschaffung, Herstellung oder Wertvermehrung
+von Gegenständen des Anlagevermögens,
 
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
 28
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
 640.1
 
-a.
+b.
 
-Kosten für die Anschaffung, Herstellung oder Wertvermehrung
-von Gegenständen des Anlagevermögens,
-b. geschäftsmässig nicht begründete Abschreibungen und Rückstellungen,
+geschäftsmässig nicht begründete Abschreibungen und Rückstellungen,
 c. Einlagen in die Reserven,
 d. Zuweisungen in das Eigenkapital aus Mitteln der juristischen
 Person, soweit sie nicht aus als Gewinn 1) versteuerten Reserven
@@ -1508,7 +1515,7 @@ direkten Steuern der Kantone und Gemeinden (SR 642.14) findet die
 Bestimmung keine Anwendung mehr; siehe stattdessen §§ 63 und 63a der
 Verordnung (640.11).
 
-1/2006
+1/2007
 
 29
 
@@ -1559,7 +1566,7 @@ Betrieb oder Teilbetrieb weiterführen;
 
 30
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -1603,7 +1610,7 @@ Entsteht durch die Übernahme der Aktiven und Passiven einer Kapitalgesellschaft
 Buchverlust auf der Beteiligung, so kann dieser steuerlich nicht abgezogen werden; ein allfälliger Buchgewinn auf der Beteiligung wird
 besteuert.
 
-1/2006
+1/2007
 
 31
 
@@ -1664,7 +1671,7 @@ anwendbar.
 
 32
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -1710,13 +1717,13 @@ Steuersatz
 
 Beteiligungsgesellschaften
 
-1) Fassung
+1) Fassung gemäss G vom 14. September 2005, in Kraft gesetzt auf den 1. Januar
 
-gemäss G vom 14. September 2005, in Kraft gesetzt auf den
-1. Januar 2006.
+2006.
+
 2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2006
+1/2007
 
 33
 
@@ -1762,13 +1769,13 @@ wird vorher abgezogen. Verluste aus Beteiligungen im Sinne von
 Ziffer 1 können nur mit Erträgen gemäss Ziffer 1 verrechnet werden.
 
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-2) Fassung gemäss G vom 14. September 2005, in Kraft gesetzt auf den
+2) Fassung gemäss G vom 14. September 2005, in Kraft gesetzt auf den 1. Januar
 
-1. Januar 2006.
+2006.
 
 34
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -1812,11 +1819,11 @@ juristische
 Personen
 
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-2) Fassung gemäss G vom 14. September 2005, in Kraft gesetzt auf den
+2) Fassung gemäss G vom 14. September 2005, in Kraft gesetzt auf den 1. Januar
 
-1 Januar 2006.
+2006.
 
-1/2006
+1/2007
 
 35
 
@@ -1876,7 +1883,7 @@ Für die Berechnung des Steuersatzes gemäss § 85 ist das Dotationskapital mite
 
 36
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -1916,35 +1923,36 @@ Von der Minimalsteuer ausgenommen sind:
 1. juristische Personen für Grundstücke, die zur Hauptsache dem
 Betrieb des eigenen Unternehmens dienen;
 2. Genossenschaften und Vereine für Grundstücke, mit denen sie Aufgaben im sozialen Wohnungsbau erfüllen.
+§ 103
+1
+Bemessungsgrundlage ist der Verkehrswert der Grundstücke. Dieser
+wird nach den Bestimmungen für die Vermögenssteuer der natürlichen
+Personen ermittelt.
 
 Voraussetzungen,
 Objekt
 
 Ausnahmen
 
-1) Fassung
+Bemessung,
+Steuersatz
 
-gemäss G vom 14. September 2005, in Kraft gesetzt auf den
-1. Januar 2006.
+1) Fassung gemäss G vom 14. September 2005, in Kraft gesetzt auf den 1. Januar
+
+2006.
+
 2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2006
+1/2007
 
 37
 
 640.1
 
-Bemessung,
-Steuersatz
-
 Staats- und Gemeindesteuern - G
 
-§ 103
-1
-Bemessungsgrundlage ist der Verkehrswert der Grundstücke. Dieser
-wird nach den Bestimmungen für die Vermögenssteuer der natürlichen
-Personen ermittelt.
 2
+
 Die Minimalsteuer beträgt 0,6 Promille des Verkehrswertes.
 
 V. Zeitliche Bemessung
@@ -1955,6 +1963,8 @@ Reingewinnes
 
 Bemessung des
 Eigenkapitals
+
+Steuerfüsse
 
 § 104
 1
@@ -1984,22 +1994,19 @@ Steuerperiode.
 2
 Bei unter- oder überjährigen Geschäftsabschlüssen wird eine der Dauer
 des Geschäftsjahres entsprechende Kapitalsteuer erhoben.
+§ 107 1)
+Anwendbar sind die am Ende der Steuerperiode geltenden Tarife und
+Steuerfüsse.
 
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
 38
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
-§ 107 1)
-Anwendbar sind die am Ende der Steuerperiode geltenden Tarife und
-Steuerfüsse.
-
 640.1
-
-Steuerfüsse
 
 § 108 1)
 
@@ -2042,7 +2049,7 @@ Ausgestaltung
 
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2006
+1/2007
 
 39
 
@@ -2099,7 +2106,7 @@ Pauschale festlegen.
 
 40
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -2142,7 +2149,7 @@ Bord eines Schiffes oder Luftfahrzeuges oder bei einem Transport auf der
 Strasse Lohn oder andere Vergütungen beziehen, werden hierfür nach den
 §§ 110 bis 113 besteuert.
 
-1/2006
+1/2007
 
 640.1
 
@@ -2210,7 +2217,7 @@ Zwecke dienen.
 
 42
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -2261,7 +2268,7 @@ Veräusserung
 
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2006
+1/2007
 
 43
 
@@ -2295,8 +2302,8 @@ Werte übernommen werden;
 Grenzbereinigung, Abrundung landwirtschaftlicher Heimwesen
 sowie bei Landumlegungen im Enteignungsverfahren oder bei drohender Enteignung; ausgenommen bleiben allfällige Aufzahlungen
 und der freihändige Verkauf;
-07. 3)Ersatzbeschaffung von betriebsnotwendigem Anlagevermögen, soweit der Erlös innert angemessener Frist zum Erwerb eines Ersatzobjektes mit gleicher Funktion in der Schweiz verwendet wird;
-08. 3)vollständiger oder teilweiser Veräusserung eines land- oder forstwirtschaftlichen Grundstückes, soweit der Erlös innert angemessener
+07. 3)Ersatzbeschaffung von betriebsnotwendigem Anlagevermögen, soweit der Erlös innert angemessener Frist zum Erwerb eines Ersatzobjektes mit gleicher Funktion in der Schweiz verwendet wird;0
+8. 3)vollständiger oder teilweiser Veräusserung eines land- oder forstwirtschaftlichen Grundstückes, soweit der Erlös innert angemessener
 Frist zum Erwerb eines selbstbewirtschafteten Ersatzgrundstückes
 oder zur Verbesserung der eigenen, selbstbewirtschafteten land- oder
 forstwirtschaftlichen Grundstücke in der Schweiz verwendet wird;
@@ -2311,7 +2318,7 @@ und nach der Veräusserung zum Erwerb oder zum Bau einer gleichgenutzten Ersatzl
 
 44
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -2363,7 +2370,7 @@ Veräusserungserlös
 
 1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 
-1/2006
+1/2007
 
 45
 
@@ -2410,7 +2417,7 @@ Die Grundstückgewinnsteuer beträgt 40 Prozent des Grundstückgewinns.
 
 46
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -2448,6 +2455,11 @@ Die Steuer wird von der Gesamtsumme der Leistungen erhoben, die dem
 Veräusserer zufliessen oder die der Erwerber zu dessen Gunsten gegenüber Dritten übernimmt.
 § 140 1)
 Der Steuersatz beträgt 1 Prozent.
+§ 141
+Die Steuer ist vom Erwerber zu entrichten.
+2
+Der Veräusserer haftet solidarisch.
+1
 
 Steuertatbestand
 
@@ -2457,23 +2469,17 @@ Steuerobjekt
 
 Steuersatz
 
+Steuersubjekt
+
 1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 
-1/2006
+1/2007
 
 47
 
 640.1
 
 Staats- und Gemeindesteuern - G
-
-Steuersubjekt
-
-§ 141
-1
-Die Steuer ist vom Erwerber zu entrichten.
-2
-Der Veräusserer haftet solidarisch.
 
 6. Abschnitt: Steuerbehörden
 Veranlagungsbehörden
@@ -2516,7 +2522,7 @@ Gemeinden.
 
 48
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -2567,7 +2573,7 @@ getrennter Ehe
 
 1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 
-1/2006
+1/2007
 
 49
 
@@ -2622,7 +2628,7 @@ Ablauf des Jahres, in dem die Steuern rechtskräftig veranlagt worden sind.
 
 50
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -2662,13 +2668,16 @@ zuständigen Behörde zu verlangen.
 Der Steuerpflichtige hat das Formular für die Steuererklärung wahrheitsgemäss und vollständig auszufüllen, persönlich zu unterzeichnen und samt
 den vorgeschriebenen Beilagen fristgemäss der zuständigen Behörde
 einzureichen.
+3
+Der Steuerpflichtige, der die Steuererklärung nicht oder mangelhaft
+ausgefüllt einreicht, wird aufgefordert, das Versäumte innert angemessener Frist nachzuholen.
 
 Steuererklärung
 
 1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2006
+1/2007
 
 51
 
@@ -2676,9 +2685,6 @@ Steuererklärung
 
 Staats- und Gemeindesteuern - G
 
-3
-Der Steuerpflichtige, der die Steuererklärung nicht oder mangelhaft
-ausgefüllt einreicht, wird aufgefordert, das Versäumte innert angemessener Frist nachzuholen.
 1)4 ...
 
 Beilagen zur
@@ -2717,24 +2723,23 @@ Bescheinigungspflicht
 1
 Gegenüber dem Steuerpflichtigen sind zur Ausstellung schriftlicher
 Bescheinigungen verpflichtet:
+1. Arbeitgeber über ihre Leistungen an Arbeitnehmer;
+2. Gläubiger und Schuldner über Bestand, Höhe, Verzinsung und
+Sicherstellung von Forderungen;
 1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 2) SR 220
 
 52
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
 640.1
 
-1.
-2.
+3.
 
-Arbeitgeber über ihre Leistungen an Arbeitnehmer;
-Gläubiger und Schuldner über Bestand, Höhe, Verzinsung und
-Sicherstellung von Forderungen;
-3. Versicherer über den Rückkaufswert von Versicherungen und über
+Versicherer über den Rückkaufswert von Versicherungen und über
 die aus dem Versicherungsverhältnis ausbezahlten oder geschuldeten
 Leistungen;
 4. Treuhänder, Vermögensverwalter, Pfandgläubiger und andere Personen, die Vermögen des Steuerpflichtigen besitzen oder verwalten,
@@ -2771,7 +2776,7 @@ D. Veranlagung
 Die Veranlagungsbehörde prüft die Steuererklärung und nimmt die
 erforderlichen Abklärungen vor.
 
-1/2006
+1/2007
 
 Prüfung der
 Steuererklärung
@@ -2830,7 +2835,7 @@ dass die Veranlagung unrichtig war.
 
 54
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -2877,7 +2882,7 @@ ohne Grundbucheintrag
 
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2006
+1/2007
 
 55
 
@@ -2925,7 +2930,7 @@ Gegen Einspracheentscheide der Steuerverwaltung kann der Steuerpflichtige innert
 
 56
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -2971,7 +2976,7 @@ Inventaraufnahme vertreten.
 2
 Die Steuerverwaltung kann an der Inventaraufnahme teilnehmen.
 
-1/2006
+1/2007
 
 Pflicht zur
 Inventaraufnahme
@@ -3030,7 +3035,7 @@ beizuwohnen.
 
 58
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -3084,7 +3089,7 @@ Bezug
 
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2006
+1/2007
 
 59
 
@@ -3142,7 +3147,7 @@ Steuerrückerstattungen können mit offenen Steuerforderungen verrechnet werden.
 
 60
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -3201,7 +3206,7 @@ Zwangsvollstreckung
 
 1) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
 
-1/2006
+1/2007
 
 61
 
@@ -3256,7 +3261,7 @@ Krankheit, Unglücksfälle oder Unterstützungsbedürftigkeit.
 
 62
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -3312,7 +3317,7 @@ Pfandrecht
 1) SR 281.1
 2) 210
 
-1/2006
+1/2007
 
 63
 
@@ -3371,7 +3376,7 @@ Regierungsrat festlegt.
 
 64
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -3421,7 +3426,7 @@ Voraussetzungen
 
 die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
 
-1/2006
+1/2007
 
 65
 
@@ -3475,7 +3480,7 @@ bis zu Fr. 10 000.–.
 
 66
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -3527,7 +3532,7 @@ Mitwirkung
 
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2006
+1/2007
 
 67
 
@@ -3592,7 +3597,7 @@ Bei Körperschaften oder Anstalten des ausländischen Rechtes und bei
 ausländischen Personengesamtheiten ohne juristische Persönlichkeit sind
 die Absätze 1 bis 3 sinngemäss anwendbar.
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -3638,7 +3643,7 @@ Die Strafverfolgung verjährt:
 2. bei versuchter Steuerhinterziehung vier Jahre nach rechtskräftigem
 Abschluss des Veranlagungsverfahrens;
 
-1/2006
+1/2007
 
 Verletzung
 von Verfahrenspflichten,
@@ -3697,7 +3702,7 @@ Sie bestimmen jährlich den Steuerfuss.
 
 70
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -3752,7 +3757,7 @@ Vorsorge
 
 1) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
 
-1/2006
+1/2007
 
 71
 
@@ -3805,7 +3810,7 @@ Bezugsverjährung.
 
 72
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -3856,7 +3861,7 @@ Personen
 1) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
 2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2006
+1/2007
 
 73
 
@@ -3917,7 +3922,7 @@ Gestehungskosten (§ 77 Ziffer 1 und § 86 Absatz 5 Ziffer 1).
 
 74
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -3972,7 +3977,7 @@ Progression
 
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2006
+1/2007
 
 75
 
@@ -4031,7 +4036,7 @@ Mit der Inkraftsetzung des Gesetzes vom 30. Juni 2004 betreffend
 
 76
 
-1/2006
+1/2007
 
 Staats- und Gemeindesteuern - G
 
@@ -4058,7 +4063,7 @@ Versicherungsprämien
 
 1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 
-1/2006
+1/2007
 
 77
 
@@ -4207,7 +4212,7 @@ Gesamteinkommens
 
 78
 
-1/2006
+1/2007
 
 640.1
 
@@ -4362,7 +4367,7 @@ zu 100 %
 –
 –
 
-1/2006
+1/2007
 
 Steueransatz
 in % des
@@ -4546,7 +4551,7 @@ in % des
 zu 100 %
 Gesamteinkommens
 
-1/2006
+1/2007
 
 640.1
 
@@ -4701,7 +4706,7 @@ zu 100 %
 –
 –
 
-1/2006
+1/2007
 
 Steueransatz
 in % des
@@ -4885,7 +4890,7 @@ in % des
 zu 100 %
 Gesamteinkommens
 
-1/2006
+1/2007
 
 640.1
 
@@ -5040,7 +5045,7 @@ zu 100 %
 0,2794
 0,2794
 
-1/2006
+1/2007
 
 Steueransatz
 in % des
@@ -5224,7 +5229,7 @@ in % des
 zu 100 %
 Gesamteinkommens
 
-1/2006
+1/2007
 
 640.1
 
@@ -5379,7 +5384,7 @@ zu 100 %
 0,7037
 0,7239
 
-1/2006
+1/2007
 
 Steueransatz
 in % des
@@ -5562,7 +5567,7 @@ Gesamteinkommens
 0,9486
 0,9659
 
-1/2006
+1/2007
 
 640.1
 
@@ -5729,7 +5734,7 @@ Gesamteinkommens
 1,2021
 1,2222
 
-1/2006
+1/2007
 
 87
 
@@ -5900,7 +5905,7 @@ Gesamteinkommens
 1,4752
 1,4752
 
-1/2006
+1/2007
 
 640.1
 
@@ -6067,7 +6072,7 @@ Gesamteinkommens
 1,7721
 1,7721
 
-1/2006
+1/2007
 
 89
 
@@ -6238,7 +6243,7 @@ Gesamteinkommens
 2,0702
 2,0702
 
-1/2006
+1/2007
 
 640.1
 
@@ -6405,7 +6410,7 @@ Gesamteinkommens
 2,3361
 2,3554
 
-1/2006
+1/2007
 
 91
 
@@ -6576,7 +6581,7 @@ Gesamteinkommens
 2,5748
 2,5922
 
-1/2006
+1/2007
 
 640.1
 
@@ -6743,7 +6748,7 @@ Gesamteinkommens
 2,7903
 2,8060
 
-1/2006
+1/2007
 
 93
 
@@ -6914,7 +6919,7 @@ Gesamteinkommens
 3,0000
 3,0000
 
-1/2006
+1/2007
 
 640.1
 
@@ -7081,7 +7086,7 @@ Gesamteinkommens
 3,1769
 3,1769
 
-1/2006
+1/2007
 
 95
 
@@ -7252,7 +7257,7 @@ Gesamteinkommens
 3,3388
 3,3388
 
-1/2006
+1/2007
 
 640.1
 
@@ -7419,7 +7424,7 @@ Gesamteinkommens
 3,4875
 3,4984
 
-1/2006
+1/2007
 
 97
 
@@ -7590,7 +7595,7 @@ Gesamteinkommens
 3,6246
 3,6347
 
-1/2006
+1/2007
 
 640.1
 
@@ -7757,7 +7762,7 @@ Gesamteinkommens
 3,7514
 3,7608
 
-1/2006
+1/2007
 
 99
 
@@ -7928,7 +7933,7 @@ Gesamteinkommens
 3,8778
 3,8778
 
-1/2006
+1/2007
 
 640.1
 
@@ -8095,7 +8100,7 @@ Gesamteinkommens
 3,9866
 3,9866
 
-1/2006
+1/2007
 
 101
 
@@ -8266,7 +8271,7 @@ Gesamteinkommens
 4,0881
 4,0881
 
-1/2006
+1/2007
 
 640.1
 
@@ -8433,7 +8438,7 @@ Gesamteinkommens
 4,1830
 4,1900
 
-1/2006
+1/2007
 
 103
 
@@ -8604,7 +8609,7 @@ Gesamteinkommens
 4,2718
 4,2785
 
-1/2006
+1/2007
 
 640.1
 
@@ -8771,7 +8776,7 @@ Gesamteinkommens
 4,3553
 4,3615
 
-1/2006
+1/2007
 
 105
 
@@ -8942,7 +8947,7 @@ Gesamteinkommens
 4,4338
 4,4396
 
-1/2006
+1/2007
 
 640.1
 
@@ -9109,7 +9114,7 @@ Gesamteinkommens
 4,5133
 4,5133
 
-1/2006
+1/2007
 
 107
 
@@ -9280,7 +9285,7 @@ Gesamteinkommens
 4,5828
 4,5828
 
-1/2006
+1/2007
 
 640.1
 
@@ -9447,7 +9452,7 @@ Gesamteinkommens
 4,6485
 4,6485
 
-1/2006
+1/2007
 
 109
 
@@ -9618,7 +9623,7 @@ Gesamteinkommens
 4,7108
 4,7154
 
-1/2006
+1/2007
 
 640.1
 
@@ -9785,7 +9790,7 @@ Gesamteinkommens
 4,7698
 4,7743
 
-1/2006
+1/2007
 
 111
 
@@ -9956,7 +9961,7 @@ Gesamteinkommens
 4,8259
 4,8301
 
-1/2006
+1/2007
 
 640.1
 
@@ -10123,7 +10128,7 @@ Gesamteinkommens
 4,8832
 4,8832
 
-1/2006
+1/2007
 
 113
 
@@ -10295,7 +10300,7 @@ Gesamteinkommens
 4,9338
 4,9338
 
-1/2006
+1/2007
 
 640.1
 
@@ -10462,7 +10467,7 @@ Gesamteinkommens
 4,9820
 4,9820
 
-1/2006
+1/2007
 
 115
 
@@ -10634,7 +10639,7 @@ Gesamteinkommens
 5,0281
 5,0315
 
-1/2006
+1/2007
 
 640.1
 
@@ -10801,7 +10806,7 @@ Gesamteinkommens
 5,0720
 5,0753
 
-1/2006
+1/2007
 
 117
 
@@ -10973,7 +10978,7 @@ Gesamteinkommens
 5,1141
 5,1173
 
-1/2006
+1/2007
 
 640.1
 
@@ -11140,7 +11145,7 @@ Gesamteinkommens
 5,1574
 5,1574
 
-1/2006
+1/2007
 
 119
 
@@ -11312,7 +11317,7 @@ Gesamteinkommens
 5,1958
 5,1958
 
-1/2006
+1/2007
 
 640.1
 
@@ -11479,7 +11484,7 @@ Gesamteinkommens
 5,2327
 5,2327
 
-1/2006
+1/2007
 
 121
 
@@ -11651,7 +11656,7 @@ Gesamteinkommens
 5,2681
 5,2708
 
-1/2006
+1/2007
 
 640.1
 
@@ -11818,7 +11823,7 @@ Gesamteinkommens
 5,3021
 5,3047
 
-1/2006
+1/2007
 
 123
 
@@ -11990,7 +11995,7 @@ Gesamteinkommens
 5,3348
 5,3373
 
-1/2006
+1/2007
 
 640.1
 
@@ -12157,7 +12162,7 @@ Gesamteinkommens
 5,3663
 5,3687
 
-1/2006
+1/2007
 
 125
 
@@ -12329,7 +12334,7 @@ Gesamteinkommens
 5,4017
 5,4017
 
-1/2006
+1/2007
 
 640.1
 
@@ -12496,7 +12501,7 @@ Gesamteinkommens
 5,4490
 5,4490
 
-1/2006
+1/2007
 
 127
 
@@ -12668,7 +12673,7 @@ Gesamteinkommens
 5,4945
 5,4945
 
-1/2006
+1/2007
 
 640.1
 
@@ -12835,7 +12840,7 @@ Gesamteinkommens
 5,5385
 5,5418
 
-1/2006
+1/2007
 
 129
 
@@ -13007,7 +13012,7 @@ Gesamteinkommens
 5,5809
 5,5841
 
-1/2006
+1/2007
 
 640.1
 
@@ -13174,7 +13179,7 @@ Gesamteinkommens
 5,6219
 5,6250
 
-1/2006
+1/2007
 
 131
 
@@ -13346,7 +13351,7 @@ Gesamteinkommens
 5,6645
 5,6645
 
-1/2006
+1/2007
 
 640.1
 
@@ -13513,7 +13518,7 @@ Gesamteinkommens
 5,7028
 5,7028
 
-1/2006
+1/2007
 
 133
 
@@ -13685,7 +13690,7 @@ Gesamteinkommens
 5,7398
 5,7398
 
-1/2006
+1/2007
 
 640.1
 
@@ -13852,7 +13857,7 @@ Gesamteinkommens
 5,7756
 5,7783
 
-1/2006
+1/2007
 
 135
 
@@ -14024,7 +14029,7 @@ Gesamteinkommens
 5,8103
 5,8129
 
-1/2006
+1/2007
 
 640.1
 
@@ -14191,7 +14196,7 @@ Gesamteinkommens
 5,8440
 5,8465
 
-1/2006
+1/2007
 
 137
 
@@ -14363,7 +14368,7 @@ Gesamteinkommens
 5,8791
 5,8791
 
-1/2006
+1/2007
 
 640.1
 
@@ -14530,7 +14535,7 @@ Gesamteinkommens
 5,9107
 5,9107
 
-1/2006
+1/2007
 
 139
 
@@ -14702,7 +14707,7 @@ Gesamteinkommens
 5,9413
 5,9413
 
-1/2006
+1/2007
 
 640.1
 
@@ -14869,7 +14874,7 @@ Gesamteinkommens
 5,9711
 5,9733
 
-1/2006
+1/2007
 
 141
 
@@ -15041,7 +15046,7 @@ Gesamteinkommens
 6,0000
 6,0022
 
-1/2006
+1/2007
 
 640.1
 
@@ -15208,7 +15213,7 @@ Gesamteinkommens
 6,0281
 6,0302
 
-1/2006
+1/2007
 
 143
 
@@ -15380,7 +15385,7 @@ Gesamteinkommens
 6,0554
 6,0575
 
-1/2006
+1/2007
 
 640.1
 
@@ -15547,7 +15552,7 @@ Gesamteinkommens
 6,0840
 6,0840
 
-1/2006
+1/2007
 
 145
 
@@ -15719,7 +15724,7 @@ Gesamteinkommens
 6,1098
 6,1098
 
-1/2006
+1/2007
 
 640.1
 
@@ -15886,7 +15891,7 @@ Gesamteinkommens
 6,1350
 6,1350
 
-1/2006
+1/2007
 
 147
 
@@ -16058,7 +16063,7 @@ Gesamteinkommens
 6,1594
 6,1613
 
-1/2006
+1/2007
 
 640.1
 
@@ -16225,7 +16230,7 @@ Gesamteinkommens
 6,1833
 6,1851
 
-1/2006
+1/2007
 
 149
 
@@ -16397,7 +16402,7 @@ Gesamteinkommens
 6,2065
 6,2083
 
-1/2006
+1/2007
 
 640.1
 
@@ -16564,7 +16569,7 @@ Gesamteinkommens
 6,2308
 6,2308
 
-1/2006
+1/2007
 
 151
 
@@ -16736,7 +16741,7 @@ Gesamteinkommens
 6,2529
 6,2529
 
-1/2006
+1/2007
 
 640.1
 
@@ -16903,7 +16908,7 @@ Gesamteinkommens
 6,2744
 6,2744
 
-1/2006
+1/2007
 
 153
 
@@ -17075,7 +17080,7 @@ Gesamteinkommens
 6,2953
 6,2969
 
-1/2006
+1/2007
 
 640.1
 
@@ -17242,7 +17247,7 @@ Gesamteinkommens
 6,3158
 6,3173
 
-1/2006
+1/2007
 
 155
 
@@ -17414,7 +17419,7 @@ Gesamteinkommens
 6,3358
 6,3373
 
-1/2006
+1/2007
 
 640.1
 
@@ -17581,7 +17586,7 @@ Gesamteinkommens
 6,3568
 6,3568
 
-1/2006
+1/2007
 
 157
 
@@ -17753,7 +17758,7 @@ Gesamteinkommens
 6,3758
 6,3758
 
-1/2006
+1/2007
 
 640.1
 
@@ -17920,7 +17925,7 @@ Gesamteinkommens
 6,3944
 6,3944
 
-1/2006
+1/2007
 
 159
 
@@ -18092,7 +18097,7 @@ Gesamteinkommens
 6,4125
 6,4139
 
-1/2006
+1/2007
 
 640.1
 
@@ -18259,7 +18264,7 @@ Gesamteinkommens
 6,4355
 6,4372
 
-1/2006
+1/2007
 
 161
 
@@ -18431,7 +18436,7 @@ Gesamteinkommens
 6,4583
 6,4600
 
-1/2006
+1/2007
 
 640.1
 
@@ -18598,7 +18603,7 @@ Gesamteinkommens
 6,4806
 6,4823
 
-1/2006
+1/2007
 
 163
 
@@ -18770,7 +18775,7 @@ Gesamteinkommens
 6,5042
 6,5042
 
-1/2006
+1/2007
 
 640.1
 
@@ -18937,7 +18942,7 @@ Gesamteinkommens
 6,5255
 6,5255
 
-1/2006
+1/2007
 
 165
 
@@ -19109,7 +19114,7 @@ Gesamteinkommens
 6,5464
 6,5464
 
-1/2006
+1/2007
 
 640.1
 
@@ -19180,9 +19185,9 @@ Fr. 600 000
 Einfache Steuer
 Fr. 17 536 für Fr. 234 000, zuzüglich
 9 % für Mehrbetrag
-Fr. 50 474
-Fr. 50 474 für Fr. 600 000, zuzüglich
-8.5 % für Mehrbetrag
+Fr. 50 476
+Fr. 50 476 für Fr. 600 000, zuzüglich
+8,5 % für Mehrbetrag
 
 Verheiratete/Alleinerziehende
 Wie die einfache Steuer für Verheiratete und Alleinerziehende mit Anspruch auf
@@ -19212,7 +19217,7 @@ Fr. 24 961
 Berechnung der einfachen Steuer:
 Einfache Steuer (Fr. 601 400 x 7,8866%)
 
-1/2006
+1/2007
 
 Fr. 47 430
 
