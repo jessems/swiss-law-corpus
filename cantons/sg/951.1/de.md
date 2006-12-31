@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "951.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/74016/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/74018/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14652"
 format: "pdf"
 ---
@@ -1015,34 +1015,29 @@ Zuständigkeit
 Art. 93bis.116
 1
 Ein hauptamtlicher Richter der Verwaltungsrekurskommission 117 ist
-zuständig für:
-a) die Überprüfung der Vorbereitungs- und Ausschaffungshaft 118;
-b) die Beurteilung von Gesuchen um Entlassung aus der Vorbereitungs- und
-Ausschaffungshaft119;
-c) die Zustimmung zur Verlängerung der Ausschaffungshaft 120;
-d) die Beurteilung von Beschwerden gegen Verfügungen über die Ein- und
-Ausgrenzung121;
-e) die Anordnung der Durchsuchung einer Wohnung oder anderer Räume 122.
-2 Er kann Fälle Mitgliedern der Verwaltungsrekurskommission 123 zuteilen.
+richterliche Behörde für Zwangsmassnahmen im Ausländerrecht 118.
+2 Er kann Fälle Mitgliedern der Verwaltungsrekurskommission 119 zuteilen.
 Verfahren
-Art. 93ter. 124
+Art. 93ter. 120
 1 Der Rechtsschutz gegen Zwangsmassnahmen im Ausländerrecht richtet sich
 sachgemäss nach den Vorschriften über den Rekurs. Die
-Verfahrensvorschriften des Gerichtsgesetzes125 bleiben vorbehalten.
+Verfahrensvorschriften des Gerichtsgesetzes121 bleiben vorbehalten.
 2 Die Beschwerde an das Verwaltungsgericht ist unzulässig.
 
 Vierter Teil: Kosten
 Amtliche Kosten
 a) im allgemeinen
 Art. 94.
-1 Wer eine Amtshandlung zum eigenen Vorteil oder durch sein Verhalten
+1
+Wer eine Amtshandlung zum eigenen Vorteil oder durch sein Verhalten
 veranlasst, hat die vorgeschriebene Gebühr zu entrichten. Er kann überdies
 zum Ersatz der Barauslagen der Behörde verpflichtet werden.
 2 Die Kostenverfügung wird von der in der Hauptsache zuständigen Behörde
 getroffen.
 b) Sonderfälle
 Art. 95.
-1 In Streitigkeiten hat jener Beteiligte die Kosten zu tragen, dessen Begehren
+1
+In Streitigkeiten hat jener Beteiligte die Kosten zu tragen, dessen Begehren
 ganz oder teilweise abgewiesen werden.
 2 Kosten, die ein Beteiligter durch Trölerei oder anderes ungehöriges
 Verhalten oder durch Verletzung wesentlicher Verfahrensvorschriften
@@ -1050,77 +1045,77 @@ veranlasst, gehen zu seinen Lasten. Ferner hat jeder Beteiligte die Kosten zu
 übernehmen, die durch nachträgliches Vorbringen von Begehren, Tatsachen
 oder Beweismitteln entstehen, deren rechtzeitige Geltendmachung ihm
 möglich und zumutbar gewesen wäre.
-3 Vom Gemeinwesen werden, wenn es nicht überwiegend finanzielle
-Interessen verfolgt, in der Regel keine amtlichen Kosten erhoben.126
+3
+Vom Gemeinwesen werden, wenn es nicht überwiegend finanzielle
+Interessen verfolgt, in der Regel keine amtlichen Kosten erhoben.122
 c) Vorschüsse
 Art. 96.
-1 Die Behörde kann einen Kostenvorschuss verlangen.
-2
-Entspricht der Betroffene trotz Hinweis auf die Säumnisfolgen der
+1
+Die Behörde kann einen Kostenvorschuss verlangen.
+2 Entspricht der Betroffene trotz Hinweis auf die Säumnisfolgen der
 Aufforderung nicht, so kann das Verfahren abgeschrieben werden oder die
 anbegehrte Amtshandlung unterbleiben, wenn nicht öffentliche Interessen
 entgegenstehen.
 cbis) solidarische Haftung
-Art. 96bis.127
-
-1 Mehrere für die gleiche Amtshandlung Gebührenpflichtige haften
-
+Art. 96bis.123
+1
+Mehrere für die gleiche Amtshandlung Gebührenpflichtige haften
 solidarisch, soweit die Behörde nichts anderes verfügt.
-
 d) Erlass
 Art. 97.
-1
-Wenn die Umstände es rechtfertigen, kann die Behörde auf
+1 Wenn die Umstände es rechtfertigen, kann die Behörde auf
 Kostenvorschüsse und auf die Erhebung amtlicher Kosten verzichten.
-e) Ausnahmen 128
-Art. 97bis.129
+
+e) Ausnahmen 124
+Art. 97bis.125
 1 Keine amtlichen Kosten werden erhoben:
 a) in Klagefällen betreffend fürsorgerische Freiheitsentziehung, wenn sich
 der Betroffene in ungünstigen wirtschaftlichen Verhältnissen befindet;
 b) im Beschwerdeverfahren betreffend das öffentlich-rechtliche
 Dienstverhältnis; Art. 343 Abs. 3 des Schweizerischen
-Obligationenrechts130 wird sachgemäss angewendet.
-2 Vorbehalten bleiben die Bestimmungen von Art. 95 Abs. 2 dieses Gesetzes.
+Obligationenrechts126 wird sachgemäss angewendet.
+2
+Vorbehalten bleiben die Bestimmungen von Art. 95 Abs. 2 dieses Gesetzes.
 Ausseramtliche Kosten
-a) Anspruch131
-Art. 98. 132
+a) Anspruch127
+Art. 98. 128
 1 In Klagefällen und im Beschwerdeverfahren vor Verwaltungsgericht besteht
 Anspruch auf Ersatz der ausseramtlichen Kosten.
-2
-Im Rekursverfahren werden ausseramtliche Kosten entschädigt, soweit sie
+2 Im Rekursverfahren werden ausseramtliche Kosten entschädigt, soweit sie
 aufgrund der Sach- oder Rechtslage als notwendig und angemessen
 erscheinen.
-3 In der Regel werden keine ausseramtlichen Kosten zugesprochen:
+3
+In der Regel werden keine ausseramtlichen Kosten zugesprochen:
 a) zulasten der Gemeinde im Rekursverfahren vor Gemeindebehörden;
 b) in erstinstanzlichen und in Einspracheverfahren;
 c) bei Kassations- und Minderheitsbeschwerden.
 b) Pflicht
-Art. 98bis.133
+Art. 98bis.129
 1 Die ausseramtliche Entschädigung wird den am Verfahren Beteiligten nach
 Obsiegen und Unterliegen auferlegt.
 c) ergänzende Vorschriften
-Art. 98ter. 134
-1 Die Vorschriften des Zivilprozessgesetzes über die Parteikosten 135 finden
+Art. 98ter. 130
+1
+Die Vorschriften des Zivilprozessgesetzes über die Parteikosten 131 finden
 sachgemässe Anwendung.
 Unentgeltliche Rechtspflege
-Art. 99. 136
-1 In den Klagefällen, vor Verwaltungsrekurskommission, vor
+Art. 99. 132
+1
+In den Klagefällen, vor Verwaltungsrekurskommission, vor
 Versicherungsgericht und vor Verwaltungsgericht sowie wenn das
 Bundesrecht es vorschreibt, werden die unentgeltliche Rechtspflege und die
 unentgeltliche Rechtsverbeiständung gewährt.
 2 Die Vorschriften des Zivilprozessgesetzes über die unentgeltliche
-Prozessführung137 finden sachgemässe Anwendung.
-3
-Im Verfahren vor Verwaltungsbehörden bewilligt das zuständige
+Prozessführung133 finden sachgemässe Anwendung.
+3 Im Verfahren vor Verwaltungsbehörden bewilligt das zuständige
 Departement die unentgeltliche Rechtspflege und die unentgeltliche
 Rechtsverbeiständung.
 Ergänzende Vorschriften
 Art. 100.
-1
-Die Regierung 138 erlässt durch Verordnung139 ergänzende Vorschriften über
+1 Die Regierung 134 erlässt durch Verordnung135 ergänzende Vorschriften über
 die Kosten.
-2 Sie140 regelt insbesondere die Gebührenansätze141 sowie die
-Entschädigungen an Zeugen und Sachverständige142.
+2 Sie136 regelt insbesondere die Gebührenansätze137 sowie die
+Entschädigungen an Zeugen und Sachverständige138.
 
 Fünfter Teil: Vollstreckung
 Vollstreckbarkeit
@@ -1131,25 +1126,27 @@ die erlassende Behörde habe die Vollstreckbarkeit auf einen späteren
 Zeitpunkt festgesetzt.
 2 Wenn Gefahr im Verzug ist, kann die erlassende Behörde die
 Vollstreckbarkeit schon vor Eintritt der Rechtskraft anordnen.
-
 Zuständigkeit
 a) Verfügungen
 Art. 102.
 1 Die verfügende Behörde sorgt für die Vollstreckung.
 b) Entscheide
 Art. 103.
+
 1 Entscheide sind von der ersten Instanz zu vollstrecken.
 2 Rechtsmittelinstanzen, die zugleich Aufsichtsbehörde sind, können ihren
+
 Entscheid selbst vollstrecken oder die Vollstreckung einem ihnen
 untergeordneten Verwaltungsorgan übertragen.
 3 Die amtlichen Kosten des Rechtsmittelverfahrens werden von den
 Rechtsmittelinstanzen erhoben.
+
 Zwangsvollstreckung
 a) Geld- und Sicherheitsleistungen
 Art. 104.
 1 Ist die Verfügung oder der Entscheid auf eine Geld- oder Sicherheitsleistung
 gerichtet, so erfolgt die Zwangsvollstreckung nach den Vorschriften über die
-Schuldbetreibung143.
+Schuldbetreibung139.
 b) Handlungen, Duldungen, Unterlassungen
 Art. 105.
 1 Ist die Verfügung oder der Entscheid auf Vornahme einer Handlung, auf
@@ -1157,40 +1154,36 @@ Duldung oder auf Unterlassung gerichtet, so erfolgt die Zwangsvollstreckung,
 wenn nötig mit polizeilicher Hilfe, auf dem Wege der Ersatzvornahme durch
 die Behörde oder einen von ihr beauftragten Dritten oder durch unmittelbaren
 Zwang.
-2
-Sofern nicht Gefahr im Verzug liegt, muss das Zwangsmittel unter
+2 Sofern nicht Gefahr im Verzug liegt, muss das Zwangsmittel unter
 Ansetzung einer angemessenen Frist angedroht werden.
-3
-Die Zwangsvollstreckung durch Ersatzvornahme oder durch unmittelbaren
+3 Die Zwangsvollstreckung durch Ersatzvornahme oder durch unmittelbaren
 Zwang findet keine Anwendung in Abgabesachen.
 Androhung der Ungehorsamsstrafe
 Art. 106.
 1 Die Behörde kann die für den Fall des Ungehorsams gesetzlich vorgesehene
 Strafe androhen.
-2
-Enthält der angewendete Erlass keine Strafbestimmung, so kann die in Art.
-292 des Schweizerischen Strafgesetzbuches144 vorgesehene Strafe angedroht
+2 Enthält der angewendete Erlass keine Strafbestimmung, so kann die in Art.
+292 des Schweizerischen Strafgesetzbuches140 vorgesehene Strafe angedroht
 werden.
 Klagefälle
-Art. 107.145
+Art. 107.141
 1 In Klagefällen sowie in damit zusammenhängenden
 Wiederaufnahmeverfahren und Verfahren über
 Rechtsverweigerungsbeschwerden gelten für die Vollstreckung die
-Vorschriften des Zivilprozessgesetzes146.
+Vorschriften des Zivilprozessgesetzes142.
 
 Sechster Teil: Schlussbestimmungen
 Anpassung von Gesetzen
 a) Gesetz über die Gesetzessammlung und das Amtsblatt
 Art. 108.
 Das Gesetz über die Gesetzessammlung und das Amtsblatt vom 21.
-Dezember 1953147 wird wie folgt geändert:
+Dezember 1953143 wird wie folgt geändert:
 a) Art. 1 wird wie folgt geändert:
 «1. Inhalt
 Aufzunehmende Erlasse
 
 Art. 1.
-1
-In die Gesetzessammlung sind aufzunehmen
+1 In die Gesetzessammlung sind aufzunehmen
 1.die allgemeinverbindlichen Erlasse des Staates und seiner
 Anstalten; eingeschlossen sind die allgemeinverbindlichen
 Vereinbarungen und die gestützt darauf erlassenen
@@ -1198,13 +1191,13 @@ Vorschriften, die Normalarbeitsverträge und die
 Allgemeinverbindlicherklärungen;
 2.die dem Referendum unterstellten Ausgaben und
 Kreditbeschlüsse des Grossen Rates;
-
 3.die Erlasse der Konfessionsteile, die vom Grossen Rat oder
 vom Regierungsrat genehmigt sind.»
 b) Art. 2 wird wie folgt geändert:
 
 «Art. 2 Ziff. 3 und 4.
 1 In die Gesetzessammlung sind nicht aufzunehmen:
+
 3.die Geschäftsreglemente; in die Gesetzessammlung
 aufzunehmen sind jedoch die Geschäftsreglemente des
 Grossen Rates, des Regierungsrates, des Kantonsgerichtes
@@ -1214,62 +1207,62 @@ Reglemente der Kantonalbank sowie die Lehrpläne, die
 Prüfungs- und die Promotionsvorschriften von Schulen; der
 Regierungsrat kann jedoch die Aufnahme in die
 Gesetzessammlung anordnen.»
+
 b) Organisationsgesetz
-Art. 109.148
+Art. 109.144
 1
 
 c) Kurtaxengesetz
-Art. 110.149
+Art. 110.145
 1
 
 d) Verantwortlichkeitsgesetz
-Art. 111.150
+Art. 111.146
 e) Erziehungsgesetz
-Art. 112.151
+Art. 112.147
 1
 
 f) Krankenversicherungsgesetz
-Art. 113.152
+Art. 113.148
 1
 
 g) EG zum BG über die AHV
-Art. 114.153
+Art. 114.149
 1
 
 h) Gesetz über die Alters- und Hinterlassenenbeihilfe
-Art. 115.154
+Art. 115.150
 1
 
 i) Arbeitslosenversicherungsgesetz
-Art. 116.155
+Art. 116.151
 1
 
 k) Kinderzulagengesetz
-Art. 117.156
+Art. 117.152
 1
 
 l) Trunksuchtsgesetz
-Art. 118.157
+Art. 118.153
 1
 
 m) Fürsorgegesetz
-Art. 119.158
+Art. 119.154
 1
 
 n) EG zum BG über die Erhaltung des bäuerlichen Grundbesitzes
-Art. 120.159
+Art. 120.155
 1
 
 o) Gesetz über die Melioration der Rheinebene
 Art. 121.
 Das Gesetz über die Melioration der Rheinebene und die Errichtung eines
-Arbeitsbeschaffungskontos vom 21. Dezember 1941160 wird wie folgt
+Arbeitsbeschaffungskontos vom 21. Dezember 1941156 wird wie folgt
 geändert:
 a)In Art. 9 Abs. 1 Ziff. 4 wird das Wort «Rekurskommission»
 ersetzt durch «Verwaltungsrekurskommission».
 b)Art. 14 wird wie folgt geändert:
 «Art. 14. Die Verwaltungsrekurskommission entscheidet
-
 über alle Rekurse gegen Verfügungen und Entscheide der
 Schätzungskommission.»
 c)In Art. 15 Abs. 1 zweiter Satz werden die Worte «beim
@@ -1277,18 +1270,19 @@ Präsidenten der Rekurskommission» ersetzt durch die Worte
 «an die Verwaltungsrekurskommission».
 In Art. 15 Abs. 2 und 3 wird das Wort «Rekurskommission»
 ersetzt durch «Verwaltungsrekurskommission».
+
 d)In Art. 17 zweiter Satz Ziff. 2 werden die Worte «nicht an den
 ordentlichen Richter, sondern nur an die in Art. 14 genannte
 Rekurskommission» ersetzt durch die Worte «an die
 Verwaltungsrekurskommission».
 
 p) Strassengesetz
-Art. 122.161
+Art. 122.157
 1
 
 q) Gewässernutzungsgesetz
 Art. 123.
-Das Gesetz über die Gewässernutzung vom 5. Dezember 1960 162 wird wie
+Das Gesetz über die Gewässernutzung vom 5. Dezember 1960 158 wird wie
 folgt geändert:
 «b) ordentliche Gerichte
 
@@ -1301,30 +1295,30 @@ Nutzungsberechtigten.
 c) Verwaltungsgericht
 
 Art. 47bis.
-1
-Das Verwaltungsgericht entscheidet über Beschwerden gegen
+1 Das Verwaltungsgericht entscheidet über Beschwerden gegen
 Entscheide und Verfügungen des Regierungsrates. Nicht an das
 Verwaltungsgericht weiterziehbar sind Entscheide und
 Verfügungen des Regierungsrates in Angelegenheiten des
 Gemeingebrauchs und die Beschlüsse über die Verleihung von
 Wassernutzungsrechten.
-2 Das Verwaltungsgericht entscheidet ferner in Streitigkeiten
+2
+Das Verwaltungsgericht entscheidet ferner in Streitigkeiten
 zwischen Staat und Beliehenen aus dem Verleihungsverhältnis.»
 r) Steuergesetz
-Art. 124.163
+Art. 124.159
 1
 
 s) Gesetz über die Erbschafts-, Vermächtnis- und Schenkungssteuer
-Art. 125.164
+Art. 125.160
 1
 
 t) Feuerpolizeigesetz
-Art. 126.165
+Art. 126.161
 1
 
 u) Gebäudeversicherungsgesetz
 Art. 127.
-Das Gesetz über die Gebäudeversicherung vom 26. Dezember 1960 166 wird
+Das Gesetz über die Gebäudeversicherung vom 26. Dezember 1960 162 wird
 wie folgt geändert:
 «Rekurs an die Verwaltungskommission
 
@@ -1334,12 +1328,10 @@ Tagen Rekurs bei der Verwaltungskommission erhoben werden.
 Rekurs an das Versicherungsgericht
 
 Art. 55.
-1
-Verfügungen und Entscheide der Verwaltungskommission
+1 Verfügungen und Entscheide der Verwaltungskommission
 über Versicherungspflicht, Prämien und
 Versicherungsleistungen können mit Rekurs an das
 Versicherungsgericht weitergezogen werden.
-
 Rekurs an den Regierungsrat
 
 Art. 56.
@@ -1347,11 +1339,12 @@ Art. 56.
 Verwaltungskommission, die nicht an das Versicherungsgericht
 weiterziehbar sind, kann innert vierzehn Tagen Rekurs beim
 Regierungsrat erhoben werden.»
+
 v) EG zum ZGB
 Art. 128.
 Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 3. Juli
-1911/22. Juni 1942167 wird wie folgt geändert:
-a)...168
+1911/22. Juni 1942163 wird wie folgt geändert:
+a)...164
 b)Art. 43 Abs. 2 wird durch folgenden zweiten Satz ergänzt:
 «Der Entscheid des Regierungsrates kann innert vierzehn
 Tagen durch Beschwerde beim Verwaltungsgericht
@@ -1360,59 +1353,58 @@ c)Art. 44 Abs. 3 wird durch folgenden zweiten Satz ergänzt:
 «Der Entscheid des Regierungsrates kann innert vierzehn
 Tagen durch Beschwerde beim Verwaltungsgericht
 angefochten werden.»
-d)...169
-e)...170
-f)...171
-g)...172
-h)...173
-i)...174
+d)...165
+e)...166
+f)...167
+g)...168
+h)...169
+i)...170
 
 w) EG zum StGB
-Art. 129.175
+Art. 129.171
 1
 
 x) Zivilrechtspflegegesetz
-Art. 130.176
+Art. 130.172
 1
 
 y) Strafrechtspflegegesetz
-Art. 131.177
+Art. 131.173
 Anpassung des Verordnungsrechtes
 Art. 132.
-1 Das Verordnungsrecht ist diesem Gesetz anzupassen.
+1
+Das Verordnungsrecht ist diesem Gesetz anzupassen.
 Übergangsbestimmungen
 Art. 133.
 1 Die vor Vollzugsbeginn dieses Gesetzes eröffneten Verfügungen und
 Entscheide sind nach dem bisherigen Recht weiterziehbar.
-2
-Soweit bisherige Rechtsmittelinstanzen aufgehoben sind 178, entscheiden die
+2 Soweit bisherige Rechtsmittelinstanzen aufgehoben sind 174, entscheiden die
 neu zuständigen Behörden.
-3
-In Rekursverfahren, die vor Vollzugsbeginn des Enteignungsgesetzes 179
+3 In Rekursverfahren, die vor Vollzugsbeginn des Enteignungsgesetzes 175
 anhängig gemacht worden sind, werden ausseramtliche Kosten nach den
-bisherigen Bestimmungen zugesprochen.180
+bisherigen Bestimmungen zugesprochen.176
 Vollzugsbeginn
 Art. 134.
-1 Die Regierung 181 bestimmt, wann dieses Gesetz in Vollzug tritt.
+1
+Die Regierung 177 bestimmt, wann dieses Gesetz in Vollzug tritt.
 Finanzreferendum
 Art. 135.
 1 Dieses Gesetz ist gemäss Art. 10 des Gesetzes über den kantonalen
-Finanzhaushalt und das Finanzreferendum vom 17. Juni 1929182 der
+Finanzhaushalt und das Finanzreferendum vom 17. Juni 1929178 der
 Volksabstimmung zu unterstellen.
 
 Schlussbestimmungen des III. Nachtragsgesetzes vom 9. November
-1995183
+1995179
 III.
-1.184
-
+1.180
 2. Die nach Vollzugsbeginn dieses Nachtragsgesetzes eröffneten
 Verfügungen und Entscheide sind nach diesem Nachtragsgesetz
 weiterziehbar.
 IV.
-Im Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 185 wird
+Im Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 181 wird
 «Regierungsrat» unter Anpassung an den Text durch «Regierung» ersetzt.
 
-Schlussbestimmungen des IV. Nachtragsgesetzes vom 1. April 1999186
+Schlussbestimmungen des IV. Nachtragsgesetzes vom 1. April 1999182
 III.
 Verfahren, die zum Zeitpunkt des Vollzugsbeginns dieses Nachtragsgesetzes
 hängig sind, werden nach bisherigem Recht abgeschlossen.
@@ -1471,7 +1463,6 @@ Invalidenversicherung vom 13. Januar 1994, nGS 29-84 (sGS 350.1); Art. 17
 des EG zur Bundesgesetzgebung über die Krankenversicherung vom 9.
 November 1995, nGS 30-121 (sGS 331.11); III. NG vom 9. November 1995,
 nGS 31-27; Art. 68 JG vom 17. November 1994, nGS 31-50 (sGS 853.1);
-
 Abschnitt II Ziff. 2 des VII. NG zum EG zum Schweizerischen
 Zivilgesetzbuch vom 11. Januar 1996, nGS 31-53 (sGS 911.1); Art. 50 KZG
 vom 11. April 1996, nGS 31-123 (sGS 371.1); Art. 54 SHG vom 27.
@@ -1481,13 +1472,16 @@ nGS 33-116 (sGS 811.1); Art. 13 VKoG vom 18. Juni 1998, nGS 34-12 (sGS
 Pädagogische Fachhochschule Rorschach vom 17. Juni 1999, nGS 34-61
 (sGS 216.1); II. NG zum VG vom 26. Mai 2000, nGS 35-35 (sGS 161.1);
 Art. 18 des GGS vom 9. November 2000, nGS 35-64 (sGS 814.1); Art. 35
+
 LaG vom 21. Juni 2002, nGS 37-91 (sGS 610.1); Abschnitt II Ziff. 2 des III.
 Nachtrags zum ZPG vom 7. November 2002, nGS 37-101 (sGS 961.2);
 Abschnitt III des KRB über die Änderung des PHG vom 3. April 2003, nGS
 38-44 (sGS 215.20); Abschnitt VIII des III. Nachtrags zum GerG vom
 7. November 2002, nGS 38-54 (sGS 941.1); Art. 10 des Linthgesetzes vom
 4. April 2002, nGS 38-110 (sGS 734.31); Abschnitt II des Nachtrags zum JG
-vom 29. Juni 2004, nGS 39-123 (sGS 853.1).
+vom 29. Juni 2004, nGS 39-123 (sGS 853.1); V über die Zuständigkeit im
+Rechtsschutz gegen Zwangsmassnahmen im Ausländerrecht vom
+19. Dezember 2006, nGS 42-29 (sGS 951.11).
 2 ABl 1963, 429.
 3 Geändert durch GG.
 4 Zweiter Satz geändert durch EntG.
@@ -1544,7 +1538,6 @@ BauG.
 50 Art. 4 und Art. 229 Abs. 2 GG, sGS 151.2.
 51 Geändert durch GG.
 52 Fassung gemäss III. NG.
-
 53 Art. 23 lit. c StVG, sGS 140.1; ErmV, sGS 141.41.
 54 Art. 23 lit. c StVG, sGS 140.1; ErmV, sGS 141.41.
 55 Art. 23 lit. c StVG, sGS 140.1; ErmV, sGS 141.41.
@@ -1552,6 +1545,7 @@ BauG.
 57 Eingefügt durch III. NG.
 58 Art. 50 ff. GerG, sGS 941.1.
 59 Zweiter Satz eingefügt durch GerG.
+
 60 Fassung gemäss III. NG.
 61 Geändert durch KRB über die Änderung des PHG.
 62 sGS 151.2.
@@ -1616,106 +1610,86 @@ Vorsorgeeinrichtungen, Arbeitgebern und Destinatären.
 113 Geändert durch III. Nachtrag zum ZPG.
 114 sGS 961.2.
 115 Eingefügt durch IV. NG.
-116 Eingefügt durch IV. NG.
-
+116 Geändert durch V über die Zuständigkeit im Rechtsschutz gegen
+Zwangsmassnahmen im Ausländerrecht.
 117 Art. 16 Abs. 1 GerG, sGS 941.1.
-118 Art. 13c Abs. 2 des BG über Aufenthalt und Niederlassung der
-Ausländer vom 26. März 1991, SR 142.20.
-119 Art. 13c Abs. 4 des BG über Aufenthalt und Niederlassung der
-Ausländer vom 26. März 1991, SR 142.20.
-120 Art. 13b Abs. 2 des BG über Aufenthalt und Niederlassung der
-Ausländer vom 26. März 1991, SR 142.20.
-121 Art. 13e Abs. 3 des BG über Aufenthalt und Niederlassung der
-Ausländer vom 26. März 1991, SR 142.20.
-122 Art. 14 Abs. 4 des BG über Aufenthalt und Niederlassung der Ausländer
-vom 26. März 1991, SR 142.20.
-123 Art. 16 GerG, sGS 941.1.
-124 Eingefügt durch IV. NG.
-125 sGS 941.1.
-126 Fassung gemäss IV. NG.
-127 Eingefügt durch StrG.
-128 Eingefügt durch GerG; geändert durch StVG.
-129 Eingefügt durch GerG; geändert durch StVG.
-130 BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
+118 Art. 13a ff. des BG über Aufenthalt und Niederlassung der Ausländer
+vom 26. März 1931, SR 142.20; Art. 70 und 73 ff. des BG über
+Ausländerinnen und Ausländer vom 16. Dezember 2005
+(Referendumsvorlage siehe BBl 2005, 7365 ff.).
+119 Art. 16 GerG, sGS 941.1.
+
+120 Eingefügt durch IV. NG.
+121 sGS 941.1.
+122 Fassung gemäss IV. NG.
+123 Eingefügt durch StrG.
+124 Eingefügt durch GerG; geändert durch StVG.
+125 Eingefügt durch GerG; geändert durch StVG.
+126 BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
 (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-131 Geändert durch EntG.
-132 Geändert durch EntG.
-133 Eingefügt durch EntG.
-134 Eingefügt durch EntG; geändert durch ZPG.
-135 Art. 260 ff., insbesondere Art. 263 ZPG, sGS 961.2.
-136 Geändert durch ZPG.
-137 Art. 281 ff. ZPG, sGS 961.2.
-138 Fassung gemäss III. NG.
-139 VGV, sGS 821.1.
-140 Fassung gemäss III. NG.
-141 GebT, sGS 821.5; siehe im übrigen Spezialgesetzgebung.
-142 Siehe Spezialgesetzgebung.
-143 BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1;
+127 Geändert durch EntG.
+128 Geändert durch EntG.
+129 Eingefügt durch EntG.
+130 Eingefügt durch EntG; geändert durch ZPG.
+131 Art. 260 ff., insbesondere Art. 263 ZPG, sGS 961.2.
+132 Geändert durch ZPG.
+133 Art. 281 ff. ZPG, sGS 961.2.
+134 Fassung gemäss III. NG.
+135 VGV, sGS 821.1.
+136 Fassung gemäss III. NG.
+137 GebT, sGS 821.5; siehe im übrigen Spezialgesetzgebung.
+138 Siehe Spezialgesetzgebung.
+139 BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1;
 EG zum BG über Schuldbetreibung und Konkurs, sGS 971.1, Konkordat über
 die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlichrechtlicher Ansprüche, sGS 971.31.
-144 Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0.
-145 Geändert durch ZPG.
-146 Art. 290 ff. ZPG, sGS 961.2.
-147 sGS 0.1.
-148 Überholt durch Art. 106 lit. a StVG, sGS 140.1.
-149 Aufgehoben durch Fremdenverkehrsgesetz.
-150 Überholt durch II. NG zum VG, nGS 35-35 (sGS 161.1).
-151 Überholt durch Art. 139 lit. a VSG, sGS 213.1
-152 Aufgehoben durch KVG.
-153 Überholt durch Art. 20 lit. a des EG zur Bundesgesetzgebung über die
+140 Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0.
+141 Geändert durch ZPG.
+142 Art. 290 ff. ZPG, sGS 961.2.
+143 sGS 0.1.
+144 Überholt durch Art. 106 lit. a StVG, sGS 140.1.
+145 Aufgehoben durch Fremdenverkehrsgesetz.
+146 Überholt durch II. NG zum VG, nGS 35-35 (sGS 161.1).
+147 Überholt durch Art. 139 lit. a VSG, sGS 213.1
+148 Aufgehoben durch KVG.
+149 Überholt durch Art. 20 lit. a des EG zur Bundesgesetzgebung über die
 Alters-, Hinterlassenen- und Invalidenversicherung, sGS 350.1.
-154 Aufgehoben durch Art. 23 lit. d des G über Ergänzungsleistungen zur
+150 Aufgehoben durch Art. 23 lit. d des G über Ergänzungsleistungen zur
 eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung.
-155 Überholt durch Art. 18 lit. a des GRB über die Arbeitslosenhilfe, sGS
+151 Überholt durch Art. 18 lit. a des GRB über die Arbeitslosenhilfe, sGS
 361.12.
-156 Überholt durch Art. 42 KZG vom 20. Juni 1975, nGS 28-65
+152 Überholt durch Art. 42 KZG vom 20. Juni 1975, nGS 28-65
 (aufgehoben).
-157 Aufgehoben durch G über die Verhütung und Bekämpfung des
+153 Aufgehoben durch G über die Verhütung und Bekämpfung des
 Alkoholmissbrauchs vom 18. Juni 1968, sGS 385.1 (aufgehoben).
-158 Überholt durch Abschnitt I des III. NG zum FüG, nGS 14-83 (sGS
+154 Überholt durch Abschnitt I des III. NG zum FüG, nGS 14-83 (sGS
 381.1).
-159 Überholt durch Art. 11 EG zum BG über das bäuerliche Bodenrecht,
+155 Überholt durch Art. 11 EG zum BG über das bäuerliche Bodenrecht,
 sGS 613.1.
-160 sGS 633.3.
-161 Überholt durch Art. 120 lit. a StrG, sGS 732.1.
-162 sGS 751.1.
-163 Aufgehoben durch StG.
-164 Aufgehoben durch StG.
-165 Aufgehoben durch FSG.
-166 sGS 873.1.
-167 sGS 911.1.
-168 Aufgehoben durch DelG.
+156 sGS 633.3.
+157 Überholt durch Art. 120 lit. a StrG, sGS 732.1.
+158 sGS 751.1.
+159 Aufgehoben durch StG.
+160 Aufgehoben durch StG.
+161 Aufgehoben durch FSG.
+162 sGS 873.1.
+163 sGS 911.1.
+164 Aufgehoben durch DelG.
+165 Aufgehoben durch BauG.
+166 Überholt durch Art. 136 lit. e BauG, sGS 731.1.
+167 Überholt durch Art. 63 MelG, sGS 633.1.
+168 Überholt durch Art. 63 MelG, sGS 633.1.
 169 Aufgehoben durch BauG.
-170 Überholt durch Art. 136 lit. e BauG, sGS 731.1.
-171 Überholt durch Art. 63 MelG, sGS 633.1.
-172 Überholt durch Art. 63 MelG, sGS 633.1.
+170 Aufgehoben durch BauG.
+171 Überholt durch Art. 31 DG, sGS 161.3.
+172 Überholt durch Art. 46 AnwG, sGS 963.70.
+173 Überholt durch Art. 346StP, sGS 962.1.
+174 Siehe Übersicht zu Ziff. 2 und 3 des Vollzugsbeschlusses, nGS 3, 521.
+175 sGS 735.1.
+176 Eingefügt durch EntG.
+177 Fassung gemäss III. NG.
+178 sGS 831.1 (aufgehoben); siehe nunmehr Art. 5 ff. RIG, sGS 125.1.
+179 nGS 31-27.
+180 Aufgehoben durch VKoG.
 
-173
-174
-175
-176
-177
-178
-179
-180
-181
-182
-183
-184
-185
-186
-
-Aufgehoben durch BauG.
-Aufgehoben durch BauG.
-Überholt durch Art. 31 DG, sGS 161.3.
-Überholt durch Art. 46 AnwG, sGS 963.70.
-Überholt durch Art. 346StP, sGS 962.1.
-Siehe Übersicht zu Ziff. 2 und 3 des Vollzugsbeschlusses, nGS 3, 521.
-sGS 735.1.
-Eingefügt durch EntG.
-Fassung gemäss III. NG.
-sGS 831.1 (aufgehoben); siehe nunmehr Art. 5 ff. RIG, sGS 125.1.
-nGS 31-27.
-Aufgehoben durch VKoG.
-sGS 951.1.
-nGS 34-54.
+181 sGS 951.1.
+182 nGS 34-54.
