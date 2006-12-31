@@ -4,8 +4,8 @@ sr: "0.921.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1206_1206_1206"
 title: "Accordo internazionale 1994 del 26 gennaio 1994 sui legni tropicali (con All.)"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1206_1206_1206/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1206_1206_1206-20040101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1206_1206_1206/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1206_1206_1206-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 14 marzo 19962
 Ratificato dalla Svizzera con strumento depositato il 10 giugno 1996
 Entrato in vigore per la Svizzera a titolo provvisorio il 1° gennaio 1997
 
-(Stato 6 luglio 2004)
+(Stato 27 dicembre 2006)
 
 Preambolo
 Le Parti contraenti,
@@ -375,7 +375,7 @@ consumatori dispongono complessivamente di 1000 voti.
 a)
 
 400 voti sono ripartiti in parti eguali fra le tre regioni produttrici: Africa,
-America latina e Asia-Pacifico. I voti assegnati a ciascuna di queste regioni
+America latina e Asia–Pacifico. I voti assegnati a ciascuna di queste regioni
 sono quindi ripartiti in parti eguali tra i membri produttori della stessa regione;
 
 b)
@@ -963,8 +963,7 @@ ii) valorizzazione delle risorse umane e formazione;
 iii) normalizzazione della nomenclatura dei legni tropicali;
 iv) armonizzazione delle specifiche relative ai prodotti trasformati;
 v) incentivazione degli investimene e delle imprese in compartecipazione;
-vi) commercializzazione, inclusa la promozione delle essenze meno
-conosciute e meno utilizzate;
+vi) commercializzazione, inclusa la promozione delle essenze meno conosciute e meno utilizzate;
 
 b)
 
@@ -980,8 +979,7 @@ Foreste
 
 c)
 
-seguire le attività in corso nel settore, nonché individuare ed esaminare i problemi e le loro eventuali soluzioni, di concerto con le organizzazioni
-competenti;
+seguire le attività in corso nel settore, nonché individuare ed esaminare i problemi e le loro eventuali soluzioni, di concerto con le organizzazioni competenti;
 
 d)
 
@@ -1440,12 +1438,13 @@ Riserve
 
 Nessuna riserva può essere emessa per quanto concerne qualsivoglia disposizione
 del presente accordo.
-
 10
 
 Il presente Acc. é stato prorogato fino al 31 dic. 2003 dalla Dec. 4 del Consiglio del
-30 mag. 2000 e fino al 31 dic. 2004 dalla Dec. 9 del Consiglio del 4 nov. 2003 (RU 2004
-3297).
+30 mag. 2000 (RU 2003 1452), fino al 31 dic. 2004 dalla Dec. 9 del Consiglio del 4 nov.
+2003 (RU 2004 3297) e fino all’entrata in vigore a titolo definitivo o provvisorio del Acc.
+internazionale del 2006 sui legni tropicali dalla Dec. 3 del Consiglio dell'11 nov. 2006
+(RU 2006 5993).
 
 25
 

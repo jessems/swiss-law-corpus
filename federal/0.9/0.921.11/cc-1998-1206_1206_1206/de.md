@@ -4,8 +4,8 @@ sr: "0.921.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1206_1206_1206"
 title: "Internationales Tropenholz-Übereinkommen von 1994 vom 26. Januar 1994 (mit Anlagen)"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1206_1206_1206/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1206_1206_1206-20040101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1206_1206_1206/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1206_1206_1206-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 14. März 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Juni 1996
 Vorläufig in Kraft getreten für die Schweiz am 1. Januar 1997
 
-(Stand am 6. Juli 2004)
+(Stand am 27. Dezember 2006)
 
 Präambel
 Die Vertragsparteien dieses Übereinkommens –
@@ -188,8 +188,7 @@ ebenfalls unter diese Bezeichnung;
 2.
 
 bedeutet «Weiterverarbeitung» die Be- und Verarbeitung von Stammholz zu
-Holzroherzeugnissen, Halbfertig- und Fertigerzeugnissen, die ganz oder
-überwiegend aus Tropenholz bestehen;
+Holzroherzeugnissen, Halbfertig- und Fertigerzeugnissen, die ganz oder überwiegend aus Tropenholz bestehen;
 
 3.
 
@@ -1332,13 +1331,14 @@ dieses verlängerte Übereinkommen mit Inkrafttreten des neuen Übereinkommens
 ausser Kraft.
 (5) Der Rat kann jederzeit durch besondere Abstimmung beschliessen, dieses Übereinkommen mit Wirkung von einem von ihm bestimmten Zeitpunkt ausser Kraft zu
 setzen.
-(6) Ungeachtet des Ausserkrafttretens dieses Übereinkommens bleibt der Rat höchstens 18 Monate weiterbestehen, um die Auflösung der Organisation, einschliesslich
-der Kontenabrechnung, durchzuführen; vorbehaltlich der einschlägigen Beschlüsse,
+
 10
 
 Verlängert vom Internationalen Tropenholzrat bis 31. Dez. 2003 mit Beschluss vom
-30. Mai 2000 (AS 2003 2452) und bis 31. Dez. 2006 mit Beschluss vom 4. Nov. 2003
-(AS 2004 3297).
+30. Mai 2000 (AS 2003 2452), bis 31. Dez. 2006 mit Beschluss vom 4. Nov. 2003 (AS
+2004 3297) und bis zum definitiven oder provisorischen Inkrafttreten des Internationalen
+Tropenholz-Übereinkommens 2006 mit Beschluss 3 (XLI) vom 11. Nov. 2006 (AS 2006
+5993).
 
 25
 
@@ -1346,6 +1346,8 @@ Verlängert vom Internationalen Tropenholzrat bis 31. Dez. 2003 mit Beschluss vo
 
 Forstwesen
 
+(6) Ungeachtet des Ausserkrafttretens dieses Übereinkommens bleibt der Rat höchstens 18 Monate weiterbestehen, um die Auflösung der Organisation, einschliesslich
+der Kontenabrechnung, durchzuführen; vorbehaltlich der einschlägigen Beschlüsse,
 die durch besondere Abstimmung zu fassen sind, hat er während dieser Zeit alle
 Befugnisse und Aufgaben, die für diese Zwecke notwendig sind.
 (7) Der Rat notifiziert dem Verwahrer alle nach diesem Artikel gefassten Beschlüsse.
