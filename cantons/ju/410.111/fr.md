@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.111"
 title: "Ordonnance portant exécution de la loi scolaire"
 lang: "fr"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/47123/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/47126/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8860"
 format: "pdf"
 ---
@@ -254,7 +254,7 @@ reconnaissance
 
 Art. 14 1 Préalablement à l'organisation ou à la mise en œuvre du transport,
 la commission d'école du cercle scolaire dépose une demande de
-reconnaissance auprès du Service de l'enseignement.
+reconnaissance auprès du Service des transports et de l'énergie.37)
 
 4
 
@@ -305,7 +305,8 @@ de manière rationnelle et économique. Sous cette réserve, la préférence doi
 Un transport d'élève est reconnu, sans égard à la distance à parcourir, si et
 dans la mesure où la circulation ou la configuration des lieux est
 particulièrement dangereuse, compte tenu de l'âge et du degré d'autonomie
-des élèves. Le Service de l'enseignement apprécie de cas en cas.
+des élèves. Le Service des transports et de l'énergie apprécie de cas en
+cas.37)
 
 2
 
@@ -366,22 +367,23 @@ Art. 19 1 La commission du cercle scolaire est responsable de l'organisation
 des transports scolaires. Elle peut charger le directeur de l'école d'en assurer
 l'administration.
 
+b) Financement
+
+Art. 20 1 Les dépenses afférentes à un transport scolaire reconnu sont
+admises à la répartition des charges scolaires.
+
 2
 
 Lorsque le transport scolaire est organisé entre deux cercles scolaires, c'est
 la commission du cercle du domicile des élèves qui est responsable. L'article
 13, alinéa 5, demeure réservé.4)
 
-b) Financement
-
-Art. 20 1 Les dépenses afférentes à un transport scolaire reconnu sont
-admises à la répartition des charges scolaires.
 2
 
 c) Versement et
 décompte
 
-Le Département arrête les normes limites des frais de transport admis.
+Le Gouvernement arrête les normes limites des frais de transport admis.37)
 
 Art. 21 1 La commune du cercle scolaire ou l'une des communes du cercle,
 en principe la commune siège, avance les frais inhérents au transport; ces
@@ -4749,6 +4751,9 @@ Abrogé par le ch. l de l'ordonnance du 7 mars 2006, en vigueur depuis le 1er ao
 36)
 Nouvelle teneur du titre selon le ch. l de l'ordonnance du 7 mars 2006, en vigueur depuis le
 1er août 2006
+37)
+Nouvelle teneur selon l'article 10 de l'ordonnance du 24 octobre 2006 fixant les conditions
+cadres pour les transports scolaires (RSJU 410.113), en vigueur depuis le 1er janvier 2007
 2)
 
 76
