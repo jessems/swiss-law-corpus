@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "494.310"
 title: "Verordnung zum Gesetz über die Förderung der Kultur"
 lang: "rm"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/46169/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46170/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8643"
 format: "pdf"
 ---
@@ -16,17 +16,17 @@ I.
 Art.
 
 Disposiziuns generalas
-1
+1 2
 
 Cumpetenzas
 
 1 Entaifer il departament d'educaziun, da cultura e da protecziun da l'ambient (departament) è l'execuziun da la LCP
 
-chaussa da las persunas incumbensadas per dumondas da cultura e da medias.
-2 La persuna incumbensada tgira il contact tar las instituziuns e las federaziuns en ils secturs da la cultura, dal
+chaussa da l'uffizi da cultura.
+2 L'uffizi tgira il contact cun las instituziuns e las federaziuns en ils secturs da la cultura, dal mantegniment e da la
 
-mantegniment e da la promoziun da las linguas sco er da la perscrutaziun da la cultura e coordinescha incumbensas
-communablas cun las differentas instituziuns culturalas chantunalas.
+promoziun da las linguas sco er da la perscrutaziun da la cultura e coordinescha incumbensas communablas cun
+differentas instituziuns culturalas chantunalas.
 Art.
 
 2
@@ -94,7 +94,7 @@ Custs imputabels
 1 La contribuziun per unitad d'instrucziun vegn calculada or da la tariffa per ura cun dretg da subvenziun per ina persuna
 
 d'instrucziun da la scola primara – tenor l'ordinaziun chantunala davart la salarisaziun da las persunas d'instrucziun –
-plus 20 pertschient custs accessoris al salari sco er 20 pertschient ulteriurs custs.
+plus 20 pertschient custs accessorics al salari sco er 20 pertschient ulteriurs custs.
 2 Ina unitad d'instrucziun imputabla dura 60 minutas.
 
 Art.
@@ -164,10 +164,10 @@ success per ellas.
 3 L'autezza dal stipendi importa maximalmain 20 000 francs per onn.
 4 Dal rest valan confurm al senn las disposiziuns davart la concessiun da stipendis da l'ordinaziun davart la protecziun da
 
-l'art tras la confederaziun dals 29 da settember 1924 2 .
+l'art tras la confederaziun dals 29 da settember 1924 3 .
 5 Per scolaziuns cun dretg da contribuziun tenor l'artitgel 1 da la lescha davart emprests per studis e stipendis dal
 
-chantun Grischun dal 1. da mars 1959 3 na vegnan pajads nagins stipendis en il rom da questa concurrenza.
+chantun Grischun dal 1. da mars 1959 4 na vegnan pajads nagins stipendis en il rom da questa concurrenza.
 Art.
 
 9
@@ -181,7 +181,7 @@ Art.
 
 3. art figurativ
 
-1 En il sectur da l'art figurativ vegn realisada ina concurrenza en emprema lingia per la decoraziun artistica d'edifizis, da
+1 En il sectur da l'art figurativ vegn realisada ina concurrenza en emprima lingia per la decoraziun artistica d'edifizis, da
 
 plazzas e da stabiliments gia existents.
 2 Las contribuziuns pon vegnir utilisadas per incumbensas da realisar ovras u per acquists.
@@ -285,7 +285,7 @@ Art.
 
 17
 
-Disposiziun transitoria
+Disposiziun transitorica
 
 Per il pajament a quint da l'onn 1998 a las scolas da chant e da musica vegn partì d'ina contribuziun totala probabla da
 l'onn 1998.
@@ -296,7 +296,7 @@ Art.
 Entrada en vigur
 
 L'ordinaziun entra en vigur ensemen cun la lescha per promover la cultura dals 28 da settember 1997 per il 1. da
-schaner 1998 4 .
+schaner 1998 5 .
 annotaziun finala
 1
 
@@ -304,12 +304,16 @@ DG 494.300
 
 2
 
-CS 442.11
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4289; entrà en vigur il 1. da schaner 2007
 
 3
 
-DG 450.200
+CS 442.11
 
 4
+
+DG 450.200
+
+5
 
 messa en vigur retroactivamain cun CR dals 12 da schaner 1998 per il 1. da schaner 1998

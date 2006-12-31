@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "494.310"
 title: "Verordnung zum Gesetz über die Förderung der Kultur"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/46169/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46170/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8643"
 format: "pdf"
 ---
@@ -17,14 +17,14 @@ I.
 Art.
 
 Allgemeine Bestimmungen
-1
+1 2
 
 Zuständigkeiten
 
 1 Innerhalb des Erziehungs-, Kultur und Umweltschutzdepartementes (Departement) obliegt der Vollzug des KFG dem
 
-Beauftragten für Kultur- und Medienfragen.
-2 Der Beauftragte pflegt den Kontakt zu den Institutionen und Verbänden in den Bereichen Kultur, Spracherhaltung und -
+Amt für Kultur.
+2 Das Amt pflegt den Kontakt zu den Institutionen und Verbänden in den Bereichen Kultur, Spracherhaltung und -
 
 förderung sowie Kulturforschung und koordiniert gemeinsame Aufgaben mit den verschiedenen kantonalen kulturellen
 Institutionen.
@@ -126,11 +126,9 @@ ersichtlich sind.
 
 Abrechnung für Kantonsbeiträge.
 III.
-
-Professionelles Kulturschaffen
-
 Art.
 
+Professionelles Kulturschaffen
 7
 
 Spezialkommission
@@ -168,10 +166,10 @@ erhalten.
 3 Die Höhe eines Stipendiums beträgt höchstens 20'000 Franken pro Jahr.
 4 Im weitern gelten sinngemäss die Bestimmungen über die Verleihung von Stipendien der Verordnung über die
 
-eidgenössische Kunstpflege vom 29. September 1924 2 .
+eidgenössische Kunstpflege vom 29. September 1924 3 .
 5 Für Ausbildungen, die gemäss Artikel 1 des Gesetzes über Studiendarlehen und Stipendien des Kantons Graubünden
 
-vom 1. März 1959 3 beitragsberechtigt sind, werden im Rahmen dieses Wettbewerbs keine Stipendien geleistet.
+vom 1. März 1959 4 beitragsberechtigt sind, werden im Rahmen dieses Wettbewerbs keine Stipendien geleistet.
 Art.
 
 9
@@ -301,7 +299,7 @@ Art.
 Inkrafttreten
 
 Die Verordnung tritt zusammen mit dem Gesetz über die Förderung der Kultur vom 28. September 1997 auf den 1.
-Januar 1998 in Kraft 4 .
+Januar 1998 in Kraft 5 .
 Endnoten
 1
 
@@ -309,12 +307,16 @@ BR 494.300
 
 2
 
-SR 442.11
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4289; am 1. Januar 2007 in Kraft getreten
 
 3
 
-BR 450.200
+SR 442.11
 
 4
+
+BR 450.200
+
+5
 
 Mit RB vom 12. Januar 1998 rückwirkend auf den 1. Januar 1998 in Kraft gesetzt
