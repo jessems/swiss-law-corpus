@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "822.1"
 title: "Kantonales Arbeitsgesetz"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/97443/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/97444/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19148"
 format: "pdf"
 ---
@@ -205,7 +205,7 @@ Die Dienststelle prüft, ob die Betriebsordnung mit dem eidgenössischen Arbeits
 Für die Prüfung der Betriebsordnung kann eine Gebühr erhoben werden,
 deren Höhe durch Staatsratsbeschluss festgelegt wird.
 
-8. Verwaltungsverfügungen und Verwaltungsmassnahmen
+8. Verwaltungsverfügungen und Verwal tungsmassnahmen
 Art. 171
 Verwaltungsmassnahmen
 Die in den Artikeln 52 und 53 des Arbeitsgesetzes vorgesehenen Verwaltungsmassnahmen werden durch die Dienststelle angeordnet.
@@ -412,11 +412,11 @@ h) die Unterschrift des Präsidenten und des Schreibers.
 2
 Die Unterlassung einer dieser Formalitäten hat die Suspension des Vollzugs
 des Urteils zur Folge. Die Zustellung des Urteils hat erneut zu erfolgen.
-Art. 32c1,3
+Art. 32c1,3,4
 1
-Gegen den Entscheid des Arbeitsgerichtes kann beim Kantonsgericht Berufung eingereicht werden, wenn der Streitwert aufgrund der letzten Forderung
-eine Berufung beim Bundesgericht ermöglicht. In allen andern Fällen ist das
-Urteil auf kantonaler Ebene endgültig.
+Teil-, Vor-, Zwischen- oder Endurteile, deren Streitwert 8000 Franken oder
+mehr beträgt, können mit Berufung beim Kantonsgericht angefochten werden.
+In den anderen Fällen wird das Urteil in letzter kantonaler Instanz gefällt.
 2
 Die Frist für eine Berufung beträgt 30 Tage. Das Kantonsgericht entscheidet
 ohne Verhandlungen, nachdem es der beklagten Partei eine Frist zur Stellungnahme gewährt hat. Es stellt sein begründetes Urteil innert drei Monaten seit
@@ -579,30 +579,29 @@ Die Schriftführer: H. Parchet, W. Perrig
 
 Publikation
 
-In Kraft
-
 Arbeitsgesetz vom 16. November 1966
+GS/VS 1967, 15
 1
 Änderung vom 14. Februar 1995: n. W.: Art. 1-3,
 5, 10-13, 16-20, 22, 29-39, 43; n.: Art. 31a-d, 32a-c;
 a.: Art. 14, Abs. 4, 21, 26, 27
+GS/VS 1995, 22
 2
 G betreffend das öffentliche Beschaffungswesen
 vom 23. Juni 1998: a.: Art. 28
+GS/VS 1998, 178
 3
 Zivilprozessordnung vom 24. März 1998: n.W.:
 Art. 31a, 32 Abs. 4, 32c Abs. 2
+GS/VS 1998, 92
+4
+Änderung vom 11. Oktober 2006: n.W.: Art. 32c
+Abl. Nr. 43/2006
 a.: aufgehoben; n.: neu; n. W.: neuer Wortlaut
 
-GS/VS 1967, 15
-
-1. 7. 1967
-
-GS/VS 1995, 22
-
-1. 12. 1995
-
-GS/VS 1998, 178 1. 7. 1998
-GS/VS 1998, 92
-
+In Kraft
+1.7.1967
+1.12.1995
+1.7.1998
 1.1.1999
+1.1.2007
