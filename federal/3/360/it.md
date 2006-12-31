@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
 title: "Legge federale del 7 ottobre 1994 sugli Uffici centrali di polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati (LUC)"
 short: "LUC"
 lang: "it"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20060701-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della Confederazione
 360
 
 (LUC)1
-del 7 ottobre 1994 (Stato 20 giugno 2006)
+del 7 ottobre 1994 (Stato 27 dicembre 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 64bis e 85 numero 7 della Costituzione federale2;3
@@ -382,11 +382,10 @@ trattamento dei dati, ha inviato all’Ufficio centrale una raccomandazione affi
 detti errori vengano corretti.17
 3 Contro detta comunicazione non può essere utilizzato alcun rimedio giuridico.
 
-Tuttavia, l’interessato può esigere che la Commissione federale della protezione dei
-dati e della trasparenza verifichi la comunicazione dell’incaricato federale della
-protezione dei dati e della trasparenza o l’esecuzione della raccomandazione da lui
-inviata. La Commissione federale della protezione dei dati e della trasparenza
-comunica all’interessato, con una risposta standard, che la verifica è avvenuta conformemente al senso della richiesta.18
+Tuttavia, l’interessato può esigere che il presidente della corte del Tribunale amministrativo federale competente per la protezione dei dati verifichi la comunicazione
+dell’Incaricato federale della protezione dei dati e della trasparenza o l’esecuzione
+della raccomandazione da lui inviata. Il presidente comunica all’interessato, con una
+risposta standard, che la verifica è avvenuta conformemente al senso della richiesta.18
 4 Le persone registrate che hanno inoltrato una domanda d’informazione ricevono le
 informazioni richieste non appena gli interessi del procedimento penale non esigono
 più il rispetto del segreto, al più tardi allo spirare dell’obbligo di conservare i documenti, conformemente alla legge sulla protezione dei dati, purché tale operazione
@@ -420,8 +419,8 @@ la durata dell’archiviazione dei dati, il controllo e le modalità della prote
 
 Nuovo testo giusta il n. 5 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
 1° lug. 2006 (RS 152.3).
-Nuovo testo giusta il n. 5 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
-1° lug. 2006 (RS 152.3).
+Nuovo testo giusta il n. I 7 dell'O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo
+federale (RU 2006 5599; FF 2006 7109).
 
 Uffici centrali di polizia giudiziaria della Confederazione
 
