@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "810.01"
 title: "Loi sanitaire"
 lang: "fr"
-version: "2005-03-01"
-source: "https://www.lexfind.ch/tolv/48325/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48326/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9106"
 format: "pdf"
 ---
@@ -20,7 +20,6 @@ vu les articles 25 à 28 de la Constitution cantonale1),
 arrête :
 
 CHAPITRE PREMIER : Champ d’application
-
 Buts
 
 Article premier 1 La présente loi a pour but de contribuer à la
@@ -33,14 +32,15 @@ Définition
 
 2
 
-La santé consiste en un état de bien-être physique, mental et social;
-elle relève des droits de la personne.
-
 Moyens
 
 Art. 2 1 Aux fins définies à l’article premier, la présente loi régit la
 promotion et la protection de la santé, l’exercice de la police sanitaire et
 les soins.
+
+La santé consiste en un état de bien-être physique, mental et social;
+elle relève des droits de la personne.
+
 2
 
 La législation fédérale ainsi que les conventions intercantonales et
@@ -76,7 +76,6 @@ II organise la lutte contre les épidémies et les maladies transmissibles.
 
 Pour atteindre ces objectifs, I’Etat collabore avec les communes, les
 organisations et les professionnels concernés.
-
 SECTION 2 : Prévention et éducation à la santé
 Principe
 
@@ -86,7 +85,6 @@ santé individuelle et collective.
 
 II favorise notamment l’éducation à la santé au sein de la population et
 plus particulièrement de la jeunesse.
-
 Programme
 
 Art. 6 Le Service de la santé définit, en collaboration avec les milieux
@@ -212,7 +210,6 @@ Le Service de la santé instruit le dossier et statue sur la demande.
 
 Sa décision est sujette à opposition et à recours, conformément aux
 dispositions du Code de procédure administrative4).
-
 Art. 1523)
 SECTION 5 : Autres mesures de protection
 Catastrophes
@@ -220,14 +217,14 @@ Catastrophes
 Art. 16 L’Etat se donne les moyens de faire face aux catastrophes
 naturelles et écologiques et aux accidents majeurs.
 
-Service sanitaire
-
-Art. 17 Le Service de la santé est responsable de l’organisation du
 4
 
 810.01
+
+Service sanitaire
 coordonné
 
+Art. 17 Le Service de la santé est responsable de l’organisation du
 service sanitaire coordonné au sens de la législation fédérale3).
 
 Renvoi
@@ -249,7 +246,6 @@ dangers menaçant la santé humaine.
 
 Toute intervention d’un organe de police sanitaire doit reposer sur une
 base légale et être proportionnée à l’ampleur du danger concret.
-
 Tâches
 communales
 
@@ -300,7 +296,6 @@ dévolues par la législation.
 
 II donne les directives techniques et dispense la formation nécessaires
 aux responsables communaux.
-
 Danger imminent
 
 Art. 23 Si un danger pour la santé, grave, imminent et impossible à
@@ -323,7 +318,6 @@ Art. 24 1 Les dispensateurs de soins relèvent du secteur public (art. 33 à
 
 Ils dispensent les soins conformément aux règles qui suivent et veillent
 au respect et à la dignité de la personne soignée.
-
 3
 
 Au besoin, le Gouvernement nomme une commission d’éthique dont il
@@ -373,12 +367,10 @@ son choix.
 L’accès aux soins et aux établissements publics cantonaux est garanti
 indépendamment de la situation socio-économique de la personne
 soignée.
-
 3
 
 Sont réservées les dispositions légales, conventionnelles et tarifaires
 des assurances sociales.
-
 Accès au dossier
 
 Art. 28 1 Chacun a le droit de connaître les données objectives de son
@@ -441,7 +433,6 @@ médecin cantonal délivre l’autorisation.
 
 L’autopsie a lieu dans un hôpital ou un établissement aménagé à cet
 effet.
-
 3
 
 La législation pénale demeure réservée.
@@ -531,7 +522,6 @@ coordonne les services nécessaires.
 
 Le Département établit une planification cantonale qui définit le rayon
 d’activité de chaque service, de manière à :
-
 a) desservir chaque commune;
 b) institutionnaliser la collaboration de chaque service avec un home
 médicalisé et/ou une division gériatrique hospitalière (unités d’accueil
@@ -544,6 +534,17 @@ Service de la
 santé
 
 Art. 38 Le Service de la santé est chargé :
+
+Financement
+
+Art. 3921) L’Etat assume le financement des soins à domicile.
+
+Délégation
+
+Art. 40 1 Le Gouvernement règle par voie d’ordonnance les modalités
+de surveillance, de subventionnement et de gestion des services de
+soins à domicile.
+
 a) de la surveillance générale des services de soins à domicile;
 b) de l’application et du respect de la planification cantonale;
 c) de l’approbation des comptes et budgets des services;
@@ -559,15 +560,6 @@ hôpitaux ou d’autres services de soins;
 i) de la coordination générale des soins à domicile avec les autres
 services publics ou privés concernés.
 
-Financement
-
-Art. 3921) L’Etat assume le financement des soins à domicile.
-
-Délégation
-
-Art. 40 1 Le Gouvernement règle par voie d’ordonnance les modalités
-de surveillance, de subventionnement et de gestion des services de
-soins à domicile.
 2
 
 3. Etablissements hospitaliers
@@ -612,6 +604,7 @@ autorisation en vertu de la loi sur les hôpitaux.
 
 L’activité des hôpitaux privés est prise en compte dans la planification
 des services de soins publics (art. 34).
+
 3. Professions
 sanitaires
 a) Définition
@@ -623,27 +616,20 @@ Professions
 médicales
 
 Art. 45 Les professions médicales sont les suivantes :
-
-Professions de
-la santé
-
-Art. 46 1 Les professions réglementées de la santé sont les suivantes :
-
 a) médecin;
 b) médecin-vétérinaire;
 c) médecin-dentiste;
 d) pharmacien.
 
-a)
-ambulancier;
-b)
-chef de laboratoire d’analyses médicales;
-c)
-chiropraticien;
-d)
-diététicien;
-e)
-droguiste;
+Professions de
+la santé
+
+Art. 46 1 Les professions réglementées de la santé sont les suivantes :
+a) ambulancier;
+b) chef de laboratoire d’analyses médicales;
+c) chiropraticien;
+d) diététicien;
+e) droguiste;
 f) ergothérapeute;
 11
 
@@ -703,6 +689,7 @@ par le Département.
 Le Service de la santé délivre l’autorisation d’exercer une profession de
 la santé ainsi que l’autorisation d’activité temporaire aux assistants et
 aux remplaçants des professions médicales.
+
 Formation
 requise
 a) Professions
@@ -728,7 +715,6 @@ formation nécessaire à l’exercice des professions de la santé.
 
 Le diplôme fédéral est exigé pour la pratique des professions de la
 santé dont la formation est sanctionnée par un tel diplôme.
-
 Refus
 
 Art. 51 L’autorisation peut être refusée si le requérant :
@@ -755,7 +741,6 @@ Elle peut aussi être retirée lorsque l’intéressé a fait preuve d’incapac
 ou de négligence grave dans l’exercice de sa profession; le retrait a lieu
 sans préjudice des sanctions pénales qui pourraient être éventuellement
 prises à l’encontre de l’intéressé.
-
 3
 
 Dans des cas de moindre gravité, le Département peut prononcer un
@@ -788,7 +773,6 @@ généraux
 Ils doivent respecter la liberté et la sphère privée des personnes; ils
 sont tenus au secret professionnel selon le Code pénal suisse10), sauf si
 I’intéressé ou le médecin cantonal les en délie expressément.
-
 3
 
 Ils sont tenus de s’acquitter des obligations qui découlent de la
@@ -798,7 +782,6 @@ assument des tâches relatives à la santé publique.
 
 Le Gouvernement, par voie d’ordonnance, détermine les conditions
 d’exercer après avoir entendu l’association professionnelle intéressée.
-
 Exercice des
 professions
 médicales
@@ -815,7 +798,6 @@ responsables simultanément de deux cabinets ou de deux officines.
 Les personnes qui exercent une profession médicale peuvent se faire
 remplacer ou assister, de façon temporaire, par le titulaire d’une
 autorisation émanant du Service de la santé.
-
 Médecines
 naturelles
 
@@ -857,6 +839,7 @@ professionnel la personne qui y est tenue en raison de sa profession.
 
 Le médecin cantonal décide sur proposition de la personne tenue au
 secret professionnel; il n’est pas lié par cette proposition.
+
 SECTION 4 : Formation
 Principe
 
@@ -924,7 +907,6 @@ communales en matière de santé et de salubrité publiques.
 
 L’Etat, en collaboration avec les communes, organise et surveille la
 médecine et la médecine dentaire scolaires.
-
 6
 
 L’Etat veille à ce que la population du Canton dispose d’établissements
@@ -933,7 +915,6 @@ de soins en nombre suffisant et dotés d’un personnel qualifié.
 
 L’Etat définit, par voie d’ordonnance, l’organisation des soins à
 domicile, de la puériculture et d’autres prestations semblables.
-
 8
 
 Les structures psychiatriques et la clinique dentaire scolaire sont des
@@ -941,11 +922,11 @@ institutions cantonales. Les frais d'équipement et d'exploitation de la
 clinique dentaire scolaire sont portés à la répartition des charges de
 l'action sociale, conformément à la loi concernant la péréquation
 financière12).19)
+
 9
 
 L’Etat peut créer, par voie de décret, d’autres institutions sanitaires
 d’intérêt cantonal.
-
 10
 
 L’Etat autorise et surveille l’exercice des professions sanitaires.
@@ -955,6 +936,7 @@ L’Etat autorise et surveille l’exercice des professions sanitaires.
 L’Etat encourage la formation et le perfectionnement professionnels et
 peut faire de la recherche ou la subventionner, seul ou en collaboration
 avec des organismes et institutions de droit public ou privé.
+
 12
 
 L’Etat crée un organe de médiation susceptible de régler rapidement
@@ -982,7 +964,6 @@ et le corps médical.
 Dans le cadre de la législation cantonale, les communes collaborent à
 l’organisation du service médical et dentaire scolaires ainsi qu’aux
 mesures de prévention.
-
 4
 
 Dans le cadre de l’ordonnance prévue à l’article 40, les communes
@@ -1010,6 +991,7 @@ domaine de la santé publique.
 
 Le Département assure l’exécution de la législation fédérale et
 cantonale et des conventions intercantonales.
+
 3
 
 Le Service de la santé, le médecin cantonal, le pharmacien cantonal, le
@@ -1052,8 +1034,9 @@ Peines
 Art. 70 1 Celui qui exerce, sans autorisation et contre rémunération, une
 activité relevant de la compétence des titulaires d’une autorisation
 d’exercer une profession sanitaire ou qui contrevient aux prescriptions de
-la présente loi et des ordonnances qui en découlent, sera puni des arrêts
-ou de I’amende.
+la présente loi et des ordonnances qui en découlent, sera puni de
+l'amende. Dans les cas graves, une peine d'amende de 50 000 francs au
+plus peut être prononcée.24)
 2
 
 Mesures
@@ -1172,6 +1155,8 @@ Le secrétaire : Jean-Claude Montavon
 3)
 
 4)
+5)
+6)
 
 RSJU 101
 Loi fédérale sur les épidémies (RS 818.101)
@@ -1179,15 +1164,15 @@ Ordonnance fédérale concernant la préparation du service sanitaire coordonné
 (RS 501.31) et ordonnance fédérale sur l'organe de coordination sanitaire fédéral
 (RS 501.32)
 RSJU 175.1
+RSJU 213.32
+RSJU 170.41
 
 20
 
 810.01
-5)
 
-RSJU 213.32
-RSJU 170.41
 7)
+
 Les effets de l'art. 40, al. 2, ont été suspendus par la section 2 de la loi du 20 octobre
 1993 instituant des mesures d'économie 1994, en vigueur du 1er janvier 1994 au
 31 décembre 1994. Alinéa abrogé par la section 2 du chapitre II de la loi du 22 juin
@@ -1232,6 +1217,9 @@ teneur selon le ch. l de la loi du 17 décembre 2004, en vigueur depuis le 1er m
 2005
 23)
 Abrogé par le ch. l de la loi du 17 décembre 2004, en vigueur depuis le 1er mars 2005
-6)
+24)
+Nouvelle teneur selon le ch. XlX de la loi du 22 novembre 2006 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier
+2007
 
 21
