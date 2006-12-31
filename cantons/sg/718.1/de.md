@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "718.1"
 title: "Verkehrsgebührentarif"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/81449/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/81450/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16525"
 format: "pdf"
 ---
@@ -327,7 +327,7 @@ entrichten
 Eignungsabklärungen bei Behinderten
 
 205
-Personenwausweise
+Personenausweise
 205.00 Lernfahrausweise:
 205.00.1 Alle Kategorien
 205.00.2 Umschreibung
@@ -352,7 +352,7 @@ Führerausweis (ohne Gutachterkosten)
 205.04.2 Bestätigung über abgelegte Führerprüfungen
 205.05 Bewilligung zum Führen eines Motorfahrrades vor dem 14.
 Altersjahr
-205.06 andere Ausweise
+205.069 andere Ausweise und Bewilligungen
 206
 Administrativmassnahmen
 206.00 Verweigerung von Ausweisen und Prüfungen:
@@ -384,7 +384,7 @@ bis 200.14 zusätzlich belastet.
 206.08 Verfügungen über Gesuche zu rechtskräftig angeordneten
 Massnahmen:
 206.08.1 Vorzeitige, bedingte Wiedererteilung nach Art. 17 Abs. 3
-SVG9
+SVG10
 
 30.30.80.- bis 400.-
 
@@ -405,13 +405,13 @@ nicht erhoben, wenn der Sicherungsentzug oder die Auflagen
 auf unverschuldete Krankheit, Unfall oder Invalidität
 zurückzuführen sind. Sie werden aber erhoben, wenn der
 Betroffene bei Nichterfüllung der medizinischen
-Mindestanforderungen nach VZV10 von der Möglichkeit des
+Mindestanforderungen nach VZV11 von der Möglichkeit des
 
 206.09
 
 freiwilligen Verzichts auf den Ausweis nicht Gebrauch
 gemacht hat.
-Wiedererwägung einer rechtskräftigen Verfügung nach Art. 27 100.- bis 800.VRP11
+Wiedererwägung einer rechtskräftigen Verfügung nach Art. 27 100.- bis 800.VRP12
 
 206.10 Verlängerung befristeter Ausweise
 206.11 Verschiedenes:
@@ -464,7 +464,7 @@ Kontrollschilder
 230
 Fahrlehrer
 230.00 Behandlung des Gesuches
-230.01 Periodische Kontrollen der Fahrschulen nach Art. 60 VZV 12
+230.01 Periodische Kontrollen der Fahrschulen nach Art. 60 VZV 13
 231
 231.00
 231.01
@@ -504,7 +504,7 @@ Stunde
 200.- bis 1000.100.- bis 1000.124.-
 
 Montagestellen für Fahrt-, Restwegschreiber sowie
-Geschwindigkeitsbegrenzungseinrichtungen13
+Geschwindigkeitsbegrenzungseinrichtungen14
 
 234.00 Erteilen der Bewilligung
 234.01 Ändern dieser Bewilligung
@@ -544,7 +544,7 @@ Einziehung unterbleibt.
 Versicherung erhoben, wenn die Meldung über aussetzenden
 Versicherungsschutz (Sperrkarte) irrtümlich oder zu Unrecht
 erfolgte.
-235.03 Ratenzahlung, Strassenverkehrssteuer in zwei Raten14; je
+235.03 Ratenzahlung, Strassenverkehrssteuer in zwei Raten15; je
 Fahrzeug
 235.04 Ausstellen eines Kontoauszugs
 235.05 Festlegen eines Abzahlungsplans
@@ -631,24 +631,24 @@ Spezialbewilligungen
 20.20.-
 
 320.00 Bewilligung von Versuchsfahrten und nautischen
-Veranstaltungen (Art. 72 BSV15)
+Veranstaltungen (Art. 72 BSV16)
 
 70.- bis 300.-
 
-320.01 Bewilligung von Startgassen (Art. 54 BSV16)
-320.02 Bewilligung von Sondertransporten (Art. 73 BSV17)
+320.01 Bewilligung von Startgassen (Art. 54 BSV17)
+320.02 Bewilligung von Sondertransporten (Art. 73 BSV18)
 
 600.50.- bis 600.-
 
 320.03 Einzelbewilligung von Personentransporten mit Güterschiffen
-(Art. 74 BSV 18), je Tag und Fahrt
-320.04 Ausnahmebewilligungen nach Art. 163 BSV19 und Art. 16.02
+(Art. 74 BSV 19), je Tag und Fahrt
+320.04 Ausnahmebewilligungen nach Art. 163 BSV20 und Art. 16.02
 
 50.50.- bis 1000.-
 
-BSO20
+BSO21
 320.05 Transport wassergefährdender Flüssigkeiten und Güter
-320.06 Bewilligung für gewerbsmässige Personentransporte (VPK21)
+320.06 Bewilligung für gewerbsmässige Personentransporte (VPK22)
 
 250.300.- bis 2000.-
 
@@ -688,7 +688,7 @@ erhoben, wenn die Meldung über aussetzenden Versicherungsschutz
 nicht einzelne Ziffern abweichende Regelungen vorsehen.
 41 Für Verrichtungen aufgrund neuen Rechts werden Gebühren nach Aufwand
 erhoben.
-42 Der Verkehrsgebührentarif vom 4. März 200322 wird aufgehoben.
+42 Der Verkehrsgebührentarif vom 4. März 200323 wird aufgehoben.
 43 Dieser Erlass wird ab 1. Januar 2006 angewendet.
 
 Der Präsident der Regierung:
@@ -697,7 +697,9 @@ Der Staatssekretär:
 lic. iur. Martin Gehrer
 
 1 Im Amtsblatt veröffentlicht am 21. November 2005, ABl 2005, 41, in
-Vollzug ab 1. Januar 2006.
+Vollzug ab 1. Januar 2006. Geändert durch Abschnitt II des VI. Nachtrag zur
+EV zum eidgenössischen Strassenverkehrsgesetz vom 10. Oktober 2006, nGS
+41-82 (sGS 711.1).
 2 sGS 951.1.
 3 sGS 711.70.
 4 sGS 821.1.
@@ -708,16 +710,16 @@ sGS 711.3.
 7 Art. 91 ff. der eidg Verkehrsregelnverordnung vom 13. November 1962,
 SR 741.11.
 8 SR 822.221.
-9 SR 741.01.
-10 SR 741.51.
-11 SR 951.1.
-12 SR 741.51.
-13 Art. 102 Abs. 1 der eidgV über die technischen Anforderungen an
-Strassenfahrzeuge vom 19. Juni 1995, SR 741.41.
+9 Geändert durch VI. Nachtrag zur EV zum eidgnössischen
+Strassenverkehrsgesetz, sGS 711.1.
+10 SR 741.01.
+11 SR 741.51.
+12 SR 951.1.
 
-14 Art. 17 Abs. 1 zweiter Satz SVAG, sGS 711.70.
-15 eidg Binnenschifffahrtsverordnung vom 8. November 1978, SR
-747.201.1.
+13 SR 741.51.
+14 Art. 102 Abs. 1 der eidgV über die technischen Anforderungen an
+Strassenfahrzeuge vom 19. Juni 1995, SR 741.41.
+15 Art. 17 Abs. 1 zweiter Satz SVAG, sGS 711.70.
 16 eidg Binnenschifffahrtsverordnung vom 8. November 1978, SR
 747.201.1.
 17 eidg Binnenschifffahrtsverordnung vom 8. November 1978, SR
@@ -726,7 +728,9 @@ Strassenfahrzeuge vom 19. Juni 1995, SR 741.41.
 747.201.1.
 19 eidg Binnenschifffahrtsverordnung vom 8. November 1978, SR
 747.201.1.
-20 Bodensee-Schifffahrts-Ordnung vom 13. Januar 1976, SR 747.223.1.
-21 eidgV über die Personenbeförderungskonzession vom 25. November
+20 eidg Binnenschifffahrtsverordnung vom 8. November 1978, SR
+747.201.1.
+21 Bodensee-Schifffahrts-Ordnung vom 13. Januar 1976, SR 747.223.1.
+22 eidgV über die Personenbeförderungskonzession vom 25. November
 1998, SR 744.11.
-22 nGS 38-36 (sGS 718.1).
+23 nGS 38-36 (sGS 718.1).
