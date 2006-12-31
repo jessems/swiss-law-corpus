@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "154.61"
-title: "Vollziehungsverordnung betreffend den Bezug und die Verrechnung von Gebühren, Bussen und Kosten durch die Verwaltungs- und Gerichtsbehörden und betreffend die Auszahlung und Verrechnung von Kostenvorschüssen des Staates in Polizei- und Strafsachen"
+title: "Vollziehungsverordnung über den Bezug und die Verrechnung von Gebühren, Geldstrafen, Bussen und Kosten durch die Verwaltungs- und Gerichtsbehörden und über die Auszahlung und Verrechnung von Kostenvorschüssen des Kantons in Polizei- und Strafsachen"
 lang: "de"
-version: "1992-12-31"
-source: "https://www.lexfind.ch/tolv/124290/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/124294/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22326"
 format: "pdf"
 ---
@@ -13,14 +13,14 @@ format: "pdf"
 25. Februar 1942
 
 Vollziehungsverordnung
-betreffend den Bezug und die Verrechnung von Gebühren, Bussen
-und Kosten durch die Verwaltungs- und Gerichtsbehörden und
-betreffend die Auszahlung und Verrechnung von Kostenvorschüssen
-des Staates in Polizei- und Strafsachen
+über den Bezug und die Verrechnung von Gebühren, Geldstrafen,
+Bussen und Kosten durch die Verwaltungs- und Gerichtsbehörden
+und über die Auszahlung und Verrechnung von Kostenvorschüssen
+des Kantons in Polizei- und Strafsachen [Titel Fassung vom 26. 4. 2006]
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 18, 20 und 21 des Gesetzes vom 3. Juli 1938 über die Finanzverwaltung
 [Aufgehoben, jetzt G vom 26. 3. 2002 über die Steuerung von Finanzen und Leistungen; BSG 620.0] , die Artikel
-361, 361 a und 363 des Gesetzes vom 20. Mai 1928 über das Strafverfahren [Aufgehoben durch G vom 15.
+361, 361a und 363 des Gesetzes vom 20. Mai 1928 über das Strafverfahren [Aufgehoben durch G vom 15.
 3. 1995 über das Strafverfahren; BSG 321.1], Artikel 49 des schweizerischen Strafgesetzbuches vom 21.
 Dezember 1937 [SR 311.0],
 auf Antrag der Direktionen der Finanzen, Justiz und Polizei,
@@ -158,33 +158,25 @@ Die Amtsschaffnereien vergleichen das Urteilsverzeichnis mit den vom Regierungss
 den Gerichtsbehörden zum Inkasso überwiesenen Urteilsauszügen. Unstimmigkeiten sind, sofern deren
 Behebung eine Veränderung der Belastung bewirkt, dem Finanzinspektorat zu melden.
 Art. 15
-1 Der Bezug der Bussen, Kosten und Ersatzleistungen erfolgt nach den geltenden Bestimmungen über
+1 Der Bezug der Bussen, Geldstrafen, Kosten und Ersatzleistungen erfolgt nach den geltenden
 
-den Strafvollzug (Art. 49 StGB, 363 Ziff. 1 StrV) und die Schuldbetreibung.
+Bestimmungen über den Strafvollzug (Art. 35 und 106 Abs. 5 StGB, 429 ff. StrV) und die
+Schuldbetreibung. [Fassung vom 26. 4. 2006]
 2 Jeder betreibungsrechtlichen Massnahme hat in der Regel eine Aufforderung zur Zahlung
 
 vorauszugehen (Mahnzettel).
-3 Gesuche um Tilgung der Bussen durch freie Arbeit (Art. 49 Ziff. 1 Abs. 2 StGB) sind an den zuständigen
+3 ... [Aufgehoben am 26. 4. 2006]
 
-Regierungsstatthalter weiterzuleiten.
 Art. 16
 Da die Belastung der Amtsschaffnerei zeitlich nicht mit der Überweisung der Urteilsauszüge
 zusammenfällt, hat diese die Einnahmen aus dem Strafvollzug der Einfachheit halber monatlich auf den
 jeweils ältesten Bezugsanweisungen zu verrechnen.
 Art. 17
-Nicht erhältliche Bussen sind entsprechend den geltenden strafrechtlichen Bestimmungen der zuständigen
-Behörde zur Umwandlung zu überweisen.
-Art. 18
-1 Umgewandelte oder verjährte Bussen und uneinbringliche Kosten und Ersatzleistungen werden
-
-vierteljährlich in einem Verzeichnis dem Finanzinspektorat zur Elimination überwiesen.
-2 Dieses Eliminationsverzeichnis hat zu enthalten:
-
-1. Nummer und Erstellungsjahr des Urteilsauszuges;
-2. Name und Vorname des Schuldners;
-3. die zu eliminierenden Beträge (Bussen, Kosten, Ersatz).
-3 Dem Verzeichnis sind die Urteilsauszüge und die Ausweise beizulegen.
-
+Nicht erhältliche Bussen sind entsprechend den geltenden strafrechtlichen Bestimmungen der
+zuständigen Behörde zur Umwandlung zu überweisen.
+Art. 18 [Fassung vom 26. 4. 2006]
+Umgewandelte oder verjährte Bussen und Geldstrafen sowie uneinbringliche Kosten und Ersatzleistungen
+werden vom Organ abgeschrieben, dem die entsprechende Ausgabenbefugnis zusteht.
 Art. 19
 1 Das Finanzinspektorat prüft die mit dem Eliminationsverzeichnis eingereichten Unterlagen. Rechtfertigen
 
@@ -192,6 +184,7 @@ diese eine Elimination, so entlastet es durch Ausstellung von Zahlungsanweisunge
 Amtsschaffnereien für die eliminierten Beträge. Die Eliminationen sind vom Finanzinspektorat auf den
 einzelnen Urteilsauszügen durch einen Stempelvermerk zu bescheinigen und in seinen
 Urteilsverzeichnissen anzumerken. Die Ausweise und Bescheinigungen bleiben als Belege zum
+
 Eliminationsverzeichnis beim Finanzinspektorat; die Urteilsauszüge gehen an die Amtsschaffnereien
 zurück.
 2 Fälle, bei denen die Voraussetzungen zur Elimination nicht gegeben sind, werden vom
@@ -214,10 +207,10 @@ Art. 21 a
 1
 
 [Eingefügt am 14. 10. 1949] Der Vollzug von Ordnungsbussen im Sinne der Artikel 19, 42, 43, 249, 269
-und 285 Absatz 2 der Zivilprozessordnung, Artikel 7 [Aufgehoben, jetzt G vom 5. 11. 1992 über das öffentliche
-Dienstrecht; BSG 153.01] des Gerichtsorganisationsgesetzes und Artikel 46 [Fassung vom 2. 12. 1992] des
-Verwaltungsrechtspflegegesetzes [BSG 155.21], sowie in allen übrigen, hier nicht namentlich aufgeführten
-Fällen gemäss den entsprechenden gesetzlichen Erlassen, wird von den Amtsschaffnereien besorgt.
+und 285 Absatz 2 der Zivilprozessordnung, Artikel 7 des Gerichtsorganisationsgesetzes und Artikel 46
+[Fassung vom 2. 12. 1992] des Verwaltungsrechtspflegegesetzes [BSG 155.21], sowie in allen übrigen, hier
+nicht namentlich aufgeführten Fällen gemäss den entsprechenden gesetzlichen Erlassen, wird von den
+Amtsschaffnereien besorgt.
 2 Die Gerichtskanzleien haben die Verhängung solcher Ordnungsbussen dem Finanzinspektorat zu
 
 melden, das hierauf die Ausstellung der entsprechenden Bezugsanweisung vornimmt.
@@ -240,13 +233,13 @@ Art. 25
 
 Untersuchungsrichter oder Regierungsstatthalter zu visieren. Es gilt damit als Interimszahlungsanweisung
 und ist als solche in die Anweisungskontrolle aufzunehmen.
-
 2 Gegen Übergabe des visierten Kostenverzeichnisses und der dazu gehörenden Quittungen erstattet die
 
 zuständige Amtsschaffnerei den im Verzeichnis enthaltenen Kostenbetrag zurück.
 Art. 26
 Die von den Amtsschaffnereien mit den monatlichen Abrechnungen weitergeleiteten Kostenverzeichnisse
 werden von der Justizdirektion geprüft. Diese stellt, nachdem sie, nötigenfalls durch Einsichtnahme in die
+
 Akten, festgestellt hat, dass die Auszahlungen grundsätzlich und der Höhe nach berechtigt waren, die
 definitiven Zahlungsanweisungen aus.
 VI. Schlussbestimmungen
@@ -284,3 +277,5 @@ GS 1942/76, in Kraft am 25. 2. 1942
 GS 1949/122, in Kraft am 8. 11. 1949
 2.12.1992 V
 GS 1992/440, in Kraft am 31. 12. 1992
+26.4.2006 V
+BAG 06–50, in Kraft am 1. 1. 2007
