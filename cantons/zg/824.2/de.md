@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "824.2"
 title: "Vollziehungsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/102087/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/102090/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19827"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ und Gebrauchsgegenstände
 (VV LMG)
 vom 13. Juni 19951)
 Der Regierungsrat des Kantons Zug,
-gestützt auf Art. 39 des Bundengesetzes über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG) vom 9. Oktober 19922),
+gestützt auf Art. 39 des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG) vom 9. Oktober 19922),
 beschliesst:
 I. Organisation und Zuständigkeiten
 §1
@@ -37,12 +37,12 @@ b) Lebensmittelinspektor;
 GS 25, 111
 SR 817.0
 3)
-Fassung gemäss Änderung vom 22. Dezember 1998 (GS 26, 191)
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 1)
 2)
 
 1
-1. 1. 1999 - 9
+2. A. – 1. 1. 2007 – 0
 
 824.2
 c) Lebensmittelkontrolleur;
@@ -50,8 +50,9 @@ d) Kantonstierarzt;
 e) Fleischinspektor;
 f) Fleischkontrolleur.
 2
-Die Kontrollorgane gemäss Bstn. b) und c) sind dem Kantonschemiker,
-diejenigen gemäss Bstn. e) und f) dem Kantonstierarzt unterstellt.
+Die Kontrollorgane gemäss Bstn. b und c sind dem Kantonschemiker,
+diejenigen gemäss Bstn. e und f dem Kantonstierarzt unterstellt. Sie arbeiten
+zusammen und koordinieren ihre Kontrolltätigkeit.1)
 3
 Die Kontrollorgane haben bei der Erfüllung ihrer Aufgaben die Eigenschaft von Beamten der gerichtlichen Polizei.
 §4
@@ -60,7 +61,7 @@ Kantonschemiker
 Der Kantonschemiker vollzieht die Lebensmittelkontrolle, soweit sie
 nicht dem Kantonstierarzt übertragen ist.
 2
-Er leitet das Amt für Lebensmittelkontrolle1), regelt und überwacht die
+Er leitet das Amt für Lebensmittelkontrolle2), regelt und überwacht die
 Tätigkeiten der unterstellten Kontrollorgane und sorgt für deren Aus- und
 Weiterbildung.
 3
@@ -70,27 +71,30 @@ Kantonstierarzt
 1
 Der Kantonstierarzt ist im Bereich der Tierhaltung und der Schlachtung
 zuständig für:
-a) Bewilligungen von Schlachtanlagen,
+a) Bewilligungen von Schlachtanlagen sowie von Zerlegebetrieben,1)
 b) die Einhaltung des Schlachthauszwanges,
-c) die Kontrolle der Schlachtung sowie der Fleischverarbeitung in Schlachtanlagen und angegliederten Verarbeitungsräumen,
-d) die Kontrolle der Fleischverarbeitungs- und Fleischverkaufsstelle auf dem
-Hof des Fleischproduzenten,
+c) die Kontrolle der Schlachtung, Zerlegung, Verarbeitung und Lagerung von
+Fleisch und Fleischerzeugnissen in bewilligungspflichtigen Betrieben,1)
+d) die Kontrolle der Fleischverarbeitung auf dem Hof des Fleischproduzenten,1)
 e) die Ausfuhr von Fleisch,
 f) die Fleischuntersuchung in Betrieben, in denen Hausgeflügel, Hauskaninchen, Wild und Fische in grosser Zahl geschlachtet und bearbeitet werden,
 g) den Auftrag an Laboratorien für die Laboruntersuchungen,
 h) die Bezeichnung einer Prüfungsbehörde für Fleischkontrolleure, die Zulassung zu Prüfungen und die Ausstellung eines Diplomes bei erfolgreich
 bestandener Prüfung,
-i) Probleme der Tierhaltung.
+i) den Vollzug der Hygiene in der Milchproduktion.1)
+1)
+2)
+
+2
+
+Fassung gemäss Änderung vom 31. Okt. 2006 (GS 28, 811); in Kraft am 1. Jan. 2007.
+Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251).
+
+824.2
 2
 Er regelt die Tätigkeiten der unterstellten Kontrollorgane und sorgt für
 deren Aus- und Weiterbildung.
-1)
 
-2
-
-Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251)
-
-824.2
 II. Besondere Bestimmungen
 §6
 Schlachthauszwang
@@ -99,7 +103,6 @@ Schlachtungen von krankem oder verunfalltem Nutzvieh sind in der Notschlachtanla
 Pilzkontrolle
 Es ist Sache der Gemeinden, eine freiwillige Pilzkontrolle zum Schutz der
 privaten Pilzsammler zu organisieren.
-
 III. Kosten
 §8
 Gebühren
@@ -109,7 +112,6 @@ Rahmens Gebühren für die Schlachttier- und Fleischuntersuchung, für Bewilligu
 2
 Für amtliche Untersuchungen und Inspektionen unter der Leitung des
 Kantonschemikers findet der Gebührentarif des Verbandes der Kantonschemiker der Schweiz Anwendung.
-
 IV. Rechtspflege
 §9
 Rechtsmittel
@@ -119,17 +121,19 @@ bei der zuständigen Vollzugsbehörde erhoben werden.
 2
 Gegen Einspracheentscheide der Vollzugsbehörden kann innert 10 Tagen seit der Mitteilung beim Regierungsrat Verwaltungsbeschwerde erhoben
 werden; die Beschwerdefrist im Rahmen der Schlachttier- und Fleischuntersuchung beträgt 5 Tage.
-3
-Gegen Entscheide des Regierungsrates kann innert 30 Tagen seit der
-Mitteilung beim Verwaltungsgericht Verwaltungsgerichtsbeschwerde erhoben werden.
 1)
 
-Fassung gemäss Änderung vom 22. Dezember 1998 (GS 26, 191)
+Fassung gemäss Änderung vom 22. Dez.1998 (GS 26, 191).
 
 3
-1. 1. 1999 - 9
+2. A. – 1. 1. 2007 – 0
 
 824.2
+Gegen Entscheide des Regierungsrates kann innert 30 Tagen seit der Mitteilung beim Verwaltungsgericht Verwaltungsgerichtsbeschwerde erhoben
+werden.
+
+3
+
 § 10
 Aufschiebende Wirkung
 Die verfügenden Kontrollorgane, die Vollzugsbehörden und die
