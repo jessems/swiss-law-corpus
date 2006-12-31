@@ -4,8 +4,8 @@ sr: "811.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/3/379_361_379"
 title: "Legge federale del 19 dicembre 1877 sulla libera circolazione del personale medico nella Confederazione Svizzera"
 lang: "it"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/3/379_361_379/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-3-379_361_379-20020601-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/3/379_361_379/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-3-379_361_379-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulla libera circolazione del personale medico1
 
 811.11
 
-del 19 dicembre 1877 (Stato 7 maggio 2002)
+del 19 dicembre 1877 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 33 capoverso 2 della Costituzione federale2;3
@@ -60,11 +60,11 @@ hanno superato gli esami federali.
 RU 3 379 e CS 4 295
 1
 Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente l’Acc. tra la
-Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla
-libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722;
+Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera
+circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722;
 FF 1999 5092).
 2
-[CS 1 3]. Questa disposizione corrisponde ora l’art. 95 cpv. 1 della Cost. federale del
+[CS 1 3]. A questa disposizione corrisponde ora l’art. 95 cpv. 1 della Cost. federale del
 18 apr. 1999 (RS 101).
 3
 Nuovo testo giusta il n. III 1 della LF del 24 mar. 2000 concernente l’istituzione e
@@ -77,14 +77,13 @@ membri dall’altra, sulla libera circolazione delle persone, in vigore dal 1° 
 (RU 2002 701 722; FF 1999 5092).
 5
 Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente l’Acc. tra la
-Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla
-libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722;
+Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera
+circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722;
 FF 1999 5092).
 
 1
 
 811.11
-
 Art. 2a
 
 Professioni sanitarie
@@ -110,7 +109,9 @@ virtù di un accordo relativo al reciproco riconoscimento concluso con lo Stato 
 2 Un diploma estero riconosciuto esplica in Svizzera i medesimi effetti di un diploma
 
 federale.
-3 Se il diploma estero non è riconosciuto, il Comitato direttore decide a che condizioni può essere ottenuto il diploma federale.
+3 Se il diploma estero non è riconosciuto, il Comitato direttore decide a che condi-
+
+zioni può essere ottenuto il diploma federale.
 
 Sezione 2: Esami
 Art. 3
@@ -142,8 +143,8 @@ Introdotto dal n. I 3 della LF dell’8 ott. 1999 concernente l’Acc. tra la Co
 Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
 delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722; FF 1999 5092).
 Nuovo testo del per. giusta il n. I 3 della LF dell’8 ott. 1999 concernente l’Acc. tra la
-Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla
-libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722;
+Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera
+circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722;
 FF 1999 5092).
 Introdotto dal n. I 3 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
 Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
@@ -158,20 +159,23 @@ Art. 5
 Composizione delle commissioni d’esame nonché luogo
 e lingua d’esame9
 
-1 Le commissioni d’esame saranno composte di professori degli istituti svizzeri
-d’istruzione superiore e di pratici provati.
-2 Le medesime sono sempre presiedute da un membro del Comitato direttore ed han-
+1 Le
 
-no lor sede in ciascuna delle università svizzere.
+commissioni d’esame saranno composte di professori degli istituti svizzeri
+d’istruzione superiore e di pratici provati.
+
+2 Le medesime sono sempre presiedute da un membro del Comitato direttore ed
+hanno lor sede in ciascuna delle università svizzere.
 3 Inoltre per gli esami di farmacisti possono far sessione anche a Losanna.
 4 Gli esami sono subìti in tedesco, in francese o in italiano, a scelta degli aspiranti.
 
-Regolamento d’esame10
-
 Art. 6
 
-1 Un’ordinanza d’esecuzione (R d’esame) da emanarsi dal Consiglio federale regolerà:
+Regolamento d’esame10
 
+1 Un’ordinanza d’esecuzione (R d’esame) da emanarsi dal Consiglio federale rego-
+
+lerà:
 a.
 
 l’organizzazione delle commissioni d’esame, le loro indennità e la condotta
@@ -201,8 +205,11 @@ informazioni sui loro dati personali contenuti in questo registro.
 
 ché al Servizio militare di veterinaria cognome, nome, data di nascita, luogo
 d’origine e indirizzo dei candidati che hanno superato gli esami.
-4 Chiunque riceve e trasmette i dati sottostà all’obbligo di discrezione secondo l’articolo 35 della legge federale del 19 giugno 199212 sulla protezione dei dati.
+4 Chiunque riceve e trasmette i dati sottostà all’obbligo di discrezione secondo l’ar-
+
+ticolo 35 della legge federale del 19 giugno 199212 sulla protezione dei dati.
 5 L’Ufficio federale prende i provvedimenti tecnici e organizzativi necessari per
+
 garantire la protezione e la sicurezza dei dati in occasione della loro notifica e in
 particolare della loro trasmissione elettronica.
 
@@ -242,7 +249,9 @@ Titolo federale di perfezionamento
 altre professioni mediche essi sono rilasciati unicamente se la Svizzera si è obbligata
 a riconoscere titoli esteri di perfezionamento in queste professioni in virtù di accordi
 internazionali.
-2 Il Consiglio federale stabilisce quali titoli federali di perfezionamento sono rilasciati nei diversi campi.
+2 Il Consiglio federale stabilisce quali titoli federali di perfezionamento sono rilascia-
+
+ti nei diversi campi.
 3 Esso fissa per ogni titolo gli obiettivi di perfezionamento.
 4 Ogni titolo federale di perfezionamento è firmato da un rappresentante della Con-
 
@@ -265,6 +274,7 @@ Durata del perfezionamento
 
 namento è di due anni al minimo e di sei anni al massimo.
 2 Nei campi altamente specializzati che richiedono conoscenze molto approfondite,
+
 grandissime capacità e abilità, la durata del perfezionamento può essere protratta fino
 a 10 anni.
 3 In caso di perfezionamento a tempo parziale la durata è protratta di conseguenza.
@@ -283,8 +293,8 @@ b.
 in che misura si può tener conto, per il rilascio di altri titoli di perfezionamento, di periodi di formazione seguiti per l’ottenimento di un titolo di perfezionamento.
 
 Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente l’Acc. tra la
-Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla
-libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722;
+Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera
+circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722;
 FF 1999 5092).
 
 Professioni sanitarie
@@ -300,6 +310,7 @@ Riconoscimento di titoli esteri di perfezionamento
 equivalenza è stabilita in un accordo relativo al reciproco riconoscimento concluso
 con lo Stato interessato e il cui titolare padroneggia una lingua nazionale.
 2 Un titolo estero di perfezionamento riconosciuto esplica in Svizzera i medesimi
+
 effetti del titolo federale di perfezionamento corrispondente.
 3 Se un titolo estero di perfezionamento non è riconosciuto, il Comitato di perfezio-
 
@@ -312,13 +323,13 @@ Portata e uso del titolo di perfezionamento
 
 esercitare autonomamente la professione di medico in tutta la Svizzera.
 2 Possono essere rilasciate autorizzazioni cantonali per l’esercizio autonomo della
+
 professione di medico unicamente a coloro che hanno acquisito un titolo federale di
 perfezionamento corrispondente.
-3 Se decisa per sanzione amministrativa, la sospensione dell’autorizzazione canto-
+3 Se decisa per sanzione amministrativa, la sospensione dell’autorizzazione cantonale
 
-nale per l’esercizio autonomo della professione comporta per la sua durata il divieto
-di fregiarsi del titolo federale di perfezionamento. Peraltro, il Consiglio federale
-disciplina l’uso dei titoli federali di perfezionamento per designare la professione.
+per l’esercizio autonomo della professione comporta per la sua durata il divieto di
+fregiarsi del titolo federale di perfezionamento. Peraltro, il Consiglio federale disciplina l’uso dei titoli federali di perfezionamento per designare la professione.
 
 Sezione 2: Accreditamento dei programmi di perfezionamento
 Art. 12
@@ -346,8 +357,7 @@ c.
 
 d.
 
-prevede un’efficace valutazione permanente e un’efficace valutazione conclusiva delle conoscenze, delle capacità e delle abilità professionali delle
-persone che intendono perfezionarsi;
+prevede un’efficace valutazione permanente e un’efficace valutazione conclusiva delle conoscenze, delle capacità e delle abilità professionali delle persone che intendono perfezionarsi;
 
 e.
 
@@ -369,8 +379,8 @@ g.
 
 h.
 
-le persone che intendono perfezionarsi possono compensare almeno in parte
-i costi di perfezionamento con la collaborazione personale;
+le persone che intendono perfezionarsi possono compensare almeno in parte i
+costi di perfezionamento con la collaborazione personale;
 
 i.
 
@@ -398,6 +408,7 @@ Procedura di accreditamento
 
 ditamento al Dipartimento.
 2 L’organismo di accreditamento allega alla domanda un rapporto in cui dimostra di
+
 soddisfare i criteri di accreditamento.
 3 Il Dipartimento decide dopo aver sentito il Comitato di perfezionamento. Può:
 
@@ -426,10 +437,10 @@ Dipartimento.
 
 nuovi oneri.
 3 Due anni dopo l’imposizione di oneri, l’organismo responsabile del programma di
+
 perfezionamento deve dimostrare al Dipartimento che gli oneri sono stati adempiti.
 Se gli oneri non sono più adempiti il Dipartimento può imporre nuovi oneri o, in casi
 gravi, revocare l’accreditamento. L’articolo 14 capoverso 5 è applicabile per analogia.
-
 6
 
 Professioni sanitarie
@@ -447,8 +458,9 @@ zionamento e ne nomina i membri.
 2 Esso provvede affinché la Confederazione, i Cantoni e le università nonché le cer-
 
 chie professionali interessate siano adeguatamente rappresentati.
-3 Il Comitato di perfezionamento si dà un regolamento interno che definisce in particolare la procedura decisionale. Il regolamento deve essere sottoposto per approvazione al Dipartimento.
+3 Il Comitato di perfezionamento si dà un regolamento interno che definisce in parti-
 
+colare la procedura decisionale. Il regolamento deve essere sottoposto per approvazione al Dipartimento.
 Art. 17
 
 Compiti
@@ -490,9 +502,8 @@ mediante un aggiornamento permanente.
 14
 
 Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente l’Acc. tra la
-Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla
-libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722;
-FF 1999 5092).
+Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera
+circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722; FF 1999 5092).
 
 7
 
@@ -529,49 +540,7 @@ e.
 
 il riconoscimento di centri di perfezionamento.
 
-Art. 20
-
-Commissione di ricorso per la formazione medica
-e il perfezionamento
-
-1 La Commissione di ricorso per la formazione medica e il perfezionamento decide
-su ricorsi contro decisioni:
-
-a.
-
-delle autorità federali;
-
-b.
-
-dell’organismo responsabile di un programma di perfezionamento accreditato.
-
-2 Essa si compone di un presidente e di due vicepresidenti che dispongono di una
-formazione giuridica e di un’esperienza di giudice nonché di sei periti.
-3 Essa decide in modo definitivo su ricorsi concernenti esami e il riconoscimento di
-centri di perfezionamento.
-4 Per quanto concerne i ricorsi contro decisioni in virtù degli articoli 14 e 15, la deci-
-
-sione spetta al presidente e ai due vicepresidenti della Commissione di ricorso.
-5 Per il resto si applica la legge federale del 20 dicembre 196817 sulla procedura
-amministrativa.
-
-15
-
-16
-17
-
-8
-
-Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente l’Acc. tra la
-Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla
-libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722;
-FF 1999 5092).
-RS 172.021
-RS 172.021
-
-Professioni sanitarie
-
-811.11
+Art. 2017
 
 Sezione 2: Sorveglianza
 Art. 21
@@ -581,7 +550,26 @@ Sezione 3: Coordinamento
 Art. 22
 1 Il Comitato direttore e il Comitato di perfezionamento coordinano le loro attività.
 2 A questo scopo ognuno di essi delega almeno un rappresentante in seno all’altro
+
 comitato.
+
+15
+
+16
+17
+
+8
+
+Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente l’Acc. tra la
+Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera
+circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722; FF 1999 5092).
+RS 172.021
+Abrogato dal n. 88 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
+
+Professioni sanitarie
+
+811.11
 
 Capitolo 5: 18 Disposizioni finali
 Art. 23
@@ -603,21 +591,21 @@ ne allestisce l’elenco.
 già prima dell’entrata in vigore della presente modifica portavano al rilascio di titoli
 corrispondenti a un titolo federale di perfezionamento. Questo accreditamento speciale è valido tre anni.
 3 I titolari di un diploma federale di medico che all’entrata in vigore della presente
+
 modifica sono in possesso di un’autorizzazione cantonale per l’esercizio autonomo
 della professione di medico hanno diritto di continuare a esercitare autonomamente
 la professione in tutta la Svizzera senza il titolo federale di perfezionamento. Chi non
 ha ottenuto un titolo di perfezionamento prima dell’entrata in vigore della presente
 modifica riceve un titolo federale di perfezionamento che corrisponde alla sua formazione pratica e teorica. Il Consiglio federale disciplina i particolari.
-
 Data dell’entrata in vigore: 15 aprile 187819
+
 18
 
 19
 
 Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente l’Acc. tra la
-Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla
-libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722;
-FF 1999 5092).
+Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera
+circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722; FF 1999 5092).
 DCF del 5 apr. 1878 (RU 3 382 n. 1).
 
 9
