@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "300"
 title: "Übertretungsstrafgesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/54814/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/54815/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10314"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ Strafen
 
 1
 
-Die Strafen sind Haft oder Busse. Diese können miteinander verbunden werden.
+Zuwiderhandlungen gegen dieses Gesetz werden mit Busse bestraft. 3
 
 2
 
@@ -46,7 +46,7 @@ In leichten Fällen kann ein Verweis ausgesprochen werden.
 
 3
 
-Enthalten behördliche Erlasse nur eine allgemeine Strafandrohung, so ist die Strafe Haft oder Busse.
+Enthalten behördliche Erlasse nur eine allgemeine Strafandrohung, ist die Strafe Busse. 3
 
 §4
 
@@ -64,27 +64,18 @@ Die Strafverfolgung wird im ordentlichen Verfahren durchgeführt. Sie erfolgt je
 Gemeinderates.
 3
 
-§5
-
-Verjährung
-
-Die Strafverfolgung für kantonale Übertretungen verjährt in zwei Jahren. Wird die Verjährung
-unterbrochen, so tritt sie in jedem Fall nach vier Jahren ein.
-1
-
-2
-
-Die Strafe einer kantonalen Übertretung verjährt in zwei Jahren.
+§54
 
 II. Die einzelnen Übertretungen
+
 1. Übertretungen gegen Leib und Leben
 
 §6
 
 Vernachlässigung von Aufsicht und Pflege
 
-Wer eine ihm anvertraute, hilfsbedürftige Person vernachlässigt, wird mit Haft oder Busse bestraft, wenn
-die Tat nicht unter die Art. 134 und 219 StGB 3 fällt.
+Wer eine ihm anvertraute, hilfsbedürftige Person vernachlässigt, wird mit Busse 4a bestraft, wenn die Tat
+nicht unter die Art. 134 und 219 StGB 5 fällt.
 1
 
 2
@@ -96,7 +87,8 @@ Der Richter verständigt die Vormundschaftsbehörde.
 Unterlassen der Nothilfe
 
 Wer es unterlässt, einem Menschen in Lebensgefahr zu helfen, obwohl es ihm zumutbar wäre,
-wer andere von solcher Hilfeleistung abhält oder sie daran hindert, wird mit Haft oder Busse bestraft.
+wer andere von solcher Hilfeleistung abhält oder sie daran hindert,
+wird mit Busse bestraft.
 
 2. Übertretungen gegen das Vermögen
 
@@ -108,7 +100,7 @@ Verunreinigungen fremden Eigentums
 Wer unbefugt auf öffentlichem oder privatem Eigentum Zeichen, Inschriften oder Plakate anbringt,
 
 wer öffentliches oder privates Eigentum verunreinigt oder verunstaltet,
-wird mit Haft oder Busse bestraft.
+wird mit Busse bestraft.
 
 2
 
@@ -122,16 +114,15 @@ Gefährdendes Verhalten
 
 Wer durch pflichtwidriges Verhalten bei der Ausübung eines Sportes, bei der Aufsicht über Personen, beim
 Umgang mit gefährlichen Einrichtungen oder im Verkehr mit gefährlichen Materialien andere Personen
-erheblich gefährdet, wird mit Haft oder Busse bestraft.
-§ 9a 4
+erheblich gefährdet, wird mit Busse bestraft.
+§ 9a 6
 
 Vermummung
 
 Wer sich bei bewilligungspflichtigen Versammlungen, Demonstrationen oder sonstigen
 bewilligungspflichtigen Menschenansammlungen auf öffentlichem Grund durch Vermummung unkenntlich
+macht, wird mit Busse bestraft.
 1
-
-macht, wird mit Haft oder Busse bestraft.
 
 2
 
@@ -141,27 +132,23 @@ Die zuständige Behörde kann in begründeten Fällen Ausnahmen bewilligen.
 
 Stempel
 
-Wer behördliche oder Firmenstempel ohne Berechtigung bestellt oder bestellen lässt, wird mit Haft oder
-Busse bestraft.
+Wer behördliche oder Firmenstempel ohne Berechtigung bestellt oder bestellen lässt, wird mit Busse bestraft.
 § 11
 
 Verbrecherwerkzeug
 
 Wer Waffen, Werkzeuge oder Geräte, von denen er weiss oder annehmen muss, dass sie zur Begehung
 eines Verbrechens bestimmt sind, herstellt, herstellen lässt, in Gewahrsam hat, verwahren lässt oder einem
-andern überlässt, wird mit Haft oder Busse bestraft.
+andern überlässt, wird mit Busse bestraft.
 1
 
-2
-
-Gegen Ausländer kann überdies auf Landesverweisung erkannt werden.
-
+Absatz 2 7
 § 12
 
 Halten gefährlicher Tiere
 
-Wer ein gefährliches oder ein bösartiges Tier nicht gehörig verwahrt oder beaufsichtigt, wird mit Haft oder
-Busse bestraft.
+Wer ein gefährliches oder ein bösartiges Tier nicht gehörig verwahrt oder beaufsichtigt, wird mit Busse
+bestraft.
 1
 
 2
@@ -178,18 +165,8 @@ aufstellen.
 Unbefugtes Schiessen
 
 Wer unbefugt in Ortschaften oder in der Nähe von Gebäuden oder zur Nachtzeit, an Hochzeiten oder anderen
-Anlässen schiesst oder Sprengladungen detonieren lässt, wird mit Haft oder Busse bestraft.
-§ 14
-
-Besitz und Handel mit Waffen
-
-Der Regierungsrat ist ermächtigt, eine Verordnung über den Besitz, den Handel, das Tragen, die
-Aufbewahrung und den Gebrauch von Waffen und Munition zu erlassen.
-1
-
-2
-
-Der Regierungsrat kann in dieser Verordnung Strafbestimmungen aufstellen.
+Anlässen schiesst oder Sprengladungen detonieren lässt, wird mit Busse bestraft.
+§ 14 8
 
 4. Übertretungen gegen die öffentliche Ordnung
 
@@ -198,35 +175,32 @@ Der Regierungsrat kann in dieser Verordnung Strafbestimmungen aufstellen.
 Aufforderung zu Vergehen und Ungehorsam
 
 Wer öffentlich zu Vergehen oder Ungehorsam gegen Erlasse oder Anordnungen der Behörden auffordert,
-wird mit Haft oder Busse bestraft.
-
-§ 16
+wird mit Busse bestraft.
+§ 16 9
 
 Falscher Alarm
 
-Wer vorsätzlich durch falsche Meldung Organe der öffentlichen oder gemeinnützigen Dienste (Polizei,
-Feuerwehr, Sanität, Rettungsstationen usw.), Medizinalpersonen oder Geistliche alarmiert, wird mit Haft
-oder Busse bestraft.
+Wer vorsätzlich durch falsche Meldung Medizinalpersonen oder Geistliche alarmiert, wird mit Busse
+bestraft.
 § 17
 
 Missbrauch von Läutwerken und Alarmvorrichtungen
 
 Wer Läutwerke oder Alarmvorrichtungen zur Beunruhigung oder Belästigung missbraucht, wird auf Antrag
-mit Haft oder Busse bestraft.
+mit Busse bestraft.
 § 18
 
 Ruhestörung und unanständiges Benehmen
 
 Wer durch Lärm oder groben Unfug die Nachtruhe stört,
 wer sich öffentlich in einer Sitte und Anstand grob verletzenden Weise aufführt,
-wird mit Haft oder Busse bestraft.
+wird mit Busse bestraft.
 § 19
+1
 
 Trunkenheit
 
-Wer durch Trunkenheit öffentliches Ärgernis erregt, wird mit Haft oder Busse bestraft. Mit der Strafe kann
-Wirtshausverbot verbunden werden.
-1
+Wer durch Trunkenheit öffentliches Ärgernis erregt, wird mit Busse bestraft. 10
 
 Die Polizei kann Betrunkene, die öffentliches Ärgernis erregen, zur Vermeidung weiterer Störungen nach
 Hause oder in Spitalpflege bringen oder bis zu 24 Stunden in Gewahrsam nehmen.
@@ -237,21 +211,21 @@ Hause oder in Spitalpflege bringen oder bis zu 24 Stunden in Gewahrsam nehmen.
 Übertretung allgemeiner Verbote
 
 Wer allgemeine Verbote übertritt, die gestützt auf die Zivilprozessordnung unter Hinweis auf diese
-Strafandrohung erlassen worden sind, wird, auf Antrag, mit Haft oder Busse bestraft.
+Strafandrohung erlassen worden sind, wird, auf Antrag, mit Busse bestraft.
 § 21
 
 Verweigerung der Angabe von Personalien
 
 Wer einer Behörde oder einem Beamten, die sich gehörig ausweisen, auf berechtigte Aufforderung hin die
-Angabe seiner Personalien verweigert oder darüber vorsätzlich unrichtige Angaben macht, wird mit Haft
-oder Busse bestraft.
+Angabe seiner Personalien verweigert oder darüber vorsätzlich unrichtige Angaben macht, wird mit Busse
+bestraft.
 § 22
 
 Störung des Polizeidienstes
 
 Wer der Anordnung nicht nachkommt, die ein Polizeibeamter innerhalb seiner Befugnisse erlässt,
 wer sich unberechtigt in dienstliche Verrichtungen eines Polizeibeamten einmischt,
-wird mit Haft oder Busse bestraft.
+wird mit Busse bestraft.
 § 23
 
 Beistandspflicht gegenüber einem Polizeibeamten
@@ -259,13 +233,13 @@ Beistandspflicht gegenüber einem Polizeibeamten
 Wer der Aufforderung eines Polizeibeamten, ihm Nothilfe zu leisten, nicht nachkommt, obwohl es ihm nach
 den Umständen zugemutet werden kann,
 wer andere davon abhält oder sie dabei vorsätzlich stört,
-wird mit Haft oder Busse bestraft.
+wird mit Busse bestraft.
 § 24
 
 Beseitigung einer Leiche
 
 Wer eine Leiche oder Teile einer Leiche heimlich auf die Seite schafft, aussetzt oder verbrennt, wird mit
-Haft oder Busse bestraft.
+Busse bestraft.
 1
 
 2
@@ -279,14 +253,15 @@ Unbefugte Berufsausübung und Titelanmassung
 Wer ohne die erforderliche Bewilligung einen Beruf ausübt, ein Gewerbe oder ein Handelsgeschäft betreibt
 oder die in der Bewilligung enthaltenen Befugnisse überschreitet,
 wer unberechtigt einen Titel oder eine Berufsbezeichnung (einen akademischen Titel, Diplom, Patent usw.)
+
 führt, um den Anschein besonderer Auszeichnungen oder Fähigkeiten zu erwecken,
-wird mit Haft oder Busse bestraft.
+wird mit Busse bestraft.
 § 26
 
 Unerlaubte Sammlungen
 
 Wer öffentlich oder von Haus zu Haus ohne Bewilligung Gaben sammelt oder Abzeichen und dergleichen
-verkauft, wird mit Haft oder Busse bestraft.
+verkauft, wird mit Busse bestraft.
 1
 
 Das Ergebnis der Sammlung wird eingezogen und ist für gemeinnützige Zwecke zu verwenden, sofern die
@@ -298,8 +273,8 @@ tragbaren Verhältnis zu den Spenden stehen würden.
 
 Der Regierungsrat regelt das Sammeln von Gaben und den Verkauf von Abzeichen durch eine Verordnung.
 
-§ 27 5
-§ 28 6
+§ 27 11
+§ 28 12
 
 5. Übertretungen gegen die Rechtspflege
 
@@ -310,20 +285,20 @@ Falsche Angaben in Zivil- oder Verwaltungsverfahren
 Wer in einem Zivil- oder Verwaltungsverfahren als Auskunftsperson, Sachverständiger oder Übersetzer
 sowie bei der Parteieinvernahme im Zivilverfahren nach Ermahnung zur Wahrheit unter Hinweis auf diese
 Strafbestimmung vorsätzlich falsche Angaben macht und diese unterschriftlich bestätigt, wird, sofern nicht
-die Art. 307 oder 309 StGB 7 anwendbar sind, mit Haft oder Busse bestraft.
-§ 30 8
+die Art. 307 oder 309 StGB anwendbar sind, mit Busse bestraft.
+§ 30 13
 § 31
 
 Unerlaubte Selbsthilfe
 
 Wer unter Umgehung des Rechtsweges eigenmächtige Handlungen vornimmt, um ein wirkliches oder
-vermeintliches Recht durchzusetzen, wird, auf Antrag, mit Haft oder Busse bestraft.
+vermeintliches Recht durchzusetzen, wird, auf Antrag, mit Busse bestraft.
 § 32
 
 Unerlaubter Verkehr mit Gefangenen
 
 Wer ohne Erlaubnis mit Gefangenen in Verkehr tritt oder Sachen in die Anstalt hinein- oder
-herausschmuggelt, wird mit Haft oder Busse bestraft.
+herausschmuggelt, wird mit Busse bestraft.
 1
 
 2
@@ -339,14 +314,15 @@ Das Schmuggelgut verfällt dem Staat. Der Regierungsrat regelt das weitere auf d
 Unterlassen der Notwehranzeige
 
 Wer in Notwehr oder Notstand eine Person getötet oder erheblich verletzt hat und dies nicht sofort der
-Polizei meldet, wird mit Haft oder Busse bestraft.
+Polizei meldet, wird mit Busse bestraft.
+
 § 34
 
 Nichtanzeige verbrecherischer Vorhaben
 
 Wer vom Vorhaben eines Verbrechens zu einer Zeit, da dessen Verhütung möglich ist, glaubhafte Kenntnis
 erhält und es unterlässt, davon der Polizei oder dem Bedrohten unverzüglich Anzeige zu machen, wird, wenn
-die Tat begangen oder versucht worden ist, mit Haft oder Busse bestraft.
+die Tat begangen oder versucht worden ist, mit Busse bestraft.
 1
 
 Diese Anzeigepflicht gilt für Verbrechen gegen Leib und Leben, gegen die Freiheit, gegen die öffentliche
@@ -354,7 +330,7 @@ Gesundheit, gegen den Staat und die Landesverteidigung sowie für gemeingefährl
 2
 
 Steht der Täter in so nahen Beziehungen zu dem Begünstigten, dass sein Verhalten entschuldbar ist, so kann
-der Richter von einer Bestrafung Umgang nehmen (Art. 305 Abs. 2 StGB) 9 .
+der Richter von einer Bestrafung Umgang nehmen (Art. 305 Abs. 2 StGB).
 3
 
 III. Schlussbestimmungen
@@ -363,16 +339,16 @@ III. Schlussbestimmungen
 Bereinigung des kantonalen Strafrechts
 
 Das Gesetz über die Einführung des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937 im
-Kanton Luzern vom 18. Dezember 1940 10 wird aufgehoben.
+Kanton Luzern vom 18. Dezember 1940 14 wird aufgehoben.
 1
 
 Soweit Strafbestimmungen kantonaler Erlasse als Strafen Arbeitshaus oder Gefängnis androhen, treten an
-deren Stelle Haft oder Busse.
+deren Stelle Busse.
 2
 
 § 36
 
-Genehmigung von Gemeindestrafrecht
+Genehmigung und Bereinigung von Gemeindestrafrecht 15
 
 Vor Inkrafttreten dieses Gesetzes erlassene Strafbestimmungen der Gemeinden bedürfen der Genehmigung
 des Regierungsrates, auch wenn der betreffende Erlass schon früher genehmigt worden ist.
@@ -382,11 +358,15 @@ Geltende Strafbestimmungen, die innert Jahresfrist seit Inkrafttreten dieses Ges
 werden, treten auf diesen Zeitpunkt ausser Kraft.
 2
 
+Soweit Strafbestimmungen kommunaler Erlasse als Strafe Haft oder Busse androhen, tritt an deren Stelle
+Busse. 15
+3
+
 § 37
 
 Änderung des Verwaltungsrechtspflegegesetzes
 
-Das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 11 wird wie folgt geändert:
+Das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 16 wird wie folgt geändert:
 
 § 71 Abs. 3:
 
@@ -404,7 +384,7 @@ Gutachtens nach den Vorschriften des Schweizerischen Strafgesetzbuches oder des
 
 Änderung der Strafprozessordnung
 
-Das Gesetz über die Strafprozessordnung vom 3. Juni 1957 12 wird wie folgt ergänzt:
+Das Gesetz über die Strafprozessordnung vom 3. Juni 1957 17 wird wie folgt ergänzt:
 
 § 230 Abs. 3 (neu):
 
@@ -416,10 +396,129 @@ Für die Kosten dieser Massnahme gilt § 299.
 
 Inkrafttreten
 
-Das Gesetz tritt am 1. Januar 1977 in Kraft. Es unterliegt dem fakultativen Referendum 13 .
+Das Gesetz tritt am 1. Januar 1977 in Kraft. Es unterliegt dem fakultativen Referendum 18 .
 
 Luzern, 14. September 1976
 
 Im Namen des Grossen Rates
 Der Präsident: Hans Hägi
 Die Sekretäre: Heinz Brönnimann, Kurt Stalder
+
+* G 1976 223; Abkürzung UeStG
+1 SR 311.0
+2 GR 1976 172
+3 Fassung gemäss Änderung der Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+4 Aufgehoben durch Änderung der Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+4a Gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde in den §§ 6–13, 15, 17, 18, 20–26,
+29 und 31–35 der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
+5 SR 311.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+6 Eingefügt durch Änderung vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 349).
+7 Aufgehoben durch Änderung der Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+8 Aufgehoben durch Änderung der Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+9 Fassung gemäss Änderung der Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+10 Fassung gemäss Änderung der Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+11 Aufgehoben durch G über das Tanzen und die Fasnacht vom 14. April 1986, in Kraft seit dem 7. Dezember 1986 (G 1986 254).
+12 Aufgehoben durch Lotteriegesetz vom 12. Mai 1986, in Kraft seit dem 1. Oktober 1986 (G 1986 107).
+13 Aufgehoben durch Steuergesetz vom 22. November 1999, in Kraft seit dem 1. Januar 2001 (G 2000 1).
+14 G XII 290
+15 Gemäss Änderung der Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde die
+Sachüberschrift neu gefasst und Absatz 3 eingefügt.
+16 SRL Nr. 40
+17 SRL Nr. 305
+18 Das Übertretungsstrafgesetz wurde am 18. September 1976 im Kantonsblatt veröffentlicht (K 1976 1065). Die Referendumsfrist lief am
+17. November 1976 unbenützt ab (K 1976 1326).
+
+Tabelle der Änderungen des Übertretungsstrafgesetzes vom 14. September 1976 (G 1976 223)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+1.
+
+G über das Tan14. 4. 86
+zen und die Fasnacht
+Lotteriegesetz
+12. 5. 86
+Steuergesetz,
+24. 6. 86
+Änderung
+Steuergesetz,
+21. 3. 94
+Änderung
+Steuergesetz
+22. 11. 99
+Änderung
+3. 5. 04
+Strafprozess11. 9. 06
+ordnung, Änderung
+
+2.
+3.
+4.
+5.
+6.
+7.
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+K 1986 532
+
+G 1986 254
+
+§ 27
+
+aufgehoben
+
+K 1986 674
+K 1986 858
+
+G 1986 107
+G 1986 120
+
+§ 28
+§ 30
+
+aufgehoben
+geändert
+
+K 1994 804
+
+G 1994 89
+
+§ 30
+
+geändert
+
+K 1999 3078
+K 2004 1195
+K 2006 2147
+
+G 2000 1
+G 2004 349
+G 2006 277
+
+§ 30
+§ 9a
+§§ 5, 14
+§§ 3, 11, 16, 19, 36
+
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+
+1
