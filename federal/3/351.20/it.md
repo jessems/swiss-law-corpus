@@ -4,8 +4,8 @@ sr: "351.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2_2_2"
 title: "Legge federale del 21 dicembre 1995 concernente la cooperazione con i tribunali internazionali incaricati del perseguimento penale delle violazioni gravi del diritto internazionale umanitario"
 lang: "it"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2_2_2/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2_2_2-20040401-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2_2_2/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2_2_2-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Decreto federale
 concernente la cooperazione con i tribunali internazionali
 incaricati del perseguimento penale delle violazioni gravi
 del diritto internazionale umanitario
-del 21 dicembre 1995 (Stato 22 luglio 2003)
+del 21 dicembre 1995 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 vista la competenza della Confederazione in materia di relazioni esterne1;2
@@ -49,17 +49,20 @@ del Ruanda, nonché i cittadini ruandesi ritenuti responsabili di tali atti o vi
 
 altri Tribunali internazionali che il Consiglio di sicurezza delle Nazioni Unite istituisce per giudicare le persone ritenute responsabili di violazioni gravi del diritto
 internazionale umanitario, nella misura in cui tali Tribunali abbiano statuto e competenze analoghe a quelle di cui beneficiano i tribunali istituiti dalle Risoluzioni 827
-(1993) e 955 (1994).
+(1993) e 955 (1994).4
 
 RU 1996 2
 1
-Questa attribuzione di competenza corrisponde all’art. 54 cpv. 1 della Costituzione
-federale del 18 aprile 1999 (RS 101).
+Questa attribuzione di competenza corrisponde all’art. 54 cpv. 1 della Cost. federale del
+18 apr. 1999 (RS 101).
 2
 Nuovo testo giusta l’art. 59 n. 2 della LF del 22 giu. 2001 sulla cooperazione con la Corte
 penale internazionale, in vigore dal 1° lug. 2002 (RS 351.6).
 3
 FF 1995 IV 1001
+4
+Vedi l’O del 12 feb. 2003 che estende al Tribunale speciale per la Sierra Leone il campo
+d’applicazione (RS 351.201.11).
 
 1
 
@@ -73,8 +76,8 @@ Rapporto con la legislazione sull’assistenza internazionale
 in materia penale
 
 Fatte salve disposizioni contrarie del presente decreto, la legge federale del 20 marzo
-19814 sull’assistenza internazionale in materia penale (legge sull’assistenza penale)
-e la relativa ordinanza del 24 febbraio 19825 si applicano per analogia alla cooperazione con i Tribunali internazionali.
+19815 sull’assistenza internazionale in materia penale (legge sull’assistenza penale)
+e la relativa ordinanza del 24 febbraio 19826 si applicano per analogia alla cooperazione con i Tribunali internazionali.
 Art. 3
 
 Estensione della cooperazione
@@ -103,16 +106,15 @@ e.
 l’esecuzione di pene detentive pronunciate dai Tribunali internazionali
 (cap. 4).
 
-2 Non sono applicabili gli articoli 1 capoversi 3 e 4, e 2 a 8 della legge sull’assi-
-
-stenza penale6.
+2 Non sono applicabili gli articoli 1 capoversi 3 e 4, e 2 a 8 della leggesull’assistenza
+penale7.
 
 Sezione 2: Procedura in Svizzera
 Art. 4
 
 Autorità federali
 
-1 L’Ufficio federale di giustizia7 (Ufficio federale) riceve le domande dai Tribunali
+1 L’Ufficio federale di giustizia8 (Ufficio federale) riceve le domande dai Tribunali
 
 internazionali.
 2 Tratta le domande di consegna delle persone perseguite e trasmette per esecuzione
@@ -121,21 +123,23 @@ alle autorità competenti le domande concernenti gli altri atti di assistenza e 
 3 Può delegare l’attuazione parziale o totale di una procedura all’autorità federale
 
 che sarebbe stata competente se il reato fosse stato commesso in Svizzera.
-4 Non è applicabile l’articolo 17 della legge sull’assistenza penale8.
+4 Non è applicabile l’articolo 17 della legge del 20 marzo 19819 sull’assistenza
 
-4
+penale.
+
 5
 6
 7
 8
+9
 
 2
 
 RS 351.1
 RS 351.11
 RS 351.1
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
-15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 RS 351.1
 
 Cooperazione con i tribunali internazionali incaricati del perseguimento penale
@@ -161,20 +165,17 @@ Art. 6
 
 Vie ricorsuali
 
-1 In deroga all’articolo 98a della legge federale sull’organizzazione giudiziaria9 e a
+1 Le decisioni di prima istanza delle autorità d’esecuzione sono impugnabili con
 
-meno che il presente decreto preveda diversamente, contro le decisioni delle autorità
-d’esecuzione di prima istanza è dato il ricorso di diritto amministrativo al Tribunale
-federale.
-2 L’Ufficio federale è legittimato a ricorrere contro la decisione dell’autorità canto-
+ricorso alla Corte dei reclami penali del Tribunale penale federale.10
+2 L’Ufficio federale può ricorrere contro le decisioni di un’autorità d’esecuzione e
 
-nale d’esecuzione.
-3 Le disposizioni sulla sospensione dei termini, ai sensi dell’articolo 34 capoverso 1
+contro le decisioni del Tribunale penale federale.11
+3 L’articolo 22a della legge federale del 20 dicembre 196812 sulla procedura amministrativa (sospensione dei termini) non è applicabile.13
+4 La Corte dei reclami penali del Tribunale penale federale non è vincolata dalle
 
-della legge federale sull’organizzazione giudiziaria , non sono applicabili a quelli
-previsti dal presente decreto.
-4 Il Tribunale federale non è vincolato dalle conclusioni delle parti.
-5 Non sono applicabili gli articoli 23 a 26 della legge sull’assistenza penale10.
+conclusioni delle parti.14
+5 Non sono applicabili gli articoli 23 a 2615 della leggesull’assistenza penale16.
 
 Art. 7
 
@@ -190,13 +191,26 @@ non appena è annunciata una domanda e le informazioni fornite permettono di esa
 3 I ricorsi contro le decisioni prese in virtù dei capoversi 1 e 2 non hanno effetto
 
 sospensivo.
-4 Non è applicabile l’articolo 18 della legge sull’assistenza penale11.
-
-9
+4 Non è applicabile l’articolo 18 della legge sull’assistenza penale17.
 10
 11
+12
+13
+14
+15
+16
+17
 
-RS 173.110
+Nuovo testo giusta il n. 31 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 31 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+RS 172.021
+Nuovo testo giusta il n. 31 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 31 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Ora: art. 23, 25 e 26.
 RS 351.1
 RS 351.1
 
@@ -256,10 +270,9 @@ b.
 
 il reato è di competenza del Tribunale internazionale.
 
-3 La
+3 La desistenza ha gli effetti previsti dall’articolo 89 della leggesull’assistenza pena-
 
-desistenza ha gli effetti previsti dall’articolo 89 della legge sull’assistenza
-penale12.
+le18.
 
 Capitolo 2:
 Consegna delle persone perseguite ai Tribunali internazionali
@@ -269,9 +282,14 @@ Art. 10
 
 seguimento penale se dalla domanda e dagli atti allegati risulta che il reato:
 
-12
+18
 
 4
+
+RS 351.1
+
+Cooperazione con i tribunali internazionali incaricati del perseguimento penale
+delle violazioni gravi del diritto internazionale umanitario
 
 a.
 
@@ -281,11 +299,6 @@ b.
 
 è punibile secondo il diritto svizzero.
 
-RS 351.1
-
-Cooperazione con i tribunali internazionali incaricati del perseguimento penale
-delle violazioni gravi del diritto internazionale umanitario
-
 351.20
 
 2 Un cittadino svizzero può essere deferito al Tribunale internazionale interessato
@@ -294,7 +307,7 @@ soltanto se quest’ultimo assicura di riconsegnarlo alla Svizzera a conclusione
 procedimento.
 3 Non sono applicabili gli articoli 35 capoverso 1 e 36 a 40 della legge sull’assi-
 
-stenza penale13 .
+stenza penale19.
 
 Sezione 2: Procedura
 Art. 11
@@ -309,12 +322,13 @@ Ordine di arresto
 
 1 L’Ufficio federale spicca un ordine di arresto ai fini di consegna della persona per-
 
-seguita al Tribunale internazionale interessato. Non è applicabile l’articolo 47 capoverso 1 della legge sull’assistenza penale14 .
+seguita al Tribunale internazionale interessato. Il reclamo non ha effetto sospensivo,
+salvo disposizione contraria della Corte o del suo presidente.20
 2 Può essere presentato un ricorso alla Corte dei reclami penali del Tribunale penale
 
 federale entro un termine di dieci giorni a partire dalla notifica dell’ordine di arresto.
-Gli articoli 214–219 della legge federale del 15 giugno 193415 sulla procedura
-penale si applicano per analogia.16
+Gli articoli 214–219 della legge federale del 15 giugno 193421 sulla procedura
+penale si applicano per analogia.22
 Art. 13
 
 Decisione di consegna
@@ -323,31 +337,29 @@ Decisione di consegna
 
 federale decide in merito alla consegna non appena ha ricevuto la
 domanda del Tribunale internazionale. Non sono applicabili gli articoli 53 e 55
-capoverso 2 della legge sull’assistenza penale17.
+capoverso 2 della legge sull’assistenza penale23.
 
-2 La
+2 La decisione dell’Ufficio federale può essere impugnata con ricorso alla Corte dei
 
-decisione dell’Ufficio federale può essere impugnata con ricorso di diritto
-amministrativo al Tribunale federale.
+reclami penali del Tribunale penale federale.24
+3 ...25
 
-3 In deroga all’articolo 111 capoverso 2 della legge federale sull’organizzazione giu-
-
-diziaria18, il ricorso contro una decisione di consegna ha effetto sospensivo.
-
-13
-14
-15
-16
-17
-18
+19
+20
+21
+22
+23
+24
 
 RS 351.1
-RS 351.1
+Nuovo testo del per. giusta il n. 31 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
 RS 312.0
 Nuovo testo giusta il n. 15 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
 in vigore dal 1° apr. 2004 (RS 173.71).
 RS 351.1
-RS 173.110
+Nuovo testo giusta il n. 31 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 5
 
@@ -361,15 +373,12 @@ Decisione di arresto e di consegna
 1 L’Ufficio federale spicca un ordine di arresto e statuisce sulla consegna con la
 
 stessa decisione non appena il Tribunale internazionale interessato gli abbia trasmesso una domanda ai fini di fermo e consegna. Non sono applicabili gli articoli 47
-capoverso 1, 53 e 55 capoverso 2 della legge sull’assistenza penale19 .
-2 La
+capoverso 1, 53 e 55 capoverso 2 della legge sull’assistenza penale26.
+2 La decisione dell’Ufficio federale può essere impugnata con ricorso alla Corte dei
 
-decisione dell’Ufficio federale può essere impugnata con ricorso di diritto
-amministrativo al Tribunale federale.
+reclami penali del Tribunale penale federale.27
+3 ...28
 
-3 In deroga all’articolo 111 capoverso 2 della legge federale sull’organizzazione
-
-giudiziaria20 , il ricorso contro una decisione di arresto e consegna ha effetto sospensivo.
 Art. 15
 
 Spese
@@ -387,22 +396,7 @@ Art. 16
 
 autorizzare il transito di un detenuto senza procedere all’audizione.
 2 Tale autorizzazione non è impugnabile.
-3 Non è applicabile l’articolo 71 della legge sull’assistenza penale21.
-
-19
-20
-21
-
-6
-
-RS 351.1
-RS 173.110
-RS 351.1
-
-Cooperazione con i tribunali internazionali incaricati del perseguimento penale
-delle violazioni gravi del diritto internazionale umanitario
-
-351.20
+3 Non è applicabile l’articolo 7129 della legge sull’assistenza penale30.
 
 Capitolo 3: Altri atti di assistenza
 Sezione 1: Condizioni
@@ -410,6 +404,31 @@ Art. 17
 1 Escluse tutte le altre condizioni, l’assistenza è accordata se dalla domanda e dagli
 
 atti allegati risulta che il reato:
+
+25
+26
+27
+28
+29
+30
+
+6
+
+Abrogato dal n. 31 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
+RS 351.1
+Nuovo testo giusta il n. 15 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° apr. 2004 (RS 173.71).
+Abrogato dal n. 31 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
+Ora: art. 20a.
+RS 351.1
+
+Cooperazione con i tribunali internazionali incaricati del perseguimento penale
+delle violazioni gravi del diritto internazionale umanitario
+
+351.20
+
 a.
 
 è di competenza di un Tribunale internazionale e
@@ -418,7 +437,7 @@ b.
 
 è punibile secondo il diritto svizzero, allorquando le misure richieste dal Tribunale internazionale implicano misure coercitive previste dal diritto procedurale.
 
-2 Non sono applicabili gli articoli 66 e 67 della legge sull’assistenza penale22.
+2 Non sono applicabili gli articoli 66 e 67 della legge sull’assistenza penale31.
 
 Sezione 2: Trattazione della domanda
 Art. 18
@@ -443,7 +462,7 @@ se la domanda richiede indagini in più Cantoni.
 una domanda richiede indagini in più Cantoni oppure se concerne anche
 un’autorità federale, l’Ufficio federale può affidarne l’esecuzione a una sola autorità.
 Tale designazione non è soggetta a ricorso. Si applicano per analogia gli articoli 352
-a 355 del Codice penale23.
+a 355 del Codice penale32.
 Art. 19
 
 1 L’autorità
@@ -458,23 +477,24 @@ le misure ordinate dall’Ufficio federale, senza intraprendere propri passi pro
 nel merito. Quando ritiene di avere trattato la domanda, l’autorità d’esecuzione trasmette gli atti all’Ufficio federale. Quest’ultimo esamina se è stato dato seguito alla
 domanda in modo completo e nelle forme richieste e, se necessario, rinvia l’incarto
 all’autorità d’esecuzione affinché lo completi.
+3 Non è applicabile l’articolo 79 capoverso 333, terzo periodo della legge sull’assistenza penale34.
 
-22
-23
+31
+32
+33
+34
 
 RS 351.1
 RS 311.0
+Questo cpv. ha ora un nuovo testo.
+RS 351.1
 
 7
 
 351.20
+Art. 20
 
 Assistenza giudiziaria
-
-3 Non è applicabile l’articolo 79 capoverso 3, terzo periodo della legge sull’assi-
-
-stenza penale24 .
-Art. 20
 
 Conclusione della procedura di assistenza
 
@@ -482,14 +502,14 @@ Conclusione della procedura di assistenza
 
 cessione e la portata dell’assistenza. Nei casi previsti dall’articolo 18 capoverso 2, la
 decisione spetta all’Ufficio federale.
-2 Non è applicabile l’articolo 83 della legge sull’assistenza penale25 .
+2 Non è applicabile l’articolo 8335 della legge sull’assistenza penale36.
 
 Art. 21
 
 Spese
 
 1 L’autorità d’esecuzione assume le spese di trattazione della domanda di assistenza.
-2 Non è applicabile l’articolo 84 della legge sull’assistenza penale26.
+2 Non è applicabile l’articolo 8437 della legge sull’assistenza penale38.
 
 Sezione 3: Misure d’assistenza particolari
 Art. 22
@@ -517,27 +537,34 @@ Decisioni impugnabili
 1 La decisione dell’autorità d’esecuzione cantonale o federale in merito alla conclu-
 
 sione della procedura di assistenza, e nel contempo tutte le decisioni incidentali,
-possono essere impugnate con ricorso di diritto amministrativo al Tribunale federale.
-2 In caso di pregiudizio immediato e irreparabile, le decisioni incidentali possono
+possono essere impugnate con ricorso alla Corte dei reclami penali del Tribunale
+penale federale.39
 
-essere impugnate con ricorso di diritto amministrativo al Tribunale federale.
-
-24
-25
-26
+35
+36
+37
+38
+39
 
 8
 
+Ora: art. 80d.
 RS 351.1
+Ora: art. 89q.
 RS 351.1
-RS 351.1
+Nuovo testo giusta il n. 31 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 Cooperazione con i tribunali internazionali incaricati del perseguimento penale
 delle violazioni gravi del diritto internazionale umanitario
 
-Art. 25
-
 351.20
+
+2 In caso di pregiudizio immediato e irreparabile, le decisioni incidentali possono
+
+essere impugnate con ricorso alla Corte dei reclami penali del Tribunale penale
+federale.40
+Art. 25
 
 Diritto di ricorrere
 
@@ -553,7 +580,7 @@ chiunque è toccato personalmente e direttamente da una misura di assistenza
 e ha un interesse degno di protezione all’annullamento o alla modificazione
 della stessa.
 
-2 Non è applicabile l’articolo 21 capoverso 3 della legge sull’assistenza penale27.
+2 Non è applicabile l’articolo 21 capoverso 3 della legge sull’assistenza penale41.
 
 Art. 26
 
@@ -575,23 +602,26 @@ Art. 28
 
 Effetto sospensivo
 
-1 In deroga all’articolo 111 capoverso 2 della legge federale sull’organizzazione
+1 Hanno effetto sospensivo soltanto i ricorsi contro la decisione finale o contro qual-
 
-giudiziaria28, il ricorso contro la decisione finale o contro qualsiasi altra decisione
-che autorizzi la trasmissione al Tribunale internazionale interessato di informazioni
-inerenti alla sfera personale segreta o al trasferimento di oggetti o di valori ha effetto
-sospensivo.
+siasi altra decisione che autorizzi la trasmissione al Tribunale internazionale interessato di informazioni inerenti alla sfera segreta o alla consegna di oggetti o di valori.42
 2 Le decisioni incidentali sono immediatamente esecutorie.
-3 Il Tribunale federale può tuttavia accordare effetto sospensivo a decisioni di cui al
+3 La Corte dei reclami penali del Tribunale penale federale può accordare l’effetto
+sospensivo a decisioni di cui al capoverso 2, se l’avente diritto rende verosimile un
+pregiudizio immediato e irreparabile.43
 
-capoverso 2, se l’avente diritto rende verosimile che il pregiudizio è immediato e
-irreparabile.
+40
+41
+42
+43
 
-27
-28
-
+Nuovo testo giusta il n. 31 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
 RS 351.1
-RS 173.110
+Nuovo testo giusta il n. 31 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 31 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 9
 
@@ -618,9 +648,9 @@ la condanna concerne un reato che, se commesso in Svizzera, sarebbe punibile.
 2 La decisione definitiva ed esecutiva di un Tribunale internazionale pronunciata nei
 
 confronti di un cittadino svizzero è eseguita in Svizzera se il condannato lo richiede.
-3 Non sono applicabili gli articoli 94 capoversi 1, 3 e 4, 95, 96 lettere b e c e 99 della
+3 Non sono applicabili gli articoli 94 capoversi 1, 3 e 444, 95, 96 lettere b e c e 99
 
-legge sull’assistenza penale29.
+della legge sull’assistenza penale45.
 
 Sezione 2: Procedura
 Art. 30
@@ -632,7 +662,7 @@ Decisione in merito alla domanda
 alla domanda del Tribunale internazionale interessato.
 2 Se accetta la domanda, l’Ufficio federale trasmette gli atti all’autorità d’esecuzione
 e ne informa il Tribunale internazionale.
-3 Non è applicabile l’articolo 104 capoverso 2 della legge sull’assistenza penale30.
+3 Non è applicabile l’articolo 104 capoverso 2 della legge sull’assistenza penale46.
 
 Art. 31
 
@@ -640,7 +670,7 @@ Esecuzione della sanzione
 
 1 La sanzione stabilita nel corso della procedura d’exequatur dal giudice competente
 
-giusta l’articolo 348 del Codice penale31 è eseguita secondo il diritto svizzero.
+giusta l’articolo 348 del Codice penale47 è eseguita secondo il diritto svizzero.
 2 Su richiesta del Tribunale internazionale interessato, l’Ufficio federale fornisce
 
 tutte le informazioni relative all’esecuzione della sanzione.
@@ -649,13 +679,14 @@ Art. 32
 Domanda di grazia
 
 Se la persona condannata presenta domanda di grazia, l’autorità competente la trasmette con relativa documentazione, tramite l’Ufficio federale, al Tribunale internazionale interessato.
-
-29
-30
-31
+44
+45
+46
+47
 
 10
 
+Ora: art. 94 cpv. 1 e 4.
 RS 351.1
 RS 351.1
 RS 311.0
@@ -674,15 +705,15 @@ La Confederazione assume le spese d’esecuzione della sanzione.
 Capitolo 5: Disposizioni finali
 Art. 34
 1 Il presente decreto è di obbligatorietà generale.
-2 È dichiarato urgente in virtù dell’articolo 89bis capoverso 1 della Costituzione federale32 ed entra in vigore il giorno dopo la promulgazione.
+2 È dichiarato urgente in virtù dell’articolo 89bis capoverso 1 della Costituzione federale48 ed entra in vigore il giorno dopo la promulgazione.
 3 Sottostà al referendum facoltativo conformemente all’articolo 89bis capoverso 2
 
-della Costituzione federale33 e ha effetto fino al 31 dicembre 2003.
-4 La durata di validità del presente decreto è prorogata sino al 31 dicembre 2008.34
+della Costituzione federale49 e ha effetto fino al 31 dicembre 2003.
+4 La durata di validità del presente decreto è prorogata sino al 31 dicembre 2008.50
 
-32
-33
-34
+48
+49
+50
 
 [CS 1 3; RU 1949 1544]. A questa disposizione corrisponde ora l’art. 165 della Cost.
 federale del 18 apr. 1999 (RS 101).
