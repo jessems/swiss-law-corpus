@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.326.2"
 title: "Gesetz betreffend die Handänderungssteuer"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/120870/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/120877/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21875"
 format: "pdf"
 ---
@@ -149,9 +149,10 @@ Art. 11
 
 Steuersatz
 1 Die Handänderungssteuer beträgt 1,8 Prozent. [Fassung vom 26. 1. 1999]
-2 Die Steuer beträgt 0,9 Prozent, wenn ein Grundstück von einem Nachkommen oder vom andern
+2 Sie beträgt 0,9 Prozent, wenn ein Grundstück von einem Nachkommen, vom andern Ehegatten, von der
 
-Ehegatten rechtsgeschäftlich erworben wird. [Fassung vom 26. 1. 1999]
+anderen eingetragenen Partnerin oder dem anderen eingetragenen Partner rechtsgeschäftlich erworben
+wird. [Fassung vom 8. 9. 2005]
 3 Steuern unter 50 Franken werden nicht erhoben.
 
 Art. 12
@@ -175,8 +176,9 @@ Personen und der Umfang ihrer Beteiligung ändern;
 d
 
 beim Erbgang, bei der güterrechtlichen Auseinandersetzung, bei der Schenkung sowie beim
-Erwerb durch die überlebende Ehegattin oder den überlebenden Ehegatten im Rahmen einer
-Erbteilung;
+Erwerb durch die überlebende Ehegattin, den überlebenden Ehegatten, die überlebende
+eingetragene Partnerin oder den überlebenden eingetragenen Partner im Rahmen einer
+Erbteilung; [Fassung vom 8. 9. 2005]
 
 e
 
@@ -293,8 +295,8 @@ Ergibt sich aus Tatsachen oder Beweismitteln, die dem Grundbuchamt vorher auch b
 Sorgfalt nicht bekannt sein konnten, dass eine Veranlagung unvollständig ist, so findet eine
 Nachveranlagung statt.
 V. Bezug, Erlass und Stundung
-Art. 20 [Fassung vom 26. 1. 1999]
 
+Art. 20 [Fassung vom 26. 1. 1999]
 Bezug
 1. Grundsatz
 Die Steuer wird bei der Grundbuchanmeldung fällig und ist gleichzeitig aufgrund der Selbstdeklaration zu
@@ -349,9 +351,9 @@ Verfahren
 
 Bern eingetragene Notarinnen und Notare vertreten lassen. [Fassung vom 22. 11. 2005]
 Art. 27
+
 Rechtsweg
 1 Gegen die Veranlagung durch das Grundbuchamt kann Einsprache erhoben werden.
-
 2 Gegen die Einspracheverfügung kann bei der Justiz-, Gemeinde- und Kirchendirektion
 
 Verwaltungsbeschwerde erhoben werden.
@@ -400,9 +402,9 @@ Der Vizestaatsschreiber: Krähenbühl
 RRB Nr: 3404 vom 2. September 1992:
 Inkraftsetzung auf den 1. Oktober 1992
 Anhang
+
 18.3.1992 G
 GS 1992/67, in Kraft am 1. 10. 1992
-
 Änderungen
 10.11.1993 V
 GS 1993/696, in Kraft am 1. 1. 1994
@@ -414,5 +416,7 @@ Steuergesetz, BAG 00–124 (Art. 290), in Kraft am 1. 1. 2001
 BAG 03–45, in Kraft am 1. 8. 2003
 23.11.2004 G
 Steuergesetz, BAG 05–27 (II.), in Kraft am 1. 1. 2005
+8.9.2005 G
+BAG 06–39, in Kraft am 1. 1. 2007
 22.11.2005 G
 Notariatsgesetz, BAG 06–40 (Art. 63), in Kraft am 1. 7. 2006
