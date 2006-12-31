@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "130.110"
 title: "Verordnung zum BÜrgerrechtsgesetz des Kantons Graubünden"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/50487/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50489/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9543"
 format: "pdf"
 ---
@@ -19,16 +19,16 @@ Allgemeines
 1
 
 Zuständigkeit
-1. Justiz-, Polizei- und Sanitätsdepartement
+1. Departement für Justiz, Sicherheit und Gesundheit 2
 
 Das Departement ist zuständig:
 a)
 
-zur Erteilung oder Verweigerung des KantonsbÜrgerrechts (Art. 9 KBüG 2 );
+zur Erteilung oder Verweigerung des KantonsbÜrgerrechts (Art. 9 KBüG 3 );
 
 b)
 
-zur Nichtigerklärung von ordentlichen EinbÜrgerungen von Ausländerinnen und Ausländern (Art. 41 Abs. 2 BüG 3 );
+zur Nichtigerklärung von ordentlichen EinbÜrgerungen von Ausländerinnen und Ausländern (Art. 41 Abs. 2 BüG 4 );
 
 c)
 
@@ -44,7 +44,7 @@ Das Amt ist zuständig für alle Anordnungen soweit Gesetz und Verordnung keine 
 insbesondere:
 a)
 
-zur Bestimmung des GemeindebÜrgerrechts bei erleichterter Einbürgerung (Art. 29 Abs. 2 BüG 4 );
+zur Bestimmung des GemeindebÜrgerrechts bei erleichterter Einbürgerung (Art. 29 Abs. 2 BüG 5 );
 
 b)
 
@@ -61,7 +61,7 @@ Art. 42 Abs. 2 BüG);
 
 e)
 
-zur Genehmigung der Erteilung des EhrenbÜrgerrechts (Art. 16 Abs. 2 KBüG 5 );
+zur Genehmigung der Erteilung des EhrenbÜrgerrechts (Art. 16 Abs. 2 KBüG 6 );
 
 f)
 
@@ -633,16 +633,20 @@ BR 110.100
 
 2
 
-BR 130.100
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4280; am 1. Januar 2007 in Kraft getreten
 
 3
 
-SR 141.0
+BR 130.100
 
 4
 
 SR 141.0
 
 5
+
+SR 141.0
+
+6
 
 BR 130.100
