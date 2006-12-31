@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "it"
-version: "2006-06-01"
-source: "https://www.lexfind.ch/tolv/50107/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50112/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -552,7 +552,7 @@ ultime al Gran Consiglio per la decisione.
 
 a)
 
-creare nuovi posti e autorizzare conversioni di posti aventi conseguenze finanziarie considerevoli;
+…7
 
 b)
 
@@ -638,7 +638,7 @@ convalida delle elezioni del Governo;
 
 c)
 
-riscorsi al Gran Consiglio ai sensi dell'articolo 52 della legge sul Gran Consiglio 7 ;
+riscorsi al Gran Consiglio ai sensi dell'articolo 52 della legge sul Gran Consiglio 8 ;
 
 d)
 
@@ -672,7 +672,6 @@ necessario formula proposte.
 3 La Commissione di giustizia e sicurezza può informare, tramite estratti dei protocolli, gli uffici competenti in merito ad
 
 importanti affari trattati.
-
 Art.
 
 28
@@ -857,9 +856,9 @@ Art.
 Diaria
 
 1 I deputati al Gran Consiglio hanno diritto per ogni giorno di presenza alle sedute ad una diaria di 300 franchi.
-2 Il presidente del Gran Consiglio riceve inoltre un'indennità unica di 12'000 franchi a titolo di presidenza e di
+2 Il presidente del Gran Consiglio riceve inoltre un'indennità unica di 12 000 franchi a titolo di presidenza e di
 
-rappresentanza, il vicepresidente un'indennità unica di rappresentanza di 4'000 franchi.
+rappresentanza, il vicepresidente un'indennità unica di rappresentanza di 4 000 franchi.
 Art.
 
 38
@@ -886,10 +885,10 @@ Casi speciali
 1 Durante la sessione le indennità e i rimborsi di cui all'articolo 37 capoverso 1 e all'articolo 38 vengono versati anche per
 
 le domeniche ed i giorni festivi.
+
 2 Se durante la sessione un deputato viene convocato a sedute che danno diritto ad una diaria del Cantone, ma che non
 
 fanno parte della sfera delle attività del Gran Consiglio, la diaria viene versata solo una volta; se le diarie sono differenti,
-
 quella più alta. Questa regolamentazione vale anche per il rimborso viaggi.
 Art.
 
@@ -916,7 +915,7 @@ Diaria e rimborso spese
 1 I membri delle commissioni del Gran Consiglio percepiscono per la presenza a sedute che non hanno luogo durante la
 
 sessione, diarie e rimborsi spese uguali a quelli dei deputati durante la sessione. I presidenti delle commissioni
-permanenti percepiscono in più un'indennità a titolo di presidenza di 1'000 franchi all'anno.
+permanenti percepiscono in più un'indennità a titolo di presidenza di 1 000 franchi all'anno.
 2 Per la partecipazione a sedute di commissioni al di fuori della sessione, il rimborso spese ammonta a 60 franchi. Se
 
 dopo la conclusione della seduta della commissione il domicilio non può essere raggiunto usando i mezzi di trasporto
@@ -936,8 +935,8 @@ Art.
 
 1 I membri della Commissione della gestione, che partecipano ad almeno due terzi delle sedute sull'arco di un anno di
 
-carica, hanno inoltre diritto ad un fisso di 4'000 franchi all'anno. II presidente percepisce in più un'indennità a titolo di
-presidenza di 1'000 franchi all'anno.
+carica, hanno inoltre diritto ad un fisso di 4 000 franchi all'anno. II presidente percepisce in più un'indennità a titolo di
+presidenza di 1 000 franchi all'anno.
 2 Per i rimborsi spese e viaggio dovuti a sedute è applicabile la regolamentazione vigente per le altre commissioni.
 
 Fanno eccezione i sopralluoghi e le ispezioni, per i quali vengono rimborsate le spese effettive.
@@ -956,7 +955,7 @@ Indennità
 diarie e gli stessi rimborsi spese e viaggio come per la partecipazione a sedute di commissioni al di fuori della sessione
 (articolo 41), al massimo però per una seduta ogni sessione. Il presidente della frazione trasmette la lista delle presenze
 al Dipartimento delle finanze e militare.
-2 Le frazioni ricevono inoltre annualmente un'indennità di base di 4'000 franchi e un'indennità di 300 franchi per ogni
+2 Le frazioni ricevono inoltre annualmente un'indennità di base di 4 000 franchi e un'indennità di 300 franchi per ogni
 
 membro della frazione. Anche i deputati al Gran Consiglio che non fanno parte di una frazione hanno diritto all'indennità
 di 300 franchi.
@@ -978,11 +977,11 @@ Luogo e orari delle sedute
 2 Il mattino del primo giorno della sessione è normalmente a disposizione per le sedute delle frazioni.
 3 Le sedute del Gran Consiglio durano di regola:
 
-–
+-
 
 il mattino dalle ore 8.15 alle 12.00
 
-–
+-
 
 il pomeriggio dalle ore 14.00 alle 18.00.
 
@@ -1085,6 +1084,7 @@ Prima della votazione finale su un progetto di legge il presidente deve chiedere
 seconda lettura. Se richiesta, una seconda lettura può essere decisa anche per le ordinanze. Nel caso di progetti
 importanti la commissione preparatoria esamina d'ufficio la questione di una seconda lettura e formula proposte
 all'indirizzo del Gran Consiglio.
+
 B.
 
 Proposte
@@ -1279,8 +1279,8 @@ non soddisfano i requisiti formali;
 b)
 
 l'oggetto dell'intervento è già stato discusso una volta nel corso del periodo di legislatura e la situazione non è
-
 cambiata nel frattempo;
+
 c)
 
 l'istanza non può essere oggetto di un intervento.
@@ -1377,7 +1377,6 @@ Ora delle domande
 Procedura
 
 1 Durante ogni sessione si tiene un'ora delle domande.
-
 2 Le domande al Governo devono essere inoltrate in forma scritta alla Segreteria del Gran Consiglio al più tardi una
 
 settimana prima dell'inizio della sessione. Quest'ultima le inoltra al Governo.
@@ -1475,11 +1474,11 @@ Preparazione delle elezioni
 
 1 La Conferenza dei presidenti procede ai chiarimenti necessari per l'occupazione delle cariche di cui all'articolo 36
 
-numeri 3 e 4 della Costituzione cantonale 8 .
+numeri 3 e 4 della Costituzione cantonale 9 .
+
 2 Di regola le proposte devono essere presentate alla Conferenza in forma scritta, al più tardi due mesi prima
 
 dell'elezione. Quale documentazione devono essere allegati un curriculum vitae del candidato, nonché indicazioni circa
-
 formazione, professione e idoneità specifica alla carica da occupare.
 3 La Conferenza dei presidenti è tenuta, mediante proprie indagini, inchieste e acquisizione di documentazione, a farsi
 
@@ -1526,7 +1525,7 @@ Art.
 Diritto applicabile
 
 Le questioni che non sono disciplinate nel regolamento organico del Gran Consiglio, si giudicano per analogia secondo
-le disposizioni della legge sull'esercizio dei diritti politici nel Cantone dei Grigioni.
+le disposizioni della legge sull'esercizio dei diritti politici nel Cantone dei Grigioni 10 .
 Art.
 
 81
@@ -1572,10 +1571,13 @@ Eccezioni
 Qualora un membro delle autorità, tenuto a prestare giuramento o promessa dinanzi al Gran Consiglio, non possa
 presentarsi, il presidente del Gran Consiglio lo farà giurare o promettere davanti a questa autorità al momento della sua
 entrata in carica.
+
 V.
-Art.
 
 Disposizioni finali
+
+Art.
+
 85
 
 Abrogazione del diritto previgente
@@ -1583,19 +1585,19 @@ Abrogazione del diritto previgente
 Con l'entrata in vigore del presente regolamento organico vengono abrogati i seguenti atti normativi:
 1.
 
-Regolamento organico del Gran Consiglio del 29 maggio 1956 9 ;
+Regolamento organico del Gran Consiglio del 29 maggio 1956 11 ;
 
 2.
 
-Ordinanza sulle indennità dei deputati e delle frazioni del Gran Consiglio del 31 maggio 1972 10 ;
+Ordinanza sulle indennità dei deputati e delle frazioni del Gran Consiglio del 31 maggio 1972 12 ;
 
 3.
 
-Regolamento per la Commissione di gestione del Gran Consiglio del 26 settembre 1994 11 ;
+Regolamento per la Commissione di gestione del Gran Consiglio del 26 settembre 1994 13 ;
 
 4.
 
-Regolamento per la Commissione di giustizia del Gran Consiglio del 5 ottobre 1998 12 .
+Regolamento per la Commissione di giustizia del Gran Consiglio del 5 ottobre 1998 14 .
 
 Art.
 
@@ -1631,24 +1633,32 @@ CSC 170.100
 
 7
 
-CSC 170.100
+Abrogazione giusta PGC 2005/2006, 1299; M del 7 mar. 2006; 1200; entrata in vigore il 1° gen. 2007
 
 8
 
-CSC 110.100
+CSC 170.100
 
 9
 
-aRB 67; AGS 1967, 358, AGS 1971, 12, AGS 1972, 6 e 116, nonché altre modifiche secondo indice AGS
+CSC 110.100
 
 10
 
-AGS 1972, 136, AGS 1974, 658 e altre modifiche secondo indice AGS
+CSC 150.100
 
 11
 
-AGS 1994, 3205
+aRB 67; AGS 1967, 358, AGS 1971, 12, AGS 1972, 6 e 116, nonché altre modifiche secondo indice AGS
 
 12
+
+AGS 1972, 136, AGS 1974, 658 e altre modifiche secondo indice AGS
+
+13
+
+AGS 1994, 3205
+
+14
 
 FUC 2000, 658 e AGS 2003, 1490
