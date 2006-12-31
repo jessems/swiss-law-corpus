@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/734"
 title: "Loi fédérale du 17 décembre 2004 sur la surveillance des entreprises d'assurance (Loi sur la surveillance des assurances, LSA)"
 short: "LSA"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/734/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-734-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/734/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-734-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la surveillance des entreprises d’assurance∗
 961.01
 
 (Loi sur la surveillance des assurances, LSA)
-du 17 décembre 2004 (Etat le 6 décembre 2005)
+du 17 décembre 2004 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 82, al. 1, 98, al. 3, 117, al. 1, et 122, al. 1, de la Constitution1,
@@ -50,9 +50,8 @@ d’assurance directe ou de réassurance;
 
 b.
 
-les entreprises d’assurance ayant leur siège social à l’étranger, pour leur
-activité en matière d’assurance en Suisse ou à partir de la Suisse, sous
-réserve de dispositions contraires de traités internationaux;
+les entreprises d’assurance ayant leur siège social à l’étranger, pour leur activité en matière d’assurance en Suisse ou à partir de la Suisse, sous réserve de
+dispositions contraires de traités internationaux;
 
 c.
 
@@ -145,8 +144,7 @@ surveillance étrangère compétente ou une attestation équivalente;
 
 d.
 
-des indications relatives à la dotation financière et à la constitution des
-réserves;
+des indications relatives à la dotation financière et à la constitution des réserves;
 
 e.
 
@@ -205,8 +203,7 @@ la prévision des coûts de développement de l’entreprise d’assurance;
 
 p.
 
-les bilans et les comptes de profits et pertes prévisionnels, pour les trois
-premiers exercices annuels;
+les bilans et les comptes de profits et pertes prévisionnels, pour les trois premiers exercices annuels;
 
 q.
 
@@ -426,9 +423,9 @@ Art. 16
 
 Provisions techniques
 
-1 L’entreprise d’assurance est tenue de constituer des provisions techniques suffisan-
+1 L’entreprise d’assurance est tenue de constituer des provisions techniques suffi-
 
-tes pour l’ensemble de ses activités.
+santes pour l’ensemble de ses activités.
 2 Le Conseil fédéral fixe les principes relatifs à la constitution des provisions techni-
 
 ques. Il peut charger l’autorité de surveillance de fixer les modalités concernant les
@@ -466,8 +463,7 @@ garantir.
 2 En cas de transfert d’un portefeuille d’assurance à une autre entreprise d’assurance,
 
 les biens affectés à la fortune liée ou des biens correspondants passent à l’entreprise
-d’assurance qui reprend le portefeuille, sauf décision contraire de l’autorité de
-surveillance.
+d’assurance qui reprend le portefeuille, sauf décision contraire de l’autorité de surveillance.
 Art. 20
 
 Dispositions en matière de fortune liée
@@ -815,8 +811,7 @@ Assurance-responsabilité civile pour véhicules automobiles
 
 L’entreprise d’assurance qui exploite la branche de l’assurance-responsabilité civile
 pour véhicules automobiles doit indiquer à l’autorité de surveillance le nom et
-l’adresse du représentant chargé du règlement des sinistres qu’elle désigne dans
-chaque Etat de l’Espace économique européen au sens de l’art. 79b de la loi du
+l’adresse du représentant chargé du règlement des sinistres qu’elle désigne dans chaque Etat de l’Espace économique européen au sens de l’art. 79b de la loi du
 19 décembre 1958 sur la circulation routière5.
 Art. 35
 
@@ -835,10 +830,9 @@ Assurance sur la vie
 
 technique d’intérêt pour les entreprises d’assurance qui pratiquent l’assurance
 directe individuelle ou collective sur la vie et doivent exécuter des contrats d’assurance sur la vie avec une garantie du taux d’intérêt.
-2 Les
+2 Les entreprises d’assurance qui pratiquent l’assurance directe individuelle ou col-
 
-entreprises d’assurance qui pratiquent l’assurance directe individuelle ou
-collective sur la vie et doivent exécuter des contrats d’assurance sur la vie avec une
+lective sur la vie et doivent exécuter des contrats d’assurance sur la vie avec une
 participation aux excédents doivent remettre aux assurés chaque année un décompte
 vérifiable de la participation aux excédents. Le décompte doit indiquer notamment
 les bases du calcul et les principes de distribution de la participation aux excédents.
@@ -938,9 +932,9 @@ c.
 
 les principes de la répartition de la participation aux excédents calculée.
 
-4 La participation aux excédents à comptabiliser s’élève à 90 % au moins de la
+4 La participation aux excédents à comptabiliser s’élève à 90 % au moins de la parti-
 
-participation aux excédents calculée sur la base prévue à l’al. 3, let. b.
+cipation aux excédents calculée sur la base prévue à l’al. 3, let. b.
 
 13
 
@@ -957,9 +951,8 @@ Art. 38
 Examen des tarifs soumis à approbation
 
 Au cours de la procédure d’approbation, l’autorité de surveillance examine, d’après
-les calculs de tarifs que lui présentent les entreprises d’assurance, si les primes
-prévues restent dans les limites qui garantissent, d’une part, la solvabilité des entreprises d’assurance et, d’autre part, la protection des assurés contre les abus.
-L’art. 33, al. 3, est réservé.
+les calculs de tarifs que lui présentent les entreprises d’assurance, si les primes prévues restent dans les limites qui garantissent, d’une part, la solvabilité des entreprises d’assurance et, d’autre part, la protection des assurés contre les abus. L’art. 33,
+al. 3, est réservé.
 Art. 39
 
 Prestations minimales
@@ -976,8 +969,7 @@ Art. 40
 
 Définition
 
-On entend par intermédiaire d’assurance toute personne qui, quelle que soit sa
-désignation, agit pour des entreprises d’assurance ou d’autres personnes en vue de la
+On entend par intermédiaire d’assurance toute personne qui, quelle que soit sa désignation, agit pour des entreprises d’assurance ou d’autres personnes en vue de la
 conclusion de contrats d’assurance ou conclut de tels contrats.
 Art. 41
 
@@ -1107,8 +1099,7 @@ elle veille à ce que le règlement des sinistres relevant de l’assurancerespo
 
 f.
 
-elle protège les assurés contre les abus commis par des entreprises
-d’assurance ou des intermédiaires;
+elle protège les assurés contre les abus commis par des entreprises d’assurance ou des intermédiaires;
 
 g.
 
@@ -1131,9 +1122,9 @@ Droit de contrôle et obligation de renseigner
 sion doivent fournir à l’autorité de surveillance toutes les informations nécessaires à
 son activité et lui présenter leurs livres et documents commerciaux. Les réviseurs ne
 sont pas soumis à l’obligation de garder le secret à l’égard de l’autorité de surveillance.
-3 La direction de l’entreprise d’assurance doit renseigner sans délai l’autorité de
+3 La direction de l’entreprise d’assurance doit renseigner sans délai l’autorité de sur-
 
-surveillance sur tout fait susceptible de la concerner.
+veillance sur tout fait susceptible de la concerner.
 4 Lorsqu’une entreprise d’assurance délègue des fonctions importantes à des person-
 
 nes physiques ou morales, l’obligation de renseigner s’applique aussi à ces personnes.
@@ -1172,7 +1163,9 @@ Financement de la surveillance des assurances
 1 L’autorité de surveillance perçoit des émoluments pour les décisions et les services
 
 qu’elle rend. Pour couvrir les coûts de la surveillance qui ne sont pas couverts par
-des émoluments, l’autorité de surveillance perçoit annuellement une taxe de surveillance auprès des entreprises d’assurance, des groupes d’assurance et des conglomérats d’assurance surveillés ainsi que des intermédiaires au sens de l’art. 43, al. 1.
+des émoluments, l’autorité de surveillance perçoit annuellement une taxe de surveillance auprès des entreprises d’assurance, des groupes d’assurance et des
+conglomérats d’assurance surveillés ainsi que des intermédiaires au sens de l’art. 43,
+al. 1.
 2 Les taxes de surveillance sont calculées sur la base des frais de l’exercice en fonc-
 
 tion du montant des primes encaissées par chaque entreprise d’assurance par rapport
@@ -1192,8 +1185,8 @@ Principe
 
 1 Si une entreprise d’assurance ou un intermédiaire ne se conforme pas aux disposi-
 
-tions de la présente loi ou d’une ordonnance, à des décisions de l’autorité de surveillance ou encore si les intérêts des assurés paraissent menacés d’une autre manière,
-l’autorité de surveillance prend les mesures conservatoires qui lui paraissent nécessaires pour sauvegarder les intérêts des assurés.
+tions de la présente loi ou d’une ordonnance, à des décisions de l’autorité de surveillance ou encore si les intérêts des assurés paraissent menacés d’une autre
+manière, l’autorité de surveillance prend les mesures conservatoires qui lui paraissent nécessaires pour sauvegarder les intérêts des assurés.
 2 Elle peut notamment:
 
 a.
@@ -1295,10 +1288,10 @@ b.
 soit accorder un sursis à l’entreprise d’assurance pour l’exécution de ses
 obligations et aux preneurs d’assurance pour le paiement de leurs primes.
 
-3 Pendant le sursis au paiement des primes, l’assurance ne peut être résiliée ou
+3 Pendant le sursis au paiement des primes, l’assurance ne peut être résiliée ou trans-
 
-transformée en une assurance libérée du paiement des primes qu’à la demande écrite
-du preneur d’assurance.
+formée en une assurance libérée du paiement des primes qu’à la demande écrite du
+preneur d’assurance.
 7
 8
 9
@@ -1333,8 +1326,7 @@ Exclusion des créances de tiers
 
 Pour une entreprise étrangère, un droit de gage est constitué, de par la loi, sur les
 biens affectés à la fortune liée et au cautionnement pour garantir les créances découlant des contrats d’assurance devant être garantis en vertu de la présente loi. Ces
-biens ne peuvent servir à couvrir les créances de tiers que si les prétentions des
-assurés ont été entièrement satisfaites.
+biens ne peuvent servir à couvrir les créances de tiers que si les prétentions des assurés ont été entièrement satisfaites.
 Art. 58
 
 For de la poursuite et réalisation forcée
@@ -1460,8 +1452,7 @@ preneur d’assurance a le droit de résilier le contrat d’assurance dans un d
 mois à partir de l’information individuelle.
 4 L’autorité de surveillance peut exclure le droit de résiliation lorsque, d’un point de
 
-vue économique, le transfert de portefeuille ne comporte pas de changement du
-partenaire contractuel pour le preneur d’assurance.
+vue économique, le transfert de portefeuille ne comporte pas de changement du partenaire contractuel pour le preneur d’assurance.
 Art. 63
 
 Publication
@@ -1566,8 +1557,7 @@ Art. 71
 
 Obligation de renseigner
 
-Les entreprises d’assurance qui font partie d’un groupe d’assurance sont toutes
-soumises à l’obligation de renseigner prévu à l’art. 47.
+Les entreprises d’assurance qui font partie d’un groupe d’assurance sont toutes soumises à l’obligation de renseigner prévu à l’art. 47.
 
 Section 2
 
@@ -1577,8 +1567,7 @@ Art. 72
 
 Conglomérat d’assurance
 
-Deux entreprises ou plus forment un conglomérat d’assurance si les conditions
-suivantes sont remplies:
+Deux entreprises ou plus forment un conglomérat d’assurance si les conditions suivantes sont remplies:
 
 22
 
@@ -1799,9 +1788,6 @@ remplit correctement son obligation de rendre compte à l’autorité de surveil
 de révision les autorités étrangères de surveillance des assurances et des marchés
 financiers lorsqu’elles effectuent des contrôles directs en Suisse. L’entreprise
 d’assurance concernée peut exiger d’être accompagnée.
-6 Sont considérées comme des succursales d’entreprises d’assurance au sens du
-
-présent article:
 
 25
 
@@ -1809,6 +1795,9 @@ présent article:
 
 Assurance privée
 
+6 Sont considérées comme des succursales d’entreprises d’assurance au sens du pré-
+
+sent article:
 a.
 
 les filiales, succursales et agences d’entreprises d’assurance;
@@ -1826,27 +1815,21 @@ directs ou pour l’entraide administrative par l’autorité de surveillance et
 8 Le Conseil fédéral peut régler dans des traités internationaux la collaboration avec
 
 des autorités de surveillance des marchés financiers étrangères.
-Art. 83
+Art. 8313
 
-Commission de recours
+Juridiction administrative
 
-1 La commission de recours en matière de surveillance des assurances privées statue
-
-en première instance sur les recours contre les décisions prises par l’autorité de
-surveillance en application de la présente loi et des autres actes législatifs en matière
-de surveillance des assurances.
-2 Ses décisions peuvent faire l’objet d’un recours de droit administratif devant le
-Tribunal fédéral.
-
+Le recours contre les décisions prises par l’autorité de surveillance est régi par les
+dispositions générales de la procédure fédérale.
 Art. 84
 
 Procédure
 
 1 Lorsqu’une décision sur des tarifs qui concernent des contrats d’assurance en cours
 
-est prise, celle-ci est annoncée dans la Feuille fédérale. La communication doit
-indiquer de manière sommaire l’objet et le contenu de la décision et vaut notification
-de celle-ci au sens de l’art. 36 de la loi fédérale du 20 décembre 1968 sur la procédure administrative13.
+est prise, celle-ci est annoncée dans la Feuille fédérale. La communication doit indiquer de manière sommaire l’objet et le contenu de la décision et vaut notification de
+celle-ci au sens de l’art. 36 de la loi fédérale du 20 décembre 1968 sur la procédure
+administrative14.
 2 Toute plainte doit être déposée dans les 30 jours suivant la communication de la
 
 décision.
@@ -1861,15 +1844,18 @@ Tribunaux
 d’assurance ou entre celles-ci et les assurés.
 2 Pour les contestations relatives aux assurances complémentaires à l’assurance-
 
-maladie sociale au sens de la loi fédérale du 18 mars 1994 sur l’assurance-maladie14,
+maladie sociale au sens de la loi fédérale du 18 mars 1994 sur l’assurance-maladie15,
 les cantons prévoient une procédure simple et rapide dans laquelle le juge établit
 d’office les faits et apprécie librement les preuves.
 
 13
 14
+15
 
 26
 
+Nouvelle teneur selon l’art. 52 de la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 RS 172.021
 RS 832.10
 
@@ -1884,7 +1870,7 @@ partie de ces frais.
 
 Chapitre 8
 
-Dispositions pénales
+Dispositions pénales16
 
 Art. 86
 
@@ -1916,7 +1902,7 @@ viole le devoir d’information prévu par l’art. 45;
 f.
 
 viole les règles de l’art. 79c, al. 1, de la loi fédérale du 19 décembre 1958 sur
-la circulation routière15 relatives au règlement des sinistres dans le secteur de
+la circulation routière17 relatives au règlement des sinistres dans le secteur de
 l’assurance-responsabilité civile pour véhicules automobiles;
 
 g.
@@ -1933,7 +1919,7 @@ contrevient à une décision rendue sous la menace de la peine prévue au prése
 plus.
 3 L’autorité de surveillance poursuit et juge ces contraventions selon la loi fédérale
 
-du 22 mars 1974 sur le droit pénal administratif16.
+du 22 mars 1974 sur le droit pénal administratif18.
 Art. 87
 
 Délits
@@ -1942,8 +1928,10 @@ Délits
 
 quiconque:
 
-15
 16
+
+17
+18
 
 a.
 
@@ -1954,11 +1942,9 @@ b.
 conclut des contrats d’assurance pour une entreprise d’assurance non autorisée à opérer en Suisse ou agit comme intermédiaire en vue de la conclusion
 de tels contrats;
 
-c.
-
-ne se fait pas inscrire dans le registre des intermédiaires d’assurance alors
-qu’il y est tenu ou exerce une activité d’intermédiaire d’assurance après
-avoir été radié du registre;
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
 RS 741.01
 RS 313.0
 
@@ -1967,6 +1953,12 @@ RS 313.0
 961.01
 
 Assurance privée
+
+c.
+
+ne se fait pas inscrire dans le registre des intermédiaires d’assurance alors
+qu’il y est tenu ou exerce une activité d’intermédiaire d’assurance après
+avoir été radié du registre;
 
 d.
 
@@ -2015,25 +2007,25 @@ en tant que réviseur, ne satisfait pas aux obligations prévues par les art. 29
 2 Si l’auteur agit par négligence, il est passible d’une amende de 100 000 francs au
 
 plus.
-3 Le juge peut prononcer, pour cinq ans au plus, l’interdiction d’exercer toute activi-
+3 Le juge peut prononcer, pour cinq ans au plus, l’interdiction d’exercer toute acti-
 
-té dirigeante dans une entreprise d’assurance soumise à la présente loi pour une
+vité dirigeante dans une entreprise d’assurance soumise à la présente loi pour une
 personne condamnée à l’emprisonnement. La durée d’exécution d’une peine ou
 d’une mesure privative de liberté n’est pas déduite de la durée de l’interdiction.
-L’art. 54 du code pénal17 est en outre applicable.
+L’art. 54 du code pénal19 est en outre applicable.
 4 Si les infractions sont commises dans une entreprise, les art. 6 et 7 de la loi fédé-
 
-rale du 22 mars 1974 sur le droit pénal administratif18 sont applicables.
+rale du 22 mars 1974 sur le droit pénal administratif20 sont applicables.
 5 La poursuite pénale et le jugement des infractions énumérées dans le présent article
 
 incombent aux cantons.
 
-17
-18
+19
+20
 
 28
 
-RS 311.0
+RS 311.0. Actuellement «les art. 67 et 67a».
 RS 313.0
 
 Loi sur la surveillance des assurances
@@ -2079,10 +2071,10 @@ dans les limites de celle-ci.
 2 Les premiers rapports à remettre dans les délais fixés à l’art. 25 sont ceux relatifs à
 
 l’exercice suivant l’année de la date d’entrée en vigueur de la présente loi.
-3 Les intermédiaires au sens de l’art. 43, al. 1, doivent s’annoncer à l’autorité de
+3 Les intermédiaires au sens de l’art. 43, al. 1, doivent s’annoncer à l’autorité de sur-
 
-surveillance dans le délai de six mois dès la date d’entrée en vigueur de la présente
-loi en vue de leur inscription dans le registre.
+veillance dans le délai de six mois dès la date d’entrée en vigueur de la présente loi
+en vue de leur inscription dans le registre.
 4 Le Conseil fédéral peut fixer un délai transitoire dans lequel les personnes visées
 
 aux art. 23, 28 et 44 doivent remplir les exigences requises de qualification professionnelle.
@@ -2119,11 +2111,11 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:19 1er janvier 2006
+Date de l’entrée en vigueur:21 1er janvier 2006
 art. 2, al. 2, let. c de la modification de la loi sur le blanchiment d’argent (ch. II 8 de l’annexe):
 ultérieurement
 
-19
+21
 
 30
 
@@ -2140,51 +2132,51 @@ I
 Les lois mentionnées ci-après sont abrogées:
 1.
 
-loi du 4 février 1919 sur les cautionnements20;
+loi du 4 février 1919 sur les cautionnements22;
 
 2.
 
 loi du 25 juin 1930 sur la garantie des obligations découlant d’assurances sur
-la vie21;
+la vie23;
 
 3.
 
-loi du 23 juin 1978 sur la surveillance des assurances22;
+loi du 23 juin 1978 sur la surveillance des assurances24;
 
 4.
 
-loi du 20 mars 1992 sur l’assurance dommage23;
+loi du 20 mars 1992 sur l’assurance dommage25;
 
 5.
 
-loi du 18 juin 1993 sur l’assurance-vie24.
+loi du 18 juin 1993 sur l’assurance-vie26.
 
 II
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-1. Code des obligations25
+1. Code des obligations27
 Art. 671, al. 6, et 860, al. 4
 Abrogés
 
 2. Loi du 25 juin 1976 sur une contribution à la prévention
-des accidents26
+des accidents28
 Art. 10
 ...
 
-20
-21
 22
-
 23
 24
+
 25
 26
+27
+28
 
 [RS 10 286; RO 1978 1836, 1992 2363, 1993 3209, 1995 1227]
 [RS 10 293; RO 1978 1836, 1992 288 2363, 1993 3211, 1995 1227]
 [RO 1978 1836, 1988 414, 1992 288 annexe ch. 66 733 disp. fin. art. 7 ch. 3 2363 annexe
 ch. 2, 1993 3204, 1995 1328 annexe ch. 2 3517 ch. I 12 5679, 2000 2355 annexe
-ch. 28, 29, 2003 232, 2004 1677 annexe ch. 4 2617 annexe ch. 12]
+ch. 28, 2003 232, 2004 1677 annexe ch. 4 2617 annexe ch. 12]
 [RO 1992 2363, 1993 3247]
 [RO 1993 3221, 2004 1677]
 RS 220
@@ -2197,19 +2189,19 @@ RS 741.81. La modification mentionnée ci-dessous est insérée dans ladite loi.
 Assurance privée
 
 3. Loi fédérale du 25 juin 1982 sur la prévoyance professionnelle
-vieillesse, survivants et invalidité27
+vieillesse, survivants et invalidité29
 Art. 68, al. 2
 Abrogé
 
-4. Loi fédérale du 18 mars 1994 sur l’assurance-maladie28
+4. Loi fédérale du 18 mars 1994 sur l’assurance-maladie30
 Art. 11, let. b
 ...
 
-5. Loi fédérale du 20 mars 1981 sur l’assurance-accidents29
+5. Loi fédérale du 20 mars 1981 sur l’assurance-accidents31
 Art. 68, al. 1, let. a
 ...
 
-6. Loi du 8 novembre 1934 sur les banques30
+6. Loi du 8 novembre 1934 sur les banques32
 Art. 3b à 3h
 ...
 Art. 3bis, al. 1bis
@@ -2217,10 +2209,10 @@ Art. 3bis, al. 1bis
 Dispositions transitoires de la modification du 17 décembre 2004
 ...
 
-27
-28
 29
 30
+31
+32
 
 32
 
@@ -2233,19 +2225,19 @@ Loi sur la surveillance des assurances
 
 961.01
 
-7. Loi du 24 mars 1995 sur les bourses31
+7. Loi du 24 mars 1995 sur les bourses33
 Art. 10, al. 5
 ...
 Art. 14
 ...
 
-8. Loi du 10 octobre 1997 sur le blanchiment d’argent32
+8. Loi du 10 octobre 1997 sur le blanchiment d’argent34
 Art. 2, al. 2, let. c et al. 3, let. d
 2 Sont réputés intermédiaires financiers:
 
 c.
 
-les entreprises d’assurance au sens de la loi du 17 décembre 2004 sur la surveillance des assurances (LSA)33 qui pratiquent l’assurance directe sur la vie
+les entreprises d’assurance au sens de la loi du 17 décembre 2004 sur la surveillance des assurances (LSA)35 qui pratiquent l’assurance directe sur la vie
 ou offrent ou distribuent des parts d’un fonds de placement, ainsi que les
 intermédiaires au sens de l’art. 43, al. 1, LSA.
 
@@ -2260,13 +2252,13 @@ Art. 13, al. 2
 Art. 14, al. 1
 ...
 
-31
-32
 33
+34
+35
 
 RS 954.1. Les modification mentionnées ci-dessous sont insérées dans ladite loi.
 RS 955.0. Les modification mentionnées ci-dessous sont insérées dans ladite loi,
-à l’exception de l’al. 2, al. 2, let. c dont l’entrée en vigueur sera fixée ultérieurement.
+à l’exception de l’art. 2, al. 2, let. c dont l’entrée en vigueur sera fixée ultérieurement.
 RS 961.01
 
 33
