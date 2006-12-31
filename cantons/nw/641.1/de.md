@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "641.1"
 title: "Gesetz über das Energiewesen"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/65022/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/65023/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12574"
 format: "pdf"
 ---
@@ -61,12 +61,10 @@ Direktion
 Der zuständigen Direktion obliegt die Aufsicht über die Energiefachstelle sowie die Erfüllung der weiteren ihr durch die
 Gesetzgebung zugewiesenen Aufgaben.
 Art. 5
-1
 
 Energiefachstelle
 
-Der Kanton führt eine Energiefachstelle.
-
+1 Der Kanton führt eine Energiefachstelle.
 2 Die Energiefachstelle berät Private und Behörden über die Möglichkeiten einer sparsamen und rationellen
 Energienutzung, über die Nutzung erneuerbarer Energien sowie über Vollzugsfragen und erfüllt die weiteren ihr durch
 die Gesetzgebung zugewiesenen Aufgaben. Sie kann zu diesem Zweck gemäss den Weisungen der zuständigen
@@ -76,8 +74,8 @@ Art. 6
 
 Gemeinderat
 
-1 Dem Gemeinderat obliegt der Vollzug der Energiebestimmungen, soweit nicht eine andere Instanz zuständig ist;
-der Vollzug erfolgt in der Regel im Rahmen des Baubewilligungsverfahrens.
+1 Dem Gemeinderat obliegt der Vollzug der Energiebestimmungen, soweit nicht eine andere Instanz zuständig ist; der
+Vollzug erfolgt in der Regel im Rahmen des Baubewilligungsverfahrens.
 2 Der Gemeinderat ist insbesondere zuständig für die Anordnung von Massnahmen gemäss Art. 7 und Bewilligungen
 gemäss Art. 10 Abs. 1.
 
@@ -89,9 +87,9 @@ Art. 7
 
 Gebäude
 
-1 Gebäude, die geheizt oder gekühlt werden, sind gemäss dem Stand der Energietechnik zu erstellen und ihre
-Anlagen sind derart zu betreiben und zu unterhalten, dass der Wärme- und Kältebedarf sowie die Emissionen von
-Schadstoffen möglichst gering sind.
+1 Gebäude, die geheizt oder gekühlt werden, sind gemäss dem Stand der Energietechnik zu erstellen und ihre Anlagen
+sind derart zu betreiben und zu unterhalten, dass der Wärme- und Kältebedarf sowie die Emissionen von Schadstoffen
+möglichst gering sind.
 2 Bei bestehenden Gebäuden und haustechnischen Anlagen sind diejenigen Teile den Anforderungen von Abs. 1
 anzupassen, die wesentlich geändert, umgenutzt oder erneuert werden.
 3 Massnahmen können nur soweit angeordnet werden, als sie technisch und betrieblich möglich und wirtschaftlich
@@ -99,8 +97,7 @@ tragbar sind. Überwiegende öffentliche Interessen sind zu wahren.
 
 Art. 8
 
-Bauten und Anlagen öffentlichrechtlicher
-Körperschaften
+Bauten und Anlagen öffentlichrechtlicher Körperschaften
 
 Die Vollzugsorgane der öffentlichrechtlichen Körperschaften fördern die sparsame, wirtschaftliche und umweltgerechte
 Verwendung von Energie in ihren Bauten und Anlagen.
@@ -116,17 +113,13 @@ vorschreiben, soweit es technisch möglich und wirtschaftlich tragbar ist.
 tatsächlichen Verbrauch abgerechnet werden.
 
 Art. 10
-1
 
 Bewilligungspflicht
 
-Beheizte Freiluft- und Hallenbäder bedürfen einer Bewilligung durch den Gemeinderat.
-
+1 Beheizte Freiluft- und Hallenbäder bedürfen einer Bewilligung durch den Gemeinderat.
 2 Ortsfeste elektrische Widerstandsheizungen sowie weitere gemäss Bundesrecht bewilligungspflichtige Anlagen
 bedürfen einer Bewilligung durch die Energiefachstelle.
-3
-
-Der Landrat kann bestimmte Anlagetypen von der Bewilligungspflicht gemäss Abs. 1 und 2 befreien.
+3 Der Landrat kann bestimmte Anlagetypen von der Bewilligungspflicht gemäss Abs. 1 und 2 befreien.
 
 Art. 11
 
@@ -147,14 +140,11 @@ Art. 13
 
 Übernahme von Energie
 
-1 Die Unternehmen der Energieversorgung sind zur Abnahme der von Eigenproduzenten umweltverträglich
-erzeugten Energie verpflichtet, sofern diese in einer für das Netz geeigneten Form angeboten wird.
-2
-
-Die Anschlussbedingungen richten sich nach Bundesrecht.
-
-3 Können sich Unternehmungen der Energieversorgung und Eigenproduzenten über die Anschlussbedingungen
-nicht einigen, setzt der Regierungsrat diese fest.
+1 Die Unternehmen der Energieversorgung sind zur Abnahme der von Eigenproduzenten umweltverträglich erzeugten
+Energie verpflichtet, sofern diese in einer für das Netz geeigneten Form angeboten wird.
+2 Die Anschlussbedingungen richten sich nach Bundesrecht.
+3 Können sich Unternehmungen der Energieversorgung und Eigenproduzenten über die Anschlussbedingungen nicht
+einigen, setzt der Regierungsrat diese fest.
 
 V.
 
@@ -166,10 +156,9 @@ Verfügungen der Energiefachstelle
 
 1 Gegen Verfügungen der Energiefachstelle kann binnen 20 Tagen nach erfolgter Zustellung bei der zuständigen
 Direktion Beschwerde erhoben werden.
+2 Entscheide der zuständigen Direktion können gemäss den Bestimmungen der Verwaltungsrechtspflegeverordnung
 
-Entscheide der zuständigen Direktion können gemäss den Bestimmungen der
-Verwaltungsrechtspflegeverordnung 3 beim Verwaltungsgericht mit Beschwerde angefochten werden.
-2
+3 beim Verwaltungsgericht mit Beschwerde angefochten werden.
 
 Art. 15
 
@@ -183,24 +172,20 @@ VOLLZUG
 
 Art. 16
 
-1.
-
 Vollzug
 
-1
+1 Der Landrat erlässt eine Vollziehungsverordnung.
+2 Er bestimmt insbesondere:
 
-Der Landrat erlässt eine Vollziehungsverordnung.
+1.
 
-2
-
-Er bestimmt insbesondere:
 den Geltungsbereich der energietechnischen Anforderungen an Bauten und Anlagen;
 
 2.
 
 die Anforderungen an technische Anlagen für den Wärmehaushalt in Berücksichtigung der Normen und
-Empfehlungen der Fachverbände;
 
+Empfehlungen der Fachverbände;
 3.
 
 die Anforderungen an Projekte für die Zusprechung von Förderungsbeiträgen;
@@ -229,24 +214,17 @@ Art. 19
 
 Strafbestimmungen
 
-1 Vorsätzliche und fahrlässige Widerhandlungen gegen Vorschriften dieses Gesetzes sowie gestützt darauf
-erlassene Ausführungsbestimmungen oder Verfügungen werden mit Haft oder Busse bis Fr. 10 000.- bestraft.
-2
-
-In besonders schweren Fällen und bei Rückfall kann auf Busse bis Fr. 40 000.- erkannt werden.
-
-3
-
-Versuch und Gehilfenschaft sind strafbar.
-
+1 Vorsätzliche und fahrlässige Widerhandlungen gegen Vorschriften dieses Gesetzes sowie gestützt darauf erlassene
+Ausführungsbestimmungen oder Verfügungen werden mit Busse 5 bestraft.
+2 In besonders schweren Fällen und bei Rückfall kann auf Busse bis Fr. 40000.– erkannt werden.
+3 Versuch und Gehilfenschaft sind strafbar.
 4 Anstelle einer juristischen Person, einer Kollektiv- oder einer Kommanditgesellschaft sind die natürlichen Personen
 strafbar, die für sie gehandelt haben oder hätten handeln sollen. Können diese nicht festgestellt werden, wird die
 juristische Person oder die Gesellschaft zur Bezahlung der Busse verurteilt.
-5
+5 Die Strafverfolgung verjährt nach drei Jahren.
 
 VII.
 
-Die Strafverfolgung verjährt nach drei Jahren.
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
 
 Art. 20
@@ -256,14 +234,12 @@ Anpassung an das revidierte Bundesrecht
 Der Landrat wird ermächtigt, Änderungen dieses Gesetzes vorzunehmen, die sich nach Inkrafttreten des neuen
 Energiegesetzes des Bundes zwingend ergeben.
 Art. 21
-1
 
 Anpassung bestehender Anlagen
 
-Die Anpassung bestehender Anlagen und Gebäude richtet sich nach Bundesrecht.
-
-2 Soweit die Fristen nicht durch Bundesrecht festgelegt sind, haben die erforderlichen Anpassungen bis spätestens
-31. Dezember 2001 zu erfolgen.
+1 Die Anpassung bestehender Anlagen und Gebäude richtet sich nach Bundesrecht.
+2 Soweit die Fristen nicht durch Bundesrecht festgelegt sind, haben die erforderlichen Anpassungen bis spätestens 31.
+Dezember 2001 zu erfolgen.
 3 Die Energiefachstelle kann in den bundesrechtlich vorgesehenen Fällen Fristerstreckungen und Ausnahmen
 bewilligen.
 
@@ -279,10 +255,26 @@ Rechtskraft
 
 1 Dieses Gesetz tritt nach erfolgter Annahme durch die Aktivbürger und nach dem Inkrafttreten der zugehörigen
 Vollziehungsverordnung in Kraft.
+2 Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
+3 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben.
+
+Endnoten
+1
+
+A 1996, 536; in Kraft seit 1. Januar 1997
+
 2
 
-Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
+NG 642.1
 
 3
 
-Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben.
+NG 265.1
+
+4
+
+NG 611.1
+
+5
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
