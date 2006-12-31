@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.100"
 title: "Arrêté concernant les subventions sur l'énergie"
 lang: "fr"
-version: "2006-08-16"
-source: "https://www.lexfind.ch/tolv/59081/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/59083/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11183"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Arrêté
 concernant les subventions sur l'énergie
 
 Etat au
-16 août 2006
+er
+1 janvier 2007
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 7, alinéa 2, lettre g, 28 et 51 de la loi cantonale sur l'énergie
@@ -71,17 +72,17 @@ chauffage au bois automatique avec réseaux de chaleur à distance.
 
 Les subventions, pour des installations de chauffage automatique au bois,
 sans réseau de chaleur à distance, pour des installations solaires et pour des
-bâtiments MINERGIE, sont réservées aux personnes physiques, y compris les
-PPE, et aux coopératives d'habitation.
+bâtiments MINERGIE et MINERGIE-P, sont réservées aux personnes
+physiques, y compris les PPE, et aux coopératives d'habitation.
 Objets
 subventionnés
 
 Art. 35) Peuvent bénéficier de subventions:
-a) les installations de chauffage au bois automatique assurant la base des
-besoins en chaleur avec réseau de chaleur à distance;
-b) les installations de chauffage au bois automatique assurant la base des
-besoins en chaleur, sans réseau de chaleur à distance, dans des bâtiments
-existants;
+a) les installations de chauffage au bois à alimentation automatique assurant
+la base des besoins en chaleur avec réseau de chaleur à distance;
+b) les installations de chauffage au bois à alimentation automatique assurant
+la base des besoins en chaleur, sans réseau de chaleur à distance, dans
+des bâtiments existants;
 FO 2004 No 68
 1)
 RSN 740.1
@@ -90,10 +91,11 @@ RSN 601.8
 3)
 RSN 601.80
 4)
-Teneur selon A du 28 novembre 2005 (FO 2005 N° 93)
+Teneur selon A du 28 novembre 2005 (FO 2005 N° 93) et A du 20 décembre 2006 (FO 2006
+N° 98)
 5)
-Teneur selon A du 28 novembre 2005 (FO 2005 N° 93) et A du 16 août 2006 (FO 2006 N°
-62)
+Teneur selon A du 28 novembre 2005 (FO 2005 N° 93), A du 16 août 2006 (FO 2006 N° 62)
+et A du 20 décembre 2006 (FO 2006 N° 98)
 
 1
 
@@ -101,7 +103,13 @@ Teneur selon A du 28 novembre 2005 (FO 2005 N° 93) et A du 16 août 2006 (FO 20
 c) les installations solaires thermiques destinées à la production d’eau chaude
 sanitaire et au chauffage de locaux, dans des bâtiments existants;
 d) les bâtiments neufs ou à transformer qui remplissent les critères du
-standard Minergie.
+standard MINERGIE-P;
+e) les bâtiments à transformer qui remplissent les critères du standard
+MINERGIE.
+2
+
+Sont considérés comme bâtiments existants, ceux dont le permis de
+construire a été octroyé avant le 1er janvier 2005.
 Conditions d'octroi
 
 Art. 4 1Les conditions générales sont fixées par des critères d'accès et des
@@ -155,9 +163,9 @@ exigés.
 
 Les dossiers incomplets ne seront pas traités.
 
-Promesses
+Promesse
 
-Art. 7 1Après examen,
+Art. 76) 1Après examen,
 subventionnement.
 
 le
@@ -184,12 +192,22 @@ Si un projet ne présente pas des caractéristiques optimales en matière
 d'énergie, le service peut refuser d'accorder la subvention.
 4
 
-Les promesses du service ne remplacent pas les autorisations de construire
-nécessaires qui doivent être demandées auprès des autorités compétentes.
+Si une nouvelle installation de chauffage au bois est prévue dans une zone
+d’énergie thermique de réseau, le service tient compte des conditions
+particulières et peut refuser la subvention.
 5
 
-Selon les disponibilités budgétaires de l'Etat, les tarifs peuvent être revus en
-tout temps.
+Si une nouvelle installation de chauffage au bois ou de capteurs solaires
+thermiques est prévue dans un bâtiment existant particulièrement mal isolé, le
+6)
+
+2
+
+Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
+
+740.100
+service peut refuser la subvention. L’indice de dépense d’énergie thermique
+mesuré du bâtiment est déterminant.
 Délais
 
 Art. 8 1Si les travaux ont commencé avant l'octroi de la promesse de
@@ -199,10 +217,6 @@ subventionnement par le service, le droit au subventionnement s'éteint.
 Le service peut toutefois tolérer le début des travaux s'il n'est pas possible
 d'attendre le résultat de l'examen du dossier sans de graves inconvénients.
 Ceci ne donne cependant aucun droit à la subvention requise.
-
-2
-
-740.100
 3
 
 Le requérant a le devoir d'avertir le service de la fin des travaux, au plus tard
@@ -278,6 +292,9 @@ Exécution
 Art. 11 Le Département de la gestion du territoire est chargé de l'exécution
 du présent arrêté.
 
+3
+
+740.100
 Entrée en vigueur
 et publication
 
@@ -292,19 +309,30 @@ Le présent arrêté entre en vigueur le 1er septembre 2004.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-3
+Disposition transitoire à la modification du 20 décembre 20067)
+Les demandes de subvention déjà enregistrées par le service, avant la date
+d’entrée en vigueur du présent arrêté, sont traitées conformément à l’ancien
+droit.
+
+7)
+
+4
+
+FO 2006 N° 98
 
 740.100
 ANNEXE
 PROGRAMME DE PROMOTION DU CANTON DE NEUCHÂTEL DANS LE
-6
-DOMAINE DE L'ENERGIE, VALABLE DES JANVIER 2006 )
+8
+DOMAINE DE L'ENERGIE, VALABLE DES JANVIER 2007 )
 SELON MODELE HARMONISE DES CANTONS
 BATIMENTS
 Critères
 d’accès
 
-Bâtiments neufs ET rénovés
+Uniquement habitation
+(catégories I et II selon SIA
+380/1)
 
 Exigences
 
@@ -312,13 +340,25 @@ Standard MINERGIE
 pour la catégorie de bâtiments
 correspondante
 
-Uniquement habitation
-(catégories I et II selon SIA
-380/1)
-
-Subventions Construction MINERGIE
+Subventions Constructions neuves
 aux
-propriétaires (Subvention globale pour
+MINERGIE-P et bâtiments
+propriétaires existants rénovés
+
+–
+
+Villas individuelles:
+7000 francs (forfait)
+
+–
+
+Villas jumelées ou en
+chaînettes:
+30 francs/m2 SRE
+2
+
+max. 180 m par unité
+d'habitation
 
 INSTALLATIONS
 Dans des bâtiments
@@ -329,69 +369,34 @@ Exigences sur les composants remplies
 garantie de performance SuisseEnergie…)
 Chauffage central automatique au bois
 jusqu’à 70 kW
-
-l'enveloppe ET les installations
-techniques du bâtiment)
-
 –
 –
 
-Nouv. inst. <20 kW: 4000 francs (forfait)
-Nouv. inst. >20 kW 1000 francs + 150 francs/kW
-
-–
+Nouv. inst. <20 kW: 3000 francs (forfait)
+Nouv. inst. >20 kW 1000 francs + 100 francs/kW
 
 –
 
 Remplacement:
 
-Villas individuelles:
-6.000 francs (forfait, neuf)
-10.000 francs (forfait,
-rénové)
-
-–
-
-Villas jumelées ou en
-chaînettes:
-24 francs/m2 SRE neuf
-2
-
-40 francs/m SRE rénové
-max. 180 m2 par unité
-d'habitation
-–
-
 Habitat collectif:
-24 francs/m2 SRE neuf
 2
 
-40 francs/m SRE rénové
+30 francs/m SRE
 max. 130 m2 par logement
-2
-
-max. 800 m par immeuble
+max. 800 m2 par immeuble
 Taxe d'attribution du label:
 offerte par le canton
 Les cas des lotissements sont
 réservés
 
-Facteurs
-cantonaux
-
-6)
-
-4
-
-Pour des réseaux de chaleur
-à distance
-
-400 francs + 60 francs/kW
+400 francs + 40 francs/kW
 
 2
 
 max. 50 W/m SRE pour bât. postérieur à 1980
-max. 70 W/m2 SRE pour bât. antérieur à 1980
+2
+max. 70 W/m SRE pour bât. antérieur à 1980
 Chauffage automatique au bois de plus de 70 kW
 –
 –
@@ -403,6 +408,11 @@ Remplacement:
 Réseau de chaleur à distance au bois
 –
 
+–
+
+Pour des réseaux de chaleur
+à distance
+
 Nouveaux ou
 extensions:
 
@@ -412,25 +422,29 @@ Capteurs solaires de 3 à 30 m2 de surface
 d’absorption
 –
 
-par installation:
+Habitat individuel:
 
-2200 francs (forfait)
+2000 francs (forfait)
 
-ou
-–
-–
 –
 
+Habitat collectif:
 2
-
-Capteurs tubulaires: 1000 francs + 250 francs/m
+Capteurs tubulaires: 1000 francs + 200 francs/m
 2
-Capteurs plats vitrés:1000 francs + 200 francs/m
+Capteurs plats vitrés:1000 francs + 150 francs/m
 Capteurs plats non
-vitrés,sélectifs:
-1000 francs + 150 francs/m2
-En cas de remplacement: 50% des valeurs,
-max. 8 m2 par unité d'habitation
+vitrés, sélectifs:
+1000 francs + 100 francs/m2
+2
+
+Max. 8m par unité d'habitation
+En cas de remplacement: 50% des valeurs.
+
+Facteurs
+cantonaux
+
+8)
 
 Dans le cadre du modèle de promotion harmonisé des cantons, le canton de Neuchâtel
 subventionne environ 20% des surcoûts par rapport à des systèmes conventionnels. Le
@@ -438,4 +452,6 @@ subventionne environ 20% des surcoûts par rapport à des systèmes conventionne
 subventions supérieures à 100.000 francs sont examinées indépendamment des tarifs
 ci-dessus.
 
-Teneur selon A du 28 novembre 2005 (FO 2005 N° 93)
+Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
+
+5
