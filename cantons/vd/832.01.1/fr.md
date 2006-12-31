@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "832.01.1"
 title: "RÈGLEMENT concernant la loi du 25 juin 1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2002-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f17e63e2-ba45-4f23-b35e-642e8253615f/html"
+version: "2007-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f1ebf14c-4c99-4d9b-9ad3-207b9a03211c/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19046"
 format: "portal-html"
 ---
@@ -48,28 +48,15 @@ arrête
 - c. de se conformer aux directives administratives émises par l'OCC ;
 - d. de désigner un seul répondant résidant dans le canton pour l'ensemble de leurs assurés du canton, qui représente l'assureur dans toutes ses relations avec l'OCC.
 
-###### Art. 3 Gestion de l'OCC (art. 4 loi)[^4] – a) Retraites Populaires
+###### Art. 3 Statut de l'OCC (art. 4 loi)[^4]
 
-<sup>1</sup> L'OCC est géré par les Retraites populaires (ci-après : les RP).
+<sup>1</sup> L'OCC est un office rattaché au Département de la santé et de l'action sociale et dépend du Service des assurances sociales et de l'hébergement. Il est placé sous la responsabilité d'un directeur.
 
-###### Art. 4 b) conseil d'administration des Retraites Populaires[^5]
+###### Art. 4 …[^5]
 
-<sup>1</sup> Les attributions du conseil d'administration des RP sont les suivantes:
+###### Art. 5 …[^6]
 
-- a. désigner le directeur de l'OCC;
-- b. déterminer et proposer au Conseil d'Etat le montant de l'indemnité de gérance;
-- c. adopter le budget, les rapports et les comptes de l'OCC et les soumettre au Conseil d'Etat pour approbation.
-
-###### Art. 5 c) direction de l'OCC[^6]
-
-<sup>1</sup> Le directeur général des RP et le directeur de l'OCC sont chargés de la direction de l'OCC. Leurs attributions sont les suivantes:
-
-- a. gérer l'OCC dans les limites fixées par la loi et le présent règlement;
-- b. régler les affaires courantes et exécuter les décisions de la commission de surveillance conformément au mode de représentation prévu par le règlement d'organisation des RP.
-
-###### Art. 6 d) personnel, matériel et locaux[^7]
-
-<sup>1</sup> Les RP mettent à disposition de l'OCC le personnel, le matériel et les locaux nécessaires.
+###### Art. 6 …[^7]
 
 ###### Art. 7 e) circulaires[^8]
 
@@ -86,7 +73,7 @@ arrête
 - c. décider des exceptions à l'obligation de s'assurer, sur requête des catégories de personnes qui remplissent les conditions posées par l'Ordonnance du 27 juin 1995 sur l'assurance-maladie (ci-après : OAMal) ;
 - d. statuer sur le droit au subside et ordonner le paiement des subsides en application de la loi ;
 - e. appliquer la procédure de recouvrement prévue par la loi ;
-- f. collaborer aux travaux menés par le département et le SASH en application de la loi et du présent règlement.
+- f. ...
 
 ###### Art. 9 …[^10]
 
@@ -98,23 +85,9 @@ arrête
 
 ## Chapitre III ...
 
-###### Art. 11 Commission de surveillance de l'OCC (art. 5 loi)[^12]
+###### Art. 11 …[^12]
 
-<sup>1</sup> L'OCC est placé sous la surveillance d'une commission composée :
-
-- du chef du SASH qui en assume la présidence;
-- de deux membres du conseil d'administration des RP, nommés par le conseil;
-- d'un membre représentant la Fédération vaudoise des assureurs-maladie, non lié professionnellement à un assureur.
-
-<sup>2</sup> Le directeur général des RP et le directeur de l'OCC assistent aux séances avec voix consultatives.
-
-###### Art. 12 Attributions[^13]
-
-<sup>1</sup> Les attributions de la commission de surveillance sont les suivantes:
-
-- a. prendre connaissance des données budgétaires et comptables des assureurs en rapport avec les subsides versés;
-- b. établir annuellement, à l'intention du Conseil d'Etat, un rapport général de gestion auquel sont joints les éventuels rapports spéciaux concernant les diverses tâches de l'OCC;
-- c. désigner le représentant de l'OCC au sein des commissions touchant à l'assurance-maladie.
+###### Art. 12 …[^13]
 
 ## Chapitre IV Affiliation, dispenses et données statistiques
 
@@ -190,11 +163,11 @@ arrête
 
 ###### Art. 18 Couple[^26]
 
-<sup>1</sup> L'on entend par couple, les conjoints et les personnes qui vivent durablement en ménage commun. Sont assimilés aux couples, les célibataires, veuves, veufs, divorcées, divorcés qui ont un ou plusieurs enfants mineurs, en apprentissage ou aux études et dont ils assument l'entretien complet.
+<sup>1</sup> L'on entend par couple, les conjoints, les partenaires enregistrés et les personnes qui vivent durablement en ménage commun. Sont assimilés aux couples, les célibataires, veuves, veufs, divorcées, divorcés qui ont un ou plusieurs enfants mineurs, en apprentissage ou aux études et dont ils assument l'entretien complet.
 
 ###### Art. 19 Conjoint et enfants[^27]
 
-<sup>1</sup> Pour le conjoint qui n'est pas contribuable distinct, le revenu déterminant est celui des époux vivant en ménage commun. Toutefois, pour les enfants au sens de l'article 11, alinéa 2 de la loi qui, à raison de leur propre gain régulier ou de leur fortune, paient un impôt conformément à la loi sur les impôts directs cantonaux, et dont la famille a elle-même droit au subside, le revenu déterminant est celui qui résulte de leur propre taxation.
+<sup>1</sup> Pour le conjoint ou le partenaire enregistré qui n'est pas contribuable distinct, le revenu déterminant est celui des époux ou des partenaires enregistrés vivant en ménage commun. Toutefois, pour les enfants au sens de l'article 11, alinéa 2 de la loi qui, à raison de leur propre gain régulier ou de leur fortune, paient un impôt conformément à la loi sur les impôts directs cantonaux, et dont la famille a elle-même droit au subside, le revenu déterminant est celui qui résulte de leur propre taxation.
 
 ###### Art. 20 Subside aux enfants (art. 11, al. 2 loi)[^28]
 
@@ -241,23 +214,37 @@ P est le coefficient de progressivité de la courbe.
 
 Revenu déterminant = revenu déterminant applicable au requérant.
 
-Pour les enfants : Voir formule 3
+Pour les enfants :
+
+Si le revenu déterminant du ménage auquel appartient l'enfant est inférieur ou égal à C3, le subside est maximum et vaut F3.
+
+Si le revenu déterminant du ménage auquel appartient l'enfant est supérieur à C3 et inférieur ou égal à A3, le subside est déterminé par la formule : Voir formule 3
+
+Si le revenu déterminant du ménage auquel appartient l'enfant est supérieur à A3 et inférieur ou égal à B3, le subside est déterminé par la formule : Voir formule 4
+
+Si le revenu déterminant du ménage auquel appartient l'enfant est supérieur à B3, aucun subside n'est accordé.
 
 Paramètres :
 
-E3 est le subside minimum pour un enfant,
+E3 est le subside minimum pour un enfant lorsque le revenu déterminant est inférieur ou égal à A3,
 
 F3 est le subside maximum pour un enfant,
 
-C3 est la limite inférieure de revenu déterminant du ménage auquel appartient l'enfant, au-dessous duquel le subside est maximum,
+C3 est la limite inférieure de revenu déterminant, au-dessous de laquelle le subside est maximum,
 
-A3 est la limite supérieure de revenu déterminant du ménage auquel appartient l'enfant, à partir duquel l'assuré ne bénéficie plus de subside,
+A3 est une limite intermédiaire de revenu déterminant,
 
-P est le coefficient de progressivité de la courbe.
+P est le coefficient de progressivité de la courbe pour la formule qui s'applique lorsque le revenu déterminant est inférieur ou égal à A3,
+
+G3 est le subside minimum pour un enfant lorsque le revenu déterminant est supérieur à A3,
+
+B3 est la limite supérieure de revenu à partir de laquelle l'assuré ne bénéficie plus de subside,
+
+Q est un coefficient qui détermine la progressivité de la courbe pour la formule qui s'applique lorsque le revenu déterminant est supérieur à A3.
 
 Revenu déterminant = revenu déterminant du ménage auquel appartient l'enfant.
 
-Pour les personnes seules âgées de 19 à 25 ans : Voir formule 4
+Pour les personnes seules âgées de 19 à 25 ans : Voir formule 5
 
 Paramètres :
 
@@ -273,7 +260,7 @@ P est le coefficient de progressivité de la courbe.
 
 Revenu déterminant = revenu déterminant applicable au requérant.
 
-Pour les personnes âgées de 19 à 25 ans vivant en famille (couples, avec ou sans enfant(s) et personnes seules avec enfant(s)) : Voir formule 5
+Pour les personnes âgées de 19 à 25 ans vivant en famille (couples, avec ou sans enfant(s) et personnes seules avec enfant(s)) : Voir formule 6
 
 Paramètres :
 
@@ -288,6 +275,52 @@ A5 est la limite supérieure de revenu déterminant applicable à un jeune adult
 P est le coefficient de progressivité de la courbe.
 
 Revenu déterminant = revenu déterminant applicable au requérant.
+
+Pour les jeunes adultes en formation, âgés de 19 à 25 ans vivant seuls : Voir formule 7
+
+Paramètres :
+
+E6 est le subside minimum pour un jeune adulte en formation vivant seul,
+
+F6 est le subside maximum pour un jeune adulte en formation vivant seul,
+
+C6 est la limite inférieure de revenu déterminant pour un jeune adulte en formation vivant seul au-dessous de laquelle le subside est maximum,
+
+A6 est la limite supérieure de revenu déterminant pour un jeune adulte en formation vivant seul, à partir de laquelle l'assuré ne bénéficie plus de subside,
+
+P est le coefficient de progressivité de la courbe,
+
+Revenu déterminant = revenu déterminant du requérant.
+
+Pour les jeunes adultes en formation âgés de 19 à 25 ans vivant en famille :
+
+Si le revenu déterminant du ménage auquel appartient le jeune adulte en formation vivant en famille est inférieur ou égal à C7, le subside est maximum et vaut F7.
+
+Si le revenu déterminant du ménage auquel appartient le jeune adulte en formation vivant en famille est supérieur à C7 et inférieur ou égal à A7, le subside est déterminé par la formule : Voir formule 8
+
+Si le revenu déterminant du ménage auquel appartient le jeune adulte en formation vivant en famille est supérieur à A7 et inférieur ou égal à B7, le subside est déterminé par la formule : Voir formule 9
+
+Si le revenu déterminant du ménage auquel appartient le jeune adulte en formation vivant en famille est supérieur à B7, aucun subside n'est accordé.
+
+Paramètres :
+
+E7 est le subside minimum pour un jeune adulte en formation vivant en famille lorsque le revenu déterminant est inférieur ou égal à A7,
+
+F7 est le subside maximum pour un jeune adulte en formation vivant en famille,
+
+C7 est la limite inférieure de revenu déterminant, au-dessous de laquelle le subside est maximum,
+
+A7 est une limite intermédiaire de revenu déterminant,
+
+P est le coefficient de progressivité de la courbe pour la formule qui s'applique lorsque le revenu déterminant est inférieur ou égal à A7,
+
+G7 est le subside minimum pour un jeune adulte en formation vivant en famille lorsque le revenu déterminant est supérieur à A7,
+
+B7 est la limite supérieure de revenu à partir de laquelle l'assuré ne bénéficie plus de subside,
+
+Q est un coefficient qui détermine la progressivité de la courbe pour la formule qui s'applique lorsque le revenu déterminant est supérieur à A7,
+
+Revenu déterminant = le revenu déterminant applicable au requérant.
 
 [Bild]
 
@@ -309,6 +342,22 @@ Revenu déterminant = revenu déterminant applicable au requérant.
 
 832.01.1.formule5.jpg
 
+[Bild]
+
+832.01.1.formule6.jpg
+
+[Bild]
+
+832.01.1.formule7.jpg
+
+[Bild]
+
+832.01.1.formule8.jpg
+
+[Bild]
+
+832.01.1.formule9.jpg
+
 ###### Art. 22
 
 <sup>1</sup> Le montant du subside ne peut être supérieur à la prime exigée par l'assureur.
@@ -320,7 +369,7 @@ Revenu déterminant = revenu déterminant applicable au requérant.
 <sup>2</sup> L'OCC peut s'écarter du revenu déterminant lorsque la situation financière réelle du requérant s'écarte de 20% ou plus de celui-ci, notamment :
 
 - a. lorsqu'un assuré est au chômage,
-- b. lors du décès du conjoint,
+- b. lors du décès du conjoint ou du partenaire enregistré,
 - c. lors de la fin ou du début d'une activité lucrative,
 - d. lors d'une taxation fiscale intermédiaire,
 - e. lorsque, nonobstant la taxation fiscale, la situation réelle de l'assuré ne répond pas aux critères de condition économique modeste fixés par l'article 17.
@@ -331,9 +380,7 @@ Revenu déterminant = revenu déterminant applicable au requérant.
 
 <sup>2</sup> Passé ce délai, le subside intégral est limité à la prime cantonale de référence prévue par l'article 17 de la loi.
 
-###### Art. 24 Période de subside (art. 11, al. 4 loi)[^32]
-
-<sup>1</sup> La période de subside s'étend sur les deux ans qui suivent la période fiscale de référence.
+###### Art. 24 …[^32]
 
 ## Chapitre III Octroi des subsides
 
