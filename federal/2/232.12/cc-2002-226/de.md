@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/226"
 title: "Bundesgesetz vom 5. Oktober 2001 über den Schutz von Design (Designgesetz, DesG)"
 short: "DesG"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-226-20050101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-226-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 232.12
 
 (Designgesetz, DesG)
-vom 5. Oktober 2001 (Stand am 21. Dezember 2004)
+vom 5. Oktober 2001 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 122 und 123 der Bundesverfassung1,
@@ -285,9 +285,9 @@ Frist zur Behebung dieses Mangels.
 2 Innert der vom Institut gesetzten Frist ist zudem die vorgesehene Gebühr für die
 
 erste Schutzperiode zu bezahlen.
-3 Wird ein flächenhaftes Design (Muster) hinterlegt und ist der Aufschub der Veröf-
+3 Wird ein flächenhaftes Design (Muster) hinterlegt und ist der Aufschub der Ver-
 
-fentlichung nach Artikel 26 beantragt worden, so kann an Stelle der Abbildung ein
+öffentlichung nach Artikel 26 beantragt worden, so kann an Stelle der Abbildung ein
 Exemplar des Designs eingereicht werden. Soll der Designschutz nach Ablauf eines
 Aufschubs aufrechterhalten werden, so ist dem Institut vorab eine zur Reproduktion
 geeignete Abbildung des Designs nachzureichen.
@@ -401,9 +401,9 @@ Aufschub der Veröffentlichung
 
 um höchstens 30 Monate, vom Hinterlegungs- oder Prioritätsdatum an gerechnet,
 aufgeschoben wird.
-2 Während des Aufschubs kann die Rechtsinhaberin jederzeit die sofortige Veröf-
+2 Während des Aufschubs kann die Rechtsinhaberin jederzeit die sofortige Ver-
 
-fentlichung verlangen.
+öffentlichung verlangen.
 3 Das Institut hält das hinterlegte Design bis zum Ablauf des Aufschubs geheim. Die
 
 Geheimhaltung ist unbefristet, wenn die Hinterlegung vor Ablauf des Aufschubs
@@ -415,9 +415,9 @@ Elektronischer Behördenverkehr
 1 Der Bundesrat kann das Institut ermächtigen, die elektronische Kommunikation im
 
 Rahmen der allgemeinen Bestimmungen der Bundesrechtspflege zu regeln.
-2 Das Aktenheft und die Akten können in elektronischer Form geführt und aufbe-
+2 Das Aktenheft und die Akten können in elektronischer Form geführt und auf-
 
-wahrt werden.
+bewahrt werden.
 3 Das Register kann in elektronischer Form geführt werden.
 4 Das Institut kann seine Datenbestände insbesondere im elektronischen Abrufver-
 
@@ -530,10 +530,8 @@ SR 232.148
 
 Designgesetz
 
-2. Abschnitt: Beschwerde an die Rekurskommission
+2. Abschnitt:9 ...
 Art. 32
-Verfügungen des Instituts können mit Beschwerde an die Rekurskommission für
-geistiges Eigentum weitergezogen werden.
 
 3. Abschnitt: Zivilrechtlicher Schutz
 Art. 33
@@ -579,12 +577,14 @@ die beklagte Partei zu verpflichten, Herkunft und Umfang der in ihrem
 Besitz befindlichen, widerrechtlich hergestellten Gegenstände anzugeben
 und Adressaten sowie Umfang einer Weitergabe an gewerbliche Abnehmerinnen und Abnehmer zu nennen.
 
-2 Vorbehalten bleiben die Klagen nach dem Obligationenrecht9 auf Schadenersatz,
-
+2 Vorbehalten bleiben die Klagen nach dem Obligationenrecht10 auf Schadenersatz,
 auf Genugtuung sowie auf Herausgabe eines Gewinns entsprechend den Bestimmungen über die Geschäftsführung ohne Auftrag.
 
 9
+10
 
+Aufgehoben durch Anhang Ziff. 22 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 SR 220
 
 9
@@ -607,7 +607,7 @@ Art. 36
 
 Einziehung im Zivilverfahren
 
-Das Gericht kann die Einziehung und Verwertung oder Vernichtung10 der widerrechtlich hergestellten Gegenstände oder der vorwiegend zu ihrer Herstellung dienenden Einrichtungen, Geräte und sonstigen Mittel anordnen.
+Das Gericht kann die Einziehung und Verwertung oder Vernichtung11 der widerrechtlich hergestellten Gegenstände oder der vorwiegend zu ihrer Herstellung dienenden Einrichtungen, Geräte und sonstigen Mittel anordnen.
 Art. 37
 
 Einzige kantonale Instanz
@@ -626,7 +626,7 @@ leicht wieder gutzumachender Nachteil droht, so kann sie die Anordnung vorsorgli
 
 rung, zur Ermittlung der Herkunft widerrechtlich hergestellter Gegenstände, zur
 Wahrung des bestehenden Zustands oder zur vorläufigen Vollstreckung von Unterlassungs- und Beseitigungsansprüchen anordnet.
-3 Im Übrigen gelten die Artikel 28c–28f des Zivilgesetzbuches11 sinngemäss.
+3 Im Übrigen gelten die Artikel 28c–28f des Zivilgesetzbuches12 sinngemäss.
 4 Artikel 35 Absatz 4 gilt sinngemäss.
 
 Art. 39
@@ -642,8 +642,8 @@ Mitteilung des Urteils
 
 Das Gericht teilt ein rechtskräftiges Urteil, welches die Änderung einer Eintragung
 im Register bewirkt, dem Institut mit.
-10
 11
+12
 
 10
 
@@ -684,7 +684,7 @@ Art. 42
 Widerhandlung in Geschäftsbetrieben
 
 Bei Widerhandlungen in Geschäftsbetrieben durch Untergebene, Beauftragte oder
-Vertreter gelten die Artikel 6 und 7 des Bundesgesetzes vom 22. März 197412 über
+Vertreter gelten die Artikel 6 und 7 des Bundesgesetzes vom 22. März 197413 über
 das Verwaltungsstrafrecht.
 Art. 43
 
@@ -711,7 +711,7 @@ Strafverfolgung
 
 Die Strafverfolgung ist Sache der Kantone.
 
-12
+13
 
 SR 313.0
 
@@ -800,7 +800,8 @@ Art. 52
 
 1 Eingetragene Muster und Modelle unterstehen ab dem Inkrafttreten dieses Geset-
 
-zes dem neuen Recht. Mit dem Gesuch um Verlängerung für eine vierte Schutzperiode ist dem Institut eine zur Reproduktion geeignete Abbildung des Designs einzureichen.
+zes dem neuen Recht. Mit dem Gesuch um Verlängerung für eine vierte Schutzperiode ist dem Institut eine zur Reproduktion geeignete Abbildung des Designs
+einzureichen.
 2 Beim Inkrafttreten dieses Gesetzes bereits hinterlegte, aber noch nicht eingetragene
 
 Muster und Modelle unterstehen bis zum Zeitpunkt der Eintragung dem bisherigen
@@ -819,9 +820,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 200213
+Datum des Inkrafttretens: 1. Juli 200214
 
-13
+14
 
 BRB vom 8. März 2002 (AS 2002 1468)
 
@@ -836,27 +837,27 @@ Anhang
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Das Bundesgesetz vom 30. März 190014 betreffend die gewerblichen Muster und
+Das Bundesgesetz vom 30. März 190015 betreffend die gewerblichen Muster und
 Modelle wird aufgehoben.
 II
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-1. Obligationenrecht15
+1. Obligationenrecht16
 Art. 332
 ...
 Art. 332a
 Aufgehoben
 
-2. Bundesgesetz vom 24. März 199516 über Statut und Aufgaben
+2. Bundesgesetz vom 24. März 199517 über Statut und Aufgaben
 des Eidgenössischen Instituts für Geistiges Eigentum
 Ingress
 ...
 Art. 2 Abs. 1 Bst. a
 ...
 
-14
 15
 16
+17
 
 14
 
@@ -869,13 +870,13 @@ Designgesetz
 
 232.12
 
-3. Markenschutzgesetz vom 28. August 199217
+3. Markenschutzgesetz vom 28. August 199218
 Ingress
 ...
 Art. 38 Abs. 3
 ...
 
-4. Patentgesetz vom 25. Juni 195418
+4. Patentgesetz vom 25. Juni 195419
 Ingress
 ...
 Art. 29 Abs. 3
@@ -883,8 +884,8 @@ Betrifft nur den französischen und den italienischen Text.
 Art. 61 Abs. 3
 ...
 
-17
 18
+19
 
 SR 232.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 SR 232.14. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.

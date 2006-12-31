@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/226"
 title: "Legge federale del 5 ottobre 2001 sulla protezione del design (Legge sul design, LDes)"
 short: "LDes"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-226-20050101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-226-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione del design
 232.12
 
 (Legge sul design, LDes)
-del 5 ottobre 2001 (Stato 21 dicembre 2004)
+del 5 ottobre 2001 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 122 e 123 della Costituzione federale1;
@@ -135,8 +135,7 @@ registrato.
 
 2
 
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC –
-RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 
 232.12
 
@@ -317,22 +316,6 @@ Effetto del deposito
 Il deposito crea la presunzione della novità e dell’originalità del design nonché del
 diritto al deposito.
 
-4
-5
-6
-
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC –
-RU 1974 1051].
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC –
-RU 1974 1051].
-RS 0.232.121.3
-
-5
-
-232.12
-
-Proprietà industriale
-
 Sezione 2: Priorità
 Art. 22
 
@@ -341,6 +324,20 @@ Condizioni ed effetti della priorità
 1 Se un design è stato oggetto di un primo deposito regolare, effettuato o esplicante i
 
 suoi effetti in un altro Stato firmatario della Convenzione d’Unione di Parigi del
+4
+5
+6
+
+Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+RS 0.232.121.3
+
+5
+
+232.12
+
+Proprietà industriale
+
 20 marzo 18837 per la protezione della proprietà industriale, il depositante8 o il suo
 successore in diritto possono rivendicare la data del primo deposito per depositare lo
 stesso design in Svizzera, a condizione che il deposito in Svizzera avvenga entro sei
@@ -382,22 +379,6 @@ motivo d’esclusione secondo l’articolo 4 lettere a, d o e.
 4 Nel registro sono inoltre iscritte tutte le modificazioni relative al diritto di design o
 
 agli aventi diritto. Il Consiglio federale può prevedere l’iscrizione di ulteriori indicazioni, come restrizioni della libertà di disporre decise da giudici o da autorità preposte alle procedure esecutive.
-7
-8
-9
-
-6
-
-RS 0.232.01/.04
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC –
-RU 1974 1051].
-Nuovo testo giusta il n. 5 dell’all. alla L del 19 dic. 2003 sulla firma elettronica, in vigore
-dal 1° gen. 2005 (RS 943.03).
-
-232.12
-
-Legge sul design
-
 Art. 25
 
 Pubblicazione
@@ -406,6 +387,21 @@ Pubblicazione
 
 l’ordinanza e una riproduzione del design depositato.
 2 L’Istituto designa l’organo di pubblicazione.
+
+7
+8
+9
+
+6
+
+RS 0.232.01/.04
+Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+Nuovo testo giusta il n. 5 dell’all. alla L del 19 dic. 2003 sulla firma elettronica, in vigore
+dal 1° gen. 2005 (RS 943.03).
+
+232.12
+
+Legge sul design
 
 Art. 26
 
@@ -457,25 +453,15 @@ vi si oppongono segreti di fabbricazione o di affari o altri interessi preponder
 titolo eccezionale il fascicolo può essere consultato prima dell’iscrizione a
 condizione che questo non abbia effetti sulle condizioni e sull’estensione della
 protezione (art. 2–17). Il Consiglio federale disciplina i dettagli.
-
-10
-11
-
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC –
-RU 1974 1051].
-Introdotto dal n. 5 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal
-1° gen. 2005 (RS 943.03).
-
-7
-
-232.12
 Art. 28
-
-Proprietà industriale
 
 Cancellazione della registrazione
 
 L’Istituto cancella del tutto o in parte la registrazione se:
+
+10
+11
+
 a.
 
 il titolare del diritto ne chiede la cancellazione;
@@ -487,6 +473,15 @@ la registrazione non viene rinnovata;
 c.
 
 gli emolumenti previsti non vengono pagati;
+Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+Introdotto dal n. 5 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal
+1° gen. 2005 (RS 943.03).
+
+7
+
+232.12
+
+Proprietà industriale
 
 d.
 
@@ -522,28 +517,28 @@ Art. 31
 te14 o il titolare del diritto può chiedere per scritto all’Istituto il proseguimento della
 procedura.
 2 La domanda deve essere presentata entro due mesi dal momento in cui si è avuto
-conoscenza dell’inosservanza del termine, ma al massimo entro sei mesi dalla sca-
+conoscenza dell’inosservanza del termine, ma al massimo entro sei mesi dalla scadenza del termine non osservato. Entro detti termini, il depositante15 o il titolare del
+diritto deve inoltre aver compiuto integralmente l’atto omesso e pagato l’emolumento per il proseguimento della procedura.
+3 L’accettazione della domanda di proseguimento della procedura da parte dell’Isti-
+
+tuto ripristina la situazione che si sarebbe avuta compiendo l’atto per tempo.
 
 12
 13
 14
+15
 
 8
 
 RS 0.232.121.1/.2
 RS 232.148
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC –
-RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 
 232.12
 
 Legge sul design
 
-denza del termine non osservato. Entro detti termini, il depositante15 o il titolare del
-diritto deve inoltre aver compiuto integralmente l’atto omesso e pagato l’emolumento per il proseguimento della procedura.
-3 L’accettazione della domanda di proseguimento della procedura da parte dell’Isti-
-
-tuto ripristina la situazione che si sarebbe avuta compiendo l’atto per tempo.
 4 Il proseguimento della procedura è escluso in caso di inosservanza dei termini:
 
 a.
@@ -554,9 +549,8 @@ b.
 
 per rivendicare una priorità.
 
-Sezione 2: Ricorso davanti alla Commissione di ricorso
+Sezione 2:16 ...
 Art. 32
-Le decisioni dell’Istituto possono essere impugnate con ricorso davanti alla Commissione di ricorso in materia di proprietà intellettuale.
 
 Sezione 3: Diritto civile
 Art. 33
@@ -589,18 +583,6 @@ Azione d’esecuzione di una prestazione
 1 Il titolare del diritto, che è leso o rischia di essere leso nel suo diritto, può chiedere
 
 al giudice di:
-
-15
-
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC –
-RU 1974 1051].
-
-9
-
-232.12
-
-Proprietà industriale
-
 a.
 
 proibire una lesione imminente;
@@ -615,8 +597,19 @@ obbligare la parte convenuta a indicare la provenienza e l’entità degli ogget
 in suo possesso prodotti illecitamente nonché i destinatari e l’entità delle
 loro ulteriori forniture ad acquirenti commerciali.
 
-2 Sono fatte salve le azioni secondo il Codice delle obbligazioni16 volte al risarcimento del danno, alla riparazione del torto morale, nonché alla consegna dell’utile
+2 Sono fatte salve le azioni secondo il Codice delle obbligazioni17 volte al risarcimento del danno, alla riparazione del torto morale, nonché alla consegna dell’utile
 secondo le disposizioni della gestione d’affari senza mandato.
+16
+
+Abrogata dal n. 22 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
+
+9
+
+232.12
+
+Proprietà industriale
+
 3 L’azione
 
 d’esecuzione di una prestazione può essere promossa soltanto dopo
@@ -624,7 +617,7 @@ l’iscrizione del design nel registro. Un danno può essere fatto valere con ef
 retroattivo al momento in cui la parte convenuta ha avuto conoscenza del contenuto
 della domanda di registrazione.
 
-4 Chi dispone di una licenza esclusiva17 è legittimato in proprio all’azione indipendentemente dal fatto che la licenza sia iscritta nel registro, sempre che il contratto di
+4 Chi dispone di una licenza esclusiva18 è legittimato in proprio all’azione indipendentemente dal fatto che la licenza sia iscritta nel registro, sempre che il contratto di
 licenza non lo escluda espressamente. Tutti i titolari di una licenza possono intervenire in un’azione per contraffazione per far valere il danno da essi subìto.
 
 Art. 36
@@ -652,23 +645,8 @@ chiedere al giudice di ordinare provvedimenti cautelari.
 prove, per indagare sull’origine degli oggetti prodotti illecitamente, per il mantenimento dello stato di fatto o per l’esecuzione a titolo cautelativo di pretese di cessazione o di divieto della turbativa.
 3 Sono inoltre applicabili per analogia gli articoli 28c-28f del Codice civile sviz-
 
-zero18.
+zero19.
 4 L’articolo 35 capoverso 4 è applicabile per analogia.
-
-16
-17
-18
-
-10
-
-RS 220
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC –
-RU 1974 1051].
-RS 210
-
-232.12
-
-Legge sul design
 
 Art. 39
 
@@ -682,6 +660,19 @@ Comunicazione delle sentenze
 
 Il giudice comunica all’Istituto le sentenze cresciute in giudicato che implicano la
 modifica di un’iscrizione nel registro.
+17
+18
+19
+
+10
+
+RS 220
+Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+RS 210
+
+232.12
+
+Legge sul design
 
 Sezione 4: Diritto penale
 Art. 41
@@ -714,7 +705,7 @@ Art. 42
 Infrazioni commesse nell’azienda
 
 Ai dipendenti, mandatari o rappresentanti che commettono infrazioni nell’azienda
-sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 197419 sul diritto
+sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 197420 sul diritto
 penale amministrativo.
 Art. 43
 
@@ -729,16 +720,7 @@ diritto di design, il giudice può fissare un termine adeguato per farle valere 
 procedimento civile.
 3 Durante la sospensione del procedimento è sospesa anche la prescrizione.
 
-19
-
-RS 313.0
-
-11
-
-232.12
 Art. 44
-
-Proprietà industriale
 
 Confisca nella procedura penale
 
@@ -750,6 +732,16 @@ Art. 45
 Perseguimento penale
 
 Il perseguimento penale compete ai Cantoni.
+
+20
+
+RS 313.0
+
+11
+
+232.12
+
+Proprietà industriale
 
 Sezione 5: Intervento dell’Amministrazione delle dogane
 Art. 46
@@ -779,7 +771,7 @@ di cui dispone e che sono necessarie per la decisione dell’Amministrazione del
 dogane; fornisce tra l’altro una descrizione esatta degli oggetti.
 3 L’Amministrazione delle dogane decide definitivamente in merito alla domanda.
 
-Può riscuotere una tassa20 a copertura delle spese amministrative.
+Può riscuotere una tassa21 a copertura delle spese amministrative.
 Art. 48
 
 Trattenuta degli oggetti
@@ -792,18 +784,6 @@ illecitamente, l’Amministrazione delle dogane lo comunica al richiedente.
 
 feriali a contare dal momento della comunicazione secondo il capoverso 1, affinché
 il richiedente possa ottenere provvedimenti cautelari.
-
-20
-
-12
-
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC –
-RU 1974 1051].
-
-232.12
-
-Legge sul design
-
 3 In
 
 casi motivati, l’Amministrazione delle dogane può trattenere gli oggetti in
@@ -819,6 +799,16 @@ parte del richiedente.
 2 Il richiedente deve risarcire il danno causato dalla trattenuta degli oggetti, se i
 
 provvedimenti cautelari non sono ordinati oppure si rivelano ingiustificati.
+
+21
+
+12
+
+Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+
+232.12
+
+Legge sul design
 
 Capitolo 4: Disposizioni finali
 Art. 50
@@ -856,8 +846,9 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 200221
-21
+Data dell’entrata in vigore: 1° luglio 200222
+
+22
 
 DCF dell’ 8 mar. 2002 (RU 2002 1468)
 
@@ -872,46 +863,46 @@ Allegato
 
 Abrogazione e modifica del diritto vigente
 I
-La legge federale del 30 marzo 190022 sui disegni e modelli industriali è abrogata.
+La legge federale del 30 marzo 190023 sui disegni e modelli industriali è abrogata.
 II
 Le leggi federali qui appresso sono modificate come segue:
 
-1. Codice delle obbligazioni 23
+1. Codice delle obbligazioni 24
 Art. 332
 ...
 Art. 332a
 Abrogato
 
-2. Legge federale del 24 marzo 199524 sullo statuto e sui compiti
+2. Legge federale del 24 marzo 199525 sullo statuto e sui compiti
 dell’Istituto federale della proprietà intellettuale
 Ingresso
 ...
 Art. 2 cpv. 1 lett. a
 ...
 
-22
 23
 24
+25
 
 14
 
 [CS 2 857; RU 1956 872, 1962 479, 1988 1776 all. n. I lett. f, 1992 288 all. n. 9,
 1995 1784 5050 all. n. 3]
-RS 220. Le modificazioni qui appresso sono inserite nella LF menzionata.
-RS 172.010.31. Le modificazioni qui appresso sono inserite nella LF menzionata.
+RS 220. Le modifiche qui appresso sono inserite nella LF menzionata.
+RS 172.010.31. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 Legge sul design
 
 232.12
 
-3. Legge federale del 28 agosto 199225 sulla protezione dei marchi e
+3. Legge federale del 28 agosto 199226 sulla protezione dei marchi e
 delle indicazioni di provenienza
 Ingresso
 ...
 Art. 38 Abs. 3
 ...
 
-4. Legge federale del 25 giugno 195426 sui brevetti d’invenzione
+4. Legge federale del 25 giugno 195427 sui brevetti d’invenzione
 Ingresso
 ...
 Art. 29 cpv. 3
@@ -919,11 +910,11 @@ Art. 29 cpv. 3
 Art. 61 cpv. 3
 ...
 
-25
 26
+27
 
-RS 232.11. Le modificazioni qui appresso sono inserite nella LF menzionata.
-RS 232.14. Le modificazioni qui appresso sono inserite nella LF menzionata.
+RS 232.11. Le modifiche qui appresso sono inserite nella LF menzionata.
+RS 232.14. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 15
 
