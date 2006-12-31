@@ -4,8 +4,8 @@ sr: "861"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/31"
 title: "Legge federale del 4 ottobre 2002 sugli aiuti finanziari per la custodia di bambini complementare alla famiglia (LACust)"
 lang: "it"
-version: "2003-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/31/20030201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-31-20030201-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/31/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-31-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ complementare alla famiglia
 
 861
 
-del 4 ottobre 2002 (Stato 28 gennaio 2003)
+del 4 ottobre 2002 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 116 capoverso 1 della Costituzione federale1;
@@ -71,9 +71,9 @@ FF 2002 3808
 
 861
 
-Art. 3
-
 Protezione della famiglia
+
+Art. 3
 
 Condizioni
 
@@ -114,10 +114,12 @@ Mezzi a disposizione
 
 necessari per gli aiuti finanziari.
 2 Il personale e le spese necessarie all’attuazione della presente legge sono finanziati
-con i mezzi previsti nel capoverso 1.
-3 Se gli aiuti chiesti superano i mezzi a disposizione, il Dipartimento federale
-dell’interno stabilisce un ordine di priorità, cercando per quanto possibile di ripartirli equamente tra le regioni.
 
+con i mezzi previsti nel capoverso 1.
+3 Se gli aiuti chiesti superano i mezzi a disposizione, il Dipartimento federale del-
+
+l’interno stabilisce un ordine di priorità, cercando per quanto possibile di ripartirli
+equamente tra le regioni.
 Art. 5
 
 Calcolo e durata degli aiuti finanziari
@@ -127,7 +129,7 @@ Calcolo e durata degli aiuti finanziari
 gestione, ma non possono eccedere 5000 franchi per posto e per anno.
 2 Sono accordati per tre anni al massimo.
 
-Sezione 3: Procedura e protezione giuridica
+Sezione 3: Procedura4
 Art. 6
 
 Domanda di aiuti finanziari e decisione
@@ -136,25 +138,26 @@ Domanda di aiuti finanziari e decisione
 
 assicurazioni sociali (Ufficio).
 2 Le domande di aiuti finanziari per le strutture di custodia collettiva diurna e di
+
 custodia parascolastica devono essere indirizzate all’Ufficio prima dell’apertura
 della struttura o dell’aumento dell’offerta.
-3 L’Ufficio statuisce sulla domanda dopo aver sentito l’autorità competente del
-Cantone.
+4
 
 2
 
+Nuovo testo giusta il n. 121 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+
 Custodia di bambini complementare alla famiglia. Aiuti finanziari - LF
 
-Art. 7
+3 L’Ufficio
 
 861
 
-Protezione giuridica
+statuisce sulla domanda dopo aver sentito l’autorità competente del
 
-1 La protezione giuridica si basa sulle disposizioni generali concernenti l’organizza-
-
-zione giudiziaria.
-2 È escluso il ricorso al Consiglio federale.
+Cantone.
+Art. 75
 
 Sezione 4: Valutazione
 Art. 8
@@ -174,12 +177,14 @@ Referendum, durata di validità ed entrata in vigore
 2 La sua durata di validità è di otto anni.
 3 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° febbraio 20034
+Data dell’entrata in vigore: 1° febbraio 20036
 
-4
+5
+6
 
-DCF del 9 dic. 2002 (RU 2003 231). La presente legge ha effetto solo fino al 31 gennaio
-2011.
+Abrogato dal n. 121 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, con effetto dal 1° gen. 2007 (RS 173.32).
+DCF del 9 dic. 2002 (RU 2003 231). La presente L ha effetto fino al 31 gen. 2011.
 
 3
 
