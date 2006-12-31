@@ -4,8 +4,8 @@ sr: "946.206.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/354"
 title: "Ordonnance du 18 mai 2004 sur la confiscation des avoirs et ressources économiques irakiens gelés et leur transfert au Fonds de développement pour l'Irak"
 lang: "fr"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/354/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-354-20040701-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/354/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-354-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur la confiscation des avoirs et
 ressources économiques irakiens gelés et leur transfert
 au Fonds de développement pour l’Irak
-du 18 mai 2004 (Etat le 15 juin 2004)
+du 18 mai 2004 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -53,18 +53,20 @@ Exceptions
 Le DFE peut, après avoir consulté les offices compétents du Département fédéral
 des affaires étrangères et du Département fédéral des finances autoriser des exceptions afin de prévenir des cas de rigueur. Les demandes y relatives sont à présenter
 au DFE dans le délai prévu à l’art. 2, al. 2.
-Art. 4
+Art. 43
 
 Recours
 
-Les décisions de confiscation du DFE peuvent faire objet d’un recours de droit
-administratif au Tribunal fédéral.
-
+Les décisions de confiscation du DFE peuvent faire l'objet d’un recours au Tribunal
+administratif fédéral.
 RO 2004 2873
 1
 RS 101
 2
 RS 946.206
+3
+Nouvelle teneur selon le ch. II 109 de l'O du 8 nov. 2006 portant adaptation d'ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
 
 1
 

@@ -4,8 +4,8 @@ sr: "946.206.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/354"
 title: "Verordnung vom 18. Mai 2004 über die Einziehung eingefrorener irakischer Gelder und wirtschaftlicher Ressourcen und deren Überweisung an den Development Fund for Iraq"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/354/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-354-20040701-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/354/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-354-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über die Einziehung eingefrorener irakischer Gelder
 und wirtschaftlicher Ressourcen und deren Überweisung
 an den Development Fund for Iraq
-vom 18. Mai 2004 (Stand am 15. Juni 2004)
+vom 18. Mai 2004 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
@@ -47,14 +47,7 @@ Art. 3
 Ausnahmen
 
 Das EVD kann nach Rücksprache mit den zuständigen Stellen des Eidgenössischen
-Departementes für auswärtige Angelegenheiten und des Eidgenössischen Finanzdepartementes zur Vermeidung von Härtefällen Ausnahmen gewähren. Entsprechende
-Gesuche sind innerhalb der Frist nach Artikel 2 Absatz 2 dem EVD einzureichen.
-Art. 4
-
-Beschwerde
-
-Einziehungsverfügungen des EVD unterliegen der Verwaltungsgerichtsbeschwerde
-an das Bundesgericht.
+Departementes für auswärtige Angelegenheiten und des Eidgenössischen Finanzdepartementes zur Vermeidung von Härtefällen Ausnahmen gewähren. Entsprechende Gesuche sind innerhalb der Frist nach Artikel 2 Absatz 2 dem EVD einzureichen.
 
 AS 2004 2873
 1
@@ -65,9 +58,14 @@ SR 946.206
 1
 
 946.206.1
-Art. 5
+Art. 43
 
 Aussenhandel
+
+Beschwerde
+
+Einziehungsverfügungen des EVD unterliegen der Beschwerde an das Bundesverwaltungsgericht.
+Art. 5
 
 Überweisung an den Development Fund for Iraq
 
@@ -79,4 +77,10 @@ Inkrafttreten und Geltungsdauer
 
 Diese Verordnung tritt am 1. Juli 2004 in Kraft und gilt bis zum 30. Juni 2007.
 
+3
+
 2
+
+Fassung gemäss Ziff. II 109 der V vom 8. Nov. 2006 über die Anpassung von
+Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege,
+in Kraft seit 1. Jan. 2007 (AS 2006 4705).

@@ -4,8 +4,8 @@ sr: "946.206.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/354"
 title: "Ordinanza del 18 maggio 2004 concernente la confisca degli averi e delle risorse economiche iracheni congelati e il loro trasferimento al Development Fund for Iraq"
 lang: "it"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/354/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-354-20040701-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/354/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-354-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 concernente la confisca degli averi
 e delle risorse economiche iracheni congelati
 e il loro trasferimento al Development Fund for Iraq
-del 18 maggio 2004 (Stato 15 giugno 2004)
+del 18 maggio 2004 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1,
@@ -51,18 +51,20 @@ D’intesa con gli uffici competenti del Dipartimento federale degli affari este
 Dipartimento delle finanze, il DFE può autorizzare eccezioni se servono a prevenire
 casi di rigore. Le relative domande vanno presentate al DFE entro il termine previsto
 dall’articolo 2 capoverso 2.
-Art. 4
+Art. 43
 
 Ricorso
 
-Le decisioni di confisca del DFE possono essere impugnate mediante ricorso di
-diritto amministrativo al Tribunale federale.
+I ricorsi contro le decisioni di confisca del DFE sono impugnabili davanti al Tribunale amministrativo federale.
 
 RU 2004 2873
 1
 RS 101
 2
 RS 946.206
+3
+Nuovo testo giusta il n. II 109 dell'O dell'8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 
 1
 
