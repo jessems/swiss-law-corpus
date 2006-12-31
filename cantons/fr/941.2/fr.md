@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "941.2"
 title: "Gesetz über die Reklamen"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/25766/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/25767/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5681"
 format: "pdf"
 ---
@@ -105,10 +105,17 @@ Dérogations
 sont réservées.
 IV. Obligations du bénéficiaire
 Art. 7
+
 Obligation d’entretien
-1 Les installations servant de support à la réclame et les réclames ellesmêmes doivent être maintenues en bon état par leur bénéficiaire.
+
+1 Les installations servant de support à la réclame et les réclames elles-
+
+mêmes doivent être maintenues en bon état par leur bénéficiaire.
+
 2 Est considéré comme bénéficiaire le propriétaire de l’installation ou, à
+
 défaut d’installation, la personne intéressée à la réclame.
+
 Art. 8
 Réclames temporaires
 Les réclames faites pour un temps déterminé doivent être enlevées ou
@@ -134,10 +141,12 @@ sur la circulation routière pour autoriser l’utilisation de haut-parleurs
 lorsque la publicité se fait en une même tournée dans plusieurs districts.
 Art. 10
 b) Communes
-1 Le préfet peut déléguer aux communes les compétences qui lui sont
+Le préfet peut déléguer aux communes les compétences qui lui sont
 dévolues par les articles 9, 13 et 18 al. 2.
 2 L’arrêté préfectoral de délégation doit être publié dans la Feuille
 officielle du canton de Fribourg.
+1
+
 Art. 11
 Procédure
 1 La demande est adressée par écrit à l’autorité compétente.
@@ -179,7 +188,7 @@ conformément au code de procédure et de juridiction administrative.
 VI. Dispositions pénales
 Art. 16
 Contraventions
-1 Sera puni d’une amende de 20 francs à 2000 francs celui qui :
+1 Sera puni d’une amende de 50 francs à 2000 francs celui qui :
 a) fait, utilise ou modifie une réclame sans avoir obtenu l’autorisation
 requise ;
 b) viole une interdiction de réclame.
@@ -210,6 +219,7 @@ Réclames – L
 
 concernant la suppression ou l’adaptation des anciennes réclames routières
 sont réservées.
+
 Art. 19
 Abrogations
 Sont abrogés :
@@ -222,15 +232,19 @@ La loi du 12 novembre 1981 d’application de la législation fédérale sur la
 circulation routière est modifiée comme suit :
 ...
 Art. 21
+
 Exécution et entrée en vigueur
+
 1 La Direction en charge de la signalisation routière et des réclames 1) est
+
 chargée de l’exécution de cette loi.
 2 Le Conseil d’Etat fixe la date de son entrée en vigueur. 2)
 1) Actuellement :
 
+constructions.
+
 Direction de l’aménagement, de l’environnement et des
 
-constructions.
 2) Date d'entrée en vigueur : 1er avril 1987 (ACE 10.3.1987).
 
 6
