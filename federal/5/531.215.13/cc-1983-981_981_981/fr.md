@@ -4,8 +4,8 @@ sr: "531.215.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/981_981_981"
 title: "Ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires d'huiles et de graisses comestibles ainsi que de leurs matières premières et produits semi-fabriqués"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/981_981_981/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-981_981_981-20050201-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/981_981_981/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-981_981_981-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur la constitution de réserves obligatoires d’huiles
 et de graisses comestibles ainsi que de leurs matières
 premières et produits semi-fabriqués
-du 6 juillet 1983 (Etat le 1er février 2005)
+du 6 juillet 1983 (Etat le 2 août 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 8, 27, 52 et 55 de la loi sur l’approvisionnement du pays1;2
@@ -40,14 +40,14 @@ ex 1104.3011/3039
 1205. 1023/1024, 1053/1054,
 9023/9024, 9053/9054
 1206.0023/0024, 0053/0054
-1207. 1023/1024
-2023/2024
-3023/3024
+1207. 2023/2024
 4023/4024
 5023/5024
-6023/6024
 9114/9115
 9923/9924
+9933/9934
+9943/9944
+9953/9954
 9994/9995
 
 Désignation de la marchandise
@@ -69,14 +69,14 @@ décortiquées
 – graines de navette ou de colza, même à faible teneur en
 acide érucique
 – graines de tournesol, même décortiquées
-– noix et amandes de palmiste
 – graines de coton
-– graines de ricin
 – graines de sésame
 – graines de moutarde
-– graines de carthame
 – graines d’œillette ou de pavot
 – graines de karité
+– noix et amandes de palmiste
+– graines de ricin
+– graines de carthame
 – autres graines et fruits oléagineux
 
 RO 1983 981
@@ -122,9 +122,9 @@ ex 1513.1190, 1918, 1919,
 ex 1514. 1190, 1991, 1999, 9190,
 9991, 9999
 ex 1515. 1190, 1991, 1999, 2190,
-2991, 2999, 3091, 3099, 4091,
-4099, 5019, 5091, 5099, 9013,
-9018, 9019, 9028, 9029, 9098,
+2991, 2999, 3091, 3099, 5019,
+5091, 5099, 9013, 9018, 9019,
+9028, 9029, 9038, 9039, 9098,
 9099
 ex 1516.1091, 1099,
 2093, 2098
@@ -199,10 +199,11 @@ autres que les graisses et huiles alimentaires et leurs
 fractions du no 1516, pour l’alimentation humaine.4
 
 2 La réservesuisse est compétente pour octroyer des permis d’importation.5 Il agit
-sur mandat de l’Office fédéral pour l’approvisionnement économique du pays (Office fédéral).
-3 Le Département fédéral de l’économie6 (DFE7) désigne, après entente avec le Dé-
+sur mandat de l’Office fédéral pour l’approvisionnement économique du pays
+(Office fédéral).
+3 Le Département fédéral de l’économie6 (DFE7) désigne, après entente avec le
 
-partement fédéral des finances (DFF), les marchandises qui au sens de la présente
+Département fédéral des finances (DFF), les marchandises qui au sens de la présente
 ordonnance sont considérées comme matières premières et produits semi-fabriqués
 pour la fabrication d’huiles et de graisses comestibles.
 4 Les quantités de marchandises n’excédant pas 20 kilos brut ou 20 litres peuvent
@@ -216,14 +217,8 @@ Art. 210
 Procédure d’autorisation
 
 Des permis d’importation généraux sont octroyés.
-Art. 311
 
-Conditions dont dépend l’octroi des permis
-
-1 L’octroi de permis d’importation généraux est subordonné à la conclusion et à
-
-l’exécution d’un contrat aux termes duquel l’importateur s’engage à constituer à
-l’intérieur du territoire douanier suisse, pour la durée du contrat, une réserve obli4
+4
 
 5
 6
@@ -231,15 +226,14 @@ l’intérieur du territoire douanier suisse, pour la durée du contrat, une ré
 8
 9
 10
-11
 
 Nouvelle teneur selon le ch. I de l’O du 17 mai 1995 (RO 1995 1801). Mis à jour selon
-l’art. 3 ch. 1 de l’O du 25 oct. 1995 (RO 1995 4932), le le ch. 3 de l’annexe à l’O
-du 3 juillet 2001 (RO 2001 2091) et le ch. 1 de l'annexe à l'O du 22 déc. 2004
+l’art. 3 ch. 1 de l’O du 25 oct. 1995 (RO 1995 4932), le ch. 3 de l’annexe à l’O
+du 3 juillet 2001 (RO 2001 2091), le ch. 1 de l’annexe à l’O du 22 déc. 2004
 sur la modification du tarif des douanes annexé à la loi sur le tarif des douanes
 ainsi que d’autres actes législatifs en relation avec l’accord du 26 octobre 2004
-entre la Suisse et la CE sur les produits agricoles transformés, en vigueur depuis le
-1er fév. 2005 (RO 2005 503).
+entre la Suisse et la CE sur les produits agricoles transformés (RO 2005 503) et le ch. II 1
+de l’annexe 4 à l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2995).
 Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 2 juillet 2003 sur les préparatifs en
 matière d’approvisionnement économique du pays (RS 531.12).
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
@@ -249,16 +243,20 @@ Nouvelle teneur selon le ch. I 3 de l’O du 7 déc. 1998 (RO 1999 303).
 Introduit par le ch. I 3 de l’O du 7 déc. 1998 (RO 1999 303).
 Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juillet 1995
 (RO 1995 1801).
-Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juillet 1995
-(RO 1995 1801).
 
 3
 
 531.215.13
+Art. 311
 
 Défense économique
 
-gatoire de ces marchandises et à participer au renouvellement des réserves obligatoires de la Confédération.
+Conditions dont dépend l’octroi des permis
+
+1 L’octroi de permis d’importation généraux est subordonné à la conclusion et à
+
+l’exécution d’un contrat aux termes duquel l’importateur s’engage à constituer à
+l’intérieur du territoire douanier suisse, pour la durée du contrat, une réserve obligatoire de ces marchandises et à participer au renouvellement des réserves obligatoires de la Confédération.
 2 Des permis généraux pour l’importation de faibles quantités ou de marchandises
 
 non soumises au stockage obligatoire (art. 5) peuvent être octroyés si l’importateur
@@ -268,8 +266,9 @@ Art. 412
 Retrait et refus de permis d’importation généraux
 
 L’Office fédéral peut, de son propre chef ou sur proposition de la réservesuisse, retirer ou refuser des permis d’importation généraux à un importateur lorsque celui-ci
-enfreint ou ne remplit pas les conditions liées à l’octroi du permis d’importation général, qu’elles concernent les réserves obligatoires ou l’exemption de l’obligation de
-constituer de telles réserves.
+enfreint ou ne remplit pas les conditions liées à l’octroi du permis d’importation
+général, qu’elles concernent les réserves obligatoires ou l’exemption de l’obligation
+de constituer de telles réserves.
 Art. 5
 
 Volume et qualité des réserves obligatoires
@@ -292,19 +291,15 @@ Les modalités applicables à la constitution des réserves obligatoires sont r�
 des contrats de teneur uniforme conclus entre l’Office fédéral et les propriétaires des
 réserves obligatoires.
 Art. 713
-Art. 8
 
-Obligation de déclarer
-
-Le propriétaire de la réserve obligatoire est tenu, conformément aux instructions du
-DFE, de déclarer périodiquement la totalité de ses réserves (réserves obligatoires et
-stocks constitués sur une base volontaire) comprenant des marchandises mentionnées à l’art. 1.
-
+11
 12
 13
 
 4
 
+Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juillet 1995
+(RO 1995 1801).
 Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 2 juillet 2003 sur les préparatifs en
 matière d’approvisionnement économique du pays (RS 531.12).
 Abrogé par le ch. I de l’O du 17 mai 1995 (RO 1995 1801).
@@ -312,9 +307,16 @@ Abrogé par le ch. I de l’O du 17 mai 1995 (RO 1995 1801).
 Réserves obligatoires d’huiles et graisses comestibles
 ainsi que de leurs matières premières et produits semi-fabriqués
 
-Art. 9
+Art. 8
 
 531.215.13
+
+Obligation de déclarer
+
+Le propriétaire de la réserve obligatoire est tenu, conformément aux instructions du
+DFE, de déclarer périodiquement la totalité de ses réserves (réserves obligatoires et
+stocks constitués sur une base volontaire) comprenant des marchandises mentionnées à l’art. 1.
+Art. 9
 
 Dispositions finales
 

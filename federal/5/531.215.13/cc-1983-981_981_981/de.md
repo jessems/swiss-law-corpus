@@ -4,8 +4,8 @@ sr: "531.215.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/981_981_981"
 title: "Verordnung vom 6. Juli 1983 über die Pflichtlagerhaltung von Speiseölen und Speisefetten sowie ihrer Rohstoffe und Halbfabrikate"
 lang: "de"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/981_981_981/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-981_981_981-20050201-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/981_981_981/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-981_981_981-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ und Halbfabrikate
 
 531.215.13
 
-vom 6. Juli 1983 (Stand am 1. Februar 2005)
+vom 6. Juli 1983 (Stand am 2. August 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8, 27, 52 und 55 des Landesversorgungsgesetzes1,2
@@ -40,14 +40,14 @@ ex 1104.3011/3039
 1205. 1023/1024, 1053/1054,
 9023/9024, 9053/9054
 1206.0023/0024, 0053/0054
-1207. 1023/1024
-2023/2024
-3023/3024
+1207. 2023/2024
 4023/4024
 5023/5024
-6023/6024
 9114/9115
 9923/9924
+9933/9934
+9943/9944
+9953/9954
 9994/9995
 
 Warenbezeichnungen
@@ -68,14 +68,14 @@ hitzebehandelt, auch geschält
 – Rübsen- oder Rapssamen, auch mit geringem Gehalt
 an Erucasäure
 – Sonnenblumenkerne, auch geschält
-– Palmnüsse und Palmkerne
 – Baumwollsamen
-– Rizinussamen
 – Sesamsamen
 – Senfsamen
-– Saflorsamen
 – Mohnsamen
 – Sheanüsse
+– Palmnüsse und Palmkerne
+– Rizinussamen
+– Saflorsamen
 – andere Ölsaaten und ölhaltige Früchte
 
 AS 1983 981
@@ -118,12 +118,12 @@ ex 1513.1190, 1918, 1919,
 1998, 1999,
 2190, 2918, 2919,
 2998, 2999
-ex 1514. 1190, 1991, 1999, 9190,
+ex 1514.1190, 1991, 1999, 9190,
 9991, 9999
-ex 1515. 1190, 1991, 1999, 2190,
-2991, 2999, 3091, 3099, 4091,
-4099, 5019, 5091, 5099, 9013,
-9018, 9019, 9028, 9029, 9098,
+ex 1515.1190, 1991, 1999, 2190,
+2991, 2999, 3091, 3099, 5019,
+5091, 5099, 9013, 9018, 9019,
+9028, 9029, 9038, 9039, 9098,
 9099
 ex 1516.1091, 1099,
 2093, 2098
@@ -145,7 +145,8 @@ Lösungsmitteln ausgezogen
 Schmalzstearin, Schmalzöl, Oleostearin, Oleomargarin
 und Talgöl, weder emulgiert, vermischt noch in anderer
 Weise zubereitet
-Fette und Öle und ihre Fraktionen, von Fischen und Meersäugetieren, auch raffiniert, aber nicht chemisch modifiziert, ausgenommen Medizinallebertran
+Fette und Öle und ihre Fraktionen, von Fischen und Meersäugetieren, auch raffiniert, aber nicht chemisch
+modifiziert, ausgenommen Medizinallebertran
 Andere tierische Fette und Öle und ihre Fraktionen, auch
 raffiniert, aber nicht chemisch modifiziert
 IV
@@ -191,11 +192,7 @@ von Fraktionen verschiedener Fette oder Öle dieses
 Kapitels, ausgenommen geniessbare Fette und Öle und
 ihre Fraktionen der Nr. 1516, zu Speisezwecken.4
 
-2 Die
-
-réservesuisse ist zuständig für die Bewilligungserteilung.5 Sie verfügt im
-Auftrag des Bundesamtes für wirtschaftliche Landesversorgung (Bundesamt).
-
+2 Die réservesuisse ist zuständig für die Bewilligungserteilung.5 Sie verfügt im Auftrag des Bundesamtes für wirtschaftliche Landesversorgung (Bundesamt).
 3 Das
 
 Eidgenössische Volkswirtschaftsdepartement (EVD) bezeichnet im Einvernehmen mit dem Eidgenössischen Finanzdepartement (EFD) die Waren, welche im
@@ -216,12 +213,16 @@ Art. 39
 
 Bedingungen für die Bewilligungserteilung
 
-1 Die Erteilung von Generaleinfuhrbewilligungen wird vom Abschluss und der Er-
+1 Die
 
-füllung eines Vertrages abhängig gemacht, worin sich der Importeur verpflichtet, innerhalb des schweizerischen Zollgebietes während der Vertragsdauer ein Pflichtlager
-an diesen Waren zu halten und sich an der Auswechslung der bundeseigenen Pflichtlager zu beteiligen.
+Erteilung von Generaleinfuhrbewilligungen wird vom Abschluss und der
+Erfüllung eines Vertrages abhängig gemacht, worin sich der Importeur verpflichtet,
+innerhalb des schweizerischen Zollgebietes während der Vertragsdauer ein Pflichtlager an diesen Waren zu halten und sich an der Auswechslung der bundeseigenen
+Pflichtlager zu beteiligen.
 
-4
+2 Für Kleinimporte sowie für Waren, die nicht auf Pflichtlager gelegt werden müssen
+
+(Art. 5), können Generaleinfuhrbewilligungen erteilt werden, wenn sich der Impor4
 
 5
 6
@@ -230,10 +231,12 @@ an diesen Waren zu halten und sich an der Auswechslung der bundeseigenen Pflicht
 9
 
 Fassung gemäss Ziff. I der V vom 17. Mai 1995 (AS 1995 1801). Bereinigt gemäss
-Art. 3 Ziff. 1 der V vom 25. Okt. 1995 (AS 1995 4932), Anhang Ziff. 3 der V vom 3. Juli
-2001 (AS 2001 2091) und Anhang Ziff. 1 der V vom 22. Dez. 2004 über die Änderung
-des Zolltarifs im Anhang zum Zolltarifgesetz und weitere Erlasse im Zusammenhang
-mit Abkommen vom 26. Oktober 2004 zwischen der Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse, in Kraft seit 1. Febr. 2005 (AS 2005 503).
+Art. 3 Ziff. 1 der V vom 25. Okt. 1995 (AS 1995 4932), Anhang Ziff. 3 der V vom
+3. Juli 2001 (AS 2001 2091) und Anhang Ziff. 1 der V vom 22. Dez. 2004 über die
+Änderung des Zolltarifs im Anhang zum Zolltarifgesetz und weitere Erlasse im
+Zusammenhang mit Abkommen vom 26. Oktober 2004 zwischen der Schweiz und der EG
+über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503) sowie Anhang 4
+Ziff. II 1 der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2995).
 Fassung gemäss Anhang Ziff. 5 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (SR 531.12).
 Fassung gemäss Ziff. I 3 der V vom 7. Dez. 1998 (AS 1999 303).
 Eingefügt durch Ziff. I 3 der V vom 7. Dez. 1998 (AS 1999 303).
@@ -248,9 +251,7 @@ Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
 
 Wirtschaftliche Verteidigung
 
-2 Für Kleinimporte sowie für Waren, die nicht auf Pflichtlager gelegt werden müssen
-
-(Art. 5), können Generaleinfuhrbewilligungen erteilt werden, wenn sich der Importeur durch Unterzeichnung einer Verpflichtung bereit erklärt, die gleichen finanziellen Leistungen zu erbringen, wie sie sich aus dem Pflichtlagervertrag ergeben würden.
+teur durch Unterzeichnung einer Verpflichtung bereit erklärt, die gleichen finanziellen Leistungen zu erbringen, wie sie sich aus dem Pflichtlagervertrag ergeben würden.
 Art. 410
 
 Entzug und Verweigerung von Generaleinfuhrbewilligungen
@@ -296,6 +297,7 @@ Schlussbestimmungen
 ölen, Speisefetten sowie Rohstoffen und Halbfabrikaten zu deren Herstellung wird
 aufgehoben.
 3 Diese Verordnung tritt am 1. September 1983 in Kraft.
+
 10
 11
 12
