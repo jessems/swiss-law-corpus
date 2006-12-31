@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "851.11"
 title: "Verordnung zum Einführungsgesetz zum Krankenversicherungsgesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/66016/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/66019/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12794"
 format: "pdf"
 ---
@@ -70,7 +70,7 @@ c. der Erlass der Verfügungen und die Mitwirkung im Rechtsmittelverfahren,
 d. die Rückforderung unrechtmässig ausbezahlter Prämienbeiträge mittels
 Verfügung.
 
-V zum Einführungsgesetz zum Krankenversicherungsgesetz
+Verordnung z. Einführungsgesetz zum Krankenversicherungsgesetz
 
 Art. 4
 
@@ -86,9 +86,8 @@ Die Einwohnergemeinden kontrollieren die Einhaltung der Versicherungspflicht; si
 Sie unterstützen den Kanton beim Vollzug der Prämienverbilligung in der
 Krankenversicherung insbesondere durch:
 a. allgemeine Auskünfte im Einzelfall,
-b. die Abgabe von Antragsformularen und die Entgegennahme von
-Gesuchen für die Prämienverbilligung,
-c. die Überprüfung der wirtschaftlichen Leistungsfähigkeit der Antragsteller,
+b. ...4
+c. die Mitwirkung bei der Überprüfung der wirtschaftlichen Leistungsfähigkeit der Antragsteller im Einzelfall,5
 d. die Mitwirkung bei der Information der Bevölkerung über die Möglichkeit
 der Prämienverbilligung in der Krankenversicherung zusammen mit der
 zuständigen kantonalen Stelle.
@@ -96,11 +95,11 @@ zuständigen kantonalen Stelle.
 
 Die Einwohnergemeinden übernehmen uneinbringliche Prämien- und
 Kostenanteile der obligatorischen Krankenpflegeversicherung bei unterstützungsberechtigten Gemeindeeinwohnern. Zuständig ist jene Gemeinde,
-in der die versicherte Person ihren zivilrechtlichen Wohnsitz hat.4
+in der die versicherte Person ihren zivilrechtlichen Wohnsitz hat.6
 
 II. Prämienverbilligung
 A. Prämienverbilligungsbeiträge
-Art. 55
+Art. 57
 B. Anspruchsberechtigung
 Art. 6
 
@@ -122,42 +121,48 @@ eingetretene Änderungen werden im Folgejahr berücksichtigt. Im Todesfall
 erlischt der Anspruch auf Prämienverbilligung bereits mit Beginn des
 darauffolgenden Monats; auf eine Rückerstattung bereits ausbezahlter
 Prämienverbilligungen gemäss Art. 16 dieser Verordnung wird in diesem Fall
-verzichtet.6
+verzichtet.8
 3
 Personen, die gemeinsam besteuert werden, haben einen Gesamtanspruch auf Prämienverbilligung.
 
-Art. 77
+Art. 79
 1
 
 Anspruchsvoraussetzungen
 
-Anspruch auf Prämienverbilligung der Grundversicherung besteht, sofern
-die kantonalen Durchschnittsprämien für Erwachsene, Junge Erwachsene
-und Kinder/Jugendliche der Krankenpflegegrundversicherung samt Unfalldeckung einen fixen Prozentsatz des anrechenbaren Einkommens
-übersteigen. Das anrechenbare Einkommen entspricht dem steuerbaren
-Einkommen unter Aufrechnung von: Zehn Prozent des steuerbaren
-Vermögens, Zweitverdienerabzug, Abzug von Renten aus beruflicher
-Vorsorge und privater Versicherung, allfälliger Liegenschaftsverlust,
+Anspruch auf Prämienverbilligung der Grundversicherung besteht, soweit
+die kantonalen Durchschnittsprämien für Erwachsene, junge Erwachsene
+und Kinder der Krankenpflegegrundversicherung samt Unfalldeckung einen
+fixen Prozentsatz des anrechenbaren Einkommens übersteigen. Bei Kindern
+und jungen Erwachsenen in Ausbildung mit einem anrechenbaren
+Einkommen bis Fr. 50 000.– darf die Prämienverbilligung 50 Prozent der
+kantonalen Durchschnittsprämie nicht unterschreiten (Mindestanspruch).
+Das anrechenbare Einkommen entspricht dem steuerbaren Einkommen
 
-V zum Einführungsgesetz zum Krankenversicherungsgesetz
+Verordnung z. Einführungsgesetz zum Krankenversicherungsgesetz
 
 851.11
 
-Schuldzinsenabzug, Abzug für gemeinnützige Zuwendungen sowie für
-Beiträge und Einkaufssummen an die Säule 3a und Einkaufssummen an die
-2. Säule. Bei Steuerpflichtigen ohne Einzahlungen in die 2. Säule ist die
-Aufrechnung für Einzahlungen in die Säule 3a angemessen herabzusetzen.
+unter Aufrechnung von: Zehn Prozent des steuerbaren Vermögens,
+Zweitverdienerabzug, Abzug von Renten aus beruflicher Vorsorge und
+privater Versicherung, allfälliger Liegenschaftsverlust, Schuldzinsenabzug,
+Abzug für gemeinnützige Zuwendungen sowie für Beiträge und
+Einkaufssummen an die Säule 3a und Einkaufssummen an die 2. Säule. Bei
+Steuerpflichtigen ohne Einzahlungen in die 2. Säule ist die Aufrechnung für
+Einzahlungen in die Säule 3a angemessen herabzusetzen.
 2
 
 Den Versicherten wird die Differenz zwischen dem fixen Prozentsatz des
 anrechenbaren Einkommens und der kantonalen Durchschnittsprämie
-vergütet.
+vergütet. Kindern und jungen Erwachsenen in Ausbildung mit einem
+anrechenbaren Einkommen bis Fr. 50 000.– wird mindestens 50 Prozent der
+kantonalen Durchschnittsprämie vergütet.
 3
 
 Massgebend ist die letzte definitive und rechtskräftige Steuerveranlagung
 zum Zeitpunkt der Verfügung über die Prämienverbilligung. Für Neuzuzüger
 und neu in die Steuerpflicht Eintretende ist die Deklaration für die erste
-Steuerperiode massgebend.8
+Steuerperiode massgebend.
 Art. 8
 
 Sonderfälle
@@ -181,9 +186,8 @@ Monate der Erwerbstätigkeit und 75 Prozent des auf ein Jahr umgerechneten, der 
 
 Asylsuchende, vorläufig Aufgenommene und Schutzbedürftige, bei denen
 der Bund die Krankenkassenprämie übernimmt, haben keinen Anspruch auf
-Prämienverbilligung.9
+Prämienverbilligung.10
 4
-
 Personen, die durch besondere Verhältnisse (Naturereignisse, Todesfall,
 Unglück, Krankheit, Arbeitslosigkeit usw.) in ihrer Zahlungsfähigkeit stark
 beeinträchtigt sind, können beantragen, dass ihnen eine Prämienverbilligung
@@ -197,71 +201,54 @@ Antragsstellerin oder fehlen Steuerwerte, so kann die Prämienverbilligung
 auf Antrag der Gemeinde ermessensweise festgelegt werden, wobei
 insbesondere Erfahrungszahlen, Vermögensentwicklung und Lebensaufwand berücksichtigt werden.
 C. Verfahren
-Art. 9
+Art. 911
 
-Antragsformulare
+Prämienverbilligungsverfügung
 
 1
-
 Die zuständige kantonale Stelle stellt allen auf Grund der Steuerdaten
-mutmasslich anspruchsberechtigten Personen bis Ende März des Jahres ein
-Antragsformular zu und fordert sie zu dessen fristgemässer Einreichung an
-die zuständige Einwohnergemeinde auf. Das Antragsformular enthält bereits
-die Berechnung der Prämienverbilligung für das Anspruchsjahr sowie
-Kontrollangaben zur Vermeidung von Doppelbezügen.10
-2
+anspruchsberechtigten Personen bis Ende März des Jahres eine
+Prämienverbilligungsverfügung zu. Die Verfügung enthält die Berechnung
+der Prämienverbilligung für das Anspruchsjahr, die Kontrollangaben zur
+Vermeidung von Doppelbezügen und zur Auszahlung der Beiträge sowie
+den Hinweis auf die Einsprachemöglichkeit.
 
-Versicherte, welche kein Formular erhalten, können ein solches bei der
-zuständigen Gemeindestelle beziehen.
-
-V zum Einführungsgesetz zum Krankenversicherungsgesetz
-
-Art. 10
+Verordnung z. Einführungsgesetz zum Krankenversicherungsgesetz
 
 851.11
 
-Antragsstellung und Fristen
+2
+
+Die zuständige kantonale Stelle veranlasst im Einzelfall notwendige
+Zusatzabklärungen. Sie hat dabei auf die Folge der Anspruchsverwirkung
+hinzuweisen, wenn verlangte Angaben nicht fristgerecht erstattet werden.
+3
+
+Versicherte, welche keine Prämienverbilligungsverfügung erhalten haben,
+können bei der zuständigen kantonalen Stelle ein Antragsformular
+verlangen.
+Art. 1012
+
+Antragstellung und Fristen
 
 1
 
 Die ausgefüllten Antragsformulare sind zusammen mit den nötigen
-Unterlagen bis 31. Mai bei jener Gemeindestelle einzureichen, in der die
-anspruchsberechtigte Person am 1. Januar des Jahres, für das die
-Prämienverbilligung geltend gemacht wird, ihren steuerrechtlichen Wohnsitz
-hatte.
+Unterlagen in der Regel bis 31. Mai des Jahres, für das die Prämienverbilligung geltend gemacht wird, bei der zuständigen kantonalen Stelle
+einzureichen.
 2
 
-Werden Ansprüche nicht fristgerecht geltend gemacht oder die
-erforderlichen Angaben nicht fristgerecht erstattet, so gelten die Ansprüche
-auf Prämienverbilligung als verwirkt.
-Art. 11
-
-Vorprüfung
-
-1
-
-Die zuständige Gemeindestelle veranlasst gegebenenfalls die notwendigen
-Ergänzungen und zusätzlichen Abklärungen.
-2
-
-Sie leitet die Antragsformulare an die zuständige kantonale Stelle weiter.
-
-Art. 12
-
-Verfügung
-
-1
-
-Die zuständige kantonale Stelle veranlasst im Einzelfall notwendige
-Zusatzabklärungen.
-2
-
-Sie hat auf die Folge der Anspruchsverwirkung hinzuweisen, wenn
-verlangte Angaben nicht fristgerecht erstattet werden.
+Die zuständigen Stellen der Einwohnergemeinden haben die Antragsformulare für sozialhilfeberechtigte Personen bis 31. Oktober bei der
+zuständigen kantonalen Stelle einzureichen.
 3
 
-Die kantonale Stelle entscheidet mit Verfügung über den Anspruch auf
-Prämienverbilligung. Sie macht auf die Einsprachemöglichkeit aufmerksam.
+Werden Ansprüche nicht fristgerecht geltend gemacht oder die
+erforderlichen Angaben nicht fristgerecht erstattet und liegen dafür keine
+besonderen Gründe vor, so gelten die Ansprüche auf Prämienverbilligung
+als verwirkt.
+Art. 1113
+Art. 1214
+
 Art. 13
 
 Einsprache
@@ -270,7 +257,7 @@ Einsprache
 
 Die anspruchsberechtigten Personen können innert 30 Tagen seit Erhalt
 der Verfügung bei der zuständigen kantonalen Stelle schriftlich und
-begründet Einsprache erheben. Die Einwendungen sind zu belegen.11
+begründet Einsprache erheben. Die Einwendungen sind zu belegen.15
 2
 Die kantonale Stelle überprüft ihre Verfügung auf Grund der Einsprache.
 Sie kann weitere Abklärungen veranlassen und die Einsprecherin oder den
@@ -283,15 +270,18 @@ Auszahlung
 
 1
 
-Ist die Verfügung nach Art. 12 oder der Einspracheentscheid nach Art. 13
+Ist die Verfügung nach Art. 9 oder der Einspracheentscheid nach Art. 13
 dieser Verordnung in Rechtskraft erwachsen, so veranlasst die zuständige
-kantonale Stelle die Auszahlung der Prämienverbilligung an die Versicherten
-oder allenfalls an Dritte.
+kantonale Stelle die Verrechnung der Prämienverbilligung mit den im Kanton
+geschuldeten Steuern, sofern sich die Anspruchsberechtigten nicht innert
+30 Tagen ab Zustellung der Verfügung dagegen aussprechen. Die
+Auszahlung eines allfälligen Überschusses erfolgt an die Versicherten oder
+allenfalls an Dritte.16
 2
+
 In besonderen Fällen kann die Auszahlung an den zuständigen Versicherer
 erfolgen, sofern dieser bei der zuständigen kantonalen Stelle Prämienzahlungsrückstände geltend gemacht hat.
 3
-
 Die Auszahlung erfolgt an die Einwohnergemeinden, sofern diese die
 Prämien der Anspruchsberechtigten bevorschussen.
 4
@@ -300,21 +290,21 @@ Für Leistungen nach dieser Verordnung sind weder Vergütungs- noch
 Verzugszinsen geschuldet.
 5
 
-Beiträge unter Fr. 100.– werden nicht ausbezahlt.12
+Beiträge unter Fr. 100.– werden nicht ausbezahlt.17
+
+Verordnung z. Einführungsgesetz zum Krankenversicherungsgesetz
 
 Art. 15
+
+851.11
 
 Auskunftspflicht und Rechtshilfe
 
 1
+
 Wer Anspruch auf Prämienverbilligung geltend macht, hat alle
 erforderlichen Auskünfte zu erteilen und Unterlagen vorzulegen sowie
 eingetretene Änderungen in der Anspruchsberechtigung sofort der
-
-V zum Einführungsgesetz zum Krankenversicherungsgesetz
-
-851.11
-
 zuständigen kantonalen Stelle zu melden. Soweit erforderlich, sind
 Krankenversicherer, Behörden und Amtsstellen sowie weitere Personen zur
 Auskunftserteilung zu ermächtigen.
@@ -339,9 +329,9 @@ Die Rückforderung verjährt ein Jahr nach dem Tag, an dem die zuständige
 kantonale Stelle Kenntnis von der Unrechtmässigkeit hat, spätestens aber
 fünf Jahre nach Auszahlung der Prämienbeiträge.
 3
-
 Wird die Rückforderung aus einer strafbaren Handlung hergeleitet, für
 welche das Strafrecht eine längere Verjährungsfrist vorsieht, so gilt diese.
+
 D. Rechtsschutz
 Art. 17
 
@@ -359,14 +349,14 @@ Aufhebung bisherigen Rechts
 
 Mit Inkrafttreten dieser Verordnung werden aufgehoben:
 a. die Vollziehungsverordnung zum Krankenversicherungsgesetz vom
-21. Dezember 199513,
+21. Dezember 199518,
 b. die Ausführungsbestimmungen über die Prämienverbilligung in der
-Krankenversicherung vom 27. Februar 199614.
+Krankenversicherung vom 27. Februar 199619.
 Art. 19
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.15
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.20
 
 1
 
@@ -374,6 +364,21 @@ Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.15
 3
 4
 5
+
+LB XXV, 186; geändert durch Nachtrag vom 16. Dezember 1999, in Kraft seit 1. Januar
+2000 (LB XXV, 408), Nachtrag vom 27. Januar 2000, in Kraft seit 1. Januar 2000
+(ABl 2000, 135 und 136), Nachtrag vom 28. Januar 2005, in Kraft rückwirkend seit
+1. Januar 2005 (ABl 2005, 163), Nachtrag vom 2. Dezember 2005, in Kraft seit
+1. Januar 2006, Art. 4 Abs. 2, Art. 9 bis 12 und Art. 14 Abs. 1 seit 1. Januar 2007
+(ABl 2005, 1522), und Nachtrag vom 26. Januar 2007, in Kraft rückwirkend seit
+1. Januar 2007 (ABl 2007, 138)
+GDB 851.1
+Geändert durch Nachtrag vom 16. Dezember 1999
+Aufgehoben durch Nachtrag vom 2. Dezember 2005
+Geändert durch Nachtrag vom 2. Dezember 2005
+
+Verordnung z. Einführungsgesetz zum Krankenversicherungsgesetz
+
 6
 7
 8
@@ -382,30 +387,27 @@ Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.15
 11
 12
 13
+14
+15
+16
+17
+18
+19
+20
 
-LB XXV, 186; geändert durch Nachtrag vom 16. Dezember 1999, in Kraft seit 1. Januar
-2000 (LB XXV, 408), Nachtrag vom 27. Januar 2000, in Kraft seit 1. Januar 2000
-(ABl 2000, 135 und 136), Nachtrag vom 28. Januar 2005, in Kraft rückwirkend seit
-1. Januar 2005 (ABl 2005, 163), und Nachtrag vom 2. Dezember 2005, in Kraft seit
-1. Januar 2006 (ABl 2005, 1522)
-GDB 851.1
-Geändert durch Nachtrag vom 16. Dezember 1999
 Eingefügt durch Nachtrag vom 2. Dezember 2005
 Aufgehoben durch Nachtrag vom 16. Dezember 1999
 Geändert durch Nachtrag vom 2. Dezember 2005
-Fassung gemäss Nachtrag vom 28. Januar 2005
+Fassung gemäss Nachtrag vom 26. Januar 2007
 Geändert durch Nachtrag vom 2. Dezember 2005
+Fassung gemäss Nachtrag vom 2. Dezember 2005
+Fassung gemäss Nachtrag vom 2. Dezember 2005
+Aufgehoben durch Nachtrag vom 2. Dezember 2005
+Aufgehoben durch Nachtrag vom 2. Dezember 2005
 Geändert durch Nachtrag vom 2. Dezember 2005
-Geändert durch Nachtrag vom 28. Januar 2005
-Geändert durch Nachtrag vom 2. Dezember 2005
+Geändert durch Nachtrag vom 26. Januar 2007
 Eingefügt durch Nachtrag vom 16. Dezember 1999
 LB XXIII, 461, XXIV 226, XXV, 37
-
-V zum Einführungsgesetz zum Krankenversicherungsgesetz
-
-14
-15
-
 LB XXIV, 12 und 248, XXV, 60
 Vom Regierungsrat rückwirkend auf 1. Januar 1999 in Kraft gesetzt
 
