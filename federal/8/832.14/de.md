@@ -4,8 +4,8 @@ sr: "832.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/254"
 title: "Bundesgesetz vom 21. Juni 2002 über die Anpassung der kantonalen Beiträge für die innerkantonalen stationären Behandlungen nach dem Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/254/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-254-20050101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/254/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-254-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 über die Anpassung der kantonalen Beiträge
 für die innerkantonalen stationären Behandlungen
 nach dem Bundesgesetz über die Krankenversicherung
-vom 21. Juni 2002 (Stand am 19. Oktober 2004)
+vom 21. Juni 2002 (Stand am 27. Dezember 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 117 Absatz 1 der Bundesverfassung1,
@@ -81,12 +81,18 @@ dem fakultativen Referendum.
 
 Bundesgesetzes vom 18. März 19947 über die Krankenversicherung im Bereich der
 Spitalfinanzierung, längstens aber bis zum 31. Dezember 2006, verlängert.8
+4 Die Geltungsdauer dieses Gesetzes wird bis zum Inkrafttreten einer Änderung des
+
+Bundesgesetzes vom 18. März 1994 über die Krankenversicherung im Bereich der
+Spitalfinanzierung, längstens aber bis zum 31. Dezember 2007, verlängert.9
 
 7
 8
+9
 
 2
 
 SR 832.10
 Eingefügt durch Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4373; BBl 2004 4259).
+Eingefügt durch Ziff. I des BG vom 20. Dez. 2006 (AS 2006 5785; BBl 2006 9703 9711).

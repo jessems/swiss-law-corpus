@@ -4,8 +4,8 @@ sr: "832.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/254"
 title: "Legge federale del 21 giugno 2002 sull'adeguamento dei contributi cantonali per le cure stazionarie all'interno dei Cantoni in base alla legge federale sull'assicurazione malattie"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/254/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-254-20050101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/254/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-254-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ alla legge federale sull’assicurazione malattie
 
 832.14
 
-del 21 giugno 2002 (Stato 19 ottobre 2004)
+del 21 giugno 2002 (Stato 27 dicembre 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 117 capoverso 1 della Costituzione federale1;
@@ -79,12 +79,17 @@ entra retroattivamente in vigore il 1° gennaio 2002 con effetto sino al
 
 modifica della legge federale del 18 marzo 1994 7 sull’assicurazione malattie nel
 settore del finanziamento ospedaliero, ma al più tardi fino al 31 dicembre 2006.8
+4 La durata di validità della presente legge è prorogata sino all’entrata in vigore di una
+modifica della legge federale del 18 marzo 1994 sull’assicurazione malattie nel
+settore del finanziamento ospedaliero, il più tardi però sino al 31 dicembre 2007.9
 
 7
 8
+9
 
 2
 
 RS 832.10
 Introdotto dal n. I della LF dell’8 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4373; FF 2004 3803).
+Introdotto dal n. I della LF del 20 dic. 2006 (RU 2006 5785; FF 2006 8887 8895).
