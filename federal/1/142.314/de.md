@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Asylverordnung 3 vom 11. August 1999 über die Bearbeitung von Personendaten (Asylverordnung 3, AsylV 3)"
 short: "AsylV 3"
 lang: "de"
-version: "2006-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20060529/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20060529-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 3
 142.314
 
 (Asylverordnung 3, AsylV 3)
-vom 11. August 1999 (Stand am 23. Mai 2006)
+vom 11. August 1999 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 119 des Asylgesetzes vom 26. Juni 19981 (Gesetz),
@@ -66,8 +66,8 @@ Datenbank LINGUA.
 
 länder der Asylsuchenden gesammelt. Es werden keine besonders schützenswerten
 Personendaten und Persönlichkeitsprofile gespeichert. Enthält ein nicht aus öffentlicher Quelle stammendes Dokument Personennamen, so werden diese vor dem
-Einlesen in das System anonymisiert. Zugriff auf die Daten haben alle Mitarbeiterinnen und Mitarbeiter des Bundesamtes und der Schweizerischen Asylrekurskommission (ARK). Das Bundesamt kann die in Artis gespeicherten Informationen
-folgenden Behörden mittels Abrufverfahren zugänglich machen:
+Einlesen in das System anonymisiert. Zugriff auf die Daten haben alle Mitarbeite-
+
 AS 1999 2351
 1
 SR 142.31
@@ -92,6 +92,9 @@ Eingefügt durch Ziff. I der V vom 3. Juli 2001 (AS 2001 1752).
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
+rinnen und Mitarbeiter des Bundesamtes und das Bundesverwaltungsgericht.8 Das
+Bundesamt kann die in Artis gespeicherten Informationen folgenden Behörden
+mittels Abrufverfahren zugänglich machen:
 a.
 
 den kantonalen Fremdenpolizeibehörden;
@@ -103,7 +106,7 @@ Arbeit auf Informationen über Herkunftsstaaten von Asylsuchenden angewiesen sin
 
 c.
 
-Partnerbehörden ausländischer Staaten sowie internationalen Organisationen, mit denen die Schweiz einen instituierten Austausch über Länderinformationen pflegt.8
+Partnerbehörden ausländischer Staaten sowie internationalen Organisationen, mit denen die Schweiz einen instituierten Austausch über Länderinformationen pflegt.9
 
 3 Mit
 
@@ -127,7 +130,7 @@ auf die Analyse von Gerichtsdokumenten spezialisiert sind.
 vom Kanton oder in seinem Auftrag erbrachten Unterstützungsleistungen erfasst.
 Zugriff auf die Daten haben Mitarbeiterinnen und Mitarbeiter des Bundesamtes, die
 mit der Abgeltung der Fürsorgeleistungen an die Kantone befasst sind.
-7 ...9
+7 ...10
 8 In der Datenbank Medizinalfälle werden Sachverhalt und Entscheid bei Medizi-
 
 nalfällen gesammelt. Dadurch soll ein einheitlicher Umgang mit Medizinalfällen
@@ -137,29 +140,31 @@ Bundesamtes, die mit Medizinalfällen befasst sind.
 
 Asylsuchende ausbezahlten individuellen Rückkehrhilfe erfasst. Zugriff auf die
 Daten haben die Mitarbeiterinnen und Mitarbeiter des Bundesamtes, die mit der
-Kontrolle und Auswertung der individuellen Rückkehrhilfe befasst sind.10
+Kontrolle und Auswertung der individuellen Rückkehrhilfe befasst sind.11
 10 In der Datenbank LINGUA werden die Namen der Experten sowie der Asylsuchenden, von denen ein LINGUA-Gutachten erstellt wird, gespeichert; der Inhalt
-der Gutachten befindet sich nicht in der Datenbank. Zugriff auf die Daten haben die
-Mitarbeiterinnen und Mitarbeiter des Bundesamtes, die in der Fachstelle LINGUA
-beschäftigt sind.11
-
 8
+
 9
 10
 11
 
 2
 
+Fassung des vierten Satzes gemäss Ziff. II 6 der V vom 8. Nov. 2006 über die Anpassung
+von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit
+1. Jan. 2007 (AS 2006 4705).
 Fassung gemäss Ziff. I der V vom 3. Juli 2001 (AS 2001 1752).
 Aufgehoben durch Ziff. I der V vom 3. Juli 2001 (AS 2001 1752).
-Eingefügt durch Ziff. I der V vom 3. Juli 2001 (AS 2001 1752).
 Eingefügt durch Ziff. I der V vom 3. Juli 2001 (AS 2001 1752).
 
 Asylverordnung 3
 
-Art. 2
-
 142.314
+
+der Gutachten befindet sich nicht in der Datenbank. Zugriff auf die Daten haben die
+Mitarbeiterinnen und Mitarbeiter des Bundesamtes, die in der Fachstelle LINGUA
+beschäftigt sind.12
+Art. 2
 
 Verbot der Datenbekanntgabe
 (Art. 97 Abs. 1)
@@ -202,6 +207,16 @@ Polizeidepartement aus untersuchungstechnischen Gründen vorhandenen Fingerabdru
 3 Das Bundesamt kann private Unternehmen mit der Erstellung der Fingerabdruck-
 
 bogen in den Empfangsstellen beauftragen, sofern diese die Einhaltung der Datenschutzbestimmungen garantieren können. Die Fingerabdruckbogen und die dazugehörenden Personalien können elektronisch übermittelt werden.
+12
+
+Eingefügt durch Ziff. I der V vom 3. Juli 2001 (AS 2001 1752).
+
+3
+
+142.314
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
 4 Das Bundesamt stellt Kopien seiner Fingerabdruckbogen und Fotos den ermitteln-
 
 den Polizeistellen zur Verfügung, wenn dies für die Aufklärung von strafbaren
@@ -210,15 +225,9 @@ Zustimmung des Bundesamtes an ausländische Behörden weitergeleitet werden.
 5 Stimmen Fingerabdruckbogen ausländischer Polizeistellen (INTERPOL) mit den-
 
 jenigen des Bundesamtes überein, so entscheidet dieses nach Artikel 97 Absatz 1 des
-3
-
-142.314
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
 Gesetzes, ob die Weiterleitung der Ergebnisse an ausländische Behörden zulässig
 ist.
-Art. 6–812
+Art. 6–813
 Art. 9
 
 Bekanntgabe im Einzelfall
@@ -245,7 +254,7 @@ durch die ersuchende Behörde mit dem Bearbeitungszweck nach dem Gesetz vereinba
 
 2 Die Abgabe von Listen mit Personendaten an Privatpersonen ist nicht zulässig.
 
-Art. 1113
+Art. 1114
 Art. 12
 
 Datensicherheit
@@ -253,13 +262,8 @@ Datensicherheit
 1 Das Bundesamt trifft die nach den datenschutzrechtlichen Bestimmungen ange-
 
 messenen organisatorischen und technischen Massnahmen gegen Verlust, Verfälschung, Zerstörung und unbefugtes Bearbeiten der Daten.
-2 ...14
-3 Beim Transport oder bei der Weitergabe von Personendaten ist sicherzustellen,
+2 ...15
 
-dass diese nicht unbefugt gelesen, kopiert, verändert oder gelöscht werden können.
-4–5 ...15
-
-12
 13
 14
 15
@@ -272,14 +276,17 @@ Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
 Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (SR 142.513).
 Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
 Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (SR 142.513).
-Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
-Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (SR 142.513).
 
 Asylverordnung 3
 
-Art. 13
-
 142.314
+
+3 Beim Transport oder bei der Weitergabe von Personendaten ist sicherzustellen,
+
+dass diese nicht unbefugt gelesen, kopiert, verändert oder gelöscht werden können.
+4–5 ...16
+
+Art. 13
 
 Archivierung
 
@@ -290,7 +297,7 @@ Art. 14
 
 Statistik, Planung und Forschung
 
-1 ...16
+1 ...17
 2 Das
 
 Bundesamt kann Personendaten zu Forschungs- oder Planungszwecken
@@ -306,7 +313,10 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Oktober 1999 in Kraft.
 
 16
+17
 
+Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (SR 142.513).
 Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
 Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (SR 142.513).
 
@@ -316,9 +326,9 @@ Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (SR 142.513).
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-Anhänge 1 und 217
+Anhänge 1 und 218
 
-17
+18
 
 6
 
@@ -332,7 +342,7 @@ Asylverordnung 3
 Anhang 3
 
 Änderung bisherigen Rechts
-Die AUPER-Verordnung vom 18. November 199218 wird wie folgt
+Die AUPER-Verordnung vom 18. November 199219 wird wie folgt
 geändert:
 Ingress
 ...
@@ -355,7 +365,7 @@ Aufgehoben
 Art. 18
 ...
 
-18
+19
 
 SR 142.315. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
