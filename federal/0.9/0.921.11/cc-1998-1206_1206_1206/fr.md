@@ -4,8 +4,8 @@ sr: "0.921.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1206_1206_1206"
 title: "Accord international de 1994 sur les bois tropicaux, du 26 janvier 1994 (avec annexes)"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1206_1206_1206/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1206_1206_1206-20040101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1206_1206_1206/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1206_1206_1206-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 14 mars 19961
 Instrument de ratification déposé par la Suisse le 10 juin 1996
 Entré en vigueur à titre provisoire pour la Suisse le 1er janvier 1997
 
-(Etat le 6 juillet 2004)
+(Etat le 27 décembre 2006)
 
 Préambule
 Les Parties au présent Accord,
@@ -1383,8 +1383,10 @@ vigueur du nouvel accord.
 9
 
 Le présent accord a été prorogé jusqu’au 31 déc. 2003 par la D 4 du Conseil du
-30 mai 2000 (RO 2003 1452) et jusqu'au 31 déc. 2006 par la D 9 du Conseil du
-4 nov. 2003 (RO 2004 3297).
+30 mai 2000 (RO 2003 1452), jusqu’au 31 déc. 2006 par la D 9 du Conseil du
+4 nov. 2003 (RO 2004 3297) et jusqu'à l'entrée en vigueur définitive ou provisoire de
+l'Ac. international de 2006 sur les bois tropicaux par la D 3 du Conseil du 11 nov. 2006
+(RO 2006 5993).
 
 25
 
