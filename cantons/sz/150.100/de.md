@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "150.100"
 title: "Gesetz über den Amtszwang"
 lang: "de"
-version: "1930-02-23"
-source: "https://www.lexfind.ch/tolv/85317/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/85319/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17319"
 format: "pdf-layout"
 ---
@@ -64,13 +64,9 @@ Der Amtsverweigerung macht sich schuldig:
 - b) wer ein solches Amt vor Ablauf der Amtsdauer niederlegt, ohne hiezu nach § 5 ermächtigt zu sein;
 - c) wer ohne Entschuldigung und ohne wichtige Gründe den mit dem Amte verbundenen Sitzungen trotz Verwarnung dauernd fernbleibt.
 
-###### § 9
+###### § 9[^4]
 
 <sup>1</sup> Wer sich der Amtsverweigerung schuldig macht, verfällt in eine Geldbusse von Fr. 100.- bis Fr. 300.-.
-
-<sup>2</sup> Die Busse wird durch den Regierungsrat, bzw. durch den betreffenden Bezirks- oder Gemeinderat nach Massgabe der Verordnung über die Verhängung von Geldbussen ausgefällt.[^4]
-
-<sup>3</sup> Sie fällt bei Kantonsbeamtungen in die Kantonskasse, bei Bezirksbeamtungen in die Bezirkskasse und bei Gemeindebeamtungen in die Gemeindekasse.
 
 ###### § 10
 
@@ -80,10 +76,11 @@ Mit Inkrafttreten dieses Gesetzes wird das Gesetz über den Amtszwang vom 13. Ok
 
 <sup>1</sup> Dieses Gesetz wird dem Volke zur Annahme oder Verwerfung vorgelegt.
 
-<sup>2</sup> Der Regierungsrat ist mit der Anordnung der Volksabstimmung und mit der weitern Vollziehung beauftragt.
+<sup>2</sup> Der Regierungsrat ist mit der Anordnung der Volksabstimmung und mit der weitern Vollziehung beauftragt.[^6]
 
-[^1]: GS 10-664.
+[^1]: GS 10-664 mit Änderung vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61m).
 [^2]: Angenommen in der Volksabstimmung vom 23. Horner 1930 mit 4841 Ja gegen 3563 Nein (AbI 1930 168).
 [^3]: GS 3-161.
-[^4]: RGS I-520, ersetzt durch Gesetz über die Strafprozessordnung im Kanton Schwyz, vom 10. Dezember 1956 (GS 13-731).
+[^4]: Abs. 2 und 3 aufgehoben am 15. Februar 2006.
 [^5]: RGS I-101.
+[^6]: Änderung vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090) in Kraft gesetzt.
