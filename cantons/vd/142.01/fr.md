@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "142.01"
 title: "LOI sur le contrôle des habitants"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/117299/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/117301/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21348"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 LOI
 sur le contrôle des habitants
 (LCH)
-du 9 mai 1983 (état: 01.07.2005)
+du 9 mai 1983 (état: 01.01.2007)
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
@@ -71,7 +71,7 @@ dans les huit jours qui suivent l'arrivée.
 Art. 4
 1
 
-Contenu
+Contenu 2
 
 La déclaration renseignera sur:
 -
@@ -87,8 +87,8 @@ son adresse;
 sa profession;
 le nom et l'adresse de son employeur, à défaut, le lieu de travail;
 sa religion;
-l'identité du conjoint et des enfants mineurs faisant ménage commun avec
-lui;
+l'identité du conjoint ou du partenaire enregistré et des enfants mineurs
+faisant ménage commun avec lui;
 la date de l'arrivée dans la commune;
 le précédent et les éventuels autres lieux de résidence;
 la durée du séjour, si elle est limitée;
@@ -107,19 +107,21 @@ Celui qui cesse de résider dans la commune ou dont la durée du séjour n'attei
 plus trois mois par an, est tenu d'annoncer sans délai son départ et sa destination.
 Art. 7
 
-Déclaration familiale
+Déclaration familiale 2
 
 1
 
-La déclaration du conjoint et du titulaire de l'autorité parentale vaut pour l'autre
-conjoint et pour les enfants mineurs, aussi longtemps que ces personnes font ménage commun.
+La déclaration du conjoint ou du partenaire enregistré et du titulaire de l'autorité
+parentale vaut pour l'autre conjoint ou partenaire et pour les enfants mineurs, aussi
+longtemps que ces personnes font ménage commun.
+
 2
 
 Les personnes qui atteignent l'âge de la majorité sont astreintes aux mêmes formalités qu'un nouvel arrivant, même si elles demeurent dans le ménage de leurs
 parents.
 Art. 8
 
-Moyens de légitimation
+Moyens de légitimation 2
 
 1
 
@@ -136,7 +138,7 @@ fédéral A. S'il est déjà titulaire d'une autorisation saisonnière, de séjo
 
 3
 
-La production du livret de famille ou d'un acte de famille est toujours requise lorsque le conjoint ou les enfants mineurs sont inclus dans la déclaration d'arrivée.
+La production du livret de famille, d'un acte de famille ou d'un certificat de partenariat est toujours requise lorsque le conjoint, le partenaire enregistré ou les enfants mineurs sont inclus dans la déclaration d'arrivée.
 Art. 9
 
 Enregistrement
