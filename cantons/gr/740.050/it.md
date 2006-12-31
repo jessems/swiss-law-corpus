@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.050"
 title: "Verordnung über die Wildschadenverhütung und Wildschadenvergütung im Wald"
 lang: "it"
-version: "1999-04-01"
-source: "https://www.lexfind.ch/tolv/42679/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/42680/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8028"
 format: "pdf"
 ---
@@ -16,20 +16,20 @@ I.
 Art.
 
 Valutazione della situazione dei danni causati dalla selvaggina
-1
+1 2
 
 Procedura
 
-1 L'Ispettorato forestale valuta la situazione dei danni causati dalla selvaggina regionalmente su una superficie di almeno
+1 L'Ufficio forestale valuta la situazione dei danni causati dalla selvaggina regionalmente su una superficie di almeno
 
 5 000 ettari. La delimitazione della superficie di valutazione deve essere possibilmente coordinata con la pianificazione
 forestale e la pianificazione della caccia.
-2 I proprietari dei boschi e l'Ispettorato forestale devono essere interpellati all'atto di valutare la situazione dei danni
+2 I proprietari dei boschi e l'Ufficio per la caccia e la pesca devono essere interpellati all'atto di valutare la situazione dei
 
-causati dalla selvaggina.
-3 Il dipartimento decide, sulla base del rapporto di valutazione redatto dall'ispettorato forestale, se un piano è stato
+danni causati dalla selvaggina.
+3 Il dipartimento decide, sulla base del rapporto di valutazione redatto dall'Ufficio forestale, se un piano è stato elaborato
 
-elaborato per la limitazione e il ripristino dei danni provocati dalla selvaggina.
+per la limitazione e il ripristino dei danni provocati dalla selvaggina.
 Art.
 
 2
@@ -64,7 +64,7 @@ Art.
 
 1 Le spese computabili per misure volte a salvaguardare il biotopo sono accertate giusta gli articoli 4 e 5 del regolamento
 
-cantonale sulla cura della selvaggina 2 .
+cantonale sulla cura della selvaggina 3 .
 2 Per la posa di recinzioni per la selvaggina fanno stato le direttive tecniche approvate dal dipartimento. Sono
 
 considerate computabili le spese di lavoro, materiale e trasporto. Le relative aliquote vengono stabilite periodicamente
@@ -95,23 +95,23 @@ unicamente se, malgrado la potenziata regolazione degli effettivi di selvaggina 
 selvaggina non possano essere limitati o ripristinati.
 Art.
 
-6
+6 4
 
 Messa in pratica delle misure
 
-Entro la fine di febbraio l'Ispettorato della caccia comunica ai proprietari dei boschi, dopo aver consultato l'Ispettorato
-forestale, quali misure aventi diritto a sussidio possono essere eseguite nell'anno in corso. L'Ispettorato della caccia
-tiene in considerazione il credito annuo disponibile.
+Entro la fine di febbraio l'Ufficio per la caccia e la pesca comunica ai proprietari dei boschi, dopo aver consultato l'Ufficio
+forestale, quali misure aventi diritto a sussidio possono essere eseguite nell'anno in corso. Esso tiene in considerazione
+il credito annuo disponibile.
 Art.
 
-7
+7 5
 
 Versamento dei sussidi cantonali
 
-1 I conteggi per lavori eseguiti nell'anno in corso devono essere inoltrati all'Ispettorato della caccia al più tardi entro la fine
+1 I conteggi per lavori eseguiti nell'anno in corso devono essere inoltrati all'Ufficio per la caccia e la pesca al più tardi
 
-di novembre. L'Ispettorato della caccia esamina i conteggi e versa i sussidi.
-2 In casi motivati l'Ispettorato della caccia può posticipare il termine per l'inoltro dei conteggi.
+entro la fine di novembre. Quest'ultimo esamina i conteggi e versa i sussidi.
+2 In casi motivati l'Ufficio per la caccia e la pesca può posticipare il termine per l'inoltro dei conteggi.
 
 III.
 
@@ -123,7 +123,7 @@ Art.
 
 Abrogazione del diritto finora vigente
 
-Il regolamento per la stima e il risarcimento dei danni causati al bosco dalla selvaggina del 29 ottobre 1990 è abrogato.
+Il regolamento per la stima e il risarcimento dei danni causati al bosco dalla selvaggina del 29 ottobre 1990 6 è abrogato.
 Art.
 
 9
@@ -136,7 +136,7 @@ Disposizioni transitorie
 concede, nel quadro della regolamentazione transitoria, sussidi per recinzioni di piantagioni e per rinnovazioni naturali
 nonché sussidi a favore di misure protettive singole. Si presuppone che queste misure volte a limitare e ripristinare i
 danni provocati dalla selvaggina siano necessarie. Quanto al resto fanno stato gli articoli 29 e 30 dell'ordinanza
-cantonale sulla caccia 3 .
+cantonale sulla caccia 7 .
 2 Le spese computabili per la posa di recinzioni per la selvaggina vengono accertate giusta l'articolo 4 capoverso 2 della
 
 presente ordinanza.
@@ -149,10 +149,10 @@ Art.
 
 2. Procedura
 
-1 I proprietari di boschi devono inoltrare all'Ispettorato forestale entro la fine di novembre le domande di sussidio per
+1 8 I proprietari di boschi devono inoltrare all'Ufficio forestale entro la fine di novembre le domande di sussidio per misure
 
-misure volte a limitare e ripristinare i danni causati dalla selvaggina. L'Ispettorato forestale trasmette le domande,
-unitamente alla propria presa di posizione, all'Ispettorato della caccia.
+volte a limitare e ripristinare i danni causati dalla selvaggina. L'Ufficio forestale trasmette le domande, unitamente alla
+propria presa di posizione, all'Ufficio per la caccia e la pesca.
 2 I proprietari di boschi sono tenuti a motivare la necessità delle misure e ad impegnarsi in via giuridicamente vincolante
 
 ad assumersi, nel caso di un'eventuale messa in pratica delle misure, le spese residue ancora pendenti dopo la
@@ -175,8 +175,28 @@ CSC 740.010
 
 2
 
-CSC 740.300
+Testo giusta DG del 7 nov. 2006; entrato in vigore il 1° gen. 2007
 
 3
 
+CSC 740.300
+
+4
+
+Testo giusta DG del 7 nov. 2006; entrato in vigore il 1° gen. 2007
+
+5
+
+Testo giusta DG del 7 nov. 2006; entrato in vigore il 1° gen. 2007
+
+6
+
+AGS 1990, 2395, AGS 1996, 3564
+
+7
+
 CSC 740.010
+
+8
+
+Testo giusta DG del 7 nov. 2006; entrato in vigore il 1° gen. 2007

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.050"
 title: "Verordnung über die Wildschadenverhütung und Wildschadenvergütung im Wald"
 lang: "de"
-version: "1999-04-01"
-source: "https://www.lexfind.ch/tolv/42679/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/42680/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8028"
 format: "pdf"
 ---
@@ -15,19 +15,20 @@ von der Regierung erlassen am 8. Dezember 1998
 I.
 
 Beurteilung der Wildschadensituation
+1 2
 
 Art.
 
-1
-
 Verfahren
 
-1 Das Forstinspektorat beurteilt die Wildschadensituation regional auf einer Fläche von mindestens 5000 Hektaren. Die
+1 Das Amt für Wald beurteilt die Wildschadensituation regional auf einer Fläche von mindestens 5000 Hektaren. Die
 
 Abgrenzung der Beurteilungsfläche ist nach Möglichkeit mit der forstlichen Planung und der Jagdplanung zu
 koordinieren.
-2 Die Waldeigentümer und das Jagdinspektorat sind bei der Beurteilung der Wildschadensituation miteinzubeziehen.
-3 Das Departement entscheidet aufgrund des vom Forstinspektorat erstellten Beurteilungsberichtes, ob ein Konzept zur
+2 Die Waldeigentümer und das Amt für Jagd und Fischerei sind bei der Beurteilung der Wildschadensituation
+
+miteinzubeziehen.
+3 Das Departement entscheidet aufgrund des vom Amt für Wald erstellten Beurteilungsberichtes, ob ein Konzept zur
 
 Begrenzung und Behebung der Wildschäden zu erarbeiten ist.
 Art.
@@ -63,7 +64,7 @@ Art.
 
 1 Die anrechenbaren Kosten für Biotophegemassnahmen werden nach Massgabe von Artikel 4 und 5 des kantonalen
 
-Hegereglementes 2 ermittelt.
+Hegereglementes 3 ermittelt.
 2 Für das Erstellen von Wildzäunen gelten die vom Departement genehmigten technischen Richtlinien. Anrechenbar sind
 
 die Arbeits-, Material- und Transportkosten. Die entsprechenden Ansätze werden periodisch vom Departement
@@ -94,24 +95,23 @@ gewährt werden, wenn trotz verstärkter Regulierung der Schalenwildbestände di
 behoben werden können.
 Art.
 
-6
+6 4
 
 Umsetzung der Massnahmen
 
-Das Jagdinspektorat teilt den Waldeigentümern nach Anhörung des Forstinspektorates bis Ende Februar mit, welche
-beitragsberechtigten Massnahmen im laufenden Jahr ausgeführt werden dürfen. Es berücksichtigt dabei den
+Das Amt für Jagd und Fischerei teilt den Waldeigentümern nach Anhörung des Amtes für Wald bis Ende Februar mit,
+welche beitragsberechtigte Massnahmen im laufenden Jahr ausgeführt werden dürfen. Es berücksichtigt dabei den
 verfügbaren Jahreskredit.
 Art.
 
-7
+7 5
 
 Auszahlung der Kantonsbeiträge
 
-1 Die Abrechnungen für Arbeiten, welche im laufenden Jahr ausgeführt worden sind, müssen dem Jagdinspektorat bis
+1 Die Abrechnungen für Arbeiten, welche im laufenden Jahr ausgeführt worden sind, müssen dem Amt für Jagd und
 
-spätestens Ende November eingereicht werden. Dieses prüft die Abrechnungen und entrichtet die Beiträge.
-
-2 In begründeten Fällen kann das Jagdinspektorat die Frist für die Einreichung der Abrechnungen erstrecken.
+Fischerei bis spätestens Ende November eingereicht werden. Dieses prüft die Abrechnungen und entrichtet die Beiträge.
+2 In begründeten Fällen kann das Amt für Jagd und Fischerei die Frist für die Einreichung der Abrechnungen erstrecken.
 
 III.
 
@@ -123,7 +123,7 @@ Art.
 
 Aufhebung bisherigen Rechts
 
-Das Reglement zur Schätzung und Entschädigung von Wildschäden im Wald vom 29. Oktober 1990 3 wird aufgehoben.
+Das Reglement zur Schätzung und Entschädigung von Wildschäden im Wald vom 29. Oktober 1990 6 wird aufgehoben.
 Art.
 
 9
@@ -135,7 +135,7 @@ Art.
 
 Übergangsregelung Beiträge für Zäunungen von Pflanzungen und natürlichen Verjüngungen sowie Beiträge an
 Einzelschutzmassnahmen. Vorausgesetzt wird, dass diese Massnahmen zur Begrenzung und Behebung der
-Wildschäden notwendig sind. Im übrigen gelten Artikel 29 und 30 der kantonalen Jagdverordnung 4 .
+Wildschäden notwendig sind. Im übrigen gelten Artikel 29 und 30 der kantonalen Jagdverordnung 7 .
 2 Die anrechenbaren Kosten für das Erstellen von Wildzäunen werden gemäss Artikel 4 Absatz 2 dieser Verordnung
 
 ermittelt.
@@ -143,15 +143,16 @@ ermittelt.
 
 Artikel 7 dieser Verordnung.
 Art.
+1
 
 10
 
 2. Verfahren
 
-1 Waldeigentümer haben Beitragsgesuche für Massnahmen zur Begrenzung und Behebung von Wildschäden bis Ende
+8 Waldeigentümer haben Beitragsgesuche für Massnahmen zur Begrenzung und Behebung von Wildschäden bis Ende
 
-November dem Forstinspektorat einzureichen. Dieses leitet die Gesuche mit seiner Stellungnahme dem Jagdinspektorat
-weiter.
+November dem Amt für Wald einzureichen. Dieses leitet die Gesuche mit seiner Stellungnahme dem Amt für Jagd und
+Fischerei weiter.
 2 Die Waldeigentümer haben die Notwendigkeit der Massnahmen zu begründen und sich rechtsverbindlich zu
 
 verpflichten, bei einer allfälligen Umsetzung der Massnahmen die nach Abzug des Kantonsbeitrages verbleibenden
@@ -167,20 +168,35 @@ Art.
 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 1999 in Kraft.
-
 Endnoten
 1
 
-740.010
+BR 740.010
 
 2
 
-BR 740.300
+Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
 
 3
 
-AGS 1990, 2395, AGS 1996, 3564
+BR 740.300
 
 4
 
-740.010
+Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
+
+5
+
+Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
+
+6
+
+AGS 1990, 2395, AGS 1996, 3564
+
+7
+
+BR 740.010
+
+8
+
+Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
