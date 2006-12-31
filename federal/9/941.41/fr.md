@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1980/522_522_522"
 title: "Loi fédérale du 25 mars 1977 sur les explosifs (LExpl)"
 short: "LExpl"
 lang: "fr"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/522_522_522/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1980-522_522_522-20050801-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/522_522_522/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1980-522_522_522-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les substances explosibles
 941.41
 
 (Loi sur les explosifs)
-du 25 mars 1977 (Etat le 7 juin 2005)
+du 25 mars 1977 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 20, al. 1, 31bis, al. 2, 32, al. 3, 34ter, 40bis, 64bis, 69bis et 85, ch. 7,
@@ -50,8 +50,8 @@ des constructions.
 RO 1980 522
 1
 [RS 1 3; RO 1976 2001, 1985 659, 1993 3040]. Aux dispositions mentionnées
-correspondent actuellement les art. 60, al. 1, 95, al. 1, 107, 110, 118, 123, al. 1 et 173,
-al. 1, let. b de la Constitution du 18 avril 1999 (RS 101).
+correspondent actuellement les art. 60 al. 1, 95 al. 1, 107, 110, 118, 123 al. 1 et 173
+al. 1 let. b de la Constitution du 18 avril 1999 (RS 101).
 2
 Nouvelle teneur selon le ch. I 3 de la LF du 22 juin 2001 relative à la coordination de la
 législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des
@@ -158,11 +158,11 @@ b.
 sont destinés au simple divertissement comme les pièces d’artifice.
 
 Art. 7a7
-1
 
 Poudre de guerre
 
-Est réputé poudre de guerre:
+1 Est réputé poudre de guerre:
+
 a.
 
 tout produit utilisable comme propulseur de projectile, voire comme partie de
@@ -173,9 +173,9 @@ b.
 tout produit utilisable comme propulseur d’engin pyrotechnique, voire
 comme partie de produit fini ou semi-fini.
 
-2
+2 Le Conseil fédéral peut exclure les agents propulseurs qui sont également utilisa-
 
-Le Conseil fédéral peut exclure les agents propulseurs qui sont également utilisables à d’autres fins.
+bles à d’autres fins.
 
 Section 28
 
@@ -215,10 +215,9 @@ Fabrication, importation, exportation et transit10
 1 La fabrication en Suisse de matières explosives et de poudre de guerre ainsi que
 
 leur importation sont soumises à l’autorisation de la Confédération. L’autorisation de
-fabriquer des matières explosives ou de la poudre de guerre inclut le droit de les
-vendre sur le territoire suisse. L’autorisation d’importer de la poudre de guerre
-accordée en vertu de la législation sur les armes vaut également autorisation
-d’importer au sens de la présente loi.11
+fabriquer des matières explosives ou de la poudre de guerre inclut le droit de les vendre sur le territoire suisse. L’autorisation d’importer de la poudre de guerre accordée
+en vertu de la législation sur les armes vaut également autorisation d’importer au
+sens de la présente loi.11
 1bis L’exportation et le transit de matières explosives et de poudre de guerre sont
 
 réglés:
@@ -449,8 +448,8 @@ des circonstances.
 18
 
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
-17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
+La désignation de l’unité administrative a été adaptée en aplication de l’art. 16 al. 3 de l’O
+du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
 cette modification dans tout le présent texte.
 
 7
@@ -503,9 +502,9 @@ Entreposage de matières explosives
 1 A l’entreposage, les explosifs et les cordeaux détonants seront séparés des autres
 
 moyens d’allumage détonants.
-2 Les entrepôts des fabricants, importateurs et vendeurs seront aménagés et entrete-
+2 Les entrepôts des fabricants, importateurs et vendeurs seront aménagés et entre-
 
-nus selon une technique de sécurité éprouvée; ils devront notamment être situés à
+tenus selon une technique de sécurité éprouvée; ils devront notamment être situés à
 une distance suffisante des habitations, voies publiques et services d’intérêt général.
 3 Le Conseil fédéral fixe les conditions de sécurité auxquelles les magasins des utili-
 
@@ -741,22 +740,16 @@ prend à son égard les décisions qui s’imposent.
 et en cas de violation grave des mesures de protection ou de sécurité séquestrer les
 matières explosives et les engins pyrotechniques, retirer les autorisations et faire
 interrompre la fabrication.
-Art. 36
+Art. 3628
 
 Voies de recours
 
-1 L’unité administrative désignée par le Conseil fédéral connaît des recours contre les
-
-décisions relatives aux permis d’emploi.28
-2 Les décisions cantonales de dernière instance concernant les permis d’acquisition
-
-peuvent être portées devant le Département fédéral de justice et police, qui statue
-définitivement.
-3 Au demeurant, les dispositions générales de la procédure fédérale sont applicables.
+L’office fédéral compétent connaît des recours contre les décisions relatives aux
+permis d’emploi.
 
 Section 8
 
-Dispositions pénales
+Dispositions pénales29
 
 Art. 37
 
@@ -767,24 +760,28 @@ acquis, utilisé ou détruit,
 celui qui aura donné des indications fausses ou incomplètes, déterminantes pour
 l’octroi d’une autorisation prévue par la présente loi,
 celui qui aura fait usage d’une autorisation obtenue au moyen de telles indications,
+sera passible, s’il a agi intentionnellement, de l’emprisonnement ou de l’amende. Si
+le délinquant a agi par négligence, il est passible des arrêts ou de l’amende.
+
 27
 28
+29
 
 12
 
 Introduite par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er avril 1998
 (RO 1998 990 992; FF 1996 II 1023).
-Nouvelle teneur selon le ch. I 3 de la LF du 22 juin 2001 relative à la coordination de la
-législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des
-biens, en vigueur depuis le 1er mars 2002 (RO 2002 248 257; FF 2000 3151).
+Nouvelle teneur selon le ch. 136 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
 
 Substances explosibles – LF
 
 941.41
 
-sera passible, s’il a agi intentionnellement, de l’emprisonnement ou de l’amende. Si
-le délinquant a agi par négligence, il est passible des arrêts ou de l’amende.
-2.29 Celui qui, sans autorisation, aura fabriqué, importé ou fait le commerce de poudre de guerre ou de produits finis ou semi-finis contenant de la poudre de guerre sera
+2.30 Celui qui, sans autorisation, aura fabriqué, importé ou fait le commerce de poudre de guerre ou de produits finis ou semi-finis contenant de la poudre de guerre sera
 puni de l’amende.
 Art. 38
 
@@ -795,7 +792,8 @@ vertu de celle-ci,
 celui qui, au mépris des devoirs que lui imposent la présente loi ou ses dispositions
 d’exécution, aura violé son obligation de tenir des registres, de déclarer ou de renseigner,
 celui qui, de toute autre manière, aura contrevenu intentionnellement aux prescriptions de la présente loi ou aux dispositions d’exécution y relatives, ou à une décision
-à lui signifiée (art. 35) sous la menace de la peine prévue au présent art., sera passible des arrêts ou de l’amende.
+à lui signifiée (art. 35) sous la menace de la peine prévue au présent article,
+sera passible des arrêts ou de l’amende.
 2. Si le délinquant a agi par négligence, il est passible de l’amende.
 Art. 39
 
@@ -816,39 +814,44 @@ l’auteur ayant agi intentionnellement ou par négligence.
 3 Lorsque le chef d’entreprise ou l’employeur, le mandant ou le représenté est une
 
 personne morale, une société en nom collectif ou en commandite, une entreprise
-individuelle ou une collectivité sans personnalité juridique, l’al. 2 s’applique aux organes et à leurs membres, aux associés gérants, dirigeants effectifs ou liquidateurs
+individuelle ou une collectivité sans personnalité juridique, l’al. 2 s’applique aux
+organes et à leurs membres, aux associés gérants, dirigeants effectifs ou liquidateurs
 fautifs.
+Art. 40
 
-29
+Rapport avec d’autres dispositions pénales
+
+1 L’application des art. 224 à 226 du code pénal suisse31 n’exclut celle des disposi-
+
+tions pénales de la présente loi que lorsqu’ils saisissent l’acte sous tous ses aspects,
+tant sur le plan de l’illicéité que sur celui de la culpabilité.
+
+30
+
+31
 
 Nouvelle teneur selon le ch. I 3 de la LF du 22 juin 2001 relative à la coordination de la
 législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des
 biens, en vigueur depuis le 1er mars 2002 (RO 2002 248 257; FF 2000 3151).
+RS 311.0
 
 13
 
 941.41
-Art. 40
 
 Commerce
 
-Rapport avec d’autres dispositions pénales
-
-1 L’application des art. 224 à 226 du code pénal suisse30 n’exclut celle des disposi-
-
-tions pénales de la présente loi que lorsqu’ils saisissent l’acte sous tous ses aspects,
-tant sur le plan de l’illicéité que sur celui de la culpabilité.
-2 et 3 ...31
+2 et 3 ...32
 4 Les dispositions pénales de la présente loi priment les art. 49 et 50 de la loi du
 
-15 décembre 2000 sur les produits chimiques32 et les art. 112 et 113 de la loi fédérale
-du 20 mars 1981 sur l’assurance-accidents33.34
+15 décembre 2000 sur les produits chimiques33 et les art. 112 et 113 de la loi fédérale
+du 20 mars 1981 sur l’assurance-accidents34.35
 Art. 41
 
 Poursuite pénale
 
 1 La poursuite pénale incombe aux cantons.
-2...35
+2...36
 
 Section 9
 
@@ -859,7 +862,7 @@ Art. 42
 Exécution
 
 1 Le Conseil fédéral arrête les dispositions d’exécution.
-2 Les cantons désignent les autorités d’exécution compétentes et édictent les dispositions que requiert leur organisation; ...36
+2 Les cantons désignent les autorités d’exécution compétentes et édictent les dispositions que requiert leur organisation; ...37
 3 Dans la mesure où elle n’est pas expressément attribuée à la Confédération, l’exé-
 
 cution de la présente loi est du ressort des cantons. Ceux-ci peuvent, dans les limites
@@ -876,32 +879,6 @@ Dispositions transitoires
 entend poursuivre son activité doit en demander l’autorisation à l’autorité cantonale
 chargée de l’octroi des autorisations dans les trois mois à compter de l’entrée en
 vigueur de la présente loi.
-
-30
-31
-32
-33
-34
-35
-36
-
-14
-
-RS 311.0
-Abrogés par l’art. 45 de la LF du 13 déc. 1996 sur le matériel de guerre (RS 514.51).
-RS 813.1
-RS 832.20
-Nouvelle teneur selon le ch. II 5 de l’annexe à la loi du 15 déc. 2000 sur les produits
-chimiques, en vigueur depuis le 1er août 2005 (RS 813.1; RO 2005 2293).
-Abrogé par le ch. I de la LF du 13 déc. 1996 (RO 1998 990; FF 1996 II 1023).
-2e membre de la phrase abrogé par le ch. II 54 de la LF du 15 déc. 1989 relative à
-l’approbation d’actes législatifs des cantons par la Confédération (RO 1991 362;
-FF 1988 II 1293).
-
-Substances explosibles – LF
-
-941.41
-
 2 L’autorisation de vendre des matières explosives sera subordonnée à la condition
 
 que son titulaire dispose des entrepôts prescrits une année au plus tard après la délivrance de l’autorisation.
@@ -909,6 +886,29 @@ que son titulaire dispose des entrepôts prescrits une année au plus tard aprè
 
 teurs devront remettre leur stock de matières explosives à leur fournisseur, contre un
 dédommagement approprié, ou solliciter un permis d’acquisition.
+32
+33
+34
+35
+36
+37
+
+14
+
+Abrogés par l’art. 45 de la LF du 13 déc. 1996 sur le matériel de guerre (RS 514.51).
+RS 813.1
+RS 832.20
+Nouvelle teneur selon le ch. II 5 de l’annexe à la loi du 15 déc. 2000 sur les produits
+chimiques, en vigueur depuis le 1er août 2005 (RS 813.1; RO 2005 2293).
+Abrogé par le ch. I de la LF du 13 déc. 1996 (RO 1998 990; FF 1996 II 1023).
+2e membre de la phrase abrogé par le ch. II 54 de la LF du 15 déc. 1989 relative
+à l’approbation d’actes législatifs des cantons par la Confédération (RO 1991 362;
+FF 1988 II 1293).
+
+Substances explosibles – LF
+
+941.41
+
 4 Les vendeurs qui cessent leur activité ou qui n’obtiennent plus d’autorisation sont
 
 également tenus de restituer leur stock à leur fournisseur.
@@ -919,12 +919,11 @@ de la présente loi.
 6 Pour les gros utilisateurs, ce délai est de cinq ans. Par la suite, l’effectif de leurs
 
 ouvriers titulaires d’un permis d’emploi devra correspondre aux commandes à exécuter.
-7
+7 Jusqu’à l’entrée en vigueur de la législation de la Confédération sur les armes, les
 
-Jusqu’à l’entrée en vigueur de la législation de la Confédération sur les armes, les
 art. 9, 10, 15, 17, 27 à 32 et 34 à 41 sont également applicables aux munitions qui ne
-sont pas soumises à la loi fédérale du 13 décembre 1996 sur le matériel de guerre37;
-le Conseil fédéral fixe les modalités d’application.38
+sont pas soumises à la loi fédérale du 13 décembre 1996 sur le matériel de guerre38;
+le Conseil fédéral fixe les modalités d’application.39
 Art. 44
 
 Réserves en faveur des cantons
@@ -936,7 +935,7 @@ Art. 45
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 30 avril 1849 sur le droit régalien de la poudre à canon39 est abrogée.
+La loi fédérale du 30 avril 1849 sur le droit régalien de la poudre à canon40 est abrogée.
 Art. 46
 
 Référendum et entrée en vigueur
@@ -944,12 +943,12 @@ Référendum et entrée en vigueur
 1 La présente loi est soumise au référendum facultatif.
 2 Le Conseil fédéral fixe la date de son entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er juin 198040
+Date de l’entrée en vigueur: 1er juin 198041
 
-37
 38
 39
 40
+41
 
 RS 514.51
 Introduit par le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er avril 1998
