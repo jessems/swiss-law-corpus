@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "725a"
 title: "Kantonale Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/60398/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/60399/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11430"
 format: "pdf"
 ---
@@ -887,7 +887,7 @@ kantonalen Jagdkasse.
 
 Übertretungen
 
-Übertretungen der §§ 17, 18, 19, 20, 20a, 21, 22, 26 Absatz 2 und § 37 werden mit Haft oder Busse bestraft.
+Übertretungen der §§ 17, 18, 19, 20, 20a, 21, 22, 26 Absatz 2 und § 37 werden mit Busse 47a bestraft.
 
 12. Schlussbestimmungen
 
@@ -919,3 +919,197 @@ Luzern, 28. Juni 1990
 Im Namen des Regierungsrates
 Der Schultheiss: Muff
 Der Staatsschreiber: Baumeler
+
+* G 1990 432. Vom Bundesrat am 28. Juni 1990 genehmigt.
+1 SRL Nr. 725
+2 Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+3 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+4 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+5 SRL Nr. 725. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+6 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+7 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+8 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+9 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+10 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+11 Eingefügt durch Änderung vom 12. Februar 1993, in Kraft seit dem 1. April 1993 (G 1993 157). Die Absätze 3 und 4 wurden zu den
+Absätzen 4 und 5.
+12 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+13 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+14 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+15 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+16 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+17 Fassung gemäss Änderung vom 23. Mai 1995, in Kraft seit dem 1. Januar 1996 (G 1995 245).
+18 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+19 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+20 Fassung gemäss Änderung vom 15. April 1997, in Kraft seit dem 1. Mai 1997 (G 1997 131).
+21 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+22 Fassung gemäss Änderung vom 30. Juni 2000, in Kraft seit dem 1. August 2000 (G 2000 254).
+23 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+24 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+25 SR 922.01
+26 Aufgehoben durch Änderung vom 30. Juni 2000, in Kraft seit dem 1. August 2000 (G 2000 254).
+
+27 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+28 Gemäss Änderung vom 15. April 1997, in Kraft seit dem 1. Mai 1997 (G 1997 131), wurde Absatz 1 neu gefasst und Absatz 2
+aufgehoben, die Absätze 3–7 wurden zu den Absätzen 2–6.
+29 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+30 SR 922.0
+31 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+32 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+33 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+34 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+35 Eingefügt durch Änderung vom 12. Februar 1993, in Kraft seit dem 1. April 1993 (G 1993 157).
+36 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+37 Fassung gemäss Änderung vom 12. Februar 1993, in Kraft seit dem 1. April 1993 (G 1993 157).
+38 Fassung gemäss Änderung vom 20. Januar 1995, in Kraft seit dem 1. Februar 1995 (G 1995 34).
+39 Gemäss Änderung vom 20. Januar 1995, in Kraft seit dem 1. Februar 1995 (G 1995 34), wurde § 36a eingefügt. Die bisherigen §§ 36a
+und b, eingefügt durch Änderung vom 12. Februar 1993, in Kraft seit dem 1. April 1993 (G 1993 157), wurden neu zu §§ 36b und c.
+40 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+41 Gemäss Änderung vom 20. Januar 1995, in Kraft seit dem 1. Februar 1995 (G 1995 34), wurde § 36a eingefügt. Die bisherigen §§ 36a
+und b, eingefügt durch Änderung vom 12. Februar 1993, in Kraft seit dem 1. April 1993 (G 1993 157), wurden neu zu §§ 36b und c.
+42 Gemäss Änderung vom 20. Januar 1995, in Kraft seit dem 1. Februar 1995 (G 1995 34), wurde § 36a eingefügt. Die bisherigen §§ 36a
+und b, eingefügt durch Änderung vom 12. Februar 1993, in Kraft seit dem 1. April 1993 (G 1993 157), wurden neu zu §§ 36b und c.
+43 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208), wurde ein neuer Absatz 2 eingefügt; die
+bisherigen Absätze 2–8 wurden zu den Absätzen 3–9.
+44 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+45 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+46 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+47 Fassung gemäss Änderung vom 30. Juni 2000, in Kraft seit dem 1. August 2000 (G 2000 254).
+47a Gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451), wurde der Ausdruck «Haft oder Busse»
+durch «Busse» ersetzt.
+48 V XVI 171 (SRL Nr. 725a)
+
+Anhang 1
+
+Kantonale Jagdbanngebiete
+
+Jagdbanngebiete gemäss § 28 Absatz 1 sind:
+a.
+
+Jagdbanngebiet am oberen Ende des Sempachersees (Gemeinde Sempach),
+
+b. Jagdbannbezirk der Stadt Luzern (Gemeinde Luzern),
+c. Jagdbannbezirk Flusspartie der Reuss von der Einmündung der Emme aufwärts bis zur Reussinsel,
+soweit die Reuss in diesem Abschnitt in der Gemeinde Littau liegt.
+
+Die geografische Umschreibung der Jagdbanngebiete ergibt sich aus den entsprechenden
+Regierungsratsbeschlüssen.
+
+1
+
+Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 208).
+
+Tabelle der Änderungen der Kantonalen Verordnung über die Jagd und den Schutz wildlebender
+Säugetiere und Vögel (Kantonale Jagdverordnung) vom 28. Juni 1990 (G 1990 432)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+12. 2. 93
+
+—
+
+G 1993 157
+
+geändert
+eingefügt
+
+2.
+
+Änderung
+
+20. 1. 95
+
+K 1995 237
+
+G 1995 34
+
+3.
+4.
+5.
+
+Änderung
+Änderung
+Änderung
+
+23. 5. 95
+15. 4. 97
+30. 6. 00
+
+—
+K 1997 1211
+—
+
+G 1995 245
+G 1997 131
+G 2000 254
+
+6.
+
+Änderung
+
+23. 3. 04
+
+—
+
+G 2004 208
+
+§§ 3, 5, 7, 36, 37, 41
+§§ 35a, 36a, 36b;
+Anhang
+§§ 20, 36, 36b, 36c
+§ 36a
+§ 13
+§§ 18, 24
+§§ 2, 15, 16, 20, 22, 42
+§ 20a
+Ingress; Titel vor § 1;
+§§ 1–5, 7–9, 11, 12, 15,
+16, 19, 20, 20a, 23, 27–31,
+35a, 36a, 37, 39–41;
+Anhang
+§ 1a
+§ 42
+
+7.
+
+Änderung
+
+12. 12. 06
+
+—
+
+G 2006 451
+
+1
+
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+
+eingefügt
+geändert
