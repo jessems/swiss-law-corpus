@@ -4,25 +4,26 @@ sr: "642.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363"
 title: "Ordonnance du DFF du 10 février 1993 sur la déduction des frais professionnels des personnes exerçant une activité lucrative dépendante en matière d'impôt fédéral direct (Ordonnance sur les frais professionnels)"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
+Ordonnance du DFF
 sur la déduction des frais professionnels
 des personnes exerçant une activité lucrative
 dépendante en matière d’impôt fédéral direct
 
 642.118.1
 
-du 10 février 1993 (Etat le 1er novembre 2005)
+(Ordonnance sur les frais professionnels)1
+du 10 février 1993 (Etat le 12 décembre 2006)
 
 Le Département fédéral des finances,
 vu l’art. 26 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct
-(LIFD)1;
+(LIFD)2;
 vu l’art. 1, let. a, de l’ordonnance du 18 décembre 1991 sur la délégation
-d’attributions au Département des finances en matière d’impôt fédéral direct2,
+d’attributions au Département des finances en matière d’impôt fédéral direct3,
 arrête:
 Art. 1
 
@@ -44,19 +45,25 @@ Epoux
 Les déductions pour frais professionnels sont accordées à tout époux exerçant une
 activité lucrative dépendante. Si l’un des époux seconde l’autre dans sa profession,
 son commerce ou son entreprise, les déductions sont admissibles s’il existe un rapport de travail faisant l’objet d’un décompte avec les assurances sociales.
-Art. 3
+Art. 34
 
 Fixation des déductions forfaitaires
 
 Le Département fédéral des finances fixe les déductions forfaitaires (art. 5, al. 3, 6,
-al. 1 et 2, 7, al. 1, 9, al. 2, et 10) pour chaque année de calcul et les publie dans un
-appendice joint à la présente ordonnance.
+al. 1 et 2, 7, al. 1, 9, al. 2, et art. 10) et les publie dans un appendice à la présente
+ordonnance.
 
 RO 1993 1363
 1
-RS 642.11
+Nouvelle teneur selon le ch. I de l'O du DFF du 3 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4887).
 2
+RS 642.11
+3
 RS 642.118
+4
+Nouvelle teneur selon le ch. I de l'O du DFF du 3 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4887).
 
 1
 
@@ -94,10 +101,9 @@ Art. 6
 
 Surplus de dépenses pour repas
 
-1 Le surplus de dépenses pour repas peut être pris en compte dans le cadre des
+1 En cas de surplus de dépenses pour repas, seule la déduction forfaitaire visée à
 
-déductions forfaitaires visées à l’art. 3, la justification de frais plus élevés étant
-exclue,
+l’art. 3 est autorisée:
 a.
 
 lorsque le contribuable ne peut prendre un repas principal à la maison parce
@@ -106,13 +112,12 @@ parce que la pause-repas est trop courte; ou
 
 b.
 
-en cas de travail par équipes ou de nuit à horaire continu.
+en cas de travail par équipes ou de nuit à horaire continu.5
 
 2 Seule la demi-déduction est autorisée lorsque l’employeur contribue à l’abaisse-
 
-ment du prix des repas (contribution en espèces, remise de bons, etc.) ou lorsque les
-repas peuvent être pris dans une cantine, dans un restaurant pour le personnel ou un
-restaurant de l’employeur.
+ment du prix des repas par un moyen autre qu’en espèces (remise de bons) ou lorsque les repas peuvent être pris dans une cantine, dans un restaurant pour le personnel
+ou un restaurant de l’employeur.6
 3 Aucune déduction n’est admise, faute de surplus de dépenses, lorsque l’estimation
 
 des prestations en nature faite par l’employeur est inférieure aux taux fixés par l’administration fiscale ou lorsque le contribuable peut se restaurer à un prix se situant
@@ -120,17 +125,23 @@ au-dessous de ces taux.
 4 Le travail à horaire irrégulier est assimilé au travail par équipes si les deux repas
 
 principaux ne peuvent être pris à domicile aux heures habituelles.
+5
+6
 
 2
 
-Déduction des frais professionnels des personnes exerçant
-une activité lucrative dépendante
+Nouvelle teneur selon le ch. I de l'O du DFF du 3 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4887).
+Nouvelle teneur selon le ch. I de l'O du DFF du 3 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4887).
+
+Ordonnance sur les frais professionnels
 
 642.118.1
 
-5 Le nombre de jours de travail par équipes ou de nuit doit être indiqué par l’em-
+5 Sur demande, l’employeur doit attester le nombre de jours de travail par équipes ou
 
-ployeur dans le certificat de salaire.
+de nuit ainsi que le lieu de travail.7
 6 Les déductions forfaitaires mentionnées aux al. 1 ou 2 ne peuvent pas être revendi-
 
 quées en même temps que celles qui figurent à l’art. 9, al. 2.
@@ -175,53 +186,67 @@ de séjour.
 
 dépenses résultant du retour régulier au domicile fiscal ainsi que les frais nécessités
 au lieu de séjour par le déplacement entre le logement et le lieu de travail, conformément à l’art. 5.
-Art. 10
 
-Activité accessoire occasionnelle
+7
 
-Une déduction forfaitaire conformément à l’art. 3 est autorisée pour les frais professionnels du contribuable qui exerce occasionnellement une activité lucrative accessoire. La justification de frais plus élevés est réservée (art. 4).
+Nouvelle teneur selon le ch. I de l'O du DFF du 3 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4887).
 
 3
 
 642.118.1
-Art. 11
+Art. 108
 
 Impôts
+
+Activité accessoire
+
+Une déduction forfaitaire conformément à l’art. 3 est autorisée pour les frais professionnels du contribuable qui exerce une activité lucrative accessoire. La justification
+de frais plus élevés est réservée (art. 4).
+Art. 11
 
 Dispositions finales
 
 1 L’ordonnance du Département fédéral des finances du 7 mai 1992 sur la déduction
 
-des dépenses professionnelles en matière d’impôt fédéral3 direct est abrogée.
+des dépenses professionnelles en matière d’impôt fédéral9 direct est abrogée.
 2 La présente ordonnance entre en vigueur le 1er janvier 1995.
 
-3
+Disposition transitoire relative à la modification du 3 novembre 200610
+Dans les cas exceptionnels où l’ancien «certificat de salaire» est utilisé pour l’année
+fiscale 2007, le droit actuel est applicable jusqu’au 31 décembre 2007.
+
+8
+9
+10
 
 4
 
+Nouvelle teneur selon le ch. I de l'O du DFF du 3 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4887).
 [RO 1992 1166]
+RO 2006 4887
 
 642.118.1
 
-Déduction des frais professionnels des personnes exerçant
-une activité lucrative dépendante
+Ordonnance sur les frais professionnels
 
-Appendice4
+Appendice11
 (art. 3)
-Les déductions forfaitaires selon l’art. 3 s’élèvent pour l’année de calcul 2006 à:
+A partir de l’année fiscale 2007, les déductions forfaitaires selon l’art. 3 s’élèvent à:
 Frais de déplacement avec un véhicule privé
 (art. 5, al. 3)
 – vélos,
 cyclomoteurs,
 par an
-motocycles légersa
-par kilomètre parcouruc
-– motocyclesb
+motocycles légers12
+– motocycles13
+par kilomètre parcouru14
 – autos
-par kilomètre parcouruc
+par kilomètre parcouru7
 Surplus de dépenses pour repas
-a. Pour les repas pris hors du domicile
-et lors de travail par équipes ou de nuit
+a. Pour les repas pris hors du domicile et lors de travail
+par équipes ou de nuit
 (art. 6, al. 1 et 2)
 – déduction totale
 pour repas principal,
@@ -236,9 +261,7 @@ b. Lors du séjour hors du domicile
 – déduction totale
 par jour
 par an
-d
-par jour
-– déduction partielle
+– déduction partielle15 par jour
 par an
 
 Fr.
@@ -247,50 +270,50 @@ Fr.
 –.40
 –.65
 
-14.—
-3000.—
-7.—
-1500.—
-28.—
-6000.—
-21.—
-4500.—
+15.—
+3200.—
+7.50
+1600.—
+30.—
+6400.—
+22.50
+4800.—
 
 Autres frais professionnels
 (art. 7, al. 1)
 3 % du salaire net,
 au minimum, par an
 au maximum, par an
-Activité accessoire occasionnelle
-(art. 10)
-20 % des revenus nets,
-au minimum, par an
-au maximum, par an
-a
-b
-c
-
-d
-
-4
 
 1900.—
 3800.—
 
-700.—
-2200.—
+20 % des revenus nets,
+au minimum, par an
+au maximum, par an
 
+800.—
+2400.—
+
+Activité accessoire
+(art. 10)
+
+11
+12
+13
+14
+
+15
+
+Introduit par le ch. I de l’O du 29 juin 1994 (RO 1994 1673). Nouvelle teneur selon le
+ch. I de l’O du DFF du 19 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 3247).
 Cylindrée jusqu’à 50 cm3, plaque d’immatriculation avec fond jaune.
 Cylindrée au-dessus de 50 cm3, plaque d’immatriculation avec fond blanc.
 Demeure réservé l’art. 5, al. 4 (échelonnement des déductions forfaitaires en fonction du
-nombre de km parcourus, limitation pour le déplacement aller et retour de midi
-à la déduction accordée pour les repas pris hors du domicile).
-La déduction partielle doit être appliquée lorsque, conformément à l’art. 6, al. 2,
-seule une demi-déduction est admise pour l’un des repas principaux.
-
-Introduit par le ch. I de l’O du 29 juin 1994 (RO 1994 1673). Nouvelle teneur selon le
-ch. I de l’O du DFF du 22 juillet 2004 (RO 2004 3559). Mise à jour selon le ch. I de l’O
-du DFF du 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4815.
+nombre de km parcourus, limitation pour le déplacement aller et retour de midi à la
+déduction accordée pour les repas pris hors du domicile).
+La déduction partielle doit être appliquée lorsque, conformément à l’art. 6, al. 2, seule une
+demi-déduction est admise pour l’un des repas principaux.
 
 5
 
