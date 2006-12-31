@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "161.1"
 title: "Gesetz über das Stimm- und Wahlrecht"
 lang: "de"
-version: "2003-09-01"
-source: "https://www.lexfind.ch/tolv/87939/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/87941/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17825"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ Wohnsitzpflicht
 
 2003, in Kraft gesetzt auf den 1. September 2003.
 
-1/2004
+1/2007
 
 1
 
@@ -111,7 +111,7 @@ und Wahlen fest. Sie beachtet bei der Gesamterneuerung der Gemeindebehörden die
 Bei eidgenössischen und kantonalen Abstimmungen und Wahlen amtet die
 Staatskanzlei als kantonales Wahlbüro.
 
-1/2004
+1/2007
 
 Stimm- und Wahlrecht - G
 
@@ -141,9 +141,8 @@ schliessen.
 § 10
 Die Stimmberechtigten können ihre Stimme an der Urne, vorzeitig bei
 einer von der Gemeindebehörde bezeichneten Stelle oder brieflich abgeben.
-2
-Ehegatten im gleichen Haushalt können sich an der Urne oder bei der
-vorzeitigen Stimmabgabe gegenseitig vertreten.
+1)2 Im gleichen Haushalt lebende Ehegatten oder Personen in eingetragener Partnerschaft können sich an der Urne oder bei der vorzeitigen
+Stimmabgabe gegenseitig vertreten.
 3
 Stimmberechtigte, die am Schreiben wegen Krankheit, Unfall oder Gebrechen verhindert sind, können eine andere Person ermächtigen, die
 Stimm- oder Wahlzettel nach ihrem Willen auszufüllen sowie die zur
@@ -153,8 +152,6 @@ Die briefliche Stimmabgabe ist ab Zustellung des Stimmaterials zulässig.
 Die Stimme hat spätestens am Vortag des Abstimmungstages einzutreffen.
 1
 
-1/2004
-
 161.1
 
 Kommunales
@@ -163,6 +160,12 @@ Wahlbüro
 Wahllokale
 
 Stimmabgabe
+
+1) Fassung gemäss G vom 13. September 2006, vom Bund genehmigt am 22. De-
+
+zember 2006, in Kraft gesetzt auf den 1. Januar 2007.
+
+1/2007
 
 3
 
@@ -227,7 +230,7 @@ Für die Ermittlung des Ergebnisses sind von der Gesamtzahl der Stimmoder Wahlze
 
 4
 
-1/2004
+1/2007
 
 Stimm- und Wahlrecht - G
 
@@ -245,7 +248,8 @@ B. Abstimmungen
 1)1 Das Stimmaterial umfasst den Stimmrechtsausweis, die Stimmzettel,
 ein Stimmzettelcouvert und die Vorlagen mit Botschaften.
 2
-Für jede Vorlage ist ein separater Stimmzettel zu verwenden. Vorbehalten bleibt § 69 Absatz 4.
+Für jede Vorlage ist ein separater Stimmzettel zu verwenden.
+Vorbehalten bleibt § 69 Absatz 4.
 § 17
 1
 Die Botschaften werden bei kantonalen Vorlagen vom Regierungsrat, bei
@@ -256,10 +260,9 @@ Regelungen der Gemeindeordnung.
 3
 In den Botschaften zu Initiativen und Referenden sind auch die wesentlichen abweichenden Auffassungen aufzuführen.
 § 18
-1
-Das Stimmaterial ist frühestens vier und spätestens drei Wochen vor dem
-Abstimmungstag zuzustellen. Vorlagen und Botschaften können früher
-zugestellt werden.
+2)1 Die Gemeinden versenden das Stimmaterial so, dass es frühestens vier
+und spätestens drei Wochen vor dem Abstimmungstag bei den Stimmberechtigten eintrifft. Vorlagen und Botschaften können früher zugestellt
+werden.
 2
 Die Gemeinden können Vorlagen und Botschaften pro Haushalt nur
 einmal zustellen, falls nicht ein stimmberechtigtes Haushaltsmitglied die
@@ -268,7 +271,7 @@ persönliche Zustellung verlangt.
 Eine Vorlage ist angenommen, wenn die Zahl der Ja-Stimmen jene der
 Nein-Stimmen übertrifft.
 
-Stimmaterial
+Stimmmaterial
 
 Botschaften
 
@@ -282,7 +285,11 @@ der Vorlage
 
 2003, in Kraft gesetzt auf den 1. September 2003.
 
-1/2004
+2) Fassung gemäss G vom 13. September 2006, vom Bund genehmigt am 22. De-
+
+zember 2006, in Kraft gesetzt auf den 1. Januar 2007.
+
+1/2007
 
 5
 
@@ -339,13 +346,13 @@ erreicht haben;
 
 6
 
-1/2004
+1/2007
 
 Stimm- und Wahlrecht - G
 
-§ 25
-Kantonale Wahlen sowie Wahlen in die Gemeindebehörden bedürfen der
-Genehmigung:
+§ 25 1)
+Kantonale Wahlen sowie Wahlen in das Gemeindeparlament und in die
+Gemeindebehörde bedürfen der Genehmigung:
 1. des Grossen Rates bei Grossrats-, Regierungsrats- und Ständeratswahlen;
 2. des zuständigen Departementes des Regierungsrates bei den übrigen
 Wahlen.
@@ -368,12 +375,8 @@ erfolgt Einzelwahl.
 Erste Wahlgänge sind bis zum 69. Tag vor dem Abstimmungstag anzukündigen. Gleichzeitig ist darauf hinzuweisen, dass Vorschläge zur Aufnahme auf die Namenliste bis zum 55. Tag vor dem Abstimmungstag
 eingereicht werden können.
 § 29
-1)1 Die Vorgeschlagenen sind mit Namen, Vornamen, Geschlecht, Geburtsdatum, Heimatort, Beruf und Wohnadresse sowie gegebenenfalls mit
+2)1 Die Vorgeschlagenen sind mit Namen, Vornamen, Geschlecht, Geburtsdatum, Heimatort, Beruf und Wohnadresse sowie gegebenenfalls mit
 der Parteizugehörigkeit und dem Vermerk «bisher» zu bezeichnen.
-2
-Der Vorschlag ist von mindestens zehn im Wahlkreis wohnhaften
-Stimmberechtigten zu unterzeichnen und von den Vorgeschlagenen mit
-ihrer Unterschrift zu bestätigen. Die Unterschriften können nicht zurückgezogen werden.
 
 Anwendungsbereich
 
@@ -385,15 +388,28 @@ der Wahl
 
 Wahlvorschläge
 
-1) Fassung gemäss G vom 18. Juni 2003, vom Bund genehmigt am 20. September
+1) Fassung gemäss G vom 13. September 2006, vom Bund genehmigt am 22. De-
+
+zember 2006, in Kraft gesetzt auf den 1. Januar 2007.
+
+2) Fassung gemäss G vom 18. Juni 2003, vom Bund genehmigt am 20. September
 
 2003, in Kraft gesetzt auf den 1. September 2003.
 
-1/2004
+1/2007
 
 7
 
 161.1
+
+Stimm- und Wahlrecht - G
+
+1)2 Der Vorschlag ist bei Regierungsrats- und Ständeratswahlen von
+mindestens 50, bei den übrigen Wahlen von mindestens zehn im
+Wahlkreis wohnhaften Stimmberechtigten zu unterzeichnen und von den
+Vorgeschlagenen mit ihrer Unterschrift zu bestätigen. Die Unterschriften
+können nicht zurückgezogen werden.
+1)3 Wahlvorschläge von Bisherigen sind nur von diesen selbst zu unterzeichnen.
 
 Wahlzettel,
 Namenliste
@@ -403,17 +419,14 @@ Ergebnisses
 
 Ablehnung
 
-Stimm- und Wahlrecht - G
-
 § 30
+1
 Für die Wahl wird ein leerer Wahlzettel mit der notwendigen Anzahl
 Linien verwendet.
 2
 Bei dessen Zustellung ist die Liste mit den Namen der rechtzeitig
 Vorgeschlagenen beizulegen. Dabei ist darauf hinzuweisen, dass auch
 andere Personen gewählt werden können.
-1
-
 § 31
 1
 Massgebend für die Wahl im ersten Wahlgang ist das absolute Mehr. Es
@@ -426,44 +439,40 @@ jene mit den meisten Stimmen gewählt.
 Erreichen weniger Personen das absolute Mehr, als zu wählen sind, ist
 ein zweiter Wahlgang durchzuführen. Dabei sind jene mit den meisten
 Stimmen gewählt.
-1)4 Bei Wahlen in die Gemeindebehörden bleibt § 58a des Gesetzes über
-die Gemeinden 2) vorbehalten.
+2)4 Bei Wahlen in die Gemeindebehörden bleibt § 58a des Gesetzes über
+die Gemeinden 3) vorbehalten.
 § 32
 Eine gewählte Person kann die Wahl innert fünf Tagen nach dem
 Abstimmungstag ablehnen. In diesem Fall ist nochmals ein Wahlgang
 durchzuführen, in dem die Person mit den meisten Stimmen gewählt ist.
+
+1) Fassung gemäss G vom 13. September 2006, vom Bund genehmigt am 22. De-
+
+zember 2006, in Kraft gesetzt auf den 1. Januar 2007.
+
+2) Fassung gemäss G vom 18. Juni 2003, vom Bund genehmigt am 20. September
+
+2003, in Kraft gesetzt auf den 1. September 2003.
+
+3) 131.1
+
+8
+
+1/2007
+
+Stimm- und Wahlrecht - G
+
 § 33
+1
 Die Gemeindeordnung kann für einzelne Organe, mit Ausnahme der
 Gemeindebehörde, die stille Wahl vorsehen.
 2
 Die Gemeinde regelt das Verfahren.
-
-Stille Wahl
-
-1
-
-Rücktritt,
-Ersatzwahl
-
 § 34
 1
 Personen, die innerhalb der Amtsdauer aus Bezirksgerichten, Bezirksoder Kreisämtern oder Gemeindebehörden zurücktreten wollen, haben ein
 Entlassungsgesuch einzureichen. Es ist zu begründen.
-
-1) Fassung gemäss G vom 18. Juni 2003, vom Bund genehmigt am 20. September
-
-2003, in Kraft gesetzt auf den 1. September 2003.
-
-2) 131.1
-
-8
-
-1/2004
-
-Stimm- und Wahlrecht - G
-
-161.1
-
+2
 Über die Entlassung entscheidet:
 1. der Regierungsrat bei Rücktritten aus Bezirksgerichten oder Bezirksoder Kreisämtern;
 2. das zuständige Departement bei Rücktritten von Vorsitzenden einer
@@ -472,7 +481,13 @@ Gemeindebehörde;
 mehrerer Rücktritte nicht beschlussfähig, entscheidet das Departement.
 3
 Wird das Entlassungsgesuch bewilligt, findet eine Ersatzwahl statt.
-2
+
+161.1
+
+Stille Wahl
+
+Rücktritt,
+Ersatzwahl
 
 3. Proporzwahlen
 § 35
@@ -498,22 +513,10 @@ Wahlvorschläge sind bis zum 55. Tag vor dem Abstimmungstag einzureichen.
 2
 Jeder Vorschlag hat eine von den übrigen Vorschlägen unterscheidbare
 Listenbezeichnung aufzuweisen.
-3
-Der Vorschlag darf nicht mehr Personen enthalten, als Mandate auf den
-Wahlkreis entfallen.
-4
-Die gleiche Person darf nur auf einem Vorschlag aufgeführt sein.
-1)5 Die Vorgeschlagenen sind mit Namen, Vornamen, Geschlecht,
-Geburtsdatum, Heimatort, Beruf und Wohnadresse sowie gegebenenfalls
-dem Vermerk «bisher» zu bezeichnen.
+
+1/2007
 
 Wahlvorschläge
-
-1) Fassung gemäss G vom 18. Juni 2003, vom Bund genehmigt am 20. September
-
-2003, in Kraft gesetzt auf den 1. September 2003.
-
-1/2004
 
 9
 
@@ -521,22 +524,30 @@ Wahlvorschläge
 
 Stimm- und Wahlrecht - G
 
+3
+Der Vorschlag darf nicht mehr Personen enthalten, als Mandate auf den
+Wahlkreis entfallen.
+4
+Die gleiche Person darf nur auf einem Vorschlag aufgeführt sein.
+1)5 Die Vorgeschlagenen sind mit Namen, Vornamen, Geschlecht, Geburtsdatum, Heimatort, Beruf und Wohnadresse sowie gegebenenfalls
+dem Vermerk «bisher» zu bezeichnen.
+6
 Der Vorschlag ist von mindestens 25 im Wahlkreis wohnhaften Stimmberechtigten zu unterzeichnen und von den Vorgeschlagenen mit ihrer
 Unterschrift zu bestätigen. Die Unterschriften können nicht zurückgezogen werden.
 7
 Die unterzeichnenden Stimmberechtigten haben eine Vertretung zu bezeichnen.
-6
+
+Wahlvorschläge
+registrierter
+Parteien
 
 Listen
 
 Listenverbindungen
 
-Zustellung
-der Listen
-
-Veränderung
-der Listen
-
+§ 37a 2)
+Bei Proporzwahlen sind die bei der Bundeskanzlei ordnungsgemäss
+registrierten Parteien vom Quorum der 25 unterzeichnenden Stimmberechtigten befreit.
 § 38
 1
 Aufgrund der Wahlvorschläge werden Wahlzettel in Form von Listen
@@ -549,13 +560,31 @@ und Wohnort sowie gegebenenfalls dem Vermerk «bisher» aufzuführen.
 1
 Zwei oder mehr Listen können bis zum 48. Tag vor dem Abstimmungstag durch übereinstimmende Erklärungen der unterzeichnenden Stimmberechtigten oder ihrer Vertretungen verbunden werden. Innerhalb einer
 Listenverbindung sind nur Unterlistenverbindungen zulässig.
-2
+
+1) Fassung gemäss G vom 18. Juni 2003, vom Bund genehmigt am 20. September
+
+2003, in Kraft gesetzt auf den 1. September 2003.
+
+2) Fassung gemäss G vom 13. September 2006, vom Bund genehmigt am 22. De-
+
+zember 2006, in Kraft gesetzt auf den 1. Januar 2007.
+
+10
+
+1/2007
+
+Stimm- und Wahlrecht - G
+
+161.1
+
 Unterlistenverbindungen sind gültig zwischen Listen gleicher Bezeichnung, die sich einzig durch einen Zusatz zur Kennzeichnung des
 Geschlechts, des Alters, der Flügel einer Gruppierung oder der Region
 unterscheiden.
 3
 Listen- und Unterlistenverbindungen sind auf den Listen zu vermerken.
 Sie können nicht widerrufen werden.
+2
+
 § 40
 Den Stimmberechtigten sind sämtliche Listen des Wahlkreises sowie eine
 leere Liste zuzustellen.
@@ -566,18 +595,7 @@ Namen der gleichen Person zweimal aufführen (kumulieren) oder Namen
 aus den anderen vorgedruckten Listen eintragen (panaschieren) sowie die
 Listenbezeichnung und Listennummer streichen oder durch eine andere
 ersetzen.
-1) Fassung gemäss G vom 18. Juni 2003, vom Bund genehmigt am 20. September
-
-2003, in Kraft gesetzt auf den 1. September 2003.
-
-10
-
-1/2004
-
-Stimm- und Wahlrecht - G
-
-161.1
-
+2
 Wer die leere Liste benutzt, kann darauf Namen aus den vorgedruckten
 Listen eintragen und eine Listenbezeichnung oder Listennummer anbringen.
 3
@@ -585,8 +603,6 @@ Der gleiche Name darf höchstens zweimal auf einer Liste stehen.
 4
 Auf der Liste dürfen nicht mehr Personen aufgeführt sein, als zu wählen
 sind.
-2
-
 § 42
 Die Parteistimmenzahl setzt sich zusammen aus:
 1. den Kandidatenstimmen, das heisst den Stimmen, welche die Kandidaten oder Kandidatinnen der gleichen Parteiliste erhalten haben;
@@ -597,6 +613,27 @@ Die Summe der Parteistimmen aller Listen wird durch die um eins vergrösserte Za
 Jeder Liste werden soviele Mandate zugeteilt, als die Verteilungszahl in
 ihrer Stimmenzahl enthalten ist.
 1
+
+1/2007
+
+Zustellung
+der Listen
+
+Veränderung
+der Listen
+
+Parteistimmenzahl
+
+Erste Verteilung
+
+11
+
+161.1
+
+Weitere
+Verteilung
+
+Stimm- und Wahlrecht - G
 
 § 44
 Sind nach der ersten Verteilung nicht alle Mandate verteilt, werden die
@@ -616,33 +653,18 @@ Betracht kommende Person die grösste Stimmenzahl aufweist.
 Dieses Vorgehen wird wiederholt, bis alle Mandate zugeteilt sind.
 1
 
-1/2004
-
-Parteistimmenzahl
-
-Erste Verteilung
-
-Weitere
-Verteilung
-
-11
-
-161.1
-
 Verteilung der
 Mandate bei
 verbundenen
 Listen
 
-Stimm- und Wahlrecht - G
-
 § 45
+1
 Jede Gruppe miteinander verbundener Listen wird bei der Verteilung der
 Mandate zunächst wie eine einzige Liste behandelt.
 2
 Auf die einzelnen Listen der Gruppe werden die Mandate gemäss den
 §§ 43 und 44 verteilt.
-1
 
 Ermittlung der
 Gewählten und
@@ -665,11 +687,6 @@ erfolgt für die überzähligen Mandate eine Listenergänzung oder Ergänzungswa
 
 Nachrücken
 
-Listenergänzung,
-Ergänzungswahl
-
-Gemeindewahlen
-
 12
 
 § 48
@@ -677,6 +694,11 @@ Scheidet eine gewählte Person vor Ablauf der Amtsdauer aus, rückt von
 den Ersatzleuten die Person mit der höchsten Stimmenzahl nach. Kann
 oder will diese Person das Amt nicht antreten, rückt die nächste an ihre
 Stelle.
+
+1/2007
+
+Stimm- und Wahlrecht - G
+
 § 49
 1
 Kann ein Sitz nicht durch Nachrücken besetzt werden, haben die Unterzeichnenden der Liste, welcher die ausgeschiedene Person angehörte, das
@@ -691,11 +713,12 @@ andernfalls jene über das Majorzwahlverfahren angewendet.
 Die Bestimmungen dieses Abschnittes gelten auch für die Proporzwahlen
 in den Gemeinden, soweit das kommunale Recht keine besonderen Vorschriften enthält.
 
-1/2004
-
-Stimm- und Wahlrecht - G
-
 161.1
+
+Listenergänzung,
+Ergänzungswahl
+
+Gemeindewahlen
 
 III. Abstimmungen und Wahlen in der Gemeindeversammlung
 § 51
@@ -708,8 +731,33 @@ nachstehend nichts anderes ergibt.
 1
 Die Zustellung des Stimmaterials erfolgt gemäss der Gemeindeordnung.
 1)2 Auf die Ausarbeitung von Botschaften kann verzichtet werden.
+
+Ergänzendes
+Recht
+
+Zustellung
+des Stimmmaterials
+
+1) Fassung gemäss G über die Gemeinden vom 5. Mai 1999 (131.1), in Kraft
+
+gesetzt auf den 1. Januar 2000.
+
+1/2007
+
+13
+
+161.1
+
+Abstimmungen
+
+Wahlen
+
+Annahme
+der Wahl
+
+Stimm- und Wahlrecht - G
+
 § 53
-1
 Abstimmungen sind offen durchzuführen, sofern nicht die Gemeindeordnung die geheime Abstimmung vorsieht oder mindestens ein Viertel
 der Stimmenden einem Antrag auf geheime Abstimmung zustimmt. Über
 diesen Antrag darf nicht diskutiert werden.
@@ -721,7 +769,9 @@ Ergeben sich klare Mehrheiten, kann auf die Auszählung der Stimmen
 verzichtet werden.
 4
 Ergeben sich keine klaren Mehrheiten, ist die Abstimmung zu wiederholen. Dabei sind die Stimmen laut auszuzählen.
-§ 54 2)
+1
+
+§ 54 1)
 1
 Wahlen sind geheim durchzuführen.
 2
@@ -729,53 +779,30 @@ Die Wahl des Wahlbüros und von Kommissionen erfolgt offen und
 gesamthaft, wenn nicht die Gemeindeordnung oder mindestens ein Viertel
 der Stimmenden die geheime Wahl verlangt. Über diesen Antrag darf
 nicht diskutiert werden.
-
-Ergänzendes
-Recht
-
-Zustellung des
-Stimmaterials
-
-Abstimmungen
-
-Wahlen
-
-1) Fassung gemäss G über die Gemeinden vom 5. Mai 1999 (131.1), in Kraft
-
-gesetzt auf den 1. Januar 2000.
-
-2) Fassung gemäss G vom 18. Juni 2003, vom Bund genehmigt am 20. September
-
-2003, in Kraft gesetzt auf den 1. September 2003.
-
-1/2004
-
-13
-
-161.1
-
-Annahme
-der Wahl
-
-Stimm- und Wahlrecht - G
-
 § 55
+1
 Ist eine gewählte Person an der Gemeindeversammlung anwesend, hat
 sie sich unmittelbar nach der Wahl darüber auszusprechen, ob sie die
 Wahl annimmt.
 2
 Lehnt sie die Wahl ab, erfolgt sofort eine weitere Wahl, sofern die Versammlung nicht deren Verschiebung beschliesst. In dieser Wahl ist die
 Person mit den meisten Stimmen gewählt.
-1
+
+1) Fassung gemäss G vom 18. Juni 2003, vom Bund genehmigt am 20. September
+
+2003, in Kraft gesetzt auf den 1. September 2003.
+
+14
+
+1/2007
+
+Stimm- und Wahlrecht - G
+
+161.1
 
 IV. Volksbegehren
 A. Kantonale Volksbegehren
 1. Volksinitiative
-
-Unterschriftenliste
-
-Vorprüfung
-
 § 56
 1
 Die Unterschriftenliste muss den Titel und den vollständigen Text der
@@ -796,20 +823,7 @@ der Unterschriftensammlung besticht oder sich bestechen lässt.
 § 57
 Vor Beginn der Unterschriftensammlung ist die Unterschriftenliste der
 Staatskanzlei zur formellen Prüfung einzureichen.
-1
-
-1) Fassung gemäss G vom 18. Juni 2003, vom Bund genehmigt am 20. September
-
-2003, in Kraft gesetzt auf den 1. September 2003.
-
-14
-
-1/2004
-
-Stimm- und Wahlrecht - G
-
-161.1
-
+2
 Sind die Anforderungen von § 56 nicht erfüllt, teilt die Staatskanzlei den
 Mitgliedern des Initiativkomitees durch Entscheid mit, welche Korrekturen vorzunehmen sind.
 3
@@ -820,33 +834,21 @@ Initiativkomitees, spätestens jedoch 60 Tage nach der Mitteilung des
 positiven Vorprüfungsergebnisses.
 4
 Die Initiativfrist beginnt mit dem Datum der Veröffentlichung.
-2
-
-§ 58
-1
-Eine Initiative darf von derselben Person nur einmal unterzeichnet
-werden.
-1)2 Die Angaben gemäss § 56 Absatz 2 Ziffer 2 müssen leserlich sein. Die
-aufgeführte Person muss Name und Vorname handschriftlich anbringen
-und eigenhändig unterschreiben.
-§ 59
-Die Unterschriftenlisten sind rechtzeitig vor Ablauf der Frist der bezeichneten Gemeinde zur Bescheinigung zuzustellen.
-2
-Die Gemeinde bescheinigt kostenlos, welche Unterzeichnenden stimmberechtigt sind. Sie sendet die überprüften Listen unverzüglich zurück.
-3
-Massgebend für die Stimmberechtigung ist der Zeitpunkt der Einreichung der Unterschriftenlisten.
 1
 
-§ 60
-1
-Die mit der Stimmrechtsbescheinigung versehenen Unterschriftenlisten
-sind vor Ablauf der Initiativfrist gesamthaft der Staatskanzlei einzureichen.
-2
-Die Listen werden nicht zurückgegeben und dürfen nicht eingesehen
-werden.
-§ 61
-Die Staatskanzlei prüft, ob die eingereichten Unterschriften bescheinigt
-sind. Sie ermittelt das Gesamtergebnis der gültigen Unterschriften.
+Unterschriftenliste
+
+Vorprüfung
+
+1) Fassung gemäss G vom 18. Juni 2003, vom Bund genehmigt am 20. September
+
+2003, in Kraft gesetzt auf den 1. September 2003.
+
+1/2007
+
+15
+
+161.1
 
 Unterzeichnung
 
@@ -857,43 +859,65 @@ Einreichung
 Feststellung des
 Ergebnisses
 
+Feststellung
+des Zustandekommens
+
+Stimm- und Wahlrecht - G
+
+§ 58
+Eine Initiative darf von derselben Person nur einmal unterzeichnet
+werden.
+1)2 Die Angaben gemäss § 56 Absatz 2 Ziffer 2 müssen leserlich sein. Die
+aufgeführte Person muss Name und Vorname handschriftlich anbringen
+und eigenhändig unterschreiben.
+1
+
+§ 59 2)
+1
+Die Unterschriftenlisten sind rechtzeitig vor Ablauf der Frist der bezeichneten Gemeinde zur Bescheinigung zuzustellen.
+2
+Die Gemeinde bescheinigt kostenlos, welche Unterzeichnenden stimmberechtigt sind. Sie sendet die überprüften Listen unverzüglich zurück.
+3
+Massgebend für die Stimmberechtigung ist der Zeitpunkt des Eintreffens
+der Unterschriftenlisten bei der Gemeinde.
+4
+Die Verweigerung der Stimmrechtsbescheinigung ist mit einem Stichwort zu begründen.
+5
+Die Stimmrechtsbescheinigung kann für mehrere Listen gesamthaft erfolgen.
+§ 60
+1
+Die mit der Stimmrechtsbescheinigung versehenen Unterschriftenlisten
+sind vor Ablauf der Initiativfrist gesamthaft der Staatskanzlei einzureichen.
+2
+Die Listen werden nicht zurückgegeben und dürfen nicht eingesehen
+werden.
+§ 61
+Die Staatskanzlei prüft, ob die eingereichten Unterschriften bescheinigt
+sind. Sie ermittelt das Gesamtergebnis der gültigen Unterschriften.
+§ 62
+1
+Der Regierungsrat stellt fest, ob die Initiative zustandegekommen ist.
+
 1) Fassung gemäss G über die Gemeinden vom 5. Mai 1999 (131.1), in Kraft
 
 gesetzt auf den 1. Januar 2000.
 
-1/2004
+2) Fassung gemäss G vom 13. September 2006, vom Bund genehmigt am 22. De-
 
-15
-
-161.1
-
-Feststellung
-des Zustandekommens
-
-Einheit der
-Materie und
-der Form
-Allgemeine
-Anregung
-
-Ausgearbeiteter
-Entwurf
-
-Beschlussfassung
-im Grossen Rat
-
-Zustimmung
+zember 2006, in Kraft gesetzt auf den 1. Januar 2007.
 
 16
 
+1/2007
+
 Stimm- und Wahlrecht - G
 
-§ 62
-Der Regierungsrat stellt fest, ob die Initiative zustandegekommen ist.
-2
+161.1
+
 Er veröffentlicht seinen Beschluss im Amtsblatt, überweist eine zustandegekommene Initiative ohne Verzug an den Grossen Rat und orientiert
 die Mitglieder des Initiativkomitees.
-1
+
+2
 
 § 63
 Die Initiative muss die Einheit der Materie und der Form wahren.
@@ -909,7 +933,6 @@ Unterschriften über die Initiative. Er darf den Initiativtext nicht verändern.
 Vorbehalten bleiben notwendige Anpassungen, wenn der Grosse Rat die
 Initiative teilweise ungültig erklärt.
 § 67
-1
 Leistet der Grosse Rat einer als allgemeine Anregung eingereichten
 Initiative Folge, unterbreitet ihm der Regierungsrat in der Regel innert
 zweier Jahre eine Vorlage. Diese ist in der Regel innert eines Jahres
@@ -920,21 +943,45 @@ durchzuführen.
 Leistet der Grosse Rat einer Initiative Folge, die als ausgearbeiteter
 Entwurf eingereicht wurde und auf eine Revision der Verfassung abzielt,
 ist die Volksabstimmung innerhalb von sechs Monaten nach dem Beschluss durchzuführen.
-
-1/2004
-
-Stimm- und Wahlrecht - G
+1
 
 § 68
+1
 Lehnt der Grosse Rat die Initiative ohne Gegenvorschlag ab, ist sie
 innerhalb von sechs Monaten der Volksabstimmung zu unterbreiten.
 2
 Stimmt das Volk einer als allgemeine Anregung eingereichten Initiative
 zu, gilt § 67 Absatz 1 sinngemäss.
-1
+
+1/2007
+
+Einheit der
+Materie und
+der Form
+Allgemeine
+Anregung
+
+Ausgearbeiteter
+Entwurf
+
+Beschlussfassung
+im Grossen Rat
+
+Zustimmung
+
+Ablehnung ohne
+Gegenvorschlag
+
+17
+
+161.1
+
+Ablehnung mit
+Gegenvorschlag
+
+Stimm- und Wahlrecht - G
 
 § 69
-1
 Will der Grosse Rat der Initiative einen Gegenvorschlag gegenüberstellen, hat er innert eines Jahres zu beschliessen.
 2
 Die Staatskanzlei eröffnet den Mitgliedern des Initiativkomitees vor
@@ -954,16 +1001,15 @@ diese innerhalb von sechs Monaten nach der ersten Abstimmung durchzuführen.
 6
 Stimmt das Volk einer Vorlage in Form einer allgemeinen Anregung zu,
 gilt § 67 Absatz 1 sinngemäss.
-
-161.1
-
-Ablehnung ohne
-Gegenvorschlag
-
-Ablehnung mit
-Gegenvorschlag
+1
 
 2. Fakultative Volksabstimmung
+
+Veröffentlichung,
+Frist
+
+Verfahren
+
 § 70
 1
 Gesetze und Beschlüsse des Grossen Rates, die der fakultativen Volksabstimmung unterliegen, werden von der Staatskanzlei im Amtsblatt veröffentlicht. Gleichzeitig wird das Ende der Frist bekanntgegeben, innert
@@ -971,23 +1017,8 @@ der eine Volksabstimmung verlangt werden kann.
 2
 Wird innert Frist keine Volksabstimmung verlangt, gibt die Staatskanzlei
 dies im Amtsblatt bekannt.
-
-Veröffentlichung,
-Frist
-
-1) 101
-
-1/2004
-
-17
-
-161.1
-
-Verfahren
-
-Stimm- und Wahlrecht - G
-
 § 71
+1
 Die Unterschriftenliste muss den Titel und das Datum des Gesetzes oder
 des Beschlusses aufführen sowie die Anforderungen von § 56 Absatz 2
 Ziffern 1 bis 4 und 7 erfüllen.
@@ -995,14 +1026,18 @@ Ziffern 1 bis 4 und 7 erfüllen.
 Im übrigen gelten § 56 Absatz 2 Ziffer 5 sowie die §§ 58 bis 62 sinngemäss.
 3
 Ein Rückzug des Begehrens ist ausgeschlossen.
-1
+
+1) 101
+
+18
+
+1/2007
+
+Stimm- und Wahlrecht - G
+
+161.1
 
 3. Abberufung des Grossen Rates oder des Regierungsrates
-
-Begehren
-
-Verfahren
-
 § 72
 Die Abberufung des Grossen Rates oder des Regierungsrates ist durch
 separate Begehren zu verlangen.
@@ -1016,12 +1051,11 @@ sinngemäss.
 3
 Ein Rückzug des Begehrens ist ausgeschlossen.
 
+Begehren
+
+Verfahren
+
 B. Volksbegehren in den Gemeinden
-Anwendbares
-Recht
-
-Unterschriftenliste
-
 § 74 1)
 Für Volksbegehren in den Gemeinden gelten die Bestimmungen des
 Gesetzes über die Gemeinden 2) sowie allfällige Vorschriften der Gemeindeordnung. Fehlen solche Vorschriften, werden die Bestimmungen dieses
@@ -1030,28 +1064,12 @@ Abschnittes ergänzend angewendet.
 1
 Die Unterschriftenliste muss den Anforderungen von § 56 Absatz 2 oder
 § 71 Absatz 1 entsprechen. Ausgenommen ist § 56 Absatz 2 Ziffer 1.
-
-1) Fassung gemäss G vom 18. Juni 2003, vom Bund genehmigt am 20. September
-
-2003, in Kraft gesetzt auf den 1. September 2003.
-
-2) 131.1
-
-18
-
-1/2004
-
-Stimm- und Wahlrecht - G
-
-161.1
-
+2
 Bei einer Initiative ist zusätzlich das Datum aufzuführen, an dem mit der
 Unterschriftensammlung begonnen wird.
 3
 Für Begehren um Einberufung der Gemeindeversammlung gelten die
 Bestimmungen über die Initiative sinngemäss.
-2
-
 § 76
 Die Unterschriftenlisten sind innert dreier Monate der zuständigen
 Gemeindebehörde einzureichen.
@@ -1059,6 +1077,38 @@ Gemeindebehörde einzureichen.
 Die Listen werden nicht zurückgegeben und dürfen nicht eingesehen
 werden.
 1
+
+Anwendbares
+Recht
+
+Unterschriftenliste
+
+Einreichung
+
+1) Fassung gemäss G vom 18. Juni 2003, vom Bund genehmigt am 20. September
+
+2003, in Kraft gesetzt auf den 1. September 2003.
+
+2) 131.1
+
+1/2007
+
+19
+
+161.1
+
+Zustandekommen
+
+Volksinitiative
+
+Fakultative
+Volksabstimmung
+
+Begehren um
+Einberufung
+einer Gemeindeversammlung
+
+Stimm- und Wahlrecht - G
 
 § 77
 Die zuständige Gemeindebehörde lässt aufgrund des Stimmregisters
@@ -1073,44 +1123,19 @@ Eine gültige Initiative ist spätestens sechs Monate nach dem Beschluss
 der Volksabstimmung zu unterbreiten.
 3
 Wird der Initiative ein Gegenvorschlag gegenübergestellt, gilt § 69 Absatz 4.
-
-Einreichung
-
-Zustandekommen
-
 1
-
-Volksinitiative
 
 § 79
 Kommt das Begehren um Durchführung einer Volksabstimmung zustande,
 ist diese innerhalb von sechs Monaten nach Einreichung der Unterschriftenlisten durchzuführen.
-
-Fakultative
-Volksabstimmung
-
 § 80
 Kommt ein zulässiges Begehren um Einberufung einer Gemeindeversammlung zustande, ist diese spätestens zwei Monate nach Einreichung
 der Unterschriftenlisten durchzuführen.
 
-1/2004
-
-Begehren um
-Einberufung
-einer Gemeindeversammlung
-
-19
-
-161.1
-
-Stimm- und Wahlrecht - G
-
 V. Rechtsschutz
 Rechtsmittel
 
-Frist, Rügepflicht
-
-Sanktionen
+20
 
 § 81
 1
@@ -1120,8 +1145,18 @@ bei den übrigen Wahlen die Genehmigungsinstanz.
 2
 Vorbehalten bleiben Entscheide der Staatskanzlei; diese unterliegen der
 Beschwerde an das Verwaltungsgericht.
+
+1/2007
+
+Stimm- und Wahlrecht - G
+
+161.1
+
+1)3 Botschaften des Regierungsrates zu kantonalen Vorlagen sind mit
+keinem kantonalen Rechtsmittel anfechtbar.
+
 § 82
-1)1 Rechtsmittel gemäss § 81 sind eingeschrieben einzureichen, spätestens
+2)1 Rechtsmittel gemäss § 81 sind eingeschrieben einzureichen, spätestens
 am dritten Tag nach:
 1. der amtlichen Veröffentlichung der Ergebnisse von Abstimmungen
 und Wahlen an der Urne;
@@ -1131,36 +1166,36 @@ und Wahlen an der Urne;
 Unabhängig von dieser Frist sind vermutete Rechtsverletzungen unverzüglich nach deren Kenntnis, bei Gemeindeversammlungen in der Versammlung selbst, zu rügen. Erfolgt die Rüge verspätet, ist auf den Rekurs
 nicht einzutreten.
 § 83
-1
 Das Ergebnis einer Abstimmung oder Wahl ist aufzuheben, wenn die
 gerügten Rechtsverletzungen nach Art und Umfang geeignet waren, das
 Resultat entscheidend zu beeinflussen.
 2
 Rechtsverletzungen, die das Ergebnis nicht entscheidend beeinflusst
 haben, sind festzustellen und nötigenfalls zu ahnden.
+1
 
-1) Fassung gemäss G vom 18. Juni 2003, vom Bund genehmigt am 20. September
+Frist, Rügepflicht
 
-2003, in Kraft gesetzt auf den 1. September 2003.
-
-20
-
-1/2004
-
-Stimm- und Wahlrecht - G
-
-161.1
+Sanktionen
 
 VI. Schlussbestimmungen
-§§ 84 – 85 1)
+§§ 84 – 85 3)
 § 86
 Dieses Gesetz tritt nach Genehmigung durch den Bund auf einen durch
 den Regierungsrat festzusetzenden Zeitpunkt in Kraft.
 
 Inkrafttreten
 
-1) Änderung und Aufhebung bisherigen Rechts, ABl. 1995, Seite 614.
+1) Fassung gemäss G vom 13. September 2006, vom Bund genehmigt am 22. De-
 
-1/2004
+zember 2006, in Kraft gesetzt auf den 1. Januar 2007.
+
+2) Fassung gemäss G vom 18. Juni 2003, vom Bund genehmigt am 20. September
+
+2003, in Kraft gesetzt auf den 1. September 2003.
+
+3) Änderung und Aufhebung bisherigen Rechts, ABl. 1995, Seite 614.
+
+1/2007
 
 21
