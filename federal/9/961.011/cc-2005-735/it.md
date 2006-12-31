@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/735"
 title: "Ordinanza del 9 novembre 2005 sulla sorveglianza delle imprese di assicurazione private (Ordinanza sulla sorveglianza, OS)"
 short: "OS"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-735-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-735-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sulla sorveglianza delle imprese di assicurazione private
 (Ordinanza sulla sorveglianza, OS)
-del 9 novembre 2005 (Stato 6 dicembre 2005)
+del 9 novembre 2005 (Stato 14 novembre 2006)
 
 Il Consiglio federale svizzero,
 vista la legge del 17 dicembre 20041 sulla sorveglianza degli assicuratori (LSA);
@@ -168,7 +168,7 @@ Principio
 
 della determinazione del capitale minimo è considerato il ramo o il rischio con
 l’importo più elevato.
-2 L’attività può essere esercitata solo dopo il versamento dell’intero capitale minimo.
+2 ...5
 
 Art. 7
 
@@ -204,6 +204,16 @@ Assicurazione contro i danni
 
 Per le imprese di assicurazione che esercitano l’assicurazione contro i danni, il
 capitale minimo ammonta a:
+5
+
+Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4425).
+
+3
+
+961.011
+
+Assicurazione privata
+
 a.
 
 8 milioni di franchi per i rami assicurativi B1–B8 e B10–B15;
@@ -211,12 +221,8 @@ a.
 b.
 
 3 milioni di franchi per i rami assicurativi B9, B16, B17 e B18.
-3
 
-961.011
 Art. 9
-
-Assicurazione privata
 
 Riassicurazione
 
@@ -265,23 +271,24 @@ assicurazione; in particolare bisogna garantire il possesso delle necessarie con
 2 Il curriculum vitae di ogni nuovo membro del consiglio di amministrazione va
 
 inviato all’autorità di sorveglianza entro quindici giorni dalla nomina.
+
+4
+
+Ordinanza sulla sorveglianza
+
 Art. 13
+
+961.011
 
 Doppia funzione
 
 1 Il presidente del consiglio di amministrazione non può essere allo stesso tempo
 
 presidente della direzione.
+2 In
 
-4
-
-Ordinanza sulla sorveglianza
-
-961.011
-
-2 In singoli casi motivati, l’autorità di sorveglianza può autorizzare eccezioni a
+singoli casi motivati, l’autorità di sorveglianza può autorizzare eccezioni a
 favore dell’impresa di assicurazione, subordinandole a condizioni.
-
 Art. 14
 
 Gestione
@@ -334,6 +341,12 @@ f.
 
 40 000 franchi per i rami assicurativi B9 e B17.
 
+5
+
+961.011
+
+Assicurazione privata
+
 Sezione 2: Mandatario generale
 Art. 16
 
@@ -343,13 +356,6 @@ Esigenze
 
 zera e assume la direzione effettiva della sede per l’insieme degli affari svizzeri.
 2 Egli deve disporre delle conoscenze necessarie per esercitare l’attività assicurativa.
-
-5
-
-961.011
-
-Assicurazione privata
-
 3 Il curriculum vitae di ogni nuovo mandatario generale e la procura della direzione
 
 vanno inviati all’autorità di sorveglianza prima della designazione.
@@ -387,6 +393,8 @@ autorità d’esecuzione e fallimento e accetta validamente notificazioni e comu
 
 3 Nelle sue competenze non rientrano dichiarazioni concernenti:
 
+6
+
 a.
 
 l’estensione dell’autorizzazione;
@@ -408,7 +416,11 @@ e.
 
 il trasferimento volontario del portafoglio svizzero delle assicurazioni.
 
+Ordinanza sulla sorveglianza
+
 Art. 18
+
+961.011
 
 Procura
 
@@ -426,13 +438,7 @@ razioni nella sede dell’insieme degli affari svizzeri e tiene i relativi libri
 2 A richiesta motivata e col consenso dell’autorità di sorveglianza, taluni atti posso-
 
 no essere conservati in un altro luogo.
-6
-
-Ordinanza sulla sorveglianza
-
 Art. 20
-
-961.011
 
 Attività all’estero
 
@@ -469,6 +475,12 @@ in funzione dei rischi cui è esposta l’impresa di assicurazione (capitale pre
 
 2 Entrambi i metodi devono essere applicati in modo indipendente l’uno dall’altro.
 
+7
+
+961.011
+
+Assicurazione privata
+
 Capitolo 2: Solvibilità I
 Sezione 1:
 Margine di solvibilità richiesto per le imprese di assicurazione
@@ -485,13 +497,6 @@ Calcolo per i rami assicurativi A1 e A3
 1 Il margine di solvibilità richiesto per le imprese di assicurazione che esercitano i
 
 rami assicurativi A1 e A3 corrisponde alla somma del primo e del secondo risultato.
-
-7
-
-961.011
-
-Assicurazione privata
-
 2 Il primo risultato si ottiene moltiplicando il 4 per cento delle riserve matematiche
 
 per il quoziente ottenuto dal rapporto tra le riserve matematiche, dedotta la quota
@@ -530,6 +535,8 @@ rami assicurativi A2, A6 e A7 corrisponde alla somma del primo e del secondo
 risultato.
 2 Il primo risultato è calcolato come segue:
 
+8
+
 a.
 
 per le assicurazioni per le quali l’impresa di assicurazione assume un rischio
@@ -541,9 +548,13 @@ b.
 per le assicurazioni con una durata superiore a cinque anni, per le quali
 l’impresa di assicurazione non assume alcun rischio d’investimento, l’1 per
 cento delle riserve matematiche è moltiplicato per il fattore di riassicurazione applicabile a queste assicurazioni. A questo prodotto viene aggiunto il
+
+Ordinanza sulla sorveglianza
+
+961.011
+
 25 per cento delle spese amministrative nette dell’ultimo esercizio relative a
 queste assicurazioni, purché l’importo destinato a coprire tali spese amministrative non sia fissato per un periodo superiore a cinque anni.
-
 3 Il fattore di riassicurazione applicabile alle assicurazioni di cui al capoverso 2
 
 lettere a e b è determinato in funzione delle riserve matematiche e non della somma
@@ -557,12 +568,6 @@ Calcolo per i rami assicurativi A4 e A5
 
 Il margine di solvibilità richiesto per i rami assicurativi A4 e A5 è calcolato secondo
 gli articoli 27–29.
-
-8
-
-Ordinanza sulla sorveglianza
-
-961.011
 
 Sezione 2:
 Margine di solvibilità richiesto per le imprese di assicurazione che
@@ -604,15 +609,19 @@ calcolando e addizionando il 18 per cento dei primi 80 milioni di franchi
 dell’importo secondo la lettera a, e il 16 per cento sulla parte eccedente tale
 ammontare;
 
+9
+
+961.011
 c.
+
+Art. 29
+
+Assicurazione privata
 
 il risultato intermedio secondo la lettera b è moltiplicato per il quoziente
 ottenuto, sulla base degli ultimi tre esercizi, dal rapporto tra l’importo dei
 sinistri a carico dell’impresa di assicurazione, dedotti i sinistri riassicurati, e
 l’importo lordo dei sinistri, ma almeno per 0,5.
-
-Art. 29
-
 Indice dei sinistri
 
 1 L’indice dei sinistri si calcola sulla base dei versamenti per sinistri corrisposti
@@ -625,12 +634,6 @@ rami assicurativi B11, B12 e B13, la loro attribuzione può avvenire, con il con
 dell’autorità di sorveglianza, mediante metodi statistici. Gli importi per sinistri,
 riserve o regressi per questi rami assicurativi sono in ogni caso maggiorati del 50 per
 cento.
-9
-
-961.011
-
-Assicurazione privata
-
 3 L’indice dei sinistri si ottiene come segue:
 
 a.
@@ -666,7 +669,13 @@ moltiplicato per il quoziente ottenuto dal rapporto tra le riserve per sinistri 
 dell’ultimo esercizio, ma almeno per 1.
 2 Nel calcolo delle riserve non viene considerata la riassicurazione.
 
+10
+
+Ordinanza sulla sorveglianza
+
 Art. 31
+
+961.011
 
 Assicurazione malattie
 
@@ -699,12 +708,6 @@ Nel ramo assicurativo B18, la somma dei versamenti per i sinistri, di cui si tie
 conto nel calcolo dell’indice dei sinistri, corrisponde alle spese cagionate all’impresa
 dalle prestazioni d’assistenza versate.
 
-10
-
-Ordinanza sulla sorveglianza
-
-961.011
-
 Sezione 3:
 Margine di solvibilità richiesto per le imprese di assicurazione che
 esercitano la riassicurazione
@@ -731,7 +734,13 @@ lorde la quota destinata alla retrocessione.
 3 La somma a rischio netta è ottenuta deducendo dalla somma a rischio lorda la
 
 quota destinata alla retrocessione.
+
+11
+
+961.011
 Art. 35
+
+Assicurazione privata
 
 Riassicurazione degli altri rami assicurativi
 
@@ -754,12 +763,6 @@ Se un’impresa di assicurazione esercita l’attività riassicurativa sia dell�
 contro i danni sia dell’assicurazione sulla vita, il margine di solvibilità richiesto
 corrisponde alla somma dei margini di solvibilità richiesti per la riassicurazione dei
 relativi rami assicurativi.
-
-11
-
-961.011
-
-Assicurazione privata
 
 Sezione 4: Margine di solvibilità disponibile
 Art. 37
@@ -806,13 +809,19 @@ eccedenze, nella misura in cui questa non sia ancora stata assegnata agli stipul
 autorizzare il computo di altri elementi quali fondi propri, in particolare:
 a.
 
+12
+
 nell’assicurazione sulla vita e nella riassicurazione sulla vita: la differenza
 tra la riserva matematica non zillmerata o parzialmente zillmerata e la riserva matematica zillmerata al tasso di zillmerizzazione pari alle spese
 d’acquisizione del premio; per tutti i contratti in cui la zillmerizzazione è
 possibile, tale importo non può tuttavia superare il 3,5 per cento della differenza tra la somma d’assicurazione e la riserva matematica non zillmerata e
+
+Ordinanza sulla sorveglianza
+
+961.011
+
 deve essere ridotto di eventuali spese d’acquisizione non ammortizzate
 iscritte all’attivo;
-
 b.
 
 le riserve per impegni e perdite futuri non manifestamente attribuite a un
@@ -831,8 +840,6 @@ d.
 gli strumenti ibridi, se sono adempiute le condizioni di cui all’articolo 39.
 
 3 Dai fondi propri computabili devono essere dedotti:
-
-12
 
 a.
 
@@ -855,11 +862,7 @@ e.
 
 i dividendi previsti e i rimborsi di capitale.
 
-Ordinanza sulla sorveglianza
-
 Art. 38
-
-961.011
 
 Casi particolari
 
@@ -899,6 +902,11 @@ differire il pagamento di interessi passivi esigibili;
 e.
 
 il debito e gli interessi non pagati devono poter servire ad assorbire una perdita senza che l’impresa di assicurazione sia costretta a cessare la sua attività;
+13
+
+961.011
+
+Assicurazione privata
 
 f.
 
@@ -929,12 +937,8 @@ e il margine di solvibilità richiesto. Negli ultimi cinque anni di validità il
 computo è ridotto annualmente del 20 per cento dell’importo nominale originario. Se è conferito al creditore il diritto di disdetta, la fine determinante
 della durata è data dal rimborso più vicino, fatte salve eccezioni motivate nel
 caso singolo per obbligazioni convertibili.
-13
 
-961.011
 Art. 40
-
-Assicurazione privata
 
 Controllo e rapporto
 
@@ -966,6 +970,12 @@ degli investimenti e la stima migliore di sconto degli obblighi attuariali.
 3 Il valore soglia del capitale sopportante i rischi è il valore che è inferiore a tale
 
 capitale solo con un dato livello di probabilità che si verifichi un evento. L’autorità
+14
+
+Ordinanza sulla sorveglianza
+
+961.011
+
 di sorveglianza definisce detto livello di probabilità. L’autorità di sorveglianza
 annuncia modifiche nella determinazione del livello di probabilità almeno un anno
 civile prima della loro entrata in vigore.
@@ -1002,12 +1012,6 @@ to e il capitale straniero è stimato con il migliore valore di stima (allegato 
 il valore di mercato di un attivo comparabile oppure un valore in conformità a un
 modello contabile. Il valore in base al mercato del capitale di terzi è la somma della
 stima migliore dello sconto e l’importo minimo secondo l’articolo 41 capoverso 4.
-14
-
-Ordinanza sulla sorveglianza
-
-961.011
-
 5 Nella
 
 determinazione del capitale previsto sono integralmente riconosciute la
@@ -1037,6 +1041,12 @@ condizioni qualitative, quantitative e organizzative dell’autorità di sorvegl
 modelli di quantificazione dei rischi devono essere regolarmente controllati
 dall’impresa di assicurazione ed eventualmente adeguati.
 
+15
+
+961.011
+
+Assicurazione privata
+
 5 La scelta, il cambiamento e le modifiche sostanziali del modello necessitano
 dell’approvazione all’autorità di sorveglianza.
 
@@ -1061,13 +1071,7 @@ Aggregazione
 L’autorità di sorveglianza stabilisce come i risultati dell’analisi dei modelli di quantificazione dei rischi e i risultati dell’analisi degli scenari devono essere aggregati.
 Per i modelli interni, essa può autorizzare su domanda anche altri procedimenti di
 aggregazione.
-
-15
-
-961.011
 Art. 46
-
-Assicurazione privata
 
 Procedimento di determinazione
 
@@ -1095,7 +1099,13 @@ capitale di base. È eccettuato il capitale complementare inferiore di cui all�
 
 cui al capoverso 2. L’impresa di assicurazione deve in particolare spiegare le modalità con cui i rischi, la sicurezza e la disponibilità delle componenti del capitale
 sopportante i rischi sono rappresentati nel modello interno.
+16
+
+Ordinanza sulla sorveglianza
+
 Art. 48
+
+961.011
 
 Capitale di base
 
@@ -1129,14 +1139,7 @@ sulla base del bilancio statutario.
 
 computare nel capitale di base obbligazioni che possono essere convertite solo in
 capitale azionario dell’impresa di assicurazione e altri strumenti finanziari simili.
-
-16
-
-Ordinanza sulla sorveglianza
-
 Art. 49
-
-961.011
 
 Capitale complementare
 
@@ -1182,6 +1185,11 @@ c.
 la somma dei capitali sopportanti i rischi della filiale e dell’altra impresa di
 assicurazione non è inferiore alla somma dei capitali legali della filiale e
 dell’altra impresa di assicurazione;
+17
+
+961.011
+
+Assicurazione privata
 
 d.
 
@@ -1202,12 +1210,6 @@ filiale; e
 g.
 
 sono garantiti i diritti degli assicurati.
-
-17
-
-961.011
-
-Assicurazione privata
 
 Sezione 3: Disposizioni complementari
 Art. 51
@@ -1243,6 +1245,12 @@ nonché per la situazione di rischio dell’impresa di assicurazione.
 
 sentazione del rapporto SST.
 
+18
+
+Ordinanza sulla sorveglianza
+
+961.011
+
 Titolo quarto: Riserve tecniche e patrimonio vincolato
 Capitolo 1: Riserve tecniche
 Sezione 1: Costituzione e scioglimento
@@ -1264,13 +1272,6 @@ diversificazione, dimensione e struttura del portafoglio d’assicurazione.
 
 tuzione e lo scioglimento delle riserve tecniche. Essa documenta il metodo utilizzato
 per le riserve e la valutazione degli impegni attuariali.
-
-18
-
-Ordinanza sulla sorveglianza
-
-961.011
-
 4 L’autorità di sorveglianza disciplina i dettagli concernenti genere e modalità delle
 
 riserve tecniche.
@@ -1327,7 +1328,12 @@ k.
 
 il fondo per il rincaro;
 
+19
+
+961.011
 l.
+
+Assicurazione privata
 
 le riserve per compensare nel tempo le fluttuazioni del passivo, purché prescritto dal diritto in materia di sorveglianza; e
 
@@ -1349,12 +1355,7 @@ b.
 
 il supplemento di cui all’articolo 18 LSA.
 
-19
-
-961.011
 Art. 57
-
-Assicurazione privata
 
 Importo legale dell’assicurazione malattie e contro gli infortuni
 
@@ -1397,7 +1398,13 @@ Art. 61
 Basi biometriche per il calcolo delle riserve tecniche
 
 Per il calcolo delle riserve tecniche l’impresa di assicurazione utilizza basi biometriche uguali o più prudenti di quelle impiegate per il tariffario.
+20
+
+Ordinanza sulla sorveglianza
+
 Art. 62
+
+961.011
 
 Potenziamento delle riserve tecniche
 
@@ -1415,13 +1422,6 @@ anni al massimo.
 
 per ciascun assicurato sempre che esso gli debba essere consegnato in caso di una
 sua uscita dal gruppo.
-
-20
-
-Ordinanza sulla sorveglianza
-
-961.011
-
 4 In casi motivati l’autorità di sorveglianza può ordinare un potenziamento supple-
 
 mentare delle riserve tecniche.
@@ -1469,7 +1469,13 @@ il finanziamento di quote di eccedenze finali.
 2 Tali riserve devono essere costituite in modo separato l’una dall’altra e indipenden-
 
 te dal fondo delle eccedenze.
+
+21
+
+961.011
 Art. 67
+
+Assicurazione privata
 
 Riserve di compensazione
 
@@ -1486,12 +1492,6 @@ Importo legale del patrimonio vincolato
 a.
 
 le riserve tecniche secondo il piano d’esercizio senza tenere conto della riassicurazione;
-
-21
-
-961.011
-
-Assicurazione privata
 
 b.
 
@@ -1532,6 +1532,9 @@ Art. 69
 Generi di riserve tecniche
 
 Rientrano nelle riserve tecniche:
+
+22
+
 a.
 
 i riporti dei premi;
@@ -1556,7 +1559,11 @@ f.
 
 le riserve matematiche per rendite;
 
+Ordinanza sulla sorveglianza
+
 g.
+
+961.011
 
 le altre riserve tecniche che devono essere definite con esattezza e il cui scopo deve essere circoscritto.
 
@@ -1569,15 +1576,9 @@ Importo minimo
 Al momento della sua costituzione il patrimonio vincolato ammonta almeno a:
 a.
 
-22
-
 750 000 franchi per le imprese di assicurazione che esercitano l’assicurazione sulla vita;
 
-Ordinanza sulla sorveglianza
-
 b.
-
-961.011
 
 100 000 franchi per le imprese di assicurazione che esercitano l’assicurazione contro i danni.
 
@@ -1625,7 +1626,12 @@ Copertura
 2 Se accerta un’insufficienza di copertura, l’impresa di assicurazione deve integrare
 
 senza indugio il patrimonio vincolato. L’autorità di sorveglianza può in casi particolari concedere un termine per l’integrazione.
+23
+
+961.011
 Art. 75
+
+Assicurazione privata
 
 Prestito di valori mobiliari
 
@@ -1649,12 +1655,6 @@ l’estensione.
 2 È ritenuto prestito di valori mobiliari un negozio giuridico simile al mutuo con il
 
 quale l’impresa di assicurazione, in quanto mutuante, si obbliga a trasferire temporaneamente al mutuatario la proprietà di determinati valori mobiliari, mentre il
-23
-
-961.011
-
-Assicurazione privata
-
 mutuatario si obbliga a restituire al mutuante valori mobiliari identici per genere
 (numero di valore), quantità e qualità e a trasferirgli i redditi maturati durante il
 prestito.
@@ -1702,13 +1702,17 @@ costituito un patrimonio vincolato separato.
 3 Per i contratti del portafoglio di assicurazioni straniero, per i quali all’estero non
 
 deve essere fornita nessuna sicurezza equivalente, può essere costituito un patrimonio vincolato separato.
+24
+
+Ordinanza sulla sorveglianza
+
 Art. 78
+
+961.011
 
 Amministrazione degli investimenti
 
 1 L’impresa di assicurazione dispone di:
-
-24
 
 a.
 
@@ -1724,11 +1728,7 @@ c.
 misure organizzative che assicurano che le persone incaricate dell’amministrazione e del controllo dispongono delle conoscenze necessarie per questi
 compiti;
 
-Ordinanza sulla sorveglianza
-
 d.
-
-961.011
 
 una gestione del rischio adeguata al volume degli affari e alla complessità
 degli investimenti.
@@ -1792,24 +1792,19 @@ j.
 
 certificati di quote in investimenti collettivi e in fondi a investitore unico;
 
+25
+
+961.011
+
+Assicurazione privata
+
 2 A determinate condizioni ed entro certi limiti possono essere attribuiti al patrimo-
 
 nio vincolato anche strumenti finanziari derivati destinati a preparare acquisizioni,
 aumentare il reddito e ad assicurare i flussi di pagamento derivanti da impegni
 attuariali. L’autorità di sorveglianza stabilisce le condizioni e i limiti.
-Art. 80
-
-Case d’abitazione ed edifici a uso commerciale
-
-Case d’abitazione ed edifici a uso commerciale svizzeri possono essere attribuiti al
-patrimonio vincolato solo con l’approvazione dell’autorità di sorveglianza. L’autorità di sorveglianza stabilisce quali informazioni e documenti devono essere presentati.
-
-25
-
-961.011
+Art. 806
 Art. 81
-
-Assicurazione privata
 
 Elementi ammessi e assicurazioni sulla vita vincolate
 a partecipazioni
@@ -1817,7 +1812,7 @@ a partecipazioni
 1 Il patrimonio vincolato per la quota risparmio dei contratti assicurativi dei rami
 
 assicurativi A2.1, A2.2 e A2.3 può essere costituito solo con certificati di quote di
-fondi d’investimento esistenti che rientrano nella legge federale del 18 marzo 19945
+fondi d’investimento esistenti che rientrano nella legge federale del 18 marzo 19947
 sui fondi d’investimento.
 2 Il patrimonio vincolato per la quota di risparmio dei contratti assicurativi dei rami
 
@@ -1852,6 +1847,12 @@ oppure sono in qualsiasi momento alienabili.
 2 Certificati di fondi a investitore unico possono essere computati nel patrimonio
 
 vincolato se tali fondi a investitore unico:
+
+6
+7
+
+26
+
 a.
 
 sottostanno a un’efficace sorveglianza;
@@ -1872,6 +1873,12 @@ effettuano investimenti di cui all’articolo 79; e
 e.
 
 adempiono le condizioni di cui all’articolo 87.
+Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4425).
+RS 951.31
+
+Ordinanza sulla sorveglianza
+
+961.011
 
 3 L’organizzazione degli investimenti collettivi e dei fondi a investitore unico deve
 
@@ -1882,17 +1889,7 @@ partecipano siano garantiti.
 4 Se adempiono le condizioni di cui al capoverso 1 o 2, le partecipazioni a società
 
 d’investimento non quotate in borsa possono essere attribuite al patrimonio vincolato.
-5
-
-26
-
-RS 951.31
-
-Ordinanza sulla sorveglianza
-
 Art. 83
-
-961.011
 
 Limitazioni
 
@@ -1939,7 +1936,12 @@ controllo di elementi non custoditi dall’impresa di assicurazione essa può ba
 registro allestito dal depositario.
 4 Essa può incaricare terzi di effettuare parzialmente o totalmente il controllo.
 
+27
+
+961.011
 Art. 86
+
+Assicurazione privata
 
 Custodia degli elementi
 
@@ -1952,13 +1954,6 @@ consegnati a terzi.
 
 elementi patrimoniali dell’impresa di assicurazione e designati come tali. In caso di
 custodia nel tesoro è sufficiente ricorrere a cassette di sicurezza separate.
-
-27
-
-961.011
-
-Assicurazione privata
-
 3 Chi custodisce elementi presso terzi tiene un registro di tali elementi e li definisce
 
 come appartenenti al patrimonio vincolato.
@@ -2004,19 +1999,18 @@ Metodo di ammortamento dei costi
 
 differenza tra il valore di acquisizione e quello di rimborso durante il periodo residuo di validità del titolo nel giorno di chiusura del bilancio in modo che il tasso
 d’interesse interno iniziale (rendimento alla scadenza) possa essere mantenuto.
+28
+
+Ordinanza sulla sorveglianza
+
+961.011
+
 2 Con il metodo lineare di ammortamento dei costi, la differenza tra il valore di
 
 acquisizione e quello di rimborso nel giorno di chiusura del bilancio deve essere
 ripartita in importi uguali sulla durata residua di validità, quale ammortamento o
 rivalutazione.
-
-28
-
-Ordinanza sulla sorveglianza
-
 Art. 90
-
-961.011
 
 Case d’abitazione, edifici a uso commerciale e società immobiliari
 
@@ -2068,17 +2062,18 @@ Altri elementi
 contabili e i titoli di credito con tasso d’interesse variabile e senza scadenza fissa
 sono computati al massimo al valore di mercato. Se essi non sono quotati in borsa, è
 utilizzato un metodo di valutazione usuale sul mercato.
-2 Tutti gli altri elementi, compresi i crediti garantiti da pegno immobiliare e i deposi-
-
-ti a termine, sono valutati al massimo al valore nominale, tenuto conto della loro
-sicurezza e del loro reddito.
 
 29
 
 961.011
-Art. 94
 
 Assicurazione privata
+
+2 Tutti gli altri elementi, compresi i crediti garantiti da pegno immobiliare e i deposi-
+
+ti a termine, sono valutati al massimo al valore nominale, tenuto conto della loro
+sicurezza e del loro reddito.
+Art. 94
 
 Elementi in valuta estera
 
@@ -2120,6 +2115,8 @@ siano adottati tempestivamente.
 
 2 La gestione dei rischi comprende in particolare:
 
+30
+
 a.
 
 la determinazione e l’esame regolare delle strategie e dei provvedimenti
@@ -2142,20 +2139,17 @@ e.
 un sistema di rapporti interni per determinare, valutare e controllare i rischi e
 le concentrazioni di rischi come pure i relativi processi aziendali.
 
+Ordinanza sulla sorveglianza
+
 Art. 97
+
+961.011
 
 Documentazione
 
 1 L’impresa di assicurazione documenta la sua gestione dei rischi. Essa deve essere
 
 continuamente aggiornata.
-
-30
-
-Ordinanza sulla sorveglianza
-
-961.011
-
 2 La documentazione comprende innanzi tutto i seguenti punti:
 
 a.
@@ -2227,16 +2221,15 @@ zione degli attuari svizzeri o un titolo equivalente.
 
 mandato, l’Autorità di sorveglianza può riconoscere quale attestazione dei
 requisiti professionali anche la relativa formazione specialistica legata a un’esperienza professionale di almeno cinque anni quale attuario.
-
-3 L’attuario responsabile deve conoscere la realtà nazionale (legislazione, direttive in
-
-materia di sorveglianza, mercato assicurativo).
-
 31
 
 961.011
 
 Assicurazione privata
+
+3 L’attuario responsabile deve conoscere la realtà nazionale (legislazione, direttive in
+
+materia di sorveglianza, mercato assicurativo).
 
 Capitolo 3: Impiego di strumenti finanziari derivati
 Art. 100
@@ -2290,18 +2283,18 @@ crediti.
 3 La valutazione dei rischi di mercato e dei rischi legati ai crediti consiste, tra l’altro,
 
 nell’analizzare le posizioni aperte e nel confrontarle con i limiti stabiliti d’esposizione ai rischi.
-4 Il risultato della valutazione dei rischi deve essere presentato alla direzione ogni-
-
-qualvolta la situazione lo esiga, ma almeno una volta al mese per i rischi di mercato
-e almeno una volta ogni tre mesi per i rischi legati ai crediti.
 
 32
 
 Ordinanza sulla sorveglianza
 
-Art. 105
-
 961.011
+
+4 Il risultato della valutazione dei rischi deve essere presentato alla direzione ogni-
+
+qualvolta la situazione lo esiga, ma almeno una volta al mese per i rischi di mercato
+e almeno una volta ogni tre mesi per i rischi legati ai crediti.
+Art. 105
 
 Organizzazione
 
@@ -2352,10 +2345,6 @@ scientifico o lineare di ammortamento dei costi secondo l’articolo 89. I prodo
 strutturati analogamente a titoli a interesse fisso o a combinazioni di strumenti
 finanziari devono essere messi a bilancio al massimo al valore ottenuto secondo il
 metodo scientifico o lineare di ammortamento.
-2 Nel caso di certificati di fondi a investitore unico secondo l’articolo 82 capover-
-
-so 2, gli investimenti diretti del patrimonio del fondo vengono messi a bilancio
-secondo le disposizioni del presente articolo.
 
 33
 
@@ -2363,11 +2352,15 @@ secondo le disposizioni del presente articolo.
 
 Assicurazione privata
 
+2 Nel caso di certificati di fondi a investitore unico secondo l’articolo 82 capover-
+
+so 2, gli investimenti diretti del patrimonio del fondo vengono messi a bilancio
+secondo le disposizioni del presente articolo.
 3 I crediti garantiti da pegno immobiliare e i rimanenti titoli, ad eccezione di quelli
 
 che servono alla garanzia della quota di risparmio dei contratti d’assicurazione nei
 rami assicurativi A2.1, A2.2 e A2.3, devono figurare nel bilancio conformemente
-all’articolo 667 capoversi 1 e 2 del Codice delle obbligazioni6.
+all’articolo 667 capoversi 1 e 2 del Codice delle obbligazioni8.
 4 Con
 
 l’approvazione dell’autorità di sorveglianza, le imprese di assicurazione
@@ -2411,17 +2404,7 @@ tamente, in funzione del rischio, segnatamente per quanto concerne la negoziabil
 i costi d’esecuzione e di annullamento, i rischi legati ai crediti o il volume delle
 proprie posizioni rispetto al volume del mercato.
 
-Capitolo 5: Ufficio di revisione esterno
-Art. 112
-
-Procedura di abilitazione
-
-1 Le società di revisione che vogliono agire quale ufficio di revisione di imprese di
-
-assicurazione devono presentare all’autorità di sorveglianza una domanda intesa al
-riconoscimento quale ufficio di revisione, prima di iniziare detta attività.
-
-6
+8
 
 34
 
@@ -2431,6 +2414,15 @@ Ordinanza sulla sorveglianza
 
 961.011
 
+Capitolo 5: Ufficio di revisione esterno
+Art. 112
+
+Procedura di abilitazione
+
+1 Le società di revisione che vogliono agire quale ufficio di revisione di imprese di
+
+assicurazione devono presentare all’autorità di sorveglianza una domanda intesa al
+riconoscimento quale ufficio di revisione, prima di iniziare detta attività.
 2 Alla domanda devono essere allegati tutti i documenti attestanti che le condizioni
 previste nel presente capitolo sono soddisfatte.
 
@@ -2485,7 +2477,13 @@ gare terzi debitamente qualificati per effettuare revisioni attuariali.
 3 L’autorità di sorveglianza definisce di volta in volta le condizioni poste agli uffici
 
 di revisione come pure ai revisori.
+
+35
+
+961.011
 Art. 115
+
+Assicurazione privata
 
 Indipendenza e incompatibilità
 
@@ -2496,12 +2494,6 @@ dalle società ad essa collegate.
 2 L’ufficio di revisione non assume lavori amministrativi o contabili per l’impresa di
 
 assicurazione mandante né accetta altre funzioni incompatibili con il mandato affidatogli.
-35
-
-961.011
-
-Assicurazione privata
-
 3 Gli onorari annuali normalmente attesi per i mandati assegnati da un’impresa di
 assicurazione e dalle imprese che le sono vicine non devono superare il 10 per cento
 degli onorari totali annuali dell’ufficio di revisione; l’autorità di sorveglianza può
@@ -2548,6 +2540,13 @@ Prestazioni assicurative con termine di attesa
 
 ne cessa di riscuotere premi non appena l’assicurato non può più beneficiare di
 prestazioni assicurative.
+
+36
+
+Ordinanza sulla sorveglianza
+
+961.011
+
 2 La presente disposizione non è applicabile all’esenzione da premi e a prestazioni
 
 assicurative da contratti d’assicurazione collettiva.
@@ -2557,12 +2556,6 @@ Versamenti in depositi di premi
 
 L’importo totale del deposito premi gestito dall’impresa di assicurazioni per ogni
 stipulante non può superare la somma dei futuri premi.
-
-36
-
-Ordinanza sulla sorveglianza
-
-961.011
 
 Titolo sesto: Disposizioni per singoli rami assicurativi
 Capitolo 1: Assicurazione sulla vita
@@ -2607,7 +2600,13 @@ di sorveglianza.
 2 L’impresa di assicurazione elabora regolarmente le proprie basi statistiche utilizza-
 
 te per la tariffazione e le adegua almeno ogni dieci anni alle conoscenze più recenti.
+
+37
+
+961.011
 Art. 123
+
+Assicurazione privata
 
 Classi tariffarie e tariffazione empirica
 
@@ -2616,13 +2615,6 @@ Classi tariffarie e tariffazione empirica
 rischi assicurati come pure la tariffazione secondo l’andamento dei sinistri ai sensi
 dei contratti individuali (tariffazione empirica) unicamente se ciò è stato convenuto
 con lo stipulante.
-
-37
-
-961.011
-
-Assicurazione privata
-
 2 Le modifiche di premi che risultano dalla ripartizione in un’altra classe tariffaria o
 dalla tariffazione empirica sono ammesse unicamente se con lo stipulante sono state
 convenute le condizioni che reggono la modifica verso l’alto o il basso.
@@ -2670,6 +2662,9 @@ stato di salute (garanzia di assicurazione supplementare).
 
 supplementare deve limitare gli aumenti della copertura assicurativa e disciplinare
 nel contratto le seguenti questioni:
+
+38
+
 a.
 
 la limitazione del singolo aumento;
@@ -2687,15 +2682,13 @@ d.
 gli intervalli di tempo durante i quali è possibile far valere un aumento, o gli
 eventi che giustificano il diritto a un aumento.
 
-3 Le condizioni della garanzia di assicurazione supplementare secondo i capoversi 1
-
-e 2 devono essere contenute nel piano d’esercizio.
-
-38
-
 Ordinanza sulla sorveglianza
 
 961.011
+
+3 Le condizioni della garanzia di assicurazione supplementare secondo i capoversi 1
+
+e 2 devono essere contenute nel piano d’esercizio.
 
 Sezione 2: Liquidazione e riscatto
 Art. 127
@@ -2763,15 +2756,15 @@ Limitazioni di prestiti su polizza
 1 L’impresa di assicurazione può concedere prestiti solo su contratti assicurativi
 
 riscattabili (prestito su polizza).
-2 La somma del prestito su polizza che l’impresa di assicurazione concede a un
-
-assicurato non può superare il valore di riscatto attuale del contratto di assicurazione.
-
 39
 
 961.011
 
 Assicurazione privata
+
+2 La somma del prestito su polizza che l’impresa di assicurazione concede a un
+
+assicurato non può superare il valore di riscatto attuale del contratto di assicurazione.
 
 Sezione 3: Requisiti dei contratti di assicurazione sulla vita
 Art. 130
@@ -3133,7 +3126,7 @@ comprendere almeno il 90 per cento delle componenti (quota minima).
 2 Se le componenti di risparmio corrispondono al 6 per cento o più della riserva
 
 matematica e l’interesse minimo LPP fissato nell’articolo 15 della legge federale del
-25 giugno 19827 sulla previdenza professionale per la vecchiaia, i superstiti e
+25 giugno 19829 sulla previdenza professionale per la vecchiaia, i superstiti e
 l’invalidità (LPP) corrisponde a due terzi o meno di questo tasso in percentuale, le
 eccedenze devono essere ripartite come segue:
 a.
@@ -3159,7 +3152,7 @@ disciplinamento che deroghi ai capoversi 1 e 2.
 
 approvazione.
 
-7
+9
 
 RS 831.40
 
@@ -3287,7 +3280,7 @@ pari al massimo ai due terzi del fondo delle eccedenze.
 delle quote di eccedenze tra gli istituti di previdenza avviene
 conformemente alla proporzione della riserva matematica, all’andamento dei sinistri
 dei rischi assicurati e agli oneri amministrativi causati nonché tenendo conto
-dell’articolo 68a della LPP8.
+dell’articolo 68a della LPP10.
 
 3 L’autorità di sorveglianza può, per motivi particolari, ordinare deroghe alla regola
 
@@ -3299,7 +3292,7 @@ Copertura per istituti di assicurazione in favore del personale
 Le imprese di assicurazione svizzere o estere non autorizzate a praticare l’assicurazione sulla vita possono riassicurare i rischi assunti dagli istituti di assicurazione a
 favore del personale o di associazioni non sottoposti a sorveglianza, se:
 
-8
+10
 
 a.
 
@@ -3637,12 +3630,12 @@ serre, la copertura in vetro dei letti di semina e le piantine;
 g.
 
 impianti atomici ai sensi dell’articolo 3 lettera d della legge federale del
-21 marzo 20039 sull’energia nucleare (LENu).
+21 marzo 200311 sull’energia nucleare (LENu).
 
 2 Per cantiere si intende l’intera area sulla quale si trovano beni mobili che sono in
 
 relazione con un’opera, anche prima dell’inizio e dopo la fine dei lavori.
-9
+11
 
 52
 
@@ -3706,25 +3699,30 @@ b.
 i danni provocati da tempeste e dall’acqua a natanti che si trovano
 sull’acqua.
 
-Art. 175
+Art. 17512
 
 Franchigia
 
 1 L’avente diritto assume la seguente franchigia:
 
+12
+
 a.
 
-nell’assicurazione della mobilia domestica: 200 franchi per ogni sinistro;
+nell’assicurazione della mobilia domestica: 500 franchi per ogni sinistro;
 
 b.
 
 nell’assicurazione dell’inventario agricolo: il 10 per cento dell’indennità
-dovuta per ogni sinistro, al minimo però 200 franchi e al massimo 2000 franchi;
+dovuta per ogni sinistro, al minimo però 1000 franchi e al massimo 10 000
+franchi;
 
 c.
 
 nell’assicurazione degli altri beni mobili: il 10 per cento del risarcimento per
-ogni sinistro, al minimo però 500 franchi e al massimo 10 000 franchi;
+ogni sinistro, al minimo però 2500 franchi e al massimo 50 000 franchi;
+Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4425).
 
 53
 
@@ -3735,15 +3733,14 @@ Assicurazione privata
 
 nell’assicurazione di fabbricati:
 1. per quelli che servono esclusivamente da abitazione o a fini agricoli: il
-10 per cento del risarcimento, al minimo però 200 franchi e al massimo
-2000 franchi;
+10 per cento del risarcimento, al minimo però 1000 franchi e al massimo 10 000 franchi;
 2. per quelli che servono ad altri fini: il 10 per cento del risarcimento, al
-minimo però 500 franchi e al massimo 10 000 franchi.
+minimo però 2500 franchi e al massimo 50 000 franchi.
 
 2 Per i danni ai beni mobili e per quelli ai fabbricati si applica, per ogni sinistro, la
 
 rispettiva franchigia. Qualora un sinistro colpisca più fabbricati, appartenenti allo
-stesso stipulante, per i quali sono previste franchigie diverse, la franchigia è compresa tra un minimo di 500 franchi ed un massimo di 10 000 franchi.
+stesso stipulante, per i quali sono previste franchigie diverse, la franchigia è compresa tra un minimo di 2500 franchi ed un massimo di 50 000 franchi.
 Art. 176
 
 Limitazioni della prestazione
@@ -3756,8 +3753,8 @@ importo. È riservata una riduzione maggiore secondo il capoverso 2.
 2 Se i risarcimenti accertati da parte di tutte le imprese di assicurazione autorizzate a
 
 esercitare un’attività assicurativa in Svizzera superano per un evento assicurato
-250 milioni di franchi, i risarcimenti spettanti ai singoli aventi diritto vengono ridotti
-in modo tale da non superare complessivamente detto importo.
+1 miliardo di franchi, i risarcimenti spettanti ai singoli aventi diritto vengono ridotti
+in modo tale da non superare complessivamente detto importo.13
 3 I risarcimenti per i danni ai beni mobili e ai fabbricati non vengono addizionati.
 4 I danni verificatisi in epoche e luoghi diversi costituiscono un unico evento se sono
 
@@ -3782,18 +3779,23 @@ Approvazione dei premi unici e comunicazione nella polizza
 1 Le imprese di assicurazione presentano per approvazione all’autorità di sorveglian-
 
 za la tariffa dei premi comprensiva dello schema di calcolo.
+
+13
+
+54
+
+Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4425).
+
+Ordinanza sulla sorveglianza
+
+961.011
+
 2 Il premio determinante è separato dalla polizza e viene presentato agli stipulanti
 
 separatamente secondo gli importi dei rischi assicurati contro il fuoco e i danni
 causati dagli elementi naturali.
-
-54
-
-Ordinanza sulla sorveglianza
-
 Art. 179
-
-961.011
 
 Statistiche
 
@@ -3838,6 +3840,12 @@ tariffe e delle statistiche.
 approvazione all’autorità di sorveglianza.
 3 Il piano viene approvato se prevede una ripartizione equilibrata delle spese.
 
+55
+
+961.011
+
+Assicurazione privata
+
 Titolo settimo: Intermediari assicurativi
 Art. 182
 
@@ -3845,13 +3853,7 @@ Esclusione dal campo di applicazione
 
 L’attività di intermediazione assicurativa all’estero di un intermediario assicurativo
 con sede o domicilio in Svizzera non è sottoposta alla sorveglianza in Svizzera.
-
-55
-
-961.011
 Art. 183
-
-Assicurazione privata
 
 Obbligo di iscrizione
 
@@ -3915,14 +3917,17 @@ disposizioni per lo svolgimento dell’esame e per i motivi di dispensa.
 
 L’autorità di sorveglianza decide dell’equipollenza di altri certificati professionali.
 
+56
+
+Ordinanza sulla sorveglianza
+
 Art. 185
+
+961.011
 
 Condizioni personali
 
 L’intermediario finanziario adempie alle seguenti premesse personali:
-
-56
-
 a.
 
 gode dell’esercizio dei diritti civili;
@@ -3937,11 +3942,7 @@ c.
 
 non esistono attestati di carenza beni nei suoi confronti.
 
-Ordinanza sulla sorveglianza
-
 Art. 186
-
-961.011
 
 Garanzie finanziarie
 
@@ -4000,6 +4001,13 @@ il numero di registro.
 2 L’intermediario assicurativo può iscriversi a registro secondo l’articolo 43 capo-
 
 verso 1 o secondo l’articolo 43 capoverso 2 LSA, ma non per lo stesso ramo assicurativo.
+
+57
+
+961.011
+
+Assicurazione privata
+
 3 Le persone giuridiche che esercitano un’attività di intermediazione assicurativa
 
 secondo l’articolo 43 capoverso 1 LSA sono iscritte a registro nella loro funzione di
@@ -4011,13 +4019,7 @@ Pubblicità del registro
 
 I dati del registro sono pubblici e possono essere accessibili tramite procedura di
 richiamo.
-
-57
-
-961.011
 Art. 189
-
-Assicurazione privata
 
 Modifica di fatti essenziali
 
@@ -4145,6 +4147,12 @@ e.
 
 attività di riassicurazione;
 
+59
+
+961.011
+
+Assicurazione privata
+
 f.
 
 accordi sulla ripartizione dei costi; e
@@ -4152,11 +4160,6 @@ accordi sulla ripartizione dei costi; e
 g.
 
 altre attività di trasferimento dei rischi.
-59
-
-961.011
-
-Assicurazione privata
 
 2 Sono considerati importanti i processi interni al gruppo che modificano, o che
 
@@ -4205,6 +4208,13 @@ dei rischi
 
 zione dell’autorità di sorveglianza un rapporto annuale, o se questa lo ordina, a
 intervalli più brevi, su:
+
+60
+
+Ordinanza sulla sorveglianza
+
+961.011
+
 a.
 
 la situazione dei rischi a livello di gruppo;
@@ -4215,12 +4225,6 @@ la concentrazione dei rischi che rappresentano un rischio di solvibilità per il
 gruppo assicurativo o per la singola impresa.
 
 2 L’autorità di sorveglianza disciplina il modo e il contenuto dei rapporti.
-
-60
-
-Ordinanza sulla sorveglianza
-
-961.011
 
 Sezione 3: Solvibilità
 Art. 198
@@ -4282,19 +4286,18 @@ d.
 
 deduzione dei costi attivati di chiusura nel settore non vita.
 
-2 Su richiesta, l’autorità di sorveglianza può ammettere il computo di prestiti di
+61
 
+961.011
+
+Assicurazione privata
+
+2 Su richiesta, l’autorità di sorveglianza può ammettere il computo di prestiti di
 grado posteriore e di altri elementi con carattere di fondo proprio.
 3 Nel caso di una chiusura secondo un livello non riconosciuto internazionalmente in
 
 materia di rendiconto, l’autorità di sorveglianza stabilisce i fondi propri computabili.
-
-61
-
-961.011
 Art. 201
-
-Assicurazione privata
 
 Metodo per il calcolo della solvibilità in funzione dei rischi
 
@@ -4344,20 +4347,19 @@ chiaro vengono assegnate al settore assicurativo.
 2 L’assegnazione delle singole imprese al settore assicurativo o a quello finanziario
 
 deve essere sottoposta per approvazione all’autorità di sorveglianza.
+62
+
+Ordinanza sulla sorveglianza
+
 Art. 206
+
+961.011
 
 Margine di solvibilità richiesto
 
 1 Il margine di solvibilità richiesto è calcolato sulla base della chiusura consolidata
 
 del conglomerato assicurativo.
-
-62
-
-Ordinanza sulla sorveglianza
-
-961.011
-
 2 Il margine di solvibilità richiesto di tutto il conglomerato assicurativo corrisponde
 
 alla somma dei margini di solvibilità richiesti nel settore assicurativo e finanziario
@@ -4406,20 +4408,17 @@ Contabilità
 
 Per la contabilità dell’autorità di sorveglianza sono applicabili le prescrizioni
 concernenti le finanze federali.
-2 L’autorità di sorveglianza può inserire nel suo budget un credito globale secondo
-
-l’articolo 25 capoverso 1 dell’ordinanza dell’11 giugno 199010 sulle finanze della
-Confederazione.
-
-10
-
-RS 611.01
 
 63
 
 961.011
 
 Assicurazione privata
+
+2 L’autorità di sorveglianza può inserire nel suo budget un credito globale secondo
+
+l’articolo 25 capoverso 1 dell’ordinanza dell’11 giugno 199014 sulle finanze della
+Confederazione.
 
 Capitolo 2: Finanziamento della sorveglianza degli assicuratori
 Art. 209
@@ -4477,34 +4476,40 @@ di riassicurazione previa deduzione dell’affare retrocesso.
 
 3 Per le casse malati assoggettate a sorveglianza secondo l’articolo 12 capoverso 3
 
-della legge federale del 18 marzo 199411 sull’assicurazione malattie (LAMal),
+della legge federale del 18 marzo 199415 sull’assicurazione malattie (LAMal),
 l’importo determinante corrisponde alla metà delle entrate dei premi provenienti dai
 rami assicurativi sottoposti a sorveglianza.
-4 Per i gruppi assicurativi e i conglomerati, le tasse di sorveglianza sono coperte
-attraverso le tasse pagate dalle imprese di assicurazione che ne fanno parte.
+14
 
-Art. 211
-1 L’autorità
-
-Ammontare ed esigibilità della tassa di sorveglianza
-
-di sorveglianza determina la tassa di sorveglianza delle imprese di
-assicurazione in franchi.
-
-11
+15
 
 64
 
+[RU 1990 996, 1993 820 all. n. 4, 1995 3204, 1996 2243 I 42 3043, 1999 1167 all. n. 5,
+2000 198 art. 32 n. 1, 2001 267 art. 33 n. 2, 2003 537, 2004 4471 art. 15. RU 2006 1295
+art. 76]. Vedi ora l’ O del 5 apr. 2006 sulle finanze della Confederazione (RS 611.01).
 RS 832.10
 
 Ordinanza sulla sorveglianza
 
 961.011
 
+4 Per i gruppi assicurativi e i conglomerati, le tasse di sorveglianza sono coperte
+attraverso le tasse pagate dalle imprese di assicurazione che ne fanno parte.
+
+Art. 211
+
+Ammontare ed esigibilità della tassa di sorveglianza
+
+1 L’autorità
+
+di sorveglianza determina la tassa di sorveglianza delle imprese di
+assicurazione in franchi.
+
 2 La tassa di sorveglianza ammonta, per le imprese di assicurazione, ad almeno
 
 3000 franchi e per le casse malati assoggettate alla sorveglianza assicurativa secondo
-l’articolo 12 capoverso 3 della LAMal12, ad almeno 1500 franchi.
+l’articolo 12 capoverso 3 della LAMal16, ad almeno 1500 franchi.
 3 La tassa di sorveglianza è esigibile entro quattro settimane dalla notifica della
 
 decisione all’impresa di assicurazione.
@@ -4516,7 +4521,7 @@ Emolumenti
 
 competenza specifica richiesta e del livello di funzione del personale esecutivo.
 L’ammontare dell’emolumento varia tra 500 e 10 000 franchi.
-2 Per il resto è applicabile l’ordinanza generale dell’8 settembre 200413 sugli emo-
+2 Per il resto è applicabile l’ordinanza generale dell’8 settembre 200417 sugli emo-
 
 lumenti.
 Art. 213
@@ -4544,16 +4549,8 @@ Fatte salve disposizioni legali di tenore contrario, le imprese di assicurazione
 intermediari assicurativi sopportano le spese per le pubblicazioni previste dal diritto
 in materia di sorveglianza od ordinate dall’autorità di sorveglianza.
 
-Titolo decimo: Disposizioni penali
-Art. 215
-Secondo l’articolo 86 LSA è punibile:
-a.
-
-12
-13
-
-chiunque viola gli obblighi secondo gli articoli 108, 156 capoverso 2, 189
-capoverso 1 lettere a, b, e, f, g nonché i capoversi 2 e 3, 190;
+16
+17
 
 RS 832.10
 RS 172.041.1
@@ -4561,9 +4558,18 @@ RS 172.041.1
 65
 
 961.011
-b.
 
 Assicurazione privata
+
+Titolo decimo: Disposizioni penali
+Art. 215
+Secondo l’articolo 86 LSA è punibile:
+a.
+
+chiunque viola gli obblighi secondo gli articoli 108, 156 capoverso 2, 189
+capoverso 1 lettere a, b, e, f, g nonché i capoversi 2 e 3, 190;
+
+b.
 
 chiunque viola gli obblighi dei gruppi assicurativi e, sulla base dell’articolo 204, dei conglomerati assicurativi secondo gli articoli 191 capoverso 2,
 192 capoversi 1 e 2, 194, 197 capoverso 1, 202.
@@ -4619,19 +4625,19 @@ e.
 le imprese di assicurazione che gestiscono assicurazioni sulla vita e hanno
 raggiunto, per gli affari svizzeri, un volume lordo dei premi di oltre un
 miliardo di franchi per il 2005 determinano il capitale previsto e il capitale
+
+Ordinanza sulla sorveglianza
+
+961.011
+
 sopportante i rischi per gli affari svizzeri nel quadro di una prova pratica
 dall’entrata in vigore;
-
 f.
 
 le imprese di assicurazione che gestiscono l’assicurazione contro i danni e
 hanno raggiunto, per gli affari svizzeri, un volume lordo dei premi di oltre
 0,5 miliardi per il 2005, determinano il capitale previsto e il capitale sopportante i rischi per gli affari svizzeri nel quadro di una prova pratica
 dall’entrata in vigore;
-
-Ordinanza sulla sorveglianza
-
-961.011
 
 g.
 
@@ -4670,15 +4676,9 @@ prestazioni limitate in caso d’infortunio, malattia e invalidità, come l’as
 connessa con l’abbonamento a un periodico, possono continuare a offrire questa
 indennità di decesso solo fino alla scadenza del contratto o fino alla sopravvenienza
 dell’evento assicurato. Per le casse malati riconosciute è fatto salvo l’articolo 14
-dell’ordinanza del 27 giugno 199514 sull’assicurazione malattie.
-11 Le condizioni generali di assicurazione o tariffe sottoposte per approvazione, la
-cui procedura è ancora pendente al momento dell’entrata in vigore e che non sottostanno più all’obbligo di approvazione, non necessitano più di approvazione.
-12 Società di revisione che sono attive come ufficio di revisione di imprese di assicu-
+dell’ordinanza del 27 giugno 199518 sull’assicurazione malattie.
 
-razione devono soddisfare le premesse dell’articolo 28 capoverso 3 LSA entro due
-anni dall’entrata in vigore.
-
-14
+18
 
 RS 832.102
 
@@ -4688,6 +4688,12 @@ RS 832.102
 
 Assicurazione privata
 
+11 Le condizioni generali di assicurazione o tariffe sottoposte per approvazione, la
+cui procedura è ancora pendente al momento dell’entrata in vigore e che non sottostanno più all’obbligo di approvazione, non necessitano più di approvazione.
+12 Società di revisione che sono attive come ufficio di revisione di imprese di assicu-
+
+razione devono soddisfare le premesse dell’articolo 28 capoverso 3 LSA entro due
+anni dall’entrata in vigore.
 13 Intermediari assicurativi con l’obbligo di iscrizione che, al momento dell’entrata
 in vigore, sono già attivi nel settore dell’intermediazione assicurativa possono continuare a esercitare durante sei mesi senza l’iscrizione a registro. A condizione che si
 siano iscritti a registro entro questo termine, essi possono esercitare l’attività senza
@@ -4698,6 +4704,9 @@ adeguati entro un anno alle disposizioni vigenti.
 15 Le domande secondo l’articolo 90 capoverso 8 LSA devono essere inoltrate
 all’autorità di sorveglianza entro quattro mesi dall’entrata in vigore della LSA e
 della presente ordinanza.
+16 Gli articoli 175 e 176 si applicano a tutti i contratti d’assicurazione in corso dal
+momento dell’entrata in vigore della presente modifica del 18 ottobre 2006 e a tutti
+quelli conclusi dopo questa data.19
 
 Art. 217
 
@@ -4705,79 +4714,75 @@ Diritto previgente: abrogazione
 
 I seguenti atti sono abrogati:
 
-15
-16
-17
-18
 19
 20
 21
 22
+23
+24
 
 68
 
 1.
 
-Decreto del Consiglio federale del 22 novembre 197815 concernente l’entrata
+Decreto del Consiglio federale del 22 novembre 197820 concernente l’entrata
 in vigore della legge sulla sorveglianza degli assicuratori e il mantenimento
 in vigore di taluni atti legislativi;
 
 2.
 
-Ordinanza del 19 novembre 199716 sull’impiego di strumenti finanziari derivati da parte degli istituti d’assicurazione;
+Ordinanza del 19 novembre 199721 sull’impiego di strumenti finanziari derivati da parte degli istituti d’assicurazione;
 
 3.
 
-Ordinanza dell’11 settembre 193117 sulla sorveglianza degli istituti d’assicurazione privati (Ordinanza sulla sorveglianza, OS);
+Ordinanza dell’11 settembre 193122 sulla sorveglianza degli istituti d’assicurazione privati (Ordinanza sulla sorveglianza, OS);
 
 4.
 
-Ordinanza dell’11 febbraio 197618 che delimita l’obbligo di sorveglianza
+Ordinanza dell’11 febbraio 197623 che delimita l’obbligo di sorveglianza
 delle assicurazioni;
 
 5.
 
-Ordinanza del 3 dicembre 197919 sull’esercizio di attività estranee all’assicurazione da parte d’istituti d’assicurazione privati;
+Ordinanza del 3 dicembre 197924 sull’esercizio di attività estranee all’assicurazione da parte d’istituti d’assicurazione privati;
 
-6.
-
-Decreto del Consiglio federale del 22 novembre 195520 concernente
-l’assicurazione connessa con l’abbonamento a un periodico e l’assicurazione
-dei compratori e della clientela;
-
-7.
-
-Ordinanza del 18 novembre 199221 concernente l’assicurazione della tutela
-giudiziaria (Protezione giuridica);
-
-8.
-
-Ordinanza del 18 novembre 199222 concernente l’assicurazione contro i
-danni causati dagli elementi naturali;
-
+Introdotto dal n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4425).
 [RU 1978 1856, 1985 885, 1986 689 art. 6, 1988 116 n. II cpv. 1 lett. c]
 [RU 1998 84]
 [CS 10 305; RU 1979 1588, 1986 2529, 1988 116, 1990 787, 1992 2415,
 1993 2614 3219, 1995 3867 all. n. 7, 1996 2243 n. I 38, 1998 84 all. n. 1, 1999 3671]
 [RU 1976 239]
 [RU 1980 53]
-[RU 1955 1014]
-[RU 1992 2355]
-[RU 1992 2359, 1995 1063, 2000 24]
 
 Ordinanza sulla sorveglianza
 
-9.
-
 961.011
 
-Ordinanza del 29 novembre 199323 sull’assicurazione diretta sulla vita
+6.
+
+Decreto del Consiglio federale del 22 novembre 195525 concernente
+l’assicurazione connessa con l’abbonamento a un periodico e l’assicurazione
+dei compratori e della clientela;
+
+7.
+
+Ordinanza del 18 novembre 199226 concernente l’assicurazione della tutela
+giudiziaria (Protezione giuridica);
+
+8.
+
+Ordinanza del 18 novembre 199227 concernente l’assicurazione contro i
+danni causati dagli elementi naturali;
+
+9.
+
+Ordinanza del 29 novembre 199328 sull’assicurazione diretta sulla vita
 (Ordinanza sull’assicurazione vita, OAssV);
 
-10. Ordinanza dell’8 settembre 199324 sull’assicurazione diretta diversa
+10. Ordinanza dell’8 settembre 199329 sull’assicurazione diretta diversa
 dall’assicurazione sulla vita (Ordinanza sull’assicurazione contro i danni,
 OADa);
-11. Ordinanza del 18 novembre 199225 concernente la riserva di compensazione
+11. Ordinanza del 18 novembre 199230 concernente la riserva di compensazione
 nell’assicurazione crediti.
 Art. 218
 
@@ -4785,10 +4790,16 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-23
-24
 25
+26
+27
+28
+29
+30
 
+[RU 1955 1014]
+[RU 1992 2355]
+[RU 1992 2359, 1995 1063, 2000 24]
 [RU 1993 3230, 1996 2243 n. I 39, 1998 84 all. n. 2, 2003 4991, 2004 1615, 2005 2387]
 [RU 1993 2620, 1995 5690, 1998 84 all. n. 3, 2001 1286 n. II, 2003 4999, 2005 2389]
 [RU 1992 2380]

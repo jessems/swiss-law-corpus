@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/735"
 title: "Verordnung vom 9. November 2005 über die Beaufsichtigung von privaten Versicherungsunternehmen (Aufsichtsverordnung, AVO)"
 short: "AVO"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-735-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-735-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Versicherungsunternehmen
 961.011
 
 (Aufsichtsverordnung, AVO)
-vom 9. November 2005 (Stand am 6. Dezember 2005)
+vom 9. November 2005 (Stand am 14. November 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Versicherungsaufsichtsgesetz vom 17. Dezember 20041 (VAG),
@@ -176,14 +176,16 @@ die Tätigkeit eines Versicherungsunternehmens mehrere Zweige oder
 mehrere Risiken, so ist für die Festsetzung des Mindestkapitals der Zweig oder das
 Risiko mit dem höchsten Betrag massgebend.
 
-2 Der Geschäftsbetrieb darf erst aufgenommen werden, wenn das Mindestkapital voll
+2 ...5
 
-einbezahlt ist.
 Art. 7
 
 Lebensversicherung
 
 Das Mindestkapital beträgt für Versicherungsunternehmen, welche die Lebensversicherung betreiben:
+
+5
+
 a.
 
 5 Millionen Franken für die Versicherungszweige A2.1, A2.4 und A7 sowie
@@ -204,6 +206,9 @@ d.
 
 12 Millionen Franken für den Versicherungszweig A1, sofern Vollschutz
 gewährt wird (Führung Sparprozess in der beruflichen Vorsorge, mit Kapitalschutz, Mindestzinssatz- und Rentenumwandlungssatzgarantie).
+
+Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
+(AS 2006 4425).
 
 3
 
@@ -948,9 +953,9 @@ b.
 Verbindlichkeiten mit fester Laufzeit können bis zu einer Höchstgrenze von
 25 Prozent des niedrigeren Betrages der verfügbaren oder der geforderten
 Solvabilitätsspanne angerechnet werden. Die Anrechnung wird in den letzten
-fünf Jahren der Laufzeit um jährlich 20 Prozent des ursprünglichen
-Nominalbetrages reduziert. Wird dem Gläubiger ein Kündigungsrecht eingeräumt, so gilt die frühestmögliche Rückzahlung als massgebliches Ende der
-Laufzeit, vorbehältlich begründeter Ausnahmen im Einzelfall für Wandelanleihen.
+fünf Jahren der Laufzeit um jährlich 20 Prozent des ursprünglichen Nominalbetrages reduziert. Wird dem Gläubiger ein Kündigungsrecht eingeräumt,
+so gilt die frühestmögliche Rückzahlung als massgebliches Ende der Laufzeit,
+vorbehältlich begründeter Ausnahmen im Einzelfall für Wandelanleihen.
 
 Art. 40
 
@@ -974,14 +979,13 @@ Begriff
 1 Das Zielkapital entspricht dem risikotragenden Kapital, das zu Beginn des Jahres
 
 vorhanden sein muss, damit der Durchschnitt der möglichen Werte des risikotragenden Kapitals Ende des Jahres, die unter einem bestimmten Schwellenwert (Value
-
+at Risk) liegen (Expected Shortfall nach Anhang 2), grösser oder gleich dem Mindestbetrag nach Absatz 4 ist.
 14
 
 Aufsichtsverordnung
 
 961.011
 
-at Risk) liegen (Expected Shortfall nach Anhang 2), grösser oder gleich dem Mindestbetrag nach Absatz 4 ist.
 2 Das risikotragende Kapital ist die Differenz zwischen dem marktnahen Wert der
 
 Anlagen und dem diskontierten bestmöglichen Schätzwert der versicherungstechnischen Verpflichtungen.
@@ -1037,13 +1041,14 @@ Risiken verfügen.
 
 risiken für alle Versicherungsunternehmen einheitlich, in Bezug auf die Versicherungsrisiken für die verschiedenen Versicherungstypen unterschiedlich ausgestaltet
 ist. Sie kann verlangen, dass das Standardmodell entsprechend anzupassen oder ein
+internes Modell zu verwenden ist, falls das Standardmodell der spezifischen Risikosituation eines Versicherungsunternehmens zu wenig entspricht.
+
 15
 
 961.011
 
 Privatversicherung
 
-internes Modell zu verwenden ist, falls das Standardmodell der spezifischen Risikosituation eines Versicherungsunternehmens zu wenig entspricht.
 3 Die Versicherungsunternehmen können teilweise oder vollständig eigene Modelle
 
 (interne Modelle) zur Quantifizierung der Risiken verwenden, sofern diese von der
@@ -1092,12 +1097,6 @@ welche sich aus der Struktur einer Versicherungsgruppe ergeben, bei der Ermittlu
 des Zielkapitals berücksichtigt werden. Die Berechnung dieser Effekte hat dabei
 insbesondere der begrenzten Fungibilität des Kapitals Rechnung zu tragen.
 
-16
-
-Aufsichtsverordnung
-
-961.011
-
 2. Abschnitt: Risikotragendes Kapital
 Art. 47
 
@@ -1107,6 +1106,12 @@ Begriff
 
 unbelastet sein. Es ergibt sich aus der Summe von Kernkapital und ergänzendem
 Kapital.
+16
+
+Aufsichtsverordnung
+
+961.011
+
 2 Ergänzendes Kapital kann bis höchstens 100 Prozent des Kernkapitals angerechnet
 
 werden. Ausgenommen ist das untere ergänzende Kapital nach Artikel 49 Absatz 2,
@@ -1176,21 +1181,23 @@ a.
 Die Anrechnung wird in den letzten fünf Jahren der Laufzeit um jährlich
 20 Prozent des ursprünglichen Nominalbetrages reduziert;
 
-17
-
-961.011
 b.
-
-Art. 50
-
-Privatversicherung
 
 Wird dem Gläubiger ein Kündigungsrecht eingeräumt, so gilt die frühestmögliche Rückzahlung als massgebliches Ende der Laufzeit, vorbehältlich
 begründeter Ausnahmen im Einzelfall für Wandelanleihen.
+
+Art. 50
+
 Ausnahme von der Bedeckung des Zielkapitals
 
 Die Aufsichtsbehörde kann in Ausnahmefällen ein Versicherungsunternehmen von
 der Bedeckung des Zielkapitals mit risikotragendem Kapital teilweise befreien, falls:
+17
+
+961.011
+
+Privatversicherung
+
 a.
 
 das Versicherungsunternehmen die Tochter eines anderen Versicherungsunternehmens ist;
@@ -1244,14 +1251,7 @@ Datenerhebung
 Das Versicherungsunternehmen erhebt und erfasst die relevanten Daten in einer
 Form, welche die Berechnung des Zielkapitals, des risikotragenden Kapitals sowie
 der marktnahen Rückstellungen ermöglicht.
-
-18
-
-Aufsichtsverordnung
-
 Art. 53
-
-961.011
 
 SST-Bericht
 
@@ -1262,6 +1262,13 @@ Geschäftsleitung zu unterzeichnen und der Aufsichtsbehörde einzureichen.
 2 Der SST-Bericht enthält alle relevanten Informationen, die zum Verständnis der
 
 Berechnung des Zielkapitals und des risikotragenden Kapitals sowie zur Risikosituation des Versicherungsunternehmens notwendig sind.
+
+18
+
+Aufsichtsverordnung
+
+961.011
+
 3 Die Aufsichtsbehörde legt den Termin für die Einreichung jährlich unter Ansetzung
 
 einer angemessenen Frist fest.
@@ -1308,13 +1315,6 @@ Arten versicherungstechnischer Rückstellungen
 
 Bestimmung des Sollbetrages des gebundenen Vermögens sind folgende
 versicherungstechnischen Rückstellungen heranzuziehen:
-
-19
-
-961.011
-
-Privatversicherung
-
 a.
 
 das Deckungskapital für die laufenden Versicherungsverträge, nach Abzug
@@ -1336,6 +1336,12 @@ die Rückstellungen für eingetretene, noch nicht ausbezahlte Versicherungsleist
 e.
 
 die Rentenverstärkungen und die Rückstellungen für Langlebigkeit;
+
+19
+
+961.011
+
+Privatversicherung
 
 f.
 
@@ -1397,14 +1403,7 @@ Unfallversicherung.
 2 In diesem Fall werden die Sollbeträge für die Lebensversicherung sowie für die
 
 Kranken- und die Unfallversicherung gemeinsam in das gebundene Vermögen eingestellt.
-
-20
-
-Aufsichtsverordnung
-
 Art. 58
-
-961.011
 
 Grundsatz der Einzelberechnung
 
@@ -1414,7 +1413,14 @@ lungen für jeden Vertrag getrennt und nach einem vorsichtigen prospektiven Verf
 2 Es kann zusätzliche Rückstellungen bilden, die nicht individualisiert gerechnet sind
 
 und der Absicherung allgemeiner Risiken dienen.
+
+20
+
+Aufsichtsverordnung
+
 Art. 59
+
+961.011
 
 Bruttoprinzip
 
@@ -1462,18 +1468,19 @@ Deckung der Rückkaufswerte
 
 Die technischen Rückstellungen abzüglich allfällig aktivierter Abschlusskosten
 müssen die Rückkaufswerte jederzeit decken.
-21
-
-961.011
 Art. 64
-
-Privatversicherung
 
 Anteilgebundene Lebensversicherung
 
 Gibt das Versicherungsunternehmen im Rahmen von anteilgebundenen Lebensversicherungsverträgen Garantien für den Rückkaufs-, den Erlebens- oder den Todesfall
 ab, so hat es für diese Garantien Rückstellungen zu bilden.
+
+21
+
+961.011
 Art. 65
+
+Privatversicherung
 
 Zillmerung der Deckungskapitalien und Aktivierung nicht
 getilgter Abschlusskosten
@@ -1535,14 +1542,9 @@ d.
 
 den Schwankungsrückstellungen in der Kreditversicherung nach Methode
 Nr. 2 im Anhang Nr. 5 zum Abkommen vom 10. Oktober 1989 zwischen der
-Schweizerischen Eidgenossenschaft und der EWG betreffend die Direktver-
-
-Aufsichtsverordnung
-
-961.011
-
-sicherung mit Ausnahme der Lebensversicherung, unter Vorbehalt von
+Schweizerischen Eidgenossenschaft und der EWG betreffend die Direktversicherung mit Ausnahme der Lebensversicherung, unter Vorbehalt von
 Absatz 3;
+
 e.
 
 den weiteren für einzelne Versicherungszweige aufsichtsrechtlich vorgeschriebenen Rückstellungen;
@@ -1550,6 +1552,10 @@ den weiteren für einzelne Versicherungszweige aufsichtsrechtlich vorgeschrieben
 f.
 
 einem Zuschlag nach Artikel 18 VAG.
+
+Aufsichtsverordnung
+
+961.011
 
 2 Die
 
@@ -1611,12 +1617,7 @@ b.
 
 100 000 Franken für Versicherungsunternehmen, welche die Schadenversicherung betreiben.
 
-23
-
-961.011
 Art. 71
-
-Privatversicherung
 
 Zeitpunkt der Ermittlung des Sollbetrages des gebundenen
 Vermögens
@@ -1630,7 +1631,13 @@ behörde verfügen, dass der Sollbetrag auf einen anderen Zeitpunkt berechnet wi
 3 Die Aufsichtsbehörde kann jederzeit eine Neuberechnung oder eine Schätzung des
 
 Sollbetrages verlangen.
+
+23
+
+961.011
 Art. 72
+
+Privatversicherung
 
 Berichterstattung
 
@@ -1683,12 +1690,6 @@ Versicherungsunternehmen vorübergehend bestimmte Effekten auf den Borger
 zurückzuerstatten und die während der Dauer der Effektenleihe anfallenden Erträge
 dem Versicherungsunternehmen zu überweisen.
 
-24
-
-Aufsichtsverordnung
-
-961.011
-
 2. Abschnitt: Bestellung
 Art. 76
 
@@ -1699,6 +1700,13 @@ Allgemeine Grundsätze
 sung von Vermögenswerten. Es erfasst und kennzeichnet diese Werte so, dass es
 jederzeit ohne Verzug nachweisen kann, welche Werte zum gebundenen Vermögen
 gehören und dass der Sollbetrag des gebundenen Vermögens gedeckt ist.
+
+24
+
+Aufsichtsverordnung
+
+961.011
+
 2 Die Werte des gebundenen Vermögens sind in erster Linie unter dem Gesichtspunkt
 
 der Sicherheit, der tatsächlichen finanziellen Lage sowie der Struktur und der zu
@@ -1759,13 +1767,7 @@ Anlagetätigkeit angepasst ist.
 2 Die Geschäftsleitung legt die Anlagestrategie fest und unterbreitet sie dem Ver-
 
 waltungsrat zur Genehmigung.
-
-25
-
-961.011
 Art. 79
-
-Privatversicherung
 
 Zulässige Werte
 
@@ -1780,6 +1782,12 @@ sonstige Geldmarktanlagen;
 b.
 
 Forderungen, die auf einen festen Geldbetrag lauten, namentlich Anleihensobligationen und Optionsanleihen sowie Wandelanleihen mit Obligationencharakter;
+
+25
+
+961.011
+
+Privatversicherung
 
 c.
 
@@ -1823,21 +1831,8 @@ Anteilscheine an kollektiven Kapitalanlagen und Einanlegerfonds.
 gebundenen Vermögen auch derivative Finanzinstrumente zum Zwecke der
 Erwerbsvorbereitung, Ertragsvermehrung und der Absicherung von Zahlungsströmen
 aus versicherungstechnischen Verpflichtungen zugewiesen werden. Die Aufsichtsbehörde legt Umfang und Voraussetzungen fest.
-Art. 80
-
-Wohn- und Geschäftshäuser
-
-Inländische Wohn- und Geschäftshäuser dürfen dem gebundenen Vermögen nur mit
-Zustimmung der Aufsichtsbehörde zugewiesen werden. Die Aufsichtsbehörde legt
-fest, welche Informationen und Dokumente dafür vorgelegt werden müssen.
-
-26
-
-Aufsichtsverordnung
-
+Art. 806
 Art. 81
-
-961.011
 
 Zulässige Werte für anteilgebundene Lebensversicherungen
 
@@ -1845,7 +1840,7 @@ Zulässige Werte für anteilgebundene Lebensversicherungen
 
 gebundene Vermögen für den Sparteil der Versicherungsverträge in den
 Versicherungszweigen A2.1, A2.2 und A2.3 darf nur mit Anteilscheinen bestehender
-Anlagefonds bestellt werden, die unter das Anlagefondsgesetz vom 18. März 19945
+Anlagefonds bestellt werden, die unter das Anlagefondsgesetz vom 18. März 19947
 fallen.
 
 2 Das gebundene Vermögen für den Sparteil von Versicherungsverträgen in den
@@ -1854,20 +1849,31 @@ Versicherungszweigen A2.4, A2.5 und A2.6 darf unter folgenden Voraussetzungen
 mit den Werten nach Artikel 79 bestellt werden:
 a.
 
+6
+7
+
+26
+
 Sind die Leistungen direkt an den Wert eines internen Anlagebestandes
 gebunden, so müssen die versicherungstechnischen Rückstellungen durch die
 entsprechenden Anteile oder, soweit keine Anteile gebildet werden, durch die
 zugrunde liegenden Vermögenswerte bestellt werden;
+Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
+(AS 2006 4425).
+SR 951.31
+
+Aufsichtsverordnung
 
 b.
+
+Art. 82
+
+961.011
 
 Sind die Leistungen an einen Index oder an einen anderen Bezugswert
 gebunden, so müssen die versicherungstechnischen Rückstellungen durch
 Vermögenswerte bestellt werden, die den Werten entsprechen, auf denen der
 spezifische Bezugswert beruht.
-
-Art. 82
-
 Kollektive Kapitalanlagen und Einanlegerfonds
 
 1 Das Versicherungsunternehmen kann Anteilscheine an kollektiven Kapitalanlagen
@@ -1912,17 +1918,7 @@ muss bezüglich Festlegung der Anlagerichtlinien, Kompetenzregelung, Anteilsermi
 
 gebundene Vermögen angerechnet werden, wenn sie die Voraussetzungen nach
 Absatz 1 oder 2 erfüllen.
-
-5
-
-SR 951.31
-
-27
-
-961.011
 Art. 83
-
-Privatversicherung
 
 Begrenzungen
 
@@ -1942,7 +1938,12 @@ angemessene Frist.
 des Versicherungsunternehmens dürfen nicht mit Forderungen, die zum gebundenen
 Vermögen gehören, verrechnet werden. Vorbehalten bleibt Artikel 91 Absatz 3
 (derivate Finanzinstrumente).
+27
+
+961.011
 Art. 85
+
+Privatversicherung
 
 Prüfungen durch die Aufsichtsbehörde
 
@@ -1975,8 +1976,7 @@ Verwahrung der Werte
 
 dem gebundenen Vermögen zugewiesenen beweglichen Vermögenswerte
 können am Sitz in der Schweiz des Versicherungsunternehmens beziehungsweise am
-Ort der Geschäftsstelle für das gesamte schweizerische Geschäft verwahrt
-(Eigenverwahrung) oder in Fremdverwahrung gegeben werden.
+Ort der Geschäftsstelle für das gesamte schweizerische Geschäft verwahrt (Eigenverwahrung) oder in Fremdverwahrung gegeben werden.
 
 2 Die Werte in Eigenverwahrung sind gesondert von den übrigen Vermögenswerten
 
@@ -1985,12 +1985,6 @@ Verwahrung im Tresor genügt eine Lagerung in gesonderten Schliessfächern.
 3 Wer Werte in Fremdverwahrung aufbewahrt, führt ein Verzeichnis dieser Werte und
 
 kennzeichnet sie als zum gebundenen Vermögen gehörend.
-28
-
-Aufsichtsverordnung
-
-961.011
-
 4 Die Aufsichtsbehörde kann aus wichtigen Gründen jederzeit einen Wechsel des
 
 Verwahrungsortes, der Hinterlegungsstelle oder der Verwahrungsart verfügen.
@@ -2008,6 +2002,12 @@ Hinterlegungsstelle und Verwahrungsart sowie deren Änderungen.
 Fremdverwahrung ist nur zulässig, wenn der Verwahrer in der Schweiz
 gegenüber dem Versicherungsunternehmen für die Erfüllung der Verwahrerpflichten
 haftet.
+
+28
+
+Aufsichtsverordnung
+
+961.011
 
 4. Abschnitt: Bewertung der Werte
 Art. 88
@@ -2049,11 +2049,6 @@ Wohn- und Geschäftshäuser sowie Immobiliengesellschaften
 
 Versicherungsunternehmen rechnet Wohn- und Geschäftshäuser, die ihr
 Eigentum sind, höchstens zum Marktwert an. Die Aufsichtsbehörde legt das Verfahren für die Bestimmung des Marktwerts fest.
-29
-
-961.011
-
-Privatversicherung
 
 2 Für Immobiliengesellschaften, an denen das Versicherungsunternehmen zu mehr als
 
@@ -2071,6 +2066,12 @@ marktübliche Bewertungsmethode angewendet.
 2 Bei derivativen Finanzinstrumenten nach Artikel 79 Absatz 2 legt die Aufsichts-
 
 behörde den Anrechnungswert fest.
+29
+
+961.011
+
+Privatversicherung
+
 3 Die
 
 Verrechnung (Netting) aller unter einem Rahmenvertrag abgeschlossener
@@ -2109,14 +2110,7 @@ Auf fremde Währung lautende Werte
 Das Versicherungsunternehmen darf die auf fremde Währung lautenden Werte
 höchstens zum Devisen-Mittelkurs im Zeitpunkt der Bewertung in Schweizerfranken
 umrechnen.
-
-30
-
-Aufsichtsverordnung
-
 Art. 95
-
-961.011
 
 Entscheid über die Bewertung
 
@@ -2129,6 +2123,12 @@ kann für einzelne Anlagewerte und -kategorien tiefere Anrechnungswerte
 festsetzen, wenn dies aus Gründen des Versichertenschutzes geboten erscheint.
 
 3 Sie kann jederzeit eine Bewertung der Werte des gebundenen Vermögens anordnen.
+
+30
+
+Aufsichtsverordnung
+
+961.011
 
 5. Titel: Übrige Vorschriften zur Ausübung der Versicherungstätigkeit
 1. Kapitel: Risikomanagement
@@ -2198,12 +2198,6 @@ c.
 
 Risikopolitik einschliesslich Risikotoleranz;
 
-31
-
-961.011
-
-Privatversicherung
-
 d.
 
 Verfahren zur Identifikation der wesentlichen Risiken sowie Darstellung der
@@ -2219,7 +2213,12 @@ f.
 
 unternehmensinterne Richtlinien zum Risikomanagement und der damit verbundenen Prozesse.
 
+31
+
+961.011
 Art. 98
+
+Privatversicherung
 
 Operationelle Risiken
 
@@ -2262,12 +2261,6 @@ Aktuarin als Nachweis der beruflichen Fähigkeiten anerkennen.
 zerischen Gegebenheiten (Gesetzgebung, Aufsichtsrichtlinien, Versicherungsmarkt)
 vertraut sein.
 
-32
-
-Aufsichtsverordnung
-
-961.011
-
 3. Kapitel: Einsatz derivativer Finanzinstrumente
 Art. 100
 
@@ -2281,7 +2274,14 @@ Versicherten zu vermindern oder um die Kapitalanlagen effizient zu bewirtschafte
 
 Verpflichtungen, welche sich aus derivativen Finanztransaktionen
 ergeben können, müssen gedeckt sein.
+
+32
+
+Aufsichtsverordnung
+
 Art. 101
+
+961.011
 
 Anlagestrategie
 
@@ -2325,13 +2325,7 @@ vergleichen.
 4 Das Resultat der Risikoanalyse ist der Geschäftsleitung vorzulegen, so oft es die
 
 Situation erfordert, mindestens aber einmal pro Monat für Marktrisiken und mindestens einmal alle drei Monate für Kreditrisiken.
-
-33
-
-961.011
 Art. 105
-
-Privatversicherung
 
 Organisation
 
@@ -2346,6 +2340,13 @@ nen detaillierte Richtlinien erteilen, insbesondere zur Risikoanalyse.
 2 Es verfügt über ein Kontrollsystem, das dem Geschäftsumfang und der Komplexität
 
 der derivativen Finanzinstrumente angepasst ist.
+
+33
+
+961.011
+
+Privatversicherung
+
 3 Die
 
 Verwaltung der derivativen Finanzinstrumente und die Kontrolle müssen
@@ -2386,24 +2387,27 @@ bilanzieren.
 Anteilscheinen an Einanlegerfonds nach Artikel 82 Absatz 2 werden die
 Direktanlagen des Fondsvermögens nach den Bestimmungen dieses Artikels bilanziert.
 
-34
-
-Aufsichtsverordnung
-
-961.011
-
 3 Grundpfandgesicherte Forderungen und alle übrigen Wertpapiere mit Ausnahme
 
 derjenigen, die der Sicherstellung des Sparteils von Versicherungsverträgen in den
 Versicherungszweigen A2.1, A2.2 und A2.3 dienen, sind nach Artikel 667 Absätze 1
-und 2 des Obligationenrechts6 zu bilanzieren.
+und 2 des Obligationenrechts8 zu bilanzieren.
 4 Die Versicherungsunternehmen können mit Genehmigung der Aufsichtsbehörde die
 
 zu ausländischen Geschäftsgebieten gehörenden Wertpapiere nach den aufsichtsrechtlichen Bewertungsvorschriften in den einzelnen Ländern bewerten.
 5 Anteilscheine mit Kurswert, die der Sicherstellung des Sparteils von Versiche-
 
-rungsverträgen des schweizerischen Versicherungsbestandes in den Versicherungszweigen A2.1, A2.2 und A2.3 dienen, sind zum Kurswert vom 31. Dezember beziehungsweise zum letztbekannten Kurswert vor diesem Datum zu bilanzieren.
-Entsprechende Anteilscheine ohne Kurswert sind zum Nettoinventarwert zu bilanzieren.
+rungsverträgen des schweizerischen Versicherungsbestandes in den Versicherungszweigen A2.1, A2.2 und A2.3 dienen, sind zum Kurswert vom 31. Dezember bezie8
+
+34
+
+SR 220
+
+Aufsichtsverordnung
+
+961.011
+
+hungsweise zum letztbekannten Kurswert vor diesem Datum zu bilanzieren. Entsprechende Anteilscheine ohne Kurswert sind zum Nettoinventarwert zu bilanzieren.
 6 Die am Bilanzstichtag offenen derivativen Finanzinstrumenten dürfen:
 
 a.
@@ -2443,16 +2447,6 @@ die als Revisionsstelle von Versicherungsunternehmen
 tätig sein wollen, reichen vor Aufnahme dieser Tätigkeit der Aufsichtsbehörde ein
 schriftliches Gesuch um Anerkennung als Revisionsstelle ein.
 
-6
-
-SR 220
-
-35
-
-961.011
-
-Privatversicherung
-
 2 Dem Gesuch sind alle Unterlagen beizulegen, aus denen sich die Erfüllung der in
 
 diesem Kapitel genannten Voraussetzungen ergibt.
@@ -2469,7 +2463,13 @@ Gesellschafter.
 
 Treuhandgesellschaften können nur anerkannt werden, wenn sie
 ausserdem über eine Zweigniederlassung in der Schweiz verfügen.
+
+35
+
+961.011
 Art. 114
+
+Privatversicherung
 
 Besondere Zulassungsvoraussetzungen
 
@@ -2519,13 +2519,6 @@ Unabhängigkeit und Unvereinbarkeit
 
 Personen und die Angestellten einer Revisionsstelle sind von dem zu prüfenden
 Versicherungsunternehmen und den mit ihm verbundenen Gesellschaften unabhängig.
-
-36
-
-Aufsichtsverordnung
-
-961.011
-
 2 Die Revisionsstelle übernimmt weder Verwaltungs-, Buchführungs- noch Bera-
 
 tungsaufträge des zu prüfenden Versicherungsunternehmens noch sonstige Aufgaben,
@@ -2541,6 +2534,12 @@ Revisoren und Revisorinnen
 Die leitenden Revisoren und Revisorinnen verfügen über ein Diplom als eidgenössischer Wirtschaftsprüfer oder ein gleichwertiges ausländisches Diplom oder weisen
 sich auf andere Weise über gründliche Kenntnisse des Versicherungsgeschäfts sowie
 über Erfahrung in der Revision von Versicherungsunternehmen aus.
+
+36
+
+Aufsichtsverordnung
+
+961.011
 
 6. Kapitel:
 Weitere Grundsätze zur Ausübung der Versicherungstätigkeit
@@ -2583,13 +2582,7 @@ erwarten kann.
 2 Diese Bestimmung gilt nicht für die Prämienbefreiung und für Versicherungsleis-
 
 tungen aus Kollektivversicherungsverträgen.
-
-37
-
-961.011
 Art. 119
-
-Privatversicherung
 
 Einlagen in Prämiendepots
 
@@ -2606,11 +2599,16 @@ Grundsätze
 
 1 Das
 
-Versicherungsunternehmen, das die Lebensversicherung betreibt, ist verpflichtet, für die Tarifierung seiner Verträge risikogerechte biometrische und
-kapitalmarktbedingte Grundlagen und Berechnungsmethoden zu verwenden. Im
+Versicherungsunternehmen, das die Lebensversicherung betreibt, ist verpflichtet, für die Tarifierung seiner Verträge risikogerechte biometrische und kapitalmarktbedingte Grundlagen und Berechnungsmethoden zu verwenden. Im
+
+37
+
+961.011
+
+Privatversicherung
+
 Geschäftsplan sind für die verwendeten Grundlagen und Berechnungsmethoden
 verbindliche Gültigkeitsperioden auszuweisen.
-
 2 Das
 
 Versicherungsunternehmen überprüft die Tarifierungsgrundlagen jährlich
@@ -2627,10 +2625,10 @@ der beruflichen Vorsorge
 Zinssatz, der für die Tarifierung ausserhalb der beruflichen Vorsorge verwendet wird,
 60 Prozent des rollenden Zehnjahresmittels des Referenzzinssatzes nicht überschreiten. Die Aufsichtsbehörde bezeichnet den Referenzzinssatz.
 2 In begründeten Fällen kann die Aufsichtsbehörde diese Limite erhöhen.
-3 Werden Garantien abgegeben, deren Tarifierung sich auf andere kapitalmarktbe-
+3 Werden
 
-dingte Grundlagen als auf technische Zinssätze stützt, so sind diese Grundlagen nach
-Massgabe der Garantien vorsichtig festzulegen.
+Garantien abgegeben, deren Tarifierung sich auf andere kapitalmarktbedingte Grundlagen als auf technische Zinssätze stützt, so sind diese Grundlagen
+nach Massgabe der Garantien vorsichtig festzulegen.
 Art. 122
 
 Sterbetafeln und weitere statistische Grundlagen
@@ -2644,14 +2642,7 @@ ebenfalls anerkannte statistische Grundlagen. Es darf die aus dem eigenen Versic
 
 wendeten statistischen Grundlagen regelmässig und passt sie mindestens alle zehn
 Jahre den neuesten Erkenntnissen an.
-
-38
-
-Aufsichtsverordnung
-
 Art. 123
-
-961.011
 
 Tarifklassen und Erfahrungstarifierung
 
@@ -2670,7 +2661,13 @@ die kollektive Schadenerfahrung angemessen berücksichtigt werden.
 4 Die Tarifierung muss nach anerkannten versicherungsmathematischen Methoden
 
 erfolgen.
+38
+
+Aufsichtsverordnung
+
 Art. 124
+
+961.011
 
 Tarifierung in der Restschuldversicherung
 
@@ -2716,11 +2713,6 @@ die Beschränkung der einzelnen Erhöhung;
 b.
 
 die Beschränkung der Gesamtheit der möglichen Erhöhungen;
-39
-
-961.011
-
-Privatversicherung
 
 c.
 
@@ -2745,6 +2737,13 @@ Abfindungswerte
 1 Abfindungswerte sind der Aufsichtsbehörde vor ihrer Verwendung zur Genehmi-
 
 gung vorzulegen. Ausgenommen sind Abfindungswerte, die das Versicherungsunternehmen freiwillig gewährt.
+
+39
+
+961.011
+
+Privatversicherung
+
 2 Die Abfindungswerte werden unter folgenden Voraussetzungen genehmigt:
 
 a.
@@ -2796,13 +2795,7 @@ Kapitaloption
 Gewährt das Versicherungsunternehmen eine Kapitaloption, so ist die Kapitalleistung
 in den Vertragsgrundlagen festzuhalten. Dabei darf das Versicherungsunternehmen
 keine Rückkaufsabzüge vornehmen.
-40
-
-Aufsichtsverordnung
-
 Art. 129
-
-961.011
 
 Beschränkung von Policendarlehen
 
@@ -2820,6 +2813,12 @@ Art. 130
 Überschussbeteiligung
 
 Wird ein Anrecht auf Überschussbeteiligung vorgesehen, so weist das Versicherungsunternehmen in den Vertragsgrundlagen insbesondere hin:
+40
+
+Aufsichtsverordnung
+
+961.011
+
 a.
 
 auf die Modalitäten der Überschusszuteilung, insbesondere auf den Anteil,
@@ -2866,12 +2865,6 @@ Prämienanpassungsklauseln
 1 Das Versicherungsunternehmen darf die Prämien eines laufenden Versicherungs-
 
 vertrages nur dann an neue Gegebenheiten anpassen, wenn dies in den Vertragsgrundlagen ausdrücklich vorgesehen ist.
-41
-
-961.011
-
-Privatversicherung
-
 2 Es darf keine Prämienanpassungsklausel vorsehen, die Tarifgarantien aufhebt.
 3 Es darf keine Anpassungen bei laufender Rente vorsehen.
 4 Prämienanpassungen können nur vorgenommen werden, wenn sich die der Prä-
@@ -2886,7 +2879,12 @@ Begriff
 Als Restschuldversicherungen gelten temporäre Versicherungen auf den Todesfall
 zur Sicherstellung periodischer Raten im Zusammenhang mit Kauf-, Kredit-, Miet-,
 Leasing- oder Investmentverträgen (Einzelverträge). Das Risiko der Erwerbsunfähigkeit kann mitversichert werden.
+41
+
+961.011
 Art. 134
+
+Privatversicherung
 
 Vertragsinhalt
 
@@ -2930,11 +2928,6 @@ verbrauchten Prämienanteile zurück.
 2 Die Rückerstattung erfolgt direkt an den Versicherten oder die Versicherte, sofern
 
 sich das Versicherungsunternehmen im Kollektivvertrag dazu verpflichtet hat.
-42
-
-Aufsichtsverordnung
-
-961.011
 
 2. Kapitel:
 Vorschriften betreffend die Überschüsse in der Lebensversicherung
@@ -2951,6 +2944,13 @@ Vorsorge einen Überschussfonds. Der Überschussfonds ist eine versicherungstech
 2 Im Überschussfonds wird der dem Versichertenkollektiv zugewiesene Teil des
 
 erwirtschafteten Jahresüberschusses thesauriert.
+
+42
+
+Aufsichtsverordnung
+
+961.011
+
 3 Überschussanteile
 
 an die Versicherungsnehmer und Versicherungsnehmerinnen
@@ -2996,16 +2996,16 @@ beim Ablauf des Vertrags abgeleitet werden.
 ger oder teilweiser Auflösung des Lebensversicherungsvertrages vor Vertragsablauf
 infolge Tod oder Rückkauf frei wird, ist dem Überschussfonds gutzuschreiben, sofern
 er nicht dem Versicherungsnehmer oder der Versicherungsnehmerin ausbezahlt wird.
+3 Ist der Schlussüberschussanteil die wichtigste Überschusskomponente des Vertra-
+
+ges, so muss das Versicherungsunternehmen dem Versicherungsnehmer oder der
+Versicherungsnehmerin bei Tod oder Rückkauf einen angemessenen Teil des angesammelten Schlussüberschussanteils vertraglich zusichern.
+
 43
 
 961.011
 
 Privatversicherung
-
-3 Ist der Schlussüberschussanteil die wichtigste Überschusskomponente des Vertra-
-
-ges, so muss das Versicherungsunternehmen dem Versicherungsnehmer oder der
-Versicherungsnehmerin bei Tod oder Rückkauf einen angemessenen Teil des angesammelten Schlussüberschussanteils vertraglich zusichern.
 
 3. Kapitel:
 Besondere Bestimmungen für die Versicherungen der beruflichen
@@ -3057,14 +3057,7 @@ Versicherungsnehmer und Versicherungsnehmerinnen haben Anspruch auf
 2 Die Überschussanteile sind unter Vorbehalt von Artikel 152 Absatz 3 erstmals nach
 
 Ablauf des ersten Versicherungsjahrs zuzuteilen.
-
-44
-
-Aufsichtsverordnung
-
 Art. 142
-
-961.011
 
 Grundsätze zur Ermittlung
 
@@ -3073,7 +3066,13 @@ Grundsätze zur Ermittlung
 Dabei sind die Erfolgspositionen nach Spar-, Risiko- und Kostenprozess aufzuteilen.
 2 Die Überschusszuweisung ist mindestens einmal jährlich zu ermitteln.
 
+44
+
+Aufsichtsverordnung
+
 Art. 143
+
+961.011
 
 Sparprozess und Sparkomponente
 
@@ -3137,13 +3136,6 @@ Kostenprozess und Kostenkomponente
 
 Versicherungslösungen der beruflichen Vorsorge. Die Abwicklung laufender Alters-,
 Hinterbliebenen- und Invaliditätsrenten wird nicht im Kostenprozess geführt.
-
-45
-
-961.011
-
-Privatversicherung
-
 2 Der
 
 Ertrag im Kostenprozess (Kostenkomponente) entspricht den angefallenen
@@ -3154,7 +3146,13 @@ Renten.
 3 Der Aufwand im Kostenprozess entspricht den Verwaltungs- und Betriebskosten
 
 der Versicherungen der beruflichen Vorsorge.
+
+45
+
+961.011
 Art. 146
+
+Privatversicherung
 
 Besondere Fälle
 
@@ -3184,14 +3182,9 @@ sicherungsnehmer und Versicherungsnehmerinnen verwendet werden (Ausschüttungsqu
 umfassen (Mindestquote).
 2 Entsprechen die Sparkomponente 6 Prozent oder mehr des Deckungskapitals und
 
-der nach Artikel 15 des Bundesgesetzes vom 25. Juni 1982 7 über die berufliche
+der nach Artikel 15 des Bundesgesetzes vom 25. Juni 1982 9 über die berufliche
 Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) festgelegte BVG-Mindestzinssatz zwei Drittel oder weniger dieses Satzes in Prozenten, so sind die Überschüsse
 wie folgt zu verteilen:
-
-7
-
-46
-
 a.
 
 der Nettokapitalertrag auf der Solvabilitätsspanne zu Gunsten des Versicherungsunternehmens;
@@ -3201,12 +3194,6 @@ b.
 90 Prozent des Ergebnisses zu Gunsten der Versicherungsnehmer und Versicherungsnehmerinnen und 10 Prozent zu Gunsten des Versicherungsunternehmens. Unter Ergebnis ist der positive Gesamtsaldo nach Artikel 149
 Absätze 1 und 3 abzüglich der geschäftsplanmässig vorgesehenen Bildung
 von Rückstellungen nach Artikel 149 Absatz 1 Buchstabe a zu verstehen.
-
-SR 831.40
-
-Aufsichtsverordnung
-
-961.011
 
 3 Braucht ein Versicherungsunternehmen zur Erfüllung der Solvenzanforderungen
 
@@ -3218,7 +3205,17 @@ von den Absätzen 1 und 2 abweichende Regelung verfügen.
 4 Die Ausschüttungsquote ist zusammen mit dem Nachweis der Verwendung zur
 
 Genehmigung zu unterbreiten.
+9
+
+46
+
+SR 831.40
+
+Aufsichtsverordnung
+
 Art. 148
+
+961.011
 
 Verwendung der Ausschüttungsquote
 
@@ -3265,13 +3262,7 @@ worden sind, sind dem Überschussfonds zuzuweisen.
 3 Risikokapital nach Absatz 1 Buchstabe b darf nur mit Zustimmung der Aufsichts-
 
 behörde aufgenommen werden; es kann zur Erfüllung aufsichtsrechtlicher Vorschriften oder, im Interesse der Versicherten, zur Verbesserung des Kapitalanlageertrags eingesetzt werden.
-
-47
-
-961.011
 Art. 150
-
-Privatversicherung
 
 Verfahren bei negativem Gesamtsaldo
 
@@ -3293,7 +3284,12 @@ d.
 
 Der restliche Fehlbetrag wird aus den freien Eigenmitteln gedeckt.
 
+47
+
+961.011
 Art. 151
+
+Privatversicherung
 
 Überschussfonds
 
@@ -3330,29 +3326,23 @@ höchstens zwei Dritteln des Überschussfonds.
 
 sprechend dem anteiligen Deckungskapital, dem Schadenverlauf der versicherten
 Risiken und dem verursachten Verwaltungsaufwand sowie unter Berücksichtigung
-von Artikel 68a BVG8.
+von Artikel 68a BVG10.
 3 Die
 
 Aufsichtsbehörde kann aus besonderen Gründen Abweichungen von der
 Zwei-Drittel-Regel in Absatz 1 verfügen.
-
-8
-
-48
-
-SR 831.40
-
-Aufsichtsverordnung
-
 Art. 154
-
-961.011
 
 Deckung für Personalversicherungseinrichtungen
 
 In- oder ausländische Versicherungsunternehmen ohne Bewilligung zum Betrieb der
 Lebensversicherung können die Risiken, welche von nicht der Aufsicht unterstehenden Personal- oder Verbandsversicherungseinrichtungen übernommen werden,
 rückdecken, wenn:
+
+10
+
+48
+
 a.
 
 die Deckung auf kollektiver, nichtproportionaler Basis erfolgt;
@@ -3365,6 +3355,12 @@ c.
 
 die Personal- oder Verbandsversicherungseinrichtung mehr als die vollen
 Risikoleistungen selber deckt, die nach anerkannten versicherungstechnischen Grundsätzen zu erwarten sind.
+
+SR 831.40
+
+Aufsichtsverordnung
+
+961.011
 
 4. Kapitel: Kranken- und Unfallversicherung
 Art. 155
@@ -3399,13 +3395,7 @@ Versicherungsnehmerinnen unverzüglich über dieses Recht sowie über die Versic
 3 Massgebend für den Wechsel vom bisherigen zum neuen Versicherungsvertrag sind
 
 Alter und Gesundheitszustand des Versicherungsnehmers oder der Versicherungsnehmerin beim Abschluss des bisherigen Versicherungsvertrages.
-
-49
-
-961.011
 Art. 157
-
-Privatversicherung
 
 Tarifklassen und Erfahrungstarifierung
 in der Kollektivkrankentaggeldversicherung
@@ -3423,7 +3413,12 @@ Versicherung von Kindern
 
 Für die Einzelunfall- oder Kollektivunfallversicherung von Kindern gilt Artikel 131
 sinngemäss.
+49
+
+961.011
 Art. 160
+
+Privatversicherung
 
 Invaliditätsversicherung
 
@@ -3437,16 +3432,14 @@ Art. 161
 
 Gegenstand
 
-Durch den Rechtsschutzversicherungsvertrag verpflichtet sich das Versicherungsunternehmen gegen Bezahlung einer Prämie, durch rechtliche Angelegenheiten verursachte Kosten zu vergüten oder in solchen Angelegenheiten Dienste zu erbringen.
+Durch den Rechtsschutzversicherungsvertrag verpflichtet sich das Versicherungsunternehmen gegen Bezahlung einer Prämie, durch rechtliche Angelegenheiten
+verursachte Kosten zu vergüten oder in solchen Angelegenheiten Dienste zu erbringen.
 Art. 162
 
 Ausnahmen vom Geltungsbereich
 
 Die Artikel 163–170 dieser Verordnung und Artikel 32 Absatz 1 VAG sind nicht
 anwendbar:
-
-50
-
 a.
 
 auf die Tätigkeit des Haftpflichtversicherungsunternehmens zur Verteidigung
@@ -3458,11 +3451,7 @@ b.
 auf Streitigkeiten oder Ansprüche im Zusammenhang mit dem Einsatz von
 Schiffen auf See.
 
-Aufsichtsverordnung
-
 Art. 163
-
-961.011
 
 Informationspflicht
 
@@ -3478,6 +3467,13 @@ Organisation
 1 Als Schadenregelungsunternehmen im Sinne von Artikel 32 Absatz 1 Buchstabe a
 
 VAG zulässig sind nur Versicherungsunternehmen, die ausschliesslich die Rechtsschutzversicherung betreiben, sowie Aktiengesellschaften oder Genossenschaften,
+
+50
+
+Aufsichtsverordnung
+
+961.011
+
 die keine Dienste im Zusammenhang mit der Schadenerledigung in anderen Versicherungszweigen ausser der Rechtsschutzversicherung leisten.
 2 Das Schadenregelungsunternehmen muss seinen Sitz oder eine Zweigniederlassung
 
@@ -3486,9 +3482,9 @@ in der Schweiz haben.
 
 und der Vertretung des Schadenregelungsunternehmens betrauten Personen dürfen
 keine Tätigkeit für ein Kompositversicherungsunternehmen ausüben.
-4 Die mit der Schadenbehandlung betrauten Beschäftigten des Schadenregelungsun-
+4 Die mit der Schadenbehandlung betrauten Beschäftigten des Schadenregelungs-
 
-ternehmens dürfen keine vergleichbare Tätigkeit für ein Kompositversicherungsunternehmen ausüben.
+unternehmens dürfen keine vergleichbare Tätigkeit für ein Kompositversicherungsunternehmen ausüben.
 Art. 165
 
 Verhältnis zwischen Kompositversicherungsunternehmen und
@@ -3515,13 +3511,6 @@ erteilen, die zu Nachteilen für die versicherte Person führen können.
 
 von Interessenkonflikten keine Angaben über die behandelten Versicherungsfälle
 machen, die zu Nachteilen für die versicherte Person führen können.
-
-51
-
-961.011
-
-Privatversicherung
-
 4 Das
 
 Versicherungsunternehmen ist durch einen gegen das Schadenregelungsunternehmen ergangenen Entscheid gebunden.
@@ -3541,6 +3530,13 @@ Angabe des Inhalts der Rechtsschutzgarantie und der entsprechenden Prämie sein.
 
 einem Schadenregelungsunternehmen übertragen, so muss dieses Unternehmen im
 gesonderten Vertrag oder im gesonderten Kapitel mit Angabe seiner Firmenbezeichnung und der Adresse seines Sitzes erwähnt werden.
+
+51
+
+961.011
+
+Privatversicherung
+
 3 Räumt das Versicherungsunternehmen der versicherten Person das Recht ein, sich
 
 nach Massgabe von Artikel 32 Absatz 1 Buchstabe b VAG an einen unabhängigen
@@ -3576,13 +3572,7 @@ Entbindung vom Berufsgeheimnis
 
 Die Klausel im Versicherungsvertrag, mit der sich die versicherte Person verpflichtet,
 ihren Rechtsvertreter oder ihre Rechtsvertreterin gegenüber dem Versicherungsunternehmen vom Berufsgeheimnis zu entbinden, ist nicht anwendbar, wenn ein Interessenkonflikt besteht und die Weitergabe der verlangten Information an das Versicherungsunternehmen für die versicherte Person nachteilig sein kann.
-52
-
-Aufsichtsverordnung
-
 Art. 169
-
-961.011
 
 Verfahren bei Meinungsverschiedenheiten
 
@@ -3600,6 +3590,12 @@ Möglichkeit des Verfahrens nach Absatz 1 hinzuweisen.
 
 das Versicherungsunternehmen oder das Schadenregelungsunternehmen, die versicherte Person im Zeitpunkt der Ablehnung der Leistungspflicht darüber zu informieren, so gilt das Rechtsschutzbedürfnis der versicherten Person im entsprechenden
 Fall als anerkannt.
+52
+
+Aufsichtsverordnung
+
+961.011
+
 4 Leitet die versicherte Person bei Ablehnung der Leistungspflicht auf eigene Kosten
 
 einen Prozess ein und erlangt sie ein Urteil, das für sie günstiger ausfällt als die ihr
@@ -3633,13 +3629,6 @@ Ausnahmen von der Versicherungspflicht
 1 Nicht Gegenstand der kombinierten Feuer- und Elementarschadenversicherung sind
 
 Schäden an:
-
-53
-
-961.011
-
-Privatversicherung
-
 a.
 
 leicht versetzbaren Bauten (wie Ausstellungs- und Festhütten, Grosszelte,
@@ -3670,13 +3659,21 @@ Treibhäusern, Treibbeetfenstern und -pflanzen;
 g.
 
 Atomanlagen im Sinne von Artikel 3 Buchstabe d des Kernenergiegesetzes
-vom 21. März 20039.
+vom 21. März 200311.
 
 2 Als Baustelle gilt das ganze Areal, auf dem Sachwerte vorhanden sind, die sich dort
 im Zusammenhang mit einem Bauwerk befinden, selbst vor dessen Beginn und nach
 dessen Beendigung
+11
 
+SR 732.1
+
+53
+
+961.011
 Art. 173
+
+Privatversicherung
 
 Versicherte Elementarschäden
 
@@ -3687,10 +3684,6 @@ mung, Sturm, Hagel, Lawinen, Schneedruck, Felssturz, Steinschlag oder Erdrutsch.
 
 cherten Sachen Bäume umwirft oder Gebäude abdeckt.
 3 Keine Elementarschäden sind:
-
-9
-
-54
 
 a.
 
@@ -3719,12 +3712,6 @@ e.
 
 Erschütterungen, welche durch tektonische Vorgänge in der Erdkruste ausgelöst werden (Erdbeben) und vulkanische Eruptionen.
 
-SR 732.1
-
-961.011
-
-Aufsichtsverordnung
-
 Art. 174
 
 Deckungsausschlüsse
@@ -3739,37 +3726,52 @@ b.
 
 Sturm- und Wasserschäden an Schiffen und Booten auf dem Wasser.
 
-Art. 175
+Art. 17512
 
 Selbstbehalt
 
 1 Der Anspruchsberechtigte trägt folgenden Selbstbehalt:
 
+12
+
+54
+
 a.
 
-bei der Versicherung von Hausrat: pro Ereignis 200 Franken;
+bei der Versicherung von Hausrat: pro Ereignis 500 Franken;
 
 b.
 
 bei der Versicherung von landwirtschaftlichem Inventar: pro Ereignis
-10 Prozent der Entschädigung, mindestens aber 200 Franken und höchstens
-2000 Franken;
+10 Prozent der Entschädigung, mindestens aber 1000 Franken und höchstens
+10 000 Franken;
 
 c.
 
-bei der Versicherung von übriger Fahrhabe: pro Ereignis 10 Prozent der Entschädigung, mindestens aber 500 Franken und höchstens 10 000 Franken;
+bei der Versicherung von übriger Fahrhabe: pro Ereignis 10 Prozent der Entschädigung, mindestens aber 2500 Franken und höchstens 50 000 Franken;
 
 d.
 
 bei der Versicherung von Gebäuden:
-1. die ausschliesslich Wohn- und Landwirtschaftszwecken dienen: 10 Prozent der Entschädigung, mindestens aber 200 Franken und höchstens
-2000 Franken,
-2. die allen übrigen Zwecken dienen: 10 Prozent der Entschädigung, mindestens aber 500 Franken und höchstens 10 000 Franken.
+
+Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4425).
+
+961.011
+
+Aufsichtsverordnung
+
+1.
+2.
+
+die ausschliesslich Wohn- und Landwirtschaftszwecken dienen: 10 Prozent der Entschädigung, mindestens aber 1000 Franken und höchstens
+10 000 Franken,
+die allen übrigen Zwecken dienen: 10 Prozent der Entschädigung, mindestens aber 2500 Franken und höchstens 50 000 Franken.
 
 2 Der Selbstbehalt wird pro Ereignis für Fahrhabe- und für Gebäudeversicherungen je
 
 einmal abgezogen. Betrifft ein Ereignis mehrere Gebäude eines Versicherungsnehmers, für die je ein unterschiedlicher Selbstbehalt vorgesehen ist, so beträgt der
-Selbstbehalt mindestens 500 Franken und höchstens 10 000 Franken.
+Selbstbehalt mindestens 2500 Franken und höchstens 50 000 Franken.
 Art. 176
 
 Leistungsbegrenzungen
@@ -3784,9 +3786,9 @@ Kürzung nach Absatz 2.
 2 Übersteigen
 
 die von allen Versicherungsunternehmen, die eine Versicherungstätigkeit in der Schweiz betreiben dürfen, für ein versichertes Ereignis in der Schweiz
-ermittelten Entschädigungen 250 Millionen Franken, so werden die auf die einzelnen
+ermittelten Entschädigungen 1 Milliarde Franken, so werden die auf die einzelnen
 Anspruchsberechtigten entfallenden Entschädigungen derart gekürzt, dass sie
-zusammen nicht mehr als diese Summe betragen.
+zusammen nicht mehr als diese Summe betragen.13
 
 3 Entschädigungen
 
@@ -3796,13 +3798,6 @@ gerechnet werden.
 4 Zeitlich und räumlich getrennte Schäden bilden ein Ereignis, wenn sie auf die
 
 gleiche atmosphärische oder tektonische Ursache zurückzuführen sind.
-
-55
-
-961.011
-
-Privatversicherung
-
 5 Voraussetzung für die Deckung eines Ereignisses ist, dass der Versicherungsvertrag
 
 bei dessen Beginn in Kraft war.
@@ -3823,6 +3818,17 @@ Genehmigung der Einheitsprämie und Bekanntgabe in der Police
 1 Die Versicherungsunternehmen legen den Prämientarif einschliesslich des Kalku-
 
 lationsschemas gemeinsam der Aufsichtsbehörde zur Genehmigung vor.
+13
+
+Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4425).
+
+55
+
+961.011
+
+Privatversicherung
+
 2 Die massgebende Prämie ist dem Versicherungsnehmer und der Versicherungs-
 
 nehmerin gegenüber in der Police gesondert und betragsmässig nach den versicherten
@@ -3861,14 +3867,7 @@ Einbezug in die Statistiken ausschliessen.
 3 Befreiung und Ausschluss von der Mitwirkung an der Statistik nach Absatz 2
 
 entbinden nicht von der Pflicht zur Beteiligung an den Kosten nach Artikel 181.
-
-56
-
-Aufsichtsverordnung
-
 Art. 181
-
-961.011
 
 Kosten
 
@@ -3881,6 +3880,12 @@ behörde zur Genehmigung vor.
 3 Die Genehmigung wird erteilt, wenn der Plan eine ausgewogene Kostenverteilung
 
 vorsieht.
+
+56
+
+Aufsichtsverordnung
+
+961.011
 
 7. Titel: Versicherungsvermittler und Versicherungvermittlerinnen
 Art. 182
@@ -3934,12 +3939,6 @@ b.
 eine leitende Funktion bei einem Versicherungsvermittlungsunternehmen
 innehat oder auf andere Weise auf den Geschäftsgang des Versicherungsvermittlers oder der Versicherungsvermittlerin Einfluss ausüben kann.
 
-57
-
-961.011
-
-Privatversicherung
-
 3 Die Aufsichtsbehörde kann über die Eintragungspflicht in Abweichung von den
 
 Absätzen 1 und 2 verfügen, sofern besondere Umstände dies rechtfertigen.
@@ -3954,6 +3953,13 @@ gleichwertigen anderen Ausweis nach.
 2 Die Aufsichtsbehörde regelt den Inhalt der Prüfung. Sie kann für den Ablauf der
 
 Prüfung sowie die Dispensationsgründe Vorschriften erlassen.
+
+57
+
+961.011
+
+Privatversicherung
+
 3 Die
 
 Aufsichtsbehörde entscheidet über die Gleichwertigkeit anderer fachlicher
@@ -4010,10 +4016,6 @@ Versicherungsvermittlerin:
 
 58
 
-Aufsichtsverordnung
-
-961.011
-
 a.
 
 Name und Adresse;
@@ -4037,6 +4039,8 @@ e.
 
 den Arbeitgeber, falls der Versicherungsvermittler oder die Versicherungsvermittlerin in einem Arbeitsverhältnis steht;
 
+Aufsichtsverordnung
+
 f.
 
 das Datum des erstmaligen Registereintrages;
@@ -4044,6 +4048,8 @@ das Datum des erstmaligen Registereintrages;
 g.
 
 die Registernummer.
+
+961.011
 
 2 Der Versicherungsvermittler oder die Versicherungsvermittlerin kann sowohl nach
 
@@ -4091,12 +4097,6 @@ Wechsel von der Versicherungsvermittlungstätigkeit nach Artikel 43 Absatz
 1 VAG zur Versicherungsvermittlungstätigkeit nach Artikel 43 Absatz 2
 VAG oder umgekehrt;
 
-59
-
-961.011
-
-Privatversicherung
-
 f.
 
 Wechsel des Versicherungsunternehmens, dessen Versicherungsverträge der
@@ -4117,6 +4117,13 @@ Versicherungsvermittlerin eine Berufshaftpflichtversicherung nach Artikel 186
 Absatz 1 abgeschlossen hat, muss die Aufsichtsbehörde über das Aussetzen oder das
 Aufhören dieser Versicherung unverzüglich in Kenntnis setzen. Gleiches gilt, falls die
 Deckung das vorgeschriebene Minimum unterschreitet.
+
+59
+
+961.011
+
+Privatversicherung
+
 3 Dieselbe Pflicht trifft die Person, welche zugunsten des Versicherungsvermittlers
 
 oder der Versicherungsvermittlerin eine gleichwertige Form der finanziellen
@@ -4153,14 +4160,7 @@ verantwortlich ist.
 4 Sie kann von der Versicherungsgruppe die Vorlage der Statuten des als Ansprech-
 
 partner bezeichneten Unternehmens verlangen.
-
-60
-
-Aufsichtsverordnung
-
 Art. 192
-
-961.011
 
 Gruppenstruktur
 
@@ -4177,7 +4177,14 @@ Beteiligung durch eines der Gruppenunternehmen.
 
 plexität der Versicherungsgruppe fest, was als wesentliche Beteiligung zu verstehen
 ist.
+
+60
+
+Aufsichtsverordnung
+
 Art. 193
+
+961.011
 
 Gruppeninterne Vorgänge
 
@@ -4230,13 +4237,6 @@ erstatten. Zudem ist der Aufsichtsbehörde jährlich innert drei Monaten nach Ja
 
 oder juristische Personen getätigt, die ausserhalb der Versicherungsgruppe stehen, so
 ist auch über diese Transaktionen und Geschäfte Bericht zu erstatten.
-
-61
-
-961.011
-
-Privatversicherung
-
 3 Die Aufsichtsbehörde regelt Art und Inhalt der Berichte und legt die Mindestwerte
 
 unter Berücksichtigung der Grösse und der Komplexität der Versicherungsgruppe
@@ -4248,7 +4248,13 @@ Art. 195
 Ziel und Inhalt
 
 Für Ziel und Inhalt des Risikomanagements gelten die Artikel 96 und 98 sinngemäss.
+
+61
+
+961.011
 Art. 196
+
+Privatversicherung
 
 Dokumentation
 
@@ -4297,18 +4303,13 @@ der Versicherungsgruppe berechnet.
 
 der Summe der geforderten Solvabilitätsspannen für den Bereich Lebensversicherung, den Bereich Schadenversicherung und den Bereich Rückversicherung sowie für
 Unternehmen ohne aufsichtsrechtliche Eigenmittelanforderungen.
-
-62
-
-Aufsichtsverordnung
-
-961.011
-
 3 Die bereichsspezifischen Solvabilitätsspannen berechnen sich sinngemäss nach den
 
 Artikeln 23 ff. Für Unternehmen ohne aufsichtsrechtliche Eigenmittelanforderungen
 bestimmt die Aufsichtsbehörde die Berechnung der geforderten Solvabilitätsspanne.
 4 In Ausnahmefällen kann die Aufsichtsbehörde:
+
+62
 
 a.
 
@@ -4321,7 +4322,11 @@ b.
 bestimmte Unternehmen vom Einbezug in die Berechnung der Gruppensolvabilität ausnehmen, sofern deren Einbezug ungeeignet oder irreführend
 wäre.
 
+Aufsichtsverordnung
+
 Art. 200
+
+961.011
 
 Verfügbare Solvabilitätsspanne
 
@@ -4368,13 +4373,7 @@ Berichterstattung
 Die Berechnung der Gruppensolvabilität I nach den Artikeln 199 und 200 und der
 risikobasierten Solvabilität nach Artikel 201 erfolgt halbjährlich. Sie ist der Aufsichtsbehörde innert drei Monaten nach Abschluss beziehungsweise Zwischenabschluss einzureichen. Auf begründeten Antrag kann die Aufsichtsbehörde diese
 Frist verlängern.
-
-63
-
-961.011
 Art. 203
-
-Privatversicherung
 
 Externe Überprüfung
 
@@ -4386,6 +4385,12 @@ umsetzt. Sie verfasst darüber zu Handen der Aufsichtsbehörde einen Bericht.
 2 Die Aufsichtsbehörde erteilt Weisungen für die Überprüfung. Sie kann die Über-
 
 prüfung durch eine andere qualifizierte, unabhängige Drittperson zulassen.
+
+63
+
+961.011
+
+Privatversicherung
 
 2. Kapitel: Versicherungskonglomerate
 Art. 204
@@ -4429,22 +4434,22 @@ des Finanzbereichs bestimmt die Aufsichtsbehörde die Berechnung der geforderten
 Solvabilitätsspanne.
 4 In Ausnahmefällen kann die Aufsichtsbehörde:
 
-a.
-
 64
+
+a.
 
 die Berechnung der geforderten Solvabilitätsspanne im Finanzbereich nach
 gleichwertigen Methoden, insbesondere durch Addition der Eigenmittelberechnung nach den Anforderungen für das einzelne Unternehmen auf der
 Basis der Einzelabschlüsse zulassen;
 
-Aufsichtsverordnung
-
 b.
-
-961.011
 
 bestimmte Unternehmen vom Einbezug in die Berechnung der geforderten
 Solvabilitätsspanne ausnehmen, sofern deren Einbezug ungeeignet oder irreführend wäre.
+
+Aufsichtsverordnung
+
+961.011
 
 9. Titel: Personal- und Rechnungswesen und Finanzierung
 1. Kapitel: Personal- und Rechnungswesen
@@ -4471,7 +4476,7 @@ Rechnungswesen
 Finanzhaushalt des Bundes.
 2 Die Aufsichtsbehörde kann in ihrem Budget einen Globalkredit nach Artikel 25
 
-Absatz 1 der Finanzhaushaltverordnung vom 11. Juni 199010 einstellen.
+Absatz 1 der Finanzhaushaltverordnung vom 11. Juni 199014 einstellen.
 
 2. Kapitel: Finanzierung der Versicherungsaufsicht
 Art. 209
@@ -4483,7 +4488,7 @@ Aufsichtsabgabe der Versicherungsunternehmen
 für die Beaufsichtigung der Versicherungsunternehmen werden durch eine Aufsichtsabgabe gedeckt, die jährlich bei den Versicherungsunternehmen erhoben wird.
 2 Die Aufsichtskosten setzen sich zusammen aus:
 
-10
+14
 
 a.
 
@@ -4494,14 +4499,6 @@ b.
 der Differenz zwischen den Ausgaben der Aufsichtsbehörde für die Beaufsichtigung der Versicherungsunternehmen gemäss Budget des Vorjahres und
 ihren Ausgaben gemäss Staatsrechnung des Vorjahres;
 
-SR 611.01
-
-65
-
-961.011
-
-Privatversicherung
-
 c.
 
 den Aufwendungen anderer Dienststellen der Bundesverwaltung für die
@@ -4511,7 +4508,16 @@ d.
 
 den nicht gedeckten Aufsichtskosten für Versicherungsvermittler und Versicherungsvermittlerinnen nach Artikel 43 Absatz 2 VAG.
 
+[AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043, 1999 1167
+Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537, 2004 4471
+Art. 15. AS 2006 1295 Art. 76]. Siehe heute die V vom 5. April 2006 (SR 611.01).
+
+65
+
+961.011
 Art. 210
+
+Privatversicherung
 
 Berechnung der Aufsichtsabgabe
 
@@ -4533,7 +4539,7 @@ Rückversicherungsgeschäft abzüglich dem retrozedierten Geschäft.
 
 3 Für Krankenkassen, die nach Artikel 12 Absatz 3 des Bundesgesetzes vom 18. März
 
-199411 über die Krankenversicherung (KVG) der Versicherungsaufsicht unterliegen,
+199415 über die Krankenversicherung (KVG) der Versicherungsaufsicht unterliegen,
 entspricht der massgebliche Betrag der Hälfte der Prämieneinnahmen aus den der
 Versicherungsaufsicht unterstellten Versicherungszweigen.
 4 Für Versicherungsgruppen und Konglomerate sind die Aufsichtsabgaben durch die
@@ -4549,36 +4555,40 @@ den Franken gerundet fest.
 2 Die
 
 Aufsichtsabgabe beträgt für Versicherungsunternehmen mindestens
-3000 Franken und für die nach Artikel 12 Absatz 3 des KVG12 der Versicherungsaufsicht unterstellten Krankenkassen mindestens 1500 Franken.
+3000 Franken und für die nach Artikel 12 Absatz 3 des KVG16 der Versicherungsaufsicht unterstellten Krankenkassen mindestens 1500 Franken.
 
 3 Die Aufsichtsabgabe wird innert vier Wochen nach Zustellung der Verfügung an die
 
 Versicherungsunternehmen zur Zahlung fällig.
 Art. 212
-1 Die
 
 Gebühren
+
+1 Die
 
 Gebühren werden insbesondere nach Zeitaufwand und der erforderlichen
 Sachkenntnis sowie in Abhängigkeit der Funktionsstufe des ausführenden Personals
 bemessen. Die Höhe der Gebühr liegt zwischen 500 und 10 000 Franken.
 
-11
-12
+2 Im Übrigen findet die Allgemeine Gebührenverordnung vom 8. September 200417
+
+Anwendung.
+
+15
+16
+17
 
 66
 
 SR 832.10
 SR 832.10
+SR 172.041.1
 
 Aufsichtsverordnung
 
-961.011
-
-2 Im Übrigen findet die Allgemeine Gebührenverordnung vom 8. September 200413
-
-Anwendung.
 Art. 213
+
+961.011
 
 Gebühren und Aufsichtsabgabe der Versicherungsvermittler und
 Versicherungsvermittlerinnen
@@ -4609,9 +4619,6 @@ angeordneten Veröffentlichungen.
 10. Titel: Strafbestimmungen
 Art. 215
 Nach Artikel 86 VAG wird bestraft:
-
-13
-
 a.
 
 wer gegen die Pflichten nach den Artikeln 108, 156 Absatz 2, 189 Absatz 1
@@ -4622,14 +4629,6 @@ b.
 wer gegen die Pflichten von Versicherungsgruppen und, aufgrund von Artikel
 204, von Versicherungskonglomeraten nach den Artikeln 191 Absatz 2, 192
 Absätze 1 und 2, 194, 197 Absatz 1 und 202 verstösst.
-
-SR 172.041.1
-
-67
-
-961.011
-
-Privatversicherung
 
 11. Titel: Übergangs- und Schlussbestimmungen
 Art. 216
@@ -4644,6 +4643,12 @@ Inkrafttreten zu beseitigen.
 eine Frist von bis zu drei Jahren nach Inkrafttreten zur Anpassung an die neuen
 Vorschriften betreffend das Mindestkapital (Art. 6–9), die Kaution (Art. 15 Abs. 2)
 und die verfügbare Solvabilitätsspanne (Art. 37–39) gewähren.
+67
+
+961.011
+
+Privatversicherung
+
 3 Ein allfälliger Bestand an Bewertungsreserven nach Artikel 37 Absatz 2 Buchsta-
 
 be c auf festverzinslichen Wertpapieren darf mit folgender Einschränkung während
@@ -4654,9 +4659,6 @@ den Folgebewertungen jeweils am Jahresende.
 
 Bezug auf das Zielkapital (Art. 41–46) und das risikotragende Kapital
 (Art. 47–50) gelten folgende Vorschriften:
-
-68
-
 a.
 
 Die Versicherungsunternehmen treffen innert zwei Jahren nach Inkrafttreten
@@ -4698,11 +4700,7 @@ g.
 Für den Einbezug ausländischer Niederlassungen der Versicherungsunternehmen nach Buchstaben e und f genügt während der ersten beiden Jahren
 nach Inkrafttreten eine approximative Ermittlung.
 
-Aufsichtsverordnung
-
 h.
-
-961.011
 
 Versicherungsgruppen und Versicherungskonglomerate legen der Aufsichtsbehörde innerhalb von zwei Jahren nach Inkrafttreten ihr internes
 Modell zur Genehmigung vor. Sie bauen das risikotragende Kapital innert
@@ -4717,6 +4715,12 @@ werden.
 
 Versicherungsnehmerinnen spätestens bei der ersten nach Inkrafttreten gebotenen
 Information nach Artikel 130 Buchstabe e durch einen Nachtrag zum Vertrag über die
+68
+
+Aufsichtsverordnung
+
+961.011
+
 Einzelheiten der Überschussausschüttung nach Artikel 130. Der Nachtrag muss mit
 den Angaben im Geschäftsplan übereinstimmen.
 7 Informationen nach Artikel 140 Informationspflichten sind erstmals im Jahre 2006
@@ -4735,7 +4739,7 @@ Einreichung des neuen Geschäftsplanes bekannt zu geben.
 10 Die nicht zum Betrieb der Lebensversicherung ermächtigten Versicherungsunternehmen, die im Zeitpunkt des Inkrafttretens über Versicherungen mit beschränkten
 Leistungen bei Unfall, Krankheit und Invalidität wie namentlich die Abonnentenversicherung verfügen, in denen die Ausrichtung eines Sterbegeldes eingeschlossen
 ist, dürfen diese Sterbegeldvereinbarung nur noch bis zum Ablauf des Vertrages oder
-bis zum Eintritt des Versicherungsfalles weiterführen. Für die anerkannten Krankenkassen bleibt Artikel 14 der Verordnung vom 27. Juni 199514 über die Krankenversicherung vorbehalten.
+bis zum Eintritt des Versicherungsfalles weiterführen. Für die anerkannten Krankenkassen bleibt Artikel 14 der Verordnung vom 27. Juni 199518 über die Krankenversicherung vorbehalten.
 11 Zur Genehmigung vorgelegte Allgemeine Versicherungsbedingungen oder Tarife,
 deren Genehmigungsverfahren im Moment des Inkrafttretens hängig ist und die nicht
 mehr der Genehmigungspflicht unterliegen, bedürfen keiner Genehmigung mehr.
@@ -4746,7 +4750,15 @@ Jahren nach Inkrafttreten zu erfüllen.
 welche beim Inkrafttreten bereits in der Versicherungsvermittlung tätig sind, dürfen
 diese Tätigkeit während sechs Monaten ohne Registereintrag weiterführen. Sofern sie
 sich innerhalb dieser Frist zum Eintrag ins Register angemeldet haben, dürfen sie die
-14
+Tätigkeit ohne Registereintrag ausüben, bis die Aufsichtsbehörde über den Antrag
+entschieden hat.
+14 Die Vorschriften dieser Verordnung, welche den Inhalt von Versicherungsverträgen betreffen, sind mit Ausnahme der Artikel 118 und 120–124 auf bereits in Kraft
+stehende Verträge anwendbar. Die Vertragsdokumente sind innert einem Jahr nach
+Inkrafttreten an die geltenden Vorschriften anzupassen.
+15 Gesuche nach Artikel 90 Absatz 8 VAG sind der Aufsichtsbehörde innert vier
+Monaten nach Inkrafttreten des VAG und dieser Verordnung einzureichen.
+
+18
 
 SR 832.102
 
@@ -4756,13 +4768,8 @@ SR 832.102
 
 Privatversicherung
 
-Tätigkeit ohne Registereintrag ausüben, bis die Aufsichtsbehörde über den Antrag
-entschieden hat.
-14 Die Vorschriften dieser Verordnung, welche den Inhalt von Versicherungsverträgen betreffen, sind mit Ausnahme der Artikel 118 und 120–124 auf bereits in Kraft
-stehende Verträge anwendbar. Die Vertragsdokumente sind innert einem Jahr nach
-Inkrafttreten an die geltenden Vorschriften anzupassen.
-15 Gesuche nach Artikel 90 Absatz 8 VAG sind der Aufsichtsbehörde innert vier
-Monaten nach Inkrafttreten des VAG und dieser Verordnung einzureichen.
+16 Die Artikel 175 und 176 Absatz 2 sind ab Inkrafttreten der Änderung vom
+18. Oktober 2006 auf alle neuen und alle laufenden Versicherungsverträge anwendbar.19
 
 Art. 217
 
@@ -4771,59 +4778,66 @@ Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 1.
 
-Bundesratsbeschluss vom 22. November 197815 über die Inkraftsetzung des
+Bundesratsbeschluss vom 22. November 197820 über die Inkraftsetzung des
 Versicherungsaufsichtsgesetzes und die Weitergeltung von Bundesrecht;
 
 2.
 
-Verordnung vom 19. November 1997 16 über den Einsatz von derivativen
+Verordnung vom 19. November 1997 21 über den Einsatz von derivativen
 Finanzinstrumenten durch die Versicherungseinrichtungen;
 
 3.
 
-Verordnung vom 11. September 193117 über die Beaufsichtigung von privaten Versicherungseinrichtungen;
+Verordnung vom 11. September 193122 über die Beaufsichtigung von privaten Versicherungseinrichtungen;
 
 4.
 
-Verordnung vom 11. Februar 1976 18 über die Abgrenzung der Versicherungsaufsichtspflicht;
+Verordnung vom 11. Februar 1976 23 über die Abgrenzung der Versicherungsaufsichtspflicht;
 
 5.
 
-Verordnung vom 3. Dezember 197919 über den Betrieb versicherungsfremder
+Verordnung vom 3. Dezember 197924 über den Betrieb versicherungsfremder
 Geschäfte durch die privaten Versicherungseinrichtungen;
 
 6.
 
-Bundesratsbeschluss vom 22. November 195520 über die Abonnenten- und
+Bundesratsbeschluss vom 22. November 195525 über die Abonnenten- und
 die Käufer- und Kundenversicherung;
 
 7.
 
-Verordnung vom 18. November 199221 über die Rechtsschutzversicherung;
+Verordnung vom 18. November 199226 über die Rechtsschutzversicherung;
 
 8.
 
-Verordnung vom 18. November 1992 22 über die Elementarschadenversicherung;
+Verordnung vom 18. November 1992 27 über die Elementarschadenversicherung;
 
 9.
 
-Verordnung vom 29. November 199323 über die direkte Lebensversicherung;
+Verordnung vom 29. November 199328 über die direkte Lebensversicherung;
 
-10. Verordnung vom 8. September 199324 über die Direktversicherung mit Ausnahme der Lebensversicherung;
-15
-16
-17
+10. Verordnung vom 8. September 199329 über die Direktversicherung mit Ausnahme der Lebensversicherung;
+11. Verordnung vom 18. November 199230 über die Schwankungsrückstellung in
+der Kreditversicherung.
 
-18
 19
 20
 21
 22
+
 23
 24
+25
+26
+27
+28
+29
+30
 
 70
 
+Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4425).
 [AS 1978 1856, 1985 885 Art. 4, 1986 689 Art. 6, 1988 116 Ziff. II Abs. 1 Bst. c]
 [AS 1998 84]
 [BS 10 311; AS 1979 1588, 1986 2529, 1988 116, 1990 787, 1992 2415,
@@ -4838,22 +4852,17 @@ Verordnung vom 29. November 199323 über die direkte Lebensversicherung;
 2005 2387]
 [AS 1993 2620, 1995 5690, 1998 84 Anhang Ziff. 3, 2001 1286 Ziff. II, 2003 4999,
 2005 2389]
+[AS 1992 2380]
 
 Aufsichtsverordnung
 
-961.011
-
-11. Verordnung vom 18. November 199225 über die Schwankungsrückstellung in
-der Kreditversicherung.
 Art. 218
+
+961.011
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
-
-25
-
-[AS 1992 2380]
 
 71
 
