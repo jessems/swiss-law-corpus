@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.550"
 title: "Verordnung über die kantonale Lehrerversicherungskasse"
 lang: "de"
-version: "2006-02-01"
-source: "https://www.lexfind.ch/tolv/80056/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/80057/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16167"
 format: "pdf"
 ---
@@ -861,23 +861,21 @@ Der Versicherte hat frühestens Anspruch auf Altersleistungen, wenn er das
 wird.
 3 Beim freiwilligen vorzeitigen Übertritt in den Ruhestand wird der
 Umwandlungssatz je Jahr, um den der Übertritt vorverlegt wird, um 0,2
-Prozentpunkte gekürzt. Der Umwandlungssatz richtet sich nach Art. 14 Abs.
-1 BVG86 und Art. 17 der eidgenössischen Verordnung über die berufliche
-Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 287).88
+Prozentpunkte gekürzt. Der Umwandlungssatz für das ordentliche Rentenalter
+63 beträgt 7,2 Prozent.
 4 Bei Invalidität oder Tod wird das massgebende Sparguthaben um 30
 Prozent erhöht. Für jedes über das 33. Altersjahr hinausgehende vollendete
-Lebensjahr vermindert sich der Zuschlag um 1 Prozentpunkt.89
+Lebensjahr vermindert sich der Zuschlag um 1 Prozentpunkt.
 b) beim Austritt
-Art. 71. 90
+Art. 71. 86
 1 Ein Sparversicherter, der ohne Anspruch auf eine Rente aus der
 Versicherungskasse ausscheidet, hat Anspruch auf eine Austrittsleistung in
-Höhe des Sparguthabens nach Art. 15 des Freizügigkeitsgesetzes91,
+Höhe des Sparguthabens nach Art. 15 des Freizügigkeitsgesetzes87,
 wenigstens aber auf den Mindestbetrag nach Art. 17 des
-Freizügigkeitsgesetzes92.
+Freizügigkeitsgesetzes88.
 Ergänzende Vorschriften
 Art. 72.
-1
-Die Vorschriften über die Rentenversicherung werden sachgemäss
+1 Die Vorschriften über die Rentenversicherung werden sachgemäss
 angewendet.
 
 D. Spezialreserve
@@ -890,9 +888,9 @@ ergänzende Massnahmen der Personalfürsorge bestimmt ist.
 
 E. Verwaltung und Rechtsschutz
 Verwaltung
-Art. 74.93
-
-1 Zuständig für die Versicherungskasse ist das Finanzdepartement. Die
+Art. 74.89
+1
+Zuständig für die Versicherungskasse ist das Finanzdepartement. Die
 
 versicherungsmässige Geschäftsführung obliegt der Kassenverwaltung, die
 Vermögensverwaltung dem Amt für Vermögensverwaltung.
@@ -903,9 +901,10 @@ St.Gallischer Schulgemeinden bezeichneten Mitgliedern.
 
 Versicherungstechnische Überprüfung
 Art. 75.
-1 Jährlich wird eine versicherungstechnische Bilanz erstellt.
+1
+Jährlich wird eine versicherungstechnische Bilanz erstellt.
 Rechtsschutz
-Art. 76.94
+Art. 76.90
 1 Über Streitigkeiten aus der Anwendung dieser Verordnung entscheidet das
 Finanzdepartement.
 2 Das Recht, Klage vor dem Versicherungsgericht zu erheben, bleibt
@@ -915,39 +914,40 @@ F. Schlussbestimmungen
 Änderung bisherigen Rechts
 Art. 77.
 Die Verordnung über die Teuerungszulagen an die Rentenbezüger der
-kantonalen Lehrerversicherungskasse vom 7. Dezember 197195 wird wie folgt
+kantonalen Lehrerversicherungskasse vom 7. Dezember 197191 wird wie folgt
 geändert:
 
 Im Ingress wird Art. 52bis durch Art. 64 ersetzt.
 Art. 1 wird aufgehoben.
 Aufhebung bisherigen Rechts
 Art. 78.
-1 Die Verordnung über die kantonale Lehrerversicherungskasse vom 21.
-Januar 196496 wird aufgehoben.
+1
+Die Verordnung über die kantonale Lehrerversicherungskasse vom 21.
+Januar 196492 wird aufgehoben.
 Übergangsbestimmungen
 a) Wahrung des Besitzstandes
 Art. 79.
 1 Der Ende des Jahres 1990 nach bisherigem Recht bestehende
 anwartschaftliche Altersrentenanspruch bleibt dem Rentenversicherten
 gewahrt.
-2 Mitglieder der bisherigen Sparkasse können innerhalb eines Jahrs nach
+2
+Mitglieder der bisherigen Sparkasse können innerhalb eines Jahrs nach
 Vollzugsbeginn dieser Verordnung auf Antrag der Sparversicherung zugeteilt
 werden.
 b) Frauen
 Art. 80.
-1 Für Frauen werden Art. 35 bis 37 der bisherigen Verordnung 97 weiterhin
+1
+Für Frauen werden Art. 35 bis 37 der bisherigen Verordnung 93 weiterhin
 angewendet, wenn sie 1940 oder früher geboren sind.
-2
-Sie erwerben zusätzlich den Anspruch auf eine Ehegattenrente nach dieser
+2 Sie erwerben zusätzlich den Anspruch auf eine Ehegattenrente nach dieser
 Verordnung.
-3 Lehrerinnen, die vor 1. Januar 1984 98 das 50. Altersjahr vollendet haben,
+3 Lehrerinnen, die vor 1. Januar 1984 94 das 50. Altersjahr vollendet haben,
 können ohne Rentenkürzung auf Ende des Schuljahrs, in dem sie das 60.
 Altersjahr vollendet haben, in den Ruhestand treten. Sie haben Anspruch auf
-eine Ergänzungsleistung nach Art. 37bis der bisherigen Verordnung99.
+eine Ergänzungsleistung nach Art. 37bis der bisherigen Verordnung95.
 c) Männer
 Art. 81.
-1
-Für Männer gelten folgende Bestimmungen, wenn sie 1932 oder früher
+1 Für Männer gelten folgende Bestimmungen, wenn sie 1932 oder früher
 geboren sind:
 a) Wer nachstehende Mehrprämien leistet, wird vollumfänglich der
 Neuordnung unterstellt:
@@ -958,16 +958,16 @@ Besoldung
 1931
 1930
 1929
+1928
 
 2,5
 6
 11
 20
+38
 
-1928
 1927
 
-38
 91
 
 Bei versicherungstechnischem Rentenanspruch wird der zusätzliche
@@ -1012,7 +1012,7 @@ Vollzugsbeginn
 Art. 84.
 1 Diese Verordnung wird ab 1. Januar 1991 angewendet.
 
-Schlussbestimmungen des Nachtrags vom 20. Dezember 1994100
+Schlussbestimmungen des Nachtrags vom 20. Dezember 199496
 III.
 1. Rentenansprüche, die vor Vollzugsbeginn dieses Nachtrags entstanden
 sind, bleiben erhalten.
@@ -1035,21 +1035,21 @@ bisherigem Recht getilgt.
 Mitglied vor dem Jahr 1995 aus der Rentenversicherung ausgetreten ist
 und spätestens auf 31. Dezember 1999 wieder in die Rentenversicherung
 eintritt.
-
 7. Für Erhöhungen der versicherten Besoldung der Volksschullehrer und der
 Kindergärtnerinnen als Folge der Anrechnung von Dienstjahren bis zum 2.
+
 Maximum übernimmt der Arbeitgeber für alle am 31. Dezember 1994 in
 der Rentenversicherung Versicherten die ganze Nachzahlung. Die gleiche
 Regelung gilt für wiedereintretende Versicherte, die vor dem 31.
 Dezember 1994 einmal in der Rentenversicherung versichert waren.
 
-Schlussbestimmungen des II. Nachtrags vom 18. November 1997101
+Schlussbestimmungen des II. Nachtrags vom 18. November 199797
 II.
 
 Im ganzen Text wird «Regierungsrat» unter Anpassung an den Text durch
 «Regierung» ersetzt.
 
-Schlussbestimmungen des IV. Nachtrags vom 17. November 1998102
+Schlussbestimmungen des IV. Nachtrags vom 17. November 199898
 II.
 1. Für Erhöhungen der versicherten Besoldung der Volksschullehrer und der
 Kindergärtnerinnen als Folge der Anrechnung von Dienstjahren bis zur
@@ -1162,14 +1162,18 @@ Prozent
 zusätzlicher Beitrag Arbeitgeber
 Prozent
 
-Anhang 2103
+Anhang 299
 Höhe des Jahresbeitrags ab 1. Januar 1999
 (in Prozenten der versicherten Besoldung)
 
 25
 26
 27
+28
+29
 
+6,25
+6,25
 6,25
 6,25
 6,25
@@ -1177,21 +1181,23 @@ Höhe des Jahresbeitrags ab 1. Januar 1999
 1,00
 1,03
 1,06
+1,10
+1,13
 
 1,00
 1,04
 1,08
+1,11
+1,16
 
-28
+30
 
 6,25
 
-1,10
+1,17
 
-1,11
+1,21
 
-29
-30
 31
 32
 33
@@ -1259,11 +1265,7 @@ Höhe des Jahresbeitrags ab 1. Januar 1999
 6,25
 6,25
 6,25
-6,25
-6,25
 
-1,13
-1,17
 1,21
 1,25
 1,29
@@ -1298,8 +1300,6 @@ Höhe des Jahresbeitrags ab 1. Januar 1999
 3,00
 3,00
 
-1,16
-1,21
 1,26
 1,31
 1,38
@@ -1337,7 +1337,7 @@ Höhe des Jahresbeitrags ab 1. Januar 1999
 Das Altersjahr ergibt sich aus der Differenz zwischen dem Kalenderjahr und
 dem Geburtsjahr.
 
-Anhang 3104
+Anhang 3100
 Einkaufssummen für die Erhöhung des Altersrentensatzes um 1 Prozentpunkt
 (in Prozenten der versicherten Besoldung im Einkaufszeitpunkt)
 bzw.
@@ -1364,6 +1364,8 @@ Austrittsleistung (Franken)
 37
 38
 39
+40
+41
 
 5,47
 5,50
@@ -1380,10 +1382,13 @@ Austrittsleistung (Franken)
 6,20
 6,30
 6,41
+6,53
+6,66
 
-40
-41
 42
+
+6,91
+
 43
 44
 45
@@ -1406,9 +1411,6 @@ Austrittsleistung (Franken)
 62
 63
 
-6,53
-6,66
-6,91
 7,17
 7,44
 7,71
@@ -1440,7 +1442,8 @@ Zwischenwerte werden auf Tagesbasis ermittelt.
 durch Nachtrag vom 20. Dezember 1994, nGS 30-7; II. Nachtrag vom
 18. November 1997, nGS 32-88; III. Nachtrag vom 30. Juni 1998, nGS 33-61;
 IV. Nachtrag vom 17. November 1998, nGS 33-93; V. Nachtrag vom
-17. Dezember 2002, nGS 38-5; VI. Nachtrag vom 10. Januar 2006, nGS 41-1.
+17. Dezember 2002, nGS 38-5; VI. Nachtrag vom 10. Januar 2006, nGS 41-1;
+VII. Nachtrag vom 9. Januar 2007, nGS 42-8.
 2 sGS 213.51.
 3 SR 831.40.
 4 sGS 213.51.
@@ -1473,9 +1476,9 @@ vom 25. Juni 1982, SR 831.40.
 29 Fassung gemäss Nachtrag.
 30 Fassung von Abs. 3 gemäss Nachtrag.
 31 Abs. 2 aufgehoben durch IV. Nachtrag.
-
 32 sGS 213.1.
 33 Fassung gemäss IV. Nachtrag.
+
 34 Fassung gemäss Nachtrag.
 35 Fassung gemäss III. Nachtrag.
 36 Fassung gemäss III. Nachtrag.
@@ -1534,27 +1537,21 @@ vom 25. Juni 1982, SR 831.40.
 84 Eingefügt durch V. Nachtrag.
 85 BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 vom 25. Juni 1982, SR 831.40.
-86 BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-vom 25. Juni 1982, SR 831.40.
-87 Verordnung über die berufliche Alters-, Hinterlassenen- und
-Invalidenvorsorge vom 18. April 1984, SR 831.441.1.
-88 Abs. 3 zweiter Satz eingefügt durch Nachtrag.
-89 Fassung von Abs. 4 zweitem Satz gemäss Nachtrag.
-90 Fassung gemäss Nachtrag.
-91 BG über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und
+86 Fassung gemäss Nachtrag.
+87 BG über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und
 Invalidenvorsorge vom 17. Dezember 1993, SR 831.42.
-92 BG über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und
+88 BG über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und
 Invalidenvorsorge vom 17. Dezember 1993, SR 831.42.
-93 Fassung gemäss VI. Nachtrag.
+89 Fassung gemäss VI. Nachtrag.
+90 Fassung gemäss VI. Nachtrag.
+91 sGS 213.551.
+92 nGS 20-6 (sGS 213.55).
+93 nGS 20-6.
+94 Siehe nGS 18-101.
+95 nGS 20-6.
+96 nGS 30-7.
+97 nGS 32-88.
 
-94 Fassung gemäss VI. Nachtrag.
-95 sGS 213.551.
-96 nGS 20-6 (sGS 213.55).
-97 nGS 20-6.
-98 Siehe nGS 18-101.
-99 nGS 20-6.
-100 nGS 30-7.
-101 nGS 32-88.
-102 nGS 33-93.
-103 Fassung gemäss IV. Nachtrag.
-104 Fassung gemäss Nachtrag.
+98 nGS 33-93.
+99 Fassung gemäss IV. Nachtrag.
+100 Fassung gemäss Nachtrag.
