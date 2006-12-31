@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "161.1"
 title: "Gesetz über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/123940/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/123950/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22285"
 format: "pdf"
 ---
@@ -33,10 +33,12 @@ Freiheitsentziehungen,
 5. die Jugendgerichte,
 6. die Arbeitsgerichte und
 7. die Mietämter.
-2 Verwandte und Verschwägerte in gerader Linie und bis und mit dem dritten Grad in der Seitenlinie oder
+2 Verwandte und Verschwägerte in gerader Linie und bis und mit dem dritten Grad in der Seitenlinie,
 
-durch Ehe miteinander verbundene Personen dürfen nicht gleichzeitig Mitglieder oder Ersatzmitglieder des
-gleichen Kollegialgerichts sein.
+durch Ehe, eingetragene Partnerschaft oder faktische Lebensgemeinschaft verbundene Personen dürfen
+nicht gleichzeitig Mitglieder oder Ersatzmitglieder des gleichen Kollegialgerichts sein. [Fassung vom 8. 9.
+2005]
+
 Art. 2
 Zuständigkeit, Gerichtssprache
 1 Die Zuständigkeit und die Aufgaben der einzelnen Gerichtsbehörden werden, soweit sie nicht in den
@@ -61,8 +63,8 @@ Gerichtspräsidenten.
 Untersuchungsrichterinnen und Untersuchungsrichter, die Jugendgerichtspräsidentinnen und -präsidenten,
 die Fachrichterinnen und Fachrichter an den Jugendgerichten, die kaufmännischen Mitglieder des
 Handelsgerichts sowie die Fachrichterinnen und Fachrichter der Rekurskommission für fürsorgerische
-Freiheitsentziehungen.
 
+Freiheitsentziehungen.
 Art. 4
 Amtsdauer
 1 Die Amtsdauer der Mitglieder und Ersatzmitglieder des Obergerichts beträgt sechs Jahre. Die Mitglieder
@@ -74,10 +76,11 @@ eingeteilt.
 
 Art. 5
 Wählbarkeitsvoraussetzungen
-1 Über eine abgeschlossene juristische Ausbildung, die zur Erteilung der Berufsausübungsbewilligung als
+1 Über eine abgeschlossene juristische Ausbildung, die zur Eintragung in ein kantonales Anwaltsregister
 
-Fürsprecherin oder Fürsprecher oder zur Eintragung in das Notariatsregister des Kantons Bern berechtigt,
-müssen verfügen [Absatz 1 Fassung vom 22. 11. 2005]
+oder in das Notariatsregister des Kantons Bern berechtigt, müssen verfügen [Einleitungssatz Fassung vom
+28. 3. 2006]
+
 1. die Mitglieder und Ersatzmitglieder des Obergerichts,
 2. die Gerichtspräsidentinnen und Gerichtspräsidenten,
 3. die Untersuchungsrichterinnen und Untersuchungsrichter.
@@ -120,8 +123,8 @@ der Zivil- und Strafrechtspflege. Es verfügt dafür über ein ständiges Inspek
 
 Gemeinde- und Kirchendirektion.
 Art. 9
-Plenum
 
+Plenum
 1 Die vollzeitlich und teilzeitlich tätigen Richterinnen und Richter bilden das Plenum des Obergerichts.
 
 [Fassung vom 6. 6. 2000]
@@ -233,11 +236,10 @@ Protokollführerin oder eines Protokollführers.
 
 Anzahl der Kammerschreiberinnen- und Kammerschreiberstellen wird durch ein Dekret des Grossen
 Rates bestimmt. [Fassung vom 6. 6. 2000]
-3 Die Protokollführerinnen und die Protokollführer müssen über eine abgeschlossene juristische
+3 Die Protokollführerinnen und Protokollführer müssen über eine abgeschlossene juristische Ausbildung
 
-Ausbildung verfügen. Diese soll in der Regel zur Erteilung der Berufsausübungsbewilligung als
-Fürsprecherin oder Fürsprecher oder zur Eintragung in das Notariatsregister des Kantons Bern
-berechtigen. [Fassung vom 22. 11. 2005]
+verfügen. Diese soll in der Regel zur Eintragung in ein kantonales Anwaltsregister oder in das
+Notariatsregister des Kantons Bern berechtigen. [Fassung vom 28. 3. 2006]
 4 Die Verfahrensleitung kann Kanzleipersonal mit der Protokollführung beauftragen.
 
 Art. 16
@@ -250,6 +252,7 @@ Dienste nehmen mit beratender Stimme an den Sitzungen teil.
 2 Bei Bedarf oder auf deren Wunsch können die Generalprokuratorin oder der Generalprokurator und die
 
 Justizinspektorinnen oder Justizinspektoren mit beratender Stimme an den Sitzungen beigezogen werden.
+
 Art. 17
 Reglement
 In einem Reglement ordnet das Obergericht
@@ -352,11 +355,10 @@ b Ernennung
 1 Die Gerichtsschreiberinnen und Gerichtsschreiber werden durch die Justiz-, Gemeinde- und
 
 Kirchendirektion ernannt. Der Regierungsrat regelt deren Zuteilung in einer Verordnung.
-2 Die Gerichtsschreiberinnen und die Gerichtsschreiber müssen über eine abgeschlossene juristische
+2 Die Gerichtsschreiberinnen und Gerichtsschreiber müssen über eine abgeschlossene juristische
 
-Ausbildung verfügen. Diese soll in der Regel zur Erteilung der Berufsausübungsbewilligung als
-Fürsprecherin oder Fürsprecher oder zur Eintragung in das Notariatsregister des Kantons Bern
-berechtigen. [Fassung vom 22. 11. 2005]
+Ausbildung verfügen. Diese soll in der Regel zur Eintragung in ein kantonales Anwaltsregister oder in das
+Notariatsregister des Kantons Bern berechtigen. [Fassung vom 28. 3. 2006]
 Art. 28
 c Stellvertretung
 1 Ist die Gerichtsschreiberin oder der Gerichtsschreiber verhindert, bezeichnet die Gerichtspräsidentin
@@ -366,8 +368,8 @@ oder der Gerichtspräsident zur Stellvertretung eine Person, die die Ernennungsv
 2 Dauert die Verhinderung mehr als acht Tage, bezeichnet die Justiz-, Gemeinde- und Kirchendirektion
 
 eine Stellvertreterin oder einen Stellvertreter aus der Zahl der übrigen Gerichtsschreiberinnen und
-
 Gerichtsschreiber oder der als solche wählbaren Personen.
+
 3 Die Verfahrensleitung kann Kanzleipersonal mit der Protokollführung beauftragen.
 
 Art. 29
@@ -966,9 +968,8 @@ Art. 83
 Wählbarkeitsvoraussetzungen
 1 Die der Staatsanwaltschaft zugehörigen Personen müssen über eine abgeschlossene juristische
 
-Ausbildung verfügen, die zur Erteilung der Berufsausübungsbewilligung als Fürsprecherin oder
-Fürsprecher oder zur Eintragung in das Notariatsregister des Kantons Bern berechtigt. [Fassung vom 22.
-11. 2005]
+Ausbildung verfügen, die zur Eintragung in ein kantonales Anwaltsregister oder in das Notariatsregister
+des Kantons Bern berechtigt. [Fassung vom 28. 3. 2006]
 2 Sie müssen beide Landessprachen kennen.
 
 Art. 84
@@ -1011,8 +1012,8 @@ b ausserordentliche
 Bei dauernder Überlastung oder aus anderen wichtigen Gründen kann das Obergericht auf Antrag der
 Generalprokuratur eine in dieses Amt wählbare Person als ausserordentliche Prokuratorin oder
 ausserordentlichen Prokurator einsetzen.
-
 Art. 89
+
 Andere Aufgaben
 1 Die Prokuratorinnen oder Prokuratoren für die Region überwachen die in Artikel 26 Ziffern 1 bis 3 des
 
@@ -1067,8 +1068,8 @@ c Berichterstattung
 Die Jugendstaatsanwältinnen und -anwälte erstatten auf Ende jedes Jahres dem Obergericht und der
 Justiz-, Gemeinde- und Kirchendirektion Bericht über den Stand der Jugendrechtspflege.
 III. Gerichtsberichterstattung
-
 Art. 97
+
 Grundsatz
 Berichterstattungen über Gerichtsverhandlungen durch die Medien müssen wahrheitsgemäss und
 sachlich sein und dürfen niemanden unnötig blossstellen.
@@ -1116,8 +1117,8 @@ gestatten, sofern keine Nachteile für die Rechtspflege zu befürchten sind.
 Art. 103
 Verbot des Berichtens
 Sämtlichen Gerichtsbehörden ist die Besprechung der Streitfragen mit den Parteien ausserhalb des
-
 Verfahrens untersagt.
+
 Art. 104
 Nebenbeschäftigungen und öffentliche Ämter
 1 Die vollzeitlich und teilzeitlich tätigen Richterinnen und Richter des Obergerichts dürfen
@@ -1172,8 +1173,8 @@ Nebenberuflich tätige Gerichtspersonen haben für ihre richterliche Arbeit Ansp
 Entschädigung durch den Kanton. Der Regierungsrat regelt das Nähere durch eine Verordnung.
 V. Übergangs- und Schlussbestimmungen
 Art. 110
-
 Übergangsbestimmung
+
 1 Anlässlich der Inkraftsetzung der neuen Bestimmungen über die Wahl der Regierungsstatthalterinnen
 
 und Regierungsstatthalter, der Gerichtspräsidentinnen und Gerichtspräsidenten, der Kreisrichterinnen und
@@ -1223,9 +1224,9 @@ Richteramtes im Amtsbezirk Niedersimmental (BSG 152.373.01),
 Richteramtes im Amtsbezirk Seftigen (BSG 152.373.61),
 13. Dekret vom 23. Februar 1949 betreffend die Organisation des Regierungsstatthalter- und
 Richteramtes im Amtsbezirk Signau (BSG 152.373.71),
-
 14. Dekret vom 5. März 1951 betreffend die Organisation des Regierungsstatthalter- und
 Richteramtes im Amtsbezirk Trachselwald (BSG 152.373.91),
+
 15. Dekret vom 16. November 1949 betreffend die Organisation des Regierungsstatthalter- und
 Richteramtes im Amtsbezirk Wangen (BSG 152.374.01),
 16. Dekret vom 3. Mai 1983 betreffend die Organisation der Gerichtsschreiberei und des
@@ -1273,9 +1274,9 @@ Interlaken (BSG 165.231.1),
 Konolfingen (BSG 165.241),
 39. Reglement vom 20. Januar 1967 über die Verrichtungen der Gerichtspräsidenten im Amtsbezirk
 Konolfingen (BSG 165.241.1),
-
 40. Dekret vom 4. September 1956 über die Organisation der Gerichtsbehörden im Amtsbezirk
 Münster (BSG 165.271),
+
 41. Règlement du 1erjuin 1961 sur les attributions des présidents du tribunal du district de Moutier
 (BSG 165.271.1),
 42. Dekret vom 9. November 1971 über die Organisation der Gerichtsbehörden im Amtsbezirk Nidau
@@ -1325,9 +1326,9 @@ Betreibungs- und Konkursamtes im Amtsbezirk Nidau (BSG 282.222.9),
 (Weibel) (BSG 282.311),
 64. Dekret vom 19. September 1967 betreffend die Organisation des Betreibungsamtes und des
 Konkursamtes des Amtsbezirkes Bern (BSG 282.813.1),
-
 65. Beschluss der Justizdirektion vom 8. August 1974 über die Organisation der Betreibungs- und
 Konkursämter der Amtsbezirke Bern, Biel, Burgdorf und Thun (BSG 282.813.2).
+
 Art. 113
 Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
@@ -1365,5 +1366,9 @@ BAG 00–121, in Kraft am 1. 1. 2001
 BAG 03–43, in Kraft am 1. 8. 2003
 16.9.2004 G
 Personalgesetz, BAG 05–45 (Art. 117), in Kraft am 1. 7. 2005
+8.9.2005 G
+BAG 06–39, in Kraft am 1. 1. 2007
 22.11.2005 G
 Notariatsgesetz, BAG 06–40 (Art. 63), in Kraft am 1. 7. 2006
+28.3.2006 G
+Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
