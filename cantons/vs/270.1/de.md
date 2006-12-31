@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "270.1"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2002-06-01"
-source: "https://www.lexfind.ch/tolv/93726/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/93727/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18627"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ format: "pdf"
 
 Zivilprozessordnung
 vom 24. März 1998
+_______________________________________________________________
 
 Der Grosse Rat des Kantons Wallis
 eingesehen den Artikel 64 der Bundesverfassung;
@@ -44,7 +45,7 @@ Jede im vorliegenden Gesetz benutzte Bezeichnung einer Person, eines Status,
 einer Funktion oder eines Berufes wird für Frau und Mann im gleichen Sinne
 verwendet.
 
-2. Ka pitel: Zuständigkeit
+2. Kapitel: Zuständigkeit
 1. Örtliche Zuständigkeit
 Art. 3
 Ordentlicher Gerichtsstand
@@ -113,7 +114,7 @@ Gerichtsstand bei unerlaubten Handlungen
 1
 Klagen aus unerlaubter Handlung können am Ort der Tat oder des Erfolgseintritts erhoben werden.
 2
-Ist die unerlaubte Handlung an einem anderen Ort als am Wohnsitz der beklagt en Partei Gegenstand eines Strafverfahrens, so können die Ansprüche
+Ist die unerlaubte Handlung an einem anderen Ort als am Wohnsitz der beklagten Partei Gegenstand eines Strafverfahrens, so können die Ansprüche
 beim Strafrichter geltend gemacht werden, wenn und soweit das kantonale
 Recht oder das Bundesrecht die Adhäsionsklage zulässt.
 Art. 13
@@ -138,7 +139,7 @@ einer Partei, die Lage einer Liegenschaft oder der vertraglich vereinbarte Erfü
 Art. 14
 A. Materie
 Der Richter prüft von Amtes wegen seine sachliche Zuständigkeit.
-Art. 15
+Art. 153
 B. Streitwert: 1. Im Allgemeinen
 1
 Der Streitwert, welcher die Zuständigkeit der Urteilsbehörde begründet, wird
@@ -160,8 +161,13 @@ Antwort der Streitwert vermehrt wird. Im Falle einer Verminderung ändert die
 Zuständigkeit, wenn dieselbe wenigstens fünf Tage vor den Verhandlungen
 dem Richter zur Kenntnis gebracht wird.
 5
-Für die Zulässigkeit von Rechtsmitteln bestimmt sich der Streitwert nach den
-letzten Rechtsbegehren vor erster Instanz.
+Der Streitwert für die Zulässigkeit von Beschwerden bestimmt sich wie
+folgt:
+a) bei Beschwerde gegen ein Endurteil nach den Begehren, die vor der Vorinstanz streitig geblieben sind;
+b) bei Beschwerde gegen ein Teilurteil nach den gesamten Begehren, die vor
+der Instanz streitig waren, welche das Teilurteil getroffen hat;
+c) bei Beschwerde gegen einen Vor- oder Zwischenentscheid nach den Begehren, die vor der Instanz streitig sind, bei welcher die Hauptsache hängig
+ist.
 Art. 16
 2. Klagehäufung - Widerklage
 1
@@ -195,23 +201,27 @@ Art. 19
 5. Sicherstellung und Pfandrechte
 Bei Streitigkeiten, welche die Sicherstellung einer Forderung oder Pfandrechte zum Gegenstand haben, ist der Betrag der Forderung oder, wenn das Pfand
 einen geringeren Wert hat, dieser als Streitwert anzunehmen.
-Art. 20
+
+270.1
+-5Art. 20
 6. Attraktionsprinzip
 1
 Wenn eine zivile Streitigkeit mehrere Gegenstände betrifft, welche nicht in
 der Zuständigkeit derselben Behörde liegen, beurteilt der in der Hauptsache
 zuständige Richter die gesamte Streitsache. Im Falle einer geldwerten Zivilstreitigkeit bestimmt grundsätzlich der Streitwert die Hauptsache; in den anderen Fällen wird die Hauptsache durch die in Frage stehenden Interessen bestimmt.
-
-270.1
--52
-
+2
 Das Attraktionsprinzip gilt in gleicher Weise für die Widerklage.
-Wenn das Gesetz für eines der Begehren ein spezielles Verfahren vorschreibt, so ist dieses Verfahren für die gesamte Streitsache anwendbar.
 3
+Wenn das Gesetz für eines der Begehren ein spezielles Verfahren vorschreibt, so ist dieses Verfahren für die gesamte Streitsache anwendbar.
+Art. 213
+Art der Urteile
+1
+Endgültige Urteile im Sinne des vorliegenden Gesetzes sind Urteile des Gemeinderichters oder des Bezirksrichters, welche ausschliesslich mit Nichtigkeitsklage anfechtbar sind.
+2
+Erstinstanzliche Urteile im Sinne des vorliegenden Gesetzes sind Teil-, Vorund Endurteile, welche mit Berufung anfechtbar sind.
 
 3. Gerichtsbehörden
-Art. 21
-A. Behörden: 1. Gemeinderichter
+Art. 21bis3 A. Behörden: 1. Gemeinderichter
 1
 Der Gemeinderichter schreitet zum Vermittlungsversuch unter Vorbehalt der
 Kompetenzen des Bezirksrichters.
@@ -219,7 +229,7 @@ Kompetenzen des Bezirksrichters.
 Er ist mit der Instruktion und endgültigen Entscheidung der zivilrechtlichen
 Streitigkeiten betraut, deren Wert 5000 Franken nicht übersteigt, sowie mit
 der Erledigung aller diesbezügl ichen Zwischenfragen.
-Art. 22
+Art. 223
 2. Bezirksrichter
 1
 Die Ehescheidungs- und Trennungsklagen unterliegen einem vorgängigen
@@ -230,43 +240,43 @@ in der Zuständigkeit des Gemeinderichters liegen. Er instruiert jene, die in
 seine Zuständigkeit fallen und jene, über die das Kantonsgericht als einzige
 Urteilsinstanz entscheidet, ausser jenen, welche in Artikel 23, Absatz 1, Buchstabe c vorgesehen sind.
 3
-Er entscheidet endgültig alle Zwischenfragen, die sich im Verlaufe des in
-Absatz 2 erwähnten Instruktionsverfahrens ergeben, und befindet über die
-geldwerten, privatrechtlichen Streitigkeiten des Bundesrechts, welche nicht in
-der Zuständigkeit des Gemeinderichters liegen, sofern diese nicht mit Berufung beim Bundesgericht angefochten werden können.
+Er entscheidet in erster Instanz:
+a) über Streitigkeiten, die das Familienrecht betreffen;
+b) über geldwerte Streitigkeiten, die nicht in der Zuständigkeit des Gemeinderichters liegen und dem summarischen oder dem beschleunigten Verfahren
+unterliegen, deren Streitwert mindestens 8000 Franken beträgt.
 4
-Er entscheidet in erster Instanz die privatrechtlichen Streitigkeiten, welche
-nicht bundesrechtlicher Natur sind und nicht in der Zuständigkeit des Gemeinderichters liegen sowie jene, die das Familienrecht betreffen.
-5
+Er entscheidet endgültig:
+a) über geldwerte Streitigkeiten, die dem summarischen oder dem beschleunigten Verfahren unterliegen, deren Streitwert 5000 Franken übersteigt und
+8000 Franken nicht erreicht;
+b) über Zwischenfragen, die sich bei der Instruktion der in seiner Zuständigkeit liegenden Fälle ergeben.
+
+270.1
+-65
+
 Er entscheidet in letzter kantonaler Instanz über Nichtigkeitsklagen gegen
 Urteile der Gemeinderichter.
 6
 Er ist Aufsichtsbehörde über die Gemeinderichter.
 7
-Er urteilt über geldwerte Streitigkeiten, die nicht in der Zuständigkeit des
-Gemeinderichters liegen und die dem summarischen Verfahren oder dem beschleunigten Verfahren unterliegen. Er entscheidet in erster Instanz, wenn die
-Berufung ans Bundesgericht zulässig ist. In den anderen Fällen entscheidet er
-endgültig.
+Aufgehoben.
 8
 Er hat die Befugnisse, welche ihm das Gesetz betreffend die Einführung des
 Schuldbetreibungs- und Konkursgesetzes gewährt, und entscheidet über Fälle,
 die ihm durch das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 zugewiesen sind.
-Art. 23 3. Kantonsgericht
+Art. 233 3. Kantonsgericht
 1
 Das Kantonsgericht entscheidet als einzige Instanz:
 a) über nicht geldwerte Streitigkeiten, mit Ausnahme von Fällen betreffend
 das Familienrecht;
-
-270.1
--6b) über geldwerte Streitigkeiten, sofern der Streitwert die Berufung ans Bundesgericht zulässt; ausge nommen sind die in Artikel 22 Absätze 7 und 8
-dieses Gesetzes genannten Fälle;
+b) über geldwerte Streitigkeiten des Bundesrechts, deren Streitwert 8000
+Franken oder mehr beträgt ;
 c) diejenigen Fälle, für welche das Bundesrecht eine einzige kantonale Instanz vorsieht.
 2
 Als Berufungsinstanz entscheidet es über Vor-, Teil- und endgültige Urteile
 des erstinstanzlichen Bezirksrichters.
 3
-Es befindet über Nichtigkeitsklagen gegen die Urteile der Bezirksrichter.
+Es befindet über Nichtigkeitsklagen gegen die endgültigen Urteile der Bezirksrichter.
 4
 Ein delegierter Richter des Kantonsgerichtes untersucht die in Absatz 1
 Buchstabe c betreffenden Fälle.
@@ -291,8 +301,10 @@ gerader Linie sowie bis und mit zum vierten Grad der Seitenlinie; ferner
 wenn er oder eine dieser Personen mit einer Rückgriffsklage zu rechnen
 hat;
 b) wenn eine Sache eine Person interessiert, die unter seiner Obhut steht oder
-deren Vormund, Beirat, Beistand er ist, bzw. bei Streitsachen einer juristischen Person oder Gesellschaft, deren Verwaltung er inne hat;
-c) wenn er früher in der gleichen Angelegenheit als Richter oder Gerichtsschreiber einer unteren Instanz ein Sachurteil gefällt hat oder als Anwalt,
+deren Vormund, Beirat, Beistand er ist, bzw. bei Streitsachen einer juristischen Person oder Gesellschaft, deren Verwaltung er innehat;
+
+270.1
+-7c) wenn er früher in der gleichen Angelegenheit als Richter oder Gerichtsschreiber einer unteren Instanz ein Sachurteil gefällt hat oder als Anwalt,
 Rechtsbeistand, Zeuge, Sachverständiger, Schiedsrichter, Geschäftsführer
 oder Bevollmächtigter gehandelt hat;
 d) wenn seine Verwandten oder Verschwägerten bis und mit dem zweiten
@@ -303,9 +315,7 @@ Der Richter oder Schreiber kann abgelehnt werden oder selbst seinen Ausstand bea
 a) wenn er selbst oder eine in Artikel 25 bezeichnete Person vom Ausgang
 des hängigen Rechtsstreits nicht ganz unerhebliche Vor- oder Nachteile zu
 erwarten hat;
-
-270.1
--7b) in Sachen einer juristischen Person, deren Mitglied er ist, mit Ausnahme
+b) in Sachen einer juristischen Person, deren Mitglied er ist, mit Ausnahme
 des Staates und der Gemeinden;
 c) wenn er zu einer Partei im Verhältnis besonderer Freundschaft, bzw.
 Feindschaft steht oder ein besonderes Pflicht- bzw. Abhängigkeitsverhältnis vorliegt;
@@ -337,7 +347,10 @@ Der Gesuchsteller hat sein Begehren schriftlich zu begründen, durch Urkunden, b
 Tatsachen glaubhaft zu machen. Wenn ihm dies nicht möglich ist, kann er sich
 auf die gewissenhafte Erklärung des Richters oder Schreibers berufen. Aus
 zureichenden Gründen können weitere Beweise erhoben werden.
-2
+
+270.1
+-82
+
 Verlangt der Richter oder Schreiber selbst den Ausstand, darf er ihm auf
 seine gewissenhafte Erklärung hin, dass ein Ausstandsgrund vorliege, nicht
 verweigert werden.
@@ -349,9 +362,7 @@ Schreibers entscheidet endgültig, in einem Zwischenverfahren:
 a) der Bezirksrichter, wenn das Begehren gegen den Gemeinderichter oder
 dessen Gerichtsschreiber ge richtet ist;
 b) der Präsident des Kantonsgerichtes, wenn es den Bezirksrichter oder dessen Gerichtsschreiber betrifft;
-
-270.1
--8c) die befasste Abteilung, welche sich aus drei Richtern zusammensetzt,
+c) die befasste Abteilung, welche sich aus drei Richtern zusammensetzt,
 wenn es gegen einen Kantonsrichter oder seinen Schreiber gerichtet ist.
 2
 Der betroffene Richter oder Schreiber wohnt der Verhandlung über seinen
@@ -370,7 +381,7 @@ Handlungen ebenfalls angefochten werden.
 Die Kosten der nichtigen oder angefochtenen Handlungen werden vom Fiskus getragen, unter Vorbehalt der selbstverschuldeten Verspätung der Partei,
 welche den Ausstand verlangt.
 
-3. Kapitel : Parteien
+3. Kapitel: Parteien
 1. Prozessfähigkeit und Vertretung
 Art. 32
 A. Prozessfähigkeit
@@ -391,7 +402,9 @@ Art. 34
 2. Unfähigkeit der Partei
 1
 Findet der Richter, dass eine Partei nicht in der Lage ist, den Prozess selbst
-mit der erforderlichen Klarheit und in der vorgeschriebenen Form zu führen,
+
+270.1
+-9mit der erforderlichen Klarheit und in der vorgeschriebenen Form zu führen,
 kann er sie auffordern, sich durch eine handlungsfähige Person im Sinne des
 Gesetzes über den Anwaltsberuf vertreten zu lassen.
 2
@@ -400,9 +413,7 @@ geleistet, so kann gegen sie wie gegen einen Säumigen vorgegangen werden.
 Art. 35
 3. Gesetzlicher Vertreter
 Bei Prozessunfähigkeit muss ein gesetzlicher Vertreter für die Partei handeln.
-
-270.1
--9Art. 36
+Art. 36
 4. Schriftliche Vollmacht
 1
 Wer ausser als gesetzlicher oder statutarischer Vertreter für einen anderen
@@ -411,7 +422,7 @@ vor Gericht handelt, bedarf hierzu einer schriftlichen Vollmacht.
 Die schriftliche Vollmacht kann vorübergehend durch den Besitz des Aktenheftes, durch jeden anderen Beleg oder durch Aufnahme im Verhandlungsprotokoll ersetzt werden.
 3
 In diesen Fällen oder bei mangelhafter Vollmacht hat der Richter von Amtes
-wegen oder auf Begehren der Gegenpartei eine gesetzeskonforme Vollmacht
+wegen oder auf Begehren der Gegenpartei eine gesetzeskonforme Vo llmacht
 zu verlangen. Wird diese innerhalb einer vom Richter anzusetzenden Frist
 nicht beigebracht, so fällt die Ermächtigung dahin. Während dieser Frist läuft
 der Prozess, unter Vorbehalt eines gegenteiligen Entscheids des Richters, weiter.
@@ -439,7 +450,10 @@ ergehende Urteil gegen sich gelten zu lassen. Er erhält in diesem Fall nur das
 Urteil zugestellt, in welchem er getrennt aufgeführt wird, mit dem Vermerk,
 dass er am Verfahren nicht teilgenommen hat, aber durch das Urteil gebunden
 ist.
-3
+
+270.1
+- 10 3
+
 Rechtzeitige Prozesshandlungen eines Streitgenossen, ausgenommen Rechtsmittelerklärungen, wirken auch für säumige Streitgenossen.
 Art. 40
 Einfache Streitgenossenschaft
@@ -453,9 +467,7 @@ Aus zureichenden Gründen darf das Gericht jedoch den Rechtsstreit jederzeit
 in mehrere Prozesse trennen oder getrennt eingereichte Klagen vereinigen.
 3
 Gegen diesen Entscheid ist die Nichtigkeitsklage zulässig.
-
-270.1
-- 10 Art. 41
+Art. 41
 Internes Verhältnis
 1
 Auf Gesuch eines Streitgenossen kann der Richter die interne Aufteilung der
@@ -492,7 +504,10 @@ Art. 44
 Wer ein rechtliches Interesse daran glaubhaft macht, dass in einem zwischen
 anderen Personen rechtshängigen Prozess die eine Partei obsiegt, kann sich ihr
 als Nebenintervenient anschliessen.
-2
+
+270.1
+- 11 2
+
 Die Nebenintervention ist bis zur Erledigung der kantonalen Rechtsmittel
 zulässig.
 Art. 45
@@ -507,9 +522,7 @@ Art. 46
 c) Entscheid über die Zulässigkeit
 Der Entscheid des Richters über die Zulässigkeit der Nebenintervention ergeht
 in einem Zwischenverfahren.
-
-270.1
-- 11 Art. 47
+Art. 47
 d) Wirkungen
 1
 Der Nebenintervenient muss die Sache in derjenigen Lage annehmen und
@@ -546,7 +559,9 @@ Art. 51
 Im Weigerungsfall ist der Streitberufene berechtigt, dem Prozess als Nebenintervenient beizutreten, ohne dass er ein Interesse am Prozessausgang darzutun
 hat. Dabei ist es Sache des Streitverkünders, ihn über den Stand des Prozesses
 zu unterrichten.
-Art. 52
+
+270.1
+- 12 Art. 52
 b) im Falle der Annahme
 1
 Im Falle der Annahme durch den Streitberufenen kann ihm der Streitverkünder den Prozess überlassen; der Streitberufene prozessiert auf seine Kosten.
@@ -562,9 +577,7 @@ C. Aufforderung zur Teilnahme am Prozess: 1. Grundsätze
 Es handelt sich um eine Aufforderung zur Teilnahme am Prozess, wenn eine
 Partei ein direktes Interesse hat, einen Dritten zum Eintritt ins Verfahren zu
 zwingen:
-
-270.1
-- 12 a) sei es, dass ihr für den Fall des Unterliegens ein Regress- oder Schadenersatzanspruch gegen ihn zusteht;
+a) sei es, dass ihr für den Fall des Unterliegens ein Regress- oder Schadenersatzanspruch gegen ihn zusteht;
 b) sei es, dass sie beabsichtigt, ihm ein Urteil entgegen zu halten;
 c) sei es schliesslich, dass sie gegen ihn mit dem Gegenstand des Verfahrens
 zusammenhängende Ansprüche geltend macht.
@@ -598,7 +611,10 @@ kantonalen Gerichten zu beurteilen sind, so ist örtlich der mit der ursprüngli
 Art. 57
 A. Bevormundung und Tod
 1
-Wird während des Prozesses die Bevormundung einer Person verlangt, ordnet der Richter die Einstellung des Prozesses an, bis über die Bevormundung
+Wird während des Prozesses die Bevormundung einer Person verlangt, ord-
+
+270.1
+- 13 net der Richter die Einstellung des Prozesses an, bis über die Bevormundung
 entschieden ist.
 2
 Stirbt eine Partei während des Prozesses, so nehmen die Erben deren Stellung im Verfahren ein. Das Verfahren wird eingestellt, solange die Erben berechtigt sind, die Erbschaft auszuschlagen. Im Falle der amtlichen Erbschaftsverwaltung wird das Verfahren wieder aufgenommen, sobald der amtliche
@@ -609,9 +625,7 @@ Art. 58
 B. Konkurs
 Gerät eine Partei während des Prozesses in Konkurs oder in amtliche Liquidation der Erbschaft, ist das Verfahren gemäss Artikel 207 SchKG einzustellen,
 bis die Erklärung über die Weiterführung des Prozesses erfolgt ist.
-
-270.1
-- 13 Art. 59
+Art. 59
 
 C. Veräusserung des Streitobjektes:
 1. Parteiwechsel aus zwingendem Recht
@@ -644,7 +658,9 @@ Die am Prozess beteiligten Personen und Parteien sowie ihre Vertreter haben
 sich im schriftlichen oder mündlichen Verkehr anständig und korrekt zur verhalten.
 4
 Verstösse gegen diese Pflichten werden vom Richter durch Verweis oder
-Ordnungsbusse bis zu 5'000 Franken geahndet. Im Wiederholungsfalle kann
+
+270.1
+- 14 Ordnungsbusse bis zu 5'000 Franken geahndet. Im Wiederholungsfalle kann
 der Fehlbare zudem aus der Sitzung gewiesen werden.
 Art. 63
 Prozessleitung
@@ -662,9 +678,7 @@ und seine Anordnungen befolgt werden.
 5
 Wird das Verfahren auf unbestimmte Dauer eingestellt und hängt dessen
 Wiederaufnahme einzig von der Initiative der Parteien ab, so fordert sie der
-
-270.1
-- 14 Richter nach 12 Monaten Einstellungsdauer auf, das Verfahren fortzusetzen,
+Richter nach 12 Monaten Einstellungsdauer auf, das Verfahren fortzusetzen,
 unter Androhung, dass im Weigerungsfall das Verfahren hinfällig werde. Das
 hinfällige Verfahren wird vom Geschäftsverzeichnis gestrichen; unter Vorbehalt gegenteiliger Bestimmungen des Bundesrechts bewirkt das hinfällige
 Verfahren nicht den Untergang der Parteirechte.
@@ -697,7 +711,9 @@ Parteien.
 4
 Im summarischen oder beschleunigten Verfahren ist die Suspendierung nur
 für eine begrenzte Zeit zulässig.
-Art. 66
+
+270.1
+- 15 Art. 66
 Behauptungspflicht und Rechtsbegehren
 1
 Die Parteien müssen dem Richter den Sachverhalt des Rechtsstreites darlegen. Unter Vorbehalt der Offizialmaxime werden im Verfahren nur die behaupteten Tatsachen berücksichtigt.
@@ -713,9 +729,7 @@ kann dies an ihrer Stelle auch selber tun mittels geeigneter Fragen.
 4
 Der Richter kann jedoch berücksichtigen:
 a) notorische, nicht spezielle auf den Fall bezogene Tatsachen;
-
-270.1
-- 15 b) offenkundige Tatsachen, welche von den Parteien stillschweigend anerkannt und aus Unachtsamkeiten nicht vorgebracht wurden;
+b) offenkundige Tatsachen, welche von den Parteien stillschweigend anerkannt und aus Unachtsamkeiten nicht vorgebracht wurden;
 c) aus einem schriftlichen Gutachten hervorgehende Tatsachen.
 5
 Abgesehen von gegenteiligen, gesetzlichen Bestimmungen ist der Richter an
@@ -745,7 +759,10 @@ Der Richter kann in jeder Lage des Handels von Amtes wegen oder auf Begehren die
 2
 Der Richter kann von Amtes wegen oder auf Gesuch der Parteien die Klageverbindung ablehnen oder später zu jedem Verfahrenszeitpunkt die Trennung
 anordnen, wenn sich dadurch eine übermässige Erschwerung oder Verlängerung des Verfahrens ergibt.
-3
+
+270.1
+- 16 3
+
 Das Zwischenverfahren ist anwendbar; die Annahme der Klageverbindung
 und die Weigerung zur Trennung sind mit Nichtigkeitsklage anfechtbar.
 Art. 70
@@ -762,9 +779,7 @@ Prinzip der Öffentlichkeit
 Die Verhandlungen sind öffentlich, Bild- und Tonaufnahmen aber grundsätzlich unzulässig.
 2
 Der Ausschluss der Öffentlichkeit kann angeordnet werden:
-
-270.1
-- 16 a) wenn eine Gefährdung der öffentlichen Sicherheit und Ordnung oder von
+a) wenn eine Gefährdung der öffentlichen Sicherheit und Ordnung oder von
 Sitte und Anstand zu befürchten ist;
 b) wenn schutzwürdige Interessen eines Beteiligten es erfordern.
 Art. 72
@@ -795,7 +810,9 @@ oder Zustimmung der Gegenpartei zu deren Nachteil verändert werden. Vorbehalten
 3
 Die Rückziehung einer Klage wegen fehlerhafter Einleitung zum Zweck der
 Verbesserung und bei gleichzeitiger Wiedereinreichung hebt die Rechtshängigkeit nicht auf.
-Art. 75
+
+270.1
+- 17 Art. 75
 Änderung der Klage oder Widerklage
 1
 Der Kläger kann in einem rechtshängigen Prozess eine andere oder weitere
@@ -806,9 +823,6 @@ sie die Rechtsstellung des Beklagten wesentlich beeinträchtigt oder das Verfahr
 3
 Hat die Änderung einen Wechsel der Zuständigkeit zur Folge, wird der
 Rechtshandel von Amtes wegen an den zuständigen Richter gewiesen.
-
-270.1
-- 17 -
 
 3. Mitteilungen, Vorladungen, Zustellungen, Fristen
 Art. 76
@@ -850,7 +864,9 @@ e) für die Parteien der Zweck der Verhandlung;
 f) das Datum der Ausstellung.
 2
 Die Vorladung wird vom Richter oder einem Gerichtsschreiber unterzeichnet.
-Art. 79
+
+270.1
+- 18 Art. 79
 3. Vorladungsfrist
 1
 Der Richter lädt die Parteien unverzüglich vor.
@@ -863,10 +879,7 @@ C. Zustellungen: 1. Allgemeines
 1
 Hat die Partei einen ermächtigten Vertreter, wird die Vorladung oder die
 richterliche Verfügung diesem zugestellt. Soll die Partei persönlich erscheinen, ist auch ihr eine Vorladung zuzustellen.
-
-270.1
-- 18 2
-
+2
 Die Zustellung gilt als vollzogen, wenn der Empfang schuldhaft verhindert
 wird.
 Art. 81
@@ -903,16 +916,17 @@ Wo solche fehlen, erfolgt die Zustellung auf diplomatischem Wege.
 Art. 85
 b) Zustellungsdomizil
 1
-Parteien, die im Ausland wohnen, haben in der Schweiz ein Zustellungsdomizil zu bezeichnen, wo sämtliche Zustellungen erfolgen können.
+Parteien, die im Ausland wohnen, haben in der Schweiz ein Zustellungs-
+
+270.1
+- 19 domizil zu bezeichnen, wo sämtliche Zustellungen erfolgen können.
 2
 Zustellungen an Parteien, die dieser Auflage nicht Folge leisten, können unterbleiben oder durch Publikation im Amtsblatt erfolgen.
 Art. 86
 6. Besondere Zustellung
 Bleibt der Wohnsitz oder Aufenthaltsort trotz sachdienlicher Nachforschungen unbekannt, oder ist eine im Ausland nötige Zustellung undurchführbar,
 erfolgt sie durch Veröffentlichung im kantonalen Amtsblatt.
-
-270.1
-- 19 Art. 87
+Art. 87
 7. Beweis der Zustellung
 Der Beweis erfolgter Zustellung wird namentlich erbracht:
 a) bei Zustellung mit eingeschriebener Sendung durch die postamtliche Erklärung auf dem Nachweis schein bzw. bei Sendungen mit Rückschein durch
@@ -950,7 +964,9 @@ Ist eine Frist nach Monaten bestimmt, läuft sie an demjenigen Tag des letzten M
 wenn dieser Tag im letzten Monat fehlt, am letzten Tag dieses Monats.
 3
 Samstage, Sonntage und anerkannte Feiertage zählen für die Berechnung des
-Beginns und Ablaufs der Frist. Fällt der letzte Tag der Frist jedoch auf einen
+
+270.1
+- 20 Beginns und Ablaufs der Frist. Fällt der letzte Tag der Frist jedoch auf einen
 dieser Tage, wird der Ablauf auf den nächsten Werktag verschoben.
 Art. 92
 b) Rechtzeitige Handlung
@@ -960,10 +976,7 @@ vorgenommen wird.
 2
 Schriftliche Eingaben und Zahlungen bei einer schweizerischen Post, an eine
 diplomatische oder konsularische Schweizer Vertretung oder an die Bestimmungsstelle am letzten Tag der Frist, gelten als rechtzeitig erfolgt.
-
-270.1
-- 20 3
-
+3
 Eingaben und Zahlungen, die zwar innerhalb der Frist erfolgten, aus Irrtum
 aber an eine unrichtige Gerichts- oder Verwaltungsstelle gerichtet waren, gelten als rechtzeitig eingegangen; die Weiterleitung an die zuständige Instanz
 ergeht von Amtes wegen.
@@ -1003,6 +1016,9 @@ Für den Entscheid gilt das Zwischenverfahren.
 Bei Wiederherstellung der Frist befindet der Richter über die Gültigkeit der
 Prozesshandlungen, die seit dem Eintritt des Hindernisses erfolgten.
 
+270.1
+- 21 -
+
 4. Säumnisverfahren
 Art. 97
 A. Allgemeines: 1. Androhung von Säumnisfolgen
@@ -1011,9 +1027,7 @@ Der Richter droht die Säumnisfolgen an.
 2
 Wo das Gesetz die Folgen der Versäumnis einer Frist oder Verhandlung
 nicht festsetzt, bestimmt sie der Richter. Die Androhung darf nicht weitergehen, als der ordnungsgemässe Fortgang des Prozesses es erfordert.
-
-270.1
-- 21 Art. 98
+Art. 98
 2. Erhebung
 Der Richter kann auf Antrag der säumigen Partei eine Verhandlung neu ansetzen, wenn die Voraussetzungen des Artikels 96 erfüllt sind.
 Art. 99
@@ -1047,7 +1061,9 @@ Wenn eine Partei säumig wird, nachdem die Gegenpartei schon säumig ist,
 oder wenn beide Parteien gleichzeitig säumig werden, erlässt der Richter einen Abschreibungsentscheid und löscht den Handel im Register.
 3
 Vorbehalten bleiben die gesetzlichen Bestimmungen, welche die Offizialmaxime vorsehen.
-Art. 103 C. Spezialfälle: 1. Mandatsverzicht oder Suspendierungsgesuch
+
+270.1
+- 22 Art. 103 C. Spezialfälle: 1. Mandatsverzicht oder Suspendierungsgesuch
 1
 Wenn der Vertreter einer Partei innert der zweiten Säumnisfrist sein Mandat
 niederlegt, muss der Richter diese suspendieren und nötigenfalls das in Artikel
@@ -1056,9 +1072,7 @@ niederlegt, muss der Richter diese suspendieren und nötigenfalls das in Artikel
 Wird innert der zweiten Frist ein Suspendierungsgesuch eingereicht, wirkt
 die Suspendierung selbst dann auf den Zeitpunkt des Gesuches zurück, wenn
 der Richter diese erst nach Ablauf der Frist ausge sprochen hat.
-
-270.1
-- 22 Art. 104 2. Ausbleiben bei der Vorverhandlung
+Art. 104 2. Ausbleiben bei der Vorverhandlung
 1
 Wenn eine Partei der Vorladung zu der Vorverhandlung keine Folge leistet
 und ihre Säumnis nicht rechtfertigen kann, wird sie zu den Sitzungskosten
@@ -1096,7 +1110,10 @@ davon erheben.
 2
 Zu diesem Zweck hat die säumige Partei innert der Frist von zehn Tagen seit
 Zustellung des Urteils oder binnen dreissig Tagen, wenn das Säumnisurteil im
-Amtsblatt veröffentlicht wurde, den Gegner durch Rechtsbot vor den zuständigen Richter zu laden, um die Verfahrenskosten bis zum Beginn der Säumnis, einschliesslich der Kosten der Sitzung für die Erhebung, zu begleichen,
+Amtsblatt veröffentlicht wurde, den Gegner durch Rechtsbot vor den zuständigen Richter zu laden, um die Verfahrenskosten bis zum Beginn der Säum-
+
+270.1
+- 23 nis, einschliesslich der Kosten der Sitzung für die Erhebung, zu begleichen,
 damit ihr die Fortsetzung des Hauptverfahrens gestattet wird. Die Kosten gehen endgültig zu Lasten der säumigen Partei; nur die nachfolgenden Kosten
 folgen dem Ausgang des Sachurteils.
 3
@@ -1104,9 +1121,7 @@ Erscheint die Partei, welche die Aufhebung des Säumnisurteils verlangt, bei
 dieser Sitzung nicht, erwächst das Urteil in Rechtskraft, wobei die Kosten der
 Erhebungssitzung der säumigen Partei auferlegt werden; vorbehalten bleibt
 der Artikel 98.
-
-270.1
-- 23 Art. 109 2. Folgen der Erhebung
+Art. 109 2. Folgen der Erhebung
 Ist das Erhebungsgesuch vom Richter als begründet erklärt worden, fällt das
 Säumnisurteil dahin und der Rechtsstreit wird in der Lage wieder aufgenommen, in der er sich befand, als die zweite Säumnis eingetreten war.
 Art. 110 3. Endgültiges Säumnisurteil
@@ -1135,7 +1150,11 @@ endgültig vom Gesuchsteller zu tragen.
 4
 Die in Anwendung des Artikels 113 ZGB eingereichten Scheidungs- und
 Trennungsklagen können dem vorgängigen Vermittlungsverfahren nicht unterworfen werden.
-Art. 1131 2. Ausnahmen vom Vermittlungsversuch
+
+270.1
+- 24 1
+
+Art. 113 2. Ausnahmen vom Vermittlungsversuch
 1
 Dem Vermittlungsversuch unterliegen nicht:
 a) Klagen über Personenstand und familienrechtliche Verhältnisse (Art. 42,
@@ -1144,9 +1163,7 @@ Scheidungs- und Trennungsklagen auf einseitiges Begehren;
 b) Widerklagen und Prozesse betreffend Hauptintervention, Streitverkündung
 und die Aufforderung zur Teilnahme am Prozess;
 c) Klagen auf Grundbuchberichtigung (Art. 977 ZGB);
-
-270.1
-- 24 d) Angelegenheiten aus dem SchKG in folgenden Fällen: Aberkennungsklage
+d) Angelegenheiten aus dem SchKG in folgenden Fällen: Aberkennungsklage
 (Art. 83), Widerspruchsklage (Art. 107 bis 109 und 242), Teilnahme an einer Pfändung ohne vorangehende Betreibung für Forderungen aus ehelichen, elterlichen und vormundschaftlichen Verhältnissen (Art. 111), Belastung einer zu versteigernden Liegenschaft (Art. 140), Kollokationsplan
 (Art. 148, 157, 250, 251), Klage des Wechselgläubigers (Art. 186), Arrestaufhebung (Art. 279), Streitigkeit im Bereich des Retentionsrechts (Art.
 284);
@@ -1183,7 +1200,9 @@ dies im Detail, mit Einbezug der Kostenregelung, zu Protokoll genommen und
 durch die Parteien sowie den Versöhnungsrichter unterzeichnet.
 2
 Dieses Protokoll ist vollstreckbar wie ein Urteil.
-Art. 118 4. Nichtvermittlung
+
+270.1
+- 25 Art. 118 4. Nichtvermittlung
 1
 Kommt keine Einigung zustande, wird der gesuchstellenden Partei ein Akt
 der Nichtvermittlung ausge stellt. Dieser Akt der Nichtvermittlung ist während
@@ -1191,10 +1210,7 @@ sechzig Tagen gültig. Der Artikel 73 Absatz 2 ist nicht anwendbar.
 2
 Der Akt der Nichtvermittlung darf nur das Datum der Sitzung, den Namen
 der Parteien, den Gegenstand des Rechtsstreits und die Unterschrift des Richters enthalten.
-
-270.1
-- 25 3
-
+3
 Zudem dürfen die Parteien beim Vermittlungsversuch in laufender Sitzung
 abgegebene Erklärungen und gemachte Vergleichsvorschläge im Prozess
 nicht anrufen.
@@ -1235,16 +1251,16 @@ c) der Kläger kann den Vermittlungsversuch nicht erneuern, bevor er die
 Kosten bezahlt hat, welche aus seinem Nichterscheinen oder dem Umstand, dass er dem Akt der Nichtvermittlung keine rechtzeitige Folge gab,
 erwachsen sind.
 3
-Ausserhalb der im Absatz 1 vorgesehenen Fälle folgen die Kosten und Entschädigungen dem Ausgang des Handels im Hauptverfahren. Der Gesuchsteller muss jedoch in jedem Fall die Kosten des Richters in laufender Sitzung
+Ausserhalb der im Absatz 1 vorgesehenen Fälle folgen die Kosten und Ent-
+
+270.1
+- 26 schädigungen dem Ausgang des Handels im Hauptverfahren. Der Gesuchsteller muss jedoch in jedem Fall die Kosten des Richters in laufender Sitzung
 bevorschussen; unterlässt er dies, wird der Akt der Nichtvermittlung nicht
 ausgehändigt.
 Art. 122 E. Wirkung der Ladung zum Versöhnungsversuch
 1
 Das Gesuch um Ladung zum Vermittlungsversuch bewirkt keine Streithängigkeit.
-
-270.1
-- 26 2
-
+2
 Vorbehalten bleiben die Bestimmungen über den Vermittlungsversuch bei
 Scheidung und Ehetrennungen sowie jene Fälle, für die das Bundesrecht die
 Vermittlung obligatorisch vorsieht.
@@ -1277,14 +1293,14 @@ logischer Numerierung geordnet -, mit denen der Kläger seine Begehren
 begründet, was es der Gegenpartei erlaubt, mit den Ausdrücken "anerkannt", "bestritten" oder "unbekannt" Stellung zu nehmen; jede Tatsachenbehauptung ist für sich getrennt aufzuführen;
 e) die genaue Bezeichnung der Beweismittel nach jeder geltend gemachten
 Tatsache;
-f) die genaue und vom Sachverhalt getrennte Angabe der Rechtsgrundsätze,
+
+270.1
+- 27 f) die genaue und vom Sachverhalt getrennte Angabe der Rechtsgrundsätze,
 auf die sich die Klage stützt;
 g) Datum und Unterschrift des Klägers oder seines Vertreters.
 2
 Der für den Richter bestimmten Klageschrift mit Beilagen ist für alle Parteien oder Streitbeteiligten, soweit sie nicht gemeinsam vertreten sind, eine Ausfertigung beizulegen.
-
-270.1
-- 27 Art. 127 Beilagen zur Klage
+Art. 127 Beilagen zur Klage
 Der Klage sind beizulegen:
 a) Vollmacht des Vertreters des Klägers und seines Anwaltes;
 b) vom Kläger angerufene Urkunden, die sich in seinem Besitze befinden
@@ -1322,15 +1338,16 @@ und 128 sinngemäss Anwendung finden;
 h) Datum und Unterschrift des Beklagten oder seines Vertreters.
 2
 Der Artikel 126 Absatz 2 ist zudem anwendbar.
-3
+
+270.1
+- 28 3
+
 Weist die Klageantwort formelle Mängel auf oder ist diese unklar, so setzt
 der Richter, von Amtes wegen oder auf Gesuch einer Partei, eine Frist zur
 Berichtigung an, mit Androhung der Säumnisfolge für den Beklagten bei Unterlassung.
 Art. 131 Beilagen zur Antwort
 Der Klageantwort sind beizulegen:
-
-270.1
-- 28 a) die Vollmachten des Vertreters des Beklagten und jene seines Anwalts;
+a) die Vollmachten des Vertreters des Beklagten und jene seines Anwalts;
 b) vom Kläger und Beklagten angerufene Urkunden, die sich im Besitz des
 letzteren befinden oder von ihm beigebracht werden können, unter Beilage
 des fortlaufend logisch numerierten Aktenverzeichnisses;
@@ -1372,7 +1389,10 @@ Mehrere Einreden müssen miteinander erhoben werden.
 3
 Die Einrede suspendiert das Verfahren; sie wird in einem Zwischenverfahren
 untersucht und beurteilt.
-4
+
+270.1
+- 29 4
+
 Der Entscheid des Richters über die Prozessvoraussetzungen der Klage ist
 mit Nichtigkeitsklage anfechtbar.
 Art. 135 Prüfung der Zulässigkeit von Amtes wegen
@@ -1380,9 +1400,7 @@ Art. 135 Prüfung der Zulässigkeit von Amtes wegen
 Der Richter muss von Amtes wegen in jedem Stadium des Prozesses und
 selbst als Beschwerdeinstanz die Prozessvoraussetzungen der Klage prüfen,
 auf:
-
-270.1
-- 29 a) die Unzulässigkeit des Rechtsweges (Art. 1);
+a) die Unzulässigkeit des Rechtsweges (Art. 1);
 b) die Verletzung zwingender Regeln der örtlichen Zuständigkeit;
 c) die Verletzung von Regeln der sachlichen Zuständigkeit (Art. 14);
 d) die mangelnde Prozessfähigkeit (Art. 32 Abs. 3);
@@ -1413,16 +1431,16 @@ diesen wieder aufnimmt.
 Art. 139 Vorladung zur Vorverhandlung
 Nach Erledigung vorläufiger Einreden und durchgeführtem Schriftenwechsel
 setzt der Richter unverzüglich den Termin zur Vorverhandlung fest.
-Art. 140 Persönliches Erscheinen: a) Grundsatz
+
+270.1
+- 30 Art. 140 Persönliches Erscheinen: a) Grundsatz
 1
 Ohne vorgängigen gegenteiligen Entscheid des Richters müssen die Parteien
 persönlich zu den Vorverhandlungen erscheinen.
 2
 Wo die besonderen Umstände es rechtfertigen, kann der Richter der durch
 die Partei bezeichneten Person bewilligen, an deren Stelle zu erscheinen.
-
-270.1
-- 30 Art. 141 b) Ausnahme
+Art. 141 b) Ausnahme
 1
 Ist eine Person aus wichtigen Gründen vom persönlichen Erscheinen dispensiert, muss sie ihren Vertreter über den Prozessgegenstand hinreichend unterrichten.
 2
@@ -1464,14 +1482,14 @@ Beweismittel mehr geltend machen.
 Der Richter kann von Amtes wegen, selbst bei der Schlussverhandlung, zur
 Beibringung jener Beweise schreiten, die von den Parteien nicht angerufen
 wurden, wenn es sich aus den Akten ergibt, dass diese Beweise notwendig
-sind, um die behaupteten Tatsachen, auf denen die Rechte und Ansprüche der
+
+270.1
+- 31 sind, um die behaupteten Tatsachen, auf denen die Rechte und Ansprüche der
 Parteien beruhen, vollständig und wahrheitsgetreu festzustellen.
 3
 Der Richter kann auf Antrag einer Partei oder von Amtes wegen die Durchführung von Beweisen verweigern, die ihm nicht erheblich erscheinen, mit
 dem angegebenen Sachverhalt keinen Zusammenhang haben oder eine in keinem Verhältnis stehende Verzögerung des Prozesses zur Folge hätten.
-
-270.1
-- 31 Art. 145bis1 Neue Tatsachen und Beweismittel, neue Rechtsbegehren
+Art. 145bis1 Neue Tatsachen und Beweismittel, neue Rechtsbegehren
 In Scheidungs- und Trennungsklagen werden neue Tatsachen und Beweismittel sowie neue Rechtsbegehren unter den in Artikel 138 ZGB vorgesehenen
 Bedingungen innert der Frist, welche der Richter bei der Vorladung der Parteien zur Schlussverhandlung ansetzt, zugelassen (Art. 205 Abs. 1).
 Art. 146 Einreden gegen Beweise
@@ -1512,17 +1530,19 @@ Wo das Gesetz es nicht anders bestimmt, hat jede Partei das Vorhandensein
 einer behaupteten Tatsache zu beweisen, aus der sie ihr Recht ableitet.
 2
 Der Gegenpartei steht der Gegenbeweis offen.
-3
+
+270.1
+- 32 3
+
 Wenn möglich wird er gleichzeitig mit dem Hauptbeweis abgenommen.
+
 Art. 150 Freie Beweiswürdigung
 1
 Der Richter würdigt die Beweise nach freier Überzeugung.
 2
 Er berücksichtigt dabei das Verhalten der Parteien im Prozess, namentlich
 die Verweigerung der Mitwirkung bei der Beweiserhebung.
-
-270.1
-- 32 Art. 151 Geständnis
+Art. 151 Geständnis
 1
 Das Geständnis des gesetzlichen Vertreters, des Bevollmächtigten oder der
 gemäss den Artikeln 140 Absatz 2 und 199 Absatz 3 bezeichneten Person hat
@@ -1557,15 +1577,14 @@ Die Parteien sind berechtigt, der Beweiserhebung beizuwohnen.
 Werden durch die Beweisabnahme schutzwürdige Interessen einer Partei
 oder Dritter gefährdet, namentlich die Wahrung des Geschäftsgeheimnisses,
 ordnet der Richter die zu ihrem Schutze geeigneten Massnahmen an.
-Art. 157 Besondere Abnahme der Beweise
+
+270.1
+- 33 Art. 157 Besondere Abnahme der Beweise
 Wenn es die Umstände gebieten, können die Beweise ausserhalb des Gerichtssitzes durch den Richter oder eine Abordnung des Gerichtes oder auf
 dem Weg der Rechtshilfe erhoben werden.
 Art. 158 Protokoll und Zustellung
 Über alle Beweisverhandlungen ist ein Protokoll zu führen, das den Parteien
 zugestellt wird.
-
-270.1
-- 33 -
 
 4. Vorsorgliche Beweisaufnahme
 Art. 159 Voraussetzungen
@@ -1604,7 +1623,9 @@ den anderen Fällen lädt er diese unverzüglich zu einer Sitzung vor.
 Die Prüfung der Erheblichkeit oder Beweiskraft des durchgeführten Beweises erfolgt erst im Rahmen des Prozesses zur Sache.
 3
 Der Entscheid, mit welchem eine vorsorgliche Beweisaufnahme abgelehnt
-wird, ist mit Nichtigkeitsklage anfechtbar.
+
+270.1
+- 34 wird, ist mit Nichtigkeitsklage anfechtbar.
 Art. 163 Kosten
 1
 Jede Partei leistet den Kostenvorschuss für die von ihr beantragten Prozesshandlungen.
@@ -1614,10 +1635,7 @@ Gewährung einer Parteient schädigung.
 3
 Ist das Hauptverfahren hängig oder erfolgt die Prozesseinleitung später, werden die Kosten und Entschädigungen auf den Haupthandel genommen.
 
-270.1
-- 34 -
-
-3. Kapitel : Beweismittel
+3. Kapitel: Beweismittel
 1. Urkunden
 Art. 164 Einreichungspflicht der Parteien
 1
@@ -1650,7 +1668,10 @@ Richters oder auf Verlangen der Gegenpartei eine Übersetzung einzureichen.
 Art. 167 Vollständigkeit
 1
 Jede Urkunde muss vollständig vorgelegt werden. Bei umfangreichen Urkunden hat der Beweisführer die Beweisstellen genau zu bezeichnen.
-2
+
+270.1
+- 35 2
+
 Bezieht sich eine Urkunde auf andere Dokumente, wie Nebenverträge oder
 Rechnungsbeilagen, sind auch diese einzureichen.
 3
@@ -1660,10 +1681,7 @@ Art. 168 Prüfung der Echtheit
 1
 Wird die Echtheit einer handschriftlich verfassten privaten Urkunde bestritten, kann der Richter den angeblichen Aussteller zu einem Schriftenvergleich
 mit unbestrittenen Schriftstücken anhalten oder ihn zu diesem Zwecke verpflichten, ein Diktat niederzuschreiben.
-
-270.1
-- 35 2
-
+2
 Bei Weigerung einer Partei wird nach Artikel 202, bei Weigerung eines Dritten nach Artikel 189 verfahren.
 3
 Wer die Echtheit oder den Wahrheitsgehalt einer öffentlichen Urkunde bestreitet, kann diesbezüglich ein Strafverfahren beantragen. In diesem Falle
@@ -1699,6 +1717,9 @@ Es wird ein Protokoll der Sitzung und der Feststellungen aufgenommen.
 Diesem werden die Skizzen, die Verzeichnisse, die Kopien und alle anderen
 nützlichen Unterlagen beigelegt.
 
+270.1
+- 36 -
+
 3. Gutachten
 Art. 172 Zweck
 Bedarf es zur Beweiserhebung besonderer Kenntnisse, wird ein Gutachten
@@ -1707,10 +1728,7 @@ Art. 173 Ernennung von Sachverständigen
 1
 Der Richter setzt die Zahl der Sachverständigen fest, die er nach der Natur
 und Bedeutung des Falles bezeichnet. Die Parteien können Vorschläge machen, an die aber der Richter nicht gebunden ist.
-
-270.1
-- 36 2
-
+2
 Die Parteien erhalten Gelegenheit, gegen die Ernennung der Sachverständigen ihre Einwendungen zu erheben. Für die Experten gelten die gleichen
 Ablehnungs- und Ausschliessungsgründe wie für die Magi straten und
 Gerichtsschreiber.
@@ -1744,15 +1762,16 @@ Art. 177 Erhebungen durch den Experten
 Der Richter kann den Sachverständigen ermächtigen, Urkunden beizuziehen
 und Dritte zu befragen. Diese Ermächtigung kann nötigenfalls mit besonderen
 Auflagen verbunden werden. Die Parteien und Dritte sind gehalten, notwendigenfalls bei der Erstellung des Sachverhaltes durch den Experten mitzuwirken, soweit dies von ihnen aufgrund der Umstände verlangt werden kann.
-2
+
+270.1
+- 37 2
+
 Wenn er die Erhebungen durch den Sachverständigen zum Beweis nicht für
 tauglich hält oder sich der Betroffene dem Vorgehen des Sachverständigen
 widersetzt, erhebt er diese Beweise selbst nach den Regeln des Beweisverfahrens.
 3
 Der Experte kann vom Richter eingeladen werden, der Beweiserhebung beizuwohnen.
-
-270.1
-- 37 Art. 178 Abgabe des Gutachtens
+Art. 178 Abgabe des Gutachtens
 1
 Der Sachverständige hat sein Gutachten zu begründen und schriftlich abzugeben. Die detaillierte Rechnung für Kosten und Honorar des Experten ist
 beizulegen.
@@ -1789,17 +1808,16 @@ dies nach den Umständen zugemutet werden darf.
 2
 Bei Verweigerung ohne gesetzlichen Grund kann der Richter Zwang anwenden lassen, insbesondere anordnen, dass die renitente Person zum Zwecke der
 Begutachtung vorgeführt werde.
-Art. 182 Honorar des Experten
+
+270.1
+- 38 Art. 182 Honorar des Experten
 1
 Der Richter verlangt, auf Antrag der Parteien oder von Amtes wegen, vom
 Sachverständigen ein Devis für dessen Kosten und Honorar.
 2
 Er setzt das dem Experten zustehende Honorar fest in Berücksichtigung des
 Devis sowie des Umfangs und der Schwierigkeit der geleisteten Arbeit.
-
-270.1
-- 38 3
-
+3
 Die Höhe des Honorars kann von jeder Partei in einem Zwischenverfahren
 bestritten werden. Der Sachverständige wird im Falle der Bestreitung seines
 Honorars als Partei angehört.
@@ -1837,13 +1855,13 @@ Art. 1862 b) besondere Aussagen
 Verweigert werden können überdies:
 a) Aussagen, die die Ehre des Zeugen gefährden oder ihm zum unmittelbaren
 Nachteil gereichen oder ihn der Strafverfolgung aussetzen;
-b) Aussagen über Amtsgeheimnisse, solange die zuständige Behörde den
+
+270.1
+- 39 b) Aussagen über Amtsgeheimnisse, solange die zuständige Behörde den
 Zeugen nicht zur Aussage ermächtigt. Der Zeuge hat die entsprechende
 Ermächtigung einzuholen; das Gesuch kann auch vom Richter gestellt
 werden. Die zuständige Behörde wägt das öffentliche Interesse und jenes
-
-270.1
-- 39 privater Beteiligter an der Geheimhaltung gegen das Interesse an der
+privater Beteiligter an der Geheimhaltung gegen das Interesse an der
 Wahrheitsfindung im Prozess ab;
 c) Aussagen über Tatsachen, welche dem Zeugen anvertraut wurden oder die
 er wahrgenommen hat in seiner Stellung als Seelsorger, Arzt, Notar oder
@@ -1878,13 +1896,14 @@ Art. 190 Durchführung der Einvernahme
 Zeugen, die im Kanton wohnen, sollen vor dem Richter, bei welchem die
 Streitsache hängig ist, einvernommen werden. Bei ausserkantonalem Wohnsitz können Zeugen vom Richter ihres Wohnortes verhört werden.
 2
-Wird zur Einvernahme die Vermittlung des Richters am Wohnsitz des Zeugen ausserhalb des Kantons erforderlich, müssen die Tatsachen, über die der
+Wird zur Einvernahme die Vermittlung des Richters am Wohnsitz des Zeu-
+
+270.1
+- 40 gen ausserhalb des Kantons erforderlich, müssen die Tatsachen, über die der
 Zeuge zu befragen ist, im Rechtshilfegesuch genau angegeben sein. Das Fragerecht der Parteien ist auch bei Rechtshilfeeinvernahmen gewährleistet.
 3
 Jeder Zeuge wird einzeln in Anwesenheit der Parteien einvernommen. Er
-
-270.1
-- 40 antwortet ohne sich irgendwelcher Aufzeichnungen zu bedienen, ausser bei
+antwortet ohne sich irgendwelcher Aufzeichnungen zu bedienen, ausser bei
 Ermächtigung durch den Richter.
 4
 Der Zeuge, welcher nicht ohne vorgängige Abklärungen antworten kann,
@@ -1922,11 +1941,11 @@ erklärt.
 Art. 193 Gegenstand der Einvernahme
 Der Zeuge wird einvernommen über:
 a) seine Identität, Geburtsdatum, Beruf und Wohnort;
-b) seine persönlichen Beziehungen zu den Parteien sowie über andere Umstände, die einen Einfluss auf seine Glaubwürdigkeit ausüben können;
-c) seine Wahrnehmungen zur Sache; wenn er über spezielle Kenntnisse verfügt, kann er auch als Sachverständiger befragt werden.
 
 270.1
-- 41 Art. 194 Fragerecht und Konfrontation
+- 41 b) seine persönlichen Beziehungen zu den Parteien sowie über andere Umstände, die einen Einfluss auf seine Glaubwürdigkeit ausüben können;
+c) seine Wahrnehmungen zur Sache; wenn er über spezielle Kenntnisse verfügt, kann er auch als Sachverständiger befragt werden.
+Art. 194 Fragerecht und Konfrontation
 1
 Die Parteien sind befugt, Ergänzungs- und Erläuterungsfragen stellen zu
 lassen. Der Richter kann dem Zeugen von sich aus solche Zusatzfragen stellen.
@@ -1961,10 +1980,11 @@ befragen ist.
 3
 Wo die besonderen Umstände es rechtfertigen, kann die im Sinne von Artikel 140 Absatz 2 bezeichnete Person als Partei befragt werden.
 4
-Ist eine Konkursmasse Partei, können Personen, die mit der Konkursverwaltung betraut sind, oder der Gemeinschuldner einvernommen werden.
+Ist eine Konkursmasse Partei, können Personen, die mit der Konkurs-
 
 270.1
-- 42 Art. 200 Verhör auf rogatorischem Weg
+- 42 verwaltung betraut sind, oder der Gemeinschuldner einvernommen werden.
+Art. 200 Verhör auf rogatorischem Weg
 Eine Partei, die nicht im Kanton wohnhaft ist, kann vom Richter ihres Wohnsitzes verhört werden. Der Fragebogen ist dem Rechtshilfebegehren beizulegen und der Gegenpartei soll von der Verhandlung rechtzeitig Kenntnis gegeben werden, damit sie daran teilnehmen kann.
 Art. 201 Verhinderung
 Ist eine Partei aus zureichenden Gründen verhindert, persönlich vor dem Richter zu erscheinen, kann sie an ihrem Aufenthaltsort oder in ihrer Wohnung
@@ -2009,7 +2029,7 @@ Kenntnis davon.
 4
 Der Minderjährige kann weder einen Eid leisten noch ein feierliches Versprechen abgeben, die Wahrheit zu sagen.
 
-4. Kapitel : Schlussverhandlung und Urteil
+4. Kapitel: Schlussverhandlung und Urteil
 Art. 205
 
 A. Schlussverhandlung:
@@ -2117,7 +2137,7 @@ Die Vereinbarung über die Scheidungsfolgen muss im Urteilsdispositiv aufgeführ
 als Beilage zum Urteil, auf welches das Dispositiv ausdrücklich verweist; es
 wird vom Richter unterzeichnet.
 
-5. Kapitel : Rechtsmittel
+5. Kapitel: Rechtsmittel
 1. Berufung
 Art. 2141 Grundsatz
 1
@@ -2228,11 +2248,10 @@ Die Nichtigkeitsklage ist innert 30 Tagen seit Zustellung des Urteils oder
 Entscheids bei der Kassationsbehörde einzureichen.
 2
 Die Rekursfrist gegen Zwischenentscheide beträgt 10 Tage.
-Art. 228 Rüge und Kognitionsbefugnis
+Art. 2283 Rüge und Kognitionsbefugnis
 1
 Die Kassationsbehörde hat volle Kognitionsbefugnis, wenn die Verletzung
-eines verfahrensrechtlichen Grundsatzes gerügt wird oder die Berufung ans
-Bundesgericht zulässig ist und in anderen vom Gesetz vorgesehenen Fällen.
+eines verfahrensrechtlichen Grundsatzes gerügt wird und in anderen vom Gesetz vorgesehenen Fällen.
 2
 Im übrigen kann der Beschwerdeführer nur eine willkürliche tatsächliche
 Feststellung sowie eine Verletzung klaren materiellen Rechts rügen.
@@ -2258,18 +2277,20 @@ Kostenvorschusses, welcher innert 30 Tagen bei der Gerichtskanzlei zu hinterlege
 2
 Wird diese Frist nicht eingehalten, wird eine zweite Frist von 10 Tagen unter
 Verfallstrafe angesetzt.
-Art. 231 Suspensiveffekt
+Art. 2313 Suspensiveffekt
 1
-Die Nichtigkeitsklage hemmt die Rechtskraft und Vollstreckbarkeit des angefochtenen Urteils oder Ent scheids nicht, sofern der Richter auf Ersuchen
-einer Partei keine Suspensivwirkung gewährt. Die Erteilung der aufschiebenden Wirkung kann von einer Sicherheitsleistung abhängig gemacht werden.
+Die Nichtigkeitsklage hat aufschiebende Wirkung, wenn sich die Klage gegen ein Gestaltungsurteil richtet
 2
+In den anderen Fällen hemmt die Nichtigkeitsklage die Rechtskraft und Vollstreckbarkeit des angefochtenen Urteils oder Entscheids nicht, sofern der
+Richter auf Ersuchen einer Partei keine Suspensivwirkung gewährt. Die Erteilung der aufschiebenden Wirkung kann von einer Sicherheitsleistung abhängig gemacht werden.
+3
 Der Richter kann nach Eingang der Beschwerdeschrift auf Ersuchen einer
 Partei diejenigen vorsorglichen Massnahmen treffen, die erforderlich sind, um
-den bestehenden Zustand zu erhalten oder bedrohte rechtliche Interessen sicherzustellen.
+den bestehenden Zustand zu erhalten oder bedrohte rechtliche Interessen si-
 
 270.1
-- 49 3
-
+- 49 cherzustellen.
+4
 Die Kassationsbehörde kann jederzeit vom Richter, der den angefochtenen
 Entscheid gefällt hat, einen schriftlichen Bericht anfordern.
 Art. 232 Behandlung der Nichtigkeitsklage
@@ -2337,7 +2358,7 @@ Fünf Jahre nachdem das angefochtene Urteil in Rechtskraft erwachsen ist,
 kann um die Revision nur noch im Falle der Einwirkung von Verbrechen oder
 Vergehen nachgesucht werden.
 Art. 239 Form
-Das Revisionsgesuch ist :
+Das Revisionsgesuch ist:
 a) schriftlich einzureichen;
 b) es muss die genaue Bezeichnung des angefochtenen Endentscheids, die
 bestimmten Anträge und die Revisionsgründe enthalten, unter Bezeichnung der entsprechenden Beweismittel;
@@ -2652,8 +2673,8 @@ die
 Bestimmungen
 der
 kantonalen
-c) die
 Ausführungsgesetze;
+c) die
 speziellen Fälle der Artikel 276 bis 281.
 Art. 276 Mit einer Bedingung verknüpfter Entscheid
 1
@@ -2662,8 +2683,12 @@ Macht der Entscheid die Pflichten der Parteien von einer Bedingung abhängig, wi
 Über die Einsprache eines Dritten, der behauptet, die Vollstreckung verletze
 seine Rechte, wird im summarischen Verfahren entschieden. Der Richter kann
 die vorläufige Einstellung der Vollstreckung anordnen.
-Art. 277 Vollstreckungsmittel - Ordnungsbusse
+Art. 277
+
+Vollstreckungsmittel - Ordnungsbusse
+
 1
+
 Eine Partei kann unter Androhung einer Ordnungsbusse bis höchstens
 100 000 Franken oder einer Bestrafung wegen Ungehorsams gemäss Artikel
 292 StGB zur Erfüllung ihrer Pflichten angehalten werden.
@@ -2785,14 +2810,11 @@ Wenn der Richter endgültig über einen Anspruch entscheidet, muss der Entscheid
 Art. 288 Entscheid oder Urteil
 Der Entscheid oder das Urteil muss die in Artikel 213 aufgezählten Elemente
 enthalten.
-Art. 289 Rechtsmittel
-1
-Entscheide und Urteile, gegen welche die Berufung ans Bundesgericht zulässig ist, können innert der Frist von 30 Tagen mit Berufung angefochten werden.
-2
-Die anderen Entscheide und Urteile sind mit Nichtigkeitsklage innert 30
-Tagen anfechtbar.
+Art. 2893 Rechtsmittel
+Die im summarischen Verfahren ergangenen Urteile können mit Berufung
+oder mit Nichtigkeitsklage entsprechend den Artikeln 22 und 23 des vorliegenden Gesetzes angefochten werden.
 
-3. Kapitel : Vorsorgliche Massnahmen
+3. Kapitel: Vorsorgliche Massnahmen
 Art. 290 Gegenstand
 1
 Vorsorgliche Massnahmen können auf Gesuch einer Partei angeordnet werden, wenn diese sowohl die Tatsachen als auch die unmittelbar drohende Gefahr glaubhaft macht und die Intervention des Richters einen drohenden nicht
@@ -2864,19 +2886,21 @@ Der Richter muss den Zwischenentscheid innert 30 Tagen nach der Verhandlung oder
 270.1
 - 62 Art. 299 Spezielle Fälle
 1
-Ungereimtheiten, die ohne jegl ichen Einfluss auf das Urteil sind, oder welche eine Partei hingenommen hatte, ohne dieselben zu rügen, können nicht
+Ungereimtheiten, die ohne jeglichen Einfluss auf das Urteil sind, oder welche eine Partei hingenommen hatte, ohne dieselben zu rügen, können nicht
 Gegenstand eines Zwischenstreites bilden.
 2
 Alle Zwischenfragen sind ab Kenntnis der Tatsachen, welche hierzu Anlass
 geben, unter Verfallstrafe innert 10 Tagen vorzubringen.
 
-5. Kapitel : Beschleunigtes Verfahren
-Art. 300 Anwendungsbereich
+5. Kapitel: Beschleunigtes Verfahren
+Art. 3003 Anwendungsbereich
 1
 Dem beschleunigten Verfahren unterliegen:
-a) alle geldwerten Streitigkeiten, sofern die Berufung ans Bundesgericht nicht
-zulässig ist, ausgenommen jene Fälle, die in der Entscheidzuständigkeit
-des Gemeinderichters liegen;
+a) alle geldwerten Streitigkeiten:
+aa) welche nicht bundesrechtlicher Natur sind, ausgenommen diejenigen
+Fälle, die in der Zuständigkeit des Gemeinderichters liegen;
+bb) des Bundesrechts, deren Streitwert 5000 Franken übersteigt und 8000
+Franken nicht erreicht.
 b) alle anderen Streitigkeiten, für die das Bundesrecht ein einfaches, schnelles
 oder beschleunigtes Verfahren vorsieht, ausgenommen jene Fälle, welche
 gemäss diesem Gesetz dem summarischen Verfahren unterliegen;
@@ -2906,10 +2930,11 @@ zur Vorverhandlung vor.
 Die Beweiserhebung findet spätestens innert 30 Tagen seit der Vorverhandlung statt.
 4
 Nach Abschluss der Beweiserhebung schliesst der Richter die Untersuchung
-ab und gewährt eine Frist von 30 Tagen zur Hinterlegung der Schlussdenkschriften oder lädt die Parteien zur in derselben Frist angesetzten Schlussverhandlung vor. Nach vorheriger Bekanntgabe kann der Richter die Parteien
+ab und gewährt eine Frist von 30 Tagen zur Hinterlegung der Schlussdenk-
 
 270.1
-- 63 unmittelbar nach der letzten Beweisabnahmesitzung zur Schlussverhandlung
+- 63 schriften oder lädt die Parteien zur in derselben Frist angesetzten Schlussverhandlung vor. Nach vorheriger Bekanntgabe kann der Richter die Parteien
+unmittelbar nach der letzten Beweisabnahmesitzung zur Schlussverhandlung
 vorladen.
 Art. 303 Klageantwort und Widerklage
 1
@@ -2953,10 +2978,10 @@ von der Säumnis und vom Säumnisurteil.
 2
 Wird auf eine einzige Aufforderung hin der verlangte Kostenvorschuss für
 die Gerichtsgebühren oder die Sicherheitsleistung für die Parteientschädigungen nicht geleistet, bewirkt dies die Unzulässigkeit der Klage unter
-Kostenfolge.
 
 270.1
-- 64 Art. 307 Vorbereitung des Urteils
+- 64 Kostenfolge.
+Art. 307 Vorbereitung des Urteils
 Nach Abschluss der Untersuchung und ohne Einsprache gewährt der Richter
 den Parteien unter Verfallstrafe eine Frist von höchstens 30 Tagen zur Hinterlegung einer Schlussdenkschrift. Diese Denkschriften werden gleichzeitig
 nach Ablauf der Frist zugestellt.
@@ -2973,17 +2998,14 @@ nach Zustellung der Berufungsschrift einzureichen ist.
 
 6. Kapitel: Vereinfachtes Verfahren bei Ehescheidung
 und Trennung
-Art. 3101
-
-Grundsatz
-
+Art. 3101 Grundsatz
 Aufgehoben.
 Art. 3111 Verfahren
 Aufgehoben.
 Art. 3121 Urteil
 Aufgehoben.
 
-7. Kapitel : Schiedsgerichtliches Verfahren
+7. Kapitel: Schiedsgerichtliches Verfahren
 Art. 313 Grundsatz
 Das Verfahren richtet sich nach dem interkantonalen Konkordat über die
 Schiedsgerichtsbarkeit oder - abgesehen von den zwingenden Vorschriften des
@@ -2991,11 +3013,11 @@ Konkordats - nach Vereinbarung der Parteien, bzw. subsidiär gemäss Beschluss d
 Art. 314 Zuständige Gerichtsbehörde
 1
 Das Kantonsgericht ist die vorgesehene Gerichtsbehörde im Sinne des Artikels 3 des Konkordates über die Schiedsgerichtsbarkeit und der Artikel 179
-Absatz 2, 180 Absatz 3, 191 Absatz 2, 193 Absatz 1 und 2 des Bundesgesetzes über das Internationale Privatrecht.
+Absatz 2, 180 Absatz 3, 191 Absatz 2, 193 Absatz 1 und 2 des Bundesgeset-
 
 270.1
-- 65 2
-
+- 65 zes über das Internationale Privatrecht.
+2
 Der Bezirksrichter ist die zuständige Behörde im Sinne der Artikel 184 Absatz 2 und 185 des Bundesgesetzes über das Internationale Privatrecht.
 3
 Die Schiedsgerichtskammer des Kantonsgerichts (Schiedsgerichtskammer)
@@ -3007,7 +3029,7 @@ Die vorsorglichen Massnahmen gemäss Artikel 26 Absatz 1 des Konkordates
 Kreises angeordnet, in dem sich - innerhalb des Kantons - der Sitz des
 Schiedsgerichtes befindet. Im Falle einer Nichtigkeitsbeschwerde ist der Präsident der Schiedsgerichtskammer zuständig.
 
-8. Kapitel : Rechtshilfe in Zivilsachen
+8. Kapitel: Rechtshilfe in Zivilsachen
 Art. 316 Zuständigkeit und Verfahren
 1
 Unter Vorbehalt gegenteiliger Bestimmungen ist für Akte der Rechtshilfe in
@@ -3017,7 +3039,7 @@ Vorbehalten bleiben:
 a) auf interkantonaler Ebene das Konkordat über die Rechtshilfe in Zivilsachen;
 b) auf internationaler Ebene Artikel 11 des Bundesgesetzes über das Internationale Privatrecht und die Bestimmungen internationaler Vereinbarungen.
 
-4. Titel : Schluss- und Übergangsbestimmungen
+4. Titel: Schluss- und Übergangsbestimmungen
 Art. 317 Übergangsbestimmungen
 1
 Die beim Inkrafttreten dieses Gesetzes bereits hängigen Verfahren richten
@@ -3029,142 +3051,12 @@ einzureichen ist, wird diese an die übergeordnete Instanz weitergeleitet.
 Art. 318 Änderung des geltenden Rechts
 1. Das Gesetz über die Gerichtsorganisation vom 13. Mai 1960 wird wie folgt
 abgeändert und ergänzt:
-Art. 3 Abs. 5, 6 und 7
-(neu) Gemeinderichter
-5
-Der Gemeinderichter wird durch einen von ihm bezeichneten Juristen als
-Schreiber verbeiständet.
-6
-Die Streitigkeiten betreffend die Ablehnung des Gemeinderichters oder
-seines Schreibers entscheidet endgültig der Bezirksrichter.
-
-270.1
-- 66 7
-
-Die Aufsichtsbehörde der Gemeinderichter sorgt für eine einheitliche
-Ausbildung, namentlich mittels Rundschreiben, Weisungen sowie, je nach
-Bedarf, mittels Konferenzen.
-Art. 5 (neu und neuer Wortlaut)
-Gerichte und Bezirksrichter
-1
-Die Zahl der Bezirksgerichte wird auf neun festgesetzt. Es gibt in jedem
-Gericht einen oder mehrere Bezirksrichter. Der Grosse Rat setzt auf Vorschlag des Staatsrates und auf Antrag des Kantonsgerichtes die Zahl der
-Bezirksrichter fest.
-2
-Der Sitz der Bezirksgerichte wird wie folgt bestimmt:
-a) Brig für die Bezirke Goms, Östlich-Raron und Brig;
-b) Visp für den Bezirk Visp;
-c) Leuk-Stadt für die Bezirke Leuk und Westlich-Raron;
-d) Siders für den Bezirk Siders;
-e) Sitten für die Bezirke Ering und Gundis;
-f) Sitten für den Bezirk Sitten;
-g) Martinach für die Bezirke Martinach und Saint-Maurice;
-h) Sembrancher für den Bezirk Entremont;
-i) Monthey für den Bezirk Monthey.
-In der Regel werden die Händel aus dem Bezirk Saint-Maurice in SaintMaurice, jene aus dem Bezirk Westlich-Raron in Raron instruiert und abgeurteilt.
-3
-Jeder Bezirksrichter hat einen Stellvertreter, der ihn ersetzt, wenn er verhindert oder im Ausstand ist. Bei Gerichten mit mehreren Richtern vertreten sich diese von Amtes wegen. Nötigenfalls können sich die Richter auch
-im gleichen Kreis vertreten.
-Das Kantonsgericht entscheidet, ob letztere Voraussetzung erfüllt ist und
-bestimmt in einem Reglement den Zuständigkeitsbereich des Stellvertreters.
-Ist der Stellvertreter Schreiber des Bezirksrichters, so kann er diesen im
-Falle der Berufung gegen ein Urteil, an dem er mitgewirkt hat, nicht ersetzen. Bei Verhinderung oder Ausstand eines Bezirksrichters oder seines
-Stellvertreters bezeichnet der Präsident des Kantonsgerichtes einen oder
-mehrere Ersatzrichter.
-4
-Die Bezirksrichter und ihre Stellvertreter werden vom Kantonsgericht für
-die Dauer der Legislaturperiode ernannt und vereidigt.
-5
-Das Kantonsgericht regelt die interne Organisation der Bezirksgerichte
-auf dem Verordnungsweg; namentlich zum Zweck der Arbeitsorganisation
-oder der Berücksichtigung der Amtssprachen kann es einen oder mehrere
-Bezirksrichter an mehrere Gerichte desselben Kreises oder auch ausserhalb desselben zuweisen.
-Bei momentaner Arbeitsüberlastung einer Gerichtsbehörde kann der Präsident des Kantonsgerichtes:
-a) Fälle aus einem Gericht einem an einem anderen Gericht tätigen Bezirksrichter überweisen;
-b) die Untersuchung von Straffällen an einen der Bezirksrichter eines Gerichtes, an welchem mehrere Richter tätig sind, übertragen; in diesem
-Fall kann der beauftragte Richter in denselben Angelegenheiten jedoch
-nicht mehr an den Verhandlungen und am Urteil mitwirken.
-
-270.1
-- 67 6
-
-Der Grosse Rat kann neue Gerichte schaffen und deren Sitz, innere Organisation und Zuständigkeitsordnung in einem Gesetz festlegen.
-Art. 5bis
-(neu und neuer Wortlaut) Schreiber der Bezirksgerichte
-1
-Die Schreiber der Bezirksgerichte werden auf Vorschlag des Bezirksrichters vom Kantonsgericht für die Legislaturperiode ernannt und vereidigt.
-2
-Jeder Bezirksrichter hat einen oder mehrere Gerichtsschreiber. Der, oder
-wo mehrere sind, wirkt einer von Ihnen auch als Schreiber des Kreisgerichtes, wenn dieses vom Bezirksrichter, den er verbeiständet, oder von dessen
-Stellvertreter präsidiert wird.
-3
-Das Kreisgericht oder der Bezirksrichter kann gültig ohne Beizug eines
-Gerichtsschreibers tagen; diesfalls wird das Urteil vom Gerichtsschreiber
-nicht unterzeichnet.
-4
-Der Gerichtsschreiber kann den Bezirksrichter, den er verbeiständet,
-ersetzen. Ein Reglement des Kantonsgerichtes konkretisiert die Anwendungsfälle und das Verfahren. Der Gerichtsschreiber der den Richter ersetzt, hat die Streitsache in jedem Fall zu Ende zu führen.
-5
-Wenn der oder die Gerichtsschreiber eines Bezirksrichters verhindert
-oder im Ausstand sind, bezeichnet und vereidigt der Bezirksrichter einen
-Stellvertreter. Dauert die voraussichtliche Verhinderung mehr als einen
-Monat, so hat der Präsident des Kantonsgerichts nach Anhören des Bezirksrichters zu entscheiden.
-6
-Die Obliegenheiten der Gerichtsschreiber werden im vorliegenden Gesetz, in den Ausführungsbestimmungen, in der Zivil- und Strafprozessordnung sowie im Einführungsgesetz zum Zivilgesetzbuch umschrieben. Doch
-muss das Protokoll von Instruktionssitzungen durch Kanzleipersonal unter
-der Verantwortung des Gerichtspräsidenten geführt werden. Ausnahmsweise können Aufnahme- und Wiedergabegeräte gemäss einem vom Kantonsgericht zu erlassenden Reglement verwendet werden.
-Art. 7 Abs. 3, § 3 (neu) und Abs. 5 zweiter Satz (neu) Kantonsgericht
-3
-Das Kantonsgericht hat seinen Sitz in Sitten. Es hat ein ständiges Schreibamt, das aus zwei oder mehreren Schreibern besteht, die beide Kantonssprachen kennen müssen.
-Die Kantonsgerichtsschreiber werden vom Kantonsgericht für die Legislaturperiode ernannt und vereidigt; wenn seine Schreiber verhindert oder im
-Ausstand sind, bezeichnet und vereidigt das Kantonsge richt einen Stellvertreter.
-Ein Gerichtshof oder eine Abteilung des Kantonsgerichtes kann gültig
-ohne Beizug eines Gerichts schreibers tagen; diesfalls wird das Urteil vom
-Gerichtsschreiber nicht unterzeichnet.
-5
-Zur Ausübung der Rechtspflege besteht das Kantonsgericht entweder aus
-fünf oder aus drei Richtern. Ein Gerichtshof kann ohne Verhandlung und
-auf dem Zirkulationsweg entscheiden:
-a) auf eine offensichtlich unzulässige Klage oder Beschwerde nicht einzutreten;
-b) eine offensichtlich unbegründete Klage oder Beschwerde abzuweisen;
-c) eine offensichtlich begründete Klage oder Beschwerde gutzuheissen.
-
-270.1
-- 68 Art. 16 Aufsicht
-1
-Das Kantonsgericht übt die Aufsicht aus über die Bezirksrichter, die
-Strafuntersuchungsrichter, die Jugendrichter, ihre Suppleanten, die Gerichtsschreiber und das Kanzleipersonal.
-2
-Es ist zuständig, disziplinarische Sanktionen auszusprechen.
-Art. 16bis (neu) Disziplinarverfahren
-1
-Folgende Disziplinarmassnahmen sind anwendbar:
-a) der Verweis;
-b) die Geldbusse bis zu 1000 Franken;
-c) die Versetzung ins Provisorium für die Dauer von maximal einem Jahr;
-d) die Kürzung der Besoldung bis zur Hälfte während höchstens dreier
-Monate;
-e) vorübergehende Einstellung im Amt bis zu einem halben Jahr, gegebenenfalls mit Kürzung oder Entzug der Besoldung;
-f) Versetzung in eine tiefer eingereihte Funktion mit entsprechender Besoldung;
-g) fristlose Entlassung, gegebenenfalls ohne Entschädigung.
-2
-Die Art der Disziplinarmassnahme richtet sich, unter Berücksichtigung
-des bisherigen Verhaltens des Beamten, nach der Schwere der Dienstpflichtverletzung. Mehrere Disziplinarmassnahmen können miteinander
-verbunden werden.
-3
-Mit der Einleitung eines Disziplinarverfahrens kann das Kantonsgericht
-die vorläufige Einstellung im Dienst mit oder ohne Aufhebung der Besoldung verordnen.
-4
-Die Einleitung eines Disziplinarverfahrens verjährt innert Jahresfrist seit
-Kenntnis des Sachverhalts. In jedem Fall muss die Massnahme innert 5
-Jahren seit der Dienstpflichtverletzung ausgesprochen wer den.
-Art. 26 Abs. 2 (neuer Wortlaut)
-2
-Das Kantonsgericht unterbreitet dem Grossen Rat ein Reglement zur Genehmigung, worin die Bestimmungen über seine interne Organisation, jene der Bezirksgerichte und der Strafuntersuchungsrichterämter enthalten
-sind.
+gegenstandslos
 2. Das Gesetz vom 6. Oktober 1976 über das Verwaltungsverfahren und die
 Verwaltungsrechtspflege wird wie folgt abgeändert und ergänzt:
-Art. 28
+
+270.1
+- 66 Art. 28
 (neuer Wortlaut)
 Die Bestimmungen der Zivilprozessordnung betreffend den Beweis (Art.
 164 bis 204) sind subsidiär anwendbar.
@@ -3174,9 +3066,7 @@ Gesetzlich oder richterlich bestimmte Fristen stehen still:
 a) vom siebten Tage vor Ostern bis und mit dem siebten Tage nach Ostern;
 b) vom 15. Juli bis und mit dem 15. August;
 c) vom 18. Dezember bis und mit dem 5. Januar.
-
-270.1
-- 69 3. Das Einführungsgesetz vom 20. Juni 1996 zum Bundesgesetz über Schuldbetreibung und Konkurs vom 11. April 1889, abgeändert am 16. Dezember
+3. Das Einführungsgesetz vom 20. Juni 1996 zum Bundesgesetz über Schuldbetreibung und Konkurs vom 11. April 1889, abgeändert am 16. Dezember
 1994, wird wie folgt geändert:
 a) der Artikel 30a hat folgenden neuen Wortlaut:
 1
@@ -3210,14 +3100,14 @@ Art. 32 Abs. 4 (neuer Wortlaut)
 4
 Während der vom Sekretariat festgesetzten Frist im Sinne von Artikel 31d
 Absatz 4 kann der Beklagte eine Widerklage einreichen oder andere Forderungen zur Verrechnung einklagen.
-Art. 32c Abs. 2 (neuer Wortlaut)
+
+270.1
+- 67 Art. 32c Abs. 2 (neuer Wortlaut)
 2
 Die Berufungsfrist beträgt 30 Tage. Das Kantonsgericht entscheidet ohne
 Verhandlung nachdem es der beklagten Partei eine Frist zur Stellungnahme gewährt hat. Es stellt sein begründetes Urteil innert 3 Monaten seit
 Hinterlegung der Beschwerdeschrift zu.
-
-270.1
-- 70 Art. 319 Widerruf früherer Gesetze und Bestimmungen
+Art. 319 Widerruf früherer Gesetze und Bestimmungen
 Alle diesem Gesetz widersprechenden Bestimmungen sind aufgehoben, insbesondere:
 1. Die Zivilprozessordnung vom 22. November 1919;
 2. Das Gesetz vom 13. November 1923 betreffend die Zuständigkeit des
@@ -3243,35 +3133,37 @@ Art. 320 Inkrafttreten
 Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
 2
 Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes
-gleichzeitig mit dem Einführungsgesetz zum Schweizerischen Zivilgesetzbuch1.
+gleichzeitig mit dem Einführungsgesetz zum Schweizerischen Zivilgesetzbuch.
 So angenommen in zweiter Lesung im Grossen Rat zu Sitten, am 24. März
 1998.
 Der Präsident des Grossen Rates: Daniel Perruchoud
 Die Sekretäre: Hans-Peter Constantin, Grégoire Dayer
-Titel und Änderungen
+
+270.1
+- 68 Titel und Änderungen
 
 Publikation
 
-In Kraft
-
 Zivilprozessordnung vom 24. März 1998
+GS/VS 1998, 92
 1
 Änderung vom 22. September 1999: a.: Art. 310 bis
 312; n.: Art. 145bis, 204a, 223bis, 236, al. 4; n.W.:
 Art. 73 Abs. 1, 112 Abs. 1, 3 und 4, 113 Abs. 1, 211
 Abs. 3, 213 Abs. 3 und 4, 214 Abs. 2
+GS/VS 1999, 47
 2
 Änderung vom 6. Februar 2001: n.W.: Art. 33, 186
+GS/VS 2002, 2
+3
+Änderung vom 11. Oktober 2006: n.: Art. 21bis;
+n.W.: Art. 15, 21, 22, 23, 228, 231, 289, 300
+Abl. Nr. 43/2006
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
-GS/VS 1998, 92
-
+In Kraft
 1.1.1999
 
-GS/VS 1999, 47
-
 1.1.2000
-
-GS/VS 2002, 2
-
 1.6.2002
+1.1.2007

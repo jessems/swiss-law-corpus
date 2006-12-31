@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "270.1"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "fr"
-version: "2002-06-01"
-source: "https://www.lexfind.ch/tolv/93726/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/93727/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18627"
 format: "pdf"
 ---
@@ -260,7 +260,7 @@ d'application du code civil suisse.
 Art. 233
 3. Tribunal cantonal
 1
-Le Tribunal cantonal connaît en unique instance :
+Le Tribunal cantonal connaît en unique instance:
 a) des litiges concernant un droit de nature non pécuniaire, à l'exception des
 causes relatives au droit de la famille;
 b) des contestations pécuniaires de droit fédéral lorsque la valeur litigieuse est
@@ -801,7 +801,7 @@ Début de la litispendance
 
 La litispendance est déterminée par l'introduction de la demande ou, s'agissant d'une action en divorce ou en séparation de corps sur demande unilatérale, par la citation en conciliation devant le juge de district.
 2
-Lorsqu'une demande doit être introduite dans un délai déterminé, la litispendance peut être établie par le dépôt d'un mémoire ou d'un exploit renfermant les conclusions. Dans les 14 jours à compter de l'expiration du délai péremptoire prévu et sous peine de déchéance, un mémoire ou un exploit doit
+Lorsqu'une demande doit être ni troduite dans un délai déterminé, la litispendance peut être établie par le dépôt d'un mémoire ou d'un exploit renfermant les conclusions. Dans les 14 jours à compter de l'expiration du délai péremptoire prévu et sous peine de déchéance, un mémoire ou un exploit doit
 alors être déposé au sens des articles 126 et 301.
 3
 
@@ -1009,7 +1009,7 @@ la fin des féries, le délai court pendant le nombre de jours qui doivent encor
 Il ne sera pas tenu de séance pendant les féries sauf :
 a) dans un cas urgent, de mesures provisionnelles et autres mesures analogues
 nécessaires à la sauvegarde d'un droit;
-b) en matière d'exp ulsion d'un locataire.
+b) en matière d'expulsion d'un locataire.
 Art. 94
 b) interdiction de procéder à tout acte judiciaire
 Les samedis, dimanches et jours fériés officiels, aucun acte de procédure ne
@@ -1794,7 +1794,7 @@ Le juge fixe le nombre d'experts qu'il désigne en fonction de la nature et de
 l'importance du cas. Les parties peuvent faire des propositions qui ne lient
 toutefois pas le juge.
 2
-L'occasion est donnée aux parties de faire valoir leurs oppositions à la nomination des exp erts. Les motifs de récusation et d'inhabilité des magistrats et
+L'occasion est donnée aux parties de faire valoir leurs oppositions à la nomination des experts. Les motifs de récusation et d'inhabilité des magistrats et
 greffiers valent de la même manière à l'égard des experts.
 Art. 174 Devoir d'accepter
 1
@@ -2932,7 +2932,7 @@ d'autres moyens de preuve.
 Si le juge statue définitivement sur une prétention, la décision doit être rendue à l'issue d'une procédure probatoire complète.
 Art. 288 Décision ou jugement
 La décision ou le jugement doit renfermer les éléments énoncés à l'article 213.
-Art. 289 Voies de recours
+Art. 2893 Voies de recours
 Les jugements rendus en procédure sommaire peuvent être attaqués par un
 appel ou un pourvoi en nullité conformément aux articles 22 et 23 de la présente loi.
 
@@ -3015,7 +3015,7 @@ d'inexécution.
 270.1
 - 58 -
 
-Chapi tre 4 : De la procédure incidente
+Chapitre 4 : De la procédure incidente
 Art. 297 Traitement des incidents
 1
 Les incidents qui surgissent entre les parties ou entre elles et des tiers sont
@@ -3176,7 +3176,7 @@ Le juge de district est l'autorité judiciaire compétente à teneur des article
 3
 La chambre des affaires arbitrales du Tribunal cantonal (chambre arbitrale)
 statue dans les cas qui ne relèvent pas de la compétence de son président; celui-ci connaît seul des cas prévus à l'article 3 lettres a, c, e et g du concordat.
-Art. 315 Mesures provisionnelles
+Art. 315 Mesures p rovisionnelles
 Les mesures provisionnelles au sens de l'article 26 alinéa 1 du concordat sur
 l'arbitrage et de l'article 183 alinéa 2 de la loi fédérale sur le droit international
 privé sont ordonnées par le juge du district dans lequel se trouve le siège du
@@ -3203,150 +3203,15 @@ La procédure de recours est, en revanche, régie par le présent code. Toutefoi
 Art. 318 Modification du droit en vigueur
 1. La loi d’organisation judiciaire, du 13 mai 1960, est modifiée et complétée
 comme il suit:
-Art. 3, al. 5, 6 et 7 (nouveaux)
-Juges de commune
-5
-Le juge de commune est assisté d'un greffier-juriste requis par lui.
-6
-Les contestations relatives à la récusation du juge de commune ou de son
-greffier sont tranchées définitivement par le juge de district.
-7
-L'autorité de surveillance des juges de commune veille à coordonner leur
-formation, notamment par voie de circulaires et de directives, ainsi que,
-selon les besoins, par l'aménagement de conférences.
-
-270.1
-- 62 Art. 5 (nouveau et nouvelle teneur) Tribunaux et juges de district
-1
-Le nombre des tribunaux de district est fixé à neuf. Il y a dans chaque
-tribunal un ou plusieurs juges de district. Le Grand Conseil arrête le nombre des juges de dis trict sur proposition du Conseil d'Etat et préavis du Tribunal cantonal.
-2
-Le siège des tribunaux de district est fixé comme il suit :
-a) à Brigue, pour les districts de Conches, Rarogne oriental et Brigue;
-b) à Viège, pour le district de Viège;
-c) à Loèche-Ville, pour les districts de Loèche et de Rarogne occidental;
-d) à Sierre, pour le district de Sierre;
-e) à Sion, pour les districts d'Hérens et de Conthey;
-f) à Sion, pour le district de Sion;
-g) à Martigny, pour les districts de Martigny et de Saint-Maurice;
-h) à Sembrancher, pour le district d'Entremont;
-i) à Monthey, pour le district de Monthey.
-En règle générale, les causes du district de Saint-Maurice sont instruites et
-jugées à Saint-Maurice; celles de Rarogne occidental, à Rarogne.
-3
-Les juges de district ont chacun un suppléant qui les remplace en cas
-d'empêchement ou de récusation. Dans les tribunaux pourvus de plusieurs
-juges, ceux-ci se suppléent d'office. Au besoin, les juges peuvent également se suppléer dans un même arrondissement.
-Le Tribunal cantonal décide si cette dernière condition est remplie et fixe
-dans un règlement les attributions du juge suppléant.
-Lorsque le suppléant est greffier du juge principal, il ne peut le remplacer
-en cas d'appel d'un jugement auquel il a collaboré. En cas d'empêchement
-ou de récusation d'un juge de district ou de son suppléant, le président du
-Tribunal cantonal désigne un ou des remplaçants.
-4
-Les juges de district et leurs suppléants sont nommés pour la durée de la
-légis lature et assermentés par le Tribunal cantonal.
-5
-Le Tribunal cantonal fixe l'organisation interne des tribunaux de district
-par voie d'ordonnance; pour des motifs relevant de l'organisation du travail ou du respect des langues officielles notamment, il peut affecter un ou
-plusieurs juges de district à plusieurs tribunaux au sein d'un même arrondissement ou encore à l'extérieur de celui-ci.
-En raison de la surcharge momentanée d'une autorité judiciaire, le président du Tribunal cantonal peut confier:
-a) des causes ressortissant à un tribunal à un juge de district en fonction
-dans un autre tribunal;
-b) l'instruction des causes pénales à l'un des juges de district d'un tribunal
-qui en compte plusieurs, le juge délégué ne pouvant alors participer aux
-débats et au jugement dans les mêmes affaires.
-6
-Le Grand Conseil peut créer d'autres tribunaux dont le siège, l'organisation interne et les attributions sont fixés dans une loi.
-Art. 5bis (nouveau et nouvelle teneur) Greffiers des tribunaux de district
-1
-Les greffiers des tribunaux de district sont nommés pour la durée de la
-légis lature, sur proposition du juge de dis trict, par le Tribunal cantonal qui
-les assermente.
-2
-Chaque juge de district est assisté d'un ou de plusieurs greffiers. Le greffier, ou l'un d'entre eux, s'il y en a plusieurs, fonctionne aussi comme greffier du tribunal d'arrondissement lorsque ce tribunal est présidé par le juge
-de district qu'il assiste ou par le suppléant de celui-ci.
-
-270.1
-- 63 3
-
-Le tribunal d'arrondissement ou le juge de district peut siéger valablement sans l'assistance du greffier; dans ce cas, le jugement ne porte pas la
-signature du greffier.
-4
-Le greffier peut suppléer le juge de district qu'il assiste. Un règlement du
-Tribunal cantonal précise les cas d'application et la procédure. Toutefois,
-le greffier qui supplée le juge doit mener la cause à son terme.
-5
-En cas d'empêchement ou de récusation de son ou de ses greffiers, le juge
-de district désigne et assermente un remplaçant. Si l'empêchement doit durer plus d'un mois, la décision incombe au président du Tribunal cantonal,
-sur préavis du juge de district.
-6
-Les obligations des greffiers sont définies dans la présente loi, dans les
-dispositions d'exécution, dans les codes de procédure civile et pénale, ainsi
-que dans la loi d'application du code civil suisse. Toutefois, la tenue du
-procès-verbal des séances d'instruction doit être assumée par le personnel
-de chancellerie sous la responsabilité du président du tribunal. Exceptionnellement, il peut être fait usage de moyens techniques d'enregistrement et
-de reproduction selon règlement à édicter par le Tribunal cantonal.
-Art. 7 al. 3, § 3 (nouveau) et al. 5 2ème phrase (nouvelle)
-Tribunal cantonal
-3
-Le Tribunal cantonal a son siège à Sion. Il a un greffe permanent formé
-d'un ou de plusieurs greffiers connaissant les deux langues cantonales.
-Les greffiers du Tribunal cantonal sont nommés pour la durée de la législature et assermentés par le Tribunal cantonal; en cas d'empêchement ou de
-récusation de ses greffiers, le Tribunal désigne et assermente un remplaçant.
-Une cour ou une section du Tribunal cantonal peut siéger valablement
-sans l'assistance d'un greffier; dans ce cas, le jugement ne porte pas la signature du greffier.
-5
-Pour l'administration de la justice, le Tribunal cantonal est composé d'une
-cour de cinq juges et de cours de trois juges. Une cour peut, sans débat et
-par voie de circulation, décider:
-a) de ne pas entrer en matière sur une action ou un recours manifestement
-irrecevable;
-b) de rejeter une action ou un recours manifestement infondé;
-c) d'admettre une action ou un recours manifestement bien fondé.
-Art. 16
-Surveillance
-1
-Le Tribunal cantonal exerce la surveillance sur les juges de district, les
-juges d'instruction pénale, les juges des mineurs, leurs suppléants, les greffiers et le personnel de chancellerie.
-2
-Il est compétent pour prononcer des mesures disciplinaires.
-Art. 16bis
-(nouveau) Procédure disciplinaire
-1
-Sont applicables les mesures disciplinaires suivantes :
-a) la réprimande;
-b) l'amende jusqu'à 1'000 francs;
-c) la mise au provisoire pour une durée maximale d'un an;
-
-270.1
-- 64 d) la diminution du traitement jusqu'à concurrence de la moitié pour une
-durée maximale de trois mois;
-e) la suspension temporaire d'emploi jusqu'à six mois, le cas échéant avec
-diminution ou suspension du traitement;
-f) le transfert dans une fonction inférieure avec traitement correspondant;
-g) le renvoi sans délai et le cas échéant sans indemnité.
-2
-La mesure disciplinaire est fixée selon la gravité du manquement et selon
-la conduite antérieure du magistrat ou de l'intéressé. Plusieurs mesures
-disciplinaires peuvent être cumulées.
-3
-En ordonnant l'ouverture d'une enquête disciplinaire, le Tribunal cantonal peut ordonner la suspension provisoire avec ou sans suppression du
-traitement.
-4
-Le droit d'ouvrir une action disciplinaire se prescrit par une année dès la
-connaissance des faits. Dans tous les cas, la mesure doit avoir été prononcée dans les cinq ans dès la commission des faits.
-Art. 26 al. 2
-(nouvelle teneur)
-2
-Le Tribunal cantonal soumet à l'approbation du Grand Conseil une ordonnance fixant les prescriptions relatives à son organisation interne, à
-celle des tribunaux de district et des tribunaux d'instruction pénale.
+Caduc
 2. La loi du 6 octobre 1976 sur la procédure et la juridiction adminis tratives
 est modifiée et complétée comme il suit:
 Art. 28
 (nouvelle teneur)
 Les dispositions du code de procédure civile relatives à la preuve sont applicables subsidiairement (art. 164 à 204).
-Art. 79a
+
+270.1
+- 62 Art. 79a
 (nouvelle teneur)
 Les délais fixés par la loi ou le juge ne courent pas:
 a) du septième jour avant Pâques au septième jour après Pâques inclusivement;
@@ -3364,9 +3229,7 @@ En ces matières, le Tribunal cantonal connaît des décisions du juge de
 district lorsque le recours est expressément prévu par la LP. Dans le cas
 contraire, les décisions du juge de district peuvent faire l'objet d'un
 pourvoi en nullité au Tribunal cantonal.
-
-270.1
-- 65 b) Les articles 33 à 39 de ladite loi sont abrogés.
+b) Les articles 33 à 39 de ladite loi sont abrogés.
 c) L'article 33 nouveau a la teneur suivante:
 Sous réserve des dispositions contraires de la LP, la procédure sommaire est régie par le code de procédure civile.
 4. La loi du 29 janvier 1988 sur la profession d'avocat et l'assistance judiciaire et administrative est complétée par un article 18bis nouveau:
@@ -3394,7 +3257,9 @@ Art. 32c al. 2
 Le délai d'appel est de trente jours. Le Tribunal cantonal statue sans débats après avoir imparti à la partie intimée un délai pour se déterminer. Il
 notifie son jugement motivé dans les trois mois dès le dépôt de l'écriture de
 recours
-Art. 319 Disposition abrogatoire
+
+270.1
+- 63 Art. 319 Disposition abrogatoire
 Sont abrogées toutes les dispositions contraires au présent code, notamment:
 1. le code de procédure civile du 22 novembre 1919;
 2. la loi du 13 novembre 1923 attribuant au Tribunal cantonal la connaissance des procès civils concernant le droit d'auteur sur les oeuvres littéraires et artistiques;
@@ -3406,9 +3271,7 @@ contestations civiles déférées par les lois fédérales à une autorité cant
 organisations analogues;
 6. le décret du 22 mai 1985 d'application de la loi fédérale sur la responsabilité civile en matière nucléaire;
 7. l'article 5 du décret du 26 septembre 1986 concernant l'application provisoire de la loi sur le bail à ferme agricole;
-
-270.1
-- 66 8. le décret du 18 mai 1992 concernant la procédure en matière de concurrence déloyale;
+8. le décret du 18 mai 1992 concernant la procédure en matière de concurrence déloyale;
 9. le décret du 9 novembre 1987 concernant la procédure en matière de protection des consommateurs;
 10. les articles 24 et 34 de l'ordonnance du 2 octobre 1996 sur les dispositions
 générales de la loi sur l'agriculture.
@@ -3437,7 +3300,7 @@ modification du 22 septembre 1999: a.: art. 310 à
 2
 modification du 6 février 2001: n.t.: art. 33, 186
 3
-modificat ion du 11 octobre 2006: n.: art. 21bis;
+modification du 11 octobre 2006: n.: art. 21bis;
 n.t.: art. 15, 21, 22, 23, 228, 231, 289, 300
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
