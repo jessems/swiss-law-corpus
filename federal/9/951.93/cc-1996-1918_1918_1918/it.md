@@ -4,8 +4,8 @@ sr: "951.93"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1918_1918_1918"
 title: "Legge federale del 6 ottobre 1995 in favore delle zone di rilancio economico"
 lang: "it"
-version: "2006-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1918_1918_1918/20061115/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1918_1918_1918-20061115-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1918_1918_1918/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1918_1918_1918-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,8 @@ in favore delle zone di rilancio economico1
 del 6 ottobre 1995 (Stato 7 novembre 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 31bis capoversi 2 e 3 lettera c e 41ter capoversi 1, 5 e 6 della Costituzione federale2;3
+visti gli articoli 31bis capoversi 2 e 3 lettera c e 41ter capoversi 1, 5 e 6
+della Costituzione federale2;3
 visto il messaggio del Consiglio federale del 27 aprile 19944,
 decreta:
 Art. 1
@@ -28,9 +29,9 @@ Principio
 
 la realizzazione di progetti dell’economia privata volti a creare e riorientare posti di
 lavoro nelle zone di rilancio economico.5
-2 Essa può concedere aiuti finanziari a istituzioni e progetti che promuovono a li-
+2 Essa può concedere aiuti finanziari a istituzioni e progetti che promuovono a
 
-vello sovraziendale il potenziale imprenditoriale, gli investimenti e l’innovazione
+livello sovraziendale il potenziale imprenditoriale, gli investimenti e l’innovazione
 nelle zone di rilancio economico (aiuti finanziari sovraziendali).6
 Art. 2
 
@@ -61,8 +62,8 @@ Nuovo testo giusta il n. I della LF del 23 giu. 2006, in vigore dal 15 nov. 2006
 corrispondono ora gli art. 95 cpv. 2, 103, 128 e 196 n. 13 della Cost. federale del
 18 apr. 1999 (RS 101).
 3
-Nuovo testo giusta il n. I della LF del 23 mar. 2001, in vigore dal 1° lug. 2001 (RU 2001
-1911; FF 2000 4924).
+Nuovo testo giusta il n. I della LF del 23 mar. 2001, in vigore dal 1° lug. 2001
+(RU 2001 1911; FF 2000 4924).
 4
 FF 1994 III 345
 5
@@ -134,7 +135,7 @@ progetto;
 
 b.
 
-una banca assoggettata alla legge federale dell'8 novembre 193410 sulle banche e le casse di risparmio conceda, alle condizioni usuali del mercato, i crediti necessari al finanziamento del progetto dopo averlo esaminato secondo i
+una banca assoggettata alla legge federale dell’8 novembre 193410 sulle banche e le casse di risparmio conceda, alle condizioni usuali del mercato, i crediti necessari al finanziamento del progetto dopo averlo esaminato secondo i
 principi commerciali usuali;
 
 c.
@@ -179,7 +180,8 @@ modalità, importanza e durata quelle concesse all’impresa da parte del Canton
 il progetto ha per l’economia regionale anche quando il Cantone accorda agevolazioni fiscali maggiori.
 Art. 6a13
 
-Aiuti finanziari sovraziendali
+Competenza e procedura in materia di fideiussioni
+e agevolazioni fiscali14
 
 1 La Confederazione può concedere aiuti finanziari sovraziendali se anche il Cantone
 
@@ -192,17 +194,16 @@ all’importanza dell’istituzione o del progetto per l’economia regionale.
 
 degli aiuti finanziari concessi dai Cantoni. A ogni istituzione o progetto può essere
 concesso un aiuto di 300 000 franchi al massimo per anno civile.
-Art. 714
+Art. 715
 
-Competenza e procedura in materia di fideiussioni
-e agevolazioni fiscali15
+Competenza e procedura in materia di fideiussioni, contributi
+al servizio dell’interesse e agevolazioni fiscali
 
 1 Le domande di fideiussione e di agevolazioni fiscali sono presentate alle autorità
 competenti del Cantone in cui sarà realizzato il progetto.16
 2 La domanda va corredata di tutti i documenti necessari; nel caso di una domanda di
 fideiussione vanno allegate segnatamente la promessa di credito e la valutazione che
 la banca mutuante ha rilasciato in merito al progetto e al suo promotore.
-3 Il Cantone decide circa la sua partecipazione alla copertura dei rischi di fideiussione e circa la concessione di agevolazioni fiscali a livello cantonale. Trasmette la
 
 11
 12
@@ -217,10 +218,10 @@ Nuovo testo giusta il n. I della LF del 23 mar. 2001, in vigore dal 1° lug. 200
 (RU 2001 1911; FF 2000 4924).
 Introdotto dal n. I della LF del 23 mar. 2001, in vigore dal 1° lug. 2001
 (RU 2001 1911; FF 2000 4924).
-Nuovo testo giusta il n. I della LF del 23 mar. 2001, in vigore dal 1° lug. 2001
-(RU 2001 1911; FF 2000 4924).
 Nuovo testo giusta il n. I della LF del 23 giu. 2006, in vigore dal 15 nov. 2006
 (RU 2006 4301 4303; FF 2006 221).
+Nuovo testo giusta il n. I della LF del 23 mar. 2001, in vigore dal 1° lug. 2001
+(RU 2001 1911; FF 2000 4924).
 Nuovo testo giusta il n. I della LF del 23 giu. 2006, in vigore dal 15 nov. 2006
 (RU 2006 4301 4303; FF 2006 221).
 
@@ -230,6 +231,7 @@ Nuovo testo giusta il n. I della LF del 23 giu. 2006, in vigore dal 15 nov. 2006
 
 Credito
 
+3 Il Cantone decide circa la sua partecipazione alla copertura dei rischi di fideiussione e circa la concessione di agevolazioni fiscali a livello cantonale. Trasmette la
 domanda con le sue decisioni e proposte al Segretariato di Stato dell’economia
 (SECO).17
 4 Il SECO esamina le domande per il Dipartimento federale dell’economia (Diparti-
@@ -259,13 +261,7 @@ tenti di uno dei Cantoni in cui l’istituzione oppure il progetto esplica i suo
 domanda con le sue decisioni e proposte al SECO21.
 4 Il SECO22 decide in merito agli aiuti finanziari della Confederazione.
 
-Art. 8
-
-Rimedi giuridici
-
-Le decisioni del Dipartimento possono essere impugnate davanti alla Commissione
-di ricorso DFE nella misura in cui è ammesso il ricorso amministrativo davanti al
-Tribunale federale.
+Art. 823
 Art. 9
 
 Finanziamento
@@ -274,13 +270,13 @@ Finanziamento
 
 massimo degli impegni di fideiussione contratti conformemente all’articolo 4 e un
 credito quadro per i contributi al servizio dell’interesse di cui all’articolo 5.
-
 17
 18
 19
 20
 21
 22
+23
 
 4
 
@@ -296,6 +292,8 @@ Nuova espr. giusta il n. I della LF del 23 giu. 2006, in vigore dal 15 nov. 2006
 (RU 2006 4301 4303; FF 2006 221).
 Nuova espr. giusta il n. I della LF del 23 giu. 2006, in vigore dal 15 nov. 2006
 (RU 2006 4301 4303; FF 2006 221).
+Abrogato dal n. 144 dell’all. alla LF del 17 giu. 2005 sul Tribunale amministrativo
+federale, con effetto dal 1° gen. 2007 (RS 173.32).
 
 Zone di rilancio economico
 
@@ -305,7 +303,7 @@ Zone di rilancio economico
 
 la metà del credito quadro è destinata alle istituzioni e ai progetti che esplicano i loro
 effetti nelle regioni particolarmente colpite dalle ripercussioni regionali negative
-della liberalizzazione nell’ambito delle infrastrutture.23
+della liberalizzazione nell’ambito delle infrastrutture.24
 Art. 10
 
 Esecuzione
@@ -315,20 +313,20 @@ Art. 11
 
 Referendum, durata di validità ed entrata in vigore
 
-1 Il presente decreto24, di obbligatorietà generale, sottostà a referendum facoltativo.25
+1 Il presente decreto25, di obbligatorietà generale, sottostà a referendum facoltativo.26
 2 È applicabile durante 5 anni.
-2bis La durata della sua validità è prorogata fino al 30 giugno 2006.26
-2ter La sua validità è prorogata una seconda volta fino al 31 dicembre 2008.27
+2bis La durata della sua validità è prorogata fino al 30 giugno 2006.27
+2ter La sua validità è prorogata una seconda volta fino al 31 dicembre 2008.28
 3 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 199628
+Data dell’entrata in vigore: 1° luglio 199629
 
-23
 24
 25
 26
 27
 28
+29
 
 Introdotto dal n. I della LF del 23 mar. 2001, in vigore dal 1° lug. 2001
 (RU 2001 1911; FF 2000 4924).
