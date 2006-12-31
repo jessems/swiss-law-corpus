@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "740.1"
 title: "Gesetz über den Wasserbau und die Wassernutzung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/67776/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/67777/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13211"
 format: "pdf"
 ---
@@ -400,7 +400,6 @@ oder einem anderen Rechtsverhältnis ergeben.
 
 Der Kantonsbeitrag wird von der verfassungsmässig zuständigen Behörde
 festgesetzt.
-
 Art. 20
 
 c. Gewässerunterhalt
@@ -953,17 +952,18 @@ Strafen
 1
 
 Vorsätzliche und fahrlässige Widerhandlungen gegen Vorschriften dieses
-Gesetzes sowie darauf gestützter Erlasse und Verfügungen werden mit Haft
-oder Busse bestraft. Strafbar sind insbesondere die Ausführungen von
-Bauten und Anlagen ohne Bewilligung, die Abweichung von bewilligten
-Plänen sowie die Missachtung von Bedingungen und Auflagen.
+Gesetzes sowie darauf gestützter Erlasse und Verfügungen werden mit
+Busse bis Fr. 20 000.– bestraft. Strafbar sind insbesondere die
+Ausführungen von Bauten und Anlagen ohne Bewilligung, die Abweichung
+von bewilligten Plänen sowie die Missachtung von Bedingungen und
+Auflagen.21
 2
 
 In schweren Fällen oder bei wiederholten Zuwiderhandlungen kann mit der
-Busse eine Haftstrafe verbunden werden.
+Busse eine Freiheitsstrafe bis zu drei Jahren verbunden werden.22
 3
 
-Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung21.
+Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung23.
 
 VI. Übergangs- und Schlussbestimmungen
 A. Übergangsbestimmungen
@@ -996,7 +996,6 @@ Weitergeltung bisheriger Rechte und Pflichten
 Nach bisherigem Recht erteilte Bewilligungen und Konzessionen sowie
 festgelegte Wasserbauperimeter bleiben gültig.
 2
-
 Soweit das bisherige Recht den Wassernutzungsberechtigten den
 Gewässerunterhalt auferlegte und diese Verpflichtung nicht ausdrücklich in
 die Konzession aufgenommen worden ist, gilt die bisherige gesetzliche
@@ -1015,22 +1014,22 @@ Bis zu einer Entlastung im Rahmen der Aufgabenteilung Kanton – Gemeinden (Fina
 Nachführung der Grundlagen für den Schutz vor Naturereignissen zu zwei
 Dritteln vom Kanton und zu einem Drittel von der betroffenen Gemeinde
 getragen.
+
+Wasserbaugesetz
+
 Art. 53
+
+740.1
 
 Vollzugsbestimmungen
 
 Der Kantonsrat erlässt die zum Vollzug dieses Gesetzes notwendigen
 Vorschriften durch Verordnung.
-
-Wasserbaugesetz
-
 Art. 54
-
-740.1
 
 Änderung bisherigen Rechts
 
-Art. 120 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 30. April 191122 wird wie folgt geändert:
+Art. 120 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 30. April 191124 wird wie folgt geändert:
 Die Festlegung der Grundlagen für die Berechnung der Beiträge, welche die
 Eigentümer der Grundstücke an das Unternehmen zu leisten haben, sowie
 die Feststellung des ihnen aus dem Unternehmen erwachsenden Nutzens
@@ -1042,17 +1041,18 @@ Art. 55
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
-a. das Gesetz über Wasserbaupolizei, Wasserrechte und Gewässerkorrektionen vom 9. April 187723,
+a. das Gesetz über Wasserbaupolizei, Wasserrechte und Gewässerkorrektionen vom 9. April 187725,
 b. Art. 128bis des Gesetzes betreffend die Einführung des Schweizerischen
-Zivilgesetzbuches vom 30. April 191124.
+Zivilgesetzbuches vom 30. April 191126.
 Art. 56
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.25 Es unterliegt
-dem fakultativen Referendum.26
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.27 Es unterliegt
+dem fakultativen Referendum.28
 
 1
+
 2
 3
 4
@@ -1078,9 +1078,14 @@ dem fakultativen Referendum.26
 24
 25
 26
+27
+28
 
 ABl 2001, Anhang (Abstimmungsvorlage vom 2. Dezember 2001, S. 12); geändert
-durch Nachtrag vom 1. Dezember 2005, in Kraft seit 1. Januar 2006 (ABl 2005, 1518)
+durch Nachtrag vom 1. Dezember 2005, in Kraft seit 1. Januar 2006 (ABl 2005, 1518),
+und das Einführungsgesetz zur Änderung des Strafgesetzbuches und des
+Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in Kraft
+seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896)
 SR 721.100
 SR 721.80
 GDB 101
@@ -1100,6 +1105,8 @@ GDB 133.21
 Geändert durch Nachtrag vom 1. Dezember 2005
 Aufgehoben durch Nachtrag vom 1. Dezember 2005
 Eingefügt durch Nachtrag vom 1. Dezember 2005
+Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 11.)
+Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 11.)
 GDB 320.11
 GDB 210.1
 LB II, 259; IV, 249
