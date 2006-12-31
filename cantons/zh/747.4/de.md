@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "747.4"
 title: "Verordnung über das Stationieren von Schiffen"
 lang: "de"
-version: "2006-05-15"
-source: "https://www.lexfind.ch/tolv/121954/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/121957/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22026"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ planung, des Natur- und Heimatschutzes, der Fischerei und der öffentlichen Schi
 § 6. 1 Das Verfahren richtet sich nach den Bestimmungen des Verfahren
 Wasserwirtschaftsgesetzes und der Konzessionsverordnung. Gesuche
 sind mit den erforderlichen Unterlagen der Baudirektion einzureichen.
-1. 10. 06 - 54
+1. 1. 07 - 55
 
 1
 
@@ -138,21 +138,24 @@ offen.
 4 Die Zuteilung neuer oder freigewordener Liegeplätze erfolgt in
 der Reihenfolge der Warteliste.
 5 Stirbt der Benützer eines Bootsplatzes, kann der Platz auf Gesuch
-hin auf den Ehepartner oder auf die Kinder übertragen werden.
+hin auf den Ehepartner, den eingetragenen Partner oder die Kinder
+übertragen werden.5
 § 17. Die Gemeinden und die Unterkonzessionäre führen ein Verzeichnis
 Verzeichnis über die ihrer Verwaltung unterstehenden Liegeplätze,
 das Angaben über die Art der Stationierungsanlage, über die Polizeinummer des Schiffes und über die Person des Benützers enthält. Das
 nachgeführte Verzeichnis samt Warteliste ist jedes Jahr auf den 1. April
 dem Amt für Gewässerschutz und Wasserbau und der kantonalen Seepolizei zu übergeben.
-§ 18. Der Baudirektion obliegt die Aufsicht über das Stationie- Aufsicht
-rungswesen.
-1. 10. 06 - 54
+
+1. 1. 07 - 55
 
 3
 
 747.4
+Aufsicht
 
 Stationierungsverordnung
+
+§ 18. Der Baudirektion obliegt die Aufsicht über das Stationierungswesen.
 
 V. Schlussbestimmung
 Inkrafttreten
@@ -173,6 +176,8 @@ LS 724.21.
 3 Vgl. GS V, 662.
 4 Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 321; ABl 2006, 1062). In Kraft
 seit 15. Mai 2006.
+5 Fassung gemäss RRB vom 29. November 2006 (OS 61, 491; ABl 2006, 1696).
+In Kraft seit 1. Januar 2007.
 2
 
 4
