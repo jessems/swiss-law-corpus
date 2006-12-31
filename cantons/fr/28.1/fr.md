@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "28.1"
 title: "Gesetz betreffend Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/25396/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/25398/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5626"
 format: "pdf"
 ---
@@ -216,6 +216,7 @@ nonobstant la requête de renvoi de l’autre partie.
 3 Les délais d’appel et de réponse à l’appel sont de dix jours.
 Art. 29 et 30
 ...
+
 Procédure sommaire
 Art. 31
 Les litiges soumis à la procédure sommaire sont instruits et jugés dans les
@@ -269,8 +270,9 @@ Poursuite pour dettes et faillite – L
 
 28.1
 
-a) la femme mariée pour obtenir le paiement de tout ou partie de la
-reconnaissance ou de l’assignat non couvert par la réalisation du gage ;
+a) le conjoint ou le partenaire enregistré du débiteur pour obtenir le
+paiement de tout ou partie de la reconnaissance ou de l’assignat non
+couvert par la réalisation du gage ;
 b) les enfants pour une créance contre leur père ou leur mère résultant de
 l’exercice de la puissance paternelle ;
 c) les personnes au bénéfice d’une créance résultant de la tutelle ou
