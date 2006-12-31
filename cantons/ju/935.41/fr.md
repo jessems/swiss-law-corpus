@@ -3,575 +3,343 @@ jurisdiction: "JU"
 number: "935.41"
 title: "Loi sur les spectacles et les divertissements"
 lang: "fr"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/46257/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/260085/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8655"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-935.41
+Loi sur les spectacles et les divertissements
 
-Loi
-sur les spectacles et les divertissements
 du 24 juin 1998
 
 Le Parlement de la République et Canton du Jura,
-vu les articles 42 et 54 de la Constitution cantonale1),
-vu les articles 18 et 20 de la loi fédérale du 28 septembre 1962 sur le
-cinéma2),
+
+vu les articles 42 et 54 de la Constitution cantonale[^1],
+
+vu les articles 18 et 20 de la loi fédérale du 28 septembre 1962 sur le cinéma[^2],
+
 arrête :
 
-SECTION 1 : Généralités
-But
+# SECTION 1 : Généralités
 
-Article premier La présente loi vise à garantir la sécurité du public, à
-protéger sa santé et à assurer le maintien de l'ordre et de la tranquillité publics
-lors de spectacles et de divertissements.
+###### Article premier But
 
-Réserve d'autres
-dispositions
+La présente loi vise à garantir la sécurité du public, à protéger sa santé et à assurer le maintien de l'ordre et de la tranquillité publics lors de spectacles et de divertissements.
 
-Art. 2 Les dispositions de police contenues dans d'autres lois, notamment
-celles sur les constructions, sur la santé publique, sur le jeu, sur les denrées
-alimentaires, sur les auberges ainsi que sur la police, sont expressément
-réservées.
+###### Art. 2 Réserve d'autres dispositions
 
-Champ
-d’application
+Les dispositions de police contenues dans d'autres lois, notamment celles sur les constructions, sur la santé publique, sur le jeu, sur les denrées alimentaires, sur les auberges ainsi que sur la police, sont expressément réservées.
 
-Art. 3 1 La présente loi s'applique à l'organisation et au déroulement des
-spectacles et divertissements à caractère public sur le territoire de la
-République et Canton du Jura. Elle concerne en particulier la projection de
-films, les représentations théâtrales, les concerts, les spectacles de cirque et
-de music-hall ainsi que les manifestations sportives.
-2
+###### Art. 3 Champ d’application
 
-Le Gouvernement détermine par voie d'ordonnance les activités tombant
-dans le champ d'application de la présente loi.
-Caractère public
+<sup>1</sup> La présente loi s'applique à l'organisation et au déroulement des spectacles et divertissements à caractère public sur le territoire de la République et Canton du Jura. Elle concerne en particulier la projection de films, les représentations théâtrales, les concerts, les spectacles de cirque et de music-hall ainsi que les manifestations sportives.
 
-Art. 4 Sont considérés comme ayant un caractère public les spectacles ou
-divertissements, payants ou non, accessibles à quiconque, notamment ceux
-pour lesquels une publicité écrite ou orale a été faite.
+<sup>2</sup> Le Gouvernement détermine par voie d'ordonnance les activités tombant dans le champ d'application de la présente loi.
 
-Terminologie
+###### Art. 4 Caractère public
 
-Art. 5 Les termes utilisés dans la présente loi pour désigner des personnes
-s'appliquent indifféremment aux femmes et aux hommes.
+Sont considérés comme ayant un caractère public les spectacles ou divertissements, payants ou non, accessibles à quiconque, notamment ceux pour lesquels une publicité écrite ou orale a été faite.
 
-1
+###### Art. 5 Terminologie
 
-935.41
-
-Principe
+Les termes utilisés dans la présente loi pour désigner des personnes s'appliquent indifféremment aux femmes et aux hommes.
 
-Art. 6 La loi définit les qualités requises des organisateurs, les conditions
-d'organisation d'un spectacle ou d'un divertissement et celles auxquelles
-doivent satisfaire les locaux ou les installations dans lesquels ils se déroulent,
-ainsi que les conditions d'accès du public.
+###### Art. 6 Principe
 
-Exécution
-
-Art. 7 1 Les communes exécutent la présente loi sous leur propre
-responsabilité sauf dispositions contraires.
-2
-
-Elles peuvent au besoin demander l'aide du Service des arts et métiers et du
-travail pour l'accomplissement de leurs tâches.
-SECTION 2 : De l'organisation de spectacles ou de divertissements
-Obligation
-d'annoncer
-
-Art. 8 1 L'organisation d'un spectacle ou d'un divertissement doit être
-communiquée à l'autorité communale, en principe au moins 30 jours à
-l'avance. A la communication, l'organisateur joint les documents attestant que
-les conditions énumérées à l'article 19 sont remplies.
-2
+La loi définit les qualités requises des organisateurs, les conditions d'organisation d'un spectacle ou d'un divertissement et celles auxquelles doivent satisfaire les locaux ou les installations dans lesquels ils se déroulent, ainsi que les conditions d'accès du public.
 
-L'organisation de soirées familières de même que les activités régulières de
-sociétés à but idéal sont libérées de l'obligation d'annonce à moins qu'elles ne
-présentent des risques particuliers pour le public.
-Décision de
-l'autorité
-communale
+###### Art. 7 Exécution
 
-Art. 9 1 L'autorité communale vérifie le respect des principes énoncés dans la
-présente loi et a la faculté d'interdire ou de soumettre à certaines conditions
-l'organisation d'un spectacle ou d'un divertissement. Dans les localités de
-moins de 3 000 habitants, sa décision est communiquée à la police cantonale
-au moins 10 jours avant la manifestation.
-2
+<sup>1</sup> Les communes exécutent la présente loi sous leur propre responsabilité sauf dispositions contraires.
 
-Sur requête de l'organisateur, l'autorité communale atteste que le spectacle
-ou le divertissement n'est pas interdit ni soumis à des conditions particulières
-autres que celles spécifiées dans la présente loi.
-Spectacles
-interdits
-
-Art. 10 1 Les spectacles et les divertissements qui troublent ou menacent de
-troubler l'ordre public sont interdits.
-2
-
-Heure de clôture
-
-La décision d'interdiction est prise par l'autorité compétente.
-
-Art. 11 1 Les spectacles et les divertissements s'achèvent en règle générale
-à minuit au plus tard.
-2
-
-Une dérogation peut être accordée par l'autorité communale.
-
-2
-
-935.41
-Jours de fête
-
-Art. 12
-L'autorité communale peut autoriser des spectacles et des
-divertissements prévus lors des jours de fêtes religieuses.
-
-Publicité
-
-Art. 13 1 La publicité faite par l'organisateur doit être conforme au principe de
-la bonne foi, notamment en ce qui concerne la nature exacte de la
-manifestation et les prix des entrées.
-2
-
-Elle ne peut pas être diffusée avant que le spectacle ou le divertissement ait
-été annoncé à l'autorité communale.
-Sécurité et santé
-
-Art. 14 L'organisateur est tenu de prendre toutes les mesures dont
-l'expérience a démontré la nécessité et qui sont adaptées aux règles de la
-technique pour assurer la sécurité du public et protéger la santé. A cet effet et
-en particulier, il doit engager du personnel compétent en nombre suffisant et
-respecter la capacité d'accueil du local déterminée selon l'article 24.
+<sup>2</sup> Elles peuvent au besoin demander l'aide du Service des arts et métiers et du travail pour l'accomplissement de leurs tâches.
 
-Spectacles et
-attractions
-itinérants
+# SECTION 2 : De l'organisation de spectacles ou de divertissements
 
-Art. 15 1 Les spectacles et les attractions itinérants, tels que cirques,
-manèges, tire-pipes, etc., sont soumis à une autorisation délivrée par la
-commune où la manifestation a lieu.
-2
+###### Art. 8 Obligation d'annoncer
 
-Les exploitants de telles installations doivent offrir toute garantie de sécurité
-pour le public et les utilisateurs, et fournir une attestation de conformité aux
-règles de sécurité.
-Non-respect des
-prescriptions
-
-Art. 16 Si les conditions de sécurité ne sont pas respectées ou que l'ordre
-public est troublé, la police cantonale, ou la police municipale dans les
-localités de plus de 3'000 habitants, peut empêcher le déroulement du
-spectacle ou du divertissement ou le faire cesser immédiatement.
-SECTION 3 : De l'organisateur de spectacles ou de divertissements
+<sup>1</sup> L'organisation d'un spectacle ou d'un divertissement doit être communiquée à l'autorité communale, en principe au moins 30 jours à l'avance. A la communication, l'organisateur joint les documents attestant que les conditions énumérées à l'article 19 sont remplies.
 
-Organisateur
-a) Définition
+<sup>2</sup> L'organisation de soirées familières de même que les activités régulières de sociétés à but idéal sont libérées de l'obligation d'annonce à moins qu'elles ne présentent des risques particuliers pour le public.
 
-Art. 17 1 L'organisateur de spectacles ou de divertissements est une
-personne physique, une personne morale ou une société de personnes qui
-assume la responsabilité de l'organisation et du déroulement correct de la
-manifestation.
-2
+###### Art. 9 Décision de l'autorité communale
 
-Sauf cas de force majeure, l'organisateur ne peut pas, pour une
-manifestation déterminée, transférer sa responsabilité à une autre personne.
-b) Identification
+<sup>1</sup> L'autorité communale vérifie le respect des principes énoncés dans la présente loi et a la faculté d'interdire ou de soumettre à certaines conditions l'organisation d'un spectacle ou d'un divertissement. Dans les localités de moins de 3 000 habitants, sa décision est communiquée à la police cantonale au moins 10 jours avant la manifestation.
 
-Art. 18 L'organisateur doit pouvoir être identifié clairement, notamment au
-travers de la publicité qu'il diffuse pour l'organisation de ses manifestations.
+<sup>2</sup> Sur requête de l'organisateur, l'autorité communale atteste que le spectacle ou le divertissement n'est pas interdit ni soumis à des conditions particulières autres que celles spécifiées dans la présente loi.
 
-3
+###### Art. 10 Spectacles interdits
 
-935.41
+<sup>1</sup> Les spectacles et les divertissements qui troublent ou menacent de troubler l'ordre public sont interdits.
 
-2
+<sup>2</sup> La décision d'interdiction est prise par l'autorité compétente.
 
-Les personnes morales et les sociétés de personnes désignent une
-personne physique comme interlocuteur de l'autorité communale.
-c) Qualités
-requises
+###### Art. 11 Heure de clôture
 
-Art. 19 Seules peuvent organiser des spectacles ou des divertissements, des
-personnes physiques, des personnes morales ou des sociétés de personnes
-qui :
-− ont l'exercice des droits civils et jouissent d'une bonne réputation;
-− offrent toutes garanties que le spectacle ou le divertissement se déroulera
-conformément aux exigences de la présente loi;
-− sont au bénéfice d'une assurance-responsabilité civile lorsque le spectacle
-ou le divertissement, ou les conditions dans lesquelles il se déroule, peuvent
-présenter un danger pour le public.
+<sup>1</sup> Les spectacles et les divertissements s'achèvent en règle générale à minuit au plus tard.
 
-Organisateur
-professionnel
+<sup>2</sup> Une dérogation peut être accordée par l'autorité communale.
 
-Art. 20 1 L'organisateur ou l'exploitant qui agit à titre professionnel requiert
-l'octroi préalable d'une autorisation délivrée par le Département de
-l'Economie.
-2
+###### Art. 12 Jours de fête
 
-Il est en outre astreint au paiement d'une taxe fixée dans un décret du
-Parlement.
-SECTION 4 : Des locaux et des installations habilités à accueillir des
-spectacles ou des divertissements
-Autorisation
+L'autorité communale peut autoriser des spectacles et des divertissements prévus lors des jours de fêtes religieuses.
 
-Art. 21 1 Le propriétaire ou à défaut l'exploitant doit requérir de l'autorité
-communale une autorisation d'exploiter son local ou son installation.
-2
+###### Art. 13 Publicité
 
-L'autorisation n'est délivrée que si les locaux ou les installations répondent
-aux conditions fixées aux articles 22 à 26.
-Règles de
-construction
+<sup>1</sup> La publicité faite par l'organisateur doit être conforme au principe de la bonne foi, notamment en ce qui concerne la nature exacte de la manifestation et les prix des entrées.
 
-Art. 22 Les locaux et les installations doivent répondre aux conditions fixées
-par la législation en matière de constructions et d'aménagement du territoire.
+<sup>2</sup> Elle ne peut pas être diffusée avant que le spectacle ou le divertissement ait été annoncé à l'autorité communale.
 
-Matériaux de
-construction
+###### Art. 14 Sécurité et santé
 
-Art. 23 1 La construction, l'équipement et l'ameublement des locaux et des
-installations doivent satisfaire aux exigences de l'Assurance immobilière en
-matière de protection contre l'incendie.
-2
+L'organisateur est tenu de prendre toutes les mesures dont l'expérience a démontré la nécessité et qui sont adaptées aux règles de la technique pour assurer la sécurité du public et protéger la santé. A cet effet et en particulier, il doit engager du personnel compétent en nombre suffisant et respecter la capacité d'accueil du local déterminée selon l'article 24.
 
-Cette prescription s'étend également aux décorations utilisées de manière
-ponctuelle à l'occasion d'un événement particulier.
+###### Art. 15 Spectacles et attractions itinérants
 
-4
+<sup>1</sup> Les spectacles et les attractions itinérants, tels que cirques, manèges, tire-pipes, etc., sont soumis à une autorisation délivrée par la commune où la manifestation a lieu.
 
-935.41
+<sup>2</sup> Les exploitants de telles installations doivent offrir toute garantie de sécurité pour le public et les utilisateurs, et fournir une attestation de conformité aux règles de sécurité.
 
-Capacité
-d'accueil
+###### Art. 16 Non-respect des prescriptions
 
-Art. 24 1 Une capacité maximale d'accueil est fixée par le Service des arts et
-métiers et du travail pour les locaux et les installations fixes. Cette capacité
-d'accueil ne peut être dépassée en aucun cas.
-2
+Si les conditions de sécurité ne sont pas respectées ou que l'ordre public est troublé, la police cantonale, ou la police municipale dans les localités de plus de 3'000 habitants, peut empêcher le déroulement du spectacle ou du divertissement ou le faire cesser immédiatement.
 
-Le Gouvernement définit dans l'ordonnance les références auxquelles ledit
-Service peut recourir pour fixer la capacité d'accueil.
-3
+###### Art. 17 Organisateur a) Définition
 
-L'organisateur est tenu de veiller au respect de la capacité maximale
-d'accueil.
-Contrôle
-a) des locaux
+<sup>1</sup> L'organisateur de spectacles ou de divertissements est une personne physique, une personne morale ou une société de personnes qui assume la responsabilité de l'organisation et du déroulement correct de la manifestation.
 
-Art. 25 Les locaux et les installations fixes font l'objet d'un contrôle annuel
-par l'autorité communale.
+<sup>2</sup> Sauf cas de force majeure, l'organisateur ne peut pas, pour une manifestation déterminée, transférer sa responsabilité à une autre personne.
 
-b) des
-installations de
-plein air
+###### Art. 18 b) Identification
 
-Art. 26 1 L'autorité communale peut faire procéder à des contrôles
-techniques de l'état des installations de plein air, notamment des installations
-itinérantes.
-2
+L'organisateur doit pouvoir être identifié clairement, notamment au travers de la publicité qu'il diffuse pour l'organisation de ses manifestations.
 
-L'organisateur prend toutes mesure utile pour garantir l'hygiène publique,
-notamment en prévoyant des installations sanitaires appropriées.
-3
+<sup>2</sup> Les personnes morales et les sociétés de personnes désignent une personne physique comme interlocuteur de l'autorité communale.
 
-Frais
+###### Art. 19 c) Qualités requises
 
-Il met à disposition des places de stationnement en suffisance.
+Seules peuvent organiser des spectacles ou des divertissements, des personnes physiques, des personnes morales ou des sociétés de personnes qui :
 
-Art. 27 Les contrôles techniques sont opérés aux frais de l'exploitant.
-SECTION 5 : De l'accès aux spectacles et aux divertissements
+- − ont l'exercice des droits civils et jouissent d'une bonne réputation;
+- − offrent toutes garanties que le spectacle ou le divertissement se déroulera conformément aux exigences de la présente loi;
+- − sont au bénéfice d'une assurance-responsabilité civile lorsque le spectacle ou le divertissement, ou les conditions dans lesquelles il se déroule, peuvent présenter un danger pour le public.
 
-Accès des
-mineurs
+###### Art. 20 Organisateur professionnel
 
-Art. 28 1 Les mineurs en scolarité obligatoire ne sont pas admis à des
-spectacles ou à des divertissements qui se déroulent au-delà de 21 heures, à
-moins qu'ils ne soient accompagnés d'un adulte responsable de leur
-comportement.
-2
+<sup>1</sup> L'organisateur ou l'exploitant qui agit à titre professionnel requiert l'octroi préalable d'une autorisation délivrée par le Département de l'Economie.
 
-Les mineurs de plus de 14 ans ont accès aux manifestations sportives se
-déroulant au-delà de 21 heures.
-3
+<sup>2</sup> Il est en outre astreint au paiement d'une taxe fixée dans un décret du Parlement.
 
-Les mineurs de plus de 14 ans peuvent assister aux représentations
-cinématographiques se déroulant au-delà de 21 heures si l'âge d'accès
-minimal fixé parle Service de l'enseignement les y autorise.
+# SECTION 4 : Des locaux et des installations habilités à accueillir des spectacles ou des divertissements
 
-5
+###### Art. 21 Autorisation
 
-935.41
+<sup>1</sup> Le propriétaire ou à défaut l'exploitant doit requérir de l'autorité communale une autorisation d'exploiter son local ou son installation.
 
-Spectacles
-interdits aux
-mineurs
+<sup>2</sup> L'autorisation n'est délivrée que si les locaux ou les installations répondent aux conditions fixées aux articles 22 à 26.
 
-Art. 29 Les mineurs de moins de 16 ans ne sont pas admis à des spectacles
-ou à des divertissements susceptibles d'exercer sur eux une influence
-dangereuse ou traumatisante, notamment ceux qui exaltent la violence,
-offensent la dignité humaine, constituent une forme d'incitation à accomplir
-des forfaits, portent un accent particulier sur la pornographie, le racisme, le
-sexisme et la consommation de substances toxiques.
+###### Art. 22 Règles de construction
 
-Représentations
-cinématographiques
+Les locaux et les installations doivent répondre aux conditions fixées par la législation en matière de constructions et d'aménagement du territoire.
 
-Art. 30 Le Service de l'enseignement peut fixer un âge d'accès minimal pour
-les représentations cinématographiques.
+###### Art. 23 Matériaux de construction
 
-Dérogations
+<sup>1</sup> La construction, l'équipement et l'ameublement des locaux et des installations doivent satisfaire aux exigences de l'Assurance immobilière en matière de protection contre l'incendie.
 
-Art. 31 1 Dans des cas particuliers, l'autorité communale peut permettre une
-dérogation à l'article 28.
-2
+<sup>2</sup> Cette prescription s'étend également aux décorations utilisées de manière ponctuelle à l'occasion d'un événement particulier.
 
-Le Service de l'enseignement peut relever l'âge d'admission à 18 ans pour
-les spectacles et les divertissements cités à l'article 29 si les circonstances le
-justifient.
-3
+###### Art. 24 Capacité d'accueil
 
-Dans leurs décisions, les autorités mentionnées aux alinéas 1et 2 peuvent
-prescrire que l'accès des mineurs aux spectacles et aux divertissements n'est
-autorisé que s'ils sont accompagnés d'un proche parent.
-Carte d'identité
+<sup>1</sup> Une capacité maximale d'accueil est fixée par le Service des arts et métiers et du travail pour les locaux et les installations fixes. Cette capacité d'accueil ne peut être dépassée en aucun cas.
 
-Art. 32 1 Si les circonstances le justifient, l'autorité peut exiger le contrôle de
-l'âge d'entrée par l'organisateur.
-2
+<sup>2</sup> Le Gouvernement définit dans l'ordonnance les références auxquelles ledit Service peut recourir pour fixer la capacité d'accueil.
 
-En cas de doute sur l'âge d'un client, l'organisateur peut exiger la
-présentation d'une pièce d'identité.
-3
+<sup>3</sup> L'organisateur est tenu de veiller au respect de la capacité maximale d'accueil.
 
-Cette obligation doit être indiquée visiblement à l'entrée du spectacle ou du
-divertissement.
-Publicité interdite
+###### Art. 25 Contrôle a) des locaux
 
-Art. 33 Lors de spectacles ou de divertissements où sont admis des mineurs,
-il est interdit de faire quelque publicité que ce soit pour des spectacles ou des
-divertissements qui leur sont interdits.
+Les locaux et les installations fixes font l'objet d'un contrôle annuel par l'autorité communale.
 
-Interdiction
-d'accès et
-expulsion
+###### Art. 26 b) des installations de plein air
 
-Art. 34 1 L'accès à des spectacles ou à des divertissements est interdit à
-toute personne en état d'ébriété ou sous l'effet de stupéfiants, ou qui se
-conduit d'une manière inconvenante.
-2
+<sup>1</sup> L'autorité communale peut faire procéder à des contrôles techniques de l'état des installations de plein air, notamment des installations itinérantes.
 
-Toute personne qui provoque des troubles au cours d'un spectacle ou d'un
-divertissement est expulsée sur-le-champ. Il en va de même de celle qui fait
-commerce de stupéfiants.
+<sup>2</sup> L'organisateur prend toutes mesure utile pour garantir l'hygiène publique, notamment en prévoyant des installations sanitaires appropriées.
 
-6
+<sup>3</sup> Il met à disposition des places de stationnement en suffisance.
 
-935.41
+###### Art. 27 Frais
 
-Alcool
+Les contrôles techniques sont opérés aux frais de l'exploitant.
 
-Art. 35 L'autorité communale peut interdire le débit de boissons alcooliques
-lors de manifestations auxquelles participent des mineurs ou durant lesquelles
-l'ordre public pourrait être troublé.
+# SECTION 5 : De l'accès aux spectacles et aux divertissements
 
-Contrôle
+###### Art. 28 Accès des mineurs
 
-Art. 36 1 Les organisateurs de spectacles et de divertissements ont
-l'obligation de faire respecter strictement les dispositions qui précèdent,
-notamment en les annonçant clairement dans la publicité et en procédant aux
-vérifications nécessaires lors des entrées.
-2
+<sup>1</sup> Les mineurs en scolarité obligatoire ne sont pas admis à des spectacles ou à des divertissements qui se déroulent au-delà de 21 heures, à moins qu'ils ne soient accompagnés d'un adulte responsable de leur comportement.
 
-Ils séquestrent les objets dangereux. En outre, dans les spectacles et les
-divertissements à risque, ils peuvent procéder à des fouilles exécutées par
-des personnes du même sexe.
-SECTION 6 : Dispositions spécifiques aux salles de cinéma
-Droit applicable
+<sup>2</sup> Les mineurs de plus de 14 ans ont accès aux manifestations sportives se déroulant au-delà de 21 heures.
 
-Art. 37 Les salles de cinéma sont soumises aux dispositions de la présente
-loi ainsi qu'à celles de la loi fédérale sur le cinéma.
+<sup>3</sup> Les mineurs de plus de 14 ans peuvent assister aux représentations cinématographiques se déroulant au-delà de 21 heures si l'âge d'accès minimal fixé par le Service de l'enseignement les y autorise.
 
-Définition
+###### Art. 29 Spectacles interdits aux mineurs
 
-Art. 38 Est considéré comme salle de cinéma un local qui, de manière
-régulière, accueille des spectateurs payants pour des projections de films.
+Les mineurs de moins de 16 ans ne sont pas admis à des spectacles ou à des divertissements susceptibles d'exercer sur eux une influence dangereuse ou traumatisante, notamment ceux qui exaltent la violence, offensent la dignité humaine, constituent une forme d'incitation à accomplir des forfaits, portent un accent particulier sur la pornographie, le racisme, le sexisme et la consommation de substances toxiques.
 
-Autorisation
-d'exploiter
+###### Art. 30 Représentations cinématographiques
 
-Art. 39 1 L'exploitation d'une salle de cinéma est soumise à l'obtention
-préalable d'une autorisation délivrée par le Service des arts et métiers et du
-travail. Le préavis de l'autorité communale est requis.
-2
+Le Service de l'enseignement peut fixer un âge d'accès minimal pour les représentations cinématographiques.
 
-Cette autorisation d'exploiter est exigée lors de la création, de
-l'agrandissement, de la transformation d'une salle et lors d'un changement
-d'exploitant.
-3
+###### Art. 31 Dérogations
 
-L'exploitation d'une salle de cinéma n'est pas sujette à la perception d'une
-taxe au sens de l'article 20.
-Conditions de
-l'autorisation
+<sup>1</sup> Dans des cas particuliers, l'autorité communale peut permettre une dérogation à l'article 28.
 
-Art. 40 1 L'autorisation d'exploiter est délivrée à des personnes qui
-remplissent les critères fixés à l'article 19 et qui disposent de locaux
-conformes aux exigences fixées à la section 4.
-2
+<sup>2</sup> Le Service de l'enseignement peut relever l'âge d'admission à 18 ans pour les spectacles et les divertissements cités à l'article 29 si les circonstances le justifient.
 
-Contrôle des
-programmes
+<sup>3</sup> Dans leurs décisions, les autorités mentionnées aux alinéas 1et 2 peuvent prescrire que l'accès des mineurs aux spectacles et aux divertissements n'est autorisé que s'ils sont accompagnés d'un proche parent.
 
-Elle précise les conditions à respecter et fixe l'émolument.
+###### Art. 32 Carte d'identité
 
-Art. 41 1 Chaque mois, les exploitants de salles de cinéma communiquent au
-Service de l'enseignement leurs programmes accompagnés de leurs
-propositions relatives à l'admission du public.
+<sup>1</sup> Si les circonstances le justifient, l'autorité peut exiger le contrôle de l'âge d'entrée par l'organisateur.
 
-7
+<sup>2</sup> En cas de doute sur l'âge d'un client, l'organisateur peut exiger la présentation d'une pièce d'identité.
 
-935.41
-2
+<sup>3</sup> Cette obligation doit être indiquée visiblement à l'entrée du spectacle ou du divertissement.
 
-Le Service de l'enseignement statue sur l'âge d'admission conformément
-aux articles 30 et 31.
-Retrait
-d'autorisation
+###### Art. 33 Publicité interdite
 
-Art. 42 En cas d'infractions répétées à la présente loi ou en cas de faute
-grave, l'autorisation d'exploiter une salle de cinéma peut être révoquée par le
-Département de l'Economie, qui aura requis le préavis de l'autorité
-communale.
-SECTION 7 : Taxes et émoluments
+Lors de spectacles ou de divertissements où sont admis des mineurs, il est interdit de faire quelque publicité que ce soit pour des spectacles ou des divertissements qui leur sont interdits.
 
-Taxes
+###### Art. 34 Interdiction d'accès et expulsion
 
-Art. 43 La taxe prévue à l'article 20 est perçue chaque année. Elle est fixée
-dans un décret du Parlement selon le nombre et l'importance des spectacles
-ou des divertissements organisés.
+<sup>1</sup> L'accès à des spectacles ou à des divertissements est interdit à toute personne en état d'ébriété ou sous l'effet de stupéfiants, ou qui se conduit d'une manière inconvenante.
 
-Emoluments
+<sup>2</sup> Toute personne qui provoque des troubles au cours d'un spectacle ou d'un divertissement est expulsée sur-le-champ. Il en va de même de celle qui fait commerce de stupéfiants.
 
-Art. 44 Les autorités prélèvent des émoluments fixés dans un décret du
-Parlement pour les décisions et les interventions fondées sur la présente loi.
+###### Art. 35 Alcool
 
-Débours
+L'autorité communale peut interdire le débit de boissons alcooliques lors de manifestations auxquelles participent des mineurs ou durant lesquelles l'ordre public pourrait être troublé.
 
-Art. 45 Les débours sont pris en charge par le destinataire des décisions et
-des interventions des autorités.
-SECTION 8 : Dispositions pénales
+###### Art. 36 Contrôle
 
-Sanction
+<sup>1</sup> Les organisateurs de spectacles et de divertissements ont l'obligation de faire respecter strictement les dispositions qui précèdent, notamment en les annonçant clairement dans la publicité et en procédant aux vérifications nécessaires lors des entrées.
 
-Art. 46 1 Les infractions à la présente loi sont punies des arrêts ou de
-l'amende.
-2
+<sup>2</sup> Ils séquestrent les objets dangereux. En outre, dans les spectacles et les divertissements à risque, ils peuvent procéder à des fouilles exécutées par des personnes du même sexe.
 
-Est passible des mêmes peines l'organisateur qui ne se conforme pas aux
-décisions des autorités communales ou cantonales.
-Communication
-des jugements
+# SECTION 6 : Dispositions spécifiques aux salles de cinéma
 
-Art. 47 Les jugements rendus en application de la présente loi sont
-communiqués au Service des arts et métiers et du travail.
+###### Art. 37 Droit applicable
 
-Interdiction
-d'organiser
+Les salles de cinéma sont soumises aux dispositions de la présente loi ainsi qu'à celles de la loi fédérale sur le cinéma.
 
-Art. 48 Le Service des arts et métiers et du travail interdit, pour une durée de
-deux ans au plus, à l'organisateur condamné pour des infractions graves ou
-répétées, de mettre sur pied des spectacles et des divertissements.
+###### Art. 38 Définition
 
-Réserve
+Est considéré comme salle de cinéma un local qui, de manière régulière, accueille des spectateurs payants pour des projections de films.
 
-Art. 49 Les dispositions pénales de la loi fédérale sur le cinéma et du Code
-pénal suisse3) sont réservées.
+###### Art. 39 Autorisation d'exploiter
 
-8
+<sup>1</sup> L'exploitation d'une salle de cinéma est soumise à l'obtention préalable d'une autorisation délivrée par le Service des arts et métiers et du travail. Le préavis de l'autorité communale est requis.
 
-935.41
+<sup>2</sup> Cette autorisation d'exploiter est exigée lors de la création, de l'agrandissement, de la transformation d'une salle et lors d'un changement d'exploitant.
 
-SECTION 9 : Voies de droit
-Oppositions et
-recours
+<sup>3</sup> L'exploitation d'une salle de cinéma n'est pas sujette à la perception d'une taxe au sens de l'article 20.
 
-Art. 50 Les dispositions prises en vertu de la présente loi sont sujettes à
-opposition et recours conformément au Code de procédure administrative4).
-SECTION 10 : Dispositions transitoires et finales
+###### Art. 40 Conditions de l'autorisation
 
-Disposition
-d'exécution
+<sup>1</sup> L'autorisation d'exploiter est délivrée à des personnes qui remplissent les critères fixés à l'article 19 et qui disposent de locaux conformes aux exigences fixées à la section 4.
 
-Art. 51 1 Le Gouvernement édicte les dispositions d'exécution de la présente
-loi.
-2
+<sup>2</sup> Elle précise les conditions à respecter et fixe l'émolument.
 
-Il définit par voie d'ordonnance notamment les procédures à suivre.
+###### Art. 41 Contrôle des programmes
 
-Modification du
-droit en vigueur
+<sup>1</sup> Chaque mois, les exploitants de salles de cinéma communiquent au Service de l'enseignement leurs programmes accompagnés de leurs propositions relatives à l'admission du public.
 
-Art. 52 Sont abrogés :
+<sup>2</sup> Le Service de l'enseignement statue sur l'âge d'admission conformément aux articles 30 et 31.
 
-Dispositions
-transitoires
+###### Art. 42 Retrait d'autorisation
 
-Art. 53 1 Les autorisations délivrées sous l'empire de l'ancien droit restent
-valables jusqu'à leur échéance. Si celle-ci n'a pas été fixée lors de l'octroi, la
-validité prend fin une année après l'entrée en vigueur de la présente loi.
+En cas d'infractions répétées à la présente loi ou en cas de faute grave, l'autorisation d'exploiter une salle de cinéma peut être révoquée par le Département de l'Economie, qui aura requis le préavis de l'autorité communale.
 
-− la loi du 26 octobre 1978 sur la projection des films;
-− les articles 56 à 59 de la loi du 26 octobre 1978 sur l'industrie.
+# SECTION 7 : Taxes et émoluments
 
-2
+###### Art. 43 Taxes
 
-Le Service des arts et métiers et du travail fixe la capacité d'accueil des
-locaux et des installations dans un délai de deux ans à compter de l'entrée en
-vigueur de la présente loi.
-3
+La taxe prévue à l'article 20 est perçue chaque année. Elle est fixée dans un décret du Parlement selon le nombre et l'importance des spectacles ou des divertissements organisés.
 
-Les communes doivent délivrer les autorisations d'exploiter les locaux et les
-installations, dans un délai d'une année à compter de l'entrée en vigueur de la
-présente loi.
-4
+###### Art. 44 Emoluments
 
-Les locaux et les installations soumis à autorisation doivent être rendus
-conformes dans un délai de deux ans à compter de la délivrance de
-l'autorisation.
-Référendum
-facultatif
+Les autorités prélèvent des émoluments fixés dans un décret du Parlement pour les décisions et les interventions fondées sur la présente loi.
 
-Art. 54 La présente loi est soumise au référendum facultatif.
+###### Art. 45 Débours
 
-9
+Les débours sont pris en charge par le destinataire des décisions et des interventions des autorités.
 
-935.41
+# SECTION 8 : Dispositions pénales
 
-Entrée en
-vigueur
+###### Art. 46[^3] Sanction
 
-Art. 55 La présente loi entre en vigueur le 1er janvier 1999.
+<sup>1</sup> Les infractions à la présente loi sont punies de l'amende.
+
+<sup>2</sup> Est passible de la même peine l'organisateur qui ne se conforme pas aux décisions des autorités communales ou cantonales.
+
+###### Art. 47 Communication des jugements
+
+Les jugements rendus en application de la présente loi sont communiqués au Service des arts et métiers et du travail.
+
+###### Art. 48 Interdiction d'organiser
+
+Le Service des arts et métiers et du travail interdit, pour une durée de deux ans au plus, à l'organisateur condamné pour des infractions graves ou répétées, de mettre sur pied des spectacles et des divertissements.
+
+###### Art. 49 Réserve
+
+Les dispositions pénales de la loi fédérale sur le cinéma et du Code pénal suisse[^4] sont réservées.
+
+# SECTION 9 : Voies de droit
+
+###### Art. 50 Oppositions et recours
+
+Les dispositions prises en vertu de la présente loi sont sujettes à opposition et recours conformément au Code de procédure administrative[^5].
+
+# SECTION 10 : Dispositions transitoires et finales
+
+###### Art. 51 Disposition d'exécution
+
+<sup>1</sup> Le Gouvernement édicte les dispositions d'exécution de la présente loi.
+
+<sup>2</sup> Il définit par voie d'ordonnance notamment les procédures à suivre.
+
+###### Art. 52 Modification du droit en vigueur
+
+Sont abrogés :
+
+- − la loi du 26 octobre 1978 sur la projection des films;
+- − les articles 56 à 59 de la loi du 26 octobre 1978 sur l'industrie.
+
+###### Art. 53 Dispositions transitoires
+
+<sup>1</sup> Les autorisations délivrées sous l'empire de l'ancien droit restent valables jusqu'à leur échéance. Si celle-ci n'a pas été fixée lors de l'octroi, la validité prend fin une année après l'entrée en vigueur de la présente loi.
+
+<sup>2</sup> Le Service des arts et métiers et du travail fixe la capacité d'accueil des locaux et des installations dans un délai de deux ans à compter de l'entrée en vigueur de la présente loi.
+
+<sup>3</sup> Les communes doivent délivrer les autorisations d'exploiter les locaux et les installations, dans un délai d'une année à compter de l'entrée en vigueur de la présente loi.
+
+<sup>4</sup> Les locaux et les installations soumis à autorisation doivent être rendus conformes dans un délai de deux ans à compter de la délivrance de l'autorisation.
+
+###### Art. 54 Référendum facultatif
+
+La présente loi est soumise au référendum facultatif.
+
+###### Art. 55 Entrée en vigueur
+
+La présente loi entre en vigueur le 1er janvier 1999.
+
 Delémont, le 24 juin 1998
 
-AU NOM DU PARLEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : André Henzelin
-Le vice-chancelier : Jean-Claude Montavon
+AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : André Henzelin Le vice-chancelier : Jean-Claude Montavon
 
-1)
-2)
-3)
-4)
-
-RSJU 101
-RS 443.1
-RS 311.0
-RSJU 175.1
-
-10
+[^1]: RSJU 101
+[^2]: RS 443.1
+[^3]: Nouvelle teneur selon le ch. XXXl de la loi du 22 novembre 2006 modifiant les actes législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
+[^4]: RS 311.0
+[^5]: RSJU 175.1
