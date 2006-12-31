@@ -4,8 +4,8 @@ sr: "631.251.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/73"
 title: "Verordnung des EFD vom 1. Februar 2002 über den Zolltarif für den Reisendenverkehr"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/73/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-73-20050101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/73/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-73-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -156,8 +156,8 @@ Gemüse, frisch oder gefroren:
 
 zollfrei
 
-Bereinigt durch Ziff. I der V des EFD vom 22. Juli 2003 (AS 2003 4743) und vom
-8. Dez. 2004 (AS 2007 35).
+Bereinigt durch Ziff. I der V des EFD vom 8. Dez. 2004 (AS 2007 35) und vom
+9. Okt. 2006, in Kraft seit 1. Jan. 2007(AS 2007 37).
 
 Zolltarif für den Reisendenverkehr
 
@@ -296,7 +296,7 @@ Pauschalansatz
 Franken
 
 15.55 je kg
-124.05 je kg
+136.00 je kg
 11.70 je kg
 1.50 Rp. je
 Stück
