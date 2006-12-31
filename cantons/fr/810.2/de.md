@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.2"
 title: "Gesetz über die Abfallbewirtschaftung"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/23761/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/23762/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5375"
 format: "pdf"
 ---
@@ -80,10 +80,15 @@ b) Interkantonale Zusammenarbeit
 Die Abfallbewirtschaftung muss vorrangig auf interkantonaler Ebene
 entwickelt werden.
 Art. 5
+
 Kantonale Abfallplanung
+
 1 Die kantonale Abfallplanung ist für die Behörden verbindlich.
-2 Das Ausführungsreglement legt das Verfahren zur Genehmigung und
+2 Das
+
+Ausführungsreglement legt das Verfahren zur Genehmigung und
 Änderung des Plans fest.
+
 Art. 6
 Berufliche Normen
 Das Ausführungsreglement kann die Anwendung beruflicher Normen zur
@@ -158,9 +163,12 @@ ihnen dieses Gesetz auferlegt, an Dritte übertragen.
 Abfallentsorgung
 1. Allgemeine Bestimmungen
 Art. 12
+
 Grundsätze
+
 1 Die Abfallentsorgung muss umweltverträglich erfolgen.
 2 Die Abfälle müssen in den dafür vorgesehenen Anlagen entsorgt werden.
+
 Art. 13
 
 Entsorgungspflicht
@@ -174,7 +182,6 @@ Sie entsorgen ferner die Abfälle von unbekannten oder
 zahlungsunfähigen Inhabern.
 3 Der Staat entsorgt die Abfälle aus dem kantonalen Strassenunterhalt.
 4 Die Entsorgung der übrigen Abfälle obliegt den Inhabern.
-
 4
 
 Abfallbewirtschaftung – G
@@ -287,8 +294,11 @@ kann der Staat eine vorgezogene Gebühr erheben.
 2 Der Betrag dieser Gebühr dient einzig dazu, die tatsächlichen
 Entsorgungskosten zu decken.
 Art. 26
+
 Verwaltungsgebühren
+
 1 Die Kantons- und Gemeindebehörden erheben Verwaltungsgebühren für
+
 die Bewilligungen, die Kontrollmassnahmen und die übrigen Leistungen
 nach diesem Gesetz und dessen Ausführungsbestimmungen.
 2 Der Tarif der kantonalen Verwaltungsgebühren wird vom Staatsrat
@@ -302,16 +312,20 @@ zahlungsunfähig, so werden die Kosten, gegebenenfalls nach Abzug der
 Bundesbeiträge, vom Staat übernommen.
 Art. 28
 Abfallbewirtschaftungsfonds
-1
 Der Staat kann zu gegebener Zeit einen kantonalen
 Abfallbewirtschaftungsfonds errichten; dieser soll dazu dienen, die
 Sanierung von durch Abfälle belasteten Standorten zu finanzieren, sobald
 der entsprechende Kataster erstellt ist.
 2 Die Finanzierung und die Verwaltung des Fonds wird in der
 Spezialgesetzgebung geregelt.
+1
+
 Art. 29
+
 Rückerstattung der Beiträge
+
 1 Wird die Anlage, für die der Beitrag gewährt wurde, zu einem anderen
+
 Zweck genutzt, so wird der Beitrag ganz oder teilweise zurückgefordert.
 2 Das gleiche gilt, wenn die Auflagen oder Bedingungen, zu denen der
 Beitrag gewährt wurde, nicht eingehalten werden oder wenn der
@@ -341,11 +355,14 @@ Grundstücken, Bauten und Anlagen, die der Abfallbewirtschaftung dienen.
 Sie müssen sich über ihre Identität und ihre Ermächtigung ausweisen.
 Art. 32
 b) Unerlaubte Abfallentsorgung
-1 Die Direktion und die Gemeinden bezeichnen die Personen, die
+Die Direktion und die Gemeinden bezeichnen die Personen, die
 beauftragt sind, geeignete Massnahmen zur Identifizierung des Inhalts und
 des Inhabers der auf unerlaubte Weise entsorgten Abfälle zu treffen.
-2 Diese Personen dürfen Informationen in dieser Sache nur bekanntmachen,
-wenn und soweit ein Verfahren es notwendig macht.
+2
+Diese Personen dürfen Informationen in dieser Sache nur
+bekanntmachen, wenn und soweit ein Verfahren es notwendig macht.
+1
+
 Art. 33
 Rechtsmittel
 Die in Anwendung dieses Gesetzes getroffenen Entscheide sind nach dem
@@ -372,22 +389,21 @@ zuwiderhandelt.
 Art. 35
 b) Strafen und Zuständigkeit
 1 Folgende Ordnungsstrafen können verhängt werden:
-a) eine Busse bis zu 10 000 Franken; sie kann nicht in Haft umgewandelt
-werden;
+a) Busse bis zu 10 000 Franken;
 b) die Aufhebung oder der Widerruf der Betriebs- oder
 Transportbewilligung.
 2 Die Direktion ist die zuständige Behörde für die Verhängung von
 Ordnungsstrafen.
 Art. 36
 Strafbestimmungen
-1 Mit Haft oder Busse wird bestraft, wer absichtlich:
+1 Mit Busse wird bestraft, wer absichtlich oder fahrlässig:
 a) Abfälle ausserhalb der dafür vorgesehenen Anlagen entsorgt (Art. 12
 Abs. 2 und 20 Abs. 2);
 b) die aus einem Einzugsgebiet stammenden Abfälle nicht zur
 entsprechenden Anlage oder zu den entsprechenden Anlagen führt.
 2 Der Betreiber einer Anlage, der in Anwendung von Artikel 34 mit einer
-Ordnungsstrafe bestraft wurde, wird ebenfalls mit Haft oder Busse bestraft.
-3 Handelt der Täter aus Fahrlässigkeit, so wird er mit einer Busse bestraft.
+Ordnungsstrafe bestraft wurde, wird ebenfalls mit Busse bestraft.
+3…
 4 Die Verfolgung und Beurteilung strafbarer Handlungen erfolgen nach
 dem Gesetz über die Gerichtsorganisation und der Strafprozessordnung.
 5 Die Strafbestimmungen des Bundes bleiben vorbehalten.
@@ -405,6 +421,7 @@ a) Gewässerschutz
 Das Ausführungsgesetz vom 22. Mai 1974 zum Bundesgesetz vom
 8. Oktober 1971 über den Schutz der Gewässer gegen Verunreinigung
 (SGF 812.1) wird wie folgt geändert:
+
 9
 
 Abfallbewirtschaftung – G
