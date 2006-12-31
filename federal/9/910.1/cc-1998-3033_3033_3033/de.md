@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033"
 title: "Bundesgesetz vom 29. April 1998 über die Landwirtschaft (Landwirtschaftsgesetz, LwG)"
 short: "LwG"
 lang: "de"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20061001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20061001-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -109,8 +109,7 @@ die Produktion verwertbarer Erzeugnisse aus Pflanzenbau und Nutztierhaltung;
 
 b.
 
-die Aufbereitung, die Lagerung und den Verkauf der entsprechenden
-Erzeugnisse auf den Produktionsbetrieben;
+die Aufbereitung, die Lagerung und den Verkauf der entsprechenden Erzeugnisse auf den Produktionsbetrieben;
 
 c.
 
@@ -346,8 +345,7 @@ Allgemeines
 
 1 Im Interesse der Glaubwürdigkeit und zur Förderung von Qualität und Absatz kann
 
-der Bundesrat Vorschriften über die Kennzeichnung von landwirtschaftlichen
-Erzeugnissen und deren Verarbeitungsprodukten erlassen, die:
+der Bundesrat Vorschriften über die Kennzeichnung von landwirtschaftlichen Erzeugnissen und deren Verarbeitungsprodukten erlassen, die:
 a.
 
 nach bestimmten Verfahren hergestellt werden;
@@ -396,13 +394,9 @@ b.
 
 die Kontrolle.
 
-2 Erzeugnisse
+2 Erzeugnisse dürfen nur dann als besonders umweltschonend und tiergerecht ge-
 
-dürfen nur dann als besonders umweltschonend und tiergerecht
-gekennzeichnet werden, wenn die entsprechenden Produktionsvorschriften für den
-gesamten Betrieb gelten. Der Bundesrat kann in besonderen Fällen Ausnahmen
-gewähren.
-
+kennzeichnet werden, wenn die entsprechenden Produktionsvorschriften für den gesamten Betrieb gelten. Der Bundesrat kann in besonderen Fällen Ausnahmen gewähren.
 3 Der Bundesrat kann Richtlinien privater Organisationen anerkennen, wenn sie die
 
 Anforderungen nach Absatz 1 Buchstabe a enthalten.
@@ -438,8 +432,7 @@ die Kontrolle.
 
 3 Eingetragene Ursprungsbezeichnungen oder geographische Angaben können nicht
 
-zu Gattungsbezeichnungen werden. Gattungsbezeichnungen dürfen nicht als
-Ursprungsbezeichnungen oder als geographische Angaben eingetragen werden.
+zu Gattungsbezeichnungen werden. Gattungsbezeichnungen dürfen nicht als Ursprungsbezeichnungen oder als geographische Angaben eingetragen werden.
 4 Wenn ein Kantons- oder Ortsname in einer Ursprungsbezeichnung oder einer geo-
 
 graphischen Angabe verwendet wird, ist sicherzustellen, dass die Registrierung mit
@@ -598,7 +591,8 @@ tarifgesetzes vom 9. Oktober 198619 (Generaltarif) festgelegt.
 
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4217 4232; BBl 2002 4721 7234).
-Fassung gemäss Ziff. III des BG vom 24. März 2000 über die Aufhebung des Getreidegesetzes, in Kraft seit 1. Juli 2001 (AS 2001 1539; BBl 1999 9261).
+Fassung gemäss Ziff. III des BG vom 24. März 2000 über die Aufhebung des
+Getreidegesetzes, in Kraft seit 1. Juli 2001 (AS 2001 1539; BBl 1999 9261).
 SR 632.10
 
 910.1
@@ -827,8 +821,7 @@ gentierungsperiode dem Markt anpassen. Kontingentskürzungen werden nicht entsch
 betroffenen Produzentinnen und Produzenten, auch innerhalb der Kontingentsperiode, an, sofern:
 a.
 
-der Beschluss der Branchenorganisation, dieses Begehren zu stellen, die
-Anforderungen nach Artikel 9 und seiner Ausführungsbestimmungen erfüllt;
+der Beschluss der Branchenorganisation, dieses Begehren zu stellen, die Anforderungen nach Artikel 9 und seiner Ausführungsbestimmungen erfüllt;
 
 b.
 
@@ -1099,8 +1092,7 @@ Meldepflicht
 
 a.
 
-wie viel Verkehrsmilch die Produzenten und Produzentinnen abgeliefert
-haben; und
+wie viel Verkehrsmilch die Produzenten und Produzentinnen abgeliefert haben; und
 
 b.
 
@@ -1173,15 +1165,12 @@ Abgabe
 1 Bewirtschafter oder Bewirtschafterinnen von Betrieben, welche den Höchstbestand
 
 nach Artikel 46 überschreiten, müssen eine jährliche Abgabe entrichten.
-2 Der
+2 Der Bundesrat setzt die Abgabe so fest, dass die Haltung überzähliger Tiere un-
 
-Bundesrat setzt die Abgabe so fest, dass die Haltung überzähliger Tiere
-unwirtschaftlich ist.
-3 Halten
+wirtschaftlich ist.
+3 Halten mehrere Bewirtschafter oder Bewirtschafterinnen Tiere im gleichen Be-
 
-mehrere Bewirtschafter oder Bewirtschafterinnen Tiere im gleichen
-Betrieb, so bestimmt sich ihre Abgabe nach ihrem Anteil am gesamten Tierbestand.
-
+trieb, so bestimmt sich ihre Abgabe nach ihrem Anteil am gesamten Tierbestand.
 4 Betriebsteilungen zur Umgehung der Höchstbestandesbestimmungen werden nicht
 
 anerkannt.
@@ -1261,8 +1250,7 @@ vorübergehenden Überschüssen im Fleischmarkt durchzuführen;
 
 b.
 
-das Marktgeschehen auf öffentlichen Märkten und in Schlachthöfen zu
-überwachen;
+das Marktgeschehen auf öffentlichen Märkten und in Schlachthöfen zu überwachen;
 
 c.
 
@@ -1311,8 +1299,7 @@ die Unterstützung der Inlandeierproduktion von bäuerlichen Betrieben;
 
 b.
 
-die Finanzierung von Verwertungsmassnahmen zu Gunsten der Schweizer
-Eier.
+die Finanzierung von Verwertungsmassnahmen zu Gunsten der Schweizer Eier.
 
 Art. 5346
 
@@ -1393,8 +1380,7 @@ Art. 56
 Ölsaaten
 
 Um eine angemessene Versorgung mit inländischen pflanzlichen Ölen und Proteinen
-sicherzustellen, kann der Bund für die Produktion und die Verarbeitung von
-Ölsaaten sowie für die Produktion von Körnerleguminosen Beiträge ausrichten.
+sicherzustellen, kann der Bund für die Produktion und die Verarbeitung von Ölsaaten sowie für die Produktion von Körnerleguminosen Beiträge ausrichten.
 Art. 57
 
 Kartoffeln
@@ -1579,8 +1565,7 @@ die Aufnahme seiner Tätigkeit der Kontrollbehörde melden;
 
 c.
 
-Buch führen über den gesamten Verkehr mit Produkten nach Artikel 67
-Absatz 2;
+Buch führen über den gesamten Verkehr mit Produkten nach Artikel 67 Absatz 2;
 
 d.
 
@@ -1600,8 +1585,7 @@ Endverbrauchern veräussern;
 
 b.
 
-Betriebe, die ausschliesslich mit in Flaschen abgefüllten Produkten nach
-Artikel 67 Absatz 2 handeln oder solche Produkte zum Genuss vor Ort verkaufen;
+Betriebe, die ausschliesslich mit in Flaschen abgefüllten Produkten nach Artikel 67 Absatz 2 handeln oder solche Produkte zum Genuss vor Ort verkaufen;
 
 c.
 
@@ -1731,8 +1715,7 @@ Bundesgesetz
 
 b.
 
-Direktzahlungen für Flächen in der ausländischen Wirtschaftszone nach
-Artikel 28 des Zollgesetzes vom 1. Oktober 192562 ausrichten;
+Direktzahlungen für Flächen in der ausländischen Wirtschaftszone nach Artikel 28 des Zollgesetzes vom 1. Oktober 192562 ausrichten;
 
 c.
 
@@ -1825,11 +1808,10 @@ auf Rauhfutterbasis aus.
 2 Beiträge werden ausgerichtet für die Haltung von Rindvieh, Tieren der Pferdegat-
 
 tung, Schafen und Ziegen.
-3 Die
+3 Die Beiträge werden entsprechend gekürzt, wenn für den gesamten auf dem Be-
 
-Beiträge werden entsprechend gekürzt, wenn für den gesamten auf dem
-Betrieb gehaltenen Bestand an rauhfutterverzehrenden Nutztieren keine ausreichende betriebseigene Rauhfuttergrundlage vorhanden ist.
-
+trieb gehaltenen Bestand an rauhfutterverzehrenden Nutztieren keine ausreichende
+betriebseigene Rauhfuttergrundlage vorhanden ist.
 4 Der Bundesrat bestimmt den Beitrag je Grossvieheinheit unter Berücksichtigung
 
 der Produktionserschwernisse.
@@ -2130,7 +2112,7 @@ Artikel 81 durch das Bundesamt genehmigt wurden, sind, soweit sie nicht durch
 Zinsen gedeckt werden, entsprechend ihrer Beteiligung am Darlehen auf Bund und
 Kanton aufzuteilen.
 
-2. Kapitel:80 Umschulungsbeihilfen
+2. Kapitel: 80 Umschulungsbeihilfen
 Art. 86a
 1 Der Bund kann für selbständig in der Landwirtschaft tätige Personen oder ihre
 
@@ -2241,8 +2223,7 @@ Landwirtschaft
 
 e.
 
-Der Gesuchsteller oder die Gesuchstellerin setzt, soweit es zumutbar ist,
-eigene Mittel und Kredite ein.
+Der Gesuchsteller oder die Gesuchstellerin setzt, soweit es zumutbar ist, eigene Mittel und Kredite ein.
 
 f.
 
@@ -2317,9 +2298,9 @@ Bundesgesetz
 3 Die Gewährung eines Bundesbeitrages setzt die Leistung eines angemessenen Bei-
 
 trages des Kantons einschliesslich seiner öffentlich-rechtlichen Gebietskörperschaften voraus.
-4 Der Bundesrat kann an die Gewährung der Beiträge Voraussetzungen und Auf-
+4 Der Bundesrat kann an die Gewährung der Beiträge Voraussetzungen und Aufla-
 
-lagen knüpfen.
+gen knüpfen.
 Art. 94
 
 Begriffe
@@ -2344,8 +2325,7 @@ b.
 
 Alpgebäude;
 
-c.86 gemeinschaftliche Bauten im Berggebiet, die von Produzenten oder Produzentinnen zur Aufbereitung, Lagerung und Vermarktung in der Region
-erzeugter Produkte selbst erstellt werden.
+c.86 gemeinschaftliche Bauten im Berggebiet, die von Produzenten oder Produzentinnen zur Aufbereitung, Lagerung und Vermarktung in der Region erzeugter Produkte selbst erstellt werden.
 Art. 95
 
 Bodenverbesserungen
@@ -2500,6 +2480,10 @@ Werke und Anlagen sowie landwirtschaftliche Gebäude, die mit
 Bundesbeiträgen verbessert worden sind, dürfen während 20 Jahren nach der
 Schlusszahlung des Bundesbeitrages ihrem landwirtschaftlichen Zweck nicht entfremdet werden, zudem darf Boden, welcher Gegenstand einer Güterzusammenlegung war, nicht zerstückelt werden.
 
+2 Wer das Verbot der Zweckentfremdung oder der Zerstückelung verletzt, hat die
+
+vom Bund geleisteten Beiträge zurückzuerstatten und allen verursachten Schaden zu
+ersetzen.
 89
 
 SR 210
@@ -2510,10 +2494,6 @@ SR 210
 
 Landwirtschaft
 
-2 Wer das Verbot der Zweckentfremdung oder der Zerstückelung verletzt, hat die
-
-vom Bund geleisteten Beiträge zurückzuerstatten und allen verursachten Schaden zu
-ersetzen.
 3 Der Kanton kann Ausnahmen vom Zweckentfremdungs- und Zerstückelungsverbot
 
 bewilligen, wenn wichtige Gründe vorliegen. Er entscheidet, ob die geleisteten Beiträge ganz oder teilweise zurückzuerstatten sind oder ob auf eine Rückerstattung
@@ -2556,9 +2536,9 @@ Art. 105
 
 Grundsatz
 
-1 Der Bund stellt den Kantonen finanzielle Mittel für Investitionskredite zur Ver-
+1 Der Bund stellt den Kantonen finanzielle Mittel für Investitionskredite zur Verfü-
 
-fügung für:
+gung für:
 a.
 
 einzelbetriebliche Massnahmen;
@@ -2571,17 +2551,22 @@ gemeinschaftliche Massnahmen.
 3 Die Darlehen sind innert längstens 20 Jahren zurückzuzahlen. Der Bundesrat regelt
 
 die Einzelheiten.
+4 Soll das Darlehen durch ein Grundpfandrecht gesichert werden, so kann die öffent-
+
+liche Beurkundung des Pfandvertrages durch eine Verfügung der Behörde, welche
+das Darlehen gewährt, ersetzt werden.90
+
+90
 
 36
+
+Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4217 4232; BBl 2002 4721 7234).
 
 910.1
 
 Bundesgesetz
 
-4 Soll das Darlehen durch ein Grundpfandrecht gesichert werden, so kann die öffent-
-
-liche Beurkundung des Pfandvertrages durch eine Verfügung der Behörde, welche
-das Darlehen gewährt, ersetzt werden.90
 Art. 106
 
 Investitionskredite für einzelbetriebliche Massnahmen
@@ -2625,16 +2610,17 @@ und landwirtschaftsnahen Bereich, um zusätzliche Einkommensmöglichkeiten zu sc
 
 Wohnbau- und Eigentumsförderungsgesetzes vom 4. Oktober 197494 und des Bundesgesetzes vom 20. März 197095 über die Verbesserung der Wohnverhältnisse in
 Berggebieten eingesetzt werden.
+5 Der Bundesrat kann Voraussetzungen und Auflagen festlegen sowie Ausnahmen
 
-90
+von der Selbstbewirtschaftung und der pauschalen Gewährung von Investitionskrediten vorsehen.96
+
 91
 92
 93
 94
 95
+96
 
-Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4217 4232; BBl 2002 4721 7234).
 SR 220
@@ -2642,6 +2628,8 @@ Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4217 4232; BBl 2002 4721 7234).
 SR 843
 SR 844
+Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4217 4232; BBl 2002 4721 7234).
 
 37
 
@@ -2649,9 +2637,6 @@ SR 844
 
 Landwirtschaft
 
-5 Der Bundesrat kann Voraussetzungen und Auflagen festlegen sowie Ausnahmen
-
-von der Selbstbewirtschaftung und der pauschalen Gewährung von Investitionskrediten vorsehen.96
 Art. 107
 
 Investitionskredite für gemeinschaftliche Massnahmen
@@ -2697,16 +2682,20 @@ Grund vorliegt.
 2 In Härtefällen kann anstelle des Widerrufs eine Verzinsung des Investitionskredites
 
 verlangt werden.
+Art. 110
 
-96
+Verwendung von Rückzahlungen und Zinsen
+
+1 Der Kanton setzt Rückzahlungen von Darlehen und Zinsen wieder für Investi-
+
+tionskredite ein.
+
 97
 98
 99
 
 38
 
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4217 4232; BBl 2002 4721 7234).
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
@@ -2718,13 +2707,6 @@ Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
 
 Bundesgesetz
 
-Art. 110
-
-Verwendung von Rückzahlungen und Zinsen
-
-1 Der Kanton setzt Rückzahlungen von Darlehen und Zinsen wieder für Investi-
-
-tionskredite ein.
 2 Übersteigen Rückzahlungen und Zinsen im Kanton den Bedarf, so kann das Bun-
 
 desamt die nicht benötigten Mittel:
@@ -2768,22 +2750,14 @@ Eidgenössische Versuchs- und Untersuchungsanstalten
 verteilt.
 3 Sie sind dem Bundesamt unterstellt.
 
-100
-
-Fassung gemäss Anhang Ziff. II 5 des Berufsbildungsgesetzes vom 13. Dez. 2002,
-in Kraft seit 1. Jan. 2004 (SR 412.10).
-
-39
-
-910.1
-
-Landwirtschaft
-
 Art. 115
 
 Aufgaben der Versuchs- und Untersuchungsanstalten
 
 Die Versuchs- und Untersuchungsanstalten haben insbesondere folgende Aufgaben:
+
+100
+
 a.
 
 Sie erarbeiten die wissenschaftlichen Erkenntnisse und die technischen
@@ -2796,6 +2770,15 @@ Sie erarbeiten wissenschaftliche Grundlagen für agrarpolitische Entscheide.
 c.
 
 Sie entwickeln, begleiten und evaluieren agrarpolitische Massnahmen.
+
+Fassung gemäss Anhang Ziff. II 5 des Berufsbildungsgesetzes vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2004 (SR 412.10).
+
+39
+
+910.1
+
+Landwirtschaft
 
 d.
 
@@ -2834,19 +2817,6 @@ Forschung, namentlich zu deren langfristigen Planung, ab.
 Art. 118–135
 Aufgehoben
 
-101
-
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
-102 Aufgehoben durch Anhang Ziff. II 5 des Berufsbildungsgesetzes vom 13. Dez. 2002,
-mit Wirkung seit 1. Jan. 2004 (SR 412.10).
-
-40
-
-910.1
-
-Bundesgesetz
-
 2a. Kapitel:103 Beratung
 Art. 136
 
@@ -2858,6 +2828,21 @@ der bäuerlichen Hauswirtschaft Beschäftigten behilflich sind, berufsbezogene P
 2 Der Bund fördert die Beratungsdienste. Im Einvernehmen mit den Kantonen kann
 
 er auch private Beratungsdienste fördern.
+
+101
+
+Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4217 4232; BBl 2002 4721 7234).
+102 Aufgehoben durch Anhang Ziff. II 5 des Berufsbildungsgesetzes vom 13. Dez. 2002,
+mit Wirkung seit 1. Jan. 2004 (SR 412.10).
+103 Vorheriger Abschnitt 4 von Kap. 2. Fassung gemäss Anhang Ziff. II 5 des Berufsbildungsgesetzes vom 13. Dez. 2002, in Kraft seit 1. Jan. 2004 (SR 412.10).
+
+40
+
+910.1
+
+Bundesgesetz
+
 3 Der
 
 Bund kann Beratungszentralen, welche die Beratungsdienste unterstützen,
@@ -2891,22 +2876,6 @@ ten und Beratungszentralen erbrachten Leistungen.
 legt die Höhe der Finanzhilfe nach Leistungskategorie und Tätigkeitsbereich fest.
 Art. 139106
 
-103
-
-Vorheriger Abschnitt 4 von Kap. 2. Fassung gemäss Anhang Ziff. II 5 des
-Berufsbildungsgesetzes vom 13. Dez. 2002, in Kraft seit 1. Jan. 2004 (SR 412.10).
-104 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
-105 AS 2004 2153
-106 Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
-
-41
-
-910.1
-
-Landwirtschaft
-
 3. Kapitel: Pflanzen- und Tierzucht
 1. Abschnitt: Pflanzenzüchtung
 Art. 140
@@ -2927,6 +2896,21 @@ den Verhältnissen der verschiedenen Landesgegenden angepasst sind.
 2 Er kann privaten Züchtungsbetrieben und Fachorganisationen, die Leistungen im
 
 öffentlichen Interesse erbringen, Beiträge ausrichten, namentlich für:
+
+104
+
+Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4217 4232; BBl 2002 4721 7234).
+105 AS 2004 2153
+106 Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 4217 4232; BBl 2002 4721 7234).
+
+41
+
+910.1
+
+Landwirtschaft
+
 a.
 
 Züchtung, Reinhaltung und Verbesserung von Sorten;
@@ -2984,12 +2968,6 @@ Massnahmen zur Erhaltung der Schweizer Rassen.
 
 2 Die Zucht von transgenen Tieren ist von Beiträgen ausgeschlossen.
 
-42
-
-910.1
-
-Bundesgesetz
-
 Art. 143
 
 Voraussetzungen
@@ -3015,6 +2993,12 @@ Anerkennung von Organisationen
 1 Das Bundesamt anerkennt die Organisationen. Es hört vorgängig die Kantone an.
 2 Der Bundesrat regelt die Voraussetzungen.
 
+42
+
+910.1
+
+Bundesgesetz
+
 Art. 145
 
 Künstliche Besamung
@@ -3031,7 +3015,10 @@ Art. 146
 Tierzüchterische und genealogische Einfuhrbedingungen
 
 Der Bundesrat kann für die Einfuhr von Zuchttieren, Sperma, Eizellen und Embryonen züchterische und genealogische Bedingungen festlegen.
-Art. 146a 107 Gentechnisch veränderte Nutztiere
+Art. 146a107
+
+Gentechnisch veränderte Nutztiere
+
 Der Bundesrat kann Vorschriften über die Zucht, die Einfuhr oder das Inverkehrbringen von gentechnisch veränderten Nutztieren erlassen.
 Art. 147
 
@@ -3044,24 +3031,30 @@ betreiben.
 
 2 Das Gestüt ist dem Bundesamt unterstellt.
 
-107
-
-Eingefügt durch Anhang Ziff. 8 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
-1. Jan. 2004 (SR 814.91).
-
-43
-
-910.1
-
-Landwirtschaft
-
-7. Titel: Pflanzenschutz und Produktionsmittel108
+7. Titel: Pflanzenschutz und Produktionsmittel 108
 1. Kapitel: Ausführungsbestimmungen109
 Art. 148
 1 Der Bund erlässt Vorschriften zur Verhinderung von Schäden durch Schadorganis-
 
 men sowie durch das Inverkehrbringen von ungeeigneten Produktionsmitteln.
 2 Er beachtet dabei die Erfordernisse der Produktesicherheit.110
+
+107
+
+Eingefügt durch Anhang Ziff. 8 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
+1. Jan. 2004 (SR 814.91).
+108 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4217 4232; BBl 2002 4721 7234).
+109 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4217 4232; BBl 2002 4721 7234).
+110 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4217 4232; BBl 2002 4721 7234).
+
+43
+
+910.1
+
+Landwirtschaft
 
 2. Kapitel:111 Vorsorgemassnahmen
 Art. 148a
@@ -3086,8 +3079,6 @@ neuer wissenschaftlicher Erkenntnisse zu überprüfen und anzupassen.
 
 3 Als Vorsorgemassnahmen kann der Bundesrat insbesondere:
 
-108
-
 a.
 
 die Einfuhr, das Inverkehrbringen und die Verwendung von Produktionsmitteln einschränken, an Bedingungen knüpfen oder verbieten;
@@ -3096,21 +3087,6 @@ b.
 
 die Einfuhr und das Inverkehrbringen von Pflanzenmaterial und Gegenständen, die Träger von besonders gefährlichen Schadorganismen sein können,
 einschränken, an Bedingungen knüpfen oder verbieten.
-
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
-109 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
-110 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
-111 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
-
-44
-
-910.1
-
-Bundesgesetz
 
 3. Kapitel:112 Pflanzenschutz
 1. Abschnitt: Grundlagen
@@ -3132,6 +3108,19 @@ Kantone
 Die Kantone unterhalten einen Pflanzenschutzdienst, der insbesondere Gewähr dafür
 bietet, dass im Inland Massnahmen zur Bekämpfung der Schadorganismen richtig
 durchgeführt werden.
+
+111
+
+Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4217 4232; BBl 2002 4721 7234).
+112 Ursprünglich: 1. Kap.
+
+44
+
+910.1
+
+Bundesgesetz
+
 Art. 151
 
 Grundsätze des Pflanzenschutzes
@@ -3161,8 +3150,6 @@ Schadorganismen sein können.
 
 2 Er kann insbesondere:
 
-112
-
 a.
 
 festlegen, dass bestimmtes Pflanzenmaterial nur mit einer Bewilligung in
@@ -3175,14 +3162,6 @@ Vorschriften erlassen über die Registrierung und die Kontrolle von Betrieben, d
 c.
 
 diese Betriebe verpflichten, über solches Pflanzenmaterial Buch zu führen;
-
-Ursprünglich: 1. Kap.
-
-45
-
-910.1
-
-Landwirtschaft
 
 d.
 
@@ -3215,6 +3194,12 @@ c.
 die Behandlung, Desinfizierung oder Vernichtung von Kulturen, Pflanzenmaterial, Produktionsmitteln und Gegenständen anordnen, die von besonders
 gefährlichen Schadorganismen befallen sind oder befallen sein könnten.
 
+45
+
+910.1
+
+Landwirtschaft
+
 3. Abschnitt: Aufwendungen für die Schadorganismenbekämpfung
 Art. 154
 
@@ -3232,8 +3217,7 @@ Art. 155
 Leistungen des Bundes
 
 Der Bund übernimmt in der Regel 50 Prozent, in ausserordentlichen Situationen bis
-zu 75 Prozent der anerkannten Kosten der Kantone für die Durchführung der
-Bekämpfungsmassnahmen nach Artikel 153.
+zu 75 Prozent der anerkannten Kosten der Kantone für die Durchführung der Bekämpfungsmassnahmen nach Artikel 153.
 Art. 156
 
 Abfindung für Schäden
@@ -3246,21 +3230,13 @@ durch Desinfektion oder ähnliche Vorkehren in ihrem Wert verringert oder vernic
 2 Die Abfindungen werden in einem möglichst einfachen und für die geschädigte
 
 Person kostenlosen Verfahren endgültig festgelegt:
-
-46
-
-910.1
-
-Bundesgesetz
-
 a.
 
 vom Bundesamt, wenn es sich um Massnahmen handelt, die an der Landesgrenze oder durch das Bundesamt im Landesinnern angeordnet wurden;
 
 b.
 
-von der zuständigen kantonalen Verwaltungsbehörde, wenn es sich um
-andere Massnahmen im Landesinnern handelt.113
+von der zuständigen kantonalen Verwaltungsbehörde, wenn es sich um andere Massnahmen im Landesinnern handelt.113
 
 3 Der Bund vergütet den Kantonen mindestens einen Drittel der durch solche Abfin-
 
@@ -3277,6 +3253,19 @@ beauftragen.
 2 Die privaten Organisationen werden für die Erfüllung dieser Kontrollaufgaben
 
 entschädigt.
+
+113
+
+Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4217 4232; BBl 2002 4721 7234).
+114 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4217 4232; BBl 2002 4721 7234).
+
+46
+
+910.1
+
+Bundesgesetz
 
 4. Kapitel: Produktionsmittel115
 Art. 158
@@ -3311,24 +3300,6 @@ und Gebrauchsgegenstände ergeben, welche die Anforderungen der Lebensmittelgese
 
 2 Wer Produktionsmittel verwendet, muss die Verwendungsanweisungen beachten.
 
-113
-
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
-114 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
-115 Ursprünglich Kap. 2. Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit
-1. Jan. 2004 (AS 2003 4217 4232; BBl 2002 4721 7234).
-116 Ausdruck gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234). Diese Änd. ist im ganzen Erlass
-berücksichtigt.
-
-47
-
-910.1
-
-Landwirtschaft
-
 Art. 159a117
 
 Vorschriften über die Verwendung
@@ -3353,6 +3324,22 @@ b.
 
 Produzenten und Produzentinnen von Futtermitteln und pflanzlichem Vermehrungsmaterial;
 
+115
+
+Ursprünglich Kap. 2. Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit
+1. Jan. 2004 (AS 2003 4217 4232; BBl 2002 4721 7234).
+116 Ausdruck gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4217 4232; BBl 2002 4721 7234). Diese Änd. ist im ganzen Erlass
+berücksichtigt.
+117 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4217 4232; BBl 2002 4721 7234).
+
+47
+
+910.1
+
+Landwirtschaft
+
 c.
 
 Produzenten und Produzentinnen anderer Produktionsmittel, sofern die Kontrolle ihrer Herstellungsverfahren wesentlich dazu beiträgt, dass diese Produktionsmittel die Anforderungen für das Inverkehrbringen erfüllen.118
@@ -3371,28 +3358,11 @@ werden anerkannt, soweit die agronomischen und umweltrelevanten Bedingungen
 für den Einsatz der Produktionsmittel vergleichbar sind. Der Bundesrat kann Ausnahmen vorsehen.119
 7 Die Einfuhr und das Inverkehrbringen von in der Schweiz und im Ausland zuge-
 
-lassenen Produktionsmitteln ist frei. Diese werden von der zuständigen Stelle
-bezeichnet.
+lassenen Produktionsmitteln ist frei. Diese werden von der zuständigen Stelle bezeichnet.
 8 Die Verwendung von Antibiotika und ähnlichen Stoffen als Leistungsförderer für
 
 Tiere ist verboten. Der Einsatz zu therapeutischen Zwecken ist meldepflichtig und
 mit einem Behandlungsjournal zu belegen. Für importiertes Fleisch trifft der Bundesrat Massnahmen gemäss Artikel 18.
-
-117
-
-Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
-118 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
-119 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
-
-48
-
-910.1
-
-Bundesgesetz
-
 Art. 161
 
 Kennzeichnung und Verpackung
@@ -3411,6 +3381,20 @@ dürfen, die in einem Sortenkatalog aufgenommen worden sind. Er regelt die Vorau
 3 Er kann die Aufnahme in einen Sortenkatalog eines anderen Landes der Aufnahme
 
 in den Schweizer Sortenkatalog gleichstellen.
+
+118
+
+Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4217 4232; BBl 2002 4721 7234).
+119 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4217 4232; BBl 2002 4721 7234).
+
+48
+
+910.1
+
+Bundesgesetz
+
 Art. 163
 
 Isolierungsvorschriften
@@ -3450,22 +3434,28 @@ Im Allgemeinen
 1 Beim zuständigen Bundesamt kann Beschwerde erhoben werden gegen Verfügun-
 
 gen von Organisationen und Firmen nach Artikel 180.
+2 Gegen Verfügungen der Bundesämter, der Departemente und letzter kantonaler
+
+Instanzen in Anwendung dieses Gesetzes und seiner Ausführungsbestimmungen
+kann beim Bundesverwaltungsgericht Beschwerde erhoben werden; ausgenommen
+sind kantonale Verfügungen über Strukturverbesserungen, die mit Beiträgen unterstützt werden.120
+2bis Bevor das Bundesverwaltungsgericht über Beschwerden entscheidet, welche die
+Einfuhr, die Ausfuhr oder das Inverkehrbringen von Pflanzenschutzmitteln betreffen, hört es die am vorinstanzlichen Verfahren beteiligten Beurteilungsstellen an.121
+
+120
+
+Fassung gemäss Anhang Ziff. 125 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+121 Eingefügt durch Anhang Ziff. II 4 des Chemikaliengesetzes vom 15. Dez. 2000
+(SR 813.1). Fassung gemäss Anhang Ziff. 125 des Verwaltungsgerichtsgesetzes vom
+17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
+
 49
 
 910.1
 
 Landwirtschaft
 
-2 Gegen Verfügungen der Bundesämter, der Departemente und letzter kantonaler
-
-Instanzen in Anwendung dieses Gesetzes und seiner Ausführungsbestimmungen
-kann bei der Rekurskommission EVD Beschwerde erhoben werden; ausgenommen
-sind kantonale Verfügungen über Strukturverbesserungen, die mit Beiträgen unterstützt werden.120
-2bis Verfügungen von Bundesbehörden nach Absatz 2, welche die Einfuhr, Ausfuhr
-oder das Inverkehrbringen von Pflanzenschutzmitteln betreffen, unterliegen der
-Beschwerde an die Rekurskommission für Chemikalien. Die am vorinstanzlichen
-Verfahren beteiligten Beurteilungsstellen werden zum Schriftenwechsel nach Artikel
-57 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968121 eingeladen.122
 3 Das
 
 zuständige Bundesamt ist berechtigt, gegen Verfügungen der kantonalen
@@ -3482,7 +3472,8 @@ Milchkontingentierung
 
 Verfügungen über die Milchkontingentierung unterliegen der
 Beschwerde an eine regionale Rekurskommission. Die Entscheide der regionalen
-Rekurskommissionen können an die Rekurskommission EVD weitergezogen werden.
+Rekurskommissionen können an das Bundesverwaltungsgericht weitergezogen
+werden.122
 
 2 Das
 
@@ -3500,20 +3491,6 @@ Einspracheverfahren
 
 Der Bundesrat kann in den Ausführungserlassen ein Einspracheverfahren gegen erstinstanzliche Verfügungen vorsehen.
 
-120
-
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
-121 SR 172.021
-122 Eingefügt durch Anhang Ziff. II 4 des Chemikaliengesetzes vom 15. Dez. 2000, in Kraft
-seit 1. Aug. 2005 (SR 813.1; AS 2005 2293).
-
-50
-
-910.1
-
-Bundesgesetz
-
 2. Kapitel: Verwaltungsmassnahmen
 Art. 169
 
@@ -3521,6 +3498,11 @@ Allgemeine Verwaltungsmassnahmen
 
 Bei Widerhandlungen gegen dieses Gesetz, dessen Ausführungsbestimmungen oder
 die gestützt darauf erlassenen Verfügungen können folgende Verwaltungsmassnahmen ergriffen werden:
+
+122
+
+50
+
 a.
 
 Verwarnung;
@@ -3549,12 +3531,15 @@ g.
 
 Beschlagnahme;
 
-h.123 Ordnungsbusse
+Fassung des Satzes gemäss Anhang Ziff. 125 des Verwaltungsgerichtsgesetzes vom
+17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
 
-bis zu einem Betrag, der höchstens dem Erlös der zu
-Unrecht vermarkteten Produkte oder der zu Unrecht bezogenen Beiträge
-oder der falsch gemeldeten Berechnungsgrundlagen entspricht.
+910.1
 
+Bundesgesetz
+
+h.123 Ordnungsbusse bis zu einem Betrag, der höchstens dem Erlös der zu Unrecht vermarkteten Produkte oder der zu Unrecht bezogenen Beiträge oder
+der falsch gemeldeten Berechnungsgrundlagen entspricht.
 Art. 170
 
 Kürzung und Verweigerung von Beiträgen
@@ -3563,10 +3548,9 @@ Kürzung und Verweigerung von Beiträgen
 
 die Gesuchstellerin dieses Gesetz, die Ausführungsbestimmungen oder die gestützt
 darauf erlassenen Verfügungen verletzt.
-2 Die
+2 Die Kürzung oder Verweigerung gilt mindestens für die Jahre, in denen der Ge-
 
-Kürzung oder Verweigerung gilt mindestens für die Jahre, in denen der
-Gesuchsteller oder die Gesuchstellerin die Bestimmungen verletzt hat.
+suchsteller oder die Gesuchstellerin die Bestimmungen verletzt hat.
 Art. 171
 
 Rückerstattung von Beiträgen
@@ -3578,18 +3562,7 @@ erfüllt oder werden Auflagen oder Bedingungen nicht eingehalten, so werden Beit
 
 Anwendung der Strafbestimmungen zurückzuerstatten oder zu verrechnen.
 
-123
-
-Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
-
-51
-
-910.1
-
-Landwirtschaft
-
-3. Kapitel: Strafbestimmungen
+3. Kapitel: Strafbestimmungen124
 Art. 172
 
 Vergehen
@@ -3600,10 +3573,9 @@ Franken bestraft, wer vorsätzlich eine geschützte Ursprungsbezeichnung oder ei
 geschützte geographische Angabe (Art. 16) oder eine Ursprungsbezeichnung, eine
 kontrollierte Ursprungsbezeichnung oder eine Herkunftsbezeichnung (Art. 63)
 widerrechtlich verwendet.
-2 Wer
+2 Wer gewerbsmässig handelt, wird von Amtes wegen verfolgt. Die Strafe ist Ge-
 
-gewerbsmässig handelt, wird von Amtes wegen verfolgt. Die Strafe ist
-Gefängnis oder Busse bis zu 200 000 Franken.
+fängnis oder Busse bis zu 200 000 Franken.
 Art. 173
 
 Übertretungen
@@ -3615,6 +3587,20 @@ a.
 
 den nach den Artikeln 14 und 15 erlassenen oder anerkannten Vorschriften
 über Herstellungsverfahren, spezifische Produkteeigenschaften und Berggebiete zuwiderhandelt;
+
+123
+
+Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4217 4232; BBl 2002 4721 7234).
+124 Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+
+51
+
+910.1
+
+Landwirtschaft
 
 b.
 
@@ -3638,20 +3624,14 @@ Milch oder Milchprodukte in Missachtung der vom Bund gestützt auf dieses
 Gesetz erlassenen Vorschriften oder Verfügungen herstellt oder in Verkehr
 bringt;
 
-f.124 ohne Bewilligung Reben pflanzt, die Klassierungsbestimmungen nicht einhält oder seinen Pflichten beim Handel mit Wein nicht nachkommt;
-
-124
-
-52
-
+f.125 ohne Bewilligung Reben pflanzt, die Klassierungsbestimmungen nicht einhält oder seinen Pflichten beim Handel mit Wein nicht nachkommt;
 g.
 
 den Vorschriften über die künstliche Besamung nach Artikel 145 zuwiderhandelt;
 
 h.
 
-den nach den Artikeln 151, 152 oder 153 zum Schutze der Nutzpflanzen
-erlassenen Vorschriften zuwiderhandelt;
+den nach den Artikeln 151, 152 oder 153 zum Schutze der Nutzpflanzen erlassenen Vorschriften zuwiderhandelt;
 
 i.
 
@@ -3661,13 +3641,6 @@ k.
 
 der Zulassungspflicht (Art. 160) unterstellte landwirtschaftliche Produktionsmittel ohne Zulassung produziert, einführt oder in Verkehr bringt, Antibiotika und ähnliche Stoffe als Leistungsförderer für Tiere verwendet oder
 deren Einsatz zu therapeutischen Zwecken nicht meldet (Art. 160 Abs. 8);
-
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
-
-910.1
-
-Bundesgesetz
 
 l.
 
@@ -3689,7 +3662,7 @@ wird mit Busse bis zu 5000 Franken bestraft, wer vorsätzlich:
 
 a.
 
-einen Titel nach den Artikeln 128, 132, 134 oder 135125 führt, ohne die entsprechenden Prüfungen bestanden zu haben;
+einen Titel nach den Artikeln 128, 132, 134 oder 135126 führt, ohne die entsprechenden Prüfungen bestanden zu haben;
 
 b.
 
@@ -3700,12 +3673,25 @@ erklärt worden ist.
 5 In besonders leichten Fällen kann auf Strafverfolgung und Bestrafung verzichtet
 
 werden.
+125
+
+Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4217 4232; BBl 2002 4721 7234).
+126 Diese Art. sind aufgehoben. Siehe heute das Berufsbildungsgesetz vom 13. Dez. 2002
+(SR 412.10).
+
+52
+
+910.1
+
+Bundesgesetz
+
 Art. 174
 
 Personengemeinschaften und juristische Personen
 
 Wird die strafbare Handlung von einer juristischen Person oder einer Personengemeinschaft begangen, so gelten die Artikel 6 und 7 des Bundesgesetzes über das
-Verwaltungsstrafrecht vom 22. März 1974126.
+Verwaltungsstrafrecht vom 22. März 1974127.
 Art. 175
 
 Strafverfolgung
@@ -3714,28 +3700,13 @@ Strafverfolgung
 2 Wer die Vorschriften über die Ein-, Aus- oder Durchfuhr verletzt, wird nach der
 
 Zollgesetzgebung verfolgt und bestraft. In besonders leichten Fällen der Widerhandlung im Bereich der Bewirtschaftung der Einfuhrkontingente für landwirtschaftliche
-Erzeugnisse kann von einem Strafverfahren abgesehen werden.127
+Erzeugnisse kann von einem Strafverfahren abgesehen werden.128
 Art. 176
 
 Ausschluss der Artikel 37–39 des Subventionsgesetzes
 
-Die Artikel 37–39 des Subventionsgesetzes vom 5. Oktober 1990128 über Vergehen,
+Die Artikel 37–39 des Subventionsgesetzes vom 5. Oktober 1990129 über Vergehen,
 Erschleichung eines Vorteils und Strafverfolgung sind nicht anwendbar.
-
-125
-
-Diese Art. sind aufgehoben. Siehe heute das Berufsbildungsgesetz vom 13. Dez. 2002
-(SR 412.10).
-126 SR 313.0
-127 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
-128 SR 616.1
-
-53
-
-910.1
-
-Landwirtschaft
 
 9. Titel: Schlussbestimmungen
 1. Kapitel: Vollzug
@@ -3743,34 +3714,43 @@ Art. 177
 
 Bundesrat
 
-1 Der
+1 Der Bundesrat erlässt die erforderlichen Ausführungsbestimmungen, wo das Ge-
 
-Bundesrat erlässt die erforderlichen Ausführungsbestimmungen, wo das
-Gesetz die Zuständigkeit nicht anders regelt.
-
+setz die Zuständigkeit nicht anders regelt.
 2 Er kann den Erlass von Vorschriften vorwiegend technischer oder administrativer
 
 Natur auf das Departement oder seine Dienststellen sowie auf nachgeordnete Bundesämter übertragen.
-Art. 177a129
+Art. 177a130
 
 Internationale Vereinbarungen
 
 1 Der Bundesrat kann in eigener Zuständigkeit internationale Vereinbarungen im
 
 Agrarbereich abschliessen; ausgenommen sind Agrarhandelsabkommen.
-2 Das Bundesamt kann im Einvernehmen mit den übrigen interessierten Bundes-
+2 Das Bundesamt kann im Einvernehmen mit den übrigen interessierten Bundesäm-
 
-ämtern und -stellen mit ausländischen Agrarbehörden, öffentlich-rechtlichen Forschungsanstalten oder internationalen Organisationen Vereinbarungen technischer
+tern und -stellen mit ausländischen Agrarbehörden, öffentlich-rechtlichen Forschungsanstalten oder internationalen Organisationen Vereinbarungen technischer
 Natur abschliessen, insbesondere über:
-
-129
-
-54
-
 a.
 
 die Anerkennung von Prüf-, Konformitätsbewertungs-, Akkreditierungs-,
 Anmeldungs- und Zulassungsstellen im Agrarbereich;
+
+127
+128
+
+SR 313.0
+Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4217 4232; BBl 2002 4721 7234).
+129 SR 616.1
+130 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4217 4232; BBl 2002 4721 7234).
+
+53
+
+910.1
+
+Landwirtschaft
 
 b.
 
@@ -3795,19 +3775,11 @@ f.
 
 Direktzahlungen, Marktstützungsmassnahmen und Verwertungsbeiträge in
 Enklaven und im Fürstentum Liechtenstein, die im Zusammenhang stehen
-mit der Anwendung dieses Gesetzes und landwirtschaftsrelevanter Vorschriften im Bereiche der Gesetzgebung über Tierseuchen, Tierschutz,
-Gewässerschutz, Umweltschutz oder Natur- und Heimatschutz;
+mit der Anwendung dieses Gesetzes und landwirtschaftsrelevanter Vorschriften im Bereiche der Gesetzgebung über Tierseuchen, Tierschutz, Gewässerschutz, Umweltschutz oder Natur- und Heimatschutz;
 
 g.
 
 Projekte im Rahmen der internationalen Agrarforschung.
-
-Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
-
-910.1
-
-Bundesgesetz
 
 Art. 178
 
@@ -3845,6 +3817,13 @@ Die ihnen übertragenen Aufgaben und Befugnisse sind von der zuständigen Behör
 zu umschreiben. Über ihre Geschäfts- und Rechnungsführung haben sie dieser
 Behörde Rechenschaft abzulegen. Die parlamentarische Kontrolle in Bund und
 Kantonen bleibt vorbehalten.
+
+54
+
+910.1
+
+Bundesgesetz
+
 3 Der Bundesrat und die Kantone können die mitwirkenden Firmen und Organisa-
 
 tionen ermächtigen, für ihre Tätigkeit angemessene Gebühren zu erheben. Deren
@@ -3857,31 +3836,20 @@ Kontrolle
 
 gestützt darauf erlassenen Verfügungen erfordert, ordnen die Vollzugsorgane die
 erforderlichen Kontrollmassnahmen und Erhebungen an. Sie üben ihre Kontrolltätigkeit, soweit es gleichzeitig auch um den Vollzug anderer Bundesgesetze geht,
-gemeinsam und koordiniert mit den dafür zuständigen Kontrollorganen aus.130
+gemeinsam und koordiniert mit den dafür zuständigen Kontrollorganen aus.131
 2 Personen, Firmen oder Organisationen, die durch ihr rechtswidriges Verhalten
 Kontrollen veranlassen, erschweren oder verhindern, sind zur Deckung der daraus
 entstehenden Kosten verpflichtet.
 3 Der Bundesrat kann einzelne Kontrollmassnahmen und Erhebungen den Kantonen
 
 übertragen.
-130
-
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
-
-55
-
-910.1
-
-Landwirtschaft
-
-Art. 182131
+Art. 182132
 
 Verfolgung von Zuwiderhandlungen
 
 1 Der Bundesrat koordiniert den Vollzug des Lebensmittelgesetzes vom 9. Oktober
 
-1992132, des Zollgesetzes vom 1. Oktober 1925133 und des vorliegenden Gesetzes; er
+1992133, des Zollgesetzes vom 1. Oktober 1925134 und des vorliegenden Gesetzes; er
 kann ausserdem die Eidgenössische Steuerverwaltung zur Auskunft verpflichten.
 2 Der Bundesrat setzt eine Zentralstelle zur Ermittlung von Zuwiderhandlungen ein
 
@@ -3907,6 +3875,22 @@ gestützt darauf erlassenen Verfügungen erfordert, sind den zuständigen Organe
 Prüfung vorübergehend auszuhändigen; im weitern sind der Zutritt zum Betrieb und
 zu Geschäfts- und Lagerräumen sowie Einsicht in Bücher und Korrespondenzen zu
 gewähren und Probeentnahmen zu dulden.
+
+131
+
+Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4217 4232; BBl 2002 4721 7234).
+132 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4217 4232; BBl 2002 4721 7234).
+133 SR 817.0
+134 SR 631.0
+
+55
+
+910.1
+
+Landwirtschaft
+
 Art. 184
 
 Amtshilfe unter Behörden
@@ -3926,9 +3910,6 @@ Vollzugsdaten
 
 unerlässlichen Grundlagen erhebt und registriert der Bund sowohl auf sektoraler als
 auch auf einzelbetrieblicher Ebene Daten:
-
-131
-
 a.
 
 zur Durchführung von agrarpolitischen Massnahmen;
@@ -3945,17 +3926,6 @@ d.
 
 als Beitrag zur Beurteilung von Auswirkungen der Landwirtschaft auf die
 natürlichen Lebensgrundlagen und die Pflege der Kulturlandschaft.
-
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
-132 SR 817.0
-133 SR 631.0
-
-56
-
-910.1
-
-Bundesgesetz
 
 2 Der Bundesrat kann für die Harmonisierung der Erhebung und der Registrierung
 
@@ -3978,15 +3948,25 @@ Der Bundesrat bestellt eine ständige beratende Kommission von höchstens 15 Mit
 2. Kapitel: Übergangsbestimmungen
 Art. 187
 
-Übergangsbestimmungen zum Landwirtschaftsgesetz134
+Übergangsbestimmungen zum Landwirtschaftsgesetz135
 
 1 Die aufgehobenen Bestimmungen bleiben auf alle während ihrer Geltungsdauer
 
 eingetretenen Tatsachen anwendbar, mit Ausnahme der Verfahrensvorschriften.
-2 Der
 
-Bundesrat sorgt dafür, dass die Neuordnung des Milchmarktes geordnet
-abläuft und alle Marktstufen in den Reformprozess eingebunden werden. Er regelt
+135
+
+56
+
+Eingefügt durch Ziff. III des BG vom 24. März 2000 über die Aufhebung des Getreidegesetzes, in Kraft seit 1. Juli 2001 (AS 2001 1539; BBl 1999 9261).
+
+Bundesgesetz
+
+910.1
+
+2 Der Bundesrat sorgt dafür, dass die Neuordnung des Milchmarktes geordnet ab-
+
+läuft und alle Marktstufen in den Reformprozess eingebunden werden. Er regelt
 während der Übergangszeit von höchstens fünf Jahren seit dem Inkrafttreten dieses
 Gesetzes insbesondere:
 a.
@@ -4014,48 +3994,19 @@ noch bis spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes abgeschlosse
 5 Aus zwingenden Gründen kann er während der Übergangszeit in den Bereichen
 
 von Absatz 2 durch Verordnung von den Bestimmungen des 2. Titels abweichen.
-
-134
-
-Eingefügt durch Ziff. III des BG vom 24. März 2000 über die Aufhebung des Getreidegesetzes, in Kraft seit 1. Juli 2001 (AS 2001 1539; BBl 1999 9261).
-
-57
-
-910.1
-
-Landwirtschaft
-
 6 Während der Übergangsperiode nach Artikel 1 Buchstabe f des GATT-Überein-
 
-kommens vom 15. April 1994135 über die Landwirtschaft werden die Mittel, die
+kommens vom 15. April 1994136 über die Landwirtschaft werden die Mittel, die
 infolge der schweizerischen GATT-Verpflichtungen im Bereich der internen Stützung abzubauen sind, bei der Anwendung der Landwirtschaftsgesetzgebung auf die
 Finanzierung GATT-rechtlich nicht abzubauender Massnahmen verlagert. Dabei
 sind die allgemeine Wirtschaftslage sowie die gesellschaftlichen und finanziellen
 Rahmenbedingungen zu berücksichtigen.
 7 Die Artikel 5 Absatz 2 Buchstabe b, 10 Absatz 3, 10e, 15 Absatz 2 Buchstabe c
-und 112a des Landwirtschaftsgesetzes vom 3. Oktober 1951136 bleiben für die
-Höheren Technischen Lehranstalten bis zur Anerkennung als Fachhochschulen
-durch den Bund in Kraft137.
-8 Die Bestimmung betreffend die Anbauprämien für Futtergetreide in Artikel 20 des
+und 112a des Landwirtschaftsgesetzes vom 3. Oktober 1951137 bleiben für die Höheren Technischen Lehranstalten bis zur Anerkennung als Fachhochschulen durch
+den Bund in Kraft138.
 
-Bundesbeschlusses vom 21. Juni 1991138 über die befristete Änderung des Landwirtschaftsgesetzes bleibt bis zur Aufhebung des Getreidegesetzes vom 20. März
-1959139 in Kraft.
-9 Artikel 10 des Viehabsatzgesetzes vom 15. Juni 1962140 über den Absatz inländischer Schafwolle bleibt während einer Übergangsfrist von fünf Jahren in Kraft; die
-Unterstützung wird schrittweise abgebaut.
-10 Die Voraussetzung eines ökologischen Leistungsnachweises nach Artikel 70
-Absatz 2 tritt spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes in Kraft.
-11 Während höchstens zehn Jahren nach Inkrafttreten dieses Gesetzes kann Betriebshilfe auch gewährt werden, sofern die finanzielle Bedrängnis im Sinne von Artikel 78 Absatz 2 auf die veränderten wirtschaftlichen Rahmenbedingungen zurückzuführen ist.
-
-135
 136
-
 137
-138
-139
-
-140
-
-58
 
 SR 0.632.20 Anhang 1A.3
 [AS 1953 1073, 1962 1144 Art. 14, 1967 722, 1968 92, 1971 1465 SchlB und UeB zum
@@ -4065,32 +4016,33 @@ Ziff. II 51 857 Anhang Ziff. 25 2611, 1992 1860 Art. 75 Ziff. 5 1986 Art. 36 Abs
 1993 1410 Art. 92 Ziff. 4 1571 2080 Anhang Ziff. 11, 1994 28, 1995 1469 Art. 59 Ziff. 3
 1837 3517 Ziff. I 2, 1996 2588 Anhang Ziff. 2, 1997 1187 1190, 1998 1822 Art. 15.
 AS 1998 3033 Anhang Bst. c]
-Siehe auch die Änd. vom 17. Dez. 2004 des BG vom 6 Okt. 1995 über die Fachhochschulen, in Kraft seit 5. Okt. 2005 (SR 414.71).
-AS 1991 2611, 1996 2783
-[AS 1959 995, 1965 457, 1968 85 861, 1974 1674 1857 Anhang Ziff. 19, 1976 1484,
-1977 2249 Ziff. I 10.11, 1978 391 Ziff. II 6, 1981 1499, 1985 660 Ziff. I 71,
-1991 857 Anhang Ziff. 28 2629, 1992 288 Anhang Ziff. 48 1291, 1993 325 Ziff. I 11,
-1995 1940 3470, 1996 2736, 1997 1190 Ziff. II 2, 2001 1539 Ziff. II. AS 2001 1539
-Ziff. I Abs. 1]. Dieses Gesetz trat am 1. Juli 2001 ausser Kraft.
-[AS 1962 1144, 1977 2249 Ziff. I 941, 1978 1407, 1991 857 Anhang Ziff. 29,
-1992 288 Anhang Ziff. 52, 1993 325 Ziff. 13, 1998 3033 Anhang Bst. i. AS 1998 3033
-Anhang Bst. i]
+138 Siehe auch die Änd. vom 17. Dez. 2004 des BG vom 6 Okt. 1995 über die Fachhochschulen, in Kraft seit 5. Okt. 2005 (SR 414.71).
+
+57
 
 910.1
 
-Bundesgesetz
+Landwirtschaft
 
+8 Die Bestimmung betreffend die Anbauprämien für Futtergetreide in Artikel 20 des
+
+Bundesbeschlusses vom 21. Juni 1991139 über die befristete Änderung des Landwirtschaftsgesetzes bleibt bis zur Aufhebung des Getreidegesetzes vom 20. März
+1959140 in Kraft.
+9 Artikel 10 des Viehabsatzgesetzes vom 15. Juni 1962141 über den Absatz inländischer Schafwolle bleibt während einer Übergangsfrist von fünf Jahren in Kraft; die
+Unterstützung wird schrittweise abgebaut.
+10 Die Voraussetzung eines ökologischen Leistungsnachweises nach Artikel 70
+Absatz 2 tritt spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes in Kraft.
+11 Während höchstens zehn Jahren nach Inkrafttreten dieses Gesetzes kann Betriebshilfe auch gewährt werden, sofern die finanzielle Bedrängnis im Sinne von Artikel 78 Absatz 2 auf die veränderten wirtschaftlichen Rahmenbedingungen zurückzuführen ist.
 12 Die Summe der Bundesbeiträge für die Ausfuhr (Art. 26), für den Sektor Milch
 (Art. 38, 39 und 40), für den Sektor Schlachtvieh und Fleisch (Art. 50) sowie für den
 Sektor Pflanzenbau (Art. 54, 56, 57, 58 und 59) ist in den fünf Jahren nach Inkrafttreten dieses Gesetzes um einen Drittel gegenüber den Ausgaben für das Jahr 1998
-abzubauen.141
+abzubauen.142
 13 Die Auswirkungen der Massnahmen für die Absatzförderung (Art. 12), für die
 Ausfuhr (Art. 26), für den Sektor Milch (Art. 38, 39 und 40), für den Sektor
 Schlachtvieh und Fleisch (Art. 50) sowie für den Sektor Pflanzenbau (Art. 54, 56,
 57, 58 und 59) werden fünf Jahre nach Inkrafttreten dieses Gesetzes überprüft.
-14 Der Bundesrat erlässt Vorschriften über die Rücknahme der Beleihung der
-gemeinsamen Organisation nach Artikel 1 Absatz 2 der Käsemarktordnung vom
-27. Juni 1969142. Die vom Bundesrat bezeichneten Departemente und Ämter sind
+14 Der Bundesrat erlässt Vorschriften über die Rücknahme der Beleihung der gemeinsamen Organisation nach Artikel 1 Absatz 2 der Käsemarktordnung vom
+27. Juni 1969143. Die vom Bundesrat bezeichneten Departemente und Ämter sind
 befugt, der gemeinsamen Organisation Weisungen über die Verwertung von Aktiven
 und die Erfüllung von Verbindlichkeiten zu erteilen; Leistungen des Bundes setzen
 die Einhaltung solcher Weisungen voraus. Die Wahl der von der gemeinsamen
@@ -4099,18 +4051,41 @@ Bundesrat bezeichnete Departement. Die durch die Liquidation der gemeinsamen
 Organisation entstehenden Kosten trägt der Bund. Der Bundesrat sorgt dafür, dass
 den Trägern der gemeinsamen Organisation keine Leistungen aus der Liquidation
 zufliessen; er entscheidet auch, inwieweit das Aktienkapital zurückbezahlt wird.
-15 Artikel 55 tritt erst mit der Aufhebung des Getreidegesetzes vom 20. März
-1959143 in Kraft.
 
-Art. 187a144
+139
+140
+
+AS 1991 2611, 1996 2783
+[AS 1959 995, 1965 457, 1968 85 861, 1974 1674 1857 Anhang Ziff. 19, 1976 1484,
+1977 2249 Ziff. I 10.11, 1978 391 Ziff. II 6, 1981 1499, 1985 660 Ziff. I 71,
+1991 857 Anhang Ziff. 28 2629, 1992 288 Anhang Ziff. 48 1291, 1993 325 Ziff. I 11,
+1995 1940 3470, 1996 2736, 1997 1190 Ziff. II 2, 2001 1539 Ziff. II. AS 2001 1539
+Ziff. I Abs. 1]. Dieses Gesetz trat am 1. Juli 2001 ausser Kraft.
+141 [AS 1962 1144, 1977 2249 Ziff. I 941, 1978 1407, 1991 857 Anhang Ziff. 29,
+1992 288 Anhang Ziff. 52, 1993 325 Ziff. 13, 1998 3033 Anhang Bst. i. AS 1998 3033
+Anhang Bst. i]
+142 Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2001
+(AS 2000 2232 2233; BBl 1999 6128).
+143 [AS 1969 1046, 1991 857 Anhang Ziff. 32, 1993 901 Anhang Ziff. 28, 1998 3033
+Anhang Bst. n]
+
+58
+
+910.1
+
+Bundesgesetz
+
+15 Artikel 55 tritt erst mit der Aufhebung des Getreidegesetzes vom 20. März
+1959144 in Kraft.
+
+Art. 187a145
 
 Übergangsbestimmungen zur Aufhebung des Getreidegesetzes
 
 1 Die am 1. Januar 2001 noch anerkannten Handelsmüller sind verpflichtet, bis zum
 
 15. September 2001 sämtliches Inlandgetreide aus den freien Vorräten des Bundes
-anteilsmässig zu übernehmen. Die Übernahmepflicht richtet sich nach der im
-Getreidejahr 2000/2001 verarbeiteten Menge an in- und ausländischem Brotgetreide
+anteilsmässig zu übernehmen. Die Übernahmepflicht richtet sich nach der im Getreidejahr 2000/2001 verarbeiteten Menge an in- und ausländischem Brotgetreide
 (ohne Hartweizen). Soweit sich das Getreide nicht in der Mühle befindet, wird es
 franko Mühlenstation geliefert.
 2 Die Verkaufspreise für das zu übernehmende Inlandgetreide werden vom Bundes-
@@ -4119,22 +4094,6 @@ rat nach Qualitätsklassen, die mit den Marktteilnehmern abgesprochen wurden, fe
 3 Die Pflicht zur Sicherheitsleistung bleibt bis zur Schlussabrechnung mit der Mühle
 
 bestehen.
-
-141
-
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2001
-(AS 2000 2232 2233; BBl 1999 6128).
-142 [AS 1969 1046, 1991 857 Anhang Ziff. 32, 1993 901 Anhang Ziff. 28, 1998 3033
-Anhang Bst. n]
-143 Dieses Gesetz trat am 1. Juli 2001 ausser Kraft.
-144 Eingefügt durch Ziff. III des BG vom 24. März 2000 über die Aufhebung des Getreidegesetzes, in Kraft seit 1. Juli 2001 (AS 2001 1539; BBl 1999 9261).
-
-59
-
-910.1
-
-Landwirtschaft
-
 4 Das Bundesamt besorgt die Geschäfte, die aus der Aufhebung der bestehenden
 
 Brotgetreidemarktordnung erwachsen, soweit nicht andere Stellen damit beauftragt
@@ -4143,7 +4102,7 @@ sind. Es trifft die mit der Aufhebung zusammenhängenden Entscheide.
 
 Kontingentierung des Backmehlausstosses erhoben wurden, zur Information und
 Aufklärung über das Brot als gesundes und wichtiges Grundnahrungsmittel.
-Art. 187b145
+Art. 187b146
 
 Übergangsbestimmungen zur Änderung vom 20. Juni 2003
 
@@ -4163,12 +4122,27 @@ werden in den Kontingentsjahren 2005 und 2006 zu 10 Prozent nach der Zahl der ab
 restlichen Zollkontingentsanteile werden auf Grund der Zahl der beschauten
 Schlachtungen von inländischen Tieren zugeteilt, soweit sie nicht nach Absatz 1
 versteigert werden.
+
+144
+145
+
+Dieses Gesetz trat am 1. Juli 2001 ausser Kraft.
+Eingefügt durch Ziff. III des BG vom 24. März 2000 über die Aufhebung des Getreidegesetzes, in Kraft seit 1. Juli 2001 (AS 2001 1539; BBl 1999 9261).
+146 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4217 4232; BBl 2002 4721 7234).
+
+59
+
+910.1
+
+Landwirtschaft
+
 4 Die Zollkontingentsanteile bei Koscher- und Halalfleisch werden ab dem Kontin-
 
 gentsjahr 2005 versteigert.
 5 Artikel 138 tritt erst mit dem Inkrafttreten des neuen Berufsbildungsgesetzes vom
 
-13. Dezember 2002146 in Kraft.
+13. Dezember 2002147 in Kraft.
 6 Artikel 139 bleibt bis zum Inkrafttreten des neuen Berufsbildungsgesetzes vom
 
 13. Dezember 2002 in Kraft.
@@ -4178,21 +4152,7 @@ gestaltung der Milchmarktordnung und der flankierenden Massnahmen nach dem
 Ausstieg aus der Milchkontingentierung.
 8 Die Aufhebung von Artikel 70 Absatz 5 Buchstabe d tritt am 1. Januar 2008 in
 
-Kraft.147
-
-145
-
-Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4217 4232; BBl 2002 4721 7234).
-146 SR 412.10
-147 Eingefügt durch Ziff. I 15 des BG vom 19. Dez. 2003 über das Entlastungsprogramm
-2003, in Kraft seit 1. Jan. 2005 (AS 2004 1633 1648; BBl 2003 5615).
-
-60
-
-Bundesgesetz
-
-910.1
+Kraft.148
 
 3. Kapitel: Referendum und Inkrafttreten
 Art. 188
@@ -4200,78 +4160,78 @@ Art. 188
 2 Der Bundesrat bestimmt das Inkrafttreten.
 3 Die Artikel 38–42 gelten ab Inkrafttreten dieses Gesetzes zehn Jahre.
 
-Datum des Inkrafttretens:148 1. Jan. 1999
+Datum des Inkrafttretens:149 1. Jan. 1999
 Art. 28–45 und Anhang Bst. l–n: 1. Mai 1999
 Art. 160 Abs. 7 und Anhang Ziff. 7: 1. Aug. 1999
 
+147
 148
 
-BRB vom 7. Dez. 1998 (AS 1998 3082)
+SR 412.10
+Eingefügt durch Ziff. I 15 des BG vom 19. Dez. 2003 über das Entlastungsprogramm
+2003, in Kraft seit 1. Jan. 2005 (AS 2004 1633 1648; BBl 2003 5615).
+149 BRB vom 7. Dez. 1998 (AS 1998 3082)
 
-61
+60
+
+Bundesgesetz
 
 910.1
-
-Landwirtschaft
-
 Anhang
 
 Aufhebung und Änderung bisherigen Rechts
 Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 
-149
 150
 151
-
 152
+
 153
 154
 155
 156
 157
-
-62
+158
 
 a.
 
-der Bundesbeschluss vom 20. Juni 1939149 über die Zusicherung eines Bundesbeitrages an die Kantone Schwyz und Glarus für die Erstellung der Pragelstrasse zwischen Hinterthal und Vorauen;
+der Bundesbeschluss vom 20. Juni 1939150 über die Zusicherung eines Bundesbeitrages an die Kantone Schwyz und Glarus für die Erstellung der Pragelstrasse zwischen Hinterthal und Vorauen;
 
 b.
 
-der Bundesbeschluss vom 25. September 1941150 über die Zusicherung eines
+der Bundesbeschluss vom 25. September 1941151 über die Zusicherung eines
 Bundesbeitrages an den Kanton St. Gallen für die Melioration der Rheinebene;
 
 c.
 
-das Landwirtschaftsgesetz vom 3. Oktober 1951151; vorbehalten bleibt Artikel 187 Absatz 7 des vorliegenden Gesetzes;
+das Landwirtschaftsgesetz vom 3. Oktober 1951152; vorbehalten bleibt Artikel 187 Absatz 7 des vorliegenden Gesetzes;
 
 d.
 
-das Bundesgesetz vom 14. Dezember 1979152 über Bewirtschaftungsbeiträge
+das Bundesgesetz vom 14. Dezember 1979153 über Bewirtschaftungsbeiträge
 an die Landwirtschaft mit erschwerten Produktionsbedingungen;
 
 e.
 
-der Bundesbeschluss vom 28. März 1952153 über die Bundesbeiträge an die
+der Bundesbeschluss vom 28. März 1952154 über die Bundesbeiträge an die
 durch Naturereignisse bedingten Meliorationen;
 
 f.
 
-das Bundesgesetz vom 23. März 1962154 über Investitionskredite und
-Betriebshilfe in der Landwirtschaft;
+das Bundesgesetz vom 23. März 1962155 über Investitionskredite und Betriebshilfe in der Landwirtschaft;
 
 g.
 
-der Zuckerbeschluss vom 23. Juni 1989155;
+der Zuckerbeschluss vom 23. Juni 1989156;
 
 h.
 
-der Bundesbeschluss vom 19. Juni 1992156 über den Rebbau;
+der Bundesbeschluss vom 19. Juni 1992157 über den Rebbau;
 
 i.
 
-das Viehabsatzgesetz vom 15. Juni 1962157; vorbehalten bleibt Artikel 187
+das Viehabsatzgesetz vom 15. Juni 1962158; vorbehalten bleibt Artikel 187
 Absatz 9 des vorliegenden Gesetzes;
 
 [BS 4 1056]
@@ -4291,53 +4251,52 @@ Ziff. 4 1571 2080 Anhang Ziff. 11, 1994 28, 1995 1469 Art. 59 1837 3517 Ziff. I 
 [AS 1962 1144, 1977 2249 Ziff. I 941, 1978 1407, 1991 857 Anhang Ziff. 29, 1992 288
 Anhang Ziff. 52, 1993 325 Ziff. 13]
 
-Bundesgesetz
+61
 
 910.1
 
+Landwirtschaft
+
 k.
 
-das Bundesgesetz vom 28. Juni 1974158 über Kostenbeiträge an Viehhalter
+das Bundesgesetz vom 28. Juni 1974159 über Kostenbeiträge an Viehhalter
 im Berggebiet und in der voralpinen Hügelzone;
 
 l.
 
-der Milchbeschluss vom 29. September 1953159;
+der Milchbeschluss vom 29. September 1953160;
 
-m. der Milchwirtschaftsbeschluss vom 16. Dezember 1988160;
+m. der Milchwirtschaftsbeschluss vom 16. Dezember 1988161;
 n.
 
-die Käsemarktordnung vom 27. Juni 1969161;
+die Käsemarktordnung vom 27. Juni 1969162;
 
 o.
 
-das Bundesgesetz vom 21. Dezember 1960162 über geschützte Warenpreise
+das Bundesgesetz vom 21. Dezember 1960163 über geschützte Warenpreise
 und die Preisausgleichskasse Eier und Eiprodukte.
 
 Änderung bisherigen Rechts
-1. Das Verwaltungsverfahrensgesetz vom 20. Dezember 1968163
+1. Das Verwaltungsverfahrensgesetz vom 20. Dezember 1968164
 wird wie folgt geändert:
 Art. 71d Bst. h
 ...
 
-2. Das Bundesrechtspflegegesetz vom 16. Dezember 1943164
+2. Das Bundesrechtspflegegesetz vom 16. Dezember 1943165
 wird wie folgt geändert:
 Art. 100 Abs. 1 Bst. m Ziff. 2
 ...
 
-3. Das Zolltarifgesetz vom 9. Oktober 1986165 wird wie folgt geändert:
-Art. 4 Abs. 3 Bst. c
-...
-
-158
 159
-
 160
+
 161
 162
 163
 164
 165
+
+62
 
 [AS 1974 2063, 1980 679 Art. 12, 1983 488, 1991 857 Anhang Ziff. 30, 1992 2104
 Ziff. II 2, 1997 1190 Ziff. II 3]
@@ -4349,38 +4308,44 @@ Anhang Ziff. 29, 1979 1414, 1989 504 Art. 33 Bst. c, 1992 288 Anhang Ziff. 54,
 [AS 1969 1046; 1991 857 Anhang Ziff. 32, 1993 901 Anhang Ziff. 28,]
 [AS 1961 263, 1987 2324, 1993 901 Anhang Ziff. 30, 1995 2097]
 SR 172.021. Die hiernach aufgeführte Änd. ist eingefügt im genannten Gesetz.
-SR 173.110. Die hiernach aufgeführte Änd. ist eingefügt im genannten Gesetz.
-SR 632.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten Gesetz.
+[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
+767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
+1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
+Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665
+Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5,
+1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093
+Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2,
+1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3, 1999 1118
+Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2 505 Ziff. I 1 2355
+Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11 Abs. 2, 2002 863
+Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133 Anhang Ziff. 7
+3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1 4719
+Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]
 
-63
+Bundesgesetz
 
 910.1
 
-Landwirtschaft
-
+3. Das Zolltarifgesetz vom 9. Oktober 1986166 wird wie folgt geändert:
+Art. 4 Abs. 3 Bst. c
+...
 Art. 10 Abs. 3 und 4
 ...
 
-4. Das Alkoholgesetz vom 21. Juni 1932166 wird wie folgt geändert:
+4. Das Alkoholgesetz vom 21. Juni 1932167 wird wie folgt geändert:
 Art. 24–24quater
 Aufgehoben
 
-5. Das Lebensmittelgesetz vom 9. Oktober 1992167
+5. Das Lebensmittelgesetz vom 9. Oktober 1992168
 wird wie folgt geändert:
 Art. 9 Bst. a
 ...
 
-6. Das Gewässerschutzgesetz vom 24. Januar 1991168
+6. Das Gewässerschutzgesetz vom 24. Januar 1991169
 wird wie folgt geändert:
 Art. 62a
 ...
 Art. 67 zweiter Satz
-...
-
-7. Das Giftgesetz vom 21. März 1969169 wird wie folgt geändert:
-Art. 3a
-...
-Art. 32, Ziff. 1, neues Lemma zwischen Lemma 2 und 3
 ...
 
 166
@@ -4388,11 +4353,27 @@ Art. 32, Ziff. 1, neues Lemma zwischen Lemma 2 und 3
 168
 169
 
-64
-
+SR 632.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten Gesetz.
 SR 680
 SR 817.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Gesetz.
 SR 814.20. Die hiernach aufgeführten Änd. sind eingefügt im genannten Gesetz.
+
+63
+
+910.1
+
+Landwirtschaft
+
+7. Das Giftgesetz vom 21. März 1969170 wird wie folgt geändert:
+Art. 3a
+...
+Art. 32, Ziff. 1, neues Lemma zwischen Lemma 2 und 3
+...
+
+170
+
+64
+
 [AS 1972 430, 1977 2249 Ziff. I 541, 1982 1676 Anhang Ziff. 10, 1984 1122 Art. 66
 Ziff. 4, 1985 660 Ziff. I 41, 1991 362 Ziff. II 403, 1997 1155 Anhang Ziff. 4, 1998 3033
 Anhang Ziff. 7. AS 2004 4763 Anhang Ziff. I]
