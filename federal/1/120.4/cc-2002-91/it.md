@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/91"
 title: "Ordinanza del 19 dicembre 2001 sui controlli di sicurezza relativi alle persone (OCSP)"
 short: "OCSP"
 lang: "it"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20061101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20061101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui controlli di sicurezza relativi alle persone
 120.4
 
 (OCSP)
-del 19 dicembre 2001 (Stato 24 ottobre 2006)
+del 19 dicembre 2001 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 19, 21 e 30 della legge federale del 21 marzo 19971 sulle misure per
@@ -30,9 +30,8 @@ Oggetto
 
 La presente ordinanza disciplina i controlli di sicurezza:
 a.2 degli impiegati delle unità amministrative dell’Amministrazione federale
-conformemente all’articolo 6 dell’ordinanza del 25 novembre 19983
-sull’organizzazione del Governo e dell’Amministrazione (OLOGA) e dei
-Servizi del Parlamento;
+conformemente all’articolo 6 dell’ordinanza del 25 novembre 19983 sull’organizzazione del Governo e dell’Amministrazione (OLOGA) e dei Servizi
+del Parlamento;
 b.
 
 dei militari;
@@ -600,12 +599,7 @@ e, all’occorrenza, a terzi legittimati a ricorrere.
 3 Il servizio specializzato notifica le decisioni relative a terzi di cui al capoverso 1
 
 lettere b-d anche al datore di lavoro o a eventuali altri legittimati a ricorrere.
-Art. 22
-
-Rimedi giuridici
-
-Contro le decisioni può essere interposto ricorso alla Commissione di ricorso del
-DDPS.
+Art. 2215
 Art. 23
 
 Istanze decisionali
@@ -616,10 +610,14 @@ a.
 
 13
 14
+15
 
 per gli impiegati dell’Amministrazione federale: l’autorità incaricata dell’assunzione o dell’attribuzione dei compiti;
 RS 235.1
 RS 172.021
+Abrogato dal n. II 1 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
 
 9
 
@@ -633,7 +631,7 @@ per i militari nei confronti dei quali il servizio specializzato ha emesso una
 decisione sui rischi positiva: l’organo incaricato dell’amministrazione o del
 controllo di corpo;
 
-c.15 per i militari nei confronti dei quali il servizio specializzato ha emesso una
+c.16 per i militari nei confronti dei quali il servizio specializzato ha emesso una
 decisione sui rischi negativa, una decisione sui rischi vincolata o una decisione d’accertamento:
 1. per i membri degli stati maggiori del Consiglio federale e del quartiere
 generale dell’esercito: il capo dell’esercito,
@@ -681,7 +679,7 @@ decisionale e, nel caso di terzi, anche l’impresa o l’organizzazione
 possono, con il consenso scritto della persona interessata, consultarne il fascicolo.
 Possono avere un colloquio con lei per chiarire le questioni in sospeso e farsi assistere dal servizio specializzato.
 
-15
+16
 
 10
 
@@ -735,7 +733,7 @@ Art. 28
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 20 gennaio 199916 sui controlli di sicurezza relativi alle persone è
+L’ordinanza del 20 gennaio 199917 sui controlli di sicurezza relativi alle persone è
 abrogata.
 Art. 29
 
@@ -745,7 +743,7 @@ Disposizioni transitorie
 
 stato effettuato un nuovo controllo di sicurezza conformemente alle procedure della
 presente ordinanza.
-16
+17
 
 [RU 1999 655]
 
@@ -778,11 +776,11 @@ La presente ordinanza entra in vigore il 1º gennaio 2002.
 
 Controlli di sicurezza relativi alle persone
 
-Allegato 117
+Allegato 118
 (art. 2 cpv. 1)
 
 Funzioni dell’Amministrazione federale per le quali è necessario
-il controllo di sicurezza relativo alle persone18
+il controllo di sicurezza relativo alle persone19
 (Stato: aprile 2005)
 
 1. Funzioni generali integrate nei Dipartimenti
@@ -803,8 +801,8 @@ Membri di stati maggiori per le situazioni straordinarie
 Direttori degli aggruppamenti e degli Uffici nonché loro supplenti, con le eccezioni
 seguenti:
 
-17
 18
+19
 
 –
 
@@ -843,9 +841,9 @@ periodicità con la quale dette funzioni sono sottoposte al controllo.
 
 120.4
 
-19
 20
 21
+22
 
 14
 
@@ -867,7 +865,7 @@ gli istituti e le aziende indipendenti seguenti:
 
 –
 
-Ufficio federale di metrologia19
+Ufficio federale di metrologia20
 
 –
 
@@ -907,7 +905,7 @@ Ufficio federale dei trasporti
 
 –
 
-...20
+...21
 
 –
 
@@ -919,7 +917,7 @@ Ufficio federale delle comunicazioni
 
 –
 
-Ufficio federale dell’ambiente21
+Ufficio federale dell’ambiente22
 
 –
 
@@ -2027,7 +2025,7 @@ informazioni classificate o a zone militari vietate.
 
 Sicurezza della Confederazione
 
-Allegato 222
+Allegato 223
 (art. 2 cpv. 2)
 
 Funzioni dell’esercito per le quali è necessario il controllo
@@ -2083,7 +2081,7 @@ Gr art fort
 
 Tutte
 
-22
+23
 
 30
 

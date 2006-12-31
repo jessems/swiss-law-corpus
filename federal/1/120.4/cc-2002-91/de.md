@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/91"
 title: "Verordnung vom 19. Dezember 2001 über die Personensicherheitsprüfungen (PSPV)"
 short: "PSPV"
 lang: "de"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20061101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20061101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 120.4
 
 (PSPV)
-vom 19. Dezember 2001 (Stand am 24. Oktober 2006)
+vom 19. Dezember 2001 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 19, 21 sowie 30 des Bundesgesetzes vom 21. März 19971
@@ -123,7 +123,7 @@ klassifizierten Informationen, Materialien oder Anlagen haben.
 
 SR 172.220.111.3
 Fassung gemäss Art. 13 der V vom 29. Sept. 2006 über den Rotkreuzdienst, in Kraft seit
-1. Nov. 2006 ( SR 513.52).
+1. Nov. 2006 (SR 513.52).
 
 Personensicherheitsprüfungen
 
@@ -579,19 +579,20 @@ Beschwerde berechtigten Drittpersonen eröffnet.
 3 Die Fachstelle eröffnet Verfügungen nach Absatz 1 Buchstabe b–d von Dritten
 
 zusätzlich dem Arbeitgeber oder allfälligen anderen Beschwerdeberechtigten.
-Art. 22
-Beschwerde
-Gegen Verfügungen ist die Beschwerde an die Rekurskommission VBS zulässig.
+Art. 2215
 Art. 23
 Entscheidende Instanzen
 Zuständig für die Anstellung, die Übertragung der Funktion oder der neuen Aufgabe
 sind die folgenden Stellen (entscheidende Instanzen):
-
 13
 14
+15
 
 SR 235.1
 SR 172.021
+Aufgehoben durch Ziff. II 1 der V vom 8. Nov. 2006 über die Anpassung von
+Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4705).
 
 9
 
@@ -607,7 +608,7 @@ bei Angehörigen der Armee, welchen die Fachstelle eine positive Risikoverfügun
 
 b.
 
-c.15 bei Angehörigen der Armee, welchen die Fachstelle eine negative Risikoverfügung, eine Risikoverfügung mit Auflagen oder eine Feststellungsverfügung erteilt hat:
+c.16 bei Angehörigen der Armee, welchen die Fachstelle eine negative Risikoverfügung, eine Risikoverfügung mit Auflagen oder eine Feststellungsverfügung erteilt hat:
 1. bei Angehörigen der Stäbe Bundesrat und des Hauptquartiers der
 Armee: der Chef der Armee;
 2. bei Angehörigen anderer Stäbe oder Einheiten sowie der Gefässe Ausbildung und Support: der FST A, bei Bedarf nach Rücksprache mit den
@@ -648,7 +649,7 @@ Armee (PISA) eingetragen wird.
 kann mit dem schriftlichen Einverständnis der betroffenen Person die Prüfungsunterlagen einsehen. Sie kann mit der betroffenen Person ein Gespräch zur Klärung
 offener Fragen führen und dazu die Fachstelle beiziehen.
 
-15
+16
 
 10
 
@@ -704,7 +705,7 @@ Art. 28
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 20. Januar 199916 über die Personensicherheitsprüfungen wird
+Die Verordnung vom 20. Januar 199917 über die Personensicherheitsprüfungen wird
 aufgehoben.
 Art. 29
 
@@ -714,7 +715,7 @@ Art. 29
 
 erteilte Sicherheitserklärungen bleiben gültig, bis eine neue Sicherheitsprüfung nach den Verfahren dieser Verordnung abgeschlossen wurde.
 
-16
+17
 
 [AS 1999 655]
 
@@ -745,11 +746,11 @@ Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
 Personensicherheitsprüfungen
 
-Anhang 117
+Anhang 118
 (Art. 2 Abs. 1)
 
 Funktionen in der Bundesverwaltung, für die eine
-Personensicherheitsprüfung durchgeführt werden muss18
+Personensicherheitsprüfung durchgeführt werden muss19
 (Stand: April 2005)
 
 1. Generell einbezogene Funktionen in den Departementen
@@ -769,8 +770,8 @@ Bundesratsweibelinnen/-weibel und Bundesratschauffeusen/-chauffeure
 Mitglieder Stäbe für ausserordentliche Lagen
 Direktorinnen/Direktoren von Gruppen und Ämtern sowie deren Stellvertreterinnen/-vertreter mit Ausnahme von:
 
-17
 18
+19
 
 –
 
@@ -792,10 +793,6 @@ Bundesamt für Gesundheit
 
 Bundesamt für Statistik
 
-–
-
-Bundesamt für Sozialversicherung
-
 Fassung gemäss Ziff. II der V vom 7. Sept. 2005 (AS 2005 4571).
 Nach Art. 2 Abs. 5 PSPV führen die Bundeskanzlei und die Departemente für ihre
 Bereiche detaillierte Funktionenlisten. Diese Listen nennen die einzelnen Funktionen,
@@ -806,13 +803,18 @@ und mit welcher Periodizität die betreffende Funktion zu prüfen ist.
 
 120.4
 
-19
 20
 21
+22
+23
 
 14
 
 Sicherheit der Eidgenossenschaft
+
+–
+
+Bundesamt für Sozialversicherungen20
 
 –
 
@@ -834,7 +836,7 @@ nachfolgende selbstständige Anstalten und Betriebe:
 
 –
 
-Bundesamt für Metrologie19
+Bundesamt für Metrologie21
 
 –
 
@@ -874,7 +876,7 @@ Bundesamt für Verkehr
 
 –
 
-...20
+...22
 
 –
 
@@ -886,12 +888,14 @@ Bundesamt für Kommunikation
 
 –
 
-Bundesamt für Umwelt21
+Bundesamt für Umwelt23
 
 –
 
 Bundesamt für Raumentwicklung
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
@@ -926,7 +930,7 @@ Organisationseinheiten
 
 Funktionen
 
-GS EDI
+GS-EDI
 Geschäftsplanung und
 -koordination
 
@@ -938,7 +942,7 @@ Organisationseinheiten
 
 Funktionen
 
-GS EJPD
+GS-EJPD
 
 Chefin/Chef und Stv. Informatik EJPD (CIO
 EJPD)
@@ -1172,7 +1176,7 @@ Organisationseinheiten
 
 Funktionen
 
-GS VBS
+GS-VBS
 Support C VBS und GS
 
 Sekretärinnen/Sekretäre DL und GS
@@ -1639,7 +1643,7 @@ Organisationseinheiten
 
 Funktionen
 
-GS EFD
+GS-EFD
 
 Sicherheitsbeauftragte/-beauftragter Departement
 Informatiksicherheitsbeauftragte/-beauftragter
@@ -1861,24 +1865,26 @@ Abteilung Media Center Bund
 
 Abteilungsleiterin/-leiter und Mitarbeitende
 
+Sekretariat Eidg. Bankenkommission
+
+Präsidentin/Präsident Bankenkommission
+
+Eidg. Finanzkontrolle
+
+Mitarbeitende
+
 – Verlagsberatung
 – Verkauf Publikationen
 – Verkauf Büroausrüstung
 
 – Materialwirtschaft, Lagerwirtschaft
 
-Sekretariat Eidg. Bankenkom- Präsidentin/Präsident Bankenkommission
-mission
-Eidg. Finanzkontrolle
-
-Mitarbeitende
-
 Eidg. Volkswirtschaftsdepartement
 Organisationseinheiten
 
 Funktionen
 
-GS EVD
+GS-EVD
 
 Chefin/Chef Dienst Recht und Sicherheit
 Chefin/Chef Vollzugsstelle für den Zivildienst
@@ -1907,7 +1913,7 @@ Organisationseinheiten
 Funktionen
 
 Dienst für Besondere Aufgaben Leiterin/Leiter Dienst für Besondere Aufgaben
-(GS UVEK)
+(GS-UVEK)
 Sachbearbeiterinnen/Sachbearbeiter Zentrale
 Sachbearbeiterinnen/Sachbearbeiter Aussenstellen
 Bundesamt für Energie
@@ -1969,7 +1975,7 @@ Sperrzonen erhalten soll.
 
 Sicherheit der Eidgenossenschaft
 
-Anhang 222
+Anhang 224
 (Art. 2 Abs. 2)
 
 Funktionen in der Armee, für die eine
@@ -2024,7 +2030,7 @@ Fest Art Abt
 
 Sämtliche
 
-22
+24
 
 30
 
@@ -2177,11 +2183,11 @@ Informationen, Materialien oder Anlagen haben (gemäss zutreffendem Bst.)
 PSPV: Art. 11 Bst. i und j
 c. Kdt, Kdt Stv, Chef Ei, Adj und Nof aller Stufen sowie Gst Of
 Sämtliche (gemäss zutreffendem Art.)
-PSPV: Art. 10 Bst. b und d, 11 Bst. b - h
+PSPV: Art. 10 Bst. b und d, 11 Bst. b–h
 d. Nicht erfasste Funktionsträger
 In dieser Liste nicht erfasste Funktionsträger, die auf Grund von Artikel 10 oder 11
 PSPV dennoch geprüft werden müssen (gemäss zutreffendem Art.)
-PSPV: Art. 10 Bst. b und d , 11 Bst. b - h
+PSPV: Art. 10 Bst. b und d , 11 Bst. b–h
 
 33
 
