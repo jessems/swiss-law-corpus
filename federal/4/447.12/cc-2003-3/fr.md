@@ -4,8 +4,8 @@ sr: "447.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/3"
 title: "Ordonnance du 22 août 2002 concernant les subventions de la fondation Pro Helvetia (Ordonnance sur les subventions de Pro Helvetia)"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/3/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-3-20030101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/3/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-3-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 concernant les subventions de la fondation Pro Helvetia
 (Ordonnance sur les subventions de Pro Helvetia)
-du 22 août 2002 (Etat le 14 janvier 2003)
+du 22 août 2002 (Etat le 5 décembre 2006)
 Approuvée par le Conseil fédéral le 29 novembre 2002
 
 Le Conseil de fondation de la fondation Pro Helvetia,
@@ -29,8 +29,9 @@ Art. 1
 
 But
 
-La fondation Pro Helvetia (ci-après Fondation) accorde des subventions pour la réalisation de projets ou d’œuvres favorisant la création culturelle et la diffusion de la
-culture en Suisse, l’entretien du patrimoine culturel suisse, les échanges culturels
+La fondation Pro Helvetia (ci-après Fondation) accorde des subventions pour la
+réalisation de projets ou d’œuvres favorisant la création culturelle et la diffusion de
+la culture en Suisse, l’entretien du patrimoine culturel suisse, les échanges culturels
 entre les régions linguistiques du pays ou la promotion des relations culturelles avec
 l’étranger.
 Art. 2
@@ -47,9 +48,9 @@ Art. 3
 
 Subventions pour la réalisation de projets
 
-1 La Fondation accorde à des personnes physiques ou morales de droit privé ou pu-
+1 La Fondation accorde à des personnes physiques ou morales de droit privé ou
 
-blic qui en ont fait la demande des subventions pour la réalisation de projets
+public qui en ont fait la demande des subventions pour la réalisation de projets
 visant à présenter ou diffuser des œuvres culturelles existantes qui n’ont pas encore
 été portées à la connaissance du public ou dont l’existence devrait lui être rappelée.
 2 Les subventions pour la réalisation de projets sont accordées par voie de décision
@@ -58,7 +59,6 @@ sous la forme de prestations financières non remboursables ou de garanties de d
 3 Elles prennent la forme de garanties de déficit lorsque l’on peut escompter que les
 
 ressources propres seront suffisantes.
-
 RO 2003 13
 1
 RS 447.1
@@ -78,7 +78,9 @@ Subventions pour la création d’œuvres
 domiciliées en Suisse ou à des personnes de nationalité suisse domiciliées à
 l’étranger des subventions pour la création de nouvelles œuvres artistiques ou de
 nouveaux instruments servant à la diffusion de la culture.
-2 Les subventions pour la création d’œuvres sont accordées dans le cadre d’un contrat de droit public sous la forme de prestations financières non remboursables.
+2 Les subventions pour la création d’œuvres sont accordées dans le cadre d’un con-
+
+trat de droit public sous la forme de prestations financières non remboursables.
 
 Section 3
 
@@ -170,8 +172,8 @@ d’exposition ou autres institutions non commerciales;
 
 b.
 
-des monographies, des catalogues d’ouvrages et des publications thématiques lorsque ceux-ci apportent une contribution substantielle du point de
-vue de l’histoire de l’art ou de la critique artistique;
+des monographies, des catalogues d’ouvrages et des publications thématiques lorsque ceux-ci apportent une contribution substantielle du point de vue
+de l’histoire de l’art ou de la critique artistique;
 
 c.
 
@@ -255,9 +257,8 @@ Subventions dans le domaine Culture et société
 Dans le domaine Culture et société, la Fondation accorde des subventions pour:
 a.
 
-des œuvres et des projets touchant la culture quotidienne ou la culture
-populaire, pour autant qu’ils encouragent de manière créatrice la réflexion
-sur le présent;
+des œuvres et des projets touchant la culture quotidienne ou la culture populaire, pour autant qu’ils encouragent de manière créatrice la réflexion sur le
+présent;
 
 b.
 
@@ -287,8 +288,7 @@ qui incluent des éléments favorisant un courant continu d’échanges;
 
 c.
 
-dont la réalisation se fait en coordination avec d’autres institutions ou
-bailleurs de fonds;
+dont la réalisation se fait en coordination avec d’autres institutions ou bailleurs de fonds;
 
 d.
 
@@ -312,13 +312,13 @@ b.
 
 des œuvres ou des projets concernant la musique purement fonctionnelle;
 
-c.
-
-une première chorégraphie ou une première mise en scène;
-
 Subventions de Pro Helvetia
 
 447.12
+
+c.
+
+une première chorégraphie ou une première mise en scène;
 
 d.
 
@@ -360,12 +360,12 @@ Art. 16
 
 Requêtes
 
-1 Les demandes, présentées par écrit et motivées, doivent être adressées au secré-
+1 Les demandes, présentées par écrit et motivées, doivent être adressées au secréta-
 
-tariat de la Fondation.
-2 Les demandes de subventions pour la réalisation d’un projet contiendront au
-minimum:
+riat de la Fondation.
+2 Les demandes de subventions pour la réalisation d’un projet contiendront au mini-
 
+mum:
 a.
 
 une description du projet;
@@ -376,9 +376,8 @@ l’indication des dates et lieux des manifestations;
 
 c.
 
-un devis aussi détaillé que possible et un plan de financement indiquant
-toutes les contributions sollicitées auprès de tiers, qui sont à escompter de
-tiers, ou ont déjà été accordées par des tiers;
+un devis aussi détaillé que possible et un plan de financement indiquant toutes les contributions sollicitées auprès de tiers, qui sont à escompter de tiers,
+ou ont déjà été accordées par des tiers;
 
 d.
 
@@ -409,6 +408,12 @@ c.
 
 une brève description de l’œuvre projetée;
 
+5
+
+447.12
+
+Langues. Arts. Culture
+
 d.
 
 des informations sur la durée présumée des travaux;
@@ -416,11 +421,6 @@ des informations sur la durée présumée des travaux;
 e.
 
 des indications sur le montant demandé à la Fondation.
-5
-
-447.12
-
-Langues. Arts. Culture
 
 4 Le Secrétariat peut demander des informations et des documents complémentaires.
 
@@ -469,7 +469,8 @@ Traitement des requêtes
 
 1 Le secrétariat envoie à la requérante ou au requérant un accusé de réception si la
 
-décision concernant la demande n’est pas communiquée dans un délai de quatre semaines.
+décision concernant la demande n’est pas communiquée dans un délai de quatre
+semaines.
 2 Il peut rejeter une demande par voie de décision si:
 
 a.
@@ -482,8 +483,8 @@ la requérante ou le requérant n’a pas respecté la date limite prévue à
 l’art. 17, al. 5.
 
 3 Le secrétariat prépare les demandes à l’intention des organes compétents de la
-Fondation pour qu’ils puissent rendre une décision.
 
+Fondation pour qu’ils puissent rendre une décision.
 Art. 19
 
 Décisions
@@ -491,22 +492,21 @@ Décisions
 1 Lorsque la demande porte sur un montant allant jusqu’à 20 000 francs au plus, la
 
 décision est du ressort du chef du service ou de la division du domaine concerné.
-2 Lorsque la demande porte sur un montant supérieur à 20 000 mais inférieur à
-
-200 000 francs, la décision est du ressort du groupe de travail compétent au sein du
-
 6
 
 Subventions de Pro Helvetia
 
 447.12
 
+2 Lorsque la demande porte sur un montant supérieur à 20 000 mais inférieur à
+
+200 000 francs, la décision est du ressort du groupe de travail compétent au sein du
 Conseil de fondation. Elle est communiquée de concert par le chef de division ou de
 service et le directeur.
-3 Lorsque la demande porte sur un montant de plus de 200 000 francs, la décision
+3 Lorsque la demande porte sur un montant de plus de 200 000 francs, la décision est
 
-est du ressort du Comité directeur. Elle est communiquée de concert par le président
-du Conseil de fondation et le directeur.
+du ressort du Comité directeur. Elle est communiquée de concert par le président du
+Conseil de fondation et le directeur.
 4 Lorsque la demande concerne au minimum trois domaines et porte sur un montant
 
 de 50 000 francs au maximum, la décision est du ressort du Groupe de coordination
@@ -530,34 +530,10 @@ dossier complet. La décision doit être communiquée immédiatement.
 été prévue doivent être rendues dans les quatre mois suivant l’expiration de cette
 date limite. La décision doit être communiquée immédiatement.
 3 Si les délais prévus aux al. 1 et 2 ne peuvent être respectés parce que l’examen
+
 prend beaucoup plus de temps ou que d’autres circonstances l’exigent, le secrétariat
 en informe le requérant et lui indique la date à laquelle la décision sera probablement rendue.
-
-Art. 21
-
-Recours
-
-Les décisions au sens de l’art. 19, al. 1, peuvent faire l’objet d’un recours qui sera
-déposé auprès du groupe de travail concerné au sein du Conseil de fondation dans
-un délai de trente jours à compter de leur notification. Le mémoire de recours doit
-indiquer les conclusions, les motifs et les moyens de preuve et porter la signature du
-recourant.
-Art. 22
-
-Recours à la Commission fédérale
-
-Les décisions au sens de l’art. 21 ainsi que toute autre décision prise par un organe
-de la fondation peuvent faire l’objet d’un recours qui sera déposé auprès de la
-Commission fédérale de recours pour la fondation Pro Helvetia dans un délai de
-trente jours à compter de leur notification. On entend également par décision le rejet
-d’une demande.
-
-7
-
-447.12
-
-Langues. Arts. Culture
-
+Art. 21 et 222
 Art. 23
 
 Versement des subventions
@@ -565,9 +541,9 @@ Versement des subventions
 1 Les subventions ne sont versées qu’après la réalisation de l’œuvre ou du projet, sur
 
 la base du rapport final et du décompte final.
-2 Sur demande et dans la mesure où les circonstances le justifient, des avances jus-
+2 Sur demande et dans la mesure où les circonstances le justifient, des avances
 
-qu’à concurrence de 80 % de la somme allouée peuvent être versées.
+jusqu’à concurrence de 80 % de la somme allouée peuvent être versées.
 Art. 24
 
 Perte du droit à la subvention et restitution
@@ -575,6 +551,17 @@ Perte du droit à la subvention et restitution
 1 Le droit à la subvention s’éteint et les bénéficiaires sont tenus de restituer les avan-
 
 ces qui leur ont été versées:
+2
+
+Abrogés par le ch. I de l’O du Conseil de fondation des 17/18 août 2006, approuvée par le
+Conseil fédéral le 8 nov. 2006, et avec effet au 1er janv. 2007 (RO 2006 4789).
+
+7
+
+447.12
+
+Langues. Arts. Culture
+
 a.
 
 si les subventions ont été accordées de manière infondée en violation de
@@ -596,18 +583,18 @@ si, dans le cas où une garantie de déficit est accordée, le déficit n’est 
 prouvé.
 
 2 Si la réalisation d’une œuvre ou d’un projet échoue en tout ou en partie sans que le
+
 bénéficiaire des subventions puisse être tenu pour responsable de cet échec, et s’il a
 déjà pris des mesures qui ne sauraient être annulées sans entraîner des pertes financières inacceptables, la Fondation peut renoncer à exiger la restitution de tout ou
 partie des montants reçus.
-
 Art. 25
 
 Dispositions complémentaires
 
-1 La loi fédérale du 20 décembre 1968 sur la procédure administrative2 est applica-
+1 La loi fédérale du 20 décembre 1968 sur la procédure administrative3 est applica-
 
 ble dans les cas non prévus par la présente ordonnance.
-2 Les dispositions de la loi du 5 octobre 1990 sur les subventions3 sont par ailleurs
+2 Les dispositions de la loi du 5 octobre 1990 sur les subventions4 sont par ailleurs
 
 applicables dans la mesure où la loi fédérale du 17 décembre 1965 concernant la
 fondation Pro Helvetia ne contient rien qui s’y oppose.
@@ -622,39 +609,24 @@ Disposition transitoire
 
 Les requêtes en suspens au moment de l’entrée en vigueur de la présente ordonnance
 seront traitées suivant le nouveau droit.
-
-2
-3
-
-8
-
-RS 172.021
-RS 616.1
-
-Subventions de Pro Helvetia
-
 Art. 27
-
-447.12
 
 Abrogation de l’ancien droit
 
 Le règlement du 20 novembre 1997 concernant les subventions de la fondation Pro
-Helvetia4 est abrogé.
+Helvetia5 est abrogé.
 Art. 28
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2003.
 
+3
 4
+5
 
+8
+
+RS 172.021
+RS 616.1
 [RO 1999 873]
-
-9
-
-447.12
-
-10
-
-Langues. Arts. Culture

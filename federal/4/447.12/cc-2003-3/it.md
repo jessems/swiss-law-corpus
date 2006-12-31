@@ -4,8 +4,8 @@ sr: "447.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/3"
 title: "Ordinanza del 22 agosto 2002 sui sussidi della Fondazione Pro Helvetia (Ordinanza sui sussidi di Pro Helvetia)"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/3/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-3-20030101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/3/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-3-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sui sussidi della Fondazione Pro Helvetia
 447.12
 
 (Ordinanza sui sussidi di Pro Helvetia)
-del 22 agosto 2002 (Stato 14 gennaio 2003)
+del 22 agosto 2002 (Stato 5 dicembre 2006)
 Approvata dal Consiglio federale il 29 novembre 2002
 
 Il Consiglio di fondazione della Fondazione Pro Helvetia,
@@ -45,7 +45,8 @@ Sussidi per la realizzazione di progetti
 
 1 La Fondazione concede, previa domanda, sussidi per la realizzazione di progetti a
 
-persone fisiche nonché a persone giuridiche di diritto privato e pubblico per la presentazione e la divulgazione di opere culturali già esistenti, che non sono state ancora rese note al pubblico oppure che gli dovrebbero essere richiamate alla memoria.
+persone fisiche nonché a persone giuridiche di diritto privato e pubblico per la presentazione e la divulgazione di opere culturali già esistenti, che non sono state
+ancora rese note al pubblico oppure che gli dovrebbero essere richiamate alla memoria.
 2 I sussidi per la realizzazione di progetti vengono concessi per via di decisione sotto
 
 forma di prestazioni non rimborsabili o di garanzie di deficit.
@@ -60,17 +61,16 @@ RS 447.1
 1
 
 447.12
-
 Art. 4
 
 Lingue. Arti. Cultura
 
 Sussidi di lavoro
 
-1 Previa domanda, la Fondazione concede sussidi di lavoro a persone fisiche domi-
+1 Previa domanda, la Fondazione concede sussidi di lavoro a persone fisiche domici-
 
-ciliate in Svizzera nonché a cittadini svizzeri domiciliati all’estero per la creazione
-di nuove opere artistiche o di nuove opere nell’ambito della mediazione culturale.
+liate in Svizzera nonché a cittadini svizzeri domiciliati all’estero per la creazione di
+nuove opere artistiche o di nuove opere nell’ambito della mediazione culturale.
 2 I sussidi di lavoro vengono concessi in base ad un contratto di diritto pubblico
 
 sotto forma di prestazioni in denaro non rimborsabili.
@@ -200,8 +200,7 @@ anni di sussidi di lavoro della Fondazione;
 b.
 
 la stampa di pubblicazioni letterarie o delle scienze umane, premesso che
-trattino argomenti rilevanti della vita culturale svizzera oppure i rapporti
-culturali della Svizzera con l’estero;
+trattino argomenti rilevanti della vita culturale svizzera oppure i rapporti culturali della Svizzera con l’estero;
 
 c.
 
@@ -228,7 +227,6 @@ produzioni e spettacoli di danza di compagnie o coreografi svizzeri.
 3
 
 447.12
-
 Art. 12
 
 Lingue. Arti. Cultura
@@ -244,12 +242,13 @@ maniera creativa il dialogo con il presente;
 b.
 
 progetti pilota che con l’aiuto di mezzi culturali ed artistici promuovono la
-discussione di temi attuali della società, che si situano tra cultura e perfezionamento o che contribuiscono con mezzi culturali ed artistici al dialogo interculturale.
+discussione di temi attuali della società, che si situano tra cultura e perfezionamento o che contribuiscono con mezzi culturali ed artistici al dialogo
+interculturale.
 
 Art. 13
 
-Sussidi a progetti culturali per promuovere il dialogo con i Paesi del
-Sud
+Sussidi a progetti culturali per promuovere il dialogo con i Paesi
+del Sud
 
 1 La Fondazione concede sussidi a progetti culturali ed opere che contribuiscono al
 
@@ -340,8 +339,9 @@ Domande
 1 Le domande, debitamente motivate, devono essere inoltrate per scritto alla Segrete-
 
 ria della Fondazione.
-2 Le domande di sussidi per la realizzazione di progetti devono essere corredate almeno:
+2 Le domande di sussidi per la realizzazione di progetti devono essere corredate
 
+almeno:
 a.
 
 di una descrizione del progetto;
@@ -398,9 +398,17 @@ Termini utili per la presentazione delle domande
 
 1 Le domande di sussidi per la realizzazione di progetti fino a 20 000 franchi per
 
-manifestazioni non vincolate ad una data possono essere inoltrate in qualsiasi momento. Viene fatta eccezione per le domande di sussidi relativi alla produzione di
+manifestazioni non vincolate ad una data possono essere inoltrate in qualsiasi
+momento. Viene fatta eccezione per le domande di sussidi relativi alla produzione di
 opere teatrali e di spettacoli di danza conformemente all’art. 11.
+
 2 Entro rispettivamente il 1° febbraio e il 1° agosto si possono inoltrare:
+
+5
+
+447.12
+
+Lingue. Arti. Cultura
 
 a.
 
@@ -410,11 +418,6 @@ danza, conformemente all’articolo 11;
 b.
 
 le domande per la realizzazione di progetti superiori a 20 000 franchi.
-5
-
-447.12
-
-Lingue. Arti. Cultura
 
 3 Le domande di sussidi di lavoro devono essere inoltrate entro il 31 dicembre.
 4 Le domande inoltrate in ritardo vengono prese in considerazione per il termine
@@ -430,8 +433,7 @@ della manifestazione;
 
 b.
 
-per sussidi superiori a 20 000 franchi: entro il termine di presentazione
-conformemente al capoverso 2, ossia almeno 4 mesi prima della data della
+per sussidi superiori a 20 000 franchi: entro il termine di presentazione conformemente al capoverso 2, ossia almeno 4 mesi prima della data della
 manifestazione.
 
 Art. 18
@@ -459,34 +461,33 @@ Art. 19
 
 Decisioni
 
-1 La decisione relativa a domande di sussidi fino a 20 000 franchi spetta al respon-
+1 La decisione relativa a domande di sussidi fino a 20 000 franchi spetta al responsa-
 
-sabile di servizio, ossia al responsabile di divisione del rispettivo ramo di competenza.
+bile di servizio, ossia al responsabile di divisione del rispettivo ramo di competenza.
 2 La decisione relativa a domande di sussidi per importi compresi tra i 20 000 e i
 
 200 000 franchi spetta al gruppo di lavoro competente del Consiglio di fondazione.
-Il responsabile di divisione rispettivamente il responsabile di servizio notifica la decisione insieme al direttore.
+Il responsabile di divisione rispettivamente il responsabile di servizio notifica la
+decisione insieme al direttore.
 3 La decisione relativa a domande di sussidi superiori a 200 000 franchi spetta al
 
 Comitato direttivo. Il presidente del Consiglio di fondazione notifica la decisione
 insieme al direttore.
 4 La decisione relativa a domande di sussidi superiori a 50 000 franchi e che interes-
 
-sano almeno tre rami di competenza, spetta al gruppo di coordinamento della
-Segreteria. Il responsabile di divisione che presiede il gruppo notifica la decisione
-insieme al direttore.
-5 La decisione relativa a domande di sussidi compresi tra i 50 000 e i 200 000
-
-franchi, che interessano almeno tre rami di competenza, spetta al gruppo di coordinamento del Consiglio di fondazione. Il responsabile di divisione che presiede il
-gruppo notifica la decisione insieme al direttore.
+sano almeno tre rami di competenza, spetta al gruppo di coordinamento della Segreteria. Il responsabile di divisione che presiede il gruppo notifica la decisione insieme
+al direttore.
 
 6
 
 Fondazione Pro Helvetia. Sussidi
 
-Art. 20
-
 447.12
+
+5 La decisione relativa a domande di sussidi compresi tra i 50 000 e i 200 000 fran-
+
+chi, che interessano almeno tre rami di competenza, spetta al gruppo di coordinamento del Consiglio di fondazione. Il responsabile di divisione che presiede il gruppo notifica la decisione insieme al direttore.
+Art. 20
 
 Termini di decisione
 
@@ -495,28 +496,14 @@ Termini di decisione
 decisione deve essere presa entro otto settimane dalla presentazione del dossier
 completo. Le decisioni vanno notificate senza indugio.
 2 Sulle domande per le quali sono previsti termini utili di presentazione, la decisione
-
 deve essere presa entro quattro mesi dalla scadenza del termine di presentazione. Le
 decisioni vanno notificate senza indugio.
 3 Qualora i termini di decisione di una domanda conformemente ai capoversi 1 e 2
 
 non possano essere rispettati in seguito ad un lavoro di verifica straordinario oppure
-a causa di circostanze eccezionali, la Segreteria ne informa il richiedente e gli comunica la data per la quale è prevista la decisione.
-Art. 21
-
-Ricorso
-
-Contro le decisioni di cui all’articolo 19 capoverso può essere interposto ricorso
-entro 30 giorni dalla notifica presso il rispettivo gruppo di lavoro del Consiglio di
-fondazione. Il ricorso deve contenere le domande, le loro motivazioni con indicazione dei mezzi di prova e la firma del ricorrente.
-Art. 22
-
-Ricorso alla commissione di ricorso
-
-Le decisioni conformemente all’articolo 21 e tutte le altre disposizioni degli organi
-della Fondazione possono essere contestate entro 30 giorni dalla loro notifica presso
-la Commissione federale di ricorso per la Fondazione Pro Helvetia. È considerato
-decisione anche il rifiuto di una domanda di sussidio.
+a causa di circostanze eccezionali, la Segreteria ne informa il richiedente e gli
+comunica la data per la quale è prevista la decisione.
+Art. 21 e 222
 Art. 23
 
 Versamento dei sussidi
@@ -524,9 +511,10 @@ Versamento dei sussidi
 1 Di norma, i sussidi sono versati a progetto o opera ultimati su presentazione del
 
 rapporto finale e del conto finale.
-2 In casi particolari è possibile versare, su domanda motivata, un anticipo fino
-all’80 % del sussidio.
+2 In
 
+casi particolari è possibile versare, su domanda motivata, un anticipo fino
+all’80 % del sussidio.
 Art. 24
 
 Scadenza e restituzione dei sussidi
@@ -550,29 +538,33 @@ state realizzate in un modo fondamentalmente diverso;
 
 d.
 
-il deficit non è comprovato, qualora sia stata accordata una garanzia di
-deficit.
+il deficit non è comprovato, qualora sia stata accordata una garanzia di deficit.
+
+2 Se il parziale o totale fallimento di un progetto o di un’opera non è dovuto ai
+
+beneficiari dei sussidi o se questi hanno già preso misure che non possono essere
+annullate senza sostanziali perdite finanziarie, la Fondazione può rinunciare ad
+esigere la restituzione dell’importo oppure di una parte di esso.
+2
+
+Abrogati dal n. I dell’O del Consiglio di fondazione del 17/18 ago. 2006, approvata dal
+CF l’8 nov. 2006, con effetto dal 1° gen. 2007 (RU 2006 4789).
 
 7
 
 447.12
+Art. 25
 
 Lingue. Arti. Cultura
-
-2 Se il parziale o totale fallimento di un progetto o di un’opera non è dovuto ai
-beneficiari dei sussidi o se questi hanno già preso misure che non possono essere
-annullate senza sostanziali perdite finanziarie, la Fondazione può rinunciare ad esigere la restituzione dell’importo oppure di una parte di esso.
-
-Art. 25
 
 Disposizioni complementari
 
 1 Nei casi non previsti dalla presente ordinanza è applicabile la legge federale del
 
-20 dicembre 19682 sulla procedura amministrativa.
+20 dicembre 19683 sulla procedura amministrativa.
 2 Salvo disposizioni contrarie della legge federale del 17 dicembre 1965 concernente
-
-la Fondazione «Pro Helvetia», si applicano le disposizioni contenute nella legge federale del 5 ottobre 19903 sugli aiuti finanziari e le indennità.
+la Fondazione «Pro Helvetia», si applicano le disposizioni contenute nella legge
+federale del 5 ottobre 19904 sugli aiuti finanziari e le indennità.
 
 Sezione 5: Disposizioni finali
 Art. 26
@@ -585,7 +577,7 @@ Art. 27
 
 Abrogazione del diritto vigente
 
-Il regolamento del 20 novembre 19974 concernente i sussidi della Fondazione «Pro
+Il regolamento del 20 novembre 19975 concernente i sussidi della Fondazione «Pro
 Helvetia» è abrogato.
 Art. 28
 
@@ -593,9 +585,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2003.
 
-2
 3
 4
+5
 
 8
 

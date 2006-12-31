@@ -4,8 +4,8 @@ sr: "447.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/3"
 title: "Verordnung vom 22. August 2002 über Beiträge der Stiftung Pro Helvetia (Beitragsverordnung Pro Helvetia)"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/3/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-3-20030101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/3/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-3-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 447.12
 
 (Beitragsverordnung Pro Helvetia)
-vom 22. August 2002 (Stand am 14. Januar 2003)
+vom 22. August 2002 (Stand am 5. Dezember 2006)
 Vom Bundesrat genehmigt am 29. November 2002
 
 Der Stiftungsrat der Stiftung Pro Helvetia,
@@ -43,7 +43,8 @@ Projektbeiträge
 
 1 Die Stiftung gewährt natürlichen und juristischen Personen des privaten und des
 
-öffentlichen Rechts auf Gesuch hin Projektbeiträge für die Darbietung und Verbreitung bereits bestehender kultureller Werke, welche der Öffentlichkeit noch nicht bekannt gemacht worden sind oder ihr von neuem ins Bewusstsein gerufen werden
+öffentlichen Rechts auf Gesuch hin Projektbeiträge für die Darbietung und Verbreitung bereits bestehender kultureller Werke, welche der Öffentlichkeit noch nicht
+bekannt gemacht worden sind oder ihr von neuem ins Bewusstsein gerufen werden
 sollen.
 2 Projektbeiträge werden durch Verfügung in Form von nicht rückzahlbaren Geld-
 
@@ -68,10 +69,12 @@ Werkbeiträge
 
 1 Die Stiftung gewährt natürlichen Personen mit Wohnsitz in der Schweiz sowie
 
-Schweizerinnen und Schweizern mit Wohnsitz im Ausland auf Gesuch hin Werkbeiträge für die Schaffung von neuen künstlerischen Werken oder von neuen Werken der Kulturvermittlung.
-2 Werkbeiträge werden durch öffentlich-rechtlichen Vertrag in Form von nicht rück-
+Schweizerinnen und Schweizern mit Wohnsitz im Ausland auf Gesuch hin Werkbeiträge für die Schaffung von neuen künstlerischen Werken oder von neuen Werken
+der Kulturvermittlung.
+2 Werkbeiträge
 
-zahlbaren Geldleistungen gewährt.
+werden durch öffentlich-rechtlichen Vertrag in Form von nicht
+rückzahlbaren Geldleistungen gewährt.
 
 3. Abschnitt: Beitragsgewährung
 Art. 5
@@ -128,14 +131,16 @@ e.
 
 dem Kulturaustausch zwischen der Schweiz und anderen Ländern dienen.
 
-3 Projekte und Werke im Inland unterstützt die Stiftung nur, wenn sie auch von an-
+3 Projekte und Werke im Inland unterstützt die Stiftung nur, wenn sie auch von
 
-deren Geldgebern unterstützt werden.
+anderen Geldgebern unterstützt werden.
 Art. 6
 
 Priorität bei Mittelknappheit
 
-Bei Mittelknappheit unterstützt die Stiftung vorrangig Projekte und Werke, die mehrere Kriterien nach Artikel 5 Absatz 2 erfüllen und eine nachweislich grössere Wirkung haben.
+Bei Mittelknappheit unterstützt die Stiftung vorrangig Projekte und Werke, die
+mehrere Kriterien nach Artikel 5 Absatz 2 erfüllen und eine nachweislich grössere
+Wirkung haben.
 
 2
 
@@ -189,7 +194,8 @@ Beiträge im Bereich der Literatur und der Geisteswissenschaften
 Im Bereich der Literatur und der Geisteswissenschaften gewährt die Stiftung Beiträge an:
 a.
 
-die Schaffung literarischer Werke, wenn deren Autorinnen oder Autoren bereits solche Werke publiziert und in den letzten fünf Jahren keine Werkbeiträge der Stiftung erhalten haben;
+die Schaffung literarischer Werke, wenn deren Autorinnen oder Autoren
+bereits solche Werke publiziert und in den letzten fünf Jahren keine Werkbeiträge der Stiftung erhalten haben;
 
 b.
 
@@ -222,7 +228,6 @@ oder schweizerischen Choreografinnen und Choreografen.
 3
 
 447.12
-
 Art. 12
 
 Stiftung «Pro Helvetia»
@@ -256,7 +261,8 @@ denen die Direktion für Entwicklungszusammenarbeit aktiv ist.
 
 a.
 
-geeignet sind, in der Schweiz Verständnis zu schaffen für die kulturellen Besonderheiten der Länder des Südens;
+geeignet sind, in der Schweiz Verständnis zu schaffen für die kulturellen
+Besonderheiten der Länder des Südens;
 
 b.
 
@@ -307,7 +313,8 @@ Die Stiftung gewährt Beiträge nur, wenn die Beitragsempfängerin oder der Beit
 
 a.
 
-die Unterstützung durch die Stiftung in angemessener Art und Weise bekannt macht;
+die Unterstützung durch die Stiftung in angemessener Art und Weise
+bekannt macht;
 
 b.
 
@@ -320,8 +327,7 @@ Beitragsverordnung
 
 c.
 
-materielle Änderungen des Vorhabens unverzüglich der Geschäftsstelle
-mitteilt;
+materielle Änderungen des Vorhabens unverzüglich der Geschäftsstelle mitteilt;
 
 d.
 
@@ -332,9 +338,11 @@ Art. 16
 
 Gesuche
 
-1 Gesuche sind der Geschäftsstelle der Stiftung schriftlich einzureichen und zu be-
+1 Gesuche
 
-gründen.
+sind der Geschäftsstelle der Stiftung schriftlich einzureichen und zu
+
+begründen.
 2 Gesuche um Projektbeiträge müssen mindestens enthalten:
 
 a.
@@ -392,10 +400,12 @@ Art. 17
 
 Einreichungstermine
 
-1 Gesuche um Projektbeiträge bis zu 20 000 Franken an nicht termingebundene Ver-
+1 Gesuche
 
-anstaltungen können jederzeit eingereicht werden. Ausgenommen sind Gesuche um
-Beiträge an die Produktion von Theater- und Tanzwerken nach Artikel 11.
+um Projektbeiträge bis zu 20 000 Franken an nicht termingebundene
+Veranstaltungen können jederzeit eingereicht werden. Ausgenommen sind Gesuche
+um Beiträge an die Produktion von Theater- und Tanzwerken nach Artikel 11.
+
 2 Jeweils bis zum 1. Februar und bis zum 1. August können eingereicht werden:
 
 a.
@@ -415,11 +425,9 @@ b.
 Stiftung «Pro Helvetia»
 
 4 Verspätet eintreffende Gesuche gelten als für den nächsten Termin eingereicht.
-5 Gesuche
+5 Gesuche um Projektbeiträge an termingebundene Veranstaltungen sind einzurei-
 
-um Projektbeiträge an termingebundene Veranstaltungen sind einzu-
-
-reichen:
+chen:
 a.
 
 bis zu 20 000 Franken: spätestens 8 Wochen vor dem Veranstaltungstermin;
@@ -432,9 +440,12 @@ Art. 18
 
 Behandlung der Gesuche
 
-1 Die Geschäftsstelle bestätigt der gesuchstellenden Person den Empfang ihres Ge-
+1 Die
 
-suchs, sofern der Entscheid über das Gesuch nicht innerhalb von vier Wochen eröffnet wird.
+Geschäftsstelle bestätigt der gesuchstellenden Person den Empfang ihres
+Gesuchs, sofern der Entscheid über das Gesuch nicht innerhalb von vier Wochen
+eröffnet wird.
+
 2 Sie kann ein Gesuch mit Verfügung zurückweisen, wenn:
 
 a.
@@ -443,7 +454,8 @@ es dem Stiftungszweck offensichtlich widerspricht;
 
 b.
 
-die gesuchstellende Person den Einreichungstermin gemäss Artikel 17 Absatz 5 nicht eingehalten hat.
+die gesuchstellende Person den Einreichungstermin gemäss Artikel 17
+Absatz 5 nicht eingehalten hat.
 
 3 Die Geschäftsstelle bereitet die Gesuche zuhanden der zuständigen Stiftungsorgane
 
@@ -456,13 +468,16 @@ Entscheide
 
 der Dienstleiter beziehungsweise die Abteilungsleiterin oder der Abteilungsleiter des
 betreffenden Fachgebiets.
-2 Über Gesuche um Beiträge über 20 000 Franken und bis 200 000 Franken entscheidet die zuständige Arbeitsgruppe des Stiftungsrats. Die Abteilungsleiterin oder
+2 Über Gesuche um Beiträge über 20 000 Franken und bis 200 000 Franken ent-
+
+scheidet die zuständige Arbeitsgruppe des Stiftungsrats. Die Abteilungsleiterin oder
 der Abteilungsleiter beziehungsweise die Dienstleiterin oder der Dienstleiter eröffnet zusammen mit der Direktorin oder dem Direktor die Entscheide.
 3 Über Gesuche um Beiträge über 200 000 Franken entscheidet der Leitende Aus-
 
 schuss. Die Präsidentin oder der Präsident des Stiftungsrates eröffnet zusammen mit
 der Direktorin oder dem Direktor die Entscheide.
 4 Über Gesuche um Beiträge bis 50 000 Franken, die mindestens drei Fachgebiete
+
 betreffen, entscheidet die Koordinationsgruppe der Geschäftstelle. Die vorsitzende
 Dienstleiterin oder der vorsitzende Dienstleiter eröffnet zusammen mit der Direktorin oder dem Direktor die Entscheide.
 5 Über Gesuche um Beiträge über 50 000 Franken und bis 200 000 Franken, die
@@ -482,31 +497,16 @@ Entscheidfristen
 
 1 Über Gesuche, für die keine fixen Einreichungstermine bestehen, ist innerhalb von
 
-acht Wochen nach Einreichung des vollständigen Dossiers zu entscheiden. Die Entscheide sind sofort zu eröffnen.
-2 Über Gesuche, für die Einreichungstermine bestehen, ist innerhalb von vier Mo-
-
-naten nach Ablauf eines Einreichungstermins zu entscheiden. Die Entscheide sind
+acht Wochen nach Einreichung des vollständigen Dossiers zu entscheiden. Die
+Entscheide sind sofort zu eröffnen.
+2 Über Gesuche, für die Einreichungstermine bestehen, ist innerhalb von vier Monaten nach Ablauf eines Einreichungstermins zu entscheiden. Die Entscheide sind
 sofort zu eröffnen.
 3 Können die Fristen nach den Absätzen 1 und 2 infolge des ausserordentlichen
+
 Überprüfungsaufwandes eines Gesuches oder sonstiger ausserordentlicher Umstände
-nicht eingehalten werden, so informiert die Geschäftsstelle die gesuchstellende Person darüber und teilt ihr mit, wann der Entscheid voraussichtlich getroffen werden
-kann.
-
-Art. 21
-
-Einsprache
-
-Entscheide nach Artikel 19 Absatz 1 können bei der betreffenden Arbeitsgruppe des
-Stiftungsrates innert 30 Tagen nach Eröffnung mit Einsprache angefochten werden.
-Die Einsprache hat die Begehren, deren Begründung mit Angabe der Beweismittel
-und die Unterschrift der Beschwerdeführerin oder des Beschwerdeführers zu enthalten.
-Art. 22
-
-Beschwerde an die Rekurskommission
-
-Entscheide über Einsprachen nach Artikel 21 und alle anderen Verfügungen der
-Stiftungsorgane können innert 30 Tagen nach Eröffnung mit Beschwerde bei der
-Eidgenössischen Rekurskommission für die Stiftung Pro Helvetia angefochten werden. Als Verfügung gilt auch die Ablehnung eines Gesuchs.
+nicht eingehalten werden, so informiert die Geschäftsstelle die gesuchstellende
+Person darüber und teilt ihr mit, wann der Entscheid voraussichtlich getroffen werden kann.
+Art. 21 und 222
 Art. 23
 
 Auszahlung des Beitrages
@@ -540,28 +540,34 @@ d.
 
 bei einer Defizitgarantie das Defizit nicht nachgewiesen wird.
 
+2 Trifft
+
+die Beitragsempfängerin oder den Beitragsempfänger am völligen oder
+teilweisen Scheitern eines Projektes oder Werkes keine Schuld und hat sie oder er
+bereits Massnahmen getroffen, die nur mit einer unzumutbaren finanziellen Einbusse rückgängig zu machen sind, so kann die Stiftung auf die Rückforderung des
+Beitrags oder eines Teils davon verzichten.
+
+2
+
+Aufgehoben durch Ziff. I der V des Stiftungsrats vom 17./18. Aug. 2006, vom BR
+genehmigt am 8. Nov. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4789).
+
 7
 
 447.12
+Art. 25
 
 Stiftung «Pro Helvetia»
-
-2 Trifft die Beitragsempfängerin oder den Beitragsempfänger am völligen oder teil-
-
-weisen Scheitern eines Projektes oder Werkes keine Schuld und hat sie oder er bereits Massnahmen getroffen, die nur mit einer unzumutbaren finanziellen Einbusse
-rückgängig zu machen sind, so kann die Stiftung auf die Rückforderung des Beitrags
-oder eines Teils davon verzichten.
-Art. 25
 
 Ergänzende Bestimmungen
 
 1 Soweit diese Verordnung über Beiträge der Stiftung Pro Helvetia das Verfahren
 
-nicht regelt, gilt das Bundesgesetz vom 20. Dezember 19682 über das Verwaltungsverfahren.
+nicht regelt, gilt das Bundesgesetz vom 20. Dezember 19683 über das Verwaltungsverfahren.
 2 Soweit das Bundesgesetz vom 17. Dezember 1965 betreffend die Stiftung «Pro
 
 Helvetia» nichts Abweichendes vorschreibt, gelten ausserdem die Bestimmungen
-des Subventionsgesetzes vom 5. Oktober 19903.
+des Subventionsgesetzes vom 5. Oktober 19904.
 
 5. Abschnitt: Schlussbestimmungen
 Art. 26
@@ -574,7 +580,7 @@ Art. 27
 
 Aufhebung bisherigen Rechts
 
-Das Reglement über Beiträge der Stiftung Pro Helvetia vom 20. November 19974
+Das Reglement über Beiträge der Stiftung Pro Helvetia vom 20. November 19975
 wird aufgehoben.
 Art. 28
 
@@ -582,9 +588,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
-2
 3
 4
+5
 
 8
 
