@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "221.313"
 title: "LOI d'application de la loi fédérale du 4 octobre 1985 sur le bail à ferme agricole"
 lang: "fr"
-version: "2002-11-29"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d43aaf43-7194-4e15-95d8-115d4beeab49/html"
+version: "2007-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b03d1f70-da81-4b4d-96e5-88edef39a376/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22796"
 format: "portal-html"
 ---
@@ -65,7 +65,7 @@ décrète
 
 ###### Art. 8 Compétence du juge[^4]
 
-<sup>1</sup> Pour apprécier l'aptitude à exploiter, le juge tient compte aussi des capacités du conjoint.
+<sup>1</sup> Pour apprécier l'aptitude à exploiter, le juge tient compte aussi des capacités du conjoint ou du partenaire enregistré.
 
 <sup>2</sup> S'il doit fixer les conditions du bail, il prend en considération l'intérêt des deux parties, l'usage local et l'avis de l'autorité de contrôle des fermages; s'il doit se prononcer sur le montant du fermage, sa décision tient lieu de l'autorisation prévue à l'article 42 de la loi fédérale[^1] .
 
