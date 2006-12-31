@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "845.5"
 title: "Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung"
 lang: "de"
-version: "2002-12-21"
-source: "https://www.lexfind.ch/tolv/108753/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/108755/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20465"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 845.5
 2. Abschnitt
@@ -137,7 +137,7 @@ Fassung gemäss § 6 Bst. s DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. 
 2)
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 845.5
 §9
@@ -188,8 +188,7 @@ Zuschlag wird nur gewährt, soweit die Kinderzulagen während der Arbeitslosigke
 3
 Ein Taggeld in der Höhe von 90 % des zuletzt bezogenen Taggeldes nach
 Art. 23 AVIG erhalten unter Vorbehalt von § 14 Abs. 1 arbeitslose Personen,
-die ein volles Taggeld erreichen, das weniger als 130 Franken beträgt. Der
-Regierungsrat kann diese Limite den veränderten Verhältnissen anpassen.
+die ein volles Taggeld erreichen, das weniger als 130 Franken beträgt. Der Regierungsrat kann diese Limite den veränderten Verhältnissen anpassen.
 4
 Führt die Anwendung des Taggeldansatzes von 90 % zu einem Taggeld
 von 130 Franken oder mehr, die Anwendung des Ansatzes von 80 % aber zu
@@ -221,11 +220,13 @@ d) Ehegatten-Alimente, soweit sie tatsächlich bezogen werden;
 e) Renten und Pensionen;
 f) Vermögenserträge.
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 845.5
 3
 Die Ansätze in Abs. 1 werden bei einer Anpassung der Ergänzungsleistungen an die Teuerung mit dem gleichen Teuerungsindex angepasst.
+4
+Für eingetragene Partnerschaften gelten sinngemäss die gleiche Regelungen wie für verheiratete Personen.1)
 
 § 15
 Dauer der Arbeitslosenhilfe
@@ -240,33 +241,37 @@ den Leistungsbezug nach dem AVIG.
 Nicht bezogene Taggelder der Arbeitslosenhilfe können bei einer erneuten Anspruchsberechtigung auf Arbeitslosenhilfe nicht übertragen werden.
 § 16
 Anspruchsvoraussetzungen
+1
 Arbeitslosenhilfe wird nur an Personen gewährt, welche
 a) bereit waren, innerhalb ihrer AVIG-Rahmenfrist an einer arbeitsmarktlichen Massnahme teilzunehmen;
 b) ihren Wohnsitz ununterbrochen seit mindestens zwei Jahren im Kanton
-Zug haben. Die Karenzfrist entfällt gegenüber Zuzügerinnen und Zuzügern aus anderen Kantonen und aus Mitgliedstaaten der Europäischen
-Gemeinschaft (EG) oder der Europäischen Freihandelsassoziation
-(EFTA), die Gegenrecht halten und vergleichbare Lösungen gewähren;1)
+Zug haben. Die Karenzfrist entfällt gegenüber Zuzügerinnen und Zuzügern aus anderen Kantonen und aus Mitgliedstaaten der Europäischen Gemeinschaft (EG) oder der Europäischen Freihandelsassoziation (EFTA),
+die Gegenrecht halten und vergleichbare Lösungen gewähren;2)
 c) Schweizer Bürgerinnen und Bürger, Angehörige eines Mitgliedstaats der
 EG oder EFTA oder Ausländerinnen und Ausländer sind, die mit einer
-Schweizerin bzw. einem Schweizer verheiratet sind;1)
+Schweizerin bzw. einem Schweizer verheiratet sind;2)
 d) als Angehörige eines Nicht-Mitgliedstaats der EG oder der EFTA im Besitz einer Niederlassungsbewilligung C oder der Aufenthaltsbewilligung
 B mit Bewilligung für die unselbstständige Tätigkeit als Jahresaufenthalterin oder Jahresaufenthalter seit mindestens fünf Jahren in der Schweiz
-wohnhaft sind;1)
+wohnhaft sind;2)
 e) nicht über ein Vermögen verfügen, das zusammen mit jenem des in ungetrennter Ehe lebenden Ehegatten und der minderjährigen Kinder höher ist
 als die für die Kantonssteuer festgelegten steuerfreien Beträge, wobei das
 selbstbewohnte Eigenheim bei der Vermögensberechnung nicht berücksichtigt wird;
 f) die AHV-Altersgrenze noch nicht erreicht haben;
+1)
+2)
+
+6
+
+Fassung gemäss Ziff. XVI. PartG vom 29. März 2007 (GS 29, 203); in Kraft am 1. Jan. 2007.
+Fassung gemäss § 9 Bst. d EG Entsendegesetz (GS 27, 811); in Kraft am 1. Juni 2002.
+
+845.5
 g) nicht eine ganze Rente der Invalidenversicherung beziehen;
 h) volljährig sind;
 i) arbeits- und vermittlungsfähig sind und die Weisungen der Amtsstellen
 befolgen.
-1)
-
-6
-
-Fassung gemäss § 9 Bst. d EG Entsendegesetz (GS 27, 811); in Kraft am 1. Juni 2002.
-
-845.5
+2
+Für eingetragene Partnerschaften gelten sinngemäss die gleiche Regelungen wie für verheiratete Personen.1)
 § 17
 Besondere Leistungen
 1
@@ -290,6 +295,14 @@ Einstellung in der Anspruchsberechtigung
 Die Dauer der nach den Vorschriften des AVIG verfügten Einstellung in
 der Anspruchsberechtigung beträgt für die Arbeitslosenhilfe je nach dem
 Grad des Verschuldens bis zu 25 Tage.
+1)
+
+Fassung gemäss Ziff. XVI. PartG vom 29. März 2007 (GS 29, 203); in Kraft am 1. Jan. 2007.
+
+7
+2. A. – 1. 8. 2007 – 2
+
+845.5
 § 20
 Organisation
 1
@@ -298,10 +311,6 @@ Die Arbeitslosenkasse prüft die Voraussetzungen und zahlt die Entschädigung au
 Sie stellt den Gemeinden jährlich Rechnung für deren Beiträge und Verwaltungskosten nach diesem Gesetz.
 3
 Die Gemeinden können zur Mitarbeit beigezogen werden.
-7
-2. A. – 1. 1. 2007 – 0
-
-845.5
 § 21
 Verfahren
 1
@@ -329,6 +338,10 @@ Die Strafbestimmungen des AVIG gelten auch für die Arbeitslosenhilfe.
 Anwendung von Bundesrecht
 Die Vorschriften der Arbeitslosenversicherungsgesetzgebung des Bundes
 werden sinngemäss als kantonales Recht angewendet, soweit ihnen die Bestimmungen dieses Gesetzes nicht entgegenstehen.
+
+8
+
+845.5
 7. Abschnitt
 Finanzierung
 § 24
@@ -339,9 +352,7 @@ a) Der Kanton übernimmt die gesamten Aufwendungen der kantonalen
 Amtsstelle, der öffentlichen Arbeitsvermittlung, der Arbeitslosenkasse sowie des VAM;
 b) die Gemeinden übernehmen nach Massgabe ihrer Einwohnerzahl (Stand:
 31. Dezember des Vorjahres) die gesamten Aufwendungen für die Arbeitslosenhilfe.
-8
 
-845.5
 8. Abschnitt
 Schlussbestimmungen
 § 25
@@ -357,15 +368,6 @@ Langzeitarbeitslose3);
 c) der Kantonsratsbeschluss betreffend Beteiligung des Kantons und der Gemeinden am Verein für Arbeitsmarktmassnahmen (VAM)4);
 d) der Kantonsratsbeschluss betreffend Mitfinanzierung von Projekten des
 Vereins für Arbeitsmarktmassnahmen (VAM)5).
-§ 27
-Änderung bisherigen Rechts
-Mit dem Inkrafttreten dieses Gesetzes wird § 9 des Gesetzes über die Organisation der Staatsverwaltung6) wie folgt geändert:
-§ 28
-Inkrafttreten
-Dieses Gesetz tritt unter Vorbehalt des Referendums nach § 34 der Kantonsverfassung und der Genehmigung durch den Bund am 1. Januar 1997 in
-Kraft.
-Vom Bund genehmigt am 4. Oktober 1996; Änderung genehmigt am
-17. Dezember 2002.
 Fassung gemäss Änderung vom 29. Aug. 2002 (GS 27, 607); in Kraft am 21. Dez. 2002.
 GS 21, 153
 3)
@@ -374,11 +376,26 @@ GS 24, 307
 GS 24, 313
 5)
 GS 24, 315
-6)
-Die Änderung betraf das Gesetz vom 10. April 1967. Dieses ist aufgehoben durch das Organisationsgesetz
-vom 29. Okt. 1998 (GS 26, 239).
 1)
 2)
 
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
+
+845.5
+§ 27
+Änderung bisherigen Rechts
+Mit dem Inkrafttreten dieses Gesetzes wird § 9 des Gesetzes über die Organisation der Staatsverwaltung1) wie folgt geändert:
+§ 28
+Inkrafttreten
+Dieses Gesetz tritt unter Vorbehalt des Referendums nach § 34 der Kantonsverfassung und der Genehmigung durch den Bund am 1. Januar 1997 in
+Kraft.
+Vom Bund genehmigt am 4. Oktober 1996; Änderung genehmigt am
+17. Dezember 2002.
+
+1)
+
+Die Änderung betraf das Gesetz vom 10. April 1967. Dieses ist aufgehoben durch das Organisationsgesetz
+vom 29. Okt. 1998 (GS 26, 239).
+
+10
