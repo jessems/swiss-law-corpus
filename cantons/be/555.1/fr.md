@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "555.1"
 title: "Gesetz über die Ruhe an öffentlichen Feiertagen"
 lang: "fr"
-version: "2000-12-01"
-source: "https://www.lexfind.ch/tolv/111404/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/111413/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20734"
 format: "pdf"
 ---
@@ -88,9 +88,9 @@ l'organisation de grandes manifestations en forêt.
 Art. 6
 Exceptions
 a en général
-Il est permis de manière générale de travailler dans les champs, en forêt ou au jardin le lundi de Pâques et
-le lundi de Pentecôte, ainsi que le 2 janvier, le jour de la Fête nationale et le 26 décembre, pour autant que
-ces jours ne tombent pas un dimanche. Les travaux urgents dans les champs peuvent également être
+Il est permis de manière générale de travailler dans les champs, en forêt ou au jardin le lundi de Pâques
+et le lundi de Pentecôte, ainsi que le 2 janvier, le jour de la Fête nationale et le 26 décembre, pour autant
+que ces jours ne tombent pas un dimanche. Les travaux urgents dans les champs peuvent également être
 effectués pendant les autres jours fériés officiels.
 Art. 7
 b dans les cas particuliers
@@ -131,7 +131,7 @@ recours conformément aux dispositions de la loi sur la procédure et la juridic
 Art. 11
 Peines
 Les infractions aux prescriptions contenues aux articles 3, 4 et 7 de la présente loi ainsi qu'aux décisions
-fondées sur ces dispositions seront punies des arrêts ou de l'amende.
+fondées sur ces dispositions seront punies de l'amende [Teneur du 14. 12. 2004] .
 V. Dispositions transitoires et finales
 Art. 12
 Dispositions transitoires
@@ -170,3 +170,5 @@ ROB 97–97; en vigueur dès le 1. 1. 1998
 ROB 98–57 (art. 140); L sur les communes; en vigueur dès le 1. 1. 1999
 6.4.2000 L
 ROB 00–73 (II.); L sur le commerce et l'industrie; en vigueur dès le 1. 12. 2000
+14.12.2004 L
+ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
