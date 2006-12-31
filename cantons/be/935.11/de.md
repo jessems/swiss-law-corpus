@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.11"
 title: "Gastgewerbegesetz"
 lang: "de"
-version: "2000-12-01"
-source: "https://www.lexfind.ch/tolv/99831/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/99843/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19510"
 format: "pdf"
 ---
@@ -573,6 +573,9 @@ den Absatz alkoholischer Getränke mit Spielen oder Wettbewerben zu erhöhen.
 3 In alkoholfreien Gastgewerbebetrieben sind die Abgabe und der Konsum alkoholischer Getränke
 
 verboten.
+Art. 29a [Eingefügt am 12. 6. 2006]
+Werbeverbot
+Für das Werbeverbot gilt das Gesetz über Handel und Gewerbe (HGG [BSG 930.1]).
 Art. 30
 Klagbarkeit
 Werden alkoholische Getränke aufgedrängt oder an Betrunkene abgegeben, sind daraus entstandene
@@ -601,9 +604,9 @@ setzt die Bewilligungsbehörde zu deren Erlangung eine Frist von höchstens eine
 3 ... [Aufgehoben am 10. 4. 2000]
 
 Art. 33–36
+
 ... [Aufgehoben am 10. 4. 2000]
 VII. Aufsicht und Verwaltungsmassnahmen
-
 Art. 37
 Aufsicht
 1 Die Gemeinden überwachen die Einhaltung dieses Gesetzes.
@@ -706,7 +709,6 @@ c
 endgültiges Schliessen des Betriebs.
 
 VIII. Abgaben
-
 Art. 41
 Grundsatz
 1 Der Kanton bezieht für Bewilligungen mit dem Recht zum Alkoholausschank oder -verkauf die
@@ -854,7 +856,7 @@ f
 
 als Gast einen Gastgewerbebetrieb zur Schliessungsstunde nicht verlassen hat.
 
-2 In schweren Fällen kann überdies auf Haft erkannt werden.
+2 In schweren Fällen kann auf Busse bis zu 50 000 Franken erkannt werden. [Fassung vom 14. 12. 2004]
 3 In besonders leichten Fällen kann auf Strafe verzichtet werden.
 
 Art. 50
@@ -869,7 +871,6 @@ Orientierungen
 1 Dem örtlich zuständigen Regierungsstatthalteramt ist von allen gestützt auf die vorliegende
 
 Gesetzgebung ausgefällten Strafurteilen Kenntnis zu geben.
-
 2 Beim Vollzug dieses Gesetzes erlangte Daten dürfen, soweit sie die Empfänger für die Erfüllung ihrer
 
 gesetzlichen Aufgaben benötigen, weitergegeben werden an
@@ -938,10 +939,10 @@ Folgende Erlasse werden geändert:
 Tourismusentwicklungsgesetz vom 20. 6. 2005, BSG 935.211]
 
 2. Gesetz vom 3. Dezember 1961 über das Fürsorgewesen (BSG 860.1)
+
 Art. 57
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
-
 1. Gesetz vom 11. Februar 1982 über das Gastgewerbe und den Handel mit alkoholischen
 Getränken und
 2. Dekret vom 30. August 1983 über die gewerbsmässigen Tanz- und Unterhaltungsbetriebe sowie
@@ -963,3 +964,7 @@ BAG 94–37, in Kraft am 1. 7. 1994
 BAG 97–94, in Kraft am 1. 1. 1998
 10.4.2000 G
 BAG 00–74, in Kraft am 1. 12. 2000
+14.12.2004 G
+über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
+12.6.2006 G
+über Handel und Gewerbe, BAG 06–131 (II.), in Kraft am 1. 1. 2007
