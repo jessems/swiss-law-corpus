@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "222.1"
 title: "Zivilprozessordnung für den Kanton Zug"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/104623/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/104637/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20062"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ I. Abschnitt
 Allgemeine Bestimmungen
 A. Der Gerichtsstand
 §1
-1. Im allgemeinen
+1. Im Allgemeinen
 1
 Klagen und Gesuche sind, soweit nicht ein anderer Gerichtsstand besteht, am Wohnsitz des Beklagten, bei den im Handelsregister eingetragenen
 juristischen Personen an ihrem angegebenen Sitz, bei nicht eingetragenen am
@@ -49,7 +49,7 @@ BGS 111.1
 Fassung gemäss Änderung vom 31. Aug. 1989 (GS 23, 391).
 
 1
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 2
@@ -72,7 +72,8 @@ Vor diesen Gerichtsstand gehören auch die Klagen der Erbschaftsgläubiger gegen
 
 §5
 5. Gelegene Sache
-1 Streitigkeiten über Grundeigentum, Besitz oder Rechte an Grundstücken
+1
+Streitigkeiten über Grundeigentum, Besitz oder Rechte an Grundstücken
 sowie Entschädigungsforderungen wegen Belastung eines Grundstückes oder
 Ablösung einer solchen und Klagen über zwangsweise Abtretung von Privatrechten gehören vor dasjenige Gericht, in dessen Zuständigkeitskreis der
 Streitgegenstand ganz oder zum grösseren Teile liegt.
@@ -120,10 +121,10 @@ Widerklage, Haupt- und Nebenintervention zuständig.
 2)
 
 SR 281.1
-Aufgehoben durch Änderung vom 16. Dezember 1999 (GS 26, 549); in Kraft am 1. Januar 2000.
+Aufgehoben durch Änderung vom 16. Dez. 1999 (GS 26, 549); in Kraft am 1. Jan. 2000.
 
 3
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 2
@@ -161,7 +162,8 @@ massgebend.
 § 14
 b) Bei wiederkehrenden Leistungen,
 Grunddienstbarkeiten und Pfandrechten
-1Als Wert wiederkehrender Nutzungen oder Leistungen ist der mutmassliche Kapitalwert anzunehmen. Bei ungewisser oder unbeschränkter
+1
+Als Wert wiederkehrender Nutzungen oder Leistungen ist der mutmassliche Kapitalwert anzunehmen. Bei ungewisser oder unbeschränkter
 1)
 
 4
@@ -199,15 +201,15 @@ C. Die Parteien
 § 17
 1. Prozessfähigkeit
 1
-Wer nach dem Zivilrecht handlungsfähig ist, kann seine Rechte als Partei selbständig vor Gericht verfolgen und verteidigen.
+Wer nach dem Zivilrecht handlungsfähig ist, kann seine Rechte als Partei selbstständig vor Gericht verfolgen und verteidigen.
 2
 Die in ihrer Handlungsfähigkeit beschränkten Personen sind befugt, mit
 Bezug auf die Rechte, die ihnen um ihrer Persönlichkeit willen zustehen oder
-die sie nach dem Zivilrecht selbständig ausüben können, vor Gericht aufzutreten.
+die sie nach dem Zivilrecht selbstständig ausüben können, vor Gericht aufzutreten.
 3
 Wo Gefahr im Verzug ist, kann der Handlungsunfähige oder ein bestellter Vertreter vorläufig das Nötige vorkehren.
 5
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 § 18
@@ -243,7 +245,8 @@ sie gemeinsam handeln.
 1
 Rechtsnachfolge einer Partei infolge Erbganges ist stets zulässig. Der
 Prozess bleibt bis zu dem Zeitpunkt eingestellt, in dem die Erben die Erbschaft nicht mehr ausschlagen können.
-2In andern Fällen von Rechtsnachfolge ist die Gegenpartei auch bei
+2
+In andern Fällen von Rechtsnachfolge ist die Gegenpartei auch bei
 Nachweis der Rechtsnachfolge erst dann verpflichtet, den Wechsel der Partei
 anzunehmen, wenn ihr Sicherheit geleistet wird, dass dem Urteil in Hauptund Nebensache stattgegeben werde.
 6
@@ -272,7 +275,8 @@ Der Nebenintervenient kann dem Streit in jeder Lage des Verfahrens
 durch eine dem Richter und den Parteien zuzustellende Erklärung beitreten,
 die den Grund der Intervention und die Bezeichnung der Partei enthalten soll,
 neben welcher interveniert wird.
-2 Ist die Zulässigkeit einer Intervention streitig, so entscheidet der Richter
+2
+Ist die Zulässigkeit einer Intervention streitig, so entscheidet der Richter
 auf Grundlage der Akten nach Einvernahme des Widersprechenden und des
 Intervenienten.
 § 25
@@ -288,7 +292,7 @@ selbst vorgebracht.
 Mit Einwilligung der Prozessparteien kann der Nebenintervenient an
 Stelle dessen, dem er beigetreten ist, den Prozess als Partei aufnehmen.
 7
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 § 26
@@ -371,10 +375,10 @@ Die erteilte Vollmacht erlischt durch den Tod, den Konkurs oder die Bevormundung
 im Prozess oder des gesetzlichen Vertreters beizubringen.
 1)
 
-Fassung gemäss Änderung vom 16. Dezember 1999 (GS 26, 549); in Kraft am 1. Januar 2000.
+Fassung gemäss Änderung vom 16. Dez. 1999 (GS 26, 549); in Kraft am 1. Jan. 2000.
 
 9
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 2
@@ -398,9 +402,9 @@ nach und lässt er auch eine kurze Nachfrist unbenützt verstreichen, wird sein
 Begehren am Protokoll abgeschrieben. Diese Vorschriften gelten analog für
 eine allfällige Widerklage.
 2
-Im Rechtsmittelverfahren sind die Bestimmungen von Abs.1 sinngemäss anzuwenden.
+Im Rechtsmittelverfahren sind die Bestimmungen von Abs. 1 sinngemäss anzuwenden.
 3
-Im übrigen hat jede Partei die voraussichtlichen Kosten der von ihr beantragten Prozesshandlungen vorzuschiessen. Leistet sie den Vorschuss
+Im Übrigen hat jede Partei die voraussichtlichen Kosten der von ihr beantragten Prozesshandlungen vorzuschiessen. Leistet sie den Vorschuss
 innerhalb der angesetzten Frist nicht, wird Verzicht auf die verlangte Prozesshandlung angenommen. Trifft der Richter Massnahmen von Amtes
 wegen, verfügt er gleichzeitig, welche Partei die Kosten vorzuschiessen hat.
 Wird der Vorschuss innerhalb der angesetzten Frist nicht geleistet, kann der
@@ -454,10 +458,12 @@ Streitwertes nach freiem richterlichem Ermessen fest.
 3
 Bei einem Vergleich sind die Parteikosten vorbehältlich anderer Abmachungen der Parteien wettzuschlagen.1)
 
-1) Fassung gemäss Änderung vom 16. Dezember 1999 (GS 26, 549); in Kraft am 1. Januar 2000.
+1)
+
+Fassung gemäss Änderung vom 16. Dez. 1999 (GS 26, 549); in Kraft am 1. Jan. 2000.
 
 11
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 § 41
@@ -545,7 +551,7 @@ bei vorsorglichen Massnahmen und von der Bezahlung der Parteientschädigung an d
 Fassung gemäss Änderung vom 31. Aug. 1989 (GS 23, 391).
 
 13
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 § 481)
@@ -643,14 +649,14 @@ Fassung gemäss Änderung vom 16. Dez. 1999 (GS 26, 549); in Kraft am 1. Jan. 20
 Fassung gemäss Änderung vom 31. Aug. 1989 (GS 23, 391).
 
 15
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 § 53
 2. Urteilsgrundlagen
 a) Tatbestand
 1
-Besondere Bestimmungen vorbehalten, ist der Richter bei der Feststellung des streitigen Tatbestandes im allgemeinen an die Behauptungen und
+Besondere Bestimmungen vorbehalten, ist der Richter bei der Feststellung des streitigen Tatbestandes im Allgemeinen an die Behauptungen und
 Anträge der Parteien gebunden.
 2
 Er ist jedoch berechtigt, die Parteien jederzeit von Amts wegen zur
@@ -677,7 +683,8 @@ Beweisregeln aufstellt.
 § 57
 3. Rechtskraft
 1
-An die in einem Urteil getroffenen Feststellungen ist der Richter in einem späteren Rechtsstreit zwischen den nämlichen Parteien oder ihrer
+An die in einem Urteil getroffenen Feststellungen ist der Richter in
+einem späteren Rechtsstreit zwischen den nämlichen Parteien oder ihrer
 Rechtsnachfolger insoweit gebunden, als die Feststellungen im Dispositiv
 enthalten sind.
 1)
@@ -689,7 +696,8 @@ Fassung gemäss Änderung vom 31. Aug. 1989 (GS 23, 391).
 222.1
 2
 Die nämliche Rechtskraft kommt Erledigungsbeschlüssen zu, welche
-auf Grund eines Abstandes von der Klage, einer Klageanerkennung oder eines Vergleichs gefasst worden sind.
+auf Grund eines Abstandes von der Klage, einer Klageanerkennung oder
+eines Vergleichs gefasst worden sind.
 3
 An eine vorausgegangene Verfügung des summarischen Verfahrens ist
 der Richter nicht gebunden.
@@ -726,7 +734,7 @@ b) Objektive Klagenhäufung
 Der Kläger kann im nämlichen Verfahren gleichzeitig mehrere Ansprüche gegen den Beklagten geltend machen, sofern sie derselben Prozessart und
 demselben Gerichtsstand unterworfen sind.
 17
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 2
@@ -736,7 +744,7 @@ Der Richter kann aber jederzeit die Trennung des Rechtsstreites in mehrere Proze
 c) Widerklage
 1
 Im ordentlichen Verfahren kann der Beklagte mittels einer Widerklage
-selbständige Begehren gegen den Kläger geltend machen, wenn für diese
+selbstständige Begehren gegen den Kläger geltend machen, wenn für diese
 nicht ein anderes Verfahren oder ein besonderer Gerichtsstand vorgeschrieben
 ist und wenn es sich um gleichartige Streitsachen handelt.
 2
@@ -807,7 +815,7 @@ Wer einen Rechtsstreit anheben will, hat dem zuständigen Friedensrichter
 den Gegenstand der Klage und die Person, gegen die sie sich richtet, namhaft
 zu machen und die Anordnung eines Vermittlungsvorstandes zu verlangen.
 19
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 § 70
@@ -834,14 +842,14 @@ Wohn- und Geschäftsräumen und von unbeweglichen Sachen;5)
 10. bei den aus dem Bundesgesetz betreffend die obligatorische Unfallversicherung6) und aus dem Bundesgesetz betreffend die Arbeit in den Fabriken7) sich ergebenden Klagen;
 11. …8)
 4
-Der Vermittlungsvorstand entfällt ferner bei Streitigkeiten aus Arbeitsverhältnissen gemäss Art. 319 ff. OR. In solchen Fällen ist die Schlichtungsstelle für arbeitsrechtliche Streitigkeiten beim Kantonsgericht um eine Vermittlungsverhandlung zu ersuchen. 9)
-Fassung gemäss Änderung vom 16. Dezember 1999 (GS 26, 541); in Kraft am 1. Januar 2000.
+Der Vermittlungsvorstand entfällt ferner bei Streitigkeiten aus Arbeitsverhältnissen gemäss Art. 319 ff. OR. In solchen Fällen ist die Schlichtungsstelle für arbeitsrechtliche Streitigkeiten beim Kantonsgericht um eine Vermittlungsverhandlung zu ersuchen.9)
+Fassung gemäss Änderung vom 16. Dez. 1999 (GS 26, 541); in Kraft am 1. Jan. 2000.
 Fassung gemäss Ziff. II der Änderung des G betr. die Einführung des Schweizerischen Zivilgesetzbuches
 vom 11. Mai 1978 (GS 21,131).
 3)
 Fassung gemäss Änderung vom 3. Juli 1986 (GS 22, 803).
 4)
-Fassung gemäss Änderung vom 26. Januar 1996 (GS 25, 239); vom Bund genehmigt am 20. März 1996; in
+Fassung gemäss Änderung vom 26. Jan. 1996 (GS 25, 239); vom Bund genehmigt am 20. März 1996; in
 Kraft am 1. Mai 1996.
 5)
 Fassung gemäss § 28 Ziff. 2 EG Behörden und Verfahren in Mietsachen vom 25. Jan. 2001 (GS 27, 81); in
@@ -881,10 +889,12 @@ Zum Zwecke der Ausgleichung der Parteien ist der Friedensrichter berechtigt, von
 
 § 74
 d) Vertretung und Verbeiständung
-1Zum Vermittlungsvorstande müssen die Parteien in der Regel persönlich
+1
+Zum Vermittlungsvorstande müssen die Parteien in der Regel persönlich
 erscheinen. Wohnt eine Partei ausserhalb des Kantons, oder ist ihr das Erscheinen wegen Krankheit, Militärdienst oder dergleichen nicht möglich, so
 kann sie sich vertreten lassen.
-2Macht eine Partei vom Recht der Vertretung Gebrauch, so kann sich auch
+2
+Macht eine Partei vom Recht der Vertretung Gebrauch, so kann sich auch
 die andere vertreten lassen. Die Beiziehung eines Rechtsanwaltes ist der
 Gegenpartei so rechtzeitig mitzuteilen, dass auch ihr die Beiziehung eines
 solchen möglich ist. Die Ansetzung einer neuen Verhandlung zu diesem
@@ -896,7 +906,7 @@ Fassung gemäss § 32 des EG vom 31. Okt. 1966 zum BG über die Berufsbildung (G
 Es gilt § 39 EG zum BG über die Berufsbildung vom 22. Mai 1986 (BGS 413.11).
 
 21
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 § 75
@@ -925,7 +935,7 @@ Sie soll enthalten:
 1. Ort und Zeit des Vorstandes;
 2. die Namen der Parteien und ihrer Vertreter;
 3. das streitige Rechtsbegehren;
-4. die Weisung an das Gericht, dessen Bezeichnung und dieFrist, binnen der
+4. die Weisung an das Gericht, dessen Bezeichnung und die Frist, binnen der
 die Weisung einzureichen ist;
 5. die Unterschrift des Friedensrichters.
 3
@@ -938,7 +948,7 @@ Kläger die Weisung nicht verlangt, so ist das Geschäft unter Mitteilung an die
 Parteien und gleichzeitiger Entscheidung über die Kosten als vorläufig erledigt abzuschreiben.
 1)
 
-Fassung gemäss Änderung vom 16. Dezember 1999 (GS 26, 549); in Kraft am 1. Januar 2000.
+Fassung gemäss Änderung vom 16. Dez. 1999 (GS 26, 549); in Kraft am 1. Jan. 2000.
 
 22
 
@@ -969,7 +979,7 @@ Der Friedensrichter führt über die Verhandlungen ein Protokoll.
 2
 Tatsächliche Zugeständnisse einer Partei, welche diese unterschriftlich
 zu bestätigen bereit ist, sind in das Protokoll und auf Verlangen einer Partei in
-den Weisungsschein aufzunehmen. Im übrigen sind darin die in die Weisung
+den Weisungsschein aufzunehmen. Im Übrigen sind darin die in die Weisung
 aufzunehmenden Angaben sowie die Art der Erledigung (Vergleich, Abstand
 oder Weisung) festzuhalten.
 3
@@ -985,10 +995,10 @@ nebst allfälligem Weisungsschein beim Gerichtspräsidenten rechtshängig.
 Vorbehalten bleiben die Bestimmungen über das Verfahren vor dem Friedensrichter.
 1)
 
-Fassung gemäss Änderung vom 16. Dezember 1999 (GS 26, 549); in Kraft am 1. Januar 2000.
+Fassung gemäss Änderung vom 16. Dez. 1999 (GS 26, 549); in Kraft am 1. Jan. 2000.
 
 23
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 § 82
@@ -1033,7 +1043,7 @@ ist vom Beklagten vor der Antwort zur Sache selbst vorzubringen.
 4
 Eine allfällige Widerklage ist spätestens mit der Klageantwort einzureichen.1)
 5
-Im übrigen gelten für die Rechtsantwort die für die Klageschrift geltenden Bestimmungen.
+Im Übrigen gelten für die Rechtsantwort die für die Klageschrift geltenden Bestimmungen.
 
 § 85
 5. Weitere Rechtsschriften
@@ -1058,15 +1068,16 @@ Mit Tatsachen und Begehren, welche in den Rechtsschriften nicht vorgebracht werd
 dagegen wird unentschuldbare Versäumnis mit Ordnungsbusse geahndet.
 § 88
 8. Fakultative Schriftsätze
-Wo kein Schriftenwechsel vorgeschrieben ist, können die Parteien vor ihren Vorträgen eine summarische Zusammenstellung der erheblichen Tatsachen, Bestreitungen und Beweismittel in zwei Ausfertigungen einreichen,
+Wo kein Schriftenwechsel vorgeschrieben ist, können die Parteien vor
+ihren Vorträgen eine summarische Zusammenstellung der erheblichen Tatsachen, Bestreitungen und Beweismittel in zwei Ausfertigungen einreichen,
 wovon eine zu den Akten fällt, während die andere der Gegenpartei zugestellt
 wird.
 1)
 
-Fassung gemäss Änderung vom 16. Dezember 1999 (GS 26, 549); in Kraft am 1. Januar 2000.
+Fassung gemäss Änderung vom 16. Dez. 1999 (GS 26, 549); in Kraft am 1. Jan. 2000.
 
 25
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 § 89
@@ -1115,7 +1126,8 @@ Verhandlung des Prozesses für genügend vorbereitet erachtet, Termin zur
 Hauptverhandlung an.
 2
 Findet er die durch die Schriftsätze gegebene Grundlage als nicht genügend, um den Urteilsspruch am Tage der Hauptverhandlung zu ermöglichen
-und erscheint ein Beweisbescheid als erforderlich, so erlässt der Referent einen bezüglichen Antrag und stellt ihn den Parteien zu.
+und erscheint ein Beweisbescheid als erforderlich, so erlässt der Referent
+einen bezüglichen Antrag und stellt ihn den Parteien zu.
 3
 Erhebt eine Partei gegen den Inhalt des Antrages oder die Abnahme der
 Beweise durch den Referenten binnen der im Antrag gestellten Frist Einsprache, so setzt dieser den Termin zur Hauptverhandlung an.
@@ -1143,7 +1155,7 @@ Vorbehalten bleiben die Vorschriften über das Untersuchungsverfahren.
 1
 
 27
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 § 97
@@ -1183,7 +1195,7 @@ Wenn durch verspätete Vorbringen einer Partei die Ansetzung einer weitern Tagfa
 überbinden.
 1)
 
-Eingefügt durch Änderung vom 16. Dezember 1999 (GS 26, 549); in Kraft am 1. Januar 2000.
+Eingefügt durch Änderung vom 16. Dez. 1999 (GS 26, 549); in Kraft am 1. Jan. 2000.
 
 28
 
@@ -1217,7 +1229,7 @@ Das Untersuchungsverfahren greift Platz:
 Landwirtschaftsbetrieben und den bei ihnen beschäftigten Angestellten,
 Arbeitern, Lehrlingen und Heimarbeitern;3)
 5. in Streitigkeiten aus dem Dienstbotenverhältnis;4)
-Fassung gemäss Änderung vom 16. Dezember 1999 (GS 26, 549); in Kraft am 1. Januar 2000.
+Fassung gemäss Änderung vom 16. Dez. 1999 (GS 26, 549); in Kraft am 1. Jan. 2000.
 Fassung gemäss Ziff. II der Änderung des G betr. die Einführung des Schweizerischen Zivilgesetzbuches
 vom 11. Mai 1978 (GS 21, 131).
 3)
@@ -1230,7 +1242,7 @@ Gerichtsbehörden und die Abänderung der Zivilprozessordnung (GS 17, 441).
 2)
 
 29
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 6. in Streitigkeiten aus landwirtschaftlichen Pachtverträgen.1)
@@ -1249,7 +1261,8 @@ der Parteien gebunden.4)
 3
 Er kann die mit den Verhältnissen bekannten Personen als Zeugen einvernehmen, Berichte und Urkunden von Amtsstellen einfordern und Begutachtungen durch Sachverständige vornehmen lassen.
 4
-Er soll die Sammlung des Beweismaterials soweit fördern, dass die Beweiswürdigung und die Urteilsfällung in der Hauptverhandlung vorgenommen werden können.
+Er soll die Sammlung des Beweismaterials soweit fördern, dass die
+Beweiswürdigung und die Urteilsfällung in der Hauptverhandlung vorgenommen werden können.
 § 1045)
 b) Partei- und Zeugeneinvernahme
 § 105
@@ -1266,9 +1279,9 @@ SR 832.10
 3)
 Eingefügt durch § 10 Ziff. 1 EG KVG vom 29. Febr. 1996 (GS 25, 257).
 4)
-Eingefügt durch Änderung vom 16. Dezember 1999 (GS 26, 549); in Kraft am 1. Januar 2000.
+Eingefügt durch Änderung vom 16. Dez. 1999 (GS 26, 549); in Kraft am 1. Jan. 2000.
 5)
-Aufgehoben durch Änderung vom 16. Dezember 1999 (GS 26, 549); in Kraft am 1. Januar 2000.
+Aufgehoben durch Änderung vom 16. Dez. 1999 (GS 26, 549); in Kraft am 1. Jan. 2000.
 1)
 2)
 
@@ -1300,13 +1313,13 @@ AHV-Ausweise, die Versicherungsausweise der Pensionskassen sowie weitere Unterla
 § 1092)
 6. Verfahren in Unterhaltsstreitigkeiten
 Streitigkeiten über die Unterhaltspflicht werden im beschleunigten Verfahren gemäss § 58 durchgeführt.
-§§ 110–1123)
+§§ 110 –1123)
 § 1132)
 7. Änderung von Urteilen
 Das Kantonsgericht entscheidet auf schriftliches Begehren nach Anhörung der Gegenpartei über1)
 a) die Aufhebung, Herabsetzung, Erhöhung oder Sistierung der Rente
 (Art. 129 ZGB);1)
-Fassung gemäss Änderung vom 16. Dezember 1999 (GS 26, 541); in Kraft am 1. Januar 2000.
+Fassung gemäss Änderung vom 16. Dez. 1999 (GS 26, 541); in Kraft am 1. Jan. 2000.
 Fassung gemäss Ziff. II der Änderung des G betr. die Einführung des Schweizerischen Zivilgesetzbuches
 vom 11. Mai 1978 (GS 21, 131).
 3)
@@ -1316,7 +1329,7 @@ vom 11. Mai 1978 (GS 21, 131).
 2)
 
 31
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 b) die Neuzuteilung der elterlichen Sorge, die Änderung des Unterhaltsbeitrages für das unmündige Kind oder des Anspruchs auf persönlichen Verkehr, soweit nicht die Vormundschaftsbehörde zuständig ist (Art. 134
@@ -1333,7 +1346,8 @@ besondere Bestimmungen aufstellt, die Vorschriften des ordentlichen Prozessverfa
 § 115
 2. Einreichung der Klage
 1
-Die Klage wird beim Gerichtspräsidenten mündlich oder schriftlich, nötigenfalls unter Beilage des Weisungsscheines, eingereicht.2)
+Die Klage wird beim Gerichtspräsidenten mündlich oder schriftlich,
+nötigenfalls unter Beilage des Weisungsscheines, eingereicht.2)
 2
 Mit der Rechtsfrage hat der Kläger die Beweismittel anzugeben, auf
 welche er seine Klage stützen will. Unterlässt er diese Angaben oder erscheinen sie dem Einzelrichter unvollständig, so setzt er dem Kläger hiefür eine angemessene Frist an.
@@ -1349,11 +1363,11 @@ In der mündlichen Verhandlung hat jede Partei, falls ein Schriftenwechsel vorau
 vorzutragen.
 2
 Nach den Parteivorträgen sucht der Richter zunächst eine Einigung der
-Parteien zu erzielen. Im übrigen sorgt er dafür, dass keine Partei durch Unkenntnis des Rechtsganges in ihrem Recht gefährdet wird.
+Parteien zu erzielen. Im Übrigen sorgt er dafür, dass keine Partei durch Unkenntnis des Rechtsganges in ihrem Recht gefährdet wird.
 1)
 2)
 
-Fassung gemäss Änderung vom 16. Dezember 1999 (GS 26, 541); in Kraft am 1. Januar 2000.
+Fassung gemäss Änderung vom 16. Dez. 1999 (GS 26, 541); in Kraft am 1. Jan. 2000.
 Fassung gemäss Ziff. II des G vom 23. Dez. 1957 betr. Abänderung des G über die Organisation der
 Gerichtsbehörden und die Abänderung der Zivilprozessordnung (GS 17, 441).
 
@@ -1362,14 +1376,16 @@ Gerichtsbehörden und die Abänderung der Zivilprozessordnung (GS 17, 441).
 222.1
 § 118
 5. Beweisabnahme und Urteil
-1Nach den mündlichen Parteivorträgen fällt der Einzelrichter, falls ein
+1
+Nach den mündlichen Parteivorträgen fällt der Einzelrichter, falls ein
 Vergleich nicht zustandekam, wenn möglich sofort einen Entscheid. Wo es
 notwendig ist, findet nach den Vorträgen die Beweisabnahme statt.
-2Der Einzelrichter kann auch einen Beweisbescheid erlassen und die Beweise in einer weitern Verhandlung abnehmen. In dieser Verhandlung ist der
+2
+Der Einzelrichter kann auch einen Beweisbescheid erlassen und die Beweise in einer weitern Verhandlung abnehmen. In dieser Verhandlung ist der
 Entscheid wenn immer möglich sofort mündlich zu eröffnen und den Parteien
 auf Verlangen binnen 20 Tagen schriftlich begründet zuzustellen.
-E. Das Verfahren bei Scheidung und Trennung auf
-gemeinsames Begehren1)
+E. Das Verfahren bei Scheidung und Trennung
+auf gemeinsames Begehren1)
 § 1191)
 1. Scheidung auf gemeinsames Begehren
 Das gemeinsame Scheidungsbegehren ist schriftlich einzureichen unter
@@ -1380,22 +1396,25 @@ sowie weiterer Unterlagen, die zur Beurteilung des gemeinsamen Scheidungsbegehre
 Bevor die Parteien zur ersten Anhörung vorgeladen werden, sind sie aufzufordern, allfällig fehlende Unterlagen einzureichen.
 § 1211)
 3. Ansetzen der Bedenkfrist
-Die zweimonatige Bedenkfrist darf erst angeordnet werden, wenn die erste Anhörung vollständig abgeschlossen ist.
+Die zweimonatige Bedenkfrist darf erst angeordnet werden, wenn die
+erste Anhörung vollständig abgeschlossen ist.
 § 1221)
 4. Abweisung des Scheidungsbegehrens
-Sind die materiellen Voraussetzungen bei einer Scheidung auf gemeinsames Begehren nicht erfüllt und wird innert der angesetzten Frist keine Scheidungsklage eingereicht, wird das gemeinsame Begehren auf Scheidung abgewiesen.
+Sind die materiellen Voraussetzungen bei einer Scheidung auf gemeinsames Begehren nicht erfüllt und wird innert der angesetzten Frist keine
+Scheidungsklage eingereicht, wird das gemeinsame Begehren auf Scheidung
+abgewiesen.
 § 1231)
 5. Trennung auf gemeinsames Begehren
 Für das gemeinsame Begehren auf Trennung der Ehe sind die Vorschriften über die Scheidung auf gemeinsames Begehren analog anzuwenden.
-§§ 124–1252)
+§§ 124 –1252)
 1)
 2)
 
-Fassung gemäss Änderung vom 16. Dezember 1999 (GS 26, 541); in Kraft am 1. Januar 2000.
+Fassung gemäss Änderung vom 16. Dez. 1999 (GS 26, 541); in Kraft am 1. Jan. 2000.
 Aufgehoben durch § 2 des KRB vom 30. April 1981 betr. Beitritt zum Konkordat über die Schiedsgerichtsbarkeit (GS 22, 73).
 
 33
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 IV. Abschnitt
@@ -1428,10 +1447,10 @@ Dringlichkeit sofortiger Massnahmen glaubhaft, kann der Gerichtspräsident
 auf entsprechenden Antrag vor Vernehmlassung der Gegenpartei die erforderlichen Massnahmen treffen.
 2
 Er kann diese Massnahmen bis zu seinem abschliessenden Entscheid jederzeit wieder aufheben oder ändern. Hebt er sie in seinem abschliessenden
-Entscheid, auf, bleiben sie bis zum unbenützten Ablauf der Beschwerdefrist
+Entscheid auf, bleiben sie bis zum unbenützten Ablauf der Beschwerdefrist
 bzw. – unter Vorbehalt von Absatz 3 – bis zum rechtskräftigen Abschluss
 eines allfälligen Beschwerdeverfahrens in Kraft.
-Fassung gemäss Änderung vom 16. Dezember 1999 (GS 26, 549); in Kraft am 1. Januar 2000.
+Fassung gemäss Änderung vom 16. Dez. 1999 (GS 26, 549); in Kraft am 1. Jan. 2000.
 SR 281.1
 3)
 Eingefügt durch § 19 Ziff. 2 des EG zum BG über die landwirtschaftliche Pacht vom 30. April 1987 (GS 23, 19).
@@ -1456,7 +1475,7 @@ einem Rechtsmittel angefochten werden.
 Erscheint eine Partei nicht, so wird auf Grund der vorhandenen Akten
 entschieden.
 3
-Können die tatsächlichen Verhältnisse nicht genügend klargestellt werden, so ist der Gesuchtsteller, soweit nicht Verfügungen auf Grund des Zivilrechtes oder des Schuldbetreibungs- und Konkursgesetzes1) in Frage stehen,
+Können die tatsächlichen Verhältnisse nicht genügend klargestellt werden, so ist der Gesuchsteller, soweit nicht Verfügungen auf Grund des Zivilrechtes oder des Schuldbetreibungs- und Konkursgesetzes1) in Frage stehen,
 in das ordentliche Verfahren zu verweisen.
 
 B. Das Befehlsverfahren
@@ -1476,7 +1495,7 @@ oder dem Berechtigten ein erheblicher, nicht leicht zu ersetzender Schaden oder 
 SR 281.1
 
 35
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 4. den tatsächlichen Zustand bei oder nach Anhängigmachung eines Prozesses aufrechtzuerhalten und rechtskräftige, gerichtlich festgestellte Ansprüche zu vollstrecken;
@@ -1536,7 +1555,7 @@ Kantonsgerichtspräsidenten im summarischen Verfahren.
 2
 Es betrifft dies namentlich folgende Massnahmen und Verfügungen:
 1. er beurteilt Begehren um Gegendarstellung (Art. 28 l ZGB);2)
-1.bis er erlässt den Aufruf unbekannt Abwesender und deren Verschollenheits- und todeserkörung (Art. 35 ZGB);2)
+1.bis er erlässt den Aufruf unbekannt Abwesender und deren Verschollenheits- und Todeserklärung (Art. 35 ZGB);2)
 ter
 1. er trifft die Anordnungen auf Bereinigung des Zivilstandsregisters
 (Art. 42 ZGB);2)
@@ -1544,14 +1563,14 @@ ter
 3. er weist die Schuldner an und verfügt die Sicherstellung der künftigen
 Unterhaltsbeiträge (Art. 132 ZGB);2)
 SR 281.1
-Fassung gemäss Änderung vom 16. Dezember 1999 (GS 26, 541 und 549); in Kraft am 1. Januar 2000.
+Fassung gemäss Änderung vom 16. Dez. 1999 (GS 26, 541 und 549); in Kraft am 1. Jan. 2000.
 3)
-Aufgehoben durch Änderung vom 16. Dezember 1999 (GS 26, 541); in Kraft am 1. Januar 2000.
+Aufgehoben durch Änderung vom 16. Dez. 1999 (GS 26, 541); in Kraft am 1. Jan. 2000.
 1)
 2)
 
 37
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 4. er trifft die vorsorglichen Massregeln für die Dauer des Scheidungsverfahrens (Art. 137 ZGB) und Massnahmen zum Schutz der ehelichen Gemeinschaft (Art. 172–179 ZGB);1)
@@ -1562,7 +1581,7 @@ oder Kündigung der Familienwohnung oder zur anderweitigen Beschränkung der Rec
 7. er entscheidet über die Auskunftspflicht unter Ehegatten (Art. 170 Abs.
 2 ZGB);2)
 8. er entscheidet über Anordnung und Aufhebung der Gütertrennung (Art.
-185, 187 Abs. 2, 189, 191 Abs. l) und setzt den Anspruch auf Aufnahme
+185, 187 Abs. 2, 189, 191 Abs. 1) und setzt den Anspruch auf Aufnahme
 eines Inventars durch (Art. 195a ZGB);2)
 9. er räumt Zahlungsfristen ein und ordnet die Sicherstellung an (Art. 203
 Abs. 2, 218 Abs. 1, 235 Abs. 2, 250 Abs. 2, Art. 11 SchlT ZGB);2)
@@ -1636,11 +1655,11 @@ Kaufgegenstandes beim Abzahlungs- und Vorauszahlungsvertrag (Art.
 1)
 2)
 
-Aufgehoben durch § 9 lit. c EG zum BG über das bäuerliche Bodenrecht vom 28. Oktober 1993 (GS 24, 329).
-Fassung gemäss Änderung vom 16. Dezember 1999 (GS 26, 549); in Kraft am 1. Januar 2000.
+Aufgehoben durch § 9 lit. c EG zum BG über das bäuerliche Bodenrecht vom 28. Okt. 1993 (GS 24, 329).
+Fassung gemäss Änderung vom 16. Dez. 1999 (GS 26, 549); in Kraft am 1. Jan. 2000.
 
 39
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 und das Begehren um Erstreckung des Miet- und Pachtverhältnisses
@@ -1694,7 +1713,7 @@ entgegen, verfügt die Eröffnung oder Aufschiebung des Konkurses und
 trifft die erforderlichen Massnahmen (Art. 725, 725a, 817 und 903 OR);1)
 52. er ernennt und beruft die Revisionsstelle ab (Art. 727 e und 727 f OR);1)
 52.bis er verfügt die Auflösung von Gesellschaften (Art. 2 der Schlussbestimmungen des Bundesgesetzes über die Revision des Aktienrechtes);1)
-53. er trifft die erforderlichen Massnahmen zur Kraftloserklärung von Wertpapieren (Art. 971, 977, 981–987, 1072– 1080, 1098 und 1143 OR);
+53. er trifft die erforderlichen Massnahmen zur Kraftloserklärung von Wertpapieren (Art. 971, 977, 981–987, 1072–1080, 1098 und 1143 OR);
 54. er erklärt die Vollmacht des Vertreters der Gläubigergemeinschaft für erloschen und trifft beim Dahinfallen der Vollmacht die erforderlichen
 Massnahmen (Art. 1162 OR).
 § 136
@@ -1717,7 +1736,7 @@ Im Rechtsöffnungsverfahren hat der Gesuchssteller dem Gesuche die
 Urkunden beizulegen, auf welche sich die verlangte Rechtsöffnung stützt.
 2
 …3)
-Fassung gemäss Änderung vom 16. Dezember 1999 (GS 26, 549); in Kraft am 1. Januar 2000.
+Fassung gemäss Änderung vom 16. Dez. 1999 (GS 26, 549); in Kraft am 1. Jan. 2000.
 SR 952.0
 3)
 Aufgehoben durch § 23 Ziff. 2 EG SchKG vom 30. Jan. 1997 (GS 25, 553); in Kraft am 1. Jan. 1997.
@@ -1725,15 +1744,15 @@ Aufgehoben durch § 23 Ziff. 2 EG SchKG vom 30. Jan. 1997 (GS 25, 553); in Kraft
 2)
 
 41
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 D. Die Aufforderung zur Klage
-§ 138–1421)
+§ 138 – 1421)
 E. Die Rechnungsstellung
 § 143 – 1461)
 F. Die Aufhebung des Rechtsvorschlages gegen Kündigungen2)
-§§ 147–1493)
+§§ 147 – 1493)
 V. Abschnitt
 
 Der Beweis und die Beweismittel
@@ -1756,17 +1775,17 @@ Das Gericht, der Einzelrichter oder der Referent können die Durchführung der B
 Wer einen Beweis einzig aus einem Geständnis der Gegenpartei ableitet,
 hat es in seiner Gesamtheit anzuerkennen.
 2
-Der Richter entscheidet im übrigen, ob und wie weit die Wirkung des
+Der Richter entscheidet im Übrigen, ob und wie weit die Wirkung des
 Geständnisses durch Zusätze oder Einschränkungen beeinträchtigt wird.
 3
 Kann eine Partei glaubwürdig dartun, dass sie eine Tatsache irrtümlicherweise zugestanden hat, oder ist sie von der Gegenpartei in schuldhafter
 Weise dazu veranlasst worden, so kann sie ihr Geständnis zurückziehen.
 4
 Ein aussergerichtliches Geständnis ist vom Richter nach freiem Ermessen zu würdigen.
-Aufgehoben durch Änderung vom 16. Dezember 1999 (GS 26, 549); in Kraft am 1. Januar 2000.
+Aufgehoben durch Änderung vom 16. Dez. 1999 (GS 26, 549); in Kraft am 1. Jan. 2000.
 Aufgehoben durch Änderung vom 31. Aug. 1989 (GS 23, 391).
 3)
-Eingefügt durch Änderung vom 24. Februar 1994 (GS 24, 441); in Kraft am 1. Juli 1994.
+Eingefügt durch Änderung vom 24. Febr. 1994 (GS 24, 441); in Kraft am 1. Juli 1994.
 1)
 2)
 
@@ -1815,7 +1834,7 @@ Parteien.1)
 Fassung gemäss Änderung vom 16. Dez. 1999 (GS 26, 549); in Kraft am 1. Jan. 2000.
 
 43
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 2
@@ -1848,10 +1867,12 @@ Begebenheit oder zum Zeichen eines Rechtes gesetzte oder gefertigte Gegenstände
 Öffentlich errichtet geniessen sie vollen Glauben. In andern Fällen ist ihre Beweiskraft gleich derjenigen von Privaturkunden.
 § 159
 4. Verdächtige Urkunden
-1Liegen erhebliche Verdachtsgründe vor, dass eine vorgelegte Urkunde
+1
+Liegen erhebliche Verdachtsgründe vor, dass eine vorgelegte Urkunde
 gefälscht ist, so kann das Gericht je nach Umständen einer Partei eine Frist
 zur Anhebung der Strafklage ansetzen oder die Akten von sich aus der Untersuchungsbehörde zur Einleitung eines Strafverfahrens übermitteln.
-2Die vorläufige Einstellung des hängigen Verfahrens darf nur erfolgen,
+2
+Die vorläufige Einstellung des hängigen Verfahrens darf nur erfolgen,
 wenn die Ermittlung der behaupteten Fälschung für den Prozess von rechtlich
 ausschlaggebender Bedeutung ist.
 1)
@@ -1891,11 +1912,13 @@ Verweigerung dieser Erklärung durch die Partei kann als Anerkennung
 des vom Beweisführer behaupteten Inhalts oder der Richtigkeit der eingereichten Abschrift angesehen werden.
 § 163
 d) Verweigerung und Verunmöglichung der Edition
-1Verweigert der Gegner des Beweisführers die Vorlegung oder gibt er zu,
+1
+Verweigert der Gegner des Beweisführers die Vorlegung oder gibt er zu,
 diese absichtlich zum Nachteil des Gegners verunmöglicht zu haben, oder
 wird dies vom Gericht erkannt, so kann die Tatsache, zu deren Erwahrung die
 Urkunde angerufen worden ist, als erwiesen angesehen werden.
-2Gegen einen widerspenstigen Dritten sind für die Vorlegung einer Urkunde die nämlichen Zwangsmittel anwendbar, wie gegen einen ungehorsamen Zeugen.
+2
+Gegen einen widerspenstigen Dritten sind für die Vorlegung einer Urkunde die nämlichen Zwangsmittel anwendbar, wie gegen einen ungehorsamen Zeugen.
 § 164
 e) Umfang der Editionspflicht
 Die Teile der Urkunde, welche nicht dem Beweis dienen, können durch
@@ -1903,7 +1926,7 @@ Versiegelung oder sonst in angemessener Weise der Einsicht des Richters und
 der Parteien entzogen werden. Der Richter entscheidet, ob und wieweit dies
 zulässig sei.
 45
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 C. Der Beweis durch Zeugen
@@ -1985,7 +2008,7 @@ seine Weigerung verursacht hat, und es ist bei dessen Ausmittlung zu vermuten, d
 Fassung gemäss § 42 Ziff. 4 des Sozialhilfegesetzes vom 16. Dez. 1982 (GS 22, 375).
 
 47
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 § 172
@@ -2063,7 +2086,7 @@ Eingefügt durch Änderung vom 31. Aug. 1989 (GS 23, 391).
 Aufgehoben durch Änderung vom 16. Dez. 1999 (GS 26, 549); in Kraft am 1. Jan. 2000.
 
 49
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 2
@@ -2141,7 +2164,7 @@ Die Sachverständigen erstatten in der Regel einen schriftlichen Bericht.
 Dieser soll eine kurze Darstellung der Untersuchung, die klare Beantwortung
 der gestellten Fragen und die dafür massgebenden Erwägungen enthalten.
 51
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 § 185
@@ -2189,8 +2212,7 @@ Gericht sowohl die Konkursverwaltung als den Gemeinschuldner einvernehmen.
 3. Wahrheitspflicht
 1
 Die Parteien sind verpflichtet, die gestellten Fragen nach bestem Wissen
-und Gewissen zu beantworten. Wissentlich wahrheitswidrige Aussagen werden mit Zuchthaus bis zu drei Jahren oder mit Gefängnis bestraft (Art. 306
-StGB).1)
+und Gewissen zu beantworten. Wissentlich wahrheitswidrige Aussagen werden gemäss Art. 306 StGBbestraft.1)
 2
 Jede Partei darf die Auskunft über Tatsachen, die ihre Ehre berühren,
 verweigern.
@@ -2215,11 +2237,11 @@ Dieselben Folgen treten ein, wenn eine Partei die Antwort verweigert.
 1)
 2)
 
-Fassung gemäss Änderung vom 16. Dez. 1999 (GS 26, 549); in Kraft am 1. Jan. 2000.
+Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
 Aufgehoben durch Änderung vom 16. Dez. 1999 (GS 26, 549); in Kraft am 1. Jan. 2000.
 
 53
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 VI. Abschnitt
@@ -2303,17 +2325,17 @@ und nachherigen Neubeurteilung zurückweisen.3)
 Fassung gemäss Änderung vom 29. März 1984 (GS 22, 485).
 Eingefügt durch Änderung vom 16. Dez. 1999 (GS 26, 541); in Kraft am 1. Jan. 2000.
 3)
-Eingefügt durch Änderung vom 24. Februar 1994 (GS 24, 441); in Kraft am 1. Juli 1994.
+Eingefügt durch Änderung vom 24. Febr. 1994 (GS 24, 441); in Kraft am 1. Juli 1994.
 1)
 2)
 
 55
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 2
 
-Das Verfahren ist im übrigen dasselbe wie vor dem Kantonsgericht.
+Das Verfahren ist im Übrigen dasselbe wie vor dem Kantonsgericht.
 
 § 207
 8. Ausbleiben der Parteien
@@ -2354,7 +2376,7 @@ Fassung gemäss Änderung vom 16. Dez. 1999 (GS 26, 541 und 549); in Kraft am 1.
 Rechten verletzt wird;
 8. …1)
 9. gegen Urteile des Kantonsgerichtspräsidenten als Einzelrichter und des
-Kantonsgerichtes, wenn sie nur in bezug auf die Tragung der Kosten angefochten werden und diese Fr. 500.– übersteigen;2)
+Kantonsgerichtes, wenn sie nur in Bezug auf die Tragung der Kosten angefochten werden und diese Fr. 500.– übersteigen;2)
 10. gegen Erledigungsbeschlüsse des Kantonsgerichts;2)
 11. gegen Verfügungen der Betreibungsämter und des Konkursamtes (Art.
 17 SchKG);3)
@@ -2386,7 +2408,7 @@ Aufgehoben durch § 2 des KRB vom 30. April 1981 betr. Beitritt zum Konkordat ü
 2)
 
 57
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 2
@@ -2462,7 +2484,7 @@ Fassung gemäss Änderung vom 16. Dez. 1999 (GS 26, 549); in Kraft am 1. Jan. 20
 Eingefügt durch Änderung vom 16. Dez. 1999 (GS 26, 541); in Kraft am 1. Jan. 2000.
 
 59
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 3
@@ -2496,9 +2518,9 @@ VII. Abschnitt
 
 Der Vollzug der Urteile
 § 221
-1. Im allgemeinen
+1. Im Allgemeinen
 Der Vollzug der rechtskräftigen richterlichen Entscheide erfolgt auf dem
-Wege der Betreibung, wenn der Entscheid auf Geldzahlung oder Sicherheitsleistung lautet, im übrigen auf dem Wege des Befehlsverfahrens.
+Wege der Betreibung, wenn der Entscheid auf Geldzahlung oder Sicherheitsleistung lautet, im Übrigen auf dem Wege des Befehlsverfahrens.
 § 222
 2. Besondere Fälle
 1
@@ -2531,7 +2553,7 @@ Vergleich und der dem Gericht erklärte Abstand werden einem rechtskräftigen Ur
 2
 Klageanerkennung und Vergleich vor dem Friedensrichter haben dieselbe Wirkung.
 61
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 § 225
@@ -2554,7 +2576,7 @@ Der Kantonsgerichtspräsident ist zuständig zur Anerkennung und
 Vollstreckbarerklärung von Entscheidungen im Sinne der Art. 26 Abs. 1 und
 31 Abs. 1 des Übereinkommens.
 2
-Das Verfahren richtet sich – soweit das Bundesrecht nichts anders bestimmt – sinngemäss nach den Vorschriften dieses Gesetzes über das summarische Verfahren.
+Das Verfahren richtet sich – soweit das Bundesrecht nichts Anderes bestimmt – sinngemäss nach den Vorschriften dieses Gesetzes über das summarische Verfahren.
 3
 Der Kantonsgerichtspräsident entscheidet über Anträge gemäss Art. 34
 Abs. 1 des Übereinkommens ohne Anhörung des Schuldners.
@@ -2621,11 +2643,11 @@ GS 5, 377
 2)
 
 63
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
 
 222.1
 5. §§ 7–10 des Gesetzes betr. Wechselprotest, Wechselprozess und Wechselexekution vom 4. September 18841);
-6. §§ 14–20 und §§ 26–37 der Einführungsbestimmungen zum Bundesgesetz über Schuldbetreibung und Konkurs vom 5. Oktober 18912);
+6. §§ 14 –20 und §§ 26 –37 der Einführungsbestimmungen zum Bundesgesetz über Schuldbetreibung und Konkurs vom 5. Oktober 18912);
 7. Verordnung betr. Feststellung des Nachlassverfahrens vom 17. Februar
 18943);
 8. Gesetz betr. Unentgeltlichkeit der Rechtspflege und des Rechtsbeistandes vom 18. März 18974);
@@ -2691,4 +2713,4 @@ Gebäude (GS 17, 337).
 2)
 
 65
-1. 1. 2002 - 18
+2. A. – 1. 1. 2007 – 0
