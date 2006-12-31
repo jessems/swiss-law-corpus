@@ -4,8 +4,8 @@ sr: "172.222.032"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/455"
 title: "Ordonnance du 29 août 2001 régissant la Commission paritaire de la Caisse fédérale de pensions PUBLICA (Ordonnance sur la Commission de la caisse PUBLICA)"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/455/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-455-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/455/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-455-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -41,9 +41,9 @@ Art. 2
 
 Représentation des employeurs
 
-1 Sur proposition du Département fédéral des finances, le Conseil fédéral désigne six
+1 Sur proposition du Département fédéral des finances, le Conseil fédéral désigne
 
-personnes pour représenter l’employeur au sens de l’art. 3, let. a, de la loi sur la
+six personnes pour représenter l’employeur au sens de l’art. 3, let. a, de la loi sur la
 CFP. Au préalable, le Département fédéral des finances demande l’avis de la Conférence des secrétaires généraux.
 2 Deux membres pour le moins doivent être de langue maternelle française ou ita-
 
@@ -75,12 +75,7 @@ Personnel fédéral
 
 2 Forment une circonscription:
 
-a.
-
-l’administration fédérale, les services du Parlement, les commissions fédérales de recours et d’arbitrage ainsi que les tribunaux fédéraux, au sens de
-l’art. 1, al. 1, let. a, b, e et f, de la loi sur la CFP (circonscription électorale
-I);
-
+a.2 l’administration fédérale, les services du Parlement et les tribunaux fédéraux, au sens de l’art. 1, al. 1, let. a, b, e et f, de la loi sur la CFP (circonscription électorale I);
 b.
 
 les unités administratives décentralisées au sens de l’art. 1, al. 1, let. d, de la
@@ -107,7 +102,7 @@ quatre ans. Les membres peuvent être réélus deux fois au plus. Les périodes 
 mandat incomplètes ne sont pas prises en compte dans la durée.
 2 En dérogation à l’al. 1, la première durée du mandat de représentant au sein de la
 
-Commission de la caisse est de six ans.2
+Commission de la caisse est de six ans.3
 
 Chapitre 2
 Section 1
@@ -132,9 +127,12 @@ externes des associations du personnel de la Confédération.
 longtemps qu’ils répondent aux conditions des al. 2 et 3.
 
 2
+3
 
 2
 
+Nouvelle teneur selon le ch. 7 de l’annexe à l’O du 7 sept. 2005, en vigueur depuis le
+1er janv. 2007 (RO 2005 4595).
 Introduit par le ch. I de l’O du 16 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5243).
 
@@ -522,7 +520,7 @@ Art. 19
 
 de la caisse, il est remplacé par la personne ayant récolté le plus grand nombre de
 suffrages parmi les non-élus de la liste du représentant sortant. Si plus aucune personne ne figure sur cette liste, il est remplacé par la personne ayant récolté le plus
-grande nombre de suffrages parmi les non-élus de la même circonscription.
+grand nombre de suffrages parmi les non-élus de la même circonscription.
 2 Le membre remplaçant peut refuser cette élection. Dans ce cas, son nom n’est plus
 
 retenu en cas de vacance ultérieure.
@@ -636,7 +634,7 @@ d.
 
 décide du taux d’intérêt des bonifications de vieillesse au sens de l’art. 26,
 al. 2 de l’ordonnance du 25 avril 2001 relative à l’assurance dans le plan
-complémentaire de la Caisse fédérale de pensions3;
+complémentaire de la Caisse fédérale de pensions4;
 
 e.
 
@@ -658,6 +656,10 @@ Art. 25
 Autres compétences
 
 La Commission de la caisse:
+
+4
+5
+
 a.
 
 peut désigner des comités dont elle détermine les tâches et fixe les indemnités; les membres de ces comités ne doivent pas obligatoirement faire partie
@@ -674,17 +676,7 @@ adopte le règlement émis par la direction concernant le traitement des donnée
 d.
 
 exécute les liquidations partielles conformément aux statuts du 29 août 2001
-de la Caisse fédérale de pensions PUBLICA4.
-
-Art. 26
-
-Indemnités
-
-1 Les indemnités forfaitaires ci-après sont versées annuellement pour la préparation
-
-et la participation aux séances:
-3
-4
+de la Caisse fédérale de pensions PUBLICA5.
 
 RS 172.222.034.2
 RS 172.222.034.3
@@ -692,9 +684,15 @@ RS 172.222.034.3
 9
 
 172.222.032
+Art. 26
 
 Personnel fédéral
 
+Indemnités
+
+1 Les indemnités forfaitaires ci-après sont versées annuellement pour la préparation
+
+et la participation aux séances:
 a.
 
 7500 francs au président;
@@ -717,7 +715,7 @@ Art. 27
 Obligation de garder le secret
 
 Les membres de la Commission de la caisse sont soumis à l’obligation de garder le
-secret au sens de l’art. 86 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité5. Cette obligation s’étend au-delà de
+secret au sens de l’art. 86 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité6. Cette obligation s’étend au-delà de
 la durée de leur mandat.
 Art. 28
 
@@ -726,7 +724,7 @@ Entrée en vigueur
 1 Sous réserve de l’al. 2, la présente ordonnance entre en vigueur le 1er octobre 2001.
 2 L’art. 24, let. d, entre en vigueur le 1er janvier 2002.
 
-5
+6
 
 10
 
