@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "915.100"
 title: "Meliorationsgesetz des Kantons Graubünden"
 lang: "it"
-version: "1995-06-25"
-source: "https://www.lexfind.ch/tolv/40260/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40268/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7800"
 format: "pdf"
 ---
@@ -12,9 +12,11 @@ format: "pdf"
 915.100 Legge sulle bonifiche fondiarie del Cantone dei Grigioni
 accettata dal Popolo il 5 aprile 1981 1
 I.
-Art.
 
 Norme generali
+
+Art.
+
 1
 
 Concetto e scopo
@@ -111,7 +113,9 @@ Art.
 Annessione ad operazioni esistenti
 
 1 L'annessione di altre operazioni dev'essere permessa se i presupposti naturali e tecnici la permettono.
-2 Se non si giunge a un'intesa sull'annessione, il Governo decide definitivamente. Esso stabilisce un rimborso adeguato
+2
+
+3 Se non si giunge a un'intesa sull'annessione, il Governo decide in via definitiva. Esso stabilisce un rimborso adeguato
 
 per le prestazioni fornite.
 Art.
@@ -124,6 +128,9 @@ Fondazione e scioglimento del consorzio
 
 statuto da parte del competente dipartimento.
 2 Lo scioglimento del consorzio richiede l'approvazione del competente dipartimento.
+3
+
+4 Le decisioni del dipartimento sono suscettibili di ricorso al Governo. Quest'ultimo decide in via definitiva.
 
 Art.
 
@@ -134,16 +141,19 @@ Organi
 Gli organi di un consorzio sono l'assemblea consortile, la sovrastanza del consorzio, la commissione di stima e i revisori.
 Art.
 
-11
+11 5
 
 Vigilanza
 
-1 Autorità cantonale competente a norma delle disposizioni della legge federale sull'agricoltura 3 è il Governo, ove la
+1 Autorità cantonale competente a norma delle disposizioni della legge federale sull'agricoltura è il Governo, ove la
 
-presente legge non disponga altrimenti.
+presente legge non disponga altrimenti. Le decisioni del Governo sono definitive, qualora le disposizioni sulle bonifiche
+fondiarie o il diritto di rango superiore non prevedano altri rimedi giuridici.
 2 Sia durante i lavori che dopo il loro compimento le bonifiche fondiarie sussidiate dalla Confederazione e dal Cantone
 
-sono assoggettate alla vigilanza dell'ufficio cantonale competente.
+sono assoggettate alla vigilanza dell'ufficio cantonale competente. Le decisioni dell'ufficio possono essere impugnate
+dinanzi al Dipartimento e al Governo. La decisione del Governo è definitiva. Sono fatti salvi altri rimedi giuridici secondo il
+diritto di rango superiore e le disposizioni sulle bonifiche fondiarie.
 II.
 
 Raggruppamento di terreni
@@ -167,7 +177,7 @@ all'utilizzazione razionale del suolo nell'economia agricola e forestale,
 b)
 
 alla coordinazione di sfruttamenti nel quadro della ricomposizione particellare generale ai sensi della legge
-cantonale sulla pianificazione territoriale, 4
+cantonale sulla pianificazione territoriale, 6
 
 c)
 
@@ -259,7 +269,7 @@ Art.
 Impugnazione della decisione e dell'ordine
 
 Il decreto d'esecuzione e l'ordine d'ufficio possono essere impugnati mediante ricorso direttamente presso il Tribunale
-amministrativo. 5 Il ricorso deve rivolgersi contro il comune responsabile dell'esecuzione o, nel caso di un ordine dato dal
+amministrativo. Il ricorso deve rivolgersi contro il comune responsabile dell'esecuzione o, nel caso di un ordine dato dal
 Governo, contro il Cantone.
 Art.
 
@@ -315,10 +325,10 @@ Stima
 1 La stima dei fondi avviene secondo le possibilità d'utilizzazione date nel vecchio possesso. Bisogna considerare
 
 soprattutto la capacità produttiva, la posizione e la qualità dei fondi.
+
 2 Nella zona edilizia bisogna basarsi sul valore commerciale, che dev'essere determinato in base ai criteri
 
 d'espropriazione.
-
 3 I fabbricati, gli alberi, le sorgenti, i vigneti e simili vanno stimati a parte.
 4 La stima viene effettuata dalla commissione di stima.
 
@@ -403,7 +413,7 @@ Art.
 Trattamento del terreno edificabile
 
 Se un raggruppamento di terreni include anche terreno edificabile, quest'ultimo dev'essere trattato secondo le norme di
-una ricomposizione di terreno edificabile ai sensi della legge cantonale sulla pianificazione territoriale. 6 A tal riguardo va
+una ricomposizione di terreno edificabile ai sensi della legge cantonale sulla pianificazione territoriale. 7 A tal riguardo va
 tenuto conto degli interessi agricoli a seconda delle possibilità.
 Art.
 
@@ -413,6 +423,7 @@ Coordinazione
 
 La permuta fra terreno edificabile e terreno coltivo presuppone di regola il consenso dei proprietari fondiari interessati e
 deve farsi in base a valori commerciali.
+
 Art.
 
 32
@@ -466,14 +477,15 @@ Immissione in possesso
 L'immissione in possesso può essere disposta dall'ente responsabile per tutto il comprensorio o per parti di esso prima
 dell'acquisto della proprietà.
 Art.
+1
 
 36
 
 Acquisto della proprietà
 
-1 L'acquisto della proprietà avviene, dopo l'entrata in vigore della nuova assegnazione, su proposta dell'ente
+8 L'acquisto della proprietà avviene, dopo l'entrata in vigore della nuova assegnazione, su proposta dell'ente
 
-responsabile mediante decreto del Governo. Esso viene pubblicato nel Foglio Ufficiale Cantonale.
+responsabile mediante decreto del Governo. Esso è definitivo e viene pubblicato nel Foglio Ufficiale Cantonale.
 2 Si può disporre dei nuovi fondi assegnati solo dopo l'acquisto della proprietà e dopo la loro iscrizione nel registro
 
 fondiario.
@@ -493,14 +505,15 @@ Art.
 
 Pubblica esposizione
 
-1 Le disposizioni nonché i relativi piani ed elenchi devono rimanere esposti pubblicamente per 20 giorni, e in modo
-
+9 Le disposizioni nonché i relativi piani ed elenchi devono rimanere esposti pubblicamente per 30 giorni, e in modo
 particolare:
-a) 7
+1
+
+a) 10
 
 il comprensorio e l'elenco dei proprietari fondiari partecipanti,
 
-b) 8
+b) 11
 
 il progetto d'esposizione,
 
@@ -519,18 +532,20 @@ il sistema di ripartizione delle spese.
 2 La pubblica esposizione degli atti ai sensi delle lettere a-e va resa nota ai proprietari fondiari interessati, munita di
 
 un'istruzione sui rimedi legali, mediante il Foglio Ufficiale Cantonale e secondo l'uso locale.
+
 Art.
 
 39
 
 Procedura d'opposizione
 
-1 Contro tutte le disposizioni gli interessati possono presentare alla commissione di stima un'opposizione munita di una
+12 Contro tutte le disposizioni gli interessati possono presentare alla commissione di stima un'opposizione munita di
+una proposta e di una motivazione scritta, durante il termine d'esposizione o entro 30 giorni dal recapito della
+disposizione. L'opposizione dev'essere immediatamente trasmessa per osservazioni all'autorità che ha emanato la
+disposizione. La commissione di stima effettua in seguito, eventualmente in collegamento con un sopralluogo, una
+trattativa orale, nella quale le parti possono esporre ancora una volta i loro punti di vista.
+1
 
-proposta e di una motivazione scritta, durante il termine d'esposizione o entro 20 giorni dal recapito della disposizione.
-L'opposizione dev'essere immediatamente trasmessa per osservazioni all'autorità che ha emanato la disposizione. La
-commissione di stima effettua in seguito, eventualmente in collegamento con un sopralluogo, una trattativa orale, nella
-quale le parti possono esporre ancora una volta i loro punti di vista.
 2 La commissione di stima cerca di conciliare le parti in via bonaria e avanza delle relative proposte di transazione. I
 
 risultati di questo tentativo devono essere verbalizzati e riconosciuti dalle parti mediante la firma.
@@ -578,16 +593,15 @@ Spese della procedura d'opposizione
 tempo.
 Art.
 
-43
+43 13
 
-Ricorso al Tribunale amministrativo
+Ricorso
 
-Sia i proprietari fondiari interessati sia l'ente responsabile dell'operazione possono ricorrere al Tribunale amministrativo
-entro 20 giorni dal recapito contro le decisioni della commissione di stima. La procedura di ricorso si conforma alle
-disposizioni della legge sul Tribunale amministrativo. 9
+Sia i proprietari fondiari interessati sia l'ente responsabile dell'operazione possono presentare ricorso al Tribunale
+amministrativo entro 30 giorni dal recapito contro le decisioni della commissione di stima.
 Art.
 
-44 10
+44 14
 
 Esclusione della procedura d'opposizione e di ricorso
 
@@ -602,7 +616,7 @@ dei proprietari fondiari e contro il progetto d'esposizione.
 Art.
 
 APPROVAZIONE DEL PROGETTO
-44bis 11
+44bis 15
 
 Opposizione
 
@@ -610,7 +624,7 @@ Contro il progetto pubblicamente esposto si può presentare opposizione al dipar
 esposizione.
 Art.
 
-44ter 12
+44ter 16
 
 Legittimazione all'opposizione
 
@@ -627,10 +641,9 @@ c)
 
 le organizzazioni svizzere per la protezione dell'ambiente, per e in quanto fruiscano anche del ricorso di diritto
 amministrativo al Tribunale federale.
+44quater 17
 
 Art.
-
-44quater 13
 
 Elaborazione dell'opposizione e approvazione del progetto
 
@@ -639,11 +652,11 @@ Elaborazione dell'opposizione e approvazione del progetto
 Unitamente allo scopo della bonifica esso considera ogni richiesta rilevante, in particolare gli interessi legati alla
 pianificazione del territorio, alla protezione della natura e del patrimonio culturale e alla protezione dell'ambiente.
 2 L'approvazione del progetto è pubblicata sul Foglio Ufficiale Cantonale e secondo l'uso locale.
-3 Contro la decisione del dipartimento competente è possibile inoltrare ricorso al Tribunale amministrativo.
+3 … 18
 
 Art.
 
-44quinquies 14
+44quinquies 19
 
 Effetto dell'approvazione del progetto
 
@@ -729,6 +742,7 @@ Sussidi cantonali
 Diritto a sussidio
 
 1 Le operazioni sussidiate dalla Confederazione devono di regola essere sussidiate anche dal Cantone.
+
 2 Le operazioni che non sono sussidiate dalla Confederazione non vengono di regola sussidiate nemmeno dal Cantone.
 
 Art.
@@ -757,11 +771,11 @@ fondo possono inoltre essere prelevati sussidi per opere di poco costo, anche se
 2 Il fondo di bonifica fondiaria può essere accresciuto con versamenti dal conto ordinario d'amministrazione.
 3
 
-15 Il Cantone attribuisce al saldo del fondo un interesse conforme al mercato.
+20 Il Cantone attribuisce al saldo del fondo un interesse conforme al mercato.
 
 Art.
 
-50bis 16
+50bis 21
 
 Indennizzo per la riduzione di terreno coltivabile
 
@@ -777,7 +791,9 @@ dall'obbligo di versare l'importo di compensazione.
 4 L'Ufficio della bonifica e misurazione fondiaria decide in merito al risarcimento in denaro per la riduzione di terreno
 
 coltivabile.
-5 Le presenti decisioni possono essere impugnate con ricorso al Tribunale amministrativo entro 20 giorni.
+5
+
+22 Le presenti decisioni possono essere impugnate con ricorso al Tribunale amministrativo entro 30 giorni.
 
 Art.
 
@@ -821,15 +837,15 @@ Disposizioni finali
 
 Entrata in vigore
 
-La presente legge viene dichiarata in vigore dal Governo 17 una volta accettata dal Popolo e approvata dal Consiglio
-Federale. 18
+La presente legge viene dichiarata in vigore dal Governo 23 una volta accettata dal Popolo e approvata dal Consiglio
+Federale. 24
 Art.
 
 54
 
 Ordinanza dei Gran Consiglio
 
-Il Gran Consiglio emana un'ordinanza d'esecuzione 19 e può autorizzare 20 il Governo a emanare le necessarie
+Il Gran Consiglio emana un'ordinanza d'esecuzione 25 e può autorizzare 26 il Governo a emanare le necessarie
 disposizioni di attuazione.
 Art.
 
@@ -837,7 +853,7 @@ Art.
 
 Abrogazioni
 
-Viene abrogata la legge sulle bonifiche fondiarie del 7 aprile 1957. 21
+Viene abrogata la legge sulle bonifiche fondiarie del 7 aprile 1957. 27
 Art.
 
 56
@@ -862,7 +878,7 @@ in vigore di questa legge.
 Note finali
 1
 
-M 30 giu. 1980, 169: PGC 1980/81; 205 (1a lettura): PGC 1980/81, 449, 456 (2a lettura)
+M del 30 giu. 1980, 169: PGC 1980/81; 205 (1a lettura): PGC 1980/81, 449, 456 (2a lettura)
 
 2
 
@@ -870,15 +886,18 @@ Testo giusta revisione tramite art. 1 cif. 20 della legge sull'adeguamento di le
 
 3
 
-RS 910.1
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3420; entrato in vigore il 1° gen.
+2007
 
 4
 
-CSC 801.100
+Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3420; entrata in vigore il
+1° gen. 2007
 
 5
 
-Vedi CSC 370.100 (Legge sul Tribunale amministrativo)
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3420; entrato in vigore il 1° gen.
+2007
 
 6
 
@@ -886,62 +905,92 @@ CSC 801.100
 
 7
 
-Testo giusta decreto popolare del 6 giugno 1993; M 15 dic. 1992, 761; PGC 1992/93, 900; messo in vigore il 1o lug. 1993
-con DG 15 giu. 1993
+CSC 801.100
 
 8
 
-Testo giusta decreto popolare del 6 giugno 1993; M 15 dic. 1992, 761; PGC 1992/93, 900; messo in vigore il 1o lug. 1993
-con DG 15 giu. 1993
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3421; entrato in vigore il 1° gen.
+2007
 
 9
 
-CSC 370.100
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3421; entrato in vigore il 1° gen.
+2007
 
 10
 
-Testo giusta decreto popolare del 6 giu. 1993; vedi nota all'art. 38 lett. a) e b)
+Testo giusta decreto popolare del 6 giugno 1993; M 15 dic. 1992, 761; PGC 1992/93, 900; messo in vigore il 1o lug. 1993
+con DG 15 giu. 1993
 
 11
 
-Testo giusta decreto popolare del 6 giu. 1993; vedi nota all'art. 38 lett. a) e b)
+Testo giusta decreto popolare del 6 giugno 1993; M 15 dic. 1992, 761; PGC 1992/93, 900; messo in vigore il 1o lug. 1993
+con DG 15 giu. 1993
 
 12
 
-Testo giusta decreto popolare del 6 giu. 1993; vedi nota all'art. 38 lett. a) e b)
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3421; entrato in vigore il
+1° gen. 2007
 
 13
 
-Testo giusta decreto popolare del 6 giu. 1993; vedi nota all'art. 38 lett. a) e b)
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3421; entrato in vigore il
+1° gen. 2007
 
 14
 
-Testo giusta decreto popolare del 6 giu. 1993; vedi nota all'art. 38 lett. a) e b).
+Testo giusta decreto popolare del 6 giu. 1993; vedi nota all'art. 38 lett. a) e b)
 
 15
 
-Introduzione giusta art. 104 cif. 3 della legge stradale, CSC 807.100
+Testo giusta decreto popolare del 6 giu. 1993; vedi nota all'art. 38 lett. a) e b)
 
 16
 
-Introdotto giusta decreto popolare del 6 giu. 1993; messo in vigore il 1o gennaio 1994 con DG 15 giu. 1993
+Testo giusta decreto popolare del 6 giu. 1993; vedi nota all'art. 38 lett. a) e b)
 
 17
 
-Approvata dal Consiglio Federale il 3 giugno 1981
+Testo giusta decreto popolare del 6 giu. 1993; vedi nota all'art. 38 lett. a) e b)
 
 18
 
-Con DG 15 giu. 1981, dichiarata in vigore il 1° lug. 1981
+Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3421; entrata in vigore
+il 1° gen. 2007
 
 19
 
-CSC 915.110
+Testo giusta decreto popolare del 6 giu. 1993; vedi nota all'art. 38 lett. a) e b).
 
 20
 
-Vedi art. 43 dell'ordinanza d'esecuzione
+Introduzione giusta art. 104 cif. 3 della legge stradale, CSC 807.100
 
 21
+
+Introdotto giusta decreto popolare del 6 giu. 1993; messo in vigore il 1o gennaio 1994 con DG 15 giu. 1993
+
+22
+
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3421; entrato in vigore il
+1° gen. 2007
+
+23
+
+Approvata dal Consiglio Federale il 3 giugno 1981
+
+24
+
+Con DG 15 giu. 1981, dichiarata in vigore il 1° lug. 1981
+
+25
+
+CSC 915.110
+
+26
+
+Vedi art. 43 dell'ordinanza d'esecuzione
+
+27
 
 PDG, 605 e le modifiche secondo l'indice
