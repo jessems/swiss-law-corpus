@@ -4,8 +4,8 @@ sr: "951.93"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1918_1918_1918"
 title: "Bundesgesetz vom 6. Oktober 1995 zugunsten wirtschaftlicher Erneuerungsgebiete"
 lang: "de"
-version: "2006-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1918_1918_1918/20061115/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1918_1918_1918-20061115-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1918_1918_1918/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1918_1918_1918-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -52,16 +52,14 @@ c.
 
 ein starker Verlust an Arbeitsplätzen bereits eingetreten oder zu erwarten ist.7
 
-2 Für den Einbezug eines Gebietes in den Geltungsbereich sind ausserdem sein Ent-
-
-wicklungsstand und sein Entwicklungspotential zu berücksichtigen.
 AS 1996 1918
 1
 Fassung gemäss Ziff. I des BG vom 23. Juni 2006, in Kraft seit 15. Nov. 2006
 (AS 2006 4301 4303; BBl 2006 231).
 2
-[BS 1 3; AS 1971 907, 1975 1205, 1982 140, 1994 258 267]. Den genannten Bestimmungen entsprechen heute die Art. 95 Abs. 2, 103, 128 und 196 Ziff. 13 der BV vom
-18. April 1999 (SR 101)
+[BS 1 3; AS 1971 907, 1975 1205, 1982 140, 1994 258 267]. Den genannten
+Bestimmungen entsprechen heute die Art. 95 Abs. 2, 103, 128 und 196 Ziff. 13 der BV vom
+18. April 1999 (SR 101).
 3
 Fassung gemäss Ziff. I des BG vom 23. März 2001, in Kraft seit 1. Juli 2001
 (AS 2001 1911; BBl 2000 56).
@@ -83,6 +81,9 @@ Fassung gemäss Ziff. I des BG vom 23. März 2001, in Kraft seit 1. Juli 2001
 
 Kredit
 
+2 Für den Einbezug eines Gebietes in den Geltungsbereich sind ausserdem sein Ent-
+
+wicklungsstand und sein Entwicklungspotential zu berücksichtigen.
 3 Der Bundesrat legt die Beurteilungskriterien im Einzelnen fest.
 
 Art. 38
@@ -126,6 +127,13 @@ Bürgschaften
 1 Der Bund kann Investitionskredite bis zu einem Drittel der Gesamtkosten des Vor-
 
 habens verbürgen, wenn:
+
+8
+9
+10
+
+2
+
 a.
 
 ein angemessener Teil der Gesamtkosten des Vorhabens durch eigene Mittel
@@ -142,19 +150,6 @@ c.
 die Bank bei der Festlegung des Zinssatzes für den verbürgten Kredit die
 Bonität des Bundes ausreichend berücksichtigt;
 
-d.
-
-der Kanton, in dem das Vorhaben ausgeführt wird, die Hälfte eines allfälligen
-Bürgschaftsverlustes trägt.
-
-2 Bürgschaftsverpflichtungen können für längstens acht Jahre eingegangen werden.
-
-8
-9
-10
-
-2
-
 Fassung gemäss Ziff. I des BG vom 23. März 2001, in Kraft seit 1. Juli 2001
 (AS 2001 1911; BBl 2000 5653).
 Fassung gemäss Ziff. I des BG vom 23. Juni 2006, in Kraft seit 15. Nov. 2006
@@ -163,7 +158,14 @@ SR 952.0
 
 Wirtschaftliche Erneuerungsgebiete
 
+d.
+
 951.93
+
+der Kanton, in dem das Vorhaben ausgeführt wird, die Hälfte eines allfälligen
+Bürgschaftsverlustes trägt.
+
+2 Bürgschaftsverpflichtungen können für längstens acht Jahre eingegangen werden.
 
 Art. 511
 Art. 6
@@ -203,10 +205,6 @@ Steuererleichterungen15
 1 Die Gesuche betreffend Bürgschaften und Steuererleichterungen sind der zustän-
 
 digen Behörde des Kantons, in dem das Vorhaben verwirklicht werden soll, einzureichen.16
-2 Den Gesuchen sind alle nötigen Unterlagen beizulegen, im Falle eines Bürg-
-
-schaftsgesuchs insbesondere die durch die kreditgebende Bank erteilte Kreditzusicherung sowie ihre Beurteilung des Vorhabens und dessen Trägerschaft.
-
 11
 12
 13
@@ -233,12 +231,16 @@ Fassung gemäss Ziff. I des BG vom 23. Juni 2006, in Kraft seit 15. Nov. 2006
 
 Kredit
 
+2 Den
+
+Gesuchen sind alle nötigen Unterlagen beizulegen, im Falle eines Bürgschaftsgesuchs insbesondere die durch die kreditgebende Bank erteilte Kreditzusicherung sowie ihre Beurteilung des Vorhabens und dessen Trägerschaft.
+
 3 Der Kanton entscheidet über seine Beteiligung am Bürgschaftsrisiko sowie über die
 
 Gewährung kantonaler Steuererleichterungen. Er leitet das Gesuch mit seinen Entscheiden und Anträgen an das Staatssekretariat für Wirtschaft (SECO) weiter.17
-4 Das SECO prüft die Gesuche zuhanden des Eidgenössischen Volkswirtschaftsde-
+4 Das SECO prüft die Gesuche zuhanden des Eidgenössischen Volkswirtschafts-
 
-partements (Departement), welches über die Bürgschaften des Bundes sowie, dem
+departements (Departement), welches über die Bürgschaften des Bundes sowie, dem
 Grundsatz nach, über die Einräumung und das Ausmass von Steuererleichterungen
 bei der direkten Bundessteuer entscheidet.18
 5 Die Steuererleichterungen bei der direkten Bundessteuer werden, nach Massgabe
@@ -261,20 +263,6 @@ eines der Kantone einzureichen, in dem die Institution oder das Projekt ihre bez
 Entscheiden und Anträgen an das SECO21 weiter.
 4 Das SECO entscheidet über die Finanzhilfen des Bundes.
 
-Art. 8
-
-Rechtsschutz
-
-Die Verfügungen des Departements können mit Beschwerde bei der Rekurskommission EVD angefochten werden, soweit die Verwaltungsgerichtsbeschwerde an das
-Bundesgericht zulässig ist.
-Art. 9
-
-Finanzierung
-
-1 Die Bundesversammlung bewilligt mit einfachem Bundesbeschluss den Höchstbe-
-
-trag der offenen Bürgschaftsverpflichtungen nach Artikel 4 und einen Rahmenkredit
-für die Zinskostenbeiträge nach Artikel 5.
 17
 18
 19
@@ -298,10 +286,18 @@ Wirtschaftliche Erneuerungsgebiete
 
 951.93
 
+Art. 822
+Art. 9
+
+Finanzierung
+
+1 Die Bundesversammlung bewilligt mit einfachem Bundesbeschluss den Höchst-
+
+betrag der offenen Bürgschaftsverpflichtungen nach Artikel 4 und einen Rahmenkredit für die Zinskostenbeiträge nach Artikel 5.
 2 Sie bewilligt zudem einen Rahmenkredit für überbetriebliche Finanzhilfen. Min-
 
 destens die Hälfte dieses Rahmenkredits ist vorgesehen für Institutionen und Projekte,
-die ihre Wirkung in Regionen entfalten, die von negativen regionalen Liberalisierungswirkungen im Infrastrukturbereich besonders stark betroffen sind.22
+die ihre Wirkung in Regionen entfalten, die von negativen regionalen Liberalisierungswirkungen im Infrastrukturbereich besonders stark betroffen sind.23
 Art. 10
 
 Vollzug
@@ -311,26 +307,29 @@ Art. 11
 
 Referendum, Geltungsdauer und Inkrafttreten
 
-1 Dieser Beschluss23 ist allgemeinverbindlich; er untersteht dem fakultativen Refe-
+1 Dieser Beschluss24 ist allgemeinverbindlich; er untersteht dem fakultativen Refe-
 
-rendum.24
+rendum.25
 2 Er gilt während fünf Jahren.
 
-2bis Die Geltungsdauer dieses Beschlusses25 wird bis zum 30. Juni 2006 verlängert.26
-2ter Die Geltungsdauer wird bis zum 31. Dezember 2008 verlängert.27
+2bis Die Geltungsdauer dieses Beschlusses26 wird bis zum 30. Juni 2006 verlängert.27
+2ter Die Geltungsdauer wird bis zum 31. Dezember 2008 verlängert.28
 3 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 199628
+Datum des Inkrafttretens: 1. Juli 199629
 
 22
 23
 24
 25
 26
-
 27
-28
 
+28
+29
+
+Aufgehoben durch Anhang Ziff. 144 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 Eingefügt durch Ziff. I des BG vom 23. März 2001, in Kraft seit 1. Juli 2001
 (AS 2001 1911; BBl 2000 5653).
 Heute: Bundesgesetz (Art. 163 Abs. 1 der Bundesverfassung; SR 101).
@@ -342,7 +341,7 @@ Fassung gemäss Ziff. I des BG vom 23. Juni 2006, in Kraft seit 15. Nov. 2006
 (AS 2006 4301 4303; BBl 2006 231).
 Eingefügt durch Ziff. I des BG vom 23. Juni 2006, in Kraft seit 15. Nov. 2006
 (AS 2006 4301 4303; BBl 2006 231).
-BRB vom 10. Juni 1996 (AS 1996 1918)
+BRB vom 10. Juni 1996 (AS 1996 1918).
 
 5
 
