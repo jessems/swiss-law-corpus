@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "331.211"
 title: "Spitalverordnung"
 lang: "de"
-version: "2006-09-15"
-source: "https://www.lexfind.ch/tolv/212/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/214/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/42"
 format: "pdf"
 ---
@@ -170,9 +170,10 @@ Spitalverordnung (SpiV)
 f)
 
 Grob-Terminprogramm (Planungsdauer, Realisationszeit, Bauvollendung),
-g) Unterlagen über einen allfälligen Landerwerb.
-2
-Aufgehoben. 1)
+Unterlagen über einen allfälligen Landerwerb.
+
+g)
+... 1)
 3
 Mit dem Gesuch um Genehmigung der Projekteingabe und des Baukredits sind insbesondere folgende Unterlagen einzureichen 2):
 a) Bericht mit Ausführungen zum Betriebskonzept und zum Bedürfnisnachweis in Bezug auf die Spitalkonzeption;
@@ -197,6 +198,7 @@ dem Departement Finanzen und Ressourcen Richtlinien über die Planung
 und Realisierung von Bauten des Gesundheitswesens. Darin sind weitere
 Einzelheiten der für die Planung, die Projektierung sowie das Bauprojekt
 erforderlichen Gesuchsunterlagen geregelt. 6)
+2
 
 1) Aufgehoben
 
@@ -723,21 +725,14 @@ Regelung im Rahmenvertrag.
 2
 
 E. Übergangs- und Schlussbestimmungen
-
-Kantonale
-Kinderstation
-Rüfenach
+§ 31 1)
 
 Aufhebung
 bisherigen Rechts
 
-§ 31
-1
-Die kantonale Kinderstation Rüfenach gilt als Sonderschule im Sinne der
-kantonalen Schulgesetzgebung und wird nach den Vorgaben der Invalidenversicherung geführt.
-2
-Die Finanzierung der Kinderstation Rüfenach richtet sich nach dem
-Dekret über die Verteilung der Kosten von Sonderschulung und Heimaufenthalt vom 19. März 1985 1).
+Publikation und
+Inkrafttreten
+
 § 32
 Mit dem Inkrafttreten dieser Verordnung werden folgende Erlasse aufgehoben:
 a) die Vollziehungsverordnung zum Gesetz über den Bau, Ausbau und
@@ -751,33 +746,29 @@ sowie die Zugehörigkeit der Gemeinden zu den Spitalregionen vom
 d) die Verordnung über die Besoldungen der Ärzte der Kantonsspitäler
 und der Psychiatrischen Klinik Königsfelden vom 7. Mai 1984 5);
 e) die Verordnung über die Taxen für besondere Leistungen der kantonalen Krankenanstalten vom 18. September 1978 6);
-f) das Reglement über die Projektorganisation III. Bauetappe Kantonsspital Aarau vom 16. November 1987 1).
+f) das Reglement über die Projektorganisation III. Bauetappe Kantonsspital Aarau vom 16. November 1987 7).
+§ 33
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
+am 1. Juli 2004 in Kraft.
+1) Aufgehoben durch Ziffer III./1. der Verordnung über die Einrichtungen für
 
-1) SAR 428.550
+Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsverordnung)
+vom 8. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 215).
 2) AGS Bd. 8 S. 93, 491; 1996 S. 384; 1998 S. 308 (SAR 331.111)
 3) AGS Bd. 8 S. 719 (SAR 331.313)
 4) AGS Bd. 8 S. 328; Bd. 9 S. 229, 527, 609; Bd. 11 S. 349; Bd. 12 S. 717
-
 (SAR 335.111)
 5) AGS Bd. 11 S. 221; Bd. 12 S. 183; Bd. 14 S. 459; 1995 S. 215; 1999 S. 407
-
 (SAR 313.151)
 6) AGS Bd. 9 S. 611; Bd. 10 S. 113, 384, 600; Bd. 11 S. 150, 336, 469; Bd. 12
-
 S. 67, 213, 487; Bd. 13 S. 23, 123, 232, 401; Bd. 14 S. 45, 105, 213, 236, 465,
 563; 1996 S. 30; 2000 S. 150; 2001 S. 147; 2003 S. 21 (SAR 335.331)
+7) in der AGS nicht publiziert
 
 14
 
 Spitalverordnung (SpiV)
 
 331.211
-
-§ 33
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Publikation und
-Inkrafttreten
-am 1. Juli 2004 in Kraft.
-
-1) in der AGS nicht publiziert
 
 15
