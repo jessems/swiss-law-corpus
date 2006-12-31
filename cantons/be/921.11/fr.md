@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "921.11"
 title: "Kantonales Waldgesetz"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/100614/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/100642/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19623"
 format: "pdf"
 ---
@@ -616,9 +616,10 @@ promotion des ventes.
 
 7. Dispositions pénales
 Art. 46
-Arrêts et amende
-1 Sera punie des arrêts ou de l'amende jusqu'à 20 000 francs toute personne qui intentionnellement
+Amende [Teneur du 14. 12. 2004]
+1 Sera punie de l'amende [Teneur du 14. 12. 2004] jusqu'à 20 000 francs toute personne qui
 
+intentionnellement
 a
 
 organise sans autorisation des manifestations soumises à autorisation,
@@ -758,9 +759,9 @@ l'entrée en vigueur de la présente loi, sont employées conformément à leur 
 pas obligatoire de continuer à alimenter les fonds.
 3 Si une personne morale ne poursuit pas d'autre but que d'utiliser ses ressources exclusivement et
 
-irrévocablement à des fins forestières, elle est présumée d'utilité publique au sens de l'article 62 g, 1er
+irrévocablement à des fins forestières, elle est présumée d'utilité publique au sens de l'article 62g, 1er
 alinéa, chiffre 9 de la loi du 29 octobre 1944 sur les impôts directs de l'Etat et des communes [Abrogée par
-L du 21. 5. 2000 sur les impôts; RSB 661.11].
+L du 21. 5. 2000 sur les impôts; RSB 661.11] .
 Art. 55
 Règlements forestiers et plans d'aménagement
 1 Les règlements forestiers édictés en vertu de l'ancienne législation sur les forêts sont abrogés dès
@@ -771,8 +772,8 @@ l'entrée en vigueur de la présente loi.
 forestier régional ou par un nouveau plan d'exploitation.
 Art. 56
 Modification d'un texte législatif
-La loi du 4 mars 1973 sur la circulation routière et l'imposition des véhicules routiers [RSB 761.11] est
-modifiée comme suit:
+La loi du 4 mars 1973 sur la circulation routière et l'imposition des véhicules routiers [Abrogée par L
+cantonale du 27. 3. 2006 sur la circulation routière (LCCR); RSB 761.11] est modifiée comme suit:
 Art. 57
 Abrogation de textes législatifs
 Les textes législatifs suivants sont abrogés:
@@ -795,7 +796,9 @@ Approuvée par le Département fédéral de l'intérieur le 8 octobre 1997
 Appendice
 5.5.1997 L
 ROB 97–134; en vigueur dès le 1. 1. 1998
-Modification
+Modifications
+14.12.2004 L
+ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
 14.6.2005 L
 ROB 05–142 (art. 61); L sur la formation professionnelle, la formation continue et l'orientation
 professionnelle (LFOP); en vigueur dès le 1. 1. 2006
