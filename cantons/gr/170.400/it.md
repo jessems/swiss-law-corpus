@@ -1,1154 +1,888 @@
 ---
 jurisdiction: "GR"
 number: "170.400"
-title: "Verordnung über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden"
+title: "Gesetz über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/49931/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49934/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9430"
 format: "pdf"
 ---
 
-170.400 Ordinanza sul rapporto di lavoro dei collaboratori del Cantone dei Grigioni (Ordinanza sul personale) 1
-emanata dal Gran Consiglio il 27 settembre 1989 2
-ai sensi degli articoli 15, 17 e 32 della Costituzione cantonale 3
+170.400 Legge sul rapporto di lavoro dei collaboratori del Cantone dei Grigioni (Legge sul personale, LCPers)
+del 14 giugno 2006
+Il Gran Consiglio del Cantone dei Grigioni 1 ,
+visti gli art. 31 e 50 della Costituzione cantonale 2 ,
+visto il messaggio del Governo del 7 marzo 2006 3 ,
+decide:
 I.
 
-Campo di applicazione e nozioni
-1 4
+Disposizioni generali
 
 Art.
 
-Parificazione dei sessi
-
-Le designazioni di persone, funzioni e professioni contenute nella presente legge si riferiscono ad ambedue i sessi, per
-quanto dal senso della legge non risulti altrimenti.
-1a 5
-
-Art.
-
-Campo d'applicazione
-
-1 La presente ordinanza regola il rapporto di lavoro dei collaboratori del Cantone 6 .
-2 Essa fa stato inoltre per i collaboratori:
-
-a)
-
-dell'Istituto delle assicurazioni sociali del Cantone dei Grigioni;
-
-b)
-
-dei tribunali del Cantone;
-
-c)
-
-dell'Assicurazione fabbricati e della Cassa per i danni della natura.
-
-d)
-
-7 il Centro di formazione in campo sanitario e sociale.
-
-3 Per le questioni non contemplate nella presente ordinanza o nelle sue disposizioni di attuazione 8 fanno stato a titolo
-
-complementare le disposizioni del Codice delle Obbligazioni 9 .
-Art.
 1
 
+Politica del personale
+
+1 Il Cantone e gli istituti soggetti alla legge configurano la loro politica del personale in modo tale che i loro compiti
+
+possano essere adempiuti in ogni momento in modo economico, tempestivo e con la qualità necessaria.
+2 A questo scopo i collaboratori vengono impiegati in modo adeguato ed economicamente e socialmente sostenibile,
+
+nonché vengono adottate le relative misure necessarie e opportune.
+Art.
+
 2
 
-Nozioni
+Definizione giuridica della denominazione di Cantone
 
-10 Collaboratori a tempo pieno sono assunti per un posto previsto nell'organico almeno per metà dell'orario normale di
-
-lavoro.
-11 Collaboratori a tempo parziale sono assunti per un posto previsto nell'organico per meno della metà dell'orario
-normale di lavoro.
-2
+La denominazione di Cantone contenuta nella presente legge si riferisce a tutti gli altri datori di lavoro ai sensi
+dell'articolo 3 capoverso 2 lettere a e b, se dal senso della legge non risulta altrimenti.
+Art.
 
 3
 
-12 Gli ausiliari sono impiegati per svolgere un'attività a tempo parziale o temporanea non prevista nell'organico.
+Oggetto e campo d'applicazione
 
-4 Gli incaricati cantonali svolgono la propria attività fuori dell'Amministrazione in senso ristretto e vengono designati come
+1 La presente legge disciplina il rapporto di lavoro dei collaboratori del Cantone.
+2 Essa fa stato inoltre per i collaboratori
 
-tali dalla legge o dal Governo. Ne fanno parte segnatamente i membri delle diverse commissioni, gli ispettori, gli esperti o
-periti, i commissari, i consulenti e altri incaricati.
-Costituzione e conclusione dei rapporti di lavoro 13
+a)
 
-II.
+degli istituti cantonali autonomi;
+
+b)
+
+dei Tribunali.
+
+3 I collaboratori della Banca cantonale grigione sono esclusi dal campo d'applicazione della presente legge.
+4 I collaboratori a titolo accessorio svolgono la propria attività al di fuori dell'Amministrazione in senso stretto. Essi
+
+vengono designati come tali dalla legge o dal Governo.
 Art.
-
-3 14
-
-Natura giuridica e tipo di impiego
-
-I rapporti di lavoro vengono costituiti con contratti di diritto pubblico.
-Art.
-1
 
 4
 
-Pubblicazione dei posti a concorso
+Diritto sussidiario e divergente
 
-15 I posti vacanti dell'organico vengono di regola pubblicati sul Foglio Ufficiale Cantonale, sui giornali e sulle riviste
+1 Per le questioni non contemplate nella presente legge o nei suoi atti normativi esecutivi fanno stato a titolo
 
-specializzate.
-2 Per principio la pubblicazione si rivolge a entrambi i sessi.
-3 Il Governo decide in quali casi si può rinunciare al pubblico concorso di un posto.
+complementare le disposizioni del Codice delle obbligazioni.
+2 Per la sperimentazione limitata nel tempo di nuovi modelli di gestione dell'Amministrazione il Governo può decidere
+
+deroghe alle disposizioni della legge sul personale per singoli servizi.
+II.
+
+Costituzione e cessazione dei rapporti di lavoro
 
 Art.
 
-5 16
+5
+
+Messa a pubblico concorso dei posti
+
+1 I posti vacanti devono di regola essere messi a pubblico concorso.
+2 Il Governo decide in quali casi si può rinunciare alla messa a pubblico concorso.
 
 Art.
 
 6
 
+Natura giuridica e tipo di assunzione
+
+I rapporti di lavoro vengono costituiti con contratti di diritto pubblico.
+Art.
+
+7
+
 Periodo di prova
 
-1 II periodo di prova per i collaboratori a tempo pieno e parziale di regola dura sei mesi. In caso di una sfera di attività
+1 Il periodo di prova dura di regola sei mesi. A seconda delle esigenze esso può essere ridotto fino a tre mesi o
 
-semplice l’istanza di nomina può ridurre fino a tre mesi il periodo di prova, in caso di esigenze elevate aumentarlo fino a
-dodici mesi.
-2 Prima che sia trascorso il periodo di prova il servizio riferisce all'Ufficio del personale e dell'organizzazione. Se le
+aumentato fino a dodici mesi.
+2 Se le prestazioni o il comportamento non soddisfano, il periodo di prova può essere prolungato fino al massimo a dodici
 
-prestazioni o il comportamento essenziale per lo svolgimento del lavoro non convincono, l'istanza di nomina può
-prorogare il periodo di prova al massimo di un anno.
-3 II periodo di prova degli ausiliari deve essere adeguato alla presumibile durata del rapporto di lavoro.
+mesi.
+3 Se per esercitare una determinata attività è necessaria una formazione, il periodo di prova può essere prolungato fino
 
-Art.
-
-7 17
+alla conclusione della stessa.
+4 Per rapporti di lavoro temporanei o con un volume di lavoro modesto possono essere stabiliti periodi di prova più brevi.
 
 Art.
 
-8 18
+8
 
 Termini di disdetta
 
-1 I termini utili per la disdetta del rapporto di lavoro per entrambe le parti sono di regola di:
+1 Il termine per la disdetta del rapporto di lavoro dopo il periodo di prova è di regola di quattro mesi per entrambe le parti
 
-a)
+contraenti.
+2 Durante il periodo di prova il termine di disdetta è di regola di un mese.
+3 Per quadri o rapporti di lavoro temporanei o con un volume di lavoro modesto possono essere stabiliti termini di
 
-quattro mesi per i collaboratori a tempo pieno e parziale;
-
-b)
-
-un mese per gli ausiliari.
-
-2 Durante il periodo di prova i termini ammontano di regola per entrambe le parti a:
-
-a)
-
-un mese per i collaboratori a tempo pieno e parziale;
-
-b)
-
-una settimana per gli ausiliari.
-
-3 ...
-4 Il rapporto di lavoro può essere disdetto per la fine del mese e nei casi di cui al capoverso 2 lettera b per la fine della
-
-settimana.
-5 ...
+disdetta diversi.
+4 Con il consenso di entrambe le parti si può derogare ai termini di disdetta stabiliti contrattualmente.
 
 Art.
 
-9 19
+9
 
-Disdetta ordinaria
+Disdetta ordinaria da parte del Cantone
 
-1 Se l'ulteriore occupazione di un collaboratore non è compatibile con il pubblico interesse, l’istanza di nomina può
+1 La disdetta da parte del Cantone presuppone un motivo materialmente giustificato.
+2 Motivi concreti sufficienti sono in particolare:
 
-disdire in ogni momento il rapporto di lavoro di collaboratori a tempo pieno o parziale, nel rispetto dei termini.
-2 Se un collaboratore non adempie ai propri compiti per mancanza della necessaria competenza specialistica, gestionale
+a)
 
-o sociale, oppure se fornisce prestazioni carenti, prima della disdetta l’istanza di nomina deve concedergli un termine
-adeguato per dare buona prova di sé. Resta riservata la disdetta senza preavviso ai sensi dell’articolo 10. Il Governo
-disciplina la procedura.
-3 Se ciò è materialmente giustificato, il rapporto di lavoro degli ausiliari può essere disdetto in qualsiasi momento nel
+prestazioni insufficienti o comportamento insoddisfacente;
 
-rispetto dei termini.
-4 Il collaboratore può in ogni momento disdire il rapporto di lavoro, nel rispetto dei termini.
+b)
+
+violazione di obblighi legali o contrattuali;
+
+c)
+
+incapacità o il venir meno rispettivamente l'inadempimento di condizioni di assunzione legali o contrattuali;
+
+d)
+
+soppressione di un posto per motivi di ordine aziendale o economico.
 
 Art.
 
-10 20
+10
 
 Disdetta immediata
 
-1 Per motivi gravi il collaboratore o l’istanza di nomina possono in ogni momento disdire il rapporto di lavoro senza
+1 Per motivi gravi entrambe le parti contraenti possono disdire in ogni momento il rapporto di lavoro senza osservare i
 
-osservare i termini.
-2 Un motivo è considerato grave quando la continuazione del rapporto di lavoro non può più essere pretesa.
+termini.
+2 È considerato grave ogni motivo che non permette di esigere la continuazione del rapporto di lavoro da chi dà la
 
+disdetta.
 Art.
-
-10a 21
-
-Riconfigurazione del rapporto di lavoro
-
-Se una parte contrattuale non accetta una riconfigurazione ragionevole e materialmente giustificata delle condizioni di
-impiego offerta dalla controparte, quest’ultima può disdire il rapporto di lavoro nel rispetto dei termini. In questo caso fino
-alla conclusione del rapporto di lavoro valgono le condizioni di impiego valide fino a quel momento.
-Art.
-
-10b 22
-
-Contratto d’annullamento
-
-Di reciproco accordo le parti contrattuali possono annullare in ogni momento il rapporto di lavoro.
-Art.
-1
 
 11
 
-23 Raggiungimento dei limiti di età, pensionamento amministrativo causa età
+Riconfigurazione del rapporto di lavoro
 
-24 I limiti di età vengono raggiunti con il compimento del 65o anno di età.
-
-2 Il Governo può disporre il pensionamento anticipato se l'occupazione del posto con un nuovo funzionario è
-
-nell'interesse del Cantone. Esso fissa la liquidazione.
+Se una parte contraente non accetta una riconfigurazione ragionevole e materialmente giustificata delle condizioni di
+impiego, offerta dalla controparte, quest'ultima può disdire il rapporto di lavoro nel rispetto dei termini. In questo caso fino
+alla cessazione del rapporto di lavoro valgono le condizioni di impiego valide fino a quel momento.
 Art.
-1
 
 12
 
-25 Pensionamento anticipato per motivi di salute
+Conseguenze in caso di disdetta abusiva o ingiustificata
 
-26 Il collaboratore oppure il servizio può proporre il collocamento a riposo anticipato per motivi di salute.
+In caso di disdetta abusiva o ingiustificata ai sensi del Codice delle obbligazioni 4 o dell'articolo 9 capoverso 2 l'indennità
+massima è di dodici stipendi mensili.
+Art.
 
-2 Il Governo decide dopo aver esaminato la perizia del medico di fiducia.
+13
+
+Contratto d'annullamento
+
+Di comune intesa le parti contraenti possono annullare in ogni momento il rapporto di lavoro.
+Art.
+
+14
+
+Esonero dal lavoro
+
+In caso di scioglimento del rapporto di lavoro secondo le disposizioni degli articoli 9 e 13 e se sono in gioco interessi
+pubblici, l'autorità di assunzione decide sull'esonero dal lavoro e sul versamento totale o parziale dello stipendio.
+Art.
+
+15
+
+Raggiungimento dei limiti di età, pensionamento amministrativo
+
+1 Il rapporto di lavoro termina con il compimento del 65° anno di età.
+2 Il Governo può disporre il pensionamento anticipato se la rioccupazione del posto è di interesse pubblico. Esso fissa la
+
+liquidazione in base alle disposizioni dell'articolo 17.
+3 Il collaboratore può andare in pensione anticipatamente secondo il regolamento per il pensionamento anticipato o
+
+secondo il modello di pensionamento per i quadri superiori. Di regola, un pensionamento anticipato non deve provocare
+spese supplementari.
+4 Una continuazione del rapporto di lavoro dopo il compimento del 65° anno di età è possibile soltanto in casi eccezionali
+
+e nella misura in cui sia di particolare interesse del Cantone.
 
 Art.
 
-13 27
+16
+
+Pensionamento anticipato per motivi di salute
+
+1 Il collaboratore oppure il servizio può richiedere il pensionamento anticipato per motivi di salute.
+2 Il Governo decide dopo aver preso atto della decisione dell'Ufficio AI cantonale.
+
+Art.
+
+17
 
 Soppressione di un posto
 
-1 Se il posto di un collaboratore a tempo pieno o parziale viene soppresso senza che gli si possa offrire un altro posto
+1 Se un posto viene soppresso per motivi di ordine economico o aziendale senza che possa essere offerto al
 
-pretendibile o senza che vi sia la possibilità di riqualificarlo con un dispendio proporzionato per un'ulteriore occupazione,
-il termine di disdetta viene esteso a sei mesi.
-2 Il Governo fissa un'adeguata liquidazione, la quale non può superare uno stipendio annuo compresi i supplementi di
+collaboratore un altro posto esigibile o senza che vi sia la possibilità di una riqualificazione con un dispendio
+proporzionato che consenta la continuazione del rapporto di lavoro, viene versata una liquidazione adeguata se:
+a)
 
-funzione ai sensi dell'articolo 19. In casi eccezionali il Governo può derogare a questa regola. Non vengono considerati i
-supplementi versati in riconoscimento di prestazioni particolari.
+il rapporto di lavoro è durato almeno dieci anni e di regola senza alcuna interruzione oppure
+
+b)
+
+al momento della cessazione del rapporto di lavoro il collaboratore ha compiuto il 40° anno di età e non ha più di 63
+anni oppure
+
+c)
+
+il collaboratore deve far fronte ad obblighi di mantenimento.
+
+2 Il Governo disciplina l'ammontare della liquidazione.
+3 La liquidazione ammonta di regola al massimo a dodici stipendi mensili incluse le indennità di funzione di cui all'articolo
+
+26. Per i collaboratori con un volume di impiego variabile è determinante lo stipendio medio degli ultimi cinque anni.
 III.
 
 Diritti dei collaboratori
 
 1.
 
-RIMUNERAZIONE
+RETRIBUZIONE
 
 Art.
-
-14 28
-
-Classi di stipendio e scatti per anzianità di servizio
-
-1 Fanno stato le seguenti classi di stipendio ed i seguenti scatti per anzianità di servizio:
-
-Classe di stipendio
-
-Minimo
-
-Massimo
-
-franchi (12
-mensilità)
-
-franchi (12
-mensilità)
-
-28
-
-128 688
-
-182 736
-
-27
-
-122 028
-
-173 280
-
-26
-
-115 632
-
-164 196
-
-25
-
-109 536
-
-155 544
-
-24
-
-103 728
-
-147 288
-
-23
-
-98 208
-
-139 452
-
-22
-
-92 964
-
-132 012
-
-21
-
-87 948
-
-124 884
-
-20
-
-83 196
-
-118 140
-
-19
-
-78 696
-
-111 744
 
 18
 
-74 424
+Classi di stipendio, stipendio base
 
-105 684
+1 Esistono 28 classi di stipendio. 1 è la più bassa, 28 la più alta.
+2 Lo stipendio annuo minimo incl. tredicesima mensilità della classe di stipendio 1 ammonta a circa 34 '000 franchi,
 
-17
+quello della classe di stipendio 28 a circa 147 000 franchi. La differenza tra una classe di stipendio e l'altra ammonta a
+circa il cinque fino al sei percento.
+3 In ogni classe di stipendio tra l'importo minimo e quello massimo vi è una differenza del 42 percento.
+4 Gli importi di cui al capoverso 2 corrispondono allo stato dell'indice nazionale dei prezzi al consumo di 100,1 punti
 
-70 380
+(indice base dicembre 2005) e costituiscono lo stipendio base.
+5 Il Governo stabilisce lo stipendio minimo che nelle classi di stipendio inferiori è superiore al minimo previsto, se ciò
 
-99 936
-
-16
-
-66 564
-
-94 524
-
-15
-
-62 952
-
-89 388
-
-14
-
-59 544
-
-84 552
-
-13
-
-56 316
-
-79 968
-
-12
-
-53 292
-
-75 672
-
-11
-
-50 460
-
-71 652
-
-10
-
-47 772
-
-67 836
-
-9
-
-45 252
-
-64 260
-
-8
-
-42 900
-
-60 942
-
-7
-
-40 680
-
-57 768
-
-6
-
-38 604
-
-54 816
-
-5
-
-36 648
-
-52 044
-
-4
-
-34 824
-
-49 452
-
-3
-
-33 120
-
-47 028
-
-2
-
-31 512
-
-44 748
-
-1
-
-29 988
-
-42 588
-
-2 Gli importi corrispondono a un indice nazionale dei prezzi al consumo di 103,9 punti (indice base maggio 1993).
-3 Dopo il minimo di ogni classe di stipendio seguono 21 scatti per anzianità di servizio. I primi cinque scatti si elevano
-
-ognuno a tre, i successivi sei ognuno a due e gli ultimi dieci ognuno all'1,5 percento del minimo.
-4 I capiservizio possono concedere di regola di volta in volta per il 1o gennaio da nessuno a due scatti per anzianità di
-
-servizio in base al rendimento e al comportamento essenziale per lo svolgimento del lavoro. In media l’aumento di
-stipendio non deve essere superiore ad uno scatto per anzianità di servizio.
-5 In caso di rapporti di lavoro disdetti non viene di regola concesso lo scatto per anzianità di servizio.
-
-Art.
-
-15
-
-Stipendio base, indennità di rincaro
-
-1 Il Governo fissa ogni anno gli stipendi base. Questi si compongono degli importi di cui all'articolo 14 e dell'indennità di
-
-rincaro incorporata.
-2
-
-29 Il Governo compensa il rincaro ogni fine anno per l'anno civile successivo. Al riguardo è determinante l'indice
-
-nazionale dei prezzi al consumo di fine novembre. In tempi di bassa congiuntura e di situazione precaria delle finanze
-cantonali è possibile derogare all'indennità di rincaro totale. In caso di mutamento delle condizioni il Governo può, in un
-secondo tempo, reincorporare nello stipendio base totalmente o parzialmente il rincaro non compensato.
-3
-
-30 Il Governo può utilizzare parte dell'indennità di rincaro per il bonus di rendimento.
-
-Art.
-1
-
-16
-
-Classificazione dei posti e delle funzioni
-
-31 Il Governo stabilisce il piano di classificazione. Esso stabilisce le istanze competenti per l‘attribuzione dei posti alle
-
-diverse classi di funzione.
-2 Il Governo emana disposizioni per la valutazione dei posti di lavoro.
-
-32 In casi particolari l‘istanza di nomina può determinare la retribuzione giusta i vigenti principi di rimunerazione senza
-attribuzione ad una determinata classe oppure inserire scatti intermedi.
-3
-
-Art.
-
-17
-
-Classe d'avvio e di funzione, determinazione dello stipendio iniziale
-
-1 Il collaboratore può essere attribuito a una classe d'avvio fino a quando non si sarà impratichito.
-
-33 Trascorso tale periodo, l'Ufficio del personale e dell'organizzazione, su proposta del servizio, attribuisce il
-collaboratore a una classe d'avvio superiore, a uno scatto intermedio oppure alla classe di funzione.
-2
-
-3 ... 34
-4
-
-35 Il Governo regolamenta il computo del periodo di formazione e delle attività precedenti per la determinazione dello
-
-stipendio iniziale.
-Art.
-
-18 36
-
-Aumenti e riduzioni straordinari dello stipendio
-
-1 In caso di prestazioni particolarmente buone o per motivi importanti il servizio può, previa consultazione dell'Ufficio del
-
-personale e dell'organizzazione, procedere ad aumenti di stipendio che superano gli importi di cui all'articolo 14
-capoverso 4.
-2 Il servizio può in ogni momento ridurre la rimunerazione, se le prestazioni sono insufficienti oppure il comportamento
-
-essenziale per lo svolgimento del lavoro non soddisfa.
-3 Se il collaboratore non è d’accordo con la riduzione dello stipendio giusta l’articolo 2 e disdice il rapporto di lavoro entro
-
-un mese dalla comunicazione, le condizioni di impiego valide fino a quel momento vanno mantenute fino alla
-conclusione del rapporto di lavoro.
-Art.
-
-18a 37
-
-38 Bonus di rendimento
-
-1 Il Gran Consiglio può approvare con il preventivo cantonale un credito destinato al pagamento di prestazioni
-
-particolarmente buone.
-
-2
-
-39 Il versamento del bonus di rendimento presuppone una valutazione regolare del personale.
-
+risulta opportuno per motivi di politica sociale e se serve a garantire il minimo vitale dei collaboratori interessati.
 Art.
 
 19
 
-Supplementi di funzione
+Massa salariale
 
-1 Se i compiti affidati a un collaboratore vengono notevolmente estesi in quanto a qualità, il Governo può corrispondere
+1 Nell'ambito del preventivo il Governo propone al Gran Consiglio la spesa prevista per la compensazione del rincaro,
 
-un supplemento di funzione, pari al massimo al 20 percento dello stipendio base. L'ammontare si conforma al genere dei
-compiti supplementari.
-2 In casi eccezionali il Governo può, per assicurarsi o conservare collaboratori particolarmente capaci o per riconoscere
-
-prestazioni speciali, superare lo stipendio base. I supplementi versati in riconoscimento di prestazioni speciali devono
-essere limitati nel tempo oppure corrisposti sotto forma di versamento unico.
-Art.
-
-20 40
-
-Tredicesima mensilità
-
-1 Qualora il rapporto di lavoro sia durato più di sei mesi o sia stato contratto per oltre sei mesi viene versata una
-
-tredicesima mensilità ai collaboratori a tempo pieno e parziale in novembre, agli ausiliari di regola in dicembre.
-2 ...
-3 La tredicesima mensilità ammonta a 1/12 dello stipendio base annuo compresi i supplementi di funzione ai sensi
-
-dell'articolo 19. I supplementi versati in riconoscimento di prestazioni speciali non vengono tenuti in considerazione.
-4 Il Governo può decurtare, revocare o sospendere la tredicesima mensilità:
+nonché l'aumento percentuale previsto della massa salariale per gli sviluppi degli stipendi individuali e per la gestione
+degli impieghi.
+2 Nell'aumento della massa salariale per gli sviluppi degli stipendi individuali si considerano in particolare:
 
 a)
 
-in caso di prestazioni insufficienti oppure;
+la situazione finanziaria del Cantone;
 
 b)
 
-se il comportamento essenziale per lo svolgimento del lavoro non soddisfa.
+la situazione economica generale;
 
+c)
+
+la concorrenzialità del Cantone sul mercato del lavoro;
+
+d)
+
+l'evoluzione generale degli stipendi nelle amministrazioni pubbliche e nell'economia privata.
+
+3 Per gli sviluppi degli stipendi individuali la massa salariale attuale, determinante per il preventivo quale massa salariale
+
+di base, viene aumentata annualmente almeno dell'uno percento. A ciò si aggiunge l'indennità di rincaro conformemente
+all'articolo 20.
+Art.
+
+20
+
+Indennità di rincaro
+
+1 Il Governo compensa il rincaro alla fine di ogni anno per l'anno civile successivo. Al riguardo è determinante l'indice
+
+nazionale dei prezzi al consumo di fine novembre. In tempi di bassa congiuntura e di situazione precaria delle finanze
+cantonali è possibile rinunciare all'indennità totale di rincaro. In caso di mutamento delle condizioni il Governo può, in un
+
+secondo tempo, reintegrare totalmente o parzialmente nello stipendio base il rincaro non compensato.
+2 Il Governo fissa ogni anno l'importo minimo e massimo di ogni classe di stipendio. Questi consistono negli importi
+
+secondo le disposizioni degli articoli 18 e 19, nonché nell'indennità di rincaro integrata.
 Art.
 
 21
 
-Prestazioni in caso di decesso
+Piano di classificazione e principi per la determinazione degli stipendi
 
-1 In caso di decesso di un collaboratore lo stipendio base nonché i supplementi di funzione e le indennità sociali vengono
+1 Il Governo stabilisce il piano di classificazione. Esso contiene le funzioni-tipo classificate in base ai settori di attività e
 
-versati per il mese in cui il decesso è avvenuto. Ne sono esclusi i supplementi versati in riconoscimento di prestazioni
-speciali.
-2 Dette prestazioni vengono versate per altri tre mesi:
+alle classi di stipendio, valide anche per gli istituti cantonali autonomi e i Tribunali cantonali.
+2 Nella valutazione dei singoli posti vengono considerati in particolare i requisiti di base, i requisiti intellettuali, caratteriali
 
-a)
-
-al coniuge;
-
-b)
-
-ai parenti in linea diretta oppure ai fratelli e alle sorelle regolarmente assistiti;
-
-c)
-
-ai figli affiliati o ai genitori affilianti regolarmente assistiti;
-
-d)
-
-ai figli adottivi o ai genitori adottivi regolarmente assistiti;
-
-e)
-
-41 altre persone che sono state comprovatamente e regolarmente sostenute dal collaboratore defunto sulla base di
-
-disposizioni legali o di decisioni giuridiche.
-3 Se i superstiti percepiscono prestazioni dall'assicurazione infortuni obbligatoria, le prestazioni del Cantone saranno
-
-ridotte in proporzione.
+e fisici, nonché il carico di lavoro e le condizioni di lavoro.
 Art.
 
 22
 
-Rimunerazione degli apprendisti e dei praticanti
+Determinazione individuale degli stipendi
 
-1 L'Ufficio del personale e dell'organizzazione fissa gli stipendi degli apprendisti e dei praticanti.
-2 II Governo stabilisce la rimunerazione nelle scuole quali le scuole di polizia e quelle delle professioni sanitarie.
+1 I servizi ristabiliscono di regola per il 1° gennaio lo stipendio dei loro collaboratori. Quest'ultimo si basa:
+
+a)
+
+su un'eventuale compensazione del rincaro;
+
+b)
+
+sulla prestazione e sul comportamento del collaboratore;
+
+c)
+
+sul livello di stipendio del collaboratore nel confronto interno ed esterno;
+
+d)
+
+sulla precedente evoluzione dello stipendio del collaboratore;
+
+e)
+
+sulle direttive finanziarie.
+
+2 Allo stipendio base dell'anno precedente viene dapprima aggiunta un'eventuale indennità di rincaro. In seguito lo
+
+stipendio può venire aumentato al massimo del dieci percento all'interno della classe di stipendio in considerazione dei
+criteri di cui al capoverso 1 lettere b-e.
+Art.
+
+23
+
+Riduzione dello stipendio
+
+Il servizio può ridurre la retribuzione, se le prestazioni sono insufficienti o se il comportamento non soddisfa.
+Art.
+
+24
+
+Premio di prestazione e spontaneo
+
+1 Il premio di prestazione viene versato in particolare per:
+
+a)
+
+attività che superano in misura importante i compiti secondo il mansionario o gli obiettivi prefissati;
+
+b)
+
+attività che richiedono un onere superiore alla media o un impegno particolare;
+
+c)
+
+lavori di progetto particolarmente impegnativi e coronati da successo;
+
+d)
+
+prestazioni costantemente molto buone.
+
+2 Il premio di prestazione ammonta almeno all'uno percento della massa salariale.
+3 Prestazioni o impegni particolari unici di singole persone o gruppi possono essere premiati con un premio spontaneo. Il
+
+Governo chiede al Gran Consiglio con il preventivo un relativo credito.
+4 Il premio spontaneo può essere utilizzato anche per il finanziamento di manifestazioni o eventi comuni.
+
+Art.
+
+25
+
+Tredicesima mensilità
+
+1 Qualora il rapporto di lavoro sia durato più di sei mesi o sia stato contratto per oltre sei mesi, viene versata una
+
+tredicesima mensilità in novembre ai collaboratori assunti con stipendio mensile e di regola in dicembre agli altri
+collaboratori.
+2 La tredicesima mensilità ammonta ad 1/12 dello stipendio percepito secondo l'articolo 22 nel relativo anno civile incluse
+
+le indennità di funzione secondo l'articolo 26.
+3 Il Governo può ridurre, revocare o sospendere la tredicesima mensilità, se le prestazioni sono insufficienti o se il
+
+comportamento non soddisfa.
+Art.
+
+26
+
+Indennità di funzione
+
+1 Se i compiti affidati a un collaboratore vengono notevolmente estesi dal punto di vista qualitativo, l'autorità di
+
+assunzione può concedere un'indennità di funzione, pari al massimo al dieci percento dello stipendio base mensile.
+2 In casi eccezionali l'autorità di assunzione può superare lo stipendio base per assicurarsi o conservare collaboratori
+
+particolarmente capaci.
+Art.
+
+27
+
+Prestazioni in caso di decesso
+
+1 In caso di decesso di un collaboratore viene versato per il mese in cui è avvenuto il decesso lo stipendio base incluse
+
+le indennità di funzione e le indennità sociali.
+2 I superstiti sostenuti finanziariamente dalla persona deceduta ricevono queste prestazioni per ulteriori tre mesi.
 
 2.
 Art.
 
-INDENNITà SOCIALI, FONDO DI PREVIDENZA PER IL PERSONALE
-23
+INDENNITÀ SOCIALI, FONDO DI PREVIDENZA PER IL PERSONALE
+28
 
-Assegni per i figli
+Assegno per i figli
 
-1 Gli assegni per i figli si conformano alla legge cantonale sugli assegni familiari 42 .
-
+L'assegno per i figli si conforma alla legge cantonale sugli assegni familiari.
 Art.
 
-24 43
+29
 
 Indennità sociale speciale
 
-1 L'indennità sociale speciale ammonta annualmente a 2 400 franchi e per principio viene versata ai collaboratori che
+1 L'indennità sociale speciale ammonta annualmente a 2 640 franchi e in linea di principio viene versata ai collaboratori
 
-hanno obblighi di assistenza finanziari.
-2 Il Governo:
-
-a)
-
-stabilisce nel singolo caso i collaboratori che ne hanno diritto;
-
-b)
-
-adegua periodicamente al rincaro l'indennità sociale speciale.
+che hanno obblighi finanziari di mantenimento.
+2 Il Governo può adeguare periodicamente al rincaro l'indennità sociale speciale.
 
 Art.
 
-25
+30
 
-Assegni per i lavoratori agricoli
+Assegni familiari per i lavoratori agricoli
 
-Gli assegni per i figli e le indennità per l'economia domestica per i lavoratori agricoli si conformano al diritto federale. Tali
-assegni dovranno comunque per lo meno raggiungere complessivamente gli importi di cui agli articoli 23 e 24.
-Art.
-
-26
-
-Fondo di previdenza per il personale
-
-1 I collaboratori possono essere soccorsi a carico del fondo di previdenza per il personale giusta il regolamento del
-
-Governo.
-2
-
-44 Eccedenze di premio ed eventuali rimborsi dell’assicurazione contro gli infortuni del personale confluiscono nel
-
-fondo di assistenza per il personale.
-
-3.
-
-INDENNITà SPECIALI, RIMBORSO SPESE
-
-Art.
-
-27 45
-
-Art.
-
-28 46
-
-Art.
-
-29 47
-
-Indennità per compiti e incombenze speciali
-
-Il Governo regola le indennità per compiti, incombenze e spese speciali che risultano dall’adempimento del lavoro, come
-il trasferimento in un altro posto di lavoro o in un posto di lavoro discosto, spese di sostentamento più elevate sul nuovo
-posto di lavoro o dispendiose preparazioni per attività di servizio al di fuori del tempo di lavoro.
-Art.
-
-30 48
-
-Prestazioni speciali
-
-1 Le prestazioni speciali quali il lavoro durante giorni festivi generali, domenicale, notturno, di picchetto, a turni nonché le
-
-ore straordinarie vengono compensati con tempo libero o in denaro.
-2 Il servizio di sabato può essere compensato con tempo libero o in denaro.
-
+Gli assegni per i figli e gli assegni per l'economia domestica per i lavoratori agricoli si conformano al diritto federale. Se
+l'importo totale di questi due assegni è inferiore, essi vengono aumentati fino a raggiungere gli importi previsti negli
+articoli 28 e 29.
 Art.
 
 31
 
-Rimborso spese
+Fondo di previdenza per il personale
 
-Le spese e gli esborsi dei collaboratori vengono rimborsati in caso di:
-a)
+1 Il Cantone tiene un fondo di previdenza per il personale.
+2 In caso di necessità i collaboratori possono essere sostenuti finanziariamente a carico del fondo. In casi motivati
 
-adempimento delle incombenze di servizio;
+possono anche essere concessi mutui con o senza interessi.
+3 Eccedenze di premio ed eventuali rimborsi dell'assicurazione contro gli infortuni del personale confluiscono nel fondo di
 
-b)
+previdenza per il personale.
 
-trasferimenti di servizio;
-
-c)
-
-locali d'ufficio installati in vani privati del collaboratore.
-
-4.
-
-RIMUNERAZIONE IN CASO DI INABILITà AL LAVORO
-
+3.
 Art.
 
-32 49
+INDENNITÀ SPECIALI E SPESE
+32
 
-Versamento dello stipendio durante il servizio militare, civile e di protezione civile
+Indennità per compiti e incombenze speciali
 
-1 Durante il servizio militare, civile e di protezione civile obbligatori viene corrisposto l'intero stipendio. Restano riservate
-
-le disposizioni speciali per il servizio attivo e la scuola reclute.
-2 In caso di disdetta del rapporto di lavoro può essere pretesa la parziale restituzione dello stipendio percepito durante il
-
-servizio militare ai fini di una promozione.
-3 Durante il periodo in cui un collaboratore è inabile al lavoro perché sta scontando una pena fuori del regolare servizio
-
-militare o civile, lo stipendio non viene versato.
-4 II Governo regola il versamento dello stipendio durante i servizi volontari ed il diritto all’indennità per perdita di
-
-guadagno.
+Vengono versate indennità per compiti, incombenze e spese speciali che risultano dall'adempimento del lavoro, come il
+trasferimento in un altro luogo di lavoro o in un luogo di lavoro discosto, spese di sostentamento più elevate nel nuovo
+luogo di lavoro o inconvenienti e adempimento di incarichi nel tempo libero.
 Art.
 
 33
 
+Indennizzo di prestazioni speciali
+
+Le prestazioni speciali quali il lavoro durante giorni festivi generali, il lavoro domenicale e notturno, il servizio di picchetto,
+il servizio di presenza e a turni, nonché le ore supplementari vengono compensate con tempo libero o in denaro.
+Art.
+
+34
+
+Spese
+
+Le spese e gli esborsi dei collaboratori vengono rimborsati in caso di
+a)
+
+adempimento di compiti di servizio;
+
+b)
+
+trasferimenti per motivi di servizio;
+
+c)
+
+locali e installazioni di lavoro in spazi privati dei collaboratori.
+
+4.
+
+RETRIBUZIONE IN CASO DI INABILITÀ AL LAVORO, PREVIDENZA PROFESSIONALE
+
+Art.
+
+35
+
+Versamento dello stipendio durante il servizio militare, civile e di protezione civile
+
+1 Durante il servizio militare, civile e di protezione civile obbligatori viene corrisposto l'intero stipendio. Sono fatte salve le
+
+disposizioni speciali per il servizio attivo e la scuola reclute.
+2 In caso di disdetta del rapporto di lavoro può essere pretesa la parziale restituzione dello stipendio corrisposto durante i
+
+servizi di avanzamento.
+3 Durante il periodo in cui un collaboratore è impedito al lavoro perché sta scontando una pena fuori dal regolare servizio
+
+militare, civile o di protezione civile, lo stipendio non viene versato.
+4 II Governo disciplina il versamento dello stipendio durante i servizi volontari ed il diritto all'indennità per perdita di
+
+guadagno.
+Art.
+
+36
+
 Versamento dello stipendio in caso di malattia
 
-50 Per la durata della comprovata inabilità al lavoro causa malattia di regola viene corrisposto l'intero stipendio fino a
-dodici mesi, se il rapporto di lavoro è durato più di tre mesi o se è stato contratto per più di tre mesi.
-1
+1 Per la durata della comprovata inabilità al lavoro causa malattia di regola lo stipendio viene corrisposto fino a 24 mesi,
 
-2 II Governo regola:
+se il rapporto di lavoro è durato più di tre mesi o se è stato contratto per più di tre mesi.
+2 Il Governo
 
 a)
 
-la graduazione del versamento secondo gli anni di servizio;
+può ridurre il versamento dello stipendio al 90 percento, dopo il dodicesimo mese di inabilità al lavoro;
 
 b)
 
-il versamento dello stipendio, trascorsi i dodici mesi;
+decide sul mantenimento dell'assicurazione d'indennità giornaliera di malattia interna o sulla stipulazione di
+un'assicurazione d'indennità giornaliera di malattia esterna e sulla ripartizione dei premi;
 
 c)
 
-il conguaglio di eventuali prestazioni assicurative con lo stipendio;
+disciplina il versamento dello stipendio durante i congedi per convalescenza;
 
 d)
 
-il versamento dello stipendio durante i congedi per convalescenza;
+disciplina il versamento dello stipendio in caso di inabilità al lavoro di cui il collaboratore ha colpa.
 
-e)
-
-il versamento dello stipendio in caso di inabilità al lavoro di cui il collaboratore ha colpa.
-
-f)
-
-... 51
+3 L'adesione all'assicurazione d'indennità giornaliera di malattia è obbligatoria.
 
 Art.
 
-33a 52
-
-Versamento dello stipendio in caso di infortunio professionale o non professionale
-
-1 Per la durata della comprovata inabilità al lavoro causa infortunio professionale o non professionale viene versato
-
-l’intero stipendio fino alla ripresa del lavoro o alla disdetta del rapporto di lavoro.
-2 Il Governo regola:
-
-a)
-
-il computo di prestazioni assicurative con lo stipendio;
-
-b)
-
-il versamento dello stipendio in caso di inabilità lavorativa di cui il collaboratore ha colpa;
-
-c)
-
-la ripartizione dei premi tra le parti contrattuali.
-
-Art.
-
-34 53
-
-Versamento dello stipendio in caso di gravidanza e dopo il parto
-
-1 A partire dal sesto mese di gravidanza viene concesso un congedo pagato di otto settimane. In simili casi la
-
-collaboratrice può disdire il rapporto di lavoro per la fine del congedo pagato, rispettando tuttavia il termine di disdetta.
-2 Se dopo il parto il lavoro viene ripreso senza che il rapporto di lavoro sia stato disdetto e se questo dura ancora almeno
-
-dieci mesi, il congedo pagato dura quattordici settimane.
-
-5.
-
-... 54
-
-Art.
-
-35 55
-
-Art.
-
-36 56
-
-6.
-Art.
-
-ALTRI DIRITTI
 37
 
-Vacanze
+Versamento dello stipendio in caso di infortunio professionale e non professionale
 
-1 Il diritto a vacanze comporta annualmente:
+1 Per la durata della comprovata inabilità al lavoro causa infortunio professionale o non professionale viene corrisposto
+
+l'intero stipendio fino alla ripresa del lavoro o alla disdetta del rapporto di lavoro.
+2 Il Governo disciplina
 
 a)
 
-fino al 49° anno di età
-
-4 settimane;
+il computo di prestazioni assicurative sullo stipendio;
 
 b)
 
-dal 50° al 59° anno di età
+il versamento dello stipendio durante il periodo di inabilità al lavoro di cui il collaboratore ha colpa;
 
 c)
 
-a partire dal 60° anno di età
-
-5 settimane;
-6 settimane.
-
-2 Fa stato l'anno civile durante il quale si compiono gli anni.
-3 II diritto a vacanze degli insegnanti della Scuola cantonale grigione e della Scuola femminile grigione si conforma alla
-
-durata dell'anno scolastico e alle esigenze di lavoro.
-4 II Governo regola:
-
-a)
-
-il diritto a vacanze del personale insegnante, dei collaboratori adolescenti e degli ausiliari;
-
-b)
-
-la compensazione di giorni di malattia e di infortunio durante le vacanze;
-
-c)
-
-la riduzione causa assenza dal servizio;
-
-d)
-
-il trasferimento all'anno civile successivo;
-
-e)
-
-il compenso finanziario.
-
-Art.
-
-37a 57
-
-Collaboratori in servizio da tanti anni: congedo, omaggio, regalo di commiato
-
-1 A partire dal 10° anno viene concesso un congedo pagato ogni cinque anni. Questo ammonta per 10, 15 e 20 anni di
-
-servizio a due settimane e a partire dal 25° anno di servizio a quattro settimane.
-2 Se per motivi aziendali non è possibile fare uso del congedo, esso può essere interamente o parzialmente retribuito
-
-sotto forma di supplemento. Un giorno di congedo di cui il collaboratore non ha fatto uso corrisponde ad un ventesimo
-dello stipendio mensile base inclusi i supplementi di funzione giusta l’articolo 19. Non sono compresi i supplementi in
-riconoscimento di prestazioni particolari.
-3 Il Governo
-
-a)
-
-regola l’omaggio a collaboratori in servizio da tanti anni;
-
-b)
-
-fissa i limiti per la consegna di un regalo di commiato.
+la ripartizione dei premi tra le parti contraenti.
 
 Art.
 
 38
 
-Congedi
+Versamento dello stipendio durante la gravidanza e dopo il parto
 
-1 I dipartimenti hanno la facoltà di concedere, dopo aver consultato l'Ufficio del personale e dell'organizzazione, congedi
+1 Durante il periodo in cui il Cantone riceve un'indennità in caso di maternità secondo la legge federale, il versamento
 
-pagati fino a una settimana. Per i congedi pagati più lunghi è competente il Governo.
-2 Il Governo decide in quali casi vengono concessi congedi pagati, ad esempio per feste in famiglia, decessi,
+dello stipendio ammonta al 90 percento.
+2 Durante le due settimane prima del termine previsto per il parto, la collaboratrice può beneficiare di un congedo di
 
-cambiamento di domicilio.
-3
-
-58 Il Governo regola l’autorizzazione di congedi non pagati.
-
+gravidanza pagato.
 Art.
 
-39 59
+39
 
-Attestato di lavoro
+Previdenza professionale
 
-1 Il collaboratore può pretendere in ogni momento dal superiore un certificato attestante il genere e la durata del rapporto
+1 L'assicurazione contro le conseguenze economiche della vecchiaia, dell'invalidità e della morte si conforma alle
 
-di lavoro, come pure la prestazione e il comportamento in servizio.
-2 Se il collaboratore lo chiede, le indicazioni si devono limitare al genere e alla durata del rapporto di lavoro.
+disposizioni della legge sulla Cassa cantonale pensioni. I collaboratori sono obbligati ad aderire alla Cassa cantonale
+pensioni, se la legge lo prevede.
+2 I contributi alla Cassa pensioni vengono ripartiti tra i collaboratori e il Cantone. Il Cantone si assume almeno la metà dei
 
+contributi fino al compimento del 40° anno di età, dopo il compimento del 40° anno di età esso si assume più della metà
+di essi in percentuale crescente.
 Art.
 
 40
 
-Visione dei dati personali
+Indennità di partenza
 
-Il diritto di prendere visione dei dati personali si conforma alle disposizioni cantonali sulla tutela dei dati. 60
-IV.
+L'indennità di partenza ai collaboratori che non sono assicurati presso la Cassa cantonale pensioni per via del loro basso
+reddito ammonta ad almeno due e al massimo a otto stipendi mensili.
+
+5.
 Art.
-1
 
-Doveri dei collaboratori
+ALTRI DIRITTI
 41
 
-Introduzione del collaboratore
+Vacanze
 
-61 II servizio deve introdurre concretamente il nuovo collaboratore nei suoi diritti e doveri, come pure nei suoi compiti.
+1 Il diritto a vacanze ammonta annualmente a
 
-2 Dove ciò appare opportuno, i compiti devono essere fissati per iscritto.
+a)
+
+fino al 49° anno di età
+
+quattro settimane
+
+b)
+
+dal 50° al 59° anno di età
+
+cinque settimane
+
+c)
+
+a partire dal 60° anno di età
+
+sei settimane
+
+2 È determinante l'anno civile nel quale si compiono gli anni.
+3 Il diritto a vacanze degli insegnanti nelle scuole che sottostanno a questo diritto si conforma alla durata dell'anno
+
+scolastico e alle esigenze di lavoro.
+4 I giovani collaboratori hanno diritto a cinque settimane di vacanza all'anno fino all'anno civile compreso nel quale essi
+
+compiono 20 anni.
+5 Gli apprendisti hanno diritto a cinque settimane di vacanza all'anno fino alla fine del periodo di formazione.
 
 Art.
 
 42
 
-Obblighi generali di servizio
+Congedo per anzianità di servizio, omaggio, regalo di commiato
 
-1 II collaboratore deve comportarsi in modo corretto.
-2 Il collaboratore è tenuto a svolgere personalmente i propri compiti. Egli deve tutelare gli interessi della collettività
+1 A partire dal 10° anno di servizio viene concesso un congedo pagato ogni cinque anni. Questo ammonta per 10, 15 e
 
-adempiendo i propri compiti in modo regolare, coscienzioso, razionale e di propria iniziativa.
-3 L'orario di lavoro prescritto deve essere usato per l'adempimento dei compiti di servizio. II collaboratore è tenuto a fare
+20 anni di servizio a due settimane e a partire dal 25° anno di servizio a quattro settimane.
+2 Se per motivi aziendali non è possibile usufruire del congedo, esso può venire interamente o parzialmente retribuito
 
-straordinari se i servizio lo richiede.
+sotto forma di indennità. Un giorno di congedo di cui il collaboratore non ha fatto uso corrisponde ad un ventesimo dello
+stipendio base mensile incluse le indennità di funzione secondo l'articolo 26.
+3 I collaboratori in servizio da tanti anni ricevono un omaggio e al momento della partenza un regalo di commiato.
+
 Art.
 
 43
 
-Orario di lavoro
+Congedi
 
-1 L'orario di lavoro settimanale ammonta a una media annua di 42 ore. Tale orario viene raggiunto con un lavoro
+1 I Dipartimenti hanno la facoltà di concedere, su proposta del servizio e dopo aver sentito l'Ufficio del personale e
 
-settimanale di 43 ore e cinque giorni liberi. Sono considerati giorni liberi il 2 gennaio, la mattina del 24 dicembre e il 31
-dicembre. Se questi giorni cadono su un giorno in cui non si lavora, il Governo ne fissa la compensazione. I rimanenti
-2½ giorni vengono decisi dal collaboratore d'accordo con il superiore.
-2 Il Governo può consentire ai servizi di decidere una regolamentazione diversa, se il servizio lo richiede oppure il lavoro
+dell'organizzazione, congedi pagati fino a una settimana. Per congedi pagati più lunghi è competente il Governo.
+2 Per eventi, come feste in famiglia, decessi, cambiamenti di abitazione, manifestazioni sportive e culturali, vengono
 
-in tal modo può essere organizzato più razionalmente.
-3 L'orario settimanale di lavoro dei collaboratori operanti nell'agricoltura viene fissato dal Governo.
-4 II numero delle lezioni nelle scuole cantonali viene fissato nelle relative ordinanze.
+concessi congedi brevi pagati.
+3 I servizi decidono sulla concessione di congedi non pagati in considerazione delle esigenze aziendali e individuali.
 
-5 Il Governo:
-
-a)
-
-regola le modalità dell'orario di lavoro;
-
-b)
-
-fissa i giorni festivi e i giorni liberi;
-
-c)
-
-62 emana norme per la prestazione di ore straordinarie, per il lavoro notturno, di sabato, di domenica, di picchetto e
-
-a turni, nonché per il lavoro durante giorni festivi generali;
-63 in caso di tensione sulle finanze cantonali può ridurre di due giorni la durata annua di lavoro e rispettivamente
-
-d)
-
-decurtare il salario.
 Art.
 
 44
 
-Supplenze
+Certificato di lavoro
 
-I collaboratori sono tenuti ad assumere supplenze. Ad essi possono essere demandati anche lavori pretendibili che non
-rientrano nella loro particolare sfera di attività.
+1 I collaboratori possono richiedere in ogni momento un certificato attestante il genere e la durata del rapporto di lavoro,
+
+come pure la prestazione e il comportamento in servizio.
+2 Se il collaboratore lo richiede, le indicazioni devono limitarsi al genere e alla durata del rapporto di lavoro.
+
 Art.
 
 45
 
-Obbligo di segretezza, edizione di atti, testimonianza dinanzi ai tribunali, informazione dei
-massmedia
+Restrizioni del diritto di sciopero
 
-1 Il collaboratore è tenuto a mantenere il segreto sugli affari d'ufficio nei confronti di terzi. Gli atti di servizio non possono
-
-essere resi accessibili a terzi.
-2
-
-64 L'obbligo alla segretezza sussiste anche dopo la cessazione del rapporto di lavoro.
-
-3 Il Governo regola l'informazione dei massmedia, la competenza per sciogliere dal segreto d'ufficio per l'edizione degli
-
-atti e per la testimonianza dinanzi ai tribunali.
+Il diritto di sciopero è soppresso se con lo sciopero vengono compromesse prestazioni di servizio indispensabili per la
+vita, la salute e la sicurezza della popolazione oppure se compiti di sicurezza fondamentali non vengono adempiuti o non
+vengono adempiuti per tempo.
 Art.
 
 46
 
-Ricusa
+Protezione della personalità, della salute e della sicurezza
 
-1 Il collaboratore deve eccepirsi in affari propri, ai quali egli ha un interesse privato diretto.
-2 L'obbligo di ricusa sussiste anche per affari:
-
-a)
-
-del coniuge;
-
-b)
-
-dei parenti e affini in linea diretta;
-
-e)
-
-dei fratelli e delle sorelle nonché dei rispettivi coniugi.
-
-3
-
-65 In casi motivati l‘istanza di nomina può disporre la ricusa di altre persone.
-
+Il Cantone rispetta e protegge la personalità dei collaboratori. Esso promuove la salute e la sicurezza dei collaboratori sul
+posto di lavoro.
 Art.
 
-47 66
+47
 
+Assistenza giudiziaria
+
+1 Il Cantone protegge i collaboratori da attacchi e pretese ingiustificate che si presentano in relazione alle loro attività di
+
+servizio.
+2 Il Governo disciplina l'assunzione delle spese risultanti.
+
+IV.
 Art.
 
+Obblighi dei collaboratori
 48
 
-1
+Obblighi generali di servizio
 
-Divieto di accettare regali
+1 I collaboratori devono tutelare gli interessi pubblici. Essi devono astenersi da qualsiasi azione che comprometta questi
 
-67 È vietato al collaboratore chiedere, accettare o farsi promettere per sé o per altri regali o altri vantaggi in relazione
+ultimi.
 
-all'esercizio delle sue funzioni. Fanno eccezione i regali di scarso valore.
-2 Le condizioni privilegiate che le organizzazioni professionali concordano a favore dei propri soci non sono considerati
+2 Se risulta necessario dal punto di vista aziendale, i collaboratori sono tenuti a prestare ore supplementari e ad
 
-regali o vantaggi ai sensi del capoverso 1.
+assumere supplenze. Possono venire loro affidati anche lavori esigibili che non rientrano nella loro particolare sfera di
+attività. fIn casi eccezionali può venire assegnato anche un luogo di lavoro diverso.
 Art.
 
-49 68
+49
 
-Domicilio, appartamento di servizio
+Orario di lavoro
 
-1 I collaboratori possono scegliere liberamente il loro domicilio.
-2 Se l’attività lo richiede, l’istanza di nomina può obbligare i collaboratori
+1 In caso di impiego al 100 percento, nella media annua l'orario di lavoro settimanale ammonta a 42 ore. L'orario di
 
-a)
+lavoro annuo dovuto viene raggiunto lavorando in media 43 ore alla settimana e prendendo in cambio cinque giorni liberi
+all'anno.
+2 I servizi possono adottare una regolamentazione diversa, se risulta necessario dal punto di vista aziendale oppure se in
 
-a eleggere il proprio domicilio in una determinata località o in una determinata zona;
-
-b)
-
-ad occupare un appartamento di servizio.
+tal modo il lavoro può essere organizzato in modo migliore e con maggiore orientamento alla clientela.
+3 L'orario di lavoro per i collaboratori del settore agricolo viene fissato dal Governo.
+4 L'orario di lavoro e il numero di lezioni nelle scuole cantonali vengono fissati nei relativi atti normativi.
+5 Il Governo disciplina le modalità dell'orario di lavoro e fissa i giorni festivi, nonché i giorni non lavorativi.
 
 Art.
 
 50
 
-Abiti di servizio
+Obbligo di segretezza, edizione di atti, testimonianza dinanzi ai tribunali, informazione dei
+massmedia
 
-Il Governo stabilisce le norme sulla consegna gratuita e sull'uso degli abiti di servizio e protettivi.
+1 I collaboratori sono tenuti a serbare il segreto nei confronti di terzi sugli affari di servizio che per loro natura o in virtù di
+
+una norma speciale sono confidenziali.
+2 L'obbligo di segretezza sussiste anche dopo la cessazione del rapporto di lavoro.
+3 Il Governo disciplina la competenza per la liberazione dall'obbligo di segretezza, per l'edizione di atti, per la
+
+testimonianza dinanzi ai tribunali e per l'informazione dei massmedia.
 Art.
 
 51
 
-Controllo sanitario
+Ricusa
 
-L'Ufficio del personale e dell'organizzazione su incarico dell'autorità competente può disporre misure per la salvaguardia
-della salute e visite da parte del medico di fiducia.
+1 I collaboratori devono ricusarsi se
+
+a)
+
+essi stessi;
+
+b)
+
+il coniuge;
+
+c)
+
+il partner registrato;
+
+d)
+
+una persona con la quale vivono in una convivenza di fatto;
+
+e)
+
+o un loro parente e affine fino al quarto grado
+
+hanno un interesse personale diretto alla pratica.
+2 In casi motivati l'autorità di assunzione può estendere l'obbligo di ricusa.
 
 Art.
 
 52
 
-Uso dei veicoli a motore privati per trasferte di servizio
+Divieto di accettare regali
 
-Il collaboratore può essere obbligato a usare contro indennizzo il proprio veicolo a motore privato per trasferte di servizio.
+1 I collaboratori non possono chiedere, accettare o farsi promettere per sé o per altri regali o altri vantaggi in relazione
+
+all'esercizio delle proprie attività di servizio. È fatta salva l'accettazione di regali di poco valore.
+2 Le condizioni privilegiate che le organizzazioni professionali concordano a favore dei propri soci non sono considerati
+
+regali o altri vantaggi ai sensi del capoverso 1.
+Art.
+
+53
+
+Domicilio, abitazione di servizio
+
+1 I collaboratori sono liberi di scegliere il proprio domicilio.
+2 Se compiti di servizio lo richiedono, l'autorità di assunzione può obbligare i collaboratori a
+
+a)
+
+eleggere il proprio domicilio in una determinata località o in una determinata zona;
+
+b)
+
+occupare un'abitazione di servizio.
+
+Art.
+
+54
+
+Abiti di servizio e protettivi
+
+I Dipartimenti disciplinano l'uso e la consegna gratuita degli abiti di servizio e protettivi.
+Art.
+
+55
+
+Uso di veicoli a motore privati per trasferte di servizio
+
+I collaboratori possono essere obbligati ad usare dietro indennizzo i propri veicoli a motore privati per trasferte di
+servizio.
 V.
-
-... 69
-
-Art.
-
-53 70
-
-Art.
-
-54 71
-
-Art.
-
-55 72
-
-Art.
-
-56 73
-
-Art.
-
-57 74
-
-VI.
 
 Altre disposizioni
 
 Art.
 
-58
+56
 
 Prestazioni in natura
 
-Il Governo regola il conguaglio delle prestazioni in natura quali spese di vitto, alloggio e di lavanderia.
+Il Governo regola la compensazione delle prestazioni in natura, quali spese di vitto, alloggio e di lavanderia.
 Art.
-1
 
-59
+57
 
-Altri uffici pubblici e occupazioni accessorie
+Altre cariche pubbliche e attività accessorie
 
-75 Il Dipartimento può autorizzare un collaboratore a occupare un altro ufficio pubblico o a svolgere un'attività
+1 I collaboratori possono ricoprire altre cariche pubbliche o esercitare attività accessorie, purché siano compatibili con la
 
-accessoria, purché siano compatibili con la sua posizione di servizio e non pregiudichino i suoi compiti di servizio.
-2 Il Governo stabilisce:
+loro funzione di servizio e non compromettano i loro compiti di servizio.
+2 Il Governo stabilisce
 
 a)
 
-gli altri uffici pubblici e le occupazioni accessorie soggetti all'obbligo di autorizzazione;
+le cariche pubbliche e le attività accessorie soggette ad autorizzazione;
 
 b)
 
@@ -1156,373 +890,170 @@ il tempo che può essere sottratto all'orario di lavoro;
 
 c)
 
-la consegna di tasse e indennità.
+il versamento di tasse e indennità.
 
+3 L'autorità di rilascio dell'autorizzazione è il Dipartimento.
+
+Art.
+
+58
+
+Incompatibilità di cariche
+
+1 I collaboratori non possono fare parte contemporaneamente dell'Assemblea federale, del Gran Consiglio, del Governo,
+
+dei Tribunali cantonali o del Consiglio di Banca. Fanno eccezione i collaboratori con un volume di impiego totale presso il
+Cantone di al massimo il 40 percento.
+2 Se un collaboratore con un volume di impiego superiore viene nominato in una di queste autorità, il volume di impiego
+
+deve essere ridotto di conseguenza. Se per motivi aziendali ciò non è possibile, il rapporto di lavoro deve essere disdetto
+entro sei mesi dalla nomina.
+Art.
+
+59
+
+Ufficio specializzato e di consulenza
+
+1 L'Ufficio del personale e dell'organizzazione è l'ufficio specializzato e di consulenza per questioni relative al personale e
+
+all'organizzazione. Esso sostiene il Governo e l'Amministrazione nell'attuazione della politica del personale e
+nell'applicazione unitaria del diritto del personale.
+2 L'Ufficio del personale e dell'organizzazione collabora direttamente con tutti i rami dell'Amministrazione. Esso prepara i
+
+contratti, le disposizioni e le decisioni in materia di diritto del personale, qualora il Governo non disponga altrimenti. Esso
+esamina la conformità delle decisioni previste agli atti normativi sul personale e alla prassi e può emanare direttive
+specifiche nell'ambito della sua sfera di attività.
 Art.
 
 60
 
-Formazione e perfezionamento professionali
+Elaborazione dei dati
 
-1 La formazione e il perfezionamento professionali dei collaboratori e degli apprendisti vengono promossi.
-2 Il Governo regola:
+1 I servizi incaricati dell'attuazione della legge sono autorizzati a elaborare i dati personali necessari per il rapporto di
 
-a)
+lavoro.
+2 I servizi competenti possono trasmettere dati personali a terzi soltanto se esiste una relativa base legale o la persona
 
-l'obbligo di autorizzazione,
-
-b)
-
-l'assunzione delle spese,
-
-e)
-
-il tempo che può essere sottratto all'orario di lavoro.
-
+interessata ha dato il suo consenso scritto alla trasmissione dei dati.
 Art.
 
 61
 
-Valutazione delle prestazioni e del comportamento
+Commissione del personale
+1. Compiti
 
-Le prestazioni e il comportamento del collaboratore devono essere valutati periodicamente tenendo conto delle basi
-organizzative disponibili.
+1 La Commissione del personale funge da interlocutrice e organo consultivo del Governo in affari del personale.
+2 Ad essa vengono sottoposti importanti affari del personale, quali modifiche della legge sul personale e dell'ordinanza
+
+sul personale, nonché la determinazione dell'indennità di rincaro.
 Art.
 
 62
 
-Proposte
-
-1 Le proposte dei collaboratori per incrementare la razionalità del lavoro, l'organizzazione, la sicurezza e la
-
-collaborazione possono essere premiate.
-2 Il Governo emana un regolamento su simili proposte.
-
-Art.
-
-62a 76
-
-Cassa pensioni, suddivisione dei contributi
-
-I contributi alla Cassa pensioni vengono suddivisi tra collaboratori e Cantone come segue:
-Età sec. LPP
-
-Contrib. tot.
-
-Collaboratori
-
-Cantone
-
-U/D
-
-%
-
-%
-
-%
-
-18-24
-
-2.5
-
-1.25
-
-1.25
-
-25-29
-
-13.0
-
-5.50
-
-6.50
-
-30-34
-
-15.0
-
-7.50
-
-7.50
-
-35-39
-
-17.0
-
-8.50
-
-8.50
-
-40-44
-
-19.0
-
-9.00
-
-10.00
-
-45-49
-
-21.0
-
-9.50
-
-11.50
-
-50-54
-
-23.0
-
-9.75
-
-13.25
-
-55-65
-
-25.0
-
-10.00
-
-15.00
-
-Art.
-
-63
-
-Messa a punto di decisioni inerenti al diritto sul personale
-
-Le disposizioni e decisioni relative al diritto sul personale vengono allestite dall'Ufficio del personale e
-dell'organizzazione, a meno che il Governo non disponga diversamente. L'Ufficio esamina la conformità delle proposte
-agli atti legislativi sul personale e alla prassi.
-Art.
-
-64
-
-Elaborazione di dati
-
-I servizi incaricati dell'amministrazione del personale sono autorizzati a rilevare ed elaborare dati personali.
-Art.
-
-65
-
-Commissione del personale
-l. Compiti
-
-1 La Commissione del personale funge da interlocutore e organo consulente del Governo in affari del personale.
-2 Ad essa vengono sottoposti importanti affari del personale quali:
-
-a)
-
-modifiche dell'ordinanza sul personale e delle relative disposizioni esecutive 77 ;
-
-b)
-
-determinazione dell'indennità di rincaro.
-
-Art.
-
-66
-
 2. Composizione e nomina
 
 1 La Commissione del personale si compone di undici membri e di dieci supplenti.
-2 Il capo del Dipartimento delle finanze funge da presidente. Il Governo nomina gli altri membri, i supplenti e l'attuario.
-3 Le associazioni del personale hanno il diritto di proporre in modo vincolante la nomina di sei membri e sei supplenti. Se
+2 Il direttore del Dipartimento delle finanze detiene la presidenza. Il Governo nomina gli altri membri, i supplenti e
 
-non si riesce ad arrivare a un accordo sulla distribuzione dei seggi, il Governo decide in modo definitivo.
-4 Il presidente può invitare rappresentanti delle associazioni del personale a partecipare alle sedute in qualità di
+l'attuario.
+3 Le associazioni del personale hanno un diritto di proposta vincolante per la nomina di sei membri e di sei supplenti. Se
 
-osservatori.
-Art.
+non si giunge ad un accordo sulla distribuzione dei seggi, il Governo decide in via definitiva.
 
-67
+4 Le associazioni del personale possono essere invitate a partecipare alle sedute in qualità di osservatrici.
 
-Cerimonie di lutto
+VI.
 
-Il Governo emana un regolamento protocollare per cerimonie di lutto. 78
-VII.
-
-Diritti e doveri dei collaboratori in servizio parziale
-
-Art.
-
-68
-
-Campo di validità
-
-1 Per i collaboratori in servizio parziale fanno stato le disposizioni del presente capitolo, a meno che il Governo non
-
-disponga diversamente.
-2 Il Governo emana un'ordinanza per i collaboratori in servizio parziale. 79 3 L'ordinanza:
-
-a)
-
-designa i collaboratori in servizio parziale;
-
-b)
-
-designa l'autorità di nomina, se questa non è stabilita a norma di legge;
-
-c)
-
-regola la durata e lo scioglimento del rapporto di servizio;
-
-d)
-
-stabilisce l'indennità di lavoro in base all'articolo 69;
-
-e)
-
-regola il rimborso spese;
-
-f)
-
-stabilisce i particolari dell'indennità forfettaria, delle indennità fisse e delle quote parte delle tasse.
-
-Art.
-
-69 80
-
-Indennità di lavoro
-
-1 L'indennità di lavoro giornaliera ammonta a:
-
-Classe
-
-franchi
-
-1
-
-200.–
-
-2
-
-175.–
-
-3
-
-150.–
-
-4
-
-140.–
-
-5
-
-125.–
-
-2 Per compiti speciali il Governo può aumentare le indennità di cui al capoverso 1 fino a un massimo del 50 percento
-
-oppure introdurre gradi intermedi.
-3 Il Governo può adeguare periodicamente al rincaro detti importi.
-
-VIII.
+Competenze, protezione giuridica e procedura
 
 1.
-
-Competenza, tutela giuridica e procedura
 
 COMPETENZE
 
 Art.
 
-70
+63
 
-Competenze di nomina
+Competenze in materia di assunzione e di disdetta
 
-Riservate altre disposizioni, per le nomine sono competenti:
+1 Fatte salve altre disposizioni sono competenti per le assunzioni e le disdette:
+
 a)
 
-il Governo per i collaboratori a tempo pieno e parziale delle classi di stipendio da 21 a 28;
+il Governo per i capi servizio, i loro supplenti e i segretari di concetto;
 
 b)
 
-i capidipartimento e il Cancelliere per i collaboratori a tempo pieno e parziale delle classi di stipendio da 16 a 20 e
-per gli ausiliari a partire dalla classe di stipendio 16;
+i Dipartimenti e la Cancelleria dello Stato per gli altri collaboratori a partire dalla classe di stipendio 16;
 
 c)
 
-i capiservizio per i propri collaboratori delle classi di stipendio da 1 a 15;
+i servizi per i loro collaboratori nelle classi di stipendio da 1 a 15.
 
-d)
+2 Gli istituti cantonali autonomi possono stabilire le competenze in materia di assunzione e di disdetta in base ad altri
 
-81 i tribunali cantonali e la commissione amministrativa dell'Assicurazione fabbricati, della Cassa per i danni della
-
-natura, nonché quella dell'Istituto delle assicurazioni sociali ed il Consiglio scolastico del Centro di formazione in
-campo sanitario e sociale per i loro collaboratori giusta la lettera a;
-82 i presidenti dei tribunali, nonché la direzione dell'Assicurazione fabbricati e della Cassa per i danni della natura e
-
-e)
-
-la direzione dell’Istituto delle assicurazioni sociali, nonché la direzione del Centro di formazione in campo sanitario
-e sociale per i loro collaboratori giusta le lettere b e c.
+criteri.
 Art.
-1
 
-71
+64
 
 Altre competenze
-1. Per l'amministrazione
+1. Per l'Amministrazione
 
-83 Se la presente ordinanza o le relative disposizioni esecutive non stabiliscono diversamente, per le decisioni basate
+1 Se la presente legge o i relativi atti normativi esecutivi non stabiliscono diversamente, per le decisioni in materia di
 
-sul diritto concernente il personale sono considerate autorità competenti i dipartimenti e la Cancelleria dello Stato.
-2 Se l'autorità competente e l'Ufficio del personale e dell'organizzazione non riescono a mettersi d'accordo, decide il
+diritto del personale sono considerate autorità competenti i Dipartimenti o la Cancelleria dello Stato.
+2 Se l'autorità competente e l'Ufficio del personale e dell'organizzazione non giungono ad un accordo, il Governo decide
 
-Governo.
+in via definitiva.
 Art.
-1
 
-72 84
+65
 
-2. 85 Per i tribunali cantonali, l'Assicurazione fabbricati e la Cassa per i danni della natura,
-nonché l'Istituto delle assicurazioni sociali ed il Centro di formazione in campo sanitario e sociale
+2. Per gli istituti cantonali autonomi e i Tribunali cantonali
 
-86 I tribunali cantonali nonché la commissione amministrativa dell'Assicurazione fabbricati, della Cassa per i danni della
+1 Gli istituti cantonali autonomi e i Tribunali cantonali hanno le stesse competenze del Governo. Fanno eccezione le
 
-natura come pure quella dell'Istituto delle assicurazioni sociali ed il Consiglio del Centro di formazione in campo sanitario
-e sociale hanno nei confronti dei propri collaboratori le stesse competenze del Governo. Resta riservato l'articolo 63.
-87 Per i presidenti dei tribunali, nonché per la direzione dell'Assicurazione fabbricati e della Cassa per i danni della
-natura, come pure per la direzione dell'Istituto delle assicurazioni sociali, nonché per la direzione del Centro di
-formazione in campo sanitario e sociale fa stato per analogia l'articolo 71 capoverso 1.
-2
+disposizioni dell'articolo 4 capoverso 2, dell'articolo 20, dell'articolo 29 capoverso 2, dell'articolo 35 capoverso 4,
+dell'articolo 36 capoverso 2, dell'articolo 37 capoverso 2 e dell'articolo 73 capoverso 2.
+2 Gli istituti cantonali autonomi e i Tribunali cantonali stabiliscono le autorità competenti. Sono fatte salve disposizioni
 
-3 Se l'autorità competente e l'Ufficio del personale e dell'organizzazione non riescono a mettersi d'accordo sulla
+particolari contenute nelle leggi sull'organizzazione.
+3 Su richiesta l'Ufficio del personale e dell'organizzazione prepara dietro indennizzo i contratti, le disposizioni e le
 
-classificazione dei posti e delle funzioni ai sensi dell'articolo 16 capoversi 1 e 2, decide definitivamente:
+decisioni in materia di diritto del personale degli istituti cantonali autonomi e dei Tribunali cantonali ai sensi dell'articolo
+59 capoverso 2.
+4 La classificazione dei posti deve essere concordata con l'Ufficio del personale e dell'organizzazione. Se l'istituto o il
+
+Tribunale e l'Ufficio del personale e dell'organizzazione non giungono ad un accordo, decide in via definitiva:
 a)
 
-la Commissione di gestione del Gran Consiglio per i collaboratori dei
-
-tribunali cantonali;
-
-88 il Governo per i collaboratori dell'Assicurazione fabbricati, della Cassa per i danni della natura, nonché
+il Governo per gli istituti cantonali autonomi;
 
 b)
 
-dell'Istituto delle assicurazioni sociali e del Centro di formazione in campo sanitario e sociale.
+la Commissione designata dal Gran Consiglio per i Tribunali cantonali.
+
+5 Gli istituti cantonali autonomi possono emanare per i propri collaboratori le disposizioni esecutive della presente legge.
 
 2.
-
-TUTELA GIURIDICA
-
 Art.
 
-73 89
+PROTEZIONE GIURIDICA E PROCEDURA
+66
 
-Impugnabilità delle decisioni basate sul diritto concernente il personale
+Impugnabilità di decisioni in materia di diritto del personale
 
-1 Le decisioni dei dipartimenti, della Cancelleria dello Stato e dei servizi basate sul diritto concernente il personale
+1 Le decisioni dei Dipartimenti, della Cancelleria dello Stato e dei servizi in materia di diritto del personale possono
 
-possono essere impugnate con gravame di diritto amministrativo.
-2 Le decisioni dei servizi basate sul diritto concernente il personale possono essere fatte proseguire fino ai dipartimenti,
+essere impugnate con ricorso amministrativo.
+2 Le decisioni dei servizi in materia di diritto del personale possono essere impugnate dinanzi ai Dipartimenti, le decisioni
 
-le decisioni dei dipartimenti e della Cancelleria dello Stato basate sul diritto concernente il personale possono essere
-fatte proseguire fino al Governo.
-3 Contro decisioni su gravame dei dipartimenti è ammesso il gravame al Governo soltanto se è esclusa l’impugnazione
+dei Dipartimenti e della Cancelleria dello Stato in materia di diritto del personale dinanzi al Governo.
+3 Contro decisioni su ricorso dei Dipartimenti è ammesso il ricorso al Governo soltanto se è esclusa l'impugnazione
 
 dinanzi al Tribunale amministrativo.
-4 Con gravame al Tribunale amministrativo possono essere impugnate entro 20 giorni dalla comunicazione scritta
+4 Con ricorso al Tribunale amministrativo possono essere impugnate entro 30 giorni dalla comunicazione scritta:
 
 a)
 
@@ -1530,640 +1061,233 @@ disdette del rapporto di lavoro dopo il periodo di prova;
 
 b)
 
-riduzioni dello stipendio che superano una mensilità;
+riduzioni dello stipendio che superano una mensilità e altre pretese pecuniarie;
 
 c)
 
-pretese ai sensi della legge federale sulla parità dei sessi.
+pretese in base alla legge federale sulla parità dei sessi.
 
-5
+5 Per gli istituti cantonali autonomi si applica per analogia la procedura concernente l'impugnabilità di decisioni in materia
 
-90 Per i tribunali cantonali, l’Assicurazione fabbricati e la Cassa per i danni della natura, nonché per l’Istituto delle
+di diritto del personale, fatte salve disposizioni particolari contenute nelle leggi sull'organizzazione.
+6 Le decisioni di un Tribunale cantonale in materia di diritto del personale possono essere impugnate entro 30 giorni dalla
 
-assicurazioni sociali e per il Centro di formazione in campo sanitario e sociale fa stato per analogia la procedura
-concernente l’impugnabilità di decisioni basate sul diritto concernente il personale.
+comunicazione scritta dinanzi all'altro Tribunale cantonale, qualora il diritto cantonale del personale preveda
+l'impugnabilità.
 Art.
-
-74 91
-
-Sentenze giudiziarie
-
-1 Se il Tribunale amministrativo giudica ingiustificata una decisione basata sul diritto concernente il personale ai sensi
-
-dell’articolo 73 capoverso 4, esso emana un'apposita decisione di accertamento.
-2 Se il dipartimento o il Governo non modifica la decisione di disdetta del rapporto di lavoro, l'interessato ha diritto al
-
-risarcimento del danno subito.
-
-3.
-Art.
-
-PROCEDURA
-75 92
-
-Diritto di essere ascoltato
-
-1 Prima di prendere una decisione amministrativa o pregiudizievole a carico dell'interessato, questi deve avere la
-
-possibilità di pronunciarsi in merito per iscritto o a voce.
-2 Se nell’interesse pubblico è necessaria una decisione immediata, essa può essere presa provvisoriamente. L’audizione
-
-va recuperata il più presto possibile.
-3 Chi è colpito da una decisione, ha il diritto di prendere visione degli atti.
-
-Art.
-
-76
-
-Diritto di farsi rappresentare e all'assistenza giudiziaria gratuita
-
-1 Se viene introdotta una procedura a carico di un collaboratore, egli deve essere informato sul suo diritto di farsi
-
-rappresentare.
-2 Per l'assistenza giudiziaria gratuita nelle procedure di ricorso fanno stato per analogia le relative disposizioni della
-
-legge cantonale sul Tribunale amministrativo (LTA). 93
-Art.
-
-77
-
-Altre disposizioni procedurali
-
-Per il resto per la procedura e la tutela giuridica fanno stato per analogia le norme del Capitolo II (La procedura nelle
-pratiche amministrative) della legge sulla procedura nella pratiche amministrative e costituzionali (LPAC). 94
-IX.
-Art.
-
-Disposizioni transitorie e finali
-78
-
-Abrogazioni
-
-Con l'entrata in vigore della presente ordinanza vengono abrogate tutte le disposizioni del Gran Consiglio in
-contraddizione con la stessa, segnatamente l'ordinanza del 29 novembre 1951 sul rapporto di servizio dei collaboratori
-del Cantone dei Grigioni (ordinanza sul personale). 95
-Art.
-
-79 96
-
-Art.
-
-80 97
-
-Art.
-
-81 98
-
-Art.
-
-82
-
-Disposizioni esecutive
-
-Il Governo emana le necessarie disposizioni esecutive 99 .
-Art.
-
-83
-
-Entrata in vigore
-
-1 Il Governo dichiara in vigore la presente ordinanza 100 .
-2 Il Gran Consiglio ha inoltre deciso la presente disposizione transitoria:
-
-Per le disposizioni riprese immutate dalla revisione parziale del 30 settembre 1987 concernenti l'orario di lavoro, il
-sistema di retribuzione, la tredicesima mensilità e l'indennità dei collaboratori in servizio parziale, il termine d'attesa di
-due anni di cui all'articolo 3 capoverso 1 cifra 2 della Costituzione cantonale 101 ha iniziato a decorrere il 1o gennaio
-1988 e termina pertanto, malgrado la presente revisione totale, il 31 dicembre 1989.
-Disposizioni finali della modifica dell'ordinanza sul personale del 29 settembre 1994 102
-
-X.
-Art.
-
-84
-
-Garanzia della retribuzione precedente
-
-Se con il nuovo sistema di retribuzione il posto di un collaboratore viene classificato più in basso, la retribuzione
-precedente è garantita per quanto riguarda l'importo.
-Art.
-
-85
-
-Adeguamento del diritto precedente
-
-Vengono modificati i seguenti atti legislativi:
-Ordinanza sulla Cassa cantonale pensioni dei Grigioni: 103
-
-1.
-
-Articolo 22
-Lo stipendio massimo assicurabile corrisponde allo stipendio base della 25a classe, scatto per anzianità di servizio 18,
-ridotto della deduzione di coordinamento.
-Decreto del Gran Consiglio del 24 maggio 1965 concernente gli stipendi dei consiglieri di Stato: 104
-
-2.
-
-Numero 1
-Lo stipendio base annuo dei consiglieri di Stato ammonta al 118 percento del massimo della classe di stipendio più alta,
-inclusa la tredicesima mensilità giusta l'ordinanza sul personale.
-3.
-
-Ordinanza concernente lo stipendio dei presidenti e dei giudici del Tribunale cantonale e del Tribunale
-amministrativo: 105
-Articolo 1
-
-Lo stipendio base annuo del presidente del Tribunale cantonale e del presidente del Tribunale amministrativo ammonta
-al 107 percento, quello del vicepresidente del Tribunale cantonale al 102 percento del massimo della classe di
-stipendio più alta, inclusa la tredicesima mensilità giusta l'ordinanza sul personale. Agli stipendi base vigenti si
-aggiungono le medesime indennità sociali come per il personale cantonale.
-Art.
-
-86 106
-
-Disposizione transitoria per l'indennità sociale speciale
-
-Per i collaboratori che in seguito alla presente revisione non hanno più alcun diritto all'indennità sociale speciale, questa
-deve essere gradualmente stralciata entro il 31 dicembre 1996.
-XI.
-Art.
-
-Disposizioni finali della modifica dell'ordinanza sul personale del 29 marzo 2000 107
-87 108
-
-Abrogazione del diritto precedente
-
-Viene abrogato il seguente atto normativo:
-Ordinanza sull’assicurazione del personale grigionese dello Stato del 24 novembre 1983.
-Art.
-
-88 109 Disposizioni transitorie
-1. Congedo per collaborazione pluriennale
-
-I collaboratori che nell’anno dell’entrata in vigore di questa revisione parziale hanno più di 10 ma meno di 15 anni di
-servizio e quindi si trovano in un anno intermedio, ricevono un congedo pagato proporzionale. Questo ammonta a due
-giorni per ogni anno prima del 15° anno di servizio compiuto oppure prima del pensionamento per anzianità.
-Art.
-
-89 110
-
-2. Indennità per luogo di servizio
-
-1 Ai collaboratori che per via del luogo di lavoro hanno spese di sostentamento straordinariamente elevate, il Governo
-
-può concedere un’indennità per luogo di servizio.
-2 L’indennità per luogo di servizio viene abrogata con il 1° gennaio 2004. Il Governo disciplina il graduale
-
-smantellamento.
-Art.
-
-90 111
-
-Articolo sperimentale per nuovi modelli di gestione dell’amministrazione
-
-Per la sperimentazione limitata nel tempo di nuovi modelli di gestione dell’amministrazione (progetti pilota) il Governo
-può decidere deroghe alle disposizioni dell’ordinanza sul personale per singoli servizi e singole aziende sovvenzionate.
-Note finali
-1
-
-Testo giusta DGC del 29 mar. 2000; M del 14 dic. 1999, 412; PGC 1999/2000, 939
-
-2
-
-M del 29 mag. 1989, 75; PGC 1989/90, 397
-
-3
-
-CSC 110.100
-
-4
-
-Testo giusta DGC del 29 set. 1994; M del 13 giu. 1994, 315; PGC 1994/95, 424
-
-5
-
-Introduzione giusta DGC del 29 set. 1994; M del 13 giu. 1994, 315; PGC 1994/95, 424
-
-6
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-7
-
-Introduzione giusta DGC del 29 mag. 2002; M del 5 feb. 2002, 57; PGC 2002/2003, 116
-
-8
-
-CSC 170.410
-
-9
-
-RS 220
-
-10
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-11
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-12
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-13
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-14
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-15
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-16
-
-Abrogazione giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-17
-
-Abrogazione giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-18
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-19
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-20
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-21
-
-Introduzione giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-22
-
-Introduzione giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-23
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-24
-
-Testo giusta DGC del 26 mag. 1993; M del 23 feb. 1993, 69; PGC 1993194, 82
-
-25
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-26
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-27
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-28
-
-Testo giusta DGC del 29 set. 1994; vedi nota all'art. 1
-
-29
-
-Testo giusta DGC del 29 set. 1994; vedi nota all'art. 1
-
-30
-
-Testo giusta DGC del 29 set. 1994; vedi nota all'art. 1
-
-31
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-32
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-33
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-34
-
-Abrogazione giusta DGC del 29 set. 2000; vedi nota al titolo
-
-35
-
-Testo giusta DGC del 29 set. 1994; vedi nota all'art. 1
-
-36
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-37
-
-Testo art. 15 cpv. 2 e 3 nonché 18, abrogazione art. 17 cpv. 3 e aggiunta art. 18a giusta DGC del 29 set. 1994; vedi nota
-3 all'art. 1
-
-38
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-39
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-40
-
-Testo risp. abrogazione giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-41
-
-Introduzione giusta DGC del 29 mar. 2000;
-
-42
-
-CSC 548.100
-
-43
-
-Testo art. 24 e 28 giusta DGC del 29 set. 1994; vedi nota 3 all'art. 1
-
-44
-
-Introduzione giusta DGC del 29 mar. 2000, vedi nota al titolo
-
-45
-
-Abrogazione giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-46
-
-Abrogazione giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-47
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-48
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-49
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-50
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-51
-
-Abrogazione giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-52
-
-Introduzione giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-53
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-54
-
-Abrogazione giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-55
-
-Abrogazione giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-56
-
-Abrogazione giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-57
-
-Introduzione giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-58
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-59
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-60
-
-Non pubblicate nella AGS
-
-61
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-62
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-63
-
-Testo giusta DGC del 30 nov. 1999; M vedi Preventivo 2000, pag. A83; PGC 1999/2000, 604
-
-64
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-65
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-66
-
-Abrogazione giusta DGC del 29 mar. 2000; vedi nota al titolo
 
 67
 
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
+Decisioni giudiziarie
+
+Se il Tribunale amministrativo giudica ingiustificata una decisione in materia di diritto del personale secondo l'articolo 66
+capoverso 4 lettere a e b, esso emana una relativa decisione di accertamento.
+Art.
 
 68
 
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
+Procedura in caso di decisione immediata
+
+Se nell'interesse pubblico è necessaria una decisione immediata, essa può essere presa provvisoriamente. La
+concessione del diritto di essere sentito deve essere recuperata il più presto possibile.
+VII.
+
+Diritti e doveri dei collaboratori a titolo accessorio
+
+Art.
 
 69
 
-Abrogazione giusta DGC del 29 mar. 2000; vedi nota al titolo
+Campo d'applicazione
+
+1 Per i collaboratori a titolo accessorio si applicano le disposizioni della presente sezione, qualora la legge o gli atti
+
+normativi esecutivi non prevedano diversamente e il Governo non disponga altrimenti.
+2 Il Governo emana un'ordinanza per i collaboratori a titolo accessorio.
+3 L'ordinanza
+
+a)
+
+disciplina il campo d'applicazione e la natura giuridica dei rapporti di servizio;
+
+b)
+
+designa l'autorità di nomina, se questa non è stabilita a norma di legge;
+
+c)
+
+disciplina la durata e lo scioglimento dei rapporti di servizio;
+
+d)
+
+stabilisce l'indennità di lavoro in base all'articolo 70;
+
+e)
+
+regola il rimborso delle spese;
+
+f)
+
+stabilisce i dettagli delle indennità forfettarie, delle indennità fisse e delle quote parte delle tasse;
+
+g)
+
+contiene altre disposizioni come sull'obbligo di segretezza, l'edizione di atti, la testimonianza dinanzi ai tribunali,
+l'informazione dei massmedia, l'assistenza giudiziaria, la protezione dei dati e la ricusa.
+
+Art.
 
 70
 
-Abrogazione giusta DGC del 29 mar. 2000; vedi nota al titolo
+Indennità di lavoro
+
+1 Le indennità di lavoro giornaliere ammontano a:
+
+Classe
+
+Franchi
+
+1
+
+250
+
+2
+
+220
+
+3
+
+190
+
+4
+
+175
+
+5
+
+160
+
+2 In casi motivati il Governo può aumentare le indennità di cui al capoverso 1 fino al massimo al 50 percento oppure
+
+introdurre gradi intermedi. In particolari situazioni d'eccezione il Governo può derogare da questi importi.
+3 Il Governo può adeguare periodicamente al rincaro questi importi.
+
+VIII.
+
+Disposizioni finali
+
+Art.
 
 71
 
-Abrogazione giusta DGC del 29 mar. 2000; vedi nota al titolo
+Modifica del diritto previgente
+
+Con l'entrata in vigore della presente legge i seguenti atti normativi vengono modificati come segue:
+1.
+
+La legge sull'organizzazione dei servizi psichiatrici e dei pensionati cantonali per persone portatrici di handicap
+psichici del Cantone dei Grigioni (Legge sull'organizzazione della psichiatria) del 10 giugno 2001 (CSC 500.900)
+Art. 12 Personale
+1. In generale
+I rapporti di lavoro sono di diritto pubblico e si conformano alla legge sul rapporto di lavoro dei collaboratori del
+Cantone dei Grigioni (Legge sul personale, LCPers).
+Art. 12a 2. Impugnabilità di decisioni in materia di diritto del personale
+1 Dinanzi alla Commissione amministrativa possono essere impugnate con ricorso amministrativo
+
+a)
+
+decisioni in materia di diritto del personale della presidenza della Commissione amministrativa e dalla
+Direzione;
+
+b)
+
+decisioni in materia di diritto del personale per le quali è ammessa l'impugnazione dinanzi al Tribunale
+amministrativo.
+
+2 Le decisioni in materia di diritto del personale del Presidente della Direzione, che non sono impugnabili dinanzi alla
+
+Commissione amministrativa, devono essere impugnate dinanzi alla presidenza della Commissione
+amministrativa.
+3 Le decisioni in materia di diritto del personale degli altri collaboratori, che non sono impugnabili dinanzi alla
+
+Commissione amministrativa, devono essere impugnate in prima istanza dinanzi al Presidente della Direzione e in
+seconda istanza dinanzi alla presidenza della Commissione amministrativa.
+2.
+
+La legge sulla gestione finanziaria del Cantone dei Grigioni del 18 giugno 2004 (CSC 710.100)
+Art. 20 cpv. 2 lett. h)
+per gli spostamenti di crediti nell'ambito delle spese per il personale dell'Amministrazione cantonale, nonché
+all'interno dei crediti per le spese per il materiale di un servizio e dei crediti di sviluppo delle singole categorie di
+strade;
+
+3.
+
+La legge sull'incompatibilità di funzionari ufficiali nel Cantone dei Grigioni (Legge sull'incompatibilità) del 3 marzo
+1968 (CSC 170.010)
+Art. 3
+Abrogato
+Art. 4
+Abrogato
+
+4.
+
+La legge sulla Cassa cantonale pensioni dei Grigioni (LCPG) del 16 giugno 2005 (CSC 170.450)
+Art. 30
+Abrogato
+
+Art.
 
 72
 
-Abrogazione giusta DGC del 29 mar. 2000; vedi nota al titolo
+Disposizioni transitorie
+
+1 La presente legge è valida anche per procedure pendenti. Nel caso in cui l'autorità o il servizio stia già trattando un
+
+affare, la loro competenza permane.
+2 Per la determinazione della retribuzione individuale per il 2007 fanno stato le disposizioni dell'ordinanza sul personale
+
+abrogate con la presente legge, in particolare l'articolo 14 capoversi da 3 a 5.
+3 I collaboratori che sono stati nominati in un'autorità prima dell'entrata in vigore della presente legge, il cui mandato non
+
+è compatibile con l'assunzione presso il Cantone secondo l'articolo 58, possono esercitare il mandato fino allo scadere
+del periodo di carica.
+
+Art.
 
 73
 
-Abrogazione giusta DGC del 29 mar. 2000; vedi nota al titolo
+Referendum ed entrata in vigore
 
-74
+1 La presente legge è soggetta a referendum facoltativo 5 .
+2 Il Governo stabilisce l'entrata in vigore 6 della presente legge.
+3 L'articolo 65 capoverso 5 entra in vigore soltanto se viene approvata la revisione parziale dell'articolo 50 della
 
-Abrogazione giusta DGC del 29 mar. 2000; vedi nota al titolo
+Costituzione cantonale 7 .
+Note finali
+1
 
-75
+PGC 2005/2006, 1299
 
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-76
-
-Introduzione giusta art. 44 dell'ordinanza sulla Cassa pensioni, CSC 170.450
-
-77
-
-CSC 170.410
-
-78
-
-Non pubblicato nella AGS
-
-79
-
-CSC 170.420
-
-80
-
-Testo giusta DGC 30 mag. 1990; vedi nota all'art. 14
-
-81
-
-Introduzione giusta DGC del 29 mag. 2002; vedi nota all’art. 1a lett. d
-
-82
-
-Introduzione giusta DGC del 29 mag. 2002; vedi nota all’art. 1a lett. d
-
-83
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-84
-
-Testo giusta art. 12 lett. a OELI alle LAVS/LAI, CSC 544.010
-
-85
-
-Testo giusta DGC del 29 mag. 2002; vedi nota all’art. 1a lett. d
-
-86
-
-Testo giusta DGC del 29 mag. 2002; vedi nota all’art. 1a lett. d
-
-87
-
-Testo giusta DGC del 29 mag. 2002; vedi nota all’art. 1a lett. d
-
-88
-
-Testo giusta DGC del 29 mag. 2002; vedi nota all’art. 1a lett. d
-
-89
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-90
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-91
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-92
-
-Testo giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-93
-
-CSC 370.100
-
-94
-
-CSC 370.500
-
-95
-
-PDG 1951, 78
-
-96
-
-Abrogazione giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-97
-
-Abrogazione giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-98
-
-Abrogazione giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-99
-
-CSC 170.410
-
-100
-
-Dichiarata in vigore per il 1o lug. 1990 con decreto del 26 feb. 1990
-
-101
+2
 
 CSC 110.100
 
-102
+3
 
-Introduzione giusta DGC del 29 set. 1994; vedi nota all'art. 1
+Pagina 1989
 
-103
+4
 
-CSC 170.450
+RS 220
 
-104
+5
 
-CSC 170.380
+Il termine di referendum è scaduto inutilizzato il 27 dic. 2006.
 
-105
+6
 
-CSC 173.140
+Posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006.
 
-106
+7
 
-Abrogazione giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-107
-
-Introduzione giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-108
-
-Introduzione giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-109
-
-Introduzione giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-110
-
-Introduzione giusta DGC del 29 mar. 2000; vedi nota al titolo
-
-111
-
-Introduzione giusta DGC del 29 mar. 2000; vedi nota al titolo
+La revisione parziale è stata accettata dal Popolo il 24 sett. 2006
