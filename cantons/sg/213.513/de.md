@@ -1,18 +1,18 @@
 ---
 jurisdiction: "SG"
 number: "213.513"
-title: "Regierungsbeschluss über die Besoldungsansätze für die Volksschul-Lehrkräfte im Jahr 2006"
+title: "Regierungsbeschluss über die Besoldungsansätze für die Volksschul-Lehrkräfte im Jahr 2007"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/75079/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/75080/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14923"
 format: "pdf"
 ---
 
 213.513
 
-Regierungsbeschluss über die Besoldungsansätze für die VolksschulLehrkräfte im Jahr 2006
-vom 6. Dezember 2005 1
+Regierungsbeschluss über die Besoldungsansätze für die VolksschulLehrkräfte im Jahr 2007
+vom 5. Dezember 2006 1
 Die Regierung
 erlässt
 in Ausführung von Art. 18 des Gesetzes über die Besoldung der VolksschulLehrkräfte vom 30. November 19712
@@ -20,35 +20,32 @@ als Beschluss:
 
 Besoldungsansätze
 Art. 1.
-1 Für die Besoldung der Volksschul-Lehrkräfte im Jahr 2006 gelten die
+1 Für die Besoldung der Volksschul-Lehrkräfte im Jahr 2007 gelten die
 Ansätze gemäss Anhang zu diesem Beschluss.
 Aufhebung bisherigen Rechts
 Art. 2.
-1 Der Regierungsbeschluss über die Besoldungsansätze für die VolksschulLehrkräfte im Jahr 2005 vom 6. Dezember 20043 wird aufgehoben.
+1 Der Regierungsbeschluss über die Besoldungsansätze für die VolksschulLehrkräfte im Jahr 2006 vom 6. Dezember 20053 wird aufgehoben.
 Vollzug
 Art. 3.
-1 Dieser Beschluss wird im Jahr 2006 angewendet.
-Der Präsident der Regierung:
-Willi Haag
+1 Dieser Beschluss wird im Jahr 2007 angewendet.
+Die Präsidentin der Regierung:
+Karin Keller-Sutter
 Der Staatssekretär:
 lic. iur. Martin Gehrer
 
 Anhang
-Besoldung der Volksschul-Lehrkräfte im Jahr 2006
+Besoldung der Volksschul-Lehrkräfte im Jahr 2007
 
 1.Gehälter
-Primarlehrer sowie
+Klasse/Stufe Primarlehrer sowie
 Kindergärtnerinnen
-Arbeits- und
-Hauswirtschaftslehrerinnen
-Jahresgehalt ohne
-Jahresgehalt Jahresgehalt ohne Jahresgehalt mit
+Arbeits- und Hauswirtschaftslehrerinnen
+Jahresgehalt ohne Jahresgehalt mit
+Jahresgehalt ohne Jahresgehalt mit 13.
 13. Monatsgehalt
-mit
 13. Monatsgehalt 13. Monatsgehalt
-13.
 Monatsgehalt
-Klasse/Stufe Fr.
+Fr.
 Fr.
 Fr.
 Fr.
@@ -76,134 +73,137 @@ C8
 C9
 D1
 D2
-
-61 948.10
-64 946.05
-67 943.90
-67 943.90
-70 740.50
-73 538.35
-76 336.25
-79 134.15
-81 931.90
-81 931.90
-81 931.90
-81 931.90
-84 529.75
-87 127.65
-89 725.50
-92 323.35
-94 921.15
-94 921.15
-94 921.15
-94 921.15
-94 921.15
-95 920.05
-97 018.95
-
-67 110.45
-70 358.20
-73 605.90
-73 605.90
-76 635.55
-79 666.55
-82 697.60
-85 728.65
-88 759.55
-88 759.55
-88 759.55
-88 759.55
-91 573.90
-94 388.30
-97 202.65
-100 016.95
-102 831.25
-102 831.25
-102 831.25
-102 831.25
-102 831.25
-103 913.40
-105 103.85
-
-49 957.75
-51 956.80
-53 955.85
-53 955.85
-56 153.60
-58 351.45
-60 549.20
-62 748.25
-64 946.05
-64 946.05
-64 946.05
-64 946.05
-67 043.80
-69 142.80
-71 240.60
-73 338.30
-75 437.35
-75 437.35
-75 437.35
-75 437.35
-75 437.35
-76 436.25
-77 435.15
-
-54 120.90
-56 286.55
-58 452.15
-58 452.15
-60 833.05
-63 214.05
-65 594.95
-67 977.25
-70 358.20
-70 358.20
-70 358.20
-70 358.20
-72 630.80
-74 904.70
-77 177.30
-79 449.85
-81 723.80
-81 723.80
-81 723.80
-81 723.80
-81 723.80
-82 805.95
-83 888.10
-
 D3
+D4
 
-98 017.85 106 186.00
+63'001.20
+66'050.15
+69'098.95
+69'098.95
+71'943.10
+74'788.50
+77'633.95
+80'479.45
+83'324.75
+83'324.75
+83'324.75
+83'324.75
+85'966.75
+88'608.80
+91'250.85
+93'892.85
+96'534.80
+96'534.80
+96'534.80
+96'534.80
+96'534.80
+97'550.70
+98'668.25
+99'684.15
+100'701.25
 
-78 435.25
+68'251.30
+71'554.35
+74'857.20
+74'857.20
+77'938.35
+81'020.90
+84'103.45
+87'186.05
+90'268.50
+90'268.50
+90'268.50
+90'268.50
+93'130.65
+95'992.85
+98'855.10
+101'717.25
+104'579.35
+104'579.35
+104'579.35
+104'579.35
+104'579.35
+105'679.95
+106'890.60
+107'991.15
+109'093.00
 
-84 971.50
+50'807.05
+52'840.05
+54'873.10
+54'873.10
+57'108.20
+59'343.40
+61'578.55
+63'814.95
+66'050.15
+66'050.15
+66'050.15
+66'050.15
+68'183.55
+70'318.25
+72'451.70
+74'585.05
+76'719.80
+76'719.80
+76'719.80
+76'719.80
+76'719.80
+77'735.65
+78'751.55
+79'768.65
+80'784.55
+
+55'040.95
+57'243.40
+59'445.85
+59'445.85
+61'867.20
+64'288.70
+66'710.10
+69'132.85
+71'554.35
+71'554.35
+71'554.35
+71'554.35
+73'865.50
+76'178.10
+78'489.35
+80'800.45
+83'113.10
+83'113.10
+83'113.10
+83'113.10
+83'113.10
+84'213.60
+85'314.20
+86'416.05
+87'516.60
 
 D5
-D5
+
+101'818.80
+
+110'303.70
+
+81'800.40
+
+88'617.10
+
 D6
 
-99 017.95 107 269.45
-100 116.80 108 459.85
-101 115.75 109 542.05
+102'834.70
 
-79 434.15
-80 433.05
-81 431.90
+111'404.25
 
-86 053.65
-87 135.80
-88 217.90
+82'816.25
 
-Schulische Heilpädagogen
-ohne Lehrdiplom für
-Regelklassen oder
+89'717.60
+
+Klasse/Stufe Schulische Heilpädagogen ohne Real- und Sekundarlehrer sowie Schulische
+Lehrdiplom für Regelklassen oder Heilpädagogen mit Lehrdiplom für
 Kindergarten
-Jahresgehalt ohne 13.
-Monatsgehalt
-Klasse/Stufe Fr.
+Regelklassen oder Kindergarten
 
 A1
 A2
@@ -232,125 +232,133 @@ D2
 D3
 D4
 
-Real- und Sekundarlehrer sowie
-Schulische Heilpädagogen mit
-Lehrdiplom für Regelklassen oder
-Kindergarten
-Jahresgehalt Jahresgehalt ohne Jahresgehalt mit
-mit 13.
-13. Monatsgehalt 13. Monatsgehalt
+Jahresgehalt
+ohne 13.
 Monatsgehalt
+
+Jahresgehalt mit Jahresgehalt ohne 13.
+13.
+Monatsgehalt
+Monatsgehalt
+
+Jahresgehalt mit 13.
+Monatsgehalt
+
 Fr.
+
 Fr.
+
 Fr.
 
-68 942.75
-71 440.60
-73 938.50
-73 938.50
-77 935.25
-81 931.90
-85 928.75
-89 925.55
-93 922.35
-93 922.35
-93 922.35
-93 922.35
-96 420.15
-98 917.95
-101 415.75
-103 913.60
-106 411.50
-106 411.50
-106 411.50
-106 411.50
-106 411.50
+Fr.
 
-74 688.00
-77 394.00
-80 100.05
-80 100.05
-84 429.85
-88 759.55
-93 089.50
-97 419.35
-101 749.20
-101 749.20
-101 749.20
-101 749.20
-104 455.15
-107 161.10
-109 867.05
-112 573.05
-115 279.15
-115 279.15
-115 279.15
-115 279.15
-115 279.15
+70'114.80
+72'655.10
+75'195.45
+75'195.45
+79'260.15
+83'324.75
+87'389.55
+91'454.30
+95'519.05
+95'519.05
+95'519.05
+95'519.05
+98'059.30
+100'599.55
+103'139.80
+105'680.15
+108'220.50
+108'220.50
+108'220.50
+108'220.50
+108'220.50
 
-107 410.30
-108 409.15
-109 409.35
-110 408.20
+75'957.70
+78'709.70
+81'461.75
+81'461.75
+85'865.15
+90'268.50
+94'672.00
+99'075.50
+103'478.95
+103'478.95
+103'478.95
+103'478.95
+106'230.90
+108'982.85
+111'734.80
+114'486.85
+117'238.90
+117'238.90
+117'238.90
+117'238.90
+117'238.90
 
-116 361.15
-117 443.25
-118 526.80
-119 608.50
+79'972.15
+83'426.55
+86'881.00
+86'881.00
+90'437.10
+93'994.55
+97'550.70
+101'108.20
+101'108.20
+101'108.20
+101'108.20
 
-78 635.35
-82 032.00
-85 428.70
-85 428.70
-88 925.35
-92 423.35
-95 920.05
-99 418.10
-99 418.10
-99 418.10
-99 418.10
+86'636.50
+90'378.75
+94'121.10
+94'121.10
+97'973.55
+101'827.45
+105'679.95
+109'533.90
+109'533.90
+109'533.90
+109'533.90
 
-85 188.30
-88 868.00
-92 547.75
-92 547.75
-96 335.80
-100 125.30
-103 913.40
-107 702.95
-107 702.95
-107 702.95
-107 702.95
+109'236.30
+110'252.10
+111'269.30
+112'285.15
 
-102 714.70
-106 011.35
-109 309.30
-112 606.00
-115 903.90
-115 903.90
-115 903.90
-115 903.90
-115 903.90
-115 903.90
-116 402.75
-116 902.85
-117 402.90
-117 901.70
+118'339.35
+119'439.80
+120'541.75
+121'642.25
 
-111 274.25
-114 845.65
-118 418.40
-121 989.85
-125 562.55
-125 562.55
-125 562.55
-125 562.55
-125 562.55
-125 562.55
-126 103.00
-126 644.75
-127 186.50
-127 726.85
+104'460.85
+107'813.55
+111'167.55
+114'520.30
+117'874.25
+117'874.25
+117'874.25
+117'874.25
+117'874.25
+117'874.25
+118'381.60
+118'890.20
+119'398.75
+119'906.05
+
+113'165.90
+116'798.00
+120'431.50
+124'063.65
+127'697.10
+127'697.10
+127'697.10
+127'697.10
+127'697.10
+127'697.10
+128'246.75
+128'797.70
+129'348.65
+129'898.20
 
 2.Gehaltszulagen
 Fr.
@@ -358,26 +366,31 @@ Fr.
 Lehrer mit mehr als drei Klassen
 Primarlehrkräfte mit drei Klassen und wenigstens 16 Schülern
 
-6055.55
-4037.10
+6158.50
+4105.75
 
 3.Sozialzulagen
 Fr.
 
-Jährliche Familienzulage
-Jährliche Kinder- und Ausbildungszulagen für in der Schweiz wohnhafte
-Kinder:
-- für das erste und zweite Kind je
-- für das dritte und jedes weitere Kinde je
+Jährliche Kinder- und Ausbildungszulagen für in der
+Schweiz wohnhafte Kinder:
+
 Geburtszulage
 
-2520.00
-
-2336.40
-2816.40
+- für das erste und zweite 2336.40
+Kind je
+- für das dritte und jedes 2816.40
+weitere Kind je
 1360.00
 
-1 Im Amtlichen Schulblatt veröffentlicht am 15. Januar 2006 (SchBl 2006,
-Nr. 1); in Vollzug ab 1. Januar 2006.
+4.Besondere Leistungsprämien
+Für besondere Leistungsprämien stehen 0,3 Prozent der Lohnsumme der
+Lehrkräfte der Volksschule und des Kindergartens sowie der Fachlehrkräfte
+für Therapien und Stützunterricht, einschliesslich Arbeitgeberbeiträge an die
+Personalversicherungen, zur Verfügung.
+Massgebend ist die Rechnung des Jahres 2006.
+
+1 Im Amtlichen Schulblatt veröffentlicht am 15. Januar 2007 (SchBl 2007,
+Nr. 1); in Vollzug ab 1. Januar 2007.
 2 sGS 213.51.
-3 nGS 39-108 (sGS 213.513).
+3 nGS 40-69 (sGS 213.513).
