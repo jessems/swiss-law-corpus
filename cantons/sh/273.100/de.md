@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "273.100"
 title: "Zivilprozessordnung für den Kanton Schaffhausen"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/73673/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/73675/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14585"
 format: "pdf"
 ---
@@ -286,8 +286,10 @@ Art. 12
 Ausstand
 
 Ein Richter, Gerichtsschreiber oder Friedensrichter darf sein Amt nicht ausüben:
-1. in seinen eigenen Sachen und denen seines Ehegatten, seines Verlobten, seiner Verwandten bis im vierten Grade im Sinne von Art. 20 ZGB
-oder seiner Verschwägerten bis im dritten Grade im Sinne von Art. 21 ZGB; 2)
+1.
+
+in seinen eigenen Sachen und denen seines Ehegatten, seines eingetragenen Partners, seines Verlobten, seiner Verwandten bis im vierten
+Grade im Sinne von Art. 20 ZGB oder seiner Verschwägerten bis im dritten Grade im Sinne von Art. 21 ZGB; 70)
 2. in Sachen, in welchen ihm oder den in Ziffer 1 bezeichneten Personen ein Rückgriffsanspruch kundgetan worden ist;
 3. in Sachen seines Mündels, Verbeiständeten, Verbeirateten oder Pflegekindes;
 4. wenn er in einer untern Instanz oder in einem Schiedsgericht an der Behandlung der Sache teilgenommen hat.
@@ -629,7 +631,6 @@ Art. 57 65)
 Art. 58 65)
 Art. 59 65)
 Art. 60 65)
-
 Art. 61
 Gerichtsstand des Kantons und öffentlichrecht-licher Körperschaften 63)
 1 Klagen gegen den Kanton sind am Sitz der Regierung anzubringen.
@@ -648,8 +649,8 @@ Am Betreibungsort sind anzubringen:
 4. Klagen nach Art. 148 und 157 SchKG betreffend die Anfechtung des Kollokationsplanes im Betreibungsverfahren;
 5.
 
-Klagen nach Art. 111 SchKG und nach Art. 529 OR betreffend den Anschluss für Forderungen des Ehegatten, der Kinder, Mündel und
-Verbeiständeten sowie der mündigen Kinder, der Grosskinder und der Pfründer;
+Klagen nach Art. 111 SchKG und nach Art 529 OR betreffend den Anschluss für Forderungen des Ehegatten, des eingetragenen Partners,
+der Kinder, Mündel und Verbeiständeten sowie der mündigen Kinder, der Grosskinder und der Pfründer; 70)
 
 6. Klagen nach Art. 265a SchKG betreffend Feststellung oder Bestreitung neuen Vermögens;
 7. Widerspruchsklagen Dritter oder gegen einen Dritten mit Wohnsitz im Ausland nach Art. 109, 155 und 275 SchKG;
@@ -659,6 +660,7 @@ Gerichtsstand des Konkursortes 63)
 
 Klagen nach Art. 242, 250 und 251 SchKG betreffend die Geltendmachung von Eigentumsansprüchen gegenüber der Konkursmasse und die
 Anfechtung des Kollokationsplanes im Konkurse sind am Konkursort anzubringen.
+1/2007
 
 Art. 66 13)
 Gerichtsstand des Arrestortes 63)
@@ -673,8 +675,8 @@ Anfechtungsklagen nach Art. 289 SchKG können am Ort der Pfändung oder des Konk
 Wohnsitz in der Schweiz hat.
 Art. 67 65)
 Art. 68 65)
-
 Art. 69 65)
+
 Art. 70 65)
 Art. 71 65)
 Art. 72 65)
@@ -720,7 +722,6 @@ Zuständigkeit des Obergerichtes
 
 Das Obergericht beurteilt die ihm zur erstinstanzlichen Behandlung zugewiesenen Streitigkeiten sowie die Rechtsmittel gegen Entscheide der
 Friedensrichter, des Kantonsgerichtes und der durch Vertrag bestellten Schiedsgerichte.
-
 Art. 73 d 64)
 Zuständigkeit für Nebensachen
 
@@ -741,10 +742,10 @@ Art. 75
 Massgebender Zeitpunkt
 
 Für die Streitwertberechnung ist der Zeitpunkt des Einganges der Weisung und da, wo ein Sühneverfahren nicht stattfindet, der Zeitpunkt der
-
 Anhebung der Klage beim Gericht entscheidend. Eine nachträgliche Verminderung ändert an der sachlichen Zuständigkeit des angerufenen
 Gerichts nichts. Die Weiterziehbarkeit eines Entscheides bestimmt sich nach dem Wertbetrag, der bei Erlass des erstinstanzlichen Urteils noch
 streitig war.
+
 Art. 76
 Bei Klagenhäufung und Widerklage
 
@@ -756,7 +757,6 @@ Kapitalwert als Streitwert
 Bei periodisch wiederkehrenden gleichen Leistungen oder Nutzungen gilt als Streitwert, wenn es sich um die Leistungspflicht und nicht um
 einzelne Leistungen handelt, der mutmassliche Kapitalwert. Ist die Dauer unbeschränkt oder ungewiss, so wird der Streitwert auf den
 zwanzigfachen Betrag der einjährigen Leistung oder Nutzung angesetzt.
-
 Art. 78
 Wertung durch Parteien
 
@@ -806,12 +806,12 @@ Einrede mehrerer Streitgenossen
 Die Einrede, dass nicht sämtliche Teilhaber des streitigen Rechtes oder der streitigen Verpflichtung als Kläger auftreten oder als Beklagte
 belangt werden, hat bei teilbarem Streitobjekt bloss Berücksichtigung im Endentscheid zur Folge, berechtigt dagegen bei unteilbarem
 Streitgegenstande den Beklagten, die Einlassung zu verweigern, bis der Mangel ergänzt oder ihm von dem Gegner für den Fall des Unterliegens
-
 genügende Sicherheit gegen Ansprüche der übrigen geleistet ist.
 Art. 85
 Rechte der Streitgenossen
 
 Streitgenossen bilden insoweit eine Prozesspartei, als die Sache in einem Verfahren behandelt und in einem Urteil erledigt wird. Jeder Einzelne
+
 kann, soweit er nicht durch besondere Rechtsverhältnisse gebunden ist, ohne rechtliche Wirkung für den andern seine Rechte wahren,
 Rechtsmittel ergreifen, Vergleiche abschliessen usw.
 Art. 86
@@ -879,12 +879,12 @@ Folgen der Unterlassung
 Die Unterlassung der Streitverkündung schliesst den Rückgriffsanspruch nicht aus, gibt dem Rückgriffsverpflichteten aber das Recht, zu
 beweisen, dass bei umsichtiger Führung des Prozesses und bei rechtzeitiger Streitverkündung ein günstigerer Ausgang erfolgt wäre. Die
 Streitverkündung enthebt den Streitverkünder nicht der Pflicht zu sorgfältiger Prozessführung.
-
 Art. 92
 Pflichten des Streitverkünders
 
 Wer einem Dritten den Streit verkündet, hat ihn über den Stand des Prozesses zu unterrichten.
 Art. 93
+
 Form der Teilnahme
 1 Die Teilnahme am Prozess richtet sich nach den Vorschriften über die Nebenintervention.
 2 Der Lauf des Prozesses darf durch den Teilnehmer nicht aufgehalten werden.
@@ -947,7 +947,6 @@ Erfordernisse zur Vertretung
 Vor allen Gerichten werden als Vertreter nur solche Personen zugelassen, welche sich im Besitz der bürgerlichen Ehre befinden.
 Art. 101
 Gewerbsmässige Vertretung
-
 1 Zur gewerbsmässigen Vertretung ist der kantonale Befähigungsausweis nötig.
 2 Diese Vorschrift gilt nicht für Amtsvormünder, Berufs- und Arbeitersekretäre und andere Personen in ähnlicher Stellung im Rahmen ihrer
 
@@ -1002,7 +1001,6 @@ Zeitpunkt der Festsetzung
 
 Die Kosten- und Entschädigungsfolgen werden im Endentscheid festgesetzt. Aus zureichenden Gründen können auch in prozessleitenden
 Entscheiden Kosten und Entschädigungen auferlegt werden.
-
 Art. 109 66)
 Gebühren
 1 Die Gebühr für einen Vorstand vor dem Friedensrichteramt beträgt 50 bis 100 Fr., für jede Vorladung 20 Fr., für jede Weisung 50 Fr., für
@@ -1020,7 +1018,6 @@ c)
 500 bis 10'000 Fr. bei einem Streitwert über 20'000 bis 50'000 Fr.
 
 d) 1'000 bis 50'000 Fr. bei einem Streitwert über 50'000 bis 500'000 Fr.
-
 e)
 
 2'000 bis 100'000 Fr. bei einem Streitwert über 500'000 bis 2'000'000 Fr.
@@ -1034,6 +1031,7 @@ Art. 111
 Bei unbestimmtem Streitwert
 
 Bei unbestimmtem Streitwert setzt das Gericht die Gebühr innerhalb der gesetzlichen Ansätze unter Berücksichtigung der aufgewandten Arbeit
+
 und der Bedeutung der Sache fest.
 Art. 112
 Bei Kollokationsklagen
@@ -1086,7 +1084,6 @@ Arbeiten und Zeitversäumnisse, soweit sie für die Prozessführung erforderlich
 
 12. Sicherheitsleistung (Vorschuss- und Sicherstellungspflicht) 9)
 Art. 119 9)
-
 Des Klägers
 1 Für Gerichtskosten kann das Gericht vom Kläger und Widerkläger sowie demjenigen, welcher ein Rechtsmittel ergreift, je nach
 
@@ -1098,8 +1095,12 @@ verlangen, wenn:
 2. im Laufe der letzten 5 Jahre der Konkurs über ihn eröffnet oder in einer gegen ihn angehobenen Betreibung ein provisorischer oder
 definitiver Verlustschein ausgestellt wurde, wenn er im gerichtlichen oder aussergerichtlichen Nachlassverfahren steht oder wenn ihm der
 Aufschub der Konkurseröffnung bewilligt wurde;
-3. er der Gerichtskasse noch Kosten schuldet oder offenkundig mittellos ist. Juristische Personen und Personengemeinschaften sind überdies
+
+3.
+
+er der Gerichtskasse noch Kosten schuldet oder offenkundig mittellos ist. Juristische Personen und Personengemeinschaften sind überdies
 sicherstellungspflichtig, wenn sie sich in Liquidation befinden.
+
 Art. 120 9)
 Des Beklagten
 
@@ -1135,7 +1136,7 @@ Ausnahmen
 
 Keine Sicherheitsleistungen werden auferlegt:
 1. im Verfahren vor Friedensrichter;
-2. im Eheschutzverfahren;
+2. im Eheschutzverfahren und im Verfahren zum Schutz der eingetragenen Partnerschaft; 70)
 3. bei Streitigkeiten aus dem Arbeitsverhältnis, der Anfechtung des Miet- und Pachtzinses, der Kündigung sowie der Erstreckung des Mietund Pachtverhältnisses von Wohn- und Geschäftsräumen;
 4. bei Streitigkeiten betreffend Gegendarstellung (Art. 28 g ff. ZGB).
 Art. 125
@@ -1159,6 +1160,7 @@ Voraussetzungen
 Kosten der Verfolgung seiner Rechtsansprüche vor einem Gericht des Kantons Schaffhausen aufzubringen, hat Anspruch auf die unentgeltliche
 Prozessführung und nötigenfalls auch auf die unentgeltliche Vertretung vor allen Instanzen mit Einschluss des Sühneverfahrens, sofern der
 Prozess nicht zum vorneherein als mutwillig oder aussichtslos erscheint. Das Gesuch ist in jeder Instanz gesondert zu stellen.
+
 2 Einer nichtschweizerischen Partei ist die unentgeltliche Prozessführung zu bewilligen, wenn der fremde Staat Gegenrecht hält.
 3 Unerhältliche Gebühren sind den Friedensrichtern von der Gerichtskasse zu vergüten.
 
@@ -1225,6 +1227,7 @@ Verbot der Trölerei
 
 Richter gegenüber sind sie zur Wahrheit verpflichtet, und es ist jede böswillige oder mutwillige Prozessführung von Amtes wegen
 disziplinarisch zu ahnden.
+
 2 Die Gerichte sind befugt, die Parteien, die Vertreter und Dritte, welche am Verfahren beteiligt sind, wegen pflichtwidrigen oder
 
 ungebührlichen Verhaltens mit Ordnungsbusse bis 1000 Fr. zu belegen. Ausserdem werden dem Fehlbaren die durch sein Verhalten
@@ -1277,7 +1280,6 @@ Verfügung des Vorsitzenden oder Referenten.
 Statt dessen kann er den Beteiligten eine kurze Frist zur Einsprache an das Gericht ansetzen unter der Androhung, dass es im Säumnisfall beim
 Entscheid sein Bewenden habe. Die Einsprache soll kurz begründet werden.
 Art. 144a 57)
-
 Art. 145
 Rechtsanwendung
 
@@ -1346,7 +1348,6 @@ Form des Verfahrens
 1 Das Verfahren vor dem Friedensrichter ist formlos. Der Friedensrichter ist verpflichtet, durch angemessene Vorstellungen dahin zu wirken,
 
 dass eine gütliche Ausgleichung erzielt werde.
-
 2 Über den Verlauf der Sühneverhandlung darf der Friedensrichter nicht als Zeuge einvernommen werden.
 
 Art. 151 2)
@@ -1359,6 +1360,7 @@ Geschäftsverzeichnis und Protokoll
 3.
 die Weisung;
 4. Verfügungen betreffend Kosten- und Prozessentschädigungen;
+
 5. Verhängung von Ordnungsbussen.
 3 Das Nähere wird durch Weisung des Obergerichtes geregelt.
 
@@ -1413,7 +1415,6 @@ Versäumnisfolgen
 1 Bleibt der Kläger unentschuldigt aus oder kann er nicht vorgeladen werden, so schreibt der Friedensrichter das Geschäft unter Kostenfolge für
 
 den Kläger ab und kann dem erschienenen Beklagten eine mässige Entschädigung für Umtriebe zusprechen.
-
 2 Bleibt der Beklagte unentschuldigt aus oder kann er nicht vorgeladen werden, so ist der Kläger befugt, die Ausstellung der Weisung zu
 
 verlangen.
@@ -1427,6 +1428,7 @@ Einreichung der Weisung
 
 Soweit das Gesetz nicht etwas anderes bestimmt, wird jeder Rechtsstreit durch Einreichung der Weisung beim Gericht anhängig gemacht.
 Art. 160 61)
+
 Eintritt der Rechtshängigkeit
 
 Das Verfahren wird rechtshängig:
@@ -1486,7 +1488,6 @@ Art. 163
 Schriftlichkeit
 
 In Streitigkeiten im ordentlichen Verfahren findet vorgängig der mündlichen Hauptverhandlung ein Schriftenwechsel statt.
-
 Art. 164 4)
 Klageschrift
 
@@ -1496,18 +1497,12 @@ Art. 165
 Inhalt
 1 Die Klageschrift soll enthalten:
 
-1.
-2.
-3.
-4.
-5.
+1. die genaue Bezeichnung der Prozessparteien;
+2. das Rechtsbegehren;
+3. das Tatsächliche des Falles in übersichtlicher Darstellung;
 
-die genaue Bezeichnung der Prozessparteien;
-das Rechtsbegehren;
-das Tatsächliche des Falles in übersichtlicher Darstellung;
-die Angabe der Beweismittel;
-Datum und Unterschrift der Partei oder ihres Vertreters.
-
+4. die Angabe der Beweismittel;
+5. Datum und Unterschrift der Partei oder ihres Vertreters.
 2 Urkunden, die sich in den Händen der Parteien befinden, sind in Urschrift und, soweit dies nicht möglich ist, in Abschrift beizulegen.
 
 Art. 166
@@ -1561,7 +1556,6 @@ Hauptverhandlung
 1 Nach durchgeführtem Schriftenwechsel findet die Hauptverhandlung statt, in welcher die Parteien allfällige Ergänzungen und Berichtigungen
 
 anbringen können. Jeder Partei stehen in der Regel zwei Vorträge zu.
-
 2 Die Parteien haben zur Hauptverhandlung persönlich zu erscheinen, ausgenommen in den in Art. 149 genannten Fällen.
 3 Wenn durch pflichtwidriges Verhalten einer Partei die Ansetzung einer zweiten Tagfahrt nötig ist, so sind ihr die verursachten Kosten samt
 
@@ -1574,6 +1568,7 @@ Ausschliessliche Schriftlichkeit
 
 Ausnahmsweise ist es gestattet, auch für die Replik und Duplik den Schriftenwechsel anzuordnen, in welchem Falle jedoch keine mündliche
 Verhandlung stattfindet. Auch die Rechtserörterungen erfolgen schriftlich.
+
 Art. 173
 Durch Vorentscheid zu beurteilende Einreden
 
@@ -1627,7 +1622,6 @@ Das Beweisverfahren
 
 Art. 181
 Beweisverfahren
-
 1 Sind nach durchgeführtem Hauptverfahren erhebliche Tatsachen oder der Inhalt fremden Rechtes, von Gewohnheitsrecht, von Übung und
 
 Ortsgebrauch, von denen der Richter keine sichere Kenntnis hat, streitig, so ist das Beweisverfahren durchzuführen. Vorbehalten bleibt Art. 16
@@ -1641,9 +1635,13 @@ Beweisabnahmebescheid
 
 1. die genaue und vollständige Bezeichnung der zu beweisenden Tatsachen (Beweis- und Gegenbeweissätze) und der Beweismittel;
 2. die Bestimmung, welcher Partei der Beweis obliegt;
-3. die Ansetzung einer Frist, innerhalb welcher die beweispflichtige Partei die mutmasslichen Kosten der Beweisabnahme vorzuschiessen hat.
+
+3.
+
+die Ansetzung einer Frist, innerhalb welcher die beweispflichtige Partei die mutmasslichen Kosten der Beweisabnahme vorzuschiessen hat.
 Mit der Fristansetzung ist die Androhung zu verbinden, dass im Falle der Nichtleistung des Vorschusses die Beweise nicht abgenommen
 würden.
+
 Art. 183
 Beweisauflagebescheid
 
@@ -1708,6 +1706,7 @@ Stellung des Begehrens
 
 Das Begehren um persönliche Befragung kann schon vor der Hauptverhandlung und bis zum Erlass des Urteils gestellt werden. Entstehen durch
 verspätete Anrufung besondere Kosten, so hat sie der Beweisführer zu tragen.
+
 Art. 192
 Voraussetzung der Befragung
 
@@ -1740,6 +1739,7 @@ Art. 198
 Recht auf Verweigerung der Aussage
 
 Eine Partei kann die Beantwortung von Fragen, die für sie oder eine ihr nahestehende Person ehrenrührig wären, verweigern.
+
 Art. 199
 Grundlose Verweigerung der Antwort
 
@@ -1760,11 +1760,13 @@ Zeugnisunfähigkeit
 
 Unfähig zur Zeugnisablegung sind urteilsunfähige Personen sowie Kinder, die das 14. Altersjahr noch nicht zurückgelegt haben.
 Art. 202
-
 Ablehnungsgrunde
 1 Gegen den Willen den Beweisgegners darf als Zeuge nicht abgehört werden:
 
-1. wer mit der beweispflichtigen Person verheiratet oder verlobt ist oder in einer anderen Form mit ihr ständig zusammenlebt; 66)
+1.
+
+wer mit der beweispflichtigen Person verheiratet oder verlobt ist, mit ihr eine eingetragene Partnerschaft führt oder in einer anderen Form
+mit ihr ständig zusammenlebt; 70)
 2. die Verwandten und Verschwägerten des Beweisführers in der auf- und absteigenden Linie, die Geschwister, Schwäger und Schwägerinnen.
 2 Diese Zeugenablehnungsgründe gelten nicht, wenn es sich um Personen-, Familien- oder Erbrechtssachen oder durch das Familienverhältnis
 
@@ -1773,27 +1775,20 @@ Art. 203
 Zeugnisverweigerungsrecht
 
 Die Ablegung des Zeugnisses können verweigern: 2)
-1.
-2.
 
-3.
-
-4.
-5.
-
-Personen, die zu einer der Parteien in einem in Art. 202 genannten Verhältnis stehen. Dem geschiedenen Ehegatten steht das
-Ablehnungsrecht nur zu, wenn sich seine Aussagen auf die Zeit vor der Scheidung beziehen; 2)
-Geistliche, Ärzte und Rechtsbeistände über Tatsachen, welche ihnen in ihrem Beruf anvertraut worden sind. Wird der Zeuge von der Pflicht
+1. Personen, die zu einer der Parteien in einem in Art. 202 genannten Verhältnis stehen. Ehegatten, wenn sie geschieden sind, und Personen in
+eingetragener Partnerschaft, wenn dies gerichtlich aufgelöst ist, steht das Ablehnungsrecht nur zu, wenn sich deren Aussagen auf die Zeit
+vor der Scheidung respektive vor der Auflösung der Partnerschaft beziehen;70)
+2. Geistliche, Ärzte und Rechtsbeistände über Tatsachen, welche ihnen in ihrem Beruf anvertraut worden sind. Wird der Zeuge von der Pflicht
 zur Geheimhaltung befreit, so ist er zur Aussage verpflichtet, wenn nicht gemäss seiner gewissenhaften Erklärung ein höheres Interesse trotz
 der Befreiung die Geheimhaltung gebietet. Die Erklärung ist vor Gericht mündlich abzugeben, nachdem dem Zeugen das Beweisthema
 bekanntgegeben worden ist; 2)
-Personen im Dienst des Kantons oder der Gemeinden 69) über Tatsachen, zu deren Geheimhaltung sie den Beteiligten gegenüber
+3. Personen im Dienst des Kantons oder der Gemeinden 69) über Tatsachen, zu deren Geheimhaltung sie den Beteiligten gegenüber
 verpflichtet sind oder deren Geheimhaltung im öffentlichen Interesse steht. Das Verweigerungsrecht entfällt, wenn die Beteiligten auf die
 Geheimhaltung verzichten oder die vorgesetzte Behörde von der Geheimhaltung entbindet;
-Personen, die zu ihrer eigenen Schande oder ihrem unmittelbaren Nachteil aussagen müssten;
-der Vormund, der Beirat oder der Beistand einer Partei, soweit das Beweisthema sein Verhältnis zum Mündel, Verbeirateten oder
+4. Personen, die zu ihrer eigenen Schande oder ihrem unmittelbaren Nachteil aussagen müssten;
+5. der Vormund, der Beirat oder der Beistand einer Partei, soweit das Beweisthema sein Verhältnis zum Mündel, Verbeirateten oder
 Verbeiständeten oder dessen Geheimsphäre betrifft. 2)
-
 Art. 204
 Krankheit
 
@@ -1834,7 +1829,6 @@ Schriftliche Aufzeichnungen
 
 Die Zeugen dürfen sich bei der Beantwortung der an sie gestellten Fragen nur ausnahmsweise schriftlicher Aufzeichnungen bedienen.
 Art. 210 3)
-
 Art. 211
 Konfrontation
 
@@ -1845,6 +1839,7 @@ Verdacht unwahrer Aussage
 
 Besteht der Verdacht, dass ein Zeuge unwahr ausgesagt oder die Wahrheit verheimlicht hat, so können die Akten der Strafbehörde überwiesen
 werden.
+
 Art. 213 3)
 Art. 214
 Einvernahme auf dem Rechtshilfeweg
@@ -1909,6 +1904,7 @@ Pflicht der Sachverständigen
 
 Die Sachverständigen sind bei der Bestellung eindringlich und unter Hinweis auf die strafrechtlichen Folgen (Art. 307 StGB) einer wissentlich
 falschen Begutachtung an ihre Pflicht zu ermahnen, das Gutachten nach bestem Wissen und Gewissen abzugeben.
+
 Art. 224
 Erläuterung der Aufgabe
 
@@ -1964,7 +1960,6 @@ Art. 233
 Rechtsstellung Dritter
 
 Befindet sich die Urkunde im Besitz eines Dritten, so wird er durch das Gericht aufgefordert, dieselbe einzureichen oder schriftlich die Gründe
-
 anzugeben, warum er sich hierzu nicht verpflichtet halte. Hierauf entscheidet das Gericht über die Pflicht zur Herausgabe.
 Art. 234
 Einvernahme des Dritten
@@ -1973,6 +1968,7 @@ Behauptet der Dritte, dass er sich nicht mehr im Besitze der Urkunde befinde, so
 abgehört werde, ob er die verlangte Urkunde nicht besitze, ob er sich des Besitzes nicht entäussert habe und ob er nicht wisse, wo die Urkunde
 sich gegenwärtig befinde.
 Art. 235
+
 Folgen der Vorlegungsverweigerung Dritter
 
 Ist die Vorlegungspflicht gerichtlich festgestellt und verweigert der dritte Besitzer die Vorlegung der Urkunde beharrlich, so ist gegen diesen wie
@@ -2090,7 +2086,6 @@ Die Prozesskosten sind in der Regel der unterliegenden Partei aufzuerlegen. Hat 
 welchem die Parteien unterlegen sind, zu verteilen. War dem Kläger die genaue Bezeichnung des Umfangs seines Anspruchs nicht zuzumuten,
 so können die Kosten dem Beklagten ganz auferlegt oder unter die Parteien entsprechend verteilt werden.
 Art. 255
-
 Unnötige Kosten
 
 Von einer Partei unnötig verursachte Kosten sind ihr ohne Rücksicht auf den Ausgang des Prozesses aufzuerlegen.
@@ -2168,7 +2163,6 @@ Streitsache (Dispositiv) in Rechtskraft.
 Rechtsmittelfrist unbenützt abläuft. Wird von keiner Partei eine schriftliche Begründung gemäss Art. 259 verlangt, so tritt der Entscheid mit
 Ablauf der Frist, innert welcher eine vollständige Urteilsausfertigung verlangt werden kann, in Rechtskraft.
 3 Ist ein Rechtsmittel ergriffen und wieder zurückgezogen worden, tritt das Erkenntnis mit dem Tage des Rückzuges in Rechtskraft.
-
 4 Erklären die Parteien nach der Eröffnung den Verzicht auf das Rechtsmittel, so wird der Entscheid auf diesen Zeitpunkt rechtskräftig.
 
 Art. 262
@@ -2246,6 +2240,7 @@ Zweiter Vermittlungsversuch
 
 Art. 270a 61)
 Ehescheidung und Ehetrennung
+
 1 Der Einzelrichter behandelt Ehescheidungen oder Ehetrennungen auf gemeinsames Begehren.
 2 Er entscheidet über gemeinsame Begehren mit umfassender Einigung.
 3 Ergibt sich nach der Anhörung oder nach Ablauf der Bedenkfrist, dass die Voraussetzungen für eine Scheidung oder Trennung auf
@@ -2268,7 +2263,13 @@ Güterrechtliche Auseinandersetzung
 der anderen Folgen nicht davon abhängt. Der Vermögensausscheidungsprozess wird vom Kantonsgericht sinngemäss nach den Art. 163 ff.
 durchgeführt. Beide Parteien werden aufgefordert, Anträge zu stellen und zu begründen. Mit der Auflage ist die Androhung zu verbinden, dass
 im Säumnisfalle die Vermögensausscheidung auf Grund der Akten durch Gerichtsurteil erfolge.
-Art. 272 60)
+
+abis) Eingetragene Partnerschaft 71)
+Art. 272 70)
+Auflösung der eingetragenen Partnerschaft 70)
+
+Für die Zuständigkeit und das Verfahren zur Auflösung und zur Ungültigerklärung der eingetragenen Partnerschaft gelten die Bestimmungen
+über das Scheidungsverfahren sinngemäss.
 Art. 273 60)
 Art. 274 60)
 Art. 275 60)
@@ -2301,11 +2302,11 @@ Polizeiliche Vorführung
 
 Androhung polizeilich vorgeführt werden. Die strafrechtliche Verfolgung wegen Ungehorsams gegen amtliche Verfügungen bleibt überdies
 vorbehalten (Art. 292 StGB).
-
 Art. 280 25)
 Weigerung des Beistandes
 
 Verweigert der Beistand die Mitwirkung des Kindes an Untersuchungen im Sinne von Art. 254 Ziff. 2 ZGB, so ist der Vormundschaftsbehörde
+
 Kenntnis zu geben und deren Entscheid abzuwarten.
 
 Unterhalts- und Unterstützungsklagen 25)
@@ -2374,12 +2375,12 @@ Verfahren, Grundsatz
 Prozesse im beschleunigten Verfahren sind besonders rasch und möglichst vorrangig zu behandeln.
 Art. 289a 12)
 Art. 290 4)
-
 Einleitung
 1 Findet ein Sühneverfahren statt, so wird der Rechtsstreit durch Einreichung der Weisung beim Gericht anhängig gemacht.
 2 In den übrigen Fällen wird der Prozess schriftlich oder mündlich beim Gericht angemeldet. Die Klageanmeldung enthält die Bezeichnung der
 
 Parteien, das Rechtsbegehren mit der Angabe des Streitwertes, eine kurze Begründung sowie die Angabe allfälliger Beweismittel.
+
 3 Ein Schriftenwechsel findet in der Regel nicht statt. Der Präsident kann nach Eingang des Rechtsbegehrens oder auf Antrag einer Partei das
 schriftliche Verfahren im Sinne der Art. 163 ff. verfügen und Frist zur Einreichung der Klageschrift ansetzen. 21)
 
@@ -2463,15 +2464,14 @@ Einsprachen gegen die Verfügung über ein Stockwerk.
 Art. 712i 43)
 Ermächtigung des Stockwerkeigentümers zur Eintragung eines Pfandrechts.
 Art. 712q
-Ernennung und Abberufung des Verwalters bei Stock-
-
-und 712r 43)
+Ernennung und Abberufung des Verwalters bei Stockund 712r 43)
 werkeigentum
 Art. 760
 Anordnung von Sicherstellung bei der Nutzniessung.
 Art. 762
 Entziehung des Nutzniessungsgegenstandes bei Mangel von Sicherstellung oder bei widerrechtlichem Gebrauch der Sache.
 Art. 808–811: Sicherungsmassregeln bei Wertverminderung des Grundpfandes.
+
 Art. 839
 Sicherheitsleistung zur Verhütung der Eintragung eines Pfandrechtes von Handwerkern und Unternehmern.
 Art. 860
@@ -2496,11 +2496,8 @@ Verderbnis geratender Sachen.
 Art. 322a und 322c: Bezeichnung des Sachverständigen zur Nachprüfung des Geschäftsergebnisses oder der Provisionsabrechnung. 44)
 Art. 366
 Fristansetzung zur Abhilfe bei vertragswidriger Ausführung des Werkes.
-Art. 367
 Ernennung von Sachverständigen und Beurkundung des Befundes bei Mängeln des abgelieferten Werkes.
-Art. 383
 Fristansetzung zur Herstellung der neuen Auflage eines literarischen oder künstlerischen Werkes.
-Art. 427
 Feststellung des mangelhaften Zustandes des Kommissionsgutes; Mitwirkung beim Verkaufe des schnell in Verderbnis
 geratenden Kommissionsgutes.
 Art. 435
@@ -2562,7 +2559,17 @@ Abs. 3 und 4: Aufhebung der Vollmacht eines Vertreters der Gläubigergemeinschaf
 und des Schuldners.
 Art. 1165
 Abs. 3: Einberufung der Gläubigerversammlung bei Anleihensobligationen auf Begehren von Gläubigern.
+Art. 367
+Art. 383
+Art. 427
+
 Verordnung über das Handelsregister Art. 32 Abs. 2: Untersagung einer Eintragung ins Handelsregister.
+PartG 71)
+Art. 3 Abs. 2
+
+Verweigerung der Zustimmung des gesetzlichen Vertreters einer entmündigten Person zur Eintragung der Partnerschaft; 71)
+Art. 13ff.: Massnahmen zum Schutz der eingetragenen Partnerschaft; 71)
+
 SchKG 46)
 Art. 77
 Zulassung eines nachträglich angebrachten Rechtsvorschlages.
@@ -2594,14 +2601,14 @@ Art. 333ff. 58) Bewilligung der Stundung für die Schuldenbereinigung.
 IPRG 47)
 Art. 96
 Art. 167–168
+FZG 58)
+Art. 5 Abs. 3
 
 Anerkennung ausländischer Entscheidungen, Massnahmen und Urkunden, die einen Nachlass betreffen.
 Anerkennung eines ausländischen Konkursdekretes und Anordnung von sichernden Massnahmen.
 
-FZG 58)
-Art. 5 Abs. 3
-
-Ermächtigung zur Barauszahlung der Austrittsleistung an verheiratete Vorsorgenehmer.
+Ermächtigung zur Barauszahlung der Austrittsleistung an Vorsorgenehmende, welche verheiratet sind oder in eingetragener
+Partnerschaft leben.
 
 Art. 292 57)
 Art. 293 2)
@@ -3024,7 +3031,7 @@ b) gegen Verfügungen, mit denen ein verspäteter Rechtsvorschlag zugelassen, ü
 mangelnden neuen Vermögens entschieden, Rechtsöffnung gewährt oder Konkurs in der Wechselbetreibung eröffnet wurde; ist die
 Rechtsöffnung auf Grund eines ausländischen Urteils gewährt worden, so ist der Rekurs zulässig; 13)
 c) gegen Verfügungen, mit denen über vorsorgliche Massnahmen vor Anhängigmachung eines Rechtsstreites entschieden wurde; 6)
-d) gegen Verfügungen über Eheschutzmassnahmen; 6)
+d) gegen Verfügungen über Eheschutzmassnahmen und Massnahmen zum Schutz der eingetragenen Partnerschaft; 70)
 6. gegen Erledigungsbeschlüsse und -verfügungen im nichtstreitigen Verfahren.
 Art. 355
 Umfang der Anfechtung
@@ -3390,8 +3397,7 @@ Verfahren, vom 14. März 1930;
 
 Ehegatten, vom 14. März 1923;
 11. das Gesetz über die unentgeltliche Verbeiständung in Zivilprozessachen, vom 30. Dezember 1918;
-12.
-die Verordnung über die unentgeltliche Verbeiständung und Erlass von Prozesskosten in Haftpflichtprozessen Bedürftiger, vom 30.
+12. die Verordnung über die unentgeltliche Verbeiständung und Erlass von Prozesskosten in Haftpflichtprozessen Bedürftiger, vom 30.
 November 1887;
 13. §§ 8 und 9 der Verordnung des Regierungsrates betreffend den Vollzug des eidgenössischen Fabrikgesetzes, vom 24. März 1920.
 Fussnoten:
@@ -3452,8 +3458,8 @@ Januar 1977 (Amtsblatt 1976, S. 1593).
 1979 (Amtsblatt 1978, S. 751). Vom Bundesrat genehmigt am 21.
 September 1978.
 34) Siehe Art. 293 ff. SchKG.
-
 35) Aufgehoben durch G vom 19. August 1996, in Kraft getreten am 1. Januar
+
 1997 (Amtsblatt 1996, S. 1171 und 1868).
 36) SR 823.11.
 37) SR 221.213.2.
@@ -3519,8 +3525,8 @@ genehmigt am 20. Oktober 1999.
 2001 (Amtsblatt 2000, S. 1785; 2001, S. 474).
 65) Aufgehoben durch G vom 4. Dezember 2000, in Kraft getreten am 1.
 April 2001 (Amtsblatt 2000, S. 1785; 2001, S. 474).
-
 66) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September
+
 2004 (Amtsblatt 2004, S. 725, S. 1263).
 67) Aufgehoben durch G vom 17. Mai 2004, in Kraft getreten am 1.
 September 2004 (Amtsblatt 2004, S. 725, S. 1263).
@@ -3529,3 +3535,7 @@ September 2004 (Amtsblatt 2004, S. 725, S. 1263).
 2004 (Amtsblatt 2004, S. 707, S. 1263).
 69) Fassung gemäss G vom 3. Mai 2004, in Kraft getreten am 1. Januar 2005
 (Amtsblatt 2004, S. 1825, S. 1875).
+70) Fassung gemäss G vom 3. Juli 2006, in Kraft getreten am 1. Januar 2007
+(Amtsblatt 2006, S. 929, S. 1547).
+71) Eingefügt durch G vom 3. Juli 2006, in Kraft getreten am 1. Januar 2007
+(Amtsblatt 2006, S. 929, S. 1547).
