@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "871.11"
 title: "Feuerschutz- und Feuerwehrgesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/101557/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/101566/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19780"
 format: "pdf"
 ---
@@ -286,6 +286,7 @@ Art. 26
 Höchst- und Mindestalter
 Die Gemeinde kann Personen zwischen dem 19. und dem 60. Altersjahr für Feuerwehrdienstleistungen
 [Fassung vom 25. 3. 2002] einsetzen.
+
 Art. 27
 Ausgestaltung
 1 Der Feuerwehrdienst [Fassung vom 25. 3. 2002] ist persönlich zu leisten; eine Stellvertretung ist
@@ -559,7 +560,7 @@ d
 Pflichten, die ein ordnungsgemässer Feuerwehrbetrieb [Fassung vom 25. 3. 2002] mit sich bringt,
 nicht erfüllt.
 
-2 In schweren Fällen kann überdies auf Haft erkannt werden.
+2 In schweren Fällen kann auf Busse bis zu 50 000 Franken erkannt werden. [Fassung vom 14. 12. 2004]
 3 In besonders leichten Fällen kann von Strafe abgesehen werden.
 
 Art. 48
@@ -620,3 +621,5 @@ BAG 01–91, in Kraft am 1. 1. 2002
 BAG 02–67, in Kraft am 1. 1. 2003
 24.6.2004 G
 Kantonales Bevölkerungsschutz- und Zivilschutzgesetz, BAG 04–100 (Art. 82), in Kraft am 1. 1. 2005
+14.12.2004 G
+über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
