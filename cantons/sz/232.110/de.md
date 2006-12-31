@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "232.110"
 title: "Zivilprozessordnung"
 lang: "de"
-version: "2004-02-01"
-source: "https://www.lexfind.ch/tolv/84096/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/84099/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17028"
 format: "pdf"
 ---
@@ -67,7 +67,7 @@ Verweisung
 Soweit diese Verordnung nichts anderes bestimmt, wird die sachliche Zuständigkeit der Gerichte durch die Gerichtsordnung und die übrige Gesetzgebung
 festgelegt.
 
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 1
 
@@ -165,8 +165,7 @@ b) Bei Rechtsgefährdung
 Ist Gefahr im Verzug, so können urteilsfähige Handlungsunfähige vorläufig
 selbst das Nötige vorkehren.
 2
-Das Gericht gibt dem gesetzlichen Vertreter oder, wenn ein solcher nicht
-bekannt ist, der Vormundschaftsbehörde unverzüglich vom Bestehen des Prozesses Kenntnis. Nötigenfalls bestellt es vorläufig selbst einen Vertreter.
+Das Gericht gibt dem gesetzlichen Vertreter oder, wenn ein solcher nicht bekannt ist, der Vormundschaftsbehörde unverzüglich vom Bestehen des Prozesses Kenntnis. Nötigenfalls bestellt es vorläufig selbst einen Vertreter.
 § 28
 
 7
@@ -194,7 +193,7 @@ b) Zustellungsempfänger
 
 Eine Partei, an die im Inland keine Zustellungen erfolgen können, kann verpflichtet werden, in der Schweiz einen Zustellungsempfänger zu bezeichnen.
 Wenn sie der gerichtlichen Aufforderung nicht nachkommt, können die Zustellungen durch Veröffentlichung erfolgen oder unterbleiben.
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 3
 
@@ -326,7 +325,7 @@ ihren Prozesshandlungen in Widerspruch steht.
 Der Prozess darf durch den Beitritt des Nebenintervenienten nicht wesentlich
 verzögert werden.
 
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 5
 
@@ -469,7 +468,7 @@ Der Kläger kann im gleichen Verfahren mehrere Rechtsbegehren gegen den
 Beklagten erheben, sofern für sie die Zuständigkeit des Gerichtes gegeben und
 die gleiche Verfahrensart vorgesehen ist.
 
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 7
 
@@ -595,7 +594,7 @@ b) Bemessung
 
 Die Prozessentschädigung wird nach Ermessen festgesetzt. Die Parteien können
 dem Gericht bis zur Fällung des Entscheides ihre Rechnung vorlegen.
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 9
 
@@ -716,7 +715,7 @@ Parteien, denen die Mittel fehlen, um neben dem Lebensunterhalt für sich und
 ihre Familie die Gerichtskosten aufzubringen, wird auf Gesuch hin die unentgeltliche Prozessführung bewilligt, sofern der Prozess nicht als aussichtslos
 erscheint.
 
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 11
 
@@ -857,7 +856,7 @@ abzuhalten, offenbar unbegründete Klagen zu erheben oder begründete Rechtsbege
 2
 Über Äusserungen von Parteien am Sühnevorstand, ausgenommen über Ehrverletzungen oder andere strafbare Handlungen, darf der Vermittler nicht als
 Zeuge einvernommen werden.
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 13
 
@@ -873,8 +872,7 @@ a) Allgemein
 
 Entscheide im Sinne von § 7 Abs. 2 der Gerichtsordnung hat der Vermittler
 kurz zu begründen. Erhebt eine Partei innert zehn Tagen schriftlich Einsprache,
-so fällt der Entscheid dahin und der Vermittler stellt die Weisung aus. Die
-Einsprache muss nicht begründet werden.
+so fällt der Entscheid dahin und der Vermittler stellt die Weisung aus. Die Einsprache muss nicht begründet werden.
 2
 Soweit das Verfahren durch Vergleich, Rückzug oder Anerkennung der Klage
 hinfällig wird, schreibt es der Vermittler als erledigt ab. Sein Erkenntnis, die
@@ -990,7 +988,7 @@ Die Klageschrift kann rechtliche Erörterungen enthalten.
 Wirkungen der Rechtshängigkeit
 
 Soweit nichts anderes bestimmt ist, hat die Rechtshängigkeit folgende Wirkungen:
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 15
 
@@ -1100,7 +1098,7 @@ macht, dass sie diese aus zureichenden Gründen nicht rechtzeitig vorgebracht ha
 5. Behauptungen und Bestreitungen nach gerichtlichen Anordnungen als Folge
 der Befragung durch den Richter.
 
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 17
 
@@ -1225,7 +1223,7 @@ Richtigkeit hat.
 2
 Klärt das Gericht den Sachverhalt von Amtes wegen ab, so ist der säumige
 Beklagte mit Anträgen, Sachdarstellungen und Einreden ausgeschlossen.
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 19
 
@@ -1346,7 +1344,7 @@ die Folgen der Aussageverweigerung sowie auf die Straffolgen einer falschen
 Beweisaussage nach Art. 306 des Strafgesetzbuches aufmerksam gemacht.
 3
 Das Gericht würdigt die Beweisaussage nach freier Überzeugung.
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 21
 
@@ -1417,8 +1415,7 @@ Zeugnisverweigerungsrecht
 Es können verweigert werden:
 1. Aussagen, die zur Schande oder zum unmittelbaren Nachteil des Zeugen
 oder ihm nahestehender Personen gemacht werden müssten;
-2. Aussagen über Tatsachen, welche dem Zeugen in seiner Stellung als Seelsorger, Arzt, Anwalt, Vormund, Beistand, Sozialarbeiter oder als deren
-Hilfsperson anvertraut worden sind, oder die er in dieser Stellung wahrgenommen hat;
+2. Aussagen über Tatsachen, welche dem Zeugen in seiner Stellung als Seelsorger, Arzt, Anwalt, Vormund, Beistand, Sozialarbeiter oder als deren Hilfsperson anvertraut worden sind, oder die er in dieser Stellung wahrgenommen hat;
 
 22
 
@@ -1447,16 +1444,19 @@ Das Gericht kann den Gegenstand der Einvernahme in der Zeugenvorladung
 kurz umschreiben und dem Zeugen aufgeben, bestimmte Urkunden und Gegenstände zur Verhandlung mitzubringen.
 § 135
 
+29
+
 Säumnisfolgen
 
 1
 
 Bleibt der Zeuge der Einvernahme fern, ohne dass er sich innert Frist genügend zu entschuldigen vermag, so hat er die dadurch verursachten Kosten und
-Entschädigungen zu tragen. Überdies kann er mit Ordnungsbusse und Haft
-bestraft und polizeilich vorgeführt werden.
+Entschädigungen zu tragen. Überdies kann er mit Ordnungsbusse bestraft und
+polizeilich vorgeführt werden.
 2
-Verweigert der Zeuge unbefugt die Aussage, so wird er nach ergangener Androhung vom erkennenden Gericht mit Busse bis 500 Franken oder mit Haft bis
-zu zehn Tagen bestraft. Wenn er die Weigerung fortsetzt, wird er dem Strafrichter zur Bestrafung wegen Ungehorsams überwiesen. Die zivilrechtliche Schadenersatzpflicht des Zeugen gegenüber dem Beweisführer bleibt vorbehalten.
+Verweigert der Zeuge unbefugt die Aussage, so wird er nach ergangener Androhung vom erkennenden Gericht mit Busse bis Fr. 500.-- oder mit Freiheitsentzug bis zu zehn Tagen bestraft. Wenn er die Weigerung fortsetzt, wird er dem
+Strafrichter zur Bestrafung wegen Ungehorsams überwiesen. Die zivilrechtliche
+Schadenersatzpflicht des Zeugen gegenüber dem Beweisführer bleibt vorbehal
 § 136
 
 Form der Einvernahme:
@@ -1470,7 +1470,7 @@ Der Zeuge wird auf das Zeugnisverweigerungsrecht hingewiesen, wenn nicht
 auszuschliessen ist, dass er sich darauf berufen kann. Ist dieser Hinweis unterblieben, obwohl der Zeuge die Aussage hätte verweigern dürfen, so ist das
 Zeugnis ungültig.
 
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 23
 
@@ -1603,7 +1603,7 @@ Umständen zugemutet werden darf.
 Die unberechtigte Weigerung Dritter zieht die gleichen Säumnisfolgen nach
 sich wie beim Zeugen.
 
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 25
 
@@ -1728,7 +1728,7 @@ Beschluss oder Verfügung.
 Auf Grund einer Parteierklärung, insbesondere eines Vergleiches, erfolgt die
 Erledigung erst, wenn das Gericht festgestellt hat, dass die Erklärung zulässig
 und klar ist.
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 27
 
@@ -1759,7 +1759,7 @@ Wird im Rechtsmittelverfahren ein prozessleitender Entscheid aufgehoben, so
 werden die auf ihm beruhenden späteren Entscheide von Amtes wegen aufgehoben.
 § 164
 
-29
+30
 
 b) Materielle Rechtskraft
 
@@ -1837,7 +1837,7 @@ wenn dies nicht möglich ist, zu bezeichnen.
 Der Richter kann Fristen ansetzen, um Beweise beizubringen.
 § 172
 
-30
+31
 
 Verfahren auf einseitiges Vorbringen
 
@@ -1851,14 +1851,14 @@ den Sachverhalt von Amtes wegen fest. Eine Überweisung ins ordentliche Verfahre
 3
 Der Gesuchsteller trägt in der Regel die Gerichtskosten.
 
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 29
 
 232.110
 § 173
 
-31
+32
 
 Eheschutzverfahren
 
@@ -1898,7 +1898,7 @@ Gründe der Rechtssicherheit entgegenstehen.
 B. Befehlsverfahren
 § 176
 
-32
+33
 
 Zulässigkeit
 
@@ -1912,7 +1912,7 @@ Voraussetzung glaubhaft gemacht wird und der Prozess an diesem Gericht
 noch nicht rechtshängig ist.
 § 177
 
-33
+34
 
 Anordnungen
 
@@ -1947,7 +1947,7 @@ Wird Einsprache erhoben, so fällt die provisorische Verfügung dahin, sofern
 der Richter nichts Gegenteiliges anordnet, und es wird zur Verhandlung vorgeladen.
 § 179
 
-34
+35
 
 Allgemeine Verbote
 
@@ -1986,7 +1986,7 @@ Der Richter kann von einer vorsorglichen Massnahme absehen oder die bereits
 getroffene Massnahme aufheben, wenn der Beklagte seinerseits angemessene
 Sicherheit leistet.
 
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 31
 
@@ -2059,7 +2059,7 @@ Verfahren, soweit hiefür keine besonderen Bestimmungen vorgesehen sind.
 V. Schiedsgerichte
 § 189
 
-35
+36
 
 Zuständigkeit bei internationaler Schiedsgerichtsbarkeit
 
@@ -2071,7 +2071,7 @@ Das Kantonsgericht ist Beschwerdeinstanz im Sinne von Art. 191 Abs. 2 des
 Bundesgesetzes über das Internationale Privatrecht.
 § 189a
 
-36
+37
 
 Schiedsgerichtsverfahren
 
@@ -2083,7 +2083,7 @@ VI. Rechtsmittel
 A. Berufung
 § 190
 
-37
+38
 
 Zulässigkeit
 
@@ -2097,14 +2097,14 @@ Aufschiebende Wirkung
 Die Berufung hemmt Rechtskraft und Vollstreckbarkeit des Urteils im Umfang
 der Berufungsanträge.
 
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 33
 
 232.110
 § 192
 
-38
+39
 
 Berufungserklärung
 
@@ -2128,7 +2128,7 @@ Ist die Berufung verspätet oder nicht zulässig, so tritt die Berufungsinstanz
 ohne weiteres Verfahren auf die Berufung nicht ein.
 § 195
 
-39
+40
 
 Berufungsschrift
 
@@ -2144,7 +2144,7 @@ Erweist sich die Berufung sofort als unbegründet, wird über sie ohne weiteres
 Verfahren entschieden.
 § 196
 
-40
+41
 
 Berufungsantwort
 
@@ -2161,7 +2161,7 @@ Beweisverfahrens bleibt vorbehalten.
 § 197
 1
 
-41
+42
 
 Anschlussberufung
 
@@ -2179,7 +2179,7 @@ Schriftenwechsels zurückgezogen, oder wird darauf nicht eingetreten, so fällt
 die Anschlussberufung dahin.
 § 198
 
-42
+43
 
 Beschränktes Novenrecht
 
@@ -2189,7 +2189,7 @@ Beweismittel bezeichnen, sofern die Voraussetzungen gemäss § 104 Ziffern 2
 bis 5 vorliegen.
 § 199
 
-43
+44
 
 Ehesachen
 
@@ -2197,7 +2197,7 @@ Im Prozess über Ungültigkeit, Scheidung oder Trennung der Ehe bleiben die
 bundesrechtlichen Bestimmungen über das Rechtsmittelverfahren vorbehalten.
 § 200
 
-44
+45
 
 Berufungsverhandlung
 
@@ -2227,10 +2227,10 @@ zulässig war.
 
 Berufungsentscheide
 
-Die Berufungsinstanz fällt im Rahmen der Berufungsanträge einen neuen Endentscheid. Statt dessen kann sie ausnahmsweise das erstinstanzliche Urteil
+Die Berufungsinstanz fällt im Rahmen der Berufungsanträge einen neuen Endentscheid. Stattdessen kann sie ausnahmsweise das erstinstanzliche Urteil
 aufheben und den Prozess zur Durchführung eines Beweisverfahrens, nötigenfalls auch zur Wiederholung und Ergänzung des Hauptverfahrens und zur Neubeurteilung an die erste Instanz zurückweisen.
 
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 35
 
@@ -2239,7 +2239,7 @@ SRSZ 1.2.2004
 B. Rekurs
 § 203
 
-45
+46
 
 Zulässigkeit:
 a) Im ordentlichen Verfahren
@@ -2254,7 +2254,7 @@ der Sache nicht geschätzt werden kann gegen:
 eingestellt wird, oder welche Prozess- oder Arrestkautionen oder vorsorgliche Massnahmen betreffen.
 § 204
 
-46
+47
 
 b) im summarischen Verfahren
 
@@ -2296,7 +2296,7 @@ abhängig machen.
 232.110
 § 208
 
-47
+48
 
 Frist und Form des Rekurses
 
@@ -2313,7 +2313,7 @@ eine kurze Frist zur Behebung des Mangels angesetzt unter der Androhung, dass
 sonst auf den Rekurs nicht eingetreten werde.
 § 209
 
-48
+49
 
 Rekursantwort
 
@@ -2357,7 +2357,7 @@ Nachteil des Nichtigkeitsklägers:
 2. auf einer aktenwidrigen oder willkürlichen tatsächlichen Annahme;
 3. auf einer Verletzung klaren materiellen Rechtes.
 
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 37
 
@@ -2387,7 +2387,7 @@ Aufschiebende Wirkung
 Die Nichtigkeitsbeschwerde hemmt Rechtskraft und Vollstreckbarkeit des angefochtenen Entscheides nicht, sofern die Kassationsinstanz nichts anderes anordnet. Die Erteilung der aufschiebenden Wirkung kann von einer Sicherheitsleistung abhängig gemacht werden.
 § 217
 
-49
+50
 
 Frist
 
@@ -2476,7 +2476,7 @@ Beweismittel;
 drei Monate verflossen sind.
 2
 Der angefochtene Entscheid soll beigelegt werden.
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 39
 
@@ -2511,7 +2511,7 @@ inländischen Schiedsgerichten angeordnet worden sind, werden vollstreckt,
 soweit sie nach schwyzerischem Recht zulässig sind.
 § 230
 
-50
+51
 
 c) Ausländische Entscheide
 
@@ -2603,7 +2603,7 @@ der Pflicht, so kann der Kläger Schadenersatz wegen Nichterfüllung verlangen.
 2
 Der Schadenersatz wird im Befehlsverfahren festgesetzt, wenn dies nicht
 schon durch das erkennende Gericht erfolgt ist.
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 41
 
@@ -2611,23 +2611,23 @@ SRSZ 1.2.2004
 VIII. Übergangs- und Schlussbestimmungen
 § 238
 
-51
+52
 
 § 239
 
-52
+53
 
 § 240
 
-53
+54
 
 § 241
 
-54
+55
 
 § 242
 
-55
+56
 
 § 243
 
@@ -2637,7 +2637,7 @@ Der Regierungsrat ist beauftragt, die von ihm erlassenen Verordnungen den
 Vorschriften dieser Verordnung anzupassen.
 § 244
 
-56
+57
 
 Übergangsbestimmungen
 
@@ -2653,7 +2653,7 @@ eröffnet werden, bestimmen sich die Weiterziehbarkeit und das Verfahren vor
 der Rechtsmittelinstanz nach neuem Recht.
 § 244a
 
-57
+58
 
 Übergangsbestimmung zur Änderung vom 27. November 2003
 
@@ -2670,7 +2670,7 @@ Kantonsverfassung unterstellt.
 2
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-58
+59
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
 Übergangsbestimmung zur Änderung vom 17. März 1988
@@ -2682,8 +2682,8 @@ Vorschriften der bisherigen Zivilprozessordnung zu Ende zu führen.
 1
 
 GS 16-563 mit Änderungen vom 17. März 1988 (GS 17-777), vom 27. Oktober 1993 (GS 18360), vom 8. Mai 1996 (GS 19-118), vom 4. September 1996 (GS 19-151), vom 27. Oktober
-1999 (GS 19-447), vom 22. November 2000 (GS 19-645), vom 29. Mai 2002 (AnwV; Abl 2002
-923) und vom 27. November 2003 (Abl 2003 1933).
+1999 (GS 19-447), vom 22. November 2000 (GS 19-645), vom 29. Mai 2002 (AnwV; GS 20224), vom 27. November 2003 (GS 20-441) und vom 15. Februar 2006 (Rechtspflegeerlasse; GS
+21-61c.)
 2
 SRSZ 100.000.
 3
@@ -2724,6 +2724,7 @@ Abs. 2 aufgehoben am 27. Oktober 1993.
 29
 30
 31
+32
 
 Abs. 1 in der Fassung vom 22. November 2000 und Abs. 3 neu eingefügt am 17. März 1988.
 Abs. 2 neu eingefügt am 27. November 2003.
@@ -2744,21 +2745,22 @@ Abs. 1, 2 und 4 (neu) in der Fassung vom 17. März 1988.
 Abs. 3 in der Fassung vom 27. November 2003.
 Abs. 1 in der Fassung vom 27. Oktober 1999.
 Abs. 2 in der Fassung vom 29. Mai 2002.
+Fassung vom 15. Februar 2006.
 Abs. 3 und 4 am 27. Oktober 1993 aufgehoben.
 Abs. 2 aufgehoben am 22. November 2000.
 Fassung vom 17. März 1988.
 
-32
+33
 
 Ziff. 2 in der Fassung vom 4. September 1996 und Ziff. 3 in der Fassung vom 22. November
 2000.
-33
-Ziffer 4 neu eingefügt am 17. März 1988.
 34
+Ziffer 4 neu eingefügt am 17. März 1988.
 35
 36
 37
 38
+39
 
 Abs. 3 in der Fassung vom 17. März 1988.
 Fassung vom 27. Oktober 1993.
@@ -2766,34 +2768,34 @@ Neu eingefügt am 27. Oktober 1993.
 Ziffern 1 und 2 in der Fassung vom 27. November 2003.
 Abs. 1 in der Fassung vom 17. März 1988 und Abs. 2 in der Fassung vom 27. November 2003.
 
-39
+40
 
 Abs. 1 und 2 in der Fassung vom 17. März 1988 und Abs. 3 neu eingefügt am 27. November
 2003.
 Abs. 1 und 2 (neu) in der Fassung vom 17. März 1988.
 
-40
 41
 42
 
 Abs. 2 (neu) in der Fassung vom 17. März 1988, der bisherige Abs. 2 wird zu Abs. 3.
-Fassung vom 27. November 2003.
 
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 43
 
 232.110
 43
+44
 
+Fassung vom 27. November 2003.
 Fassung vom 27. Oktober 1999.
 
-44
+45
 
 Abs. 1 und 2 in der Fassung vom 17. März 1988 und Abs. 4 neu eingefügt am 27. November
 2003.
-45
 Fassung vom 27. November 2003.
+
 46
 47
 48
@@ -2806,6 +2808,7 @@ Fassung vom 27. November 2003.
 55
 56
 57
+58
 
 Fassung vom 27. November 2003.
 Fassung vom 27. November 2003.
@@ -2820,11 +2823,11 @@ Aufgehoben am 17. März 1988.
 Abs. 2 aufgehoben am 17. März 1988.
 Neu eingefügt am 27. November 2003.
 
-58
+59
 
 Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 17. März 1988 am 1. Februar 1989 (GS 17-781), vom 27. Oktober 1993 am 1. Januar 1994 (GS 18-362), vom 4. September 1996 am 1. Januar 1997 (Abl 1996 1571), vom 27. Oktober 1999 am 1. Januar 2000
 (Abl 1999 1846), vom 22. November 2000 am 1. Januar 2001 (Abl 2001 91), vom 29. Mai
-2002 am 1. September 2002 (Abl 2002 923) und vom 27. November 2003 am 1. Februar 2004
-(Abl 2004 42).
+2002 am 1. September 2002 (Abl 2002 923), vom 27. November 2003 am 1. Februar 2004 (Abl
+2004 42) und vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090).
 
 44
