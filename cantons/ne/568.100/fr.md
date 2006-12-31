@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "568.100"
 title: "Arrêté d'exécution du concordat sur les entreprises de sécurité"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/61291/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/61292/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11584"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Arrêté
 d'exécution du concordat sur les entreprises de sécurité
 
 Etat au
-24 mai 2006
+er
+1 janvier 2007
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu le concordat du 18 octobre 1996 sur les entreprises de sécurité1);
@@ -279,81 +280,84 @@ Emoluments
 Art. 1220) Les émoluments spécifiques suivants sont perçus:
 Fr.
 a) octroi d'une autorisation:
-– d'exploiter ...........................................................................
-– d'engager ou d'exercer .......................................................
-– temporaire (forfait par agent) .............................................
+– d'exploiter ....................................................................................
+– d'engager ou d'exercer ................................................................
+– temporaire (forfait par agent) ......................................................
 
 400.–
 200.–
 50.–
 
 b) renouvellement d'autorisation:
-– d'exploiter ..........................................................................
-– d'engager ou d'exercer .......................................................
+– d'exploiter ...................................................................................
+– d'engager ou d'exercer ................................................................
 
 200.–
 100.–
 
 c) reconnaissance d'autorisation ou de certificat de capacité émanant
-d'autres cantons .....................................................................
+d'autres cantons ..............................................................................
 
 50.–
 
 d) retrait d'autorisation:
-– d'exploiter ...........................................................................
-– d'engager un chef de succursale .......................................
-– d'engager ou d'exercer .......................................................
+– d'exploiter ....................................................................................
+– d'engager un chef de succursale ................................................
+– d'engager ou d'exercer ................................................................
 
 200.–
 100.–
 100.–
 
-e) approbation des matériels utilisés ..........................................
+e) approbation des matériels utilisés ...................................................
 
 100.–
 
-f) test d'aptitude pour chiens ......................................................
+f) test d'aptitude pour chiens ...............................................................
 
 300.–
 
-– autorisation d'engagement d'un chien ................................
+– autorisation d'engagement d'un chien .........................................
 
 50.–
 
-g) duplicata de carte concordataire de légitimation ....................
+g) duplicata de carte concordataire de légitimation .............................
 
 20.–
 
 h) frais d'examens:
-– 1 partie ...............................................................................
-– 2 parties .............................................................................
-– 3 parties .............................................................................
+– 1 partie ........................................................................................
+– 2 parties ......................................................................................
+– 3 parties ......................................................................................
 
 200.–
 400.–
 500.–
 
 i) décisions administratives (art. 13, al. 3, CES):
-– avertissement .....................................................................
-– suspension .........................................................................
-Voies de droit
+– avertissement ..............................................................................
+– suspension ..................................................................................
+– décision de refus d’engager du personnel ou d’engager une
+agence ........................................................................................
 
-Art. 1321) 1Les décisions prises en application du concordat et du présent
-arrêté peuvent faire l'objet d'un recours au Département de la justice, de la
 19)
-
-Teneur selon A du 30 août 2004 (FO 2004 N° 68)
-Teneur selon A du 30 août 2004 (FO 2004 N° 68)
-21)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 20)
 
 4
 
 200.–
 400.–
+100.–
+
+Teneur selon A du 30 août 2004 (FO 2004 N° 68)
+Teneur selon A du 30 août 2004 (FO 2004 N° 68) et A du 15 novembre 2006 (FO 2006 N°
+88)
 
 568.100
+Voies de droit
+
+Art. 1321) 1Les décisions prises en application du concordat et du présent
+arrêté peuvent faire l'objet d'un recours au Département de la justice, de la
 sécurité et des finances, puis au Tribunal administratif, conformément à la loi
 sur la procédure et la juridiction administratives, du 27 juin 197922).
 2
@@ -387,8 +391,10 @@ Le présent arrêté entre en vigueur le 1er janvier 1999.
 Il est publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+21)
 22)
 
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 RSN 152.130
 
 5
