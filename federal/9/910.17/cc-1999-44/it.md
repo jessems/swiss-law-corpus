@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/44"
 title: "Ordinanza del 7 dicembre 1998 concernente i contributi di superficie e di trasformazione nella campicoltura (Ordinanza sui contributi nella campicoltura, OCCamp)"
 short: "OCCamp"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20060401-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e di trasformazione nella campicoltura
 910.17
 
 (Ordinanza sui contributi nella campicoltura, OCCamp)
-del 7 dicembre 1998 (Stato 21 marzo 2006)
+del 7 dicembre 1998 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 177 capoverso 1 e 180 capoverso 3 della legge del 29 aprile 19981
@@ -267,7 +267,8 @@ osservanza del tipo di gestione o di utilizzazione notificato, o se gli acquiren
 segnalano tali fatti, lo comunica senza indugio al gestore.
 5 Se il gestore contesta i risultati del controllo può chiedere, entro i tre giorni feriali
 
-seguenti, che il Cantone effettui, nel giro di 48 ore, un ulteriore controllo dell’azienda e dei campi. Il raccolto del campo oggetto della contestazione non può
+seguenti, che il Cantone effettui, nel giro di 48 ore, un ulteriore controllo
+dell’azienda e dei campi. Il raccolto del campo oggetto della contestazione non può
 essere effettuato prima del nuovo controllo.
 6 I Cantoni allestiscono ogni anno, in base alle indicazioni dell’Ufficio federale
 
@@ -469,8 +470,8 @@ Domande
 
 1 Le domande per il riconoscimento di un impianto pilota o di un impianto di dimo-
 
-strazione devono essere presentate all’Ufficio federale al più tardi quattro mesi
-prima della sollecitazione del contributo.
+strazione devono essere presentate all’Ufficio federale al più tardi il 1° febbraio
+dell’anno in cui vengono fatti valere i contributi.30
 2 Le domande di contributi di cui all’articolo 9 capoverso 1 e all’articolo 10 capo-
 
 verso 4 devono essere presentate all’organizzazione incaricata al più tardi quattro
@@ -483,10 +484,13 @@ tate all’Ufficio federale al più tardi quattro mesi dopo la trasformazione de
 4 Se la domanda è incompleta o non è compilata correttamente, l’autorità competente
 
 accorda un termine supplementare di tre giorni lavorativi per la rettifica.
-5 Le domande trasmesse per fax sono ammesse a condizione che l’originale per-
+5 Le
 
-venga all’Ufficio federale il giorno feriale seguente. È determinante il timbro postale
-o, in caso di consegna personale, la data di ricezione.
+domande trasmesse per fax o Internet sono ammesse a condizione che
+l’originale pervenga all’Ufficio federale il giorno feriale seguente la scadenza del
+termine di inoltro. Fanno fede l’ora stampata sul fax o l’ora di entrata dell'invio via
+Internet. È determinante il timbro postale o, in caso di consegna personale, la data di
+ricezione.31
 
 Capitolo 3: Sanzioni amministrative e notifica delle decisioni
 Art. 14
@@ -494,6 +498,10 @@ Art. 14
 Riduzione e diniego dei contributi
 
 1 I Cantoni riducono o negano i contributi se il richiedente:
+
+29
+30
+31
 
 a.
 
@@ -512,24 +520,27 @@ d.
 non osserva le condizioni e gli oneri postigli dalla presente ordinanza o
 altrimenti;
 
+Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
+(RU 2001 2507).
+Nuovo testo giusta il n. I dell’O dell'8 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4829).
+Nuovo testo giusta il n. I dell’O dell'8 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4829).
+
+7
+
+910.17
 e.
+
+Agricoltura
 
 non osserva le prescrizioni rilevanti per l’agricoltura della legge sulla protezione delle acque, della legge sulla protezione dell’ambiente o della legge
 sulla protezione della natura e del paesaggio; la mancata osservanza di queste disposizioni deve essere stabilita da una decisione definitiva.
 
 2 In caso di violazione intenzionale e ripetuta delle prescrizioni i Cantoni possono
 rifiutare di versare contributi per due fino a cinque anni al massimo.
-29
 
-Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
-(RU 2001 2507).
-
-7
-
-910.17
-Art. 1530
-
-Agricoltura
+Art. 1532
 
 Notifica delle decisioni
 
@@ -539,7 +550,7 @@ su domanda.
 2 I Cantoni notificano all’Ufficio federale le decisioni su ricorso.
 
 Capitolo 4: Disposizioni finali
-Art. 1631
+Art. 1633
 
 Esecuzione
 
@@ -548,16 +559,16 @@ Esecuzione
 non sia affidata ai Cantoni o all’organizzazione incaricata.
 2 Esso vigila sull’esecuzione da parte dei Cantoni e dell’organizzazione incaricata.
 
-Art. 1732
+Art. 1734
 Art. 18
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-30
-31
 32
+33
+34
 
 8
 
