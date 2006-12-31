@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/122379/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/122386/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -118,7 +118,7 @@ Gondiswil
 
 19.
 
-Gutenburg
+... [Abrogé le 1. 11. 2006]
 
 20.
 
@@ -538,7 +538,7 @@ District d'Interlaken
 District de Konolfingen
 178. Aeschlen
 178a. Allmendingen [Introduit le 19. 5. 1993]
-179. Arni
+179. Arni (BE) [Teneur du 1. 11. 2006]
 [Arni bei Biglen]
 180. Biglen
 181. Bleiken bei Oberdiessbach
@@ -693,8 +693,8 @@ District de Seftigen
 317. ... [Abrogé le 14. 1. 2004]
 318. Gelterfingen
 319. Gerzensee
-
 320. Gurzelen
+
 321. Jaberg
 322. Kaufdorf
 323. Kehrsatz
@@ -734,18 +734,17 @@ District de Thoune
 353. Eriz
 354. Fahrni
 [Fahrni bei Thun]
-355. Forst
-[Forst bei Längenbühl [Correction du 15. 11. 1982] ]
-
+355. Forst-Längenbühl [Teneur du 1. 11. 2006]
 356. Heiligenschwendi
 357. Heimberg
+
 358. Hilterfingen
 359. Höfen
 [Höfen bei Thun]
 360. Homberg
 [Homberg bei Thun]
 361. Horrenbach-Buchen
-362. Längenbühl
+362. ... [Abrogé le 1. 11. 2006]
 363. Oberhofen am Thunersee
 364. Oberlangenegg
 365. Pohlern
@@ -779,9 +778,9 @@ District de Wangen
 390. Bollodingen
 391. Farnern
 392. Graben
-
 393. Heimenhausen
 394. Hermiswil
+
 395. Herzogenbuchsee
 396. Inkwil
 397. Niederbipp
@@ -822,10 +821,10 @@ BL 1984/64; en vigueur dès le 21. 3. 1984
 30.3.1988 ACE
 No 1567; en vigueur dès le 30. 3. 1988
 19.5.1993 ACE
-
 BL 1993; en vigueur dès le 1. 1. 1993
 19.2.1997 O
 ROB 97–27; en vigueur dès le 1. 7. 1996
+
 12.12.2001 L
 ROB 02–5 (II.); L sur l'organisation du Conseil-exécutif et de l'administration (L d'organisation, LOCA); en
 vigueur dès le 25. 2. 2002
@@ -833,3 +832,5 @@ vigueur dès le 25. 2. 2002
 ROB 04–7; en vigueur dès le 1. 1. 2004
 15.12.2004 L
 ROB 05–26; en vigueur dès le 1. 1. 2005
+1.11.2006 ACE
+ROB 06–126; en vigueur dès le 1. 1. 2007
