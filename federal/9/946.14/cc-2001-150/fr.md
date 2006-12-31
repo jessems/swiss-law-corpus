@@ -4,17 +4,18 @@ sr: "946.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/150"
 title: "Loi fédérale du 6 octobre 2000 sur la promotion des exportations"
 lang: "fr"
-version: "2001-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/150/20010301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-150-20010301-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/150/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-150-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Loi fédérale
 sur la promotion des exportations
+du 6 octobre 2000 (Etat le 13
 
 946.14
 
-du 6 octobre 2000 (Etat le 17 avril 2001)
+juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 101, al. 1, de la Constitution1,
@@ -72,14 +73,13 @@ Mandat
 1 L’office compétent3 charge un ou plusieurs tiers (ci-après mandataire) de la pro-
 
 motion des exportations en lui confiant un mandat de prestations.
-
 RO 2001 1029
 1
 RS 101
 2
 FF 2000 2002
 3
-Secrétariat d’Etat à l’économie (seco).
+Secrétariat d’Etat à l’économie (SECO).
 
 1
 
@@ -133,12 +133,10 @@ Art. 6
 
 Voies de droit
 
-1 Les décisions de l’office compétent peuvent faire l’objet d’un recours administratif
+1 Les litiges qui découlent des mandats sont tranchés sur action par le Tribunal
 
-devant la Commission de recours DFE. Les litiges qui découlent des mandats sont
-tranchés par la Commission de recours DFE, qui agit en tant que commission
-d’arbitrage.
-2 Les décisions de la Commission de recours DFE sont définitives.
+administratif fédéral.5
+2 ...6
 3 Les dispositions générales concernant l’organisation judiciaire sont applicables.
 
 Art. 7
@@ -147,14 +145,18 @@ Financement
 
 L’Assemblée fédérale approuve tous les quatre ans, par un arrêté fédéral simple, un
 plafond de dépenses destiné au financement des mesures de promotion des exportations découlant de la présente loi.
-
 4
+5
+6
 
 2
 
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
+Nouvelle teneur selon le ch. 140 de l’annexe à la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Abrogé par le ch. 140 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RS 173.32).
 
-Promotion des exportations
+Promotion des exportations. LF
 
 Art. 8
 
@@ -162,7 +164,7 @@ Art. 8
 
 Relation avec la loi sur les subventions
 
-La loi du 5 octobre 1990 sur les subventions5 est applicable pour autant que la présente loi n’en dispose pas autrement.
+La loi du 5 octobre 1990 sur les subventions7 est applicable pour autant que la présente loi n’en dispose pas autrement.
 Art. 9
 
 Aide financière unique
@@ -185,20 +187,15 @@ Abrogation et modification du droit en vigueur
 a.
 
 la loi fédérale du 6 octobre 1989 allouant une aide financière à l’Office
-suisse d’expansion commerciale (OSEC)6;
+suisse d’expansion commerciale (OSEC)8;
 
 b.
 
 l’arrêté fédéral du 31 mars 1927 portant allocation d’une subvention à un
-office suisse d’expansion commerciale7.
+office suisse d’expansion commerciale9.
 
-2 La loi fédérale du 16 décembre 1943 d’organisation judiciaire8 est modifiée
-comme suit:
+2 ...10
 
-Préambule
-...
-Art. 100, al. 1, let. y
-...
 Art. 12
 
 Référendum et entrée en vigueur
@@ -206,19 +203,19 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er mars 20019
+Date de l’entrée en vigueur: 1er mars 200111
 
-5
-6
 7
 8
 9
+10
+11
 
 RS 616.1
 [RO 1990 244, 1998 1822 art. 17, 2000 187 art. 14]
 [RS 10 504]
-RS 173.110. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-ACF du 4 avril 2001 (RO 2001 1032).
+La mod. peut être consultée au RO 2001 1029.
+ACF du 4 avril 2001
 
 3
 
