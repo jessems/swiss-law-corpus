@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "821.2"
 title: "Verordnung über die Gewässerschutzmassnahmen bei Verlust von Mineralöl und andern gefährlichen Flüssigkeiten"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/104537/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/104554/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20052"
 format: "pdf"
 ---
@@ -17,9 +17,9 @@ Verordnung
 andern gefährlichen Flüssigkeiten (Ölwehrverordnung)
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 5 des Gesetzes vom 6. Oktober 1940 betreffend die Einführung des Schweizerischen
-Strafgesetzbuches [BSG 311.1] , Artikel 10 und 33 des Kantonalen Gewässerschutzgesetzes vom 11.
-November 1996 (KGSchG) [BSG 821.0] , Artikel 44 Absätze 3 und 4 sowie Artikel 46 des Feuerschutz- und
-Feuerwehrgesetzes vom 20. Januar 1994 (FFG) [BSG 871.11] ,
+Strafgesetzbuches [BSG 311.1], Artikel 10 und 33 des Kantonalen Gewässerschutzgesetzes vom 11.
+November 1996 (KGSchG) [BSG 821.0], Artikel 44 Absätze 3 und 4 sowie Artikel 46 des Feuerschutz- und
+Feuerwehrgesetzes vom 20. Januar 1994 (FFG) [BSG 871.11],
 auf Antrag der Direktion für Bau, Verkehr und Energie, [Ingress Fassung vom 18. 9. 2002]
 beschliesst:
 I. Zweck und Organisation der Ölwehr
@@ -44,11 +44,15 @@ nach Absatz 1 und deren Abgeltung ab. [Fassung vom 18. 9. 2002]
 4 Die Aufgaben der Ölwehr werden namentlich erfüllt durch die [Absatz 4 Fassung vom 20. 9. 2000]
 
 a
-b
-c
 
 Gemeindeölwehren,
+
+b
+
 kantonalen Sonderstützpunkte,
+
+c
+
 Betriebsölwehren.
 
 Art. 3
@@ -67,11 +71,11 @@ Regierungsstatthalter vereinbaren.
 4 Für die Gemeindeölwehr gelten die gesetzlichen und reglementarischen Bestimmungen über das
 
 Feuerwehrwesen sinngemäss.
-5 Die unmittelbare Aufsicht über die Gemeindeölwehr wird, im Einvernehmen mit dem Kommandanten des
+5 Die unmittelbare Aufsicht über die Gemeindeölwehr wird, im Einvernehmen mit dem Kommandanten
 
-kantonalen Ölwehrstützpunktes, durch die für die Feuerwehr zuständigen Organe ausgeübt.
+des kantonalen Ölwehrstützpunktes, durch die für die Feuerwehr zuständigen Organe ausgeübt.
+
 Art. 4 [Fassung vom 20. 9. 2000]
-
 Kantonale Sonderstützpunkte
 a Bezeichnung
 1 Der Regierungsrat bezeichnet die kantonalen Sonderstützpunkte.
@@ -83,19 +87,29 @@ b Aufgaben des Stützpunktkommandanten
 1 Dem Stützpunktkommandanten bzw. seinen Stellvertretern obliegen namentlich folgende Aufgaben:
 
 –
-–
-–
-–
-–
-–
 
 Schaffung eines Ölwehrplanes für den Einsatzraum des Stützpunktes;
+
+–
+
 Einteilung und Ausbildung der Mannschaft einschliesslich der Durchführung von mindestens
 einer Einsatzübung im Jahr;
+
+–
+
 Organisation des Pikettdienstes;
+
+–
+
 die Anordnung und Überwachung der Sanierungs- und Aufräumungsarbeiten nach einem
 Ölunfall;
+
+–
+
 die Überwachung des Unterhalts und die Ergänzung des Materials;
+
+–
+
 Rapport und Abrechnung für jeden Einsatz zuhanden der GVB [Fassung vom 18. 9. 2002] .
 
 2 In allen Fällen benachrichtigen sie unverzüglich das zuständige Personal der GVB. Dieses setzt
@@ -106,9 +120,9 @@ Laboratorium und die Gesundheits- und Fürsorgedirektion. [Fassung vom 18. 9. 20
 
 gefährdeter Wasserversorgungen, Bau-, Transport- und Bohrfirmen) sowie die Mannschaften anderer
 Stützpunkte.
-4 Sie bereiten die zur Gewährleistung der Einsatzbereitschaft notwendigen Vereinbarungen mit Transport-,
+4 Sie bereiten die zur Gewährleistung der Einsatzbereitschaft notwendigen Vereinbarungen mit Transport-
 
-Installations-, Tankrevisions-, Bau- und Bohrfirmen, Ölvernichtungsunternehmen, Ziegeleien,
+, Installations-, Tankrevisions-, Bau- und Bohrfirmen, Ölvernichtungsunternehmen, Ziegeleien,
 Zementfabriken, Deponien usw. vor. Die GVB [Fassung vom 18. 9. 2002] schliesst die Vereinbarungen ab.
 Art. 6
 Sonderfälle, Betriebsölwehren
@@ -142,7 +156,6 @@ Kantonsgrenze hinweg Hilfe.
 2 Die Vereinbarungen regeln insbesondere die Einsatzbereiche, die Kommandoverhältnisse und die
 
 Kostentragung.
-
 II. Massnahmen bei Ölunfällen
 Art. 9
 Schutzvorkehren durch den Haftpflichtigen
@@ -160,9 +173,9 @@ Befugnisse oder technischen Mittel fehlen, können die erforderlichen Massnahmen
 von den zuständigen Behörden unverzüglich ergriffen werden.
 Art. 10 [Fassung vom 18. 9. 2002]
 Meldung von Ölunfällen
-1 Der Verlust von Mineralöl oder anderen wassergefährdenden Flüssigkeiten ist, wenn dadurch unter- oder
+1 Der Verlust von Mineralöl oder anderen wassergefährdenden Flüssigkeiten ist, wenn dadurch unter-
 
-oberirdische Gewässer gefährdet oder geschädigt werden können, unverzüglich der örtlichen
+oder oberirdische Gewässer gefährdet oder geschädigt werden können, unverzüglich der örtlichen
 Feueralarmstelle oder dem nächsten Polizeiposten zu melden. Diese leiten die Meldung sofort an die
 zuständige Gemeindeölwehr und Gemeindeverwaltung weiter.
 2 Besteht eine konkrete Gefahr für ein ober- oder unterirdisches Gewässer oder für den Boden, ist
@@ -199,13 +212,13 @@ Beizug der Polizeiorgane
 Bei jedem Ölunfall sind die zuständigen Polizeiorgane beizuziehen.
 Art. 14
 Drittpersonen
+
 1 Die am Unfallort befindlichen Personen haben sich den Anordnungen der Ölwehrorgane zu unterziehen
 
 und auf Aufforderung hin Hilfe zu leisten.
 2 Erleidet jemand bei der Ausübung dieser Pflicht Schaden, so haftet ihm hiefür der Staat unter Vorbehalt
 
 eines allfälligen Rückgriffs auf den Haftpflichtigen. Die GVB [Fassung vom 18. 9. 2002] schliesst die
-
 erforderlichen Versicherungen ab.
 Art. 15
 Eingriff in fremdes Eigentum
@@ -221,14 +234,14 @@ Ausrüstung der Gemeindeölwehr
 
 angepasst ist.
 2 ... [Aufgehoben am 20. 9. 2000]
-3 Es steht den Gemeinden frei, im Einvernehmen mit der GVB [Fassung vom 18. 9. 2002] auf eigene Kosten
+3 Es steht den Gemeinden frei, im Einvernehmen mit der GVB [Fassung vom 18. 9. 2002] auf eigene
 
-zusätzliches Ölwehrmaterial anzuschaffen.
+Kosten zusätzliches Ölwehrmaterial anzuschaffen.
 Art. 17
 Ausrüstung der kantonalen Sonderstützpunkte [Fassung vom 20. 9. 2000]
-1 Das Material für die kantonalen Sonderstützpunkte wird vom Kanton zur Verfügung gestellt. [Fassung vom
+1 Das Material für die kantonalen Sonderstützpunkte wird vom Kanton zur Verfügung gestellt. [Fassung
 
-20. 9. 2000]
+vom 20. 9. 2000]
 2 Die Stützpunktgemeinden stellen in der Regel die baulichen Anlagen für die Unterbringung der Geräte
 
 zur Verfügung.
@@ -259,17 +272,19 @@ Art. 18a [Eingefügt am 20. 9. 2000]
 Entschädigung
 Der Kanton leistet den Sonderstützpunkten jährlich eine angemessene Entschädigung für
 a
-b
 
 die zur Verfügung gestellten Chemiewehrfachberater
+
+b
+
 die Tätigkeit des Kantonsexperten für Strahlenschutz.
 
 Art. 19
+
 Ausbildung der Gemeindeölwehr
 1 Der Kommandant der Gemeindeölwehr sorgt für die hinreichende Ausbildung der Mannschaft im
 
 Rahmen der regelmässigen Feuerwehrübungen.
-
 2 Er führt mindestens einmal jährlich eine Einsatzübung durch.
 3 Die GVB [Fassung vom 18. 9. 2002] erlässt die erforderlichen Richtlinien im Einvernehmen mit dem GSA
 
@@ -300,22 +315,34 @@ Massgebliche Kosten
 
 Ölwehr, ihren Einsatz und die übrigen Massnahmen, namentlich die Kosten für
 –
-–
-–
-–
-–
-–
-–
 
 Verbrauchsmaterial;
+
+–
+
 Einsatz und Instandstellung des Materials;
+
+–
+
 einen angemessenen Anteil an Unterhalt und Amortisation des Materials und der übrigen für die
 Ölwehr erforderlichen Einrichtungen;
+
+–
+
 den Einsatz der Mannschaft einschliesslich einen angemessenen Anteil an Ausbildung und
 Pikettstellung sowie Versicherungskosten;
+
+–
+
 Kosten des Einsatzes der kantonalen Beamten;
+
+–
+
 Entschädigungsansprüche bei Eingriffen in fremdes Eigentum anlässlich der
 Schutzmassnahmen;
+
+–
+
 Kosten der beigezogenen Hilfskräfte.
 
 2 Die GVB [Fassung vom 18. 9. 2002] erlässt einen Tarif über die zu verrechnenden Kosten. [Fassung vom
@@ -335,21 +362,21 @@ anfordernde Gemeinde, sofern nicht der kantonale Stützpunkt zum Einsatz gelangt
 
 Kosten vom Haftpflichtigen durch die GVB [Fassung vom 18. 9. 2002] aufgrund der Abrechnungen der
 Stützpunktkommandanten, die auch die Kosten der eingesetzten Gemeindeölwehren zu enthalten haben.
+
 Die GVB [Fassung vom 18. 9. 2002] erlässt allenfalls die erforderlichen Kostenverfügungen unter Hinweis
 auf die gesetzlich vorgesehene Beschwerdemöglichkeit.
 4 ... [Aufgehoben am 20. 9. 2000]
 
 IVa. Chemie- und Gaswehr [Titel eingefügt am 26. 9. 1979]
-Art. 23 a [Eingefügt am 26. 9. 1979]
-
+Art. 23a [Eingefügt am 26. 9. 1979]
 Zweck
 Zum Schutz der Umwelt, Personen und Sachen bei Verlust von chemischen Stoffen und Erzeugnissen
 (Chemikalien) sowie Gas werden einzelne kantonale Ölwehrstützpunkte zusätzlich als Chemiewehren
 oder als Gaswehren organisiert, ausgerüstet und ausgebildet.
-Art. 23 b [Eingefügt am 26. 9. 1979]
+Art. 23b [Eingefügt am 26. 9. 1979]
 Anwendbare Vorschriften
-Für die Chemie- und die Gaswehrstützpunkte gelten die Vorschriften dieser Verordnung sinngemäss, unter
-Vorbehalt anderer gesetzlicher Bestimmungen.
+Für die Chemie- und die Gaswehrstützpunkte gelten die Vorschriften dieser Verordnung sinngemäss,
+unter Vorbehalt anderer gesetzlicher Bestimmungen.
 Art. 23c [Eingefügt am 20. 9. 2000]
 Strahlenschutz
 Die Ölwehrstützpunkte nach Artikel 23a werden zusätzlich zur Bekämpfung von Strahlenereignissen
@@ -359,8 +386,7 @@ Art. 24
 Strafbestimmungen
 1 Wer die in Artikel 10 vorgeschriebene Meldung unterlässt, wird, sofern er einen Ölunfall verursacht hat
 
-oder für dessen Folgen haftbar ist, mit Busse bis zu 2000 Franken bestraft. In schweren Fällen kann Haft
-bis zu drei Monaten ausgesprochen werden.
+oder für dessen Folgen haftbar ist, mit Busse bestraft. [Fassung vom 26. 4. 2006]
 2 Vorbehalten bleibt die Anwendung der eidgenössischen Strafbestimmungen.
 
 Art. 25
@@ -373,18 +399,27 @@ Inkrafttreten
 1 Die Verordnung tritt am 1. Januar 1970 in Kraft. Sie ist in üblicher Weise bekanntzumachen und in die
 
 Gesetzessammlung aufzunehmen.
-2 Alle entgegenstehenden Bestimmungen, insbesondere der RRB Nr. 1483 vom 25. Februar 1966, werden
+2 Alle entgegenstehenden Bestimmungen, insbesondere der RRB Nr. 1483 vom 25. Februar 1966,
 
-aufgehoben.
+werden aufgehoben.
 Bern, 30. Dezember 1969
 Im Namen des Regierungsrates
 Der Präsident: Moser
 Der Staatsschreiber: Stucki
 Anhang
 Änderungen
-27. 9. 1972 V Kantonale Gewässerschutzverordnung, GS 1972/355 (Art. 117), in Kraft am 1. 10. 1972
-26. 9. 1979 V GS 1979/145, in Kraft am 1. 11. 1979
-12. 1. 1983 V Kantonale Gewässerschutzverordnung, GS 1983/14 (Art. 114), in Kraft am 1. 4. 1983
-24. 3. 1993 V GS 1993/254, in Kraft am 1. 1. 1993
-20. 9. 2000 V BAG 00–83, in Kraft am 1. 1. 2001
-18. 9. 2002 V Feuerschutz- und Feuerwehrverordnung, BAG 02–64 (II.), in Kraft am 1. 1. 2003
+27.9.1972 V
+Kantonale Gewässerschutzverordnung, GS 1972/355 (Art. 117), in Kraft am 1. 10. 1972
+26.9.1979 V
+GS 1979/145, in Kraft am 1. 11. 1979
+12.1.1983 V
+
+Kantonale Gewässerschutzverordnung, GS 1983/14 (Art. 114), in Kraft am 1. 4. 1983
+24.3.1993 V
+GS 1993/254, in Kraft am 1. 1. 1993
+20. 9.2000 V
+BAG 00–83, in Kraft am 1. 1. 2001
+18.9.2002 V
+Feuerschutz- und Feuerwehrverordnung, BAG 02–64 (II.), in Kraft am 1. 1. 2003
+26.4.2006 V
+BAG 06–55, in Kraft am 1. 1. 2007
