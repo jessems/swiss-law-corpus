@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.711"
 title: "Verordnung über die Quellensteuer"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/180563/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/180564/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32076"
 format: "pdf"
 ---
@@ -32,20 +32,30 @@ Der Tarif A gilt für allein stehende steuerpflichtige Personen (Ledige, in Gebr
 getrennter Ehe Lebende, Geschiedene, Verwitwete).
 2
 Der Tarif B gilt für verheiratete steuerpflichtige Personen, deren anderer
-Eheteil nicht erwerbstätig ist, sowie für Halbfamilien (Ledige, in
-getrennter Ehe Lebende, Geschiedene, Verwitwete, die allein mit Kindern
-zusammenleben).
+Eheteil nicht erwerbstätig ist, sowie für Halbfamilien (Ledige, in getrennter Ehe Lebende, Geschiedene, Verwitwete, die mit Kindern zusammenleben). 2)
 3
 Der Tarif C gilt für Doppelverdienende, sofern beide Eheleute in der
 Schweiz erwerbstätig sind und der Verdienst der Ehefrau mindestens
 monatlich Fr. 600.– beträgt. Die Kinderzahl wird bei der Steuerberechnung des Ehemannes berücksichtigt.
-4
-Die Tarife sowie die Berechnungsgrundlagen sind im Anhang 2 festgelegt.
+
 1) SAR 651.100
+2) Fassung gemäss Verordnung vom 8. November 2006, in Kraft seit 1. Januar
+
+2007 (AGS 2006 S. 373).
 
 1
 
 651.711
+
+V Quellensteuer
+
+3bis
+
+Die Tarife B und C sind sinngemäss auch bei Partnerschaften gemäss
+Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher
+Paare (Partnerschaftsgesetz, PartG) vom 18. Juni 2004 1) anzuwenden. 2)
+4
+Die Tarife sowie die Berechnungsgrundlagen sind im Anhang 2 festgelegt.
 
 Spezialtarif bei
 Nebenerwerb
@@ -63,22 +73,12 @@ Veranlagung bei
 Vergütungen aus
 dem Ausland
 
-Nachträgliche
-ordentliche
-Veranlagung;
-Einkommenslimite
-
-Erhalt der
-Niederlassungsbewilligung
-
-V Quellensteuer
-
 § 3
 Als Nebenerwerb gilt eine Erwerbstätigkeit, wenn die wöchentliche
 Arbeitszeit weniger als 15 Stunden und die monatlichen Bruttoeinkünfte
 weniger als Fr. 2'000.– betragen, sofern die steuerpflichtige Person oder
 deren anderer Eheteil daneben weitere Einkünfte erzielt.
-§ 4 1)
+§ 4 3)
 1
 Beträgt am massgebenden Stichtag das Wertschriftenvermögen einer
 quellensteuerpflichtigen Person weniger als Fr. 100'000.– oder resultieren
@@ -99,14 +99,12 @@ Auszahlung, Überweisung, Gutschrift oder Verrechnung.
 Erhält die steuerpflichtige Person die Vergütungen von einer Leistungsschuldnerin oder einem Leistungsschuldner im Ausland und werden diese
 nicht von einer Betriebsstätte oder einer festen Einrichtung in der Schweiz
 getragen, unterliegen sie der ordentlichen Veranlagung.
-§ 7
-Die in einem Kalenderjahr massgebende Einkommenslimite für die
-Durchführung der nachträglichen ordentlichen Veranlagung gemäss § 119
-des Gesetzes beträgt Fr. 120'000.–.
-§ 8
-Erhält eine bisher an der Quelle besteuerte Person die Niederlassungsbewilligung, so wird sie ab Beginn des folgenden Monats im ordentlichen
-Verfahren veranlagt.
-1) Fassung gemäss Verordnung vom 16. Oktober 2002, in Kraft seit 1. Januar 2003
+
+1) SR 211.231
+2) Eingefügt durch Verordnung vom 8. November 2006, in Kraft seit 1. Januar
+
+2007 (AGS 2006 S. 373).
+3) Fassung gemäss Verordnung vom 16. Oktober 2002, in Kraft seit 1. Januar 2003
 
 (AGS 2002 S. 430).
 
@@ -116,6 +114,17 @@ V Quellensteuer
 
 651.711
 
+§ 7
+Die in einem Kalenderjahr massgebende Einkommenslimite für die Nachträgliche
+Durchführung der nachträglichen ordentlichen Veranlagung gemäss § 119 ordentliche
+Veranlagung;
+des Gesetzes beträgt Fr. 120'000.–.
+Einkommenslimite
+
+§ 8
+Erhält eine bisher an der Quelle besteuerte Person die Niederlassungs- Erhalt der
+bewilligung, so wird sie ab Beginn des folgenden Monats im ordentlichen Niederlassungsbewilligung
+Verfahren veranlagt.
 § 9
 Heiratet eine bisher an der Quelle besteuerte Person eine Person, die Heirat mit
 ordentlich
@@ -147,30 +156,36 @@ der Schweiz
 die Quellensteuer zu eigenen Lasten, so gilt als steuerbare Leistung der Bestimmungen
 der steuerpflichtigen Person ausbezahlte Betrag zuzüglich der auf diesen
 Betrag entfallenden Steuer.
-2
-Die Quellensteuer wird nicht erhoben, wenn die steuerbaren Bruttoeinkünfte weniger als die im Anhang 1 festgelegten Beträge ausmachen.
-§ 13
-1
-Ist bei Gruppen der Anteil des einzelnen Mitglieds nicht bekannt oder Künstlerinnen
-Künstler,
-schwer zu ermitteln, wird für die Bestimmung des Steuersatzes das durch- und
-Sportlerinnen
-schnittliche Tageseinkommen pro Kopf berechnet.
-und Sportler,
-Referentinnen
-2
-Für den Abzug von Gewinnungskosten ist eine Pauschale von 20 % der und Referenten
-Bruttoeinkünfte zulässig. Der Nachweis höherer Kosten bleibt vorbehalten.
-3
-Naturalleistungen werden nach den für die eidgenössische Alters- und
-Hinterlassenenversicherung geltenden Ansätzen bewertet.
+
 3
 
 651.711
 
 V Quellensteuer
 
+Die Quellensteuer wird nicht erhoben, wenn die steuerbaren Bruttoeinkünfte weniger als die im Anhang 1 festgelegten Beträge ausmachen.
+
+2
+
+Künstlerinnen
+und Künstler,
+Sportlerinnen
+und Sportler,
+Referentinnen
+und Referenten
+
 Vorsorgeleistungen
+
+§ 13
+Ist bei Gruppen der Anteil des einzelnen Mitglieds nicht bekannt oder
+schwer zu ermitteln, wird für die Bestimmung des Steuersatzes das durchschnittliche Tageseinkommen pro Kopf berechnet.
+2
+Für den Abzug von Gewinnungskosten ist eine Pauschale von 20 % der
+Bruttoeinkünfte zulässig. Der Nachweis höherer Kosten bleibt vorbehalten.
+3
+Naturalleistungen werden nach den für die eidgenössische Alters- und
+Hinterlassenenversicherung geltenden Ansätzen bewertet.
+1
 
 § 14
 Die Quellensteuer auf Vorsorgeleistungen an Personen mit Wohnsitz im
@@ -184,9 +199,6 @@ Meldepflichten
 
 Rückerstattung;
 Allgemeines
-
-Gründe für eine
-Rückerstattung
 
 § 15 1)
 1
@@ -202,17 +214,8 @@ Verordnung (Heirat, Scheidung und tatsächliche oder rechtliche Trennung).
 Das Kantonale Steueramt erstattet der steuerpflichtigen Person auf
 Gesuch hin oder von Amtes wegen zuviel abgezogene Quellensteuern
 direkt zurück.
-2
-Dem Gesuch ist eine Bescheinigung der Arbeitgeberin oder des Arbeitgebers über die Höhe des Bruttolohnes und der Steuerabzüge beizulegen.
 1
 
-§ 17
-Eine Rückerstattung durch das Kantonale Steueramt erfolgt:
-a) bei falscher Tarifanwendung;
-b) für die Kirchensteuer von steuerpflichtigen Personen, die keiner Landeskirche angehören;
-c) für zu Unrecht abgezogenen Feuerwehrpflichtersatz;
-d) zur individuellen Gewährung folgender im Tarif nicht berücksichtigter Abzüge
-1. Schuldzinsen nach Massgabe der geltenden Ausscheidungsgrundsätze (§ 40 lit. a des Gesetzes),
 1) Fassung gemäss Verordnung vom 16. Oktober 2002, in Kraft seit 1. Januar 2003
 
 (AGS 2002 S. 430).
@@ -223,51 +226,78 @@ V Quellensteuer
 
 651.711
 
-2.
-3.
+2
+Dem Gesuch ist eine Bescheinigung der Arbeitgeberin oder des Arbeitgebers über die Höhe des Bruttolohnes und der Steuerabzüge beizulegen.
 
-e)
-
-Alimentenzahlungen (§ 40 lit. c des Gesetzes),
-Weiterbildungs- und Umschulungskosten, die mit dem Beruf
+§ 17
+Gründe für eine
+Eine Rückerstattung durch das Kantonale Steueramt erfolgt:
+Rückerstattung
+a) bei falscher Tarifanwendung;
+b) für die Kirchensteuer von steuerpflichtigen Personen, die keiner Landeskirche angehören;
+c) für zu Unrecht abgezogenen Feuerwehrpflichtersatz;
+d) zur individuellen Gewährung folgender im Tarif nicht berücksichtigter Abzüge
+1. Schuldzinsen nach Massgabe der geltenden Ausscheidungsgrundsätze (§ 40 lit. a des Gesetzes),
+2. Alimentenzahlungen (§ 40 lit. c des Gesetzes),
+3. Weiterbildungs- und Umschulungskosten, die mit dem Beruf
 zusammenhängen (§ 35 Abs. 1 lit. e des Gesetzes),
 4. Mehrkosten wegen Drittbetreuung von Kindern (§ 35 Abs. 1
 lit. d des Gesetzes),
 5. Beiträge an anerkannte Formen der gebundenen Selbstvorsorge
 (§ 40 lit. e des Gesetzes),
 6. Einkäufe fehlender Beitragsjahre in die Pensionskassen (§ 40
-lit. d des Gesetzes);
-zur Vermeidung der Doppelbesteuerung nach den Abkommen des
+lit. d des Gesetzes),
+1)
+7. Krankheits-, Unfall- und behinderungsbedingte Kosten (§ 40 lit.
+i und lit. ibis StG),
+2) Anpassung des Kinderabzugs für volljährige Kinder in Ausbil8.
+dung, für deren Unterhalt die steuerpflichtige Person zur Hauptsache aufkommt (§ 42 Abs. 1 lit. a StG);
+e) zur Vermeidung der Doppelbesteuerung nach den Abkommen des
 Bundes.
-
 § 18
 Die Bezugsprovision beträgt 2 % der abgezogenen Quellensteuern.
 
 Bezugsprovision
 
-§ 19
-Das Kantonale Steueramt nimmt auf Ende des nächstfolgenden Monats Aufteilung des
-nach Ablauf jedes Kalenderquartals Teilablieferungen der eingegangenen Steuerbetrages;
-Teilablieferungen
-Quellensteuern an die entsprechenden kantonalen Steuerhoheiten (Einwohner- und Kirchgemeinden) vor.
-§ 20
-1
-Das Kantonale Steueramt erstellt nach Ablauf jedes Kalenderjahres eine SchlussSchlussabrechnung und weist die sich ergebenden Anteile den entspre- abrechnung
-chenden Steuerhoheiten (Bund, Kanton, Einwohner- und Kirchgemeinden) zu.
-2
-Auf den Anteilen der Kirchgemeinden ist ein Abzug für Verwaltungskosten von 5 % vorzunehmen.
+1) Eingefügt durch Verordnung vom 8. November 2006, in Kraft seit 1. Januar
 
-D. Schluss- und Übergangsbestimmungen
-§ 21
-Der Besteuerung nach den Vorschriften dieser Verordnung sind alle nach Allgemeines
-dem 31. Dezember 2000 ausbezahlten, überwiesenen, gutgeschriebenen
-oder verrechneten Leistungen unterworfen.
+2007 (AGS 2006 S. 373).
+2) Eingefügt durch Verordnung vom 8. November 2006, in Kraft seit 1. Januar
+
+2007 (AGS 2006 S. 373).
 
 5
 
 651.711
 
 V Quellensteuer
+
+Aufteilung des
+Steuerbetrages;
+Teilablieferungen
+
+§ 19
+Das Kantonale Steueramt nimmt auf Ende des nächstfolgenden Monats
+nach Ablauf jedes Kalenderquartals Teilablieferungen der eingegangenen
+Quellensteuern an die entsprechenden kantonalen Steuerhoheiten (Einwohner- und Kirchgemeinden) vor.
+
+Schlussabrechnung
+
+§ 20
+Das Kantonale Steueramt erstellt nach Ablauf jedes Kalenderjahres eine
+Schlussabrechnung und weist die sich ergebenden Anteile den entsprechenden Steuerhoheiten (Bund, Kanton, Einwohner- und Kirchgemeinden) zu.
+2
+Auf den Anteilen der Kirchgemeinden ist ein Abzug für Verwaltungskosten von 5 % vorzunehmen.
+1
+
+D. Schluss- und Übergangsbestimmungen
+
+Allgemeines
+
+§ 21
+Der Besteuerung nach den Vorschriften dieser Verordnung sind alle nach
+dem 31. Dezember 2000 ausbezahlten, überwiesenen, gutgeschriebenen
+oder verrechneten Leistungen unterworfen.
 
 Vorbehalt der
 ordentlichen
@@ -284,12 +314,12 @@ Aufhebung
 bisherigen Rechts
 
 § 23
+1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
 am 1. Januar 2001 in Kraft.
 2
 Mit dem Inkrafttreten dieser Verordnung ist die Verordnung über die
 Quellensteuer vom 2. November 1994 1) aufgehoben.
-1
 
 1) AGS Bd. 14 S. 669; 1996 S. 366; 1998 S. 362 (SAR 651.711)
 
@@ -328,8 +358,8 @@ Die beiden Anhänge werden durch Verweisung publiziert. Sie können
 beim Kantonalen Steueramt, Sektion Spezialsteuern, Quellensteuern, und
 bei der Staatskanzlei eingesehen und bezogen werden.
 
-1) Fassung gemäss Verordnung vom 19. Oktober 2005, in Kraft seit 1. Januar 2006
+1) Fassung gemäss Verordnung vom 8. November 2006, in Kraft seit 1. Januar
 
-(AGS 2005 S. 674).
+2007 (AGS 2006 S. 373).
 
 7
