@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "722.11"
 title: "Loi sur la construction et l'entretien des routes"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/49707/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49708/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9394"
 format: "pdf"
 ---
@@ -88,7 +88,6 @@ l'Equipement (dénommé ci-après : "Département") qui prescrit le type,
 l'emplacement, les dimensions et la conception des voies d'accès et de sortie.
 Demeurent réservés l'octroi du permis de construire et les autorisations
 relevant de la police du commerce et de l'industrie.
-
 3. Ouvrages de
 protection
 
@@ -189,7 +188,6 @@ Les routes communales assurent le trafic interne dans la zone d'une localité;
 elles relient des localités, des hameaux, des quartiers entre eux ou
 conduisent à une localité avoisinante ou encore à une route cantonale, à une
 gare ou à une autre artère de circulation.
-
 4. Routes
 privées affectées
 à l'usage général
@@ -223,7 +221,6 @@ des routes). Demeurent réservées toutes dispositions légales dérogatoires.
 
 La souveraineté en matière de routes s'étend en outre aux routes privées
 ouvertes effectivement au trafic, dans la mesure prévue par la loi.
-
 4
 
 Les routes cantonales sont propriété de l'Etat et les routes communales, y
@@ -319,7 +316,6 @@ forcée.
 
 L'affectation peut être restreinte à des modes d'utilisation déterminés
 (art. 52).
-
 6
 
 L'affectation ne peut être révoquée par l'autorité compétente qu'après une
@@ -374,12 +370,10 @@ cantonal d'assurance immobilière.
 Toutes les routes publiques doivent être enregistrées. Le Service des ponts
 et chaussées tient le registre des routes cantonales et chaque commune celui
 des autres routes publiques de son territoire.
-
 3
 
 Les routes cantonales et communales sont enregistrées d'office dès leur
 ouverture à la circulation.
-
 CHAPITRE II : Construction et aménagement
 A. Elaboration
 des plans
@@ -403,7 +397,6 @@ tolérer que les relevés topographiques et les piquetages, les sondages et les
 autres travaux préliminaires nécessaires à l'établissement des projets de
 routes soient exécutés sur leurs fonds. Si l'indemnité ne peut être convenue,
 elle sera fixée par le juge civil.
-
 B. Acquisitions
 de terrain et
 mesures en
@@ -512,14 +505,12 @@ spécial passé en force, soit d'un décret du Parlement.3)
 La concession pour la construction de routes privées (art. 43, al. 2) implique
 le droit pour le concessionnaire d'exproprier les terrains nécessaires à la
 construction de la route.
-
 3
 
 Lorsque l'intéressé reconnaît l'obligation de céder tout ou partie de son
 terrain ou d'admettre certaines restrictions à son droit de propriété, l'indemnité
 peut être fixée par le juge compétent en matière d'expropriation, même s'il
 n'existe pas de plan de route ou de plan spécial passé en force.3)
-
 4
 
 Le droit fédéral s'applique à l'expropriation de terrains en vue de la
@@ -547,7 +538,6 @@ trafic, la procédure d'expropriation se limite à la fixation des prétentions
 pécuniaires émises par les intéressés. La procédure prévue par la loi sur
 l'expropriation concernant l'étendue de l'obligation de cession ne sera pas
 appliquée.
-
 C. Construction
 et aménagement
 des routes
@@ -564,7 +554,6 @@ sera également prise en considération.
 Lors de l'élaboration des plans et de l'exécution des travaux de construction
 de routes, il sera tenu compte des principes de la protection de la nature, du
 paysage et du patrimoine.
-
 3
 
 Les exigences stipulées à l'alinéa 1 doivent être harmonisées avec celles de
@@ -579,7 +568,6 @@ Lorsque les routes cantonales ou communales sont construites en passages
 inférieurs, ces derniers doivent avoir, en règle générale, une hauteur utile
 minimum de 4 m 50. Des dérogations demeurent réservées en cas de
 circonstances spéciales.
-
 2. Installations
 de protection
 temporaires
@@ -681,7 +669,6 @@ Lorsque l'indemnité ne peut être convenue, le juge administratif ou la Cour
 administrative tranche, conformément aux dispositions du Code de procédure
 administrative, les contestations dans les cas prévus à l'alinéa 1, le juge civil
 dans les cas prévus à l'alinéa 2.
-
 6. Ouverture à la
 circulation
 
@@ -701,7 +688,6 @@ routes nationales.
 
 Celles qui concernent les routes communales sont applicables par analogie
 aux routes nationales urbaines.
-
 3
 
 Demeurent réservées les dispositions de la législation fédérale en matière
@@ -757,7 +743,6 @@ l'habitat, ainsi que de l'éventualité d'un élargissement futur de la route.
 Le plan de route indiquera en outre les cotes de hauteur dont il faudra tenir
 compte pour de nouvelles bâtisses et clôtures qui seront construites le long
 de la route.
-
 4
 
 Des plans de route généraux pour des modifications de tracé devenues
@@ -797,7 +782,6 @@ classés et envoyés dans les 30 jours au Service des ponts et chaussées.
 
 Les plans pour la construction de nouvelles routes doivent être sanctionnés
 par le Parlement, les autres par le Département.
-
 4
 
 Les autorités désignées à l'alinéa ci-dessus statuent sur les oppositions. Les
@@ -809,7 +793,6 @@ expressément réservés.
 
 Les plans approuvés peuvent être consultés par les intéressés dans les
 administrations communales.
-
 bb) Modifications
 
 Art. 34 1 Les dispositions de l'article 33 s'appliquent par analogie à toute
@@ -851,7 +834,6 @@ L'approbation du plan de route implique l'octroi du droit d'expropriation à
 l'Etat ou aux communes (art. 36), notamment en ce qui concerne l'acquisition
 des terrains prévus par le plan pour la construction, l'entretien et l'exploitation
 de la route et les travaux d'adaptation sur des fonds voisins.
-
 4
 
 Les effets des plans spéciaux sont déterminés par les dispositions en
@@ -907,8 +889,8 @@ a) les indemnités versées pour des bâtiments et des arbres jusqu'à
 concurrence des trois quarts;
 b) dans une mesure équitable, les autres dépenses faites pour
 l'acquisition de terrain lorsque :
-− la commune a de lourdes charges financières
-− ou lorsque l'engagement financier de la commune en matière
+la commune a de lourdes charges financières
+ou lorsque l'engagement financier de la commune en matière
 d'acquisition de terrain, déduction faite des contributions des
 propriétaires fonciers, à prélever selon l'alinéa 6, est en disproportion
 manifeste avec les avantages que lui procure l'aménagement de la
@@ -917,7 +899,6 @@ route.
 
 Les contributions et prestations des communes peuvent être
 exceptionnellement encore réduites en application de l'alinéa 2, chiffre 2.
-
 4
 
 Sont comptés comme frais d'acquisition du terrain les montants dus pour
@@ -981,7 +962,6 @@ communes qui se chargent de leur entretien. Les communes supportent deux
 tiers des frais de construction et d'acquisition du terrain à l'intérieur des
 localités, la moitié à l'extérieur, dans la mesure où ces frais ne sont pas
 couverts par la part assumée par la Confédération.
-
 7
 
 IV. Construction
@@ -1031,7 +1011,6 @@ En règle générale, une subvention ne sera accordée que lorsque la
 chaussée aura une largeur minimum de 4 m 20. Pour les routes à trafic
 général de transit ne seront pas subventionnées les parties de route
 nécessitées par le trafic local.
-
 3
 
 Des subventions sont accordées pour la construction, acquisition des
@@ -1047,7 +1026,6 @@ concernant la péréquation financière17).18)
 La part du Canton aux frais d'établissement des routes nationales urbaines à
 fixer par la législation en la matière est de 50 %, déduction faite de la part
 fédérale.
-
 3. Collaboration
 entre communes
 voisines et
@@ -1136,7 +1114,6 @@ une obligation de contribution de droit public.
 
 Le Parlement peut décider, par voie d'arrêté, que l'entretien de tronçons
 déterminés de routes communales incombe à l'Etat.11)
-
 2. Prestations
 des communes
 pour l'entretien
@@ -1208,7 +1185,6 @@ nécessaire, marquer de façon appropriée la chaussée des routes
 communales et poser les pare-neige. L'Etat en fait de même pour les routes
 cantonales ainsi que pour les routes communales dont il assume entièrement
 l'entretien.10)
-
 5
 
 Le Département désigne le réseau des routes cantonales dont le
@@ -1217,7 +1193,6 @@ cantonales est le fait des communes, qui y pourvoient aux frais de l'Etat, ce
 dernier fournissant les services d'entretien des routes. Les communes mettent
 à disposition le personnel auxiliaire nécessaire. Des conventions particulières
 demeurent réservées.
-
 6
 
 Les voies d'accès aux routes cantonales sont, dans la mesure nécessaire,
@@ -1257,7 +1232,6 @@ Lorsque les routes communales sont fréquemment utilisées par les
 véhicules à moteur de la Confédération ou d'un établissement fédéral, le
 Département engage, à la requête de la commune en cause, des pourparlers
 en vue du versement de l'indemnité prévue à l'alinéa 1 du présent article.
-
 6. Divers
 
 Art. 49 En ce qui concerne l'entretien et l'exploitation des installations
@@ -1275,7 +1249,6 @@ dispositions légales.
 Dans le cadre de l'usage général, le mouvement a la priorité sur le
 stationnement. Il n'y a pas usage général lorsque la route est utilisée de façon
 prédominante à des fins autres que celles intéressant le trafic.
-
 3
 
 Personne ne peut invoquer un droit quelconque à l'encontre de la
@@ -1293,7 +1266,6 @@ latéral, le propriétaire de la route doit lui procurer un autre accès au rés
 des routes publiques ou, si ce n'est pas possible, lui verser une indemnité
 convenable, dont le montant est fixé, en cas de litige, par le juge compétent
 en matière d'expropriation.
-
 II. Interdiction
 d'endommager
 et de souiller les
@@ -1324,7 +1296,6 @@ de chéneaux prolongés jusqu'à terre par des tuyaux de descente et des parenei
 
 Après les marchés tenus sur une route ou sur une place, le nettoyage des
 voies publiques utilisées incombe aux organisateurs.
-
 III. Restriction de
 l'usage général
 
@@ -1418,7 +1389,6 @@ L'autorisation spéciale peut être accordée pour un temps limité et retirée 
 tout temps contre indemnité pour des raisons d'intérêt général. Demeure
 réservé l'article 55, alinéa 3. Lorsque l'indemnité ne peut être convenue, elle
 est fixée par le juge compétent en matière d'expropriation.
-
 4
 
 Lorsque la route est barrée ou supprimée, que son tracé est modifié, que les
@@ -1441,7 +1411,6 @@ dispositions légales.
 
 Sauf disposition contraire du présent article, l'article 53 est applicable par
 analogie à l'autorisation spéciale d'utiliser une route.
-
 3. Cas
 particuliers
 d'utilisation de la
@@ -1504,7 +1473,6 @@ exiger la suppression ou le déplacement de certains arrêts.
 
 Demeurent réservées les dispositions de la Confédération sur le trafic
 routier.
-
 CHAPITRE V : Dispositions concernant les fonds jouxtant les routes
 publiques
 I. Protection de
@@ -1539,7 +1507,6 @@ un danger pour la circulation. Demeure réservé l'article 59.
 Sont notamment interdits dans la zone d'interdiction de bâtir (art. 63 et
 suivants) les plantations, les clôtures et les dépôts, comme toute autre
 installation diminuant la visibilité.
-
 3
 
 Les arbres, les poteaux, les constructions de tout genre menaçant ruine, qui
@@ -1593,7 +1560,6 @@ appropriée.
 Lorsque l'indemnité ne peut être convenue, elle sera fixée par le juge
 compétent en matière d'expropriation. Demeure réservée la procédure en
 matière d'établissement de plans de routes selon les articles 32 et suivants.
-
 3
 
 Demeurent réservés en outre les articles 58, 59 et 72.
@@ -1624,7 +1590,6 @@ son terrain des canalisations évacuant l'eau de la route. Demeurent réservées
 les conventions et obligations existantes. Ces installations sont des parties
 intégrantes de la route; au besoin, elles sont établies selon la procédure
 applicable en matière de plans de routes.
-
 4
 
 Le propriétaire d'une canalisation générale est tenu de recevoir l'eau de la
@@ -1632,13 +1597,11 @@ route lorsque ladite canalisation le permet. Le propriétaire de la route lui
 paiera une contribution forfaitaire en proportion du profit qu'il en retire. Les
 bouches d'égout et les raccordements au collecteur principal sont construits et
 entretenus par le propriétaire de la route.
-
 5
 
 Le déversement des eaux usées ou de l'eau provenant d'un toit ou d'une
 place privée dans une installation d'évacuation des eaux de la route exige une
 autorisation au sens de l'article 53.
-
 III. Constructions
 et installations le
 long des routes
@@ -1680,7 +1643,6 @@ Le long des pistes cyclables non établies en bordure de routes et le long de
 chemins pour piétons, la distance est fixée de cas en cas par l'autorité de
 surveillance de la route. Demeurent réservées des lignes de construction
 sanctionnées.
-
 5
 
 Lors de la construction de routes privées affectées à l'usage général, il peut
@@ -1704,7 +1666,6 @@ de la chaussée. Demeurent réservées les lignes de construction spéciales.
 Lorsque les installations précitées sont transformées ou restaurées, elles
 doivent être placées aux distances prescrites. Le propriétaire de la route peut
 procéder à l'expropriation du terrain nécessaire pour le nouvel emplacement.
-
 3
 
 3. Utilisation de
@@ -1745,7 +1706,6 @@ installations ainsi que les conduites qui ont été établies après la créatio
 ladite zone, conformément à l'article 65, alinéa 2, seront, sur demande du
 propriétaire de la route, adaptées aux nouvelles conditions ou enlevées aux
 frais de leurs propriétaires.
-
 4
 
 Lorsque les communes ont prévu des distances dépassant les normes
@@ -1753,7 +1713,6 @@ fixées dans la présente loi, elles édictent leurs propres dispositions régla
 l'empiétement de parties de bâtiment sur la zone d'interdiction. Faute par les
 communes d'édicter de telles dispositions, sont valables les distances
 prévues à l'alinéa 2 du présent article.
-
 4. Exceptions
 
 Art. 66 1 Le Département peut autoriser des exceptions aux prescriptions
@@ -1773,7 +1732,6 @@ que cabanes de jardin, kiosques, etc., peuvent être retirées de par la loi.
 Lorsque l'autorisation est retirée, le propriétaire doit procéder à l'enlèvement
 de la construction ou à l'adaptation de celle-ci sans pouvoir prétendre de ce
 fait à une indemnité.
-
 5. Reconstruction
 
 Art. 67 1 L'autorisation de reconstruire sur des fondations dans la zone
@@ -1794,12 +1752,10 @@ déplacement, pour autant que la reconstruction soit entreprise dans les deux
 ans qui suivent la démolition ou la destruction de l'ancien bâtiment et qu'elle
 soit poursuivie sans interruption. Il n'est pas tenu compte du temps nécessité
 pour l'octroi de l'autorisation.
-
 3
 
 Lorsque l'indemnité ne peut être convenue, elle sera fixée par le juge
 compétent en matière d'expropriation.
-
 V. Gabarit
 d'espace libre
 
@@ -1868,7 +1824,6 @@ secteur horizontal d'au moins 1 m avant la limite de la chaussée ou du trottoir
 lorsque la sécurité du trafic l'exige, ce palier devra être plus long. En règle
 générale, la visibilité devra être complète des deux côtés à une distance de 3
 m de la chaussée et sous un angle de 45 degrés.
-
 5
 
 Pour assurer la sécurité et la fluidité du trafic, l'autorité de surveillance peut
@@ -1938,12 +1893,10 @@ litige.
 L'installation et la protection de plantations le long de routes publiques
 peuvent faire l'objet de dispositions plus restrictives dans les plans de routes
 ou dans les plans et règlements de construction des communes.
-
 6
 
 Demeure réservée l'application par analogie des articles 58 et 68, alinéa 1,
 de la présente loi.
-
 7
 
 Lorsque le propriétaire néglige d'élaguer à temps ses arbres, buissons et
@@ -1968,7 +1921,6 @@ d'une route cantonale traversant ou longeant une forêt.
 
 Au besoin, une zone plus large devra être déboisée afin d'assurer la
 visibilité.
-
 3
 
 La zone à déboiser peut être délimitée par un plan d'alignement.
@@ -1980,7 +1932,6 @@ grevé d'une servitude de visibilité ou acquis soit de gré à gré, soit par v
 d'expropriation. Le propriétaire de la route devra, conformément à la
 législation sur les forêts, procéder ailleurs au reboisement d'une surface égale
 à l'aire déboisée.
-
 XIII. Clôtures le
 long des routes
 publiques
@@ -1992,7 +1943,6 @@ hauteur de 1 m 20 sans l'autorisation de l'autorité de surveillance de la route
 Aux endroits sans visibilité, les clôtures fixes et les plantations de tout genre,
 telles que les haies vives, ne doivent pas s'élever à plus de 80 cm de la
 chaussée. Demeurent réservées les dispositions des articles 58 et 59.
-
 3
 
 En ce qui concerne la distance des clôtures à la limite des routes publiques
@@ -2089,19 +2039,16 @@ données statistiques concernant leur activité dans le domaine des routes.
 La surveillance de toutes les routes publiques incombe au Département.
 Sauf disposition contraire, les décisions prises par cette autorité peuvent être
 portées par voie de recours devant le Gouvernement.
-
 3
 
 Sous réserve des attributions du Département, l'autorité communale
 compétente assume la surveillance des routes publiques sur son territoire, à
 l'exception des routes cantonales.
-
 4
 
 L'autorité de surveillance veille à ce que ceux qui ont la charge de la
 construction et de l'entretien des routes remplissent leurs obligations; elle
 prend les mesures nécessaires.
-
 5
 
 Les décisions que rendent les autorités mentionnées par la présente loi dans
@@ -2130,7 +2077,6 @@ cantonales, et au conseil communal intéressé s'il s'agit de routes communales
 ou de routes privées affectées à l'usage général. La compétence des organes
 de la police cantonale et communale de dénoncer au juge les infractions aux
 dispositions précitées demeure entière.
-
 b) Circulation et
 signalisation
 routières
@@ -2208,13 +2154,12 @@ cas, par le juge administratif ou la Cour administrative.
 3. Dispositions
 pénales
 
-Art. 86 1 Sont punies d'une amende les infractions aux dispositions des
-chapitres IV et V de la présente loi, aux ordonnances d'exécution et
-règlements communaux s'y rapportant, ainsi que les infractions aux
-autorisations données et aux décisions prises en vertu de la législation
-précitée. Peuvent être infligées dans les cas graves et en cas de récidive des
-amendes d'un montant maximum de 10 000 francs ainsi que des peines
-d'arrêts.
+Art. 86 1 Sont punies d'une amende de 40 000 francs au plus les infractions
+aux dispositions des chapitres IV et V de la présente loi, aux ordonnances
+d'exécution et aux règlements communaux s'y rapportant, ainsi que les
+infractions aux autorisations données et aux décisions prises en vertu de la
+législation précitée. Peuvent être infligées dans les cas graves des amendes
+de 70 000 francs au plus.19)
 2
 
 Sont également punissables le maître de l'ouvrage, le surveillant des
@@ -2349,6 +2294,9 @@ RSJU 651
 18)
 Nouvelle teneur selon l'article 43, alinéa 4, de la loi du 20 octobre 2004 concernant la
 péréquation financière (RSJU 651), en vigueur depuis le 1er janvier 2005
+19)
+Nouvelle teneur selon le ch. XVll de la loi du 22 novembre 2006 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
 2)
 
 40
