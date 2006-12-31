@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "142.4"
 title: "Einführungsgesetz zum Bundesgesetz über Zwangsmassnahmen im Ausländerrecht"
 lang: "de"
-version: "1997-07-15"
-source: "https://www.lexfind.ch/tolv/94392/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/94394/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18730"
 format: "pdf"
 ---
@@ -13,9 +13,10 @@ format: "pdf"
 -1-
 
 Einführungsgesetz
-zum Bundesgesetz über Zwangsmassnahmen im Ausländerrecht (EGBGZ)
+zum Bundesgesetz über Zwangsmassnahmen im
+Ausländerrecht (EGBGZ)
 vom 15. November 1996
-
+______________________________________________________________
 Der Grosse Rat des Kantons Wallis
 eingesehen den ersten Artikel des 3. Kapitels des Bundesgesetzes über
 Zwangsmassnahmen im Ausländerrecht vom 18. März 1994 (BGZ);
@@ -25,46 +26,63 @@ auf Antrag des Staatsrates,
 verordnet:
 
 1. Kapitel: Allgemeines
-Art. 1
-Gegenstand
+Art. 11
+Gegenstand und Gültigkeitsdauer
 1
-Das vorliegende Gesetz:
-a) bezeichnet die zur Anwendung des BGZ zuständigen Behörden und regelt
-das Verfahren;
-b) setzt das juristische Haftregime (BGZ) fest;
-c) umschreibt die allgemeinen Organisationsgrundsätze der kantonalen Haftanstalten (BGZ).
+Das vorliegende Gesetz regelt die Anwendung der Zwangsmassnahmen nach
+ANAG in der Fassung nach der Änderung vom 16. Dezember 2005 des
+AsylG. Es bezeichnet die für die Anwendung zuständigen Behörden und regelt
+die Verfahren, setzt das juristische Haftregime ZM (Zwangsmassnahmen) fest
+und umschreibt die allgemeinen Organisationsgrundsätze der kantonalen Haftanstalten ZM.
 2
-Die im vorliegenden Gesetz verwendeten Ausdrücke gelten für Personen beider Geschlechter.
+Wenn nötig, regelt es ebenfalls die Anwendung der Zwangsmassnahmen, die
+von künftigen Bestimmungen des Bundes vorgesehen werden, sobald diese in
+Kraft getreten sind.
+3
+Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder der
+Funktion in gleicher Weise für Mann oder Frau.
 Art. 2
 Öffentliches Interesse und Verhältnismässigkeit
 Die angeordneten Zwangsmassnahmen und deren Vollzug müssen dem öffentlichen Interesse dienen und den Grundsatz der Verhältnismässigkeit beachten.
 
 2. Kapitel: Behörden und Verfahren
-Art. 3
-Dienststelle: a) Zuständigkeit
+Art. 31
+Dienststelle: a) Kompetenzen
 Die Dienststelle für Zivilstandswesen und Fremdenkontrolle (nachstehend
-Dienststelle) ist die zuständige Behörde im Sinne des BGZ, insbesondere um:
-a) die Vorbereitungshaft anzuordnen (Art. 13a und 13c, Abs. 1 des Bundesgesetzes über Aufenthalt und Niederlassung der Ausländer - nachstehend
-ANAG);
+Dienststelle) ist die zuständige Behörde im Bereich der Zwangsmassnahmen,
+insbesondere um:
+a) die Durchsuchung des Ausländers und seiner Sachen zur Sicherung von
+Reise- und Identitätspapieren anzuordnen (Art. 14 Abs. 3 ANAG);
+b) die Festhaltung durchzuführen (Art. 3a ANAG);
 
 142.4
--2b) die Ausschaffungshaft zu beantragen (Art. 13b, Abs. 1 und 13c ANAG);
-c) der kantonalen Gerichtsbehörde die Verlängerung der Ausschaffungshaft zu
-beantragen (Art. 13b, Abs. 2 ANAG);
-d) unverzüglich die zur Durchführung der Weg- oder Ausweisung nötigen
-Massnahmen zu ergreifen (Art. 13b, Abs. 3 ANAG);
-e) im Sinne des Artikels 13c, Absatz 5 ANAG die Haft aufzuheben oder aufheben zu lassen;
-f) ohne Verzug über die Aufenthaltsberechtigung des inhaftierten Ausländers
-zu entscheiden (Art. 13, Abs. 6 ANAG);
-g) dafür zu sorgen, dass eine vom Verhafteten bezeichnete Person in der
-Schweiz benachrichtigt wird und dass er mit seinem Rechtsvertreter mündlich und schriftlich verkehren kann (Art. 13d, Abs. 1 ANAG);
-h) dem Ausländer ein Gebiet zuzuweisen oder ihm zu verbieten, ein bestimmtes Gebiet zu betreten (Art. 13e, Abs. 1 ANAG);
-i) für die Ausschaffung des Ausländers zu sorgen (Art. 14, Abs. 1 und 2
+-2c) einem Ausländer die Auflage zu machen, ein ihm zugewiesenes Gebiet nicht
+zu verlassen oder ein bestimmtes Gebiet nicht zu betreten (Art. 13e Abs. 1
 ANAG);
-k) die Durchsuchung des Ausländers und seiner Sachen zur Sicherung von
-Reise- und Identitätspapieren anzuordnen (Art. 14, Abs. 3 ANAG);
-l) die Haft des Asylsuchenden, dessen Begehren abgewiesen wurde, bis
-höchstens 72 Stunden anzuordnen (Art. 47 des Asylgesetzes).
+d) die Haft während der Vorbereitung des Entscheides anzuordnen (Art. 13a
+ANAG);
+e) die Haft vor der Weg- oder Ausweisung anzuordnen (Art. 13b Abs. 1 Bst. a
+bis d ANAG);
+f) die Haft vor der Weg- oder Ausweisung wegen fehlender Mitarbeit bei der
+Beschaffung der Reisepapiere anzuordnen (Art. 13i ANAG);
+g) die Haft wegen Ungehorsams anzuordnen (Art. 13g ANAG);
+h) die Verlängerung der Haft zur Weg- oder Ausweisung (Art. 13b Abs. 2
+ANAG) und der Haft wegen Ungehorsams (Art. 13g Abs. 3 ANAG) der
+kantonalen Gerichtsbehörde zur Zustimmung vorzulegen;
+i) insbesondere in den in den Artikeln 13g Absatz 6 und 13c Absatz 5 ANAG
+vorgesehenen Fällen die Haft aufzuheben oder aufheben zu lassen;
+j) ohne Verzug über die Aufenthaltsberechtigung des inhaftierten Ausländers
+während der Vorbereitung des Entscheides zu entscheiden (Art. 13c Abs. 6
+ANAG);
+k) ohne Verzug die nötigen Vorkehrungen zum Vollzug der Weg- oder Ausweisung einer deswegen inhaftierten Person zu treffen (Art. 13b Abs. 3 und
+13i Abs. 3 ANAG);
+l) dafür zu sorgen, dass eine vom Verhafteten bezeichnete Person in der
+Schweiz benachrichtigt wird und der Verhaftete mit seinem Rechtsvertreter
+mündlich und schriftlich verkehren kann (Art. 13d Abs. 1 ANAG);
+m) die Haft des Asylsuchenden, dessen Begehren abgewiesen wurde, bis
+höchstens 72 Stunden anzuordnen (Art. 112 Abs. 3 AsylG);
+n) für die Ausschaffung des Ausländers zu sorgen (Art. 14 Abs. 1 und 2
+ANAG).
 Art. 4
 b) Verfahren
 1
@@ -78,41 +96,42 @@ die Kantonspolizei erfolgen, wenn es die Sicherheit von Polizeibeamten oder
 Dritten erfordert.
 3
 Vorbehalten bleibt Artikel 7 dieses Gesetzes.
-Art. 5
+
+142.4
+-3Art. 51
 
 Öffentlich-rechtliche Abteilung des Kantonsgerichtes:
 a) Zuständigkeit
 Ein Richter der öffentlich-rechtlichen Abteilung des Kantonsgerichtes ist die
-zuständige Gerichtsbehörde im Sinne des BGZ, insbesondere um:
-a) die Rechtmässigkeit und Angemessenheit der Haft zu prüfen (Art. 13c,
-Abs. 2 und 3 ANAG);
-b) die Zustimmung zur Verlängerung der Ausschaffungshaft zu erteilen (Art.
-13b, Abs. 2 ANAG);
-c) über ein Gesuch um Haftentlassung zu befinden (Art. 13c, Abs. 4 ANAG);
-d) über eine Beschwerde gegen die Zuweisung eines Gebietes zu befinden oder
-gegen das Verbot, ein bestimmtes Gebiet zu betreten (Art. 13e, Abs. 3
-ANAG);
-
-142.4
--3e) die Gesetzmässigkeit einer Durchsuchung – auf Beschwerde hin – zu prüfen (Art. 3, Buchst. k und Art. 4, Abs. 2 EGBGZ);
-f) die Durchsuchung einer Wohnung oder anderer Räume anzuordnen, wenn
+zuständige Gerichtsbehörde im Sinne der Zwangsmassnahmen, insbesondere
+um:
+a) auf Beschwerde hin die Rechtmässigkeit der Durchsuchung zu überprüfen
+(Art. 3 Bst. a und 4 EDZM);
+b) die Rechtmässigkeit der Festhaltung nachträglich und auf Gesuch hin zu
+überprüfen (Art. 3a Abs. 5 ANAG);
+c) über die Beschwerde gegen die Auflage, ein der Person zugewiesenes Gebiet
+nicht zu verlassen oder ein bestimmtes Gebiet nicht zu betreten, zu entscheiden (Art. 13e Abs. 3 ANAG);
+d) die Rechtmässigkeit und die Angemessenheit der Haft während der Vorbereitung des Entscheides, der Haft vor der Weg- oder Ausweisung (Art. 13c
+Abs. 2 und 3 ANAG) und der erstmaligen Anordnung der Haft wegen Ungehorsams (Art. 13g Abs. 4, 1. Satz ANAG) zu überprüfen;
+e) die Zustimmung zur Verlängerung der Haft vor der Weg- oder Ausweisung
+zu geben (Art. 13b Abs. 2 ANAG) und auf Gesuch des Inhaftierten die
+Verlängerungen der Haft wegen Ungehorsams zu überprüfen (Art. 13g Abs.
+4, 2. Satz ANAG);
+f) auf das mündliche Verfahren in den Fällen nach Artikel 13c Absatz 2bis
+ANAG zu verzichten;
+g) über ein Haftentlassungsgesuch zu entscheiden (Art. 13c Abs. 4 ANAG);
+h) die Durchsuchung einer Wohnung oder anderer Räume anzuordnen, wenn
 der Verdacht besteht, dass sich ein weg- oder auszuweisender Ausländer
-darin verborgen hält (Art. 14, Abs. 4 ANAG).
-Art. 6
+darin verborgen hält (Art. 14 Abs. 4 ANAG).
+Art. 61
 b) Verfahren
 1
 Die Gerichtsbehörde wendet, unter Vorbehalt der gegenteiligen Vorschriften
 des vorliegenden Gesetzes, die Bestimmungen des VVRG an.
 2
-Ihr Entscheid soll in folgenden Fällen aufgrund eines mündlichen Verfahrens
-ergehen:
-a) bei Anordnung der Vorbereitungshaft (Art. 13c, Abs. 2 BGZ);
-b) bei Anordnung der Ausschaffungshaft (Art. 13c, Abs. 2 BGZ);
-c) bei Prüfung eines Gesuches um Haftentlassung (Art. 13c, Abs. 4 BGZ);
-d) bei Umwandlung der Vorbereitungshaft in Ausschaffungshaft (Art. 13b,
-Abs. 1, Bst. a BGZ);
-e) bei Zustimmung zur Verlängerung der Ausschaffungshaft (Art. 13b, Abs. 2
-BGZ).
+Sie trifft ihren Entscheid auf Grund eines mündlichen Verfahrens für die Angelegenheiten nach Artikel 13a, 13b und 13g ANAG und auf Grund eines
+schriftlichen Verfahrens für die Haft nach Artikel 13i ANAG (Art. 13c Abs. 2
+ANAG).
 3
 Der Dienststelle obliegt der Beweis, dass die Gründe für die Anordnung der
 Haft erfüllt sind; kommt sie dieser Obliegenheit nicht nach, werden die Erklärungen des administrativ Inhaftierten soweit berücksichtigt, als sich kein überzeugender Schluss aus den Akten oder dem Verhör ergibt.
@@ -122,7 +141,9 @@ a) ein detailliertes Protokoll über alle Vorbringen der Parteien erstellen, die
 Grundlage des Entscheides dienen sollen;
 b) oder auf vollständige Weise im Entscheid die Begehren, die dazugehörigen
 Tatsachen, die Erklärungen der Parteien und die angerufenen Beweise angeben.
-Art. 7
+
+142.4
+-4Art. 7
 Rechte des Ausländers im Verfahren
 1
 Der von einer Zwangsmassnahme betroffene Ausländer ist innert nützlichster
@@ -141,9 +162,7 @@ Konsultative Kommission
 Der Staatsrat bezeichnet eine konsultative Kommission, die folgende Aufgaben hat:
 a) alle vom betreffenden Departement oder der Regierung in bezug auf
 Zwangsmassnahmen im Ausländerrecht verlangten Studien vorzunehmen;
-
-142.4
--4b) dem betreffenden Departement oder der Regierung alle Vorschläge zu unterbreiten, die sie in diesem Bereich als nützlich erachtet.
+b) dem betreffenden Departement oder der Regierung alle Vorschläge zu unterbreiten, die sie in diesem Bereich als nützlich erachtet.
 2
 Diese Kommission setzt sich insbesondere zusammen aus Vertretern der
 betreffenden Dienststellen, der Verwaltung und der Gerichtsbehörden sowie
@@ -172,7 +191,9 @@ a) Besuche bei den Haftanstalten;
 b) Besuche bei den administrativ Inhaftierten, mit denen sich das Komitee
 ohne Zeugen unterhalten kann;
 c) Kontakte mit den Verantwortlichen der Haftanstalten und dem Verwaltungspersonal;
-d) Einvernahme von Personen, deren Aussage nützlich erscheint.
+
+142.4
+-5d) Einvernahme von Personen, deren Aussage nützlich erscheint.
 2
 Das Komitee erstattet dem Staatsrat jährlich Bericht über seine Tätigkeit. Es
 kann ihm auch mündlich berichten oder Spezialberichte übergeben. Jeder Bericht kann mit Vorschlägen oder Empfehlungen begleitet sein.
@@ -185,11 +206,8 @@ Staatsrat festgelegt, bevor die Nachforschungen erfolgen.
 Das Komitee und jedes seiner Mitglieder sowie die von Fall zu Fall bezeichneten Experten haben freien Zugang zu allen inhaftierten Personen und zu allen
 Lokalen.
 
-142.4
--5-
-
-3. Kapitel: Juristisches Regime der Haft (BGZ)
-Art. 11
+3. Kapitel: Juristisches Regime der Haft ZM
+Art. 111
 Grundrechte
 1
 Der Freiheitsentzug erfolgt unter materiellen und moralischen Bedingungen,
@@ -197,10 +215,9 @@ die dem administrativ Inhaftierten (nachstehend Inhaftierter) die Achtung der
 menschlichen Würde sowie seiner physischen und psychischen Integrität gewährleisten.
 2
 Die Ausübung der Rechte des Inhaftierten, die im vorliegenden Gesetz und in
-der Verordnung des Staatsrates (Art. 29 EGBGZ) umschrieben sind, darf nur
-im Rahmen der durch den Freiheitsentzug erforderlichen Massnahmen, der
-Anforderung des gemeinschaftlichen Lebens und des normalen Betriebs der
-Anstalt eingeschränkt werden.
+der Verordnung des Staatsrates umschrieben sind, darf nur im Rahmen der
+durch den Freiheitsentzug erforderlichen Massnahmen, der Anforderung des
+gemeinschaftlichen Lebens und des normalen Betriebs der Anstalt eingeschränkt werden.
 Art. 12
 Allgemeine Pflichten
 1
@@ -223,7 +240,10 @@ a) aufmerksam gemacht auf sein Recht, einen Verteidiger zu bezeichnen;
 b) hingewiesen auf das Recht, seinen Anwalt oder einen Angehörigen sofort
 über seine Lage informieren zu lassen.
 2
-Nach seiner Besprechung mit der Direktion, die innert kurzer Frist zu erfolgen hat, kann der Inhaftierte seine Angehörigen oder Dritte über seinen Aufenthaltsort informieren und ihnen alle nötigen Angaben machen über die Postsendungen, Besuche und die Benützung des Telefons.
+Nach seiner Besprechung mit der Direktion, die innert kurzer Frist zu erfolgen hat, kann der Inhaftierte seine Angehörigen oder Dritte über seinen Auf-
+
+142.4
+-6enthaltsort informieren und ihnen alle nötigen Angaben machen über die Postsendungen, Besuche und die Benützung des Telefons.
 Art. 15
 Kontakt mit der Aussenwelt
 1
@@ -236,9 +256,7 @@ Der Inhaftierte kann grundsätzlich frei korrespondieren.
 3
 Er kann unter menschlich zumutbaren Bedingungen den Besuch von Personen
 erhalten, mit denen ihn ein legitimes Interesse an Kontakt verbindet; allerdings
-
-142.4
--6unter Vorbehalt der nötigen Einschränkungen, welche die Behandlung des Falls
+unter Vorbehalt der nötigen Einschränkungen, welche die Behandlung des Falls
 sowie die Sicherheit und die Ordnung der Anstalt auferlegen. Die persönlichen
 Sachen eines Besuchers dürfen aus Gründen der Sicherheit durchsucht werden.
 4
@@ -275,15 +293,16 @@ Art. 20
 Recht auf Aussprache und Beanstandung
 1
 Der Inhaftierte hat das Recht, jederzeit eine Aussprache mit der Anstaltsdirektion zu erhalten.
-2
+
+142.4
+-72
+
 Er kann eine Beanstandung an das Departement richten und so dessen Aufmerksamkeit auf eine tatsächliche oder rechtliche Situation lenken, bei der ihm
 eine Intervention gerechtfertigt erscheint; dieses Mittel steht immer dann zur
 Verfügung, wenn der Weg einer Beschwerde unzulässig ist. Der Inhaftierte ist
 im Verfahren nicht Partei und hat grundsätzlich kein Recht auf Prüfung seiner
 Intervention oder auf einen Entscheid zu Sache.
-
-142.4
--7Art. 21
+Art. 21
 Recht auf einen Entscheid
 1
 Die Direktion fällt einen Entscheid im Sinne des VVRG, wenn sie eine Massnahme ergreift, die bezweckt:
@@ -296,26 +315,21 @@ oder festzustellen.
 2
 Wenn die Direktion zu Unrecht keinen oder keinen rechtzeitigen Entscheid
 fällt, wird dies einem Entscheid gleichgestellt.
-Art. 22
+Art. 221
 Einspracherecht
 1
-Die verwaltungsrechtliche Einsprache gemäss Artikel 34a ff. VVRG ist zulässig gegen Entscheide der Direktion im Sinne von Artikel 21, Absatz 1 des
-vorliegenden Gesetzes.
+Die verwaltungsrechtliche Einsprache gemäss Artikel 34a ff. VVRG ist zulässig gegen Entscheide der Direktion im Sinne von Artikel 21, Absatz 1 des vorliegenden Gesetzes.
 2
 Nur die aufgrund einer Einsprache gefällten Entscheide können mit Beschwerde angefochten werden.
-Art. 23
-Rechtsmittel
+Art. 231
+Beschwerderecht
 1
 Der Inhaftierte kann beim Staatsrat eine Beschwerde einreichen:
 a) gegen Entscheide der Direktion über Einsprachen;
 b) gegen jeden unrechtmässigen Eingriff in seine subjektiven Rechte infolge
 einer Handlung oder Unterlassung der Direktion.
 2
-Der Staatsrat entscheidet als letzte kantonale Instanz, ausser wenn:
-a) sich der Entscheid oder die angefochtene Massnahme auf öffentliches Recht
-des Bundes stützt;
-b) sich die Streitigkeit auf Rechte oder Pflichten mit zivilrechtlichem Charakter
-bezieht.
+Der Staatsrat entscheidet als letzte kantonale Instanz, ausser wenn das Bundesrecht dem Inhaftierten das Recht gibt, vor ein Gericht zu gelangen.
 3
 Der Inhaftierte darf nicht durch einen anderen Inhaftierten vertreten oder
 verbeiständet werden. Im übrigen gelten die Bestimmungen des VVRG.
@@ -331,13 +345,13 @@ Sanktionen.
 3
 Ausnahmsweise kann die Haft in der Zelle eines Untersuchungsgefängnisses
 erfolgen.
-Art. 25
+
+142.4
+-8Art. 25
 Besuch des Arztes
 Jeder Inhaftierte, der es verlangt, wird von einem Arzt untersucht:
 a) in der Woche nach seiner Verhaftung;
-
-142.4
--8b) auf ausdrückliches Gesuch innert 24 Stunden nach der Verhaftung;
+b) auf ausdrückliches Gesuch innert 24 Stunden nach der Verhaftung;
 c) immer in dringenden Fällen.
 Art. 26
 Inspektion, Durchsuchung, Beschlagnahme, Einziehung
@@ -350,7 +364,7 @@ Die Durchsuchung muss durch eine Person gleichen Geschlechts oder einen
 Arzt in einem geeigneten Lokal erfolgen; eine gründliche körperliche Durchsuchung darf nur von einem Arzt vorgenommen werden.
 3
 Die Direktion der Anstalt kann gefährliche Gegenstände beschlagnahmen, die
-zur Vorbereitung der Flucht dienen können oder geeignet sind, die innere Ordnung ernsthaft zu stören. Das betreffende Departement kann die Einzie-hung
+zur Vorbereitung der Flucht dienen können oder geeignet sind, die innere Ordnung ernsthaft zu stören. Das betreffende Departement kann die Einziehung
 anordnen; sein Entscheid kann mit Beschwerde an den Staatsrat und dann beim
 Kantonsgericht angefochten werden.
 Art. 27
@@ -363,8 +377,8 @@ kann.
 Hab und Gut des Inhaftierten, vermehrt durch die inzwischen von der Anstalt
 oder Dritten erfolgten Zahlungen, abzüglich die Zahlungen zu Lasten des Inhaftierten (Kauf, Miete oder Reparaturen, verschiedene Rechnungen usw.)
 werden ihm bei Entlassung aus der Anstalt gegen Quittung zurückerstattet.
-Art. 28
-Disziplinarische Sanktionen
+Art. 281
+Disziplinarsanktionen
 1
 Der Inhaftierte, welcher die gemäss diesem Gesetz oder der Verordnung (Art.
 29 EGBGZ) anwendbaren Regeln verletzt, kann von der Direktion disziplinarisch bestraft werden.
@@ -377,25 +391,26 @@ c) Isolierung in einer Zelle bis höchstens fünf Tage.
 Vor jeder Anordnung einer disziplinarischen Massnahme ist der Inhaftierte
 anzuhören. Der Entscheid wird ihm zugestellt, mit Angabe der Rechtsmittel.
 Auf Beschwerde hin entscheidet der Staatsrat endgültig, ausser im Fall der
-Isolierung in einer Zelle. Im übrigen kommt das VVRG zur Anwendung.
-Art. 29
+Isolierung in einer Zelle und wenn das Bundesrecht dem Inhaftierten das Recht
+gibt, vor ein Gericht zu gelangen. Im Übrigen kommt das VVRG zur Anwendung.
+
+142.4
+-9Art. 291
 Verordnung des Staatsrates
 Aufgrund der in diesem Kapitel aufgezählten Grundsätze erlässt der Staatsrat
 in einer Verordnung noch Präzisierungen über das juristische Regime der Haft
-(BGZ), insbesondere über:
+ZM, insbesondere über:
 a) Aufnahme in die Haft und Entlassung;
 b) Haftlokale, Bettzeug und Kleider;
 c) Gesundheit und Hygiene;
 d) Ordnung und Disziplin;
-
-142.4
--9e) angemessene Beschäftigung;
+e) angemessene Beschäftigung;
 f) Rechte des Inhaftierten.
 
-4. Kapitel: Organisation der Haftanstalten (BGZ)
-Art. 30
-Orte der Haft (BGZ)
-Die Haft (BGZ) erfolgt:
+4. Kapitel: Organisation der Haftanstalten ZM
+Art. 301
+Ort der Haft ZM
+Die Haft ZM erfolgt:
 a) vorwiegend in einer geeigneten Anstalt des «Domaine de Crêtelongue»,
 strikte getrennt von den Gefängnisanstalten;
 b) subsidiär, insbesondere für die weiblichen Inhaftierten, in einem Arrestlokal
@@ -416,25 +431,26 @@ Wenn ein Angestellter der Anstalten aufgrund einer Tat im Bereich seiner
 Funktion in ein Zivil-, Straf- oder Administrativverfahren verwickelt ist, gewährt ihm der Staat grundsätzlich den Beistand eines Anwalts.
 5
 Die gesetzlichen Bestimmungen über das Statut der Staatsbeamten sind anwendbar.
-Art. 32
+Art. 321
 Auswärtige Unterstützung
 1
 Das Personal der Gefängnisanstalten besorgt:
-a) die nächtliche Aufsicht über die Haftanstalten (BGZ) und ihre Insassen;
+a) die nächtliche Aufsicht über die Haftanstalten ZM und ihre Insassen;
 b) das Mittag- und Abendessen sowie die Reinigung der Wäsche.
 2
 Der medizinische Dienst der Gefängnisse sichert die medizinische Betreuung
-in den Haftanstalten (BGZ).
+in den Haftanstalten ZM.
 3
 In dringenden Fällen kann die Kantonspolizei oder das Personal der Gefängnisanstalten angerufen werden.
+
+142.4
+- 10 -
 
 5. Kapitel: Schlussbestimmungen
 Art. 33
 Übergangsrecht
 Die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Verfahren unterstehen dem neuen Recht.
-
-142.4
-- 10 Art. 34
+Art. 34
 Interkantonale Vereinbarungen
 Der Staatsrat ist ermächtigt, für die administrative Haft der Frauen mit einem
 anderen Kanton eine Vereinbarung zu schliessen.
@@ -447,10 +463,28 @@ Inkrafttreten
 1
 Dieses Gesetz untersteht dem fakultativen Referendum.
 2
-Der Staatsrat bestimmt das Inkrafttreten.1
+Der Staatsrat bestimmt das Inkrafttreten.
 So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 15. November 1996.
 Der Präsident des Grossen Rates: Hermann Fux
 Die Schriftführer: Herbert Marty, Florian Boisset
+Titel und Änderungen
+EG zum BG über Zwangsmassnahmen
+im Ausländerre cht vom 15. November
+2996
 1
+Dekret vom 7. Februar 2007: n.W.: Art. 1,
+3, 5, 6, 11, 22, 23, 28, 29, 30, 32 (gültig
+längstens bis 31. Dezember 2012)
+a.: aufgehoben; n.: neu; n.W: neuer Wortlaut
 
-Inkrafttreten am 15. Juli 1997
+Publikation
+
+In Kraft
+
+GS/VS 1997, 63
+
+15.7.1997
+
+Abl. Nr. 11/2007
+
+1.1.2007
