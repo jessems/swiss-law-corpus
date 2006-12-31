@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "219.200"
 title: "Verordnung über die Pflegekinderaufsicht"
 lang: "rm"
-version: "1998-10-27"
-source: "https://www.lexfind.ch/tolv/48785/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48788/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9200"
 format: "pdf"
 ---
@@ -115,10 +115,12 @@ il num, il prenum, la data da naschientscha, il lieu d'origin e l'adressa da l'u
 
 geniturs da tgira, dals geniturs ed eventualmain da la represchentanta legala u dal represchentant legal;
 b)
-Art.
 
 ina cumprova ch'i saja avant maun in'assicuranza da malsauns, d'accidents e da responsabladad adequata per
 l'uffant confidà.
+
+Art.
+
 8
 
 Surveglianza
@@ -217,14 +219,15 @@ n'èn anc betg obligads d'ir a scola e che n'abiteschan betg tar lur geniturs.
 tgira ordaifer èn obligads d'infurmar la surveglianza dals uffants confidads ch'è cumpetenta en il lieu; confurm al senn
 vala quai er alura, sch'ina famiglia da tgira mida ses domicil.
 Art.
+1
 
 15
 
 Taxas
 
-1 Per permissiuns, per disposiziuns e per acts uffizials en il rom da la controlla da l'assistenza en chasas vegn incassada
+4 Per permissiuns, per disposiziuns e per acts uffizials en il rom da la controlla da l'assistenza en chasas vegn
 
-ina taxa dal stadi tenor l'artitgel 40 da la lescha davart la procedura en fatgs administrativs e constituziunals 4 .
+incassada ina taxa dal stadi tenor l'artitgel 75 da la lescha davart la giurisdicziun administrativa 5 .
 2 Sche plazzas da l'assistenza en famiglias e da l'assistenza da di èn suttamessas a la controlla da l'assistenza en
 
 chasas, perquai ch'ellas surpassan mo per pauc il dumber d'uffants confidads, vegn fatga la surveglianza – en cas
@@ -239,7 +242,7 @@ Il chantun fa in'assicuranza da responsabladad per ils uffants confidads ch'èn 
 d'emna u en plazzas d'assistenza permanentas e ch'èn suttamess a la surveglianza tenor questa ordinaziun.
 Art.
 
-17 5
+17 6
 
 Sancziuns
 
@@ -250,17 +253,14 @@ Art.
 
 Meds legals
 
-1 Disposiziuns dals servetschs socials regiunals e communals tenor l'artitgel 2 litera a e b èn suttamessas al recurs tar
+1 Disposiziuns dals servetschs socials regiunals e communals tenor l'artitgel 2 literas a e b èn suttamessas al recurs tar
 
 l'autoritad tutelara respectivamain tar l'autoritad da surveglianza tutelara.
 2
 
-6 Disposiziuns da l'uffizi chantunal dal servetsch social pon vegnir contestadas cun in recurs administrativ tar il
+7 Dal rest sa drizza il recurs tenor la lescha davart la giurisdicziun administrativa 8 .
 
-departament.
-3
-
-7 Cunter disposiziuns e cunter decisiuns da recurs dal departament po vegnir fatg recurs tar la dretgira administrativa.
+3 ... 9
 
 VI.
 
@@ -268,7 +268,7 @@ Disposiziuns finalas
 
 Art.
 
-19 8
+19 10
 
 Entrada en vigur
 
@@ -277,9 +277,9 @@ Art.
 
 20
 
-Disposiziuns transitorias
+Disposiziuns transitoricas
 
-1 Permissiuns per l'assistenza en chasas, concedidas sin basa da l'ordinaziun vertenta davart las chasas d'uffants 9 ,
+1 Permissiuns per l'assistenza en chasas, concedidas sin basa da l'ordinaziun vertenta davart las chasas d'uffants 11 ,
 
 restan vinavant en vigur.
 2 ...
@@ -301,11 +301,12 @@ versiun tenor CR dals 27 d'october 1998
 
 4
 
-DG 370.500
+versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun
+administrativa; CUL 2006, FUC 2006_5026; entrà en vigur il 1. da schaner 2007
 
 5
 
-versiun tenor CR dals 27 d'october 1998
+DG 370.100
 
 6
 
@@ -313,12 +314,22 @@ versiun tenor CR dals 27 d'october 1998
 
 7
 
-integraziun tenor CR dals 13 da favrer 1996
+versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun
+administrativa; CUL 2006, FUC 2006_5026; entrà en vigur il 1. da schaner 2007
 
 8
 
-versiun tenor CR dals 27 d'october 1998
+DG 370.100
 
 9
+
+abolì tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun administrativa;
+CUL 2006, FUC 2006_5026; entrà en vigur il 1. da schaner 2007
+
+10
+
+versiun tenor CR dals 27 d'october 1998
+
+11
 
 vDG 896; CUL 1970, 186 e CUL 1982, 1032
