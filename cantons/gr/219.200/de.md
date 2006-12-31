@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "219.200"
 title: "Verordnung über die Pflegekinderaufsicht"
 lang: "de"
-version: "1998-10-27"
-source: "https://www.lexfind.ch/tolv/48785/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/48788/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9200"
 format: "pdf"
 ---
@@ -115,9 +115,11 @@ Name, Vorname, Geburtsdatum, Heimatort und Adresse des aufzunehmenden Kindes, de
 
 und gegebenenfalls des gesetzlichen Vertreters;
 b)
-Art.
 
 Nachweis über eine angemessene Kranken-, Unfall- und Haftpflichtversicherung des Pflegekindes.
+
+Art.
+
 8
 
 Aufsicht
@@ -215,14 +217,16 @@ regionalen bzw. dem gemeindeeigenen Sozialdienst zu melden.
 wird, sind verpflichtet, die dort zuständige Pflegekinderaufsicht zu benachrichtigen; dies gilt sinngemäss auch dann,
 wenn eine Pflegefamilie ihren Wohnsitz verlegt.
 Art.
+1
 
 15
 
 Gebühren
 
-1 Für Bewilligungen, Verfügungen und amtliche Verrichtungen im Rahmen der Heimpflegekontrolle wird eine
+4 Für Bewilligungen, Verfügungen und amtliche Verrichtungen im Rahmen der Heimpflegekontrolle wird eine
 
-Staatsgebühr gemäss Artikel 40 des Gesetzes über das Verfahren in Verwaltungs- und Verfassungssachen 4 erhoben.
+Staatsgebühr gemäss Artikel 75 des Verwaltungsrechtspflegegesetzes 5 erhoben.
+
 2 Bei Familienpflegeplätzen und Tagespflegeplätzen, die wegen geringer Überschreitung der Pflegekinderzahl unter die
 
 Heimpflegekontrolle fallen, erfolgt in begründeten Fällen die Aufsicht ebenfalls unentgeltlich.
@@ -236,7 +240,7 @@ Der Kanton schliesst eine Haftpflichtversicherung für Pflegekinder ab, welche i
 Dauerpflegeplätzen untergebracht sind und von der Aufsicht gemäss der vorliegenden Verordnung erfasst werden.
 Art.
 
-17 5
+17 6
 
 Sanktionen
 
@@ -252,20 +256,15 @@ Rechtsmittel
 Beschwerde an die Vormundschaftsbehörde bzw. an die vormundschaftliche Aufsichtsbehörde.
 2
 
-6 Verfügungen des kantonalen Sozialamtes sind mit Verwaltungsbeschwerde beim Departement anfechtbar.
+7 Im Übrigen richtet sich der Weiterzug nach dem Verwaltungsrechtspflegegesetz 8 .
 
-3
-
-7 Verfügungen und Beschwerdeentscheide des Departementes können mit Rekurs an das Verwaltungsgericht
-
-weitergezogen werden.
 VI.
 
 Schlussbestimmungen
 
 Art.
 
-19 8
+19 9
 
 Inkrafttreten
 
@@ -276,7 +275,7 @@ Art.
 
 Übergangsbestimmungen
 
-1 Aufgrund der bisherigen Verordnung über die Kinderheime 9 erteilte Bewilligungen für die Heimpflege bleiben
+1 Aufgrund der bisherigen Verordnung über die Kinderheime 10 erteilte Bewilligungen für die Heimpflege bleiben
 
 bestehen.
 2 ...
@@ -298,11 +297,12 @@ Fassung gemäss RB vom 27. Oktober 1998
 
 4
 
-BR 370.500
+Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen an das
+Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5026; am 1. Januar 2007 in Kraft getreten.
 
 5
 
-Fassung gemäss RB vom 27. Oktober 1998
+BR 370.100
 
 6
 
@@ -310,12 +310,17 @@ Fassung gemäss RB vom 27. Oktober 1998
 
 7
 
-Einfügung gemäss RV vom 13. Februar 1996
+Fassung gemäss Verordnung über die Anpassung von Regierungsverordnungen an das
+Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5026; am 1. Januar 2007 in Kraft getreten.
 
 8
 
-Fassung gemäss RB vom27. Oktober 1998
+BR 370.100
 
 9
+
+Fassung gemäss RB vom27. Oktober 1998
+
+10
 
 aRB 896; AGS 1970, 186 und AGS 1982, 1032
