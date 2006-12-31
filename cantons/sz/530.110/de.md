@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "530.110"
 title: "Verordnung über die Schadenwehr"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/83246/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/83247/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16856"
 format: "pdf"
 ---
@@ -70,7 +70,8 @@ c) gemeinsame Aufgaben
 1
 
 Der Kanton kann Gemeindefeuerwehren als Stützpunktfeuerwehren bezeichnen.
-SRSZ 31.1.2002
+
+SRSZ 1.2.2007
 
 1
 
@@ -82,6 +83,7 @@ Unfällen mit chemischen und radioaktiven Stoffen zum Einsatz.
 3
 Der Kanton trägt die Kosten der besondern Ausbildung und Ausrüstung der
 Stützpunktfeuerwehren und entschädigt anteilmässig ihre Betriebskosten.
+
 Il. Vorbeugender Brandschutz
 §5
 
@@ -116,35 +118,33 @@ b) Kontrolle
 Die Bewilligungsinstanz ist für die sachgemässe Kontrolle der in § 6 erwähnten
 bewilligungspflichtigen Gebäude, Anlagen und Anlässe zuständig.
 §8
+1
 
 c) Unterhaltspflicht
-
-1
 
 Die Feuerungs-, Wärme- und Lichtanlagen, die dem Brandschutz dienenden
 Anlagen, Geräte und Apparate, insbesondere die Alarm-, Brandmelde- und
 Löscheinrichtungen sowie die Blitzschutzanlagen sind sachgemäss zu unterhalten. Verantwortlich sind die Eigentümer der Anlagen.
 2
-Die Bewilligungsinstanz schreibt bei speziellen sicherheitstechnischen Anlagen
-und Einrichtungen die Wartungsmassnahmen vor.
-§9
-1
-
-d) Beanstandungen und Mängel
-
-Bei Beanstandungen und Mängeln ordnet die Bewilligungsinstanz unter Ansetzung einer angemessenen Frist die fachgemässe Ausführung an.
-
+Die Bewilligungsinstanz schreibt bei speziellen sicherheitstechnischen Anlagen und Einrichtungen die Wartungsmassnahmen vor.
 2
 
 530.110
-2
+§9
 
-Werden die Mängel vom Pflichtigen innert der angesetzten Frist nicht behoben,
-so kann die Bewilligungsinstanz die Ersatzvornahme anordnen oder die Benützung der Bauten und Anlagen bis zur Mängelbehebung untersagen.
+d) Beanstandungen und Mängel
+
+1
+
+Bei Beanstandungen und Mängeln ordnet die Bewilligungsinstanz unter Ansetzung einer angemessenen Frist die fachgemässe Ausführung an.
+2
+Werden die Mängel vom Pflichtigen innert der angesetzten Frist nicht behoben, so kann die Bewilligungsinstanz die Ersatzvornahme anordnen oder die
+Benützung der Bauten und Anlagen bis zur Mängelbehebung untersagen.
 3
 Besteht eine unmittelbare Brand- oder Explosionsgefahr, und ist der Pflichtige
 nicht in der Lage oder nicht willens, der Gefahr wirksam und zeitgerecht zu
 begegnen, so hat die zuständige Bewilligungsinstanz die notwendigen Sofortmassnahmen auf Kosten des Pflichtigen zu treffen und deren Vollzug zu überprüfen.
+
 § 10
 
 3. Reinigung der Feuerungsanlagen
@@ -154,6 +154,7 @@ Die Feuerungsanlagen sind periodisch zu reinigen und zu warten.
 III. Brand- und Schadenbekämpfung
 
 A. Gemeindefeuerwehr
+
 § 11
 
 Grundsatz
@@ -168,18 +169,26 @@ Organisation und Ausrüstung richten sich nach den Empfehlungen des zuständigen
 Das zuständige Amt inspiziert die Einsatzfähigkeit, Ausbildung und Ausrüstung
 der Feuerwehren und Brandschutzorgane. Es ist für die Aus- und Weiterbildung
 der Fachorgane sowie der Feuerwehrkader und Spezialisten verantwortlich.
+
 § 12
 
 Aufgaben
 
 1
 
-Die Gemeindefeuerwehr leistet Hilfe bei Brandfällen, Elementarereignissen, Ölund Wasserunfällen sowie bei Ereignissen, die einen technischen Einsatz erfordern.
+Die Gemeindefeuerwehr leistet Hilfe bei Brandfällen, Elementarereignissen,
+Öl- und Wasserunfällen sowie bei Ereignissen, die einen technischen Einsatz
+erfordern.
 2
 Sie hat auf Verlangen in anderen Gemeinden Hilfe zu leisten.
 3
 Hilfeleistungen unter Feuerwehren sind grundsätzlich unentgeltlich. Hingegen
 gehen die Kosten für Verpflegung und Verbrauchsmaterial zulasten der Einsatzgemeinden.
+SRSZ 1.2.2007
+
+3
+
+530.110
 § 13
 
 Beanspruchung von Sachen
@@ -189,13 +198,8 @@ Beanspruchung von Sachen
 Die Feuerwehr ist berechtigt, zu Übungs- und Einsatzzwecken öffentliche und
 private Grundstücke zu benützen und geeignete Lokale zur Unterbringung geretteter Personen, Tiere und Sachen in Anspruch zu nehmen.
 2
-Die Gemeinde hat dem Berechtigten den Schaden zu ersetzen, der ihm aus der
-Beanspruchung seiner Sache durch die Feuerwehr erwächst.
-SRSZ 31.1.2002
-
-3
-
-530.110
+Die Gemeinde hat dem Berechtigten den Schaden zu ersetzen, der ihm aus
+der Beanspruchung seiner Sache durch die Feuerwehr erwächst.
 § 14
 
 Kosten der aktiven Schadenwehr
@@ -204,8 +208,9 @@ Kosten der aktiven Schadenwehr
 
 Die Hilfeleistung der Feuerwehr zur Brandbekämpfung und bei Elementarereignissen ist unentgeltlich, soweit das Ereignis nicht vorsätzlich oder grobfahrlässig herbeigeführt worden ist.
 2
-Die Kosten für die Einsätze der Öl-, Chemie- und Strahlenwehr sowie die Hilfeleistung bei Ereignissen, die einen technischen Einsatz erfordern, werden dem
-Verursacher bzw. dem nach Spezialgesetzgebung Pflichtigen überbunden.
+Die Kosten für die Einsätze der Öl-, Chemie- und Strahlenwehr sowie die
+Hilfeleistung bei Ereignissen, die einen technischen Einsatz erfordern, werden
+dem Verursacher bzw. dem nach Spezialgesetzgebung Pflichtigen überbunden.
 3
 Die Kosten, welche bei einem Ausrücken der Feuerwehr zufolge Fehlalarms
 entstehen, können dem Verursacher in Rechnung gestellt werden.
@@ -238,10 +243,14 @@ oder entschädigt.
 Versicherung
 
 Die Gemeinden haben die für die Schadenwehr notwendigen Personen-, Sachund Haftpflichtversicherungen abzuschliessen.
+4
+
+530.110
 § 17
-1
 
 Feuerwehrpflicht
+
+1
 
 Männer und Frauen, im folgenden Feuerwehrpflichtige genannt, sind in der
 Wohnsitzgemeinde feuerwehrpflichtig.
@@ -251,10 +260,9 @@ Die Feuerwehrpflicht besteht ab dem 1. Januar des vollendeten 20. bis zum
 3
 Die Feuerwehrpflicht wird durch den Feuerwehrdienst in der Stützpunkt- oder
 Gemeindefeuerwehr oder in einer anerkannten Betriebsfeuerwehr der Wohnsitzgemeinde erfüllt.
-4
-
-530.110
 § 18
+
+3
 
 Befreiung von der Feuerwehrpflicht
 
@@ -266,8 +274,9 @@ können;
 b) Personen, die infolge gesundheitlicher Schädigung durch Feuerwehrdienst
 für den aktiven Dienst untauglich geworden sind;
 c) Personen, die 25 Jahre aktiven Dienst geleistet haben;
-d) Ehegatten von Feuerwehrdienst Leistenden sowie von Befreiten gemäss
-Buchstaben a, b und c, sofern sie in ungetrennter Ehe leben;
+d) Ehegatten und eingetragene Partner von Feuerwehrdienst Leistenden sowie
+von Befreiten gemäss Buchstaben a, b und c, sofern sie in ungetrennter Ehe
+oder Partnerschaft leben;
 e) Angehörige des Polizeikorps.
 2
 Von der Feuerwehrpflicht können auf Gesuch hin Alleinerziehende, die Kinder
@@ -301,25 +310,24 @@ Ersatzabgabe
 Die Gemeinden erheben von den Feuerwehrpflichtigen, die in der Wohnsitzgemeinde keinen Feuerwehrdienst leisten, eine Ersatzabgabe.
 2
 Die Ersatzabgabe wird nach dem steuerpflichtigen Einkommen bemessen.
+SRSZ 1.2.2007
+
+5
+
+530.110
 § 21
 
 Feuerwehrbeitrag
 
 1
 
-Die Gemeinden können durch besondern Beschluss der Gemeindeversammlung
-einen Feuerwehrbeitrag einführen, der von den Gebäude- und Anlageeigentümern erhoben wird.
+Die Gemeinden können durch besondern Beschluss der Gemeindeversammlung einen Feuerwehrbeitrag einführen, der von den Gebäude- und Anlageeigentümern erhoben wird.
 2
 Der Feuerwehrbeitrag wird nach dem Neubauwert bemessen. Er darf 0.25 Promille dieses Wertes nicht überschreiten.
 3
 Die Gebäude- und Anlageeigentümer sind verpflichtet, der Gemeinde die für
 die Veranlagung des Feuerwehrbeitrages notwendigen Unterlagen zur Verfügung
 zu stellen.
-SRSZ 31.1.2002
-
-5
-
-530.110
 § 22
 
 Kostendeckung
@@ -341,8 +349,8 @@ Veranlagung
 1
 
 Der Gemeinderat veranlagt die Ersatzabgabe und den Feuerwehrbeitrag.
-Gegen die Veranlagung kann innert 20 Tagen seit der Zustellung Einsprache an
-den Gemeinderat erhoben werden.
+Gegen die Veranlagung kann innert 20 Tagen seit der Zustellung Einsprache
+an den Gemeinderat erhoben werden.
 3
 Gegen den Einspracheentscheid kann innert 20 Tagen seit der Zustellung
 Verwaltungsgerichtsbeschwerde an das kantonale Verwaltungsgericht erhoben
@@ -351,10 +359,9 @@ werden.
 
 C. Betriebsfeuerwehr
 § 24
+1
 
 Betriebsfeuerwehren und Löschgruppen
-
-1
 
 Betriebe, die eine hohe Brandgefahr oder ein hohes Gefährdungspotential
 aufweisen (wie Fabriken, Warenhäuser, Grosshotels, Spitäler und dergleichen),
@@ -367,28 +374,29 @@ Gemeindefeuerwehren beigezogen werden.
 3
 Die Träger der Betriebsfeuerwehren erlassen ein Betriebs-Feuerwehrreglement,
 das der Genehmigung des Regierungsrates bedarf.
+6
+
+530.110
 
 D. Stützpunktfeuerwehr
 § 25
 
 Grundsatz
 
-Zur wirksamen Bekämpfung von grossen Bränden sowie zur Erfüllung besonderer
-Aufgaben bestimmt der Regierungsrat Gemeindefeuerwehren als Stützpunktfeuerwehren. Sie werden vom Kanton mit den notwendigen zusätzlichen Mitteln
+Zur wirksamen Bekämpfung von grossen Bränden sowie zur Erfüllung besonderer Aufgaben bestimmt der Regierungsrat Gemeindefeuerwehren als Stützpunktfeuerwehren. Sie werden vom Kanton mit den notwendigen zusätzlichen Mitteln
 ausgerüstet.
 § 26
-1
 
 Aufgabenbereiche der Stützpunktfeuerwehr
 a) Ölwehr
 
+1
+
 Die Ölwehr obliegt grundsätzlich der Gemeindefeuerwehr.
 Für grosse Schadenereignisse kann die Hilfeleistung der zuständigen Stützpunktfeuerwehr beansprucht werden.
+
 2
 
-6
-
-530.110
 § 27
 
 b) Chemiewehr
@@ -429,6 +437,11 @@ Alarmierungssystem
 Der Kanton betreibt eine Alarmzentrale, die
 a) Meldungen über Ereignisse entgegennimmt, die den Einsatz der Feuerwehr
 erfordern;
+SRSZ 1.2.2007
+
+7
+
+530.110
 b) das Aufgebot der zuständigen Gemeinde-, bzw. Stützpunktfeuerwehr und
 allenfalls weiterer Kräfte auslöst und
 c) nach Möglichkeit den Einsatz der aufzubietenden Kräfte koordiniert, solange
@@ -436,7 +449,7 @@ der Einsatz nicht vor Ort geleitet werden kann.
 IV. Kantonsbeiträge
 § 31
 
-3
+4
 
 Voraussetzungen und Höhe
 
@@ -450,13 +463,7 @@ Rettungsgeräten.
 Voraussetzungen für eine Beitragsleistung sind das ausgewiesene Bedürfnis,
 die Eignung der Bauten, Fahrzeuge und Gerätschaften sowie deren Einbezug in
 die Zusammenarbeit der Feuerwehren.
-SRSZ 31.1.2002
-
-7
-
-530.110
 3
-
 Für die Beiträge werden Pauschalsätze festgesetzt. Sie betragen 25 Prozent
 und können bis auf 50 Prozent erhöht werden, wenn ein Objekt oder eine Beschaffung einem regionalen Nutzen dient.
 V. Anerkennung von technischen Vorschriften
@@ -476,8 +483,8 @@ das zuständige Amt die Vorschriften dieser Verordnung.
 
 Departement
 
-Das zuständige Departement führt die Aufsicht über das Schadenwehrwesen und
-die Tätigkeit der damit beauftragten Behörden und Amtsstellen.
+Das zuständige Departement führt die Aufsicht über das Schadenwehrwesen
+und die Tätigkeit der damit beauftragten Behörden und Amtsstellen.
 § 35
 
 Regierungsrat
@@ -485,6 +492,10 @@ Regierungsrat
 Der Regierungsrat erfüllt die ihm in dieser Verordnung übertragenen Aufgaben
 und erlässt Ausführungs- und Vollzugsbestimmungen namentlich in folgenden
 Bereichen:
+
+8
+
+530.110
 a) Bestimmung der Bauten, Anlagen, Einrichtungen und Anlässe, die der
 Brandschutzbewilligungspflicht unterliegen;
 b) nähere Ordnung des Brandschutzbewilligungsverfahrens und der Zuständigkeit;
@@ -499,9 +510,6 @@ Strafbestimmung
 
 Widerhandlungen gegen diese Verordnung oder gegen die gestützt darauf erlassenen Vorschriften des Kantons und der Gemeinden werden nach den Vorschriften der Verordnung über den Strafprozess im Kanton Schwyz mit Haft oder
 Busse bestraft.
-8
-
-530.110
 § 37
 
 Übergangsbestimmungen
@@ -533,17 +541,24 @@ Veröffentlichung, Inkrafttreten
 
 1
 
-Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die
-Gesetzsammlung aufgenommen.
+Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in
+die Gesetzsammlung aufgenommen.
 2
-4
+5
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
+SRSZ 1.2.2007
+
+9
+
+530.110
 3
-Mit dem Inkrafttreten dieser Verordnung werden die Verordnung über die Feu5
-erpolizei und das Feuerwehrwesen im Kanton Schwyz vom 25. Oktober 1974
-sowie die Verordnung über die Chemie- und Strahlenwehr vom 29. August
+
+Mit dem Inkrafttreten dieser Verordnung werden die Verordnung über die
+Feuerpolizei und das Feuerwehrwesen im Kanton Schwyz vom 25. Oktober
 6
-1990 aufgehoben.
+1974 sowie die Verordnung über die Chemie- und Strahlenwehr vom 29. Au7
+gust 1990 aufgehoben.
 § 41
 
 Vollzug
@@ -552,19 +567,24 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 
 1
 
-GS 18-381 mit Änderung vom 7. Februar 2001 (Finanzausgleichsgesetz, Abl 2001 282).
+GS 18-381 mit Änderungen vom 7. Februar 2001 (Finanzausgleichsgesetz, GS 20-42) und vom
+22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 21-98d).
+2
 SRSZ 100.000.
 3
-Abs. 3 in der Fassung vom 7. Februar 2001.
 4
-1. Januar 1996 (GS 18-388); Änderung vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001
-970) in Kraft getreten.
+
+Abs. 1 Bst. d in der Fassung vom 22. November 2006.
+Abs. 3 in der Fassung vom 7. Februar 2001.
+
 5
-GS 16-553.
+
+1. Januar 1996 (GS 18-388); Inkrafttreten der Änderungen: vom 7. Februar 2001 am 1. Januar
+2002 (Abl 2001 970) und vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51).
 6
+GS 16-553.
+7
+
 GS 18-67.
-2
 
-SRSZ 31.1.2002
-
-9
+10
