@@ -4,8 +4,8 @@ sr: "415.75"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/59"
 title: "Verordnung des VBS vom 14. Januar 2005 über die Bachelor- und Masterstudiengänge Sport an der Eidgenössischen Hochschule für Sport"
 lang: "de"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/59/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-59-20050201-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/59/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-59-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des VBS
 
 415.75
 
-vom 14. Januar 2005 (Stand am 1. Februar 2005)
+vom 14. Januar 2005 (Stand am 5. Dezember 2006)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 gestützt auf Artikel 37 Absatz 3 der Sportförderungsverordnung
@@ -466,24 +466,25 @@ Fachhochschulstudiengänge Sport
 415.75
 
 oder «Sportlehrerin FH» beantragen, sofern sie sich über den Besuch eines Nachdiplomkurses auf Hochschulstufe oder über eine mindestens fünfjährige Berufspraxis im Bereich Sport ausweisen können.
-Art. 25
+Art. 253
 
 Gebühren
 
 Die Gebühren für die Studien, für die Prüfungen sowie für weitere Dienstleistungen
-richten sich nach der Verordnung des VBS vom 8. November 20013 über die Gebühren des Bundesamtes für Sport.
+richten sich nach der Verordnung vom 8. November 20064 über die Gebühren des
+VBS.
 
 8. Abschnitt: Schlussbestimmungen
 Art. 26
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des VBS vom 20. Mai 19984 über das Fachhochschul-Diplomstudium Sport wird aufgehoben.
+Die Verordnung des VBS vom 20. Mai 19985 über das Fachhochschul-Diplomstudium Sport wird aufgehoben.
 Art. 27
 
 Änderung bisherigen Rechts
 
-Der Anhang der Verordnung des VBS vom 8. November 20015 über die Gebühren
+Der Anhang der Verordnung des VBS vom 8. November 20016 über die Gebühren
 des Bundesamtes für Sport erhält die neue Fassung gemäss Beilage.
 Art. 28
 
@@ -499,8 +500,11 @@ Diese Verordnung tritt am 1. Februar 2005 in Kraft.
 3
 4
 5
+6
 
-SR 510.464
+Fassung gemäss Ziff. II der V vom VBS vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4787).
+SR 172.045.103
 [AS 1998 1504, 2000 1551, 2003 3675]
 SR 510.464. Die in der Beilage aufgeführte Änd. ist eingefügt im genannten Erlass.
 
@@ -575,11 +579,9 @@ Es sind dies namentlich: Arbeitstechnik, Englisch Grundlagen, Informatik,
 Sportmanagement Grundlagen, Sportstrukturen.
 
 2
-
-Praktisch-methodische Ausbildung in Sportfächern
-
 2.1
 
+Praktisch-methodische Ausbildung in Sportfächern
 Modulgruppe «Mannschaftsspiele»
 Aus den nachgenannten Wahlpflichtmodulen müssen 9 Kreditpunkte erworben werden: Basketball, Eissport, Fussball, Handball, Hockeyspiele, Volleyball.
 
@@ -657,11 +659,9 @@ Anhang 2
 
 Module für das Masterstudium
 1
-
-Wissenschaftliche Ausbildung
-
 1.1
 
+Wissenschaftliche Ausbildung
 Modulgruppe «Erziehungswissenschaftliche Ausbildung»
 Aus den nachgenannten Wahlpflichtmodulen müssen 12 Kreditpunkte
 erworben werden: Erwachsenenbildung, Ethik-Doping-Prävention, Kommunikation und Medienarbeit, Nachwuchsbetreuung.
