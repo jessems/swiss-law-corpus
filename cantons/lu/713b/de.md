@@ -1,16 +1,16 @@
 ---
 jurisdiction: "LU"
 number: "713b"
-title: "Verordnung zum Schutz der Weiherlandschaft Hagimoos in den Gemeinden Kottwil und Mauensee"
+title: "Verordnung zum Schutz der Weiherlandschaft Hagimoos in den Gemeinden Ettiswil und Mauensee"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/60700/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/60701/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11489"
 format: "pdf"
 ---
 
 Verordnung
-zum Schutz der Weiherlandschaft Hagimoos in den Gemeinden Kottwil und Mauensee
+zum Schutz der Weiherlandschaft Hagimoos in den Gemeinden Ettiswil und Mauensee
 vom 10. Juni 2003 *
 
 Der Regierungsrat des Kantons Luzern,
@@ -27,7 +27,7 @@ Schutzziel
 
 Die Verordnung hat zum Zweck
 
-a. die Torfstichgebiete im Hagimoos und seiner Umgebung in den Gemeinden Kottwil und Mauensee zu
+a. die Torfstichgebiete im Hagimoos und seiner Umgebung in den Gemeinden Ettiswil und Mauensee zu
 erhalten und
 b. die Renaturierung beeinträchtigter Teile des Schutzgebietes zu fördern.
 
@@ -51,7 +51,7 @@ Die Zonen sind in einem Plan 1:2000 vom 10. Juni 2003 eingezeichnet. Der Plan is
 Verordnung.
 2
 
-Der Plan liegt auf den Gemeindekanzleien Kottwil und Mauensee sowie bei der Dienststelle Umwelt und
+Der Plan liegt auf den Gemeindekanzleien Ettiswil und Mauensee sowie bei der Dienststelle Umwelt und
 Energie 2 zur Einsicht auf.
 3
 
@@ -60,6 +60,7 @@ Energie 2 zur Einsicht auf.
 Bauten und Anlagen
 
 Bauten und Anlagen im Sinn dieser Verordnung sind namentlich
+
 a.
 
 alle Hoch- und Tiefbauten,
@@ -134,7 +135,6 @@ c.
 Ackerbau zu betreiben,
 
 d. Vieh weiden zu lassen, unter Vorbehalt besonderer Vereinbarungen mit der Dienststelle Umwelt und
-
 Energie,
 e.
 
@@ -285,9 +285,9 @@ IV. Widerhandlungen
 Strafbestimmungen
 
 Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss §
-53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 11 mit Gefängnis
-bis zu einem Jahr oder mit Busse bis 100 000 Franken bestraft. In leichten Fällen oder wenn der Täter oder
-die Täterin fahrlässig handelt, ist die Strafe Haft oder Busse bis 40 000 Franken.
+53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 11 mit
+Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter oder die
+Täterin fahrlässig handelt, ist die Strafe Busse bis 40 000 Franken. 11a
 1
 
 Wer gegen die Vorschriften der §§ 4, 5, 6 Absätze 2 und 3, 7, 8 und 10 Absatz 1 verstösst, wird gemäss §
@@ -313,3 +313,72 @@ Luzern, 10. Juni 2003
 Im Namen des Regierungsrates
 Schultheiss: Margrit Fischer-Willimann
 Staatsschreiber: Viktor Baumeler
+
+* G 2003 225. Gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501), wurde im Titel und in den §§ 1
+und 2 die Bezeichnung «Kottwil» durch «Ettiswil» ersetzt.
+1 SRL Nr. 709a
+2 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde in den §§ 2, 5, 6, 10 und 12 die Bezeichnung
+«Amt für Natur- und Landschaftsschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+3 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+4 SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+5 SRL Nr. 717
+6 SR 101
+7 vgl. die eidgenössische Amphibienlaichgebieteverordnung vom 15. Juni 2001 (SR 451.34)
+8 SRL Nr. 735
+9 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Raumplanungsamt» durch
+«Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» ersetzt.
+10 SRL Nr. 736
+11 SRL Nr. 709a
+11a Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
+12 G 1976 259 (SRL Nr. 713b)
+
+Tabelle der Änderungen der Verordnung zum Schutz der Weiherlandschaft Hagimoos in den Gemeinden Ettiswil und Mauensee vom 10. Juni 2003 (G 2003 225)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+2.
+3.
+
+Änderung
+Änderung
+Änderung
+
+23. 3. 04
+13. 12. 05
+12. 12. 06
+
+—
+—
+—
+
+G 2004 176
+G 2005 501
+G 2006 451
+
+§8
+Erlasstitel, §§ 1, 2
+§ 13
+
+geändert
+geändert
+geändert
+
+1
