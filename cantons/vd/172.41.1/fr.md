@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.41.1"
 title: "RÈGLEMENT sur l'assurance-accidents du personnel de l'Etat de Vaud"
 lang: "fr"
-version: "2000-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/331c5a64-69d9-409b-a039-73bfa31edcf9/html"
+version: "2007-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/172.41.1?id=c346fc60-a5ce-4b5f-bc9b-c7b1f5e47a41"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20342"
 format: "portal-html"
 ---
@@ -23,15 +23,15 @@ vu la loi fédérale sur l'assurance-accidents du 20 mars 1981 (LAA)[^1]
 
 vu l'ordonnance fédérale sur l'assurance-accidents du 20 décembre 1982 (OLAA)[^2]
 
-vu la loi du 9 juin 1947 sur le statut général des fonctions publiques cantonales (le statut)
+vu la loi du 9 juin 1947 sur le statut général des fonctions publiques cantonales (le statut)[^3]
 
-vu le préavis du Département des finances
+vu le préavis du Département des finances[^4]
 
 arrête
 
 # Chapitre I Assureurs
 
-###### Art. 1[^3]
+###### Art. 1[^5]
 
 <sup>1</sup> Le personnel employé de l'Etat de Vaud, y compris notamment celui de l'Université de Lausanne, de l'Etablissement cantonal d'assurance contre l'incendie et les éléments naturels, est assuré conformément à la loi fédérale sur l'assurance-accidents[^1] auprès de :
 
@@ -51,19 +51,19 @@ arrête
 
 ## Section II Primes
 
-###### Art. 3[^4]
+###### Art. 3[^6]
 
 <sup>1</sup> Les primes de l'assurance contre les accidents non professionnels sont à la charge des assurés jusqu'à concurrence de la prime la moins élevée de la Caisse Vaudoise ou de la SUVA, selon l'article 115 OLAA[^2] ; le solde de la prime est supporté par l'Etat ou par l'employeur selon l'article premier.
 
-<sup>2</sup> L'Etat supporte l'entier de la prime des apprentis et des personnes qui leur sont assimilés par la législation, dans la mesure où la loi vaudoise du 19 septembre 1990 sur la formation professionnelle[^5] lui en fait l'obligation.
+<sup>2</sup> L'Etat supporte l'entier de la prime des apprentis et des personnes qui leur sont assimilés par la législation, dans la mesure où la loi vaudoise du 19 septembre 1990 sur la formation professionnelle[^7] lui en fait l'obligation.
 
 ## Section III Personne sans rémunération
 
-###### Art. 4[^6]
+###### Art. 4[^8]
 
 <sup>1</sup> Le service qui engage un stagiaire, un volontaire ou une personne se préparant au choix d'une profession ou occupée dans une école de métier, un atelier protégé ou de réadaptation doit veiller à percevoir auprès de l'assuré la prime d'assurance contre les accidents non professionnels dans les limites de l'article 3.
 
-<sup>2</sup> Le conjoint du fonctionnaire ou de l'employé qui, au regard des conditions d'engagement de ce dernier, doit participer à son activité sans avoir droit à une rétribution, est assimilé à un volontaire selon l'alinéa 1.
+<sup>2</sup> Le conjoint ou le partenaire enregistré du fonctionnaire ou de l'employé qui, au regard des conditions d'engagement de ce dernier, doit participer à son activité sans avoir droit à une rétribution, est assimilé à un volontaire selon l'alinéa 1.
 
 # Chapitre III Transfert
 
@@ -134,10 +134,10 @@ arrête
 
 [^1]: Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
 [^2]: Ordonnance du 20.12.1982 sur l’assurance-accidents (RS 832.202)
-[^3]: Historique: Modif. 4 du 10.11.1999 (Modification Al. 1 a; entrée en vigueur au 01.01.2000)
-[^4]: Historique: Modif. 1 du 16.05.1986 (Modification Al. 1; entrée en vigueur au 01.01.1985) / Modif. 2 du 23.12.1993 (Modification Art. 3; entrée en vigueur au 01.01.1994) / Modif. 3 du 01.02.1995 (Modification Art. 3; entrée en vigueur au 01.01.1995) / Modif. 4 du 10.11.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000)
-[^5]: Loi du 09.06.2009 sur la formation professionnelle ( BLV 413.01)
-[^6]: Historique: Modif. 5 du 13.12.2006 (Modification Al. 2; entrée en vigueur au 01.01.2007)
+[^3]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^4]: Voir l'organigramme de l'Etat de Vaud
+[^5]: Historique: Modif. 4 du 10.11.1999 (Modification Al. 1 a; entrée en vigueur au 01.01.2000)
+[^6]: Historique: Modif. 1 du 16.05.1986 (Modification Al. 1; entrée en vigueur au 01.01.1985) / Modif. 2 du 23.12.1993 (Modification Art. 3; entrée en vigueur au 01.01.1994) / Modif. 3 du 01.02.1995 (Modification Art. 3; entrée en vigueur au 01.01.1995) / Modif. 4 du 10.11.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000)
 [^7]: Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
-[^8]: Voir l'organigramme de l'Etat de Vaud
-[^9]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^8]: Historique: Modif. 5 du 13.12.2006 (Modification Al. 2; entrée en vigueur au 01.01.2007)
+[^9]: Loi du 09.06.2009 sur la formation professionnelle ( BLV 413.01)
