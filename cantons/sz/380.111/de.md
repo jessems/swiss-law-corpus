@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "380.111"
 title: "Vollziehungsverordnung zum Gesetz über die Sozialhilfe"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/82628/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/82630/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16755"
 format: "pdf-layout"
 ---
@@ -122,6 +122,10 @@ Wer um wirtschaftliche Hilfe nachsucht, oder sie erhält, hat über seine Verhä
 
 <sup>2</sup> Bei Grundeigentum ist diese Forderung grundpfandrechtlich sicherzustellen.
 
+###### § 15a[^3] c) Leistungen bei eingetragener Partnerschaft
+
+Der Rückerstattungsanspruch im Sinne von § 25 Abs. 2 des Gesetzes erstreckt sich auf die Leistungen, die der Hilfsempfänger für seinen eingetragenen Partner während der Dauer der Eintragung erhalten hat.
+
 # III. Persönliche Hilfe
 
 ###### § 16 Arten der Hilfen
@@ -136,7 +140,7 @@ Zur persönlichen Hilfe gehören insbesondere:
 - f) die Durchführung von Einkommensverwaltungen;
 - g) die Vermittlung wirtschaftlicher Hilfe.
 
-###### § 16a[^3] Notschlafstellen
+###### § 16a[^4] Notschlafstellen
 
 <sup>1</sup> Bei der Errichtung und beim Betrieb von Notschlafstellen für Obdachlose arbeiten die Gemeinden auf regionaler Ebene zusammen. Sie übernehmen Betriebs- und Defizitbeiträge für gemeinsam oder für von einem privaten Träger für die Gemeinden betriebene Notschlafstellen.
 
@@ -170,7 +174,7 @@ Personen, die Hilfesuchende im Rahmen des Gesetzes und dieser Verordnung beraten
 
 ## 1. Kantonsbeiträge an innerkantonale Heime
 
-###### § 21[^4] Beitragsberechtigung und Verfahren
+###### § 21[^5] Beitragsberechtigung und Verfahren
 
 <sup>1</sup> Beitragsberechtigt sind der Neu- und Umbau von Heimen, sofern das Bauvorhaben der Bedarfsplanung des Kantons entspricht und dafür ein funktionales Bedürfnis nachgewiesen wird. Beitragsgesuche sind mit Bedarfsnachweis, Projektplänen und Kostenvoranschlägen dem Departement des Innern einzureichen.
 
@@ -182,13 +186,14 @@ Personen, die Hilfesuchende im Rahmen des Gesetzes und dieser Verordnung beraten
 
 <sup>5</sup> Mit einem Bauvorhaben darf erst begonnen werden, wenn die Beitragszusicherung des Kantons vorliegt.
 
-###### § 22[^5] Beitragssatz und Beitragshöhe
+###### § 22[^6] Beitragssatz und Beitragshöhe
 
 <sup>1</sup> Der Beitragssatz richtet sich nach dem Gesamtsteuerfuss der Standortgemeinde gemäss folgender Abstufung:
 
-| Gesamtsteuerfuss | Beitragssatz |
-|---|---|
+Gesamtsteuerfuss Beitragssatz
+
 | unter 250 % | 20 % |
+|---|---|
 | ab 250 % | 21 % |
 | ab 255 % | 22 % |
 | ab 260 % | 23 % |
@@ -210,7 +215,7 @@ Personen, die Hilfesuchende im Rahmen des Gesetzes und dieser Verordnung beraten
 
 <sup>3</sup> Das Departement des Innern kann im Rahmen des Voranschlages Teilzahlungen bis zu 80% des zugesicherten Beitrages ausrichten. Die Schlusszahlung erfolgt nach Einreichen der Bauabrechnung und der Bauabnahme durch das Departement.
 
-###### § 22a[^6] Beitragsempfänger
+###### § 22a[^7] Beitragsempfänger
 
 <sup>1</sup> Beitragsempfänger sind Gemeinden oder private gemeinnützige Institutionen als Träger der Heime und der Bauvorhaben. Erfolgt die Beitragsleistung an private Träger, ist zuvor zwischen Gemeinden und privaten Trägern eine langfristige Vereinbarung über die Aufnahme von Einwohnern in die Heime abzuschliessen.
 
@@ -278,7 +283,7 @@ Fallen Voraussetzungen, die der Erteilung der Bewilligung zu Grunde lagen, dahin
 
 # V. Übergangs- und Schlussbestimmungen
 
-###### § 30[^7] Kantonsbeiträge an Alters- und Pflegeheime
+###### § 30[^8] Kantonsbeiträge an Alters- und Pflegeheime
 
 Für Neu- oder Umbauten von Alters- und Pflegeheimen richtet sich die Höhe des Kantonsbeitrages nach dem alten Recht, wenn vor dem 1. Juni 1997 das Beitragsgesuch eingereicht worden ist, und die Standortgemeinde den erforderlichen Verpflichtungskredit bewilligt hat.
 
@@ -288,15 +293,16 @@ Bestehende private Heime und Betriebe, die nach dem neuen Recht einer Betriebsbe
 
 ###### § 32 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 1985 in Kraft.[^8]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1985 in Kraft.[^9]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 17-511 mit Änderungen vom 20. Oktober 1992 (GS 18-267), vom 6. Mai 1997 (Abl 1997 757) und vom 30. März 1999 (Abl 1999 525).
+[^1]: GS 17-511 mit Änderungen vom 20. Oktober 1992 (GS 18-267), vom 6. Mai 1997 (GS 19-191), vom 30. März 1999 (GS 19-393) und vom 19. Dezember 2006 (Umsetzung Partnerschaftsgesetz, GS 21-111d).
 [^2]: SRSZ 380.100.
-[^3]: Neu eingefügt am 20. Oktober 1992.
-[^4]: Fassung vom 6. Mai 1997; in Kraft getreten am 1. Juni 1997 (Abl 1997 758).
-[^5]: Abs. 1 Fassung vom 30. März 1999, Abs. 2 und 3 Fassung vom 6. Mai 1997.
-[^6]: Neu eingefügt am 6. Mai 1997.
-[^7]: Fassung vom 6. Mai 1997.
-[^8]: Änderung vom 30. März 1999 am 1. Januar 1999.
+[^3]: Neu eingefügt am 19. Dezember 2006.
+[^4]: Neu eingefügt am 20. Oktober 1992.
+[^5]: Fassung vom 6. Mai 1997.
+[^6]: Abs. 1 Fassung vom 30. März 1999, Abs. 2 und 3 Fassung vom 6. Mai 1997.
+[^7]: Neu eingefügt am 6. Mai 1997.
+[^8]: Fassung vom 6. Mai 1997.
+[^9]: Inkrafttreten der Änderungen: vom 6. Mai 1997 am 1. Juni 1997 (Abl 1997 758), vom 30. März 1999 am 1. Januar 1999 und vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2007 51).
