@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.212"
 title: "Steuerbezugsverordnung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/85494/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/85495/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17384"
 format: "pdf-layout"
 ---
@@ -29,9 +29,11 @@ beschliesst:
 
 <sup>3</sup> Der Bezug von Gerichtskosten im Festsetzungsverfahren sowie der Bussen und Kosten bei Steuervergehen richtet sich nach den Bestimmungen der Rechtspflegeerlasse.
 
-###### § 2 2. Sprachliche Gleichstellung
+###### § 2[^3] 2. Gleichstellung
 
-Personenbezeichnungen beziehen sich in gleicher Weise auf Angehörige beider Geschlechter.
+<sup>1</sup> Personenbezeichnungen beziehen sich in gleicher Weise auf Angehörige beider Geschlechter.
+
+<sup>2</sup> Die Stellung eingetragener Partnerinnen und Partner im Sinne des eidgenössischen Partnerschaftsgesetzes[^4] entspricht in dieser Verordnung derjenigen von Ehegatten.
 
 ###### § 3 3. Zuständigkeiten – a) Gemeinwesen
 
@@ -84,13 +86,13 @@ Das Finanzdepartement erteilt Weisungen für den richtigen und einheitlichen Bez
 
 <sup>2</sup> Der Bezug der nichtperiodischen Steuern, der Nachsteuern, Bussen und Kosten erfolgt mittels einfacher Rechnungen.
 
-###### § 10 2. Rechnungsgrundlage – a) Periodische Steuern
+###### § 10[^5] 2. Rechnungsgrundlage – a) Periodische Steuern
 
 <sup>1</sup> Grundlage provisorischer Rechnungen für periodische Steuern sind in der Regel die Steuerfaktoren der letzten Steuererklärung oder der letzten rechtskräftigen Veranlagung. Eine provisorische Rechnung wird abgeändert, wenn sich wesentliche Abweichungen bei den voraussichtlichen Steuerfaktoren ergeben.
 
 <sup>2</sup> Bei Zuzug treffen die Bezugsorgane die erforderlichen Abklärungen für die provisorische Rechnung.
 
-<sup>3</sup> Schlussrechnungen werden auf Grund von Veranlagungsverfügungen erstellt. Wird die Veranlagung angefochten, gilt die Schlussrechnung als aufgehoben. Die Rechnungsstellung richtet sich diesfalls nach Abs. 1. Eine neue Schlussrechnung wird nach Eintritt der Rechtskraft des Entscheids über die Veranlagung zugestellt.
+<sup>3</sup> Schlussrechnungen werden auf Grund von Veranlagungsverfügungen erstellt.
 
 ###### § 11 b) Nichtperiodische Steuern
 
@@ -154,7 +156,7 @@ Die nach dieser Verordnung zu beziehenden Forderungen werden in jedem Fall sofor
 
 Durch das Einsprache- und Beschwerdeverfahren wird der Bezug der Nachsteuern, Bussen und Kosten aufgeschoben. Im Übrigen sind Forderungen auch vor ihrer rechtskräftigen Festsetzung zu entrichten.
 
-###### § 21[^3] 6. Skontoabzug
+###### § 21[^6] 6. Skontoabzug
 
 <sup>1</sup> Steuerpflichtige haben Anspruch auf 2 Prozent Skontoabzug, wenn sie den für das laufende Kalenderjahr in Rechnung gestellten Steuerbetrag bis zum 1. Juli vollständig bezahlen. Für nichtperiodische Steuern wird derselbe Skontoabzug bei vollständiger Bezahlung innert 30 Tagen seit erster Rechnungsstellung gewährt.
 
@@ -210,6 +212,34 @@ Durch das Einsprache- und Beschwerdeverfahren wird der Bezug der Nachsteuern, Bu
 
 <sup>2</sup> Ratenzahlungen sind in der Regel nicht über einen Zeitraum von mehr als einem Jahr vorzusehen.
 
+###### § 27a[^7] 11. Gerichtlicher Nachlassvertrag
+
+<sup>1</sup> Über ein Begehren um Durchführung eines gerichtlichen Nachlassvertrages entscheidet das Gericht.
+
+<sup>2</sup> Die Bezugsorgane entscheiden, ob sie einem Nachlassvertrag im Sinne von Art. 305 SchKG zustimmen wollen.
+
+<sup>3</sup> Genehmigt das Gericht den Nachlassvertrag, gelten die Steuern, soweit Nachlass gewährt wurde, als erlassen.
+
+###### § 27b[^8] 12. Aussergerichtlicher Nachlassvertrag und einvernehmliche private Schuldenbereinigung
+
+<sup>1</sup> Über die Mitwirkung bei der Durchführung eines aussergerichtlichen Nachlassvertrages oder einer einvernehmlichen privaten Schuldenbereinigung nach Art. 333 ff. SchKG entscheiden die Bezugsorgane unabhängig der Höhe der Steuerforderung.
+
+<sup>2</sup> Sofern nicht wichtige Gründe eine Ausnahme rechtfertigen, können die Bezugsorgane einem aussergerichtlichen Nachlassvertrag zustimmen, wenn:
+
+- a) die Mehrheit der übrigen gleichrangigen Gläubiger ebenfalls zustimmt,
+- b) die von diesen Gläubigern vertretenen Forderungen mindestens die Hälfte der gesamten Forderungen der dritten Klasse (Art. 219 SchKG) ausmachen, und
+- c) allen Gläubigern der dritten Klasse grundsätzlich eine prozentual gleich hohe Zahlung (Dividende) angeboten wird.
+
+<sup>3</sup> Einvernehmlichen privaten Schuldenbereinigungen kann unter den gleichen Voraussetzungen wie beim aussergerichtlichen Nachlassvertrag zugestimmt werden.
+
+<sup>4</sup> Der nicht gedeckte Teil des Steuerbetrags gilt als erlassen.
+
+###### § 27c[^9] 13. Rückkauf von Verlustscheinen
+
+<sup>1</sup> Für den Rückkauf von Verlustscheinen ist die Bezugsbehörde zuständig. Die Erlassgrundsätze finden keine Anwendung.
+
+<sup>2</sup> Der nicht gedeckte Teil des Steuerbetrags gilt als erlassen.
+
 # III. Vollstreckungsverfahren und Steuersicherung
 
 ###### § 28 1. Mahnverfahren
@@ -246,9 +276,7 @@ Erfolgte eine Rechnungsstellung, kann der Betreibungsweg vor Rechtskraft der Zah
 
 <sup>2</sup> Verlustscheine und dazu gehörende Betreibungsakten sind separat aufzubewahren. Verlustscheinforderungen werden in ein separates Register eingetragen.
 
-<sup>3</sup> Forderungen, für die ein Verlustschein ausgestellt oder für die eine Betreibung nicht eingeleitet oder weitergeführt wurde, sind als uneinbringlich abzuschreiben.
-
-<sup>4</sup> Abgeschriebene Forderungen gelten nicht als erlassen.
+<sup>3</sup> Forderungen, für die ein Verlustschein ausgestellt oder für die eine Betreibung nicht eingeleitet oder weitergeführt wurde, sind als uneinbringlich abzuschreiben. Sie gelten nicht als erlassen.
 
 ###### § 33 3. Sicherstellung – a) Sicherstellungsverfügung
 
@@ -312,7 +340,7 @@ Das Finanzdepartement regelt das Abrechnungsverfahren über die nichtperiodische
 
 ###### § 42 1. Inkrafttreten und Aufhebung bisherigen Rechts
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2001 in Kraft.[^4] Alle ihr widersprechenden Verordnungen[^5] und Weisungen werden damit aufgehoben.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2001 in Kraft.[^10] Alle ihr widersprechenden Verordnungen[^11] und Weisungen werden damit aufgehoben.
 
 <sup>2</sup> Der Steuerfuss bei juristischen Personen für die im Kalenderjahr 2001 endende Steuerperiode wird noch nach bisherigem Recht festgelegt.
 
@@ -324,8 +352,14 @@ Das Finanzdepartement regelt das Abrechnungsverfahren über die nichtperiodische
 
 Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: Abl 2001 5 mit Änderung vom 3. November 2004 (Abl 2004 1883).
+[^1]: GS 20-12 mit Änderungen vom 3. November 2004 (GS 20-602) und vom 21. November 2006 (GS 21-96).
 [^2]: SRSZ 172.200.
-[^3]: Abs. 1 in der Fassung vom 3. November 2004.
-[^4]: Am 1. Januar 2001 und Änderung vom 3. November 2004 am 1. Januar 2005 (Abl 2004 1883) in Kraft getreten.
-[^5]: Verordnung über den Einzug der Steuern, vom 21. Oktober 1968 (GS 15-541) und Verordnung über den Bezug der Steuern bei juristischen Personen, vom 7. Februar 1995 (Abl 1995 205).
+[^3]: Fassung vom 21. November 2006; Abs. 2 neu.
+[^4]: SR 211.231.
+[^5]: Abs. 3 in der Fassung vom 21. November 2006.
+[^6]: Abs. 1 in der Fassung vom 3. November 2004.
+[^7]: Neu eingefügt am 21. November 2006.
+[^8]: Neu eingefügt am 21. November 2006.
+[^9]: Neu eingefügt am 21. November 2006.
+[^10]: Inkrafttreten der Änderungen vom 3. November 2004 am 1. Januar 2005 (Abl 2004 1883) und vom 21. November 2006 am 1. Januar 2007 (Abl 2006 2049).
+[^11]: Verordnung über den Einzug der Steuern, vom 21. Oktober 1968 (GS 15-541) und Verordnung über den Bezug der Steuern bei juristischen Personen, vom 7. Februar 1995 (GS 19-27).
