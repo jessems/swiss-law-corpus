@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "214.431"
 title: "Décret sur l'établissement d'inventaires"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/46871/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46872/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8810"
 format: "pdf"
 ---
@@ -82,7 +82,6 @@ public prescrit par l'article 592 du Code civil suisse (art. 9a LiCC).
 
 L'inventaire public selon l'article 398, alinéa 3, du Code civil suisse est
 ordonné par l'autorité tutélaire de surveillance.
-
 V. Organes
 1. Autorité de
 surveillance
@@ -138,7 +137,6 @@ dans l'accomplissement de tâches officielles.
 
 S'il est fait état d'un intérêt légitime, les héritiers peuvent être indiqués aux
 personnes prouvant avoir des créances envers le défunt.
-
 SECTION 2 : Procédure des scellés
 I. Cas de scellés
 
@@ -163,7 +161,6 @@ communal.
 
 En cas d'urgence, un fonctionnaire de la police cantonale ou de la police
 communale appose les scellés.
-
 III. Communication du décès
 
 Art. 11 1 Les officiers de l'état civil sont tenus de communiquer à l'autorité
@@ -224,19 +221,16 @@ tiers, le préposé aux scellés se les fait délivrer et les met sous scellés,
 bien il les prend en garde. Il informe les tiers, par lettre recommandée, qu'il
 leur est interdit, jusqu'à établissement de l'inventaire, de disposer des biens
 conservés par eux.
-
 3
 
 Tous avoirs et dépôts du défunt, ou des personnes qu'il représentait dans
 leurs obligations fiscales, seront bloqués, en tant et aussi longtemps que
 cela est nécessaire pour assurer l'établissement de l'inventaire.
-
 4
 
 Les testaments et pactes successoraux trouvés ou détenus par toute
 personne sont remis immédiatement à la Recette et Administration de
 district. Celle-ci les transmet au notaire chargé de les ouvrir.7)
-
 5
 
 L'apposition des scellés a lieu au moyen d'un sceau officiel.
@@ -258,7 +252,6 @@ déposer auprès de la Recette et Administration de district.7)
 Relativement au choix des meubles ou locaux à mettre sous scellés, on
 aura égard aux vœux de la famille du défunt dans la mesure du possible,
 pourvu que le but de la procédure des scellés ne soit pas compromis.
-
 3
 
 Les locaux ou meubles que la famille refuserait d'ouvrir seront scellés
@@ -313,7 +306,6 @@ les vingt-quatre heures qui suivent la procédure des scellés.
 
 La commune transmet sans délai le procès-verbal à la Recette et
 Administration de district, en y joignant un extrait du registre d'impôts.
-
 XI. Registre des
 scellés
 
@@ -346,7 +338,6 @@ Si les héritiers requièrent un inventaire public après qu'un inventaire
 successoral ou fiscal a été ordonné, puis commencé ou effectué, les
 mesures prises valent également pour l'inventaire public, pour autant que
 les conditions particulières de celui-ci le permettent.
-
 4
 
 Quand il est renoncé à l'établissement d'un inventaire, la Recette et
@@ -389,13 +380,11 @@ que possible des vœux des héritiers concernant ce moment.
 
 Si les héritiers font défaut et ne sont pas non plus représentés, l'inventaire
 peut néanmoins être dressé.
-
 4
 
 L'établissement de l'inventaire a lieu dans le logement du défunt, dans ses
 locaux d'affaires et en général partout où ses biens peuvent être
 déterminés.
-
 II. Obligation de
 renseigner
 Mise en demeure
@@ -413,7 +402,6 @@ renseigner sur les conditions de fortune du défunt, ou qui détiennent des
 biens de ce dernier. S'il s'agit de personnes pour lesquelles la sauvegarde
 d'un secret professionnel ou d'affaires entre en considération, les héritiers
 doivent consentir à ce qu'elles donnent les renseignements requis.
-
 3
 
 Le notaire rend les héritiers et les tiers attentifs aux prescriptions légales
@@ -477,10 +465,11 @@ dont il est question (art. 11, al. 2, de l'ordonnance du 6 décembre 1978
 portant exécution de la loi sur le notariat5)).
 4
 
-Au décès d'une personne mariée, le notaire fait dans l'inventaire les
-constatations qu'exige le règlement des comptes selon le régime
-matrimonial.
-
+Au décès d'une personne mariée ou d'un partenaire enregistré, le notaire
+fait dans l'inventaire les constatations qu'exige le règlement des comptes
+selon le régime matrimonial ou selon la convention sur les biens conclue
+par les partenaires aux termes de l'article 25 de la loi fédérale sur le
+partenariat enregistré entre personnes du même sexe (LPart)12).13)
 V. Forme de
 l'inventaire
 
@@ -603,7 +592,6 @@ Les postes de marchandises d'une certaine importance sont mentionnés
 séparément, avec leur estimation; ceux de moindre importance, ainsi que
 les objets isolés de valeur minime, sont estimés sommairement en un poste
 collectif.
-
 10. Parts à des
 sociétés et
 communautés
@@ -616,7 +604,6 @@ conventions complémentaires éventuelles.
 Les parts de communautés du défunt, ou des personnes qu'il représentait
 dans les obligations fiscales, seront indiquées séparément dans l'inventaire,
 pour le montant de leur valeur.
-
 11. Droits non
 échus
 
@@ -644,7 +631,6 @@ avant le décès seront également indiquées.
 Quand la question donne lieu à contestation ou ne peut pas être élucidée,
 on se bornera à mentionner si des avancements d'hoirie ont été consentis,
 et dans quelle mesure.
-
 VIII. Usufruit
 
 Art. 40 S'il existe des biens grevés d'usufruit au profit de tiers, de même
@@ -666,7 +652,6 @@ autres engagements du défunt envers des tiers.
 Quand une sommation de produire paraît désirable indépendamment de
 l'inventaire public, le notaire propose cette mesure à la Recette et
 Administration de district.
-
 X. Clôture
 1. En général
 
@@ -737,7 +722,6 @@ proposer le notaire.
 La Recette et Administration de district exerce la surveillance sur les
 opérations de l'inventaire et vide, sous réserve de recours, les plaintes des
 héritiers.
-
 2. Tâches
 
 Art. 47 1 L'administrateur se fait remettre les biens de la succession par le
@@ -762,6 +746,7 @@ ordonné.
 
 Si ce délai n'est pas observé, la Recette et Administration de district
 informe le Département de la Justice11).
+
 IV. Administration
 
 Art. 49 1 L'administrateur gère la succession jusqu'à ce que les héritiers se
@@ -770,7 +755,6 @@ soient déclarés (art. 588 CC).
 
 Les objets mobiliers faciles à soustraire, l'argent comptant et les titres
 seront conservés en lieu sûr après avoir été inventoriés.
-
 3
 
 Les objets mobiliers dont la conservation serait dispendieuse ou
@@ -785,7 +769,6 @@ héritiers.
 
 Il ne pourra être intenté de procès qu'avec l'autorisation de la Recette et
 Administration de district.
-
 Art. 50 1 Lorsque l'interruption des affaires du défunt pourrait être
 préjudiciable à la succession, l'administrateur est tenu de prendre les
 mesures nécessaires pour qu'elles soient continuées, mais sans danger
@@ -796,7 +779,6 @@ L'héritier qui voudra continuer les affaires du défunt devra y avoir été
 autorisé par la Recette et Administration de district, laquelle fixera aussi, à
 la demande des autres héritiers, les sûretés qu'il aura à fournir (art. 585
 CC).
-
 V. Actif
 
 Art. 51 1 L'état de l'actif est dressé conformément aux articles 28 à 40 du
@@ -834,7 +816,6 @@ district dans le délai fixé par l'administrateur.
 
 Il sera remis, aux frais de la succession, à tout créancier qui en fera la
 demande un récépissé de sa production.
-
 2. Prorogation du
 délai
 
@@ -869,7 +850,6 @@ ou des extraits de l'inventaire.
 La Recette et Administration de district invite immédiatement chaque
 héritier à se prononcer dans le délai d'un mois sur l'acceptation de la
 succession.
-
 2. Versement
 aux archives
 
@@ -913,12 +893,10 @@ Art. 607) 1 Les frais de l'inventaire successoral ou de l'inventaire fiscal sont
 Les frais de l'inventaire fiscal ou de l'inventaire successoral qui en tient lieu
 sont à la charge de l'Etat lorsque la fortune brute ne dépasse pas 35 000
 francs.
-
 3
 
 Les frais de l'inventaire public incombent au pupille ou à la succession et,
 si cette dernière ne suffit pas, aux héritiers qui l'ont demandé.
-
 II. Procédure des
 scellés
 
@@ -964,7 +942,6 @@ des scellés et de
 la prise
 d'inventaire.
 1. Amende
-2. Procédure
 
 Art. 64 1 Quiconque ne satisfait pas à l'obligation que le présent décret lui
 impose d'indiquer les biens laissés par le défunt et de fournir des
@@ -972,10 +949,11 @@ renseignements à leur sujet, comme aussi d'ouvrir tous meubles et locaux,
 est passible d'une amende allant jusqu'à 200 francs.
 2
 
+2. Procédure
+
 Le préposé aux scellés ou le notaire avisent la Recette et Administration
 de district des infractions intervenues lors de la procédure des scellés ou de
 l'établissement de l'inventaire.
-
 3
 
 La Recette et Administration de district entend la personne dénoncée et
@@ -985,7 +963,6 @@ des contributions.
 
 L'intéressé peut, dans les trente jours, recourir auprès du juge administratif
 contre cette décision.7)
-
 3. Infractions en
 matière
 d'inventaire
@@ -1061,7 +1038,13 @@ RSJU 176.21
 11)
 Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
 l'administration cantonale du 25 octobre 1990 (RSJU 172.111), en vigueur depuis le 15
-janvier 1991.
+janvier 1991
+12)
+RS 211.231
+13)
+Nouvelle teneur selon le ch. XVlll de l'annexe à la loi du 22 novembre 2006 portant
+application de la loi fédérale sur le partenariat enregistré entre personnes du même sexe
+(RSJU 211.2), en vigueur depuis le 1er janvier 2007
 2)
 
 17
