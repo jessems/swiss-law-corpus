@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "803.100"
 title: "Enteignungsgesetz des Kantons Graubünden"
 lang: "rm"
-version: "2005-11-01"
-source: "https://www.lexfind.ch/tolv/42063/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/42067/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7970"
 format: "pdf"
 ---
@@ -24,12 +24,11 @@ Champ d'applicaziun
 
 2 Cun resalva dal dretg federal e dal dretg chantunal davart la planisaziun dal territori vala questa lescha per tut las
 
-expropriaziuns e per la constataziun e per las consequenzas da restricziuns da la proprietad che sumeglian
-in'expropriaziun.
-3 Sch'ina expropriaziun è pussaivla tenor il dretg federal e chantunal, po decider l'expropriant tenor tgenin dretg ch'ella
-vegn realisada. Suenter ch'il dretg d'expropriaziun è dà n'exista betg pli quest dretg d'elecziun.
-2
+expropriaziuns sco er per la constataziun e per las consequenzas da restricziuns da la proprietad che sumeglian
+expropriaziuns.
+2 3 Sch'ina expropriaziun è pussaivla tenor dretg federal e chantunal, po decider l'exproprietader tenor tgenin dretg ch'ella
 
+vegn realisada. Suenter ch'il dretg d'expropriaziun è dà n'exista betg pli quest dretg d'eleger.
 Art.
 
 2
@@ -38,19 +37,20 @@ Princip
 
 L'expropriaziun è admissibla mo per ovras publicas u per ovras d'interess public, premess ch'ella è necessaria per
 cuntanscher l'intent e ch'ina cunvegna amicabla n'è betg pussaivla u fiss pussaivla mo cun custs sproporziunads.
-Art.
-
 2a 4
+
+Art.
 
 Egualitad da las schlattainas
 
 Las indicaziuns davart las persunas, las funcziuns e las professiuns en questa lescha sa refereschan a domaduas
 schlattainas, uschenavant ch'i na resulta nagut auter or dal senn da questa lescha.
 II.
-Art.
 
 Il dretg expropriaziun
 3 5
+
+Art.
 
 Legitimaziun
 
@@ -63,7 +63,7 @@ realisaziun d'ovras publicas cumpiglia en sasez l'autorisaziun d'applitgar l'exp
 3 Davart la concessiun dal dretg d'expropriaziun per ovras, da las qualas il chantun n'è betg il patrun da construcziun,
 
 decida il departament.
-4 Cunter decisiuns e disposiziuns dal departament pon ins recurrer tar la dretgira administrativa.
+4 … 6
 
 Art.
 
@@ -74,11 +74,12 @@ Object
 1 Expropriads pon vegnir dretgs reals da bains immobigliars sco er ils dretgs da vischinanza che derivan da proprietad
 
 funsila, plinavant ils dretgs da locataris e fittadins dal bain immobigliar pertutgà da l'expropriaziun.
-6 Dretgs da bains immobigliars che servan a l'intent public pon medemamain vegnir expropriads, sche la lescha na
-prescriva betg insatge auter. Il departament impona a l'expropriant las cundiziuns neccessarias per mantegnair las
-colliaziuns u las cundiziuns necessarias en l'interess da la segirezza publica e dals bains immobigliars vischins.
 2
 
+7 Dretgs da bains immobigliars che servan a l'intent public pon medemamain vegnir expropriads, sche la lescha na
+
+prescriva betg insatge auter. Il departament impona a l'expropriant las cundiziuns neccessarias per mantegnair las
+colliaziuns u las cundiziuns necessarias en l'interess da la segirezza publica e dals bains immobigliars vischins.
 3 Nua ch'i tanscha in dretg real limità, na dastga la proprietad betg vegnir retratga senza il consentiment da l'exproprià.
 
 Medemamain na dastga cunter la veglia da l'exproprià betg vegnir exproprià per adina, sch'ina expropriaziun transitoria
@@ -139,7 +140,7 @@ Art.
 
 Renunzia
 
-7 L'expropriant po – sch'el n'ha betg gia pretendì l'enviament anticipà en il possess – declerar a l'exproprià la renunzia
+8 L'expropriant po – sch'el n'ha betg gia pretendì l'enviament anticipà en il possess – declerar a l'exproprià la renunzia
 d'exequir l'expropriaziun, e quai en scrit ed entaifer 20 dis dapi la fixaziun legalmain valaivla da l'indemnisaziun.
 1
 
@@ -185,10 +186,10 @@ immobigliars che tutgan economicamain ensemen;
 
 c)
 
-8 ina part adequata vi dals custs da reacquisiziun, sch'il donn subjectiv d'in exproprià ch'è dependent da la
+9 ina part adequata vi dals custs da reacquisiziun, sch'il donn subjectiv d'in exproprià ch'è dependent da la
 
 reacquisiziun è pli grond che la valur commerziala da l'object exproprià. La plivalur sto l'exproprià laschar stimar.
-d) 9
+d) 10
 
 tut ils auters dischavantatgs che l'exproprià ha e che sa laschan prevair pervi da l'expropriaziun, sche las
 chaussas succedan a moda usitada.
@@ -210,7 +211,7 @@ betg pretschs evidents da speculaziun u d'amaturs.
 
 register funsil ston vegnir resguardads tar la stimaziun, medemamain la valur da grevezzas spezialas che scrodan tras
 l'expropriaziun.
-3 Ils augments e las reducziuns da la valur che resultan da l'ovra da l'expropriant na vegnan betg resguardads .
+3 Ils augments e las reducziuns da la valur che resultan da l'ovra da l'expropriant na vegnan betg resguardads.
 
 Art.
 
@@ -229,12 +230,12 @@ Art.
 
 13
 
-Indemnisaziun per dretgs da pegn immobigliar, grevezzas funsilas e giudidas
+Indemnisaziun per dretgs da pegn funsils, per grevezzas funsilas e per giudidas
 
 1 A las persunas autorisadas al pegn immobigliar, a la grevezza funsila ed a la giudida stat bun – empè da la chaussa
 
-expropriada – l'indemnisaziun pajada per quai a norma dal dretg civil. Ellas pon far independentamain dumondas, sch'igl
-è da temair che lur dretgs vegnian restrenschids.
+expropriada – l'indemnisaziun pajada per quai a norma dal dretg civil. Ellas pon far independentamain dumondas,
+sch'igl è da temair che lur dretgs vegnian restrenschids.
 2 Las persunas autorisadas a la giudida pon ultra da quai pretender independentamain cumpensaziun per il donn che
 
 resulta da la privaziun da la chaussa.
@@ -242,25 +243,25 @@ Art.
 IV.
 Art.
 
-14 10
+14 11
 Procedura d'expropriaziun
 15
 
-Acts preparatoris
+Acts preparatorics
 
 1 Acts ch'èn necessaris per preparar in'ovra che po vegnir expropriada, ston vegnir tolerads, suenter ch'els èn vegnids
 
 communitgads ad uras al proprietari. L'expropriant sto pajar cumplettamain l'indemnisaziun dal donn.
 2
 
-11 Per tals acts preparatoris ston ins dumandar la permissiun dal departament che po far quest act dependent d'ina
+12 Per tals acts preparatorics ston ins dumandar la premissiun dal departament che po far quest act dependent d'ina
 
 prestaziun da garanzia.
 3 Plants d'indemnisaziun dal donn vegnan giuditgads da las dretgiras ordinarias.
 
 Art.
 
-16 12
+16 13
 
 Introducziun da la procedura
 
@@ -277,16 +278,16 @@ Art.
 
 Scumond d'expropriaziun
 
-1 A partir dal di da la publicaziun da l'exposiziun e tar la procedura scursanida 13 a partir dal di ch'igl è vegnì tramess la
+1 A partir dal di da la publicaziun da l'exposiziun e tar la procedura scursanida 14 a partir dal di ch'igl è vegnì tramess la
 
 citaziun, na dastgan – senza il consentiment da l'expropriant – vegnir fatgas naginas disposiziuns legalas u effectivas
 ch'engrevgeschan l'expropriaziun. Sch'igl è necessari po tar ils bains immobigliars pertutgads da l'expropriaziun er vegnir
 prenotada en il register funsil ina restricziun dal dretg da disponer.
 2
 
-14 Cuntravenziuns vegnan chastiadas dal departament cun ina multa da fin 1 000 francs.
+15 Cuntravenziuns vegnan chastiadas dal departament cun ina multa da fin 1 000 francs.
 
-3 Per il donn che deriva cumprovadamain dal scumanda d'expropriaziun sto l'expropriant pajar cumplettamain
+3 Per il donn che deriva cumprovadamain dal scumond d'expropriaziun sto l'expropriant pajar cumplettamain
 
 l'indemnisaziun. L'effectiv e la dimensiun dal donn vegnan fixads il medem mument cun l'indemnisaziun per
 l'expropriaziun.
@@ -298,7 +299,7 @@ Ils organs d'expropriaziun
 
 Circuls d'expropriaziun
 
-La regenza fixescha ils circuls d'expropriaziun. 15
+La regenza fixescha ils circuls d'expropriaziun. 16
 Art.
 1
 
@@ -306,13 +307,13 @@ Art.
 
 Cumissiun d'expropriaziun
 
-16 Per tut ils cas d'expropriaziun che vegnan avant en in circul d'expropriaziun elegia la regenza per ina perioda d'uffizi
+17 Per tut ils cas d'expropriaziun che vegnan avant en in circul d'expropriaziun elegia la regenza per ina perioda d'uffizi
 
 da 4 onns ina cumissiun d'expropriaziun da trais commembers e da dus suppleants. Il president vegn designà da la
 regenza. La cumissiun decida tgi che maina il protocol.
 2
 
-17 Per la recusaziun èn decisivas las disposiziuns da la lescha constituziunala da las dretgiras 18 .
+18 Per la recusaziun èn decisivas las disposiziuns da la lescha constituziunala da las dretgiras 19 .
 
 3 Sche l'ovra cumpiglia plirs circuls d'expropriaziun, fixescha la regenza in'unica cumissiun d'expropriaziun.
 
@@ -346,7 +347,7 @@ l'enviament anticipà en il possess e las mesiras colliadas cun quai,
 
 f)
 
-... 19
+... 20
 
 g)
 
@@ -362,33 +363,36 @@ las pussaivladads dal dretg da restituziun e la dimensiun d'ina eventuala recump
 
 k)
 
-20 las pretensiuns d'indemnisaziun pervi da causals sumegliants a l'expropriaziun (expropriaziun materiala),
+21 las pretensiuns d'indemnisaziun pervi da causals sumegliants a l'expropriaziun (expropriaziun materiala),
 
 l)
 
-21 las pretensiuns d'indemnisaziun posteriuras, sche la procedura d'expropriaziun n'è betg vegnida fatga u sch'ella
+22 las pretensiuns d'indemnisaziun posteriuras, sche la procedura d'expropriaziun n'è betg vegnida fatga u sch'ella
 
 n'è betg vegnida fatga cunter il donnegià,
 m)
 
-22 l'existenza d'ina expropriaziun materiala.
+23 l'existenza d'ina expropriaziun materiala.
 
 Art.
 
-21 23
+21 24)
 
 Art.
 
-22 24
+22 25
 
 Dretgira administrativa
 
 1 L'expropriant e l'exproprià pon – sch'i n'è betg fixà expressivamain insatge auter – far recurs tar la dretgira
 
-administrativa cunter tut las decisiuns en chaussa da la cumissiun d'expropriaziun.
-2 Sch'i vegn fatg recurs d'ina partida, ha la cuntrapartida il dretg dal recurs adesiv.
-3 ... 25
-4 ... 26
+administrativa cunter tut las decisiuns en chaussa da la cumissiun d'expropriaziun. 26
+2
+
+27 Sch'ina partida fa recurs, ha la cuntrapartida il dretg dal recurs adesiv.
+
+3 ... 28
+4 ... 29
 
 VI.
 
@@ -409,11 +413,11 @@ Art.
 
 Pajament da l'indemnisaziun
 
-1 ... 27
+1 ... 30
 2 Nua che la dimensiun da l'indemnisaziun na po betg vegnir eruida avant la finiziun da las lavurs da construcziun, sto
 
 vegnir pajà l'emprim 80% da la summa probabla ed il rest immediat suenter la marcaziun e la mesiraziun.
-3 ... 28
+3 ... 31
 
 Art.
 1
@@ -422,7 +426,7 @@ Art.
 
 Repartiziun
 
-29 L'expropriant po pajar al proprietari l'indemnisaziun pajada per il bain immobigliar exproprià e per la valur reducida
+32 L'expropriant po pajar al proprietari l'indemnisaziun pajada per il bain immobigliar exproprià e per la valur reducida
 
 d'in bain immobigliar betg exproprià mo cun il consentiment d'eventualas persunas cun dretgs reals reducids e cun
 dretgs persunals prenotads.
@@ -443,7 +447,7 @@ Effect dal pajament
 
 1 Tras il pajament da l'indemnisaziun s'acquista l'expropriant la proprietad al bain immobigliar exproprià u il dretg ad in
 
-bain immobigliar concedì tras la procedura d'expropriaziun .
+bain immobigliar concedì tras la procedura d'expropriaziun.
 2 Il medem effect ha il pajament d'ina indemnisaziun ch'è vegnida fixada suenter l'introducziun da la procedura
 
 d'expropriaziun tras ina cunvegna da las partidas.
@@ -455,7 +459,7 @@ Art.
 
 27
 
-Inscripziun en il register funsil, custs, taglia sin la midada da maun
+Inscripziun en il register funsil, custs, taglia sin midada da maun
 
 1 L'expropriant po pretender che l'acquist da dretg tras l'expropriaziun vegnia inscrit en il register funsil immediat suenter
 
@@ -471,13 +475,13 @@ Art.
 
 Enviament anticipà en il possess
 
-30 L'expropriant po vegnir autorisà dal president da la cumissiun da prender posses dal terren gia avant il pajament da
+33 L'expropriant po vegnir autorisà dal president da la cumissiun da prender posses dal terren gia avant il pajament da
 
 l'indemnisaziun, suenter che la procedura da stimaziun è introducida e l'inspecziun oculara è fatga e suenter avair tadlà
 la persuna che sto ceder il dretg, sch'in retard chaschunass gronds donns a l'expropriant.
 2
 
-31 Sch'il president da la cumissiun ademplescha escha ina tala dumonda, sto el il medem mument ordinar las mesiras
+34 Sch'il president da la cumissiun ademplescha escha ina tala dumonda, sto el il medem mument ordinar las mesiras
 
 che garanteschan la fixaziun posteriura da l'indemnisaziun. Sin dumonda da l'exproprià po el ultra da quai pretender ina
 prestaziun da garanzia.
@@ -508,7 +512,7 @@ Art.
 
 30
 
-Obligaziun da denunzia
+Obligaziun d'annunzia
 
 L'expropriant sto denunziar la persuna cun dretg da restituziun cun inditgar las consequenzas d'indemnisaziun, sch'el vul
 alienar il dretg exproprià u sch'el vul al duvrar per in intent, per il qual il dretg d'expropriaziun n'è betg dà.
@@ -529,7 +533,7 @@ Sch'il dretg da restituziun vegn snegà u sche las partidas na san betg sa cunve
 decida definitivamain quella instanza che ha fixà legalmain l'indemnisaziun d'expropriaziun.
 VIII.
 
-Disposiziuns finalas e transitorias
+Disposiziuns finalas e transitoricas
 
 Art.
 
@@ -539,32 +543,32 @@ Art.
 
 Ordinaziun executiva
 
-32 Il cussegl grond regla la procedura per l'execuziun dal dretg d'expropriaziun tras il chantun, per conceder il dretg
+35 Il cussegl grond regla la procedura per l'execuziun dal dretg d'expropriaziun tras il chantun, per conceder il dretg
 
 d'expropriaziun tras il departament, per giuditgar las pretensiuns da l'expropriaziun materiala e per fixar l'indemnisaziun
-d'expropriaziun. 33
+d'expropriaziun. 36
 
 2
 
-34 La procedura sto vegnir ordinada uschia che la realisaziun da l'expropriaziun è garantida uschè spert sco pussaivel
+37 La procedura sto vegnir ordinada uschia che la realisaziun da l'expropriaziun è garantida uschè spert sco pussaivel
 
 e quai resguardond ils interess degns da vegnir protegids da l'exproprià.
 Art.
 
 34
 
-Messa en vigur, aboliziun dal dretg vertent
+Entrada en vigur, aboliziun dal dretg vertent
 
-1 La regenza metta en vigur questa lescha suenter pievel l'ha acceptada. 35
+La regenza metta en vigur questa lescha suenter l'acceptaziun dal pievel. 38
 2 Per quest termin vegnan abolids la lescha davart la renunzia da proprietad privata giaschonta per intents publics dals
 
-13 da fanadur 1839, 36 ils artitgels cumplementars dals 8 da schaner 1983 37 sco er ils artitgels 2 fin 6 da la lescha da
-construcziun dals 6 da matg 1894 38 .
+13 da fanadur 1839, 39 ils artitgels cumplementars dals 8 da schaner 1853 40 sco er ils artitgels 2 fin 6 da la lescha da
+construcziun dals 6 da matg 1894 41 .
 Art.
 
 35
 
-Disposiziuns transitorias
+Disposiziuns transitoricas
 
 1 Cas, per ils quals l'expropriaziun è gia introducida il mument che questa lescha entra en vigur, vegnan tractads tenor il
 
@@ -597,7 +601,8 @@ versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art
 
 6
 
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
+abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3323; entrà en vigur il
+1. da schaner 2007
 
 7
 
@@ -609,15 +614,15 @@ versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art
 
 9
 
-numer da la litera tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
+versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
 
 10
 
-aboliziun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
+numer da la litera tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
 
 11
 
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
+abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
 
 12
 
@@ -625,63 +630,66 @@ versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art
 
 13
 
-cf. latiers l'art. 3 OECG tar la lescha d'expropriaziun, DG 803.110
+versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
 
 14
 
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
+cf. latiers l'art. 3 OECG tar la lescha d'expropriaziun, DG 803.110
 
 15
 
-Tenor il CR dals 30 da december 1958 e dals 19 da mars 1962 è l'entir chantun vegnì repartì en otg circuls d'expropriaziun che
-correspundan als districts d'inschigner, cun excepziun dal territori da la citad da Cuira che furma in agen circul d'expropriaziun.
-Ils districts d'inschigner èn repartids suandantamain:
-1. district cun sedia a Cuira, cumpigliond la via sut dal cunfin da Son Gagl e dal Principadi da Liechtenstein fin La Punt, la via
-sura da Cuira fin Casti, plinavant la via dal Scanvetg da Cuira fin Arosa, la via dal Partenz da Landquart fin
-Schiers/Schasseintobel, las vias da colliaziun sco er las vias da la staziun da la VR, las qualas èn suttamessas a l'urden
-chantunal da la polizia stradala;
-2. district cun sedia a Mesauc, cumpigliond la via taliana Valragn (cumenzament dal pass) –San Bernardin–Mesauc–cunfin dal
-Tessin sper la via da Calanca da Grono fin Rossa e las vias da colliaziun;
-3. district cun sedia a Samedan, cumpigliond la via sura dal cunfin Mulegns/Sour–Güglia–Silvaplauna–Malögia–cunfin dal
-pajais, la via da l'Engiadina da Silvaplauna fin Punt ota sur Brail, la via dal Bernina da Samedan e da Schlarigna sur
-Puntraschigna–Puschlav fin Campocologno; lura la via da l'Alvra da Preda fin La Punt–Chamues-ch e las vias da colliaziun sco er
-las vias da la staziun da la VR, ch'èn suttamessas a l'urden chantunal da la polizia stradala;
-4. district cun sedia a Scuol, cumpigliond la via da l'Engiadina da Punt ota sur Brail fin Martina–Vinadi–cunfin dal stadi, la via
-dal Fuorn e la via da la Val Müstair da Zernez fin al cunfin dal stadi tar Müstair, la via da l'Umbrail fin al cunfin dal pajais sin il
-pass, la via dal Flüela da Susch fin al cunfin Susch/Tavau e la via da Samignun da Vinadi fin al mulin da Spiss, las vias da
-colliaziun e las vias da la staziun da la VR, ch'èn suttamessas a l'urden chantunal da la polizia stradala;
-5. district cun sedia a Tavau Plaz, cumpigliond la via sura da Casti fin al cunfin da Mulegns/Sour, la via da l'Alvra da Casti fin
-Preda, la via da la Landwasser da Lantsch sur Wiesen fin Tavau, la via dal Flüela da Tavau Vitg fin al cunfin Tavau/Susch e la via
-dal Partenz da Schiers–Schasseintobel–fin Tavau Vitg, las vias da colliaziun e las vias da la staziun da la VR, ch'èn suttamessas a
-l'urden chantunal da la polizia stradala;
-6. district cun sedia a Glion, cumpigliond la via da la Surselva da La Punt sur Glion–Tujetsch fin al cunfin dal chantun Uri, la via
-da la Surselva dal cunfin da Versomi/Valendau fin Glion, lura la via da la Lumnezia da Glion fin Vrin e Val Gronda sur Peiden fin
-Val S. Pieder, la via dal Glogn da Glion fin Peiden Bogn, la via dal Lucmagn da Mustér fin al cunfin dal Tessin, las vias da
-colliaziun e las vias da la staziun da la VR, ch'èn suttamessas a l'urden chantunal da la polizia stradala;
-7. district cun sedia a Tusaun, cumpigliond la via taliana da La Punt fin Valragn (cumenzament dal pass), il pass dal Spleia fin al
-cunfin naziunal, la via d'Avras, la via dal Meir da Tusaun fin Casti, la via da la Surselva da Panaduz fin al cunfin da
-Versomi/Valendau, la via da la Stussavgia da Versomi fin Safien-Talkirch e la via da la Tumleastga da Giuvaulta fin Seglias sco er
-las vias da colliaziun e las vias da la staziun da la VR, ch'èn suttamessas a l'urden chantunal da la polizia stradala.
+versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
 
 16
 
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
+Tenor il CR dals 30 da december 1958 e dals 19 da mars 1962 è l'entir chantun vegnì repartì en otg circuls
+d'expropriaziun che correspundan als districts d'inschigner, cun excepziun dal territori da la citad da Cuira che furma
+in agen circul d'expropriaziun. Ils districts d'inschigner èn repartids suandantamain:
+1. district cun sedia a Cuira, cumpigliond la via sut dal cunfin da Son Gagl e dal Principadi da Liechtenstein fin La
+Punt, la via sura da Cuira fin Casti, plinavant la via dal Scanvetg da Cuira fin Arosa, la via dal Partenz da Landquart fin
+Schiers/Schasseintobel, las vias da colliaziun sco er las vias da la staziun da la VR, las qualas èn suttamessas a
+l'urden chantunal da la polizia stradala;
+2. district cun sedia a Mesauc, cumpigliond la via taliana Valragn (cumenzament dal pass) –San Bernardin–Mesauc–
+cunfin dal Tessin sper la via da Calanca da Grono fin Rossa e las vias da colliaziun;
+3. district cun sedia a Samedan, cumpigliond la via sura dal cunfin Mulegns/Sour–Güglia–Silvaplauna–Malögia–cunfin
+dal pajais, la via da l'Engiadina da Silvaplauna fin Punt ota sur Brail, la via dal Bernina da Samedan e da Schlarigna sur
+Puntraschigna–Puschlav fin Campocologno; lura la via da l'Alvra da Preda fin La Punt–Chamues-ch e las vias da
+colliaziun sco er las vias da la staziun da la VR, ch'èn suttamessas a l'urden chantunal da la polizia stradala;
+4. district cun sedia a Scuol, cumpigliond la via da l'Engiadina da Punt ota sur Brail fin Martina–Vinadi–cunfin dal
+stadi, la via dal Fuorn e la via da la Val Müstair da Zernez fin al cunfin dal stadi tar Müstair, la via da l'Umbrail fin al
+cunfin dal pajais sin il pass, la via dal Flüela da Susch fin al cunfin Susch/Tavau e la via da Samignun da Vinadi fin al
+mulin da Spiss, las vias da colliaziun e las vias da la staziun da la VR, ch'èn suttamessas a l'urden chantunal da la
+polizia stradala;
+5. district cun sedia a Tavau Plaz, cumpigliond la via sura da Casti fin al cunfin da Mulegns/Sour, la via da l'Alvra da
+Casti fin Preda, la via da la Landwasser da Lantsch sur Wiesen fin Tavau, la via dal Flüela da Tavau Vitg fin al cunfin
+Tavau/Susch e la via dal Partenz da Schiers–Schasseintobel–fin Tavau Vitg, las vias da colliaziun e las vias da la
+staziun da la VR, ch'èn suttamessas a l'urden chantunal da la polizia stradala;
+6. district cun sedia a Glion, cumpigliond la via da la Surselva da La Punt sur Glion–Tujetsch fin al cunfin dal chantun
+Uri, la via da la Surselva dal cunfin da Versomi/Valendau fin Glion, lura la via da la Lumnezia da Glion fin Vrin e Val
 
+Gronda sur Peiden fin Val S. Pieder, la via dal Glogn da Glion fin Peiden Bogn, la via dal Lucmagn da Mustér fin al
+cunfin dal Tessin, las vias da colliaziun e las vias da la staziun da la VR, ch'èn suttamessas a l'urden chantunal da la
+polizia stradala;
+7. district cun sedia a Tusaun, cumpigliond la via taliana da La Punt fin Valragn (cumenzament dal pass), il pass dal
+Spleia fin al cunfin naziunal, la via d'Avras, la via dal Meir da Tusaun fin Casti, la via da la Surselva da Panaduz fin al
+cunfin da Versomi/Valendau, la via da la Stussavgia da Versomi fin Safien-Talkirch e la via da la Tumleastga da
+Giuvaulta fin Seglias sco er las vias da colliaziun e las vias da la staziun da la VR, ch'èn suttamessas a l'urden
+chantunal da la polizia stradala.
 17
 
 versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
 
 18
 
-DG 310.000
+versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
 
 19
 
-aboliziun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
+DG 310.000
 
 20
 
-integrà tenor il conclus dal pievel dals 24 da settember 1978; vesair A tar l'art. 1
+abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
 
 21
 
@@ -689,43 +697,44 @@ integrà tenor il conclus dal pievel dals 24 da settember 1978; vesair A tar l'a
 
 22
 
-integraziun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
+integrà tenor il conclus dal pievel dals 24 da settember 1978; vesair A tar l'art. 1
 
 23
 
-abolì tras l'art. 83 cifra 7 LItCCS, DG 370.100
+integraziun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
 
 24
 
-fixà da nov tenor il conclus dal pievel dals 24 da settember 1978; vesair A tar l'art. 1
+abolì tras l'art. 83 cifra 7 LItCCS, DG 370.100
 
 25
 
-aboliziun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
+fixà da nov tenor il conclus dal pievel dals 24 da settember 1978; vesair A tar l'art. 1
 
 26
 
-aboliziun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
+vesair ils art. 52 ss. LDA, DG 370.100
 
 27
 
-aboliziun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3323; entrà en vigur il
+1. da schaner 2007
 
 28
 
-aboliziun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
+abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
 
 29
 
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
+abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
 
 30
 
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
+abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
 
 31
 
-versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
+abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
 
 32
 
@@ -733,27 +742,39 @@ versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art
 
 33
 
-cf. OECG tar questa lescha, DG 803.110
+versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
 
 34
+
+versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
+
+35
+
+versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2a
+
+36
+
+cf. OECG tar questa lescha, DG 803.110
+
+37
 
 versiun tenor la revisiun tras l'art. 1 cifra 14 da la lescha davart l'adattaziun da leschas a l'art. 6 cifra 1, CEDU ed a l'art.
 98a OG; CUL 1995, 3410
 
-35
+38
 
 lescha messa en vigur per il 1. da schaner 1959 cun CR dals 30 da december 1958, revisiun dals 24 da settember 1978
 messa en vigur per il 1. da schaner 1979 cun CR dals 30 d'october 1978
 
-36
+39
 
 vDG 966
 
-37
+40
 
 vDG 968
 
-38
+41
 
 vDG 965, abolì l'entira lescha tras la lescha da construcziun e da planisaziun dals 26 d'avrigl 1964, CUL 1964, 430,
 questa è puspè vegnida remplazzada tras la lescha davart la planisaziun dal territori dals 20 da matg 1973, DG 801.100
