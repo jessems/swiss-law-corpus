@@ -1,0 +1,98 @@
+---
+jurisdiction: "CH"
+sr: "672.931.41"
+eli: "https://fedlex.data.admin.ch/eli/cc/1974/2133_2133_2133"
+title: "Ordonnance du 18 décembre 1974 relative à la convention de double imposition conclue entre la Suisse et le Danemark (Impôts sur le revenu et la fortune)"
+lang: "fr"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2133_2133_2133/20070101/fr/xml/fedlex-data-admin-ch-eli-cc-1974-2133_2133_2133-20070101-fr-xml-1.xml"
+format: "akn"
+---
+
+[^1]¶ (Etat le 5 décembre 2006)
+
+672.931.41<br><br><br><br><br><br>
+
+672.931.41
+
+Ordonnance<br>relative à la convention de double imposition<br>conclue entre la Suisse et le Danemark
+
+(Impôts sur le revenu et sur la fortune)
+
+du 18 décembre 1974 (Etat le 5 décembre 2006)
+
+Le Conseil fédéral suisse,
+
+vu l’arrêté fédéral du 22 juin 1951[^2] concernant l’exécution des conventions internationales conclues par la Confédération en vue d’éviter les doubles impositions,
+
+arrête:
+
+# 1 Impôt anticipé suisse perçu sur les dividendes et<br>les intérêts
+
+###### Art. 1 Dégrèvement par voie de remboursement
+
+<sup>1</sup> Le dégrèvement des impôts sur les dividendes et les intérêts, que prévoient les art. 10 et 11 de la convention du 23 novembre 1973[^3] conclue entre la Confédération suisse et le Royaume du Danemark en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune, est accordé par la Suisse sous forme de remboursement entier de l’impôt anticipé.
+
+<sup>2</sup> La présente ordonnance n’est pas applicable au remboursement de l’impôt anticipé auquel des résidents du Danemark peuvent prétendre en vertu de la législation fédérale suisse.
+
+###### Art. 2 Requête
+
+<sup>1</sup> L’ayant droit qui réside au Danemark doit demander le remboursement de l’impôt anticipé sur formule R 89.
+
+<sup>2</sup> Le requérant doit remettre la demande en deux exemplaires, dans les trois ans après l’expiration de l’année civile en laquelle les dividendes ou intérêts sont échus, au Ministère danois des finances (Skattedepartementet) ou à l’autorité désignée par lui.
+
+<sup>3</sup> Si plusieurs droits au remboursement prennent naissance au cours d’une année civile, ils doivent être exercés dans une seule demande. Les droits afférents à trois années peuvent être réunis dans une seule demande.
+
+<sup>4</sup> Si la demande est fondée, l’autorité à laquelle elle est présentée et le Ministère danois des finances (Skattedepartementet) fournissent l’attestation prévue sur la formule de demande. Le Ministère danois des finances (Skattedepartementet) adresse le deuxième exemplaire de la demande à l’Administration fédérale des contributions.
+
+###### Art. 3 Examen et décision
+
+<sup>1</sup> L’Administration fédérale des contributions vérifie le bien-fondé et l’exactitude de la demande. Elle s’adresse directement au requérant pour obtenir les renseignements et les preuves complémentaires dont elle a besoin.
+
+<sup>2</sup> L’Administration fédérale des contributions notifie sa décision par écrit au requérant et transmet, à l’adresse indiquée dans la demande, le montant qu’elle doit rembourser.
+
+<sup>3</sup> Si une demande est rejetée en tout ou en partie, la décision est notifiée par lettre recommandée avec indication des motifs et des voies de droit.
+
+<sup>4</sup> La décision de l’Administration fédérale des contributions est sujette à recours conformément aux dispositions générales de la procédure fédérale.[^4]
+
+###### Art. 4[^5] Prescriptions de forme
+
+L’Administration fédérale des contributions accepte les lettres des requérants qui résident au Danemark dans l’une des langues nationales suisses (allemand, français, italien, romanche) ainsi qu’en langue anglaise.
+
+# 2 Impôts à la source danois perçus sur les dividendes
+
+###### Art. 5 Demande et examen
+
+<sup>1</sup> Les résidents de Suisse peuvent demander le remboursement entier de l’impôt danois perçu sur les dividendes en utilisant la formule R-DK/U 31 CH.
+
+<sup>2</sup> Le requérant doit remettre la demande en trois exemplaires, dans les trois ans après l’expiration de l’année civile en laquelle les dividendes sont échus, à l’autorité fiscale cantonale compétente. Une formule distincte doit être utilisée pour chaque débiteur.
+
+<sup>3</sup> L’autorité fiscale cantonale examine si les conditions requises pour le remboursement de l’impôt danois sont remplies. Si la demande est fondée, l’autorité fiscale cantonale l’atteste sur les deuxième et troisième exemplaires qu’elle transmet à l’Administration fédérale des contributions. Le premier exemplaire reste dans les dossiers de l’autorité fiscale cantonale et sert en particulier à s’assurer du prélèvement des impôts suisses sur les revenus mentionnés dans la demande.
+
+<sup>4</sup> L’Administration fédérale des contributions munit le deuxième exemplaire de la demande de son visa et l’adresse au Ministère danois des finances (Kildeskattedirektoratet).
+
+# 3 Dispositions finales
+
+###### Art. 6 Abrogation du droit en vigueur
+
+<sup>1</sup> L’arrêté du Conseil fédéral du 20 septembre 1957[^6] concernant l’exécution de la convention entre la Suisse et le Danemark en vue d’éviter les doubles impositions dans le domaine des impôts sur le revenu et sur la fortune est abrogé.
+
+<sup>2</sup>
+
+Les dispositions de cet arrêté s’appliquent pour la dernière fois:
+
+- a. Au remboursement de l’impôt anticipé suisse perçu sur les dividendes et les intérêts échus avant le 1<sup>er</sup> janvier 1974;
+- b. Aux demandes de dégrèvement de l’impôt danois perçu sur les dividendes échus avant le 1<sup>er</sup> janvier 1974.
+
+###### Art. 7 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1975.
+
+<sup>2</sup> Elle est applicable aux impôts suisses et danois perçus par voie de retenue à la source sur les dividendes et les intérêts échus après le 31 décembre 1973.
+
+[^1]: RO 1974 2133
+[^2]: RS 672.2
+[^3]: RS 0.672.931.41
+[^4]: Nouvelle teneur selon le ch. II 52 de l'O du 8 nov. 2006 portant adaptation d'ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^5]: Nouvelle teneur selon le ch. II 52 de l'O du 8 nov. 2006 portant adaptation d'ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^6]: [RO 1957 783, 1970 254]
