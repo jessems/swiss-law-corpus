@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.90.1"
 title: "Dekret über die versuchsweise Einführung der Führung mit Leistungsauftrag in der Kantonsverwaltung"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/18878/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/18880/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4395"
 format: "pdf"
 ---
@@ -246,7 +246,7 @@ délégation appropriée de compétences et de responsabilités.
 3 Elles assurent la formation et l’encadrement nécessaires.
 Art. 20
 Comptabilité analytique
-Les unités tiennent, parallèlement à la comptabilité financière, une
+1 Les unités tiennent, parallèlement à la comptabilité financière, une
 comptabilité analytique.
 2 Cette comptabilité doit permettre de déterminer, par produit, les charges
 et les revenus, les coûts complets et le degré de couverture des coûts.
@@ -254,8 +254,6 @@ et les revenus, les coûts complets et le degré de couverture des coûts.
 comptabilité analytique des unités. Elle règle l’imputation à celles-ci des
 coûts non ventilés, notamment des coûts des prestations fournies par les
 services centraux, et tranche les différends y relatifs.
-1
-
 1) Actuellement : Direction des finances.
 
 Art. 21
@@ -267,8 +265,9 @@ pas entraîner d’effets irréversibles.
 Art. 22
 1 Le Conseil d’Etat est chargé de l’exécution du présent décret qui entre en
 vigueur le 1er janvier 2001 et expire le 31 décembre 2006. L’article 4 al. 6
-est toutefois réservé.
+est toutefois réservé. 1)
 2 Ce décret, de portée générale, est soumis au référendum facultatif.
+1) Ce décret a été prolongé jusqu’au 31.12.2007 par l’ordonnance du 13.6.2006.
 
 6
 
