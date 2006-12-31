@@ -5,19 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436"
 title: "Ordinanza del DATEC del 3 dicembre 1996 concernente il trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune (RSD)"
 short: "RSD"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3436_3436_3436-20050101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3436_3436_3436-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordinanza
 concernente il trasporto di merci pericolose
 per ferrovia
-(RSD)
 
 742.401.6
 
-del 3 dicembre 1996 (Stato 10 agosto 2004)
+(RSD)
+del 3 dicembre 1996 (Stato 4 luglio 2006)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni,1
@@ -53,10 +53,10 @@ Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 2
 RS 742.401
 3
-Il RID (Allegato I alla CIM; RS 0.742.403.1) non è pubblicato né nella RU né nella RS.
-Estratti dell’All. e delle sue modifiche possono essere ottenuti presso l’Ufficio federale
-delle costruzioni e della logistica, Distribuzione pubblicazioni, 3003 Berna
-(vedi RU 2000 1656, 2001 1609, 2004 2967, 2004 3631).
+Il RID (all. I alla CIM; RS 0.742.403.1) non è pubblicato né nella RU né nella RS. Estratti
+dell’all., e delle sue modifiche, possono essere ottenuti presso l’Ufficio federale delle
+costruzioni e della logistica, Vendita di pubblicazioni federali, 3003 Berna
+(vedi RU 2000 1656, 2001 1609, 2004 2967 3631, 2006 2675).
 4
 Nuovo testo giusta il n. I dell’O del DATEC del 25 nov. 1998, in vigore dal 1° gen. 1999
 (RU 1999 778).
@@ -145,7 +145,9 @@ periodico ogni 5 anni.
 7
 
 Nuovo testo giusta il n. I dell’O del DATEC del 24 gen. 2003 (RU 2003 392) .
-RS 741.621
+[RU 1985 620, 1989 2482, 1994 3006, 1995 4425 all. 1 n. II 1 1 4866, 1998 1796 art. 1
+n. 18, art. 6, 1999 II]. Vedi ora l’O del 29 nov 2002 concernente il trasporto di merci
+pericolose su strada, SDR (RS 741.621).
 
 3
 
@@ -172,11 +174,13 @@ e dal rinvio «cfr. lista allegata» (p. es.: «sostanze chimiche
 RSD, cfr. lista allegata»). Non è necessario riportare una
 croce nella lettera di vettura.
 Misure transitorie
-I contenitori-cisterna ammessi per il trasporto di determinate sostanze secondo le prescrizioni del capoverso 1.2.8.5
-dell’Appendice X, in vigore fino al 31 dicembre 1987,
-possono essere riutilizzati come grandi recipienti (IBC) per
-il trasporto di tali sostanze a condizione che soddisfino le
-prescrizioni RID 6.5.1.5, 6.5.1.6.4, 6.5.1.6.5 e 6.5.4.14.
+I contenitori-cisterna ammessi per il trasporto di
+determinate sostanze secondo le prescrizioni del
+capoverso 1.2.8.5 dell’Appendice X, in vigore fino al
+31 dicembre 1987, possono essere riutilizzati come grandi
+recipienti (IBC) per il trasporto di tali sostanze a condizione
+che soddisfino le prescrizioni RID 6.5.1.5, 6.5.1.6.4,
+6.5.1.6.5 e 6.5.4.14.
 I dispositivi per il recupero dei gas durante le operazioni di
 riempimento e svuotamento di vagoni-cisterna, cisterne
 asportabili, contenitori-cisterna e cisterne intercambiabili

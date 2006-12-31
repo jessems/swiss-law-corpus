@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436"
 title: "Ordonnance du DETEC du 3 décembre 1996 relative au transport des marchandises dangereuses par chemin de fer et par installation à câbles (RSD)"
 short: "RSD"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3436_3436_3436-20050101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3436_3436_3436-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dangereuses par chemin de fer (RSD)
 
 742.401.6
 
-du 3 décembre 1996 (Etat le 10 août 2004)
+du 3 décembre 1996 (Etat le 4 juillet 2006)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication1,
@@ -55,8 +55,9 @@ RS 742.401
 3
 Le RID et ses modifications (annexe I de la CIM - RS 0.742.403.1) ne sont publiés ni au
 RO ni au RS. Des tirés à part avec les modifications mentionnées sont disponibles sur
-demande à l’Office fédéral des constructions et de la logistique, Diffusion des
-publications, 3003 Berne. (voir RO 2000 1656, 2001 1609, 2004 2967 3631).
+demande à l’Office fédéral des constructions et de la logistique, Vente des
+publications officielles, 3003 Berne (voir RO 2000 1656, 2001 1609, 2004 2967 3631,
+2006 2675).
 4
 Nouvelle teneur selon le ch. I de l’O du DETEC du 25 nov. 1998, en vigueur depuis le
 1er janv. 1999 (RO 1999 778).
@@ -93,7 +94,7 @@ Transport des marchandises dangereuses
 
 742.401.6
 Annexe6
-(art. 1er, al. 2)
+(art. 1, al. 2)
 
 Prescriptions dérogeant au RID
 Numéros des prescriptions RID
@@ -113,11 +114,12 @@ amorcées
 ne sont pas soumis aux dispositions 1.3, 5.3, 7.2, 7.5.11
 CW1 du RID pour autant que les conditions suivantes sont
 remplies:
-1. Ces objets ne doivent être classés sous les dénominations
-précitées qu’avec l’accord de l’autorité compétente.
+1. Ces objets ne doivent être classés sous les
+dénominations précitées qu’avec l’accord de l’autorité
+compétente.
 2. Les objets doivent être emballés selon le tableau A du
 chapitre 3.2 RID, colonnes 8, 9a et 9b et conformément aux
-precriptions applicables à chaque cas. Les dispositions
+prescriptions applicables à chaque cas. Les dispositions
 générales d’emballage sous 4.1.1.1, 4.1.1.2, 4.1.1.5 ainsi
 que les dispositions particulières sous 4.1.5.2, 4.1.5.10
 à 4.1.5.14 doivent être respectées.
@@ -128,9 +130,9 @@ contenu doivent satisfaire les exigences de l’ordonnance du
 17 avril 1985 relative au transport des marchandises
 dangereuses par route (SDR)7.
 Les récipients destinés à la plongée sous-marine contenant
-des gaz du code de classification 1A und 1O (RID 2.2.2.1.2
-et 2.2.2.1.3) doivent subir un examen visuel tous les deux
-ans et demi et un examen périodique complet tous les
+des gaz du code de classification 1A et 1O (RID 2.2.2.1.2 et
+2.2.2.1.3) doivent subir un examen visuel tous les deux ans
+et demi et un examen périodique complet tous les
 cinq ans.
 Les examens périodiques des récipients en matériau
 composite pour des gaz des groupes A, O et F doivent être
@@ -144,7 +146,9 @@ effectués tous les cinq ans.
 7
 
 Nouvelle teneur selon le ch. I de l’O du DETEC du 24 janv. 2003 (RO 2003 392).
-RS 741.621
+[RO 1985 620 , 1989 2482, 1994 3006 art. 36 ch. 3, 1995 4425 annexe 1 ch. II 11 4866,
+1997 422 ch. II, 1998 1796 art. 1 ch. 18 et art. 6, 1999 751 ch. II, 2002 419 1183.
+RO 2002 4212 art. 29 al. 1]. Voir actuellement l’O du 29 nov. 2002 (RS 741.621).
 
 3
 

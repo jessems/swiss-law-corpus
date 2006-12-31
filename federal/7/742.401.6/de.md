@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436"
 title: "Verordnung des UVEK vom 3. Dezember 1996 über die Beförderung gefährlicher Güter mit der Eisenbahn und mit Seilbahnen (RSD)"
 short: "RSD"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3436_3436_3436-20050101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3436_3436_3436-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ mit der Eisenbahn
 742.401.6
 
 (RSD)
-vom 3. Dezember 1996 (Stand am 10. August 2004)
+vom 3. Dezember 1996 (Stand am 4. Juli 2006)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation1,
@@ -55,9 +55,9 @@ Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 SR 742.401
 3
 Das RID (Anlage I zur CIM; SR 0.742.403.1) wird weder in der AS noch in der SR
-veröffentlicht. Separatdrucke mit Einschluss der Änderungen können beim Bundesamt für
-Bauten und Logistik, Vertrieb Publikationen, 3003 Bern, bezogen werden
-(siehe AS 2000 1656, 2001 1609, 2004 2967 3631).
+veröffentlicht. Separatdrucke mit Einschluss der Änd. können beim Bundesamt für
+Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern, bezogen werden
+(siehe AS 2000 1656, 2001 1609, 2004 2967 3631, 2006 2675).
 4
 Fassung gemäss Ziff. I der V des UVEK vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
 (AS 1999 778).
@@ -89,10 +89,9 @@ Diese Verordnung tritt am 1. Januar 1997 in Kraft.
 
 Aufgehoben durch Ziff. I der V des UVEK vom 25. Nov. 1998 (AS 1999 778).
 
-742.401.6
-
 Beförderung gefährlicher Güter mit der Eisenbahn
 
+742.401.6
 Anhang6
 (Art. 1 Abs. 2)
 
@@ -118,17 +117,17 @@ zugeordnet werden.
 2. Diese Gegenstände müssen, wie in Kapitel 3.2 RID
 Tabelle A Spalten 8, 9a und 9b angegeben und im Einzelnen erläutert, verpackt sein. Die allgemeinen Verpackungsvorschriften der Unterabschnitte 4.1.1.1, 4.1.1.2, 4.1.1.5
 sowie die besonderen Verpackungsvorschriften der Unterabschnitte 4.1.5.2, 4.1.5.10 bis 4.1.5.14 sind zu beachten.
-3. Die zulässige Höchstmasse beträgt 10 kg je Versandstück
-und 50 kg je Sendung.
+3. Die zulässige Höchstmasse beträgt 10 kg je Versandstück und 50 kg je Sendung.
 Die zur Beförderung im Huckepackverkehr aufgegebenen
 Strassenfahrzeuge sowie deren Inhalt müssen den
 Bedingungen der Verordnung vom 17. April 19857 über die
 Beförderung gefährlicher Güter auf der Strasse (SDR)
 entsprechen.
-Zu Tauchzwecken verwendete Gefässe für Gase der Klassifizierungscode 1A und 1O (RID 2.2.2.1.2 und 2.2.2.1.3)
-müssen alle zweieinhalb Jahre einer Sichtprüfung und alle
-fünf Jahre einer vollständigen wiederkehrenden Prüfung
-unterzogen werden.
+Zu Tauchzwecken verwendete Gefässe für Gase der
+Klassifizierungscode 1A und 1O (RID 2.2.2.1.2 und
+2.2.2.1.3) müssen alle zweieinhalb Jahre einer Sichtprüfung
+und alle fünf Jahre einer vollständigen wiederkehrenden
+Prüfung unterzogen werden.
 Bei Gefässen aus Verbundwerkstoffen für Gase der
 Gruppen A, O und F müssen die wiederkehrenden
 Prüfungen alle 5 Jahre durchgeführt werden.
@@ -141,7 +140,9 @@ Prüfungen alle 5 Jahre durchgeführt werden.
 7
 
 Fassung gemäss Ziff. I der V des UVEK vom 24. Jan. 2003 (AS 2003 392).
-SR 741.621
+[AS 1985 620, 1989 2482, 1994 3006, 1995 4425 Anhang 1 Ziff. II 11 4866, 1997 422
+Ziff. II, 1998 1796 Art. 1 Ziff. 18 Art. 6, 1999 751 Ziff. II. AS 2002 4212 Art. 29 Abs. 1].
+Siehe heute die V vom 29. Nov. 2002 (SR 741.621).
 
 3
 
