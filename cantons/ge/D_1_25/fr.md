@@ -1,54 +1,45 @@
 ---
 jurisdiction: "GE"
 number: "D 1 25"
-title: "Loi cédant aux établissements publics médicaux et à l'hospice général, pour une durée indéterminée, le produit net des successions attribuées à l'Etat par l'article 466 du code civil"
+title: "Loi affectant le produit net des successions attribuées à l'Etat par l'article 466 du code civil au désendettement de l'Etat"
 lang: "fr"
-version: "1984-01-01"
-source: "https://www.lexfind.ch/tolv/175982/fr"
+version: "2007-01-01"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_d1_25.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31469"
-format: "pdf"
+format: "portal-html"
 ---
 
-Loi cédant aux établissements publics médicaux
-et à l'hospice général, pour une durée
-indéterminée, le produit net des successions
-attribuées à l'Etat par l'article 466 du code civil
+**Refonte**
 
-D 1 25
+Loi affectant le produit net des successions attribuées à l'Etat par l'article 466 du code civil au désendettement de l'Etat<br>(LPSu)
 
-Tableau historique
-du 17 février 1984
-(Entrée en vigueur : 1 er janvier 1984)
+du 3 mai 2007
+
+(Entrée en vigueur : 1<sup>er</sup> janvier 2007)
 
 Le GRAND CONSEIL de la République et canton de Genève
+
 décrète ce qui suit :
-Art. 1 Produit net
-1 Le produit net des successions attribuées à l'Etat par l'article 466 du code civil est remis aux établissements publics médicaux et à l'hospice général.
-2 Le Conseil d'Etat est chargé de répartir chaque année entre les bénéficiaires la somme reçue.
-Art. 2 Durée
-Cette cession est faite pour une durée indéterminée.
-Art. 3 Clause abrogatoire
-La loi cédant à l'hôpital cantonal, pour 10 ans, le produit net des successions attribuées à l'Etat par l'article 466 du code civil, du 3 décembre 1932, est abrogée.
-Art. 4 Entrée en vigueur
-La présente loi entre en vigueur le 1 er janvier 1984.
 
-RSG
+###### Art. 1 Produit net
 
-Intitulé
+Le produit net des successions attribuées à l’Etat par l’article 466 du code civil est inscrit en recettes extraordinaires au compte de fonctionnement et entre dans la trésorerie générale de l’Etat.
 
-D 1 25
+###### Art. 2 Durée
 
-L cédant aux établissements publics médicaux et à l'hospice général, pour une durée indéterminée, le
-produit net des successions attribuées à l'Etat par l'article 466 du code civil
+Cette attribution est faite pour une durée indéterminée.
 
-Modification : néant
+###### Art. 3 Clause abrogatoire
 
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+La loi cédant aux établissements publics médicaux et à l’Hospice général, pour une durée indéterminée, le produit net des successions attribuées à l’Etat par l’article 466 du code civil, du 17 février 1984, est abrogée.
 
-Date
-d'adoption
-17.02.1984
+###### Art. 4 Entrée en vigueur
 
-Entrée en
-vigueur
-01.01.1984
+La présente loi entre en vigueur le 1<sup>er</sup> janvier 2007.
+
+# Tableau des modifications
+
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| D 1 25 L affectant le produit net des successions attribuées à l’Etat par l’article 466 du code civil au désendettement de l’Etat | 03.05.2007 | 01.01.2007 |
+| Modification : néant |  |  |
