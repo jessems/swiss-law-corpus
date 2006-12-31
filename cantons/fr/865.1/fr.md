@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "865.1"
 title: "Gesetz betreffend die Heiligung der Sonn- und Feiertage"
 lang: "fr"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/21959/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/21961/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5014"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ Art. 2
 1 Il est défendu, les dits jours, de vaquer au travail ordinaire des champs,
 des ateliers, des usines et des fabriques, d’exercer un métier d’une manière
 ostensible ou bruyante.
-2 …
+2…
 3 Sont exceptés de ces dispositions :
 a) …
 b) le service des postes, messageries, voitures publiques et de transit ;
@@ -65,8 +65,7 @@ Art. 3
 ...
 Art. 4
 Les contraventions aux dispositions mentionnées dans la présente loi
-seront punies d’une amende de 20 à 50 francs, sans préjudice de
-l’acquittement du maximum de la finance statuée à l’article précédent.
+seront punies d’une amende de 50 à 100 francs.
 Art. 5
 Le décret du 23 novembre 1849 et les articles 421 et 422 du code pénal
 sont abrogés et remplacés par la présente loi qui entrera en vigueur dès sa
