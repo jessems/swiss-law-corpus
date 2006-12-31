@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "224.1"
 title: "Loi d'introduction des titres huitième et huitième bis du code des obligations (bail à loyer et bail à ferme)"
 lang: "fr"
-version: "2005-03-21"
-source: "https://www.lexfind.ch/tolv/62489/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/62490/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11812"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ et huitième bis du code des obligations
 (bail à loyer et bail à ferme) (LICO)
 
 Etat au
-21 mars 2005
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale du 15 décembre 19891) modifiant le code des obligations (bail
@@ -141,16 +142,17 @@ Elle est introductive d'instance.
 
 Citation
 
-Art. 8 1Aussitôt qu'il est en possession de la requête, le président la notifie au
-défendeur, désigne le représentant des bailleurs et le représentant des
+Art. 85) 1Aussitôt qu'il est en possession de la requête, le président la notifie
+au défendeur, désigne le représentant des bailleurs et le représentant des
 locataires appelés à siéger avec lui et cite les parties à une audience. Il les
 invite à produire toutes les pièces dont elles entendent faire état.
-
 4)
+5)
 
 2
 
 Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 
 224.1
 2
@@ -158,6 +160,10 @@ Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 Lorsqu'il résulte de la requête ou du dossier que les locaux loués servent de
 logement de famille et que le litige a trait au congé ou à la prolongation du bail,
 une copie de la citation est adressée au conjoint du preneur sous pli séparé.
+3
+
+L’alinéa 2 s’applique par analogie au logement commun des partenaires
+enregistrés au sens de la loi fédérale sur le partenariat.
 Décisions
 préliminaires
 
@@ -233,9 +239,13 @@ réputée non introduite.
 
 Le procès-verbal qui constate l'échec de la conciliation rappelle cette
 obligation à la partie qui doit saisir l'autorité judiciaire.
+
+3
+
+224.1
 Décision
 
-Art. 135)
+Art. 136)
 
 1
 
@@ -245,16 +255,9 @@ L'autorité de conciliation statue dans les cas prévus par la loi.
 
 Sa décision est sommairement motivée.
 
-5)
-
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10)
-
-3
-
-224.1
 Voies de droit
 
-Art. 146) Toutes les décisions des autorités régionales de conciliation et de
+Art. 147) Toutes les décisions des autorités régionales de conciliation et de
 leur président-e rappellent aux parties qu'elles ont le droit de porter leur litige
 devant l'autorité judiciaire compétente dans un délai de trente jours.
 
@@ -317,10 +320,6 @@ réforme
 
 Art. 19 Lorsque la valeur litigieuse permet un recours en réforme au Tribunal
 fédéral:
-a) la procédure devant le Tribunal de district et la rédaction de ses jugements
-sont soumises aux exigences de l'article 51 de la loi fédérale d'organisation
-judiciaire, du 16 décembre 19437);
-b) la cour de cassation civile statue avec plein pouvoir d'examen.
 
 6)
 7)
@@ -328,9 +327,13 @@ b) la cour de cassation civile statue avec plein pouvoir d'examen.
 4
 
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10)
-RS 173.110
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10)
 
 224.1
+a) la procédure devant le Tribunal de district et la rédaction de ses jugements
+sont soumises aux exigences de l'article 51 de la loi fédérale d'organisation
+judiciaire, du 16 décembre 19438);
+b) la cour de cassation civile statue avec plein pouvoir d'examen.
 c) expulsion en
 Art. 20 1Lorsque le congé à été donné en raison de la demeure du locataire,
 cas de demeure
@@ -372,7 +375,7 @@ consignation
 
 Art. 25 Est désigné comme office de consignation, au sens de l'article 259g
 du code des obligations, tout établissement soumis à la loi fédérale sur les
-banques et les caisses d'épargne, du 8 novembre 19348), ayant son siège ou
+banques et les caisses d'épargne, du 8 novembre 19349), ayant son siège ou
 une agence dans le canton.
 
 Formalités
@@ -389,6 +392,15 @@ e) la part du loyer qu'il entend consigner.
 
 La formule rappelle au locataire qu'il doit saisir l'autorité régionale de
 conciliation dans les trente jours dès l'échéance du loyer consigné.
+8)
+9)
+
+RS 173.110
+RS 952.0
+
+5
+
+224.1
 3
 
 Elle est conservée par l'office de consignation, qui en délivre une copie au
@@ -405,13 +417,6 @@ La consignation s'opère sans frais.
 
 Elle ne porte intérêt, au taux fixé par le Conseil d'Etat, que si elle se prolonge
 plus de trois mois et si le montant consigné atteint au moins 5000 francs.
-8)
-
-RS 952.0
-
-5
-
-224.1
 Sort des loyers
 consignés
 
@@ -479,6 +484,9 @@ rang, par l'établissement bancaire désigné par le Conseil d'Etat.
 
 Ce taux et ses modifications sont publiés dans la Feuille officielle.
 
+6
+
+224.1
 Communication
 des jugements
 
@@ -490,9 +498,6 @@ matière de loyers et d'autres prétentions du bailleur.
 Elles communiquent aux autorités régionales de conciliation tous les
 jugements qu'elles rendent en matière de bail.
 
-6
-
-224.1
 CHAPITRE 5
 Dispositions transitoires et finales
 Dispositions
@@ -510,7 +515,7 @@ instruites devant les tribunaux de district, quelle que soit la valeur litigieus
 
 Les montants consignés en application de l'article 14 de l'arrêté concernant
 l'exécution provisoire de la loi fédérale, du 15 décembre 1989, modifiant le
-code des obligations (bail à loyer et bail à ferme), du 4 juillet 19909), auprès
+code des obligations (bail à loyer et bail à ferme), du 4 juillet 199010), auprès
 d'autres établissements bancaires que la Banque cantonale neuchâteloise, ses
 succursales ou ses agences restent consignés auprès des établissements
 choisis.
@@ -518,37 +523,30 @@ Modification du
 droit antérieur
 
 Art. 35 1L'article 4 de la loi d'organisation judiciaire neuchâteloise (OJN), du
-27 juin 197910), est complété par la lettre e suivante:
-Art. 411)
+27 juin 197911), est complété par la lettre e suivante:
+Art. 412)
 2
 
 Le titre premier de la loi d'organisation judiciaire neuchâteloise (OJN), du 27
 juin 1979, est complété par le chapitre 5 suivant:
-CHAPITRE 512)
+CHAPITRE 513)
 3
 
 Les articles 25, alinéas 1 et 4, 26, alinéa 2, et 27, alinéa 1, de la loi
 d'organisation judiciaire neuchâteloise (OJN), du 27 juin 1979, sont abrogés et
 remplacés par les dispositions suivantes:
-Art. 2513)
-Art. 2614)
-Art. 2715)
+Art. 2514)
+Art. 2615)
+Art. 2716)
 Abrogation du droit Art. 36
 antérieur
 
 Sont abrogés dès l'entrée en vigueur de la présente loi:
 
-a) le décret et l'arrêté concernant l'exécution provisoire de la loi fédérale, du 15
-décembre 1989, modifiant le code des obligations (bail à loyer et bail à
-ferme), du 26 juin16) et du 4 juillet 199017);
-b) la loi d'introduction de la loi fédérale modifiant le code des obligations
-(restriction du droit de résilier les baux), du 18 novembre 197018).
-9)
+10)
 
 RLN XV 121
 RSN 161.1
-11)
-Texte inséré dans ladite L
 12)
 Texte inséré dans ladite L
 13)
@@ -558,16 +556,17 @@ Texte inséré dans ladite L
 15)
 Texte inséré dans ladite L
 16)
-RLN XV 113
-17)
-RLN XV 116
-18)
-RLN IV 433
-10)
+Texte inséré dans ladite L
+11)
 
 7
 
 224.1
+a) le décret et l'arrêté concernant l'exécution provisoire de la loi fédérale, du 15
+décembre 1989, modifiant le code des obligations (bail à loyer et bail à
+ferme), du 26 juin17) et du 4 juillet 199018);
+b) la loi d'introduction de la loi fédérale modifiant le code des obligations
+(restriction du droit de résilier les baux), du 18 novembre 197019).
 Disposition finale
 
 Art. 37
@@ -583,6 +582,14 @@ fixe la date de son entrée en vigueur.
 
 Loi promulguée par le Conseil d'Etat le 18 août 1993.
 L'entrée en vigueur est fixée avec effet au 1er novembre 1993.
+
+17)
+
+RLN XV 113
+RLN XV 116
+19)
+RLN IV 433
+18)
 
 8
 
