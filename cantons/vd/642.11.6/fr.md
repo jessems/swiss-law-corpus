@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "642.11.6"
 title: "RÈGLEMENT concernant la perception des contributions"
 lang: "fr"
-version: "2006-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/dff9dcb8-c6f6-48b5-9ec1-e2da7bb059b1/html"
+version: "2007-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/657994b5-e88e-48cc-bf0b-139b09981ceb/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23120"
 format: "portal-html"
 ---
@@ -106,6 +106,8 @@ arrête
 <sup>3</sup> Pour le calcul des tranches 2005, l'indexation se rapportant à la période fiscale 2005 est de 2 % pour l'impôt sur le revenu des personnes physiques. Pour l'impôt sur la fortune des personnes physiques, l'indexation 2005 est de 2 %.
 
 <sup>4</sup> Pour le calcul des tranches 2006, l'indexation se rapportant à la période fiscale 2006 est de 2 % pour l'impôt sur le revenu et pour l'impôt sur la fortune des personnes physiques.
+
+<sup>5</sup> Pour le calcul des tranches 2007, l'indexation se rapportant à la période fiscale 2007 est de 3 % pour l'impôt sur le revenu et de 2 % pour l'impôt sur la fortune des personnes physiques.
 
 ###### Art. 11 …[^12]
 
