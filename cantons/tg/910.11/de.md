@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "910.11"
 title: "Verordnung des Regierungsrates zum Landwirtschaftsgesetz"
 lang: "de"
-version: "2004-06-01"
-source: "https://www.lexfind.ch/tolv/87777/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/87779/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17801"
 format: "pdf"
 ---
@@ -24,16 +24,16 @@ Diese Verordnung enthält Bestimmungen zum Vollzug folgender Erlasse:
 Das Departement für Inneres und Volkswirtschaft ist zuständiges Departement.
 § 3
 Soweit nichts anderes bestimmt ist, obliegt der Vollzug dem Landwirtschaftsamt.
-§ 4
+§ 4 3)
 1
-Die Zuständigkeit im Bereich Bildung und Beratung sowie im fachtechnischen Vollzug der Produktionstechnik obliegt dem Landwirtschaftlichen
-Bildungs- und Beratungszentrum Arenenberg (LBBZ Arenenberg).
+Die Zuständigkeit im Bereich Beratung sowie im fachtechnischen
+Vollzug der Produktionstechnik obliegt dem Landwirtschaftlichen Bildungs- und Beratungszentrum Arenenberg (LBBZ Arenenberg).
 2
-Das LBBZ Arenenberg führt Schulen, Fachstellen und Betriebe.
+Das LBBZ Arenenberg führt Fachstellen und Betriebe.
 § 5
+1
 Jede Politische Gemeinde führt eine Gemeindestelle für Landwirtschaft
 und meldet die zuständige Person dem Landwirtschaftsamt.
-1
 
 Vollzugsbereich
 
@@ -49,8 +49,11 @@ für Landwirtschaft
 
 1) SR 910.1
 2) 910.1
+3) Fassung gemäss RRV vom 7. März 2006 betreffend die Änderung der RRV über
 
-2/2004
+die Berufsbildung in Gewerbe, Industrie, Handel und Hauswirtschaft (Berufsbildungsverordnung I), in Kraft gesetzt auf den 1. Januar 2007.
+
+1/2007
 
 1
 
@@ -106,31 +109,31 @@ Vorbehalten bleiben die Bestimmungen der Lebensmittelgesetzgebung.
 
 2
 
-2/2004
+1/2007
 
 Landwirtschaft - RRV zum G
 
 910.11
 
-III. Bildung und Beratung
+III. Beratung und Betriebe 1)
 § 10
 Das LBBZ Arenenberg erfüllt seine Aufgaben gemäss Leistungsauftrag.
 § 11
 Die Dienstleistungen des LBBZ Arenenberg stehen auch Einzelpersonen
 oder Gruppen von Personen zur Verfügung.
-§ 12
+§ 12 1)
 1
-Dem LBBZ Arenenberg sind ein landwirtschaftlicher und ein obstbaulicher Schulbetrieb sowie eine Schulgärtnerei angegliedert.
+Dem LBBZ Arenenberg sind ein landwirtschaftlicher und ein obstbaulicher Betrieb sowie eine Gärtnerei angegliedert.
 2
-Die Betriebe dienen insbesondere der Aus- und Weiterbildung, der angewandten Forschung, der Beratung sowie als Anschauungsobjekte für die
-Öffentlichkeit.
+Diese dienen insbesondere der Aus- und Weiterbildung, der angewandten
+Forschung, der Beratung sowie als Anschauungsobjekte für die Öffentlichkeit.
 
 Aufgaben
 des LBBZ
 Arenenberg
 Dienstleistungen
 
-Schulbetriebe
+Betriebe
 
 IV. Tierzucht und Tiergesundheit
 § 13
@@ -147,19 +150,11 @@ Die Kosten der Gesundheitsdienste für Nutztiere werden dem Tierseuchenfonds bel
 
 Gesundheitsdienste
 
-V. Pflanzenschutz und Pflanzenschutzfonds
-1. Pflanzenschutz
-§ 15
-1
-Der fachtechnische Vollzug obliegt dem LBBZ Arenenberg.
-2
-Es führt dazu die Fachstelle Pflanzenschutz und Ökologie.
+1) Fassung gemäss RRV vom 7. März 2006 betreffend die Änderung der RRV über
 
-2/2004
+die Berufsbildung in Gewerbe, Industrie, Handel und Hauswirtschaft (Berufsbildungsverordnung I), in Kraft gesetzt auf den 1. Januar 2007.
 
-LBBZ Arenenberg, Fachstelle
-Pflanzenschutz
-und Ökologie
+1/2007
 
 3
 
@@ -167,9 +162,11 @@ und Ökologie
 
 Landwirtschaft - RRV zum G
 
-3
-Die Fachstelle sorgt für die Aus- und Weiterbildung der kontrollierenden
-Personen.
+V. Pflanzenschutz und Pflanzenschutzfonds
+1. Pflanzenschutz
+LBBZ Arenenberg, Fachstelle
+Pflanzenschutz
+und Ökologie
 
 Kontrollierende
 Personen
@@ -179,9 +176,16 @@ Flurkommission
 
 Wirtspflanzen
 
-Bekämpfung
-des Feuerbrandes
+4
 
+§ 15
+1
+Der fachtechnische Vollzug obliegt dem LBBZ Arenenberg.
+2
+Es führt dazu die Fachstelle Pflanzenschutz und Ökologie.
+3
+Die Fachstelle sorgt für die Aus- und Weiterbildung der kontrollierenden
+Personen.
 § 16
 1
 Die kontrollierenden Personen haben im Rahmen ihrer Kontrolltätigkeit
@@ -211,33 +215,31 @@ Staatsstrassen;
 Gemeindestrassen;
 4. die nebenamtlichen Kontrolleure und Kontrolleurinnen für die landwirtschaftlichen und gartenbaulichen Kulturen sowie für das übrige
 Gebiet.
+
+1/2007
+
+Landwirtschaft - RRV zum G
+
 § 18a 1)
 1
 Der Anbau und das Anpflanzen der in Anhang 4 zu dieser Verordnung
 genannten Wirtspflanzen des Feuerbrandes sind im gesamten Kantonsgebiet verboten.
-
-1) Fassung gemäss RRV vom 11. Dezember 2001.
-
-4
-
-2/2004
-
-Landwirtschaft - RRV zum G
-
-910.11
-
+2
 Die Fachstelle kann nebst der Entfernung von Neupflanzen weitere
 geeignete Bekämpfungsmassnahmen anordnen, insbesondere:
 1. das Vernichten befallener oder befallsverdächtiger Pflanzen;
 2. das Entfernen vorbestehender Wirtspflanzen, die eine konkrete
 Gefährdung für Obstkulturen und Obstgärten darstellen.
 
-2
+910.11
+
+Bekämpfung
+des Feuerbrandes
 
 2. Pflanzenschutzfonds
 § 19
 Der Pflanzenschutzfonds dient der Deckung von Schäden gemäss § 14
-Absatz 1 des Gesetzes 1) sowie der Finanzierung von Vorbeuge- und
+Absatz 1 des Gesetzes 2) sowie der Finanzierung von Vorbeuge- und
 Bekämpfungsmassnahmen.
 § 20
 Der Regierungsrat entscheidet entsprechend dem Fondsbestand über die
@@ -254,13 +256,6 @@ Die Beiträge der einzelnen Gemeinden bemessen sich nach der Wohnbevölkerung.
 Beitragspflichtig sind Bewirtschaftende mit einer Nutzfläche von mindestens einer Hektare bei landwirtschaftlich und gartenbaulich genutztem
 Boden sowie 0,5 Hektaren bei Spezialkulturen wie Obst, Reben und
 Beeren.
-§ 23
-1
-Die Beiträge der einzelnen Bewirtschaftenden bemessen sich nach der
-Nutzfläche.
-2
-Für Spezialkulturen im Sinne des Bundesrechtes werden entsprechend
-der Ertragskraft höhere Beiträge erhoben.
 
 Zweck
 
@@ -272,16 +267,26 @@ Gemeinden
 
 Beitragspflicht
 
-Beiträge
-der Bewirtschaftenden
+1) Fassung gemäss RRV vom 11. Dezember 2001.
+2) 910.1
 
-1) 910.1
-
-2/2004
+1/2007
 
 5
 
 910.11
+
+Landwirtschaft - RRV zum G
+
+Beiträge
+der Bewirtschaftenden
+
+§ 23
+Die Beiträge der einzelnen Bewirtschaftenden bemessen sich nach der
+Nutzfläche.
+2
+Für Spezialkulturen im Sinne des Bundesrechtes werden entsprechend
+der Ertragskraft höhere Beiträge erhoben.
 
 Ausschluss des
 Entschädigungsanspruchs
@@ -297,7 +302,7 @@ Zahlungen an
 Vorbeugung
 und Bekämpfung
 
-Landwirtschaft - RRV zum G
+1
 
 § 24
 Ein Entschädigungsanspruch ist ausgeschlossen für:
@@ -305,13 +310,12 @@ Ein Entschädigungsanspruch ist ausgeschlossen für:
 2. Bewirtschaftende, die beim letzten Beitragseinzug nicht beitragspflichtig waren oder keine Beiträge geleistet haben;
 3. Schäden an Zier- und Wildpflanzen.
 § 25
+1
 Zur Ermittlung der Schäden wählt das Departement auf Amtsdauer eine
 aus fünf Mitgliedern bestehende Schätzungskommission.
 2
 Die Kommission konstituiert sich selbst und kann in besonderen Fällen
 weitere Fachleute beiziehen.
-1
-
 § 26
 Über die Vergütung von Schäden entscheidet das Landwirtschaftsamt auf
 Antrag der Schätzungskommission oder der Fachstelle.
@@ -332,7 +336,7 @@ Massgebend sind die Bestimmungen und Ansätze des Bundes.
 
 6
 
-2/2004
+1/2007
 
 Landwirtschaft - RRV zum G
 
@@ -379,7 +383,7 @@ Das Landwirtschaftsamt erlässt die Bewilligungskriterien.
 Die Fachstelle nimmt die Gesuche entgegen und holt Stellungnahmen
 der Berufsorganisationen ein.
 
-2/2004
+1/2007
 
 LBBZ
 Arenenberg,
@@ -447,7 +451,7 @@ Die Festlegung erfolgt auf Antrag der Fachstelle, welche die Berufsorganisatione
 
 8
 
-2/2004
+1/2007
 
 Landwirtschaft - RRV zum G
 
@@ -486,10 +490,10 @@ Die Statuten der GLIB bedürfen der Genehmigung durch den Regierungsrat.
 § 42
 Die Anstellungs- und Besoldungsbedingungen richten sich nach den
 Bestimmungen für das Staatspersonal.
-§ 43
+§ 43 1)
 Die Haftung der GLIB sowie die Verantwortlichkeit ihrer Organe und
 Angestellten richten sich nach dem Gesetz über die Verantwortlichkeit
-(Verantwortlichkeitsgesetz) 1) 2).
+(Verantwortlichkeitsgesetz) 2).
 
 Genehmigungsund Mitteilungspflicht
 
@@ -497,12 +501,13 @@ Personelles
 
 Haftung
 
-1) 170.3
-2) Fassung gemäss RRV über die Rechtsstellung des Staatspersonals vom 9. De-
+1) Fassung gemäss RRV über die Rechtsstellung des Staatspersonals vom 9. De-
 
 zember 2003 (177.112), in Kraft gesetzt auf den 1. Juni 2004.
 
-2/2004
+2) 170.3
+
+1/2007
 
 9
 
@@ -523,7 +528,7 @@ treten auf den 1. Mai 2001 in Kraft.
 
 10
 
-2/2004
+1/2007
 
 910.11
 
@@ -558,7 +563,7 @@ Weine aus dem Produktionsgebiet III können die Bezeichnung Bodenseewein tragen.
 
 1) Fassung gemäss RRV vom 11. Dezember 2001.
 
-2/2004
+1/2007
 
 11
 
@@ -611,7 +616,7 @@ Weinfelden
 
 12
 
-2/2004
+1/2007
 
 910.11
 
@@ -740,7 +745,7 @@ Schlosswiese
 2) Fassung gemäss RRV vom 3. Dezember 2002.
 3) Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
 
-2/2004
+1/2007
 
 13
 
@@ -905,7 +910,7 @@ Sulgen
 
 14
 
-2/2004
+1/2007
 
 910.11
 
@@ -1036,7 +1041,7 @@ Weinfelden
 
 1) Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
 
-2/2004
+1/2007
 
 15
 
@@ -1048,7 +1053,7 @@ Anhang 4
 
 1)
 
-Wirtspflanzen des Feuerbrandes gemäss § 18 Absatz 1
+Wirtspflanzen des Feuerbrandes gemäss § 18a Absatz 1
 Verboten sind der Anbau und das Anpflanzen folgender Gattungen und
 Arten:
 Chaenomeles Lindl. (Feuerbusch, Scheinquitte, Japanische Quitte)
@@ -1070,4 +1075,4 @@ eingehalten wird.
 
 16
 
-2/2004
+1/2007
