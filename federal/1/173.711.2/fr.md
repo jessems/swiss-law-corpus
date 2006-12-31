@@ -4,31 +4,38 @@ sr: "173.711.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/315"
 title: "Ordonnance de l'Assemblée fédérale du 13 décembre 2002 concernant les rapports de travail et le traitement des juges du Tribunal administratif fédéral, des juges ordinaires du Tribunal pénal fédéral et des juges ordinaires du Tribunal fédéral des brevets (Ordonnance sur les juges)"
 lang: "fr"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20030801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20030801-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-173.711.2
 Ordonnance de l’Assemblée fédérale
-concernant les rapports de travail et le traitement des juges
-du Tribunal pénal fédéral
-(Ordonnance sur les juges)
-du 13 décembre 2002 (Etat le 22 juillet 2003)
+concernant les rapports de travail et le traitement
+des juges du Tribunal pénal fédéral
+et du Tribunal administratif fédéral
+
+173.711.2
+
+(Ordonnance sur les juges)1
+du 13 décembre 2002 (Etat le 31 octobre 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 12, al. 3, de la loi fédérale du 4 octobre 2002 sur le Tribunal pénal fédéral1,
-vu le message du Conseil fédéral du 28 février 20012,
+vu l’art. 12, al. 3, de la loi fédérale du 4 octobre 2002 sur le Tribunal pénal fédéral2,
+vu le message du Conseil fédéral du 28 février 20013,
 vu le rapport complémentaire de la Commission des affaires juridiques du Conseil
-des Etats du 23 mai 20023,
+des Etats du 23 mai 20024,
 arrête:
 
 Section 1
 
 Objet
 
-Art. 1
-La présente ordonnance régit les rapports de travail et le traitement des juges du Tribunal pénal fédéral.
+Art. 15
+
+Objet
+
+La présente ordonnance régit les rapports de travail et le traitement des juges du
+Tribunal pénal fédéral et du Tribunal administratif fédéral.
 
 Section 2
 
@@ -41,30 +48,36 @@ Conclusion des rapports de travail
 1 Les rapports de travail d’un juge du Tribunal pénal fédéral se fondent sur son élec-
 
 tion par l’Assemblée fédérale, élection qu’il doit avoir acceptée.
-2 Les détails des rapports de travail (début, taux d’occupation, traitement initial, prévoyance professionnelle) sont en général fixés au préalable par la commission judiciaire, sous réserve de l’élection par l’Assemblée fédérale.
+2 Les détails des rapports de travail (début, taux d’occupation, traitement initial, pré-
 
-Art. 3
-
-Durée des fonctions
-
-La durée des fonctions est régie par l’art. 9 de la loi fédérale du 4 octobre 2002 sur
-le Tribunal pénal fédéral.
+voyance professionnelle) sont en général fixés au préalable par la commission judiciaire, sous réserve de l’élection par l’Assemblée fédérale.
 
 RO 2003 2159
 1
-RS 173.71
+Nouvelle teneur selon l’art. 2 de l’O du 17 juin 2005 sur les postes de juge, en vigueur
+depuis le 1er janv. 2007 (RS 173.321).
 2
-FF 2001 4000
+RS 173.71
 3
+FF 2001 4000
+4
 FF 2002 5487
+5
+Nouvelle teneur selon l’art. 2 de l’O du 17 juin 2005 sur les postes de juge, en vigueur
+depuis le 1er janv. 2007 (RS 173.321).
 
 1
 
 173.711.2
-
-Art. 4
+Art. 36
 
 Autorités judiciaires fédérales
+
+Période des fonction
+
+La période de fonction est régie par l’art. 9 de la loi du 4 octobre 2002 sur le Tribunal pénal fédéral7 et par l’art. 9 de la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral8.
+Art. 4
 
 Résiliation
 
@@ -83,30 +96,73 @@ Art. 5
 
 Traitement
 
-1 Le traitement des juges correspond à la classe 33 prévue à l’art. 36 de l’ordon-
+1 Le traitement des juges correspond à la classe 33 prévue à l’art. 36 de l’ordonnance
 
-nance du 3 juillet 2001 sur le personnel de la Confédération4.
-2 Lors
+du 3 juillet 2001 sur le personnel de la Confédération9.
+2 Lors de la détermination du traitement initial d’un juge, la commission judiciaire
 
-de la détermination du traitement initial, la commission judiciaire tient
-compte dans une juste mesure de la formation et de l’expérience professionnelle et
-extraprofessionnelle du juge ainsi que du marché de l’emploi. Le traitement initial
-correspond à au moins 80 % du montant maximum de l’échelon d’évaluation A de
-la classe de traitement 29 au sens de l’art. 36 de l’ordonnance du 3 juillet 2001 sur
-le personnel de la Confédération.
-3 Au 1er janvier de chaque année, le traitement augmente de 3 % du montant maximum de l’échelon d’évaluation A de la classe 33, jusqu’à ce qu’il atteigne ce montant maximum.
+tient compte au premier chef de son âge. En outre, elle tient compte de manière
+appropriée de sa formation et de son expérience professionnelle et extraprofessionnelle ainsi que du marché de l’emploi. Le traitement initial correspond à 80 % au
+moins du montant maximal de l’échelon d’évaluation A de la classe de traitement 29
+au sens de l’art. 36 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération.10
+3 Au 1er janvier de chaque année, le traitement des juges augmente de 1,2 % du
+montant maximal de l’échelon d’évaluation A de la classe 33, jusqu’à atteindre ce
+montant.11
 
-Art. 6
+6
+7
+8
+9
+10
+11
 
-Allocation présidentielle
+2
 
-1 Le président du Tribunal pénal fédéral reçoit une allocation présidentielle non
+Nouvelle teneur selon l’art. 2 de l’O du 17 juin 2005 sur les postes de juge, en vigueur
+depuis le 1er janv. 2007 (RS 173.321).
+RS 173.71
+RS 173.32
+RS 172.220.111.3
+Nouvelle teneur selon le ch. I de l'O de l'Ass. féd. du 6 oct. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4217; FF 2006 2115).
+Nouvelle teneur selon le ch. I de l'O de l'Ass. féd. du 6 oct. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4217; FF 2006 2115). Voir aussi les disp. trans. de cette modification à la fin du présent texte.
 
-assurée de 30 000 francs par année.
-2 Le vice-président du Tribunal pénal fédéral reçoit une allocation présidentielle non
-assurée de 20 000 francs par année.
-3 Les présidents des cours du Tribunal pénal fédéral reçoivent une allocation présidentielle non assurée de 10 000 francs par année.
+Ordonnance sur les juges
 
+Art. 612
+
+173.711.2
+
+Allocations présidentielles
+
+1 Le président du Tribunal pénal fédéral et le président du Tribunal administratif
+
+fédéral reçoivent une allocation présidentielle non assurée de 30 000 francs par an.
+2 Le vice-président du Tribunal pénal fédéral et le vice-président du Tribunal admi-
+
+nistratif fédéral reçoivent une allocation présidentielle non assurée de 20 000 francs
+par an.
+3 Les présidents des cours du Tribunal pénal fédéral et les présidents des cours du
+
+Tribunal administratif fédéral reçoivent une allocation présidentielle non assurée de
+10 000 francs par an.
+4 Les présidents des chambres du Tribunal administratif fédéral reçoivent une allo-
+
+cation présidentielle non assurée de 5000 francs par année.13
+5 Le juge qui exerce plusieurs fonctions présidentielles ne reçoit que l’allocation la
+plus élevée.14
+
+Art. 6a15
+
+Allocation aux membres de la Commission administrative
+
+1 Les membres de la Commission administrative reçoivent une allocation non assu-
+
+rée de 10 000 francs par année.
+2 Tout membre de la Commission administrative qui exerce également une fonction
+
+présidentielle ne reçoit que l’allocation la plus élevée.
 Art. 7
 
 Indemnité de résidence, compensation du renchérissement,
@@ -121,17 +177,27 @@ Traitement des juges à temps partiel
 Le traitement, l’indemnité de résidence et les allocations des juges engagés à temps
 partiel sont adaptés à leur degré d’occupation.
 
-4
+12
+13
+14
+15
 
-2
+Nouvelle teneur selon l’art. 2 de l’O du 17 juin 2005 sur les postes de juge, en vigueur
+depuis le 1er janv. 2007 (RS 173.321).
+Introduit par le ch. I de l'O de l'Ass. féd. du 6 oct. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4217; FF 2006 2115).
+Introduit par le ch. I de l'O de l'Ass. féd. du 6 oct. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4217; FF 2006 2115).
+Introduit par le ch. I de l'O de l'Ass. féd. du 6 oct. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4217; FF 2006 2115).
 
-RS 172.220.111.3
+3
 
-Rapports de travail et traitement des juges du Tribunal pénal fédéral
+173.711.2
 
 Section 4
 
-173.711.2
+Autorités judiciaires fédérales
 
 Prestations sociales
 
@@ -165,11 +231,11 @@ a.
 
 b.
 
-6 semaines à partir de l’année civile où il atteignent l’âge de 50 ans;
+6 semaines à partir de l’année civile où ils atteignent l’âge de 50 ans;
 
 c.
 
-7 semaines à partir de l’année civile où il atteignent l’âge de 60 ans.
+7 semaines à partir de l’année civile où ils atteignent l’âge de 60 ans.
 
 2 En principe les vacances doivent être prises pendant l’année civile au cours de
 
@@ -180,6 +246,7 @@ Congés
 
 1 La direction du tribunal peut, sur demande, accorder un congé à un juge.
 2 Dans son appréciation de la demande, elle tient compte des dispositions relatives
+
 au congé qui s’appliquent au personnel de l’administration fédérale.
 
 Section 6
@@ -194,11 +261,9 @@ professionnelle.
 
 Confédération sont appliqués par analogie pour:
 
-3
+4
 
-173.711.2
-
-Autorités judiciaires fédérales
+Ordonnance sur les juges
 
 a.
 
@@ -228,6 +293,8 @@ Art. 14
 
 Domicile
 
+173.711.2
+
 Les juges doivent être domiciliés en Suisse.
 Art. 15
 
@@ -238,7 +305,7 @@ Secret de fonction
 connaissance dans l’exercice de leur fonction et qui sont, de par leur nature, confidentiels.
 2 La direction du tribunal fait office d’autorité supérieure compétente pour libérer du
 
-secret de fonction (art. 320, ch. 2, du code pénal5).
+secret de fonction (art. 320, ch. 2, du code pénal16).
 
 Section 8
 
@@ -246,12 +313,25 @@ Disposition finale
 
 Art. 16
 La présente ordonnance de l’Assemblée fédérale entre en vigueur en même temps
-que la loi fédérale du 4 octobre 2002 sur le Tribunal pénal fédéral6 le 1er août 2003.
+que la loi fédérale du 4 octobre 2002 sur le Tribunal pénal fédéral17 le 1er août 2003.
 
-5
-6
+Disposition transitoire concernant la modification du 6 octobre 200618
+L’art. 5, al. 3, dans sa teneur du 6 octobre 2006 ne s’applique par analogie aux juges
+du Tribunal pénal fédéral qui ont été élus par l’Assemblée fédérale le 1er octobre
+2003 qu’à compter du début de leur seconde période de fonction.
 
-4
+16
+17
+18
 
 RS 311.0
 RS 173.71
+RO 2006 4217; FF 2006 2115
+
+5
+
+173.711.2
+
+6
+
+Autorités judiciaires fédérales
