@@ -4,8 +4,8 @@ sr: "211.111.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/425"
 title: "Bundesgesetz vom 17. Dezember 2004 über Voraussetzungen und Verfahren bei Sterilisationen (Sterilisationsgesetz)"
 lang: "de"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/425/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-425-20050701-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/425/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-425-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Bundesgesetz
 über Voraussetzungen und Verfahren bei Sterilisationen
 (Sterilisationsgesetz)
-vom 17. Dezember 2004 (Stand am 28. Juni 2005)
+vom 17. Dezember 2004 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 122 der Bundesverfassung1,
@@ -183,8 +183,7 @@ Aufsichtsbehörde
 
 Die betroffene Person, eine ihr nahe stehende Person oder ihr Vormund kann den
 Entscheid der vormundschaftlichen Aufsichtsbehörde innerhalb von 30 Tagen nach
-seiner Eröffnung beim zuständigen kantonalen Gericht anfechten. Der Entscheid
-unterliegt der Zivilrechtspflege nach den Artikeln 43 ff. des Bundesrechtspflegegesetzes vom 16. Dezember 19434.
+seiner Eröffnung beim zuständigen kantonalen Gericht anfechten. ...4
 Art. 10
 
 Berichterstattung
@@ -202,7 +201,8 @@ lassen.
 
 4
 
-SR 173.110
+Satz aufgehoben durch Anhang Ziff. 16 des Verwaltungsgerichtsgesetzes vom
+17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
 3
 
