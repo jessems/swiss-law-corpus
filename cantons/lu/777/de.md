@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "777"
 title: "Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/59344/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/59345/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11230"
 format: "pdf"
 ---
@@ -399,7 +399,7 @@ a.
 
 auf Geschwister sowie auf Personen, die in gerader Linie mit dem alten Halter verwandt sind,
 
-b. auf Ehegatten,
+b. auf Ehegatten und auf eingetragene Partner, 34a
 c. bei Übernahme von Geschäftsfahrzeugen infolge Kauf, Umstrukturierung, Namensänderung eines
 Unternehmens und dergleichen, sofern der neue Halter im Handelsregister eingetragen ist,
 d. bei Firmengründungen, wenn der Gründer sein privates Fahrzeug in die Firma einbringt und diese im
@@ -433,8 +433,9 @@ Regierungsrat auf Gesuch hin die Kompetenz dazu erteilt hat.
 
 Polizei
 
-Die Polizei trifft Verkehrsanordnungen zur sofortigen Abwendung von Gefahren im Strassenverkehr sowie
-bei Veranstaltungen wie Umzügen, Märkten und Sportanlässen.
+Die Polizei trifft Verkehrsanordnungen zur sofortigen Abwendung von Gefahren im Strassenverkehr, zur
+kurzfristigen Bekämpfung von hohen Luftschadstoffbelastungen infolge austauscharmer Wetterlagen sowie
+bei Veranstaltungen wie Umzügen, Märkten und Sportanlässen. 40a
 1
 
 Sollen solche Anordnungen länger als acht Tage gelten, sind sie von der zuständigen Behörde zu
@@ -443,7 +444,7 @@ genehmigen.
 
 3
 
-Die Polizei ist für die Verkehrsinformation zuständig und überwacht die Baustellensignalisation. 40a
+Die Polizei ist für die Verkehrsinformation zuständig und überwacht die Baustellensignalisation. 40b
 
 §§ 20–22 41
 
@@ -562,3 +563,352 @@ Luzern, 9. Dezember 1986
 Im Namen des Regierungsrates
 Der Schultheiss: Muff
 Der Staatsschreiber: Schwegler
+
+* G 1986 262. Fassung des Titels gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+1 SRL Nr. 776. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+2 SRL Nr. 680. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+3 Fassung des Ingresses gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+4 Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde im
+Ingress und in den §§ 2 und 18 die Bezeichnung «Polizei- und Umweltschutzdepartement» durch «Militär-, Polizei- und
+Umweltschutzdepartement» ersetzt.
+5 Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+5a Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 1, 17, 23b, 26a, 26c und 26d
+die Bezeichnung «Verkehrs- und Tiefbauamt» durch «Dienststelle Verkehr und Infrastruktur» ersetzt.
+6 SR 741.21. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+7 SR 741.01
+8 Fassung gemäss Änderung vom 2. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 381).
+9 Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+10 Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
+11 Gemäss Änderung vom 19. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 544), wurden die Unterabsätze a und c neu gefasst
+und Absatz 2 eingefügt.
+12 Fassung gemäss Änderung vom 10. Dezember 1996, in Kraft seit dem 1. Januar 1997 (G 1996 355).
+13 Eingefügt durch Änderung vom 21. Juni 2002, in Kraft seit dem 1. Januar 2003 (G 2002 177).
+14 Fassung gemäss Änderung vom 21. Juni 2002, in Kraft seit dem 1. Januar 2003 (G 2002 177).
+15 Eingefügt durch Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
+16 Eingefügt durch Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
+17 Aufgehoben durch Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 25)
+18 Eingefügt durch Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
+19 Eingefügt durch Änderung vom 21. Juni 2002, in Kraft seit dem 1. Januar 2003 (G 2002 177).
+20 Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
+21 Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
+22 Fassung gemäss Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 25).
+23 Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
+24 Fassung gemäss Änderung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 408).
+
+25 Aufgehoben durch Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 442).
+26 Eingefügt durch Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 442).
+27 Fassung gemäss Änderung vom 10. Dezember 1996, in Kraft seit dem 1. Januar 1997 (G 1996 355).
+28 Fassung gemäss Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 25).
+29 Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
+30 Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
+31 Eingefügt durch Änderung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 408).
+32 Eingefügt durch Änderung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 408).
+33 Eingefügt durch Änderung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 408).
+34 Eingefügt durch Änderung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 408).
+34a Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+35 Eingefügt durch Änderung vom 27. November 1987, in Kraft seit dem 1. Januar 1988 (G 1987 300).
+36 Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+37 Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+38 vgl. Bundesbeschluss über das Nationalstrassennetz vom 21.6.1960, SR 725.113.11.
+39 vgl. Grossratsbeschluss über die Einreihung der Kantonsstrassen vom 8.9.1998, SRL Nr. 757.
+40 Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+40a Fassung gemäss Smog-Verordnung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 400).
+40b Fassung gemäss Änderung vom 4. April 2006, in Kraft seit dem 1. Mai 2006 (G 2006 56).
+41 Aufgehoben durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+42 Eingefügt durch Änderung vom 27. November 1987, in Kraft seit dem 1. Januar 1988 (G 1987 300).
+43 Der durch Änderung vom 7. Dezember 1999 aufgehobene § 23 (G 1999 338), wurde durch Änderung vom 22. November 2002, in Kraft
+seit dem 1. Januar 2003 (G 2002 541), wieder eingefügt.
+44 Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+45 Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+46 Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+47 Aufgehoben durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+48 Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+49 Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+
+50 Fassung gemäss Änderung vom 22. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 541).
+51 Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+52 Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+53 Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+54 SRL Nr. 681
+55 SRL Nr. 40
+56 Aufgehoben durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+57 Eingefügt durch Änderung vom 5. Februar 1999, in Kraft seit dem 1. März 1999 (G 1999 17).
+58 Eingefügt durch Änderung vom 5. Februar 1999, in Kraft seit dem 1. März 1999 (G 1999 17).
+59 SR 822.221
+60 SR 822.222
+61 Gemäss Änderung vom 27. November 1987, in Kraft seit dem 1. Januar 1988 (G 1987 300), wurde der bisherige § 17 neu zu § 28.
+62 G 1983 253
+63 Gemäss Änderung vom 27. November 1987, in Kraft seit dem 1. Januar 1988 (G 1987 300), wurde der bisherige § 18 neu zu § 29.
+
+Tabelle der Änderungen der Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug
+des eidgenössischen Strassenverkehrsrechtes (Strassenverkehrsverordnung) vom 9. Dezember
+1986 (G 1986 262)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+27. 11. 87
+
+—
+
+G 1987 300
+
+§1
+Titel vor § 17; §§ 17–23,
+Titel vor § 24; §§ 24–27
+Titel vor § 17 wird Titel
+vor § 28
+
+geändert
+eingefügt
+
+13. 12. 88
+
+—
+
+G 1988 320
+
+§ 19
+
+Verschiebung von
+Zwischentiteln
+Änderung
+der Paragraphierung
+geändert
+
+29. 9. 89
+
+K 1989 1865
+
+G 1990 1
+
+§§ 2, 18
+
+geändert
+
+14. 8. 90
+26. 5. 92
+9. 8. 94
+
+K 1990 1650
+—
+—
+
+G 1990 507
+G 1992 169
+G 1994 175
+
+§6
+§ 17
+Ingress; §§ 4, 5;
+Titel vor § 6; §§ 6–12
+§§ 4a–4e
+§4
+§§ 18, 20, 22
+§§ 4a, 8, 9
+§ 21
+
+geändert
+geändert
+geändert
+
+§§ 17 und 18 werden zu
+§§ 28 und 29
+
+2.
+3.
+4.
+5.
+6.
+
+7.
+8.
+9.
+10.
+
+SmogVerordnung
+Umweltschutzverordnung
+Änderung
+Änderung
+Änderung
+
+11.
+12.
+13.
+
+Änderung
+19. 12. 95
+—
+Änderung
+19. 1. 96
+—
+Änderung
+10. 12. 96
+—
+Verordnung über 22. 9. 98
+—
+die Aufgaben der
+Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen
+Änderung
+7. 12. 98
+—
+Änderung
+5. 2. 99
+—
+Änderung
+7. 12. 99
+—
+
+G 1995 544
+G 1996 30
+G 1996 355
+G 1998 336
+
+G 1998 509
+G 1999 17
+G 1999 338
+
+14.
+
+Änderung
+
+12. 12. 00
+
+—
+
+G 2000 408
+
+15.
+
+Änderung
+
+21. 6. 02
+
+—
+
+G 2002 177
+
+16.
+
+Änderung
+
+22. 11. 02
+
+—
+
+G 2002 541
+
+17.
+
+Änderung
+
+21. 2. 03
+
+—
+
+G 2003 25
+
+18.
+19.
+
+Änderung
+Änderung
+
+2. 12. 03
+16. 12. 03
+
+—
+—
+
+G 2003 381
+G 2003 442
+
+20.
+21.
+22.
+
+Änderung
+4. 4. 06
+Änderung
+1. 12. 06
+Smog-Verordnung 12. 12. 06
+
+—
+—
+—
+
+G 2006 56
+G 2006 377
+G 2006 400
+
+1
+
+§ 4a
+Titel nach § 27; § 27a
+§§ 20–23, 25, 27
+Titel, Ingress;
+§§ 1, 2, 17–19, 24, 26
+§§ 23a, 23b, 26a–26d
+§8
+Titel nach § 16;
+§§ 16a–16c
+§§ 4, 4a
+§ 4f
+§ 26a
+§ 23
+§ 4d
+§§ 6, 10
+§1
+§8
+§ 8a
+§ 19
+§ 16c
+§ 19
+
+eingefügt
+geändert
+geändert
+geändert
+geändert
+
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
