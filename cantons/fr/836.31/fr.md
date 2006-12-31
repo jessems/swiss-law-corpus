@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "836.31"
 title: "Ausführungsreglement zum Gesetz vom 6. Juni 1991 über die Mutterschaftsbeiträge"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/21944/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/21945/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5010"
 format: "pdf"
 ---
@@ -100,14 +100,18 @@ cantonale passée en force. Si cette fortune ne correspond plus à la réalité,
 sera tenu compte de l’état de la fortune au moment de l’existence du droit à
 l’allocation de maternité.
 Art. 4
+
 Montant de l’allocation (art. 6 LAMat)
+
 1 Le montant mensuel de l’allocation de maternité est arrondi au franc
+
 supérieur. Il est arrondi à 50 francs s’il est inférieur à cette somme.
 2 Il ne peut dépasser 1500 francs pour une femme seule et 2000 francs pour
 un couple marié ou lorsque les parents non mariés font ménage commun.
+
 Art. 5
 Présentation de la demande (art. 7 et 8 al. 1 LAMat)
-1 La demande d’allocation de maternité est présentée au moyen de la
+La demande d’allocation de maternité est présentée au moyen de la
 formule officielle à la Caisse cantonale de compensation AVS, case
 postale, 1706 Fribourg.
 2 Elle est accompagnée :
@@ -121,6 +125,8 @@ caisse précitée.
 3 Une demande incomplète ou qui ne répond pas aux exigences de la loi et
 du présent règlement est retournée au requérant ; un délai lui est imparti
 pour la compléter ou la corriger.
+1
+
 Art. 6
 Obligation de renseigner (art. 8 al. 2 LAMat)
 1 Chaque changement survenant au sein d’une communauté de personnes
@@ -155,6 +161,10 @@ loi.
 2 La Caisse cantonale de compensation AVS présente, mensuellement, ses
 demandes d’avance à l’Administration des finances. Le décompte final
 intervient à la fin de l’année.
+Art. 8a
+Partenaires enregistrées
+Les règles valables pour les couples mariés sont applicables par analogie
+aux partenaires enregistrées.
 Art. 9
 Entrée en vigueur (art. 18 LAMat)
 1 Ce règlement entre en vigueur le 1er juillet 1992.

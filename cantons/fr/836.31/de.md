@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "836.31"
 title: "Ausführungsreglement zum Gesetz vom 6. Juni 1991 über die Mutterschaftsbeiträge"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/21944/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/21945/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5010"
 format: "pdf"
 ---
@@ -131,7 +131,7 @@ Franken für ein Ehepaar oder für die zusammenlebenden unverheirateten
 Eltern.
 Art. 5
 Gesuch (Art. 7 und 8 Abs. 1 MBG)
-1 Das Gesuch um Mutterschaftsbeitrag ist bei der kantonalen AHVAusgleichskasse, Postfach, 1706 Freiburg, einzureichen. Es ist das
+Das Gesuch um Mutterschaftsbeitrag ist bei der kantonalen AHVAusgleichskasse, Postfach, 1706 Freiburg, einzureichen. Es ist das
 offizielle Formular zu verwenden.
 2 Folgende Dokumente müssen beigelegt werden:
 a) der Geburtsschein;
@@ -145,6 +145,7 @@ verlangt werden.
 Gesetzes und dieses Reglementes nicht entspricht, wird dem Gesuchsteller
 zurückgeschickt; er kann das Gesuch innerhalb der eingeräumten Frist
 ergänzen oder korrigieren.
+1
 
 3
 
@@ -156,8 +157,9 @@ Art. 6
 Auskunftspflicht (Art. 8 Abs. 2 MBG)
 1 Jede Veränderung innerhalb einer Gemeinschaft von Personen, die in die
 Berechnung des Beitrags einbezogen wurden, und jede wichtige
-Einkommens- oder Vermögensänderung während der Dauer des Anspruchs
-muss sofort der kantonalen AHV-Ausgleichskasse gemeldet werden.
+Einkommens- oder Vermögensänderung während der Dauer des
+Anspruchs muss sofort der kantonalen AHV-Ausgleichskasse gemeldet
+werden.
 2 Letztere
 überprüft regelmässig die Anspruchsberechtigung der
 Bezügerinnen; diese haben die verlangten Auskünfte zu erteilen,
@@ -185,6 +187,10 @@ Gesetzes entstehenden Kosten.
 2 Die kantonale AHV-Ausgleichskasse unterbreitet der Finanzverwaltung
 monatlich ihre Vorschussanträge. Die Schlussabrechnung erfolgt am Ende
 des Jahres.
+Art. 8a
+Eingetragene Partnerinnen
+Die Bestimmungen für Ehepaare gelten für eingetragene Partnerinnen
+sinngemäss.
 Art. 9
 Inkrafttreten (Art. 18 MBG)
 1 Dieses Reglement tritt am 1. Juli 1992 in Kraft.
