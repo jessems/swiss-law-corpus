@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "856.100"
 title: "Legge sugli assegni di famiglia"
 lang: "it"
-version: "2006-07-14"
-source: "https://www.lexfind.ch/tolv/109707/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/109716/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20580"
 format: "pdf"
 ---
@@ -142,8 +142,9 @@ Il diritto all’assegno sorge il primo giorno del mese in cui nasce il figlio.
 Esso si estingue:
 a) alla fine del mese di compimento del quindicesimo anno di età del figlio;
 b) quando non sono più assolte le condizioni stabilite dalla legge.
-B. Entrambi i genitori sono salariati per un datore
-di lavoro assoggettato alla legge10)
+B. Entrambi i genitori sono salariati
+per un datore di lavoro assoggettato
+alla legge10)
 1
 Art. 1111)
 Se entrambi i genitori sono salariati per un datore di lavoro assoggettato alla legge, ognuno di
@@ -154,8 +155,10 @@ a) se il figlio coabita con uno soltanto dei genitori, il genitore designato da 
 b) se entrambi i genitori coabitano con il figlio, il genitore da essi designato;
 c) se nessuno dei due genitori coabita con il figlio, di regola il genitore da essi designato.
 3
-La designazione dell’avente diritto prioritario interviene al momento in cui sorge il diritto all’assegno. Essa
 
+3
+
+La designazione dell’avente diritto prioritario interviene al momento in cui sorge il diritto all’assegno. Essa
 esplica i suoi effetti fintanto che le condizioni di cui al cpv. 2 sono adempiute.
 4
 La designazione vale per tutti i figli comuni.
@@ -212,10 +215,11 @@ Art. 14
 Non pagano contributi per il finanziamento dell’assegno di base:
 a) i servizi amministrativi e le aziende della Confederazione;
 b) le aziende agricole alle quali è applicabile la legislazione federale sugli assegni nell’agricoltura;
-c) i datori di lavoro, per il coniuge o i coniugi che collaborano nell’azienda.
+c) i datori di lavoro, per il coniuge o partner registrato o per i coniugi o partner registrati che collaborano
+nell’azienda.16)
 C. Risarcimento dei danni
 1
-Art. 14a16) Il datore di lavoro deve risarcire alla Cassa per gli assegni familiari i danni da esso causati
+Art. 14a17) Il datore di lavoro deve risarcire alla Cassa per gli assegni familiari i danni da esso causati
 violando, intenzionalmente o per negligenza grave, le prescrizioni.
 2
 Sono applicabili, per analogia, le disposizioni della legislazione federale sull’assicurazione per la vecchiaia
@@ -224,22 +228,21 @@ Sezione 3
 Procedura
 Richiesta
 1
-Art. 1517)
+
+1
+
+Art. 1518)
 Il titolare del diritto rivendica il diritto all’assegno tramite il suo datore di lavoro, rispettivamente
 la competente Cassa di disoccupazione.
 2
-
-2
-
 Il datore di lavoro competente presenta una richiesta scritta alla Cassa competente.
 Sezione 4
 Importo dell’assegno
-
-A. Importo e adeguamento18)
+A. Importo e adeguamento19)
 1
 Art. 16
 L’importo dell’assegno intero è di fr. 183.-- mensili, ritenuto che al massimo vengono
-riconosciute 12 mensilità. 19)
+riconosciute 12 mensilità. 20)
 2
 
 Il Consiglio di Stato adegua ogni anno l’assegno all’indice dei prezzi al consumo su base annua.
@@ -247,20 +250,21 @@ Il primo adeguamento avviene quando il rincaro, calcolato secondo l’indice dei
 annua, supera per la prima volta il 5% del rincaro; esso è pari alla percentuale eccedente il 5%.
 3
 
-B. Grado di occupazione del genitore e
-assegno massimo20)
+B. Grado di occupazione del genitore
+e assegno massimo21)
 1
-Art. 1721)
+Art. 1722)
 L’importo dell’assegno è rapportato al grado di occupazione del genitore titolare del diritto.
 2
 Al genitore salariato che non ha diritto all’assegno in via prioritaria secondo quanto disposto dall’art. 11
 LAF spetta un differenziale, ritenuto che ogni figlio da diritto al massimo ad un assegno intero.
-C. In caso di costituzione o disdetta del rapporto di
-lavoro nel corso di un mese22)
-Art. 1823) L’assegno è proporzionalmente ridotto se il rapporto di lavoro inizia o termina durante il mese.
+C. In caso di costituzione o disdetta
+del rapporto di lavoro nel corso
+di un mese23)
+Art. 1824) L’assegno è proporzionalmente ridotto se il rapporto di lavoro inizia o termina durante il mese.
 D. Figlio all’estero
 1
-Art. 18a24) Se il ﬁglio vive all’estero, l’importo dell’assegno è commisurato percentualmente al costo della
+Art. 18a25) Se il ﬁglio vive all’estero, l’importo dell’assegno è commisurato percentualmente al costo della
 vita nello Stato di residenza, se questo è inferiore a quello svizzero.
 2
 Sono riservate disposizioni particolari derivanti dall’Accordo sulla libera circolazione delle persone stipulato
@@ -281,10 +285,10 @@ per perdita di guadagno in caso di servizio militare o protezione civile e per l
 disoccupazione.
 B. Compensazione con indennità di
 risarcimento-danni
-Art. 19a25) La Cassa per gli assegni familiari competente può compensare prestazioni arretrate e correnti,
+Art. 19a26) La Cassa per gli assegni familiari competente può compensare prestazioni arretrate e correnti,
 dovute al datore di lavoro a titolo di assegni, con indennità risarcitorie relative a contributi ad essa dovuti
 conformemente agli art. 13 e 14a LAF.
-C. Interessi di mora e rimunerativi 26)
+C. Interessi di mora e rimunerativi 27)
 Art. 20
 Per la riscossione di interessi di mora e per il pagamento di interessi rimunerativi sui contributi
 dovuti dal datore di lavoro, valgono per analogia le disposizioni della legge federale sull’assicurazione
@@ -294,14 +298,14 @@ Assegno per giovani in formazione o giovani invalidi
 A. Condizioni
 I. In generale
 1
-Art. 2127)
+
+1
+
+Art. 2128)
 Il salariato ha diritto all’assegno, per il figlio che ha compiuto i 15 anni, se alternativamente:
 a) il figlio segue una formazione in Svizzera;
 b) a causa di un danno alla salute fisica o psichica, il figlio segue una formazione speciale.
 2
-
-2
-
 Sono riservate le disposizioni particolari derivanti dall’Accordo sulla libera circolazione delle persone
 stipulato fra la Svizzera e gli Stati dell’Unione Europea.
 II. Limite di età del figlio
@@ -326,14 +330,14 @@ I. In generale
 1
 Art. 24
 Il genitore domiciliato nel Cantone ha diritto all’assegno, per il figlio, se cumulativamente:
-a) coabita, anche soltanto in forma parziale, con il figlio; 28)
+a) coabita, anche soltanto in forma parziale, con il figlio; 29)
 b) ha il domicilio nel Cantone da almeno tre anni;
 c)
 soddisfa i requisiti della Legge sull’armonizzazione e il coordinamento delle prestazioni sociali del 5
-giugno 2000 (Laps).29)
+giugno 2000 (Laps).30)
 2
-Se entrambi i genitori coabitano con il figlio, ha diritto all’assegno la madre o il padre. 30)
-3 31)
+Se entrambi i genitori coabitano con il figlio, ha diritto all’assegno la madre o il padre. 31)
+3 32)
 ...
 II. Limite di età del figlio
 Art. 25
@@ -341,7 +345,7 @@ L’assegno è riconosciuto per il figlio che non ha ancora compiuto i quindici 
 III. Periodo di carenza;
 interruzione del periodo di carenza
 1
-Art. 25a32) Il titolare del diritto dimostra di essere stato domiciliato ininterrottamente nel Cantone nei tre
+Art. 25a33) Il titolare del diritto dimostra di essere stato domiciliato ininterrottamente nel Cantone nei tre
 anni precedenti la richiesta.
 2
 La residenza abituale non si considera interrotta se l’assenza dal Cantone è stata inferiore a dodici mesi
@@ -350,13 +354,13 @@ consecutivi.
 In caso di interruzione, il titolare del diritto deve adempiere nuovamente la condizione relativa al periodo di
 carenza prima di poter inoltrare una nuova richiesta.
 B. Richiesta
-Art. 2633) Sono legittimati alla richiesta:
-a) il titolare del diritto, il suo coniuge o l’altro genitore;
+Art. 2634) Sono legittimati alla richiesta:
+a) il titolare del diritto, il suo coniuge o partner registrato o l’altro genitore; 35)
 b) le Autorità o terze persone autorizzate dalla legge.
 C. Assegno
-I. Importo34)
+I. Importo36)
 1
-Art. 2735)
+Art. 2737)
 Richiamati gli articoli 10 e 11 Laps, l’importo massimo dell’assegno corrisponde ai limiti minimi
 di reddito del o dei ﬁgli, deﬁnito dalla legislazione sulle prestazioni complementari all’AVS/AI, per i quali
 l’assegno è riconosciuto.
@@ -365,26 +369,25 @@ In ogni caso, dall’importo erogabile vanno dedotti gli eventuali assegni di ba
 II. ...
 Art. 28
 
-...36)
+...38)
 
 Art. 29
 
-...37)
+...39)
 
 III. ...
 
 D. Ricerca di un’occupazione più redditizia
 Art. 30
 Il titolare del diritto deve informare la Cassa sull’esito delle ricerche di un’occupazione più
-
 redditizia.
 E. Esclusione dal diritto
-Art. 30a38) Non hanno diritto all’assegno i rifugiati, i richiedenti l’asilo e gli stranieri ammessi in Svizzera a
+Art. 30a40) Non hanno diritto all’assegno i rifugiati, i richiedenti l’asilo e gli stranieri ammessi in Svizzera a
 titolo provvisorio, fintantoché essi sono presi a carico ai sensi della Legge federale sull’asilo.
 F. Versamento di assegno integrativo arretrato
 a terzi che hanno effettuato anticipi
 1
-Art. 30b39) L’organismo pubblico d’assistenza che ha eﬀettuato, in vista della concessione di un assegno
+Art. 30b41) L’organismo pubblico d’assistenza che ha eﬀettuato, in vista della concessione di un assegno
 integrativo, anticipi a titolo di prestazioni di sostegno sociale ai sensi della Legge sull’assistenza sociale
 dell’8 marzo 1971, può esigere che gli si versi direttamente l’arretrato dell’assegno integrativo, ﬁno a
 concorrenza dei suoi anticipi e per il periodo nel quale essi sono stati forniti.
@@ -395,7 +398,7 @@ G. Decadenza del diritto corrente all’assegno
 integrativo in caso di soggiorno all’estero o
 in altro Cantone
 1
-Art. 30c40) Il diritto corrente all’assegno non decade se l’assenza dal Cantone è inferiore a dodici mesi
+Art. 30c42) Il diritto corrente all’assegno non decade se l’assenza dal Cantone è inferiore a dodici mesi
 consecutivi.
 2
 Durante l’assenza dal Cantone il diritto corrente all’assegno viene sospeso. Il diritto viene ripristinato
@@ -403,10 +406,10 @@ quando il titolare del diritto dimostra di aver fatto rientro nel Cantone.
 3
 In caso di decadenza, il titolare del diritto deve adempiere nuovamente la condizione relativa al periodo di
 carenza prima di inoltrare una nuova richiesta.
-H. Computo di una pensione alimentare ipotetica
-per il figlio
+H. Computo di una pensione alimentare
+ipotetica per il figlio
 1
-Art. 30d41)
+Art. 30d43)
 Se la madre ha rinunciato ad introdurre l’azione di accertamento della paternità senza
 giustiﬁcati motivi, nel calcolo dell’assegno integrativo è computabile una pensione alimentare ipotetica per il
 figlio.
@@ -414,13 +417,13 @@ figlio.
 L’importo della pensione alimentare ammonta al limite di reddito applicabile al primo ﬁglio conformemente
 alla presente legge.
 I. Solidarietà in caso di ordine di restituzione
-Art. 30e42) Richiamato l’art. 44 LAF, entrambi i genitori sono solidalmente tenuti alla restituzione, se e nella
+Art. 30e44) Richiamato l’art. 44 LAF, entrambi i genitori sono solidalmente tenuti alla restituzione, se e nella
 misura in cui l’assegno integrativo indebitamente percepito era stato conferito ad una famiglia biparentale.
 Capitolo IV
 Assegno di prima infanzia
 A. Condizioni
 I. Famiglia monoparentale
-Art. 3143) Il genitore ha diritto all’assegno, per il figlio, se cumulativamente:
+Art. 3145) Il genitore ha diritto all’assegno, per il figlio, se cumulativamente:
 a) è domiciliato nel Cantone al momento della richiesta;
 b) coabita costantemente con il figlio;
 c) ha il domicilio nel Cantone da almeno tre anni;
@@ -434,20 +437,22 @@ a) sono domiciliati nel Cantone al momento della richiesta;
 b) coabitano costantemente con il figlio;
 c) il padre o la madre ha il domicilio nel Cantone da almeno 3 anni;
 d) il reddito disponibile dei genitori, inclusi gli eventuali assegni di cui il nucleo familiare beneﬁcia in virtù
-della legge, è inferiore ai limiti posti dall’art. 24 cpv. 1 lett. c).44)
+della legge, è inferiore ai limiti posti dall’art. 24 cpv. 1 lett. c).46)
 2
 Al genitore che non esercita un’attività lucrativa o ne esercita una solo a tempo parziale, senza giustiﬁcati
 motivi, è computabile un reddito ipotetico, pari al guadagno di un’attività a tempo pieno, da lui esigibile.
 3
+
+3
+
 Il reddito ipotetico minimo è pari al doppio del limite minimo per persona sola secondo la legislazione sulle
 prestazioni complementari all’AVS/AI.
-
-III. Estinzione del diritto45)
-Art. 3346) Il diritto all’assegno si estingue alla fine del mese in cui il figlio compie i tre anni di età.
+III. Estinzione del diritto47)
+Art. 3348) Il diritto all’assegno si estingue alla fine del mese in cui il figlio compie i tre anni di età.
 IV. Periodo di carenza;
 interruzione del periodo di carenza
 1
-Art. 33a47) Il titolare del diritto dimostra di essere stato domiciliato ininterrottamente nel Cantone nei tre
+Art. 33a49) Il titolare del diritto dimostra di essere stato domiciliato ininterrottamente nel Cantone nei tre
 anni precedenti la richiesta.
 2
 La residenza abituale non si considera interrotta se l’assenza dal Cantone è stata inferiore a dodici mesi
@@ -456,13 +461,13 @@ consecutivi.
 In caso di interruzione, il titolare del diritto deve adempiere nuovamente la condizione relativa al periodo di
 carenza prima di poter inoltrare una nuova richiesta.
 B. Richiesta
-Art. 3448) Sono legittimati alla richiesta:
-a) il titolare del diritto, il suo coniuge o l’altro genitore;
+Art. 3450) Sono legittimati alla richiesta:
+a) il titolare del diritto, il suo coniuge o partner registrato o l’altro genitore; 51)
 b) le Autorità o terze persone autorizzate dalla legge.
 C. Assegno
-I. Importo49)
+I. Importo52)
 1
-Art. 3550)
+Art. 3553)
 Richiamati gli articoli 4, 10 e 11 Laps, l’importo massimo dell’assegno è pari alla diﬀerenza fra
 il reddito disponibile residuale ai sensi della Laps e il limite minimo di reddito previsto dalla legislazione sulle
 prestazioni complementari all’AVS/AI, cumulativamente, per il genitore o i genitori, i ﬁgli di età superiore ai
@@ -472,21 +477,21 @@ Dall’importo erogabile vanno dedotti gli eventuali assegni di base.
 II. ...
 Art. 36
 
-...51)
+...54)
 
 Art. 37
 
-...52)
+...55)
 
 III. ...
 
 D. Esclusione del diritto
-Art. 37a53) Non hanno diritto all’assegno i rifugiati, i richiedenti l’asilo e gli stranieri ammessi in Svizzera a
+Art. 37a56) Non hanno diritto all’assegno i rifugiati, i richiedenti l’asilo e gli stranieri ammessi in Svizzera a
 titolo provvisorio, fintantoché essi sono presi a carico ai sensi della Legge federale sull’asilo.
 E. Versamento di assegno di prima infanzia
 arretrato a terzi che hanno effettuato anticipi
 1
-Art. 37b54) L’organismo pubblico d’assistenza che ha eﬀettuato, in vista della concessione di un assegno
+Art. 37b57) L’organismo pubblico d’assistenza che ha eﬀettuato, in vista della concessione di un assegno
 di prima infanzia, anticipi a titolo di prestazioni di sostegno sociale ai sensi della Legge sull’assistenza
 sociale dell’8 marzo 1971, può esigere che gli si versi direttamente l’arretrato dell’assegno di prima infanzia,
 fino a concorrenza dei suoi anticipi e per il periodo nel quale essi sono stati forniti.
@@ -497,7 +502,7 @@ F. Decadenza del diritto all’assegno di prima
 infanzia in caso di soggiorno all’estero o
 in altro Cantone
 1
-Art. 37c55) Il diritto corrente all’assegno non decade se l’assenza dal Cantone è inferiore a dodici mesi
+Art. 37c58) Il diritto corrente all’assegno non decade se l’assenza dal Cantone è inferiore a dodici mesi
 consecutivi.
 2
 Durante l’assenza dal Cantone il diritto corrente all’assegno viene sospeso. Il diritto viene ripristinato
@@ -505,18 +510,19 @@ quando il titolare del diritto dimostra di aver fatto rientro nel Cantone.
 3
 In caso di decadenza, il titolare del diritto deve adempiere nuovamente la condizione relativa al periodo di
 carenza prima di inoltrare una nuova richiesta.
-G. Computo di una pensione alimentare per il figlio
+G. Computo di una pensione
+alimentare per il figlio
 1
-Art. 37d56)
+Art. 37d59)
 Se la madre ha rinunciato ad introdurre l’azione di accertamento della paternità senza
+
 giustiﬁcati motivi, nel calcolo dell’assegno di prima infanzia è computabile una pensione alimentare ipotetica
 per il figlio.
 2
 L’importo della pensione alimentare ammonta al limite di reddito applicabile al primo ﬁglio conformemente
 alla presente legge.
-
 H. Solidarietà in caso di ordine di restituzione
-Art. 37e57) Richiamato l’art. 44 LAF, entrambi i genitori sono solidalmente tenuti alla restituzione, se e nella
+Art. 37e60) Richiamato l’art. 44 LAF, entrambi i genitori sono solidalmente tenuti alla restituzione, se e nella
 misura in cui l’assegno di prima infanzia indebitamente percepito era stato conferito ad una famiglia
 biparentale.
 TITOLO III
@@ -532,29 +538,30 @@ compiuto i diciotto anni.
 3
 L’assegno integrativo e di prima infanzia è versato al beneﬁciario, all’inizio di ogni mese, dalla Cassa
 cantonale per gli assegni familiari.
-B. Pagamento di arretrati e prescrizione del diritto
+B. Pagamento di arretrati e
+prescrizione del diritto
 1
 Art. 39
 Il diritto al pagamento di arretrati, dovuti per l’assegno di base o per l’assegno giovani in
 formazione o giovani invalidi, si estingue cinque anni dopo la ﬁne del mese per il quale la prestazione era
 dovuta.
-2 58)
+2 61)
 ...
 C. …
 Art. 40
 
-...59)
+...62)
 
 D. Obbligo di informare
 1
-Art. 4160)
+Art. 4163)
 Il titolare del diritto o il beneﬁciario sono tenuti ad informare tempestivamente il datore di
 lavoro, rispettivamente la Cassa competente, su ogni cambiamento rilevante per il diritto all’assegno.
 2
 Per l’assegno integrativo e di prima infanzia si applica altresì l’art. 30 Laps.
 E. Obbligo di dare informazioni
 1
-Art. 4261)
+Art. 4264)
 Il titolare del diritto o il beneﬁciario e i loro familiari, i datori di lavoro, le Autorità amministrative
 cantonali e comunali, le Autorità giudiziarie, le Assicurazioni sociali e private sono tenuti a fornire
 gratuitamente tutte le informazioni utili all’accertamento del diritto agli assegni ed al pagamento dei
@@ -570,7 +577,7 @@ dell’applicazione devono mantenere il segreto su quanto apprendono.
 Se non esiste un interesse privato degno di protezione, il Consiglio di Stato può consentire eccezioni
 all’obbligo del segreto.
 3
-Resta riservato l’art. 31 Laps per quanto concerne l’assegno integrativo e di prima infanzia. 62)
+Resta riservato l’art. 31 Laps per quanto concerne l’assegno integrativo e di prima infanzia. 65)
 G. Restituzione e condono
 1
 Art. 44
@@ -583,27 +590,25 @@ La restituzione è condonata da parte della Cassa competente, in tutto od in par
 percepito la prestazione indebita in buona fede e se, tenuto conto delle sue condizioni economiche al
 momento della restituzione, il provvedimento costituirebbe per lui un onere troppo grave.
 4
-Resta riservato l’art. 26 Laps per quanto concerne l’assegno integrativo e di prima infanzia. 63)
+Resta riservato l’art. 26 Laps per quanto concerne l’assegno integrativo e di prima infanzia. 66)
 H. Assegno e pensione alimentare
-Art. 4564) Riservato l’art. 285 cpv. 2 CCS, il genitore che per sentenza o convenzione è tenuto a versare
+
+Art. 4567) Riservato l’art. 285 cpv. 2 CCS, il genitore che per sentenza o convenzione è tenuto a versare
 una pensione alimentare a favore di uno o più ﬁgli deve pagare, se percepito, l’assegno di famiglia in
 aggiunta a detta pensione.
 I. Sicurezza dell’assegno
-
 Art. 46
-forzata.
-
 Il diritto all’assegno non può essere ceduto né costituito in pegno ed è sottratto all’esecuzione
-
+forzata.
 L. Diritto suppletorio
-Art. 4765) Per quanto non previsto dalla legge o dalla Legge sull’armonizzazione e il coordinamento delle
+Art. 4768) Per quanto non previsto dalla legge o dalla Legge sull’armonizzazione e il coordinamento delle
 prestazioni sociali del 5 giugno 2000, sono applicabili le disposizioni della legge federale sull’assicurazione
 per la vecchiaia ed i superstiti e la legislazione sulle prestazioni complementari all’AVS/AI.
 TITOLO IV
 Rimborso della spesa di collocamento del figlio
 A. Definizione e genere collocamento ammesso
 1
-Art. 47a66) È considerata spesa di collocamento del ﬁglio quella che il genitore o i genitori devono
+Art. 47a69) È considerata spesa di collocamento del ﬁglio quella che il genitore o i genitori devono
 sostenere per affidare il figlio alla cura di terzi durante l’esercizio di una attività lucrativa.
 2
 Il collocamento presso terzi è ammesso se il figlio è affidato a:
@@ -612,10 +617,10 @@ un nido dell’infanzia autorizzato e riconosciuto conformemente alla Legge sul 
 delle famiglie e di protezione dei minorenni (Legge per le famiglie);
 b)
 una famiglia diurna riconosciuta ai sensi della Legge sul sostegno alle attività delle famiglie e di
-protezione dei minorenni (Legge per le famiglie).67)
+protezione dei minorenni (Legge per le famiglie).70)
 B. Diritto al rimborso della spesa
 1
-Art. 47b68) Hanno diritto al rimborso della spesa di collocamento:
+Art. 47b71) Hanno diritto al rimborso della spesa di collocamento:
 a) i genitori che beneﬁciano di un assegno integrativo o di prima infanzia e che adempiono le condizioni
 legali ed economiche per ottenere un assegno di prima infanzia;
 b)
@@ -628,14 +633,14 @@ alla scuola dell’infanzia ma al massimo ﬁno all’anno in cui il ﬁglio com
 oggettivamente accedere alla scuola dell’infanzia in precedenza.
 C. Spesa di collocamento rimborsata
 1
-Art. 47c69) La spesa di collocamento rimborsata è deﬁnita dalla Legge sul sostegno alle attività delle
-famiglie e di protezione dei minorenni (Legge per le famiglie).70)
+Art. 47c72) La spesa di collocamento rimborsata è deﬁnita dalla Legge sul sostegno alle attività delle
+famiglie e di protezione dei minorenni (Legge per le famiglie).73)
 2
 Per il calcolo è determinante la situazione economica dei genitori riferita al mese di collocamento del ﬁglio
 presso terzi e per il quale è richiesto il rimborso della relativa spesa.
 D. Procedura
 1
-Art. 47d71) Chi intende chiedere il rimborso della spesa di collocamento del ﬁglio presenta una richiesta
+Art. 47d74) Chi intende chiedere il rimborso della spesa di collocamento del ﬁglio presenta una richiesta
 scritta alla Cassa cantonale per gli assegni familiari.
 2
 La richiesta deve essere corredata da documenti che comprovano:
@@ -647,20 +652,20 @@ Il Regolamento di applicazione definisce i particolari.
 E. Termini per chiedere il rimborso;
 restituzione dei termini
 1
-Art. 47e72) Il rimborso della spesa di collocamento del ﬁglio deve essere richiesto entro un termine di tre
+Art. 47e75) Il rimborso della spesa di collocamento del ﬁglio deve essere richiesto entro un termine di tre
 mesi dall’emissione della relativa fattura di collocamento.
 2
 Una restituzione del termine è accordata qualora l’assicurato, per giustiﬁcati motivi, non ha potuto
 richiedere il rimborso.
-TITOLO V73)
+TITOLO V76)
 Organizzazione
+
 A. Casse per gli assegni familiari
 I. Applicazione dell’ordinamento
 Art. 48
 L’ordinamento degli assegni di famiglia è applicato dalla Cassa cantonale per gli assegni familiari
 (Cassa cantonale) e dalle Casse professionali per gli assegni familiari (Casse professionali) esistenti
 all’entrata in vigore della legge.
-
 II. Cassa cantonale per gli assegni familiari
 1
 Art. 49
@@ -728,15 +733,15 @@ a) il calcolo ed il pagamento degli assegni integrativi e di prima infanzia;
 b) il controllo dell’assoggettamento di tutti i datori di lavoro e le persone che esercitano un’attività lucrativa
 indipendente, sulla base delle proprie aﬃliazioni e di quelle comunicatele dalle altre Casse
 professionali.
-c) il rimborso della spesa di collocamento del figlio. 74)
+c) il rimborso della spesa di collocamento del figlio. 77)
 2
 La Cassa cantonale può demandare alle Casse professionali di compensazione AVS/AI/IPG l’esecuzione
+
 di determinati compiti amministrativi.
 3
 Una volta all’anno almeno, la Cassa cantonale per gli assegni familiari deve richiamare l’attenzione degli
 interessati sulle prestazioni assicurative, le condizioni del diritto e le modalità di richiesta; l’avviso viene fatto
 mediante pubblicazione.
-
 III. Casse professionali per gli assegni familiari
 1
 Art. 55
@@ -756,7 +761,7 @@ concerne il Cantone Ticino:
 a) il numero degli affiliati;
 b) l’importo dei contributi;
 c) l’importo degli assegni;
-d) l’ammontare del Fondo di riserva. 75)
+d) l’ammontare del Fondo di riserva. 78)
 C. Affiliazione alle Casse
 I. Casse cantonali
 1
@@ -778,7 +783,7 @@ fondatrici beneficiano del diritto di opzione.
 2
 Salvo disposizione contraria degli statuti, un membro può dimettersi per la fine dell’anno civile in corso, con
 un preavviso di sei mesi.
-TITOLO VI76)
+TITOLO VI79)
 Finanziamento
 A. Finanziamento dell’assegno di base e per
 giovani in formazione o giovani invalidi
@@ -804,6 +809,7 @@ formazione o giovani invalidi indicizzato, dedotto quello dell’assegno eﬀett
 dei figli degli assicurati della medesima Cassa.
 B. Finanziamento dell’assegno integrativo
 e dell’assegno di prima infanzia
+
 I. Assegno integrativo
 1
 Art. 59
@@ -812,10 +818,7 @@ a)
 tramite le Casse per gli assegni familiari, con l’eccedenza dei contributi del datore di lavoro
 assoggettato, in virtù del blocco dell’indicizzazione dell’assegno di base e per giovani in formazione o
 giovani invalidi (art. 16 e 23);
-
-b)
-
-da un contributo pari allo 0.15% del reddito soggetto all’AVS, ritenuto un limite di esenzione stabilito dal
+b) da un contributo pari allo 0.15% del reddito soggetto all’AVS, ritenuto un limite di esenzione stabilito dal
 Consiglio di Stato, versato da chi esercita un’attività lucrativa indipendente alla competente Cassa per
 gli assegni familiari;
 c) dal Cantone.
@@ -841,7 +844,8 @@ Le Casse per gli assegni familiari ed il Cantone versano al Fondo di compensazio
 conformemente agli art. 59 e 60.
 3
 Il Fondo di compensazione è gestito dalla Cassa cantonale per gli assegni familiari.
-IV. Adeguamento dei parametri di finanziamento
+IV. Adeguamento dei parametri
+di finanziamento
 Art. 62
 Il Consiglio di Stato può adeguare la percentuale di cui all’art. 16 cpv. 3 ﬁno ad un massimo del
 10% se il finanziamento del Cantone supera il 50% dei costi dell’assegno integrativo e di prima infanzia.
@@ -866,10 +870,10 @@ cantonale.
 2
 In caso di fusione con un’altra Cassa professionale o di assorbimento da parte di un’altra Cassa
 professionale, il Fondo di riserva è versato alla nuova Cassa professionale o a quella rimanente.
-D. Finanziamento della spesa di collocamento
-del figlio
-Art. 64a77) La spesa di collocamento del figlio è interamente finanziata dal Cantone.
-TITOLO VII78)
+D. Finanziamento della spesa
+di collocamento del figlio
+Art. 64a80) La spesa di collocamento del figlio è interamente finanziata dal Cantone.
+TITOLO VII81)
 Disposizioni penali
 A. Ammonimento
 1
@@ -877,18 +881,20 @@ Art. 65
 Chi viola le prescrizioni d’ordine o di controllo, in quanto non commetta azione punibile secondo
 l’art. 67, è preventivamente ammonito dalla cassa competente al rispetto delle norme legali.
 2
-Resta riservato l’art. 34 Laps per quanto concerne l’assegno integrativo e di prima infanzia. 79)
+Resta riservato l’art. 34 Laps per quanto concerne l’assegno integrativo e di prima infanzia. 82)
 B. Multe d’ordine
-1
 Art. 66
+
+1
+
 Chi persevera nella violazione d’ordine o di controllo, può essere punito dalla Cassa
+
 competente con una multa fino a cinquecento franchi.
 2
 La procedura è regolata dalle norme della Legge di procedura per le contravvenzioni del 19 dicembre
-1994.80)
+1994.83)
 3
-Resta riservato l’art. 35 Laps per quanto concerne l’assegno integrativo e di prima infanzia. 81)
-
+Resta riservato l’art. 35 Laps per quanto concerne l’assegno integrativo e di prima infanzia. 84)
 C. Contravvenzioni
 1
 Art. 67
@@ -897,20 +903,20 @@ ottenere, per sé o per altri, una prestazione che non gli spetta;
 chi dolosamente si sottrae o tenta di sottrarsi all’obbligo di pagare i contributi;
 chi contravviene all’obbligo di serbare il segreto;
 il datore di lavoro che intenzionalmente o per negligenza non versa gli assegni ai propri dipendenti;
-è punito con la multa fino a diecimila franchi o con l’arresto; è riservata l’azione penale. 82)
+è punito con la multa fino a centomila franchi; è riservata l’azione penale. 85)
 2
-Per l’assegno integrativo e di prima infanzia si applica il Titolo V della Laps. 83)
+Per l’assegno integrativo e di prima infanzia si applica il Titolo V della Laps. 86)
 3
 Le contravvenzioni sono perseguite dal Dipartimento competente; i casi di particolare gravità sono deferiti
-al Ministero pubblico.84)
+al Ministero pubblico.87)
 4
 La procedura è regolata dalle norme della legge di procedura per le contravvenzioni del 19 dicembre
-1994.85)
-TITOLO VIII86)
+1994.88)
+TITOLO VIII89)
 Mezzi di ricorso
 A. Decisioni delle Casse per gli assegni familiari
 1
-Art. 6887)
+Art. 6890)
 Contro le decisioni pronunciate dalle Casse in materia di assegno di base e per giovani in
 formazione e giovani invalidi è data facoltà di ricorso al Tribunale cantonale delle assicurazioni nel termine
 di 30 giorni dalla loro intimazione.
@@ -932,10 +938,10 @@ Contro le decisioni del Consiglio di Stato che revoca il riconoscimento di una c
 professionale, è data facoltà di ricorso al Tribunale cantonale amministrativo nel temine di 15 giorni dalla
 loro intimazione.
 D. Decisione di multa
-Art. 7188)
+Art. 7191)
 Contro le decisioni di multa è data facoltà di ricorso nel termine di 15 giorni al Tribunale
 cantonale amministrativo in virtù della Legge di procedura per le contravvenzioni del 19 dicembre 1994.
-TITOLO IX89)
+TITOLO IX92)
 Disposizioni finali
 A. Competenze e deleghe
 1
@@ -955,6 +961,7 @@ Il diritto previgente si applica alle vertenze sorte prima dell’entrata in vig
 2
 Le Casse professionali ed inter professionali già riconosciute all’entrata in vigore della legge possono
 continuare con le loro attività, anche se non soddisfano le condizioni richieste per il riconoscimento previste
+
 dalla legge.
 D. Abrogazione e modifica di altre leggi
 1
@@ -962,9 +969,6 @@ Art. 75
 L’entrata in vigore della legge abroga la legge sugli assegni familiari ai salariati del 24 settembre
 1959 ed il relativo decreto di applicazione.
 2
-
-2
-
 L’art. 9 cpv. 1 e cpv. 2 della legge sugli assegni familiari ai salariati del 24 settembre 1959 è abrogato con
 effetto 1° gennaio 1997.
 3
@@ -985,7 +989,7 @@ Il Consiglio di Stato ne ﬁssa l’entrata in vigore, ritenuto che la stessa no
 gennaio 1998. Gli art. 16, 58 cpv. 4, 59 cpv. 1 lett. a), 61 e 75 cpv. 2 entrano in vigore il 1° gennaio 1997.
 F. Valutazione legislativa
 1
-Art. 7790)
+Art. 7793)
 La legge viene valutata dal Gran Consiglio entro il 31 dicembre 2006, sulla base di un rapporto
 allestito dal Consiglio di Stato all’indirizzo del Parlamento, che dovrà in particolare contenere:
 a)
@@ -999,14 +1003,10 @@ d) uno studio della possibilità di rendere la legge ugualmente eﬃcace per le 
 meno numerose.
 2
 Il Consiglio di Stato indica ogni anno nel rendiconto l’evoluzione dei costi e del numero dei casi.
-TITOLO X91)
+TITOLO X94)
 Disposizione transitoria
-Finanziamento
-transitorio
-e
-sussidiario
-dell’assegno
-integrativo
+Finanziamento transitorio e
+sussidiario dell’assegno integrativo
 1
 Art. 78
 La Cassa cantonale per gli assegni familiari ed il Cantone garantiscono annualmente in ragione
@@ -1017,20 +1017,25 @@ raggiunge il 5% del rincaro.
 Gli importi di cui al precedente capoverso sono versati al Fondo di compensazione.
 1
 
-Art. 7992)
+Art. 7995)
 Per l’anno 2005, per il calcolo degli importi ove la legge fa riferimento alla legislazione sulle
 prestazioni complementari all’AVS/AI, vengono applicati i limiti previsti dalla legislazione sulle prestazioni
 complementari all’AVS/AI per gli anni 2003 e 2004.
 2
 Per l’anno 2006, per il calcolo degli importi ove la legge fa riferimento alla legislazione sulle prestazioni
 complementari all’AVS/AI, vengono applicati i limiti previsti dalla legislazione sulle prestazioni
-complementari all’AVS/AI per gli anni 2003 e 2004.93)
+complementari all’AVS/AI per gli anni 2003 e 2004.
+3
+Per l’anno 2007, per il calcolo degli importi ove la legge fa riferimento alla legislazione sulle prestazioni
+complementari all’AVS/AI, vengono applicati i limiti previsti dalla legislazione sulle prestazioni
+complementari all’AVS/AI per gli anni 2003 e 2004.
 
 IL CONSIGLIO Dl STATO, visto l’art. 76 della legge che precede,
 o r d i n a :
 la legge sugli assegni di famiglia dell’11 giugno 1996 è pubblicata nel Bollettino uﬃciale delle leggi e degli
 atti esecutivi.
 Gli articoli 16, da 48 a 53, 55, 58 cpv. 4, 59 cpv. 1 lett. a), 61, 64, 72, 74 cpv. 2, 75 cpv. 2 e 76 entrano in
+
 vigore al 1° gennaio 1997.
 Gli articoli 1 cpv. 1, 1 cpv. 2 lett. c) e d), da 2 a 5, da 24 a 37, 38 cpv. 3, 39 cpv. 2, da 40 a 47, 54 cpv. 1 lett.
 a), 59 cpv. 1 lett. c), 59 cpv. 2, 60, 68 (limitatamente all’assegno integrativo e di prima infanzia) e da 77 a 78
@@ -1105,39 +1110,39 @@ Cpv. modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
 
 16)
 
-Art. introdotto dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
+Lett. modificata dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 580.
 
 17)
 
-Art. modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
+Art. introdotto dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
 
 18)
 
-Nota marginale modificata dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
+Art. modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
 
 19)
 
-Cpv. modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
+Nota marginale modificata dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
 
 20)
 
-Nota marginale modificata dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
+Cpv. modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
 
 21)
 
-Art. modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
+Nota marginale modificata dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
 
 22)
 
-Nota marginale modificata dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
+Art. modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
 
 23)
 
-Art. modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
+Nota marginale modificata dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
 
 24)
 
-Art. introdotto dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
+Art. modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
 
 25)
 
@@ -1145,58 +1150,58 @@ Art. introdotto dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
 
 26)
 
-Nota marginale modificata dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
+Art. introdotto dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
 
 27)
 
-Art. modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
+Nota marginale modificata dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
 
 28)
 
-Lett. modificata dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 496.
+Art. modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
 
 29)
 
-Lett. modificata dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
+Lett. modificata dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 496.
 
 30)
 
-Cpv. modificato dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 496.
+Lett. modificata dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
 
 31)
 
-Cpv. abrogato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
+Cpv. modificato dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 496.
 
 32)
 
-Art. introdotto dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 496.
+Cpv. abrogato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
 
 33)
+
+Art. introdotto dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 496.
+
+34)
 Art. modiﬁcato dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 489 e dalla L 5.6.2000 in
 vigore dal 1.2.2003 - BU 2003, 24.
-34)
-
-Nota marginale modificata dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
-
 35)
 
-Art. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
+Lett. modificata dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 580.
 
 36)
 
-Art. abrogati dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
+Nota marginale modificata dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
 
 37)
 
-Art. abrogati dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
+Art. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
 
 38)
 
-Art. introdotto dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 496.
+Art. abrogati dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
 
 39)
 
-Art. introdotto dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 496.
+Art. abrogati dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
 
 40)
 
@@ -1212,52 +1217,52 @@ Art. introdotto dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 496.
 
 43)
 
-Art. modificato dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 496.
+Art. introdotto dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 496.
 
 44)
 
-Cpv. modificato dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 496.
-
-45)
-Nota marginale modiﬁcata dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 489 e dalla L
-5.6.2000 in vigore dal 1.2.2003 - BU 2003, 24.
-46)
-Art. modiﬁcato dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 489 e dalla L 5.6.2000 in
-vigore dal 1.2.2003 - BU 2003, 24.
-47)
-
 Art. introdotto dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 496.
 
+45)
+
+Art. modificato dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 496.
+
+46)
+
+Cpv. modificato dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 496.
+
+47)
+Nota marginale modiﬁcata dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 489 e dalla L
+5.6.2000 in vigore dal 1.2.2003 - BU 2003, 24.
 48)
 Art. modiﬁcato dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 489 e dalla L 5.6.2000 in
 vigore dal 1.2.2003 - BU 2003, 24.
 49)
 
-Nota marginale modificata dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
+Art. introdotto dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 496.
 
 50)
-
-Art. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
-
+Art. modiﬁcato dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 489 e dalla L 5.6.2000 in
+vigore dal 1.2.2003 - BU 2003, 24.
 51)
 
-Art. abrogati dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
+Lett. modificata dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 580.
 
 52)
 
-Art. abrogati dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
+Nota marginale modificata dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
 
 53)
 
-Art. introdotto dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 496.
+Art. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
 
 54)
 
-Art. introdotto dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 496.
+Art. abrogati dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
 
 55)
 
-Art. introdotto dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 496.
+Art. abrogati dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
 
 56)
 
@@ -1269,46 +1274,48 @@ Art. introdotto dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 496.
 
 58)
 
-Cpv. abrogato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
+Art. introdotto dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 496.
 
 59)
 
-Art. abrogato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
+Art. introdotto dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 496.
 
 60)
 
-Art. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
+Art. introdotto dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2002, 496.
 
 61)
 
-Art. modificato dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2003, 32.
+Cpv. abrogato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
 
 62)
 
-Cpv. introdotto dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
+Art. abrogato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
 
 63)
 
-Cpv. introdotto dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
+Art. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
 
 64)
 
-Art. modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
+Art. modificato dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2003, 32.
 
 65)
 
-Art. modificato dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2003, 32.
+Cpv. introdotto dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
 
 66)
-Art. introdotto dalla L 26.6.2002; in vigore dal 1.1.2006 - BU 2005, 457; precedente
-pubblicazione: BU 2002, 496.
+
+Cpv. introdotto dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
+
 67)
 
-Cpv. modificato dalla L 9.5.2006; in vigore dal 14.7.2006 - BU 2006, 260.
+Art. modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
 
 68)
-Art. introdotto dalla L 26.6.2002; in vigore dal 1.1.2006 - BU 2005, 457; precedente
-pubblicazione: BU 2002, 496.
+
+Art. modificato dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2003, 32.
+
 69)
 Art. introdotto dalla L 26.6.2002; in vigore dal 1.1.2006 - BU 2005, 457; precedente
 pubblicazione: BU 2002, 496.
@@ -1324,65 +1331,62 @@ Art. introdotto dalla L 26.6.2002; in vigore dal 1.1.2006 - BU 2005, 457; preced
 pubblicazione: BU 2002, 496.
 73)
 
-Numero del titolo modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
+Cpv. modificato dalla L 9.5.2006; in vigore dal 14.7.2006 - BU 2006, 260.
 
 74)
-Lett. introdotta dalla L 26.6.2002; in vigore dal 1.1.2006 - BU 2005, 457; precedente
+Art. introdotto dalla L 26.6.2002; in vigore dal 1.1.2006 - BU 2005, 457; precedente
 pubblicazione: BU 2002, 496.
 75)
-
-Lett. introdotta dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
-
+Art. introdotto dalla L 26.6.2002; in vigore dal 1.1.2006 - BU 2005, 457; precedente
+pubblicazione: BU 2002, 496.
 76)
 
 Numero del titolo modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
 
 77)
-Art. introdotto dalla L 26.6.2002; in vigore dal 1.1.2006 - BU 2005, 457; precedente
+Lett. introdotta dalla L 26.6.2002; in vigore dal 1.1.2006 - BU 2005, 457; precedente
 pubblicazione: BU 2002, 496.
 78)
 
-Numero del titolo modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
+Lett. introdotta dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
 
 79)
 
-Cpv. introdotto dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
+Numero del titolo modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
 
 80)
-
-Cpv. introdotto dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
-
+Art. introdotto dalla L 26.6.2002; in vigore dal 1.1.2006 - BU 2005, 457; precedente
+pubblicazione: BU 2002, 496.
 81)
-
-Cpv. introdotto dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
-
-82)
-
-Cpv. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
-
-83)
-
-Cpv. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
-
-84)
-
-Cpv. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
-
-85)
-
-Cpv. introdotto dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2003, 32.
-
-86)
 
 Numero del titolo modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
 
+82)
+
+Cpv. introdotto dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
+
+83)
+
+Cpv. introdotto dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
+
+84)
+
+Cpv. introdotto dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
+
+85)
+Cpv. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 18; precedente modiﬁca:
+BU 2003, 24.
+86)
+
+Cpv. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
+
 87)
 
-Art. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
+Cpv. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
 
 88)
 
-Art. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
+Cpv. introdotto dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2003, 32.
 
 89)
 
@@ -1390,16 +1394,24 @@ Numero del titolo modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002
 
 90)
 
-Art. modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
+Art. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
 
 91)
 
-Numero del titolo modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
+Art. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
 
 92)
 
-Art. introdotto dal DL 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 56.
+Numero del titolo modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
 
 93)
 
-Cpv. introdotto dalla L 12.12.2005 - BU 2006, 42.
+Art. modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
+
+94)
+
+Numero del titolo modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
+
+95)
+Art. modiﬁcato dalla L 13.12.2006; in vigore dal 1.1.2007 - BU 2007, 49; precedenti modiﬁche:
+BU 2005, 56; BU 2006, 42.
