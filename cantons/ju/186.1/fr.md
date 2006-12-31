@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "186.1"
 title: "Décret concernant les indemnités journalières et de déplacement dans l’administration de la justice et des tribunaux"
 lang: "fr"
-version: "1984-01-01"
-source: "https://www.lexfind.ch/tolv/50393/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50396/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9523"
 format: "pdf"
 ---
@@ -19,134 +19,129 @@ du 7 mai 1981
 Le Parlement de la République et Canton du Jura,
 vu l'article 35 de la loi du 26 octobre 1978 sur le statut des magistrats et
 fonctionnaires de la République et Canton du Jura1),
+vu l'article 59, alinéa 2, de la loi d'organisation judiciaire du 23 février
+20002),6)
 arrête :
-
-SECTION 1 : Juges non permanents du Tribunal cantonal
+SECTION 1 : Juges non permanents et juges suppléants du
+Tribunal cantonal7)
 Activité
-indépendante
+professionnelle
+non rétribuée par
+l’Etat
 a) audience
 
-Article premier Les juges non permanents, ainsi que les assesseurs à
-la Cour administrative, qui exercent une activité professionnelle non
-rétribuée par l'Etat (activité indépendante), ont droit aux indemnités
-suivantes :
-a) 170 francs pour une audience d'une journée mais de cinq heures au
+Article premier8) Les juges non permanents et les juges suppléants, qui
+exercent une activité professionnelle non rétribuée par l’Etat, ont droit
+aux indemnités suivantes :
+
+b) autres
+activités
+
+Art. 28) Les juges ont droit à une indemnité de 70 francs par heure de
+travail dans les cas suivants :
+
+a) 400 francs pour une audience d’une journée mais de cinq heures au
 moins;
-b) 100 francs pour une audience d'une demi-journée mais de trois
+b) 250 francs pour une audience d’une demi-journée mais de trois
 heures au moins;
-c) 30 francs par heure d'audience lorsque celle-ci est d'une durée
+c) 70 francs par heure d’audience lorsque celle-ci est d’une durée
 inférieure à trois heures.
 
-b) autres affaires
-
-Art. 2 Les juges ont droit à une indemnité de 30 francs par heure de
-travail dans les cas suivants :
 a) travail de préparation des audiences;
 b) affaires qui se traitent par voie de circulation;
 c) affaires dans lesquelles un juge procède seul à certains actes de
 procédure.
-
 Activité
-dépendante
+professionnelle
+rétribuée par
+l'Etat
 a) audience
 
-Art. 3 1 Les juges non permanents, ainsi que les assesseurs à la Cour
-administrative, qui exercent une activité professionnelle rétribuée par
-l'Etat (activité dépendante), ont droit aux indemnités suivantes :
-a) 80 francs pour une audience d'une journée mais de cinq heures au
+Art. 38) 1 Les juges non permanents et les juges suppléants, qui
+exercent une activité professionnelle rétribuée par l’Etat, ont droit aux
+indemnités suivantes :
+a) 140 francs pour une audience d'une journée mais de cinq heures au
+
 moins;
-b) 50 francs pour une audience d'une demi-journée mais de trois heures
-au moins;
-c) 15 francs par heure d'audience lorsque celle-ci est d'une durée
-inférieure à trois heures.
 
 1
 
 186.1
-
-b) autres affaires
+b) 85 francs pour une audience d'une demi-journée mais de trois heures
+au moins;
+c) 25 francs par heure d'audience lorsque celle-ci est d'une durée
+inférieure à trois heures.
+b) autres
+activités
 
 2
 
-Pour le traitement des affaires mentionnées à l'article 2, l'indemnité est
-de 15 francs par heure de travail.
-SECTION 2 : Chambre des avocats, Chambre des notaires,
-commission des examens d'avocat, commission des
-examens de notaire
+Pour les activités mentionnées à l'article 2, l'indemnité est de 25 francs
+par heure de travail.
+SECTION 1BIS : Juges extraordinaires9)
 
-Chambres
+Fixation de
+l'indemnité
 
-Art. 4 1 Le président, les membres, suppléants et secrétaires de la
-Chambre des avocats et de la Chambre des notaires touchent de l'Etat,
-pour les séances, le même jeton que les députés au Parlement.
+1
+Art. 3a10)
+Les juges extraordinaires qui exercent une activité
+professionnelle non rétribuée par l’Etat sont indemnisés, prorata
+temporis, sur la base du traitement octroyé aux magistrats du tribunal
+dans lequel ils sont engagés.
 2
 
-L'article 2 est applicable par analogie pour les affaires traitées selon la
-procédure décrite par cette disposition.
+Les juges extraordinaires qui exercent une activité professionnelle
+rétribuée par l’Etat ont droit à une indemnité calculée, prorata temporis,
+sur la base de la différence entre leur traitement et celui des magistrats
+du tribunal dans lequel ils sont engagés.
+SECTION 2 : Conseil de surveillance de la magistrature, Chambre
+des avocats, Chambre des notaires, commission des
+examens d'avocat, commission des examens de
+notaire7)
+Conseil et
+Chambres8)
+
+Art. 48) 1 Le président, les membres, suppléants et secrétaires du
+Conseil de surveillance de la magistrature, de la Chambre des avocats et
+de la Chambre des notaires sont indemnisés, selon leur statut,
+conformément aux dispositions de la section 1.
+2
+
+L’article 3, alinéa 2, de l’arrêté du 23 novembre 1989 fixant le traitement
+des membres du Gouvernement11) est applicable par analogie aux
+membres du Gouvernement qui siègent dans les organes mentionnés à
+l’alinéa 1.
 Commissions
 
 Art. 5 Les membres de la commission des examens d'avocat et de la
 commission des examens de notaire sont indemnisés, selon leur statut,
 conformément aux dispositions de la section 1.
-SECTION 3 : Tribunal des mineurs et tribunaux de district
-
-Activité
-indépendante
-
-Art. 6 Les assesseurs et suppléants du Tribunal des mineurs ainsi que
-les juges et suppléants des tribunaux de district qui exercent une activité
-indépendante ont droit aux indemnités suivantes :
-a) 120 francs pour une audience d'une journée mais de cinq heures au
-moins;
-b) 70 francs pour une audience d'une demi-journée mais de trois heures
-au moins;
-c) 20 francs par heure d'audience lorsque celle-ci est d'une durée
-inférieure à trois heures.
-
-Activité
-dépendante
-
-Art. 7 Les assesseurs et suppléants du Tribunal des mineurs ainsi que
-les juges et suppléants des tribunaux de district qui exercent une activité
-dépendante au service de l'Etat ont droit aux indemnités suivantes :
-a) 60 francs pour une audience d'une journée mais de cinq heures au
-moins;
-b) 35 francs pour une audience d'une demi-journée mais de trois heures
-au moins;
-c) 10 francs par heure d'audience lorsque celle-ci est d'une durée
-inférieure à trois heures.
-
-Assistant
-judiciaire
-
-Art. 8
-L'assistant judiciaire2) est indemnisé, selon son statut,
-conformément aux articles 6 et 7 du présent décret.
 
 2
 
 186.1
 
-Etude de
+SECTION 3 : Assesseurs7)
+Montant de
+l'indemnité
+a) audience
+
+Art. 68) Les assesseurs ont droit aux indemnités suivantes :
+a) 240 francs pour une audience d’une journée mais de cinq heures au
+moins;
+b) 140 francs pour une audience d’une demi-journée mais de trois
+heures au moins;
+c) 40 francs par heure d’audience lorsque celle-ci est d’une durée
+inférieure à trois heures.
+Art. 7 et 812)
+
+b) étude des
 dossiers
 
-Art. 9 Les assesseurs, les suppléants et l'assistant judiciaire du Tribunal
-des mineurs ont droit, pour l'étude des dossiers, par heure de travail, à
-une indemnité de :
-a) 20 francs s'ils exercent une activité indépendante;
-b) 10 francs s'ils exercent une activité dépendante au service de l'Etat.
-
-Vice-présidents
-des tribunaux
-des baux à loyer
-et à ferme et des
-conseils de
-prud'hommes
-
-Art. 9a3) Les vice-présidents des tribunaux des baux à loyer et à ferme et
-des conseils de prud'hommes ont droit aux mêmes indemnités que les
-juges non permanents du Tribunal cantonal, selon la section 1 du
-présent décret.
+Art. 98) Pour l’étude des dossiers, les assesseurs ont droit à une
+indemnité de 40 francs par heure de travail.
+Art. 9a12)
 SECTION 4 : Dispositions communes
 
 Calcul des
@@ -158,13 +153,13 @@ Déplacements
 
 Art. 11 1 Les personnes mentionnées dans le présent décret, ainsi que
 les remplaçants des magistrats et fonctionnaires judiciaires, ont droit à
-une indemnité kilométrique de 50 centimes pour les frais effectifs de
-déplacement provoqués par l'exercice de leur activité judiciaire.
+l'indemnité kilométrique fixée à l'article 6, alinéa 2, de l'ordonnance du 21
+mai 1991 concernant le remboursement des dépenses des magistrats,
+fonctionnaires et employés de la République et Canton du Jura13).8)
 2
 
 L'indemnité est calculée pour le trajet aller et retour par le chemin le
 plus court.
-
 3
 
 Estimation du
@@ -176,6 +171,11 @@ Art. 12 1 Dans les cas prévus à l'article 2, lettres a et b, du présent
 décret, le travail du co-rapporteur représente en principe les deux tiers
 du temps de travail du rapporteur et celui d'un assesseur un tiers de ce
 temps.
+
+3
+
+186.1
+
 2
 
 Pour le surplus, l'estimation du temps de travail est du ressort du
@@ -188,10 +188,6 @@ Art. 13 Au cas où les traitements seraient augmentés ou réduits après
 l'entrée en vigueur du présent décret, le Département de la Justice et de
 l'Intérieur, d'entente avec la Trésorerie générale, est autorisé à adapter
 les taux de ce décret à la situation nouvelle.
-
-3
-
-186.1
 
 Abrogation du
 droit en vigueur
@@ -218,14 +214,42 @@ Le secrétaire : Jean-Claude Montavon
 1)
 2)
 3)
+
 4)
 5)
 
 RSJU 173.11
-Art. 17 de la loi sur le Tribunal des mineurs (RSJU 182.51)
-Introduit par le ch. l du décret du 15 décembre 1983 en vigueur depuis le 1er janvier
+RSJU 181.1
+Introduit par le ch. l du décret du 15 décembre 1983, en vigueur depuis le 1er janvier
 1984
 RSJU 188.211
 1er juillet 1981
 
 4
+
+186.1
+6)
+
+Introduit dans le préambule par le ch. l du décret du 20 septembre 2006, en vigueur
+depuis le 1er janvier 2007
+7)
+Nouvelle teneur du titre selon le ch. l du décret du 20 septembre 2006, en vigueur
+depuis le 1er janvier 2007
+8)
+Nouvelle teneur selon le ch. l du décret du 20 septembre 2006, en vigueur depuis le
+1er janvier 2007
+9)
+Titre introduit par le ch. l du décret du 20 septembre 2006, en vigueur depuis le 1er
+janvier 2007
+10)
+Introduit par le ch. l du décret du 20 septembre 2006, en vigueur depuis le 1er janvier
+2007
+11)
+RSJU 173.411.1
+12)
+Abrogé(s) par le ch. l du décret du 20 septembre 2006, en vigueur depuis le 1er
+janvier 2007
+13)
+RSJU 173.461
+
+5
