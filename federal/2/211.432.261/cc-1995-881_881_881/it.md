@@ -4,8 +4,8 @@ sr: "211.432.261"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/881_881_881"
 title: "Ordinanza del 16 novembre 1994 concernente la patente federale d'ingegnere geometra"
 lang: "it"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/881_881_881/20050301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-881_881_881-20050301-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/881_881_881/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-881_881_881-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ d’ingegnere geometra
 
 211.432.261
 
-del 16 novembre 1994 (Stato 1° marzo 2005)
+del 16 novembre 1994 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 950 capoverso 2 del Codice civile1,
@@ -52,9 +52,18 @@ Esame teorico
 
 La prova della formazione teorica è fornita dal superamento di un esame di livello
 universitario nelle materie seguenti:
-1. matematica
-2. geometria
-3. fisica
+1.
+
+matematica
+
+2.
+
+geometria
+
+3.
+
+fisica
+
 RU 1995 881
 1
 RS 210
@@ -65,14 +74,32 @@ Nuovo testo giusta il n. I dell’O del 13 ago. 1997 (RU 1997 1678).
 
 211.432.261
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
 
-4. informatica
-5. sistemi d’informazione del territorio
-6. teoria degli errori e calcoli di compensazione
-7. tecnica di misura geodetica
-8. fotogrammetria
-9. geodesia e misurazione del territorio nazionale
+4.
+
+informatica
+
+5.
+
+sistemi d’informazione del territorio
+
+6.
+
+teoria degli errori e calcoli di compensazione
+
+7.
+
+tecnica di misura geodetica
+
+8.
+
+fotogrammetria
+
+9.
+
+geodesia e misurazione del territorio nazionale
+
 10. misurazione ufficiale della Svizzera
 11. miglioramenti fondiari e pianificazione del territorio
 12. diritto svizzero
@@ -104,9 +131,9 @@ Art. 5
 
 Riconoscimento degli esami dei PF
 
-1 Gli esami dei PF (esami propedeutici e di diploma) nonché di altre prove sostenute in
+1 Gli esami dei PF (esami propedeutici e di diploma) nonché di altre prove sostenute
 
-un PF sono considerati esami teorici nel senso degli articoli 3 e 4 nella relativa
+in un PF sono considerati esami teorici nel senso degli articoli 3 e 4 nella relativa
 materia.
 2 La Commissione determina in una tavola comparativa quali materie d’esame e altri
 
@@ -124,7 +151,7 @@ essere di almeno 4,0.
 
 Nuovo testo del per. giusta il n. I dell’O del 16 feb. 2005 (RU 2005 1095).
 
-Patente federale d'ingegnere geometra
+Patente federale d’ingegnere geometra
 
 211.432.261
 
@@ -177,29 +204,30 @@ Iscrizione
 
 a.
 
+4
+
 il diploma e i certificati di tutti gli esami propedeutici, esami finali o altri
 esami di un PF, oppure
 
-b.5 il diploma rispettivamente i certificati di studio delle scuole universitarie
-professionali; oppure
-c.
-4
-5
-
-il diploma e tutti i certificati di un’altra scuola universitaria e
-Nuovo testo giusta il n. I dell’O del 13 ago. 1997 (RU 1997 1678).
 Nuovo testo giusta il n. I dell’O del 13 ago. 1997 (RU 1997 1678).
 
 3
 
 211.432.261
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
+
+b.5 il diploma rispettivamente i certificati di studio delle scuole universitarie
+professionali; oppure
+c.
+
+il diploma e tutti i certificati di un’altra scuola universitaria e
 
 d.6 se del caso, il certificato svizzero di maturità liceale.
-3 La persona che, conformemente all’articolo 5 capoverso 3, intende ottenere il riconoscimento di una parte soltanto degli esami sostenuti in un PF deve farne domanda
-per scritto al momento dell’iscrizione.
+3 La persona che, conformemente all’articolo 5 capoverso 3, intende ottenere il rico-
 
+noscimento di una parte soltanto degli esami sostenuti in un PF deve farne domanda
+per scritto al momento dell’iscrizione.
 Art. 10
 
 Ammissione
@@ -226,7 +254,6 @@ Ripetizione
 volta in ogni materia.
 2 Le dispense dall’esame restano valide in occasione della ripetizione.
 3 Gli esami riconosciuti dei PF sono di nuovo presi in considerazione in occasione
-
 della ripetizione.
 4 La ripetizione si limita alle materie in cui non è stata raggiunta la nota di 4,0.
 
@@ -241,6 +268,20 @@ non può superare l’importo di 1800 franchi
 
 Il segretariato della Commissione è competente per l’incasso.
 
+5
+6
+7
+
+4
+
+Nuovo testo giusta il n. I dell’O del 13 ago. 1997 (RU 1997 1678).
+Nuovo testo giusta il n. I dell’O del 13 ago. 1997 (RU 1997 1678).
+Nuovo testo giusta il n. I dell’O del 16 feb. 2005 (RU 2005 1095).
+
+Patente federale d’ingegnere geometra
+
+211.432.261
+
 Sezione 4: Esame di patente
 Art. 14
 
@@ -251,19 +292,7 @@ Svolgimento
 periti.
 2 L’esame di patente avviene almeno una volta l’anno. La Commissione fissa la data.
 
-6
-7
-
-4
-
-Nuovo testo giusta il n. I dell’O del 13 ago. 1997 (RU 1997 1678).
-Nuovo testo giusta il n. I dell’O del 16 feb. 2005 (RU 2005 1095).
-
-Patente federale d'ingegnere geometra
-
 Art. 15
-
-211.432.261
 
 Contenuto
 
@@ -297,9 +326,8 @@ Condizioni
 conclusione della formazione teorica preparatoria. Il termine decorre a partire dalla
 conclusione di almeno dieci delle tredici materie ai sensi dell’articolo 3.
 2 L’attività professionale esercitata durante l’anno e mezzo prima dell’esame di
-patente deve vertere essenzialmente sui quattro cicli d’argomenti secondo l’articolo
-15 capoverso 2. La Commissione decide in merito all’ammissione sulla base dei dati
-forniti nei documenti d’iscrizione.
+patente deve vertere essenzialmente sui quattro cicli d’argomenti secondo l’articolo 15 capoverso 2. La Commissione decide in merito all’ammissione sulla base dei
+dati forniti nei documenti d’iscrizione.
 3 La Commissione può abbreviare o condonare il termine secondo il capoverso 1 se
 
 viene dimostrata un’attività professionale ritenuta sufficiente nei quattro cicli
@@ -316,6 +344,8 @@ Iscrizione
 1 L’iscrizione avviene per scritto alla Direzione federale delle misurazioni catastali.
 2 All’iscrizione devono essere allegati:
 
+8
+
 a.
 
 il curriculum vitae, con indicazioni sull’attività professionale e
@@ -324,23 +354,20 @@ b.
 
 la prova della formazione teorica preparatoria.
 
-Art. 19
-
-Ammissione
-
-La Commissione decide l’ammissione all’esame di patente. Essa convoca le persone
-ammesse all’esame.
-
-8
-
 Nuovo testo giusta il n. I dell’O del 13 ago. 1997 (RU 1997 1678).
 
 5
 
 211.432.261
-Art. 20
+Art. 19
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
+
+Ammissione
+
+La Commissione decide l’ammissione all’esame di patente. Essa convoca le persone
+ammesse all’esame.
+Art. 20
 
 Ritiro
 
@@ -355,10 +382,12 @@ Art. 21
 
 Impedimento o assenza
 
-1 La Direzione federale delle misurazioni catastali dev’essere immediatamente av-
+1 La
 
-vertita in caso d’impedimento per causa di malattia o incidente o per altri motivi gravi
-intervenuti prima o durante l’esame.
+Direzione federale delle misurazioni catastali dev’essere immediatamente
+avvertita in caso d’impedimento per causa di malattia o incidente o per altri motivi
+gravi intervenuti prima o durante l’esame.
+
 2 Il presidente della Commissione decide se è dato un motivo o se l’esame può essere
 
 eventualmente continuato. La Commissione decide in quale misura occorra tenere
@@ -375,14 +404,14 @@ Risultati
 rilevano per ogni ciclo d’argomenti se l’esame è superato o meno. L’esame è superato
 se lo è stato in ognuno dei quattro cicli d’argomenti.
 2 La Commissione comunica per scritto i risultati alle persone esaminate. Se l’esame
-
 non è stato superato, la Commissione motiva la decisione per scritto.
+
 Art. 23
 
 Disonestà
 
-Se l’ammissione all’esame di patente è stata conseguita con indicazioni false o incomplete o se nell’esame sono stati usati mezzi vietati, la Commissione può dichiarare
-l’esame non superato.
+Se l’ammissione all’esame di patente è stata conseguita con indicazioni false o
+incomplete o se nell’esame sono stati usati mezzi vietati, la Commissione può dichiarare l’esame non superato.
 Art. 24
 
 Ripetizione
@@ -390,7 +419,13 @@ Ripetizione
 1 L’esame di patente può essere ripetuto una volta.
 2 La ripetizione è limitata ai cicli d’argomenti non superati.
 
+6
+
+Patente federale d’ingegnere geometra
+
 Art. 259
+
+211.432.261
 
 Tassa d’esame
 
@@ -398,16 +433,6 @@ Tassa d’esame
 2 La tassa d’esame dev’essere versata entro il termine di 30 giorni dalla fatturazione.
 
 Il segretariato della Commissione è competente per l’incasso.
-
-9
-
-6
-
-Nuovo testo giusta il n. I dell’O del 16 feb. 2005 (RU 2005 1095).
-
-Patente federale d'ingegnere geometra
-
-211.432.261
 
 Sezione 5: Patente
 Art. 26
@@ -447,13 +472,27 @@ fessori dei PF e gli ingegneri geometri patentati.
 2 La Commissione delibera validamente se sono presenti almeno cinque membri. Il
 
 presidente partecipa alle votazioni; in caso di parità, il suo voto è determinante.
-3 La Commissione invita la persona responsabile della Direzione federale delle mi-
+3 La
 
-surazioni catastali a ogni seduta e le comunica l’ordine del giorno.
+Commissione invita la persona responsabile della Direzione federale delle
+misurazioni catastali a ogni seduta e le comunica l’ordine del giorno.
+
 4 L’indennità per i membri della Commissione e per i periti è retta dall’ordinanza del
 
 1° ottobre 197310 sulle indennità ai membri delle commissioni, ai periti e agli incaricati.
+9
+10
+
+Nuovo testo giusta il n. I dell’O del 16 feb. 2005 (RU 2005 1095).
+[RU 1973 1559, 1989 50, 1996 518 art. 72 n. 2. RU 1996 1651 art. 21 lett. b]. Vedi ora
+l’O del 3 giu. 1996 sulle commissioni (RS 172.31).
+
+7
+
+211.432.261
 Art. 29
+
+Disposizioni di complemento e d’applicazione del CC
 
 Autorità di vigilanza
 
@@ -464,17 +503,7 @@ sione designa il vicepresidente.
 3 Ogni anno la Commissione rimette all’autorità di vigilanza un rapporto sulla propria
 
 attività.
-10
-
-[RU 1973 1559, 1989 50; RS 172.056.11 art. 72 n. 2. RS 172.31 art. 21 lett. b]. Vedi ora l’O
-del 3 giu. 1996 sulle commissioni (RS 172.31).
-
-7
-
-211.432.261
 Art. 30
-
-Disposizioni di complemento e d'applicazione del CC
 
 Segretariato
 
@@ -505,14 +534,8 @@ e.
 
 le patenti revocate.
 
-Sezione 7: Ricorsi
+Sezione 7:11 ...
 Art. 31
-1 Contro le decisioni della Commissione è dato ricorso entro trenta giorni al Dipar-
-
-timento.
-2 La procedura ricorsuale è retta dalle disposizioni generali dell’organizzazione giu-
-
-diziaria federale.
 
 Sezione 8: Disposizioni finali
 Art. 32
@@ -520,42 +543,41 @@ Art. 32
 Diritto previgente: abrogazione
 
 Sono abrogati:
-a.
 
-l’ordinanza del 12 dicembre 198311 concernente la patente federale d’ingegnere geometra;
-
-b.
-
-l’ordinanza del DFGP del 22 giugno 198412 concernente le discipline e le
-materie d’esame per la patente d’ingegnere geometra.
-
-Art. 3313
-
-Disposizioni transitorie
-
-1 La formazione teorica secondo l’ordinanza del 12 dicembre 198314 concernente la
-
-patente federale d’ingegnere geometra, conclusa prima dell’entrata in vigore della
-modifica del 13 agosto 199715 della presente ordinanza, è riconosciuta come formazione teorica ai sensi dell’articolo 2 lettera b durante cinque anni a partire
-dall’entrata in vigore della presente modifica.
 11
+
 12
 13
-14
-15
 
 8
 
+a.
+
+l’ordinanza del 12 dicembre 198312 concernente la patente federale d’ingegnere geometra;
+
+b.
+
+l’ordinanza del DFGP del 22 giugno 198413 concernente le discipline e le
+materie d’esame per la patente d’ingegnere geometra.
+
+Abrogata dal n. II 20 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
 [RU 1984 4, 1988 1712]
 [RU 1984 818, 1990 1286]
-Nuovo testo giusta il n. I dell’O del 13 ago. 1997 (RU 1997 1678).
-[RU 1984 4, 1988 1712]
-1° set. 1997
 
-Patente federale d'ingegnere geometra
+Patente federale d’ingegnere geometra
+
+Art. 3314
 
 211.432.261
 
+Disposizioni transitorie
+
+1 La formazione teorica secondo l’ordinanza del 12 dicembre 198315 concernente la
+
+patente federale d’ingegnere geometra, conclusa prima dell’entrata in vigore della
+modifica del 13 agosto 199716 della presente ordinanza, è riconosciuta come formazione teorica ai sensi dell’articolo 2 lettera b durante cinque anni a partire dall’entrata in vigore della presente modifica.
 2 In caso di modifiche della tavola comparativa secondo l’articolo 5 capoverso 2
 
 risultanti da cambiamenti dei piani di studio dei PF si applicano, per analogia, le
@@ -569,10 +591,18 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
+14
+15
+16
+
+Nuovo testo giusta il n. I dell’O del 13 ago. 1997 (RU 1997 1678).
+[RU 1984 4, 1988 1712]
+1° set. 1997
+
 9
 
 211.432.261
 
 10
 
-Disposizioni di complemento e d'applicazione del CC
+Disposizioni di complemento e d’applicazione del CC
