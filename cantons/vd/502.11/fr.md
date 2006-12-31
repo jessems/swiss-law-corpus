@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "502.11"
 title: "LOI sur les armes, les accessoires d'armes, les munitions et les substances explosibles"
 lang: "fr"
-version: "2000-11-17"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e68375d2-231b-42a8-b94f-c98e01ea4351/html"
+version: "2007-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ee079ae5-7a2b-4782-885f-0fd2ae694dfa/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18770"
 format: "portal-html"
 ---
@@ -203,7 +203,7 @@ décrète
 
 ###### Art. 26 Dispositions pénales[^11]
 
-<sup>1</sup> Les contraventions à la présente législation sont punies des arrêts ou de l'amende.
+<sup>1</sup> Les contraventions à la présente législation sont punies de l'amende.
 
 <sup>2</sup> La loi sur les contraventions[^12] est applicable.
 
