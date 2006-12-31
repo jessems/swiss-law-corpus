@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "815.200"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 lang: "it"
-version: "2005-11-01"
-source: "https://www.lexfind.ch/tolv/41517/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/41521/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7922"
 format: "pdf"
 ---
@@ -23,9 +23,7 @@ Competenza del Cantone
 Organi esecutivi
 1. Dipartimento, Ufficio
 
-1 Il Dipartimento competente è il Dipartimento dell'educazione della cultura e della protezione dell'ambiente
-
-(Dipartimento).
+1 Il Dipartimento competente è il Dipartimento dell'educazione, cultura e protezione dell'ambiente (Dipartimento).
 2 L'Ufficio cantonale preposto alla protezione delle acque è l'Ufficio per la protezione dell'ambiente (Ufficio). Esso esegue
 
 le prescrizioni relative alla protezione delle acque, nella misura in cui né il diritto federale né atti legislativi cantonali
@@ -102,6 +100,7 @@ Art.
 5
 
 Governo
+
 Il Governo rilascia le seguenti autorizzazioni:
 a)
 
@@ -115,11 +114,9 @@ per deroghe al principio secondo cui nelle zone edificate le arginature e correz
 strutturate rispettando il tracciato naturale del corso d'acqua (art. 37 cpv. 3 LPAc);
 
 c)
-
-per lo spurgo e svuotamento dei bacini d'accumulazione (art. 40 cpv. 2 LPAc).
-
 Art.
 
+per lo spurgo e svuotamento dei bacini d'accumulazione (art. 40 cpv. 2 LPAc).
 6
 
 Dipartimento
@@ -225,11 +222,12 @@ Domande nel contesto di licenze edilizie
 1 Le domande di autorizzazioni in materia di diritto sulla protezione delle acque, che sono in relazione con una domanda
 
 di costruzione, devono essere inoltrate al Comune unitamente alla documentazione richiesta.
-2 Il Comune rende noto nelle forme usuali del luogo la domanda insieme alla domanda di costruzione ed espone durante
+2 9 Il Comune rende noto nelle forme usuali del luogo la domanda insieme alla domanda di costruzione ed espone
 
-il termine d'esposizione del progetto la documentazione relativa alla domanda per la pubblica presa in visione. Le
-domande di autorizzazioni in materia di diritto sulla protezione delle acque, contro il cui rilascio è data facoltà di gravame
-in virtù dell'articolo 12 capoverso 1 della legge federale sulla protezione della natura e del paesaggio 9 , vengono
+durante il termine d'esposizione del progetto la documentazione relativa alla domanda per la pubblica presa in visione.
+Le domande di autorizzazioni in materia di diritto sulla protezione delle acque, contro il cui rilascio è data facoltà di
+ricorso in virtù dell'articolo 12 capoverso 1 della legge federale sulla protezione della natura e del paesaggio 10 , vengono
+
 pubblicate dal Comune anche nel Foglio Ufficiale Cantonale.
 Art.
 
@@ -237,20 +235,20 @@ Art.
 
 2. Opposizione, trasmissione, comunicazione della decisione
 
-1 Entro il termine d'esposizione gli aventi diritto ad inoltrare gravame possono presentare opposizione al Comune.
+1 11 Entro il termine d'esposizione gli aventi diritto ad inoltrare ricorso possono presentare opposizione al Comune.
+2
 
-10 Scaduto il termine d'opposizione il Comune trasmette la documentazione relativa alla domanda unitamente alle
+12 Scaduto il termine d'opposizione il Comune trasmette la documentazione relativa alla domanda unitamente alle
+
 eventuali opposizioni all'Ufficio, all'attenzione dell'autorità competente per il rilascio dell'autorizzazione. Se una domanda
 di autorizzazione in materia di diritto sulla protezione delle acque è in relazione con un progetto di costruzione, per il
 quale è necessaria un’autorizzazione dell'autorità cantonale competente per edifici e impianti fuori dalle zone edificabili, il
 Comune trasmette la relativa documentazione a quest'ultima.
-2
-
 3 L'autorità competente per il rilascio dell'autorizzazione trasmette l'autorizzazione in materia di protezione delle acque al
 
 Comune per informazione del/della richiedente e di eventuali opponenti.
 4 Il Comune comunica l'autorizzazione in materia di protezione delle acque contemporaneamente alla licenza edilizia.
-5 ... 11
+5 ... 13
 
 Art.
 
@@ -265,7 +263,7 @@ richiesta all'autorità di approvazione interessata.
 2 L'autorità d'approvazione pubblica nel Foglio Ufficiale Cantonale la domanda unitamente alla domanda di approvazione
 
 del progetto o di concessione ed espone pubblicamente la documentazione relativa alla domanda per la presa in visione.
-3 Durante il periodo dell'esposizione le persone aventi diritto ad inoltrare gravame possono sollevare opposizione dinanzi
+3 14 Durante il periodo dell'esposizione le persone aventi diritto ad inoltrare ricorso possono sollevare opposizione dinanzi
 
 all'autorità d'approvazione.
 4 L'autorizzazione in materia di diritto sulla protezione delle acque viene integrata all'approvazione del progetto o della
@@ -281,12 +279,12 @@ Altre domande
 
 domanda per il rilascio di una licenza edilizia o una speciale domanda d'approvazione di un progetto o di una
 concessione, devono essere inoltrate direttamente all'Ufficio.
-2 L'Ufficio pubblica la domanda nel Foglio Ufficiale Cantonale ed espone pubblicamente la documentazione relativa alla
+2 15 L'Ufficio pubblica la domanda nel Foglio Ufficiale Cantonale ed espone pubblicamente la documentazione relativa
 
-domanda per 20 giorni presso l'Ufficio per la protezione dell'ambiente per la presa in visione. Non sottostanno all'obbligo
-di pubblicazione e di esposizione le autorizzazioni, contro il cui rilascio non è data facoltà di gravame in virtù dell'articolo
-12 capoverso 1 della legge federale sulla protezione della natura e del paesaggio. 12
-3 Durante il periodo dell'esposizione le persone aventi diritto ad inoltrare gravame possono sollevare opposizione dinanzi
+alla domanda per 30 giorni presso l'Ufficio per la presa in visione. Non sottostanno all'obbligo di pubblicazione e di
+esposizione le autorizzazioni, contro il cui rilascio non è data facoltà di ricorso in virtù dell'articolo 12 capoverso 1 della
+legge federale sulla protezione della natura e del paesaggio. 16
+3 17 Durante il periodo dell'esposizione le persone aventi diritto ad inoltrare ricorso possono sollevare opposizione dinanzi
 
 all'Ufficio.
 4 La comunicazione al/alla richiedente e ad eventuali opponenti relativa all'autorizzazione in materia di diritto sulla
@@ -319,6 +317,7 @@ Art.
 Prove con coloranti
 
 Colui che intende effettuare delle prove con coloranti in un corso d'acqua, lo comunica in precedenza all'Ufficio.
+
 V.
 
 Disposizioni finali
@@ -340,11 +339,11 @@ Con l'entrata in vigore della presente ordinanza tutta la normativa in contraddi
 particolare:
 a)
 
-l'ordinanza sulla protezione delle acque, emanata dal Gran Consiglio il 3 ottobre 1973 13 ;
+l'ordinanza sulla protezione delle acque, emanata dal Gran Consiglio il 3 ottobre 1973 18 ;
 
 b)
 
-gli articoli da 19 a 24 dell'ordinanza sulla gestione dei rifiuti del 1o giugno 1989 14 .
+gli articoli da 19 a 24 dell'ordinanza sulla gestione dei rifiuti del 1o giugno 1989 19 .
 
 Art.
 
@@ -352,7 +351,7 @@ Art.
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore con la legge d'introduzione della legge federale sulla protezione delle acquea 15
+La presente ordinanza entra in vigore con la legge d'introduzione della legge federale sulla protezione delle acquea 20
 (LCPAc).
 Note finali
 1
@@ -389,32 +388,57 @@ CSC 815.100
 
 9
 
-RS 451
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa del 31 ago. 2006; entrato in vigore il 1° gen. 2007
 
 10
+
+RS 451
+
+11
+
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa del 31 ago. 2006; entrato in vigore il 1° gen. 2007
+
+12
 
 Testo giusta ordinanza sull’abrogazione e sull’adeguamento di atti normativi del Gran Consiglio in relazione alla
 revisione della legge sulla pianificazione territoriale del Cantone dei Grigioni (LPTC), AGS 2005, FUC_1629; entra in
 vigore contemporaneamente alla revisione della legge sulla pianificazione territoriale (LPTC) il 1° nov. 2005
 
-11
+13
 
 Abrogazione giusta ordinanza sull’abrogazione e sull’adeguamento di atti normativi del Gran Consiglio in relazione
 alla revisione della legge sulla pianificazione territoriale del Cantone dei Grigioni (LPTC), AGS 2005, FUC_1629; entra
 in vigore contemporaneamente alla revisione della legge sulla pianificazione territoriale (LPTC) il 1° nov. 2005
 
-12
+14
+
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa del 31 ago. 2006; entrato in vigore il 1° gen. 2007
+
+15
+
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5022; entrato in vigore il 1° gen. 2007
+
+16
 
 RS 451
 
-13
+17
+
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5022; entrato in vigore il 1° gen. 2007
+
+18
 
 AGS 1974, 424, AGS 1989, 2217 e AGS 1995, 3422
 
-14
+19
 
 AGS 1989, 2213
 
-15
+20
 
 il 1o ott. 1997

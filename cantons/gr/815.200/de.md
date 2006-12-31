@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "815.200"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2005-11-01"
-source: "https://www.lexfind.ch/tolv/41517/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/41521/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7922"
 format: "pdf"
 ---
@@ -249,7 +249,7 @@ weiter.
 
 die Gesuchstellerin oder den Gesuchsteller und an allfällige Einsprechende zu.
 4 Die Gemeinde eröffnet die gewässerschutzrechtliche Bewilligung gleichzeitig mit der Baubewilligung.
-5 ... 10
+5 … 10
 
 Art.
 
@@ -277,11 +277,13 @@ Art.
 
 Baubewilligungsgesuch oder mit einem spezialgesetzlichen Konzessions- oder Projektgenehmigungsgesuch stehen,
 sind direkt der Fachstelle einzureichen.
-2 Die Fachstelle macht das Gesuch im Kantonsamtsblatt bekannt und legt die Gesuchsunterlagen während 20 Tagen im
+2
 
-Amt für Umweltschutz zur öffentlichen Einsichtnahme auf. Ausgenommen von der Publikations- und Auflagepflicht sind
-Bewilligungen, gegen deren Erteilung das Beschwerderecht nach Artikel 12 Absatz 1 des Natur- und
-Heimatschutzgesetzes 11 nicht besteht.
+11 Die Fachstelle macht das Gesuch im Kantonsamtsblatt bekannt und legt die Gesuchsunterlagen während 30 Tagen
+
+im Amt zur öffentlichen Einsichtnahme auf. Ausgenommen von der Publikations- und Auflagepflicht sind Bewilligungen,
+gegen deren Erteilung das Beschwerderecht nach Artikel 12 Absatz 1 des Natur- und Heimatschutzgesetzes nicht
+besteht.
 3 Während der Dauer der Auflage können Beschwerdeberechtigte bei der Fachstelle Einsprache erheben.
 4 Die Eröffnung der gewässerschutzrechtlichen Bewilligung an die Gesuchstellerin oder den Gesuchsteller und an
 
@@ -375,7 +377,7 @@ SR 814.226.21
 
 7
 
-815.100
+BR 815.100
 
 8
 
@@ -395,7 +397,8 @@ Revision des Raumplanungsgesetzes (KRG) am 1. November 2005 in Kraft
 
 11
 
-SR 451
+Fassung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang mit
+dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5022; am 1. Januar 2007 in Kraft getreten.
 
 12
 
