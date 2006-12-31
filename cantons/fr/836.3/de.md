@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "836.3"
 title: "Gesetz über die Mutterschaftsbeiträge"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/24054/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/24055/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5414"
 format: "pdf"
 ---
@@ -54,8 +54,11 @@ begrenzten Zeit jeweils monatlich ausgerichtet wird.
 2 Er ist unabtretbar, unpfändbar und jeder Zwangsvollstreckung entzogen.
 Der Artikel 10 bleibt vorbehalten.
 Art. 5
+
 Dauer des Anspruchs
+
 1 Der Anspruch auf den Mutterschaftsbeitrag beginnt am ersten Tag des
+
 Monats, in dem die wirtschaftlichen Voraussetzungen erfüllt sind,
 frühestens aber am ersten Tag des Geburtsmonats des Kindes.
 2 Der Anspruch erlischt am Ende des Monats, in dem die wirtschaftlichen
@@ -75,14 +78,14 @@ anwendbaren Einkommensgrenze und dem anrechenbaren Einkommen.
 fest.
 Art. 7
 Geltendmachen des Anspruchs
-1
 Der Anspruch auf den Mutterschaftsbeitrag kann von der
 Anspruchsberechtigten oder ihrem gesetzlichen Vertreter, ihrem Ehegatten
-sowie von der in Artikel 10 bezeichneten Drittperson oder Behörde geltend
-gemacht werden.
+oder ihrer eingetragenen Partnerin sowie von der in Artikel 10
+bezeichneten Drittperson oder Behörde geltend gemacht werden.
 2 Um diesen Anspruch geltend zu machen, muss der Gesuchsteller dem in
 Artikel 13 bezeichneten Durchführungsorgan ein vollständig ausgefülltes
 Antragsformular zustellen.
+1
 
 2
 
@@ -112,8 +115,11 @@ Verjährung
 Der Anspruch auf Auszahlung des Mutterschaftsbeitrags erlischt nach
 sechs Monaten seit Ende des Monats, für den er geschuldet war.
 Art. 12
+
 Rückerstattung unrechtmässig bezogener Beiträge
+
 1 Unrechtmässig bezogene Beiträge sind vom Begünstigten oder von seinen
+
 Erben zurückzuerstatten.
 2 Der Anspruch auf Rückerstattung erlischt ein Jahr, nachdem das
 Durchführungsorgan davon Kenntnis erhalten hat, spätestens aber fünf
@@ -159,7 +165,7 @@ entstehen, wird durch den Kanton gewährleistet.
 5. Rechtsmittel
 Art. 17
 Einsprache und Beschwerde
-1 Bei der kantonalen AHV-Ausgleichskasse kann innert dreissig Tagen
+Bei der kantonalen AHV-Ausgleichskasse kann innert dreissig Tagen
 nach Mitteilung gegen deren Verfügungen Einsprache erhoben werden.
 Die Einsprache muss schriftlich eingelegt und kurz begründet werden
 sowie die Anträge des Einsprechers enthalten. Die Einsprache kann auch
@@ -168,6 +174,7 @@ unterzeichnet werden muss, festgehalten werden.
 2
 Gegen die Einspracheentscheide ist die Beschwerde an das
 Verwaltungsgericht zulässig.
+1
 
 4
 
