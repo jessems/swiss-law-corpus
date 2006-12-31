@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/602"
 title: "Ordonnance du 20 novembre 2002 sur la prévention de la maladie de Creutzfeldt-Jakob lors des interventions médico-chirurgicales (OMCJ)"
 short: "OMCJ"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/602/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-602-20030101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/602/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-602-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,11 @@ Ordonnance
 sur la prévention de la maladie de Creutzfeldt-Jakob
 lors des interventions médico-chirurgicales
 (OMCJ)
-du 20 novembre 2002 (Etat le 10 décembre 2002)
+du 20 novembre 2002 (Etat le 1er janvier 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 10 et 35, al. 2, de la loi du 18 décembre 1970 sur les épidémies1,
 arrête:
-
 Art. 1
 
 Objectif
@@ -48,20 +47,15 @@ médicaux qui, selon les données du fabricant, seront endommagés par la procé
 de stérilisation. Ces dispositifs médicaux ne seront pas réutilisés s’ils peuvent être
 remplacés par des dispositifs médicaux comparables qui supportent cette procédure.
 3 Les structures sanitaires autres que les hôpitaux et les cliniques, notamment les
+
 cabinets médicaux, doivent traiter au sens des al. 1 et 2 les dispositifs médicaux qui
 ont été utilisés pour des interventions neurochirurgicales, ophtalmologiques, otorhinolaryngologiques et maxillo-faciales.
-
 Art. 3
 
 Interdiction
 
 Toute greffe de dure-mère d’origine humaine est interdite.
-Art. 4
 
-Disposition pénale
-
-Sera punie des arrêts ou de l’amende toute personne qui, intentionnellement ou par
-négligence, aura contrevenu à l’obligation de stérilisation selon l’art. 2 ou à l’interdiction de greffe de dure-mère selon l’art. 3.
 RO 2002 3902
 1
 RS 818.101
@@ -69,10 +63,16 @@ RS 818.101
 1
 
 818.101.21
-
-Art. 5
+Art. 4
 
 Lutte contre les maladies
+
+Disposition pénale
+
+Est puni de l’amende quiconque, intentionnellement ou par négligence, contrevient à
+l’obligation de stérilisation selon l’art. 2 ou à l’interdiction de greffe de dure-mère
+selon l’art. 3. 2
+Art. 5
 
 Exécution
 
@@ -105,3 +105,8 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2003.
 
 2
+
+2
+
+Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
