@@ -3,321 +3,175 @@ jurisdiction: "JU"
 number: "935.551"
 title: "Ordonnance concernant l’exploitation à titre professionnel d’appareils de jeu"
 lang: "fr"
-version: "1979-01-01"
-source: "https://www.lexfind.ch/tolv/47375/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/47381/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8896"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-935.551
+Ordonnance concernant l’exploitation à titre professionnel d’appareils de jeu[^1]
 
-Ordonnance
-concernant l’exploitation à titre professionnel d’appareils
-de jeu1)
 du 6 décembre 1978
 
 L'Assemblée constituante de la République et Canton du Jura,
-vu l'article 3 de la loi fédérale du 5 octobre 1929 sur les maisons de jeu2),
-vu l'article 3 des dispositions finales et transitoires de la Constitution
-cantonale,
-vu les articles 10, 25, alinéa 2, et 26 de la loi du 26 octobre 1978 sur le
-commerce, l'artisanat et l'industrie (loi sur l'industrie)3),
+
+vu l'article 3 de la loi fédérale du 5 octobre 1929 sur les maisons de jeu[^2],
+
+vu l'article 3 des dispositions finales et transitoires de la Constitution cantonale,
+
+vu les articles 10, 25, alinéa 2, et 26 de la loi du 26 octobre 1978 sur le commerce, l'artisanat et l'industrie (loi sur l'industrie)[^3],
+
 arrête :
-Appareils de jeu
-Définition
 
-Article premier Sont réputés appareils de jeu au sens de la présente
-ordonnance tous les automates de jeu, appareils et installations dont le
-mécanisme permet, moyennant versement d'une taxe d'utilisation, des
-jeux d'adresse ou divertissements, mais exclut la réalisation de gains.
+###### Article premier Appareils de jeu Définition
 
-Appareils de jeu
-prohibés
+Sont réputés appareils de jeu au sens de la présente ordonnance tous les automates de jeu, appareils et installations dont le mécanisme permet, moyennant versement d'une taxe d'utilisation, des jeux d'adresse ou divertissements, mais exclut la réalisation de gains.
 
-Art. 2 Il est interdit d'établir des automates et autres appareils qui,
-moyennant versement d'une mise, distribuent de l'argent ou des objets
-qui remplacent de l'argent.
+###### Art. 2 Appareils de jeu prohibés
 
-Restriction pour
-des appareils de
-jeu actionnés à
-l'électricité
+Il est interdit d'établir des automates et autres appareils qui, moyennant versement d'une mise, distribuent de l'argent ou des objets qui remplacent de l'argent.
 
-Art. 3 L'établissement d'appareils de jeu actionnés à l'électricité est
-interdit en dehors des salons de jeu, des auberges et établissements
-analogues.
+###### Art. 3 Restriction pour des appareils de jeu actionnés à l'électricité
 
-Salon de jeu
-Définition
+L'établissement d'appareils de jeu actionnés à l'électricité est interdit en dehors des salons de jeu, des auberges et établissements analogues.
 
-Art. 4 1 Sont réputées salons de jeu les entreprises dans lesquelles sont
-montés des appareils permettant de jouer moyennant une contre-valeur.
-2
+###### Art. 4 Salon de jeu Définition
 
-Ne sont pas réputés salons de jeu au sens de la présente ordonnance
-les locaux des auberges ou autres établissements analogues dans
-lesquels sont montés au maximum deux appareils de jeu actionnés ou
-non à l'électricité.
-Régime de
-l'autorisation
+<sup>1</sup> Sont réputées salons de jeu les entreprises dans lesquelles sont montés des appareils permettant de jouer moyennant une contre-valeur.
 
-Art. 5 L'installation et l'exploitation d'un salon de jeu sont soumises au
-régime de l'autorisation.
+<sup>2</sup> Ne sont pas réputés salons de jeu au sens de la présente ordonnance les locaux des auberges ou autres établissements analogues dans lesquels sont montés au maximum deux appareils de jeu actionnés ou non à l'électricité.
 
-Conditions
-personnelles
+###### Art. 5 Régime de l'autorisation
 
-Art. 6 1 L'autorisation d'exploiter n'est délivrée qu'aux personnes :
-a) qui ont leur domicile dans le canton du Jura;
+L'installation et l'exploitation d'un salon de jeu sont soumises au régime de l'autorisation.
 
-1
+###### Art. 6 Conditions personnelles
 
-935.551
-b) qui sont en possession de leurs droits civiques;
-c) qui ont bonne réputation;
-d) qui offrent toutes les garanties pour une gestion irréprochable d'un
-salon de jeu.
-2
+<sup>1</sup> L'autorisation d'exploiter n'est délivrée qu'aux personnes :
 
-Les personnes engagées par le titulaire de l'autorisation en vue de la
-surveillance de l'entreprise doivent remplir les mêmes conditions.
-Porteur de
-l'autorisation
+- a) qui ont leur domicile dans le canton du Jura;
+- b) qui sont en possession de leurs droits civiques;
+- c) qui ont bonne réputation;
+- d) qui offrent toutes les garanties pour une gestion irréprochable d'un salon de jeu.
 
-Art. 7 Les autorisations sont établies au nom de l'exploitant ou du chef
-d'entreprise responsable et sont incessibles.
+<sup>2</sup> Les personnes engagées par le titulaire de l'autorisation en vue de la surveillance de l'entreprise doivent remplir les mêmes conditions.
 
-Procédure de
-requête
+###### Art. 7 Porteur de l'autorisation
 
-Art. 8 1 Celui qui veut installer un salon de jeu doit présenter une
-requête à l'autorité de police locale. A cette requête seront joints :
-a) une attestation certifiant que le requérant est domicilié dans le canton
-du Jura;
-b) un extrait du casier judiciaire suisse;
-c) un certificat de bonnes moeurs;
-d) des indications précises sur l'emplacement projeté de l'entreprise de
-jeu ainsi que les plans relatifs aux locaux prévus et à leur
-aménagement.
-2
+Les autorisations sont établies au nom de l'exploitant ou du chef d'entreprise responsable et sont incessibles.
 
-L'autorité de police locale préavise la requête après examen des
-conditions personnelles du requérant et des exigences requises pour les
-locaux et installations, puis elle la transmet au Service des arts et métiers
-et du travail. Celui-ci transmet la requête avec sa proposition au
-Département
-de
-l'Economie
-publique
-(dénommé
-ci-après
-"Département").
-Art. 9 1 Le Département délivre une autorisation d'installer lorsque les
-conditions suivantes sont remplies :
-a) les locaux prévus comme salon de jeu doivent se trouver au rez-dechaussée ou au premier étage en un endroit accessible aisément et
-sans danger; ils doivent être clairs et propres et disposer d'une bonne
-aération; la hauteur du local doit être, en règle générale, de trois
-mètres au moins;
-b) les locaux doivent satisfaire aux exigences en matière de police du
-feu;
-c) ils doivent disposer de WC séparés pour dames et messieurs;
-d) les locaux doivent présenter une surface qui garantisse un espace
-suffisant entre les divers appareils. La distance latérale entre les
-divers appareils doit être d'un mètre au moins et la distance entre les
-différents groupes d'appareils de deux mètres au moins;
-e) les locaux ne doivent pas être à proximité d'églises, d'écoles,
-d'établissements hospitaliers ou d'autres bâtiments publics au point
-qu'ils risquent de troubler leur gestion.
+###### Art. 8 Procédure de requête
 
-2
+<sup>1</sup> Celui qui veut installer un salon de jeu doit présenter une requête à l'autorité de police locale. A cette requête seront joints :
 
-935.551
+- a) une attestation certifiant que le requérant est domicilié dans le canton du Jura;
+- b) un extrait du casier judiciaire suisse;
+- c) un certificat de bonnes moeurs;
+- d) des indications précises sur l'emplacement projeté de l'entreprise de jeu ainsi que les plans relatifs aux locaux prévus et à leur aménagement.
 
-2
+<sup>2</sup> L'autorité de police locale préavise la requête après examen des conditions personnelles du requérant et des exigences requises pour les locaux et installations, puis elle la transmet au Service des arts et métiers et du travail. Celui-ci transmet la requête avec sa proposition au Département de l'Economie publique (dénommé ci-après : "Département").
 
-Demeurent réservées la procédure d'octroi du permis de construire et
-les prescriptions de la législation sur les constructions, en particulier
-concernant la viabilité suffisante, le nombre nécessaire de places de
-stationnement pour véhicules à moteur et la sauvegarde de la
-réglementation des zones.
-Autorisation
-d'exploiter
+###### Art. 9
 
-Art. 10 L'autorisation d'exploiter un salon de jeu est délivrée par le
-Département lorsque :
-a) l'exploitant ou le chef d'entreprise responsable remplit les conditions
-personnelles mentionnées à l'article 6 de la présente ordonnance,
-b) le procès-verbal de réception de l'autorité de police locale compétente
-atteste que les exigences requises pour les locaux, les conditions
-renfermées dans l'autorisation d'installer ainsi que les prescriptions
-concernant la distance entre les appareils de jeu sont remplies.
+<sup>1</sup> Le Département délivre une autorisation d'installer lorsque les conditions suivantes sont remplies :
 
-Protection de la
-jeunesse
+- a) les locaux prévus comme salon de jeu doivent se trouver au rez-de-chaussée ou au premier étage en un endroit accessible aisément et sans danger; ils doivent être clairs et propres et disposer d'une bonne aération; la hauteur du local doit être, en règle générale, de trois mètres au moins;
+- b) les locaux doivent satisfaire aux exigences en matière de police du feu;
+- c) ils doivent disposer de WC séparés pour dames et messieurs;
+- d) les locaux doivent présenter une surface qui garantisse un espace suffisant entre les divers appareils. La distance latérale entre les divers appareils doit être d'un mètre au moins et la distance entre les différents groupes d'appareils de deux mètres au moins;
+- e) les locaux ne doivent pas être à proximité d'églises, d'écoles, d'établissements hospitaliers ou d'autres bâtiments publics au point qu'ils risquent de troubler leur gestion.
 
-Art. 11 1 L'accès aux salons de jeu n'est autorisé qu'aux personnes qui
-ont dix-huit ans. L'interdiction s'étend aussi aux adolescents
-accompagnés de personnes habilitées à les éduquer.
-2
+<sup>2</sup> Demeurent réservées la procédure d'octroi du permis de construire et les prescriptions de la législation sur les constructions, en particulier concernant la viabilité suffisante, le nombre nécessaire de places de stationnement pour véhicules à moteur et la sauvegarde de la réglementation des zones.
 
-Le titulaire du salon de jeu ou les personnes responsables de la
-surveillance doivent en cas de doute exiger des adolescents une
-attestation d'âge. Si cette attestation n'est pas présentée, ils doivent leur
-interdire l'accès ou les renvoyer.
-3
+###### Art. 10 Autorisation d'exploiter
 
-L'interdiction sera signalée au moyen d'un avis placé à l'entrée et à
-l'intérieur du salon de jeu.
-4
+L'autorisation d'exploiter un salon de jeu est délivrée par le Département lorsque :
 
-L'utilisation d'appareils de jeu dans les auberges ou autres
-établissements analogues est interdite aux enfants et adolescents de
-moins de seize ans.
-Interdiction de
-débits de
-consommation
+- a) l'exploitant ou le chef d'entreprise responsable remplit les conditions personnelles mentionnées à l'article 6 de la présente ordonnance,
+- b) le procès-verbal de réception de l'autorité de police locale compétente atteste que les exigences requises pour les locaux, les conditions renfermées dans l'autorisation d'installer ainsi que les prescriptions concernant la distance entre les appareils de jeu sont remplies.
 
-Art. 12 1 Il est interdit de servir des consommations et des boissons
-dans les salons de jeu. Il est de même interdit de prendre avec soi et de
-consommer des boissons.
-2
+###### Art. 11 Protection de la jeunesse
 
-Tout commerce de marchandises est interdit.
+<sup>1</sup> L'accès aux salons de jeu n'est autorisé qu'aux personnes qui ont dix-huit ans. L'interdiction s'étend aussi aux adolescents accompagnés de personnes habilitées à les éduquer.
 
-3
+<sup>2</sup> Le titulaire du salon de jeu ou les personnes responsables de la surveillance doivent en cas de doute exiger des adolescents une attestation d'âge. Si cette attestation n'est pas présentée, ils doivent leur interdire l'accès ou les renvoyer.
 
-La distribution de cigarettes et de chocolat au moyen d'automates est
-autorisée.
-Heures
-d'ouverture
+<sup>3</sup> L'interdiction sera signalée au moyen d'un avis placé à l'entrée et à l'intérieur du salon de jeu.
 
-Art. 13 Les entreprises de jeu doivent être ouvertes aux heures
-suivantes :
+<sup>4</sup> L'utilisation d'appareils de jeu dans les auberges ou autres établissements analogues est interdite aux enfants et adolescents de moins de seize ans.
+
+###### Art. 12 Interdiction de débits de consommation
+
+<sup>1</sup> Il est interdit de servir des consommations et des boissons dans les salons de jeu. Il est de même interdit de prendre avec soi et de consommer des boissons.
+
+<sup>2</sup> Tout commerce de marchandises est interdit.
+
+<sup>3</sup> La distribution de cigarettes et de chocolat au moyen d'automates est autorisée.
+
+###### Art. 13 Heures d'ouverture
+
+Les entreprises de jeu doivent être ouvertes aux heures suivantes :
+
 les jours ouvrables, de 9 à 23 h;
+
 les jours fériés officiels, de 13 à 23 h;
+
 l'établissement restera fermé les jours de grande fête.
 
-3
+###### Art. 14 Droit du propriétaire
 
-935.551
+<sup>1</sup> Le titulaire de l'autorisation ou le chef d'entreprise pourvoit lui-même à la sauvegarde de ses droits de propriétaire ainsi qu'à l'ordre et à la tranquillité de son établissement. Il est personnellement responsable, dans l'exercice de sa profession, tant de ses propres actes que de ceux de ses employés. Il doit interdire l'entrée de son établissement, ou faire quitter celui-ci, aux personnes qui se conduisent d'une manière inconvenante, demandent à être reçues dans un but immoral ou interdit, ou se livrent à des jeux prohibés.
 
-Droit du
-propriétaire
+<sup>2</sup> Le titulaire de l'autorisation ou le chef d'entreprise est tenu de prendre toutes les mesures propres à éviter les nuisances dues au bruit, les troubles au repos nocturne, etc. Cette obligation lui incombe aussi en dehors de son entreprise (sur les dégagements et les places de parc).
 
-Art. 14 1 Le titulaire de l'autorisation ou le chef d'entreprise pourvoit luimême à la sauvegarde de ses droits de propriétaire ainsi qu'à l'ordre et à
-la tranquillité de son établissement. Il est personnellement responsable,
-dans l'exercice de sa profession, tant de ses propres actes que de ceux
-de ses employés. Il doit interdire l'entrée de son établissement, ou faire
-quitter celui-ci, aux personnes qui se conduisent d'une manière
-inconvenante, demandent à être reçues dans un but immoral ou interdit,
-ou se livrent à des jeux prohibés.
-2
+###### Art. 15 Jeux prohibés
 
-Le titulaire de l'autorisation ou le chef d'entreprise est tenu de prendre
-toutes les mesures propres à éviter les nuisances dues au bruit, les
-troubles au repos nocturne, etc. Cette obligation lui incombe aussi en
-dehors de son entreprise (sur les dégagements et les places de parc).
-Jeux prohibés
+Dans les locaux de l'entreprise, aucun jeu ou pari interdits, ni aucune autre manifestation prohibée ne seront tolérés.
 
-Art. 15 Dans les locaux de l'entreprise, aucun jeu ou pari interdits, ni
-aucune autre manifestation prohibée ne seront tolérés.
+###### Art. 16 Assujettissement à l'émolument
 
-Assujettissement
-à l'émolument
+<sup>1</sup> L'autorisation d'exploiter un salon de jeu est subordonnée au paiement, pour chaque appareil installé, d'un émolument dont le montant est fixé dans un décret[^4] du Parlement. L'émolument varie suivant l'étendue de l'installation et le nombre des possibilités simultanées de jeux.
 
-Art. 16 1 L'autorisation d'exploiter un salon de jeu est subordonnée au
-paiement, pour chaque appareil installé, d'un émolument dont le montant
-est fixé dans un décret4) du Parlement. L'émolument varie suivant
-l'étendue de l'installation et le nombre des possibilités simultanées de
-jeux.
-2
+<sup>2</sup> Les communes ont la faculté de percevoir un émolument allant jusqu'au montant de celui de l'Etat.
 
-Les communes ont la faculté de percevoir un émolument allant jusqu'au
-montant de celui de l'Etat.
-3
+<sup>3</sup> Les émoluments de l'Etat seront perçus par le Service des arts et métiers et du travail sur ordre du Département.
 
-Les émoluments de l'Etat seront perçus par le Service des arts et
-métiers et du travail sur ordre du Département.
-4
+<sup>4</sup> Pour les nouveaux appareils qui sont mis en service pendant la durée de l'autorisation, il faut percevoir un émolument au prorata.
 
-Pour les nouveaux appareils qui sont mis en service pendant la durée
-de l'autorisation, il faut percevoir un émolument au prorata.
-5
+<sup>5</sup> Toutes les modifications éventuelles survenues dans le courant de l'année quant au nombre et au genre des appareils assujettis à l'émolument doivent être immédiatement annoncées par l'exploitant à l'autorité de la police locale; cette dernière vérifie la communication et la transmet au Service des arts et métiers et du travail à l'intention du Département.
 
-Toutes les modifications éventuelles survenues dans le courant de
-l'année quant au nombre et au genre des appareils assujettis à
-l'émolument doivent être immédiatement annoncées par l'exploitant à
-l'autorité de la police locale; cette dernière vérifie la communication et la
-transmet au Service des arts et métiers et du travail à l'intention du
-Département.
-Durée de
-l'autorisation
+###### Art. 17 Durée de l'autorisation
 
-Art. 17 L'autorisation d'exploiter est délivrée pour une année civile; elle
-est renouvelable chaque année. La demande de renouvellement doit être
-remise à l'autorité de police locale, au plus tard deux mois avant
-l'échéance de l'autorisation.
+L'autorisation d'exploiter est délivrée pour une année civile; elle est renouvelable chaque année. La demande de renouvellement doit être remise à l'autorité de police locale, au plus tard deux mois avant l'échéance de l'autorisation.
 
-4
+###### Art. 18 Retrait de l'autorisation
 
-935.551
+<sup>1</sup> L'autorisation d'exploiter peut être retirée :
 
-Retrait de
-l'autorisation
+- a) en cas d'infractions réitérées aux prescriptions de la présente ordonnance;
+- b) lorsque les émoluments ne sont pas payés en dépit d'avertissement.
 
-Art. 18 1 L'autorisation d'exploiter peut être retirée :
-a) en cas d'infractions réitérées aux prescriptions de la présente
-ordonnance;
-b) lorsque les émoluments ne sont pas payés en dépit d'avertissement.
-2
+<sup>2</sup> L'autorisation d'exploiter sera retirée lorsque les conditions personnelles requises pour gérer un salon de jeu ne sont plus remplies ou lorsque l'entreprise ne répond plus aux exigences de la police de l'industrie.
 
-L'autorisation d'exploiter sera retirée lorsque les conditions
-personnelles requises pour gérer un salon de jeu ne sont plus remplies
-ou lorsque l'entreprise ne répond plus aux exigences de la police de
-l'industrie.
-Contrôle
+###### Art. 19 Contrôle
 
-Art. 19 La police des entreprises de jeu est exercée, sous le contrôle du
-Service des arts et métiers et du travail et sous la haute surveillance du
-Département, par les organes de la gendarmerie et de la police locale.
-Ces organes ont le droit de faire ouvrir l'entreprise et d'y entrer en tout
-temps et de faire enlever et confisquer sans indemnité les appareils qui
-auraient été installés sans autorisation.
+La police des entreprises de jeu est exercée, sous le contrôle du Service des arts et métiers et du travail et sous la haute surveillance du Département, par les organes de la gendarmerie et de la police locale. Ces organes ont le droit de faire ouvrir l'entreprise et d'y entrer en tout temps et de faire enlever et confisquer sans indemnité les appareils qui auraient été installés sans autorisation.
 
-Dispositions
-pénales
+###### Art. 20[^5] Dispositions pénales
 
-Art. 20
-Sous réserve de dispositions pénales particulières, les
-infractions à la présente ordonnance ou aux conditions et charges liées à
-une autorisation seront punies de l'amende ou des arrêts, en vertu des
-articles 77 et suivants de la loi sur l'industrie3).
+Sous réserve de dispositions pénales particulières, les infractions à la présente ordonnance ou aux conditions et charges liées à une autorisation seront punies de l'amende, en vertu des articles 77 et suivants de la loi sur l'industrie[^3].
 
-Entrée en
-vigueur
+###### Art. 21 Entrée en vigueur
 
-Art. 21 Le Gouvernement fixe la date de l'entrée en vigueur5) de la
-présente ordonnance.
+Le Gouvernement fixe la date de l'entrée en vigueur[^6] de la présente ordonnance.
+
 Delémont, le 6 décembre 1978
 
-AU NOM DE L'ASSEMBLE CONSTITUANTE
-DE LA REPUBLIQUE ET CANTON DU JURA
-Le président : François Lachat
-Le secrétaire général : Joseph Boinay
+AU NOM DE L'ASSEMBLE CONSTITUANTE DE LA REPUBLIQUE ET CANTON DU JURA Le président : François Lachat Le secrétaire général : Joseph Boinay
 
-1)
-
-2)
-3)
-4)
-5)
-
-Ordonnance du 26 septembre 1973 concernant l'exploitation à titre professionnel
-d'appareils de jeu (RSB 935.551)
-RS 935.52
-RSJU 930.1
-Voir le décret fixant les émoluments de l'administration cantonale (RSJU 176.21)
-er
-1 janvier 1979
-
-5
+[^1]: Ordonnance du 26 septembre 1973 concernant l'exploitation à titre professionnel d'appareils de jeu (RSB 935.551)
+[^2]: RS 935.52
+[^3]: RSJU 930.1
+[^4]: Voir le décret fixant les émoluments de l'administration cantonale (RSJU 176.21)
+[^5]: Nouvelle teneur selon le ch. XVI de l'ordonnance du 6 mars 2007 modifiant les actes législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
+[^6]: 1er janvier 1979
