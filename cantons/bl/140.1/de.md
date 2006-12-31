@@ -3,23 +3,25 @@ jurisdiction: "BL"
 number: "140.1"
 title: "Dekret zum Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/12981/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/12982/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3199"
 format: "pdf"
 ---
 
-1
-
 140.1
 
+1
+
 Dekret
-zum Verwaltungsorganisationsgesetz 1
+zum Verwaltungsorganisationsgesetz1
 Vom 6. Juni 1983
 
 GS 28.448
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 48 des Gesetzes
-vom 6. Juni 19832 über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz), beschliesst:3
+
+Der Landrat des Kantons Basel-Landschaft, gestützt auf § 48 des Gesetzes vom
+6. Juni 1983 2 über die Organisation des Regierungsrates und der kantonalen
+Verwaltung (Verwaltungsorganisationsgesetz), beschliesst:3
 A.
 
 Aufgaben der Direktionen
@@ -33,16 +35,17 @@ b. die zur Erreichung dieser Ziele notwendigen Entscheide und organisatorischen 
 c. die Organisation und die Programme periodisch überprüft und bei Abweichungen die notwendigen Korrekturen vornimmt,
 d. den Vollzug sämtlicher Erlasse gewährleistet und wenn nötig Änderungen
 der Erlasse vorschlägt,
-e. den Regierungsrat laufend über alle wichtigen Vorgänge in der Direktion
-unterrichtet und die dem Regierungsrat zustehenden Entscheide vorbereitet,
+e. den Regierungsrat laufend über alle wichtigen Vorgänge in der Direktion unterrichtet und die dem Regierungsrat zustehenden Entscheide vorbereitet,
 f. die Tätigkeiten der Dienststellen koordiniert.
 §2
 Verkehr mit anderen Behörden
-1
-Die Direktionsvorsteher sind befugt, mit sämtlichen Amtsstellen des Kantons, mit den Departementen und den Ämtern des Bundes, mit gleichgestellten Behörden anderer Kantone und des Auslandes in unmittelbaren Verkehr zu
-treten, soweit dies zur Behandlung ihrer Geschäfte erforderlich ist.
+Die Direktionsvorsteher sind befugt, mit sämtlichen Amtsstellen des Kantons,
+mit den Departementen und den Ämtern des Bundes, mit gleichgestellten Behörden anderer Kantone und des Auslandes in unmittelbaren Verkehr zu treten,
+soweit dies zur Behandlung ihrer Geschäfte erforderlich ist.
 2
 Sie können diese Befugnisse an ihre Dienststellen abtreten.
+
+1
 
 1
 2
@@ -52,26 +55,26 @@ Fassung vom 23. November 1988 (GS 29.750), in Kraft seit 1. Januar 1989.
 GS 28.436, SGS 140
 Fassung vom 31. Januar 1994 (GS 31.632), in Kraft seit 1. Mai 1994.
 
-73 - 1.9.2004
-
-2
+78 - 1.1.2007
 
 140.1
-Die Direktionen
 
+2
 B.
+
+Die Direktionen
 
 §3
 Bezeichnung der Direktionen
 Die Direktionen werden wie folgt gebildet:
 a. Finanz- und Kirchendirektion,
 b. Volkswirtschafts- und Sanitätsdirektion,
-c. Bau- und Umweltschutzdirektion, 1
+c. Bau- und Umweltschutzdirektion,1
 d. Justiz-, Polizei- und Militärdirektion,
-e. 2 Bildungs-, Kultur- und Sportdirektion.
+e.2 Bildungs-, Kultur- und Sportdirektion.
 §4
-
 Dienststellen
+1 3
 Die Direktionen und die Landeskanzlei umfassen die folgenden Dienststellen:
 – Amt für Berufsbildung und Berufsberatung
 – Amt für industrielle Betriebe
@@ -82,7 +85,6 @@ Die Direktionen und die Landeskanzlei umfassen die folgenden Dienststellen:
 – Amt für Raumplanung
 – Amt für Umweltschutz und Energie
 – Amt für Volksschulen
-– Arbeitserziehungsanstalt Arxhof
 – Bauinspektorat
 – Bezirksschreibereien
 – Dienststelle Gymnasien
@@ -96,70 +98,70 @@ Die Direktionen und die Landeskanzlei umfassen die folgenden Dienststellen:
 – Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA)
 – Kantonales Laboratorium
 – Kantonale Psychiatrische Dienste
-1 3
-
+– Kantonales Sozialamt
 1
 2
 3
 
 Fassung vom 23. November 1988 (GS 29.750), in Kraft seit 1. Januar 1989.
 Fassung vom 5. Juni 2003 (GS 34.1079), in Kraft seit 1. August 2003.
-Fassung vom 5. Juni 2003 (GS 35.172), in Kraft seit 1. August 2004.
-
-3
+Fassung vom 21. April 2005 (GS 35.1103), in Kraft seit 1. Januar 2007.
 
 140.1
 
-Kantonales Sozialamt
+3
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
 Kantonsspital Bruderholz
 Kantonsspital Laufen
 Kantonsspital Liestal
 Kantonspolizei
 Landwirtschaftliches Zentrum Ebenrain
 Lufthygieneamt beider Basel
+Massnahmezentrum für junge Erwachsene Arxhof
 Motorfahrzeugkontrolle
 Personalamt
 Rechtsdienst
 Rheinhäfen
 Schulpsychologischer Dienst
 Schul- und Büromaterialverwaltung und Verlag des Kantons Basel-Landschaft
-– Sicherheitsinspektorat
-– Sportamt
-– Staatsanwaltschaft
-– Staatsarchiv
-– Statistisches Amt
-– Steuerverwaltung
-– Tiefbauamt
-– Vermessungs- und Meliorationsamt
-2
-Ausserdem hat jede Direktion ein Generalsekretariat.1
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+Sicherheitsinspektorat
+Sportamt
+Staatsanwaltschaft
+Staatsarchiv
+Statistisches Amt
+Steuerverwaltung
+Tiefbauamt
+Vermessungs- und Meliorationsamt
 
-Anstalten und Vereinigungen
-§5
-Anstalten und Vereinigungen des öffentlichen oder privaten Rechts, denen die
-Erfüllung öffentlicher Aufgaben übertragen worden ist, werden vom
-Regierungsrat zur Erledigung der administrativen Geschäfte einer Direktion
-oder einer Dienststelle zugeordnet.
-Organisation und Befugnisse der Dienststellen
-§6
-Der Regierungsrat regelt in Dienstordnungen für jede Direktion die Organisation
-und die Befugnisse der Dienststellen und ihrer Abteilungen.
+–
+–
+–
+–
+–
+–
+–
+–
+2
+
+140.1
 
 4
 
+§7
+Aufgaben der Landeskanzlei im besonderen
 Der Landeskanzlei obliegt insbesondere:
 a. die Besorgung der Stabs- und Verwaltungsaufgaben des Regierungsrates
 und des Landrates sowie ihrer Delegationen,
@@ -171,75 +173,84 @@ e. die Information nach innen und aussen.
 Zuweisung der Geschäfte
 Die Landeskanzlei nimmt alle an den Landrat oder Regierungsrat gerichteten
 Eingaben in Empfang und leitet sie an die zuständigen Behörden weiter.
-Aufsicht
 §9
+Aufsicht
 Die Aufsicht über die Landeskanzlei übt der Regierungsratspräsident aus.
 § 10
 Dienstordnung
-1
-Der Landschreiber erlässt eine Dienstordnung für die Landeskanzlei. Sie bedarf der Genehmigung durch den Regierungsrat.
+Der Landschreiber erlässt eine Dienstordnung für die Landeskanzlei. Sie bedarf
+der Genehmigung durch den Regierungsrat.
 2
 Der Regierungsrat bezeichnet die Beamten, die zur Vornahme von Beglaubigungen befugt sind.
+1
 
+Ausserdem hat jede Direktion ein Generalsekretariat.1
 D.
+
+§5
+Anstalten und Vereinigungen
+Anstalten und Vereinigungen des öffentlichen oder privaten Rechts, denen die
+Erfüllung öffentlicher Aufgaben übertragen worden ist, werden vom Regierungsrat
+zur Erledigung der administrativen Geschäfte einer Direktion oder einer Dienststelle zugeordnet.
 
 Bezirksverwaltung
 
-Einteilung der Bezirksschreibereibezirke
+§6
+Organisation und Befugnisse der Dienststellen
+Der Regierungsrat regelt in Dienstordnungen für jede Direktion die Organisation
+und die Befugnisse der Dienststellen und ihrer Abteilungen.
+
 § 11
-1
-Der Bezirksschreibereibezirk Arlesheim mit Amtssitz in Arlesheim umfasst
-die Gemeinden Aesch, Arlesheim, Birsfelden, Münchenstein, Muttenz, Pfeffingen und Reinach.
+Einteilung der Bezirksschreibereibezirke
+Der Bezirksschreibereibezirk Arlesheim mit Amtssitz in Arlesheim umfasst die
+Gemeinden Aesch, Arlesheim, Birsfelden, Münchenstein, Muttenz, Pfeffingen und
+Reinach.
 2
-Der Bezirksschreibereibezirk Binningen mit Amtssitz in Binningen umfasst
-die Gemeinden Allschwil, Biel-Benken, Binningen, Bottmingen, Ettingen,
-Oberwil, Schönenbuch und Therwil.
+Der Bezirksschreibereibezirk Binningen mit Amtssitz in Binningen umfasst die
+Gemeinden Allschwil, Biel-Benken, Binningen, Bottmingen, Ettingen, Oberwil,
+Schönenbuch und Therwil.
 3
 Die Bezirksschreibereibezirke Liestal, Sissach und Waldenburg umfassen die
 Gemeinden ihrer Verwaltungsbezirke.
 
-E.
+C.
 
-Schlussbestimmungen
+E.
 
 Die Landeskanzlei
 
-C.
-§7
 1
 
-140.1
-
-Aufgaben der Landeskanzlei im besonderen
+§ 12
+1
 
 Fassung vom 20. September 2001 (GS 34.257), in Kraft seit 1. Januar 2002.
 
-73 - 1.9.2004
+78 - 1.1.2007
 
-§ 12
+Schlussbestimmungen
 Information bei Änderungen der Organisation
-Die Beamten und Angestellten sind bei Änderungen der Organisation frühzeitig
-zu benachrichtigen.
-
-5
 
 140.1
 
-Genehmigung von Gemeindereglementen
+5
+
+Die Beamten und Angestellten sind bei Änderungen der Organisation frühzeitig
+zu benachrichtigen.
 § 12a 1
+Genehmigung von Gemeindereglementen
 Der Regierungsrat kann durch Verordnung die Befugnis zur Genehmigung von
 Gemeindereglementen den Direktionen übertragen.
 § 12b2
-Bei der Aufhebung des Amtes für Schulzahnpflege regelt der Regierungsrat,
-wo erforderlich, mit den Mitarbeitern und Mitarbeiterinnen das berufliche
-Fortkommen.
+Bei der Aufhebung des Amtes für Schulzahnpflege regelt der Regierungsrat, wo
+erforderlich, mit den Mitarbeitern und Mitarbeiterinnen das berufliche Fortkommen.
 § 13
 Änderung bisherigen Rechts
 Die Vollziehungsverordnung vom 29. Mai 19333 zum Bundesgesetz betreffend
 Massnahmen gegen die Tuberkulose wird wie folgt geändert: ...4
-Aufhebung bisherigen Rechts
 § 14
-Die Verordnung vom 28. August 19675 zum Organisationsgesetz wird aufgehoben.
+Aufhebung bisherigen Rechts
+Die Verordnung vom 28. August 1967 5 zum Organisationsgesetz wird aufgehoben.
 § 15
 Inkrafttreten
 Der Regierungsrat beschliesst das Inkrafttreten6 dieser Verordnung.
@@ -258,4 +269,4 @@ GS 18.17, aufgehoben (GS 28.502).
 GS 23.468
 Vom RR auf den 1. Januar 1984 in Kraft gesetzt.
 
-73 - 1.9.2004
+78 - 1.1.2007
