@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)"
 short: "LFPr"
 lang: "fr"
-version: "2005-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20051005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20051005-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la formation professionnelle
 412.10
 
 (LFPr)
-du 13 décembre 2002 (Etat le 4 octobre 2005)
+du 13 décembre 2002 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 63 de la Constitution1,
@@ -158,7 +158,7 @@ cantons et les organisations concernées du monde du travail, déroger temporair
 
 2
 
-Formation professionnelle - LF
+Formation professionnelle – LF
 
 Art. 5
 
@@ -294,7 +294,7 @@ normalement.
 
 RS 220
 
-Formation professionnelle - LF
+Formation professionnelle – LF
 
 412.10
 
@@ -434,7 +434,7 @@ qui présentent un handicap.
 
 6
 
-Formation professionnelle - LF
+Formation professionnelle – LF
 
 412.10
 
@@ -499,6 +499,14 @@ périodiquement.
 2 Ils doivent avoir obtenu l’autorisation du canton pour former des apprentis; l’auto-
 
 risation du canton ne fait l’objet d’aucun émolument.
+Art. 21
+
+Ecole professionnelle
+
+1 L’école
+
+professionnelle dispense la formation scolaire. Celle-ci comprend un
+enseignement professionnel et un enseignement de culture générale.
 
 5
 6
@@ -512,15 +520,6 @@ en vigueur depuis le 1er janv. 2005 (RS 170.512).
 412.10
 
 Formation spéciale
-
-Art. 21
-
-Ecole professionnelle
-
-1 L’école
-
-professionnelle dispense la formation scolaire. Celle-ci comprend un
-enseignement professionnel et un enseignement de culture générale.
 
 2 L’école professionnelle a un mandat de formation qui lui est propre. Elle:
 
@@ -539,9 +538,8 @@ de celles qui éprouvent des difficultés;
 
 c.
 
-favorise l’égalité effective entre les sexes ainsi que l’élimination des
-désavantages que subissent les personnes handicapées en leur offrant des
-types et des programmes de formation adéquats.
+favorise l’égalité effective entre les sexes ainsi que l’élimination des désavantages que subissent les personnes handicapées en leur offrant des types et
+des programmes de formation adéquats.
 
 3 La fréquentation de l’école professionnelle est obligatoire.
 4 L’école professionnelle peut aussi proposer des programmes de formation profes-
@@ -577,9 +575,10 @@ de cours spécialisés intercantonaux lorsqu’une telle mesure est adaptée à 
 visé, qu’elle favorise la disponibilité des entreprises formatrices, qu’elle n’engendre
 pas de surcoûts excessifs et qu’elle n’occasionne pas de préjudices majeurs pour les
 participants.
+
 8
 
-Formation professionnelle - LF
+Formation professionnelle – LF
 
 Art. 23
 
@@ -721,7 +720,7 @@ b.
 par une formation reconnue par la Confédération et dispensée par une école
 supérieure.
 
-Formation professionnelle - LF
+Formation professionnelle – LF
 
 Art. 28
 
@@ -846,7 +845,7 @@ combinaison d’examens partiels ou par d’autres procédures de qualification 
 
 RS 837.0
 
-Formation professionnelle - LF
+Formation professionnelle – LF
 
 Art. 34
 
@@ -978,7 +977,7 @@ diplôme.
 
 RS 414.71
 
-Formation professionnelle - LF
+Formation professionnelle – LF
 
 Art. 44
 
@@ -1087,7 +1086,22 @@ suivi avec succès une formation spécialisée reconnue par la Confédération.
 2 Le Conseil fédéral fixe les exigences minimales pour la reconnaissance des filières
 
 de formation.
+
+11
+
+16
+
+[RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
+ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
+2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191, 2004 1633
+ch. I 6 1985 annexe ch. II 3 2143. RO 2006 1275 art. 64]. Voir actuellement la loi
+du 7 oct. 2005 (RS 611.0).
+
+Formation professionnelle – LF
+
 Art. 51
+
+412.10
 
 Tâches des cantons
 
@@ -1098,17 +1112,6 @@ et de carrière.
 
 avec les mesures relatives au marché du travail prévues par la loi du 25 juin 1982 sur
 l’assurance-chômage12.
-11
-12
-
-16
-
-RS 611.0
-RS 837.0
-
-Formation professionnelle - LF
-
-412.10
 
 Chapitre 8
 Participation de la Confédération aux coûts de la formation
@@ -1153,20 +1156,10 @@ Forfaits versés aux cantons
 de personnes effectuant une formation professionnelle initiale. Ils tiennent compte
 en outre, de manière appropriée, du volume et du genre de l’offre de formation initiale et de formation professionnelle supérieure. Ils sont modulés selon la capacité
 financière des cantons. Le Conseil fédéral peut retenir des critères supplémentaires.
-2 Les forfaits sont versés aux cantons pour:
 
-a.
+12
 
-13
-
-l’offre:
-1. d’encadrement individuel spécialisé destiné aux personnes engagées
-dans une formation professionnelle initiale13 de deux ans (art. 18, al. 2),
-2. de mesures préparant à la formation professionnelle initiale (art. 12),
-3. d’écoles professionnelles (art. 21),
-4. de cours interentreprises et de cours d’autres lieux de formation comparables (art. 23),
-
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl – RS 171.10).
+RS 837.0
 
 17
 
@@ -1174,21 +1167,31 @@ Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl
 
 Formation spéciale
 
-5.
+2 Les forfaits sont versés aux cantons pour:
 
-de cours de formation générale approfondie menant à la maturité professionnelle fédérale (art. 25),
+a.
+
+l’offre:
+1. d’encadrement individuel spécialisé destiné aux personnes engagées
+dans une formation professionnelle initiale13 de deux ans (art. 18, al. 2),
+2. de mesures préparant à la formation professionnelle initiale (art. 12),
+3. d’écoles professionnelles (art. 21),
+4. de cours interentreprises et de cours d’autres lieux de formation comparables (art. 23),
+5. de cours de formation générale approfondie menant à la maturité professionnelle fédérale (art. 25),
 6. de cours de préparation aux examens professionnels fédéraux et aux
 examens professionnels fédéraux supérieurs (art. 28),
 7. de filières de formation dans les écoles supérieures (art. 29),
 8. de cours de formation continue à des fins professionnelles (art. 30 à 32),
 9. de cours de formation des formateurs (art. 45),
 10. de qualification des conseillers d’orientation professionnelle, universitaire et de carrière (art. 50);
-b.
 
-Art. 54
+b.
 
 la tenue des examens et l’exécution des autres procédures de qualification
 (art. 40, al. 1), sous réserve de l’art. 52, al. 3, let. c.
+
+Art. 54
+
 Subventions en faveur de projets de développement de la formation
 professionnelle et de développement de la qualité
 
@@ -1200,6 +1203,10 @@ Art. 55
 Subventions en faveur de prestations particulières d’intérêt public
 
 1 Par prestations particulières d’intérêt public, on entend notamment:
+
+13
+
+18
 
 a.
 
@@ -1227,6 +1234,11 @@ les mesures en faveur des groupes et des régions défavorisés (art. 7);
 f.
 
 les mesures pour intégrer dans la formation professionnelle les jeunes éprouvant des difficultés scolaires, sociales ou linguistiques (art. 7);
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl – RS 171.10).
+
+Formation professionnelle – LF
+
+412.10
 
 g.
 
@@ -1248,12 +1260,6 @@ les mesures permettant d’assurer et d’étendre l’offre de places d’appre
 2 Les subventions en faveur de prestations d’intérêt public ne sont accordées que
 
 pour des prestations à long terme qui ne pourraient être fournies sans subventions.
-18
-
-Formation professionnelle - LF
-
-412.10
-
 3 Le Conseil fédéral peut prévoir d’autres prestations d’intérêt public pour lesquelles
 
 des subventions pourront être versées.
@@ -1307,7 +1313,12 @@ a.
 le plafond des dépenses accordées pour les forfaits versés aux cantons en
 vertu de l’art. 53;
 
+19
+
+412.10
 b.
+
+Formation spéciale
 
 le crédit d’engagement des subventions destinées aux projets visés à
 l’art. 54, aux prestations particulières d’intérêt public visées à l’art. 55, à la
@@ -1319,12 +1330,6 @@ visés à l’art. 56.
 
 dépenses affectées par les pouvoirs publics à la formation professionnelle en application de la présente loi. La Confédération attribue un montant correspondant à
 10 % de cette participation à des projets et prestations prévus aux art. 54 et 55.
-
-19
-
-412.10
-
-Formation spéciale
 
 Section 2
 
@@ -1366,6 +1371,17 @@ que les contributions soient investies dans des mesures de formation professionn
 contributions versées par les membres de l’organisation et destinées à la formation
 professionnelle. Le Conseil fédéral en fixe le montant maximal; celui-ci peut varier
 en fonction des branches.
+
+14
+
+20
+
+RS 221.215.311
+
+Formation professionnelle – LF
+
+412.10
+
 6 Les entreprises qui versent des contributions destinées à la formation profession-
 
 nelle à une association ou à un fonds ou qui peuvent prouver qu’elles fournissent des
@@ -1376,18 +1392,8 @@ la formation professionnelle qui a été déclaré obligatoire.
 exerce la surveillance des fonds qui ont été déclarés obligatoires.
 L’ordonnance règle les modalités de la comptabilité et de la révision.
 
-14
-
-20
-
-RS 221.215.311
-
-Formation professionnelle - LF
-
 Chapitre 9
 Section 1
-
-412.10
 
 Voies de droit, dispositions pénales, exécution
 Voies de droit
@@ -1400,24 +1406,9 @@ a.
 une autorité cantonale désignée par le canton, pour les décisions prises par
 les autorités cantonales ou par les prestataires de la formation professionnelle ayant un mandat du canton;
 
-b.
-
-l’office, pour les autres décisions prises en application de la présente loi;
-
-c.
-
-la commission de recours du département, pour:
-1. les décisions de première instance et les décisions sur recours prises par
-l’office,
-2. les décisions de première instance prises par le département,
-3. les décisions sur recours prises par une autorité administrative cantonale
-qui ne peuvent faire l’objet d’un recours devant le tribunal cantonal;
-
-d.
-
-le Tribunal fédéral, pour les décisions de la commission de recours du département et pour les décisions sur recours du canton en dernière instance, pour
-autant que ces dernières puissent faire l’objet d’un recours de droit administratif devant le Tribunal fédéral.
-
+b.15 l’office, pour les autres décisions prises par des organisations extérieures à
+l’administration fédérale.
+c. et d. ...16
 2 Au surplus la procédure est régie par les dispositions générales du droit de la pro-
 
 cédure administrative fédérale.
@@ -1441,6 +1432,14 @@ b.
 sans avoir conclu de contrat d’apprentissage (art. 14).
 
 2 En cas de faute légère, l’autorité de jugement peut adresser un avertissement.
+
+15
+16
+
+Nouvelle teneur selon le ch. 35 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Abrogées par le ch. 35 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 
 21
 
@@ -1466,7 +1465,7 @@ suivi avec succès une procédure de qualification équivalente.
 
 2 Les dispositions pénales de la loi fédérale du 19 décembre 1986 contre la concur-
 
-rence déloyale15 sont réservées.
+rence déloyale17 sont réservées.
 Art. 64
 
 Poursuite pénale
@@ -1511,10 +1510,10 @@ Art. 67
 Tâches confiées à des tiers
 
 La Confédération et les cantons peuvent confier des tâches d’exécution de la présente loi aux organisations du monde du travail. Celles-ci peuvent prélever des
-émoluments pour les décisions et services rendus.16
+émoluments pour les décisions et services rendus.18
 
-15
-16
+17
+18
 
 22
 
@@ -1522,7 +1521,7 @@ RS 241
 Phrase introduite par le ch II de la LF du 17 déc. 2004, en vigueur depuis le 5 oct. 2005
 (RO 2005 4635 4643; FF 2004 117).
 
-Formation professionnelle - LF
+Formation professionnelle – LF
 
 Art. 68
 
@@ -1618,15 +1617,15 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200417
+Date de l’entrée en vigueur: 1er janvier 200419
 
-17
+19
 
 24
 
 ACF du 19 nov. 2003 (RO 2003 4580).
 
-Formation professionnelle - LF
+Formation professionnelle – LF
 
 412.10
 Annexe
@@ -1637,42 +1636,48 @@ I
 Sont abrogées:
 1.
 
-la loi fédérale du 19 avril 1978 sur la formation professionnelle18
+la loi fédérale du 19 avril 1978 sur la formation professionnelle20
 
 2.
 
-la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social19
+la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social21
 
 II
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-1. Loi fédérale d’organisation judiciaire du 16 décembre 194320
+1. Loi fédérale d’organisation judiciaire du 16 décembre 194322
 Art. 99, al. 1, let. f
 ...
 
 2. Loi fédérale du 26 mars 1931 sur le séjour et l’établissement
-des étrangers21
+des étrangers23
 Art. 17, al. 2bis
 ...
-
-3. Code des obligations22
-Art. 344
-...
-
-18
-
-19
 20
+
 21
 22
+
+23
 
 [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 al. 3, 1991 857 appendice ch. 4,
 1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2, annexe ch. 1,
 1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2]
 [RO 1992 1973]
-RS 173.110. La disposition mentionnée ci-dessous est insérée dans ladite loi.
+[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
+1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
+1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
+art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
+ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
+1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
+art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice
+ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2,
+2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4
+894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988
+annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a, 2004 1985 annexe ch. II
+1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003 ch. III.
+RO 2006 1205 art. 131 al. 1].
 RS 142.20. La disposition mentionnée ci-dessous est insérée dans ladite loi.
-RS 220. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
 
 25
 
@@ -1680,6 +1685,9 @@ RS 220. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi
 
 Formation spéciale
 
+3. Code des obligations24
+Art. 344
+...
 Art. 344a
 ...
 Art. 345
@@ -1691,33 +1699,35 @@ Art. 346
 Art. 346a
 ...
 
-4. Arrêté fédéral du 13 juin 1951 concernant la Croix-Rouge suisse23
+4. Arrêté fédéral du 13 juin 1951 concernant la Croix-Rouge suisse25
 Art. 2, al. 1
 ...
 Art. 3, al. 2 et 3
 ...
 
-5. Loi du 29 avril 1998 sur l’agriculture24
+5. Loi du 29 avril 1998 sur l’agriculture26
 Préambule
 ...
+
+24
+25
+26
+
+26
+
+RS 220. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
+RS 513.51. Les dispositions mentionnées ci-dessous sont insérées dans ledit arrêté.
+RS 910.1. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
+
+Formation professionnelle – LF
+
+412.10
+
 Titre précédant l’art. 113
 
 ...
 Chapitre 2 (art. 118 à 135)
 Abrogé
-
-23
-24
-
-26
-
-RS 513.51. Les dispositions mentionnées ci-dessous sont insérées dans ledit arrêté.
-RS 910.1. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
-
-Formation professionnelle - LF
-
-412.10
-
 Titre précédant l’art. 136
 
 ...
@@ -1734,21 +1744,21 @@ Art. 138
 Art. 139
 ...
 
-6. Loi du 4 octobre 1991 sur les forêts25
+6. Loi du 4 octobre 1991 sur les forêts27
 Préambule
 ...
-Art. 29, al. 4
-...
-Art. 39, al. 1 et 2
-...
 
-25
+27
 
 RS 921.0. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
 
 27
 
 412.10
+Art. 29, al. 4
+...
+Art. 39, al. 1 et 2
+...
 
 28
 
