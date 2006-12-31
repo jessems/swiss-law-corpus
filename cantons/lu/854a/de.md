@@ -3,465 +3,248 @@ jurisdiction: "LU"
 number: "854a"
 title: "Normalarbeitsvertrag für das landwirtschaftliche Arbeitsverhältnis"
 lang: "de"
-version: "2000-05-15"
-source: "https://www.lexfind.ch/tolv/58449/de"
+version: "2007-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/854a/versions/2390/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11051"
-format: "pdf"
+format: "lexwork"
 ---
 
-Normalarbeitsvertrag
-für das landwirtschaftliche Arbeitsverhältnis
-vom 5. Mai 2000*
+854a
+
+Normalarbeitsvertrag<br>für das landwirtschaftliche Arbeitsverhältnis
+
+vom 05.05.2000 (Stand 01.01.2007)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die Artikel 359 ff. des schweizerischen Obligationenrecht s 1 und § 93 des Kantonalen Landwirtschaftsgesetzes
 
-vom 12. September 1995 2 ,
+gestützt auf die Artikel 359 ff. des schweizerischen Obligationenrechts[^1] und § 93 des Kantonalen Landwirtschaftsgesetzes vom 12. September 1995[^2],
+
 auf Antrag des Volkswirtschaftsdepartementes,
 
 beschliesst:
 
-I. Geltungsbereich und Wirkung
-§1
+# 1 Geltungsbereich und Wirkung
 
-Geltungsbereich
+###### § 1 Geltungsbereich
 
-Dieser Normalarbeitsvertrag findet Anwendung auf alle Arbeitsverhältnisse von Arbeitnehmerinnen und Arbeitnehmern, die vorwiegend in
-einem landwirtschaftlichen Betrieb oder einem landwirtschaftlichen Haushalt des Kantons Luzern beschäftigt sind.
+<sup>1</sup> Dieser Normalarbeitsvertrag findet Anwendung auf alle Arbeitsverhältnisse von Arbeitnehmerinnen und Arbeitnehmern, die vorwiegend in einem landwirtschaftlichen Betrieb oder einem landwirtschaftlichen Haushalt des Kantons Luzern beschäftigt sind.
 
-§2
+###### § 2 Wirkung
 
-Wirkung
+<sup>1</sup> Der Normalarbeitsvertrag gilt als Vertragswille, soweit nicht für einzelne Vertragsgegenstände schriftlich etwas anderes vereinbart wurde.
 
-Der Normalarbeitsvertrag gilt als Vertragswille, soweit nicht für einzelne Vertragsgegenstände schriftlich
-etwas anderes vereinbart wurde.
-1
+<sup>2</sup> Für Personen, die einem Lehrvertrag unterstehen, gelten die nachfolgenden Bestimmungen nur so weit, als der Lehrvertrag oder das Berufsbildungsrecht keine abweichenden Regelungen vorsehen.
 
-Für Personen, die einem Lehrvertrag unterstehen, gelten die nachfolgenden Bestimmungen nur so weit, als
-der Lehrvertrag oder das Berufsbildungsrecht keine abweichenden Regelungen vorsehen.
-2
+<sup>3</sup> Vorbehalten bleiben die zwingenden Vorschriften des Bundes und des kantonalen Rechts.
 
-3
+# 2 Dauer und Beendigung des Arbeitsverhältnisses
 
-Vorbehalten bleiben die zwingenden Vorschriften des Bundes und des kantonalen Rechts.
+###### § 3 Probezeit
 
-II. Dauer und Beendigung des Arbeitsverhältnisses
-§3
+<sup>1</sup> Die ersten zwei Wochen des Arbeitsverhältnisses gelten als Probezeit.
 
-Probezeit
+###### § 4 Kündigung
 
-Die ersten zwei Wochen des Arbeitsverhältnisses gelten als Probezeit.
+<sup>1</sup> Das Arbeitsverhältnis kann von den Vertragsparteien wie folgt gekündigt werden:
 
-§4
-1
+- a. während der Probezeit jederzeit mit einer Kündigungsfrist von drei Tagen,
+- b. nach Ablauf der Probezeit bis und mit fünftem Dienstjahr mit einer Kündigungsfrist von zwei Monaten auf das Ende eines Monats,
+- c. vom sechsten Dienstjahr an mit einer Kündigungsfrist von drei Monaten auf das Ende eines Monats.
 
-Kündigung
+# 3 Einsatz und Weiterbildung der Arbeitnehmerinnen und Arbeitnehmer
 
-Das Arbeitsverhältnis kann von den Vertragsparteien wie folgt gekündigt werden:
+###### § 5 Einsatz der Arbeitnehmerinnen und Arbeitnehmer
 
-a.
+<sup>1</sup> Die Arbeitnehmerinnen und Arbeitnehmer sind ihrer Ausbildung und ihren Fähigkeiten entsprechend einzusetzen.
 
-während der Probezeit jederzeit mit einer Kündigungsfrist von drei Tagen,
+<sup>2</sup> Sie sind verpflichtet, in Ausnahmefällen, namentlich während der Ferien und der freien Tage anderer Mitarbeiterinnen und Mitarbeiter, die zur Aufrechterhaltung des Betriebs notwendigen Arbeiten zu übernehmen.
 
-b. nach Ablauf der Probezeit bis und mit fünftem Dienstjahr mit einer Kündigungsfrist von zwei Monaten auf das Ende eines Monats,
-c.
+###### § 6 Aus- und Weiterbildung der Arbeitnehmerinnen und Arbeitnehmer
 
-vom sechsten Dienstjahr an mit einer Kündigungsfrist von drei Monaten auf das Ende eines Monats.
+<sup>1</sup> Der Besuch von Kursen und Vorträgen zur Aus- und Weiterbildung soll im Rahmen des Möglichen grosszügig gestattet und gefördert werden.
 
-III. Einsatz und Weiterbildung der Arbeitnehmerinnen und Arbeitnehmer
+<sup>2</sup> Kurse und Vorträge werden auf Ferien und Freizeit nicht angerechnet, wenn ihr Besuch von der Arbeitgeberin oder vom Arbeitgeber angeordnet wurde.
 
-§5
+# 4 Arbeitszeit, Freizeit, Ferien und Urlaub
 
-Einsatz der Arbeitnehmerinnen und Arbeitnehmer
+###### § 7 Arbeitszeit
 
-Die Arbeitnehmerinnen und Arbeitnehmer sind ihrer Ausbildung und ihren Fähigkeiten entsprechend
-einzusetzen.
-1
+<sup>1</sup> Die tägliche Arbeitszeit darf normalerweise zehn Stunden nicht übersteigen.
 
-Sie sind verpflichtet, in Ausnahmefällen, namentlich während der Ferien und der freien Tage anderer
-Mitarbeiterinnen und Mitarbeiter, die zur Aufrechterhaltung des Betriebs notwendigen Arbeiten zu
-übernehmen.
-2
+<sup>2</sup> Die Vertragsparteien können eine kürzere Arbeitszeit oder besondere Sommer- und Winterarbeitszeiten vereinbaren. Bei unterschiedlichen Sommer- und Winterarbeitszeiten darf die ordentliche Arbeitszeit, bezogen auf ein ganzes Dienstjahr, nicht überschritten werden.
 
-§6
+<sup>3</sup> Die Arbeitszeiten sind den Kräften der Arbeitnehmerinnen und Arbeitnehmer und den übrigen Umständen anzupassen.
 
-Aus- und Weiterbildung der Arbeitnehmerinnen und Arbeitnehmer
+<sup>4</sup> Die Arbeitnehmerinnen und Arbeitnehmer haben bei Bedarf die ihnen zumutbare Überzeitarbeit zu leisten. Diese wird im gegenseitigen Einverständnis mit mehr Freizeit oder längeren Ferien kompensiert oder mit einem Lohnzuschlag von 25 Prozent vergütet. Die Arbeitgeberinnen und Arbeitgeber haben eine einwandfreie Kontrolle der Überstunden zu führen. Die Überstunden sind am Ende jedes Monats festzuhalten. Werden Überstunden kompensiert, sind sie im Verlauf der nächsten drei Monate zu beziehen.
 
-Der Besuch von Kursen und Vorträgen zur Aus- und Weiterbildung soll im Rahmen des Möglichen
-grosszügig gestattet und gefördert werden.
-1
+###### § 8 Freizeit
 
-Kurse und Vorträge werden auf Ferien und Freizeit nicht angerechnet, wenn ihr Besuch von der
-Arbeitgeberin oder vom Arbeitgeber angeordnet wurde.
-2
+<sup>1</sup> Die Arbeitnehmerinnen und Arbeitnehmer haben Anspruch auf eineinhalb freie Tage pro Woche. Mindestens zweimal im Monat muss ein Ruhetag auf einen Sonntag fallen. Wenn dies nicht möglich ist, erhalten die Arbeitnehmerinnen und Arbeitnehmer einen Zuschlag von 25 Prozent auf ihren Lohn.
 
-IV. Arbeitszeit, Freizeit, Ferien und Urlaub
-§7
-1
+<sup>2</sup> An Sonn- und Feiertagen sind nur die unbedingt notwendigen Arbeiten auszuführen. Sofern die Arbeitsbeanspruchung an einem Sonn- oder Feiertag drei Stunden nicht übersteigt und lediglich entweder auf den Morgen oder auf den Abend fällt, kann die verbleibende Freizeit den Arbeitnehmerinnen und Arbeitnehmern mit deren Zustimmung als freier Halbtag angerechnet werden; der restliche freie Tag kann ihnen an einem Werktag gewährt werden.
 
-Arbeitszeit
+<sup>3</sup> Unter besonderen Umständen können den Arbeitnehmerinnen und Arbeitnehmern mit deren Zustimmung ausnahmsweise mehrere freie Tage zusammenhängend oder statt eines freien Tages zwei freie Halbtage eingeräumt werden.
 
-Die tägliche Arbeitszeit darf normalerweise zehn Stunden nicht übersteigen.
+<sup>4</sup> Bei der Beanspruchung und der Gewährung der Freizeit ist auf die Bedürfnisse beider Vertragsparteien angemessen Rücksicht zu nehmen.
 
-Die Vertragsparteien können eine kürzere Arbeitszeit oder besondere Sommer- und Winterarbeitszeiten
-vereinbaren. Bei unterschiedlichen Sommer- und Winterarbeitszeiten darf die ordentliche Arbeitszeit,
-bezogen auf ein ganzes Dienstjahr, nicht überschritten werden.
-2
+###### § 9 Ferien
 
-Die Arbeitszeiten sind den Kräften der Arbeitnehmerinnen und Arbeitnehmer und den übrigen Umständen
-anzupassen.
-3
+<sup>1</sup> Die Arbeitnehmerinnen und Arbeitnehmer haben Anspruch auf folgende bezahlte Ferien:
 
-Die Arbeitnehmerinnen und Arbeitnehmer haben bei Bedarf die ihnen zumutbare Überzeitarbeit zu leisten.
-Diese wird im gegenseitigen Einverständnis mit mehr Freizeit oder längeren Ferien kompensiert oder mit
-einem Lohnzuschlag von 25 Prozent vergütet. Die Arbeitgeberinnen und Arbeitgeber haben eine
-einwandfreie Kontrolle der Überstunden zu führen. Die Überstunden sind am Ende jedes Monats
-festzuhalten. Werden Überstunden kompensiert, sind sie im Verlauf der nächsten drei Monate zu beziehen.
-4
+- a. Jugendliche bis zum vollendeten 20. Lebensjahr:
+- b. über 50-jährige Arbeitnehmerinnen oder Arbeitnehmer:
+- c. alle übrigen Arbeitnehmerinnen und Arbeitnehmer:
 
-§8
+<sup>2</sup> Für ein angebrochenes Dienstjahr sind Ferien entsprechend der Dauer des Arbeitsverhältnisses im betreffenden Dienstjahr zu gewähren.
 
-Freizeit
+<sup>3</sup> Die Arbeitgeberin oder der Arbeitgeber bestimmt den Zeitpunkt der Ferien und nimmt dabei auf die Wünsche der Arbeitnehmerinnen und Arbeitnehmer so weit Rücksicht, als dies mit den Interessen des Betriebs oder des Haushalts vereinbar ist. Die Ferien können in gegenseitigem Einverständnis aufgeteilt werden, wobei mindestens zwei Ferienwochen zusammenhängen müssen.
 
-Die Arbeitnehmerinnen und Arbeitnehmer haben Anspruch auf eineinhalb freie Tage pro Woche.
-Mindestens zweimal im Monat muss ein Ruhetag auf einen Sonntag fallen. Wenn dies nicht möglich ist,
-erhalten die Arbeitnehmerinnen und Arbeitnehmer einen Zuschlag von 25 Prozent auf ihren Lohn.
-1
+###### § 10 Urlaub
 
-An Sonn- und Feiertagen sind nur die unbedingt notwendigen Arbeiten auszuführen. Sofern die
-Arbeitsbeanspruchung an einem Sonn- oder Feiertag drei Stunden nicht übersteigt und lediglich entweder auf
-den Morgen oder auf den Abend fällt, kann die verbleibende Freizeit den Arbeitnehmerinnen und
-Arbeitnehmern mit deren Zustimmung als freier Halbtag angerechnet werden; der restliche freie Tag kann
-2
+<sup>1</sup> Die Arbeitnehmerinnen und Arbeitnehmer haben bei folgenden Ereignissen Anrecht auf einen Urlaub, ohne dass ihnen diese Tage als Ruhetage oder Ferien angerechnet werden:
 
-ihnen an einem Werktag gewährt werden.
+- a. \* höchstens drei Tage: eigene Heirat oder Eintragung der Partnerschaft; Tod des Ehegatten oder des eingetragenen Partners sowie von Verwandten in auf- und absteigender Linie,
+- b. höchstens zwei Tage: Niederkunft der Ehegattin; Wechsel der eigenen Wohnung,
+- c. \* höchstens ein Tag: Taufe sowie Heirat oder Eintragung der Partnerschaft eines Kindes; Tod von Geschwistern, Schwiegereltern oder Schwägerinnen und Schwägern; Tod von Geschwistern oder Eltern des eingetragenen Partners sowie von eingetragenen Partnern der Geschwister.
 
-Unter besonderen Umständen können den Arbeitnehmerinnen und Arbeitnehmern mit deren Zustimmung
-ausnahmsweise mehrere freie Tage zusammenhängend oder statt eines freien Tages zwei freie Halbtage
-eingeräumt werden.
-3
+###### § 11 Ersatz für Kost und Logis
 
-Bei der Beanspruchung und der Gewährung der Freizeit ist auf die Bedürfnisse beider Vertragsparteien
-angemessen Rücksicht zu nehmen.
-4
+<sup>1</sup> Haben die Arbeitnehmerinnen und Arbeitnehmer Anspruch auf Kost und Logis, besteht dieser Anspruch auch während der Ferien, der Freizeit und des Urlaubs. Fällt die Leistung von Kost und Logis während der Ferien, der Freizeit und des Urlaubs aus, hat die Arbeitgeberin oder der Arbeitgeber eine Kostgeldentschädigung nach den Ansätzen der eidgenössischen Alters- und Hinterbliebenen-Versicherung zu entrichten.
 
-§9
-1
+# 5 Lohn
 
-Ferien
+###### § 12 Art und Höhe des Lohns
 
-Die Arbeitnehmerinnen und Arbeitnehmer haben Anspruch auf folgende bezahlte Ferien:
+<sup>1</sup> Der Lohn soll dem Aufgabenbereich, dem Ausbildungsstand und den Fähigkeiten der Arbeitnehmerinnen und Arbeitnehmer entsprechen. Er ist jährlich wenigstens einmal zu überprüfen und den Leistungen und den Dienstjahren der Arbeitnehmerin oder des Arbeitnehmers sowie einer allfälligen Teuerung anzupassen.
 
-a.
+<sup>2</sup> Leben die Arbeitnehmerinnen und Arbeitnehmer in Hausgemeinschaft mit den Arbeitgeberinnen und Arbeitgebern, bilden Unterkunft und Verpflegung einen Teil des Lohns.
 
-Jugendliche bis zum vollendeten 20. Lebensjahr
+<sup>3</sup> Die Familien- und Kinderzulagen dürfen bei der Festsetzung des Lohns nicht berücksichtigt werden und sind ohne irgendwelche Abzüge auszurichten.
 
-5 Wochen
+###### § 13 Auszahlung des Lohns
 
-b. über 50-jährige Arbeitnehmerinnen oder Arbeitnehmer
+<sup>1</sup> Der Geldlohn samt Sozialzulagen und die Vergütung für Überstundenarbeit sind spätestens am Ende jedes Monats auszuzahlen.
 
-5 Wochen
+<sup>2</sup> Spätestens bei der Auszahlung des Lohns hat die Arbeitgeberin oder der Arbeitgeber der Arbeitnehmerin oder dem Arbeitnehmer eine schriftliche Lohnabrechnung zu übergeben.
 
-c.
+###### § 14 Lohnrückbehalt
 
-4 Wochen
+<sup>1</sup> Die Arbeitgeberin oder der Arbeitgeber kann einen Zehntel des Monatslohns (Geld- und Naturallohn) zurückbehalten. Hat die Arbeitgeberin oder der Arbeitgeber eine Vermittlungsgebühr und/oder Reisekosten entrichtet, darf sie oder er zusätzlich einen Lohnanteil in der Höhe dieser Auslagen zurückbehalten. Insgesamt darf jedoch höchstens ein Drittel des ersten Monatslohns zurückbehalten werden.
 
-alle übrigen Arbeitnehmerinnen und Arbeitnehmer
+<sup>2</sup> Soweit der Lohnrückbehalt nicht als Ersatz für Vermittlungsgebühren und Reisekosten vorgenommen wurde, gilt er als Sicherheit für die Forderungen der Arbeitgeberin oder des Arbeitgebers und ist nach den Vorschriften über die Kaution (Art. 330 OR) zu verwalten.
 
-Für ein angebrochenes Dienstjahr sind Ferien entsprechend der Dauer des Arbeitsverhältnisses im
-betreffenden Dienstjahr zu gewähren.
-2
+###### § 15 Lohn bei Arbeitsverhinderung
 
-Die Arbeitgeberin oder der Arbeitgeber bestimmt den Zeitpunkt der Ferien und nimmt dabei auf die
-Wünsche der Arbeitnehmerinnen und Arbeitnehmer so weit Rücksicht, als dies mit den Interessen des
-Betriebs oder des Haushalts vereinbar ist. Die Ferien können in gegenseitigem Einverständnis aufgeteilt
-werden, wobei mindestens zwei Ferienwochen zusammenhängen müssen.
-3
+<sup>1</sup> Werden die Arbeitnehmerinnen und Arbeitnehmer aus Gründen, die in ihrer Person liegen, wie Krankheit, Unfall, Erfüllung gesetzlicher Pflichten oder Ausübung eines öffentlichen Amtes, ohne ihr Verschulden an der Arbeitsleistung verhindert, so besteht nach beendigter Probezeit ein Anspruch auf Geld- und Naturallohn. Der Anspruch beträgt innerhalb von zwölf Monaten
 
-§ 10
+- a. im 1. und 2. Dienstjahr:
+- b. vom 3. bis 5. Dienstjahr:
+- c. vom 6. bis 10. Dienstjahr:
+- d. vom 11. Dienstjahr an:
 
-Urlaub
+<sup>2</sup> Bei Schwangerschaft und Niederkunft der Arbeitnehmerin hat die Arbeitgeberin oder der Arbeitgeber den Lohn im gleichen Umfang zu entrichten.
 
-Die Arbeitnehmerinnen und Arbeitnehmer haben bei folgenden Ereignissen Anrecht auf einen Urlaub, ohne dass ihnen diese Tage als Ruhetage
-oder Ferien angerechnet werden:
-a.
+<sup>3</sup> Die Lohnausfallentschädigung fällt in diesen Fällen der Arbeitgeberin oder dem Arbeitgeber zu.
 
-höchstens drei Tage:
-eigene Heirat; Tod des Ehegatten, von Verwandten in auf- und absteigender Linie,
+###### § 16 Dienstaltersgeschenke
 
-b. höchstens zwei Tage:
-Niederkunft der Ehegattin; Wechsel der eigenen Wohnung,
-c.
+<sup>1</sup> Die Arbeitnehmerinnen und Arbeitnehmer haben Anspruch auf folgende Dienstaltersgeschenke:
 
-höchstens ein Tag:
-Taufe und Heirat eines Kindes; Tod von Geschwistern, Schwiegereltern oder Schwägerinnen und Schwägern.
+- a. einen Fünftel des Monatslohns nach 5 Dienstjahren,
+- b. einen Drittel des Monatslohns nach 10 Dienstjahren,
+- c. die Hälfte des Monatslohns nach 15 Dienstjahren,
+- d. drei Viertel des Monatslohns nach 20 Dienstjahren,
+- e. einen Monatslohn nach 25 Dienstjahren.
 
-§ 11
+<sup>2</sup> Will die Arbeitnehmerin oder der Arbeitnehmer das Dienstaltersgeschenk ganz oder teilweise in der Form von Ferien beziehen, teilt er dies der Arbeitgeberin oder dem Arbeitgeber rechtzeitig mit. Die Bestimmungen über die Ferien sind anzuwenden.
 
-Ersatz für Kost und Logis
+<sup>3</sup> Ein Dienstaltersgeschenk von einem Monatslohn berechtigt zu einem Ferienbezug von 22 Arbeitstagen. Ein Dienstaltersgeschenk von weniger als einem Monatslohn ergibt einen entsprechend geringeren Ferienanspruch.
 
-Haben die Arbeitnehmerinnen und Arbeitnehmer Anspruch auf Kost und Logis, besteht dieser Anspruch auch während der Ferien, der Freizeit
-und des Urlaubs. Fällt die Leistung von Kost und Logis während der Ferien, der Freizeit und des Urlaubs aus, hat die Arbeitgeberin oder der
-Arbeitgeber eine Kostgeldentschädigung nach den Ansätzen der eidgenössischen Alters- und Hinterbliebenen-Versicherung zu entrichten.
+# 6 Arbeitsbedingungen der weiblichen und der jugendlichen Arbeitnehmerschaft
 
-V. Lohn
-§ 12
-1
+###### § 17 Rechtsverweis
 
-Art und Höhe des Lohns
+<sup>1</sup> Für die Arbeitsbedingungen der weiblichen und der jugendlichen Arbeitnehmerschaft gelten sinngemäss die besonderen Bestimmungen des Bundesrechts über die Arbeit in Industrie, Gewerbe und Handel.
 
-Der Lohn soll dem Aufgabenbereich, dem Ausbildungsstand und den Fähigkeiten der Arbeitnehmerinnen
-und Arbeitnehmer entsprechen. Er ist jährlich wenigstens einmal zu überprüfen und den Leistungen und den
-Dienstjahren der Arbeitnehmerin oder des Arbeitnehmers sowie einer allfälligen Teuerung anzupassen.
-1
+# 7 Unfall- und Krankenversicherung
 
-Leben die Arbeitnehmerinnen und Arbeitnehmer in Hausgemeinschaft mit den Arbeitgeberinnen und
-Arbeitgebern, bilden Unterkunft und Verpflegung einen Teil des Lohns.
-2
+###### § 18 Unfallversicherung
 
-Die Familien- und Kinderzulagen dürfen bei der Festsetzung des Lohns nicht berücksichtigt werden und
-sind ohne irgendwelche Abzüge auszurichten.
-3
+<sup>1</sup> Für die Unfallversicherung gelten das Bundesgesetz über die Unfallversicherung (UVG)[^3] und die dazu erlassenen Vollzugsvorschriften.
 
-§ 13
+<sup>2</sup> Die Prämien für die Versicherung der Berufsunfälle und der Berufskrankheiten trägt die Arbeitgeberin oder der Arbeitgeber, diejenigen für die Versicherung der Nichtberufsunfälle die Arbeitnehmerin oder der Arbeitnehmer.
 
-Auszahlung des Lohns
+<sup>3</sup> Die Lohnausfallentschädigung für die Dauer der Lohnfortzahlung fällt der Arbeitgeberin oder dem Arbeitgeber zu.
 
-Der Geldlohn samt Sozialzulagen und die Vergütung für Überstundenarbeit sind spätestens am Ende jedes
-Monats auszuzahlen.
-1
+###### § 19 Krankenversicherung
 
-Spätestens bei der Auszahlung des Lohns hat die Arbeitgeberin oder der Arbeitgeber der Arbeitnehmerin
-oder dem Arbeitnehmer eine schriftliche Lohnabrechnung zu übergeben.
-2
+<sup>1</sup> Die obligatorische Grundversicherung richtet sich nach den Bestimmungen des Bundesgesetzes über die Krankenversicherung (KVG)[^4]. Eine allfällige Prämienverbilligung für die Grundversicherung ist von der Arbeitnehmerin oder vom Arbeitnehmer zu beantragen und fällt ihr oder ihm zu.
 
-§ 14
+<sup>2</sup> Die Arbeitgeberin oder der Arbeitgeber hat dafür zu sorgen, dass die Arbeitnehmerin oder der Arbeitnehmer eine Taggeldversicherung abschliesst, welche 80 Prozent des Geld- und Naturallohnes ab 31. Krankheitstag deckt. Die Wahl des Versicherungsträgers ist Sache der direkten Verständigung zwischen der Arbeitgeberin oder dem Arbeitgeber und der Arbeitnehmerin oder dem Arbeitnehmer. Ist eine solche Verständigung nicht möglich, bestimmt die Arbeitgeberin oder der Arbeitgeber die Kasse. Die Prämien gehen je zur Hälfte zulasten der Arbeitgeberin oder des Arbeitgebers und der Arbeitnehmerin oder des Arbeitnehmers. Fehlt eine Krankentaggeldversicherung, hat die Arbeitgeberin oder der Arbeitgeber die Leistungen bei fehlendem Versicherungsschutz zu erbringen.
 
-Lohnrückbehalt
+<sup>3</sup> Das der Arbeitnehmerin oder dem Arbeitnehmer von der Versicherung bezahlte Krankentaggeld kann die Arbeitgeberin oder der Arbeitgeber vom geschuldeten Lohn abziehen.
 
-Die Arbeitgeberin oder der Arbeitgeber kann einen Zehntel des Monatslohns (Geld- und Naturallohn)
-zurückbehalten. Hat die Arbeitgeberin oder der Arbeitgeber eine Vermittlungsgebühr und/oder Reisekosten
-entrichtet, darf sie oder er zusätzlich einen Lohnanteil in der Höhe dieser Auslagen zurückbehalten.
-Insgesamt darf jedoch höchstens ein Drittel des ersten Monatslohns zurückbehalten werden.
-1
+# 8 Berufliche Vorsorge und Abgangsentschädigung
 
-Soweit der Lohnrückbehalt nicht als Ersatz für Vermittlungsgebühren und Reisekosten vorgenommen
-wurde, gilt er als Sicherheit für die Forderungen der Arbeitgeberin oder des Arbeitgebers und ist nach den
-Vorschriften über die Kaution (Art. 330 OR) zu verwalten.
-2
+###### § 20 Berufliche Vorsorge
 
-§ 15
+<sup>1</sup> Die Arbeitgeberin oder der Arbeitgeber hat die Arbeitnehmerin oder den Arbeitnehmer gemäss Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)[^5] zu versichern, sofern sie oder er der obligatorischen beruflichen Vorsorge untersteht. Der Beitrag der Arbeitgeberin oder des Arbeitgebers für die berufliche Vorsorge gemäss BVG muss mindestens gleich hoch sein wie jener der Arbeitnehmerin oder des Arbeitnehmers.
 
-Lohn bei Arbeitsverhinderung
+###### § 21 Abgangsentschädigung
 
-Werden die Arbeitnehmerinnen und Arbeitnehmer aus Gründen, die in ihrer Person liegen, wie Krankheit,
-Unfall, Erfüllung gesetzlicher Pflichten oder Ausübung eines öffentlichen Amtes, ohne ihr Verschulden an
-der Arbeitsleistung verhindert, so besteht nach beendigter Probezeit ein Anspruch auf Geld- und Naturallohn.
-Der Anspruch beträgt innerhalb von zwölf Monaten
-1
+<sup>1</sup> Endigt das Arbeitsverhältnis einer mindestens 50 Jahre alten Arbeitnehmerin oder eines mindestens 50 Jahre alten Arbeitnehmers nach 20 oder mehr Dienstjahren, hat die Arbeitgeberin oder der Arbeitgeber folgende Abgangsentschädigung auszurichten:
 
-a.
+- a. 20–25 Dienstjahre:
+- b. 26–30 Dienstjahre:
+- c. 31–35 Dienstjahre:
+- d. 36-40 Dienstjahre:
+- e. über 40 Dienstjahre:
 
-im 1. und 2. Dienstjahr
+<sup>2</sup> Der Monatslohn umfasst den Geld- und den Naturallohn.
 
-1 Monat
+<sup>3</sup> Im Übrigen richtet sich die Pflicht der Arbeitgeberin oder des Arbeitgebers zur Entrichtung einer Abgangsentschädigung, namentlich auch der Wegfall der Entschädigung infolge Ersatzleistungen, nach den Artikeln 339b ff. OR.
 
-b. vom 3. bis 5. Dienstjahr
+# 9 Zivilrechtspflege
 
-2 Monate
+###### § 22 Streitigkeiten
 
-c.
+<sup>1</sup> Die Zivilrechtspflege wird durch Artikel 343 OR geregelt.
 
-3 Monate
+# 10 Schlussbestimmungen
 
-vom 6. bis 10. Dienstjahr
+###### § 23 Aushändigung des Normalarbeitsvertrags
 
-d. vom 11. Dienstjahr an
+<sup>1</sup> Die Arbeitgeberin oder der Arbeitgeber hat jeder Arbeitnehmerin und jedem Arbeitnehmer ein Exemplar dieses Normalarbeitsvertrags auszuhändigen. Dieselbe Pflicht besteht bei Änderungen dieses Normalarbeitsvertrags oder wichtiger, das landwirtschaftliche Arbeitsverhältnis betreffender Bestimmungen des schweizerischen Obligationenrechts.
 
-4 Monate
+###### § 24 Aufhebung eines Erlasses
 
-Bei Schwangerschaft und Niederkunft der Arbeitnehmerin hat die Arbeitgeberin oder der Arbeitgeber den
-Lohn im gleichen Umfang zu entrichten.
-2
+<sup>1</sup> Der Normalarbeitsvertrag für das landwirtschaftliche Arbeitsverhältnis vom 22. Dezember 1972[^6] wird aufgehoben.
 
-3
+###### § 25 Inkrafttreten
 
-Die Lohnausfallentschädigung fällt in diesen Fällen der Arbeitgeberin oder dem Arbeitgeber zu.
+<sup>1</sup> Dieser Normalarbeitsvertrag tritt am 15. Mai 2000 in Kraft. Er ist zu veröffentlichen.
 
-§ 16
-1
+K 2000 1224 | G 2000 193
 
-Dienstaltersgeschenke
+# Änderungstabelle - nach Paragraf
 
-1
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 05.05.2000 | 15.05.2000 | Erstfassung | K 2000 1224 \| G 2000 193 |
+| § 10 Abs. 1, a. | 01.12.2006 | 01.01.2007 | geändert | G 2006 377 |
+| § 10 Abs. 1, c. | 01.12.2006 | 01.01.2007 | geändert | G 2006 377 |
 
-Die Arbeitnehmerinnen und Arbeitnehmer haben Anspruch auf folgende Dienstaltersgeschenke:
-–
+# Änderungstabelle - nach Beschlussdatum
 
-einen Fünftel des Monatslohns nach 5 Dienstjahren,
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 05.05.2000 | 15.05.2000 | Erlass | Erstfassung | K 2000 1224 \| G 2000 193 |
+| 01.12.2006 | 01.01.2007 | § 10 Abs. 1, a. | geändert | G 2006 377 |
+| 01.12.2006 | 01.01.2007 | § 10 Abs. 1, c. | geändert | G 2006 377 |
 
-–
-
-einen Drittel des Monatslohns nach 10 Dienstjahren,
-
-–
-
-die Hälfte des Monatslohns nach 15 Dienstjahren,
-
-–
-
-drei Viertel des Monatslohns nach 20 Dienstjahren,
-
-–
-
-einen Monatslohn nach 25 Dienstjahren.
-
-Will die Arbeitnehmerin oder der Arbeitnehmer das Dienstaltersgeschenk ganz oder teilweise in der Form
-von Ferien beziehen, teilt er dies der Arbeitgeberin oder dem Arbeitgeber rechtzeitig mit. Die Bestimmungen
-über die Ferien sind anzuwenden.
-2
-
-Ein Dienstaltersgeschenk von einem Monatslohn berechtigt zu einem Ferienbezug von 22 Arbeitstagen. Ein
-Dienstaltersgeschenk von weniger als einem Monatslohn ergibt einen entsprechend geringeren
-Ferienanspruch.
-3
-
-VI. Arbeitsbedingungen der weiblichen und der jugendlichen Arbeitnehmerschaft
-§ 17
-
-Rechtsverweis
-
-Für die Arbeitsbedingungen der weiblichen und der jugendlichen Arbeitnehmerschaft gelten sinngemäss die besonderen Bestimmungen des
-Bundesrechts über die Arbeit in Industrie, Gewerbe und Handel.
-
-VII. Unfall- und Krankenversicherung
-§ 18
-
-Unfallversicherung
-
-Für die Unfallversicherung gelten das Bundesgesetz über die Unfallversicherung (UVG) 3 und die dazu
-erlassenen Vollzugsvorschriften.
-1
-
-Die Prämien für die Versicherung der Berufsunfälle und der Berufskrankheiten trägt die Arbeitgeberin oder
-der Arbeitgeber, diejenigen für die Versicherung der Nichtberufsunfälle die Arbeitnehmerin oder der
-Arbeitnehmer.
-2
-
-Die Lohnausfallentschädigung für die Dauer der Lohnfortzahlung fällt der Arbeitgeberin oder dem
-Arbeitgeber zu.
-3
-
-§ 19
-
-Krankenversicherung
-
-Die obligatorische Grundversicherung richtet sich nach den Bestimmungen des Bundesgesetzes über die
-Krankenversicherung (KVG) 4 . Eine allfällige Prämienverbilligung für die Grundversicherung ist von der
-Arbeitnehmerin oder vom Arbeitnehmer zu beantragen und fällt ihr oder ihm zu.
-1
-
-2
-
-Die Arbeitgeberin oder der Arbeitgeber hat dafür zu sorgen, dass die Arbeitnehmerin oder der Arbeitnehmer
-
-eine Taggeldversicherung abschliesst, welche 80 Prozent des Geld- und Naturallohnes ab 31. Krankheitstag
-deckt. Die Wahl des Versicherungsträgers ist Sache der direkten Verständigung zwischen der Arbeitgeberin
-oder dem Arbeitgeber und der Arbeitnehmerin oder dem Arbeitnehmer. Ist eine solche Verständigung nicht
-möglich, bestimmt die Arbeitgeberin oder der Arbeitgeber die Kasse. Die Prämien gehen je zur Hälfte
-zulasten der Arbeitgeberin oder des Arbeitgebers und der Arbeitnehmerin oder des Arbeitnehmers. Fehlt eine
-Krankentaggeldversicherung, hat die Arbeitgeberin oder der Arbeitgeber die Leistungen bei fehlendem
-Versicherungsschutz zu erbringen.
-
-Das der Arbeitnehmerin oder dem Arbeitnehmer von der Versicherung bezahlte Krankentaggeld kann die
-Arbeitgeberin oder der Arbeitgeber vom geschuldeten Lohn abziehen.
-3
-
-VIII. Berufliche Vorsorge und Abgangsentschädigung
-§ 20
-
-Berufliche Vorsorge
-
-Die Arbeitgeberin oder der Arbeitgeber hat die Arbeitnehmerin oder den Arbeitnehmer gemäss Bundesgesetz über die berufliche Alters-,
-Hinterlassenen- und Invalidenvorsorge (BVG) 5 zu versichern, sofern sie oder er der obligatorischen beruflichen
-
-Vorsorge untersteht. Der Beitrag der Arbeitgeberin oder des Arbeitgebers für die berufliche Vorsorge gemäss
-BVG muss mindestens gleich hoch sein wie jener der Arbeitnehmerin oder des Arbeitnehmers.
-§ 21
-
-Abgangsentschädigung
-
-Endigt das Arbeitsverhältnis einer mindestens 50 Jahre alten Arbeitnehmerin oder eines mindestens 50 Jahre
-alten Arbeitnehmers nach 20 oder mehr Dienstjahren, hat die Arbeitgeberin oder der Arbeitgeber folgende
-Abgangsentschädigung auszurichten:
-1
-
-a.
-
-20–25 Dienstjahre
-
-2 Monatslöhne
-
-b. 26–30 Dienstjahre
-
-3 Monatslöhne
-
-c.
-
-31–35 Dienstjahre
-
-4 Monatslöhne
-
-d. 36-40 Dienstjahre
-
-5 Monatslöhne
-
-e.
-
-6 Monatslöhne
-
-2
-
-über 40 Dienstjahre
-
-Der Monatslohn umfasst den Geld- und den Naturallohn.
-
-Im Übrigen richtet sich die Pflicht der Arbeitgeberin oder des Arbeitgebers zur Entrichtung einer
-Abgangsentschädigung, namentlich auch der Wegfall der Entschädigung infolge Ersatzleistungen, nach den
-Artikeln 339b ff. OR.
-3
-
-IX. Zivilrechtspflege
-§ 22
-
-Streitigkeiten
-
-Die Zivilrechtspflege wird durch Artikel 343 OR geregelt.
-
-X. Schlussbestimmungen
-
-§ 23
-
-Aushändigung des Normalarbeitsvertrags
-
-Die Arbeitgeberin oder der Arbeitgeber hat jeder Arbeitnehmerin und jedem Arbeitnehmer ein Exemplar dieses Normalarbeitsvertrags
-auszuhändigen. Dieselbe Pflicht besteht bei Änderungen dieses Normalarbeitsvertrags oder wichtiger, das landwirtschaftliche Arbeitsverhältnis
-betreffender Bestimmungen des schweizerischen Obligationenrechts.
-
-§ 24
-
-Aufhebung eines Erlasses
-
-Der Normalarbeitsvertrag für das landwirtschaftliche Arbeitsverhältnis vom 22. Dezember 197 2 6 wird aufgehoben.
-
-§ 25
-
-Inkrafttreten
-
-Dieser Normalarbeitsvertrag tritt am 15. Mai 2000 in Kraft. Er ist zu veröffentlichen.
-
-Luzern, 5. Mai 2000
-
-Im Namen des Regierungsrates
-Der Schultheiss: Max Pfister
-Der Staatsschreiber: Viktor Baumeler
+[^1]: SR 220
+[^2]: SRL Nr. 902
+[^3]: SR 832.20
+[^4]: SR 832.10
+[^5]: SR 831.40
+[^6]: V XVIII 568 (SRL Nr. 854a)
