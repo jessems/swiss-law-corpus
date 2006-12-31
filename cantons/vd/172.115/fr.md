@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.115"
 title: "LOI sur l'organisation du Conseil d'Etat"
 lang: "fr"
-version: "2005-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/613f282e-3b8d-4aaa-b138-1b48919d9ebd/html"
+version: "2007-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/3934af1f-7fda-4f9a-b227-46a6c8914812/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21232"
 format: "portal-html"
 ---
@@ -51,11 +51,19 @@ décrète
 
 ###### Art. 8 Incompatibilité de parenté[^8]
 
-<sup>1</sup> Les époux, les conjoints de frères ou soeurs, les parents et les alliés en ligne directe et, dans la ligne collatérale, les parents et les alliés jusqu'au quatrième degré inclusivement, ne peuvent être en même temps membres du Conseil d'Etat.
+<sup>1</sup> Ne peuvent être en même temps membres du Conseil d'Etat :
+
+- a. les époux, les partenaires enregistrés et les personnes menant de fait une vie de couple;
+- b. une personne et le frère ou la soeur de son conjoint, de son partenaire enregistré ou de la personne menant de fait une vie de couple avec elle;
+- c. les parents et les alliés en ligne directe et, dans la ligne collatérale, les parents et les alliés jusqu'au quatrième degré inclusivement.
 
 ###### Art. 9[^9]
 
-<sup>1</sup> Les époux, les conjoints de frères ou soeurs, les parents et les alliés en ligne directe et, dans la ligne collatérale, les parents et les alliés jusqu'au troisième degré inclusivement, ne peuvent siéger en même temps, l'un au Conseil d'Etat, l'autre au Tribunal cantonal.
+<sup>1</sup> Ne peuvent siéger en même temps, l'un au Conseil d'Etat, l'autre au Tribunal cantonal :
+
+- a. les époux, les partenaires enregistrés, les personnes menant de fait une vie de couple;
+- b. une personne et le frère ou la soeur de son conjoint, de son partenaire enregistré ou de la personne menant de fait une vie de couple avec elle;
+- c. les parents et les alliés en ligne directe et, dans la ligne collatérale, les parents et les alliés jusqu'au troisième degré inclusivement.
 
 ###### Art. 10
 
@@ -254,7 +262,7 @@ décrète
 
 ###### Art. 45 Récusation[^27]
 
-<sup>1</sup> Un membre du Conseil d'Etat ne peut prendre part à une décision qui l'intéresse à titre privé ou qui concerne son conjoint, l'un de ses parents ou alliés jusqu'au quatrième degré inclusivement. Le Conseil d'Etat décide de la récusation; si celle-ci est admise, le magistrat en cause se retire.
+<sup>1</sup> Un membre du Conseil d'Etat ne peut prendre part à une décision qui l'intéresse à titre privé ou qui concerne son conjoint, son partenaire enregistré, la personne avec laquelle il mène de fait une vie de couple, l'un de ses parents ou alliés jusqu'au quatrième degré inclusivement. Le Conseil d'Etat décide de la récusation; si celle-ci est admise, le magistrat en cause se retire.
 
 <sup>2</sup> Il est fait mention de ces circonstances au procès-verbal.
 
