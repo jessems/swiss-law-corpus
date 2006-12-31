@@ -4,8 +4,8 @@ sr: "414.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/210_210_210"
 title: "Legge federale del 4 ottobre 1991 sui politecnici federali (Legge sui PF)"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sui politecnici federali
 414.110
 
 (Legge sui PF)
-del 4 ottobre 1991 (Stato 13 dicembre 2005)
+del 4 ottobre 1991 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 27 e 27sexies della Costituzione federale1;2
@@ -147,7 +147,7 @@ Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4265 4276; FF 2002 3125).
 
-Politecnici federali - LF
+Politecnici federali – LF
 
 414.110
 
@@ -296,7 +296,7 @@ Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4265 4276; FF 2002 3125).
 
-Politecnici federali - LF
+Politecnici federali – LF
 
 414.110
 
@@ -458,7 +458,7 @@ RS 172.220.1
 RS 172.222.0
 RS 831.10
 
-Politecnici federali - LF
+Politecnici federali – LF
 
 414.110
 
@@ -621,7 +621,7 @@ Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4265 4276; FF 2002 3125).
 
-Politecnici federali - LF
+Politecnici federali – LF
 
 414.110
 
@@ -766,7 +766,7 @@ Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 200
 Nuovo testo del per. giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4265 4276; FF 2002 3125).
 
-Politecnici federali - LF
+Politecnici federali – LF
 
 414.110
 
@@ -898,7 +898,7 @@ Tasse
 
 12
 
-Politecnici federali - LF
+Politecnici federali – LF
 
 414.110
 
@@ -989,31 +989,32 @@ Art. 3746
 
 Protezione giuridica
 
-1 Contro le decisioni degli organi dei PF e degli istituti di ricerca è ammissibile il
+1 Sempre che la presente legge non disponga altrimenti, la protezione giuridica è
 
-ricorso alla Commissione di ricorso dei PF (art. 37a).
-2 Contro le decisioni del Consiglio dei PF e della Commissione di ricorso dei PF è
+retta dalle disposizioni generali sull’amministrazione della giustizia federale.
+2 Il Consiglio dei PF, i PF e gli istituti di ricerca sono legittimati a ricorrere contro le
 
-ammissibile il ricorso:
+decisioni su ricorso nella cause in cui hanno pronunciato come autorità di prima
+istanza. Le assemblee delle scuole sono legittimate a ricorrere contro le decisioni in
+materia di cogestione.
+3 La Commissione di ricorso dei PF giudica i ricorsi contro le decisioni dei PF e
+
+degli istituti di ricerca in materia di:
 a.
 
-alla Commissione di ricorso in materia di personale, se si tratta di decisioni
-in materia di personale;
+rapporti di lavoro di diritto pubblico;
 
 b.
 
-alla Commissione di ricorso dei PF, negli altri casi.
+ammissione agli studi;
 
-3 Contro le decisioni della Commissione di ricorso dei PF possono ricorrere anche i
+c.
 
-PF, gli istituti di ricerca, le assemblee delle scuole, queste ultime limitatamente a
-questioni relative alla cogestione.
-4 Nei ricorsi contro risultati d’esami e promozioni non può essere invocata l’inade-
+esito di esami e promozioni.
 
-guatezza.
-5 Per il rimanente, si applicano le prescrizioni della procedura amministrativa fede-
+4 Nelle procedure di ricorso contro le decisioni in materia di esito di esami e promo-
 
-rale.
+zioni non può essere invocata l’inadeguatezza.
 
 44
 45
@@ -1025,10 +1026,10 @@ Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 200
 (RU 2003 4265 4276; FF 2002 3125).
 Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4265 4276; FF 2002 3125).
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+Nuovo testo giusta il n. 36 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
-Politecnici federali - LF
+Politecnici federali – LF
 
 Art. 37a47
 
@@ -1052,7 +1053,7 @@ tamente le competenze del presidente nei casi urgenti o di importanza secondaria
 l’istituzione di camere con competenza decisionale autonoma.
 Art. 38
 
-Protezione dei titoli conferiti dai PF
+Protezione dei titoli conferiti dai PF48
 
 1 È punito con l’arresto o con la multa chiunque:
 
@@ -1070,11 +1071,11 @@ si serve di un titolo, tale da far credere che gli sia stato conferito da un PF.
 
 2 Il perseguimento penale spetta ai Cantoni.
 
-Capitolo 8:48 Disposizioni finali
-Sezione 1: Alta sorveglianza, norme d’esecuzione49
+Capitolo 8:49 Disposizioni finali
+Sezione 1: Alta sorveglianza, norme d’esecuzione50
 Art. 39
 
-...50
+...51
 
 1 Il Consiglio federale esercita l’alta sorveglianza sui PF e sugli istituti di ricerca.
 2 Esso emana le norme d’esecuzione. Può delegare il disciplinamento di dettaglio al
@@ -1083,17 +1084,19 @@ Consiglio dei PF.
 3 Può concludere accordi internazionali, nell’ambito della presente legge e nei limiti
 
 dei crediti stanziati.
-4 Consulta il Consiglio dei PF prima di emanare le norme d’esecuzione o di conclu-
 
-dere accordi internazionali. Le associazioni del personale vanno consultate prima di
-emanare norme relative ai rapporti di servizio.
 47
 48
+
 49
 50
+51
 
 Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4265 4276; FF 2002 3125).
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
 Originario capitolo 6.
 Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4265 4276; FF 2002 3125).
@@ -1106,42 +1109,43 @@ Abrogata dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004
 
 Scuola universitaria
 
-Sezione 2: Modifica del diritto vigente51
+4 Consulta il Consiglio dei PF prima di emanare le norme d’esecuzione o di conclu-
+
+dere accordi internazionali. Le associazioni del personale vanno consultate prima di
+emanare norme relative ai rapporti di servizio.
+
+Sezione 2: Modifica del diritto vigente52
 Art. 40
 
-Abrogazione e modifica del diritto vigente52
+Abrogazione e modifica del diritto vigente53
 
 1 Sono abrogate:
 
 1.
 
-la legge federale del 7 febbraio 185453 sull’istituzione di una Scuola politecnica svizzera;
+la legge federale del 7 febbraio 185454 sull’istituzione di una Scuola politecnica svizzera;
 
 2.
 
-la legge federale dell’11 dicembre 196454 concernente la competenza di stabilire le prestazioni della Confederazione agli ex-professori della Scuola
+la legge federale dell’11 dicembre 196455 concernente la competenza di stabilire le prestazioni della Confederazione agli ex-professori della Scuola
 politecnica federale e ai loro superstiti;
 
 3.
 
-i decreti federali del 24 giugno 197055, 20 giugno 197556, 21 marzo 198057 e
-26 giugno 198558 sui politecnici federali (disciplinamento transitorio).
+i decreti federali del 24 giugno 197056, 20 giugno 197557, 21 marzo 198058 e
+26 giugno 198559 sui politecnici federali (disciplinamento transitorio).
 
-2 Le seguenti leggi sono modificate come segue:59
+2 Le seguenti leggi sono modificate come segue:60
 
-1. Legge federale del 6 ottobre 198960 sulle finanze della Confederazione
+1. Legge federale del 6 ottobre 198961 sulle finanze della Confederazione
 Art. 1 cpv. 3
 Abrogato
 Art. 35 cpv. 2, primo periodo
 ...
-2. Legge federale del 7 ottobre 198361 sulla ricerca
+2. Legge federale del 7 ottobre 198362 sulla ricerca
 Art. 16 cpv. 1
 ...
-3. Legge federale del 20 dicembre 196862 sulla procedura amministrativa
-Art. 71d lett. i
-...
 
-51
 52
 53
 54
@@ -1152,6 +1156,7 @@ Art. 71d lett. i
 59
 60
 61
+
 62
 
 16
@@ -1168,15 +1173,20 @@ Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 200
 [RU 1985 1452]
 Cpv. 2 introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4265 4276; FF 2002 3125).
-RS 611.0. Le modificazioni qui appresso sono state inserite nella LF menzionata.
-RS 420.1. La modificazione qui appresso è stata inserita nella LF menzionata.
-RS 172.021. La modificazione qui appresso è stata inserita nella LF menzionata.
+[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
+art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
+2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64]
+RS 420.1. La modifica qui appresso è stata inserita nella LF menzionata.
 
-Politecnici federali - LF
+Politecnici federali – LF
 
 414.110
 
-Sezione 3:63
+3. Legge federale del 20 dicembre 196863 sulla procedura amministrativa
+Art. 71d lett. i
+...
+
+Sezione 3:64
 Disposizioni transitorie relative alla modifica del 21 marzo 2003
 Art. 40a
 
@@ -1220,9 +1230,10 @@ tente a statuire sui ricorsi di cui all’articolo 37 capoverso 1.
 3 Dall’entrata in vigore di detto regolamento, la Commissione di ricorso dei PF è
 
 competente a statuire sui ricorsi pendenti presso il Consiglio dei PF.
-
 63
+64
 
+RS 172.021. La modifica qui appresso è stata inserita nella LF menzionata.
 Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4265 4276; FF 2002 3125).
 
@@ -1232,19 +1243,19 @@ Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 
 Scuola universitaria
 
-Sezione 4: Referendum ed entrata in vigore64
+Sezione 4: Referendum ed entrata in vigore65
 Art. 41
 
-...65
+...66
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° febbraio 199366
+Data dell’entrata in vigore: 1° febbraio 199367
 
-64
 65
 66
+67
 
 18
 

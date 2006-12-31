@@ -4,8 +4,8 @@ sr: "414.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/210_210_210"
 title: "Bundesgesetz vom 4. Oktober 1991 über die Eidgenössischen Technischen Hochschulen (ETH-Gesetz)"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 414.110
 
 (ETH-Gesetz)
-vom 4. Oktober 1991 (Stand am 13. Dezember 2005)
+vom 4. Oktober 1991 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 27 und 27sexies der Bundesverfassung1,2
@@ -353,7 +353,7 @@ Assistenten19
 
 und Forschung an. Die Assistenten haben Gelegenheit, sich durch Forschung oder
 den Besuch von Lehrveranstaltungen weiterzubilden.
-2─3 ... 20
+2 und 3 ...20
 
 16
 17
@@ -844,8 +844,7 @@ Art. 33a
 
 Umsetzung
 
-Der ETH-Rat schliesst mit den ETH und den Forschungsanstalten Zielvereinbarungen ab und teilt die Bundesmittel zu; er stützt sich dabei insbesondere auf die
-Budgetanträge der ETH und der Forschungsanstalten.
+Der ETH-Rat schliesst mit den ETH und den Forschungsanstalten Zielvereinbarungen ab und teilt die Bundesmittel zu; er stützt sich dabei insbesondere auf die Budgetanträge der ETH und der Forschungsanstalten.
 Art. 34
 
 Berichterstattung
@@ -921,9 +920,10 @@ Art. 35
 
 Voranschlag und Rechnung
 
-1 Der ETH-Rat erstellt für den Haushalt des ETH-Bereichs den jährlichen Voran-
+1 Der
 
-schlag und die jährliche Rechnung mit Bilanz und Erfolgsrechnung nach kaufmännischen Grundsätzen und betriebswirtschaftlichen Standards.
+ETH-Rat erstellt für den Haushalt des ETH-Bereichs den jährlichen Voranschlag und die jährliche Rechnung mit Bilanz und Erfolgsrechnung nach kaufmännischen Grundsätzen und betriebswirtschaftlichen Standards.
+
 2 Er erlässt die Ausführungsbestimmungen über das Rechnungswesen in einer Ver-
 
 ordnung; diese bedarf der Genehmigung durch den Bundesrat.
@@ -991,32 +991,34 @@ Art. 3746
 
 Rechtsschutz
 
-1 Verfügungen von Organen der ETH und der Forschungsanstalten unterliegen der
+1 Das Beschwerdeverfahren richtet sich nach den allgemeinen Bestimmungen über
 
-Beschwerde an die ETH-Beschwerdekommission (Art. 37a).
-2 Verfügungen
+die Bundesrechtspflege, soweit dieses Gesetz nichts anderes bestimmt.
+2 Der
 
-des ETH-Rates und Entscheide der ETH-Beschwerdekommission
+ETH-Rat, die ETH und die Forschungsanstalten sind berechtigt, gegen
+Beschwerdeentscheide Beschwerde zu führen, wenn sie in der gleichen Sache als
+erste Instanz verfügt haben. Die Hochschulversammlungen sind zur Beschwerde
+gegen Verfügungen über Gegenstände der Mitwirkung berechtigt.
 
-unterliegen:
+3 Die ETH-Beschwerdekommission beurteilt Beschwerden gegen Verfügungen der
+
+ETH und der Forschungsanstalten betreffend:
 a.
 
-in Personalangelegenheiten: der Beschwerde an die Personalrekurskommission;
+öffentlich-rechtliche Arbeitsverhältnisse;
 
 b.
 
-in den übrigen Angelegenheiten: der Beschwerde an die ETH-Rekurskommission.
+die Zulassung zum Studium;
 
-3 Zur Beschwerde gegen Entscheide der ETH-Beschwerdekommission sind auch die
+c.
 
-ETH, die Forschungsanstalten und die Hochschulversammlungen befugt, letztere
-beschränkt auf Gegenstände der Mitwirkung.
-4 In Beschwerden gegen Ergebnisse von Prüfungen und Promotionen ist die Rüge
+das Ergebnis von Prüfungen und Promotionen.
 
-der Unangemessenheit unzulässig.
-5 Im Übrigen richtet sich das Verfahren nach den Bestimmungen über die Verwal-
+4 Mit der Beschwerde gegen Verfügungen über das Ergebnis von Prüfungen und
 
-tungsrechtspflege des Bundes.
+Promotionen kann die Unangemessenheit nicht gerügt werden.
 
 44
 45
@@ -1028,8 +1030,8 @@ Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4265 4277; BBl 2002 3465).
 Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4265 4277; BBl 2002 3465).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
+Fassung gemäss Anhang Ziff. 36 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 414.110
 
@@ -1068,15 +1070,15 @@ einen ETH-Titel führt, ohne dass er ihm verliehen worden ist;
 c.
 
 einen Titel verwendet, der den Eindruck erweckt, er sei ihm von einer ETH
-verliehen worden.
+verliehen worden.48
 
 2 Die Strafverfolgung ist Sache der Kantone.
 
-8. Kapitel:48 Schlussbestimmungen
-1. Abschnitt: Oberaufsicht, Ausführungsbestimmungen49
+8. Kapitel:49 Schlussbestimmungen
+1. Abschnitt: Oberaufsicht, Ausführungsbestimmungen50
 Art. 39
 
-...50
+...51
 
 1 Der Bundesrat übt die Oberaufsicht über die ETH und die Forschungsanstalten aus.
 2 Er erlässt die Ausführungsvorschriften. Er kann die Regelung von Einzelheiten an
@@ -1085,18 +1087,19 @@ den ETH-Rat übertragen.
 3 Er kann im Rahmen dieses Gesetzes und der bewilligten Kredite völkerrechtliche
 
 Verträge abschliessen.
-4 Er hört vor Erlass der Ausführungsvorschriften und vor dem Abschluss völker-
-
-rechtlicher Verträge den ETH-Rat an. Vor dem Erlass dienstrechtlicher Vorschriften
-sind die Personalverbände anzuhören.
 
 47
 48
+
 49
 50
+51
 
 Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4265 4277; BBl 2002 3465).
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
 Ursprünglich 6. Kap.
 Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4265 4277; BBl 2002 3465).
@@ -1109,43 +1112,43 @@ Aufgehoben durch Ziff. I des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 200
 
 Hochschule
 
-2. Abschnitt: Änderung bisherigen Rechts51
+4 Er hört vor Erlass der Ausführungsvorschriften und vor dem Abschluss völker-
+
+rechtlicher Verträge den ETH-Rat an. Vor dem Erlass dienstrechtlicher Vorschriften
+sind die Personalverbände anzuhören.
+
+2. Abschnitt: Änderung bisherigen Rechts52
 Art. 40
 
-Aufhebung und Änderung bisherigen Rechts52
+Aufhebung und Änderung bisherigen Rechts53
 
 1 Es werden aufgehoben:
 
 1.
 
-Das Bundesgesetz vom 7. Februar 185453 betreffend die Errichtung einer
+Das Bundesgesetz vom 7. Februar 185454 betreffend die Errichtung einer
 eidgenössischen polytechnischen Schule.
 
 2.
 
-Das Bundesgesetz vom 11. Dezember 196454 über die Zuständigkeit zur
+Das Bundesgesetz vom 11. Dezember 196455 über die Zuständigkeit zur
 Festsetzung der Leistungen des Bundes an ehemalige Professoren der Eidgenössischen Technischen Hochschulen und an ihre Hinterbliebenen.
 
 3.
 
-Die Bundesbeschlüsse vom 24. Juni 197055, vom 20. Juni 197556, vom
-21. März 198057 und vom 26. Juni 198558 über die Eidgenössischen Technischen Hochschulen (Übergangsregelung).
+Die Bundesbeschlüsse vom 24. Juni 197056, vom 20. Juni 197557, vom
+21. März 198058 und vom 26. Juni 198559 über die Eidgenössischen Technischen Hochschulen (Übergangsregelung).
 
-2 Die nachstehenden Erlasse werden wie folgt geändert:59
+2 Die nachstehenden Erlasse werden wie folgt geändert:60
 
-1. Finanzhaushaltsgesetz vom 6. Oktober 198960
+1. Finanzhaushaltsgesetz vom 6. Oktober 198961
 Art. 1 Abs. 3
 Aufgehoben
 Art. 35 Abs. 2 erster Satz
 ...
-2. Forschungsgesetz vom 7. Oktober 198361
+2. Forschungsgesetz vom 7. Oktober 198362
 Art. 16 Abs. 1
 ...
-3. Bundesgesetz vom 20. Dezember 196862 über das Verwaltungsverfahren
-Art. 71d Bst. i
-...
-
-51
 52
 53
 54
@@ -1156,6 +1159,7 @@ Art. 71d Bst. i
 59
 60
 61
+
 62
 
 16
@@ -1172,15 +1176,21 @@ Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 [AS 1985 1452]
 Abs. 2 eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4265 4277; BBl 2002 3465).
-SR 611.0. Die hiernach aufgeführten Bestimmungen sind eingefügt im genannten Erlass.
+[AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang
+Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang
+Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535, 3543 Anhang Ziff. II 7 4265 5191,
+2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3 2143. AS 2006 1275 Art. 64]
 SR 420.1. Die hiernach aufgeführte Bestimmung ist eingefügt im genannten Erlass.
-SR 172.021. Die hiernach aufgeführte Bestimmung ist eingefügt im genannten Erlass.
 
 414.110
 
 ETH-Gesetz
 
-3. Abschnitt:63
+3. Bundesgesetz vom 20. Dezember 196863 über das Verwaltungsverfahren
+Art. 71d Bst. i
+...
+
+3. Abschnitt:64
 Übergangsbestimmungen zur Änderung vom 21. März 2003
 Art. 40a
 
@@ -1229,9 +1239,10 @@ Geschäftsordnung der ETH-Beschwerdekommission.
 3 Mit dem Inkrafttreten der Geschäftsordnung gehen die beim ETH-Rat hängigen
 
 Beschwerden in die Zuständigkeit der ETH-Beschwerdekommission über.
-
 63
+64
 
+SR 172.021. Die hiernach aufgeführte Bestimmung ist eingefügt im genannten Erlass.
 Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4265 4277; BBl 2002 3465).
 
@@ -1241,19 +1252,19 @@ Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 
 Hochschule
 
-4. Abschnitt: Referendum und Inkrafttreten64
+4. Abschnitt: Referendum und Inkrafttreten65
 Art. 41
 
-...65
+...66
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Februar 199366
+Datum des Inkrafttretens: 1. Februar 199367
 
-64
 65
 66
+67
 
 18
 
