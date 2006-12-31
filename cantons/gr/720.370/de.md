@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GR"
 number: "720.370"
-title: "Ausführungsbestimmungen zum Gesetz über den interkommunalen Finanzausgleich"
+title: "Ausführungsbestimmungen zum Gesetz über den interkommunalen Finanzausgleich --> 730.220"
 lang: "de"
-version: "2004-03-01"
-source: "https://www.lexfind.ch/tolv/42901/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/42903/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8052"
 format: "pdf"
 ---
@@ -39,15 +39,15 @@ Gemeindegebiet.
 ihren Anspruch auf die definitiv abgerechneten Gemeindetreffnisse an der Zuschlagssteuer verwirkt.
 Art.
 
-2
+2 2
 
 Anrechenbarer Steuerfuss
 
-1 Das Gemeindeinspektorat prüft im Rahmen der Durchsicht der Jahresrechnungen der Gemeinden und bei der
+1 Das Amt für Gemeinden (Amt) prüft im Rahmen der Durchsicht der Jahresrechnungen der Gemeinden und bei der
 
 Finanzkraftberechnung, ob Anlass für die Überprüfung des Steuerfusses besteht und erstattet darüber Bericht an die
 Regierung.
-2 Die Regierung entscheidet, ob eine Überprüfung stattfinden soll und beauftragt das Gemeindeinspektorat damit.
+2 Die Regierung entscheidet, ob eine Überprüfung stattfinden soll und beauftragt das Amt damit.
 
 2.
 
@@ -58,20 +58,22 @@ A.
 Voraussetzungen
 
 Art.
+1
 
 3
 
 Steuern
 
-1 Gemeinden, welche Finanzausgleichsbeiträge beanspruchen, haben mindestens folgende Steuern zu erheben:
+3 Gemeinden, welche Ausgleichsbeiträge gemäss Artikel 16 Absatz 4, Artikel 18 und Artikel 19 des Gesetze
 
+beanspruchen, haben mindestens folgende Steuern zu erheben:
 a)
 
 eine Einkommens- und Vermögenssteuer von 120 Prozent der einfachen Kantonssteuer
 
 b)
 
-eine Quellensteuer von 120 Prozent der einfachen Kantonssteuer
+…4
 
 c)
 
@@ -79,7 +81,8 @@ eine Grundstückgewinnsteuer nach den Bestimmungen des kantonalen Steuergesetzes
 
 d)
 
-eine Seitenerbschafts- und Vermächtnissteuer mit folgenden Mindestansätzen:
+5 eine Erbschafts- und Schenkungssteuer mit folgenden Mindestansätzen:
+
 4
 
 Prozent für Erben und Begünstigte des elterlichen Stammes
@@ -98,7 +101,7 @@ Prozent für alle übrigen Begünstigten
 
 e)
 
-eine Liegenschaftensteuer von l des Steuerwertes ohne Schuldenabzug
+eine Liegenschaftensteuer von l ‰ des Steuerwertes ohne Schuldenabzug
 
 f)
 
@@ -107,16 +110,18 @@ eine Handänderungssteuer von 1 Prozent.
 2 Gemeinden, welche Anspruch auf Beiträge an öffentliche Werke erheben, müssen im Durchschnitt der letzten drei
 
 Jahre einen Gemeindesteuerfuss von 120 Prozent der einfachen Kantonssteuer angewendet haben.
-3 Gemeinden mit Anspruch auf Sonderbedarfsausgleich müssen eine Einkommens-, Vermögens- und Quellensteuer von
+6 Gemeinden mit Anspruch auf Sonderbedarfsausgleich müssen eine Einkommens- und Vermögenssteuer von 130
+Prozent der einfachen Kantonssteuer erheben.
+3
 
-130 Prozent der einfachen Kantonssteuer erheben.
 Art.
+1
 
 4
 
 Entgelte
 
-1 Gemeinden, welche Finanzausgleichsbeiträge beanspruchen, haben für Aufwendungen, die einzelnen Gattungen des
+7 Gemeinden, welche Ausgleichsbeiträge beanspruchen, haben für Aufwendungen, die einzelnen Gattungen des
 
 Privateigentums in besonderem Masse zugute kommen, angemessene Beiträge zu erheben.
 2 Die Anschluss- und Benützungsgebühren für die Versorgungs- und Entsorgungseinrichtungen müssen in der Regel
@@ -129,52 +134,58 @@ Bündner Gemeinden üblichen Ansätze nicht unterschreiten.
 
 angewendet werden.
 Art.
+1
 
 5
 
 Haushaltsgrundsätze
 
-1 Gemeinden, welche Finanzausgleichsbeiträge beanspruchen, haben ihren Finanzhaushalt nach den Grundsätzen der
+8 Gemeinden, welche Ausgleichsbeiträge beanspruchen, haben ihren Finanzhaushalt nach den Grundsätzen der
 
 Gesetzmässigkeit, des Haushaltsgleichgewichtes, der Sparsamkeit, der Wirtschaftlichkeit und der
 Verursacherfinanzierung zu führen.
 2 Ausgaben, die nicht in den Aufgabenbereich der politischen Gemeinde fallen, sind nicht zulässig.
-3 Das Gemeindeinspektorat kann im Einvernehmen mit dem Departement des Innern und der Volkswirtschaft die
+3
 
-Grundsätze in separaten Richtlinien detaillierter festlegen.
+9 Das Amt kann im Einvernehmen mit dem Departement für Finanzen und Gemeinden (Departement) die Grundsätze
+
+in separaten Richtlinien detaillierter festlegen.
 Art.
+1
 
 6
 
 Weitere Auflagen und Bedingungen
 
-1 Gemeinden, welche Anspruch auf Beiträge an die Kosten öffentlicher Werke erheben, haben dem kantonalen
+10 Gemeinden, welche Ausgleichsbeiträge beanspruchen, haben dem Amt bis spätestens Ende November das
 
-Gemeindeinspektorat bis spätestens Ende November das Investitionsprogramm für das folgende Jahr zur Genehmigung
-einzureichen.
+Investitionsprogramm für das folgende Jahr zur Prüfung einzureichen.
 2 An die Zusicherung von Beiträgen an die Kosten öffentlicher Werke können weitere Bedingungen geknüpft werden,
 
 insbesondere hinsichtlich der Finanzierung durch Beiträge und Gebühren.
-3 Gemeinden mit Anspruch auf Sonderbedarfsausgleich bedürfen der Zustimmung des kantonalen
+3
 
-Gemeindeinspektorates für neue Ausgaben von mehr als 10 000 Franken, für Änderungen kommunaler Gesetze und
-Reglemente, für Vertragsabschlüsse von grösserer finanzieller Tragweite sowie für den Beitritt zu Verbänden und
-Organisationen mit dauernder Kostenbeteiligung. Sie haben die Verwaltung und insbesondere das Rechnungswesen
-nach den Weisungen des kantonalen Gemeindeinspektorates zu führen.
+11 Gemeinden mit Anspruch auf Sonderbedarfsausgleich bedürfen der Zustimmung des Amtes für neue Ausgaben von
+
+mehr als 10 000 Franken, für Änderungen kommunaler Gesetze und Reglemente, für Vertragsabschlüsse von grösserer
+finanzieller Tragweite sowie für den Beitritt zu Verbänden und Organisationen mit dauernder Kostenbeteiligung. Sie
+haben die Verwaltung und insbesondere das Rechnungswesen nach den Weisungen des Amtes zu führen.
 B.
 Art.
+1
 
 Beiträge
 7
 
 Steuerkraftausgleich
 
-1 Das kantonale Gemeindeinspektorat ermittelt alle zwei Jahre gleichzeitig mit den Finanzkraftberechnungen die relative
+12 Das Amt ermittelt die relative Steuerkraft der Gemeinden, berechnet jährlich die Ausgleichsbeiträge und stellt der
 
-Steuerkraft der Gemeinden und die Ausgleichsbeiträge im Sinne der Verordnung und stellt der Regierung Antrag.
-2 Die Regierung fasst entsprechenden Beschluss und teilt die von ihr für zwei Jahre festgelegten Beiträge den
+Regierung die entsprechenden Anträge.
+2
 
-Gemeinden jeweils bis Ende Oktober mit.
+13 Die Regierung teilt die von ihr festgelegten Ausgleichsbeiträge den Gemeinden jeweils bis Ende Oktober mit.
+
 3 Bei der Ermittlung der Beiträge wird auch geprüft, ob die Ansätze für den Ausgleich im Sinne von Artikel 4 Absatz 3 der
 
 Verordnung anzupassen sind und in Einzelfällen Gründe für die Verweigerung oder Kürzung von Beiträgen vorliegen.
@@ -187,12 +198,14 @@ Art.
 
 Beiträge an öffentliche Werke
 
-1 Gesuche um Beiträge an öffentliche Werke sind vor Baubeginn mit den erforderlichen Unterlagen an das
+1
 
-Gemeindeinspektorat zu richten.
-2 Das Gemeindeinspektorat prüft die Gesuche und erteilt im Einvernehmen mit dem Departement des Innern und der
+14 Gesuche um Beiträge an öffentliche Werke sind vor Baubeginn mit den erforderlichen Unterlagen einzureichen..
 
-Volkswirtschaft die entsprechenden Zusicherungen.
+2
+
+15 Das Amt prüft die Gesuche und erteilt im Einvernehmen mit dem Departement die entsprechenden Zusicherungen.
+
 3 Der Satz für Beiträge an die anrechenbaren Kosten öffentlicher Werke beträgt:
 
 a)
@@ -208,15 +221,17 @@ mindestens 120 Prozent der einfachen Kantonssteuer.
 4 Ändert eine Gemeinde ihren Steuerfuss, so verändert sich auch der Beitragssatz für Aufwendungen, die im
 
 entsprechenden Jahr anfallen.
+
 Art.
 
 9
 
 Sonderbedarfsausgleich
 
-1 Für den Sonderbedarfsausgleich als dritte, ergänzende Stufe des Beitragssystems gelten im besonderen die folgenden
+1
 
-Kriterien:
+16 Für den Sonderbedarfsausgleich gelten im Besonderen die folgenden Kriterien:
+
 a)
 
 besonders hohe Verschuldung oder bestehendes Haushaltsungleichgewicht;
@@ -231,25 +246,25 @@ hoher Abschreibungsbedarf infolge notwendiger Investitionen;
 
 d)
 
-Massnahmen, die der Förderung der interkommunalen Zusammenarbeit oder der Vereinigung von Gemeinden
-dienen.
+17 …
 
-2 Das Gemeindeinspektorat prüft jährlich aufgrund der finanziellen Situation der Gemeinde, ob und inwieweit zusätzliche
+18 Das Amt prüft jährlich aufgrund der finanziellen Situation der Gemeinde, ob und inwieweit zusätzliche Beiträge für
+den Sonderbedarfsausgleich erforderlich sind und stellt der Regierung entsprechenden Antrag.
+2
 
-Beiträge für den Sonderbedarfsausgleich erforderlich sind und stellt der Regierung entsprechenden Antrag.
 Art.
 
-10
+10 19
 
 Zuteilung der Beiträge
 
 1 Die jährliche Zuteilung der Finanzausgleichsbeiträge gemäss Artikel 15 des Gesetzes und Artikel 3 der Verordnung
 
-erfolgt durch die Regierung auf Antrag des Departementes des Innern und der Volkswirtschaft.
-2 Das Gemeindeinspektorat erstattet dem Departement Bericht über die erfolgten Abrechnungen und den Mittelbedarf für
+erfolgt durch die Regierung auf Antrag des Departementes.
+2 Das Amt erstattet dem Departement Bericht über die erfolgten Abrechnungen und den Mittelbedarf für die
 
-die verschiedenen Beitragskategorien.
-3 Die Abrechnungen für öffentliche Werke sind dem Gemeindeinspektorat jeweils bis Ende September einzureichen.
+verschiedenen Beitragskategorien.
+3 Die Abrechnungen für öffentliche Werke sind dem Amt jeweils bis Ende September einzureichen.
 
 Art.
 
@@ -261,23 +276,23 @@ Die Auszahlung der Beiträge erfolgt in der Regel einmal jährlich, spätestens 
 C.
 Art.
 
-Verwaltungskostenanteil Gemeindeinspektorat 2 )
-11a 3
+Verwaltungskostenanteil Amt für Gemeinden
+11a 20
 
-Verwaltungskostenanteil Gemeindeinspektorat
+Verwaltungskostenanteil Amt für Gemeinden
 
-Für den Vollzug des Finanzausgleichs wird ein Verwaltungskostenanteil für das Gemeindeinspektorat von pauschal
-500'000 Franken zu Lasten des Finanzausgleichsfonds erhoben.
+Für den Vollzug des Finanzausgleichs wird jährlich ein Verwaltungskostenanteil für das Amt von pauschal 500 000
+Franken zu Lasten des Finanzausgleichsfonds erhoben.
 D.
 Art.
 
-Aufsicht, Beratung und Kontrolle 4)
-12
+Aufsicht, Beratung und Kontrolle 21
+12 22
 
 Aufsicht und Beratung
 
-Das Gemeindeinspektorat überwacht den Haushalt der finanzausgleichsberechtigten Gemeinden und berät diese in
-allen Fragen des Finanz- und Rechnungswesens sowie in allgemeinen Verwaltungsfragen.
+Das Amt überwacht den Haushalt der finanzausgleichsberechtigten Gemeinden und berät diese in allen Fragen des
+Finanz- und Rechnungswesens sowie in allgemeinen Verwaltungsfragen.
 Art.
 
 13
@@ -287,37 +302,40 @@ Prüfung der Ausgleichsberechtigung
 1 Gesuche um Anerkennung der Ausgleichsberechtigung für Beiträge an öffentliche Werke oder für
 
 Sonderbedarfsbeiträge sind an die Regierung zu richten.
-2 Das Gemeindeinspektorat prüft die Gesuche, führt die erforderlichen Erhebungen durch und stellt Antrag zuhanden der
+2
 
-Regierung.
-3 Ist eine Gemeinde aufgrund der Finanzlage nicht mehr auf Beiträge angewiesen oder erfüllt sie die Bedingungen nicht
+23 Das Amt prüft die Gesuche, führt die erforderlichen Erhebungen durch und stellt Antrag zuhanden der Regierung.
 
-oder nur teilweise, erstattet das Gemeindeinspektorat zuhanden der Regierung Bericht und Antrag.
+3
+
+24 Ist eine Gemeinde aufgrund der Finanzlage nicht mehr auf Beiträge angewiesen oder erfüllt sie die Bedingungen
+
+nicht oder nur teilweise, erstattet das Amt zuhanden der Regierung Bericht und Antrag.
 Art.
+1
 
 14
 
 Laufende Kontrolle
 
-1 Die Jahresrechnungen der ausgleichsberechtigten Gemeinden werden vom Gemeindeinspektorat umfassend
+25 Die Jahresrechnungen der ausgleichsberechtigten Gemeinden werden vom Amt umfassend durchgesehen.
 
-durchgesehen.
 2 Bei Bedarf können zusätzliche Abklärungen vorgenommen werden.
-3 Das Gemeindeinspektorat führt bei Gemeinden, welche Anspruch auf den Sonderbedarfsausgleich erheben, jährlich
 
-eine Rechnungsrevision durch.
+26 Das Amt führt bei Gemeinden, welche Anspruch auf den Sonderbedarfsausgleich erheben, jährlich eine
+Rechnungsrevision durch.
+3
+
 II.
-
-Indirekter Finanzausgleich
-
 Art.
 
-15
+Indirekter Finanzausgleich
+15 27
 
 Finanzkraftberechnung
 
-Das kantonale Gemeindeinspektorat führt die Berechnungen durch und beschafft die erforderlichen Unterlagen bei den
-zuständigen kantonalen Ämtern. Letztere sind für die Richtigkeit der Angaben verantwortlich.
+Das Amt führt die Berechnungen durch und beschafft die erforderlichen Unterlagen bei den zuständigen
+kantonalen Ämtern. Letztere sind für die Richtigkeit der Angaben verantwortlich.
 Art.
 
 16
@@ -328,9 +346,11 @@ Art.
 
 Finanzkrafteinteilung erfordern, kann der Regierung bis spätestens ein Jahr vor der nächsten Finanzkrafteinteilung ein
 begründetes Gesuch eingereicht werden.
-2 Das kantonale Gemeindeinspektorat prüft das Gesuch und stellt Antrag. Wenn Zweifel bezüglich der Angemessenheit
+2
 
-des Gemeindesteuerfusses im Sinne von Artikel 9 Absatz 2 des Finanzausgleichsgesetzes 5 bestehen, erfolgt die
+28 Das Amt prüft das Gesuch und stellt Antrag. Wenn Zweifel bezüglich der Angemessenheit des
+
+Gemeindesteuerfusses im Sinne von Artikel 9 Absatz 2 des Finanzausgleichsgesetzes 29 bestehen, erfolgt die
 Überprüfung von Amtes wegen.
 3 Gemeinden, welche gemäss Regierungsbeschluss Anspruch auf Sonderbedarfsausgleich haben, werden ausnahmslos
 
@@ -341,25 +361,15 @@ III.
 
 Art.
 
-17
+17 30
 
-Gemeindedefizite
-
-1 Die Gemeinden sind verpflichtet, die vom Kanton vor der erstmaligen Ausrichtung von Ausgleichsbeiträgen
-
-empfangenen Unterstützungsbeiträge zu erstatten, sobald ihnen dies möglich ist. Eine Herabsetzung der direkten
-Gemeindesteuer unter 110 Prozent der einfachen Kantonssteuer ist erst zulässig, wenn die Unterstützungsbeiträge dem
-Kanton erstattet worden sind.
-2 Das Gemeindeinspektorat prüft, ob im Sinne von Artikel 27 des Finanzausgleichsgesetzes 6 auf die Erstattung
-
-verzichtet werden kann und stellt zuhanden der Regierung Antrag.
 Art.
 
 18
 
 Inkrafttreten, aufgehobenes Recht
 
-Diese Ausführungsbestimmungen treten am 1. Januar 1994 in Kraft und ersetzen jene vom 5. Juni 1990. 7
+Diese Ausführungsbestimmungen treten am 1. Januar 1994 in Kraft und ersetzen jene vom 5. Juni 1990. 31
 Endnoten
 1
 
@@ -367,24 +377,120 @@ BR 720.360
 
 2
 
-Fassung gemäss RB vom 17. Februar 2004; tritt am 1. März 2004 in Kraft
+Fassung gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
 
 3
 
-Einfügung gemäss RB vom 17. Februar 2004; tritt am 1. März 2004 in Kraft
+Fassung gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
 
 4
 
-Einfügung gemäss RB vom 17. Februar 2004; tritt am 1. März 2004 in Kraft
+Aufgehoben gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
 
 5
 
-BR 720.350
+Fassung gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
 
 6
 
-BR 720.350
+Fassung gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
 
 7
+
+Fassung gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
+
+8
+
+Fassung gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
+
+9
+
+Fassung gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
+
+10
+
+Fassung gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
+
+11
+
+Fassung gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
+
+12
+
+Fassung gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
+
+13
+
+Fassung gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
+
+14
+
+Fassung gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
+
+15
+
+Fassung gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
+
+16
+
+Fassung gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
+
+17
+
+Aufgehoben gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
+
+18
+
+Fassung gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
+
+19
+
+Fassung gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
+
+20
+
+Fassung gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
+
+21
+
+Einfügung gemäss RB vom 17. Februar 2004; tritt am 1. März 2004 in Kraft
+
+22
+
+Fassung gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
+
+23
+
+Fassung gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
+
+24
+
+Fassung gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
+
+25
+
+Fassung gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
+
+26
+
+Fassung gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
+
+27
+
+Fassung gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
+
+28
+
+Fassung gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
+
+29
+
+BR 720.350
+
+30
+
+Aufgehoben gemäss RB vom 3. Oktober 2006; tritt am 1. Januar 2007 in Kraft
+
+31
 
 AGS 1990, 2349
