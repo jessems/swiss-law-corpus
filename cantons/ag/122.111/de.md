@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.111"
 title: "Verordnung zum Gesetz über die Niederlassung und den Aufenthalt der Schweizer"
 lang: "de"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/1903/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/1904/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/716"
 format: "pdf"
 ---
@@ -70,6 +70,9 @@ Vorname(n) der Ehefrau
 26. Militär-, Zivilschutz-, Feuerwehrdienst
 27. Vormund-, Beistand-, Beiratschaft
 28. Krankenkasse/Grundversicherung aller Familienangehörigen 2)
+29. 3)
+Familienname und Vorname(n) der eingetragenen Partnerin
+oder des eingetragenen Partners.
 2
 Für Kinder, die weder Heimatschein noch Heimatausweis besitzen, ist
 bei der Anmeldung das nachgeführte Familienbüchlein oder ein neuer
@@ -88,22 +91,26 @@ Registerführung
 § 3
 1
 Das Register ist in Form von Karten oder mittels elektronischer Datenverarbeitung (EDV) zu führen.
-2
-Die Registerführung mittels EDV ist so zu gestalten, dass die erhobenen
-Daten jederzeit ausgedruckt werden können.
-
 1) Aufgehoben durch Verordnung vom 5. Juni 2002, in Kraft seit 1. Oktober 2002
 
 (AGS 2002 S. 183).
 2) Eingefügt durch Verordnung vom 5. Juni 2002, in Kraft seit 1. Oktober 2002
 
 (AGS 2002 S. 183).
+3) Eingefügt durch Ziffer 2 der Verordnung über die Anpassungen der kantonalen
+
+Verordnungen an das Partnerschaftsgesetz vom 13. September 2006, in Kraft
+seit 1. Januar 2007 (AGS 2006 S. 178).
 
 2
 
 V Niederlassung und Aufenthalt der Schweizer
 
 122.111
+
+Die Registerführung mittels EDV ist so zu gestalten, dass die erhobenen
+Daten jederzeit ausgedruckt werden können.
+2
 
 § 4
 1
@@ -137,13 +144,7 @@ erfolgen an Sektionschef, Zivilschutzstelle, nichtkommunale Versorgungsbetriebe,
 und Religionsgemeinschaften.
 2bis
 Innert Wochenfrist seit Eingang der Mitteilung sind der zuständigen
-Mütter- und Väterberatungsstelle jede Geburt und dem Bezirksgerichtspräsidium der Hinschied jeder Person, die das 18. Altersjahr
-zurückgelegt hat, zu melden. 1)
-
-1) Fassung
-
-gemäss der Kantonalen Zivilstandsverordnung (KZStV) vom 23.
-Februar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 113).
+Mütter- und Väterberatungsstelle jede Geburt und dem Bezirks-
 
 3
 
@@ -151,11 +152,12 @@ Februar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 113).
 
 V Niederlassung und Aufenthalt der Schweizer
 
+gerichtspräsidium der Hinschied jeder Person, die das 18. Altersjahr
+zurückgelegt hat, zu melden. 1)
+3
 Dem Statistischen Amt sind monatlich auf speziellen Formularen oder
 auf entsprechenden EDV-Datenträgern die Zu- und Wegzüge, die Geburten und Todesfälle sowie alle Einbürgerungen von Ausländern zu melden.
-3
-
-§ 9 1)
+§ 9 2)
 
 Inkrafttreten
 
@@ -163,8 +165,11 @@ Inkrafttreten
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
 am 1. Mai 1984 in Kraft.
 
-1) Aufgehoben durch Verordnung vom 10. September 2003, in Kraft seit 1. Januar
+1) Fassung
 
+gemäss der Kantonalen Zivilstandsverordnung (KZStV) vom 23.
+Februar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 113).
+2) Aufgehoben durch Verordnung vom 10. September 2003, in Kraft seit 1. Januar
 2004 (AGS 2003 S. 306).
 
 4
