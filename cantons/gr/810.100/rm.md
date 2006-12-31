@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "810.100"
 title: "Wasserrechtsgesetz des Kantons Graubünden"
 lang: "rm"
-version: "1999-02-07"
-source: "https://www.lexfind.ch/tolv/41683/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/41689/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7936"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ Art.
 
 Intent
 
-Questa lescha ha l'intent:
+Questa lescha ha l'intent da:
 a)
 
 d'utilisar raziunalmain la forza idraulica indigena a favur da las vischnancas, da las regiuns e dal chantun;
@@ -60,7 +60,7 @@ Art.
 
 Egualitad da las schlattainas
 
-Las indicaziuns davart las persunas e davart las funcziuns en questa lescha sa refereschan a domaduas schlattainas
+Las indicaziuns davart las persunas e davart las funcziuns en questa lescha sa refereschan ad omaduas schlattainas
 uschenavant ch'i na resulta nagut auter or dal senn da questa lescha.
 Art.
 
@@ -185,7 +185,7 @@ L'approvaziun dal project (art. 58) succeda tras la regenza.
 2 Medemamain sto in project da la vischnanca, che ha l'intent d'utilisar sez la forza idraulica da sias auas, vegnir approvà
 
 da la regenza.
-3 ... 4
+2 ... 4
 
 Art.
 
@@ -195,10 +195,10 @@ Concessiun sfurzada
 
 1 Sche las vischnancas participadas a las concessiuns coerentas na vegnan betg perina entaifer in termin adequat, saja
 
-quai pervi ch'ina u pliras vischnancas sa deportan en moda negativa senza motivs fundads u pervi ch'ellas fan
-pretensiuns exegeradas u pervi ch'ellas dattan concessiuns cuntradictorias, è la regenza cumpetenta per dar, per midar
+quai pervia ch'ina u pliras vischnancas sa deportan en moda negativa senza motivs fundads u pervia ch'ellas fan
+pretensiuns exegeradas u pervia ch'ellas dattan concessiuns cuntradictorias, è la regenza cumpetenta per dar, per midar
 e per transferir concessiuns, per conceder prolungaziuns dal termin da construcziun sco er per reglar la scadenza da la
-concessiun.Ella agescha en quest connex en num da las vischnancas.
+concessiun. Ella agescha en quest connex en num da las vischnancas.
 2 La regenza tracta ordavant cun las vischnancas e resguarda en moda adequata ils avantatgs ed ils dischavantatgs che
 
 resultan per ellas da l'utilisaziun previsa. Ella resguarda en quest connex er ils interess publics surordinads.
@@ -211,11 +211,11 @@ Participaziun dal chantun ad interpresas d'implants electrics
 Davart la participaziun dal chantun ad interpresas d'implants electrics decida:
 a)
 
-en cas da l'emprima participaziun: il cussegl grond. Questa decisiun è definitiva;
+en cas da l'emprima participaziun: il cussegl grond. Questa decisiun è definitiva.
 
 b)
 
-en cas da l'augment d'ina participaziun existenta: la regenza. Questa decisiun è definitiva.
+en cas da l'augment d'ina participaziun existenta: da la regenza. Questa decisiun è definitiva.
 
 Art.
 
@@ -328,7 +328,7 @@ Art.
 
 23
 
-Cuntegn obligatori da la concessiun
+Cuntegn obligatoric da la concessiun
 
 1 Mintga concessiun fixescha:
 
@@ -520,7 +520,7 @@ Art.
 
 32
 
-Taxas d'administraziun
+Taxas administrativas
 
 1 Las vischnancas ed il chantun èn autorisads d'adossar al concessiunari ils custs che als resultan cunzunt cun tractar
 
@@ -565,14 +565,14 @@ Taglia sin implants da pumpadi
 1 Ils proprietaris d'implants da pumpadi ston pajar a las vischnancas concessiunaras ed al chantun mintg'onn ina taglia
 
 sin implants da pumpadi.
-2 Quella importa per las vischnancas e per il chantun mintgamai 0.075 raps per kWh energia applitgada per pumpar,
+2 Quella importa per las vischnancas e per il chantun mintgamai rp. 0.075 per kWh energia pumpada impundida,
 
-minimalmain dentant 1 franc/kW per implants cun ina prestaziun da pumpa installada da 50 u dapli megawats (MW) e
-0.25 francs/kW per implants da pumpadi pli pitschens. Per implants da pumpadi cun ina prestaziun da pumpa installada
-da main che 1 MW na vegn pretendida nagina taglia.
-3 Durant ils emprims trais onns da manaschi po la regenza reducir la tariffa minimala dad 1 franc/kW tenor l'alinea 2 per il
+minimalain dentant fr. 1.–/kW per implants cun ina prestaziun da pumpa installada da 50 u dapli megawats (MW) e fr.
+0.25 /kW per implants da pumpadi pli pitschens. Per implants da pumpadi cun ina prestaziun da pumpa installada da
+main che 1 MW na vegn pretendida nagina taglia.
+3 Durant ils emprims trais onns da manaschi po la regenza reducir la tariffa minimala dad 1.– franc/kW tenor l'alinea 2
 
-chantun per maximalmain la mesadad.
+per il chantun per maximalmain la mesadad.
 4 La repartiziun da la taglia sin implants da pumpadi tranter las vischnancas succeda a norma dals princips che valan per
 
 la repartiziun da la taxa da concessiun unica.
@@ -586,7 +586,7 @@ Pussaivladads da reducziun
 
 Sch'il manaschi d'in implant electric vegn restrenschì considerablamain per consequenza da lavurs da renovaziun, po il
 chantun – sin dumonda motivada – reducir transitoriamain en moda adequata tant la taglia sin ovras idraulicas sco er sia
-part da la taglia sin implants da pumpadi .
+part da la taglia sin implants da pumpadi.
 Art.
 
 36
@@ -617,7 +617,7 @@ implants da pumpadi vegnan applitgadas las disposiziun da la lescha chantunala d
 6.
 Art.
 
-LA FIN DA LA CONCESSIUN
+FIN DA LA CONCESSIUN
 38
 
 Scadenza ordinaria
@@ -627,7 +627,7 @@ Art.
 
 39
 
-Perdita
+Scadenza
 
 1 En enclegientscha cun las vischnancas concessiunaras po la concessiun vegnir declerada da la regenza sco persa,
 
@@ -652,7 +652,7 @@ violescha grevamain obligaziuns impurtantas, malgrà ch'el è vegnì admonì.
 2 Las vischnancas concessiunaras pon permetter – cun l'approvaziun da la regenza – prolungaziuns adequatas dals
 
 termins.
-3 La sort dals implants sa drizza tenor las disposiziuns da scadenza da la concessiun da questa lescha.
+3 La sort da l'implant sa drizza tenor las disposiziuns da scadenza da la concessiun da questa lescha.
 
 Art.
 
@@ -669,7 +669,7 @@ Art.
 
 Recumpra
 
-1 Las vischnancas concessiunaras pon stipular in dretg da recumpra cun il concessiunari .
+1 Las vischnancas concessiunaras pon stipular in dretg da recumpra cun il concessiunari.
 2 La cunvegna da recumpra sto cuntegnair almain il suandant:
 
 a)
@@ -696,7 +696,7 @@ Art.
 
 42
 
-Scadenza da la concessiun
+Return a la proprietaria
 
 1 Sche la concessiun va a fin tras la scadenza da sia durada, tras scadenza u tras renunzia, turnan ils implants ch'èn
 
@@ -745,7 +745,7 @@ valitaziun renconuschida en general a sias uras.
 2 Sin dumonda dal chantun e da las vischnancas è il concessiunari obligà da tut temp da metter a disposiziun tut ils
 
 documents e tut las infurmaziuns ch'èn necessaris per calcular l'indemnisaziun, sco ils quints annuals d'amortisaziun, ils
-quints da las reservas da la scadenza da la concessiun e da las renovaziuns .
+quints da las reservas da la scadenza da la concessiun e da las renovaziuns.
 3 Il departament cumpetent e las vischnancas pon prender invista da las actas da taglia dals concessiunaris.
 
 Art.
@@ -811,16 +811,16 @@ Art.
 PROCEDURA
 49
 
-1. Lavurs preparatorias
+1. Lavurs preparatoricas.
 
-1 Tgi che vul far en reguard ad in project da concessiun lavurs preparatorias, stajaziuns, mesiraziuns da l'aua ed
+1 Tgi che vul far en reguard ad in project da concessiun lavurs preparatoricas, stajaziuns, mesiraziuns da l'aua ed
 
 ulteriuras retschertgas, sto avair per quai ina permissiun da l'instanza cumpetenta.
-2 Avant che cumenzar las lavurs preparatorias ston ins communitgar quai al departament cumpetent.
-3 Ils proprietaris da bains immobigliars èn obligads da tolerar l'execuziun da talas lavurs preparatorias. Donns e disturbis
+2 Avant che cumenzar las lavurs preparatoricas ston ins communitgar quai al departament cumpetent.
+3 Ils proprietaris da bains immobigliars èn obligads da tolerar l'execuziun da talas lavurs preparatoricas. Donns e
 
-che resultan eventualmain ston vegnir indemnisads cumplainamain. Sch'igl è necessari vegn quai fixà en la procedura
-tenor la lescha d'expropriaziun dal chantun Grischun 11 .
+disturbis che resultan eventualmain ston vegnir indemnisads cumplainamain. Sch'igl è necessari vegn quai fixà en la
+procedura tenor la lescha d'expropriaziun dal chantun Grischun 11 .
 Art.
 
 50
@@ -840,7 +840,7 @@ Art.
 b) concessiunament
 
 1 La procedura da concessiun sa drizza tenor las prescripziuns da las vischnancas pertutgadas.
-2 Resalvada resta la concessiun obligatoria tenor l'artitgel 12, tar la quala i sto vegnir realisada mo la procedura per
+2 Resalvada resta la concessiun obligatorica tenor l'artitgel 12, tar la quala i sto vegnir realisada mo la procedura per
 
 approvar la concessiun.
 Art.
@@ -917,18 +917,21 @@ Art.
 
 e) exposiziun publica da la decisiun d'approvaziun, meds legals
 
-1 La decisiun d'approvaziun da la concessiun, il rapport ecologic sco er il giudicament dal post chantunal spezialisà per la
+12 La decisiun d'approvaziun da la concessiun, il rapport ecologic sco er il giudicament dal post chantunal spezialisà
+per la protecziun da l'ambient vegnan exponids publicamain durant 30 dis tar il departament cumpetent. Resalvadas
+restan las obligaziuns legalas dal secret professiunal sco er il dretg da prender invista da las actas da las persunas
+legitimadas da far recurs.
+1
 
-protecziun da l'ambient vegnan exponids publicamain durant 20 dis tar il departament cumpetent. Resalvadas restan las
-obligaziuns legalas dal secret professiunal sco er il dretg da prender invista da las actas da las persunas legitimadas da
-far recurs.
 2 L'exposiziun sto vegnir publitgada en il fegl uffizial dal chantun inditgond las ulteriuras permissiuns ch'èn eventualmain
 
 vegnidas concedidas.
 
-3 Cunter la decisiun d'approvaziun da la concessiun pon ins recurrer entaifer 20 dis tar la dretgira administrativa. Il dretg
+3
 
-da recurs cumpeta er a las vischnancas.
+13 Cunter la decisiun d'approvaziun da la concessiun po vegnir fatg recurs entaifer 30 dis tar la dretgira administrativa.
+
+Il dretg da recurs cumpeta er a las vischnancas.
 Art.
 
 57
@@ -968,12 +971,12 @@ Art.
 
 1 Per construir e per renovar ovras idraulicas po vegnir fatg diever dal dretg d'expropriaziun.
 2 Il dretg d'expropriaziun vegn dà da la regenza ensemen cun la decisiun d'approvaziun da la concessiun.
-3 La procedura e l'obligaziun d'indemnisaziun sa drizzan tenor la lescha federala davart l'expropriaziun. 12
+3 La procedura e l'obligaziun d'indemnisaziun sa drizzan tenor la lescha federala davart l'expropriaziun. 14
 
 III.
 Art.
 
-Provediment cun forza electrica
+Provediment cun energia electrica
 61
 
 1. Responsabladad
@@ -1005,7 +1008,7 @@ Art.
 
 64
 
-3. Procuraziun e barat da forza electrica
+3. Procuraziun e barat d'energia lectrica
 
 Il chantun po – sin giavisch da las IPE communalas, regiunalas e surregiunalas e per garantir in provediment d'energia
 communal, regiunal e surregiunal – far contracts per procurar u per barattar energia.
@@ -1013,7 +1016,7 @@ Art.
 
 65
 
-4. Aquist d'implants da forza electrica e da dretgs da cundiever
+4. Quist d'implants da forza electrica e da dretgs da cundiever
 
 1 Il chantun po acquistar implants da forza electrica u dretgs da cunutilisaziun a tals a favur dal IPE communalas,
 
@@ -1053,10 +1056,10 @@ Art.
 
 67
 
-6. Concessiun da contribuziuns
+6. Oncessiun da contribuziuns
 
 Davart il pajar contribuziuns finanzialas en il senn da l'artitgel 66, vegn decidì en il rom da la cumpetenza finanziala tenor
-la constituziun chantunala 13 . Vi da la concessiun da contribuziuns pon vegnir colliadas pretensiuns e cundiziuns che sa
+la constituziun chantunala 15 . Vi da la concessiun da contribuziuns pon vegnir colliadas pretensiuns e cundiziuns che sa
 refereschan a la chaussa.
 Art.
 
@@ -1080,7 +1083,7 @@ electrica da construir e d'utilisar communablamain lingias da transport.
 
 a las IPE regiunalas e surregiunalas il dretg da pudair cunutilisar lur implants, e quai cunter ina indemnisaziun adequata.
 L'indemnisaziun vegn – sch'i n'è betg reglà insatge auter – fixada tenor la lescha federala davart ils implants electrics da
-current lev e da current ferm 14 .
+current lev e da current ferm 16 .
 Art.
 
 70
@@ -1101,57 +1104,27 @@ Art.
 La lescha federala davart ils implants electrics da current lev e da current ferm resta resalvada areguard l'applicaziun
 dals artitgels 68, 69 e 70.
 IV.
-Art.
 
-Protecziun giuridica e disposiziuns penalas
-72
-
-1. Protecziun giuridica
-a) decisiuns da la regenza
-
-1 Decisiuns da la regenza ch'èn vegnidas relaschadas sin basa da questa lescha e da sias disposiziuns executivas pon
-
-vegnir contestadas cun recurs tar la dretgira administrativa.
-2 Resalvadas restan autras regulaziuns dal dretg federal e decisiuns relaschadas sin basa da l'artitgel 30 e da l'artitgel
-
-66.
-Art.
-
-73
-
-b) ulteriuras dispitas
-
-Il giudicament d'ulteriuras dispitas che resultan da l'applicaziun da questa lescha, da sias disposiziuns executivas e
-disposiziuns e decisiuns che sa basan sin quella è – cun resalva da regulaziuns divergentas dal dretg federal – chaussa
-da:
-a)
-
-la regenza, en cas da dispitas tranter las vischnancas ed il concessiunari;
-
-b)
-
-la regenza, en cas da dispitas cun il departament cumpetent;
-
-c)
-
-la dretgira administrativa, en cas da dispitas tranter las vischnancas e la regenza.
+Disposiziuns penalas 17
 
 Art.
 
-74
+72 18
 
-c) procedura
+Art.
 
-La procedura da la regenza sa drizza tenor las disposiziuns da la lescha davart la procedura en fatgs administrativs e
-constituziunals 15 , quella da la dretgira administrativa sa drizza tenor las disposiziuns da la lescha davart la dretgira
+73 19
 
-administrativa 16 . Ils artitgels 37 e 54 sco er disposiziuns da procedura divergentas dal dretg federal restan resalvadas.
+Art.
+
+74 21
+
 Art.
 
 75
 
-2. Disposiziuns penalas
-a) multa
+20 1. Disposiziuns penalas
+a) multas
 
 1 Cuntravenziuns cunter la lescha qua avant maun, cunter sias disposiziuns executivas e cunter las disposiziuns e
 
@@ -1172,20 +1145,23 @@ Art.
 
 77
 
-3. Execuziun d'uffizi
+22 2. Execuziun d'uffizi
 
 Sche implants èn vegnds construids senza resguardar la lescha, sias disposiziuns executivas e las disposiziuns e
+
 decisiuns che sa basan sin quellas, po la regenza laschar allontanar quel sco er laschar restabilir il stadi d'origin, e quai
 a cust dal chaschunader.
 V.
-Art.
 
 Disposiziuns finalas
+
+Art.
+
 78
 
 1. Disposiziuns executivas
 
-Il cussegl grond relascha las disposiziuns executivas necessarias tar questa lescha 17 . Quellas entran en vigur il medem
+Il cussegl grond relascha las disposiziuns executivas necessarias tar questa lescha 23 . Quellas entran en vigur il medem
 mument sco la lescha.
 Art.
 
@@ -1194,14 +1170,14 @@ Art.
 2. Aboliziun dal dretg vertent
 
 La lescha concernent l'utilisaziun da las auas publicas dal chantun Grischun per construir ovras idraulicas dals 18 da
-mars 1906 18 vegn abolida.
+mars 1906 24 vegn abolida.
 Art.
 
 80
 
 3. Midada da relaschs
 
-La lescha da vischnancas da l'avrigl 1974 19 vegn midada sco suonda:
+La lescha da vischnancas da l'avrigl 1974 25 vegn midada sco suonda:
 art. 9 lit. f:
 f)
 
@@ -1211,11 +1187,12 @@ il dretg da scadenza da la concessiun en il senn da la legislaziun davart il dre
 art. 10 lit. d:
 d)
 
-Art.
-
 dar e midar essenzialmain concessiuns per utilisar las auas, conceder auters dretgs d'utilisaziun speziala cun ina
 durada da passa 30 onns sco er exequir il dretg da scadenza da la concessiun en il senn da la legislaziun davart
-il dretg da las auas.
+il dretg da las auas;
+
+Art.
+
 81
 
 4. Disposiziuns transitorias
@@ -1269,15 +1246,15 @@ Art.
 
 5. Entrada en vigur
 
-Questa lescha vegn messa en vigur 20 da la regenza suenter ch'ella è vegnida acceptada dal pievel.
+Questa lescha vegn messa en vigur 26 da la regenza suenter ch'ella è vegnida acceptada dal pievel.
 annotaziun finala
 1
 
-M dals 13 da zercladur 1994, 193; PCG 1994/95, 334 (emprima lectura), 697 (segunda lectura)
+M dals 13 da zercladur 1994, 193; PCG 1994/95, 334 (1. lectura), 697 (2. lectura)
 
 2
 
-versiun tenor il conclus dal pievel dals 7 da favrer 1999; M dals 11 d'avust 1998; PCG 1998/99 397
+versiun tenor il conclus dal pievel dals 7 da favrter 1999; M dals 11 d'avust 1998; PCG 1998/99 397
 
 3
 
@@ -1285,17 +1262,21 @@ DG 110.100
 
 4
 
-abolì tenor il conclus dal pievel dals 7 da favrer 1999; vesair A tar l'art. 11 al. 1
+abolì tenor il conclus dal pievel dals 7da favrer 1999; vesair A tar l'art. 11 al. 1
 
 5
 
-versiun tenor l'art. 46 da la lescha davart las finanzas, DG 710.100, entra en vigur il 1 da schaner 2005
+versiun tenor l'art. 46 da la lescha davart las finanzas, DG 710.100; entra en vigur il 1. da schaner 2005
 
 6
 
 versiun tenor il conclus dal pievel dals 7 da favrer 1999; vesair A tar l'art. 11 al. 1
 
 7
+
+versiun tenor il conclus dal pievel dals 7 da favrer 1999; vesair A tar l'art. 11 al. 1
+
+8
 
 versiun tenor il conclus dal pievel dals 7 da favrer 1999; vesair A tar l'art. 11 al. 1
 
@@ -1313,36 +1294,68 @@ DG 803.100
 
 12
 
-CS 711
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3325; entrà en vigur il
+1. da schaner 2007
 
 13
 
-DG 110.100
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3325; entrà en vigur il
+1. da schaner 2007
 
 14
 
-CS 734.0
+CS 711
 
 15
 
-DG 370.500
+DG 110.100
 
 16
 
-DG 370.100
+CS 734.0
 
 17
 
-DG 810.110
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3325; entrà en vigur il
+1. da schaner 2007
 
 18
 
-vDG 1018 e midadas en la CUL tenor il register da materias DG
+abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3325; entrà en vigur il
+1. da schaner 2007
 
 19
 
-DG 175.050
+abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3325; entrà en vigur il
+1. da schaner 2007
 
 20
 
-messa en vigur cun CR dals 20 da zercladur 1995 per il 1. da fanadur 1995
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3325; entrà en vigur il
+1. da schaner 2007
+
+21
+
+abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3325; entrà en vigur il
+1. da schaner 2007
+
+22
+
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3325; entrà en vigur il
+1. da schaner 2007
+
+23
+
+DG 810.110
+
+24
+
+vDG 1018 e midadas en la CUL tenor il register da materias dal DG
+
+25
+
+DG 175.050
+
+26
+
+messa en vigur cun CR dals 27 da settember 2005 per il 1. da schaner 2006

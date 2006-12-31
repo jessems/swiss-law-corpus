@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "810.100"
 title: "Wasserrechtsgesetz des Kantons Graubünden"
 lang: "it"
-version: "1999-02-07"
-source: "https://www.lexfind.ch/tolv/41683/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/41689/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7936"
 format: "pdf"
 ---
@@ -902,29 +902,33 @@ di un esame delle premesse legali come pure di una ponderazione dell'insieme deg
 quanto ciò sia possibile sulla base dello stato dell'elaborazione del progetto. Ciò vale in particolare anche per la licenza
 edilizia e la licenza d'eccezione secondo il diritto sulla pianificazione territoriale.
 Art.
+1
 
 56
 
 e) Pubblica esposizione della decisione di approvazione, mezzi di impugnazione
 
-1 La decisione di approvazione di una concessione, il rapporto sull'impatto ambientale nonché la valutazione dell'Ufficio
+11 La decisione di approvazione di una concessione, il rapporto sull'impatto ambientale nonché la valutazione
 
-cantonale per la protezione dell'ambiente sono esposti pubblicamente durante 20 giorni presso il Dipartimento
+dell'Ufficio cantonale per la protezione dell'ambiente sono esposti pubblicamente durante 30 giorni presso il Dipartimento
 competente. Rimangono riservati gli obblighi legali di segretezza nonché il diritto delle persone legittimate a ricorrere di
 prendere visione degli atti.
 2 Un’esposizione deve essere pubblicata sul Foglio Ufficiale Cantonale con l'indicazione delle ulteriori autorizzazioni
 
 eventualmente rilasciate.
-3 La decisione di approvazione della concessione può essere impugnata entro 20 giorni con ricorso al Tribunale
+3
+
+12 La decisione di approvazione della concessione può essere impugnata entro 30 giorni con ricorso al Tribunale
 
 amministrativo. Anche i comuni sono legittimati a ricorrere.
+
 Art.
 
 57
 
 4. Procedura di approvazione del progetto
-
 a) Domanda, inoltro, mezzi di impugnazione
+
 Per l'inoltro, la pubblica esposizione e la pubblicazione della domanda di approvazione del progetto come pure per
 quanto concerne le possibilità di opposizione valgono per analogia gli articoli 52 e 53 capoversi da 1 a 3. La
 legittimazione a presentare opposizione si conforma all'articolo 54.
@@ -957,7 +961,7 @@ Art.
 
 1 Per la costruzione e la trasformazione di centrali idroelettriche si può fare ricorso al diritto di espropriazione.
 2 Il diritto d'espropriazione è rilasciato dal Governo unitamente alla decisione di approvazione della concessione.
-3 La procedura e l'obbligo d'indennizzo si conformano alla legge federale sulla espropriazione. 11
+3 La procedura e l'obbligo d'indennizzo si conformano alla legge federale sulla espropriazione. 13
 
 III.
 Art.
@@ -1043,7 +1047,7 @@ Art.
 6. Concessione di contributi
 
 Per il versamento dei contributi finanziari ai sensi dell'articolo 66 si decide nel quadro della competenza finanziaria giusta
-la Costituzione cantonale. 12 La concessione di contributi può implicare condizioni e oneri specifici.
+la Costituzione cantonale. 14 La concessione di contributi può implicare condizioni e oneri specifici.
 Art.
 
 68
@@ -1066,7 +1070,7 @@ comune di linee di trasporto da parte di più aziende elettriche.
 
 co-uso dei loro impianti al Cantone, ai comuni nonché agli EEE regionali e sovraregionali. L'indennizzo viene fissato,
 fatta riserva di un'altra regolamentazione, ai sensi della legge federale concernente gli impianti elettrici a corrente forte e
-a corrente debole. 13
+a corrente debole. 15
 Art.
 
 70
@@ -1088,57 +1092,28 @@ Art.
 Rimane riservata la legislazione federale sugli impianti elettrici a corrente forte e a corrente debole per quanto riguarda
 l'applicazione degli articoli 68, 69 e 70.
 IV.
-Art.
 
-Tutela giuridica e disposizioni penali
-72
-
-1. Tutela giuridica
-a) Decisioni del Governo
-
-1 Le decisioni del Governo emanate in virtù della presente legge e delle sue disposizioni di esecuzione possono essere
-
-impugnate con ricorso al Tribunale amministrativo.
-2 Rimangono riservati gli ordinamenti del diritto federale di altro tenore e le decisioni emanate in base agli articoli 30 e 66.
+Disposizioni penali 16
 
 Art.
 
-73
-
-b) Altre controversie
-
-La decisione concernente altre controversie, risultanti dall'applicazione della presente legge, delle sue disposizioni di
-esecuzione e da disposizioni e decisioni emanate sulla base di queste, compete, fatta riserva degli ordinamenti del diritto
-federale di altro tenore,
-a)
-
-per controversie tra i comuni e il concessionario: al Governo;
-
-b)
-
-per controversie con il Dipartimento competente: al Governo;
-
-c)
-
-per controversie tra i comuni ed il Governo: al Tribunale amministrativo.
+72 17
 
 Art.
 
-74
+73 18
 
-c) Procedura
+Art.
 
-La procedura dinanzi al Governo si conforma alle disposizioni della legge sulla procedura nelle pratiche amministrative e
-costituzionali, 14 quella dinanzi al Tribunale amministrativo secondo le disposizioni della legge sul Tribunale
-amministrativo. 15 Rimangono riservati gli articoli 37 e 54 come pure le disposizioni procedurali derogatorie del diritto
-federale.
+74 19
+
 Art.
 
 75
 
-2. Disposizioni penali
-a) Multa
+20 1. Disposizioni penali
 
+a) Multa
 1 Le contravvenzioni alla presente legge, alle sue disposizioni di esecuzione, alle disposizioni e alle decisioni emanate
 
 sulla base di queste, sono punite dal Governo con multa fino a 100 000 franchi.
@@ -1158,20 +1133,22 @@ Art.
 
 77
 
-3. Esecuzione d'ufficio
+21 2. Esecuzione d'ufficio
 
 Il Governo può rimuovere a spese dell'autore impianti che sono stati costruiti in violazione della legge, delle sue
 disposizioni di esecuzione, delle disposizioni e delle decisioni emanate sulla base di queste nonché può far ristabilire lo
 stato originale.
 V.
-Art.
 
 Disposizioni finali
+
+Art.
+
 78
 
 1. Disposizioni di esecuzione
 
-Il Gran Consiglio emana le necessarie disposizioni di esecuzione della presente legge. 16 Queste entrano in vigore
+Il Gran Consiglio emana le necessarie disposizioni di esecuzione della presente legge. 22 Queste entrano in vigore
 contemporaneamente alla legge.
 Art.
 
@@ -1180,14 +1157,14 @@ Art.
 2. Abrogazioni
 
 La legge sull'utilizzazione delle acque pubbliche del Cantone dei Grigioni per l'erezione di impianti idraulici del 18 marzo
-1906 17 viene abrogata.
+1906 23 viene abrogata.
 Art.
 
 80
 
 3. Modifica di atti legislativi
 
-La legge sui comuni del 28 aprile 1974 18 viene modificata come segue:
+La legge sui comuni del 28 aprile 1974 24 viene modificata come segue:
 Art. 9 lett. f.:
 f)
 
@@ -1197,11 +1174,12 @@ congodimento e l'esercizio del diritto di riversione nel quadro della legislazio
 Art. 10 lett. d:
 d)
 
-Art.
-
 il rilascio e la modifica sostanziale di concessioni di sfruttamento idrico, la costituzione di altri speciali diritti di
 congodimento con una durata di oltre 30 anni nonché l'esercizio del diritto di riversione nel quadro della
 legislazione sul diritto delle acque.
+
+Art.
+
 81
 
 4. Disposizioni transitorie
@@ -1238,7 +1216,6 @@ d) Obbligo di assicurazione
 
 La comprova dell'assicurazione ai sensi dell'articolo 27 capoverso 2 deve essere prodotta per impianti esistenti e in
 costruzione entro due anni dall'entrata in vigore della legge.
-
 Art.
 
 85
@@ -1253,7 +1230,7 @@ Art.
 
 5. Entrata in vigore
 
-La presente legge viene dichiarata in vigore dal Governo 19 dopo l'accettazione da parte del Popolo.
+La presente legge viene dichiarata in vigore dal Governo 25 dopo l'accettazione da parte del Popolo.
 Note finali
 1
 
@@ -1297,36 +1274,68 @@ CSC 720.000
 
 11
 
-RS 711
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3417; entrato in vigore il
+1° gen. 2007
 
 12
 
-CSC 110.100
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3417; entrato in vigore il
+1° gen. 2007
 
 13
 
-RS 734.0
+RS 711
 
 14
 
-CSC 370.500
+CSC 110.100
 
 15
 
-CSC 370.100
+RS 734.0
 
 16
 
-CSC 810.110
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3417; entrato in vigore il
+1° gen. 2007
 
 17
 
-PDG, 348
+Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3417; entrata in vigore
+il 1° gen. 2007
 
 18
 
-CSC 175.050
+Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3417; entrata in vigore
+il 1° gen. 2007
 
 19
+
+Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3417; entrata in vigore
+il 1° gen. 2007
+
+20
+
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3417; entrato in vigore il
+1° gen. 2007
+
+21
+
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3417; entrato in vigore il
+1° gen. 2007
+
+22
+
+CSC 810.110
+
+23
+
+PDG, 348
+
+24
+
+CSC 175.050
+
+25
 
 Dichiarata in vigore per il 1o luglio 1995 con DG 20 giu. 1995
