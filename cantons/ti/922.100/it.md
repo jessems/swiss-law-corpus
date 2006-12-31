@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "922.100"
 title: "Legge sulla caccia e la protezione dei mammiferi e degli uccelli selvatici"
 lang: "it"
-version: "2006-08-31"
-source: "https://www.lexfind.ch/tolv/108181/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/108182/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20414"
 format: "pdf"
 ---
@@ -439,9 +439,9 @@ dall’Autorità giudiziaria.
 2
 Gli altri reati di caccia previsti dalla Legge federale sulla caccia e le contravvenzioni di diritto cantonale
 sono perseguiti e giudicati dal Dipartimento in applicazione alle norme della Legge di procedura per le
-contravvenzioni. Se il Dipartimento ritiene doversi inﬂiggere la pena dell’arresto trasmette l’incarto
-all’Autorità giudiziaria.21)
-Risarcimento per danni causati al patrimonio faunistico
+contravvenzioni.21)
+Risarcimento per danni causati
+al patrimonio faunistico
 1Chi contravviene alle disposizioni federali o cantonali è tenuto al risarcimento del danno.
 Art. 45
 2Per il risarcimento sono applicabili le disposizioni del Codice delle obbligazioni.
@@ -576,9 +576,8 @@ Nota marginale modificata dalla L 29.5.2006; in vigore dal 31.8.2006 - BU 2006, 
 Art. modificato dalla L 29.5.2006; in vigore dal 31.8.2006 - BU 2006, 282.
 
 21)
-
-Cpv. modificato dal DL 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 389.
-
+Cpv. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 19; precedente modiﬁca:
+BU 2004, 389.
 22)
 
 Art. abrogato dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
