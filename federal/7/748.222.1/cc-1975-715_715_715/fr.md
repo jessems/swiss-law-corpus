@@ -4,8 +4,8 @@ sr: "748.222.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/715_715_715"
 title: "Ordonnance du DETEC du 25 mars 1975 concernant les licences du personnel navigant de l'aéronautique qui ne sont pas réglementées, ni harmonisées à l'échelon européen"
 lang: "fr"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/715_715_715/20061001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-715_715_715-20061001-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/715_715_715/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-715_715_715-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de l’aéronautique
 748.222.1
 
 (RPN)1
-du 25 mars 1975 (Etat le 3 octobre 2006)
+du 25 mars 1975 (Etat le 19 décembre 2006)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie
 et de la communication2,
@@ -36,7 +36,8 @@ régis par l’ordonnance du 14 avril 1999 sur les titres de vol JAR-FCL
 pour pilotes d’avion et d’hélicoptère6 (OJAR-FCL). Il régit notamment:
 a.
 
-l’octroi d’autorisations aux pilotes d’avion pour le vol de remorquage, le largage de parachutistes, le vol de virtuosité et
+l’octroi d’autorisations aux pilotes d’avion pour le vol de
+remorquage, le largage de parachutistes, le vol de virtuosité et
 les atterrissages en montagne;
 
 b.
@@ -63,7 +64,7 @@ RS 748.0. Actuellement LF sur l’aviation
 4
 RS 748.01. Actuellement O sur l’aviation (OSAv)
 5
-Introduit par l’art. 13 de l’O du DETEC du 14 avril 1999 sur les titres de vol JAR – FCL
+Introduit par l’art. 13 de l’O du DETEC du 14 avril 1999 sur les titres de vol JAR –FCL
 pour pilotes d’avion et d’hélicoptère (RS 748.222.2).
 6
 RS 748.222.2
@@ -142,7 +143,7 @@ le 1er juillet 1997 (RO 1997 1393).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1980, en vigueur depuis
 le 1er janv. 1981 (RO 1980 1963).
 
-Licences du personnel navigant de l'aéronautique
+Licences du personnel navigant de l’aéronautique
 
 748.222.1
 
@@ -187,10 +188,12 @@ e.
 
 1bis Au moment de passer l’examen de vol, le candidat doit avoir l’âge
 minimal requis en vue de l’obtention de la licence désirée.16
-2 Les mineurs qui sollicitent une licence doivent joindre à leur de-
+2 Les
 
-mande une autorisation écrite de leur représentant légal.
+mineurs qui sollicitent une licence doivent joindre à leur
+demande une autorisation écrite de leur représentant légal.
 Art. 4
+
 c. Aptitude
 physique et
 mentale
@@ -222,7 +225,8 @@ coptère ainsi que les mécaniciens navigants et les navigateurs doivent
 passer un tel examen avant chaque renouvellement de leur licence.17
 1bis Lorsque l’examen périodique de contrôle révèle qu’une personne
 n’est plus apte à piloter des avions ou des hélicoptères, sa licence de
-pilote de planeur ou de pilote de ballon ne reste valable que si le médecin-conseil a expressément autorisé cette activité.18
+pilote de planeur ou de pilote de ballon ne reste valable que si le
+médecin-conseil a expressément autorisé cette activité.18
 2A
 
 moins de raisons valables, le premier examen et les examens
@@ -288,7 +292,7 @@ depuis le 1er janv. 1986 (RO 1985 1908).
 Abrogé par l’art. 13 de l’O du DETEC du 14 avril 1999 sur les titres de vol JAR – FCL
 pour pilotes d’avion et d’hélicoptère (RS 748.222.2).
 
-Licences du personnel navigant de l'aéronautique
+Licences du personnel navigant de l’aéronautique
 
 748.222.1
 
@@ -355,7 +359,8 @@ Aviation
 
 Art. 925
 cc. Obtention de
-permis d’instructeur
+permis
+d’instructeur
 
 Les instructeurs de vol militaires en activité obtiennent le permis
 d’instructeur de vol de la catégorie correspondante s’ils ont suivi avec
@@ -426,7 +431,7 @@ Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur dep
 le 1er janv. 1986 (RO 1985 1908).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 7 juin 2005 (RO 2005 2523).
 
-Licences du personnel navigant de l'aéronautique
+Licences du personnel navigant de l’aéronautique
 
 748.222.1
 
@@ -459,7 +464,8 @@ l’obtention d’une licence ou l’examen de transition selon
 l’art. 85, al. 1;
 c.30 dans la licence de pilote professionnel, pour tous les avions
 monomoteurs à pistons dont le poids maximal admissible en
-vol ne dépasse pas 5700 kg; en outre, pour tous les avions monomoteurs et multimoteurs à pistons dont le poids maximal
+vol ne dépasse pas 5700 kg; en outre, pour tous les avions
+monomoteurs et multimoteurs à pistons dont le poids maximal
 admissible en vol ne dépasse pas 5700 kg, dès que le pilote a
 réussi, sur un avion multimoteur à pistons, l’examen en vue de
 l’obtention d’une licence ou l’examen de transition selon
@@ -469,7 +475,8 @@ d.
 29
 30
 
-dans la licence de pilote de ligne, pour tous les avions monomoteurs et multimoteurs à pistons dont le poids maximal admissible en vol ne dépasse pas 5700 kg;
+dans la licence de pilote de ligne, pour tous les avions monomoteurs et multimoteurs à pistons dont le poids maximal
+admissible en vol ne dépasse pas 5700 kg;
 
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
@@ -482,13 +489,13 @@ le 1er juillet 1997 (RO 1997 1393).
 
 Aviation
 
-e.31 dans la licence de pilote d’avion ou d’hélicoptère, pour les types d’aéronefs à caractéristiques analogues, qui sont spécifiés
-par l’office, dès que le pilote a réussi à bord d’un tel type un
-examen en vue de l’obtention d’une licence ou l’examen de
+e.31 dans la licence de pilote d’avion ou d’hélicoptère, pour les
+types d’aéronefs à caractéristiques analogues, qui sont spécifiés par l’office, dès que le pilote a réussi à bord d’un tel type
+un examen en vue de l’obtention d’une licence ou l’examen de
 transition;
 ebis.32 dans la licence de pilote d’avion pour les avions de la classe
 Ecolight, dès que le pilote a réussi à bord d’un tel avion
-l’examen («Skill Test») ou, pour autant qu’il possède l’inscription relative aux avions monomoteurs à pistons, dès qu'il a suivi une initiation; la durée de validité et le renouvellement sont
+l’examen («Skill Test») ou, pour autant qu’il possède l’inscription relative aux avions monomoteurs à pistons, dès qu’il a suivi une initiation; la durée de validité et le renouvellement sont
 régis par l’art. 57f;
 f.33 dans la licence de pilote d’avion et de pilote de planeur, pour
 tous les motoplaneurs conventionnels, dès que le pilote a réussi
@@ -541,7 +548,7 @@ comme pilote responsable ou comme copilote:
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
 Introduite par le ch. I de l’O du DETEC du 7 juin 2005 (RO 2005 2523). Nouvelle teneur
-selon le ch. I de l'O du DETEC du 22 sept. 2006 (RO 2006 3935).
+selon le ch. I de l’O du DETEC du 22 sept. 2006 (RO 2006 3935).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
@@ -550,7 +557,7 @@ Abrogée par le ch. I de l’O du DFTCE du 11 nov. 1985 (RO 1985 1908).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
 le 1er janv. 1986 (RO 1985 1908).
 
-Licences du personnel navigant de l'aéronautique
+Licences du personnel navigant de l’aéronautique
 
 748.222.1
 
@@ -681,7 +688,7 @@ le 1er juillet 1997 (RO 1997 1393).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
 
-Licences du personnel navigant de l'aéronautique
+Licences du personnel navigant de l’aéronautique
 
 748.222.1
 
@@ -756,7 +763,8 @@ brève durée
 1 Si
 
 les autres conditions requises pour l’octroi d’une licence sont
-remplies, celui qui a réussi un examen obtient un permis de brève durée qui lui donne le droit d’exercer l’activité soumise à la licence.
+remplies, celui qui a réussi un examen obtient un permis de brève
+durée qui lui donne le droit d’exercer l’activité soumise à la licence.
 
 2 Le permis est valable jusqu’à l’établissement de la licence, mais pen-
 
@@ -810,7 +818,7 @@ le 1er janv. 1981 (RO 1980 1963).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1980, en vigueur depuis
 le 1er janv. 1981 (RO 1980 1963).
 
-Licences du personnel navigant de l'aéronautique
+Licences du personnel navigant de l’aéronautique
 
 748.222.1
 
@@ -894,7 +902,8 @@ d’exercer une activité en Suisse sous la surveillance d’un instructeur.
 5 Le permis d’entraînement est délivré sans certificat médical aux titu-
 
 laires d’une licence échue de pilote de planeur ou de pilote de ballon.55
-Les licences valables des catégories susmentionnées ne sont pas reconnues pour l’admission à l’examen pratique pour avion ou hélicoptère prévu à l’al. 1.56
+Les licences valables des catégories susmentionnées ne sont pas
+reconnues pour l’admission à l’examen pratique pour avion ou hélicoptère prévu à l’al. 1.56
 Art. 24
 dd. Absence de
 certificat médical
@@ -902,13 +911,13 @@ certificat médical
 Si, par suite de circonstances extraordinaires, le titulaire d’une licence
 n’est pas en mesure de présenter à temps un nouveau certificat médical, l’office peut prolonger de 6 mois au plus la durée de validité de la
 licence, à condition que le titulaire fasse état d’un entraînement suffisant.
-Art. 25
 
 7. Licences
 étrangères
 
 1 Les étrangers et les citoyens suisses titulaires d’une licence valable
 
+Art. 25
 d’un Etat membre de l’Organisation de l’aviation civile internationale
 (OACI) sont autorisés à recevoir, en Suisse et à bord d’aéronefs suisses, une instruction en double commande dans une école autorisée ou
 reconnue par l’office.57
@@ -938,7 +947,7 @@ Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur de
 Introduit par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
 1er juillet 1997 (RO 1997 1393).
 
-Licences du personnel navigant de l'aéronautique
+Licences du personnel navigant de l’aéronautique
 
 748.222.1
 
@@ -960,10 +969,14 @@ Art. 26
 en délivre une nouvelle. Il peut, sur demande motivée, établir un
 duplicata.
 Art. 27
-9. Retrait et limi- 1 L’office peut retirer une licence, pour une durée déterminée ou indétation de la durée
-de validité d’une terminée ou définitivement, ou en limiter la validité:
-licence
+9. Retrait et
+limitation de la
+durée de validité
+d’une licence
 
+1 L’office peut retirer une licence, pour une durée déterminée ou indé-
+
+terminée ou définitivement, ou en limiter la validité:
 a.
 
 si le titulaire n’a plus l’aptitude physique ou mentale requise;
@@ -999,14 +1012,11 @@ II. Examens
 d’aptitude
 1. Inscription
 
+59
+
 1 L’examen d’aptitude se compose d’un examen théorique et d’un exa-
 
 men pratique.
-2 Sauf dispositions contraires, les inscriptions doivent être adressées
-
-sur formule officielle à l’office; si la formation devait être surveillée, il
-
-59
 
 Abrogé par le ch. I de l’O du DFTCE du 11 nov. 1985 (RO 1985 1908).
 
@@ -1016,6 +1026,9 @@ Abrogé par le ch. I de l’O du DFTCE du 11 nov. 1985 (RO 1985 1908).
 
 Aviation
 
+2 Sauf dispositions contraires, les inscriptions doivent être adressées
+
+sur formule officielle à l’office; si la formation devait être surveillée, il
 faut que le candidat soit recommandé par l’école responsable ou, en
 cas de transition, par l’entreprise aéronautique autorisée à cet effet.60
 3 Le candidat doit avoir réussi les examens théoriques avant de se pré-
@@ -1080,7 +1093,7 @@ Abrogé par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
 le 1er janv. 1986 (RO 1985 1908).
 
-Licences du personnel navigant de l'aéronautique
+Licences du personnel navigant de l’aéronautique
 
 748.222.1
 
@@ -1108,7 +1121,8 @@ l’office décide si le candidat doit repasser tout l’examen ou s’il ne doi
 se soumettre qu’à un examen partiel.
 3 Lorsqu’un candidat échoue pour la troisième fois à un examen théo-
 
-rique ou pratique en vue de l’obtention ou de l’extension d’une licence, il doit le repasser en entier.65 L’office peut en outre faire contrôler son aptitude en le soumettant à un examen psychologique ou
+rique ou pratique en vue de l’obtention ou de l’extension d’une
+licence, il doit le repasser en entier.65 L’office peut en outre faire contrôler son aptitude en le soumettant à un examen psychologique ou
 psychiatrique.66
 Art. 3267
 4. Durée de
@@ -1211,11 +1225,11 @@ aux organes de surveillance.72
 
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
-Introduit par le ch. I de l'O du DETEC du 22 sept. 2006 (RO 2006 3935).
+Introduit par le ch. I de l’O du DETEC du 22 sept. 2006 (RO 2006 3935).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
 le 1er janv. 1986 (RO 1985 1908).
 
-Licences du personnel navigant de l'aéronautique
+Licences du personnel navigant de l’aéronautique
 
 748.222.1
 
@@ -1297,18 +1311,12 @@ IV. Taxes
 Les taxes prévues dans le règlement du 26 mai 196776 sont perçues
 pour l’établissement et le renouvellement des licences, y compris les
 extensions de licence et les permis spéciaux, ainsi que pour les examens d’aptitude.
-Art. 40
+Art. 4077
 
 V. Recours
 
-1 Les décisions de l’office sur le refus ou le retrait des licences peuvent
-
-être l’objet d’un recours au Département fédéral de l’environnement,
-des transports, de l’énergie et de la communication.
-2 Le recours doit être présenté par écrit au Département fédéral de l’en-
-
-vironnement, des transports, de l’énergie et de la communication dans
-les trente jours qui suivent la communication de la décision. Il contiendra les conclusions du recourant et les motifs à l’appui.
+Les décisions de l’office sur le refus ou le retrait des licences peuvent
+faire l’objet d’un recours conformément aux dispositions de la procédure administrative fédérale.
 
 B. Carte d’élève
 Art. 41
@@ -1317,7 +1325,7 @@ I. En général
 1 Pour obtenir une carte d’élève, le requérant doit remplir les condi-
 
 tions des art. 2 à 5.
-2 ...77
+2 ...78
 
 Art. 42
 II. Examen
@@ -1327,12 +1335,13 @@ préalable
 77
 78
 79
+80
 
 20
 
 Pour déterminer l’aptitude d’un candidat qui satisfait aux dispositions
 de l’art. 3, l’instructeur peut lui faire effectuer, dans le cadre d’une
-école, les exercices suivants:78
+école, les exercices suivants:79
 a.
 
 au plus 20 vols en double commande à bord d’avions, de planeurs ou de motoplaneurs;
@@ -1343,7 +1352,7 @@ au plus 2 heures de vol en double commande à bord d’hélicoptères;
 
 c.
 
-...79
+...80
 
 d.
 
@@ -1351,16 +1360,18 @@ au plus 2 ascensions en ballon.
 
 [RO 1967 941, 1970 153. RO 1976 668 art. 28]. Actuellement «dans l’O du 25 sept. 1989
 sur les taxes perçues par l’Office fédéral de l’aviation civile» (RS 748.112.11).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 22 sept. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 3935).
 Abrogé par le ch. I de l’O du DFTCE du 11 nov. 1985 (RO 1985 1908).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1980, en vigueur depuis
 le 1er janv. 1981 (RO 1980 1963).
 Abrogée par le ch. I de l’O du DFTCE du 11 nov. 1985 (RO 1985 1908).
 
-Licences du personnel navigant de l'aéronautique
+Licences du personnel navigant de l’aéronautique
 
 748.222.1
 
-Art. 4380
+Art. 4381
 III. Droits du
 titulaire
 
@@ -1382,44 +1393,35 @@ exécuter des vols d’instruction à bord de ballons;
 
 c.
 
-...81
+...82
 
 d.
 
 user de la radiotéléphonie à bord d’aéronefs pour les liaisons
 avec les organes des services de la circulation aérienne, s’il a
-été initié à la procédure utilisée pour les communications radiotéléphonistes et s’il connaît les expressions conventionnelles.
+été initié à la procédure utilisée pour les communications
+radiotéléphonistes et s’il connaît les expressions conventionnelles.
 
-2 ...82
+2 ...83
 3 La carte d’élève ne permet pas d’exécuter des vols dans le cadre de
 
-manifestations publiques d’aviation.83
-Art. 4484
+manifestations publiques d’aviation.84
+Art. 4485
 IV. Renouvellement
 
 La carte d’élève peut être renouvelée sans preuve d’entraînement; une
 nouvelle attestation d’aptitude médicale est requise pour le renouvellement lorsque le titulaire a l’intention d’effectuer des vols d’instruction
 en avion ou en hélicoptère.
-Art. 45 à 4885
+Art. 45 à 4886
 
 V....
 
-Art. 4986
-VI. Instruction
-sans carte
-d’élève
-
-80
 81
 82
 83
 84
 85
 86
-
-Les dispositions de l’art. 43, al. 1, let. a et b, s’appliquent par analogie
-aux candidats qui se font instruire sur la base d’une autre licence du
-personnel navigant de l’aéronautique.
 
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1980, en vigueur depuis
 le 1er janv. 1981 (RO 1980 1963).
@@ -1430,14 +1432,21 @@ le 1er janv. 1986 (RO 1985 1908).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1980, en vigueur depuis
 le 1er janv. 1981 (RO 1980 1963).
 Abrogés par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
 
 21
 
 748.222.1
 
 Aviation
+
+Art. 4987
+VI. Instruction
+sans carte
+d’élève
+
+Les dispositions de l’art. 43, al. 1, let. a et b, s’appliquent par analogie
+aux candidats qui se font instruire sur la base d’une autre licence du
+personnel navigant de l’aéronautique.
 
 C. Licences de pilotes d’avion
 Art. 50
@@ -1449,7 +1458,7 @@ délivrance
 Pour obtenir la licence de pilote privé, le requérant doit satisfaire aux
 exigences générales des art. 2 à 5, et, en outre, avoir reçu l’instruction
 prescrite et réussi l’examen d’aptitude.
-Art. 5187
+Art. 5188
 
 2. Preuves de
 l’instruction
@@ -1461,7 +1470,8 @@ avion, dont:
 a.
 
 5 heures de vol au maximum peuvent être remplacées par des
-exercices sur un dispositif d’instruction agréé par l’office et selon un programme approuvé par ce dernier;
+exercices sur un dispositif d’instruction agréé par l’office et
+selon un programme approuvé par ce dernier;
 
 b.
 
@@ -1480,17 +1490,26 @@ moins 4 heures seuls à bord.
 3 Le candidat doit en outre avoir reçu l’instruction prescrite en double
 
 commande sur avion, donnée par un instructeur de vol à moteur habilité. Celui-ci s’assure que le candidat possède l’expérience opérationnelle nécessaire à un pilote privé dans les domaines suivants:
+a.
 
 87
+88
 
 22
-
-a.
 
 préparation du vol, notamment calculs de masse et de centrage,
 inspection et préparation de l’avion;
 
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+Licences du personnel navigant de l’aéronautique
+
 b.
+
+748.222.1
 
 manœuvres au sol et vol en circuit d’aérodrome, précautions à
 prendre et procédures à appliquer pour éviter les collisions;
@@ -1508,13 +1527,6 @@ e.
 
 vol à vitesse élevée; reconnaissance du virage engagé ou de
 l’amorce de virage engagé et manœuvres de rétablissement;
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-Licences du personnel navigant de l'aéronautique
-
-748.222.1
 
 f.
 
@@ -1545,7 +1557,7 @@ de ces aérodromes, respect des procédures des services de la
 circulation aérienne ainsi que des procédures et de la phraséologie de la radiotéléphonie;
 
 m. vols d’initiation au vol alpin.
-Art. 5288
+Art. 5289
 3. Examen
 d’aptitude
 a. Examen
@@ -1592,23 +1604,8 @@ radiotéléphonie internationale (UIT) selon l’art. 174 ou dans
 une langue officielle selon l’art. 176.
 
 2 Sont réservées les dispositions de l’art. 28, al. 3bis.
-
-Art. 5389
-b. Examen de
-vol
-
-L’examen de vol correspond au degré de difficulté que doit maîtriser
-un pilote privé. Le candidat doit prouver, à bord d’un avion, qu’il est
-capable:
-a.
-
-88
 89
 
-de respecter les limites d’emploi de l’avion;
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
 
@@ -1617,6 +1614,17 @@ le 1er juillet 1997 (RO 1997 1393).
 748.222.1
 
 Aviation
+
+Art. 5390
+b. Examen de
+vol
+
+L’examen de vol correspond au degré de difficulté que doit maîtriser
+un pilote privé. Le candidat doit prouver, à bord d’un avion, qu’il est
+capable:
+a.
+
+de respecter les limites d’emploi de l’avion;
 
 b.
 
@@ -1644,8 +1652,8 @@ a. En général
 1 Lorsqu’il remplit les conditions de l’art. 15, al. 1 et 2, le titulaire
 d’une licence de pilote privé est autorisé:
 
-a.90 à effectuer des vols non commerciaux;
-b.91 à prendre au maximum 3 passagers à bord, à moins qu’il ne
+a.91 à effectuer des vols non commerciaux;
+b.92 à prendre au maximum 3 passagers à bord, à moins qu’il ne
 puisse prouver qu’il a effectué 100 heures de vol sur avion,
 dont 50 comme pilote responsable; les temps de vol sur hélicoptère, planeur ou motoplaneur peuvent être portés en compte
 jusqu’à concurrence de 50 heures;
@@ -1654,7 +1662,7 @@ c.
 à effectuer des vols d’instruction pour obtenir une extension,
 un permis spécial ou une licence de catégorie supérieure;
 
-d.92 à effectuer des vols non commerciaux en qualité de copilote; si
+d.93 à effectuer des vols non commerciaux en qualité de copilote; si
 la présence d’un copilote est prescrite par le manuel de vol de
 l’aéronef (AFM), il doit en outre être titulaire de la qualification de radiotéléphonie internationale (UIT) selon l’art. 174.
 2 Lorsqu’il remplit les conditions fixées à cet effet par l’office et qu’il
@@ -1664,22 +1672,15 @@ privé est en outre autorisé à exercer les fonctions de membre d’équipage d
 manuel de vol (AFM).
 3 Le droit de diriger des initiations est réglé par l’art. 93.
 
-Art. 55
-b. Vol de
-remorquage
-
 90
 91
 92
+93
 
 24
 
-1 Sous réserve de l’art. 15, al. 1, un pilote privé est autorisé à effectuer
-
-des vols de remorquage non commerciaux s’il a exécuté avec succès
-au moins 5 remorquages de planeurs sous le contrôle d’un instructeur
-de vol à moteur ou d’un instructeur de vol à voile titulaire d’une li-
-
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
 le 1er janv. 1986 (RO 1985 1908).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
@@ -1687,11 +1688,20 @@ le 1er janv. 1986 (RO 1985 1908).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
 
-Licences du personnel navigant de l'aéronautique
+Licences du personnel navigant de l’aéronautique
 
 748.222.1
 
-cence de pilote d’avion dûment autorisés. L’instructeur atteste cette
+Art. 55
+b. Vol de
+remorquage
+
+1 Sous réserve de l’art. 15, al. 1, un pilote privé est autorisé à effectuer
+
+des vols de remorquage non commerciaux s’il a exécuté avec succès
+au moins 5 remorquages de planeurs sous le contrôle d’un instructeur
+de vol à moteur ou d’un instructeur de vol à voile titulaire d’une
+licence de pilote d’avion dûment autorisés. L’instructeur atteste cette
 formation dans le carnet de vol.
 2 Lors de ces vols d’instruction, les planeurs remorqués doivent être
 
@@ -1703,7 +1713,7 @@ parachutistes
 S’il satisfait aux conditions de l’art. 15, al. 1 et 2, un pilote privé peut
 effectuer des vols non commerciaux pour larguer des parachutistes
 lorsqu’il remplit les conditions supplémentaires suivantes:
-a.93 il doit avoir effectué au moins 100 heures de vol sur avion,
+a.94 il doit avoir effectué au moins 100 heures de vol sur avion,
 dont 50 comme pilote responsable; les temps de vol sur hélicoptère, planeur ou motoplaneur peuvent être portés en compte
 jusqu’à concurrence de 50 heures;
 b.
@@ -1725,17 +1735,11 @@ Art. 57
 sentera un nouveau certificat médical; de plus, il établira qu’il a effectué au moins 24 heures de vol sur avion ou motoplaneur au cours des
 vingt-quatre derniers mois, dont au moins 12 heures au cours des
 douze derniers mois.
-2 ...94
+2 ...95
 3 Les temps de vol sur hélicoptère ou planeur peuvent être portés en
 
-compte jusqu’à concurrence de la moitié du nombre d’heures prescrit.95
-4 Pour les pilotes privés ayant une expérience de vol supérieure à
+compte jusqu’à concurrence de la moitié du nombre d’heures prescrit.96
 
-700 heures sur avion ou motoplaneur, le nombre d’heures prescrit est
-réduit de moitié, les temps de vol sur hélicoptère ou planeur pouvant
-être portés en compte jusqu’à concurrence de 350 heures.96
-
-93
 94
 95
 96
@@ -1745,8 +1749,6 @@ le 1er janv. 1986 (RO 1985 1908).
 Abrogé par le ch. I de l’O du DFTCE du 11 nov. 1980 (RO 1980 1963).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
 le 1er janv. 1986 (RO 1985 1908).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
-le 1er janv. 1986 (RO 1985 1908).
 
 25
 
@@ -1754,7 +1756,12 @@ le 1er janv. 1986 (RO 1985 1908).
 
 Aviation
 
-Art. 57a97
+4 Pour les pilotes privés ayant une expérience de vol supérieure à
+
+700 heures sur avion ou motoplaneur, le nombre d’heures prescrit est
+réduit de moitié, les temps de vol sur hélicoptère ou planeur pouvant
+être portés en compte jusqu’à concurrence de 350 heures.97
+Art. 57a98
 6. Licence
 restreinte de
 pilote privé
@@ -1769,13 +1776,13 @@ satisfaire aux conditions de l’art. 5;
 b.
 
 satisfaire aux conditions d’âge et d’aptitude physique et mentale exigées du candidat à une licence de pilote privé par les
-règlements JAR-FCL 198 et JAR-FCL 399; et
+règlements JAR-FCL 199 et JAR-FCL 3100; et
 
 c.
 
 avoir reçu l’instruction prescrite et réussi l’examen d’aptitude.
 
-Art. 57b100
+Art. 57b101
 b. Preuves de
 l’instruction
 
@@ -1797,11 +1804,6 @@ vol sur avion, dont au moins 3 heures seuls à bord.
 commande sur avion, donnée par un instructeur de vol à moteur habilité. Celui-ci s’assure que le candidat possède l’expérience opérationnelle nécessaire à un pilote privé avec droits restreints dans les domaines suivants:
 
 97
-98
-99
-100
-
-26
 
 a.
 
@@ -1817,6 +1819,21 @@ c.
 
 pilotage de l’avion au moyen de repères visuels extérieurs;
 
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+le 1er janv. 1986 (RO 1985 1908).
+98
+Introduit par le ch. I de l’O du DETEC du 18 avril 2000 (RO 2000 1435).
+99
+Joint Aviation Requirements, Flight Crew Licensing (1 : aeroplane)
+100 Joint Aviation Requirements, Flight Crew Licensing (3 : medical)
+101 Introduit par le ch. I de l’O du DETEC du 18 avril 2000 (RO 2000 1435).
+
+26
+
+Licences du personnel navigant de l’aéronautique
+
+748.222.1
+
 d.
 
 vol à faible vitesse; reconnaissance du décrochage ou de
@@ -1830,15 +1847,6 @@ l’amorce de virage engagé et manœuvres de rétablissement;
 f.
 
 décollages et atterrissages normaux et par vent traversier;
-
-Introduit par le ch. I de l’O du DETEC du 18 avril 2000 (RO 2000 1435).
-Joint Aviation Requirements, Flight Crew Licensing (1 : aeroplane)
-Joint Aviation Requirements, Flight Crew Licensing (3 : medical)
-Introduit par le ch. I de l’O du DETEC du 18 avril 2000 (RO 2000 1435).
-
-Licences du personnel navigant de l'aéronautique
-
-748.222.1
 
 g.
 
@@ -1861,7 +1869,7 @@ k.
 
 vols d’initiation au vol alpin.
 
-Art. 57c101
+Art. 57c102
 c. Examen
 d’aptitude
 aa. Examen
@@ -1904,12 +1912,12 @@ principes du vol.
 
 2 Sont réservées les dispositions de l’art. 28, al. 3bis.
 
-Art. 57d102
+Art. 57d103
 bb. Examen
 de vol
 
-101
 102
+103
 
 L’examen de vol correspond au degré de difficulté que doit maîtriser
 un pilote privé avec droits restreints. Le candidat doit prouver, à bord
@@ -1926,6 +1934,15 @@ c.
 
 de faire preuve de jugement et de qualités d’aviateur (airmanship);
 
+Introduit par le ch. I de l’O du DETEC du 18 avril 2000 (RO 2000 1435).
+Introduit par le ch. I de l’O du DETEC du 18 avril 2000 (RO 2000 1435).
+
+27
+
+748.222.1
+
+Aviation
+
 d.
 
 d’appliquer ses connaissances aéronautiques;
@@ -1936,27 +1953,17 @@ de garder à tout instant la maîtrise de l’avion, de telle manière
 que la réussite d’une procédure ou d’une manœuvre ne fasse
 jamais vraiment de doute.
 
-Introduit par le ch. I de l’O du DETEC du 18 avril 2000 (RO 2000 1435).
-Introduit par le ch. I de l’O du DETEC du 18 avril 2000 (RO 2000 1435).
-
-27
-
-748.222.1
-
-Aviation
-
-Art. 57e103
+Art. 57e104
 d. Droits du
 titulaire
 
 Lorsqu’il remplit les conditions de l’art. 15, al. 1 et 2, le titulaire d’une
 licence restreinte de pilote privé est autorisé, à bord d’avions monomoteurs à pistons certifiés monopilote immatriculés en Suisse:
-a.104 à effectuer des vols non commerciaux dans les espaces aériens
+a.105 à effectuer des vols non commerciaux dans les espaces aériens
 de classe E, F et G et à destination ou au départ d’aérodromes
 situés à l’intérieur d’une zone de contrôle de l’espace aérien de
 classe D, pour autant qu’il ait reçu une autorisation du service
-compétent du contrôle de la circulation aérienne de
-l’aérodrome;
+compétent du contrôle de la circulation aérienne de l’aérodrome;
 b.
 
 à prendre au maximum 3 passagers à bord, à moins qu’il ne
@@ -1974,46 +1981,47 @@ d.
 à effectuer des vols non commerciaux de remorquage ou pour
 larguer des parachutistes conformément aux art. 55 et 56.
 
-Art. 57f105
+Art. 57f106
 e. Validité et
 renouvellement
 
-1 Les dispositions du règlement JAR-FCL 1106 s’appliquent à la validité et au renouvellement des inscriptions générales pour avions monomoteurs à pistons (SEP) et pour motoplaneurs autonomes (TMG),
+1 Les dispositions du règlement JAR-FCL 1107 s’appliquent à la validi-
+
+té et au renouvellement des inscriptions générales pour avions monomoteurs à pistons (SEP) et pour motoplaneurs autonomes (TMG),
 figurant dans la licence restreinte de pilote privé.
 2 Les
 
 dispositions du règlement JAR-FCL 1 relatives aux avions
 monomoteurs à pistons (SEP) s’appliquent, par analogie, à la validité
 et au renouvellement des inscriptions générales pour les avions de la
-classe Ecolight.107
+classe Ecolight.108
 
 3 Les
 
 heures de vol, les vols d’entraînement, les décollages et les
 atterrissages effectués sur des avions de la classe Ecolight peuvent être
 comptabilisés aux fins de la prolongation des inscriptions générales
-pour avions monomoteurs à pistons (SEP) et pour motoplaneurs autonomes (TMG), pour autant qu’il ne s’agisse pas d’inscriptions dans
-une licence conforme aux dispositions du règlement JAR-FCL 1.108
 
-103
 104
 105
+106
 
 Introduit par le ch. I de l’O du DETEC du 18 avril 2000 (RO 2000 1435).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 22 sept. 2006 (RO 2006 3935).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 22 sept. 2006 (RO 2006 3935).
 Introduit par le ch. I de l’O du DETEC du 18 avril 2000 (RO 2000 1435). Nouvelle teneur
 selon le ch. I de l’O du DETEC du 7 juin 2005 (RO 2005 2523).
-106 Joint Aviation Requirements, Flight Crew Licensing (1: Aeroplane).
-107 Nouvelle teneur selon le ch. I de l'O du DETEC du 22 sept. 2006 (RO 2006 3935).
-108 Nouvelle teneur selon le ch. I de l'O du DETEC du 22 sept. 2006 (RO 2006 3935).
+107 Joint Aviation Requirements, Flight Crew Licensing (1: Aeroplane).
+108 Nouvelle teneur selon le ch. I de l’O du DETEC du 22 sept. 2006 (RO 2006 3935).
 
 28
 
-Licences du personnel navigant de l'aéronautique
+Licences du personnel navigant de l’aéronautique
 
 748.222.1
 
-Art. 57g109
+pour avions monomoteurs à pistons (SEP) et pour motoplaneurs autonomes (TMG), pour autant qu’il ne s’agisse pas d’inscriptions dans
+une licence conforme aux dispositions du règlement JAR-FCL 1.109
+Art. 57g110
 1 Le titulaire d’une licence restreinte de pilote privé qui désire obtenir
 f. Obtention
 d’une licence de
@@ -2047,13 +2055,15 @@ b.
 
 d’une formation pratique en double commande sur avion, donnée par un instructeur de vol habilité, au cours de laquelle le
 candidat doit démontrer qu’il possède l’expérience opérationnelle nécessaire à un pilote privé dans les domaines suivants:
-1. vol avec référence aux seuls instruments, y compris un virage de 180 degrés en palier,
-2. vol sur campagne comportant l’utilisation de repères visuels, de la navigation à l’estime et des aides de radionavigation,
+1. vol avec référence aux seuls instruments, y compris un
+virage de 180 degrés en palier,
+2. vol sur campagne comportant l’utilisation de repères
+visuels, de la navigation à l’estime et des aides de radionavigation,
 3. vols au départ et à destination d’aérodromes contrôlés et
 survol de ces aérodromes, respect des procédures des services de la circulation aérienne ainsi que des procédures
 et de la phraséologie de la radiotéléphonie.
 
-Art. 57h110
+Art. 57h111
 g. Licence
 restreinte de
 pilote privé sur
@@ -2061,13 +2071,14 @@ motoplaneur
 autonome et sur
 avions de la
 classe Ecolight
-
 109
 110
+111
 
 Les art. 57a à 57g s’appliquent par analogie à l’obtention et au renouvellement de la licence restreinte de pilote privé sur motoplaneur
 autonome (TMG) et sur avions de la classe Ecolight.
 
+Nouvelle teneur selon le ch. I de l’O du DETEC du 22 sept. 2006 (RO 2006 3935).
 Introduit par le ch. I de l’O du DETEC du 18 avril 2000 (RO 2000 1435).
 Introduit par le ch. I de l’O du DETEC du 18 avril 2000 (RO 2000 1435). Nouvelle teneur
 selon le ch. I de l’O du DETEC du 7 juin 2005 (RO 2005 2523).
@@ -2078,7 +2089,7 @@ selon le ch. I de l’O du DETEC du 7 juin 2005 (RO 2005 2523).
 
 Aviation
 
-Art. 57i111
+Art. 57i112
 7. Inscription
 nationale
 particulière pour
@@ -2157,20 +2168,20 @@ Art. 60
 2. Vol de nuit
 a. Conditions
 
-111
+112
 
 30
 
 Pour obtenir l’extension de la licence au vol de nuit, le candidat doit
 remplir les conditions suivantes:
 
-Introduit par le ch. I de l'O du DETEC du 22 sept. 2006 (RO 2006 3935).
+Introduit par le ch. I de l’O du DETEC du 22 sept. 2006 (RO 2006 3935).
 
-Licences du personnel navigant de l'aéronautique
+Licences du personnel navigant de l’aéronautique
 
 748.222.1
 
-a.112 il doit avoir effectué au moins 50 heures de vol sur avion
+a.113 il doit avoir effectué au moins 50 heures de vol sur avion
 comme pilote responsable;
 b.
 
@@ -2180,20 +2191,21 @@ moins 5 heures, comprenant au moins 10 décollages et 10 atterrissages de nuit; 
 c.
 
 il doit avoir effectué, avec un instructeur de vol à bord d’un
-avion, un vol de nuit sur campagne, avec atterrissage sur un aérodrome éloigné d’au moins 50 km du point de départ, et avoir
-prouvé qu’il est à même d’assurer la sécurité de la navigation
-en utilisant les installations de liaison et de navigation radio;
+avion, un vol de nuit sur campagne, avec atterrissage sur un
+aérodrome éloigné d’au moins 50 km du point de départ, et
+avoir prouvé qu’il est à même d’assurer la sécurité de la navigation en utilisant les installations de liaison et de navigation
+radio;
 
 d.
 
-...113
+...114
 
-Art. 61114
+Art. 61115
 b. Droits du
 titulaire
 
 Lorsqu’il satisfait aux conditions de l’art. 15, al. 1 et 2, le titulaire de
-l’extension au vol de nuit est autorisé.115
+l’extension au vol de nuit est autorisé.116
 a.
 
 à effectuer des vols à vue de nuit non commerciaux;
@@ -2218,24 +2230,15 @@ a. Conditions
 
 Pour obtenir l’extension de sa licence aux atterrissages en montagne,
 le candidat doit remplir les conditions suivantes:
-a.116 avoir volé au moins 200 heures comme pilote d’avion, dont
-100 comme pilote responsable; les temps de vol sur hélicoptère, planeur ou motoplaneur peuvent être portés en compte
-jusqu’à concurrence de 50 heures;
 
-112
 113
-114
-115
-116
 
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
-Abrogée par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 27 déc. 1976, en vigueur depuis
+114 Abrogée par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
+115 Nouvelle teneur selon le ch. I de l’O du DFTCE du 27 déc. 1976, en vigueur depuis
 le 1er mai 1977 (RO 1977 733).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
-le 1er janv. 1986 (RO 1985 1908).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+116 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
 le 1er janv. 1986 (RO 1985 1908).
 
 31
@@ -2244,6 +2247,9 @@ le 1er janv. 1986 (RO 1985 1908).
 
 Aviation
 
+a.117 avoir volé au moins 200 heures comme pilote d’avion, dont
+100 comme pilote responsable; les temps de vol sur hélicoptère, planeur ou motoplaneur peuvent être portés en compte
+jusqu’à concurrence de 50 heures;
 b.
 
 avoir effectué, sous la surveillance d’un instructeur de vol à
@@ -2279,6 +2285,11 @@ b.
 2 Lorsqu’il satisfait aux conditions de l’art. 15, al. 1 et 4, il est en outre
 
 autorisé à initier des pilotes à la technique des atterrissages en montagne:
+
+117
+
+32
+
 a.
 
 s’il est recommandé par une école de vol à moteur;
@@ -2306,20 +2317,15 @@ f.
 s’il a effectué au moins 20 atterrissages en montagne durant les
 douze derniers mois;
 
-g.117 s’il a suivi avec succès un cours de répétition ou de perfectionnement dispensé ou reconnu par l’office durant les quatre ans
-précédant l’échéance de l’autorisation.
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+le 1er janv. 1986 (RO 1985 1908).
 
-117
-
-32
-
-Introduite par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
-1er juillet 1997 (RO 1997 1393).
-
-Licences du personnel navigant de l'aéronautique
+Licences du personnel navigant de l’aéronautique
 
 748.222.1
 
+g.118 s’il a suivi avec succès un cours de répétition ou de perfectionnement dispensé ou reconnu par l’office durant les quatre ans
+précédant l’échéance de l’autorisation.
 Art. 65
 c. Licences
 étrangères
@@ -2329,16 +2335,16 @@ ne peuvent effectuer de tels atterrissages en Suisse qu’après examen de
 leur aptitude par un instructeur suisse de vol à moteur habilité à initier
 des pilotes à la technique des atterrissages en montagne. Les accords
 internationaux sont réservés.
+Art. 66
 
 III. Permis
 d’instructeur de
 vol à moteur
 1. Conditions de
-délivrance118
+délivrance119
 
 1 Pour obtenir le permis d’instructeur de vol à moteur, le candidat doit
 
-Art. 66
 remplir les conditions suivantes:
 a.
 
@@ -2382,24 +2388,16 @@ moment de l’inscription.
 
 permis d’instructeur pour obtenir le permis d’instructeur de vol à
 moteur; il tient compte de l’expérience du candidat dans la formation
-du personnel navigant de l’aéronautique.119
-Art. 67120
-2. Preuve de
-l’entraînement
-
-Le candidat doit pouvoir faire état d’un entraînement de vol sur avion
-d’au moins 200 heures, dont 100 en qualité de pilote responsable; les
-temps de vol sur hélicoptère, planeur ou motoplaneur peuvent être
-portés en compte jusqu’à concurrence de 100 heures.
+du personnel navigant de l’aéronautique.120
 
 118
 
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+Introduite par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
+1er juillet 1997 (RO 1997 1393).
+119 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
-119 Introduit par le ch. I de l’O du DFTCE du 27 déc. 1976, en vigueur depuis le 1er mai 1977
+120 Introduit par le ch. I de l’O du DFTCE du 27 déc. 1976, en vigueur depuis le 1er mai 1977
 (RO 1977 733).
-120 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
-le 1er janv. 1986 (RO 1985 1908).
 
 33
 
@@ -2407,14 +2405,24 @@ le 1er janv. 1986 (RO 1985 1908).
 
 Aviation
 
-Art. 68121
+Art. 67121
+2. Preuve de
+l’entraînement
+
+Le candidat doit pouvoir faire état d’un entraînement de vol sur avion
+d’au moins 200 heures, dont 100 en qualité de pilote responsable; les
+temps de vol sur hélicoptère, planeur ou motoplaneur peuvent être
+portés en compte jusqu’à concurrence de 100 heures.
+Art. 68122
+
 3. Permis
 provisoire
 
 Après avoir réussi le cours d’instructeurs de vol à moteur, le candidat
 reçoit un permis provisoire d’instructeur de vol à moteur; ce permis
-l’autorise, sous la surveillance d’un instructeur de vol à moteur désigné, à exercer les droits définis à l’art. 69, à l’exception de ceux découlant de la let. b de l’al. 1.
-Art. 69122
+l’autorise, sous la surveillance d’un instructeur de vol à moteur désigné, à exercer les droits définis à l’art. 69, à l’exception de ceux
+découlant de la let. b de l’al. 1.
+Art. 69123
 
 4. Droits du
 titulaire
@@ -2431,7 +2439,8 @@ des élèves-pilotes pour l’obtention de la licence de pilote privé;
 b.
 
 des pilotes pour l’obtention de la licence restreinte de pilote
-professionnel et de la licence de pilote professionnel, s’il est titulaire d’une licence valable de pilote professionnel;
+professionnel et de la licence de pilote professionnel, s’il est
+titulaire d’une licence valable de pilote professionnel;
 
 c.
 
@@ -2458,6 +2467,22 @@ montagne, s’il en est lui-même titulaire et s’il satisfait aux conditions d
 2 Le droit d’initier des pilotes ou de diriger des transitions est réglé aux
 
 art. 90 à 93.
+
+121
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+le 1er janv. 1986 (RO 1985 1908).
+122 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+123 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+34
+
+Licences du personnel navigant de l’aéronautique
+
+748.222.1
+
 3 Lorsqu’il satisfait aux conditions de l’art. 15, al. 1, et qu’il est titu-
 
 laire de l’extension pour motoplaneur, le titulaire d’un permis d’instructeur de vol à moteur est autorisé à instruire sur motoplaneur les
@@ -2465,21 +2490,7 @@ laire de l’extension pour motoplaneur, le titulaire d’un permis d’instruct
 vue de l’obtention de l’extension pour motoplaneur; il n’est autorisé à
 instruire des élèves en double commande que s’il a effectué au moins
 3 décollages et 3 atterrissages en motoplaneur au cours des trois derniers mois.
-
-121
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-122 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-34
-
-Licences du personnel navigant de l'aéronautique
-
-748.222.1
-
-Art. 70123
+Art. 70124
 5. Renouvellement
 
 1 Pour le renouvellement du permis d’instructeur de vol à moteur, le
@@ -2510,9 +2521,23 @@ concurrence de 200 heures.
 l’office décide dans quelle mesure son expérience pratique peut être
 jugée équivalente à celle exigée aux al. 1 et 2 et, le cas échéant, quel
 est le complément de formation requis.
-Art. 71124
-Art. 72125
-IV. Licence restreinte de pilote
+
+124
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+35
+
+748.222.1
+
+Aviation
+
+Art. 71125
+Art. 72126
+IV. Licence
+restreinte de
+pilote
 professionnel
 1. Conditions de
 délivrance
@@ -2534,20 +2559,6 @@ c.
 
 faire état de l’entraînement prescrit;
 
-123
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-124 Abrogé par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
-125 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-35
-
-748.222.1
-
-Aviation
-
 d.
 
 avoir réussi l’examen théorique de pilote professionnel selon
@@ -2566,7 +2577,7 @@ g.
 
 produire un extrait du casier judiciaire central suisse.
 
-Art 73126
+Art 73127
 2. Preuve de
 l’entraînement
 
@@ -2574,7 +2585,7 @@ Le candidat doit faire état d’au moins 100 heures de vol sur avion,
 dont au moins 50 en qualité de pilote responsable; les temps de vol sur
 hélicoptère, planeur ou motoplaneur peuvent être portés en compte
 jusqu’à concurrence de 50 heures.
-Art. 74127
+Art. 74128
 
 3....
 
@@ -2582,19 +2593,29 @@ Art. 75
 4. Droits du
 titulaire
 
+125
+126
+
 Lorsqu’il remplit les conditions de l’art. 15, al. 1 à 3, le titulaire d’une
 licence restreinte de pilote professionnel est autorisé, en Suisse, audessus de territoires étrangers compris dans les régions d’information
-de vol suisses et dans la région de l’aéroport de Bâle-Mulhouse:128
-a.129 à exercer les droits du titulaire d’une licence de pilote privé;
+de vol suisses et dans la région de l’aéroport de Bâle-Mulhouse:129
 
-126
-127
-128
-129
-130
+Abrogé par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+127 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+128 Abrogé par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
+129 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
 
 36
 
+Licences du personnel navigant de l’aéronautique
+
+748.222.1
+
+a.130 à exercer les droits du titulaire d’une licence de pilote privé;
 b.
 
 à exercer les fonctions de pilote responsable dans le trafic
@@ -2603,7 +2624,7 @@ maximal admissible en vol allant jusqu’à 2500 kg au plus;
 
 c.
 
-...130
+...131
 
 d.
 
@@ -2620,19 +2641,6 @@ f.
 passagers, selon les instructions de l’office et sous la surveillance du chef d’aérodrome ou d’un instructeur, s’il est titulaire
 de la licence étendue au vol de virtuosité;
 
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Abrogé par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Abrogée par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
-
-Licences du personnel navigant de l'aéronautique
-
-748.222.1
-
 g.
 
 à effectuer des vols commerciaux à destination de places
@@ -2641,7 +2649,7 @@ mois au moins 20 atterrissages en montagne;
 
 h.
 
-...131.
+...132.
 
 Le droit d’initier des pilotes est réglé à l’art. 93.
 Art. 76
@@ -2651,34 +2659,51 @@ Art. 76
 
 une nouvelle attestation d’aptitude médicale et établir qu’il a accompli
 au moins 48 heures de vol sur avion au cours des 24 mois précédents,
-dont au moins 24 heures durant les 12 derniers mois.132
-2 ...133
+dont au moins 24 heures durant les 12 derniers mois.133
+2 ...134
 3 Les temps de vol sur hélicoptère, planeur ou motoplaneur peuvent
 
 être portés en compte jusqu’à concurrence de la moitié des heures
-prescrites.134
-Art. 77
-V. Licence de
-pilote professionnel
-1. Conditions de
-délivrance
+prescrites.135
 
+130
 131
 132
 133
 134
 135
-136
-137
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Abrogée par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
+Abrogée par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1980, en vigueur depuis
+le 1er janv. 1981 (RO 1980 1963).
+Abrogé par le ch. I de l’O du DFTCE du 11 nov. 1980 (RO 1980 1963).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+le 1er janv. 1986 (RO 1985 1908).
+
+37
+
+748.222.1
+
+Aviation
+
+Art. 77
+V. Licence de
+pilote
+professionnel
+1. Conditions de
+délivrance
 
 Pour obtenir une licence de pilote professionnel, le candidat doit satisfaire aux exigences générales des art. 2 à 5 et remplir les conditions
-suivantes:135
-a.136 être titulaire d’une licence de pilote privé avec la qualification
+suivantes:136
+a.137 être titulaire d’une licence de pilote privé avec la qualification
 de radiotéléphonie international (UIT) selon l’art. 174 ou d’une
 licence restreinte de pilote professionnel;
 b.
 
-...137;
+...138;
 
 c.
 
@@ -2688,61 +2713,28 @@ d.
 
 avoir réussi l’examen théorique;
 
-Abrogée par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1980, en vigueur depuis
-le 1er janv. 1981 (RO 1980 1963).
-Abrogé par le ch. I de l’O du DFTCE du 11 nov. 1980 (RO 1980 1963).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
-le 1er janv. 1986 (RO 1985 1908).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Abrogée par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
-
-37
-
-748.222.1
-
-Aviation
-
-e.138 avoir réussi l’examen de vol;
-f.139 produire une attestation d’aptitude médicale pour pilote professionnel;
-g.140 produire un extrait du casier judiciaire central suisse.
+e.139 avoir réussi l’examen de vol;
+f.140 produire une attestation d’aptitude médicale pour pilote professionnel;
+g.141 produire un extrait du casier judiciaire central suisse.
 Art. 78
 2. Preuve de
-l’instruction141
+l’instruction142
 
 1 Le candidat doit pouvoir faire état d’au moins 200 heures de vol sur
 
 avion, dont au moins 100 en qualité de pilote responsable; les temps de
 vol sur hélicoptère, planeur ou motoplaneur peuvent être portés en
-compte jusqu’à concurrence de 100 heures.142
+compte jusqu’à concurrence de 100 heures.143
 2 Si le candidat a suivi avec succès un cours intégré de pilote profes-
 
 sionnel reconnu par l’office, il doit faire état d’au moins 150 heures de
-vol sur avion, dont 70 heures en qualité de pilote responsable.143
+vol sur avion, dont 70 heures en qualité de pilote responsable.144
 3 Sur le temps de vol total, 10 heures au maximum peuvent être rem-
 
 placées par des exercices sur un dispositif d’instruction agréé et selon
-un programme approuvé par l’office.144
-4 Le temps de vol total doit en outre comprendre:
-
-a.
-
-au moins 20 heures de vol sur avion et sur campagne, en qualité de pilote responsable, comprenant un vol d’un minimum
-de 540 km (300 NM) avec atterrissage et arrêt complet (fullstop landing) sur deux aérodromes contrôlés intermédiaires
-différents;
-
-b.
-
-au moins 10 heures d’instruction aux instruments, dont 5 heures au maximum peuvent être remplacées par un entraînement
-sur un dispositif d’instruction agréé par l’office.145
-
-5 Le candidat doit en outre avoir reçu l’instruction prescrite en double
-
-commande sur un avion monomoteur d’au moins quatre places, équipé
-de volets d’atterrissage, d’une hélice à pas variable, d’un train d’atterrissage escamotable et d’instruments de radionavigation, donnée par
+un programme approuvé par l’office.145
+136
+137
 138
 139
 140
@@ -2754,6 +2746,11 @@ de volets d’atterrissage, d’une hélice à pas variable, d’un train d’at
 
 38
 
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Abrogée par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
 Introduite par le ch. I de l’O du DFTCE du 11 nov. 1980, en vigueur depuis le
@@ -2768,16 +2765,34 @@ Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur de
 le 1er juillet 1997 (RO 1997 1393).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
-Introduit par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
-1er juillet 1997 (RO 1997 1393).
 
-Licences du personnel navigant de l'aéronautique
+Licences du personnel navigant de l’aéronautique
 
 748.222.1
 
+4 Le temps de vol total doit en outre comprendre:
+
+a.
+
+au moins 20 heures de vol sur avion et sur campagne, en qualité de pilote responsable, comprenant un vol d’un minimum
+de 540 km (300 NM) avec atterrissage et arrêt complet (fullstop landing) sur deux aérodromes contrôlés intermédiaires
+différents;
+
+b.
+
+au moins 10 heures d’instruction aux instruments, dont 5 heures au maximum peuvent être remplacées par un entraînement
+sur un dispositif d’instruction agréé par l’office.146
+
+5 Le candidat doit en outre avoir reçu l’instruction prescrite en double
+
+commande sur un avion monomoteur d’au moins quatre places, équipé
+de volets d’atterrissage, d’une hélice à pas variable, d’un train d’atterrissage escamotable et d’instruments de radionavigation, donnée par
 un instructeur de vol habilité. Celui-ci s’assure que le candidat possède
 l’expérience opérationnelle nécessaire à un pilote professionnel dans
 les domaines suivants:
+
+146
+
 a.
 
 préparation du vol, notamment calculs de masse et de centrage,
@@ -2795,7 +2810,8 @@ pilotage de l’avion au moyen de repères visuels extérieurs;
 d.
 
 vol à faible vitesse; évitement des vrilles; reconnaissance du
-décrochage ou de l’amorce de décrochage et manœuvres de rétablissement;
+décrochage ou de l’amorce de décrochage et manœuvres de
+rétablissement;
 
 e.
 
@@ -2825,13 +2841,22 @@ k.
 
 procédures et manœuvres de secours et d’urgence;
 
+Introduit par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
+1er juillet 1997 (RO 1997 1393).
+
+39
+
+748.222.1
+
+Aviation
+
 l.
 
 vols au départ et à destination d’aérodrome contrôlés et survol
 de ces aérodromes, respect des procédures des services de la
-circulation aérienne ainsi que des procédures et de la phraséologie de la radiotéléphonie.146
+circulation aérienne ainsi que des procédures et de la phraséologie de la radiotéléphonie.147
 
-Art. 79147
+Art. 79148
 3. Examen
 théorique
 
@@ -2858,19 +2883,6 @@ e.
 
 météorologie;
 
-146
-
-Introduit par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
-1er juillet 1997 (RO 1997 1393).
-147 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-39
-
-748.222.1
-
-Aviation
-
 f.
 
 navigation;
@@ -2889,9 +2901,11 @@ radiotéléphonie internationale (UIT) selon l’art. 174.
 
 2 Sont réservées les dispositions de l’art. 28, al. 3bis.
 
-Art. 79a148
+Art. 79a149
 3a. Examen de
 vol
+
+147
 
 1 L’examen de vol correspond au degré de difficulté que doit maîtriser
 
@@ -2921,6 +2935,19 @@ de garder à tout instant la maîtrise de l’avion, de telle manière
 que la réussite d’une procédure ou d’une manœuvre ne fasse
 jamais vraiment de doute.
 
+Introduit par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
+1er juillet 1997 (RO 1997 1393).
+148 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+149 Introduit par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
+1er juillet 1997 (RO 1997 1393).
+
+40
+
+Licences du personnel navigant de l’aéronautique
+
+748.222.1
+
 2 Cet examen peut être combiné avec l’examen de vol aux instruments,
 
 un examen de transition selon l’art. 85 ou un vol de contrôle aux
@@ -2930,42 +2957,21 @@ Art. 80
 titulaire
 
 Lorsqu’il satisfait aux conditions de l’art. 15, al. 1 à 3, le titulaire
-d’une licence de pilote professionnel est autorisé:149
-a.150 à exercer les droits d’un titulaire d’une licence de pilote privé
+d’une licence de pilote professionnel est autorisé:150
+a.151 à exercer les droits d’un titulaire d’une licence de pilote privé
 et ceux d’un titulaire d’une licence restreinte de pilote professionnel;
-b.151 à exercer les fonctions de pilote responsable dans le trafic
+b.152 à exercer les fonctions de pilote responsable dans le trafic
 commercial;
 1. sur tous les avions certifiés monopilotes,
-
-148
-
-Introduit par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
-1er juillet 1997 (RO 1997 1393).
-149 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-150 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-151 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-40
-
-Licences du personnel navigant de l'aéronautique
-
-2.
-
-748.222.1
-
-sur des types d’avions multimoteurs à pistons certifiés
+2. sur des types d’avions multimoteurs à pistons certifiés
 multipilotes, désignés par l’office, exploités exclusivement selon les règles de vol à vue ;
-
 c.
 
 à exercer les fonctions de copilote dans le trafic commercial;
 
 d.
 
-...152;
+...153;
 
 e.
 
@@ -2986,6 +2992,23 @@ Art. 81
 1 Pour le renouvellement de la licence, le titulaire doit produire un
 
 nouveau certificat médical et établir qu’il a effectué au moins 50 heures de vol en avion au cours des douze derniers mois.
+
+150
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+151 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+152 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+153 Abrogée par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
+
+41
+
+748.222.1
+
+Aviation
+
 2 Les pilotes dont la licence est renouvelée tous les 6 mois doivent
 
 pouvoir faire état d’au moins 25 heures de vol au cours des six derniers mois ou d’au moins 50 heures de vol sur avion au cours des
@@ -2993,7 +3016,7 @@ douze derniers mois.
 3 Les temps de vol sur hélicoptère, planeur ou motoplaneur peuvent
 
 être portés en compte jusqu’à concurrence de la moitié des heures
-prescrites.153
+prescrites.154
 Art. 82
 VI. Inscription
 des types
@@ -3017,22 +3040,7 @@ elle porte de façon générale sur le groupe d’avions dont fait partie
 l’avion utilisé à l’examen; si la licence est délivrée sans examen,
 l’office fixe l’inscription.
 Art. 83
-
-152
-153
-
 dans une inscription générale peuvent être inscrits dans la licence une
-
-Abrogée par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
-le 1er janv. 1986 (RO 1985 1908).
-
-41
-
-748.222.1
-
-Aviation
-
 fois que le candidat a effectué une transition et réussi un examen de
 transition.
 2 La transition et l’examen de transition doivent être attestés dans un
@@ -3061,19 +3069,38 @@ sur les procédures d’urgence.
 
 2 L’office peut autoriser l’emploi de dispositifs d’instruction agréés
 
-pour tout ou partie de la transition et de l’examen de transition.154
-Art. 85155
-c. Avions monomoteurs
+pour tout ou partie de la transition et de l’examen de transition.155
+
+154
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+le 1er janv. 1986 (RO 1985 1908).
+155 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+42
+
+Licences du personnel navigant de l’aéronautique
+
+748.222.1
+
+Art. 85156
+c. Avions
+monomoteurs
 certifiés
 monopilotes et
 multimoteurs à
 pistons certifiés
 monopilotes
 
-1 Celui qui veut faire inscrire dans sa licence de pilote un avion mo-
+1 Celui
 
-nomoteur certifié monopilote ou un avion multimoteur à pistons certifié monopilote doit suivre un cours de transition conformément à l’art.
-84 et réussir l’examen de transition qui consiste en un examen de vol.
+qui veut faire inscrire dans sa licence de pilote un avion
+monomoteur certifié monopilote ou un avion multimoteur à pistons
+certifié monopilote doit suivre un cours de transition conformément à
+l’art. 84 et réussir l’examen de transition qui consiste en un examen de
+vol.
+
 2 L’examen de vol correspond au degré de difficulté que doit maîtriser
 
 un pilote privé ou professionnel. Le candidat doit prouver, à bord d’un
@@ -3106,28 +3133,15 @@ licence d’un titulaire du permis de vol aux instruments, le cours de
 transition et l’examen de vol comprennent des exercices de vol à vue
 et de vol aux instruments conformément à l’art. 97. L’office peut, dans
 des cas particuliers, autoriser des dérogations.
-154
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-155 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-42
-
-Licences du personnel navigant de l'aéronautique
-
-748.222.1
-
 4 L’office peut en outre faire dépendre l’inscription de certains types
 
 d’avions d’un examen théorique que fait passer un expert.
-Art. 86156
+Art. 86157
 d. Avions
 multimoteurs à
 turbopropulseurs
-ou à turboréacteurs certifiés
-monopilotes
+ou à turboréacteurs
+certifiés monopilotes
 
 1 Celui qui veut faire inscrire dans sa licence de pilote un avion multi-
 
@@ -3141,7 +3155,21 @@ mis également en service selon les règles de vol aux instruments, le
 cours de transition et l’examen de vol comprennent des exercices de
 vol à vue et de vol aux instruments conformément à l’art. 97. L’office
 peut, dans des cas particuliers, autoriser des dérogations.
-Art. 87157
+
+156
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+157 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+43
+
+748.222.1
+
+Aviation
+
+Art. 87158
 e. Avions
 certifiés
 multipilotes
@@ -3175,19 +3203,6 @@ règles de vol à vue, est dispensé de l’examen théorique de pilote de
 ligne.
 4 Les dispositions de l’art. 86, al. 2, s’appliquent par analogie.
 
-156
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-157 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-43
-
-748.222.1
-
-Aviation
-
 Art. 88
 f. Dispense de
 l’examen
@@ -3207,7 +3222,7 @@ amphibies
 L’office fixe dans chaque cas particulier les conditions qui doivent être
 remplies pour l’inscription d’avions spéciaux, d’hydravions et
 d’avions amphibies.
-Art. 90158
+Art. 90159
 
 h. Cours et
 examens de
@@ -3216,11 +3231,21 @@ aa. Autorisations
 
 158
 
-44
-
 Sont autorisés à diriger une transition et à faire passer des examens de
 transition, s’ils satisfont aux exigences des art. 15, al. 1 et 4, et 17,
 al. 1, let. a, et al. 5, sous réserve des art. 1, al. 2, 91 et 92:
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+159 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+44
+
+Licences du personnel navigant de l’aéronautique
+
+748.222.1
+
 a.
 
 sur des avions monomoteurs certifiés monopilotes d’un poids
@@ -3251,25 +3276,15 @@ sur tous les autres avions monomoteurs ou multimoteurs certifiés monopilotes:
 – les instructeurs de vol aux instruments, s’ils sont titulaires
 de la licence de pilote professionnel ou de la licence de
 pilote de ligne, et les instructeurs de pilotes de ligne,
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-Licences du personnel navigant de l'aéronautique
-
-–
-
-d.
-
-748.222.1
-
-les pilotes professionnels titulaires du permis spécial de
+– les pilotes professionnels titulaires du permis spécial de
 vol aux instruments ayant une expérience d’au moins
 1500 heures de vol sur avion et les pilotes de ligne, s’ils
 ont suivi avec succès un cours d’introduction organisé ou
 reconnu par l’office, en vue de diriger des transitions sur
 ces types d’avions; cette autorisation est inscrite dans la
 licence de pilote;
+
+d.
 
 sur tous les avions certifiés multipilotes:
 – les instructeurs de pilotes de ligne.
@@ -3280,8 +3295,14 @@ supplémentaires
 
 Si la transition et l’examen de transition exigent des vols aux instruments, celui qui dirige la transition et fait passer l’examen doit aussi
 être titulaire d’un permis spécial valable de vol aux instruments.
-Art. 92159
 
+45
+
+748.222.1
+
+Aviation
+
+Art. 92160
 cc. Compétence
 exclusive des
 experts
@@ -3296,7 +3317,8 @@ admissible en vol de 5700 kg au plus;
 
 b.
 
-les avions à pistons d’un poids maximal admissible en vol supérieur à 5700 kg;
+les avions à pistons d’un poids maximal admissible en vol
+supérieur à 5700 kg;
 
 c.
 
@@ -3315,32 +3337,18 @@ Art. 93
 
 1 L’initiation à la conduite d’un type d’avion inclus dans une inscrip-
 
-tion générale déjà portée dans la licence, doit être effectuée selon l’art.
-84, al. 1.
+tion générale déjà portée dans la licence, doit être effectuée selon
+l’art. 84, al. 1.
 2 Sont autorisés à diriger une initiation, s’ils satisfont aux exigences
 
 des art. 15, al. 1 et 4, et 17, al. 1, let. a, et al. 5, sous réserve de l’art. 1,
 al. 2:
 a.
 
-159
-
 sur les avions monomoteurs à pistons certifiés monopilotes
 d’un poids maximal admissible en vol de 5700 kg au plus:
 – les personnes mentionnées à l’art. 90, let. a,
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-45
-
-748.222.1
-
-Aviation
-
-–
-
-les pilotes d’avion ayant une expérience de 500 heures de
+– les pilotes d’avion ayant une expérience de 500 heures de
 vol sur avion, s’ils ont suivi avec succès un cours d’introduction dispensé ou reconnu par l’office pour diriger des
 initiations sur ces types d’avions; cette autorisation est
 inscrite dans la licence de pilote;
@@ -3355,18 +3363,34 @@ c.
 
 sur les avions mentionnés à la let. a, lorsque l’initiation est
 donnée en vue de la formation aux atterrissages en montagne:
-– les titulaires d’une autorisation selon l’art. 64, al. 2.160
+– les titulaires d’une autorisation selon l’art. 64, al. 2.161
 
-3 L’initiation doit être attestée dans le carnet de vol du candidat.161
+3 L’initiation doit être attestée dans le carnet de vol du candidat.162
+
+160
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+161 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+162 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+le 1er janv. 1986 (RO 1985 1908).
+
+46
+
+Licences du personnel navigant de l’aéronautique
+
+748.222.1
 
 Art. 94
-4. Pilote responsable ou copilote
+4. Pilote
+responsable ou
+copilote
 
 L’inscription de types d’avions pour la conduite desquels le manuel de
 vol de l’aéronef (AFM) prescrit la collaboration d’un copilote doit
 indiquer si les droits qui en découlent portent sur les fonctions de
 pilote responsable ou seulement de copilote.
-Art. 95
 
 VII. Permis
 spécial de vol
@@ -3377,40 +3401,24 @@ délivrance
 
 1 Pour obtenir un permis spécial de vol aux instruments (avion), le
 
+Art. 95
 candidat doit remplir les conditions ci-après:
-a.162 être titulaire d’une licence de pilote d’avion avec la qualification de radiotéléphonie international (UIT) selon l’art. 174;
+a.163 être titulaire d’une licence de pilote d’avion avec la qualification de radiotéléphonie international (UIT) selon l’art. 174;
 b.
 
 présenter le certificat médical requis;
 
-c.163 être titulaire de l’extension au vol de nuit, ou prouver qu’il a
+c.164 être titulaire de l’extension au vol de nuit, ou prouver qu’il a
 bénéficié d’une instruction au vol de nuit d’au moins 5 heures
 comprenant au moins 10 décollages et 10 atterrissages de nuit,
 dont 5 atterrissages de nuit avec tour de piste en conditions
 météorologiques de vol à vue; il doit en outre avoir exécuté de
-nuit, avec un instructeur à bord, un vol sur campagne avec atterrissage sur un aérodrome distant d’au moins 50 km;
-
-160
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-161 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
-le 1er janv. 1986 (RO 1985 1908).
-162 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-163 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-46
-
-Licences du personnel navigant de l'aéronautique
-
-748.222.1
-
-d.164 avoir accompli sur campagne au moins 50 heures de vol en
+nuit, avec un instructeur à bord, un vol sur campagne avec
+atterrissage sur un aérodrome distant d’au moins 50 km;
+d.165 avoir accompli sur campagne au moins 50 heures de vol en
 qualité de pilote responsable d’avion ou d’hélicoptère, dont au
 moins 10 heures de vol sur avion;
-e.165 avoir reçu une instruction de vol aux instruments d’au moins
+e.166 avoir reçu une instruction de vol aux instruments d’au moins
 40 heures sur avion ou hélicoptère, dont au moins 10 heures
 sur avion. Une partie de ces 40 heures peut être accomplie sur
 un dispositif d’instruction agréé par l’office. En fonction des
@@ -3431,10 +3439,27 @@ h.
 
 avoir réussi l’examen de vol.
 
+163
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+164 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+165 Nouvelle teneur selon le ch. I de l’O du DFTCE du 28 janv. 1994, en vigueur depuis
+le 1er mars 1994 (RO 1994 303)
+166 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+47
+
+748.222.1
+
+Aviation
+
 2 Les conditions fixées aux let. a à g doivent être remplies avant l’exa-
 
 men de vol.
-Art. 96166
+Art. 96167
 2. Examen
 d’aptitude
 a. Examen
@@ -3477,21 +3502,6 @@ radiotéléphonie utilisée pour le vol IFR.
 
 2 Sont réservées les dispositions de l’art. 28, al. 3bis.
 
-164
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 28 janv. 1994, en vigueur depuis
-le 1er mars 1994 (RO 1994 303)
-165 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-166 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-47
-
-748.222.1
-
-Aviation
-
 Art. 97
 b. Examen de
 vol
@@ -3525,10 +3535,20 @@ n’ait déjà eu lieu pendant l’instruction.
 d’un train d’atterrissage escamotable; dans des cas particuliers, l’office
 peut autoriser des exceptions; les droits conférés par le permis spécial
 ne s’étendent alors qu’au type d’avion utilisé lors de l’examen, aussi
+167
+
+48
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+Licences du personnel navigant de l’aéronautique
+
+748.222.1
+
 longtemps que le titulaire n’aura pas accompli avec succès un examen
 de vol selon l’al. 1 à bord d’un avion d’au moins 4 places équipé de
-volets d’atterrissage, d’une hélice à pas variable et d’un train
-d’atterrissage escamotable.
+volets d’atterrissage, d’une hélice à pas variable et d’un train d’atterrissage escamotable.
 3 Si l’examen de vol a lieu plus de 6 mois après l’épreuve théorique,
 
 l’expert peut vérifier les connaissances théoriques du candidat.
@@ -3538,7 +3558,7 @@ titulaire
 
 1 Le permis spécial de vol aux instruments autorise son titulaire, dans
 
-les limites des droits conférés par sa licence de pilote d’avion, à effectuer, en qualité de pilote responsable ou de copilote, des vols aux instruments et des vols à vue de nuit.167
+les limites des droits conférés par sa licence de pilote d’avion, à effectuer, en qualité de pilote responsable ou de copilote, des vols aux instruments et des vols à vue de nuit.168
 2 Il ne peut effectuer des approches ILS de catégorie II ou III que s’il a
 
 accompli avec succès un cours d’introduction reconnu par l’office pour
@@ -3549,24 +3569,13 @@ de catégorie II ou III.
 
 selon l’art. 99, al. 2, ou de 14 mois selon l’art. 99, al. 3, n’est valable
 que si son titulaire a effectué dans les 3 derniers mois au moins 3 vols,
-167
-
-48
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-Licences du personnel navigant de l'aéronautique
-
-748.222.1
-
 ou dans les 6 derniers mois au moins 6 vols selon les règles de vol aux
 instruments, y compris les départs et les approches entre deux aérodromes équipés à cet effet. Si tel n’est pas le cas, il doit d’abord rattraper les vols manquants sous le contrôle d’un instructeur de vol aux
 instruments; en outre, lorsque le permis spécial est échu, le rattrapage
 doit avoir lieu dans une école de vol aux instruments ou dans une
-entreprise aéronautique autorisée.168 L’office peut autoriser que les
+entreprise aéronautique autorisée.169 L’office peut autoriser que les
 vols soient effectués au moyen d’un dispositif d’instruction qu’il aura
-approuvé.169
+approuvé.170
 Art. 99
 4. Validité et
 renouvellement
@@ -3581,10 +3590,26 @@ a.
 
 6 mois pour les permis spéciaux autorisant l’exécution d’approches aux instruments de catégorie II ou III;
 
+168
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+169 Nouvelle teneur de la phrase selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur
+depuis le 1er juillet 1997 (RO 1997 1393).
+170 Introduit par le ch. I de l’O du DFTCE du 11 nov. 1980 (RO 1980 1963). Nouvelle teneur
+selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis le 1er janv. 1986
+(RO 1985 1908).
+
+49
+
+748.222.1
+
+Aviation
+
 b.
 
 12 mois pour les permis spéciaux autorisant l’exécution
-d’approches aux instruments de catégorie I.170
+d’approches aux instruments de catégorie I.171
 
 2bis L’office ou l’expert prolongera la durée de validité de 6 mois ou de
 12 mois:
@@ -3597,39 +3622,12 @@ vol aux instruments; ou
 b.
 
 si, après l’échéance, le titulaire réussit un vol de contrôle aux
-instruments ou une transition comportant un examen de vol effectué selon les règles de vol aux instruments.171
+instruments ou une transition comportant un examen de vol
+effectué selon les règles de vol aux instruments.172
 
 3 La prolongation débute à partir de l’échéance du permis spécial de
 
-vol aux instruments (dans le cas mentionné à l’al. 2bis, let. a) ou à partir de la date du vol de contrôle aux instruments ou de la fin de la transition (dans le cas mentionné à l’al. 2bis, let. b).172
-
-168
-169
-
-170
-171
-
-172
-
-Nouvelle teneur de la phrase selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur
-depuis le 1er juillet 1997 (RO 1997 1393).
-Introduit par le ch. I de l’O du DFTCE du 11 nov. 1980 (RO 1980 1963). Nouvelle teneur
-selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis le 1er janv. 1986
-(RO 1985 1908).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
-le 1er janv. 1986 (RO 1985 1908).
-Introduit par le ch. I de l’O du DFTCE du 11 nov. 1985 (RO 1985 1908). Nouvelle teneur
-selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le 1er juillet 1997
-(RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
-le 1er janv. 1986 (RO 1985 1908).
-
-49
-
-748.222.1
-
-Aviation
-
+vol aux instruments (dans le cas mentionné à l’al. 2bis, let. a) ou à partir de la date du vol de contrôle aux instruments ou de la fin de la transition (dans le cas mentionné à l’al. 2bis, let. b).173
 3bis Si le titulaire a accompli avec succès une transition ou un vol de
 contrôle aux instruments plus de 2 mois avant l’échéance, la nouvelle
 durée de validité, comptée à partir de la fin de la transition ou du vol
@@ -3641,7 +3639,7 @@ a.
 
 b.
 
-14 mois pour les permis spéciaux autorisant l’exécution d’approches aux instruments de catégorie I.173
+14 mois pour les permis spéciaux autorisant l’exécution d’approches aux instruments de catégorie I.174
 
 4 Lors du vol de contrôle aux instruments, le titulaire du permis spécial
 
@@ -3652,7 +3650,32 @@ contrôle aux instruments aura lieu. L’office peut permettre qu’un vol
 de contrôle soit effectué en totalité ou en partie sur un dispositif
 d’instruction reconnu par lui.
 4bis Le vol de contrôle prévu à l’al. 2bis peut être remplacé par un cours
-de répétition d’un niveau équivalent, dont le programme est préalablement reconnu par l’office. Un vol avec expert à bord peut cependant être exigé en tout temps.174
+de répétition d’un niveau équivalent, dont le programme est préalablement reconnu par l’office. Un vol avec expert à bord peut cependant être exigé en tout temps.175
+171
+172
+
+173
+174
+175
+
+50
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+le 1er janv. 1986 (RO 1985 1908).
+Introduit par le ch. I de l’O du DFTCE du 11 nov. 1985 (RO 1985 1908). Nouvelle teneur
+selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le 1er juillet 1997
+(RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+le 1er janv. 1986 (RO 1985 1908).
+Introduit par le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+le 1er janv. 1986 (RO 1985 1908).
+Introduit par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+Licences du personnel navigant de l’aéronautique
+
+748.222.1
+
 5 L’expert note dans le permis spécial la date du vol de contrôle aux
 
 instruments ou de l’achèvement de la transition, le type d’avion utilisé,
@@ -3661,27 +3684,10 @@ de la prochaine échéance.
 6 Si le titulaire d’un permis spécial valable ne réussit pas un vol de
 
 contrôle aux instruments, le permis spécial lui est retiré sur-le-champ;
-l’expert biffe l’inscription correspondante dans la licence.175
+l’expert biffe l’inscription correspondante dans la licence.176
 7 Un vol de contrôle au sens du ch. 9.7 de l’ordonnance du 23 no-
 
-vembre 1973 sur les règles d’exploitation dans le trafic aérien commercial176 peut être porté en compte comme vol de contrôle aux instruments. Les dispositions précitées s’appliquent par analogie.
-
-173
-
-Introduit par le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
-le 1er janv. 1986 (RO 1985 1908).
-174 Introduit par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-175 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-176 RS 748.127.1
-
-50
-
-Licences du personnel navigant de l'aéronautique
-
-748.222.1
-
+vembre 1973 sur les règles d’exploitation dans le trafic aérien commercial177 peut être porté en compte comme vol de contrôle aux instruments. Les dispositions précitées s’appliquent par analogie.
 Art. 100
 5. Extension aux
 fonctions
@@ -3693,25 +3699,19 @@ délivrance
 1 Pour obtenir l’extension de sa licence aux fonctions d’instructeur de
 
 vol aux instruments, le candidat doit remplir les conditions suivantes:
-a.177 être depuis au moins 2 ans titulaire d’une licence de pilote professionnel ou de pilote de ligne et du permis spécial de vol aux
+a.178 être depuis au moins 2 ans titulaire d’une licence de pilote professionnel ou de pilote de ligne et du permis spécial de vol aux
 instruments; ce délai n’est pas applicable aux instructeurs de
 vol aux instruments (hélicoptères);
-b.178 pouvoir faire état d’au moins 300 heures de vol aux instruments; ce nombre peut être réduit à 200 heures si le candidat
+b.179 pouvoir faire état d’au moins 300 heures de vol aux instruments; ce nombre peut être réduit à 200 heures si le candidat
 est déjà titulaire d’un permis d’instructeur de vol à moteur ou
 de pilote d’hélicoptère;
-c.179 produire un extrait du casier judiciaire central suisse;
-d.180 être recommandé par un instructeur de vol aux instruments qui
+c.180 produire un extrait du casier judiciaire central suisse;
+d.181 être recommandé par un instructeur de vol aux instruments qui
 s’engage à surveiller le stage du candidat;
-e.181 être annoncé par l’école de vol aux instruments qui a préparé le
+e.182 être annoncé par l’école de vol aux instruments qui a préparé le
 candidat et dans laquelle il pourra effectuer son stage pratique;
-f.182 avoir réussi l’examen d’aptitude en vue de l’admission au
-cours d’instructeurs de vol aux instruments;
-g.183 avoir suivi avec succès un cours d’instructeurs de vol aux instruments dispensé ou délégué et surveillé par l’office et avoir
-terminé le stage prescrit.
-2 Les conditions fixées à l’al. 1, let. a à d, doivent être remplies au
 
-moment de l’inscription au cours.184
-
+176
 177
 178
 179
@@ -3719,10 +3719,9 @@ moment de l’inscription au cours.184
 181
 182
 
-183
-
-184
-
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+RS 748.127.1
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
@@ -3733,14 +3732,6 @@ Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur de
 le 1er juillet 1997 (RO 1997 1393).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
-Introduite par le ch. I de l’O du DFTCE du 11 nov. 1985 (RO 1985 1908). Nouvelle teneur
-selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
-1er juillet 1997 (RO 1997 1393).
-Introduite par le ch. I de l’O du DFTCE du 11 nov. 1985 (RO 1985 1908). Nouvelle teneur
-selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le 1er juillet 1997
-(RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
 
 51
 
@@ -3748,12 +3739,19 @@ le 1er juillet 1997 (RO 1997 1393).
 
 Aviation
 
+f.183 avoir réussi l’examen d’aptitude en vue de l’admission au
+cours d’instructeurs de vol aux instruments;
+g.184 avoir suivi avec succès un cours d’instructeurs de vol aux instruments dispensé ou délégué et surveillé par l’office et avoir
+terminé le stage prescrit.
+2 Les conditions fixées à l’al. 1, let. a à d, doivent être remplies au
+
+moment de l’inscription au cours.185
 Art. 101
 b. Permis
 provisoire
 
 Après avoir réussi le cours d’instructeurs de vol aux instruments, le
-candidat reçoit un permis provisoire;185 celui-ci l’autorise à former des
+candidat reçoit un permis provisoire;186 celui-ci l’autorise à former des
 pilotes sous la surveillance d’un instructeur de vol aux instruments, les
 dispositions de l’art. 15, al. 1 et 4 étant réservées.
 
@@ -3779,12 +3777,41 @@ pilote de ligne;
 
 c.
 
-à exercer les droits d’un instructeur de vol à moteur s’il est titulaire du permis d’instructeur de vol à moteur.186
+à exercer les droits d’un instructeur de vol à moteur s’il est
+titulaire du permis d’instructeur de vol à moteur.187
 
 2 Le droit d’initier des pilotes ou de diriger des transitions est réglé
 
 conformément aux art. 90 à 93.
-Art. 103 à 107187
+
+183
+
+184
+
+185
+186
+187
+
+52
+
+Introduite par le ch. I de l’O du DFTCE du 11 nov. 1985 (RO 1985 1908). Nouvelle teneur
+selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
+1er juillet 1997 (RO 1997 1393).
+Introduite par le ch. I de l’O du DFTCE du 11 nov. 1985 (RO 1985 1908). Nouvelle teneur
+selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le 1er juillet 1997
+(RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+Licences du personnel navigant de l’aéronautique
+
+748.222.1
+
+Art. 103 à 107188
 VIII....
 
 Art. 108
@@ -3796,43 +3823,20 @@ délivrance
 1 Pour obtenir une licence de pilote de ligne, le candidat doit satisfaire
 
 aux exigences générales des art. 2 à 5 et, de plus, remplir les conditions suivantes:
-a.188 être titulaire de la licence de pilote professionnel et du permis
+a.189 être titulaire de la licence de pilote professionnel et du permis
 spécial de vol aux instruments;
 b.
 
 pouvoir faire état de l’entraînement de vol prescrit;
 
-c.189 avoir l’autorisation de piloter un avion multimoteur certifié
+c.190 avoir l’autorisation de piloter un avion multimoteur certifié
 multipilote; l’office statue dans chaque cas sur la reconnaissance d’une inscription de type acquise à l’étranger;
-
-185
-186
-187
-188
-189
-
-52
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Abrogés par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-Licences du personnel navigant de l'aéronautique
-
 d.
-
-748.222.1
 
 avoir réussi l’examen théorique;
 
-e.190 avoir réussi l’examen de vol.
-2 ...191
+e.191 avoir réussi l’examen de vol.
+2 ...192
 
 Art. 109
 2. Preuve de
@@ -3840,31 +3844,51 @@ l’entraînement
 
 1 Le candidat doit faire état d’au moins 1500 heures de vol sur avion,
 
-dont 100 heures au plus sur un simulateur de vol agréé par l’office.192
+dont 100 heures au plus sur un simulateur de vol agréé par l’office.193
 2 Le temps de vol doit comprendre:
 
 a.
 
 au moins 100 heures de vol de nuit en avion comme pilote responsable ou comme copilote;
 
-b.193 au moins 250 heures de vol comme pilote responsable, dont
+b.194 au moins 250 heures de vol comme pilote responsable, dont
 150 heures au plus peuvent être accomplies en qualité de copilote remplissant les fonctions de pilote responsable sous la surveillance d’un pilote commandant de bord titulaire;
-c.194 au moins 200 heures de vol sur campagne, dont 100 heures au
-moins en qualité de pilote responsable ou de copilote remplissant les fonctions de pilote responsable sous la surveillance
-d’un pilote commandant de bord titulaire;
-d.195 au moins 75 heures de vol aux instruments dont 30 heures au
-plus peuvent être effectuées au sol sur un dispositif d’instruction agréé par l’office.
-Art 110196
-3. Examen
-théorique
 
+188
+189
 190
 191
 192
 193
 194
-195
-196
+
+Abrogés par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Abrogé par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+53
+
+748.222.1
+
+Aviation
+
+c.195 au moins 200 heures de vol sur campagne, dont 100 heures au
+moins en qualité de pilote responsable ou de copilote remplissant les fonctions de pilote responsable sous la surveillance
+d’un pilote commandant de bord titulaire;
+d.196 au moins 75 heures de vol aux instruments dont 30 heures au
+plus peuvent être effectuées au sol sur un dispositif d’instruction agréé par l’office.
+Art 110197
+3. Examen
+théorique
 
 1 L’examen théorique correspond au degré de difficulté que doit maî-
 
@@ -3884,26 +3908,6 @@ préparation du vol et performances;
 d.
 
 performances humaines;
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Abrogé par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-53
-
-748.222.1
-
-Aviation
 
 e.
 
@@ -3928,9 +3932,11 @@ vol IFR.
 
 2 Sont réservées les dispositions de l’art. 28, al. 3bis.
 
-Art. 110a197
+Art. 110a198
 3a. Examen de
 vol
+
+195
 
 1 L’examen de vol correspond au degré de difficulté que doit maîtriser
 
@@ -3951,6 +3957,21 @@ de faire preuve de jugement et de qualités d’aviateur (airmanship);
 d.
 
 d’appliquer ses connaissances aéronautiques;
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+196 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+197 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+198 Introduit par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
+1er juillet 1997 (RO 1997 1393).
+
+54
+
+Licences du personnel navigant de l’aéronautique
+
+748.222.1
 
 e.
 
@@ -3977,26 +3998,10 @@ Art. 111
 titulaire
 
 S’il satisfait aux conditions de l’art. 15, al. 1 à 3, le titulaire d’une
-licence de pilote de ligne, est autorisé:198
-a.199 à exercer les droits d’un titulaire d’une licence de pilote privé,
+licence de pilote de ligne, est autorisé:199
+a.200 à exercer les droits d’un titulaire d’une licence de pilote privé,
 d’une licence restreinte de pilote professionnel et d’une licence
 de pilote professionnel;
-
-197
-
-Introduit par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
-1er juillet 1997 (RO 1997 1393).
-198 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-199 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-54
-
-Licences du personnel navigant de l'aéronautique
-
-748.222.1
-
 b.
 
 à exercer les fonctions de pilote responsable et de copilote
@@ -4006,7 +4011,7 @@ c.
 
 à effectuer des vols aux instruments s’il est titulaire d’un permis spécial valable de vol aux instruments.
 
-Art. 112200
+Art. 112201
 5. Renouvellement
 
 1 Pour le renouvellement, le titulaire présentera un nouveau certificat
@@ -4017,7 +4022,23 @@ vol sur avion multimoteur au cours des douze derniers mois.
 
 vent pouvoir faire état d’au moins 50 heures de vol sur avion multimoteur au cours des six derniers mois ou d’au moins 100 heures au
 cours des douze derniers mois.
-Art. 113201
+
+199
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+200 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+201 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+le 1er janv. 1986 (RO 1985 1908).
+
+55
+
+748.222.1
+
+Aviation
+
+Art. 113202
 6. Extension aux
 fonctions
 d’instructeur de
@@ -4032,31 +4053,51 @@ a.
 être titulaire de la licence de pilote de ligne depuis au moins
 2 ans;
 
-b.202 être recommandé par une entreprise aéronautique autorisée ou
+b.203 être recommandé par une entreprise aéronautique autorisée ou
 reconnue par l’office;
-c.203 avoir suivi avec succès un cours pour instructeurs de pilotes de
+c.204 avoir suivi avec succès un cours pour instructeurs de pilotes de
 ligne délégué et surveillé par l’office;
 d.
 
 avoir achevé le stage prescrit par l’office.
 
-Art. 113a204
+Art. 113a205
 7. Permis
 provisoire
-
-200
-201
-202
-203
-204
 
 Le candidat qui satisfait aux conditions de l’art. 113, let. a à e, reçoit
 un permis provisoire; celui-ci l’autorise à former des pilotes sous la
 surveillance d’un instructeur de pilotes de ligne, les dispositions de
 l’art. 15, al. 1 et 4, étant réservées.
 
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
-le 1er janv. 1986 (RO 1985 1908).
+8. Droits du
+titulaire
+
+1 S’il satisfait aux conditions de l’art. 15, al. 1 et 4, et s’il est titulaire
+
+Art. 113b206
+d’une licence valable de pilote de ligne et d’un permis spécial valable
+de vol aux instruments, le titulaire d’une extension d’instructeur de
+pilotes de ligne est autorisé:207
+a.208 à former des personnes titulaires de la licence de pilote professionnel et du permis spécial de vol aux instruments en vue de
+l’obtention de la licence de pilote de ligne, et des personnes
+titulaires de la licence de pilote de ligne en vue de l’obtention
+de l’extension pour instructeur de pilotes de ligne;
+b.
+
+202
+203
+204
+205
+206
+207
+208
+
+56
+
+à exercer les droits d’un instructeur de vol aux instruments s’il
+est titulaire de l’extension pour instructeur de vol aux instruments;
+
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 27 déc. 1976, en vigueur depuis
 le 1er mai 1977 (RO 1977 733).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
@@ -4065,31 +4106,19 @@ Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur de
 le 1er juillet 1997 (RO 1997 1393).
 Introduit par le ch. I de l’O du DFTCE du 27 déc. 1976, en vigueur depuis le 1er mai 1977
 (RO 1977 733).
+Introduit par le ch. I de l’O du DFTCE du 27 déc. 1976, en vigueur depuis le 1er mai 1977
+(RO 1977 733).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
 
-55
+Licences du personnel navigant de l’aéronautique
 
 748.222.1
 
-Aviation
-
-Art. 113b205
-8. Droits du
-titulaire
-
-1 S’il satisfait aux conditions de l’art. 15, al. 1 et 4, et s’il est titulaire
-
-d’une licence valable de pilote de ligne et d’un permis spécial valable
-de vol aux instruments, le titulaire d’une extension d’instructeur de
-pilotes de ligne est autorisé:206
-a.207 à former des personnes titulaires de la licence de pilote professionnel et du permis spécial de vol aux instruments en vue de
-l’obtention de la licence de pilote de ligne, et des personnes titulaires de la licence de pilote de ligne en vue de l’obtention de
-l’extension pour instructeur de pilotes de ligne;
-b.
-
-à exercer les droits d’un instructeur de vol aux instruments s’il
-est titulaire de l’extension pour instructeur de vol aux instruments;
-
-c.208 à exercer les droits d’un instructeur de vol à moteur s’il est titulaire du permis d’instructeur de vol à moteur.
+c.209 à exercer les droits d’un instructeur de vol à moteur s’il est
+titulaire du permis d’instructeur de vol à moteur.
 2 Le droit d’initier des pilotes ou de diriger des transitions est réglé aux
 
 art. 90 à 93.
@@ -4105,7 +4134,7 @@ délivrance
 Pour obtenir une licence de pilote privé d’hélicoptère, le requérant doit
 satisfaire aux exigences générales des art. 2 à 5 et, en outre, avoir reçu
 l’instruction prescrite et avoir réussi l’examen d’aptitude.
-Art. 115209
+Art. 115210
 
 2. Preuve de
 l’instruction
@@ -4116,33 +4145,11 @@ candidat doit prouver qu’il a reçu l’instruction pratique de 40 heures
 sur hélicoptère dont:
 a.
 
-205
-206
-207
-208
-209
-
-56
-
 5 heures de vol au maximum peuvent être remplacées par des
-exercices sur un dispositif d’instruction agréé par l’office et selon un programme approuvé par ce dernier;
-
-Introduit par le ch. I de l’O du DFTCE du 27 déc. 1976, en vigueur depuis le 1er mai 1977
-(RO 1977 733).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-Licences du personnel navigant de l'aéronautique
+exercices sur un dispositif d’instruction agréé par l’office et
+selon un programme approuvé par ce dernier;
 
 b.
-
-748.222.1
 
 10 heures au moins sur hélicoptère seul à bord sous la surveillance d’un instructeur de pilotes d’hélicoptère, dont
 5 heures sur campagne, comprenant un vol d’un minimum de
@@ -4152,7 +4159,8 @@ landing) sur deux aérodromes ou héliports intermédiaires différents.
 2 Les titulaires d’une licence de pilote d’avion ou de planeur peuvent
 
 porter en compte les heures de vol effectuées sur avion ou sur planeur
-jusqu’à concurrence de 10 heures; toutefois, les heures de vol à accomplir seul à bord doivent être effectuées sur hélicoptère.
+jusqu’à concurrence de 10 heures; toutefois, les heures de vol à
+accomplir seul à bord doivent être effectuées sur hélicoptère.
 3 Le candidat doit en outre avoir reçu l’instruction prescrite en double
 
 commande sur hélicoptère, donnée par un instructeur de pilotes d’hélicoptère habilité. Celui-ci s’assure que le candidat possède l’expérience
@@ -4162,6 +4170,19 @@ a.
 
 préparation du vol, notamment calculs de masse et de centrage,
 inspection et préparation de l’hélicoptère;
+
+209
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+210 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+57
+
+748.222.1
+
+Aviation
 
 b.
 
@@ -4174,7 +4195,8 @@ pilotage de l’hélicoptère au moyen de repères visuels extérieurs;
 d.
 
 rétablissement à l’amorce d’un enfoncement par défaut de pas
-collectif; techniques de rétablissement à partir d’un régime rotor trop bas, dans la plage d’utilisation normale du moteur;
+collectif; techniques de rétablissement à partir d’un régime
+rotor trop bas, dans la plage d’utilisation normale du moteur;
 
 e.
 
@@ -4192,7 +4214,8 @@ vol sur campagne, dont un vol d’au moins une heure, comportant l’utilisation
 
 h.
 
-manœuvres d’urgence, notamment avec mauvais fonctionnement simulé de l’équipement de l’hélicoptère; approche et atterrissage en autorotation;
+manœuvres d’urgence, notamment avec mauvais fonctionnement simulé de l’équipement de l’hélicoptère; approche et
+atterrissage en autorotation;
 
 i.
 
@@ -4204,17 +4227,15 @@ k.
 
 vols d’initiation au vol alpin.
 
-57
-
-748.222.1
-
-Aviation
-
-Art. 116210
+Art. 116211
 3. Examen
 d’aptitude
 a. Examen
 théorique
+
+211
+
+58
 
 1 L’examen théorique correspond au degré de difficulté que doit maî-
 
@@ -4251,18 +4272,23 @@ h.
 
 principes du vol;
 
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+Licences du personnel navigant de l’aéronautique
+
 i.
+
+748.222.1
 
 radiotéléphonie internationale (UIT) selon l’art. 174 ou dans
 une langue officielle selon l’art. 176.
 
 2 Sont réservées les dispositions de l’art. 28, al. 3bis.
 
-Art. 117211
+Art. 117212
 b. Examen de
 vol
-
-210
 
 L’examen de vol correspond au degré de difficulté que doit maîtriser
 un pilote privé d’hélicoptère. Le candidat doit prouver, à bord d’un
@@ -4285,22 +4311,13 @@ d’appliquer ses connaissances aéronautiques;
 
 e.
 
-de garder à tout instant la maîtrise de l’hélicoptère, de telle manière que la réussite d’une procédure ou d’une manœuvre ne
-fasse jamais vraiment de doute.
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-211 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-58
-
-Licences du personnel navigant de l'aéronautique
-
-748.222.1
+de garder à tout instant la maîtrise de l’hélicoptère, de telle
+manière que la réussite d’une procédure ou d’une manœuvre
+ne fasse jamais vraiment de doute.
 
 Art. 118
-4. Droits du titulaire
+4. Droits du
+titulaire
 
 1 Lorsqu’il remplit les conditions de l’art. 15, al. 1, le titulaire d’une
 
@@ -4309,7 +4326,7 @@ a.
 
 à effectuer des vols non commerciaux;
 
-b.212 à prendre des passagers à bord si, au cours des trois derniers
+b.213 à prendre des passagers à bord si, au cours des trois derniers
 mois précédant le vol, il a effectué au moins 10 minutes de vol
 à bord du type d’hélicoptère prévu et au moins 3 décollages et
 3 approches avec atterrissages;
@@ -4320,7 +4337,7 @@ extension ou un permis spécial;
 
 2 Les art. 82 à 93 s’appliquent par analogie à l’inscription des divers
 
-types d’hélicoptères dans la licence et aux initiations.213
+types d’hélicoptères dans la licence et aux initiations.214
 Art. 119
 5. Renouvellement
 
@@ -4329,7 +4346,23 @@ Art. 119
 médical; au surplus, il doit pouvoir faire état d’au moins 24 heures de
 vol sur hélicoptère au cours des vingt-quatre derniers mois, dont au
 moins 12 au cours des douze derniers mois.
-2 ...214
+
+212
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+213 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+214 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+59
+
+748.222.1
+
+Aviation
+
+2 ...215
 3 Pour les pilotes privés d’hélicoptère totalisant plus de 700 heures de
 
 vol sur hélicoptère, le nombre d’heures de vol qui est prescrit est réduit
@@ -4345,29 +4378,12 @@ a.
 
 pouvoir faire état d’au moins 100 heures de vol sur hélicoptère;
 
-b.215 avoir reçu sur hélicoptère une instruction au vol de nuit en
+b.216 avoir reçu sur hélicoptère une instruction au vol de nuit en
 double commande d’au moins 5 heures, comprenant au moins
 30 décollages et 30 approches avec atterrissages de nuit, sur
 hélicoptère; 3 décollages et 3 approches avec atterrissages au
 moins doivent avoir été effectués de nuit au cours des trois derniers mois;
-
-212
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-213 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-214 Abrogé par le ch. I de l’O du DFTCE du 11 nov. 1980 (RO 1980 1963).
-215 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-59
-
-748.222.1
-
-Aviation
-
-c.216 avoir effectué, avec un instructeur de pilotes d’hélicoptère à
+c.217 avoir effectué, avec un instructeur de pilotes d’hélicoptère à
 bord d’un hélicoptère, un vol de navigation sur campagne de
 nuit, avec atterrissage sur un point éloigné d’au moins 50 km
 du point de départ.
@@ -4381,7 +4397,7 @@ a.
 
 à effectuer des vols à vue de nuit non commerciaux;
 
-b.217 à transporter des passagers s’il a effectué au moins 3 décollages et 3 approches avec atterrissages de nuit au cours des
+b.218 à transporter des passagers s’il a effectué au moins 3 décollages et 3 approches avec atterrissages de nuit au cours des
 trois derniers mois et s’il satisfait aux conditions de l’art. 118,
 al. 1, let. b.
 Art. 122
@@ -4393,10 +4409,27 @@ Pour obtenir l’extension de sa licence aux atterrissages en montagne,
 le candidat doit remplir les conditions suivantes:
 a.
 
+215
+216
+
 il doit pouvoir faire état d’au moins 100 heures de vol sur hélicoptère;
 
-b.218 il doit avoir achevé l’instruction au vol en montagne sur hélicoptère selon les directives de l’office;
-c.219 il doit avoir réussi un examen de vol selon l’art. 117, comprenant au moins 2 atterrissages entre 1100 et 2000 m d’altitude et
+Abrogé par le ch. I de l’O du DFTCE du 11 nov. 1980 (RO 1980 1963).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+217 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+218 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+60
+
+Licences du personnel navigant de l’aéronautique
+
+748.222.1
+
+b.219 il doit avoir achevé l’instruction au vol en montagne sur hélicoptère selon les directives de l’office;
+c.220 il doit avoir réussi un examen de vol selon l’art. 117, comprenant au moins 2 atterrissages entre 1100 et 2000 m d’altitude et
 au moins 3 atterrissages à une altitude supérieure à 2000 m,
 dont un à plus de 2700 m.
 Art. 123
@@ -4409,32 +4442,10 @@ a.
 à effectuer des vols non commerciaux avec atterrissages en
 montagne;
 
-b.220 à transporter des passagers s’il a effectué au cours des douze
+b.221 à transporter des passagers s’il a effectué au cours des douze
 derniers mois, au moins 50 approches avec atterrissages en
-216
-217
-218
-219
-220
-
-60
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
-le 1er janv. 1986 (RO 1985 1908).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-Licences du personnel navigant de l'aéronautique
-
-748.222.1
-
-montagne ou un vol de contrôle avec à bord un instructeur désigné par l’office, et s’il satisfait aux exigences de l’art. 118,
+montagne ou un vol de contrôle avec à bord un instructeur
+désigné par l’office, et s’il satisfait aux exigences de l’art. 118,
 al. 1, let. b. Le vol de contrôle doit être confirmé par l’instructeur dans le carnet de bord.
 Art. 124
 c. Licences
@@ -4445,11 +4456,12 @@ ne sont autorisés à effectuer de tels atterrissages en Suisse qu’une fois
 leur aptitude examinée par un instructeur suisse habilité à enseigner la
 technique des atterrissages en montagne aux pilotes d’hélicoptère. Les
 accords internationaux sont réservés.
-Art. 125221
+Art. 125222
 
 III. Permis
 d’instructeur de
-pilotes d’hélicoptère
+pilotes
+d’hélicoptère
 1. Conditions de
 délivrance
 
@@ -4473,6 +4485,23 @@ d.
 être recommandé par un instructeur de pilotes d’hélicoptère
 qui s’engage à surveiller le stage du candidat;
 
+219
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+le 1er janv. 1986 (RO 1985 1908).
+220 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+221 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+222 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+61
+
+748.222.1
+
+Aviation
+
 e.
 
 être annoncé par l’école de pilotes d’hélicoptère qui a préparé
@@ -4491,19 +4520,7 @@ terminé le stage prescrit.
 2 Les conditions fixées à l’al. 1, let. a à d, doivent être remplies au
 
 moment de l’inscription.
-
-221
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-61
-
-748.222.1
-
-Aviation
-
-Art. 126222
+Art. 126223
 2. Permis
 provisoire
 
@@ -4525,61 +4542,61 @@ a.
 à instruire des élèves-pilotes pour l’obtention de la licence de
 pilote privé d’hélicoptère;
 
-b.223 à diriger des transitions et des initiations sur tous les types
+b.224 à diriger des transitions et des initiations sur tous les types
 d’hélicoptère qu’il est autorisé à piloter lui-même;
-c.224 à instruire des pilotes au vol de nuit, s’il est lui-même titulaire
+c.225 à instruire des pilotes au vol de nuit, s’il est lui-même titulaire
 de l’extension au vol de nuit et s’il a effectué de nuit au moins
 3 décollages et 3 approches avec atterrissages en hélicoptère au
 cours des trois derniers mois;
-d.225 à former des pilotes à l’utilisation d’appareils de vision de nuit,
-s’il a lui-même accompli cette formation et s’il a effectué avec
-ces appareils au moins 3 décollages et 3 approches avec atterrissages en hélicoptère au cours des trois derniers mois;
-e.226 à instruire des pilotes à la technique des atterrissages en montagne, s’il est titulaire de l’extension aux atterrissages en montagne, s’il a suivi avec succès un cours d’instructeurs pour atterrissages en montagne dispensé ou reconnu par l’office, et
-s’il satisfait aux conditions de l’art. 123, let. b;
-f.227 à instruire des pilotes pour l’obtention de la licence de pilote
-professionnel d’hélicoptère, s’il est titulaire d’une licence valable de pilote professionnel d’hélicoptère et s’il a suivi avec
-succès l’instruction supplémentaire correspondante requise par
-l’office;
-222
+d.226 à former des pilotes à l’utilisation d’appareils de vision de
+nuit, s’il a lui-même accompli cette formation et s’il a effectué
+avec ces appareils au moins 3 décollages et 3 approches avec
+atterrissages en hélicoptère au cours des trois derniers mois;
+
 223
-224
-225
-226
-227
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+224 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+225 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+226 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
 
 62
 
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-Licences du personnel navigant de l'aéronautique
+Licences du personnel navigant de l’aéronautique
 
 748.222.1
 
-g.228 à instruire des pilotes en vue de l’obtention de l’extension pour
+e.227 à instruire des pilotes à la technique des atterrissages en montagne, s’il est titulaire de l’extension aux atterrissages en montagne, s’il a suivi avec succès un cours d’instructeurs pour atterrissages en montagne dispensé ou reconnu par l’office, et
+s’il satisfait aux conditions de l’art. 123, let. b;
+f.228 à instruire des pilotes pour l’obtention de la licence de pilote
+professionnel d’hélicoptère, s’il est titulaire d’une licence valable de pilote professionnel d’hélicoptère et s’il a suivi avec
+succès l’instruction supplémentaire correspondante requise par
+l’office;
+g.229 à instruire des pilotes en vue de l’obtention de l’extension pour
 décollages par brouillard au sol ou brouillard élevé et à faire
 passer les vols de contrôle selon l’art. 136, s’il est titulaire
 d’une licence valable de pilote professionnel et d’une extension valable pour décollages par brouillard au sol ou brouillard
 élevé, ou s’il est titulaire d’un permis spécial valable de vol
 aux instruments (hélicoptère);
-h.229 à instruire des pilotes pour l’obtention du permis spécial de vol
+h.230 à instruire des pilotes pour l’obtention du permis spécial de vol
 aux instruments (hélicoptère), s’il est titulaire du permis spécial valable de vol aux instruments avec l’extension pour instructeur de vol aux instruments (hélicoptère).
 2 Il n’est autorisé à instruire en double commande que s’il a effectué au
 
 moins 10 minutes de vol ainsi qu’au moins 3 décollages et 3 approches
-avec atterrissages au cours des trois derniers mois sur le type d’hélicoptère prévu.230
-Art. 128231
+avec atterrissages au cours des trois derniers mois sur le type d’hélicoptère prévu.231
+Art. 128232
 4. Renouvellement
+
+227
+228
+229
+230
+231
+232
 
 1 Pour le renouvellement du permis d’instructeur de pilotes d’hélicop-
 
@@ -4588,32 +4605,15 @@ des élèves-pilotes ou des pilotes au cours des quatre dernières années
 ou qu’il a exercé une activité reconnue équivalente par l’office. Il doit
 également avoir suivi avec succès un cours de perfectionnement ou de
 répétition dispensé ou reconnu par l’office.
-2 Si le requérant ne peut apporter les preuves requises à l’al. 1, l’office
 
-décide dans quelle mesure son expérience pratique peut être jugée
-équivalente à celle exigée à l’al. 1 et, le cas échéant, quel est le complément de formation requis.
-Art. 129
-IV. Licence de
-pilote professionnel
-d’hélicoptère
-1. Conditions de
-délivrance
-
-228
-229
-230
-231
-232
-
-Pour obtenir une licence de pilote professionnel d’hélicoptère, le requérant doit satisfaire aux exigences générales des art. 2 à 5 et remplir
-les conditions suivantes:232
-
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
 Introduite par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
@@ -4625,10 +4625,24 @@ le 1er juillet 1997 (RO 1997 1393).
 
 Aviation
 
-a.233 être titulaire d’une licence de pilote privé d’hélicoptère avec la
+2 Si le requérant ne peut apporter les preuves requises à l’al. 1, l’office
+
+décide dans quelle mesure son expérience pratique peut être jugée
+équivalente à celle exigée à l’al. 1 et, le cas échéant, quel est le complément de formation requis.
+Art. 129
+IV. Licence de
+pilote
+professionnel
+d’hélicoptère
+1. Conditions de
+délivrance
+
+Pour obtenir une licence de pilote professionnel d’hélicoptère, le
+requérant doit satisfaire aux exigences générales des art. 2 à 5 et remplir les conditions suivantes:233
+a.234 être titulaire d’une licence de pilote privé d’hélicoptère avec la
 qualification de radiotéléphonie internationale (UIT) selon
 l’art. 174;
-b. et c. ...234
+b. et c. ...235
 d.
 
 pouvoir faire état de l’entraînement de vol prescrit;
@@ -4637,35 +4651,25 @@ e.
 
 avoir réussi l’examen d’aptitude;
 
-f.235 produire une attestation d’aptitude médicale pour pilote professionnel;
-g.236 produire un extrait du casier judiciaire central suisse.
+f.236 produire une attestation d’aptitude médicale pour pilote professionnel;
+g.237 produire un extrait du casier judiciaire central suisse.
 Art. 130
 2. Preuve de
-l’instruction237
+l’instruction238
 
 1 Le requérant doit pouvoir faire état d’au moins 150 heures de vol sur
 
 hélicoptère. S’il a suivi un programme d’instruction approuvé par
 l’office, le temps de vol requis est ramené à 100 heures.
-2 Le temps de vol total doit comprendre:238
+2 Le temps de vol total doit comprendre:239
 
 a.
 
 35 heures de vol comme pilote responsable;
 
-b.239 au
-
-moins 10 heures de vol sur hélicoptère sur campagne
+b.240 au moins 10 heures de vol sur hélicoptère sur campagne
 comme pilote responsable, comprenant un vol d’un minimum
-de 270 km (150 NM) avec atterrissage et arrêt complet (fullstop landing) sur deux aérodromes contrôlés intermédiaires
-différents;
-
-c.240 au moins 10 heures d’instruction aux instruments, dont
-5 heures au maximum peuvent être remplacées par un entraînement sur un dispositif d’instruction agréé par l’office.
-3 Sur le temps de vol total, 10 heures au maximum peuvent être rem-
-
-placées par des exercices sur un dispositif d’instruction agréé et selon
-un programme approuvé par l’office.241
+de 270 km (150 NM) avec atterrissage et arrêt complet (full-
 
 233
 234
@@ -4675,10 +4679,11 @@ un programme approuvé par l’office.241
 238
 239
 240
-241
 
 64
 
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
 Abrogées par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
@@ -4692,23 +4697,24 @@ Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur de
 le 1er juillet 1997 (RO 1997 1393).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
-Introduite par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
-1er juillet 1997 (RO 1997 1393).
-Introduit par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
-1er juillet 1997 (RO 1997 1393).
 
-Licences du personnel navigant de l'aéronautique
+Licences du personnel navigant de l’aéronautique
 
 748.222.1
 
+stop landing) sur deux aérodromes contrôlés intermédiaires
+différents;
+c.241 au moins 10 heures d’instruction aux instruments, dont
+5 heures au maximum peuvent être remplacées par un entraînement sur un dispositif d’instruction agréé par l’office.
+3 Sur le temps de vol total, 10 heures au maximum peuvent être rem-
+
+placées par des exercices sur un dispositif d’instruction agréé et selon
+un programme approuvé par l’office.242
 4 Le candidat doit en outre avoir reçu l’instruction prescrite en double
 
 commande à bord d’un hélicoptère, donnée par un instructeur de vol
 habilité. Celui-ci s’assure que le candidat possède l’expérience opérationnelle nécessaire à un pilote professionnel d’hélicoptère dans les
 domaines suivants:
-
-242
-
 a.
 
 préparation du vol, notamment calculs de masse et de centrage,
@@ -4726,7 +4732,8 @@ pilotage de l’hélicoptère au moyen de repères visuels extérieurs;
 d.
 
 rétablissement à l’amorce d’un enfoncement par défaut de pas
-collectif; techniques de rétablissement à partir d’un régime rotor trop bas, dans la plage d’utilisation normale du moteur;
+collectif; techniques de rétablissement à partir d’un régime
+rotor trop bas, dans la plage d’utilisation normale du moteur;
 
 e.
 
@@ -4740,7 +4747,8 @@ maximales; opérations en zone restreinte, arrêts rapides;
 
 g.
 
-vol stationnaire hors effet de sol; opérations avec charge externe, s’il y a lieu; vol à haute altitude;
+vol stationnaire hors effet de sol; opérations avec charge
+externe, s’il y a lieu; vol à haute altitude;
 
 h.
 
@@ -4753,18 +4761,11 @@ i.
 vol sur campagne comportant l’utilisation de repères visuels,
 de la navigation à l’estime et des aides de radionavigation; procédures de déroutement;
 
-k.
+241
 
-procédures d’exception et d’urgence, notamment avec mauvais
-fonctionnement simulé de l’équipement de l’hélicoptère; approche et atterrissage en autorotation;
-
-l.
-
-vols au départ et à destination d’aérodromes contrôlés et survol
-de ces aérodromes; respect des procédures des services de la
-circulation aérienne ainsi que des procédures et de la phraséologie de la radiotéléphonie.242
-
-Introduit par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
+Introduite par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
+1er juillet 1997 (RO 1997 1393).
+242 Introduit par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
 1er juillet 1997 (RO 1997 1393).
 
 65
@@ -4773,7 +4774,19 @@ Introduit par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
 
 Aviation
 
-Art. 131243
+k.
+
+procédures d’exception et d’urgence, notamment avec mauvais
+fonctionnement simulé de l’équipement de l’hélicoptère;
+approche et atterrissage en autorotation;
+
+l.
+
+vols au départ et à destination d’aérodromes contrôlés et survol
+de ces aérodromes; respect des procédures des services de la
+circulation aérienne ainsi que des procédures et de la phraséologie de la radiotéléphonie.243
+
+Art. 131244
 3. Examen
 d’aptitude
 a. Examen
@@ -4821,9 +4834,11 @@ radiotéléphonie internationale (UIT) selon l’art. 174.
 
 2 Sont réservées les dispositions de l’art. 28, al. 3bis.
 
-Art. 132244
+Art. 132245
 b. Examen de
 vol
+
+243
 
 L’examen de vol correspond au degré de difficulté que doit maîtriser
 un pilote professionnel d’hélicoptère. Le candidat doit prouver, à bord
@@ -4844,25 +4859,8 @@ d.
 
 d’appliquer ses connaissances aéronautiques;
 
-e.
-
-de garder à tout instant la maîtrise de l’hélicoptère, de telle manière que la réussite d’une procédure ou d’une manœuvre ne
-fasse jamais vraiment de doute.
-
-Art. 133
-4. Droits du
-titulaire
-
-243
-
-1 Lorsqu’il
-
-satisfait aux conditions de l’al. 2 ainsi qu’à celle de
-l’art. 15, al. 1 et 3, le titulaire d’une licence de pilote professionnel
-d’hélicoptère est autorisé:245
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
+Introduit par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
+1er juillet 1997 (RO 1997 1393).
 244 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
 245 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
@@ -4870,10 +4868,25 @@ le 1er juillet 1997 (RO 1997 1393).
 
 66
 
-Licences du personnel navigant de l'aéronautique
+Licences du personnel navigant de l’aéronautique
+
+e.
 
 748.222.1
 
+de garder à tout instant la maîtrise de l’hélicoptère, de telle
+manière que la réussite d’une procédure ou d’une manœuvre
+ne fasse jamais vraiment de doute.
+
+Art. 133
+4. Droits du
+titulaire
+
+1 Lorsqu’il
+
+satisfait aux conditions de l’al. 2 ainsi qu’à celle de
+l’art. 15, al. 1 et 3, le titulaire d’une licence de pilote professionnel
+d’hélicoptère est autorisé:246
 a.
 
 à exercer les droits d’un titulaire d’une licence de pilote privé
@@ -4884,19 +4897,19 @@ b.
 à exercer les fonctions de pilote responsable ou de copilote
 dans le trafic commercial;
 
-c.246 à effectuer des largages de parachutistes à titre commercial ou
+c.247 à effectuer des largages de parachutistes à titre commercial ou
 non commercial s’il a été initié conformément à l’art. 56, let. c;
-d.247 à effectuer des vols à vue de nuit à titre commercial, s’il est
+d.248 à effectuer des vols à vue de nuit à titre commercial, s’il est
 titulaire de l’extension au vol de nuit et:
 – s’il satisfait aux conditions de l’art. 121, let. b, ou
 – s’il s’agit de vols à vue de nuit effectués dans le cadre
 d’une opération de sauvetage;
-e.248 à effectuer des vols à vue de nuit avec appareils de vision de
+e.249 à effectuer des vols à vue de nuit avec appareils de vision de
 nuit, s’il a suivi une formation reconnue par l’office. Cette formation doit être attestée dans le carnet de vol;
-f.249 à effectuer des atterrissages en montagne à titre commercial,
+f.250 à effectuer des atterrissages en montagne à titre commercial,
 s’il est titulaire de l’extension correspondante et s’il satisfait
 aux conditions de l’art. 123, let. b;
-g.250 à effectuer des travaux aériens exigeant des connaissances spéciales, à condition d’avoir été initié avec succès par un pilote
+g.251 à effectuer des travaux aériens exigeant des connaissances spéciales, à condition d’avoir été initié avec succès par un pilote
 d’hélicoptère spécialisé dans ces travaux selon un programme
 approuvé par l’office; l’initiation doit être confirmée dans le
 carnet de vol;
@@ -4906,6 +4919,26 @@ carnet de vol;
 248
 249
 250
+251
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+67
+
+748.222.1
+
+Aviation
 
 h.
 
@@ -4924,54 +4957,36 @@ k.
 à diriger des transitions sur tous les types d’hélicoptères qu’il
 est lui-même autorisé à piloter:
 – s’il peut faire état d’au moins 200 heures de vol sur hélicoptère,
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-67
-
-748.222.1
-
-Aviation
-
-–
-
-l.
-
-s’il a suivi avec succès un cours d’introduction pour transitions sur hélicoptère organisé ou reconnu par l’office;
+– s’il a suivi avec succès un cours d’introduction pour transitions sur hélicoptère organisé ou reconnu par l’office;
 l’autorisation se présente sous la forme d’une annexe de
 la licence de pilote;
 
-...251
+l.
+
+...252
 
 2 Les autorisations mentionnées à l’al. 1, let. b à k, ne sont valables
 
 que si le titulaire a effectué au moins 10 minutes de vol ainsi qu’au
 moins 3 décollages et 3 approches avec atterrissages au cours des trois
-derniers mois sur le type d’hélicoptère prévu.252
+derniers mois sur le type d’hélicoptère prévu.253
 3 Les art. 82 à 93 s’appliquent par analogie à l’inscription des divers
 
-types d’hélicoptères dans la licence.253
+types d’hélicoptères dans la licence.254
 Art. 134
 5. Renouvellement
 
 1 Pour le renouvellement, il y a lieu de présenter un nouveau certificat
 médical et de faire état d’au moins 24 heures de vol sur hélicoptère au
 cours des douze derniers mois.
-2 Les pilotes dont la licence doit être renouvelée tous les 6 mois de-
+2 Les
 
-vront pouvoir faire état d’au moins 12 heures de vol sur hélicoptère au
-cours des six derniers mois ou d’au moins 24 heures au cours des
+pilotes dont la licence doit être renouvelée tous les 6 mois
+devront pouvoir faire état d’au moins 12 heures de vol sur hélicoptère
+au cours des six derniers mois ou d’au moins 24 heures au cours des
 douze derniers mois.
 Art. 135
+
 6. Extension
 pour décollages
 par brouillard au
@@ -4979,11 +4994,25 @@ sol ou brouillard
 élevé
 a. Conditions de
 délivrance
+252
+253
 
 En vue de l’extension pour décollages par brouillard au sol ou brouillard élevé, le candidat doit remplir les conditions suivantes:
 a.
 
 être titulaire d’une licence de pilote professionnel d’hélicoptère;
+
+Abrogée par le ch. I de l’O du DFTCE du 11 nov. 1985 (RO 1985 1908).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+254 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+68
+
+Licences du personnel navigant de l’aéronautique
+
+748.222.1
 
 b.
 
@@ -4994,34 +5023,16 @@ c.
 avoir réussi les examens théoriques et pratiques fixés par
 l’office.
 
-Art. 136254
+Art. 136255
 b. Droits du
 titulaire
 
-251
-252
-
 Le titulaire de l’extension est autorisé, dans les limites des droits conférés par sa licence de pilote professionnel d’hélicoptère, à effectuer
-des décollages par brouillard au sol ou brouillard élevé selon les directives de l’office, s’il a accompli avec succès, au cours des douze der-
-
-Abrogée par le ch. I de l’O du DFTCE du 11 nov. 1985 (RO 1985 1908).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-253 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-254 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-68
-
-Licences du personnel navigant de l'aéronautique
-
-748.222.1
-
-niers mois, un vol de contrôle en double commande avec un instructeur de pilotes d’hélicoptères autorisé à cet effet selon les directives de l’office ou s’il est titulaire d’un permis spécial valable de vol
+des décollages par brouillard au sol ou brouillard élevé selon les directives de l’office, s’il a accompli avec succès, au cours des douze derniers mois, un vol de contrôle en double commande avec un instructeur de pilotes d’hélicoptères autorisé à cet effet selon les directives de l’office ou s’il est titulaire d’un permis spécial valable de vol
 aux instruments (hélicoptère). Ce vol doit être confirmé dans le carnet
 de vol.
 Art. 137
+
 V. Vol aux
 instruments
 1. Permis spécial
@@ -5032,9 +5043,9 @@ a. Conditions de
 délivrance
 
 Pour l’obtention du permis spécial de vol aux instruments (hélicoptère), le candidat doit satisfaire aux conditions suivantes:
-a.255 être titulaire d’une licence de pilote d’hélicoptère avec la qualification de radiotéléphonie internationale (UIT) selon
+a.256 être titulaire d’une licence de pilote d’hélicoptère avec la qualification de radiotéléphonie internationale (UIT) selon
 l’art. 174;
-b.256 être titulaire de l’extension aux vols de nuit ou satisfaire aux
+b.257 être titulaire de l’extension aux vols de nuit ou satisfaire aux
 conditions de l’art. 120;
 c.
 
@@ -5056,38 +5067,23 @@ Les conditions mentionnées aux let. a à e doivent être remplies avant
 l’examen de vol.
 Art. 138
 b. Droits du
-titulaire, renouvellement
+titulaire,
+renouvellement
 
 1 Le titulaire du permis spécial est autorisé, en qualité de pilote res-
 
 ponsable ou de copilote et dans les limites des droits conférés par sa
-licence de pilote d’hélicoptère:257
-a.258 à effectuer sur hélicoptère des vols aux instruments de jour et
-de nuit;
-b.
-
-...259;
-
-c.260 à effectuer des vols à vue de nuit, sous réserve de l’art. 121,
-let. b;
+licence de pilote d’hélicoptère:258
 
 255
-256
-257
-258
-259
-260
 
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+256 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+257 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Abrogée par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+258 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
 
 69
@@ -5096,14 +5092,22 @@ le 1er juillet 1997 (RO 1997 1393).
 
 Aviation
 
+a.259 à effectuer sur hélicoptère des vols aux instruments de jour et
+de nuit;
+b.
+
+...260;
+
+c.261 à effectuer des vols à vue de nuit, sous réserve de l’art. 121,
+let. b;
 d.
 
 à effectuer des décollages par brouillard au sol ou brouillard
 élevé selon les directives de l’office.
 
-2 Les dispositions des art. 98 et 99 s’appliquent par analogie.261
+2 Les dispositions des art. 98 et 99 s’appliquent par analogie.262
 
-Art. 139262
+Art. 139263
 2. Extension
 d’instructeur de
 vol aux
@@ -5122,8 +5126,9 @@ professionnel d’hélicoptère et du permis spécial de vol aux instruments (h�
 
 b.
 
-faire état d’au moins 300 heures de vol aux instruments sur hélicoptère ou sur avion; ce nombre peut être réduit à 200 heures
-si le candidat est déjà titulaire d’un permis d’instructeur de pilotes d’hélicoptère ou de vol à moteur;
+faire état d’au moins 300 heures de vol aux instruments sur
+hélicoptère ou sur avion; ce nombre peut être réduit à 200 heures si le candidat est déjà titulaire d’un permis d’instructeur de
+pilotes d’hélicoptère ou de vol à moteur;
 
 c.
 
@@ -5152,43 +5157,51 @@ terminé le stage prescrit.
 2 Les conditions fixées à l’al. 1, let. a à d, doivent être remplies au
 
 moment de l’inscription au cours.
-Art. 139a263
+
+259
+260
+261
+262
+263
+
+70
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Abrogée par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+Licences du personnel navigant de l’aéronautique
+
+748.222.1
+
+Art. 139a264
 aa. Permis
 provisoire
-
-261
 
 Après avoir réussi le cours d’instructeurs de vol aux instruments, le
 candidat reçoit un permis provisoire qui l’autorise à former des pilotes
 sous la surveillance d’un instructeur de vol aux instruments (hélicoptère). Les dispositions de l’art. 15, al. 1, sont réservées.
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-262 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-263 Introduit par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
-1er juillet 1997 (RO 1997 1393).
-
-70
-
-Licences du personnel navigant de l'aéronautique
-
-748.222.1
-
 Art. 140
+
 b. Droits du
 titulaire
 
 Lorsqu’il satisfait aux conditions des art. 15, al. 1, et 127, al. 2, et qu’il
 est titulaire d’une licence valable de pilote d’hélicoptère et d’un permis
 spécial valable de vol aux instruments, le titulaire de l’extension
-d’instructeur de vol aux instruments (hélicoptère) est autorisé:264
+d’instructeur de vol aux instruments (hélicoptère) est autorisé:265
 a.
 
 à instruire des pilotes en vue de l’obtention du permis spécial
 de vol aux instruments (hélicoptère);
 
-b.265 à exercer les droits d’un instructeur de pilotes d’hélicoptère,
+b.266 à exercer les droits d’un instructeur de pilotes d’hélicoptère,
 s’il est titulaire du permis d’instructeur de pilotes d’hélicoptères.
 Art. 141
 VI. Autres aéronefs à voilure
@@ -5216,24 +5229,21 @@ avoir reçu l’instruction prescrite;
 b.
 
 présenter l’attestation d’un instructeur de vol à voile certifiant
-qu’il est en mesure de monter et de démonter un planeur de façon autonome;
+qu’il est en mesure de monter et de démonter un planeur de
+façon autonome;
 
 c.
 
 avoir réussi l’examen d’aptitude.
 
-2 L’instruction peut aussi se dérouler partiellement sur un motopla-
-
-neur.266
-
 264
 
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
+Introduit par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
+1er juillet 1997 (RO 1997 1393).
 265 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
-266 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
-le 1er janv. 1986 (RO 1985 1908).
+266 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
 
 71
 
@@ -5241,7 +5251,10 @@ le 1er janv. 1986 (RO 1985 1908).
 
 Aviation
 
-Art. 143267
+2 L’instruction peut aussi se dérouler partiellement sur un motopla-
+
+neur.267
+Art. 143268
 2. Preuve de
 l’instruction
 
@@ -5251,7 +5264,8 @@ doit prouver qu’il a accompli au minimum 15 heures de vol sur planeur, dont 5 
 2 Les titulaires d’une licence de pilote d’avion ou d’hélicoptère peu-
 
 vent porter en compte jusqu’à 5 heures de vol sur avion ou hélicoptère;
-dans tous les cas, 10 heures de vol sur planeur doivent avoir été accomplies, dont au moins 5 heures seul à bord.
+dans tous les cas, 10 heures de vol sur planeur doivent avoir été
+accomplies, dont au moins 5 heures seul à bord.
 3 Le candidat doit en outre avoir reçu l’instruction prescrite en double
 
 commande sur planeur, donnée par un instructeur de vol habilité.
@@ -5297,17 +5311,28 @@ i.
 
 procédures d’urgence.
 
-Art. 144268
+Art. 144269
 3. Examen
 d’aptitude
 a. Examen
 théorique
-
 267
 
 1 L’examen théorique correspond au degré de difficulté que doit maî-
 
 triser un pilote de planeur. Il comprend les branches suivantes:
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+le 1er janv. 1986 (RO 1985 1908).
+268 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+269 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+72
+
+Licences du personnel navigant de l’aéronautique
+
 a.
 
 droit aérien;
@@ -5323,15 +5348,6 @@ préparation du vol et performances;
 d.
 
 performances humaines;
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-268 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-72
-
-Licences du personnel navigant de l'aéronautique
 
 748.222.1
 
@@ -5357,11 +5373,13 @@ radiotéléphonie internationale (UIT) selon l’art. 174 ou dans
 une langue officielle selon l’art. 176.
 
 2 Sont réservées les dispositions de l’art. 28, al. 3bis.
-3 Un candidat à une licence de pilote de planeur peut renoncer à ac-
+3 Un
 
-complir la branche théorique «radiotéléphonie». Dans ce cas, ses droits
-de pilote sont limités conformément à l’art. 146, al. 2.269
-Art. 145270
+candidat à une licence de pilote de planeur peut renoncer à
+accomplir la branche théorique «radiotéléphonie». Dans ce cas, ses
+droits de pilote sont limités conformément à l’art. 146, al. 2.270
+
+Art. 145271
 b. Examen de
 vol
 
@@ -5398,21 +5416,17 @@ a. En général
 1 Sous réserve de l’art. 15, al. 1, le titulaire d’une licence de pilote de
 
 planeur est autorisé:
-a.271 à effectuer des vols seul à bord de planeurs ou de planeurs motorisés, si le départ est effectué selon la méthode utilisée lors
-de l’examen de vol ou selon une autre méthode, s’il a été instruit à celle-ci par un instructeur de vol à voile habilité;
-l’instructeur atteste l’instruction dans le carnet de vol;
-b.
+a.272 à effectuer des vols seul à bord de planeurs ou de planeurs
+motorisés, si le départ est effectué selon la méthode utilisée
+lors de l’examen de vol ou selon une autre méthode, s’il a été
 
-à effectuer des vols d’entraînement pour obtenir une extension
-ou un permis spécial;
-
-269
 270
+271
 
 Introduit par le ch. I de l’O du DETEC du 18 avril 2000 (RO 2000 1435).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
-271 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+272 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
 
 73
@@ -5421,7 +5435,14 @@ le 1er juillet 1997 (RO 1997 1393).
 
 Aviation
 
-c.272 à effectuer des vols seul à bord d’un motoplaneur à départ non
+instruit à celle-ci par un instructeur de vol à voile habilité;
+l’instructeur atteste l’instruction dans le carnet de vol;
+b.
+
+à effectuer des vols d’entraînement pour obtenir une extension
+ou un permis spécial;
+
+c.273 à effectuer des vols seul à bord d’un motoplaneur à départ non
 autonome, s’il a accompli seul à bord de celui-ci au moins
 5 vols avec l’aide du moteur, d’une durée totale d’une heure au
 moins, sous la surveillance d’un instructeur de vol à voile au
@@ -5435,11 +5456,11 @@ classe E, F et G et à destination ou au départ d’aérodromes situés à
 l’intérieur d’une zone de contrôle de l’espace aérien de classe D, pour
 autant qu’il ait reçu une autorisation du service compétent du contrôle
 de la circulation aérienne de l’aérodrome concerné. Hors de Suisse, la
-réglementation du pays concerné est applicable.273
+réglementation du pays concerné est applicable.274
 3 L’office détermine quels types de planeurs motorisés, à décollage
 
 autonome ou non, sont soumis aux règles des planeurs au sens du
-présent règlement.274
+présent règlement.275
 Art. 147
 b. Vols de nuit
 
@@ -5452,22 +5473,17 @@ c. Renouvellement
 
 Art. 148
 12 heures de vol et 12 atterrissages sur planeur ou motoplaneur au
-cours des 24 derniers mois, dont au moins 6 heures de vol et 6 atterrissages au cours des 12 derniers mois.275
-2 ...276
+cours des 24 derniers mois, dont au moins 6 heures de vol et 6 atterrissages au cours des 12 derniers mois.276
+2 ...277
 3 L’entraînement en vol à moteur peut être porté en compte jusqu’à
 
 concurrence de la moitié de l’entraînement prescrit pour le vol à voile.
-4 Pour les pilotes de planeur ayant une expérience de vol supérieure à
 
-350 heures sur planeur ou motoplaneur, l’entraînement prescrit est
-réduit de moitié, le temps de vol sur avion pouvant être porté en
-compte jusqu’à concurrence de 175 heures.
-
-272
 273
 274
 275
 276
+277
 
 74
 
@@ -5479,10 +5495,15 @@ Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1980, en vigueur dep
 le 1er janv. 1981 (RO 1980 1963).
 Abrogé par le ch. I de l’O du DFTCE du 11 nov. 1980 (RO 1980 1963).
 
-Licences du personnel navigant de l'aéronautique
+Licences du personnel navigant de l’aéronautique
 
 748.222.1
 
+4 Pour les pilotes de planeur ayant une expérience de vol supérieure à
+
+350 heures sur planeur ou motoplaneur, l’entraînement prescrit est
+réduit de moitié, le temps de vol sur avion pouvant être porté en
+compte jusqu’à concurrence de 175 heures.
 Art. 149
 II. Extensions
 1. Vol avec
@@ -5512,39 +5533,24 @@ Après le déclenchement, il effectuera 3 cercles d’une durée maximale
 de 60 secondes, à gauche lors d’un vol et à droite au cours de l’autre.
 En outre, il effectuera au cours des deux vols une figure en forme de
 huit composée de 2 cercles et exécutée avec une inclinaison latérale
-de 45°.277
+de 45°.278
 2 Chaque vol doit se terminer par un atterrissage de précision sur une
 
 piste de 30 m de largeur, le planeur devant se poser correctement dans
-les 60 premiers mètres.278
+les 60 premiers mètres.279
 3 Un seul vol peut être répété.
 
-Art. 151279
-c. Droits du titulaire
+Art. 151280
+c. Droits du
+titulaire
 
 Le titulaire d’une licence étendue au vol avec passagers est autorisé à
 emmener des passagers s’il a effectué au moins 3 départs et 3 atterrissages au cours des trois derniers mois, ou 6 départs et 6 atterrissages
 au cours des 6 derniers mois sur planeur ou motoplaneur.
-Art. 152280
 
-1 Pour obtenir une licence étendue au vol de virtuosité, le candidat doit
-2. Vol de virtuosité
-effectuer sur un planeur les figures suivantes au cours de deux vols:
-a. Examen de vol
-
-a.
-
-2 loopings normaux;
-
-b.
-
-2 renversements à gauche et 2 à droite;
-
-277
+278
 
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
-le 1er janv. 1986 (RO 1985 1908).
-278 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
 le 1er janv. 1986 (RO 1985 1908).
 279 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
 le 1er janv. 1986 (RO 1985 1908).
@@ -5556,6 +5562,21 @@ le 1er janv. 1986 (RO 1985 1908).
 748.222.1
 
 Aviation
+
+Art. 152281
+1 Pour obtenir une licence étendue au vol de virtuosité, le candidat doit
+2. Vol de
+virtuosité
+effectuer sur un planeur les figures suivantes au cours de deux vols:
+a. Examen de vol
+
+a.
+
+2 loopings normaux;
+
+b.
+
+2 renversements à gauche et 2 à droite;
 
 c.
 
@@ -5572,15 +5593,15 @@ d.
 
 piste de 30 m de largeur, le planeur devant se poser correctement dans
 les 60 premiers mètres.
-Art. 153281
+Art. 153282
 b. Droits du
 titulaire
 
 Le titulaire d’une licence étendue au vol de virtuosité est autorisé:
 a.
 
-à effectuer sur planeur des vols sans passagers, composés de figures d’acrobatie simples selon l’art. 152, ou de combinaisons
-de celles-ci;
+à effectuer sur planeur des vols sans passagers, composés de
+figures d’acrobatie simples selon l’art. 152, ou de combinaisons de celles-ci;
 
 b.
 
@@ -5595,26 +5616,22 @@ la surveillance du chef d’aérodrome ou d’un instructeur de vol,
 s’il est titulaire d’une extension valable au vol avec passagers.
 
 Art. 154
-3. Vol aux instruments (vol
+3. Vol aux
+instruments (vol
 dans les nuages)
 a. Conditions
+
+281
 
 1 Pour obtenir l’extension de sa licence au vol aux instruments (vol
 
 dans les nuages), le candidat doit remplir les conditions suivantes:
 a.
 
-pouvoir faire état d’au moins 50 heures de vol sur planeur depuis l’obtention de la licence de pilote de planeur; son temps
+pouvoir faire état d’au moins 50 heures de vol sur planeur
+depuis l’obtention de la licence de pilote de planeur; son temps
 de vol à moteur ou de vol sur motoplaneur peut être porté en
 compte jusqu’à concurrence de 25 heures;
-
-b.282 avoir été instruit, par un instructeur de vol à voile dûment autorisé, pendant au moins 6 heures au vol aux instruments (vol
-dans les nuages) sur un planeur ou un motoplaneur; son instruction au sol sur un appareil admis par l’office peut être portée en compte jusqu’à concurrence de 3 heures;
-c.
-
-281
-
-avoir réussi l’examen d’aptitude.
 
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
 le 1er janv. 1986 (RO 1985 1908).
@@ -5623,9 +5640,18 @@ le 1er janv. 1986 (RO 1985 1908).
 
 76
 
-Licences du personnel navigant de l'aéronautique
+Licences du personnel navigant de l’aéronautique
 
 748.222.1
+
+b.283 avoir été instruit, par un instructeur de vol à voile dûment
+autorisé, pendant au moins 6 heures au vol aux instruments
+(vol dans les nuages) sur un planeur ou un motoplaneur; son
+instruction au sol sur un appareil admis par l’office peut être
+portée en compte jusqu’à concurrence de 3 heures;
+c.
+
+avoir réussi l’examen d’aptitude.
 
 2 Les pilotes d’avion titulaires d’un permis spécial valable de vol aux
 
@@ -5658,7 +5684,7 @@ vol
 
 1 L’examen de vol à bord d’un planeur ou d’un motoplaneur admis
 
-pour le vol aux instruments (vol dans les nuages) comprend les exercices suivants:283
+pour le vol aux instruments (vol dans les nuages) comprend les exercices suivants:284
 a.
 
 un vol en ligne droite pendant 2 minutes suivant un cap prescrit par l’expert, puis un virage de 180° à gauche suivi d’un vol
@@ -5671,26 +5697,6 @@ b.
 3 cercles complets, une fois à droite et une fois à gauche, pendant une durée ne dépassant pas 72 secondes dans chaque sens,
 et poursuite du vol suivant un cap prescrit par l’expert, en
 60 secondes;
-
-c.
-
-le rétablissement de la situation normale de vol à la suite d’au
-moins 3 situations anormales de vol provoquées par l’expert.
-
-2 L’examen peut être effectué en un ou deux vols.284
-
-Art. 157
-c. Droits du
-titulaire
-
-1 Sous réserve de l’art. 15, al. 1, le titulaire d’une licence étendue au
-
-vol aux instruments (vol dans les nuages) est autorisé à effectuer des
-vols aux instruments (vols dans les nuages) s’il a réussi au cours des
-vingt-quatre derniers mois, avec un instructeur de vol à voile dûment
-autorisé en double commande, un vol de contrôle aux instruments
-durant au moins 10 minutes. Il est autorisé à emmener des passagers
-s’il est titulaire d’une extension valable pour les vols avec passagers.
 
 283
 
@@ -5705,6 +5711,25 @@ le 1er janv. 1986 (RO 1985 1908).
 
 Aviation
 
+c.
+
+le rétablissement de la situation normale de vol à la suite d’au
+moins 3 situations anormales de vol provoquées par l’expert.
+
+2 L’examen peut être effectué en un ou deux vols.285
+
+Art. 157
+c. Droits du
+titulaire
+
+1 Sous réserve de l’art. 15, al. 1, le titulaire d’une licence étendue au
+
+vol aux instruments (vol dans les nuages) est autorisé à effectuer des
+vols aux instruments (vols dans les nuages) s’il a réussi au cours des
+vingt-quatre derniers mois, avec un instructeur de vol à voile dûment
+autorisé en double commande, un vol de contrôle aux instruments
+durant au moins 10 minutes. Il est autorisé à emmener des passagers
+s’il est titulaire d’une extension valable pour les vols avec passagers.
 2 Les pilotes d’avion titulaires d’un permis spécial valable de vol aux
 
 instruments (avion) et les pilotes militaires suisses en activité ayant un
@@ -5723,7 +5748,7 @@ b. Conditions
 Pour obtenir l’extension d’une licence au vol sur motoplaneur, le candidat doit remplir les conditions suivantes:
 a.
 
-...285
+...286
 
 b.
 
@@ -5740,11 +5765,26 @@ l’entraînement
 1 Tant pour le pilote de planeur que pour le pilote de vol à moteur,
 
 l’instruction théorique doit s’étendre aux caractéristiques techniques et
-à l’équipement des motoplaneurs utilisés, ainsi qu’aux mesures à prendre en cas d’urgence.286
+à l’équipement des motoplaneurs utilisés, ainsi qu’aux mesures à prendre en cas d’urgence.287
 2 Si le candidat est titulaire d’une licence de pilote de planeur, il doit
 
 pouvoir faire état de l’entraînement suivant à bord d’un motoplaneur:
+
+285
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+le 1er janv. 1986 (RO 1985 1908).
+286 Abrogée par le ch. I de l’O du DFTCE du 11 nov. 1985 (RO 1985 1908).
+287 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+78
+
+Licences du personnel navigant de l’aéronautique
+
 a.
+
+748.222.1
 
 au moins 5 heures de vol et 20 atterrissages, dont:
 – au moins 6 atterrissages seul à bord, avec le moteur arrêté,
@@ -5752,29 +5792,13 @@ sur l’aérodrome d’entraînement,
 – au moins 6 atterrissages seul à bord, avec ou sans l’aide
 du moteur ou avec le moteur arrêté, hors de l’aérodrome
 d’entraînement, sur au moins 3 aérodromes différents et
-sous la surveillance directe de l’instructeur de vol; ces atterrissages ne doivent pas être combinés au vol de navigation en triangle d’au moins 250 km;
+sous la surveillance directe de l’instructeur de vol; ces
+atterrissages ne doivent pas être combinés au vol de navigation en triangle d’au moins 250 km;
 
-b.287 un vol de navigation seul à bord d’un minimum de 270 km
+b.288 un vol de navigation seul à bord d’un minimum de 270 km
 (150 NM) avec atterrissage et arrêt complet (full-stop landing)
 sur deux aérodromes intermédiaires différents;
-c.288 vol d’initiation au vol alpin.
-285
-286
-
-Abrogée par le ch. I de l’O du DFTCE du 11 nov. 1985 (RO 1985 1908).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-287 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-288 Introduite par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
-1er juillet 1997 (RO 1997 1393).
-
-78
-
-Licences du personnel navigant de l'aéronautique
-
-748.222.1
-
+c.289 vol d’initiation au vol alpin.
 3 Si le candidat est titulaire d’une licence de pilote d’avion, il doit
 
 pouvoir faire état d’au moins 2 heures et demie de vol et 10 atterrissages à bord d’un motoplaneur, dont:
@@ -5801,7 +5825,7 @@ vol
 
 1 L’examen de vol comprend 2 vols, le candidat étant seul à bord, à au
 
-privé selon l’art. 52, devant un expert pour examens de pilote privé.289
+privé selon l’art. 52, devant un expert pour examens de pilote privé.290
 2 Les pilotes d’avion sont dispensés de l’examen théorique.
 
 Art. 162
@@ -5811,6 +5835,22 @@ moins 300 m au-dessus de l’aérodrome.
 sans l’aide du moteur ou avec le moteur arrêté, sur un champ d’atterrissage de 30 m de large, le motoplaneur devant se poser correctement
 dans les 60 premiers mètres. Un seul atterrissage de précision peut être
 répété.
+
+288
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+289 Introduite par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
+1er juillet 1997 (RO 1997 1393).
+290 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+79
+
+748.222.1
+
+Aviation
+
 3 L’examen de vol doit être passé devant un instructeur de vol à voile
 
 ou de vol à moteur dûment autorisé.
@@ -5821,33 +5861,19 @@ titulaire
 1 Sous réserve de l’art. 15, al. 1, le titulaire d’une licence de pilote de
 
 planeur étendue au vol sur motoplaneur est autorisé:
-a.290 à effectuer des vols non commerciaux seul à bord d’un motoplaneur;
+a.291 à effectuer des vols non commerciaux seul à bord d’un motoplaneur;
 b.
 
-à emmener des passagers, s’il est titulaire d’une extension valable pour les vols avec passagers;
+à emmener des passagers, s’il est titulaire d’une extension
+valable pour les vols avec passagers;
 
-c.291 à effectuer des vols de virtuosité au sens de l’art. 153, s’il est
+c.292 à effectuer des vols de virtuosité au sens de l’art. 153, s’il est
 titulaire de l’extension au vol de virtuosité sur planeur;
-
-289
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-290 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
-le 1er janv. 1986 (RO 1985 1908).
-291 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
-le 1er janv. 1986 (RO 1985 1908).
-
-79
-
-748.222.1
-
-Aviation
-
 d.
 
 à effectuer des vols aux instruments (vols dans les nuages) seul
-à bord, avec moteur arrêté, s’il est titulaire d’une extension valable pour le vol aux instruments (vol dans les nuages); il est
+à bord, avec moteur arrêté, s’il est titulaire d’une extension
+valable pour le vol aux instruments (vol dans les nuages); il est
 autorisé à emmener des passagers s’il est titulaire d’une extension valable pour les vols avec passagers.
 
 2 Sous réserve de l’art. 15, al. 1, le titulaire d’une licence de pilote
@@ -5873,6 +5899,20 @@ trois derniers mois sur motoplaneur.
 
 Le titulaire d’une licence de pilote d’avion étendue au vol sur motoplaneur n’est pas autorisé à effectuer du vol à voile ou de voler avec le
 moteur arrêté.
+
+291
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+le 1er janv. 1986 (RO 1985 1908).
+292 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+le 1er janv. 1986 (RO 1985 1908).
+
+80
+
+Licences du personnel navigant de l’aéronautique
+
+748.222.1
+
 Art. 164
 III. Permis
 d’instructeur de
@@ -5888,47 +5928,60 @@ a.
 être titulaire de la licence de pilote de planeur et de l’extension
 au vol avec passagers;
 
-b.292 faire état d’au moins 200 heures de vol sur planeur; les temps
+b.293 faire état d’au moins 200 heures de vol sur planeur; les temps
 de vol sur avion ou hélicoptère peuvent être portés en compte
 jusqu’à concurrence de 100 heures;
-bbis.293 produire un extrait du casier judiciaire central suisse;
-c.294 être recommandé par un instructeur de vol à voile qui s’engage
+bbis.294 produire un extrait du casier judiciaire central suisse;
+c.295 être recommandé par un instructeur de vol à voile qui s’engage
 à surveiller le stage du candidat;
-
-292
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-293 Introduite par le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis le
-1er janv. 1986 (RO 1985 1908).
-294 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-80
-
-Licences du personnel navigant de l'aéronautique
-
-748.222.1
-
-d.295 être annoncé par l’école de vol à voile qui a préparé le candidat
-et dans laquelle il pourra effectuer son stage pratique;
-e.296 avoir réussi l’examen d’aptitude en vue de l’admission au
+d.296 être annoncé par l’école de vol à voile qui a préparé le candidat et dans laquelle il pourra effectuer son stage pratique;
+e.297 avoir réussi l’examen d’aptitude en vue de l’admission au
 cours d’instructeurs de vol à voile;
-f.297 avoir suivi avec succès un cours d’instructeurs de vol à voile
+f.298 avoir suivi avec succès un cours d’instructeurs de vol à voile
 dispensé ou délégué et surveillé par l’office et avoir terminé le
 stage prescrit.
 2 Les conditions fixées à l’al. 1, let. a à c, doivent être remplies au
 
 moment de l’inscription.
-Art. 165298
-2. Permis provisoire
+Art. 165299
+2. Permis
+provisoire
+
+293
+294
+295
+296
+297
+298
+299
 
 Après avoir réussi le cours d’instructeurs de vol à voile, le candidat
 reçoit un permis provisoire d’instructeur de vol à voile qui l’autorise,
 sous réserve de l’art. 15, al. 1, à former des élèves-pilotes sous la
 surveillance d’un instructeur de vol à voile.
-Art. 166
 
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Introduite par le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis le
+1er janv. 1986 (RO 1985 1908).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+81
+
+748.222.1
+
+Aviation
+
+Art. 166
 3. Dispositions
 spéciales pour
 les instructions
@@ -5940,7 +5993,8 @@ compte de l’expérience du requérant dans l’instruction de pilotes
 d’avion.
 Art. 167
 
-4. Droits du titulaire
+4. Droits du
+titulaire
 
 1 Lorsqu’il remplit les conditions de l’art. 15, al. 1, et qu’il est titulaire
 
@@ -5955,32 +6009,9 @@ b.
 
 à instruire des pilotes de planeur en vue de l’obtention de l’extension au vol avec passagers;
 
-c.299 à instruire des pilotes de planeur à l’acrobatie simple s’il est
+c.300 à instruire des pilotes de planeur à l’acrobatie simple s’il est
 titulaire de l’extension au vol de virtuosité, ainsi qu’à la haute
-acrobatie s’il a lui-même été formé à cet effet ou s’il est titu295
-296
-297
-298
-299
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
-le 1er janv. 1986 (RO 1985 1908).
-
-81
-
-748.222.1
-
-Aviation
-
-laire d’une licence de pilote d’avion étendue au vol de virtuosité;
+acrobatie s’il a lui-même été formé à cet effet ou s’il est titulaire d’une licence de pilote d’avion étendue au vol de virtuosité;
 d.
 
 à instruire des pilotes de planeur au vol aux instruments (vol
@@ -5997,28 +6028,40 @@ l’obtention de l’extension au vol sur motoplaneur, s’il est titulaire d’
 f.
 
 à instruire des pilotes d’avion au vol de remorquage, s’il est
-lui-même titulaire d’une licence de pilote d’avion et s’il est autorisé à remorquer des planeurs.
+lui-même titulaire d’une licence de pilote d’avion et s’il est
+autorisé à remorquer des planeurs.
 
 2 Il n’est autorisé à instruire en double commande que s’il est titulaire
 
 d’une extension valable pour les vols avec passagers.
-Art. 168300
+Art. 168301
 5. Renouvellement
+
+300
 
 1 Pour le renouvellement du permis d’instructeur de vol à voile, le titu-
 
 laire doit prouver qu’au cours des quatre dernières années, il a effectué, dans le cadre d’une école de vol à voile, au moins 150 vols en
 qualité d’instructeur de vol à voile sur planeurs ou motoplaneurs, dont
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+le 1er janv. 1986 (RO 1985 1908).
+301 Nouvelle teneur selon le ch. I de l’O du DFTCE du 27 déc. 1976, en vigueur depuis
+le 1er mai 1977 (RO 1977 733).
+
+82
+
+Licences du personnel navigant de l’aéronautique
+
+748.222.1
+
 50 vols au moins au cours des deux dernières années. Il doit également
 avoir suivi avec succès un cours de perfectionnement ou de répétition
-dispensé ou reconnu par l’office.301
+dispensé ou reconnu par l’office.302
 2 Il suffit aux instructeurs de vol à voile de prouver qu’ils ont effectué
 
 75 vols en cette qualité au cours des quatre dernières années, dont
 25 vols au cours des deux dernières années:
-
-300
-
 a.
 
 s’ils sont titulaires d’un permis valable d’instructeur de vol à
@@ -6034,20 +6077,7 @@ c.
 
 s’ils ont effectué au moins 200 heures sur planeur ou motoplaneur au cours des quatre dernières années, les temps de vol sur
 avion ou hélicoptère pouvant être portés en compte jusqu’à
-concurrence de 100 heures.302
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 27 déc. 1976, en vigueur depuis
-le 1er mai 1977 (RO 1977 733).
-301 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-302 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
-le 1er janv. 1986 (RO 1985 1908).
-
-82
-
-Licences du personnel navigant de l'aéronautique
-
-748.222.1
+concurrence de 100 heures.303
 
 3 Le renouvellement des permis d’instructeur de vol à voile de candi-
 
@@ -6055,8 +6085,8 @@ dats ne pouvant apporter les preuves requises aux al. 1 et 2 est réglé
 selon les instructions de l’office.
 
 F. Licences de radiotéléphoniste navigant et branche
-théorique «radiotéléphonie»303
-Art. 169304
+théorique «radiotéléphonie»304
+Art. 169305
 1 Pour obtenir une licence de radiotéléphoniste navigant, le requérant
 I. Licence de
 radiotéléphoniste
@@ -6073,15 +6103,35 @@ l’examen pratique en anglais selon l’art. 171.
 2 La licence de radiotéléphoniste navigant doit être conforme aux nor-
 
 mes de l’Union internationale des télécommunications (UIT).
-Art. 170305
-2. Examen théorique
+
+302
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+303 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+le 1er janv. 1986 (RO 1985 1908).
+304 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+305 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+83
+
+748.222.1
+
+Aviation
+
+Art. 170306
+2. Examen
+théorique
 
 1 L’examen théorique comprend les branches suivantes:
 
 a.
 
-prescriptions et procédures concernant les communications radiotéléphoniques applicables aux vols selon les règles du vol à
-vue (VFR);
+prescriptions et procédures concernant les communications
+radiotéléphoniques applicables aux vols selon les règles du vol
+à vue (VFR);
 
 b.
 
@@ -6109,36 +6159,20 @@ navigation.
 
 2 Sont réservées les dispositions de l’art. 28, al. 3bis.
 
-Art. 171306
+Art. 171307
 3. Examen
 pratique
 
-1 L’examen pratique consiste en une épreuve au sol au cours de la-
+1 L’examen
 
-quelle le candidat doit prouver qu’il est à même d’assurer les commu-
+pratique consiste en une épreuve au sol au cours de
+laquelle le candidat doit prouver qu’il est à même d’assurer les communications radiotéléphoniques et qu’il connaît les expressions
+conventionnelles.
 
-303
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-304 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-305 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-306 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-83
-
-748.222.1
-
-Aviation
-
-nications radiotéléphoniques et qu’il connaît les expressions conventionnelles.
 2 L’épreuve au sol consiste en un vol à moteur simulé.
 
 Art. 172
-4.307 Droits du
+4.308 Droits du
 titulaire
 
 Le titulaire d’une licence de radiotéléphoniste navigant est autorisé à
@@ -6148,12 +6182,29 @@ user de la radiotéléphonie à bord d’aéronefs pour établir les communicati
 
 1 Pour faire renouveler sa licence de radiotéléphoniste navigant, le
 
-Art. 173308
+Art. 173309
 titulaire doit repasser l’examen pratique selon l’art. 171.
 2 Le titulaire d’une licence de radiotéléphoniste navigant doit mainte-
 
 nir ses aptitudes par un entraînement suffisant.
-Art. 174309
+
+306
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+307 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+308 Anciennement ch. 3.
+309 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+84
+
+Licences du personnel navigant de l’aéronautique
+
+748.222.1
+
+Art. 174310
 II. Branche
 théorique
 «radiotéléphonie»
@@ -6171,7 +6222,7 @@ b.
 
 l’examen pratique en anglais selon l’art. 171.
 
-Art. 175310
+Art. 175311
 b. Droits du
 titulaire et
 renouvellement
@@ -6185,25 +6236,7 @@ user de la radiotéléphonie à bord d’aéronefs pour établir les communicati
 planeur, de ballon, de navigateur ou de mécanicien navigant, échue
 depuis plus de deux ans, doit repasser l’examen pratique selon
 l’art. 171.
-
-307
-308
-
-Anciennement ch. 3.
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-309 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-310 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-84
-
-Licences du personnel navigant de l'aéronautique
-
-748.222.1
-
-Art. 176311
+Art. 176312
 2. Radiotéléphonie en langue
 officielle
 a. Conditions
@@ -6220,17 +6253,37 @@ b.
 l’examen pratique en allemand, français ou italien selon
 l’art. 176a.
 
-Art. 176a312
+Art. 176a313
 b. Examen
 pratique
 
-1 L’examen pratique consiste en une épreuve au sol au cours de la-
+1 L’examen
 
-quelle le candidat doit prouver qu’il est à même d’assurer les communications radiotéléphoniques et qu’il connaît les expressions conventionnelles.
+pratique consiste en une épreuve au sol au cours de
+laquelle le candidat doit prouver qu’il est à même d’assurer les communications radiotéléphoniques et qu’il connaît les expressions
+conventionnelles.
+
 2 L’épreuve au sol consiste en un vol simulé sur un aéronef correspon-
 
 dant à la catégorie pour laquelle le candidat désire obtenir une licence.
-Art. 176b313
+310
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+311 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+312 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+313 Introduit par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
+1er juillet 1997 (RO 1997 1393).
+
+85
+
+748.222.1
+
+Aviation
+
+Art. 176b314
 c. Droits du
 titulaire et
 renouvellement
@@ -6245,23 +6298,7 @@ lesquelles l’examen pratique selon l’art. 176a a été passé.
 
 planeur ou de ballon, échue depuis plus de deux ans, doit repasser
 l’examen pratique selon l’art. 176a.
-Art. 177314
-
-311
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-312 Introduit par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
-1er juillet 1997 (RO 1997 1393).
-313 Introduit par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
-1er juillet 1997 (RO 1997 1393).
-314 Abrogé par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
-
-85
-
-748.222.1
-
-Aviation
+Art. 177315
 
 G. Licences de navigateur
 Art. 178
@@ -6274,7 +6311,7 @@ délivrance
 Pour obtenir une licence provisoire de navigateur, le requérant doit
 satisfaire aux exigences générales des art. 2 à 5 et avoir réussi
 l’examen théorique.
-Art. 179315
+Art. 179316
 
 2. Examen
 théorique
@@ -6316,9 +6353,24 @@ radiotéléphonie internationale (UIT) selon l’art. 174.
 
 2 Sont réservées les dispositions de l’art. 28, al. 3bis.
 
+314
+
+Introduit par le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis le
+1er juillet 1997 (RO 1997 1393).
+315 Abrogé par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
+316 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+86
+
+Licences du personnel navigant de l’aéronautique
+
+748.222.1
+
 Art. 180
 3. Droits du
-titulaire, renouvellement
+titulaire,
+renouvellement
 
 1 Le titulaire d’une licence provisoire de navigateur est autorisé à exer-
 
@@ -6334,10 +6386,6 @@ navigateur
 1. Conditions de
 délivrance
 
-315
-
-86
-
 Pour obtenir une licence de navigateur, le requérant doit satisfaire aux
 exigences générales des art. 2 à 5 et, en outre, remplir les conditions
 suivantes:
@@ -6352,13 +6400,6 @@ avoir réussi l’examen pratique;
 c.
 
 être recommandé par un instructeur de navigateurs.
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-Licences du personnel navigant de l'aéronautique
-
-748.222.1
 
 Art. 182
 2. Preuve de
@@ -6389,12 +6430,19 @@ titulaire
 
 Le titulaire d’une licence de navigateur est autorisé à exercer de façon
 autonome les fonctions de navigateur pour la préparation et l’exécution de vols.
-Art. 185
 
+87
+
+748.222.1
+
+Aviation
+
+Art. 185
 5. Renouvellement
 
 Pour le renouvellement, le requérant doit présenter un nouveau certificat médical, avoir exercé, au cours des douze derniers mois, les fonctions de navigateur pendant au moins 50 heures de vol et avoir effectué
 avec succès un vol de contrôle sous la surveillance d’un expert.
+Art. 186
 
 6. Extension aux
 fonctions
@@ -6403,7 +6451,6 @@ navigateurs
 
 1 Pour obtenir l’extension de sa licence aux fonctions d’instructeur de
 
-Art. 186
 navigateurs, le requérant doit remplir les conditions suivantes:
 a.
 
@@ -6416,17 +6463,12 @@ avoir exercé les fonctions de navigateur pendant au moins
 
 c.
 
-être recommandé par une entreprise suisse de transports aériens.
+être recommandé par une entreprise suisse de transports
+aériens.
 
 2 Un instructeur de navigateurs est autorisé à diriger et à surveiller
 
 l’instruction d’aspirants-navigateurs.
-
-87
-
-748.222.1
-
-Aviation
 
 H. Licences de mécanicien navigant
 Art. 187
@@ -6440,7 +6482,7 @@ délivrance
 Pour obtenir une licence provisoire de mécanicien navigant, le candidat doit satisfaire aux exigences générales des art. 2 à 5 et, en outre,
 avoir suivi un cours d’instruction de mécanicien navigant reconnu par
 l’office et avoir réussi l’examen théorique.
-Art. 188316
+Art. 188317
 
 2. Examen
 théorique
@@ -6477,6 +6519,16 @@ g.
 radiotéléphonie internationale (UIT) selon l’art. 174.
 
 2 Sont réservées les dispositions de l’art. 28, al. 3bis.
+317
+
+88
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+Licences du personnel navigant de l’aéronautique
+
+748.222.1
 
 Art. 189
 3. Droits du
@@ -6486,7 +6538,8 @@ titulaire
 
 titulaire d’une licence provisoire de mécanicien navigant est
 autorisé, sous la surveillance d’un instructeur, à exercer les fonctions
-de mécanicien navigant sur les types d’aéronefs inscrits dans sa licence.
+de mécanicien navigant sur les types d’aéronefs inscrits dans sa
+licence.
 
 2 La licence provisoire est renouvelée sur présentation d’un nouveau
 
@@ -6497,10 +6550,6 @@ mécanicien
 navigant
 1. Conditions de
 délivrance
-
-316
-
-88
 
 Pour obtenir une licence de mécanicien navigant, le candidat doit
 satisfaire aux exigences générales des art. 2 à 5 et, en outre, remplir les
@@ -6516,13 +6565,6 @@ avoir réussi l’examen pratique;
 c.
 
 être recommandé par un instructeur de mécaniciens navigants.
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-Licences du personnel navigant de l'aéronautique
-
-748.222.1
 
 Art. 191
 2. Preuve
@@ -6559,12 +6601,19 @@ b.
 d’exercer les fonctions de mécanicien navigant sur les aéronefs
 pour lesquels il veut obtenir une inscription, sous la surveillance d’un instructeur de mécaniciens navigants.
 
+89
+
+748.222.1
+
+Aviation
+
 Art. 194
 5. Renouvellement
 
 Pour le renouvellement, le candidat doit présenter un nouveau certificat médical, avoir exercé, au cours des douze derniers mois, les fonctions de mécanicien navigant pendant au moins 50 heures de vol et
 avoir effectué avec succès un vol de contrôle sous la surveillance d’un
 expert.
+Art. 195
 
 III. Inscription
 de types
@@ -6572,7 +6621,6 @@ d’aéronefs
 
 1 La première inscription dans la licence de mécanicien navigant porte
 
-Art. 195
 sur le type d’aéronef sur lequel le candidat a réussi le premier examen
 théorique et pratique.
 2 Lorsque le candidat veut faire inscrire d’autres types d’aéronefs, il
@@ -6584,14 +6632,9 @@ avoir réussi un examen théorique sur les particularités techniques de ces typ
 
 b.
 
-avoir exercé sous surveillance les fonctions de mécanicien navigant sur ces types d’aéronefs pendant au moins 50 heures et
-avoir réussi à leur bord l’examen pratique devant un expert.
-
-89
-
-748.222.1
-
-Aviation
+avoir exercé sous surveillance les fonctions de mécanicien
+navigant sur ces types d’aéronefs pendant au moins 50 heures
+et avoir réussi à leur bord l’examen pratique devant un expert.
 
 Art. 196
 IV. Extension
@@ -6616,7 +6659,8 @@ moins 1000 heures;
 
 c.
 
-être recommandé par une entreprise suisse de transports aériens.
+être recommandé par une entreprise suisse de transports
+aériens.
 
 Art. 197
 2. Droits du
@@ -6632,21 +6676,25 @@ pendant au moins 200 heures.
 
 reconnu par l’office sur un type d’aéronef déterminé.
 
+90
+
+Licences du personnel navigant de l’aéronautique
+
+748.222.1
+
 I. Licences de pilote de ballon
-Art. 198317
+Art. 198318
 I. Licence de
 pilote de ballon à
 gaz
 1. Conditions de
 délivrance
 
-317
-
 Pour obtenir une licence de pilote de ballon à gaz, le candidat doit
 satisfaire aux exigences générales des art. 2 à 5 et remplir les conditions suivantes:
 a.
 
-...318
+...319
 
 b.
 
@@ -6661,32 +6709,28 @@ d.
 
 avoir réussi l’examen d’aptitude.
 
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
-le 1er janv. 1986 (RO 1985 1908).
-318 Abrogée par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
-
-90
-
-Licences du personnel navigant de l'aéronautique
-
-748.222.1
-
-Art. 199319
+Art. 199320
 2. Preuve de
 l’instruction
 
 1 Le candidat doit faire état d’au moins 12 ascensions en ballon à gaz,
 
 d’une durée moyenne de 2 heures, dont au moins une ascension seul à
-bord, et de 20 atterrissages au cours des trois années précédant l’examen de vol.320
+bord, et de 20 atterrissages au cours des trois années précédant l’examen de vol.321
 2 L’instruction doit s’étendre sur 8 jours au moins et se dérouler con-
 
 formément aux instructions de l’office.
-Art. 200321
+Art. 200322
 3. Examen
 d’aptitude
 a. Examen
 théorique
+
+318
+319
+320
+321
+322
 
 1 L’examen théorique correspond au degré de difficulté que doit maî-
 
@@ -6719,6 +6763,22 @@ g.
 
 procédures opérationnelles;
 
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+le 1er janv. 1986 (RO 1985 1908).
+Abrogée par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+le 1er janv. 1986 (RO 1985 1908).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+91
+
+748.222.1
+
+Aviation
+
 h.
 
 principes du vol;
@@ -6730,7 +6790,7 @@ une langue officielle selon l’art. 176.
 
 2 Sont réservées les dispositions de l’art. 28, al. 3bis.
 
-Art. 201322
+Art. 201323
 b. Examen de
 vol
 
@@ -6738,30 +6798,13 @@ L’examen de vol correspond à une ascension en ballon à gaz d’une
 durée de 2 heures au moins, avec un expert à bord; le candidat conduit
 le ballon de façon autonome et dirige personnellement tous les travaux
 de préparation et de pliage.
+Art. 202324
 
-319
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
-le 1er janv. 1986 (RO 1985 1908).
-320 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-321 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-322 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-91
-
-748.222.1
-
-Aviation
-
-Art. 202323
 4. Droits du
 titulaire
 
 Le titulaire de la licence de pilote de ballon à gaz est autorisé à emmener des passagers.
-Art. 203324
+Art. 203325
 
 5. Renouvellement
 
@@ -6773,7 +6816,7 @@ des 12 derniers mois.
 2 Les ascensions en ballon à air chaud peuvent être portées en compte
 
 jusqu’à concurrence de la moitié de l’entraînement requis.
-Art. 204325
+Art. 204326
 1 L’autorisation de piloter des ballons à air chaud est inscrite dans la
 6. Autorisation
 pour ballons à air
@@ -6789,48 +6832,43 @@ formément aux instructions de l’office.
 3 L’instructeur doit certifier que le candidat maîtrise le remplissage,
 
 l’équipement, le dégonflage et le pliage ainsi que le pilotage des ballons à air chaud, en théorie et en pratique.
+323
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+324 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+le 1er janv. 1986 (RO 1985 1908).
+325 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+le 1er janv. 1986 (RO 1985 1908).
+326 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+le 1er janv. 1986 (RO 1985 1908).
+
+92
+
+Licences du personnel navigant de l’aéronautique
+
+748.222.1
+
 4 La personne autorisée à piloter des ballons à air chaud a le droit
 
 d’emmener des passagers.
-Art. 205326
+Art. 205327
 II. Licence de
 pilote de ballon
 à air chaud
 1. Conditions de
 délivrance
 
-323
-324
-325
-326
-327
-
-92
-
 Pour obtenir une licence de pilote de ballon à air chaud, le candidat
 doit satisfaire aux exigences générales des art. 2 à 5 et remplir les
 conditions suivantes:
 a.
 
-...327
+...328
 
 b.
 
 avoir achevé l’instruction selon l’art. 206;
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
-le 1er janv. 1986 (RO 1985 1908).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
-le 1er janv. 1986 (RO 1985 1908).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
-le 1er janv. 1986 (RO 1985 1908).
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
-le 1er janv. 1986 (RO 1985 1908).
-Abrogée par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
-
-Licences du personnel navigant de l'aéronautique
-
-748.222.1
 
 c.
 
@@ -6840,7 +6878,7 @@ d.
 
 avoir réussi l’examen d’aptitude.
 
-Art. 206328
+Art. 206329
 2. Preuve de
 l’instruction
 
@@ -6848,15 +6886,21 @@ l’instruction
 
 lon à air chaud, d’une durée moyenne d’une heure, dont au moins une
 ascension seul à bord, et de 20 atterrissages au cours des trois années
-précédant l’examen de vol.329
+précédant l’examen de vol.330
 2 L’instruction doit s’étendre sur 10 jours au moins et doit se dérouler
 
 conformément aux instructions de l’office.
-Art. 207330
+Art. 207331
 3. Examen
 d’aptitude
 a. Examen
 théorique
+
+327
+328
+329
+330
+331
 
 1 L’examen théorique correspond au degré de difficulté que doit maî-
 
@@ -6885,6 +6929,22 @@ f.
 
 navigation;
 
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+le 1er janv. 1986 (RO 1985 1908).
+Abrogée par le ch. I de l’O du DFTCE du 14 avril 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+le 1er janv. 1986 (RO 1985 1908).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+le 1er juillet 1997 (RO 1997 1393).
+
+93
+
+748.222.1
+
+Aviation
+
 g.
 
 procédures opérationnelles;
@@ -6900,22 +6960,7 @@ une langue officielle selon l’art. 176.
 
 2 Sont réservées les dispositions de l’art. 28, al. 3bis.
 
-328
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
-le 1er janv. 1986 (RO 1985 1908).
-329 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-330 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1393).
-
-93
-
-748.222.1
-
-Aviation
-
-Art. 208331
+Art. 208332
 b. Examen de
 vol
 
@@ -6923,14 +6968,14 @@ L’examen de vol correspond à une ascension en ballon à air chaud
 d’une durée d’une heure au moins, avec un expert à bord; le candidat
 conduit le ballon de façon autonome et dirige personnellement tous les
 travaux de préparation et de pliage.
-Art. 209332
+Art. 209333
 
 4. Droits du
 titulaire
 
 Le titulaire de la licence de pilote de ballon à air chaud est autorisé à
 emmener des passagers.
-Art. 210333
+Art. 210334
 
 5. Renouvellement
 
@@ -6942,7 +6987,7 @@ lieu durant les 12 derniers mois.
 2 Les ascensions en ballon à gaz peuvent être portées en compte jus-
 
 qu’à concurrence de la moitié de l’entraînement requis.
-Art. 211334
+Art. 211335
 6. Autorisation
 pour ballons
 à gaz
@@ -6956,31 +7001,30 @@ moyenne de 2 heures et 6 atterrissages.
 2 L’instruction doit s’étendre sur 2 jours au moins et se dérouler con-
 
 formément aux instructions de l’office.
-3 L’instructeur doit certifier que le candidat maîtrise le remplissage,
 
-l’équipement, le dégonflage et le pliage ainsi que le pilotage des ballons à gaz, en théorie et en pratique.
-4 La personne autorisée à piloter des ballons à gaz a le droit d’emme-
-
-ner des passagers.
-
-331
+332
 
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
-332 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
-le 1er janv. 1986 (RO 1985 1908).
 333 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
 le 1er janv. 1986 (RO 1985 1908).
 334 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
 le 1er janv. 1986 (RO 1985 1908).
+335 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+le 1er janv. 1986 (RO 1985 1908).
 
 94
 
-Licences du personnel navigant de l'aéronautique
+Licences du personnel navigant de l’aéronautique
 
 748.222.1
 
-Art. 212335
+3 L’instructeur doit certifier que le candidat maîtrise le remplissage,
+l’équipement, le dégonflage et le pliage ainsi que le pilotage des ballons à gaz, en théorie et en pratique.
+4 La personne autorisée à piloter des ballons à gaz a le droit d’emme-
+
+ner des passagers.
+Art. 212336
 III. Extension
 1. Ascensions de
 nuit
@@ -6993,18 +7037,18 @@ chaud sous la surveillance d’un pilote de ballon autorisé à exécuter de
 telles ascensions et, ce faisant, avoir chaque fois assuré la conduite du
 ballon pendant au moins une heure de façon autonome et déterminé
 correctement sa position.
-Art. 213336
+Art. 213337
 
 b. Droits du
 titulaire
 
 Le titulaire d’une licence étendue aux ascensions de nuit est autorisé à
 les effectuer de façon autonome.
-Art. 214337
+Art. 214338
 
 2. Instructeur de 1 Pour obtenir le permis d’instructeur de pilotes de ballon à gaz, le
 pilotes de ballon
-338
+339
 à gaz. Conditions candidat doit remplir les conditions suivantes:
 de délivrance et
 a. être titulaire d’une licence de pilote de ballon à gaz depuis
@@ -7035,19 +7079,15 @@ f.
 faire preuve, lors d’un examen d’aptitudes, de connaissances
 approfondies dans les branches composant l’examen théorique.
 
-2 Les conditions fixées à l’al. 1, let. a à d, doivent être remplies au
-
-moment de l’inscription au cours.
-
-335
+336
 
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
 le 1er janv. 1986 (RO 1985 1908).
-336 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
-le 1er janv. 1986 (RO 1985 1908).
 337 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
 le 1er janv. 1986 (RO 1985 1908).
-338 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
+338 Nouvelle teneur selon le ch. I de l’O du DFTCE du 11 nov. 1985, en vigueur depuis
+le 1er janv. 1986 (RO 1985 1908).
+339 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
 
 95
@@ -7056,22 +7096,26 @@ le 1er juillet 1997 (RO 1997 1393).
 
 Aviation
 
+2 Les conditions fixées à l’al. 1, let. a à d, doivent être remplies au
+
+moment de l’inscription au cours.
 3 Les titulaires du permis d’instructeur de pilotes de ballon à air chaud
 
 obtiennent le permis correspondant pour ballon à gaz s’ils remplissent
-la condition de l’al. 1, let. b.339
+la condition de l’al. 1, let. b.340
 4 Le titulaire d’un permis d’instructeur de pilotes de ballon à gaz est
 
-autorisé à instruire des élèves-pilotes de ballon à gaz.340
-Art. 215341
+autorisé à instruire des élèves-pilotes de ballon à gaz.341
+Art. 215342
 3. Instructeur de 1 Pour obtenir le permis d’instructeur de pilotes de ballon à air chaud,
 pilotes de ballon
-le candidat doit remplir les conditions suivantes:342
+le candidat doit remplir les conditions suivantes:343
 à air chaud.
 Conditions de
-a. être titulaire d’une licence de pilote de ballon à air chaud dedélivrance et
+a. être titulaire d’une licence de pilote de ballon à air chaud
+délivrance et
 droits du titulaire
-puis 2 ans au moins;
+depuis 2 ans au moins;
 
 b.
 
@@ -7103,18 +7147,18 @@ moment de l’inscription au cours.
 3 Les
 
 titulaires du permis d’instructeur de pilotes de ballon à gaz
-obtiennent le permis correspondant pour ballon à air chaud s’ils remplissent la condition de l’al. 1, let. b.343
+obtiennent le permis correspondant pour ballon à air chaud s’ils remplissent la condition de l’al. 1, let. b.344
 
 4 Le titulaire d’un permis d’instructeur de pilotes de ballon à air chaud
 
-est autorisé à instruire des élèves-pilotes de ballon à air chaud.344
+est autorisé à instruire des élèves-pilotes de ballon à air chaud.345
 
-339
 340
 341
 342
 343
 344
+345
 
 96
 
@@ -7131,11 +7175,11 @@ le 1er juillet 1997 (RO 1997 1393).
 Nouvelle teneur selon le ch. I de l’O du DFTCE du 14 avril 1997, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1393).
 
-Licences du personnel navigant de l'aéronautique
+Licences du personnel navigant de l’aéronautique
 
 748.222.1
 
-Art. 215a345
+Art. 215a346
 4. Renouvellement
 
 Pour le renouvellement du permis d’instructeur de pilotes de ballon, le
@@ -7147,8 +7191,8 @@ IV. Dirigeables
 L’office fixe dans chaque cas particulier les conditions requises pour le
 pilotage des dirigeables.
 
-K.346 Licences de parachutiste
-Art. 217 à 227347
+K.347 Licences de parachutiste
+Art. 217 à 227348
 
 L. Dispositions finales
 Art. 228
@@ -7156,20 +7200,20 @@ I. Abrogation de
 dispositions
 antérieures
 
-Le règlement du 11 décembre 1969348 concernant les licences du personnel navigant de l’aéronautique est abrogé.
+Le règlement du 11 décembre 1969349 concernant les licences du personnel navigant de l’aéronautique est abrogé.
 
 II. Dispositions
 transitoires
 
 1 Le passage des examens d’aptitude est réglé de la manière suivante:
 
-Art. 229349
+Art. 229350
 
-345
 346
 347
 348
 349
+350
 
 a.
 
@@ -7209,11 +7253,11 @@ d.
 les examens pratiques réussis sous l’ancien droit restent valables selon les dispositions de l’art. 32, mais jusqu’au 30 juin
 1998 au plus tard.
 
-1bis Les formations préparant aux titres de vol régis par l’OJAR-FCL
+1bis Les formations préparant aux titres de vol régis par l’OJAR-FCL351
 commencées avant le 1er juillet 1999, pour les pilotes d’avion, et avant
-le 1er janvier 2000, pour les pilotes d’hélicoptère, sont soumises au
+le 1er janvier 2007, pour les pilotes d’hélicoptère, sont soumises au
 présent règlement pour autant qu’elles soient terminées respectivement
-les 30 juin 2002 et 31 décembre 2002 au plus tard.350
+les 30 juin 2002 et 31 décembre 2009 au plus tard.352
 2 Sous réserve des dispositions de l’al. 1, le droit en vigueur avant la
 
 présente modification s’applique:
@@ -7238,34 +7282,39 @@ atterrissages en montagne (avion).
 du renouvellement de cette licence:
 a.
 
-qu’ils possèdent une licence de radiotéléphoniste navigant selon les art. 169 à 173 ou ont réussi l’épreuve de radiotéléphonie selon les art. 174 à 176b; et
+qu’ils possèdent une licence de radiotéléphoniste navigant
+selon les art. 169 à 173 ou ont réussi l’épreuve de radiotéléphonie selon les art. 174 à 176b; et
 
 b.
 
 qu’ils ont suivi la formation complémentaire de radionavigation prévue par le nouveau programme d’instruction pour pilotes privés ou une formation équivalente,
 
-recevront une licence restreinte de pilote privé.351
+recevront une licence restreinte de pilote privé.353
 3bis Après le 30 juin 1999, les titulaires d’une licence de pilote privé
 (hélicoptère) établie en vertu de l’ancien droit qui ne peuvent justifier,
 lors du renouvellement de cette licence:
 
-a.
+351
+352
 
-350
-
-qu’ils possèdent une licence de radiotéléphoniste navigant selon les art. 169 à 173 ou ont réussi l’épreuve de radiotéléphonie selon les art. 174 à 176b; et
-
-Introduit par l’art. 13 de l’O du DETEC du 14 avril 1999 sur les titres de vol JAR - FCL
-pour pilotes d’avion et d’hélicoptère (RS 748.222.2).
-351 Nouvelle teneur selon le ch. I de l’O du DETEC du 18 avril 2000 (RO 2000 1435).
+RS 748.222.2
+Introduit par l’art. 13 de l’O du DETEC du 14 avril 1999 sur les titres de vol JAR – FCL
+pour pilotes d’avion et d’hélicoptère (RS 748.222.2). Nouvelle teneur selon le ch. II de l’O
+du DETEC du 7 déc. 2006 (RO 2006 5369).
+353 Nouvelle teneur selon le ch. I de l’O du DETEC du 18 avril 2000 (RO 2000 1435).
 
 98
 
-Licences du personnel navigant de l'aéronautique
-
-b.
+Licences du personnel navigant de l’aéronautique
 
 748.222.1
+
+a.
+
+qu’ils possèdent une licence de radiotéléphoniste navigant
+selon les art. 169 à 173 ou ont réussi l’épreuve de radiotéléphonie selon les art. 174 à 176b; et
+
+b.
 
 qu’ils ont suivi la formation complémentaire de radionavigation prévue par le nouveau programme d’instruction pour pilotes privés ou une formation équivalente,
 
@@ -7273,7 +7322,7 @@ seront autorisés uniquement à effectuer, à bord d’hélicoptères immatricul
 dans les espaces aériens de classe E, F et G et à destination ou au
 départ d’aérodromes situés à l’intérieur d’une zone de contrôle de
 l’espace aérien de classe D, pour autant qu’ils aient reçu une autorisation du service compétent du contrôle de la circulation aérienne de
-l’aérodrome concerné.352
+l’aérodrome concerné.354
 4 Les licences de pilote professionnel de première classe restent vala-
 
 bles jusqu’à leur expiration, mais au plus tard jusqu’au 30 juin 1998.
@@ -7308,7 +7357,7 @@ Art. 230
 III. Entrée en
 vigueur
 
-352
+354
 
 Le présent règlement entre en vigueur le 1er mai 1975.
 
