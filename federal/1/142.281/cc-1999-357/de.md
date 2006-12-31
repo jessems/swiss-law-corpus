@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Verordnung vom 11. August 1999 über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen (VVWAL)"
 short: "VVWAL"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20060401-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,13 @@ von ausländischen Personen
 142.281
 
 (VVWA)
-vom 11. August 1999 (Stand am 28. März 2006)
+vom 11. August 1999 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 14f, 22a und 25 Absatz 1 des Bundesgesetzes
 vom 26. März 19311 über Aufenthalt und Niederlassung der Ausländer (ANAG),
-auf die Artikel 96 und 119 des Asylgesetzes vom 26. Juni 19982 (Asylgesetz),
+auf die Artikel 96 und 119 des Asylgesetzes vom 26. Juni 19982
+(Asylgesetz, AsylG),
 sowie auf Artikel 48a Absatz 1 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19973 (RVOG),4
 verordnet:
 
@@ -44,9 +45,7 @@ behörde hin Reisepapiere für weg- oder ausgewiesene ausländische Personen.
 2 Es ist Ansprechpartner der heimatlichen Behörden, insbesondere der diplomatisch-
 
 konsularischen Vertretungen der Heimat- oder Herkunftsstaaten von weg- oder
-ausgewiesenen ausländischen Personen, sofern nicht im Rahmen eines Rücküber-
-
-AS 1999 2254
+ausgewiesenen ausländischen Personen, sofern nicht im Rahmen eines RücküberAS 1999 2254
 1
 SR 142.20
 2
@@ -88,62 +87,28 @@ die Staatsangehörigkeit von weg- oder ausgewiesenen ausländischen Personen.
 
 lichen Vertretungen sowie Sprach- oder Textanalysen durchführen. Es orientiert den
 Kanton über das Ergebnis seiner Abklärung.
-Art. 4
+Art. 410
 
-Kontaktaufnahme mit den Behörden des Heimatoder Herkunftsstaates
+Beschaffung von Reisepapieren
+(Art. 97 Abs. 2 AsylG)
 
-1 Den Behörden der Heimat- oder Herkunftsstaaten dürfen Personendaten von Asyl-
+1 Das Vorliegen der Flüchtlingseigenschaft gilt als verneint, wenn das Asylgesuch
 
-suchenden, Schutzbedürftigen und anerkannten Flüchtlingen gestützt auf Artikel 97
-Absätze 2 und 3 des Asylgesetzes nur bekannt gegeben werden, wenn:
-a.
+abgelehnt oder ein Nichteintretensentscheid verfügt wurde.
+2 Die Beschaffung der für den Vollzug der Wegweisung notwendigen Reisepapiere
 
-die Flüchtlingseigenschaft rechtskräftig verneint oder widerrufen wurde und
-die betreffende Person nicht wegen Unzulässigkeit des Wegweisungsvollzugs vorläufig aufgenommen wurde;
-
-b.
-
-ein allfälliges Gesuch um Wiederherstellung der vom Bundesamt entzogenen aufschiebenden Wirkung einer Beschwerde von der Schweizerischen
-Asylrekurskommission (Rekurskommission) abgewiesen wurde;
-
-c.
-
-vom Bundesamt der sofortige Vollzug der Wegweisung angeordnet und ein
-gleichzeitig verfügter Entzug der aufschiebenden Wirkung einer allfälligen
-Beschwerde innerhalb von 24 Stunden nach Eröffnung der Verfügung bei
-der Rekurskommission nicht angefochten wurde; wird einem Gesuch um
-Wiederherstellung der aufschiebenden Wirkung stattgegeben, so sind weitere Kontaktaufnahmen mit den Behörden des Heimat- oder Herkunftsstaates
-auszusetzen.
-
-2 Wurde ein ausserordentliches Rechtsmittel oder ein Rechtsbehelf eingereicht, wel-
-
-che die Flüchtlingseigenschaft betreffen, und setzt die zuständige Behörde den Vollzug der Wegweisung nicht aus, so können allfällige bereits aufgenommene Kontakte
-mit den Behörden des Heimat- oder Herkunftsstaates weitergeführt werden.
-Art. 4a10
+kann auch beim Einreichen von Rechtsmitteln und Rechtsbehelfen erfolgen.
+Art. 4a11
 
 Vereinbarungen mit ausländischen Behörden
 (Art. 48a RVOG)
 
 Bis zum Abschluss eines Rückübernahmeabkommens im Sinne von Artikel 25b
-Absatz 1 des ANAG kann das Eidgenössische Justiz- und Polizeidepartement mit
-ausländischen Behörden und im Einvernehmen mit dem Eidgenössischen Departement für auswärtige Angelegenheiten (EDA) Vereinbarungen abschliessen, in denen
-9
-10
-
-2
-
-Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 927).
-Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 927).
-
-Vollzug der Weg- und Ausweisung von ausländischen Personen
-
-142.281
-
-organisatorische Fragen im Zusammenhang mit der Rückkehr von Ausländerinnen
-und Ausländern in ihren Heimatstaat sowie die Rückkehrhilfe und die Wiedereingliederung geregelt werden.
-Art. 511
+Absatz 1bis, 1ter und 1quater des ANAG kann das Eidgenössische Justiz- und Polizeidepartement12 mit ausländischen Behörden und im Einvernehmen mit dem Eidgenössischen Departement für auswärtige Angelegenheiten (EDA) Vereinbarungen
+abschliessen, in denen organisatorische Fragen im Zusammenhang mit der Rückkehr
+von Ausländerinnen und Ausländern in ihren Heimatstaat sowie die Rückkehrhilfe
+und die Wiedereingliederung geregelt werden.
+Art. 513
 
 Organisation der Ausreise
 (Art. 22a Bst. b)
@@ -154,10 +119,35 @@ EDA, mit Fluggesellschaften oder mit privaten Reiseagenturen zusammenarbeiten.
 2 Bei Rückreisen auf dem Luftweg kann es namentlich die Flugscheinreservation
 
 und die Festlegung der Flugrouten regeln.
+9
+10
+
+11
+12
+
+13
+
+2
+
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 927).
+Fassung gemäss Ziff. I 2 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
+KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
+Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 927).
+Satzanfang gemäss Ziff. I 2 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
+KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 927).
+
+Vollzug der Weg- und Ausweisung von ausländischen Personen
+
+142.281
+
 3 Es kann Sonderflüge und in Absprache mit Drittstaaten internationale Flüge in die
 
 Heimat- oder Herkunftsstaaten von weg- oder ausgewiesenen ausländischen Personen organisieren. Es koordiniert dabei zwischen den beteiligten Kantonen.
-Art. 612
+Art. 614
 
 Zusammenarbeit mit dem EDA
 (Art. 22a Bst. c)
@@ -180,7 +170,7 @@ die Sicherheit der amtlichen Begleitpersonen.
 2 Es kann das EDA direkt um Interventionen bei den Heimat- oder Herkunftsstaaten
 
 von weg- oder ausgewiesenen ausländischen Personen oder den diplomatischkonsularischen Vertretungen ersuchen.
-Art. 713
+Art. 715
 
 Vollzugsdokumentation und Weiterbildung
 
@@ -191,24 +181,7 @@ staaten eine EDV-unterstützte Dokumentation, die alle für den Weg- oder Auswei
 
 mationsaustausch über Fragen des Vollzugs von Weg- und Ausweisungen und
 organisiert insbesondere Weiterbildungskurse und Informationsveranstaltungen.
-
-11
-12
-13
-
-Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 927).
-Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 927).
-Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 927).
-
-3
-
-142.281
-Art. 814
-
-Bürgerrecht. Niederlassung. Aufenthalt
+Art. 816
 
 Kantonale Amtshilfe
 
@@ -223,7 +196,23 @@ Ausstellung eines Reiseersatzdokumentes
 Können für den Vollzug der Weg- oder Ausweisung einer ausländischen Person
 keine heimatlichen Reisepapiere beschafft werden, so kann das Bundesamt ein Reiseersatzdokument ausstellen, sofern dieses die Rückführung in den Heimat- oder
 Herkunftsstaat beziehungsweise einen Drittstaat ermöglicht.
+14
+15
+16
+
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 927).
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 927).
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 927).
+
+3
+
+142.281
 Art. 10
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 Einstellung und Beendigung der Vollzugsunterstützung
 
@@ -239,7 +228,7 @@ die notwendige kantonale Amtshilfe nicht geleistet wird;
 
 c.
 
-der Aufenthalt der ausländischen Person nicht bekannt ist.15
+der Aufenthalt der ausländischen Person nicht bekannt ist.17
 
 2 Der Vollzug ist technisch nicht durchführbar, wenn trotz Erfüllung der Mitwir-
 
@@ -251,8 +240,8 @@ Flughafendienst
 
 1 Das Bundesamt betreibt einen Flughafendienst. Diesem werden namentlich folgen-
 
-de Aufgaben übertragen:16
-a.17 Koordination der Sicherheitsbegleitung beim zwangsweisen Vollzug von
+de Aufgaben übertragen:18
+a.19 Koordination der Sicherheitsbegleitung beim zwangsweisen Vollzug von
 Weg- und Ausweisungen auf dem Luftweg;
 b.
 
@@ -267,28 +256,9 @@ sowie des Zehrgeldes.
 2 Das Bundesamt kann mit den zuständigen Polizeibehörden der Flughäfen Zürich-
 
 Kloten und Genf-Cointrin besondere Verwaltungsvereinbarungen abschliessen.
-
-14
-15
-16
-17
-
-4
-
-Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 927).
-Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 927).
-Fassung gemäss Ziff. I der V vom 3. Juli 2001 (AS 2001 1748).
-Fassung gemäss Ziff. I der V vom 3. Juli 2001 (AS 2001 1748).
-
-Vollzug der Weg- und Ausweisung von ausländischen Personen
-
-142.281
-
 Dienstleistungen, welche die Flughafenpolizei im Auftrag des Bundesamts erbringt,
-werden direkt mit diesem abgerechnet.18
-Art. 1219
+werden direkt mit diesem abgerechnet.20
+Art. 1221
 
 Datenbearbeitung
 
@@ -297,6 +267,14 @@ Datenbearbeitung
 Vollzugs von Weg- und Ausweisungen sowie zur Erstellung von Statistiken ein
 Informationssystem (AURORA).
 2 Zu diesem Zweck werden Daten bearbeitet über:
+
+17
+18
+19
+20
+21
+
+4
 
 a.
 
@@ -317,6 +295,15 @@ Ausweise;
 e.
 
 Massnahmen zur Abklärung der Identität und Staatsangehörigkeit;
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 927).
+Fassung gemäss Ziff. I der V vom 3. Juli 2001 (AS 2001 1748).
+Fassung gemäss Ziff. I der V vom 3. Juli 2001 (AS 2001 1748).
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 927).
+Fassung gemäss Ziff. I der V vom 3. Juli 2001 (AS 2001 1748).
+
+Vollzug der Weg- und Ausweisung von ausländischen Personen
 
 f.
 
@@ -346,6 +333,8 @@ l.
 
 Zehrgeld und Rückkehrhilfe.
 
+142.281
+
 3 Zugriff auf die Daten haben Mitarbeiterinnen und Mitarbeiter des Bundesamtes,
 
 die mit dem Vollzug von Weg- und Ausweisungen befasst sind.
@@ -364,13 +353,36 @@ gestützt auf bilaterale Abkommen über die Rückübernahme von Personen mit unb
 2 Der Bundesbeitrag wird pauschal ausgerichtet. Das Bundesamt setzt auf Grund des
 
 Verwaltungsaufwandes für die Behandlung der Rückübernahmegesuche im Rahmen
+von Leistungsvereinbarungen die Höhe der Pauschale fest und bestimmt das Nähere
+über die Ausrichtung und das Verfahren zur Abrechnung.
+Art. 15
 
-18
-19
+Beteiligung an den Haftkosten
 
-Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 927).
-Fassung gemäss Ziff. I der V vom 3. Juli 2001 (AS 2001 1748).
+1 Das Bundesamt beteiligt sich für Personen nach Artikel 14e Absatz 2 ANAG ab
+
+einer Haftdauer von zwölf Stunden mit einem Pauschalbetrag von 130 Franken pro
+Tag:
+a.
+
+bei Anordnung der Vorbereitungs- und Ausschaffungshaft nach den Artikeln 13a und 13b;
+
+b.
+
+zur Durchsetzung der Ausreisepflicht nach Artikel 13g;
+
+c.
+
+bei Anordnung der Ausschaffungshaft wegen fehlender Mitwirkung bei der
+Beschaffung der Reisepapiere nach Artikel 13i. 22
+
+2 Das Bundesamt vergütet die Kosten für die medizinische Versorgung während der
+
+ersten drei Monate der Haft, sofern die Versorgung unbedingt erforderlich ist und
+die Kosten nicht von Dritten übernommen werden müssen. Ist die Versicherungs22
+
+Fassung gemäss Ziff. I 2 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
+KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
 
 5
 
@@ -378,33 +390,19 @@ Fassung gemäss Ziff. I der V vom 3. Juli 2001 (AS 2001 1748).
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-von Leistungsvereinbarungen die Höhe der Pauschale fest und bestimmt das Nähere
-über die Ausrichtung und das Verfahren zur Abrechnung.
-Art. 15
-
-Beteiligung an den Haftkosten
-
-1 Für die Personen nach Artikel 14e Absatz 2 ANAG in Vorbereitungs- und Aus-
-
-schaffungshaft wird ab einer Haftdauer von zwölf Stunden ein Pauschalbetrag von
-130 Franken pro Tag ausgerichtet.
-2 Das Bundesamt vergütet die Kosten für die medizinische Versorgung während der
-
-ersten drei Monate der Haft, sofern die Versorgung unbedingt erforderlich ist und
-die Kosten nicht von Dritten übernommen werden müssen. Ist die Versicherungspflicht nach Artikel 7 Absatz 5 der Verordnung vom 27. Juni 199520 über die Krankenversicherung erloschen und dauert die Haft länger als zwei Monate, so hat der
-mit dem Vollzug der Weg- oder Ausweisung beauftragte Kanton bei einer Krankenkasse die Versicherungsdeckung nach den für die Asylsuchenden festgelegten
-Bestimmungen zu beantragen.
+pflicht nach Artikel 7 Absatz 5 der Verordnung vom 27. Juni 199523 über die Krankenversicherung erloschen und dauert die Haft länger als zwei Monate, so hat der
+mit dem Vollzug der Weg- oder Ausweisung beauftragte Kanton bei einer Krankenkasse die Versicherungsdeckung nach den für die Asylsuchenden festgelegten Bestimmungen zu beantragen.
 3 Absatz 2 findet nicht Anwendung auf Personen, auf deren Asylgesuch nach den
-Artikeln 32–34 des Asylgesetzes nicht eingetreten wurde.21
+Artikeln 32–34 des Asylgesetzes nicht eingetreten wurde.24
 
-1a. Abschnitt:22 Ausreisekosten, Nothilfe- und Vollzugsentschädigung
+1a. Abschnitt:25 Ausreisekosten, Nothilfe- und Vollzugsentschädigung
 Art. 15a
 
 Ausreisekosten
 (Art. 14f Abs. 1)
 
 Die Ausreisekosten für Personen mit einem rechtskräftigen Nichteintretens- und
-Wegweisungsentscheid werden den Kantonen nach den Bestimmungen von Artikel 54–61 der Asylverordnung 2 vom 11. August 199923 über Finanzierungsfragen
+Wegweisungsentscheid werden den Kantonen nach den Bestimmungen von Artikel 54–61 der Asylverordnung 2 vom 11. August 199926 über Finanzierungsfragen
 (AsylV 2) vergütet.
 Art. 15b
 
@@ -419,24 +417,6 @@ die vorläufig aufgenommen wurden.
 2 Die Nothilfeentschädigung wird dem jeweiligen Zuweisungskanton (Art. 27 Abs. 1
 
 des Asylgesetzes) ausgerichtet.
-
-20
-21
-22
-23
-
-6
-
-SR 832.102
-Eingefügt durch Ziff. I der V vom 24. März 2004 (AS 2004 1649).
-Eingefügt durch Ziff. I der V vom 24. März 2004 (AS 2004 1649). Siehe auch die SchlB
-dieser Änd. am Ende dieses Erlasses.
-SR 142.312
-
-Vollzug der Weg- und Ausweisung von ausländischen Personen
-
-142.281
-
 3 Für Personen, die nach Artikel 27 Absatz 4 des Asylgesetzes keinem Kanton zuge-
 
 wiesen wurden, wird die Nothilfeentschädigung an den Kanton ausgerichtet, der für
@@ -447,12 +427,31 @@ der Regel in Form von Sachleistungen geleistete Nothilfe, die in zeitlicher und
 sachlicher Hinsicht für ein menschenwürdiges Dasein unerlässlich war.
 5 Die Nothilfeentschädigung beträgt beim Stand des Landesindexes der Konsumen-
 
-tenpreise von 104.3 Punkten (Indexstand: 31. Okt. 2004) 1800 Franken.24 Das Bundesamt passt sie jeweils Ende des Jahres für das folgende Kalenderjahr diesem Index
+tenpreise von 104.3 Punkten (Indexstand: 31. Okt. 2004) 1800 Franken.27 Das Bundesamt passt sie jeweils Ende des Jahres für das folgende Kalenderjahr diesem Index
 an.
-6 Die
+23
+24
+25
+26
+27
 
-Auszahlung der Nothilfeentschädigung erfolgt jährlich und rückwirkend
-gestützt auf die in Rechtskraft erwachsenen und im vergangenen Jahr in den elektronischen Datenbanken neu erfassten Nichteintretens- und Wegweisungsentscheide.
+6
+
+SR 832.102
+Eingefügt durch Ziff. I der V vom 24. März 2004 (AS 2004 1649).
+Eingefügt durch Ziff. I der V vom 24. März 2004 (AS 2004 1649). Siehe auch die SchlB
+dieser Änd. am Ende dieses Erlasses.
+SR 142.312
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Jan. 2005
+(AS 2006 927). Siehe auch die SchlB dieser Änd. am Ende dieses Erlasses.
+
+Vollzug der Weg- und Ausweisung von ausländischen Personen
+
+142.281
+
+6 Die Auszahlung der Nothilfeentschädigung erfolgt jährlich und rückwirkend ge-
+
+stützt auf die in Rechtskraft erwachsenen und im vergangenen Jahr in den elektronischen Datenbanken neu erfassten Nichteintretens- und Wegweisungsentscheide.
 Art. 15c
 
 Vollzugsentschädigung
@@ -484,12 +483,22 @@ Asylbereichs auswirkt.
 
 Datenerhebung. Die Kantone teilen dem Bundesamt die für die Durchführung des
 Monitoring notwendigen Daten mit, insbesondere im Bereich der Nothilfe und der
-polizeilichen Massnahmen inklusive der entsprechenden Personendaten im Einzelfall. Diese Daten werden vom Bundesamt in anonymisierter Form und ausschliess-
+polizeilichen Massnahmen inklusive der entsprechenden Personendaten im Einzelfall. Diese Daten werden vom Bundesamt in anonymisierter Form und ausschliesslich zur Erstellung des Monitoring-Berichts verwendet. Nach Erstellung des Monitoring-Berichts werden die Personendaten vernichtet.
+4 Das Monitoring ist auf drei Jahre befristet. Das Bundesamt entscheidet nach Anhö-
 
-24
+rung der Kantone über die Weiterführung.
+Art. 15e28
 
-Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Jan. 2005
-(AS 2006 927). Siehe auch die SchlB dieser Änd. am Ende dieses Erlasses.
+Datenerhebung im Bereich der Zwangsmassnahmen
+(Art. 3a, 13a, 13b, 13g und 13i)
+
+Die zuständigen kantonalen Ausländerbehörden übermitteln dem Bundesamt folgende Daten über die Anordnung der Haft nach den Artikeln 3a, 13a, 13b, 13g
+und 13i ANAG im Asyl- und Ausländerbereich:
+
+28
+
+Eingefügt durch Ziff. I 2 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
+KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
 
 7
 
@@ -497,10 +506,25 @@ Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Jan. 2005
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-lich zur Erstellung des Monitoring-Berichts verwendet. Nach Erstellung des Monitoring-Berichts werden die Personendaten vernichtet.
-4 Das Monitoring ist auf drei Jahre befristet. Das Bundesamt entscheidet nach Anhö-
+a.
 
-rung der Kantone über die Weiterführung.
+Anzahl der Haftanordnungen und die Dauer der Haft im Einzelfall;
+
+b.
+
+Anzahl der Rückführungen;
+
+c.
+
+Anzahl der Haftentlassungen;
+
+d.
+
+Nationalität der inhaftierten Personen;
+
+e.
+
+Geschlecht und Alter der inhaftierten Personen.
 
 2. Abschnitt: Vorläufige Aufnahme
 Art. 16
@@ -516,7 +540,7 @@ Antrag auf vorläufige Aufnahme
 1 Hat das Bundesamt über Asyl und Wegweisung befunden, so können die zuständi-
 
 gen Behörden eine vorläufige Aufnahme nur beantragen, wenn der Vollzug der
-Wegweisung unmöglich ist. Vorbehalten bleibt Artikel 33 Absatz 7 der Asylverordnung 1 vom 11. August 199925 (AsylV 1).
+Wegweisung unmöglich ist. Vorbehalten bleibt Artikel 33 Absatz 7 der Asylverordnung 1 vom 11. August 199929 (AsylV 1).
 2 Ein Kanton kann eine vorläufige Aufnahme nur beantragen, sofern er rechtzeitig
 
 alle notwendigen Massnahmen für den Vollzug der Wegweisung getroffen hat. Kann
@@ -545,10 +569,9 @@ Reisedokumente sowie die allenfalls in ihrem Besitz befindlichen ausländischen
 Ausweispapiere beim Bundesamt hinterlegen.
 2 Die kantonalen Behörden stellen der ausländischen Person entsprechend der vom
 
-Bundesamt getroffenen Verfügung einen auf höchstens ein Jahr befristeten und verlängerbaren Ausländerausweis F aus. Dieser gilt gegenüber allen eidgenössischen
-und kantonalen Behörden als Ausweispapier. Er berechtigt nicht zum Grenzübertritt.
+Bundesamt getroffenen Verfügung einen auf höchstens ein Jahr befristeten und ver-
 
-25
+29
 
 8
 
@@ -558,6 +581,8 @@ Vollzug der Weg- und Ausweisung von ausländischen Personen
 
 142.281
 
+längerbaren Ausländerausweis F aus. Dieser gilt gegenüber allen eidgenössischen
+und kantonalen Behörden als Ausweispapier. Er berechtigt nicht zum Grenzübertritt.
 3 Im Ausweis F werden der Aufenthaltsort und gegebenenfalls die Bewilligung für
 
 eine Erwerbstätigkeit eingetragen. Änderungen dieser Eintragungen werden von den
@@ -573,7 +598,7 @@ Art. 21
 
 Verteilung auf die Kantone
 
-Die Verteilung auf die Kantone und der Kantonswechsel von vorläufig aufgenommenen Personen richten sich nach den Artikeln 21 und 22 der AsylV 126.
+Die Verteilung auf die Kantone und der Kantonswechsel von vorläufig aufgenommenen Personen richten sich nach den Artikeln 21 und 22 der AsylV 130.
 Art. 22
 
 Rückerstattungs- und Sicherheitsleistungspflicht
@@ -581,7 +606,7 @@ Rückerstattungs- und Sicherheitsleistungspflicht
 1 Für den Vollzug der Rückerstattungs- und Sicherheitsleistungspflicht nach Artikel
 
 14c Absatz 6 ANAG finden die auf Asylsuchende anwendbaren Bestimmungen des
-2. Titels 2. Kapitel der AsylV 227 sinngemäss Anwendung. Davon ausgenommen ist
+2. Titels 2. Kapitel der AsylV 231 sinngemäss Anwendung. Davon ausgenommen ist
 Artikel 9 Absatz 3 Buchstabe d der AsylV 2. Vorbehalten bleiben die besonderen
 Bestimmungen dieser Verordnung über die Festsetzung der rückerstattungspflichtigen Kosten und des Befreiungsverfahrens.
 2 Der für das Befreiungsverfahren nach Artikel 15 Absatz 2 der AsylV 2 massge-
@@ -596,13 +621,13 @@ Rückerstattungspflichtige Kosten
 
 Die rückerstattungspflichtigen Kosten setzen sich zusammen aus:
 
-26
-27
-28
+30
+31
+32
 
 a.
 
-den bei der Zwischenabrechnung nach Artikel 16 Absatz 1 AsylV 228 ungedeckt gebliebenen Kosten; und
+den bei der Zwischenabrechnung nach Artikel 16 Absatz 1 AsylV 232 ungedeckt gebliebenen Kosten; und
 
 b.
 
@@ -610,8 +635,6 @@ einer Pauschale an die übrigen Fürsorgekosten von 40 Franken pro Tag und
 Person. Dabei geht das Bundesamt namentlich von der Vermutung aus, dass
 Personen während der Zeit ohne Arbeitsverhältnis vollumfänglich unterstützt worden sind. Das Bundesamt überprüft diese Vermutung, wenn die
 Person nachweist, dass die Bedürftigkeit während der erwerbslosen Zeit
-nicht oder nicht vollumfänglich bestanden hat oder Eigen- beziehungsweise
-Drittleistungen erbracht wurden.
 
 SR 142.311
 SR 142.312
@@ -620,14 +643,28 @@ SR 142.312
 9
 
 142.281
-Art. 24
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-Bewilligung zur Familienvereinigung
+nicht oder nicht vollumfänglich bestanden hat oder Eigen- beziehungsweise
+Drittleistungen erbracht wurden.
+Art. 2433
 
-Die Familienvereinigung kann bewilligt werden, wenn die kantonale Fremdenpolizeibehörde bereit ist, der ausländischen Person eine Aufenthaltsbewilligung zu
-erteilen. Es gelten die Voraussetzungen nach den Artikeln 38 und 39 der Verordnung vom 6. Oktober 198629 über die Begrenzung der Zahl der Ausländer.
+Einbezug in die vorläufige Aufnahme
+(Art. 14c Abs. 3bis)
+
+1 Gesuche um Einbezug in die vorläufige Aufnahme sind bei der zuständigen kanto-
+
+nalen Ausländerbehörde einzureichen.
+2 Die kantonale Ausländerbehörde leitet das Gesuch mit ihrer Stellungnahme an das
+
+Bundesamt weiter. Die Stellungnahme führt aus, ob die gesetzlichen Voraussetzungen gegeben sind.
+3 Für Familienangehörige und eingetragene Partnerinnen und Partner von vorläufig
+
+aufgenommenen Flüchtlingen gilt Artikel 37 der Asylverordnung 1 vom 11. August
+199934 sinngemäss.
+4 Die Absätze 1 und 2 gelten für die eingetragenen Partnerschaften sinngemäss.
+
 Art. 25
 
 Verlängerung der vorläufigen Aufnahme
@@ -639,7 +676,22 @@ Verlängerung vorlegen.
 2 Ist die zuständige Behörde des Aufenthaltskantons nicht bereit, die vorläufige Auf-
 
 nahme zu verlängern, so beantragt sie beim Bundesamt deren Aufhebung.
+
+33
+
+34
+
+10
+
+Fassung gemäss Ziff. I 2 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
+KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
+SR 142.311
+
+Vollzug der Weg- und Ausweisung von ausländischen Personen
+
 Art. 26
+
+142.281
 
 Aufhebung der vorläufigen Aufnahme
 
@@ -647,7 +699,7 @@ Aufhebung der vorläufigen Aufnahme
 
 auf Antrag der Behörde, welche die vorläufige Aufnahme beantragt hat, so hört es
 diese vorher an. Es setzt eine angemessene Ausreisefrist an, sofern nicht der sofortige Vollzug der Weg- oder Ausweisung angeordnet wird. Das Verfahren richtet sich
-nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 196830 und dem Bundesrechtspflegegesetz vom 16. Dezember 194331.
+nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 196835 und dem Bundesrechtspflegegesetz vom 16. Dezember 194336.
 2 Die zuständige Behörde des Aufenthaltskantons weist das Bundesamt jederzeit auf
 
 Umstände hin, die geeignet sind, die Aufhebung der vorläufigen Aufnahme herbeizuführen.
@@ -657,7 +709,7 @@ Art. 27
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 25. November 198732 über die vorläufige Aufnahme von
+Die Verordnung vom 25. November 198737 über die vorläufige Aufnahme von
 Ausländern wird aufgehoben.
 Art. 28
 
@@ -667,29 +719,48 @@ Für jugoslawische Staatsangehörige mit letztem Wohnsitz im Kosovo, deren grupp
 worden ist, und die zu diesem Zeitpunkt von der zuständigen kantonalen Behörde
 noch keine Ausreisefrist angesetzt erhalten haben, setzt nach Artikel 26 dieser Verordnung das Bundesamt die Ausreisefrist fest.
 
-29
-30
-31
-32
+35
+36
 
-10
+37
 
-SR 823.21
 SR 172.021
-SR 173.110
-[AS 1987 1669, 1990 1579, 1991 1165, 1995 5041]
+[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
+767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
+1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
+Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665
+Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5,
+1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093
+Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2,
+1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang
+Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2
+505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029
+Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1,
+2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1,
+2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006
+1205 Art. 131 Abs. 1]. Siehe heute das Bundesgerichtsgesetz vom 17. Juni 2005
+(SR 173.110).
+[AS 1987 1669, 1990 1579, 1991 1165, 1995 5041].
 
-Vollzug der Weg- und Ausweisung von ausländischen Personen
-
-Art. 29
+11
 
 142.281
+Art. 28a38
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
+Übergangsbestimmung zur Änderung vom 16. Dezember 2005
+
+Personen, die im Zeitpunkt des Inkrafttretens dieser Verordnungsänderung bereits
+seit drei oder mehr Jahren vorläufig aufgenommen sind, können sofort ein Gesuch
+um Einbezug der Familienangehörigen in die vorläufige Aufnahme stellen.
+Art. 29
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1999 in Kraft.
 
-Schlussbestimmungen zur Änderung vom 24. März 200433
+Schlussbestimmungen zur Änderung vom 24. März 200439
 1 Die Nothilfeentschädigung (Art. 15b) und die Vollzugsentschädigung (Art. 15c)
 werden erstmals für das Jahr 2005 angepasst.
 2 Der Bund richtet den Kantonen für Personen, deren Nichteintretensentscheid nach
@@ -699,25 +770,23 @@ Asylgesetzes vor Inkrafttreten dieser Verordnung rechtskräftig wurde, Vollzugse
 ausgerichtet für Personen, für die der Bund den Kantonen im Rahmen der Vollzugsunterstützung nach Artikel 22a ANAG die Abgeltung der Sozialhilfekosten nach
 Artikel 88 Absatz 1 Buchstabe a des Asylgesetzes zugesichert hat.
 
-Schlussbestimmungen zur Änderung vom 1. März 200634
-1 Das Bundesamt erstattet den Kantonen rückwirkend für das Jahr 2005 die Differenz zwischen der Nothilfeentschädigung nach Artikel 15b Absatz 5 und der Nothilfeentschädigung nach Artikel 15b Absatz 5 in der Fassung vom 24. März 200435.
+Schlussbestimmungen zur Änderung vom 1. März 200640
+1 Das Bundesamt erstattet den Kantonen rückwirkend für das Jahr 2005 die Differenz zwischen der Nothilfeentschädigung nach Artikel 15b Absatz 5 und der Nothilfeentschädigung nach Artikel 15b Absatz 5 in der Fassung vom 24. März 200441.
 Die Auszahlung erfolgt im 2. Quartal 2006.
 2 Die Nothilfeentschädigung nach Artikel 15b Absatz 5 wird erstmals für das Jahr
 
 2007 an die Teuerung angepasst.
 
-33
-34
-35
+38
 
-AS 2004 1649
-AS 2006 927
-AS 2004 1649
-
-11
-
-142.281
+39
+40
+41
 
 12
 
-Bürgerrecht. Niederlassung. Aufenthalt
+Eingefügt durch Ziff. I 2 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
+KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
+AS 2004 1649
+AS 2006 927
+AS 2004 1649

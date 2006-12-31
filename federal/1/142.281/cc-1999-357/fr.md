@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Ordonnance du 11 août 1999 sur l'exécution du renvoi et de l'expulsion d'étrangers (OERE)"
 short: "OERE"
 lang: "fr"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20060401-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’exécution du renvoi et de l’expulsion d’étrangers
 (OERE)
-du 11 août 1999 (Etat le 28 mars 2006)
+du 11 août 1999 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 14f, 22a et 25, al. 1, de la loi fédérale du 26 mars 1931 sur le séjour
@@ -88,63 +88,54 @@ de renvoi ou d’expulsion.
 2 A cet effet, il peut notamment mener des entretiens, présenter l’intéressé à la
 
 représentation de son pays d’origine et effectuer des analyses linguistiques ou textuelles. Il communique le résultat de ses investigations au canton.
-Art. 4
+Art. 410
 
-Prise de contact avec les autorités de l’Etat d’origine
-ou de provenance
+Obtention des documents de voyage
+(art. 97, al. 2, LAsi)
 
-1 Les données personnelles relatives à des requérants d’asile, des personnes à proté-
+1 La qualité de réfugié est considérée comme non reconnue lorsque la demande
 
-ger ou des réfugiés reconnus ne peuvent, en vertu de l’art. 97, al. 2 et 3, LAsi, être
-communiquées aux autorités de l’Etat d’origine ou de provenance que:
-a.
+d’asile a été rejetée ou lorsqu’une décision de non-entrée en matière a été prononcée.
+2 Les démarches en vue d’obtenir les documents de voyage nécessaires à l’exécution
 
-lorsque la qualité de réfugié n’a pas été reconnue ou a été révoquée et que la
-personne concernée n’a pas été admise provisoirement en raison du caractère
-illicite de l’exécution de son renvoi;
+du renvoi peuvent être engagées même en cas de recours à des voies ou à des
+moyens de droit.
+Art. 4a11
 
-b.
+Conventions avec des autorités étrangères
+(art. 48a LOGA)
 
-lorsqu’une demande en restitution de l’effet suspensif d’un recours, retiré
-par l’office fédéral, a été rejetée par la Commission suisse de recours en matière d’asile (commission de recours);
-
-c.
-
-lorsque l’exécution immédiate du renvoi a été ordonnée par l’office fédéral
-et que le retrait simultané de l’effet suspensif d’un éventuel recours n’a pas
-été contesté devant la commission de recours dans les 24 heures suivant la
-notification de la décision; si une demande en restitution de l’effet suspensif
-est accordée, d’autres prises de contact avec les autorités de l’Etat d’origine
-ou de provenance sont suspendues.
-
-2 Si une voie de droit extraordinaire ou un moyen de recours ont été utilisés en ce qui
-
-concerne la qualité de réfugié et que l’autorité compétente ne suspend pas
-l’exécution du renvoi, les contacts déjà engagés avec les autorités de l’Etat d’origine
-ou de provenance peuvent être poursuivis.
+Jusqu’à la conclusion d’un accord de réadmission au sens de l’art. 25b, al. 1bis, 1ter
+et 1quater, LSEE, le Département fédéral de justice et police peut,12 en accord avec le
+Département fédéral des affaires étrangères (DFAE), conclure avec des autorités
+étrangères des conventions réglant les questions organisationnelles relatives au
+retour des étrangers dans leur pays d’origine, à l’aide au retour et à la réintégration.
 
 9
+10
+
+11
+12
 
 2
 
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
 (RO 2006 927).
+Nouvelle teneur selon le ch. I 2 de l’O du 8 nov. 2006 sur la modification d’ordonnances
+liée à l’entrée en vigueur partielle des modifications du 16 déc. 2005 de la loi sur l’asile,
+de la LF sur l’assurance-maladie et de la LF sur l’assurance-vieillesse et survivants,
+en vigueur depuis le 1er janv. 2007 (RO 2006 4739).
+Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 927).
+Nouvelle teneur du début de phrase selon le ch. I 2 de l’O du 8 nov. 2006 sur la modification d’ordonnances liée à l’entrée en vigueur partielle des modifications du 16 déc. 2005
+de la loi sur l’asile, de la LF sur l’assurance-maladie et de la LF sur l’assurance-vieillesse
+et survivants, en vigueur depuis le 1er janv. 2007 (RO 2006 4739).
 
 Exécution du renvoi et de l'expulsion des étrangers
 
-Art. 4a10
+Art. 513
 
 142.281
-
-Conventions avec des autorités étrangères
-(art. 48a LOGA)
-
-Jusqu’à la conclusion d’un accord de réadmission au sens de l’art. 25b, al. 1, LSEE,
-le Département fédéral de justice et police peut, en accord avec le Département
-fédéral des affaires étrangères (DFAE), conclure avec des autorités étrangères des
-conventions réglant les questions organisationnelles relatives au retour des étrangers
-dans leur pays d’origine, à l’aide au retour et à la réintégration.
-Art. 511
 
 Organisation des départs
 (art. 22a, let. b)
@@ -160,7 +151,7 @@ réserver les billets et de fixer les itinéraires.
 
 des vols internationaux à destination des Etats d’origine ou de provenance des étrangers frappés d’une décision de renvoi ou d’expulsion. Il assure, en même temps, la
 coordination entre les cantons concernés.
-Art. 612
+Art. 614
 
 Collaboration avec le DFAE
 (art. 22a, let. c)
@@ -184,7 +175,7 @@ la sécurité des escortes officielles.
 
 d’origine ou de provenance des étrangers frappés d’une décision de renvoi ou
 d’expulsion, ou encore auprès des représentations diplomatiques ou consulaires.
-Art. 713
+Art. 715
 
 Documentation sur l’exécution des renvois et perfectionnement
 
@@ -192,13 +183,18 @@ Documentation sur l’exécution des renvois et perfectionnement
 
 paux Etats d’origine ou de provenance. Cette documentation comprend toutes les
 informations requises pour l’exécution des renvois ou des expulsions, notamment
-10
-11
-12
-13
+des renseignements sur l’obtention des documents de voyage, l’organisation des
+voyages et la sécurité.
+2 L’office fédéral entretient avec les autorités cantonales compétentes un échange
 
-Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
-(RO 2006 927).
+d’informations permanent sur les questions relevant de l’exécution des renvois et des
+expulsions et organise notamment des cours de perfectionnement et des séances
+d’information.
+
+13
+14
+15
+
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
 (RO 2006 927).
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
@@ -209,17 +205,9 @@ Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1
 3
 
 142.281
+Art. 816
 
 Droit de cité. Etablissement. Séjour
-
-des renseignements sur l’obtention des documents de voyage, l’organisation des
-voyages et la sécurité.
-2 L’office fédéral entretient avec les autorités cantonales compétentes un échange
-
-d’informations permanent sur les questions relevant de l’exécution des renvois et des
-expulsions et organise notamment des cours de perfectionnement et des séances
-d’information.
-Art. 814
 
 Entraide administrative des cantons
 
@@ -255,35 +243,28 @@ les cantons ne fournissent pas l’entraide administrative requise;
 
 c.
 
-les autorités n’ont pas connaissance du séjour de l’étranger.15
+les autorités n’ont pas connaissance du séjour de l’étranger.17
 
 2 Un renvoi ou une expulsion ne peuvent techniquement pas être exécutés, en parti-
 
 culier lorsqu’il n’est pas possible d’obtenir les documents de voyage ou d’organiser
 le départ, alors que la personne tenue de partir a collaboré conformément à ses obligations.
-
-14
-15
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
-(RO 2006 927).
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
-(RO 2006 927).
-
-Exécution du renvoi et de l'expulsion des étrangers
-
 Art. 11
-
-142.281
 
 Service dans les aéroports
 
 1 L’office fédéral gère un service aéroportuaire auquel sont attribuées notamment les
 
-tâches suivantes:16
-a.17 la coordination de l’escorte de sécurité en cas d’exécution forcée d’une décision de renvoi ou d’expulsion par voie aérienne;
+tâches suivantes:18
+a.19 la coordination de l’escorte de sécurité en cas d’exécution forcée d’une décision de renvoi ou d’expulsion par voie aérienne;
+
+16
+17
+18
+19
+
+4
+
 b.
 
 la réservation centrale des billets d’avion (ticketing) et l’établissement des
@@ -293,13 +274,23 @@ c.
 
 le versement de contributions à titre individuel et la remise de médicaments
 dans le cadre de l’aide au retour, ainsi que d’un viatique.
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 927).
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 927).
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001 (RO 2001 1748).
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001 (RO 2001 1748).
+
+Exécution du renvoi et de l'expulsion des étrangers
+
+142.281
 
 2 L’office fédéral peut conclure des accords administratifs spéciaux avec les autori-
 
 tés de police compétentes des aéroports de Zurich-Kloten et Genève-Cointrin. Les
 prestations de service dispensées par la police aéroportuaire sur mandat de l’office
-fédéral font l’objet d’un décompte remis directement à celui-ci.18
-Art. 1219
+fédéral font l’objet d’un décompte remis directement à celui-ci.20
+Art. 1221
 
 Traitement des données
 
@@ -361,23 +352,7 @@ au viatique et à l’aide au retour.
 3 Les collaborateurs de l’office fédéral chargés de l’exécution des renvois ou des
 
 expulsions ont accès à ces données.
-16
-17
-18
-19
-
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001 (RO 2001 1748).
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001 (RO 2001 1748).
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
-(RO 2006 927).
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001 (RO 2001 1748).
-
-5
-
-142.281
 Art. 13
-
-Droit de cité. Etablissement. Séjour
 
 Remboursement des frais par les cantons
 
@@ -391,6 +366,20 @@ Indemnisation des frais
 
 compétents pour traiter des demandes de réadmission en vertu d’accords bilatéraux
 relatifs à la réadmission de personnes en situation irrégulière.
+
+20
+21
+
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 927).
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001 (RO 2001 1748).
+
+5
+
+142.281
+
+Droit de cité. Etablissement. Séjour
+
 2 La contribution fédérale est forfaitaire. L’office fédéral fixe, dans le cadre d’un
 
 mandat de prestations, le montant de l’indemnité forfaitaire sur la base des dépenses
@@ -400,35 +389,36 @@ Art. 15
 
 Participation aux frais de détention
 
-1 Pour les personnes en détention en phase préparatoire ou en vue du refoulement
+1 Pour les personnes mentionnées à l’art. 14e, al. 2, LSEE, l’office fédéral verse un
 
-mentionnées à l’art. 14e, al. 2, LSEE, un montant forfaitaire de 130 francs par jour
-est versé à partir d’une durée de détention de douze heures.
+montant forfaitaire de 130 francs par jour à partir d’une durée de détention de douze
+heures:
+a.
+
+en cas de détention en phase préparatoire et de détention en vue de
+l’exécution du renvoi selon les art. 13a et 13b;
+
+b.
+
+en vue de l’exécution d’une injonction de quitter la Suisse selon l’art. 13g;
+
+c.
+
+en cas de détention en vue de l’exécution du renvoi ordonnée pour noncollaboration à l’obtention des documents de voyage selon l’art. 13i.22
+
 2 L’office fédéral rembourse les frais des soins médicaux durant les trois premiers
 
 mois de la détention, pour autant que les soins soient absolument nécessaires et que
 les frais ne doivent pas être pris en charge par des tiers. Si, en vertu de l’art. 7, al. 5,
-de l’ordonnance du 27 juin 1995 sur l’assurance-maladie20, l’obligation de s’assurer
+de l’ordonnance du 27 juin 1995 sur l’assurance-maladie23, l’obligation de s’assurer
 a pris fin et si la détention dure plus de deux mois, le canton en charge de
 l’exécution du renvoi ou de l’expulsion doit requérir auprès d’une caisse-maladie
 une couverture conformément aux dispositions applicables aux requérants d’asile.
 3 L’al. 2 ne s’applique pas aux personnes dont la demande d’asile a fait l’objet d’une
 
-décision de non-entrée en matière en vertu des art. 32 à 34 LAsi.21
+décision de non-entrée en matière en vertu des art. 32 à 34 LAsi.24
 
-20
-21
-
-6
-
-RS 832.102
-Introduit par le ch. I de l’O du 24 mars 2004 (RO 2004 1649).
-
-Exécution du renvoi et de l'expulsion des étrangers
-
-142.281
-
-Section 1a22
+Section 1a25
 Frais de départ et indemnités au titre de l’aide d’urgence et
 de l’exécution du renvoi
 Art. 15a
@@ -437,10 +427,33 @@ Frais de départ
 (art. 14f, al. 1)
 
 Conformément aux art. 54 à 61 de l’ordonnance 2 du 11 août 1999 sur l’asile
-(OA 2)23, les cantons sont remboursés des frais de départ des personnes frappées
+(OA 2)26, les cantons sont remboursés des frais de départ des personnes frappées
 d’une décision de non-entrée en matière et d’une décision de renvoi passées en
 force.
+22
+
+23
+24
+25
+26
+
+6
+
+Nouvelle teneur selon le ch. I 2 de l’O du 8 nov. 2006 sur la modification d’ordonnances
+liée à l’entrée en vigueur partielle des modifications du 16 déc. 2005 de la loi sur l’asile,
+de la LF sur l’assurance-maladie et de la LF sur l’assurance-vieillesse et survivants,
+en vigueur depuis le 1er janv. 2007 (RO 2006 4739).
+RS 832.102
+Introduit par le ch. I de l’O du 24 mars 2004 (RO 2004 1649).
+Introduite par le ch. I de l’O du 24 mars 2004 (RO 2004 1649). Voir aussi les disp. fin. de
+cette modification, à la fin du présent texte.
+RS 142.312
+
+Exécution du renvoi et de l'expulsion des étrangers
+
 Art. 15b
+
+142.281
 
 Indemnité au titre de l’aide d’urgence
 (art. 14f , al. 2)
@@ -463,7 +476,7 @@ de vue temporel et matériel, sont indispensables pour mener une existence confo
 5 Pour
 
 un indice suisse des prix à la consommation de 104,3 points (état au
-31 oct. 2004), l’indemnité au titre de l’aide d’urgence s’élève à 1800 francs.24 A la
+31 oct. 2004), l’indemnité au titre de l’aide d’urgence s’élève à 1800 francs.27 A la
 fin de chaque année, l’office fédéral en adapte le montant en fonction de cet indice
 pour l’année civile suivante.
 
@@ -472,23 +485,7 @@ pour l’année civile suivante.
 ment sur la base du nombre des décisions de non-entrée en matière et des décisions
 de renvoi passées en force et saisies dans les banques de données électroniques au
 cours de l’année précédente.
-
-22
-23
-24
-
-Introduite par le ch. I de l’O du 24 mars 2004 (RO 2004 1649). Voir aussi les disp. fin. de
-cette modification, à la fin du présent texte.
-RS 142.312
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er janv. 2005
-(RO 2006 927). Voir aussi les disp. fin. de cette modification, à la fin du présen texte
-
-7
-
-142.281
 Art. 15c
-
-Droit de cité. Etablissement. Séjour
 
 Indemnité au titre de l’exécution du renvoi
 (art. 14f , al. 2)
@@ -504,7 +501,18 @@ l’exécution du renvoi.
 2003), l’indemnité au titre de l’exécution du renvoi s’élève à 1000 francs. A la fin de
 chaque année, l’office fédéral en adapte le montant en fonction de cet indice pour
 l’année civile suivante.
+
+27
+
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er janv. 2005
+(RO 2006 927). Voir aussi les disp. fin. de cette modification, à la fin du présen texte
+
+7
+
+142.281
 Art. 15d
+
+Droit de cité. Etablissement. Séjour
 
 Monitoring
 (art. 14f, al. 3)
@@ -524,6 +532,33 @@ monitoring. Une fois ledit rapport rédigé, les données personnelles sont dét
 
 ci, l’office fédéral décide, après entente avec les cantons, de l’opportunité de son
 maintien.
+Art. 15e28
+
+Collecte de données en matière de mesures de contrainte
+(art. 3a, 13a, 13b, 13g et 13i)
+
+Les autorités cantonales compétentes en matière d’étrangers transmettent à l’office
+fédéral les données ci-après concernant les détentions selon les art. 3a, 13a, 13b, 13g
+et 13i LSEE dans le domaine de l’asile et des étrangers:
+a.
+
+le nombre de détentions ordonnées et la durée de la détention au cas par cas;
+
+b.
+
+le nombre de rapatriements;
+
+c.
+
+le nombre de mises en liberté;
+
+d.
+
+la nationalité des personnes détenues;
+
+e.
+
+le sexe et l’âge des personnes détenues.
 
 Section 2
 
@@ -536,7 +571,14 @@ Compétence
 L’office fédéral décide de l’admission provisoire; il exécute lui-même sa décision,
 pour autant que la LSEE n’en attribue pas la compétence aux cantons.
 
+28
+
 8
+
+Introduit par le ch. I 2 de l’O du 8 nov. 2006 sur la modification d’ordonnances liée à
+l’entrée en vigueur partielle des modifications du 16 déc. 2005 de la loi sur l’asile, de la
+LF sur l’assurance-maladie et de la LF sur l’assurance-vieillesse et survivants,
+en vigueur depuis le 1er janv. 2007 (RO 2006 4739).
 
 Exécution du renvoi et de l'expulsion des étrangers
 
@@ -550,7 +592,7 @@ Demande d’admission provisoire
 
 pétentes ne peuvent demander une admission provisoire que si l’exécution du renvoi
 est impossible. Demeure réservé l’art. 33, al. 7, de l’ordonnance 1 du 11 août 1999
-sur l’asile25.
+sur l’asile29.
 2 Un canton ne peut demander l’admission provisoire que s’il a entrepris, à temps,
 
 toutes les démarches nécessaires à l’exécution du renvoi. Si le manque de coopération de l’intéressé fait échec à l’exécution du renvoi, il n’est, en règle générale, pas
@@ -592,7 +634,7 @@ de ce document.
 ou non ou lorsque ses conditions de résidence sont réglementées par la police des
 étrangers.
 
-25
+29
 
 RS 142.311
 
@@ -608,12 +650,12 @@ Répartition entre les cantons
 Sont applicables, pour la répartition entre les cantons des personnes admises à titre
 provisoire et pour les changements de canton de cette catégorie de personnes, les
 dispositions prévues aux art. 21 et 22 de l’ordonnance 1 du 11 août 1999 sur
-l’asile26.
+l’asile30.
 Art. 22
 
 Obligation de fournir des sûretés et de rembourser les frais
 
-1 Les dispositions du tit. 2, chap. 2, OA 227, applicables aux requérants d’asile,
+1 Les dispositions du tit. 2, chap. 2, OA 231, applicables aux requérants d’asile,
 
 s’appliquent par analogie lorsque doit être remplie l’obligation de fournir des sûretés
 et de rembourser les frais conformément à l’art. 14c, al. 6, LSEE. L’art. 9, al. 3,
@@ -633,7 +675,7 @@ Frais devant être remboursés
 Les frais devant être remboursés comprennent:
 a.
 
-les frais restés non couverts lors de l’établissement du décompte intermédiaire aux termes de l’art. 16, al. 1, de l’OA 228; et
+les frais restés non couverts lors de l’établissement du décompte intermédiaire aux termes de l’art. 16, al. 1, de l’OA 232; et
 
 b.
 
@@ -642,31 +684,47 @@ d’assistance. L’office fédéral se fonde notamment sur la présomption que
 des personnes ont été entièrement à la charge de l’assistance pendant la période au cours de laquelle elles étaient sans emploi. Il réexamine cette présomption lorsque l’intéressé prouve qu’il n’était pas ou pas totalement indigent pendant sa période d’inactivité ou encore que des prestations propres ou
 des prestations de tiers ont été fournies.
 
-Art. 24
+Art. 2433
 
-Autorisation du regroupement familial
+Inclusion dans l’admission provisoire
+(art. 14c, al. 3bis)
 
-Le regroupement familial peut être autorisé si la police cantonale des étrangers est
-disposée à délivrer à l’étranger une autorisation de séjour. Les conditions prévues
-aux art. 38 et 39 de l’ordonnance du 6 octobre 1986 limitant le nombre des étrangers29 s’appliquent en l’espèce.
+1 Les demandes d’inclusion dans l’admission provisoire sont à déposer auprès de
 
-26
-27
-28
-29
+l’autorité cantonale compétente en matière d’étrangers.
+
+30
+31
+32
+33
 
 10
 
 RS 142.311
 RS 142.312
 RS 142.312
-RS 823.21
+Nouvelle teneur selon le ch. I 2 de l’O du 8 nov. 2006 sur la modification d’ordonnances
+liée à l’entrée en vigueur partielle des modifications du 16 déc. 2005 de la loi sur l’asile,
+de la LF sur l’assurance-maladie et de la LF sur l’assurance-vieillesse et survivants,
+en vigueur depuis le 1er janv. 2007 (RO 2006 4739).
 
 Exécution du renvoi et de l'expulsion des étrangers
 
-Art. 25
-
 142.281
+
+2 L’autorité
+
+cantonale compétente en matière d’étrangers transmet la demande,
+assortie de son avis, à l’office fédéral. Dans l’avis, il est précisé si les conditions
+légales sont remplies.
+
+3 Pour les membres de la famille et les partenaires enregistrés de réfugiés admis à
+
+titre provisoire, l’art. 37 de l’ordonnance 1 du 11 août 1999 sur l’asile34 s’applique
+par analogie.
+4 Les al. 1 et 2 s’appliquent par analogie aux partenaires enregistrés.
+
+Art. 25
 
 Prolongation de l’admission provisoire
 
@@ -689,10 +747,36 @@ sa décision suite à une requête de l’autorité ayant demandé l’admission
 consulte préalablement cette autorité. Il fixe un délai de départ approprié, pour
 autant que l’exécution immédiate du renvoi ou de l’expulsion ne soit pas ordonnée.
 La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure
-administrative30 et la loi fédérale d’organisation judiciaire du 16 décembre 194331.
+administrative35 et la loi fédérale d’organisation judiciaire du 16 décembre 194336.
 2 L’autorité compétente du canton de séjour signale, en tout temps, à l’office fédéral
 
 les éléments susceptibles d’entraîner la levée de l’admission provisoire.
+
+34
+35
+36
+
+RS 142.311
+RS 172.021
+[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
+1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
+1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
+art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
+ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
+1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
+art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice
+ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2,
+2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4
+894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988
+annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
+2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003
+ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la loi du 17 juin 2005 sur le Tribunal fédéral (RS 173.110).
+
+11
+
+142.281
+
+Droit de cité. Etablissement. Séjour
 
 Section 3
 
@@ -702,7 +786,7 @@ Art. 27
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 25 novembre 1987 sur l’admission provisoire des étrangers32 est
+L’ordonnance du 25 novembre 1987 sur l’admission provisoire des étrangers37 est
 abrogée.
 Art. 28
 
@@ -713,27 +797,21 @@ départ des ressortissants yougoslaves domiciliés en dernier lieu au Kosovo, do
 l’admission collective provisoire est déjà levée au moment de l’entrée en vigueur de
 la présente ordonnance et auxquels les autorités cantonales compétentes n’ont pas
 encore imparti de délai de départ.
+Art. 28a38
+
+Disposition transitoire liée à la modification du 16 décembre 2005
+
+Les personnes admises à titre provisoire depuis trois ans ou plus au moment de
+l’entrée en vigueur de la présente modification d’ordonnance peuvent former sans
+délai une demande d’inclusion des membres de leur famille dans le statut d’étrangers
+admis à titre provisoire.
 Art. 29
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1999.
 
-30
-31
-32
-
-RS 172.021
-RS 173.110
-[RO 1987 1669, 1990 1579, 1991 1165, 1995 5041]
-
-11
-
-142.281
-
-Droit de cité. Etablissement. Séjour
-
-Dispositions finales de la modification du 24 mars 200433
+Dispositions finales de la modification du 24 mars 200439
 1 L’indemnité au titre de l’aide d’urgence (art. 15b) et l’indemnité au titre de l’exé-
 
 cution du renvoi (art. 15c) feront l’objet d’une première adaptation en 2005.
@@ -747,22 +825,44 @@ l’exécution du renvoi de personnes pour lesquelles la Confédération s’est
 dans le cadre du soutien à l’exécution du renvoi au sens de l’art. 22a LSEE, à rembourser aux cantons les frais d’assistance conformément à l’art. 88, al. 1, let. a,
 LAsi.
 
-Dispositions finales de la modification du 1er mars 200634
+37
+38
+
+39
+
+12
+
+[RO 1987 1669, 1990 1579, 1991 1165, 1995 5041]
+Introduit par le ch. I 2 de l’O du 8 nov. 2006 sur la modification d’ordonnances liée à
+l’entrée en vigueur partielle des modifications du 16 déc. 2005 de la loi sur l’asile, de la
+LF sur l’assurance-maladie et de la LF sur l’assurance-vieillesse et survivants,
+en vigueur depuis le 1er janv. 2007 (RO 2006 4739).
+RO 2004 1649
+
+Exécution du renvoi et de l'expulsion des étrangers
+
+142.281
+
+Dispositions finales de la modification du 1er mars 200640
 1 L’office fédéral verse aux cantons, rétroactivement pour 2005, la différence entre
 
 l’indemnité au titre de l’aide d’urgence au sens de l’art. 15b, al. 5, et l’indemnité au
-sens de l’art. 15b, al. 5, dans sa version du 24 mars 200435. Le versement aura lieu
+sens de l’art. 15b, al. 5, dans sa version du 24 mars 200441. Le versement aura lieu
 au cours du 2e trimestre 2006.
 2 L’indemnité au titre de l’aide d’urgence au sens de l’art. 15b, al. 5, sera adaptée au
 
 renchérissement pour la première fois en 2007.
 
-33
-34
-35
+40
+41
 
-12
-
-RO 2004 1649
 RO 2006 927
 RO 2004 1649
+
+13
+
+142.281
+
+14
+
+Droit de cité. Etablissement. Séjour
