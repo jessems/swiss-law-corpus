@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "784.111"
 title: "Gebührenordnung für die Schifffahrt"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/81590/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/81592/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16553"
 format: "pdf-layout"
 ---
@@ -21,68 +21,68 @@ beschliesst:
 
 ###### § 1[^3] Pauschalgebühren
 
-Für die Tätigkeiten des Schiffs-Inspektorates werden folgende Gebühren erhoben:
+Für die Tätigkeiten des Verkehrsamts werden folgende Gebühren erhoben:
 
-| a) Gebühren für die Schiffsprüfung |  |  | Fr. |
-|---|---|---|---|
-| Schiffe ohne Maschinenantrieb (Ruderboote und dergleichen) |  |  | 40.- |
-| Segelschiffe bis 6 m Länge |  |  | 40.- |
-| bis 7 m Länge |  |  | 65.- |
-| bis 8 m Länge |  |  | 80.- |
-| bis 9 m Länge |  |  | 110.- |
-| bis 10 m Länge |  |  | 130.- |
-| über 10 m Länge |  |  | 140.- |
-| Zuschlag für Segelschiffe mit Aussenbordmotor |  |  | 15.- |
-| für Segelschiffe mit Innenbordmotor |  |  | 30.- |
-|  |  | Aussenbord Fr. | Innenbord Fr. |
-| Motorschiffe bis 4 m Länge |  | 50.- | 80.- |
-| bis 6 m Länge |  | 65.- | 95.- |
-| bis 8 m Länge |  | 95.- | 130.- |
-| bis 10 m Länge |  | 130.- | 150.- |
-| über 10 m Länge |  | 140.- | 155.- |
-| Güterschiffe ohne Maschinenantrieb |  |  | 80.- |
+| a) Gebühren für die Schiffsprüfung |  | Fr. |
+|---|---|---|
+| Schiffe ohne Maschinenantrieb (Ruderboote und dergleichen) |  | 40.- |
+| Segelschiffe bis 6 m Länge |  | 40.- |
+| bis 7 m Länge |  | 65.- |
+| bis 8 m Länge |  | 80.- |
+| bis 9 m Länge |  | 110.- |
+| bis 10 m Länge |  | 130.- |
+| über 10 m Länge |  | 140.- |
+| Zuschlag für Segelschiffe mit Aussenbordmotor |  | 15.- |
+| für Segelschiffe mit Innenbordmotor |  | 30.- |
+|  | Aussenbord Fr. | Innenbord Fr. |
+| Motorschiffe bis 4 m Länge | 50.- | 80.- |
+| bis 6 m Länge | 65.- | 95.- |
+| bis 8 m Länge | 95.- | 130.- |
+| bis 10 m Länge | 130.- | 150.- |
+| über 10 m Länge | 140.- | 180.- |
 
-| Güterschiffe mit Maschinenantrieb bis 200 Tonnen | 170.- |
-|---|---|
-| bis 500 Tonnen | 220.- |
-| über 500 Tonnen | 260.- |
+Güterschiffe ohne Maschinenantrieb 80.-
+
+Güterschiffe mit Maschinenantrieb 200 Tonnen bis 170.- 500 Tonnen bis 220.- 500 Tonnen über 260.-
+
 | Schiffe zum Schleppdienst für Spezialzwecke | 120.- |
+|---|---|
 | schwimmende Geräte | 80.- |
-| Nachkontrolle beanstandeter Schiffe | 30.- |
+| Nachkontrolle beanstandeter Schiffe | 60.- |
 | Abnahme zusätzlicher Motoren | 20.- |
 | Zuschlag für die erstmalige Zulassung nicht typengeprüfter Schiffe ohne oder mit Maschinenantrieb | 50.- |
 | Zuschlag für die Durchführung einer Geräuschmessung | 100.-- |
 | b) Gebühren für Schiffsführerprüfungen | Fr. |
-| Theorieprüfung | 30.- |
-| praktische Prüfung Kategorie A, D | 110.- |
-| Kategorie B, C, E | 310.- |
+| Theorieprüfung | 40.- |
+| praktische Prüfung Kategorie A, D | 120.- |
+| Kategorie B, C, E | 360.- |
 | c) Ausstellgebühren | Fr. |
 | Ausfertigung von Ausweisen | 50.- |
-| Ausfertigung von Ersatzausweisen | 20.- |
-| Erteilung von Wasserungsbewilligungen | 30.- |
+| Ausstellung von Ausweisen infolge Verlust, Namensänderung, Versicherungswechsel, Eintrag oder Aufhebung von | 30.- |
+| Auflagen oder technischen Daten, Ablauf der Gültigkeitsdauer Erteilung von Wasserungsbewilligungen | 50.- |
 | Erteilung von Ausnahmebewilligungen für Schiffführerprüfungen in einem anderen Kanton | 30.- |
 | Ausfertigung von Bescheinigungen über Schiffsführerprüfungen ausserkantonaler Bewerber | 30.- |
 | besondere Bewilligungen | 15.- bis 300.- |
 
-###### § 2 Besondere Untersuchungen
+###### § 2[^4] Besondere Untersuchungen
 
-Für Begutachtungen, Teilprüfungen und spezielle Prüfungen, die in § 1 nicht erfasst sind, wird eine Gebühr von Fr. 40.- je angebrochene halbe Stunde Arbeits-, Reise- und Wartezeit, zuzüglich Reisespesen, erhoben.
+Für Begutachtungen, Teilprüfungen und spezielle Prüfungen, die in § 1 nicht erfasst sind, wird eine Gebühr von Fr. 60.- je angebrochene halbe Stunde Arbeits-, Reise- und Wartezeit, zuzüglich Reisespesen, erhoben.
 
-###### § 3 Gebühren für weitere Verrichtungen
+###### § 3[^5] Gebühren für weitere Verrichtungen
 
-Für weitere Verrichtungen des Schiffs-Inspektorates gemäss § 4 der kantonalen Vollzugsverordnung zum Bundesgesetz über die Binnenschifffahrt können Gebühren bis zu Fr. 400.- erhoben werden.
+Für weitere Verrichtungen des Verkehrsamts gemäss § 4 der kantonalen Vollzugsverordnung zum Bundesgesetz über die Binnenschifffahrt können Gebühren bis zu Fr. 2 000.- erhoben werden.
 
 ###### § 4 Ermässigung
 
 Führt ein Halter bei der periodischen Prüfung gleichzeitig mindestens fünf Schiffe vor, so wird die Gebühr vom zweiten Schiff an um einen Viertel ermässigt.
 
-###### § 5 Verspätung oder Nichterscheinen zur Prüfung
+###### § 5[^6] Verspätung oder Nichterscheinen zur Prüfung
 
-Schiffshalter und Prüfungskandidaten, welche einem Aufgebot zur Prüfung nicht Folge leisten können, haben sich 48 Stunden vor der angesetzten Prüfung beim Schiffs-Inspektorat abzumelden. Bei unentschuldigtem Fernbleiben ist die volle Gebühr zu entrichten.
+Schiffshalter und Prüfungskandidaten, welche einem Aufgebot zur Prüfung nicht Folge leisten können, haben sich 48 Stunden vor der angesetzten Prüfung beim Verkehrsamt abzumelden. Bei unentschuldigtem Fernbleiben ist die volle Gebühr zu entrichten.
 
-###### § 6[^4] Gebührenbezug
+###### § 6[^7] Gebührenbezug
 
-<sup>1</sup> Die Gebühren werden durch das Schiffs-Inspektorat eingezogen.
+<sup>1</sup> Die Gebühren werden durch das Verkehrsamt eingezogen.
 
 <sup>2</sup> Es kann die Aushändigung der Ausweise und Bewilligungen von der vorherigen Bezahlung der Gebühren abhängig machen.
 
@@ -90,13 +90,16 @@ Schiffshalter und Prüfungskandidaten, welche einem Aufgebot zur Prüfung nicht 
 
 ###### § 7 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt mit der Veröffentlichung in Kraft.[^5] Sie ersetzt die Verordnung über die Gebühren für die Verrichtungen des Schiffs-Inspektors vom 28. April 1980.[^6]
+<sup>1</sup> Diese Verordnung tritt mit der Veröffentlichung in Kraft.[^8] Sie ersetzt die Verordnung über die Gebühren für die Verrichtungen des Schiffs-Inspektors vom 28. April 1980.[^9]
 
 <sup>2</sup> Die Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 18-95 mit Änderungen vom 31. Mai 1994 (GS 18-414), vom 11. Dezember 2001 (Abl 2001 2012) und vom 16. Dezember 2003 (Abl 2003 2042).
+[^1]: GS 18-95 mit Änderungen vom 31. Mai 1994 (GS 18-414), vom 11. Dezember 2001 (GS 20-192), vom 16. Dezember 2003 (GS 20-474) und vom 19. Dezember 2006 (GS 21-110).
 [^2]: SRSZ 784.210.
-[^3]: Buchstabe a und b in der Fassung vom 16. Dezember 2003.
-[^4]: Abs. 3 neu eingefügt am 11. Dezember 2001.
-[^5]: 22. Februar 1991 (Abl 1991 221); Änderungen vom 31. Mai 1994 sind am 1. Januar 1995 (Abl 1994 844) vom 11. Dezember 2001 am 1. Januar 2002 (Abl 2001 2012) und vom 16. Dezember 2003 am 1. Januar 2004 in Kraft getreten.
-[^6]: GS 17-219.
+[^3]: Fassung vom 19. Dezember 2006.
+[^4]: Fassung vom 19. Dezember 2006.
+[^5]: Fassung vom 19. Dezember 2006.
+[^6]: Fassung vom 19. Dezember 2006.
+[^7]: Abs. 1 in der Fassung vom 19. Dezember 2006 und Abs. 3 neu eingefügt am 11. Dezember 2001.
+[^8]: 22. Februar 1991 (Abl 1991 221); Änderungen vom 31. Mai 1994 sind am 1. Januar 1995 (Abl 1994 844) vom 11. Dezember 2001 am 1. Januar 2002 (Abl 2001 2012), vom 16. Dezember 2003 am 1. Januar 2004 und vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2006 2301) in Kraft getreten.
+[^9]: GS 17-219.
