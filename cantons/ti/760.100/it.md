@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "760.100"
 title: "Legge di applicazione alla legislazione federale sulla circolazione stradale e la tassa sul traffico pesante"
 lang: "it"
-version: "2004-09-20"
-source: "https://www.lexfind.ch/tolv/114409/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/114411/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21053"
 format: "pdf"
 ---
@@ -231,10 +231,12 @@ giurisdizione.
 TITOLO V
 Disposizioni penali
 Penalità e sanzioni
-1Le contravvenzioni alle norme della presente legge sono punite con l’arresto o con la multa ﬁno
+1
 Art. 22
-a fr. 5000.-.
-2Sono riservate le disposizioni penali previste dalla legislazione federale.
+Le contravvenzioni alle norme della presente legge sono punite con la multa ﬁno a fr. 100’000.-15)
+.
+2
+Sono riservate le disposizioni penali previste dalla legislazione federale.
 TITOLO VI
 Disposizioni abrogative e finali
 Disposizioni abrogative
@@ -245,7 +247,7 @@ Disposizioni finali
 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata sul
 Art. 24
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa l’entrata in vigore 15).
+2Il Consiglio di Stato ne fissa l’entrata in vigore 16).
 
 Pubblicata nel BU 1985, 413.
 
@@ -305,5 +307,9 @@ Art. modificato dalla L 16.12.2003; in vigore dal 1.5.2004 - BU 2004, 144.
 Art. introdotto dalla L 13.12.1999; in vigore dal 1.1.2001 - BU 2000, 385.
 
 15)
+
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 19.
+
+16)
 
 Entrata in vigore: 1° gennaio 1986 - BU 1985, 413.
