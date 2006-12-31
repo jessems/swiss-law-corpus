@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.09"
 title: "Règlement concernant les prestations complémentaires aux magistrats et aux membres du personnel de l'Etat en cas d'accidents"
 lang: "fr"
-version: "1997-10-30"
-source: "https://www.lexfind.ch/tolv/177131/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/177134/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31574"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Règlement concernant les prestations
 complémentaires aux magistrats et aux membres
 du personnel de l'Etat en cas d'accidents
+(RPPE)
 
 B 5 05.09
 
@@ -24,8 +25,8 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Principe
-1 Aux conditions posées par la loi fédérale sur l'assurance-accidents (LAA, ci-après : loi fédérale), du 20 mars 1981 (RS 832.21), les magistrats et fonctionnaires sont assurés contre
-les suites des accidents et maladie professionnels, ainsi que des accidents non professionnels.
+1 Aux conditions posées par la loi fédérale sur l'assurance-accidents (ci‑après : loi fédérale), du 20 mars 1981, les magistrats et fonctionnaires sont assurés contre les suites des
+accidents et maladie professionnels, ainsi que des accidents non professionnels.
 2 Aux conditions posées par le présent règlement, les magistrats et fonctionnaires ont droit à des prestations complémentaires à celles de l'assurance fédérale.
 Art. 2 Ayants droit
 1 Les magistrats, les membres du personnel de l'administration cantonale à l'exclusion des auxiliaires et des stagiaires, les membres des corps enseignants à l'exclusion des
@@ -86,13 +87,15 @@ l'article 14.
 Art. 17 Frais funéraires
 Si la victime décède des suites de l'accident, l'Etat complète les prestations de l'assureur selon la loi fédérale jusqu'à concurrence du montant total des frais funéraires.
 Art. 18 Indemnité de décès
-Conjoint
+
+Conjoint et partenaire enregistré (4)
 
 1 Si le dernier traitement ou salaire de la victime était supérieur au gain maximum assuré par la loi fédérale, l'Etat verse des prestations complémentaires à concurrence de 40% du
 dernier revenu.
 2 Selon les droits déterminés par l'assureur, ces prestations sont servies sous forme de rente ou de capital.
-3 Le conjoint survivant n'a droit à une rente que si la publication de la promesse de mariage était antérieure à l'accident; si, au moment de l'accident, la victime était divorcée ou
-séparée de corps en vertu d'un jugement exécutoire, le conjoint survivant n'a droit à une rente complémentaire que dans la mesure où la victime était tenue de lui payer des aliments.
+3 Le conjoint ou partenaire enregistré survivant n'a droit à une rente que si la publication de la promesse de mariage était antérieure à l'accident; si, au moment de l'accident, la victime
+était divorcée, séparée de corps ou que son partenariat était dissous en vertu d'un jugement exécutoire, le conjoint ou partenaire survivant n'a droit à une rente complémentaire que
+dans la mesure où la victime était tenue de lui payer une contribution d'entretien. (4)
 Art. 19 Enfants
 1 Si le dernier traitement ou salaire de la victime était supérieur au gain maximum assuré par la loi fédérale, l'Etat verse une rente d'orphelin complémentaire à concurrence de 15% du
 dernier revenu.
@@ -107,7 +110,7 @@ Art. 21 Indemnité pour incapacité temporaire de travail
 1 Dès le jour de l'accident et durant l'absence qui en résulte, la victime a droit à une indemnité pour incapacité temporaire de travail équivalant au montant de son dernier traitement net.
 2 Ces prestations ne peuvent être cumulées avec celles prévues en cas de maladie par le règlement d'application de la loi générale relative au personnel de l'administration cantonale,
 du 7 décembre 1987. Leur durée totale ne peut excéder 730 jours civils dans une période de 1 095 jours civils.(1)
-3 En cas d'épuisement de son droit à l'indemnité visée au présent article, la victime reçoit l'indemnité journalière prévue par la loi fédérale pour autant qu'il puisse y prétendre.
+3 En cas d'épuisement de son droit à l'indemnité visée au présent article, la victime reçoit l'indemnité journalière prévue par la loi fédérale pour autant qu'elle puisse y prétendre.
 Art. 22 Indemnités de décès
 Conditions et montant
 
@@ -115,7 +118,8 @@ Conditions et montant
 accordant des prestations en cas de décès, sont inférieures à 3,333 fois le dernier traitement ou salaire annuel, celui-ci étant toutefois limité au maximum du gain assuré selon la loi
 fédérale, la différence capitalisée au taux de 4,5% et selon les tables de mortalité de la Caisse fédérale d'assurance, est versée aux survivants, au prorata de leurs droits découlant de
 la loi fédérale.
-2 Si le mariage a été contracté après l'accident, aucune indemnité n'est due ni au conjoint ni aux enfants issus de ce mariage, à moins que les bans n'aient été publiés avant l'accident.
+2 Si le mariage ou le partenariat enregistré a été contracté après l'accident, aucune indemnité n'est due ni au conjoint ni aux enfants issus de ce mariage, à moins que les bans n'aient
+été publiés avant l'accident.(4)
 3 En cas d'absence d'autres ayants droit, l'indemnité est dévolue aux personnes qui, par suite du décès de la victime, perdent effectivement leur soutien.
 Art. 23 Indemnité funéraire
 Lorsque aucune indemnité de décès n'est due faute d'ayant droit, les frais funéraires effectifs sont payés à concurrence de 4 000 F, y compris l'indemnité prévue par la loi fédérale.
@@ -124,7 +128,7 @@ Chapitre IV Financement
 Art. 24 Couverture financière
 Les dépenses résultant de l'application du présent règlement sont portées au budget.
 
-Chapitre V Dispositions finales
+Chapitre V Dispositions finales et transitoires
 Art. 25 Clause abrogatoire
 Le règlement concernant les prestations aux magistrats, fonctionnaires et employés de l'Etat en cas d'accident, du 20 décembre 1966, est abrogé.
 Art. 26 Entrée en vigueur
@@ -142,8 +146,8 @@ Entrée en vigueur
 
 B 5 05.09
 
-R concernant les prestations complémentaires aux magistrats et aux membres du personnel de l'Etat
-en cas d'accidents
+R concernant les prestations complémentaires aux magistrats et aux membres du personnel de l’Etat
+en cas d’accidents
 
 21.12.1983
 
@@ -152,14 +156,15 @@ en cas d'accidents
 26.10.1988
 22.12.1993
 22.10.1997
+01.11.2006
 
 01.01.1988
 01.01.1994
 30.10.1997
+01.01.2007
 
 Modifications :
 1. n.t. : 21/2
 2. n.t. : dénomination du département (5/1)
 3. n.t. : 7/2
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+4. n.t. : 18/3, 22/2
