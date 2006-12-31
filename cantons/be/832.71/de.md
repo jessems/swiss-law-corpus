@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "832.71"
 title: "Gesetz über Kinderzulagen für Arbeitnehmerinnen und Arbeitnehmer"
 lang: "de"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/104096/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/104108/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20006"
 format: "pdf"
 ---
@@ -459,9 +459,7 @@ Art. 33
 Strafbestimmungen
 Wer vorsätzlich für sich oder einen andern Leistungen aus einer Familienausgleichskasse erwirkt, die ihm
 nicht zukommen, wer als Arbeitgeber vorsätzlich den ihm durch dieses Gesetz auferlegten Pflichten
-zuwiderhandelt,
-wer die Schweigepflicht verletzt,
-wird mit Haft oder Busse bestraft.
+zuwiderhandelt, wer die Schweigepflicht verletzt, wird mit Busse [Fassung vom 14. 12. 2004] bestraft.
 Art. 34 [Fassung vom 23. 6. 1993]
 Beratende Kommission
 1 Der Regierungsrat lässt sich in der Durchführung dieses Gesetzes durch eine Kommission von neun
@@ -521,8 +519,8 @@ GS 1987/299, in Kraft am 1. 1. 1988
 GS 1989/439, in Kraft am 1. 1. 1990
 23.6.1993 G
 GS 1993/435, in Kraft am 1. 1. 1994
-
 29.10.1997 V
+
 BAG 97–96, in Kraft am 1. 1. 1998
 21.5.2000 G
 Steuergesetz, BAG 00–124 (Art. 290), in Kraft am 1. 1. 2001
@@ -531,5 +529,7 @@ betreffend die Einführung der Bundesgesetze über die Kranken-, die Unfall und 
 BAG 00–135 (Art. 50), in Kraft am 1. 1. 2001
 16.9.2004 G
 Personalgesetz, BAG 05–45 (Art. 117), in Kraft am 1. 7. 2005
+14.12.2004 G
+über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
 17.11.2005 G
 BAG 06–42, in Kraft am 1. 4. 2006
