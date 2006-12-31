@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.15"
 title: "Verordnung über die Versteigerung und die Verpachtung der Fischereilose für die Jahre 2004–2009"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/20765/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/20767/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4756"
 format: "pdf"
 ---
@@ -77,17 +77,15 @@ Art. 7
 folgenden Systeme ausgeübt werden:
 a) Das Fischereirecht steht dem Pächter und einem einzigen vom ihm
 bezeichneten Pachtteilhaber zu, wobei beide von Gästen begleitet sein
-können. Des Weiteren haben die Familienmitglieder des Pächters und
-des Pachtteilhabers, die in ihrem Haushalt wohnen, das Fischereirecht,
-
+können. Des Weiteren haben die Personen, die im Haushalt des
+Pächters und des Pachtteilhabers wohnen, das Fischereirecht, sofern sie
+die Karte des Pächters oder des Pachtteilhabers auf sich tragen;
 2
 
 Versteigerung und Verpachtung der Fischereilose – V
 
 923.15
 
-sofern sie die Karte des Pächters oder des Pachtteilhabers auf sich
-tragen.
 b) Das Fischereirecht steht dem Pächter und den von ihm bezeichneten
 Gastfischern zu, wobei einschliesslich des Pächters höchstens sechs
 Personen fischen dürfen (Los für Gastfischer).
@@ -97,6 +95,7 @@ die Gastfischer wechseln, indem er dies dem Amt bis spätesten
 31. Dezember des Vorjahres meldet.
 Art. 8
 1 Der Pächter stellt dem Amt bis spätestens 31. Dezember eine Liste zu mit
+
 den Namen und Adressen des Pachtteilhabers und der Gastfischer, die
 während des folgenden Jahres in seinem Fischereilos fischen werden.
 2 Das Amt stellt jedem Pächter, Pachtteilhaber und Gastfischer eine
@@ -110,9 +109,9 @@ aufhält.
 Art. 9
 1 Während der Vertragsdauer ist kein Pächterwechsel gestattet.
 2 Muss ein Pächter aus wichtigen Gründen auf sein Fischereilos verzichten,
-so muss er dies dem Amt unverzüglich melden. Der Pächter muss dem Amt
-einen zahlungsfähigen Nachfolger vorschlagen. Das Amt ist aber nicht an
-diesen Vorschlag gebunden.
+so muss er dies dem Amt unverzüglich melden. Der Pächter muss dem
+Amt einen zahlungsfähigen Nachfolger vorschlagen. Das Amt ist aber
+nicht an diesen Vorschlag gebunden.
 Art. 10
 1 Die Direktion hat gemäss Artikel 8 des Bundesgesetzes vom 21. Juni
 1991 über die Fischerei das Recht, technische Eingriffe in die verpachteten
@@ -122,14 +121,14 @@ Entschädigung.
 3 Der Staat ist zu keiner Pachtzinssenkung oder Entschädigung an den
 Pächter verpflichtet, wenn ein Fischereilos durch eine Drittperson
 verunreinigt wird, die Ausübung der Fischerei durch Dritte behindert wird
+oder der Wasserlauf durch Hochwasser, Trockenheit oder ein anderes
+Naturereignis geschädigt wird.
 3
 
 Versteigerung und Verpachtung der Fischereilose – V
 
 923.15
 
-oder der Wasserlauf durch Hochwasser, Trockenheit oder ein anderes
-Naturereignis geschädigt wird.
 Art. 11
 Der Staat hat das Recht, den Pachtvertrag ohne Entschädigung zu ändern
 oder aufzulösen, wenn sich die Bedingungen, unter denen der
@@ -159,15 +158,15 @@ a) vom 1. Juni bis 30. September für die Äsche;
 b) für die anderen Fischarten und für den Amerikanischen Krebs vom 1.
 Sonntag im März bis zum 1. Sonntag im Oktober, d.h.:
 – vom 7. März 2004 bis 3. Oktober 2004,
+– vom 6. März 2005 bis 2. Oktober 2005,
+– vom 5. März 2006 bis 1. Oktober 2006,
+– vom 4. März 2007 bis 7. Oktober 2007,
 4
 
 Versteigerung und Verpachtung der Fischereilose – V
 
 923.15
 
-– vom 6. März 2005 bis 2. Oktober 2005,
-– vom 5. März 2006 bis 1. Oktober 2006,
-– vom 4. März 2007 bis 7. Oktober 2007,
 – vom 2. März 2008 bis 5. Oktober 2008,
 – vom 1. März 2009 bis 4. Oktober 2009.
 Das Fangen von einheimischen Krebsarten ist verboten.
@@ -201,13 +200,6 @@ Angelhaken ohne Widerhaken versehen sind; ein Kescher oder
 Feumer;
 b) für den Fang des Amerikanischen Krebses: die Kleinsetzbären oder
 Waagen.
-
-5
-
-Versteigerung und Verpachtung der Fischereilose – V
-
-923.15
-
 Art. 17
 1 Es dürfen nur kleine einheimische Fischarten (kleine Weissfische,
 Elritzen), mit Ausnahme der geschützten Arten, als Köderfische verwendet
@@ -215,16 +207,25 @@ werden.
 2 Es ist verboten, die verschiedenen Salmonidenarten, Karauschen,
 Goldfische und Sonnenbarsche sowie echte und künstliche Fisch- oder
 Amphibieneier als Köder zu verwenden.
+5
+
+Versteigerung und Verpachtung der Fischereilose – V
+
+923.15
+
 3 Die Verwendung von lebenden Fischen als Köderfische ist verboten.
+
 4. Fangstatistik
 Art. 18
 1 Jedem Pächter eines Fischereiloses wird ein Formular für die Erfassung
 
 der Fischfänge abgegeben.
-2 Dieses Formular muss dem Fischereidienst bis zum 31. Oktober jedes
-Jahres zurückgegeben werden.
-5. Zuchtbäche
 
+2 Dieses Formular muss dem Fischereidienst bis zum 31. Oktober jedes
+
+Jahres zurückgegeben werden.
+
+5. Zuchtbäche
 Art. 19
 1 Die Direktion kann Pachtverträge für Wasserläufe, die ausschliesslich der
 Fischzucht dienen, abschliessen und für jeden von ihnen die besonderen
@@ -240,13 +241,6 @@ Zivilklage führen.
 führen.
 6 Im Übrigen gelten die Artikel 2 Abs. 1 und 3, 4, 10, 11, 12 und 14 Abs. 2
 dieser Verordnung auch für die Verpachtung der Zuchtbäche.
-
-6
-
-Versteigerung und Verpachtung der Fischereilose – V
-
-923.15
-
 6. Schlussbestimmungen
 Art. 20
 Der Beschluss vom 17. November 1997 über die Bedingungen für die
@@ -254,6 +248,11 @@ Versteigerung und die Verpachtung der Fischereilose für die Periode
 1998-2003 (SGF 923.15) wird aufgehoben.
 Art. 21
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
+6
+
+Versteigerung und Verpachtung der Fischereilose – V
+
+923.15
 
 Genehmigung
 Die Artikel 14 bis 17 und 21 dieser Verordnung sind vom Eidgenössischen
@@ -277,16 +276,23 @@ L’Arbogne III
 Du pont du Moulin-de-Prez jusqu’au pont de la route Corserey–
 Grandsivaz, avec ses affluents, sans l’Arbogne de CorsereyLentigny (ruisseau des Vaux)
 (1000 estivaux de truite de rivière)
+104.
+L’Arbogne IV de Corserey-Lentigny (ruisseau des Vaux)
+Du confluent des deux Arbognes jusqu’à sa source
+(700 estivaux de truite de rivière)
+105.
+La Nesslera I
+De la Gérine jusqu’à l’embouchure du Rüdigraben
+(700 estivaux de truite de rivière)
+106.
+La Nesslera II
+De l’embouchure du Rüdigraben jusqu’au confluent du ruisseau de
+Zénauva (pont du Moulin-à-Benz), avec ses affluents
+(700 estivaux de truite de rivière)
 
 7
 
 Versteigerung und Verpachtung der Fischereilose – V
-
-104.
-
-105.
-
-106.
 
 107.
 
@@ -294,16 +300,6 @@ Versteigerung und Verpachtung der Fischereilose – V
 
 923.15
 
-L’Arbogne IV de Corserey-Lentigny (ruisseau des Vaux)
-Du confluent des deux Arbognes jusqu’à sa source
-(700 estivaux de truite de rivière)
-La Nesslera I
-De la Gérine jusqu’à l’embouchure du Rüdigraben
-(700 estivaux de truite de rivière)
-La Nesslera II
-De l’embouchure du Rüdigraben jusqu’au confluent du ruisseau de
-Zénauva (pont du Moulin-à-Benz), avec ses affluents
-(700 estivaux de truite de rivière)
 La Nesslera III : ruisseaux du Pontet et de Zénauva
 Ruisseau du Pontet : du pont du Moulin-à-Benz jusqu’à la route
 cantonale au lieu dit Le Pratzey, sans ses affluents
@@ -336,14 +332,20 @@ Taverna III
 Von der Brücke der Strasse Wünnewil–Ueberstorf bis zur Brücke
 von Bunziwil, der Muhrenbach ausgenommen
 (900 Bachforellensömmerlinge)
+205.
+Taverna IV
+Von der Bunziwilbrücke bis zur Brücke des Weges Menzishus–
+Untertützenberg
+(450 Bachforellensömmerlinge)
+206.
+Taverna V
+Von der Brücke des Weges Menzishus–Untertützenberg bis zur
+Rohrbrücke, mit dem Seeligraben samt seinen Zuflüssen
+(800 Bachforellensömmerlinge)
 
 8
 
 Versteigerung und Verpachtung der Fischereilose – V
-
-205.
-
-206.
 
 207.
 
@@ -361,16 +363,12 @@ Versteigerung und Verpachtung der Fischereilose – V
 
 214.
 
+215.
+
+216.
+
 923.15
 
-Taverna IV
-Von der Bunziwilbrücke bis zur Brücke des Weges Menzishus–
-Untertützenberg
-(450 Bachforellensömmerlinge)
-Taverna V
-Von der Brücke des Weges Menzishus–Untertützenberg bis zur
-Rohrbrücke, mit dem Seeligraben samt seinen Zuflüssen
-(800 Bachforellensömmerlinge)
 Muhrenbach I
 Von der Taverna bis zur Brücke der Strasse Niedermuhren–
 Schürgraben, ohne seine Zuflüsse
@@ -380,8 +378,8 @@ Von der Brücke der Strasse Niedermuhren–Schürgraben, mit dem
 Lettiswilbach
 (400 Bachforellensömmerlinge)
 Galtera II
-Von der Ameismühle-Brücke bis zur Brücke in Poffetsmühle, ohne
-den Tasbergbach
+Von der Ameismühle-Brücke bis zur Brücke in Poffetsmühle,
+ohne den Tasbergbach
 (800 Bachforellensömmerlinge)
 Galtera III
 Von der Brücke in Poffetsmühle bis zur Brücke in Zbindenmühle,
@@ -402,14 +400,16 @@ Von der Frohmattbrücke bis zu seiner Quelle, ohne Zuflüsse
 Euschelsbach
 Vom Schwarzsee bis auf die Höhe der Alp Schönbödeli
 (300 Bachforellensömmerlinge)
+Seeweidbach
+Vom Schwarzsee bis zu seinen Quellen
+(400 Bachforellensömmerlinge)
+Rotenbach
+Von der Sense bis zu seinen Quellen, mit dem Schwendlibach
+(300 Bachforellensömmerlinge)
 
 9
 
 Versteigerung und Verpachtung der Fischereilose – V
-
-215.
-
-216.
 
 217.
 
@@ -419,12 +419,6 @@ Versteigerung und Verpachtung der Fischereilose – V
 
 923.15
 
-Seeweidbach
-Vom Schwarzsee bis zu seinen Quellen
-(400 Bachforellensömmerlinge)
-Rotenbach
-Von der Sense bis zu seinen Quellen, mit dem Schwendlibach
-(300 Bachforellensömmerlinge)
 Muscherenbach
 Von der Kantonsgrenze bei der Birchera bis zu seinen Quellen,
 ausgenommen der St.-Ursenvorsatz-Bach
@@ -463,11 +457,15 @@ maximale) jusqu’au pont des Fossalets, sans ses affluents, à
 l’exception du ruisseau des Groins jusqu’à la hauteur du chalet des
 Groins-d’En-Bas
 (450 estivaux de truite de rivière)
+306.
+Le Rio-du-Motélon II
+Du pont des Fossalets jusqu’au point 1203 (confluence des
+ruisseaux de Varlavanne et de la Curarda)
+(550 estivaux de truite de rivière)
+
 10
 
 Versteigerung und Verpachtung der Fischereilose – V
-
-306.
 
 307.
 
@@ -479,12 +477,10 @@ Versteigerung und Verpachtung der Fischereilose – V
 
 311.
 
+312.
+
 923.15
 
-Le Rio-du-Motélon II
-Du pont des Fossalets jusqu’au point 1203 (confluence des
-ruisseaux de Varlavanne et de la Curarda)
-(550 estivaux de truite de rivière)
 Le Javroz
 De l’ancienne passerelle reliant la ferme des Rocs à la Chartreuse
 de la Valsainte, en passant par la ferme de Grosse-Grange,
@@ -517,12 +513,15 @@ Le Rio-du-Gros-Mont I
 De la Jogne jusqu’au pont des Rouvènes-Devant (pt 955), sans ses
 affluents
 (400 estivaux de truite de rivière)
+Le Rio-du-Gros-Mont II
+Du pont des Rouvènes-Devant (pt 955) jusqu’au pied de la chute
+en aval de Fessu-Devant, avec le ruisseau du Pra-Michy jusqu’à sa
+source et le ruisseau de la Féguelena jusqu’au pied du rocher
+(650 estivaux de truite de rivière)
 
 11
 
 Versteigerung und Verpachtung der Fischereilose – V
-
-312.
 
 313.
 
@@ -540,13 +539,10 @@ Versteigerung und Verpachtung der Fischereilose – V
 
 320.
 
+321.
+
 923.15
 
-Le Rio-du-Gros-Mont II
-Du pont des Rouvènes-Devant (pt 955) jusqu’au pied de la chute
-en aval de Fessu-Devant, avec le ruisseau du Pra-Michy jusqu’à sa
-source et le ruisseau de la Féguelena jusqu’au pied du rocher
-(650 estivaux de truite de rivière)
 Le Rio-du-Petit-Mont
 De la Jogne jusqu’à ses sources, avec ses affluents
 (650 estivaux de truite de rivière)
@@ -579,12 +575,14 @@ L’Hongrin I
 Du pont en aval d’Allières jusqu’au pont des Eaux-de-Lausanne,
 sans ses affluents
 (900 estivaux de truite de rivière)
+L’Hongrin II
+Du pont des Eaux-de-Lausanne jusqu’à la limite cantonale, sans
+ses affluents
+(450 estivaux de truite de rivière)
 
 12
 
 Versteigerung und Verpachtung der Fischereilose – V
-
-321.
 
 322.
 
@@ -594,10 +592,6 @@ Versteigerung und Verpachtung der Fischereilose – V
 
 923.15
 
-L’Hongrin II
-Du pont des Eaux-de-Lausanne jusqu’à la limite cantonale, sans
-ses affluents
-(450 estivaux de truite de rivière)
 La Tâna I
 De la première chute en amont de l’embouchure de la Sarine
 jusqu’à la première passerelle en aval de la cascade
@@ -634,12 +628,15 @@ Bibera VI
 Von der Brücke der Mühle Schönbühl bis zur Brücke Obere
 Mühle, ohne Zuflüsse
 (350 Bachforellensömmerlinge)
+405.
+Bibera VII
+Von der Brücke Obere Mühle bis zur Brücke der Strasse Gurmels–
+Cressier, ohne Zuflüsse
+(300 Bachforellensömmerlinge)
 
 13
 
 Versteigerung und Verpachtung der Fischereilose – V
-
-405.
 
 406.
 
@@ -651,10 +648,6 @@ Versteigerung und Verpachtung der Fischereilose – V
 
 923.15
 
-Bibera VII
-Von der Brücke Obere Mühle bis zur Brücke der Strasse Gurmels–
-Cressier, ohne Zuflüsse
-(300 Bachforellensömmerlinge)
 Löwenbergbach
 Vom Murtensee bis zu seiner Quelle in Oberburg, mit seinen
 Zuflüssen
@@ -692,12 +685,15 @@ La Neirigue III
 Du pont du Moulin-Affamaz jusqu’au confluent du ruisseau des
 Brets, sans ses affluents
 (1500 estivaux de truite de rivière)
+505.
+La Neirigue IV
+Du confluent du ruisseau des Brets jusqu’au confluent du ruisseau
+des Grands-Marais, avec son affluent, le ruisseau des Bioles
+(1000 estivaux de truite de rivière)
 
 14
 
 Versteigerung und Verpachtung der Fischereilose – V
-
-505.
 
 506.
 
@@ -707,10 +703,6 @@ Versteigerung und Verpachtung der Fischereilose – V
 
 923.15
 
-La Neirigue IV
-Du confluent du ruisseau des Brets jusqu’au confluent du ruisseau
-des Grands-Marais, avec son affluent, le ruisseau des Bioles
-(1000 estivaux de truite de rivière)
 Les ruisseaux des Brets et des Nillettes
 De la Neirigue jusqu’à leurs sources, avec leurs affluents
 (600 estivaux de truite de rivière)
@@ -749,19 +741,17 @@ L’Arbogne II
 De la grande chute en aval du pont des Pelons jusqu’au pont du
 Moulin-de-Prez, sans ses affluents
 (650 estivaux de truite de rivière)
+606.
+L’Arignon
+Du pont de l’autoroute, à Bussy, jusqu’à l’embouchure du canal de
+Panama, à Frasses
+(400 estivaux de truite de rivière)
 
 15
 
 Versteigerung und Verpachtung der Fischereilose – V
 
-606.
-
 923.15
-
-L’Arignon
-Du pont de l’autoroute, à Bussy, jusqu’à l’embouchure du canal de
-Panama, à Frasses
-(400 estivaux de truite de rivière)
 
 7. Vivisbachbezirk
 701.
@@ -795,21 +785,21 @@ depuis son embouchure jusqu’en aval de Rafouet
 Galtera I
 Von der Stadtmauer in Freiburg bis zur Brücke in Ameismühle,
 ohne den Tasbergbach
+221.
+Richterwilbach II
+Von der Autobahnbrücke bis zu seinen Quellen
+222.
+Sodbach
+Von der Einmündung in die Sense bis zu seinen Quellen
 
 16
 
 Versteigerung und Verpachtung der Fischereilose – V
 
-221.
-222.
 223.
 
 923.15
 
-Richterwilbach II
-Von der Autobahnbrücke bis zu seinen Quellen
-Sodbach
-Von der Einmündung in die Sense bis zu seinen Quellen
 Fulbächli
 Von der Einmündung in die Galtera bis zu seiner Quelle
 
