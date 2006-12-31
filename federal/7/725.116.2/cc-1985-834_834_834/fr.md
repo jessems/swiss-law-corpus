@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/834_834_834"
 title: "Loi fédérale du 22 mars 1985 concernant l'utilisation de l'impôt sur les huiles minérales à affectation obligatoire et des autres moyens affectés à la circulation routière et au trafic aérien (LUMin)"
 short: "LUMin"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/834_834_834/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-834_834_834-20050101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/834_834_834/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-834_834_834-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -81,11 +81,10 @@ Travaux publics
 c.
 
 pour les autres contributions au financement de mesures techniques, à savoir:
-1. des contributions aux frais de suppression de passages à niveau ou
-d’amélioration de leur sécurité, aux frais d’embranchements ferroviaires
-privés et aux frais d’autres mesures visant à séparer les transports publics du trafic privé,
+1.8 des contributions aux frais des mesures visant à séparer les transports
+publics du trafic privé et aux frais d’embranchements ferroviaires privés,
 2. des contributions aux frais de promotion du trafic combiné et du transport ferroviaire de véhicules routiers accompagnés,
-3. ...8
+3. ...9
 4. des contributions aux frais des mesures de protection de l’environnement nécessitées par le trafic routier,
 5. des contributions aux frais des mesures de protection du paysage nécessitées par le trafic routier,
 6. des contributions aux frais d’ouvrages de protection contre les forces de
@@ -135,8 +134,13 @@ que le Conseil fédéral fixe pour ces routes après avoir entendu les cantons.
 
 8
 
+9
+
 2
 
+Nouvelle teneur selon le ch. I 8 de la LF du 19 déc. 2003 sur le programme
+d’allégement budgétaire 2003, en vigueur depuis le 1er janv. 2007 (RO 2004 1633
+1647 4625 ch. II; FF 2003 5091).
 Abrogé par le ch. I 7 de la LF du 24 mars 1995 sur les mesures d’assainissement 1994
 (RO 1995 3517 5365, 1998 2308 art. 1er; FF 1995 I 85).
 
@@ -181,11 +185,12 @@ Taux de la participation
 
 a.
 
-b.
-
 routes nationales de première ou de deuxième classe
 – en dehors des villes
 – dans les villes
+
+b.
+
 routes nationales de troisième classe
 – dans les régions des Alpes et du Jura
 – en dehors de ces régions
@@ -199,13 +204,18 @@ En pour cent
 55–70
 50–70
 
-2 Le Conseil fédéral fixe le taux de la participation en tenant compte des charges im-
-
-posées aux différents cantons par les routes nationales, de la capacité financière de
+2 Le Conseil fédéral fixe le taux de la participation en tenant compte des charges
+imposées aux différents cantons par les routes nationales, de la capacité financière de
 ceux-ci ainsi que de l’intérêt que ces routes présentent pour eux.
 3 Lorsque la capacité financière du canton est insuffisante et que la construction
 
 d’une route nationale présente un intérêt général prédominant pour le pays, le Conseil fédéral peut, à titre exceptionnel, porter la participation au-delà du taux maximum. Celui-ci ne doit cependant pas être dépassé de plus de 7 % des frais imputables.
+4 Les frais de construction d’installations au sens de l’art. 6 de la loi du 8 mars 1960
+
+sur les routes nationales10 et qui sont réalisées à la demande d’un canton, sont pris
+10
+
+RS 725.11
 
 3
 
@@ -213,10 +223,10 @@ d’une route nationale présente un intérêt général prédominant pour le pa
 
 Travaux publics
 
-4 Les frais de construction d’installations au sens de l’art. 6 de la loi du 8 mars 1960
-
-sur les routes nationales9 et qui sont réalisées à la demande d’un canton, sont pris totalement en charge par celui-ci, lorsqu’elles servent de façon prépondérante des intérêts cantonaux, régionaux ou locaux. Exceptionnellement, la Confédération peut octroyer, selon la capacité financière du canton, des aides financières de 15 à 30 % des
-coûts imputables.10
+totalement en charge par celui-ci, lorsqu’elles servent de façon prépondérante des
+intérêts cantonaux, régionaux ou locaux. Exceptionnellement, la Confédération peut
+octroyer, selon la capacité financière du canton, des aides financières de 15 à 30 %
+des coûts imputables.11
 Art. 8
 
 Frais imputables
@@ -236,18 +246,19 @@ les frais d’acquisition de terrains, y compris les frais de remaniements parce
 c.
 
 les frais de construction et ceux des travaux d’adaptation nécessaires, y compris les frais de remplacement des chemins forestiers et de campagne, des
-pistes cyclables, des chemins pour piétons et des chemins de randonnée pédestre;
+pistes cyclables, des chemins pour piétons et des chemins de randonnée
+pédestre;
 
 d.
 
 les frais de mesures de protection de l’environnement et du paysage ainsi que
 les frais d’ouvrages de protection contre les forces de la nature;
 
-e.11 les coûts des équipements qui servent à assurer la sécurité et le délestage de
+e.12 les coûts des équipements qui servent à assurer la sécurité et le délestage de
 la route, tels que les centres d’intervention de lutte contre les accidents chimiques, les dispositifs de contrôle du poids, les voies et aires de stationnement.
-2 Ne sont pas imputables les frais des installations annexes en bordure des routes na-
+2 Ne sont pas imputables les frais des installations annexes en bordure des routes
 
-tionales ni les impôts sur les gains immobiliers, les droits de mutation, les droits de
+nationales ni les impôts sur les gains immobiliers, les droits de mutation, les droits de
 timbre et autres taxes à caractère fiscal dues selon le droit cantonal.
 Art. 9
 
@@ -255,15 +266,14 @@ Paiements
 
 La Confédération versera les contributions au fur et à mesure de l’avancement des
 travaux préliminaires et de la construction. Elle pourra accorder des avances à un
-intérêt raisonnable sur les paiements à faire par les cantons ou, dans des cas de rigueur, allouer des prêts. Le Conseil fédéral fixe les modalités de paiement.
+intérêt raisonnable sur les paiements à faire par les cantons ou, dans des cas de
+rigueur, allouer des prêts. Le Conseil fédéral fixe les modalités de paiement.
 
-9
-10
 11
+12
 
 4
 
-RS 725.11
 Introduit par le ch. I 7 de la LF du 24 mars 1995 sur les mesures d’assainissement 1994,
 en vigueur depuis le 1er janv. 1996 (RO 1995 3517 5365; FF 1995 I 85).
 Introduite par l’art. 6 ch. 3 de la loi du 8 oct. 1999 sur le transfert du trafic, en vigueur
@@ -277,7 +287,7 @@ Section 2
 
 Participation aux frais d’entretien et d’exploitation
 
-Art. 1012
+Art. 1013
 
 Taux de la participation
 
@@ -301,7 +311,7 @@ le taux maximum des frais imputables.
 en tenant compte des charges imposées aux différents cantons par les routes nationales, de la capacité financière de ceux-ci ainsi que de l’intérêt que ces routes présentent pour eux.
 5 Pour les frais de renouvellement et de gros entretien d’installations au sens de
 
-l’art. 6 de la loi fédérale du 8 mars 1960 sur les routes nationales13 qui servent de
+l’art. 6 de la loi fédérale du 8 mars 1960 sur les routes nationales14 qui servent de
 façon prépondérante des intérêts cantonaux, régionaux ou locaux et qui ont été réalisées à la demande des cantons, la Confédération peut octroyer des aides financières
 de la même importance que celles qui ont été consenties pour leur construction.
 Art. 11
@@ -317,10 +327,10 @@ Les frais d’établissement du projet y compris les expertises techniques, ains
 frais d’exécution des travaux, de leur surveillance et les frais administratifs sont imputables.
 2 L’entretien courant comprend toutes les mesures et tous les travaux requis pour que
 
-les routes soient sûres et exploitables, tels que les services de protection, le déneigement, le nettoyage des voies de circulation et des bandes d’arrêt, l’entretien des bermes centrales et des talus, tous les travaux visant à assurer le fonctionnement permanent des installations de régulation du trafic, ainsi que les petites réparations.14 Les
-12
+les routes soient sûres et exploitables, tels que les services de protection, le déneigement, le nettoyage des voies de circulation et des bandes d’arrêt, l’entretien des bermes centrales et des talus, tous les travaux visant à assurer le fonctionnement permanent des installations de régulation du trafic, ainsi que les petites réparations.15 Les
 13
 14
+15
 
 Nouvelle teneur selon le ch. I de la LF du 19 mars 1999, en vigueur depuis le
 1er janv. 2000 (RO 1999 2202; FF 1998 4689).
@@ -336,7 +346,7 @@ Travaux publics
 
 frais d’établissement du projet ainsi que les frais d’exécution des travaux, de leur
 surveillance et les frais administratifs sont imputables.
-3 ...15
+3 ...16
 4 Le Conseil fédéral détermine en détail les frais imputables dans le cas d’espèce et
 
 fixe les modalités de paiement.
@@ -379,7 +389,8 @@ de même catégorie;
 
 b.
 
-les routes reliant entre elles les routes nationales et les villes ainsi que les diverses parties ou régions du pays;
+les routes reliant entre elles les routes nationales et les villes ainsi que les
+diverses parties ou régions du pays;
 
 c.
 
@@ -393,16 +404,17 @@ Taux des contributions
 1 Les contributions de la Confédération aux frais d’amélioration ou de construction
 
 des routes principales s’élèvent, dans les régions des Alpes et du Jura, à 40 à 70 % et
-en dehors de ces régions à 15 à 55 % des frais imputables.16
+en dehors de ces régions à 15 à 55 % des frais imputables.17
 
-15
 16
+17
 
 6
 
 Abrogé par le ch. I 6 de la LF du 18 mars 1994 sur les mesures d’assainissement 1993
 (RO 1994 1634).
-Nouvelle teneur selon le ch. I 7 de la LF du 19 mars 1999 sur le programme de stabilisation 1998, en vigueur depuis le 1er sept. 1999 (RO 1999 2374 2385; FF 1999 3).
+Nouvelle teneur selon le ch. I 7 de la LF du 19 mars 1999 sur le programme de
+stabilisation 1998, en vigueur depuis le 1er sept. 1999 (RO 1999 2374 2385; FF 1999 3).
 
 Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
 
@@ -417,7 +429,7 @@ celui-ci, ainsi que du coût de l’ouvrage projeté.
 excessives par rapport à sa capacité financière, le Conseil fédéral peut porter la contribution au-delà du taux maximum. Celui-ci ne doit cependant pas être dépassé de
 plus de 5 pour cent des frais imputables.
 3bis Aucune contribution n’est versée lorsque les frais imputables liés au projet sont
-inférieurs à 2,5 millions de francs.17
+inférieurs à 2,5 millions de francs.18
 4 Le Conseil fédéral fixe les conditions à remplir pour avoir droit aux contributions
 et, après avoir entendu les cantons, attribue les moyens nécessaires qu’il inscrit dans
 les programmes de construction pluriannuels.
@@ -439,16 +451,17 @@ les frais d’acquisition de terrains y compris les frais de remaniements parcel
 c.
 
 les frais de construction et ceux des travaux d’adaptation nécessaires, y compris les frais de remplacement des chemins forestiers et de campagne, des
-pistes cyclables, des chemins pour piétons et des chemins de randonnée pédestre;
+pistes cyclables, des chemins pour piétons et des chemins de randonnée
+pédestre;
 
 d.
 
 les frais de mesures de protection de l’environnement et du paysage ainsi que
 les frais d’ouvrages de protection contre les forces de la nature.
 
-2 Ne sont pas imputables la rétribution des autorités et commissions ni les coûts né-
+2 Ne sont pas imputables la rétribution des autorités et commissions ni les coûts
 
-cessaires à l’obtention des crédits de construction et au service des intérêts sur ces
+nécessaires à l’obtention des crédits de construction et au service des intérêts sur ces
 crédits.
 Art. 15
 
@@ -460,10 +473,10 @@ Art. 16
 
 Droit d’expropriation
 
-Dans leurs dispositions d’exécution, les cantons peuvent prescrire que les expropriations se feront selon la loi fédérale du 20 juin 1930 sur l’expropriation18. Dans ce
+Dans leurs dispositions d’exécution, les cantons peuvent prescrire que les expropriations se feront selon la loi fédérale du 20 juin 1930 sur l’expropriation19. Dans ce
 cas, le droit d’expropriation, au sens de l’art. 3, al. 2, de ladite loi, leur est conféré.
-17
 18
+19
 
 Introduit par le ch. I 7 de la LF du 19 mars 1999 sur le programme de stabilisation 1998,
 en vigueur depuis le 1er sept. 1999 (RO 1999 2374 2385; FF 1999 3).
@@ -483,25 +496,17 @@ Les cantons construisent, entretiennent et exploitent les routes principales.
 Chapitre 5
 Autres contributions au financement de mesures techniques
 Section 1
-Contributions aux frais de suppression de passages
-à niveau ou d’amélioration de leur sécurité,
-aux frais d’embranchements ferroviaires privés et aux frais
-d’autres mesures visant à séparer les transports publics
-du trafic privé
+Contributions aux frais des mesures visant à séparer les transports
+publics du trafic privé et aux frais d’embranchements ferroviaires
+privés 20
 Art. 18
 
 Principe
 
-1 La Confédération encourage la suppression des passages à niveau ou l’amélioration
+1 La Confédération soutient les mesures visant à séparer les transports publics du
 
-de leur sécurité; elle appuie les mesures visant à séparer les transports publics du trafic privé. La priorité est donnée aux mesures qui permettent d’accroître rapidement et
-efficacement la sécurité du trafic, ainsi qu’à celles qui servent à protéger
-l’environnement. La Confédération peut en outre verser des contributions aux frais
-de construction d’embranchements ferroviaires privés.
-2 Pour déterminer les contributions aux frais de réalisation, d’extension et de trans-
-
-formation des installations destinées à améliorer la sécurité des passages à niveau, on
-prendra également en compte les frais d’entretien et de renouvellement.
+trafic privé. 21
+2 ...22
 3 Les contributions de la Confédération sont versées pour l’ensemble des frais impu-
 
 tables.
@@ -513,27 +518,47 @@ Taux des contributions
 2 Le Conseil fédéral fixe les taux des contributions en tenant compte du coût de la
 
 mesure adoptée et de la capacité financière des intéressés.
-3 Si les charges que les intéressés doivent supporter pour la suppression de passages
+3 Si les charges que les intéressés doivent supporter pour l’adoption de mesures qui
 
-à niveau ou l’amélioration de leur sécurité, ou pour l’adoption de mesures qui favorisent la séparation des courants de trafic, sont excessives par rapport à leur capacité
-financière, le Conseil fédéral peut porter la contribution au-delà du taux maximum.
-Celui-ci ne doit cependant pas être dépassé de plus de 10 % des frais imputables.
+favorisent la séparation des courants de trafic sont excessives par rapport à leur
+capacité financière, le Conseil fédéral peut augmenter la contribution au-delà du taux
+maximum.23 Celui-ci ne doit cependant pas être dépassé de plus de 10 % des frais
+imputables.
 4 Le Conseil fédéral attribue les moyens nécessaires après avoir entendu les cantons.
+
+20
+
+21
+
+22
+23
 
 8
 
+Nouvelle teneur selon le ch. I 8 de la LF du 19 déc. 2003 sur le programme
+d’allégement budgétaire 2003, en vigueur depuis le 1er janv. 2007 (RO 2004 1633
+1647 4625 ch. II; FF 2003 5091).
+Nouvelle teneur selon le ch. I 8 de la LF du 19 déc. 2003 sur le programme
+d’allégement budgétaire 2003, en vigueur depuis le 1er janv. 2007 (RO 2004 1633
+1647 4625 ch. II; FF 2003 5091).
+Abrogé par le ch. I 8 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire
+2003, avec effet au 1er janv. 2007 (RO 2004 1633 1647 4625 ch. II; FF 2003 5091).
+Nouvelle teneur selon le ch. I 8 de la LF du 19 déc. 2003 sur le programme
+d’allégement budgétaire 2003, en vigueur depuis le 1er janv. 2007 (RO 2004 1633
+1647 4625 ch. II; FF 2003 5091).
+
 Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
 
-Art. 20
+Art. 2024
 
 725.116.2
 
-Relation avec d’autres parts et contributions
-(routes nationales et routes principales)
+Relation avec d’autres parts et contributions (routes nationales et
+routes principales)
 
-Les art. 18 et 19 sont applicables par analogie lorsque la suppression de passages à
-niveau ou l’amélioration de leur sécurité, ou des mesures techniques visant à séparer
-les transports publics du trafic privé, bénéficient déjà de parts pour les routes nationales ou de contributions pour les routes principales.
+Les art. 18 et 19 sont applicables par analogie lorsque des mesures techniques visant
+à séparer les transports publics du trafic privé bénéficient déjà de parts pour les
+routes nationales ou de contributions pour les routes principales.
 
 Section 2
 Contributions aux frais de promotion du trafic combiné
@@ -558,16 +583,22 @@ la mesure où l’équilibre financier de l’exploitation ne peut pas être att
 gnés doivent permettre de procéder à des réductions tarifaires répondant aux impératifs de la politique des transports et de celle de l’environnement.
 3 Après avoir entendu les cantons, le Conseil fédéral attribue les moyens nécessaires
 
-aux contributions d’investissement, compte tenu des nécessités techniques et du degré d’urgence.
+aux contributions d’investissement, compte tenu des nécessités techniques et du
+degré d’urgence.
 
-Section 319
+Section 325
 
 ...
 
 Art. 23 et 24
 
-19
+24
 
+25
+
+Nouvelle teneur selon le ch. I 8 de la LF du 19 déc. 2003 sur le programme
+d’allégement budgétaire 2003, en vigueur depuis le 1er janv. 2007 (RO 2004 1633
+1647 4625 ch. II; FF 2003 5091).
 Abrogée par le ch. I 7 de la LF du 24 mars 1995 sur les mesures d’assainissement 1994
 (RO 1995 3517 5365, 1998 2308 art. 1er; FF 1995 I 85).
 
@@ -587,7 +618,8 @@ Principe
 La Confédération alloue des contributions aux frais des mesures de protection de
 l’environnement le long des routes ou, à défaut, des mesures touchant les bâtiments,
 qui doivent être prises en vertu de la législation fédérale sur la protection de
-l’environnement. En outre, elle participe aux frais des mesures générales de protection de l’environnement qui sont nécessitées par le trafic routier motorisé, notamment aux frais de mesures visant à remédier aux dégâts des forêts et à rétablir les forêts.
+l’environnement. En outre, elle participe aux frais des mesures générales de protection de l’environnement qui sont nécessitées par le trafic routier motorisé, notamment aux frais de mesures visant à remédier aux dégâts des forêts et à rétablir les
+forêts.
 Art. 26
 
 Taux des contributions
@@ -616,14 +648,14 @@ routes, les mesures de protection de l’environnement font partie intégrante d
 Section 5
 Contributions aux frais des mesures de protection du paysage
 nécessitées par le trafic routier
-Art. 2820
+Art. 2826
 
 Principe
 
 La Confédération alloue des contributions aux frais des mesures nécessitées par le
 trafic routier motorisé pour conserver, préserver ou restaurer des paysages dignes
 d’être protégés, y compris les monuments historiques.
-20
+26
 
 10
 
@@ -667,10 +699,10 @@ cours d’eau, qui sont nécessaires pour protéger contre les forces de la natu
 certaine partie de l’année, absorbent le trafic motorisé en lieu et place de la route.
 2 Elle n’alloue de contributions pour les galeries et tunnels que s’ils servent à proté-
 
-ger des routes nationales ou des routes principales.21
+ger des routes nationales ou des routes principales.27
 3 Elle n’alloue pas de contributions aux mesures visant à protéger les autres routes
 
-elles-mêmes (galeries, tunnels, déplacement de tracés, évacuation des eaux, etc.).22
+elles-mêmes (galeries, tunnels, déplacement de tracés, évacuation des eaux, etc.).28
 Art. 32
 
 Taux des contributions
@@ -681,9 +713,9 @@ législation fédérale sur la police des forêts et sur la police des eaux.
 2 Après avoir entendu les cantons, le Conseil fédéral attribue, les moyens nécessaires
 aux contributions, compte tenu des nécessités techniques et du degré d’urgence.
 
-21
+27
 
-22
+28
 
 Introduit par le ch. I 8 de la LF du 19 déc. 2003 sur le programme d’allégement
 budgétaire 2003, en vigueur depuis le 1er janv. 2005 (RO 2004 1633 1647 4625 ch. II;
@@ -736,7 +768,7 @@ de l’imposition du trafic motorisé.
 2 Dans les cas de rigueur, une aide financière complémentaire peut être accordée aux
 
 cantons à faible capacité financière ou peu peuplés, pour lesquels la construction, le
-renouvellement, le gros entretien, l’entretien courant ou la surveillance et la régulation du trafic par la police représentent une charge particulièrement lourde.23
+renouvellement, le gros entretien, l’entretien courant ou la surveillance et la régulation du trafic par la police représentent une charge particulièrement lourde.29
 3 Le Conseil fédéral fixe les modalités après avoir entendu les cantons.
 
 Art. 35
@@ -747,14 +779,16 @@ trafic international et à ceux qui sont dépourvus de routes nationales
 1 Des subsides annuels sont accordés aux cantons d’Uri, des Grisons, du Tessin et du
 
 Valais, à raison de leurs routes alpestres qui servent au trafic international. Les
-montants sont fixés en fonction de l’importance des routes alpestres à caractère international, de la charge que représentent ces routes pour les cantons et de leur capacité financière.
+montants sont fixés en fonction de l’importance des routes alpestres à caractère
+international, de la charge que représentent ces routes pour les cantons et de leur
+capacité financière.
 2 Les cantons dépourvus de routes nationales reçoivent des montants annuels au titre
 
 de la péréquation. Ces montants sont calculés en fonction de la capacité financière et
 des charges routières desdits cantons.
 3 Le Conseil fédéral fixe les modalités après avoir entendu les cantons concernés.
 
-23
+29
 
 12
 
@@ -782,7 +816,8 @@ Art. 37
 
 Recherche en matière de routes
 
-La Confédération encourage les travaux de recherche et les études relatifs à la construction et l’entretien des routes, aux effets de la circulation routière et à d’autres tâches en rapport avec le trafic routier.
+La Confédération encourage les travaux de recherche et les études relatifs à la construction et l’entretien des routes, aux effets de la circulation routière et à d’autres
+tâches en rapport avec le trafic routier.
 
 Chapitre 8
 
@@ -801,22 +836,22 @@ Abrogation de dispositions en vigueur
 
 Sont abrogés:
 
-24
-25
-26
+30
+31
+32
 
 1.
 
-l’arrêté fédéral du 23 décembre 1959 concernant l’emploi de la part du produit des droits d’entrée sur les carburants destinée aux constructions routières24;
+l’arrêté fédéral du 23 décembre 1959 concernant l’emploi de la part du produit des droits d’entrée sur les carburants destinée aux constructions routières30;
 
 2.
 
-l’arrêté fédéral du 17 mars 1972 concernant le financement des routes nationales25;
+l’arrêté fédéral du 17 mars 1972 concernant le financement des routes nationales31;
 
 3.
 
 l’arrêté fédéral du 21 février 1964 concernant des contributions aux frais de
-suppression de passages à niveau ou l’adoption de mesures de sécurité26.
+suppression de passages à niveau ou l’adoption de mesures de sécurité32.
 
 [RO 1960 396, 1962 7 art. 4, 1972 604, 1977 2249 ch. I 822, 1984 1122 art. 66 ch. 2]
 [RO 1972 659, 1975 1709, 1977 2249 ch. I 821]
@@ -831,7 +866,7 @@ Travaux publics
 
 Modification de dispositions en vigueur
 
-La loi du 8 mars 1960 sur les routes nationales27 est modifiée comme il suit:
+La loi du 8 mars 1960 sur les routes nationales33 est modifiée comme il suit:
 Art. 57
 ...
 Art. 58, al. 2
@@ -844,7 +879,7 @@ Dispositions transitoires
 
 1 La présente loi doit être appliquée, avec effet rétroactif, lors de l’entrée en vigueur
 
-des art. 36bis, al. 4, et 36ter de la constitution28 concernant les contributions suivantes
+des art. 36bis, al. 4, et 36ter de la constitution34 concernant les contributions suivantes
 aux cantons:
 a.
 
@@ -863,7 +898,7 @@ let. f, cst.).
 2 La Confédération renonce à exiger le service des intérêts sur les montants qui ont
 
 été avancés aux cantons depuis l’entrée en vigueur des art. 36bis et 36ter pour sauvegarder leurs droits acquis; les avances sont imputées sur la provision.
-Art. 41a29
+Art. 41a35
 
 Disposition transitoire de la modification du 19 mars 1999
 
@@ -876,9 +911,9 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Elle prend effet le 1er janvier 1985.
 
-27
-28
-29
+33
+34
+35
 
 14
 
