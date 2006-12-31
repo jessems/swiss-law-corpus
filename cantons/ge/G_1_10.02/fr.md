@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "G 1 10.02"
 title: "Règlement d'application des prescriptions fédérales sur le tir hors du service"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/173357/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/173360/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31233"
 format: "pdf"
 ---
 
 Règlement d'application des prescriptions
 fédérales sur le tir hors du service
+(RaTHS)
 
 G 1 10.02
 
@@ -20,9 +21,11 @@ du 22 octobre 1997
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
 vu les articles 63, 125 et 133 de la loi fédérale sur l'armée et l'administration militaire (LAAM), du 3 février 1995;
-vu l'ordonnance du Conseil fédéral sur le tir hors du service, du 27 février 1991;
-vu l'ordonnance du Département militaire fédéral sur le tir hors du service, du 29 février 1996;
-vu l'ordonnance du Département militaire fédéral sur les installations de tir pour le tir hors du service, du 27 mars 1991,
+vu l'ordonnance du Conseil fédéral sur le tir hors du service, du 5 décembre 2003;
+vu l'ordonnance du Département fédéral de la défense, de la protection de la population et des sports (DDPS) sur le tir hors du service, du 11 décembre 2003;
+vu l'ordonnance sur les installations servant au tir hors du service, du 15 novembre 2004;
+vu l'ordonnance du DDPS sur les cours de tir, du 11 décembre 2003;
+vu l'ordonnance du DDPS sur l'organisation et les tâches des commissions de tir, du 11 décembre 2003, (6)
 arrête :
 
 Chapitre I Dispositions générales
@@ -32,8 +35,8 @@ de tir, le déroulement des exercices obligatoires et volontaires, les performan
 2 Il définit également - en tenant compte des impératifs de la sécurité et de la protection de l'environnement, de la nature et du paysage - les exigences concernant l'emplacement, la
 construction, l'entretien et l'utilisation des installations de tir à 300, 50 et 25 m servant globalement ou partiellement aux tirs hors du service et où sont tirées des munitions
 d'ordonnance.
-3 Le tir hors du service relève du chef des Forces terrestres, Groupe de la direction de l'instruction (GrDi), Section de l'instruction hors du service et du sport militaire (SIHSM).
-Art. 2 Compétences et tâches du territoire (5)
+3 Le tir hors du service relève du chef des Forces terrestres, commandement de l'instruction, sports et activités hors du service (SAHS). (6)
+Art. 2 Compétences et tâches du département du territoire (6)
 1 Le département du territoire (ci-après : le département) (5) est l'autorité responsable des tirs hors du service exécutés sur le territoire genevois avec des armes et des munitions
 d'ordonnance.(1)
 2 Plus particulièrement, le département :
@@ -50,8 +53,8 @@ h) entérine chaque année le calendrier des tirs obligatoires; en publie les da
 que par affiches diffusées aux communes pour être apposées aux emplacements réservés à cet effet;
 i) enregistre dans le système PISA l'accomplissement du tir obligatoire des tireurs l'ayant effectué dans une société de tir du canton;
 j) convoque à un cours soldé pour tireurs restés les tireurs qui, après deux répétitions, n'ont pas satisfait aux exigences requises;
-k) instruit, cas échéant sanctionne disciplinairement les défauts au tir obligatoire des militaires incorporés dans une unité administrée par le canton ainsi que, d'une façon générale,
-l'inobservation des prescriptions relatives au tir hors du service;
+k) instruit, cas échéant sanctionne disciplinairement les défauts au tir obligatoire des militaires domiciliés dans le canton ainsi que, d'une façon générale, l'inobservation des
+prescriptions relatives au tir hors du service; (6)
 l) assure la présidence et le secrétariat de la commission paritaire de gestion des fonds communaux affectés à l'entretien et à l'assainissement des installations de tir du canton.
 
 Chapitre II Commission cantonale de tir
@@ -67,8 +70,6 @@ a) les membres de la commission, pour les renseigner sur les questions traitées
 le calendrier;
 b) les présidents, directeurs de tir et secrétaires des sociétés pour leur faire part de ses instructions et directives pour l'année en cours, liquider certaines questions administratives
 et leur donner toutes indications nécessaires à un établissement des rapports de tir conforme aux prescriptions.
-2 Les sociétés absentes sans motif valable du rapport d'instruction mentionné à l'alinéa 1, lettre b, se voient, sur avis du président de la commission, privées des subsides cantonaux
-prévus à l'article 11, alinéa 1, lettre b.
 Art. 6 Rétribution
 Le président et les membres de la commission sont rétribués par la Confédération.
 
@@ -78,13 +79,14 @@ Art. 7 Reconnaissance par l'autorité militaire cantonale
 commission cantonale de tir.(1)
 2 Seules peuvent être homologuées les sociétés qui :
 a) satisfont aux conditions des articles 60 et suivants du code civil suisse;
-b) spécifient dans leurs statuts - lesquels doivent être formellement approuvés par le département (5) et la Société cantonale de tir - que leur but est d'organiser des exercices de
-tir hors du service; (1)
+b) spécifient dans leurs statuts - lesquels doivent être formellement approuvés par le département et l'Association sportive genevoise de tir - que leur but est d'organiser des
+exercices de tir hors du service;(6)
 c) répondent à un besoin en organisant de tels exercices;
 d) ont préalablement réglé la question de leur place de tir;
 e) ont leur propre comité et comptent au minimum quinze membres - section pistolet au minimum huit membres - qui participent aux exercices fédéraux;
 f) admettent tous les tireurs astreints aux exercices fédéraux;
-g) sont, par l'entremise de la Société cantonale de tir, affiliées à une fédération nationale de tireurs reconnue par le DDPS; (1)
+g) sont, par l'entremise de l'Association sportive genevoise de tir, affiliées à une fédération nationale de tireurs reconnue par le Département fédéral de la défense, de la
+protection de la population et des sports; (6)
 h) disposent d'une assurance responsabilité civile couvrant les dommages pouvant résulter d'exercices de tir.
 Art. 8 Soumission aux prescriptions fédérales et cantonales
 1 Les sociétés de tir reconnues doivent se conformer aux dispositions fédérales en matière de tir hors du service et au présent règlement.
@@ -95,10 +97,10 @@ autres groupements pratiquant le tir.
 Art. 9 Exécution des exercices fédéraux
 1 Les sociétés de tir s'assurent que les tireurs astreints qui se présentent au stand :
 a) soient impérativement porteurs de leur livret de tir ou de leur livret de performances militaire, le cas échéant et dans la mesure où ils détiennent ce document le jour du tir, de
+
 leur livret de service;
 b) n'aient pas déjà antérieurement accompli, même partiellement, leur tir dans une autre société.
 2 Elles veillent à informer les tireurs qui n'ont pas satisfait aux exigences minimales requises de leur faculté de répéter, immédiatement ou lors d'une séance ultérieure de la même
-
 société, une voire deux fois leur programme obligatoire, la munition nécessaire étant à leur charge.
 Art. 10(1) Dissolution
 Toute dissolution d'une société doit être immédiatement portée à la connaissance du département (5) par les soins de son comité.
@@ -131,7 +133,7 @@ b) la conclusion des contrats de servitude nécessaires et leur inscription au r
 c) la construction et l'entretien des installations proprement dites, qui comprennent :
 1° le stand de tir avec l'espace réservé au tir, la possibilité de nettoyer les armes, le bureau, les installations sanitaires et le magasin de munitions;
 2° les installations électriques, le cas échéant les liaisons avec la ciblerie (sonnerie ou signaux lumineux);
-3° les mesures nécessaires de protection contre le bruit en vertu de l'ordonnance sur la protection contre le bruit (OPB), du 15 décembre 1986;
+3° les mesures nécessaires de protection contre le bruit en vertu de l'ordonnance sur la protection contre le bruit, du 15 décembre 1986;
 4° la ciblerie pour cibles mobiles ou électroniques avec toutes les installations annexes;
 5° les jeux de cadres et de cibles ou les cibles électroniques;
 6° la butte et le parapet devant les cibles avec la plaque blindée réglementaire;
@@ -157,25 +159,23 @@ f) le plan financier de l'opération (charge annuelle prévue d'intérêts et d'
 4 Doivent également être joints les bilans et comptes d'exploitation du requérant pour les 2 dernières années.
 Art. 17 Financement
 1 En vertu des dispositions des articles 13 et 14 du présent règlement, les frais engagés pour l'assainissement, la modernisation et l'entretien courant de ces installations sont - pour la
-part qui leur incombe en vertu de la législation fédérale - mis à la charge de l'ensemble des communes du canton à raison de 0,10 F par habitant et par année.(2)
-2 Au début de chaque année, le département (5) invite les communes à s'acquitter des montants dont elles sont redevables à ce titre; simultanément, il leur communique - fondé sur le
-chiffre de la population résidente au 31 décembre de l'année écoulée - la somme à inscrire à leur projet de budget de l'année suivante.(1)
-3 Les fonds ainsi recueillis sont affectés :
+part qui leur incombe en vertu de la législation fédérale - mis à la charge de l'ensemble des communes du canton. (6)
+2 Les fonds ainsi recueillis sont affectés :
 a) au versement aux propriétaires de stands de la campagne genevoise, à l'exception de celui de Bernex, d'une indemnité pour l'entretien courant de leurs installations à 300 m,
 calculée au prorata du nombre des tireurs astreints les ayant effectivement mises à contribution pour l'accomplissement de leurs tirs obligatoires de l'année précédente. Cette
 indemnité est fixée à 8 F par tireur (0,40 F par coup pour 20 coups);(3)
 b) à la constitution d'une provision permettant de subventionner les réalisations des propriétaires de stands (hormis celui de Bernex) contraints d'adapter leurs installations à 300
 m aux impératifs de l'évolution technologique ou de la protection de l'environnement;
-c) à la couverture de la part incombant aux communes des travaux d'amélioration et d'entretien du stand cantonal de Bernex.
+c) à la couverture de la part incombant aux communes des travaux d'amélioration et d'entretien du stand cantonal de Bernex. (6)
 Art. 18 Commission paritaire de gestion des fonds (1)
 1 Les fonds visés à l'article 17 sont administrés par une commission de gestion de 10 membres, réunissant à parité des représentants du canton et des communes. (2)
 2 Appartiennent à cette commission :
-a) en qualité de représentants du canton :
-1° le conseiller d'Etat chargé du département (5) (qui la préside); (1)
-2° le directeur des affaires militaires; (4)
-3° le directeur de la filiale Genève des arsenaux et places d'armes de la Région Léman (Bière); (4)
-4° un représentant de la direction des bâtiments du département des constructions et des technologies de l'information (5);
-5° le président de la Société cantonale de tir;
+a) en qualité de représentants du canton:
+1° le conseiller d'Etat chargé du département (qui la préside);
+2° le directeur du service des affaires militaires;
+3° le président de la commission cantonale de tir;
+4° un représentant de la direction des bâtiments du département des constructions et des technologies de l'information;
+5° le président de l'Association sportive genevoise de tir. (6)
 b) en qualité de représentants des communes :
 1° le président de l'Association des communes genevoises (ci-après : l'Association);
 2° le secrétaire général de l'Association;
@@ -188,18 +188,18 @@ ponctuel.
 5 La commission se réunit selon les besoins.
 
 6 Ses attributions consistent notamment à :
-a) veiller à une affectation des fonds recueillis conforme aux objectifs énoncés à l'article 17, alinéa 3, du présent règlement et fixer, en fonction des besoins, les montants dévolus
-au financement des opérations en découlant;
-b) donner son accord de principe au sujet des subventions sollicitées en vertu de l'article 17, alinéa 3, du présent règlement et statuer sur leur montant. (2)
+veiller à une affectation des fonds recueillis conforme aux objectifs énoncés à l'article 17, alinéa 2, du présent règlement et fixer, en fonction des besoins, les montants dévolus au
+financement des opérations en découlant;
+donner son accord de principe au sujet des subventions sollicitées en vertu de l'article 17, alinéa 2, du présent règlement et statuer sur leur montant. (6)
 7 Le département (5) assure le secrétariat de la commission. Il est chargé de réunir les informations, de constituer les dossiers et d'émettre les préavis techniques et d'opportunité lui
 permettant de délibérer et rendre ses décisions en connaissance de cause.(1)
-Art. 19 Stand cantonal de Bernex
+Art. 19(6) Stand cantonal de Bernex
 1 La gestion du stand cantonal de Bernex, la maintenance de ses installations techniques ainsi que sa conformité avec les exigences de la protection de l'environnement sont du ressort
-de la filiale Genève des arsenaux et places d'armes de la Région Léman (Bière). La maintenance de ses bâtiments est du ressort de la direction des bâtiments du département des
-constructions et des technologies de l'information.(5)
+du centre d'infrastructure de Saint-Maurice. La maintenance de ses bâtiments est du ressort de la direction des bâtiments du département des constructions et des technologies de
+l'information.
 2 L'utilisation des installations du stand précité donne lieu au paiement de redevances, dont les montants et les modalités sont arrêtés dans le complément au règlement
-d'administration pour l'armée suisse d'une part, dans une convention conclue entre le département des constructions et des technologies de l'information(5) et la Société cantonale de
-tir d'autre part. Le produit net de ces redevances est viré au fonds constitué en vertu de l'article 18, alinéa 3 du présent règlement.(1)
+d'administration pour l'armée suisse d'une part, dans une convention conclue entre le département des constructions et des technologies de l'information et l'Association sportive
+genevoise de tir d'autre part. Le produit net de ces redevances est viré au fonds constitué en vertu de l'article 17 du présent règlement.
 Art. 20(1) Autres stands
 Les propriétaires des autres stands du canton sont également habilités à percevoir de telles redevances auprès des sociétés qui mettent leurs installations à contribution. L'accord
 formel du département(5) - compétent pour homologuer les tarifs pratiqués - doit toutefois être préalablement requis.
@@ -217,7 +217,7 @@ Intitulé
 
 G 1 10.02
 
-R d'application des prescriptions fédérales sur le tir hors du service
+R d’application des prescriptions fédérales sur le tir hors du service
 
 Date d'adoption
 
@@ -232,16 +232,22 @@ Entrée en vigueur
 24.11.2004
 06.12.2004
 30.05.2006
+13.12.2006
 
 01.01.1999
 01.04.2000
 01.01.2005
 01.01.2005
 30.05.2006
+01.01.2007
 
 Modifications :
 1. n.t. : 1/1, 2/1, 4, 7/1, 7/2b, 7/2g, 8/2-3, 10, 11/1, 12/3, 14/3, 16/1, 17/2, 18 (note), 18/2a 1°-2°, 18/7, 19/2, 20, 22/2
 2. n.t. : 15, 17/1, 18/1, 18/6
 3. n.t. : 17/3a
 4. n.t. : 18/2a 2°-3°, 19/1
-5. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (2, 4, 7, 8, 10, 11, 12, 14, 16, 17, 18, 19, 20, 22)
+5. n.t. : rectification selon 7C/1, B 2 05 (2, 4, 7, 8, 10, 11, 12, 14, 16, 17, 18, 19, 20, 22)
+6. n.t. : 1 o -6o cons., 1/3, 2 (note), 2/2k, 7/2b, 7/2g, 17/1, 18/2a, 18/6, 19;
+a. : 5/2, 17/2 (d. : 17/3
+
+17/2)
