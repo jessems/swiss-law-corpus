@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "959.311"
 title: "Verordnung über Sammlungen zu wohltätigen und gemeinnützigen Zwecken"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/2091/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/2093/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/753"
 format: "pdf"
 ---
@@ -205,9 +205,8 @@ Sammlungen zu wohltätigen Zwecken
 
 § 13
 1
-Widerhandlungen gegen die Bestimmungen dieser Verordnung oder Strafgegen die Verfügung der zuständigen Vollzugsbehörden werden mit Haft bestimmungen
-bis zu drei Monaten oder mit Busse bis zu Fr. 2'000.– bestraft. Die beiden
-Strafen können verbunden werden.
+Widerhandlungen gegen Bestimmungen dieser Verordnung oder gegen Strafdie Verfügungen der zuständigen Vollzugsbehörden werden mit Busse bis bestimmungen
+zu Fr. 2'000.– bestraft. 1)
 2
 Strafbar ist auch die fahrlässige Widerhandlung.
 3
@@ -219,5 +218,10 @@ einem gleichen oder ähnlichen Zwecke zuzuführen.
 § 14
 Diese Verordnung tritt rückwirkend ab 1. Januar 1946 in Kraft. Sie ist in Inkrafttreten
 die Sammlung der Amtsblattbeilagen aufzunehmen.
+
+1) Fassung gemäss Ziffer I./6. der Verordnung über die Umsetzung der neuen
+
+Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
+2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 354).
 
 5
