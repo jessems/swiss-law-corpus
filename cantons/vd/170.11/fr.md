@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "170.11"
 title: "LOI sur la responsabilité de l'Etat, des communes et de leurs agents"
 lang: "fr"
-version: "2005-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e2a5c19b-8f7c-4c18-a67c-b35278b69e2f/html"
+version: "2007-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d7109398-84a4-4632-a629-37797eb0a6b3/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22115"
 format: "portal-html"
 ---
@@ -47,7 +47,7 @@ décrète
 | 4. | les professeurs de l'Université ; |
 | 5. | les magistrats de l'ordre judiciaire ; |
 | 6. | le procureur général et ses substituts ; |
-| 7. | Les ministres du culte évangélique réformé ainsi que les prêtres catholiques desservant les communes du district d'Echallens énumérées par l'article 13 de la Constitution ; |
+| 7. | ... |
 | 8. | les membres des commissions permanentes et temporaires ; |
 | 9. | les collaborateurs de l'Etat au sens de loi sur le personnel de l'Etat de Vaud <sup>[^4]</sup> ; |
 | 10. | ... |
