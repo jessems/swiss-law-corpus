@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/122054/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/122081/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -35,9 +35,10 @@ II. Gerichtspräsident
 
 Anordnung von Massnahmen und zum Erlass von Verfügungen, die im summarischen Verfahren zu
 entscheiden sind.
-2 Es betrifft dies namentlich folgende Bestimmungen des Zivilgesetzbuches, des Obligationenrechts und
+2 Es betrifft dies namentlich folgende Bestimmungen des Zivilgesetzbuchs, des Obligationenrechts, des
 
-dieses Gesetzes:
+Bundesgesetzes vom 18. Juni 2004 über die eingetragene Partnerschaft gleichgeschlechtlicher Paare
+(Partnerschaftsgesetz, PartG [SR 211.231]) und dieses Gesetzes: [Einleitungssatz Fassung vom 8. 9. 2005]
 ZGB [Fassung vom 19. 2. 2004]
 Art. 28l. Gegendarstellung in Medien;
 Art. 35. Verschollenerklärung;
@@ -66,8 +67,8 @@ Art. 604 Abs. 2. Anordnung betreffend Verschiebung der Erbschaftsteilung;
 Art. 604 Abs. 3. Anordnung vorsorglicher Massnahmen zum Schutz der Miterben eines zahlungsunfähigen
 Erben;
 Art. 611 Abs. 2. Losbildung bei der Erbteilung;
-Art. 612 Abs. 3. Anordnung der Art der Versteigerung von Erbschaftssachen;
 
+Art. 612 Abs. 3. Anordnung der Art der Versteigerung von Erbschaftssachen;
 Art. 647 Abs. 2 Ziff. 1. Anordnung notwendiger Verwaltungshandlungen bei Miteigentum;
 Art. 662 Abs. 3. Grundbucheintragung bei der ausserordentlichen Ersitzung;
 Art. 699 Abs. 1. Verbot des Betretens von Wald und Weide und der Aneignung wildwachsender Beeren,
@@ -131,8 +132,8 @@ Art. 727f Abs. 2 und 4. Ernennung einer Revisionsstelle einer Aktiengesellschaft
 Handelsregisterführerin oder des Handelsregisterführers und Abberufung derselben;
 Art. 740 Abs. 3, 741 Abs. 2, 823 und 913 Abs. 1. Bestellung und Abberufung von Liquidatorinnen oder
 Liquidatoren der Aktiengesellschaft, der Gesellschaft mit beschränkter Haftung oder der Genossenschaft;
-Art. 809 Abs. 3. Einberufung der Gesellschafterversammlung der Gesellschaft mit beschränkter Haftung
 
+Art. 809 Abs. 3. Einberufung der Gesellschafterversammlung der Gesellschaft mit beschränkter Haftung
 auf Begehren von Gesellschaftern;
 Art. 857 Abs. 3. Kontrollrecht des Genossenschafters;
 Art. 881 Abs. 3. Einberufung der Generalversammlung auf Begehren von Genossenschaftern;
@@ -141,6 +142,14 @@ Art. 1165 Abs. 3. Einberufung der Gläubigerversammlung bei Anleihensobligatione
 Gläubigern;
 Art. 2 Abs. 2 Schlussbestimmungen. Auflösung der Aktiengesellschaft infolge Nichtanpassung an das
 neue Recht.
+PartG [Eingefügt am 8. 9. 2005]
+Art. 13 Abs. 2 und 3. Verfügungen über die Unterhaltspflicht;
+Art. 14 Abs. 2. Ermächtigung eines eingetragenen Partners bei Rechtsgeschäften über die gemeinsame
+Wohnung;
+Art. 15 Abs. 2 und 4. Erweiterung und Entzug der Vertretungsbefugnis eines eingetragenen Partners;
+Art. 16 Abs. 2. Verpflichtung zur Auskunfterteilung;
+Art. 17 Abs. 2 und 4 . Massnahmen bei der Aufhebung des Zusammenlebens;
+Art. 20, 22, 23, 24. Massnahmen zum Schutz des Vermögens eines eingetragenen Partners;
 EG
 Art. 118. Bewilligung von Verboten.
 3 ... [Aufgehoben am 22. 11. 1989]
@@ -149,8 +158,8 @@ Art. 3 [Fassung vom 14. 3. 1995]
 2. Zuständigkeit im ordentlichen Verfahren [Fassung vom 22. 11. 1989]
 1 Der Gerichtspräsident ist der zuständige Richter in allen im ordentlichen Verfahren zu beurteilenden
 
-Fällen des Zivilgesetzbuches, des Obligationenrechtes und dieses Gesetzes, soweit diese nicht einem
-andern Gericht zugewiesen sind.
+Fällen des Zivilgesetzbuchs, des Obligationenrechts, des Partnerschaftsgesetzes und dieses Gesetzes,
+soweit diese nicht einem anderen Gericht zugewiesen sind. [Fassung vom 8. 9. 2005]
 2 Er ist in jedem Fall der zuständige Richter in folgenden vom Zivilgesetzbuch vorgesehenen Fällen:
 
 [Absatz 2 Fassung vom 19. 2. 2004]
@@ -169,6 +178,13 @@ Art. 373. Entmündigung;
 Art. 12a Schlusstitel. Aufhebung von Kindesannahmen, die vor Inkrafttreten der neuen Bestimmungen des
 Bundesgesetzes vom 30. Juni 1972 über die Änderung des Zivilgesetzbuches errichtet und nicht dem
 neuen Recht unterstellt worden sind.
+3 Er ist in jedem Fall der zuständige Richter in folgenden vom Partnerschaftsgesetz vorgesehenen Fällen:
+
+[Eingefügt am 8. 9. 2006]
+
+Art. 3 Abs. 2. Verweigerung der Zustimmung zur Eintragung der Partnerschaft;
+Art. 9 und 10. Ungültigkeitserklärung der eingetragenen Partnerschaft;
+Art. 29 bis 34. Auflösung der eingetragenen Partnerschaft.
 Art. 4 [Fassung vom 14. 3. 1995]
 III. Mietamt [Fassung vom 14. 3. 1995]
 1 Das Mietamt ist die nach Artikel 274a Absatz 1 und 301 OR zuständige Schlichtungsbehörde in Miet-
@@ -181,6 +197,7 @@ Der Präsident des Einwohnergemeinderates oder die von der Gemeinde hierfür bez
 die zuständige Behörde in folgenden vom Zivilgesetzbuch vorgesehenen Fällen:
 Art. 46 Abs. 2. Entgegennahme der Anzeige von Findelkindern und Mitteilung an den Zivilstandsbeamten;
 Art. 333 Abs. 3. Anordnung der erforderlichen Vorkehren betreffend geistesschwache oder geisteskranke
+
 Hausgenossen;
 Art. 720 und 721 Abs. 2. Entgegennahme von Fundanzeigen und Genehmigung der Versteigerung
 gefundener Sachen.
@@ -194,7 +211,6 @@ Art. 84. Aufsicht über die ihrer Bestimmung nach der Gemeinde angehörenden Sti
 Art. 259 Abs. 2 Ziff. 3, 260 a. Anfechtung der Anerkennung der Vaterschaft;
 Art. 261 Abs. 2. Beklagte Partei im Vaterschaftsprozess;
 Art. 490 Abs. 1. Anordnung der Aufnahme eines Inventars bei der Nacherbeneinsetzung;
-
 Art. 504 und 505. Aufbewahrung letztwilliger Verfügungen, die nicht von einem Notar aufbewahrt werden;
 Art. 550. Einleitung des Verfahrens um Verschollenerklärung im Erbgang;
 Art. 551 bis 555. Anordnung der Massregeln zur Sicherung des Erbganges unter Vorbehalt der Art. 58, 59
@@ -234,15 +250,17 @@ Art. 246 Abs. 2. Begehren um Vollziehung von im Interesse des Amtsbezirks oder m
 desselben liegenden Auflagen gegenüber einem Beschenkten.
 Art. 8 [Fassung vom 26. 11. 1998]
 IV. Staatsanwaltschaft [Fassung vom 26. 11. 1998]
-1 Die Staatsanwaltschaft ist die zuständige Behörde in folgenden vom Zivilgesetzbuch vorgesehenen
+1 Die Staatsanwaltschaft ist die zuständige Behörde in folgenden vom Zivilgesetzbuch und vom
 
-Fällen:
-Art.106. Klage auf Ungültigerklärung einer Ehe.
+Partnerschaftsgesetz vorgesehenen Fällen: [Fassung vom 8. 9. 2005]
+ZGB Art.106. Klage auf Ungültigerklärung einer Ehe;
+PartG Art. 9 Abs. 2. Klage auf Ungültigerklärung der eingetragenen Partnerschaft.
 2 Die Zuständigkeit der Staatsanwaltschaft nach Massgabe der bestehenden Vorschriften bleibt
 
 vorbehalten.
 Art. 9 [Fassung vom 14. 3. 1995]
 V. Regierungsrat
+
 Der Regierungsrat oder die von ihm bezeichnete Direktion ist die zuständige Behörde in folgenden vom
 Zivilgesetzbuch und vom Obligationenrecht vorgesehenen Fällen:
 ZGB [Fassung vom 19. 2. 2004]
@@ -258,7 +276,6 @@ Art. 885. Ermächtigung von Geldinstituten oder Genossenschaften zum Abschluss v
 Viehverpfändungen;
 Art. 907. Bewilligung zum Betrieb des Pfandleihgewerbes;
 Art. 12b Schlusstitel. Unterstellung bisheriger Adoptionen unter das neue Recht; [Eingefügt am 6. 2. 1973]
-
 Art. 59 Schlusstitel ZGB. Erteilung der Bewilligung zur Eheschliessung an Ausländer.
 OR
 Art. 246 Abs.2. Begehren um Vollziehung von im Interesse des Kantons oder mehrerer Amtsbezirke
@@ -301,6 +318,7 @@ B. Veröffentlichung
 I. Im allgemeinen
 Die durch das Bundeszivilrecht und die kantonalen Ausführungsbestimmungen vorgeschriebenen
 Veröffentlichungen und die amtlichen Mitteilungen der Behörden erfolgen in den Amtsanzeigern und für
+
 Gemeinden, für welche keine Amtsanzeiger bestehen, in einem der Amtsblätter.
 Art. 14 [Fassung vom 8. 2. 1978]
 II. Besondere Bekanntmachung
@@ -312,7 +330,6 @@ Art. 15
 2. Dreimalige Bekanntmachung
 In den Fällen der Artikel 36, 555, 558, 582, 662, 43 Schlusstitel ZGB und des Artikels 68 EG muss die
 Bekanntmachung dreimal nacheinander geschehen.
-
 Art. 16
 III. Im Handelsamtsblatt
 1 Die vom Zivilgesetzbuch und vom Obligationenrecht vorgeschriebene Publikation im Schweizerischen
@@ -397,7 +414,6 @@ Körperschaften nach kantonalem Recht [ Fassung vom 26. 11. 1998]
 
 Schwellengenossenschaften, Wassergenossenschaften, Flurgenossenschaften, Viehversicherungskassen
 (Viehversicherungsgesetz [Aufgehoben durch Kantonales Landwirtschaftsgesetz vom 16. 6. 1997; BSG 910.1]
-
 vom 5. Februar 1974) und dergleichen dem kantonalen Recht unterstellte Körperschaften erhalten das
 Recht der Persönlichkeit ohne Eintragung in das Handelsregister durch die staatliche Genehmigung ihrer
 Statuten und Reglemente.
@@ -444,6 +460,7 @@ bezeichnete Amtsstelle oder der für das Kind ernannte Beistand (Art. 309 ZGB [S
 und nimmt ihre Antworten zu Protokoll.
 Art. 22 [Fassung vom 8. 2. 1978]
 D. Elterliche Sorge
+
 I. Entziehung [Fassung vom 19. 2. 2004]
 1 Soll den Eltern nach Artikel 311 ZGB die elterliche Sorge [Fassung vom 19. 2. 2004] entzogen werden, so
 
@@ -460,7 +477,6 @@ II. Wiederherstellung
 Gründe dem Regierungsstatthalter einzureichen, der, wenn der Antrag nicht von der
 Vormundschaftsbehörde herrührt, diese darüber einvernimmt, allfällige Erhebungen macht, seinen
 Entscheid fällt und den Eltern und der Vormundschaftsbehörde eröffnet.
-
 2 Die Wiederherstellung der elterlichen Sorge [Fassung vom 19. 2. 2004] von Amtes wegen erfolgt nach
 
 Anhörung der Eltern, sowie der Vormundschaftsbehörde.
@@ -526,7 +542,6 @@ Vereinen und Bürgern in Anspruch zu nehmen, die sich für die Besorgung solcher
 vom 29. 10. 1997] für ausländische Kinder in Familienpflege und für Kinder in Heimpflege Anträge zu
 
 stellen.
-
 3 Notwendige Massnahmen treffen sie in Zusammenarbeit mit dem Inhaber der Obhut über das
 
 Pflegekind und den zuständigen Kindesschutzbehörden (Art. 315 und 315 a ZGB [SR 210]).
@@ -572,6 +587,7 @@ V. Anhörung von Kindern bei Anordnungen betreffend Kinderbelange
 Treffen die vormundschaftlichen Behörden Anordnungen, welche Kinderbelange betreffen (Art. 134, 298f.
 und 314 Ziffer 1 ZGB), so sind die Bestimmungen über die Anhörung von Kindern gemäss Artikel 304e
 des Gesetzes vom 7. Juli 1918 über die Zivilprozessordnung (ZPO [BSG 271.1]) sinngemäss anwendbar.
+
 Art. 27 [Fassung vom 23. 6. 1993]
 F. Vormundschaftsordnung
 I. Vormundschaftliche Behörden
@@ -588,7 +604,6 @@ Vormundschaftskreis vereinigen. [Fassung vom 20. 11. 2002]
 3 Die bezüglichen Reglemente unterliegen der Genehmigung der zuständigen Stelle der Justiz-,
 
 Gemeinde- und Kirchendirektion [Fassung vom 29. 10. 1997] .
-
 Art. 28 [Fassung vom 22. 11. 1989]
 2. Burgerliche Vormundschaftsbehörde [Fassung vom 19. 2. 2004]
 1 Den Burgergemeinden und burgerlichen Korporationen, die bis dahin die Vormundschaftspflege
@@ -647,7 +662,6 @@ und der Betroffene nicht widerspricht.
 2 Die persönliche Anhörung des Betroffenen kann unterbleiben, wenn nach ärztlichem Gutachten hiervon
 
 erhebliche Nachteile für die Gesundheit des Betroffenen zu befürchten sind oder der Betroffene nach dem
-
 unmittelbaren Eindruck des Regierungsstatthalters offensichtlich nicht in der Lage ist, seinen Willen kund
 zu tun.
 3 Unterzieht sich der zu Bevormundende dem Antrag, so verfügt der Regierungsstatthalter die
@@ -695,6 +709,7 @@ geben.
 Erhebungen vorzunehmen und die geeignet erscheinenden Beweismassnahmen zu treffen; den Parteien
 ist Gelegenheit zur Stellungnahme zu geben. Werden die Akten als vollständig erachtet, entscheidet der
 Appellationshof und eröffnet sein Urteil den Beteiligten und dem Regierungsstatthalter.
+
 Art. 37 [Fassung vom 22. 10. 1961]
 5. Kostentragung
 1 Die Kosten des Verfahrens trägt der zu Bevormundende, wenn dem Antrag ganz oder teilweise
@@ -750,6 +765,7 @@ Pflegekinder (Art. 26 EG) kann einem ständigen Amtsvormund übertragen werden, 
 angemessen zu entschädigen ist.
 Art. 42
 V. Ablehnung des Amtes des Vormundes [Fassung vom 14. 3. 1995]
+
 Ausser den in Artikel 383 ZGB, 1 bis 5, genannten Fällen können die Übernahme des
 vormundschaftlichen Amtes ablehnen: die Mitglieder des Regierungsrates und des Obergerichts, die
 Staatsanwälte, Regierungsstatthalter und Gerichtspräsidenten.
@@ -763,7 +779,6 @@ VII. Aufbewahrung der Wertschriften u. dgl., Anlage der Barschaft [Fassung vom 1
 1 Wertschriften, Kostbarkeiten, wichtige Dokumente und dergleichen sind von der
 
 Vormundschaftsbehörde in Verwahrung zu nehmen und an sicherem Orte aufzubewahren.
-
 2 Bares Geld kann bei der Schweizerischen Nationalbank, der Kantonalbank oder bei anderen
 
 Bankinstituten, die von der Vormundschaftsbehörde unter ihrer Verantwortlichkeit (Art. 426 ZGB) zu
@@ -809,6 +824,7 @@ lassen.
 Art. 49
 4. Prüfung und Genehmigung
 a Durch die Vormundschaftsbehörde
+
 1 Die Vormundschaftsbehörde prüft die Rechnung sowohl hinsichtlich der gesetzlichen Erfordernisse als
 
 der Zweckmässigkeit der einzelnen Verhandlungen und der Richtigkeit.
@@ -825,7 +841,6 @@ einzufinden.
 2 Der Regierungsstatthalter prüft die Rechnung, wie es in Artikel 49 EG vorgeschrieben ist, bestätigt oder
 
 berichtigt das Befinden der Vormundschaftsbehörde und bestimmt bei dem Ergebnis der Rechnung die
-
 Summe, die der Vormund von dem Bevormundeten oder dieser vom Vormund zu fordern hat.
 3 Die Passation ist in die Rechnungsschrift einzutragen und der Vormundschaftsbehörde und, soweit
 
@@ -868,6 +883,7 @@ Art. 53b [Eingefügt am 19. 2. 2004]
 XII. Fürsorgerische Freiheitsentziehung
 Die fürsorgerische Freiheitsentziehung richtet sich nach den Bestimmungen des besonderen Gesetzes.
 Art. 54
+
 G. Ertragsgemeinderschaft [Fassung vom 22. 11. 1989]
 Die Festsetzung des Anteils am Reingewinn einer Ertragsgemeinderschaft nach Artikel 347 ZGB findet
 bei Grundstücken durch die in Artikel 113 Ziffer 1 EG genannten ständigen Kommissionen statt.
@@ -879,7 +895,6 @@ H. Heimstätten [Fassung vom 22. 11. 1989]
 Vierter Abschnitt: Erbrecht
 Art. 56
 A. Pflichtteilsrecht der Geschwister
-
 ... [Aufgehoben am 22. 11. 1989]
 Art. 57 [Fassung vom 20. 5. 1973]
 B. Erbberechtigtes Gemeinwesen
@@ -916,6 +931,7 @@ Die Aufnahme eines Inventars wird angeordnet:
 3. wenn einer der Erben sie verlangt;
 4. wenn der Vater oder die Mutter gestorben ist und unmündige Kinder vorhanden sind.
 Art. 61 [Fassung vom 21. 5. 2000]
+
 2. Verfahren
 1 Das Erbschaftsinventar wird durch eine im Notariatsregister des Kantons Bern eingetragene Notarin
 
@@ -931,7 +947,6 @@ III. Aufbewahrung letztwilliger Verfügungen
 
 Notariatsregister des Kantons Bern eingetragenen Notar liquidiert, so bleibt die Verfügung in der
 Verwahrung der Notarin oder des Notars. [Fassung vom 22. 11. 2005]
-
 Art. 63
 D. Öffentliches Inventar
 I. Zuständige Behörde
@@ -978,6 +993,7 @@ Art. 67
 
 für die Gläubiger ungefährliche Weise fortgesetzt wird, wenn eine Unterbrechung des Geschäftsbetriebes
 der Erbschaft zum Nachteil gereichen könnte.
+
 2 Die Fortsetzung des Geschäftes durch einen Erben bedarf der Genehmigung des
 
 Regierungsstatthalters, der, wenn die Miterben es verlangen, auch die Sicherstellung verfügen kann (Art.
@@ -994,7 +1010,6 @@ Regierungsstatthalteramt einzureichen.
 3 Jedem Ansprecher ist auf sein Verlangen und auf Kosten der Erbschaft eine Bescheinigung über die
 
 erfolgte Ansprache einzuhändigen.
-
 Art. 69
 IV. Fristverlängerung
 Über Fristverlängerungsgesuche im Sinne des Artikels 587 Abs. 2 ZGB entscheidet der
@@ -1033,6 +1048,7 @@ IV. Massaverwalter und Schätzer
 
 eine angemessene Entschädigung. Die Regierungsstatthalterin oder der Regierungsstatthalter bestimmt
 sie nach Arbeitsaufwand und Umfang des reinen Vermögens.
+
 2 Die Regierungsstatthalterin oder der Regierungsstatthalter bestimmt die Entschädigung der
 
 beigezogenen Schätzerinnen oder Schätzer.
@@ -1047,7 +1063,6 @@ A. Zugehör
 
 Geschäftsbetrieb dienenden Beweglichkeiten, wie Maschinen, Hotelmobiliar und dergleichen, als Zugehör
 und können als solche mit den Gebäuden mitverpfändet werden.
-
 2 Für den neuen Kantonsteil tritt diese Bestimmung mit der Annahme dieses Gesetzes durch das Volk in
 
 Kraft und gilt nach Inkrafttreten des Zivilgesetzbuches als Ausdruck bisheriger Übung.
@@ -1094,6 +1109,7 @@ III. Dauernde Bodenverschiebung
 Die Gemeinden bezeichnen im Rahmen der amtlichen Vermessung die Gebiete mit dauernder
 Bodenverschiebung gemäss Artikel 660a ZGB [SR 210].
 Art. 79 [Fassung vom 7. 6. 1970]
+
 C. Nachbarrecht
 I. Bauten und Pflanzungen
 1. Grenzabstände
@@ -1110,7 +1126,6 @@ die seitliche Umfassungsmauer nicht an die Grenze stellt, einen Grenzabstand von
 erstellt, so ist der Anbau im gleichen Umfang gestattet.
 Art. 79a [Eingefügt am 7. 6. 1970]
 2. An- und Nebenbauten
-
 Für eingeschossige An- und Nebenbauten, die nicht für den dauernden Aufenthalt von Menschen oder
 Tieren bestimmt sind, genügt ein Grenzabstand von 2 m, sofern die mittlere Fassadenhöhe dieser Bauten
 4 m und ihre Grundfläche 60 m2 nicht übersteigen.
@@ -1152,6 +1167,7 @@ der beteiligten Nachbarn an der Brandmauer festzulegen ist.
 
 können im Grundbuch angemerkt werden.
 Art. 79g [Eingefügt am 7. 6. 1970]
+
 c Erhöhung
 Jeder Miteigentümer ist berechtigt, die Brandmauer auf seine Kosten zu erhöhen oder tiefer in den Boden
 hinunterzuführen. Baut der Nachbar an das neuerstellte Mauerstück an, so hat er sich gemäss Artikel 79f
@@ -1168,7 +1184,6 @@ Neigung natürlich entstandener oder genügend gesicherter Böschungen vorbehalt
 3 Die Stützmauer darf an die Grenze gestellt werden. Dient sie der Auffüllung, so darf sie den
 
 gewachsenen Boden des höher gelegenen Grundstückes höchstens um 1,20 m überragen.
-
 Art. 79i [Eingefügt am 7. 6. 1970]
 b Eigentum
 1 Eine Stützmauer, welche auf der Grenze steht, gilt als Bestandteil des Grundstücks, dessen Eigentümer
@@ -1213,6 +1228,7 @@ Heimatschutzes und des Schutzes von Alleen.
 Art. 79n [Eingefügt am 7. 6. 1970]
 11. Benützung von Mauern an der Grenze
 An Mauern und Wänden, die sich an oder auf der Grenze befinden, darf der Nachbar unentgeltlich
+
 unschädliche Vorrichtungen, namentlich Spaliere, anbringen.
 Art. 79o [Eingefügt am 7. 6. 1970]
 12. Betreten des nachbarlichen Grundes
@@ -1228,7 +1244,6 @@ Marchlinien sind überdies fortwährend auf wenigstens einen Meter Breite offen 
 2 Wo der Wald an offenes Land grenzt, soll der Waldsaum bei Neuanlagen auf fünf Meter Breite und bei
 
 Wiederverjüngung bisheriger Waldbestände auf wenigstens drei Meter Distanz von der Marchlinie
-
 zurückgenommen werden. Führt ein Weg oder ein Graben längs der Marche, so darf die Breite desselben
 in diesen Abstand einbezogen werden.
 Art. 81
@@ -1272,6 +1287,7 @@ Art. 84
 II. Schutzvorrichtungen gegen Naturereignisse
 Dem Staat und den Gemeinden steht das Recht zu, behufs Erstellung von Schutzvorrichtungen gegen
 Naturereignisse wie Lawinen, Schneewehen, Erdrutsche, Überschwemmungen und dergleichen die
+
 Abtretung des nötigen Grund und Bodens oder die Einräumung dinglicher Rechte gegen volle
 Entschädigung zu verlangen. Schon bestehende derartige Schutzvorrichtungen dürfen ohne Zustimmung
 des Gemeinderates nicht beseitigt werden.
@@ -1284,7 +1300,6 @@ IV. Vermessungszeichen
 ... [Aufgehoben am 15. 1. 1996]
 Art. 87 bis 100
 V. Bodenverbesserungen
-
 ... [Aufgehoben am 26. 5. 1963]
 Art. 101
 E. Fortleitung von Quellen
@@ -1326,6 +1341,7 @@ Art. 105
 1 Zum Erwerb der Kuhrechte und dinglicher Rechte an denselben bedarf es der Eintragung in das
 
 Seybuch.
+
 2 Kuhrechte können veräussert und verpfändet werden, doch ist eine Verteilung unter einem Viertel
 
 Kuhrecht untersagt und darf nicht in das Seybuch eingetragen werden.
@@ -1343,7 +1359,6 @@ Die Verpfändung ist von Amtes wegen in das Seybuch einzutragen.
 Anteilhaber, die gleichzeitig über mindestens zwei Drittel der Kuhrechte verfügen, auf die Führung des
 Seybuches verzichtet werden; in diesem Falle stehen die Rechtsverhältnisse an der Alp unter den
 Bestimmungen des Miteigentums.
-
 Art. 107
 H. Grundpfandrechte
 I. Einseitige Ablösung
@@ -1385,6 +1400,7 @@ geordneten Beiträge der Grundeigentümer an den Kosten der Erstellung und des U
 Strasse, Trottoirs, Abzugskanälen, Beleuchtungs- und Wasserleitungsanlagen und dergleichen
 auf den betreffenden Grundstücken. Die Gemeinden sind berechtigt, dieses Pfandrecht in das
 Grundbuch eintragen zu lassen;
+
 7. zu Gunsten der Gemeinde, allen übrigen Pfandrechten nachgehend, zur Sicherung ihres
 Rückforderungsanspruchs für die dem Grundeigentümer auf Grund des Sozialhilfegesetzes
 gewährte wirtschaftliche Hilfe auf den Grundstücken des Hilfeempfängers. [Eingefügt am 11. 6.
@@ -1399,7 +1415,6 @@ Art. 111
 2. Anmeldung von Eigentümer- oder Inhabertiteln
 Die Anmeldung für die Eintragung eines Eigentümer- oder Inhaberpfandtitels hat, wenn sie nicht vom
 Eigentümer dem Grundbuchverwalter persönlich eingereicht wird, durch einen Notar zu geschehen.
-
 Art. 112
 3. Schuldenabzug
 ... [Aufgehoben am 14. 3. 1995]
@@ -1445,7 +1460,9 @@ IV. Retentionsrecht des Staates
 1 Dem Staate steht an den Effekten und dem baren Gelde, die eine verhaftete Person bei ihrer Verhaftung
 
 in den Händen hat, sowie an den im Strafverfahren beschlagnahmten Gegenständen, Waren und Geldern,
-soweit diese dem Angeschuldigten zurückzuerstatten wären, ein gesetzliches Retentionsrecht öffentlichrechtlicher Natur zur Deckung der Staatskosten und allfälliger Bussen zu, zu denen der Angeschuldigte
+soweit diese dem Angeschuldigten zurückzuerstatten wären, ein gesetzliches Retentionsrecht öffentlich-
+
+rechtlicher Natur zur Deckung der Staatskosten und allfälliger Bussen zu, zu denen der Angeschuldigte
 rechtskräftig verurteilt wird. Von diesem Retentionsrecht sind Gegenstände befreit, die gemäss Artikel 92
 SchKG [SR 281.1] der Pfändung nicht unterliegen.
 2 Im Rahmen der Voruntersuchung hat der Untersuchungsrichter die zur Sicherstellung des
@@ -1464,7 +1481,6 @@ verwendet. [Fassung vom 22. 11. 1989; Abs. 3–5 entsprechen den bisherigen Abs.
 Berechtigten herauszugeben. Wird dieser Nachweis erst nach der Verwertung erbracht, so wird der Erlös
 unter Abzug der Verwertungskosten dem Eigentümer ausgehändigt. [Fassung vom 22. 11. 1989; Abs. 3–5
 entsprechen den bisherigen Abs. 2–4]
-
 5 Bleibt zufolge Ausübung des staatlichen Retentionsrechtes eine vom Verletzten für den gerichtlich oder
 
 durch Vergleich festgesetzten Schadenersatz angehobene Betreibung erfolglos, oder ist von einer solchen
@@ -1505,6 +1521,7 @@ Art. 121a [Fassung vom 14. 3. 1995]
 Ia. Elektronische Datenverarbeitung
 Die Justiz-, Gemeinde- und Kirchendirektion kann im Rahmen der Vorschriften des Bundes die Führung
 des Grundbuches mit Hilfe der elektronischen Datenverarbeitung verfügen.
+
 Art. 122 [Fassung vom 14. 3. 1995]
 II. Kreisgrundbuchämter
 1. Kreiseinteilung
@@ -1591,6 +1608,7 @@ Art. 126
 IV. Eintragung ins Grundbuch
 1. Öffentliche Grundstücke
 Die öffentlichen Grundstücke des Staates und der Gemeinden sind in das Grundbuch aufzunehmen.
+
 Art. 127
 2. Alignementspläne
 ... [Aufgehoben am 7. 6. 1970]
@@ -1601,7 +1619,6 @@ wegen zur Eintragung in das Grundbuch anzumelden.
 Art. 129
 ... [Aufgehoben am 14. 12. 2004]
 Art. 130
-
 V. Grundbuchgebühren
 ... [Aufgehoben am 14. 3. 1995]
 Art. 131
@@ -1641,6 +1658,7 @@ B. Verbot der Güterschlächterei
 ... [Aufgehoben am 5. 12. 1986]
 Art. 136 [Fassung vom 14. 3. 1995]
 C. Hinterlegung von Miet- und Pachtzinsen [Fassung vom 14. 3. 1995]
+
 Die Hinterlegung von Miet- und Pachtzinsen nach Artikel 259 g und 288 Absatz 1 OR hat beim Mietamt
 am Ort der Miet- oder Pachtsache zu erfolgen.
 Art. 137
@@ -1654,7 +1672,6 @@ betreffend den Wucher [Aufgehoben, jetzt G vom 4. 11. 1992 über Handel und Gewe
 hinsichtlich der Stellenvermittler diejenigen des Konkordats vom 8. Januar 1887 zum Schutze junger Leute
 in der Fremde [Durch G vom 5. 10. 1952 über die Arbeitsvermittlung und die Arbeitslosenversicherung ist der
 Kanton Bern von diesen Bestimmungen zurückgetreten.] und der Vollziehungsverordnung vom 13. Februar
-
 1892 über die Stellenvermittlung von Dienstboten im Inlande [Durch G vom 5. 10. 1952 über die
 Arbeitsvermittlung und die Arbeitslosenversicherung ist der Kanton Bern von diesen Bestimmungen
 zurückgetreten.] zur Anwendung.
@@ -1693,6 +1710,7 @@ Art. 141 bis 156
 ... [Aufgehoben am 22. 11. 1989]
 Art. 157
 Familiengüter
+
 1 Für die im alten Kantonsteile bestehenden Familienkisten und Familienstiftungen bleiben die
 
 Bestimmungen des Gesetzes vom 6. Mai 1837 [BSG 212.225.1] vorbehalten.
@@ -1707,7 +1725,6 @@ zweimal zu veröffentlichen.
 Art. 159
 II. Weide-, Holznutzungsrechte u. dgl.
 ... [Aufgehoben am 14. 3. 1995]
-
 Art. 160
 B. Grundpfandrechte
 I. Neuausfertigung der Pfandtitel
@@ -1752,6 +1769,7 @@ ausgefertigten neuen Titel darf keine Gebühr erhoben werden.
 
 Titel darf keine Prozentgebühr, sondern nur eine fixe Gebühr erhoben werden, deren Höhe durch ein
 Dekret des Grossen Rates festzusetzen ist.
+
 3 Die Kosten der Anmeldung tragen die Beteiligten gemeinsam.
 
 Art. 165
@@ -1764,7 +1782,6 @@ Hypothekarkasse.
 2. Der Grundpfandverschreibung des neuen Rechtes: die Titel über vorbehaltene Pfandrechte im
 alten Kantonsteil, wie Kaufbeilen, Abtretungsbeilen, sowie die Schadlosbriefe; die übrigen «titres
 hypothécaires» des neuen Kantonsteils.
-
 3. Dem gesetzlichen Pfandrecht des Artikels 837 ZGB: im neuen Kantonsteil die im Artikel 2103
 Ziffern 1, 3 und 4 des französischen Zivilgesetzbuches vorgesehenen Vorzugsrechte der
 Verkäufer, der Miterben und Miteigentümer und der Baumeister, Bauunternehmer, Maurer und
@@ -1811,6 +1828,7 @@ Verlangen der Beteiligten in zulässige dingliche Rechte (z. B. Miteigentum oder
 umzuwandeln und als solche einzutragen oder in zweckdienlicher Weise anzumerken.
 Art. 170 [Fassung vom 14. 3. 1995]
 IV. Leitung der Bereinigungs- und Einführungsarbeiten [Fassung vom 14. 3. 1995]
+
 1 Für die Leitung der Arbeiten zur Bereinigung der kantonalen Grundbücher und zur Einführung des
 
 Schweizerischen Grundbuches ernennt der Regierungsrat für das ganze Kantonsgebiet einen besonderen
@@ -1865,6 +1883,7 @@ entsprechend besonders zu ordnen. Der Grosse Rat stellt ferner die geeigneten Vo
 Amtsdauer der Betreibungsbeamten mit derjenigen der andern vom Volke gewählten Bezirksbeamten in
 Übereinstimmung zu bringen.
 Art. 177
+
 E. Aufhebung des kantonalen Zivilrechtes
 1 Die zivilrechtlichen Bestimmungen der kantonalen Gesetzgebung sind mit dem Inkrafttreten dieses
 
@@ -1878,7 +1897,6 @@ insbesondere das französische Zivilgesetz- und Zivilprozessbuch. [Fassung vom 2
 Erlasse.
 Art. 178
 F. Inkrafttreten des Gesetzes
-
 1 Dieses Gesetz tritt auf 1. Januar 1912 in Kraft.
 2 Die Bestimmungen in Artikel 2, 3, 9 und 14 dieses Gesetzes, die sich auf das Obligationenrecht
 
@@ -1921,6 +1939,7 @@ GS II/457, in Kraft am 1. 1. 1912
 7. 6. 1970 G
 Baugesetz, GS 1970/203 (Art. 118), in Kraft am 1. 1. 1971
 7. 6. 1970 G
+
 über Grundsätze des verwaltungsinternen Verfahrens sowie die Delegation von Verwaltungsbefugnissen
 des Regierungsrates, GS 1970/210 (Art. 18), in Kraft am 1. 1. 1971
 7. 6. 1970 G
@@ -1932,7 +1951,6 @@ GS 1972/300, in Kraft am 1. 1. 1973
 6. 2. 1973 G
 GS 1973/54, in Kraft am 1. 8. 1973
 20. 5. 1973 G
-
 Gemeindegesetz, GS 1973/178 (Art. 151, Buchst. d), BSG 170.11, in Kraft am 1. 1. 1974
 16. 2. 1977 G
 GS 1977/42, in Kraft am 1. 7. 1977
@@ -1973,9 +1991,12 @@ Steuergesetz, BAG 00–124 (Art. 290), in Kraft am 1. 1. 2001
 über die öffentliche Sozialhilfe, BAG 01–84 (Art. 88), in Kraft am 1. 1. 2002
 20.11.2002 G
 BAG 03–44, in Kraft am 1. 8. 2003
+
 19.2.2004 G
 über die Zivilprozessordnung; BAG 04–70 (II.), in Kraft am 1. 1. 2005
 14.12.2004 G
 BAG 05–46, in Kraft am 1. 8. 2005
+8.9.2005 G
+BAG 06–39, in Kraft am 1. 1. 2007
 22.11.2005 G
 Notariatsgesetz, BAG 06–40 (Art. 63), in Kraft am 1. 7. 2006
