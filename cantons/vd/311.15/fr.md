@@ -3,289 +3,163 @@ jurisdiction: "VD"
 number: "311.15"
 title: "LOI pénale vaudoise"
 lang: "fr"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/98118/fr"
+version: "2007-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/3e41c4e9-59b2-48b7-ac96-e9ca8fcd5500/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19239"
-format: "pdf"
+format: "portal-html"
 ---
 
-311.15
 LOI
+
 pénale vaudoise
+
 (LPén)
-du 19 novembre 1940 (état: 01.05.2005)
+
+du 19 novembre 1940
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
 
-PARTIE I
+# Partie I Dispositions générales
 
-DISPOSITIONS GÉNÉRALES
+## Titre I Dispositions diverses
 
-TITRE I
+###### Art. 1 Légalité des peines
 
-DISPOSITIONS DIVERSES
+<sup>1</sup> Nul ne peut être puni s'il n'a commis un acte expressément réprimé par la loi.
 
-Art. 1
-1
+###### Art. 2[^1]
 
-Légalité des peines
+<sup>1</sup> Le Conseil d'Etat peut prévoir la peine d'amende comme sanction de ses arrêtés et règlements d'exécution.
 
-Nul ne peut être puni s'il n'a commis un acte expressément réprimé par la loi.
+<sup>2</sup> Les autorités communales peuvent prévoir, comme sanction de leurs règlements municipaux, les peines d'amende prévues par la loi.
 
-Art. 2
-1
+###### Art. 3 Renvoi aux infractions du Code pénal
 
-Le Conseil d'Etat peut prévoir, comme sanction de ses arrêtés et règlements d'exécution, des peines d'arrêts et d'amende, sans préjudice des peines disciplinaires.
-2
+<sup>1</sup> Lorsque la législation vaudoise renvoie aux infractions prévues par le Code pénal , les dispositions générales de ce code sont seules applicables.
 
-Les autorités communales peuvent prévoir, comme sanction de leurs règlements
-municipaux, les peines d'amende prévues par la loi.
-Art. 3
+###### Art. 4 Définitions[^2]
 
-Renvoi aux infractions du Code pénal
+<sup>1</sup> Les dispositions du Code pénal relatives aux définitions légales (art. 110) sont applicables, à titre de droit cantonal supplétif, aux infractions du droit cantonal.
 
-1
+<sup>2</sup> Par autorité cantonale ou collaborateur cantonal, l'on entend aussi ceux des districts, cercles, communes, associations ou fractions de communes.
 
-Lorsque la législation vaudoise renvoie aux infractions prévues par le Code
-pénal A, les dispositions générales de ce code sont seules applicables.
-Art. 4
+## Titre II Délits et contraventions
 
-Définitions 3
+###### Art. 5 Délits et contraventions[^3]
 
-1
+<sup>1</sup> Sont réputées délits les infractions du droit cantonal pour lesquelles est prévue une peine privative de liberté jusqu'à trois ans ou une peine pécuniaire.
 
-Les dispositions du Code pénal relatives aux définitions légales (art. 110) sont applicables, à titre de droit cantonal supplétif, aux infractions du droit cantonal.
-2
+<sup>2</sup> Sont réputées contraventions les infractions du droit cantonal pour lesquelles est prévue l'amende.
 
-Par autorité cantonale ou collaborateur cantonal, l'on entend aussi ceux des districts, cercles, communes, associations ou fractions de communes.
+###### Art. 6 …[^4]
 
-311.15
+## Titre III Délits
 
-L. pénale vaudoise
+###### Art. 7 Droit supplétif
 
-TITRE II
+<sup>1</sup> Sous réserve des règles de la présente loi, les dispositions générales du Code pénal concernant les crimes et délits sont applicables, à titre de droit cantonal supplétif, aux délits du droit vaudois.
 
-DÉLITS ET CONTRAVENTIONS
+###### Art. 8 Acte ordonné par un magistrat ou un collaborateur cantonal[^5]
 
-Art. 5
-1
+<sup>1</sup> Le juge peut atténuer la peine à l'égard de celui qui a agi en exécution de l'ordre d'un magistrat ou d'un collaborateur cantonal. Il peut même, suivant les circonstances, libérer l'inculpé de toute peine.
 
-Sont réputées délits les infractions du droit cantonal pour lesquelles est prévue,
-avec ou sans amende, une peine privative de liberté de plus de trois mois.
+###### Art. 9 …[^6]
 
-2
+###### Art. 10 Retrait de dénonciation
 
-Sont réputées contraventions les autres infractions du droit cantonal.
+<sup>1</sup> Dans les cas où la loi subordonne la poursuite pénale à la dénonciation d'une autorité, celle-ci peut retirer sa dénonciation jusqu'à la clôture des débats du tribunal de première instance. Ce retrait est définitif.
 
-Art. 6
-1
+###### Art. 11 Peines
 
-Lorsque le droit cantonal prévoit une peine privative de liberté qui n'excède pas
-trois mois, celle-ci est légalement remplacée par celle des arrêts.
+<sup>1</sup> Les peines applicables aux délits cantonaux sont celles que prévoient les dispositions spéciales de la présente loi et des autres lois cantonales.
 
-TITRE III
-Art. 7
+## Titre IV Contraventions
 
-DÉLITS
-Droit supplétif
+###### Art. 12 Contraventions[^7]
 
-1
+<sup>1</sup> Les contraventions sont soumises aux dispositions générales de la loi sur les contraventions[^8] .
 
-Sous réserve des règles de la présente loi, les dispositions générales du Code pénal concernant les crimes et délits sont applicables, à titre de droit cantonal supplétif, aux délits du droit vaudois.
-Art. 8
+# Partie II Dispositions spéciales
 
-Acte ordonné par un magistrat ou un collaborateur cantonal 3
+###### Art. 13 Droit cantonal
 
-1
+<sup>1</sup> Les infractions du droit pénal vaudois sont celles que prévoient la législation spéciale du canton et les dispositions qui suivent.
 
-Le juge peut atténuer la peine à l'égard de celui qui a agi en exécution de l'ordre
-d'un magistrat ou d'un collaborateur cantonal. Il peut même, suivant les circonstances, libérer l'inculpé de toute peine.
-Art. 9
+###### Art. 14 Renvoi au droit fédéral
 
-Délit commis par les membres d'une collectivité
+<sup>1</sup> Les infractions aux prescriptions cantonales d'administration concernant:
 
-1
-
-Lorsqu'un délit est commis par les membres d'une autorité ou par les organes
-d'une personne morale, la peine ne peut être prononcée que contre les personnes
-physiques qui ont commis le délit ou qui y ont pris part.
-
-2
-
-Toutefois, lorsque ces personnes ne peuvent être déterminées, la peine est prononcée contre la personne morale. Seule l'amende peut être prononcée, sans préjudice des mesures accessoires prévues par la disposition applicable.
-Art. 10
-
-Retrait de dénonciation
-
-1
-
-Dans les cas où la loi subordonne la poursuite pénale à la dénonciation d'une autorité, celle-ci peut retirer sa dénonciation jusqu'à la clôture des débats du tribunal de
-première instance. Ce retrait est définitif.
-Art. 11
-1
-
-Peines
-
-Les peines applicables aux délits cantonaux sont celles que prévoient les dispositions spéciales de la présente loi et des autres lois cantonales.
-
-Dispositions d'application du Code pénal
-
-TITRE IV
-
-311.15
-
-CONTRAVENTIONS
-
-Art. 12
-1
-
-Les contraventions sont soumises aux dispositions générales de la loi sur la répression des contraventions A.
-
-PARTIE II
-Art. 13
-
-DISPOSITIONS SPÉCIALES
-
-Droit cantonal
-
-1
-
-Les infractions du droit pénal vaudois sont celles que prévoient la législation spéciale du canton et les dispositions qui suivent.
-Art. 14
-
-1
-
-Renvoi au droit fédéral
-
-Les infractions aux prescriptions cantonales d'administration concernant:
 les timbres officiels de valeur et les marques officielles,
+
 les titres authentiques cantonaux, le bornage,
+
 l'exercice des droits politiques,
+
 l'autorité publique,
+
 l'administration de la justice,
+
 les devoirs de fonction et les devoirs professionnels,
 
-sont réprimées conformément aux dispositions du Code pénal (titres X, XI, XIV,
-XV, XVII, XVIII et XIX) si elles réalisent les éléments d'un crime, d'un délit ou
-d'une contravention qui y sont prévus.
-2
-Les autres dispositions pénales sur ces matières, lorsqu'elles sont spécialement
-prévues par le droit cantonal, restent réservées.
-Art. 15
+sont réprimées conformément aux dispositions du Code pénal (titres X, XI, XIV, XV, XVII, XVIII et XIX) si elles réalisent les éléments d'un crime, d'un délit ou d'une contravention qui y sont prévus.
 
-Lacération d'affiche
+<sup>2</sup> Les autres dispositions pénales sur ces matières, lorsqu'elles sont spécialement prévues par le droit cantonal, restent réservées.
 
-1
+###### Art. 15 …[^9]
 
-Celui qui enlève, lacère ou détériore une affiche officielle émanant de l'autorité
-cantonale, est puni des arrêts ou de l'amende.
-Art. 16
+###### Art. 16 Refus d'aide ou de renseignements[^10]
 
-1
+<sup>1</sup> Celui qui, lorsqu'il en est légalement requis, refuse de prêter main-forte à l'autorité, à un collaborateur cantonal ou à un agent de la force publique, ou qui refuse de leur indiquer son nom ou d'autres renseignements d'identité, ou qui leur donne un faux nom ou de faux renseignements d'identité, est puni de l'amende.
 
-Refus d'aide ou de renseignements 3
+###### Art. 17 …[^11]
 
-Celui qui, lorsqu'il en est légalement requis, refuse de prêter main-forte à l'autorité, à un collaborateur cantonal ou à un agent de la force publique, ou qui refuse
-de leur indiquer son nom ou d'autres renseignements d'identité, ou qui leur donne
-un faux nom ou de faux renseignements d'identité, est puni, sur la dénonciation du
-ministère public, des arrêts ou de l'amende.
+###### Art. 18 …[^12]
 
-311.15
-Art. 17
+###### Art. 19 …[^13]
 
-L. pénale vaudoise
+###### Art. 20 …[^14]
 
-Violation des devoirs de la fonction 3
+###### Art. 21 …[^15]
 
-1
+###### Art. 22 …[^16]
 
-Tout membre d'une autorité, tout collaborateur cantonal ou employé public, tout
-officier public, qui refuse d'accomplir les devoirs de son office lorsqu'il en est légalement requis est, lorsqu'il s'agit de fonctions cantonales, puni, sur la dénonciation du ministère public, de l'emprisonnement ou de l'amende.
-Art. 18
+###### Art. 23 Mendicité[^17]
 
-Continuation illicite de l'exercice d'une fonction 3
+<sup>1</sup> Celui qui envoie mendier des personnes de moins de 18 ans est puni au maximum de 90 jours-amende.
 
-1
+###### Art. 23bis Mesures de sûreté - Expulsion[^18]
 
-Tout membre d'une autorité, tout collaborateur cantonal ou employé public, tout
-officier public révoqué, destitué, suspendu ou dont les fonctions ont expiré et qui
-continue néanmoins l'exercice des fonctions dont il était revêtu ou qui refuse de
-restituer les archives, sceaux ou autres objets appartenant à son office est, lorsqu'il
-s'agit de fonctions cantonales, puni, sur la dénonciation du ministère public, de
-l'emprisonnement ou de l'amende.
-Art. 19
+<sup>1</sup> Dans les cas prévus aux articles 22 et 23, le tribunal correctionnel peut, en dérogation à l'article 5 de la loi sur les contraventions:
 
-Soustraction de documents 3
+- a. si l'inculpé a déjà subi une peine privative de liberté, prononcer, au lieu des arrêts, le renvoi pour une durée indéterminée, jusqu'à deux ans, dans une maison d'internement, d'éducation au travail ou de buveurs;
+- b. s'il s'agit d'un étranger, prononcer, au lieu des arrêts ou de l'internement, l'expulsion du territoire suisse pour trois à quinze ans.
 
-1
+###### Art. 23a …[^19]
 
-Tout membre d'une autorité, tout collaborateur cantonal ou employé public, tout
-officier public, qui soustrait, détourne, supprime ou détruit en tout ou en partie, ou
-endommage des pièces que sa charge l'oblige à conserver est, lorsqu'il s'agit de
-fonctions cantonales, puni, sur la dénonciation du ministère public, de l'emprisonnement ou de l'amende.
-Art. 20
+###### Art. 24 …[^20]
 
-Arrestation illégale 3
-
-1
-
-Tout membre d'une autorité, tout collaborateur cantonal ou employé public, qui
-abuse de son pouvoir pour arrêter, détenir ou interner ou pour faire arrêter, détenir
-ou interner illégalement une personne, est, lorsqu'il s'agit de fonctions cantonales,
-puni, sur la dénonciation du ministère public, de l'emprisonnement ou de l'amende.
-Art. 21
-
-Visite domiciliaire illégale 3
-
-1
-
-Tout membre d'une autorité, tout collaborateur cantonal ou employé public, qui
-abuse de son pouvoir pour pénétrer dans le domicile d'une personne est, lorsqu'il
-s'agit de fonctions cantonales, puni, sur la dénonciation du ministère public, de
-l'emprisonnement ou de l'amende.
-Art. 22
-
-Vagabondage 1, 2
-
-1
-
-Celui qui, par inconduite ou fainéantise, sans logement fixe et sans ressources,
-parcourt le pays ou rôde dans une région ou dans une localité, est puni des arrêts.
-Art. 23
-
-1
-
-Mendicité 1, 2
-
-Celui qui, habituellement, se livre à la mendicité ou envoie mendier des personnes
-de moins de vingt ans placées sous son autorité, est puni des arrêts.
-
-Dispositions d'application du Code pénal
-
-Art. 23bis
-
-311.15
-
-Mesures de sûreté - Expulsion 1, 2
-
-1
-
-Dans les cas prévus aux articles 22 et 23, le tribunal correctionnel peut, en dérogation à l'article 5 de la loi sur les contraventions:
-a.
-b.
-Art. 24
-
-1
-
-si l'inculpé a déjà subi une peine privative de liberté, prononcer, au lieu
-des arrêts, le renvoi pour une durée indéterminée, jusqu'à deux ans, dans
-une maison d'internement, d'éducation au travail ou de buveurs;
-s'il s'agit d'un étranger, prononcer, au lieu des arrêts ou de l'internement,
-l'expulsion du territoire suisse pour trois à quinze ans.
-Dispositions finales
-
-Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi
-qui entrera en vigueur le 1er janvier 1942.
+[^1]: Historique: Modif. 4 du 04.07.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
+[^2]: Historique: Modif. 3 du 18.01.2005 (Modification Al. 2; entrée en vigueur au 01.05.2005)
+[^3]: Historique: Modif. 4 du 04.07.2006 (Modification Art. 5; entrée en vigueur au 01.01.2007)
+[^4]: Historique: Modif. 4 du 04.07.2006 (Abrogation Art. 6; entrée en vigueur au 01.01.2007)
+[^5]: Historique: Modif. 3 du 18.01.2005 (Modification Art. 8; entrée en vigueur au 01.05.2005)
+[^6]: Historique: Modif. 4 du 04.07.2006 (Abrogation Art. 9; entrée en vigueur au 01.01.2007)
+[^7]: Historique: Modif. 4 du 04.07.2006 (Modification Art. 12; entrée en vigueur au 01.01.2007)
+[^8]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^9]: Historique: Modif. 4 du 04.07.2006 (Abrogation Art. 15; entrée en vigueur au 01.01.2007)
+[^10]: Historique: Modif. 3 du 18.01.2005 (Modification Art. 16; entrée en vigueur au 01.05.2005) / Modif. 4 du 04.07.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
+[^11]: Historique: Modif. 3 du 18.01.2005 (Modification Art. 17; entrée en vigueur au 01.05.2005) / Modif. 4 du 04.07.2006 (Abrogation Art. 17; entrée en vigueur au 01.01.2007) / Modif. 5 du 26.05.2009 (Modification Art. 17; entrée en vigueur au 01.09.2009)
+[^12]: Historique: Modif. 3 du 18.01.2005 (Modification Art. 18; entrée en vigueur au 01.05.2005) / Modif. 4 du 04.07.2006 (Abrogation Art. 18; entrée en vigueur au 01.01.2007)
+[^13]: Historique: Modif. 3 du 18.01.2005 (Modification Art. 19; entrée en vigueur au 01.05.2005) / Modif. 4 du 04.07.2006 (Abrogation Art. 19; entrée en vigueur au 01.01.2007)
+[^14]: Historique: Modif. 3 du 18.01.2005 (Modification Art. 20; entrée en vigueur au 01.05.2005) / Modif. 4 du 04.07.2006 (Abrogation Art. 20; entrée en vigueur au 01.01.2007)
+[^15]: Historique: Modif. 3 du 18.01.2005 (Modification Art. 21; entrée en vigueur au 01.05.2005) / Modif. 4 du 04.07.2006 (Abrogation Art. 21; entrée en vigueur au 01.01.2007)
+[^16]: Historique: Modif. 1 du 28.02.1944 (Modification Art. 22; entrée en vigueur au 10.03.1944) / Modif. 2 du 18.11.1969 (Modification Art. 22; entrée en vigueur au 01.04.1970) / Modif. 4 du 04.07.2006 (Abrogation Art. 22; entrée en vigueur au 01.01.2007)
+[^17]: Historique: Modif. 1 du 28.02.1944 (Modification Art. 23; entrée en vigueur au 10.03.1944) / Modif. 2 du 18.11.1969 (Modification Art. 23; entrée en vigueur au 01.04.1970) / Modif. 4 du 04.07.2006 (Modification Art. 23; entrée en vigueur au 01.01.2007) / Modif. 6 du 27.09.2016 (Modification Al. 1; entrée en vigueur au 01.11.2018; Introduction Al. 2; entrée en vigueur au 01.11.2018) / Modif. 8 du 01.10.2024 (Modification Al. 1-2; entrée en vigueur au 01.07.2025; Introduction Al. 2, a-b; entrée en vigueur au 01.07.2025; Introduction Al. 3-4; entrée en vigueur au 01.07.2025; Introduction Art. 23b; entrée en vigueur au 01.07.2025; Introduction Art. 23c; entrée en vigueur au 01.07.2025; Introduction Art. 23d; entrée en vigueur au 01.07.2025)
+[^18]: Historique: Modif. 1 du 28.02.1944 (Introduction Art. 23bis; entrée en vigueur au 10.03.1944) / Modif. 2 du 18.11.1969 (Modification Art. 23bis; entrée en vigueur au 01.04.1970)
+[^19]: Historique: Modif. 4 du 04.07.2006 (Abrogation Art. 23a; entrée en vigueur au 01.01.2007)
+[^20]: Historique: Modif. 4 du 04.07.2006 (Abrogation Art. 24; entrée en vigueur au 01.01.2007)
+[^21]: Code pénal suisse du 21.12.1937, RS 311.0
