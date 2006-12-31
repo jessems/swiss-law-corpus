@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "510.111"
 title: "Dienstreglement für das Polizeikorps"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/68113/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/68115/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13283"
 format: "pdf"
 ---
@@ -137,8 +137,22 @@ Art. 10
 Waffengebrauch
 a. Grundsatz
 
+1
 Der Dienst des Polizeibeamten erfolgt bewaffnet. Der Polizeikommandant
 kann abweichende Anweisungen erlassen.
+2
+Im täglichen Dienst wie auch bei Einsätzen der Sondergruppe Luchs wird
+Munition mit leicht deformierbaren Geschossen (Pistole und Maschinenpistole, ausgenommen sind Präzisionsgewehre mit PräzisionsschützenEinsätze) verwendet.7
+3
+
+Die Munition muss den Richtlinien des „Polizeitechnischen Institutes der
+Polizeiführungsakademie Münster“ entsprechen. Zusätzlich muss sie durch
+die „Schweizerische polizeitechnische Kommission“ geprüft, zertifiziert und
+für den Polizeieinsatz empfohlen sein.8
+4
+
+Zu Übungszwecken kann mit andern Munitionstypen und Geschossen
+trainiert werden.9
 Art. 11
 
 b. Berechtigung
@@ -150,6 +164,11 @@ a. wenn er gefährlich angegriffen oder mit einem gefährlichen Angriff
 unmittelbar bedroht wird;
 b. wenn Dritte gefährlich angegriffen oder mit einem gefährlichen Angriff
 unmittelbar bedroht werden;
+
+Dienstreglement für das Polizeikorps
+
+510.111
+
 c. bei der Verfolgung gefährlicher flüchtiger Personen, die ein schweres
 Verbrechen begangen haben oder eines solchen dringend verdächtigt
 werden oder für Leib und Leben anderer eine unmittelbar drohende
@@ -158,12 +177,7 @@ wenn die flüchtige Person bewaffnet ist;
 d. zur Befreiung von Geiseln;
 e. zur Verhinderung eines unmittelbar drohenden schweren Verbrechens,
 das für die Allgemeinheit eine besondere Gefahr bildet.
-
-Dienstreglement für das Polizeikorps
-
 Art. 12
-
-510.111
 
 c. Warnung
 
@@ -197,6 +211,7 @@ Als Polizeitransport gelten die begleiteten und unbegleiteten Zuführungen
 von gefangenen oder verhafteten Personen sowie Heimschaffungen im
 Auftrag der zuständigen Behörde.
 2
+
 Über die Durchführung erlässt der Polizeikommandant die erforderlichen
 Dienstanweisungen.
 
@@ -223,7 +238,6 @@ Art. 18
 Rapport
 
 1
-
 Über die Anzeigen, Ermittlungen und Massnahmen erstattet die Polizei
 unverzüglich dem Verhöramt bzw. der Jugendanwaltschaft schriftlich
 Rapport.
@@ -231,7 +245,12 @@ Rapport.
 
 Im übrigen wird die Rapporterstattung durch Dienstanweisungen des
 Polizeikommandanten geregelt.
-Art. 19 bis 237
+
+Dienstreglement für das Polizeikorps
+
+510.111
+
+Art. 19 bis 2310
 
 Art. 24
 1
@@ -239,10 +258,6 @@ Art. 24
 Festnahme
 
 Die Festnahme ist unter Vermeidung unnötigen Aufsehens durchzuführen.
-
-Dienstreglement für das Polizeikorps
-
-510.111
 
 2
 
@@ -296,31 +311,31 @@ Behörde zugewiesenen Unterkunft entwichen sind, zurückbringen.
 Für die Durchführung des Gewahrsams gelten sinngemäss die Vorschriften
 über die Festnahme.
 3
-
 Die in Gewahrsam genommene Person ist ohne Verzug nach Wegfall des
 Anhaltegrundes zu entlassen.
 
 V. Dienstverhältnis
-Art. 278
+Art. 2711
 
 Personalrecht
 
 Das Dienstverhältnis der Angestellten der Kantonspolizei richtet sich nach
-den Vorschriften für das Staatspersonal9, soweit nicht dieses Reglement
+den Vorschriften für das Staatspersonal12, soweit nicht dieses Reglement
 berufsbedingte Sondervorschriften enthält.
+
+Dienstreglement für das Polizeikorps
+
 Art. 28
-1
+
+510.111
 
 Aufnahme ins Polizeikorps
+
+1
 
 Für die Aufnahme in das Polizeikorps sind erforderlich:
 a. das Schweizer Bürgerrecht;
 b. ein guter Leumund;
-
-Dienstreglement für das Polizeikorps
-
-510.111
-
 c. eine ausreichende Schulbildung, in der Regel ein Lehrabschluss und die
 Eignung für den Polizeidienst;
 d. die Militärdiensttauglichkeit;
@@ -354,6 +369,7 @@ Art. 31
 Dienstort, Versetzung
 
 1
+
 Der Polizeikommandant kann im Einvernehmen mit dem Vorsteher des
 Polizeidepartementes eine Änderung des Dienstortes anordnen.
 2
@@ -373,14 +389,14 @@ Unterbrechung des dienstfreien Tages
 
 Der Polizeibeamte kann an dienstfreien Tagen für dringende Einsätze
 aufgeboten werden.
-Art. 33a10
+Art. 33a13
 
 Überstunden
 a. im Normaldienst
 
 Die sich aus dem Normaldienst ergebenden Überstunden sind im
-ordentlichen Dienst gemäss Art. 15 der Personalverordnung11 abzubauen.
-Art. 33b12
+ordentlichen Dienst gemäss Art. 15 der Personalverordnung14 abzubauen.
+Art. 33b15
 
 b. infolge interkantonaler Einsätze
 
@@ -391,24 +407,24 @@ und den indirekt betroffenen Polizeimitarbeitenden, ausgenommen den
 Polizeioffizierinnen und Polizeioffizieren, zum normalen Grundlohn pro
 Stunde zu entschädigen, soweit der Einsatz dem Kanton vergütet wird.
 2
-
 Direkt betroffen sind die Polizeimitarbeitenden, die im interkantonalen
 Einsatz eingeteilt sind und dort Dienst leisten.
-3
-Indirekt betroffen sind die Polizeimitarbeitenden, welche auf Grund des
-Abzugs des Personals für interkantonale Einsätze im Normaldienst
-zwingend Überstunden leisten müssen.
 
 Dienstreglement für das Polizeikorps
 
 510.111
 
+3
+
+Indirekt betroffen sind die Polizeimitarbeitenden, welche auf Grund des
+Abzugs des Personals für interkantonale Einsätze im Normaldienst
+zwingend Überstunden leisten müssen.
 4
 
 Interkantonale Einsätze bedürfen der Bewilligung des Sicherheits- und
 Gesundheitsdepartements. Eine Kopie der Bewilligung ist dem Personalamt
 zuzustellen.
-Art. 33c13
+Art. 33c16
 
 c. infolge Expertentätigkeit
 
@@ -424,7 +440,7 @@ vergütet wird.
 Die Einsätze bedürfen im Voraus der Bewilligung der Polizeikommandantin
 oder des Polizeikommandanten. Dem Personalamt ist eine Kopie der
 Bewilligung zuzustellen.
-Art. 33d14
+Art. 33d17
 
 Auszahlungsmodalitäten
 
@@ -438,16 +454,16 @@ Ausrüstungsgegenstände
 Die von den Polizeibeamten gefassten persönlichen Ausrüstungsgegenstände verbleiben im Eigentum des Staates und dürfen nur zu dienstlichen
 Zwecken verwendet werden.
 2
-
 Die Dienstwaffe wird dem Polizeibeamten beim Versetzen in den
 Ruhestand zu Eigentum überlassen.
+
 Art. 35
 
 Weiterbildung
 
 Der Polizeikommandant plant in Absprache mit dem Vorsteher des
 Polizeidepartementes die Weiterbildung auf allen Stufen.
-Art. 35a15
+Art. 35a18
 
 Funktionsstufen
 
@@ -477,11 +493,11 @@ werden
 als
 Fachverantwortliche bezeichnet.
 3
+
 Für Polizeianwärterinnen und Polizeianwärter wird der Lohn auf Grund der
 Vorbildung sowie der Berufs- und Lebenserfahrung im Einzelfall in
 Absprache mit dem Personalamt festgelegt.
-
-Art. 35b16
+Art. 35b19
 1
 
 Dienstgrade
@@ -497,23 +513,25 @@ Fachverantwortlicher/e
 Stellvertreter/in Gruppenleiter/in
 Gruppenleiter/in
 Leiter/in Polizeiposten Engelberg
-Stellvertreter/in Abteilungsleiter/in
-Abteilungsleiter/in
-Kommandant/in
 
 Polizist, Gefreiter, Korporal
 Korporal, Wachtmeister
 Korporal, Wachtmeister
 Wachtmeister
 Feldweibel
-Feldweibel
-Leutnant, Oberleutnant
-Hauptmann
 
 Dienstreglement für das Polizeikorps
+
+Stellvertreter/in Abteilungsleiter/in
+Abteilungsleiter/in
+Kommandant/in
 2
 
 510.111
+
+Feldweibel
+Leutnant, Oberleutnant
+Hauptmann
 
 Die Dienstgrade sind nicht lohnwirksam.
 
@@ -545,6 +563,7 @@ Art. 39
 Entlassung, Austritt
 
 1
+
 Bei Widerhandlung gegen das Dienstreglement, die Disziplin oder die vom
 Polizeikommandanten
 erlassenen
@@ -557,13 +576,12 @@ Polizeianwärter durch den Regierungsrat fristlos entlassen werden.
 Sind Fleiss und Leistung eines Polizeianwärters ungenügend, so kann der
 Regierungsrat ihm unter Einhaltung einer Frist von 14 Tagen kündigen.
 3
-
 Der Polizeianwärter kann nach einer Kündigungsfrist von 14 Tagen aus
 dem Dienstverhältnis austreten.
 4
-
 Der Regierungsrat befindet im Einzelfall über die Rückzahlung der
 Ausbildungskosten.
+
 Art. 40
 
 Ausbildung
@@ -583,7 +601,7 @@ Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Reglementes werden die ihm widersprechenden
 Vorschriften, insbesondere das Dienstreglement für das Polizeikorps des
-Kantons Obwalden vom 29. Oktober 194717, aufgehoben.
+Kantons Obwalden vom 29. Oktober 194720, aufgehoben.
 Art. 42
 
 Inkrafttreten
@@ -610,6 +628,9 @@ Dienstreglement für das Polizeikorps
 15
 16
 17
+18
+19
+20
 
 510.111
 
@@ -619,13 +640,17 @@ Gerichtsorganisationsgesetzgebung vom 4. Februar 1997, in Kraft seit 15. Februar
 1997 (LB XXIV, 255), die Personalverordnung vom 29. Januar 1998, in Kraft seit
 1. Januar 1999 (LB XXV, 5), Nachtrag vom 7. Dezember 1998, in Kraft seit 1. Januar
 1999 (LB XXV, 163), Nachtrag vom 24. Oktober 2000, in Kraft seit 1. November 2000
-(ABl 2000, 1209 und 1322), und Nachtrag vom 9. Mai 2005, in Kraft rückwirkend seit
-1. Januar 2005 (ABl 2005, 662)
+(ABl 2000, 1209 und 1322), Nachtrag vom 9. Mai 2005, in Kraft rückwirkend seit
+1. Januar 2005 (ABl 2005, 662), und Nachtrag vom 21. November 2006, in Kraft seit
+1. Januar 2007 (ABl 2006, 1717)
 GDB 510.1
 GDB 320.11
 GDB 310.1
 GDB 141.11
 Geändert durch Nachtrag vom 9. Mai 2005
+Eingefügt durch Nachtrag vom 21. November 2006
+Eingefügt durch Nachtrag vom 21. November 2006
+Eingefügt durch Nachtrag vom 21. November 2006
 Aufgehoben durch Art. 2 Abs. 1 Bst. e der Ausführungsbestimmungen über die
 Inkraftsetzung der Gerichtsorganisationsgesetzgebung vom 4. Februar 1997
 Fassung gemäss Nachtrag vom 7. Dezember 1998
