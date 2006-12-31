@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "332.14"
 title: "Verordnung über den Schutz des Stansstaderriedes"
 lang: "de"
-version: "1996-12-05"
-source: "https://www.lexfind.ch/tolv/65787/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/65788/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12751"
 format: "pdf"
 ---
@@ -26,10 +26,10 @@ Zweck
 Die Verordnung bezweckt den Schutz und den Unterhalt des Stansstaderriedes und der ihm vorgelagerten See- und
 Uferzone im Sinne von Art. 18a des Bundesgesetzes über den Natur- und Heimatschutz 3 .
 § 2
-1
 
 Zoneneinteilung
-Das Schutzgebiet wird in folgende Zonen eingeteilt:
+
+1 Das Schutzgebiet wird in folgende Zonen eingeteilt:
 
 1.
 
@@ -42,9 +42,7 @@ See- und Uferzone;
 3.
 
 Randzone.
-2
-
-Die Grenzen und Zonen des Schutzgebietes richten sich nach dem im Anhang enthaltenen Übersichtsplan.
+2 Die Grenzen und Zonen des Schutzgebietes richten sich nach dem im Anhang enthaltenen Übersichtsplan.
 
 II.
 
@@ -134,10 +132,10 @@ Kernzonen
 Zusätzlich zu den Verboten gemäss § 4-6 ist in der Kernzone das Betreten untersagt. Gestattet ist das Begehen zum
 Zwecke der Pflege der Flächen und zum Unterhalt der bestehenden Anlagen und Bauten.
 § 8
-1
 
 See- und Uferzone
-Zusätzlich zu den Verboten gemäss § 4-6 sind in der See- und Uferzone untersagt:
+
+1 Zusätzlich zu den Verboten gemäss § 4-6 sind in der See- und Uferzone untersagt:
 
 1.
 
@@ -146,22 +144,16 @@ das Betreten oder Durchschwimmen;
 2.
 
 das Befahren, Anlegen oder Ankern mit Wasserfahrzeugen (Booten oder anderen Schwimmkörpern).
-2
+2 Der private Schiffsverkehr für die Zu- und Wegfahrt zu Parzelle 371 bleibt gewährleistet.
 
 III.
 § 9
 
-Der private Schiffsverkehr für die Zu- und Wegfahrt zu Parzelle 371 bleibt gewährleistet.
 VOLLZUG UND VERFAHREN
 Direktion
 
-1
-
-Der Vollzug dieser Verordnung obliegt der zuständigen Direktion.
-
-2
-
-Für die Erfüllung von Teilaufgaben können private Organisationen beigezogen werden.
+1 Der Vollzug dieser Verordnung obliegt der zuständigen Direktion.
+2 Für die Erfüllung von Teilaufgaben können private Organisationen beigezogen werden.
 
 § 10
 
@@ -175,13 +167,12 @@ gestützt auf § 9 Abs. 2 Vollzugsaufgaben übertragen wurden.
 
 Schutz- und Nutzungskonzept
 
-1 Die Gestaltung, die Pflege, der Unterhalt, die Nutzung, die Markierung und die wissenschaftliche Kontrolle sind
-durch die Fachkommission in einem Schutz- und Nutzungskonzept festzulegen.
-2
+1 Die Gestaltung, die Pflege, der Unterhalt, die Nutzung, die Markierung und die wissenschaftliche Kontrolle sind durch
+die Fachkommission in einem Schutz- und Nutzungskonzept festzulegen.
+2 Dieses Konzept tritt nach erfolgter Genehmigung durch den Regierungsrat in Kraft.
 
 § 12
 
-Dieses Konzept tritt nach erfolgter Genehmigung durch den Regierungsrat in Kraft.
 Verfahren
 
 Das Verfahren richtet sich nach der Verwaltungsrechtspflegeverordnung 5 .
@@ -197,10 +188,7 @@ Rechtsmittel
 Beschwerde erhoben werden.
 2 Gegen Verfügungen und Entscheide des Regierungsrates kann binnen 20 Tagen nach erfolgter Zustellung beim
 Verwaltungsgericht Beschwerde erhoben werden.
-3
-
-Die Rechtsmittel aufgrund der Bundesgesetzgebung bleiben vorbehalten.
-
+3 Die Rechtsmittel aufgrund der Bundesgesetzgebung bleiben vorbehalten.
 4 Die Legitimation zur Einreichung eines Rechtsmittels richtet sich nach der kantonalen und eidgenössischen Naturund Heimatschutzgesetzgebung.
 
 V.
@@ -209,17 +197,46 @@ V.
 STRAF- UND SCHLUSSBESTIMMUNGEN
 Widerhandlungen
 
-Widerhandlungen gegen diese Verordnung werden gemäss Art. 69 des Heimatschutzgesetzes mit Haft oder Busse
-bestraft.
+Widerhandlungen gegen diese Verordnung werden gemäss Art. 69 des Heimatschutzgesetzes 8 mit Busse 7 bestraft.
 § 15
-1
 
 Rechtskraft
-Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
+
+1 Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
+
+2 Sie tritt gemäss Art. 46 des Organisationsgesetzes 6 in Kraft und ist in die Gesetzessammlung aufzunehmen.
+3 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere der Regierungsratsbeschluss
+Nr. 676 vom 26. April 1948.
+
+Endnoten
+1
+
+A1996, 1873, 2332
 
 2
 
-Sie tritt gemäss Art. 46 des Organisationsgesetzes 6 in Kraft und ist in die Gesetzessammlung aufzunehmen.
+NG 331.1 (heute Naturschutzgesetz)
 
-3 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere der Regierungsratsbeschluss
-Nr. 676 vom 26. April 1948.
+3
+
+SR 451
+
+4
+
+SR 814.013
+
+5
+
+NG 265.1
+
+6
+
+NG 151.1 (heute aufgehoben
+
+7
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+8
+
+heute Art. 46 Naturschutzgesetz, NG 331.1
