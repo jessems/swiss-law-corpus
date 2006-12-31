@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.600"
 title: "Reglement für die Ausrichtung von Beiträgen aus dem Landeslotteriefonds"
 lang: "it"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/43486/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/43492/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8120"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ Mezzi del fondo
 
 patrimonio del fondo e agli ulteriori redditi, il Fondo della lotteria intercantonale. Questo fondo è gestito quale
 finanziamento speciale ai sensi della legge sulla gestione finanziaria 2 .
-2 Il patrimonio del fondo rende un interesse relativo all'aliquota stabilita dal Dipartimento finanze e militare.
+2 3 Il patrimonio del fondo rende un interesse relativo all'aliquota stabilita dal Dipartimento delle finanze e dei comuni.
 
 Art.
 
@@ -48,9 +48,9 @@ Art.
 
 Vigilanza, bilancio, versamento
 
-1 Il Fondo della lotteria intercantonale è soggetto alla vigilanza del Dipartimento dell'educazione, della cultura e della
+1 Il Fondo della lotteria intercantonale è soggetto alla vigilanza del Dipartimento dell'educazione, cultura e protezione
 
-protezione dell'ambiente (Dipartimento) e all'alta vigilanza del Governo.
+dell'ambiente (Dipartimento) e all'alta vigilanza del Governo.
 2 Il Dipartimento è competente della stesura del bilancio preventivo e del controllo dell'effettivo del fondo nonché del
 
 pagamento dei contributi.
@@ -90,19 +90,19 @@ Art.
 Rifiuto, restituzione
 
 I sussidi vengono rifiutati o devono essere restituiti se:
-a.
+a)
 
 la domanda non corrisponde ai principi d'impiego del Fondo della lotteria intercantonale;
 
-b.
+b)
 
 il sussidio è stato ottenuto mediante indicazioni false o ingannevoli nella domanda;
 
-c.
+c)
 
 i richiedenti non soddisfano le condizioni e gli oneri;
 
-d.
+d)
 
 il sussidio non è stato impiegato per attività nell'ambito della domanda sottoposta.
 
@@ -130,15 +130,15 @@ Documenti da allegare alla domanda
 
 1 Le domande di sussidio devono contenere in particolare:
 
-a.
+a)
 
 informazioni sui richiedenti;
 
-b.
+b)
 
 una esatta descrizione del progetto;
 
-c.
+c)
 
 un preventivo dei costi dettagliato nonché un piano di finanziamento con le indicazioni relative a tutti i sussidi di terzi
 secondo le aspettative e i sussidi già assicurati.
@@ -158,8 +158,8 @@ Protezione della natura e del patrimonio culturale
 
 Per l'erogazione di sussidi a provvedimenti di protezione della natura e del patrimonio culturale fanno stato le
 disposizioni particolari giusta gli articoli 9 e 10 della Legge sulla promozione della natura e del patrimonio culturale nel
-Cantone dei Grigioni 3 nonché l'articolo 2 sgg. del Regolamento per l'erogazione di sussidi a provvedimenti della
-protezione della natura e del patrimonio culturale del 19 febbraio 1991 4 .
+Cantone dei Grigioni 4 nonché l'articolo 2 sgg. del Regolamento per l'erogazione di sussidi a provvedimenti della
+protezione della natura e del patrimonio culturale del 19 febbraio 1991 5 .
 Art.
 
 11
@@ -180,8 +180,8 @@ Decisione
 1. Operato culturale e scientifico
 
 Per quanto concerne la competenza nell'erogare i sussidi per i provvedimenti atti a mantenere e promuovere la cultura e
-le lingue, fanno stato le disposizioni della legge sulla promozione della cultura (LPCult) del 28 settembre 1997 5 nonché
-l'ordinanza concernente la legge sulla promozione della cultura (OLPCult) del 12 gennaio 1998 6 .
+le lingue, fanno stato le disposizioni della legge sulla promozione della cultura (LPCult) del 28 settembre 1997 6 nonché
+l'ordinanza concernente la legge sulla promozione della cultura (OLPCult) del 12 gennaio 1998 7 .
 Art.
 
 13
@@ -216,7 +216,8 @@ La regolamentazione entra in vigore con effetto retroattivo al 1° gennaio 1998.
 Note finali
 1
 
-Corretto: nonché art. 14 della legge sulla gestione finanziaria del Cantone dei Grigioni del 18 giu. 2004; CSC710.100
+Ora art. 15 della legge sulla gestione e sulla vigilanza finanziaria del Cantone dei Grigioni del 30 agosto 2007; CSC
+710.100
 
 2
 
@@ -224,16 +225,20 @@ CSC 710.100
 
 3
 
-CSC 496.000
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4299; entrato in vigore il 1° gen. 2007
 
 4
 
-CSC 496.200
+CSC 496.000
 
 5
 
-CSC 494.300
+CSC 496.200
 
 6
+
+CSC 494.300
+
+7
 
 CSC 494.310
