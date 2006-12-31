@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "322.1"
 title: "Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Kulturgütern bei bewaffneten Konflikten"
 lang: "de"
-version: "1979-04-29"
-source: "https://www.lexfind.ch/tolv/65942/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/65945/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12779"
 format: "pdf"
 ---
 
-322.1 Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Kulturgütern
-bei bewaffneten Konflikten
+322.1 Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Kulturgütern bei
+bewaffneten Konflikten
 vom 29. April 1979 1
 Die Landsgemeinde,
 gestützt auf Art. 22 und 52 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 6. Oktober 1966 über den
@@ -45,11 +45,10 @@ II.
 MASSNAHMEN UND MITTEL
 
 Art. 4
-1
 
 Schutzmassnahmen
 
-Massnahmen zum Schutze der Kulturgüter sind:
+1 Massnahmen zum Schutze der Kulturgüter sind:
 
 1.
 
@@ -84,8 +83,8 @@ Materialbedarf für Hilfseinsätze, wie Evakuationen, bautechnische Massnahmen, 
 
 7.
 
-die Kennzeichnung jener Objekte, denen vom Bundesrat der blauweisse Kulturgüterschild der Haager Konvention 4
-zuerkannt wird.
+die Kennzeichnung jener Objekte, denen vom Bundesrat der blau-weisse Kulturgüterschild der Haager Konvention
+4 zuerkannt wird.
 
 2 Bis Schutzräume im Sinne von Absatz 1 Ziffer 5 zur Verfügung stehen, sind provisorische Auslagerungsorte
 vorzusehen.
@@ -102,10 +101,7 @@ Kommunaler Plan
 1 Die Kulturgüterschutzmassnahmen der Gemeinden sind unter Einbezug der von Privaten und von rechtlich
 selbständigen Institutionen zu treffenden Massnahmen in einem besonderen Plan festzuhalten.
 
-2
-
-Er bildet einen Bestandteil des Zivilschutzplanes der Gemeinde.
-
+2 Er bildet einen Bestandteil des Zivilschutzplanes der Gemeinde.
 3 Seine Ausfertigung und Nachführung ist Sache der Ortsleitungen des Zivilschutzes nach den fachtechnischen
 Weisungen des Kantons.
 
@@ -115,29 +111,22 @@ Personal
 
 1 Das gemäss den Einsatzplänen für Aufgaben des Kulturgüterschutzes im Falle von bewaffneten Konflikten oder
 Katastrophen benötigte Personal wird aus geeigneten Schutzdienstpflichtigen und Freiwilligen rekrutiert.
-2
-
-Die Dienstleistungspflicht richtet sich nach den gesetzlichen Grundlagen und Richtlinien des Zivilschutzes.
-
-3
-
-Für die fachtechnische Ausbildung gelten die Richtlinien des Eidgenössischen Departements des Innern.
-
+2 Die Dienstleistungspflicht richtet sich nach den gesetzlichen Grundlagen und Richtlinien des Zivilschutzes.
+3 Für die fachtechnische Ausbildung gelten die Richtlinien des Eidgenössischen Departements des Innern.
 4 Das mit Ausweis und Armbinde versehene Personal steht unter völkerrechtlichem Schutz gemäss den
 Bestimmungen der Haager Konvention.
-5
+5 Bewachungsaufgaben können auch Personen ausserhalb des Zivilschutzes übertragen werden.
 
 III.
 
-Bewachungsaufgaben können auch Personen ausserhalb des Zivilschutzes übertragen werden.
 ZUSTÄNDIGKEITEN
 
 Art. 8
 
 Kanton
 
-1 Der Kanton übernimmt die Vorbereitung und Durchführung der Schutzmassnahmen für Kulturgüter, die Eigentum
-des Kantons oder ihm anvertraut sind.
+1 Der Kanton übernimmt die Vorbereitung und Durchführung der Schutzmassnahmen für Kulturgüter, die Eigentum des
+Kantons oder ihm anvertraut sind.
 2 Der Bau und die zweckmässige Einrichtung eines oder mehrerer Schutzräume für die Unterbringung von
 beweglichen Kulturgütern ist Sache des Kantons.
 3 Der Kanton kann Massnahmen für den Schutz von Kulturgütern verbindlich vorschreiben; das zuständige kantonale
@@ -157,13 +146,11 @@ Art. 10
 
 Besitzer und Eigentümer
 
-1 Unter Vorbehalt der dem zuständigen kantonalen Organ eingeräumten Befugnisse sind die Besitzer und
-Eigentümer von schutzwürdigen Kulturgütern verantwortlich für die Vorbereitung und Durchführung der Massnahmen zur
-Sicherung und Respektierung der ihnen anvertrauten Kulturgüter; sie haben die für den Fall von bewaffneten Konflikten
-oder Katastrophen geplanten Massnahmen fristgerecht und soweit möglich mit eigenen Mitteln zu treffen.
-2
-
-Sie haben der zuständigen kantonalen Stelle jegliche Schädigung von Kulturgütern zu melden.
+1 Unter Vorbehalt der dem zuständigen kantonalen Organ eingeräumten Befugnisse sind die Besitzer und Eigentümer
+von schutzwürdigen Kulturgütern verantwortlich für die Vorbereitung und Durchführung der Massnahmen zur Sicherung
+und Respektierung der ihnen anvertrauten Kulturgüter; sie haben die für den Fall von bewaffneten Konflikten oder
+Katastrophen geplanten Massnahmen fristgerecht und soweit möglich mit eigenen Mitteln zu treffen.
+2 Sie haben der zuständigen kantonalen Stelle jegliche Schädigung von Kulturgütern zu melden.
 
 Art. 11
 
@@ -246,20 +233,14 @@ Allgemein
 
 1 Der Kanton leistet im Rahmen der verfügbaren Mittel Beiträge an Schutzmassnahmen, die im Sinne der
 Gesetzgebung über den Kulturgüterschutz getroffen werden.
-2
-
-Massgebend ist das vom Regierungsrat genehmigte Verzeichnis der schutzwürdigen Kulturgüter.
-
-3
-
-Beitragsberechtigt sind Gemeinden, Private und rechtlich selbständige Institutionen.
+2 Massgebend ist das vom Regierungsrat genehmigte Verzeichnis der schutzwürdigen Kulturgüter.
+3 Beitragsberechtigt sind Gemeinden, Private und rechtlich selbständige Institutionen.
 
 Art. 17
-1
 
 Beitragsberechtigte Massnahmen
 
-Kantonsbeiträge werden ausgerichtet an:
+1 Kantonsbeiträge werden ausgerichtet an:
 
 1.
 
@@ -289,8 +270,8 @@ Art. 19
 
 Beitragsansätze
 
-1 Der Kantonsbeitrag an Gemeinden (politische Gemeinden, Schulgemeinden, Kirch- und Kapellgemeinden) beträgt
-50 Prozent der nach Abzug des Bundesbeitrages verbleibenden beitragsberechtigten Kosten.
+1 Der Kantonsbeitrag an Gemeinden (politische Gemeinden, Schulgemeinden, Kirch- und Kapellgemeinden) beträgt 50
+Prozent der nach Abzug des Bundesbeitrages verbleibenden beitragsberechtigten Kosten.
 2 Der Kantonsbeitrag an Private und rechtlich selbständige Institutionen beträgt 75 Prozent der nach Abzug des
 Bundesbeitrages verbleibenden beitragsberechtigten Kosten.
 
@@ -328,9 +309,7 @@ Art. 23
 Abrechnung
 
 1 Die endgültige Beitragshöhe wird aufgrund der Schlussabrechnung ermittelt; der Abrechnung sind alle Rechnungsund Quittungsbelege im Original beizulegen.
-2
-
-Die Ausrichtung des Kantonsbeitrages wird vom Ergebnis der Arbeiten an Ort und Stelle abhängig gemacht.
+2 Die Ausrichtung des Kantonsbeitrages wird vom Ergebnis der Arbeiten an Ort und Stelle abhängig gemacht.
 
 Art. 24
 
@@ -344,10 +323,10 @@ Zweckentfremdung
 
 1 Bautechnische Anlagen und Einrichtungen, für die Kantonsbeiträge ausgerichtet worden sind, dürfen nur mit
 Bewilligung der zuständigen kantonalen Stelle aufgehoben oder beseitigt werden.
-2 Wenn bautechnische Anlagen und Einrichtungen nicht mehr dem Kulturgüterschutz dienen, sind die
-Kantonsbeiträge soweit zurückzuerstatten, als diese Anlagen oder Einrichtungen für andere Zwecke verwendet werden;
-beim Vorliegen besonderer Umstände kann die zuständige kantonale Behörde in begründeten Ausnahmefällen die
-Rückerstattung ganz oder teilweise erlassen.
+2 Wenn bautechnische Anlagen und Einrichtungen nicht mehr dem Kulturgüterschutz dienen, sind die Kantonsbeiträge
+soweit zurückzuerstatten, als diese Anlagen oder Einrichtungen für andere Zwecke verwendet werden; beim Vorliegen
+besonderer Umstände kann die zuständige kantonale Behörde in begründeten Ausnahmefällen die Rückerstattung ganz
+oder teilweise erlassen.
 
 V.
 
@@ -361,19 +340,16 @@ Rechtsmittel
 nach erfolgter Zustellung beim Regierungsrat Rekurs eingereicht werden.
 2 Verfügungen und Entscheide des Regierungsrates können binnen 20 Tagen nach erfolgter Zustellung beim
 Verwaltungsgericht angefochten werden.
-3
-
-Vorbehalten bleibt die verwaltungsrechtliche Beschwerde an den Bundesrat gemäss Bundesgesetzgebung.
+3 Vorbehalten bleibt die verwaltungsrechtliche Beschwerde an den Bundesrat gemäss Bundesgesetzgebung.
 
 Art. 27
 
 Strafnorm
 
-Widerhandlungen gegen Bestimmungen dieses Gesetzes oder der sich darauf stützenden Erlasse und
-Verfügungen werden, soweit nicht das Schweizerische Strafgesetzbuch 5 oder das Militärstrafgesetz 6 zur Anwendung
-gelangen, durch Busse oder Haft bestraft.
-1
+1 Widerhandlungen gegen Bestimmungen dieses Gesetzes oder der sich darauf stützenden Erlasse und Verfügungen
 
+werden, soweit nicht das Schweizerische Strafgesetzbuch 5 oder das Militärstrafgesetz 6 zur Anwendung gelangen,
+durch Busse 7 bestraft.
 2 In besonders leichten Fällen oder wenn der Täter fahrlässig handelte, kann erstmals anstelle der Bestrafung eine
 Verwarnung ausgesprochen werden.
 
@@ -391,23 +367,42 @@ Art. 29
 
 Vollzug
 
-1
-
-Der Landrat erlässt auf dem Verordnungsweg die erforderlichen Vollziehungsbestimmungen.
-
-2
-
-Er ist insbesondere ermächtigt, Vorschriften über die Organisation und die Aufgaben der Organe sowie über das
+1 Der Landrat erlässt auf dem Verordnungsweg die erforderlichen Vollziehungsbestimmungen.
+2 Er ist insbesondere ermächtigt, Vorschriften über die Organisation und die Aufgaben der Organe sowie über das
 
 Verfahren zu erlassen.
 Art. 30
 
 Rechtskraft
 
+1 Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde in Kraft.
+2 Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
+
+Endnoten
 1
 
-Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde in Kraft.
+A 1979, 669
 
 2
 
-Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
+SR 520.3
+
+3
+
+SR 520.31
+
+4
+
+SR 0.520.3
+
+5
+
+SR 311.0
+
+6
+
+SR 321.0
+
+7
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
