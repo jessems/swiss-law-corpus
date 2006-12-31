@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.100"
 title: "Ausführungsverordnung zum Bundesgesetz über den Strassenverkehr"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/40987/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/40993/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7867"
 format: "pdf"
 ---
@@ -305,7 +305,7 @@ Strafanordnung
 
 1 Übertretungen von Bestimmungen dieser Verordnung oder gestützt darauf erlassener Vorschriften werden mit Busse
 
-oder Haft bis zu einem Monat bestraft.
+oder Haft bis zu einem Monat bestraft. 18
 2 Übertretungen von bewilligten Verkehrsanordnungen der Gemeinden werden mit Busse bis zu Fr. 200.–, im
 
 Wiederholungsfall bis zu Fr. 1000.– bestraft.
@@ -325,7 +325,7 @@ a) richterliche Behörde
 
 Widerhandlungen gegen die Vorschriften des Bundesgesetzes über den Strassenverkehr und der gestützt darauf
 erlassenen eidgenössischen Bestimmungen werden, soweit nicht eine kantonale Verwaltungsbehörde gemäss Artikel 22
-zuständig ist, nach Massgabe der einschlägigen Vorschriften der Strafprozessordnung 18 durch den ordentlichen Richter
+zuständig ist, nach Massgabe der einschlägigen Vorschriften der Strafprozessordnung 19 durch den ordentlichen Richter
 beurteilt.
 Art.
 
@@ -339,10 +339,10 @@ Polizeidepartement mit Abtretungsbefugnis an die kantonale Motorfahrzeugkontroll
 2 In den vom Bundesgesetz über Ordnungsbussen im Strassenverkehr und der dazu erlassenen Bussenliste erfassten
 
 Übertretungen sowie bei leichten Übertretungen der Vorschriften von Artikel 90 Ziffer 1, 92 Absatz 1, 93 Ziffer 2, 95 Ziffer
-1, 96 Ziffer 1, 98 und 99 Ziffer 1 bis 7 des SVG 19 und der dazu erlassenen Verordnungen und Weisungen des
+1, 96 Ziffer 1, 98 und 99 Ziffer 1 bis 7 des SVG 20 und der dazu erlassenen Verordnungen und Weisungen des
 Bundesrates liegt die Strafkompetenz beim Justiz- und Polizeidepartement, sofern nur eine Busse in Betracht fällt und
 nicht ein Verkehrsunfall oder ein anderer schwerer Straftatbestand gleichzeitig zu beurteilen ist.
-3 Die Ausscheidung dieser Übertretungsfälle nach Massgabe von Artikel 50 Strafprozessordnung 20 kann vom Justiz-
+3 Die Ausscheidung dieser Übertretungsfälle nach Massgabe von Artikel 50 Strafprozessordnung 21 kann vom Justiz-
 
 und Polizeidepartement der Staatsanwaltschaft übertragen werden.
 Art.
@@ -357,9 +357,9 @@ sofern nicht gleichzeitig eine Übertretung weiterer eidgenössischer oder kanto
 Beurteilung in die Kompetenz des Strafrichters oder der kantonalen Verwaltungsbehörde fällt, erlässt der
 Gemeindevorstand oder die gemäss Gemeindegesetzgebung zuständige Amtsstelle eine Bussverfügung.
 2 Diese hat eine Rechtsmittelbelehrung zu enthalten.
-3 Für das Bussenverfahren gelten die Artikel 177 bis 179 Strafprozessordnung, 21 unter Vorbehalt der
+3 Für das Bussenverfahren gelten die Artikel 177 bis 179 Strafprozessordnung, 22 unter Vorbehalt der
 
-Sonderbestimmungen des Bundes über Ordnungsbussen im Strassenverkehr. 22
+Sonderbestimmungen des Bundes über Ordnungsbussen im Strassenverkehr. 23
 Art.
 
 24
@@ -371,37 +371,40 @@ Ordnungsbussenverfahren im Strassenverkehr
 Gemeinden durchgeführt.
 2 Das Justiz- und Polizeidepartement bestimmt, welche Gemeinden, beziehungsweise welche Funktionäre dieser
 
-Gemeinden nach Massgabe von Artikel 4 des Bundesgesetzes über Ordnungsbussen im Strassenverkehr 23 dazu
+Gemeinden nach Massgabe von Artikel 4 des Bundesgesetzes über Ordnungsbussen im Strassenverkehr 24 dazu
 ermächtigt werden können.
 3 Das Polizeikommando führt für die Polizeiorgane der Gemeinden nach Bedarf unentgeltliche Instruktionskurse in der
 
-Handhabung des Ordnungsbussenverfahrens durch. Das Weitere regelt die Regierung. 24
+Handhabung des Ordnungsbussenverfahrens durch. Das Weitere regelt die Regierung. 25
 Art.
 
 25
 
 Rechtsmittel
 
-1 Gegen Entscheide des Strafrichters gelangen die in der Strafprozessordnung 25 vorgesehenen Rechtsmittel zur
+1 Gegen Entscheide des Strafrichters gelangen die in der Strafprozessordnung 26 vorgesehenen Rechtsmittel zur
 
 Anwendung.
 2
 
-26 Der Weiterzug von Bussverfügungen der zuständigen kantonalen Verwaltungsbehörde richtet sich nach den
+27 Der Weiterzug von Bussverfügungen der zuständigen kantonalen Verwaltungsbehörde richtet sich nach den
 
-Bestimmungen der Strafprozessordnung 27 über das Strafverfahren vor Verwaltungsbehörden.
+Bestimmungen der Strafprozessordnung über das Strafverfahren vor Verwaltungsbehörden.
 
 3
 
-28 Letztinstanzliche Bussverfügungen von Gemeindebehörden können mit Rekurs an das Verwaltungsgericht
+28 Letztinstanzliche Bussverfügungen von Gemeindebehörden können mit Beschwerde an das Verwaltungsgericht
 
 weitergezogen werden. Dieses überprüft den Entscheid in tatsächlicher und rechtlicher Hinsicht frei.
-29 Verwaltungsentscheide über Verkehrsregelungen der Kantonspolizei können an das Justiz- und Polizeidepartement,
-solche der Gemeinden, nach der Durchführung eines Einspracheverfahrens in der Gemeinde und der Genehmigung
-durch das Justiz- und Polizeidepartement, an die Regierung weitergezogen werden. Zur Anwendung gelangt das Gesetz
-über das Verfahren in Verwaltungs- und Verfassungssachen. 30
+29 Verwaltungsentscheide über Verkehrsregelungen der Kantonspolizei können an das Departement weitergezogen
+werden.
 4
 
+5
+
+30 Verwaltungsentscheide über Verkehrsregelungen der Gemeinden bedürfen nach der Durchführung eines
+
+Einspracheverfahrens in der Gemeinde der Genehmigung des Departementes.
 Art.
 
 26
@@ -437,7 +440,7 @@ SR 741.01
 
 2
 
-BR 110.100
+Die neue Verfassung enthält keine entsprechende Delegationsnorm (vgl. Art. 103 Abs. 1 und 2 KV); BR 110.100
 
 3
 
@@ -503,15 +506,15 @@ BR 350.000
 
 18
 
-BR 350.000
+Zulässige Strafe richtet sich nach Art. 4 Abs. 1 StPO, BR 350.000, (nur noch Busse)
 
 19
 
-SR 741.01
+BR 350.000
 
 20
 
-BR 350.000
+SR 741.01
 
 21
 
@@ -519,7 +522,7 @@ BR 350.000
 
 22
 
-SR 741.03
+BR 350.000
 
 23
 
@@ -527,33 +530,35 @@ SR 741.03
 
 24
 
-RV über die Erhebung von Ordnungsbussen auf der Stelle vom 11. November 1974, BR 350.100
+SR 741.03
 
 25
 
-BR 350.000
+RV über die Erhebung von Ordnungsbussen auf der Stelle vom 11. November 1974, BR 350.100
 
 26
 
-Fassung bzw. Einschub gemäss Revision durch Art. 1 Ziff. 25 GrV über die Anpassung grossrätlicher Erlasse an Art. 6
-Ziff. 1 EMRK und Art. 98a OG; AGS 1995, 3423
+BR 350.000
 
 27
 
-BR 350.000
-
-28
-
 Fassung bzw. Einschub gemäss Revision durch Art. 1 Ziff. 25 GrV über die Anpassung grossrätlicher Erlasse an Art. 6
 Ziff. 1 EMRK und Art. 98a OG; AGS 1995, 3423
 
+28
+
+Fassung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang mit
+dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5022; am 1. Januar 2007 in Kraft getreten.
+
 29
 
-Fassung gemäss Art. 1 Ziff. 5 der Verordnung über die Anpassung grossrätlicher Erlasse an das VVG; AGS 1982, 1030
+Fassung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang mit
+dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5022; am 1. Januar 2007 in Kraft getreten.
 
 30
 
-BR 370.500
+Einfügung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang
+mit dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5022; am 1. Januar 2007 in Kraft getreten.
 
 31
 
