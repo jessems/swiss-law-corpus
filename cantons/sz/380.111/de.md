@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "380.111"
 title: "Vollziehungsverordnung zum Gesetz über die Sozialhilfe"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/82628/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/82630/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16755"
 format: "pdf"
 ---
@@ -22,7 +22,6 @@ gestützt auf § 9 Abs. 2 des Gesetzes über die Sozialhilfe vom 18. Mai 1983
 beschliesst:
 
 I. Organisation
-
 §1
 
 Gemeinden
@@ -41,22 +40,21 @@ Organisatorische und personelle Änderungen sind dem zuständigen Departement um
 Die Fürsorgebehörden der Gemeinden erstatten dem zuständigen Departement
 jährlich Bericht über ihre Tätigkeit. Das Departement legt den Rahmen dieser
 Berichterstattung fest.
-
 §2
 
 Kanton
 
 1
 
-Zuständig für die Aufgaben gemäss § 10 des Gesetzes ist das Departement des
-Innern. Sie werden von der ihm unterstellten Abteilung Sozial- und Vormundschaftswesen bearbeitet. Der Regierungsrat und das Departement können dieser
-Abteilung weitere Aufgaben zuweisen.
+Zuständig für die Aufgaben gemäss § 10 des Gesetzes ist das Departement
+des Innern. Sie werden von der ihm unterstellten Abteilung Sozial- und Vormundschaftswesen bearbeitet. Der Regierungsrat und das Departement können
+dieser Abteilung weitere Aufgaben zuweisen.
 2
 Das Departement ist befugt, über den Vollzug des Gesetzes administrative
 Weisungen und Richtlinien zu erlassen. Es ist insbesondere auch für den Erlass
-einheitlicher Anzeige-, Abrechnungs- und anderer Formulare besorgt, die von der
-Materialverwaltung der Staatskanzlei zum Selbstkostenpreis abgegeben werden.
-
+einheitlicher Anzeige-, Abrechnungs- und anderer Formulare besorgt, die von
+der Materialverwaltung der Staatskanzlei zum Selbstkostenpreis abgegeben
+werden.
 §3
 
 Spezialdienste
@@ -67,7 +65,7 @@ Sofern der Kanton besondere Spezialdienste im Sinne von § 13 des Gesetzes
 privaten Institutionen überträgt, sind die Einzelheiten vertraglich zu regeln.
 2
 Diese Verträge bedürfen der Genehmigung des Regierungsrates.
-SRSZ 31.1.2000
+SRSZ 1.2.2007
 
 1
 
@@ -98,8 +96,7 @@ Schweizerischen Konferenz für öffentliche Fürsorge wegleitenden Charakter.
 
 Eigene Mittel
 
-Zu den eigenen Mitteln (§ 15 des Gesetzes) gehören insbesondere alle Einkünfte
-und das Vermögen, Versicherungsleistungen und Sonderhilfen aufgrund besonderer Erlasse sowie familienrechtliche Unterhalts- und Unterstützungsansprüche. Zuwendungen von privater Seite sind angemessen zu berücksichtigen.
+Zu den eigenen Mitteln (§ 15 des Gesetzes) gehören insbesondere alle Einkünfte und das Vermögen, Versicherungsleistungen und Sonderhilfen aufgrund besonderer Erlasse sowie familienrechtliche Unterhalts- und Unterstützungsansprüche. Zuwendungen von privater Seite sind angemessen zu berücksichtigen.
 §7
 
 Übernahme von Schulden
@@ -137,10 +134,8 @@ Bedingungen können insbesondere bestehen in
 a) Beratung und Betreuung durch eine geeignete Person oder Stelle;
 b) ärztliche oder therapeutische Untersuchung oder Behandlung;
 c) Einkommensverwaltung durch eine geeignete Person oder Stelle;
-d) Bestimmungen über die richtige Verwendung der wirtschaftlichen Hilfe, über
-die Aufnahme einer zumutbaren Arbeit oder über andere Verhaltensregeln,
-die nach den Umständen angebracht erscheinen.
-
+d) Bestimmungen über die richtige Verwendung der wirtschaftlichen Hilfe,
+über die Aufnahme einer zumutbaren Arbeit oder über andere Verhaltensregeln, die nach den Umständen angebracht erscheinen.
 § 10
 
 Auskunfts- und Meldepflicht
@@ -154,8 +149,8 @@ Zuständigkeit
 
 1
 
-Zuständige kantonale Stelle im Sinne von Art. 29 des Bundesgesetzes über die
-Zuständigkeit für die Unterstützung Bedürftiger ist die Abteilung Sozial- und
+Zuständige kantonale Stelle im Sinne von Art. 29 des Bundesgesetzes über
+die Zuständigkeit für die Unterstützung Bedürftiger ist die Abteilung Sozial- und
 Vormundschaftswesen.
 2
 Einsprachen im Sinne von Art. 33 des Bundesgesetzes erhebt die Abteilung.
@@ -168,14 +163,12 @@ Verfahren
 1
 
 Erachtet eine Fürsorgebehörde eine Einsprache, einen Abweisungsbeschluss
-oder eine Beschwerde als gegeben, so hat sie dies innert 10 Tagen seit Empfang
-der Anzeige, der Abrechnung oder des Begehrens auf Richtigstellung unter
+oder eine Beschwerde als gegeben, so hat sie dies innert 10 Tagen seit Empfang der Anzeige, der Abrechnung oder des Begehrens auf Richtigstellung unter
 Angabe der Gründe der kantonalen Stelle schriftlich mitzuteilen.
 2
-Die Abteilung Sozial- und Vormundschaftswesen ist befugt, unter Kenntnisgabe
-an die zuständige Fürsorgebehörde von sich aus Einsprachen zu erheben oder
-einen Abweisungsbeschluss oder eine Beschwerde zu beantragen, wenn sie die
-Voraussetzungen hiefür als gegeben erachtet.
+Die Abteilung Sozial- und Vormundschaftswesen ist befugt, unter Kenntnisgabe an die zuständige Fürsorgebehörde von sich aus Einsprachen zu erheben
+oder einen Abweisungsbeschluss oder eine Beschwerde zu beantragen, wenn sie
+die Voraussetzungen hiefür als gegeben erachtet.
 
 3. Verwandtenunterstützung und Rückerstattung
 § 13
@@ -185,15 +178,15 @@ Verwandtenunterstützung
 1
 
 Bei Gewährung von wirtschaftlicher Hilfe hat die Fürsorgebehörde zu prüfen,
-ob unterstützungspflichtige Verwandte im Sinne von Art. 328/29 ZGB vorhanden
-sind.
+ob unterstützungspflichtige Verwandte im Sinne von Art. 328/29 ZGB vorhanden sind.
 2
 Wo die Voraussetzungen gegeben sind und es die Verhältnisse rechtfertigen,
-sind die Pflichtigen zur Hilfe aufzufordern und ist zwischen ihnen und den Hilfsempfängern zu vermitteln.
+sind die Pflichtigen zur Hilfe aufzufordern und ist zwischen ihnen und den
+Hilfsempfängern zu vermitteln.
 3
 Ist eine Verwandtenunterstützung nicht rechtzeitig oder nicht ausreichend
 erhältlich, so ist die nötige wirtschaftliche Hilfe zu gewähren.
-SRSZ 31.1.2000
+SRSZ 1.2.2007
 
 3
 
@@ -205,9 +198,10 @@ a) Finanziell besonders günstige Verhältnisse
 
 1
 
-Finanziell besonders günstige Verhältnisse im Sinne von § 25 Abs. 1 des Gesetzes liegen vor, wenn der Hilfsempfänger zu einem Vermögen gekommen ist,
-das ihm die Rückerstattung der empfangenen Hilfe ohne Einschränkung einer
-angemessenen Lebenshaltung erlaubt.
+Finanziell besonders günstige Verhältnisse im Sinne von § 25 Abs. 1 des
+Gesetzes liegen vor, wenn der Hilfsempfänger zu einem Vermögen gekommen
+ist, das ihm die Rückerstattung der empfangenen Hilfe ohne Einschränkung
+einer angemessenen Lebenshaltung erlaubt.
 2
 Hilfsempfänger, die durch eigenen Arbeitserwerb in finanziell günstige Verhältnisse gelangen, sind in der Regel nicht rückerstattungspflichtig.
 § 15
@@ -217,11 +211,18 @@ b) Nicht realisierbare Vermögenswerte
 1
 
 Hat ein Hilfsempfänger Grundeigentum oder andere erhebliche Vermögenswerte, deren Realisierung nicht möglich oder zumutbar ist, kann von ihm eine
-Rückerstattungsverpflichtung verlangt werden. Darin hat sich der Hilfsempfänger
-zu verpflichten, die bezogenen Leistungen ganz oder teilweise zurückzuerstatten,
-sobald diese Vermögenswerte realisierbar werden.
+Rückerstattungsverpflichtung verlangt werden. Darin hat sich der Hilfsempfänger zu verpflichten, die bezogenen Leistungen ganz oder teilweise zurückzuerstatten, sobald diese Vermögenswerte realisierbar werden.
 2
 Bei Grundeigentum ist diese Forderung grundpfandrechtlich sicherzustellen.
+§ 15a
+
+3
+
+c) Leistungen bei eingetragener Partnerschaft
+
+Der Rückerstattungsanspruch im Sinne von § 25 Abs. 2 des Gesetzes erstreckt
+sich auf die Leistungen, die der Hilfsempfänger für seinen eingetragenen Partner während der Dauer der Eintragung erhalten hat.
+
 III. Persönliche Hilfe
 § 16
 
@@ -236,18 +237,21 @@ e) die Unterstützung bei der Suche nach Lehr- und Arbeitsstellen;
 f) die Durchführung von Einkommensverwaltungen;
 g) die Vermittlung wirtschaftlicher Hilfe.
 § 16a
+1
 
-3
+4
 
 Notschlafstellen
 
-1
-
 Bei der Errichtung und beim Betrieb von Notschlafstellen für Obdachlose
-arbeiten die Gemeinden auf regionaler Ebene zusammen. Sie übernehmen Betriebs- und Defizitbeiträge für gemeinsam oder für von einem privaten Träger für
-die Gemeinden betriebene Notschlafstellen.
+arbeiten die Gemeinden auf regionaler Ebene zusammen. Sie übernehmen
+Betriebs- und Defizitbeiträge für gemeinsam oder für von einem privaten Träger
+für die Gemeinden betriebene Notschlafstellen.
 2
 Die Einzelheiten sind vertraglich zu regeln.
+4
+
+380.111
 § 17
 
 Einbringen von Leistungen
@@ -255,9 +259,6 @@ Einbringen von Leistungen
 Im Rahmen der persönlichen Hilfe können für Hilfesuchende jene Beiträge und
 Leistungen geltend gemacht werden, auf die sie einen Rechtsanspruch haben,
 soweit hiefür nicht eine andere Stelle zuständig ist.
-4
-
-380.111
 § 18
 
 Freiwilligkeit
@@ -266,7 +267,8 @@ Freiwilligkeit
 
 Gegen den Willen des Hilfesuchenden dürfen keine Anordnungen oder Massnahmen getroffen werden.
 2
-Vorbehalten bleiben Bedingungen, die gemäss § 9 dieser Verordnung mit wirtschaftlicher Hilfe verbunden worden sind.
+Vorbehalten bleiben Bedingungen, die gemäss § 9 dieser Verordnung mit
+wirtschaftlicher Hilfe verbunden worden sind.
 § 19
 
 Personelle Anforderungen
@@ -296,7 +298,7 @@ IV. Heime und andere Betriebe
 1. Kantonsbeiträge an innerkantonale Heime
 § 21
 
-4
+5
 
 Beitragsberechtigung und Verfahren
 
@@ -309,20 +311,21 @@ Als Umbau gelten die Ergänzung eines Baus mit wesentlichen neuen Teilen
 oder ein wesentlicher Eingriff in die Baustruktur, womit veränderten Anforderungen und Nutzungen Rechnung getragen wird.
 3
 Der Regierungsrat entscheidet über die Beitragsberechtigung. Er legt die beitragsberechtigten Kosten aufgrund der Projektpläne und des Kostenvoranschlages sowie unter Berücksichtigung der Kosten abgerechneter Bauvorhaben fest.
+SRSZ 1.2.2007
+
+5
+
+380.111
 4
+
 Die Kosten für das Grundstück, die Erschliessung, die Baunebenkosten, die
 Einrichtungen, mit Ausnahme der Erstausstattung, sowie die Unterhaltskosten
 bei Umbauten sind nicht beitragsberechtigt.
 5
 Mit einem Bauvorhaben darf erst begonnen werden, wenn die Beitragszusicherung des Kantons vorliegt.
-SRSZ 31.1.2000
-
-5
-
-380.111
 § 22
 
-5
+6
 
 Beitragssatz und Beitragshöhe
 
@@ -372,9 +375,8 @@ ab 308 %
 2
 
 Der Regierungsrat sichert den aufgrund der beitragsberechtigten Kosten und
-des Beitragssatzes ermittelten Kantonsbeitrag zu. Der zugesicherte Betrag bleibt
-durch allfällige Änderungen des Baukostenindexes und durch die effektiven
-Baukosten unberührt.
+des Beitragssatzes ermittelten Kantonsbeitrag zu. Der zugesicherte Betrag
+bleibt durch allfällige Änderungen des Baukostenindexes und durch die effektiven Baukosten unberührt.
 3
 Das Departement des Innern kann im Rahmen des Voranschlages Teilzahlungen bis zu 80% des zugesicherten Beitrages ausrichten. Die Schlusszahlung
 erfolgt nach Einreichen der Bauabrechnung und der Bauabnahme durch das
@@ -382,33 +384,37 @@ Departement.
 § 22a
 1
 
-6
+7
 
 Beitragsempfänger
 
 Beitragsempfänger sind Gemeinden oder private gemeinnützige Institutionen
-als Träger der Heime und der Bauvorhaben. Erfolgt die Beitragsleistung an private Träger, ist zuvor zwischen Gemeinden und privaten Trägern eine langfristige
-Vereinbarung über die Aufnahme von Einwohnern in die Heime abzuschliessen.
+als Träger der Heime und der Bauvorhaben. Erfolgt die Beitragsleistung an
+private Träger, ist zuvor zwischen Gemeinden und privaten Trägern eine langfristige Vereinbarung über die Aufnahme von Einwohnern in die Heime abzuschliessen.
+
+6
+
+380.111
 2
+
 Ein Kantonsbeitrag an private gemeinnützige Institutionen setzt einen Beitrag
 der Gemeinde voraus, in der das Bauvorhaben ausgeführt wird. Der Beitrag der
 Gemeinde hat dem Bedarf an Heimplätzen für ihre Einwohner zu entsprechen,
 der mit der Bedarfsplanung des Kantons übereinstimmt.
 3
-Beteiligen sich mehrere Gemeinden an einem Bauvorhaben, wird ein Kantonsbeitrag ausgerichtet, wenn die Teilbeiträge der Gemeinden dem jeweiligen Anteil
-am Bedarf an Heimplätzen für ihre Einwohner entsprechen und mit der Bedarfsplanung des Kantons übereinstimmen. Sieht die Bedarfsplanung des Kantons
+Beteiligen sich mehrere Gemeinden an einem Bauvorhaben, wird ein Kantonsbeitrag ausgerichtet, wenn die Teilbeiträge der Gemeinden dem jeweiligen
+Anteil am Bedarf an Heimplätzen für ihre Einwohner entsprechen und mit der
+Bedarfsplanung des Kantons übereinstimmen. Sieht die Bedarfsplanung des Kantons
 die Mitbeteiligung mehrerer Gemeinden an einem Heim und an einem Bauvorhaben vor, wird der volle Kantonsbeitrag ausgerichtet, wenn alle Gemeinden
 ihren Beitrag leisten. Andernfalls wird der Kantonsbeitrag anteilmässig gekürzt.
-6
-
-380.111
 
 2. Kantonsbeiträge an ausserkantonale Heime
 § 23
 
 Heimkategorien
 
-Als ausserkantonale Heime, an die Bau- und Betriebsbeiträge ausgerichtet werden können, fallen insbesondere in Betracht:
+Als ausserkantonale Heime, an die Bau- und Betriebsbeiträge ausgerichtet
+werden können, fallen insbesondere in Betracht:
 a) Kinder- und Jugendheime nach Massgabe der gesetzlichen Bestimmungen
 über den zivilrechtlichen Kindesschutz, des Strafrechts, der Jugendhilfe
 usw.;
@@ -424,9 +430,8 @@ Voraussetzungen
 1
 
 Neben den allgemeinen Voraussetzungen gemäss § 30 des Gesetzes setzt die
-Gewährung von Bau- und Betriebsbeiträgen voraus, dass die betreffenden Heime
-regelmässig von Einwohnern aus dem Kanton frequentiert werden und dass für
-diese eine bestimmte Anzahl Plätze reserviert bleibt.
+Gewährung von Bau- und Betriebsbeiträgen voraus, dass die betreffenden Heime regelmässig von Einwohnern aus dem Kanton frequentiert werden und dass
+für diese eine bestimmte Anzahl Plätze reserviert bleibt.
 2
 Die Gewährung von Betriebsbeiträgen aufgrund interkantonaler Vereinbarung
 bleibt vorbehalten.
@@ -442,7 +447,14 @@ Der Bewilligungspflicht im Sinne von § 32 des Gesetzes unterstehen insbesondere
 a) private Kinderheime;
 b) private Alters- und Pflegeheime;
 c) private Wohnheime und Werkstätten für Behinderte.
+
+SRSZ 1.2.2007
+
+7
+
+380.111
 2
+
 Keiner Bewilligung bedürfen Heime, die der Aufnahme von weniger als fünf
 Personen dienen oder die aufgrund anderer kantonaler Erlasse der Bewilligungspflicht unterstehen.
 3
@@ -460,15 +472,10 @@ a) die Leitung zur Führung des Heimes beruflich und fachlich geeignet ist;
 b) genügend geeignetes Personal vorhanden ist;
 c) Unterbringung und Betreuung der Bewohner dem Zweck des Heimes entsprechen;
 d) die ärztliche Betreuung gewährleistet ist;
-SRSZ 31.1.2000
-
-7
-
-380.111
 e) die baulichen und betrieblichen Einrichtungen der Zweckbestimmung des
 Heimes genügen und ein ausreichender Brandschutz vorhanden ist;
-f) der Nachweis einer gesicherten finanziellen Grundlage erbracht werden kann
-und eine genügende Haftpflichtversicherung vorliegt.
+f) der Nachweis einer gesicherten finanziellen Grundlage erbracht werden
+kann und eine genügende Haftpflichtversicherung vorliegt.
 2
 In der Bewilligung sind die höchstzulässige Platzzahl und der minimale Personalbestand festzulegen.
 § 27
@@ -493,51 +500,59 @@ erfüllt, kann die Bewilligung entzogen werden.
 V. Übergangs- und Schlussbestimmungen
 § 30
 
-7
+8
 
 Kantonsbeiträge an Alters- und Pflegeheime
 
-Für Neu- oder Umbauten von Alters- und Pflegeheimen richtet sich die Höhe des
-Kantonsbeitrages nach dem alten Recht, wenn vor dem 1. Juni 1997 das Beitragsgesuch eingereicht worden ist, und die Standortgemeinde den erforderlichen Verpflichtungskredit bewilligt hat.
+Für Neu- oder Umbauten von Alters- und Pflegeheimen richtet sich die Höhe
+des Kantonsbeitrages nach dem alten Recht, wenn vor dem 1. Juni 1997 das
+Beitragsgesuch eingereicht worden ist, und die Standortgemeinde den erforderlichen Verpflichtungskredit bewilligt hat.
+8
+
+380.111
 § 31
 
 Bewilligungspflicht privater Heime
 
 Bestehende private Heime und Betriebe, die nach dem neuen Recht einer Betriebsbewilligung bedürfen, haben innert sechs Monaten seit Inkrafttreten des
-Gesetzes und dieser Verordnung unter Einreichung der erforderlichen Unterlagen
-beim Departement um eine Bewilligung nachzusuchen.
+Gesetzes und dieser Verordnung unter Einreichung der erforderlichen Unterlagen beim Departement um eine Bewilligung nachzusuchen.
 § 32
-1
 
 Inkrafttreten
-8
+
+1
+
+9
 
 Diese Verordnung tritt am 1. Januar 1985 in Kraft.
 Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+
 2
 
-8
-
-380.111
 1
 
-GS 17-511 mit Änderungen vom 20. Oktober 1992 (GS 18-267), vom 6. Mai 1997 (Abl 1997
-757) und vom 30. März 1999 (Abl 1999 525).
+GS 17-511 mit Änderungen vom 20. Oktober 1992 (GS 18-267), vom 6. Mai 1997 (GS 19191), vom 30. März 1999 (GS 19-393) und vom 19. Dezember 2006 (Umsetzung Partnerschaftsgesetz, GS 21-111d).
 2
 SRSZ 380.100.
 3
-Neu eingefügt am 20. Oktober 1992.
 4
-Fassung vom 6. Mai 1997; in Kraft getreten am 1. Juni 1997 (Abl 1997 758).
 5
-Abs. 1 Fassung vom 30. März 1999, Abs. 2 und 3 Fassung vom 6. Mai 1997.
 6
-Neu eingefügt am 6. Mai 1997.
 7
-Fassung vom 6. Mai 1997.
 8
-Änderung vom 30. März 1999 am 1. Januar 1999.
 
-SRSZ 31.1.2000
+Neu eingefügt am 19. Dezember 2006.
+Neu eingefügt am 20. Oktober 1992.
+Fassung vom 6. Mai 1997.
+Abs. 1 Fassung vom 30. März 1999, Abs. 2 und 3 Fassung vom 6. Mai 1997.
+Neu eingefügt am 6. Mai 1997.
+Fassung vom 6. Mai 1997.
+
+9
+
+Inkrafttreten der Änderungen: vom 6. Mai 1997 am 1. Juni 1997 (Abl 1997 758), vom 30.
+März 1999 am 1. Januar 1999 und vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2007 51).
+
+SRSZ 1.2.2007
 
 9
