@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "270.1"
 title: "Zivilprozessordnung"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/18699/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/18706/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4362"
 format: "pdf"
 ---
@@ -93,7 +93,7 @@ Ausführungen beleidigender Äusserungen zu enthalten und dürfen nicht
 unnötigerweise ehrenrührige Tatsachen vorbringen.
 2 Bei Verletzung des Anstandes kann der Gerichtspräsident den Parteien
 oder ihren Vertretern einen Verweis erteilen oder sie mit einer
-Ordnungsbusse bis höchstens 500 Franken bestrafen.
+Ordnungsbusse bis höchstens 1000 Franken bestrafen.
 2
 
 Zivilprozessordnung
@@ -103,8 +103,8 @@ Zivilprozessordnung
 Art. 9
 2. Mutwillige Prozessführung
 Das Gericht kann gegen Parteien und ihre Vertreter, die bösgläubig oder
-mutwillig prozessieren, Ordnungsbussen bis höchstens 1000 Franken und
-im Wiederholungsfalle bis höchstens 2000 Franken verhängen.
+mutwillig prozessieren, Ordnungsbussen bis höchstens 2000 Franken und
+im Wiederholungsfalle bis höchstens 3000 Franken verhängen.
 II. KAPITEL
 Form der Prozesshandlungen
 Art. 10
@@ -1016,7 +1016,7 @@ Teilen oder entsprechend ihrem Interesse am Rechtsstreit verteilen.
 2 Der Richter entscheidet, ob Intervenienten zu den Kosten der
 Gegenpartei verurteilt werden können oder ob sie von dieser Kostenersatz
 erhalten können.
-Art. 113 II. Kostenentscheid Rechtsmittel
+Art. 113 II. Kostenentscheid, Rechtsmittel
 1 Bestimmt das Gesetz nichts anderes, so wird über die Parteikosten im
 Endurteil befunden.
 2 Gegen den Kostenentscheid kann unabhängig von der Hauptsache
@@ -1973,7 +1973,7 @@ ergeben und wägt mit das Verhalten der Parteien im Prozesse, wie das
 Nichtbefolgen einer persönlichen Vorladung, das Verweigern der
 Beantwortung richterlicher Fragen, das Ablegen eines Eides oder
 Handgelübdes und das Vorenthalten angeforderter Beweismittel.
-Art. 204 VII.Übersetzer
+Art. 204 VII. Übersetzer
 1 Der Richter kann einen Übersetzer beiziehen, um die Erklärungen der
 Parteien, Zeugen und Experten, die in einer anderen als der Prozesssprache
 gehalten sind, übersetzen zu lassen.
@@ -2106,13 +2106,15 @@ wahrheitsgemäss auf die Fragen, die ihr vor Gericht gestellt werden, zu
 antworten.
 Art. 214 2. Zeugnisverweigerung
 1 Das Zeugnis können verweigern:
-a) die Ehegatten der Parteien und ihre Verwandten und Verschwägerten
-in gerader Linie und in der Seitenlinie bis zum vierten Grad;
+a) die Ehegatten oder die eingetragenen Partner der Parteien und ihre
+Verwandten und Verschwägerten in gerader Linie und in der
+Seitenlinie bis zum vierten Grad;
 b) die Personen, die durch die Enthüllung der Tatsachen, über welche sie
 befragt werden, Strafverfolgungen, schwerer Schande oder einem
-sichern Vermögensschaden ausgesetzt würden; oder wenn ihr Ehegatte,
-ihre Verwandten und Verschwägerten in gerader Linie und in der
-Seitenlinie bis zum zweiten Grad davon betroffen würden;
+sicheren Vermögensschaden ausgesetzt würden oder dadurch ihren
+Ehegatten, ihren eingetragenen Partner oder ihre Verwandten und
+Verschwägerten in gerader Linie und in der Seitenlinie bis zum
+zweiten Grad einem solchen Nachteil aussetzen würden;
 c) die Personen, die an das Berufsgeheimnis gebunden sind und auf die
 sich Artikel 321 Ziff. 1 des Schweizerischen Strafgesetzbuches bezieht,
 wenn sie über Tatsachen befragt werden, die nach jener Bestimmung
@@ -2128,12 +2130,12 @@ nur innerhalb der Bestimmungen des eidgenössischen oder kantonalen
 Verwaltungsrechts verpflichtet, über Tatsachen Zeugnis abzulegen, die sie
 in der Ausübung ihres Amtes erfahren haben.
 Art. 215 3. Entscheid über die Zeugnisverweigerung
-Der Richter entscheidet über die Rechtmässigkeit der
+Der Richter entscheidet über die Rechtmässigkeit
 Zeugnisverweigerung.
-2 Der Zeuge, dessen Zeugnispflicht vom Richter einer untern Instanz
-angenommen wurde, kann sofort verlangen, dass dieser Entscheid vom
-Appellationshof überprüft werde . In diesem Falle werden die Akten ohne
+
 1
+
+der
 
 48
 
@@ -2141,9 +2143,15 @@ Zivilprozessordnung
 
 270.1
 
+2
+
+Der Zeuge, dessen Zeugnispflicht vom Richter einer untern Instanz
+angenommen wurde, kann sofort verlangen, dass dieser Entscheid vom
+Appellationshof überprüft werde . In diesem Falle werden die Akten ohne
 Verzug diesem Gericht zugestellt, mit dem begründeten Entscheid und
 gegebenenfalls mit den Bemerkungen des Zeugen bezüglich der
 Zeugnispflicht. Der Rekurs hat aufschiebende Wirkung.
+
 Art. 216 III. Vorladung
 1 Die Vorladung gibt nötigenfalls summarisch die Tatsachen an, über die
 der Zeuge verhört wird; das Recht des Zeugen auf Entschädigung und die
@@ -2161,8 +2169,8 @@ der zweiten Vorladung nicht Folge leistet, ebenso der Zeuge, der trotz
 Strafandrohung ohne hinreichenden Grund das Zeugnis verweigert, oder
 der in einem solchen Zustand erscheint, dass er nicht einvernommen
 werden kann, wird zu den durch sein Verhalten verursachten Kosten
-verurteilt; er kann überdies zu Haft bis zu sechs Tagen oder zu einer Busse
-bis zu höchstens fünfhundert Franken verurteilt werden.
+verurteilt; er kann überdies zu einer Busse bis zu höchstens 500 Franken
+verurteilt werden.
 4 Der ausbleibende Zeuge, der seinen Wohnsitz im Kanton hat, kann mit
 Gewalt zur Verhandlung geführt werden.
 Art. 218
@@ -2176,18 +2184,21 @@ Wohnort anzugeben; er wird befragt, ob und in welchem Grad er mit einer
 Partei blutsverwandt oder verschwägert sei, ob er in deren Dienst stehe, ob
 er deren Gläubiger oder Schuldner sei und ob er irgendwelche andere
 Beziehung zu ihr habe.
-3
-Der Gerichtspräsident macht ihn gegebenenfalls auf sein
-Zeugnisverweigerungsrecht aufmerksam, verweist auf die Straffolgen des
-Artikels 307 des Schweizerischen Strafgesetzbuches bezüglich falsche
+
 49
 
 Zivilprozessordnung
 
 270.1
 
+3
+
+Der Gerichtspräsident macht ihn gegebenenfalls auf sein
+Zeugnisverweigerungsrecht aufmerksam, verweist auf die Straffolgen des
+Artikels 307 des Schweizerischen Strafgesetzbuches bezüglich falsche
 Zeugenaussage, und erinnert ihn daran, dass er aufgefordert werden kann,
 seine Erklärungen mit einem Eid oder einem Handgelübde zu bekräftigen.
+
 Art. 219 2. Zeugenverhör
 1 Der Gerichtspräsident nimmt die Zeugeneinvernahme selber vor.
 2 Die Parteien haben die Möglichkeit, bei ihm fünf Tage vor der
@@ -2218,13 +2229,6 @@ Rechtshilfegesuchs erfolgen, gemäss Artikel 224.
 4 Erweisen sich die Tatsachen, auf die sich der Zeuge beruft, um nicht zu
 erscheinen, als unrichtig, so kann er zu den Kosten der Sitzung, die an
 seinem Wohnort stattfand, verurteilt werden.
-Art. 222
-
-5. Eid oder Handgelübde
-
-1 Der Richter ordnet von Amtes wegen oder auf Gesuch an, dass ein Zeuge
-
-bezüglich seiner Aussagen einen Eid oder ein Handgelübde ablege.
 
 50
 
@@ -2232,9 +2236,10 @@ Zivilprozessordnung
 
 270.1
 
-2
-
-In diesem Falle macht der Richter den Zeugen von neuem auf die
+Art. 222 5. Eid oder Handgelübde
+1 Der Richter ordnet von Amtes wegen oder auf Gesuch an, dass ein Zeuge
+bezüglich seiner Aussagen einen Eid oder ein Handgelübde ablege.
+2 In diesem Falle macht der Richter den Zeugen von neuem auf die
 Straffolgen des Artikels 307 StGB bezüglich falscher Zeugenaussage
 aufmerksam, und lässt ihm durch den Gerichtsschreiber das Protokoll über
 seine Aussagen nochmals vorlesen.
@@ -2693,16 +2698,12 @@ Zivilprozessordnung
 
 270.1
 
-Art. 264 2. Vorbereitung der Beweisaufnahme
-Der Richter stellt das Gesuch der Gegenpartei unverzüglich zu, setzt die
+Art. 264 2. Vorbereitung der Beweisaufnahme. Dringlicher Fall
+1 Der Richter stellt das Gesuch der Gegenpartei unverzüglich zu, setzt die
 Verhandlung innert kürzester Frist an, ladet die Parteien vor und trifft alle
 Massnahmen im Hinblick auf die Beweisführung.
-Dringlicher Fall
-Kann die Beweisführung nicht anders gewährleistet werden, so
+2 Kann die Beweisführung nicht anders gewährleistet werden, so
 entscheidet der Richter ohne Anhörung der Gegenpartei.
-
-2
-
 Art. 265 3. Beweisaufnahme
 1 Erscheint die Gegenpartei zur Verhandlung, so kann sie verlangen, dass
 der Gesuchsteller Sicherheiten für die Kosten leistet, die ihr das Verfahren
@@ -3559,8 +3560,8 @@ V. Besondere Fälle
 1. Urteile auf Unterlassung
 1 Lautet das Urteil auf Unterlassung einer Handlung, so teilt dies der
 Richter auf Antrag des Berechtigten der verurteilten Partei mit, unter
-ausdrücklicher Androhung der im Artikel 292 des schweizerischen
-Strafgesetzbuches vorgesehenen Haftstrafe oder Busse.
+ausdrücklicher Androhung der im Artikel 292 des Schweizerischen
+Strafgesetzbuches vorgesehenen Busse.
 
 80
 
@@ -3585,8 +3586,8 @@ Verlangen des Berechtigten die verurteilte Partei innert angemessener Frist
 zur Vornahme der Handlung auf.
 2 Kann die Handlung ihrer Natur nach nicht von einem Dritten
 vorgenommen werden, so enthält die Aufforderung die ausdrückliche
-Androhung der vom Artikel 292 des Strafgesetzbuches vorgesehenen
-Haftstrafe oder Busse. Wird sie nicht oder nicht rechtzeitig geleistet, so
+Androhung der im Artikel 292 des Schweizerischen Strafgesetzbuches
+vorgesehenen Busse. Wird sie nicht oder nicht rechtzeitig geleistet, so
 kann der Berechtigte unbeschadet der strafrechtlichen Verfolgung
 Schadenersatz verlangen.
 3 Kann die Handlung ihrer Natur nach von Drittpersonen vorgenommen
@@ -3626,8 +3627,8 @@ Folge, so schreitet er zur Ausweisung durch Polizeigewalt, unbeschadet
 des Anspruchs des Berechtigten auf Schadenersatz.
 2 Auf Begehren des Berechtigten, verbietet der Richter der verurteilten
 Partei, den Besitz des Antragstellers zu stören unter der ausdrücklichen
-Androhung der im Artikel 292 des Strafgesetzbuches vorgesehenen
-Haftstrafe oder Busse.
+Androhung der im Artikel 292 des Schweizerischen Strafgesetzbuches
+vorgesehenen Busse.
 3 Vorstehende Bestimmungen sind sinngemäss auf die Dienstbarkeit
 anwendbar.
 Art. 359 6. Öffentliche Register
