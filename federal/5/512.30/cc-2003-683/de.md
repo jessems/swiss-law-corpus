@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/683"
 title: "Verordnung vom 26. November 2003 über die ausserdienstliche Tätigkeit in den militärischen Gesellschaften und Dachverbänden (VATV)"
 short: "VATV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/683/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-683-20040101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/683/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-683-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die ausserdienstliche Tätigkeit
 in den militärischen Gesellschaften und Dachverbänden
 (VATV)
-vom 26. November 2003 (Stand am 22. Dezember 2003)
+vom 26. November 2003 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 62 Absatz 3 und 150 Absatz 1 des Militärgesetzes
@@ -306,7 +306,8 @@ gegenständen sowie von weiterem Privatmaterial übernimmt der Bund keine Haftun
 
 4
 
-SR 510.461
+[AS 1991 91, 1997 2779 Ziff. II 27, 1998 2653, 2002 127. AS 2006 4647 Art. 8].
+Siehe heute: die Gebührenverordnung VBS vom 8. Nov. 2006 (SR 172.045.103).
 
 Ausserdienstliche Tätigkeit in den militärischen Gesellschaften
 und Dachverbänden - V
@@ -382,31 +383,8 @@ wenn sie die Vorschriften dieser Verordnung nicht befolgt.
 
 Ausbildung
 
-7. Abschnitt: Rechtsweg
-Art. 17
-
-Streitigkeiten nicht vermögensrechtlicher Art
-
-1 Gegen Verfügungen nicht vermögensrechtlicher Art der Gruppe Verteidigung, die
-
-sich auf diese Verordnung stützen, kann innert 30 Tagen nach Eröffnung beim VBS
-Beschwerde erhoben werden.
-2 Es gelten die Bestimmungen des Bundesgesetzes vom 20. Dezember 19685 über
-
-das Verwaltungsverfahren.
-Art. 18
-
-Streitigkeiten vermögensrechtlicher Art
-
-1 Die Gruppe Verteidigung entscheidet über strittige Ansprüche vermögensrecht-
-
-licher Art des Bundes oder gegen den Bund, die sich auf diese Verordnung stützen.
-2 Gegen erstinstanzliche Verfügungen kann innert 30 Tagen nach Eröffnung bei der
-
-Rekurskommission des VBS Beschwerde erhoben werden.
-3 Der
-
-Beschwerdeentscheid der Rekurskommission unterliegt der Verwaltungsgerichtsbeschwerde an das Bundesgericht.
+7. Abschnitt:5 ...
+Art. 17 und 18
 
 8. Abschnitt: Schlussbestimmungen
 Art. 19
@@ -427,9 +405,12 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
 5
-6
 
 6
 
-SR 172.021
+6
+
+Aufgehoben durch Ziff. II 36 der V vom 8. Nov. 2006 über die Anpassung von
+Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4705).
 [AS 1999 1323]

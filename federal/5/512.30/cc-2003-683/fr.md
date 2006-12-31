@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/683"
 title: "Ordonnance du 26 novembre 2003 concernant l'activité hors du service des sociétés et des associations faîtières militaires (OAAFM)"
 short: "OAAFM"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/683/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-683-20040101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/683/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-683-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des sociétés et des associations faîtières militaires
 512.30
 
 (OAAFM)
-du 26 novembre 2003 (Etat le 22 décembre 2003)
+du 26 novembre 2003 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 62, al. 3, et 150, al. 1, de la loi fédérale du 3 février 1995 sur l’armée et
@@ -99,7 +99,8 @@ Art. 3
 Surveillance
 
 Le Groupement Défense surveille l’activité volontaire hors du service soutenue par
-la Confédération, exercée par les sociétés ou les associations faîtières militaires reconnues ou par leurs associations et sections.
+la Confédération, exercée par les sociétés ou les associations faîtières militaires
+reconnues ou par leurs associations et sections.
 Art. 4
 
 Modules d’instruction
@@ -129,7 +130,7 @@ militaire:
 a.
 
 si l’organisation revêt la forme juridique de l’association au sens des art. 60
-et ss du code civil2;
+ss du code civil2;
 
 b.
 
@@ -153,7 +154,7 @@ si ses intérêts spécifiques ne sont pas déjà défendus par une association 
 
 g.
 
-si la structure de l’ association couvre l’ensemble de la Suisse, et
+si la structure de l’association couvre l’ensemble de la Suisse, et
 
 h.
 
@@ -187,8 +188,8 @@ militaires
 associations faîtières militaires:
 a.
 
-si l’association revêt la forme juridique de l’association au sens des art. 60 et
-ss du code civil3, et
+si l’association revêt la forme juridique de l’association au sens des art. 60 ss
+du code civil3, et
 
 b.
 
@@ -328,7 +329,8 @@ associations faîtières reconnues et de leurs associations et sections.
 
 4
 
-RS 510.461
+[RO 1999 662. RO 2006 4787 ch. I 1]. Voir actuellement l’O du 8 nov. 2006 sur les
+émoluments du DDPS (RS 172.045.103).
 
 Activité hors du service des sociétés et des associations faîtières militaires - O
 
@@ -342,10 +344,9 @@ Assurance-accidents
 
 512.30
 
-1 Les militaires et les anciens militaires qui, en vertu de l’art. 4 participent à une ac-
+1 Les militaires et les anciens militaires qui, en vertu de l’art. 4 participent à une
 
-tivité volontaire hors du service autorisée ou à un module d’instruction sont assurés
-auprès de l’assurance militaire contre les risques d’atteinte à la santé.
+activité volontaire hors du service autorisée ou à un module d’instruction sont assurés auprès de l’assurance militaire contre les risques d’atteinte à la santé.
 2 Les adolescents qui, en vertu de l’art. 4, participent à une activité volontaire hors
 du service autorisée ou à un module d’instruction, sont tenus d’être assurés contre
 les accidents dans la mesure où il y a un risque d’accident.
@@ -402,36 +403,13 @@ l’art. 7 si cette dernière ne respecte pas les prescriptions de la présente 
 
 512.30
 
+Section 75
+
 Instruction
 
-Section 7
+...
 
-Voies de recours
-
-Art. 17
-
-Différends de nature non pécuniaire
-
-1 Les décisions de nature non pécuniaire rendues par le Groupement Défense en
-
-vertu de la présente ordonnance peuvent faire l’objet d’un recours auprès du DDPS
-dans les 30 jours suivant leur notification.
-2 Les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure adminis-
-
-trative5 sont applicables.
-Art. 18
-
-Différends de nature pécuniaire
-
-1 Le Groupement Défense statue sur les prétentions de nature pécuniaire litigieuses
-
-de la Confédération ou contre la Confédération qui reposent sur la présente ordonnance.
-2 Les décisions de première instance peuvent faire l’objet d’un recours auprès de la
-
-Commission de recours du DDPS dans les 30 jours suivant leur notification.
-3 La décision de la Commission de recours est soumise au recours administratif au-
-
-près du Tribunal fédéral.
+Art. 17 et 18
 
 Section 8
 
@@ -441,12 +419,13 @@ Art. 19
 
 Exécution
 
-Le DPPS est chargé de l’exécution de la présente ordonnance.
+Le DDPS est chargé de l’exécution de la présente ordonnance.
 Art. 20
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 7 décembre 1998 concernant l’instruction hors du service des sociétés et des associations faîtières militaires6 est abrogée.
+L’ordonnance du 7 décembre 1998 concernant l’instruction hors du service des
+sociétés et des associations faîtières militaires6 est abrogée.
 Art. 21
 
 Entrée en vigueur
@@ -454,9 +433,12 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
 5
-6
 
 6
 
-RS 172.021
+6
+
+Abrogée par le ch. II 36 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
+Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+(RO 2006 4705).
 [RO 1999 1323]
