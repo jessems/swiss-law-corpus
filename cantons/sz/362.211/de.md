@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "362.211"
 title: "Vollzugsverordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/81474/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/81475/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16533"
 format: "pdf"
 ---
@@ -27,6 +27,8 @@ tungen zur Alters-, Hinterlassenen- und Invalidenversicherung,
 beschliesst:
 §1
 
+3
+
 Geltendmachung des Anspruches
 
 1
@@ -34,8 +36,8 @@ Geltendmachung des Anspruches
 Der Anspruch auf Ergänzungsleistung ist mit ausgefülltem Anmeldeformular
 unter Beilage aller erforderlichen Unterlagen und Ausweise bei der wohnörtlichen Zweigstelle der kantonalen Ausgleichskasse geltend zu machen.
 2
-Zur Anmeldung berechtigt sind der Rentenberechtigte, sein gesetzlicher Vertreter, sein Ehegatte, seine Blutsverwandten in auf- und absteigender Linie, seine
-Geschwister, sowie die Drittperson oder die Behörde, die ihn regelmässig unterstützen oder betreuen.
+Zur Anmeldung berechtigt sind der Rentenberechtigte, sein gesetzlicher Vertreter, sein Ehegatte, sein eingetragener Partner, seine Blutsverwandten in aufund absteigender Linie, seine Geschwister, sowie die Drittpersonen oder die
+Behörde, die ihn regelmässig unterstützen oder betreuen.
 §2
 
 Aufgaben der Zweigstellen
@@ -67,7 +69,7 @@ stehen vollstreckbaren Gerichtsurteilen im Sinne von Art. 80 des Bundesgesetzes 
 Auszahlung
 
 Die Ergänzungsleistung wird in der Regel dem Anspruchsberechtigten ausbezahlt. Die Vorschriften der Bundesgesetzgebung über die Alters- und Hinterlassenenversicherung betreffend die Auszahlung und die zweckmässige Verwendung der Renten sind sinngemäss anwendbar.
-SRSZ 31.1.2001
+SRSZ 1.2.2007
 
 1
 
@@ -79,13 +81,14 @@ Krankheitskosten
 Kosten für Arzt, Zahnarzt, Arznei und Krankenpflege sowie für Hilfsmittel werden nach den Anordnungen der Ausgleichskasse überwiesen.
 § 5a
 
-3
+4
 
 Heimtaxen
 
 Die maximal anrechenbare Heimtaxe für Bewohner von Invalidenwohnheimen
 entspricht dem Höchstbetrag der anerkannten Aufenthaltskosten für Bewohner
-eines Altersheimes (§ 2a Abs. 2 des Gesetzes). Vorbehalten bleibt ein vom Bundesamt für Sozialversicherung festgelegter höherer Ansatz.
+eines Altersheimes (§ 2a Abs. 2 des Gesetzes). Vorbehalten bleibt ein vom
+Bundesamt für Sozialversicherung festgelegter höherer Ansatz.
 §6
 
 Weisungen
@@ -99,6 +102,7 @@ Bericht, Rechnung, Revision
 
 Die Ausgleichskasse erstattet jährlich Bericht und legt die Jahresrechnung vor.
 Die Geschäftsführung ist jährlich einmal durch die Revisionsstelle der Ausgleichskasse zu überprüfen.
+
 2
 
 §8
@@ -107,7 +111,7 @@ Finanzierung
 
 Der Kanton überweist der Ausgleichskasse rechtzeitig die zur Auszahlung der
 Ergänzungsleistungen erforderlichen Mittel.
-4
+5
 
 Rechtspflege
 
@@ -119,8 +123,10 @@ Inkrafttreten
 
 1
 
+6
+
 Diese Vollzugsverordnung tritt am 1. Januar 1971 in Kraft. Sie ersetzt jene
-5
+7
 vom 22. Dezember 1965.
 2
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
@@ -128,16 +134,24 @@ aufgenommen.
 
 1
 
-GS 15-827 mit Änderungen vom 23. Dezember 1974 (GS 16-619) und vom 28. November
-2000 (Abl 2000 1901).
+GS 15-827 mit Änderungen vom 23. Dezember 1974 (GS 16-619), vom 28. November 2000
+(GS 19-647) und vom 19. Dezember 2006 (Umsetzung Partnerschaftsgesetz, GS 21-111c).
 2
 GS 15-169.
 3
+
+Abs. 2 in der Fassung vom 19. Dezember 2006.
+
+4
+
 Neu eingefügt am 28. November 2000 (Änderung vom Eidg. Departement des Innern am 25.
 Januar 2001 genehmigt) und auf den 1. Januar 2001 in Kraft gesetzt.
-4
-Aufgehoben am 23. Dezember 1974.
 5
-GS 15-172.
+Aufgehoben am 23. Dezember 1974.
+6
 
+Inkrafttreten der Änderungen: vom 28. November 2000 am 1. Januar 2001 (Abl 2000 1901)
+und vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2007 51).
+7
+GS 15-172.
 2
