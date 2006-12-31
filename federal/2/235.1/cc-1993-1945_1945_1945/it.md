@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1945_1945_1945"
 title: "Legge federale del 19 giugno 1992 sulla protezione dei dati (LPD)"
 short: "LPD"
 lang: "it"
-version: "2006-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1945_1945_1945/20061215/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1945_1945_1945-20061215-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1945_1945_1945/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1945_1945_1945-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -151,7 +151,8 @@ referendum,
 2. decisioni vincolanti per la Svizzera di organizzazioni internazionali e
 accordi internazionali con contenuto normativo approvati dall’Assemblea federale.
 
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale
+[art. 33 LRC – RU 1974 1051].
 
 Protezione dei dati – LF
 
@@ -219,8 +220,8 @@ concernono sono trattati.
 5
 
 Nuova denominazione giusta il n. 4 dell’all. alla LF del 17 dic. 2004 sulla trasparenza,
-in vigore dal 1° lug. 2006 (RS 152.3). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
+in vigore dal 1° lug. 2006 (RS 152.3). Di detta modifica è stato tenuto conto in tutto
+il presente testo.
 
 3
 
@@ -299,7 +300,8 @@ rifiutare, limitare o differire l’informazione in quanto:
 
 4
 
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale
+[art. 33 LRC – RU 1974 1051].
 
 Protezione dei dati – LF
 
@@ -374,10 +376,10 @@ comunicare a terzi dati personali degni di particolare protezione o profili dell
 3 Di regola non vi è lesione della personalità quando la persona interessata ha reso i
 
 dati accessibili a tutti e non si è opposta esplicitamente ad un loro trattamento.
-
 7
 
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale
+[art. 33 LRC – RU 1974 1051].
 
 5
 
@@ -444,7 +446,21 @@ nessun obbligo legale o contrattuale di mantenere il segreto lo vieta.
 
 2 Il terzo può far valere gli stessi motivi giustificativi del mandante.
 
+8
+9
+
+6
+
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale
+[art. 33 LRC – RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale
+[art. 33 LRC – RU 1974 1051].
+
+Protezione dei dati – LF
+
 Art. 15
+
+235.1
 
 Azioni e procedura
 
@@ -453,21 +469,6 @@ Azioni e procedura
 lari concernenti la protezione della personalità. L’attore può in particolare chiedere
 che i dati personali siano rettificati, distrutti o che se ne impedisca la comunicazione
 a terzi.
-
-8
-9
-10
-
-6
-
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
-RS 210
-
-Protezione dei dati – LF
-
-235.1
-
 2 Se non può essere dimostrata né l’esattezza né l’inesattezza dei dati, l’attore può
 
 chiedere che si aggiunga ai dati una menzione che ne rilevi il carattere contestato.
@@ -501,6 +502,10 @@ legale.
 
 essere trattati soltanto se lo prevede esplicitamente una legge in senso formale, o se
 eccezionalmente:
+
+10
+11
+
 a.
 
 ciò sia indispensabile per l’adempimento di un compito chiaramente definito
@@ -516,6 +521,16 @@ c.
 la persona interessata, nel caso specifico, ha dato il suo consenso o ha reso i
 suoi dati accessibili a tutti.
 
+RS 210
+Nuovo testo giusta il n. 13 dell’all. della L del 24 mar. 2000 sul foro, in vigore dal
+1° gen. 2001 (RS 272).
+
+7
+
+235.1
+
+Proprietà intellettuale
+
 Art. 17a12
 
 Trattamento automatizzato dei dati nell’ambito di sistemi pilota
@@ -526,21 +541,8 @@ trasparenza, il Consiglio federale può autorizzare il trattamento automatizzato
 personali degni di particolare protezione o di profili della personalità prima dell’entrata in vigore di una legge in senso formale se:
 a.
 
-11
-12
-
 i compiti che richiedono tale trattamento sono disciplinati in una legge in
 senso formale;
-Nuovo testo giusta il n. 13 dell’all. della L del 24 mar. 2000 sul foro, in vigore dal
-1° gen. 2001 (RS 272).
-Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 15 dic. 2006 (FF 2003 1885,
-2006 3291; RU 2006 4873).
-
-7
-
-235.1
-
-Proprietà intellettuale
 
 b.
 
@@ -591,18 +593,28 @@ di questionari, comunica lo scopo e il fondamento giuridico del trattamento, le 
 2 La raccolta di dati personali degni di particolare protezione come pure di profili
 
 della personalità deve avvenire in maniera riconoscibile per le persone interessate13.
+
+12
+13
+
+8
+
+Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 15 dic. 2006 (FF 2003 1885,
+2006 3291; RU 2006 4873).
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale
+[art. 33 LRC – RU 1974 1051].
+
+Protezione dei dati – LF
+
 Art. 19
+
+235.1
 
 Comunicazione di dati personali
 
 1 Gli organi federali hanno il diritto di comunicare dati personali se ne esistono i
 
 fondamenti giuridici giusta l’articolo 17, oppure se:
-
-13
-
-8
-
 a.
 
 i dati, nel caso specifico, sono indispensabili al destinatario per l’adempimento del suo compito legale;
@@ -618,17 +630,10 @@ la persona interessata ha reso i suoi dati accessibili a tutti; o
 d.
 
 il destinatario rende verosimile che la persona interessata rifiuta il proprio
-consenso oppure blocca la comunicazione allo scopo di impedirgli l’attua-
-
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
-
-Protezione dei dati – LF
-
-235.1
-
-zione di pretese giuridiche o la difesa di altri interessi degni di protezione;
+consenso oppure blocca la comunicazione allo scopo di impedirgli l’attuazione di pretese giuridiche o la difesa di altri interessi degni di protezione;
 nella misura del possibile alla persona interessata deve prima essere data
 l’occasione di pronunciarsi.
+
 1bis Nell’ambito dell’informazione ufficiale del pubblico gli organi federali hanno il
 diritto di comunicare dati personali anche d’ufficio o in virtù della legge del
 17 dicembre 200414 sulla trasparenza se:
@@ -653,6 +658,28 @@ una legge in senso formale.16 17
 3bis Gli organi federali possono rendere accessibili a chiunque dati personali mediante servizi di informazione e comunicazione automatizzati se una base giuridica
 prevede la pubblicazione di questi dati oppure se rendono accessibili informazioni al
 pubblico in virtù del capoverso 1bis. Se non sussiste più l’interesse pubblico a renderli accessibili, questi dati devono essere tolti dal servizio di informazione e comunicazione automatizzato.18
+
+14
+15
+16
+17
+18
+
+RS 152.3
+Introdotto dal n. 4 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
+1° lug. 2006 (RS 152.3).
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale
+[art. 33 LRC – RU 1974 1051].
+RU 1993 2022
+Introdotto dal n. 4 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
+1° lug. 2006 (RS 152.3).
+
+9
+
+235.1
+
+Proprietà intellettuale
+
 4 L’organo federale rifiuta la comunicazione, la limita o la vincola a oneri, se:
 
 a.
@@ -676,29 +703,10 @@ dati personali.
 2 L’organo federale rifiuta o toglie il blocco se:
 
 a.
-14
-15
-16
-17
-18
-19
 
 esiste un obbligo legale alla comunicazione; o
-RS 152.3
-Introdotto dal n. 4 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
-1° lug. 2006 (RS 152.3).
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
-RU 1993 2022
-Introdotto dal n. 4 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
-1° lug. 2006 (RS 152.3).
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 
-9
-
-235.1
 b.
-
-Proprietà intellettuale
 
 l’adempimento del suo compito ne fosse altrimenti pregiudicato.
 
@@ -740,6 +748,11 @@ d’identificare le persone interessate.
 
 2 Le esigenze delle disposizioni seguenti non devono essere rispettate:
 
+19
+20
+
+10
+
 a.
 
 articolo 4 capoverso 3 sullo scopo del trattamento;
@@ -753,7 +766,16 @@ c.
 
 articolo 19 capoverso 1 sulla comunicazione di dati.
 
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale
+[art. 33 LRC – RU 1974 1051].
+Introdotto dal n. 4 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
+1° lug. 2006 (RS 152.3).
+
+Protezione dei dati – LF
+
 Art. 23
+
+235.1
 
 Attività di diritto privato di organi federali
 
@@ -774,18 +796,8 @@ Pretese e procedura
 
 sabile:
 a.
-20
-21
-
-10
 
 si astenga dal trattamento illecito di dati personali;
-Introdotto dal n. 4 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
-1° lug. 2006 (RS 152.3).
-Abrogato dall’art. 31 della LF del 21 mar. 1997 sulle misure per la salvaguardia della
-sicurezza interna (RS 120).
-
-Protezione dei dati – LF
 
 b.
 
@@ -794,8 +806,6 @@ elimini le conseguenze di un trattamento illecito;
 c.
 
 accerti il carattere illecito del trattamento.
-
-235.1
 
 2 Se
 
@@ -818,10 +828,8 @@ distruzione, il blocco o la menzione che rileva il carattere contestato dei dati
 
 amministrativa. Le eccezioni previste dagli articoli 2 e 3 di tale legge non sono
 applicabili.
-5 Le decisioni dell’organo federale possono essere impugnate davanti alla Commis-
+5 ...23
 
-sione federale della protezione dei dati e della trasparenza23. Contro la decisione di
-quest’ultima è ammesso il ricorso di diritto amministrativo al Tribunale federale.
 Art. 25bis 24
 
 Procedura in caso di comunicazione di documenti
@@ -832,36 +840,20 @@ della legge del 17 dicembre 200425 sulla trasparenza che contengono dati persona
 la persona interessata può, nell’ambito di questa procedura, far valere i diritti che le
 spettano in virtù dell’articolo 25 della presente legge rispetto ai documenti oggetto
 della procedura di accesso.
-
-Sezione 5: Incaricato federale della protezione dei dati e della
-trasparenza
-Art. 26
-
-Nomina e statuto
-
-1 L’Incaricato è nominato dal Consiglio federale.26
-2 Egli adempie i suoi compiti in maniera autonoma ed è aggregato27 amministrativamente al Dipartimento federale di giustizia e polizia28.
-
+21
 22
 23
-
 24
 25
-26
-27
-28
 
+Abrogato dall’art. 31 della LF del 21 mar. 1997 sulle misure per la salvaguardia della
+sicurezza interna (RS 120).
 RS 172.021
-Nuova denominazione giusta il n. 4 dell’all. alla LF del 17 dic. 2004 sulla trasparenza,
-in vigore dal 1° lug. 2006 (RS 152.3). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
+Abrogato dal n. 26 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
 Introdotto dal n. 4 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
 1° lug. 2006 (RS 152.3).
 RS 152.3
-Nuovo testo giusta il n. 4 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
-1° lug. 2006 (RS 152.3).
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
-Ora: alla Cancelleria federale.
 
 11
 
@@ -869,6 +861,14 @@ Ora: alla Cancelleria federale.
 
 Proprietà intellettuale
 
+Sezione 5:
+Incaricato federale della protezione dei dati e della trasparenza
+Art. 26
+
+Nomina e statuto
+
+1 L’Incaricato è nominato dal Consiglio federale.26
+2 Egli adempie i suoi compiti in maniera autonoma ed è aggregato27 amministrativamente al Dipartimento federale di giustizia e polizia28.
 3 Egli dispone di una segreteria permanente.
 
 Art. 27
@@ -898,7 +898,31 @@ Art. 28
 Consulenza ai privati
 
 L’Incaricato consiglia i privati in materia di protezione dei dati.
+
+26
+27
+28
+29
+
+30
+
+12
+
+Nuovo testo giusta il n. 4 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
+1° lug. 2006 (RS 152.3).
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale
+[art. 33 LRC – RU 1974 1051].
+Ora: alla Cancelleria federale.
+Nuova denominazione giusta il n. 4 dell’all. alla LF del 17 dic. 2004 sulla trasparenza,
+in vigore dal 1° lug. 2006 (RS 152.3). Di detta modifica è stato tenuto conto in tutto
+il presente testo.
+RS 172.021
+
+Protezione dei dati – LF
+
 Art. 29
+
+235.1
 
 Accertamenti e raccomandazioni nel settore privato
 
@@ -924,28 +948,9 @@ diritto di rifiutare la testimonianza.
 3 Dopo aver accertato i fatti, l’Incaricato può raccomandare di modificare o di cessa-
 
 re il trattamento.
-
-29
-
-30
-31
-
-12
-
-Nuova denominazione giusta il n. 4 dell’all. alla LF del 17 dic. 2004 sulla trasparenza,
-in vigore dal 1° lug. 2006 (RS 152.3). Di detta modifica è stato tenuto conto in tutto
-il presente testo.
-RS 172.021
-RS 172.021
-
-Protezione dei dati – LF
-
-235.1
-
 4 Se una raccomandazione dell’Incaricato è respinta o non le è dato seguito, questi
 
-può deferire la pratica alla Commissione federale della protezione dei dati e della
-trasparenza per decisione32.
+può deferire la questione al Tribunale amministrativo federale.32
 Art. 30
 
 Informazione
@@ -955,13 +960,19 @@ Informazione
 rapporti periodici sono pubblicati.
 2 Nei casi d’interesse generale, egli può informare il pubblico sui suoi accertamenti e
 
-sulle sue raccomandazioni. I dati personali che soggiacciono al segreto d’ufficio possono essere pubblicati soltanto con il consenso dell’autorità competente. Se quest’ultima rifiuta di dare il proprio consenso, decide definitivamente il presidente della
-Commissione federale della protezione dei dati e della trasparenza.
+sulle sue raccomandazioni. I dati personali che soggiacciono al segreto d’ufficio possono essere pubblicati soltanto con il consenso dell’autorità competente. Se
+quest’ultima rifiuta di dare il proprio consenso, decide definitivamente il presidente
+della corte del Tribunale amministrativo federale competente in materia di protezione dei dati.33
 Art. 31
 
 Altri compiti
 
-1 L’Incaricato ha in particolare gli altri compiti seguenti:33
+1 L’Incaricato ha in particolare gli altri compiti seguenti:34
+
+31
+32
+33
+34
 
 a.
 
@@ -977,11 +988,25 @@ c.
 collaborare con le autorità incaricate della protezione dei dati in Svizzera e
 all’estero;
 
+RS 172.021
+Nuovo testo giusta il n. 26 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo del per. giusta il n. 26 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 4 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
+1° lug. 2006 (RS 152.3).
+
+13
+
+235.1
+
+Proprietà intellettuale
+
 d.
 
 valutare in quale misura la protezione dei dati all’estero è equivalente a quella in Svizzera;
 
-e.34 assumere i compiti conferitigli dalla legge del 17 dicembre 200435 sulla trasparenza.
+e.35 assumere i compiti conferitigli dalla legge del 17 dicembre 200436 sulla trasparenza.
 2 L’Incaricato può consigliare gli organi dell’amministrazione federale in materia di
 
 protezione dei dati, anche se la presente legge non è applicabile in virtù dell’articolo
@@ -992,69 +1017,51 @@ Compiti nel campo della ricerca medica
 
 1 L’Incaricato consiglia la Commissione peritale del segreto professionale in materia
 
-di ricerca medica (art. 321bis CP36 ).
+di ricerca medica (art. 321bis CP37).
 2 Se tale commissione ha autorizzato la divulgazione del segreto professionale, egli
 
 sorveglia il rispetto degli oneri vincolati all’autorizzazione. A tale proposito può
 chiarire i fatti ai sensi dell’articolo 27 capoverso 3.
-32
-33
-34
+3 L’Incaricato può impugnare le decisioni della commissione peritale con ricorso al
+
+Tribunale amministrativo federale.38
+4 L’Incaricato interviene affinché i pazienti siano informati dei loro diritti.
+
+Sezione 6:39 Protezione giuridica
+Art. 33
+1 La protezione giuridica è retta dalle disposizioni generali sull’amministrazione
+
+della giustizia federale.
+2 Qualora nell’ambito dell’accertamento dei fatti secondo l’articolo 27 capoverso 2 o
+
+secondo l’articolo 29 capoverso 1 risulti che le persone interessate rischiano di
+subire un pregiudizio non facilmente riparabile, l’Incaricato può chiedere provvedimenti cautelari al presidente della corte del Tribunale amministrativo federale competente in materia di protezione dei dati. La procedura è retta per analogia dagli
+articoli 79–84 della legge del 4 dicembre 194740 di procedura civile federale.
+
 35
 36
+37
+38
+39
+40
 
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
-Nuovo testo giusta il n. 4 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
-1° lug. 2006 (RS 152.3).
+14
+
 Introdotta dal n. 4 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
 1° lug. 2006 (RS 152.3).
 RS 152.3
 RS 311.0
+Nuovo testo giusta il n. 26 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 26 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+RS 273
 
-13
+Protezione dei dati – LF
 
 235.1
 
-Proprietà intellettuale
-
-3 L’Incaricato può impugnare le decisioni della commissione peritale davanti alla
-
-Commissione federale della protezione dei dati e della trasparenza.
-4 L’Incaricato interviene affinché i pazienti siano informati dei loro diritti.
-
-Sezione 6: Commissione federale della protezione dei dati
-Art. 33
-1 La Commissione federale della protezione dei dati e della trasparenza è una com-
-
-missione d’arbitrato e di ricorso ai sensi degli articoli 71a a 71c della legge federale
-del 20 dicembre 196837 sulla procedura amministrativa. Essa pronuncia su:
-a.
-
-raccomandazioni dell’Incaricato che le sono sottoposte (art. 29 cpv. 4);
-
-b.
-
-ricorsi contro le decisioni degli organi federali in materia di protezione dei
-dati, ad eccezione di quelle del Consiglio federale;
-
-c.
-
-ricorsi contro le decisioni della Commissione del segreto professionale in
-materia di ricerca medica (art. 321bis CP38 );
-
-d.
-
-ricorsi contro decisioni cantonali di ultima istanza, prese in applicazione delle disposizioni di diritto pubblico federale relative alla protezione dei dati.
-
-2 L’Incaricato
-
-può richiedere dal presidente della Commissione provvedimenti
-cautelari ove risulti che, dall’accertamento dei fatti secondo l’articolo 27 capoverso
-2 o secondo l’articolo 29 capoverso 1, le persone interessate rischiano di subire un
-pregiudizio difficilmente riparabile. La procedura è retta per analogia dagli articoli
-79 a 84 della legge del 4 dicembre 194739 di procedura civile federale.
-
-Sezione 7: Disposizioni penali
+Sezione 7:41 Disposizioni penali
 Art. 34
 
 Violazione degli obblighi d’informazione, di notifica
@@ -1064,12 +1071,6 @@ e di collaborazione
 
 informazioni che sono tenute a dare secondo gli articoli 8, 9 e 10 sono punite, a querela di parte, con l’arresto o con la multa.
 2 Sono punite con l’arresto o con la multa le persone private che intenzionalmente:
-
-37
-38
-39
-
-14
 
 a.
 
@@ -1081,15 +1082,7 @@ b.
 forniscono all’Incaricato, in occasione dell’accertamento dei fatti (art. 29),
 informazioni inesatte o rifiutano di collaborare.
 
-RS 172.021
-RS 311.0
-RS 273
-
-Protezione dei dati – LF
-
 Art. 35
-
-235.1
 
 Violazione dell’obbligo di discrezione
 
@@ -1114,10 +1107,26 @@ Art. 36
 Esecuzione
 
 1 Il Consiglio federale emana le disposizioni d’esecuzione.
-2 ...40
+2 ...42
 3 Esso può prevedere deroghe agli articoli 8 e 9 per quanto concerne le informazioni
 
 fornite dalle rappresentanze diplomatiche e consolari svizzere all’estero.
+
+41
+
+42
+
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
+Abrogato dall’art. 25 della LF del 26 giu. 1998 sull’archiviazione (RS 152.1).
+
+15
+
+235.1
+
+Proprietà intellettuale
+
 4 Esso può inoltre determinare:
 
 a.
@@ -1148,16 +1157,6 @@ Esecuzione da parte dei Cantoni
 
 trattamento di dati personali da parte di organi cantonali che agiscono in applicazione del diritto federale è disciplinato dagli articoli 1 a 11, 16 a 23 e 25 capoversi 1
 a 3 della presente legge.
-40
-
-Abrogato dall’art. 25 della LF del 26 giu. 1998 sull’archiviazione (RS 152.1).
-
-15
-
-235.1
-
-Proprietà intellettuale
-
 2 I Cantoni designano un organo incaricato di controllare il rispetto della protezione
 
 dei dati. Sono applicabili per analogia gli articoli 27, 30 e 31.
@@ -1171,77 +1170,41 @@ della presente legge, notificare le collezioni esistenti che devono essere regis
 secondo l’articolo 11.
 2 Entro un anno dall’entrata in vigore della presente legge, essi devono prendere le
 
-misure necessarie ad assicurare l’esercizio del diritto d’accesso ai sensi dell’articolo 8.
+misure necessarie ad assicurare l’esercizio del diritto d’accesso ai sensi dell’articolo
+8.
 3 Gli organi federali possono continuare a utilizzare fino al 31 dicembre 2000 le
 
 collezioni di dati esistenti che contengono dati personali degni di particolare protezione o profili della personalità, senza che siano soddisfatte le premesse dell’articolo
-17 capoverso 2.41
+17 capoverso 2.43
 4 Nel settore dell’asilo e degli stranieri, il termine previsto nel capoverso 3 è prorogato fino all’entrata in vigore della legge sull’asilo completamente riveduta e della
-modifica della legge federale sulla dimora e il domicilio degli stranieri.42
+modifica della legge federale sulla dimora e il domicilio degli stranieri.44
 
-Art. 39
-
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore: 1° luglio 199343
-
-41
-42
 43
+44
 
 16
 
 Nuovo testo giusta il n. I del DF del 26 giu. 1998, in vigore fino al 31 dic. 2000
 (RU 1998 1586; FF 1998 1145 1149).
 Introdotto dal n. II del DF del 20 giu. 1997, in vigore dal 1° gen. 1998 (RU 1997 2372;
-FF 1997 I 781). Le L qui appresso sono entrate in vigore il 1° ott. 1999.
-DCF del 14 giu. 1993 (RU 1993 1959).
+FF 1997 I 781). Le leggi qui appresso sono entrate in vigore il 1° ott. 1999.
 
 Protezione dei dati – LF
 
+Art. 39
+
 235.1
-Allegato
 
-Modifica di leggi federali
-1. La legge federale del 16 dicembre 194344 sull’organizzazione
-giudiziaria è modificata come segue:
-Art. 100 frase introduttiva
-...
+Referendum ed entrata in vigore
 
-2. Il Codice delle obbligazioni45 è modificato come segue:
-Art. 328b
-...
-Art. 362 cpv. 1
-...
+1 La presente legge sottostà al referendum facoltativo.
+2 Il Consiglio federale ne determina l’entrata in vigore.
 
-3. La legge federale del 18 dicembre 198746 sul diritto internazionale
-privato (LDIP) è modificata come segue:
-Art. 130 cpv. 3
-...
-Art. 139 cpv. 3
-...
-
-44
+Data dell’entrata in vigore: 1° luglio 199345
 
 45
-46
 
-[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
-1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31
-n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1,
-1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33 let.
-a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1, 1995 1227 all. n. 3 4093 all. n.
-4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6 2465 all. n.
-5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416
-n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2,
-2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543 all. n.
-II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685 all. n. 7. RU
-2006 1205 art. 131 cpv. 1].
-RS 220. Le modifiche qui appresso sono inserite nel Codice menzionato.
-RS 291. Le modifiche qui appresso sono inserite nella LF menzionata.
+DCF del 14 giu. 1993 (RU 1993 1959).
 
 17
 
@@ -1249,14 +1212,66 @@ RS 291. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 Proprietà intellettuale
 
-4. Il Codice penale47 svizzero è modificato come segue:
+Allegato
+
+Modificazione di leggi federali
+1. La legge federale del 16 dicembre 194346 sull’organizzazione
+giudiziaria è modificata come segue:
+Art.100 frase introduttiva
+...
+
+2. Il Codice delle obbligazioni47 è modificato come segue:
+Art. 328b
+...
+Art. 362 cpv. 1
+...
+
+3. La legge federale del 18 dicembre 198748 sul diritto internazionale
+privato (LDIP) è modificata come segue:
+Art. 130 cpv. 3
+...
+Art. 139 cpv. 3
+...
+
+46
+
+47
+48
+
+18
+
+[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
+1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31
+n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1,
+1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33
+let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1, 1995 1227 all. n. 3 4093
+all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6 2465
+all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273
+all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029
+art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133
+all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1,
+2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]
+RS 220. Le modifiche qui appresso sono state inserite nel Codice menzionato.
+RS 291. Le modifiche qui appresso sono state inserite nella LF menzionata.
+
+Protezione dei dati – LF
+
+235.1
+
+4. Il Codice penale49 svizzero è modificato come segue:
 Art. 179novies
 ...
 Art. 321bis
 ...
 
-47
+49
 
-18
+RS 311.0. Le modifiche qui appresso sono state inserite nel Codice menzionato.
 
-RS 311.0. Le modifiche qui appresso sono inserite nel Codice menzionato.
+19
+
+235.1
+
+20
+
+Proprietà intellettuale
