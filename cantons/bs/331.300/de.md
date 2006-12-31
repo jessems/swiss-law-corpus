@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "331.300"
 title: "Grossratsbeschluss betreffend Genehmigung des Staatsvertrages zwischen den Kantonen Basel-Stadt und Basel-Landschaft über das Universitäts-Kinderspital beider Basel (Kinderspitalvertrag)"
 lang: "de"
-version: "2006-12-14"
-source: "https://www.lexfind.ch/tolv/18797/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/18799/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4381"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ Trägerkantone sind die Kantone Basel-Stadt und Basel-Landschaft.
 Das Universitäts-Kinderspital beider Basel hat Sitz in Liestal.
 
 1
-1. 1. 2007 75
+1. 5. 2007 76
 
 331.300
 
@@ -65,17 +65,15 @@ c) die Revisionsstelle.
 Kinderspitalrat, Zusammensetzung und Wahl
 § 5.2) Der Kinderspitalrat setzt sich aus Persönlichkeiten aus dem Gesundheitswesen, der Wissenschaft, der Wirtschaft und der Politik zusammen. Er besteht aus sieben Mitgliedern.
 2
-Die Vorsteherinnen oder Vorsteher des Sanitätsdepartements BaselStadt und der Volkswirtschafts- und Sanitätsdirektion Basel-Landschaft gehören dem Kinderspitalrat von Amtes wegen an.
+Die Vorsteherinnen oder Vorsteher des Sanitätsdepartements3)
+Basel-Stadt und der Volkswirtschafts- und Sanitätsdirektion BaselLandschaft gehören dem Kinderspitalrat von Amtes wegen an.
 3
 Die Regierungen der Trägerkantone wählen je zwei weitere Mitglieder. Sie bestimmen gemeinsam durch gleichlautende Wahlbeschlüsse
 die Präsidentin oder den Präsidenten.
 4
 Die Amtsperiode der gewählten Mitglieder und der Präsidentin oder
 des Präsidenten dauert vier Jahre.
-5
-Die Mitglieder des Kinderspitalrates können während der Amtsdauer abberufen und neu gewählt werden.
-6
-Die Spitaldirektion ist an den Sitzungen des Kinderspitalrates mit beratender Stimme und Antragsrecht vertreten.
+
 1)
 
 §§ 3 samt Titel, 5 und 19 samt Titel in der Fassung des Beschlusses der Regierungen der Kantone Basel-Stadt und Basel-Landschaft vom 28. 5. 2002 (wirksam seit 1. 1. 2003). Abschn. II des Beschlusses enthält folgende Übergangsbestimmung: Bis zur Inbetriebnahme des Neubaus in Basel kann das Universitäts-Kinderspital Betriebsstandorte im Kanton Basel-Stadt und im Kanton Basel-Landschaft haben.
@@ -84,6 +82,10 @@ Die Spitaldirektion ist an den Sitzungen des Kinderspitalrates mit beratender St
 der Kinderspitalrat im Rahmen der Leistungsaufträge.
 2)
 § 5: Siehe Fussnote 1.
+3)
+§ 5 Abs. 2: Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in
+«Gesundheitsdepartement des Kantons Basel-Stadt» durch RRB vom 21. 6.
+2005 (wirksam seit 1. 7. 2005).
 
 2
 
@@ -91,11 +93,16 @@ Kinderspitalvertrag mit BL
 
 331.300
 
+5
+
+Die Mitglieder des Kinderspitalrates können während der Amtsdauer abberufen und neu gewählt werden.
+6
+Die Spitaldirektion ist an den Sitzungen des Kinderspitalrates mit beratender Stimme und Antragsrecht vertreten.
 Kinderspitalrat, Aufgaben
-§ 6.3) Der Kinderspitalrat ist das oberste Führungsorgan des Universitätskinderspitals.
+§ 6.4) Der Kinderspitalrat ist das oberste Führungsorgan des Universitätskinderspitals.
 2
 Er hat folgende Aufgaben:
-a) Er erlässt das Spitalstatut, das insbesondere die Leitungsstrukturen des Universitäts-Kinderspitals festlegt.4)
+a) Er erlässt das Spitalstatut, das insbesondere die Leitungsstrukturen des Universitäts-Kinderspitals festlegt.5)
 b) Er legt im Rahmen der Leistungsaufträge die langfristigen Ziele
 und Schwerpunkte der Dienstleistung fest.
 c) Er sorgt in Koordination mit den zuständigen Gremien der Universität für die erforderlichen Rahmenbedingungen für Lehre und
@@ -113,24 +120,24 @@ k) Er nimmt den Bericht der Revisionsstelle zuhanden der Regierungen der Träger
 l) Er bezeichnet eine Ombudsstelle für die Behandlung von Beanstandungen von Patientinnen und Patienten und ihrer Angehörigen, soweit diese Beanstandungen nicht durch die Spitalleitung erledigt werden können.
 m) Er entscheidet über Beschwerden gegen Verfügungen der Spitalleitung sowie über Beanstandungen, soweit diese nicht durch die
 Ombudsstelle erledigt werden können.
-n) Er erfüllt weitere Aufgaben, die ihm durch diesen Vertrag und das
-Spitalstatut übertragen sind.
-o) Er ist um frühzeitige und umfassende Information der Trägerkantone besorgt.
 
-3)
+4)
 
 § 6: Abs. 1 und 2 lit. h in der Fassung des Beschlusses der Regierungen der Kantone Basel-Stadt und Basel-Landschaft vom 28. 5. 2002 (wirksam seit 1. 1.
 2003); Abs. 2 lit. o beigefügt durch denselben Beschluss.
-4)
-§ 6 Abs. 2 lit. a: Das hier zitierte Spitalstatut vom 23. 11. 1998 kann beim Sanitätsdepartement oder beim Kinderspitalrat bezogen werden.
+5)
+§ 6 Abs. 2 lit. a: Das hier zitierte Spitalstatut vom 23. 11. 1998 kann beim Gesundheitsdepartement oder beim Kinderspitalrat bezogen werden.
 
 3
-1. 1. 2007 75
+1. 5. 2007 76
 
 331.300
 
 Staatliche Spitäler
 
+n) Er erfüllt weitere Aufgaben, die ihm durch diesen Vertrag und das
+Spitalstatut übertragen sind.
+o) Er ist um frühzeitige und umfassende Information der Trägerkantone besorgt.
 Spitaldirektion
 § 7. Die Spitaldirektion ist das geschäftsführende Organ des Universitäts-Kinderspitals. Ihr obliegen alle Aufgaben, die durch diesen Vertrag oder das Spitalstatut nicht einem andern Organ übertragen werden.
 2
@@ -206,7 +213,7 @@ Bei der Bemessung der Tarife und Taxen ist auf die Behandlungsund Betriebskosten
 die Bestimmungen des Sozialversicherungsrechts des Bundes zur Tarifgestaltung.
 
 5
-1. 1. 2007 75
+1. 5. 2007 76
 
 331.300
 
@@ -224,14 +231,12 @@ Investitionen
 2
 Zur Finanzierung grösserer Investitionsvorhaben kann das Universitäts-Kinderspital bei den Trägerkantonen separate Investitionsbeiträge beantragen.
 Beiträge der Trägerkantone
-§ 16. Die Trägerkantone gelten dem Universitäts-Kinderspital die
+§ 16.6) Die Trägerkantone gelten dem Universitäts-Kinderspital die
 Differenz zwischen den vereinbarten Kosten und den in Rechnung gestellten Tarifen für stationäre Dienstleistungen an Patientinnen und
 Patienten des eigenen Wohnkantons ab.
 2
-An Aufwendungen für Lehre und Forschung, soweit diese nicht
-durch Dritte vergütet werden, leisten die Trägerkantone einen festen,
-von den beiden Kantonen je zur Hälfte zu finanzierenden Beitrag.
 3
+
 An die nicht gedeckten Aufwendungen der übrigen Betriebsteile, die
 sich aus den gemeinwirtschaftlichen Leistungen des Universitäts-Kinderspitals als Notfall- und Zentrumsspital ergeben, leisten die Trägerkantone ebenfalls einen festen, von den beiden Kantonen je zur Hälfte
 zu finanzierenden Beitrag.
@@ -241,20 +246,25 @@ mehrere Jahre festgelegten Beiträgen an das Universitäts-Kinderspital
 gewährt. Grundlagen sind Leistungsaufträge der Regierungen der Trägerkantone sowie Budget, Finanz- und Investitionsplan des Universitäts-Kinderspitals.
 5
 Allfällige Aufwandüberschüsse müssen vom Universitäts-Kinderspital finanziert oder auf neue Rechnung vorgetragen werden. Ertragsüberschüsse können jeweils am Jahresende auf die nächste Jahresrechnung vorgetragen werden. Erforderliche Korrekturen werden im Rahmen der nachfolgenden Beitragsperiode vorgenommen.
-6
-Die Regierungen der Trägerkantone legen den Parlamenten die Vorlagen betreffend die Beiträge an das Universitäts-Kinderspital jeweils
-rechtzeitig vor Genehmigung des Voranschlags der beiden Kantone
-vor. Diese Vorlagen werden als partnerschaftliches Geschäft gemäss
-Vereinbarung zwischen den Kantonen Basel-Stadt und Basel-Landschaft über die Zusammenarbeit der Behörden vom 26. Mai 1977 behandelt.
+
+6)
 
 6
+
+§ 16 Abs. 2 aufgehoben durch § 42 des Vertrages zwischen den Kantonen BaselLandschaft und Basel-Stadt über die gemeinsame Trägerschaft der Universität
+Basel vom 27. 6. 2006 (wirksam seit 1. 1. 2007, SG 442.400).
 
 Kinderspitalvertrag mit BL
 
 331.300
 
-7
+6
 
+Die Regierungen der Trägerkantone legen den Parlamenten die Vorlagen betreffend die Beiträge an das Universitäts-Kinderspital jeweils
+rechtzeitig vor Genehmigung des Voranschlags der beiden Kantone
+vor. Diese Vorlagen werden als partnerschaftliches Geschäft gemäss
+Vereinbarung zwischen den Kantonen Basel-Stadt und Basel-Landschaft über die Zusammenarbeit der Behörden vom 26. Mai 1977 behandelt.
+7
 Die Einzelheiten regeln die Regierungen der Trägerkantone mit dem
 Universitäts-Kinderspital in der Leistungsvereinbarung und allenfalls
 in ergänzenden Vereinbarungen.
@@ -267,11 +277,11 @@ Im Sinne der Kostentransparenz und zur Ermöglichung eines effizienten Controlli
 Steuerfreiheit
 § 18. Das Universitäts-Kinderspital ist in den Trägerkantonen von
 allen kantonalen und kommunalen Steuern befreit.
-Oberaufsicht der Trägerkantone5)
-§ 19.5) Das verfassungsmässige Oberaufsichtsrecht der Parlamente
+Oberaufsicht der Trägerkantone7)
+§ 19.7) Das verfassungsmässige Oberaufsichtsrecht der Parlamente
 der Trägerkantone über das Universitätskinderspital bleibt gewährleistet.
 Interparlamentarische Geschäftsprüfungskommission
-§ 19a.6) Die Trägerkantone setzen eine interparlamentarische Geschäftsprüfungskommission ein.
+§ 19a.8) Die Trägerkantone setzen eine interparlamentarische Geschäftsprüfungskommission ein.
 2
 Die interparlamentarische Geschäftsprüfungskommission ist gemeinsames Organ der Oberaufsicht der Trägerkantone.
 3
@@ -279,27 +289,28 @@ Das Parlament jedes Trägerkantons wählt für die Dauer der jeweiligen kantonal
 interparlamentarische Geschäftsprüfungskommission.
 4
 Die interparlamentarische Geschäftsprüfungskommission konstituiert sich selbst.
-5
-Sie hat folgende Aufgaben und Befugnisse:
-a) Sie prüft den Vollzug des Staatsvertrages und erstattet den Parlamenten Bericht;
-b) Sie prüft die Berichterstattung zum Leistungsauftrag und nimmt
-den Geschäftsbericht und den Revisionsbericht zur Kenntnis;
-c) Sie lässt sich vom Kinderspitalrat im Rahmen ihrer Zuständigkeiten rechtzeitig und umfassend informieren;
 
-5)
-6)
+7)
+8)
 
 § 19 samt Titel: Siehe Fussnote 1.
 § 19a eingefügt durch Beschluss der Regierungen der Kantone Basel-Stadt und
 Basel-Landschaft vom 4. 7. 2006 (wirksam seit 14. 12. 2006).
 
 7
-1. 1. 2007 75
+1. 5. 2007 76
 
 331.300
 
 Staatliche Spitäler
 
+5
+
+Sie hat folgende Aufgaben und Befugnisse:
+a) Sie prüft den Vollzug des Staatsvertrages und erstattet den Parlamenten Bericht;
+b) Sie prüft die Berichterstattung zum Leistungsauftrag und nimmt
+den Geschäftsbericht und den Revisionsbericht zur Kenntnis;
+c) Sie lässt sich vom Kinderspitalrat im Rahmen ihrer Zuständigkeiten rechtzeitig und umfassend informieren;
 d) Sie kann die Regierungen ersuchen, den Parlamenten der Trägerkantone Änderungen dieses Vertrages oder besondere oberaufsichtsrechtliche Massnahmen zu beantragen;
 e) Sie kann den Finanzkontrollen der Trägerkantone Aufträge erteilen.
 6
@@ -346,7 +357,7 @@ von den Regierungen der Trägerkantone zu genehmigende Eröffnungsbilanz für da
 anderem Auskunft über die dem Universitäts-Kinderspital zur Verfügung stehenden Betriebsmittel, einschliesslich allfällig zu übertragender Debitoren und Kreditoren.
 
 9
-1. 1. 2007 75
+1. 5. 2007 76
 
 331.300
 
@@ -357,7 +368,7 @@ Schlussbestimmungen
 der Trägerkantone.
 2
 Er wird gleichzeitig mit dem Wirksamwerden der Änderung vom
-3. Juni 1998 des Spitalgesetzes des Kantons Basel-Stadt und der Änderung vom 11. Juni 1998 des Spitalgesetzes des Kantons Basel-Landschaft wirksam.7)
+3. Juni 1998 des Spitalgesetzes des Kantons Basel-Stadt und der Änderung vom 11. Juni 1998 des Spitalgesetzes des Kantons Basel-Landschaft wirksam.9)
 3
 Er kann von jedem Kanton unter Einhaltung einer Kündigungsfrist
 von drei Jahren auf Ende eines Kalenderjahres, frühestens aber auf den
@@ -384,7 +395,7 @@ Der Landschreiber: Walter Mundschin
 Vom Landrat des Kantons Basel-Landschaft genehmigt am 11. Juni
 1998.
 
-7)
+9)
 
 Wirksam seit 1. 1. 1999.
 
