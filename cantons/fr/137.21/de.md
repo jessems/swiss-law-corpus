@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "137.21"
 title: "Tarif der als Parteikosten in Zivilsachen geschuldeten Anwaltshonorare und -auslagen"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/23341/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/23344/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5315"
 format: "pdf"
 ---
@@ -33,7 +33,7 @@ geschuldeten Anwaltshonorare und -auslagen.
 Ziviljustiz zugesprochen werden, wenn sie über Streitsachen des
 Schuldbetreibungsrechts urteilen; die besonderen Tarife bleiben
 vorbehalten.
-4 …
+4…
 
 1
 
@@ -59,7 +59,7 @@ nicht ein. Diese wird in der Kostenliste des Anwalts und im
 Festsetzungsentscheid getrennt aufgeführt.
 II. Globale Festsetzung
 Art. 3
-1 In den folgenden Fällen werden die als Parteikosten geschuldeten
+In den folgenden Fällen werden die als Parteikosten geschuldeten
 Anwaltshonorare in Form einer globalen Entschädigung festgesetzt:
 a) ...
 b) bei
@@ -72,14 +72,16 @@ des
 Bezirksgerichtspräsidenten fallen, mit Ausnahme derjenigen, die ihm
 nach Artikel 56 des Gesetzes vom 28. Februar 1986 über das
 Grundbuch übertragen sind: Höchstbetrag der Entschädigung
-4000 Franken;
+4600 Franken;
 c) bei Streitigkeiten, die in die endgültige Zuständigkeit des
-Bezirksgerichts fallen: Höchstbetrag der Entschädigung 4000 Franken;
+Bezirksgerichts fallen: Höchstbetrag der Entschädigung 4600 Franken;
 d) bei Streitigkeiten der Gewerbegerichtsbarkeit: Höchstbetrag der
-Entschädigung 4000 Franken;
+Entschädigung 4600 Franken;
 e) bei Streitigkeiten, in denen ausnahmsweise eine vormundschaftliche
-Behörde Parteikosten zuspricht: Höchstbetrag der Entschädigung 2000
-Franken;
+Behörde Parteikosten zuspricht: Höchstbetrag der Entschädigung
+2300 Franken;
+
+1
 
 2
 
@@ -88,13 +90,13 @@ Parteikosten in Zivilsachen – T
 137.21
 
 f) bei Intervention als Zivilpartei im Strafprozess: Höchstbetrag der
-Entschädigung 6500 Franken;
+Entschädigung 7480 Franken;
 g) bei Rekursen gegen die Urteile des Bezirksgerichtspräsidenten gemäss
-Buchstabe b: Höchstbetrag der Entschädigung 2500 Franken;
+Buchstabe b: Höchstbetrag der Entschädigung 2880 Franken;
 h) bei Rekursen gegen die Urteile der Gewerbegerichtsbarkeit: derselbe
 Höchstbetrag der Entschädigung wie in erster Instanz;
 i) bei Rekursen an den Moderationshof: Höchstbetrag der Entschädigung
-600 Franken;
+690 Franken;
 j) bei Direktprozessen vor dem Moderationshof: Höchstbetrag der
 Entschädigung, den der sonst zuständige Richter hätte zusprechen
 können;
@@ -107,8 +109,8 @@ III. Detaillierte Festsetzung
 Art. 4
 Grundlage
 In den anderen als in Artikel 3 vorgesehenen Streitigkeiten werden die als
-Parteikosten geschuldeten Honorare aufgrund eines Stundentarifs von 200
-Franken festgesetzt Artikel 6 bleibt vorbehalten.
+Parteikosten geschuldeten Honorare aufgrund eines Stundentarifs von
+230 Franken festgesetzt. Artikel 6 bleibt vorbehalten.
 Art. 5
 Zuschlag
 1 Der Richter kann einen angemessenen Zuschlag gewähren, wenn
@@ -118,26 +120,26 @@ der nach Artikel 4 festgesetzten Honorare nicht übersteigen.
 2 In vermögensrechtlichen Streitigkeiten werden die gemäss Artikel 4
 festgesetzten Honorare nach folgender Abstufung um höchstens 350 %
 erhöht:
-a) um 15 % für einen Streitwert von 38 000 Franken; dieser Satz erhöht
-sich bis zum Betrag von 125 000 Franken um 0,4 % je weitere 1000
-Franken;
-b) um 50 % für einen Streitwert von 125 000 Franken; dieser Satz erhöht
-sich bis zum Betrag von 600 000 Franken um 0,2 % je weitere 1000
-Franken;
+a) um 15 % für einen Streitwert von 42 000 Franken; dieser Satz erhöht
+sich je weitere 1000 Franken bis zum Betrag von 140 000 Franken
+gemäss Abstufung im Anhang;
+b) um 50 % für einen Streitwert von 140 000 Franken; dieser Satz erhöht
+sich je weitere 5000 Franken bis zum Betrag von 700 000 Franken
+gemäss Abstufung im Anhang;
 3
 
 Parteikosten in Zivilsachen – T
 
 137.21
 
-c) um 150 % für einen Streitwert von 600 000 Franken; dieser Satz erhöht
-sich bis zum Betrag von 2 500 000 Franken um 4 % je weitere 100 000
-Franken;
-d) um 250 % für einen Streitwert von 2 500 000 Franken; dieser Satz
-erhöht sich bis zum Betrag von 15 Millionen Franken um 4 % je
-weitere 500 000 Franken;
-e) um 350 % für einen Streitwert von 15 Millionen Franken und mehr.
-Der Streitwert wird auf 1000, bzw. 100 000 oder 500 000 Franken
+c) um 150 % für einen Streitwert von 700 000 Franken; dieser Satz erhöht
+sich je weitere 100 000 Franken bis zum Betrag von 3 000 000 Franken
+gemäss Abstufung im Anhang;
+d) um 250 % für einen Streitwert von 3 000 000 Franken; dieser Satz
+erhöht sich je weitere 500 000 Franken bis zum Betrag von 17 000 000
+Franken gemäss Abstufung im Anhang;
+e) um 350 % für einen Streitwert von 17 000 000 Franken und mehr.
+Der Streitwert wird auf 1000, 5000, 100 000 oder 500 000 Franken
 abgerundet.
 3 Der Streitwert nach Absatz 2 ist der nach den Vorschriften der
 Zivilprozessordnung berechnete Streitwert. Der Betrag der Widerklage
@@ -147,7 +149,18 @@ Hauptklage hinzugezählt, als sich die beiden Klagen nicht ausschliessen.
 Gegenstand des Beweisverfahrens waren, bemisst die Behörde nach
 Billigkeit die für die entsprechenden Rechtsbegehren spezifische Arbeit
 und spricht die Hälfte des dem Streitwert der Rechtsbegehren
-entsprechenden Zuschlags zu.
+entsprechenden Zuschlags zu. Diese Bestimmung gilt für Prozesse
+zwischen eingetragenen Partnern sinngemäss, wenn die Partner einen
+Vermögensvertrag im Sinne von Artikel 25 Abs. 1 des Bundesgesetzes
+vom
+18.
+Juni
+2004
+über
+die
+eingetragene
+Partnerschaft
+gleichgeschlechtlicher Paare geschlossen haben.
 5 Die Veränderung des Streitwertes bewirkt die Veränderung des
 massgebenden Wertes vom Moment an, in dem der Streitwert im Prozess
 gültig geändert wurde.
@@ -163,11 +176,8 @@ Korrespondenz
 notwendig waren, aber den Rahmen einer einfachen Aktenverwaltung
 nicht überschreiten, insbesondere die Übermittlungsschreiben, die Gesuche
 um Fristerstreckung oder um Verschiebung einer Verhandlung, geben
-ausschliesslich Anspruch auf ein Pauschalhonorar von höchstens 400
-Franken.
-2 Der Richter kann ausnahmsweise einen Betrag von höchstens 600
-Franken zusprechen, namentlich wenn der Fall eine Korrespondenz von
-ausserordentlichem Umfang erforderte.
+ausschliesslich Anspruch auf ein Pauschalhonorar von höchstens
+460 Franken.
 
 4
 
@@ -175,12 +185,18 @@ Parteikosten in Zivilsachen – T
 
 137.21
 
+2
+
+Der Richter kann ausnahmsweise einen Betrag von höchstens
+690 Franken zusprechen, namentlich wenn der Fall eine Korrespondenz
+von ausserordentlichem Umfang erforderte.
+
 III. KAPITEL
 Auslagen
 Art. 7
 1 Die zur Führung des Prozesses notwendigen Auslagen werden zu den
 Selbstkosten zurückerstattet, unter folgendem Vorbehalt.
-2 Die Photokopie wird mit 30 Rappen berechnet; konnten zahlreiche
+2 Die Photokopie wird mit 40 Rappen berechnet; konnten zahlreiche
 Photokopien auf einmal erstellt werden, so kann der Richter diesen Betrag
 pro Kopie herabsetzen.
 3 Die Reiseentschädigungen, welche sämtliche Kosten (Transport,
@@ -205,18 +221,17 @@ Kostenliste
 1 Die Kostenliste gibt in chronologischer Reihenfolge die vom Anwalt
 erbrachten Leistungen, ihren Gegenstand und ihre Dauer an; sie enthält
 auch die Angabe der Beträge für Honorar und Auslagen für jede Leistung.
-2 Die Kostenliste kann durch eine Kopie der Buchhaltungskarte ersetzt
-werden, welche alle diese Angaben enthält.
-
 5
 
 Parteikosten in Zivilsachen – T
 
 137.21
 
-3
+2
 
-Die Liste führt des weiteren, nach der detaillierten Aufstellung der
+Die Kostenliste kann durch eine Kopie der Buchhaltungskarte ersetzt
+werden, welche alle diese Angaben enthält.
+3 Die Liste führt des weiteren, nach der detaillierten Aufstellung der
 Leistungen, das Total der Honorare, der Reiseentschädigungen und der
 übrigen Auslagen auf.
 Art. 10
@@ -253,15 +268,17 @@ Erläuterungen.
 Artikel 8–11 eingereicht, so entscheidet die Festsetzungsbehörde von
 Amtes wegen, gestützt auf die Gerichtsakten und die vorgelegten Belege.
 3 ...
-4 Bei detaillierte Festsetzung wird der Festsetzungsentscheid grundsätzlich
-unmittelbar auf der Kostenliste vermerkt durch Angabe des Totals der
-zugesprochenen Summe sowie der Höhe der Parteikosten, die sich daraus
+
 6
 
 Parteikosten in Zivilsachen – T
 
 137.21
 
+4 Bei detaillierte Festsetzung wird der Festsetzungsentscheid grundsätzlich
+
+unmittelbar auf der Kostenliste vermerkt durch Angabe des Totals der
+zugesprochenen Summe sowie der Höhe der Parteikosten, die sich daraus
 ergibt; die Festsetzungsbehörde gibt auf der Liste ausserdem an, in
 welchem Umfang sie Auslagen nicht gutgeheissen hat.
 5 Der Entscheid enthält eine Rechtsmittelbelehrung (Art. 15). Die
@@ -283,10 +300,15 @@ drei Exemplaren an den Moderationshof des Kantonsgerichts
 und eine kurze Begründung über die beanstandeten Punkte enthalten.
 Artikel 159 Abs. 2 der Zivilprozessordnung ist sinngemäss anwendbar.
 Art. 16
+
 c) Schriftenwechsel
+
 1 Der Präsident des Moderationshofes stellt ein Exemplar der Rekursschrift
+
 der Gegenpartei zu; ein weiteres Exemplar erhält die Festsetzungsbehörde.
+
 2 Sobald die Festsetzungsbehörde diese Anzeige erhalten hat, schickt sie
+
 die vollständigen Akten an den Moderationshof und kann ihre
 Bemerkungen zum Rekurs in drei Exemplaren beilegen.
 3 Die Gegenpartei kann innert 30 Tagen ab Erhalt der Rekursschrift eine
@@ -296,20 +318,20 @@ Präsident des Moderationshofes einen weiteren Schriftenwechsel
 anordnen.
 Art. 17
 d) Beschluss
-1 Der Moderationshof nimmt von Amtes wegen die erforderlichen
+Der Moderationshof nimmt von Amtes wegen die erforderlichen
 Erhebungen vor und schreitet gegebenenfalls zur Beweisaufnahme. In der
-Regel entscheidet er ohne Verhandlung; er kann die Parteien
-ausnahmsweise vorladen.
-2 Der Rekurs hat vollständigen Devolutiveffekt.
+1
 
 7
 
 137.21
 
 Parteikosten in Zivilsachen – T
-3
 
-Artikel 307 der Zivilprozessordnung ist auf den Entscheid des
+Regel entscheidet er ohne Verhandlung; er kann die Parteien
+ausnahmsweise vorladen.
+2 Der Rekurs hat vollständigen Devolutiveffekt.
+3 Artikel 307 der Zivilprozessordnung ist auf den Entscheid des
 Moderationshofes sinngemäss anwendbar.
 Art. 18
 Ergänzendes Recht
@@ -333,25 +355,28 @@ Inkrafttreten
 2 Er wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
 aufgenommen und im Sonderdruck herausgegeben.
 
-Anwendungsbeispiele zu Artikel 5 Abs. 2 1)
-1) Tabelle,
-
-die das Justizdepartement (heute: Amt für Justiz) aufgrund der
-Änderung von Art. 5 Abs. 2 durch den Beschluss vom 14.7.1995 erlassen hat
-(ABl 1995 Nr.44).
+Anhang
+Tabelle der Erhöhung der Honorare in vermögensrechtlichen
+Streitigkeiten je nach Streitwert (Art. 5 Abs. 2 des Tarifs)
 Betrag
+Fr.
 
-Zuschlag %
+0
 
-000
-37 000
-38 000
-40 000
+Zuschlag
+%
 
-0,0
-0,0
-15,0
-15,8
+0,00
+
+Betrag
+Fr.
+
+43 000
+
+Zuschlag
+%
+
+15,36
 
 8
 
@@ -360,71 +385,248 @@ Zuschlag %
 Parteikosten in Zivilsachen – T
 
 Betrag
+Fr.
 
-Zuschlag %
+Zuschlag
+%
+
+Betrag
+Fr.
+
+Zuschlag
+%
+
+41 000
+
+0,00
+
+44 000
+
+15,72
+
+42 000
+
+15,00
 
 45 000
-50 000
-55 000
-60 000
-65 000
-70 000
+
+16,08
+
+46 000
+
+16,44
+
 75 000
+
+26,88
+
+47 000
+
+16,80
+
+76 000
+
+27,24
+
+48 000
+
+17,16
+
+77 000
+
+27,60
+
+49 000
+
+17,52
+
+78 000
+
+27,96
+
+50 000
+
+17,88
+
+79 000
+
+28,32
+
+51 000
+
+18,24
+
 80 000
+
+28,68
+
+52 000
+
+18,60
+
+81 000
+
+29,04
+
+53 000
+
+18,96
+
+82 000
+
+29,40
+
+54 000
+
+19,32
+
+83 000
+
+29,76
+
+55 000
+
+19,68
+
+84 000
+
+30,12
+
+56 000
+
+20,04
+
 85 000
+
+30,48
+
+57 000
+
+20,40
+
+86 000
+
+30,84
+
+58 000
+
+20,76
+
+87 000
+
+31,20
+
+59 000
+
+21,12
+
+88 000
+
+31,56
+
+60 000
+
+21,48
+
+89 000
+
+31,92
+
+61 000
+
+21,84
+
 90 000
+
+32,28
+
+62 000
+
+22,20
+
+91 000
+
+32,64
+
+63 000
+
+22,56
+
+92 000
+
+33,00
+
+64 000
+
+22,92
+
+93 000
+
+33,36
+
+65 000
+
+23,28
+
+94 000
+
+33,72
+
+66 000
+
+23,64
+
 95 000
+
+34,08
+
+67 000
+
+24,00
+
+96 000
+
+34,44
+
+68 000
+
+24,36
+
+97 000
+
+34,80
+
+69 000
+
+24,72
+
+98 000
+
+35,16
+
+70 000
+
+25,08
+
+99 000
+
+35,52
+
+71 000
+
+25,44
+
 100 000
-105 000
-110 000
-115 000
-120 000
-125 000
-130 000
-135 000
-140 000
-145 000
-150 000
-155 000
-160 000
-165 000
-170 000
-175 000
-180 000
-185 000
-190 000
 
-17,8
-19,8
-21,8
-23,8
-25,8
-27,8
-29,8
-31,8
-33,8
-35,8
-37,8
-39,8
-41,8
-43,8
-45,8
-47,8
-50,0
-51,0
-52,0
-53,0
-54,0
-55,0
-56,0
-57,0
-58,0
-59,0
-60,0
-61,0
-62,0
-63,0
+35,88
 
+72 000
+
+25,80
+
+101 000
+
+36,24
 9
 
 137.21
@@ -432,309 +634,882 @@ Zuschlag %
 Parteikosten in Zivilsachen – T
 
 Betrag
+Fr.
 
-Zuschlag %
+73 000
+
+Zuschlag
+%
+
+Betrag
+Fr.
+
+Zuschlag
+%
+
+26,16
+
+102 000
+
+36,60
+
+74 000
+
+26,52
+
+103 000
+
+36,96
+
+104 000
+
+37,32
+
+133 000
+
+47,76
+
+105 000
+
+37,68
+
+134 000
+
+48,12
+
+106 000
+
+38,04
+
+135 000
+
+48,48
+
+107 000
+
+38,40
+
+136 000
+
+48,84
+
+108 000
+
+38,76
+
+137 000
+
+49,20
+
+109 000
+
+39,12
+
+138 000
+
+49,56
+
+110 000
+
+39,48
+
+139 000
+
+49,92
+
+111 000
+
+39,84
+
+140 000
+
+50,00
+
+112 000
+
+40,20
+
+145 000
+
+50,89
+
+113 000
+
+40,56
+
+150 000
+
+51,78
+
+114 000
+
+40,92
+
+155 000
+
+52,67
+
+115 000
+
+41,28
+
+160 000
+
+53,56
+
+116 000
+
+41,64
+
+165 000
+
+54,45
+
+117 000
+
+42,00
+
+170 000
+
+55,34
+
+118 000
+
+42,36
+
+175 000
+
+56,23
+
+119 000
+
+42,72
+
+180 000
+
+57,12
+
+120 000
+
+43,08
+
+185 000
+
+58,01
+
+121 000
+
+43,44
+
+190 000
+
+58,90
+
+122 000
+
+43,80
 
 195 000
+
+59,79
+
+123 000
+
+44,16
+
 200 000
+
+60,68
+
+124 000
+
+44,52
+
 205 000
+
+61,57
+
+125 000
+
+44,88
+
 210 000
+
+62,46
+
+126 000
+
+45,24
+
 215 000
+
+63,35
+
+127 000
+
+45,60
+
 220 000
+
+64,24
+
+128 000
+
+45,96
+
 225 000
+
+65,13
+
+129 000
+
+46,32
+
 230 000
+
+66,02
+
+130 000
+
+46,68
+
 235 000
-240 000
-245 000
-250 000
-255 000
-260 000
-265 000
-270 000
-275 000
-280 000
-285 000
-290 000
-295 000
-300 000
-305 000
-310 000
-315 000
-320 000
-325 000
-330 000
-335 000
-340 000
 
-64,0
-65,0
-66,0
-67,0
-68,0
-69,0
-70,0
-71,0
-72,0
-73,0
-74,0
-75,0
-76,0
-77,0
-78,0
-79,0
-80,0
-81,0
-82,0
-83,0
-84,0
-85,0
-86,0
-87,0
-88,0
-89,0
-90,0
-91,0
-92,0
-93,0
-
+66,91
 10
 
+137.21
+
 Parteikosten in Zivilsachen – T
 
 Betrag
+Fr.
 
-Zuschlag %
+Zuschlag
+%
+
+Betrag
+Fr.
+
+Zuschlag
+%
+
+131 000
+
+47,04
+
+240 000
+
+67,80
+
+132 000
+
+47,40
+
+245 000
+
+68,69
+
+250 000
+
+69,58
+
+395 000
+
+95,39
+
+255 000
+
+70,47
+
+400 000
+
+96,28
+
+260 000
+
+71,36
+
+405 000
+
+97,17
+
+265 000
+
+72,25
+
+410 000
+
+98,06
+
+270 000
+
+73,14
+
+415 000
+
+98,95
+
+275 000
+
+74,03
+
+420 000
+
+99,84
+
+280 000
+
+74,92
+
+425 000
+
+100,73
+
+285 000
+
+75,81
+
+430 000
+
+101,62
+
+290 000
+
+76,70
+
+435 000
+
+102,51
+
+295 000
+
+77,59
+
+440 000
+
+103,40
+
+300 000
+
+78,48
+
+445 000
+
+104,29
+
+305 000
+
+79,37
+
+450 000
+
+105,18
+
+310 000
+
+80,26
+
+455 000
+
+106,07
+
+315 000
+
+81,15
+
+460 000
+
+106,96
+
+320 000
+
+82,04
+
+465 000
+
+107,85
+
+325 000
+
+82,93
+
+470 000
+
+108,74
+
+330 000
+
+83,82
+
+475 000
+
+109,63
+
+335 000
+
+84,71
+
+480 000
+
+110,52
+
+340 000
+
+85,60
+
+485 000
+
+111,41
 
 345 000
-350 000
-355 000
-360 000
-365 000
-370 000
-375 000
-380 000
-385 000
-390 000
-395 000
-400 000
-405 000
-410 000
-415 000
-420 000
-425 000
-430 000
-435 000
-440 000
-445 000
-450 000
-455 000
-460 000
-465 000
-470 000
-475 000
-480 000
-485 000
+
+86,49
+
 490 000
 
-94,0
-95,0
-96,0
-97,0
-98,0
-99,0
-100,0
-101,0
-102,0
-103,0
-104,0
-105,0
-106,0
-107,0
-108,0
-109,0
-110,0
-111,0
-112,0
-113,0
-114,0
-115,0
-116,0
-117,0
-118,0
-119,0
-120,0
-121,0
-122,0
-123,0
+112,30
 
-137.21
+350 000
 
-11
-
-Parteikosten in Zivilsachen – T
-
-Betrag
-
-Zuschlag %
+87,38
 
 495 000
+
+113,19
+
+355 000
+
+88,27
+
 500 000
+
+114,08
+
+360 000
+
+89,16
+
 505 000
+
+114,97
+
+365 000
+
+90,05
+
 510 000
+
+115,86
+
+370 000
+
+90,94
+
 515 000
+
+116,75
+
+375 000
+
+91,83
+
 520 000
+
+117,64
+
+380 000
+
+92,72
+
 525 000
+
+118,53
+11
+
+137.21
+
+Parteikosten in Zivilsachen – T
+
+Betrag
+Fr.
+
+Zuschlag
+%
+
+Betrag
+Fr.
+
+Zuschlag
+%
+
+385 000
+
+93,61
+
 530 000
+
+119,42
+
+390 000
+
+94,50
+
 535 000
+
+120,31
+
 540 000
+
+121,20
+
+685 000
+
+147,01
+
 545 000
+
+122,09
+
+690 000
+
+147,90
+
 550 000
+
+122,98
+
+695 000
+
+148,79
+
 555 000
-560 000
-565 000
-570 000
-575 000
-580 000
-585 000
-590 000
-595 000
-600 000
+
+123,87
+
 700 000
+
+150,00
+
+560 000
+
+124,76
+
 800 000
+
+154,35
+
+565 000
+
+125,65
+
 900 000
+
+158,70
+
+570 000
+
+126,54
+
 1 000 000
+
+163,05
+
+575 000
+
+127,43
+
 1 100 000
+
+167,40
+
+580 000
+
+128,32
+
 1 200 000
+
+171,75
+
+585 000
+
+129,21
+
 1 300 000
+
+176,10
+
+590 000
+
+130,10
+
 1 400 000
 
-124,0
-125,0
-126,0
-127,0
-128,0
-129,0
-130,0
-131,0
-132,0
-133,0
-134,0
-135,0
-136,0
-137,0
-138,0
-139,0
-140,0
-141,0
-142,0
-143,0
-144,0
-150,0
-154,0
-158,0
-162,0
-166,0
-170,0
-174,0
-178,0
-182,0
+180,45
 
-137.21
+595 000
 
-12
-
-Parteikosten in Zivilsachen – T
-
-Betrag
-
-Zuschlag %
+130,99
 
 1 500 000
-1 600 000
-1 700 000
-1 800 000
-1 900 000
-2 000 000
-2 100 000
-2 200 000
-2 300 000
-2 400 000
-2 500 000
-3 000 000
-3 500 000
-4 000 000
-4 500 000
-5 000 000
-5 500 000
-6 000 000
-6 500 000
-7 000 000
-7 500 000
-8 000 000
-8 500 000
-9 000 000
-9 500 000
-10 000 000
-10 500 000
-11 000 000
-11 500 000
-12 000 000
 
-186,0
-190,0
-194,0
-198,0
-202,0
-206,0
-210,0
-214,0
-218,0
-222,0
-250,0
-254,0
-258,0
-262,0
-266,0
-270,0
-274,0
-278,0
-282,0
-286,0
-290,0
-294,0
-298,0
-302,0
-306,0
-310,0
-314,0
-318,0
-322,0
-326,0
+184,80
+
+600 000
+
+131,88
+
+1 600 000
+
+189,15
+
+605 000
+
+132,77
+
+1 700 000
+
+193,50
+
+610 000
+
+133,66
+
+1 800 000
+
+197,85
+
+615 000
+
+134,55
+
+1 900 000
+
+202,20
+
+620 000
+
+135,44
+
+2 000 000
+
+206,55
+
+625 000
+
+136,33
+
+2 100 000
+
+210,90
+
+630 000
+
+137,22
+
+2 200 000
+
+215,25
+
+635 000
+
+138,11
+
+2 300 000
+
+219,60
+
+640 000
+
+139,00
+
+2 400 000
+
+223,95
+
+645 000
+
+139,89
+
+2 500 000
+
+228,30
+
+650 000
+
+140,78
+
+2 600 000
+
+232,65
+
+655 000
+
+141,67
+
+2 700 000
+
+237,00
+
+660 000
+
+142,56
+
+2 800 000
+
+241,35
+
+665 000
+
+143,45
+
+2 900 000
+
+245,70
+
+670 000
+
+144,34
+
+3 000 000
+
+250,00
+12
 
 137.21
-
-13
 
 Parteikosten in Zivilsachen – T
 
 Betrag
+Fr.
 
-Zuschlag %
+675 000
+
+Zuschlag
+%
+
+Betrag
+Fr.
+
+Zuschlag
+%
+
+145,23
+
+3 500 000
+
+253,57
+
+680 000
+
+146,12
+
+4 000 000
+
+257,14
+
+4 500 000
+
+260,71
+
+11 000 000
+
+307,12
+
+5 000 000
+
+264,28
+
+11 500 000
+
+310,69
+
+5 500 000
+
+267,85
+
+12 000 000
+
+314,26
+
+6 000 000
+
+271,42
 
 12 500 000
+
+317,83
+
+6 500 000
+
+274,99
+
 13 000 000
+
+321,40
+
+7 000 000
+
+278,56
+
 13 500 000
+
+324,97
+
+7 500 000
+
+282,13
+
 14 000 000
+
+328,54
+
+8 000 000
+
+285,70
+
 14 500 000
+
+332,11
+
+8 500 000
+
+289,27
+
 15 000 000
 
-330,0
-334,0
-338,0
-342,0
-346,0
-350,0
+335,68
 
-137.21
+9 000 000
 
-14
+292,84
+
+15 500 000
+
+339,25
+
+9 500 000
+
+296,41
+
+16 000 000
+
+342,82
+
+10 000 000
+
+299,98
+
+16 500 000
+
+346,39
+
+10 500 000
+
+303,55
+
+17 000 000
+
+350,00
+
+13
