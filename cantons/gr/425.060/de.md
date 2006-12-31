@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.060"
 title: "Verordnung über die Aufnahmeprüfungen an den Bündner Mittelschulen"
 lang: "de"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/47271/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/47275/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8882"
 format: "pdf"
 ---
@@ -290,26 +290,35 @@ oberen Klassen des Gymnasiums sinngemäss zur Anwendung.
 2
 
 Art.
+1
 
 13 39
 
 Bewertungsgrundlagen und Bewertung
 
-1 Die Klassenlehrkraft der zuletzt besuchten Primar- oder Sekundarschule erteilt den zur Aufnahmeprüfung
+40 Die Klassenlehrkraft der zuletzt besuchten Primar- oder Sekundarschule erteilt den zur Aufnahmeprüfung
 
-angemeldeten Schülerinnen und Schülern eine auf halbe Noten gerundete Übertrittsnote, welcher die
-Gesamtbeurteilung der promotionswirksamen Noten des ersten Semesterzeugnisses zugrunde liegt.
-2 Jedes Prüfungsfach ergibt eine auf Viertelsnoten genaue Prüfungsfachnote.
+Angemeldeten eine auf halbe Noten gerundete Übertrittsnote anhand der im ersten Semesterzeugnis erzielten Noten.
+Für Primarschülerinnen und -schüler basiert diese auf der Gesamtbeurteilung der promotionswirksamen Noten, für
+Sekundarschülerinnen und -schüler auf den Fachbereichsnoten für Englisch, Mensch und Umwelt mit den Fächern
+Naturlehre, Geographie, Geschichte, Staats- und Wirtschaftskunde, sowie für den Musischen Bereich mit den Fächern
+Bildnerisches Gestalten, Singen und Musik, Sporterziehung.
+2
+
+41 Jedes Prüfungsfach ergibt eine auf Viertelsnoten genaue Prüfungsfachnote. Bei der Aufnahmeprüfung in die erste
+
+Gymnasialklasse ergeben die Prüfungen in rumantsch und tudestg beziehungsweise in italiano und tedesco je eine
+einzige Prüfungsfachnote.
 3 Der Prüfungsdurchschnitt berechnet sich als nicht gerundeter Durchschnitt aus den Prüfungsfachnoten und der
 
 Übertrittsnote, sofern eine Übertrittsnote vorliegt.
 Art.
 
-13a 40
+13a 42
 
 Art.
 
-14 41
+14 43
 
 Bestehen der Aufnahmeprüfung
 
@@ -325,16 +334,16 @@ Notenpunkte betragen.
 Mittelschule ihrer Wahl.
 Art.
 
-14a 42
+14a 44
 
 Art.
 
-15 43
+15 45
 
 IV.
 
 Schlussbestimmungen
-16 44
+16 46
 
 Art.
 
@@ -349,7 +358,7 @@ Art.
 
 1 Die nachfolgenden Regierungsverordnungen werden wie folgt geändert:
 
-Verordnung über die Handelsmittelschule der Bündner Kantonsschule vom 8. Dezember 1992 45 :
+Verordnung über die Handelsmittelschule der Bündner Kantonsschule vom 8. Dezember 1992 47 :
 
 1.
 
@@ -358,7 +367,7 @@ Aufgehoben.
 2.
 
 Verordnung über die befristete versuchsweise Führung einer Kantonalen Diplommittelschule an der Bündner
-Kantonsschule vom 23. Dezember 1985 46 :
+Kantonsschule vom 23. Dezember 1985 48 :
 Art. 4 bis 6
 Aufgehoben.
 
@@ -366,7 +375,7 @@ Aufgehoben.
 
 Art.
 
-18 47
+18 49
 
 Endnoten
 1
@@ -527,11 +536,11 @@ Fassung gemäss RB vom 14. November 2000
 
 40
 
-Aufgehoben gemäss RB vom 2. Mai 2006; rückwirkend auf den 1. März 2006 in Kraft gesetzt.
+Fassung gemäss RB vom 4. Dezember 2006; tritt am 1. Januar 2007 in Kraft
 
 41
 
-Fassung gemäss RB vom 14. November 2000
+Fassung gemäss RB vom 4. Dezember 2006; tritt am 1. Januar 2007 in Kraft
 
 42
 
@@ -539,20 +548,28 @@ Aufgehoben gemäss RB vom 2. Mai 2006; rückwirkend auf den 1. März 2006 in Kra
 
 43
 
-Aufgehoben gemäss RB vom 10. August 2004; tritt am 15. August 2004 in Kraft
+Fassung gemäss RB vom 14. November 2000
 
 44
 
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
+Aufgehoben gemäss RB vom 2. Mai 2006; rückwirkend auf den 1. März 2006 in Kraft gesetzt.
 
 45
 
-BR 425.130
+Aufgehoben gemäss RB vom 10. August 2004; tritt am 15. August 2004 in Kraft
 
 46
 
-Aufgehoben gemäss Art. 15 RV über die Diplommittelschule im Kanton Graubünden, BR 425.140
+Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
 
 47
+
+BR 425.130
+
+48
+
+Aufgehoben gemäss Art. 15 RV über die Diplommittelschule im Kanton Graubünden, BR 425.140
+
+49
 
 Aufgehoben gemäss RB vom 2. Mai 2006; rückwirkend auf den 1. März 2006 in Kraft gesetzt.
