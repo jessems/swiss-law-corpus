@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "311.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Strafgesetzbuches"
 lang: "fr"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/119930/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/119947/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21722"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ format: "pdf"
 Loi
 sur l'introduction du Code pénal suisse (LiCPS) [Teneur du 26. 6. 2003]
 Le Grand Conseil du canton de Berne,
-vu l'article 401 du Code pénal suisse [RS 311.0] et les articles 16 et 17 de la loi fédérale du 4 octobre 1991
-sur l'aide aux victimes d'infractions [RS 312.5], [Préambule selon la teneur du 15. 3. 1995]
+vu les articles 335 et 393 du Code pénal suisse (CPS) [RS 311.0] et les articles 16 et 17 de la loi fédérale
+du 4 octobre 1991 sur l’aide aux victimes d’infractions (LAVI) [RS 312.5], [Teneur du 14. 12. 2004]
 sur proposition du Conseil-exécutif,
 arrête:
 Titre premier: Le droit pénal cantonal
@@ -29,177 +29,157 @@ punissables par le droit cantonal.
 2 Demeurent réservées les prescriptions particulières de lois cantonales.
 
 Art. 2
-Sanctions pénales
-1 Les sanctions pénales particulières du droit cantonal restent en vigueur.
-2 L'emprisonnement est toutefois remplacé par des arrêts de même durée, qui ne pourront cependant
-
-dépasser trois mois.
+... [Abrogé le 14. 12. 2004]
 Art. 3
 Culpabilité
 Sauf disposition contraire, les contraventions prévues par le droit cantonal sont punissables même si elles
 ont été commises par négligence.
 Art. 4
 Droit de disposition du canton
-1 Le produit des amendes, confiscations et dévolutions à l'Etat prononcées par les tribunaux bernois,
+1 Le produit des amendes, des peines pécuniaires et des confiscations prononcées par les tribunaux
 
-appartient au canton (art. 381 CPS). Demeure réservé l'article 60 CPS.
+bernois appartient au canton (art. 374, al.1 CPS [RS 311.0]). L’article 73 CPS est réservé. [Teneur du 14.
+12. 2004]
 2 La Direction de la police et des affaires militaires [Teneur du 10. 11. 1993] prend les dispositions
 
 nécessaires quant à la réalisation des objets en cause; elle peut ordonner la vente de gré à gré ou la vente
 publique aux enchères.
-Art. 5
+Art. 5 [Teneur du 14. 12. 2004]
 Ordonnances; sanctions pénales
-Le Conseil-exécutif est autorisé à prévoir l'amende ou les arrêts, à titre de peine pour les infractions aux
-ordonnances, arrêtés et règlements édictés par lui dans les limites de la Constitution, des lois et des
-décrets.
+Le Conseil-exécutif est autorisé à prévoir l’amende à titre de peine pour les infractions aux ordonnances,
+règlements et arrêtés qu’il a édictés dans les limites de la Constitution, des lois et des décrets.
 Chapitre 2: Contraventions diverses
 Art. 6 [Teneur du 15. 3. 1995]
 Omission de prêter main-forte à la police [Teneur du 15. 3. 1995]
 Celui qui, sans raison suffisante, n'aura pas obtempéré à la sommation d'organes de police de leur prêter
 main-forte pour appréhender une personne prise en flagrant délit ou devant être arrêtée (art. 171, 4e al. et
-180, 2e al., 2e phrase CPP [RSB 321.1]) sera puni de l'amende ou des arrêts.
-
+180, 2e al., 2e phrase CPP [RSB 321.1]) sera puni de l'amende [Teneur du 14. 12. 2004] .
 Art. 7
 Négligence dans la surveillance d'aliénés
-Celui qui aura omis d'exercer la surveillance qui lui incombait à l'égard d'un aliéné dangereux, sera puni de
-l'amende ou des arrêts.
+
+Celui qui aura omis d'exercer la surveillance qui lui incombait à l'égard d'un aliéné dangereux, sera puni
+de l'amende [Teneur du 14. 12. 2004] .
 Art. 8
-Agissements provoquant la peur et l'effroi
-1 Celui qui, à dessein, aura provoqué la peur et l'effroi au moyen de fausses nouvelles ou d'une fausse
-
-alarme, sera puni de l'amende ou des arrêts.
-2 La peine sera l'amende de 100 francs au plus ou les arrêts pour huit jours au plus, si le délinquant a agi
-
-par négligence.
-Art. 9
+... [Abrogé le 14. 12. 2004]
+Art. 9 [Teneur du 14. 12. 2004]
 Exploitation de la crédulité
-1 Celui qui fera métier d'exploiter la crédulité d'autrui en prédisant l'avenir (horoscopie, interprétation des
+Sera puni de l’amende celui qui
+a
 
-songes, cartomancie, etc.), en évoquant les esprits, en indiquant les moyens de découvrir de prétendus
-trésors cachés, ou de quelque autre manière semblable,
-2 celui qui aura publiquement offert de se livrer à de telles pratiques,
-3 sera puni de l'amende ou des arrêts.
+fera métier d’exploiter la crédulité d’autrui en prédisant l’avenir (horoscopie, interprétation des
+songes, cartomancie, etc.), en évoquant les esprits, en indiquant les moyens de découvrir de
+prétendus trésors cachés, ou de quelque autre manière semblable, ou
+
+b
+
+aura publiquement offert de se livrer à de telles pratiques.
 
 Art. 10
 Souillure de la propriété d'autrui
 1 Celui qui, par malveillance ou témérité, aura souillé des monuments, édifices ou autres objets publics,
 
-ou la propriété privée d'autrui, sera puni de l'amende ou des arrêts, pour autant qu'il n'y aura pas
+ou la propriété privée d'autrui, sera puni de l'amende [Teneur du 14. 12. 2004] , pour autant qu'il n'y aura pas
 dommages à la propriété.
 2 La souillure de la propriété privée n'est poursuivie que sur plainte.
 
 Art. 11
-Accouchement clandestin
-La mère illégitime qui aura tenu son accouchement secret, sera punie de l'amende ou des arrêts, pour
-autant qu'il n'y aura pas infanticide (art. 116 CPS).
+... [Abrogé le 14. 12. 2004]
 Art. 12
-Suppression de cadavre
-Celui qui, sans en donner avis à l'autorité, aura enterré, incinéré ou fait disparaître un enfant mort-né ou un
-cadavre humain, sera puni de l'amende ou des arrêts.
+... [Abrogé le 14. 12. 2004]
 Art. 13
 ... [Abrogé le 15. 3. 1995]
-Art. 13a [Introduit le 6. 11. 1973]
+Art. 13a [Teneur du 14. 12. 2004]
 Matériel servant à la commission d'actes punissables
-1 Celui qui conserve par-devers lui, fait conserver par un tiers ou remet à un tiers des armes ou du
-
-matériel dont il sait ou doit admettre qu'ils serviront à commettre un homicide, des lésions corporelles, un
-brigandage ou un vol, sera, si l'acte ne tombe pas sous le coup de dispositions plus sévères, puni des
-arrêts ou de l'amende. Les armes et le matériel seront confisquées. L'expulsion pourra être prononcée
-contre les étrangers.
-Art. 14
+Celui qui conserve par-devers lui, fait conserver par un tiers ou remet à un tiers des armes ou du matériel
+dont il sait ou doit admettre qu’ils serviront à commettre un homicide, des lésions corporelles, un
+brigandage ou un vol, sera, si l’acte ne tombe pas sous le coup de dispositions plus sévères, puni de
+l’amende. Les armes et le matériel seront confisqués.
+Art. 14 [Teneur du 14. 12. 2004]
 Fabrication illicite de clés, sceaux et timbres
-1 Celui qui, dans l'intention d'en user illicitement, fabrique ou fait fabriquer des clés, timbres et sceaux
+Sera puni de l’amende celui qui
+a
 
-d'autorités, timbres de raisons de commerce ou facsimilés,
-2 celui qui aura accepté, exécuté ou fait exécuter des commandes de timbres et sceaux d'autorités, sans
+fabrique ou fait fabriquer des clés, timbres et sceaux d’autorités, timbres de raisons de
+commerce ou fac-similés dans l’intention d’en user illicitement, ou
 
-s'être préalablement assuré de la légitimation du commettant,
-3 sera puni de l'amende ou des arrêts.
+b
+
+aura accepté, exécuté ou fait exécuter des commandes de timbres et sceaux d’autorités, sans
+s’être préalablement assuré de la légitimation du commettant.
 
 Art. 14a [Introduit le 7. 2. 1954]
 Usurpation d'un grade universitaire
-Celui qui aura porté sans droit un grade universitaire sera puni de l'amende ou des arrêts.
-Art. 15
+Celui qui aura porté sans droit un grade universitaire sera puni de l'amende [Teneur du 14. 12. 2004] .
+Art. 15 [Teneur du 14. 12. 2004]
 Tapage nocturne, conduite inconvenante
-1 Celui qui, par du tapage ou des cris, aura troublé le repos nocturne,
-2 celui qui, en public, aura tenu une conduite inconvenante, blessant la morale ou la décence, en
+Sera puni d’une amende de 1000 francs au plus celui qui
 
-particulier celui qui, en état d'ivresse, aura causé du scandale,
-3 sera puni d'une amende de 100 francs au plus ou des arrêts pour huit jours au plus.
-4 En cas de nouvelle contravention commise dans l'année qui suit la dernière condamnation, le juge peut
+a
 
-ordonner le renvoi dans un asile pour buveurs, si les conditions de l'article 44 CPS sont données. [Introduit
-le 10. 2. 1952]
+aura troublé le repos nocturne par du tapage ou des cris, ou
 
-Art. 16
+b
+
+aura tenu en public une conduite inconvenante, blessant la morale ou la décence, et en
+particulier celui qui, en état d’ivresse, aura causé du scandale.
+
+Art. 15a [Introduit le 12. 6. 2006]
+1 Celui qui remet des spiritueux ou du tabac à un enfant ou à un jeune de moins de 18 ans alors qu’il n’a
+
+pas l’autorité parentale, sera puni de l’amende.
+2 Celui qui remet des boissons alcoolisées à un enfant ou à un jeune de moins de 16 ans alors qu’il n’a
+
+pas l’autorité parentale, sera puni de l’amende.
+Art. 16 [Teneur du 14. 12. 2004]
 Fausse alarme
-1 Celui qui aura alerté des organes de services publics ou d'utilité publique de sûreté ou de secours
-
-(police, défense contre le feu, personnel sanitaire, stations de sauvetage, etc.) en leur faisant sciemment
-de fausses communications,
-2 celui qui aura alarmé des personnes exerçant une profession médicale (médecins, vétérinaires, sages-
-
-femmes, pharmaciens) en leur faisant sciemment de fausses communications,
-3 sera puni d'une amende de 100 francs au plus ou des arrêts pour huit jours au plus.
-
-Art. 17
+Celui qui aura alerté des professionnels de la santé (médecins, vétérinaires, sages-femmes,
+pharmaciens) en faisant sciemment de fausses communications sera puni d’une amende de 1000 francs
+au plus.
+Art. 17 [Teneur du 14. 12. 2004]
 Refus d'indiquer son nom
-Celui qui, sur réquisition justifiée, aura refusé d'indiquer ou aura indiqué faussement son nom, ou son
-domicile, à une autorité ou un fonctionnaire qui se légitimait dûment, sera puni d'une amende de 100
-francs au plus ou des arrêts pour huit jours au plus.
-Art. 18
+Celui qui, sur réquisition justifiée, aura refusé d’indiquer ou aura indiqué faussement son nom, ou son
+domicile, à une autorité ou un de ses organes qui se légitimait dûment, sera puni d’une amende de 1000
+francs au plus.
+Art. 18 [Teneur du 14. 12. 2004]
 Endommagement de publications
-Celui qui, par malveillance, aura enlevé, lacéré, altéré ou souillé des avis officiels affichés publiquement ou
-des placards licitement affichés, sera puni d'une amende de 100 francs au plus ou des arrêts pour huit
-jours au plus.
-Art. 19
+Celui qui, par malveillance, aura enlevé, lacéré, altéré ou souillé des avis affichés publiquement ou des
+placards licitement affichés, sera puni d’une amende de 1000 francs au plus.
+Art. 19 [Teneur du 14. 12. 2004]
 Mise en danger par des animaux
-1 Celui qui n'aura pas gardé comme il convient un animal sauvage ou méchant,
-2 celui qui, en excitant ou effrayant des animaux, aura mis en danger des personnes ou des animaux,
-3 celui qui, par malveillance, aura excité un chien contre des personnes ou des animaux, ou ne l'aura pas
+Sera puni d’une amende celui qui
+a
 
-retenu ainsi qu'il en avait le pouvoir,
-4 sera puni d'une amende de 100 francs au plus ou des arrêts pour huit jours au plus.
+n’aura pas gardé comme il convient un animal sauvage ou méchant,
 
-Art. 20
+b
+
+aura mis en danger des personnes ou des animaux en excitant ou effrayant des animaux, ou,
+
+c
+
+par malveillance, aura excité un chien contre des personnes ou des animaux, ou ne l’aura pas
+retenu ainsi qu’il en avait le pouvoir.
+
+Art. 20 [Teneur du 14. 12. 2004]
 Vente illicite et remise d'armes sans surveillance
-1 Celui qui aura vendu des armes à feu ou de la munition à des personnes n'ayant pas atteint l'âge de 16
-
-ans,
-2 celui qui leur aura laissé, pour s'en servir, des armes à feu ou munitions sans exercer la surveillance lui
-
-incombant,
-3 sera puni d'une amende de 100 francs au plus ou des arrêts pour huit jours au plus.
-
-Art. 21 [Teneur du 6. 11. 1973]
+Celui qui aura laissé, pour s’en servir, des armes à feu ou de la munition à des personnes n’ayant pas
+atteint l’âge de 16 ans sans exercer la surveillance lui incombant sera puni d’une amende de 1000 francs
+au plus.
+Art. 21 [Teneur du 14. 12. 2004]
 Abus d'installations d'alarme
-Celui qui, par malveillance ou témérité, aura abusé d'installations de sonnerie ou d'appareils d'alarme pour
-inquiéter ou molester autrui, sera puni d'une amende de 100 francs au plus ou des arrêts pour huit jours au
-plus.
+Celui qui, par malveillance ou témérité, aura abusé d’installations de sonnerie ou d’appareils d’alarme
+pour inquiéter ou molester autrui, sera puni d’une amende de 1000 francs au plus.
 Art. 22 [Teneur du 26. 1. 1999]
 Interdiction de se masquer [Teneur du 26. 1. 1999]
 1 Celui qui se rend méconnaissable lors de manifestations ou de réunions soumises à autorisation sera
 
-puni de l'amende ou des arrêts.
+puni de l'amende [Teneur du 14. 12. 2004] .
 2 L'autorité communale compétente peut autoriser des dérogations à l'interdiction de se masquer lorsque
 
 des intérêts légitimes justifient que des personnes se rendent méconnaissables.
 Art. 23
-Délit forestier et maraudage
-1 Celui qui aura soustrait du bois sur pied d'une valeur ne dépassant pas 30 francs,
-2 celui qui aura soustrait des récoltes et autres fruits de la terre non encore entrés, ou des fourrages sur
 
-pied, d'une valeur ne dépassant pas 10 francs,
-3 sera puni d'une amende de 100 francs au plus ou des arrêts pour huit jours au plus.
-4 Si la valeur du bois soustrait dépasse 30 francs, celle des fruits ou des fourrages 10 francs, ou si l'auteur
-
-a déjà été puni deux fois en Suisse pour délit forestier, maraudage, larcin ou vol pendant les cinq
-dernières années, il sera fait application des peines prévues pour le vol.
-5 Le délit forestier et le maraudage au préjudice de proches ou de familiers, ne seront poursuivis que sur
-
-plainte.
-6 Le juge peut faire abstraction d'une condamnation lorsque le coupable a agi par détresse.
-
+... [Abrogé le 14. 12. 2004]
 Titre II: Autorités compétentes
 Art. 24 [Teneur du 6. 11. 1973]
 Direction de la police et des affaires militaires [Teneur du 31. 3. 1993]
@@ -212,78 +192,62 @@ juge ni au préfet. Demeurent réservées les dispositions de concordats interca
 l'exécution de peines et mesures.
 2 Le traitement des cas suivants prévus par le Code pénal suisse incombe au service compétent de la
 
-Direction de la police et des affaires militaires: [Teneur du 12. 4. 2000]
-a
+Direction de la police et des affaires militaires: [Teneur du 14. 12. 2004]
+1. article 38: accomplissement d’un travail d’intérêt général;
+2. article 59, alinéa 4: requête de prolongation de la mesure;
+3. article 60, alinéa 4: requête de prolongation de la mesure;
+4. article 62, alinéas 1 à 3: libération conditionnelle, décision concernant le délai d’épreuve,
+décisions imposant un traitement ambulatoire, une assistance de probation et des règles de
+conduite;
+5. article 62, alinéa 4: requête de prolongation du délai d’épreuve;
+6. article 62a, alinéa 3: requête de réintégration;
+7. article 62a, alinéa 6: décision au sens de l’article 95, alinéa 4, dans la mesure où l’autorité
+d’exécution a imposé une assistance de probation et des règles de conduite;
+8. article 62c, alinéa 4: requête d’internement;
+9. article 62c, alinéa 5: avis aux autorités de tutelle;
+10. 10. article 62d: libération conditionnelle et levée de la mesure;
+11. article 63, alinéa 3: décision imposant un traitement institutionnel initial temporaire;
+12. article 63, alinéa 4: requête de prolongation du traitement ambulatoire;
+13. article 63a, alinéas 1 et 2: décision ordonnant la poursuite ou l’arrêt du traitement ambulatoire;
+14. article 63b, alinéa 3: décision concernant l’exécution de la peine privative de liberté;
+15. article 64a, alinéa 2: requête de prolongation du délai d’épreuve;
+16. article 64a, alinéa 3: requête de réintégration;
+17. article 64a, alinéa 4: décision au sens de l’article 95, alinéa 4;
+18. article 64b: libération conditionnelle;
+19. article 86: libération conditionnelle;
+20. article 87, alinéas 1 et 2: décision impartissant un délai d’épreuve, décisions imposant une
+assistance de probation et des règles de conduite;
+21. article 87, alinéa 3: requête de prolongation de l’assistance de probation et des règles de
+conduite, requête visant au prononcé de règles de conduite.
+3 Le préfet ou la préfète est l’autorité compétente au sens des articles 4ss de la loi du 25 juin 2003 sur
 
-article 37, chiffre 2, 3e alinéa: placement d'un récidiviste dans un établissement pour délinquants
-primaires;
-
-b
-
-article 38: libération conditionnelle de la réclusion ou de l'emprisonnement, réintégration;
-
-c
-
-article 42, chiffre 4: libération conditionnelle de la maison d'internement;
-
-d
-
-article 43, chiffre 4: annulation de la mesure concernant les personnes mentalement anormales,
-libération à l'essai de l'établissement ou du traitement ambulatoire;
-
-e
-
-article 44, chiffres 4 et 6, 1er alinéa: suppression du traitement de buveurs et de toxicomanes;
-libération conditionnelle de l'établissement ou du traitement ambulatoire;
-
-f
-
-article 44, chiffre 6, 2e alinéa: désignation de l'établissement en vue du traitement de
-toxicomanes;
-
-g
-
-article 45, chiffre 3: réintégration de la personne libérée conditionnellement ou à l'essai
-conformément aux articles 42, chiffre 4, 43, chiffre 4, 2e alinéa ou 44, chiffre 4, 2e alinéa;
-
-h
-
-article 54, 2e alinéa: ajournement à l'essai de l'interdiction d'exercer une profession;
-
-i
-
-article 55, 2e alinéa: ajournement à l'essai de l'expulsion;
-
-k
-
-article 100bis, chiffre 4: internement dans un établissement pénitentiaire, levée de cet
-internement;
-
-l
-
-article 100ter, chiffres 1 et 2: libération conditionnelle de la maison d'éducation au travail,
-réintégration, levée de la mesure.
-
-3 La Direction de la police et des affaires militaires [Teneur du 10. 11. 1993] est compétente:
+l’exécution des peines et mesures (LEPM) [RSB 341.1]. [Teneur du 14. 12. 2004]
+4 La Direction de la police et des affaires militaires [Teneur du 10. 11. 1993] est compétente:
 
 1. pour autoriser l'étranger à utiliser des établissements bernois d'exécution des peines et des
 mesures (art. 99 EIMP [RS 351.1], art. 41, 1er al., ordonnance sur l'entraide pénale
 internationale);
+
 2. pour transmettre à l'Office fédéral de la police des demandes de délégation pour l'exécution à
-l'étranger d'un jugement pénal prononcé par un tribunal bernois (art. 100 EIMP). [Alinéa 3
-introduit le 9. 11. 1982]
-4 La procédure est régie par les dispositions de la loi sur la procédure et la juridiction administratives
+l'étranger d'un jugement pénal prononcé par un tribunal bernois (art. 100 EIMP). [Anciens alinéas
+3 et 4]
+5 La procédure est régie par les dispositions de la loi sur la procédure et la juridiction administratives
 
-[RSB 155.21]. [Teneur du 17. 9. 1992] .
+[RSB 155.21]. [Anciens alinéas 3 et 4]
 
-Art. 25 [Teneur du 12. 4. 2000]
+Art. 25 [Teneur du 14. 12. 2004]
 Direction de la justice, des affaires communales et des affaires ecclésiastiques
-Le service compétent de la Direction de la justice, des affaires communales et des affaires ecclésiastiques
-procède aux radiations de jugements au sens de l'article 41, chiffre 4 du Code pénal suisse [RS 311.0].
-Art. 26 [Teneur du 25. 6. 2003]
-Direction de la santé publique et de la prévoyance sociale
-La Direction de la santé publique et de la prévoyance sociale est compétente pour l’exécution des articles
-119 et 120 du Code pénal [RS 311.0].
+1 Le service compétent de la Direction de la justice, des affaires communales et des affaires
+
+ecclésiastiques est l’autorité chargée de fixer le délai de paiement, d’autoriser le paiement par acomptes,
+de prolonger les délais, d’exiger le paiement immédiat, de demander des sûretés et d’intenter une
+poursuite pour dettes en application de l’article 35, alinéas 1 à 3 CPS [RS 311.0].
+2 Il est le service cantonal de coordination au sens de l’article 367, alinéa 5 CPS.
+
+Art. 26 [Teneur du 14. 12. 2004]
+Interruption de grossesse non punissable, compétence [Teneur du 14. 12. 2004]
+Le service compétent de la Direction de la santé publique et de la prévoyance sociale accomplit les
+tâches prévues à l’article 119, alinéas 4 et 5 CPS [RS 311.0].
 Art. 26a [Introduit le 10. 2. 1952]
 Autorités d'assistance et de tutelle
 1 Les autorités cantonales et communales d'assistance qui fournissent des secours à l'intéressé, ainsi
@@ -295,102 +259,68 @@ que les autorités de tutelle, ont qualité pour porter plainte en cas de violat
 1993] a aussi qualité pour porter plainte dans des cas d'exécution de mesures relevant du régime
 applicable aux mineurs délinquants. [Introduit le 21. 1. 1993]
 
-Art. 27
-Décisions judiciaires
-1 Le juge qui a rendu le jugement passé en force est compétent pour rendre les décisions judiciaires
+Art. 27 [Teneur du 14. 12. 2004]
+Décisions judiciaires ultérieures [Teneur du 14. 12. 2004]
+1 Le tribunal qui a rendu le jugement passé en force est compétent pour rendre les décisions judiciaires
 
-prévues dans les dispositions suivantes du Code pénal suisse: [Alinéa 1 selon la teneur du 15. 3. 1995]
-–
+ultérieures prévues dans les dispositions suivantes du Code pénal suisse:
+1. ... [Abrogé le 8. 9. 2005]
+2. article 36, alinéa 3: prolongation du délai de paiement, réduction du montant du jour-amende,
+décision ordonnant un travail d’intérêt général;
+3. article 39, alinéa 1: conversion du travail d’intérêt général en une peine pécuniaire ou en une
+peine privative de liberté;
+4. article 46, alinéa 4: décision au sens de l’article 95, alinéas 4 et 5;
+5. article 59, alinéa 4: prolongation de la mesure;
+6. article 60, alinéa 4: prolongation de la mesure;
+7. article 62, alinéa 4: prolongation du délai d’épreuve;
+8. article 62a, alinéas 3 et 5: réintégration et mesure de substitution;
+9. article 62a, alinéa 6: décision au sens de l’article 95, alinéas 4 et 5, dans la mesure où le tribunal
+a imposé une assistance de probation et des règles de conduite;
+10. article 62c, alinéas 2, 3, 4 et 6: suspension du reste de la peine, décision ordonnant une nouvelle
+mesure;
+11. article 63, alinéa 4: prolongation du traitement ambulatoire;
+12. article 63a, alinéa 4: décision au sens de l’article 95, alinéas 4 et 5, dans la mesure où le tribunal
+a imposé une assistance de probation et des règles de conduite;
+13. article 63b, alinéa 4: imputation du traitement ambulatoire sur la peine, suspension du reste de la
+peine;
 
-article 38, chiffre 4, article 41, chiffre 3 et article 45, chiffre 3: détermination du solde de la peine;
+14. article 63b, alinéa 5: décision ordonnant une mesure thérapeutique institutionnelle;
+15. article 64a, alinéa 2: prolongation du délai d’épreuve;
+16. article 64a, alinéa 3: réintégration;
+17. article 65: changement de sanction;
+18. article 67a, alinéas 3 à 5: levée de l’interdiction d’exercer une profession ou limitation de sa durée
+ou de son contenu;
+19. article 73, alinéa 3: allocation de dommages-intérêts et d’une réparation morale en dehors du
+jugement pénal;
+20. article 87, alinéa 3: prolongation de l’assistance de probation et des règles de conduite, prononcé
+de règles de conduite;
+21. article 107, alinéa 3: décision ordonnant l’exécution de l’amende.
+2 Le même tribunal est compétent pour déterminer la part de la peine relevant de l’extradition à exécuter
 
-–
+après la procédure d’extradition.
+3 Le tribunal entend les intéressés avant de rendre sa décision.
+4 Les autorités et leurs organes, en particulier les organes de la police judiciaire et ceux qui sont préposés
 
-article 41, chiffre 3, 3e alinéa, 2e phrase: exécution d'une peine prononcée avec sursis;
-
-–
-
-article 42, chiffre 5: levée anticipée de l'internement;
-
-–
-
-article 43, chiffre 3, 1er et 2e alinéas et chiffre 5: exécution ultérieure de la peine à l'égard de
-personnes à responsabilité atténuée;
-
-–
-
-article 43, chiffre 3, 2e alinéa: placement ultérieur dans un hôpital ou un hospice;
-
-–
-
-article 43, chiffre 3, 3e alinéa: décision ultérieure portant sur d'autres mesures de sûreté;
-
-–
-
-article 44, chiffre 3, 1er alinéa et chiffre 5: exécution ultérieure de la peine suspendue;
-
-–
-
-article 44, chiffre 3, 2e alinéa: décision ultérieure concernant d'autres mesures de sûreté;
-
-–
-
-article 45, chiffres 3 et 6: exécution ultérieure de la peine suspendue;
-
-–
-
-article 49, chiffre 3: conversion de l'amende en arrêts ou exclusion de la conversion;
-
-–
-
-article 60, 3e alinéa: octroi de dommages-intérêts à la personne lésée en dehors du jugement;
-
-–
-
-article 77: réintegration dans la capacité d'exercer une fonction;
-
-–
-
-article 78: réintegration dans l'autorité parentale ou dans la capacité d'être tuteur;
-
-–
-
-article 79: levée de l'interdiction d'exercer une profession, une industrie ou un commerce;
-
-–
-
-article 80, chiffre 2: radiation du jugement au casier judiciaire;
-
-–
-
-article 100ter, chiffre 3: exécution ultérieure de peines suspendues;
-
-–
-
-article 100ter, chiffre 4: décision concernant l'exécution de l'éducation au travail, la prise d'autres
-mesures ou la prononciation de peines.
-
-2 Le même juge est compétent pour déterminer la part de la peine correspondant aux délits donnant lieu à
-
-extradition à exécuter après cette procédure. [Teneur du 10. 9. 1985]
-3 ... [Abrogé le 15. 3. 1995]
-4 Le juge entendra l'intéressé avant de rendre sa décision. [Ancien alinéa 3]
-5 Les autorités et les fonctionnaires, en particulier les organes de la police judiciaire et ceux qui sont
-
-préposés à l'exécution des peines, qui dans l'exercice de leurs fonctions auront connaissance de faits
-pouvant motiver une décision judiciaire au sens du présent article, sont tenus de les signaler au juge.
-[Ancien alinéa 4]
-
-Art. 28 [Teneur du 15. 3. 1995]
+à l’exécution des peines, qui dans l’exercice de leurs fonctions ont connaissance de faits pouvant motiver
+une décision judiciaire au sens du présent article, sont tenus de les signaler au tribunal.
+Art. 28 [Teneur du 14. 12. 2004]
 Confiscation et dévolution à l'Etat [Teneur du 15. 3. 1995]
-1 La confiscation selon l'article 58 CPS ainsi que la dévolution à l'Etat de dons et avantages selon l'article
+1 La confiscation selon les articles 69 à 72 CPS [RS 311.0] peut aussi être ordonnée par les autorités
 
-59 CPS peuvent aussi être ordonnées par les autorités qui décident qu'il n'y a pas lieu de poursuivre
-l'action publique.
-2 Lorsqu'aucune procédure pénale n'est pendante, le ou la juge unique du lieu de situation de l'objet ou
+décidant qu’il n’y a pas lieu de poursuivre l’action publique.
+2 Lorsqu’aucune procédure pénale n’est pendante, le ou la juge unique du lieu de situation de l’objet ou
 
-des valeurs devant être confisqués ordonne la confiscation selon l'article 58 CPS ou la dévolution à l'Etat
-de dons et avantages selon l'article 59 CPS.
+des valeurs devant être confisqués statue sur la confiscation selon les articles 69 à 72 CPS.
+Art. 28a [ Introduit le 14. 12. 2004]
+Cautionnement préventif
+Lorsqu’aucune procédure pénale n’est pendante, le ou la juge unique du lieu de domicile de la personne
+menacée statue sur la requête de cautionnement préventif.
+Art. 28b [Introduit le 14. 12. 2004]
+Peine privative de liberté de substitution
+Le ou la juge unique statue sur les requêtes d’autorités administratives tendant au prononcé de peines
+privatives de liberté de substitution pour des amendes ou des peines pécuniaires (art.36, al.2 et 106, al.5
+CPS). L’article 22, alinéa 1 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA) [RS
+313.0] s’applique par analogie à la compétence à raison du lieu.
 Titre III: La procédure pénale
 Art. 29
 Modification au Code de procédure pénale
@@ -416,12 +346,11 @@ sociale [Teneur du 26. 6. 2003] fait valoir les prétentions du canton vis-à-vi
 tribunal pénal statue sur de telles prétentions au même titre que sur les prétentions civiles de la victime en
 application de l'article 9 de la loi fédérale sur l'aide aux victimes d'infractions [RS 312.5].
 Titre IVa: Droit des étrangers [Introduit le 25. 6. 1996]
-
 Art. 31 [Introduit le 25. 6. 1996]
 1 Le juge de l'arrestation statue définitivement sur la légalité et l'opportunité de la détention en phase
 
 préparatoire ou de la détention en vue du refoulement au sens de l'article 13c, 2e alinéa de la loi fédérale
-du 26 mars 1931 sur le séjour et l'établissement des étrangers [RS 142.20] (LSEE) et sur les demandes de
+du 26 mars 1931 sur le séjour et l'établissement des étrangers (LSEE) [RS 142.20] et sur les demandes de
 levée de détention au sens de l'article 13c, 4e alinéa LSEE.
 2 Le Conseil-exécutif édicte les dispositions nécessaires sur l'établissement et le séjour des ressortissants
 
@@ -429,12 +358,10 @@ d'autres cantons et des étrangers.
 Art. 32 à 62
 ... [Abrogés par L du 24. 9. 1972 sur le régime applicable aux mineurs délinquants, actuellement L du 21. 1. 1993
 sur le régime applicable aux mineurs délinquants; RSB 322.1]
-
 Titre V: Dispositions diverses
 Art. 63
 ... [Abrogé, actuellement L du 22. 11. 1989 sur la privation de liberté à des fins d'assistance et sur d'autres
 mesures de l'assistance personnelle; RSB 213.316]
-
 Art. 64
 ... [Abrogé le 15. 3. 1995]
 Art. 65
@@ -456,6 +383,7 @@ Entrée en vigueur et abrogations
 3. la décision du Grand Conseil du 13 mars 1868 concernant l'interprétation de l'article 168 du Code
 pénal;
 4. la décision du Grand Conseil du 30 novembre 1874 relative à l'article 164 du Code pénal;
+
 5. la déclaration du Grand Conseil du 30 novembre 1874 relative au remplacement de la peine de
 mort par la réclusion à perpétuité, ainsi que l'abolition de la peine du bannissement;
 6. la loi du 2 mai 1880 portant modification de quelques dispositions de la procédure pénale et du
@@ -472,7 +400,6 @@ Code pénal;
 1995 portant introduction de la loi fédérale sur la poursuite pour dettes et la faillite; RSB 281.1] dans le
 canton de Berne de la loi fédérale sur la poursuite pour dettes et la faillite [RS 281.1], du 11 avril
 1889;
-
 10. la loi du 4 décembre 1921 portant élévation des limites de valeur en matière pénale et
 modification de l'article 523 du Code de procédure pénale;
 11. le tarif des émoluments du 14 juin 1813;
@@ -499,7 +426,7 @@ condamnés avec sursis;
 25. [Désuet]
 26. les articles 2; 6; 9 à 14; 16 à 18; 20; 87, 2e alinéa; 281, 4e alinéa; 363, chiffre 2, 1er alinéa; 364,
 1er alinéa; 371; 373; 383; 391; 394, 3e alinéa; 396 et 397 du Code de procédure pénale du 20
-mai 1928 [Abrogé par Code du 15. 3. 1995 de procédure pénale; RSB 321.1] ;
+mai 1928 [Abrogé par Code de procédure pénale du 15. 3. 1995; RSB 321.1] ;
 27. la loi du 11 mai 1930 sur le régime applicable aux délinquants mineurs.
 Berne, 3 juin 1940
 Au nom du Grand Conseil,
@@ -510,6 +437,7 @@ Appendice
 6.10.1940 L
 BL V/591; en vigueur dès le 1. 1. 1942
 Modifications
+
 10.2.1952 L
 BL 1952/33; L sur la réforme judiciaire; en vigueur dès le 1. 8. 1952
 7.2.1954 L
@@ -518,7 +446,6 @@ BL 1954/5; L sur l'Université (art. 46); RSB 436.11; en vigueur dès le 1. 10. 
 BL 1965/244; L sur les mesures éducatives et de placement (art. 74); RSB 860.3; en vigueur dès le 1. 1.
 1966
 17.4.1966 L
-
 BL 1966/112; L sur la projection des films (art. 33); RSB 935.41; en vigueur dès le 1. 4. 1967
 7.6.1970 L
 BL 1970/218; L fixant les principes de la procédure administrative interne et portant délégation
@@ -557,3 +484,15 @@ ROB 00–78; en vigueur dès le 1. 1. 2001
 ROB 03–112; en vigueur dès le 1. 1. 2004
 25.6.2003 L
 ROB 04–25 (art. 92); L sur l'exécution des peines et mesures (LEPM); en vigueur dès le 1. 7. 2004
+14.12.2004 L
+ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
+Dispositions transitoires concernant la modification de la loi sur l’introduction du Code pénal suisse
+Dans un délai de douze mois à compter de l’entrée en vigueur du nouveau droit, le tribunal qui a rendu le
+jugement entré en force examine les mesures d’internement ordonnées sous le régime de l’ancien droit
+(section VI, ch.2, al.2 des dispositions transitoires de la modification du Code pénal suisse du 13
+décembre 2002).
+
+8.9.2005 L
+ROB 06–130; en vigueur dès le 1. 1. 2007
+12.6.2006 L
+ROB 06–131 (II.); L sur le commerce et l'industrie (LCI); en vigueur dès le 1. 1. 2007
