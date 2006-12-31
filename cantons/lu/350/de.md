@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "350"
 title: "Gesetz über die Luzerner Polizei"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/54475/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/54476/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10238"
 format: "pdf"
 ---
@@ -132,7 +132,7 @@ Geburtsdatum,
 k. zivilrechtliche Handlungsfähigkeit,
 l.
 
-Name der Eltern, des Ehegatten und der Kinder,
+Name der Eltern, des Ehegatten oder des eingetragenen Partners und der Kinder, 5a
 
 m. Name des Arbeitgebers oder der Arbeitgeberin.
 
@@ -296,8 +296,9 @@ Die Polizei darf erkennungsdienstliche Massnahmen vornehmen:
 
 a. an Personen, deren Identität sich auf andere Weise nicht oder nur mit erheblichen Schwierigkeiten
 feststellen lässt,
-b. an Personen, die zu einer Zuchthaus- oder einer unbedingten Gefängnisstrafe verurteilt sind oder gegen
-die eine freiheitsentziehende sichernde Massnahme gemäss Strafgesetzbuch verhängt wurde,
+b. an Personen, die wegen eines Verbrechens oder Vergehens zu einer unbedingt zu vollziehenden
+Freiheitsstrafe verurteilt sind oder gegen die eine freiheitsentziehende sichernde Massnahme gemäss
+Strafgesetzbuch verhängt wurde, 5b
 c.
 
 an Personen, die wegen eines Vergehens oder Verbrechens festgenommen oder verhaftet wurden,
@@ -404,7 +405,6 @@ a.
 Menschen angreifen, Widerstand leisten oder Sachen beschädigen werden,
 
 b. fliehen werden oder befreit werden sollen,
-
 c.
 
 2
@@ -465,7 +465,6 @@ Einrichtungen, die für die Allgemeinheit wegen ihres Schadenpotentials eine bes
 Dem Einsatz der Schusswaffe hat eine deutliche Warnung voranzugehen, wenn dies die Umstände zulassen.
 
 III. Gemeindepolizeiliche Aufgaben
-
 § 22
 1
 
@@ -532,11 +531,11 @@ Wohnsitz
 
 Die Kommandantin oder der Kommandant kann Angehörige der Kantonspolizei aus dienstlichen Gründen
 zur Wohnsitznahme an ihrem Dienstort verpflichten.
+
 § 27
+1
 
 Rechtsschutz
-
-1
 
 Die Kommandantin oder der Kommandant kann Angehörigen der Kantonspolizei
 
@@ -610,8 +609,8 @@ verpflichtet.
 2
 
 Wer ohne Bewilligung gewerbsmässig Bewachungsaufträge ausführt oder den in den Auflagen zur
-Bewilligung festgehaltenen Pflichten nicht nachkommt, wird, auch bei fahrlässiger Begehung, mit Haft oder
-Busse bestraft.
+Bewilligung festgehaltenen Pflichten nicht nachkommt, wird, auch bei fahrlässiger Begehung, mit Busse
+bestraft. 5c
 3
 
 VII. Gebühren
@@ -642,7 +641,6 @@ VIII. Schlussbestimmungen
 
 Private, die auf dem Kantonsgebiet gewerbsmässig Bewachungsaufträge ausführen (§ 29), haben innert eines
 Jahres nach Inkrafttreten dieses Gesetzes eine Bewilligung für ihre Tätigkeit einzuholen.
-
 § 34
 
 Aufhebung eines Erlasses
@@ -665,3 +663,78 @@ Luzern, 27. Januar 1998
 Im Namen des Grossen Rates
 Die Präsidentin: Rosie Bitterli Mucha
 Der Staatsschreiber: Viktor Baumeler
+
+* K 1998 262 und G 1998 233
+1 SRL Nr. 1
+2 GR 1997 876
+3 SRL Nr. 305. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+4 SRL Nr. 357
+5 Eingefügt durch Informatikgesetz vom 7. März 2005, in Kraft seit dem 1. Juli 2005 (G 2005 87).
+5a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+5b Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G
+2006 277).
+5c Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G
+2006 277).
+6 SRL Nr. 680
+7 G XVII 553 (SRL Nr. 350)
+8 Der Regierungsrat beschloss am 2. Juli 1998 (K 1998 1759), das Gesetz mit Ausnahme der §§ 22 und 23 und der §§ 29–31, die er auf den
+1. Januar 1999 in Kraft setzte, auf den 1. August 1998 in Kraft zu setzen. Das alte Kantonspolizeigesetz wurde damit auf den 1. August
+1998 aufgehoben, ausgenommen dessen §§ 18–21, die gemäss Beschluss des Regierungsrates auf den 1. Januar 1999 aufgehoben wurden,
+und ausgenommen die Normen betreffend die Stadtpolizei Luzern, die erst mit dem Beschluss des Regierungsrates vom 24. März 2000 (G
+2000 169) auf den 15. April 2000 aufgehoben wurden.
+9 Die Referendumsfrist lief am 1. April 1998 unbenützt ab (K 1998 1759).
+
+Tabelle der Änderungen des Gesetzes über die Kantonspolizei vom 27. Januar 1998 (G 1998 233)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+1.
+2.
+
+Informatikgesetz
+7. 3. 05
+Strafprozess11. 9. 06
+ordnung, Änderung
+Änderung
+11. 9. 06
+
+3.
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+K 2005 563
+K 2006 2147
+
+G 2005 87
+G 2006 277
+
+§ 4a
+§§ 13, 31
+
+eingefügt
+geändert
+
+K 2006 2196
+
+G 2006 316
+
+§ 4a
+
+geändert
+
+1
