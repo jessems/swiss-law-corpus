@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "945.100"
 title: "Gastwirtschaftsgesetz für den Kanton Graubünden"
 lang: "it"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/39443/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/39445/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7718"
 format: "pdf"
 ---
@@ -76,9 +76,9 @@ c)
 
 l'attuazione di manifestazioni, alle quali vengono consumate vivande o bevande portate con sé o recapitate.
 
-2 La vendita di vivande e bevande in ambienti privati chiusi sottostà all'obbligo della patente, nella misura in cui la vendita
+2 La vendita di vivande e bevande in ambienti privati chiusi sottostà all'obbligo della patente, nella misura in cui la
 
-è effettuata professionalmente.
+vendita è effettuata professionalmente.
 3 Per la mescita di bevande distillate è necessaria una speciale patente giusta l'articolo 12 sgg.
 
 Art.
@@ -335,12 +335,8 @@ applicabili le disposizioni penali del diritto federale.
 10 000 franchi.
 Art.
 
-23
+23 4
 
-Rimedi legali
-
-Contro provvedimenti e decisioni penali dei comuni come pure contro decisioni del dipartimento competente è data
-facoltà di ricorrere al Tribunale amministrativo entro 20 giorni.
 VI.
 
 Disposizioni finali
@@ -377,7 +373,7 @@ Art.
 Abrogazione del diritto finora vigente
 
 Con l'entrata in vigore della presente legge viene abrogata la legge sugli esercizi pubblici e gli alberghi del Cantone dei
-Grigioni del 20 maggio 1979 4 .
+Grigioni del 20 maggio 1979 5 .
 Art.
 
 28
@@ -415,5 +411,10 @@ Testo giusta decreto popolare del 30 nov. 2003; entra in vigore il 1° gen. 2004
 Testo giusta decreto popolare del 30 nov. 2003; entra in vigore il 1° gen. 2004
 
 4
+
+Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3422; entrata in vigore il
+1° gen. 2007
+
+5
 
 CSC 945.100
