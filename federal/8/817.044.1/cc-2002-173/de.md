@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/173"
 title: "Verordnung des EDI vom 27. März 2002 über die Sicherheit von Spielzeug (Spielzeugverordnung, VSS)"
 short: "VSS"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 817.044.1
 
 (Spielzeugverordnung, VSS)
-vom 27. März 2002 (Stand am 27. Dezember 2005)
+vom 27. März 2002 (Stand am 12. Dezember 2006)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf die Artikel 31 Absatz 5 und 43 Absatz 3 der Lebensmittel- und
@@ -255,10 +255,14 @@ Art. 11
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2002 in Kraft.
-
+Übergangsbestimmung der Änderungen vom 15. November 200611
+Spielzeug nach Anhang 2 Ziffer II Ziffer 3 Buchstaben h und i darf noch bis zum
+16. Januar 2007 nach bisherigem Recht hergestellt und eingeführt sowie bis zum
+31. März 2008 an Konsumentinnen und Konsumenten abgegeben werden.
 8
 9
 10
+11
 
 4
 
@@ -266,12 +270,13 @@ SR 946.51
 Eingefügt durch Ziff. I der V des EDI vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 6585).
 [AS 1995 3427]
+AS 2006 5157
 
 817.044.1
 
 Spielzeugverordnung
 
-Anhang 111
+Anhang 112
 (Art. 1)
 
 Erzeugnisse, die nicht als Spielzeug im Sinne
@@ -313,7 +318,7 @@ Puzzlespiele mit mehr als 500 Teilen, ohne Vorlage, für Spezialisten;
 
 Druckluftwaffen;
 
-10. Feuerwerkskörper einschliesslich Amorces12;
+10. Feuerwerkskörper einschliesslich Amorces13;
 11. Schleudern und Steinschleudern;
 12. Pfeilspiele, bei denen Pfeile mit Metallspitzen verwendet werden;
 13. Elektroöfen, Bügeleisen und andere funktionelle Erzeugnisse, die mit einer
@@ -329,8 +334,8 @@ und die mit einer Nennspannung von mehr als 24 V betrieben werden;
 20. getreue Nachahmungen echter Schusswaffen;
 21. Modeschmuck für Kinder.
 
-11
 12
+13
 
 Bereinigt gemäss Ziff. II Abs. 1 der V des EDI vom 23. Nov. 2005, in Kraft seit
 1. Jan. 2006 (AS 2005 6585).
@@ -342,7 +347,7 @@ Mit Ausnahme von Zündplättchen, die speziell für Spielzeug bestimmt sind.
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 213
+Anhang 214
 (Art. 3 und 7 Abs. 1, 4 und 6)
 
 Wesentliche Sicherheitsanforderungen für Spielzeuge
@@ -380,7 +385,7 @@ Besondere Anforderungen
 1. Physikalische Anforderungen
 a.
 
-13
+14
 
 6
 
@@ -390,8 +395,8 @@ sie beim Gebrauch keine Verletzungen durch Brechen oder Verbiegen verursachen k�
 Fassung gemäss Ziff. I der V des EDI vom 2. Okt. 2003 (AS 2003 3733). Bereinigt
 gemäss Ziff. II 4 der V des EDI vom 28. Juni 2005 über die Aufhebung und Änderung
 von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes
-(AS 2005 3389) und Ziff. II Abs. 2 der V des EDI vom 23. Nov. 2005, in Kraft seit
-1. Jan. 2006 (AS 2005 6585).
+(AS 2005 3389), II Abs. 2 der V des EDI vom 23. Nov. 2005, (AS 2005 6585) und I der
+V des BAG vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5157).
 
 Spielzeugverordnung
 
@@ -535,16 +540,38 @@ Spielzeugverordnung
 f.
 
 Spielzeug darf keine gefährlichen Stoffe oder Zubereitungen im Sinne von
-Artikel 2 Absatz 2 der Richtlinie 67/548/EWG vom 27. Juni 196714 und von
-Artikel 3 der Richtlinie 1999/45/EG vom 31. Mai 199915 in Mengen enthalten, die für Kinder bei Gebrauch des Spielzeugs gesundheitlich nicht unbedenklich sind. Das BAG kann die Verwendung von grösseren Mengen solcher Stoffe oder Zubereitungen gestatten, wenn dies für das Funktionieren
+Artikel 2 Absatz 2 der Richtlinie 67/548/EWG vom 27. Juni 196715 und von
+Artikel 3 der Richtlinie 1999/45/EG vom 31. Mai 199916 in Mengen enthalten, die für Kinder bei Gebrauch des Spielzeugs gesundheitlich nicht unbedenklich sind. Das BAG kann die Verwendung von grösseren Mengen solcher Stoffe oder Zubereitungen gestatten, wenn dies für das Funktionieren
 eines Spielzeugs unentbehrlich ist. Es befristet die Bewilligungen und veröffentlicht sie im Schweizerischen Handelsamtsblatt.
 
 g.
 
 Die Vorschriften der Chemikalien-Risikoreduktions-Verordnung vom
-18. Mai 200516 bleiben vorbehalten.
+18. Mai 200517 bleiben vorbehalten.
 
+h.18 Spielzeug darf nicht mehr als 0,1 Massenprozent (Summengrenzwert)
+folgender Phthalsäureester enthalten: Di-(2-ethylhexyl)phthalat (DEHP19),
+Dibutylphthalat (DBP20) und Benzylbutylphthalat (BBP21);
+i.22 Spielzeug, das von Kindern in den Mund genommen werden kann, darf nicht
+mehr als 0,1 Massenprozent (Summengrenzwert) folgender Phthalsäureester
+enthalten: Di-isononylphthalat (DINP23), Di-isodecylphthalat (DIDP24) und
+Di-n-octylphthalat (DNOP25).
 4. Elektrische und thermische Anforderungen
+
+15
+
+16
+
+17
+18
+19
+20
+21
+22
+23
+24
+25
+
 a.
 
 Die Nennspannung von elektrischem Spielzeug und von jedem Spielzeugteil
@@ -556,26 +583,6 @@ Spielzeugteile, die mit einer Elektrizitätsquelle verbunden sind oder in
 Berührung gelangen können, welche einen Stromschlag verursachen kann,
 müssen gut isoliert und mechanisch geschützt sein. Dasselbe gilt für Kabel
 und andere Leiter, durch die Elektrizität in die Spielzeugteile fliessen kann.
-
-c.
-
-Elektrisches Spielzeug ist so herzustellen, dass beim Berühren der unmittelbar zugänglichen Aussenflächen keine Verbrennungen auftreten.
-
-d.
-
-Im Übrigen gelten die Bestimmungen der Verordnung vom 9. April 199717
-über elektrische Niederspannungserzeugnisse.
-
-5. Hygiene
-Spielzeug ist so zu gestalten und herzustellen, dass Infektions-, Krankheits- und
-Ansteckungsgefahren vermieden werden können.
-
-14
-
-15
-
-16
-17
 
 Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und
 Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung
@@ -594,7 +601,14 @@ Bundesamt für Gesundheit, 3003 Bern, eingesehen oder beim BBL, Verkauf
 Bundespublikationen, 3003 Bern, bzw. beim Schweizerischen Informationszentrum für
 technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur, bezogen werden.
 SR 814.81
-SR 734.26
+Siehe auch die UeB Änd. 15.11.2006 hiervor.
+CAS-Nr. 117-81-7; Einecs-Nr. 204-211-0
+CAS-Nr. 84-74-2; Einecs-Nr. 201-557-4
+CAS-Nr. 85-68-7; Einecs-Nr. 201-622-7
+Siehe auch die UeB Änd. 15.11.2006 hiervor.
+CAS-Nrn. 28553-12-0 und 68515-48-0; Einecs-Nrn. 249-079-5 und 271-090-9
+CAS-Nrn. 26761-40-0 und 68515-49-1; Einecs-Nrn. 247-977-1 und 271-091-4
+CAS-Nr. 117-84-0; Einecs-Nr. 204.214-7
 
 9
 
@@ -602,21 +616,35 @@ SR 734.26
 
 Lebensmittel und Gebrauchsgegenstände
 
+c.
+
+Elektrisches Spielzeug ist so herzustellen, dass beim Berühren der unmittelbar zugänglichen Aussenflächen keine Verbrennungen auftreten.
+
+d.
+
+Im Übrigen gelten die Bestimmungen der Verordnung vom 9. April 199726
+über elektrische Niederspannungserzeugnisse.
+
+5. Hygiene
+Spielzeug ist so zu gestalten und herzustellen, dass Infektions-, Krankheits- und
+Ansteckungsgefahren vermieden werden können.
 6. Radioaktivität
 Spielzeug darf keine radioaktiven Nuklide oder Stoffe in einer Form oder in Anteilen enthalten, welche die Gesundheit eines Kindes beeinträchtigen können. Im
 Übrigen gelten die Bestimmungen der Strahlenschutzverordnung vom 22. Juni
-199418.
+199427.
 
-18
+26
+27
 
 10
 
+SR 734.26
 SR 814.501
 
 Spielzeugverordnung
 
 817.044.1
-Anhang 319
+Anhang 328
 (Art. 3)
 
 Etikettierung
@@ -662,7 +690,7 @@ Piktogramme ersetzt werden.
 
 2. Spielzeug, das nicht für Kinder unter 36 Monaten bestimmt ist
 
-19
+28
 
 a.
 
@@ -781,10 +809,10 @@ zu versehen: «Achtung! Nur im flachen Wasser unter Aufsicht verwenden».
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 420
+Anhang 429
 (Art. 4 und 8a Abs. 2)
 
-Technische Normen für die Sicherheit von Spielzeug21
+Technische Normen für die Sicherheit von Spielzeug30
 Nummer
 
 Titel
@@ -792,66 +820,79 @@ Titel
 Fundstelle
 EG-Amtsblatt
 
-Sicherheit von Spielzeug – Teil 1: Mechanische 2005/C 188/02
-EN 71-1:19981
-mit Änderungen A1:2001, und physikalische Eigenschaften
-A2:2002, A4:2004,
-A5:2000, A6:2002,
-A7:2002, A8:20032,
-A10:2004 und A11:2004
-1 Die Punkte 4.6 und 8.14 der EN 71-1:1998, soweit sie sich auf die Prüfdauer 2005/L 63/27
-von 24 Stunden beziehen, die ein Spielzeug in einen Behälter mit Wasser
-eingetaucht werden muss, decken nicht alle Gefahren ab, die Spielzeug und
-ihre Bestandteile, die aus quellenden Materialien bestehen, darstellen.
-Die Norm lässt in dieser Hinsicht keine Konformitätsvermutung mehr zu
-(Entscheid der Kommission der Europäischen Union vom 9. März 2005).
-2 In der Norm EN 71-1:1998/A8:2003 werden ausschliesslich die Risiken
-2003/C 297/05
-behandelt, die von (in der Norm als «kugelförmige, ovale oder ellipsoide
-Gegenstände» definierten) Kleinbällen ausgehen, die zum Werfen, Schlagen,
-Treten, Fallenlassen oder Aufspringen vorgesehen oder bestimmt sind. Für
-Spielzeug mit Kleinbällen, die nicht in der Norm berücksichtigt sind, muss
-eine Baumusterprüfungsbescheinigung ausgestellt werden, bevor es in Verkehr gebracht wird.
-EN 71-2:2003
-Sicherheit von Spielzeug – Teil 2: Entflamm2005/C 188/02
-barkeit
+EN 71-1:2005
+
+Sicherheit von Spielzeug – Teil 1: Mechanische
+und physikalische Eigenschaften*
+
+(pendent)
+
+mit Korrigendum AC:2006
+
+EN 71-2:2006
 EN 71-3:1994
-Sicherheit von Spielzeug – Teil 3: Migration
-2005/C 188/02
-mit Berichtigung AC:2002, bestimmter Elemente
 mit Änderung A1:2000
 und Berichtigung
-A1:2000/AC:2000
+AC:2000
 EN 71-4:1990
-Sicherheit von Spielzeug – Teil 4: Experimentier- 2005/C 188/02
 mit Änderung A1:1998
-kästen für chemische und ähnliche Versuche
 und A2:2003
 EN 71-5:1993
-Sicherheit von Spielzeug – Teil 5: Chemisches
-2005/C 188/02
-Spielzeug (Sets), ausgenommen Experimentierkästen
+Änderung A1
 EN 71-6:1994
-Sicherheit von Spielzeug – Teil 6: Graphisches
-2005/C 188/02
-Symbol zur Kennzeichnung mit einem
-altersgruppenbezogenen Warnhinweis
 EN 71-7:2002
-Sicherheit von Spielzeug – Teil 7: Fingermal2005/C 188/02
-farben – Anforderungen und Prüfverfahren
-20
-21
+EN 71-8:2003
+mit Änderung A2
+
+29
+
+30
 
 14
 
-Eingefügt durch Ziff. II Abs. 3 der V des EDI vom 23. Nov. 2005, in Kraft seit
-1. Jan. 2006 (AS 2005 6585).
-Die Texte dieser Normen, elektrotechnische ausgenommen, können bezogen werden beim
+(pendent)
+* In der Norm EN 71-1:2005 werden ausschliesslich die Risiken behandelt, die von (in der Norm
+als «kugelförmige, ovale oder ellip-soide
+Gegenstände» definierten) Kleinbällen ausgehen, die zum Werfen, Schlagen, Treten,
+Fallenlassen oder Aufspringen vorgesehen oder
+bestimmt sind. Für Spielzeug mit Kleinbällen,
+die nicht in der Norm berücksichtigt sind, muss
+eine Baumusterprüfungsbescheinigung ausgestellt werden, bevor es in Verkehr gebracht
+2003/C 297/05
+wird.
+Sicherheit von Spielzeug – Teil 2: Entflamm(pendent)
+barkeit
+Sicherheit von Spielzeug – Teil 3: Migration
+2005/C 188/02
+bestimmter Elemente
+Sicherheit von Spielzeug – Teil 4: Experimentier- 2005/C 188/02
+kästen für chemische und ähnliche Versuche
+Sicherheit von Spielzeug – Teil 5: Chemisches
+Spielzeug (Sets), ausgenommen Experimentierkästen
+Sicherheit von Spielzeug – Teil 6: Graphisches
+Symbol zur Kennzeichnung mit einem
+altersgruppenbezogenen Warnhinweis
+Sicherheit von Spielzeug – Teil 7: Fingermalfarben – Anforderungen und Prüfverfahren
+Sicherheit von Spielzeug – Teil 8: Schaukeln,
+Rutschen und ähnliches Aktivitätsspielzeug
+für den häuslichen Gebrauch (Innen- und
+Aussenbereich)
+
+2005/C 188/02
+(pendent)
+2005/C 188/02
+2005/C 188/02
+2005/C 188/02
+(pendent)
+
+Eingefügt durch Ziff. II Abs. 3 der V des EDI vom 23. Nov. 2005 (AS 2005 6585).
+Fassung gemäss Ziff. II der V des BAG vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5157).
+Die Texte dieser Normen, elektrotechnische ausgenommen, können beim
 Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29,
-8400 Winterthur; Telefon: 052 224 54 54, Fax: 052 224 54 74, Internet: www.snv.ch.
-Bezugsquelle für elektrotechnische Normen: Schweizerischer Elektrotechnischer Verein
-(SEV), Normen- und Drucksachenverkauf, Luppmenstrasse 1, 8320 Fehraltorf;
-Telefon: 01 956 11 65/66, Telefax: 01 956 11 68; www.electrosuisse.ch.
+8400 Winterthur; Telefon: 052 224 54 54, Fax: 052 224 54 74, bezogen werden. Bezugsquelle für elektrotechnische Normen: Schweizerischer Elektrotechnischer Verein (SEV),
+Normen- und Drucksachenverkauf, Luppmenstrasse 1, 8320 Fehraltdorf;
+Telefon: 044 956 11 65/66, Telefax: 044 956 11 68; www.snv.ch.
 
 817.044.1
 
@@ -864,21 +905,25 @@ Titel
 Fundstelle
 EG-Amtsblatt
 
-EN 71-8:2003
+EN 50088:1996
+mit Änderungen A1:1996,
+A2:1997 und A3:2002**
+EN 62115:2005
 
-Sicherheit von Spielzeug – Teil 8: Schaukeln,
-Rutschen und ähnliches Aktivitätsspielzeug
-für den häuslichen Gebrauch (Innen- und
-Aussenbereich)
 Sicherheit von elektrischem Spielzeug
 
 2005/C 188/02
 
-EN 50088:1996
-mit Änderungen A1:1996,
-A2:1997 und A3:2002
+Elektrische Spielzeuge -Sicherheit)
+(IEC 62115 + A1:2004 [modifiziert])
 
-2005/C 188/02
+2006/C 56/03
+
+**
+
+Diese Norm und ihre Änderungen A1–A3 kann für die Konformitätsbewertung noch bis zum 31.12.2007 benutzt werden.
+
+2006/C 56/03
 
 15
 

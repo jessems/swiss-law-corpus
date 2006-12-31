@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/173"
 title: "Ordonnance du DFI du 27 mars 2002 sur la sécurité des jouets (Ordonnance sur les jouets, OSJo)"
 short: "OSJo"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la sécurité des jouets
 817.044.1
 
 (Ordonnance sur les jouets, OSJo)
-du 27 mars 2002 (Etat le 27 décembre 2005)
+du 27 mars 2002 (Etat le 12 décembre 2006)
 
 Le Département fédéral de l’intérieur,
 vu les art. 31, al. 5, et 43, al. 3, de l’ordonnance du 23 novembre 2005 sur les
@@ -58,16 +58,16 @@ RO 2002 1082
 1
 RS 817.02
 2
-Nouvelle teneur selon le ch. I de l'O du DFI du 23 nov. 2005, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 nov. 2005, en vigueur depuis le
 1er janv. 2006 (RO 2005 6585).
 3
-Nouvelle teneur selon le ch. I de l'O du DFI du 23 nov. 2005, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 nov. 2005, en vigueur depuis le
 1er janv. 2006 (RO 2005 6585).
 4
-Abrogé par le ch. I de l'O du DFI du 23 nov. 2005, avec effet au 1er janv. 2006
+Abrogé par le ch. I de l’O du DFI du 23 nov. 2005, avec effet au 1er janv. 2006
 (RO 2005 6585).
 5
-Nouvelle teneur selon le ch. I de l'O du DFI du 23 nov. 2005, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 nov. 2005, en vigueur depuis le
 1er janv. 2006 (RO 2005 6585).
 
 1
@@ -218,7 +218,7 @@ commerce8.
 7
 8
 
-Nouvelle teneur selon le ch. I de l'O du DFI du 23 nov. 2005, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 nov. 2005, en vigueur depuis le
 1er janv. 2006 (RO 2005 6585).
 RS 946.512
 RS 946.51
@@ -264,20 +264,27 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2002.
 
+Disposition transitoire de la modification du 15 novembre 200611
+Les jouets visés à l’annexe 2, ch. II, ch. 3, let. h et i, peuvent encore être fabriqués et
+importés selon l’ancien droit jusqu’au 16 janvier 2007 et remis aux consommateurs
+jusqu’au 31 mars 2008.
+
 9
 10
+11
 
 4
 
-Introduit par le ch. I de l'O du DFI du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
+Introduit par le ch. I de l’O du DFI du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 6585).
 [RO 1995 3427]
+RO 2006 5157
 
 817.044.1
 
 Jouets
 
-Annexe 111
+Annexe 112
 (art. 1)
 
 Produits qui ne sont pas considérés comme jouets au sens
@@ -319,7 +326,7 @@ puzzles de plus de 500 pièces, sans modèle, destinés aux spécialistes;
 
 armes à air comprimé;
 
-10. feux d’artifice, y compris les amorces à percussion12;
+10. feux d’artifice, y compris les amorces à percussion13;
 11. frondes et lance-pierres;
 12. jeux de fléchettes à pointe métallique;
 13. fours électriques, fers à repasser ou autres produits fonctionnels alimentés
@@ -335,10 +342,10 @@ par une tension nominale supérieure à 24 volts;
 20. répliques factices d’armes à feu;
 21. bijoux de fantaisie pour enfants.
 
-11
 12
+13
 
-Mise à jour selon le ch. II al. 1 de l'O du DFI du 23 nov. 2005, en vigueur depuis le
+Mise à jour selon le ch. II al. 1 de l’O du DFI du 23 nov. 2005, en vigueur depuis le
 1er janv. 2006 (RO 2005 6585).
 A l’exception des amorces à percussion conçues spécialement pour des jouets.
 
@@ -348,7 +355,7 @@ A l’exception des amorces à percussion conçues spécialement pour des jouets
 
 Denrées alimentaires et de divers objets usuels
 
-Annexe 213
+Annexe 214
 (art. 3 et 7, al. 1, 4 et 6)
 
 Exigences essentielles de sécurité auxquelles doivent satisfaire
@@ -380,7 +387,7 @@ Exigences particulières
 
 1. Propriétés physiques
 
-13
+14
 
 6
 
@@ -398,8 +405,8 @@ la mesure du possible tout risque de blessure.
 Nouvelle teneur selon le ch. I de l’O du DFI du 2 oct. 2003 (RO 2003 3733). Mise à jour
 selon le ch. II 4 de l’O du DFI du 28 juin 2005 sur l’abrogation et la modification
 d’ordonnances en lien avec l’entrée en vigueur de la loi sur les produits chimiques
-(RO 2005 3389) et le ch. II al. 2 de l'O du DFI du 23 nov. 2005, en vigueur depuis le
-1er janv. 2006 (RO 2005 6585).
+(RO 2005 3389), le ch. II al. 2 de l’O du DFI du 23 nov. 2005 (RO 2005 6585) et le ch. I
+de l’O de l’OFSP du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5157).
 
 Jouets
 
@@ -538,17 +545,38 @@ Jouets
 
 f.
 
-Les jouets ne doivent pas contenir de substances ou de préparations dangereuses au sens de l’art. 2, al. 2, de la directive 67/548/CEE du 27 juin 196714
-et de l’art. 3 de la directive 1999/45/CE du 31 mai 199915 en quantités risquant de nuire à la santé des enfants. L’OFSP peut autoriser l’emploi de plus
+Les jouets ne doivent pas contenir de substances ou de préparations dangereuses au sens de l’art. 2, al. 2, de la directive 67/548/CEE du 27 juin 196715
+et de l’art. 3 de la directive 1999/45/CE du 31 mai 199916 en quantités risquant de nuire à la santé des enfants. L’OFSP peut autoriser l’emploi de plus
 grandes quantités de ces substances ou de ces préparations lorsqu’elles sont
 indispensables au fonctionnement du jouet. Il limite les autorisations dans le
 temps et les publie dans la Feuille officielle suisse du commerce.
 
 g.
 
-Les prescriptions de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques16 sont réservées.
+Les prescriptions de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques17 sont réservées.
 
+h.18 les jouets ne peuvent contenir plus de 0,1 % masse (valeur limite totale) des
+esters phtaliques (plastifiants) suivants: di-(2-éthylhexyl)phtalate (DEHP19),
+dibutylphtalate (DBP20) et butylbenzylphtalate (BBP21).
+i.22 les jouets qui peuvent être mis en bouche par les enfants ne peuvent contenir
+plus de 0,1 % masse (valeur limite totale) des esters phtaliques (plastifiants)
+suivants: di-isononylphtalate (DINP23), di-isodecylphtalate (DIDP24) et di-noctylphtalate (DNOP25).
 4. Propriétés électriques et thermiques
+
+15
+
+16
+
+17
+18
+19
+20
+21
+22
+23
+24
+25
+
 a.
 
 La tension nominale des jouets électriques et de chacune de leurs parties ne
@@ -560,26 +588,6 @@ Les parties de jouets qui sont en contact ou susceptibles d’être en contact
 avec une source d’électricité capable de provoquer un choc électrique doivent être bien isolées et mécaniquement protégées. La même règle
 s’applique aux câbles ou autres fils conducteurs par lesquels l’électricité est
 conduite à ces parties.
-
-c.
-
-Les jouets électriques doivent être réalisés de manière à ce que les surfaces
-directement accessibles ne causent pas de brûlures lors d’un contact.
-
-d.
-
-Pour le reste, les dispositions de l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension17 sont applicables.
-
-5. Hygiène
-Les jouets doivent être conçus et fabriqués de façon à ce que les risques d’infection,
-de maladie et de contamination puissent être évités.
-
-14
-
-15
-
-16
-17
 
 Directive 67/548/CEE du Conseil, du 27 juin 1967, concernant le rapprochement des
 dispositions législatives, réglementaires et administratives relatives à la classification,
@@ -597,7 +605,14 @@ l’Office fédéral de la santé publique, 3003 Berne, ou commandée auprès de
 Vente des publications fédérales, 3003 Berne, ou auprès du Centre suisse d’information
 pour les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour.
 RS 814.81
-RS 734.26
+Voir aussi la disp. trans. mod. 15.11.2006, ci-devant.
+No CAS 117-81-7; no Einecs 204-211-0
+No CAS 84-74-2; no Einecs 201-557-4
+No CAS 85-68-7; no Einecs 201-622-7
+Voir aussi la disp. trans. mod. 15.11.2006, ci-devant.
+No CAS 28553-12-0 et 68515-48-0; no Einecs 249-079-5 et 271-090-9
+No CAS 26761-40-0 et 68515-49-1; no Einecs 247-977-1 et 271-091-4
+No CAS 117-84-0; no Einecs 204.214-7
 
 9
 
@@ -605,22 +620,36 @@ RS 734.26
 
 Denrées alimentaires et de divers objets usuels
 
+c.
+
+Les jouets électriques doivent être réalisés de manière à ce que les surfaces
+directement accessibles ne causent pas de brûlures lors d’un contact.
+
+d.
+
+Pour le reste, les dispositions de l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension26 sont applicables.
+
+5. Hygiène
+Les jouets doivent être conçus et fabriqués de façon à ce que les risques d’infection,
+de maladie et de contamination puissent être évités.
 6. Radioactivité
 Les jouets ne doivent contenir ni éléments ni substances radioactives sous des formes ou dans des proportions susceptibles de nuire à la santé des enfants. Pour le
-reste, les dispositions de l’ordonnance du 22 juin 1994 sur la radioprotection18 sont
+reste, les dispositions de l’ordonnance du 22 juin 1994 sur la radioprotection27 sont
 applicables.
 
-18
+26
+27
 
 10
 
+RS 734.26
 RS 814.501
 
 817.044.1
 
 Jouets
 
-Annexe 319
+Annexe 328
 (art. 3)
 
 Etiquetage
@@ -661,7 +690,7 @@ langues officielles. Ils peuvent être remplacés par des pictogrammes internati
 
 2. Jouets non destinés aux enfants de moins de 36 mois
 
-19
+28
 
 a.
 
@@ -678,7 +707,7 @@ dans le mode d’emploi.
 
 Mise à jour selon le ch. II 4 de l’O du DFI du 28 juin 2005 sur l’abrogation et la
 modification d’ordonnances en lien avec l’entrée en vigueur de la loi sur les produits
-chimiques (RO 2005 3389) et le ch. II al. 2 de l'O du DFI du 23 nov. 2005, en vigueur
+chimiques (RO 2005 3389) et le ch. II al. 2 de l’O du DFI du 23 nov. 2005, en vigueur
 depuis le 1er janv. 2006 (RO 2005 6585).
 
 11
@@ -779,77 +808,81 @@ Les jouets nautiques visés à l’annexe 2, ch. II 1, let. e, doivent porter la
 
 Denrées alimentaires et de divers objets usuels
 
-Annexe 420
+Annexe 429
 (art. 4 et 8a, al. 2)
 
-Normes techniques s’appliquant à la sécurité des jouets21
+Normes techniques s’appliquant à la sécurité des jouets30
 Numéro
 
 Titre
 
 Réf. JOCE
 
-EN 71-1:19981
+EN 71-1:2005
 
 Sécurité des jouets – Partie 1: Propriétés
-2005/C 188/02
-avec amendements
-mécaniques et physiques
-A1:2001, A2:2002,
-A4:2004, A5:2000,
-A6:2002, A7:2002,
-A8:20032, A10:2004 et
-A11:2004
-1 Les points 4.6 et 8.14 de la norme EN 71-1:1998, pour ce qui est de la
-2005/L 63/27
-période de vingt-quatre heures pendant laquelle un jouet doit être immergé
-dans un récipient, ne couvrent pas tous les risques inhérents à des jouets et
-à des parties de jouets fabriqués en matériaux expansibles. La norme ne
-confère pas de présomption de conformité à cet égard (Décision de
-la Commission des Communautés européennes, du 9 mars 2005).
-2 La norme EN 71-1:1998/A8:2003 ne s’applique qu’aux risques causés
+mécaniques et physiques*
+
+(en suspens)
+
+avec amendement AC:2006
+
+(en suspens)
+* La norme EN 71-1:2005 ne s’applique qu’aux
+risques causés par de «petites balles» (définies
+dans la norme comme «objet sphérique, ovoïde
+ou ellipsoïde»), conçues ou prévues pour être
+lancées ou frappées et que l’on peut frapper du
+pied, faire rouler, laisser tomber ou faire rebondir. Les jouets contenant de petites balles qui ne
+sont pas couverts par la norme doivent avoir
+reçu une attestation de type avant d’être mis sur
 2003/C 297/05
-par de «petites balles» (définies dans la norme comme «objet sphérique,
-ovoïde ou ellipsoïde»), conçues ou prévues pour être lancées ou frappées et
-que l’on peut frapper du pied, faire rouler, laisser tomber ou faire rebondir.
-Les jouets contenant de petites balles qui ne sont pas couverts par la norme
-doivent avoir reçu une attestation de type avant d’être mis sur le marché.
-EN 71-2:2003
+le marché.
+EN 71-2:2006
 Sécurité des jouets – Partie 2: Inflammabilité
-2005/C 188/02
+(en suspens)
 EN 71-3:1994
-Sécurité des jouets – Partie 3: Migration de
+Sécurité des jouets – Partie 3: Migration
 2005/C 188/02
-avec rectificatif AC:2002, certains éléments
-avec amendement
-A1:2000 et rectificatif
-A1:2000/AC:2000
+avec amendement A1:2000 de certains éléments
+et rectificatif AC:2000
 EN 71-4:1990
 Sécurité des jouets – Partie 4: Coffrets
 2005/C 188/02
-avec amendements
-d’expériences chimiques et d’activités connexes
-A1:1998 et A2:2003
+avec amendements A1:1998 d’expériences chimiques et d’activités connexes
+et A2:2003
 EN 71-5:1993
 Sécurité des jouets – Partie 5: Jeux chimiques
 2005/C 188/02
 (coffrets), autres que les coffrets d’expériences
-de chimie
+Amendement A1
+chimiques
+(en suspens)
 EN 71-6:1994
-Sécurité des jouets – Partie 6: Symbole graphique 2005/C 188/02
-d’avertissement sur l’âge
-EN 71-7:2002
-Sécurité des jouets – Partie 7: Peintures au
+Sécurité des jouets – Partie 6: Symbole
 2005/C 188/02
-doigt – Exigences et méthodes d’essai
+graphique d’avertissement sur l’âge
+EN 71-7:2002
+Sécurité des jouets – Partie 7: Peintures
+2005/C 188/02
+au doigt – Exigences et méthodes d’essai
+EN 71-8:2003
+Sécurité des jouets – Partie 8: Balançoires,
+2005/C 188/02
+toboggans et jouets d’activité similaires à usage
+avec amendement A2
+familial en extérieur et en intérieur
+(en suspens)
 
-20
-21
+29
+
+30
 
 14
 
-Introduite par le ch. II al. 3 de l'O du DFI du 23 nov. 2005, en vigueur depuis le
-1er janv. 2006 (RO 2005 6585).
+Introduite par le ch. II al. 3 de l’O du DFI du 23 nov. 2005 (RO 2005 6585). Nouvelle
+teneur selon le ch. II de l’O de l’OFSP du 15 nov. 2006, en vigueur depuis le 1er janv.
+2007 (RO 2006 5157).
 Les normes référencées dans ce tableau sont disponibles auprès du Centre suisse
 d’information pour les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour
 (tél.: 052 224 54 54, fax: 052 224 54 74, Internet: www.snv.ch), sauf les normes électrotechniques, qui sont disponibles auprès de l’Association suisse des électriciens
@@ -864,22 +897,23 @@ Numéro
 
 Titre
 
+EN 50088:1996
+Sécurité des jouets électriques
+avec amendements A1:1996,
+A2:1997 et A3:2002**
+EN 62115:2005
+Jouets électriques – Sécurité
+(IEC 62115 + A1:2004 [modifié])
+**
+
+Cette norme et ses amendements A1–A3 peut encore être utilisée
+jusqu’au 31.12.2007 pour l’évaluation de conformité.
+
 Réf. JOCE
 
-EN 71-8:2003
-
-Sécurité des jouets – Partie 8: Balançoires,
-toboggans et jouets d’activité similaires à usage
-familial en extérieur et en intérieur
-Sécurité des jouets électriques
-
 2005/C 188/02
-
-EN 50088:1996
-avec amendements A1:1996,
-A2:1997 et A3:2002
-
-2005/C 188/02
+2006/C 56/03
+2006/C 56/03
 
 15
 
