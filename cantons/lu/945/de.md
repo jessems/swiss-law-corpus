@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "945"
 title: "Kantonales Waldgesetz"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/57270/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/57271/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10836"
 format: "pdf"
 ---
@@ -63,13 +63,12 @@ Fläche mit Einschluss eines zweckmässigen Waldsaumes: 800 m 2,
 b. Breite mit Einschluss eines zweckmässigen Waldsaumes: 12 m,
 c.
 
-3
-
 Alter der Bestockung auf Einwuchsflächen: 20 Jahre.
 
 Erfüllt die Bestockung in besonderem Masse Wohlfahrts- oder Schutzfunktionen, so gilt sie auch dann als
-
 Wald, wenn sie die Mindestkriterien nicht erfüllt.
+3
+
 § 2a 4
 
 Zuständigkeit
@@ -78,6 +77,7 @@ Die vom Regierungsrat in der Verordnung als zuständig bezeichneten Dienststelle
 waldrechtlichen Bestimmungen, soweit dieses Gesetz nichts anderes regelt.
 
 II. Schutz des Waldes vor Eingriffen
+
 1. Rodung und Waldfeststellung
 
 §35
@@ -131,10 +131,12 @@ Soweit das Begehren um Waldfeststellung nicht im Zusammenhang mit einem Rodungsg
 entscheidet darüber die zuständige Dienststelle.
 1
 
+2
+
 Beim Erlass und bei der Revision von Nutzungsplänen nach dem Bundesgesetz über die Raumplanung vom
+
 22. Juni 1979 9 hat der Gemeinderat bei der zuständigen Dienststelle Waldfeststellungen in jenen Bereichen
 zu beantragen, in denen Bauzonen an den Wald grenzen oder in Zukunft grenzen sollen.
-2
 
 2. Betreten und Befahren des Waldes
 
@@ -195,9 +197,11 @@ b. Bau und Unterhalt von Werken,
 c. Ausübung der Jagd und der Wildhut durch Pächterinnen oder Pächter und vereidigte Jagdaufseherinnen
 oder -aufseher des jeweiligen Jagdreviers.
 
-Die zuständige Revierförsterin oder der zuständige Revierförster kann das Befahren von Waldstrassen
-überdies in begründeten Einzelfällen befristet bewilligen.
 2
+
+Die zuständige Revierförsterin oder der zuständige Revierförster kann das Befahren von Waldstrassen
+
+überdies in begründeten Einzelfällen befristet bewilligen.
 
 3. Schutz vor anderen Beeinträchtigungen
 
@@ -264,7 +268,6 @@ die Gemeinden auf deren Kosten zu entsorgen.
 2
 
 III. Schutz vor Naturereignissen
-
 § 17
 Der zuständigen Dienststelle obliegt die Planung und die Koordination von Massnahmen zum Schutz vor
 Naturereignissen gemäss Artikel 19 des Waldgesetzes. 17
@@ -280,6 +283,7 @@ November 1992 (Waldverordnung, WaV) 18 .
 Der Regierungsrat regelt das Nähere in der Verordnung.
 
 IV. Pflege und Nutzung des Waldes
+
 1. Bewirtschaftung und Planung
 
 § 18
@@ -430,6 +434,7 @@ Wildschäden zu treffen.
 Der Regierungsrat regelt das Nähere in der Verordnung.
 
 V. Förderungsmassnahmen
+
 1. Ausbildung, Beratung und Information
 
 § 27
@@ -441,12 +446,9 @@ die Kurse im Lehrlingswesen sowie für die Weiter- und Fortbildung des gesamten 
 Kurse obligatorisch erklären. 28
 1
 
-2
-
-Die Inhaberinnen und Inhaber von Forstbetrieben und -unternehmungen dürfen nur Personen für Holzernte-
-
-und Motorsägearbeiten einsetzen, welche über eine Mindestausbildung nach den Richtlinien der
+Die Inhaberinnen und Inhaber von Forstbetrieben und -unternehmungen dürfen nur Personen für Holzernteund Motorsägearbeiten einsetzen, welche über eine Mindestausbildung nach den Richtlinien der
 Eidgenössischen forstlichen Ausbildungskommission verfügen.
+2
 
 3
 
@@ -501,10 +503,9 @@ einheimischem Holz erbringen, im Rahmen der verfügbaren Kredite mit Beiträgen 
 3. Finanzierung
 
 § 31
+1
 
 Grundsatz
-
-1
 
 Der Kanton fördert im Rahmen der verfügbaren Kredite
 
@@ -689,11 +690,12 @@ VII. Strafbestimmungen
 
 Übertretungen
 
-Mit Haft oder Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich ohne Bewilligung Veranstaltungen
-gemäss § 9 durchführt, nachteilige Nutzungen gemäss § 13 vornimmt, gegen die §§ 10, 12, 15 oder 16 dieses
-Gesetzes oder gegen ein Verbot, das in einer gestützt auf dieses Gesetz erlassenen Verordnung enthalten ist,
-verstösst.
+Mit Busse bis zu 20000 Franken wird bestraft, wer vorsätzlich ohne Bewilligung Veranstaltungen gemäss §
+9 durchführt, nachteilige Nutzungen gemäss § 13 vornimmt, gegen die §§ 10, 12, 15 oder 16 dieses Gesetzes
+oder gegen ein Verbot, das in einer gestützt auf dieses Gesetz erlassenen Verordnung enthalten ist, verstösst.
 1
+
+39a
 
 2
 
@@ -740,8 +742,10 @@ massgebenden Vorschriften des Planungs- und Baugesetzes 42 , des Strassengesetze
 oder des Wasserbaugesetzes 45 anfechtbar.
 2
 
-§ 44a 46 Einsprache- und Beschwerdebefugnis
+§ 44a 46
 1
+
+Einsprache- und Beschwerdebefugnis
 
 Zur Erhebung von Einsprachen und Beschwerden nach diesem Gesetz sind befugt:
 
@@ -751,12 +755,12 @@ b. kantonale Behörden gegen Gesuche und Entwürfe sowie gegen Entscheide und Be
 Gemeinden, sofern das Gesuch, der Entwurf, der Entscheid oder der Beschluss ein Sachgebiet betrifft, das
 nach den organisationsrechtlichen Bestimmungen für die kantonale Verwaltung zu ihrem Aufgabenbereich
 gehört,
+
 c. die nach dem Bundesrecht im Bereich des Umwelt-, Natur- und Heimatschutzes beschwerdeberechtigten
 Organisationen sowie ihre im Kanton Luzern tätigen Sektionen in den dort vorgesehenen Fällen,
 d. andere Organisationen im Bereich des Umwelt-, Natur- und Heimatschutzes oder der Land- und
 Waldwirtschaft, die sich statutengemäss seit fünf Jahren dem Umwelt-, Natur- oder Heimatschutz oder der
 Land- oder Waldwirtschaft im Kanton Luzern widmen, im Rahmen ihres statutarischen Zwecks, soweit die
-
 Interessen des Umwelt-, Natur- oder Heimatschutzes oder der Land- oder Waldwirtschaft berührt werden,
 e.
 
@@ -795,7 +799,6 @@ Das Forstgesetz vom 4. Februar 1969 48 wird aufgehoben.
 Änderung von Erlassen
 
 a. Planungs- und Baugesetz (PBG) vom 7. März 1989 49
-
 § 136
 
 Waldabstand
@@ -809,12 +812,14 @@ Wo keine Baulinien bestehen, haben neue Bauten und Anlagen mindestens einen Abst
 Waldrand einzuhalten.
 2
 
+3
+
 Über die Bewilligung von Ausnahmen bis minimal 15 m Waldabstand für Wohn- und Arbeitsräume sowie
+
 10 m für übrige Bauten und Anlagen entscheidet die Baubewilligungsbehörde unter Berücksichtigung der
 Wohnhygiene, der Sicherheit und der Erhaltung des Waldes und seiner Funktionen. Vor ihrem Entscheid holt
 die Baubewilligungsbehörde die Stellungnahme der betroffenen Waldeigentümerinnen und -eigentümer
 sowie des zuständigen Kreisforstamtes ein.
-3
 
 Für Bauten und Anlagen unterhalb der Minimalabstände gemäss Absatz 3 bedarf es einer
 Sonderbewilligung des Kantonsforstamtes. Diese kann nur erteilt werden, wenn die für eine
@@ -829,7 +834,6 @@ Interessen überwiegen.
 Für die Haftung gelten die bundesrechtlichen Vorschriften.
 
 b. Strassengesetz (StrG) vom 21. März 1995 50
-
 § 86
 
 Absatz 2
@@ -862,4 +866,124 @@ Luzern, 1. Februar 1999
 
 Im Namen des Grossen Rates
 Der Präsident: Ruedi Lustenberger
+
 Der Staatsschreiber: Viktor Baumeler
+
+* K 1999 253 und G 1999 257; Abkürzung KWaG
+1 SR 921.0
+2 GR 1997 1020
+3 SR 921.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+4 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+5 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+6 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+7 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+8 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+9 SR 700
+10 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+11 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+12 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+13 SRL Nr. 730
+14 SRL Nr. 735
+15 SRL Nr. 755
+16 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+17 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+18 SR 921.01. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+19 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+20 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+21 SRL Nr. 709a
+22 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+23 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+24 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+25 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+26 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+27 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+
+28 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+29 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+30 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+31 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+32 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+33 Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+34 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+35 SRL Nr. 200
+36 SR 210
+37 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+38 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+39 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+39a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G
+2006 277).
+40 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+41 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+42 SRL Nr. 735
+43 SRL Nr. 755
+44 SRL Nr. 758a
+45 SRL Nr. 760
+46 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+47 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
+48 G XVII 475 (SRL Nr. 945)
+49 SRL Nr. 735
+50 SRL Nr. 755
+51 Der Regierungsrat setzte das Gesetz auf den 1. September 1999 in Kraft (K 1999 2110). Vom Bund genehmigt am 5. Mai 1999.
+52 Die Referendumsfrist lief am 7. April 1999 unbenützt ab (K 1999 905).
+
+Tabelle der Änderungen des Kantonalen Waldgesetzes vom 1. Februar 1999 (G 1999 257)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+2.
+
+EGZGB
+Änderung
+
+20. 11. 00
+19. 1. 04
+
+K 2000 2916
+K 2004 226
+
+G 2001 1
+G 2004 155
+
+geändert
+aufgehoben
+geändert
+
+3.
+
+Strafprozess11. 9. 06
+ordnung, Änderung
+
+K 2006 2147
+
+G 2006 277
+
+§ 38
+§ 36
+§§ 3–6, 9, 12, 13, 15, 17,
+19–28, 32, 33, 35, 37, 38,
+40, 41, 44, 45
+§§ 2a, 44a
+§ 42
+
+1
+
+eingefügt
+geändert
