@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Beschluss über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/23351/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/23352/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ Nombre de lits
 
 100
 88
-63
+70
 
 1
 
@@ -59,8 +59,9 @@ Route Saint-Nicolas-de-Flüe 30 – 1700 Fribourg
 (dont 5 lits courts séjours)
 1.6 Foyer Jean-Paul II
 Chemin Cardinal-Journet 4 – 1752 Villars-sur-Glâne
-1.7 Résidence Les Martinets
+1.7 La Résidence Les Martinets
 Route des Martinets 10 – 1752 Villars-sur-Glâne
+(dont 3 lits courts séjours)
 1.8 Résidence des Epinettes
 Chemin des Epinettes 8 – 1723 Marly
 1.9 Résidence Saint-Martin
@@ -73,20 +74,19 @@ Route de l’Epinay 12 – 1762 Givisiez
 Impasse des Hiboux 4 – 1762 Givisiez
 2 SINGINE
 2.1 Pflegeheim des Sensebezirks
-Spitalgasse 431 – 1712 Tafers
-2.2 Alters- und Pflegeheim Sonnmatt
-3185 Schmitten
+Maggenberg 1 – 1712 Tafers
+(dont 1 lit courts séjours)
+2.2 Pflegeheim Sonnmatt
+Kaisereggstrasse 3 – 3185 Schmitten
+(dont 1 lit courts séjours)
 2.3 Pflegeheim Wolfacker
-3186 Düdingen
-2.4 Altersheim Region Aergera
-1735 Giffers
+Alfons-Aeby-Strasse 17 – 3186 Düdingen
+(dont 1 lit courts séjours)
+2.4 Alters- und Pflegeheim Region Aergera
+Schwarzseestrasse 20 – 1735 Giffers
+(dont 1 lit courts séjours)
 2.5 Altersheim Bachmatte Oberschrot
 1716 Plaffeien
-2.6 Alters- und Pflegeheim St. Martin
-Bruchmattstrasse 7 – 1712 Tafers
-(dont 3 lits courts séjours)
-2.7 Pflegeheim Auried
-Gfellerstrasse 1 – 3175 Flamatt
 
 834.2.41
 80
@@ -94,24 +94,38 @@ Gfellerstrasse 1 – 3175 Flamatt
 
 32
 68
+
 50
 69
 48
 55
-18
+21
 
-93
-49
-42
-34
+94
+
+50
+
+43
+
+35
+
 31
-33
-
-42
 
 2
 
 Liste des établissements médico-sociaux – A
+
+834.2.41
+
+2.6 Alters- und Pflegeheim St. Martin
+Bruchmattstrasse 7 – 1712 Tafers
+(dont 3 lits courts séjours)
+2.7 Pflegeheim Auried
+Gfellerstrasse 1 – 3175 Flamatt
+
+38
+
+42
 
 3 GRUYÈRE
 3.1 Home médicalisé d’Humilimont
@@ -129,49 +143,51 @@ Rue de la Promenade 37 – 1630 Bulle
 3.7 Home de la Vallée de l’Intyamon
 1666 Villars-sous-Mont
 3.8 Foyer Saint-Vincent
-1628 Vuadens
+Le Russon – 1628 Vuadens
 3.9 Foyer Saint-Germain
 1663 Gruyères
 3.10 Foyer Saint-Joseph
 1625 Sâles
 (dont 3 lits courts séjours)
+3.11 Foyer Saint-Joseph
+Rue du Foyer 10 – 1642 Sorens
+
+42
+
 4 LAC
 4.1 Medizinisches Pflegeheim des Seebezirks
 3280 Meyriez/Morat
 (dont 3 lits courts séjours)
-4.2 Alters- und Pflegeheim Jeuss
-1793 Jeuss
-4.3 Alters- und Pflegeheim
-3210 Kerzers
-4.4 Home médicalisé Saint-François
-1784 Courtepin
-4.5 Home pour personnes âgées du Vully
-1786 Sugiez
 
-834.2.41
+68
 
 33
 85
 48
 44
 46
-42
-44
-32
-23
-24
 
-68
-
-46
-30
 44
-30
+34
+25
+26
+
+10
 
 3
 
 Liste des établissements médico-sociaux – A
 
+4.2 Alters- und Pflegeheim Jeuss
+1793 Jeuss
+4.3 Alters- und Pflegeheim Kerzers
+Schulhausstrasse 16 – 3210 Kerzers
+4.4 Home médicalisé Saint-François
+1784 Courtepin
+4.5 Home pour personnes âgées du Vully
+Route de la Gare 12 – 1786 Sugiez
+4.6 Altersheim Ulmiz
+Buchmattweg 10 – 3214 Ulmiz
 5 GLÂNE
 5.1 Home médicalisé du district de la Glâne
 1681 Billens
@@ -182,11 +198,12 @@ Liste des établissements médico-sociaux – A
 (dont 3 lits courts séjours)
 6 BROYE
 6.1 Home médicalisé du district de la Broye
-1470 Estavayer-le-Lac
+Rue de la Rochette – 1470 Estavayer-le-Lac
+(dont 3 lits courts séjours)
 6.2 Résidence Les Lilas
 1564 Domdidier
 6.3 Les Grèves du Lac
-1544 Gletterens
+Pré-de-Riva – 1544 Gletterens
 6.4 Les Fauvettes
 1776 Montagny-la-Ville
 (dont 5 lits courts séjours)
@@ -194,6 +211,30 @@ Liste des établissements médico-sociaux – A
 7.1 Maison Saint-Joseph
 1618 Châtel-Saint-Denis
 (dont 3 lits courts séjours)
+
+834.2.41
+46
+32
+44
+32
+10
+
+89
+55
+33
+
+79
+
+48
+28
+35
+
+84
+
+4
+
+Liste des établissements médico-sociaux – A
+
 7.2 Le Châtelet
 1616 Attalens
 8. ÉTABLISSEMENTS CANTONAUX
@@ -201,18 +242,6 @@ Liste des établissements médico-sociaux – A
 1633 Marsens
 
 834.2.41
-
-89
-55
-28
-
-76
-48
-25
-35
-
-84
-
 68
 
 6
@@ -220,13 +249,6 @@ Liste des établissements médico-sociaux – A
 Art. 2
 L’arrêté du 16 décembre 1997 fixant la liste des homes médicalisés du
 canton de Fribourg (RSF 834.2.41) est abrogé.
-
-4
-
-Liste des établissements médico-sociaux – A
-
-834.2.41
-
 Art. 3
 1 Le présent arrêté entre en vigueur le 1er janvier 2002.
 2 Il est publié dans la Feuille officielle et inséré dans le Bulletin des lois.
