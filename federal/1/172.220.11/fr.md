@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Ordonnance-cadre du 20 décembre 2000 relative à la loi sur le personnel de la Confédération (Ordonnance-cadre LPers)"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20050701-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance-cadre
 relative à la loi sur le personnel de la Confédération
 (Ordonnance-cadre LPers)
-du 20 décembre 2000 (Etat le 28 juin 2005)
+du 20 décembre 2000 (Etat le 27 septembre 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 37 de la loi fédérale du 24 mars 2000 sur le personnel de la Confédération
@@ -48,6 +48,9 @@ recherche le soin de fixer les modalités.
 3 Les dispositions d’exécution édictées par le Conseil des EPF en vertu de l’al. 2
 
 doivent être approuvées par le Conseil fédéral pour être valables.
+4 L’Institut fédéral des hautes études en formation professionnelle vient s’ajouter à la
+
+liste des employeurs au sens de l’art. 3, al. 1, LPers.3
 
 RO 2001 912
 1
@@ -59,6 +62,9 @@ pour l’administration fédérale, les unités administratives décentralisées
 fédérales de recours et d’arbitrage, le Tribunal fédéral et les Services du Parlement:
 1er janv. 2002 (art. 1, al. 1 de l’O du 3 juillet 2001 – RS 172.220.111.2).
 pour la Poste: 1er janv. 2002 (art. 1, al. 1 de l’O du 21 nov. 2001 – RS 172.220.116).
+3
+Introduit par le ch. 2 de l’annexe à l’O du 14 sept. 2005 sur l’IFFP, en vigueur depuis le
+1er janv. 2007 (RS 412.106.1).
 
 1
 
@@ -85,8 +91,9 @@ Reporting
 
 1 Les employeurs font connaître les objectifs, les mesures et les instruments de leur
 
-politique du personnel qui ont une portée politique, financière ou économique majeure et rendent compte de leur mise en œuvre (reporting) afin que le Conseil fédéral
-et l’Assemblée fédérale puissent vérifier:
+politique du personnel qui ont une portée politique, financière ou économique
+majeure et rendent compte de leur mise en œuvre (reporting) afin que le Conseil
+fédéral et l’Assemblée fédérale puissent vérifier:
 a.
 
 si les objectifs fixés dans la LPers peuvent être atteints;
@@ -149,7 +156,7 @@ Loi sur le personnel de la Confédération - Ordonnance-cadre
 
 convention visée à l’art. 5, al. 1, LPers. Il intègre également dans son rapport les
 indications convenues avec les commissions parlementaires de contrôle concernant
-le personnel des Tribunaux fédéraux et des Services du Parlement.3
+le personnel des Tribunaux fédéraux et des Services du Parlement.4
 Art. 5
 
 Personnel soumis au droit des obligations
@@ -157,7 +164,7 @@ Personnel soumis au droit des obligations
 
 1 Les employeurs peuvent soumettre leur personnel auxiliaire, leurs stagiaires et
 
-leurs travailleurs à domicile au droit des obligations4.
+leurs travailleurs à domicile au droit des obligations5.
 2 En outre, ils peuvent soumettre au droit des obligations le personnel recruté et
 
 engagé à l’étranger pour autant que la législation en vigueur au lieu d’affectation le
@@ -173,7 +180,7 @@ est régi par l’art. 4.
 hiérarchique ou des personnes appelées à satisfaire à des exigences spéciales,
 conformément à l’art. 6, al. 5 et 6, LPers. Ils définissent dans un règlement les conditions d’engagement de ces employés en tenant compte de la situation sur le marché
 de l’emploi et dans l’administration fédérale. Les associations du personnel doivent
-être consultées avant l’adoption du règlement.5
+être consultées avant l’adoption du règlement.6
 4 Le reporting concernant les cadres du plus haut niveau hiérarchique engagés par la
 
 Confédération et ses entreprises en vertu du droit des obligations est assuré au Conseil fédéral, à l’intention de la Délégation des finances des Chambres fédérales, par
@@ -198,10 +205,10 @@ personnes travaillant à des projets financés par des tiers.
 2 Les employeurs établissent une liste des contrats de travail relevant de l’al. 1. Ils
 rendent compte de ces contrats conformément à l’art. 4.
 
-3
-
 4
+
 5
+6
 
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 26 sept. 2003 relative aux conditions
 de travail du personnel du Tribunal pénal fédéral, en vigueur depuis le 1er nov. 2003
@@ -239,12 +246,12 @@ Temps de travail et vacances
 
 1 Le temps de travail maximum est déterminé par la loi du 8 octobre 1971 sur la
 
-durée du travail6 ou par les art. 9 ss de la loi du 13 mars 1964 sur le travail7 et les
-art. 22 ss de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail8.
+durée du travail7 ou par les art. 9 ss de la loi du 13 mars 1964 sur le travail8 et les
+art. 22 ss de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail9.
 2 La durée de vacances minimale est régie par les art. 329 ss du code des obliga-
 
-tions9.
-Art. 910
+tions10.
+Art. 911
 
 Congé de maternité
 (art. 17, al. 2, LPers)
@@ -263,7 +270,7 @@ quatre mois au minimum si elle justifie de plus d’une année de service.
 
 2 Les dispositions de la loi fédérale du 25 septembre 1952 sur les allocations pour
 
-perte de gain11 ou des lois cantonales sont réservées.
+perte de gain12 ou des lois cantonales sont réservées.
 Art. 10
 
 Allocations pour charges d’assistance
@@ -271,12 +278,12 @@ Allocations pour charges d’assistance
 
 1 L’employeur verse à l’employé une allocation pour charge d’assistance:
 
-6
 7
 8
 9
 10
 11
+12
 
 4
 
@@ -292,7 +299,7 @@ RS 822.21
 RS 822.11
 RS 822.111
 RS 220
-Nouvelle teneur selon le ch. I 1 de l'O du 10 juin 2005 portant introduction de l'allocation
+Nouvelle teneur selon le ch. I 1 de l’O du 10 juin 2005 portant introduction de l’allocation
 de maternité dans la législation sur le personnel de la Confédération (RO 2005 2479).
 RS 834.1
 
